@@ -50,8 +50,7 @@ function AnimatorUtils.ResetAnimtor(animator, stateName)
 end
 
 function AnimatorUtils.GetCurrentAnimatorClipInfo(animator, layerIndex)
-  do return animator.GetCurrentAnimatorClipInfo, animator end
-  return animator.GetCurrentAnimatorClipInfo, animator, layerIndex
+  return animator:GetCurrentAnimatorClipInfo(layerIndex)
 end
 
 function AnimatorUtils.GetClipTime(animator, clipName)

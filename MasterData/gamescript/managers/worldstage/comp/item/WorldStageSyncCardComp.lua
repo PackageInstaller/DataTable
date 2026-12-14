@@ -32,19 +32,19 @@ function WorldStageSyncCardComp:CheckShowSyncCard()
   if bg.battleScene then
     return
   end
-  if UIManager.Instance:GetWindow(Urls.WorldStageCardFlyPanel) then
+  if UIManager.Instance:GetWindow(Urls.WorldStageCardFlyView) then
     return
   end
   if UIManager.Instance:GetWindow(Urls.CardFeatureInfoPanel) then
     return
   end
-  if UIManager.Instance:GetWindow(Urls.WorldStageShopConfirmPanel) then
+  if UIManager.Instance:GetWindow(Urls.WorldStageShopConfirmView) then
     return
   end
-  if UIManager.Instance:GetWindow(Urls.WorldStageRelicShowPanel) then
+  if UIManager.Instance:GetWindow(Urls.WorldStageRelicShowView) then
     return
   end
-  if UIManager.Instance:GetWindow(Urls.WorldStageRelicThreeSelectPanel) then
+  if UIManager.Instance:GetWindow(Urls.WorldStageRelicThreeSelectView) then
     return
   end
   self:ShowCard()
@@ -96,7 +96,7 @@ function WorldStageSyncCardComp:CheckIsForbidShowAdd(syncData)
 end
 
 function WorldStageSyncCardComp:ShowCard()
-  local stagePanel = UIManager.Instance:GetWindow(Urls.WorldStageMainPanel)
+  local stagePanel = WorldStageMainController.Instance:GetWorldStageMainWindow()
   if not stagePanel then
     return
   end
@@ -137,7 +137,7 @@ function WorldStageSyncCardComp:ShowCardAdd(showList)
   if self:CheckIsForbidShowAdd(showList[1]) then
     return
   end
-  local rewardPanel = UIManager.Instance:GetWindow(Urls.WorldStageBattleRewardPanel)
+  local rewardPanel = UIManager.Instance:GetWindow(Urls.WorldStageBattleRewardView)
   if rewardPanel and rewardPanel.cardGroup then
     for _, card in ipairs(showList) do
       for _, enchantInfo in ipairs(rewardPanel.cardGroup) do
@@ -147,8 +147,8 @@ function WorldStageSyncCardComp:ShowCardAdd(showList)
       end
     end
   end
-  local stagePanel = UIManager.Instance:GetWindow(Urls.WorldStageMainPanel)
-  if not stagePanel then
+  local worldPos = WorldStageMainController.Instance:GetCardBagWorldPos()
+  if not worldPos then
     return
   end
   local cardTids = {}
@@ -157,8 +157,7 @@ function WorldStageSyncCardComp:ShowCardAdd(showList)
     table.insert(cardTids, card.tid)
     table.insert(cardUids, card.uid)
   end
-  local worldPos = stagePanel:GetCardBagWorldPos()
-  UIManager.Instance:Reopen(Urls.WorldStageCardFlyPanel, cardTids, cardUids, worldPos)
+  UIManager.Instance:Reopen(Urls.WorldStageCardFlyView, cardTids, cardUids, worldPos)
 end
 
 function WorldStageSyncCardComp:ShowCardUpdate(card)

@@ -889,16 +889,14 @@ function M:get_to_user_session_id(user_id)
   if user_id1 > user_id2 then
     user_id1, user_id2 = user_id2, user_id1
   end
-  do return string.format, "%s:%s", user_id1 end
-  return string.format, "%s:%s", user_id1, user_id2
+  return string.format("%s:%s", user_id1, user_id2)
 end
 
 function M:get_system_session_id()
   if not self.user_id then
     return nil
   end
-  do return string.format, "system:%s" end
-  return string.format, "system:%s", self.user_id
+  return string.format("system:%s", self.user_id)
 end
 
 function M:send_rich_text(session_id, data, at_list, quote_msg_ids)
@@ -910,8 +908,7 @@ function M:send_rich_text(session_id, data, at_list, quote_msg_ids)
       extend_data = data.extend_data
     }
   }
-  do return self.send, self, "send_rich_text", session_id, content, at_list end
-  return self.send, self, "send_rich_text", session_id, content, at_list, quote_msg_ids
+  return self:send("send_rich_text", session_id, content, at_list, quote_msg_ids)
 end
 
 function M:send(task_name, session_id, content, at_list, quote_msg_ids, last_send_id)
@@ -956,8 +953,7 @@ end
 
 function M:resend(_send_id)
   local params = self.msg_send_cache[_send_id] or {}
-  do return self.send, self, "resend", params.session_id, params.content, params.at_list, params.quote_msg_ids end
-  return self.send, self, "resend", params.session_id, params.content, params.at_list, params.quote_msg_ids, _send_id
+  return self:send("resend", params.session_id, params.content, params.at_list, params.quote_msg_ids, _send_id)
 end
 
 function M:send_rich_text_mock(session_id, data, at_list, quote_msg_ids)
@@ -969,8 +965,7 @@ function M:send_rich_text_mock(session_id, data, at_list, quote_msg_ids)
       extend_data = data.extend_data
     }
   }
-  do return self.send_mock, self, session_id, content, at_list end
-  return self.send_mock, self, session_id, content, at_list, quote_msg_ids
+  return self:send_mock(session_id, content, at_list, quote_msg_ids)
 end
 
 function M:send_mock(session_id, content, at_list, quote_msg_ids)
@@ -1443,8 +1438,7 @@ end
 function M:audit_group_reserve_member(_params, cb)
   _params = _params or {}
   _params.cmd = "audit_group_reserve_member"
-  do return self.rpc_call, self, _params end
-  return self.rpc_call, self, _params, cb
+  return self:rpc_call(_params, cb)
 end
 
 function M:get_group_reserve_member(_params, cb)
@@ -3000,8 +2994,7 @@ function M:is_ignore_session(session_id)
 end
 
 function M:get_ignore_data()
-  do return end
-  return chat_cache.get_ignore_data
+  return chat_cache.get_ignore_data()
 end
 
 function M:async_get_my_groups(cb)
@@ -3150,8 +3143,7 @@ function M:_update_group_voice_mute_info(group_id)
 end
 
 function M:get_group_cache(group_id)
-  do return E_UTILS.deepcopy end
-  return E_UTILS.deepcopy, self.groups[group_id] or {}
+  return E_UTILS.deepcopy(self.groups[group_id] or {})
 end
 
 return M

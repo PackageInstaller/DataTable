@@ -27,7 +27,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Penguasaan Alam +12"
   },
   TrinketSuitEffect_18337_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Tim Unik>: Pada awal Pertempuran, dapatkan Kekuatan setara dengan 12% dari ATK Pemakai. Jika alam saat ini adalah Aequor, efeknya berubah menjadi \"Pada awal setiap giliran, ada (50+0.25*Penguasaan Alam tim)% kemungkinan untuk mendapatkan 1 lapisan Pertemuan Tentakel. Jika melebihi 100%, beberapa lapisan dapat diperoleh, dan probabilitasnya akan berlipat ganda dalam Pertarungan Pemimpin.\""
+    Text = "<TeamUnique: Tim Unik>: Saat pertempuran dimulai, Pemakai memperoleh Strength setara dengan 12% ATK dirinya. Jika Realm saat ini adalah \"Aequor\", Efek diubah menjadi: setiap awal giliran, terdapat peluang (50 + Realm Mastery tim × 0.25)% untuk memperoleh 1 lapis Pertemuan Tentakel, dapat memperoleh beberapa lapis saat melebihi 100%, dan peluang berlipat ganda dalam Pertarungan Pemimpin."
   },
   TrinketSuitEffect_18338_Name = {
     Text = "Kelinci Terkutuk"

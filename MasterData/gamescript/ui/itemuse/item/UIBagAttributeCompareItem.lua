@@ -12,8 +12,7 @@ end
 
 function UIBagAttributeCompareItem:OnBind(binder)
   binder:BindToText(self.ui.Text_Name, function()
-    do return LT.Text end
-    return LT.Text, self.attrName
+    return LT.Text(self.attrName)
   end)
   binder:BindToText(self.ui.Text_Originally, function()
     return self.preValue

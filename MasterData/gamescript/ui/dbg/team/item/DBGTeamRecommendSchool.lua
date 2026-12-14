@@ -17,8 +17,7 @@ end
 
 function DBGTeamRecommendSchool:OnBindRecommondSchool(binder)
   binder:BindToVisible(self.ui.Image_Grade, function()
-    do return table.next end
-    return table.next, self.model.stageCfg
+    return table.next(self.model.stageCfg)
   end)
   binder:BindToVisible(self.ui.Group_Recommend_School, function()
     return DataCenter.dbgTeamData.recommendedSchoolID > 0 or self.model.stageCfg and self.model.stageCfg.RecClass ~= nil
@@ -49,8 +48,7 @@ function DBGTeamRecommendSchool:OnBindRecommondSchool(binder)
     self.ui.Text_Addition_On:SetActive(isRecommend)
     self.ui.Text_Addition_Off:SetActive(not isRecommend)
   end, function()
-    do return self.model.IsRecommendSchool end
-    return self.model.IsRecommendSchool, self.model
+    return self.model:IsRecommendSchool()
   end)
 end
 

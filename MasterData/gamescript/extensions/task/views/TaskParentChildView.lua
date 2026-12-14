@@ -46,8 +46,7 @@ function TaskParentChildView:_BindChildrenTaskView()
     end
     return #self.childsTasks
   end, function(view, index)
-    do return self._ChildTaskCellAtIndex, self, view end
-    return self._ChildTaskCellAtIndex, self, view, index
+    return self:_ChildTaskCellAtIndex(view, index)
   end, function()
     return 926, 150
   end)

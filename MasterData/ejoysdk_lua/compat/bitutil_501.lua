@@ -315,17 +315,14 @@ end
 
 function M.rshift(a, disp)
   if disp < 0 then
-    do return M.lshift, a end
-    return M.lshift, a, -disp
+    return M.lshift(a, -disp)
   end
-  do return math.floor end
-  return math.floor, a % ff / 2 ^ disp, 2 ^ disp
+  return math.floor(a % ff / 2 ^ disp)
 end
 
 function M.lshift(a, disp)
   if disp < 0 then
-    do return M.rshift, a end
-    return M.rshift, a, -disp
+    return M.rshift(a, -disp)
   end
   return a * 2 ^ disp % ff
 end

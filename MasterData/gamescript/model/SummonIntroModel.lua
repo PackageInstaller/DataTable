@@ -109,8 +109,7 @@ local function createViews(data)
     local rateMap = {}
     local poolCfg = data.poolCfg
     if 0 == #upItemList then
-      do return self.__GetNormalWeaponNoLimitDropRateMap, self, normalItemList end
-      return self.__GetNormalWeaponNoLimitDropRateMap, self, normalItemList, poolCfg, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      return self:__GetNormalWeaponNoLimitDropRateMap(normalItemList, poolCfg)
     end
     local selectWeaponTid = SummonDataUtils.GetChooseUpMapByType(poolCfg.Type)
     local selectWeaponRate = rateList[1]
@@ -144,12 +143,10 @@ local function createViews(data)
     local poolCfg = data.poolCfg
     local poolType = poolCfg.Type
     if poolType == cd.SummonPoolType.LuckyBag or poolType == cd.SummonPoolType.TripleLuckyBag then
-      do return SummonDataUtils.GetLuckyBagPoolRateMap end
-      return SummonDataUtils.GetLuckyBagPoolRateMap, poolCfg.ID, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      return SummonDataUtils.GetLuckyBagPoolRateMap(poolCfg.ID)
     end
     if poolType == cd.SummonPoolType.CategorySelect then
-      do return SummonCategorySelectDataUtils.GetDropRateMap end
-      return SummonCategorySelectDataUtils.GetDropRateMap, poolCfg.ID, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      return SummonCategorySelectDataUtils.GetDropRateMap(poolCfg.ID)
     end
     local rateList = views:GetPoolRateList()
     local upItemList, normalItemList
@@ -186,8 +183,7 @@ local function createViews(data)
       upItemList, normalItemList = awakerList, weaponList
     end
     if poolType == cd.SummonPoolType.NormalWeapon then
-      do return self._GetNormalWeaponDropRateMap, self, rateList, upItemList end
-      return self._GetNormalWeaponDropRateMap, self, rateList, upItemList, normalItemList, ipairs(normalItemList)
+      return self:_GetNormalWeaponDropRateMap(rateList, upItemList, normalItemList)
     end
     local selectWeaponTid = SummonDataUtils.GetChooseUpMapByType(data.poolCfg.Type)
     local selectWeaponRate
@@ -276,8 +272,7 @@ local function createViews(data)
     end
     local poolCfg = data.poolCfg
     if SummonDataUtils.IsCategorySelectPool(poolCfg.ID) and dropID == poolCfg.SSRAward then
-      do return data._TryInsertCategorySelectInventory, data, dropID end
-      return data._TryInsertCategorySelectInventory, data, dropID, rateMap, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      return data:_TryInsertCategorySelectInventory(dropID, rateMap)
     end
     local itemTidList = {}
     data:_GatherItemTids(itemTidList, dropID)

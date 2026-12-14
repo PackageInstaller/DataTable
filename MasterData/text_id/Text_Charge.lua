@@ -77,6 +77,13 @@ local Text_Charge = readonly({
   Charge_140509_Name = {
     Text = "Kantong Keberuntungan Triple Tipe Pertahanan hk"
   },
+  Charge_153709_Name = {
+    Text = "Elixir Khusus"
+  },
+  Charge_153710_Name = {
+    Text = "Voucher Wraith"
+  },
+  Charge_153711_Name = {Text = "Rose Scrip"},
   Charge_18362_Name = {
     Text = "Pengamatan fase bulan"
   },

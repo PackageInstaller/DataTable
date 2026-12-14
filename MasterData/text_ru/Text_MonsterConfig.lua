@@ -697,22 +697,22 @@ local Text_MonsterConfig = readonly({
     Text = "Стая хладопрядов"
   },
   MonsterConfig_131421_Desc = {
-    Text = "Они подражают повадкам хладопрядов, но у них нет нитей, за которые можно уцепиться. Бесхозные слуги, прислуживающие будущему, которое уже стёрто."
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "Стая пауков Бездны"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "Скопление хладопрядов — частицы паутины судьбы. То, что сплетается из множества паучьих тел, и есть сама Колесо Судьбы."
   },
-  MonsterConfig_131422_MonsterName = {
+  MonsterConfig_131421_MonsterName = {
     Text = "Стая хладопрядов"
   },
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131422_Desc = {
     Text = "Они подражают повадкам хладопрядов, но у них нет нитей, за которые можно уцепиться. Бесхозные слуги, прислуживающие будущему, которое уже стёрто."
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "Стая пауков Бездны"
+  },
+  MonsterConfig_131423_Desc = {
+    Text = "Скопление хладопрядов — частицы паутины судьбы. То, что сплетается из множества паучьих тел, и есть сама Колесо Судьбы."
+  },
+  MonsterConfig_131423_MonsterName = {
+    Text = "Стая хладопрядов"
   },
   MonsterConfig_131424_Desc = {
     Text = "Скопление хладопрядов — частицы паутины судьбы. То, что сплетается из множества паучьих тел, и есть сама Колесо Судьбы."
@@ -721,10 +721,10 @@ local Text_MonsterConfig = readonly({
     Text = "Стая хладопрядов"
   },
   MonsterConfig_131425_Desc = {
-    Text = "Скопление хладопрядов — частицы паутины судьбы. То, что сплетается из множества паучьих тел, и есть сама Колесо Судьбы."
+    Text = "Они подражают повадкам хладопрядов, но у них нет нитей, за которые можно уцепиться. Бесхозные слуги, прислуживающие будущему, которое уже стёрто."
   },
   MonsterConfig_131425_MonsterName = {
-    Text = "Стая хладопрядов"
+    Text = "Стая пауков Бездны"
   },
   MonsterConfig_131426_Desc = {
     Text = "Они подражают повадкам хладопрядов, но у них нет нитей, за которые можно уцепиться. Бесхозные слуги, прислуживающие будущему, которое уже стёрто."
@@ -745,16 +745,16 @@ local Text_MonsterConfig = readonly({
     Text = "Стая пауков Бездны"
   },
   MonsterConfig_131429_Desc = {
-    Text = "Они подражают повадкам хладопрядов, но у них нет нитей, за которые можно уцепиться. Бесхозные слуги, прислуживающие будущему, которое уже стёрто."
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "Стая пауков Бездны"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "Скопление хладопрядов — частицы паутины судьбы. То, что сплетается из множества паучьих тел, и есть сама Колесо Судьбы."
   },
-  MonsterConfig_131430_MonsterName = {
+  MonsterConfig_131429_MonsterName = {
     Text = "Стая хладопрядов"
+  },
+  MonsterConfig_131430_Desc = {
+    Text = "Они подражают повадкам хладопрядов, но у них нет нитей, за которые можно уцепиться. Бесхозные слуги, прислуживающие будущему, которое уже стёрто."
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "Стая пауков Бездны"
   },
   MonsterConfig_131431_Desc = {
     Text = "Они подражают повадкам хладопрядов, но у них нет нитей, за которые можно уцепиться. Бесхозные слуги, прислуживающие будущему, которое уже стёрто."
@@ -1751,13 +1751,13 @@ local Text_MonsterConfig = readonly({
     Text = "\"Далёкие воспоминания\""
   },
   MonsterConfig_14091_Desc = {
-    Text = "Изменяющиеся сделали выбор этой оболочки, вечной и неизменной. Остерегайтесь их атак паразитирования."
+    Text = "Перевёртыши выбрали эту оболочку — древнюю и неизменную. Остерегайтесь их паразитических атак."
   },
   MonsterConfig_14091_MonsterName = {
     Text = "Морское существо"
   },
   MonsterConfig_14092_Desc = {
-    Text = "Мутанты сделали выбор в пользу этой оболочки, гибкой и крепкой. Остерегайтесь их атак паразитированием."
+    Text = "Перевёртыши выбрали эту оболочку — гибкую и прочную. Остерегайтесь их паразитических атак."
   },
   MonsterConfig_14092_MonsterName = {
     Text = "Морское существо"
@@ -2082,8 +2082,92 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "Охотничья стая Хати"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "«Гигантский червь-пожиратель»"
+  MonsterConfig_150109_Desc = {
+    Text = "Оно есть желание. Оно есть чревоугодие. Оно есть жадность.\nОно есть гора."
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "«Горный червь»"
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "Монстр-сосуд, разъедающий всё"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "Монстр-сосуд, разъедающий всё"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "временный текст"
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "Растительный монстр-эрозия B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "временный текст"
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "Растительный монстр-эрозия A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "временный текст"
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "Элитный растительный монстр-эрозия"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "временный текст"
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "Босс — растительный монстр-эрозия"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "временный текст"
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "Растительный монстр-эрозия A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "временный текст"
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "Растительный монстр-эрозия B"
+  },
+  MonsterConfig_153213_MonsterName = {
+    Text = "Нефрея"
+  },
+  MonsterConfig_153987_MonsterName = {
+    Text = "Временный текст-заполнитель"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "Временный текст-заполнитель"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "Временный текст-заполнитель"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "временный текст"
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "временный текст"
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "временный текст"
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "временный текст"
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "временный текст"
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "временный текст"
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "временный текст"
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "временный текст"
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "Временный текст-заполнитель"
   },
   MonsterConfig_20789_Desc = {
     Text = "Студент Мисаг, испещренный растворенной лавой, выглядит жутко."

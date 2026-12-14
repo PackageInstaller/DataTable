@@ -8,7 +8,7 @@ local MODULE_CONFIG = {
     jumpUrl = "CopyMainView",
     featureId = FeatureId.MainCopy,
     featureKey = 0,
-    title = LT.Text("MainCopyTitle")
+    title = LT.Text("GuideNote_ResExploration_MainCopy")
   },
   [2] = {
     jumpUrl = "DungeonsMainView",
@@ -30,9 +30,47 @@ local MODULE_CONFIG = {
     jumpUrl = "ActivityPermanentsPanel",
     featureId = FeatureId.Activity,
     featureKey = 0,
-    title = LT.Text("Resonance_Group_Name_Railway")
+    title = LT.Text("Resonance_Group_Name_Railway"),
+    activityTid = 129488,
+    seasonGameplayType = CommonDefine.SeasonGameplayType.ConsciousnessRailway
   }
 }
+
+function PermResDataUtils.IsModulePermanent(moduleKey)
+  local moduleCfg = MODULE_CONFIG[moduleKey]
+  if nil == moduleCfg or nil == moduleCfg.activityTid then
+    return true
+  end
+  local permanentList = DT.GetOriginalConstant("PermanentActivity") or {}
+  return table.contains(permanentList, moduleCfg.activityTid)
+end
+
+function PermResDataUtils.GetActivityLeftTimeStamp(activityTid)
+  local activityData = ActivityDataUtils.GetActivityData(activityTid)
+  local left = ActivityDataUtils.GetLeftTime(activityData)
+  if not left or left <= 0 then
+    return nil
+  end
+  return TimeUtils.GetServerTime() + left
+end
+
+function PermResDataUtils.GetModuleLeftTimeStamp(moduleKey)
+  local moduleCfg = MODULE_CONFIG[moduleKey]
+  if nil == moduleCfg then
+    return nil
+  end
+  if moduleCfg.seasonGameplayType then
+    local seasonId = SeasonRotationModel.Instance:GetSeasonId(moduleCfg.seasonGameplayType)
+    if not seasonId or 0 == seasonId then
+      return nil
+    end
+    return SeasonRotationCfgUtils.GetEndTime(seasonId, moduleCfg.seasonGameplayType)
+  end
+  if moduleCfg.activityTid then
+    return PermResDataUtils.GetActivityLeftTimeStamp(moduleCfg.activityTid)
+  end
+  return nil
+end
 
 function PermResDataUtils.GetSortedSummaryList()
   local cfgTable = DT.PermResSummary
@@ -47,6 +85,58 @@ function PermResDataUtils.GetSortedSummaryList()
     return (a.BaseSortID or 0) < (b.BaseSortID or 0)
   end)
   return list
+end
+
+local LIMITED_PLAY_ACTIVITY_SYSTEM_TYPES = {AwakerActivityShop = true, AwakerActivityLottery = true}
+
+function PermResDataUtils.GetDynamicActivityList()
+  local model = ActivityManager.Instance and ActivityManager.Instance.model or nil
+  local displayTidMap = model and model.displayTidMap or nil
+  if type(displayTidMap) ~= "table" then
+    return {}
+  end
+  local now = TimeUtils.GetServerTime()
+  local tidList = {}
+  for activityTid in pairs(displayTidMap) do
+    local actCfg = ActivityDataUtils.GetConfig(activityTid)
+    if actCfg and LIMITED_PLAY_ACTIVITY_SYSTEM_TYPES[actCfg.ActivitySystemType] then
+      local activityData = ActivityDataUtils.GetActivityData(activityTid)
+      if activityData then
+        local endTime = activityData.endTime or math.huge
+        if 0 == endTime or now < endTime then
+          tidList[#tidList + 1] = activityTid
+        end
+      end
+    end
+  end
+  
+  local function getSortEndTime(activityTid)
+    local activityData = ActivityDataUtils.GetActivityData(activityTid)
+    local endTime = activityData and activityData.endTime or 0
+    if not endTime or endTime <= 0 then
+      return math.huge
+    end
+    return endTime
+  end
+  
+  table.sort(tidList, function(tidA, tidB)
+    return getSortEndTime(tidA) < getSortEndTime(tidB)
+  end)
+  local list = {}
+  for _, activityTid in ipairs(tidList) do
+    list[#list + 1] = {
+      isActivity = true,
+      activityTid = activityTid,
+      title = ActivityDataUtils.GetActivityName(activityTid) or "",
+      image = ArtCollectionModel:GetPictureByActivity(activityTid) or ActivityDataUtils.GetTabImage(activityTid)
+    }
+  end
+  return list
+end
+
+function PermResDataUtils.IsActivityPermanentTid(activityTid)
+  local permanentList = DT.GetOriginalConstant("PermanentActivity") or {}
+  return table.contains(permanentList, activityTid)
 end
 
 function PermResDataUtils.GetSummaryConfig(configId)
@@ -82,8 +172,7 @@ function PermResDataUtils.GetModuleFeatureeText(moduleKey)
   if nil == moduleCfg then
     return ""
   end
-  do return PlayerDataUtils.GetFeatureLogicUnlockTips, moduleCfg.featureId end
-  return PlayerDataUtils.GetFeatureLogicUnlockTips, moduleCfg.featureId, moduleCfg.featureKey
+  return PlayerDataUtils.GetFeatureLogicUnlockTips(moduleCfg.featureId, moduleCfg.featureKey)
 end
 
 function PermResDataUtils.JumpToModule(moduleKey)
@@ -122,8 +211,7 @@ function PermResDataUtils.GetModuleProgressPercent(moduleKey)
   if total <= 0 then
     return 0
   end
-  do return math.floor end
-  return math.floor, current / total * 100
+  return math.floor(current / total * 100)
 end
 
 function PermResDataUtils.ParseDescWithProgress(configId)
@@ -168,6 +256,7 @@ function PermResDataUtils.ParseDescProgressItems(configId)
       local slotData = progressData[slotIndex] or {current = 0, total = 0}
       items[#items + 1] = {
         title = title or "",
+        slotIndex = slotIndex,
         current = slotData.current or 0,
         total = slotData.total or 0
       }
@@ -285,29 +374,38 @@ function PermResDataUtils._GetCareerLevelRewardGotProgress(careerLevelType)
   return current, total
 end
 
-function PermResDataUtils._CollectMainCopyStageBasicRewards(itemCountMap, stageCfg, stageData, includePerfectReward)
-  local firstTimeReward = stageCfg and stageCfg.FirstTimeReward or nil
-  if not stageData.firstRewardDraw then
-    for tid, num in table.iteraDouble(firstTimeReward or {}) do
-      if tid and num and tid > 0 and num > 0 then
-        itemCountMap[tid] = (itemCountMap[tid] or 0) + num
-      end
-    end
+function PermResDataUtils._CollectStageFirstRewards(itemCountMap, stageCfg, stageData)
+  if stageData.firstRewardDraw then
+    return
   end
-  local perfectReward = stageCfg and stageCfg.PerfectReward or nil
-  if includePerfectReward and (stageData.star or 0) < 3 then
-    for tid, num in table.iteraDouble(perfectReward or {}) do
-      if tid and num and tid > 0 and num > 0 then
-        itemCountMap[tid] = (itemCountMap[tid] or 0) + num
-      end
+  local firstTimeReward = stageCfg and stageCfg.FirstTimeReward or nil
+  for tid, num in table.iteraDouble(firstTimeReward or {}) do
+    if tid and num and tid > 0 and num > 0 then
+      itemCountMap[tid] = (itemCountMap[tid] or 0) + num
     end
   end
 end
 
-function PermResDataUtils._CollectMainCopyStageExtraRewards(itemCountMap, stageCfg, stageData)
-  if nil == stageCfg or nil == stageData then
+function PermResDataUtils._CollectStagePerfectRewards(itemCountMap, stageCfg, stageData)
+  if (stageData.star or 0) >= 3 then
     return
   end
+  local perfectReward = stageCfg and stageCfg.PerfectReward or nil
+  for tid, num in table.iteraDouble(perfectReward or {}) do
+    if tid and num and tid > 0 and num > 0 then
+      itemCountMap[tid] = (itemCountMap[tid] or 0) + num
+    end
+  end
+end
+
+function PermResDataUtils._CollectMainCopyStageBasicRewards(itemCountMap, stageCfg, stageData, includePerfectReward)
+  PermResDataUtils._CollectStageFirstRewards(itemCountMap, stageCfg, stageData)
+  if includePerfectReward then
+    PermResDataUtils._CollectStagePerfectRewards(itemCountMap, stageCfg, stageData)
+  end
+end
+
+function PermResDataUtils._CollectStageAchieveRewards(itemCountMap, stageCfg, stageData)
   for _, taskId in ipairs(stageCfg.LevelAchieve or {}) do
     local isTaskGot = stageData.achivement and stageData.achivement[taskId] == MainCopyAchieveState.IsGot
     if not isTaskGot then
@@ -319,14 +417,26 @@ function PermResDataUtils._CollectMainCopyStageExtraRewards(itemCountMap, stageC
       end
     end
   end
+end
+
+function PermResDataUtils._CollectStageHideRewards(itemCountMap, stageCfg, stageData)
   local hideAwardNodeList = MainCopyDataUtils.GetHideAwardNodeList(stageData.stageID)
-  if #hideAwardNodeList > 0 and 1 ~= stageData.hiddenAward then
-    for tid, num in pairs(stageCfg.HideRewards or {}) do
-      if tid and num and tid > 0 and num > 0 then
-        itemCountMap[tid] = (itemCountMap[tid] or 0) + num
-      end
+  if #hideAwardNodeList <= 0 or 1 == stageData.hiddenAward then
+    return
+  end
+  for tid, num in pairs(stageCfg.HideRewards or {}) do
+    if tid and num and tid > 0 and num > 0 then
+      itemCountMap[tid] = (itemCountMap[tid] or 0) + num
     end
   end
+end
+
+function PermResDataUtils._CollectMainCopyStageExtraRewards(itemCountMap, stageCfg, stageData)
+  if nil == stageCfg or nil == stageData then
+    return
+  end
+  PermResDataUtils._CollectStageAchieveRewards(itemCountMap, stageCfg, stageData)
+  PermResDataUtils._CollectStageHideRewards(itemCountMap, stageCfg, stageData)
 end
 
 function PermResDataUtils._CollectMainCopyGroupStarRewards(itemCountMap, groupID, stageGroupCfg, groupData)
@@ -351,31 +461,64 @@ function PermResDataUtils._CollectMainCopyGroupStarRewards(itemCountMap, groupID
   end
 end
 
+local mainCopyCfgStageListCache = {}
+local mainCopyGroupProgressCache = {}
+local mainCopyGroupRemainCache = {}
+
+local function _GetGroupStageVersion(groupID)
+  local versions = DataCenter.stageGroupVersions
+  return versions and versions[groupID] or 0
+end
+
+function PermResDataUtils.ResetAll()
+  table.clear(mainCopyGroupProgressCache)
+  table.clear(mainCopyGroupRemainCache)
+end
+
+local function _GetMainCopyCfgStages(groupID)
+  local list = mainCopyCfgStageListCache[groupID]
+  if not list then
+    list = CopyDataUtils.GetCfgStageList(groupID) or {}
+    mainCopyCfgStageListCache[groupID] = list
+  end
+  return list
+end
+
 function PermResDataUtils._CollectMainCopyRemainingRewards(itemCountMap)
   for groupID, stageGroupCfg in pairs(DT.StageGroup or {}) do
-    if CopyDataUtils.IsInDisplayTime(groupID) then
-      local slotIndex = PermResDataUtils._GetMainCopySlotByGroupCfg(stageGroupCfg)
-      if slotIndex then
-        local isMainLineStage = PermResDataUtils._IsMainLineStage(stageGroupCfg.Type)
-        local includePerfectReward = stageGroupCfg.Type ~= StageGroupType.Vindicate
-        for _, stageCfg in ipairs(CopyDataUtils.GetCfgStageList(groupID) or {}) do
-          if CopyDataUtils.CheckStageIsInOpenTime(stageCfg.ID) then
-            local stageData = MainCopyDataUtils.GetStageData(stageCfg.ID) or {
-              stageID = stageCfg.ID,
-              firstRewardDraw = false,
-              star = 0,
-              hiddenAward = 0
-            }
-            PermResDataUtils._CollectMainCopyStageBasicRewards(itemCountMap, stageCfg, stageData, includePerfectReward)
-            if isMainLineStage then
-              PermResDataUtils._CollectMainCopyStageExtraRewards(itemCountMap, stageCfg, stageData)
+    local slotIndex = PermResDataUtils._GetMainCopySlotByGroupCfg(stageGroupCfg)
+    if slotIndex and PermResDataUtils._IsPermResStageGroupVisible(groupID) then
+      local version = _GetGroupStageVersion(groupID)
+      local cached = mainCopyGroupRemainCache[groupID]
+      if not cached or cached.version ~= version then
+        do
+          local groupRemainMap = {}
+          local isMainLineStage = PermResDataUtils._IsMainLineStage(stageGroupCfg.Type)
+          local includePerfectReward = stageGroupCfg.Type ~= StageGroupType.Vindicate
+          for _, stageCfg in ipairs(_GetMainCopyCfgStages(groupID)) do
+            if CopyDataUtils.CheckStageIsInOpenTime(stageCfg.ID) then
+              local stageData = MainCopyDataUtils.GetStageData(stageCfg.ID) or {
+                stageID = stageCfg.ID,
+                firstRewardDraw = false,
+                star = 0,
+                hiddenAward = 0
+              }
+              PermResDataUtils._CollectMainCopyStageBasicRewards(groupRemainMap, stageCfg, stageData, includePerfectReward)
+              if isMainLineStage then
+                PermResDataUtils._CollectMainCopyStageExtraRewards(groupRemainMap, stageCfg, stageData)
+              end
             end
           end
+          if isMainLineStage then
+            local groupData = DataCenter.MainCopyData.allPlots and DataCenter.MainCopyData.allPlots[groupID] or nil
+            PermResDataUtils._CollectMainCopyGroupStarRewards(groupRemainMap, groupID, stageGroupCfg, groupData)
+          end
+          cached = {version = version, itemCountMap = groupRemainMap}
+          mainCopyGroupRemainCache[groupID] = cached
         end
-        if isMainLineStage then
-          local groupData = DataCenter.MainCopyData.allPlots and DataCenter.MainCopyData.allPlots[groupID] or nil
-          PermResDataUtils._CollectMainCopyGroupStarRewards(itemCountMap, groupID, stageGroupCfg, groupData)
-        end
+      end
+      for tid, num in pairs(cached.itemCountMap) do
+        itemCountMap[tid] = (itemCountMap[tid] or 0) + num
       end
     end
   end
@@ -521,6 +664,65 @@ function PermResDataUtils._AccumulateRemainingRewardsForModule(moduleKey, itemTi
   end
 end
 
+local GACHA_TICKET_TID_MAP = {
+  [CommonDefine.CurrencyType.ResidentSummonMoney] = true,
+  [CommonDefine.CurrencyType.SpecialSummonMoney] = true
+}
+local REMAIN_QUALITY_INNER_TID_RANK = {
+  Orange = {
+    [CommonDefine.CurrencyType.SeniorMoney] = 2,
+    [CommonDefine.CurrencyType.TopSkillMaterialShard] = 3,
+    [CommonDefine.CurrencyType.AwakerTalentMaterialHigh] = 4
+  },
+  Purple = {
+    [CommonDefine.CurrencyType.AwakerTalentMaterialLow] = 2,
+    [CommonDefine.CurrencyType.UniversalWeeklyShard] = 3
+  },
+  Blue = {
+    [CommonDefine.CurrencyType.JuniorMoney] = 4
+  }
+}
+
+local function _GetQualityInnerRank(itemTid)
+  local cfg = ItemDataUtils.GetItemConfig(itemTid)
+  if nil == cfg then
+    return nil
+  end
+  local rankMap = REMAIN_QUALITY_INNER_TID_RANK[cfg.Quality]
+  if nil == rankMap then
+    return nil
+  end
+  local rank = rankMap[itemTid]
+  if nil ~= rank then
+    return rank
+  end
+  local subType = cfg.SubType
+  if cfg.Quality == "Orange" then
+    if GACHA_TICKET_TID_MAP[itemTid] then
+      return 1
+    end
+  elseif cfg.Quality == "Purple" then
+    if cfg.Type == CommonDefine.ItemType.Weapon then
+      return 1
+    elseif "ExpMaterial" == subType then
+      return 4
+    elseif cfg.ItemTag == CommonDefine.ItemTagType.AscendMaterial then
+      return 5
+    elseif "SkillMaterial" == subType or "WeeklyMaterial" == subType then
+      return 6
+    end
+  elseif cfg.Quality == "Blue" then
+    if "ExpMaterial" == subType then
+      return 1
+    elseif cfg.ItemTag == CommonDefine.ItemTagType.AscendMaterial then
+      return 2
+    elseif "SkillMaterial" == subType or "WeeklyMaterial" == subType then
+      return 3
+    end
+  end
+  return nil
+end
+
 function PermResDataUtils._CompareRemainingRewardEntries(a, b)
   local cfgA = ItemDataUtils.GetItemConfig(a.itemTid)
   local cfgB = ItemDataUtils.GetItemConfig(b.itemTid)
@@ -537,6 +739,19 @@ function PermResDataUtils._CompareRemainingRewardEntries(a, b)
   local qualitySortB = ItemCfgUtils.GetItemQualitySort(b.itemTid) or 0
   if qualitySortA ~= qualitySortB then
     return qualitySortA > qualitySortB
+  end
+  local innerRankA = _GetQualityInnerRank(a.itemTid)
+  local innerRankB = _GetQualityInnerRank(b.itemTid)
+  if nil ~= innerRankA or nil ~= innerRankB then
+    if nil == innerRankA then
+      return false
+    end
+    if nil == innerRankB then
+      return true
+    end
+    if innerRankA ~= innerRankB then
+      return innerRankA < innerRankB
+    end
   end
   local typeA = cfgA.Type or 0
   local typeB = cfgB.Type or 0
@@ -577,8 +792,7 @@ end
 function PermResDataUtils.GetRemainingRewards(moduleKey)
   local itemTid2Count = {}
   PermResDataUtils._AccumulateRemainingRewardsForModule(moduleKey, itemTid2Count)
-  do return PermResDataUtils._RemainingRewardMapToSortedList end
-  return PermResDataUtils._RemainingRewardMapToSortedList, itemTid2Count, itemTid2Count
+  return PermResDataUtils._RemainingRewardMapToSortedList(itemTid2Count)
 end
 
 local SPECIAL_CURRENCY_TID = CommonDefine.CurrencyType.SeniorMoney or 0
@@ -597,36 +811,373 @@ function PermResDataUtils.GetRemainingSpecialCurrency(moduleKey)
   return totalCount
 end
 
+function PermResDataUtils.GetActivityRemainingRewards(activityTid)
+  local activityData = ActivityDataUtils.GetActivityData(activityTid)
+  if nil == activityData then
+    return {}
+  end
+  local itemTid2Count = {}
+  local taskList = ActivityDataUtils.GetTaskDataListFormActivityData(activityData)
+  PermResDataUtils._MergeNotDoneTaskRewardsByTaskList(itemTid2Count, taskList)
+  return PermResDataUtils._RemainingRewardMapToSortedList(itemTid2Count)
+end
+
+function PermResDataUtils.GetActivityRemainingSpecialCurrency(activityTid)
+  if SPECIAL_CURRENCY_TID <= 0 then
+    return 0
+  end
+  local totalCount = 0
+  for _, reward in ipairs(PermResDataUtils.GetActivityRemainingRewards(activityTid)) do
+    if reward.itemTid == SPECIAL_CURRENCY_TID then
+      totalCount = totalCount + (reward.count or 0)
+    end
+  end
+  return totalCount
+end
+
+function PermResDataUtils.GetActivityProgressPercent(activityTid)
+  local items = PermResDataUtils.GetActivityProgressItems(activityTid)
+  local current, total = 0, 0
+  for _, item in ipairs(items) do
+    current = current + (item.current or 0)
+    total = total + (item.total or 0)
+  end
+  if total <= 0 then
+    return 0
+  end
+  return math.floor(current / total * 100)
+end
+
+function PermResDataUtils.CollectActivityProgressStageGroupIds()
+  local stageGroupIdList = {}
+  for _, activityInfo in ipairs(PermResDataUtils.GetDynamicActivityList()) do
+    for _, groupId in ipairs(ActivityCfgUtils.GetStageGroupList(activityInfo.activityTid) or {}) do
+      stageGroupIdList[#stageGroupIdList + 1] = groupId
+    end
+  end
+  return stageGroupIdList
+end
+
+function PermResDataUtils.GetActivityMadnessStageInfo(activityTid)
+  local groupSet = {}
+  for _, groupId in ipairs(ActivityCfgUtils.GetStageGroupList(activityTid) or {}) do
+    groupSet[groupId] = true
+  end
+  local info = {
+    current = 0,
+    total = 0,
+    typeText = nil,
+    remainFirstRewards = {}
+  }
+  for stageId, stageCfg in pairs(DT.Stage or {}) do
+    local belongGroup = stageCfg and stageCfg.BelongGroup or nil
+    if belongGroup and groupSet[belongGroup] and (stageCfg.DailyChallengeMadnessDifficulty or 0) > 0 then
+      info.total = info.total + 1
+      if info.typeText == nil then
+        local groupCfg = DT.StageGroup[belongGroup]
+        info.typeText = groupCfg and groupCfg.TypeText or nil
+      end
+      local stageData = MainCopyDataUtils.GetStageData(stageId)
+      if stageData and stageData.firstRewardDraw then
+        info.current = info.current + 1
+      else
+        local reward = stageCfg.FirstTimeReward or {}
+        for i = 1, #reward - 1, 2 do
+          info.remainFirstRewards[reward[i]] = (info.remainFirstRewards[reward[i]] or 0) + (reward[i + 1] or 0)
+        end
+      end
+    end
+  end
+  return info
+end
+
+function PermResDataUtils._IsActivityCurrency(itemTid)
+  local cfg = ItemDataUtils.GetItemConfig(itemTid)
+  return nil ~= cfg and cfg.ItemTag == CommonDefine.ItemTagType.ActivityCurrency
+end
+
+function PermResDataUtils.GetActivityProgressItems(activityTid)
+  local items = {}
+  local madnessInfo = PermResDataUtils.GetActivityMadnessStageInfo(activityTid)
+  if madnessInfo.total > 0 and madnessInfo.typeText then
+    items[#items + 1] = {
+      title = LT.Text(madnessInfo.typeText) .. "·" .. LT.Text("SocialSystemMainLineMadness"),
+      current = madnessInfo.current,
+      total = madnessInfo.total,
+      jumpType = "madness"
+    }
+  end
+  local achievement = {
+    title = LT.Text("GuideNote_ResSummary_Achievement"),
+    current = 0,
+    total = 0,
+    jumpType = "achievement"
+  }
+  local activityData = ActivityDataUtils.GetActivityData(activityTid)
+  if activityData then
+    local taskList = ActivityDataUtils.GetTaskDataListFormActivityData(activityData)
+    achievement.total = #taskList
+    for _, taskData in ipairs(taskList) do
+      if taskData and taskData.state == TaskDone then
+        achievement.current = achievement.current + 1
+      end
+    end
+  end
+  items[#items + 1] = achievement
+  local shop = {
+    title = LT.Text("GuideNote_ResSummary_Shop"),
+    current = 0,
+    total = 0,
+    jumpType = "shop"
+  }
+  local lotteryList = ActivityDataUtils.GetLotteryList(activityTid)
+  if #lotteryList > 0 then
+    for _, lotteryTid in ipairs(lotteryList) do
+      local prizeDataGroup = ActivityDrawPrizeModel.Instance:GetPrizePoolDataByField("prizeDataGroup", lotteryTid)
+      if prizeDataGroup then
+        local perRound, gainedThisRound = 0, 0
+        for _, prizeData in pairs(prizeDataGroup) do
+          local limit = prizeData.limit or 0
+          if prizeData.type == CommonDefine.LotteryRewardType.Core and limit > 0 then
+            perRound = perRound + limit
+            gainedThisRound = gainedThisRound + math.max(0, limit - (prizeData.remain or limit))
+          end
+        end
+        local resetTimes = ActivityDrawPrizeModel.Instance:GetLotteryCfgByField("ResetTimes", lotteryTid) or 0
+        local resetTime = ActivityDrawPrizeModel.Instance:GetPrizePoolDataByField("resetTime", lotteryTid) or 0
+        shop.total = shop.total + perRound * (1 + resetTimes)
+        shop.current = shop.current + math.min(resetTime, resetTimes) * perRound + gainedThisRound
+      end
+    end
+    shop.jumpType = "lottery"
+  else
+    for _, shopTypeId in ipairs(ActivityDataUtils.GetShopList(activityTid)) do
+      local goodsList = MainShopDataUtils.GetShopGoodsList(shopTypeId) or {}
+      for _, goods in ipairs(goodsList) do
+        local shopCfg = goods and goods.tid and DT.Shop[goods.tid] or nil
+        local buyLimit = shopCfg and shopCfg.BuyLimit or 0
+        if buyLimit and buyLimit > 0 then
+          shop.total = shop.total + 1
+          if buyLimit <= (goods.buyCount or 0) then
+            shop.current = shop.current + 1
+          end
+        end
+      end
+    end
+  end
+  items[#items + 1] = shop
+  return items
+end
+
+function PermResDataUtils.GetActivityRemainingRewardsForSummary(activityTid)
+  local itemTid2Count = {}
+  local rewards = PermResDataUtils.GetActivityRemainingRewards(activityTid)
+  for _, reward in ipairs(rewards or {}) do
+    itemTid2Count[reward.itemTid] = (itemTid2Count[reward.itemTid] or 0) + (reward.count or 0)
+  end
+  local madnessInfo = PermResDataUtils.GetActivityMadnessStageInfo(activityTid)
+  for tid, count in pairs(madnessInfo.remainFirstRewards) do
+    itemTid2Count[tid] = (itemTid2Count[tid] or 0) + count
+  end
+  local infinityTidMap = {}
+  for _, shopTypeId in ipairs(ActivityDataUtils.GetShopList(activityTid)) do
+    local goodsList = MainShopDataUtils.GetShopGoodsList(shopTypeId) or {}
+    for _, goods in ipairs(goodsList) do
+      local shopCfg = goods and goods.tid and DT.Shop[goods.tid] or nil
+      local buyLimit = shopCfg and shopCfg.BuyLimit or 0
+      local itemTid = shopCfg and shopCfg.Item and shopCfg.Item[1] or 0
+      if 0 ~= itemTid then
+        if buyLimit and buyLimit > 0 then
+          local left = buyLimit - (goods.buyCount or 0)
+          local count = shopCfg.Item[2] or 0
+          if left > 0 and count > 0 then
+            itemTid2Count[itemTid] = (itemTid2Count[itemTid] or 0) + left * count
+          end
+        else
+          infinityTidMap[itemTid] = true
+        end
+      end
+    end
+  end
+  for _, lotteryTid in ipairs(ActivityDataUtils.GetLotteryList(activityTid) or {}) do
+    local resetTimes = ActivityDrawPrizeModel.Instance:GetLotteryCfgByField("ResetTimes", lotteryTid) or 0
+    local resetTime = ActivityDrawPrizeModel.Instance:GetPrizePoolDataByField("resetTime", lotteryTid) or 0
+    local remainingRounds = math.max(0, resetTimes - resetTime)
+    local prizeDataGroup = ActivityDrawPrizeModel.Instance:GetPrizePoolDataByField("prizeDataGroup", lotteryTid)
+    for _, prizeData in pairs(prizeDataGroup or {}) do
+      if prizeData.tid then
+        local limit = prizeData.limit or 0
+        if prizeData.type == CommonDefine.LotteryRewardType.Core and limit > 0 then
+          local remain = prizeData.remain or 0
+          local totalRemain = remain + limit * remainingRounds
+          local dropNum = prizeData.dropNum or 1
+          itemTid2Count[prizeData.tid] = (itemTid2Count[prizeData.tid] or 0) + totalRemain * dropNum
+        else
+          infinityTidMap[prizeData.tid] = true
+        end
+      end
+    end
+  end
+  for tid in pairs(itemTid2Count) do
+    if PermResDataUtils._IsActivityCurrency(tid) then
+      itemTid2Count[tid] = nil
+    end
+  end
+  for tid in pairs(infinityTidMap) do
+    if PermResDataUtils._IsActivityCurrency(tid) then
+      infinityTidMap[tid] = nil
+    end
+  end
+  local resultList = PermResDataUtils._RemainingRewardMapToSortedList(itemTid2Count)
+  local ItemType = CommonDefine.ItemType
+  local ItemSubType = CommonDefine.ItemSubType
+  local infinityList = {}
+  for itemTid in pairs(infinityTidMap) do
+    local isExcludeType = ItemType.KeeperSkill == ItemDataUtils.GetItemType(itemTid) or ItemType.AwakerItem == ItemDataUtils.GetItemType(itemTid) or ItemSubType.ResonanceParticle == ItemDataUtils.GetItemSubType(itemTid)
+    if not isExcludeType then
+      infinityList[#infinityList + 1] = {
+        itemTid = itemTid,
+        count = 1,
+        isInfinity = true
+      }
+    end
+  end
+  table.sort(infinityList, PermResDataUtils._CompareRemainingRewardEntries)
+  for _, entry in ipairs(infinityList) do
+    resultList[#resultList + 1] = entry
+  end
+  return resultList
+end
+
+local STAGE_REMAIN_TAG_ORDER = {
+  "First",
+  "Achieve",
+  "Perfect",
+  "Hide"
+}
+
+function PermResDataUtils._CalcStageRemainCurrencyByTag(stageCfg, stageData, isMainLineStage, includePerfectReward)
+  local tagRemainMap = {}
+  local tagUnclaimedMap = {}
+  local firstMap = {}
+  PermResDataUtils._CollectStageFirstRewards(firstMap, stageCfg, stageData)
+  tagRemainMap.First = firstMap[SPECIAL_CURRENCY_TID] or 0
+  tagUnclaimedMap.First = next(firstMap) ~= nil
+  if isMainLineStage then
+    local hideMap = {}
+    PermResDataUtils._CollectStageHideRewards(hideMap, stageCfg, stageData)
+    tagRemainMap.Hide = hideMap[SPECIAL_CURRENCY_TID] or 0
+    tagUnclaimedMap.Hide = next(hideMap) ~= nil
+  end
+  if includePerfectReward then
+    local perfectMap = {}
+    PermResDataUtils._CollectStagePerfectRewards(perfectMap, stageCfg, stageData)
+    tagRemainMap.Perfect = perfectMap[SPECIAL_CURRENCY_TID] or 0
+    tagUnclaimedMap.Perfect = next(perfectMap) ~= nil
+  end
+  if isMainLineStage then
+    local achieveMap = {}
+    PermResDataUtils._CollectStageAchieveRewards(achieveMap, stageCfg, stageData)
+    tagRemainMap.Achieve = achieveMap[SPECIAL_CURRENCY_TID] or 0
+    tagUnclaimedMap.Achieve = next(achieveMap) ~= nil
+  end
+  return tagRemainMap, tagUnclaimedMap
+end
+
+function PermResDataUtils._CalcGroupStarDropRemainingCurrency(groupID, stageGroupCfg, groupData)
+  local itemTid2Count = {}
+  PermResDataUtils._CollectMainCopyGroupStarRewards(itemTid2Count, groupID, stageGroupCfg, groupData)
+  return itemTid2Count[SPECIAL_CURRENCY_TID] or 0
+end
+
+function PermResDataUtils.GetMainCopyResExplorationData(slotIndex)
+  local groupMap = {}
+  local emptyGroupMap = {}
+  for groupID, groupCfg in pairs(DT.StageGroup or {}) do
+    if PermResDataUtils._GetMainCopySlotByGroupCfg(groupCfg) == slotIndex and PermResDataUtils._IsPermResStageGroupVisible(groupID) then
+      local isMainLineStage = PermResDataUtils._IsMainLineStage(groupCfg.Type)
+      local includePerfectReward = groupCfg.Type ~= StageGroupType.Vindicate
+      local groupData = DataCenter.MainCopyData.allPlots and DataCenter.MainCopyData.allPlots[groupID] or nil
+      local groupDataEntry = {
+        groupID = groupID,
+        sequence = groupCfg.Sequence or 0,
+        title = CopyDataUtils.GetStageGroupIndexName(groupID) or "",
+        remainCurrency = 0,
+        starDropRemainCurrency = 0,
+        stageList = {}
+      }
+      if isMainLineStage then
+        groupDataEntry.starDropRemainCurrency = PermResDataUtils._CalcGroupStarDropRemainingCurrency(groupID, groupCfg, groupData)
+        groupDataEntry.remainCurrency = groupDataEntry.remainCurrency + groupDataEntry.starDropRemainCurrency
+      end
+      for _, stageCfg in ipairs(CopyDataUtils.GetCfgStageList(groupID) or {}) do
+        if CopyDataUtils.CheckStageIsInOpenTime(stageCfg.ID) then
+          local stageData = MainCopyDataUtils.GetStageData(stageCfg.ID) or {
+            stageID = stageCfg.ID,
+            firstRewardDraw = false,
+            star = 0,
+            hiddenAward = 0
+          }
+          local tagRemainMap, tagUnclaimedMap = PermResDataUtils._CalcStageRemainCurrencyByTag(stageCfg, stageData, isMainLineStage, includePerfectReward)
+          local stageRemain = 0
+          for _, tagRemain in pairs(tagRemainMap) do
+            stageRemain = stageRemain + tagRemain
+          end
+          local hasUnclaimedTag = false
+          for _, unclaimed in pairs(tagUnclaimedMap) do
+            if unclaimed then
+              hasUnclaimedTag = true
+              break
+            end
+          end
+          if hasUnclaimedTag then
+            local tagList = {}
+            for _, tagType in ipairs(STAGE_REMAIN_TAG_ORDER) do
+              if tagUnclaimedMap[tagType] then
+                tagList[#tagList + 1] = tagType
+              end
+            end
+            groupDataEntry.remainCurrency = groupDataEntry.remainCurrency + stageRemain
+            groupDataEntry.stageList[#groupDataEntry.stageList + 1] = {
+              stageID = stageCfg.ID,
+              title = string.format("%s %s", LT.Text(stageCfg.NameNumber), LT.Text(stageCfg.Name)),
+              remainCurrency = stageRemain,
+              tagList = tagList
+            }
+          end
+        end
+      end
+      if #groupDataEntry.stageList > 0 or groupDataEntry.starDropRemainCurrency > 0 then
+        groupMap[#groupMap + 1] = groupDataEntry
+      else
+        emptyGroupMap[#emptyGroupMap + 1] = groupDataEntry
+      end
+    end
+  end
+  if 0 == #groupMap then
+    groupMap = emptyGroupMap
+  end
+  table.sort(groupMap, function(a, b)
+    if a.sequence ~= b.sequence then
+      return a.sequence < b.sequence
+    end
+    return a.groupID < b.groupID
+  end)
+  return groupMap
+end
+
 function PermResDataUtils.IsModuleFullyCollected(moduleKey)
   local current, total = PermResDataUtils.GetModuleTotalProgress(moduleKey)
   return total > 0 and total <= current
 end
 
 function PermResDataUtils._CalcStageGroupStarDropProgress(stageGroupID)
-  local cur, total = 0, 0
-  local stageGroupCfg = DT.StageGroup[stageGroupID]
-  if not stageGroupCfg or not stageGroupCfg.StageGroupDrop then
-    return cur, total
-  end
-  local dropList = stageGroupCfg.StageGroupDrop
-  local groupData = DataCenter.MainCopyData.allPlots[stageGroupID]
-  local starGainInfo = groupData and groupData.starGainInfo
-  for i = 1, #dropList, 2 do
-    local needStar = dropList[i]
-    local dropId = dropList[i + 1]
-    if needStar and dropId then
-      total = total + 1
-      if starGainInfo and starGainInfo[needStar] then
-        cur = cur + 1
-      end
-    end
-  end
-  return cur, total
+  return CopyDataUtils.GetStageGroupStarRewardProgress(stageGroupID)
 end
 
 function PermResDataUtils._CalcMainCopyStageGroupProgress(stageGroupID, includeLineExtra, includePerfectReward)
   local cur, total = 0, 0
-  local cfgStages = CopyDataUtils.GetCfgStageList(stageGroupID) or {}
+  local cfgStages = _GetMainCopyCfgStages(stageGroupID)
   for _, stageCfg in ipairs(cfgStages) do
     if not CopyDataUtils.CheckStageIsInOpenTime(stageCfg.ID) then
     else
@@ -667,21 +1218,105 @@ function PermResDataUtils._CalcMainCopyStageGroupProgress(stageGroupID, includeL
   return cur, total
 end
 
+local HARD_OR_CRAZY_STAGE_GROUP_TYPE = {
+  [StageGroupType.MainCopyHard] = true,
+  [StageGroupType.MainCopyCrazy] = true,
+  [StageGroupType.LargeSubplotHard] = true,
+  [StageGroupType.LargeSubplotCrazy] = true,
+  [StageGroupType.SmallSubplotHard] = true,
+  [StageGroupType.SmallSubplotCrazy] = true,
+  [StageGroupType.SpecialSubplotHard] = true,
+  [StageGroupType.SpecialSubplotCrazy] = true,
+  [StageGroupType.LinkageActivityHard] = true,
+  [StageGroupType.LinkageActivityCrazy] = true
+}
+
+function PermResDataUtils._IsHardOrCrazyStageGroupType(groupType)
+  return true == HARD_OR_CRAZY_STAGE_GROUP_TYPE[groupType]
+end
+
+function PermResDataUtils._GetRelatedNormalStageGroupId(groupID)
+  local subplotMap = CopyDataUtils.GetSubplotDifficult2IdMap(groupID)
+  if subplotMap then
+    local normalId = subplotMap[CommonDefine.StageGroupHardModeIndex.Normal]
+    if normalId then
+      return normalId
+    end
+  end
+  if CopyDataUtils.GetMainCopyNormalGroupId then
+    local mainNormalId = CopyDataUtils.GetMainCopyNormalGroupId(groupID)
+    if mainNormalId then
+      return mainNormalId
+    end
+  end
+  return nil
+end
+
+function PermResDataUtils._IsPermResStageGroupVisible(groupID)
+  if not groupID or not CopyDataUtils.IsInDisplayTime(groupID) then
+    return false
+  end
+  if CopyDataUtils.HasStageGroupStageList(groupID) then
+    return true
+  end
+  local groupCfg = DT.StageGroup and DT.StageGroup[groupID]
+  if not groupCfg then
+    return false
+  end
+  if groupCfg.StageDisplayDate and groupCfg.StageDisplayDate > 0 then
+    return true
+  end
+  local normalGroupId = PermResDataUtils._GetRelatedNormalStageGroupId(groupID)
+  if normalGroupId and normalGroupId ~= groupID then
+    return CopyDataUtils.IsInDisplayTime(normalGroupId) == true
+  end
+  if PermResDataUtils._IsHardOrCrazyStageGroupType(groupCfg.Type) then
+    return false
+  end
+  return true
+end
+
+function PermResDataUtils.CollectMainCopyProgressStageGroupIds()
+  local stageGroupIdList = {}
+  for groupID, groupCfg in pairs(DT.StageGroup or {}) do
+    if PermResDataUtils._GetMainCopySlotByGroupCfg(groupCfg) and PermResDataUtils._IsPermResStageGroupVisible(groupID) then
+      stageGroupIdList[#stageGroupIdList + 1] = groupID
+    end
+  end
+  return stageGroupIdList
+end
+
+function PermResDataUtils.IsMainCopyProgressStageGroup(stageGroupId)
+  local groupCfg = DT.StageGroup and DT.StageGroup[stageGroupId]
+  if not groupCfg then
+    return false
+  end
+  return PermResDataUtils._GetMainCopySlotByGroupCfg(groupCfg) ~= nil
+end
+
 function PermResDataUtils._GetCopyProgressData()
   local result = {}
   for slotIndex = 1, 13 do
     result[slotIndex] = {current = 0, total = 0}
   end
   for groupID, groupCfg in pairs(DT.StageGroup or {}) do
-    if CopyDataUtils.IsInDisplayTime(groupID) then
-      local slotIndex = PermResDataUtils._GetMainCopySlotByGroupCfg(groupCfg)
-      if slotIndex then
+    local slotIndex = PermResDataUtils._GetMainCopySlotByGroupCfg(groupCfg)
+    if slotIndex and PermResDataUtils._IsPermResStageGroupVisible(groupID) then
+      local version = _GetGroupStageVersion(groupID)
+      local cached = mainCopyGroupProgressCache[groupID]
+      if not cached or cached.version ~= version then
         local includeLineExtra = PermResDataUtils._IsMainLineStage(groupCfg.Type)
         local includePerfectReward = groupCfg.Type ~= StageGroupType.Vindicate
         local gCur, gTotal = PermResDataUtils._CalcMainCopyStageGroupProgress(groupID, includeLineExtra, includePerfectReward)
-        result[slotIndex].current = result[slotIndex].current + gCur
-        result[slotIndex].total = result[slotIndex].total + gTotal
+        cached = {
+          version = version,
+          current = gCur,
+          total = gTotal
+        }
+        mainCopyGroupProgressCache[groupID] = cached
       end
+      result[slotIndex].current = result[slotIndex].current + cached.current
+      result[slotIndex].total = result[slotIndex].total + cached.total
     end
   end
   return result
@@ -815,8 +1450,7 @@ local MODULE_PROGRESS_GETTERS = {
 function PermResDataUtils.GetModuleProgressData(moduleKey)
   local fn = MODULE_PROGRESS_GETTERS[moduleKey]
   if fn then
-    do return end
-    return fn
+    return fn()
   end
   return {}
 end

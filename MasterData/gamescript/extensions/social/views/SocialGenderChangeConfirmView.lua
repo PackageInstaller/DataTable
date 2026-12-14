@@ -106,8 +106,7 @@ function SocialGenderChangeConfirmView:_CheckIsFreeChange()
 end
 
 function SocialGenderChangeConfirmView:_GetCostInfo()
-  do return table.unpack, DT.GetOriginalConstant("ChangeGenderConsume") end
-  return table.unpack, DT.GetOriginalConstant("ChangeGenderConsume")
+  return table.unpack(DT.GetOriginalConstant("ChangeGenderConsume"))
 end
 
 function SocialGenderChangeConfirmView:_CheckCurrencyEnough()

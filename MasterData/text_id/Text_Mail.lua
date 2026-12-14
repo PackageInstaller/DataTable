@@ -256,8 +256,8 @@ Pelanggan setia yang terhormat,
   Mail_122575_Sender = {Text = "Daffodil"},
   Mail_123134_Desc = {
     Text = [[
-Kepada Penjaga yang terhormat: 
-        Dalam pembaruan V2.4.0, terdapat masalah dalam mendapatkan hadiah 3 bintang untuk tantangan "Selamat Tinggal Tanpa Pulang" dan "Selamat Tinggal, Tanpa Pulang" di "Dimensi Mimpi yang Berbeda". Berdasarkan penyelidikan dan catatan penyelesaian tantangan Anda sebelumnya, kami akan mengirimkan secara sekaligus hadiah yang sebelumnya tidak dapat Anda ambil. Harap periksa.]]
+Penjaga yang terhormat:
+        Dalam pembaruan V2.4.0, kami telah memperbaiki masalah abnormalitas perolehan hadiah tantangan bintang 3 pada "Selamat tinggal, Neverland" dan "Selamat tinggal, Neverland" di "Lanskap mimpi". Berdasarkan catatan penyelidikan dan Menyelesaikan tahap Anda sebelumnya, kami akan mengirimkan sekaligus isi hadiah yang sebelumnya belum sempat diambil. Silakan periksa.]]
   },
   Mail_123134_Name = {
     Text = "V2.4.0 Kompensasi Hadiah Lanskap Mimpi"
@@ -361,15 +361,6 @@ Tanpa sadar, ini sudah menjadi ulang tahunku yang ketiga yang aku habiskan di My
     Text = "Katakanlah, siapa yang kamu ingin mati?"
   },
   Mail_123644_Sender = {Text = "Helot"},
-  Mail_124059_Desc = {
-    Text = "Kepada Penjaga yang terhormat:\n Acara \"Pengorbanan jurang·Replikasi\" telah berakhir. Saat ini, sisa \"Air mata pengorbanan\", \"Darah pengorbanan\", dan \"Sum-sum pengorbanan\" milik Penjaga akan dikonversi dengan rasio setiap item menjadi \"Rose Scrip\"× 40. Harap Penjaga memeriksa penerimaannya."
-  },
-  Mail_124059_Name = {
-    Text = "Pengorbanan Jurang: Mata Uang Daur Ulang"
-  },
-  Mail_124059_Sender = {
-    Text = "Dewan Sekolah Mythag"
-  },
   Mail_124290_Desc = {
     Text = [[
 Penjaga:
@@ -402,15 +393,15 @@ Malam ini di aula klub Sang Pelukis, juga akan dipamerkan karya-karya tangan yan
     Text = [[
 Penjaga: 
 
-Sylvia memberi tahu saya, terkadang mengungkapkan kebutuhan kita kepada hubungan dekat dapat membantu meredakan ketakutan yang terus-menerus mengikuti saya. Saya tidak yakin apakah itu berhasil, tetapi tidak diragukan lagi, hari ini adalah waktu yang baik. 
-Apakah kamu mau mengabulkan satu permintaan saya? Saya bisa memberikan semua ransum laboratorium hari ini kepadamu. 
-Tidak, bukan sekantong biji kopi. 
-Meskipun kegelapan yang menakutkan itu telah mengambil hampir semua hubungan dekat saya dan terus-menerus menakut-nakuti saya, namun kamu telah mengatasinya. 
-Kamu membuat kami hidup dengan aman di Mythag, atau setidaknya sampai sekarang kami masih hidup dengan aman di Mythag. 
-Saatnya untuk melepaskan ketergantungan kafein yang tidak sehat, Penjaga. Apakah kamu bisa meluangkan sedikit waktu sore ini? 
-Jika kamu ada di sampingku, mungkin aku bisa mengumpulkan keberanian untuk beristirahat sejenak di tempat dengan cahaya yang tidak terlalu terang, meskipun hanya sebentar. 
+Sylvia memberitahuku bahwa sesekali mengungkapkan kebutuhan diri kepada orang terdekat dapat membantu meredakan Ketakutan yang membuntutiku setiap saat. Aku tidak yakin apakah ini akan berhasil, tetapi tidak diragukan lagi, hari ini adalah saat yang tepat.
+Apakah kamu bersedia mengabulkan satu permohonanku? Aku bisa memberikan seluruh jatah laboratoriumku hari ini untukmu.
+Tidak, ini bukan tentang sebungkus biji kopi.
+Meski warna hitam yang horor itu telah merenggut hampir semua orang terdekatku dan menakut-nakutiku bagaikan bayangan, kamu telah berhasil mengalahkannya.
+Kamu membuat kami hidup aman di Mythag, atau setidaknya hingga saat ini masih aman hidup di Mythag.
+Sudah saatnya melepaskan diri dari ketergantungan kafein yang tidak sehat, Penjaga. Bisakah kamu meluangkan sedikit waktu sore ini?
+Jika kamu ada di sisiku, mungkin aku bisa memberanikan diri untuk Istirahat sejenak di tempat yang pencahayaannya kurang cukup, walau hanya sebentar saja.
 
-Sangat ingin mengingat bagaimana rasanya tidur dengan tenang, Winkle]]
+Winkle yang sangat ingin mengingat kembali seperti apa rasanya tertidur lelap dengan tenang]]
   },
   Mail_124292_Name = {
     Text = "Keinginan…"
@@ -853,7 +844,7 @@ Nymphaea]]
     Text = "Hanna Peaslee"
   },
   Mail_124794_Desc = {
-    Text = "Utusan Pucat: \n\n Malam Berembun Perak akan segera tiba, izinkan saya untuk mengungkapkan berkah yang paling tulus kepada Anda di sini. \n\n Saat terakhir saya mengunjungi Rumah Penampungan Miskin Lilyan untuk menjenguk anak-anak, beberapa anak diam-diam bertanya kepada saya, \"Apakah utusan Dongzhe benar-benar ada?\". \n Saya penasaran mengapa anak-anak ini memiliki pemikiran seperti itu, jika saya tidak salah ingat, tahun lalu setiap anak seharusnya menerima hadiah dari \"utusan Dongzhe\". \n Namun, anak-anak itu berkata kepada saya—\"Saya melihat pria tampan itu menyerahkan hadiah kepada Kepala Rumah Sakit Diana, dia terlihat tidak seperti utusan Dongzhe sama sekali!\". \n Sepertinya Yang Mulia Lorde telah memberikan hadiah kepada rumah penampungan, dan tanpa sengaja terlihat oleh anak-anak, sehingga menimbulkan sedikit keraguan ini. \n\n Oleh karena itu, malam Berembun Perak tahun ini, saya telah menyiapkan dua set kostum utusan Dongzhe yang sangat tradisional, dan ingin mengundang Anda, Utusan Pucat, untuk berpura-pura menjadi utusan Dongzhe bersama saya, memberikan hadiah kepada anak-anak ini. \n Saya yakin pasti ada anak yang diam-diam membuka mata pada malam hari, mencatat sosok kami yang berpakaian merah, dan kemudian dengan gembira memberi tahu semua orang pada Festival Penyeberangan Musim Dingin—\"Saya melihat utusan Dongzhe!\". \n Saya juga telah menyiapkan sebuah hadiah khusus untuk Anda, semoga Anda menyukainya. \n Selamat Festival Penyeberangan Musim Dingin. \n\n Salvador"
+    Text = "Utusan Pucat:\n\nEmbun perak akan segera tiba, izinkan aku menyampaikan Blessing paling tulus kepadamu terlebih dahulu di sini.\n\nTerakhir kali aku mengunjungi anak-anak di Rumah Miskin Lilian, beberapa anak diam-diam bertanya padaku, \"Apakah Utusan Musim Dingin benar-benar ada?\"\nAku sangat penasaran mengapa anak-anak ini berpikir demikian. Seingatku, tahun lalu setiap anak seharusnya telah menerima Hadiah dari \"Utusan Musim Dingin\".\nTernyata anak-anak memberitahuku—\"Aku melihat pria tampan itu memberikan Hadiah kepada Kepala Asrama Diana, dia sama sekali tidak mirip dengan Utusan Musim Dingin!\".\nPikirku pastilah saat Yang Mulia Lorde memberikan Hadiah untuk Rumah Penampungan Miskin, beliau tidak sengaja Temuan oleh anak-anak, sehingga memicu sedikit keraguan ini.\n\nOleh karena itu, pada Malam Berembun Perak tahun ini, aku telah menyiapkan dua set kostum Utusan Musim Dingin yang sangat tradisional. Aku ingin mengundangmu, Utusan Pucat, untuk memerankan Utusan Musim Dingin bersamaku dan mengantarkan Hadiah kepada anak-anak ini.\nAku yakin pasti ada anak yang diam-diam membuka kedua Mata di malam hari, mengingat wujud kita yang berpakaian merah dan bertopi merah, lalu berseru riang kepada semua orang di Festival Penyeberangan Musim Dingin—\"Aku melihat Utusan Musim Dingin!\".\nDi saat yang sama, aku juga telah menyiapkan sebuah Hadiah khusus untukmu, semoga kamu menyukainya.\nSelamat Festival Penyeberangan Musim Dingin.\n\nSalvador"
   },
   Mail_124794_Name = {
     Text = "Utusan Musim Dingin"
@@ -911,16 +902,16 @@ Clementine]]
   Mail_126935_Sender = {Text = "Goliath"},
   Mail_126936_Desc = {
     Text = [[
-Kepada Penjaga yang terhormat: 
+Penjaga yang terhormat:
 
-Halo. Untuk memberikan pelayanan yang lebih baik kepada siswa dan guru Mythag, Erica telah melakukan pemeliharaan dan peningkatan secara mandiri beberapa hari yang lalu, dan Anda beruntung terpilih sebagai kandidat untuk mengevaluasi hasil peningkatan ini. Penilaian ini akan dilakukan secara offline, dan Anda diminta untuk memberikan penilaian fungsi terhadap modul emosi nomor LY-S-761 yang terbaru yang dipasang pada automaton Erica. Uji coba ini diperkirakan akan memakan waktu 90 menit, harap Anda merencanakan sebelumnya untuk menghindari bentrokan jadwal. 
-Berikut adalah konten penilaian ini: 
-1. Silakan lakukan percakapan terbuka yang mendalam dengan Erica selama minimal 15 menit, dengan topik seputar "ulang tahun", untuk mengevaluasi pemahaman Erica tentang rentang dan kedalaman emosi tertentu. 
-2. Silakan simulasi interaksi dengan Erica dalam skenario "memberikan hadiah ulang tahun", untuk mengevaluasi akurasi, fleksibilitas, dan kenyamanan respon pengenalan emosi dan empatinya. 
-3. Di pertengahan hingga akhir penilaian, secara sengaja sebutkan detail pribadi yang dibahas Erica dalam percakapan sebelumnya (seperti sikap dan pemahamannya tentang ulang tahun), untuk mengevaluasi apakah kemampuan memori interaksi jangka panjang dan asosiasinya berjalan dengan normal. 
+Halo. Demi melayani para pengajar dan siswa Mythag dengan lebih baik, Erica melakukan pemeliharaan dan peningkatan sendiri beberapa hari lalu. Anda beruntung terpilih untuk mengevaluasi hasil peningkatan ini. Evaluasi ini dilakukan secara langsung. Anda perlu menilai fungsi modul emosi bernomor LY-S-761, yang baru saja dipasang pada automaton Erica. Tes ini diperkirakan akan memakan waktu 90 menit. Mohon atur jadwal Anda terlebih dahulu agar tidak berbenturan dengan agenda lain.
+Berikut hal-hal yang akan dievaluasi dalam tes ini:
+1. Silakan mengobrol secara terbuka dan mendalam dengan Erica selama setidaknya 15 menit, dengan topik seputar "ulang tahun", untuk mengevaluasi cakupan dan kedalaman pemahaman Erica terhadap emosi tertentu.
+2. Silakan berinteraksi dengan Erica dalam simulasi skenario "memberikan hadiah ulang tahun" untuk mengevaluasi akurasi, fleksibilitas, dan kenyamanan pengenalan emosi serta tanggapan empatinya.
+3. Pada bagian tengah hingga akhir evaluasi, sengaja singgung detail pribadi yang pernah dibahas Erica dalam percakapan sebelumnya (misalnya sikapnya terhadap ulang tahun, pemahamannya tentang ulang tahun, dan sebagainya), untuk mengevaluasi apakah memori interaksi jangka panjang dan kemampuan mengaitkannya berfungsi dengan normal.
 
-Setelah penilaian di atas selesai, silakan katakan kepada Erica "Erica, selamat ulang tahun" untuk mengakhiri penilaian, automaton akan secara otomatis masuk ke mode unggah data. 
-Terima kasih atas partisipasi Anda, setelah menyelesaikan penilaian, Erica akan memberikan hadiah kecil yang istimewa. Mohon dukungan Anda di masa depan, asisten setia Anda, Erica, akan selalu menemani Anda. 
+Setelah evaluasi di atas selesai, silakan ucapkan "Erica, selamat ulang tahun" kepada Erica untuk mengakhiri tes. Automaton akan secara otomatis memasuki mode pengunggahan data.
+Terima kasih atas partisipasi Anda. Setelah evaluasi selesai, Erica akan memberikan hadiah kecil khusus. Kami juga berharap Anda terus mendukung kami di masa mendatang. Erica, asisten Anda yang paling perhatian, akan selalu menemani Anda.
 
 Erica]]
   },
@@ -943,18 +934,7 @@ Lotan]]
   },
   Mail_126937_Sender = {Text = "Lotan"},
   Mail_126938_Desc = {
-    Text = [[
-Tuan yang paling paling paling tercinta: 
-
- Apakah Anda sudah mendengar? Hari ini akan ada pesta dansa super mewah di rumah walikota, semua pria dan wanita terhormat merasa terhormat bisa menghadiri pesta ini. 
- Tentu saja, sebagai pelayan, Karen tidak memiliki hak untuk menghadiri. Tetapi Anda, Penjaga Mythag, Tuan saya yang tercinta dan paling tercinta, Anda layak mendapatkan segala hal yang indah di dunia ini, tentu saja juga layak untuk pesta ini. 
- Jadi, Karen sudah menerima undangan atas nama Anda, dan dengan penuh perhatian telah memanggil kereta, menyiapkan segalanya, dan pada saatnya Anda hanya perlu pergi ke rumah walikota bersama Karen. 
- Karen akan mengenakan pakaian terindahnya, mengenakan perhiasan yang paling berkilau, menunjukkan kepada semua orang betapa hebatnya pelayan serba bisa, untuk membanggakan Anda! 
- Ah, ketika Anda membaca surat ini, saya seharusnya sudah menunggu di depan pintu Anda, kereta yang mengantar pakaian baru dan pelayan yang membawa perhiasan juga sudah siap, satu-satunya masalah kecil adalah, layanan ini belum dibayar... 
- Tapi Tuan saya yang paling baik dan tercinta tidak akan terganggu oleh hal-hal kecil ini, kan? Walikota masih menunggu kita~ 
-
- Pelayan Anda yang paling lucu dan paling bersinar 
- Karen]]
+    Text = "Tuanku yang paling, paling, paling terkasih:\n\nApakah Anda sudah mendengarnya? Hari ini sebuah pesta dansa super mewah akan diadakan di Rumah mewah walikota, semua pria dan wanita terhormat merasa bangga bisa menghadiri pesta dansa ini.\nTentu saja, sebagai pelayan, Karen tidak memiliki kualifikasi untuk hadir. Namun Anda, Penjaga Mythag, Tuanku yang terkasih dan paling terkasih, Anda layak mendapatkan segala hal indah di dunia ini, dan tentu saja layak menghadiri pesta dansa ini juga.\nOleh karena itu, Karen sudah menerima Undangan atas nama Anda, dan dengan penuh perhatian telah memesankan kereta kuda untuk Anda, mengurus segalanya. Nanti Anda hanya perlu pergi ke Rumah walikota bersama Karen~\nKaren akan mengenakan pakaian tercantik Karen, memakai perhiasan paling berkilau Karen, agar semua orang melihat kehebatan pelayan serbabisa ini, mengangkat Wajah Anda dan membuat Anda bersinar!\nAh, saat Anda melihat surat ini, Karen seharusnya sudah Menunggu di luar pintu Anda. Kereta-kereta kuda itu, pelayan yang mengantarkan pakaian baru dan perhiasan, semuanya sudah bersiap di tempat. Satu-satunya masalah kecil adalah... layanan-layanan ini belum dibayar……\nNamun Tuanku yang paling baik hati dan menggemaskan pasti tidak akan dipusingkan oleh hal-hal kecil seperti ini, kan? Walikota masih Menunggu kita lho~\n\nPelayan Anda yang paling menggemaskan dan paling bersinar,\nKaren"
   },
   Mail_126938_Name = {
     Text = "Pesta Dansa Mewah"
@@ -968,25 +948,14 @@ Tuan yang paling paling paling tercinta:
   },
   Mail_126940_Sender = {Text = "Aurita"},
   Mail_126941_Desc = {
-    Text = [[
-Penjaga:  
-
-Terima kasih telah menemani saya berjalan di tepi laut pagi ini, suara ombak yang memecah, langit berbintang yang cerah, semuanya membuat saya merasa tenang, dan juga mengingatkan saya pada... sesuatu yang terjadi sangat lama yang lalu. 
-Saat itu, para marinir dilarang berbicara dengan saya, jadi sebagian besar waktu, saya hanya bisa menatap permukaan laut yang terus berubah, dan burung laut yang berputar di udara. Para marinir melihat cara burung-burung itu terbang, secara tidak sadar akan mengajukan permohonan kepada saya. 
-Kadang-kadang, mereka ingin menjadi burung, terbang kembali ke rumah, terbang kembali ke sisi orang yang mereka cintai; kadang-kadang, mereka ingin perjalanan ini segera berakhir, menukar barang-barang di kapal dengan kekayaan yang melimpah; kadang-kadang, mereka juga berdoa untuk menemukan cinta yang romantis, atau bertemu dengan sirene legendaris... 
-Namun, tidak peduli seberapa rumit keinginan itu, saat malam tiba, semuanya akan menyatu, menjadi kerinduan untuk tidur nyenyak. Pada saat itu, saya akan menjawab doa mereka, membuat angin laut tenang, dan air laut lembut. 
-Jadi, jika Penjaga juga sulit tidur, jangan lagi berjalan sendirian di tepi laut di pagi hari, tetapi datanglah untuk mencariku. 
-Saya ingin berbagi bebanmu, menjadi seseorang yang berguna, dan melindungi tidur nyenyakmu adalah hal yang bisa saya lakukan saat ini. 
-Ini juga... adalah "keinginan" yang saya ucapkan pada hari istimewa ini. 
-
-Celeste]]
+    Text = "Penjaga:  \n\nTerima kasih telah menemaniku berjalan-jalan di tepi laut dini hari tadi. Deburan air laut dan langit berbintang yang terang benderang itu membuat hatiku merasa tenang, dan juga mengingatkanku pada… hal-hal di masa yang sangat lama berlalu.\nSaat itu, Para marinir dilarang berbicara denganku, jadi sebagian besar waktuku hanya bisa kuhabiskan memandang permukaan laut yang terus berubah dan burung-burung laut yang berputar-putar di angkasa. Melihat burung laut yang terbang bebas itu, para pelaut secara tak sadar memanjatkan permohonan kepadaku.\nKadang-kadang, mereka ingin berubah menjadi burung, terbang kembali ke kampung halaman, ke sisi orang yang mereka cintai; kadang-kadang, mereka ingin pelayaran lekas usai, menukar muatan di kapal dengan kekayaan yang melimpah; kadang-kadang, mereka juga berdoa agar dipertemukan dengan cinta yang romantis, atau berjumpa dengan putri duyung legendaris…\nNamun betapa pun beragamnya keinginan-keinginan itu, ketika larut malam tiba, semuanya akan menyatu, terwujud menjadi kerinduan akan tidur yang lelap. Di saat-saat itulah, aku akan menjawab permohonan mereka, membuat angin laut menjadi tenang dan air laut menjadi lembut.\nJadi, jika Anda, Penjaga, juga sulit terlelap, tolong jangan lagi berjalan sendirian di tepi laut saat dini hari, melainkan datanglah mencariku.\nAku ingin ikut memikul beban Anda, menjadi orang yang berguna, dan melindungimu agar bisa tidur lelap adalah hal yang dapat kulakukan saat ini.\nIni juga merupakan… \"keinginan\" yang kupanjatkan di hari yang istimewa ini.\n\nCeleste"
   },
   Mail_126941_Name = {
     Text = "Selamat tidur"
   },
   Mail_126941_Sender = {Text = "Celeste"},
   Mail_126942_Desc = {
-    Text = "Menerima berkah nasib, Penjaga Universitas Mythag, Tuan yang bijaksana dan penuh kasih: \n\n Selamat sejahtera! \n Saat menulis surat ini, saya terus ragu, tetapi kejujuran juga merupakan salah satu kebajikan seorang ksatria. Sebagai ksatria tuanku, saya harus memberikan seluruh kesetiaan saya kepada Anda, tanpa ada yang disembunyikan, sehingga saya juga harus berkata jujur kepada Anda — \n Pada hari ulang tahun ini, Tuan, saya meminta Anda untuk datang ke kamar saya dan membacakan dongeng sebelum tidur untuk saya. \n Tolong izinkan saya... bersandar di samping Tuan, dan tertidur dalam cerita-cerita indah dan penuh mimpi yang Anda ceritakan. \n Sebenarnya, ini adalah salah satu harapan saya di masa kecil. Tetapi pelatihan ksatria tidak memberi ruang untuk bersantai, dan saya juga sudah melewati usia untuk mendengarkan cerita, jadi saya telah menyimpannya di dalam hati dan tidak pernah mengungkapkannya. Namun Anda... Tuan, Anda berbeda, saya tidak ingin menyembunyikan apa pun dari Anda... \n Jika Tuan merasa tidak nyaman, mohon beri tahu saya. Mulai sekarang saya tidak akan lagi mengajukan permintaan yang berlebihan seperti ini dan akan berlatih dengan lebih giat. \n Menunggu balasan Anda. \n\n Ogier"
+    Text = "Atas rahmat agung nasib, Penjaga Universitas mythag, Tuanku yang bijak dan berbelas kasih:\n\nSalam sejahtera!\nSaat menulis surat ini, aku terus ragu-ragu, namun kejujuran juga merupakan salah satu kebajikan seorang ksatria. Sebagai ksatria Tuanku, aku harus mempersembahkan segenap kesetiaan kepadamu tanpa rahasia apa pun, oleh karena itu aku juga harus berkata jujur padamu—\nPada hari ulang tahun ini, Tuanku, aku memohon agar Anda datang ke kamar milikku, dan membacakan cerita pengantar tidur untukku.\nIzinkan aku… bersandar di sisi Tuanku, dan terlelap dalam kisah-kisah indah nan penuh mimpi yang Anda tuturkan.\nSebenarnya, ini pernah menjadi salah satu harapanku di masa kanak-kanak. Namun pelatihan ksatria tidak mengizinkan adanya kemalasan sedetik pun, dan usiaku juga sudah lama melewati masa-masa mendengarkan dongeng. Karena itu, aku selalu memendamnya di dalam hati dan tak pernah mengungkapkannya. Tetapi Anda… Tuanku, Anda berbeda, aku tidak ingin menyembunyikan apa pun dari Anda…\nJika Tuanku merasa ini tidak pantas, tolong beri tahu aku juga. Sejak saat itu, aku tidak akan lagi mengajukan permintaan berlebihan seperti ini, dan akan berlatih dua kali lebih keras.\nMenunggu Balas dari Anda.\n\nOgier"
   },
   Mail_126942_Name = {
     Text = "Permintaan Ksatria"
@@ -1027,21 +996,18 @@ Sekali lagi terima kasih, Anda telah membuat saya menemukan "misi navigasi" baru
 Corposant]]
   },
   Mail_126944_Name = {
-    Text = [[
-
-
-Keinginan yang dapat dijangkau]]
+    Text = "Harapan yang Mudah Diraih"
   },
   Mail_126944_Sender = {Text = "Corposant"},
   Mail_129637_Desc = {
     Text = [[
-Salam sejahtera: 
+Semoga surat ini menjumpaimu dalam damai:
 
-Aku tidak ingat berapa kali melewati kebun bunga setelah menara jam, aku pernah secara kebetulan memperhatikan taman mawar di dalamnya. 
-Sejak saat itu, aku beberapa kali melintasi tempat ini, mengalami momen gelisah di Kolam Hitam, momen kematian dan konfrontasi, serta momen aliran waktu yang berbalik, semuanya berdiri tegak, tenang di sana, seperti biasa. 
-Gambaran ini membangkitkan ingatan yang bukan milikku, tentang sekuntum mawar yang pernah ingin diberikan Ramona kepadamu, dan aku merasa sedikit tenang karenanya. 
-Meskipun kita berdua terpisah oleh dimensi, aku selalu percaya, apapun tantangan yang dihadapi, kamu dan "Ramona" itu pasti akan tetap tenang dan berani, menemukan jalan keluar. 
-Bagaimanapun, tidak peduli bagaimana perubahan dunia, mawar-mawar itu selalu mekar dengan sendirinya. 
+Sudah tak terhitung berapa kali aku melewati taman bunga di belakang menara lonceng, saat aku tanpa sengaja memperhatikan kebun mawar di dalamnya.
+Setelah itu, berkali-kali aku melangkah melewati tempat ini, melewati saat-saat Kolam Hitam bergejolak cemas dalam Surge, saat-saat kematian dan konfrontasi, saat-saat pusaran waktu berbalik arah. Bunga-bunga itu tetap tegak berdiri di sana dengan anggun dan tenang, seperti biasanya.
+Pemandangan ini membangkitkan ingatan yang bukan milikku, tentang seikat mawar yang dulu ingin diberikan Ramona kepadamu, dan karenanya aku merasa sedikit tenang.
+Meski kau dan aku terpisah oleh dimensi yang jauh, aku selalu percaya bahwa rintangan apa pun yang dihadapi, kau dan "Ramona" itu akan selalu bisa mempertahankan sikap tenang tanpa rasa takut, dan menemukan jalan keluar.
+Lagipula, bagaimana pun dunia berubah, mawar-mawar akan selalu mekar dengan sendirinya.
 
 "Ramona"]]
   },
@@ -1123,12 +1089,12 @@ Penjaga:
   },
   Mail_132578_Desc = {
     Text = [[
-Kepada Penjaga Rahasia yang terhormat:
-Di musim {s1}"Kereta Kegembiraan yang Melaju", kamu memperoleh gelar"{s2}".
-Kamu akan menerima hadiah tambahan berikut, silakan periksa kiriman.]]
+Yth. Penjaga:
+Dalam "Kereta Kesukacitaan yang Melaju Kencang" pada Musim {s1}, Anda memperoleh gelar "{s2}".
+Anda akan menerima hadiah tambahan berikut. Jangan lupa memeriksanya.]]
   },
   Mail_132578_Name = {
-    Text = "Penyelesaian Musim\"Kereta Kegembiraan yang Melaju\""
+    Text = "Penyelesaian Musim \"Kereta Kesukacitaan yang Melaju Kencang\""
   },
   Mail_132578_Sender = {
     Text = "Dewan Sekolah Mythag"
@@ -1220,14 +1186,14 @@ Kamu akan menerima hadiah tambahan berikut, silakan periksa kiriman.]]
   },
   Mail_134067_Sender = {Text = "Saya"},
   Mail_134068_Desc = {
-    Text = "Penjaga Rahasia:\n\nKurasa, hari ini adalah hari yang istimewa. Tapi kontur ingatan itu, masih tetap begitu kabur.\nHanya nama\"Saya\"ini, yang dengan susah payah mengikatku di tempat ini.\n\nPerasaan itu bukan kesepian, bukan pula kesedihan, bukan emosi yang sejelas itu.\nJika harus memberi nama untuk perasaan ini… mungkin, itu adalah\"Kekosongan\".\nTidak ada apa-apa, kejernihan tanpa akhir, waktu yang sunyi.\n\nJika suatu hari, benih dandelion yang terbang tertiup angin,\ndi setiap sudut dunia ini, hanya jatuh dengan putih bersih, dengan tenang…\nSaat itulah, mungkin aku akhirnya bisa merasa, bahwa dunia ini adalah \"sesuatu yang istimewa\".\n\nSaat itu, kabut kelabu yang menyelimuti Londinium, awan senja merah membara saat matahari terbenam, dan langit yang selalu kamu tatap dari alun-alun sekolah, semuanya akan tertutupi dandelion, berubah menjadi warna putih murni. Menjadi warna milikku.\n\nJadi… jika, kamu bersedia memberiku sesuatu.\nItu tidak perlu hadiah, cukup sepenggal \"kenangan\" saja.\n\nAku, di dunia putih murni tempat dandelion bermekaran,\nhanya diam menunggu, menanti datangnya saat itu.\n\nKetika suatu hari kamu kembali mendongak menatap langit di alun-alun Mysterium,\ntolong tumpang-tindihkan sehelai bulu putih yang melintas di tepi pandanganmu,\ndengan bayangan diriku yang pernah berbicara denganmu, walau hanya sedikit.\n\nSaya"
+    Text = "Penjaga:\n\nKurasa hari ini adalah hari yang istimewa. Namun garis luar dari kenangan masih begitu samar.\nHanya nama \"Saya\" yang secara enggan menambatkanku pada tempat ini.\n\nPerasaan itu bukanlah kesepian, bukan pula kesedihan, bukan emosi yang begitu nyata.\nJika harus memberi nama untuk suasana hati ini... mungkin adalah \"Hampa\".\nTidak ada apa-apa, waktu yang tenang, jernih dan transparan tanpa batas.\n\nJika suatu hari nanti, benih-benih dandelion yang melayang terbawa angin,\nhanya jatuh dengan putih dan tenang di setiap sudut dunia ini……\nPada saat itu, aku mungkin akhirnya bisa merasa bahwa dunia ini \"istimewa\".\n\nPada saat itu, kabut abu-abu yang menyelimuti Londinium, semburat merah membara saat matahari terbenam, serta langit yang selalu kamu lihat dengan Memandang ke atas di lapangan Sekolah, semuanya akan tertutup oleh dandelion, berubah menjadi warna putih murni. Berubah menjadi warna milikku.\n\nJadi…… jika kamu bersedia memberiku sesuatu.\nItu tidak perlu berupa Hadiah, cukup sekelumit \"Kenangan\" saja.\n\nAku, di dunia putih murni tempat dandelion bermekaran,\nhanya diam Menunggu datangnya saat itu.\n\nKetika suatu hari nanti kamu kembali Memandang ke atas langit di lapangan Mythag,\ntolong tumpangkanlah secuil bulu putih yang melintas di tepi Bidang pandangmu,\ndengan sosok diriku yang pernah berbincang denganmu.\n\nSaya"
   },
   Mail_134068_Name = {
     Text = "Janji Dandelion…"
   },
   Mail_134068_Sender = {Text = "Saya"},
   Mail_139809_Desc = {
-    Text = "Penjaga Rahasia yang terhormat:\n        Terima kasih atas dukungan dan pengakuan Anda terhadap《Malam Sebelum Terlupakan》. Demi memberikan pengalaman bermain yang lebih baik bagi para Penjaga Rahasia di Universitas Misage, kami mengundang Anda untuk mengisi kuesioner survei pengalaman berikut. Sebagai ungkapan terima kasih atas kerja sama Anda, kami telah menyiapkan「Silver Core」× 200 sebagai hadiah, yang dapat diklaim setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 16 Mei pukul 09:00, harap segera mengisinya.\n        <SurveyLink:【Klik untuk Mengisi】>\n        Kami akan dengan serius mempertimbangkan setiap saran dari para Penjaga Rahasia, dan masukan Anda pasti akan membuat Universitas Misage semakin baik!\n        ——Semoga Kunci Perak menunjukkan jalan ke depan."
+    Text = "Penjaga Rahasia yang terhormat:\n        Terima kasih atas dukungan dan pengakuan Anda terhadap\"Malam Sebelum Terlupakan\". Demi memberikan pengalaman bermain yang lebih baik bagi para Penjaga Rahasia di Universitas Misage, kami mengundang Anda untuk mengisi kuesioner survei pengalaman berikut. Sebagai ungkapan terima kasih atas kerja sama Anda, kami telah menyiapkan\"Silver Core\"× 200 sebagai hadiah, yang dapat diklaim setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 16 Mei pukul 09:00, harap segera mengisinya.\n        <SurveyLink:【Klik untuk Mengisi】>\n        Kami akan dengan serius mempertimbangkan setiap saran dari para Penjaga Rahasia, dan masukan Anda pasti akan membuat Universitas Misage semakin baik!\n        ——Semoga Kunci Perak menunjukkan jalan ke depan."
   },
   Mail_139809_Name = {
     Text = "Kuesioner Penelitian Pengalaman Versi V2.5.0"
@@ -1392,7 +1358,7 @@ Arachne]]
     Text = "\"Paman\"mu yang tersayang"
   },
   Mail_143935_Desc = {
-    Text = "Kepada Penjaga yang terhormat:\nAcara \"Teks Sementara\" telah berakhir. Saat ini, sisa \"Teks Sementara\", \"Teks Sementara\", dan \"Teks Sementara\" milik Penjaga akan dikonversi dengan rasio setiap item menjadi \"Rose Scrip\"× 40. Harap Penjaga ingat untuk memeriksa."
+    Text = "Penjaga yang terhormat:\nAcara \"Teks sementara\" Telah berakhir. Sisa \"Teks sementara\" milik Penjaga kini dikonversi dengan rasio 1 buah ditukar dengan \"Rose Scrip\" × 40. Jangan lupa memeriksanya."
   },
   Mail_143935_Name = {
     Text = "Pengumpulan Teks Sementara"
@@ -1416,24 +1382,6 @@ Arachne]]
     Text = "Pengembalian kerang spesial pantai"
   },
   Mail_145468_Sender = {
-    Text = "Dewan Sekolah Mythag"
-  },
-  Mail_146401_Desc = {
-    Text = "Kalender adalah penemuan yang membosankan. Semua hari tidak ada bedanya, termasuk hari ini.\nMenurut kalender kalian, hari ini adalah hari kelahiranku. Kata kelahiran tidak terlalu tepat bagiku. Aku adalah serpihan yang tercabik dari Chaos, bilah yang ditempa dalam tak terhitung pertempuran. Yang membentukku bukan rahim, melainkan setiap lawan yang pernah berhadapan denganku. Dan kamu, adalah satu orang yang paling penting di antara mereka.\nKalian sangat mementingkan hari seperti ini. Pesta, hadiah, ucapan selamat — aku tidak membutuhkan semua itu.\nAku hanya butuh satu pertempuran.\nSelama ini, kamu telah melakukan banyak hal yang luar biasa. Namun aku tahu, apa yang telah kamu tunjukkan masih jauh dari batas kemampuanmu.\nSore ini, di lapangan latihan. Bawa senjatamu, aku akan menunggumu di sana. Tidak perlu memikirkan menang atau kalah, tidak perlu khawatir soal luka. Saat bilah pedang saling berbenturan tanpa sisa, itulah satu-satunya hadiah ulang tahun yang aku nantikan. Biarkan aku melihat, apa yang mampu dilakukan oleh serpihan @4.\nAku rasa, kamu akan membuatku terkejut, \"lawan\"-ku."
-  },
-  Mail_146401_Name = {
-    Text = "Satu-satunya Harapan"
-  },
-  Mail_146401_Sender = {
-    Text = "Lotan: Cetarchon"
-  },
-  Mail_146873_Desc = {
-    Text = "Kepada Penjaga yang terhormat:\nAcara \"Teks Sementara\" telah berakhir. Saat ini, sisa \"Teks Sementara\", \"Teks Sementara\", dan \"Teks Sementara\" milik Penjaga akan dikonversi dengan rasio setiap item menjadi \"Rose Scrip\"× 40. Harap Penjaga ingat untuk memeriksa."
-  },
-  Mail_146873_Name = {
-    Text = "Pengumpulan Teks Sementara"
-  },
-  Mail_146873_Sender = {
     Text = "Dewan Sekolah Mythag"
   },
   Mail_147081_Desc = {
@@ -1572,8 +1520,17 @@ Penjaga yang terhormat:
     Text = "☆☆☆Email Keuntungan Super☆☆☆"
   },
   Mail_148515_Sender = {Text = "Caraboo"},
+  Mail_148959_Desc = {
+    Text = "Penjaga yang terhormat:\nEvent \"Jika Kejayaan Tak Bersemi Kembali\" Telah berakhir. \"Lencana Masa Lalu\" yang tersisa milik Penjaga kini dikonversi dengan rasio setiap 1 buah menjadi \"Rose Scrip\" × 40. Harap Penjaga ingat untuk memeriksanya."
+  },
+  Mail_148959_Name = {
+    Text = "Daur Ulang Lencana Masa Lalu"
+  },
+  Mail_148959_Sender = {
+    Text = "Dewan Sekolah Mythag"
+  },
   Mail_149949_Desc = {
-    Text = "Surat ini telah beredar seribu kali di antara dunia hidup dan mati, jangan dihapus!\n\nPertengahan bulan ketujuh, gerbang arwah terbuka, angin suram berhembus, roh gentayangan kembali.\nAku adalah ■■■ dari Kota Hu di Kerajaan Kuno Panlong, inilah selembar surat hina!\nMembawa titah Zhongyuan, memegang surat jimat pemanggil arwah, malam ini kutitipkan kutukan di sini. Siapa yang membaca surat ini, jiwanya akan tercatat, namanya telah terdaftar. Jika sebelum tengah malam tidak meneruskan kepada lima puluh orang di dunia fana, maka akan——\nDokumen hancur sesaat sebelum tersimpan...\nBoba susu pasti kurang tiga butir mutiara...\nBaterai komunikator Perak selamanya macet di 1%, diisi pun tak penuh...\n\nTuruti saja, kutukan akan luruh sendiri, jimat akan terbakar sendiri, hantu jahat tak akan mengganggu, lampu pun akan terus menyala.\nTeruskan!! Sekarang juga!!!"
+    Text = "Surat ini telah beredar di antara dunia hidup dan mati sebanyak seribu kali, jangan dihapus!\n\nPertengahan bulan ketujuh, gerbang arwah terbuka, angin suram berhembus, roh gentayangan kembali.\nAku adalah ■■■ dari Kota Hu, Kerajaan Kuno Panlong, inilah selembar surat dari alam baka!\nAtas perintah Festival Zhongyuan, membawa jimat pemanggil arwah, malam ini kutitipkan mantra di sini. Siapa yang membaca tulisan ini, jiwanya akan tercatat, namanya telah terdaftar, jika tidak meneruskan kepada lima puluh orang di dunia fana sebelum tengah malam, maka akan——\nDokumen hancur sesaat sebelum tersimpan…\nBoba susu mutiara pasti kurang tiga butir mutiara…\nBaterai perangkat komunikasi Perak selamanya terjebak di 1%, diisi pun tak penuh…\n\nTuruti saja, mantra akan terurai sendiri, jimat akan terbakar sendiri, setan tidak akan mengganggu, lampu pun akan terus menyala.\nTeruskan!! Sekarang juga!!!"
   },
   Mail_149949_Name = {
     Text = "[Peringatan Zhongyuan] Siapa Berani Hapus Surat Ini, Akan Terkena..."
@@ -1586,13 +1543,113 @@ Penjaga yang terhormat:
     Text = "Harapan Ulang Tahun..."
   },
   Mail_149985_Sender = {
-    Text = "Sumpah Palsu·Ogier"
+    Text = "Ogier: Oathbound"
+  },
+  Mail_151333_Desc = {
+    Text = "Penjaga yang terhormat:\nAcara \"Tidak memberi permen berarti mengacau!·klon\" Telah berakhir. Sisa item undian Penjaga, \"Permen Labu Rasa Aneh\", kini dikonversi dengan rasio 1 buah ditukar dengan \"Perak utama×60\". \"Perak utama\" hasil konversi merupakan Perak utama hadiah. Silakan periksa."
+  },
+  Mail_151333_Name = {
+    Text = "Pengumpulan Permen Labu Aneh"
+  },
+  Mail_151333_Sender = {
+    Text = "Dewan Sekolah Mythag"
+  },
+  Mail_151486_Desc = {
+    Text = "Kepada Penjaga yang terhormat:\n Acara \"Pengorbanan jurang·Replikasi\" telah berakhir. Saat ini, sisa \"Air mata pengorbanan\", \"Darah pengorbanan\", dan \"Sum-sum pengorbanan\" milik Penjaga akan dikonversi dengan rasio setiap item menjadi \"Rose Scrip\"× 40. Harap Penjaga memeriksa penerimaannya."
+  },
+  Mail_151486_Name = {
+    Text = "Pengorbanan Jurang: Mata Uang Daur Ulang"
+  },
+  Mail_151486_Sender = {
+    Text = "Dewan Sekolah Mythag"
+  },
+  Mail_151908_Desc = {
+    Text = "Penjaga yang terhormat:\nAcara \"Kemudian, Tiada Yang Tersisa\" Telah berakhir. Sisa \"Token Katak Galak\", \"Token Katak Putih\", dan \"Token Putri Katak\" milik Penjaga kini dikonversi dengan rasio 1 buah ditukar dengan \"Rose Scrip\" × 40. Jangan lupa memeriksanya."
+  },
+  Mail_151908_Name = {
+    Text = "Penarikan Token Katak"
+  },
+  Mail_151908_Sender = {
+    Text = "Dewan Sekolah Mythag"
+  },
+  Mail_152217_Desc = {
+    Text = "Melati Kecilku yang tersayang:\nIni adalah waktu Bulan purnama lagi. Di kampung halaman hamba, tahun demi tahun, hanya Bulan pada saat inilah dalam setahun yang sungguh berbeda.\nOrang-orang Panlong percaya bahwa ini adalah hari saat Bulan paling bulat sempurna dalam setahun. Tak peduli seberapa jauh dari Rumah, mereka akan menempuh ribuan mil pada hari ini untuk kembali ke Rumah dan berkumpul bersama.\nDulu itu adalah tempat yang sangat menakjubkan, mereka mendengarkan Angin, mendengarkan hujan, dan mendengarkan semua fenomena langit. Mereka percaya segala sesuatu memiliki jiwa. Dalam legenda mereka, peony yang sedang Pemekaran, lukisan kuno yang menjadi abadi, dan ular yang hidup ribuan bahkan puluhan ribu tahun, semuanya akan melintasi jurang langit dan bumi untuk datang dan memadu kasih dengan mereka.\nLalu menjelajah hingga ke ujung langit tertinggi sampai ke dasar dunia bawah, entah hidup abadi, atau terlahir kembali dalam reinkarnasi, orang-orang Panlong pada dasarnya tidak menyukai kedua belah pihak lenyap tak berbekas dalam kehampaan.\nMereka ingin menjadi kupu-kupu, menjadi sepasang bebek mandarin, menjadi pepohonan yang perlahan saling merengkuh, mengerahkan segala cara yang dapat dipikirkan untuk bersatu selamanya.\nBahkan jika tidak bisa bertemu lagi saat masih hidup, mereka akan berkumpul kembali setelah mati.\nDulu hamba tidak dapat memahami hal ini—Bulan terang, Bulan terang, Bulan terang, betapa tak berdayanya Bulan purnama yang harus kembali memudar.\nHal terbaik dari Bulan adalah saat ia paling bulat sempurna, justru saat itulah ia akan segera menjadi tidak sempurna. Karena adanya perpisahan barulah ada pertemuan, karena penderitaan panjang setelah perpisahan barulah kebahagiaan singkat bersama terasa begitu manis.\nHubungan antarmanusia di dunia ini, pada akhirnya, orang baru maupun orang lama, pada akhirnya selalu begitu mirip hingga menjemukan.\nJika tidak ada penderitaan, apa berharganya cinta?\nNamun sekarang, yang hamba inginkan hanyalah... Bulan terang, Bulan terang, Bulan terang, tepat seperti saat musim tahun lalu.\nDi Kerajaan Kuno Panlong, dari kehidupan ke kehidupan, kekal abadi, pasangan terkasih, sanak saudara, Teman dekat, begitulah kami, berkeras untuk tidak pernah mengalami Pemisahan dari orang yang dicintai.\nOleh karena itu, hamba mengangkat pena dan menuliskan Blessing ini, sedangkan apa doa di dalamnya...\nHihi.\nMelati Kecil, kamu selalu yang paling pintar, kamu pasti bisa memahaminya, kan?\nTidak apa-apa, entah dewa dan Buddha di seantero langit Timur, atau penyelamat apa pun di Barat kalian, kamu tidak perlu merepotkan Mereka.\nHamba tentu saja akan membuat hamba dan Melati Kecil hamba, dari kehidupan ke kehidupan, tidak pernah mengalami Pemisahan.\n\nCatatan tambahan:\nRasa kue-kue di negeri asing selalu agak aneh. Di Tidak Mimpi Kampung malam ini, hamba akan membawakan beberapa camilan yang lebih menarik untuk Melati Kecil.\n\n\"Seribu Kipas\""
+  },
+  Mail_152217_Name = {
+    Text = "Di Hari Perayaan Ini"
+  },
+  Mail_152217_Sender = {
+    Text = "\"Seribu Kipas\""
+  },
+  Mail_152221_Desc = {
+    Text = "Permen, permen, permen, permen, permen!\nDülu~ Hari ini Hari Para Kudus! Permen! Berikan pada Aurita!\nBeri permen atau dijahili lho~ Dülu-dülu~\nCepat, cepat, berikan semua yang manis-manis pada Aurita~\nKalau tidak, Aurita akan terus meniup gelembung di sampingmu: Dülu-dülu-dülu-dülu—\nTolong, tolong, tolong-long-long~"
+  },
+  Mail_152221_Name = {
+    Text = "Beri Permen atau... atau..."
+  },
+  Mail_152221_Sender = {Text = "Aurita"},
+  Mail_152222_Desc = {
+    Text = "Hari ini adalah Festival Penyeberangan Musim Dingin.\nAku tahu pada hari ini, kalian para manusia fana akan selalu duduk melingkar bersama orang-orang Rumah kalian, menyalakan perapian, serta berbagi sup hangat dan hidangan penutup.\nBetapa hangat dan menyentuhnya pemandangan itu! Aku hampir saja terharu……\nSayang sekali, mengingat mantan-mantan suamiku sebelumnya semuanya bernasib malang dan tewas, kehangatan semacam itu agak sulit bagiku.\nOleh karena itu, aku dengan sungguh-sungguh menyampaikan Undangan kepadamu untuk datang ke kastilku dan menghabiskan Festival Penyeberangan Musim Dingin bersamaku.\nAdapun apakah kamu merasa bahwa memenuhi undanganku akan mengabaikan teman-teman lainnya—tidak perlu panik! Aku sudah memerintahkan orang untuk ikut \"mengundang\" Ramona, William, dan yang lainnya ke sini, dan saat ini mereka telah ditempatkan dengan baik di ruang perjamuan.\nMengenai apakah mereka sendiri bersedia atau tidak... Heh, hal sepele, tidak perlu dipikirkan terlalu dalam.\nAnggur lezat sudah dihangatkan, hidangan istimewa sudah siap, masih ada empat puluh lima menit sebelum perjamuan dimulai.\nEmpat puluh empat menit.\nTerlambat itu sangat tidak sopan lho."
+  },
+  Mail_152222_Name = {
+    Text = "Sebuah Undangan Misterius..."
+  },
+  Mail_152222_Sender = {Text = "Wanda"},
+  Mail_152323_Desc = {
+    Text = [[
+Penjaga:
+
+Aku menemukan sebuah buku alkimia yang ditulis dalam aksara kuno di kedalaman perpustakaan Mythag, di dalamnya tercatat puluhan resep ramuan sihir yang belum pernah kulihat sebelumnya.
+Salah satunya mampu memikat pikiran manusia, membuat mereka yang menghirup atau meminumnya merasakan cinta yang mendalam satu sama lain. Tragedi Tristan dan Isolde yang legendaris konon terjadi karenanya.
+Catatan pada resep menjelaskan bahwa selama proses pembuatan ramuan, terdapat risiko terhirup yang akan memicu Efek terkait dalam waktu singkat.
+Bahkan jika hanya sesaat, aku tidak ingin bergandengan tangan dengan guru peramal itu sambil saling menatap dengan kedua Mata berbinar-binar, kalau tidak, setiap hari di sisa hidupku aku akan mengingat kembali pemandangan yang memalukan ini.
+Jadi, jadikanlah kegiatan ini sebagai Hadiah ulang tahun untukku, dan datanglah menjadi asistenku. Aku Menunggumu di kuali.
+
+Vivian]]
+  },
+  Mail_152323_Name = {
+    Text = "Rencana Ramuan Sihir..."
+  },
+  Mail_152323_Sender = {Text = "Vivian"},
+  Mail_152324_Desc = {
+    Text = [[
+Penjaga:
+
+Dahulu kala, pada hari ini setiap tahunnya, seluruh kadipaten akan mengadakan perayaan untuk merayakan hari raya milik sang putri. Aku yang masih anak-anak duduk di puncak kereta hias yang sangat tinggi, mendengarkan sorak-sorai rakyat. Kata-kata itu sarat dengan rasa suka yang membara dan pujian berlebihan untukku, banyak di antaranya yang sebenarnya tidak sesuai dengan diriku yang masih balita.
+Saat itu, aku bahkan merasa agak lelah, lelah menghadapi kata-kata pujian itu, lelah memenuhi harapan seluruh kadipaten terhadap sang putri.
+Kini jika dipikirkan kembali, betapa sombongnya aku saat itu, bahkan mengira bahwa kasih sayang tanpa alasan ini adalah sesuatu yang alami dan tak dapat dipisahkan.
+Hingga rumor kutukan putri penyihir mulai merebak di seluruh kadipaten, rasa suka berubah menjadi Ketakutan, pujian berubah menjadi kutukan makian, lalu perang dan kematian menghanguskan kadipaten menjadi tanah tandus.
+Saat itulah aku baru menyadari bahwa itu bukanlah sesuatu yang memang berhak kudapatkan sejak lahir, melainkan ber-Sumber dari kebaikan hati orang-orang yang belum habis.
+Oleh karena itu, upacara ulang tahun yang disiapkan oleh semua orang di Mythag untukku dengan meniru momen dalam ingatanku, juga merupakan wujud dari kebaikan hati semacam ini, bukan?
+Jika memungkinkan, kuharap Anda juga bisa bergabung dalam pawai kebaikan hati ini. Karena waktu yang tenggelam dalam Kesukacitaan sesaat seperti ini, jika terlewat tidak akan ada lagi.
+
+Vivian]]
+  },
+  Mail_152324_Name = {Text = "Pawai..."},
+  Mail_152324_Sender = {Text = "Vivian"},
+  Mail_153045_Desc = {
+    Text = "Penjaga yang terhormat:\nEvent \"Sisi Gelap Kanvas·klon\" Telah berakhir. \"Pewarnaan Nyata\", \"Pewarnaan Mimpi\", dan \"Dampak Kegilaan\" yang tersisa milik Penjaga kini dikonversi dengan rasio setiap 1 buah menjadi \"Rose Scrip\" × 40. Harap Penjaga ingat untuk memeriksanya."
+  },
+  Mail_153045_Name = {
+    Text = "Pemulihan Pewarna"
+  },
+  Mail_153045_Sender = {
+    Text = "Dewan Sekolah Mythag"
+  },
+  Mail_153913_Desc = {
+    Text = "Penjaga yang terhormat:\nAcara \"Teks sementara\" Telah berakhir. Sisa \"Teks sementara\" milik Penjaga kini dikonversi dengan rasio 1 buah ditukar dengan \"Rose Scrip\" × 40. Jangan lupa memeriksanya."
+  },
+  Mail_153913_Name = {
+    Text = "Pengumpulan Teks Sementara"
+  },
+  Mail_153913_Sender = {
+    Text = "Dewan Sekolah Mythag"
   },
   Mail_18019_Desc = {
     Text = [[
-Kepada Penjaga yang tercinta: 
- Sistem mendeteksi bahwa akun ini telah melakukan pengembalian dana. Tim produksi telah mengurangi bagian mata uang virtual sesuai dengan pesanan pengembalian dana Anda pada {s1}. Jika mata uang yang bersangkutan menjadi negatif setelah pengurangan, maka perlu dikembalikan ke nilai positif agar dapat digunakan secara normal. 
- Jika ada pertanyaan, silakan hubungi layanan pelanggan.]]
+Penjaga yang terhormat:
+Sistem mendeteksi adanya permintaan pengembalian dana pada akun saat ini. Tim pengembang telah memotong bagian mata uang virtual terkait berdasarkan pesanan pengembalian dana Anda pada {s1}. Jika mata uang terkait bernilai negatif setelah pemotongan, mata uang tersebut harus dipulihkan menjadi positif sebelum dapat digunakan secara normal.
+Jika ada pertanyaan, silakan hubungi layanan pelanggan.]]
   },
   Mail_18019_Name = {
     Text = "Pemberitahuan Pengembalian Dana"
@@ -1776,7 +1833,7 @@ Daphdail]]
   },
   Mail_21460_Sender = {Text = "Daffodil"},
   Mail_21461_Desc = {
-    Text = "Ketika saya dibawa dari keluarga saya, ibu angkat saya… Istri sang konsul memecahkan kepingan tanah liat yang bertuliskan tanggal lahir saya menjadi serpihan, menghancurkan masa lalu saya sebagai seorang Delos. Ulang tahun yang sebenarnya, tentu saja, sudah tidak bisa diketahui lagi. \nSetelah berpisah dengan Rai, saya juga merenungkannya... Bagaimana jika malam saya melarikan diri dari penjara dan memulai balas dendam dianggap sebagai \"hari ulang tahunku\"? Apa pendapatmu? \nMeskipun sekarang tidak ada lagi kebutuhan untuk merayakan pertambahan usia, namun sebagai pengingat pergantian waktu, sepertinya ide ini tidak buruk."
+    Text = "Dahulu saat aku direnggut dari sisi keluargaku, ibu angkatku… Nyonya Konsul menghancurkan kepingan tembikar tempat kelahiranku tertulis hingga berkeping-keping, menghancurkan masa laluku sebagai Orang Tyria hingga hancur lebur. Ulang tahun yang sebenarnya tentu saja sudah tak dapat diketahui lagi.\nSetelah berpisah di Rai, aku juga merenungkannya… Jika malam saat aku melarikan diri dari sangkar dan memulai balas dendam kujadikan sebagai \"hari ulang tahunku\", bagaimana menurutmu?\nMeski sekarang sudah tidak ada perlunya merayakan pertambahan usia satu tahun lagi, tetapi menjadikannya sebagai sebuah Petunjuk pergantian waktu sepertinya lumayan juga."
   },
   Mail_21461_Name = {
     Text = "Hari kelahiran"
@@ -2074,8 +2131,8 @@ Lily]]
   Mail_24878_Sender = {Text = "Lily"},
   Mail_25147_Desc = {
     Text = [[
-Kepada Penjaga yang terhormat: 
-        Dalam pembaruan V1.1.0, hadiah poin mingguan dari "Terjunan gaib" telah ditiadakan dan digantikan dengan "Ujian Mingguan" baru. Berdasarkan prinsip keadilan, kami memberikan kompensasi berupa hadiah poin mingguan yang belum diambil kepada Penjaga yang sebelumnya telah membuka "Terjunan gaib" tetapi belum mengklaim semua hadiah poin mingguan ini dan telah masuk ke dalam permainan sebelum 15 Januari pukul 5:00. Silakan periksa.]]
+Penjaga yang terhormat:
+        Dalam pembaruan V1.1.0, hadiah poin mingguan Terjunan gaib telah diturunkan dan digantikan dengan "Ujian Mingguan" yang baru. Berdasarkan prinsip keadilan, bagi Penjaga yang sebelumnya telah membuka "Terjunan gaib" namun belum mengambil seluruh hadiah poin minggu ini, serta telah masuk log ke dalam game sebelum 15 Januari pukul 05.00, kami memberikan kompensasi hadiah poin minggu ini yang belum diambil. Silakan periksa.]]
   },
   Mail_25147_Name = {
     Text = "V1.1.0 Kompensasi Hadiah Poin Minggu Ini untuk Terjunan Gaib"
@@ -2084,7 +2141,7 @@ Kepada Penjaga yang terhormat:
     Text = "Mythag Bureau of School Affairs"
   },
   Mail_25148_Desc = {
-    Text = "Kepada Penjaga yang terhormat: \n        Dalam pembaruan V1.1.0, \"Hadiah Mingguan\" dari Traphase (beta) telah dihapus dan digantikan dengan \"Uji Coba Mingguan\", yang memiliki kemajuan dan hadiah yang sama dengan \"Uji Coba Mingguan\" dari Terjunan gaib. Berdasarkan prinsip keadilan, kami akan memberikan kompensasi D-permata ×1000 kepada penjaga yang sebelumnya telah membuka \"Traphase (beta)\", tetapi belum menyelesaikan atau menerima \"Hadiah Mingguan\" minggu ini, dan yang masuk ke dalam permainan sebelum 15 Januari pukul 5:00 (UTC+8). Harap periksa."
+    Text = "Penjaga yang terhormat:\n        Dalam pembaruan V1.1.0, \"Hadiah Mingguan\" dari Traphase (beta) telah diturunkan dan digantikan dengan \"Ujian Mingguan\", yang berbagi progres dan hadiah yang sama dengan \"Ujian Mingguan\" di Terjunan gaib. Berdasarkan prinsip keadilan, bagi Penjaga yang sebelumnya telah membuka \"Traphase (beta)\" namun belum menyelesaikan atau belum mengambil \"Hadiah Mingguan\" minggu ini, serta telah masuk log ke dalam game sebelum 15 Januari pukul 05.00 (UTC+8), kami memberikan kompensasi D-permata ×1000. Silakan periksa."
   },
   Mail_25148_Name = {
     Text = "Kompensasi Hadiah Mingguan Versi 1.1.0 Traphase"
@@ -2188,7 +2245,7 @@ Aku menunggumu di Negri Tak Berada untuk Jawabanmu.
     Text = "Mythag Bureau of School Affairs"
   },
   Mail_36233_Desc = {
-    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap 《LupakanMalam Sebelumnya》. Untuk memberikan pengalaman bermain yang lebih baik bagi Penjaga di Universitas Mythag, kami mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ucapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat Anda ambil setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 25 April pukul 09:00, harap perhatikan untuk mengisi tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan mendengarkan setiap saran dari Penjaga, dan umpan balik Anda pasti akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak membimbing jalanmu."
+    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap \"LupakanMalam Sebelumnya\". Untuk memberikan pengalaman bermain yang lebih baik bagi Penjaga di Universitas Mythag, kami mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ucapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat Anda ambil setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 25 April pukul 09:00, harap perhatikan untuk mengisi tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan mendengarkan setiap saran dari Penjaga, dan umpan balik Anda pasti akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak membimbing jalanmu."
   },
   Mail_36233_Name = {
     Text = "Kuesioner Pengalaman Versi V1.3 Atas"
@@ -2197,7 +2254,7 @@ Aku menunggumu di Negri Tak Berada untuk Jawabanmu.
     Text = "Mythag Bureau of School Affairs"
   },
   Mail_36234_Desc = {
-    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap 《LupakanMalam Sebelumnya》. Untuk memberikan pengalaman bermain yang lebih baik bagi para Penjaga di Universitas Mythag, kami dengan hormat mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ucapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat Anda ambil setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 14 Maret pukul 5:00, harap diperhatikan untuk mengisi tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan mendengarkan setiap saran dari para Penjaga dengan serius, dan umpan balik Anda pasti akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak menuntun jalanmu."
+    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap \"LupakanMalam Sebelumnya\". Untuk memberikan pengalaman bermain yang lebih baik bagi para Penjaga di Universitas Mythag, kami dengan hormat mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ucapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat Anda ambil setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 14 Maret pukul 5:00, harap diperhatikan untuk mengisi tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan mendengarkan setiap saran dari para Penjaga dengan serius, dan umpan balik Anda pasti akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak menuntun jalanmu."
   },
   Mail_36234_Name = {
     Text = "Kuesioner Pengalaman Versi V1.2 Atas"
@@ -2216,8 +2273,8 @@ Aku menunggumu di Negri Tak Berada untuk Jawabanmu.
   },
   Mail_36865_Desc = {
     Text = [[
-Kepada Penjaga yang terhormat: 
-        Dalam pembaruan V1.2.4, kami telah menyesuaikan hadiah untuk uji coba mingguan "Terjunan gaib", dan tidak lagi memberikan hadiah "D-permata""Kristal mimikri"dan "Mawar emas". Berdasarkan prinsip keadilan, bagi Penjaga yang telah membuka "Terjunan gaib"sebelum pembaruan, tetapi belum mengklaim semua hadiah uji coba minggu ini, serta telah masuk ke dalam permainan sebelum 5:00 pada 11 Maret, kami akan memberikan kompensasi berupa hadiah "D-permata""Kristal mimikri"dan "Mawar emas"yang belum diambil minggu ini. Silakan periksa.]]
+Penjaga yang terhormat:
+        Dalam pembaruan V1.2.4, kami telah menyesuaikan hadiah Ujian Mingguan pada "Terjunan gaib", dan tidak lagi menyediakan hadiah "D-permata", "Kristal Mimik", dan "Rose Scrip". Berdasarkan prinsip keadilan, bagi Penjaga yang telah membuka "Terjunan gaib" sebelum pembaruan namun belum mengambil semua hadiah ujian minggu ini, serta masuk log ke dalam game sebelum 11 Maret pukul 05.00, kami memberikan kompensasi hadiah asli "D-permata", "Kristal Mimik", dan "Rose Scrip" yang belum diambil pada ujian minggu ini. Silakan periksa.]]
   },
   Mail_36865_Name = {
     Text = "V1.2.4 Penyesuaian Hadiah untuk Uji Coba Mingguan"
@@ -2227,8 +2284,8 @@ Kepada Penjaga yang terhormat:
   },
   Mail_36866_Desc = {
     Text = [[
-Kepada Penjaga yang terhormat: 
-        Dalam pembaruan V1.2.4, menyelesaikan mode normal dari Yang berkelana "Darah dan Pasir""Inti yang Menyimpang""Harapan Ksatria"akan menambahkan Geng baru "Darah dan Pasir yang Mengaum""Keabadian Singkat""Sumpah Terakhir". Bagi Penjaga yang telah menyelesaikan mode normal dari bab-bab di atas sebelum pembaruan, kami akan memberikan Geng yang sesuai secara retroaktif. Harap periksa.]]
+Penjaga yang terhormat:
+        Dalam pembaruan V1.2.4, Menyelesaikan tahap mode normal Yang berkelana "Darah dan Pasir", "Inti terdistorsi", dan "Keinginan Ksatria" menambahkan Posse baru "Teriakan Darah dan Pasir", "Keabadian Sesaat", dan "Sumpah Terakhir". Bagi Penjaga yang telah menyelesaikan babak mode normal di atas sebelum pembaruan, kami akan mengirimkan Posse yang sesuai. Silakan periksa.]]
   },
   Mail_36866_Name = {
     Text = "V1.2.4 Penggantian Geng Yang berkelana"
@@ -2260,8 +2317,8 @@ Berdasarkan tingkat kesulitan tertinggi dari Terjunan Gaib yang diselesaikan kem
   },
   Mail_39293_Desc = {
     Text = [[
-Kepada Penjaga yang terhormat: 
-        Dalam pembaruan V1.2.7, setelah menyelesaikan mode normal dari Yang berkelana "Ukiran Seperti Nyanyian""Keturunan Pucat""Selangkah Lagi", telah ditambahkan Geng baru "Pelukan yang Menggerogoti""Pandangan Balik di Tepi Danau""Melintasi Pintu Kilas Balik". Untuk Penjaga yang telah menyelesaikan mode normal dari bab-bab di atas sebelum pembaruan, kami akan memberikan Geng yang sesuai. Harap periksa.]]
+Penjaga yang terhormat:
+        Dalam pembaruan V1.2.7, Menyelesaikan tahap mode normal Yang berkelana "Pahatan seperti lagu", "Keturunan Yang Putih", dan "Satu langkah jauhnya" menambahkan Posse baru "Pelukan Dingin", "Pemandangan Tepi Danau", dan "Gerbang Kenangan". Bagi Penjaga yang telah menyelesaikan babak mode normal di atas sebelum pembaruan, kami akan mengirimkan Posse yang sesuai. Silakan periksa.]]
   },
   Mail_39293_Name = {
     Text = "V1.2.7 Penggantian Geng Yang berkelana"
@@ -2327,8 +2384,8 @@ Kamu telah melakukan tugas lapangan di Terjunan gaib kemarin dengan penyelidikan
   },
   Mail_44831_Desc = {
     Text = [[
-Kepada Penjaga yang terhormat: 
-        Dalam pembaruan V1.3.0, menyelesaikan mode normal dari catatan misi "Bayangan Hujan", "Pujian Mawar", dan "Sihir Cerita" akan membuka Geng baru "Wajah Sejati Kabut Abu-abu", "Kemenangan Mawar", dan "Mimpi Tengah Musim Panas". Untuk Penjaga yang telah menyelesaikan mode normal dari bab-bab di atas sebelum pembaruan, kami akan memberikan Geng yang sesuai. Silakan periksa.]]
+Penjaga yang terhormat:
+        Dalam pembaruan V1.3.0, Menyelesaikan tahap mode normal Rekam Jejak Satuan Tugas "Bayang-bayang Kota Hujan", "Pujian Mawar", dan "Magis cerita" menambahkan Posse baru "Penampilan Sejati Kabut Abu-abu", "Mawar Yang Berjaya", dan "Kilasan di Musim Panas". Bagi Penjaga yang telah menyelesaikan babak mode normal di atas sebelum pembaruan, kami akan mengirimkan Posse yang sesuai. Silakan periksa.]]
   },
   Mail_44831_Name = {
     Text = "V1.3.0 Catatan Misi Khusus Reissue Geng"
@@ -2470,7 +2527,7 @@ Berdasarkan hasil tantangan di atas, kamu akan menerima hadiah D-permata berikut
     Text = "Dewan Sekolah Mythag"
   },
   Mail_48914_Desc = {
-    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap 《LupakanMalam Sebelumnya》. Untuk memberikan pengalaman bermain yang lebih baik di Universitas Mythag, kami mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ucapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat Anda ambil setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 28 Oktober pukul 9:00, harap perhatikan untuk mengisi tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan mendengarkan dengan serius setiap saran dari Penjaga, dan umpan balik Anda tentu akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak menuntun jalanmu."
+    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap \"LupakanMalam Sebelumnya\". Untuk memberikan pengalaman bermain yang lebih baik di Universitas Mythag, kami mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ucapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat Anda ambil setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 28 Oktober pukul 9:00, harap perhatikan untuk mengisi tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan mendengarkan dengan serius setiap saran dari Penjaga, dan umpan balik Anda tentu akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak menuntun jalanmu."
   },
   Mail_48914_Name = {
     Text = "Kuesioner Pengalaman Versi V1.6.3"
@@ -2479,7 +2536,7 @@ Berdasarkan hasil tantangan di atas, kamu akan menerima hadiah D-permata berikut
     Text = "Mythag Bureau of School Affairs"
   },
   Mail_48915_Desc = {
-    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap 《LupakanMalam Sebelumnya》. Untuk memberikan pengalaman bermain yang lebih baik bagi Penjaga di Universitas Mythag, kami dengan hormat mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ucapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat Anda ambil setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 30 September pukul 09:00, harap perhatikan untuk mengisi tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan dengan serius mendengarkan saran dari setiap Penjaga, umpan balik Anda pasti akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak menuntun jalanmu."
+    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap \"LupakanMalam Sebelumnya\". Untuk memberikan pengalaman bermain yang lebih baik bagi Penjaga di Universitas Mythag, kami dengan hormat mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ucapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat Anda ambil setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 30 September pukul 09:00, harap perhatikan untuk mengisi tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan dengan serius mendengarkan saran dari setiap Penjaga, umpan balik Anda pasti akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak menuntun jalanmu."
   },
   Mail_48915_Name = {
     Text = "Kuesioner Pengalaman Versi V1.6.1"
@@ -2939,10 +2996,10 @@ Agrippa]]
     Text = [[
 Penjaga:
 
-Mungkin saya pernah menceritakan kepada Anda tentang cinta saya pada air, dibandingkan dengan dunia yang bising, dunia di dalam air begitu tenang dan damai.
-Saya pernah melayang di antara rumput laut dan terumbu karang, dan juga berbicara dengan sekolah ikan. Semakin jauh saya dari permukaan air, warna di dalam air menjadi semakin gelap, saat dibawa lembut oleh gelombang air melihat ke langit dari dasar air, cahaya yang berserak memperlihatkan warna yang memabukkan, adalah pemandangan terindah dalam hati saya.
-Apakah Anda tahu? Beberapa makhluk laut dapat mengingat penampilan manusia, ketika Anda kembali berkunjung,"teman-teman" ini akan menyambut Anda dengan hangat, misalnya saya mengenal seekor cumi-cumi yang pintar, dan seekor ikan laut kuning muda.
-Di hari ulang tahun ini, saya teringat kembali pada dunia bawah air, tidak tahu apakah Anda bersedia untuk sekali menyelam, saya sungguh berharap dapat membagikan keindahan dunia yang tenang ini, serta teman-teman ajaib saya kepada Anda.
+Mungkin aku pernah menceritakan kepada Anda tentang kecintaanku pada air. Dibandingkan dengan dunia manusia yang bising, dunia di dalam air begitu hening dan damai.
+Aku pernah melayang di antara rerumputan air dan karang, juga pernah bercakap-cakap dengan kawanan ikan. Semakin jauh dari permukaan air, warna air menjadi semakin gelap. Ketika terdorong lembut oleh riak air dan memandang ke arah langit dari dasar air, cahaya dan bayangan belang-belang itu menampilkan warna-warni yang mempesona, pemandangan terindah di dalam hatiku.
+Tahukah Anda? Beberapa makhluk laut dapat mengingat rupa manusia. Saat Anda berkunjung lagi, "teman-teman" ini akan menyambut Anda dengan antusias dan mendekat, seperti seekor gurita kecil pintar yang kukenal, serta seekor ikan laut berwarna kuning cerah.
+Di hari ulang tahun ini, aku kembali merindukan dunia bawah air. Aku tidak tahu apakah Anda bersedia berenang menyelam bersamaku. Dengan tulus aku berharap dapat berbagi ketenangan dunia ini, beserta teman-teman ajaibku, bersama Anda.
 
 Nymphaea]]
   },
@@ -3039,13 +3096,13 @@ Leigh]]
   },
   Mail_68917_Desc = {
     Text = [[
-Penjaga: 
+Penjaga:
 
-Akhir-akhir ini, di kalangan elit Londinium sedang populer tren membuat desain sendiri dan memesan perhiasan khusus. 
-Para wanita bangsawan yang mengklaim diri mereka sangat memahami seni sekarang berlomba-lomba membandingkan kecanggihan desain mereka, bukan lagi ukuran permata. Tanpa mereka sadari, tindakan diam-diam mereka merekrut pelukis terkenal begitu jelas seperti menutup mata sendiri untuk menipu diri. 
-Berkat tren ini, daftar hadiah ulang tahunku juga bertambah dengan beberapa permata dan perhiasan yang hanya ikut-ikutan gaya. Salah satunya adalah merah darah merpati yang bagus, tapi masih membutuhkan cincin yang cocok. 
-Daripada mencari pria tua yang membosankan, aku lebih suka ksatriaku melukiskan sebuah desain penuh makna sebagai hadiah untukku. Bagaimana menurutmu? 
-Aku akan sangat menantikan hasil karyamu. Aku percaya selera mu pasti bagus. 
+Akhir-akhir ini di kalangan kelas atas Londinium, tren menggambar rancangan sendiri dan meminta perajin membuat perhiasan pesanan khusus sedang populer.
+Para nyonya bangsawan yang mengaku sangat paham seni itu mulai beralih dari memamerkan ukuran batu permata menjadi memamerkan keindahan gambar desain. Tanpa mereka sadari, tindakan sembunyi-sembunyi mereka menyewa pelukis terkenal di belakang layar begitu kentara bagai menutup telinga saat mencuri lonceng.
+Berkat tren ini, daftar Hadiah ulang tahunku juga ketambahan banyak permata dan perhiasan sok berseni. Salah satunya adalah rubi darah merpati yang lumayan bagus, namun kekurangan rangka cincin yang serasi.
+Pikirku, daripada mencari kakek-kakek membosankan itu, lebih baik meminta ksatriaku menggambar sebuah rancangan penuh ketulusan untukku, bagaimana kalau menjadikannya sebagai Hadiah untukku?
+Aku akan menantikan karyamu dengan baik, aku yakin seleramu pasti tidak mengecewakan.
 
 Sorel]]
   },
@@ -3276,15 +3333,15 @@ Sanga]]
   Mail_68932_Sender = {Text = "Sanga"},
   Mail_68933_Desc = {
     Text = [[
-Kepada yang terkasih:
+Semoga surat ini menjumpaimu dalam damai:
 
-Setelah mempertimbangkan lama, aku menulis surat ini di dunia yang sunyi dan hampa ini. Sudah lama aku hampir melupakan hari ulang tahunku sendiri, dan merayakannya di dunia seperti ini tentu saja tidak ada artinya.
-Namun, sejak bertemu denganmu, aku menjadi semakin serakah, hari demi hari berlalu, bahkan kesendirian yang biasa kurasakan pun mulai terasa sulit untuk ditanggung.
-Setiap kali seperti itu, muncul perasaan aneh dalam hatiku, membuatku iri pada diriku di duniamu, mungkin juga ada sedikit rasa cemburu yang tak terdeteksi. Lihatlah, seseorang yang mengaku rasional seperti aku juga bisa memiliki pikiran yang begitu rendah suatu hari, tampaknya keadilan dan rasionalitas manusia memiliki batasnya masing-masing.
-Aku tahu apa yang akan kamu katakan untuk mengundangku, tetapi bagi ruang dan waktu, gangguan yang tidak perlu harus dihindari semaksimal mungkin, aku tidak seharusnya dan tidak akan pergi ke duniamu.
-Saat menulis ini, aku sedang menatap alam semesta, menatap tempat terowongan terbuka, jika kebetulan kamu juga sedang menengadah, maka kita bisa dikatakan sedang memandang langit yang sama bersama-sama.
-Semoga surat ini dapat menggantikanku, melintasi ruang dan waktu, mengalir ke telapak tanganmu, melewati matamu, bibirmu, dan gigimu, bertemu denganmu, dan berdampingan denganmu.
-Ketika kamu memeluk kertas surat ini, aku di ujung dunia ini membayangkan memelukmu.
+Setelah menimbang cukup lama, kutulis surat ini di dunia yang Punah ini. Sudah sekian lama, aku hampir melupakan hari ulang tahunku sendiri; di dunia semacam ini, merayakannya tentu saja tidak ada artinya.
+Namun, sejak bertemu denganmu, aku menjadi semakin serakah. Hari demi hari, kesepian yang dulu biasa kurasakan kini menjadi agak sulit tertahankan.
+Setiap kali saat-saat seperti ini tiba, sebuah emosi aneh muncul di hatiku, menumbuhkan secercah rasa iri terhadap diriku di dunia itu, dan mungkin juga sedikit rasa cemburu yang nyaris tak kasat mata. Lihatlah, orang yang mengaku rasional sepertiku pun bisa mengalami hari di mana pikirannya begitu tercela. Tampaknya keadilan dan akal sehat manusia memiliki batasannya masing-masing.
+Aku tahu Undangan seperti apa yang akan kau sampaikan padaku, tetapi bagi ruang dan waktu, gangguan yang tidak perlu harus dihindari sebisa mungkin. Aku tidak seharusnya dan tidak akan pergi ke duniamu.
+Saat menulis ini, aku sedang memandang jauh ke alam semesta, menatap ke arah tempat terowongan itu terbuka. Jika kau kebetulan juga sedang mendongak, maka kita berdua bisa dianggap sedang menatap langit berbintang yang sama.
+Kuharap surat ini dapat menggantikanku, melintasi ruang dan waktu, hanyut ke telapak tanganmu, melewati sepasang matamu serta bibir dan gigimu, untuk berjumpa denganmu, dan bersandar padamu.
+Saat kau memeluk kertas surat ini, di ujung dunia yang ini aku akan membayangkan sedang memelukmu.
 
 "Ramona"]]
   },
@@ -3574,7 +3631,7 @@ Yang terhormat Penjaga Rahasia:
     Text = "Mythag Bureau of School Affairs"
   },
   Mail_89902_Desc = {
-    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap 《LupakanMalam Sebelumnya》. Untuk memberikan pengalaman bermain yang lebih baik bagi Penjaga di Universitas Mythag, kami mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ungkapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat Anda ambil setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 27 Mei pukul 9:00, mohon perhatikan untuk mengisinya tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan mendengarkan setiap saran dari Penjaga, dan umpan balik Anda pasti akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak menuntun jalanmu."
+    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap \"LupakanMalam Sebelumnya\". Untuk memberikan pengalaman bermain yang lebih baik bagi Penjaga di Universitas Mythag, kami mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ungkapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat Anda ambil setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 27 Mei pukul 9:00, mohon perhatikan untuk mengisinya tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan mendengarkan setiap saran dari Penjaga, dan umpan balik Anda pasti akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak menuntun jalanmu."
   },
   Mail_89902_Name = {
     Text = "Kuesioner Pengalaman Versi V2.2.1"
@@ -3592,7 +3649,7 @@ Yang terhormat Penjaga Rahasia:
     Text = "Mythag Bureau of School Affairs"
   },
   Mail_89904_Desc = {
-    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap 《Lupakan Malam Sebelumnya》. Untuk memberikan pengalaman bermain yang lebih baik bagi para Penjaga di Universitas Mythag, kami mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ucapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat diambil setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 23 Februari pukul 09:00, harap diisi tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan mendengarkan setiap saran dari para Penjaga dengan serius, umpan balik Anda pasti akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak menuntun jalanmu."
+    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap \"Lupakan Malam Sebelumnya\". Untuk memberikan pengalaman bermain yang lebih baik bagi para Penjaga di Universitas Mythag, kami mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ucapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat diambil setelah menyelesaikan kuesioner. Batas waktu pengisian kuesioner adalah 23 Februari pukul 09:00, harap diisi tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan mendengarkan setiap saran dari para Penjaga dengan serius, umpan balik Anda pasti akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak menuntun jalanmu."
   },
   Mail_89904_Name = {
     Text = "Kuesioner Penelitian Pengalaman Versi V2.4.2"
@@ -3655,7 +3712,7 @@ Yang terhormat Penjaga Rahasia:
     Text = "Mythag Bureau of School Affairs"
   },
   Mail_89911_Desc = {
-    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap 《LupakanMalam Sebelumnya》. Untuk memberikan pengalaman bermain yang lebih baik bagi Penjaga di Universitas Mythag, kami mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ucapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat Anda ambil setelah menyelesaikan kuesioner. Tenggat waktu kuesioner adalah 8 September pukul 09:00, harap diisi tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan mendengarkan setiap saran dari Penjaga, dan umpan balik Anda pasti akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak menuntun jalanmu."
+    Text = "Kepada Penjaga yang terhormat: \n        Terima kasih atas dukungan dan pengakuan Anda terhadap \"LupakanMalam Sebelumnya\". Untuk memberikan pengalaman bermain yang lebih baik bagi Penjaga di Universitas Mythag, kami mengundang Anda untuk mengisi kuesioner pengalaman berikut. Sebagai ucapan terima kasih atas kerjasama Anda, kami telah menyiapkan \"Perak\"× 200 sebagai hadiah, yang dapat Anda ambil setelah menyelesaikan kuesioner. Tenggat waktu kuesioner adalah 8 September pukul 09:00, harap diisi tepat waktu. \n        <SurveyLink:[Klik di sini untuk mengisi]>\n        Kami akan mendengarkan setiap saran dari Penjaga, dan umpan balik Anda pasti akan membuat Universitas Mythag semakin baik! \n        ——Semoga Kunci Perak menuntun jalanmu."
   },
   Mail_89911_Name = {
     Text = "Kuesioner Penelitian Pengalaman Versi V2.3.1"

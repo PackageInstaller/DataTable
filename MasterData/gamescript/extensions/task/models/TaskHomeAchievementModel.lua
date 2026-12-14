@@ -38,8 +38,7 @@ function TaskHomeAchievementModel:GetCurTaskList()
       table.remove(rst, i)
     end
   end
-  do return TaskDataUtils.SortTasksData end
-  return TaskDataUtils.SortTasksData, rst, -1, nil, rst[i], table.remove, rst, i
+  return TaskDataUtils.SortTasksData(rst)
 end
 
 function TaskHomeAchievementModel:_CheckTaskShow(taskTid)

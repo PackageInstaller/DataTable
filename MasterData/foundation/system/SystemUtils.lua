@@ -45,8 +45,7 @@ function SystemUtils.split(input, delimiter)
   end
   local pos, arr = 0, {}
   for st, sp in function()
-    do return string.find, input, delimiter, pos end
-    return string.find, input, delimiter, pos, true
+    return string.find(input, delimiter, pos, true)
   end, nil, nil, nil do
     table.insert(arr, string.sub(input, pos, st - 1))
     pos = sp + 1

@@ -17,8 +17,7 @@ end
 
 function LeadCfgUtils.GetPlayerGerderHeadIcon()
   local genderTid = PlayerDataUtils.GetGender()
-  do return LeadCfgUtils.GetCfgField, "AVGAvatarRes" end
-  return LeadCfgUtils.GetCfgField, "AVGAvatarRes", genderTid
+  return LeadCfgUtils.GetCfgField("AVGAvatarRes", genderTid)
 end
 
 return LeadCfgUtils

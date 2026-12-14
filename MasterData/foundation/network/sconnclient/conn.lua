@@ -19,17 +19,14 @@ local function resolve(host)
   if not addr_tbl then
     return false, socket.gai_strerror(err) .. "[" .. tostring(err) .. "]"
   end
-  do return assert end
-  return assert, addr_tbl[1], "[", tostring(err), "]"
+  return assert(addr_tbl[1])
 end
 
 local function dial(network, addr, port)
   if "tcp" == network then
-    do return tcp.new, addr end
-    return tcp.new, addr, port, nil
+    return tcp.new(addr, port)
   elseif "kcp" == network then
-    do return kcp.new, addr end
-    return kcp.new, addr, port, nil
+    return kcp.new(addr, port)
   else
     error(string.format("invalid network:%s", network))
   end
@@ -46,8 +43,7 @@ local function connect(network, addr, port)
       v_check_connect = true,
       v_total_send = 0
     }
-    do return setmetatable, raw end
-    return setmetatable, raw, {__index = mt}, mt
+    return setmetatable(raw, {__index = mt})
   else
     if fd and fd.v_fd then
       fd.v_fd:close()
@@ -61,8 +57,7 @@ local function connect_host(network, host, port)
   if not addr then
     return false, err
   end
-  do return connect, network, addr end
-  return connect, network, addr, port
+  return connect(network, addr, port)
 end
 
 local function _check_connect(self)
@@ -101,16 +96,14 @@ function mt:recv_msg(out_msg, header_len, endian)
   local recv_buf = self.v_fd.v_recv_buf
   header_len = header_len or DEF_MSG_HEADER_LEN
   endian = endian or DEF_MSG_ENDIAN
-  do return recv_buf.pop_all_block, recv_buf, out_msg, header_len end
-  return recv_buf.pop_all_block, recv_buf, out_msg, header_len, endian
+  return recv_buf:pop_all_block(out_msg, header_len, endian)
 end
 
 function mt:pop_msg(header_len, endian)
   local recv_buf = self.v_fd.v_recv_buf
   header_len = header_len or DEF_MSG_HEADER_LEN
   endian = endian or DEF_MSG_ENDIAN
-  do return recv_buf.pop_block, recv_buf, header_len end
-  return recv_buf.pop_block, recv_buf, header_len, endian
+  return recv_buf:pop_block(header_len, endian)
 end
 
 function mt:send(data)
@@ -118,8 +111,7 @@ function mt:send(data)
 end
 
 function mt:recv(out)
-  do return self.v_fd.v_recv_buf.pop_all, self.v_fd.v_recv_buf end
-  return self.v_fd.v_recv_buf.pop_all, self.v_fd.v_recv_buf, out
+  return self.v_fd.v_recv_buf:pop_all(out)
 end
 
 function mt:update(msnow)
@@ -165,8 +157,7 @@ function mt:flush_send()
 end
 
 function mt:getsockname()
-  do return self.v_fd.v_fd.getsockname end
-  return self.v_fd.v_fd.getsockname, self.v_fd.v_fd
+  return self.v_fd.v_fd:getsockname()
 end
 
 function mt:new_connect(network, addr, port)
@@ -194,8 +185,7 @@ end
 
 function mt:poll(events, timeout)
   if self.v_fd and self.v_fd.v_fd and self.v_fd.v_fd.poll then
-    do return self.v_fd.v_fd.poll, self.v_fd.v_fd, events end
-    return self.v_fd.v_fd.poll, self.v_fd.v_fd, events, timeout
+    return self.v_fd.v_fd:poll(events, timeout)
   end
 end
 

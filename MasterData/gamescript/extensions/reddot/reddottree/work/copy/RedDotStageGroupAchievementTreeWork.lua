@@ -6,14 +6,18 @@ function RedDotStageGroupAchievementTreeWork:ctor(args)
 end
 
 function RedDotStageGroupAchievementTreeWork:Execute()
-  local curGroupData = CopyMainModel.Instance:GetGroupData(self.stageGroupTid)
+  return self:IsGroupAchievementRed(self.stageGroupTid)
+end
+
+function RedDotStageGroupAchievementTreeWork:IsGroupAchievementRed(groupTid)
+  local curGroupData = CopyMainModel.Instance:GetGroupData(groupTid)
   if not curGroupData or not curGroupData.stageList then
     return false
   end
   for _, stageData in ipairs(curGroupData.stageList) do
     if not stageData.achivement or not table.next(stageData.achivement) then
     else
-      for stageId, achieveState in pairs(stageData.achivement) do
+      for _, achieveState in pairs(stageData.achivement) do
         if achieveState == cd.MainCopyAchieveState.IsFinish then
           return true
         end

@@ -16,8 +16,7 @@ function CardChangeViewPanel:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Change, System.fn(self, self.OnClickChange), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Event_ChangeCard_String_3"
+    return LT.Text("Event_ChangeCard_String_3")
   end)
   self.tips.value = CardDataUtils.GetCardKeywordTips(self.tid)
   Logger.Debug("tipslength: " .. #self.tips.value)

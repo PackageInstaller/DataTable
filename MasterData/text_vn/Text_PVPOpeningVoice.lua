@@ -51,7 +51,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Đừng khen tôi, tiệm chỉ là giao dịch công bằng thôi, nếu có quá nhiều khách chỉ nhìn mà không mua, tôi cũng sẽ thấy phiền."
   },
   PVPOpeningVoice_100016_AwakerVoiceContent = {
-    Text = "Có phải là một kẻ nô lệ sợ hãi mà không hiểu? Tốt, thật thú vị trong việc huấn luyện."
+    Text = "Một tên nô lệ không biết sợ hãi sao? Rất tốt, rất có hứng thú dạy dỗ."
   },
   PVPOpeningVoice_100017_AwakerVoiceContent = {
     Text = "Thật không ngờ lại có thần linh yêu cầu tín đồ từ bỏ toàn bộ khát vọng, quả là một đức tin nhàm chán."
@@ -423,7 +423,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Biến thành... tro..."
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "Chiến hạm Nautilus, tiến lên với tốc độ tối đa!"
+    Text = "Tàu Ảo Ảnh, tiến hết tốc lực!"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
     Text = "Một lỗi lầm chỉ cần bị trừng phạt, hai lỗi lầm thì là ngu ngốc, tôi ghét những kẻ hầu ngu ngốc."
@@ -1146,6 +1146,72 @@ local Text_PVPOpeningVoice = readonly({
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "Không biết miếng bánh ngon nào dễ nuốt nhất nhỉ……?"
   },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời dành cho Thần Vương tulô"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_154173_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
+  PVPOpeningVoice_154174_AwakerVoiceContent = {
+    Text = "Văn bản tạm thời"
+  },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "Hình như khi lén lút đã giẫm phải một cành cây..."
   },
@@ -1711,7 +1777,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Xin hãy chứng kiến, cảnh tượng thật này——"
   },
   PVPOpeningVoice_99927_AwakerVoiceContent = {
-    Text = "Xin hãy lắng nghe bài thơ tình của chim sơn ca về hoa hồng này nhé!"
+    Text = "Xin hãy lắng nghe bài thơ tình của chú chim dạ oanh này dành cho hoa hồng!"
   },
   PVPOpeningVoice_99928_AwakerVoiceContent = {
     Text = "Hiểu rồi, huấn luyện viên Alva!"

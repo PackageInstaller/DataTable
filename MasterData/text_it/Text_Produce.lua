@@ -39,10 +39,10 @@ local Text_Produce = readonly({
     Text = "Bacio della Musa"
   },
   Produce_55173_UnlockTips = {
-    Text = "Si sblocca dopo aver attivato \"Tutto Germoglia\" in \"Risonanza: Elegia del Giardino\""
+    Text = "Si sblocca dopo aver attivato \"Tutto Cresce\" in \"Risonanza: Elegia del Giardino\""
   },
   Produce_55173_WorldviewText = {
-    Text = "Vagare per il Mondo di Poesia e sperimentare il battesimo della bellezza.\nQuando meno te lo aspetti, la Musa ti bacerà la fronte."
+    Text = "Vagabonda attraverso il Mondo di Poesia e lascia che la bellezza ti pervada.\nIn un momento d'incuria, la Musa poserà un bacio sulla tua fronte."
   },
   Produce_56437_Name = {
     Text = "Decreto del Sovrano"
@@ -75,13 +75,13 @@ local Text_Produce = readonly({
     Text = "Crociera Onirica"
   },
   Produce_88982_WorldviewText = {
-    Text = "Questo è il sogno di Castor, vagare attraverso l'oscuro sotterraneo durante innumerevoli notti, cercando incessantemente quell'uscita che irradia una calda luce. Per favore, seguilo, accompagnalo e guidalo verso quel futuro di speranza."
+    Text = "Questo è il sogno di Castor, in cui vagava attraverso l'oscuro sotterraneo in innumerevoli notti, cercando senza sosta un'uscita che irradiasse una calda luce. Seguilo, accompagnalo e guidalo verso quel futuro di speranza."
   },
   Produce_95258_Name = {
     Text = "Falò Silenzioso"
   },
   Produce_95258_WorldviewText = {
-    Text = "Questo banchetto non conosce caos, né clamore, solo la nostalgia del passato. Il vino nei calici è così delizioso che nessuno desidera risvegliarsi."
+    Text = "Questo Banchetto non conobbe caos, né clamore — solo un passato prezioso degno di essere ricordato. Il vino nei calici era così squisito che nessuno desiderava risvegliarsi."
   },
   Produce_97706_Name = {
     Text = "Carnevale Profano"

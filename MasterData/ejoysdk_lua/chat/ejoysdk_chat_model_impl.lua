@@ -752,8 +752,7 @@ function M:set_session_attr(session_attrs)
       end
     end
   end
-  do return EC.set_session_attrs, destination end
-  return EC.set_session_attrs, destination, session_attrs, pairs(session_attrs)
+  return EC.set_session_attrs(destination, session_attrs)
 end
 
 function M:_get_latest_session_cb(ret)
@@ -925,16 +924,14 @@ function M:get_to_user_session_id(user_id)
   if user_id1 > user_id2 then
     user_id1, user_id2 = user_id2, user_id1
   end
-  do return string.format, "%s:%s", user_id1 end
-  return string.format, "%s:%s", user_id1, user_id2
+  return string.format("%s:%s", user_id1, user_id2)
 end
 
 function M:get_system_session_id()
   if not self.user_id then
     return nil
   end
-  do return string.format, "system:%s" end
-  return string.format, "system:%s", self.user_id
+  return string.format("system:%s", self.user_id)
 end
 
 function M:send_rich_text(session_id, data, at_list, quote_msg_ids)
@@ -946,8 +943,7 @@ function M:send_rich_text(session_id, data, at_list, quote_msg_ids)
       extend_data = data.extend_data
     }
   }
-  do return self.send, self, "send_rich_text", session_id, content, at_list end
-  return self.send, self, "send_rich_text", session_id, content, at_list, quote_msg_ids
+  return self:send("send_rich_text", session_id, content, at_list, quote_msg_ids)
 end
 
 function M:send(task_name, session_id, content, at_list, quote_msg_ids, last_send_id)
@@ -995,11 +991,9 @@ function M:resend(_send_id)
   local content = params.content
   if content and content.type == "res" and content.data and content.data.res_type == "image" then
     local mock_msg = self:_create_mock_msg(params)
-    do return self._inner_send_real_image_msg, self end
-    return self._inner_send_real_image_msg, self, mock_msg, nil, nil, nil, nil
+    return self:_inner_send_real_image_msg(mock_msg)
   end
-  do return self.send, self, "resend", params.session_id, content, params.at_list, params.quote_msg_ids end
-  return self.send, self, "resend", params.session_id, content, params.at_list, params.quote_msg_ids, _send_id
+  return self:send("resend", params.session_id, content, params.at_list, params.quote_msg_ids, _send_id)
 end
 
 function M:send_rich_text_mock(session_id, data, at_list, quote_msg_ids)
@@ -1011,8 +1005,7 @@ function M:send_rich_text_mock(session_id, data, at_list, quote_msg_ids)
       extend_data = data.extend_data
     }
   }
-  do return self.send_mock, self, session_id, content, at_list end
-  return self.send_mock, self, session_id, content, at_list, quote_msg_ids
+  return self:send_mock(session_id, content, at_list, quote_msg_ids)
 end
 
 function M:send_mock(session_id, content, at_list, quote_msg_ids)
@@ -1485,8 +1478,7 @@ end
 function M:audit_group_reserve_member(_params, cb)
   _params = _params or {}
   _params.cmd = "audit_group_reserve_member"
-  do return self.rpc_call, self, _params end
-  return self.rpc_call, self, _params, cb
+  return self:rpc_call(_params, cb)
 end
 
 function M:get_group_reserve_member(_params, cb)
@@ -3067,8 +3059,7 @@ function M:is_ignore_session(session_id)
 end
 
 function M:get_ignore_data()
-  do return end
-  return chat_cache.get_ignore_data
+  return chat_cache.get_ignore_data()
 end
 
 function M:async_get_my_groups(cb)
@@ -3217,8 +3208,7 @@ function M:_update_group_voice_mute_info(group_id)
 end
 
 function M:get_group_cache(group_id)
-  do return E_UTILS.deepcopy end
-  return E_UTILS.deepcopy, self.groups[group_id] or {}
+  return E_UTILS.deepcopy(self.groups[group_id] or {})
 end
 
 function M:_inner_send_real_image_msg(mock_msg, image_process_fail_cb)

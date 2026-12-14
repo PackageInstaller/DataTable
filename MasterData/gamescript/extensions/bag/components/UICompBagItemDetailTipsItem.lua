@@ -11,8 +11,7 @@ function UICompBagItemDetailTipsItem:_GetItemData()
   if 0 == curUid then
     return
   end
-  do return ItemDataUtils.GetItemByUid end
-  return ItemDataUtils.GetItemByUid, curUid
+  return ItemDataUtils.GetItemByUid(curUid)
 end
 
 return UICompBagItemDetailTipsItem

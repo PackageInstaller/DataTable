@@ -80,8 +80,7 @@ local function get_bucket_list()
   local bucket_list_str = Cfg.get_log_bucket()
   local bucket_list = StringUtils.split(bucket_list_str, "|")
   if not next(bucket_list) then
-    do return end
-    return get_default_bucket_list, bucket_list, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return get_default_bucket_list()
   end
   local custom_bucket_num = 0
   used_bucket_list = {}
@@ -94,8 +93,7 @@ local function get_bucket_list()
     end
   end
   if 0 == custom_bucket_num then
-    do return end
-    return get_default_bucket_list, ipairs(bucket_list)
+    return get_default_bucket_list()
   end
   return used_bucket_list
 end
@@ -141,8 +139,7 @@ local function get_log_src(level)
   if not is_source_come_from_file(src) then
     return nil
   end
-  do return sformat, "%s:%s", src end
-  return sformat, "%s:%s", src, info.currentline
+  return sformat("%s:%s", src, info.currentline)
 end
 
 local function table_serialize(root)
@@ -153,13 +150,11 @@ local function table_serialize(root)
       return cache[t]
     end
     if "table" ~= type(t) then
-      do return sformat, " [%s]", tostring(t) end
-      return sformat, " [%s]", tostring(t)
+      return sformat(" [%s]", tostring(t))
     end
     local mt = getmetatable(t)
     if mt and mt.__tostring then
-      do return sformat, " {%s}", tostring(t) end
-      return sformat, " {%s}", tostring(t)
+      return sformat(" {%s}", tostring(t))
     end
     cache[t] = sformat(" {%s}", t == root and "." or name)
     local temp = {}
@@ -169,45 +164,35 @@ local function table_serialize(root)
       local next_name = sformat("%s.%s", name, key)
       temp[#temp + 1] = sformat("+%s%s", key, _dump(v, next_space, next_name))
     end
-    do return tconcat, temp, sformat([[
+    return tconcat(temp, sformat([[
 
-%s]], space) end
-    return tconcat, temp, sformat([[
-
-%s]], space)
+%s]], space))
   end
   
-  do return _dump, root, "" end
-  return _dump, root, "", ""
+  return _dump(root, "", "")
 end
 
 local function simple_serialize(_, s)
-  do return tostring end
-  return tostring, s
+  return tostring(s)
 end
 
 local function strict_serialize(_, s)
   if "table" == type(s) then
-    do return table_serialize end
-    return table_serialize, s
+    return table_serialize(s)
   else
-    do return tostring end
-    return tostring, s
+    return tostring(s)
   end
 end
 
 local function serialize(level, s)
   if level < INFO and "table" == type(s) then
-    do return table_serialize end
-    return table_serialize, s
+    return table_serialize(s)
   end
-  do return tostring end
-  return tostring, s
+  return tostring(s)
 end
 
 local function simple_string_format(_, _, format, ...)
-  do return sformat, format, ... end
-  return sformat, format, ...
+  return sformat(format, ...)
 end
 
 local function strict_string_format(seri, level, format, ...)
@@ -218,17 +203,14 @@ local function strict_string_format(seri, level, format, ...)
   for i = 1, n do
     t[i] = seri(level, t[i])
   end
-  do return sformat, format, tunpack(t, 1, n) end
-  return sformat, format, tunpack(t, 1, n)
+  return sformat(format, tunpack(t, 1, n))
 end
 
 local function string_format(seri, level, format, ...)
   if level < INFO then
-    do return strict_string_format, seri, level, format, ... end
-    return strict_string_format, seri, level, format, ...
+    return strict_string_format(seri, level, format, ...)
   else
-    do return sformat, format, ... end
-    return sformat, format, ...
+    return sformat(format, ...)
   end
 end
 
@@ -246,18 +228,13 @@ function logger:stats()
 end
 
 local function readonly(record)
-  do return setmetatable, {} end
-  return setmetatable, {}, {
+  return setmetatable({}, {
     __index = record,
     __newindex = error,
     __pairs = function(_)
-      do return pairs end
-      return pairs, record
+      return pairs(record)
     end
-  }, function(_)
-    do return pairs end
-    return pairs, record
-  end
+  })
 end
 
 function logger:ilog(level, ...)
@@ -266,13 +243,11 @@ function logger:ilog(level, ...)
   for i = 1, n do
     concat_buffer[i] = seri(level, select(i, ...))
   end
-  do return tconcat, concat_buffer, " ", 1 end
-  return tconcat, concat_buffer, " ", 1, n, seri(level, select(i, ...)), level, select(i, ...)
+  return tconcat(concat_buffer, " ", 1, n)
 end
 
 function logger:flog(level, format, ...)
-  do return self.string_format, self.serialize, level, format, ... end
-  return self.string_format, self.serialize, level, format, ...
+  return self.string_format(self.serialize, level, format, ...)
 end
 
 function logger:slog(level, structure, ...)
@@ -301,8 +276,7 @@ function logger:log(level, format_type, stack_depth, ...)
   local tags = self:get_tag()
   local record = save_to_buckets("log", modname, level, timestamp, src, tags, self[format_type](self, level, ...))
   if self.callback and level <= self.callback_level then
-    do return self.callback, "log" end
-    return self.callback, "log", record, timestamp, src, tags, self[format_type](self, level, ...)
+    return self.callback("log", record)
   end
 end
 
@@ -323,101 +297,82 @@ function logger:manual_log(level, log_src, log_time, format_type, stack_depth, .
   local tags = self:get_tag()
   local record = save_to_buckets("log", modname, level, timestamp, src, tags, self[format_type](self, level, ...))
   if self.callback and level <= self.callback_level then
-    do return self.callback, "log" end
-    return self.callback, "log", record, timestamp, src, tags, self[format_type](self, level, ...)
+    return self.callback("log", record)
   end
 end
 
 local ExtStackDepth = 1
 
 function logger:ManualLog(level, log_src, log_time, ...)
-  do return self.manual_log, self, level, log_src, log_time, "ilog", ExtStackDepth, ... end
-  return self.manual_log, self, level, log_src, log_time, "ilog", ExtStackDepth, ...
+  return self:manual_log(level, log_src, log_time, "ilog", ExtStackDepth, ...)
 end
 
 function logger:ManualLogS(level, log_src, log_time, ...)
-  do return self.manual_log, self, level, log_src, log_time, "slog", ExtStackDepth, ... end
-  return self.manual_log, self, level, log_src, log_time, "slog", ExtStackDepth, ...
+  return self:manual_log(level, log_src, log_time, "slog", ExtStackDepth, ...)
 end
 
 function logger:ManualLogf(level, log_src, log_time, ...)
-  do return self.manual_log, self, level, log_src, log_time, "flog", ExtStackDepth, ... end
-  return self.manual_log, self, level, log_src, log_time, "flog", ExtStackDepth, ...
+  return self:manual_log(level, log_src, log_time, "flog", ExtStackDepth, ...)
 end
 
 function logger:Debug(...)
-  do return self.log, self, DEBUG, "ilog", ExtStackDepth, ... end
-  return self.log, self, DEBUG, "ilog", ExtStackDepth, ...
+  return self:log(DEBUG, "ilog", ExtStackDepth, ...)
 end
 
 function logger:Debugf(...)
-  do return self.log, self, DEBUG, "flog", ExtStackDepth, ... end
-  return self.log, self, DEBUG, "flog", ExtStackDepth, ...
+  return self:log(DEBUG, "flog", ExtStackDepth, ...)
 end
 
 function logger:DebugS(...)
-  do return self.log, self, DEBUG, "slog", ExtStackDepth, ... end
-  return self.log, self, DEBUG, "slog", ExtStackDepth, ...
+  return self:log(DEBUG, "slog", ExtStackDepth, ...)
 end
 
 function logger:Info(...)
-  do return self.log, self, INFO, "ilog", ExtStackDepth, ... end
-  return self.log, self, INFO, "ilog", ExtStackDepth, ...
+  return self:log(INFO, "ilog", ExtStackDepth, ...)
 end
 
 function logger:Infof(...)
-  do return self.log, self, INFO, "flog", ExtStackDepth, ... end
-  return self.log, self, INFO, "flog", ExtStackDepth, ...
+  return self:log(INFO, "flog", ExtStackDepth, ...)
 end
 
 function logger:InfoS(...)
-  do return self.log, self, INFO, "slog", ExtStackDepth, ... end
-  return self.log, self, INFO, "slog", ExtStackDepth, ...
+  return self:log(INFO, "slog", ExtStackDepth, ...)
 end
 
 function logger:Warning(...)
-  do return self.log, self, WARNING, "ilog", ExtStackDepth, ... end
-  return self.log, self, WARNING, "ilog", ExtStackDepth, ...
+  return self:log(WARNING, "ilog", ExtStackDepth, ...)
 end
 
 function logger:Warningf(...)
-  do return self.log, self, WARNING, "flog", ExtStackDepth, ... end
-  return self.log, self, WARNING, "flog", ExtStackDepth, ...
+  return self:log(WARNING, "flog", ExtStackDepth, ...)
 end
 
 function logger:WarningS(...)
-  do return self.log, self, WARNING, "slog", ExtStackDepth, ... end
-  return self.log, self, WARNING, "slog", ExtStackDepth, ...
+  return self:log(WARNING, "slog", ExtStackDepth, ...)
 end
 
 function logger:Error(...)
-  do return self.log, self, ERROR, "ilog", ExtStackDepth, ... end
-  return self.log, self, ERROR, "ilog", ExtStackDepth, ...
+  return self:log(ERROR, "ilog", ExtStackDepth, ...)
 end
 
 function logger:Errorf(...)
-  do return self.log, self, ERROR, "flog", ExtStackDepth, ... end
-  return self.log, self, ERROR, "flog", ExtStackDepth, ...
+  return self:log(ERROR, "flog", ExtStackDepth, ...)
 end
 
 function logger:ErrorS(...)
-  do return self.log, self, ERROR, "slog", ExtStackDepth, ... end
-  return self.log, self, ERROR, "slog", ExtStackDepth, ...
+  return self:log(ERROR, "slog", ExtStackDepth, ...)
 end
 
 function logger:Critical(...)
-  do return self.log, self, CRITICAL, "ilog", ExtStackDepth, ... end
-  return self.log, self, CRITICAL, "ilog", ExtStackDepth, ...
+  return self:log(CRITICAL, "ilog", ExtStackDepth, ...)
 end
 
 function logger:Criticalf(...)
-  do return self.log, self, CRITICAL, "flog", ExtStackDepth, ... end
-  return self.log, self, CRITICAL, "flog", ExtStackDepth, ...
+  return self:log(CRITICAL, "flog", ExtStackDepth, ...)
 end
 
 function logger:CriticalS(...)
-  do return self.log, self, CRITICAL, "slog", ExtStackDepth, ... end
-  return self.log, self, CRITICAL, "slog", ExtStackDepth, ...
+  return self:log(CRITICAL, "slog", ExtStackDepth, ...)
 end
 
 function logger:set_module(module_name)
@@ -465,8 +420,7 @@ local function get_perror_level(self, level)
 end
 
 local function slog_unescape(msg)
-  do return sgsub, msg, "([{}])" end
-  return sgsub, msg, "([{}])", "%0%0"
+  return sgsub(msg, "([{}])", "%0%0")
 end
 
 local function separate_traceback(msg, tcb)
@@ -486,8 +440,7 @@ end
 
 local function log_traceback(self, log_lv, err_type, err_msg, stack_depth)
   local msg, tcb = separate_traceback(slog_unescape(tostring(err_msg)), debug.traceback(nil, stack_depth + 1))
-  do return self.log, self, log_lv, "slog", stack_depth, (sformat("<%s> %s {traceback}", err_type, msg)) end
-  return self.log, self, log_lv, "slog", stack_depth, sformat("<%s> %s {traceback}", err_type, msg), tcb, err_type, msg
+  return self:log(log_lv, "slog", stack_depth, sformat("<%s> %s {traceback}", err_type, msg), tcb)
 end
 
 local DoErrorStackDepth = 2
@@ -496,8 +449,7 @@ local function do_error(self, err_type, err_msg, err_lv)
   stats.traceback_cnt = stats.traceback_cnt + 1
   local log_lv = get_perror_level(self, DoErrorStackDepth)
   log_traceback(self, log_lv, err_type, err_msg, DoErrorStackDepth)
-  do return error, err_msg end
-  return error, err_msg, err_lv, err_type, err_msg, DoErrorStackDepth
+  return error(err_msg, err_lv)
 end
 
 local DefAssertMsg = "assertion failed!"
@@ -508,8 +460,7 @@ function logger:Assert(v, ...)
     return v, ...
   end
   local message = select("#", ...) > 0 and (...) or DefAssertMsg
-  do return do_error, self, "assert", message end
-  return do_error, self, "assert", message, AssertErrLv
+  return do_error(self, "assert", message, AssertErrLv)
 end
 
 function logger:SError(message, level)
@@ -517,15 +468,13 @@ function logger:SError(message, level)
   if level > 0 then
     level = level + 1
   end
-  do return do_error, self, "error", message end
-  return do_error, self, "error", message, level
+  return do_error(self, "error", message, level)
 end
 
 local XpcallMsghStackDepth = 1
 
 function logger:xpcall_msgh(msg)
-  do return log_traceback, self, CRITICAL, "error", msg end
-  return log_traceback, self, CRITICAL, "error", msg, XpcallMsghStackDepth
+  return log_traceback(self, CRITICAL, "error", msg, XpcallMsghStackDepth)
 end
 
 local tags = {}
@@ -649,8 +598,7 @@ function logger.new(module_name)
   obj.serialize = strict_serialize
   obj.string_format = strict_string_format
   obj.pcalls = {}
-  do return setmetatable, obj end
-  return setmetatable, obj, logger, ERROR
+  return setmetatable(obj, logger)
 end
 
 logger.set_bucket = set_bucket

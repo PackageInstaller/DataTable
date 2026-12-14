@@ -680,87 +680,6 @@ local Text_StageGroup = readonly({
   StageGroup_146257_TypeText = {
     Text = "Расследование"
   },
-  StageGroup_146787_Desc = {
-    Text = "Прошедшие поколения не помнят никого, и грядущие поколения не будут помнить тех, кто придёт после.\nПривязанность к ушедшему подобна ловле ветра, вот почему я возненавидел жизнь."
-  },
-  StageGroup_146787_Name = {
-    Text = "Пятидневная история"
-  },
-  StageGroup_146787_TypeText = {
-    Text = "Погружение в сознание"
-  },
-  StageGroup_146788_Name = {
-    Text = "временный текст"
-  },
-  StageGroup_146788_TypeText = {
-    Text = "временный текст"
-  },
-  StageGroup_146789_Name = {
-    Text = "временный текст"
-  },
-  StageGroup_146789_TypeText = {
-    Text = "временный текст"
-  },
-  StageGroup_146790_Name = {
-    Text = "временный текст"
-  },
-  StageGroup_146790_TypeText = {
-    Text = "временный текст"
-  },
-  StageGroup_146791_Name = {
-    Text = "временный текст"
-  },
-  StageGroup_146791_TypeText = {
-    Text = "временный текст"
-  },
-  StageGroup_146792_Desc = {
-    Text = "Прошедшие поколения не помнят никого, и грядущие поколения не будут помнить тех, кто придёт после.\nПривязанность к ушедшему подобна ловле ветра, вот почему я возненавидел жизнь."
-  },
-  StageGroup_146792_Name = {
-    Text = "Пятидневная история"
-  },
-  StageGroup_146792_TypeText = {
-    Text = "Погружение в сознание"
-  },
-  StageGroup_146793_Name = {
-    Text = "временный текст"
-  },
-  StageGroup_146793_TypeText = {
-    Text = "временный текст"
-  },
-  StageGroup_146794_Name = {
-    Text = "временный текст"
-  },
-  StageGroup_146794_TypeText = {
-    Text = "временный текст"
-  },
-  StageGroup_146795_Desc = {
-    Text = "Прошедшие поколения не помнят никого, и грядущие поколения не будут помнить тех, кто придёт после.\nПривязанность к ушедшему подобна ловле ветра, вот почему я возненавидел жизнь."
-  },
-  StageGroup_146795_Name = {
-    Text = "Пятидневная история"
-  },
-  StageGroup_146795_TypeText = {
-    Text = "Погружение в сознание"
-  },
-  StageGroup_146796_Name = {
-    Text = "временный текст"
-  },
-  StageGroup_146796_TypeText = {
-    Text = "временный текст"
-  },
-  StageGroup_146797_Name = {
-    Text = "временный текст"
-  },
-  StageGroup_146797_TypeText = {
-    Text = "временный текст"
-  },
-  StageGroup_146798_Name = {
-    Text = "временный текст"
-  },
-  StageGroup_146798_TypeText = {
-    Text = "временный текст"
-  },
   StageGroup_147362_Name = {
     Text = "временный текст"
   },
@@ -836,6 +755,196 @@ local Text_StageGroup = readonly({
   StageGroup_147780_TypeText = {
     Text = "Мчащийся экспресс наслаждений"
   },
+  StageGroup_148848_Name = {
+    Text = "Опасное место"
+  },
+  StageGroup_148848_TypeText = {
+    Text = "Путешествие в поисках Святого Грааля"
+  },
+  StageGroup_148849_Name = {
+    Text = "Паломничество к обиде"
+  },
+  StageGroup_148849_TypeText = {
+    Text = "Путешествие в поисках Святого Грааля"
+  },
+  StageGroup_148850_Name = {
+    Text = "Бесплотный рыцарь"
+  },
+  StageGroup_148850_TypeText = {
+    Text = "Путешествие в поисках Святого Грааля"
+  },
+  StageGroup_148851_Desc = {
+    Text = "Прошедшие поколения не помнят никого, и грядущие поколения не будут помнить тех, кто придёт после.\nПривязанность к ушедшему подобна ловле ветра, вот почему я возненавидел жизнь."
+  },
+  StageGroup_148851_Name = {
+    Text = "Пентамерон"
+  },
+  StageGroup_148851_TypeText = {
+    Text = "Погружение в сознание"
+  },
+  StageGroup_148852_Name = {
+    Text = "Край пустоши"
+  },
+  StageGroup_148852_TypeText = {
+    Text = "Путешествие в поисках Святого Грааля"
+  },
+  StageGroup_148853_Name = {
+    Text = "Несостоявшаяся встреча"
+  },
+  StageGroup_148853_TypeText = {
+    Text = "Путешествие в поисках Святого Грааля"
+  },
+  StageGroup_148854_Name = {
+    Text = "Возвращение к свету"
+  },
+  StageGroup_148854_TypeText = {
+    Text = "Путешествие в поисках Святого Грааля"
+  },
+  StageGroup_148855_Desc = {
+    Text = "Прошедшие поколения не помнят никого, и грядущие поколения не будут помнить тех, кто придёт после.\nПривязанность к ушедшему подобна ловле ветра, вот почему я возненавидел жизнь."
+  },
+  StageGroup_148855_Name = {
+    Text = "Пентамерон"
+  },
+  StageGroup_148855_TypeText = {
+    Text = "Погружение в сознание"
+  },
+  StageGroup_148856_Name = {
+    Text = "Кости былых сражений"
+  },
+  StageGroup_148856_TypeText = {
+    Text = "Путешествие в поисках Святого Грааля"
+  },
+  StageGroup_148857_Desc = {
+    Text = "Прошедшие поколения не помнят никого, и грядущие поколения не будут помнить тех, кто придёт после.\nПривязанность к ушедшему подобна ловле ветра, вот почему я возненавидел жизнь."
+  },
+  StageGroup_148857_Name = {
+    Text = "Пентамерон"
+  },
+  StageGroup_148857_TypeText = {
+    Text = "Погружение в сознание"
+  },
+  StageGroup_148858_Name = {
+    Text = "Тёмная башня"
+  },
+  StageGroup_148858_TypeText = {
+    Text = "Путешествие в поисках Святого Грааля"
+  },
+  StageGroup_148859_Name = {
+    Text = "Соблазн призрачной тени"
+  },
+  StageGroup_148859_TypeText = {
+    Text = "Путешествие в поисках Святого Грааля"
+  },
+  StageGroup_151447_Desc = {
+    Text = "временный текст"
+  },
+  StageGroup_151447_Name = {
+    Text = "временный текст"
+  },
+  StageGroup_151447_TypeText = {
+    Text = "Трудное расследование"
+  },
+  StageGroup_151448_Desc = {
+    Text = "временный текст"
+  },
+  StageGroup_151448_Name = {
+    Text = "временный текст"
+  },
+  StageGroup_151448_TypeText = {
+    Text = "Расследование"
+  },
+  StageGroup_151834_Name = {
+    Text = "Город просыпается"
+  },
+  StageGroup_151834_TypeText = {
+    Text = "Детективная ночь"
+  },
+  StageGroup_151835_Name = {
+    Text = "Ведьма"
+  },
+  StageGroup_151835_TypeText = {
+    Text = "Детективная ночь"
+  },
+  StageGroup_151836_Name = {
+    Text = "Охотник"
+  },
+  StageGroup_151836_TypeText = {
+    Text = "Детективная ночь"
+  },
+  StageGroup_151837_Desc = {
+    Text = "Мы все знаем, каким будет конец этой истории, так давай начнём с самого начала.\nДавным-давно, очень-очень давно, кукушка открыла глаза в гнезде воробья."
+  },
+  StageGroup_151837_Name = {
+    Text = "Дневник принцессы"
+  },
+  StageGroup_151837_TypeText = {
+    Text = "Погружение в сознание"
+  },
+  StageGroup_151838_Name = {
+    Text = "Убийцы"
+  },
+  StageGroup_151838_TypeText = {
+    Text = "Детективная ночь"
+  },
+  StageGroup_151839_Name = {
+    Text = "Гадание"
+  },
+  StageGroup_151839_TypeText = {
+    Text = "Детективная ночь"
+  },
+  StageGroup_151840_Name = {Text = "Свита"},
+  StageGroup_151840_TypeText = {
+    Text = "Детективная ночь"
+  },
+  StageGroup_151841_Name = {
+    Text = "Ночь, город засыпает"
+  },
+  StageGroup_151841_TypeText = {
+    Text = "Детективная ночь"
+  },
+  StageGroup_152734_Name = {
+    Text = "временный текст"
+  },
+  StageGroup_152734_TypeText = {
+    Text = "временный текст"
+  },
+  StageGroup_152735_Name = {
+    Text = "временный текст"
+  },
+  StageGroup_152735_TypeText = {
+    Text = "временный текст"
+  },
+  StageGroup_153806_Name = {
+    Text = "временный текст"
+  },
+  StageGroup_153806_TypeText = {
+    Text = "временный текст"
+  },
+  StageGroup_153807_Name = {
+    Text = "временный текст"
+  },
+  StageGroup_153807_TypeText = {
+    Text = "временный текст"
+  },
+  StageGroup_153808_Name = {
+    Text = "временный текст"
+  },
+  StageGroup_153808_TypeText = {
+    Text = "временный текст"
+  },
+  StageGroup_153809_Name = {
+    Text = "временный текст"
+  },
+  StageGroup_153809_TypeText = {
+    Text = "временный текст"
+  },
+  StageGroup_153810_Name = {
+    Text = "временный текст"
+  },
+  StageGroup_153810_TypeText = {
+    Text = "временный текст"
+  },
   StageGroup_15868_Desc = {
     Text = "Обрушенный идол смотрит на своих подданных.\nНаблюдает, как они выживают, плодятся, сражаются, а затем полностью забывают о нем.\nОбрушенный идол тоскует по своим подданным."
   },
@@ -885,7 +994,7 @@ local Text_StageGroup = readonly({
     Text = "Космический остаток"
   },
   StageGroup_15873_Desc = {
-    Text = "Лондиниум известен своей блестящей индустриальной цивилизацией, а также свинцово-серым густым туманом, окутывающим весь город.\nТуман присутствует повсюду и для прохожих представляет собой незначительное и случайное неудобство."
+    Text = "Лондиниум славится своей блистательной промышленной цивилизацией и свинцово-серым густым туманом, окутывающим город.\nТуман здесь повсюду, и для прохожих он кажется скорее случайным, бессмысленным неудобством."
   },
   StageGroup_15873_Name = {
     Text = "Столица жутких туманов"
@@ -1485,7 +1594,7 @@ local Text_StageGroup = readonly({
     Text = "Омут грёз"
   },
   StageGroup_15935_Desc = {
-    Text = "В день отправления, дождь идет мелким дождем. Положи здесь свой надгробный камень, имя и клятву."
+    Text = "В день отправления на Кургане ключей моросит мелкий дождь. \nЗдесь суждено оказаться твоей могиле, твоему имени и твоим клятвам."
   },
   StageGroup_15935_Name = {
     Text = "День поступления"
@@ -3781,7 +3890,7 @@ local Text_StageGroup = readonly({
     Text = "Он видел долгое сновидение.\nЕму снились боги и звёзды, снилось, как пыль превращается в цивилизацию, а цивилизация — в пыль.\nЕму снились Досаждение и любовь, радость и Страх.\nОн резко проснулся. Всё, что было в этом сновидении, никогда не существовало."
   },
   StageGroup_67785_Name = {
-    Text = "Длинный сон истекает"
+    Text = "Когда закончится долгий сон"
   },
   StageGroup_67785_TypeText = {
     Text = "Трудное расследование"
@@ -3790,7 +3899,7 @@ local Text_StageGroup = readonly({
     Text = "Он видел долгое сновидение.\nЕму снились боги и звёзды, снилось, как пыль превращается в цивилизацию, а цивилизация — в пыль.\nЕму снились Досаждение и любовь, радость и Страх.\nОн резко проснулся. Всё, что было в этом сновидении, никогда не существовало."
   },
   StageGroup_67786_Name = {
-    Text = "Длинный сон истекает"
+    Text = "Когда закончится долгий сон"
   },
   StageGroup_67786_TypeText = {
     Text = "Расследование"
@@ -3799,7 +3908,7 @@ local Text_StageGroup = readonly({
     Text = "Он видел долгое сновидение.\nЕму снились боги и звёзды, снилось, как пыль превращается в цивилизацию, а цивилизация — в пыль.\nЕму снились Досаждение и любовь, радость и Страх.\nОн резко проснулся. Всё, что было в этом сновидении, никогда не существовало."
   },
   StageGroup_67787_Name = {
-    Text = "Длинный сон истекает"
+    Text = "Когда закончится долгий сон"
   },
   StageGroup_67787_TypeText = {
     Text = "Расследование безумия"
@@ -5641,7 +5750,7 @@ local Text_StageGroup = readonly({
     Text = "Неспокойный морской прилив"
   },
   StageGroup_81765_Name = {
-    Text = "Взгляд Святого Слона"
+    Text = "Взгляд святого лика"
   },
   StageGroup_81765_TypeText = {
     Text = "Неспокойный морской прилив"
@@ -5677,241 +5786,241 @@ local Text_StageGroup = readonly({
     Text = "Неспокойный морской прилив"
   },
   StageGroup_83339_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83339_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83340_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83340_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83341_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83341_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83342_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83342_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83343_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83343_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83344_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83344_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83345_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83345_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83346_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83346_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83347_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83347_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83348_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83348_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83349_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83349_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83350_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83350_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83351_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83351_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83352_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83352_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83353_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83353_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83354_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83354_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83355_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83355_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83356_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83356_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83357_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83357_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83358_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83358_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83359_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83359_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83360_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83360_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83361_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83361_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83362_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83362_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83363_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83363_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83364_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83364_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83365_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83365_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83366_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83366_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83367_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83367_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83368_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83368_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83369_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83369_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83370_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83370_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83371_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83371_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83372_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83372_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83373_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83373_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83374_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83374_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83375_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83375_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83376_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83376_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83377_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83377_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83378_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83378_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
@@ -6037,661 +6146,661 @@ local Text_StageGroup = readonly({
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83399_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83399_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83400_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83400_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83401_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83401_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83402_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83402_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83403_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83403_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83404_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83404_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83405_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83405_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83406_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83406_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83407_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83407_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83408_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83408_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83409_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83409_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83410_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83410_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83411_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83411_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83412_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83412_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83413_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83413_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83414_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83414_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83415_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83415_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83416_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83416_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83417_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83417_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83418_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83418_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83419_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83419_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83420_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83420_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83421_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83421_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83422_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83422_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83423_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83423_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83424_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83424_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83425_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83425_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83426_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83426_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83427_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83427_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83428_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83428_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83429_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83429_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83430_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83430_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83431_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83431_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83432_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83432_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83433_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83433_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83434_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83434_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83435_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83435_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83436_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83436_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83437_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83437_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83438_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83438_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83439_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83439_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83440_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83440_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83441_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83441_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83442_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83442_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83443_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83443_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83444_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83444_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83445_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83445_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83446_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83446_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83447_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83447_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83448_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83448_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83449_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83449_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83450_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83450_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83451_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83451_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83452_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83452_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83453_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83453_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83454_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83454_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83455_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83455_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83456_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83456_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83457_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83457_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83458_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83458_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83459_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83459_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83460_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83460_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83461_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83461_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83462_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83462_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83463_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83463_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83464_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83464_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83465_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83465_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83466_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83466_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83467_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83467_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83468_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83468_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83469_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83469_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83470_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83470_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83471_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83471_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83472_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83472_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83473_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83473_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83474_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83474_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83475_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83475_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83476_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83476_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83477_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83477_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83478_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83478_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83479_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83479_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83480_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83480_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83481_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83481_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83482_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83482_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83483_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83483_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83484_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83484_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83485_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83485_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83486_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83486_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83487_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83487_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83488_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83488_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83489_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83489_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83490_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83490_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83491_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83491_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83492_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83492_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83493_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83493_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83494_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83494_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83495_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83495_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83496_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83496_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83497_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83497_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83498_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83498_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83499_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83499_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83500_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83500_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83501_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83501_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83502_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83502_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83503_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83503_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83504_Name = {
-    Text = "Волна 4"
+    Text = "Запретная зона 4"
   },
   StageGroup_83504_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83505_Name = {
-    Text = "Волна 5"
+    Text = "Запретная зона 5"
   },
   StageGroup_83505_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83506_Name = {
-    Text = "Волна 1"
+    Text = "Запретная зона 1"
   },
   StageGroup_83506_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83507_Name = {
-    Text = "Волна 2"
+    Text = "Запретная зона 2"
   },
   StageGroup_83507_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"
   },
   StageGroup_83508_Name = {
-    Text = "Волна 3"
+    Text = "Запретная зона 3"
   },
   StageGroup_83508_TypeText = {
     Text = "Состав команды — Очаг D-Бедствия"

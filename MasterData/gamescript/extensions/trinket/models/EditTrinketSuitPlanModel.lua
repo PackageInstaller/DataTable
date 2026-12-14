@@ -71,13 +71,11 @@ function EditTrinketSuitPlanModel:GetEditTrinketUidOnPart(part)
 end
 
 function EditTrinketSuitPlanModel:GetCurEquipTrinketUid()
-  do return self.GetEditTrinketUidOnPart, self end
-  return self.GetEditTrinketUidOnPart, self, self.partType
+  return self:GetEditTrinketUidOnPart(self.partType)
 end
 
 function EditTrinketSuitPlanModel:_GetListExemptUid()
-  do return self.GetCurEquipTrinketUid end
-  return self.GetCurEquipTrinketUid, self
+  return self:GetCurEquipTrinketUid()
 end
 
 function EditTrinketSuitPlanModel:GetCurTrinkets()
@@ -88,8 +86,7 @@ function EditTrinketSuitPlanModel:IsEquipAnyTrinkets()
   if not self.curTrinkets then
     return false
   end
-  do return TrinketModel.Instance.ExistsAnyTrinkets, TrinketModel.Instance end
-  return TrinketModel.Instance.ExistsAnyTrinkets, TrinketModel.Instance, self.curTrinkets
+  return TrinketModel.Instance:ExistsAnyTrinkets(self.curTrinkets)
 end
 
 function EditTrinketSuitPlanModel:IsTrinketInCurPlan(trinketUid)

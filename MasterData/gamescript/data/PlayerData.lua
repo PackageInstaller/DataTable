@@ -16,5 +16,4 @@ PlayerData.pos = {
 }
 PlayerData.statsData = {}
 PlayerData.accountName = ""
-do return Vue.reactive end
-return Vue.reactive, PlayerData
+return Vue.reactive(PlayerData)

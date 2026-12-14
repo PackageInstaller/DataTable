@@ -10,7 +10,7 @@ local Text_State = readonly({
     Text = "Tur Başlangıcı"
   },
   State_100293_Desc = {
-    Text = "Tüm Uyandıranların neden olduğu Aliemus %50 azalır."
+    Text = "Tüm Uyananların Aliemus Üretimi %50 azalır."
   },
   State_100293_Name = {
     Text = "Gölge Benlik"
@@ -88,7 +88,7 @@ local Text_State = readonly({
   State_100527_Desc = {
     Text = "Pickman “Keşif” etkisini tetiklediğinde, “İlham!” seçeneğini sun: 1 yığın “Fantasia” tüket, tüm “Keşif” etkilerini seç ve 1 yığın “Yaratıcılık” kazan."
   },
-  State_100527_Name = {Text = "Vahşet"},
+  State_100527_Name = {Text = "Fantazya"},
   State_100541_Desc = {
     Text = "Pickman 10 yığın \"Yaratıcılık\" biriktirdiğinde ve Yüceltim kullandığında, tüm \"Yaratıcılık\" yığınlarını tüketerek bir \"Fantezi\" yığını kazanır. Ayrıca tüm takım arkadaşlarına 15 Aliemus verir. \"Yaratıcılık\" en fazla 10 yığına kadar birikebilir ve savaşlar arasında korunur."
   },
@@ -147,7 +147,7 @@ local Text_State = readonly({
     Text = "Uçurum Takıntısı"
   },
   State_100619_Desc = {
-    Text = "Güç azaldığında, yalnızca Güç yığınlarının %50’si azaltılır."
+    Text = "Alınan GÜÇ Azaltma %50 azalır."
   },
   State_100619_Name = {
     Text = "Tüketme Direnci"
@@ -195,7 +195,7 @@ local Text_State = readonly({
     Text = "Kehanet Paleti"
   },
   State_116406_Name = {Text = "İleri"},
-  State_116407_Name = {Text = "Boş Durum"},
+  State_116407_Name = {Text = "Boş durum"},
   State_116858_Desc = {
     Text = "Bu Durum, Savunmasız çarpanını kullanır ve bağımsız bir çarpan olarak işler."
   },
@@ -337,7 +337,7 @@ local Text_State = readonly({
     Text = "Okul sıçrama ek tetikleme"
   },
   State_117883_Desc = {
-    Text = "5 yığında, tüm Uyananları derhal mühürle ve niyeti şu şekilde değiştir: \"Lemurya'nın Şanı! +\"."
+    Text = "5 yığında, tüm Uyandırıcılara anında 1 yığın <Exalt_Seal:Taşkınlık Mührü> uygular ve niyeti şu şekilde değiştirir: \"Lemurya'nın Şanı! +\"."
   },
   State_117883_Name = {Text = "Çağır"},
   State_117885_Desc = {
@@ -510,7 +510,7 @@ local Text_State = readonly({
     Text = "Derinlerin Hanımefendisi Uyanmış durumda, oluşturulan Karakter Kalkanı miktarı büyük ölçüde artar!"
   },
   State_118938_Name = {
-    Text = "Yaratılmış Varlık"
+    Text = "Made into Being"
   },
   State_118943_Desc = {
     Text = "Turun sırasında alınan Hasar ikiye katlanır. HP kaybettiğinde, eşit miktarda yığın kaybedersin. Yığınlar 0'a ulaştığında, dokunaç sayısını kalıcı olarak 1 azalt ve yığınları sıfırla; en az 1 dokunaç kalır."
@@ -544,7 +544,7 @@ local Text_State = readonly({
     Text = "Karanlıktaki Huzur"
   },
   State_119059_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>: \"Taşkınlık\"tan sonra, bu tur alınan Aktif Hasarın [StateArg1]%’üne eşit <PVPSacrificeKeyWords:Kurban> tüm düşmanlara uygulanır."
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: \"Taşkınlık\"tan sonra, bu tur alınan Aktif Hasarın [StateArg1]%’üne eşit Kurban tüm düşmanlara uygulanır."
   },
   State_119059_Name = {
     Text = "Mavi Halka Zehri"
@@ -569,7 +569,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_119075_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_119076_Desc = {
     Text = "Ön sırada boş konumlar varsa, eylemden sonra 1 yığın kaybet ve rastgele 1 \"Lemuryalı Uyanan\" Çağır."
@@ -578,7 +578,7 @@ local Text_State = readonly({
     Text = "Sözleşme: Lemuria"
   },
   State_119077_Desc = {
-    Text = "\"Çağrı\" 5 yığına ulaştığında, tüm Uyananları derhal mühürle."
+    Text = "\"Çağrı\" 5 yığına ulaştığında, tüm Uyandırıcılara anında 1 yığın <Exalt_Seal:Taşkınlık Mührü> uygular."
   },
   State_119077_Name = {
     Text = "Miryam Uyanışı!"
@@ -629,7 +629,9 @@ local Text_State = readonly({
   State_119105_Desc = {
     Text = "Öldüğünde tüm \"Hayat Mührü\" yığınlarını kaybedersin. Yığın başına Maksimum HP’nin %1’ini yeniler ve Dokunaç Hasarını %1 artırırsın."
   },
-  State_119105_Name = {Text = "Ahit"},
+  State_119105_Name = {
+    Text = "Yaşam Mührü"
+  },
   State_119106_Name = {
     Text = "Canavarların sanrılı murphy'si kulak misafiri olmayı amaçlıyor"
   },
@@ -676,9 +678,6 @@ local Text_State = readonly({
     Text = "Soğukkanlılık"
   },
   State_119366_Desc = {
-    Text = "Atıldıktan sonra ele dön."
-  },
-  State_119366_Name = {
     Text = "Atıldıktan sonra ele dön."
   },
   State_119367_Name = {
@@ -783,7 +782,7 @@ local Text_State = readonly({
     Text = "Uçurumun loş gelgit sayısı"
   },
   State_119754_Desc = {
-    Text = "Tüm Uyandıranların neden olduğu Aliemus %50 azalır."
+    Text = "Tüm Uyananların Aliemus Üretimi %50 azalır."
   },
   State_119754_Name = {
     Text = "Lanet: Ahmaklık"
@@ -825,7 +824,7 @@ local Text_State = readonly({
     Text = "Yeniden Tutuşan Eller"
   },
   State_119847_Desc = {
-    Text = "Oynamadan önce kartın Arithmetica’sını değiştir"
+    Text = "Oynamadan önce kartın Arithmetica'sını değiştir."
   },
   State_119847_Name = {
     Text = "Oynanmadan önce Arithmetica Maliyetini değiştir"
@@ -852,7 +851,7 @@ local Text_State = readonly({
     Text = "Verilen Aktif ve Dokunaç Hasarı -%35. Mevcut Canınız %50'nin üzerindeyken bu durum dağıtılır."
   },
   State_119960_Name = {
-    Text = "<PurpleKeyWord:Çürüme>"
+    Text = "<RedKeyWord:Çürüme>"
   },
   State_120215_Desc = {
     Text = "Koruyucu'nun turunun başında, eline, <Abyssallock:Rüya Zinciri> yığınlarının sayısına eşit olacak şekilde 1 yığın <SlowIconKeywords:Durgunluk> uygula. Her seferinde Aktif Hasar ile \"\"Cennet Perdesi\"\" kırıldığında, 1 yığın azalt ve saldıran Uyanan'ı 1 tur boyunca Tamamen Mühürle."
@@ -890,7 +889,9 @@ local Text_State = readonly({
   State_120320_Desc = {
     Text = "Her yığın, uygulanan bir sonraki \"Sanrı Prensesi\" \"Doğum Ritüeli\"ni %20 artırır, en fazla 5 yığına kadar birikir. 5 yığına ulaşıldıktan sonra, bir sonraki \"Sanrı Prensesi\" hasar sayısını ikiye katlar."
   },
-  State_120320_Name = {Text = "Ahit"},
+  State_120320_Name = {
+    Text = "Yaşam Mührü"
+  },
   State_120321_Desc = {
     Text = "Her yığın, alınan Aktif veya Dokunaç Hasarının %1'i kadar \"Kurban\" yığını uygular. En fazla 75 yığın olur. Tur sonunda kaldırılır."
   },
@@ -1032,13 +1033,13 @@ local Text_State = readonly({
   State_121151_Name = {
     Text = "<SeastriderCurse:Denizci Laneti>"
   },
-  State_121210_Name = {
+  State_121210_Desc = {
     Text = "Tüm düşmanlara 2 kez etkili olacak şekilde negatif bir <PVPWonderfulEffectKeywords:Harika Etki> bahşet."
   },
-  State_121211_Name = {
+  State_121211_Desc = {
     Text = "2 Kart çek, 2 Arithmetica kazan"
   },
-  State_121212_Name = {
+  State_121212_Desc = {
     Text = "Tüm müttefiklere 2 kez etkili olacak şekilde pozitif bir <PVPWonderfulEffectKeywords:Harika Etki> bahşet."
   },
   State_121213_Desc = {
@@ -1056,16 +1057,16 @@ local Text_State = readonly({
   State_121365_Desc = {
     Text = "Ek olarak %[Layer] Dokunaç Hasarı al."
   },
-  State_121377_Name = {
+  State_121377_Desc = {
     Text = "<RetainIconKeywords:Sakla>: Her turun başında 500 Keyflare kazan"
   },
-  State_121378_Name = {
+  State_121378_Desc = {
     Text = "<RetainIconKeywords:Sakla>: Tüm Uyananların HP Yenilenmesi ve Karakter Kalkanı Üretimi +%40"
   },
-  State_121380_Name = {
+  State_121380_Desc = {
     Text = "<RetainIconKeywords:Sakla>: Tüm Uyananların Aliemus Üretimi +%50"
   },
-  State_121719_Name = {
+  State_121719_Desc = {
     Text = "<RippleKeywords:Artçı Sarsıntı>: 1 kart çek ve [DescArg1] Geçici <PowerIconKeywords:STR> kazan"
   },
   State_121734_Desc = {
@@ -1111,7 +1112,7 @@ local Text_State = readonly({
     Text = "Hilenin Akıntısı"
   },
   State_121797_Desc = {
-    Text = "Verilen tüm hasar, iyileştirme ve Kalkan etkileri %10 azalır, maksimum 2 yığın, dağıtılamaz. Büyülenmiş etkisini uygulayan son kişi öldüğünde, etkilenen kişinin tüm Büyülenmiş yığınları kaldırılır."
+    Text = "Verilen tüm hasar, iyileştirme ve Kalkan etkileri %10 azalır, maksimum 2 yığın, dağıtılamaz. <StatusApplier:> öldüğünde, etkilenen kişinin tüm Büyülenmiş yığınları kaldırılır."
   },
   State_121797_Name = {
     Text = "<PVPLostSoulKeyWords:Büyüyle Bağlı>"
@@ -1131,7 +1132,7 @@ local Text_State = readonly({
   State_121850_Name = {
     Text = "Golyat: Destek"
   },
-  State_121863_Name = {
+  State_121863_Desc = {
     Text = "<RippleKeywords:Artçı Sarsıntı>: 2 Kart çek"
   },
   State_121878_Name = {
@@ -1141,7 +1142,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_122428_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_122431_Desc = {
     Text = "Mouchette engellenmemiş Hasar verdiğinde, 2 yığın <Monster_Fervor:Geçici Coşku> kazan."
@@ -1174,7 +1175,7 @@ local Text_State = readonly({
     Text = "<Seal1:Mühürlü>"
   },
   State_122636_Desc = {
-    Text = "Her tur oynanan ilk “Yetenek”in Hasarı, İyileştirmesi ve Karakter Kalkanı +[StateArg1]%."
+    Text = "Her tur oynanan ilk \"Yetenek\" in Hasarı, İyileştirmesi ve Karakter Kalkanı +[StateArg1]%."
   },
   State_122636_Name = {
     Text = "Kızıl Broş"
@@ -1186,7 +1187,7 @@ local Text_State = readonly({
   State_122654_Name = {
     Text = "Tur başında ve tur sonunda, boş bir oyuncu destesini sıfırlamaya çalışır. Boş olmayan bir deste sıfırlanmaz."
   },
-  State_122706_Name = {
+  State_122706_Desc = {
     Text = "<CardKeyWord:Kavuşma Dileği>"
   },
   State_122707_Desc = {
@@ -1224,7 +1225,7 @@ local Text_State = readonly({
     Text = "<PVPWaterPowerKeyWords:Girdap>"
   },
   State_123294_Desc = {
-    Text = "Bu tur, “Darbe” yoluyla [DescArg1] Kart çekme destesi çekildi."
+    Text = "Bu tur, \"Darbe\" yoluyla [DescArg1] Kart çekme destesi çekildi."
   },
   State_123294_Name = {Text = "Azgınlık"},
   State_123507_Desc = {
@@ -1234,16 +1235,16 @@ local Text_State = readonly({
     Text = "Keşfin başında, desteye 1 adet “Geri Sayım Anı: 5” kartı ekle. “Geri Sayım Anı: 5”: Oynandıktan sonra 1 kart çek, bir sonraki “Geri Sayım Anı”nı Atılmış Kart Destesi’ne karıştır, <DestructionKeywords:Yıkım>. “Geri Sayım Anı: 0”: 3 kart çek, 3 Arithmetica kazan ve “Geri Sayım Anı: 5”i Atılmış Kart Destesi’ne karıştırmak için <WeaponEffect_Num:[StateArg1]%> ihtimal elde et, Elde Tut, Yıkım."
   },
   State_123520_Desc = {
-    Text = "Takıma Özel: Her tur ilk Çete serbest bırakılışından sonra, Kuşanan’ın 1 “Darbe” kartını çekme şansı <WeaponEffect_Num:[StateArg1]>%."
+    Text = "Takıma Özel: Her tur ilk Çete serbest bırakılışından sonra, Kuşanan’ın 1 \"Darbe\" kartını çekme şansı <WeaponEffect_Num:[StateArg1]>%."
   },
   State_123520_WeaponDesc = {
     Text = "Her tur ilk Çete serbest bırakılışından sonra, Kuşanan’ın 1 \"Darbe\" kartını çekme şansı <WeaponEffect_Num:[StateArg1]>%."
   },
   State_123521_Desc = {
-    Text = "Takıma Özel: Kuşananın Yüceltme ve Av Temel Hasarı +<WeaponEffect_Num:[StateArg1]%>. Bu tur herhangi bir Uyanan’ın “Darbe”sini oynadıktan sonra, kuşananın “Darbe” Hasarı, kuşananın Saldırısının Geçici olarak +<WeaponEffect_Num:[StateArg2]%>’i kadar artar. Bu etki tur başına en fazla 8 kez tetiklenir."
+    Text = "Takıma Özel: Kuşananın Yüceltme ve Av Temel Hasarı +<WeaponEffect_Num:[StateArg1]%>. Bu tur herhangi bir Uyanan’ın \"Darbe\" sini oynadıktan sonra, kuşananın \"Darbe\" Hasarı, kuşananın Saldırısının Geçici olarak +<WeaponEffect_Num:[StateArg2]%>’i kadar artar. Bu etki tur başına en fazla 8 kez tetiklenir."
   },
   State_123521_WeaponDesc = {
-    Text = "Kuşananın Yüceltme ve Av Temel Hasarı +<WeaponEffect_Num:[StateArg1]%>. Bu tur herhangi bir Uyanan’ın “Darbe”sini oynadıktan sonra, kuşananın “Darbe” Hasarı Geçici olarak +<WeaponEffect_Num:[DescArg2]> artar. Bu etki tur başına en fazla 8 kez tetiklenir."
+    Text = "Kuşananın Yüceltme ve Av Temel Hasarı +<WeaponEffect_Num:[StateArg1]%>. Bu tur herhangi bir Uyanan’ın \"Darbe\" sini oynadıktan sonra, kuşananın \"Darbe\" Hasarı Geçici olarak +<WeaponEffect_Num:[DescArg2]> artar. Bu etki tur başına en fazla 8 kez tetiklenir."
   },
   State_123810_Desc = {
     Text = "Düşmanın mevcut Niyetini \"Harekete Geçemez\" ile değiştir."
@@ -1291,7 +1292,7 @@ local Text_State = readonly({
     Text = "\"Yıldız Filizi\" öldüğünde, tüm Hasar ve Kışkırtma’ya Bağışıklık kazan, Azami HP’yi ikiye katla ve kalan HP’ye eşit miktarda fazladan Azami HP elde et. Üzerindeki tüm zayıflatmaları dağıt."
   },
   State_124107_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_124108_Name = {
     Text = "Ötelerden Gelen Sesler Sayısı"
@@ -1312,7 +1313,7 @@ local Text_State = readonly({
     Text = "\"Şarkıcı\" nın ölümü üzerine, tüm Hasar ve Coşturma’ya karşı bağışık ol, Maksimum HP ikiye katlanır ve kalan HP’ye eşit ek Maksimum HP kazan."
   },
   State_124112_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_124113_Desc = {
     Text = "Rakip, turun sonunda elindeki kartları atmaz. Tur sonunda, sırayla 2 yığın <FragileIconKeywords:Kırılgan>, <WeaknessIconKeywords:Zayıflık>, <HeavyInjuryKeywords:Ağır Yıkım> ve <VulnerabilityIconKeywords:Savunmasız> durumu uygula."
@@ -1420,7 +1421,7 @@ local Text_State = readonly({
     Text = "Dinleyici Testi 2"
   },
   State_124748_Desc = {
-    Text = "Düşman <BurningKeywords:Burn> içeren kartlar oynadığında, 1 yığın <MonsterExFlameKeywords:Combust> kazan, ancak geçici olarak [DescArg1] <PowerIconKeywords:STR> kaybet."
+    Text = "Düşman <BurningKeywords:Burn> içeren kartlar oynadığında, 1 yığın <MonsterExFlameKeywords:Combust> kazan, ancak geçici olarak [DescArg1] <ExhaustionIconKeywords:STR> kaybet."
   },
   State_124748_Name = {
     Text = "Sönmeyen Alev"
@@ -1505,7 +1506,7 @@ local Text_State = readonly({
   },
   State_124887_Name = {Text = "Ör"},
   State_124888_Desc = {
-    Text = "Oynadıktan sonra rastgele bir düşman \"Becerisi\"ne -1 maliyet ile dönüşür."
+    Text = "Bir kart her oynandığında, -2 maliyetli rastgele bir düşman \"Becerisi\"ne dönüşür."
   },
   State_124888_Name = {
     Text = "<CardKeyWord:Kehanet>"
@@ -1514,9 +1515,9 @@ local Text_State = readonly({
     Text = "<PVPWeaponKeywords:Kader Çarkı>: \"Yüceltme\"den sonra, oynanan bir sonraki [StateArg1] \"Beceri\" 2 kez etkinleşir."
   },
   State_124890_Name = {
-    Text = "Ebedi Örülen Ağ"
+    Text = "Ebedi Örgü"
   },
-  State_124892_Name = {
+  State_124892_Desc = {
     Text = "<CardKeyWord:Kehanet>"
   },
   State_124916_Desc = {
@@ -1572,7 +1573,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_125925_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_125926_Name = {
     Text = "Durum@Canavar Tawil Niyet Değiştirme Oyuncu Dinleyicisi"
@@ -1584,7 +1585,7 @@ local Text_State = readonly({
     Text = "Dört Kanat"
   },
   State_125928_Desc = {
-    Text = "Bir Komut Kartı oynadıktan sonra, ilgili Uyanan’ın Yüceltmesini ve tüm Komut Kartlarını 2 tur boyunca mühürle."
+    Text = "Bir Komut Kartı oynadıktan sonra, ilgili Uyandırıcı'nın Taşkınlığını ve tüm Kartları 2 tur boyunca mühürle."
   },
   State_125928_Name = {
     Text = "Zamanın Kanatları"
@@ -1602,7 +1603,7 @@ local Text_State = readonly({
     Text = "İkiz Kanatların Açılışı"
   },
   State_125934_Desc = {
-    Text = "Arithmetica tüketilirken kazanılan Keyflare %50 azaltılır. Tawil engellenmemiş Hasar verdikten sonra, ele 1 \"<DerivativeCardKeywords_131:Zaman Paradoksu EX>\" koy."
+    Text = "Arithmetica tüketilirken, kazanılan Keyflare -%50. Tawil engellenmemiş Hasar verdikten sonra, ele 1 \"<DerivativeCardKeywords_131:Zaman Paradoksu EX>\" ekle."
   },
   State_125934_Name = {
     Text = "Gümüş Anahtar Kapısı"
@@ -1612,7 +1613,7 @@ local Text_State = readonly({
     Text = "Çekildiğinde, kendine 1 tur boyunca Zayıflık uygula. Kullanıldığında, tüm düşmanlara 1 tur boyunca Zayıflık uygula. Satılamaz."
   },
   State_125937_Desc = {
-    Text = "Bir Komut Kartı oynadıktan sonra, ilgili Uyanan’ın Yüceltmesini ve tüm Komut Kartlarını 2 tur boyunca mühürle."
+    Text = "Bir Komut Kartı oynadıktan sonra, ilgili Uyandırıcı'nın Taşkınlığını ve tüm Kartları 2 tur boyunca mühürle."
   },
   State_125937_Name = {
     Text = "Zamanın Kanatları"
@@ -1636,7 +1637,7 @@ local Text_State = readonly({
     Text = "En fazla 10 yığın; her yığın, Liz’in verdiği Hasarı [DescArg1] artırır."
   },
   State_126464_Name = {
-    Text = "<GreenWord:Yeşil Kıvılcım>"
+    Text = "<GreenWord:Zümrüt Köz>"
   },
   State_126465_Name = {
     Text = "Canavar Liz Niyet Dinleyicisi"
@@ -1648,10 +1649,10 @@ local Text_State = readonly({
     Text = "Ebedî Alevler"
   },
   State_126467_Desc = {
-    Text = "Bu Uyanışçı henüz Uyanmamış... Yenilmek üzereyken Uyanış’a geçecek, Can yenileyecek ve tüm Gücüyle savaşacak, “Yıkıma Dans” için olumsuz Durumları kaldırma yeteneği kazanacaktır."
+    Text = "Bu Uyanışçı henüz Uyanmamış... Yenilmek üzereyken Uyanış’a geçecek, Can yenileyecek ve tüm Gücüyle savaşacak, \"Yıkıma Dans\" için olumsuz Durumları kaldırma yeteneği kazanacaktır."
   },
   State_126467_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_126468_Name = {
     Text = "Durum@Canavar Liz Zümrüt Yansıma Yönetimi"
@@ -1669,7 +1670,7 @@ local Text_State = readonly({
     Text = "En fazla 10 yığın; Liz'in verdiği HASARı artırır."
   },
   State_126479_Name = {
-    Text = "<GreenWord:Yeşil Kıvılcım>"
+    Text = "<GreenWord:Zümrüt Köz>"
   },
   State_126540_Desc = {
     Text = "Rezonans bir sonraki [Layer] kez tetiklendiğinde, Rezonans etkisi ikiye katlanır."
@@ -1684,7 +1685,7 @@ local Text_State = readonly({
     Text = "Azgın Dalgalar"
   },
   State_126569_Desc = {
-    Text = "<Each time the awakener deals active damage, it commands 1 tentacle to attack the target, causing 50% tentacle damage.:Uyandıran her etkin Hasar verdiğinde, hedefe saldırması için 1 Dokunaç emreder ve %50 Dokunaç Hasarı verir.>"
+    Text = "Uyananlar her Aktif Hasar verdiklerinde, hedefe saldırması için 1 Dokunaç’a komut verir, bu saldırı %50 Dokunaç Hasarı verir."
   },
   State_126569_Name = {
     Text = "Azgın Dalgalar"
@@ -1710,7 +1711,9 @@ local Text_State = readonly({
   State_126651_Desc = {
     Text = "Av serbest bırakıldıktan sonraki dinleyici [Layer] kez karşılandı."
   },
-  State_126651_Name = {Text = "Sayaç"},
+  State_126651_Name = {
+    Text = "Karşı Saldırı"
+  },
   State_126652_Desc = {
     Text = "Elde ettikten sonra, ön sıradaki düşmana gecikmeli bir aksiyon eklemesini ve mevcut niyetini oynamasını emret."
   },
@@ -1784,7 +1787,7 @@ local Text_State = readonly({
     Text = "<WitherKeywords1:Nişanla>"
   },
   State_126790_Desc = {
-    Text = "Tüm düşmanların <WitherKeywords:Büyülenmiş> hâlini kaldır. Kaldırılan her yığın için, hedefin Maksimum HP'sinin [DescArg1]%'i kadar Sabit Hasar ver ve %40 Zehir tetikle."
+    Text = "Tüm düşmanların <WitherKeywords:Büyülenmiş> hâlini kaldır. Kaldırılan her yığın için, hedefin Maksimum HP'sinin [DescArg1]%'i kadar <FixedDamage:Sabit Hasar> ver ve %40 Zehir tetikle."
   },
   State_126790_Name = {
     Text = "<WitherKeywords2:Büyüle>"
@@ -1799,7 +1802,7 @@ local Text_State = readonly({
     Text = "Durum@Kader Ultra Saf Tanımlayıcı"
   },
   State_126895_Desc = {
-    Text = "Bu kartın Final Hasarı, Sabit <PowerIconKeywords:Güç> & <TentacleInjurieIconKeywords:Dokunaç Hasarı> kazanımı, Sabit <IntoxicationIconKeywords:Zehir> & <RetaliateIconKeywords:Karşı Atak> her biri +[DescArg1]%; Bu kartın Final Sabit Kalkanı, Sabit HP Yenilenmesi ve <ExhaustionIconKeywords:Güç Azalması> her biri +[DescArg2]%. \"Tekillik Feneri\" olan kartlar \"Boyut Mekiği\"ni tetikleyemez."
+    Text = "Bu kartın verdiği Hasar, sabit Güç ve Dokunaç Hasarı artar, sabit Zehir ve sabit Karşı Saldırının nihai etkisi %[DescArg1] artar; sabit Kalkan, sabit HP Yenilenmesi ve Güç Azaltma etkisi %[DescArg2] artar. \"Tekillik Feneri\"ne sahip kartlar artık \"Ultra Uzay\"a kopyalanamaz."
   },
   State_126895_Name = {
     Text = "<SingularityKeywords:Tekillik Feneri [DescArg2]>"
@@ -1832,7 +1835,7 @@ local Text_State = readonly({
     Text = "<WitherKeywords3:Nişanla>"
   },
   State_127109_Desc = {
-    Text = "Tüm düşmanların <WitherKeywords:Büyülenmiş> etkisini kaldır, her 1 kat kaldırıldığında KON'un %20'si kadar Kızıl Ocak biriktir, hedefin Maksimum can'ının [DescArg1]%'i kadar Sabit Hasar ver ve %40 Zehir'ini tetikle."
+    Text = "Tüm düşmanların <WitherKeywords:Büyülenmiş> etkisini kaldır, her 1 kat kaldırıldığında KON'un %20'si kadar Kızıl Ocak biriktir, hedefin Maksimum can'ının [DescArg1]%'i kadar <FixedDamage:Sabit Hasar> ver ve %40 Zehir'ini tetikle."
   },
   State_127109_Name = {
     Text = "<WitherKeywords4:Büyüle>"
@@ -1853,7 +1856,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_127266_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_127267_Desc = {
     Text = "Turun sonunda, 1 yığın <MonsterTimeBeacon:Loop> kazan."
@@ -1886,7 +1889,7 @@ local Text_State = readonly({
     Text = "<MonsterSightUnbound:Kurtulmuş Bakış>"
   },
   State_127312_Desc = {
-    Text = "<When the Psyche Surge of the Awakener reaches +12, the \"Absolute Axiom\" is activated, granting unique effects.:Uyandıran’ın Kişilik Derinleşmesi +12’ye ulaştığında “Mutlak Aksiyom” etkinleşir ve ona özgü etkiler bahşeder.>"
+    Text = "Uyandıran’ın Kişilik Derinleşmesi +12’ye ulaştığında “Mutlak Aksiyom” etkinleşir ve ona özgü etkiler bahşeder."
   },
   State_127312_Name = {
     Text = "<UltraPotencyKeywords:Nihai Kural>"
@@ -1952,7 +1955,7 @@ local Text_State = readonly({
     Text = "Bu kartı oynayarak Hameln'e 3 Aliemus bahşet."
   },
   State_128082_Name = {
-    Text = "<XushiBKeywords:Yükselen Ezgi>"
+    Text = "<XushiBKeywords:Kreşendo>"
   },
   State_128086_Desc = {
     Text = "Düşman bir Komut Kartı oynadıktan sonra, [DescArg1] yığın <Chapter5_Monster_Fervor1:Coşku> kazan ve \"\"Kadim Korlar\"\" tükendiğinde arka sıradaki müttefikinle yer değiştir."
@@ -1970,7 +1973,7 @@ local Text_State = readonly({
     Text = "Beyaz Döngü Oyuncu Durumu"
   },
   State_128245_Desc = {
-    Text = "Tur başında temizlenir. 10 yığına ulaştığında, bir sonraki kart oynandığında derhal harekete geç, <Chapter5_Monster_Fervor2:Fervor>u kaldır ve Niyeti, <FragileIconKeywords:Fragile> yüklemeye ve rastgele <BrokenCard:Sabotage> “Çöküş İpliği” eklemeye çevir."
+    Text = "Tur başında temizlenir. 10 yığına ulaştığında, bir sonraki kart oynandığında derhal harekete geç, <Chapter5_Monster_Fervor2:Fervor>u kaldır ve Niyeti, <FragileIconKeywords:Fragile> yüklemeye ve rastgele <BrokenCard:Sabotage> \"Çöküş İpliği\" eklemeye çevir."
   },
   State_128245_Name = {
     Text = "Geçici Coşku"
@@ -1979,7 +1982,7 @@ local Text_State = readonly({
     Text = "Kara Döngü Oyuncu Durumu"
   },
   State_128247_Desc = {
-    Text = "Ölümün ardından Hasara Bağışıklık ve %100 Can ile canlan. Niyeti “Kaderî Coşku”ya çevir: Her eylemden sonra [DescArg1] <PowerIconKeywords:Strength> ve [DescArg2] <Chapter5_Monster_Fervor2:Fervor> kazan."
+    Text = "Ölümün ardından Hasara Bağışıklık ve %100 Can ile canlan. Niyeti \"Kaderî Coşku\" ya çevir: Her eylemden sonra [DescArg1] <PowerIconKeywords:Strength> ve [DescArg2] <Chapter5_Monster_Fervor2:Fervor> kazan."
   },
   State_128247_Name = {
     Text = "Koza Yeniden Doğuşu"
@@ -1994,13 +1997,13 @@ local Text_State = readonly({
     Text = "Kara Döngü Tetikleyicisi"
   },
   State_128251_Desc = {
-    Text = "Düşman bir Komut Kartı oynadıktan sonra, [DescArg1] yığın <Chapter5_Monster_Fervor1:Coşku> kazan ve \"\"Kadim Korlar\"\" tükendiğinde arka sıradaki müttefikinle yer değiştir."
+    Text = "Düşman bir Komut Kartı oynadıktan sonra, [DescArg1] yığın <Chapter5_Monster_Fervor2:Coşku> kazan ve \"\"Kadim Korlar\"\" tükendiğinde arka sıradaki müttefikinle yer değiştir."
   },
   State_128251_Name = {
     Text = "Uçurum Hapishanesi Devrimi"
   },
   State_128253_Desc = {
-    Text = "Öldükten sonra Hasara Bağışıklık ve %100 Can ile canlan. Niyeti “Kaderî Coşku”ya çevir: Her eylemden sonra [DescArg1] yığın <ParcloseIconKeywords:Barrier> ve [DescArg2] yığın <Chapter5_Monster_Fervor1:Fervor> kazan."
+    Text = "Öldükten sonra Hasara Bağışıklık ve %100 Can ile canlan. Niyeti \"Kaderî Coşku\" ya çevir: Her eylemden sonra [DescArg1] yığın <ParcloseIconKeywords:Barrier> ve [DescArg2] yığın <Chapter5_Monster_Fervor1:Fervor> kazan."
   },
   State_128253_Name = {
     Text = "Koza Yeniden Doğuşu"
@@ -2066,7 +2069,7 @@ local Text_State = readonly({
     Text = "Omnifex Ahenk"
   },
   State_129625_Desc = {
-    Text = "Niyet, dört türden rastgele seçilir ama tekrar etmez. Bir Aşma serbest bırakıldıktan sonra niyet derhal değişir. Bir Komut Kartı oynadıktan sonra 1 yığın <Chapter5_Monster_Fervor3:Coşku> kazan. Niyet her değiştiğinde 1 yığın \"Bükülme Kaynaşması\" kazan."
+    Text = "Niyet dört tür arasından rastgele seçilir, ancak tekrarlanmaz. Bir Taşkınlık serbest bırakıldıktan sonra niyet hemen değiştirilir. Bir Komut Kartı oynandığında 1 yığın <Chapter5_Monster_Fervor3:Coşku> kazanılır. Niyet her değiştirildiğinde 1 yığın \"Çözülmüş Kader\" kazanılır."
   },
   State_129625_Name = {
     Text = "Omnifex Ahenk"
@@ -2096,7 +2099,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_129845_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_129846_Name = {
     Text = "Uzamsal Sarsıntı Sayısı"
@@ -2126,14 +2129,14 @@ local Text_State = readonly({
     Text = "Uzaysal Sarsıntı"
   },
   State_129864_Desc = {
-    Text = "<Remove 1 layer of \"Drowsiness\" whenever a card is played. At the start of the turn, restore to 12 layers of \"Drowsiness\".:Her kart oynandığında “Uyuşukluk”tan 1 katman kaldır. Tur başında “Uyuşukluk”u yeniden 12 katmana çıkar.>"
+    Text = "Her kart oynandığında “Uyuşukluk”tan 1 katman kaldır. Tur başında “Uyuşukluk”u yeniden 12 katmana çıkar."
   },
   State_129864_Name = {Text = "Öfke"},
   State_129865_Desc = {
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_129865_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_129872_Desc = {
     Text = "Geçici değişken."
@@ -2163,13 +2166,10 @@ local Text_State = readonly({
   State_130387_Name = {
     Text = "Kaderin Cenazesi"
   },
-  State_130388_Name = {
+  State_130388_Desc = {
     Text = "<RetainIconKeywords:Retain>: [DescArg1] Keyflare kazan."
   },
   State_130389_Desc = {
-    Text = "Oynandığında, tüm Uyananlara [DescArg1] Aliemus bahşet."
-  },
-  State_130389_Name = {
     Text = "Oynandığında, tüm Uyananlara [DescArg1] Aliemus bahşet."
   },
   State_130390_Desc = {
@@ -2179,7 +2179,7 @@ local Text_State = readonly({
     Text = "Yinelenen Profil"
   },
   State_130391_Desc = {
-    Text = "Her 1 “Semptom kartı” oynadığında, “Marionette”in Arithmetica Maliyeti 1 azalır."
+    Text = "Her 1 \"Semptom kartı\" oynadığında, \"Marionette\" in Arithmetica Maliyeti 1 azalır."
   },
   State_130391_Name = {
     Text = "Kirliliğin Yankıları"
@@ -2197,7 +2197,7 @@ local Text_State = readonly({
     Text = "Kaderin Cenazesi"
   },
   State_130500_Desc = {
-    Text = "Reis Savaşı’nda Ölüm Direnci +%100. “Marionette” “Ölüm Direnci”ni tetikledikten sonra, bir sonraki turda artık zorla bir Komut Kartı oynatmaz; bunun yerine elinden bir Komut Kartı seç."
+    Text = "Reis Savaşı’nda Ölüm Direnci +%100. \"Marionette\"\"Ölüm Direnci\" ni tetikledikten sonra, bir sonraki turda artık zorla bir Komut Kartı oynatmaz; bunun yerine elinden bir Komut Kartı seç."
   },
   State_130500_Name = {
     Text = "Şehidin Bakışı"
@@ -2237,7 +2237,7 @@ local Text_State = readonly({
     Text = "Hapsedilmiş Delilik"
   },
   State_131055_Desc = {
-    Text = "<Draw -1 card each turn. All Awakeners' Shield and health recovery are increased by 20%.:Her tur 1 kart daha az çek. Tüm Uyandıranların Karakter Kalkanı ve Can yenilemesi %20 artar.>"
+    Text = "Her tur 1 kart daha az çek. Tüm Uyandıranların Karakter Kalkanı ve Can yenilemesi %20 artar."
   },
   State_131055_Name = {
     Text = "Çene Kaşıma"
@@ -2258,13 +2258,13 @@ local Text_State = readonly({
     Text = "Vortice Nihai Yükseltme İşareti"
   },
   State_131061_Desc = {
-    Text = "<Silver Key Energy Cap and Key Token Consumption Silver Key Energy +350. The first Key Token takes effect 2 times each turn.:Gümüş Anahtar Enerji Sınırı ve Anahtar Jetonu Tüketimi Gümüş Anahtar Enerjisi +350. Her tur ilk Anahtar Jetonu 2 kez etkisini gösterir.>"
+    Text = "Gümüş Anahtar Enerji Sınırı ve Anahtar Jetonu Tüketimi Gümüş Anahtar Enerjisi +350. Her tur ilk Anahtar Jetonu 2 kez etkisini gösterir."
   },
   State_131061_Name = {
     Text = "Su Samurunu Besle"
   },
   State_131064_Desc = {
-    Text = "<Gain 1 Power after unleashing Frenzy Burst, and each Awakener can only trigger it once per turn.:Çılgın Patlama’yı Serbest Bıraktıktan sonra 1 Güç kazan ve her Uyandıran bunu tur başına yalnızca bir kez tetikleyebilir.>"
+    Text = "Taşkınlık’ı Serbest Bırak’tıktan sonra 1 Arithmetica kazan ve her bir Uyandıran bunu tur başına yalnızca bir kez tetikleyebilir."
   },
   State_131064_Name = {
     Text = "Yanak Sürtünmeleri"
@@ -2282,7 +2282,7 @@ local Text_State = readonly({
     Text = "Savaşın başında [DescArg1] Aliemus kazan. Kuşananın Yüceliş Final Hasarı +[DescArg2]%.\n \"Azgın Dalgalar\" duruşuna geçerken [DescArg3] Geçici Diyar Ustalığı kazan. 3 turluk bekleme süresi(Kalan turlar: [DescArg4])."
   },
   State_131078_Desc = {
-    Text = "<The first Posse activation each turn takes effect twice.:Her tur ilk Çete etkinleşmesi iki kez etkisini gösterir.>"
+    Text = "Her tur ilk Çete etkinleşmesi iki kez etkisini gösterir."
   },
   State_131078_Name = {
     Text = "Su Samurunu Besle"
@@ -2388,7 +2388,7 @@ local Text_State = readonly({
     Text = "<CardKeyWord:Kumar>"
   },
   State_131684_Desc = {
-    Text = "Sonraki [Layer] \"Girdap! Kabuk!\" kullanımı iki kez etki eder."
+    Text = "Sonraki [Layer] \"Girdap! Kabuğu!\" serbest bırakıldığında 2 kez tetiklenir."
   },
   State_131684_Name = {
     Text = "Moskstraumen! GÜM!"
@@ -2477,13 +2477,13 @@ local Text_State = readonly({
     Text = "Uçurum Takıntısı"
   },
   State_132609_Desc = {
-    Text = "Heykeltıraş kalkan uyguladığında, [StateArg1] Dokunaç HASARI artar."
+    Text = "When the Sculptor generates Shield, Tentacle DMG +[StateArg1]."
   },
   State_132609_Name = {
     Text = "Kendinden Geçiş Diyarı"
   },
   State_132609_WeaponDesc = {
-    Text = "Heykeltıraş kalkan uyguladığında, [StateArg1] Dokunaç HASARI artar."
+    Text = "When the Sculptor generates Shield, Tentacle DMG +[StateArg1]."
   },
   State_132669_Desc = {
     Text = "Bu Uyandırıcı'nın Kartlarının Hasarı, Kalkanı, İyileştirmesi, Gücü, Tükenmesi, Dokunaç Hasarı, sabit Zehiri ve sabit Karşı Saldırısı artırılır, her biri bağımsız olarak 1+[Layer]% ile çarpılır."
@@ -2491,7 +2491,7 @@ local Text_State = readonly({
   State_132669_Name = {
     Text = "Kaderli Ultra α"
   },
-  State_132840_Name = {
+  State_132840_Desc = {
     Text = "\"24\"ün Komut Kartı kişilik efekt bonusu iki katına çıkar. \"24\" Taşkınlık serbest bıraktıktan sonra, iki katına çıkmış kişilik bonus efekti bu turda sona erer"
   },
   State_132891_Desc = {
@@ -2540,7 +2540,7 @@ local Text_State = readonly({
     Text = "<CutKeywords:Son Karar>"
   },
   State_133395_Desc = {
-    Text = "Oynanan sonraki [Layer] Komut Kartı \"Boyut Mekiği\"ni tetikler."
+    Text = "Oynanan sonraki [Layer] <plural value=\"[Layer]\" singular=\"Komut Kartı\" plural=\"Komut Kartı\"> \"Boyut Mekiği\"ni tetikler."
   },
   State_133395_Name = {
     Text = "Boyut Mekiği"
@@ -2552,13 +2552,13 @@ local Text_State = readonly({
     Text = "Kart Özelliği Yayılımı"
   },
   State_133774_Desc = {
-    Text = "Her yığın bu kartın Final Hasarını, Sabit <PowerIconKeywords:Güç> & <TentacleInjurieIconKeywords:Dokunaç Hasarı> kazanımını, Sabit <IntoxicationIconKeywords:Zehir> & <RetaliateIconKeywords:Karşı Atak>'ı %2 artırır; bu kartın Final Sabit Kalkanını, Sabit HP Yenilenmesini ve <ExhaustionIconKeywords:Güç Azalması>'nı %1 artırır. Bu kart <SingularityKeywords3:Boyut Mekiği>'ni tetikleyemez."
+    Text = "Her yığın bu kartın Final Hasarını, Sabit Güç & Dokunaç Hasarı kazanımını, Sabit Zehir & Karşı Atak'ı %2 artırır; bu kartın Final Sabit Kalkanını, Sabit HP Yenilenmesini ve Güç Azalması'nı %1 artırır. Bu kart Boyut Mekiği'ni tetikleyemez."
   },
   State_133774_Name = {
     Text = "<SingularityKeywords1:Tekillik İşareti>"
   },
   State_133775_Desc = {
-    Text = "Her yığın bu kartın Final Hasarını, Sabit <PowerIconKeywords:Güç> & <TentacleInjurieIconKeywords:Dokunaç Hasarı> kazanımını, Sabit <IntoxicationIconKeywords:Zehir> & <RetaliateIconKeywords:Karşı Atak>'ı %2 artırır; bu kartın Final Sabit Kalkanını, Sabit HP Yenilenmesini ve <ExhaustionIconKeywords:Güç Azalması>'nı %1 artırır."
+    Text = "Her yığın bu kartın Final Hasarını, Sabit Güç & Dokunaç Hasarı kazanımını, Sabit Zehir & Karşı Atak'ı %2 artırır; bu kartın Final Sabit Kalkanını, Sabit HP Yenilenmesini ve Güç Azalması'nı %1 artırır."
   },
   State_133775_Name = {
     Text = "<SingularityKeywords2:Tekillik Prizması>"
@@ -2570,19 +2570,13 @@ local Text_State = readonly({
     Text = "Keşif başladıktan sonra, desteye 1 \"Bahar Mesajı\" karıştır: Arithmetica Maliyeti 1, <WeaponEffect_Num:[StateArg1]> Keyflare kazan, oynanınca kalıcı olarak \"Sakura Çiçekleri\"ne dönüşür: Arithmetica Maliyeti 1, <WeaponEffect_Num:[StateArg2]> Keyflare kazan, oynanınca kalıcı olarak \"Hanafubuki\"ye dönüşür: Arithmetica Maliyeti 1, <WeaponEffect_Num:[StateArg3]> Keyflare kazan, oynanınca kalıcı olarak \"Ichigo Ichie\"ye dönüşür: Arithmetica Maliyeti 1, 3 rastgele açılmış Müfreze arasından 1 tanesini seç ve hemen serbest bırakarak 2 kez tetikle, oynanınca kalıcı olarak \"Bahar Mesajı\"na dönüşür. Bu Kartların hepsi \"Sakla\" özelliğine sahiptir."
   },
   State_133994_Desc = {
-    Text = "Tüm Uyandırıcıların Final Hasarı, Sabit <PowerIconKeywords:Güç> & <TentacleInjurieIconKeywords:Dokunaç Hasarı> kazanımı, Sabit <IntoxicationIconKeywords:Zehir> & <RetaliateIconKeywords:Karşı Atak> her biri +[DescArg1]%; Bu kartın Final Sabit Kalkanı, Sabit HP Yenilenmesi ve <ExhaustionIconKeywords:Güç Azalması> her biri +[DescArg2]%"
+    Text = "Tüm Uyandırıcıların Final Hasarı, Sabit Güç & Dokunaç Hasarı kazanımı, Sabit Zehir & Karşı Atak her biri +[DescArg1]%; Bu kartın Final Sabit Kalkanı, Sabit HP Yenilenmesi ve Güç Azalması her biri +[DescArg2]%"
   },
   State_133994_Name = {
     Text = "Tekillik Prizması"
   },
-  State_133998_Desc = {
-    Text = "Bu kartın verdiği Hasar, Kalkan ve Güç değişimleri [DescArg2]% artar, Dokunaç Hasarı, Can İyileştirme, sabit Zehir ve sabit Karşı Saldırının nihai Etkisi [DescArg1]% artar; tur sonu veya oynanmasının ardından kaldırılır."
-  },
-  State_133998_Name = {
-    Text = "<TempPowerKeywords1:Geçici Güçlendirme [DescArg1]>"
-  },
   State_133999_Desc = {
-    Text = "Her yığın bu kartın Final Hasarını, Sabit <PowerIconKeywords:Güç> & <TentacleInjurieIconKeywords:Dokunaç Hasarı> kazanımını, Sabit <IntoxicationIconKeywords:Zehir> & <RetaliateIconKeywords:Karşı Atak>'ı %2 artırır; bu kartın Final Sabit Kalkanını, Sabit HP Yenilenmesini ve <ExhaustionIconKeywords:Güç Azalması>'nı %1 artırır. Oynanınca veya tur sonunda temizlenir."
+    Text = "Her yığın bu kartın Final Hasarını, Sabit Güç & Dokunaç Hasarı kazanımını, Sabit Zehir & Karşı Atak'ı %2 artırır; bu kartın Final Sabit Kalkanını, Sabit HP Yenilenmesini ve Güç Azalması'nı %1 artırır. Oynanınca veya tur sonunda temizlenir."
   },
   State_133999_Name = {
     Text = "<TempPowerKeywords:Geçici Güçlendirme>"
@@ -2654,7 +2648,7 @@ local Text_State = readonly({
     Text = "Kader İpliği"
   },
   State_134240_Desc = {
-    Text = "\"Ebedi Tezgâh\"ın sonraki <plural value=\"[Layer]\" singular=\"kullanımında\" plural=\"kullanımında\"> ekstra bir \"Yönlendirici İplikler\" üretilir ve Çekme Destesi ile Atılmış Kart Destesi'ne yerleştirilir."
+    Text = "\"Ebedi Tezgâh\"ın sonraki [Layer] <plural value=\"[Layer]\" singular=\"kullanımında\" plural=\"kullanımında\"> ekstra bir \"Yönlendirici İplikler\" üretilir ve Çekme Destesi ile Atılmış Kart Destesi'ne yerleştirilir."
   },
   State_134240_Name = {
     Text = "Kader Bağlama Ağı"
@@ -2684,13 +2678,13 @@ local Text_State = readonly({
     Text = "Kullanan tarafından üretilen Kalkan +<WeaponEffect_Num:%[StateArg1]> ve kullanan \"Av\" kullandığında, Geçici Güçlü +<WeaponEffect_Num:%[StateArg2]>, tur başına en fazla 5 kez."
   },
   State_134384_Desc = {
-    Text = "Oynanan sonraki [Layer] Komut Kartı \"Boyut Mekiği\"ni tetikler."
+    Text = "Oynanan sonraki [Layer] <plural value=\"[Layer]\" singular=\"Komut Kartı\" plural=\"Komut Kartı\"> \"Boyut Mekiği\"ni tetikler."
   },
   State_134384_Name = {
     Text = "Boyut Mekiği"
   },
   State_134389_Desc = {
-    Text = "Bu kartın Final Hasarı, Sabit <PowerIconKeywords:Güç> & <TentacleInjurieIconKeywords:Dokunaç Hasarı> kazanımı, Sabit <IntoxicationIconKeywords:Zehir> & <RetaliateIconKeywords:Karşı Atak> her biri +[DescArg1]%; Bu kartın Final Sabit Kalkanı, Sabit HP Yenilenmesi ve <ExhaustionIconKeywords:Güç Azalması> her biri +[DescArg2]%. \"Tekillik Feneri\" olan kartlar \"Boyut Mekiği\"ni tetikleyemez."
+    Text = "Bu kartın verdiği Hasar, sabit Güç ve Dokunaç Hasarı artar, sabit Zehir ve sabit Karşı Saldırının nihai etkisi %[DescArg1] artar; sabit Kalkan, sabit HP Yenilenmesi ve Güç Azaltma etkisi %[DescArg2] artar. \"Tekillik Feneri\"ne sahip kartlar artık \"Ultra Uzay\"a kopyalanamaz."
   },
   State_134389_Name = {
     Text = "<SingularityKeywords:Tekillik Feneri [DescArg2]>"
@@ -2701,17 +2695,17 @@ local Text_State = readonly({
   State_134391_Name = {
     Text = "<SingularityKeywords3:Boyut Mekiği>"
   },
-  State_135232_Name = {
-    Text = "<SingularityKeywords:Tekillik Bükülmesi>: Bu turun geri kalanında, başka bir Uyandırıcı bir Komut Kartı oynadığında, Av: <DerivativeCardKeywords_137:\"Sonsuz İplikler\"> serbest bırakmak için 1 <SilkKeywords:Dokuyucu> tüketilir"
+  State_135232_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:Tekillik Bükülmesi>: Bu turun geri kalanında, başka bir Uyandırıcı bir Komut Kartı oynadığında, Av: <DerivativeCardKeywords_144:\"Sonsuz İplikler\"> serbest bırakmak için 1 <SilkKeywords:Dokuyucu> tüketilir>"
   },
-  State_135233_Name = {
-    Text = "<SingularityKeywords:Tekillik Bükülmesi>: Bu turun geri kalanında, başka bir Uyandırıcı bir Komut Kartı oynadığında, Av: <DerivativeCardKeywords_137:\"Sonsuz İplikler\"> serbest bırakmak için 1 <SilkKeywords:Dokuyucu> tüketilir"
+  State_135233_Desc = {
+    Text = "<SingularityKeywords:Tekillik Bükülmesi>: Bu turun geri kalanında diğer Uyananlar Komut Kartı oynadıktan sonra, 1 kat <SilkKeywords:Kader Dokuması> tüketerek \"<DerivativeCardKeywords_144:Sonsuz İplikler>\" takibi serbest bırak."
   },
-  State_135919_Name = {
-    Text = "<SingularityKeywords:Tekillik Bükülmesi>: Bu turun geri kalanında, başka bir Uyandırıcı bir Komut Kartı oynadığında, Av: <DerivativeCardKeywords_137:\"Sonsuz İplikler\"> serbest bırakmak için 1 <SilkKeywords:Dokuyucu> tüketilir"
+  State_135919_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:Tekillik Bükülmesi>: Bu turun geri kalanında, başka bir Uyandırıcı bir Komut Kartı oynadığında, Av: <DerivativeCardKeywords_144:\"Sonsuz İplikler\"> serbest bırakmak için 1 <SilkKeywords:Dokuyucu> tüketilir>"
   },
-  State_135920_Name = {
-    Text = "<SingularityKeywords:Tekillik Bükülmesi>: Bu turun geri kalanında, başka bir Uyandırıcı bir Komut Kartı oynadığında, Av: <DerivativeCardKeywords_137:\"Sonsuz İplikler\"> serbest bırakmak için 1 <SilkKeywords:Dokuyucu> tüketilir"
+  State_135920_Desc = {
+    Text = "<SingularityKeywords:Tekillik Bükülmesi>: Bu turun geri kalanında diğer Uyananlar Komut Kartı oynadıktan sonra, 1 kat <SilkKeywords:Kader Dokuması> tüketerek \"<DerivativeCardKeywords_144:Sonsuz İplikler>\" takibi serbest bırak."
   },
   State_135921_Desc = {
     Text = "Uyandıran %25 daha fazla Hasar verir."
@@ -2738,10 +2732,10 @@ local Text_State = readonly({
     Text = "<KaiHuajishu:Gynoecium>"
   },
   State_139688_Desc = {
-    Text = "Takım Özgünlüğü: Arithmetica Sınırı +1, aynı türdeki etkiler yığılamaz.\nKullanana ait her 10 Temel Aliemus için, +<WeaponEffect_Num:[StateArg1]%> <Corrosion:Aşınma> yığını uygular ve +<WeaponEffect_Num:[Float:StateArg2]％> Embriyo Füzyonuna neden olur."
+    Text = "Takım Özgünlüğü: Arithmetica Sınırı +1, aynı türdeki etkiler yığılamaz.\nKullananın sahip olduğu her 10 Temel Aliemus için, +<WeaponEffect_Num:[StateArg1]%> <Corrosion:Aşınma> yığını uygular ve +<WeaponEffect_Num:[Float:StateArg2]%> <EmbryoFusionIconKeywords:Embriyo Füzyonu> sağlar."
   },
   State_139688_WeaponDesc = {
-    Text = "Arithmetica Sınırı +1, aynı türdeki etkiler yığılamaz.\nKullanana ait her 10 Temel Aliemus için, +<WeaponEffect_Num:[StateArg1]%> Sabit <Corrosion:Aşınma> yığını uygular ve +<WeaponEffect_Num:[Float:StateArg2]%> Embriyo Füzyonuna neden olur."
+    Text = "Arithmetica Sınırı +1, aynı türdeki Etkiler yığılamaz.\nKullananın sahip olduğu her 10 Temel Aliemus için, +<WeaponEffect_Num:[StateArg1]%> Sabit <Corrosion:Aşınma> yığını uygular ve +<WeaponEffect_Num:[Float:StateArg2]%> <EmbryoFusionIconKeywords:Embriyo Füzyonu> sağlar."
   },
   State_139689_Desc = {
     Text = "Takım Özgünlüğü: \"Kızıl Ocak\" kullanıldıktan sonra, kullanan kişi Aliemus Üssü'nün <WeaponEffect_Num:[StateArg1]%>'i kadar Aliemus kazanır. 3 tur bekleme süresi."
@@ -2750,7 +2744,7 @@ local Text_State = readonly({
     Text = "\"Kızıl Ocak\" kullanıldıktan sonra, kullanan Temel Aliemus'un <WeaponEffect_Num:[StateArg1]%> kadarını Aliemus olarak kazanır, 3 tur bekleme süresi."
   },
   State_139977_Desc = {
-    Text = "Bu tur, \"Vuruş\" oynarsan, \"Vuruş\" Delici ile +[DescArg1]% Hasar verir; aksi takdirde, tur sonunda +[Layer] Bariyer kazan."
+    Text = "Bu tur, \"Vuruş\" kartı oynarsan, \"Vuruş\" ayrıca arkadaki birime %50 Hasar verir; aksi halde tur sonunda +[Layer] Bariyer kazanırsın."
   },
   State_139977_Name = {
     Text = "Yıldız Canavarı"
@@ -2767,7 +2761,7 @@ local Text_State = readonly({
     Text = "Her 1 katman için, bu Uyandırıcı'nın bu tur bir sonraki Taşkınlık'ının verdiği Hasar, sabit Kalkan, sabit Can İyileştirme, sabit Güç, Güç Azalması, Dokunaç Hasarı Artışı, sabit Zehir, sabit Karşı Saldırı'nın nihai Etkisi 1% artar."
   },
   State_140135_Name = {
-    Text = "<BreedingKeywords2:Yayılma Şenliği>"
+    Text = "<BreedingKeywords1:Yayılma Şenliği>"
   },
   State_140186_WeaponDesc = {
     Text = "Tüm Balina Sıçrayışı Sıçrama Hasarı örnekleri +1."
@@ -2785,7 +2779,7 @@ local Text_State = readonly({
     Text = "<PVPWeaponKeywords:Kader Çarkı>: Kuşanıldığında ve herhangi bir Uyanmış \"Çılgınlık Patlaması\" serbest bıraktığında, kendisi <Block:[Block:StateArg1]> kalkan kazanır."
   },
   State_140458_Name = {
-    Text = "Yıldızlara Doğru"
+    Text = "Ex Stellaris"
   },
   State_140489_Desc = {
     Text = "Eşit miktarda maksimum can kazanılır, katman sayısı Uyanış Bedeninin başlangıç maksimum canını aşamaz."
@@ -2957,7 +2951,7 @@ local Text_State = readonly({
   State_140873_Name = {
     Text = "<AdaptKeywords:Uyum>"
   },
-  State_140877_Name = {
+  State_140877_Desc = {
     Text = "Ek olarak [DescArg1] kez etkinleşir"
   },
   State_141468_Desc = {
@@ -3163,18 +3157,6 @@ local Text_State = readonly({
   State_142954_Name = {
     Text = "Arithmetica Sınırı"
   },
-  State_143002_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>: Yapılandırılmamış"
-  },
-  State_143002_Name = {
-    Text = "Sartogua SR (geçici metin)"
-  },
-  State_143004_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>: Yapılandırılmamış"
-  },
-  State_143004_Name = {
-    Text = "Tsathoggua Özel Silahı (Geçici Metin)"
-  },
   State_143005_Desc = {
     Text = "<PVPWeaponKeywords:Kader Çarkı>: Yapılandırılmamış"
   },
@@ -3223,12 +3205,6 @@ local Text_State = readonly({
   State_143012_Name = {
     Text = "Shatak Kuşu SR (Geçici Metin)"
   },
-  State_143013_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>: Yapılandırılmamış"
-  },
-  State_143013_Name = {
-    Text = "Köken Ogier SR (Geçici Metin)"
-  },
   State_143014_Desc = {
     Text = "<PVPWeaponKeywords:Kader Çarkı>: \"Taşkınlık\" öncesinde mevcut Canın 25%'ini kaybeder; \"Taşkınlık\" sonrasında tüm düşmanlara [StateArg1] Hasar verir ve eşit miktarda Can emer."
   },
@@ -3247,23 +3223,11 @@ local Text_State = readonly({
   State_143017_Name = {
     Text = "Rhan-Tegoth Özel Silahı (Geçici Metin)"
   },
-  State_143018_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>: Yapılandırılmamış"
-  },
-  State_143018_Name = {
-    Text = "Köken Tulu SR (Geçici Metin)"
-  },
   State_143019_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>: \"Taşkınlık\" sonrası tüm düşmanlara [StateArg1] kat <PVPBless:Kutsama> uygular."
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: \"Taşkınlık\" sonrasında, tüm düşmanlara [StateArg1] yığın <PVPBless:Bereket> uygula."
   },
   State_143019_Name = {
     Text = "Tatlı Hakikat"
-  },
-  State_143020_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>: Yapılandırılmamış"
-  },
-  State_143020_Name = {
-    Text = "Köken Ogier Özel Silahı (Geçici Metin)"
   },
   State_143022_Desc = {
     Text = "<PVPWeaponKeywords:Kader Çarkı>: Yapılandırılmamış"
@@ -3284,13 +3248,13 @@ local Text_State = readonly({
     Text = "Aydınlanma Nedeni"
   },
   State_143331_Desc = {
-    Text = "Bir sonraki tur sona ermeden önce <StatusApplier:> için hasarın yarısını üstlenir; bu Durum her takım için Takım Özgünlüğüdür, bağlı taraflardan herhangi biri öldüğünde bu Etki kaldırılır, dağıtılamaz."
+    Text = "Bir sonraki tur sona ermeden önce <StatusApplier:> için hasarın yarısını absorbe eder. Bu durum Takım Özgünlüğüdür. Bu birim veya <StatusApplier:> öldüğünde kaldırılır. Dağıtılamaz."
   },
   State_143331_Name = {
     Text = "Hasar Üstlen"
   },
   State_143333_Desc = {
-    Text = "Bir sonraki tur başlamadan önce <StatusApplier:> onun için hasarın yarısını üstlenir; bu Durum her takım için Takım Özgünlüğüdür, bağlı taraflardan herhangi biri öldüğünde bu Etki kaldırılır, dağıtılamaz."
+    Text = "<StatusApplier:>, bir sonraki tur başlamadan önce bu birim için hasarın yarısını absorbe eder. Bu durum Takım Özgünlüğüdür. Bu birim veya <StatusApplier:> öldüğünde kaldırılır. Dağıtılamaz."
   },
   State_143333_Name = {
     Text = "Hasar Devret"
@@ -3305,7 +3269,7 @@ local Text_State = readonly({
     Text = "\"Gaunt\" için 1 ek kez etki eder. \"Gaunt\" oynanıldığında 1 kat tükenir, üst sınır 9 kattır, savaş bittiğinde temizlenmez."
   },
   State_143340_Name = {
-    Text = "<BattueKeywords:Av>"
+    Text = "<BattueKeywords1:Av>"
   },
   State_143386_Desc = {
     Text = "<StatusApplier:> için hasarın yarısını üstlenir, dağıtılamaz."
@@ -3319,11 +3283,11 @@ local Text_State = readonly({
   State_143387_Name = {
     Text = "Hasar Devret"
   },
-  State_143406_Name = {
+  State_143406_Desc = {
     Text = "Bu Kart [DescArg1] ek kez etki eder"
   },
   State_143408_Desc = {
-    Text = "Bir düşman tarafından saldırıya uğradığında, saldırganın Aliemus'una dönüş."
+    Text = "Bir düşman Aliemus'u tarafından saldırıya uğradığında, saldırganın [Layer] Çılgınlığına dönüşür."
   },
   State_143408_Name = {
     Text = "Başıboş Pusula"
@@ -3488,7 +3452,7 @@ local Text_State = readonly({
     Text = "<WormGrowth:Ziyafet>"
   },
   State_145229_Desc = {
-    Text = "Bereketin bir parçasısın~! Caraboo'nun Taşkınlığı tarafından bir güçlendirme için tüketilebilir, en fazla 5 yığın. Savaşlar arasında devam eder."
+    Text = "<Italic:Sen Bereket'in bir parçasısın~!> Caraboo'nun Taşkınlığı tarafından bir güçlendirme için tüketilebilir, en fazla 5 yığın olur. Savaşlar arasında kalıcıdır."
   },
   State_145229_Name = {
     Text = "<SacrificialMark:Kurban>"
@@ -3664,11 +3628,6 @@ local Text_State = readonly({
   State_145693_WeaponDesc = {
     Text = "Kart Atılmış Kart Destesine girmez, bunun yerine elinde kalır."
   },
-  State_145694_Desc = {Text = "—"},
-  State_145694_Name = {
-    Text = "Kara Bataklıkla Simbiyoz"
-  },
-  State_145694_WeaponDesc = {Text = "—"},
   State_145698_Desc = {
     Text = "Kilitli <StatusApplier:>'a öncelikli saldırır, tek hedef seçerken yalnızca kilitli hedefi seçebilir, Alay ve gizlenmeyi yok sayar."
   },
@@ -3681,13 +3640,13 @@ local Text_State = readonly({
     Text = "Her yığın, Maksimum Canı Caraboo'nun KON'unun %10'u kadar artırır (En fazla 50 yığın). Maksimum yığına ulaşıldığında, fazla yığınlar bunun yerine bu Can değerinin 3 katı kadar iyileştirir. Patron olmayan savaşlarda tur başına en fazla 10 yığın \"Tokluk\" kazanılabilir. \"Tokluk\" savaşlar arasında kalıcıdır."
   },
   State_145709_Name = {
-    Text = "<WormGrowth:Ziyafet>"
+    Text = "<WormGrowth1:Ziyafet>"
   },
   State_145710_Desc = {
-    Text = "Bereketin bir parçasısın~! Caraboo'nun Taşkınlığı tarafından bir güçlendirme için tüketilebilir, en fazla 5 yığın. Savaşlar arasında devam eder."
+    Text = "<Italic:Sen Bereket'in bir parçasısın~!> Caraboo'nun Taşkınlığı tarafından bir güçlendirme için tüketilebilir, en fazla 5 yığın olur. Savaşlar arasında kalıcıdır."
   },
   State_145710_Name = {
-    Text = "<SacrificialMark:Kurban>"
+    Text = "<SacrificialMark1:Kurban>"
   },
   State_145901_Desc = {
     Text = "Bizim tarafımız\n1.<AllyPosAwaker1Name:> [DescArg1]\n2.<AllyPosAwaker2Name:> [DescArg2]\n3.<AllyPosAwaker3Name:> [DescArg3]\n4.<AllyPosAwaker4Name:> [DescArg4]"
@@ -3696,7 +3655,7 @@ local Text_State = readonly({
     Text = "Sıfırlamadan Sonra Can Değişimi"
   },
   State_146041_Desc = {
-    Text = "Bu Uyandırıcı dünyevi gürültüden uzaklaşmış hissediyor.\n·Tur sona erene kadar hiçbir Eylem gerçekleştiremez, Hasarı %99 azaltır; hedefin Direnci yoksa hedefe Direnç kazandırır.\n·Etki sona erdiğinde tüm dost birimlere <Damage:[Layer]> pasif Hasar verir.\n·Uygulandığı anda hedefin Direnci varsa Göz Boyama hemen sona erer ve hedefe verilen Hasar iki katına çıkar."
+    Text = "Bu Uyandırıcı fani dünyadan kopmuş hisseder.\nTur sonundan önce hiçbir eylem gerçekleştiremez, Hasarı %99 azaltır ve hedefin Direnci yoksa hedefe Direnç kazandırır.\n·Etki sona erdiğinde tüm dost hedeflere <Damage:[Layer]> Saf Hasar verir.\n·Uygulandığında hedefin zaten Direnci varsa Göz Boyama hemen sona erer ve hedefe verilen Hasar iki katına çıkar."
   },
   State_146041_Name = {Text = "Kandırma"},
   State_146043_Desc = {
@@ -3771,7 +3730,7 @@ local Text_State = readonly({
   State_146155_Name = {Text = "Kutsama"},
   State_146155_WeaponDesc = {Text = "Hayır"},
   State_146202_Desc = {
-    Text = "Bu Uyandırıcının dünyevi gürültüden kopmuş hissetmesini sağlar.\nTur sona ermeden hiçbir Eylem gerçekleştirilemez, %99 Hasar azaltılır; hedefin Direnci yoksa hedefe Direnç kazandırır.\n·Etki sona erdiğinde tüm dost birimlere eşit miktarda yığın kadar pasif Hasar verir.\n·Uygulandığında hedefin Direnci varsa Göz Boyama anında sona erer ve hedefe verilen Hasar iki katına çıkar."
+    Text = "Uyandırıcının dünyanın gürültüsünden kopmuş hissetmesini sağlar.\nTur sonundan önce hiçbir Eylem gerçekleştiremez, alınan Hasarı %99 azaltır. Hedefin Direnci yoksa hedef Direnç kazanır.\n·Etki sona erdiğinde, tüm dost birimlere yığın sayısına eşit Saf Hasar verir.\n·Uygulandığında hedefin zaten Direnci varsa Göz Boyama anında sona erer ve hedefe verilen Hasar iki katına çıkar."
   },
   State_146202_Name = {
     Text = "<CardKeyWord:Oyalama>"
@@ -3921,7 +3880,7 @@ local Text_State = readonly({
     Text = "Bir sonraki oynanan <DerivativeCardKeywords_152:\"Peri Lütfu\">'nun <Blessing:lütuf> etkisi %50 artar"
   },
   State_147737_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>: Kuşanıldığında [StateArg1] <MaxHPKeywords:Maksimum can> kazanır. Tur başında tüm düşmanlara <Damage:[Damage:StateArg2]> <PVPBleedingKeywords:Kanama> hasarı verir,"
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: Kuşanıldığında [StateArg1] <MaxHPKeywords:Maksimum can> kazanır. Tur başında tüm düşmanlara <Damage:[Damage:StateArg2]> <PVPBleedingKeywords:Kanama> Hasarı verir,"
   },
   State_147737_Name = {
     Text = "Karanlıktan da karanlık"
@@ -3957,7 +3916,7 @@ local Text_State = readonly({
     Text = "Durum@Caraboo Etkinlik Geçici Keyflare Üst Sınırı Ekle_Normal Kaos"
   },
   State_147797_Desc = {
-    Text = "Aliemus, <PowerIconKeywords:güç>, can puanı, S-Enerjisi ve Arithmetica ile çekme kazanabilir veya kaybedebilirsiniz."
+    Text = "Aliemus, Can, S-Enerjisi, Arithmetica ve Çekme kazanabilir veya kaybedebilir; ayrıca <PowerIconKeywords:Güç> kazanabilir veya <ExhaustionIconKeywords:Güç> düşürebilir."
   },
   State_147797_Name = {
     Text = "Pistoles de Marie"
@@ -3968,22 +3927,22 @@ local Text_State = readonly({
   State_147800_Name = {
     Text = "Pistoles de Marie"
   },
-  State_147869_Name = {
+  State_147869_Desc = {
     Text = "[Layer] kart çek"
   },
-  State_147870_Name = {
+  State_147870_Desc = {
     Text = "Tüm düşmanlara [Layer] tur Zayıflık uygula"
   },
-  State_147871_Name = {
+  State_147871_Desc = {
     Text = "[Energy:DescArg1] Aliemus kazan"
   },
-  State_147872_Name = {
+  State_147872_Desc = {
     Text = "Tüm düşmanlara [Layer] tur boyunca Savunmasız uygula"
   },
-  State_147873_Name = {
+  State_147873_Desc = {
     Text = "[Layer] Aritmetika Kazan"
   },
-  State_147874_Name = {
+  State_147874_Desc = {
     Text = "[Block:DescArg1] Kalkan kazan"
   },
   State_147962_Desc = {
@@ -4011,10 +3970,10 @@ local Text_State = readonly({
     Text = "İlahi Vahiy"
   },
   State_147971_Desc = {
-    Text = "Bu Uyandırıcı henüz Uyanmadı... Yenilmek üzereyken Can yenilenir ve 1 yığın <InvincibleUntilRoused:Geçilmez Zırh> kazanır. Uyanma gerçekleştikten sonra, <InvincibleUntilRoused:Geçilmez Zırh> kaldırılır ve gerçek formunda savaşa başlar."
+    Text = "Bu Uyandırıcı henüz Uyanmadı... Yenilmek üzereyken Can yeniler ve 1 yığın <InvincibleUntilRoused:Gümüş Çekirdek Pekişmesi> kazanır; Uyandığında <InvincibleUntilRoused:Gümüş Çekirdek Pekişmesi> yığınını kaybeder ve tam güçle savaşır."
   },
   State_147971_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_147972_Desc = {
     Text = "Her kat, \"Divus: Beyaz Gece\"nin verdiği hasara 1% <BleedingIconKeywords:Kanama> ekler."
@@ -4041,25 +4000,13 @@ local Text_State = readonly({
     Text = "Izdırapla Kefaret"
   },
   State_148020_Desc = {
-    Text = "Tüm hasara Bağışık olur ve Can kaybedilemez; Uyanış sonrası kaldırılır."
+    Text = "Tüm hasara karşı Bağışık ve Can kaybetmez, Uyanış sonrasında kaldırılır."
   },
   State_148020_Name = {
     Text = "Gümüş Çekirdek Pekişmesi"
   },
   State_148021_Name = {
     Text = "Durum@Canavar Genel Diriliş Uyanış Öncesi Bağışıklık Temizleme İşareti"
-  },
-  State_148073_Name = {
-    Text = "1 kart çek."
-  },
-  State_148074_Desc = {
-    Text = "Kart Atılmış Kart Destesine girmez, bunun yerine elinde kalır."
-  },
-  State_148074_Name = {
-    Text = "<RetainIconKeywords:Sakla>"
-  },
-  State_148074_WeaponDesc = {
-    Text = "Kart Atılmış Kart Destesine girmez, bunun yerine elinde kalır."
   },
   State_148076_Name = {
     Text = "Arınma Yolu Kart Oynama Dinleyicisi"
@@ -4093,10 +4040,10 @@ local Text_State = readonly({
     Text = "Kanlı Zincirler"
   },
   State_148387_Desc = {
-    Text = "Bu Uyandırıcı henüz Uyanmadı... Yenilmek üzereyken Can yenilenir ve 1 yığın <InvincibleUntilRoused:Geçilmez Zırh> kazanır. Uyanma gerçekleştikten sonra, <InvincibleUntilRoused:Geçilmez Zırh> kaldırılır ve gerçek formunda savaşa başlar."
+    Text = "Bu Uyandırıcı henüz Uyanmadı... Yenilmek üzereyken Can yeniler ve 1 yığın <InvincibleUntilRoused:Gümüş Çekirdek Pekişmesi> kazanır; Uyandığında <InvincibleUntilRoused:Gümüş Çekirdek Pekişmesi> yığınını kaybeder ve tam güçle savaşır."
   },
   State_148387_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_148391_Desc = {
     Text = "Tur sona erene kadar, kendisinin verdiği hasara %100 <BleedingIconKeywords:Kanama> eklenir."
@@ -4179,19 +4126,13 @@ local Text_State = readonly({
   State_148520_Name = {
     Text = "Zincirli Kin"
   },
-  State_148522_Desc = {
-    Text = "Takım Özgünlüğü: kullananın \"Taşkınlık\" saldırısının verdiği Kalkan ve güç <WeaponEffect_Num:[StateArg1]%> artar."
-  },
-  State_148524_Desc = {
-    Text = "Takım Özgünlüğü: kullananın \"Taşkınlık\" saldırısının verdiği Kalkan ve güç <WeaponEffect_Num:[StateArg1]%> artar. kullananın \"Savunma\" saldırısının verdiği Kalkan Artışı <WeaponEffect_Num:[StateArg2]%> artar. kullanan \"Savunma\" oynadıktan sonra kullananın SLD'sinin <WeaponEffect_Num:[StateArg3]%>'i kadar güç kazanır."
-  },
   State_148540_Desc = {
     Text = "Gecikme[Layer]: <AwakerName:[DescArg1]>'ın en yüksek Arithmetica'ya sahip [StateArg1] Komut Kartının Arithmetica Maliyeti [StateArg2] azalır."
   },
   State_148540_Name = {
     Text = "Öngörü Aynası - Gecikme[Layer]"
   },
-  State_148541_Name = {
+  State_148541_Desc = {
     Text = "Seçilen Uyandırıcı'nın eldeki kartından \"Durağanlık\" efektini kaldır"
   },
   State_148544_Desc = {
@@ -4212,7 +4153,7 @@ local Text_State = readonly({
   State_148548_Name = {
     Text = "Derin Düşünceye Dalmış"
   },
-  State_148549_Name = {
+  State_148549_Desc = {
     Text = "Eldeki tüm \"Hazırlan\" etkilerini tetikle"
   },
   State_148553_Desc = {
@@ -4251,11 +4192,11 @@ local Text_State = readonly({
   State_148561_Name = {
     Text = "<ExclamationPointColour:Çarpık Dilek>"
   },
-  State_148562_Name = {
+  State_148562_Desc = {
     Text = "Seçilen Uyandırıcı 10 Aliemus kazanır"
   },
   State_148563_Desc = {
-    Text = "Gecikme[Layer]: <AwakerName:[DescArg1]>'ın bir sonraki Taşkınlığında kazanılan Kalkan ve Can İyileşmesi %[StateArg1] artar."
+    Text = "Gecikme[Layer] ：<AwakerName:[DescArg1]> adlı karakterin bir sonraki Aliemus Patlaması'ndan elde ettiği Final Kalkan ve Can iyileştirmesi [StateArg1]％ artar."
   },
   State_148563_Name = {
     Text = "Adalet Tüyü - Gecikme[Layer]"
@@ -4265,7 +4206,7 @@ local Text_State = readonly({
   },
   State_148566_Name = {Text = "Kader İpi"},
   State_148569_Desc = {
-    Text = "<AwakerName:[DescArg1]>'ın bir sonraki Taşkınlığında kazanılan Kalkan ve Can İyileşmesi %[Layer] artar."
+    Text = "<AwakerName:[DescArg1]> adlı karakterin bir sonraki Aliemus Patlaması'ndan elde ettiği Final Kalkan ve Can iyileştirmesi [Layer]％ artar."
   },
   State_148569_Name = {
     Text = "Adalet Tüyü"
@@ -4282,8 +4223,33 @@ local Text_State = readonly({
   State_148574_Name = {
     Text = "Kader İpi - Gecikme[Layer]"
   },
-  State_148575_Name = {
+  State_148575_Desc = {
     Text = "Seçilen Uyandırıcı 20 Aliemus kazanır"
+  },
+  State_148973_WeaponDesc = {Text = "—"},
+  State_148975_Desc = {
+    Text = "Kart Atılmış Kart Destesine girmez, bunun yerine elinde kalır."
+  },
+  State_148975_Name = {
+    Text = "<RetainIconKeywords:Sakla>"
+  },
+  State_148975_WeaponDesc = {
+    Text = "Kart Atılmış Kart Destesine girmez, bunun yerine elinde kalır."
+  },
+  State_148978_Desc = {
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: Yapılandırılmamış"
+  },
+  State_148978_Name = {
+    Text = "Yemin Bozan·Ogier SR (Geçici Metin)"
+  },
+  State_148980_Desc = {
+    Text = "1 kart çek."
+  },
+  State_148985_Desc = {
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: Yapılandırılmamış"
+  },
+  State_148985_Name = {
+    Text = "Yemin Bozan·Ogier Özel Silahı (Geçici Metin)"
   },
   State_149089_Name = {
     Text = "Durum@Fener Tazısı Küçük Yutma Aliemus İşareti"
@@ -4293,10 +4259,10 @@ local Text_State = readonly({
   },
   State_149092_Name = {Text = "Yutmak"},
   State_149094_Desc = {
-    Text = "Takım Özgünlüğü: Kullanana ait Taşkınlığın oluşturduğu Temel Kalkan +<WeaponEffect_Num:[StateArg1]%>. Kullanan <WeaknessIconKeywords:Semptom: Zayıflık> uygulayan bir Komut Kartı oynadıktan sonra, bir sonraki ekipman Komut Kartının oluşturduğu Temel Kalkan +<WeaponEffect_Num:[StateArg1]%> artar. Yığılamaz. \"Kızıl Ocak\" kullanıldığında, kullanana ait en yüksek Arithmetica Maliyetli beceri kartını çek, <EmbryoFusionIconKeywords:Embriyo Füzyonu> +<WeaponEffect_Num:[StateArg1]%>, 3 tur bekleme süresi."
+    Text = "Takım Özgünlüğü: Kullananın Taşkınlığının oluşturduğu Temel Kalkan +<WeaponEffect_Num:[StateArg1]%>. Kullanan <WeaknessIconKeywords:Semptom: Zayıflık> uygulayan bir Komut Kartı oynadıktan sonra, bir sonraki ekipman Komut Kartının oluşturduğu Temel Kalkan +<WeaponEffect_Num:[StateArg1]%>. Yığılamaz. \"Kızıl Ocak\" kullanılırken, kullananın en yüksek Arithmetica Maliyetli beceri kartını çek, <EmbryoFusionIconKeywords:Embriyo Füzyonu> +<WeaponEffect_Num:[StateArg1]%>, 3 tur bekleme süresi."
   },
   State_149094_WeaponDesc = {
-    Text = "Kullanana ait Taşkınlık Temel Kalkanı +<WeaponEffect_Num:[StateArg1]%>. Kullanan <WeaknessIconKeywords:Semptom: Zayıflık> uygulayan bir Komut Kartı oynadıktan sonra, Komut Kartı Temel Kalkanı +<WeaponEffect_Num:[StateArg1]%> artar. \"Kızıl Ocak\" kullanıldığında, kullanana ait en yüksek Arithmetica Maliyetli Beceri Kartını çek, <EmbryoFusionIconKeywords:Embriyo Füzyonu> +<WeaponEffect_Num: [StateArg1]>, 3 tur bekleme süresi."
+    Text = "Kullananın Taşkınlık Temel Kalkanı +<WeaponEffect_Num:[StateArg1]%>. Kullanan <WeaknessIconKeywords:Semptom: Zayıflık> uygulayan bir Komut Kartı oynadıktan sonra, Komut Kartı Temel Kalkanı +<WeaponEffect_Num:[StateArg1]%>. \"Kızıl Ocak\" kullanılırken, kullananın en yüksek Arithmetica Maliyetli Beceri Kartını çek, <EmbryoFusionIconKeywords:Embriyo Füzyonu> +<WeaponEffect_Num: [StateArg1]>, 3 tur bekleme süresi."
   },
   State_149122_Desc = {
     Text = "Ölümün ardından, \"Küme Etkisi\" 1 yığın azaltılmış 1 rastgele \"Fener Tazısı\" hemen çağrılır."
@@ -4361,13 +4327,13 @@ local Text_State = readonly({
     Text = "Maksimum can [Layer] azalır, savaş bitiminde yarıya iner."
   },
   State_149167_Name = {
-    Text = "<BoneHitKeywords:Kemik Delici>"
+    Text = "<BlueKeyWord:Kemik Delici>"
   },
   State_149169_Desc = {
     Text = "Her yığın, Maksimum Canı Caraboo'nun KON'unun %10'u kadar artırır (En fazla 50 yığın). Maksimum yığına ulaşıldığında, fazla yığınlar bunun yerine bu Can değerinin 3 katı kadar iyileştirir. Patron olmayan savaşlarda tur başına en fazla 10 yığın \"Tokluk\" kazanılabilir. \"Tokluk\" savaşlar arasında kalıcıdır."
   },
   State_149169_Name = {
-    Text = "<WormGrowth:Ziyafet>"
+    Text = "<WormGrowth2:Ziyafet>"
   },
   State_149172_Desc = {
     Text = "Takım Özgünlüğü: Kullanan <WeaknessIconKeywords:Semptom: Zayıflık> uygulayan bir Komut Kartı oynadıktan sonra, bir sonraki ekipman Komut Kartının oluşturduğu Temel Kalkan +<WeaponEffect_Num:[StateArg1]%> artar. Yığılamaz."
@@ -4508,7 +4474,7 @@ local Text_State = readonly({
     Text = "Alınan Taşkınlık Hasarı +50%"
   },
   State_149265_Desc = {
-    Text = "Ölümün ardından hemen rastgele bir \"Wendigo\" Çağır ve onun \"Küme Etkisi\"ni 1 kat azalt."
+    Text = "Ölümün ardından, hemen \"Kar Sürükleyiciler\" veya \"Aleve Bağlılar\"ı çağır ve \"Küme Etkisi\"ni 1 yığın azalt."
   },
   State_149265_Name = {
     Text = "Küme Etkisi"
@@ -4526,7 +4492,7 @@ local Text_State = readonly({
     Text = "Gölge Örtüsü"
   },
   State_149270_Desc = {
-    Text = "Ölümün ardından hemen rastgele bir \"Wendigo\" Çağır ve onun \"Küme Etkisi\"ni 1 kat azalt."
+    Text = "Ölümün ardından, hemen \"Kar Sürükleyiciler\" veya \"Aleve Bağlılar\"ı çağır ve \"Küme Etkisi\"ni 1 yığın azalt."
   },
   State_149270_Name = {
     Text = "Küme Etkisi"
@@ -4535,10 +4501,10 @@ local Text_State = readonly({
     Text = "Durum@Fener Dua Edici Durgunluk Yığın Kaydı"
   },
   State_149391_Desc = {
-    Text = "Bu Uyandırıcı henüz Uyanmadı... Yenilmek üzereyken Can yenilenir ve 1 yığın <InvincibleUntilRoused:Geçilmez Zırh> kazanır. Uyanma gerçekleştikten sonra, <InvincibleUntilRoused:Geçilmez Zırh> kaldırılır ve gerçek formunda savaşa başlar."
+    Text = "Bu Uyandırıcı henüz Uyanmadı... Yenilmek üzereyken Can yeniler ve 1 yığın <InvincibleUntilRoused:Gümüş Çekirdek Pekişmesi> kazanır; Uyandığında <InvincibleUntilRoused:Gümüş Çekirdek Pekişmesi> yığınını kaybeder ve tam güçle savaşır."
   },
   State_149391_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_149398_Desc = {
     Text = "\"Peri Pamuk Prenses\" niyeti \"Karlı Büyü\"ye geçtiğinde 1 kat tüketir ve niyeti \"Mucize Bereket\" olarak değiştirir."
@@ -4597,13 +4563,13 @@ local Text_State = readonly({
   },
   State_149576_Name = {Text = "Ziyafet"},
   State_149618_Desc = {
-    Text = "2 tur sonra aşağıdaki etkiler tetiklenir:\n[DescArg1] puan Arithmetica kazan. \n[DescArg2] puan güç kazan. \n[DescArg3] puan S-Enerjisi kazan. \n[DescArg5] puan Aliemus kazan. \n[DescArg6] kart çek.\n[DescArg7] puan geçici Hasar Güçlendirmesi kazan.\nTüm düşmanların gücünü geçici olarak [DescArg4] puan düşür."
+    Text = "2 tur sonra aşağıdaki efektleri tetikle:\n[DescArg1] Arithmetica kazan.\n[DescArg2] STR kazan.\n[DescArg3] S-Enerjisi kazan.\n[DescArg5] Sabit Aliemus kazan.\n[DescArg6] <plural value=\"[DescArg6]\" singular=\"kart\" plural=\"kart\"> çek.\n[DescArg7] Geçici Hasar Güçlendirmesi kazan.\nTüm düşmanların STR'sini geçici olarak [DescArg4] azalt."
   },
   State_149618_Name = {
     Text = "Kaçırılan Fırsat2"
   },
   State_149619_Desc = {
-    Text = "1 tur sonra aşağıdaki etkiler tetiklenir:\n[DescArg1] puan Arithmetica kazan. \n[DescArg2] puan güç kazan. \n[DescArg3] puan S-Enerjisi kazan. \n[DescArg5] puan Aliemus kazan. \n[DescArg6] kart çek.\n[DescArg7] puan geçici Hasar Güçlendirmesi kazan.\nTüm düşmanların gücünü geçici olarak [DescArg4] puan düşür."
+    Text = "1 tur sonra aşağıdaki efektleri tetikle:\n[DescArg1] Arithmetica kazan.\n[DescArg2] STR kazan.\n[DescArg3] S-Enerjisi kazan.\n[DescArg5] Sabit Aliemus kazan.\n[DescArg6] <plural value=\"[DescArg6]\" singular=\"kart\" plural=\"kart\"> çek.\n[DescArg7] Geçici Hasar Güçlendirmesi kazan.\nTüm düşmanların STR'sini geçici olarak [DescArg4] azalt."
   },
   State_149619_Name = {
     Text = "Kaçırılan Fırsat1"
@@ -4682,7 +4648,7 @@ local Text_State = readonly({
     Text = "Tatlı dilli aldatmaca"
   },
   State_149744_Desc = {
-    Text = "Bir sonraki oynanan Bereket olumsuz etkiyi tetiklemez"
+    Text = "Caraboo'nun sonraki [Layer] \"Bereket\"i \"Fiyat\" efektlerini tetiklemeyecek."
   },
   State_149744_Name = {
     Text = "Debuff Bağışıklığı"
@@ -4705,35 +4671,17 @@ local Text_State = readonly({
   State_149782_Name = {
     Text = "Değişken Meyve"
   },
-  State_149787_Desc = {
-    Text = "Her 1 kat için, Yeminini Bozmuş·Ogier'in Komut Kartı Final Hasarı [DescArg2]% artar, tur başında çekme sayısı -1 olur, Kritik Hasar [DescArg3]% artar, üst sınır [DescArg1] kat, savaş bitiminde temizlenmez."
-  },
-  State_149787_Name = {
-    Text = "<KuangNu:Gizli Akıntı>"
-  },
-  State_149788_Desc = {
-    Text = "Yeminini Bozmuş·Ogier'in \"Beceri\" kartını oynarken, 1 yığın tüket ve bir sonraki oynanıştan önce Sakla kazanan 1 \"Savunma\" kartı Çek. Maksimum [DescArg1] yığın. Savaş sonunda temizlenmez."
-  },
-  State_149788_Name = {
-    Text = "<ShuZui:Öz Suçlama>"
-  },
   State_149789_Desc = {
     Text = "Her 1 kat için, Yeminini Bozmuş·Ogier'in Komut Kartı Final Hasarı %33 artar, tur başında çekme sayısı -1 olur, üst sınır [DescArg1] kat, savaş bitiminde temizlenmez."
   },
   State_149789_Name = {
-    Text = "<KuangNu:Gizli Akıntı>"
-  },
-  State_149790_Desc = {
-    Text = "Her 1 kat için, Yeminini Bozmuş·Ogier'in Komut Kartı Final Hasarı [DescArg2]% artar, tur başında çekme sayısı -1 olur, üst sınır [DescArg1] kat, savaş bitiminde temizlenmez."
-  },
-  State_149790_Name = {
-    Text = "<KuangNu:Gizli Akıntı>"
+    Text = "<AnYong:Dip Akıntısı>"
   },
   State_149791_Desc = {
-    Text = "Yeminini Bozmuş·Ogier'in \"Beceri\" kartını oynarken, 1 yığın tüket ve bir sonraki oynanıştan önce Sakla kazanan 1 \"Savunma\" kartı Çek. Maksimum [DescArg1] yığın. Savaş sonunda temizlenmez."
+    Text = "Ogier: Yeminli'nin bir \"Beceri\"si oynandığında, Savunma kartlarından 1 tanesini çekmek için 1 yığın tüket. Çekilen kart oynanana kadar Sakla kazanır. Maks. [DescArg1] yığın. \"Suçluluk\" savaşlar arasında korunur."
   },
   State_149791_Name = {
-    Text = "<ShuZui:Öz Suçlama>"
+    Text = "<ZiZui:Suçluluk>"
   },
   State_149814_Desc = {
     Text = "Geçici Hasar Güçlendirmesi +[Layer]."
@@ -4753,49 +4701,71 @@ local Text_State = readonly({
   State_149892_Name = {
     Text = "Sakin Hakikat"
   },
+  State_149913_Desc = {
+    Text = "Turun sona ermesinden önce, <WeaknessIconKeywords:Semptom: Zayıflık> ve <VulnerabilityIconKeywords:Savunmasız> Durumlarını düşmana geri çevirir. [Kritik hasar almış, etki edilemez]"
+  },
   State_149913_Name = {
-    Text = "Durum@Makrofaj Solucanı Hazine Etki_Tinktur Hasarlı"
+    Text = "(Kırık) Öngörü Aynası"
+  },
+  State_149914_Desc = {
+    Text = "0 kat sis kalkanına sahip, tur sonu düşmanın 0 S-Enerjisi'ni kaldırır. [Tamamen hasar görmüş, etki etmiyor, onarılamaz]"
   },
   State_149914_Name = {
-    Text = "Durum@Makrofaj Solucanı Hazine Etkisi_William Hasar Aldı"
+    Text = "(Kırık) Goetia Anahtarı"
+  },
+  State_149915_Desc = {
+    Text = "50 kat sis kalkanına sahip, tur sonu düşmanın 350 S-Enerjisi'ni kaldırır. [\"Yeniden Dövme: Gümüş Anahtar\" kullanıldıktan sonra kalıcı olarak yok edilir]"
   },
   State_149915_Name = {
-    Text = "Durum@Makrofaj Solucanı Hazine Etkisi_William"
+    Text = "Goetia Anahtarı"
+  },
+  State_149916_Desc = {
+    Text = "Tur başında maksimum canın %0'ı kadar <CardKeyWord:Buz Kalkanı> kazanır. [Ciddi hasar görmüş, etki etmiyor]"
   },
   State_149916_Name = {
-    Text = "Durum@Makrofaj Solucanı Hazine Etkisi_Castor Hasar Aldı"
+    Text = "(Kırık) Adalet Tüyü"
+  },
+  State_149917_Desc = {
+    Text = "Verilen hasara %0 <BleedingIconKeywords:Kanama> ekler. [Ciddi hasar görmüş, etki etmiyor]"
   },
   State_149917_Name = {
-    Text = "Durum@Makrofaj Solucanı Hazine Etki_Helot Helot Hasarlı"
+    Text = "(Kırık) Yıkım Gözü"
   },
-  State_149918_Name = {
-    Text = "Durum@Makrofaj Solucanı Tur Başlangıç Testi"
+  State_149919_Desc = {
+    Text = "Tur sonu gelmeden <WeaknessIconKeywords:Zayıflık> ve <VulnerabilityIconKeywords:Savunmasız> Durumunu düşmana yansıtır. [Düşmanın 1 turluk saldırısını tamamen engelledikten sonra yok edilir]"
   },
   State_149919_Name = {
-    Text = "Durum@Makrofaj Solucanı Hazine Etki_Tinktur"
+    Text = "Öngörü Aynası"
   },
-  State_149920_Name = {
-    Text = "Durum@Makrofaj Solucanı Hazine Etki_Arachne"
+  State_149920_Desc = {
+    Text = "Her turda [DescArg1] yığın <MonsterCutKeywords:Son Karar> uygular. [Dipsiz Yara İzi kazanıldığında İmha Edilir ve Dipsiz Yara İzini temizler]"
+  },
+  State_149920_Name = {Text = "Kader İpi"},
+  State_149921_Desc = {
+    Text = "Her turda [DescArg1] yığın <MonsterCutKeywords:Son Karar> uygular. [Ağır hasar almış, etkisi uygulanamaz]"
   },
   State_149921_Name = {
-    Text = "Durum@Makrofaj Solucanı Hazine Etki_Arachne Hasarlı"
+    Text = "(Kırık) Kader İpi"
+  },
+  State_149922_Desc = {
+    Text = "Tur başında maksimum canın %3'ü kadar <CardKeyWord:Buz Kalkanı> kazanır ([DescArg2]). [<CardKeyWord:Buz Kalkanı> 2 kez Kırılma'ya uğradıktan sonra yok edilir, kalan [DescArg1] kez]"
   },
   State_149922_Name = {
-    Text = "Durum@Makrofaj Solucanı Hazine Etkisi_Castor"
+    Text = "Adalet Tüyü"
+  },
+  State_149923_Desc = {
+    Text = "Verilen hasara %35 <BleedingIconKeywords:Kanama> ekler. [5 kez Taşkınlık kullanıldıktan sonra yok edilir, kalan [DescArg1] kez]"
   },
   State_149923_Name = {
-    Text = "Durum@Makrofaj Solucanı Hazine Etki_Helot Helot"
+    Text = "Yıkım Gözü"
   },
   State_149930_Desc = {
     Text = "Her yığın için, Yeminini Bozmuş·Ogier'in Komut Kartlarının Final Hasarı %50 artar. Turun başında, Çekme sayısı -1 azalır. Maksimum [DescArg1] yığın. Savaş sonunda temizlenmez."
   },
   State_149930_Name = {
-    Text = "<KuangNu2:Gizli Akıntı>"
+    Text = "<AnYong2:Karanlık Dalgası>"
   },
   State_149931_Desc = {
-    Text = "7 tür etki içerir: STR kazan, Kızıl Ocak İyileştirmesi biriktir, tüm Uyandırıcılar Aliemus kazan, Embriyo Füzyonu güçlendirmesi, kart çek, S-Enerjisi kazan ve Geçici Hasar Güçlendirmesi artışı."
-  },
-  State_149931_Name = {
     Text = "<Blessing:Bereket>"
   },
   State_149933_Name = {
@@ -4809,6 +4779,896 @@ local Text_State = readonly({
   },
   State_149939_Name = {
     Text = "Kanlı Zincirler"
+  },
+  State_150110_Desc = {
+    Text = "Bloklanmamış hasar verirken, %5'ini <IntoxicationIconKeywords:Zehir>'e dönüştür ve kendi Maksimum canını %1 artır. Can kaybedildiğinde, her seferinde en fazla %5 ([DescArg1]) Maksimum can kaybedilir."
+  },
+  State_150110_Name = {
+    Text = "Baştan Çıkarma Meyvesi"
+  },
+  State_150116_Desc = {
+    Text = "Tur başında temizlenir. 10 yığına ulaşıldığında, bir sonraki kartı oynadıktan hemen sonra harekete geç ve bir sonraki niyete geç."
+  },
+  State_150116_Name = {
+    Text = "Geçici Coşku"
+  },
+  State_150118_Desc = {
+    Text = "10 yığın Geçici Şevk ile başla. Her Aktif Hasar alındığında, 1 yığın Geçici Şevk kazan."
+  },
+  State_150118_Name = {
+    Text = "Acı Çılgınlığı"
+  },
+  State_150121_Desc = {
+    Text = "10 yığın Geçici Şevk ile başla. Her Aktif Hasar alındığında, 1 yığın Geçici Şevk kazan."
+  },
+  State_150121_Name = {
+    Text = "Acı Çılgınlığı"
+  },
+  State_150413_Desc = {
+    Text = "Tur başında temizlenir. 10 yığına ulaşıldığında, bir sonraki kartı oynadıktan hemen sonra harekete geç ve bir sonraki niyete geç."
+  },
+  State_150413_Name = {
+    Text = "Geçici Coşku"
+  },
+  State_150441_Desc = {
+    Text = "Hareket edilemiyor, tur sonunda 1 kat kaldırılır."
+  },
+  State_150441_Name = {
+    Text = "Tam Boğulma"
+  },
+  State_150483_Name = {
+    Text = "En Yüksek Hasar Uyandırıcı"
+  },
+  State_150484_Name = {
+    Text = "En Yüksek Hasar Uyandırıcı"
+  },
+  State_150488_Desc = {
+    Text = "Test göstergesi"
+  },
+  State_150488_Name = {
+    Text = "Durum@Dev Makrofaj Solucanının Mevcut Hazine Sayısı"
+  },
+  State_150510_Desc = {
+    Text = "<RetainIconKeywordsColour:Topla [Layer]>"
+  },
+  State_150512_Desc = {
+    Text = "<RetainIconKeywordsColour:Topla [Layer]>"
+  },
+  State_150534_Desc = {
+    Text = "Her tur Maksimum canın %1'i kadar Kadim Közler kazanır, ancak düşman her tur Maksimum canın %15'i kadar <BoneHitKeywords:Kemik Delici> kazanır."
+  },
+  State_150534_Name = {Text = "Dağıt"},
+  State_150541_Name = {
+    Text = "Yedi Yıldız Hizalaması"
+  },
+  State_150543_Desc = {
+    Text = "Hareket edilemiyor, tur sonunda 1 kat kaldırılır."
+  },
+  State_150543_Name = {
+    Text = "Tam Boğulma"
+  },
+  State_150544_Desc = {
+    Text = "Elinde 2 adet aynı isimli kart varsa, aynı isimli kartları birleştirerek yükselt."
+  },
+  State_150544_Name = {Text = "Topla 2"},
+  State_150620_Name = {
+    Text = "Öngörü Aynası"
+  },
+  State_150634_Desc = {
+    Text = "Eylem gerçekleştirilemiyor, Kalan [DescArg1] tur."
+  },
+  State_150634_Name = {
+    Text = "Tam Boğulma"
+  },
+  State_150861_Desc = {
+    Text = "<FeverTips:Oynandıktan sonra düşman anında eyleme geçer>"
+  },
+  State_151359_Name = {
+    Text = "<IntoxicationColour:Zehir>"
+  },
+  State_151504_Desc = {
+    Text = "Test. Oyuncu niteliği, isteğe bağlı.\n<BlueKeyWord:test_gcrbf_target_flg> niteliğini değiştirir.\n0=Hedef hesaplanmaz, 1=Ön sıra düşman, 2=Arka sıra düşman, 3=Rastgele düşman."
+  },
+  State_151504_Name = {
+    Text = "Test · Hedef Belirteci"
+  },
+  State_151505_Desc = {
+    Text = "Test. Oyuncu niteliği, isteğe bağlı.\n<BlueKeyWord:test_gcrbf_caster_flg> niteliğini değiştirir.\n0=Varsayılan kullanıcı, 1/2/3/4=Uyandırıcı konum sırası, 5=Oyuncu."
+  },
+  State_151505_Name = {
+    Text = "Test · Kullanıcı Belirteci"
+  },
+  State_151506_Desc = {
+    Text = "Test. Oyuncu niteliği, zorunlu.\n<BlueKeyWord:test_gcrbf_fm_flg> niteliğini değiştirir.\n1=Hasar, 2=İyileştirme, 3=Kalkan, 4=Aliemus, 5=Zehir, 6=Güç, 7=Temas Hasarı, 8=Karşı Saldırı, 9=Yargı, 10=Tükenme, 11=Aşınma."
+  },
+  State_151506_Name = {
+    Text = "Test · Tür Belirteci"
+  },
+  State_151523_Desc = {
+    Text = "Bu tur verilen her 1 hasar, hedefe [DescArg1]% <PowerIconKeywords:Geçici GÜÇ> değerinde 1 kez <FixedDamage:Saf Hasar> verir."
+  },
+  State_151523_Name = {
+    Text = "Lemurya Çağrısı"
+  },
+  State_151539_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips1: Necrovia Aurası>"
+  },
+  State_151540_Desc = {
+    Text = "Her turdaki ilk Komut Kartı [Layer] daha az Arithmetica harcar."
+  },
+  State_151540_Name = {
+    Text = "<School_4:Kader Tiyatrosu Aurası>"
+  },
+  State_151541_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips1: Necrovia Aurası>, <Unit7Resonance_Tips2: Lemurya Aurası>"
+  },
+  State_151542_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips3: Kader Tiyatrosu Aurası>"
+  },
+  State_151543_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips1: Necrovia Aurası>, <Unit7Resonance_Tips3: Kader Tiyatrosu Aurası>"
+  },
+  State_151544_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips1: Necrovia Aurası>, <Unit7Resonance_Tips2: Lemurya Aurası>, <Unit7Resonance_Tips3: Kader Tiyatrosu Aurası>"
+  },
+  State_151545_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips2: Lemurya Aurası>, <Unit7Resonance_Tips3: Kader Tiyatrosu Aurası>"
+  },
+  State_151546_WeaponDesc = {
+    Text = "Oynamadan önce kartın Arithmetica’sını değiştir"
+  },
+  State_151547_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips2: Lemurya Aurası>"
+  },
+  State_151550_Desc = {
+    Text = "Her turdaki ilk Komut Kartı [DescArg1] daha az Arithmetica harcar. Bir fraksiyonu toplandıktan sonra tüketilir."
+  },
+  State_151550_Name = {
+    Text = "<Unit7Resonance_Tips3: Kader Tiyatrosu Aurası>"
+  },
+  State_151551_Desc = {
+    Text = "Tur sona erdikten sonra Canı en yüksek düşmana Maksimum Canının %[DescArg1] kadarı hasar verir, fraksiyon toplandıktan sonra tüketilir."
+  },
+  State_151551_Name = {
+    Text = "<Unit7Resonance_Tips2: Lemurya Aurası>"
+  },
+  State_151552_Desc = {
+    Text = "Tur sona erdikten sonra tüm Uyandırıcılar [DescArg1] Aliemus kazanır, fraksiyon toplandıktan sonra tüketilir."
+  },
+  State_151552_Name = {
+    Text = "<Unit7Resonance_Tips1: Necrovia Aurası>"
+  },
+  State_151569_Desc = {
+    Text = "Test. Formüle Göre Sonuç Hesapla arayüzünün dönüş değeri."
+  },
+  State_151569_Name = {
+    Text = "Test · Formül Sonucu"
+  },
+  State_151909_Desc = {
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: Yapılandırılmamış"
+  },
+  State_151909_Name = {
+    Text = "Kahinin Bilmecesi"
+  },
+  State_151910_Desc = {
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: Yapılandırılmamış"
+  },
+  State_151910_Name = {
+    Text = "O ve Ağaç Deliği"
+  },
+  State_151922_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips4: Tanrı Kral Aurası>"
+  },
+  State_151923_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips1: Necrovia Aurası>, <Unit7Resonance_Tips4: Tanrı Kral Aurası>"
+  },
+  State_151924_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips2: Lemurya Aurası>, <Unit7Resonance_Tips4: Tanrı Kral Aurası>"
+  },
+  State_151925_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips1: Necrovia Aurası>, <Unit7Resonance_Tips2: Lemurya Aurası>, <Unit7Resonance_Tips4: Tanrı Kral Aurası>"
+  },
+  State_151926_Desc = {
+    Text = "Tur sonunda, elindeki Hazırlan özelliğine sahip tüm Komut Kartları [DescArg1] daha az Arithmetica harcar. Bir fraksiyonu toplandıktan sonra tüketilir."
+  },
+  State_151926_Name = {
+    Text = "<Unit7Resonance_Tips4: Tanrı Kral Aurası>"
+  },
+  State_151927_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips3: Kader Tiyatrosu Aurası>, <Unit7Resonance_Tips4: Tanrı Kral Aurası>"
+  },
+  State_151929_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips2: Lemurya Aurası>, <Unit7Resonance_Tips3: Kader Tiyatrosu Aurası>, <Unit7Resonance_Tips4: Tanrı Kral Aurası>"
+  },
+  State_151930_Desc = {
+    Text = "Herhangi bir Uyandırıcının bir sonraki Taşkınlığı Aşırı Yüceltme olarak sayılır. Zaten Aşırı Yüceltme ise, bunun yerine 100% Aliemus Üssü geri kazandırır. Serbest bırakıldıktan sonra, o Uyandırıcının tüm Komut Kartlarını çeker ve Arithmetica Maliyetlerini 0 yapar."
+  },
+  State_151930_Name = {
+    Text = "Tanrı Kral Nişanı"
+  },
+  State_151931_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips1: Necrovia Aurası>, <Unit7Resonance_Tips2: Lemurya Aurası>, <Unit7Resonance_Tips3: Kader Tiyatrosu Aurası>, <Unit7Resonance_Tips4: Tanrı Kral Aurası>"
+  },
+  State_151932_Desc = {
+    Text = "<RetainIconKeywords:Sakla>: <Unit7Resonance_Tips1: Necrovia Aurası>, <Unit7Resonance_Tips3: Kader Tiyatrosu Aurası>, <Unit7Resonance_Tips4: Tanrı Kral Aurası>"
+  },
+  State_151948_Desc = {
+    Text = "Ek olarak [DescArg1] kez etkinleşir"
+  },
+  State_151950_Desc = {
+    Text = "Bu tur \"Beceri\" aracılığıyla [Layer] kez Aliemus elde edildi."
+  },
+  State_151950_Name = {Text = "Fısıltı"},
+  State_151995_Desc = {
+    Text = "Sonraki Müfreze kullanıldıktan sonra, Maksimum Canın %10 kadarı iyileştirilir."
+  },
+  State_151995_Name = {
+    Text = "Clementine Desteği"
+  },
+  State_152002_Desc = {
+    Text = "Her yığın, sahibinin \"Komut Kartları\"nın [DescArg2] <plural value=\"[DescArg2]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır.\nBu keşifte toplam 5/10/15/20/25 yığın kazanıldığında, 1 adet <Chongzubiaoben:\"Böcek Preparasyonu\"> oluşturur ve desteye kalıcı olarak ekler. (Toplam kazanılan: [DescArg3])"
+  },
+  State_152002_Name = {
+    Text = "Teşhis Kayıtları"
+  },
+  State_152003_Desc = {
+    Text = "Bu tur boyunca, kullanan her Aktif veya Dokunaç Hasarı aldığında, bir sonraki turun başında \"Teşhis Kayıtları\"ndan 1 yığın kazanır. Her yığın, \"Komut Kartları\"nın [DescArg1] <plural value=\"[DescArg1]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır. Tur sonunda kaldırılır."
+  },
+  State_152003_Name = {Text = "Teşhis"},
+  State_152004_Desc = {
+    Text = "Her yığın, sahibinin \"Komut Kartları\"nın [DescArg2] <plural value=\"[DescArg2]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır.\nBu keşifte toplam 5/10/15/20/25 yığın kazanıldığında, 1 adet <Chongzubiaoben:\"Böcek Preparasyonu\"> oluşturur ve desteye kalıcı olarak ekler. (Toplam kazanılan: [DescArg3])"
+  },
+  State_152004_Name = {
+    Text = "Teşhis Kayıtları"
+  },
+  State_152006_Desc = {
+    Text = "Bu tur boyunca, kullanan her Aktif veya Dokunaç Hasarı aldığında, bir sonraki turun başında \"Teşhis Kayıtları\"ndan 1 yığın kazanır. Her yığın, \"Komut Kartları\"nın [DescArg1] <plural value=\"[DescArg1]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır. Tur sonunda kaldırılır."
+  },
+  State_152006_Name = {Text = "Teşhis"},
+  State_152007_Desc = {
+    Text = "Bu tur boyunca, kullanan her Aktif veya Dokunaç Hasarı aldığında, bir sonraki turun başında \"Teşhis Kayıtları\"ndan 1 yığın kazanır. Her yığın, \"Komut Kartları\"nın [DescArg1] <plural value=\"[DescArg1]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır. Tur sonunda kaldırılır."
+  },
+  State_152007_Name = {Text = "Teşhis"},
+  State_152008_Desc = {
+    Text = "Her yığın, sahibinin \"Komut Kartları\"nın [DescArg2] <plural value=\"[DescArg2]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır.\nBu keşifte toplam 5/10/15/20/25 yığın kazanıldığında, 1 adet <Chongzubiaoben:\"Böcek Preparasyonu\"> oluşturur ve desteye kalıcı olarak ekler. (Toplam kazanılan: [DescArg3])"
+  },
+  State_152008_Name = {
+    Text = "Teşhis Kayıtları"
+  },
+  State_152009_Desc = {
+    Text = "Her yığın, sahibinin \"Komut Kartları\"nın [DescArg2] <plural value=\"[DescArg2]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır.\nBu keşifte toplam 5/10/15/20/25 yığın kazanıldığında, 1 adet <Chongzubiaoben:\"Böcek Preparasyonu\"> oluşturur ve desteye kalıcı olarak ekler. (Toplam kazanılan: [DescArg3])"
+  },
+  State_152009_Name = {
+    Text = "Teşhis Kayıtları"
+  },
+  State_152010_Desc = {
+    Text = "Bu tur boyunca, kullanan her Aktif veya Dokunaç Hasarı aldığında, bir sonraki turun başında \"Teşhis Kayıtları\"ndan 1 yığın kazanır. Her yığın, \"Komut Kartları\"nın [DescArg1] <plural value=\"[DescArg1]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır. Tur sonunda kaldırılır."
+  },
+  State_152010_Name = {Text = "Teşhis"},
+  State_152011_Desc = {
+    Text = "Bu tur boyunca, kullanan her Aktif veya Dokunaç Hasarı aldığında, bir sonraki turun başında \"Teşhis Kayıtları\"ndan 1 yığın kazanır. Her yığın, \"Komut Kartları\"nın [DescArg1] <plural value=\"[DescArg1]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır. Tur sonunda kaldırılır."
+  },
+  State_152011_Name = {Text = "Teşhis"},
+  State_152012_Desc = {
+    Text = "Bu tur boyunca, kullanan her Aktif veya Dokunaç Hasarı aldığında, bir sonraki turun başında \"Teşhis Kayıtları\"ndan 1 yığın kazanır. Her yığın, \"Komut Kartları\"nın [DescArg1] <plural value=\"[DescArg1]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır. Tur sonunda kaldırılır."
+  },
+  State_152012_Name = {Text = "Teşhis"},
+  State_152013_Desc = {
+    Text = "Her yığın, taşıyıcının \"Komut Kartları\"nın [DescArg2] <plural value=\"[DescArg2]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır.\nBu keşifte toplam 5/10/15/20/25 yığın kazanıldığında, 1 adet <Chongzubiaoben:\"Böcek Preparasyonu\"> oluşturur ve desteye kalıcı olarak ekler."
+  },
+  State_152013_Name = {
+    Text = "Teşhis Kayıtları"
+  },
+  State_152014_Desc = {
+    Text = "Bu tur boyunca, kullanan her Aktif veya Dokunaç Hasarı aldığında, bir sonraki turun başında \"Teşhis Kayıtları\"ndan 1 yığın kazanır. Her yığın, \"Komut Kartları\"nın [DescArg1] <plural value=\"[DescArg1]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır. Tur sonunda kaldırılır."
+  },
+  State_152014_Name = {Text = "Teşhis"},
+  State_152015_Desc = {
+    Text = "Bu tur boyunca, kullanan her Aktif veya Dokunaç Hasarı aldığında, bir sonraki turun başında \"Teşhis Kayıtları\"ndan 1 yığın kazanır. Her yığın, \"Komut Kartları\"nın [DescArg1] <plural value=\"[DescArg1]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır. Tur sonunda kaldırılır."
+  },
+  State_152015_Name = {Text = "Teşhis"},
+  State_152016_Desc = {
+    Text = "Her yığın, taşıyıcının \"Komut Kartları\"nın [DescArg2] <plural value=\"[DescArg2]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır.\nBu keşifte toplam 5/10/15/20/25 yığın kazanıldığında, 1 adet <Chongzubiaoben:\"Böcek Preparasyonu\"> oluşturur ve desteye kalıcı olarak ekler."
+  },
+  State_152016_Name = {
+    Text = "Teşhis Kayıtları"
+  },
+  State_152017_Desc = {
+    Text = "Her yığın, taşıyıcının \"Komut Kartları\"nın [DescArg2] <plural value=\"[DescArg2]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır.\nBu keşifte toplam 5/10/15/20/25 yığın kazanıldığında, 1 adet <Chongzubiaoben:\"Böcek Preparasyonu\"> oluşturur ve desteye kalıcı olarak ekler."
+  },
+  State_152017_Name = {
+    Text = "Teşhis Kayıtları"
+  },
+  State_152018_Desc = {
+    Text = "Her yığın, taşıyıcının \"Komut Kartları\"nın [DescArg2] <plural value=\"[DescArg2]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar; en fazla 5 kez yığınlanır.\nBu keşifte toplam 5/10/15/20/25 yığın kazanıldığında, 1 adet <Chongzubiaoben:\"Böcek Preparasyonu\"> oluşturur ve desteye kalıcı olarak ekler."
+  },
+  State_152018_Name = {
+    Text = "Teşhis Kayıtları"
+  },
+  State_152061_Desc = {
+    Text = "Tüm Uyandırıcılar tarafından üretilen GÜÇ +%[DescArg1]."
+  },
+  State_152061_Name = {Text = "Depar"},
+  State_152062_Desc = {
+    Text = "Takım Özgünlüğü: Kullananın \"Taşkınlık\"ı +<WeaponEffect_Num:[StateArg1]%> Temel Kalkan ve Sabit STR üretir."
+  },
+  State_152064_Desc = {
+    Text = "Her 1 kat için, Yeminini Bozmuş·Ogier'in Komut Kartı Final Hasarı [DescArg2]% artar, tur başında çekme sayısı -1 olur, Kritik Hasar [DescArg3]% artar, üst sınır [DescArg1] kat, savaş bitiminde temizlenmez."
+  },
+  State_152064_Name = {
+    Text = "<AnYong1:Karanlık Dalgası>"
+  },
+  State_152067_Desc = {
+    Text = "\"Savunma\" Kalkanı +%64 ve mevcut Kalıcı GÜÇ miktarının %32'si kadar Geçici GÜÇ kazan."
+  },
+  State_152067_Name = {
+    Text = "Şana Hücum"
+  },
+  State_152068_Desc = {
+    Text = "Ogier: Yeminli'nin bir \"Beceri\"si oynandığında, Savunma kartlarından 1 tanesini çekmek için 1 yığın tüket. Çekilen kart oynanana kadar Sakla kazanır. Maks. [DescArg1] yığın. \"Suçluluk\" savaşlar arasında korunur."
+  },
+  State_152068_Name = {
+    Text = "<ZiZui1:Öz Günah>"
+  },
+  State_152071_Desc = {
+    Text = "Takım Özgünlüğü: Kullananın \"Taşkınlık\"ı +<WeaponEffect_Num:[StateArg1]%> Temel Kalkan ve Sabit STR üretir. Kullananın \"Savunma\"sı +<WeaponEffect_Num:[StateArg2]%> Temel Kalkan üretir. Kullanan \"Savunma\" oynadıktan sonra kullananın SLD değerinin <WeaponEffect_Num:[StateArg3]%> kadarı kadar STR kazan."
+  },
+  State_152072_Desc = {
+    Text = "Her 1 kat için, Yeminini Bozmuş·Ogier'in Komut Kartı Final Hasarı [DescArg2]% artar, tur başında çekme sayısı -1 olur, üst sınır [DescArg1] kat, savaş bitiminde temizlenmez."
+  },
+  State_152072_Name = {
+    Text = "<AnYong1:Karanlık Dalgası>"
+  },
+  State_152073_Desc = {
+    Text = "Tüm Uyandırıcıların Kalkan üretimi ve HP Yenilenmesi -%[DescArg1]. Sıra başında tüm Uyandırıcılar [DescArg2] Aliemus kazanır."
+  },
+  State_152073_Name = {
+    Text = "Gözü Kara Hücum"
+  },
+  State_152087_Desc = {
+    Text = "Eklenen kartlar: [DescArg1]. <DerivativeCardKeywords_165:\"İksir\"> etkisi kazanır: Tarifler: Temel Vuruş, Temel Savunma ve Beceri etkileri +[DescArg2]%."
+  },
+  State_152087_Name = {
+    Text = "Tarif: Takviye"
+  },
+  State_152088_Desc = {
+    Text = "Eklenen kartlar: [DescArg2]. <DerivativeCardKeywords_165:\"İksir\"> etkisi kazanır: [Power:DescArg1] <PowerIconKeywords:GÜÇ> kazan."
+  },
+  State_152088_Name = {
+    Text = "Tarif: Temel Saldırı"
+  },
+  State_152089_Desc = {
+    Text = "Eklenen kartlar: [DescArg1]. Boşlukla demlemek işe yarar bir şey vermez."
+  },
+  State_152089_Name = {
+    Text = "Tarif: Semptom"
+  },
+  State_152090_Desc = {
+    Text = "Eklenen kartlar: [DescArg1]. <DerivativeCardKeywords_165:\"İksir\"> etkisi kazanır: Eline [DescArg1] <DerivativeCardKeywords_115:\"İleri Kavrayış\"> ekle."
+  },
+  State_152090_Name = {
+    Text = "Tarif: Beceri"
+  },
+  State_152091_Desc = {
+    Text = "Eklenen kartlar: [DescArg1]. Boşlukla demlemek işe yarar bir şey vermez."
+  },
+  State_152091_Name = {
+    Text = "Tarif: Durum"
+  },
+  State_152092_Desc = {
+    Text = "Eklenen kartlar: [DescArg2]. <DerivativeCardKeywords_165:\"İksir\"> etkisi kazanır: <Block:[Block:DescArg1]> Kalkan kazan."
+  },
+  State_152092_Name = {
+    Text = "Tarif: Temel DEF"
+  },
+  State_152101_Desc = {
+    Text = "Bu tur boyunca, \"Komut Kartları\"nın [Layer] <plural value=\"[Layer]\" singular=\"yığın\" plural=\"yığın\"> <PowerKeywords:Güçlendirme> etkisine sahipmiş gibi sayılmasını sağlar."
+  },
+  State_152101_Name = {
+    Text = "Imago'nun Kliniği"
+  },
+  State_152115_Desc = {
+    Text = "Bu etki tur başına yalnızca bir kez tetiklenebilir."
+  },
+  State_152115_Name = {
+    Text = "<TurnUniqueKeywords:Turda Bir Kez>"
+  },
+  State_152118_Desc = {
+    Text = "Test.\nOyuncunun test_expect_new_cost nitelik değeri, bu kart oynandıktan sonra mevcut Arithmetica'nın ne kadar olacağını belirler. Üst sınır kurallarına tabidir. <BlueKeyWord:Durum@Test_Mevcut Arithmetica Ayarla_Dinleyici> ile birlikte doğrulanması gerekir."
+  },
+  State_152118_Name = {
+    Text = "Test · İşlem Talimatı"
+  },
+  State_152119_Desc = {
+    Text = "Test.\n<BlueKeyWord:Arithmetica Tüketildikten> sonraki dinleme [Layer] kez tetiklendi."
+  },
+  State_152119_Name = {
+    Text = "Test · İşlem Talimatı 2"
+  },
+  State_152120_Desc = {
+    Text = "Test.\n<BlueKeyWord:Arithmetica kazandıktan sonra> ve <BlueKeyWord:Arithmetica harcadıktan sonra> olaylarını dinler."
+  },
+  State_152120_Name = {
+    Text = "Test · Arithmetica Dinleyici"
+  },
+  State_152121_Desc = {
+    Text = "Test.\n<BlueKeyWord:Arithmetica kazandıktan sonra> dinleyicisi [Layer] kez tetiklendi."
+  },
+  State_152121_Name = {
+    Text = "Test · İşlem Talimatı 1"
+  },
+  State_152165_Desc = {
+    Text = "Bu kartın verdiği hasarın, sabit GÜÇ & Dokunaç Hasarı Artışının, sabit Zehir ve sabit Karşı Saldırının nihai etkisini %[DescArg2]; sağladığı sabit Kalkanın, sabit Can İyileştirmesinin ve Güç Azalmasının nihai etkisini %[DescArg1] artırır. Tur sonunda veya oynandıktan sonra kaldırılır."
+  },
+  State_152165_Name = {
+    Text = "<TempPowerKeywords1:Geçici Güçlendirme [DescArg1]>"
+  },
+  State_152219_Desc = {
+    Text = "Eklenen kartlar: [DescArg1]. <DerivativeCardKeywords_165:\"İksir\"> etkisi kazanır: <DerivativeCardKeywords_164:\"Kazan\"> içine konulan Uyanış kartlarını elinize ekleyin ve Arithmetica Maliyetlerini 0 olarak ayarlayın."
+  },
+  State_152219_Name = {
+    Text = "Tarif: Uyanış"
+  },
+  State_152225_Desc = {
+    Text = "Test.\nMevcut durum uygulandıktan ve tur başladıktan sonra <BlueKeyWord:Mevcut Arithmetica'yı Ayarla> ile Arithmetica 7 yapılır."
+  },
+  State_152225_Name = {
+    Text = "Test·Arithmetica Ayarla"
+  },
+  State_152240_Desc = {
+    Text = "Sonraki [Layer] \"Vuruş\" 1 kez daha etkisini gösterir."
+  },
+  State_152240_Name = {
+    Text = "Kara Gelgit Yeniden Doğuşu"
+  },
+  State_152241_Desc = {
+    Text = "Keşif başlangıcında desteye 1 <FallNight[StateArg2]:«Geceye Dalış»> kartı ekler. <SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152241_Name = {
+    Text = "Karanlıktan da karanlık"
+  },
+  State_152241_WeaponDesc = {
+    Text = "Keşif başladıktan sonra desteye 1 <FallNight[StateArg2]:\"Geceye Düşüş\"> üret. <SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152251_Desc = {
+    Text = "Her yığın, tüm Uyandırıcılar tarafından üretilen GÜÇ miktarını %4 artırır. Maks. 8 yığın."
+  },
+  State_152251_Name = {Text = "Depar"},
+  State_152252_Desc = {
+    Text = "Her yığın, tüm Uyandırıcıların Kalkan üretimini ve HP Yenilenmesini %4 azaltır ve sıra başında tüm Uyandırıcılara 4 Aliemus kazandırır. Maks. 16 yığın."
+  },
+  State_152252_Name = {
+    Text = "Gözü Kara Hücum"
+  },
+  State_152316_Desc = {
+    Text = "3 Temel Saldırı ekle. <DerivativeCardKeywords_165:\"İksir\"> şu etkiyi kazanır: Elini, sahaya sürülmüş Uyandırıcıların <DepleteIconKeywords:Tüket> özelliğine sahip rastgele \"Temel Saldırı\" kartlarıyla doldur; oynandıklarında 1 kez daha tetiklenirler."
+  },
+  State_152316_Name = {
+    Text = "<Red:Güçlendirme>"
+  },
+  State_152317_Desc = {
+    Text = "3 Temel Savunma ekleyin. <DerivativeCardKeywords_165:\"İksir\"> etkisi kazanır: Elinizi, konuşlandırılmış Uyandırıcıların <DepleteIconKeywords:Tüket> özelliğine sahip rastgele \"Temel Savunma\" kartlarıyla doldurun; oynandıklarında 1 kez ek tetiklenirler."
+  },
+  State_152317_Name = {
+    Text = "<Red:Güçlendirme>"
+  },
+  State_152318_Desc = {
+    Text = "3 \"Yetenek\" ekleyin. <DerivativeCardKeywords_165:\"İksir\"> etkisi kazanır: Elinizi, konuşlandırılmış Uyandırıcıların <DepleteIconKeywords:Tüket> özelliğine sahip rastgele \"Yetenek\" kartlarıyla doldurun; oynandıklarında 1 kez ek tetiklenirler."
+  },
+  State_152318_Name = {
+    Text = "<Red:Güçlendirme>"
+  },
+  State_152325_Desc = {
+    Text = "Farklı Uyandırıcılardan, en az ikisi \"Temel Saldırı\", \"Temel Savunma\" ve \"Yetenek\" olmak üzere 3 \"Komut Kartı\" ekleyin. <DerivativeCardKeywords_165:\"İksir\"> etkisi kazanır: Kartları eklenen Uyandırıcıların bir sonraki Taşkınlığı Aşırı Yüceltme olarak kabul edilir. Zaten Aşırı Yüceltme ise, bunun yerine %100 Base Aliemus geri yüklenir."
+  },
+  State_152325_Name = {
+    Text = "<Purple:İmparatorluk Muhafızı>"
+  },
+  State_152326_Desc = {
+    Text = "Aynı Uyandırıcının \"Temel Saldırı\", \"Temel Savunma\" ve \"Yetenek\" kartlarını ekleyin. <DerivativeCardKeywords_165:\"İksir\"> etkisi kazanır: Bu Uyandırıcı her turun başında <Yellow:[DescArg1]> sabit Aliemus kazanır."
+  },
+  State_152326_Name = {
+    Text = "<Yellow:Ardor>"
+  },
+  State_152327_Desc = {
+    Text = "Türetilmiş olmayan 3 özdeş Komut Kartı ekleyin. <DerivativeCardKeywords_165:\"İksir\"> etkisi kazanır: Final Hasar +[DescArg1]%. Üretilen Kalkan ve HP Yenilenmesi +[DescArg1]%."
+  },
+  State_152327_Name = {
+    Text = "<WhiteQuality:Cadının Çorbası>"
+  },
+  State_152328_Desc = {
+    Text = "<AwakerName:[DescArg1]> her turun başında <Yellow:[Layer]> sabit Aliemus kazanır."
+  },
+  State_152328_Name = {
+    Text = "<Yellow:Ardor>"
+  },
+  State_152330_Desc = {Text = "Oynanamaz."},
+  State_152330_Name = {Text = "Oynanamaz"},
+  State_152330_WeaponDesc = {
+    Text = "Kart oynanamaz."
+  },
+  State_152342_Desc = {
+    Text = "Büyüklük: [DescArg1]. Yığınlar yıldız rengini belirtir (Kırmızı 1/Mavi 2/Yeşil 3)"
+  },
+  State_152342_Name = {
+    Text = "Yıldız İşareti 2"
+  },
+  State_152343_Desc = {
+    Text = "Büyüklük: [DescArg1]. Yığınlar yıldız rengini belirtir (Kırmızı 1/Mavi 2/Yeşil 3)"
+  },
+  State_152343_Name = {
+    Text = "Yıldız İşareti 3"
+  },
+  State_152344_Desc = {
+    Text = "Büyüklük: [DescArg1]. Yığınlar yıldız rengini belirtir (Kırmızı 1/Mavi 2/Yeşil 3)"
+  },
+  State_152344_Name = {
+    Text = "Yıldız İşareti 1"
+  },
+  State_152347_Desc = {
+    Text = "[Power:DescArg1] <PowerIconKeywords:Güç> kazan"
+  },
+  State_152359_Desc = {
+    Text = "Anlamsız boşluk, özel bir etkisi yok"
+  },
+  State_152360_Desc = {
+    Text = "<Block:[Block:DescArg1]> Kalkan kazanın"
+  },
+  State_152361_Desc = {
+    Text = "<DerivativeCardKeywords_164:\"Kazan\"> içine konulan Uyanış kartlarını elinize ekleyin ve Arithmetica Maliyetlerini 0 olarak ayarlayın"
+  },
+  State_152362_Desc = {
+    Text = "Ele [DescArg1] adet <DerivativeCardKeywords_115:\"İleri Kavrayış\"> ekle"
+  },
+  State_152363_Desc = {
+    Text = "Anlamsız boşluk, özel bir etkisi yok"
+  },
+  State_152364_Desc = {
+    Text = "Anlamsız boşluk, özel bir etkisi yok"
+  },
+  State_152377_Desc = {
+    Text = "Oynandığında, elinize <DerivativeCardKeywords_164:\"Kazan\"> ekleyin ve elinize 1 adet oluşturun"
+  },
+  State_152542_Desc = {
+    Text = "Kaliteli Şekerleme tetikleneceği zaman, Vivian'ın uykuya dalmasını önlemek için 1 yığın tüket. Bu eylemden kazanılan GÜÇ, Aşınma ve Aliemus Kazanımı [DescArg1]% artar. Tüm yığınlar tur sonunda kaldırılır."
+  },
+  State_152542_Name = {
+    Text = "<WrathKeywords1:Kaynar Öfke>"
+  },
+  State_152833_Desc = {
+    Text = "Ölmeden önce tüm müttefiklere her Muhafaza yığını için [DescArg1] STR verir. 6 tur sonra niyetini \"Kendini İmha\" olarak değiştirir."
+  },
+  State_152833_Name = {Text = "Lanet"},
+  State_152834_Desc = {
+    Text = "Bu Komut Kartı, Kap Çözücüsü tarafından muhafaza edildi ve Kap Çözücüsü öldüğünde geri verilecek."
+  },
+  State_152834_Name = {
+    Text = "Muhafaza Edilmiş"
+  },
+  State_152835_Desc = {
+    Text = "Kart kurcalandı! Oynanınca [Layer] hasar al. <CardKeyWord:Sabotaj> yığınlarını yarıya indir."
+  },
+  State_152835_Name = {
+    Text = "<CardKeyWord:Sabotaj>"
+  },
+  State_152836_Desc = {
+    Text = "İçerilen [DescArg1] <plural value=\"[DescArg1]\" singular=\"Komut Kartı\" plural=\"Komut Kartı\">. İçerilen Komut Kartları, bu birim ölmeden önce geri verilir ve “Büyüle” ile “Lanet” etkilerini güçlendirir."
+  },
+  State_152836_Name = {Text = "Muhafaza"},
+  State_152858_Desc = {
+    Text = "Muhafaza edilen kart sayısını kaydeder. Muhafaza edilen Komut Kartları, bu birim ölmeden önce geri verilir ve \"Büyüle\" ile \"Lanet\" etkilerini güçlendirir."
+  },
+  State_152858_Name = {Text = "Muhafaza"},
+  State_152890_Desc = {
+    Text = "Her yığın, kendisi tarafından verilen Final Hasar, HP Yenilenmesi ve Kalkan değerlerini %20 azaltır; en fazla 5 yığın. Tur sonunda +1 yığın, bir Komut Kartı oynandığında -1 yığın. 5 yığına ulaşıldığında İç İçe Geçmiş kaldırılır ve Aliemus'un %50'si kaldırılır, Temel Aliemus +50 olur."
+  },
+  State_152890_Name = {
+    Text = "<BoneHitKeywords:İç İçe Geçmiş>"
+  },
+  State_152892_Desc = {
+    Text = "Bir Uyandırıcı kart oynadığında, 1 yığın tüketerek onlara 2 yığın Sarmalamak uygular."
+  },
+  State_152892_Name = {
+    Text = "Yapışkan Filiz"
+  },
+  State_152894_Desc = {
+    Text = "Tur sonunda 1 yığın Yapışkan Dokunaç kazanın."
+  },
+  State_152894_Name = {Text = "Ruh Kilidi"},
+  State_152895_Desc = {
+    Text = "Temel Aliemus +50."
+  },
+  State_152895_Name = {Text = "Açmış"},
+  State_152896_Desc = {
+    Text = "Her yığın, Uyandırıcı tarafından verilen Final Hasar, HP Yenilenmesi ve Kalkan değerlerini %20 azaltır; en fazla 5 yığın. Tur sonunda +1 yığın, bir Komut Kartı oynandığında -1 yığın. 5 yığına ulaşıldığında İç İçe Geçmiş kaldırılır ve Aliemus'un %50'si kaldırılır, Temel Aliemus +50 olur."
+  },
+  State_152896_Name = {
+    Text = "<BoneHitKeywords:İç İçe Geçmiş>"
+  },
+  State_152897_Desc = {
+    Text = "1 kat <WrathKeywords1:Kaynayan Öfke> kazanır.\nYatırılan malzemeye göre farklı etkiler kazanır:\n\"Dere Otu\": 2 kart çeker.\n\"Boncukzambağı\": 2 Arithmetica kazanır.\n\"Ulumeyvesi\": tüm Uyandırıcılar 10 sabit Aliemus kazanır.\nSeçilen malzemeler malzeme deposundan çıkarılır; tüm malzemeler seçilince sıfırlanır."
+  },
+  State_152897_Name = {
+    Text = "<MatterKeywords:İksirler>"
+  },
+  State_152898_Desc = {
+    Text = "Kaliteli Şekerleme tetikleneceği zaman, Vivian'ın uykuya dalmasını önlemek için 1 yığın tüket. Bu eylemden kazanılan GÜÇ, Aşınma ve Aliemus Kazanımı [DescArg1]% artar. Tüm yığınlar tur sonunda kaldırılır."
+  },
+  State_152898_Name = {
+    Text = "<WrathKeywords:Kaynar Öfke>"
+  },
+  State_152904_Desc = {
+    Text = "\"Vuruş\" 1 ilave kez etki gösterir. <TurnUniqueKeywords:Tura Özel>: \"Vuruş\" oynandığında 1 \"Günah Lekeli Mızrak\" çekilir."
+  },
+  State_152904_Name = {
+    Text = "Işıltının Hatırladığı"
+  },
+  State_152906_Desc = {
+    Text = "Tur sonunda her \"İç İçe Geçmiş\" Uyandırıcı için Maksimum can +%0,5."
+  },
+  State_152906_Name = {
+    Text = "Rüya Çürümesi Yayılması"
+  },
+  State_152946_Desc = {
+    Text = "Alınan Aktif Hasar -[Layer]%. Aktif Hasar veya Dokunaç Hasarı aldıktan sonra, \"Simbiyotik Ev Sahibi\" Hasarın [DescArg1]%'si kadar <FixedDamage:Saf Hasar> alır. Öldüğünde, \"Simbiyotik Ev Sahibi\" <ReinforcePVEKeywords:Geçici Güçlendirilmiş> etkisinden [DescArg2] <plural value=\"[DescArg2]\" singular=\"yığın\" plural=\"yığın\"> kazanır"
+  },
+  State_152946_Name = {Text = "Simbiyoz"},
+  State_152948_Desc = {
+    Text = "Savaşın başında diğer müttefiklere \"Simbiyoz\" verir. Alınan Aktif Hasar ve Dokunaç Hasarı -[Layer]%, ancak diğer \"Simbiyoz\" birimleri Hasarın [DescArg1]%'si kadar <FixedDamage:Saf Hasar> alır. Diğer \"Simbiyoz\" müttefikleri sahadayken, kendi verdiği Hasar +%20."
+  },
+  State_152948_Name = {
+    Text = "Simbiyotik Ev Sahibi"
+  },
+  State_152976_Name = {
+    Text = "Simbiyoz Sayısı"
+  },
+  State_152980_Desc = {
+    Text = "Anlamsız boşluk, özel bir etkisi yok"
+  },
+  State_153000_Desc = {
+    Text = "Savaşın başında diğer müttefiklere \"Simbiyoz\" verir. Alınan Aktif Hasar ve Dokunaç Hasarı -[Layer]%, ancak diğer \"Simbiyoz\" birimleri Hasarın [DescArg1]%'si kadar <FixedDamage:Saf Hasar> alır. Diğer \"Simbiyoz\" müttefikleri sahadayken, kendi verdiği Hasar +%30."
+  },
+  State_153000_Name = {
+    Text = "Simbiyotik Ev Sahibi"
+  },
+  State_153022_Desc = {
+    Text = "Önünde boş yer varsa, eylemden sonra 1 yığın kaybeder ve 1 \"Flora Çözücüsü\" çağırır."
+  },
+  State_153022_Name = {
+    Text = "Karşılıklı Sözleşme: Bitki Çözünme Canavarı"
+  },
+  State_153068_Desc = {
+    Text = "Yörüngedeki Takımyıldızlar: [DescArg1]"
+  },
+  State_153068_Name = {Text = "Yörünge"},
+  State_153069_Desc = {
+    Text = "Dizi: [DescArg1] (Karışık 1/Sıralı 2/Tekdüze 3)"
+  },
+  State_153069_Name = {Text = "Dizi"},
+  State_153075_WeaponDesc = {
+    Text = "Savaşın başında, bu Kart elde sabitlenir."
+  },
+  State_153126_Desc = {
+    Text = "<AwakerName:[DescArg1]>: [DescArg2] yığın.\n<AwakerName:[DescArg3]>: [DescArg4] yığın.\n<AwakerName:[DescArg5]>: [DescArg6] yığın.\n<AwakerName:[DescArg7]>: [DescArg8] yığın.\n"
+  },
+  State_153126_Name = {
+    Text = "Birbirine Dolanmış"
+  },
+  State_153131_Desc = {
+    Text = "Kendisi tarafından verilen Final Hasar, HP Yenilenmesi ve Kalkan değerleri -[DescArg1]%."
+  },
+  State_153131_Name = {
+    Text = "<BlueKeyWord:İç İçe Geçmiş [Layer]>"
+  },
+  State_153169_Desc = {
+    Text = "Tüm Uyandırıcıların Final Hasarı +[DescArg1]% ve üretilen Kalkan ile HP Yenilenmesi +[DescArg1]%."
+  },
+  State_153169_Name = {
+    Text = "<WhiteQuality:Cadının Çorbası>"
+  },
+  State_153175_Desc = {
+    Text = "Tur sonunda, bu Durumun yığınları hedefin Canına eşit veya daha fazlaysa tüm <MonsterCutKeywords:Son Karar> etkilerini kaldır ve hedefi anında öldür."
+  },
+  State_153175_Name = {
+    Text = "<PurpleKeyWord:Son Karar>"
+  },
+  State_153200_Desc = {
+    Text = "Alınan tüm Hasar +%50."
+  },
+  State_153200_Name = {
+    Text = "Geçici Olarak Devre Dışı"
+  },
+  State_153201_Desc = {
+    Text = "Diğer dost birimler varsa, kendisinde 50 <ReinforcePVEKeywords:Güçlendirilmiş> bulunur ve her turun sonunda düşmana [DescArg1] kat <MonsterCutKeywords:Son Karar> uygular.\nDiğer dost birim yoksa ve <MutualAid4:Karşılıklı Sözleşme: Uçurum Silahşörü> tamamen temizlenirse, <RetainIconKeywordsColour:Kader Kozası> kalıcı olarak yok edilir."
+  },
+  State_153201_Name = {
+    Text = "Kader Tiyatrosu"
+  },
+  State_153202_Desc = {
+    Text = "Her turun başında <AshesPastKeyWord:Kadim Közler> +[DescArg1]. <AshesPastKeyWord:Kadim Közler> tamamen kaldırıldıktan sonra, düşmanın <MonsterCutKeywords:Son Karar> değerini Maksimum canının %20'sine eşit miktarda azaltır."
+  },
+  State_153202_Name = {
+    Text = "Kader Közleri"
+  },
+  State_153204_Name = {
+    Text = "Durum@Uyandırıcı Nefraea Minyon Ölüm Dinleyicisi"
+  },
+  State_153205_Desc = {
+    Text = "Önünde boş alanlar varsa, eylemden sonra 1 yığın kaybet ve 1 \"Abissal Örümcek\" veya \"Leng Örümceği\" çağır."
+  },
+  State_153205_Name = {
+    Text = "Karşılıklı Sözleşme: Uçurum Silahşörü"
+  },
+  State_153208_Desc = {
+    Text = "Bu birim, tek seferde Maksimum canının [DescArg1]%'sinden fazlasını kaybetmez."
+  },
+  State_153208_Name = {
+    Text = "Kader Kozası"
+  },
+  State_153220_Name = {
+    Text = "Durum@Uyandırıcı Nefraea Minyon İşareti"
+  },
+  State_153696_Desc = {
+    Text = "Bu tur alınan Aktif Hasar ve Dokunaç Hasarı [DescArg1]% artar."
+  },
+  State_153696_Name = {
+    Text = "Tapınağın Ahdi"
+  },
+  State_153706_Desc = {
+    Text = "Her yığın için, bu kartın verdiği Hasar, Sabit Güç ve Dokunaç Hasarı Artışı ile Sabit Zehir ve Sabit Karşı Atak'ın nihai etkisi %2; Sabit Kalkan, Sabit HP Yenilenmesi ve Güç Azalması'nın nihai etkisi %1 artar."
+  },
+  State_153706_Name = {
+    Text = "<PowerKeywords:Güçlendirme>"
+  },
+  State_153707_Desc = {
+    Text = "Takım Özgünlüğü: Keşfin başında, desteye 1 adet <Cuimian[StateArg2]:\"Imago'nun Kliniği\"> ekler.<Chongzubiaoben:>"
+  },
+  State_153707_Name = {
+    Text = "Imago'nun Kliniği"
+  },
+  State_153707_WeaponDesc = {
+    Text = "Keşfin başında, desteye 1 adet <Cuimian[StateArg2]:\"Imago'nun Kliniği\"> ekler.<Chongzubiaoben:>"
+  },
+  State_153708_Desc = {
+    Text = "Tur sonunda, bu Durumun yığınları hedefin Canına eşit veya daha fazlaysa tüm <MonsterCutKeywords:Son Karar> etkilerini kaldır ve hedefi anında öldür."
+  },
+  State_153708_Name = {
+    Text = "<MonsterCutKeywords:Son Karar>"
+  },
+  State_153712_Desc = {
+    Text = "<AwakerName:[DescArg1]>, <AwakerName:[DescArg2]> ve <AwakerName:[DescArg3]> karakterlerinin bir sonraki Taşkınlığı Aşırı Yüceltme olarak kabul edilir. Zaten Aşırı Yüceltme ise, bunun yerine %100 Base Aliemus geri yüklenir."
+  },
+  State_153712_Name = {
+    Text = "<Purple:İmparatorluk Muhafızı>"
+  },
+  State_153927_Desc = {
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: Yapılandırılmamış"
+  },
+  State_153927_Name = {
+    Text = "Tulu: Tanrı KralSR(Geçici metin)"
+  },
+  State_153930_Desc = {
+    Text = "Tulu: Tanrı Kral tarafından tüketilerek güçlendirmeler kazanabilir."
+  },
+  State_153930_Name = {
+    Text = "<BlueKeyWord:Hafıza Yazıtı>"
+  },
+  State_153991_Desc = {
+    Text = "Bu etki çözümlendikten sonra Uyandırıcı uykuya dalar ve bu turun geri kalanında eylem gerçekleştiremez."
+  },
+  State_153991_Name = {
+    Text = "<CardKeyWord:Kaliteli Şekerleme>"
+  },
+  State_153993_Desc = {
+    Text = "Bu etki çözümlendikten sonra Uyandırıcı uykuya dalar ve bu turun geri kalanında eylem gerçekleştiremez."
+  },
+  State_153993_Name = {
+    Text = "<CardKeyWord:Kaliteli Şekerleme>"
+  },
+  State_154016_Desc = {
+    Text = "Takım Özgünlüğü: Kullananın Sabit <Corrosion:Aşınma> etkileri +<WeaponEffect_Num:[StateArg1]%> artar ve Taşkınlık'tan gelen Sabit HP Yenilenmesi +<WeaponEffect_Num:[StateArg2]%> artar."
+  },
+  State_154016_WeaponDesc = {
+    Text = "Kullananın Sabit <Corrosion:Aşınma> etkileri +<WeaponEffect_Num:[StateArg1]%> artar ve Taşkınlık'tan gelen Sabit HP Yenilenmesi +<WeaponEffect_Num:[StateArg2]%> artar."
+  },
+  State_154017_Desc = {
+    Text = "Takım Özgünlüğü: Kullananın Sabit <Corrosion:Aşınma> etkileri +<WeaponEffect_Num:[StateArg1]%> artar ve Taşkınlık'tan gelen Sabit HP Yenilenmesi +<WeaponEffect_Num:[StateArg2]%> artar. Kullanan Taşkınlık'ı serbest bıraktıktan sonra, mevcut Kalıcı GÜÇ değerinin <WeaponEffect_Num:[StateArg3]%> kadar Geçici GÜÇ kazanır. 3 turluk bekleme süresi."
+  },
+  State_154017_WeaponDesc = {
+    Text = "Kullananın Sabit <Corrosion:Aşınma> etkileri +<WeaponEffect_Num:[StateArg1]%> artar ve Taşkınlık'tan gelen Sabit HP Yenilenmesi +<WeaponEffect_Num:[StateArg2]%> artar. Kullanan Taşkınlık'ı serbest bıraktıktan sonra, mevcut Kalıcı GÜÇ değerinin <WeaponEffect_Num:[StateArg3]%> kadar Geçici GÜÇ kazanır. 3 turluk bekleme süresi."
+  },
+  State_154024_Desc = {
+    Text = "Tura Özel: Vivian temel bir \"Vuruş\" veya \"Savunma\" oynadıktan sonra, elinde zaten olmayan bir Yeteneğe öncelik vererek Yeteneklerinden 1 tane çek."
+  },
+  State_154024_Name = {
+    Text = "Kirli Kurbağa Tanrısı"
+  },
+  State_154040_Desc = {
+    Text = "Taşkınlık Serbest Bırakılamaz; tur sonunda 1 yük kaldır."
+  },
+  State_154040_Name = {
+    Text = "<Seal1:Aliemus Mührü>"
+  },
+  State_154061_Desc = {
+    Text = "Yıldız Rengi: [DescArg1] (Karışık 1/Üçlü Renk 2/Tek Renk 3)"
+  },
+  State_154061_Name = {
+    Text = "Yıldız Rengi"
+  },
+  State_154072_Desc = {
+    Text = "Bu savaş boyunca kartı desteden çıkarır."
+  },
+  State_154072_Name = {
+    Text = "<DepleteIconKeywords2:Tükenme>"
+  },
+  State_154072_WeaponDesc = {
+    Text = "Oynandıktan sonra, kart Atılmış Kart Destesi’ne gitmez ve bu Savaşta tekrar kullanılamaz."
+  },
+  State_154082_Desc = {
+    Text = "Bu tur boyunca, Komut Kartları Hasar verirken %100 <CutKeywords:Son Karar> uygular. Oynanan her Komut Kartı için, bu tur düşmanların verdiği Aktif ve Dokunaç Hasarı %2 azaltılır."
+  },
+  State_154082_Name = {
+    Text = "Kader Tiyatrosu Çağrısı"
+  },
+  State_154083_Desc = {
+    Text = "Verilen Aktif ve Dokunaç Hasarı -[DescArg1]%."
+  },
+  State_154083_Name = {
+    Text = "Kader Tiyatrosu Çağrısı"
+  },
+  State_154087_Desc = {
+    Text = "Gecikme [Layer]: Kader Tiyatrosu etkisini bir kez daha tetikler."
+  },
+  State_154087_Name = {
+    Text = "Kader Tiyatrosu - Gecikme [Layer]"
+  },
+  State_154097_Desc = {
+    Text = "Herhangi bir Uyandırıcının bir sonraki Taşkınlığı Aşırı Yüceltme olarak sayılır. Zaten Aşırı Yüceltme ise, bunun yerine 100% Aliemus Üssü geri kazandırır. Serbest bırakıldıktan sonra, o Uyandırıcının tüm Komut Kartlarını çeker ve Arithmetica Maliyetlerini 0 yapar."
+  },
+  State_154097_Name = {
+    Text = "Tanrı Kral Nişanı"
+  },
+  State_154098_Desc = {
+    Text = "Bir fraksiyonu toplamak için seçtikten sonra, elinize 1 \"Gümüş Anahtar Işıltısı\" ekleyin"
+  },
+  State_154099_Desc = {
+    Text = "Tüketildiğinde, tüm Uyandırıcılara [DescArg1] Aliemus verin"
+  },
+  State_154104_Desc = {
+    Text = "Her Karışım Hazırlama, \"Kazan\" geri sayımını 3 artırır. \nHer \"Kazan\" ile en fazla [DescArg1] kez Karışım Hazırlanabilir ([DescArg2]/[DescArg1]). \nElinde Kazan yoksa: 1 Kazan oluştur ve hazırlanacak İksir türünü seç.\nElinde zaten Kazan varsa: bunun yerine İksirin tüm etkileri %100 artar ve +1 \"Kaynar Öfke\" yığını kazanılır."
+  },
+  State_154104_Name = {
+    Text = "<LianyaoKeywords:İksir Harmanlama>"
+  },
+  State_154114_Desc = {
+    Text = "Test. Tanrı'nın Diyarı İnişini tetiklenmiş olarak kabul et."
+  },
+  State_154114_Name = {
+    Text = "Test Tanrı'nın Diyarı İniş Bayrağı 1"
+  },
+  State_154115_Desc = {
+    Text = "Test. Oyuncunun ölümünü dinledikten sonra Tanrı'nın Diyarı İnişini tetikle."
+  },
+  State_154115_Name = {
+    Text = "Test Tanrı'nın Diyarı İniş Yöneticisi"
+  },
+  State_154116_Desc = {
+    Text = "Test. Tanrı'nın Diyarı İniş Mekanizması Başlatma."
+  },
+  State_154116_Name = {
+    Text = "Test Tanrı'nın Diyarı İniş Başlatma"
+  },
+  State_154124_Desc = {
+    Text = "Test. Tanrı'nın Diyarı İnişinden çıkılmış olarak kabul et."
+  },
+  State_154124_Name = {
+    Text = "Test Tanrı'nın Diyarı İniş Bayrağı 2"
+  },
+  State_154164_Desc = {
+    Text = "1 kat <WrathKeywords1:Kaynayan Öfke> kazanır ve tüm düşmanların bu turda alacağı aktif veya Dokunaç Hasarı %10 artar.\nYatırılan malzemeye göre farklı etkiler kazanır:\n\"Dere Otu\": 2 kart çeker.\n\"Boncukzambağı\": 2 Arithmetica kazanır.\n\"Ulumeyvesi\": tüm Uyandırıcılar 10 sabit Aliemus kazanır.\nSeçilen malzemeler malzeme deposundan çıkarılır; tüm malzemeler seçilince sıfırlanır."
+  },
+  State_154164_Name = {
+    Text = "<MatterKeywords:İksirler>"
   },
   State_19507_Desc = {
     Text = "Alınan Aktif Hasar ve Kan Akıtma yığınları, bir sonraki tur başlayana dek %25 artar, Kale yığınlarıyla dengelenir."
@@ -4885,10 +5745,10 @@ local Text_State = readonly({
     Text = "<SilverKeyColour:Çete>"
   },
   State_19529_Desc = {
-    Text = "Her başka kart oynadığınızda, bu kartın bir sonraki oynanışı için Arithmetica Maliyetini 1 azalt; bu kartı oynadıktan sonra eline geri dön ve Arithmetica Maliyetini 1 artır, ardından tur sonunda at."
+    Text = "[Layer] kez oynanabilir; her başka kart oynandığında, bu kartın bir sonraki oynanışındaki Arithmetica Maliyeti 1 azalır."
   },
   State_19529_Name = {
-    Text = "<CardKeyWord:Fantazma>"
+    Text = "<CardKeyWord:Fantazma [Layer]>"
   },
   State_19530_Desc = {
     Text = "Rakipler, Saldırı ve tek hedefli yeteneklerde öncelikle bu birimi hedef almak zorundadır.\nEtkinleştiğinde: Kendisi: Mevcut Gizliliği kaldırır. Müttefikler: Onların Çekiciliğini kaldırır. Düşmanlar: Tüm düşman Gizliliğini dağıtır."
@@ -4949,7 +5809,7 @@ local Text_State = readonly({
     Text = "Bu kart “Darbe” olarak kabul edilir"
   },
   State_19546_Desc = {
-    Text = "Oynamadan önce kartın Arithmetica’sını değiştir"
+    Text = "Oynamadan önce kartın Arithmetica'sını değiştir."
   },
   State_19546_Name = {
     Text = "Oynanmadan önce Arithmetica Maliyetini değiştir"
@@ -4980,9 +5840,6 @@ local Text_State = readonly({
   },
   State_19555_Name = {Text = "Durgunluk"},
   State_19556_Desc = {
-    Text = "Tur sonu, bu kartın Arithmetica Maliyeti -[Layer] olur."
-  },
-  State_19556_Name = {
     Text = "<PrepareKeywords:Hazırlan [Layer] >"
   },
   State_19557_Desc = {
@@ -4996,7 +5853,7 @@ local Text_State = readonly({
     Text = "Tur sonuna kadar Taşkınlık kullanılamaz."
   },
   State_19560_Name = {Text = "Mühürlü"},
-  State_19561_Name = {
+  State_19561_Desc = {
     Text = ", 3 kez kullanılabilir"
   },
   State_19990_Desc = {
@@ -5061,16 +5918,16 @@ local Text_State = readonly({
     Text = "Durum@Krono Sarkaç Yansıma"
   },
   State_20023_Desc = {
-    Text = "Savaşın başında, iki Aliemus Şarj kartını desteye karıştır."
+    Text = "Savaşın başında destene iki Aliemus Dolumu kartı karıştır."
   },
   State_20023_Name = {
     Text = "Kaos Dikicisi"
   },
   State_20023_WeaponDesc = {
-    Text = "Savaşın başında, iki Aliemus Şarj kartını desteye karıştır."
+    Text = "Savaşın başında destene iki Aliemus Dolumu kartı karıştır."
   },
   State_20024_Desc = {
-    Text = "Exaslt serbest bırakıldığında [Arg1] Zehir uygulayabilen 1 \"Toksik Enfüzyon\" kazan. Tur sonunda, eldeki her 3 \"Toksik Enfüzyon\" kartı için, Zehri tetikleyen 1 \"Toksik Nöbet\" sentezle."
+    Text = "Taşkınlık kullanıldığında [Arg1] Zehir uygulayabilen 1 \"Toksik Enfüzyon\" kazan. Sıra sonunda eldeki her 3 \"Toksik Enfüzyon\" kartı için Zehir tetikleyen 1 \"Toksik Nöbet\" sentezle."
   },
   State_20024_Name = {
     Text = "Durum@Kalıntı Mutasyon Dili"
@@ -5091,7 +5948,7 @@ local Text_State = readonly({
     Text = "Durum@Krono Sarkaç Yozlaşması"
   },
   State_20029_Desc = {
-    Text = "Exaslt serbest bırakıldığında [Arg1] Zehir uygulayabilen 1 \"Toksik Enfüzyon\" kazan. Tur sonunda, eldeki her 3 \"Toksik Enfüzyon\" kartı için, Zehri tetikleyen 1 \"Toksik Nöbet\" sentezle."
+    Text = "Taşkınlık kullanıldığında [Arg1] Zehir uygulayabilen 1 \"Toksik Enfüzyon\" kazan. Sıra sonunda eldeki her 3 \"Toksik Enfüzyon\" kartı için Zehir tetikleyen 1 \"Toksik Nöbet\" sentezle."
   },
   State_20029_Name = {
     Text = "Durum@Kalıntı Mutasyon Dili"
@@ -5188,7 +6045,7 @@ local Text_State = readonly({
     Text = "Kesik ve Yara"
   },
   State_20608_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>: Bir \"Beceri\" kullandıktan sonra ve tur sonunda, <Energy:[Energy:StateArg1]> Aliemus kazan."
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: «Beceri» kullandıktan sonra <Energy:[Energy:StateArg1]> Aliemus kazanır, her tur en fazla 5 kez (şu anda [DescArg1] kez)."
   },
   State_20608_Name = {Text = "Fısıltı"},
   State_20609_Desc = {
@@ -5364,7 +6221,7 @@ local Text_State = readonly({
     Text = "Çürümenin Armağanı"
   },
   State_20640_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>: Kuşanıldığında ve tur başında, tüm düşmanlara <Damage:[Damage:StateArg1]> <PVPBleedingKeywords:Kan Akıtma> Hasarı ver. Hedefin elindeki her kart için, <PVPBleedingKeywords:Kan Akıtma> Hasarını +[StateArg2] artır."
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: Kuşanıldığında ve tur başında, tüm düşmanlara <Damage:[Damage:StateArg1]> <PVPBleedingKeywords:Kanama> Hasarı verir. Hedefin elindeki her kart için <PVPBleedingKeywords:Kanama> Hasarını +[StateArg2] artırır."
   },
   State_20640_Name = {
     Text = "Kanlı Ziyafet"
@@ -5496,7 +6353,7 @@ local Text_State = readonly({
     Text = "<PVPWeaponKeywords:Kader Çarkı>: \"Beceri\", kendine <ReinforceKeywords:Kale> uygular."
   },
   State_20664_Name = {
-    Text = "Bir Şövalyenin Yemini"
+    Text = "Şövalye Kalbi"
   },
   State_20665_Desc = {
     Text = "<PVPWeaponKeywords:Kader Çarkı>: Giderilecek hiçbir zayıflatma yoksa, <Heal:[Heal:StateArg1]> Can yenile. Tur sonunda, <DelayKeywords:Gecikme>: Kendi zayıflatmalarını gider."
@@ -5623,7 +6480,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_20982_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_20988_Desc = {
     Text = "+80 Aliemus ile başla. Her tur 20 Aliemus kazan."
@@ -5724,10 +6581,10 @@ local Text_State = readonly({
   State_21671_Name = {
     Text = "Alan Hasarı Ver"
   },
-  State_21688_Name = {
+  State_21688_Desc = {
     Text = ", 1 kez kullanılabilir"
   },
-  State_21689_Name = {
+  State_21689_Desc = {
     Text = ", 2 kez kullanılabilir"
   },
   State_21720_Desc = {
@@ -5754,7 +6611,7 @@ local Text_State = readonly({
   },
   State_21747_Name = {Text = "Av Töreni"},
   State_21751_Desc = {
-    Text = "Av İşareti taşıyan kartların yarısını çek ([DescArg1]) ve “Çılgın Kafatası Avcısı” üzerindeki Av İşareti sayısını 1 artır."
+    Text = "Av İşareti taşıyan kartların yarısını çek([DescArg1]) ve \"Çılgın Kafatası Avcısı\"üzerindeki Av İşareti sayısını 1 artır."
   },
   State_21751_Name = {
     Text = "<CardKeyWord:Avlanan>"
@@ -5805,7 +6662,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_22055_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_22067_Desc = {
     Text = "Tur sonunda, 1 Dokunaç [Layer] kez Dokunaç Saldırısı yapar."
@@ -5925,7 +6782,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Henüz Uyanmamış... Yenilmek üzereyken Uyanacak, mevcut Sayaç yığın sayısı kadar STR kazanacak, HP’sini yenileyecek ve tüm gücüyle savaşacak."
   },
   State_23405_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_23406_Desc = {
     Text = "\"Uçurum Sakini\" her turun sonunda [StateArg1] yığın Sayaç kazanır."
@@ -5956,10 +6813,10 @@ local Text_State = readonly({
   },
   State_23519_Name = {Text = "Niyet 2b"},
   State_23520_Name = {Text = "Niyet 2c"},
-  State_23521_Name = {
+  State_23521_Desc = {
     Text = "Atıldığında, Tüket ve tüm Uyananların Aliemus'u -[StateArg1]. Çekme Desteğine 5 \"Semptom\" Kartı karıştır."
   },
-  State_23522_Name = {
+  State_23522_Desc = {
     Text = "Atıldığında, Tüket ve tüm Uyananların Aliemus'u -[StateArg1]."
   },
   State_23524_Name = {Text = "Niyet 3a"},
@@ -5967,7 +6824,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_23525_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_23526_Name = {Text = "Niyet 2a"},
   State_23527_Name = {Text = "Niyet 3c"},
@@ -6043,7 +6900,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_23769_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_23771_Desc = {
     Text = "\"Büyü Ustası\" Uyandırıldı. Onun \"Fantazma\" sının yarattığı kopyalara dikkat et. Rakip, onun Uyanışından sonra her kart oynadığında, Casiah 1 yığın \"Fantazma\" kazanır."
@@ -6102,7 +6959,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_2393_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_2394_Name = {
     Text = "Kızıl Güç Aydınlanma Artışı"
@@ -6129,13 +6986,13 @@ local Text_State = readonly({
     Text = "HP yenilendikten sonra, tüm Uyananlar 3 Aliemus kazanır. Her 5. HP yenilenmesinde, bu savaş için Yüceltme Hasarı [Arg1] artar."
   },
   State_2400_Desc = {
-    Text = "Dokunaç Sınırı 1 artar. HP %50'nin altındayken Dokunaç Hasarı [StateArg1] artar."
+    Text = "Tentacle Limit increased by 1. When HP is below 50%, Tentacle DMG +[StateArg1]."
   },
   State_2400_Name = {
     Text = "Geçmişin Yadigârının Yaratımı"
   },
   State_2400_WeaponDesc = {
-    Text = "Dokunaç Sınırı 1 artar. HP %50'nin altındayken Dokunaç Hasarı [StateArg1] artar."
+    Text = "Tentacle Limit increased by 1. When HP is below 50%, Tentacle DMG +[StateArg1]."
   },
   State_2401_Desc = {
     Text = "Tur başında Atılmış Kart Desteği'nin en üstündeki kartı eline ekle."
@@ -6163,7 +7020,7 @@ local Text_State = readonly({
     Text = "Kartın Aritmetika değerini geçici olarak değiştir"
   },
   State_2406_Desc = {
-    Text = "Son 1 Arithmetica'yı tükettiğinde, 2 Arithmetica kazan. Tur başına en fazla 2 kez tetiklenir."
+    Text = "Son 1 Arithmetica tüketildiğinde 2 Arithmetica kazan. Tur başına en fazla iki kez tetiklenir."
   },
   State_2407_Name = {
     Text = "Gözlem Değerleri"
@@ -6207,31 +7064,6 @@ local Text_State = readonly({
   State_2412_WeaponDesc = {
     Text = "Sonraki tur verilecek Hasarı iki katına çıkar."
   },
-  State_2413_Desc = {
-    Text = "Darbe ve Savunma ile kazanılan Aliemus [Layer] % azaltılır."
-  },
-  State_2413_Name = {Text = "Boşluk"},
-  State_2413_WeaponDesc = {
-    Text = "Darbe ve Savunma'dan [StateArg1]% Aliemus kazan."
-  },
-  State_2415_Desc = {
-    Text = "Önceki turda Hasar aldıysan, bu turun başında 1 tur boyunca bağışıklık kazan."
-  },
-  State_2415_Name = {
-    Text = "Uyum Sağla"
-  },
-  State_2415_WeaponDesc = {
-    Text = "Önceki turda Hasar aldıysan, bu turun başında 1 tur boyunca bağışıklık kazan."
-  },
-  State_2416_Desc = {
-    Text = "Çağırdığı Canavarların Canı ve Hasarı iki katına çıkar."
-  },
-  State_2416_Name = {
-    Text = "\"Balmumu Heykel Dünyası\""
-  },
-  State_2416_WeaponDesc = {
-    Text = "Çağırdığı Canavarların Canı ve Hasarı iki katına çıkar."
-  },
   State_24174_Desc = {
     Text = "Bu Uyanan'ın Canı, Hasar nedeniyle 1'in altına düşmez."
   },
@@ -6271,7 +7103,7 @@ local Text_State = readonly({
   State_24211_Name = {
     Text = "İlahi Uzuv"
   },
-  State_24213_Name = {
+  State_24213_Desc = {
     Text = "Bu kart elindeyse, tur sonunda 150 Keyflare kazan."
   },
   State_24214_Desc = {
@@ -6286,11 +7118,13 @@ local Text_State = readonly({
   State_24215_Name = {
     Text = "İlahi Uzuv"
   },
-  State_24217_Name = {
+  State_24217_Desc = {
     Text = "Kendindeki <VulnerabilityIconKeywords:Savunmasız>, <WeaknessIconKeywords:Zayıflık> ve <FragileIconKeywords:Kırılgan> durumlarını dağıt"
   },
-  State_24220_Name = {
-    Text = "[DescArg1] Kalkan Puanı kazan"
+  State_24220_Desc = {
+    Text = [[
+
+[DescArg1] Kalkan kazan]]
   },
   State_24222_Desc = {
     Text = "Tur sonunda, ön saftaki düşmanlara [DescArg4] kez [DescArg2] Hasar ver. Bir düşman öldürülürse, Hasar [DescArg3] puan artar; en fazla 5 kez (şu anda [DescArg5] kez).\nHer Uyanan, Yücelt kullandığında bu tur fazladan bir saldırı gerçekleştir.\nBu tur her Koruyucu Posse kullandığında, saldırı tüm düşmanları hedef alır."
@@ -6317,13 +7151,13 @@ local Text_State = readonly({
     Text = "İlahi Uzuv"
   },
   State_24227_Desc = {
-    Text = "\nTur sonunda, ön saftaki düşmanlara [DescArg2] Hasar ver. Bir düşman öldürülürse, Hasar [DescArg3] puan artar; en fazla 5 kez (şu anda [DescArg5] kez).\nKoruyucu Posse kullandıktan sonra, bu tur için saldırı hedefi tüm düşmanlar olarak değişir. Eğer bir Reis Savaşı ise, \"İlahi Uzuv\"un verdiği Hasar da +[DescArg4] puan artar."
+    Text = "\nTur sonunda ön sıradaki düşmanlara [DescArg2] Hasar ver. Bir düşman öldürülürse Hasar en fazla 5 kez +[DescArg3] artar (şu anda [DescArg5] <plural value=\"[DescArg5]\" singular=\"kez\" plural=\"kez\">).\nKoruyucu, Müfreze'yi kullandıktan sonra bu turdaki saldırı hedefi tüm düşmanlar olarak değişir. Bir Patron Savaşıysa \"İlahi Uzuv\" tarafından verilen Hasar da +[DescArg4] artar."
   },
   State_24227_Name = {
     Text = "İlahi Uzuv"
   },
   State_2422_Desc = {
-    Text = "Oynandığında, <Block:[StateArg1]> Karakter Kalkanı kazan."
+    Text = "Oynandığında, [StateArg1] Karakter Kalkanı kazan."
   },
   State_2422_Name = {
     Text = "<Rune_6:Siper>"
@@ -6376,15 +7210,6 @@ local Text_State = readonly({
   State_2429_WeaponDesc = {
     Text = "Verilen tüm Hasar [Layer]% azaltılır."
   },
-  State_2430_Desc = {
-    Text = "Savaş başında, tüm müttefikler [Waxed Armor] yığın kazanır. Tur sonunda, takımına [Arg1] yığın Kanama uygular."
-  },
-  State_2430_Name = {
-    Text = "\"Balmumu Beyefendi\""
-  },
-  State_2430_WeaponDesc = {
-    Text = "Savaş başında, tüm müttefikler [Waxed Armor] yığın kazanır. Tur sonunda, takımına [Arg1] yığın Kanama uygular."
-  },
   State_2431_Desc = {
     Text = "Takıma Özel: Kullanıcının Kalkanı ve HP Yenilenmesi, ONB’lerinin <WeaponEffect_Num:[StateArg1]%>’i kadar artar. Kullanıcının Karşı Saldırısı +<WeaponEffect_Num:[StateArg3]%> hasar verir. \"Savunma\" oynandıktan sonra, kullanıcının ZDH’sinin <RetaliateIconKeywords:[StateArg4]%>’i kadar <WeaponEffect_Num:Counter> kazan. Savaşın başında, kullanıcının ONB’lerinin <PowerIconKeywords:[StateArg2]%>’i kadar <WeaponEffect_Num:STR> kazan. Mevcut âlem \"Aequor\" ise, aynı miktarda ek Dokunaç Hasarı kazan."
   },
@@ -6433,25 +7258,25 @@ local Text_State = readonly({
   State_2438_WeaponDesc = {
     Text = "Durum@Kalıntı Gümüş Diferansiyel Motor Sayacı"
   },
-  State_2440_Name = {
+  State_2440_Desc = {
     Text = "1 kart çek."
   },
-  State_2441_Name = {
+  State_2441_Desc = {
     Text = "1 Arithmetica elde et."
   },
-  State_2442_Name = {
+  State_2442_Desc = {
     Text = "Tüm düşmanlara 1 yük <VulnerabilityIconKeywords:Vulnerable> uygula."
   },
-  State_2443_Name = {
+  State_2443_Desc = {
     Text = "Tüm düşmanlara 1 yığın <WeaknessIconKeywords:Zayıflık> uygula"
   },
-  State_2444_Name = {
+  State_2444_Desc = {
     Text = "<Energy:[DescArg1]> Aliemus kazan"
   },
-  State_2445_Name = {
+  State_2445_Desc = {
     Text = "Diğer Uyananlar <Energy:[DescArg1]> Aliemus kazanır"
   },
-  State_2446_Name = {
+  State_2446_Desc = {
     Text = "Çekme Destene 1 <DerivativeCardKeywords_4:\"Insight\"> ekle."
   },
   State_2447_Desc = {
@@ -6466,24 +7291,11 @@ local Text_State = readonly({
   State_2448_Name = {
     Text = "<CardKeyWord:Muhafaza>"
   },
-  State_2449_Desc = {
-    Text = "Gerçek Hasar aldıktan sonra [Layer] Karakter Kalkanı elde et."
-  },
-  State_2449_Name = {Text = "Tampon"},
-  State_2449_WeaponDesc = {
-    Text = "Gerçek Hasar aldıktan sonra [Layer] Karakter Kalkanı elde et."
-  },
   State_2450_Desc = {
     Text = "\"Darbe\" garanti Kritik Vuruş yapar. Krit. Hasar %50 artar."
   },
-  State_2451_Desc = {
-    Text = "Tur sonunda, diğer müttefikler [Layer] GÜÇ kazanır."
-  },
-  State_2451_Name = {
-    Text = "\"Aydınlanma Ateşi\""
-  },
   State_2452_Desc = {
-    Text = "Oynandığında, etkileri çözümlendikten sonra [StateArg1] <PowerIconKeywords:STR> kazan."
+    Text = "Oynandığında, etkileri çözümlendikten sonra [StateArg1] STR kazan."
   },
   State_2452_Name = {
     Text = "<Rune_14_High:Gelişmiş Kaba Güç>"
@@ -6528,7 +7340,7 @@ local Text_State = readonly({
   State_2456_Name = {
     Text = "Durum @ Mavi Alev Dansçısı Aydınlanma 15"
   },
-  State_2457_Name = {
+  State_2457_Desc = {
     Text = "1 kart çek."
   },
   State_24584_Name = {
@@ -6663,13 +7475,6 @@ local Text_State = readonly({
   State_24719_WeaponDesc = {
     Text = "Bir sonraki turun başında, önceki turda kaybedilen HP miktarı kadar Karakter Kalkanı kazan."
   },
-  State_2471_Desc = {
-    Text = "Tur başında, takımının Alarmını 1 azalt."
-  },
-  State_2471_Name = {Text = "Aşınma"},
-  State_2471_WeaponDesc = {
-    Text = "Tur başında, takımının Alarmını 1 azalt."
-  },
   State_24720_Desc = {
     Text = "Bu bilinmeyen varlık hâlâ Kara Havuz’un altında pusuda bekliyor. Yakın bir yenilginin eşiğinde tamamen uyanacak ve dirilecek, özgürleşmiş hâliyle dövüşmeye hazır olacak."
   },
@@ -6759,11 +7564,11 @@ local Text_State = readonly({
     Text = "Durum@Prolog Deste Sıfırla 0_2_3_1"
   },
   State_2482_Desc = {
-    Text = "HP %50’nin altına düştüğünde, eşit HP’ye sahip 1 Çözünme Üçgeni çağır."
+    Text = "Can %50'nin altındayken eşit Cana sahip 1 Çözünme Üçgeni çağır"
   },
   State_2482_Name = {Text = "Çağır"},
   State_2482_WeaponDesc = {
-    Text = "HP %50’nin altına düştüğünde, eşit HP’ye sahip 1 Çözünme Üçgeni çağır."
+    Text = "Can %50'nin altındayken eşit Cana sahip 1 Çözünme Üçgeni çağır"
   },
   State_2486_Desc = {
     Text = "Tur başında, her düşman için 1 Arithmetica kazan. Bir düşman Aktif Hasar ile öldürüldüğünde, fazla Hasarı diğer düşmanlara Kan Akıtma olarak uygula."
@@ -6789,13 +7594,6 @@ local Text_State = readonly({
   },
   State_2491_Name = {
     Text = "Geçici Sertleşme"
-  },
-  State_2492_Desc = {
-    Text = "Her tur alınan ilk Aktif Hasara karşı Bağışıklık."
-  },
-  State_2492_Name = {Text = "Azimli"},
-  State_2492_WeaponDesc = {
-    Text = "Her tur alınan ilk Aktif Hasara karşı Bağışıklık."
   },
   State_2493_Desc = {
     Text = "Aktif Hasarı [Layer] azalt."
@@ -6844,7 +7642,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_24977_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_2497_Desc = {
     Text = "Lily, her tur oynadığın ilk Komut Kartı’nı taklit eder. Eğer bu bir Saldırı kartıysa, Lily +1 saldırı kazanır; bir Savunma kartıysa, Lily canının %10’u kadar bir Kalkan kazanır; diğer Komut Kartlarıysa, Lily kafası karışmış hâlde buraya bir püstül yerleştirir."
@@ -6864,10 +7662,6 @@ local Text_State = readonly({
   State_2499_Name = {
     Text = "Durağanlık Laneti"
   },
-  State_2500_Desc = {
-    Text = "Gerçek Hasar verirken Zehir uygular."
-  },
-  State_2500_Name = {Text = "Zehir"},
   State_2501_Desc = {
     Text = "Takıma Özel: Takımın Maksimum HP’si %10 artar. Kuşananın sağladığı İyileştirme ve Karakter Kalkanı <WeaponEffect_Num:[StateArg3]%> artar. Kuşananın \"Darbe\" sini oynadıktan sonra, kaybedilen HP’nin <WeaponEffect_Num:[StateArg1]%>’ini geri kazan. Kuşananın \"Savunma\" sını oynadıktan sonra, mevcut canın <WeaponEffect_Num:[StateArg2]%>’ine eşit Karakter Kalkanı kazan. Bu etki her turda en fazla 1’er kez tetiklenebilir."
   },
@@ -6972,7 +7766,7 @@ local Text_State = readonly({
     Text = "Ekibin Yücelişi serbest bıraktıktan sonra, o tur için Güç kaybederiz. Tur başına bir kez."
   },
   State_2517_Name = {
-    Text = "Korku Çılgınlığı"
+    Text = "Fear of Exalts"
   },
   State_25181_Name = {
     Text = "Reenkarnasyon Koruma Etkisi"
@@ -7087,16 +7881,16 @@ local Text_State = readonly({
     Text = "Durum @ Geçici Saldırı Kartı Kritik Hasar Artışı"
   },
   State_2537_Desc = {
-    Text = "Ütopya Kılıcı bir kalkan uyguladığında, [StateArg2] Geçici Alarm kazan."
+    Text = "When Blade of Utopia generates Shield, gain [StateArg2] Temporary Alert."
   },
   State_2537_Name = {
-    Text = "Savaş Alanının Bilgesi"
+    Text = "Seçkin Gazi"
   },
   State_2537_WeaponDesc = {
-    Text = "Ütopya Kılıcı bir kalkan uyguladığında, [StateArg2] Geçici Alarm kazan."
+    Text = "When Blade of Utopia generates Shield, gain [StateArg2] Temporary Alert."
   },
   State_2538_Desc = {
-    Text = "Oynandığında, [StateArg1] <RetaliateIconKeywords:Karşı Atak> kazan, ardından tüm düşmanlara <RetaliateIconKeywords:Karşı Atak> değerinin [StateArg2]%'i kadar Gerçek Hasar ver."
+    Text = "Oynandığında, [StateArg1] Karşı Atak kazan, ardından tüm düşmanlara Karşı Atak değerinin [StateArg2]%'i kadar <FixedDamage:Sabit Hasar> ver."
   },
   State_2538_Name = {
     Text = "<Rune_9_High:İleri Diken>"
@@ -7149,7 +7943,7 @@ local Text_State = readonly({
   State_25415_Name = {
     Text = "Kaos Geçici Keyflare Taşması"
   },
-  State_25417_Name = {Text = "Bomba"},
+  State_25417_Name = {Text = "Bomba 3"},
   State_25418_Name = {Text = "Bomba 2"},
   State_2542_Name = {
     Text = "Kalıntı İsimsiz Uzantı Sayacı"
@@ -7249,13 +8043,13 @@ local Text_State = readonly({
     Text = "Dürtüselliğin Bedeli"
   },
   State_2560_Desc = {
-    Text = "Sonraki turun başında [Layer] Karakter Kalkanı elde et."
+    Text = "Gain a [Layer] Shield at the start of next turn."
   },
   State_2560_Name = {
     Text = "İzolasyon Eseri"
   },
   State_2560_WeaponDesc = {
-    Text = "Sonraki turun başında [Layer] Karakter Kalkanı elde et."
+    Text = "Gain a [Layer] Shield at the start of next turn."
   },
   State_2561_Desc = {
     Text = "Melankolik Yetenek"
@@ -7293,21 +8087,6 @@ local Text_State = readonly({
   State_2565_WeaponDesc = {
     Text = "Taşıyıcı hasar verdiğinde 20, Kritik Vuruş yaptığında ise 50 Keyflare kazan. Bu etki tur başına en fazla 3 kez tetiklenebilir."
   },
-  State_2566_Desc = {
-    Text = "Bir turda 3 saldırı aldıktan sonra, 1 yığın Geçici Delilik kazan."
-  },
-  State_2566_Name = {
-    Text = "\"Tatlı Izdırap\""
-  },
-  State_2567_Desc = {
-    Text = "[Layer] Hasar aldı; 3 kez ulaşıldığında, \"Tatlı Kötücüllük\" bu tur için 1 yığın delilik kazanır."
-  },
-  State_2567_Name = {
-    Text = "\"Tatlı Izdırap\"Sayısı"
-  },
-  State_2567_WeaponDesc = {
-    Text = "[Layer] kez Hasar aldı. 3'e ulaşıldığında, \"Tatlı Şeytan\" bu tur için 1 Delilik yığını elde eder."
-  },
   State_2569_Desc = {
     Text = "Bugünün Önerisi Diyar bonus etkisi %50 artar ve seviye başında Diyar Ustalığın 100 artar."
   },
@@ -7330,17 +8109,10 @@ local Text_State = readonly({
     Text = "Takımdaki her [Chaos] Uyanan için, tüm üyelerin Maksimum HP'si (Tamamlanmadı), Savunması ve Saldırısı %50 artar."
   },
   State_2572_Desc = {
-    Text = "Oynandığında, <EmbryoFusionIconKeywords:Embriyo Füzyonu> +[StateArg1]."
+    Text = "Oynandığında, Embriyo Füzyonu +[StateArg1]."
   },
   State_2572_Name = {
     Text = "<Rune_12:Kan Hırsı>"
-  },
-  State_2573_Desc = {
-    Text = "[Fuse]’in 5 yığını kazan. Bir kart oynadığında 1 azalır. 0’a ulaştığında kendini patlatır, Saldırı * 2,5 Hasar verir."
-  },
-  State_2573_Name = {Text = "Bomba"},
-  State_2573_WeaponDesc = {
-    Text = "[Fuse]’in 5 yığını kazan. Bir kart oynadığında 1 azalır. 0’a ulaştığında kendini patlatır, Saldırı * 2,5 Hasar verir."
   },
   State_2574_Desc = {
     Text = "Krit. Hasar +%50. Bu tur hiçbir Saldırı yapılmazsa, bir sonraki turda Kritik Vuruş garanti edilir."
@@ -7361,7 +8133,7 @@ local Text_State = readonly({
     Text = "Bu turda verilen Aktif Hasar sayısını [Layer] artırır."
   },
   State_2579_Name = {
-    Text = "Geçici Delilik"
+    Text = "<MadnessColour:Geçici Delilik>"
   },
   State_2580_Desc = {
     Text = "Bir Kafatası Avcısı Cadı kartı Ultra Uzay'a girdiğinde veya çıktığında, 1 Arithmetica kazan."
@@ -7382,13 +8154,13 @@ local Text_State = readonly({
     Text = "Durum@Proto Lazer Topu Aliemus"
   },
   State_2583_Desc = {
-    Text = "Her Aktif Hasar aldığınızda ekibinize bir yığın ekleyin."
+    Text = "Her Aktif Hasar alındığında takıma bir yığın ekle"
   },
   State_2583_Name = {
     Text = "Durum @ İntikamcının Büyük Bıçağı Baş Kesme Hasarı Sayacı"
   },
   State_2583_WeaponDesc = {
-    Text = "Her Aktif Hasar aldığınızda ekibinize bir yığın ekleyin."
+    Text = "Her Aktif Hasar alındığında takıma bir yığın ekle"
   },
   State_2584_Desc = {
     Text = "Deste her Karıştırıldığında [Arg1] Güç kazan."
@@ -7401,15 +8173,6 @@ local Text_State = readonly({
   },
   State_2586_WeaponDesc = {
     Text = "Elde edilen tüm Kalkan %25 azaltılır."
-  },
-  State_2587_Desc = {
-    Text = "Yara Hasarı ikiye katlanır. Her gerçek Hasar verildiğinde, [Layer] kalkan puanı elde edin."
-  },
-  State_2587_Name = {
-    Text = "\"Gök Yutan Çene\""
-  },
-  State_2587_WeaponDesc = {
-    Text = "Yara Hasarı ikiye katlanır. Her gerçek Hasar verildiğinde, [Layer] kalkan puanı elde edin."
   },
   State_2588_Desc = {
     Text = "Tur sonunda [Layer] <FixedDamage:Saf Hasar> al ve bu durumu kaldır. Can yenilerken, yenilenen miktarın iki katı kadar kanama yığını kaldır."
@@ -7444,15 +8207,6 @@ local Text_State = readonly({
   State_2593_Name = {
     Text = "Durum@Kızıl Kan ve Kum İlahisi"
   },
-  State_2594_Desc = {
-    Text = "Gerçek Hasar vererek Karakter Kalkanı kazan."
-  },
-  State_2594_Name = {
-    Text = "\"Gök Yutan Çene\""
-  },
-  State_2594_WeaponDesc = {
-    Text = "Gerçek Hasar vererek Karakter Kalkanı kazan."
-  },
   State_2595_Desc = {
     Text = "Her darbe için [StateArg2] Geçici GÜÇ kazanırsın."
   },
@@ -7473,13 +8227,6 @@ local Text_State = readonly({
   },
   State_2600_Name = {
     Text = "Krono Sarkaç \"Ayrıştırma\""
-  },
-  State_2601_Desc = {
-    Text = "Çift turlar: Alınan Hasar -%50, Verilen Hasar +%33."
-  },
-  State_2601_Name = {Text = "Gelgeç"},
-  State_2601_WeaponDesc = {
-    Text = "Çift turlar: Alınan Hasar -%50, Verilen Hasar +%33."
   },
   State_2602_Desc = {
     Text = "Hedef sensin! Oynandıktan sonra, Ebedi Bağnaz [StateArg1] Geçici GÜÇ kazanır ve bu komuttan Derin Dalış Mührü’nü kaldırır."
@@ -7585,7 +8332,7 @@ local Text_State = readonly({
     Text = "Tur başında 1 Arithmetica kazan."
   },
   State_2624_Desc = {
-    Text = "Oynandığında, tüm düşmanlara [StateArg1] Geçici <ExhaustionIconKeywords:STR▼> uygula."
+    Text = "Oynandığında, tüm düşmanlara [StateArg1] Geçici STR▼ uygula."
   },
   State_2624_Name = {
     Text = "<Rune_18:Drenaj>"
@@ -7599,7 +8346,7 @@ local Text_State = readonly({
   State_2626_Desc = {
     Text = "Dokunaç Sınırı -1. Tur sonunda, tüm Dokunaçların fazladan 1 kez saldırı yapsın."
   },
-  State_2627_Name = {
+  State_2627_Desc = {
     Text = "[StateArg1] Keyflare Kazan"
   },
   State_2627_WeaponDesc = {
@@ -7612,7 +8359,7 @@ local Text_State = readonly({
     Text = "Durum@İkinci Bölüm_Rezonans 3"
   },
   State_2628_WeaponDesc = {
-    Text = "\"Tamamlanmamış Balmumu Heykel\" düğümünde kopyalanan kartlar Yakarış etkisi kazanır."
+    Text = "\"Tamamlanmamış Balmumu Heykel\" düğümünde kopyalanan kartlar, Orison etkisini elde eder."
   },
   State_2629_Desc = {
     Text = "\"Tamamlanmamış Balmumu Heykel\"de bulunur: Kopyalanabilecek Kartların menzili artar."
@@ -7777,12 +8524,6 @@ local Text_State = readonly({
     Text = "Sonraki turun başında kaç!"
   },
   State_2656_Name = {Text = "Kaçış"},
-  State_2660_Desc = {
-    Text = "Savaşın başında Güç kazan, ancak 5 fazladan Hasar al."
-  },
-  State_2660_Name = {
-    Text = "Son Çığlık"
-  },
   State_2661_Desc = {
     Text = "Savaşın başında tüm düşmanlar [Arg1] Güç kaybeder."
   },
@@ -7835,14 +8576,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_2671_Name = {
-    Text = "Uyanmamış"
-  },
-  State_2672_Desc = {
-    Text = "Tur başında, takımına bir yığın [Bondage] uygula."
-  },
-  State_2672_Name = {Text = "Esaret"},
-  State_2672_WeaponDesc = {
-    Text = "Tur başında, takımına bir yığın [Bondage] uygula."
+    Text = "Henüz Uyanmamış"
   },
   State_2674_Desc = {
     Text = "Bu tur Krit. Oranı [Layer]% artar."
@@ -7856,15 +8590,6 @@ local Text_State = readonly({
   State_2676_WeaponDesc = {
     Text = "Çete salındıktan sonra, taşıyıcı %15 Geçici Kritik Oranı kazanır. Taşıyıcının Mevcut Krit. Hasarı %80’den yüksekse, fazladan %15 Geçici Kritik Oranı elde eder."
   },
-  State_2677_Desc = {
-    Text = "Her tur, aktif/Dokunaç Saldırılarından alınan ilk 3 Hasar örneği %75 azaltılır."
-  },
-  State_2677_Name = {
-    Text = "\"Ölümsüz Kalıntı\""
-  },
-  State_2677_WeaponDesc = {
-    Text = "Her tur, aktif/Dokunaç Saldırılarından alınan ilk 3 Hasar örneği %75 azaltılır."
-  },
   State_2679_Name = {
     Text = "Durum@Bölüm3_Rezonans7_İşaretçi"
   },
@@ -7875,13 +8600,13 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_2681_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_2682_Desc = {
     Text = "Kalkan ve İyileştirme Güçlendirmesi %50 artırılır."
   },
   State_2682_Name = {
-    Text = "Yabancılaşmış Bahçenin Muhafızı"
+    Text = "Mutated Garden Guardian"
   },
   State_2682_WeaponDesc = {
     Text = "Kalkan ve İyileştirme Güçlendirmesi %50 artırılır."
@@ -7954,13 +8679,13 @@ local Text_State = readonly({
     Text = "Durum@Prolog Aliemus 0_1_2 Etki"
   },
   State_2694_Desc = {
-    Text = "Tüketilen her Kara Mühür için, tüm Uyananlar 1 Aliemus elde eder."
+    Text = "For each consumed Black Sigil, all Awakeners gain 1 Aliemus"
   },
   State_2694_Name = {
     Text = "Kalıntı Ters Çiçek Durumu"
   },
   State_2694_WeaponDesc = {
-    Text = "Tüketilen her Kara Mühür için, tüm Uyananlar 1 Aliemus elde eder."
+    Text = "For each consumed Black Sigil, all Awakeners gain 1 Aliemus"
   },
   State_2695_Desc = {
     Text = "Bir Uyanışçı’ya ait her kart Ultra Uzay’a girdiğinde, ilgili Uyanışçı 15 Aliemus kazanır."
@@ -7974,17 +8699,17 @@ local Text_State = readonly({
   State_2696_WeaponDesc = {
     Text = "Durum@Prolog Aliemus 0_1_2 Aktif"
   },
-  State_2698_Name = {
+  State_2698_Desc = {
     Text = "Sonraki turun başında +1 Aritmetika Kazan."
   },
-  State_2699_Name = {
+  State_2699_Desc = {
     Text = "Sonraki turun başında +2 Aritmetika Kazan."
   },
   State_2701_Desc = {
     Text = "Derinlerin Hanımefendisi, bir kalkan elde ettiğinizde [StateArg1] Geçici Dokunaç Hasarı artırır."
   },
   State_2701_Name = {
-    Text = "Yaratılmış Varlık"
+    Text = "Made into Being"
   },
   State_2701_WeaponDesc = {
     Text = "Derinlerin Hanımefendisi, bir kalkan elde ettiğinizde [StateArg1] Geçici Dokunaç Hasarı artırır."
@@ -8016,22 +8741,22 @@ local Text_State = readonly({
     Text = "Kademeli Taşlaşma Tespiti"
   },
   State_2707_Desc = {
-    Text = "Bu tur, Dokunaç tüm düşmanlara Saldırı yapar."
+    Text = "Bu tur, Dokunaçlar tüm düşmanlara saldırır."
   },
   State_2707_Name = {
     Text = "Dokunaç Topyekûn Saldırı"
   },
   State_2707_WeaponDesc = {
-    Text = "Bu tur, Dokunaç tüm düşmanlara Saldırı yapar."
+    Text = "Bu tur, Dokunaçlar tüm düşmanlara saldırır."
   },
   State_2708_Desc = {
-    Text = "Dokunaç Sınırı 1 artar. HP %50'nin altındayken Dokunaç Hasarı [StateArg1] artar."
+    Text = "Tentacle Limit increased by 1. When HP is below 50%, Tentacle DMG +[StateArg1]."
   },
   State_2708_Name = {
     Text = "Mutasyona Uğramış Geçmişin Yadigârı"
   },
   State_2708_WeaponDesc = {
-    Text = "Dokunaç Sınırı 1 artar. HP %50'nin altındayken Dokunaç Hasarı [StateArg1] artar."
+    Text = "Tentacle Limit increased by 1. When HP is below 50%, Tentacle DMG +[StateArg1]."
   },
   State_2709_Desc = {
     Text = "Paslanmış Neşter Hatırası Sayısı"
@@ -8081,26 +8806,17 @@ local Text_State = readonly({
   State_2718_WeaponDesc = {
     Text = "Tur sonunda, Kuşanan <WeaponEffect_Num:[StateArg1]> Aliemus ve Kuşananın Keyflare Yenilenmesine eşit Keyflare kazanır."
   },
-  State_2720_Desc = {
-    Text = "Gerçek Hasar verdikten sonra, en yüksek Aliemus'a sahip Uyanan'ın Aliemus'unu 10 azalt."
-  },
-  State_2720_Name = {
-    Text = "Gelip Geçici"
-  },
-  State_2720_WeaponDesc = {
-    Text = "Gerçek Hasar verdikten sonra, en yüksek Aliemus'a sahip Uyanan'ın Aliemus'unu 10 azalt."
-  },
   State_2721_Name = {
     Text = "Durum@Seviye2_9Savaş5Balon1"
   },
   State_2722_Desc = {
-    Text = "Oynandığında, Çekme Desteğine [StateArg1] adet <DerivativeCardKeywords_4:\"Kavrayış\"> karıştır."
+    Text = "Oynandığında, Çekme Desteğine [StateArg1] adet \"Kavrayış\" karıştır."
   },
   State_2722_Name = {
     Text = "<Rune_17_High:İleri Kavrayış>"
   },
   State_2723_Desc = {
-    Text = "Oynandığında, tüm düşmanlara [StateArg1] tur boyunca <VulnerabilityIconKeywords:Savunmasız> uygula."
+    Text = "Oynandığında, tüm düşmanlara [StateArg1] tur boyunca Savunmasız uygula."
   },
   State_2723_Name = {
     Text = "<Rune_1_High:Gelişmiş Savunmasız>"
@@ -8112,17 +8828,10 @@ local Text_State = readonly({
     Text = "Hayalet Çekirdek Karşı Saldırı"
   },
   State_2726_Desc = {
-    Text = "Oynandığında, tüm düşmanlara [StateArg1] <IntoxicationIconKeywords:Poison> uygula, ardından her düşmanın <IntoxicationIconKeywords:Poison> değerinin [StateArg2]%’sini tetikle."
+    Text = "Oynandığında, tüm düşmanlara [StateArg1] Poison uygula, ardından her düşmanın Poison değerinin [StateArg2]%’sini tetikle."
   },
   State_2726_Name = {
     Text = "<Rune_10_High:İleri Toksin>"
-  },
-  State_2727_Desc = {
-    Text = "Ölümün eşiğindeyken 1 Can iyileştir ve bu Durumu kaldır."
-  },
-  State_2727_Name = {Text = "Sebat"},
-  State_2727_WeaponDesc = {
-    Text = "Ölümün eşiğindeyken 1 Can iyileştir ve bu Durumu kaldır."
   },
   State_2728_Desc = {
     Text = "Tur başında, diğer her dost birim için 1 yığın <ParcloseIconKeywords:Bariyer> kazan."
@@ -8155,7 +8864,7 @@ local Text_State = readonly({
   State_2732_WeaponDesc = {
     Text = "Durum@Prolog Aliemus Başlangıç 0_2_3"
   },
-  State_2734_Name = {
+  State_2734_Desc = {
     Text = "Sonraki turun başında +1 kart çek"
   },
   State_2735_Desc = {
@@ -8216,7 +8925,7 @@ local Text_State = readonly({
     Text = "Huzursuzluk"
   },
   State_2747_Desc = {
-    Text = "Oynandığında, diğer tüm Uyananların Aliemus’unu <Energy:[StateArg1]> artır."
+    Text = "Oynandığında, diğer tüm Uyananların Aliemus’unu [StateArg1] artır."
   },
   State_2747_Name = {
     Text = "<Rune_16:Katalizör>"
@@ -8271,7 +8980,7 @@ local Text_State = readonly({
     Text = "Her Sefer Uyandıran bir Yutma gerçekleştirdiğinde, diğer Uyandıranlar 10 Aliemus kazanır."
   },
   State_2762_Desc = {
-    Text = "Oynandığında, etkisi [StateArg1] kez fazladan gerçekleşir ve [StateArg2] Kara Mühür alırsın. (Bu Yakarış ayrıca karta <DepleteIconKeywords:Tüketme> ve <GuyouKeywords:Doğuştan> ekler.)"
+    Text = "Oynandığında, etkisi [StateArg1] kez fazladan gerçekleşir ve [StateArg2] Kara Mühür alırsın. (Bu Yakarış ayrıca karta Tüketme ve Doğuştan ekler.)"
   },
   State_2762_Name = {
     Text = "<Rune_7_High:İleri Yankı>"
@@ -8304,7 +9013,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_2769_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_2771_Desc = {
     Text = "Canavar Gücü"
@@ -8367,9 +9076,6 @@ local Text_State = readonly({
   State_2785_WeaponDesc = {
     Text = "After the wielder plays a card, the wielder gains 1 Aliemus. At the start of battle, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKeywords:STR>. If the current Realm is \"Aequor,\" additionally gain <WeaponEffect_Num:[DescArg2]> <CardKeyWord:Tentacle DMG>. After the start of each subsequent turn, gain <WeaponEffect_Num:[Power:DescArg3]> <PowerIconKeywords:STR>. If the current Realm is \"Aequor,\" additionally gain <WeaponEffect_Num:[DescArg4]> <CardKeyWord:Tentacle DMG>."
   },
-  State_2786_Name = {
-    Text = "Kalıntı Kanlı Çakıl Taşı Sayacı"
-  },
   State_2787_Desc = {
     Text = "HP Yenilenmesi, Atılmış Kart Destesi'ne 1 [Illusion's End] karıştır. Kalıcı, İmha Et."
   },
@@ -8405,15 +9111,6 @@ local Text_State = readonly({
   },
   State_2790_WeaponDesc = {
     Text = "Turunun sonunda, elinde [StateArg1] kartı saklamayı seçebilirsin."
-  },
-  State_2792_Desc = {
-    Text = "Savaşın başında tüm müttefikler [Waxed Armor]'in 3 yığını kazanır. Tur başında, takımının Çekme Desteğine bir [Convulsion] karıştır."
-  },
-  State_2792_Name = {
-    Text = "\"Balmumu Hanımefendi\""
-  },
-  State_2792_WeaponDesc = {
-    Text = "Savaşın başında tüm müttefikler [Waxed Armor]'in 3 yığını kazanır. Tur başında, takımının Çekme Desteğine bir [Convulsion] karıştır."
   },
   State_2793_Desc = {
     Text = "Durum@Taş Göz'ün Son Çırpınışı"
@@ -8475,12 +9172,6 @@ local Text_State = readonly({
   State_2804_Name = {
     Text = "Durum@Prototip Lazer Topu Kritik Hasar"
   },
-  State_2805_Desc = {
-    Text = "Tur sonunda, diğer müttefikler Güç kazanır."
-  },
-  State_2805_Name = {
-    Text = "\"Aydınlanma Ateşi\""
-  },
   State_2807_Desc = {
     Text = "Tur başında, bu tur elde edilen [Arg1] Uyanıklığa sahip bir \"Güneş Şemsiyesi\" eline ekle. 6 Kart oynadıktan sonra, elindeki tüm \"Güneş Şemsiyeleri\"nin Uyanıklığını [Arg2] artır."
   },
@@ -8515,7 +9206,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_2812_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_2813_Desc = {
     Text = "Tur başında Arithmetica kaybet"
@@ -8543,7 +9234,7 @@ local Text_State = readonly({
     Text = "Çözünme Üçgeni A ve Çözünme Üçgeni B’ye bölünür."
   },
   State_2820_Desc = {
-    Text = "Oynandığında, önce [StateArg1] Geçici <PowerIconKeywords:STR> kazan, ardından kartın etkilerini çözümlendir. (Hasar etkileri bu STR’den fayda sağlar.)"
+    Text = "Oynandığında, önce [StateArg1] Geçici STR kazan, ardından kartın etkilerini çözümlendir. (Hasar etkileri bu STR’den fayda sağlar.)"
   },
   State_2820_Name = {
     Text = "<Rune_15:Patlama>"
@@ -8552,10 +9243,10 @@ local Text_State = readonly({
     Text = "Hassasiyete geçici bağışıklık"
   },
   State_2823_Desc = {
-    Text = "Takım Özgünlüğü: Savaş başlangıcında ön sıradaki düşmanlara 2 kat <VulnerabilityIconKeywords:Savunmasız> uygular. Tur başında, Savunmasız durumundaki düşmanlar kullananın SLD'sinin <WeaponEffect_Num:[StateArg1]%>'si kadar Geçici <PowerIconKeywords:Güç> kaybeder. Mevcut Diyar \"Caro\" ise kullanan \"Taşkınlık\" kullandıktan sonra Embriyo Füzyonu +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Takım Özgünlüğü: Savaşın başında, ön sıradaki düşmanlara 2 yığın <VulnerabilityIconKeywords:Savunmasız> uygula. Her turun başında, Savunmasız durumundaki düşmanlar, kullananın SLD'sinin <WeaponEffect_Num:[StateArg1]%>'i kadar Geçici <PowerIconKeywords:STR> kaybeder. Mevcut Diyar \"Caro\" ise, kullanan \"Taşkınlık\" serbest bıraktıktan sonra, <EmbryoFusionIconKeywords:Embriyo Füzyonu> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2823_WeaponDesc = {
-    Text = "Savaş başlangıcında ön sıradaki düşmanlara 2 kat <VulnerabilityIconKeywords:Savunmasız> uygular. Tur başında, Savunmasız durumundaki düşmanlar <WeaponEffect_Num:[Power:DescArg1]> puan Geçici <PowerIconKeywords:Güç> kaybeder. Mevcut Diyar \"Caro\" ise kullanan \"Taşkınlık\" kullandıktan sonra Embriyo Füzyonu +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Savaşın başında, ön sıradaki düşmanlara 2 yığın <VulnerabilityIconKeywords:Savunmasız> uygula. Turun başında, Savunmasız durumundaki düşmanlar <WeaponEffect_Num:[Power:DescArg1]> Geçici <PowerIconKeywords:STR> kaybeder. Mevcut Diyar \"Caro\" ise, kullanan \"Taşkınlık\" serbest bıraktıktan sonra, <EmbryoFusionIconKeywords:Embriyo Füzyonu> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2825_Desc = {
     Text = "Canavar Ultra Yuva Sınırı"
@@ -8577,12 +9268,6 @@ local Text_State = readonly({
   },
   State_2827_Name = {
     Text = "<CardKeyWord:Yükseltme>"
-  },
-  State_2829_Desc = {
-    Text = "Gerçek Hasar verdikten sonra [Layer] GÜÇ kazan."
-  },
-  State_2829_Name = {
-    Text = "\"Kaotik Kişilik\""
   },
   State_2830_Desc = {
     Text = "Takımda her [Aequor] sınıfı Uyanan için, tüm takımın Maksimum HP'si (Tamamlanmadı), Savunması ve Saldırısı %50 artar."
@@ -8624,19 +9309,19 @@ local Text_State = readonly({
     Text = "Tur sonunda [Layer] Hasar al ve bu durumu kaldır. Her iyileşme, yığınları yarıya indirir."
   },
   State_2842_Desc = {
-    Text = "Oynandığında, [StateArg1] <RetaliateIconKeywords:Karşı Atak> kazan, ardından tüm düşmanlara <RetaliateIconKeywords:Karşı Atak> değerinin [StateArg2]%'i kadar Gerçek Hasar ver."
+    Text = "Oynandığında, [StateArg1] Karşı Atak kazan, ardından tüm düşmanlara Karşı Atak değerinin [StateArg2]%'i kadar <FixedDamage:Sabit Hasar> ver."
   },
   State_2842_Name = {
     Text = "<Rune_9:Diken>"
   },
   State_2843_Desc = {
-    Text = "Takımınız, oynanan her kart için [StateArg1] Yığın Kalkan kazanır. 1 tur sürer."
+    Text = "Takımımız her kart oynadığında, [StateArg1] <plural value=\"[StateArg1]\" singular=\"yığın\" plural=\"yığın\"> Kalkan kazanır. 1 tur boyunca geçerlidir."
   },
   State_2843_Name = {
     Text = "Uçuşan Tüyler"
   },
   State_2843_WeaponDesc = {
-    Text = "Takımınız, oynanan her kart için [StateArg1] Yığın Kalkan kazanır. 1 tur sürer."
+    Text = "Takımımız her kart oynadığında, [StateArg1] <plural value=\"[StateArg1]\" singular=\"yığın\" plural=\"yığın\"> Kalkan kazanır. 1 tur boyunca geçerlidir."
   },
   State_2844_Desc = {
     Text = "Her savaşta CP kaybettiğin ilk sefer, 1 Hasarı Engelleme sağlayan bir Bariyer kazan."
@@ -8663,13 +9348,6 @@ local Text_State = readonly({
   State_2849_Name = {Text = "Yüce Onur"},
   State_2853_Desc = {
     Text = "Ebedi Yatar Koltuk Hatırası Sayısı"
-  },
-  State_2854_Desc = {
-    Text = "Uyananlar için ölümden sonra Aliemus yok."
-  },
-  State_2854_Name = {Text = "Bencil"},
-  State_2854_WeaponDesc = {
-    Text = "Uyananlar için ölümden sonra Aliemus yok."
   },
   State_2855_Desc = {
     Text = "\"Darbe\" Hasarı [StateArg1]% artar, [Layer] tur sürer."
@@ -8707,7 +9385,7 @@ local Text_State = readonly({
   State_2860_WeaponDesc = {
     Text = "Çekildiğinde, kendi Maksimum HP’ni %10 azalt. Kullanımdan sonra, bu tur için tüm Uyandıranların Krit. Hasarını %100 artır. Satılamaz."
   },
-  State_2861_Name = {
+  State_2861_Desc = {
     Text = "(Kalan:[Layer])"
   },
   State_2862_Desc = {
@@ -8735,26 +9413,26 @@ local Text_State = readonly({
     Text = "Bir sonraki turun başında, önceki turda kaybedilen HP miktarı kadar Karakter Kalkanı kazan."
   },
   State_2866_Desc = {
-    Text = "Takım Özgünlüğü: Maksimum El Boyutu +2, tur sonu kullananın <WeaponEffect_Num:[StateArg1]%> Gümüş Anahtar Şarjı kadar S-Enerjisi kazanır. Her Müfreze kullanımından sonra tüm Uyandırıcılar <WeaponEffect_Num:[StateArg2]> Aliemus kazanır; mevcut Diyar \"Caro\" ise Embriyo Füzyonu <WeaponEffect_Num:+[Blood:StateArg3]> olur."
+    Text = "Takım Özgünlüğü: Maksimum El Boyutu +2. Tur sonunda, kullananın <WeaponEffect_Num:[StateArg1]%> Gümüş Anahtar Şarjı kadar Keyflare kazan. Her Müfreze serbest bırakıldıktan sonra, tüm Uyandırıcılar <WeaponEffect_Num:[StateArg2]> Aliemus kazanır. Mevcut Diyar \"Caro\" ise, ayrıca <EmbryoFusionIconKeywords:Embriyo Füzyonu> <WeaponEffect_Num:+[Blood:StateArg3]> tetiklenir."
   },
   State_2866_WeaponDesc = {
-    Text = "Maksimum El Boyutu +2, tur sonu <WeaponEffect_Num:[DescArg1]> S-Enerjisi kazanır. Her Müfreze kullanımından sonra tüm Uyandırıcılar <WeaponEffect_Num:[StateArg2]> Aliemus kazanır; mevcut Diyar \"Caro\" ise Embriyo Füzyonu <WeaponEffect_Num:+[Blood:StateArg3]> olur."
+    Text = "Maksimum El Boyutu +2 ve turun sonunda <WeaponEffect_Num:[DescArg1]> Keyflare kazan. Bir Müfreze her serbest bırakıldığında, tüm Uyandırıcılar <WeaponEffect_Num:[StateArg2]> Aliemus kazanır. Mevcut Diyar \"Caro\" ise, ayrıca <EmbryoFusionIconKeywords:Embriyo Füzyonu> <WeaponEffect_Num:+[Blood:StateArg3]> tetiklenir."
   },
   State_2868_Desc = {
     Text = "Tur sonunda, elde oynanmamış her kart için, tüm Uyananlar 2 Ruh kazanır."
   },
   State_2871_Desc = {
-    Text = "HP %50’nin altına düştüğünde, eşit HP’ye sahip 1 Çözünme Üçgeni çağır ([StateArg1])"
+    Text = "Can %50'nin altındayken eşit Cana sahip 1 Çözünme Üçgeni çağırır ([StateArg1])"
   },
   State_2871_Name = {Text = "Çağır"},
   State_2871_WeaponDesc = {
-    Text = "HP %50’nin altına düştüğünde, eşit HP’ye sahip 1 Çözünme Üçgeni çağır ([StateArg1])"
+    Text = "Can %50'nin altındayken eşit Cana sahip 1 Çözünme Üçgeni çağırır ([StateArg1])"
   },
   State_2874_Desc = {
     Text = "Uyanan, Kafatası Avcısı tarafından gözlemlendiğinde, onun kartını kullanmak fazladan 2 kart çekmeni sağlar."
   },
   State_2875_Desc = {
-    Text = "Oynandığında, <EmbryoFusionIconKeywords:Embriyo Füzyonu> +[StateArg1]."
+    Text = "Oynandığında, Embriyo Füzyonu +[StateArg1]."
   },
   State_2875_Name = {
     Text = "<Rune_12_High:İleri Kan Hırsı>"
@@ -8770,13 +9448,6 @@ local Text_State = readonly({
   },
   State_2877_Name = {
     Text = "Ev Sahibesinin Ayrıcalığı"
-  },
-  State_2878_Desc = {
-    Text = "Hasar vuruş sayısı 1 artar, ancak Hasar %25 azalır."
-  },
-  State_2878_Name = {Text = "Vahşet"},
-  State_2878_WeaponDesc = {
-    Text = "Hasar vuruş sayısı 1 artar, ancak Hasar %25 azalır."
   },
   State_2879_Name = {
     Text = "Tatlı Sümüklüböcek"
@@ -8799,7 +9470,7 @@ local Text_State = readonly({
   State_2883_WeaponDesc = {
     Text = "Kullanan Aktif Hasar verdikten sonra, <WeaponEffect_Num:[StateArg1]%> ihtimalle kullanana ait 1 Komut Kartı çek ve onun Arithmetica Maliyetini 1 azalt. Bu etki tur başına yalnızca bir kez etkinleşir."
   },
-  State_2884_Name = {
+  State_2884_Desc = {
     Text = "<PunctureDamagewords:Delici Hasar> ver. Elindeki en yüksek maliyetli kartın Arithmetica Maliyetini 1 azalt."
   },
   State_2885_Name = {
@@ -8820,17 +9491,8 @@ local Text_State = readonly({
   State_2888_WeaponDesc = {
     Text = "Eldeki embriyoları tüket, güçlü bir Yutma etkisini tetikle."
   },
-  State_2889_Name = {
+  State_2889_Desc = {
     Text = "Bir Uyandırıcı seç ve ona <Energy:[DescArg1]> Aliemus kazandır."
-  },
-  State_2890_Desc = {
-    Text = "Savaş başladığında, ekibine 1 yığın Kırılgan uygula."
-  },
-  State_2890_Name = {
-    Text = "Zırh Delme"
-  },
-  State_2890_WeaponDesc = {
-    Text = "Savaş başladığında, ekibine 1 yığın Kırılgan uygula."
   },
   State_2891_Name = {
     Text = "Aliemus Başlangıç İyileşme Artışı"
@@ -8848,7 +9510,7 @@ local Text_State = readonly({
     Text = "Köken’in Varışı sırasında, düşmanların Geçici GÜÇ’ünü azalt."
   },
   State_2897_Name = {
-    Text = "Korku Çılgınlığı"
+    Text = "Fear of Exalts"
   },
   State_2899_Desc = {
     Text = "Rakibin elinde 4 veya daha fazla kart varsa, Hasar aldığında [StateArg1] Karakter Kalkanı kazan."
@@ -8900,12 +9562,6 @@ local Text_State = readonly({
   State_2905_WeaponDesc = {
     Text = "Kullananın \"Exalt\"ı Kalkan Üretimini <WeaponEffect_Num:[StateArg2]%> artırır. Kullanan \"Exalt\"ı serbest bıraktıktan sonra, [Power:DescArg1] Geçici <PowerIconKeywords:STR> elde eder. Ekip <FragileIconKeywords:Kırılgan> durumdaysa, etki iki katına çıkar."
   },
-  State_2906_Desc = {
-    Text = "Gerçek Hasar verdikten sonra, ekibinin Gücünü geçici olarak [Layer] azalt."
-  },
-  State_2906_Name = {
-    Text = "Felç Şoku"
-  },
   State_2909_Desc = {
     Text = "[Layer] Aliemus’a sahiptir. Aliemus 5’e eşit veya daha yüksekse niyet \"Çarpık Leş Âlemi\" olur ve Aliemus azaldığında yeniden dolar."
   },
@@ -8940,20 +9596,13 @@ local Text_State = readonly({
     Text = "Kart oynandıktan sonra, Derin Dalışçı Koruma [StateArg1] Geçici GÜÇ elde eder."
   },
   State_2913_Desc = {
-    Text = "Savaşın başında, 3 tur boyunca Savunmasız ol."
+    Text = "Savaş başladığında kendine 3 tur boyunca Kırılgan uygula."
   },
   State_2913_Name = {
     Text = "Relik Ürkütücü Kanca 2"
   },
   State_2913_WeaponDesc = {
-    Text = "Savaşın başında, 3 tur boyunca Savunmasız ol."
-  },
-  State_2914_Desc = {
-    Text = "HP %50'nin altına indiğinde, niyet, HP'si eşit bir [Dissolution Triangle] çağırmaya dönüşür."
-  },
-  State_2914_Name = {Text = "Bölünme"},
-  State_2914_WeaponDesc = {
-    Text = "HP %50'nin altına indiğinde, niyet, HP'si eşit bir [Dissolution Triangle] çağırmaya dönüşür."
+    Text = "Savaş başladığında kendine 3 tur boyunca Kırılgan uygula."
   },
   State_2915_Desc = {
     Text = "\"Kin Zinciri\"nin Hasarını [Layer] kat artırır."
@@ -8967,15 +9616,6 @@ local Text_State = readonly({
   },
   State_2917_Name = {
     Text = "Durum@Hayalet Gümüş Anahtar: Hesaplama"
-  },
-  State_2918_Desc = {
-    Text = "Alınan Hasarı %99 azalt.\nAktif Hasar aldıktan sonra 1 yük kaldır ve turunun başında yükleri 3'e geri getir."
-  },
-  State_2918_Name = {
-    Text = "\"Ölümsüz Kalıntı\""
-  },
-  State_2918_WeaponDesc = {
-    Text = "Alınan Hasarı %99 azalt.\nAktif Hasar aldıktan sonra 1 yük kaldır ve turunun başında yükleri 3'e geri getir."
   },
   State_2919_Desc = {
     Text = "Durum@Zümrüt Yeşimateşi Görüntü İlerlemesi"
@@ -9011,10 +9651,10 @@ local Text_State = readonly({
     Text = "Durum@Lanetli Sanrılar Değişimi"
   },
   State_2929_Desc = {
-    Text = "Takım Özgünlüğü: Kullanan her 1 Hasar verdiğinde, <WeaponEffect_Num:[StateArg3]%> ihtimalle kullanan %2 Geçici Krit. Hasar kazanır. Kullanan Taşkınlık kullandıktan sonra rastgele düşmanlara kullananın SLD'sinin <WeaponEffect_Num:[StateArg1]%>'si kadar 3 kez Aktif Hasar verir. Mevcut Diyar \"Caro\" ise kullanan her Embriyo Yuttuğunda Embriyo Füzyonu +<WeaponEffect_Num:[Blood:StateArg2]> olur."
+    Text = "Takım Özgünlüğü: Kullananın verdiği her hasar örneği için, kullananın <WeaponEffect_Num:[StateArg3]%> ihtimalle 2% Geçici Krit. Hasar kazanması sağlanır. Kullanan Taşkınlık serbest bıraktıktan sonra, rastgele bir düşmana kullananın SLD'sinin <WeaponEffect_Num:[StateArg1]%>'si kadar 3 kez Aktif Hasar verir. Mevcut Diyar \"Caro\" ise, yutulmuş her embriyo için, <EmbryoFusionIconKeywords:Embriyo Füzyonu> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2929_WeaponDesc = {
-    Text = "Kullanan her 1 Hasar verdiğinde, <WeaponEffect_Num:[StateArg3]%> ihtimalle kullanan %2 Geçici Krit. Hasar kazanır. Kullanan Taşkınlık kullandıktan sonra rastgele düşmanlara 3 kez [DescArg1] Aktif Hasar verir. Mevcut Diyar \"Caro\" ise kullanan her Embriyo Yuttuğunda Embriyo Füzyonu +<WeaponEffect_Num:[Blood:StateArg2]> olur."
+    Text = "Kullananın verdiği her hasar örneği için, kullananın <WeaponEffect_Num:[StateArg3]%> ihtimalle 2% Geçici Krit. Hasar kazanması sağlanır. Kullanan Taşkınlık serbest bıraktıktan sonra, rastgele bir düşmana [DescArg1] Aktif Hasar 3 kez verir. Mevcut Diyar \"Caro\" ise, yutulmuş her embriyo için, <EmbryoFusionIconKeywords:Embriyo Füzyonu> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2930_Name = {
     Text = "Durum@George@Ölümde Güç kazan"
@@ -9056,7 +9696,7 @@ local Text_State = readonly({
     Text = "Sapkın Kanla Gittikçe Güçlenme"
   },
   State_2941_Desc = {
-    Text = "Oynandığında, tüm düşmanlara [StateArg1] <IntoxicationIconKeywords:Poison> uygula, ardından her düşmanın <IntoxicationIconKeywords:Poison> değerinin [StateArg2]%’sini tetikle."
+    Text = "Oynandığında, tüm düşmanlara [StateArg1] Poison uygula, ardından her düşmanın Poison değerinin [StateArg2]%’sini tetikle."
   },
   State_2941_Name = {
     Text = "<Rune_10:Toksin>"
@@ -9066,15 +9706,6 @@ local Text_State = readonly({
   },
   State_2942_Name = {
     Text = "Savaş Alanı Sağlıkçısı"
-  },
-  State_2946_Desc = {
-    Text = "Azgın kombo son derece yüksek bir Kalkan sağlar."
-  },
-  State_2946_Name = {
-    Text = "\"Sarsılmaz Kale\""
-  },
-  State_2946_WeaponDesc = {
-    Text = "Azgın kombo son derece yüksek bir Kalkan sağlar."
   },
   State_2947_Name = {
     Text = "Çözünme 2"
@@ -9124,21 +9755,14 @@ local Text_State = readonly({
   State_2956_WeaponDesc = {
     Text = "Alınan her Hasar örneği, tüm Uyananlara [StateArg1] Aliemus kazandırır."
   },
-  State_2957_Desc = {
-    Text = "Öldükten sonra, konumda HP'nizin 1/3'üne sahip bir [Dissolution Triangle] çağır."
-  },
-  State_2957_Name = {Text = "Çözünme"},
-  State_2957_WeaponDesc = {
-    Text = "Öldükten sonra, konumda HP'nizin 1/3'üne sahip bir [Dissolution Triangle] çağır."
-  },
   State_2960_Desc = {
-    Text = "Çift sayılı turlarda, Arithmetica’n 0 ise 2 Arithmetica kazan."
+    Text = "Çift sayılı turlarda, Arithmetica’nız 0 ise 2 Arithmetica elde edin."
   },
   State_2960_Name = {
     Text = "Eski Yapboz"
   },
   State_2960_WeaponDesc = {
-    Text = "Çift sayılı turlarda, Arithmetica’n 0 ise 2 Arithmetica kazan."
+    Text = "Çift sayılı turlarda, Arithmetica’nız 0 ise 2 Arithmetica elde edin."
   },
   State_2961_Desc = {
     Text = "Takıma Özel: Kuşananın <IntoxicationIconKeywords:Zehir> Etkisi <WeaponEffect_Num:[StateArg1]%> artar. Kuşanan bir Yüceltim serbest bırakmadan önce, tüm düşmanlara Saldırısının <WeaponEffect_Num:[StateArg2]%>’üne eşit Zehir uygular. Bir Çete kullandıktan sonra, kuşanan <WeaponEffect_Num:[StateArg3]> Aliemus kazanır."
@@ -9147,7 +9771,7 @@ local Text_State = readonly({
     Text = "Kuşananın <IntoxicationIconKeywords:Zehir> Hasarı <WeaponEffect_Num:[StateArg1]%> artar. Kuşanan bir Yücelt salmadan önce, önce tüm düşmanlara <WeaponEffect_Num:[Poison:DescArg1]> yığın Zehir uygular. Çete kullanıldıktan sonra, kuşanan <WeaponEffect_Num:[StateArg3]> Aliemus kazanır."
   },
   State_2962_Desc = {
-    Text = "Oynandığında, tüm düşmanlara [StateArg1] tur boyunca <WeaknessIconKeywords:Zayıflık> uygula."
+    Text = "Oynandığında, tüm düşmanlara [StateArg1] tur boyunca Zayıflık uygula."
   },
   State_2962_Name = {
     Text = "<Rune_2:Zayıflık>"
@@ -9204,13 +9828,13 @@ local Text_State = readonly({
     Text = "İmdat sinyali"
   },
   State_2977_Desc = {
-    Text = "Tek sayılı turlarda, Elde 0 kartın varsa 2 kart çek."
+    Text = "Tek sayılı turlarda, elinde 0 kart varken 2 kart çek."
   },
   State_2977_Name = {
     Text = "Eski Yapboz"
   },
   State_2977_WeaponDesc = {
-    Text = "Tek sayılı turlarda, Elde 0 kartın varsa 2 kart çek."
+    Text = "Tek sayılı turlarda, elinde 0 kart varken 2 kart çek."
   },
   State_2978_Desc = {
     Text = "Alınan her 1 Hasar için 1 yığın kaybeder. Yığınlar 0'a ulaştığında Savunma moduna geçer."
@@ -9264,17 +9888,17 @@ local Text_State = readonly({
     Text = "Bir Uyanan kartı oynadıktan sonra, maliyeti 1 azaltılmış Geçici bir kopyasını destesine Karıştır."
   },
   State_2990_Desc = {
-    Text = "Oynandığında, tüm düşmanlara [StateArg1] Geçici <ExhaustionIconKeywords:STR▼> uygula."
+    Text = "Oynandığında, tüm düşmanlara [StateArg1] Geçici STR▼ uygula."
   },
   State_2990_Name = {
     Text = "<Rune_18_High:Gelişmiş Tükenme>"
   },
   State_2992_Desc = {
-    Text = "\"Boşluk\" kartını çektikten sonra, bu turda tüm Uyandırıcıların kazandığı Aliemus %50 azalır."
+    Text = "\"Boşluk\" çekildikten sonra, bu tur tüm Uyananların elde ettiği Aliemus %50 azalır."
   },
   State_2992_Name = {Text = "Boşluk"},
   State_2992_WeaponDesc = {
-    Text = "\"Boşluk\" kartını çektikten sonra, bu turda tüm Uyandırıcıların kazandığı Aliemus %50 azalır."
+    Text = "\"Boşluk\" çekildikten sonra, bu tur tüm Uyananların elde ettiği Aliemus %50 azalır."
   },
   State_2993_Name = {
     Text = "Kalıntı Yılan Derisi Gömleği Sayacı"
@@ -9367,15 +9991,6 @@ local Text_State = readonly({
   State_3015_WeaponDesc = {
     Text = "Durum@Balmumu Zırh - Takımımız"
   },
-  State_3016_Desc = {
-    Text = "Çağrılan Canavarların HP’si ikiye katlanır."
-  },
-  State_3016_Name = {
-    Text = "\"Taşan Suçluluk\""
-  },
-  State_3016_WeaponDesc = {
-    Text = "Çağrılan Canavarların HP’si ikiye katlanır."
-  },
   State_3017_Name = {
     Text = "Durum@Lanetli Sanrılar"
   },
@@ -9394,15 +10009,6 @@ local Text_State = readonly({
   State_3019_WeaponDesc = {
     Text = "10 Kara Mühür tüketmek 1% HP yeniler"
   },
-  State_3020_Desc = {
-    Text = "Önceki turda Hasar aldıysan, bu turun başında 1 tur boyunca bağışıklık kazan."
-  },
-  State_3020_Name = {
-    Text = "Uyum Sağla"
-  },
-  State_3020_WeaponDesc = {
-    Text = "Önceki turda Hasar aldıysan, bu turun başında 1 tur boyunca bağışıklık kazan."
-  },
   State_3021_Desc = {
     Text = "Tur başında 1 Arithmetica kazan."
   },
@@ -9412,7 +10018,9 @@ local Text_State = readonly({
   State_3023_Desc = {
     Text = "Bu turda her Aktif Hasar alındığında, Hasar Kaynağına [Layer] <FixedDamage:Saf Hasar> verir."
   },
-  State_3023_Name = {Text = "Sayaç"},
+  State_3023_Name = {
+    Text = "Geçici Sayaç"
+  },
   State_3023_WeaponDesc = {
     Text = "Her Aktif Hasar alındığında, Saldırgana [Layer] <FixedDamage:Saf Hasar> verir."
   },
@@ -9426,13 +10034,13 @@ local Text_State = readonly({
     Text = "Bu tur oynanan her kart, Krit. Oranını %10 artırır."
   },
   State_3026_Desc = {
-    Text = "Savaşın başında, bu karttan [StateArg1] kopya Çekme Desteğine karıştırıldı. (Bu Yakarış kartlara <RetainIconKeywords:Sakla> ekler.)"
+    Text = "Savaşın başında, bu karttan [StateArg1] kopya Çekme Desteğine karıştırıldı. (Bu Yakarış kartlara Sakla ekler.)"
   },
   State_3026_Name = {
     Text = "<Rune_8_High:Gelişmiş Yansıma>"
   },
   State_3026_WeaponDesc = {
-    Text = "Savaşın başında, bu karttan [StateArg1] kopya Çekme Desteğine karıştırıldı. (Bu Yakarış kartlara <RetainIconKeywords:Sakla> ekler.)"
+    Text = "Savaşın başında, bu karttan [StateArg1] kopya Çekme Desteğine karıştırıldı. (Bu Yakarış kartlara Sakla ekler.)"
   },
   State_3027_Desc = {
     Text = "Savaştan sonra fazladan 50 Kara Mühür elde et, ancak rastgele bir Semptom geliştir."
@@ -9479,27 +10087,11 @@ local Text_State = readonly({
   State_30369_Name = {
     Text = "Maksimum El Boyutu"
   },
-  State_3036_Desc = {
-    Text = "Kırılgan ve Zayıflık Etkisini %33’ten %50’ye çıkar."
-  },
-  State_3036_Name = {
-    Text = "\"Yok Oluşun Yankıları\""
-  },
-  State_3036_WeaponDesc = {
-    Text = "Kırılgan ve Zayıflık Etkisini %33’ten %50’ye çıkar."
-  },
   State_3038_Desc = {
     Text = "Takıma Özel: Sürü tetiklendikten sonra, Kuşanan <WeaponEffect_Num:[StateArg1]> Aliemus kazanır."
   },
   State_3038_WeaponDesc = {
     Text = "Çeteyi serbest bıraktıktan sonra, kullanan <WeaponEffect_Num:[StateArg1]> Aliemus kazanır."
-  },
-  State_3040_Desc = {
-    Text = "Tur başında, takımına [Layer] yığın Esaret uygula."
-  },
-  State_3040_Name = {Text = "Esaret"},
-  State_3040_WeaponDesc = {
-    Text = "Tur başında, takımına [Layer] yığın Esaret uygula."
   },
   State_3041_Desc = {
     Text = "Deste içinde kalıcı olarak varlığını sürdürür."
@@ -9509,13 +10101,6 @@ local Text_State = readonly({
   },
   State_3042_Desc = {
     Text = "Hasar verirken bu tur [Arg1] Güç kazan, en fazla 3 kez yığın yapar. Tam yığına ulaşıldığında Etki ikiye katlanır."
-  },
-  State_3043_Desc = {
-    Text = "Çift turlar: Alınan Hasar -%50, Verilen Hasar +%33."
-  },
-  State_3043_Name = {Text = "Gelgeç"},
-  State_3043_WeaponDesc = {
-    Text = "Çift turlar: Alınan Hasar -%50, Verilen Hasar +%33."
   },
   State_3045_Desc = {
     Text = "Taşkınlık’tan sonra, ilgili Uyandıran 20 Aliemus kazanır."
@@ -9548,31 +10133,8 @@ local Text_State = readonly({
   State_3049_WeaponDesc = {
     Text = "George'un bir sonraki saldırısının Hasar örneklerinin sayısını 1 artırır."
   },
-  State_3050_Desc = {
-    Text = "Savaşın başında, bir [Convulsion]’i Çekme Destenin içine Karıştır."
-  },
-  State_3050_Name = {Text = "Korku"},
-  State_3050_WeaponDesc = {
-    Text = "Savaşın başında, bir [Convulsion]’i Çekme Destenin içine Karıştır."
-  },
-  State_3051_Desc = {
-    Text = "Engellenemez Hasar verirken Çekme Desteğine bir Çığlık karıştır."
-  },
-  State_3051_Name = {
-    Text = "Mum Gibi Sıcak Arzu"
-  },
-  State_3051_WeaponDesc = {
-    Text = "Gerçek Hasar verdikten sonra, Çekme Desteğine bir \"Feryat\" kartı karıştır."
-  },
   State_3054_Name = {
     Text = "Durum@Lanetli Şok"
-  },
-  State_3055_Desc = {
-    Text = "Savaş başladığında, ekibine 1 yığın Kırılgan uygula."
-  },
-  State_3055_Name = {Text = "Nüfuz"},
-  State_3055_WeaponDesc = {
-    Text = "Savaş başladığında, ekibine 1 yığın Kırılgan uygula."
   },
   State_3056_Desc = {
     Text = "Tur sonunda, 1 yığın Zayıflık ve 1 yığın Savunmasız kaldır."
@@ -9592,17 +10154,6 @@ local Text_State = readonly({
   },
   State_3060_WeaponDesc = {
     Text = "Sonraki turun başında [Layer] kart çek."
-  },
-  State_3063_Desc = {
-    Text = "Gerçek Hasar verirken [Layer] Zehir uygula."
-  },
-  State_3063_Name = {Text = "Zehir"},
-  State_3064_Desc = {
-    Text = "Kartı oynamadan önce eşit sayıda Hasar yığın alın. Tur sonunda kaldırılır."
-  },
-  State_3064_Name = {Text = "Esaret"},
-  State_3064_WeaponDesc = {
-    Text = "Kartı oynamadan önce eşit sayıda Hasar yığın alın. Tur sonunda kaldırılır."
   },
   State_3065_Name = {
     Text = "Durum@Kalıntı Geçmiş Sunu 2"
@@ -9626,7 +10177,7 @@ local Text_State = readonly({
     Text = "Takıma Özel: Kuşananın \"Darbe\" si, hedef düşmanın Kuşananın Saldırısının <WeaponEffect_Num:[StateArg1]%>’üne eşit Geçici <PowerIconKeywords:Güç> kaybetmesine neden olur. Bu Etki tur başına en fazla 3 kez tetiklenebilir."
   },
   State_3070_WeaponDesc = {
-    Text = "Kullanıcının \"Saldırı\"sı, hedef düşmanın <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKeywords:GÜÇ>'ünü geçici olarak azaltır. Bu etki tur başına en fazla 3 kez tetiklenebilir."
+    Text = "Kullanıcının \"Saldırı\"sı, hedef düşmanın <WeaponEffect_Num:[Power:DescArg1]> <ExhaustionIconKeywords:GÜÇ>'ünü geçici olarak azaltır. Bu etki tur başına en fazla 3 kez tetiklenebilir."
   },
   State_3071_Desc = {
     Text = "Takıma Özel: Kuşananın \"Savunma\" sı oynandıktan sonra, Kuşananın Saldırısının <WeaponEffect_Num:[StateArg1]%>’üne eşit Geçici <PowerIconKeywords:Güç> kazan."
@@ -9687,7 +10238,7 @@ local Text_State = readonly({
     Text = "<Rune_13_High:İleri Bükülme>"
   },
   State_3084_WeaponDesc = {
-    Text = "Oynandığında, ondan [StateArg1] kopyayı Geçici <DimensionalSpaceIconKeywords:Ultra Uzay> yuvalarına ekle."
+    Text = "Oynandığında, bunun [StateArg1] <plural value=\"[StateArg1]\" singular=\"kopya\" plural=\"kopya\"> tanesini Geçici Ultra Uzay yuvalarına ekle."
   },
   State_3087_Desc = {
     Text = "Darbe kartı Hasarı [Layer]% artar."
@@ -9707,7 +10258,7 @@ local Text_State = readonly({
   State_3088_WeaponDesc = {
     Text = "Alınan Aktif Hasar [Layer] artar. Her Hasar alındığında Çözünme Yarası genişler ve Tur başında iyileşir."
   },
-  State_3092_Name = {
+  State_3092_Desc = {
     Text = "Reis Savaşlarında tüm Uyandırıcılar 30 Aliemus kazanır ve Mühürlü Durum’dan serbest kalır."
   },
   State_3093_Name = {
@@ -9768,18 +10319,6 @@ local Text_State = readonly({
   State_3108_WeaponDesc = {
     Text = "Çift sayılı turların başında 1 Arithmetica elde et."
   },
-  State_3109_Name = {
-    Text = "Durum@Bölüm 4 Rezonans@Arithmetica -1"
-  },
-  State_3109_WeaponDesc = {
-    Text = "\"Masum Dönüş Hediyesi\" Arithmetica Maliyeti -1"
-  },
-  State_3110_Name = {
-    Text = "Durum@Bölüm 4 Rezonans@Arithmetica -1"
-  },
-  State_3110_WeaponDesc = {
-    Text = "\"Masum Dönüş Hediyesi\" Arithmetica Maliyeti -1"
-  },
   State_3111_Desc = {
     Text = "Sonraki turun başında, kalan Karakter Kalkanını 2x Can’a dönüştür."
   },
@@ -9796,13 +10335,13 @@ local Text_State = readonly({
     Text = "Verilen Zehir’i <WeaponEffect_Num:[StateArg3]%> artır. Kuşanan Yüceltme gerçekleştirdikten sonra, <WeaponEffect_Num:[Heal:DescArg1]> Can puanı iyileştir ve kalan her bir Arithmetica için fazladan <WeaponEffect_Num:[Heal:DescArg2]> Can puanı kazan."
   },
   State_3113_Desc = {
-    Text = "Durum@Prolog Aliemus 0_1_4"
+    Text = "Durum@Prolog Aliemus 0_1_4__「仅开发用」"
   },
   State_3113_Name = {
-    Text = "Durum@Prolog Aliemus 0_1_4"
+    Text = "Durum@Prolog Aliemus 0_1_4__「仅开发用」"
   },
   State_3113_WeaponDesc = {
-    Text = "Durum@Prolog Aliemus 0_1_4"
+    Text = "Durum@Prolog Aliemus 0_1_4__「仅开发用」"
   },
   State_3114_Desc = {
     Text = "Durum@Prolog Aliemus 0_1_2"
@@ -9841,10 +10380,10 @@ local Text_State = readonly({
     Text = "[Defense] [Arg1] Sayaç kazan."
   },
   State_3121_Desc = {
-    Text = "Düşmanın Niyeti saldırı değilse, verilen Hasarın yarısına eşit Kanama uygulamak için Etkin veya Dokunaç Hasarı ver."
+    Text = "Düşmanın niyeti saldırmak değilse, verilen hasarın yarısı kadar Kanama uygulamak için Aktif Hasar veya Dokunaç Hasarı ver."
   },
   State_3123_Desc = {
-    Text = "Takıma Özel: Kuşananın <RetaliateIconKeywords:counter> değeri <WeaponEffect_Num:[StateArg3]%> artar. Her alınan Saldırı için, Kuşananın Saldırısının <WeaponEffect_Num:[StateArg1]%>’i kadar Geçici <PowerIconKeywords:STR> kazanılır. Kuşanan Yüceltim kullandıktan sonra, Kuşananın Saldırısının <WeaponEffect_Num:[StateArg2]%>’i kadar <RetaliateIconKeywords:counter> kazanılır."
+    Text = "Takıma Özel: Taşıyıcının <RetaliateIconKeywords:Counter> değeri <WeaponEffect_Num:[StateArg3]%> artırılır. Alınan her saldırı için, taşıyıcının Saldırısının %<WeaponEffect_Num:[StateArg1]>’ine eşit Geçici <PowerIconKeywords:STR> kazanılır. Taşıyıcı Yüceltme kullandıktan sonra, taşıyıcının Saldırısının %<WeaponEffect_Num:[StateArg2]>’ine eşit <RetaliateIconKeywords:Counter> kazanılır."
   },
   State_3123_WeaponDesc = {
     Text = "Taşıyıcının Sayaç Hasarı <WeaponEffect_Num:[StateArg3]%> artar. Alınan her saldırı için, <WeaponEffect_Num:[Power:DescArg1]> Geçici <PowerIconKeywords:GÜÇ> kazan. Taşıyıcı Yücelt kullandıktan sonra, <WeaponEffect_Num:[Counterattack:DescArg2]> Sayaç kazan."
@@ -9902,12 +10441,8 @@ local Text_State = readonly({
   State_3140_Desc = {
     Text = "Savaş başında, \"Fantazma\"yı Ultra Uzay'a yerleştir; Ultra Uzay'da 4 kart olana dek devam et."
   },
-  State_3143_Desc = {
-    Text = "Gerçek Hasar verdikten sonra, ekibin [Layer] Geçici GÜÇ kaybeder."
-  },
-  State_3143_Name = {Text = "Felç"},
-  State_3144_Name = {
-    Text = "Takımındaki \"Zehir\" ve \"Kanama\" yığınlarının sayısı yarıya indirilir."
+  State_3144_Desc = {
+    Text = "Takımındaki Zehir & Kanama yığınları -%50"
   },
   State_3145_Desc = {
     Text = "[Layer] tur boyunca kart kullanamazsın."
@@ -9916,13 +10451,13 @@ local Text_State = readonly({
     Text = "Kart Oynanamaz"
   },
   State_3146_Desc = {
-    Text = "Denizin Havarisi 1 kart oynadığında, Dokunaç Sınırını yok sayan [StateArg1] Geçici Dokunaç üretir."
+    Text = "When the Apostle of the Sea plays a card, it generates [StateArg1] Temporary Tentacles that ignore the Tentacle Limit."
   },
   State_3146_Name = {
     Text = "İlahi Vekâlet"
   },
   State_3146_WeaponDesc = {
-    Text = "Denizin Havarisi 1 kart oynadığında, Dokunaç Sınırını yok sayan [StateArg1] Geçici Dokunaç üretir."
+    Text = "When the Apostle of the Sea plays a card, it generates [StateArg1] Temporary Tentacles that ignore the Tentacle Limit."
   },
   State_3149_Desc = {
     Text = "Bir sonraki turun başında, alınan tüm Aktif ve Dokunaç Hasarı +50%."
@@ -9932,12 +10467,6 @@ local Text_State = readonly({
   },
   State_3149_WeaponDesc = {
     Text = "Alınan tüm Hasar %50 artırılır."
-  },
-  State_3150_Desc = {
-    Text = "Bir turda 3 saldırı aldıktan sonra, 1 yığın Geçici Delilik kazan."
-  },
-  State_3150_Name = {
-    Text = "\"Tatlı Izdırap\""
   },
   State_3151_Desc = {
     Text = "Alındığında kalıcı olarak [Arg1] Güç kazan."
@@ -9950,16 +10479,6 @@ local Text_State = readonly({
   },
   State_3153_Name = {
     Text = "Durum@Lanetli Sanrılar Eski Hâline Dönüş"
-  },
-  State_3154_Name = {
-    Text = "Kritik Oranı"
-  },
-  State_3155_Desc = {
-    Text = "Her tur, kaybedilen HP'nin %10'unu geri kazan."
-  },
-  State_3155_Name = {Text = "Sıhhiye"},
-  State_3155_WeaponDesc = {
-    Text = "Her tur, kaybedilen HP'nin %10'unu geri kazan."
   },
   State_3156_Desc = {
     Text = "Her tur alınan ilk Hasar, beşle çarpılır."
@@ -9993,7 +10512,7 @@ local Text_State = readonly({
   State_3165_Name = {
     Text = "Sürüngen Aydınlanma 3"
   },
-  State_3166_Name = {
+  State_3166_Desc = {
     Text = "Bu savaş zaten tetiklendi."
   },
   State_3168_Desc = {
@@ -10016,12 +10535,6 @@ local Text_State = readonly({
   },
   State_3171_Name = {
     Text = "Durum@Aşama2_1Savaş3Balon1"
-  },
-  State_3172_Desc = {
-    Text = "Hasar verirken [StateArg1] Geçici GÜÇ kazan, en fazla [StateArg2] kez birikebilir. Tam biriktiğinde Etki ikiye katlanır."
-  },
-  State_3172_Name = {
-    Text = "Relik Kanlı Çakıl Taşı"
   },
   State_3174_Desc = {
     Text = "Maksimum HP %30 azalır."
@@ -10072,7 +10585,7 @@ local Text_State = readonly({
     Text = "Savaş başladığında 20 Kalkan elde et. Tur başında, eğer Kalkanın varsa, o tur için Kalkan Üretimi ve İyileştirme Artışı %50 yükselir."
   },
   State_3179_Name = {
-    Text = "Yabancılaşmış Bahçenin Muhafızı"
+    Text = "Mutated Garden Guardian"
   },
   State_3179_WeaponDesc = {
     Text = "Savaş başladığında 20 Kalkan elde et. Tur başında, eğer Kalkanın varsa, o tur için Kalkan Üretimi ve İyileştirme Artışı %50 yükselir."
@@ -10082,9 +10595,6 @@ local Text_State = readonly({
   },
   State_3180_Name = {
     Text = "Durum@Hayalet_Gümüş_Anahtar: Kritik_İyileştirme"
-  },
-  State_3181_Name = {
-    Text = "Kritik Oranı"
   },
   State_3183_Desc = {
     Text = "Bu tur Krit. Hasar [Layer]% artar."
@@ -10108,13 +10618,13 @@ local Text_State = readonly({
     Text = "Relik Anahtar"
   },
   State_3193_Desc = {
-    Text = "Sonraki turun başında [Layer] Karakter Kalkanı elde et."
+    Text = "Gain a [Layer] Shield at the start of next turn."
   },
   State_3193_Name = {
     Text = "Yitik Sanat"
   },
   State_3193_WeaponDesc = {
-    Text = "Sonraki turun başında [Layer] Karakter Kalkanı elde et."
+    Text = "Gain a [Layer] Shield at the start of next turn."
   },
   State_3196_Desc = {
     Text = "Oynandığında, [StateArg1] Arithmetica geri kazan."
@@ -10221,10 +10731,10 @@ local Text_State = readonly({
     Text = "Savaştan sonra fazladan 100 Kara Mühür elde et, ancak rastgele bir Semptom geliştir."
   },
   State_3220_Desc = {
-    Text = "Bir Yücelik serbest bırakıldıktan sonra 1 kart çek. HP %25'in altındaysa, fazladan 1 kart daha çek."
+    Text = "Bir Taşkınlık serbest bırakıldıktan sonra 1 kart çek. HP %25'in altındaysa, fazladan 1 kart daha çek."
   },
   State_3223_Desc = {
-    Text = "Zayıflık etkisini %10 artırır. Her 3 turda bir tüm düşmanlara 1 yığın Zayıflık ekler."
+    Text = "Semptom: Zayıflık etkisini %10 artırır. Her 3 turda bir tüm düşmanlara 1 yığın Semptom: Zayıflık ekler."
   },
   State_3224_Name = {
     Text = "Relik Arcana Arşivi Arithmetica"
@@ -10278,20 +10788,8 @@ local Text_State = readonly({
   State_3232_WeaponDesc = {
     Text = "Durum@Canavar Ultra Yuva Tetikleyici"
   },
-  State_3234_Desc = {
-    Text = "Savaşın başında 3 Güç kazan, fakat 5 fazladan Hasar al."
-  },
-  State_3234_Name = {
-    Text = "Son Çığlık"
-  },
-  State_3235_Desc = {
-    Text = "Savaş başında [Layer] Güç kazan, ancak 5 fazladan Hasar al."
-  },
-  State_3235_Name = {
-    Text = "Son Çığlık"
-  },
   State_3236_Desc = {
-    Text = "Oynandığında, diğer tüm Uyananların Aliemus’unu <Energy:[StateArg1]> artır."
+    Text = "Oynandığında, diğer tüm Uyananların Aliemus’unu [StateArg1] artır."
   },
   State_3236_Name = {
     Text = "<Rune_16_High:İleri Kataliz>"
@@ -10300,13 +10798,13 @@ local Text_State = readonly({
     Text = "Her 3 turda bir 3 Dokunaç kazan. Bu Dokunaçlar Dokunaç Sınırını yok sayar ve turun sonunda kaldırılır."
   },
   State_3238_Desc = {
-    Text = "Savaşın başında, canavarlara verilen tüm Hasarı artıran bir durum kazan."
+    Text = "At battle start, grant the state that increases all DMG dealt to monsters"
   },
   State_3238_Name = {
-    Text = "Savaşın başında, canavarlara verilen tüm Hasarı artıran bir durum kazan."
+    Text = "At battle start, grant the state that increases all DMG dealt to monsters"
   },
   State_3238_WeaponDesc = {
-    Text = "Savaşın başında, canavarlara verilen tüm Hasarı artıran bir durum kazan."
+    Text = "At battle start, grant the state that increases all DMG dealt to monsters"
   },
   State_3239_Desc = {
     Text = "[Layer] Saldırısını artır."
@@ -10317,7 +10815,7 @@ local Text_State = readonly({
   State_3239_WeaponDesc = {
     Text = "[Layer] Saldırısını artır."
   },
-  State_3242_Name = {
+  State_3242_Desc = {
     Text = "Çekme Destesi’ne 2 <DerivativeCardKeywords_4:\"Insight\"> kartı ekle."
   },
   State_3243_Desc = {
@@ -10328,22 +10826,6 @@ local Text_State = readonly({
   },
   State_3243_WeaponDesc = {
     Text = "Kart Arithmetica Artışı"
-  },
-  State_3244_Desc = {
-    Text = "Çağrılan Canavarların HP’si ikiye katlanır."
-  },
-  State_3244_Name = {
-    Text = "\"Taşan Suçluluk\""
-  },
-  State_3244_WeaponDesc = {
-    Text = "Çağrılan Canavarların HP’si ikiye katlanır."
-  },
-  State_3245_Desc = {
-    Text = "Savaşın başında, takımınızın Kritik Oranı %30 azalır ve Krit. Hasar %30 artar."
-  },
-  State_3245_Name = {Text = "Bastırma"},
-  State_3245_WeaponDesc = {
-    Text = "Savaşın başında, takımınızın Kritik Oranı %30 azalır ve Krit. Hasar %30 artar."
   },
   State_3246_Desc = {
     Text = "Savaş başında tüm sıradan düşmanların HP’si %30 artar. Savaşı kazandığında fazladan 25 Kara Mühür kazan."
@@ -10362,15 +10844,6 @@ local Text_State = readonly({
   },
   State_3247_WeaponDesc = {
     Text = "[Exalt] Elde bulunan tüm kartların Arithmetica Maliyetini 1 azaltır."
-  },
-  State_3249_Desc = {
-    Text = "Diğer müttefikler 1 yığın Delilik kazanır; bu birim öldüğünde kaldırılır."
-  },
-  State_3249_Name = {
-    Text = "Huzursuzluk"
-  },
-  State_3249_WeaponDesc = {
-    Text = "Diğer müttefikler 1 yığın Delilik kazanır; bu yığın, büyücünün ölümüyle kaldırılır."
   },
   State_3250_Desc = {
     Text = "Savaş bittikten sonra deste içinde kalmaya devam eder, ancak oynanırsa veya tüketilirse kalıcı olarak kaldırılır."
@@ -10424,15 +10897,6 @@ local Text_State = readonly({
   State_3260_WeaponDesc = {
     Text = "Ultra Uzay sınırına ulaştığında, fazladan bir Ultra Tur elde et ve tüm Ultra Uzay kartlarını eline ekle."
   },
-  State_3261_Desc = {
-    Text = "Çağrılan Canavarların Hasarı ikiye katlanır."
-  },
-  State_3261_Name = {
-    Text = "\"Balmumu Heykel Ordusu\""
-  },
-  State_3261_WeaponDesc = {
-    Text = "Çağrılan Canavarların Hasarı ikiye katlanır."
-  },
   State_3262_Desc = {
     Text = "Durum@Takımımız İçin Balmumu Kaplama"
   },
@@ -10448,7 +10912,7 @@ local Text_State = readonly({
   State_3264_Name = {
     Text = "Garantili Kritik"
   },
-  State_3265_Name = {
+  State_3265_Desc = {
     Text = "Atıldığında Kaldırılır"
   },
   State_3266_Desc = {
@@ -10456,15 +10920,6 @@ local Text_State = readonly({
   },
   State_3266_Name = {
     Text = "Durum@Ölüm Rüyası Şehri Güçlendir Sıçrama"
-  },
-  State_3267_Desc = {
-    Text = "Savaş başladığında, [Waxed Armor]'den 5 yığın elde edin."
-  },
-  State_3267_Name = {
-    Text = "\"Balmumu Beyefendi\""
-  },
-  State_3267_WeaponDesc = {
-    Text = "Savaş başladığında, [Waxed Armor]'den 5 yığın elde edin."
   },
   State_3268_Desc = {
     Text = "Tur başında 1 kart çek. Çekilen her kartın Arithmetica Maliyeti rastgele (0–4) olarak değişir."
@@ -10503,16 +10958,16 @@ local Text_State = readonly({
     Text = "Taşıyıcının kartı oynandıktan sonra <WeaponEffect_Num:[Block:DescArg1]> Kalkan kazan. Her bir Dokunaç için Kalkanı <WeaponEffect_Num:[DescArg2]> artır. Bu etki tur başına yalnızca bir kez tetiklenir."
   },
   State_3274_Desc = {
-    Text = "Her Aktif Hasar aldığınızda ekibinize bir yığın ekleyin."
+    Text = "Her Aktif Hasar alındığında takıma bir yığın ekle"
   },
   State_3274_Name = {
     Text = "Durum@İntikamcı Büyük Bıçak Takımımıza Baş Kesme Hasarı Sayısı"
   },
   State_3274_WeaponDesc = {
-    Text = "Her Aktif Hasar aldığınızda ekibinize bir yığın ekleyin."
+    Text = "Her Aktif Hasar alındığında takıma bir yığın ekle"
   },
   State_3277_Desc = {
-    Text = "Oynandığında, bu Uyanan’ın Aliemus’unu <Energy:[StateArg1]> artır."
+    Text = "Oynandığında, bu Uyanan’ın Aliemus’unu [StateArg1] artır."
   },
   State_3277_Name = {
     Text = "<Rune_5:Çılgınlık>"
@@ -10569,13 +11024,9 @@ local Text_State = readonly({
     Text = "Alınan her 1 Hasar için 1 yığın kaybeder. Yığınlar 0'a ulaştığında Savunma moduna geçer."
   },
   State_3290_Desc = {
-    Text = "Bir zamanlar “Miryam” olarak bilinen yaratık, aşırı paranoya ve umutsuzluğa gömüldü. Binlerce yıllık Deliliği sona erdirmek için son sanrılarını paramparça et."
+    Text = "Bir zamanlar \"Miryam\" olarak bilinen yaratık, aşırı paranoya ve umutsuzluğa gömüldü. Binlerce yıllık Deliliği sona erdirmek için son sanrılarını paramparça et."
   },
   State_3290_Name = {Text = "Takıntı"},
-  State_3291_Desc = {
-    Text = "Gerçek Hasar verdikten sonra, takımın 3 Geçici GÜÇ kaybeder."
-  },
-  State_3291_Name = {Text = "Felç"},
   State_3292_Desc = {
     Text = "Yücelt’i serbest bıraktığında, bir düşman her Hasar vermek üzere olduğunda onlara [Arg1] yığın Zehir uygula."
   },
@@ -10632,12 +11083,12 @@ local Text_State = readonly({
     Text = "Her turun sonunda, son Komut Kartı’na karşılık gelen Uyanan oynandığında 15 Aliemus kazan. \"Anne Heykeli\"ne de sahipsen, diğer Uyananlara 5 Aliemus ver."
   },
   State_3305_Desc = {
-    Text = "Oynandığında, Çekme Desteğine [StateArg1] adet <DerivativeCardKeywords_4:\"Kavrayış\"> karıştır."
+    Text = "Oynandığında, Çekme Desteğine [StateArg1] adet \"Kavrayış\" karıştır."
   },
   State_3305_Name = {
     Text = "<Rune_17:Kavrayış>"
   },
-  State_3307_Name = {
+  State_3307_Desc = {
     Text = "(Kalan:[Layer])"
   },
   State_3308_Desc = {
@@ -10650,13 +11101,13 @@ local Text_State = readonly({
     Text = "Durum@Prototip Uzun Kılıç Direnç"
   },
   State_3310_Desc = {
-    Text = "Göçmen kalkan uyguladığında, [Energy:StateArg2] Aliemus elde et."
+    Text = "When the Dimension Shifter generates Shield, gain [Energy:StateArg2] Aliemus."
   },
   State_3310_Name = {
     Text = "Kendini Hapsediş"
   },
   State_3310_WeaponDesc = {
-    Text = "Göçmen kalkan uyguladığında, [Energy:StateArg2] Aliemus elde et."
+    Text = "When the Dimension Shifter generates Shield, gain [Energy:StateArg2] Aliemus."
   },
   State_3312_Desc = {
     Text = "Her Can yenilediğinde [Arg1] Sayaç kazan. Canın %75’in üzerindeyse, fazladan [Arg2] Sayaç kazan."
@@ -10668,7 +11119,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_3314_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_3315_Desc = {
     Text = "Her tur ilk kartı oynadıktan sonra, eldeki 2 Rastgele kartı özgün hâllerine dönüştür. Tur sonunda eski hâllerine geri dönerler."
@@ -10711,13 +11162,6 @@ local Text_State = readonly({
   },
   State_3325_Desc = {
     Text = "Desteği her sıfırladığında, bu tur [Arg1] Güç kazanmış 2 \"Dikenli Üç Dişli Zıpkın\" ve bu tur [Arg2] Uyanıklık kazanmış 1 \"Güneş Şemsiyesi\" eline ekle."
-  },
-  State_3326_Desc = {
-    Text = "Her tur alınan ilk Aktif Hasara karşı Bağışıklık."
-  },
-  State_3326_Name = {Text = "Azimli"},
-  State_3326_WeaponDesc = {
-    Text = "Her tur alınan ilk Aktif Hasara karşı Bağışıklık."
   },
   State_3327_Desc = {
     Text = "Ölüm Öncesi Canavar Canı."
@@ -10932,7 +11376,7 @@ local Text_State = readonly({
     Text = "Taşlaştır"
   },
   State_3368_WeaponDesc = {
-    Text = "Atma aşamasından önce, elindeki kartları taşa dönüştür."
+    Text = "Atma aşamasından önce, elini Taş'a dönüştür."
   },
   State_3369_Desc = {
     Text = "Tüm Yutma etkilerin Sonsuz Yutma olur."
@@ -10956,7 +11400,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_3372_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_3373_Desc = {
     Text = "Gerçek Hasar verdiğinde, Çekme Desteğine [StateArg1] \"Yara\" karıştır."
@@ -10990,15 +11434,6 @@ local Text_State = readonly({
   State_3379_WeaponDesc = {
     Text = "HP %50'nin altına düştüğünde, Zincir Kırıcı çılgına döner."
   },
-  State_3380_Desc = {
-    Text = "Savaşın başında, bir [Confusion]’i Çekme Destenin içine Karıştır."
-  },
-  State_3380_Name = {
-    Text = "Büyülenme"
-  },
-  State_3380_WeaponDesc = {
-    Text = "Savaşın başında, bir [Confusion]’i Çekme Destenin içine Karıştır."
-  },
   State_3381_Name = {
     Text = "Ultra Boyut Sınıfı Başlatma"
   },
@@ -11007,15 +11442,6 @@ local Text_State = readonly({
   },
   State_3383_Name = {
     Text = "Ultra Boyut Sınıfı Başlatma"
-  },
-  State_3385_Desc = {
-    Text = "Gelen aktif ve Dokunaç Hasarı %33 azalır."
-  },
-  State_3385_Name = {
-    Text = "Ayna Kalkanı"
-  },
-  State_3385_WeaponDesc = {
-    Text = "Gelen aktif ve Dokunaç Hasarı %33 azalır."
   },
   State_3386_Desc = {
     Text = "Kuşananın Hasarı, Karakter Kalkanı ve İyileştirmesi +[StateArg1]%. (Geçici)"
@@ -11027,7 +11453,7 @@ local Text_State = readonly({
     Text = "Durum@Seviye2_3Savaş3Balon1"
   },
   State_3388_Desc = {
-    Text = "Oynandığında, etkileri çözümlendikten sonra [StateArg1] <PowerIconKeywords:STR> kazan."
+    Text = "Oynandığında, etkileri çözümlendikten sonra [StateArg1] STR kazan."
   },
   State_3388_Name = {
     Text = "<Rune_14:Güç>"
@@ -11036,7 +11462,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_3389_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_3390_Desc = {
     Text = "Savaşın başında, tüm düşmanlara 1 tur boyunca Zayıflık ve Savunmasız yüklenir."
@@ -11047,7 +11473,7 @@ local Text_State = readonly({
   State_3393_Desc = {
     Text = "Tur başında, Embriyo Füzyonu +%30. Tüm Yutma etkilerin sınırsız Yutma hâline gelir."
   },
-  State_3394_Name = {
+  State_3394_Desc = {
     Text = "Çekme Destesi’ne 1 <DerivativeCardKeywords_4:\"Insight\"> ekle"
   },
   State_3395_Desc = {
@@ -11063,7 +11489,7 @@ local Text_State = readonly({
     Text = "Elit ve Boss düşmanların maksimum Canı %20 azaltılır."
   },
   State_3401_Desc = {
-    Text = "Oynandığında, etkisi [StateArg1] kez fazladan gerçekleşir ve [StateArg2] Kara Mühür alırsın. (Bu Yakarış ayrıca karta <DepleteIconKeywords:Tüketme> ve <GuyouKeywords:Doğuştan> ekler.)"
+    Text = "Oynandığında, etkisi [StateArg1] kez fazladan gerçekleşir ve [StateArg2] Kara Mühür alırsın. (Bu Yakarış ayrıca karta Tüketme ve Doğuştan ekler.)"
   },
   State_3401_Name = {
     Text = "<Rune_7:Yankı>"
@@ -11081,27 +11507,27 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_3403_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
-  State_3405_Name = {
-    Text = "Tüm düşmanlar geçici olarak [Power:StateArg1] <PowerIconKeywords:Güç> kaybeder ve Karakter Kalkanı kazanımları ile <PowerIconKeywords:Güç>leri 1 tur boyunca %50 azalır."
+  State_3405_Desc = {
+    Text = "Tüm düşmanlar [Exhaustion:StateArg1] <ExhaustionIconKeywords:GÜÇ> değerini 1 tur boyunca geçici olarak kaybeder ve Kalkan ile <ExhaustionIconKeywords:GÜÇ> Üretimi %50 azalır"
   },
-  State_3406_Name = {
-    Text = "[StateArg1] <PowerIconKeywords:KUV> elde et"
+  State_3406_Desc = {
+    Text = "[Power:StateArg1] <PowerIconKeywords:<PowerIconKeywords:KUV>> elde et"
   },
-  State_3407_Name = {
+  State_3407_Desc = {
     Text = "Çekme destesinden 1 kart seç, eline ekle ve Arithmetica Maliyetini 1 azalt."
   },
-  State_3408_Name = {
+  State_3408_Desc = {
     Text = "<Posse:[DescArg1]> Keyflare kazanır. Bu Savaşta, \"Boyun Kesme\" ve \"Bin Serap\"ın Temel Hasarı %10 artar."
   },
-  State_3409_Name = {
+  State_3409_Desc = {
     Text = "Bir Uyandırıcı seç ve ona <Energy:[DescArg1]> Aliemus kazandır."
   },
-  State_3410_Name = {
+  State_3410_Desc = {
     Text = "Bu kartın Kritik Oranı ve Krit. Hasarı %50 artar, Delici Hasar verir."
   },
-  State_3411_Name = {
+  State_3411_Desc = {
     Text = "1 tur boyunca <FragileIconKeywords:Kırılgan>, <WeaknessIconKeywords:Zayıflık>, <VulnerabilityIconKeywords:Savunmasız> durumlarına Bağışıklık kazan. <Block:[Block:StateArg1]> Karakter Kalkanı elde et."
   },
   State_3412_Desc = {
@@ -11114,19 +11540,19 @@ local Text_State = readonly({
     Text = "Her yığın, alınan Hasarı %10 azaltır. Kritik Vuruş aldığında 1 yığın kaybedilir."
   },
   State_3415_Desc = {
-    Text = "Alındığında, 3 Yozlaşmış Orison arasından 1 tane seç. Yozlaşmış Orisonlar daha güçlüdür, ancak oynandıklarında bir kartı tüketirler."
+    Text = "Alındığında 3 Bozulmuş İlahiden 1'ini seç. Bozulmuş İlahiler sıradan İlahilerden daha güçlüdür, ancak kart oynandığında Tükenir."
   },
   State_3415_Name = {
     Text = "Relik Yeşim Baskı"
   },
   State_3415_WeaponDesc = {
-    Text = "Alındığında, 3 Yozlaşmış Orison arasından 1 tane seç. Yozlaşmış Orisonlar daha güçlüdür, ancak oynandıklarında bir kartı tüketirler."
+    Text = "Alındığında 3 Bozulmuş İlahiden 1'ini seç. Bozulmuş İlahiler sıradan İlahilerden daha güçlüdür, ancak kart oynandığında Tükenir."
   },
   State_3416_Desc = {
-    Text = "Takım Özgünlüğü: Savaş başladıktan sonra kullananın SAV'ının <WeaponEffect_Num:[StateArg1]%>'i kadar Karşı Saldırı kazanır. <DeathResistanceIconKeywords:Direnç> tetiklendikten sonra toplam en fazla 2 kat \"Beşik\" kazanır: Tüm müttefiklerin sağladığı Kalkan ve Can iyileşmesi <WeaponEffect_Num:[StateArg2]%> artar, tur sonunda 1 kat kaldırılır; mevcut Diyar \"Caro\" ise <DeathResistanceIconKeywords:Direnç> tetiklendikten sonra Embriyo Füzyonu <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Takım Özgünlüğü: Savaşın başında, kullananın SAV'ının <WeaponEffect_Num:[StateArg1]%>'i kadar Karşı Atak kazan. <DeathResistanceIconKeywords:Direnç> tetiklendikten sonra, toplamda en fazla 2 yığın \"Beşik\" kazan: Tüm müttefiklerin kazandığı Kalkan ve iyileştirdiği Can +<WeaponEffect_Num:[StateArg2]%>, turun sonunda 1 yığın kaldırılır. Mevcut Diyar \"Caro\" ise, <DeathResistanceIconKeywords:Direnç> tetiklendikten sonra, <EmbryoFusionIconKeywords:Embriyo Füzyonu> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_3416_WeaponDesc = {
-    Text = "Savaş başladıktan sonra <WeaponEffect_Num:[Counterattack:DescArg1]> kat Karşı Saldırı kazanır. <DeathResistanceIconKeywords:Direnç> tetiklendikten sonra toplam en fazla 2 kat \"Beşik\" kazanır: Tüm müttefiklerin sağladığı Kalkan ve Can iyileşmesi <WeaponEffect_Num:[StateArg2]%> artar, tur sonunda 1 kat kaldırılır; mevcut Diyar \"Caro\" ise <DeathResistanceIconKeywords:Direnç> tetiklendikten sonra Embriyo Füzyonu <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Savaş başladıktan sonra, <WeaponEffect_Num:[Counterattack:DescArg1]> yığın Karşı Atak kazan. <DeathResistanceIconKeywords:Direnç> tetiklendikten sonra, toplamda en fazla 2 yığın \"Beşik\" kazan: Tüm müttefiklerin sağladığı HP Yenilenmesi bonusu ve Kalkan <WeaponEffect_Num:[StateArg2]%> artar, turun sonunda 1 yığın kaldırılır. Mevcut Diyar \"Caro\" ise, <DeathResistanceIconKeywords:Direnç> tetiklendikten sonra, <EmbryoFusionIconKeywords:Embriyo Füzyonu> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_3418_Desc = {
     Text = "Tur sonundan sonra Geçici GÜÇ kaybet"
@@ -11136,15 +11562,6 @@ local Text_State = readonly({
   },
   State_3419_Desc = {
     Text = "Alındığında Gelişmiş ya da Lanetli Yakarış içeren 3 kart göster, birini seçip Yakarışını atamak için seç."
-  },
-  State_3420_Desc = {
-    Text = "Her eylem Kanama'ya neden olur. İyileştirme, Kanama yığınlarının sayısını yarıya indirebilir."
-  },
-  State_3420_Name = {
-    Text = "Kan Sıçraması"
-  },
-  State_3420_WeaponDesc = {
-    Text = "Her eylem Kanama'ya neden olur. İyileştirme, Kanama yığınlarının sayısını yarıya indirebilir."
   },
   State_3421_Desc = {
     Text = "Tur başında, eline [Arg1] Güç veren bir \"Dikenli Üç Dişli Zıpkın\" ekle. Yücelt’i serbest bıraktıktan sonra, elindeki tüm \"Dikenli Üç Dişli Zıpkın\" ların Gücü [Arg2] artar."
@@ -11172,15 +11589,6 @@ local Text_State = readonly({
   },
   State_3425_WeaponDesc = {
     Text = "HP %50’nin ([StateArg1]) altına düştüğünde, niyet \"Çıkmazda Hayatta Kalma\"ya kayar: Kırılganlık, Zayıflık ve Zehir durumlarını kaldırır, ekibine 99 yığın Zayıflık ve Kırılganlık uygular."
-  },
-  State_3429_Desc = {
-    Text = "Her eylem Kan Akıtma ekler; iyileştirme Kan Akıtma etkisini kaldırır."
-  },
-  State_3429_Name = {
-    Text = "Ağır Yaralanma"
-  },
-  State_3429_WeaponDesc = {
-    Text = "Her eylem Kan Akıtma ekler; iyileştirme Kan Akıtma etkisini kaldırır."
   },
   State_3430_Desc = {
     Text = "Bir Yüceliş serbest bırakıldıktan sonra [Arg1] Sayaç kazan. Bu savaşta 6. kez tetikleniyorsa, Sayaç miktarını ikiye katla."
@@ -11229,13 +11637,13 @@ local Text_State = readonly({
     Text = "Yaldızlı rehber"
   },
   State_3441_Desc = {
-    Text = "Tek sayılı turlarda, elinde kart yoksa 2 kart çek; çift sayılı turlarda, hiç kalmadıysa 2 Arithmetica kazan."
+    Text = "Tek sayılı turlarda, elinde 0 kart varsa 2 kart çek; çift sayılı turlarda, elinde 0 Arithmetica kaldıysa 2 Arithmetica kazan."
   },
   State_3441_Name = {
     Text = "Eski Yapboz"
   },
   State_3441_WeaponDesc = {
-    Text = "Tek sayılı turlarda, elinde kart yoksa 2 kart çek; çift sayılı turlarda, hiç kalmadıysa 2 Arithmetica kazan."
+    Text = "Tek sayılı turlarda, elinde 0 kart varsa 2 kart çek; çift sayılı turlarda, elinde 0 Arithmetica kaldıysa 2 Arithmetica kazan."
   },
   State_3442_Desc = {
     Text = "Alındığında kalıcı olarak [Arg1] Güç kaybedersin. Her Hasar verdiğinde [Arg2] Can iyileşirsin, tur başına en fazla 6 kez."
@@ -11254,20 +11662,6 @@ local Text_State = readonly({
   },
   State_3445_WeaponDesc = {
     Text = "Savunmayı [Layer]% artır."
-  },
-  State_3446_Desc = {
-    Text = "[Fuse]’in 5 yığını kazan. Bir kart oynadığında 1 azalır. 0’a ulaştığında kendini patlatır, Saldırı * 2,5 Hasar verir."
-  },
-  State_3446_Name = {Text = "Bomba"},
-  State_3446_WeaponDesc = {
-    Text = "[Fuse]’in 5 yığını kazan. Bir kart oynadığında 1 azalır. 0’a ulaştığında kendini patlatır, Saldırı * 2,5 Hasar verir."
-  },
-  State_3447_Desc = {
-    Text = "[Fuse]’in 5 yığını kazan. Bir kart oynadığında 1 azalır. 0’a ulaştığında kendini patlatır, Saldırı * 2,5 Hasar verir."
-  },
-  State_3447_Name = {Text = "Bomba"},
-  State_3447_WeaponDesc = {
-    Text = "[Fuse]’in 5 yığını kazan. Bir kart oynadığında 1 azalır. 0’a ulaştığında kendini patlatır, Saldırı * 2,5 Hasar verir."
   },
   State_3448_Desc = {
     Text = "Her turun sonunda, tüm Dokunaçları etkinleştir."
@@ -11295,15 +11689,6 @@ local Text_State = readonly({
   },
   State_3450_WeaponDesc = {
     Text = "Alınan Hasar -%99. Hasar alındıktan sonra 1 yığın kaybedilir."
-  },
-  State_3451_Desc = {
-    Text = "Tüm Uyandıranlar ölüm anında 10 Aliemus kazanır."
-  },
-  State_3451_Name = {
-    Text = "Son Nefesteki Gümüş Pullar"
-  },
-  State_3451_WeaponDesc = {
-    Text = "Tüm Uyandıranlar ölüm anında 10 Aliemus kazanır."
   },
   State_3452_Desc = {
     Text = "Her kart oynadığında [StateArg1] Hasar al ve 1 yığın kaldır. Tur sonunda hâlâ yığın kalmışsa, bir \"Deniz Yaratığı\" yumurtadan çıkar. Her yığın için, AZ %10 artar."
@@ -11408,7 +11793,7 @@ local Text_State = readonly({
     Text = "<WeaknessColour:Zayıflık>"
   },
   State_3469_WeaponDesc = {
-    Text = "Verilen tüm Hasarı [DescArg1]% azalt."
+    Text = "Verilen tüm Hasar [DescArg1]% azalır."
   },
   State_3470_Desc = {
     Text = "Kademeli Taşlaşma Tespiti Uygula"
@@ -11459,13 +11844,13 @@ local Text_State = readonly({
     Text = "Durum@Standart Aksesuar Ahit"
   },
   State_3479_Desc = {
-    Text = "Tüketilen her Kara Mühür için, tüm Uyananlar 1 Aliemus elde eder."
+    Text = "For each consumed Black Sigil, all Awakeners gain 1 Aliemus"
   },
   State_3479_Name = {
     Text = "Kalıntı Ters Çiçek"
   },
   State_3479_WeaponDesc = {
-    Text = "Tüketilen her Kara Mühür için, tüm Uyananlar 1 Aliemus elde eder."
+    Text = "For each consumed Black Sigil, all Awakeners gain 1 Aliemus"
   },
   State_3480_Desc = {
     Text = "Tur sonuna kadar HP 0'a düşmez."
@@ -11484,21 +11869,6 @@ local Text_State = readonly({
   },
   State_3482_Desc = {
     Text = "Savunmasız etkisini %25 artır. Her 3 turda bir tüm düşmanlara 1 yığın Savunmasız ekle."
-  },
-  State_3483_Desc = {
-    Text = "Her eylem Kan Akıtma ekler; iyileştirme Kan Akıtma etkisini kaldırır."
-  },
-  State_3483_Name = {
-    Text = "Ağır Yaralanma"
-  },
-  State_3483_WeaponDesc = {
-    Text = "Her eylem Kan Akıtma ekler; iyileştirme Kan Akıtma etkisini kaldırır."
-  },
-  State_3484_Desc = {
-    Text = "Gerçek Hasar verdikten sonra Güç kazan."
-  },
-  State_3484_Name = {
-    Text = "\"Kaotik Kişilik\""
   },
   State_3485_Desc = {
     Text = "Durum@Fener Töreni Aktif"
@@ -11529,19 +11899,6 @@ local Text_State = readonly({
   },
   State_3490_Name = {
     Text = "Tekrar Parazitlenme"
-  },
-  State_3492_Desc = {
-    Text = "Her çift numaralı turda ekibin Gücünü [Layer] azaltır."
-  },
-  State_3492_Name = {Text = "Boşalt"},
-  State_3495_Desc = {
-    Text = "Her eylem [Layer] Kanama uygular."
-  },
-  State_3495_Name = {
-    Text = "Ağır Yaralanma"
-  },
-  State_3495_WeaponDesc = {
-    Text = "Her eylem [Layer] Kanama ekler; iyileştirme Kanama Etkisi’ni kaldırabilir."
   },
   State_34964_Desc = {
     Text = "Tur başında, <PainWord:Endure>’dan Maksimum CP’nin %10’unu kazan."
@@ -11610,7 +11967,7 @@ local Text_State = readonly({
     Text = "Durum@Prototip Şans Kılıcı"
   },
   State_35120_Desc = {
-    Text = "Alınan her Aktif Hasar örneği için saldırgana [StateArg1] <plural value=\"[Poison:StateArg1]\" singular=\"yığın\" plural=\"yığın\"> Zehir uygula; [Layer] <plural value=\"[Layer]\" singular=\"tur\" plural=\"tur\"> sürer."
+    Text = "Alınan her Aktif Hasar örneği için saldırgana [StateArg1] <plural value=\"[StateArg1]\" singular=\"yığın\" plural=\"yığın\"> Zehir uygula; [Layer] <plural value=\"[Layer]\" singular=\"tur\" plural=\"tur\"> sürer."
   },
   State_35120_Name = {
     Text = "Balçık Üzerinde Ölümsüz Çiçek"
@@ -11634,7 +11991,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_3515_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_35161_Name = {
     Text = "Krono Sarkaç \"Hücum\""
@@ -11673,10 +12030,10 @@ local Text_State = readonly({
     Text = "Kuşananın Kalkan Üretimi ve Zehri <WeaponEffect_Num:[StateArg1]%> artar. Ölüm Direnci tetiklendiğinde, tüm Uyananlar <WeaponEffect_Num:[StateArg2]%> Geçici Kritik Oranı ve Krit. Hasar elde eder."
   },
   State_3523_Desc = {
-    Text = "Oynandığında, tüm düşmanlara [StateArg1] tur boyunca <WeaknessIconKeywords:Zayıflık> uygula."
+    Text = "Oynandığında, tüm düşmanlara [StateArg1] tur boyunca Zayıflık uygula."
   },
   State_3523_Name = {
-    Text = "<Rune_2_High:Gel. Zayıflık>"
+    Text = "<Rune_1_High:Gel. Zayıflık>"
   },
   State_3524_Desc = {
     Text = "Alınan Hasar [Layer] artar."
@@ -11686,15 +12043,6 @@ local Text_State = readonly({
   },
   State_3524_WeaponDesc = {
     Text = "Alınan Hasar [Layer] artar."
-  },
-  State_3525_Desc = {
-    Text = "Takımım her kart oynadığında, [Bind]’dan 2 yığın uygula."
-  },
-  State_3525_Name = {
-    Text = "\"Doğu Bölgesi Özel\""
-  },
-  State_3525_WeaponDesc = {
-    Text = "Takımım her kart oynadığında, [Bind]’dan 2 yığın uygula."
   },
   State_35264_Desc = {
     Text = "Bu tur, oynanan her kart için \"Büyü Ustası\" 1 yığın Fantazma kazanır."
@@ -11759,17 +12107,17 @@ local Text_State = readonly({
   State_3535_WeaponDesc = {
     Text = "Kart Arithmetica Maliyeti [Layer] artar."
   },
-  State_3536_Name = {
+  State_3536_Desc = {
     Text = "Reis savaşlarında en fazla 3 kez kullanılabilir."
   },
   State_3537_Desc = {
-    Text = "“Masum Dönüş Hediyesi” elde edildiğinde bir Yakarış kazan."
+    Text = "\"Masum Bir Teşekkür\" elde edildiğinde bir Mühür kazan."
   },
   State_3537_Name = {
     Text = "Durum@Bölüm1_Rezonans4"
   },
   State_3537_WeaponDesc = {
-    Text = "“Masum Dönüş Hediyesi” elde edildiğinde bir Yakarış kazan."
+    Text = "\"Masum Bir Teşekkür\" elde edildiğinde bir Mühür kazan."
   },
   State_3538_Desc = {
     Text = "\"Masum Dönüş Hediyesi\" daha fazla Aliemus üretir"
@@ -11815,24 +12163,6 @@ local Text_State = readonly({
   },
   State_3545_WeaponDesc = {
     Text = "Oynanan her kart için [StateArg1]% Ölüm Direnci kazan. Ölüm Direnci kazandığında [StateArg2] HP iyileştir."
-  },
-  State_3546_Desc = {
-    Text = "Takımım her kart oynadığında, [Bind] üzerine [Layer] yığın uygula."
-  },
-  State_3546_Name = {
-    Text = "\"Doğu Bölgesi Özel\""
-  },
-  State_3546_WeaponDesc = {
-    Text = "Takımım her kart oynadığında, [Bind] üzerine [Layer] yığın uygula."
-  },
-  State_3547_Desc = {
-    Text = "Takımım her kart oynadığında, [Bind] üzerine [Layer] yığın uygula."
-  },
-  State_3547_Name = {
-    Text = "\"Doğu Bölgesi Özel\""
-  },
-  State_3547_WeaponDesc = {
-    Text = "Takımım her kart oynadığında, [Bind] üzerine [Layer] yığın uygula."
   },
   State_3548_Desc = {
     Text = "Çekildiğinde, kendine 1 tur boyunca Zayıflık uygula. Kullanıldığında, tüm düşmanlara 1 tur boyunca Zayıflık uygula. Satılamaz."
@@ -11904,12 +12234,6 @@ local Text_State = readonly({
   State_3561_Name = {
     Text = "Durum@Hayalet Gümüş Anahtar: Biçme Karşı Saldırısı"
   },
-  State_3562_Desc = {
-    Text = "Ölümünden sonra, diğer müttefiklerin Gücü [Layer] artar."
-  },
-  State_3562_Name = {
-    Text = "Ölüm Fısıltısı"
-  },
   State_35635_Name = {
     Text = "Durum@Uyandırıcı Casiah Telekinezi Aktivasyon İzni"
   },
@@ -11936,19 +12260,19 @@ local Text_State = readonly({
     Text = "Çekme Azaltma"
   },
   State_3564_Desc = {
-    Text = "Oynandığında, önce [StateArg1] Geçici <PowerIconKeywords:STR> kazan, ardından kartın etkilerini çözümlendir. (Hasar etkileri bu STR’den fayda sağlar.)"
+    Text = "Oynandığında, önce [StateArg1] Geçici STR kazan, ardından kartın etkilerini çözümlendir. (Hasar etkileri bu STR’den fayda sağlar.)"
   },
   State_3564_Name = {
     Text = "<Rune_15_High:Gelişmiş Patlama>"
   },
   State_3565_Desc = {
-    Text = "Heykeltıraş kalkan uyguladığında, [StateArg1] Dokunaç HASARI artar."
+    Text = "When the Sculptor generates Shield, Tentacle DMG +[StateArg1]."
   },
   State_3565_Name = {
     Text = "Kendinden Geçiş Diyarı"
   },
   State_3565_WeaponDesc = {
-    Text = "Heykeltıraş kalkan uyguladığında, [StateArg1] Dokunaç HASARI artar."
+    Text = "When the Sculptor generates Shield, Tentacle DMG +[StateArg1]."
   },
   State_3566_Desc = {
     Text = "Tur başında 3 Geçici GÜÇ kazan. [Exalt] bu Geçici GÜÇ’ü ikiye katlar, en fazla 2 yığına kadar."
@@ -11966,13 +12290,13 @@ local Text_State = readonly({
     Text = "Ekibin Yücelişi serbest bıraktıktan sonra, o tur için Güç kaybederiz. Tur başına bir kez."
   },
   State_35684_Name = {
-    Text = "Korku Çılgınlığı"
+    Text = "Fear of Exalts"
   },
   State_35685_Desc = {
     Text = "Köken’in Varışı sırasında, düşmanların Geçici GÜÇ’ünü azalt."
   },
   State_35685_Name = {
-    Text = "Korku Çılgınlığı"
+    Text = "Fear of Exalts"
   },
   State_3568_Desc = {
     Text = "Ramona hasar verdiğinde, [StateArg1] Arithmetica elde eder."
@@ -11983,18 +12307,11 @@ local Text_State = readonly({
   State_3568_WeaponDesc = {
     Text = "Ramona hasar verdiğinde, [StateArg1] Arithmetica elde eder."
   },
-  State_3570_Name = {
+  State_3570_Desc = {
     Text = "Sonraki turun başında +2 kart çek"
   },
   State_3571_Name = {
     Text = "Zayıflığa geçici bağışıklık"
-  },
-  State_3572_Desc = {
-    Text = "Çağrılan Canavarların Hasarı ikiye katlanır."
-  },
-  State_3572_Name = {Text = "Komutan"},
-  State_3572_WeaponDesc = {
-    Text = "Çağrılan Canavarların Hasarı ikiye katlanır."
   },
   State_3573_Desc = {
     Text = "Her tur alınan ilk Hasar, beşle çarpılır."
@@ -12006,16 +12323,16 @@ local Text_State = readonly({
   State_3574_Desc = {
     Text = "Aynı Uyandırıcıya ait kartları art arda oynadığında, o Uyandırıcı 10 Aliemus kazanır."
   },
-  State_35768_Name = {
+  State_35768_Desc = {
     Text = "300 Keyflare Kazan"
   },
-  State_35769_Name = {
+  State_35769_Desc = {
     Text = "1 Arithmetica elde et."
   },
-  State_35770_Name = {
+  State_35770_Desc = {
     Text = "Kendindeki <IntoxicationIconKeywords:Zehir>, Mühürlü ve <SlowIconKeywords:Durgunluk> durumlarını dağıt"
   },
-  State_35771_Name = {
+  State_35771_Desc = {
     Text = "Maksimum Canın [DescArg1]%’üne (<Block:[DescArg2]>) eşit Karakter Kalkanı kazan."
   },
   State_35772_Name = {
@@ -12126,9 +12443,6 @@ local Text_State = readonly({
   State_3593_WeaponDesc = {
     Text = "Taşıyıcının verdiği <IntoxicationIconKeywords:Zehir> etkisi <WeaponEffect_Num:[StateArg1]%> artar. \"Darbe\", hedef düşmana <WeaponEffect_Num:[Poison:DescArg1]> yığın <IntoxicationIconKeywords:Zehir> uygular. Bu etki tur başına en fazla 3 kez tetiklenebilir."
   },
-  State_3596_Name = {
-    Text = "Kalıntı Gümüş"
-  },
   State_35970_Desc = {
     Text = "Öldükten sonra, takımına 1 tur boyunca <VulnerabilityIconKeywords:Savunmasız> uygular."
   },
@@ -12141,12 +12455,6 @@ local Text_State = readonly({
   State_35971_Name = {
     Text = "Yumurta Kabuğu"
   },
-  State_3597_Name = {
-    Text = "Kalıntı Gümüş"
-  },
-  State_3598_Name = {
-    Text = "Kalıntı Gümüş"
-  },
   State_3599_Desc = {
     Text = "Gerçek Arithmetica Maliyeti 4 veya daha fazla olan bir kart oynadığında, elindeki diğer kartların Arithmetica Maliyeti 1 azalır."
   },
@@ -12154,9 +12462,6 @@ local Text_State = readonly({
     Text = "Öldüğünde, yerinde bir \"Uykunun Çocuğu\" ortaya çıkar."
   },
   State_36006_Name = {Text = "Tecessüd"},
-  State_3600_Name = {
-    Text = "Kalıntı Gümüş"
-  },
   State_36013_Desc = {
     Text = "Bu durum aynı zamanda <SacrificeKeyWord:Kurban> olarak sayılır, bir sonraki turun başında <SacrificeKeyWord:Kurban> durumundan [Layer] yığın kazanır."
   },
@@ -12177,14 +12482,14 @@ local Text_State = readonly({
   },
   State_36022_Name = {Text = "Ziyaret"},
   State_36023_Desc = {
-    Text = "Öldüğünde, eğer başka müttefikler varsa, bir “Suyun Çocuğu” ortaya çıkar."
+    Text = "Öldüğünde, eğer başka müttefikler varsa, bir \"Suyun Çocuğu\" ortaya çıkar."
   },
   State_36023_Name = {Text = "Tecessüd"},
   State_36024_Desc = {
     Text = "Öldüğünde, eğer başka müttefikler varsa bir \"Uykunun Çocuğu\" ortaya çıkar."
   },
   State_36024_Name = {Text = "Tecessüd"},
-  State_3603_Name = {
+  State_3603_Desc = {
     Text = "Reis Savaşlarında iki kez kullanılabilir ve ilk kullanımdan sonra ele geri döner."
   },
   State_3604_Desc = {
@@ -12205,11 +12510,11 @@ local Text_State = readonly({
   State_3607_WeaponDesc = {
     Text = "Canlandırma oynandıktan sonra, Uyandıran bu savaşta özel bir yetenek güçlendirmesi kazanır. Ancak Canlandırma’yı birden fazla kez oynamak etkiyi yığmaz."
   },
-  State_3608_Name = {
+  State_3608_Desc = {
     Text = "Tüm müttefikler [StateArg1] Aliemus kazanır."
   },
   State_36092_Desc = {
-    Text = "Öldüğünde, sahnede başka müttefikler varsa, yerine bir “Suyun Çocuğu” doğar."
+    Text = "Öldüğünde, sahnede başka müttefikler varsa, yerine bir \"Suyun Çocuğu\" doğar."
   },
   State_36092_Name = {Text = "Tecessüd"},
   State_36093_Desc = {
@@ -12224,7 +12529,7 @@ local Text_State = readonly({
   State_36094_Name = {
     Text = "Ruh Duyusu Konağı"
   },
-  State_3609_Name = {
+  State_3609_Desc = {
     Text = "Reis Savaşı’nda iki kez kullanılabilir ve ilk kullanımdan sonra ele geri döner, turun geri kalanında Arithmetica Maliyeti 1 azalır"
   },
   State_36111_Desc = {
@@ -12257,8 +12562,8 @@ local Text_State = readonly({
   State_3612_WeaponDesc = {
     Text = "Durum@Prolog Canavar Pasif 13"
   },
-  State_36136_Name = {
-    Text = "Elde tutulurken, oynanan her diğer kart için [StateArg1] <FixedDamage:Saf Hasar> al."
+  State_36136_Desc = {
+    Text = "Eldeyken, oynanan diğer her kart için [StateArg1] <FixedDamage:Saf Hasar> al"
   },
   State_3613_Desc = {
     Text = "Durum@Prolog Canavar Pasif 10"
@@ -12302,10 +12607,10 @@ local Text_State = readonly({
   State_3616_WeaponDesc = {
     Text = "Durum@Prolog Canavar Pasif 14"
   },
-  State_36173_Name = {
+  State_36173_Desc = {
     Text = "Reis Savaşlarında [DescArg1] kez kullanılabilir."
   },
-  State_36174_Name = {
+  State_36174_Desc = {
     Text = "([Layer] kez kaldı)"
   },
   State_3617_Desc = {
@@ -12317,15 +12622,8 @@ local Text_State = readonly({
   State_3617_WeaponDesc = {
     Text = "Durum@Prolog Canavar Pasif 15"
   },
-  State_36182_Name = {
+  State_36182_Desc = {
     Text = "Maksimum HP'nin [DescArg1]%’üne (<Block:[DescArg2]>) eşit bir Kalkan kazan ve aynı miktarda HP yenile; Kalkan, kaybedilen HP ile birlikte artar."
-  },
-  State_3618_Desc = {
-    Text = "Gerçek Hasar aldığında bir kalkan kazan."
-  },
-  State_3618_Name = {Text = "Tampon"},
-  State_3618_WeaponDesc = {
-    Text = "Gerçek Hasar aldığında bir kalkan kazan."
   },
   State_36196_Desc = {
     Text = "Lotan’ın \"Darbe\" Hasarı %30 artar."
@@ -12382,10 +12680,10 @@ local Text_State = readonly({
   State_3628_Name = {
     Text = "Durum@Oynandıktan Sonra Savunma Kırma"
   },
-  State_3629_Name = {
+  State_3629_Desc = {
     Text = "2 kart çek."
   },
-  State_3630_Name = {
+  State_3630_Desc = {
     Text = "Tüm düşmanlara 2 yığın <VulnerabilityIconKeywords:Savunmasız> uygula"
   },
   State_36315_Desc = {
@@ -12394,10 +12692,10 @@ local Text_State = readonly({
   State_36315_Name = {
     Text = "Lütuflanmış"
   },
-  State_3631_Name = {
+  State_3631_Desc = {
     Text = "2 Arithmetica elde et."
   },
-  State_3632_Name = {
+  State_3632_Desc = {
     Text = "<Energy:[DescArg1]> Aliemus kazan"
   },
   State_36332_Desc = {
@@ -12412,7 +12710,7 @@ local Text_State = readonly({
   State_36334_Name = {
     Text = "Lemuria'nın Çağrısı"
   },
-  State_3633_Name = {
+  State_3633_Desc = {
     Text = "Tüm düşmanlara 2 yığın <WeaknessIconKeywords:Zayıflık> uygula"
   },
   State_36346_Desc = {
@@ -12421,10 +12719,10 @@ local Text_State = readonly({
   State_36346_Name = {
     Text = "Doğuş Sporu"
   },
-  State_3634_Name = {
+  State_3634_Desc = {
     Text = "Çekme Destene 2 <DerivativeCardKeywords_4:\"Insight\"> ekle."
   },
-  State_3635_Name = {
+  State_3635_Desc = {
     Text = "Diğer Uyananlar <Energy:[DescArg1]> Aliemus kazanır"
   },
   State_36360_Desc = {
@@ -12542,7 +12840,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_3656_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_3658_Desc = {
     Text = "Elindeki son kartı oynadığında 2 kart çek. Bu etki tur başına en fazla 2 kez tetiklenebilir."
@@ -12655,14 +12953,7 @@ local Text_State = readonly({
   State_3673_Name = {
     Text = "Kara Yıldız Közü Kalıntısı"
   },
-  State_3674_Desc = {
-    Text = "Tur sonunda tüm Uyananların Aliemus'u 10 azalır."
-  },
-  State_3674_Name = {Text = "Unutuş"},
-  State_3674_WeaponDesc = {
-    Text = "Tur sonunda tüm Uyananların Aliemus'u 10 azalır."
-  },
-  State_3675_Name = {
+  State_3675_Desc = {
     Text = "Atılan Kart Sayısı + 1 × Kart Çek"
   },
   State_3676_Desc = {
@@ -12682,7 +12973,7 @@ local Text_State = readonly({
     Text = "Savunmayı [Layer]% artır."
   },
   State_36781_Desc = {
-    Text = "Güç azaldığında, yalnızca Güç yığınlarının %50’si azaltılır."
+    Text = "Alınan GÜÇ Azaltma %50 azalır."
   },
   State_36781_Name = {
     Text = "Arzuyu Cisimleştirme İradesi"
@@ -12703,22 +12994,13 @@ local Text_State = readonly({
     Text = "Her isabet için [Arg1] birikim Zehir uygula. Bu savaş sırasında 25 kez tetiklenirse, derhal tüm düşmanlara Zehir uygula."
   },
   State_3681_Desc = {
-    Text = "Engellenmemiş hasar verirken, 2 rastgele \"Komut Kartı\" üzerine [DescArg1] yığın <BrokenCard:Sabotaj> bırakır."
+    Text = "Engellenmemiş Hasar verirken, rastgele 2 \"Komut Kartı\" üzerine [DescArg1] yığın <BrokenCard:Sabotaj> bırak."
   },
   State_3681_Name = {
     Text = "Jenkin Uyan!"
   },
   State_3681_WeaponDesc = {
     Text = "Bir sonraki turun başında, önceki turda kaybedilen HP miktarı kadar Karakter Kalkanı kazan."
-  },
-  State_3682_Desc = {
-    Text = "Kaybedilen her %10 HP için, tüm Uyananlar 10 Aliemus kazanır ve ölümünde Dokunaç Hasarı artar."
-  },
-  State_3682_Name = {
-    Text = "Gömülü Gümüş"
-  },
-  State_3682_WeaponDesc = {
-    Text = "Kaybedilen her %10 HP için, tüm Uyananlar 10 Aliemus kazanır ve ölümünde Dokunaç Hasarı artar."
   },
   State_3683_Desc = {
     Text = "Takıma Özel: Kuşananın Komut Kartı’nın neden olduğu İyileştirme <WeaponEffect_Num:[StateArg2]%> artar. Kuşanan \"Exalt\"ı serbest bırakmadan önce, diğer Uyanış sahipleri <WeaponEffect_Num:[StateArg1]> Aliemus kazanır. Ekibin durumu <VulnerabilityIconKeywords:Savunmasız> ise Etki ikiye katlanır."
@@ -12734,15 +13016,6 @@ local Text_State = readonly({
   },
   State_3684_WeaponDesc = {
     Text = "Alınan her 1 Hasar için 1 yığın kaybeder. Yığınlar 0'a ulaştığında Savunma moduna geçer."
-  },
-  State_3685_Desc = {
-    Text = "Çekildiğinde 1 Arithmetica kaybet ve 1 kart çek."
-  },
-  State_3685_Name = {
-    Text = "Şaşkınlık"
-  },
-  State_3685_WeaponDesc = {
-    Text = "Çekildiğinde 1 Arithmetica kaybet ve 1 kart çek."
   },
   State_3686_Desc = {
     Text = "Çekildiğinde 1 Arithmetica kaybet ve 1 kart çek."
@@ -12770,13 +13043,13 @@ local Text_State = readonly({
     Text = "Tur başında, Diyar Ustalığı’nı 30 artır. Zayıflatma etkisi altında değilken, Diyar Ustalığı 100 artar."
   },
   State_3692_Desc = {
-    Text = "Bin biçimli esrarengiz kartlar. En çok muhtaç olduğun olanı seç!"
+    Text = "Binbir biçimli esrarengiz kartlar. En çok ihtiyaç duyduğunu seç!"
   },
   State_3692_Name = {
     Text = "<CardKeyWord:Bin Serap>"
   },
   State_3692_WeaponDesc = {
-    Text = "Bin biçimli esrarengiz kartlar. En çok muhtaç olduğun olanı seç!"
+    Text = "Binbir biçimli esrarengiz kartlar. En çok ihtiyaç duyduğunu seç!"
   },
   State_3693_Desc = {
     Text = "Kritik Oranı %25 artar. HP yeniledikten sonra, iyileştirenin Kritik Oranına eşit bir olasılıkla HP'yi bir kez daha yenileme şansı vardır."
@@ -12798,9 +13071,6 @@ local Text_State = readonly({
   },
   State_3698_Name = {
     Text = "<Rune_13:Bükülme>"
-  },
-  State_3699_Name = {
-    Text = "Kalıntı Gümüş"
   },
   State_3700_Desc = {
     Text = "Saldırıyı [Layer]% artır."
@@ -12830,19 +13100,19 @@ local Text_State = readonly({
     Text = "Aequor Aydınlanma 3"
   },
   State_3707_Desc = {
-    Text = "Savaşın başında, bu karttan [StateArg1] kopya Çekme Desteğine karıştırıldı. (Bu Yakarış kartlara <RetainIconKeywords:Sakla> ekler.)"
+    Text = "Savaşın başında, bu karttan [StateArg1] kopya Çekme Desteğine karıştırıldı. (Bu Yakarış kartlara Sakla ekler.)"
   },
   State_3707_Name = {
     Text = "<Rune_8:Ayna>"
   },
   State_3708_Desc = {
-    Text = "Çift sayılı turların sonunda, bir sonraki turun başında kalan her kart için 1 Arithmetica kazan."
+    Text = "Çift sayılı turların sonunda, bir sonraki turun başında elde kalan her kart için 1 Arithmetica kazan."
   },
   State_3708_Name = {
     Text = "Kadim Bilgelerin Kayıp Bölümü Kalıntısı 2"
   },
   State_3708_WeaponDesc = {
-    Text = "Çift sayılı turların sonunda, bir sonraki turun başında kalan her kart için 1 Arithmetica kazan."
+    Text = "Çift sayılı turların sonunda, bir sonraki turun başında elde kalan her kart için 1 Arithmetica kazan."
   },
   State_3709_Desc = {
     Text = "Tek sayılı turların sonunda, kalan her Arithmetica, bir sonraki turun başında fazladan 1 kart çekmeni sağlar."
@@ -12853,15 +13123,6 @@ local Text_State = readonly({
   State_3709_WeaponDesc = {
     Text = "Tek sayılı turların sonunda, kalan her Arithmetica, bir sonraki turun başında fazladan 1 kart çekmeni sağlar."
   },
-  State_3711_Desc = {
-    Text = "Her eylem [Layer] Kan Akıtma uygular."
-  },
-  State_3711_Name = {
-    Text = "Kan Sıçraması"
-  },
-  State_3711_WeaponDesc = {
-    Text = "Her eylem [Layer] Kanama uygular; İyileştirme, Kanama yığınlarını yarıya indirir."
-  },
   State_3712_Desc = {
     Text = "Kart oynandıktan sonra Tüketilir. Komut Kartları 1 tur boyunca 3x Hasar ve savunma sağlar."
   },
@@ -12869,7 +13130,7 @@ local Text_State = readonly({
     Text = "Çözündür"
   },
   State_3714_Desc = {
-    Text = "Oynandığında, <Block:[StateArg1]> Karakter Kalkanı kazan."
+    Text = "Oynandığında, [StateArg1] Karakter Kalkanı kazan."
   },
   State_3714_Name = {
     Text = "<Rune_6:Siper>"
@@ -12902,15 +13163,6 @@ local Text_State = readonly({
   State_3721_WeaponDesc = {
     Text = "Oynandıktan sonra, kart Atılmış Kart Destesi’ne gitmez ve bu Savaşta tekrar kullanılamaz."
   },
-  State_3722_Desc = {
-    Text = "Hasar verirken Dokunaç Hasarını geçici olarak [StateArg1] artır, 5 kata kadar birikir. Tam yığına ulaşıldığında 1 Dokunaç üret."
-  },
-  State_3722_Name = {
-    Text = "Hierofant Asası Kalıntısı"
-  },
-  State_3722_WeaponDesc = {
-    Text = "Hasar verirken Dokunaç Hasarını geçici olarak [StateArg1] artır, 5 kata kadar birikir. Tam yığına ulaşıldığında 1 Dokunaç üret."
-  },
   State_3723_Name = {
     Text = "Kara Ayna Kalıntısı"
   },
@@ -12921,13 +13173,13 @@ local Text_State = readonly({
     Text = "Çarpık Leş Âlemi"
   },
   State_3728_Desc = {
-    Text = "Savaşın başında bir [Strike] kartı kazan."
+    Text = "Savaşın başında bir [Strike] elde et."
   },
   State_3728_Name = {
     Text = "Balina Sıçrayışı Aydınlanma 1"
   },
   State_3728_WeaponDesc = {
-    Text = "Savaşın başında bir [Strike] kartı kazan."
+    Text = "Savaşın başında bir [Strike] elde et."
   },
   State_3730_Desc = {
     Text = "Durum@Tatlılık İblisi Bal Rengi Trajedi"
@@ -12953,8 +13205,8 @@ local Text_State = readonly({
   State_3733_Desc = {
     Text = "Tek sayılı turların sonunda, kalan Arithmetica bir sonraki tur için fazladan çekilişlere dönüştürülür; çift sayılı turların sonunda, kalan kartlar bir sonraki tur için fazladan Arithmetica’ya dönüştürülür."
   },
-  State_3735_Name = {
-    Text = "Takımındaki \"Zehir\" yığınlarının sayısı yarıya indirilir."
+  State_3735_Desc = {
+    Text = "Takımındaki Zehir yığınları -%50"
   },
   State_3738_Desc = {
     Text = "Tur sonunda, Embriyo Füzyonu +%15. Elde bir \"Embriyo\" varsa, [Arg1] HP yenile."
@@ -12975,7 +13227,7 @@ local Text_State = readonly({
     Text = "3. turun başında, eline şu karttan 1 ekle: \"Geçmişin Yankıları—Tüm kartları at, mevcut HP ve Kalkanı bir önceki turun sonundaki hâline sıfırla. Elde Tut, Tüket.\""
   },
   State_3742_Desc = {
-    Text = "Oynandığında, tüm düşmanlara [StateArg1] tur boyunca <VulnerabilityIconKeywords:Savunmasız> uygula."
+    Text = "Oynandığında, tüm düşmanlara [StateArg1] tur boyunca Savunmasız uygula."
   },
   State_3742_Name = {
     Text = "<Rune_1:Savunmasız>"
@@ -12989,19 +13241,19 @@ local Text_State = readonly({
   State_3744_Name = {
     Text = "Kalıntı Memphis Ritüel Yansıma Sayacı"
   },
-  State_3747_Name = {
+  State_3747_Desc = {
     Text = "Çekme Desteğinden 1 kart seç ve eline ekle."
   },
-  State_3748_Name = {
+  State_3748_Desc = {
     Text = "Kritik Oranı [DescArg1]% ve Krit. Hasarı [DescArg2]% artır"
   },
-  State_3750_Name = {
+  State_3750_Desc = {
     Text = "Geçici Kritik Oranı +[DescArg1]%. Bu Savaşta, \"Skull Reaver\" ve \"Bin Serap\"ın Temel Hasarı %5 artar."
   },
-  State_3751_Name = {
-    Text = "[StateArg1] <PowerIconKeywords:KUV> elde et"
+  State_3751_Desc = {
+    Text = "[Power:StateArg1] <PowerIconKeywords:<PowerIconKeywords:KUV>> elde et"
   },
-  State_3752_Name = {
+  State_3752_Desc = {
     Text = "<Posse:[DescArg1]> Keyflare kazan. <Block:[Block:StateArg1]> Kalkan kazan."
   },
   State_3753_Desc = {
@@ -13023,13 +13275,13 @@ local Text_State = readonly({
     Text = "Kuşananın Kalkan Üretimi <WeaponEffect_Num:[StateArg1]%> artar ve HP Yenilenmesi <WeaponEffect_Num:[StateArg1]%> artar. Tek sayılı turların sonunda, kuşananın Krit. Oranı +<WeaponEffect_Num:[StateArg2]%> olur ve <WeaponEffect_Num:[StateArg3]> Aliemus elde eder; çift sayılı turların sonunda, kuşananın Krit. Hasarı <WeaponEffect_Num:[StateArg2]%> artar ve <WeaponEffect_Num:[StateArg4]> Keyflare elde eder. Mevcut âlem \"Caro\" ise, Kızıl Ocağın sınırı <WeaponEffect_Num:[StateArg5]%> artar."
   },
   State_3757_Desc = {
-    Text = "Takımınız, oynanan her kart için [StateArg1] Yığın Kalkan kazanır. 1 tur sürer."
+    Text = "Takımımız her kart oynadığında, [StateArg1] <plural value=\"[StateArg1]\" singular=\"yığın\" plural=\"yığın\"> Kalkan kazanır. 1 tur boyunca geçerlidir."
   },
   State_3757_Name = {
     Text = "Uçuşan Tüyler"
   },
   State_3757_WeaponDesc = {
-    Text = "Takımınız, oynanan her kart için [StateArg1] Yığın Kalkan kazanır. 1 tur sürer."
+    Text = "Takımımız her kart oynadığında, [StateArg1] <plural value=\"[StateArg1]\" singular=\"yığın\" plural=\"yığın\"> Kalkan kazanır. 1 tur boyunca geçerlidir."
   },
   State_3759_Name = {Text = "Meka 1"},
   State_3760_Desc = {
@@ -13067,12 +13319,12 @@ local Text_State = readonly({
     Text = "Tur başında, rastgele bir düşmana [Arg1] Hasar ver. Bu savaşta \"Darbe\"yi 7 kez oynadıktan sonra, verilen Hasar [Arg2] olarak değişir."
   },
   State_3767_Name = {
-    Text = "Eski Yapboz"
+    Text = "Antika bulmaca"
   },
   State_3768_Desc = {
     Text = "Alınan Aktif Hasar kesin olarak kritik vurur ve tur sonunda kaldırılır."
   },
-  State_3768_Name = {Text = "Gedik"},
+  State_3768_Name = {Text = "(Gedik)"},
   State_3768_WeaponDesc = {
     Text = "Alınan Aktif Hasar kesin olarak kritik vurur ve tur sonunda kaldırılır."
   },
@@ -13098,7 +13350,7 @@ local Text_State = readonly({
     Text = "Tur başında Hasar al."
   },
   State_3774_Desc = {
-    Text = "Exaslt serbest bırakıldığında [Arg1] Zehir uygulayabilen 1 \"Toksik Enfüzyon\" kazan. Tur sonunda, eldeki her 3 \"Toksik Enfüzyon\" kartı için, Zehri tetikleyen 1 \"Toksik Nöbet\" sentezle."
+    Text = "Taşkınlık kullanıldığında [Arg1] Zehir uygulayabilen 1 \"Toksik Enfüzyon\" kazan. Sıra sonunda eldeki her 3 \"Toksik Enfüzyon\" kartı için Zehir tetikleyen 1 \"Toksik Nöbet\" sentezle."
   },
   State_3776_Desc = {
     Text = "Her Aktif Hasar aldığında bir \"Uyanıklık\" yığını kazan. \"Uyanıklık\" 3 yığına ulaştığında geri çekil."
@@ -13110,13 +13362,13 @@ local Text_State = readonly({
     Text = "Her Aktif Hasar aldığında bir \"Uyanıklık\" yığını kazan. \"Uyanıklık\" 3 yığına ulaştığında geri çekil."
   },
   State_3777_Desc = {
-    Text = "Oynandığında, bu Uyanan’ın Aliemus’unu <Energy:[StateArg1]> artır."
+    Text = "Oynandığında, bu Uyanan’ın Aliemus’unu [StateArg1] artır."
   },
   State_3777_Name = {
     Text = "<Rune_5_High:Gelişmiş Çılgınlık>"
   },
   State_3777_WeaponDesc = {
-    Text = "Oynandığında, bu Uyanan’ın Aliemus’unu <Energy:[StateArg1]> artır."
+    Text = "Oynandığında, bu Uyanan’ın Aliemus’unu [StateArg1] artır."
   },
   State_3778_Desc = {
     Text = "Zayıflatma etkisi altındaki düşmanlara %25 daha fazla Hasar ver ve onları öldürdüğünde 20 Aliemus kazan."
@@ -13129,15 +13381,6 @@ local Text_State = readonly({
   },
   State_3779_WeaponDesc = {
     Text = "Dokunaç Sınırı'nı 2 azalt. Her turun sonunda, tüm Dokunaçlar fazladan bir saldırı yapar."
-  },
-  State_3781_Desc = {
-    Text = "Tur başında, destedeki en üstteki 2 karta \"Durağanlık Laneti\" uygula."
-  },
-  State_3781_Name = {
-    Text = "\"Uçurumun Lanetli Gözü\""
-  },
-  State_3781_WeaponDesc = {
-    Text = "Tur başında, destedeki en üstteki 2 karta \"Durağanlık Laneti\" uygula."
   },
   State_3782_Desc = {
     Text = "Takıma Özel: Keşif başlangıcında, desteye kuşananın bir \"Savunma\" sını ekle; kuşananın \"Savunma\" sının Kalkanını <WeaponEffect_Num:[StateArg1]%> artır."
@@ -13213,15 +13456,6 @@ local Text_State = readonly({
   },
   State_3794_Name = {
     Text = "Durum@Prototip Uzun Kılıç Kritik Hasar"
-  },
-  State_3796_Desc = {
-    Text = "HP %20 azalır, tüm Uyananlar 10 Aliemus elde eder, ölümünde Dokunaç Hasarı ekler."
-  },
-  State_3796_Name = {
-    Text = "Çökeltilmiş Gümüş Tanecikler"
-  },
-  State_3796_WeaponDesc = {
-    Text = "HP %20 azalır, tüm Uyananlar 10 Aliemus elde eder, ölümünde Dokunaç Hasarı ekler."
   },
   State_3797_Desc = {
     Text = "Alınan her Hasar için [StateArg1] Geçici GÜÇ kazan, tur başında kaldırılır."
@@ -13301,12 +13535,6 @@ local Text_State = readonly({
   State_3808_WeaponDesc = {
     Text = "Durum@MevcutCanıDeğiştir"
   },
-  State_3810_Desc = {
-    Text = "Ölümden sonra, diğer müttefiklerin Gücü artar."
-  },
-  State_3810_Name = {
-    Text = "Ölüm Fısıltısı"
-  },
   State_3811_Desc = {
     Text = "Durum@Prolog Deste Sıfırla 0_1_4_1"
   },
@@ -13377,7 +13605,7 @@ local Text_State = readonly({
   State_3827_WeaponDesc = {
     Text = "Kuşananın HP Yenilenme Gücünü <WeaponEffect_Num:[StateArg1]%> artır. Yücelişten sonra, bir sonraki turun başında kaybedilen HP'nin <WeaponEffect_Num:[DescArg1]%>'ini geri kazan."
   },
-  State_3830_Name = {
+  State_3830_Desc = {
     Text = "1 kez ek olarak etki eder"
   },
   State_3831_Name = {
@@ -13401,10 +13629,10 @@ local Text_State = readonly({
   State_3836_Desc = {Text = "Test 123"},
   State_3836_Name = {Text = "Test 123"},
   State_3837_Desc = {
-    Text = "Takım Özgünlüğü: Kullananın ürettiği Aliemus +<WeaponEffect_Num:[StateArg1]%> ve kullananın uyguladığı <IntoxicationIconKeywords:Zehir> +<WeaponEffect_Num:[StateArg2]%>.\nKullanan Aktif Hasar verdikten sonra, tüm Uyandırıcılar kullanana ait Temel Krit. Hasarın <WeaponEffect_Num:[StateArg3]%>'i kadar Geçici Krit. Hasar kazanır.\nDiyar Aequor içeriyorsa, Dokunaç Sınırı +1 ve savaş başlangıcında 1 Dokunaç oluşturulur."
+    Text = "Takım Özgünlüğü: Kullananın ürettiği Aliemus +<WeaponEffect_Num:[StateArg1]%> ve kullananın uyguladığı Zehir +<WeaponEffect_Num:[StateArg2]%>.\nKullanan Aktif Hasar verdikten sonra, tüm Uyandırıcılar kullanana ait Temel Krit. Hasarın <WeaponEffect_Num:[StateArg3]%>'i kadar Geçici Krit. Hasar kazanır.\nDiyar Aequor içeriyorsa, Dokunaç Sınırı +1 ve savaş başlangıcında 1 Dokunaç oluşturulur."
   },
   State_3837_WeaponDesc = {
-    Text = "Kullananın ürettiği Aliemus +<WeaponEffect_Num:[StateArg1]%> ve kullananın uyguladığı <IntoxicationIconKeywords:Zehir> +<WeaponEffect_Num:[StateArg2]%>.\nKullanan Aktif Hasar verdikten sonra, tüm Uyandırıcıların Geçici Krit. Hasarı +<WeaponEffect_Num:[DescArg1]%>.\nDiyar Aequor içeriyorsa, Dokunaç Sınırı +1 ve savaş başlangıcında 1 Dokunaç oluşturulur."
+    Text = "Kullananın ürettiği Aliemus +<WeaponEffect_Num:[StateArg1]%> ve kullananın uyguladığı Zehir +<WeaponEffect_Num:[StateArg2]%>.\nKullanan Aktif Hasar verdikten sonra, tüm Uyandırıcıların Geçici Krit. Hasarı +<WeaponEffect_Num:[DescArg1]%>.\nDiyar Aequor içeriyorsa, Dokunaç Sınırı +1 ve savaş başlangıcında 1 Dokunaç oluşturulur."
   },
   State_3839_Desc = {
     Text = "Savaşın başında, destesindeki her bir Semptom kartı için [Arg1] Güç kazan. Tüm Semptom kartların Geçici kazanır."
@@ -13420,16 +13648,7 @@ local Text_State = readonly({
   },
   State_3842_Name = {Text = "Zayıflık"},
   State_3842_WeaponDesc = {
-    Text = "Verilen tüm Hasarı [DescArg1]% azalt."
-  },
-  State_3843_Desc = {
-    Text = "Her eylem [Layer] Kanama uygular."
-  },
-  State_3843_Name = {
-    Text = "Ağır Yaralanma"
-  },
-  State_3843_WeaponDesc = {
-    Text = "Her eylem [Layer] Kanama ekler; iyileştirme Kanama Etkisi’ni kaldırabilir."
+    Text = "Verilen tüm Hasar [DescArg1]% azalır."
   },
   State_3844_Desc = {
     Text = "Tüm Balina Sıçrayışı Sıçrama Hasarı örnekleri +1."
@@ -13545,7 +13764,7 @@ local Text_State = readonly({
   State_3872_Desc = {
     Text = "Hasar almak Geçici GÜÇ’ü iptal eder."
   },
-  State_3872_Name = {Text = "Gedik"},
+  State_3872_Name = {Text = "(Gedik)"},
   State_38730_Desc = {
     Text = "Tur başında, 1 yığın Dokunaç Toplanması kazanma ihtimali [DescArg1]%. 100%’ü aşarsa birden fazla yığın kazanılabilir."
   },
@@ -13570,12 +13789,6 @@ local Text_State = readonly({
   },
   State_3874_Name = {
     Text = "Durum@Rüzgâr Çanı Kart Restorasyonu"
-  },
-  State_3876_Desc = {
-    Text = "Her çift turda ekibin Gücünü azaltır."
-  },
-  State_3876_Name = {
-    Text = "\"Ölen Düşün Oyuğu\""
   },
   State_3878_Desc = {
     Text = "Kaybedilen her 2 HP için, bir sonraki turun başında [Layer] Kalkan kazan."
@@ -13602,7 +13815,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_3882_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_3883_Desc = {
     Text = "Bu aşamada Krit. Oranı + [Layer]%."
@@ -13614,13 +13827,13 @@ local Text_State = readonly({
     Text = "Bu aşamada Krit. Oranı + [Layer]%."
   },
   State_3884_Desc = {
-    Text = "Her tur 1 ilave Embriyo Füzyonu üret. Tüm Yutma etkilerin Sonsuz Yutma'ya dönüşür."
+    Text = "Her tur fazladan 1 Embriyo Füzyonu üret. Tüm Yutma etkilerin Sonsuz Yutma olur."
   },
   State_3884_Name = {
     Text = "Kıvranan Kordon Kalıntısı"
   },
   State_3884_WeaponDesc = {
-    Text = "Her tur 1 ilave Embriyo Füzyonu üret. Tüm Yutma etkilerin Sonsuz Yutma'ya dönüşür."
+    Text = "Her tur fazladan 1 Embriyo Füzyonu üret. Tüm Yutma etkilerin Sonsuz Yutma olur."
   },
   State_3888_Desc = {
     Text = "Taşkınlık Serbest Bırakılamaz; tur sonunda 1 yük kaldır."
@@ -13631,7 +13844,7 @@ local Text_State = readonly({
   State_3888_WeaponDesc = {
     Text = "Tüm Uyananların Yücelişi kullanılamaz."
   },
-  State_3890_Name = {
+  State_3890_Desc = {
     Text = "Çekme Sayısı = Atılan Kart Sayısı +[DescArg1] × kart"
   },
   State_3893_Desc = {
@@ -13639,13 +13852,13 @@ local Text_State = readonly({
   },
   State_3893_Name = {Text = "Yuvamız"},
   State_3894_Desc = {
-    Text = "Atma aşamasından önce, elindeki kartları taşa dönüştür."
+    Text = "Atma aşamasından önce, elini Taş'a dönüştür."
   },
   State_3894_Name = {
     Text = "Taşlaştır"
   },
   State_3894_WeaponDesc = {
-    Text = "Atma aşamasından önce, elindeki kartları taşa dönüştür."
+    Text = "Atma aşamasından önce, elini Taş'a dönüştür."
   },
   State_3895_Desc = {
     Text = "Bu tur Krit. Oranı [Layer]% artar."
@@ -13664,9 +13877,6 @@ local Text_State = readonly({
   },
   State_3900_Name = {
     Text = "Kart Mühürlü ve oynanamaz. Mührü kaldırmak için onu at."
-  },
-  State_3901_Name = {
-    Text = "Kalıntı Rahip Asası Sayacı"
   },
   State_3902_Desc = {
     Text = "Bu tur verilen Aktif Hasar [Layer] azalır."
@@ -13688,12 +13898,6 @@ local Text_State = readonly({
   State_3905_WeaponDesc = {
     Text = "Her Aktif Hasar alındığında, Saldırgana [Layer] <FixedDamage:Saf Hasar> verir."
   },
-  State_3906_Name = {
-    Text = "Kalıntı Gümüş"
-  },
-  State_3907_Name = {
-    Text = "Kalıntı Gümüş"
-  },
   State_3908_Desc = {
     Text = "Kavanozdaki Beyin iyileştirme uyguladığında [Arg2] kart çek."
   },
@@ -13703,18 +13907,6 @@ local Text_State = readonly({
   State_3908_WeaponDesc = {
     Text = "Kavanozdaki Beyin iyileştirme uyguladığında [Arg2] kart çek."
   },
-  State_3909_Name = {
-    Text = "Kalıntı Gümüş"
-  },
-  State_3910_Name = {
-    Text = "Kalıntı Gümüş"
-  },
-  State_3911_Name = {
-    Text = "Kalıntı Gümüş"
-  },
-  State_3912_Name = {
-    Text = "Kalıntı Gümüş"
-  },
   State_3913_Desc = {
     Text = "Takıma Özel: Kuşananın Karakter Kalkanı Üretimi +<WeaponEffect_Num:[StateArg1]%>. Tur başında, kalan Karakter Kalkanının <WeaponEffect_Num:[StateArg2]%>’i Sakla; en fazla Azami HP’nin <WeaponEffect_Num:[StateArg3]%>’ine kadar."
   },
@@ -13723,12 +13915,6 @@ local Text_State = readonly({
   },
   State_3914_Desc = {
     Text = "Her turda 2. Yüceliş serbest bırakıldıktan sonra, tüm Uyananlar 10 Aliemus kazanır. Her turda 3. Yüceliş serbest bırakıldıktan sonra, tüm Uyananların Aliemus bekleme süresi sıfırlanır ve fazladan 10 Aliemus verilir."
-  },
-  State_3915_Name = {
-    Text = "Kalıntı Gümüş"
-  },
-  State_3916_Name = {
-    Text = "Kalıntı Gümüş"
   },
   State_3917_Desc = {
     Text = "Sonraki tur Geçici GÜÇ Kazan"
@@ -13770,11 +13956,11 @@ local Text_State = readonly({
     Text = "\"Mania\" Hasarını artır."
   },
   State_3927_Desc = {
-    Text = "\"Boşluk\" çekildikten sonra, bu turda tüm Uyandıranların kazandığı Aliemus'u [Layer]% azalt."
+    Text = "\"Boşluk\"çekildikten sonra, bu turda tüm Uyananların elde ettiği Aliemus [Layer]% azalır."
   },
   State_3927_Name = {Text = "Boşluk"},
   State_3927_WeaponDesc = {
-    Text = "\"Boşluk\" çekildikten sonra, bu turda tüm Uyandıranların kazandığı Aliemus'u [Layer]% azalt."
+    Text = "\"Boşluk\"çekildikten sonra, bu turda tüm Uyananların elde ettiği Aliemus [Layer]% azalır."
   },
   State_3928_Desc = {
     Text = "Tatlı Şeytan Hasar verdiğinde, [StateArg2] Sayaç kazan."
@@ -13860,10 +14046,10 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_3943_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_3944_Desc = {
-    Text = "Tur bittikten sonra, tüm Uyananlar 5 Aliemus kazanır. Kalan her bir Arithmetica için, tüm Uyananlar fazladan 3 Aliemus kazanır."
+    Text = "Tur bittikten sonra, tüm Uyandırıcılar 5 Aliemus kazanır. Kalan her bir Arithmetica için, tüm Uyandırıcılar fazladan 3 Aliemus kazanır."
   },
   State_3945_Desc = {
     Text = "Tüm Kalıntı fiyatları %50 azaltılır."
@@ -13872,7 +14058,7 @@ local Text_State = readonly({
     Text = "Savaştan sonra fazladan 5 Kara Mühür kazan. Bu etki Mühür Hasadı tarafından güçlendirilir. Wanda bir kart oynadıktan sonra, 1 Yadözü (Dreamlead) yükü kazan. Bu etki tur başına en fazla 2 kez tetiklenebilir. Şu anda, [DescArg1] kez kaldı."
   },
   State_39547_Name = {
-    Text = "Kürk ve Venüs"
+    Text = "Kurtuluş Sunmak"
   },
   State_40483_Name = {
     Text = "Parçalanmış Teber"
@@ -13917,7 +14103,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_43818_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_44398_Desc = {
     Text = "Her turda ilk kez bir kart oynadıktan sonra, ilgili Uyandıran'dan bir \"Savunma\"yı eline al."
@@ -13925,7 +14111,7 @@ local Text_State = readonly({
   State_44484_Name = {
     Text = "Reis savaşlarında 3 kez kullanılabilir."
   },
-  State_44485_Name = {
+  State_44485_Desc = {
     Text = "(Kalan:[Layer])"
   },
   State_44491_Name = {
@@ -13950,7 +14136,7 @@ local Text_State = readonly({
     Text = "Vuruş Kritik Oranı"
   },
   State_44667_Desc = {
-    Text = "“Darbe” [DescArg1] Arithmetica kazanır. Mevcut duruş “Taşkın” ise Arithmetica kazanılmaz, ancak 1 Dokunaç [DescArg2] kez saldırmak üzere komuta edilir."
+    Text = "\"Darbe\"[DescArg1] Arithmetica kazanır. Mevcut duruş \"Taşkın\" ise Arithmetica kazanılmaz, ancak 1 Dokunaç [DescArg2] kez saldırmak üzere komuta edilir."
   },
   State_44667_Name = {
     Text = "Devin Hükümranlığı"
@@ -14005,10 +14191,10 @@ local Text_State = readonly({
     Text = "Kutsanmış· Taşemren Öpücüğü"
   },
   State_44743_WeaponDesc = {
-    Text = "Savaşın başında, 3 tur boyunca Savunmasız ol."
+    Text = "Savaş başladığında kendine 3 tur boyunca Kırılgan uygula."
   },
   State_44744_WeaponDesc = {
-    Text = "Savaşın başında, 3 tur boyunca Savunmasız ol."
+    Text = "Savaş başladığında kendine 3 tur boyunca Kırılgan uygula."
   },
   State_44750_Desc = {
     Text = "Tur başında [StateArg1] Arithmetica kazan."
@@ -14070,12 +14256,14 @@ local Text_State = readonly({
     Text = "Durum @ Tazı BOSS @ Sonun Yansıması 3"
   },
   State_44903_Desc = {
-    Text = "Aktif veya Dokunaç Hasarı alındığında, hasarın [StateArg1]%'i Kızıl Ocak'ın iyileşme miktarına dönüştürülür, [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\"> sürer."
+    Text = "Aktif veya Dokunaç Hasarı alındığında, hasarın [StateArg1]%'i Kızıl Ocak'ın iyileşme miktarına dönüştürülür, [Layer] <plural value=\"[Layer]\" singular=\"tur\" plural=\"tur\"> sürer."
   },
   State_44903_Name = {
     Text = "Koruyucu Olan"
   },
-  State_44909_Name = {Text = "Tüketme"},
+  State_44909_Name = {
+    Text = "Tükenebilir"
+  },
   State_45018_Desc = {
     Text = "Tur sonuna kadar \"Darbe\" kullanamazsın."
   },
@@ -14168,7 +14356,7 @@ local Text_State = readonly({
     Text = "Derin Denizin Çağrısı"
   },
   State_45331_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>:Kuşanıldığında ve \"Darbe\"den sonra, Kuşanan'ın Elde bulunan Türetilmemiş \"Becerileri\" sırayla diğer \"Becerilerine\" dönüşür [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: Takıldığında ve \"Vuruş\"tan önce, kullananın elindeki Türetilmemiş \"Beceriler\" sırayla diğer \"Becerilerine\" dönüşür [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_45331_Name = {
     Text = "Geçmişin Çiçekleri ve Şiirleri"
@@ -14448,88 +14636,88 @@ local Text_State = readonly({
   State_47096_Name = {
     Text = "Öz Çökeltisi"
   },
-  State_47189_Name = {
+  State_47189_Desc = {
     Text = "Çılgın Kişiliğe geç. Caro·Bunalımlı: <EmbryoFusionIconKeywords:Embriyo Füzyonu> +[Blood:StateArg5], [StateArg6] puan Kızıl Ocak iyileşme miktarı biriktirir"
   },
-  State_47192_Name = {
+  State_47192_Desc = {
     Text = "Bunalımlı Persona: Diğer Uyandırıcıların da [DescArg1] kat Aliemus kazanmasını sağlar. Çılgın Kişilik: Ekstra [DescArg2] kat Aliemus kazanır"
   },
-  State_47199_Name = {
+  State_47199_Desc = {
     Text = "Bunalımlı Persona'ya geç. Caro: Delilik: Hasar [DescArg1]x <PowerIconKeywords:STR> Bonusu alır ve Hedefe verilen Hasarın %200'ü kadar <BleedingIconKeywords:Kanama> uygular. [StateArg7] <PowerIconKeywords:STR> kazan"
   },
-  State_47204_Name = {
+  State_47204_Desc = {
     Text = "Manik Kişilik’e geç.\nKaos: Depresyon: <Posse:[StateArg1]> Keyflare kazan. Bir sonraki Müfreze tetiklenmesi 2 kez gerçekleşir"
   },
-  State_47206_Name = {
+  State_47206_Desc = {
     Text = "Manik Kişilik'e geç. Aequor: Depresyon: Hedefe 2 tur boyunca <WeaknessIconKeywords:Zayıflık> ve <VulnerabilityIconKeywords:Savunmasız> uygula, 1 Dokunaç üret, <TentacleInjurieIconKeywords:Dokunaç Hasarı> + [TentaclePower:StateArg3]"
   },
-  State_47209_Name = {
+  State_47209_Desc = {
     Text = "Bunalımlı Persona'ya geç. Ultra: Semptom: Delilik: Verilen Hasarın %15'ini <RetaliateIconKeywords:Karşı Atak> olarak kazan, ardından diğer düşmanlara eşit miktarda <FixedDamage:Saf Hasar> ver. Bu tur oynanan her \"Kavrayış\" kartı için, bu Hasarı tur sonuna kadar [StateArg9] artır; en fazla [StateArg10]"
   },
-  State_47211_Name = {
+  State_47211_Desc = {
     Text = "Bunalımlı Persona: Eldeki en yüksek Arithmetica maliyetli [DescArg1] Kartın Arithmetica Maliyetini 1 azaltır ve Geçici <RetainIconKeywords:Sakla> kazanır. Çılgın Kişilik: Ekstra [DescArg2] kez Hasar verir"
   },
-  State_47212_Name = {
+  State_47212_Desc = {
     Text = "\"24\", Depresif ve Manik Kişilikler arasında geçiş yapar. Mevcut Âleme ve Kişiliğe göre ek etkiler tetikler"
   },
-  State_47216_Name = {
+  State_47216_Desc = {
     Text = "Depresif Kişilik'e geç. Aequor: Mania: Bu saldırı [StateArg4]% <TentacleInjurieIconKeywords:Tentacle DMG> bonusu kazanır. Verilen Hasarın %30'u kadar <IntoxicationIconKeywords:Poison> tüm düşmanlara yükle."
   },
-  State_47217_Name = {
+  State_47217_Desc = {
     Text = "Depresif Kişilik’e geç.\nKaos: Mani: 3 kez Hasar ver ve \"24\" tarafından verilen tüm Hasarı [StateArg2] artır"
   },
-  State_47218_Name = {
-    Text = "Manik Kişilik'e geç. Ultra: Depresyon: Eline 2 \"İdrak\" kartı ekle, hedefin [Power:StateArg8] <PowerIconKeywords:STR> değerini geçici olarak azalt."
+  State_47218_Desc = {
+    Text = "Manik Kişilik'e geç. Ultra: Depresyon: Eline 2 \"İdrak\" kartı ekle, hedefin [Power:StateArg8] <ExhaustionIconKeywords:STR> değerini geçici olarak azalt."
   },
-  State_47222_Name = {
+  State_47222_Desc = {
     Text = "Bunalımlı Persona: Eldeki en yüksek Arithmetica maliyetli [DescArg1] Kartın Arithmetica Maliyetini 1 azaltır ve Geçici <RetainIconKeywords:Sakla> kazanır. <AwakerCard_24Lost:Çılgın Kişilik: Ekstra [DescArg2] kez Hasar verir>"
   },
-  State_47224_Name = {
+  State_47224_Desc = {
     Text = "Bunalımlı Persona: Diğer Uyandırıcıların da [DescArg1] kat Aliemus kazanmasını sağlar. <AwakerCard_24Lost:Çılgın Kişilik: Ekstra [DescArg2] kat Aliemus kazanır>"
   },
-  State_47228_Name = {
+  State_47228_Desc = {
     Text = "<AwakerCard_24Lost:Bunalımlı Persona: Diğer Uyandırıcıların da [DescArg1] kat Aliemus kazanmasını sağlar.>Çılgın Kişilik: Ekstra [DescArg2] kat Aliemus kazanır"
   },
-  State_47229_Name = {
+  State_47229_Desc = {
     Text = "<AwakerCard_24Lost:Bunalımlı Persona: Eldeki en yüksek Arithmetica maliyetli [DescArg1] Kartın Arithmetica Maliyetini 1 azaltır ve Geçici <RetainIconKeywords:Sakla> kazanır. >Çılgın Kişilik: Ekstra [DescArg2] kez Hasar verir"
   },
   State_47451_Name = {
     Text = "Ryker Çetesi Kader Çarkı etkilerini devre dışı bırakır"
   },
-  State_47485_Name = {
+  State_47485_Desc = {
     Text = "Bunalımlı Persona: Eldeki en yüksek Arithmetica maliyetli [DescArg1] Kartın Arithmetica Maliyetini 2 azaltır ve Geçici <RetainIconKeywords:Sakla> kazanır. Çılgın Kişilik: Ekstra [DescArg2] kez Hasar verir"
   },
-  State_47486_Name = {
+  State_47486_Desc = {
     Text = "Bunalımlı Persona: Eldeki en yüksek Arithmetica maliyetli [DescArg1] Kartın Arithmetica Maliyetini 2 azaltır ve Geçici <RetainIconKeywords:Sakla> kazanır. <AwakerCard_24Lost:Çılgın Kişilik: Ekstra [DescArg2] kez Hasar verir>"
   },
-  State_47488_Name = {
+  State_47488_Desc = {
     Text = "Bunalımlı Persona: Ekstra <Energy: [DescArg1]> puan Aliemus kazanır. Çılgın Kişilik: Ekstra [DescArg2] kez Kalkan kazanır"
   },
-  State_47489_Name = {
+  State_47489_Desc = {
     Text = "<AwakerCard_24Lost:Bunalımlı Persona: Eldeki en yüksek Arithmetica maliyetli [DescArg1] Kartın Arithmetica Maliyetini 2 azaltır ve Geçici <RetainIconKeywords:Sakla> kazanır. >Çılgın Kişilik: Ekstra [DescArg2] kez Hasar verir"
   },
-  State_47492_Name = {
+  State_47492_Desc = {
     Text = "Bunalımlı Persona: Ekstra <Energy: [DescArg1]> puan Aliemus kazanır. <AwakerCard_24Lost:Çılgın Kişilik: Ekstra [DescArg2] kez Hasar verir>"
   },
-  State_47493_Name = {
+  State_47493_Desc = {
     Text = "Bunalımlı Persona: Ekstra <Energy: [DescArg1]> puan Aliemus kazanır. Çılgın Kişilik: Ekstra [DescArg2] kez Hasar verir"
   },
-  State_47494_Name = {
+  State_47494_Desc = {
     Text = "Bunalımlı Persona: Diğer Uyandırıcıların da [DescArg1] kat Aliemus kazanmasını sağlar, tüm düşmanlara [DescArg3] tur <WeaknessIconKeywords:Zayıflık> uygular. Çılgın Kişilik: Ekstra [DescArg2] kat Aliemus kazanır, tüm düşmanlara [DescArg3] tur <VulnerabilityIconKeywords:Savunmasız> uygular"
   },
-  State_47495_Name = {
+  State_47495_Desc = {
     Text = "Bunalımlı Persona: Diğer Uyandırıcıların da [DescArg1] kat Aliemus kazanmasını sağlar, tüm düşmanlara [DescArg3] tur <WeaknessIconKeywords:Zayıflık> uygular. <AwakerCard_24Lost:Çılgın Kişilik: Ekstra [DescArg2] kat Aliemus kazanır, tüm düşmanlara [DescArg3] tur Savunmasız uygular>"
   },
-  State_47496_Name = {
+  State_47496_Desc = {
     Text = "<AwakerCard_24Lost:Bunalımlı Persona: Diğer Uyandırıcıların da [DescArg1] kat Aliemus kazanmasını sağlar, tüm düşmanlara [DescArg3] tur Zayıflık uygular.>Çılgın Kişilik: Ekstra [DescArg2] kat Aliemus kazanır, tüm düşmanlara [DescArg3] tur <VulnerabilityIconKeywords:Savunmasız> uygular"
   },
-  State_47498_Name = {
+  State_47498_Desc = {
     Text = "<AwakerCard_24Lost:Bunalımlı Persona: Ekstra [DescArg1] Aliemus kazan.>Çılgın Kişilik: Ekstra [DescArg2] kez Hasar ver"
   },
-  State_47499_Name = {
+  State_47499_Desc = {
     Text = "<AwakerCard_24Lost:Bunalımlı Persona: Ekstra [DescArg1] Aliemus kazan.>Çılgın Kişilik: Ekstra [DescArg2] kez Kalkan kazan"
   },
-  State_47500_Name = {
+  State_47500_Desc = {
     Text = "Bunalımlı Persona: Ekstra <Energy: [DescArg1] > Aliemus kazan.<AwakerCard_24Lost:Çılgın Kişilik: Ekstra [DescArg2] kez Kalkan kazan>"
   },
   State_47517_Desc = {
@@ -14542,13 +14730,13 @@ local Text_State = readonly({
     Text = "Gümüş Morina'nın Kararlılığının Karşı Saldırısı __ \"Yalnızca Geliştirme Amaçlıdır\""
   },
   State_47528_Desc = {
-    Text = "Bu tur, \"Vuruş\" +[DescArg1]% Hasar verir. <PVPPenetrateKeywords:Delici>."
+    Text = "Bu tur, \"Vuruş\" kartı oynarsan, \"Vuruş\" ayrıca arkadaki birime %50 Hasar verir."
   },
   State_47528_Name = {
     Text = "Yıldız Canavarının Artık Parıltısı"
   },
   State_47530_Desc = {
-    Text = "Bu tur oynanan son “Beceri” olarak kabul edilir."
+    Text = "Bu tur oynanan son \"Beceri\" olarak kabul edilir."
   },
   State_47530_Name = {
     Text = "<CardKeyWord:Yankılı Simülasyon>"
@@ -14649,19 +14837,19 @@ local Text_State = readonly({
   State_47873_Name = {
     Text = "<PVPVulnerabilityIconColour:Kanama>"
   },
-  State_47887_Name = {
+  State_47887_Desc = {
     Text = "Mevcut ekibin Diyar’ına göre farklı etkiler"
   },
-  State_47888_Name = {
+  State_47888_Desc = {
     Text = "Caro: \"24\" her 1 Arithmetica tükettiğinde <EmbryoFusionIconKeywords:Embriyo Füzyonu> +[Blood:DescArg1], [StateArg3] puan <PowerIconKeywords:Güç> kazanır; \"24\" Taşkınlığı ekstra %300 Güç bonusundan yararlanır"
   },
-  State_47889_Name = {
+  State_47889_Desc = {
     Text = "Aequor: \"24\"ün verdiği Hasar, [StateArg2]% <TentacleInjurieIconKeywords:Dokunaç Hasarı> bonusu kazanır ve verilen Hasarın %10’una eşit <IntoxicationIconKeywords:Zehir> uygular. \"24\"ün Yüceltmesi, düşmanlar üzerinde [StateArg6]% <IntoxicationIconKeywords:Zehir> tetikleyebilir."
   },
-  State_47892_Name = {
+  State_47892_Desc = {
     Text = "Kaos: \"24\"ün Kritik Oranı ve Kritik Hasar +[StateArg4]%. Her Müfreze kullanıldığında, \"24\"ün Taşkınlık Final Hasarı [StateArg1]% artar"
   },
-  State_47894_Name = {
+  State_47894_Desc = {
     Text = "Ultra: \"24\"ün verdiği Hasar, [StateArg5]% <RetaliateIconKeywords:Counter> bonusundan yararlanır. Tur sonunda 1 \"İdrak\" kartını Atılmış Kart Destesi’ne karıştır, El Limiti +2."
   },
   State_48009_Desc = {
@@ -14697,16 +14885,16 @@ local Text_State = readonly({
   State_48013_Name = {
     Text = "<CardKeyWord:İleri Topluluk>"
   },
-  State_48019_Name = {
+  State_48019_Desc = {
     Text = "<CardKeyWord:Yankılı Simülasyon>"
   },
-  State_48020_Name = {
+  State_48020_Desc = {
     Text = "<CardKeyWord:Bir Ruhun Doğuşu>"
   },
-  State_48021_Name = {
+  State_48021_Desc = {
     Text = "<CardKeyWord:Gri Sisin Ardındaki Gerçek>"
   },
-  State_48078_Name = {
+  State_48078_Desc = {
     Text = "<CardKeyWord:Yıldız Işığı Taklidi>"
   },
   State_48099_Desc = {
@@ -14741,13 +14929,13 @@ local Text_State = readonly({
     Text = "Aynadaki Adam"
   },
   State_48140_Desc = {
-    Text = "Keşif başlangıcında, \"24\" Bunalımlı Persona durumuna girer.\n<School_1:Kaos: Bunalımlı>: <Posse:[StateArg1]> S-Enerjisi kazanır, bir sonraki Müfreze 2 kez geçerli olur.\n<School_1:Kaos: Çılgın>: 3 kez hasar verir, \"24\"ün verdiği tüm hasarı [StateArg2] puan artırır.\n<School_2:Aequor: Bunalımlı>: Hedefe 2 tur <WeaknessIconKeywords:Semptom: Zayıflık> ve <VulnerabilityIconKeywords:Savunmasız> uygular, 1 Dokunaç oluşturur, <TentacleInjurieIconKeywords:Dokunaç Hasarı> +[StateArg3].\n<School_2:Aequor: Çılgın>: Bu hasar [StateArg4]% <TentacleInjurieIconKeywords:Dokunaç Hasarı> bonusundan yararlanır ve tüm düşmanlara verilen hasarın %30'u kadar <IntoxicationIconKeywords:Zehir> uygular.\n<School_3:Caro: Bunalımlı>: <EmbryoFusionIconKeywords:Embriyo Füzyonu> +[Blood:StateArg5], [StateArg6] puan Kızıl Ocak iyileşme miktarı biriktirir.\n<School_3:Caro: Çılgın>: Hasar 6 kat <PowerIconKeywords:STR> bonusundan yararlanır ve hedefe verilen hasarın %200'ü kadar <BleedingIconKeywords:Kanama> uygular, [StateArg7] puan <PowerIconKeywords:STR> kazanır.\n<School_4:Ultra: Bunalımlı>: Ele 2 \"Kavrayış\" kartı ekler, hedefin <PowerIconKeywords:STR> değerini geçici olarak [StateArg8] puan düşürür.\n<School_4:Ultra: Çılgın>: Verilen hasarın %15'i kadar <RetaliateIconKeywords:Karşı Atak> kazanır, ardından diğer düşmanlara eşit miktarda <RealDamage:Sabit Hasar> verir. Bu turda her 1 \"Kavrayış\" kartı oynadığında bu hasarı [StateArg9] puan artırır, en fazla [StateArg10] puan artırılabilir."
+    Text = "Keşif başladığında \"24\", Bunalımlı Persona durumuna girer.\n<School_1:Kaos · Bunalımlı>: <Posse:[StateArg1]> S-Enerjisi kazanır, sonraki Müfreze 2 kez etkinleşir.\n<School_1:Kaos · Manik>: 3 kez Hasar verir ve \"24\" tarafından verilen tüm Hasarı [StateArg2] artırır.\n<School_2:Aequor · Bunalımlı>: Hedefe 2 tur boyunca <WeaknessIconKeywords:Zayıflık> ve <VulnerabilityIconKeywords:Savunmasız> uygular, 1 Dokunaç oluşturur, <TentacleInjurieIconKeywords:Dokunaç Hasarı> + [StateArg3].\n<School_2:Aequor · Manik>: Bu Hasar %[StateArg4] <TentacleInjurieIconKeywords:Dokunaç Hasarı> bonusundan faydalanır ve tüm düşmanlara verilen Hasarın %30'u kadar <IntoxicationIconKeywords:Zehir> uygular.\n<School_3:Caro · Bunalımlı>: <EmbryoFusionIconKeywords:Embriyo Füzyonu> +[Blood:StateArg5], [StateArg6] Kızıl Ocak İyileştirmesi biriktirir.\n<School_3:Caro · Manik>: Hasar 6 kat <PowerIconKeywords:Güç> bonusundan faydalanır ve hedefe verilen Hasarın %200'ü kadar <BleedingIconKeywords:Kanama> uygular, [StateArg7] <PowerIconKeywords:Güç> kazanır.\n<School_4:Ultra · Bunalımlı>: Ele 2 \"İlham\" ekler, hedefin <ExhaustionIconKeywords:Güç> değerini geçici olarak [StateArg8] düşürür.\n<School_4:Ultra · Manik>: Verilen Hasarın %15'i kadar <RetaliateIconKeywords:Karşı Saldırı> kazanır, ardından diğer düşmanlara eşit miktarda <FixedDamage:Saf Hasar> verir. Bu tur oynanan her 1 \"İlham\", bu Hasarı bu tur boyunca [StateArg9] artırır (en fazla [StateArg10] artabilir)."
   },
   State_48140_Name = {
     Text = "Diyar ve Kişilik Etkileri"
   },
   State_48141_Desc = {
-    Text = "<School_1:Kaos>: \"24\"ün Kritik Oranı ve Kritik Hasarı +[StateArg4]%. Her Müfreze kullanımından sonra \"24\"ün Taşkınlık Final Hasarını [StateArg1]% artırır.\n <School_2:Aequor>: \"24\"ün verdiği hasar [StateArg2]% <TentacleInjurieIconKeywords:Dokunaç Hasarı> bonusundan yararlanır ve %10 hasar kadar <IntoxicationIconKeywords:Zehir> uygular. \"24\"ün Taşkınlığı düşmanın %50 <IntoxicationIconKeywords:Zehir>'ini tetikleyebilir.\n <School_3:Caro>: \"24\" her 1 Arithmetica harcadığında <EmbryoFusionIconKeywords:Embriyo Füzyonu> +[Blood:5], [StateArg3] puan <PowerIconKeywords:Güç> kazanır. \"24\"ün Taşkınlığı ekstra 300% Güç bonusundan yararlanır.\n <School_4:Ultra>: \"24\"ün verdiği hasar [StateArg5]% <RetaliateIconKeywords:Karşı Saldırı> Hasar Bonusundan yararlanır, tur sonunda Atılmış Kart Destesine 1 \"Kavrayış\" Karıştırır, Maksimum El Boyutu +2."
+    Text = "<School_1:Kaos>: \"24\"ün Kritik Oranı ve Kritik Hasarı +[StateArg4]%. Her Müfreze kullanımından sonra \"24\"ün Taşkınlık Final Hasarını [StateArg1]% artırır.\n <School_2:Aequor>: \"24\"ün verdiği hasar [StateArg2]% <TentacleInjurieIconKeywords:Dokunaç Hasarı> bonusundan yararlanır ve %10 hasar kadar <IntoxicationIconKeywords:Zehir> uygular. \"24\"ün Taşkınlığı düşmanın %50 <IntoxicationIconKeywords:Zehir>'ini tetikleyebilir.\n <School_3:Caro>: \"24\" her 1 Arithmetica harcadığında <EmbryoFusionIconKeywords:Embriyo Füzyonu> +[Blood:DescArg1], [StateArg3] puan <PowerIconKeywords:Güç> kazanır. \"24\"ün Taşkınlığı ekstra 300% Güç bonusundan yararlanır.\n <School_4:Ultra>: \"24\"ün verdiği hasar [StateArg5]% <RetaliateIconKeywords:Karşı Saldırı> Hasar Bonusundan yararlanır, tur sonunda Atılmış Kart Destesine 1 \"Kavrayış\" Karıştırır, Maksimum El Boyutu +2."
   },
   State_48141_Name = {
     Text = "Diyar Etkisi"
@@ -14771,7 +14959,7 @@ local Text_State = readonly({
     Text = "Bu Uyanışçı Henüz Uyanmamış...\nYenilmek üzereyken Uyanış’a geçecek, Maksimum HP’si %200 artacak ve tüm gücüyle savaşacak."
   },
   State_48589_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_48607_Name = {
     Text = "Genel Kartların Köken Arithmetica'sını azalt"
@@ -14821,7 +15009,7 @@ local Text_State = readonly({
   State_49149_WeaponDesc = {
     Text = "Kullandıktan sonra onu kalıcı olarak kaldır."
   },
-  State_49207_Name = {
+  State_49207_Desc = {
     Text = "100 Anahtarışığı Kazan"
   },
   State_49225_Desc = {
@@ -14915,7 +15103,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_49595_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_49596_Desc = {
     Text = "\"Ütopya Kılıcı\" Uyanışa geçti. Daha fazla Karakter Kalkanı ve Güç kazanacak."
@@ -14972,7 +15160,7 @@ local Text_State = readonly({
     Text = "<BaseDamageColour:Ağır Yıkım>"
   },
   State_49623_WeaponDesc = {
-    Text = "Verilen tüm Hasarı [DescArg1]% azalt."
+    Text = "Verilen tüm Hasar [DescArg1]% azalır."
   },
   State_49627_Desc = {
     Text = "Başlangıçta 2 yığın <ParcloseIconKeywords:Bariyer>e sahiptir. Ölümünde tüm \"Nubya\"lar [StateArg1] Güç kazanır."
@@ -15027,7 +15215,7 @@ local Text_State = readonly({
     Text = "Her Durgunluk yığını, kartların Arithmetica Maliyetini 1 artırır."
   },
   State_49958_Desc = {
-    Text = "Aktif ve Dokunaç Hasarı alındığında, saldıran Uyandırıcının Taşkınlık ve Komut Kartlarını 1 tur mühürle, 1 <ResentChainsKeywords:Kin Zincirleri> yığınını kaldır."
+    Text = "Aktif ve Dokunaç Hasarı alırken, saldıran Uyandırıcı'nın Taşkınlık ve Komut Kartlarını 1 tur mühürler, 1 <ResentChainsKeywords:Kin Zincirleri> yığınını kaldırır."
   },
   State_49958_Name = {
     Text = "<ResentChainsKeywords1:Kin Zincirleri>"
@@ -15162,7 +15350,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_51695_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_51696_Desc = {
     Text = "\"Denizin Havarisi\" Uyandırıldı; Yüceltim’e karşı daha güçlü Direnç kazandı."
@@ -15204,13 +15392,13 @@ local Text_State = readonly({
     Text = "Deipara'nın Lütfu"
   },
   State_51745_Desc = {
-    Text = "Denizin Havarisi 1 kart oynadığında, Dokunaç Sınırını yok sayan [StateArg1] Geçici Dokunaç üretir."
+    Text = "When the Apostle of the Sea plays a card, it generates [StateArg1] Temporary Tentacles that ignore the Tentacle Limit."
   },
   State_51745_Name = {
     Text = "İlahi Vekâlet"
   },
   State_51745_WeaponDesc = {
-    Text = "Denizin Havarisi 1 kart oynadığında, Dokunaç Sınırını yok sayan [StateArg1] Geçici Dokunaç üretir."
+    Text = "When the Apostle of the Sea plays a card, it generates [StateArg1] Temporary Tentacles that ignore the Tentacle Limit."
   },
   State_51811_Name = {
     Text = "Rehber Yelkenin İyileştirme Etkisi"
@@ -15276,7 +15464,7 @@ local Text_State = readonly({
     Text = "<CardKeyWord:Adanmışlığı Aydınlat>"
   },
   State_53673_Desc = {
-    Text = "En fazla 10 Bez Bölünmesi tutabilirsin."
+    Text = "En fazla 10 Bez Bölünmesi bulundurabilirsin."
   },
   State_53673_Name = {
     Text = "Bez Bölünme Sınırı"
@@ -15300,7 +15488,7 @@ local Text_State = readonly({
   },
   State_53758_Name = {Text = "Öfke"},
   State_53759_Desc = {
-    Text = "Tüm Uyanışçıların Karakter Kalkanı kazanımı ve HP Yenilenmesi etkileri ile uygulanan <PowerIconKeywords:STR> azaltma etkisi [DescArg1]% artar. \"Görkemli Bölümler\"in HP Yenilenmesini artır."
+    Text = "Tüm Uyanışçıların Karakter Kalkanı kazanımı ve HP Yenilenmesi etkileri ile uygulanan <ExhaustionIconKeywords:STR> azaltma etkisi [DescArg1]% artar. \"Görkemli Bölümler\"in HP Yenilenmesini artır."
   },
   State_53759_Name = {Text = "Keder"},
   State_53772_Name = {
@@ -15373,10 +15561,10 @@ local Text_State = readonly({
     Text = "Akıl, Hakikat ve Gerçeklik"
   },
   State_54071_Desc = {
-    Text = "Ogier'in Aktif Hasar sayısı +1, [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\"> sürer."
+    Text = "Ogier'in Aktif Hasar sayısı +1, [Layer] <plural value=\"[Layer]\" singular=\"tur\" plural=\"tur\"> sürer."
   },
   State_54071_Name = {
-    Text = "Yedi Sanat, Sekiz Erdem"
+    Text = "Kararlı Adanmışlık"
   },
   State_54121_Desc = {
     Text = "\"Kaos Canavarı\"nın verdiği Temel Hasar bu savaşta [Layer]% artar."
@@ -15427,7 +15615,7 @@ local Text_State = readonly({
     Text = "Çarpık Leş Âlemi"
   },
   State_54798_Desc = {
-    Text = "Tüm Uyananların Ürettiği Kalkan, HP Yenilenmesi ve <PowerIconKeywords:STR> Azaltma etkisi +[StateArg1]%. Görkemli Bölümlerin HP Yenilenmesini artır."
+    Text = "Tüm Uyananların Ürettiği Kalkan, HP Yenilenmesi ve STR Azaltma etkisi +[StateArg1]%. Görkemli Bölümlerin HP Yenilenmesini artır."
   },
   State_54798_Name = {Text = "\"Keder\""},
   State_54799_Desc = {
@@ -15453,23 +15641,23 @@ local Text_State = readonly({
   State_55113_Name = {
     Text = "Çiçekler ve Şiirin Kavuşması"
   },
-  State_55465_Name = {
+  State_55465_Desc = {
     Text = "\"Öfke\" Metaforu’ndan [Layer] yığın tüketerek fazladan [DescArg1] kez Hasar ver"
   },
-  State_55466_Name = {
+  State_55466_Desc = {
     Text = "\"Keder\" Metaforu’ndan [Layer] yığın tüketerek <Heal:[Heal:DescArg1]> HP yenile"
   },
-  State_55467_Name = {
+  State_55467_Desc = {
     Text = "\"Korku\" metaforundan [Layer] yığın tüketerek fazladan [Power:DescArg1] <PowerIconKeywords:STR> kazan"
   },
-  State_55469_Name = {
+  State_55469_Desc = {
     Text = "\"Sevinç\" Metaforu’ndan [Layer] yığın tüketerek fazladan <Energy:[Energy:DescArg1]> Aliemus kazan"
   },
   State_55470_Name = {
     Text = "Kafatası Biçen"
   },
   State_55485_Desc = {
-    Text = "Casiah tarafından oynanan sonraki [Layer] <plural value=\"[Layer]\" singular=\"kart\" plural=\"kart\">, SLD değerinin %8'i kadar gücünü kazanır."
+    Text = "Casiah'ın oynadığı sonraki [Layer] kart, [StateArg1] <PowerIconKeywords:GÜÇ> kazanır."
   },
   State_55485_Name = {
     Text = "Neşeli Kahkaha"
@@ -15486,16 +15674,16 @@ local Text_State = readonly({
   State_55489_Name = {
     Text = "Uzay-Zaman Kıvrımı"
   },
-  State_55806_Name = {
+  State_55806_Desc = {
     Text = "<PoetryKeywords:Sunu>: Tüm düşmanlara olumsuz bir <PVPWonderfulEffectKeywords:Harika Etki> ver ya da tüm müttefiklere olumlu bir <PVPWonderfulEffectKeywords:Harika Etki> ver ya da 1 kart çek ve 1 Arithmetica kazan. Son Sunu 2 kez Etki gösterir."
   },
-  State_55807_Name = {
+  State_55807_Desc = {
     Text = "1 kart çek, 1 Arithmetica kazan"
   },
-  State_55808_Name = {
+  State_55808_Desc = {
     Text = "<PoetryKeywords:Sunu>: Tüm müttefiklere olumlu bir <PVPWonderfulEffectKeywords:Harika Etki> ver ya da 1 kart çek ve 1 Arithmetica kazan. Son Sunu 2 kez Etki gösterir."
   },
-  State_55809_Name = {
+  State_55809_Desc = {
     Text = "Tüm düşmanlara olumsuz <PVPWonderfulEffectKeywords:Harika Etki> uygula"
   },
   State_55811_Desc = {
@@ -15504,13 +15692,13 @@ local Text_State = readonly({
   State_55811_Name = {
     Text = "<ComaColour:Seçim>"
   },
-  State_55813_Name = {
+  State_55813_Desc = {
     Text = "<PoetryKeywords:Sunu>: Tüm düşmanlara olumsuz bir <PVPWonderfulEffectKeywords:Harika Etki> ver ya da 1 kart çek ve 1 Arithmetica kazan. Son Sunu 2 kez Etki gösterir."
   },
-  State_55814_Name = {
+  State_55814_Desc = {
     Text = "<PoetryKeywords:Sunu>: Tüm düşmanlara olumsuz bir <PVPWonderfulEffectKeywords:Harika Etki> ver ya da tüm müttefiklere olumlu bir <PVPWonderfulEffectKeywords:Harika Etki> ver. Son Sunu 2 kez Etki gösterir."
   },
-  State_55816_Name = {
+  State_55816_Desc = {
     Text = "Tüm müttefiklere olumlu <PVPWonderfulEffectKeywords:Harika Etki> uygula"
   },
   State_55824_Desc = {
@@ -15558,7 +15746,7 @@ local Text_State = readonly({
   },
   State_56030_Name = {Text = "Kar"},
   State_56031_Desc = {
-    Text = "Bu tur verilen her bir Hasar örneği için, Geçici Kritik Oranı +[Layer]%."
+    Text = "Bu tur verilen her Aktif Hasar veya Dokunaç Hasarı için Geçici Krit. Oranı +[Layer]%."
   },
   State_56031_Name = {Text = "Kelebek"},
   State_56034_Desc = {
@@ -15566,7 +15754,7 @@ local Text_State = readonly({
   },
   State_56034_Name = {Text = "Metafor"},
   State_56208_Desc = {
-    Text = "Yağmurun Ağıtı: <Heal:[DescArg1]> Can yenile.\nRüzgârın İlahisi: [DescArg2] <PowerIconKeywords:Güç> kazan.\nÇiçek İlahisi: Tüm Uyandırıcılara <Energy:10> Aliemus ver.\nAy İlahisi: Bu tur Kritik Oranı +%30."
+    Text = "Yağmurun Ağıtı: <Heal:[DescArg1]> Can yenile.\nRüzgârın İlahisi: [DescArg2] <PowerIconKeywords:Güç> kazan.\nÇiçek İlahisi: Tüm Uyandırıcılara [DescArg3] Aliemus ver.\nAy İlahisi: Bu tur Kritik Oranı +%[DescArg4]."
   },
   State_56208_Name = {
     Text = "Şiir Sayfası"
@@ -15662,7 +15850,7 @@ local Text_State = readonly({
     Text = "Çiçekler ve Şiir"
   },
   State_56400_Desc = {
-    Text = "\"Darbe\"den sonra, bu Uyandırma'nın Elde bulunan Becerilerini sırayla diğer Becerilere dönüştür: [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "\"Vuruş\" sonrasında, elindeki bu Uyandırıcının Becerilerini sırasıyla diğer Becerilere dönüştür: [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_56400_Name = {
     Text = "Geçmişin Çiçekleri ve Şiirleri"
@@ -15710,7 +15898,7 @@ local Text_State = readonly({
   State_57326_Name = {
     Text = "Geçmişin Çiçekleri ve Şiirleri"
   },
-  State_57335_Name = {
+  State_57335_Desc = {
     Text = "Bu kartın Hasarı, ilave olarak [DescArg1] kat Güç artışı kazanır."
   },
   State_57356_Name = {
@@ -15719,11 +15907,11 @@ local Text_State = readonly({
   State_57368_Name = {
     Text = "Durum@Uçurum Karşı Saldırı Sıçraması"
   },
-  State_57413_Name = {
+  State_57413_Desc = {
     Text = "Her Karakter Kalkanı puanı, bu kartın Hasarını [DescArg1] artırır"
   },
   State_57417_Desc = {
-    Text = "Her Ölüm Direnci tetiklendiğinde, %100 oranında karşılık veren Sabit Hasar ver. Bu savaşta Ölüm Direnci her tetiklendiğinde, Sabit Hasar %25 artar."
+    Text = "Her Ölüm Direnci tetiklendiğinde, %100 oranında karşılık veren <FixedDamage:Sabit Hasar> ver. Bu savaşta Ölüm Direnci her tetiklendiğinde, <FixedDamage:Sabit Hasar> %25 artar."
   },
   State_57417_Name = {
     Text = "Aşk Beşiği"
@@ -15816,7 +16004,7 @@ local Text_State = readonly({
     Text = "Füzyon Seviyesi"
   },
   State_57952_Desc = {
-    Text = "Güç azaldığında, yalnızca Güç yığınlarının %50’si azaltılır."
+    Text = "Alınan GÜÇ Azaltma %50 azalır."
   },
   State_57952_Name = {
     Text = "Derin Dalış"
@@ -15843,7 +16031,7 @@ local Text_State = readonly({
     Text = "İlahi ananın koruması"
   },
   State_57976_Desc = {
-    Text = "\"Karanlığın Çocuğu\" Zorla Birleştirme uygular, mevcut Canının 3 katına eşit Sabit Hasar vererek \"Unutulmuş Başlangıç\"ı vurur."
+    Text = "\"Karanlığın Çocuğu\" Zorla Birleştirme uygular, mevcut Canının 3 katına eşit <FixedDamage:Sabit Hasar> vererek \"Unutulmuş Başlangıç\"ı vurur."
   },
   State_57976_Name = {Text = "Kurban"},
   State_58051_Desc = {
@@ -15899,29 +16087,29 @@ local Text_State = readonly({
   },
   State_58490_Name = {Text = "Uyuşukluk"},
   State_58491_Desc = {
-    Text = "<Remove 1 layer of \"Drowsiness\" whenever a card is played. At the start of the turn, restore to 12 layers of \"Drowsiness\".:Her kart oynandığında “Uyuşukluk”tan 1 katman kaldır. Tur başında “Uyuşukluk”u yeniden 12 katmana çıkar.>"
+    Text = "Her kart oynandığında “Uyuşukluk”tan 1 katman kaldır. Tur başında “Uyuşukluk”u yeniden 12 katmana çıkar."
   },
   State_58491_Name = {Text = "Öfke"},
   State_58492_Desc = {
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_58492_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_58493_Desc = {
-    Text = "<Remove 1 layer of \"Drowsiness\" whenever a card is played. At the start of the turn, restore to 12 layers of \"Drowsiness\".:Her kart oynandığında “Uyuşukluk”tan 1 katman kaldır. Tur başında “Uyuşukluk”u yeniden 12 katmana çıkar.>"
+    Text = "Her kart oynandığında “Uyuşukluk”tan 1 katman kaldır. Tur başında “Uyuşukluk”u yeniden 12 katmana çıkar."
   },
   State_58493_Name = {Text = "Öfke"},
   State_58947_Desc = {
     Text = "Bu aşamada Krit. Oranı + [Layer]%."
   },
-  State_59078_Name = {
+  State_59078_Desc = {
     Text = ", 1 kez kullanılabilir"
   },
-  State_59079_Name = {
+  State_59079_Desc = {
     Text = ", 2 kez kullanılabilir"
   },
-  State_59080_Name = {
+  State_59080_Desc = {
     Text = ", 3 kez kullanılabilir"
   },
   State_59117_Desc = {
@@ -15979,7 +16167,7 @@ local Text_State = readonly({
   State_59439_Name = {
     Text = "Belirli bir Duruma sahipsen iki kat Hasar alırsın."
   },
-  State_59519_Name = {
+  State_59519_Desc = {
     Text = "Çekme Destesi veya Atılmış Kart Desteği’nden 1 Komut Kartı seç ve eline ekle, Arithmetica Maliyetini 0’a ayarla."
   },
   State_59520_Desc = {
@@ -15988,16 +16176,16 @@ local Text_State = readonly({
   State_59520_Name = {
     Text = "<WhiteQuality:Lex Nous>"
   },
-  State_59521_Name = {
+  State_59521_Desc = {
     Text = "Mevcut HP'nin %10'unu kaybet ([DescArg1])"
   },
   State_59522_Desc = {
-    Text = "Kullanıldığında, eldeki bu Uyanışçıya ait olmayan tüm kartları at. 5 Komut dışı kart kazan. Savaş başına bir kez etkisini gösterir."
+    Text = "Kullanıldığında, eldeki bu Uyandırıcıya ait olmayan tüm kartları at. 5 Uyandırıcı olmayan rastgele kart kazan. Savaş başına bir kez etkisini gösterir."
   },
   State_59522_Name = {
     Text = "<WhiteQuality:Lex Volis>"
   },
-  State_59525_Name = {
+  State_59525_Desc = {
     Text = "Bu Komut Kartının sahibi 50 Aliemus kazanır."
   },
   State_59526_Desc = {
@@ -16009,7 +16197,7 @@ local Text_State = readonly({
   State_59534_Name = {
     Text = "Bu işaret mevcut olduğunda, bu kartın Fantazma tetiklemesinin yasak olduğunu gösterir."
   },
-  State_59560_Name = {
+  State_59560_Desc = {
     Text = "Üç Eon’un Yakarışlarını almış bir kart seç ve eline ekle."
   },
   State_59671_Desc = {
@@ -16025,15 +16213,15 @@ local Text_State = readonly({
     Text = "Alındığında diğer tüm yadigârları kaybet. Rastgele 2 Altın Yadigâr kazan."
   },
   State_59878_Desc = {
-    Text = "Tur sonunda, ek olarak 1 yığın \"Kaos\" azalt ve [StateArg1] <PowerIconKeywords:GÜÇ> kazan. Sonradan çağrılan \"N\" klonlarının Can'ı %200 artar ve ölmeleri artık \"N\"nin \"Kaos\" yığınlarını azaltmasına veya <PowerIconKeywords:GÜÇ> kazanmasına neden olmaz."
+    Text = "Tur sonunda fazladan 1 yığın \"Kaos\" kaybeder ve [StateArg1] <PowerIconKeywords:Güç> kazanır. Sonradan çağrılan \"N\" klonlarının canı %200 artar ve öldükten sonra artık \"N\"nin \"Kaos\" yığını kaybetmesine ve <PowerIconKeywords:Güç> kazanmasına yol açmaz."
   },
   State_59878_Name = {
     Text = "Kaosun Gelişi"
   },
-  State_59991_Name = {
+  State_59991_Desc = {
     Text = ", bu kart oynandığında en fazla 5 yığın <EnergyStorageKeywords:Şarj> tüketir"
   },
-  State_59993_Name = {
+  State_59993_Desc = {
     Text = "Kaybedilen HP'nin %10'unu geri kazan ([DescArg1])"
   },
   State_60000_Desc = {
@@ -16048,7 +16236,7 @@ local Text_State = readonly({
   State_60028_Name = {
     Text = "Sayıklama Kafesi"
   },
-  State_60044_Name = {
+  State_60044_Desc = {
     Text = "\"[Layer] kullanım sonra tüketilir\""
   },
   State_60083_Desc = {
@@ -16058,7 +16246,7 @@ local Text_State = readonly({
     Text = "<ReinforceColour:Hisar>"
   },
   State_60083_WeaponDesc = {
-    Text = "Verilen tüm Hasarı [DescArg1]% azalt."
+    Text = "Verilen tüm Hasar [DescArg1]% azalır."
   },
   State_60085_Desc = {
     Text = "Savaş başında ve her tur Geçici Kale kazan. HP’n ne kadar yüksekse, o kadar çok yığın kazanırsın; en fazla 50."
@@ -16067,7 +16255,7 @@ local Text_State = readonly({
     Text = "Nihai Pupa Dönüşümü"
   },
   State_60085_WeaponDesc = {
-    Text = "Verilen tüm Hasarı [DescArg1]% azalt."
+    Text = "Verilen tüm Hasar [DescArg1]% azalır."
   },
   State_60086_Desc = {
     Text = "Savaş başında ve her tur Geçici Kale kazan. HP’n ne kadar yüksekse, o kadar çok yığın kazanırsın; en fazla 25."
@@ -16076,7 +16264,7 @@ local Text_State = readonly({
     Text = "Pupa Dönüşümü"
   },
   State_60086_WeaponDesc = {
-    Text = "Verilen tüm Hasarı [DescArg1]% azalt."
+    Text = "Verilen tüm Hasar [DescArg1]% azalır."
   },
   State_60087_Desc = {
     Text = "Neden olunan Ağır Yıkım etkisi, CP Yenilenmesini [Layer]% azaltır."
@@ -16085,7 +16273,7 @@ local Text_State = readonly({
     Text = "<Rune_14_High:Ağır Yıkım Güçlendirmesi>"
   },
   State_60087_WeaponDesc = {
-    Text = "Verilen tüm Hasarı [DescArg1]% azalt."
+    Text = "Verilen tüm Hasar [DescArg1]% azalır."
   },
   State_60088_Desc = {
     Text = "Her yığın, alınan Hasarı %1 azaltır."
@@ -16103,10 +16291,10 @@ local Text_State = readonly({
     Text = "<ReinforceColour:Hisar>"
   },
   State_60089_WeaponDesc = {
-    Text = "Verilen tüm Hasarı [DescArg1]% azalt."
+    Text = "Verilen tüm Hasar [DescArg1]% azalır."
   },
   State_60106_Desc = {
-    Text = "Tur başında, elindeki rastgele bir kartın Arithmetica Maliyeti 3 olur ve turun sonunda eski haline döner."
+    Text = "Sıra başında eldeki rastgele bir kartın Arithmetica Maliyeti 3 olur ve sıra sonunda eski haline döner."
   },
   State_60106_Name = {
     Text = "Sayıklama Kafesi"
@@ -16157,7 +16345,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_60151_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_60154_Desc = {
     Text = "Şu anda Toplama Modunda. Mekanik Silahlanma Kalkan ve Alarm kazanır, niyetler savunmaya odaklanır."
@@ -16208,7 +16396,7 @@ local Text_State = readonly({
   State_60265_Name = {
     Text = "<BleedingColour:Hemoliz>"
   },
-  State_60279_Name = {
+  State_60279_Desc = {
     Text = "Bu kart turun sonunda tüketilecektir."
   },
   State_60284_Desc = {
@@ -16218,7 +16406,7 @@ local Text_State = readonly({
     Text = "Kırılmaz Kılıç Dizilişi"
   },
   State_60284_WeaponDesc = {
-    Text = "Verilen tüm Hasarı [DescArg1]% azalt."
+    Text = "Verilen tüm Hasar [DescArg1]% azalır."
   },
   State_60297_Desc = {
     Text = "\"@2\" gerçek suretiyle iner, Canı 3 katına çıkar. Her tur, Muhafız’a bir Soru yöneltir ve ele bir \"Tawil’e Cevap\" kartı ekler."
@@ -16243,10 +16431,10 @@ local Text_State = readonly({
     Text = "Bu tur Yüceltme serbest bırakıldıktan sonra, kaybedilen HP’nin %5’ini geri kazan ([DescArg1])."
   },
   State_60315_Name = {Text = "Ağıt"},
-  State_60336_Name = {
+  State_60336_Desc = {
     Text = "1 Arithmetica kazan ve 1 kart çek, ancak bu kart Tüketme ile oyundan çıkar."
   },
-  State_60339_Name = {
+  State_60339_Desc = {
     Text = "Bu tur oynadıktan sonra 1 Arithmetica kazan ve 1 kart çek, ancak bu kart tüketilecektir."
   },
   State_60367_Desc = {
@@ -16332,7 +16520,7 @@ local Text_State = readonly({
     Text = "Bu Uyanışçı Henüz Uyanmamış...\nYenilmek üzereyken Uyanış’a geçecek, Maksimum HP’si %200 artacak ve tüm gücüyle savaşacak."
   },
   State_60487_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_60490_Desc = {
     Text = "Ölümden sonra tüm Uyandıranlar 30 Aliemus kazanır."
@@ -16341,7 +16529,7 @@ local Text_State = readonly({
     Text = "Yaşama Arzusu"
   },
   State_60491_Desc = {
-    Text = "Tüm Uyandıranların neden olduğu Aliemus %50 azalır."
+    Text = "Tüm Uyananların Aliemus Üretimi %50 azalır."
   },
   State_60491_Name = {
     Text = "Ana Ağaç Töreni"
@@ -16382,7 +16570,7 @@ local Text_State = readonly({
     Text = "Kutsallaştırma"
   },
   State_60524_WeaponDesc = {
-    Text = "Verilen tüm Hasarı [DescArg1]% azalt."
+    Text = "Verilen tüm Hasar [DescArg1]% azalır."
   },
   State_60527_Desc = {
     Text = "Oynandığında, Tüketme; düşmanların Geçici GÜÇ’ünü azalt."
@@ -16396,14 +16584,14 @@ local Text_State = readonly({
   State_60543_Name = {
     Text = "Fitil Alevi"
   },
-  State_60554_Name = {
+  State_60554_Desc = {
     Text = "<HuihuanbKeywords:Rondino>"
   },
-  State_60558_Name = {
+  State_60558_Desc = {
     Text = "<HuihuanbKeywords:Rondino>"
   },
   State_60562_Desc = {
-    Text = "Oynandığında, 2 kez Etki gösterir ve \"Yükselen Ezgi\" ye dönüşür."
+    Text = "Oynandığında +1 kez etki eder, <HuihuanaKeywords:Rondino> olur."
   },
   State_60562_Name = {
     Text = "<HuihuanaKeywords:Rondino>"
@@ -16418,21 +16606,21 @@ local Text_State = readonly({
     Text = "Bu kartı oynayarak Hameln'e 3 Aliemus bahşet."
   },
   State_60567_Name = {
-    Text = "<XushiAKeywords:Yükselen Ezgi>"
+    Text = "<XushiBKeywords:Kreşendo>"
   },
-  State_60568_Name = {
-    Text = "<XushiAKeywords:Yükselen Ezgi>"
+  State_60568_Desc = {
+    Text = "<XushiAKeywords:Kreşendo>"
   },
-  State_60569_Name = {
-    Text = "<XushiBKeywords:Yükselen Ezgi>"
+  State_60569_Desc = {
+    Text = "<XushiBKeywords:Kreşendo>"
   },
   State_60570_Desc = {
     Text = "Bu kartı oynayarak Hameln'e 3 Aliemus bahşet."
   },
   State_60570_Name = {
-    Text = "<XushiBKeywords:Yükselen Ezgi>"
+    Text = "<XushiBKeywords:Kreşendo>"
   },
-  State_60571_Name = {
+  State_60571_Desc = {
     Text = "<HuihuanaKeywords:Rondino>"
   },
   State_60576_Desc = {
@@ -16460,7 +16648,7 @@ local Text_State = readonly({
     Text = "Tur sonunda, kullanıcı 5 Aliemus kazanır. Yüceltim tetiklendikten sonra, kullanıcının bu tur oynadığı bir sonraki Komut Kartı Kritik Oranı, Krit. Hasar, Kalkan ve HP Yenilenmesini <WeaponEffect_Num:[StateArg1]%> artırır."
   },
   State_60898_Desc = {
-    Text = "Aktif ve Dokunaç Hasarı alındığında, saldıran Uyandırıcının Taşkınlık ve Komut Kartlarını 1 tur mühürle, 1 <ResentChainsKeywords:Kin Zincirleri> yığınını kaldır."
+    Text = "Aktif ve Dokunaç Hasarı alırken, saldıran Uyandırıcı'nın Taşkınlık ve Komut Kartlarını 1 tur mühürler, 1 <ResentChainsKeywords:Kin Zincirleri> yığınını kaldırır."
   },
   State_60898_Name = {
     Text = "<ResentChainsKeywords1:Kin Zincirleri>"
@@ -16521,7 +16709,7 @@ local Text_State = readonly({
     Text = "Dördüncü Senfoni"
   },
   State_61085_Desc = {
-    Text = "Arithmetica Maliyeti -2, 2 kez Etki gösterir, ardından \"Yükselen Ezgi\" ye dönüşür."
+    Text = "Arithmetica Maliyeti -2. Oynandığında +1 kez etki eder, <HuihuanbKeywords:Rondino> olur."
   },
   State_61085_Name = {
     Text = "<HuihuanbKeywords:Rondino>"
@@ -16614,12 +16802,12 @@ local Text_State = readonly({
     Text = "Silah kullananın Temel Hasarı <WeaponEffect_Num:[StateArg1]%> artar. Savaşın başında, taşıyıcı 25 yığın \"Kar\" kazanır; her kart oynadığında 2 Aliemus kazanır ve 1 yığın kaybeder. \"Kar\" tamamen tükendiğinde, taşıyıcı <WeaponEffect_Num:[StateArg2]%> Kritik Oranı kazanır (şu anda [DescArg1] yığın Kar kaldı)."
   },
   State_65362_Desc = {
-    Text = "[StateArg1] kez Aktif Hasar aldıktan sonra (kalan: [Layer]), eldeki rastgele 1 Komut Kartını dondur."
+    Text = "[StateArg1] <plural value=\"[StateArg1]\" singular=\"kez\" plural=\"kez\"> Aktif Hasar aldıktan sonra (kalan: [Layer]), eldeki 1 Komut Kartını rastgele dondur."
   },
   State_65362_Name = {
     Text = "Ayaz Dönüşü"
   },
-  State_65463_Name = {
+  State_65463_Desc = {
     Text = "5 Kara Mühür puanı kazan"
   },
   State_65490_Desc = {
@@ -16653,19 +16841,19 @@ local Text_State = readonly({
   State_65559_Name = {
     Text = "\"Kadim Kırıntılar\""
   },
-  State_65564_Name = {
+  State_65564_Desc = {
     Text = "\n<D05EX_Relic:Araştırma ekibinin Helot’a dair şüphesi büyüyor ve düşmanlar seni bulmadan önce onları yatıştırmanın bir yolunu bulmalısın.>"
   },
-  State_65565_Name = {
+  State_65565_Desc = {
     Text = "\n<D05EX_Relic:Takımın şüphesini görmezden gel ve ilerlemeye devam et>"
   },
-  State_65566_Name = {
+  State_65566_Desc = {
     Text = "\n<D05EX_Relic:Durumu Araştırma Ekibi’ne açıkla>"
   },
-  State_65567_Name = {
+  State_65567_Desc = {
     Text = "\n<D05EX_Relic:Takım üyelerini daha iyi korumak için Helot’u kısıtla>"
   },
-  State_65568_Name = {
+  State_65568_Desc = {
     Text = "\n<D05EX_Relic:Helot’u kısıtla ve diğer Uyandırıcıların gücünü kullanarak tüm takım üyelerini koru>"
   },
   State_65585_Desc = {
@@ -16681,7 +16869,7 @@ local Text_State = readonly({
     Text = "Zamansız Kilit"
   },
   State_66306_Desc = {
-    Text = "Aktif ve Dokunaç Hasarı alındığında, saldıran Uyandırıcının Taşkınlık ve Komut Kartlarını 1 tur mühürle, 1 <ResentChainsKeywords:Kin Zincirleri> yığınını kaldır."
+    Text = "Aktif ve Dokunaç Hasarı alırken, saldıran Uyandırıcı'nın Taşkınlık ve Komut Kartlarını 1 tur mühürler, 1 <ResentChainsKeywords:Kin Zincirleri> yığınını kaldırır."
   },
   State_66306_Name = {
     Text = "<ResentChainsKeywords1:Kin Zincirleri>"
@@ -16828,7 +17016,7 @@ local Text_State = readonly({
     Text = "Neşeli Plak"
   },
   State_66561_Desc = {
-    Text = "Her 3 turda bir, tüm düşmanlara 1 yığın <VulnerabilityIconKeywords:Savunmasız> ekle. Bir <VulnerabilityIconKeywords:Savunmasız> düşmana Hasar verdikten sonra, onlara [DescArg1] Geçici <PowerIconKeywords:STR> kaybettir; tur başına en fazla 3 kez tetiklenir."
+    Text = "Her 3 turda bir, tüm düşmanlara 1 yığın <VulnerabilityIconKeywords:Savunmasız> ekle. Bir <VulnerabilityIconKeywords:Savunmasız> düşmana Hasar verdikten sonra, onlara [DescArg1] Geçici <ExhaustionIconKeywords:STR> kaybettir; tur başına en fazla 3 kez tetiklenir."
   },
   State_66561_Name = {
     Text = "Bahar Ayini"
@@ -16937,7 +17125,7 @@ local Text_State = readonly({
     Text = "Öldüğünde tüm Canı yenile, Maksimum Can +%100, \"Ruh Vebası\"nı serbest bırak."
   },
   State_67235_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_67237_Desc = {
     Text = "Seviye 10’a ulaşıldığında, niyet \"Yanılsamanın Sonu\"na dönüşür: rakibin maksimum CP’sini 1’e düşürür."
@@ -16959,13 +17147,13 @@ local Text_State = readonly({
     Text = "Öldüğünde tüm Canı yenile, Maksimum Can +%100, \"Şövalye Gayreti\"ni serbest bırak."
   },
   State_67241_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_67242_Desc = {
     Text = "Öldüğünde tüm HP’yi yenile, Maks HP +%100, \"Beden @1yrışması\"nı serbest bırak."
   },
   State_67242_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_67243_Desc = {
     Text = "Tur sonunda bir “Kavanozda Beyin Klonu” çağır. “\"Fıçıdaki Beyin\"” klonu “Ruh Özü Ayrışması”nı tetiklediğinde, buna ek olarak kendi STR’inin %5’ini çalar."
@@ -17007,7 +17195,7 @@ local Text_State = readonly({
     Text = "Öldüğünde tüm Canı yenile, Maksimum Can +%100, \"Birinci Doktrin\"i serbest bırak."
   },
   State_67255_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_67256_Desc = {
     Text = "Çekim aşamasından sonra, elinden rastgele üç Komut Kartı açığa çıkar, birini seçerek ona \"Yankı\" Yakarışı ver ve diğerlerini at."
@@ -17050,7 +17238,7 @@ local Text_State = readonly({
     Text = "Sayısız Kökene Yüzleş"
   },
   State_67418_Desc = {
-    Text = "Kullanıldığında, eldeki bu Uyanışçıya ait olmayan tüm kartları at. 5 Komut dışı kart kazan. Savaş başına bir kez etkisini gösterir."
+    Text = "Kullanıldığında, eldeki bu Uyandırıcıya ait olmayan tüm kartları at. 5 Uyandırıcı olmayan rastgele kart kazan. Savaş başına bir kez etkisini gösterir."
   },
   State_67418_Name = {
     Text = "<WhiteQuality:İleri Lex Volis>"
@@ -17176,7 +17364,7 @@ local Text_State = readonly({
     Text = "Kutsanmış· Uğursuzluk Ritüel Kuşu"
   },
   State_67622_Desc = {
-    Text = "Son 1 Arithmetica'yı tükettiğinde, 2 Arithmetica kazan. Tur başına en fazla 2 kez tetiklenir."
+    Text = "Son 1 Arithmetica tüketildiğinde 2 Arithmetica kazan. Tur başına en fazla iki kez tetiklenir."
   },
   State_67622_Name = {
     Text = "Diferansiyel Motor"
@@ -17309,7 +17497,7 @@ local Text_State = readonly({
   State_67653_Name = {
     Text = "Unutulmuşların Kanı"
   },
-  State_67654_Name = {
+  State_67654_Desc = {
     Text = "Ek olarak [DescArg1] kez etkinleşir"
   },
   State_67656_Desc = {
@@ -17367,7 +17555,7 @@ local Text_State = readonly({
     Text = "Telkâri Akik"
   },
   State_67667_Desc = {
-    Text = "Tur bittikten sonra, tüm Uyananlar 5 Aliemus kazanır. Kalan her bir Arithmetica için, tüm Uyananlar fazladan 3 Aliemus kazanır."
+    Text = "Tur bittikten sonra, tüm Uyandırıcılar 5 Aliemus kazanır. Kalan her bir Arithmetica için, tüm Uyandırıcılar fazladan 3 Aliemus kazanır."
   },
   State_67667_Name = {
     Text = "Prototip Batarya"
@@ -17382,7 +17570,7 @@ local Text_State = readonly({
     Text = "Kullanım Dışı"
   },
   State_67670_Desc = {
-    Text = "Bir Yücelik serbest bırakıldıktan sonra 1 kart çek. HP %25'in altındaysa, fazladan 1 kart daha çek."
+    Text = "Bir Taşkınlık serbest bırakıldıktan sonra 1 kart çek. HP %25'in altındaysa, fazladan 1 kart daha çek."
   },
   State_67670_Name = {
     Text = "Bilgi Çarkı"
@@ -17435,7 +17623,7 @@ local Text_State = readonly({
   State_67704_Name = {
     Text = "İsimsiz Tanrının Peçesi"
   },
-  State_67796_Name = {
+  State_67796_Desc = {
     Text = "<TongxiaoKeywords:Her Şeyi Bilen Hakikat>: Kullanımdan sonra yenilenir ve <Energy:[StateArg1]> Aliemus kazan."
   },
   State_67841_WeaponDesc = {
@@ -17564,7 +17752,7 @@ local Text_State = readonly({
     Text = "Elde edilen tüm Kalkan %33 azaltılır."
   },
   State_70277_Desc = {
-    Text = "Aktif veya Dokunaç Hasarı alındığında, hasarın [StateArg1]%'i Kızıl Ocak'ın iyileşme miktarına dönüştürülür, [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\"> sürer."
+    Text = "Aktif veya Dokunaç Hasarı alındığında, hasarın [StateArg1]%'i Kızıl Ocak'ın iyileşme miktarına dönüştürülür, [Layer] <plural value=\"[Layer]\" singular=\"tur\" plural=\"tur\"> sürer."
   },
   State_70277_Name = {
     Text = "Yaratılış Ayini"
@@ -17596,15 +17784,15 @@ local Text_State = readonly({
   },
   State_70322_Name = {Text = "Son Perde"},
   State_70330_Desc = {
-    Text = "1 tur \"Coşku\" durumu kazan: Takım Hasar Güçlendirmesi [Arg2]% artar."
+    Text = "1 tur boyunca “Coşku” durumu kazan: Hasar Güçlendirmesi +[StateArg2]%."
   },
   State_70330_Name = {Text = "Vecd"},
   State_70346_Desc = {
-    Text = "Tüm düşmanlara [StateArg1] tur boyunca <WeaknessIconKeywords:Weakness> uygula ve bu tur onların <PowerIconKeywords:STR>’ünü [Exhaustion:StateArg3] azalt."
+    Text = "Tüm düşmanlara [StateArg1] tur boyunca <WeaknessIconKeywords:Weakness> uygula ve bu tur onların <ExhaustionIconKeywords:STR>’ünü [Exhaustion:StateArg3] azalt."
   },
   State_70346_Name = {Text = "Lanet"},
   State_70347_Desc = {
-    Text = "Bu tur tüm düşmanların [Exhaustion:StateArg3] <PowerIconKeywords:STR>’ünü azalt."
+    Text = "Bu tur tüm düşmanların [Exhaustion:StateArg3] <ExhaustionIconKeywords:STR>’ünü azalt."
   },
   State_70347_Name = {Text = "Lanet"},
   State_70374_Desc = {
@@ -17684,7 +17872,7 @@ local Text_State = readonly({
     Text = "\"Darbe\" %10/%20 Zehir Hasarı verir, tur başına en fazla 320/640 hasar verir."
   },
   State_70620_Desc = {
-    Text = "Düşmanlar tarafından saldırıya uğradığında, Maksimum HP'mizin %25/%50'sine eşit Sabit Hasar uygula. Bu Hasar %100/%200 Karşı Atak bonusu kazanır ve her turda her bir düşman için en fazla bir kez tetiklenebilir."
+    Text = "Düşmanlar tarafından saldırıya uğradığında, Maksimum HP'mizin %25/%50'sine eşit <FixedDamage:Sabit Hasar> uygula. Bu Hasar %100/%200 Karşı Atak bonusu kazanır ve her turda her bir düşman için en fazla bir kez tetiklenebilir."
   },
   State_70620_Name = {
     Text = "Ritüel hançeri"
@@ -17933,7 +18121,7 @@ local Text_State = readonly({
     Text = "Tur başında Liz 15 Aliemus kazanır. \"Yıkıma Dans\" ile atılan kartlar, 3 tur bekleme süresiyle, bir kez ek bir etki kazanır."
   },
   State_71178_Desc = {
-    Text = "Tur başında Ramona 15 Aliemus kazanır. Ramona’nın oynadığı her 3. Komut Kartı, 1 kez ek bir etki sağlar."
+    Text = "Sıra başında Ramona 15 Aliemus kazanır. Ramona tarafından oynanan her 3. Komut Kartı 1 kez ek bir etki sağlar."
   },
   State_71179_Desc = {
     Text = "Tur başında Uvhash 15 Aliemus kazanır. Uvhash’in Yüceltme Aliemus Tüketimi -10’dur ve her Yüceltme saldığında 5 daha azalır. Her tur 2 kez Yüceltme salabilir."
@@ -17993,7 +18181,7 @@ local Text_State = readonly({
     Text = "Tur başında, Erica 15 Aliemus kazanır. Bir turda 3 Komut Kartı oynadıktan sonra, Erica 1 \"Insight\" kazanır ve bu savaşta \"Elektromanyetik Patlama\"nın Güç ve Tetikte bonuslarını ikiye katlar."
   },
   State_71277_Desc = {
-    Text = "Tur başında Casiah 15 Aliemus kazanır. 1 kart çekmek, Casiah'a 1 Aliemus puanı kazandırır. Casiah Exalt'ı serbest bıraktığında, tüm düşmanlar 32 Güç kaybeder."
+    Text = "Sıra başında Casiah 15 Aliemus kazanır. 1 kart çekmek Casiah'ya 1 Aliemus kazandırır. Casiah Taşkınlık açığa çıkardığında tüm düşmanlar 32 GÜÇ kaybeder."
   },
   State_71278_Desc = {
     Text = "Tur başında Winkle 15 Aliemus kazanır. Başka bir Uyanık her Yücelt’i serbest bıraktığında Winkle 5 Aliemus kazanır ve eldeki \"Yeniden Dövülmüş Psişe\" nin Arithmetica Maliyeti 1 azalır."
@@ -18002,17 +18190,20 @@ local Text_State = readonly({
     Text = "Takım Hasar Güçlendirmesi [StateArg1]% artar, [Layer] <plural value=\"[Layer]\" singular=\"tur\" plural=\"tur\"> sürer."
   },
   State_71279_Name = {Text = "Vecd"},
-  State_71503_Name = {
+  State_71503_Desc = {
     Text = "\"Son Form\": 3 ek kart çek, 3 Arithmetica kazan, tüm düşmanlarda [DescArg1]% <IntoxicationIconKeywords:Poison> tetikle, \"Erime·Doll\"’un Aliemus Sınırını 50 artır, en fazla 3 kez."
   },
   State_71581_Name = {
     Text = "Ruh Dövme Yeteneği"
   },
   State_71589_Name = {
-    Text = "Düşmana 1 Dokunaç Saldırısı tetikle ve 8 iyileştir."
+    Text = "1 Dokunaca saldırmasını emret ve 8 Can yenile."
+  },
+  State_71605_Desc = {
+    Text = "[StateArg1] Kalkan kazan"
   },
   State_71605_Name = {
-    Text = "[StateArg1] Kalkan kazan"
+    Text = "<OrangeQuality:Boyutsal Görüntü: Sanga>"
   },
   State_71650_Desc = {
     Text = "Öldüğünde canlanır ve farklı sayılarda klon çağırır. Şaşırtıcı biçimde, diriliş sırasında hiçbir Kale ya da Bağışıklık etkisi kazanmaz. Etki yine de [Layer] kez tetiklenebilir."
@@ -18133,19 +18324,19 @@ local Text_State = readonly({
   State_72137_Name = {
     Text = "Arithmetica Taşması"
   },
-  State_72206_Name = {
+  State_72206_Desc = {
     Text = "Araştırma İlerlemesi \"[DescArg1]/15\""
   },
-  State_72208_Name = {
+  State_72208_Desc = {
     Text = "Araştırma İlerleyişi \"[DescArg1]/2\""
   },
-  State_72212_Name = {
+  State_72212_Desc = {
     Text = "Araştırma İlerlemesi \"[DescArg1]/10\""
   },
-  State_72213_Name = {
+  State_72213_Desc = {
     Text = "Araştırma İlerlemesi \"[DescArg1]/30\""
   },
-  State_72220_Name = {
+  State_72220_Desc = {
     Text = "Araştırma İlerleyişi \"[DescArg1]/5\""
   },
   State_73518_Desc = {
@@ -18210,28 +18401,31 @@ local Text_State = readonly({
     Text = "Kuşanan Yüceltme kullandıktan sonra, bu tur boyunca Kalkanı ve İyileştirme Güçlendirmesi ikiye katlanır."
   },
   State_74012_Desc = {
-    Text = "Tüm düşmanların maksimum HP'sinin [StateArg1]%'i kadar <RealDamage:Sabit Hasar> ver (en az [DescArg1]). Kullanımdan sonra, \"Kukla: Cehennem\"in özel yeteneği \"Final\"e dönüşür."
+    Text = "Tüm düşmanların maksimum HP'sinin [StateArg1]%'i kadar <FixedDamage:Sabit Hasar> ver (en az [DescArg1]). Kullanımdan sonra, \"Kukla: Cehennem\"in özel yeteneği \"Final\"e dönüşür."
   },
   State_74012_Name = {
     Text = "Yanılsamanın Sonu"
   },
   State_74013_Desc = {
-    Text = "Tüm düşmanların maksimum HP'sinin [StateArg1]%'i kadar <RealDamage:Sabit Hasar> ver. Bu Hasar, büyücülerin maksimum HP'sinin %500'ünden az olamaz. Kullanımdan sonra, \"Kukla: Cehennem\"in özel yeteneği \"Final\"e dönüşür."
+    Text = "Tüm düşmanların maksimum HP'sinin [StateArg1]%'i kadar <FixedDamage:Sabit Hasar> ver. Bu Hasar, büyücülerin maksimum HP'sinin %500'ünden az olamaz. Kullanımdan sonra, \"Kukla: Cehennem\"in özel yeteneği \"Final\"e dönüşür."
   },
   State_74013_Name = {
     Text = "Yanılsamanın Sonu"
   },
   State_74014_Desc = {
-    Text = "Tüm düşmanların maksimum HP'sinin [StateArg1]%'i kadar <RealDamage:Sabit Hasar> ver (bu Hasar, kendi maksimum HP'inin %500'ünden az olamaz), kaybedilen HP'nin %30'unu yenile. Kullanımdan sonra, \"Kukla: Cehennem\"in özel yeteneği \"Final\"e dönüşür."
+    Text = "Tüm düşmanların maksimum HP'sinin [StateArg1]%'i kadar <FixedDamage:Sabit Hasar> ver (bu Hasar, kendi maksimum HP'inin %500'ünden az olamaz), kaybedilen HP'nin %30'unu yenile. Kullanımdan sonra, \"Kukla: Cehennem\"in özel yeteneği \"Final\"e dönüşür."
   },
   State_74014_Name = {
     Text = "Yanılsamanın Sonu"
   },
   State_74015_Desc = {
-    Text = "Tüm düşmanların maksimum HP'sinin [StateArg1]%'i kadar <RealDamage:Sabit Hasar> ver (en az [DescArg1]), <Heal:[Heal:DescArg2]> HP iyileştir ve kullanımdan sonra, \"Kukla: Cehennem\"in özel yeteneği \"Final\"e dönüşür."
+    Text = "Tüm düşmanların maksimum HP'sinin [StateArg1]%'i kadar <FixedDamage:Sabit Hasar> ver (en az [DescArg1]), <Heal:[Heal:DescArg2]> HP iyileştir ve kullanımdan sonra, \"Kukla: Cehennem\"in özel yeteneği \"Final\"e dönüşür."
   },
   State_74015_Name = {
     Text = "Yanılsamanın Sonu"
+  },
+  State_74016_Name = {
+    Text = "(Kullanım Dışı)"
   },
   State_74019_Desc = {
     Text = "Tüm Uyandıranların Zehir, Sayaç ve Temel Hasarı +[Layer]%."
@@ -18245,11 +18439,11 @@ local Text_State = readonly({
   State_74142_Name = {
     Text = "Ruh Dövme Yeteneği"
   },
-  State_74219_Name = {
+  State_74219_Desc = {
     Text = "Oynandıktan sonra eline geri döner"
   },
   State_74273_Desc = {
-    Text = "Helot: Catena Aktif Hasar verdiğinde, [StateArg1]% Kan Akıtma uygula; [Layer] tur sürer."
+    Text = "Helot-catena Aktif Hasar verdiğinde [Layer] <plural value=\"[Layer]\" singular=\"tur\" plural=\"tur\"> süren %[StateArg1] Kanama uygular."
   },
   State_74273_Name = {
     Text = "Kanlı Zincirler"
@@ -18272,26 +18466,28 @@ local Text_State = readonly({
   State_74791_Name = {
     Text = "Keyflare’ın Uyum Şarkısı"
   },
-  State_74809_Name = {
+  State_74809_Desc = {
     Text = "\"Son Form\": 3 ek kart çek, 3 Arithmetica kazan, tüm düşmanlarda [DescArg1]% <IntoxicationIconKeywords:Poison> tetikle, \"Erime·Doll\"’un Aliemus Sınırını 50 artır, en fazla 3 kez."
   },
-  State_74826_Name = {
-    Text = "Rastgele [DescArg1] <FixedDamage:Saf Hasar> [DescArg2] <plural value=\"[DescArg2]\" singular=\"time\" plural=\"times\"> ver (1× <PowerIconKeywords:STR>'den yararlanır)"
+  State_74826_Desc = {
+    Text = "Rastgele [DescArg1] <FixedDamage:Saf Hasar> [DescArg2] <plural value=\"[DescArg2]\" singular=\"kez\" plural=\"kez\"> ver (1× STR'den yararlanır)"
   },
-  State_74827_Name = {
+  State_74827_Desc = {
     Text = "\n+[DescArg1]% Geçici Kritik Oranı ve Krit. Hasar kazan"
   },
-  State_74828_Name = {
-    Text = "\nTüm düşmanlara [DescArg1] <IntoxicationIconKeywords:Zehir> uygula"
+  State_74828_Desc = {
+    Text = "\nTüm düşmanlara [DescArg1] Zehir uygula"
   },
-  State_74829_Name = {
+  State_74829_Desc = {
     Text = "Tüm düşmanlara eksik Canlarının [DescArg1]%'i kadar <FixedDamage:Saf Hasar> ver"
   },
-  State_74830_Name = {
-    Text = "[DescArg1] Güç kazan"
+  State_74830_Desc = {
+    Text = [[
+
+[DescArg1] STR kazan]]
   },
-  State_74831_Name = {
-    Text = "\nTüm Uyananlara <Energy:[DescArg1]> Aliemus bahşet"
+  State_74831_Desc = {
+    Text = "\nTüm Uyananlara [DescArg1] Aliemus bahşet"
   },
   State_74847_Desc = {
     Text = "Takıma Özel: Kuşananın her tur kullandığı ilk Komut Kartının verdiği Temel Hasar <WeaponEffect_Num:[StateArg1]%> artar. Ultra Uzay’a girerlerse, Kuşanan <WeaponEffect_Num:[StateArg2]> Aliemus kazanır."
@@ -18299,48 +18495,50 @@ local Text_State = readonly({
   State_74847_WeaponDesc = {
     Text = "Silah kullananın her tur kullandığı ilk Komut Kartı’nın verdiği Temel Hasar <WeaponEffect_Num:[StateArg1]%> artar. Ultra Uzay’a girerlerse, silah kullanan <WeaponEffect_Num:[StateArg2]> Aliemus kazanır."
   },
-  State_74879_Name = {
+  State_74879_Desc = {
     Text = [[
 
 [DescArg1] Arithmetica kazan]]
   },
-  State_74881_Name = {
-    Text = "\nSeçilen bir Uyandıran'a <Energy:[DescArg1]> Aliemus ver"
+  State_74881_Desc = {
+    Text = "\nSeçilen bir Uyandıran'a [DescArg1] Aliemus ver"
   },
-  State_74882_Name = {
-    Text = "\n[DescArg1] <ProficientInRealmsIconKeywords:Diyar Ustalığı> kazan"
+  State_74882_Desc = {
+    Text = "\n[DescArg1] Diyar Ustalığı kazan"
   },
-  State_74883_Name = {
-    Text = "\nOynanan sonraki [DescArg1] Komut Kartı fazladan bir <Posse:[DescArg2]> Keyflare verir"
+  State_74883_Desc = {
+    Text = "\nOynanan sonraki [DescArg1] Komut Kartı fazladan bir [DescArg2] Keyflare verir"
   },
-  State_74884_Name = {
-    Text = "\nBu tur kazanılan <RetaliateIconKeywords:Sayaç> ile uygulanan <IntoxicationIconKeywords:Zehir> ve <BleedingIconKeywords:Kan Akıtma> her biri +[DescArg1]%"
+  State_74884_Desc = {
+    Text = "\nBu tur kazanılan Sayaç ile uygulanan Zehir ve Kan Akıtma her biri +[DescArg1]%"
   },
-  State_74885_Name = {
-    Text = "\nTüm Uyananlara <Energy:[DescArg1]> Aliemus bahşet"
+  State_74885_Desc = {
+    Text = "\nTüm Uyananlara [DescArg1] Aliemus bahşet"
   },
-  State_74887_Name = {
-    Text = "[DescArg1] Kalkan Puanı kazan"
-  },
-  State_74888_Name = {
-    Text = "\n<DeathResistanceIconKeywords:Ölüm Direnci>'ni +[DescArg1]% artır"
-  },
-  State_74889_Name = {
+  State_74887_Desc = {
     Text = [[
 
-[DescArg1] <RetaliateIconKeywords:Counter> kazan]]
+[DescArg1] Kalkan kazan]]
   },
-  State_74890_Name = {
+  State_74888_Desc = {
+    Text = "\nÖlüm Direnci'ni +[DescArg1]% artır"
+  },
+  State_74889_Desc = {
+    Text = [[
+
+[DescArg1] Counter kazan]]
+  },
+  State_74890_Desc = {
     Text = "Tüm düşmanlardan [DescArg1] Geçici GÜÇ Çal"
   },
-  State_74891_Name = {
-    Text = "Rastgele [DescArg1] <FixedDamage:Saf Hasar> [DescArg2] <plural value=\"[DescArg2]\" singular=\"time\" plural=\"times\"> ver (1× <PowerIconKeywords:STR>'den yararlanır)"
+  State_74891_Desc = {
+    Text = "Rastgele [DescArg1] <FixedDamage:Saf Hasar> [DescArg2] <plural value=\"[DescArg2]\" singular=\"kez\" plural=\"kez\"> ver (1× STR'den yararlanır)"
   },
   State_74910_Desc = {
     Text = "Takım Özgünlüğü: Kullanan Uyandırıcı \"Ramona\" ise, aşama tamamlandığında kazanılan Afinite +<WeaponEffect_Num:[StateArg1]%>."
   },
   State_74910_WeaponDesc = {
-    Text = "Eğer kuşanan Uyanışçı \"Ramona\" ise, seviye tamamlandığında kazanılan Afinite <WeaponEffect_Num:[StateArg1]%> artar."
+    Text = "Kuşanan \"Ramona\" ise, bir seviye tamamlandığında kazanılan Afinite <WeaponEffect_Num:[StateArg1]%> artar."
   },
   State_74932_Desc = {
     Text = "\"Darbe\" Komutu, \"Savunma\" Komutu veya \"Beceri\" Komutu oynamak, sırasıyla Tabu Ticareti’nin 1., 2. veya 3. etkisini güçlendirir."
@@ -18507,7 +18705,7 @@ local Text_State = readonly({
   State_76435_Name = {
     Text = "Prizmatik Mercek"
   },
-  State_76528_Name = {
+  State_76528_Desc = {
     Text = "Bu kart \"Darbe\" olarak kabul edilir"
   },
   State_76529_Desc = {
@@ -18662,7 +18860,7 @@ local Text_State = readonly({
     Text = "<D13Colour:Fobik Takıntı>"
   },
   State_80575_Desc = {
-    Text = "<After suffering active damage or Tentacle damage, remove an equivalent amount of \"Old Embers\" and lose 300% of the removal amount in life; when suffering other damage, remove half. The number of \"Old Embers\" resets each round.:Etkin Hasar veya Dokunaç Hasarı aldıktan sonra, eşdeğer miktarda “Eski Köz”ü kaldır ve kaldırılan miktarın %300’ü kadar Can kaybet; başka tür Hasar aldığında ise bunun yarısını kaldır. “Eski Köz” sayısı her tur başında sıfırlanır.>"
+    Text = "Aktif Hasar veya Dokunaç Hasarı aldıktan sonra, eşdeğer miktarda \"Kadim Korlar\" kaldır ve kaldırılan miktarın %300’ü kadar Can kaybet; diğer tür Hasar aldığında, yarısını kaldır. \"Kadim Korlar\" sayısı her tur yenilenir."
   },
   State_80575_Name = {
     Text = "Eski Günlerin Közleri"
@@ -18689,7 +18887,7 @@ local Text_State = readonly({
     Text = "Kovan Empatisi: Miras"
   },
   State_80778_Desc = {
-    Text = "Ölümden sonra, diğer müttefikler 1 yığın \"Geçici Delilik\" kazanır."
+    Text = "Ölümden sonra, diğer müttefikler 1 yığın \"Geçici <MadnessIconKeywords:Delilik>\" kazanır."
   },
   State_80778_Name = {
     Text = "Kovan Empatisi: Füzyon"
@@ -18701,7 +18899,7 @@ local Text_State = readonly({
     Text = "Kritik Oranı-"
   },
   State_80783_Desc = {
-    Text = "Tur sonunda, 1 yığın \"Delilik\" kazan."
+    Text = "Tur sonunda, 1 yığın \"<MadnessIconKeywords:Delilik>\" kazan."
   },
   State_80783_Name = {
     Text = "Akrabalık Bağı"
@@ -18713,13 +18911,13 @@ local Text_State = readonly({
     Text = "Kovan Empatisi: Fisyon"
   },
   State_80785_Desc = {
-    Text = "GÜÇ Azaltma bu düşmana yalnızca %50 etkili olur. Her Taşkınlık kullandığınızda, 1 yığın \"Geçici Delilik\" kazan."
+    Text = "GÜÇ Azaltma bu düşmana yalnızca %50 etkili olur. Her Taşkınlık kullandığınızda, 1 yığın \"Geçici <MadnessIconKeywords:Delilik>\" kazan."
   },
   State_80785_Name = {
     Text = "Kovan Empatisi: Boyut"
   },
   State_80788_Desc = {
-    Text = "GÜÇ Azaltma bu düşmana yalnızca %25 etkili olur. Her Taşkınlık kullandığınızda, 1 yığın \"Geçici Delilik\" kazan."
+    Text = "GÜÇ Azaltma bu düşmana yalnızca %25 etkili olur. Her Taşkınlık kullandığınızda, 1 yığın \"Geçici <MadnessIconKeywords:Delilik>\" kazan."
   },
   State_80788_Name = {
     Text = "Kovan Empatisi: Boyut"
@@ -18735,16 +18933,10 @@ local Text_State = readonly({
     Text = "Kozmik Eter"
   },
   State_80792_Desc = {
-    Text = "Her Taşkınlık kullandığınızda, 1 yığın \"Geçici Delilik\" kazan."
+    Text = "Her Taşkınlık kullandığınızda, 1 yığın \"Geçici <MadnessIconKeywords:Delilik>\" kazan."
   },
   State_80792_Name = {
     Text = "Kovan Empatisi: Boyut"
-  },
-  State_80794_Desc = {
-    Text = "Kartlar oynanamaz ve tur sonunda elde kalır."
-  },
-  State_80794_Name = {
-    Text = "<Boundkeywords:Bağlama>"
   },
   State_80807_Desc = {
     Text = "Beşinci tur başladığında ya da ölmek üzereyken, diğer tüm düşmanları kaldır ve niyeti \"Başkalaşım Anı\"na çevir."
@@ -18759,13 +18951,13 @@ local Text_State = readonly({
     Text = "<PVPVoidKeyColour:Yanılsama>"
   },
   State_80810_Desc = {
-    Text = "<After suffering active damage or Tentacle damage, remove an equivalent amount of \"Old Embers\" and lose 300% of the removal amount in life; when suffering other damage, remove half. The number of \"Old Embers\" resets each round.:Etkin Hasar veya Dokunaç Hasarı aldıktan sonra, eşdeğer miktarda “Eski Köz”ü kaldır ve kaldırılan miktarın %300’ü kadar Can kaybet; başka tür Hasar aldığında ise bunun yarısını kaldır. “Eski Köz” sayısı her tur başında sıfırlanır.>"
+    Text = "Aktif Hasar veya Dokunaç Hasarı aldıktan sonra, eşdeğer miktarda \"Kadim Korlar\" kaldır ve kaldırılan miktarın %300’ü kadar Can kaybet; diğer tür Hasar aldığında, yarısını kaldır. \"Kadim Korlar\" sayısı her tur yenilenir."
   },
   State_80810_Name = {
     Text = "Eski Günlerin Közleri"
   },
   State_80827_Desc = {
-    Text = "Her 15 oynanan kart için, mevcut Niyet’i \"Travma Darbesi\" ile değiştir (şu anda kalan [Layer] kart)."
+    Text = "Oynanan her 15 kartta bir, mevcut niyeti \" Travma Darbesi\" ile değiştir (şu anda kalan[Layer] <plural value=\"[Layer]\" singular=\"kart\" plural=\"kart\">.)."
   },
   State_80827_Name = {
     Text = "Öfkenin Cezası"
@@ -18988,7 +19180,7 @@ local Text_State = readonly({
   State_84140_Name = {
     Text = "Gürültülü Okyanus"
   },
-  State_84184_Name = {
+  State_84184_Desc = {
     Text = "Ek olarak [Layer]% STR bonusu kazanır"
   },
   State_84255_Desc = {
@@ -19071,7 +19263,7 @@ local Text_State = readonly({
     Text = "\"Boyun Eğmez Yürek\""
   },
   State_89447_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>: Maksimum El Boyutu + [StateArg2]. \"Taşkınlık\"tan sonra [StateArg1] Arithmetica kazan."
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: Maksimum El Boyutu + [StateArg3]. \"Çılgınlık Patlaması\" sonrasında, elindeki temel hesaplama gücü maliyeti [StateArg1] olan \"Yetenek\"lerin hesaplama gücü maliyeti [StateArg2] azalır."
   },
   State_89447_Name = {
     Text = "Dayanılmaz Özgürlük"
@@ -19183,29 +19375,29 @@ local Text_State = readonly({
   State_90294_Name = {
     Text = "<Corrosion:Aşınma>"
   },
-  State_90591_Name = {
+  State_90591_Desc = {
     Text = "Eline [Layer] adet \"Kavrayış\" kartı al"
   },
-  State_90594_Name = {
+  State_90594_Desc = {
     Text = "[Layer] Geçici Alarm ile"
   },
-  State_90599_Name = {
+  State_90599_Desc = {
     Text = "Tüm Uyananlar [Layer] Aliemus kazanır."
   },
-  State_90600_Name = {
+  State_90600_Desc = {
     Text = "[Layer] Keyflare puanı kazan"
   },
-  State_90601_Name = {
+  State_90601_Desc = {
     Text = "([DescArg1] <harmonyKeyWord: \"Seasoning\"> deneme kaldı)"
   },
-  State_90603_Name = {
+  State_90603_Desc = {
     Text = "[Layer] Geçici GÜÇ kazan"
   },
-  State_90604_Name = {
+  State_90604_Desc = {
     Text = "[Layer] HP yeniler, kaybedilen HP ile artar"
   },
   State_90696_Desc = {
-    Text = "Oynamadan önce, içine yerleştirmek ve etkisini tetiklemek için 1 “Baharat” keşfet; Reis Savaşı sırasında uyumlandırma denemelerinin sayısını 1 artırır."
+    Text = "Oynamadan önce, içine yerleştirmek ve etkisini tetiklemek için 1 \"Baharat\" keşfet; Reis Savaşı sırasında uyumlandırma denemelerinin sayısını 1 artırır."
   },
   State_90696_Name = {
     Text = "<harmonyKeyWord:Harmanlama>"
@@ -19213,12 +19405,12 @@ local Text_State = readonly({
   State_91106_Desc = {
     Text = "Her bir \"Coşku\" yığını, verilen Aktif Hasar ve Dokunaç Hasarı’nın %10’unu <BleedingIconKeywords:Kan Akıtma> yığınlarına dönüştürür."
   },
-  State_91106_Name = {Text = "Vahşet"},
+  State_91106_Name = {Text = "Hararet"},
   State_91165_Name = {
     Text = "Solgun Yumurta"
   },
   State_91235_Desc = {
-    Text = "Can kaybedildiğinde, eşit sayıda yığın azaltılır. Yaralanma 0'a ulaştığında, tüm Uyandırıcılar 10 Aliemus kazanır ve Yaralanma yığınları sıfırlanır."
+    Text = "Can kaybedildiğinde eşit sayıda yığın azaltılır. Yaralanma 0'a ulaştığında tüm Uyandırıcılar 10 Aliemus kazanır ve Yaralanma yığınları sıfırlanır."
   },
   State_91235_Name = {Text = "Yaralanma"},
   State_91236_Name = {
@@ -19439,7 +19631,7 @@ local Text_State = readonly({
     Text = "Gulyabani Nöbeti Süzüşü"
   },
   State_95937_Desc = {
-    Text = "<PVPWeaponKeywords:Kader Çarkı>: \"Exalt\" kullandıktan sonra, öncelikle kendi \"Yetenek\" kartlarını tercih ederek [StateArg1] kart çek ve onların Arithmetica Maliyetini [StateArg2] azalt."
+    Text = "<PVPWeaponKeywords:Kader Çarkı>: \"Taşkınlık\" sonrasında, kendi \"Beceri\" kartlarına öncelik vererek [StateArg1] <plural value=\"[StateArg1]\" singular=\"kart\" plural=\"kart\"> çek ve bunların Arithmetica Maliyetini [StateArg2] azalt."
   },
   State_95937_Name = {
     Text = "Makabre Lezzetler"
@@ -19452,7 +19644,7 @@ local Text_State = readonly({
     Text = "Verilen hasar geçici olarak %30 azalır."
   },
   State_95943_Name = {
-    Text = "Doğrudan Müdahale"
+    Text = "Önden Doğrudan Müdahale"
   },
   State_95944_Desc = {
     Text = "Takıma Özel: Taşıyıcının Temel Hasarı +<WeaponEffect_Num:[StateArg1]%> Bu keşif boyunca, taşıyıcı her düşman öldürdüğünde, Krit. Oranı +%2 ve Yüceltme Temel Hasarı +<WeaponEffect_Num:[StateArg2]%> olur, en fazla 10 defaya kadar birikir. Mevcut Diyar Caro ise, taşıyıcı Embriyo'yu doğrudan tükettiğinde fazladan <WeaponEffect_Num:[StateArg4]> Aliemus kazanır (bekleme süresi 3 tur)."
@@ -19466,7 +19658,9 @@ local Text_State = readonly({
   State_95949_Desc = {
     Text = "Oynandıktan sonra, Doresain <Guaiwucanhai:Enkaz>’ının yarısını kaybeder."
   },
-  State_95949_Name = {Text = "Pusu"},
+  State_95949_Name = {
+    Text = "Pusu Birikimi"
+  },
   State_95953_Desc = {
     Text = "Ölüm Direnci’nin İyileştirme etkisi 5 kat artar."
   },
@@ -19490,7 +19684,7 @@ local Text_State = readonly({
     Text = "Kuşananın Temel Hasarı +<WeaponEffect_Num:[StateArg1]%>%. Kuşanan her düşman öldürdüğünde, <WeaponEffect_Num:[DescArg1]> kadar Kızıl Ocak biriktir."
   },
   State_95966_Desc = {
-    Text = "Sonraki turun başında, bu Uyanan’dan [Layer] kart çek."
+    Text = "Tur başında, bu Uyandırıcının [Layer] <plural value=\"[Layer]\" singular=\"kart\" plural=\"kart\"> çek."
   },
   State_95966_Name = {
     Text = "Zalim Saygı"
@@ -19570,7 +19764,7 @@ local Text_State = readonly({
   State_96416_Name = {
     Text = "Krit. Direnci"
   },
-  State_96603_Name = {
+  State_96603_Desc = {
     Text = "Bu tur oynanmazsa, bir sonraki turun başında \"Uyum\" etkisini bir kez tetikle."
   },
   State_96610_Name = {
@@ -19586,13 +19780,13 @@ local Text_State = readonly({
     Text = "<ExclamationPointColour:Karanlık Alev>"
   },
   State_96719_Desc = {
-    Text = "Bu tur <BurningKeywords:Yanma> içeren kartlar oynarken artık <Heat:Karanlık Alev> kazanmazsın. Bunun yerine, söz konusu kartın etkisini iki kez uygulatmak için 1 yığın <Heat:Karanlık Alev> tüket. Tur sonunda tüm <Heat:Karanlık Alev>i temizle."
+    Text = "Bu tur <BurningKeywords:Yanma> içeren kartlar oynarken artık Karanlık Alev kazanmazsın. Bunun yerine, söz konusu kartın etkisini iki kez uygulatmak için 1 yığın <Heat:Karanlık Alev> tüket. Tur sonunda tüm <Heat:Karanlık Alev>i temizle."
   },
   State_96719_Name = {
     Text = "Sonsuz Yanış"
   },
   State_96731_Desc = {
-    Text = "Bu tur <BurningKeywords:Yanma> içeren kartlar oynarken artık <Heat:Karanlık Alev> kazanmazsın. Bunun yerine, söz konusu kartın etkisini iki kez uygulatmak için 1 yığın <Heat:Karanlık Alev> tüket. Tur sonunda tüm <Heat:Karanlık Alev>i temizle."
+    Text = "Bu tur <BurningKeywords:Yanma> içeren kartlar oynarken artık Karanlık Alev kazanmazsın. Bunun yerine, söz konusu kartın etkisini iki kez uygulatmak için 1 yığın <Heat:Karanlık Alev> tüket. Tur sonunda tüm <Heat:Karanlık Alev>i temizle."
   },
   State_96731_Name = {
     Text = "<Overload:Sonsuz Yanış>"
@@ -19627,7 +19821,7 @@ local Text_State = readonly({
   State_96744_Desc = {
     Text = "Alınan Aktif Hasar ve Kanama yığınları +%50. Hasar alındığında veya turun başında kaldırılır."
   },
-  State_96744_Name = {Text = "Gedik"},
+  State_96744_Name = {Text = "(Gedik)"},
   State_96774_Desc = {
     Text = "Her Kritik Hasar aldığında, %3 Geçici Kritik Direnci kazan."
   },
@@ -19723,7 +19917,7 @@ local Text_State = readonly({
     Text = "Çekildiğinde, kendine 1 tur boyunca Zayıflık uygula. Kullanıldığında, tüm düşmanlara 1 tur boyunca Zayıflık uygula. Satılamaz."
   },
   State_97219_Desc = {
-    Text = "Wanda'nın oynadığı sonraki <plural value=\"[Layer]\" singular=\"kart\" plural=\"kart\"> 1 ek kez etkili olur."
+    Text = "Wanda'nın oynadığı sonraki [Layer] <plural value=\"[Layer]\" singular=\"kart\" plural=\"kart\"> 1 ek kez etkili olur."
   },
   State_97219_Name = {
     Text = "Dikenlerin Kraliçesi"
@@ -19758,7 +19952,7 @@ local Text_State = readonly({
     Text = "<ReinforceColour:Hisar>"
   },
   State_97744_WeaponDesc = {
-    Text = "Verilen tüm Hasarı [DescArg1]% azalt."
+    Text = "Verilen tüm Hasar [DescArg1]% azalır."
   },
   State_97938_Desc = {
     Text = "Final Hasar [DescArg1]% artar."
@@ -19797,7 +19991,7 @@ local Text_State = readonly({
     Text = "Bu Uyandırıcı hâlâ Uyanmamış... Yenilmek üzereyken Uyanacak, Canını geri kazanacak ve gerçek suretinde savaşmaya başlayacak."
   },
   State_98060_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_98068_Desc = {
     Text = "\"Alevlenme\" 10 yığına ulaştığında, 2 Arithmetica kazan ve tüm \"Güneş Patlaması\"nı \"Milyar Parıltı\"ya Yükselt."
@@ -19806,28 +20000,28 @@ local Text_State = readonly({
     Text = "<BaoyanKeywords:Alevlenme>"
   },
   State_98139_Desc = {
-    Text = "<Randomly <BurningKeywords:Burn> 1 card from the opponent's hand at the start of their turn.:Rakibin turunun başında, elindeki kartlardan rastgele 1 tanesini <BurningKeywords:Yak>.>"
+    Text = "Rakibin turu başladıktan sonra rastgele 1 El kartını <BurningKeywords:Yak>."
   },
   State_98139_Name = {
     Text = "Karma Kozu Yeniden Alevlenir"
   },
   State_98140_Desc = {
-    Text = "<After accumulating 10 stacks of <MonsterExFlameKeywords:Combust>, switch intention to the extremely high-damage \"Hyperflare\"!:<MonsterExFlameKeywords:Alevlenme> 10 yığına ulaştığında, niyeti son derece yüksek Hasarlı \"Milyar Parıltı\"ya çevir!>"
+    Text = "10 kat <MonsterExFlameKeywords:Yanma> biriktirdikten sonra niyet son derece yüksek hasarlı \"Hiper Parlama\"ya geçer!"
   },
   State_98140_Name = {
     Text = "<BurningColor:Alevlenme>"
   },
   State_98147_Desc = {
-    Text = "Düşman <BurningKeywords:Burn> içeren kartlar oynadığında, 1 yığın <MonsterExFlameKeywords:Combust> kazan, ancak geçici olarak [DescArg1] <PowerIconKeywords:STR> kaybet."
+    Text = "Düşman <BurningKeywords:Burn> içeren kartlar oynadığında, 1 yığın <MonsterExFlameKeywords:Combust> kazan, ancak geçici olarak [DescArg1] <ExhaustionIconKeywords:STR> kaybet."
   },
   State_98147_Name = {
     Text = "Sönmeyen Alev"
   },
   State_98148_Desc = {
-    Text = "<This Awakener is still not Roused... They will Rouse when about to be defeated, discard all remaining hand cards and grant <BurningKeywords:Burn>, restore HP, and fight with full power.:Bu Uyandıran hâlâ Henüz Uyanmamış… Yenilginin eşiğine geldiğinde Uyanacak, elinde kalan tüm kartları atıp <BurningKeywords:Yak> verecek, Canını yenileyecek ve tüm kudretiyle savaşacak.>"
+    Text = "Bu Uyandırıcı henüz uyanmamış… Yenilginin eşiğine geldiğinde uyanır, kalan tüm El kartlarını atar ve <BurningKeywords:Yakma> uygular, HP'yi yeniler ve gerçek formuyla savaşa başlar."
   },
   State_98148_Name = {
-    Text = "Uyanmamış"
+    Text = "Henüz Uyanmamış"
   },
   State_98302_Desc = {
     Text = "Takıma Özel: Taşıyıcının verdiği Temel Hasar +<WeaponEffect_Num:[StateArg1]%> ve GÜÇ Üretimi +<WeaponEffect_Num:[StateArg2]%>. Taşıyıcının Komut Kartı oynandıktan sonra, taşıyıcının SLD'sinin <WeaponEffect_Num:[StateArg3]%>'ine eşit Geçici GÜÇ kazan; bu etki tur başına en fazla 5 kez tetiklenir."
@@ -19910,13 +20104,13 @@ local Text_State = readonly({
   State_98444_WeaponDesc = {
     Text = "Kuşananın verdiği Temel Hasar <WeaponEffect_Num:[StateArg1]%> artar. Kuşananın 5 Komut Kartı oynanmasının ardından, kuşanan [StateArg2]% Geçici Kritik Oranı kazanır ve bu etki her turda yalnızca bir kez tetiklenebilir (şu anda oynanan kart sayısı [DescArg1]/5)."
   },
-  State_98466_Name = {
+  State_98466_Desc = {
     Text = "<HuoyanKeywords1:Fiamma1>"
   },
-  State_98468_Name = {
+  State_98468_Desc = {
     Text = "<HuoyanKeywords3:Fiamma3>"
   },
-  State_98470_Name = {
+  State_98470_Desc = {
     Text = "<HuoyanKeywords2:Fiamma2>"
   },
   State_98474_Desc = {
@@ -19990,7 +20184,7 @@ local Text_State = readonly({
     Text = "Her kart çektiğinde veya attığında [Arg1] Geçici GÜÇ kazan, en fazla [Arg2] Geçici GÜÇ’e kadar."
   },
   State_98560_Desc = {
-    Text = "Tüm Uyananlar [Arg1]% artırılmış Temel Hasar verir. Exalt’ı serbest bırakmadan önce, Exalt’ı serbest bırakan Uyanan’ın verdiği Temel Hasar geçici olarak [Arg2]% artar."
+    Text = "All Awakeners Base DMG +[Arg1]%. Immediately before unleashing Exalt, temporarily increase the Base DMG dealt by this Awakener by [Arg2]%."
   },
   State_98561_Desc = {
     Text = "Tur başında, HP %50’nin altındaysa, geçici olarak Hasar Güçlendirmesi +[Arg1]% kazan. HP %25’in altındaysa, [Arg2] ek kart çek ve [Arg2] Arithmetica kazan."
@@ -20032,7 +20226,7 @@ local Text_State = readonly({
     Text = "Savaşın başında, tüm düşmanlara [Arg1] Zayıflık ve Savunmasız uygula. Bu etki \"Yok Oluş\"tan sonra da tetiklenir, ancak 3 tur bekleme süresi vardır."
   },
   State_98577_Desc = {
-    Text = "Tüm Uyananlar [Arg1]% artırılmış Temel Hasar verir. Exalt’ı serbest bırakmadan önce, Exalt’ı serbest bırakan Uyanan’ın verdiği Temel Hasar geçici olarak [Arg2]% artar."
+    Text = "All Awakeners Base DMG +[Arg1]%. Immediately before unleashing Exalt, temporarily increase the Base DMG dealt by this Awakener by [Arg2]%."
   },
   State_98579_Desc = {
     Text = "Tur başında, HP %50’nin altındaysa, geçici olarak Hasar Güçlendirmesi +[Arg1]% kazan. HP %25’in altındaysa, [Arg2] ek kart çek ve [Arg2] Arithmetica kazan."
@@ -20065,7 +20259,7 @@ local Text_State = readonly({
     Text = "Her tur ilk \"Posse\"ni kullandıktan sonra, tüm düşmanlara [Arg1] Zehir uygula ve [Arg2] Sayaç kazan."
   },
   State_98596_Desc = {
-    Text = "Her turdaki ilk \"Posse\", harcanan Keyflare’in [Arg1]%’ini iade eder."
+    Text = "Her turdaki ilk \"Müfreze\", harcanan Keyflare'in %[Arg1] kadarını iade eder."
   },
   State_98597_Desc = {
     Text = "Keyflare Uyandırma kullanıldıktan sonra [Arg1] HP yeniler ve [Arg2] Keyflare verir."
@@ -20113,7 +20307,7 @@ local Text_State = readonly({
     Text = "\"Exalt\" her 5 kullanımından sonra, bir sonraki [Arg1] Türetilmemiş Komut Kartı 1 kez ek olarak etki eder."
   },
   State_98615_Desc = {
-    Text = "Her turdaki ilk \"Posse\", harcanan Keyflare’in [Arg1]%’ini iade eder."
+    Text = "Her turdaki ilk \"Müfreze\", harcanan Keyflare'in %[Arg1] kadarını iade eder."
   },
   State_98616_Desc = {
     Text = "Tüm Uyanmışların HP İyileştirme ve Karakter Kalkanı temel Etkileri [Arg1]% artar."
@@ -20153,6 +20347,12 @@ local Text_State = readonly({
   },
   State_98632_Desc = {
     Text = "Savaşın başında [Arg1]% Hasar Güçlendirmesi kazan. Her tur ilk kez Sayaç elde ettiğinde 1/2 Arithmetica kazan."
+  },
+  State_98685_Desc = {
+    Text = "Kart Atılmış Kart Destesine girmez, bunun yerine elinde kalır."
+  },
+  State_98685_Name = {
+    Text = "<RetainIconKeywords:Sakla>"
   },
   State_98686_Desc = {
     Text = "Bir sonraki [Layer] Türetilmemiş Komut Kartı 1 kez ek olarak etki eder."

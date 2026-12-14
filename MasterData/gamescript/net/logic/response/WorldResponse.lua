@@ -141,6 +141,13 @@ end
 
 RPC("T")
 
+function WorldResponse:OnSyncFreeRewind(data)
+  Logger.Proto("WorldResponse:OnSyncFreeRewind: data =", table.tostring(data))
+  self:Dispatch("OnSyncFreeRewind", data)
+end
+
+RPC("T")
+
 function WorldResponse:OnSyncSchoolArgs(data)
   Logger.Proto("WorldResponse:OnSyncSchoolArgs: data =", table.tostring(data))
   self:Dispatch("OnSyncSchoolArgs", data)
@@ -359,7 +366,6 @@ end
 RPC("S", "S", "I")
 
 function WorldResponse:LogStage(msg, wid, tid)
-  Logger.Proto("LogStage: msg =%s wid=%s tid=%s", msg, wid, tid)
   self:Dispatch("LogStage", msg, wid, tid)
 end
 

@@ -13,7 +13,7 @@ local Text_TipsType = readonly({
     Text = "Auflösungswechsel bestätigen"
   },
   TipsType_100002_Desc = {
-    Text = "Warten auf {s1}, um eine Rematch-Einladung anzunehmen"
+    Text = "Wartet auf {s1}, Ihre Einladung anzunehmen..."
   },
   TipsType_100002_RightBtnDesc = {Text = "Abbrechen"},
   TipsType_100002_Title = {
@@ -507,10 +507,10 @@ local Text_TipsType = readonly({
     Text = "Reparatur abgeschlossen"
   },
   TipsType_10133_Desc = {
-    Text = "GM fügte Gegenstand hinzu, entsprechend dem Gegenstandsnamen[\"..arg1..\"] wurde kein passender Gegenstand gefunden"
+    Text = "Beim GM-Hinzufügen konnte anhand des Gegenstandsnamens [{s1}] kein entsprechender Gegenstand gefunden werden."
   },
   TipsType_10134_Desc = {
-    Text = "Ereignis[\"..arg1..\"]existiert nicht"
+    Text = "Ereignis [{s1}] existiert nicht."
   },
   TipsType_10135_Desc = {
     Text = "Aktuell: Drücke {s1}"
@@ -626,9 +626,7 @@ local Text_TipsType = readonly({
   TipsType_10172_Desc = {
     Text = "Veränderung erfolgreich"
   },
-  TipsType_10173_Desc = {
-    Text = "Bereits in die Zwischenablage kopiert"
-  },
+  TipsType_10173_Desc = {Text = "Kopiert"},
   TipsType_10174_Desc = {
     Text = "Befehlskarte erfolgreich erhalten"
   },
@@ -736,7 +734,7 @@ local Text_TipsType = readonly({
     Text = "Erforderlich: {s1} erreicht Stufe {s2}, um das Erleuchten auszuführen"
   },
   TipsType_10210_Desc = {
-    Text = "\"{s1}\" ist unzureichend"
+    Text = "„{s1}\" unzureichend"
   },
   TipsType_10211_Desc = {
     Text = "Noch nicht im Besitz von „{s1}\""
@@ -748,7 +746,7 @@ local Text_TipsType = readonly({
     Text = "Bitte wähle zuerst das Material"
   },
   TipsType_10214_Desc = {
-    Text = "\"{s1}\" ist unzureichend"
+    Text = "„{s1}\" unzureichend"
   },
   TipsType_10215_Desc = {
     Text = "Upgrade erfolgreich"
@@ -919,7 +917,7 @@ local Text_TipsType = readonly({
     Text = "Bestätigen"
   },
   TipsType_10272_Desc = {
-    Text = "Server noch nicht verfügbar, bitte später erneut versuchen"
+    Text = "Der Server ist noch nicht verfügbar. Bitte versuche es später erneut."
   },
   TipsType_10273_Desc = {
     Text = "Operation erfolgreich"
@@ -1027,7 +1025,7 @@ local Text_TipsType = readonly({
     Text = "（Leben wird um <Negative:10%%> reduziert）"
   },
   TipsType_10308_Desc = {
-    Text = "Erhält am Rundenende Schild in Höhe der aktuellen Schutzstapel. Bei jedem erlittenen Schaden verringert sich der Schutz um <BuffTip:1> Schichten"
+    Text = "Erhält am Rundenende <BuffTipBlock:Schild> in Höhe der aktuellen Schutzstapel. Bei jedem erlittenen Schaden verringert sich der Schutz um <BuffTip:1> Schichten"
   },
   TipsType_10309_Desc = {
     Text = "Mehrfachschutz"
@@ -1392,7 +1390,7 @@ local Text_TipsType = readonly({
     Text = "Erleuchten Level hat das Limit erreicht"
   },
   TipsType_10434_Desc = {
-    Text = "\"{s1}\" ist unzureichend"
+    Text = "„{s1}\" unzureichend"
   },
   TipsType_10435_Desc = {
     Text = "Kein Verkauf dieses Artikels"
@@ -1757,7 +1755,7 @@ local Text_TipsType = readonly({
     Text = "Artefakt bereits vorhanden, kann nicht erneut erhalten werden"
   },
   TipsType_10558_Desc = {
-    Text = "Wird den Inhalt der System-Zwischenablage erhalten und <Positive:[einfügen]>.\nBestätigen?"
+    Text = "Inhalt aus der System-Zwischenablage wird abgerufen und <Positive:[Einfügen]> ausgeführt.\nBist du sicher?"
   },
   TipsType_10558_LeftBtnDesc = {Text = "Abbrechen"},
   TipsType_10558_RightBtnDesc = {
@@ -1791,7 +1789,7 @@ local Text_TipsType = readonly({
     Text = "SilberkernKommunikation fehlerhaft, bitte Netzwerk überprüfen und erneut versuchen ({s1})"
   },
   TipsType_10566_Desc = {
-    Text = "SilberkernKommunikation fehlerhaft, bitte später erneut versuchen ({s1})"
+    Text = "Silberkern-Kommunikationsfehler, bitte versuche es später erneut({s1})."
   },
   TipsType_10567_Desc = {
     Text = "Fehler beim Abrufen der Serverinformationen! {s1}"
@@ -2014,7 +2012,7 @@ und starte das Spiel neu]]
   },
   TipsType_10626_Title = {Text = "Hinweis"},
   TipsType_10628_Desc = {
-    Text = "Neuer Name darf nicht mit dem aktuellen übereinstimmen"
+    Text = "Der neue Name darf nicht mit dem aktuellen übereinstimmen."
   },
   TipsType_10629_Desc = {
     Text = "Bitte geben Sie {s1}~{s2} Zeichen ein"
@@ -2095,7 +2093,7 @@ und starte das Spiel neu]]
     Text = "Schlüsselbefehl nicht erhalten"
   },
   TipsType_10646_Desc = {
-    Text = "\"{s1}\" ist unzureichend"
+    Text = "„{s1}\" unzureichend"
   },
   TipsType_10647_Desc = {
     Text = "Die Untersuchung des Ereignisses hat noch nicht begonnen, {s1}"
@@ -2140,7 +2138,7 @@ und starte das Spiel neu]]
     Text = "Wachaufkörper steigern, um die Stufe {s1} freizuschalten"
   },
   TipsType_10709_Desc = {
-    Text = "\"{s1}\" ist unzureichend"
+    Text = "„{s1}\" unzureichend"
   },
   TipsType_10710_Desc = {
     Text = "Bereits ausverkauft"
@@ -2179,7 +2177,7 @@ und starte das Spiel neu]]
     Text = "Bereits auf 2-fache Geschwindigkeit umgeschaltet"
   },
   TipsType_10722_Desc = {
-    Text = "Der Eingang zum Campus ist überlastet, bitte versuchen Sie es später erneut"
+    Text = "Der Campus-Eingang ist überlastet, bitte versuche es später erneut."
   },
   TipsType_10723_Desc = {
     Text = "Speichern erfolgreich"
@@ -2250,9 +2248,7 @@ und starte das Spiel neu]]
   TipsType_10745_Desc = {
     Text = "Geburtsdatum ist falsch, kann nicht eingestellt werden"
   },
-  TipsType_10746_Desc = {
-    Text = "Bereits in die Zwischenablage kopiert"
-  },
+  TipsType_10746_Desc = {Text = "Kopiert"},
   TipsType_10747_Desc = {
     Text = "Gefällt mir erfolgreich"
   },
@@ -2364,7 +2360,7 @@ und starte das Spiel neu]]
     Text = "Heute wurde die Vertretung abgeschlossen, keine Wiederholung möglich"
   },
   TipsType_10821_Desc = {
-    Text = "Derzeit sind keine Materialien verfügbar, bitte kommen Sie später wieder"
+    Text = "Derzeit sind keine Vorräte verfügbar. Bitte versuche es später erneut."
   },
   TipsType_10822_Desc = {
     Text = "Event beendet"
@@ -2376,7 +2372,7 @@ und starte das Spiel neu]]
     Text = "Nachschub aufgebraucht, keine weiteren Vorräte verfügbar"
   },
   TipsType_10825_Desc = {
-    Text = "\"{s1}\" ist unzureichend"
+    Text = "„{s1}\" unzureichend"
   },
   TipsType_10826_Desc = {
     Text = "Die speziellen Samen sind ausverkauft, Sie können die Aussaat zur Rücksetzung wählen"
@@ -2452,7 +2448,7 @@ und starte das Spiel neu]]
     Text = "Vollende „Ermittlungsoperation“ 1-15·Normal, um die „Erinnerung“ Szenario anzuschauen"
   },
   TipsType_10906_Desc = {
-    Text = "\"Reality Verge\" ist unzureichend"
+    Text = "Unzureichender Realitätsanfang"
   },
   TipsType_10907_Desc = {
     Text = "Freigeschaltet"
@@ -3515,7 +3511,7 @@ und starte das Spiel neu]]
     Text = "Kauf bestätigen"
   },
   TipsType_20107_Desc = {
-    Text = "Bist du sicher, dass du <Blue:{s1}> auswählen möchtest?"
+    Text = "Möchtest du wirklich <Blue:{s1}> auswählen?"
   },
   TipsType_20107_LeftBtnDesc = {Text = "Abbrechen"},
   TipsType_20107_RightBtnDesc = {
@@ -3761,7 +3757,7 @@ und starte das Spiel neu]]
     Text = "Ermittlung bestätigen"
   },
   TipsType_20137_Desc = {
-    Text = "Möchtest du den Verbrauch von <Blue:\"{s1}\"×{s2}> bestätigen, um diesen Titel freizuschalten?"
+    Text = "Diesen Titel mit <Blue:„{s1}\"*{s2}> freischalten?"
   },
   TipsType_20137_LeftBtnDesc = {Text = "Abbrechen"},
   TipsType_20137_RightBtnDesc = {
@@ -3781,7 +3777,7 @@ und starte das Spiel neu]]
     Text = "Bestätigung freischalten"
   },
   TipsType_20139_Desc = {
-    Text = "Möchtest du wirklich <Blue:\"{s1}\"×{s3}> ausgeben, um <Blue:\"{s2}\"> freizuschalten?"
+    Text = "<Blue:„{s2}\"> mit <Blue:„{s1}\"*{s3}> freischalten?"
   },
   TipsType_20139_LeftBtnDesc = {Text = "Abbrechen"},
   TipsType_20139_RightBtnDesc = {
@@ -3791,7 +3787,7 @@ und starte das Spiel neu]]
     Text = "Bestätigung freischalten"
   },
   TipsType_20140_Desc = {
-    Text = "<Blue:\"{s1}\">Sie haben das maximale Limit erreicht. Das Beantragen von mehr wird keine zusätzlichen Gegenstände gewähren. Möchten Sie fortfahren?"
+    Text = "Sie haben das Maximum von <Blue:{s1}> erreicht. Eine weitere Aufnahme dieses Gegenstandes gewährt keine zusätzlichen Items. Trotzdem abholen?"
   },
   TipsType_20140_LeftBtnDesc = {Text = "Abbrechen"},
   TipsType_20140_RightBtnDesc = {
@@ -4053,7 +4049,9 @@ und starte das Spiel neu]]
     Text = "Bestätigen"
   },
   TipsType_20188_Desc = {
-    Text = "Speicherplatz nicht ausreichend. Mindestens {s1} Speicherplatz muss reserviert werden, andernfalls kann es zum Verlust von Ressourcen während der Laufzeit kommen. Fortsetzen des Downloads?"
+    Text = [[
+Speicher fast voll. 
+Mindestens {s1} ist erforderlich, um Datenverlust zu vermeiden. Trotzdem fortfahren?]]
   },
   TipsType_20188_LeftBtnDesc = {Text = "Abbrechen"},
   TipsType_20188_RightBtnDesc = {
@@ -4273,7 +4271,9 @@ und starte das Spiel neu]]
     Text = "Bestätigen"
   },
   TipsType_20222_Desc = {
-    Text = "Speicherplatz nicht ausreichend. Mindestens {s1} Speicherplatz muss reserviert werden, andernfalls kann es zum Verlust von Ressourcen während der Laufzeit kommen. Fortsetzen des Downloads?"
+    Text = [[
+Speicher fast voll. 
+Mindestens {s1} ist erforderlich, um Datenverlust zu vermeiden. Trotzdem fortfahren?]]
   },
   TipsType_20222_LeftBtnDesc = {Text = "Abbrechen"},
   TipsType_20222_RightBtnDesc = {
@@ -4327,7 +4327,7 @@ und starte das Spiel neu]]
     Text = "Nach unten scrollen, um weitere Ankündigungen zu sehen"
   },
   TipsType_20229_Desc = {
-    Text = "“<Blue:{s1}>“ hat das maximale Stapel-Level erreicht\nMöchten Sie den Kauf fortsetzen?"
+    Text = "“<Blue:{s1}>“ hat das maximale Stapel-Level erreicht\nMöchten Sie den Kauf fortsetzen?\nVerbleibende Menge: {s2}"
   },
   TipsType_20229_LeftBtnDesc = {Text = "Abbrechen"},
   TipsType_20229_RightBtnDesc = {
@@ -4506,7 +4506,7 @@ und starte das Spiel neu]]
     Text = "Einladung bestätigen"
   },
   TipsType_20353_Desc = {
-    Text = "Einladungscode wurde in die Zwischenablage kopiert."
+    Text = "Einladungscode kopiert!"
   },
   TipsType_20354_Desc = {
     Text = "Sie sind bereits die einladende Partei des anderen."
@@ -4673,7 +4673,7 @@ und starte das Spiel neu]]
   },
   TipsType_AbyssChallengeResetTips_Title = {Text = "Hinweis"},
   TipsType_AbyssChallengeRevivalTips_Desc = {
-    Text = "Silberschlüssel spürt eine tödliche Gefahr. Notfall-Gnosis-Körper aktivieren?\n(Wiederbelebung verbraucht 1 Notfall-Gnosis-Körper. Du erhältst täglich 1 um 9 Uhr.)"
+    Text = "Silberschlüssel spürt eine tödliche Gefahr. Notfall-Gnosis-Körper aktivieren?\n(Wiederbelebung verbraucht {s1} Notfall-Gnosis-Körper. Du erhältst täglich 1 um 9 Uhr.)"
   },
   TipsType_AbyssChallengeRevivalTips_LeftBtnDesc = {Text = "Abbrechen"},
   TipsType_AbyssChallengeRevivalTips_RightBtnDesc = {
@@ -4713,6 +4713,26 @@ und starte das Spiel neu]]
   },
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "Verwendungsbestätigung"
+  },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = "Schalte Fortgeschrittene Themen frei, um für die Dauer dieses Lehrplans unbegrenzt Kampfrückspulungen zu nutzen.\nJetzt freischalten?"
+  },
+  TipsType_BacktrackJumptoPassportTips_LeftBtnDesc = {Text = "Abbrechen"},
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {
+    Text = "Bestätigen"
+  },
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "Zeitliche Rückkehr"
+  },
+  TipsType_BacktrackNoActionTips_Desc = {
+    Text = "Du hast in diesem Zug keine Aktionen ausgeführt.\nMit Zeitlicher Rückkehr fortfahren?"
+  },
+  TipsType_BacktrackNoActionTips_LeftBtnDesc = {Text = "Abbrechen"},
+  TipsType_BacktrackNoActionTips_RightBtnDesc = {
+    Text = "Bestätigen"
+  },
+  TipsType_BacktrackNoActionTips_Title = {
+    Text = "Zeitliche Rückkehr"
   },
   TipsType_BattleCreateFail_Desc = {
     Text = "Kampferstellung fehlgeschlagen"
@@ -4814,7 +4834,7 @@ und starte das Spiel neu]]
     Text = "Sammlung aufgehoben"
   },
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "Möchtest du „Rosengoldgutschein“ × {s1} verbrauchen, um den Kauf durchzuführen?"
+    Text = "Mit „{s1}“ × {s2} kaufen?"
   },
   TipsType_CoinBulkBuyConfirm_LeftBtnDesc = {Text = "Abbrechen"},
   TipsType_CoinBulkBuyConfirm_RightBtnDesc = {
@@ -4856,6 +4876,15 @@ und starte das Spiel neu]]
   TipsType_FilterMaxAwakerCountTips_Desc = {
     Text = "Wähle bis zu {s1} Erwecker zum Filtern aus"
   },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = "Der Silberschlüssel spürt eine tödliche Bedrohung. Notfall-Gnosis-Körper aktivieren?\n<Blue:(Die erste Wiederbelebung verbraucht keinen Notfall-Gnosis-Körper.)>"
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {
+    Text = "Bestätigen"
+  },
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "Wiederbelebung Bestätigung"
+  },
   TipsType_FollowBackConfirm_Desc = {
     Text = "Möchten Sie die <color=#5EF2FF>{s1}</color> Anhänger auf der aktuellen Seite folgen? \n\n<color=#96947F>Derzeit verfolgt </color>{s2}<color=#A0A0A0>/{s3}\nNach Erreichen des Limits können Sie nicht mehr folgen</color>"
   },
@@ -4875,6 +4904,18 @@ und starte das Spiel neu]]
   },
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "Stärkung bestätigen"
+  },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = [[
+Eine neue Version wurde erkannt. Bitte rechtzeitig aktualisieren:
+{s1}
+(Kann im GM deaktiviert werden)]]
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {
+    Text = "Bestätigen"
+  },
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "Versionsinfo"
   },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
     Text = "Dieser Vorgang verbraucht eine große Menge an Ressourcen und eignet sich für den Fall, dass die Fähigkeiten des Erweckers bis an ihre Grenzen ausgebaut werden sollen. Möchtest du „Gnostisches Potenzial\" wirklich verbessern?"
@@ -4907,6 +4948,9 @@ Bei Fragen wenden Sie sich bitte an den Kundenservice.]]
   TipsType_LimitAwakerEnlightenmentOverflowTips_RightBtnDesc = {Text = "Weiter"},
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "Auswahl bestätigen"
+  },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "Wird nach Abschluss der {s1}-Stufe „{s2}\" freigeschaltet."
   },
   TipsType_MainResetBG_Desc = {
     Text = "Soll der Hintergrund des Schlafsaals <Blue:“Bildschirm“> und <Blue:“Musik“> auf die Standardeinstellungen zurückgesetzt werden?"
@@ -4947,12 +4991,12 @@ Wie wirst du dich nun entscheiden?]]
     Text = "Ermittlung fehlgeschlagen"
   },
   TipsType_PVEReplayErrorTips_Desc = {
-    Text = "Fehler beim Abrufen der Kampfaufzeichnung, bitte versuchen Sie es später erneut"
+    Text = "Fehler beim Abrufen der Kampfwiederholung, bitte versuche es später erneut"
   },
   TipsType_PVEReplayMaxRounds_Desc = {
     Text = [[
-Die Wiedergabe hat das Maximum von 25 Runden erreicht, 
- Wiedergabe beendet.]]
+Die Wiedergabe hat das Maximum von {s1} Runden erreicht.
+Wiedergabe beendet.]]
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {
     Text = "Bestätigen"
@@ -4975,11 +5019,9 @@ Die Wiedergabe hat das Maximum von 25 Runden erreicht,
   TipsType_PVEReplayUnableOperateTips_Desc = {
     Text = "Im Kampf-Playback können keine Aktionen durchgeführt werden"
   },
-  TipsType_PVETeamShareCodeCopyTips_Desc = {
-    Text = "Bereits in die Zwischenablage kopiert"
-  },
+  TipsType_PVETeamShareCodeCopyTips_Desc = {Text = "Kopiert"},
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "Konnte nicht korrekt erkennen, dass sich im Zwischenspeicher <color=#5EF2FF>Ermittlungseinsatz</color> Formation befindet"
+    Text = "Keine Aufstellung für <color=#5EF2FF>Ermittlung</color> in der Zwischenablage gefunden"
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = "Möchten Sie die Teamkonfiguration, die dem entsprechenden Teamcode zugeordnet ist, speichern?\nDie Teile, die nicht in Besitz sind, werden leer bleiben."
@@ -5020,10 +5062,10 @@ Die Wiedergabe hat das Maximum von 25 Runden erreicht,
     Text = "Bestätigen"
   },
   TipsType_PVPSurrenderConfirm_Title = {
-    Text = "Surrender-Bestätigung"
+    Text = "Kapitulierung bestätigen"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "Konnte nicht korrekt erkennen, dass sich im Clipboard <color=#5EF2FF>Phasenduell</color> Formation befindet"
+    Text = "Keine Aufstellung für <color=#5EF2FF>Traphase</color> in der Zwischenablage gefunden"
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "Soll dieser Geheimnisträger blockiert werden?"
@@ -5057,13 +5099,13 @@ Die Wiedergabe hat das Maximum von 25 Runden erreicht,
     Text = "„Einfaches Aktivion\"\n·Nach dem Freischalten werden die in der „Täglichen Probe\" gesammelten kumulativen Belohnungen für „Einfaches Aktivion\" während dieser Kursperiode – „Realitätsanfang\", „Unbefleckter Kern\", „Erfahrung\" und „Silberkern\" – auf das 3-Fache erhöht. Nach dem Kauf des „Kernthemas\" werden die zusätzlichen Multiplikatoranteile der bereits erhaltenen kumulativen Belohnungen für „Einfaches Aktivion\" dieser Periode nachträglich ausgezahlt."
   },
   TipsType_PassportHoistTips2_Desc = {
-    Text = "“Zeitliche Rückkehr“\n·Kann in Kämpfen zu bereits erlebten Runden zurückkehren. \n·Kann zu einer beliebigen Runde der letzten 25 Runden im Kampf zurückkehren. \n·Nach einer erneuten Herausforderung kann die Rückkehr-Funktion weiterhin verwendet werden, um zu vorherigen Runden zurückzukehren."
+    Text = "Zeitliche Rückkehr:\nWährend des Kampfes kannst du zu einem beliebigen vorherigen Zug zurückkehren. Pro Tag erhältst du 5 kostenlose Anwendungen.\nSchalte Fortgeschrittene Themen frei, um <color=#5EF2FF>unbegrenzte</color> Nutzungen zu erhalten.\nDiese Funktion kann auch nach einem erneuten Versuch der Herausforderung genutzt werden."
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = "“Phasenduell“\n·Nach der Freischaltung können während der Dauer des aktuellen Themas alle Karten des “Phasenduells“ verwendet werden."
   },
   TipsType_Password_CopiedTips_Desc = {
-    Text = "Der Phasenwert wurde in die Zwischenablage kopiert"
+    Text = "<color=#5EF2FF>Passwort</color> wurde in die Zwischenablage kopiert"
   },
   TipsType_PayMoneyBuyConfirmDescDetail_Desc = {
     Text = "Möchtest du <Blue:„Quellflüssigkeit\" × {s1} >verbrauchen, um zu kaufen?\n\n<size=30><color=#ACBFCA>Beim Verbrauch von „Quellflüssigkeit\" wird zuerst die geschenkte „Quellflüssigkeit\" abgezogen.\n(Extrahiert: {s2}, „Geschenkt\": {s3})</color></size>"
@@ -5094,6 +5136,30 @@ Die Wiedergabe hat das Maximum von 25 Runden erreicht,
   TipsType_PvpHideCommentConfirm_Title = {Text = "Verstecken"},
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "Netzwerkfehler erkannt, Matchmaking unterbrochen."
+  },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "Möchtest du alle Kommentare wieder einblenden?"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc = {Text = "Nein"},
+  TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc = {Text = "Ja"},
+  TipsType_PvpRecoverHideCommentConfirm_Title = {
+    Text = "Wieder einblenden"
+  },
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "Zuschauen ist nur zwischen gegenseitigen Followern möglich."
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "Du wurdest aus dem Zuschauen dieses Matches entfernt."
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {
+    Text = "Bestätigen"
+  },
+  TipsType_PvpSpectateNotKickTip_Title = {Text = "Hinweis"},
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "Der andere Spieler ist derzeit nicht in Traphase. Zuschauen nicht möglich."
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "Dieser Schutzherr hat das Zuschauen nicht aktiviert."
   },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = "Noch im Kampf – möchtest du den vorherigen Kampf fortsetzen? \n Die Saison „Rasender Freudenzug“ wurde aktualisiert. Wenn du die Herausforderung fortsetzt, kannst du die neuesten Saisonaufgaben abschließen, aber du kannst nicht in die „Gästeliste“ eintreten."
@@ -5153,13 +5219,13 @@ Die Wiedergabe hat das Maximum von 25 Runden erreicht,
     Text = "Die Wiedergabeinformationen dürfen nicht leer sein"
   },
   TipsType_SchoolConflictTips_Desc = {
-    Text = "Realm-Konflikt. Bitte die Aufstellung anpassen."
+    Text = "Im Team gibt es Konflikte mit den Erwachten im Bereich, bitte passen Sie dies an."
   },
   TipsType_SelectedAwakensAndCardsExceedLimit_Desc = {
     Text = "Die ausgewählte Anzahl wurde überschritten"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "Die Ranglistendaten wurden noch nicht vollständig geladen. Bitte öffne die Seite später erneut."
+    Text = "Die Daten dieser Rangliste wurden noch nicht geladen. Bitte öffne das Fenster später erneut."
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {
     Text = "Bestätigen"
@@ -5179,6 +5245,18 @@ Die Wiedergabe hat das Maximum von 25 Runden erreicht,
   },
   TipsType_SocialRecordHideTips_Desc = {
     Text = "Kampfaufzeichnungen sind verborgen"
+  },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "Dieser Schwierigkeitsgrad stellt für den Schutzherrn keine Herausforderung mehr dar. Auf dem Schwierigkeitsgrad Schwierig winken exklusive Belohnungen. Möchtest du die Herausforderung annehmen?"
+  },
+  TipsType_StageOverkillTips_LeftBtnDesc = {
+    Text = "Nächstes Mal bestimmt"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {
+    Text = "Bestätigen"
+  },
+  TipsType_StageOverkillTips_Title = {
+    Text = "Mit Leichtigkeit"
   },
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "Bitte aktiviere „Steam-Overlay im Spiel aktivieren\" unter Steam „Einstellungen – Im Spiel\" sowie in den „Eigenschaften – Allgemein\" dieses Spiels, starte das Spiel danach neu und versuche es erneut."
@@ -5226,6 +5304,16 @@ Die Wiedergabe hat das Maximum von 25 Runden erreicht,
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
     Text = "Ermittlung bestätigen"
   },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "Um das beste Handlungserlebnis sicherzustellen, wird empfohlen, die folgenden Untersuchungslevels abzuschließen."
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_LeftBtnDesc = {Text = "Beenden"},
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "Immer noch untersuchen"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
+    Text = "Ermittlung bestätigen"
+  },
   TipsType_SummonFailureTips_Desc = {
     Text = "Die Materialkosten für die Erweckung haben sich geändert, bitte versuche eine erneute Erweckung"
   },
@@ -5256,7 +5344,7 @@ Die Wiedergabe hat das Maximum von 25 Runden erreicht,
     Text = "<Blue:Beachten: Diese Aktivität kann nach der Auswahl nicht mehr geändert werden!>"
   },
   TipsType_SummonType_14SelectLimitTips_Desc = {
-    Text = "Mengenlimit erreicht"
+    Text = "Die maximale Anzahl der Auswahl wurde erreicht"
   },
   TipsType_SummonType_17IncompleteSelectionTips_Desc = {
     Text = "Bitte alle Auswahltypen abschließen, bevor du es erneut versuchst"
@@ -5369,7 +5457,7 @@ Bis zu verbrauchen]]
     Text = "Lösen bestätigen"
   },
   TipsType_TryAgainLaterTips_Desc = {
-    Text = "Dieser Phasenwert wird gerade verwendet, bitte versuchen Sie es später erneut"
+    Text = "Das <color=#5EF2FF>Passwort</color> wird derzeit verwendet, bitte versuche es später erneut"
   },
   TipsType_WaitOppositeSideAccept_Desc = {
     Text = [[

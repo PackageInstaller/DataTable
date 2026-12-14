@@ -94,7 +94,9 @@ function TaskController:ReqOnTaskGainPrize(uid, extraParams, callBack, banReward
   ProtoManager.Instance:ReqServer("TaskRequest", "OnTaskGainPrize", function(data)
     Logger.Info("========== 完成任务成功 ==========\n", table.tostring(data))
     local taskData = TaskDataUtils.GetTaskData(uid)
-    taskData.state = cd.TaskState.Done
+    if taskData.state == cd.TaskState.Receive then
+      taskData.state = cd.TaskState.Done
+    end
     if TaskDataUtils.GetTaskType(taskData.tid) == CommonDefine.TaskType.TaskType_Appoint_Dispatch then
       TaskDataUtils.SetIsSpecialAppoint(data.isSpecial and 1 or 0)
     end
@@ -156,7 +158,7 @@ end
 function TaskController:_MarkTaskDone(taskUids)
   for _, uid in ipairs(taskUids) do
     local taskData = TaskDataUtils.GetTaskData(uid)
-    if taskData then
+    if taskData and taskData.state == cd.TaskState.Receive then
       taskData.state = cd.TaskState.Done
       if taskData.awakerList then
         taskData.awakerList = {}

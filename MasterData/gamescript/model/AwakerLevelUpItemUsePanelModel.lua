@@ -27,13 +27,11 @@ local function createAwakerLevelUpItemUsePanelState(itemUid)
   end
   
   function state.toBreakSkillUnlock1()
-    do return tonumber, ItemDataUtils.GetFastPromotionSpParamValByKey(GetFastPromotionSpParam(), CommonDefine.FastPromotionSpParamKey.BreakthroughSkill1Unlocked) end
-    return tonumber, ItemDataUtils.GetFastPromotionSpParamValByKey(GetFastPromotionSpParam(), CommonDefine.FastPromotionSpParamKey.BreakthroughSkill1Unlocked)
+    return tonumber(ItemDataUtils.GetFastPromotionSpParamValByKey(GetFastPromotionSpParam(), CommonDefine.FastPromotionSpParamKey.BreakthroughSkill1Unlocked))
   end
   
   function state.toBreakSkillUnlock2()
-    do return tonumber, ItemDataUtils.GetFastPromotionSpParamValByKey(GetFastPromotionSpParam(), CommonDefine.FastPromotionSpParamKey.BreakthroughSkill2Unlocked) end
-    return tonumber, ItemDataUtils.GetFastPromotionSpParamValByKey(GetFastPromotionSpParam(), CommonDefine.FastPromotionSpParamKey.BreakthroughSkill2Unlocked)
+    return tonumber(ItemDataUtils.GetFastPromotionSpParamValByKey(GetFastPromotionSpParam(), CommonDefine.FastPromotionSpParamKey.BreakthroughSkill2Unlocked))
   end
   
   function state.awakerList()

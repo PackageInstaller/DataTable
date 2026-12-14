@@ -106,8 +106,7 @@ function TrinketModel:GetTrinketAttrsByUids(trinketUids)
       table.insert(trinkets, itemData)
     end
   end
-  do return self.GetTrinketAttrs, self end
-  return self.GetTrinketAttrs, self, trinkets, pairs(trinketUids or {})
+  return self:GetTrinketAttrs(trinkets)
 end
 
 function TrinketModel:GetTrinketAttrs(trinkets)
@@ -132,8 +131,7 @@ function TrinketModel:GetActiveTrinketAttrsByUids(trinketUids)
       table.insert(trinkets, itemData)
     end
   end
-  do return self.GetActiveTrinketAttrs, self end
-  return self.GetActiveTrinketAttrs, self, trinkets, pairs(trinketUids or {})
+  return self:GetActiveTrinketAttrs(trinkets)
 end
 
 function TrinketModel:GetActiveTrinketAttrs(trinkets)
@@ -157,8 +155,7 @@ function TrinketModel:GetActiveSuitEffectsByUids(trinketUids)
       table.insert(trinkets, itemData)
     end
   end
-  do return self.GetActiveSuitEffects, self end
-  return self.GetActiveSuitEffects, self, trinkets, pairs(trinketUids or {})
+  return self:GetActiveSuitEffects(trinkets)
 end
 
 function TrinketModel:GetActiveSuitEffects(trinkets)
@@ -217,8 +214,7 @@ function TrinketModel:GetActiveSuitEffectDescListByUids(trinketUids)
       table.insert(trinkets, itemData)
     end
   end
-  do return self.GetActiveSuitEffectDescList, self end
-  return self.GetActiveSuitEffectDescList, self, trinkets, pairs(trinketUids or {})
+  return self:GetActiveSuitEffectDescList(trinkets)
 end
 
 function TrinketModel:GetActiveSuitEffectDescList(trinkets)

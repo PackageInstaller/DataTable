@@ -23,8 +23,7 @@ function ActivitySummerChapter1Comp:_BindSignEntry()
   end)
   self.binder:BindButtonClick(self.ui.Btn_Sign, System.fn(self, self._OnClickBtnSign))
   self.binder:BindToVisible(self.ui.Red_Sign, function()
-    do return end
-    return RedPointDataUtils.GetSummerChapter1SignEntryRed, nil
+    return RedPointDataUtils.GetSummerChapter1SignEntryRed()
   end)
 end
 

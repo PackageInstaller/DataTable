@@ -6,8 +6,7 @@ function TimeCfgUtils.Get_Future_DailyRefresh_TimeStamp(hour, startTs)
   local date = os.date("*t", now)
   local localRefreshTime = TimeCfgUtils.ServerRefreshTime_2_Local(hour, startTs)
   local futureDay = localRefreshTime > date.hour and 0 or 1
-  do return TimeUtils.GetFutureTime, futureDay, localRefreshTime end
-  return TimeUtils.GetFutureTime, futureDay, localRefreshTime, startTs
+  return TimeUtils.GetFutureTime(futureDay, localRefreshTime, startTs)
 end
 
 function TimeCfgUtils.ServerRefreshTime_2_Local(hour, startTs)
@@ -25,8 +24,7 @@ function TimeCfgUtils.ServerRefreshTime_2_Local(hour, startTs)
   if localRefreshTime < 0 then
     localRefreshTime = localRefreshTime + 24
   end
-  do return math.floor end
-  return math.floor, localRefreshTime
+  return math.floor(localRefreshTime)
 end
 
 function TimeCfgUtils.GetNextMonday()
@@ -71,13 +69,11 @@ function TimeCfgUtils.GetNextMonthFirstDay()
     sec = 0,
     isdst = false
   }
-  do return TimeUtils.GetTimeFromServerDate end
-  return TimeUtils.GetTimeFromServerDate, nextMonthFirstRefreshDate
+  return TimeUtils.GetTimeFromServerDate(nextMonthFirstRefreshDate)
 end
 
 function TimeCfgUtils.GetNextDailyRefreshTimeStamp()
-  do return end
-  return TimeCfgUtils.Get_Future_DailyRefresh_TimeStamp, nil
+  return TimeCfgUtils.Get_Future_DailyRefresh_TimeStamp()
 end
 
 return TimeCfgUtils

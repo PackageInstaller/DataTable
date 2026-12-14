@@ -2,13 +2,14 @@ local challengeSkipConsumeList = DT.GetOriginalConstant("DailyChallengeSkipConsu
 local challengeSkipConsumeItem = challengeSkipConsumeList[1]
 local CoinInfoComponent, Super = System.NewComponent("CoinInfoComponent")
 
-function CoinInfoComponent:ctor(uiNode, itemTid, clickCallBack, showTipCallBack, clickBlockFilter)
+function CoinInfoComponent:ctor(uiNode, itemTid, clickCallBack, showTipCallBack, clickBlockFilter, formatMode)
   Super.ctor(self)
   self.ui = UI_Common_Item_CoinResource(uiNode)
   self.itemTid = Vue.ref(itemTid)
   self.clickCallBack = clickCallBack
   self.showTipCallBack = showTipCallBack
   self.clickBlockFilter = clickBlockFilter
+  self.formatMode = formatMode
   self.countDown = Vue.ref(0)
 end
 
@@ -44,15 +45,13 @@ function CoinInfoComponent:OnBind(binder)
       end
     end
     childBinder:SetImage(self.ui.Image_Icon, icon)
-    childBinder:SetText(self.ui.Text_Count, showVal)
+    childBinder:SetText(self.ui.Text_Count, self:_FormatShowVal(showVal))
     self:_RefreshReddot()
   end, function()
     if ItemDataUtils.IsPayMoneyType(self.itemTid.value) then
-      do return end
-      return ItemDataUtils.GetPayMoneyTotalNum, self.itemTid.value
+      return ItemDataUtils.GetPayMoneyTotalNum()
     end
-    do return ItemDataUtils.GetItemNum end
-    return ItemDataUtils.GetItemNum, self.itemTid.value
+    return ItemDataUtils.GetItemNum(self.itemTid.value)
   end)
   if self.clickCallBack then
     binder:BindButtonClick(self.ui.Btn_Add, System.fn(self, self.OnClick))
@@ -118,6 +117,18 @@ end
 function CoinInfoComponent:OnUnbind()
   GlobalDispatcher:RemoveListener(NotifyId.OnGetDiamondExchangeAwardsBatch, self._RefreshReddot, self)
   Super.OnUnbind(self)
+end
+
+function CoinInfoComponent:_FormatShowVal(showVal)
+  if type(showVal) ~= "number" then
+    return showVal
+  end
+  local tid = self.itemTid.value
+  local useTrade = self.formatMode == "trade" or type(self.formatMode) == "function" and self.formatMode(tid)
+  if useTrade then
+    return UICurrencyUtils.FormatTradeNum(showVal)
+  end
+  return UICurrencyUtils.FormatTopBarCurrencyNum(tid, showVal)
 end
 
 function CoinInfoComponent:ShowTips()

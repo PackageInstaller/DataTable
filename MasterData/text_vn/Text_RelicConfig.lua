@@ -99,10 +99,10 @@ local Text_RelicConfig = readonly({
     Text = "Ngày chuyển hóa chính là ngày chết của bạn."
   },
   RelicConfig_100407_BattleDesc = {
-    Text = "Mỗi lần gây thương sẽ nhận được [Arg1] tạm thời <PowerIconKeywords:lực lượng>, mỗi lượt tối đa kích hoạt 15 lần."
+    Text = "Mỗi khi gây Sát thương chủ động nhận [Arg1] <PowerIconKeywords:Sức mạnh> tạm thời, mỗi hiệp kích hoạt tối đa 15 lần."
   },
   RelicConfig_100407_Desc = {
-    Text = "Mỗi lần gây thương sẽ nhận được [Arg1] tạm thời <PowerIconKeywords:lực lượng>, mỗi lượt tối đa kích hoạt 15 lần."
+    Text = "Mỗi khi gây Sát thương chủ động nhận [Arg1] <PowerIconKeywords:Sức mạnh> tạm thời, mỗi hiệp kích hoạt tối đa 15 lần."
   },
   RelicConfig_100407_Name = {
     Text = "<WhiteQuality:Mã Não Vân Tơ Sáng Tạo>"
@@ -135,10 +135,10 @@ local Text_RelicConfig = readonly({
     Text = "Bắt nguồn từ cái ác thuần túy, dù điều đó không phải là ý nguyện của nó."
   },
   RelicConfig_100410_BattleDesc = {
-    Text = "Mỗi lần gây thương sẽ nhận được [Arg1] tạm thời <PowerIconKeywords:lực lượng>, mỗi lượt tối đa kích hoạt 15 lần."
+    Text = "Mỗi khi gây Sát thương chủ động nhận [Arg1] <PowerIconKeywords:Sức mạnh> tạm thời, mỗi hiệp kích hoạt tối đa 15 lần."
   },
   RelicConfig_100410_Desc = {
-    Text = "Mỗi lần gây thương sẽ nhận được [Arg1] tạm thời <PowerIconKeywords:lực lượng>, mỗi lượt tối đa kích hoạt 15 lần."
+    Text = "Mỗi khi gây Sát thương chủ động nhận [Arg1] <PowerIconKeywords:Sức mạnh> tạm thời, mỗi hiệp kích hoạt tối đa 15 lần."
   },
   RelicConfig_100410_Name = {
     Text = "<OrangeQuality:Mã Não Vân Tơ Sáng Tạo+>"
@@ -279,7 +279,7 @@ local Text_RelicConfig = readonly({
     Text = "Tăng 250% sát thương cuối cùng gây ra, mỗi lần gây sát thương giảm 50%, và làm tăng lá chắn gây ra 10%, tối đa kích hoạt 5 lần, được đặt lại sau khi bắt đầu mỗi lượt."
   },
   RelicConfig_121689_Name = {
-    Text = "<OrangeQuality:「Con đường trở về của bạc tinh khiết · Xuất hiện」>"
+    Text = "<OrangeQuality:\"Con đường trở về của bạc tinh khiết · Xuất hiện\">"
   },
   RelicConfig_121690_BattleDesc = {
     Text = "Bắt đầu chiến đấu, chọn 3 thẻ bài để chúng nhận được \"<RippleKeywords:Sóng dư chấn>:Rút 1 lá bài, nhận [Arg3] điểm tạm thời <PowerIconKeywords:lực lượng>\". Khi bắt đầu lượt, rút 2 thẻ bài kèm theo <RippleKeywords:Sóng dư chấn>, tất cả hiệu ứng <RippleKeywords:Sóng dư chấn> sẽ kích hoạt thêm 1 lần, sau khi kích hoạt 10 lần <RippleKeywords:Sóng dư chấn>, đặt 1 lá <DerivativeCardKeywords_1:Hồi âm di ảnh> vào tay."
@@ -288,16 +288,16 @@ local Text_RelicConfig = readonly({
     Text = "Bắt đầu chiến đấu, chọn 3 thẻ bài để chúng nhận được \"<RippleKeywords:Sóng dư chấn>:Rút 1 lá bài, nhận [Arg3] điểm tạm thời <PowerIconKeywords:lực lượng>\". Khi bắt đầu lượt, rút 2 thẻ bài kèm theo <RippleKeywords:Sóng dư chấn>, tất cả hiệu ứng <RippleKeywords:Sóng dư chấn> sẽ kích hoạt thêm 1 lần, sau khi kích hoạt 10 lần <RippleKeywords:Sóng dư chấn>, đặt 1 lá <DerivativeCardKeywords_1:Hồi âm di ảnh> vào tay."
   },
   RelicConfig_121690_Name = {
-    Text = "<OrangeQuality:「Lối về bạc tinh khiết · điên cuồng」>"
+    Text = "<OrangeQuality:\"Lối về bạc tinh khiết · điên cuồng\">"
   },
   RelicConfig_121691_BattleDesc = {
-    Text = "Tất cả thể thức tỉnh sát thương cuối cùng của bùng nổ điên cuồng tăng 100%, mỗi lần thể thức tỉnh sau khi giải phóng bùng nổ điên cuồng, nhận được năng lượng chìa khóa bạc tương đương 500% điên cuồng cơ bản của nó, tất cả thể thức tỉnh điên cuồng cơ bản giảm 20 điểm, tối đa giảm 5 lần."
+    Text = "Sát thương cuối cùng của Bùng nổ từ tất cả Thể thức tỉnh Tăng Sát Thương 100%, mỗi khi Thể thức tỉnh thi triển Bùng nổ, nhận Năng lượng chìa khóa bạc bằng 500% căn bản điên cuồng của họ, căn bản điên cuồng của tất cả Thể thức tỉnh giảm 20 điểm, giảm tối đa 5 lần."
   },
   RelicConfig_121691_Desc = {
-    Text = "Tất cả thể thức tỉnh sát thương cuối cùng của bùng nổ điên cuồng tăng 100%, mỗi lần thể thức tỉnh sau khi giải phóng bùng nổ điên cuồng, nhận được năng lượng chìa khóa bạc tương đương 500% điên cuồng cơ bản của nó, tất cả thể thức tỉnh điên cuồng cơ bản giảm 20 điểm, tối đa giảm 5 lần."
+    Text = "Sát thương cuối cùng của Bùng nổ từ tất cả Thể thức tỉnh Tăng Sát Thương 100%, mỗi khi Thể thức tỉnh thi triển Bùng nổ, nhận Năng lượng chìa khóa bạc bằng 500% căn bản điên cuồng của họ, căn bản điên cuồng của tất cả Thể thức tỉnh giảm 20 điểm, giảm tối đa 5 lần."
   },
   RelicConfig_121691_Name = {
-    Text = "<OrangeQuality:「lối về bạc tinh khiết · Sợ hãi」>"
+    Text = "<OrangeQuality:\"lối về bạc tinh khiết · Sợ hãi\">"
   },
   RelicConfig_121692_BattleDesc = {
     Text = "Tất cả các thân thể được đánh thức gây ra <RetaliateIconKeywords:phản công>, <IntoxicationIconKeywords:trúng độc>, tăng lá chắn và hồi sức sống 50%. Vào cuối lượt, nhận được <RetaliateIconKeywords:phản công> tạm thời tương đương 500% lá chắn hiện tại."
@@ -306,7 +306,7 @@ local Text_RelicConfig = readonly({
     Text = "Tất cả các thân thể được đánh thức gây ra <RetaliateIconKeywords:phản công>, <IntoxicationIconKeywords:trúng độc>, tăng lá chắn và hồi sức sống 50%. Vào cuối lượt, nhận được <RetaliateIconKeywords:phản công> tạm thời tương đương 500% lá chắn hiện tại."
   },
   RelicConfig_121692_Name = {
-    Text = "<OrangeQuality:「Hành trình bạc tinh khiết· Tín ngưỡng xấu」>"
+    Text = "<OrangeQuality:\"Hành trình bạc tinh khiết· Tín ngưỡng xấu\">"
   },
   RelicConfig_121693_BattleDesc = {
     Text = "Giới hạn thẻ bài trên tay +5. Vào đầu lượt, rút 2 thẻ bài, nhận 2 điểm sức tính toán. Mỗi khi đặt lại bộ bài, nhận [Arg3] điểm <PowerIconKeywords:lực lượng> và [Arg4] điểm tạm thời <AlertIconKeywords:Báo động>, tạo ra mỗi loại thẻ lệnh không phải thẻ dẫn xuất cho thân thể thức tỉnh cao nhất 1 lá và đặt vào bộ bài rút, giảm tiêu thụ sức tính toán của chúng xuống 1 điểm."
@@ -315,16 +315,16 @@ local Text_RelicConfig = readonly({
     Text = "Giới hạn thẻ bài trên tay +5. Vào đầu lượt, rút 2 thẻ bài, nhận 2 điểm sức tính toán. Mỗi khi đặt lại bộ bài, nhận [Arg3] điểm <PowerIconKeywords:lực lượng> và [Arg4] điểm tạm thời <AlertIconKeywords:Báo động>, tạo ra mỗi loại thẻ lệnh không phải thẻ dẫn xuất cho thân thể thức tỉnh cao nhất 1 lá và đặt vào bộ bài rút, giảm tiêu thụ sức tính toán của chúng xuống 1 điểm."
   },
   RelicConfig_121693_Name = {
-    Text = "<OrangeQuality:「Hành trình bạc tinh khiết· Đau đớn」>"
+    Text = "<OrangeQuality:\"Hành trình bạc tinh khiết· Đau đớn\">"
   },
   RelicConfig_121694_BattleDesc = {
-    Text = "Tất cả các thân thể được đánh thức nhận được 25 điểm điên cuồng và đặt 1 lá <DerivativeCardKeywords_4:cảm hứng> vào tay khi sử dụng thẻ lệnh lần đầu tiên trong mỗi lượt. Sau khi giải phóng 4 lần「bùng nổ điên cuồng」, giải trừ trạng thái <Seal:phong ấn> của tất cả các thân thể được đánh thức và khiến tất cả các thân thể được đánh thức nhận được 50 điểm điên cuồng."
+    Text = "Tất cả Thể thức tỉnh khi chơi \"thẻ lệnh\" lần đầu mỗi hiệp nhận 25 điểm điên cuồng và đặt một lá <DerivativeCardKeywords_4:Cảm hứng> vào Tay. Mỗi khi thi triển 4 lần \"Bùng nổ\", giải trừ Trạng thái <Seal:Phong ấn> của tất cả Thể thức tỉnh, đồng thời khiến tất cả Thể thức tỉnh nhận 50 điểm điên cuồng."
   },
   RelicConfig_121694_Desc = {
-    Text = "Tất cả các thân thể được đánh thức nhận được 25 điểm điên cuồng và đặt 1 lá <DerivativeCardKeywords_4:cảm hứng> vào tay khi sử dụng thẻ lệnh lần đầu tiên trong mỗi lượt. Sau khi giải phóng 4 lần「bùng nổ điên cuồng」, giải trừ trạng thái <Seal:phong ấn> của tất cả các thân thể được đánh thức và khiến tất cả các thân thể được đánh thức nhận được 50 điểm điên cuồng."
+    Text = "Tất cả Thể thức tỉnh khi chơi \"thẻ lệnh\" lần đầu mỗi hiệp nhận 25 điểm điên cuồng và đặt một lá <DerivativeCardKeywords_4:Cảm hứng> vào Tay. Mỗi khi thi triển 4 lần \"Bùng nổ\", giải trừ Trạng thái <Seal:Phong ấn> của tất cả Thể thức tỉnh, đồng thời khiến tất cả Thể thức tỉnh nhận 50 điểm điên cuồng."
   },
   RelicConfig_121694_Name = {
-    Text = "<OrangeQuality:「lõi bạc trở về · kỳ quái」>"
+    Text = "<OrangeQuality:\"lõi bạc trở về · kỳ quái\">"
   },
   RelicConfig_121695_BattleDesc = {
     Text = "Khi trận đấu bắt đầu, nhận được [Arg4] điểm <PowerIconKeywords:lực lượng>, giới hạn lưu trữ năng lượng chìa khóa bạc tăng +100%. Mỗi điểm tiêu hao sức tính toán sẽ tăng năng lượng chìa khóa bạc nhận được thêm 100%, sau khi sử dụng Bạc Khóa Tỉnh Thức hoặc kích hoạt lệnh khóa, nhận được <PowerIconKeywords:lực lượng> tạm thời tương đương 20% <PowerIconKeywords:lực lượng> hiện tại và tất cả thân thể được đánh thức nhận được 20 điểm điên cuồng."
@@ -333,7 +333,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi trận đấu bắt đầu, nhận được [Arg4] điểm <PowerIconKeywords:lực lượng>, giới hạn lưu trữ năng lượng chìa khóa bạc tăng +100%. Mỗi điểm tiêu hao sức tính toán sẽ tăng năng lượng chìa khóa bạc nhận được thêm 100%, sau khi sử dụng Bạc Khóa Tỉnh Thức hoặc kích hoạt lệnh khóa, nhận được <PowerIconKeywords:lực lượng> tạm thời tương đương 20% <PowerIconKeywords:lực lượng> hiện tại và tất cả thân thể được đánh thức nhận được 20 điểm điên cuồng."
   },
   RelicConfig_121695_Name = {
-    Text = "<OrangeQuality:「lối về bạc tinh khiết · khóc than」>"
+    Text = "<OrangeQuality:\"lối về bạc tinh khiết · khóc than\">"
   },
   RelicConfig_122625_BattleDesc = {
     Text = "Sau khi bắt đầu trận đấu, đặt [Arg1] lá\"<PVPDerivativeCardKeywords_25:Trà đỏ của Sylvia>\" vào tay."
@@ -372,10 +372,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:biểu tượng ác mộng>"
   },
   RelicConfig_122629_BattleDesc = {
-    Text = "Trong bộ bài sẽ có gấp đôi thẻ người đánh thức. Sau khi đánh ra thẻ bài, nếu số thẻ bài trong tay lần đầu tiên nhỏ hơn [Arg1] trong lượt này thì rút [Arg2] thẻ."
+    Text = "Trong rút bài từ bộ bài sẽ có gấp đôi thẻ bài Thể thức tỉnh. Sau khi chơi thẻ bài, số Tay trong hiệp này lần đầu tiên nhỏ hơn [Arg1] thì Rút [Arg2] lá bài."
   },
   RelicConfig_122629_Desc = {
-    Text = "Trong bộ bài sẽ có gấp đôi thẻ người đánh thức. Sau khi đánh ra thẻ bài, nếu số thẻ bài trong tay lần đầu tiên nhỏ hơn [Arg1] trong lượt này thì rút [Arg2] thẻ."
+    Text = "Trong rút bài từ bộ bài sẽ có gấp đôi thẻ bài Thể thức tỉnh. Sau khi chơi thẻ bài, số Tay trong hiệp này lần đầu tiên nhỏ hơn [Arg1] thì Rút [Arg2] lá bài."
   },
   RelicConfig_122629_Name = {
     Text = "<OrangeQuality:đĩa hát vui vẻ>"
@@ -447,7 +447,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Vàng hòa hợp>:\"Cân bằng Điểm tính toán\" mang lại hiệu ứng tăng cường sức tính toán tối đa là 1 điểm, mỗi 1% khuếch đại sát thương sẽ làm hiệu ứng nghiên cứu độ sâu nhận thức tăng 1%.\n<OrangeQuality:Quà tặng chiều>:Khi bắt đầu khám phá, ngẫu nhiên nhận được 1 di vật hình ảnh chiều, kích thước tay tối đa tăng 2.\n<OrangeQuality:Lễ nghi được chúc phúc>:Phần thưởng cho việc đánh bại lãnh đạo ở giai đoạn đầu tiên và thứ hai được thay đổi thành 1 trong 3 di vật được chúc phúc ngẫu nhiên.\n<RedQuality:Cảm giác mệt mỏi khi đi đường dài>:Tất cả hiệu ứng hồi phục sinh lực trong trận đấu giảm 50%, khi chọn \"Xương phai màu\" là\"An táng\" thì sẽ hồi phục 25% sinh lực tối đa.\n<RedQuality:Dấu hiệu choáng váng>:Khi bắt đầu trận đấu, tất cả thể thức tỉnh giảm 50% điên cuồng và năng lượng chìa khóa bạc hiện tại.\n<RedQuality:Hành lang đêm vĩnh cửu>:Khi bắt đầu khám phá, cơ sở điên cuồng và năng lượng chìa khóa của tất cả thể thức tỉnh tăng 50%"
   },
   RelicConfig_129304_Name = {
-    Text = "<OrangeQuality:Camera hỗn loạn nhỏ「N」>"
+    Text = "<OrangeQuality:Camera hỗn loạn nhỏ\"N\">"
   },
   RelicConfig_129304_StoryDesc = {
     Text = "Hỏng rồi! Máy ảnh hỏng hoàn toàn! Hả? Sao vẫn còn hoạt động? Chờ đã! Những giới hạn này là gì vậy?!"
@@ -459,19 +459,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Điều hòa vàng>:\"Cân bằng Điểm tính toán\" mang lại hiệu quả tăng điểm tính toán tối đa là 1 điểm, mỗi 1% Sự khuếch đại sát thương sẽ làm tăng hiệu ứng Nghiên cứu độ sâu nhận thức lên 1%.\n<RedQuality:Cảm giác mệt mỏi khi đi đường dài>:Tất cả hiệu ứng hồi phục sinh lực trong trận đấu giảm 50%, khi chọn \"An táng\" cho \"Xương phai màu\" thì sẽ thay đổi thành hồi phục 25% Sinh lực tối đa."
   },
   RelicConfig_129305_Name = {
-    Text = "<OrangeQuality:Máy ảnh hoàn chỉnh nhỏ「N」>"
+    Text = "<OrangeQuality:Máy ảnh hoàn chỉnh nhỏ\"N\">"
   },
   RelicConfig_129305_StoryDesc = {
     Text = "Đừng nhìn nữa, đây chính là máy ảnh! Mới tinh, không lừa dối ai."
   },
   RelicConfig_129306_BattleDesc = {
-    Text = "<OrangeQuality:Vàng hòa hợp>:「Cân bằng Điểm tính toán」mang lại hiệu quả tăng cường sức tính toán tối đa là 1 điểm, mỗi 1% khuếch đại sát thương sẽ làm hiệu quả nghiên cứu độ sâu nhận thức tăng 1%.\n<OrangeQuality:Quà tặng chiều>:Khi bắt đầu khám phá, ngẫu nhiên nhận 1 di vật hình ảnh chiều, kích thước tay tối đa tăng 1.\n<RedQuality:Cảm giác mệt mỏi khi đi đường dài>:Trong chiến đấu, tất cả hiệu ứng hồi phục sinh lực giảm 50%, khi chọn「Xương phai màu」thay đổi thành hồi phục 25% sinh lực tối đa.\n<RedQuality:Dấu hiệu choáng váng>:Khi bắt đầu chiến đấu, tất cả thể thức tỉnh giảm 50% điên cuồng và năng lượng chìa khóa bạc."
+    Text = "<OrangeQuality:Vàng hòa hợp>:\"Cân bằng Điểm tính toán\"mang lại hiệu quả tăng cường sức tính toán tối đa là 1 điểm, mỗi 1% khuếch đại sát thương sẽ làm hiệu quả nghiên cứu độ sâu nhận thức tăng 1%.\n<OrangeQuality:Quà tặng chiều>:Khi bắt đầu khám phá, ngẫu nhiên nhận 1 di vật hình ảnh chiều, kích thước tay tối đa tăng 1.\n<RedQuality:Cảm giác mệt mỏi khi đi đường dài>:Trong chiến đấu, tất cả hiệu ứng hồi phục sinh lực giảm 50%, khi chọn\"Xương phai màu\"thay đổi thành hồi phục 25% sinh lực tối đa.\n<RedQuality:Dấu hiệu choáng váng>:Khi bắt đầu chiến đấu, tất cả thể thức tỉnh giảm 50% điên cuồng và năng lượng chìa khóa bạc."
   },
   RelicConfig_129306_Desc = {
-    Text = "<OrangeQuality:Vàng hòa hợp>:「Cân bằng Điểm tính toán」mang lại hiệu quả tăng cường sức tính toán tối đa là 1 điểm, mỗi 1% khuếch đại sát thương sẽ làm hiệu quả nghiên cứu độ sâu nhận thức tăng 1%.\n<OrangeQuality:Quà tặng chiều>:Khi bắt đầu khám phá, ngẫu nhiên nhận 1 di vật hình ảnh chiều, kích thước tay tối đa tăng 1.\n<RedQuality:Cảm giác mệt mỏi khi đi đường dài>:Trong chiến đấu, tất cả hiệu ứng hồi phục sinh lực giảm 50%, khi chọn「Xương phai màu」thay đổi thành hồi phục 25% sinh lực tối đa.\n<RedQuality:Dấu hiệu choáng váng>:Khi bắt đầu chiến đấu, tất cả thể thức tỉnh giảm 50% điên cuồng và năng lượng chìa khóa bạc."
+    Text = "<OrangeQuality:Vàng hòa hợp>:\"Cân bằng Điểm tính toán\"mang lại hiệu quả tăng cường sức tính toán tối đa là 1 điểm, mỗi 1% khuếch đại sát thương sẽ làm hiệu quả nghiên cứu độ sâu nhận thức tăng 1%.\n<OrangeQuality:Quà tặng chiều>:Khi bắt đầu khám phá, ngẫu nhiên nhận 1 di vật hình ảnh chiều, kích thước tay tối đa tăng 1.\n<RedQuality:Cảm giác mệt mỏi khi đi đường dài>:Trong chiến đấu, tất cả hiệu ứng hồi phục sinh lực giảm 50%, khi chọn\"Xương phai màu\"thay đổi thành hồi phục 25% sinh lực tối đa.\n<RedQuality:Dấu hiệu choáng váng>:Khi bắt đầu chiến đấu, tất cả thể thức tỉnh giảm 50% điên cuồng và năng lượng chìa khóa bạc."
   },
   RelicConfig_129306_Name = {
-    Text = "<OrangeQuality:máy ảnh cũ kỹ nhỏ「N」>"
+    Text = "<OrangeQuality:máy ảnh cũ kỹ nhỏ\"N\">"
   },
   RelicConfig_129306_StoryDesc = {
     Text = "Hỏng rồi! Máy ảnh bị hỏng rồi! Để tôi sửa thử xem…… Khởi động lên rồi! Nhưng sao cảm thấy kỳ kỳ……"
@@ -540,13 +540,13 @@ local Text_RelicConfig = readonly({
     Text = "Nghệ nhân bình tượng nến: Người giúp đỡ bác sĩ, khách hàng của nhà tang lễ, người nuôi dưỡng sâu mộ."
   },
   RelicConfig_13742_BattleDesc = {
-    Text = "Thương chí mạng +50%. Cứ mỗi 3 lần tấn công, đòn thứ ba chắc chắn chí mạng."
+    Text = "Sát thương chí mạng +50%. Mỗi lần thứ 3 gây Sát thương chủ động hoặc thương tổn xúc tu chắc chắn là Đòn đánh chí mạng."
   },
   RelicConfig_13742_Desc = {
-    Text = "Thương chí mạng +50%. Cứ mỗi 3 lần tấn công, đòn thứ ba chắc chắn chí mạng."
+    Text = "Sát thương chí mạng +50%. Mỗi lần thứ 3 gây Sát thương chủ động hoặc thương tổn xúc tu chắc chắn là Đòn đánh chí mạng."
   },
   RelicConfig_13742_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「thiền định」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"thiền định\">"
   },
   RelicConfig_13743_BattleDesc = {
     Text = "Vào đầu lượt, thức tỉnh có ít điên cuồng nhất nhận 15 điên cuồng. Khi đánh liên tiếp 2 thẻ bài có sức tính toán tiêu thụ thấp hơn thẻ trước đó, thức tỉnh có ít điên cuồng nhất nhận thêm 15 điên cuồng."
@@ -579,7 +579,7 @@ local Text_RelicConfig = readonly({
     Text = "Hiệu ứng tăng cường đề xuất của giới vực được nâng lên 50%, tỷ lệ khắcăng may mắn của bạn sẽ nhân đôi khi bắt đầu màn chơi."
   },
   RelicConfig_13745_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「ngủ say」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"ngủ say\">"
   },
   RelicConfig_13747_BattleDesc = {
     Text = "Miễn dịch 1 lần chết, sau khi kích hoạt sẽ lập tức hồi phục 10% máu, kích hoạt 3 lần sau đó sẽ vô hiệu hóa vĩnh viễn."
@@ -633,10 +633,10 @@ local Text_RelicConfig = readonly({
     Text = "Tỷ lệ chí mạng tăng 25%, thương gây ra lần đầu tiên mỗi lượt được nhân đôi."
   },
   RelicConfig_13751_Desc = {
-    Text = "Tỷ lệ chí mạng tăng 25%, thương gây ra lần đầu tiên mỗi lượt được nhân đôi."
+    Text = "Tỉ lệ chí mạng tăng 25%, Sát thương chủ động hoặc thương tổn xúc tu gây ra lần đầu mỗi hiệp được nhân đôi."
   },
   RelicConfig_13751_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「sâu sắc」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"sâu sắc\">"
   },
   RelicConfig_13752_BattleDesc = {
     Text = "Vào đầu lượt, hồi phục [Arg1] sức sống. Nếu sức sống dưới 50%, hồi phục sức sống tăng lên [Arg2]."
@@ -663,10 +663,10 @@ local Text_RelicConfig = readonly({
     Text = "Cần bổ sung sáng tạo"
   },
   RelicConfig_13754_BattleDesc = {
-    Text = "Mỗi lần thứ 5 bạn gây thương, chắc chắn sẽ là đòn chí mạng."
+    Text = "Mỗi lần thứ 5 bạn gây Sát thương chủ động hoặc thương tổn xúc tu chắc chắn là Đòn đánh chí mạng."
   },
   RelicConfig_13754_Desc = {
-    Text = "Mỗi lần thứ 5 bạn gây thương, chắc chắn sẽ là đòn chí mạng."
+    Text = "Mỗi lần thứ 5 bạn gây Sát thương chủ động hoặc thương tổn xúc tu chắc chắn là Đòn đánh chí mạng."
   },
   RelicConfig_13754_Name = {
     Text = "<WhiteQuality:thiết bị chỉnh thị lực>"
@@ -675,7 +675,7 @@ local Text_RelicConfig = readonly({
     Text = "Từng có người nhờ vào nó, tìm thấy sự thật."
   },
   RelicConfig_13755_BattleDesc = {
-    Text = "Tại đầu lượt, mỗi thẻ bài trong <DimensionalSpaceIconKeywords:siêu việt không gian> sẽ mang lại [Arg1] điểm lực lượng tạm thời, nếu lượt này là lượt siêu chiều, thì nhận được [Arg2] điểm lực lượng tạm thời."
+    Text = "Tại đầu lượt, mỗi thẻ bài trong <DimensionalSpaceIconKeywords:siêu việt không gian> sẽ mang lại [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời, nếu lượt này là lượt siêu chiều, thì nhận được [Arg2] điểm <PowerIconKeywords:lực lượng> tạm thời."
   },
   RelicConfig_13755_Desc = {
     Text = "Vào đầu lượt, cứ mỗi thẻ bài trong <DimensionalSpaceIconKeywords:siêu việt không gian> sẽ nhận được [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời, nếu lượt này là lượt siêu chiều, thì sẽ nhận được [Arg2] điểm <PowerIconKeywords:lực lượng> tạm thời."
@@ -822,7 +822,7 @@ local Text_RelicConfig = readonly({
     Text = "Sức tính toán tối đa tăng 2. Sau khi sử dụng \"Đánh\" hoặc \"Phòng thủ\", thân thể được đánh thức tương ứng nhận được 5 điên cuồng. Sau khi kích hoạt cơn thịnh nộ bùng phát, nhận được 1 thẻ \"Đánh\" từ thân thể được đánh thức kèm tiêu thụ hư vô. Sau khi sử dụng lệnh khóa, ngẫu nhiên nhận được 1 thẻ \"Phòng thủ\" kèm tiêu thụ hư vô."
   },
   RelicConfig_13768_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「cánh」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"cánh\">"
   },
   RelicConfig_13769_BattleDesc = {
     Text = "Vào đầu lượt, <EmbryoFusionIconKeywords:phôi thai hợp tử>+30. Tất cả hiệu ứng <DevouredIconKeywords:tiêu thụ> của bạn đều trở thành <UnlimitedDevouredIconKeywords:tiêu thụ vô hạn>."
@@ -849,13 +849,13 @@ local Text_RelicConfig = readonly({
     Text = "Tay cầu phúc, nắm đấm kiên định."
   },
   RelicConfig_13771_BattleDesc = {
-    Text = "Tất cả thân thể được đánh thức sạc chìa khóa bạc tăng 30. Sau khi phát hành lệnh khóa, trộn 3 thẻ <DerivativeCardKeywords_4:「cảm hứng」> vào bộ bài của bạn."
+    Text = "Tất cả thân thể được đánh thức sạc chìa khóa bạc tăng 30. Sau khi phát hành lệnh khóa, trộn 3 thẻ <DerivativeCardKeywords_4:\"cảm hứng\"> vào bộ bài của bạn."
   },
   RelicConfig_13771_Desc = {
-    Text = "Tất cả thân thể được đánh thức sạc chìa khóa bạc tăng 30. Sau khi phát hành lệnh khóa, trộn 3 thẻ <DerivativeCardKeywords_4:「cảm hứng」> vào bộ bài của bạn."
+    Text = "Tất cả thân thể được đánh thức sạc chìa khóa bạc tăng 30. Sau khi phát hành lệnh khóa, trộn 3 thẻ <DerivativeCardKeywords_4:\"cảm hứng\"> vào bộ bài của bạn."
   },
   RelicConfig_13771_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「ngủ nhẹ」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"ngủ nhẹ\">"
   },
   RelicConfig_13772_BattleDesc = {
     Text = "Sau khi chiến đấu kết thúc, nhận thêm 75 dấu đen cùng 1 thẻ triệu chứng."
@@ -888,7 +888,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi chơi 1 thẻ bài có tiêu thụ sức tính toán thực tế là 3, rút 1 thẻ bài và nhận 2 điểm sức tính toán; Khi chơi 1 thẻ bài có tiêu thụ sức tính toán thực tế là 4 hoặc cao hơn, tiêu thụ sức tính toán của các thẻ bài khác trong tay giảm 1 điểm."
   },
   RelicConfig_13774_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「mắt」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"mắt\">"
   },
   RelicConfig_13775_BattleDesc = {
     Text = "Khi nhặt, chọn một thẻ lệnh để nó nhận được \"Cố hữu\", \"Bảo lưu\" và \"Rút 1 thẻ sau khi đánh\"."
@@ -951,10 +951,10 @@ local Text_RelicConfig = readonly({
     Text = "Thực hiện mong muốn của bạn."
   },
   RelicConfig_13780_BattleDesc = {
-    Text = "Mỗi lần kích hoạt cơn thịnh nộ bùng phát, nhận được 1 lá <DerivativeCardKeywords_7:「sự xâm nhập độc tính」>, nếu trong tay có 3 lá <DerivativeCardKeywords_7:「sự xâm nhập độc tính」> thì hợp thành một lá <DerivativeCardKeywords_8:「phát tác độc tính」> gây ra <IntoxicationIconKeywords:trúng độc>."
+    Text = "Mỗi lần kích hoạt cơn thịnh nộ bùng phát, nhận được 1 lá <DerivativeCardKeywords_7:\"sự xâm nhập độc tính\">, nếu trong tay có 3 lá <DerivativeCardKeywords_7:\"sự xâm nhập độc tính\"> thì hợp thành một lá <DerivativeCardKeywords_8:\"phát tác độc tính\"> gây ra <IntoxicationIconKeywords:trúng độc>."
   },
   RelicConfig_13780_Desc = {
-    Text = "Mỗi lần kích hoạt cơn thịnh nộ bùng phát, nhận được 1 lá <DerivativeCardKeywords_7:「sự xâm nhập độc tính」>, nếu trong tay có 3 lá <DerivativeCardKeywords_7:「sự xâm nhập độc tính」> thì hợp thành một lá <DerivativeCardKeywords_8:「phát tác độc tính」> gây ra <IntoxicationIconKeywords:trúng độc>."
+    Text = "Mỗi lần kích hoạt cơn thịnh nộ bùng phát, nhận được 1 lá <DerivativeCardKeywords_7:\"sự xâm nhập độc tính\">, nếu trong tay có 3 lá <DerivativeCardKeywords_7:\"sự xâm nhập độc tính\"> thì hợp thành một lá <DerivativeCardKeywords_8:\"phát tác độc tính\"> gây ra <IntoxicationIconKeywords:trúng độc>."
   },
   RelicConfig_13780_Name = {
     Text = "<OrangeQuality:người phát ngôn dị chủng>"
@@ -981,10 +981,10 @@ local Text_RelicConfig = readonly({
     Text = "Vật thử nghiệm"
   },
   RelicConfig_13783_BattleDesc = {
-    Text = "Mỗi lượt sau khi đánh lá bài thứ 3, thêm 1 lá <DerivativeCardKeywords_4:「cảm hứng」> vào rác bài. Mỗi lượt sau khi đánh lá bài thứ 6, nhặt 1 lá <DerivativeCardKeywords_4:「cảm hứng」> từ rác bài và thêm vào tay bài."
+    Text = "Mỗi lượt sau khi đánh lá bài thứ 3, thêm 1 lá <DerivativeCardKeywords_4:\"cảm hứng\"> vào rác bài. Mỗi lượt sau khi đánh lá bài thứ 6, nhặt 1 lá <DerivativeCardKeywords_4:\"cảm hứng\"> từ rác bài và thêm vào tay bài."
   },
   RelicConfig_13783_Desc = {
-    Text = "Mỗi lượt sau khi đánh lá bài thứ 3, thêm 1 lá <DerivativeCardKeywords_4:「cảm hứng」> vào rác bài. Mỗi lượt sau khi đánh lá bài thứ 6, nhặt 1 lá <DerivativeCardKeywords_4:「cảm hứng」> từ rác bài và thêm vào tay bài."
+    Text = "Mỗi lượt sau khi đánh lá bài thứ 3, thêm 1 lá <DerivativeCardKeywords_4:\"cảm hứng\"> vào rác bài. Mỗi lượt sau khi đánh lá bài thứ 6, nhặt 1 lá <DerivativeCardKeywords_4:\"cảm hứng\"> từ rác bài và thêm vào tay bài."
   },
   RelicConfig_13783_Name = {
     Text = "<WhiteQuality:ánh sáng văn minh>"
@@ -1005,10 +1005,10 @@ local Text_RelicConfig = readonly({
     Text = "Để hành hạ đôi tai của bạn."
   },
   RelicConfig_13785_BattleDesc = {
-    Text = "Cuối lượt <EmbryoFusionIconKeywords:phôi hợp tử> +15, nếu bạn đang giữ thẻ <DerivativeCardKeywords_2:「phôi thai」> trong tay, hồi phục [Arg1] sức sống."
+    Text = "Cuối lượt <EmbryoFusionIconKeywords:phôi hợp tử> +15, nếu bạn đang giữ thẻ <DerivativeCardKeywords_2:\"phôi thai\"> trong tay, hồi phục [Arg1] sức sống."
   },
   RelicConfig_13785_Desc = {
-    Text = "Cuối lượt <EmbryoFusionIconKeywords:phôi hợp tử> +15, nếu bạn đang giữ thẻ <DerivativeCardKeywords_2:「phôi thai」> trong tay, hồi phục [Arg1] sức sống."
+    Text = "Cuối lượt <EmbryoFusionIconKeywords:phôi hợp tử> +15, nếu bạn đang giữ thẻ <DerivativeCardKeywords_2:\"phôi thai\"> trong tay, hồi phục [Arg1] sức sống."
   },
   RelicConfig_13785_Name = {
     Text = "<WhiteQuality:giấy chẩn đoán dịch bệnh>"
@@ -1104,7 +1104,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi nhặt, tỷ lệ rơi dấu đen của đội biến thành 150% giá trị gốc. Sau khi hồi phục sinh lực, tất cả thể thức tỉnh nhận được 3 điểm điên cuồng; sau khi mất sinh lực, nhận được [Arg1] điểm <PowerIconKeywords:lực lượng> và thương tổn xúc tu, mỗi lượt tối đa có hiệu lực 5 lần."
   },
   RelicConfig_13793_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「mặt trăng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"mặt trăng\">"
   },
   RelicConfig_13794_BattleDesc = {
     Text = "Sau khi lượt kết thúc, tất cả thân thể được đánh thức nhận được 5 điên cuồng. Với mỗi điểm sức tính toán còn lại, tất cả thân thể được đánh thức nhận thêm 3 điên cuồng."
@@ -1167,19 +1167,19 @@ local Text_RelicConfig = readonly({
     Text = "Thuốc có thành phần không rõ. \nNgười ta nói rằng nghệ sĩ violin nổi tiếng Eric rất ưa chuộng."
   },
   RelicConfig_13799_BattleDesc = {
-    Text = "Vào đầu lượt chiến đấu đầu tiên, thêm <DerivativeCardKeywords_1:「dư ảnh hồi hưởng」> vào tay; lượt thứ 2 thêm <DerivativeCardKeywords_41:「chìa khóa bạc cảm ứng」> vào tay; lượt thứ 3 thêm <DerivativeCardKeywords_39:「quá khứ hồi thanh」> vào tay."
+    Text = "Vào đầu lượt chiến đấu đầu tiên, thêm <DerivativeCardKeywords_1:\"dư ảnh hồi hưởng\"> vào tay; lượt thứ 2 thêm <DerivativeCardKeywords_41:\"chìa khóa bạc cảm ứng\"> vào tay; lượt thứ 3 thêm <DerivativeCardKeywords_39:\"quá khứ hồi thanh\"> vào tay."
   },
   RelicConfig_13799_Desc = {
-    Text = "Vào đầu lượt chiến đấu đầu tiên, thêm <DerivativeCardKeywords_1:「dư ảnh hồi hưởng」> vào tay; lượt thứ 2 thêm <DerivativeCardKeywords_41:「chìa khóa bạc cảm ứng」> vào tay; lượt thứ 3 thêm <DerivativeCardKeywords_39:「quá khứ hồi thanh」> vào tay."
+    Text = "Vào đầu lượt chiến đấu đầu tiên, thêm <DerivativeCardKeywords_1:\"dư ảnh hồi hưởng\"> vào tay; lượt thứ 2 thêm <DerivativeCardKeywords_41:\"chìa khóa bạc cảm ứng\"> vào tay; lượt thứ 3 thêm <DerivativeCardKeywords_39:\"quá khứ hồi thanh\"> vào tay."
   },
   RelicConfig_13799_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「Quần Tinh」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"Quần Tinh\">"
   },
   RelicConfig_13800_BattleDesc = {
-    Text = "Vào đầu lượt, thêm 1 lá <DerivativeCardKeywords_6:「dù」> vào tay, sau khi đánh 6 thẻ bài, tăng [Arg2] cho tất cả các lá <DerivativeCardKeywords_6:「dù」><AlertIconKeywords:giữ mình> trong tay."
+    Text = "Vào đầu lượt, thêm 1 lá <DerivativeCardKeywords_6:\"dù\"> vào tay, sau khi đánh 6 thẻ bài, tăng [Arg2] cho tất cả các lá <DerivativeCardKeywords_6:\"dù\"><AlertIconKeywords:giữ mình> trong tay."
   },
   RelicConfig_13800_Desc = {
-    Text = "Vào đầu lượt, thêm 1 lá <DerivativeCardKeywords_6:「dù」> vào tay, sau khi đánh 6 thẻ bài, tăng [Arg2] cho tất cả các lá <DerivativeCardKeywords_6:「dù」><AlertIconKeywords:giữ mình> trong tay."
+    Text = "Vào đầu lượt, thêm 1 lá <DerivativeCardKeywords_6:\"dù\"> vào tay, sau khi đánh 6 thẻ bài, tăng [Arg2] cho tất cả các lá <DerivativeCardKeywords_6:\"dù\"><AlertIconKeywords:giữ mình> trong tay."
   },
   RelicConfig_13800_Name = {
     Text = "<WhiteQuality:ô dù du hành>"
@@ -1344,7 +1344,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi trận chiến bắt đầu, tất cả kẻ thù nhận được [Arg1] điểm <RetaliateIconKeywords:phản công>. Mỗi khi gây thương, thân thể được đánh thức có mức điên cuồng thấp nhất nhận được 6 điểm điên cuồng."
   },
   RelicConfig_13816_Desc = {
-    Text = "Khi trận chiến bắt đầu, tất cả kẻ thù nhận được [Arg1] điểm <RetaliateIconKeywords:phản công>. Mỗi khi gây thương, thân thể được đánh thức có mức điên cuồng thấp nhất nhận được 6 điểm điên cuồng."
+    Text = "Khi bắt đầu chiến đấu, tất cả kẻ địch nhận [Arg1] điểm <RetaliateIconKeywords:phản công>. Mỗi khi gây Sát thương chủ động hoặc thương tổn xúc tu, Thể thức tỉnh có điên cuồng thấp nhất nhận 6 điểm điên cuồng."
   },
   RelicConfig_13816_Name = {
     Text = "<RedQuality:☆Chuông Than Khóc☆>"
@@ -1539,10 +1539,10 @@ local Text_RelicConfig = readonly({
     Text = "\"Ái chà, đồng hồ bỏ túi đã dừng rồi.\""
   },
   RelicConfig_13833_BattleDesc = {
-    Text = "Mỗi lần gây 1 sát thương, sẽ áp dụng [Arg1] lớp <IntoxicationIconKeywords:trúng độc> lên mục tiêu. Nếu tổng số lần kích hoạt trong trận chiến đạt 25 lần, ngay lập tức áp dụng <IntoxicationIconKeywords:trúng độc> cho tất cả kẻ địch."
+    Text = "Mỗi khi gây 1 lần Sát thương chủ động hoặc thương tổn xúc tu, thi triển lên mục tiêu [Arg1] tầng <IntoxicationIconKeywords:Ngộ độc>. Nếu số lần kích hoạt tích lũy trong trận chiến này đạt 25 lần, lập tức kích hoạt <IntoxicationIconKeywords:Ngộ độc> của toàn thể kẻ địch."
   },
   RelicConfig_13833_Desc = {
-    Text = "Mỗi lần gây 1 sát thương, sẽ áp dụng [Arg1] lớp <IntoxicationIconKeywords:trúng độc> lên mục tiêu. Nếu tổng số lần kích hoạt trong trận chiến đạt 25 lần, ngay lập tức áp dụng <IntoxicationIconKeywords:trúng độc> cho tất cả kẻ địch."
+    Text = "Mỗi khi gây 1 lần Sát thương chủ động hoặc thương tổn xúc tu, thi triển lên mục tiêu [Arg1] tầng <IntoxicationIconKeywords:Ngộ độc>. Nếu số lần kích hoạt tích lũy trong trận chiến này đạt 25 lần, lập tức kích hoạt <IntoxicationIconKeywords:Ngộ độc> của toàn thể kẻ địch."
   },
   RelicConfig_13833_Name = {
     Text = "<OrangeQuality:☆máy may bám bụi☆>"
@@ -1575,10 +1575,10 @@ local Text_RelicConfig = readonly({
     Text = "Điều được chỉ ra không phải là hướng, mà chỉ là từ trường."
   },
   RelicConfig_13836_BattleDesc = {
-    Text = "Khi trận chiến bắt đầu, ngẫu nhiên đặt <DerivativeCardKeywords_3:「co thắt tâm trí」> và <DerivativeCardKeywords_4:「cảm hứng」> vào <DimensionalSpaceIconKeywords:không gian siêu việt> cho đến khi đạt giới hạn. Sau khi vào lượt không gian siêu việt, nhận được [Arg1] điểm <PowerIconKeywords:lực lượng>."
+    Text = "Khi trận chiến bắt đầu, ngẫu nhiên đặt <DerivativeCardKeywords_3:\"co thắt tâm trí\"> và <DerivativeCardKeywords_4:\"cảm hứng\"> vào <DimensionalSpaceIconKeywords:không gian siêu việt> cho đến khi đạt giới hạn. Sau khi vào lượt không gian siêu việt, nhận được [Arg1] điểm <PowerIconKeywords:lực lượng>."
   },
   RelicConfig_13836_Desc = {
-    Text = "Khi trận chiến bắt đầu, ngẫu nhiên đặt <DerivativeCardKeywords_3:「co thắt tâm trí」> và <DerivativeCardKeywords_4:「cảm hứng」> vào <DimensionalSpaceIconKeywords:không gian siêu việt> cho đến khi đạt giới hạn. Sau khi vào lượt không gian siêu việt, nhận được [Arg1] điểm <PowerIconKeywords:lực lượng>."
+    Text = "Khi trận chiến bắt đầu, ngẫu nhiên đặt <DerivativeCardKeywords_3:\"co thắt tâm trí\"> và <DerivativeCardKeywords_4:\"cảm hứng\"> vào <DimensionalSpaceIconKeywords:không gian siêu việt> cho đến khi đạt giới hạn. Sau khi vào lượt không gian siêu việt, nhận được [Arg1] điểm <PowerIconKeywords:lực lượng>."
   },
   RelicConfig_13836_Name = {
     Text = "<RedQuality:Dụng cụ của Alfonso>"
@@ -1623,10 +1623,10 @@ local Text_RelicConfig = readonly({
     Text = "\"Đừng sợ hãi, đây chỉ là ảo thuật!\""
   },
   RelicConfig_13840_BattleDesc = {
-    Text = "Mỗi 3 lượt, thêm 1 lớp <WeaknessIconKeywords:yếu đuối> cho tất cả kẻ địch. Sau khi gây thương cho kẻ địch có <WeaknessIconKeywords:yếu đuối>, nhận [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời, tối đa 3 lần mỗi lượt."
+    Text = "Mỗi 3 hiệp thêm 1 tầng <WeaknessIconKeywords:Suy nhược> cho toàn bộ kẻ địch. Sau khi gây Sát thương chủ động lên kẻ địch <WeaknessIconKeywords:Suy nhược> nhận [Arg1] điểm <PowerIconKeywords:Sức mạnh> tạm thời, mỗi hiệp kích hoạt tối đa 3 lần."
   },
   RelicConfig_13840_Desc = {
-    Text = "Mỗi 3 lượt, thêm 1 lớp <WeaknessIconKeywords:yếu đuối> cho tất cả kẻ địch. Sau khi gây thương cho kẻ địch có <WeaknessIconKeywords:yếu đuối>, nhận [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời, tối đa 3 lần mỗi lượt."
+    Text = "Mỗi 3 hiệp thêm 1 tầng <WeaknessIconKeywords:Suy nhược> cho toàn bộ kẻ địch. Sau khi gây Sát thương chủ động lên kẻ địch <WeaknessIconKeywords:Suy nhược> nhận [Arg1] điểm <PowerIconKeywords:Sức mạnh> tạm thời, mỗi hiệp kích hoạt tối đa 3 lần."
   },
   RelicConfig_13840_Name = {
     Text = "<WhiteQuality:quỷ sứ nhỏ>"
@@ -1635,10 +1635,10 @@ local Text_RelicConfig = readonly({
     Text = "Bắt nguồn từ cái ác thuần túy, dù điều đó không phải là ý nguyện của nó."
   },
   RelicConfig_13841_BattleDesc = {
-    Text = "Tất cả 「tấn công」 gây ra tăng 20% thương harming chí mạng. Khi chiến đấu bắt đầu, thêm 1 lá <DerivativeCardKeywords_40:「Khoảnh khắc đẹp」> vào tay."
+    Text = "Tất cả \"tấn công\" gây ra tăng 20% thương harming chí mạng. Khi chiến đấu bắt đầu, thêm 1 lá <DerivativeCardKeywords_40:\"Khoảnh khắc đẹp\"> vào tay."
   },
   RelicConfig_13841_Desc = {
-    Text = "Tất cả 「tấn công」 gây ra tăng 20% thương harming chí mạng. Khi chiến đấu bắt đầu, thêm 1 lá <DerivativeCardKeywords_40:「Khoảnh khắc đẹp」> vào tay."
+    Text = "Tất cả \"tấn công\" gây ra tăng 20% thương harming chí mạng. Khi chiến đấu bắt đầu, thêm 1 lá <DerivativeCardKeywords_40:\"Khoảnh khắc đẹp\"> vào tay."
   },
   RelicConfig_13841_Name = {
     Text = "<WhiteQuality:khoảnh khắc đẹp>"
@@ -1671,10 +1671,10 @@ local Text_RelicConfig = readonly({
     Text = "Tác phẩm cuối cùng của một nghệ sĩ rối loạn tinh thần, người ta nói có thể nhìn thấy khuôn mặt kinh hoàng của ông ấy từ đó."
   },
   RelicConfig_13845_BattleDesc = {
-    Text = "Khi dùng hết điểm sức tính toán cuối cùng, nhận được 2 điểm sức tính toán. Mỗi lượt tối đa kích hoạt 2 lần."
+    Text = "Khi tiêu hao hết 1 Điểm tính toán cuối cùng, nhận 2 Điểm tính toán. Mỗi hiệp kích hoạt tối đa 2 lần."
   },
   RelicConfig_13845_Desc = {
-    Text = "Khi dùng hết điểm sức tính toán cuối cùng, nhận được 2 điểm sức tính toán. Mỗi lượt tối đa kích hoạt 2 lần."
+    Text = "Khi tiêu hao hết 1 Điểm tính toán cuối cùng, nhận 2 Điểm tính toán. Mỗi hiệp kích hoạt tối đa 2 lần."
   },
   RelicConfig_13845_Name = {
     Text = "<OrangeQuality:☆bạc trắng phân biệt☆>"
@@ -1713,13 +1713,13 @@ local Text_RelicConfig = readonly({
     Text = "Khi nhặt, sự tinh thông giới vực của đội tăng lên 150% giá trị gốc. Mỗi lượt sau khi dùng thẻ lệnh thứ 5, tất cả thân thể được đánh thức nhận 20 điên cuồng."
   },
   RelicConfig_13848_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「ô uế」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"ô uế\">"
   },
   RelicConfig_13849_BattleDesc = {
-    Text = "Mỗi lượt, sau khi gây thương lần thứ 3, nhận [Arg1] điểm lá chắn. Mỗi lượt, sau khi gây thương lần thứ 6, nhận [Arg2] điểm<PowerIconKeywords:lực lượng>."
+    Text = "Mỗi hiệp sau khi gây Sát thương chủ động hoặc thương tổn xúc tu lần thứ 3, nhận [Arg1] điểm lá chắn. Mỗi hiệp sau khi gây Sát thương chủ động hoặc thương tổn xúc tu lần thứ 6, nhận [Arg2] điểm <PowerIconKeywords:Sức mạnh>."
   },
   RelicConfig_13849_Desc = {
-    Text = "Mỗi lượt, sau khi gây thương lần thứ 3, nhận [Arg1] điểm lá chắn. Mỗi lượt, sau khi gây thương lần thứ 6, nhận [Arg2] điểm<PowerIconKeywords:lực lượng>."
+    Text = "Mỗi hiệp sau khi gây Sát thương chủ động hoặc thương tổn xúc tu lần thứ 3, nhận [Arg1] điểm lá chắn. Mỗi hiệp sau khi gây Sát thương chủ động hoặc thương tổn xúc tu lần thứ 6, nhận [Arg2] điểm <PowerIconKeywords:Sức mạnh>."
   },
   RelicConfig_13849_Name = {
     Text = "<WhiteQuality:lối thoát hiểm an toàn>"
@@ -1752,10 +1752,10 @@ local Text_RelicConfig = readonly({
     Text = "Thưởng thức niềm vui, nhưng không được ăn."
   },
   RelicConfig_13853_BattleDesc = {
-    Text = "Mỗi khi gây thương sẽ nhận được [Arg1] điểm tạm thời <RetaliateIconKeywords:phản công>, mỗi lượt tối đa kích hoạt 5 lần, lần kích hoạt thứ 5 sẽ đưa một lá <DerivativeCardKeywords_4:「cảm hứng」> vào rút bài từ bộ bài."
+    Text = "Mỗi khi gây Sát thương chủ động hoặc thương tổn xúc tu nhận [Arg1] điểm <RetaliateIconKeywords:phản công> tạm thời, mỗi hiệp kích hoạt tối đa 5 lần, khi kích hoạt lần thứ 5 sẽ đặt 1 lá <DerivativeCardKeywords_4:\"Cảm hứng\"> vào rút bài từ bộ bài."
   },
   RelicConfig_13853_Desc = {
-    Text = "Mỗi khi gây thương sẽ nhận được [Arg1] điểm tạm thời <RetaliateIconKeywords:phản công>, mỗi lượt tối đa kích hoạt 5 lần, lần kích hoạt thứ 5 sẽ đưa một lá <DerivativeCardKeywords_4:「cảm hứng」> vào rút bài từ bộ bài."
+    Text = "Mỗi khi gây Sát thương chủ động hoặc thương tổn xúc tu nhận [Arg1] điểm <RetaliateIconKeywords:phản công> tạm thời, mỗi hiệp kích hoạt tối đa 5 lần, khi kích hoạt lần thứ 5 sẽ đặt 1 lá <DerivativeCardKeywords_4:\"Cảm hứng\"> vào rút bài từ bộ bài."
   },
   RelicConfig_13853_Name = {
     Text = "<WhiteQuality:dao tế bị lãng quên>"
@@ -1824,10 +1824,10 @@ local Text_RelicConfig = readonly({
     Text = "Có người mãi mãi ở lại mùa hè đó."
   },
   RelicConfig_13859_BattleDesc = {
-    Text = "Vào đầu mỗi lượt, rút 1 lá bài. Vào đầu mỗi chiến đấu, trộn 1 lá <DerivativeCardKeywords_4:「cảm hứng」> vào bộ bài của bạn. Mỗi chiến đấu đi qua sẽ tăng sức mạnh của lá <DerivativeCardKeywords_4:「cảm hứng」> được trộn vào 1, tối đa 3 lần."
+    Text = "Vào đầu mỗi lượt, rút 1 lá bài. Vào đầu mỗi chiến đấu, trộn 1 lá <DerivativeCardKeywords_4:\"cảm hứng\"> vào bộ bài của bạn. Mỗi chiến đấu đi qua sẽ tăng sức mạnh của lá <DerivativeCardKeywords_4:\"cảm hứng\"> được trộn vào 1, tối đa 3 lần."
   },
   RelicConfig_13859_Desc = {
-    Text = "Vào đầu mỗi lượt, rút 1 lá bài. Vào đầu mỗi chiến đấu, trộn 1 lá <DerivativeCardKeywords_4:「cảm hứng」> vào bộ bài của bạn. Mỗi chiến đấu đi qua sẽ tăng sức mạnh của lá <DerivativeCardKeywords_4:「cảm hứng」> được trộn vào 1, tối đa 3 lần."
+    Text = "Vào đầu mỗi lượt, rút 1 lá bài. Vào đầu mỗi chiến đấu, trộn 1 lá <DerivativeCardKeywords_4:\"cảm hứng\"> vào bộ bài của bạn. Mỗi chiến đấu đi qua sẽ tăng sức mạnh của lá <DerivativeCardKeywords_4:\"cảm hứng\"> được trộn vào 1, tối đa 3 lần."
   },
   RelicConfig_13859_Name = {
     Text = "<OrangeQuality:Phrasno Kính>"
@@ -1860,10 +1860,10 @@ local Text_RelicConfig = readonly({
     Text = "Cười một cách thoải mái!"
   },
   RelicConfig_13862_BattleDesc = {
-    Text = "Sau khi nhặt, mất vĩnh viễn [Arg1] <PowerIconKeywords:lực lượng>. Mỗi khi gây sát thương, hồi [Arg2] điểm sức sống, tối đa 6 lần mỗi lượt."
+    Text = "Sau khi nhặt, mất vĩnh viễn [Arg1] <ExhaustionIconKeywords:lực lượng>. Mỗi khi gây sát thương, hồi [Arg2] điểm sức sống, tối đa 6 lần mỗi lượt."
   },
   RelicConfig_13862_Desc = {
-    Text = "Sau khi nhặt, mất vĩnh viễn [Arg1] <PowerIconKeywords:lực lượng>. Mỗi khi gây sát thương, hồi [Arg2] điểm sức sống, tối đa 6 lần mỗi lượt."
+    Text = "Sau khi nhặt, mất vĩnh viễn [Arg1] <ExhaustionIconKeywords:lực lượng>. Mỗi khi gây sát thương, hồi [Arg2] điểm sức sống, tối đa 6 lần mỗi lượt."
   },
   RelicConfig_13862_Name = {
     Text = "<RedQuality:Nụ hôn của cá mút đá>"
@@ -1908,10 +1908,10 @@ local Text_RelicConfig = readonly({
     Text = "Đàn violin của nghệ sĩ violin nổi tiếng Eric Eichstein. \n Hiện nay, nó đã vĩnh viễn lặng im."
   },
   RelicConfig_13866_BattleDesc = {
-    Text = "Mỗi 3 lượt, thêm 1 lớp <VulnerabilityIconKeywords:dễ bị tổn thương>. Sau khi gây thương lên kẻ địch có <VulnerabilityIconKeywords:dễ bị tổn thương>, làm mất [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời, tối đa 3 lần mỗi lượt."
+    Text = "Mỗi 3 hiệp thêm 1 tầng <VulnerabilityIconKeywords:Trọng thương> cho toàn bộ kẻ địch. Sau khi gây Sát thương chủ động lên kẻ địch <VulnerabilityIconKeywords:Trọng thương>, khiến chúng mất [Arg1] điểm <ExhaustionIconKeywords:Sức mạnh> tạm thời, mỗi hiệp kích hoạt tối đa 3 lần."
   },
   RelicConfig_13866_Desc = {
-    Text = "Mỗi 3 lượt, thêm 1 lớp <VulnerabilityIconKeywords:dễ bị tổn thương>. Sau khi gây thương lên kẻ địch có <VulnerabilityIconKeywords:dễ bị tổn thương>, làm mất [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời, tối đa 3 lần mỗi lượt."
+    Text = "Mỗi 3 hiệp thêm 1 tầng <VulnerabilityIconKeywords:Trọng thương> cho toàn bộ kẻ địch. Sau khi gây Sát thương chủ động lên kẻ địch <VulnerabilityIconKeywords:Trọng thương>, khiến chúng mất [Arg1] điểm <ExhaustionIconKeywords:Sức mạnh> tạm thời, mỗi hiệp kích hoạt tối đa 3 lần."
   },
   RelicConfig_13866_Name = {
     Text = "<WhiteQuality:Lễ hội Mùa xuân>"
@@ -1950,7 +1950,7 @@ local Text_RelicConfig = readonly({
     Text = "<ProficientInRealmsIconKeywords:thông thạo giới vực> tăng 100. Mỗi lần gây thương tổn chủ động, thương tổn xúc tu tạm thời + [Arg1], mỗi lần gây thương tổn xúc tu, nhận được [Arg2] điểm lá chắn. Mỗi lượt tối đa có hiệu lực 6 lần."
   },
   RelicConfig_13869_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「ác mộng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"ác mộng\">"
   },
   RelicConfig_13870_BattleDesc = {
     Text = "Mỗi khi tiêu thụ 1 điểm sức tính toán, khiến thân thể được đánh thức nhận 2 điểm điên cuồng."
@@ -2103,10 +2103,10 @@ local Text_RelicConfig = readonly({
     Text = "Trích xuất và luyện chế"
   },
   RelicConfig_13885_BattleDesc = {
-    Text = "Khi chiến đấu bắt đầu, thêm 1 lá <DerivativeCardKeywords_1:「dư ảnh hồi vang」> vào tay, nếu là trận chiến với thủ lĩnh, nhận thêm 1 lá <DerivativeCardKeywords_1:「dư ảnh hồi vang」>."
+    Text = "Khi chiến đấu bắt đầu, thêm 1 lá <DerivativeCardKeywords_1:\"dư ảnh hồi vang\"> vào tay, nếu là trận chiến với thủ lĩnh, nhận thêm 1 lá <DerivativeCardKeywords_1:\"dư ảnh hồi vang\">."
   },
   RelicConfig_13885_Desc = {
-    Text = "Khi chiến đấu bắt đầu, thêm 1 lá <DerivativeCardKeywords_1:「dư ảnh hồi vang」> vào tay, nếu là trận chiến với thủ lĩnh, nhận thêm 1 lá <DerivativeCardKeywords_1:「dư ảnh hồi vang」>."
+    Text = "Khi chiến đấu bắt đầu, thêm 1 lá <DerivativeCardKeywords_1:\"dư ảnh hồi vang\"> vào tay, nếu là trận chiến với thủ lĩnh, nhận thêm 1 lá <DerivativeCardKeywords_1:\"dư ảnh hồi vang\">."
   },
   RelicConfig_13885_Name = {
     Text = "<WhiteQuality:thiết bị thông tin liên lạc>"
@@ -2115,10 +2115,10 @@ local Text_RelicConfig = readonly({
     Text = "Ngóng trông hoặc lo lắng khoảnh khắc nó phát ra tiếng chuông trong trẻo."
   },
   RelicConfig_13886_BattleDesc = {
-    Text = "Mỗi lần đặt lại bộ bài, thêm 2 lá<DerivativeCardKeywords_5:「dòng nĩa」>và 1 lá<DerivativeCardKeywords_6:「ô dù」>vào tay."
+    Text = "Mỗi lần đặt lại bộ bài, thêm 2 lá<DerivativeCardKeywords_5:\"dòng nĩa\">và 1 lá<DerivativeCardKeywords_6:\"ô dù\">vào tay."
   },
   RelicConfig_13886_Desc = {
-    Text = "Mỗi lần đặt lại bộ bài, thêm 2 lá<DerivativeCardKeywords_5:「dòng nĩa」>và 1 lá<DerivativeCardKeywords_6:「ô dù」>vào tay."
+    Text = "Mỗi lần đặt lại bộ bài, thêm 2 lá<DerivativeCardKeywords_5:\"dòng nĩa\">và 1 lá<DerivativeCardKeywords_6:\"ô dù\">vào tay."
   },
   RelicConfig_13886_Name = {
     Text = "<WhiteQuality:☆túi xách thanh lịch☆>"
@@ -2127,10 +2127,10 @@ local Text_RelicConfig = readonly({
     Text = "Nó vốn nên được chế tác tinh xảo, chứ không phải là cái chết."
   },
   RelicConfig_13887_BattleDesc = {
-    Text = "Vào đầu lượt, thêm 1 lá <DerivativeCardKeywords_5:「dòng nĩa」> vào tay. Sau khi giải phóng <PowerIconKeywords:điên cuồng> bùng phát, tăng <PowerIconKeywords:lực lượng> của tất cả các lá <DerivativeCardKeywords_5:「dòng nĩa」> trong tay lên [Arg2]."
+    Text = "Vào đầu lượt, thêm 1 lá <DerivativeCardKeywords_5:\"dòng nĩa\"> vào tay. Sau khi giải phóng điên cuồng bùng phát, làm cho tất cả <DerivativeCardKeywords_5:\"dòng nĩa\"> trong tay tăng <PowerIconKeywords:lực lượng> lên [Arg2]."
   },
   RelicConfig_13887_Desc = {
-    Text = "Vào đầu lượt, thêm 1 lá <DerivativeCardKeywords_5:「dòng nĩa」> vào tay. Sau khi giải phóng <PowerIconKeywords:điên cuồng> bùng phát, tăng <PowerIconKeywords:lực lượng> của tất cả các lá <DerivativeCardKeywords_5:「dòng nĩa」> trong tay lên [Arg2]."
+    Text = "Vào đầu lượt, thêm 1 lá <DerivativeCardKeywords_5:\"dòng nĩa\"> vào tay. Sau khi giải phóng điên cuồng bùng phát, làm cho tất cả <DerivativeCardKeywords_5:\"dòng nĩa\"> trong tay tăng <PowerIconKeywords:lực lượng> lên [Arg2]."
   },
   RelicConfig_13887_Name = {
     Text = "<WhiteQuality:dòng nĩa>"
@@ -2229,13 +2229,13 @@ local Text_RelicConfig = readonly({
     Text = "Mỗi khi bạn mất mạng sống, thân thể được đánh thức có điên cuồng thấp nhất sẽ nhận được 10 điên cuồng. Mỗi khi bạn mất mạng sống 5 lần, phục hồi 20% sức sống đã mất."
   },
   RelicConfig_13895_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「phân tích」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"phân tích\">"
   },
   RelicConfig_13896_BattleDesc = {
-    Text = "Tăng sức tính toán lên 2. Mỗi lần reset bộ bài, thêm 1 lá <DerivativeCardKeywords_9:「chập chững」> vào nguồn rút bài."
+    Text = "Tăng sức tính toán lên 2. Mỗi lần reset bộ bài, thêm 1 lá <DerivativeCardKeywords_9:\"chập chững\"> vào nguồn rút bài."
   },
   RelicConfig_13896_Desc = {
-    Text = "Tăng sức tính toán lên 2. Mỗi lần reset bộ bài, thêm 1 lá <DerivativeCardKeywords_9:「chập chững」> vào nguồn rút bài."
+    Text = "Tăng sức tính toán lên 2. Mỗi lần reset bộ bài, thêm 1 lá <DerivativeCardKeywords_9:\"chập chững\"> vào nguồn rút bài."
   },
   RelicConfig_13896_Name = {
     Text = "<RedQuality:nến đen>"
@@ -2271,7 +2271,7 @@ local Text_RelicConfig = readonly({
     Text = "Vào đầu lượt, <ProficientInRealmsIconKeywords:Giới vực tinh thông> được tăng thêm 50. Khi không ở trạng thái tiêu cực, <ProficientInRealmsIconKeywords:Giới vực tinh thông> được tăng lên thành 150."
   },
   RelicConfig_13899_Name = {
-    Text = "<WhiteQuality:☆「Vinh danh Tự Do」☆>"
+    Text = "<WhiteQuality:☆\"Vinh danh Tự Do\"☆>"
   },
   RelicConfig_13899_StoryDesc = {
     Text = "Một nắm bạc tâm gợi chút hoài niệm."
@@ -2406,7 +2406,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi kết thúc lượt, với mỗi lá bài còn lại, nhận 1 điểm sức tính toán ở đầu lượt sau."
   },
   RelicConfig_13912_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「biểu diễn」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"biểu diễn\">"
   },
   RelicConfig_13913_BattleDesc = {
     Text = "Vào đầu lượt, nếu sức sống lớn hơn [Arg1], mất [Arg1] điểm sức sống, trong lượt đó nhận được [Arg2] điểm <PowerIconKeywords:lực lượng> và [Arg3] điểm <AlertIconKeywords:giữ mình>."
@@ -2439,7 +2439,7 @@ local Text_RelicConfig = readonly({
     Text = "Tăng cường hiệu ứng phần thưởng đề xuất lên 50%, khi bắt đầu màn chơi <ProficientInRealmsIconKeywords:giới vực thông thạo> của bạn sẽ được nhân đôi."
   },
   RelicConfig_13915_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「vào giấc mơ」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"vào giấc mơ\">"
   },
   RelicConfig_13916_BattleDesc = {
     Text = "Sau khi kích hoạt cơn thịnh nộ bùng phát, lá bài chỉ lệnh tiếp theo đánh ra sẽ có hiệu lực 2 lần."
@@ -2448,13 +2448,13 @@ local Text_RelicConfig = readonly({
     Text = "Sau khi kích hoạt cơn thịnh nộ bùng phát, lá bài chỉ lệnh tiếp theo đánh ra sẽ có hiệu lực 2 lần."
   },
   RelicConfig_13916_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「tiềm du」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"tiềm du\">"
   },
   RelicConfig_13917_BattleDesc = {
-    Text = "Nếu ý định của kẻ địch là tấn công, sau khi gây thương sẽ làm giảm <PowerIconKeywords:lực lượng> tạm thời [Arg1] điểm, nếu không sẽ thêm <BleedingIconKeywords:chảy máu> tương đương 25% thương, mỗi lượt tối đa kích hoạt 6 lần."
+    Text = "Nếu ý định của kẻ địch là tấn công, sau khi gây thương sẽ làm giảm <ExhaustionIconKeywords:lực lượng> tạm thời [Arg1] điểm, nếu không sẽ thêm <BleedingIconKeywords:chảy máu> tương đương 25% thương, mỗi lượt tối đa kích hoạt 6 lần."
   },
   RelicConfig_13917_Desc = {
-    Text = "Nếu ý định của kẻ địch là tấn công, sau khi gây thương sẽ làm giảm tạm thời <PowerIconKeywords:lực lượng> [Arg1] điểm, nếu không sẽ thêm <BleedingIconKeywords:chảy máu> tương đương 25% thương, mỗi lượt tối đa kích hoạt 6 lần."
+    Text = "Nếu ý định của kẻ địch là tấn công, sau khi gây thương sẽ làm giảm tạm thời <ExhaustionIconKeywords:lực lượng> [Arg1] điểm, nếu không sẽ thêm <BleedingIconKeywords:chảy máu> tương đương 25% thương, mỗi lượt tối đa kích hoạt 6 lần."
   },
   RelicConfig_13917_Name = {
     Text = "<WhiteQuality:Tâm Dị Hình>"
@@ -2463,10 +2463,10 @@ local Text_RelicConfig = readonly({
     Text = "Hai \"trái tim\" gắn bó khăng khít."
   },
   RelicConfig_13918_BattleDesc = {
-    Text = "Mỗi lần gây thương, nhận được [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời, tối đa 3 lần. Khi số lớp đạt tối đa, hiệu ứng sẽ tăng gấp đôi."
+    Text = "Mỗi khi gây Sát thương chủ động, nhận [Arg1] điểm <PowerIconKeywords:Sức mạnh> tạm thời, cộng dồn tối đa 3 lần. Khi số lớp đầy hiệu ứng nhân đôi."
   },
   RelicConfig_13918_Desc = {
-    Text = "Mỗi lần gây thương, nhận được [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời, tối đa 3 lần. Khi số lớp đạt tối đa, hiệu ứng sẽ tăng gấp đôi."
+    Text = "Mỗi khi gây Sát thương chủ động, nhận [Arg1] điểm <PowerIconKeywords:Sức mạnh> tạm thời, cộng dồn tối đa 3 lần. Khi số lớp đầy hiệu ứng nhân đôi."
   },
   RelicConfig_13918_Name = {
     Text = "<WhiteQuality:mã não vân tơ>"
@@ -2523,13 +2523,13 @@ local Text_RelicConfig = readonly({
     Text = "Ngày càng tan chảy."
   },
   RelicConfig_13923_BattleDesc = {
-    Text = "Mỗi lần gây ra 1 điểm thương, tăng [Arg1] điểm lá chắn. Khi bắt đầu lượt, cứ có 3 điểm lá chắn còn lại, nhận được 1 điểm tạm thời <PowerIconKeywords:lực lượng> và thương tổn xúc tu."
+    Text = "Mỗi khi gây 1 lần Sát thương chủ động hoặc thương tổn xúc tu, nhận [Arg1] điểm lá chắn. Khi bắt đầu hiệp, mỗi khi còn dư 3 điểm lá chắn, nhận 1 điểm <PowerIconKeywords:Sức mạnh> tạm thời và thương tổn xúc tu."
   },
   RelicConfig_13923_Desc = {
-    Text = "Mỗi lần gây ra 1 điểm thương, tăng [Arg1] điểm lá chắn. Khi bắt đầu lượt, cứ có 3 điểm lá chắn còn lại, nhận được 1 điểm tạm thời <PowerIconKeywords:lực lượng> và thương tổn xúc tu."
+    Text = "Mỗi khi gây 1 lần Sát thương chủ động hoặc thương tổn xúc tu, nhận [Arg1] điểm lá chắn. Khi bắt đầu hiệp, mỗi khi còn dư 3 điểm lá chắn, nhận 1 điểm <PowerIconKeywords:Sức mạnh> tạm thời và thương tổn xúc tu."
   },
   RelicConfig_13923_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「ẩn」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"ẩn\">"
   },
   RelicConfig_13924_BattleDesc = {
     Text = "Mỗi khi kích hoạt hiệu ứng <TransitionIconKeywords:nhảy vọt>, đánh cắp [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời từ tất cả kẻ địch, nếu chỉ có 1 kẻ địch, đánh cắp thêm [Arg2] điểm <PowerIconKeywords:lực lượng> tạm thời."
@@ -2616,10 +2616,10 @@ local Text_RelicConfig = readonly({
     Text = "Một loại thuốc mỡ tự chế để điều trị vết thương, xin đừng sử dụng nếu không có hướng dẫn của bác sĩ."
   },
   RelicConfig_13931_BattleDesc = {
-    Text = "Nhặt được [Arg1] <PowerIconKeywords:lực lượng>. Mỗi khi có <DerivativeCardKeywords_2:「phôi thai」> bị hợp nhất, nhận được [Arg2] điểm tạm thời <PowerIconKeywords:lực lượng>."
+    Text = "Nhặt được [Arg1] <PowerIconKeywords:lực lượng>. Mỗi khi có <DerivativeCardKeywords_2:\"phôi thai\"> bị hợp nhất, nhận được [Arg2] điểm tạm thời <PowerIconKeywords:lực lượng>."
   },
   RelicConfig_13931_Desc = {
-    Text = "Nhặt được [Arg1] <PowerIconKeywords:lực lượng>. Mỗi khi có <DerivativeCardKeywords_2:「phôi thai」> bị hợp nhất, nhận được [Arg2] điểm tạm thời <PowerIconKeywords:lực lượng>."
+    Text = "Nhặt được [Arg1] <PowerIconKeywords:lực lượng>. Mỗi khi có <DerivativeCardKeywords_2:\"phôi thai\"> bị hợp nhất, nhận được [Arg2] điểm tạm thời <PowerIconKeywords:lực lượng>."
   },
   RelicConfig_13931_Name = {
     Text = "<WhiteQuality:đá cuội nhuốm máu>"
@@ -2697,10 +2697,10 @@ local Text_RelicConfig = readonly({
     Text = "Thử thách hàng ngày - Hoạt động sáng tạo tuần 1"
   },
   RelicConfig_13939_BattleDesc = {
-    Text = "Vào đầu vòng 3, tỷ lệ chí mạng trong trận chiến này tăng 15%, thêm 1 lá bài <DerivativeCardKeywords_39:「tiếng vọng quá khứ」> vào tay."
+    Text = "Vào đầu vòng 3, tỷ lệ chí mạng trong trận chiến này tăng 15%, thêm 1 lá bài <DerivativeCardKeywords_39:\"tiếng vọng quá khứ\"> vào tay."
   },
   RelicConfig_13939_Desc = {
-    Text = "Vào đầu vòng 3, tỷ lệ chí mạng trong trận chiến này tăng 15%, thêm 1 lá bài <DerivativeCardKeywords_39:「tiếng vọng quá khứ」> vào tay."
+    Text = "Vào đầu vòng 3, tỷ lệ chí mạng trong trận chiến này tăng 15%, thêm 1 lá bài <DerivativeCardKeywords_39:\"tiếng vọng quá khứ\"> vào tay."
   },
   RelicConfig_13939_Name = {
     Text = "<OrangeQuality:cống phẩm quá khứ>"
@@ -2817,10 +2817,10 @@ local Text_RelicConfig = readonly({
     Text = "<RedQuality:Con Lắc Chiều Không Gian - Ẩn Nấp>"
   },
   RelicConfig_140840_BattleDesc = {
-    Text = "Kích tước tay tối đa +1. Khi bắt đầu chiến đấu tạo ra 1 lá \"<DerivativeCardKeywords_148:驭魇>\" đặt vào tay. Khi chơi \"Đánh cơ bản\" của Thể thức tỉnh, Điểm tính toán của \"<DerivativeCardKeywords_148:驭魇>\" -1, gây [Arg1] điểm Xói mòn cho tất cả kẻ thù. Khi chơi \"Phòng thủ cơ bản\" của Thể thức tỉnh, nhận được [Arg2] điểm Sức mạnh, lần tiếp theo chơi \"<DerivativeCardKeywords_148:驭魇>\" hiệu ứng Sát thương cuối cùng và Sức mạnh tăng [Arg3]%."
+    Text = "Kích tước tay tối đa +1. Khi bắt đầu chiến đấu tạo ra 1 lá \"<DerivativeCardKeywords_148:Ngự Yểm>\" đặt vào tay. Khi chơi \"Đánh cơ bản\" của Thể thức tỉnh, Giá trị Điểm tính toán của \"<DerivativeCardKeywords_148:Ngự Yểm>\" -1, gây [Arg1] điểm Xói mòn cho tất cả kẻ thù. Khi chơi \"Phòng thủ cơ bản\" của Thể thức tỉnh, nhận được [Arg2] điểm Sức mạnh, lần tiếp theo chơi \"<DerivativeCardKeywords_148:Ngự Yểm>\" hiệu ứng Sát thương cuối cùng và Sức mạnh tăng [Arg3]%."
   },
   RelicConfig_140840_Desc = {
-    Text = "Kích tước tay tối đa +1. Khi bắt đầu chiến đấu tạo ra 1 lá \"<DerivativeCardKeywords_148:驭魇>\" đặt vào tay. Khi chơi \"Đánh cơ bản\" của Thể thức tỉnh, Điểm tính toán của \"<DerivativeCardKeywords_148:驭魇>\" -1, gây [Arg1] điểm Xói mòn cho tất cả kẻ thù. Khi chơi \"Phòng thủ cơ bản\" của Thể thức tỉnh, nhận được [Arg2] điểm Sức mạnh, lần tiếp theo chơi \"<DerivativeCardKeywords_148:驭魇>\" hiệu ứng Sát thương cuối cùng và Sức mạnh tăng [Arg3]%."
+    Text = "Kích tước tay tối đa +1. Khi bắt đầu chiến đấu tạo ra 1 lá \"<DerivativeCardKeywords_148:Ngự Yểm>\" đặt vào tay. Khi chơi \"Đánh cơ bản\" của Thể thức tỉnh, Giá trị Điểm tính toán của \"<DerivativeCardKeywords_148:Ngự Yểm>\" -1, gây [Arg1] điểm Xói mòn cho tất cả kẻ thù. Khi chơi \"Phòng thủ cơ bản\" của Thể thức tỉnh, nhận được [Arg2] điểm Sức mạnh, lần tiếp theo chơi \"<DerivativeCardKeywords_148:Ngự Yểm>\" hiệu ứng Sát thương cuối cùng và Sức mạnh tăng [Arg3]%."
   },
   RelicConfig_140840_Name = {
     Text = "Vật Lộn Vô Ích"
@@ -2880,13 +2880,13 @@ local Text_RelicConfig = readonly({
     Text = "Ngọt ngào mà quý giá… vậy sao?"
   },
   RelicConfig_148525_BattleDesc = {
-    Text = "Đầu lượt, Lời thề·Orci nhận được [Arg1] điểm điên cuồng, \"Ám lưu\" không còn giảm số lượng Rút bài."
+    Text = "Khi bắt đầu hiệp, Ogier: Tử Thệ nhận [Arg1] điểm điên cuồng, \"Sôi Sục\" không còn giảm số lá Rút. Giới hạn tối đa của \"Sôi Sục\" và \"Tội Lỗi\" tăng lên thành 5."
   },
   RelicConfig_148525_Desc = {
-    Text = "Đầu lượt, Lời thề·Orci nhận được [Arg1] điểm điên cuồng, \"Ám lưu\" không còn giảm số lượng Rút bài."
+    Text = "Khi bắt đầu hiệp, Ogier: Tử Thệ nhận [Arg1] điểm điên cuồng, \"Sôi Sục\" không còn giảm số lá Rút. Giới hạn tối đa của \"Sôi Sục\" và \"Tội Lỗi\" tăng lên thành 5."
   },
   RelicConfig_148525_Name = {
-    Text = "<OrangeQuality:Hình ảnh chiều·Lời Thề Tối·Orci>"
+    Text = "<OrangeQuality:Hình Ảnh Chiều Không Gian - Ogier: Tử Thệ>"
   },
   RelicConfig_149665_BattleDesc = {
     Text = "Môi trường hiện tại được coi là \"Tuyết Rơi\".\nĐại lục Bắc Tận: Sau giai đoạn Rút bài, áp 1 lớp <SlowIconKeywords:Trì trệ>, <RetainIconKeywords:Giữ lại> lên 2 thẻ lệnh chưa Đóng băng có Điểm tính toán cao nhất trong tay. Khi bất kỳ thẻ lệnh nào có ít nhất 3 lớp <SlowIconKeywords:Trì trệ>, hãy xóa <SlowIconKeywords:Trì trệ> và <RetainIconKeywords:Giữ lại> đã áp trong trận đấu này của nó, \"Đóng băng\" nó và gắn thêm 25 lớp <TempPowerKeywords2:tăng cường>."
@@ -2900,14 +2900,68 @@ local Text_RelicConfig = readonly({
   RelicConfig_149665_StoryDesc = {
     Text = "Nó không mang lại cái lạnh.\nNó chỉ nhắc nhở đất đai rằng, mùa đông chưa bao giờ rời đi."
   },
+  RelicConfig_150663_BattleDesc = {
+    Text = "Khi bắt đầu khám phá, Giới hạn sáng tạo+1, môi trường hiện tại được coi là \"Tuyết Rơi\"."
+  },
+  RelicConfig_150663_Desc = {
+    Text = "Khi bắt đầu khám phá, Giới hạn sáng tạo+1, môi trường hiện tại được coi là \"Tuyết Rơi\"."
+  },
+  RelicConfig_150663_Name = {
+    Text = "<OrangeQuality:Nhân Tinh Thể Tuyết Rơi>"
+  },
+  RelicConfig_150663_StoryDesc = {
+    Text = "Nó không mang lại cái lạnh.\nNó chỉ nhắc nhở đất đai rằng, mùa đông chưa bao giờ rời đi."
+  },
+  RelicConfig_151981_BattleDesc = {
+    Text = "Kích tước tay tối đa +1. Khi bắt đầu chiến đấu, đưa 1 lá <DerivativeCardKeywords_164:\"Vạc Chế Phép\"> vào tay. Đầu lượt, nếu đang có <DerivativeCardKeywords_164:\"Vạc Chế Phép\"> trong tay, có thể tiêu hao 1 lá bài từ Tay và đưa vào <DerivativeCardKeywords_164:\"Vạc Chế Phép\">. Sau khi đáp ứng điều kiện Pha Chế, <DerivativeCardKeywords_164:\"Vạc Chế Phép\"> biến thành <DerivativeCardKeywords_165:\"Thuốc\">."
+  },
+  RelicConfig_151981_Desc = {
+    Text = "Kích tước tay tối đa +1. Khi bắt đầu chiến đấu, đưa 1 lá <DerivativeCardKeywords_164:\"Vạc Chế Phép\"> vào tay. Đầu lượt, nếu đang có <DerivativeCardKeywords_164:\"Vạc Chế Phép\"> trong tay, có thể tiêu hao 1 lá bài từ Tay và đưa vào <DerivativeCardKeywords_164:\"Vạc Chế Phép\">. Sau khi đáp ứng điều kiện Pha Chế, <DerivativeCardKeywords_164:\"Vạc Chế Phép\"> biến thành <DerivativeCardKeywords_165:\"Thuốc\">."
+  },
+  RelicConfig_151981_Name = {
+    Text = "Huy Hiệu Cảnh Sát"
+  },
+  RelicConfig_151981_StoryDesc = {
+    Text = "Sau cả nghìn năm, vẫn chẳng ai hiểu nổi vì sao trong một câu chuyện diễn ra giữa khu rừng nửa đêm dưới Mặt Trăng Máu, có phù thủy, có Nhà Tiên Tri, mà vẫn cần phải bầu ra một viên cảnh sát trưởng."
+  },
+  RelicConfig_152074_BattleDesc = {
+    Text = "Khi bắt đầu hiệp và sau khi thi triển Bộc Phát Cuồng Khí, nhận 1 tầng \"<Genesis_Ogier_Tips_1:Chạy>\". Cứ sau mỗi 2 lần thi triển Lệnh Khóa, chuyển hóa \"<Genesis_Ogier_Tips_1:Chạy>\" thành \"<Genesis_Ogier_Tips_2:Xung Phong>\". Sau khi \"<Genesis_Ogier_Tips_2:Xung Phong>\" lần đầu đạt 16 tầng, xóa bỏ \"<Genesis_Ogier_Tips_2:Xung Phong>\" và nhận \"<Genesis_Ogier_Tips_3:Tiến Đến Vinh Quang>\"."
+  },
+  RelicConfig_152074_Desc = {
+    Text = "Khi bắt đầu hiệp và sau khi thi triển Bộc Phát Cuồng Khí, nhận 1 tầng \"<Genesis_Ogier_Tips_1:Chạy>\". Cứ sau mỗi 2 lần thi triển Lệnh Khóa, chuyển hóa \"<Genesis_Ogier_Tips_1:Chạy>\" thành \"<Genesis_Ogier_Tips_2:Xung Phong>\". Sau khi \"<Genesis_Ogier_Tips_2:Xung Phong>\" lần đầu đạt 16 tầng, xóa bỏ \"<Genesis_Ogier_Tips_2:Xung Phong>\" và nhận \"<Genesis_Ogier_Tips_3:Tiến Đến Vinh Quang>\"."
+  },
+  RelicConfig_152074_Name = {
+    Text = "Cựa Giày Lễ Nghi"
+  },
+  RelicConfig_152074_StoryDesc = {
+    Text = "Biểu tượng thuộc về kỵ sĩ, do đích thân Quốc vương ban tặng, được mạ vàng. Còn anh với thân phận kỵ sĩ tập sự chỉ có thể sở hữu một đôi đồ bạc — còn khả năng được mạ vàng thì từ lâu đã hoàn toàn chấm dứt."
+  },
+  RelicConfig_152481_BattleDesc = {
+    Text = "Đầu lượt, Vivian nhận [Arg1] điểm điên cuồng. Giới hạn số lần <LianyaoKeywords:Pha Chế> tăng từ 3 lên 5. Khi bắt đầu chiến đấu, thực hiện 1 lần <LianyaoKeywords:Pha Chế> và giảm 3 thời gian đếm ngược của <DerivativeCardKeywords_166:Vạc Chế Phép Thuốc>."
+  },
+  RelicConfig_152481_Desc = {
+    Text = "Đầu lượt, Vivian nhận [Arg1] điểm điên cuồng. Giới hạn số lần <LianyaoKeywords:Pha Chế> tăng từ 3 lên 5. Khi bắt đầu chiến đấu, thực hiện 1 lần <LianyaoKeywords:Pha Chế> và giảm 3 thời gian đếm ngược của <DerivativeCardKeywords_166:Vạc Chế Phép Thuốc>."
+  },
+  RelicConfig_152481_Name = {
+    Text = "<OrangeQuality:Hình ảnh chiều·Vivian>"
+  },
+  RelicConfig_153931_BattleDesc = {
+    Text = "Vào đầu lượt, Muphí nhận được [Arg1] điên cuồng. \"Đánh\" và \"Phòng thủ\" của Muphí có thể chuyển [Arg2]% \"Hiến tế\" thành thương tổn xúc tu tạm thời, nhưng chỉ có hiệu lực tối đa 1 lần mỗi lượt."
+  },
+  RelicConfig_153931_Desc = {
+    Text = "Vào đầu lượt, Muphí nhận được [Arg1] điên cuồng. \"Đánh\" và \"Phòng thủ\" của Muphí có thể chuyển [Arg2]% \"Hiến tế\" thành thương tổn xúc tu tạm thời, nhưng chỉ có hiệu lực tối đa 1 lần mỗi lượt."
+  },
+  RelicConfig_153931_Name = {
+    Text = "<OrangeQuality:hình ảnh chiều không gian·Muphí>"
+  },
   RelicConfig_20164_BattleDesc = {
-    Text = "Mỗi lần gây ra 1 điểm thương, nhận được [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời, tối đa năm tầng, khi đạt đủ số tầng nhận được [Arg1] điểm <PowerIconKeywords:lực lượng>."
+    Text = "Mỗi khi gây 1 lần Sát thương chủ động hoặc thương tổn xúc tu, nhận [Arg1] điểm <PowerIconKeywords:Sức mạnh> tạm thời, tối đa 5 tầng, khi số lớp đầy nhận [Arg1] điểm <PowerIconKeywords:Sức mạnh>."
   },
   RelicConfig_20164_Desc = {
-    Text = "Mỗi lần gây ra 1 điểm thương, nhận được [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời, tối đa năm tầng, khi đạt đủ số tầng nhận được [Arg1] điểm <PowerIconKeywords:lực lượng>."
+    Text = "Mỗi khi gây 1 lần Sát thương chủ động hoặc thương tổn xúc tu, nhận [Arg1] điểm <PowerIconKeywords:Sức mạnh> tạm thời, tối đa 5 tầng, khi số lớp đầy nhận [Arg1] điểm <PowerIconKeywords:Sức mạnh>."
   },
   RelicConfig_20164_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「thức trắng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"thức trắng\">"
   },
   RelicConfig_20165_BattleDesc = {
     Text = "Khi nhặt, thức tỉnh tất cả các thân thể được đánh thức. Sau khi đánh <ExaltIconKeywords:Thức tỉnh linh tri thức>, nhận ngẫu nhiên 2 thẻ lệnh liên quan đến thân thể đã được đánh thức và thêm \"tiêu thụ\" và\"hư vô\"."
@@ -2928,7 +2982,7 @@ local Text_RelicConfig = readonly({
     Text = "<ProficientInRealmsIconKeywords:giới vực thông thạo> tăng 100. Đưa lá bài đầu tiên đánh ra mỗi lượt từ rác bài trở lại tay. Khi bắt đầu lượt siêu chiều, giới hạn số lá bài trong tay +5 và sao chép các lá bài trong tay, các lá bài sao chép thêm <NothingnessIconKeywords:Hư vô> và <DepleteIconKeywords:tiêu thụ>."
   },
   RelicConfig_20166_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「giấc mơ trộm」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"giấc mơ trộm\">"
   },
   RelicConfig_20167_BattleDesc = {
     Text = "Khi kết thúc lượt, nếu còn dư sức tính toán, lượt tiếp theo sẽ rút thêm 2 lá bài, nếu còn dư bài trong tay, lượt tiếp theo sẽ nhận thêm 2 điểm sức tính toán."
@@ -2949,7 +3003,7 @@ local Text_RelicConfig = readonly({
     Text = "Giới hạn râu chạm +2. Sau khi giải phóng cơn thịnh nộ bùng phát, thương râu chạm +[Arg1]. Nếu trong một lượt đã kích hoạt 3 lần cơn thịnh nộ bùng phát, tất cả râu chạm sẽ được kích hoạt một lần."
   },
   RelicConfig_20168_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「ngủ nhẹ」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"ngủ nhẹ\">"
   },
   RelicConfig_20169_BattleDesc = {
     Text = "<ProficientInRealmsIconKeywords:Giới vực thông thạo> tăng 100. Mỗi khi đánh một lá bài <EmbryoFusionIconKeywords:phôi hợp tử> +10, khi sức sống dưới 25% tăng thành 20. Mỗi lượt tối đa kích hoạt 10 lần."
@@ -2958,13 +3012,13 @@ local Text_RelicConfig = readonly({
     Text = "<ProficientInRealmsIconKeywords:Giới vực thông thạo> tăng 100. Mỗi khi đánh một lá bài <EmbryoFusionIconKeywords:phôi hợp tử> +10, khi sức sống dưới 25% tăng thành 20. Mỗi lượt tối đa kích hoạt 10 lần."
   },
   RelicConfig_20169_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「Sóng Dâng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"Sóng Dâng\">"
   },
   RelicConfig_20170_BattleDesc = {
-    Text = "Khi trận chiến bắt đầu, tất cả các thân thể được đánh thức nhận được 50 điểm điên cuồng. Đặt 2 lá <DerivativeCardKeywords_1:「dư ảnh hồi vang」> vào tay."
+    Text = "Khi trận chiến bắt đầu, tất cả các thân thể được đánh thức nhận được 50 điểm điên cuồng. Đặt 2 lá <DerivativeCardKeywords_1:\"dư ảnh hồi vang\"> vào tay."
   },
   RelicConfig_20170_Desc = {
-    Text = "Khi trận chiến bắt đầu, tất cả các thân thể được đánh thức nhận được 50 điểm điên cuồng. Đặt 2 lá <DerivativeCardKeywords_1:「dư ảnh hồi vang」> vào tay."
+    Text = "Khi trận chiến bắt đầu, tất cả các thân thể được đánh thức nhận được 50 điểm điên cuồng. Đặt 2 lá <DerivativeCardKeywords_1:\"dư ảnh hồi vang\"> vào tay."
   },
   RelicConfig_20170_Name = {
     Text = "<OrangeQuality:thiết bị liên lạc+>"
@@ -2985,13 +3039,13 @@ local Text_RelicConfig = readonly({
     Text = "Trong kỷ nguyên kỳ lạ, hoa mới là những người ngắm nhìn đầu tiên của loài người.\nĐừng động đậy, Họ thích những tác phẩm trưng bày yên tĩnh hơn."
   },
   RelicConfig_20172_BattleDesc = {
-    Text = "Mỗi lượt chơi, khi đánh đủ 3 thẻ lệnh, nhận 1 thẻ <DerivativeCardKeywords_4:「cảm hứng」>. Khi đánh đủ 6 thẻ lệnh, nhận thêm 1 thẻ <DerivativeCardKeywords_4:「cảm hứng」>. Khi đánh đủ 10 thẻ lệnh, vào đầu lượt chơi tiếp theo, có thể chọn 2 thẻ từ bộ bài và đưa vào tay bài."
+    Text = "Mỗi lượt chơi, khi đánh đủ 3 thẻ lệnh, nhận 1 thẻ <DerivativeCardKeywords_4:\"cảm hứng\">. Khi đánh đủ 6 thẻ lệnh, nhận thêm 1 thẻ <DerivativeCardKeywords_4:\"cảm hứng\">. Khi đánh đủ 10 thẻ lệnh, vào đầu lượt chơi tiếp theo, có thể chọn 2 thẻ từ bộ bài và đưa vào tay bài."
   },
   RelicConfig_20172_Desc = {
-    Text = "Mỗi lượt chơi, khi đánh đủ 3 thẻ lệnh, nhận 1 thẻ <DerivativeCardKeywords_4:「cảm hứng」>. Khi đánh đủ 6 thẻ lệnh, nhận thêm 1 thẻ <DerivativeCardKeywords_4:「cảm hứng」>. Khi đánh đủ 10 thẻ lệnh, vào đầu lượt chơi tiếp theo, có thể chọn 2 thẻ từ bộ bài và đưa vào tay bài."
+    Text = "Mỗi lượt chơi, khi đánh đủ 3 thẻ lệnh, nhận 1 thẻ <DerivativeCardKeywords_4:\"cảm hứng\">. Khi đánh đủ 6 thẻ lệnh, nhận thêm 1 thẻ <DerivativeCardKeywords_4:\"cảm hứng\">. Khi đánh đủ 10 thẻ lệnh, vào đầu lượt chơi tiếp theo, có thể chọn 2 thẻ từ bộ bài và đưa vào tay bài."
   },
   RelicConfig_20172_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「hiệu ứng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"hiệu ứng\">"
   },
   RelicConfig_20173_BattleDesc = {
     Text = "Thương gây ra cho địch trong trạng thái tiêu cực tăng 50%, sau khi tiêu diệt địch, người tiêu diệt nhận được 100 điên cuồng."
@@ -3012,7 +3066,7 @@ local Text_RelicConfig = readonly({
     Text = "Sau khi nhặt, Khuếch đại sát thương của đội trở thành 150% giá trị gốc. Đầu lượt, gây [Arg1] điểm <FixedDamage:Sát Thương Thuần Túy> lên kẻ địch ngẫu nhiên, mỗi lần sử dụng Mật lệnh trong trận chiến này, sát thương +[Arg2], Tăng Sát Thương này được hưởng bonus Khuếch đại sát thương của đội."
   },
   RelicConfig_20174_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「mất tích」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"mất tích\">"
   },
   RelicConfig_20175_BattleDesc = {
     Text = "Gây hiệu ứng <WeaknessIconKeywords:suy nhược> tăng lên 8%, hiệu ứng <VulnerabilityIconKeywords:trọng thương> tăng lên 25%. Khi áp dụng <WeaknessIconKeywords:suy nhược> hoặc <VulnerabilityIconKeywords:trọng thương>, tạm thời trộm cắp [Arg1] điểm <PowerIconKeywords:lực lượng> của mục tiêu."
@@ -3042,10 +3096,10 @@ local Text_RelicConfig = readonly({
     Text = "Sau khi nhặt, kháng cự tử vong tăng gấp đôi. Sau khi gây thương, sẽ áp dụng <BleedingIconKeywords:chảy máu> tương đương 50% sát thương lên mục tiêu. Mỗi lần kích hoạt kháng cự tử vong, máu chảy của tất cả kẻ thù sẽ ngay lập tức kích hoạt 1 lần."
   },
   RelicConfig_20177_Desc = {
-    Text = "Sau khi nhặt, kháng cự tử vong tăng gấp đôi. Sau khi gây thương, sẽ áp dụng <BleedingIconKeywords:chảy máu> tương đương 50% sát thương lên mục tiêu. Mỗi lần kích hoạt kháng cự tử vong, chảy máu của tất cả kẻ địch sẽ ngay lập tức kích hoạt 1 lần."
+    Text = "Sau khi nhặt nhân đôi kháng cự tử vong. Sau khi gây Sát thương chủ động hoặc thương tổn xúc tu, còn thi triển lên mục tiêu <BleedingIconKeywords:Chảy máu> tương đương 50% sát thương. Mỗi khi kích hoạt 1 lần kháng cự tử vong, Chảy máu của toàn thể kẻ địch lập tức kích hoạt 1 lần."
   },
   RelicConfig_20177_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「hồi sinh」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"hồi sinh\">"
   },
   RelicConfig_20178_BattleDesc = {
     Text = "Mỗi lần gây 1 sát thương chủ động, nhận 3 điểm điên cuồng và áp dụng [Arg1] lớp <IntoxicationIconKeywords:ngộ độc> lên mục tiêu. Nếu tổng số lần kích hoạt trong trận chiến này đạt 25 lần, ngay lập tức áp dụng <IntoxicationIconKeywords:ngộ độc> cho tất cả kẻ địch."
@@ -3078,16 +3132,16 @@ local Text_RelicConfig = readonly({
     Text = "Mỗi khi kích hoạt 1 lần tiêu thụ, nhận 30 điểm <EmbryoFusionIconKeywords:Dung hợp Phôi thai> và [Arg1] điểm <PowerIconKeywords:lực lượng>. Nếu kích hoạt lần thứ 2 trong 1 lượt, nhận 1 điểm sức tính toán, rút 1 lá bài; nếu kích hoạt lần thứ 3 trong 1 lượt, nhận 2 điểm sức tính toán, rút 2 lá bài."
   },
   RelicConfig_23688_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「phản phệ」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"phản phệ\">"
   },
   RelicConfig_23689_BattleDesc = {
-    Text = "Sau khi nhặt được, tất cả thể thức tỉnh nhận được 30 điểm điên cuồng. Mỗi lần giải phóng cơn bùng nổ điên cuồng tăng 1 điểm đếm. Sau khi giải phóng mật lệnh, nhận được [Arg1] điểm giữ mình tạm thời, [Arg2] điểm tạm thời <PowerIconKeywords:lực lượng> và tất cả thể thức tỉnh nhận được 6 điểm điên cuồng, tiêu thụ tất cả điểm đếm, mỗi điểm đếm có hiệu lực thêm 1 lần."
+    Text = "Sau khi nhặt tất cả Thể thức tỉnh nhận 30 điểm điên cuồng. Mỗi khi thi triển 1 lần Bùng nổ tăng 1 điểm đếm. Sau khi thi triển Mật lệnh, nhận [Arg1] điểm Giữ mình tạm thời, [Arg2] điểm <PowerIconKeywords:Sức mạnh> tạm thời, và khiến tất cả Thể thức tỉnh nhận 6 điểm điên cuồng, tiêu hao tất cả số đếm, mỗi điểm đếm Có hiệu lực thêm 1 lần."
   },
   RelicConfig_23689_Desc = {
-    Text = "Sau khi nhặt được, tất cả thể thức tỉnh nhận được 30 điểm điên cuồng. Mỗi lần phát động bùng nổ điên cuồng sẽ tăng 1 điểm số. Sau khi giải phóng mật lệnh, nhận được [Arg1] điểm giữ mình tạm thời, [Arg2] điểm tạm thời <PowerIconKeywords:lực lượng> và tất cả thể thức tỉnh nhận được 6 điểm điên cuồng, tiêu thụ tất cả số điểm, mỗi điểm số sẽ có hiệu lực thêm 1 lần."
+    Text = "Sau khi nhặt tất cả Thể thức tỉnh nhận 30 điểm điên cuồng. Mỗi khi thi triển 1 lần Bùng nổ tăng 1 điểm đếm. Sau khi thi triển Mật lệnh, nhận [Arg1] điểm Giữ mình tạm thời, [Arg2] điểm <PowerIconKeywords:Sức mạnh> tạm thời, và khiến tất cả Thể thức tỉnh nhận 6 điểm điên cuồng, tiêu hao tất cả số đếm, mỗi điểm đếm Có hiệu lực thêm 1 lần."
   },
   RelicConfig_23689_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「chứa lực」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"chứa lực\">"
   },
   RelicConfig_23690_BattleDesc = {
     Text = "Mỗi lần nhận thêm 1 điểm sức tính toán hoặc rút thêm 1 lá bài, trộm cắp [Arg1] điểm <PowerIconKeywords:lực lượng> từ tất cả kẻ địch, nhận 4% tỷ lệ chí mạng tạm thời, hiệu ứng trong trận chiến Élite hoặc Lãnh đạo sẽ gấp đôi. Sau khi bắt đầu Vòng Siêu Chiều, nhận [Arg2] điểm <PowerIconKeywords:lực lượng>, sát thương chí mạng tăng +15%."
@@ -3096,25 +3150,25 @@ local Text_RelicConfig = readonly({
     Text = "Mỗi lần nhận thêm 1 điểm sức tính toán hoặc rút thêm 1 lá bài, trộm cắp [Arg1] điểm <PowerIconKeywords:lực lượng> từ tất cả kẻ địch, nhận 4% tỷ lệ chí mạng tạm thời, hiệu ứng trong trận chiến Élite hoặc Lãnh đạo sẽ được nhân đôi. Sau khi bắt đầu vòng Siêu Chiều, nhận [Arg2] điểm <PowerIconKeywords:lực lượng>, sát thương chí mạng tăng +15%."
   },
   RelicConfig_23690_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「khe hở」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"khe hở\">"
   },
   RelicConfig_23691_BattleDesc = {
-    Text = "Cứ mỗi 5 lần gây thương, hồi [Arg1] điểm sức sống. Mỗi lần mất 1 điểm sức sống, thương tổn xúc tu +[Arg2]. Nếu mất sức sống vượt quá [Arg3] điểm, kích hoạt tất cả xúc tu một lần."
+    Text = "Mỗi khi gây 5 lần Sát thương chủ động hoặc thương tổn xúc tu, Trả lời [Arg1] điểm Sinh lực. Mỗi khi mất 1 lần Sinh lực, thương tổn xúc tu +[Arg2], nếu mất Sinh lực vượt quá 10% Sinh lực tối đa, kích phát tất cả Xúc tu 1 lần."
   },
   RelicConfig_23691_Desc = {
-    Text = "Mỗi 5 lần gây thương, phục hồi [Arg1] máu. Mỗi lần mất 1 điểm sức sống, sát thương xúc tu tăng thêm [Arg2]. Nếu mất hơn 10% máu tối đa, kích hoạt toàn bộ xúc tu một lần."
+    Text = "Mỗi khi gây 5 lần Sát thương chủ động hoặc thương tổn xúc tu, Trả lời [Arg1] điểm Sinh lực. Mỗi khi mất 1 lần Sinh lực, thương tổn xúc tu +[Arg2], nếu mất Sinh lực vượt quá 10% Sinh lực tối đa, kích phát tất cả Xúc tu 1 lần."
   },
   RelicConfig_23691_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「Dâng Tràn」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"Dâng Tràn\">"
   },
   RelicConfig_35135_BattleDesc = {
-    Text = "Mỗi lần gây ra 1 điểm thương, nhận được [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời và [Arg2] điểm thiệt hại tạm thời của xúc tu, mỗi lượt tối đa kích hoạt 12 lần. Nếu trong 1 lượt gây ra 4 điểm thương, áp dụng 1 lớp trọng thương cho tất cả kẻ địch và nhận được [Arg3] điểm lá chắn, nếu gây ra 8 điểm thương, áp dụng 1 lớp suy nhược cho tất cả kẻ địch và hồi phục [Arg3] điểm sinh lực."
+    Text = "Mỗi khi gây 1 lần Sát thương chủ động hoặc thương tổn xúc tu, nhận [Arg1] điểm <PowerIconKeywords:Sức mạnh> tạm thời và [Arg2] điểm Thiệt hại tạm thời của xúc tu, mỗi hiệp kích hoạt tối đa 12 lần. Nếu trong 1 hiệp gây 4 lần sát thương, thi triển 1 tầng Trọng thương lên toàn thể kẻ địch và nhận [Arg3] điểm lá chắn, nếu gây 8 lần sát thương, thi triển 1 tầng Suy nhược lên toàn thể kẻ địch và Trả lời [Arg3] điểm Sinh lực."
   },
   RelicConfig_35135_Desc = {
-    Text = "Mỗi lần gây ra 1 điểm thương, nhận được [Arg1] điểm tạm thời <PowerIconKeywords:lực lượng> và [Arg2] điểm thiệt hại tạm thời của xúc tu, mỗi lượt tối đa kích hoạt 12 lần. Nếu trong 1 lượt gây ra 4 điểm thương, áp dụng 1 lớp trọng thương cho tất cả kẻ địch và nhận [Arg3] điểm lá chắn, nếu gây ra 8 điểm thương, áp dụng 1 lớp suy nhược cho tất cả kẻ địch và hồi [Arg3] điểm sinh lực."
+    Text = "Mỗi khi gây 1 lần Sát thương chủ động hoặc thương tổn xúc tu, nhận [Arg1] điểm <PowerIconKeywords:Sức mạnh> tạm thời và [Arg2] điểm Thiệt hại tạm thời của xúc tu, mỗi hiệp kích hoạt tối đa 12 lần. Nếu trong 1 hiệp gây 4 lần sát thương, thi triển 1 tầng Trọng thương lên toàn thể kẻ địch và nhận [Arg3] điểm lá chắn, nếu gây 8 lần sát thương, thi triển 1 tầng Suy nhược lên toàn thể kẻ địch và Trả lời [Arg3] điểm Sinh lực."
   },
   RelicConfig_35135_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「mê đắm」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"mê đắm\">"
   },
   RelicConfig_35136_BattleDesc = {
     Text = "\"Đánh\" gây thương và \"phòng thủ\" tăng lá chắn thêm 30%. Nếu trong 1 lượt sử dụng 4 lá hoặc nhiều hơn \"Đánh\" và \"phòng thủ\", vào đầu lượt tiếp theo, rút 2 lá bài và nhận được 1 điểm sức tính toán."
@@ -3123,7 +3177,7 @@ local Text_RelicConfig = readonly({
     Text = "\"Đánh\" gây thương và \"phòng thủ\" tăng lá chắn thêm 30%. Nếu trong 1 lượt sử dụng 4 lá hoặc nhiều hơn \"Đánh\" và \"phòng thủ\", vào đầu lượt tiếp theo, rút 2 lá bài và nhận được 1 điểm sức tính toán."
   },
   RelicConfig_35136_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「cố chấp」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"cố chấp\">"
   },
   RelicConfig_35137_BattleDesc = {
     Text = "Mỗi khi chơi 1 thẻ bài, nhận [Arg1] điểm tạm thời <PowerIconKeywords:lực lượng> và hồi phục [Arg2] điểm sinh lực. Sau khi gây sát thương chủ động, loại bỏ [Arg2] điểm <PowerIconKeywords:lực lượng> mà di vật đó nhận được. Thể thức tỉnh mỗi khi giết một kẻ địch, nhận 30 điểm điên cuồng."
@@ -3132,7 +3186,7 @@ local Text_RelicConfig = readonly({
     Text = "Mỗi khi chơi 1 thẻ bài, nhận [Arg1] điểm tạm thời <PowerIconKeywords:lực lượng> và hồi phục [Arg2] điểm sinh lực, sau khi gây sát thương chủ động sẽ loại bỏ [Arg2] điểm <PowerIconKeywords:lực lượng> mà Di vật đó nhận được. Thể thức tỉnh mỗi khi giết một kẻ địch, nhận 30 điểm điên cuồng."
   },
   RelicConfig_35137_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「dự trữ」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"dự trữ\">"
   },
   RelicConfig_35138_BattleDesc = {
     Text = "Sau khi phát động cơn điên cuồng bùng nổ, áp dụng [Arg1] điểm ngộ độc lên kẻ địch ngẫu nhiên, mỗi khi chơi 1 thẻ lệnh, nhận [Arg2] điểm phản công tạm thời. Cuối mỗi 4 lượt, gây ra sát thương tương đương tổng số lớp ngộ độc của kẻ địch và số lớp phản công của bản thân lên tất cả kẻ địch."
@@ -3141,16 +3195,16 @@ local Text_RelicConfig = readonly({
     Text = "Sau khi giải phóng cơn điên cuồng bùng phát, áp dụng [Arg1] điểm ngộ độc lên kẻ thù ngẫu nhiên, mỗi khi chơi 1 thẻ lệnh, nhận được [Arg2] điểm phản công tạm thời. Cuối mỗi 4 lượt, gây sát thương tương đương tổng số lớp trúng độc của kẻ thù và lớp phản công của bản thân lên tất cả kẻ thù."
   },
   RelicConfig_35138_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lan tràn」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lan tràn\">"
   },
   RelicConfig_35139_BattleDesc = {
-    Text = "Sau khi nhặt, sát thương của đội tăng mạnh 30%. Mỗi lần gây sát thương thứ 4 chắc chắn chí mạng và thương harming chí mạng tăng 50%, nếu lần gây sát thương này tiêu diệt mục tiêu, nhận được 5 điểm dấu đen."
+    Text = "Sau khi nhặt Khuếch đại sát thương của đội tăng 30%. Mỗi lần thứ 4 gây Sát thương chủ động hoặc thương tổn xúc tu chắc chắn là Đòn đánh chí mạng, đồng thời Sát thương chí mạng tăng 50%, nếu sát thương lần này gây ra Giết, nhận 5 điểm dấu đen."
   },
   RelicConfig_35139_Desc = {
-    Text = "Sau khi nhặt, sát thương của đội tăng mạnh 30%. Mỗi lần gây sát thương thứ 4 chắc chắn chí mạng và thương harming chí mạng tăng 50%, nếu lần gây sát thương này tiêu diệt mục tiêu, nhận được 5 điểm dấu đen."
+    Text = "Sau khi nhặt Khuếch đại sát thương của đội tăng 30%. Mỗi lần thứ 4 gây Sát thương chủ động hoặc thương tổn xúc tu chắc chắn là Đòn đánh chí mạng, đồng thời Sát thương chí mạng tăng 50%, nếu sát thương lần này gây ra Giết, nhận 5 điểm dấu đen."
   },
   RelicConfig_35139_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「điểm kết」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"điểm kết\">"
   },
   RelicConfig_36823_BattleDesc = {
     Text = "Phóng thích bùng nổ điên cuồng sau đó rút 1 thẻ bài. Mỗi lần bỏ 1 thẻ bài, tất cả các thể thức tỉnh nhận được 3 điểm điên cuồng, tối đa 15 điểm mỗi lượt."
@@ -3159,7 +3213,7 @@ local Text_RelicConfig = readonly({
     Text = "Phóng thích bùng nổ điên cuồng sau đó rút 1 thẻ bài. Mỗi lần bỏ 1 thẻ bài, tất cả các thể thức tỉnh nhận được 3 điểm điên cuồng, tối đa 15 điểm mỗi lượt."
   },
   RelicConfig_36823_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「qua lại」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"qua lại\">"
   },
   RelicConfig_36824_BattleDesc = {
     Text = "Mỗi lần tiêu thụ sức tính toán, rút 1 lá bài, mỗi lượt tối đa 5 lần. Mỗi khi bộ bài được đặt lại, nhận 2 điểm sức tính toán."
@@ -3168,16 +3222,16 @@ local Text_RelicConfig = readonly({
     Text = "Mỗi lần tiêu thụ sức tính toán, rút 1 lá bài, mỗi lượt tối đa 5 lần. Mỗi khi bộ bài được đặt lại, nhận 2 điểm sức tính toán."
   },
   RelicConfig_36824_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「không ngủ」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"không ngủ\">"
   },
   RelicConfig_39302_BattleDesc = {
-    Text = "Mỗi khi gây thương 4 lần, sẽ trộn 1 lá <DerivativeCardKeywords_4:「cảm hứng」> vào rút bài từ bộ bài, mỗi lượt tối đa kích hoạt 3 lần. Sau khi kích hoạt điên cuồng bùng phát, đánh ra và tiêu thụ tất cả các lá <DerivativeCardKeywords_4:「cảm hứng」> trong bộ bài."
+    Text = "Mỗi khi gây 4 lần Sát thương chủ động hoặc thương tổn xúc tu, xáo trộn 1 lá <DerivativeCardKeywords_4:\"Cảm hứng\"> vào rút bài từ bộ bài, mỗi hiệp kích hoạt tối đa 3 lần. Sau khi thi triển Bùng nổ, chơi và tiêu hao tất cả <DerivativeCardKeywords_4:\"Cảm hứng\"> trong kho bài."
   },
   RelicConfig_39302_Desc = {
-    Text = "Mỗi khi gây thương 4 lần, sẽ trộn 1 lá <DerivativeCardKeywords_4:「cảm hứng」> vào rút bài từ bộ bài, mỗi lượt tối đa kích hoạt 3 lần. Sau khi kích hoạt điên cuồng bùng phát, đánh ra và tiêu thụ tất cả các lá <DerivativeCardKeywords_4:「cảm hứng」> trong bộ bài."
+    Text = "Mỗi khi gây 4 lần Sát thương chủ động hoặc thương tổn xúc tu, xáo trộn 1 lá <DerivativeCardKeywords_4:\"Cảm hứng\"> vào rút bài từ bộ bài, mỗi hiệp kích hoạt tối đa 3 lần. Sau khi thi triển Bùng nổ, chơi và tiêu hao tất cả <DerivativeCardKeywords_4:\"Cảm hứng\"> trong kho bài."
   },
   RelicConfig_39302_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「Mê Mộng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"Mê Mộng\">"
   },
   RelicConfig_39303_BattleDesc = {
     Text = "Khi điểm tính toán hiện tại là số lẻ, coi như có thêm [Arg2] điểm Giữ mình tạm thời. Khi điểm tính toán hiện tại là số chẵn, coi như có thêm [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời và [Arg3] điểm thiệt hại xúc tu tạm thời. Cứ mỗi vật tạo vàng mà bạn sở hữu, hiệu ứng của vật này tăng 50%, và mỗi vật bị nguyền rủa mà bạn sở hữu, tăng 80%."
@@ -3186,7 +3240,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi điểm tính toán hiện tại là số lẻ, coi như bạn có thêm [Arg2] điểm Giữ mình tạm thời. Khi điểm tính toán hiện tại là số chẵn, coi như bạn có thêm [Arg1] điểm <PowerIconKeywords:lực lượng> tạm thời và [Arg3] điểm thiệt hại xúc tu tạm thời. Mỗi khi bạn sở hữu 1 vật tạo vàng, hiệu ứng của vật này tăng 50%, mỗi khi sở hữu 1 vật bị nguyền rủa, tăng 80%."
   },
   RelicConfig_39303_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「kinh mộng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"kinh mộng\">"
   },
   RelicConfig_44192_BattleDesc = {
     Text = "Mỗi đầu vòng, tất cả các thân thể được đánh thức nhận được 20 cuồng nộ. Khi nhặt, làm giảm một nửa lượng máu tối đa."
@@ -3285,10 +3339,10 @@ local Text_RelicConfig = readonly({
     Text = "Kẻ tham lam xem người khác như công cụ, rút niềm vui của mình từ nỗi thống khổ của họ."
   },
   RelicConfig_44608_BattleDesc = {
-    Text = "Sau khi nhặt, mất vĩnh viễn [Arg1] <PowerIconKeywords:lực lượng>. Mỗi khi gây sát thương, hồi [Arg2] điểm sức sống, tối đa 6 lần mỗi lượt."
+    Text = "Sau khi nhặt, mất vĩnh viễn [Arg1] <ExhaustionIconKeywords:lực lượng>. Mỗi khi gây sát thương, hồi [Arg2] điểm sức sống, tối đa 6 lần mỗi lượt."
   },
   RelicConfig_44608_Desc = {
-    Text = "Sau khi nhặt, mất vĩnh viễn [Arg1] <PowerIconKeywords:lực lượng>. Mỗi khi gây sát thương, hồi [Arg2] điểm sức sống, tối đa 6 lần mỗi lượt."
+    Text = "Sau khi nhặt, mất vĩnh viễn [Arg1] <ExhaustionIconKeywords:lực lượng>. Mỗi khi gây sát thương, hồi [Arg2] điểm sức sống, tối đa 6 lần mỗi lượt."
   },
   RelicConfig_44608_Name = {
     Text = "<RedQuality:trái tội lỗi · nụ hôn của thất thê lam>"
@@ -3297,10 +3351,10 @@ local Text_RelicConfig = readonly({
     Text = "Nụ hôn của nó sẽ khiến bạn chìm đắm—— dĩ nhiên, người chìm đắm cũng có thể là chính bạn."
   },
   RelicConfig_44609_BattleDesc = {
-    Text = "Tăng tối đa sức tính toán thêm 3. Mỗi lần đặt lại bộ bài, thêm 2 lá <DerivativeCardKeywords_9:「lảo đảo」> vào rút bài từ bộ bài."
+    Text = "Tăng tối đa sức tính toán thêm 3. Mỗi lần đặt lại bộ bài, thêm 2 lá <DerivativeCardKeywords_9:\"lảo đảo\"> vào rút bài từ bộ bài."
   },
   RelicConfig_44609_Desc = {
-    Text = "Tăng tối đa sức tính toán thêm 3. Mỗi lần đặt lại bộ bài, thêm 2 lá <DerivativeCardKeywords_9:「lảo đảo」> vào rút bài từ bộ bài."
+    Text = "Tăng tối đa sức tính toán thêm 3. Mỗi lần đặt lại bộ bài, thêm 2 lá <DerivativeCardKeywords_9:\"lảo đảo\"> vào rút bài từ bộ bài."
   },
   RelicConfig_44609_Name = {
     Text = "<RedQuality:trọng tội·nến đen>"
@@ -3321,10 +3375,10 @@ local Text_RelicConfig = readonly({
     Text = "Bàn tay bị dục vọng bóp méo."
   },
   RelicConfig_44654_BattleDesc = {
-    Text = "Sức tính toán tối đa tăng 4, mỗi lần đặt lại bộ bài sẽ thêm 4 lá <DerivativeCardKeywords_4:「cảm hứng」> vào rút bài từ bộ bài."
+    Text = "Sức tính toán tối đa tăng 4, mỗi lần đặt lại bộ bài sẽ thêm 4 lá <DerivativeCardKeywords_4:\"cảm hứng\"> vào rút bài từ bộ bài."
   },
   RelicConfig_44654_Desc = {
-    Text = "Sức tính toán tối đa tăng 4, mỗi lần đặt lại bộ bài sẽ thêm 4 lá <DerivativeCardKeywords_4:「cảm hứng」> vào rút bài từ bộ bài."
+    Text = "Sức tính toán tối đa tăng 4, mỗi lần đặt lại bộ bài sẽ thêm 4 lá <DerivativeCardKeywords_4:\"cảm hứng\"> vào rút bài từ bộ bài."
   },
   RelicConfig_44654_Name = {
     Text = "<OrangeQuality:được chúc·nến đen>"
@@ -3405,10 +3459,10 @@ local Text_RelicConfig = readonly({
     Text = "Mọi dục vọng đã buông bỏ."
   },
   RelicConfig_44664_BattleDesc = {
-    Text = "Nhặt được sẽ nhận vĩnh viễn [Arg1] <PowerIconKeywords:lực lượng>. Mỗi khi gây thương, phục hồi [Arg2] điểm sức sống, mỗi lượt có thể kích hoạt tối đa 6 lần."
+    Text = "Sau khi nhặt vĩnh viễn nhận [Arg1] <PowerIconKeywords:Sức mạnh>. Mỗi khi gây Sát thương chủ động hoặc thương tổn xúc tu, hồi phục [Arg2] điểm Sinh lực, mỗi hiệp kích hoạt tối đa 6 lần."
   },
   RelicConfig_44664_Desc = {
-    Text = "Nhặt được sẽ nhận vĩnh viễn [Arg1] <PowerIconKeywords:lực lượng>. Mỗi khi gây thương, phục hồi [Arg2] điểm sức sống, mỗi lượt có thể kích hoạt tối đa 6 lần."
+    Text = "Sau khi nhặt vĩnh viễn nhận [Arg1] <PowerIconKeywords:Sức mạnh>. Mỗi khi gây Sát thương chủ động hoặc thương tổn xúc tu, hồi phục [Arg2] điểm Sinh lực, mỗi hiệp kích hoạt tối đa 6 lần."
   },
   RelicConfig_44664_Name = {
     Text = "<OrangeQuality:Chúc Phép·Nụ Hôn Của Đuôi Bảy Mang>"
@@ -3423,7 +3477,7 @@ local Text_RelicConfig = readonly({
     Text = "\"Đánh\" và \"Phòng thủ\" nhận thêm 50 điểm năng lượng chìa khóa bạc. Mỗi khi bạn đánh 1 thẻ bài có sức tính toán tiêu thụ là 2 hoặc cao hơn, rút 1 thẻ bài có sức tính toán tiêu thụ là 1 và giảm sức tính toán tiêu thụ của nó xuống 0. Tối đa 3 lần mỗi lượt."
   },
   RelicConfig_47444_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「Hai Sinh Mệnh」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"Hai Sinh Mệnh\">"
   },
   RelicConfig_50338_BattleDesc = {
     Text = "Khi trận chiến bắt đầu, hãy trộn tất cả các <ExaltIconKeywords:Thức tỉnh linh tri> của thân thể được đánh thức vào bộ bài. Bắt đầu từ lượt thứ 6, Thái Di Sơ sẽ cung cấp hỗ trợ chiến đấu mỗi lượt."
@@ -3432,7 +3486,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi trận chiến bắt đầu, hãy trộn tất cả các <ExaltIconKeywords:Thức tỉnh linh tri> của thân thể được đánh thức vào bộ bài. Bắt đầu từ lượt thứ 6, Thái Di Sơ sẽ cung cấp hỗ trợ chiến đấu mỗi lượt."
   },
   RelicConfig_50338_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「mê đắm tình」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"mê đắm tình\">"
   },
   RelicConfig_50338_StoryDesc = {
     Text = "Ngài nói, đừng sợ ."
@@ -3450,13 +3504,13 @@ local Text_RelicConfig = readonly({
     Text = "Mất đi nguồn nước quý giá nhất ở sa mạc, đôi mắt của cô đã cạn kiệt."
   },
   RelicConfig_50487_BattleDesc = {
-    Text = "Khi bắt đầu lượt chiến đấu đầu tiên, thêm <DerivativeCardKeywords_46:「Prion」> vào tay; lượt thứ 3, thêm <DerivativeCardKeywords_49:「Đòn tấn công vô độ」> vào tay; sau khi kích hoạt kháng cự tử vong, thêm <DerivativeCardKeywords_52:「Kén phục sinh」> vào tay."
+    Text = "Khi bắt đầu lượt chiến đấu đầu tiên, thêm <DerivativeCardKeywords_46:\"Prion\"> vào tay; lượt thứ 3, thêm <DerivativeCardKeywords_49:\"Đòn tấn công vô độ\"> vào tay; sau khi kích hoạt kháng cự tử vong, thêm <DerivativeCardKeywords_52:\"Kén phục sinh\"> vào tay."
   },
   RelicConfig_50487_Desc = {
-    Text = "Khi bắt đầu lượt chiến đấu đầu tiên, thêm <DerivativeCardKeywords_46:「Prion」> vào tay; lượt thứ 3, thêm <DerivativeCardKeywords_49:「Đòn tấn công vô độ」> vào tay; sau khi kích hoạt kháng cự tử vong, thêm <DerivativeCardKeywords_52:「Kén phục sinh」> vào tay."
+    Text = "Khi bắt đầu lượt chiến đấu đầu tiên, thêm <DerivativeCardKeywords_46:\"Prion\"> vào tay; lượt thứ 3, thêm <DerivativeCardKeywords_49:\"Đòn tấn công vô độ\"> vào tay; sau khi kích hoạt kháng cự tử vong, thêm <DerivativeCardKeywords_52:\"Kén phục sinh\"> vào tay."
   },
   RelicConfig_50487_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「phước lành」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"phước lành\">"
   },
   RelicConfig_50488_BattleDesc = {
     Text = "Khi kết thúc lượt: Thể thức tỉnh có điên cuồng thấp nhất nhận được 35 điểm điên cuồng. Nếu số máu còn lại ≥ 50%, nhận [Arg1] điểm <PowerIconKeywords:lực lượng>. Nếu số máu còn lại < 50%, hồi phục [Arg2] điểm sinh lực."
@@ -3465,16 +3519,16 @@ local Text_RelicConfig = readonly({
     Text = "Khi kết thúc lượt: Thân thể thức tỉnh có điên cuồng thấp nhất nhận được 35 điểm điên cuồng. Nếu sinh lực hiện tại không thấp hơn 50%, nhận [Arg1] điểm <PowerIconKeywords:lực lượng>. Nếu sinh lực hiện tại thấp hơn 50%, hồi phục [Arg2] điểm sinh lực."
   },
   RelicConfig_50488_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「cân bằng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"cân bằng\">"
   },
   RelicConfig_50489_BattleDesc = {
-    Text = "Tỉ lệ chí mạng và thương tổn bạo kích tăng 100%. Mỗi lần gây ra 1 thương, tất cả các thân thể được đánh thức có tỉ lệ chí mạng và thương tổn bạo kích giảm 10%, tối đa giảm 50%. Mỗi lần gây ra 1 thương, ngộ độc và phản công gây ra trong lượt này tăng 10%, tối đa tăng đến 50%."
+    Text = "Tỉ lệ chí mạng, Sát thương chí mạng Tăng Sát Thương 100%. Mỗi khi gây 1 lần Sát thương chủ động hoặc thương tổn xúc tu, hiệp này tất cả Thể thức tỉnh giảm 10% Đòn đánh chí mạng và Thương tổn bạo kích, Ngộ độc và phản công gây ra tăng 10%, cộng dồn tối đa 5 lần."
   },
   RelicConfig_50489_Desc = {
-    Text = "Tỉ lệ chí mạng và sát thương chí mạng tăng 100%. Mỗi lần gây sát thương/thương tổn xúc tu, trong lượt này: tất cả thể thức tỉnh sẽ giảm 10% sát thương bạo kích, tối đa giảm 50%. Sát thương gây ra do ngộ độc và phản công tăng 10%, tối đa tăng 50%."
+    Text = "Tỉ lệ chí mạng, Sát thương chí mạng Tăng Sát Thương 100%. Mỗi khi gây 1 lần Sát thương chủ động hoặc thương tổn xúc tu, hiệp này tất cả Thể thức tỉnh giảm 10% Đòn đánh chí mạng và Thương tổn bạo kích, Ngộ độc và phản công gây ra tăng 10%, cộng dồn tối đa 5 lần."
   },
   RelicConfig_50489_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「dịch dũng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"dịch dũng\">"
   },
   RelicConfig_51686_BattleDesc = {
     Text = "Mỗi khi đánh ra một thẻ lệnh thuộc thân thể được đánh thức khác với thẻ lệnh trước đó, thân thể được đánh thức đó sẽ nhận được 3 điểm điên cuồng và tích lũy 1 lớp \"hoạt tính\". Khi tích lũy đủ 10 lớp, tất cả các lớp \"hoạt tính\" sẽ bị xóa, và mỗi thân thể được đánh thức sẽ đưa vào tay một thẻ lệnh ngẫu nhiên có sức tính toán giảm 1 và mang thuộc tính \"tiêu thụ\". Hiệu ứng này chỉ có thể kích hoạt tối đa 1 lần mỗi lượt."
@@ -3483,16 +3537,16 @@ local Text_RelicConfig = readonly({
     Text = "Mỗi khi đánh ra một thẻ lệnh thuộc thân thể được đánh thức khác với thẻ lệnh trước đó, thân thể được đánh thức đó sẽ nhận được 3 điểm điên cuồng và tích lũy 1 lớp \"hoạt tính\". Khi tích lũy đủ 10 lớp, tất cả các lớp \"hoạt tính\" sẽ bị xóa, và mỗi thân thể được đánh thức sẽ đưa vào tay một thẻ lệnh ngẫu nhiên có sức tính toán giảm 1 và mang thuộc tính \"tiêu thụ\". Hiệu ứng này chỉ có thể kích hoạt tối đa 1 lần mỗi lượt."
   },
   RelicConfig_51686_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「diễn hóa」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"diễn hóa\">"
   },
   RelicConfig_51687_BattleDesc = {
-    Text = "Sau khi sử dụng một thẻ lệnh không phải là \"đánh\" hoặc \"phòng thủ\", nếu thẻ bài này không phải là thẻ dẫn xuất, thân thể được đánh thức tương ứng sẽ nhận được 15 điểm điên cuồng, mỗi lượt tối đa kích hoạt 5 lần. Lần đầu tiên kích hoạt mỗi lượt, thẻ bài đã sử dụng cũng sẽ được chuyển về tay."
+    Text = "Thẻ lệnh không phải là \"Đánh\" hoặc \"Phòng thủ\" khi được chơi, nếu thẻ bài này không phải là thẻ phái sinh, Thể thức tỉnh tương ứng sẽ nhận được 15 điểm điên cuồng, mỗi lượt tối đa kích hoạt 5 lần. Lần kích hoạt đầu tiên trong mỗi lượt, thẻ bài đã chơi sẽ được trả về tay."
   },
   RelicConfig_51687_Desc = {
     Text = "Thẻ lệnh không phải là \"Đánh\" hoặc \"Phòng thủ\" khi được chơi, nếu thẻ bài này không phải là thẻ phái sinh, Thể thức tỉnh tương ứng sẽ nhận được 15 điểm điên cuồng, mỗi lượt tối đa kích hoạt 5 lần. Lần kích hoạt đầu tiên trong mỗi lượt, thẻ bài đã chơi sẽ được trả về tay."
   },
   RelicConfig_51687_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「phép chiếu」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"phép chiếu\">"
   },
   RelicConfig_51688_BattleDesc = {
     Text = "Khi nhặt, thêm \"giữ lại\" vào tất cả các thẻ lệnh. Khi kết thúc lượt, nếu số lượng thẻ trong tay lớn hơn hoặc bằng 5, giảm 1 điểm tiêu thụ sức tính toán của 3 thẻ ngẫu nhiên, ngược lại rút 3 thẻ."
@@ -3501,7 +3555,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi nhặt, thêm \"giữ lại\" vào tất cả các thẻ lệnh. Khi kết thúc lượt, nếu số lượng thẻ trong tay lớn hơn hoặc bằng 5, giảm 1 điểm tiêu thụ sức tính toán của 3 thẻ ngẫu nhiên, ngược lại rút 3 thẻ."
   },
   RelicConfig_51688_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「giường ấm」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"giường ấm\">"
   },
   RelicConfig_51689_BattleDesc = {
     Text = "Vào bắt đầu trận đấu, đặt 3 thẻ triệu chứng ngẫu nhiên vào bộ bài. Vào đầu lượt, rút 1 lá bài. Mỗi khi chơi 1 thẻ triệu chứng, nhận 2 điểm sức tính toán. Mỗi khi bỏ 1 thẻ triệu chứng, tất cả thể thức tỉnh nhận được 5 điểm điên cuồng, mỗi lượt tối đa tích lũy kích hoạt 5 lần."
@@ -3510,7 +3564,7 @@ local Text_RelicConfig = readonly({
     Text = "Vào lúc bắt đầu chiến đấu, đặt 3 thẻ triệu chứng ngẫu nhiên vào bộ bài. Vào đầu lượt, rút 1 lá bài. Mỗi khi chơi 1 thẻ triệu chứng, nhận 2 điểm sức tính toán. Mỗi khi bỏ 1 thẻ triệu chứng, tất cả thể thức tỉnh nhận được 5 điểm điên cuồng, tối đa có thể kích hoạt 5 lần trong mỗi lượt."
   },
   RelicConfig_51689_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「dịch bệnh」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"dịch bệnh\">"
   },
   RelicConfig_55847_BattleDesc = {
     Text = "Bộ trang bị chuẩn mực 7 món vật phẩm sáng tạo cho trận mô phỏng"
@@ -3648,7 +3702,7 @@ local Text_RelicConfig = readonly({
     Text = "Giới hạn sáng tạo +1. Trong năm vòng đầu tiên sau khi chiến đấu bắt đầu, mỗi vòng sẽ nhận được một sáng tạo, bao gồm \"Móc Cài Đá Ruby, Đá Mã Não Cuộn, Tín Hiệu Cầu Cứu, Chim Nghi Lễ Xui Xẻo, Bàn Lắc Thời Linh·nhập mê\"."
   },
   RelicConfig_57791_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「kho báu tàu đắm」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"kho báu tàu đắm\">"
   },
   RelicConfig_57791_StoryDesc = {
     Text = "Truyền thuyết cho rằng Lemuria đã sụp đổ trong vùng biển này. Ai có thể kiềm chế không đi khám phá bí mật của kho báu đắm tàu?"
@@ -3660,7 +3714,7 @@ local Text_RelicConfig = readonly({
     Text = "Giới hạn sáng tạo +1. Trong năm vòng đầu tiên sau khi chiến đấu bắt đầu, mỗi vòng sẽ nhận được một sáng tạo, có \"dòng nĩa, kẹp tem xứ lạ, ghi chép Arcana, khắc dấu ý thức, bàn lắc thời linh·tích lũy\"."
   },
   RelicConfig_57792_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「kho báu tàu đắm」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"kho báu tàu đắm\">"
   },
   RelicConfig_57792_StoryDesc = {
     Text = "Truyền thuyết cho rằng Lemuria đã sụp đổ trong vùng biển này. Ai có thể kiềm chế không đi khám phá bí mật của kho báu đắm tàu?"
@@ -3672,7 +3726,7 @@ local Text_RelicConfig = readonly({
     Text = "Giới hạn sáng tạo +1. Trong năm vòng đầu tiên sau khi chiến đấu bắt đầu, mỗi vòng sẽ nhận được một sáng tạo, có \"Hàm xương tia laser, Kem thuốc đáng ngờ, Máy khâu bụi bẩn, Họng lưỡi dị chủng, Bàn lắc thời linh · Dòng chảy dịch chuyển\"."
   },
   RelicConfig_57793_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「kho báu tàu đắm」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"kho báu tàu đắm\">"
   },
   RelicConfig_57793_StoryDesc = {
     Text = "Truyền thuyết cho rằng Lemuria đã sụp đổ trong vùng biển này. Ai có thể kiềm chế không đi khám phá bí mật của kho báu đắm tàu?"
@@ -3684,7 +3738,7 @@ local Text_RelicConfig = readonly({
     Text = "Giới hạn sáng tạo +1. Trong năm vòng đầu tiên sau khi chiến đấu bắt đầu, mỗi vòng sẽ nhận được một sáng tạo, có \"Áo giáp gaidây gai, Đồng hồ bỏ túi của ngườingười quen cũ, Đoạn vănTiên tích đoạn chương, Chi cứu tế, Bàn lắc thời linh·Lan rộng\"."
   },
   RelicConfig_57794_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「kho báu tàu đắm」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"kho báu tàu đắm\">"
   },
   RelicConfig_57794_StoryDesc = {
     Text = "Truyền thuyết cho rằng Lemuria đã sụp đổ trong vùng biển này. Ai có thể kiềm chế không đi khám phá bí mật của kho báu đắm tàu?"
@@ -3696,7 +3750,7 @@ local Text_RelicConfig = readonly({
     Text = "Giới hạn sáng tạo +1. Trong năm vòng đầu tiên sau khi chiến đấu bắt đầu, mỗi vòng sẽ nhận được một sáng tạo, có \"Rỉ sét Liễu diệp đao, Kềm cầm máu, Cái đố cũ kỹ, Thức tỉnh Bầy ong, Bàn lắc thời linh·Song sinh\"."
   },
   RelicConfig_57795_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「kho báu tàu đắm」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"kho báu tàu đắm\">"
   },
   RelicConfig_57795_StoryDesc = {
     Text = "Truyền thuyết cho rằng Lemuria đã sụp đổ trong vùng biển này. Ai có thể kiềm chế không đi khám phá bí mật của kho báu đắm tàu?"
@@ -3708,7 +3762,7 @@ local Text_RelicConfig = readonly({
     Text = "Giới hạn sáng tạo +1. Trong năm vòng đầu tiên sau khi chiến đấu bắt đầu, mỗi vòng sẽ nhận được một sáng tạo, có \"Máy đo thời gian chính xác, Cuff lá quế, Mặt nạ của vị thần vô danh, Biểu tượng ác mộng, Bàn lắc thời linh·Cân bằng\"."
   },
   RelicConfig_57796_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「kho báu tàu đắm」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"kho báu tàu đắm\">"
   },
   RelicConfig_57796_StoryDesc = {
     Text = "Truyền thuyết cho rằng Lemuria đã sụp đổ trong vùng biển này. Ai có thể kiềm chế không đi khám phá bí mật của kho báu đắm tàu?"
@@ -3720,7 +3774,7 @@ local Text_RelicConfig = readonly({
     Text = "Giới hạn sáng tạo +1. Trong năm vòng đầu tiên sau khi chiến đấu bắt đầu, mỗi vòng sẽ nhận được một sáng tạo, bao gồm \"Ví mới, Huy hiệu Misaque, Rượu của Các ngôi sao, Nụ hôn của Bảy Mang, Bàn lắc thời linh·mắt\"."
   },
   RelicConfig_57797_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「kho báu tàu đắm」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"kho báu tàu đắm\">"
   },
   RelicConfig_57797_StoryDesc = {
     Text = "Truyền thuyết cho rằng Lemuria đã sụp đổ trong vùng biển này. Ai có thể kiềm chế không đi khám phá bí mật của kho báu đắm tàu?"
@@ -3732,7 +3786,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi trận chiến bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả các thân thể được đánh thức. Trong 5 lượt tiếp theo, mỗi lượt bắt đầu sẽ nhận được một sáng tạo, bao gồm \"liễu đao gỉ sét, trục bánh xe mới, mái nhà chung, móc câu kỳ quái, bàn lắc thời linh · nhập mê\"."
   },
   RelicConfig_58872_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「bí bảo α」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"bí bảo α\">"
   },
   RelicConfig_58873_BattleDesc = {
     Text = "Khi trận chiến bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Trong 5 lượt tiếp theo, mỗi lượt bắt đầu sẽ nhận được một sáng tạo, có \"Mật Ngọt Mặc Thủy, Máy Hát Mất Tiếng, Rượu Của Các Vì Sao, Mũ Phép Thuật, Bàn Lắc Thời Linh · Di Chuyển\"."
@@ -3741,7 +3795,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi trận chiến bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Trong 5 lượt tiếp theo, mỗi lượt bắt đầu sẽ nhận được một sáng tạo, có \"Mật Ngọt Mặc Thủy, Máy Hát Mất Tiếng, Rượu Của Các Vì Sao, Mũ Phép Thuật, Bàn Lắc Thời Linh · Di Chuyển\"."
   },
   RelicConfig_58873_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「bí bảo β」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"bí bảo β\">"
   },
   RelicConfig_59118_BattleDesc = {
     Text = "Sau khi bắt đầu lượt, nhận được 1 lá \"Xúc xắc may mắn của Lắc\" và số điểm xúc xắc +1. Khi bắt đầu lượt và sau mỗi lần ném xúc xắc, tất cả các thân thể được đánh thức nhận thêm 4% thương chí mạng, tối đa 100%."
@@ -3750,7 +3804,7 @@ local Text_RelicConfig = readonly({
     Text = "Sau khi bắt đầu lượt, nhận được 1 lá \"Xúc xắc may mắn của Lắc\" và số điểm xúc xắc +1. Khi bắt đầu lượt và sau mỗi lần ném xúc xắc, tất cả các thân thể được đánh thức nhận thêm 4% thương chí mạng, tối đa 100%."
   },
   RelicConfig_59118_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「hỗn loạn ân tứ」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"hỗn loạn ân tứ\">"
   },
   RelicConfig_59118_StoryDesc = {
     Text = "Tội lỗi từ thời xa xưa đã được khắc sâu tại nơi này."
@@ -3786,7 +3840,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, sẽ nhận được khắc ấn \"tăng sát thương\" và khắc ấn \"bùng nổ\" cùng với các đá khắc cao cấp của chúng, chọn khắc ấn trên thẻ bài."
   },
   RelicConfig_60724_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời nhắn của hiệu trưởng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời nhắn của hiệu trưởng\">"
   },
   RelicConfig_60724_StoryDesc = {
     Text = "Lời nhắn của người sáng lập Misaque vang vọng bên tai bạn. \nXin cho chìa khóa bạc dẫn lối, Người Giữ Gìn của Misaque."
@@ -3798,7 +3852,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi trận chiến bắt đầu, bạn sẽ nhận được \"điên cuồng\" khắcăng và \"xúc tác\" khắcăng cùng với các đá khắc cao cấp của chúng, chọn khắcăng trên thẻ bài."
   },
   RelicConfig_60725_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời nhắn của hiệu trưởng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời nhắn của hiệu trưởng\">"
   },
   RelicConfig_60725_StoryDesc = {
     Text = "Lời nhắn của người sáng lập Misaque vang vọng bên tai bạn. \nXin cho chìa khóa bạc dẫn lối, Người Giữ Gìn của Misaque."
@@ -3810,7 +3864,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi chiến đấu bắt đầu, bạn sẽ nhận được khắcăng \"yếu đuối\" và \"tính toán\" cùng với các khắcăng cao cấp của chúng, sau đó chọn khắcăng để áp dụng lên thẻ bài."
   },
   RelicConfig_60726_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời nhắn của hiệu trưởng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời nhắn của hiệu trưởng\">"
   },
   RelicConfig_60726_StoryDesc = {
     Text = "Lời nhắn của người sáng lập Misaque vang vọng bên tai bạn. \nXin cho chìa khóa bạc dẫn lối, Người Giữ Gìn của Misaque."
@@ -3822,7 +3876,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi trận chiến bắt đầu, người chơi sẽ nhận được khắcăng \"Thiết Tường\" và khắcăng \"Diệu Thủ\" cùng với đá khắc cao cấp của chúng, chọn khắcăng trên thẻ bài."
   },
   RelicConfig_60727_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời nhắn của hiệu trưởng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời nhắn của hiệu trưởng\">"
   },
   RelicConfig_60727_StoryDesc = {
     Text = "Lời nhắn của người sáng lập Misaque vang vọng bên tai bạn. \nXin cho chìa khóa bạc dẫn lối, Người Giữ Gìn của Misaque."
@@ -3834,7 +3888,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi trận chiến bắt đầu, bạn sẽ nhận được khắcăng \"Thai nghén\" và khắcăng \"Hồi âm\" cùng với các đá khắc cao cấp của chúng, chọn khắcăng trên thẻ bài."
   },
   RelicConfig_60728_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời nhắn của hiệu trưởng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời nhắn của hiệu trưởng\">"
   },
   RelicConfig_60728_StoryDesc = {
     Text = "Lời nhắn của người sáng lập Misaque vang vọng bên tai bạn. \nXin cho chìa khóa bạc dẫn lối, Người Giữ Gìn của Misaque."
@@ -3846,19 +3900,19 @@ local Text_RelicConfig = readonly({
     Text = "Khi chiến đấu bắt đầu, sẽ nhận được \"Miệu Thủ\" khắcăng và \"Cảm Hứng\" khắcăng cùng với đá khắc cao cấp của chúng, chọn khắcăng trên thẻ bài."
   },
   RelicConfig_60729_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời nhắn của hiệu trưởng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời nhắn của hiệu trưởng\">"
   },
   RelicConfig_60729_StoryDesc = {
     Text = "Lời nhắn của người sáng lập Misaque vang vọng bên tai bạn. \nXin cho chìa khóa bạc dẫn lối, Người Giữ Gìn của Misaque."
   },
   RelicConfig_60730_BattleDesc = {
-    Text = "Khi trận chiến bắt đầu, bạn sẽ nhận được 「khắcăng」 「Man Lực」 và 「khắcăng」 「Suy Kiệt」 cùng với các 「đá khắc cao cấp」 của chúng, chọn 「khắcăng」 trên thẻ bài."
+    Text = "Khi trận chiến bắt đầu, bạn sẽ nhận được \"khắcăng\" \"Man Lực\" và \"khắcăng\" \"Suy Kiệt\" cùng với các \"đá khắc cao cấp\" của chúng, chọn \"khắcăng\" trên thẻ bài."
   },
   RelicConfig_60730_Desc = {
-    Text = "Khi trận chiến bắt đầu, bạn sẽ nhận được 「khắcăng」 「Man Lực」 và 「khắcăng」 「Suy Kiệt」 cùng với các 「đá khắc cao cấp」 của chúng, chọn 「khắcăng」 trên thẻ bài."
+    Text = "Khi trận chiến bắt đầu, bạn sẽ nhận được \"khắcăng\" \"Man Lực\" và \"khắcăng\" \"Suy Kiệt\" cùng với các \"đá khắc cao cấp\" của chúng, chọn \"khắcăng\" trên thẻ bài."
   },
   RelicConfig_60730_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời nhắn của hiệu trưởng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời nhắn của hiệu trưởng\">"
   },
   RelicConfig_60730_StoryDesc = {
     Text = "Lời nhắn của người sáng lập Misaque vang vọng bên tai bạn. \nXin cho chìa khóa bạc dẫn lối, Người Giữ Gìn của Misaque."
@@ -3870,7 +3924,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi trận chiến bắt đầu, bạn sẽ nhận được 2 khắcăng \"Hợp tấu\" cùng với dạng nâng cao của chúng. Sau đó, hãy chọn khắcăng để áp dụng lên thẻ bài."
   },
   RelicConfig_60731_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời nhắn của hiệu trưởng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời nhắn của hiệu trưởng\">"
   },
   RelicConfig_60731_StoryDesc = {
     Text = "Lời nhắn của người sáng lập Misaque vang vọng bên tai bạn. \nXin cho chìa khóa bạc dẫn lối, Người Giữ Gìn của Misaque."
@@ -3882,7 +3936,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi trận chiến bắt đầu, bạn sẽ nhận được khắcăng \"Chu Toán\" và khắcăng \"Kính Tượng\" cùng với đá khắc cao cấp của chúng, chọn các khắcăng để áp dụng lên thẻ bài."
   },
   RelicConfig_60732_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời nhắn của hiệu trưởng」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời nhắn của hiệu trưởng\">"
   },
   RelicConfig_60732_StoryDesc = {
     Text = "Lời nhắn của người sáng lập Misaque vang vọng bên tai bạn. \nXin cho chìa khóa bạc dẫn lối, Người Giữ Gìn của Misaque."
@@ -3900,10 +3954,10 @@ local Text_RelicConfig = readonly({
     Text = "Lời nhắn của người sáng lập Misaque vang vọng bên tai bạn. \nXin cho chìa khóa bạc dẫn lối, Người Giữ Gìn của Misaque."
   },
   RelicConfig_65406_BattleDesc = {
-    Text = "Vào đầu lượt, nhận [Arg1] lá <DerivativeCardKeywords_71:「ánh sáng nhân tính rực rỡ」>. \n<D05EX_Relic: Mọi nỗ lực của bạn đều xứng đáng, bạn gần như đã bảo toàn được đội khảo sát, những người sống sót thực sự biết ơn bạn.>"
+    Text = "Vào đầu lượt, nhận [Arg1] lá <DerivativeCardKeywords_71:\"ánh sáng nhân tính rực rỡ\">. \n<D05EX_Relic: Mọi nỗ lực của bạn đều xứng đáng, bạn gần như đã bảo toàn được đội khảo sát, những người sống sót thực sự biết ơn bạn.>"
   },
   RelicConfig_65406_Desc = {
-    Text = "Vào đầu lượt, nhận [Arg1] lá <DerivativeCardKeywords_71:「ánh sáng nhân tính rực rỡ」>. \n<D05EX_Relic: Mọi nỗ lực của bạn đều xứng đáng, bạn gần như đã bảo toàn được đội khảo sát, những người sống sót thực sự biết ơn bạn.>"
+    Text = "Vào đầu lượt, nhận [Arg1] lá <DerivativeCardKeywords_71:\"ánh sáng nhân tính rực rỡ\">. \n<D05EX_Relic: Mọi nỗ lực của bạn đều xứng đáng, bạn gần như đã bảo toàn được đội khảo sát, những người sống sót thực sự biết ơn bạn.>"
   },
   RelicConfig_65406_Name = {
     Text = "<OrangeQuality:huy chương cứu nạn·bạch kim>"
@@ -3912,10 +3966,10 @@ local Text_RelicConfig = readonly({
     Text = "Mọi nỗ lực của bạn đều xứng đáng. Bạn đã bảo toàn hầu hết đội khảo sát, và những người sống sót chân thành bày tỏ lòng biết ơn với bạn."
   },
   RelicConfig_65407_BattleDesc = {
-    Text = "Vào đầu lượt, nhận được [Arg1] lá <DerivativeCardKeywords_72:「Ánh Sáng Nhân Loại Tuyệt Đẹp」>. \n<D05EX_Relic: Bạn đã tạo ra một điều kỳ diệu không thể tin, mọi người đều sống sót sau thảm họa, bạn là anh hùng vĩ đại trong lòng mọi người, truyền thuyết về bạn có thể sẽ lan truyền xung quanh tuyết sơn.>"
+    Text = "Vào đầu lượt, nhận được [Arg1] lá <DerivativeCardKeywords_72:\"Ánh Sáng Nhân Loại Tuyệt Đẹp\">. \n<D05EX_Relic: Bạn đã tạo ra một điều kỳ diệu không thể tin, mọi người đều sống sót sau thảm họa, bạn là anh hùng vĩ đại trong lòng mọi người, truyền thuyết về bạn có thể sẽ lan truyền xung quanh tuyết sơn.>"
   },
   RelicConfig_65407_Desc = {
-    Text = "Vào đầu lượt, nhận được [Arg1] lá <DerivativeCardKeywords_72:「Ánh Sáng Nhân Loại Tuyệt Đẹp」>. \n<D05EX_Relic: Bạn đã tạo ra một điều kỳ diệu không thể tin, mọi người đều sống sót sau thảm họa, bạn là anh hùng vĩ đại trong lòng mọi người, truyền thuyết về bạn có thể sẽ lan truyền xung quanh tuyết sơn.>"
+    Text = "Vào đầu lượt, nhận được [Arg1] lá <DerivativeCardKeywords_72:\"Ánh Sáng Nhân Loại Tuyệt Đẹp\">. \n<D05EX_Relic: Bạn đã tạo ra một điều kỳ diệu không thể tin, mọi người đều sống sót sau thảm họa, bạn là anh hùng vĩ đại trong lòng mọi người, truyền thuyết về bạn có thể sẽ lan truyền xung quanh tuyết sơn.>"
   },
   RelicConfig_65407_Name = {
     Text = "<OrangeQuality:huy chương cứu nạn · kim cương>"
@@ -3924,10 +3978,10 @@ local Text_RelicConfig = readonly({
     Text = "Bạn đã tạo ra một kỳ tích không thể tin được, mọi người đều sống sót sau thảm họa, bạn là anh hùng vĩ đại trong lòng mọi người, truyền thuyết về bạn có thể sẽ được lưu truyền quanh vùng tuyết sơn."
   },
   RelicConfig_65408_BattleDesc = {
-    Text = "Vào đầu lượt, nhận được [Arg1] lá <DerivativeCardKeywords_68:「ánh sáng nhân tính mờ nhạt」>. \n<D05EX_Relic:Để thoát khỏi tuyết sơn, bạn đã chọn chiến lược ưu tiên hiệu quả và chứng kiến mọi người chết, ánh mắt của những người sống sót nhìn bạn chứa nhiều nỗi sợ hãi hơn lòng biết ơn.>"
+    Text = "Vào đầu lượt, nhận được [Arg1] lá <DerivativeCardKeywords_68:\"ánh sáng nhân tính mờ nhạt\">. \n<D05EX_Relic:Để thoát khỏi tuyết sơn, bạn đã chọn chiến lược ưu tiên hiệu quả và chứng kiến mọi người chết, ánh mắt của những người sống sót nhìn bạn chứa nhiều nỗi sợ hãi hơn lòng biết ơn.>"
   },
   RelicConfig_65408_Desc = {
-    Text = "Vào đầu lượt, nhận được [Arg1] lá <DerivativeCardKeywords_68:「ánh sáng nhân tính mờ nhạt」>. \n<D05EX_Relic:Để thoát khỏi tuyết sơn, bạn đã chọn chiến lược ưu tiên hiệu quả và chứng kiến mọi người chết, ánh mắt của những người sống sót nhìn bạn chứa nhiều nỗi sợ hãi hơn lòng biết ơn.>"
+    Text = "Vào đầu lượt, nhận được [Arg1] lá <DerivativeCardKeywords_68:\"ánh sáng nhân tính mờ nhạt\">. \n<D05EX_Relic:Để thoát khỏi tuyết sơn, bạn đã chọn chiến lược ưu tiên hiệu quả và chứng kiến mọi người chết, ánh mắt của những người sống sót nhìn bạn chứa nhiều nỗi sợ hãi hơn lòng biết ơn.>"
   },
   RelicConfig_65408_Name = {
     Text = "<OrangeQuality:huy chương cứu nạn·đồng>"
@@ -3936,10 +3990,10 @@ local Text_RelicConfig = readonly({
     Text = "Để thoát khỏi tuyết sơn, bạn chọn chiến lược ưu tiên hiệu quả, chứng kiến mọi người ngã xuống từng người. Những người sống sót nhìn bạn với ánh mắt đầy sợ hãi hơn là lòng biết ơn."
   },
   RelicConfig_65409_BattleDesc = {
-    Text = "Vào đầu lượt, nhận [Arg1] lá <DerivativeCardKeywords_69:「Ánh Sáng Nhân Tính Vi Minh」>. \n<D05EX_Relic:Đã có thể bạn đã cố gắng, mặc dù một nửa số người đã chết, bạn ít nhất cũng đã cứu được nửa còn lại, dù sao thì hy sinh luôn là điều không thể tránh khỏi.>"
+    Text = "Vào đầu lượt, nhận [Arg1] lá <DerivativeCardKeywords_69:\"Ánh Sáng Nhân Tính Vi Minh\">. \n<D05EX_Relic:Đã có thể bạn đã cố gắng, mặc dù một nửa số người đã chết, bạn ít nhất cũng đã cứu được nửa còn lại, dù sao thì hy sinh luôn là điều không thể tránh khỏi.>"
   },
   RelicConfig_65409_Desc = {
-    Text = "Vào đầu lượt, nhận [Arg1] lá <DerivativeCardKeywords_69:「Ánh Sáng Nhân Tính Vi Minh」>. \n<D05EX_Relic:Đã có thể bạn đã cố gắng, mặc dù một nửa số người đã chết, bạn ít nhất cũng đã cứu được nửa còn lại, dù sao thì hy sinh luôn là điều không thể tránh khỏi.>"
+    Text = "Vào đầu lượt, nhận [Arg1] lá <DerivativeCardKeywords_69:\"Ánh Sáng Nhân Tính Vi Minh\">. \n<D05EX_Relic:Đã có thể bạn đã cố gắng, mặc dù một nửa số người đã chết, bạn ít nhất cũng đã cứu được nửa còn lại, dù sao thì hy sinh luôn là điều không thể tránh khỏi.>"
   },
   RelicConfig_65409_Name = {
     Text = "<OrangeQuality:huy chương cứu nạn·bạc>"
@@ -3948,10 +4002,10 @@ local Text_RelicConfig = readonly({
     Text = "Bạn có thể đã cố gắng rồi, dù một nửa số người đã chết, ít nhất bạn cũng cứu được nửa còn lại. Dù sao, hy sinh luôn là điều không tránh khỏi trong những tình huống như vậy."
   },
   RelicConfig_65410_BattleDesc = {
-    Text = "Vào đầu lượt, nhận được [Arg1] lá <DerivativeCardKeywords_70:「Ánh Sáng Nhân Tính」>. \n<D05EX_Relic: Bạn đã cứu sống phần lớn mọi người, viết lại số phận bi thảm của họ. Bạn đã làm hết sức mình rồi, phải không?>"
+    Text = "Vào đầu lượt, nhận được [Arg1] lá <DerivativeCardKeywords_70:\"Ánh Sáng Nhân Tính\">. \n<D05EX_Relic: Bạn đã cứu sống phần lớn mọi người, viết lại số phận bi thảm của họ. Bạn đã làm hết sức mình rồi, phải không?>"
   },
   RelicConfig_65410_Desc = {
-    Text = "Vào đầu lượt, nhận được [Arg1] lá <DerivativeCardKeywords_70:「Ánh Sáng Nhân Tính」>. \n<D05EX_Relic: Bạn đã cứu sống phần lớn mọi người, viết lại số phận bi thảm của họ. Bạn đã làm hết sức mình rồi, phải không?>"
+    Text = "Vào đầu lượt, nhận được [Arg1] lá <DerivativeCardKeywords_70:\"Ánh Sáng Nhân Tính\">. \n<D05EX_Relic: Bạn đã cứu sống phần lớn mọi người, viết lại số phận bi thảm của họ. Bạn đã làm hết sức mình rồi, phải không?>"
   },
   RelicConfig_65410_Name = {
     Text = "<OrangeQuality:huy chương cứu nạn·vàng>"
@@ -3978,7 +4032,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi trận chiến bắt đầu, giới hạn sức tính toán +1 và kích hoạt tất cả thân thể được đánh thức. Trong 5 lượt tiếp theo, mỗi lượt sẽ nhận được một sáng tạo, bao gồm: thiết bị liên lạc, lễ xuân, quyền trượng linh mục, chim nghi thức xui xẻo, bàn lắc thời linh·phóng."
   },
   RelicConfig_65569_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「bí bảo δ」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"bí bảo δ\">"
   },
   RelicConfig_65570_BattleDesc = {
     Text = "Khi trận chiến bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Trong 5 lượt tiếp theo, mỗi lượt bắt đầu sẽ nhận được một sáng tạo, bao gồm \"Huy hiệu Misa, Vali bác sĩ, Pin nguyên mẫu, Khắc ghi ý thức, Bàn lắc thời linh · Diễn hóa\"."
@@ -3987,16 +4041,16 @@ local Text_RelicConfig = readonly({
     Text = "Khi trận chiến bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Trong 5 lượt tiếp theo, mỗi lượt bắt đầu sẽ nhận được một sáng tạo, bao gồm \"Huy hiệu Misa, Vali bác sĩ, Pin nguyên mẫu, Khắc ghi ý thức, Bàn lắc thời linh · Diễn hóa\"."
   },
   RelicConfig_65570_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「bí bảo γ」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"bí bảo γ\">"
   },
   RelicConfig_66515_BattleDesc = {
-    Text = "Khi trận chiến bắt đầu, giới hạn sức tính toán +1 và thức tỉnh tất cả thân thể được đánh thức. Trong 5 lượt tiếp theo, mỗi lượt sẽ nhận được một sáng tạo: 「Tin sớm Putney」, 「Nguyên lý thẩm mỹ」, 「Bài ca của đám đông」, 「Gương mặt khuyết」, 「Bàn lắc thời linh · Lai vãng」."
+    Text = "Khi trận chiến bắt đầu, giới hạn sức tính toán +1 và thức tỉnh tất cả thân thể được đánh thức. Trong 5 lượt tiếp theo, mỗi lượt sẽ nhận được một sáng tạo: \"Tin sớm Putney\", \"Nguyên lý thẩm mỹ\", \"Bài ca của đám đông\", \"Gương mặt khuyết\", \"Bàn lắc thời linh · Lai vãng\"."
   },
   RelicConfig_66515_Desc = {
-    Text = "Khi trận chiến bắt đầu, giới hạn sức tính toán +1 và thức tỉnh tất cả thân thể được đánh thức. Trong 5 lượt tiếp theo, mỗi lượt sẽ nhận được một sáng tạo: 「Tin sớm Putney」, 「Nguyên lý thẩm mỹ」, 「Bài ca của đám đông」, 「Gương mặt khuyết」, 「Bàn lắc thời linh · Lai vãng」."
+    Text = "Khi trận chiến bắt đầu, giới hạn sức tính toán +1 và thức tỉnh tất cả thân thể được đánh thức. Trong 5 lượt tiếp theo, mỗi lượt sẽ nhận được một sáng tạo: \"Tin sớm Putney\", \"Nguyên lý thẩm mỹ\", \"Bài ca của đám đông\", \"Gương mặt khuyết\", \"Bàn lắc thời linh · Lai vãng\"."
   },
   RelicConfig_66515_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「bí bảo ε」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"bí bảo ε\">"
   },
   RelicConfig_66518_BattleDesc = {
     Text = "Khi chiến đấu bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả các thân thể được đánh thức. Vào đầu lượt lẻ, phát hiện một sáng tạo, tổng cộng phát hiện năm lần."
@@ -4005,7 +4059,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi chiến đấu bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả các thân thể được đánh thức. Vào đầu lượt lẻ, phát hiện một sáng tạo, tổng cộng phát hiện năm lần."
   },
   RelicConfig_66518_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「Thỉnh Nguyện β」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"Thỉnh Nguyện β\">"
   },
   RelicConfig_66519_BattleDesc = {
     Text = "Khi chiến đấu bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả các thân thể được đánh thức. Vào đầu lượt lẻ, phát hiện một sáng tạo, tổng cộng phát hiện năm lần."
@@ -4014,7 +4068,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi chiến đấu bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả các thân thể được đánh thức. Vào đầu lượt lẻ, phát hiện một sáng tạo, tổng cộng phát hiện năm lần."
   },
   RelicConfig_66519_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời cầu nguyệnα」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời cầu nguyệnα\">"
   },
   RelicConfig_67690_BattleDesc = {
     Text = "Mỗi đầu lượt, tất cả các thân thể được đánh thức nhận được 25 điên cuồng. Khi nhặt, sức sống tối đa tăng lên 1.5 lần."
@@ -4041,10 +4095,10 @@ local Text_RelicConfig = readonly({
     Text = "Ký ức ngưng đọng trong quá khứ, chôn vùi trong bóng tối sâu thẳm."
   },
   RelicConfig_67789_BattleDesc = {
-    Text = "Khi nhặt lên, hãy đặt 1 thẻ <DerivativeCardKeywords_1:「Dư Ảnh Hồi Hưởng」> vào tay."
+    Text = "Khi nhặt lên, hãy đặt 1 thẻ <DerivativeCardKeywords_1:\"Dư Ảnh Hồi Hưởng\"> vào tay."
   },
   RelicConfig_67789_Desc = {
-    Text = "Khi nhặt lên, hãy đặt 1 thẻ <DerivativeCardKeywords_1:「Dư Ảnh Hồi Hưởng」> vào tay."
+    Text = "Khi nhặt lên, hãy đặt 1 thẻ <DerivativeCardKeywords_1:\"Dư Ảnh Hồi Hưởng\"> vào tay."
   },
   RelicConfig_67789_Name = {
     Text = "<WhiteQuality:thiết bị thông tin liên lạc>"
@@ -4053,10 +4107,10 @@ local Text_RelicConfig = readonly({
     Text = "Ngóng trông hoặc lo lắng khoảnh khắc nó phát ra tiếng chuông trong trẻo."
   },
   RelicConfig_67790_BattleDesc = {
-    Text = "Tất cả 「tấn công」 gây ra tăng 20% thương harming chí mạng. Khi nhặt, thêm 1 lá <DerivativeCardKeywords_40:「khoảnh khắc đẹp」> vào tay."
+    Text = "Tất cả \"tấn công\" gây ra tăng 20% thương harming chí mạng. Khi nhặt, thêm 1 lá <DerivativeCardKeywords_40:\"khoảnh khắc đẹp\"> vào tay."
   },
   RelicConfig_67790_Desc = {
-    Text = "Tất cả 「tấn công」 gây ra tăng 20% thương harming chí mạng. Khi nhặt, thêm 1 lá <DerivativeCardKeywords_40:「khoảnh khắc đẹp」> vào tay."
+    Text = "Tất cả \"tấn công\" gây ra tăng 20% thương harming chí mạng. Khi nhặt, thêm 1 lá <DerivativeCardKeywords_40:\"khoảnh khắc đẹp\"> vào tay."
   },
   RelicConfig_67790_Name = {
     Text = "<WhiteQuality:khoảnh khắc đẹp>"
@@ -4077,10 +4131,10 @@ local Text_RelicConfig = readonly({
     Text = "Không chỉ thời gian mới có thể làm biến đổi màu sắc của vải, mà cả nỗi sợ hãi và đau khổ cũng vậy."
   },
   RelicConfig_67793_BattleDesc = {
-    Text = "Khi trận chiến bắt đầu, tất cả các thân thể được đánh thức nhận được 50 điểm điên cuồng. Đặt 2 lá <DerivativeCardKeywords_1:「dư ảnh hồi vang」> vào tay."
+    Text = "Khi trận chiến bắt đầu, tất cả các thân thể được đánh thức nhận được 50 điểm điên cuồng. Đặt 2 lá <DerivativeCardKeywords_1:\"dư ảnh hồi vang\"> vào tay."
   },
   RelicConfig_67793_Desc = {
-    Text = "Khi nhặt, tất cả các thân thể được đánh thức nhận được 50 điểm điên cuồng, đưa 2 lá <DerivativeCardKeywords_1:「Dư ảnh hồi hưởng」> vào tay."
+    Text = "Khi nhặt, tất cả các thân thể được đánh thức nhận được 50 điểm điên cuồng, đưa 2 lá <DerivativeCardKeywords_1:\"Dư ảnh hồi hưởng\"> vào tay."
   },
   RelicConfig_67793_Name = {
     Text = "<OrangeQuality:thiết bị liên lạc+β>"
@@ -4107,7 +4161,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
   },
   RelicConfig_67818_Name = {
-    Text = "<OrangeQuality:「Cánh cửa Vạn Tượng ε」>"
+    Text = "<OrangeQuality:\"Cánh cửa Vạn Tượng ε\">"
   },
   RelicConfig_67819_BattleDesc = {
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
@@ -4116,7 +4170,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
   },
   RelicConfig_67819_Name = {
-    Text = "<OrangeQuality:「Cánh Cửa Thiên Tượng ζ」>"
+    Text = "<OrangeQuality:\"Cánh Cửa Thiên Tượng ζ\">"
   },
   RelicConfig_67820_BattleDesc = {
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
@@ -4125,7 +4179,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
   },
   RelicConfig_67820_Name = {
-    Text = "<OrangeQuality:「vạn tượng cánh cửa θ」>"
+    Text = "<OrangeQuality:\"vạn tượng cánh cửa θ\">"
   },
   RelicConfig_67821_BattleDesc = {
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
@@ -4134,7 +4188,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
   },
   RelicConfig_67821_Name = {
-    Text = "<OrangeQuality:「Cánh Cửa Vạn Tượng γ」>"
+    Text = "<OrangeQuality:\"Cánh Cửa Vạn Tượng γ\">"
   },
   RelicConfig_67822_BattleDesc = {
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
@@ -4143,7 +4197,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
   },
   RelicConfig_67822_Name = {
-    Text = "<OrangeQuality:「Cánh cửa Muôn Hình α」>"
+    Text = "<OrangeQuality:\"Cánh cửa Muôn Hình α\">"
   },
   RelicConfig_67823_BattleDesc = {
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
@@ -4152,7 +4206,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
   },
   RelicConfig_67823_Name = {
-    Text = "<OrangeQuality:「Cánh Cửa Vạn Tượng η」>"
+    Text = "<OrangeQuality:\"Cánh Cửa Vạn Tượng η\">"
   },
   RelicConfig_67824_BattleDesc = {
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
@@ -4161,7 +4215,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
   },
   RelicConfig_67824_Name = {
-    Text = "<OrangeQuality:「Cánh cửa Vạn Tượng δ」>"
+    Text = "<OrangeQuality:\"Cánh cửa Vạn Tượng δ\">"
   },
   RelicConfig_67825_BattleDesc = {
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
@@ -4170,7 +4224,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
   },
   RelicConfig_67825_Name = {
-    Text = "<OrangeQuality:「Cánh Cửa Đa Trạngβ」>"
+    Text = "<OrangeQuality:\"Cánh Cửa Đa Trạngβ\">"
   },
   RelicConfig_67826_BattleDesc = {
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
@@ -4179,61 +4233,61 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Khi bắt đầu lượt, ngẫu nhiên phát hiện một \"sáng tạo\" hoặc \"hỗ trợ\", tổng cộng phát hiện năm lần."
   },
   RelicConfig_67826_Name = {
-    Text = "<OrangeQuality:「Cửa Vạn Tượng ι」>"
+    Text = "<OrangeQuality:\"Cửa Vạn Tượng ι\">"
   },
   RelicConfig_68651_BattleDesc = {
-    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_84:「Ánh Sáng Ký Ức - Bình Tượng Nến Chưa Hoàn Thiện」> vào tay, sao chép tất cả các thẻ bài trong bộ bài rút. Mỗi lượt rút thêm 5 thẻ bài và nhận 5 điểm sức tính toán. Sau khi sử dụng 「đánh」 hoặc 「phòng thủ」, nhận [Arg1] điểm lá chắn."
+    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_84:\"Ánh Sáng Ký Ức - Bình Tượng Nến Chưa Hoàn Thiện\"> vào tay, sao chép tất cả các thẻ bài trong bộ bài rút. Mỗi lượt rút thêm 5 thẻ bài và nhận 5 điểm sức tính toán. Sau khi sử dụng \"đánh\" hoặc \"phòng thủ\", nhận [Arg1] điểm lá chắn."
   },
   RelicConfig_68651_Desc = {
-    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_84:「Ánh Sáng Ký Ức - Bình Tượng Nến Chưa Hoàn Thiện」> vào tay, sao chép tất cả các thẻ bài trong bộ bài rút. Mỗi lượt rút thêm 5 thẻ bài và nhận 5 điểm sức tính toán. Sau khi sử dụng 「đánh」 hoặc 「phòng thủ」, nhận [Arg1] điểm lá chắn."
+    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_84:\"Ánh Sáng Ký Ức - Bình Tượng Nến Chưa Hoàn Thiện\"> vào tay, sao chép tất cả các thẻ bài trong bộ bài rút. Mỗi lượt rút thêm 5 thẻ bài và nhận 5 điểm sức tính toán. Sau khi sử dụng \"đánh\" hoặc \"phòng thủ\", nhận [Arg1] điểm lá chắn."
   },
   RelicConfig_68651_Name = {
-    Text = "<OrangeQuality:「lõi bạc tinh khiết · Sợ hãi」>"
+    Text = "<OrangeQuality:\"lõi bạc tinh khiết · Sợ hãi\">"
   },
   RelicConfig_68652_BattleDesc = {
-    Text = "Khi trận chiến bắt đầu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_85:「Hào quang Ký ức - Trái tim Biến dị」> vào tay. Khi lượt bắt đầu, có thể chọn bất kỳ số lượng thẻ trong tay để vứt bỏ, rút bấy nhiêu thẻ. Vào lượt lẻ, nhận [Arg1] điểm lực lượng tạm thời, đặt <DerivativeCardKeywords_97:「Ý chí Chiến đấu Bất tận β」> vào tay. Vào lượt chẵn, nhận [Arg2] điểm giữ mình tạm thời, đặt <DerivativeCardKeywords_98:「Trốn tránh β」> vào tay."
+    Text = "Khi trận chiến bắt đầu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_85:\"Hào quang Ký ức - Trái tim Biến dị\"> vào tay. Khi lượt bắt đầu, có thể chọn bất kỳ số lượng thẻ trong tay để vứt bỏ, rút bấy nhiêu thẻ. Vào lượt lẻ, nhận [Arg1] điểm lực lượng tạm thời, đặt <DerivativeCardKeywords_97:\"Ý chí Chiến đấu Bất tận β\"> vào tay. Vào lượt chẵn, nhận [Arg2] điểm giữ mình tạm thời, đặt <DerivativeCardKeywords_98:\"Trốn tránh β\"> vào tay."
   },
   RelicConfig_68652_Desc = {
-    Text = "Khi trận chiến bắt đầu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_85:「Hào quang Ký ức - Trái tim Biến dị」> vào tay. Khi lượt bắt đầu, có thể chọn bất kỳ số lượng thẻ trong tay để vứt bỏ, rút bấy nhiêu thẻ. Vào lượt lẻ, nhận [Arg1] điểm lực lượng tạm thời, đặt <DerivativeCardKeywords_97:「Ý chí Chiến đấu Bất tận β」> vào tay. Vào lượt chẵn, nhận [Arg2] điểm giữ mình tạm thời, đặt <DerivativeCardKeywords_98:「Trốn tránh β」> vào tay."
+    Text = "Khi trận chiến bắt đầu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_85:\"Hào quang Ký ức - Trái tim Biến dị\"> vào tay. Khi lượt bắt đầu, có thể chọn bất kỳ số lượng thẻ trong tay để vứt bỏ, rút bấy nhiêu thẻ. Vào lượt lẻ, nhận [Arg1] điểm lực lượng tạm thời, đặt <DerivativeCardKeywords_97:\"Ý chí Chiến đấu Bất tận β\"> vào tay. Vào lượt chẵn, nhận [Arg2] điểm giữ mình tạm thời, đặt <DerivativeCardKeywords_98:\"Trốn tránh β\"> vào tay."
   },
   RelicConfig_68652_Name = {
-    Text = "<OrangeQuality:「lõi bạc tinh khiết · thấu xương」>"
+    Text = "<OrangeQuality:\"lõi bạc tinh khiết · thấu xương\">"
   },
   RelicConfig_68653_BattleDesc = {
-    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức và đặt <DerivativeCardKeywords_83:「Truy Ức Vi Quang - Món Quà Ngây Thơ」> vào tay. Tất cả các thân thể được đánh thức mỗi lượt có thể phát động thêm 1 lần cơn thịnh nộ bùng phát, sau khi phát động cơn thịnh nộ bùng phát, giảm [Arg2] điểm lực lượng của kẻ địch. Vào đầu lượt, tất cả các thân thể được đánh thức nhận được [Arg1] điểm điên cuồng."
+    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức và đặt <DerivativeCardKeywords_83:\"Truy Ức Vi Quang - Món Quà Ngây Thơ\"> vào tay. Tất cả các thân thể được đánh thức mỗi lượt có thể phát động thêm 1 lần cơn thịnh nộ bùng phát, sau khi phát động cơn thịnh nộ bùng phát, giảm [Arg2] điểm lực lượng của kẻ địch. Vào đầu lượt, tất cả các thân thể được đánh thức nhận được [Arg1] điểm điên cuồng."
   },
   RelicConfig_68653_Desc = {
-    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức và đặt <DerivativeCardKeywords_83:「Truy Ức Vi Quang - Món Quà Ngây Thơ」> vào tay. Tất cả các thân thể được đánh thức mỗi lượt có thể phát động thêm 1 lần cơn thịnh nộ bùng phát, sau khi phát động cơn thịnh nộ bùng phát, giảm [Arg2] điểm lực lượng của kẻ địch. Vào đầu lượt, tất cả các thân thể được đánh thức nhận được [Arg1] điểm điên cuồng."
+    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức và đặt <DerivativeCardKeywords_83:\"Truy Ức Vi Quang - Món Quà Ngây Thơ\"> vào tay. Tất cả các thân thể được đánh thức mỗi lượt có thể phát động thêm 1 lần cơn thịnh nộ bùng phát, sau khi phát động cơn thịnh nộ bùng phát, giảm [Arg2] điểm lực lượng của kẻ địch. Vào đầu lượt, tất cả các thân thể được đánh thức nhận được [Arg1] điểm điên cuồng."
   },
   RelicConfig_68653_Name = {
-    Text = "<OrangeQuality:「lõi bạc tinh khiết · khóc than」>"
+    Text = "<OrangeQuality:\"lõi bạc tinh khiết · khóc than\">"
   },
   RelicConfig_68654_BattleDesc = {
-    Text = "Khi trận chiến bắt đầu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_88:「Hào Quang Kỷ Niệm - Màn Trướng Utopia」> vào tay, giới hạn bài trong tay của đội +2, giới hạn lưu trữ năng lượng chìa khóa bạc +100%. Sau khi phát động lệnh khóa, tỷ lệ chí mạng và thương chí mạng tạm thời của tất cả các thân thể được đánh thức + [Arg1]%, nhận lá chắn bằng 20% máu tối đa, rút bài cho đến khi số bài trong tay đạt giới hạn."
+    Text = "Khi trận chiến bắt đầu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_88:\"Hào Quang Kỷ Niệm - Màn Trướng Utopia\"> vào tay, giới hạn bài trong tay của đội +2, giới hạn lưu trữ năng lượng chìa khóa bạc +100%. Sau khi phát động lệnh khóa, tỷ lệ chí mạng và thương chí mạng tạm thời của tất cả các thân thể được đánh thức + [Arg1]%, nhận lá chắn bằng 20% máu tối đa, rút bài cho đến khi số bài trong tay đạt giới hạn."
   },
   RelicConfig_68654_Desc = {
-    Text = "Khi trận chiến bắt đầu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_88:「Hào Quang Kỷ Niệm - Màn Trướng Utopia」> vào tay, giới hạn bài trong tay của đội +2, giới hạn lưu trữ năng lượng chìa khóa bạc +100%. Sau khi phát động lệnh khóa, tỷ lệ chí mạng và thương chí mạng tạm thời của tất cả các thân thể được đánh thức + [Arg1]%, nhận lá chắn bằng 20% máu tối đa, rút bài cho đến khi số bài trong tay đạt giới hạn."
+    Text = "Khi trận chiến bắt đầu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_88:\"Hào Quang Kỷ Niệm - Màn Trướng Utopia\"> vào tay, giới hạn bài trong tay của đội +2, giới hạn lưu trữ năng lượng chìa khóa bạc +100%. Sau khi phát động lệnh khóa, tỷ lệ chí mạng và thương chí mạng tạm thời của tất cả các thân thể được đánh thức + [Arg1]%, nhận lá chắn bằng 20% máu tối đa, rút bài cho đến khi số bài trong tay đạt giới hạn."
   },
   RelicConfig_68654_Name = {
-    Text = "<OrangeQuality:「Lõi bạc thuần · điên rồ」>"
+    Text = "<OrangeQuality:\"Lõi bạc thuần · điên rồ\">"
   },
   RelicConfig_68655_BattleDesc = {
-    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức và đặt <DerivativeCardKeywords_89:「Hào quang Truy niệm - Hạt nhân Phong nhưỡng」> vào tay. Khi kết thúc lượt, giữ lại sức tính toán còn lại và không bỏ các lá bài trong tay. Mỗi lần gây ra thương chủ động, nhận được [Arg1] điểm lực lượng tạm thời và [Arg2] điểm lá chắn."
+    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức và đặt <DerivativeCardKeywords_89:\"Hào quang Truy niệm - Hạt nhân Phong nhưỡng\"> vào tay. Khi kết thúc lượt, giữ lại sức tính toán còn lại và không bỏ các lá bài trong tay. Mỗi lần gây ra thương chủ động, nhận được [Arg1] điểm lực lượng tạm thời và [Arg2] điểm lá chắn."
   },
   RelicConfig_68655_Desc = {
-    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức và đặt <DerivativeCardKeywords_89:「Hào quang Truy niệm - Hạt nhân Phong nhưỡng」> vào tay. Khi kết thúc lượt, giữ lại sức tính toán còn lại và không bỏ các lá bài trong tay. Mỗi lần gây ra thương chủ động, nhận được [Arg1] điểm lực lượng tạm thời và [Arg2] điểm lá chắn."
+    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức và đặt <DerivativeCardKeywords_89:\"Hào quang Truy niệm - Hạt nhân Phong nhưỡng\"> vào tay. Khi kết thúc lượt, giữ lại sức tính toán còn lại và không bỏ các lá bài trong tay. Mỗi lần gây ra thương chủ động, nhận được [Arg1] điểm lực lượng tạm thời và [Arg2] điểm lá chắn."
   },
   RelicConfig_68655_Name = {
-    Text = "<OrangeQuality:「lõi bạc tinh khiết · Xuất hiện」>"
+    Text = "<OrangeQuality:\"lõi bạc tinh khiết · Xuất hiện\">"
   },
   RelicConfig_68656_BattleDesc = {
-    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_86:「Ký ức ánh sáng nhạt-rượu mật ong」> vào tay, tất cả các thân thể được đánh thức có thương harming chí mạng tăng lên 1.5 lần. Nếu thân thể chưa giải phóng cơn thịnh nộ bùng phát, nhận [Arg1] điểm điên cuồng khi hết lượt. Nếu số thẻ bài đánh ra nhỏ hơn [Arg2], rút 2 thẻ bài ở lượt tiếp theo và nhận 2 điểm sức tính toán."
+    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_86:\"Ký ức ánh sáng nhạt-rượu mật ong\"> vào tay, tất cả các thân thể được đánh thức có thương harming chí mạng tăng lên 1.5 lần. Nếu thân thể chưa giải phóng cơn thịnh nộ bùng phát, nhận [Arg1] điểm điên cuồng khi hết lượt. Nếu số thẻ bài đánh ra nhỏ hơn [Arg2], rút 2 thẻ bài ở lượt tiếp theo và nhận 2 điểm sức tính toán."
   },
   RelicConfig_68656_Desc = {
-    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_86:「Ký ức ánh sáng nhạt-rượu mật ong」> vào tay, tất cả các thân thể được đánh thức có thương harming chí mạng tăng lên 1.5 lần. Nếu thân thể chưa giải phóng cơn thịnh nộ bùng phát, nhận [Arg1] điểm điên cuồng khi hết lượt. Nếu số thẻ bài đánh ra nhỏ hơn [Arg2], rút 2 thẻ bài ở lượt tiếp theo và nhận 2 điểm sức tính toán."
+    Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả các thân thể được đánh thức, đặt <DerivativeCardKeywords_86:\"Ký ức ánh sáng nhạt-rượu mật ong\"> vào tay, tất cả các thân thể được đánh thức có thương harming chí mạng tăng lên 1.5 lần. Nếu thân thể chưa giải phóng cơn thịnh nộ bùng phát, nhận [Arg1] điểm điên cuồng khi hết lượt. Nếu số thẻ bài đánh ra nhỏ hơn [Arg2], rút 2 thẻ bài ở lượt tiếp theo và nhận 2 điểm sức tính toán."
   },
   RelicConfig_68656_Name = {
-    Text = "<OrangeQuality:「lõi bạc thuần khiết · kỳ quái」>"
+    Text = "<OrangeQuality:\"lõi bạc thuần khiết · kỳ quái\">"
   },
   RelicConfig_68657_BattleDesc = {
     Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả Thể thức tỉnh, đưa <DerivativeCardKeywords_87:\"Kỷ niệm - Lệnh của Đại diện\"> vào tay, Khuếch đại sát thương của đội được nhân đôi. Hiệu ứng Suy nhược do người chơi gây ra tăng từ 25% lên 50%, cuối mỗi lượt nhận lá chắn bằng [Arg1]％ Sinh lực tối đa và gây <FixedDamage:Sát Thương Thuần Túy> lên tất cả kẻ địch bằng [Arg2] lần giá trị lá chắn của bản thân."
@@ -4242,7 +4296,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, thức tỉnh tất cả Thể thức tỉnh, đưa <DerivativeCardKeywords_87:\"Kỷ niệm - Lệnh của Đại diện\"> vào tay, Khuếch đại sát thương của đội được nhân đôi. Hiệu ứng Suy nhược do người chơi gây ra tăng từ 25% lên 50%, cuối mỗi lượt nhận lá chắn bằng [Arg1]％ Sinh lực tối đa và gây <FixedDamage:Sát Thương Thuần Túy> lên tất cả kẻ địch bằng [Arg2] lần giá trị lá chắn của bản thân."
   },
   RelicConfig_68657_Name = {
-    Text = "<OrangeQuality:「lõi bạc thuần · tà tín」>"
+    Text = "<OrangeQuality:\"lõi bạc thuần · tà tín\">"
   },
   RelicConfig_68886_BattleDesc = {
     Text = "Thương, chữa trị và lá chắn của Tà Vy tăng 50%. Vào lúc bắt đầu chiến đấu, Tà Vy nhận được 120 điểm điên cuồng."
@@ -4251,7 +4305,7 @@ local Text_RelicConfig = readonly({
     Text = "Tà Vy gây thương, lá chắn và khả năng hồi phục sức sống tăng 50%. Khi bắt đầu chiến đấu, Tà Vy nhận được 120 điểm điên cuồng."
   },
   RelicConfig_68886_Name = {
-    Text = "<OrangeQuality:「Mắt Toàn Tri」>"
+    Text = "<OrangeQuality:\"Mắt Toàn Tri\">"
   },
   RelicConfig_68886_StoryDesc = {
     Text = "Từ cánh cửa bước ra, Đấng đặt chân lên con đường duy nhất đúng đắn."
@@ -4263,7 +4317,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi chiến đấu bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả các thân thể được đánh thức. Vào đầu lượt lẻ, phát hiện một sáng tạo, tổng cộng phát hiện năm lần."
   },
   RelicConfig_69319_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh 「khấn nguyện ε」>"
+    Text = "<OrangeQuality:bàn lắc thời linh \"khấn nguyện ε\">"
   },
   RelicConfig_69320_BattleDesc = {
     Text = "Khi chiến đấu bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả các thân thể được đánh thức. Vào đầu lượt lẻ, phát hiện một sáng tạo, tổng cộng phát hiện năm lần."
@@ -4272,7 +4326,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi chiến đấu bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả các thân thể được đánh thức. Vào đầu lượt lẻ, phát hiện một sáng tạo, tổng cộng phát hiện năm lần."
   },
   RelicConfig_69320_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời cầu nguyện γ」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời cầu nguyện γ\">"
   },
   RelicConfig_69321_BattleDesc = {
     Text = "Khi chiến đấu bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả các thân thể được đánh thức. Vào đầu lượt lẻ, phát hiện một sáng tạo, tổng cộng phát hiện năm lần."
@@ -4281,7 +4335,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi chiến đấu bắt đầu, giới hạn sức tính toán +1, thức tỉnh tất cả các thân thể được đánh thức. Vào đầu lượt lẻ, phát hiện một sáng tạo, tổng cộng phát hiện năm lần."
   },
   RelicConfig_69321_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời cầu nguyệnδ」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời cầu nguyệnδ\">"
   },
   RelicConfig_70042_BattleDesc = {
     Text = "Vào đầu lượt, tích lũy 1 điểm \"hố sâu nguyên năng\", chọn \"trầm miên(giấc ngủ sâu)\" hoặc \"tỉnh giấc(thức tỉnh)\". Trầm miên: Tích lũy thêm 1 điểm \"hố sâu nguyên năng\". Tỉnh giấc: Tiêu thụ 1/5/10 điểm \"hố sâu nguyên năng\", nhận được sự giúp đỡ từ tulô. Số điểm \"hố sâu nguyên năng\" tiêu thụ càng nhiều, hiệu quả hỗ trợ của tulô càng mạnh."
@@ -4854,10 +4908,10 @@ local Text_RelicConfig = readonly({
     Text = "Đến nay, anh ấy vẫn được ai đó thương mến rất nhiều."
   },
   RelicConfig_70749_BattleDesc = {
-    Text = "Mỗi khi một thẻ bài vào không gian siêu việt, nếu thẻ bài này có chủ sở hữu khác với các thẻ bài trong không gian siêu việt khác, thì đặt [Arg1] thẻ <DerivativeCardKeywords_4:「cảm hứng」> vào tay."
+    Text = "Mỗi khi một thẻ bài vào không gian siêu việt, nếu thẻ bài này có chủ sở hữu khác với các thẻ bài trong không gian siêu việt khác, thì đặt [Arg1] thẻ <DerivativeCardKeywords_4:\"cảm hứng\"> vào tay."
   },
   RelicConfig_70749_Desc = {
-    Text = "Mỗi khi một thẻ bài vào không gian siêu việt, nếu thẻ bài này có chủ sở hữu khác với các thẻ bài trong không gian siêu việt khác, thì đặt [Arg1] thẻ <DerivativeCardKeywords_4:「cảm hứng」> vào tay."
+    Text = "Mỗi khi một thẻ bài vào không gian siêu việt, nếu thẻ bài này có chủ sở hữu khác với các thẻ bài trong không gian siêu việt khác, thì đặt [Arg1] thẻ <DerivativeCardKeywords_4:\"cảm hứng\"> vào tay."
   },
   RelicConfig_70749_Name = {
     Text = "<OrangeQuality:Vũ khí của Alfonso+>"
@@ -4926,10 +4980,10 @@ local Text_RelicConfig = readonly({
     Text = "Một, hai, ba, bốn, năm."
   },
   RelicConfig_70755_BattleDesc = {
-    Text = "Mỗi lần gây thương sẽ nhận được [Arg1] tạm thời <PowerIconKeywords:lực lượng>, mỗi lượt tối đa kích hoạt 15 lần."
+    Text = "Mỗi khi gây Sát thương chủ động hoặc thương tổn xúc tu nhận [Arg1] <PowerIconKeywords:Sức mạnh> tạm thời, mỗi hiệp kích hoạt tối đa 15 lần."
   },
   RelicConfig_70755_Desc = {
-    Text = "Mỗi lần gây thương sẽ nhận được [Arg1] tạm thời <PowerIconKeywords:lực lượng>, mỗi lượt tối đa kích hoạt 15 lần."
+    Text = "Mỗi khi gây Sát thương chủ động hoặc thương tổn xúc tu nhận [Arg1] <PowerIconKeywords:Sức mạnh> tạm thời, mỗi hiệp kích hoạt tối đa 15 lần."
   },
   RelicConfig_70755_Name = {
     Text = "<OrangeQuality:mã não vân tơ+>"
@@ -5046,10 +5100,10 @@ local Text_RelicConfig = readonly({
     Text = "Dao có lưỡi cong, thường được sử dụng trong các nghi lễ tế lễ."
   },
   RelicConfig_70765_BattleDesc = {
-    Text = "Mỗi lần gây thương sẽ nhận được [Arg1] tạm thời <PowerIconKeywords:lực lượng>, mỗi lượt tối đa kích hoạt 15 lần."
+    Text = "Mỗi khi gây Sát thương chủ động hoặc thương tổn xúc tu nhận [Arg1] <PowerIconKeywords:Sức mạnh> tạm thời, mỗi hiệp kích hoạt tối đa 15 lần."
   },
   RelicConfig_70765_Desc = {
-    Text = "Mỗi lần gây thương sẽ nhận được [Arg1] tạm thời <PowerIconKeywords:lực lượng>, mỗi lượt tối đa kích hoạt 15 lần."
+    Text = "Mỗi khi gây Sát thương chủ động hoặc thương tổn xúc tu nhận [Arg1] <PowerIconKeywords:Sức mạnh> tạm thời, mỗi hiệp kích hoạt tối đa 15 lần."
   },
   RelicConfig_70765_Name = {
     Text = "<WhiteQuality:mã não vân tơ>"
@@ -5142,10 +5196,10 @@ local Text_RelicConfig = readonly({
     Text = "Ví da được in dấu huy hiệu của Đại học Misag. \nBây giờ bên trong trống rỗng, không có gì cả."
   },
   RelicConfig_70774_BattleDesc = {
-    Text = "Trong mỗi lượt, sát thương từ 5 lần đầu sẽ tăng thêm [Arg1]%."
+    Text = "Năm lần Sát thương chủ động hoặc thương tổn xúc tu đầu tiên gây ra mỗi hiệp Tăng Sát Thương [Arg1]%."
   },
   RelicConfig_70774_Desc = {
-    Text = "Trong mỗi lượt, sát thương từ 5 lần đầu sẽ tăng thêm [Arg1]%."
+    Text = "Năm lần Sát thương chủ động hoặc thương tổn xúc tu đầu tiên gây ra mỗi hiệp Tăng Sát Thương [Arg1]%."
   },
   RelicConfig_70774_Name = {
     Text = "<WhiteQuality:thiết bị chỉnh thị lực>"
@@ -5238,10 +5292,10 @@ local Text_RelicConfig = readonly({
     Text = "Bác sĩ giải phẫu suốt đời không nhìn thấy người phụ nữ đẹp. Họ chỉ có một bao xương, dây thần kinh viêm do bệnh tật, cơ bắp và mô."
   },
   RelicConfig_70783_BattleDesc = {
-    Text = "Trong mỗi lượt, sát thương từ 5 lần đầu sẽ tăng thêm [Arg1]%."
+    Text = "Năm lần Sát thương chủ động hoặc thương tổn xúc tu đầu tiên gây ra mỗi hiệp Tăng Sát Thương [Arg1]%."
   },
   RelicConfig_70783_Desc = {
-    Text = "Trong mỗi lượt, sát thương từ 5 lần đầu sẽ tăng thêm [Arg1]%."
+    Text = "Năm lần Sát thương chủ động hoặc thương tổn xúc tu đầu tiên gây ra mỗi hiệp Tăng Sát Thương [Arg1]%."
   },
   RelicConfig_70783_Name = {
     Text = "<OrangeQuality:thiết bị điều chỉnh thị lực+>"
@@ -5250,10 +5304,10 @@ local Text_RelicConfig = readonly({
     Text = "Từng có người nhờ vào nó, tìm thấy sự thật."
   },
   RelicConfig_70784_BattleDesc = {
-    Text = "Mỗi khi một thẻ bài vào không gian siêu việt, nếu thẻ bài này có chủ sở hữu khác với các thẻ bài trong không gian siêu việt khác, thì đặt [Arg1] thẻ <DerivativeCardKeywords_4:「cảm hứng」> vào tay."
+    Text = "Mỗi khi một thẻ bài vào không gian siêu việt, nếu thẻ bài này có chủ sở hữu khác với các thẻ bài trong không gian siêu việt khác, thì đặt [Arg1] thẻ <DerivativeCardKeywords_4:\"cảm hứng\"> vào tay."
   },
   RelicConfig_70784_Desc = {
-    Text = "Mỗi khi một thẻ bài vào không gian siêu việt, nếu thẻ bài này có chủ sở hữu khác với các thẻ bài trong không gian siêu việt khác, thì đặt [Arg1] thẻ <DerivativeCardKeywords_4:「cảm hứng」> vào tay."
+    Text = "Mỗi khi một thẻ bài vào không gian siêu việt, nếu thẻ bài này có chủ sở hữu khác với các thẻ bài trong không gian siêu việt khác, thì đặt [Arg1] thẻ <DerivativeCardKeywords_4:\"cảm hứng\"> vào tay."
   },
   RelicConfig_70784_Name = {
     Text = "<WhiteQuality:Dụng cụ của Alfonso>"
@@ -5460,7 +5514,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Vào đầu các lượt lẻ, chọn 1 trong 2 sáng tạo để nhận, áp dụng trong 5 lượt lẻ liên tiếp."
   },
   RelicConfig_70986_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「lời cầu nguyệnη」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"lời cầu nguyệnη\">"
   },
   RelicConfig_70987_BattleDesc = {
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Vào đầu các lượt lẻ, chọn 1 trong 2 sáng tạo để nhận, áp dụng trong 5 lượt lẻ liên tiếp."
@@ -5469,7 +5523,7 @@ local Text_RelicConfig = readonly({
     Text = "Khi bắt đầu chiến đấu, giới hạn sức tính toán +1, thức tỉnh tất cả thân thể được đánh thức. Vào đầu các lượt lẻ, chọn 1 trong 2 sáng tạo để nhận, áp dụng trong 5 lượt lẻ liên tiếp."
   },
   RelicConfig_70987_Name = {
-    Text = "<OrangeQuality:bàn lắc thời linh「khấn nguyệnζ」>"
+    Text = "<OrangeQuality:bàn lắc thời linh\"khấn nguyệnζ\">"
   },
   RelicConfig_71195_BattleDesc = {
     Text = "Vào đầu lượt, Vòng tròn · Ramona nhận được [Arg1] điên cuồng. Mỗi lượt khi kích hoạt \"Hồi Hoàn\" lần đầu tiên, nhận được [Arg2] điểm năng lượng chìa khóa bạc và [Arg3] tầng \"entropy âm\"."
@@ -5586,7 +5640,7 @@ local Text_RelicConfig = readonly({
     Text = "Vào đầu lượt, \"24\" nhận được [Arg1] điên cuồng. Vào đầu lượt, nếu \"24\"đang ở trạng thái \"nhân cách trầm cảm\" thì sẽ nhận thêm [Arg2] điên cuồng; nếu đang ở trạng thái \"nhân cách cuồng loạn\" thì sẽ tăng tỷ lệ chí mạng tạm thời và thương harming chí mạng tạm thời của \"24\" lên [Arg2]%."
   },
   RelicConfig_71239_Name = {
-    Text = "<OrangeQuality:chiều hình ảnh·「24」>"
+    Text = "<OrangeQuality:chiều hình ảnh·\"24\">"
   },
   RelicConfig_71240_BattleDesc = {
     Text = "Vào đầu lượt, Liz nhận được [Arg1] điên cuồng. \"Vũ điệu báo tử\" kích hoạt thêm 1 lần hiệu ứng khi bỏ thẻ bài, thời gian hồi 3 lượt."
@@ -5715,10 +5769,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:chiều hình ảnh·Phiệt>"
   },
   RelicConfig_71254_BattleDesc = {
-    Text = "Vào đầu lượt, Tà Vy nhận được [Arg1] điên cuồng. Nếu trong một lượt đã đánh ra [Arg2] lá thẻ lệnh của Tà Vy, sẽ đặt 1 lá <DerivativeCardKeywords_67:「chìa khóa bạc huy hoàng」> vào tay, hồi chiêu [Arg3] lượt."
+    Text = "Vào đầu lượt, Tà Vy nhận được [Arg1] điên cuồng. Nếu trong một lượt đã đánh ra [Arg2] lá thẻ lệnh của Tà Vy, sẽ đặt 1 lá <DerivativeCardKeywords_67:\"chìa khóa bạc huy hoàng\"> vào tay, hồi chiêu [Arg3] lượt."
   },
   RelicConfig_71254_Desc = {
-    Text = "Vào đầu lượt, Tà Vy nhận được [Arg1] điên cuồng. Nếu trong một lượt đã đánh ra [Arg2] lá thẻ lệnh của Tà Vy, sẽ đặt 1 lá <DerivativeCardKeywords_67:「chìa khóa bạc huy hoàng」> vào tay, hồi chiêu [Arg3] lượt."
+    Text = "Vào đầu lượt, Tà Vy nhận được [Arg1] điên cuồng. Nếu trong một lượt đã đánh ra [Arg2] lá thẻ lệnh của Tà Vy, sẽ đặt 1 lá <DerivativeCardKeywords_67:\"chìa khóa bạc huy hoàng\"> vào tay, hồi chiêu [Arg3] lượt."
   },
   RelicConfig_71254_Name = {
     Text = "<OrangeQuality:ảnh chiều·Tà Vy>"
@@ -5733,10 +5787,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:hình ảnh chiều kích·Hamlin>"
   },
   RelicConfig_71256_BattleDesc = {
-    Text = "Vào đầu lượt, Ôrla nhận được [Arg1] điên cuồng. Vào đầu chiến đấu, nhận được mỗi 「ẩn dụ」 của tất cả cảm xúc ở cấp độ [Arg2], hiệu ứng 「ẩn dụ」 tăng 50%."
+    Text = "Vào đầu lượt, Ôrla nhận được [Arg1] điên cuồng. Vào đầu chiến đấu, nhận được mỗi \"ẩn dụ\" của tất cả cảm xúc ở cấp độ [Arg2], hiệu ứng \"ẩn dụ\" tăng 50%."
   },
   RelicConfig_71256_Desc = {
-    Text = "Vào đầu lượt, Ôrla nhận được [Arg1] điên cuồng. Vào đầu chiến đấu, nhận được mỗi 「ẩn dụ」 của tất cả cảm xúc ở cấp độ [Arg2], hiệu ứng 「ẩn dụ」 tăng 50%."
+    Text = "Vào đầu lượt, Ôrla nhận được [Arg1] điên cuồng. Vào đầu chiến đấu, nhận được mỗi \"ẩn dụ\" của tất cả cảm xúc ở cấp độ [Arg2], hiệu ứng \"ẩn dụ\" tăng 50%."
   },
   RelicConfig_71256_Name = {
     Text = "<OrangeQuality:chiều hình ảnh·Ôrla>"
@@ -5868,10 +5922,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Hình ảnh chiều không gian·Sơn>"
   },
   RelicConfig_71662_BattleDesc = {
-    Text = "Vào đầu lượt chẵn, đặt 1 lá <DerivativeCardKeywords_105:「Kho báu Bạc Tâm Vô tận」> vào tay."
+    Text = "Vào đầu lượt chẵn, đặt 1 lá <DerivativeCardKeywords_105:\"Kho báu Bạc Tâm Vô tận\"> vào tay."
   },
   RelicConfig_71662_Desc = {
-    Text = "Vào đầu lượt chẵn, đặt 1 lá <DerivativeCardKeywords_105:「Kho báu Bạc Tâm Vô tận」> vào tay."
+    Text = "Vào đầu lượt chẵn, đặt 1 lá <DerivativeCardKeywords_105:\"Kho báu Bạc Tâm Vô tận\"> vào tay."
   },
   RelicConfig_71662_Name = {
     Text = "<OrangeQuality:kho báu của chú mèo>"
@@ -6132,10 +6186,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:chiều ảnh·Agrippa>"
   },
   RelicConfig_84113_BattleDesc = {
-    Text = "Khi bắt đầu lượt, Carabao nhận được [Arg1] điên cuồng. Mỗi lần Carabao <FaxianKeywords:phát hiện> <DerivativeCardKeywords_152:\"phước lành\"> sẽ xuất hiện thêm 1 lựa chọn bổ sung, Bùng nổ gây ra lượng <Corrosion:Xói mòn> tương đương."
+    Text = "Khi bắt đầu lượt, Caraboo nhận được [Arg1] điên cuồng. Mỗi lần Caraboo <FaxianKeywords:phát hiện> <DerivativeCardKeywords_152:\"phước lành\"> sẽ xuất hiện thêm 1 lựa chọn bổ sung, mỗi lần Bùng nổ gây 1 lần sát thương, sau Bùng nổ sẽ áp lên mục tiêu lượng <Corrosion:Xói mòn> tương đương với lượng sát thương đã gây ra."
   },
   RelicConfig_84113_Desc = {
-    Text = "Khi bắt đầu lượt, Carabao nhận được [Arg1] điên cuồng. Mỗi lần Carabao <FaxianKeywords:phát hiện> <DerivativeCardKeywords_152:\"phước lành\"> sẽ xuất hiện thêm 1 lựa chọn bổ sung, Bùng nổ gây ra lượng <Corrosion:Xói mòn> tương đương."
+    Text = "Khi bắt đầu lượt, Caraboo nhận được [Arg1] điên cuồng. Mỗi lần Caraboo <FaxianKeywords:phát hiện> <DerivativeCardKeywords_152:\"phước lành\"> sẽ xuất hiện thêm 1 lựa chọn bổ sung, mỗi lần Bùng nổ gây 1 lần sát thương, sau Bùng nổ sẽ áp lên mục tiêu lượng <Corrosion:Xói mòn> tương đương với lượng sát thương đã gây ra."
   },
   RelicConfig_84113_Name = {
     Text = "<OrangeQuality:Hình ảnh chiều·Carabao>"
@@ -6175,15 +6229,6 @@ local Text_RelicConfig = readonly({
   },
   RelicConfig_84118_Name = {
     Text = "<OrangeQuality:chiều·Kassia>"
-  },
-  RelicConfig_84119_BattleDesc = {
-    Text = "Vào đầu lượt, Muphí nhận được [Arg1] điên cuồng. \"Đánh\" và \"Phòng thủ\" của Muphí có thể chuyển [Arg2]% \"Hiến tế\" thành thương tổn xúc tu tạm thời, nhưng chỉ có hiệu lực tối đa 1 lần mỗi lượt."
-  },
-  RelicConfig_84119_Desc = {
-    Text = "Vào đầu lượt, Muphí nhận được [Arg1] điên cuồng. \"Đánh\" và \"Phòng thủ\" của Muphí có thể chuyển [Arg2]% \"Hiến tế\" thành thương tổn xúc tu tạm thời, nhưng chỉ có hiệu lực tối đa 1 lần mỗi lượt."
-  },
-  RelicConfig_84119_Name = {
-    Text = "<OrangeQuality:hình ảnh chiều không gian·Muphí>"
   },
   RelicConfig_84121_BattleDesc = {
     Text = "Vào đầu lượt, Arachne nhận được [Arg1] điên cuồng. \"Đánh\" và \"Phòng thủ\" ngay lập tức phát động 1 lần truy kích \"Vô Tận Tuyến Lũ\", mỗi lượt tối đa kích hoạt 1 lần mỗi loại."
@@ -6261,19 +6306,19 @@ local Text_RelicConfig = readonly({
     Text = "Giờ đây, chiếc lông vũ này không còn có thể bay trên bầu trời nữa."
   },
   RelicConfig_89645_BattleDesc = {
-    Text = "Giới hạn thẻ +2, sau khi phát phóng Aliemus kíp nổ, sát thương cuối cùng tạm thời tăng 10%.\nSau khi thẻ vào không gian Ultra, 1 phôi thai trong tay chuyển thành 「Thánh tử」.\nMỗi khi tạo ra 1 phôi thai, giảm 1 số học tiêu thụ của một thẻ ngẫu nhiên trong không gian Ultra."
+    Text = "Giới hạn thẻ +2, sau khi phát phóng Aliemus kíp nổ, sát thương cuối cùng tạm thời tăng 10%.\nSau khi thẻ vào không gian Ultra, 1 phôi thai trong tay chuyển thành \"Thánh tử\".\nMỗi khi tạo ra 1 phôi thai, giảm 1 số học tiêu thụ của một thẻ ngẫu nhiên trong không gian Ultra."
   },
   RelicConfig_89645_Desc = {
-    Text = "Giới hạn thẻ +2, sau khi phát phóng Aliemus kíp nổ, sát thương cuối cùng tạm thời tăng 10%.\nSau khi thẻ vào không gian Ultra, 1 phôi thai trong tay chuyển thành 「Thánh tử」.\nMỗi khi tạo ra 1 phôi thai, giảm 1 số học tiêu thụ của một thẻ ngẫu nhiên trong không gian Ultra."
+    Text = "Giới hạn thẻ +2, sau khi phát phóng Aliemus kíp nổ, sát thương cuối cùng tạm thời tăng 10%.\nSau khi thẻ vào không gian Ultra, 1 phôi thai trong tay chuyển thành \"Thánh tử\".\nMỗi khi tạo ra 1 phôi thai, giảm 1 số học tiêu thụ của một thẻ ngẫu nhiên trong không gian Ultra."
   },
   RelicConfig_89645_Name = {
     Text = "Tác phẩm huyết thối siêu dây"
   },
   RelicConfig_89646_BattleDesc = {
-    Text = "Nhận 250 điểm chìa khóa bạc năng lượng khi bắt đầu vòng.\nSau khi sử dụng chìa khóa bạc tỉnh thức, thêm 1 lá <DerivativeCardKeywords_129:「Chìa Khóa Bạc Vi Quang」> vào tay.\nMỗi khi bắt đầu vòng, khám phá 1 lá bài hỗ trợ của người đánh thức."
+    Text = "Nhận 250 điểm chìa khóa bạc năng lượng khi bắt đầu vòng.\nSau khi sử dụng chìa khóa bạc tỉnh thức, thêm 1 lá <DerivativeCardKeywords_129:\"Chìa Khóa Bạc Vi Quang\"> vào tay.\nMỗi khi bắt đầu vòng, khám phá 1 lá bài hỗ trợ của người đánh thức."
   },
   RelicConfig_89646_Desc = {
-    Text = "Nhận 250 điểm chìa khóa bạc năng lượng khi bắt đầu vòng.\nSau khi sử dụng chìa khóa bạc tỉnh thức, thêm 1 lá <DerivativeCardKeywords_129:「Chìa Khóa Bạc Vi Quang」> vào tay.\nMỗi khi bắt đầu vòng, khám phá 1 lá bài hỗ trợ của người đánh thức."
+    Text = "Nhận 250 điểm chìa khóa bạc năng lượng khi bắt đầu vòng.\nSau khi sử dụng chìa khóa bạc tỉnh thức, thêm 1 lá <DerivativeCardKeywords_129:\"Chìa Khóa Bạc Vi Quang\"> vào tay.\nMỗi khi bắt đầu vòng, khám phá 1 lá bài hỗ trợ của người đánh thức."
   },
   RelicConfig_89646_Name = {
     Text = "Chế phẩm hợp nhất biến hóa"
@@ -6297,10 +6342,10 @@ local Text_RelicConfig = readonly({
     Text = "Chế phẩm biển máu hư hại"
   },
   RelicConfig_91096_BattleDesc = {
-    Text = "Khi vòng đấu bắt đầu, cả hai bên nhận được một lớp <Kuangre:Cuồng nhiệt>, mỗi lớp <Kuangre:Cuồng nhiệt> gây ra sát thương chủ động và sát thương xúc tu kèm thêm 10% sát thương bằng lượng <BleedingIconKeywords:Chảy máu>.\nMỗi lần gây 20% sát thương vào sinh mệnh của lãnh đạo sẽ làm tất cả người đánh thức nhận được 10 điên loạn.\nKhi trận chiến bắt đầu, rút <DerivativeCardKeywords_108:「Khuyến khích con cái」> và <DerivativeCardKeywords_109:「Bảo vệ con cái」> vào bộ bốc thăm."
+    Text = "Khi vòng đấu bắt đầu, cả hai bên nhận được một lớp <Kuangre:Cuồng nhiệt>, mỗi lớp <Kuangre:Cuồng nhiệt> gây ra sát thương chủ động và sát thương xúc tu kèm thêm 10% sát thương bằng lượng <BleedingIconKeywords:Chảy máu>.\nMỗi lần gây 20% sát thương vào sinh mệnh của lãnh đạo sẽ làm tất cả người đánh thức nhận được 10 điên loạn.\nKhi trận chiến bắt đầu, rút <DerivativeCardKeywords_108:\"Khuyến khích con cái\"> và <DerivativeCardKeywords_109:\"Bảo vệ con cái\"> vào bộ bốc thăm."
   },
   RelicConfig_91096_Desc = {
-    Text = "Khi vòng đấu bắt đầu, cả hai bên nhận được một lớp <Kuangre:Cuồng nhiệt>, mỗi lớp <Kuangre:Cuồng nhiệt> gây ra sát thương chủ động và sát thương xúc tu kèm thêm 10% sát thương bằng lượng <BleedingIconKeywords:Chảy máu>.\nMỗi lần gây 20% sát thương vào sinh mệnh của lãnh đạo sẽ làm tất cả người đánh thức nhận được 10 điên loạn.\nKhi trận chiến bắt đầu, rút <DerivativeCardKeywords_108:「Khuyến khích con cái」> và <DerivativeCardKeywords_109:「Bảo vệ con cái」> vào bộ bốc thăm."
+    Text = "Khi vòng đấu bắt đầu, cả hai bên nhận được một lớp <Kuangre:Cuồng nhiệt>, mỗi lớp <Kuangre:Cuồng nhiệt> gây ra sát thương chủ động và sát thương xúc tu kèm thêm 10% sát thương bằng lượng <BleedingIconKeywords:Chảy máu>.\nMỗi lần gây 20% sát thương vào sinh mệnh của lãnh đạo sẽ làm tất cả người đánh thức nhận được 10 điên loạn.\nKhi trận chiến bắt đầu, rút <DerivativeCardKeywords_108:\"Khuyến khích con cái\"> và <DerivativeCardKeywords_109:\"Bảo vệ con cái\"> vào bộ bốc thăm."
   },
   RelicConfig_91096_Name = {
     Text = "Trứng nhợt nhạt"
@@ -6345,7 +6390,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Thứ của Alfonso>"
   },
   RelicConfig_95975_BattleDesc = {
-    Text = "Giới hạn thẻ bài +1.\nVào đầu lượt, nếu không có <DerivativeCardKeywords_111:「Linh hồn Nuốt chửng」> sẽ đặt nó vào tay. Nếu 「Thỏa mãn」 đạt 10 thì sẽ chuyển hóa thành <DerivativeCardKeywords_112:「Ký ức Cộng hưởng」>."
+    Text = "Giới hạn thẻ bài +1.\nVào đầu lượt, nếu không có <DerivativeCardKeywords_111:\"Linh hồn Nuốt chửng\"> sẽ đặt nó vào tay. Nếu \"Thỏa mãn\" đạt 10 thì sẽ chuyển hóa thành <DerivativeCardKeywords_112:\"Ký ức Cộng hưởng\">."
   },
   RelicConfig_95975_Desc = {
     Text = "Giới hạn lá bài +1.\nNếu không có \"Nuốt chửng linh hồn\" vào đầu lượt, hãy đặt nó vào tay. Nếu \"Hài lòng\" đạt 10 thì biến nó thành \"Ký ức cộng hưởng\"."
@@ -6498,10 +6543,10 @@ local Text_RelicConfig = readonly({
     Text = "Không còn tượng trưng cho công bằng."
   },
   RelicConfig_98372_BattleDesc = {
-    Text = "Khi kết thúc lượt, nếu năng lượng chìa khóa bạc đã đầy, tiêu hao [Arg1] điểm năng lượng chìa khóa bạc để đặt một lá <DerivativeCardKeywords_129:「Ánh sáng tinh tế của chìa khóa bạc」> vào tay."
+    Text = "Khi kết thúc lượt, nếu năng lượng chìa khóa bạc đã đầy, tiêu hao [Arg1] điểm năng lượng chìa khóa bạc để đặt một lá <DerivativeCardKeywords_129:\"Ánh sáng tinh tế của chìa khóa bạc\"> vào tay."
   },
   RelicConfig_98372_Desc = {
-    Text = "Khi kết thúc lượt, nếu năng lượng chìa khóa bạc đã đầy, tiêu hao [Arg1] điểm năng lượng chìa khóa bạc để đặt một lá <DerivativeCardKeywords_129:「Ánh sáng tinh tế của chìa khóa bạc」> vào tay."
+    Text = "Khi kết thúc lượt, nếu năng lượng chìa khóa bạc đã đầy, tiêu hao [Arg1] điểm năng lượng chìa khóa bạc để đặt một lá <DerivativeCardKeywords_129:\"Ánh sáng tinh tế của chìa khóa bạc\"> vào tay."
   },
   RelicConfig_98372_Name = {
     Text = "<WhiteQuality:Trong Ánh Hoàng Hôn>"
@@ -6534,10 +6579,10 @@ local Text_RelicConfig = readonly({
     Text = "Thực hiện mong muốn của bạn."
   },
   RelicConfig_98375_BattleDesc = {
-    Text = "Khi kết thúc lượt, nếu năng lượng chìa khóa bạc đã đầy, tiêu hao [Arg1] điểm năng lượng chìa khóa bạc để đặt một lá <DerivativeCardKeywords_67:「Ánh Sáng Bạc Khóa」> vào tay."
+    Text = "Khi kết thúc lượt, nếu năng lượng chìa khóa bạc đã đầy, tiêu hao [Arg1] điểm năng lượng chìa khóa bạc để đặt một lá <DerivativeCardKeywords_67:\"Ánh Sáng Bạc Khóa\"> vào tay."
   },
   RelicConfig_98375_Desc = {
-    Text = "Khi kết thúc lượt, nếu năng lượng chìa khóa bạc đã đầy, tiêu hao [Arg1] điểm năng lượng chìa khóa bạc để đặt một lá <DerivativeCardKeywords_67:「Ánh Sáng Bạc Khóa」> vào tay."
+    Text = "Khi kết thúc lượt, nếu năng lượng chìa khóa bạc đã đầy, tiêu hao [Arg1] điểm năng lượng chìa khóa bạc để đặt một lá <DerivativeCardKeywords_67:\"Ánh Sáng Bạc Khóa\"> vào tay."
   },
   RelicConfig_98375_Name = {
     Text = "<OrangeQuality:Trong ánh chiều+>"
@@ -6750,10 +6795,10 @@ local Text_RelicConfig = readonly({
     Text = "Thuốc có thành phần không rõ. \nNgười ta nói rằng nghệ sĩ violin nổi tiếng Eric rất ưa chuộng."
   },
   RelicConfig_98393_BattleDesc = {
-    Text = "Mỗi lần đầu mỗi lượt của người đánh thức, thẻ lệnh nhận [Arg1] điểm chìa khóa bạc năng lượng."
+    Text = "Tất cả Thể thức tỉnh khi chơi \"thẻ lệnh\" lần đầu mỗi hiệp nhận [Arg1] điểm Năng lượng chìa khóa bạc."
   },
   RelicConfig_98393_Desc = {
-    Text = "Mỗi lần đầu mỗi lượt của người đánh thức, thẻ lệnh nhận [Arg1] điểm chìa khóa bạc năng lượng."
+    Text = "Tất cả Thể thức tỉnh khi chơi \"thẻ lệnh\" lần đầu mỗi hiệp nhận [Arg1] điểm Năng lượng chìa khóa bạc."
   },
   RelicConfig_98393_Name = {
     Text = "<WhiteQuality:lời lẽ sắc bén>"
@@ -6762,10 +6807,10 @@ local Text_RelicConfig = readonly({
     Text = "Không chỉ thương nhân, mà còn có những tín đồ mộ đạo khéo léo trong giao tiếp và tài ăn nói."
   },
   RelicConfig_98394_BattleDesc = {
-    Text = "Lần đầu mỗi lượt \"Nhóm người\" hoàn trả [Arg1]% chìa khóa bạc năng lượng tiêu hết."
+    Text = "\"Mật lệnh\" đầu tiên mỗi hiệp hoàn trả [Arg1]% Năng lượng chìa khóa bạc đã tiêu hao."
   },
   RelicConfig_98394_Desc = {
-    Text = "Lần đầu mỗi lượt \"Nhóm người\" hoàn trả [Arg1]% chìa khóa bạc năng lượng tiêu hết."
+    Text = "\"Mật lệnh\" đầu tiên mỗi hiệp hoàn trả [Arg1]% Năng lượng chìa khóa bạc đã tiêu hao."
   },
   RelicConfig_98394_Name = {
     Text = "<WhiteQuality:chân thỏ may mắn>"
@@ -6894,10 +6939,10 @@ local Text_RelicConfig = readonly({
     Text = "Lưu giữ vẻ đẹp của phút chốc mãi mãi."
   },
   RelicConfig_98405_BattleDesc = {
-    Text = "Mỗi lần đầu mỗi lượt của người đánh thức, thẻ lệnh nhận [Arg1] điểm chìa khóa bạc năng lượng."
+    Text = "Tất cả Thể thức tỉnh khi chơi \"thẻ lệnh\" lần đầu mỗi hiệp nhận [Arg1] điểm Năng lượng chìa khóa bạc."
   },
   RelicConfig_98405_Desc = {
-    Text = "Mỗi lần đầu mỗi lượt của người đánh thức, thẻ lệnh nhận [Arg1] điểm chìa khóa bạc năng lượng."
+    Text = "Tất cả Thể thức tỉnh khi chơi \"thẻ lệnh\" lần đầu mỗi hiệp nhận [Arg1] điểm Năng lượng chìa khóa bạc."
   },
   RelicConfig_98405_Name = {
     Text = "<OrangeQuality:Răng sắc bén+>"
@@ -6918,10 +6963,10 @@ local Text_RelicConfig = readonly({
     Text = "Thợ mộc đã làm một con rối giống như thật cho vợ mình, nó sẽ thay thế con trai của họ, nằm yên trong bụng mẹ."
   },
   RelicConfig_98407_BattleDesc = {
-    Text = "Lần đầu mỗi lượt \"Nhóm người\" hoàn trả [Arg1]% chìa khóa bạc năng lượng tiêu hết."
+    Text = "\"Mật lệnh\" đầu tiên mỗi hiệp hoàn trả [Arg1]% Năng lượng chìa khóa bạc đã tiêu hao."
   },
   RelicConfig_98407_Desc = {
-    Text = "Lần đầu mỗi lượt \"Nhóm người\" hoàn trả [Arg1]% chìa khóa bạc năng lượng tiêu hết."
+    Text = "\"Mật lệnh\" đầu tiên mỗi hiệp hoàn trả [Arg1]% Năng lượng chìa khóa bạc đã tiêu hao."
   },
   RelicConfig_98407_Name = {
     Text = "<OrangeQuality:Chân thỏ may mắn+>"
@@ -6966,10 +7011,10 @@ local Text_RelicConfig = readonly({
     Text = "Thợ mộc đã làm một con rối giống như thật cho vợ mình, nó sẽ thay thế con trai của họ, nằm yên trong bụng mẹ."
   },
   RelicConfig_98411_BattleDesc = {
-    Text = "Khi bắt đầu lượt, nếu năng lượng Chìa khóa bạc lớn hơn [Arg1], tiêu hao [Arg1] điểm năng lượng Chìa khóa bạc để đặt 1 thẻ <DerivativeCardKeywords_115:「Cảm hứng cao cấp」> vào tay bạn."
+    Text = "Khi bắt đầu lượt, nếu năng lượng Chìa khóa bạc lớn hơn [Arg1], tiêu hao [Arg1] điểm năng lượng Chìa khóa bạc để đặt 1 thẻ <DerivativeCardKeywords_115:\"Cảm hứng cao cấp\"> vào tay bạn."
   },
   RelicConfig_98411_Desc = {
-    Text = "Khi bắt đầu lượt, nếu năng lượng Chìa khóa bạc lớn hơn [Arg1], tiêu hao [Arg1] điểm năng lượng Chìa khóa bạc để đặt 1 thẻ <DerivativeCardKeywords_115:「Cảm hứng cao cấp」> vào tay bạn."
+    Text = "Khi bắt đầu lượt, nếu năng lượng Chìa khóa bạc lớn hơn [Arg1], tiêu hao [Arg1] điểm năng lượng Chìa khóa bạc để đặt 1 thẻ <DerivativeCardKeywords_115:\"Cảm hứng cao cấp\"> vào tay bạn."
   },
   RelicConfig_98411_Name = {
     Text = "<RedQuality:biểu tượng ác mộng>"

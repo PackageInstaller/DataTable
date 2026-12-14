@@ -47,8 +47,7 @@ function SummonPanel_WishAwaker:GetWishAwakerDesc(poolId, desc1)
   if SummonDataUtils.GetId2SummonData(poolId) ~= nil then
     return desc1
   end
-  do return LT.Text end
-  return LT.Text, "SummonType_14SummonDesc2"
+  return LT.Text("SummonType_14SummonDesc2")
 end
 
 function SummonPanel_WishAwaker:GetTypeDesc(poolId, showText)
@@ -56,8 +55,7 @@ function SummonPanel_WishAwaker:GetTypeDesc(poolId, showText)
     return showText
   end
   local selectNum = SummonDataUtils.GetWishAwakerSelectNum(poolId)
-  do return LT.Textf, "SummonType_14SummonDesc1" end
-  return LT.Textf, "SummonType_14SummonDesc1", selectNum
+  return LT.Textf("SummonType_14SummonDesc1", selectNum)
 end
 
 function SummonPanel_WishAwaker.MergeInto(targetClass)

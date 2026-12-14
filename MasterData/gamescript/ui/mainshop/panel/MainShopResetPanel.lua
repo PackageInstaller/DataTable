@@ -24,16 +24,13 @@ function MainShopResetPanel:BindText()
   local binder = self.binder
   binder:BindToText(self.ui.Text_coin2, function()
     local color = self.cost > ItemDataUtils.GetItemNum(self.itemId) and "E25312" or "FDFDFD"
-    do return LT.Textf, "DailyChallengeStarAward", ItemDataUtils.GetItemNum(self.itemId), string.format("<color=#%s>%s</color>", color, self.cost) end
-    return LT.Textf, "DailyChallengeStarAward", ItemDataUtils.GetItemNum(self.itemId), string.format("<color=#%s>%s</color>", color, self.cost)
+    return LT.Textf("DailyChallengeStarAward", ItemDataUtils.GetItemNum(self.itemId), string.format("<color=#%s>%s</color>", color, self.cost))
   end)
   binder:BindToImage(self.ui.Image_Icon_1, function()
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, self.itemId
+    return ItemDataUtils.GetItemIcon(self.itemId)
   end)
   binder:BindToImage(self.ui.Image_Icon_2, function()
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, self.itemId
+    return ItemDataUtils.GetItemIcon(self.itemId)
   end)
   binder:SetText(self.ui.Text_coin1, MainShopDataUtils.GetRichStr(self.shopType) .. self.cost)
 end

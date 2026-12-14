@@ -310,10 +310,10 @@ local Text_MonsterConfig = readonly({
     Text = "「群星の裂け目・刺骨の視線」"
   },
   MonsterConfig_122412_Desc = {
-    Text = "「星の明けの会」に召喚された異世界の少女。その可愛らしい外見の裏には、凡人には理解できない狂気が隠されている。"
+    Text = "「星辰黎明会」に召喚された異世界の少女。可愛らしい外見の下に、凡人には理解しがたい狂気が潜んでいる。"
   },
   MonsterConfig_122412_MonsterName = {
-    Text = "「霧中の驚獣」"
+    Text = "「霧の中の凶獣」"
   },
   MonsterConfig_122781_Desc = {
     Text = "すべての邪なる信仰は、原初に帰す。\n頭を垂れよ。彼を信じよ。彼を礼拝せよ。"
@@ -474,9 +474,6 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_129778_Desc = {
     Text = "彼女を描写するための言葉など必要はない。\n彼女はラモンナだ。\n彼女とのリンクを断ち切れ。"
   },
-  MonsterConfig_129778_MonsterName = {
-    Text = "「才媛剣士」"
-  },
   MonsterConfig_129779_Desc = {
     Text = "かつての弱く無邪気だった「彼女」はもういない——今や、彼女は高貴な「聖母」であり、誰も逆らうことのできない「天后」である。"
   },
@@ -592,7 +589,7 @@ local Text_MonsterConfig = readonly({
     Text = "穏やかな精神科医。常に品のある微笑みを浮かべている。"
   },
   MonsterConfig_129798_MonsterName = {
-    Text = "エリカは完全に自我を失ってしまった……昏き海の影響か？"
+    Text = "「催眠妖蟲」"
   },
   MonsterConfig_129799_Desc = {
     Text = "警察署から苦労して借りた私の《ロンディニウム犯罪実録》はどこ！？図書館員の悲鳴の中、奇術師は知識の海から「感情」を探す。"
@@ -649,25 +646,25 @@ local Text_MonsterConfig = readonly({
     Text = "冷蛛の集群、運命の網を成す粒子。数多の蜘蛛体が凝集して成すもの――それは運命そのものである。"
   },
   MonsterConfig_131421_Desc = {
-    Text = "冷蛛の姿を真似て歩くが、縋るべき糸は持たない。主なき従者たちは、すでに削除された未来に仕えている。"
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "淵獄蜘蛛群"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "冷蛛の集群、運命の網を成す粒子。数多の蜘蛛体が凝集して成すもの――それは運命そのものである。"
   },
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131422_Desc = {
     Text = "冷蛛の姿を真似て歩くが、縋るべき糸は持たない。主なき従者たちは、すでに削除された未来に仕えている。"
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "淵獄蜘蛛群"
+  },
+  MonsterConfig_131423_Desc = {
+    Text = "冷蛛の集群、運命の網を成す粒子。数多の蜘蛛体が凝集して成すもの――それは運命そのものである。"
   },
   MonsterConfig_131424_Desc = {
     Text = "冷蛛の集群、運命の網を成す粒子。数多の蜘蛛体が凝集して成すもの――それは運命そのものである。"
   },
   MonsterConfig_131425_Desc = {
-    Text = "冷蛛の集群、運命の網を成す粒子。数多の蜘蛛体が凝集して成すもの――それは運命そのものである。"
+    Text = "冷蛛の姿を真似て歩くが、縋るべき糸は持たない。主なき従者たちは、すでに削除された未来に仕えている。"
+  },
+  MonsterConfig_131425_MonsterName = {
+    Text = "淵獄蜘蛛群"
   },
   MonsterConfig_131426_Desc = {
     Text = "冷蛛の姿を真似て歩くが、縋るべき糸は持たない。主なき従者たちは、すでに削除された未来に仕えている。"
@@ -685,13 +682,13 @@ local Text_MonsterConfig = readonly({
     Text = "淵獄蜘蛛群"
   },
   MonsterConfig_131429_Desc = {
-    Text = "冷蛛の姿を真似て歩くが、縋るべき糸は持たない。主なき従者たちは、すでに削除された未来に仕えている。"
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "淵獄蜘蛛群"
+    Text = "冷蛛の集群、運命の網を成す粒子。数多の蜘蛛体が凝集して成すもの――それは運命そのものである。"
   },
   MonsterConfig_131430_Desc = {
-    Text = "冷蛛の集群、運命の網を成す粒子。数多の蜘蛛体が凝集して成すもの――それは運命そのものである。"
+    Text = "冷蛛の姿を真似て歩くが、縋るべき糸は持たない。主なき従者たちは、すでに削除された未来に仕えている。"
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "淵獄蜘蛛群"
   },
   MonsterConfig_131431_Desc = {
     Text = "冷蛛の姿を真似て歩くが、縋るべき糸は持たない。主なき従者たちは、すでに削除された未来に仕えている。"
@@ -1643,13 +1640,13 @@ local Text_MonsterConfig = readonly({
     Text = "「遠洋の記憶」"
   },
   MonsterConfig_14091_Desc = {
-    Text = "変形者たちはこの体を選び、永遠に存在する。寄生攻撃に注意。"
+    Text = "変形者たちはこの躯を選んだ。久遠にして恒常。奴らの寄生攻撃に注意せよ。"
   },
   MonsterConfig_14091_MonsterName = {
     Text = "海中のもの"
   },
   MonsterConfig_14092_Desc = {
-    Text = "変形者たちはこの体を選び、柔軟で強靭。寄生攻撃に注意。"
+    Text = "変形者たちはこの躯を選んだ。しなやかで強靭。奴らの寄生攻撃に注意せよ。"
   },
   MonsterConfig_14092_MonsterName = {
     Text = "海中のもの"
@@ -1966,8 +1963,92 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "ハティ猟群"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "「巨大貪食蠕虫」"
+  MonsterConfig_150109_Desc = {
+    Text = "祂は願望。祂は暴食。祂は貪欲。\n祂は山。"
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "「山の蠕虫」"
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "器の融蝕怪"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "器の融蝕怪"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "植物融蝕怪B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "植物融蝕怪A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "植物融蝕怪エリート"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "植物融蝕怪ボス"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "植物融蝕怪A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "植物融蝕怪B"
+  },
+  MonsterConfig_153213_MonsterName = {
+    Text = "ネフレア"
+  },
+  MonsterConfig_153987_MonsterName = {
+    Text = "仮置きテキスト"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "仮置きテキスト"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "仮置きテキスト"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "一時的なテキスト"
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "仮置きテキスト"
   },
   MonsterConfig_20789_Desc = {
     Text = "融蝕液に蝕まれたミサゴの学生。\nその姿は悲惨だ。"
@@ -2950,9 +3031,6 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_67097_Desc = {
     Text = "彼女を描写するための言葉など必要はない。\n彼女はラモンナだ。\n彼女とのリンクを断ち切れ。"
   },
-  MonsterConfig_67097_MonsterName = {
-    Text = "「才媛剣士」"
-  },
   MonsterConfig_67100_Desc = {
     Text = "彼女は扉を越え、宇宙の盲目的な混沌の真実を目の当たりにした。愚者よ、破滅に屈服することだけが、唯一存在する未来なのだ。"
   },
@@ -3098,10 +3176,10 @@ local Text_MonsterConfig = readonly({
     Text = "行方不明の者"
   },
   MonsterConfig_72142_Desc = {
-    Text = "灰の中に誕生し、ほとんどの霊性を融蝕されて消された。"
+    Text = "灰燼の中に生まれ、融蝕によって霊性の大半を失っている。"
   },
   MonsterConfig_72142_MonsterName = {
-    Text = "灰の融蝕生物"
+    Text = "灰燼の融蝕生物"
   },
   MonsterConfig_72143_Desc = {
     Text = "歪んだ肢体が一つに絡まり合う。"
@@ -3110,10 +3188,10 @@ local Text_MonsterConfig = readonly({
     Text = "「@2シルバーコア@1一体」"
   },
   MonsterConfig_72144_Desc = {
-    Text = "灰の中に誕生し、ほとんどの霊性を融蝕されて消された。"
+    Text = "灰燼の中に生まれ、融蝕によって霊性の大半を失っている。"
   },
   MonsterConfig_72144_MonsterName = {
-    Text = "灰の融蝕生物"
+    Text = "灰燼の融蝕生物"
   },
   MonsterConfig_72145_Desc = {
     Text = "終末が近づき、残された霊性が互いに呼びあう……私の霊性と一体になって。"
@@ -3149,7 +3227,7 @@ local Text_MonsterConfig = readonly({
     Text = "穏やかな精神科医。常に品のある微笑みを浮かべている。"
   },
   MonsterConfig_73521_MonsterName = {
-    Text = "エリカは完全に自我を失ってしまった……昏き海の影響か？"
+    Text = "「催眠妖蟲」"
   },
   MonsterConfig_73523_Desc = {
     Text = "「そんなことない……私たちは精一杯生き延びようとした……」"
@@ -3176,90 +3254,84 @@ local Text_MonsterConfig = readonly({
     Text = "融蝕の鼠王"
   },
   MonsterConfig_79933_Desc = {
-    Text = "世界は燃えており、宇宙の低音を聞く者だけが救済を得られます。"
+    Text = "世界は燃えている。宇宙の唸りに耳を傾ける者だけが救われる。"
   },
   MonsterConfig_79933_MonsterName = {
-    Text = "進化を感じてください"
+    Text = "進化を感じる"
   },
   MonsterConfig_79934_Desc = {
-    Text = "融合の儀式の中で、「あなた」に属する部分と「私」に属する部分の区別がつかなくなった。"
+    Text = "融合の儀式の中で、どこが「あなた」でどこが「私」か、もう分からない。"
   },
   MonsterConfig_79934_MonsterName = {
-    Text = "一つに融合する"
+    Text = "一体となる"
   },
   MonsterConfig_79935_Desc = {
-    Text = "「@2儀式 」初期の人間。自らの限界を超え、生命進化の境界へ踏み込みつつある。"
+    Text = "「@2儀式 」初期の人類は、自らの次元を超え、生命進化の門を踏み越えようとしている。"
   },
   MonsterConfig_79935_MonsterName = {
-    Text = "最初の変異体"
+    Text = "初期変異者"
   },
   MonsterConfig_79938_Desc = {
-    Text = "それは次元を超えて、呼びかけに応じてやって来ます。"
+    Text = "それは次元を超え、呼びかけに応えて現れた。"
   },
   MonsterConfig_79938_MonsterName = {
-    Text = "「超次元@2のさなぎ」"
+    Text = "「超次元@2の蛹」"
   },
   MonsterConfig_79941_Desc = {
-    Text = "「@2儀式 」末期の人間。肉体が融解する苦痛の果てに、やがて人間の限界を超越するだろう。"
+    Text = "「@2儀式 」後期の人類。血肉が融ける苦痛の中で、それは必ず人類の限界を超える。"
   },
-  MonsterConfig_79941_MonsterName = {Text = "変質体"},
+  MonsterConfig_79941_MonsterName = {Text = "羽化者"},
   MonsterConfig_79942_Desc = {
-    Text = "「@2儀式 」末期の人間。肉体が融解する苦痛の果てに、やがて人間の限界を超越するだろう。"
+    Text = "「@2儀式 」後期の人類。血肉が融ける苦痛の中で、それは必ず人類の限界を超える。"
   },
-  MonsterConfig_79942_MonsterName = {Text = "変質体"},
+  MonsterConfig_79942_MonsterName = {Text = "羽化者"},
   MonsterConfig_79943_Desc = {
-    Text = "手下の到る所に、巣群の意志が存在します。"
+    Text = "爪牙の届くところ、集合意識はどこにでもある。"
   },
   MonsterConfig_79943_MonsterName = {
-    Text = "「@2祝福者」"
+    Text = "「@2の祝福者」"
   },
   MonsterConfig_79944_Desc = {
-    Text = "「@2儀式 」初期の人間。自らの限界を超え、生命進化の境界へ踏み込みつつある。"
+    Text = "「@2儀式 」初期の人類は、自らの次元を超え、生命進化の門を踏み越えようとしている。"
   },
   MonsterConfig_79944_MonsterName = {
-    Text = "最初の変異体"
+    Text = "初期変異者"
   },
   MonsterConfig_80576_Desc = {
-    Text = "実験体は両親がいなくても、「父親」の役割を担う人を望み続けます。たとえその人が適任でなくても。"
+    Text = "実験体に親はいない。それでも「父親」役を担う誰かを求めてしまう。たとえ彼がふわさしくなくても。"
   },
   MonsterConfig_80576_MonsterName = {
     Text = "残酷な「父親」"
   },
   MonsterConfig_80577_Desc = {
-    Text = "実験体は両親がいなくても、「母親」の役割を担う人を望み続けます。たとえその人が適任でなくても。"
+    Text = "実験体に親はいない。それでも「母親」役を担う誰かを求めてしまう。たとえ彼女がふわさしくなくても。"
   },
   MonsterConfig_80577_MonsterName = {
     Text = "沈黙の「母親」"
   },
   MonsterConfig_80795_Desc = {
-    Text = "「医者、医者！あなたは私がすでに回復していると言った、なぜ私の幻視や幻聴はまだ存在するの？」"
+    Text = "「先生、先生！全快したと言ったじゃないですか。なぜ幻視と幻聴はまだ消えないんですか？」"
   },
   MonsterConfig_80795_MonsterName = {
-    Text = "統合失調症患者"
+    Text = "精神分裂症患者"
   },
   MonsterConfig_80816_Desc = {
-    Text = "歪んだ新生の中で、それは自身を超え、最も完璧な生命形態を獲得した。"
-  },
-  MonsterConfig_80816_MonsterName = {
-    Text = "究極の美しさ"
+    Text = "歪んだ新生の中で、それは自らを超え、最も完璧な生命体を得た。"
   },
   MonsterConfig_80817_Desc = {
-    Text = "歪んだ新生の中で、それは自身を超え、最も完璧な生命形態を獲得した。"
-  },
-  MonsterConfig_80817_MonsterName = {
-    Text = "究極の美しさ"
+    Text = "歪んだ新生の中で、それは自らを超え、最も完璧な生命体を得た。"
   },
   MonsterConfig_80818_Desc = {
-    Text = "目の行くところ、巣群の意志は全てを知っている、"
+    Text = "眼のあるところ、集合意識はすべてを知る。"
   },
   MonsterConfig_80818_MonsterName = {
-    Text = "「@2保護者」"
+    Text = "「@2の庇護者」"
   },
   MonsterConfig_80819_Desc = {
-    Text = "世界は燃えており、すべてを捨てることを悟った者だけが救済を得られます。"
+    Text = "世界は燃えている。すべてを捨てる覚悟を持つ者だけが救われる。"
   },
   MonsterConfig_80819_MonsterName = {
-    Text = "進化を抱擁する"
+    Text = "進化を抱く"
   },
   MonsterConfig_80957_Desc = {
     Text = "百戦錬磨のガキ大将。\n手に持った酒瓶が敵を傷つける。"
@@ -3280,48 +3352,42 @@ local Text_MonsterConfig = readonly({
     Text = "蝋人形の@2猫"
   },
   MonsterConfig_81279_Desc = {
-    Text = "あなたの記憶から引き出された虚ろな幻影。それが現実でないことは、あなたもわかっている。"
+    Text = "あなたの記憶から抽出された虚無の幻影。真実ではないと知っている。"
   },
   MonsterConfig_81358_Desc = {
-    Text = "「@2儀式 」末期の人間。肉体が融解する苦痛の果てに、やがて人間の限界を超越するだろう。"
+    Text = "「@2儀式 」後期の人類。血肉が融ける苦痛の中で、それは必ず人類の限界を超える。"
   },
-  MonsterConfig_81358_MonsterName = {Text = "変質体"},
+  MonsterConfig_81358_MonsterName = {Text = "羽化者"},
   MonsterConfig_81359_Desc = {
-    Text = "「@2儀式 」初期の人間。自らの限界を超え、生命進化の境界へ踏み込みつつある。"
+    Text = "「@2儀式 」初期の人類は、自らの次元を超え、生命進化の門を踏み越えようとしている。"
   },
   MonsterConfig_81359_MonsterName = {
-    Text = "最初の変異体"
+    Text = "初期変異者"
   },
   MonsterConfig_81360_Desc = {
-    Text = "「@2儀式 」初期の人間。自らの限界を超え、生命進化の境界へ踏み込みつつある。"
+    Text = "「@2儀式 」初期の人類は、自らの次元を超え、生命進化の門を踏み越えようとしている。"
   },
   MonsterConfig_81360_MonsterName = {
-    Text = "最初の変異体"
+    Text = "初期変異者"
   },
   MonsterConfig_81361_Desc = {
-    Text = "歪んだ新生の中で、それは自身を超え、最も完璧な生命形態を獲得した。"
-  },
-  MonsterConfig_81361_MonsterName = {
-    Text = "究極の美しさ"
+    Text = "歪んだ新生の中で、それは自らを超え、最も完璧な生命体を得た。"
   },
   MonsterConfig_81362_Desc = {
-    Text = "歪んだ新生の中で、それは自身を超え、最も完璧な生命形態を獲得した。"
-  },
-  MonsterConfig_81362_MonsterName = {
-    Text = "究極の美しさ"
+    Text = "歪んだ新生の中で、それは自らを超え、最も完璧な生命体を得た。"
   },
   MonsterConfig_81363_Desc = {
-    Text = "「@2儀式 」末期の人間。肉体が融解する苦痛の果てに、やがて人間の限界を超越するだろう。"
+    Text = "「@2儀式 」後期の人類。血肉が融ける苦痛の中で、それは必ず人類の限界を超える。"
   },
-  MonsterConfig_81363_MonsterName = {Text = "変質体"},
+  MonsterConfig_81363_MonsterName = {Text = "羽化者"},
   MonsterConfig_81364_Desc = {
-    Text = "「@2儀式 」末期の人間。肉体が融解する苦痛の果てに、やがて人間の限界を超越するだろう。"
+    Text = "「@2儀式 」後期の人類。血肉が融ける苦痛の中で、それは必ず人類の限界を超える。"
   },
-  MonsterConfig_81364_MonsterName = {Text = "変質体"},
+  MonsterConfig_81364_MonsterName = {Text = "羽化者"},
   MonsterConfig_81366_Desc = {
-    Text = "「@2儀式 」末期の人間。肉体が融解する苦痛の果てに、やがて人間の限界を超越するだろう。"
+    Text = "「@2儀式 」後期の人類。血肉が融ける苦痛の中で、それは必ず人類の限界を超える。"
   },
-  MonsterConfig_81366_MonsterName = {Text = "変質体"},
+  MonsterConfig_81366_MonsterName = {Text = "羽化者"},
   MonsterConfig_84437_Desc = {
     Text = "計測し、計画し、旗を振る。彼女はどんな犠牲を払おうと、自らの使命を成し遂げる！"
   },

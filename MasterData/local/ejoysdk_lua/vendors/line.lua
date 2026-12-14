@@ -24,8 +24,7 @@ local function make_image_url_scheme(image_url)
 end
 
 local function can_open_line()
-  do return E.Sysinfo.can_open_url end
-  return E.Sysinfo.can_open_url, "line://"
+  return E.Sysinfo.can_open_url("line://")
 end
 
 local function share_text(param, cb)
@@ -110,8 +109,7 @@ function M.share(param, _chunk_data, cb)
 end
 
 function M.is_share_support()
-  do return end
-  return can_open_line, nil
+  return can_open_line()
 end
 
 M:is_implemented({
@@ -190,8 +188,7 @@ function M.login(_ext, cb)
 end
 
 function M.merge_info(info, pinfo)
-  do return M.merge_helper, info end
-  return M.merge_helper, info, pinfo
+  return M.merge_helper(info, pinfo)
 end
 
 function M.simple_token()

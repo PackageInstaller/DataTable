@@ -31,29 +31,18 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_130226_Introduction = {
     Text = "Uzak yıldızlar arasındaki uçsuz bucaksız boşluğu aşarak, aşk tek ebedi gerçek olarak varlığını sürdürür."
   },
-  AwakerConfig_130226_Name = {Text = "Shaye"},
+  AwakerConfig_130226_Name = {Text = "Saya"},
   AwakerConfig_130226_Painter = {
     Text = "Suggested Translation"
   },
   AwakerConfig_130226_SummonSlogan = {
     Text = "Tüm karahindiba tohumları rüzgârla savrıldığında, aşkın adına yeniden kavuşacağız."
   },
-  AwakerConfig_130226_Title = {Text = "Shaye"},
+  AwakerConfig_130226_Title = {Text = "Saya"},
   AwakerConfig_130226_VoiceActor = {
     Text = "Kawamura Midori"
   },
   AwakerConfig_130226_Weight = {Text = "?"},
-  AwakerConfig_130384_Age = {Text = "?"},
-  AwakerConfig_130384_Gender = {Text = "Kadın"},
-  AwakerConfig_130384_Gi = {Text = "?"},
-  AwakerConfig_130384_Height = {Text = "?"},
-  AwakerConfig_130384_Name = {Text = "Tsathoggua"},
-  AwakerConfig_130384_Painter = {
-    Text = "Suggested Translation"
-  },
-  AwakerConfig_130384_Title = {Text = "Tsathoggua"},
-  AwakerConfig_130384_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_130384_Weight = {Text = "?"},
   AwakerConfig_130901_Age = {Text = "13 Temmuz"},
   AwakerConfig_130901_AwakerIntroduction = {
     Text = "Arkadaşlığa susamış, neşeli bir kız. Müttefiklerinin Yücelişi’nden ilham alarak, Takip olarak eşgüdümlü saldırılar serbest bırakabilir.\nİnce bedenine korkutucu biçimde orantısız devasa topu, enerjiyi açgözlüce yutar. Zincirleri çözüldüğünde, o topun yarattığı girdap etrafındaki her şeyi anında yerle bir eder.\n\nBu Safhada Vortice, Ramona ve Ogier, 50. Seviye, 5. Beceri Seviyesi ve 3. Aydınlanma ile savaşa katılacak. Her turun Başlangıcında tüm Uyananlar 50 Aliemus kazanır, 3 kart çeker ve 3 Arithmetica elde eder.\n"
@@ -71,7 +60,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_130901_Title = {Text = "Vortice"},
   AwakerConfig_130901_VoiceActor = {
-    Text = "Natsuki Matsumoto"
+    Text = "Matsumoto Nanami"
   },
   AwakerConfig_130901_Weight = {
     Text = "Antropometri Uygulanamaz"
@@ -167,7 +156,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_141302_Title = {Text = "Pontos"},
   AwakerConfig_141302_VoiceActor = {
-    Text = "Junichi Suwabe"
+    Text = "Suwabe Junichi"
   },
   AwakerConfig_141302_Weight = {Text = "Yok"},
   AwakerConfig_143941_Age = {Text = "?"},
@@ -202,7 +191,7 @@ local Text_AwakerConfig = readonly({
     Text = "Lotan: Cetarchon"
   },
   AwakerConfig_145363_VoiceActor = {
-    Text = "Miharu Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_145363_Weight = {Text = "30 ton"},
   AwakerConfig_147397_Age = {Text = "7 Mart"},
@@ -220,8 +209,74 @@ local Text_AwakerConfig = readonly({
     Text = "Tinct: Vespera"
   },
   AwakerConfig_147397_VoiceActor = {
-    Text = "Mika Okamoto"
+    Text = "Okamoto Mika"
   },
+  AwakerConfig_148578_Age = {Text = "5 Mayıs"},
+  AwakerConfig_148578_AwakerIntroduction = {
+    Text = "·Bir zamanlar derin bir kırgınlıkla hayatını kaybetmiş bir şövalye; içinde hâlâ kontrolsüz karanlık bir çamur kaynamakta, korumaya değer bulduğu yeni şeyler için savaşmaktadır.\n·\"Karanlık Dalgalanma\" biriktiğinde verilen hasar giderek daha zorlu bir hal alır; ancak taşıdığı yük de buna paralel olarak ağırlaşır. Kritik anlarda tüm \"Karanlık Dalgalanma\", koruyuculuk gücüne dönüştürülür.\n·Bu aşamada, Yemini Bozulmuş·Ogier Seviye 50, Beceri Seviyesi 5 ve Aydınlanma 3 ile konuşlandırılacaktır. Her turun başında 3 kart çekin, 3 Arithmetica kazanın ve tüm Uyandırıcılar 20 Aliemus kazanır."
+  },
+  AwakerConfig_148578_Gender = {Text = "Erkek"},
+  AwakerConfig_148578_Height = {Text = "?"},
+  AwakerConfig_148578_Introduction = {
+    Text = "O'nun aldatıcı fısıltılarına kulak asma, çünkü seni dosdoğru cehenneme götürecek. Önündeki yol şimdi ikiye ayrılıyor: katletmek ya da korumak. Cevap kalbinde yatıyor."
+  },
+  AwakerConfig_148578_Name = {
+    Text = "Köken: Ogier"
+  },
+  AwakerConfig_148578_Painter = {
+    Text = "Suggested Translation"
+  },
+  AwakerConfig_148578_SummonSlogan = {
+    Text = "Bir kez daha şövalye, yenilmez gölgeye karşı kalkanını ve mızrağını kaldırıyor. Şan kazanacak—ya da ölüm."
+  },
+  AwakerConfig_148578_Title = {
+    Text = "Köken: Ogier"
+  },
+  AwakerConfig_148578_VoiceActor = {Text = "Otowa Rina"},
+  AwakerConfig_148578_Weight = {Text = "?"},
+  AwakerConfig_151844_Age = {Text = "22-Şub"},
+  AwakerConfig_151844_AwakerIntroduction = {
+    Text = "Müttefiklerine yardım etmek veya düşmanlarını engellemek için çeşitli etkileri olan iksirler hazırlayan tembel, bilgili bir cadı. Ancak her eylemin ardından kısa süreliğine uykuya dalar.\nSevdiklerini tehdit et ya da onlara zarar ver; genellikle kayıtsız olan bu cadı, korkunç bir gücü açığa çıkarır. Gazabıyla yüzleşen hiçbir düşman yara almadan kurtulamaz.\nBu aşamada Vivian'ı Seviye 50, Beceri Seviyesi 5, Aydınlanma 3 olarak savaşa götüreceksin. Savaşın başlangıcında 300 STR kazan. Her turda 2 ek kart çek ve 2 Arithmetica kazan."
+  },
+  AwakerConfig_151844_Gender = {Text = "Kadın"},
+  AwakerConfig_151844_Introduction = {
+    Text = "Bir cadının uykusunu asla bölme, yoksa sana karşı durdurulamaz bir öfke salar."
+  },
+  AwakerConfig_151844_Name = {Text = "Vivian"},
+  AwakerConfig_151844_Painter = {
+    Text = "Suggested Translation"
+  },
+  AwakerConfig_151844_SummonSlogan = {
+    Text = "Kimsenin sağ kalmayacağı bir felaket mi geliyor? Peki, peki... önce biraz daha uyumasına izin verelim..."
+  },
+  AwakerConfig_151844_Title = {Text = "Vivian"},
+  AwakerConfig_151844_VoiceActor = {
+    Text = "Yuduki Kazuka"
+  },
+  AwakerConfig_151844_Weight = {
+    Text = "<Italic:Şşşt...>"
+  },
+  AwakerConfig_153811_Age = {Text = "?"},
+  AwakerConfig_153811_Gender = {Text = "Erkek"},
+  AwakerConfig_153811_Gi = {Text = "?"},
+  AwakerConfig_153811_Height = {Text = "?"},
+  AwakerConfig_153811_Introduction = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  AwakerConfig_153811_Name = {
+    Text = "Tulu: Tanrı Kral"
+  },
+  AwakerConfig_153811_Painter = {
+    Text = "Suggested Translation"
+  },
+  AwakerConfig_153811_SummonSlogan = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  AwakerConfig_153811_Title = {
+    Text = "Tulu: Tanrı Kral"
+  },
+  AwakerConfig_153811_VoiceActor = {Text = "Maruna"},
+  AwakerConfig_153811_Weight = {Text = "?"},
   AwakerConfig_15560_Age = {Text = "28 Ekim"},
   AwakerConfig_15560_AwakerIntroduction = {
     Text = "Rouse ve Komut Kartları aracılığıyla hızla <RetaliateIconKeywords:Counter> biriktirebilirsin. Verilen Hasar ne kadar yüksekse, elde ettiğin <RetaliateIconKeywords:Counter> da o kadar fazla olur.\nMevcut <RetaliateIconKeywords:Counter> ne kadar yüksekse, Exalt’ın verdiği Alan Hasarı da o kadar artar. Sahnede yalnızca 1 düşman varsa, Exalt ayrıca fazladan bir kez Hasar verir.\nBu aşamada Pandia, Seviye 50, Beceri Seviyesi 5 ve 3 Aydınlanma ile savaşa katılacaktır. Düşmanlar ilk turlarında Güçlendirme kazanacaktır."
@@ -242,7 +297,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15560_Title = {Text = "Pandia"},
   AwakerConfig_15560_VoiceActor = {
-    Text = "Yuki Tachibana"
+    Text = "Tachibana Yuki"
   },
   AwakerConfig_15562_Age = {Text = "31 Ocak"},
   AwakerConfig_15562_AwakerIntroduction = {
@@ -264,7 +319,7 @@ local Text_AwakerConfig = readonly({
     Text = "Dönen puant ayakkabılarında, rüyalar ve nefret camgöbeği bir alevle dans eder."
   },
   AwakerConfig_15562_Title = {Text = "Liz"},
-  AwakerConfig_15562_VoiceActor = {Text = "Yuka Aoike"},
+  AwakerConfig_15562_VoiceActor = {Text = "Aoike Yuka"},
   AwakerConfig_15562_Weight = {Text = "?"},
   AwakerConfig_15563_Age = {
     Text = "20 Ağustos"
@@ -288,7 +343,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15563_Title = {Text = "Tulu"},
   AwakerConfig_15563_VoiceActor = {
-    Text = "Miharu Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15564_Age = {Text = "20 Mayıs"},
   AwakerConfig_15564_AwakerIntroduction = {
@@ -311,7 +366,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15564_Title = {Text = "Golyat"},
   AwakerConfig_15564_VoiceActor = {
-    Text = "Akitsugu Kinoshita"
+    Text = "Kinoshita Akitsugu"
   },
   AwakerConfig_15564_Weight = {Text = "?"},
   AwakerConfig_15565_Age = {Text = "29 Temmuz"},
@@ -357,7 +412,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15566_Title = {Text = "Celeste"},
   AwakerConfig_15566_VoiceActor = {
-    Text = "Momoko Fujisaki"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15566_Weight = {Text = "?"},
   AwakerConfig_15567_Age = {Text = "25 Aralık"},
@@ -404,7 +459,7 @@ local Text_AwakerConfig = readonly({
     Text = "Ramona: Zaman Aşınmışı"
   },
   AwakerConfig_15568_VoiceActor = {
-    Text = "Ai Yamamoto"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15569_Age = {Text = "21 Mart"},
   AwakerConfig_15569_Characteristic = {
@@ -423,7 +478,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15569_Title = {Text = "Lotan"},
   AwakerConfig_15569_VoiceActor = {
-    Text = "Miharu Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15570_Age = {Text = "11 Ocak"},
   AwakerConfig_15570_Characteristic = {
@@ -442,7 +497,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15570_Title = {Text = "Bebek"},
   AwakerConfig_15570_VoiceActor = {
-    Text = "Kayo Uotani"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15571_Age = {Text = "9 Eylül"},
   AwakerConfig_15571_AwakerIntroduction = {
@@ -464,7 +519,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15571_Title = {Text = "Karen"},
   AwakerConfig_15571_VoiceActor = {
-    Text = "Yukino Ninomiya"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15572_Age = {Text = "1 Nisan"},
   AwakerConfig_15572_AwakerIntroduction = {
@@ -485,9 +540,7 @@ local Text_AwakerConfig = readonly({
     Text = "Onun sihri ruhu çalar, ama sergilediği şey basit bir numaradan çok daha fazlasıdır."
   },
   AwakerConfig_15572_Title = {Text = "Casiah"},
-  AwakerConfig_15572_VoiceActor = {
-    Text = "Rin Shichio"
-  },
+  AwakerConfig_15572_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15573_Age = {Text = "8 Haziran"},
   AwakerConfig_15573_Characteristic = {
     Text = "Çoklu Vuruş Hasarı    Zırh Delme"
@@ -505,7 +558,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15573_Title = {Text = "Aurita"},
   AwakerConfig_15573_VoiceActor = {
-    Text = "Yukari Tamura"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15574_Age = {Text = "7 Mart"},
   AwakerConfig_15574_AwakerIntroduction = {
@@ -527,7 +580,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15574_Title = {Text = "Tinktur"},
   AwakerConfig_15574_VoiceActor = {
-    Text = "Mika Okamoto"
+    Text = "Okamoto Mika"
   },
   AwakerConfig_15575_Age = {Text = "8 Nisan"},
   AwakerConfig_15575_AwakerIntroduction = {
@@ -549,7 +602,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15575_Title = {Text = "Faros"},
   AwakerConfig_15575_VoiceActor = {
-    Text = "Momoko Fujisaki"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15575_Weight = {Text = "?"},
   AwakerConfig_15576_Age = {Text = "22 Aralık"},
@@ -576,7 +629,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15577_Age = {Text = "7 Mart"},
   AwakerConfig_15577_AwakerIntroduction = {
-    Text = "Taşkınlık takımınıza kalıcı Direnç sağlayabilir.\nDirenç tetiklendikten sonra hem SAV hem de İyileştirme güçlendirilir.\nUyanış ve Komut Kartları önemli miktarda Karşı Atak elde edebilir ve düşmanların <PowerIconKeywords:GÜÇ> değerini zayıflatarak birden fazla düşmana ve çoklu vuruşlara karşı avantaj sağlar.\nBu seviyede Faint, Seviye 50, Beceri Seviyesi 5 ve 3 Aydınlanma ile savaşa katılır. Her tur 30 <EmbryoFusionIconKeywords:Embriyo Füzyonu> ve 10 Aliemus kazanır. Düşmanlar ilk iki turda Güçlendirme alır."
+    Text = "Taşkınlık, tüm takımına kalıcı Direnç sağlayabilir. Direnç tetiklendiğinde savunma ve iyileştirme yetenekleri güçlenir.\nHem Uyanış hem de Komut Kartları ciddi miktarda Karşı Atak kazanabilir ve düşmanların <PowerIconKeywords:STR> değerini azaltarak düşman gruplarına ve çok vuruşlu saldırılara karşı sana avantaj sağlar.\nBu aşamada savaşa Seviye 50, Beceri Seviyesi 5, Aydınlanma 3 olan Faint'i getireceksin. Her tur 30 <EmbryoFusionIconKeywords:Embriyo Füzyonu> ve 10 Aliemus kazanacak. Düşmanlar ilk iki turda Güçlendirme alacak."
   },
   AwakerConfig_15577_Characteristic = {
     Text = "Direnç  Güç Çalma"
@@ -626,9 +679,7 @@ local Text_AwakerConfig = readonly({
     Text = "Hafızanın gölgeleri bile o dehşet verici laneti çağırabilir."
   },
   AwakerConfig_15579_Title = {Text = "Winkle"},
-  AwakerConfig_15579_VoiceActor = {
-    Text = "Rin Shichio"
-  },
+  AwakerConfig_15579_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15580_Age = {Text = "7 Aralık"},
   AwakerConfig_15580_AwakerIntroduction = {
     Text = "Komut Kartlarını kullanarak düşmanlara hızla <IntoxicationIconKeywords:Poison> biriktir, ardından Yüceliş ile düşmanın <IntoxicationIconKeywords:Poison> etkisini tetikleyerek muazzam Hasar ver.\n \"Gece Gelgiti\" nin Hasarı ve Zehri, Semptom kartları oynadıkça artacaktır.\nYüceliş tarafından uygulanan Zehir, her kullanımda artar.\nBu savaşta, seviye 50, Beceri Seviyesi 5 ve 3 Aydınlanma ile Nymphaea’yı getir ve Savaşın Başında 3 Semptom kartı Elde et."
@@ -648,9 +699,7 @@ local Text_AwakerConfig = readonly({
     Text = "Açmamış Nilüfer, sonunda denizin Kucaklayış’ına geri Dönüş yapar."
   },
   AwakerConfig_15580_Title = {Text = "Nymphaea"},
-  AwakerConfig_15580_VoiceActor = {
-    Text = "Ayato Shinkai"
-  },
+  AwakerConfig_15580_VoiceActor = {Text = "Shoji Ayu"},
   AwakerConfig_15581_Age = {Text = "15 Haziran"},
   AwakerConfig_15581_AwakerIntroduction = {
     Text = "HP azaldıkça güçlenen kudretli Savunma yeteneklerine sahiptir.\nNe kadar çok acı, o kadar çok delilik; umutsuz anlarda ölümcül GÜÇ serbest bırakır.\nBu görevde, Seviye 50, Beceri Seviyesi 5 ve Aydınlanma 3 olan bir Lily savaşa katılacak."
@@ -670,10 +719,10 @@ local Text_AwakerConfig = readonly({
     Text = "\"Anne... Neredesin?\""
   },
   AwakerConfig_15581_Title = {Text = "Zambak"},
-  AwakerConfig_15581_VoiceActor = {Text = "Rika Seiei"},
+  AwakerConfig_15581_VoiceActor = {Text = "Mori Erika"},
   AwakerConfig_15582_Age = {Text = "2 Temmuz"},
   AwakerConfig_15582_AwakerIntroduction = {
-    Text = "Komut Kartları, \"Ayinsel Sunu\" yu dönüştürerek kendilerini güçlendiren özgün Ritüel etkilerine sahiptir.\nYüceltme kullanmak yalnızca daha fazla \"Ayinsel Sunu\" kazandırmakla kalmaz, aynı zamanda Dokunaç Duruşların’a göre değişen etkiler de doğurur.\nÜç Uyarış yeteneği ardışık olarak işler; her biri farklı bir etki sunar ve sonunda, kudretli güçlendirme kartı \"Tanrı Diyarı Hayaleti\" nin kesintisiz edinimini sağlar.\nBu aşamada Miryam ve Aurita(Seviye 50, Beceri Seviyesi 5, Aydınlanma Seviyesi 3) konuşlandırılmıştır. Maksimum El Boyutu +2. Miryam 35 Aliemus ile başlar ve her tur 20 Aliemus kazanır."
+    Text = "Komut Kartları, <O07CardKeyWord2:\"Ayinsel Sunu\"> yu dönüştürerek kendilerini güçlendiren özgün <O07CardKeyWord:Ritüel> etkilerine sahiptir.\nYüceltme kullanmak yalnızca daha fazla <O07CardKeyWord2:\"Ayinsel Sunu\"> kazandırmakla kalmaz, aynı zamanda Dokunaç Duruşların’a göre değişen etkiler de doğurur.\nÜç Uyarış yeteneği ardışık olarak işler; her biri farklı bir etki sunar ve sonunda, kudretli güçlendirme kartı \"Tanrı Diyarı Hayaleti\" nin kesintisiz edinimini sağlar.\nBu aşamada Miryam ve Aurita(Seviye 50, Beceri Seviyesi 5, Aydınlanma Seviyesi 3) konuşlandırılmıştır. Maksimum El Boyutu +2. Miryam 35 Aliemus ile başlar ve her tur 20 Aliemus kazanır."
   },
   AwakerConfig_15582_Characteristic = {
     Text = "Dokunaç Üretimi    Aliemus Desteği"
@@ -691,7 +740,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15582_Title = {Text = "Miryam"},
   AwakerConfig_15582_VoiceActor = {
-    Text = "Hitomi Kitazaki"
+    Text = "Kitazaki Hitomi"
   },
   AwakerConfig_15583_Age = {Text = "14 Şubat"},
   AwakerConfig_15583_AwakerIntroduction = {
@@ -713,7 +762,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15583_Title = {Text = "Horla"},
   AwakerConfig_15583_VoiceActor = {
-    Text = "Yuki Tachibana"
+    Text = "Tachibana Yuki"
   },
   AwakerConfig_15584_Age = {Text = "9 Şubat"},
   AwakerConfig_15584_AwakerIntroduction = {
@@ -735,7 +784,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15584_Title = {Text = "Sorel"},
   AwakerConfig_15584_VoiceActor = {
-    Text = "Yukari Tamura"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15585_Age = {Text = "5 Mayıs"},
   AwakerConfig_15585_Characteristic = {
@@ -756,12 +805,10 @@ local Text_AwakerConfig = readonly({
     Text = "\"Artık kimsenin incinmesine izin vermeyeceğim.\""
   },
   AwakerConfig_15585_Title = {Text = "Ogier"},
-  AwakerConfig_15585_VoiceActor = {
-    Text = "Kanade Otonari"
-  },
+  AwakerConfig_15585_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15586_Age = {Text = "2 Kasım"},
   AwakerConfig_15586_AwakerIntroduction = {
-    Text = "Wanda güçlü Sayaç yeteneklerine ve Sıçrama’yı tetikleyen benzersiz etkilere sahiptir.\nKart oynayarak “Düş Yemi” biriktir, ardından yeteneklerini güçlendirmek için onu esnek biçimde tüket. Sayaç biriktirerek düşmanları zayıflat ve hasarı artır.\nBu aşamada “Wanda” (Seviye 50, Yetenek Seviyesi 5, Aydınlanma Seviyesi 3) konuşlandırılacak."
+    Text = "Wanda güçlü <RetaliateIconKeywords:Karşı Saldırı> yeteneklerine ve Sıçrama’yı tetikleyen benzersiz etkilere sahiptir.\nKart oynayarak “Düş Yemi” biriktir, ardından yeteneklerini güçlendirmek için onu esnek biçimde tüket. <RetaliateIconKeywords:Karşı Saldırı> biriktirerek düşmanları zayıflat ve hasarı artır.\nBu aşamada “Wanda” (Seviye 50, Yetenek Seviyesi 5, Aydınlanma Seviyesi 3) konuşlandırılacak."
   },
   AwakerConfig_15586_Characteristic = {
     Text = "Yüksek Karşı Saldırı, Sıçrama Tetikleme"
@@ -779,7 +826,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15586_Title = {Text = "Wanda"},
   AwakerConfig_15586_VoiceActor = {
-    Text = "Mariko Honda"
+    Text = "Honda Mariko"
   },
   AwakerConfig_15587_Age = {Text = "25 Aralık"},
   AwakerConfig_15587_AwakerIntroduction = {
@@ -823,7 +870,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15588_Title = {Text = "Alva"},
   AwakerConfig_15588_VoiceActor = {
-    Text = "Yukino Ninomiya"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15589_Age = {Text = "22 Aralık"},
   AwakerConfig_15589_AwakerIntroduction = {
@@ -871,7 +918,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15590_Title = {Text = "Nergis"},
   AwakerConfig_15590_VoiceActor = {
-    Text = "Ami Koshimizu"
+    Text = "Koshimizu Ami"
   },
   AwakerConfig_15591_Age = {Text = "27 Haziran"},
   AwakerConfig_15591_Characteristic = {
@@ -890,7 +937,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15591_Title = {Text = "Aigis"},
   AwakerConfig_15591_VoiceActor = {
-    Text = "Ayano Yamamoto"
+    Text = "Yamamoto Ayano"
   },
   AwakerConfig_15592_Age = {Text = "31 Ekim"},
   AwakerConfig_15592_AwakerIntroduction = {
@@ -911,9 +958,7 @@ local Text_AwakerConfig = readonly({
     Text = "Yalnızca yumuşaklık ve güzellik değil, keskinlik ve saldırganlık da sanatın bir parçasıdır."
   },
   AwakerConfig_15592_Title = {Text = "Sanga"},
-  AwakerConfig_15592_VoiceActor = {
-    Text = "Kanade Otonari"
-  },
+  AwakerConfig_15592_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15593_Age = {Text = "1 Ocak"},
   AwakerConfig_15593_AwakerIntroduction = {
     Text = "\"Fareler Toplanma\" Arithmetica harcayarak <DerivativeCardKeywords_12:\"Sürü Darbesi\"> üretir. Ne kadar çok Arithmetica harcanırsa, isabet sayısı o kadar artar; böylece Arithmetica biriktirerek yüksek Hasar vermek mümkün olur.\n\"Yakala şunları! Kahverengi!\"yi her oynadığında, hem \"Yakala şunları! Kahverengi!\" hem de <DerivativeCardKeywords_12:\"Sürü Darbesi\"> daha fazla Hasar verir.\nYüceltme ve Uyandırma, Jenkin'in Krit. Oranını ve Krit. Hasarını artırarak Hasar çıktısını daha da güçlendirebilir.\nBu aşamada, beceri seviyesi 5 ve Aydınlanma 3 olan seviye 50 bir Jenkin getir; her tur 1 <DerivativeCardKeywords_4:\"Sezgi\"> alırken, düşman ilk turda güçlendirilir."
@@ -954,7 +999,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15594_Title = {Text = "Caecus"},
   AwakerConfig_15594_VoiceActor = {
-    Text = "Keigo Hoshino"
+    Text = "Hoshino Keigo"
   },
   AwakerConfig_15595_Age = {Text = "12 Aralık"},
   AwakerConfig_15595_Characteristic = {
@@ -973,11 +1018,11 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15595_Title = {Text = "Ramona"},
   AwakerConfig_15595_VoiceActor = {
-    Text = "Ai Yamamoto"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15596_Age = {Text = "19 Nisan"},
   AwakerConfig_15596_AwakerIntroduction = {
-    Text = "Thais, Kart kopyalama konusunda benzersiz bir yeteneğe sahiptir ve kopyalanan bu Kartlar azaltılmış Arithmetica Maliyeti ile gelir.\nUyandırma gerçekleştiğinde Saflığın Varisi kazan. Caro karakterlerinin Yüceltmesi tarafından tüketildiğinde, Yutma etkisini iki kez tetikler. Çete’yi Serbest Bırakırken \"Embriyo\" yu Saflığın Varisi’ne dönüştür.\nBu aşamada, Uyanışçı \"Thais\" ve \"Ramona\" yı(Seviye 50, Yetenek Seviyesi 5, Aydınlanma Seviyesi 3) Minik Dilek Çetesi ile birlikte konuşlandıracaksın."
+    Text = "Thais, Kart kopyalama (<DerivativeCardKeywords_10:Saflık Çocuğu> ve <DerivativeCardKeywords_2:Saf Kalp> dahil) konusunda benzersiz bir yeteneğe sahiptir ve kopyalanan bu Kartlar azaltılmış Arithmetica Maliyeti ile gelir.\nUyandırma gerçekleştiğinde Saflığın Varisi kazan. Caro karakterlerinin Yüceltmesi tarafından tüketildiğinde, Yutma etkisini iki kez tetikler. Çete’yi Serbest Bırakırken \"Embriyo\" yu Saflığın Varisi’ne dönüştür.\nBu aşamada, Uyanışçı \"Thais\" ve \"Ramona\" yı(Seviye 50, Yetenek Seviyesi 5, Aydınlanma Seviyesi 3) Minik Dilek Çetesi ile birlikte konuşlandıracaksın."
   },
   AwakerConfig_15596_Characteristic = {
     Text = "Kart Kopyalama Aliemus Tedariki"
@@ -995,7 +1040,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15596_Title = {Text = "Thais"},
   AwakerConfig_15596_VoiceActor = {
-    Text = "Ai Yamamoto"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15597_Age = {Text = "28 Haziran"},
   AwakerConfig_15597_AwakerIntroduction = {
@@ -1038,7 +1083,9 @@ local Text_AwakerConfig = readonly({
     Text = "Düşmanlarını ezmek için hiçbir fırsatı kaçırmaz."
   },
   AwakerConfig_15598_Title = {Text = "Uvhash"},
-  AwakerConfig_15598_VoiceActor = {Text = "Morita Eon"},
+  AwakerConfig_15598_VoiceActor = {
+    Text = "Morita Kaito"
+  },
   AwakerConfig_15599_Age = {Text = "30 Mayıs"},
   AwakerConfig_15599_AwakerIntroduction = {
     Text = "Komut Kartlarından, HP’den ve hatta düşman Hasarından benzersiz Kızıl Ocak birikimi.\nOcak iyileşmesini esnek biçimde kayda değer Kalkanlara ya da Hasara dönüştürebilir.\nBu görevde, seviye 50, beceri seviyesi 5 ve Aydınlanma 3 olan bir Salvador katılacak; %50 Kritik Oranıyla başlayacak, her tur 20 Aliemus kazanacak, ancak düşmanlar ilk iki turda 150 Geçici GÜÇ elde edecek."
@@ -1082,7 +1129,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15600_Title = {Text = "Agrippa"},
   AwakerConfig_15600_VoiceActor = {
-    Text = "Asuna Ishikawa"
+    Text = "Ishikawa Anna"
   },
   AwakerConfig_15601_Age = {Text = "19 Temmuz"},
   AwakerConfig_15601_AwakerIntroduction = {
@@ -1131,7 +1178,7 @@ local Text_AwakerConfig = readonly({
     Text = "Doll: Cehennem"
   },
   AwakerConfig_15602_VoiceActor = {
-    Text = "Kayo Uotani"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15603_Age = {Text = "29 Eylül"},
   AwakerConfig_15603_Characteristic = {
@@ -1150,7 +1197,7 @@ local Text_AwakerConfig = readonly({
     Text = "Mythag’daki en geniş kütüphane bir binada değil, onun zihninde yer alır."
   },
   AwakerConfig_15603_Title = {Text = "Erica"},
-  AwakerConfig_15603_VoiceActor = {Text = "Miura Koki"},
+  AwakerConfig_15603_VoiceActor = {Text = "Miura Saki"},
   AwakerConfig_15604_Age = {Text = "6 Haziran"},
   AwakerConfig_15604_AwakerIntroduction = {
     Text = "Ryker'in Yücelişi ve Yetenekleri rastgele sonuçlar verir; talihin ne kadar iyiyse, ödüllerin de o kadar büyük olur.\nUyanış, \"Kaosun Mirası\" için Yükseltme verir ya da Yükseltme seçimine izin verir.\nBu aşamada Ryker ve Lotan Seviye 50, Yetenek Seviyesi 5, Aydınlanma Seviyesi 3 olarak sahaya çıkar. Ryker başlangıçta %25 Kritik Oranı artışı, tüm \"Kaosun Mirası\" Yadigârları ve fazladan bir Deste Kartı setine sahiptir. Düşman, ilk turda Geçici Güçlendirme alır."
@@ -1195,7 +1242,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_54116_Title = {Text = "Tawil"},
   AwakerConfig_54116_VoiceActor = {
-    Text = "Ai Yamamoto"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_54116_Weight = {Text = "???"},
   AwakerConfig_54117_Age = {Text = "21 Eylül"},
@@ -1215,17 +1262,17 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_54117_Title = {Text = "Hameln"},
   AwakerConfig_54117_VoiceActor = {
-    Text = "Nomiyasu Kazama"
+    Text = "Nomiya Kazunori"
   },
   AwakerConfig_77911_Age = {Text = "?"},
   AwakerConfig_77911_Gender = {Text = "Kadın"},
   AwakerConfig_77911_Gi = {Text = "?"},
   AwakerConfig_77911_Height = {Text = "?"},
-  AwakerConfig_77911_Name = {Text = "Akbaba"},
+  AwakerConfig_77911_Name = {Text = "Vulture"},
   AwakerConfig_77911_Painter = {
     Text = "Suggested Translation"
   },
-  AwakerConfig_77911_Title = {Text = "Akbaba"},
+  AwakerConfig_77911_Title = {Text = "Vulture"},
   AwakerConfig_77911_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77911_Weight = {Text = "?"},
   AwakerConfig_77913_Age = {
@@ -1247,7 +1294,7 @@ local Text_AwakerConfig = readonly({
     Text = "O hiç batmayan güneştir ve ışığı herkese yalnızca eşit bir ölüm getirir."
   },
   AwakerConfig_77913_Title = {Text = "Kathigu-Ra"},
-  AwakerConfig_77913_VoiceActor = {Text = "Yuko Toba"},
+  AwakerConfig_77913_VoiceActor = {Text = "Toba Yuko"},
   AwakerConfig_77914_Age = {Text = "?"},
   AwakerConfig_77914_Gender = {Text = "Kadın"},
   AwakerConfig_77914_Gi = {Text = "?"},
@@ -1280,7 +1327,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77917_Title = {Text = "Pollux"},
   AwakerConfig_77917_VoiceActor = {
-    Text = "Mitsuaki Aizawa"
+    Text = "Aizawa Mitsuaki"
   },
   AwakerConfig_77918_Age = {Text = "24-Mayıs"},
   AwakerConfig_77918_AwakerIntroduction = {
@@ -1299,7 +1346,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77918_Title = {Text = "Arachne"},
   AwakerConfig_77918_VoiceActor = {
-    Text = "Ōnishi Saori"
+    Text = "Onishi Saori"
   },
   AwakerConfig_77921_Age = {Text = "27-Apr"},
   AwakerConfig_77921_AwakerIntroduction = {
@@ -1357,7 +1404,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77923_Title = {Text = "Castor"},
   AwakerConfig_77923_VoiceActor = {
-    Text = "Shinya Kato"
+    Text = "Kato Shinya"
   },
   AwakerConfig_77924_Age = {Text = "?"},
   AwakerConfig_77924_Gender = {Text = "Kadın"},
@@ -1427,28 +1474,13 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77928_Gender = {Text = "Kadın"},
   AwakerConfig_77928_Gi = {Text = "?"},
   AwakerConfig_77928_Height = {Text = "?"},
-  AwakerConfig_77928_Name = {Text = "Aforgomon"},
+  AwakerConfig_77928_Name = {Text = "Yafagomon"},
   AwakerConfig_77928_Painter = {
     Text = "Suggested Translation"
   },
-  AwakerConfig_77928_Title = {Text = "Aforgomon"},
+  AwakerConfig_77928_Title = {Text = "Yafagomon"},
   AwakerConfig_77928_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77928_Weight = {Text = "?"},
-  AwakerConfig_78754_Age = {Text = "?"},
-  AwakerConfig_78754_Gender = {Text = "Kadın"},
-  AwakerConfig_78754_Gi = {Text = "?"},
-  AwakerConfig_78754_Height = {Text = "?"},
-  AwakerConfig_78754_Name = {
-    Text = "Tulu: Tanrı Kral"
-  },
-  AwakerConfig_78754_Painter = {
-    Text = "Suggested Translation"
-  },
-  AwakerConfig_78754_Title = {
-    Text = "Tulu: Tanrı Kral"
-  },
-  AwakerConfig_78754_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_78754_Weight = {Text = "?"},
   AwakerConfig_78840_Age = {Text = "?"},
   AwakerConfig_78840_Characteristic = {
     Text = "Kart Ara    Çok Vuruşlu Hasar"
@@ -1466,7 +1498,7 @@ local Text_AwakerConfig = readonly({
     Text = "Mythag Okul Kedisi"
   },
   AwakerConfig_78840_VoiceActor = {
-    Text = "Ai Yamamoto"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78840_Weight = {Text = "?"},
   AwakerConfig_78841_Age = {Text = "?"},
@@ -1486,7 +1518,7 @@ local Text_AwakerConfig = readonly({
     Text = "Mythag Okul Kedisi"
   },
   AwakerConfig_78841_VoiceActor = {
-    Text = "Ai Yamamoto"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78841_Weight = {Text = "?"},
   AwakerConfig_94450_Age = {Text = "28 Kasım"},
@@ -1510,26 +1542,6 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_94450_VoiceActor = {
     Text = "Hasegawa Ikumi"
   },
-  AwakerConfig_94451_Age = {Text = "5 Mayıs"},
-  AwakerConfig_94451_AwakerIntroduction = {
-    Text = "·Bir zamanlar derin bir kırgınlıkla hayatını kaybetmiş bir şövalye; içinde hâlâ kontrolsüz karanlık bir çamur kaynamakta, korumaya değer bulduğu yeni şeyler için savaşmaktadır.\n·\"Karanlık Dalgalanma\" biriktiğinde verilen hasar giderek daha zorlu bir hal alır; ancak taşıdığı yük de buna paralel olarak ağırlaşır. Kritik anlarda tüm \"Karanlık Dalgalanma\", koruyuculuk gücüne dönüştürülür.\n·Bu aşamada, Yemini Bozulmuş·Ogier Seviye 50, Beceri Seviyesi 5 ve Aydınlanma 3 ile konuşlandırılacaktır. Her turun başında 3 kart çekin, 3 Arithmetica kazanın ve tüm Uyandırıcılar 20 Aliemus kazanır."
-  },
-  AwakerConfig_94451_Gender = {Text = "Erkek"},
-  AwakerConfig_94451_Height = {Text = "?"},
-  AwakerConfig_94451_Introduction = {
-    Text = "Bir zamanlar her şeyini yitirmiş bir şövalye — tüm günahlarını omuzlayarak koruyuculuk yeminini yeniden etmiştir."
-  },
-  AwakerConfig_94451_Name = {
-    Text = "Köken: Ogier"
-  },
-  AwakerConfig_94451_Painter = {
-    Text = "Suggested Translation"
-  },
-  AwakerConfig_94451_Title = {
-    Text = "Köken: Ogier"
-  },
-  AwakerConfig_94451_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_94451_Weight = {Text = "?"},
   AwakerConfig_95786_Age = {Text = "20 Kasım"},
   AwakerConfig_95786_AwakerIntroduction = {
     Text = "Acı içindeki ruhlara yazgılı sonu getiren zarif bir lezzet düşkünü.\nÖlülerin kalıntılarını oburca bir hazla tadarken, özlerini Can yenilenmesine dönüştürür ve yıkıcı hasar salar!\nBu aşamada, Seviye 50, Beceri Seviyesi 5, Aydınlanma 3 bir Doresain ile savaşa gireceksiniz. Bu savaşta Doresain'in saldırıları garanti Kritik Vuruş olacaktır.\n\n"
@@ -1549,7 +1561,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_95786_Title = {Text = "Doresain"},
   AwakerConfig_95786_VoiceActor = {
-    Text = "Takehito Koyasu"
+    Text = "Koyasu Takehito"
   },
   AwakerConfig_95786_Weight = {Text = "137 kg"}
 })

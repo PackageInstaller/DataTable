@@ -74,8 +74,7 @@ end
 function MapRoleManager:IsMoving()
   local moveMgr = self:GetComponent(MapMoveManager)
   if moveMgr then
-    do return moveMgr.IsMoving end
-    return moveMgr.IsMoving, moveMgr
+    return moveMgr:IsMoving()
   end
   return false
 end

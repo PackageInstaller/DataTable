@@ -67,7 +67,7 @@ local Text_PanelText = readonly({
   PanelText_RedPoint_New_Text_C_New_Content = {Text = "New"},
   PanelText_Simple_List_Panel_Text_Content = {Text = "닫기"},
   PanelText_Text_C_Activate_Text_C_Activate_Content = {
-    Text = "깨어남 재료"
+    Text = "각성 재료"
   },
   PanelText_UI_Address_Panel_Main_Text_C_NoTask1_Content = {
     Text = "연락처 선택"
@@ -95,7 +95,7 @@ local Text_PanelText = readonly({
     Text = "재료 교환"
   },
   PanelText_UI_Alchemy_Panel_Main_Text_C_Recast_Content = {
-    Text = "비밀 계약 재인쇄"
+    Text = "비밀계약 재각인"
   },
   PanelText_UI_Alchemy_Panel_Main_Text_C_ResolveItem_Content = {
     Text = "재료 분해"
@@ -103,9 +103,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Alchemy_Panel_Main_Text_C_ResolveWeapon_Content = {
     Text = "명륜 분해"
   },
-  PanelText_UI_Alchemy_Panel_Main_Text_Title_Content = {
-    Text = "연금실타래"
-  },
+  PanelText_UI_Alchemy_Panel_Main_Text_Title_Content = {Text = "연금실"},
   PanelText_UI_Alchemy_Popup_Break_Down_Placeholder_Content = {
     Text = "터치하고 정답 입력하기"
   },
@@ -252,6 +250,8 @@ local Text_PanelText = readonly({
   PanelText_UI_Alchemy_Popup_Suit_Item1_Text_C_Not_Content = {Text = "없음"},
   PanelText_UI_Announcement_Item_Title_Text_New_Info_Content = {Text = "New"},
   PanelText_UI_Awaker_Button_Addition_Text_C_Tips_Content = {Text = "보너스"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {Text = "선택"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Using_Content = {Text = "사용 중"},
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {Text = "속성"},
   PanelText_UI_Awaker_Item_Info_Text_C_Attributes_Title_Content = {Text = "Attributes"},
   PanelText_UI_Awaker_Item_Info_Text_C_Configuration_Content = {
@@ -278,7 +278,7 @@ local Text_PanelText = readonly({
     Text = "계령이 최대 등급입니다"
   },
   PanelText_UI_Awaker_Item_List_3_Text_C_Got_Content = {
-    Text = "깨어남 완료됨"
+    Text = "각성 완료됨"
   },
   PanelText_UI_Awaker_Item_List_Text_C_Already_Content = {Text = "보유 중"},
   PanelText_UI_Awaker_Item_List_Text_C_Disable_Content = {
@@ -393,6 +393,9 @@ local Text_PanelText = readonly({
     Text = "활성화됨"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {Text = "속성"},
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "카드 외관"
+  },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
     Text = "최대 레벨에 도달했습니다"
   },
@@ -400,7 +403,7 @@ local Text_PanelText = readonly({
     Text = "현재 표시"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Insufficient_Content = {
-    Text = "깨어남체 승격 등급 부족"
+    Text = "각성체 승격 등급 부족"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Maniac_Content = {
     Text = "광기 폭발"
@@ -488,6 +491,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {
     Text = "업그레이드"
   },
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "추천 속성"
+  },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "비밀계약 상세 정보"
   },
@@ -498,6 +504,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Voice_Text_C_Battle_Select_Content = {Text = "전투"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Normal_Content = {Text = "일상"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Select_Content = {Text = "일상"},
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "오디오 다운로드"
+  },
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Normal_Content = {
     Text = "페이즈 체스"
   },
@@ -557,7 +566,7 @@ local Text_PanelText = readonly({
     Text = "최대 중첩 등급에 도달했습니다"
   },
   PanelText_UI_Awaker_Item_Weapon_Strengthen2_Text_C_BackTraceTip_Content = {
-    Text = "「계령 초기화」 진행 후, 더 이상 「블랙풀 반환」 을 실타래행할 수 없습니다."
+    Text = "「계령 초기화」 진행 후, 더 이상 「블랙풀 반환」 을 실행할 수 없습니다."
   },
   PanelText_UI_Awaker_Item_Weapon_Strengthen2_Text_C_Title_Content = {
     Text = "명륜 상세 정보"
@@ -604,7 +613,7 @@ local Text_PanelText = readonly({
     Text = "본원 형태"
   },
   PanelText_UI_Awaker_Panel_Trinket_BindDetail_Text_C_Null_Content = {
-    Text = "현재 부위에는 사용할 수 있는 미스터리가 없습니다"
+    Text = "해당 부위 장착 가능한 비밀계약 없음"
   },
   PanelText_UI_Awaker_Panel_Trinket_BindDetail_Text_C_Strengthen_Content = {Text = "강화"},
   PanelText_UI_Awaker_Panel_Trinket_BindDetail_Text_C_Title_Content = {
@@ -624,7 +633,7 @@ local Text_PanelText = readonly({
     Text = "좌측에서 명륜을 선택해 주세요."
   },
   PanelText_UI_Awaker_Panel_Weapon_Main_Text_Unlock_Content = {
-    Text = "깨어남체 승격을 통해\n두 번째 명륜 해금"
+    Text = "각성체 승격을 통해\n두 번째 명륜 해금"
   },
   PanelText_UI_Awaker_Popup_Attribute_Detail_Text_C_Title_Content = {
     Text = "속성 상세"
@@ -640,23 +649,26 @@ local Text_PanelText = readonly({
     Text = "대상 선택"
   },
   PanelText_UI_Awaker_Popup_Backtrace_Tip_Text_C_Toggle_1_Content = {
-    Text = "상시 깨어남체"
+    Text = "상시 각성체"
   },
   PanelText_UI_Awaker_Popup_Backtrace_Tip_Text_C_Toggle_2_Content = {
-    Text = "특수 깨어남체"
+    Text = "특수 각성체"
   },
   PanelText_UI_Awaker_Popup_Backtrace_Tip_Text_C_Toggle_3_Content = {Text = "명륜"},
   PanelText_UI_Awaker_Popup_Backtrace_Tip_Text_Time_Content = {
     Text = "다른 곳을 둘러보세요"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "다른 각성체가 장착 중이거나 편성/방안/조력자에 존재하는 비밀 계약은 자동으로 해제됩니다"
+    Text = "편성, 비밀계약 방안 또는 조력자에 장착된 비밀계약은 결속 시 자동으로 해제됩니다."
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "아래 비밀 계약을 결속하시겠습니까?"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "결속 확인"
+  },
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "카드 외관"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {Text = "필요"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Cancel_Name_Content = {Text = "취소"},
@@ -883,7 +895,7 @@ local Text_PanelText = readonly({
     Text = "비밀 계약 선택"
   },
   PanelText_UI_Awaker_Popup_Trinket_Replace_Text_C_None_Content = {
-    Text = "해당 부위에 장착할 수 있는 비밀 계약이 없습니다"
+    Text = "해당 부위 장착 가능한 비밀계약 없음"
   },
   PanelText_UI_Awaker_Popup_Trinket_Replace_Text_C_Notselected_Content = {
     Text = "장착할 비밀 계약 선택"
@@ -942,7 +954,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Special_Skill_Main_Text_C_Tips_Content = {Text = "개요"},
   PanelText_UI_Awaker_Special_Skill_Main_Text_C_Title_Content = {
-    Text = "깨어남체 특성"
+    Text = "각성체 특성"
   },
   PanelText_UI_Awaker_Special_Skill_Main_Text_C_Type_Content = {Text = "타입"},
   PanelText_UI_Awaker_Weapon_Enhance_Success_Text_C_Succeed_Content = {
@@ -956,14 +968,14 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Bag_Helicopter_Tips_Text_C_Attribute_Content = {Text = "속성"},
   PanelText_UI_Bag_Helicopter_Tips_Text_C_Choose_Content = {
-    Text = "· 깨어남체 선택"
+    Text = "· 각성체 선택"
   },
   PanelText_UI_Bag_Helicopter_Tips_Text_C_Helicopter_Content = {
     Text = "· 증폭 미리보기"
   },
   PanelText_UI_Bag_Helicopter_Tips_Text_C_Skill_Content = {Text = "스킬"},
   PanelText_UI_Bag_Helicopter_Tips_Text_C_Title_Content = {
-    Text = "깨어남체 강화"
+    Text = "각성체 강화"
   },
   PanelText_UI_Bag_Item_Appearance_Text_C_Got_Content = {Text = "획득"},
   PanelText_UI_Bag_Item_Detail_Optimized_Text_C_AavtarName_Content = {
@@ -1006,7 +1018,7 @@ local Text_PanelText = readonly({
     Text = "계령이 최대 등급입니다"
   },
   PanelText_UI_Bag_Obtain_Awaken_Tips_Text_C_Title_Content = {
-    Text = "깨어남체 파편 선택"
+    Text = "각성체 파편 선택"
   },
   PanelText_UI_Bag_Obtain_Awaken_Tips_Text_C_Yes_Content = {Text = "보유 중"},
   PanelText_UI_Bag_Obtain_Awaken_Tips_Text_Cancel_Name_Content = {
@@ -1061,7 +1073,7 @@ local Text_PanelText = readonly({
     Text = "외관 미리보기"
   },
   PanelText_UI_Battle_Item_CounterAwaker_Text_C_CounterAwaker_Content = {
-    Text = "특공 깨어남체"
+    Text = "특공 각성체"
   },
   PanelText_UI_Battle_Panel_CardStack_Text_C_Disabled_CN_Content = {Text = "확인"},
   PanelText_UI_Battle_Panel_CardStack_Text_C_Display_Content = {
@@ -1119,7 +1131,7 @@ local Text_PanelText = readonly({
     Text = "클릭하여 계속"
   },
   PanelText_UI_Battle_Popup_Fail_Text_C_Victory_Content = {
-    Text = "전투 실타래패"
+    Text = "전투 실패"
   },
   PanelText_UI_Battle_Popup_Furnace_Text_C_Name_1_Content = {Text = "취소"},
   PanelText_UI_Battle_Popup_Furnace_Text_C_Name_2_Content = {Text = "확인"},
@@ -1144,7 +1156,7 @@ local Text_PanelText = readonly({
     Text = "명령 선택"
   },
   PanelText_UI_Battle_Popup_KeyTokenAwaken_Txt_C_AwakenTitle_Content = {
-    Text = "은열쇠 깨어남"
+    Text = "은열쇠 각성"
   },
   PanelText_UI_Battle_Popup_KeyTokenAwaken_Txt_C_NewChaosTitle_Content = {
     Text = "복합 은열쇠"
@@ -1170,13 +1182,13 @@ local Text_PanelText = readonly({
   PanelText_UI_Battle_Popup_Record_Tip_New_Text_C_AffixInfo_Content = {
     Text = "키워드 설명"
   },
-  PanelText_UI_Battle_Popup_Record_Tip_New_Text_C_Arousal_Content = {Text = "깨어남"},
+  PanelText_UI_Battle_Popup_Record_Tip_New_Text_C_Arousal_Content = {Text = "각성"},
   PanelText_UI_Battle_Popup_Record_Tip_New_Text_C_Deepen_Tag_Content = {
     Text = "인격 심화"
   },
   PanelText_UI_Battle_Popup_Record_Tip_New_Text_C_Destiny_Content = {Text = "명륜"},
   PanelText_UI_Battle_Popup_Record_Tip_New_Text_C_Gnosisi_Content = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   PanelText_UI_Battle_Popup_Record_Tip_New_Text_C_Maniac_Content = {
     Text = "광기 수치"
@@ -1192,7 +1204,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Battle_Popup_Record_Tip_New_Text_C_Talent_Content = {Text = "특성"},
   PanelText_UI_Battle_Popup_Record_Tip_Text_C_Title_Awakening_Content = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   PanelText_UI_Battle_Popup_Record_Tip_Text_C_Title_Trinket_Content = {
     Text = "비밀 계약"
@@ -1201,7 +1213,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Battle_Popup_Round_Enemy_Text_C_Our_Content = {Text = "적군 턴"},
   PanelText_UI_Battle_Popup_Round_Mine_Text_C_Our_Content = {Text = "아군 턴"},
   PanelText_UI_Battle_Popup_SelectAwaker_Text_C_Title_Content = {
-    Text = "깨어남체 선택"
+    Text = "각성체 선택"
   },
   PanelText_UI_Battle_Popup_Settle_Text_C_Succeed_Content = {
     Text = "전투 승리"
@@ -1250,6 +1262,22 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Screening_Content = {
     Text = "오늘은 그만 보기"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {Text = "어려움"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content = {Text = "보통"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {
+    Text = "일괄 수령"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "업적 보상"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {Text = "어려움"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content = {Text = "보통"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {
+    Text = "일괄 수령"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "누적 보상"
   },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Bright_Content = {Text = "각인"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Content = {Text = "각인"},
@@ -1301,7 +1329,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
     Text = "보상 미리보기"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {Text = "어려움"},
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {Text = "기록"},
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content = {Text = "보통"},
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {
     Text = "일괄 수령"
   },
@@ -1316,7 +1346,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Remember_Content = {
     Text = "꿈의 회상"
   },
-  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "쉬움"},
+  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "보통"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {Text = "미달성"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_Lost_Content = {Text = "미달성"},
   PanelText_UI_Chapter_Item_Chapter_Big_Text_C_Expect_Content = {
@@ -1331,7 +1361,10 @@ local Text_PanelText = readonly({
     Text = "기대해주세요"
   },
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
-    Text = "레벨 진행도"
+    Text = "일반 진행도"
+  },
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {
+    Text = "어려움 진행도"
   },
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Free_Unlock_Content = {
     Text = "기간 한정 무료 개방"
@@ -1454,10 +1487,10 @@ local Text_PanelText = readonly({
     Text = "번식 광란 미개방"
   },
   PanelText_UI_Chapter_Vindicate_View_Text_C_StoryDesc_Content = {
-    Text = "「욕망의 파도」의 영향이 계속되면서, 깨어남체들이 신비한 힘에 휘말려 「번식 광란」 상태에 빠졌습니다... 수호자 분들은 주의하시기 바랍니다!"
+    Text = "「욕망의 파도」의 영향이 계속되면서, 각성체들이 신비한 힘에 휘말려 「번식 광란」 상태에 빠졌습니다... 수호자 분들은 주의하시기 바랍니다!"
   },
   PanelText_UI_Chapter_Vindicate_View_Text_C_Tip_Content = {
-    Text = "「욕망의 파도」이벤트 기간 동안, 동조율에 관계없이 「현실타래의 시작점」1개를 사용하여 각 이벤트를 해금할 수 있습니다!"
+    Text = "「욕망의 파도」이벤트 기간 동안, 동조율에 관계없이 「현실의 시작점」1개를 사용하여 각 이벤트를 해금할 수 있습니다!"
   },
   PanelText_UI_Chapter_Vindicate_View_Text_C_Title_Content = {
     Text = "파티 초대"
@@ -1480,7 +1513,7 @@ local Text_PanelText = readonly({
     Text = "수집 진행도"
   },
   PanelText_UI_Collection_Item_Music_Alone_Text_C_Normal_Content = {
-    Text = "배경 음악으로 설정"
+    Text = "BGM으로 설정"
   },
   PanelText_UI_Collection_Item_Music_Alone_Text_C_Title_Content = {Text = "전시관"},
   PanelText_UI_Collection_Item_Music_Text_C_Label_Content = {Text = "축음기"},
@@ -1538,16 +1571,16 @@ local Text_PanelText = readonly({
   PanelText_UI_Collection_Panel_Relic_Text_Title_Content = {Text = "전시관"},
   PanelText_UI_Collection_Panel_SetMainBg_Text_C_Cancel_Content = {Text = "취소"},
   PanelText_UI_Collection_Panel_SetMainBg_Text_C_Display_Content = {
-    Text = "깨어남체 표시"
+    Text = "각성체 표시"
   },
   PanelText_UI_Collection_Panel_SetMainBg_Text_C_DownLoadCG_Content = {
     Text = "원본 이미지 다운로드"
   },
   PanelText_UI_Collection_Panel_SetMainBg_Text_C_HideAwaker_Content = {
-    Text = "해당 이미지를 배경으로 사용할 시, 방문 깨어남체의 일러스트가 숨겨집니다."
+    Text = "해당 이미지를 배경으로 사용할 시, 방문 각성체의 일러스트가 숨겨집니다."
   },
   PanelText_UI_Collection_Panel_SetMainBg_Text_C_Hide_Content = {
-    Text = "깨어남체 숨기기"
+    Text = "각성체 숨기기"
   },
   PanelText_UI_Collection_Panel_SetMainBg_Text_C_High_Content = {
     Text = "현재 기숙사 배경"
@@ -1568,7 +1601,7 @@ local Text_PanelText = readonly({
     Text = "수집 진행도"
   },
   PanelText_UI_Common_Awaker_Favor_Text_C_Sync_Content = {
-    Text = "깨어남체 동조율 상승"
+    Text = "각성체 동조율 상승"
   },
   PanelText_UI_Common_Btn_Receive_Small_Text_C_Name_Content = {Text = "수령"},
   PanelText_UI_Common_Btn_Share_Text_C_Across_Content = {
@@ -1635,6 +1668,14 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "아이템 사용 확인"
   },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Cancel_Content = {Text = "종료"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {Text = "확인"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "리소스 다운로드"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "리소스 다운로드"
+  },
   PanelText_UI_Common_Popup_Tip_01_Text_C_Screening_Content = {
     Text = "오늘 다시 표시하지 않음"
   },
@@ -1682,8 +1723,15 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
     Text = "위아래로 슬라이드하여 더 많은 보상을 확인하세요"
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "능력 소개"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {Text = "각성"},
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {
     Text = "평가하러 가기"
+  },
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "계정 연동"
   },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "특별 감사"
@@ -1701,7 +1749,7 @@ local Text_PanelText = readonly({
     Text = "감사한 마음을 담아"
   },
   PanelText_UI_Community_ThanksLetter_Text_Prefix_Content = {
-    Text = "당신은 날카로운 감각과 게임에 대한 열정을 바탕으로 경직된 기계 번역 텍스트를 생생한 언어로 변환했습니다. 바로 이 이타적인 열정 덕분에 전세계의 비밀 지키는 사람들은 원작 그대로의\"잊혀진 전야\"를 즐길 수 있게 되었습니다.\n       미사그 대학교는 다음의 비밀 지키는 분들에게 진심으로 감사의 말씀을 전합니다:"
+    Text = "여러분은 날카로운 언어적 센스와 게임에 대한 열정으로써 경직된 기계 번역 문장들을 생생한 언어들로 재탄생 시켰습니다. 바로 그 이타적인 열정 덕분에 전 세계의 모든 수호자들이 원작 그대로의 《Morimens》를 즐길 수 있게 되었습니다.\n\t미사그 대학은 아래 수호자 분들께 진심으로 감사의 인사를 전합니다."
   },
   PanelText_UI_Community_ThanksLetter_Text_Suffix_Content = {
     Text = "은열쇠가 우리를 인도하길."
@@ -1889,7 +1937,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Panel_Daily_Out_Text_C_High_Content = {Text = "신기록!"},
   PanelText_UI_Dungeons_Panel_Daily_Out_Text_C_Remind_Content = {
-    Text = "깨어남체 능력을 향상시킨 후 다시 도전해 보세요!"
+    Text = "각성체 능력을 향상시킨 후 다시 도전해 보세요!"
   },
   PanelText_UI_Dungeons_Panel_Daily_Out_Text_C_Score_Content = {Text = "총 평점"},
   PanelText_UI_Dungeons_Panel_Daily_Out_Text_C_Synthesis_Content = {
@@ -1943,7 +1991,7 @@ local Text_PanelText = readonly({
     Text = "전투 통계"
   },
   PanelText_UI_Dungeons_Panel_Out_Text_C_Sync_Content = {
-    Text = "깨어남체 동조율 상승"
+    Text = "각성체 동조율 상승"
   },
   PanelText_UI_Dungeons_Panel_Out_Text_C_Synthesis_Content = {
     Text = "(총 평점은 다음 항목의 합계 x3입니다)"
@@ -2032,7 +2080,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Panel_Try_Text_C_Undone_Content = {Text = "미완료"},
   PanelText_UI_Dungeons_Panel_Try_Text_C_Wake_Content = {
-    Text = "깨어남 화면으로 이동"
+    Text = "각성 화면으로 이동"
   },
   PanelText_UI_Dungeons_Panel_WeekBOSS_Optimized_Text_C_ActivityAchievement_Content = {
     Text = "업적 보상"
@@ -2049,6 +2097,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "미션 보상"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {
+    Text = "팔로우 랭킹"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {
+    Text = "팔로우 랭킹"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Info_Content = {
     Text = "수호자 정보"
   },
@@ -2061,6 +2115,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Rank_Content = {Text = "랭킹"},
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {
     Text = "기록 재생"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "시즌 랭킹"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "시즌 랭킹"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {
     Text = "특훈 점수"
@@ -2086,7 +2146,7 @@ local Text_PanelText = readonly({
     Text = "전투 통계"
   },
   PanelText_UI_Dungeons_Popup_Clearance_Text_C_FilterAwaker_Content = {
-    Text = "깨어남체 선택"
+    Text = "각성체 선택"
   },
   PanelText_UI_Dungeons_Popup_Clearance_Text_C_No_Records_Content = {
     Text = "조사 기록 없음"
@@ -2104,6 +2164,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {
     Text = "랭킹 범위"
   },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {
+    Text = "팔로우 랭킹"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {
+    Text = "팔로우 랭킹"
+  },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "현재 보상"
   },
@@ -2111,7 +2177,7 @@ local Text_PanelText = readonly({
     Text = "기록 없음"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_FilterAwaker_Content = {
-    Text = "깨어남체 선택"
+    Text = "각성체 선택"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Grade_Content = {
     Text = "조사 칭호"
@@ -2170,6 +2236,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {
     Text = "랭킹 범위"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {
+    Text = "팔로우 랭킹"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {
+    Text = "팔로우 랭킹"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
     Text = "조사 칭호"
@@ -2262,6 +2334,10 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "스테이지 성급 달성"
   },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "챕터 총 성급 달성"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {Text = "미달성"},
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {Text = "미달성"},
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Title_Content = {
     Text = "챕터 총 성급 달성"
@@ -2344,7 +2420,7 @@ local Text_PanelText = readonly({
     Text = "보상 미리보기"
   },
   PanelText_UI_Dungeous_Panel_Difficulty_Optimized_Text_StrongAwakers_Content = {
-    Text = "깨어남체 보정"
+    Text = "각성체 보정"
   },
   PanelText_UI_Dungeous_Panel_Difficulty_Text_C_Creation_Content = {
     Text = "스테이지 유물"
@@ -2363,7 +2439,7 @@ local Text_PanelText = readonly({
     Text = "초기 유물"
   },
   PanelText_UI_Dungeous_Panel_Melt_Erosion_Optimized_Text_C_Hint_Content = {
-    Text = "* 융재금지구역에서 사용된 깨어남체 및 명륜은 다른 구역에서 사용할 수 없습니다."
+    Text = "* 융재금지구역에서 사용된 각성체 및 명륜은 다른 구역에서 사용할 수 없습니다."
   },
   PanelText_UI_Dungeous_Panel_Melt_Erosion_Optimized_Text_C_Rank_Content = {Text = "랭킹"},
   PanelText_UI_Dungeous_Panel_Melt_Erosion_Optimized_Text_C_Title_Content = {
@@ -2376,7 +2452,7 @@ local Text_PanelText = readonly({
     Text = "특훈 보상"
   },
   PanelText_UI_Dungeous_Panel_Melt_Erosion_Text_C_Hint_Content = {
-    Text = "* 클리어 후, 사용된 깨어남체, 명륜 및 은열쇠는 다른 융재금지구역에서 사용할 수 없습니다."
+    Text = "* 클리어 후, 사용된 각성체, 명륜 및 은열쇠는 다른 융재금지구역에서 사용할 수 없습니다."
   },
   PanelText_UI_Dungeous_Panel_Melt_Erosion_Text_C_Title_Content = {
     Text = "융재금지구역"
@@ -2441,7 +2517,7 @@ local Text_PanelText = readonly({
     Text = "난이도 선택"
   },
   PanelText_UI_Dungeous_Panel_RailWay_Text_C_Experience_Content = {
-    Text = "우등실타래 규격"
+    Text = "우등실 규격"
   },
   PanelText_UI_Dungeous_Panel_RailWay_Text_C_Hard_Content = {Text = "어려움"},
   PanelText_UI_Dungeous_Panel_RailWay_Text_C_Madness_Content = {Text = "광란"},
@@ -2535,7 +2611,7 @@ local Text_PanelText = readonly({
     Text = "좌측을 클릭허여 선택"
   },
   PanelText_UI_Dungeous_Popup_Awaker_List_Text_C_Hint_Content = {
-    Text = "* 같은 깨어남체는 하나의 SSR 명륜만 장비할 수 있습니다"
+    Text = "* 같은 각성체는 하나의 SSR 명륜만 장비할 수 있습니다"
   },
   PanelText_UI_Dungeous_Popup_Awaker_List_Text_C_Title_Content = {
     Text = "명륜 선택"
@@ -2737,7 +2813,7 @@ local Text_PanelText = readonly({
     Text = "누적 속도:"
   },
   PanelText_UI_Event_Activity_OriMurphy_Text_None_Content = {
-    Text = "물자 없음"
+    Text = "물자 부족"
   },
   PanelText_UI_Event_Activity_Pollux_Text_None_Content = {
     Text = "물자 없음"
@@ -2750,7 +2826,7 @@ local Text_PanelText = readonly({
     Text = "모두 교환"
   },
   PanelText_UI_Event_Activity_RewardResult_Text_C_Close_Content = {
-    Text = "빈 공간을 클릭하여 돌아가기"
+    Text = "빈 공간을 터치해 돌아가기"
   },
   PanelText_UI_Event_Activity_RewardResult_Text_C_CoreReward_Content = {
     Text = "특수 씨앗"
@@ -2792,7 +2868,7 @@ local Text_PanelText = readonly({
     Text = "한여름의 축제"
   },
   PanelText_UI_Event_Activity_SummonBenefits_Text_C_Summon_Content = {
-    Text = "무료 깨어남"
+    Text = "무료 각성"
   },
   PanelText_UI_Event_Activity_Thing_Item_Text_C_Sold_Out_Content = {
     Text = "매진되었습니다"
@@ -2818,7 +2894,7 @@ local Text_PanelText = readonly({
     Text = "물자 부족"
   },
   PanelText_UI_Event_Activity_XiaomaoGift_Text_C_Receive_Content = {
-    Text = "남은 깨어남 횟수:"
+    Text = "남은 각성 횟수:"
   },
   PanelText_UI_Event_Challenge_Item_Text_C_Finish_Content = {
     Text = "최근 클리어"
@@ -2851,7 +2927,7 @@ local Text_PanelText = readonly({
     Text = "기억 인코딩"
   },
   PanelText_UI_Event_Panel_ChallengeDifficulty_Text_C_Awaker_Content = {
-    Text = "체험 깨어남체"
+    Text = "체험 각성체"
   },
   PanelText_UI_Event_Panel_ChallengeDifficulty_Text_C_FristCreation_Content = {
     Text = "초기 유물"
@@ -2908,7 +2984,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Event_Task_Item_Text_C_Not_Content = {Text = "미달성"},
   PanelText_UI_Event_Task_Item_Text_C_Receive_Content = {Text = "수령"},
   PanelText_UI_Event_WeaponOptional_Text_C_Receive_Content = {
-    Text = "남은 깨어남 횟수:"
+    Text = "남은 각성 횟수:"
   },
   PanelText_UI_Events_2ndAnnivWB_StageGroup_Text_C_Introduction_Content = {
     Text = "오라! 광기, 살육, 고통을 음표 삼아, 별들 사이에서 빛나는 진혼곡을 연주하자. \n그 우둔한 혼돈의 절대적 존재는, 지금도 미래에도 깨어나서는 안 된다."
@@ -3164,7 +3240,7 @@ local Text_PanelText = readonly({
     Text = "이벤트 설명"
   },
   PanelText_UI_Events_Panel_ActivityPassport_Text_PayTip_Content = {
-    Text = "표시된 가격은 참고용입니다. 결제 시에는 현재의 실타래제 환율이 적용된 가격으로 적용됩니다."
+    Text = "표시된 가격은 참고용입니다. 결제 시에는 현재의 실제 환율이 적용된 가격으로 적용됩니다."
   },
   PanelText_UI_Events_Panel_Arachne_StageGroup_Text_C_Introduction_Content = {
     Text = "조명이 켜진다. 박수가 잦아든다. 관객들이 기대하고 있다.\n무대에 오를 시간이다, 나의 사랑하는 아이들아. 올라가라, 공연하라, 너희의 폐부를 찢어 보여라, 너희의 가장 깊은 비밀을 팔아라. 너희의 가장 처참한 상처로, 사람들을 즐겁게 할 디저트를 만들어라. 무대 위에서 오직 너만을 위해 밝혀진 그 빛을 탐욕스럽게 즐겨라, 장막이 너와 관객을 함께 묻어버릴 때까지.\n이것은 너희에게 운명 지어진 무대다, 올라서라! 두려워하지 마라, 무대 공포는 필요 없다."
@@ -3274,7 +3350,7 @@ local Text_PanelText = readonly({
     Text = "보상 미리보기"
   },
   PanelText_UI_Events_Panel_Caraboo_StageGroup_Text_C_Introduction_Content = {
-    Text = "♪~~🎵~~♪~~🎵~~♪~~🎵~~\n설산 아래에서, 모든 안내자는 그것을 기억하고, 모든 아이들은 여전히 그것을 노래한다. 그녀는 우뚝 선 설산의 의지가 육체가 된 것이며, 자비로운 여신 우모파티이다. 그녀의 신력은 인간계에 흩어져 있고, 그녀의 보물은 찾을 수 없다. 그것들은 손에 닿을 듯 가깝고, 흔적도 없이 사라진다. 무엇인가를 포기하라. 무엇인가를 붙잡아라. 여신의 참된 모습에 불성실타래한 자는 죽은 설산과 함께, 영원히 설산에 묻힐 것이다."
+    Text = "♪~~♫~~♪~~♫~~♪~~♫~~\n설산 아래에서, 모든 가이드는 그것을 기억하고, 모든 아이들은 여전히 그것을 노래한다. 그녀는 우뚝 선 설산의 의지가 육체가 된 것이며, 자비로운 여신 우모파티이다. 그녀의 신력은 인간계에 흩어져 있고, 그녀의 보물은 찾을 수 없다. 그것들은 손에 닿을 듯 가깝고, 흔적도 없이 사라진다. 무엇인가를 포기하라. 무엇인가를 붙잡아라. 여신의 참된 모습에 불성실한 자는 무너진 설산과 함께, 영원히 설산에 묻힐 것이다."
   },
   PanelText_UI_Events_Panel_Caraboo_StageGroup_Text_C_Resonance_Content = {Text = "공명"},
   PanelText_UI_Events_Panel_Caraboo_StageGroup_Text_C_Title_Content = {
@@ -3379,7 +3455,7 @@ local Text_PanelText = readonly({
     Text = "업적 보상"
   },
   PanelText_UI_Events_Panel_Clementine_Text_C_Shop_Content = {
-    Text = "신경 치료실타래"
+    Text = "신경 치료실"
   },
   PanelText_UI_Events_Panel_Clementine_Text_C_Topic_Content = {
     Text = "기억 속에 파묻혀"
@@ -3498,6 +3574,34 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "이벤트 설명"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = "가장 순결한 자만이 그 전설의 금잔을 찾아낼 수 있다고들 한다.\n\n그리하여 마법사는 몸을 암흑 속에 감추고는 그림자 너머로 속삭임을 보냈다.\n\n양 떼 속으로 뛰어들어 싸워라, 풍차 거인의 눈을 찔러라! 돌진하라, 돌진하라!\n\n이것은 결말을 알 수 없는 여정이며, 모든 절망과 무의미에서부터 비롯된 것이다. 피와 불과 울부짖음이 등 뒤에서 퍼져 나가, 저 먼 곳까지 닿을 것이다."
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {Text = "공명"},
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "성배를 찾는 여정"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "플레이 방법 시간 제한 오픈"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "성배를 찾는 여정"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "기간 한정 무료 개방"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "의식 잠수"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "업적 보상"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "떠돌이 상인의 배낭"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "영광이 바래진다면"
   },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = "천둥과도 같은 울림이, 그의 지휘봉 끝을 스치며 울려 퍼진다.\n길고 긴 꿈 속에 잠기어, 파멸의 마지막 장까지 나아간다."
@@ -3646,7 +3750,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_Lake_City_Text_C_illustrate_Content = {Text = "규칙"},
   PanelText_UI_Events_Panel_Lily_StageGroup_Text_C_Introduction_Content = {
-    Text = "돌이 맡기는 미션는 언제나 쉽지 않다. \n언제나 모두에게 \"재밌게 놀아\" 라고 당부했지만, 처음으로 깨어남체들을 데리고 나가는 수호자가 떨지 않을 수 있을까?\n그래도, \"재밌게 놀아\"야 한다는 건 꼭 기억하자."
+    Text = "돌이 맡기는 미션는 언제나 쉽지 않다. \n언제나 모두에게 \"재밌게 놀아\" 라고 당부했지만, 처음으로 각성체들을 데리고 나가는 수호자가 떨지 않을 수 있을까?\n그래도, \"재밌게 놀아\"야 한다는 건 꼭 기억하자."
   },
   PanelText_UI_Events_Panel_Lily_StageGroup_Text_C_Resonance_Content = {Text = "공명"},
   PanelText_UI_Events_Panel_Lily_StageGroup_Text_C_Title_Content = {
@@ -3714,7 +3818,7 @@ local Text_PanelText = readonly({
     Text = "각본의 수수께끼"
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Desc_Content = {
-    Text = "돌이 맡기는 미션은 언제나 쉽지 않다. \n언제나 모두에게 \"재밌게 놀아\" 라고 당부했지만, 처음으로 깨어남체들을 데리고 나가는 수호자가 떨지 않을 수 있을까?\n그래도, \"재밌게 놀아\"야 한다는 건 꼭 기억하자."
+    Text = "돌이 맡기는 미션은 언제나 쉽지 않다. \n언제나 모두에게 \"재밌게 놀아\" 라고 당부했지만, 처음으로 각성체들을 데리고 나가는 수호자가 떨지 않을 수 있을까?\n그래도, \"재밌게 놀아\"야 한다는 건 꼭 기억하자."
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Own_Content = {
     Text = "현재 보유 중"
@@ -3898,7 +4002,7 @@ local Text_PanelText = readonly({
     Text = "신국의 부상"
   },
   PanelText_UI_Events_Panel_OriDoll_StageGroup_Text_C_Introduction_Content = {
-    Text = "그녀는 세계의 끝에 서 있는 거대한 문을 바라보며, 한 치의 주저함 없이 발을 내디뎠다.\n찰칵—손잡이를 비틀고, 문 너머를 간절히 들여다본다.\n그러나 그 너머에는 공허만이 존재했다. 그녀는 허공을 디디고, 끝없는 허무 속으로 떨어졌다.\n쉽게 주어지는 선물에는 언제나 치명적인 대가가 따른다는 사실타래을, 그녀는 이미 알았어야 했다."
+    Text = "그녀는 세계의 끝에 서 있는 거대한 문을 바라보며, 한 치의 주저함 없이 발을 내디뎠다.\n찰칵—손잡이를 비틀고, 문 너머를 간절히 들여다본다.\n그러나 그 너머에는 공허만이 존재했다. 그녀는 허공을 디디고, 끝없는 허무 속으로 떨어졌다.\n쉽게 주어지는 선물에는 언제나 치명적인 대가가 따른다는 사실을, 그녀는 이미 알았어야 했다."
   },
   PanelText_UI_Events_Panel_OriDoll_StageGroup_Text_C_Resonance_Content = {Text = "공명"},
   PanelText_UI_Events_Panel_OriDoll_StageGroup_Text_C_Title_Content = {
@@ -4007,7 +4111,7 @@ local Text_PanelText = readonly({
     Text = "업적 보상"
   },
   PanelText_UI_Events_Panel_OriMurphy_Text_C_Shop_Content = {
-    Text = "신어머니의 침실타래"
+    Text = "신어머니의 침실"
   },
   PanelText_UI_Events_Panel_OriMurphy_Text_C_Topic_Content = {
     Text = "신의 탄생제"
@@ -4051,7 +4155,7 @@ local Text_PanelText = readonly({
     Text = "남은 보상"
   },
   PanelText_UI_Events_Panel_Pickman_StageGroup_Text_C_Introduction_Content = {
-    Text = "이성와 크래시 사이, 기교활한 그림이 서서히 펼쳐진다.\n네가 경멸하는 환각은 화려한 색채를 그려내고,\n네가 두려워하는 통제 상실타래은 충성의 형태를 구성한다.\n여기서, 광란은 예술의 본능이며, 세계의 근원이고,\n유일하게 거짓말하지 않는 진실타래이다."
+    Text = "이성와 크래시 사이, 기교활한 그림이 서서히 펼쳐진다.\n네가 경멸하는 환각은 화려한 색채를 그려내고,\n네가 두려워하는 통제 상실은 충성의 형태를 구성한다.\n여기서, 광란은 예술의 본능이며, 세계의 근원이고,\n유일하게 거짓말하지 않는 진실이다."
   },
   PanelText_UI_Events_Panel_Pickman_StageGroup_Text_C_Resonance_Content = {Text = "공명"},
   PanelText_UI_Events_Panel_Pickman_StageGroup_Text_C_Title_Content = {
@@ -4273,17 +4377,17 @@ local Text_PanelText = readonly({
     Text = "탐정의 수첩: 복각"
   },
   PanelText_UI_Events_Panel_Saya_StageGroup_Text_C_Introduction_Content = {
-    Text = "과학, 중요하지 않다.\n윤리, 중요하지 않다.\n도덕, 중요하지 않다.\n생명, 죽음, 희망, 절망…… 마지막의 마지막, 지하실타래의 노트 위에 두 가지 필체로 같은 추론이 남겨졌다.\n그들은 「보거라, 사랑이야말로 영원하고 유일한 명제다.」라 말했다 전해진다."
+    Text = "과학, 중요하지 않다.\n윤리, 중요하지 않다.\n도덕, 중요하지 않다.\n생명, 죽음, 희망, 절망…… 마지막의 마지막, 지하실의 노트 위에 두 가지 필체로 같은 추론이 남겨졌다.\n그들은 「보거라, 사랑이야말로 영원하고 유일한 명제다.」라 말했다 전해진다."
   },
   PanelText_UI_Events_Panel_Saya_StageGroup_Text_C_Resonance_Content = {Text = "공명"},
   PanelText_UI_Events_Panel_Saya_StageGroup_Text_C_Title_Content = {
-    Text = "암실타래 수기"
+    Text = "암실 수기"
   },
   PanelText_UI_Events_Panel_Saya_Text_C_ChallengeTip_Content = {
     Text = "한정 기간 개방"
   },
   PanelText_UI_Events_Panel_Saya_Text_C_Challenge_Content = {
-    Text = "암실타래 수기"
+    Text = "암실 수기"
   },
   PanelText_UI_Events_Panel_Saya_Text_C_RecordTip_Content = {
     Text = "기간 한정 무료 개방"
@@ -4344,7 +4448,7 @@ local Text_PanelText = readonly({
     Text = "스테이지 보상"
   },
   PanelText_UI_Events_Panel_Spur_Text_C_Title_Content = {
-    Text = "깨어남체 체험을 완료하여 보상을 획득할 수 있습니다"
+    Text = "각성체 체험을 완료하여 보상을 획득할 수 있습니다"
   },
   PanelText_UI_Events_Panel_StElmosFire_StageGroup_Text_C_Introduction_Content = {
     Text = "오래된 육분의로 별들의 각을 재고, 고대의 해도는 예정된 항로를 그리며, 낡은 나침반은 나아갈 방향을 정한다.\n 깊고 차가운 어둠 속에서도, 평범한 구리와 쇠로 앞길을 밝히는 탐험가들이 있다.\n모든 길잡이들이, 결코 길을 잃지 않기를."
@@ -4564,7 +4668,7 @@ local Text_PanelText = readonly({
     Text = "욕망의 파도"
   },
   PanelText_UI_Events_Panel_Try_Text_C_Fail_Content = {Text = "미완료"},
-  PanelText_UI_Events_Panel_Try_Text_C_Summon_Content = {Text = "깨어남"},
+  PanelText_UI_Events_Panel_Try_Text_C_Summon_Content = {Text = "각성"},
   PanelText_UI_Events_Panel_Tulu_StageGroup_Text_C_Introduction_Content = {
     Text = "기도, 제물, 희생—인간의 헌신은 그에게 있어 단지 시끄러운 소동일 뿐이다.\n그러나 이런 소동도 가끔 흔적을 남기니, 신왕의 눈 속에… 혹은 그의 마음 속에."
   },
@@ -4647,6 +4751,32 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "다중 치유: 복각"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = "자리에 앉으세요, 친애하는 벗들이여, 혈월이 부르고 있습니다.\n고요한 살육을, 소리 없는 멸망을 부르고 있습니다."
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {Text = "공명"},
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {
+    Text = "암흑 달빛 속 가려진 살인의 밤"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "플레이 방법 시간 제한 오픈"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {
+    Text = "암흑 달빛 속 가려진 살인의 밤"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "기간 한정 무료 개방"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "의식 잠수"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "업적 보상"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {Text = "가마솥"},
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "아무도 살아남지 못한 밤"
   },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = "이사라우, 호수 위의 도시는 완다의 고향이라 전해진다.\n이번에는 꿈의 문을 지나, 종탑이 가득한 고대의 땅으로 향하게 된다……"
@@ -4757,11 +4887,11 @@ local Text_PanelText = readonly({
     Text = "선택 가능한 모든 명륜을 확인"
   },
   PanelText_UI_Events_Popup_GiftBag_Text_C_Slogan_Content = {
-    Text = "24시간 한정!\n상시 깨어남체 하나를 선택!"
+    Text = "24시간 한정!\n상시 각성체 하나를 선택!"
   },
   PanelText_UI_Events_Popup_GiftBag_Text_C_SpecialTime_Content = {Text = "남음"},
   PanelText_UI_Events_Popup_GiftBag_Text_PayTip_Content = {
-    Text = "표시된 가격은 참고용입니다. 결제 시에는 현재의 실타래제 환율이 적용된 가격으로 적용됩니다."
+    Text = "표시된 가격은 참고용입니다. 결제 시에는 현재의 실제 환율이 적용된 가격으로 적용됩니다."
   },
   PanelText_UI_Events_Popup_Optional_Text_C_Name_1_Content = {
     Text = "상세 정보 보기"
@@ -4771,7 +4901,7 @@ local Text_PanelText = readonly({
     Text = "명륜 선택"
   },
   PanelText_UI_Events_Popup_WorldBossRank_Text_C_AssistAwaker_Content = {
-    Text = "조력 깨어남체"
+    Text = "조력 각성체"
   },
   PanelText_UI_Events_Popup_WorldBossRank_Text_C_AssistCount_Content = {
     Text = "조력 횟수"
@@ -4824,8 +4954,9 @@ local Text_PanelText = readonly({
     Text = "별들의 진혼곡"
   },
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
-    Text = "깨어남체 설명"
+    Text = "각성체 설명"
   },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {Text = "남은"},
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "소재 충족 완료"
   },
@@ -4835,36 +4966,96 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_GuideNote_Item_Material_Text_C_Sweep_Content = {Text = "재현"},
   PanelText_UI_GuideNote_Item_Task_Text_C_Recieve_Content = {Text = "수령"},
-  PanelText_UI_GuideNote_Item_Trinket_Text_C_Goto_Content = {Text = "전향"},
+  PanelText_UI_GuideNote_Item_Trinket_Text_C_Goto_Content = {
+    Text = "바로 가기"
+  },
   PanelText_UI_GuideNote_Item_Trinket_Text_C_Source_Content = {
     Text = "출처 얻기"
   },
   PanelText_UI_GuideNote_Item_Trinket_Text_C_Sweep_Content = {Text = "재현"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Change_Content = {Text = "교체"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Choose_Content = {
-    Text = "클릭하여 깨어남체 선택"
+    Text = "클릭하여 각성체 선택"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content = {
+    Text = "공통 재료"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {
     Text = "상세 정보"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "교체 불가"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {Text = "특성"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "소재 충족 완료"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "레벨 재료"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {Text = "레벨"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content = {
+    Text = "강화 재료"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_More_Content = {
     Text = "추가 강화"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "추천 없음"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
-    Text = "깨어남체 1명 선택"
+    Text = "각성체 1명 선택"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "다른 각성체를 바꿔서 확인할 수 있습니다"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "다른 각성체를 바꿔서 확인할 수 있습니다"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "추천 편성"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "추천 비밀계약"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {
+    Text = "추천 명륜"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {
+    Text = "육성 개요"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content = {
+    Text = "스킬 재료"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Skill_Content = {Text = "스킬"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Talent_Content = {Text = "특성"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Time_Content = {
     Text = "다른 곳을 둘러보세요"
   },
-  PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {Text = "전향"},
-  PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_DailyChallenge_Content = {Text = "전향"},
-  PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Pvp_Content = {Text = "전향"},
-  PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_RailyWay_Content = {Text = "전향"},
-  PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_RotationMode_Content = {Text = "전향"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "밀계 결합"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "추천 비밀계약"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {
+    Text = "추천 명륜"
+  },
+  PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {
+    Text = "바로 가기"
+  },
+  PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_DailyChallenge_Content = {
+    Text = "바로 가기"
+  },
+  PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Pvp_Content = {
+    Text = "바로 가기"
+  },
+  PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_RailyWay_Content = {
+    Text = "바로 가기"
+  },
+  PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_RotationMode_Content = {
+    Text = "바로 가기"
+  },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Rank_Abyss_Content = {Text = "랭킹"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Reward_Abyss_Content = {
     Text = "남은 보상"
@@ -4891,19 +5082,44 @@ local Text_PanelText = readonly({
     Text = "융재금지구역"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_DailyChallenge_Content = {
-    Text = "환상 잠수"
+    Text = "환몽 심잠"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_Pvp_Content = {
-    Text = "위상 대국 - 사전 편성 모드"
+    Text = "페이즈 체스 - 사전 편성 모드"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RailyWay_Content = {
     Text = "질주하는 환희 특급 열차"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
-    Text = "위상 대국 - 로테이션 모드"
+    Text = "페이즈 체스 - 순차 선택 모드"
   },
-  PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {Text = "전향"},
-  PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {Text = "전향"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content = {Text = "전부"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {Text = "한정"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {Text = "상시"},
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "일일 훈련"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {
+    Text = "일괄 수령"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "주간 시련"
+  },
+  PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {
+    Text = "바로 가기"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {
+    Text = "보관 완료"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "미완료 콘텐츠 잔여 보상"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {
+    Text = "조사 활동"
+  },
+  PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {
+    Text = "바로 가기"
+  },
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_ItemsPreview_Content = {
     Text = "잔여 자원 미리보기"
   },
@@ -5119,13 +5335,13 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Main_Favor_Tip_Text_C_Name_Content = {Text = "동조율"},
   PanelText_UI_Main_Helicopter_Tips_Text_C_Awaken_Content = {
-    Text = "깨어남 일자"
+    Text = "각성 일자"
   },
   PanelText_UI_Main_Helicopter_Tips_Text_C_Favor_Content = {
     Text = "현재 동조율"
   },
   PanelText_UI_Main_Helicopter_Tips_Text_C_Tip_Content = {
-    Text = "깨어남체를 초대하면 일정 시간마다 동조율을 획득할 수 있습니다."
+    Text = "각성체를 초대하면 일정 시간마다 동조율을 획득할 수 있습니다."
   },
   PanelText_UI_Main_Helicopter_Tips_Text_C_Title_Content = {
     Text = "방문자 교체"
@@ -5141,15 +5357,13 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Main_Item_ActiveTasks_Text_C_Receive_Content = {Text = "수령"},
   PanelText_UI_Main_Panel_1_Text_Abyss_Content = {
-    Text = "융재금지구역"
+    Text = "융재금지\n구역"
   },
   PanelText_UI_Main_Panel_1_Text_C_Acclaim_Content = {
     Text = "게임 평가하기"
   },
   PanelText_UI_Main_Panel_1_Text_C_Activity_Content = {Text = "이벤트"},
-  PanelText_UI_Main_Panel_1_Text_C_Awaker_Content = {
-    Text = "깨어남체"
-  },
+  PanelText_UI_Main_Panel_1_Text_C_Awaker_Content = {Text = "각성체"},
   PanelText_UI_Main_Panel_1_Text_C_Bag_Content = {Text = "물자"},
   PanelText_UI_Main_Panel_1_Text_C_Close_1_Content = {Text = "폐쇄 중"},
   PanelText_UI_Main_Panel_1_Text_C_Close_Content = {Text = "폐쇄 중"},
@@ -5164,12 +5378,12 @@ local Text_PanelText = readonly({
     Text = "막간 훈련"
   },
   PanelText_UI_Main_Panel_1_Text_C_DungeonNote_Content = {
-    Text = "비경 교실타래"
+    Text = "비경 교실"
   },
   PanelText_UI_Main_Panel_1_Text_C_Formation_Content = {Text = "편성"},
   PanelText_UI_Main_Panel_1_Text_C_Full_Content = {Text = "완료"},
   PanelText_UI_Main_Panel_1_Text_C_GamePassport_Content = {
-    Text = "비밀수호 기행"
+    Text = "비밀수호\n기행"
   },
   PanelText_UI_Main_Panel_1_Text_C_Lesson_Content = {
     Text = "과제 기록"
@@ -5182,8 +5396,8 @@ local Text_PanelText = readonly({
   PanelText_UI_Main_Panel_1_Text_C_Recall_Content = {
     Text = "기억의 회랑"
   },
-  PanelText_UI_Main_Panel_1_Text_C_Recruit_Content = {Text = "깨어남"},
-  PanelText_UI_Main_Panel_1_Text_C_Recruit_Nor_Content = {Text = "깨어남"},
+  PanelText_UI_Main_Panel_1_Text_C_Recruit_Content = {Text = "각성"},
+  PanelText_UI_Main_Panel_1_Text_C_Recruit_Nor_Content = {Text = "각성"},
   PanelText_UI_Main_Panel_1_Text_C_Store_Content = {Text = "상점"},
   PanelText_UI_Main_Panel_1_Text_C_Welfare_Content = {
     Text = "다양한 기간 한정 보상을 획득하세요!"
@@ -5267,7 +5481,10 @@ local Text_PanelText = readonly({
   PanelText_UI_PVP_Item_RotationTeamInfo_Text_C_Attack_Content = {Text = "선공"},
   PanelText_UI_PVP_Item_RotationTeamInfo_Text_C_Defend_Content = {Text = "후공"},
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
-    Text = "클릭하여 깨어남체 위치 변경"
+    Text = "클릭하여 각성체 위치 변경"
+  },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "관전 종료"
   },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_My_Content = {
     Text = "준비 완료!"
@@ -5276,6 +5493,9 @@ local Text_PanelText = readonly({
     Text = "준비 완료!"
   },
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {Text = "선택"},
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "관전 종료"
+  },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "획득할 보상을 선택하세요"
   },
@@ -5318,7 +5538,7 @@ local Text_PanelText = readonly({
     Text = "일일 시련\n3배 보상"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
-    Text = "전투 턴\n되돌리기"
+    Text = "전투 리셋\n횟수 제한 없음"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = "페이즈 체스\n모든 카드 해제"
@@ -5567,6 +5787,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Item_Role_Text_C_Decks_Content = {Text = "카드 덱"},
   PanelText_UI_Pvp_Item_Role_Text_C_Maniac_Content = {Text = "광기"},
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {Text = "승리"},
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {Text = "관전"},
   PanelText_UI_Pvp_Panel_Battle_Text_High_Content = {Text = "기권"},
   PanelText_UI_Pvp_Panel_Collection_Comment_Text_C_NoTask_Content = {
     Text = "코멘트 없음"
@@ -5604,9 +5825,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Collection_List_Text_C_Time_Content = {
     Text = "해당 영역은 페이즈 체스에서 아직 사용할 수 없습니다"
   },
-  PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Awaker_Name_Content = {
-    Text = "깨어남체"
-  },
+  PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Awaker_Name_Content = {Text = "각성체"},
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_KeeperSkill_Name_Content = {Text = "은열쇠"},
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Toggle_1_Content = {
     Text = "상세 정보"
@@ -5614,7 +5833,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Toggle_2_Content = {Text = "랭킹"},
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Toggle_3_Content = {Text = "댓글"},
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Train_Name_Content = {
-    Text = "깨어남체 체험"
+    Text = "각성체 체험"
   },
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Weapon_Name_Content = {Text = "명륜"},
   PanelText_UI_Pvp_Panel_Collection_Rank_Text_C_NoTask_Content = {
@@ -5649,6 +5868,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
     Text = "특정 경로를 통해 획득 가능"
   },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "관전 허용"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {
     Text = "승리 보상"
   },
@@ -5659,7 +5881,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Close_Speed_Content = {Text = "닫기"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Collection_Content = {Text = "컬렉션"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_DraftPick_Content = {
-    Text = "순차 선택 모드 레벨"
+    Text = "순차 선택 레벨"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Expression_Content = {
     Text = "감정 표현"
@@ -5676,7 +5898,7 @@ local Text_PanelText = readonly({
     Text = "비공개 대전"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Precon_Content = {
-    Text = "사전 편성 모드 레벨"
+    Text = "사전 편성 레벨"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Progress_Content = {
     Text = "랭킹 보상"
@@ -5701,6 +5923,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Main_1_Text_C_RotationMode_Score_Content = {Text = "포인트"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {
     Text = "규칙 설명"
+  },
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {
+    Text = "관전 동문"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Speed_Content = {
     Text = "속도 우선"
@@ -5739,7 +5964,7 @@ local Text_PanelText = readonly({
     Text = "다음 단계"
   },
   PanelText_UI_Pvp_Panel_Out_Text_C_Sync_Content = {
-    Text = "깨어남체 동조율 상승"
+    Text = "각성체 동조율 상승"
   },
   PanelText_UI_Pvp_Panel_Playback_Text_C_Angle_Content = {
     Text = "시점 전환"
@@ -5749,9 +5974,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Commend_1_Content = {Text = "칭찬"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Commend_2_Content = {Text = "칭찬함"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Enemy_Content = {Text = "적"},
-  PanelText_UI_Pvp_Panel_Settlement_Text_C_Fail_Content = {
-    Text = "실타래패"
-  },
+  PanelText_UI_Pvp_Panel_Settlement_Text_C_Fail_Content = {Text = "실패"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Harm_Content = {Text = "피해"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Ourside_Content = {Text = "아군"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Outcome_Content = {Text = "승리"},
@@ -5799,6 +6022,38 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "연승 보너스"
   },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "종합 추이"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {Text = "정보"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {
+    Text = "기록 없음"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "사전 선택 추이"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content = {Text = "랭킹"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "순차 선택 추이"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {
+    Text = "규칙 설명"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "*해당 대상은 최근 4주 중 최소 1주의 표본이 적어, 데이터가 불안정할 수 있으니 주의하여 참고하시기 바랍니다"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "현재 등장률"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "과거 등장률"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "현재 승률"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "과거 승률"
+  },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {Text = "계령"},
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Use_Content = {
     Text = "현재 사용 중"
@@ -5828,11 +6083,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Fail_Text_C_Continue_Content = {
     Text = "클릭하여 계속하기"
   },
-  PanelText_UI_Pvp_Popup_Fail_Text_C_Fail_Content = {
-    Text = "실타래패"
-  },
+  PanelText_UI_Pvp_Popup_Fail_Text_C_Fail_Content = {Text = "실패"},
   PanelText_UI_Pvp_Popup_Fail_Text_C_Victory_Content = {
-    Text = "전투 실타래패"
+    Text = "전투 실패"
   },
   PanelText_UI_Pvp_Popup_Fail_Text_Reward_1_Content = {
     Text = "전투 스타일 보상"
@@ -5874,7 +6127,7 @@ local Text_PanelText = readonly({
     Text = "팔로우됨"
   },
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Mutual_Content = {
-    Text = "서로 팔로우 중"
+    Text = "맞팔로우"
   },
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Ready_Content = {Text = "준비"},
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Reject_Content = {Text = "거절"},
@@ -5907,6 +6160,17 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {
     Text = "전투 승리"
   },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {Text = "관전"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {
+    Text = "데이터 없음"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content = {
+    Text = "다른 곳을 둘러보세요"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content = {Text = "갱신"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {
+    Text = "페이즈 체스"
+  },
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "최고 점수:"
   },
@@ -5928,6 +6192,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {
     Text = "랭킹 보상"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {
+    Text = "팔로우 랭킹"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {
+    Text = "팔로우 랭킹"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {Text = "보상"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Big_Content = {
     Text = "수호자 정보"
@@ -5940,13 +6210,10 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Grade_Content = {Text = "랭킹"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content = {
-    Text = "이번 주에 1번 승리하면, 다음 주 월요일 오전 9시(GMT+8)에 정산 보상을 받을 수 있습니다."
+    Text = "이번 시즌에 1번 승리하면 시즌 종료 시 정산 보상을 받을 수 있습니다."
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {
     Text = "기록 없음"
-  },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "오늘 1번만 참여하면 「주간 랭킹」에 들어갈 수 있습니다."
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {
     Text = "사전 편성 모드"
@@ -5964,12 +6231,13 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "페이즈 체스 칭호"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "본 시즌에 한 번이라도 참여하면 「시즌 랭킹」에 진입할 수 있습니다"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_Time_Content = {
     Text = "다른 곳을 둘러보세요"
   },
-  PanelText_UI_Pvp_Popup_Victory_Text_C_Fail_Content = {
-    Text = "실타래패"
-  },
+  PanelText_UI_Pvp_Popup_Victory_Text_C_Fail_Content = {Text = "실패"},
   PanelText_UI_Pvp_Popup_Victory_Text_C_Red_Content = {
     Text = "클릭하여 계속하기"
   },
@@ -5985,16 +6253,16 @@ local Text_PanelText = readonly({
     Text = "은열쇠 장비"
   },
   PanelText_UI_Pvp_Team_Main_Text_C_Name_2_Content = {
-    Text = "깨어남체 슬롯 4"
+    Text = "각성체 슬롯 4"
   },
   PanelText_UI_Pvp_Team_Main_Text_C_Name_3_Content = {
-    Text = "깨어남체 슬롯 3"
+    Text = "각성체 슬롯 3"
   },
   PanelText_UI_Pvp_Team_Main_Text_C_Name_4_Content = {
-    Text = "깨어남체 슬롯 2"
+    Text = "각성체 슬롯 2"
   },
   PanelText_UI_Pvp_Team_Main_Text_C_Name_5_Content = {
-    Text = "깨어남체 슬롯 1"
+    Text = "각성체 슬롯 1"
   },
   PanelText_UI_Pvp_Team_Main_Text_C_Name_6_Content = {
     Text = "은열쇠 장비"
@@ -6020,6 +6288,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "빠른 편성"
   },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {
+    Text = "전원 퇴장"
+  },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {Text = "복사"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Done_Content = {
     Text = "팔로우됨"
@@ -6034,6 +6305,11 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Tip_Comment_Text_C_Save_Content = {Text = "삭제"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "코멘트 상세"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content = {Text = "취소"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {Text = "확인"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {
+    Text = "라운드 선택"
   },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {
     Text = "추가 증정"
@@ -6067,7 +6343,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Cost_Tips_Content = {Text = "총 소모"},
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "구매하지 않을 아이템을 선택하여 제거할 수 있습니다."
+    Text = "구매할 아이템을 선택할 수 있습니다."
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "구매 확인"
@@ -6086,17 +6362,17 @@ local Text_PanelText = readonly({
     Text = "원액 추출"
   },
   PanelText_UI_Recharge_Panel_Extract_Text_PayTip_Content = {
-    Text = "표시된 가격은 기본 통화 기준 참고용입니다. 결제 시에는 실타래제 통화 및 가격을 기준으로 진행해 주세요."
+    Text = "표시된 가격은 기본 통화 기준 참고용입니다. 결제 시에는 실제 통화 및 가격을 기준으로 진행해 주세요."
   },
   PanelText_UI_Recharge_Panel_GiftBag_Text_C_Desc_Content = {
     Text = "이벤트 설명"
   },
   PanelText_UI_Recharge_Panel_GiftBag_Text_C_Slogan_Content = {
-    Text = "24시간 한정!\n상시 깨어남체 하나 중 선택!"
+    Text = "24시간 한정!\n상시 각성체 하나 중 선택!"
   },
   PanelText_UI_Recharge_Panel_GiftBag_Text_C_SpecialTime_Content = {Text = "남은"},
   PanelText_UI_Recharge_Panel_GiftBag_Text_PayTip_Content = {
-    Text = "현재 표기된 가격 정보는 기본 통화 가격으로, 참고용입니다. 결제 중에 표기되는 실타래제 통화와 가격을 기준으로 하여 주세요."
+    Text = "현재 표기된 가격 정보는 기본 통화 가격으로, 참고용입니다. 결제 중에 표기되는 실제 통화와 가격을 기준으로 하여 주세요."
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Bigitle_Content = {
     Text = "월상 관측"
@@ -6124,7 +6400,7 @@ local Text_PanelText = readonly({
     Text = "고객 센터"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "* 누적 300 은심결정 + 3000 은심 획득 가능"
+    Text = "*누적으로 「은심」×6300 획득 가능"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "오늘 수령 완료"
@@ -6184,7 +6460,7 @@ local Text_PanelText = readonly({
     Text = "일일 보급품"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "*누적으로 「은심」× 300 +「은심」× 6000 획득 가능"
+    Text = "*누적으로 「은심」×6300 획득 가능"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {
     Text = "미사그 상점"
@@ -6245,7 +6521,7 @@ local Text_PanelText = readonly({
     Text = "활성화됨"
   },
   PanelText_UI_Research_Panel_Ceri_Item_Text_C_NoeGet_Content = {
-    Text = "깨어남체 미획득"
+    Text = "각성체 미획득"
   },
   PanelText_UI_Research_Panel_Ceri_Item_Text_Name_Content = {
     Text = "특성 활성화"
@@ -6296,7 +6572,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Research_Popup_Recall2_Text_Agin_Content = {Text = "재파견"},
   PanelText_UI_Research_Popup_Recall2_Text_C_Dispatch_Content = {
-    Text = "깨어남체 파견"
+    Text = "각성체 파견"
   },
   PanelText_UI_Research_Popup_Recall2_Text_C_Reward_Content = {
     Text = "미션 보상"
@@ -6322,7 +6598,7 @@ local Text_PanelText = readonly({
     Text = "달성 조건"
   },
   PanelText_UI_Research_Popup_Recall_Text_C_Title_Content = {
-    Text = "파견할 깨어남체 선택"
+    Text = "파견할 각성체 선택"
   },
   PanelText_UI_Research_Popup_Report_Text_C_Title_Content = {
     Text = "조사 보고서"
@@ -6368,7 +6644,7 @@ local Text_PanelText = readonly({
     Text = "조력 횟수"
   },
   PanelText_UI_Social_Item_Data_Left_Text_C_Awaker_Content = {
-    Text = "링크한 깨어남체"
+    Text = "링크한 각성체"
   },
   PanelText_UI_Social_Item_Data_Left_Text_C_Birthday_Content = {Text = "생일"},
   PanelText_UI_Social_Item_Data_Left_Text_C_Concern2_Content = {Text = "팔로우"},
@@ -6414,7 +6690,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Attention_Content = {Text = "팔로우"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Awaker_Content = {
-    Text = "링크한 깨어남체"
+    Text = "링크한 각성체"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Ban_Content = {Text = "차단"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Birthday_Content = {Text = "생일"},
@@ -6441,7 +6717,7 @@ local Text_PanelText = readonly({
     Text = "무광의 경계: 회전 균열"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Interrelated_Content = {
-    Text = "상호 팔로우"
+    Text = "맞팔로우"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Normal_Content = {Text = "보통"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Notset_Content = {Text = "미설정"},
@@ -6466,16 +6742,16 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_NickNamePre_Content = {Text = "메모:"},
   PanelText_UI_Social_Item_Data_Right_Text_C_Help_Content = {
-    Text = "조력 깨어남체"
+    Text = "조력 각성체"
   },
   PanelText_UI_Social_Item_Data_Right_Text_C_Not_Content = {
-    Text = "조력 깨어남체가 설정되지 않음"
+    Text = "조력 각성체가 설정되지 않음"
   },
   PanelText_UI_Social_Item_Data_Right_Text_C_Null_1_Content = {
-    Text = "전시된 깨어남체가 없습니다"
+    Text = "전시된 각성체가 없습니다"
   },
   PanelText_UI_Social_Item_Data_Right_Text_C_Team_Content = {
-    Text = "깨어남체 전시"
+    Text = "각성체 전시"
   },
   PanelText_UI_Social_Item_FriendlyInvite_Text_C_Accept_Content = {Text = "수락"},
   PanelText_UI_Social_Item_FriendlyInvite_Text_C_Cancel_Content = {Text = "취소됨"},
@@ -6490,9 +6766,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Social_Item_FriendlyInvite_Text_C_Timeout_Content = {
     Text = "시간 초과"
   },
-  PanelText_UI_Social_Item_PveRecord_Text_Fail_Content = {
-    Text = "실타래패"
-  },
+  PanelText_UI_Social_Item_PveRecord_Text_Fail_Content = {Text = "실패"},
   PanelText_UI_Social_Item_PveRecord_Text_Victory_Content = {Text = "승리"},
   PanelText_UI_Social_Item_PvpData_Text_C_Point_01_Content = {Text = "점"},
   PanelText_UI_Social_Item_PvpData_Text_Fail_Content = {Text = "패배"},
@@ -6531,13 +6805,13 @@ local Text_PanelText = readonly({
     Text = "팔로우 중"
   },
   PanelText_UI_Social_Item_Rank_Text_C_Interrelated_Content = {
-    Text = "상호 팔로우"
+    Text = "맞팔로우 상태"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Assist_Content = {
     Text = "조력 횟수"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Awaker_Content = {
-    Text = "링크한 깨어남체"
+    Text = "링크한 각성체"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Birthday_Content = {Text = "생일"},
   PanelText_UI_Social_Panel_Data_Text_C_Concern2_Content = {Text = "팔로우"},
@@ -6550,16 +6824,16 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Social_Panel_Data_Text_C_Fans_Content = {Text = "팔로워"},
   PanelText_UI_Social_Panel_Data_Text_C_Help_Content = {
-    Text = "조력 깨어남체"
+    Text = "조력 각성체"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Indestructible_Content = {
     Text = "형언할 수 없는"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Not_Content = {
-    Text = "조력 깨어남체 미설정"
+    Text = "조력 각성체 미설정"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Null_1_Content = {
-    Text = "전시된 깨어남체 없음"
+    Text = "전시된 각성체 없음"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Pagoda_Content = {
     Text = "무광의 탑"
@@ -6577,14 +6851,14 @@ local Text_PanelText = readonly({
     Text = "조사 상황"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Team_Content = {
-    Text = "깨어남체 전시"
+    Text = "각성체 전시"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Title_Content = {
     Text = "수호자 기록"
   },
   PanelText_UI_Social_Panel_HelpList_Filter_Text_C_Selected_Content = {Text = "선택됨"},
   ["PanelText_UI_Social_Panel_HelpList_Item_Text_C_ Interrelated_Content"] = {
-    Text = "상호 팔로우"
+    Text = "맞팔로우"
   },
   PanelText_UI_Social_Panel_HelpList_Item_Text_C_Attention_Content = {Text = "팔로우"},
   PanelText_UI_Social_Panel_HelpList_Item_Text_C_Commonly_Content = {
@@ -6614,10 +6888,10 @@ local Text_PanelText = readonly({
     Text = "규칙 설명"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_NoTask_Content = {
-    Text = "일치하는 조력 깨어남체가 없습니다. 「깨어남체 필터」를 조정하는 것을 추천합니다."
+    Text = "일치하는 조력 각성체가 없습니다. 「각성체 필터」를 조정하는 것을 추천합니다."
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content = {
-    Text = "상호 팔로우한 수호자의 조력 깨어남체를 사용할 수 있습니다."
+    Text = "서로 팔로우한 수호자의 조력자 각성체를 출전시킬 수 있습니다"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Title_Content = {
     Text = "조력 선택"
@@ -6630,10 +6904,10 @@ local Text_PanelText = readonly({
     Text = "팔로우 중"
   },
   PanelText_UI_Social_Panel_Main_Item_Text_C_Interrelated_Content = {
-    Text = "상호 팔로우"
+    Text = "맞팔로우"
   },
   PanelText_UI_Social_Panel_Main_Item_Text_C_Mutual_Content = {
-    Text = "상호 팔로우"
+    Text = "맞팔로우"
   },
   PanelText_UI_Social_Panel_Main_Item_Text_C_Unblock_Content = {
     Text = "차단 해제"
@@ -6701,7 +6975,7 @@ local Text_PanelText = readonly({
     Text = "생일 편집"
   },
   PanelText_UI_Social_Popup_CommonlyAssist_Text_C_NoTask_Content = {
-    Text = "조력 깨어남체 없음"
+    Text = "조력 각성체 없음"
   },
   PanelText_UI_Social_Popup_CommonlyAssist_Text_C_SearchTip_Content = {Text = "UID 입력"},
   PanelText_UI_Social_Popup_CommonlyAssist_Text_C_Search_Content = {Text = "검색"},
@@ -6832,7 +7106,7 @@ local Text_PanelText = readonly({
     Text = "영역 교체"
   },
   PanelText_UI_Summon_Panel_Main_Text_C_LimitName_Content = {
-    Text = "5회 깨어남"
+    Text = "5회 각성"
   },
   PanelText_UI_Summon_Panel_Main_Text_C_Limited_Content = {
     Text = "Limited Awakener"
@@ -6843,7 +7117,7 @@ local Text_PanelText = readonly({
     Text = "영역 선택"
   },
   PanelText_UI_Summon_Panel_Main_Text_C_RecAwaker_Content = {
-    Text = "추천 깨어남체"
+    Text = "추천 각성체"
   },
   PanelText_UI_Summon_Panel_Main_Text_C_School_Intro_Title_Content = {
     Text = "영역 특성:"
@@ -6851,20 +7125,20 @@ local Text_PanelText = readonly({
   PanelText_UI_Summon_Panel_Main_Text_C_Summon_Content = {
     Text = "5번 깨우기"
   },
-  PanelText_UI_Summon_Panel_Main_Text_C_System_Name_Content = {Text = "깨어남"},
+  PanelText_UI_Summon_Panel_Main_Text_C_System_Name_Content = {Text = "각성"},
   PanelText_UI_Summon_Panel_Main_Text_C_TryName_Content = {
-    Text = "깨어남체 체험"
+    Text = "각성체 체험"
   },
   PanelText_UI_Summon_Panel_Main_Text_Desc_2_Content = {Text = "설명"},
   PanelText_UI_Summon_Panel_Main_Text_FreeTen_Content = {Text = "무료"},
   PanelText_UI_Summon_Panel_Main_Text_Recommend_Content = {
-    Text = "신입 추천 깨어남"
+    Text = "신입 추천 각성"
   },
   PanelText_UI_Summon_Panel_SelectLimit_Text_C_Choose_Content = {
     Text = "선택 시작"
   },
   PanelText_UI_Summon_Panel_SelectLimit_Text_C_Title_Content = {
-    Text = "지정된 깨어남체"
+    Text = "지정된 각성체"
   },
   PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Detail_Content = {
     Text = "규칙 설명"
@@ -6877,17 +7151,17 @@ local Text_PanelText = readonly({
     Text = "기록 없음"
   },
   PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Prompt_Content = {
-    Text = "최근 6개월 동안의 깨어남 기록을 조회할 수 있으며, 데이터는 약 1시간 정도 지연될 수 있습니다."
+    Text = "최근 6개월 동안의 각성 기록을 조회할 수 있으며, 데이터는 약 1시간 정도 지연될 수 있습니다."
   },
   PanelText_UI_Summon_Popup_Detail_Tip_Text_C_REcording_Content = {Text = "이력"},
   PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Role_Content = {
-    Text = "깨어남 종류"
+    Text = "각성 종류"
   },
   PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Time_Content = {
-    Text = "깨어남 일자"
+    Text = "각성 일자"
   },
   PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Type_1_Content = {
-    Text = "깨어남 종류"
+    Text = "각성 종류"
   },
   PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Type_Content = {Text = "종류"},
   PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Up_Content = {
@@ -6898,23 +7172,23 @@ local Text_PanelText = readonly({
     Text = "기록 없음"
   },
   PanelText_UI_Summon_Popup_Main_Text_C_Prompt_Content = {
-    Text = "최근 6개월 동안의 깨어남 기록을 조회할 수 있으며, 데이터는 약 1시간 정도 지연될 수 있습니다."
+    Text = "최근 6개월 동안의 각성 기록을 조회할 수 있으며, 데이터는 약 1시간 정도 지연될 수 있습니다."
   },
   PanelText_UI_Summon_Popup_Main_Text_C_Role_Content = {
-    Text = "깨어남 종류"
+    Text = "각성 종류"
   },
   PanelText_UI_Summon_Popup_Main_Text_C_Time_Content = {
-    Text = "깨어남 시간"
+    Text = "각성 시간"
   },
   PanelText_UI_Summon_Popup_Main_Text_C_Title_Content = {
-    Text = "깨어남 기록"
+    Text = "각성 기록"
   },
   PanelText_UI_Summon_Popup_Main_Text_C_Type_Content = {Text = "종류"},
   PanelText_UI_Summon_Popup_MixPoolLimit_Text_C_Change_Content = {
     Text = "다시 선택"
   },
   PanelText_UI_Summon_Popup_MixPoolLimit_Text_C_ChooseTitle_Content = {
-    Text = "선택된 깨어남체"
+    Text = "선택된 각성체"
   },
   PanelText_UI_Summon_Popup_MixPoolLimit_Text_C_Choose_Content = {
     Text = "선택 시작"
@@ -6923,31 +7197,31 @@ local Text_PanelText = readonly({
     Text = "플레이 방법 설명"
   },
   PanelText_UI_Summon_Popup_MixPoolLimit_Text_Title_Content = {
-    Text = "선택된 깨어남체"
+    Text = "선택된 각성체"
   },
   PanelText_UI_Summon_Popup_OptionalLimit_Text_C_Confirm_Content = {
     Text = "선택 완료"
   },
   PanelText_UI_Summon_Popup_OptionalLimit_Text_C_Tip_Content = {
-    Text = "길게 눌러 깨어남체 상세 정보를 확인하세요"
+    Text = "길게 눌러 각성체 상세 정보를 확인하세요"
   },
   PanelText_UI_Summon_Popup_OptionalMixPoolLimit_Text_C_Confirm_Content = {
     Text = "선택 완료"
   },
   PanelText_UI_Summon_Popup_OptionalMixPoolLimit_Text_C_Tip_Content = {
-    Text = "길게 눌러 깨어남체 상세 정보를 확인하세요"
+    Text = "길게 눌러 각성체 상세 정보를 확인하세요"
   },
   PanelText_UI_Summon_Popup_OptionalMixPoolLimit_Text_C_Title_Content = {
-    Text = "선택된 깨어남체"
+    Text = "선택된 각성체"
   },
   PanelText_UI_Summon_Popup_Presented_Tip_Text_C_Activity_Content = {
     Text = "무료 명륜"
   },
   PanelText_UI_Summon_Popup_Presented_Tip_Text_C_Game_Content = {
-    Text = "무료 깨어남체"
+    Text = "무료 각성체"
   },
   PanelText_UI_Summon_Popup_Presented_Tip_Text_C_Info_Content = {
-    Text = "【영역 연구】를 150회 진행할 때마다, 목록의 깨어남체/명륜 중 하나를 선택하여 획득할 수 있습니다."
+    Text = "【영역 연구】를 150회 진행할 때마다, 목록의 각성체/명륜 중 하나를 선택하여 획득할 수 있습니다."
   },
   PanelText_UI_Summon_Popup_Presented_Tip_Text_C_Plan_Content = {Text = "진행도"},
   PanelText_UI_Summon_Popup_Presented_Tip_Text_Check_Content = {Text = "상세"},
@@ -6960,16 +7234,16 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Summon_Popup_Prob_Tip_Text_C_Up_Content = {Text = "UP 항목"},
   PanelText_UI_Summon_Popup_Realms_Text_C_Introduce_Content = {
-    Text = "깨어남에서 반드시 지정한 영역의 깨어남체만 출현하며, 이후 언제든 변경할 수 있습니다."
+    Text = "각성에서 반드시 지정한 영역의 각성체만 출현하며, 이후 언제든 변경할 수 있습니다."
   },
   PanelText_UI_Summon_Popup_Realms_Text_C_Title_Content = {
     Text = "영역 지정"
   },
   PanelText_UI_Summon_Popup_Recording_Text_C_Prompt_Content = {
-    Text = "최근 6개월 동안의 깨어남 기록을 조회할 수 있으며, 데이터는 약 1시간 정도 지연될 수 있습니다."
+    Text = "최근 6개월 동안의 각성 기록을 조회할 수 있으며, 데이터는 약 1시간 정도 지연될 수 있습니다."
   },
   PanelText_UI_Summon_Popup_SelectLimit_Text_C_ChooseTitle_Content = {
-    Text = "선택된 깨어남체"
+    Text = "선택된 각성체"
   },
   PanelText_UI_Summon_Popup_SelectLimit_Text_C_Choose_Content = {
     Text = "선택 시작"
@@ -6978,7 +7252,7 @@ local Text_PanelText = readonly({
     Text = "플레이 방식 설명"
   },
   PanelText_UI_Summon_Popup_SelectLimit_Text_Title_Content = {
-    Text = "선택된 깨어남체"
+    Text = "선택된 각성체"
   },
   PanelText_UI_Summon_Popup_Share_Text_C_Share_Content = {
     Text = "공유하기:"
@@ -6987,35 +7261,33 @@ local Text_PanelText = readonly({
     Text = "자동 중첩"
   },
   PanelText_UI_Summon_Popup_Show_Legend_Text_C_Name_Content = {
-    Text = "1회 깨어남"
+    Text = "1회 각성"
   },
   PanelText_UI_Summon_Popup_Show_Ordinary_Text_Autofine_Content = {
     Text = "자동 중첩"
   },
   PanelText_UI_Summon_Popup_Show_Ordinary_Text_C_Name_Content = {
-    Text = "1회 깨어남"
+    Text = "1회 각성"
   },
   PanelText_UI_Summon_Popup_Show_Rare_Text_Autofine_Content = {
     Text = "자동 중첩"
   },
   PanelText_UI_Summon_Popup_Show_Rare_Text_C_Name_Content = {
-    Text = "1회 깨어남"
+    Text = "1회 각성"
   },
   PanelText_UI_Summon_Popup_Total_Show_Text_C_Share_Content = {
     Text = "첫 공유로 획득"
   },
   PanelText_UI_Summon_Popup_Total_Show_Text_Confirm_Name_Content = {Text = "확인"},
-  PanelText_UI_Summon_Popup_Total_Show_Text_Name_Content = {
-    Text = "재깨어남"
-  },
+  PanelText_UI_Summon_Popup_Total_Show_Text_Name_Content = {Text = "재각성"},
   PanelText_UI_Summon_Popup_Total_Show_Text_ReSummon_Content = {
-    Text = "5회 깨어남"
+    Text = "5회 각성"
   },
   PanelText_UI_Summon_Popup_Total_Show_Text_Toggle_Content = {
-    Text = "빠른 깨어남"
+    Text = "빠른 각성"
   },
   PanelText_UI_Summon_Result_Panel_Text_C_Name_Content = {
-    Text = "1회 깨어남"
+    Text = "1회 각성"
   },
   PanelText_UI_Summon_Result_Panel_Text_C_Share_Content = {
     Text = "첫 공유로 획득"
@@ -7024,10 +7296,10 @@ local Text_PanelText = readonly({
     Text = "자동적으로 추천 명륜을 획득"
   },
   PanelText_UI_Suummoon_Popup_AwakerWeapon_Text_C_ChooseTitle_Content = {
-    Text = "깨어남체 선택"
+    Text = "각성체 선택"
   },
   PanelText_UI_Suummoon_Popup_AwakerWeapon_Text_C_Choose_Content = {
-    Text = "깨어남체 선택"
+    Text = "각성체 선택"
   },
   PanelText_UI_Suummoon_Popup_AwakerWeapon_Text_C_Confirm_Content = {
     Text = "선택 확인"
@@ -7036,7 +7308,7 @@ local Text_PanelText = readonly({
     Text = "이벤트 규칙"
   },
   PanelText_UI_Suummoon_Popup_AwakerWeapon_Text_Title_Content = {
-    Text = "깨어남체 선택"
+    Text = "각성체 선택"
   },
   PanelText_UI_Task_Item_Detail_List_New_Text_C_Get_Content = {Text = "수령"},
   PanelText_UI_Task_Panel_Main_New_Text_C_Achievement_Content = {Text = "업적"},
@@ -7130,14 +7402,14 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Team_Item_Awaker_List_Text_C_Disable_Content = {Text = "금지"},
   PanelText_UI_Team_Item_Awaker_List_Text_C_Help_Content = {
-    Text = "조력 깨어남체"
+    Text = "조력 각성체"
   },
   PanelText_UI_Team_Item_MyTeam_List_Text_C_Current_Content = {
     Text = "현재 배치됨"
   },
   PanelText_UI_Team_Item_Secret_Contract_Text_C_Guide_Content = {Text = "추천"},
   PanelText_UI_Team_Item_Secret_Contract_Text_C_Hint_Content = {
-    Text = "* 같은 깨어남체는 하나의 SSR 명륜만 장비할 수 있습니다"
+    Text = "* 같은 각성체는 하나의 SSR 명륜만 장비할 수 있습니다"
   },
   PanelText_UI_Team_Item_Secret_Contract_Text_C_Recommend_Content = {Text = "추천"},
   PanelText_UI_Team_Item_Secret_Contract_Text_C_Remove_Content = {
@@ -7167,7 +7439,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Team_Item_Suit_Bookmark_Text_C_Name_3_Content = {Text = "강화"},
   PanelText_UI_Team_Item_Suit_Bookmark_Text_C_Name_4_Content = {Text = "장비"},
   PanelText_UI_Team_Item_Suit_Bookmark_Text_C_Null_Content = {
-    Text = "해당 부위에 장착할 수 있는 비밀계약이 존재하지 않습니다"
+    Text = "해당 부위 장착 가능한 비밀계약 없음"
   },
   PanelText_UI_Team_Item_Suit_Bookmark_Text_C_Quantity_Content = {
     Text = "프리셋 수량"
@@ -7222,7 +7494,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Team_Panel_Main_Text_C_Frequency_Content = {Text = "횟수"},
   PanelText_UI_Team_Panel_Main_Text_C_Hint_Content = {
-    Text = "* 클리어 후, 사용된 깨어남체, 명륜 및 은열쇠는 다른 융재금지구역에서 사용할 수 없습니다."
+    Text = "* 클리어 후, 사용된 각성체, 명륜 및 은열쇠는 다른 융재금지구역에서 사용할 수 없습니다."
   },
   PanelText_UI_Team_Panel_Main_Text_C_Lives_Desc_Content = {
     Text = "응급 영지체 남은 사용 횟수"
@@ -7263,7 +7535,7 @@ local Text_PanelText = readonly({
     Text = "추천 방안"
   },
   PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Hint_Content = {
-    Text = "* 같은 깨어남체는 하나의 SSR 명륜만 장비할 수 있습니다"
+    Text = "* 같은 각성체는 하나의 SSR 명륜만 장비할 수 있습니다"
   },
   PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Name_2_Content = {Text = "해제"},
   PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Name_3_Content = {Text = "중첩"},
@@ -7278,10 +7550,10 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Team_Popup_Awaker_List_Text_C_Attribute_Content = {Text = "속성"},
   PanelText_UI_Team_Popup_Awaker_List_Text_C_Name_Content = {
-    Text = "깨어남체 상세 정보"
+    Text = "각성체 상세 정보"
   },
   PanelText_UI_Team_Popup_Awaker_List_Text_C_Title_Content = {
-    Text = "깨어남체 선택"
+    Text = "각성체 선택"
   },
   PanelText_UI_Team_Popup_Awaker_List_Text_C_Xx_Content = {
     Text = "상세 정보"

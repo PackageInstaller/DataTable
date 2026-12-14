@@ -28,7 +28,6 @@ function ItemDetailsController:ShowItemDetailTips(parentNode, uid, tid, banLock,
   local posY = extraData.posY
   local posX = extraData.posX
   local ignoreCustomInput = extraData.ignoreCustomInput
-  local showWeaponHave = extraData.showWeaponHave == true
   if tid then
     local itemCfg = DT.Item[tid]
     if itemCfg and itemCfg.DropItemGets then
@@ -86,8 +85,7 @@ function ItemDetailsController:ShowItemDetailTips(parentNode, uid, tid, banLock,
     posX = posX,
     ignoreCustomInput = ignoreCustomInput,
     isPreview = isPreview,
-    banLock = banLock,
-    showWeaponHave = showWeaponHave
+    banLock = banLock
   })
 end
 

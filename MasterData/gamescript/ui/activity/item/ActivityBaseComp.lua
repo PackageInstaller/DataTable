@@ -16,6 +16,11 @@ function ActivityBaseComp:OnBind(binder)
   self.binder = binder
 end
 
+function ActivityBaseComp:OnUnbind()
+  self:StopConfigLoopVideo()
+  Super.OnUnbind(self)
+end
+
 function ActivityBaseComp:_SetActivityPlot(textGameObj)
   local desc = ""
   if self.activityConfig and self.activityConfig.ActivityPlot then

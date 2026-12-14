@@ -426,19 +426,19 @@ local Text_MonsterConfig = readonly({
     Text = "Frammenti di un destino spezzato gettati nella Prigione Abissale, coagulati in forme aracnidi dalla volontà di Nefraea."
   },
   MonsterConfig_127695_MonsterName = {
-    Text = "Piccolo Ragno di Leng Nero C"
+    Text = "Ragno Abissale"
   },
   MonsterConfig_127696_Desc = {
     Text = "Frammenti di un destino spezzato gettati nella Prigione Abissale, coagulati in forme aracnidi dalla volontà di Nefraea."
   },
   MonsterConfig_127696_MonsterName = {
-    Text = "Piccolo Ragno di Leng Nero C"
+    Text = "Ragno Abissale"
   },
   MonsterConfig_127697_Desc = {
     Text = "Frammenti di un destino spezzato gettati nella Prigione Abissale, coagulati in forme aracnidi dalla volontà di Nefraea."
   },
   MonsterConfig_127697_MonsterName = {
-    Text = "Piccolo Ragno di Leng Nero C"
+    Text = "Ragno Abissale"
   },
   MonsterConfig_128017_Desc = {
     Text = "Forma aracnide delle ancelle di Arachne, trasformate da esseri umani. Portano con sé i fili del destino, tessendo per Arachne quella rete sconfinata."
@@ -473,7 +473,7 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_128223_Desc = {
     Text = "Nell'Abisso non c'è nulla da recidere. Attende insieme alla sua folle padrona, in attesa del giorno in cui potrà tagliare il destino con le proprie mani."
   },
-  MonsterConfig_128223_MonsterName = {Text = "Sarto"},
+  MonsterConfig_128223_MonsterName = {Text = "Sarta"},
   MonsterConfig_128224_Desc = {
     Text = "Un'ancella precipitata nell'Abisso, che mantiene ancora la posa di un'ancella, ripetendo nel vuoto straziante i gesti di pulire, riordinare e sorridere, al servizio di un palcoscenico che non esiste più da tempo."
   },
@@ -662,13 +662,13 @@ local Text_MonsterConfig = readonly({
     Text = "Frammenti di un destino spezzato gettati nella Prigione Abissale, coagulati in forme aracnidi dalla volontà di Nefraea."
   },
   MonsterConfig_131181_MonsterName = {
-    Text = "Piccolo Ragno di Leng Nero C"
+    Text = "Ragno Abissale"
   },
   MonsterConfig_131182_Desc = {
     Text = "Frammenti di un destino spezzato gettati nella Prigione Abissale, coagulati in forme aracnidi dalla volontà di Nefraea."
   },
   MonsterConfig_131182_MonsterName = {
-    Text = "Piccolo Ragno di Leng Nero C"
+    Text = "Ragno Abissale"
   },
   MonsterConfig_131183_Desc = {
     Text = "Forma aracnide delle ancelle di Arachne, trasformate da esseri umani. Portano con sé i fili del destino, tessendo per Arachne quella rete sconfinata."
@@ -680,7 +680,7 @@ local Text_MonsterConfig = readonly({
     Text = "Frammenti di un destino spezzato gettati nella Prigione Abissale, coagulati in forme aracnidi dalla volontà di Nefraea."
   },
   MonsterConfig_131184_MonsterName = {
-    Text = "Piccolo Ragno di Leng Nero C"
+    Text = "Ragno Abissale"
   },
   MonsterConfig_131246_Desc = {
     Text = "La liberazione è l'unico dono che può offrirti."
@@ -695,22 +695,22 @@ local Text_MonsterConfig = readonly({
     Text = "Sciame di ragni gelidi"
   },
   MonsterConfig_131421_Desc = {
-    Text = "Imitano l'andatura dei ragni gelidi, eppure non hanno fili a cui aggrapparsi. Servitori senza padrone, devoti a un futuro ormai cancellato."
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "Sciame dell'Abisso"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "Sciami di ragni gelidi, molecole della rete del destino. Ciò che si forma dall'aggregazione di innumerevoli corpi aracnidi è il destino stesso."
   },
-  MonsterConfig_131422_MonsterName = {
+  MonsterConfig_131421_MonsterName = {
     Text = "Sciame di ragni gelidi"
   },
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131422_Desc = {
     Text = "Imitano l'andatura dei ragni gelidi, eppure non hanno fili a cui aggrapparsi. Servitori senza padrone, devoti a un futuro ormai cancellato."
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "Sciame dell'Abisso"
+  },
+  MonsterConfig_131423_Desc = {
+    Text = "Sciami di ragni gelidi, molecole della rete del destino. Ciò che si forma dall'aggregazione di innumerevoli corpi aracnidi è il destino stesso."
+  },
+  MonsterConfig_131423_MonsterName = {
+    Text = "Sciame di ragni gelidi"
   },
   MonsterConfig_131424_Desc = {
     Text = "Sciami di ragni gelidi, molecole della rete del destino. Ciò che si forma dall'aggregazione di innumerevoli corpi aracnidi è il destino stesso."
@@ -719,10 +719,10 @@ local Text_MonsterConfig = readonly({
     Text = "Sciame di ragni gelidi"
   },
   MonsterConfig_131425_Desc = {
-    Text = "Sciami di ragni gelidi, molecole della rete del destino. Ciò che si forma dall'aggregazione di innumerevoli corpi aracnidi è il destino stesso."
+    Text = "Imitano l'andatura dei ragni gelidi, eppure non hanno fili a cui aggrapparsi. Servitori senza padrone, devoti a un futuro ormai cancellato."
   },
   MonsterConfig_131425_MonsterName = {
-    Text = "Sciame di ragni gelidi"
+    Text = "Sciame dell'Abisso"
   },
   MonsterConfig_131426_Desc = {
     Text = "Imitano l'andatura dei ragni gelidi, eppure non hanno fili a cui aggrapparsi. Servitori senza padrone, devoti a un futuro ormai cancellato."
@@ -743,16 +743,16 @@ local Text_MonsterConfig = readonly({
     Text = "Sciame dell'Abisso"
   },
   MonsterConfig_131429_Desc = {
-    Text = "Imitano l'andatura dei ragni gelidi, eppure non hanno fili a cui aggrapparsi. Servitori senza padrone, devoti a un futuro ormai cancellato."
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "Sciame dell'Abisso"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "Sciami di ragni gelidi, molecole della rete del destino. Ciò che si forma dall'aggregazione di innumerevoli corpi aracnidi è il destino stesso."
   },
-  MonsterConfig_131430_MonsterName = {
+  MonsterConfig_131429_MonsterName = {
     Text = "Sciame di ragni gelidi"
+  },
+  MonsterConfig_131430_Desc = {
+    Text = "Imitano l'andatura dei ragni gelidi, eppure non hanno fili a cui aggrapparsi. Servitori senza padrone, devoti a un futuro ormai cancellato."
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "Sciame dell'Abisso"
   },
   MonsterConfig_131431_Desc = {
     Text = "Imitano l'andatura dei ragni gelidi, eppure non hanno fili a cui aggrapparsi. Servitori senza padrone, devoti a un futuro ormai cancellato."
@@ -761,13 +761,13 @@ local Text_MonsterConfig = readonly({
     Text = "Sciame dell'Abisso"
   },
   MonsterConfig_131440_Desc = {
-    Text = "Il nucleo dello sciame di ragni gelidi, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un ragno gelido possa mai ricevere."
+    Text = "Il nucleo dello sciame di Ragni di Leng, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un Ragno di Leng possa mai ricevere."
   },
   MonsterConfig_131440_MonsterName = {
     Text = "Matrice avvolta in seta"
   },
   MonsterConfig_131441_Desc = {
-    Text = "Il nucleo dello sciame di ragni gelidi, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un ragno gelido possa mai ricevere."
+    Text = "Il nucleo dello sciame di Ragni di Leng, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un Ragno di Leng possa mai ricevere."
   },
   MonsterConfig_131441_MonsterName = {
     Text = "Matrice frammentata"
@@ -791,13 +791,13 @@ local Text_MonsterConfig = readonly({
     Text = "Cacciatore di Teschi Senza Testa"
   },
   MonsterConfig_131445_Desc = {
-    Text = "Il nucleo dello sciame di ragni gelidi, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un ragno gelido possa mai ricevere."
+    Text = "Il nucleo dello sciame di Ragni di Leng, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un Ragno di Leng possa mai ricevere."
   },
   MonsterConfig_131445_MonsterName = {
     Text = "Matrice avvolta in seta"
   },
   MonsterConfig_131446_Desc = {
-    Text = "Il nucleo dello sciame di ragni gelidi, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un ragno gelido possa mai ricevere."
+    Text = "Il nucleo dello sciame di Ragni di Leng, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un Ragno di Leng possa mai ricevere."
   },
   MonsterConfig_131446_MonsterName = {
     Text = "Matrice frammentata"
@@ -809,49 +809,49 @@ local Text_MonsterConfig = readonly({
     Text = "\"Tessitrice di Cortine\""
   },
   MonsterConfig_131448_Desc = {
-    Text = "Il nucleo dello sciame di ragni gelidi, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un ragno gelido possa mai ricevere."
+    Text = "Il nucleo dello sciame di Ragni di Leng, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un Ragno di Leng possa mai ricevere."
   },
   MonsterConfig_131448_MonsterName = {
     Text = "Matrice avvolta in seta"
   },
   MonsterConfig_131449_Desc = {
-    Text = "Il nucleo dello sciame di ragni gelidi, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un ragno gelido possa mai ricevere."
+    Text = "Il nucleo dello sciame di Ragni di Leng, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un Ragno di Leng possa mai ricevere."
   },
   MonsterConfig_131449_MonsterName = {
     Text = "Matrice frammentata"
   },
   MonsterConfig_131629_Desc = {
-    Text = "Il nucleo dello sciame di ragni gelidi, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un ragno gelido possa mai ricevere."
+    Text = "Il nucleo dello sciame di Ragni di Leng, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un Ragno di Leng possa mai ricevere."
   },
   MonsterConfig_131629_MonsterName = {
     Text = "Matrice avvolta in seta"
   },
   MonsterConfig_131630_Desc = {
-    Text = "Il nucleo dello sciame di ragni gelidi, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un ragno gelido possa mai ricevere."
+    Text = "Il nucleo dello sciame di Ragni di Leng, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un Ragno di Leng possa mai ricevere."
   },
   MonsterConfig_131630_MonsterName = {
     Text = "Matrice frammentata"
   },
   MonsterConfig_131631_Desc = {
-    Text = "Il nucleo dello sciame di ragni gelidi, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un ragno gelido possa mai ricevere."
+    Text = "Il nucleo dello sciame di Ragni di Leng, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un Ragno di Leng possa mai ricevere."
   },
   MonsterConfig_131631_MonsterName = {
     Text = "Matrice avvolta in seta"
   },
   MonsterConfig_131632_Desc = {
-    Text = "Il nucleo dello sciame di ragni gelidi, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un ragno gelido possa mai ricevere."
+    Text = "Il nucleo dello sciame di Ragni di Leng, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un Ragno di Leng possa mai ricevere."
   },
   MonsterConfig_131632_MonsterName = {
     Text = "Matrice frammentata"
   },
   MonsterConfig_131633_Desc = {
-    Text = "Il nucleo dello sciame di ragni gelidi, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un ragno gelido possa mai ricevere."
+    Text = "Il nucleo dello sciame di Ragni di Leng, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un Ragno di Leng possa mai ricevere."
   },
   MonsterConfig_131633_MonsterName = {
     Text = "Matrice frammentata"
   },
   MonsterConfig_131634_Desc = {
-    Text = "Il nucleo dello sciame di ragni gelidi, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un ragno gelido possa mai ricevere."
+    Text = "Il nucleo dello sciame di Ragni di Leng, che funge da àncora per assorbire le braci dimensionali sparse tutt'intorno, generando nuovi esemplari. Talvolta Arachne gli concede un filo del destino intatto: la più alta grazia che un Ragno di Leng possa mai ricevere."
   },
   MonsterConfig_131634_MonsterName = {
     Text = "Matrice avvolta in seta"
@@ -913,7 +913,7 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_131885_Desc = {
     Text = "Nell'Abisso non c'è nulla da recidere. Attende insieme alla sua folle padrona, in attesa del giorno in cui potrà tagliare il destino con le proprie mani."
   },
-  MonsterConfig_131885_MonsterName = {Text = "Sarto"},
+  MonsterConfig_131885_MonsterName = {Text = "Sarta"},
   MonsterConfig_131886_Desc = {
     Text = "Un'ancella precipitata nell'Abisso, che mantiene ancora la posa di un'ancella, ripetendo nel vuoto straziante i gesti di pulire, riordinare e sorridere, al servizio di un palcoscenico che non esiste più da tempo."
   },
@@ -1709,13 +1709,13 @@ local Text_MonsterConfig = readonly({
     Text = "\"Memorie d'Oltremare\""
   },
   MonsterConfig_14091_Desc = {
-    Text = "I Mutaforma hanno scelto questa forma — antica e duratura. Guardatevi dal loro Attacco Parassita."
+    Text = "I Mutaforma hanno scelto questa forma—antica e duratura. Attenzione al loro Attacco Parassita."
   },
   MonsterConfig_14091_MonsterName = {
     Text = "Creatura Marina"
   },
   MonsterConfig_14092_Desc = {
-    Text = "I Mutaforma hanno scelto questa forma — flessibile e resiliente. Fai attenzione al loro Attacco Specie Parassita."
+    Text = "I Mutaforma hanno scelto questa forma—flessibile e resistente. Attenzione al loro Attacco Parassita."
   },
   MonsterConfig_14092_MonsterName = {
     Text = "Creatura Marina"
@@ -2034,8 +2034,90 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "Il Branco di Hati"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "\"Il Verme Colossale\""
+  MonsterConfig_150109_Desc = {
+    Text = "È il desiderio. È la voracità. È l'avidità.\nÈ la montagna."
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "\"Il Verme della Montagna\""
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "Mostro da Erosione del Recipiente"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "Mostro da Erosione del Recipiente"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "Mostro da Erosione Vegetale B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "Mostro da Erosione Vegetale A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "Mostro da Erosione Vegetale Élite"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "Mostro da Erosione Vegetale Boss"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "Mostro da Erosione Vegetale A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "Mostro da Erosione Vegetale B"
+  },
+  MonsterConfig_153213_MonsterName = {Text = "Nefraea"},
+  MonsterConfig_153987_MonsterName = {
+    Text = "Testo Segnaposto Temporaneo"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "Testo Segnaposto Temporaneo"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "Testo Segnaposto Temporaneo"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "Testo Segnaposto Temporaneo"
   },
   MonsterConfig_20789_Desc = {
     Text = "Uno Studente di Mythag corroso dalla D-melma. Forme contorte, volti desolati."

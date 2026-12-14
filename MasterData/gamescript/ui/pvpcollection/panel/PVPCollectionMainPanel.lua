@@ -32,11 +32,9 @@ function PVPCollectionMainPanel:_BindBpState(binder)
   end)
   binder:BindToText(self.ui.Txt_TemporaryUnLock, function()
     if BattlePassDataUtils.IsCore() then
-      do return LT.Text end
-      return LT.Text, "PVPBPUnLockTxt"
+      return LT.Text("PVPBPUnLockTxt")
     else
-      do return LT.Text end
-      return LT.Text, "PVPBPLockTxt"
+      return LT.Text("PVPBPLockTxt")
     end
   end)
   binder:BindButtonClick(self.ui.TemporaryUnLock, function()
@@ -138,21 +136,18 @@ function PVPCollectionMainPanel:_IsTargetCollectionType(targetType)
 end
 
 function PVPCollectionMainPanel:_GetWeaponCollectionPortrait()
-  do return PVPCollectionDataUtils.GetWeaponCollectionPortrait end
-  return PVPCollectionDataUtils.GetWeaponCollectionPortrait, self.model.selectTid
+  return PVPCollectionDataUtils.GetWeaponCollectionPortrait(self.model.selectTid)
 end
 
 function PVPCollectionMainPanel:_GetKeeperSkillCollectionPortrait()
-  do return PVPCollectionDataUtils.GetKeeperSkillDetailsImage end
-  return PVPCollectionDataUtils.GetKeeperSkillDetailsImage, self.model.selectTid
+  return PVPCollectionDataUtils.GetKeeperSkillDetailsImage(self.model.selectTid)
 end
 
 function PVPCollectionMainPanel:_GetAwakerCollectionName()
   if not self:_IsTargetCollectionType(PVPCollectionType.Awaker) then
     return
   end
-  do return self.model.GetCollectionName, self.model end
-  return self.model.GetCollectionName, self.model, self.model.selectTid
+  return self.model:GetCollectionName(self.model.selectTid)
 end
 
 function PVPCollectionMainPanel:_GetAwakerCollectionSchoolIcon()

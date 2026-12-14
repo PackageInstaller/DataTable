@@ -134,8 +134,7 @@ function UICompCopyBattleStatisticSingleItem:_ApplyTextNameAnchoredOffset(ui, no
 end
 
 function UICompCopyBattleStatisticSingleItem:_GetSingleRowLabel(row)
-  do return CopyBattleStatisticsDataUtils.ResolveSkillRowDisplayLabel end
-  return CopyBattleStatisticsDataUtils.ResolveSkillRowDisplayLabel, row
+  return CopyBattleStatisticsDataUtils.ResolveSkillRowDisplayLabel(row)
 end
 
 function UICompCopyBattleStatisticSingleItem:_GetSkillRowLevelDisplayString(row)
@@ -148,8 +147,7 @@ function UICompCopyBattleStatisticSingleItem:_GetSkillRowLevelDisplayString(row)
     if type(map) == "table" then
       local lv = tonumber(map[CommonDefine.AwakerSkillSlot.Slot_Awake]) or tonumber(map[CommonDefine.AwakerSkillSlot.Slot_Super])
       if lv then
-        do return string.format, "Lv.%s" end
-        return string.format, "Lv.%s", lv, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+        return string.format("Lv.%s", lv)
       end
     end
     return nil
@@ -183,23 +181,20 @@ function UICompCopyBattleStatisticSingleItem:_GetSkillRowLevelDisplayString(row)
   if type(map) == "table" then
     local lv = tonumber(map[skillSlot])
     if lv then
-      do return string.format, "Lv.%s" end
-      return string.format, "Lv.%s", lv, tostring(row.statisticType or "")
+      return string.format("Lv.%s", lv)
     end
   end
   local battleAw = CopyAwakerDataUtils.GetBattleAwakerData(ownerTid)
   local bs = battleAw and battleAw.skills and battleAw.skills[skillSlot]
   local lv2 = bs and tonumber(bs.level or bs.lv)
   if lv2 then
-    do return string.format, "Lv.%s" end
-    return string.format, "Lv.%s", lv2, tostring(row.statisticType or "")
+    return string.format("Lv.%s", lv2)
   end
   local bagAw = AwakerDataUtils.GetAwakerData(ownerTid)
   local gs = bagAw and bagAw.skills and bagAw.skills[skillSlot]
   local lv3 = gs and tonumber(gs.level or gs.lv)
   if lv3 then
-    do return string.format, "Lv.%s" end
-    return string.format, "Lv.%s", lv3
+    return string.format("Lv.%s", lv3)
   end
   return nil
 end

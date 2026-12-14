@@ -11,12 +11,10 @@ function SummonHistoryPage:OnBind(binder)
   local model = binder:createModel(SummonHistoryModel)
   self.model = model
   binder:BindToText(self.ui.Text_Page, function()
-    do return LT.Text end
-    return LT.Text, model.curPageNum
+    return LT.Text(model.curPageNum)
   end)
   binder:BindToText(self.ui.Text_Mtrl_Type, function()
-    do return LT.Text end
-    return LT.Text, "SummonTypeText_" .. model.curSummonType, model.curSummonType
+    return LT.Text("SummonTypeText_" .. model.curSummonType)
   end)
   binder:BindToVisible(self.ui.Icon_Normal_UP, System.fn(self, self.NotReachFirstPage))
   binder:BindToVisible(self.ui.Icon_Disable_UP, System.fn(self, self.ReachFirstPage))

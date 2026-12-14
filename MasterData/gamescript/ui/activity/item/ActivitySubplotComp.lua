@@ -33,8 +33,7 @@ function ActivitySubplotComp:OnBind(binder)
     return not self:_HasUnlocked()
   end)
   binder:BindZ1Button(self.ui.UI_Common_Btn_Level1, System.fn(self, self._OnClickChallenge), nil, function()
-    do return LT.Text end
-    return LT.Text, "SubplotJumpButton"
+    return LT.Text("SubplotJumpButton")
   end)
   binder:SetText(self.ui.Text_Limit_Free, LT.Text("SubplotFreeTips"))
   self:_BindPassReward(binder)
@@ -43,8 +42,7 @@ function ActivitySubplotComp:OnBind(binder)
 end
 
 function ActivitySubplotComp:_GetBgImage()
-  do return ActivityDataUtils.GetBgImage end
-  return ActivityDataUtils.GetBgImage, self.activityTid
+  return ActivityDataUtils.GetBgImage(self.activityTid)
 end
 
 function ActivitySubplotComp:_GetStageGroupTids(activityTid)
@@ -56,8 +54,7 @@ function ActivitySubplotComp:_HasUnlocked()
   if not self.activityData then
     return false
   end
-  do return self.model.CheckCondition, self.model end
-  return self.model.CheckCondition, self.model, self.activityData
+  return self.model:CheckCondition(self.activityData)
 end
 
 function ActivitySubplotComp:_HasGotAllPrize()

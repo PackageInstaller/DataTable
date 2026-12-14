@@ -61,8 +61,7 @@ function PopupReturnBackActivityComp:CheckPopup()
 end
 
 function PopupReturnBackActivityComp:_OnBusySafetyCheck()
-  do return AvgStoryManager.Instance.IsPlaying end
-  return AvgStoryManager.Instance.IsPlaying, AvgStoryManager.Instance
+  return AvgStoryManager.Instance:IsPlaying()
 end
 
 return PopupReturnBackActivityComp

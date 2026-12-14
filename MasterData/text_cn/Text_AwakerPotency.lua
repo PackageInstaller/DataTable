@@ -137,7 +137,7 @@ local Text_AwakerPotency = readonly({
     Text = "笑呵呵玩乐"
   },
   AwakerPotency_13060_PotencyDesc = {
-    Text = "「等价交换」基础回复生命和弃牌回复生命效果提高 20%，每弃掉 1 张牌，额外回复生命同时并获得等量的护盾。"
+    Text = "「等价交换」基础回复生命和弃牌回复生命效果提高 20%，每弃掉 1 张牌，额外回复生命，同时获得等量的护盾。"
   },
   AwakerPotency_13060_PotencyName = {
     Text = "逃离死亡"
@@ -1289,7 +1289,7 @@ local Text_AwakerPotency = readonly({
     Text = "人格深化"
   },
   AwakerPotency_13271_PotencyDesc = {
-    Text = "使索蕾尔接下来 3 张指令卡生效 2 次。本次狂气爆发每造成 1 次伤害，回合结束时回复等同于体质 [Arg1]% 点生命。"
+    Text = "使索蕾尔接下来 3 张指令卡生效 2 次。本次狂气爆发每造成 1 次伤害，回合结束时回复等同于体质 [Arg1]% 生命。"
   },
   AwakerPotency_13271_PotencyName = {
     Text = "无尽蔷薇之欲"
@@ -3202,13 +3202,13 @@ local Text_AwakerPotency = readonly({
     Text = "人格深化"
   },
   AwakerPotency_148465_PotencyDesc = {
-    Text = "「未陨的骑士心」造成的护盾和力量倍率提高 20%，每层「暗涌」使负誓·奥吉尔暴击伤害提高 10%。\n负誓·奥吉尔唤醒体自身、命轮、密契每有 1% 暴击率，「未陨的骑士心」造成的护盾和力量倍率额外提高 0.6%，每层「暗涌」使负誓·奥吉尔暴击伤害额外提高 0.3%。"
+    Text = "「未陨的骑士心」造成的护盾和力量倍率提高 10%，每层「暗涌」使负誓·奥吉尔暴击伤害提高 10%。\n负誓·奥吉尔唤醒体自身、命轮、密契每有 1％ 暴击率，「未陨的骑士心」造成的护盾和力量倍率额外提高 0.3%，每层「暗涌」使负誓·奥吉尔暴击伤害额外提高 0.3%。"
   },
   AwakerPotency_148465_PotencyName = {
     Text = "为扞卫伫立"
   },
   AwakerPotency_148466_PotencyDesc = {
-    Text = "灵知觉醒「与黑沼共生」获得强化，「染罪枪锋」基础伤害提高 100%，额外享受 200% 力量加成，「防御」的护盾提高效果变为 100%。"
+    Text = "灵知觉醒「以身为壁」获得强化，「染罪枪锋」基础伤害提高 200%，额外享受 400% 力量加成，负誓·奥吉尔的「防御」基础护盾提高效果变为 100%。"
   },
   AwakerPotency_148466_PotencyName = {
     Text = "誓约，一如往初"
@@ -3223,10 +3223,10 @@ local Text_AwakerPotency = readonly({
     Text = "获得的力量变为 3 倍。"
   },
   AwakerPotency_148469_PotencyName = {
-    Text = "以我为壁"
+    Text = "致明日的誓约"
   },
   AwakerPotency_148470_PotencyDesc = {
-    Text = "每层「暗涌」使指令卡最终伤害提高效果变为 50%，「未陨的骑士心」每消耗 1 层「暗涌」造成的护盾和力量提高效果变为 50%。"
+    Text = "每层「暗涌」使指令卡最终伤害提高效果变为 50%，「未陨的骑士心」每消耗 1 层「暗涌」造成的基础护盾和力量提高效果变为 50%。"
   },
   AwakerPotency_148470_PotencyName = {
     Text = "为大义殒身"
@@ -3241,10 +3241,127 @@ local Text_AwakerPotency = readonly({
     Text = "人格深化"
   },
   AwakerPotency_148474_PotencyDesc = {
-    Text = "「打击」额外生效 1 次。"
+    Text = "「打击」额外生效 1 次。<TurnUniqueKeywords:回合唯一>：打出「打击」时抽 1 张「染罪枪锋」。"
   },
   AwakerPotency_148474_PotencyName = {
     Text = "为微光铭记"
+  },
+  AwakerPotency_152482_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_152483_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_152484_PotencyDesc = {
+    Text = "「沉睡荒丘之物」获得的永久力量倍率提高 50%。所有魔药材料效果附加使所有敌人本回合受到的主动或触腕伤害提高 10%。"
+  },
+  AwakerPotency_152484_PotencyName = {
+    Text = "神庙契约"
+  },
+  AwakerPotency_152485_PotencyDesc = {
+    Text = "灵知觉醒「羊皮卷轴」获得强化，薇薇安「技能」算力消耗 -1。"
+  },
+  AwakerPotency_152485_PotencyName = {
+    Text = "一生一次的炼制"
+  },
+  AwakerPotency_152486_PotencyDesc = {
+    Text = "生命回复变为 3 倍。"
+  },
+  AwakerPotency_152486_PotencyName = {
+    Text = "黑渊餍足之刻"
+  },
+  AwakerPotency_152487_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_152488_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_152489_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_152490_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_152491_PotencyDesc = {
+    Text = "「天降沸汤」力量加成 +100%，薇薇安唤醒体自身、命轮、密契每有 1% 暴击率额外使力量加成 +5%。「就地取材」使选择的唤醒体临时暴击率 +5%，薇薇安唤醒体自身、命轮、密契每有 1% 暴击率额外使其临时暴击率 +0.25%，该效果受「焚心怒火」加成。"
+  },
+  AwakerPotency_152491_PotencyName = {
+    Text = "王室后裔"
+  },
+  AwakerPotency_152492_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_152493_PotencyDesc = {
+    Text = "回合唯一：薇薇安打出「打击」或「防御」后，抽 1 张其「技能」，优先抽手中没有的「技能」。"
+  },
+  AwakerPotency_152493_PotencyName = {
+    Text = "不洁蟾神"
+  },
+  AwakerPotency_152494_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_152495_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_152496_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_153812_PotencyDesc = {
+    Text = "神王·图鲁造成的伤害、护盾、生命回复临时提高 35%。改为从 10 张当前界域的技能卡中发现 3 张，并立即获得 3 算力。"
+  },
+  AwakerPotency_153812_PotencyName = {
+    Text = "无限亿万光辉"
+  },
+  AwakerPotency_153813_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_153814_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_153815_PotencyDesc = {
+    Text = "「基础打击」和「基础防御」使神王·图鲁获得 3％ 暴击率和暴击伤害，至多 30％。探索中首次触发死亡抵抗时，将一张「过往回声」置入手中。"
+  },
+  AwakerPotency_153815_PotencyName = {
+    Text = "不存在的存在"
+  },
+  AwakerPotency_153816_PotencyDesc = {
+    Text = "「星轨流转」和「基础打击」暴击率 +10% ，神王·图鲁唤醒体自身、命轮、密契每拥有 1 点狂气回充等级，就使「星轨流转」和「基础打击」的暴击率额外提高 0.75%。"
+  },
+  AwakerPotency_153816_PotencyName = {
+    Text = "神王权能"
+  },
+  AwakerPotency_153817_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_153818_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_153819_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_153820_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_153821_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_153822_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_153823_PotencyDesc = {
+    Text = "「万物归一」发现的卡牌获得预备 1。"
+  },
+  AwakerPotency_153823_PotencyName = {
+    Text = "全知全能"
+  },
+  AwakerPotency_153824_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_153825_PotencyName = {
+    Text = "人格深化"
+  },
+  AwakerPotency_153826_PotencyName = {
+    Text = "人格深化"
   },
   AwakerPotency_21727_PotencyDesc = {
     Text = "「七艺，传承美德」获得的护盾和临时力量提高 20%， 若自身处于脆弱状态，「七艺，传承美德」额外获得 33% 的护盾。"
@@ -3520,7 +3637,7 @@ local Text_AwakerPotency = readonly({
     Text = "秘密修行"
   },
   AwakerPotency_78998_PotencyDesc = {
-    Text = "发现 2 组「礼物」不同的「赐福」，每组包含 2 张，选择 1 组置入手中。 使所有敌人永久降低等同于防御力 9% 的力量。"
+    Text = "发现 2 组「礼物」不同，拥有「代价」的「赐福」，每组包含 2 张，选择 1 组置入手中。 使所有敌人永久降低等同于防御力 9% 的力量。"
   },
   AwakerPotency_78998_PotencyName = {
     Text = "童话天衣无缝"
@@ -3536,12 +3653,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79001_PotencyName = {
     Text = "人格深化"
-  },
-  AwakerPotency_79002_PotencyDesc = {
-    Text = "本源沉睡之主造成的伤害、护盾、生命回复临时提高 35%。改为从 10 张当前界域的技能卡中发现 3 张，并立即获得 3 算力。"
-  },
-  AwakerPotency_79002_PotencyName = {
-    Text = "无限亿万光辉"
   },
   AwakerPotency_79003_PotencyName = {
     Text = "人格深化"
@@ -3564,9 +3675,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79009_PotencyName = {
     Text = "人格深化"
   },
-  AwakerPotency_79010_PotencyName = {
-    Text = "人格深化"
-  },
   AwakerPotency_79011_PotencyName = {
     Text = "人格深化"
   },
@@ -3579,15 +3687,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79013_PotencyName = {
     Text = "叩响心智门扉"
   },
-  AwakerPotency_79014_PotencyName = {
-    Text = "人格深化"
-  },
-  AwakerPotency_79016_PotencyDesc = {
-    Text = "「通晓万物之理」变化的指令卡算力消耗 -1。「纵贯时序之翼」额外将一张「灵感」置入手中。"
-  },
-  AwakerPotency_79016_PotencyName = {
-    Text = "无穷智慧"
-  },
   AwakerPotency_79017_PotencyName = {
     Text = "人格深化"
   },
@@ -3595,9 +3694,6 @@ local Text_AwakerPotency = readonly({
     Text = "人格深化"
   },
   AwakerPotency_79020_PotencyName = {
-    Text = "人格深化"
-  },
-  AwakerPotency_79021_PotencyName = {
     Text = "人格深化"
   },
   AwakerPotency_79024_PotencyDesc = {
@@ -3637,9 +3733,6 @@ local Text_AwakerPotency = readonly({
     Text = "人格深化"
   },
   AwakerPotency_79031_PotencyName = {
-    Text = "人格深化"
-  },
-  AwakerPotency_79033_PotencyName = {
     Text = "人格深化"
   },
   AwakerPotency_79034_PotencyName = {
@@ -3698,15 +3791,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79050_PotencyName = {
     Text = "人格深化"
-  },
-  AwakerPotency_79051_PotencyName = {
-    Text = "人格深化"
-  },
-  AwakerPotency_79052_PotencyDesc = {
-    Text = "「万物归一」发现的卡牌获得预备 1。"
-  },
-  AwakerPotency_79052_PotencyName = {
-    Text = "全知全能"
   },
   AwakerPotency_79053_PotencyDesc = {
     Text = "卡拉布每第 7 次打出「打击」或「防御」时，获得 1 层「供奉」并发现 2 张「代价」不同的「赐福」，选择 1 张置入手中。"
@@ -3778,7 +3862,7 @@ local Text_AwakerPotency = readonly({
     Text = "人格深化"
   },
   AwakerPotency_79071_PotencyDesc = {
-    Text = "灵知觉醒「木偶戏场揭幕」获得强化，释放「湮灭」后立刻对所有敌人造成等同于 50％「命运裁断」的纯粹伤害伤害，下次狂气爆发造成的伤害强效和护盾提高 50％。"
+    Text = "灵知觉醒「木偶戏场揭幕」获得强化，释放「湮灭」后立刻对所有敌人造成等同于 50％「命运裁断」的纯粹伤害，下次狂气爆发造成的伤害强效和护盾提高 50％。"
   },
   AwakerPotency_79071_PotencyName = {
     Text = "摩伊赖的终章"
@@ -3799,12 +3883,6 @@ local Text_AwakerPotency = readonly({
     Text = "人格深化"
   },
   AwakerPotency_79076_PotencyName = {
-    Text = "人格深化"
-  },
-  AwakerPotency_79077_PotencyName = {
-    Text = "人格深化"
-  },
-  AwakerPotency_79078_PotencyName = {
     Text = "人格深化"
   },
   AwakerPotency_79079_PotencyName = {
@@ -3858,16 +3936,10 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79093_PotencyName = {
     Text = "人格深化"
   },
-  AwakerPotency_79096_PotencyName = {
-    Text = "人格深化"
-  },
   AwakerPotency_79097_PotencyName = {
     Text = "人格深化"
   },
   AwakerPotency_79098_PotencyName = {
-    Text = "人格深化"
-  },
-  AwakerPotency_79099_PotencyName = {
     Text = "人格深化"
   },
   AwakerPotency_79100_PotencyDesc = {
@@ -3915,9 +3987,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79120_PotencyName = {
     Text = "人格深化"
   },
-  AwakerPotency_79121_PotencyName = {
-    Text = "人格深化"
-  },
   AwakerPotency_79122_PotencyName = {
     Text = "人格深化"
   },
@@ -3948,12 +4017,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79129_PotencyName = {
     Text = "人格深化"
   },
-  AwakerPotency_79131_PotencyDesc = {
-    Text = "「基础打击」和「基础防御」使本源沉睡之主获得 3％ 暴击率和暴击伤害，至多 30％。探索中首次触发死亡抵抗时，将一张「过往回声」置入手中。"
-  },
-  AwakerPotency_79131_PotencyName = {
-    Text = "不存在的存在"
-  },
   AwakerPotency_79132_PotencyDesc = {
     Text = "「生命重构治疗」额外获得 200％ 克莱门汀银钥充能的银钥能量。每移除 1 层「共感」，使克莱门汀造成的基础伤害提高 3%。每场战斗结束后，使克莱门汀造成的基础伤害提高 25％。"
   },
@@ -3965,9 +4028,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79133_PotencyName = {
     Text = "你终将痊愈"
-  },
-  AwakerPotency_79134_PotencyName = {
-    Text = "人格深化"
   },
   AwakerPotency_79135_PotencyName = {
     Text = "人格深化"

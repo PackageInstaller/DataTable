@@ -8,8 +8,7 @@ function RedDotCopyMainEntryWork:Execute()
   if StoryReviewModel.Instance:IsExistMainCopyReviewStoryRedNew() then
     return RedDotDefine.RedDotType.New
   end
-  do return Super.Execute end
-  return Super.Execute, self
+  return Super.Execute(self)
 end
 
 return RedDotCopyMainEntryWork

@@ -10,7 +10,7 @@ local Text_CollectionHall = readonly({
     Text = "Giorno eterno immortale"
   },
   CollectionHall_100442_Desc = {
-    Text = "Nato in una ricca famiglia di mercanti umani, nelle sue vene scorreva tuttavia il sangue di un ghoul. Questa duplice eredità gli conferì un talento unico: la capacità di percepire un mondo invisibile alla gente comune. Un mondo folle e assurdo, dipinto di colori abbaglianti e inebrianti.\nSenza esitazione, Pickman scelse di registrare tutto ciò che vedeva con il suo pennello. Si immerse completamente, affinando le sue abilità fino a raggiungere una maestria artistica sopraffina.\nL'estetica tradizionale rifiutò Pickman in modo categorico; nessuno poteva accettare le sue visioni folli. Sebbene spesso rattristato da questo isolamento, non si arrese mai.\nAlla fine, Pickman abbracciò la Dissoluzione, risvegliando completamente il sangue di ghoul dentro di sé. Si lasciò alle spalle il mondo umano e partì alla volta della città reale dei ghoul. Un giorno, avrebbe svelato a tutti gli splendori fantastici e alienanti del vero mondo."
+    Text = "<Title:Introduzione>\nNato in una ricca famiglia di mercanti umani, nelle sue vene scorreva tuttavia il sangue di un ghoul. Questa duplice eredità gli conferì un talento unico: la capacità di percepire un mondo invisibile alla gente comune. Un mondo folle e assurdo, dipinto di colori abbaglianti e inebrianti.\nSenza esitazione, Pickman scelse di registrare tutto ciò che vedeva con il suo pennello. Si immerse completamente, affinando le sue abilità fino a raggiungere una maestria artistica sopraffina.\nL'estetica tradizionale rifiutò Pickman in modo categorico; nessuno poteva accettare le sue visioni folli. Sebbene spesso rattristato da questo isolamento, non si arrese mai.\nAlla fine, Pickman abbracciò la Dissoluzione, risvegliando completamente il sangue di ghoul dentro di sé. Si lasciò alle spalle il mondo umano e partì alla volta della città reale dei ghoul. Un giorno, avrebbe svelato a tutti gli splendori fantastici e alienanti del vero mondo."
   },
   CollectionHall_100442_LockTip = {
     Text = "Risveglia \"Pickman\""
@@ -22,7 +22,7 @@ Lascia che le preoccupazioni svaniscano e la stanchezza si disperda nel fumo.
 Qui, accanto alle fiamme che riscaldano, riposiamo un poco.]]
   },
   CollectionHall_100458_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Giorno eterno immortale\""
+    Text = "Azzera L'errante \"Tormento Eterno\""
   },
   CollectionHall_100458_Title = {
     Text = "Ristoro al Focolare"
@@ -31,7 +31,7 @@ Qui, accanto alle fiamme che riscaldano, riposiamo un poco.]]
     Text = "Brucia, brucia, che tutto ciò che è tuo sia consumato dalle fiamme.\nPoi, nel fuoco sconfinato, che abbia inizio il funerale per te e per questo mondo!"
   },
   CollectionHall_100459_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Giorno eterno immortale\""
+    Text = "Azzera L'errante \"Tormento Eterno\""
   },
   CollectionHall_100459_Title = {
     Text = "Funerale tra le Fiamme"
@@ -40,7 +40,7 @@ Qui, accanto alle fiamme che riscaldano, riposiamo un poco.]]
     Text = "\"Ho giurato di riportare Tutti a casa, con ogni mezzo necessario.\nPerciò brucerò tutto ciò che sono...\n...e con il fuoco karmico delle stelle, purificherò questo mondo falso, immondo e caotico!\nIn nome mio, Kathigu-Ra!\nOra porto l'alba!\""
   },
   CollectionHall_100460_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Giorno eterno immortale\""
+    Text = "Azzera L'errante \"Tormento Eterno\""
   },
   CollectionHall_100460_Title = {
     Text = "L'Alba che Brucia Ogni Cosa"
@@ -49,7 +49,7 @@ Qui, accanto alle fiamme che riscaldano, riposiamo un poco.]]
     Text = "Il turbinio frenetico in una Frenesia di Caleidoscopio: quel dolce marcio di Peste e cadaveri, il loro sacro profumo.\nAttraverso un mare di dannati, alzi il calice in un brindisi a lei:\nSe la morte è inevitabile, allora danziamo lieti il valzer nel suo Abbraccio; all'ultimo passo della danza, precipiteremo insieme nelle fauci spalancate dell'inferno."
   },
   CollectionHall_100461_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Banchetto di Fiamme\" in difficoltà Difficile"
+    Text = "Azzera L'errante \"Banchetto di Fiamme\": Difficile"
   },
   CollectionHall_100461_Title = {
     Text = "Vino, Fiori e Morte Gloriosa"
@@ -58,7 +58,7 @@ Qui, accanto alle fiamme che riscaldano, riposiamo un poco.]]
     Text = "Molto, molto tempo fa, ella era l'unica Monarca dell'universo, e tutto ciò che lo sguardo abbracciava si piegava al suo Dominio.\nMolto, molto tempo dopo, I Suoi Occhi contemplavano soltanto polvere infinita, e tutto ciò che restava nella sua stretta era desolazione e Silenzio."
   },
   CollectionHall_100462_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Banchetto di Fiamme\""
+    Text = "Azzera L'errante \"Banchetto di Fiamme\""
   },
   CollectionHall_100462_Title = {
     Text = "Regina della Desolazione"
@@ -67,7 +67,7 @@ Qui, accanto alle fiamme che riscaldano, riposiamo un poco.]]
     Text = "È selvaggia, tirannica e volubile. È magnanima, sagace e traboccante di saggezza.\nUna despota depravata, eppure guardiana degli agnelli; elargisce amore e dispensa morte.\nOgni creatura vivente su questa terra deve inginocchiarsi ai suoi piedi, cantando con reverenza il suo nome.\nAnnegati nel ballo della Regina, e poi discendi con lei nelle fiamme nere ed eterne."
   },
   CollectionHall_100463_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Banchetto di Fiamme\""
+    Text = "Azzera L'errante \"Banchetto di Fiamme\""
   },
   CollectionHall_100463_Title = {
     Text = "Banchetto in Onore della Morte"
@@ -76,7 +76,7 @@ Qui, accanto alle fiamme che riscaldano, riposiamo un poco.]]
     Text = "Se un solo ultimo atto le resta prima della fine, riflette, che sia una danza. Che io svuoti il vino più dolce, banchetti con carni speziate, e danzi vorticando finché il mondo non si dissolva in un dorato Delirium.\nQuesto ella esige: quando il mondo giungerà alla fine, che il suo ultimo riflesso nei suoi occhi sia un lucente velo d'oro."
   },
   CollectionHall_100464_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Banchetto di Fiamme\" in difficoltà Difficile"
+    Text = "Azzera L'errante \"Banchetto di Fiamme\": Difficile"
   },
   CollectionHall_100464_Title = {
     Text = "Maschera della Pestilenza"
@@ -85,7 +85,7 @@ Qui, accanto alle fiamme che riscaldano, riposiamo un poco.]]
     Text = "Wanda vedeva il suo passato glorioso riflesso nel lago.\nI suoi ricordi si stavano dissolvendo in sogni illusori: visioni di sé stessa assisa tra rovine infinite, mentre osservava tutto ciò che le apparteneva dissolversi come fantasmi.\nE quando anche quel sogno era sul punto di svanire, l'emissario dal flauto emergeva dalla nebbia, guidandola verso il sentiero del Defunto."
   },
   CollectionHall_100465_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Banchetto di Fiamme\""
+    Text = "Azzera L'errante \"Banchetto di Fiamme\""
   },
   CollectionHall_100465_Title = {
     Text = "Riflesso nel Lago"
@@ -94,7 +94,7 @@ Qui, accanto alle fiamme che riscaldano, riposiamo un poco.]]
     Text = "Dalle stelle eterne, la Presenza che arde in eterno apre i Suoi occhi ancora una volta, riversando potere immortale su questo mondo torbido, corrotto, eppure splendidamente azzurro: un Pianeta radiosamente blu come quando il sole divoratore di cieli discese su di esso per la prima volta, quattro miliardi di anni fa."
   },
   CollectionHall_100466_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Giorno eterno immortale\""
+    Text = "Azzera L'errante \"Tormento Eterno\""
   },
   CollectionHall_100466_Title = {
     Text = "Riunione di Quattro Miliardi di Anni"
@@ -130,7 +130,7 @@ Qui, accanto alle fiamme che riscaldano, riposiamo un poco.]]
     Text = "Lei vaga oltre la memoria e il passato, attraversando il limo della morte e della vita per ricongiungersi a te nel Silenzio."
   },
   CollectionHall_117958_LockTip = {
-    Text = "Completa Livello 7-19"
+    Text = "Completa Stadio 7-19"
   },
   CollectionHall_117958_Title = {
     Text = "Riunione nella bara"
@@ -150,7 +150,7 @@ Ha insistito per esibirsi da sola, altrimenti ti avrebbe messo una pallottola in
 Ad ogni modo, ha finito con un bravo Studente e un lupo in prima fila.]]
   },
   CollectionHall_117960_LockTip = {
-    Text = "Completa il Paesaggio Onirico \"Arrivederci, Terra di Mai\""
+    Text = "Completa il Paesaggio Onirico \"Ci Vediamo nell'Isola che Non C'è\""
   },
   CollectionHall_117960_Title = {
     Text = "Un Monodramma"
@@ -159,7 +159,7 @@ Ad ogni modo, ha finito con un bravo Studente e un lupo in prima fila.]]
     Text = "Mangia, Avery! Guarda, Avery!\nUn ponte tra follia e realtà, costruito di colore e arte!\nSolo noi siamo qui. Solo noi possiamo vedere la verità!"
   },
   CollectionHall_117961_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Dipinto del Mondo Distorto\""
+    Text = "Azzera L'errante \"Tela macabra\""
   },
   CollectionHall_117961_Title = {
     Text = "Benvenuto, Avery!"
@@ -177,7 +177,7 @@ Ad ogni modo, ha finito con un bravo Studente e un lupo in prima fila.]]
     Text = "Ha deciso di abbandonare questo luogo e andare verso l'altra sponda.\nDigli addio, ma non dimenticare Lui.\nLui te lo ricorderà, Lui ti osserverà: quel folle, quel pittore geniale, e la luna sospesa alta nel cielo notturno."
   },
   CollectionHall_117963_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Dipinto del Mondo Distorto\""
+    Text = "Azzera L'errante \"Tela macabra\""
   },
   CollectionHall_117963_Title = {
     Text = "Verso l'Altra Sponda"
@@ -186,7 +186,7 @@ Ad ogni modo, ha finito con un bravo Studente e un lupo in prima fila.]]
     Text = "Cantate! Danzate! Mentre l'idromele e il latte si mescolano alla luce del fuoco, la Fine si avvicina.\nArrampicatevi coi piedi, intrecciate le braccia, baciatevi il collo — Riproduciti, Procrea! Poiché sotto la protezione dell'Albero Madre, un Frammento Residuo dei nostri discendenti un giorno troverà misericordia!"
   },
   CollectionHall_117964_LockTip = {
-    Text = "Completa Livello 7-19"
+    Text = "Completa Stadio 7-19"
   },
   CollectionHall_117964_Title = {
     Text = "Riproduciti, Procrea!"
@@ -195,7 +195,7 @@ Ad ogni modo, ha finito con un bravo Studente e un lupo in prima fila.]]
     Text = "Sconfiggeteci. Poniete fine a noi. E poi, salvateci."
   },
   CollectionHall_117965_LockTip = {
-    Text = "Completa Livello Difficile 8-10"
+    Text = "Completa Stadio Difficile 8-10"
   },
   CollectionHall_117965_Title = {
     Text = "Il Fato Incombe"
@@ -213,7 +213,7 @@ Ad ogni modo, ha finito con un bravo Studente e un lupo in prima fila.]]
     Text = "La carne della Regina è stata corrosa, il popolo di Aram è esiliato tra le sabbie gialle.\nIl tempo è testimoniato attraverso le fessure, dal Defunto, testimone del destino che per centinaia di anni non poté toccare Aram."
   },
   CollectionHall_117967_LockTip = {
-    Text = "Completa Livello Difficile 7-12"
+    Text = "Completa Stadio Difficile 7-12"
   },
   CollectionHall_117967_Title = {
     Text = "Secoli di Testimonianza"
@@ -222,7 +222,7 @@ Ad ogni modo, ha finito con un bravo Studente e un lupo in prima fila.]]
     Text = "Quell'essere indescrivibile, irresistibile, cieco.\nÈ emerso, semi-risvegliato, svelando il Suo dominio orribile e immenso."
   },
   CollectionHall_117969_LockTip = {
-    Text = "Completa Livello Difficile 8-10"
+    Text = "Completa Stadio Difficile 8-10"
   },
   CollectionHall_117969_Title = {
     Text = "L'Autorità Suprema"
@@ -231,7 +231,7 @@ Ad ogni modo, ha finito con un bravo Studente e un lupo in prima fila.]]
     Text = "Silenzio. Avanzare. Il preludio è iniziato da tempo.\nTi accompagnerò verso la Fine Ultima destinata e sublime."
   },
   CollectionHall_117970_LockTip = {
-    Text = "Completa Livello 8-14"
+    Text = "Completa Stadio 8-14"
   },
   CollectionHall_117970_Title = {
     Text = "La grande melodia"
@@ -240,7 +240,7 @@ Ad ogni modo, ha finito con un bravo Studente e un lupo in prima fila.]]
     Text = "Nota bene: questa è una doppia istruzione per la partita —\nNon trattenevi contro gli avversari, e soprattutto, non trattenetevi dai vostri compagni di squadra."
   },
   CollectionHall_117971_LockTip = {
-    Text = "Completa il Paesaggio Onirico \"Arrivederci, Terra di Mai\" in difficoltà ardua"
+    Text = "Completa il Paesaggio Onirico \"Ci Vediamo nell'Isola che Non C'è\" in modalità Difficile"
   },
   CollectionHall_117971_Title = {
     Text = "Niente False Modestie"
@@ -258,7 +258,7 @@ Ad ogni modo, ha finito con un bravo Studente e un lupo in prima fila.]]
     Text = "La \"Cavalleria\" è composta da un quarto di cavalleria e tre quarti di furia bellica."
   },
   CollectionHall_117973_LockTip = {
-    Text = "Completa il Paesaggio Onirico \"Arrivederci, Terra di Mai\""
+    Text = "Completa il Paesaggio Onirico \"Ci Vediamo nell'Isola che Non C'è\""
   },
   CollectionHall_117973_Title = {
     Text = "Il Cavaliere Virtuoso e il Troll"
@@ -269,7 +269,7 @@ La regina di un tempo, la regina dimenticata, attende ancora in una solitudine s
 Attende che il suo sangue e il suo seme vengano portati verso un nuovo mondo, dopo l'Annientamento.]]
   },
   CollectionHall_117974_LockTip = {
-    Text = "Completa Livello 7-19"
+    Text = "Completa Stadio 7-19"
   },
   CollectionHall_117974_Title = {
     Text = "Seme di Abbondanza Grottesca"
@@ -318,7 +318,7 @@ Getta le storie del giardino nel fuoco.]]
     Text = "Se c'è un fucile nel primo atto, deve sparare nell'ultimo.\nHai già concepito la Storia da raccontarle quando vi rincontrerete.\nEra un Sogno: uno che iniziava con una splendida Discesa del Sole e terminava con un tramonto nero come la pece."
   },
   CollectionHall_117979_LockTip = {
-    Text = "Completa il Paesaggio Onirico \"Arrivederci, Terra di Mai\" in difficoltà ardua"
+    Text = "Completa il Paesaggio Onirico \"Ci Vediamo nell'Isola che Non C'è\" in modalità Difficile"
   },
   CollectionHall_117979_Title = {
     Text = "Discesa del Sole"
@@ -327,7 +327,7 @@ Getta le storie del giardino nel fuoco.]]
     Text = "L'idromele è stato versato, gli ospiti d'onore sono giunti. Vi prego, portate nuovi semi a Remouahe! Vi prego, abbandonatevi alla passione intrisa di Desiderio!"
   },
   CollectionHall_117980_LockTip = {
-    Text = "Completa Livello 7-19"
+    Text = "Completa Stadio 7-19"
   },
   CollectionHall_117980_Title = {
     Text = "Momento di Passione"
@@ -336,7 +336,7 @@ Getta le storie del giardino nel fuoco.]]
     Text = "Tempo, vita, vuoto, destino.\nTutti i sogni oscuri, le vaghe realtà, confluiscono ugualmente nel torrente, svanendo senza lasciare traccia, procedendo innanzi, dirigendosi verso il mare."
   },
   CollectionHall_117981_LockTip = {
-    Text = "Completa Livello Difficile 7-12"
+    Text = "Completa Stadio Difficile 7-12"
   },
   CollectionHall_117981_Title = {
     Text = "Verso il Mare"
@@ -345,7 +345,7 @@ Getta le storie del giardino nel fuoco.]]
     Text = "Lei avanza nella sabbia, creando increspature nere. Ti guida, ti sorregge, affidandoti tutto ciò che sorge dalla terra sterile.\nStanotte la luna cela un grande, oscuro segreto. Con una danza, risponde alle tue Domande e ti lascia con un mistero ancora più grande."
   },
   CollectionHall_117982_LockTip = {
-    Text = "Completa Livello 7-19"
+    Text = "Completa Stadio 7-19"
   },
   CollectionHall_117982_Title = {
     Text = "Danza delle Sabbie d'Argento"
@@ -361,7 +361,7 @@ Getta le storie del giardino nel fuoco.]]
     Text = "Presagi funesti e dolci melodie si intrecciarono al suo Avvento. Imperscrutabile com'è, potrebbe essere un amico o un nemico."
   },
   CollectionHall_117984_LockTip = {
-    Text = "Completa Livello 8-14"
+    Text = "Completa Stadio 8-14"
   },
   CollectionHall_117984_Title = {
     Text = "Preludio del Destino"
@@ -370,7 +370,7 @@ Getta le storie del giardino nel fuoco.]]
     Text = "Afferra ogni singola nota e batti il tempo giusto.\nFa' attenzione, sii vigile. Qualsiasi piccolo errore davanti al direttore meticoloso ti condurrà alla rovina totale."
   },
   CollectionHall_117985_LockTip = {
-    Text = "Completa Livello 8-14"
+    Text = "Completa Stadio 8-14"
   },
   CollectionHall_117985_Title = {
     Text = "Mantieni il Ritmo"
@@ -390,7 +390,7 @@ Nei nostri cuori desolati, le rose dimorano nel rosso profondo.]]
     Text = "Abbiamo preparato per te una vacanza perfetta! Ci sono spiagge, sole, partite di pallavolo, vecchi e nuovi amici...\nAssicurati di portare la crema solare, e se vedi il sole cadere, per favore non farti prendere dal panico — è del tutto naturale, in realtà."
   },
   CollectionHall_117987_LockTip = {
-    Text = "Completa il Paesaggio Onirico \"Arrivederci, Terra di Mai\""
+    Text = "Completa il Paesaggio Onirico \"Ci Vediamo nell'Isola che Non C'è\""
   },
   CollectionHall_117987_Title = {
     Text = "Estate a Londinium"
@@ -399,7 +399,7 @@ Nei nostri cuori desolati, le rose dimorano nel rosso profondo.]]
     Text = "Non sei versato nella musica né ami risolvere enigmi.\nMa lui ti intesse nella sinfonia, con calma ed eleganza, presentando il suo indovinello con una misteriosa insolenza."
   },
   CollectionHall_117988_LockTip = {
-    Text = "Completa Livello 8-14"
+    Text = "Completa Stadio 8-14"
   },
   CollectionHall_117988_Title = {
     Text = "L'Enigma del Direttore d'Orchestra"
@@ -450,7 +450,7 @@ Sono simili, eppure dissimili, amici.
 Oh, amico, amico! Tutti hanno bisogno di un amico. Cosa posso offrirti, mio caro amico?]]
   },
   CollectionHall_117993_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Dipinto del Mondo Distorto\""
+    Text = "Azzera L'errante \"Tela macabra\""
   },
   CollectionHall_117993_Title = {
     Text = "Amici dissimili"
@@ -468,7 +468,7 @@ Oh, amico, amico! Tutti hanno bisogno di un amico. Cosa posso offrirti, mio caro
     Text = "Il popolo di Aram ha attraversato il grande deserto. Qui è nato, qui è cresciuto, ed è destinato a prosperare e a perire qui."
   },
   CollectionHall_117995_LockTip = {
-    Text = "Completa Livello 7-19"
+    Text = "Completa Stadio 7-19"
   },
   CollectionHall_117995_Title = {
     Text = "Fine dell'Abbondanza"
@@ -477,7 +477,7 @@ Oh, amico, amico! Tutti hanno bisogno di un amico. Cosa posso offrirti, mio caro
     Text = "Buon bambino, mio caro, possa il Fiume sacro placare i tuoi vagiti mai nati, possano le sue dolci correnti cullare la tua anima che svanisce."
   },
   CollectionHall_117996_LockTip = {
-    Text = "Completa Livello 7-19"
+    Text = "Completa Stadio 7-19"
   },
   CollectionHall_117996_Title = {
     Text = "Restituito al Fiume Sacro"
@@ -495,7 +495,7 @@ Oh, amico, amico! Tutti hanno bisogno di un amico. Cosa posso offrirti, mio caro
     Text = "Il bizzarro nutre l'ispirazione dell'artista, crescendo senza sosta. Il pittore usa il colore per decostruire la realtà; follia e ossessione sbocciano tra linee caotiche."
   },
   CollectionHall_117998_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Dipinto del Mondo Distorto\""
+    Text = "Azzera L'errante \"Tela macabra\""
   },
   CollectionHall_117998_Title = {
     Text = "Arte di Frontiera"
@@ -504,7 +504,7 @@ Oh, amico, amico! Tutti hanno bisogno di un amico. Cosa posso offrirti, mio caro
     Text = "C'è un luogo che si può raggiungere solo in un Sogno di una Notte di Mezza Estate — un'Isola che Non C'è dove potremo finalmente incontrarci di nuovo."
   },
   CollectionHall_117999_LockTip = {
-    Text = "Completa il Paesaggio Onirico \"Arrivederci, Terra di Mai\""
+    Text = "Completa il Paesaggio Onirico \"Ci Vediamo nell'Isola che Non C'è\""
   },
   CollectionHall_117999_Title = {
     Text = "Vacanza nell'Isola che Non C'è"
@@ -513,7 +513,7 @@ Oh, amico, amico! Tutti hanno bisogno di un amico. Cosa posso offrirti, mio caro
     Text = "Il Pittore aveva finalmente trovato la sua arte terrificante. Scostò la tela, e prima di tuffarvisi, invitò un amico in un viaggio folle con un'esplosione caotica di colore."
   },
   CollectionHall_118000_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Dipinto del Mondo Distorto\""
+    Text = "Azzera L'errante \"Tela macabra\""
   },
   CollectionHall_118000_Title = {
     Text = "L'Avventura Folle di un Pittore"
@@ -522,14 +522,14 @@ Oh, amico, amico! Tutti hanno bisogno di un amico. Cosa posso offrirti, mio caro
     Text = "Abbracciano stirpi, fratelli, amanti e Amici del Cuore; offrono sé stessi per dissolversi in una resurrezione oscura e dolce.\nLe loro ossa tornano all'Albero Madre, la loro carne fluisce nel Fiume sacro."
   },
   CollectionHall_118001_LockTip = {
-    Text = "Completa Livello Difficile 7-12"
+    Text = "Completa Stadio Difficile 7-12"
   },
   CollectionHall_118001_Title = {Text = "Madre"},
   CollectionHall_118002_Desc = {
     Text = "Il sole rovente sta morendo, e il vento, una marea di sabbia e polvere, presto lo spegnerà.\nIl sole calante precipita verso il confine tra cielo e sabbia."
   },
   CollectionHall_118002_LockTip = {
-    Text = "Completa Livello 7-19"
+    Text = "Completa Stadio 7-19"
   },
   CollectionHall_118002_Title = {
     Text = "Caduta nelle Sabbie Gialle"
@@ -547,16 +547,16 @@ Oh, amico, amico! Tutti hanno bisogno di un amico. Cosa posso offrirti, mio caro
     Text = "Il Sentiero per reclamare le origini Primordiali del nostro sangue è lastricato di innumerevoli vite. Ruggite contro di esso! Resistete all'inevitabile Distruzione! Riportate la nostra stirpe ad Aram!"
   },
   CollectionHall_118004_LockTip = {
-    Text = "Completa Livello 7-19"
+    Text = "Completa Stadio 7-19"
   },
   CollectionHall_118004_Title = {
-    Text = "Muro della Tempesta"
+    Text = "Muro di tempesta"
   },
   CollectionHall_118005_Desc = {
     Text = "Questa è la realtà, questo è un incubo, questo è il lato d'ombra, questo è un sogno.\nIl folle e il genio sussurrano a turno. Avvicinati, ancora—non distogliere lo sguardo."
   },
   CollectionHall_118005_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Dipinto del Mondo Distorto\""
+    Text = "Azzera L'errante \"Tela macabra\""
   },
   CollectionHall_118005_Title = {
     Text = "Discesa nel Delirio"
@@ -574,7 +574,7 @@ Oh, amico, amico! Tutti hanno bisogno di un amico. Cosa posso offrirti, mio caro
     Text = "Stai all'Allerta. Non solo il tuo vecchio amico ti prenderà a calci... la tua pallavolo."
   },
   CollectionHall_118007_LockTip = {
-    Text = "Completa il Paesaggio Onirico \"Arrivederci, Terra di Mai\""
+    Text = "Completa il Paesaggio Onirico \"Ci Vediamo nell'Isola che Non C'è\""
   },
   CollectionHall_118007_Title = {
     Text = "Il Nuovo Arrivato"
@@ -592,7 +592,7 @@ Oh, amico, amico! Tutti hanno bisogno di un amico. Cosa posso offrirti, mio caro
     Text = "Più vicino, quel dio morto, l'ultimo respiro, un passato Leggendario eppure Sconosciuto, una dipartita congelata e casualmente ritratta."
   },
   CollectionHall_118009_LockTip = {
-    Text = "Completa Livello Difficile 7-12"
+    Text = "Completa Stadio Difficile 7-12"
   },
   CollectionHall_118009_Title = {
     Text = "Campana a Morto del Precursore"
@@ -601,7 +601,7 @@ Oh, amico, amico! Tutti hanno bisogno di un amico. Cosa posso offrirti, mio caro
     Text = "Ciò che discendeva dalle sue labbra era un Oracolo Divino o un decreto regale, grazia celeste o Egoismo.\nLo Spirito dell'albero risuonò con la marionetta, promettendole eterna solitudine nel vuoto."
   },
   CollectionHall_118010_LockTip = {
-    Text = "Completa Livello Difficile 7-12"
+    Text = "Completa Stadio Difficile 7-12"
   },
   CollectionHall_118010_Title = {
     Text = "Oracolo Silente"
@@ -610,7 +610,7 @@ Oh, amico, amico! Tutti hanno bisogno di un amico. Cosa posso offrirti, mio caro
     Text = "Ho dimenticato la Sua forma, ho dimenticato il Suo nome.\nMa abbandonerò il mio Egoismo, sono disposto a trasformarmi in una formica d'argento, in Attesa del Suo Ritorno, in Attesa della Sua rinascita.\nIn Attesa che lei mi abbracci, in Attesa che lei rinneghi quel sospiro."
   },
   CollectionHall_118011_LockTip = {
-    Text = "Completa Livello Difficile 7-12"
+    Text = "Completa Stadio Difficile 7-12"
   },
   CollectionHall_118011_Title = {
     Text = "Per i defunti"
@@ -631,7 +631,7 @@ Si avvicina al suo predestinato, il suo respiro si intreccia al tuo, le vostre f
 China il capo. Offri il collo.]]
   },
   CollectionHall_118013_LockTip = {
-    Text = "Completa Livello 7-19"
+    Text = "Completa Stadio 7-19"
   },
   CollectionHall_118013_Title = {
     Text = "Lei Offre il Suo Collo"
@@ -640,14 +640,14 @@ China il capo. Offri il collo.]]
     Text = "Chiudi gli occhi, e lascia che il suo bacio cada sulle punte delle tue dita.\nPoiché lei ti è così profondamente devota. Il lungo viaggio potrà affaticarti, ma non ti farà mai esitare."
   },
   CollectionHall_118014_LockTip = {
-    Text = "Completa Livello 7-19"
+    Text = "Completa Stadio 7-19"
   },
   CollectionHall_118014_Title = {Text = "Occhio"},
   CollectionHall_118015_Desc = {
     Text = "Spesso si cade in uno stato di torpore e Silenzio Al Crepuscolo — per il sole che si spegne, per i magri tempi felici."
   },
   CollectionHall_118015_LockTip = {
-    Text = "Completa Livello 8-14"
+    Text = "Completa Stadio 8-14"
   },
   CollectionHall_118015_Title = {
     Text = "Al Crepuscolo"
@@ -663,6 +663,15 @@ China il capo. Offri il collo.]]
   },
   CollectionHall_118559_Title = {
     Text = "Comunicazione Virtuale-Reale"
+  },
+  CollectionHall_118561_Desc = {
+    Text = "Potrebbero volerci molti altri secoli prima che qualcuno capisca perché una storia ambientata in una foresta a mezzanotte, sotto una luna di sangue, con Streghe e Veggenti, debba comunque indire un'elezione per scegliere uno sceriffo."
+  },
+  CollectionHall_118561_LockTip = {
+    Text = "Si sblocca nell'evento \"E poi non rimase nessuno\""
+  },
+  CollectionHall_118561_Title = {
+    Text = "<OrangeQuality:Distintivo della polizia>"
   },
   CollectionHall_118563_LockTip = {
     Text = "Sbloccato in: Capitolo 4-10"
@@ -738,7 +747,7 @@ China il capo. Offri il collo.]]
     Text = "<OrangeQuality:Lampada della Salvezza>"
   },
   CollectionHall_118578_Desc = {
-    Text = "Introduci il Fantasma."
+    Text = "Nel profondo dei sogni."
   },
   CollectionHall_118578_LockTip = {
     Text = "Sbloccato in: Indagine"
@@ -793,6 +802,15 @@ Attenzione, stanno arrivando.]]
   CollectionHall_118586_Title = {
     Text = "<OrangeQuality:Immagine Dimensionale>"
   },
+  CollectionHall_118589_Desc = {
+    Text = "Un simbolo di cavalierato, dorato e concesso dal re.\nEppure, da semplice scudiero, gli fu concesso soltanto un paio di speroni d'argento. Quanto alla promessa dorata... quella speranza è stata recisa molto tempo fa."
+  },
+  CollectionHall_118589_LockTip = {
+    Text = "Sbloccato nell'evento \"Se la gloria dovesse svanire\""
+  },
+  CollectionHall_118589_Title = {
+    Text = "<OrangeQuality:Sperone cerimoniale>"
+  },
   CollectionHall_118592_LockTip = {
     Text = "Sbloccato in: Capitolo 7-11"
   },
@@ -822,7 +840,7 @@ Din, din, ha fame, lo sai.]]
     Text = "<RedQuality:Campana del Lamento>"
   },
   CollectionHall_118597_Desc = {
-    Text = "\"Questo incensiere è stato forgiato imitando l'artigianato di Lemuria, possa aiutarti a dormire serenamente ogni notte. Da Miryam.\""
+    Text = "\"Questo incensiere è stato forgiato imitando l'artigianato di Lemuria, possa aiutarti a dormire serenamente ogni notte. \nDa Miryam.\""
   },
   CollectionHall_118597_LockTip = {
     Text = "Sbloccato in: Evento \"Rito della Nascita Divina\""
@@ -996,7 +1014,7 @@ Il Faticante teme il cambiamento, teme che le cose sfuggano al suo controllo, e 
     Text = "<OrangeQuality:Armatura di Osso di Balena>"
   },
   CollectionHall_118628_Desc = {
-    Text = "Nella visuale, assisteremo alla nascita dell'\"arte\"."
+    Text = "Nella Visione, assisteremo alla nascita dell'\"arte\"."
   },
   CollectionHall_118628_LockTip = {
     Text = "Sbloccato in: Evento \"Il Lato Oscuro della Tela\""
@@ -1074,7 +1092,7 @@ La signorina Vortice insiste che questa sia una Reliquia.
   },
   CollectionHall_121154_Title = {Text = "Paradiso"},
   CollectionHall_121341_Desc = {
-    Text = "La \"Principessa\" ha abbracciato pienamente il suo ruolo: ora è la \"Madre Divina,\" incaricata di nutrire il \"Feto Divino\"—l'essere cruciale all'interno dell'Ordine dei Navigatori. \nUn tempo era una ragazza che cercava disperatamente la libertà, intraprendendo lo stesso viaggio di fuga a bordo della Sona-nyl documentato da Murphy di Mythag. \nEppure, in un mondo privo di benevoli custodi, il destino spezzò brutalmente il nobile collo del giovane cigno. \nLa sua stirpe contorta la avviluppò senza tregua; nemmeno la morte del suo corpo poté offrirle scampo. Si costringe a ripetere, ancora e ancora, \"Io sono la nobile Madre Divina,\" usando la frase come un mero atto di autosuggestione e persuasione. \nResta solo l'obbedienza, solo la compulsione a obbedire. Sottomettersi al falso oracolo, cedere all'assurdo destino. Solo allora, dall'infinita amarezza della sua esistenza, può assaporare con riluttanza un accenno di dolce, fugace fantasia."
+    Text = "<Title:Introduzione>\nLa \"Principessa\" ha abbracciato pienamente il suo ruolo: ora è la \"Madre Divina,\" incaricata di nutrire il \"Feto Divino\"—l'essere cruciale all'interno dell'Ordine dei Navigatori. \nUn tempo era una ragazza che cercava disperatamente la libertà, intraprendendo lo stesso viaggio di fuga a bordo della Sona-nyl documentato da Murphy di Mythag. \nEppure, in un mondo privo di benevoli custodi, il destino spezzò brutalmente il nobile collo del giovane cigno. \nLa sua stirpe contorta la avviluppò senza tregua; nemmeno la morte del suo corpo poté offrirle scampo. Si costringe a ripetere, ancora e ancora, \"Io sono la nobile Madre Divina,\" usando la frase come un mero atto di autosuggestione e persuasione. \nResta solo l'obbedienza, solo la compulsione a obbedire. Sottomettersi al falso oracolo, cedere all'assurdo destino. Solo allora, dall'infinita amarezza della sua esistenza, può assaporare con riluttanza un accenno di dolce, fugace fantasia."
   },
   CollectionHall_121341_LockTip = {
     Text = "Risveglia \"Murphy: Falsonata\""
@@ -1101,7 +1119,7 @@ Molto, molto tempo dopo, finalmente si canta una ballata degli Uccelli Gemelli.
 Parla della redenzione attraverso la resurrezione, delle anime gemelle che furono legate insieme.]]
   },
   CollectionHall_121382_LockTip = {
-    Text = "Completa il Paesaggio Onirico \"Oltre i cieli: Parte II\""
+    Text = "Clear Dreamscape \"Beyond the Skies: Part II\""
   },
   CollectionHall_121382_Title = {
     Text = "Ballata degli Uccelli Senz'Ali"
@@ -1110,7 +1128,7 @@ Parla della redenzione attraverso la resurrezione, delle anime gemelle che furon
     Text = "Il giovane pagò il prezzo richiesto per tutto ciò che era effimero.\nOra, solo lo scettro silente gli fa compagnia.\nIl giovane re si addormenterà, e nei suoi sogni incontrerà la fine del mondo."
   },
   CollectionHall_121383_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Giorno dell'Incoronazione\""
+    Text = "Azzera L'errante \"Giorno dell'incoronazione\""
   },
   CollectionHall_121383_Title = {
     Text = "Terra Sconfinata di Dolore e Solitudine"
@@ -1121,7 +1139,7 @@ Ti circondano, ti venerano, ti accompagnano.
 Spiegano le vele verso il Creatore.]]
   },
   CollectionHall_121384_LockTip = {
-    Text = "Completa Livello 9-11"
+    Text = "Azzera Eredità Sbiadita Finale 9-11"
   },
   CollectionHall_121384_Title = {
     Text = "Spiega le Vele verso il Dio Creatore"
@@ -1130,7 +1148,7 @@ Spiegano le vele verso il Creatore.]]
     Text = "Quelle sono ali rinascite dalla distruzione, ottenute attraverso il sacrificio in cambio della libertà.\nLa profezia del destino si è compiuta. Nel rimorso amaro, egli giura che i debiti di sangue saranno ripagati col sangue."
   },
   CollectionHall_121385_LockTip = {
-    Text = "Completa il Paesaggio Onirico \"Oltre i cieli: Parte II\""
+    Text = "Clear Dreamscape \"Beyond the Skies: Part II\""
   },
   CollectionHall_121385_Title = {
     Text = "Quando Sorge la Tempesta"
@@ -1139,7 +1157,7 @@ Spiegano le vele verso il Creatore.]]
     Text = "Sin dal principio dell'assurdo e caotico sogno, Loro erano destinati ad affrontare il proprio fato.\nEppure hanno vissuto troppo, e definito troppo.\nHanno deciso, con il massimo grado di sanità mentale che un essere umano possa conservare, di volgere lo sguardo alla propria origine: La Volontà Suprema."
   },
   CollectionHall_121386_LockTip = {
-    Text = "Completa Livello 9-11"
+    Text = "Azzera Eredità Sbiadita Finale 9-11"
   },
   CollectionHall_121386_Title = {
     Text = "Guerra del Destino Primordiale"
@@ -1148,7 +1166,7 @@ Spiegano le vele verso il Creatore.]]
     Text = "Ottenere, perdere, recidere, Sacrificare.\nL'eroe ha pagato fino all'ultimo il prezzo, e l'Autorità di custodire il Tesoro segreto è la Loro ricompensa."
   },
   CollectionHall_121387_LockTip = {
-    Text = "Completa Livello 9-13"
+    Text = "Completa Stadio 9-13"
   },
   CollectionHall_121387_Title = {
     Text = "Occhio Senza Pupilla"
@@ -1157,7 +1175,7 @@ Spiegano le vele verso il Creatore.]]
     Text = "Si cinse da solo la corona; si incatenò da solo al trono.\nQuello fu un calore breve e illusorio; quella fu la gloria passata destinata a dissolversi."
   },
   CollectionHall_121388_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Giorno dell'Incoronazione\""
+    Text = "Azzera L'errante \"Giorno dell'incoronazione\""
   },
   CollectionHall_121388_Title = {
     Text = "Il Viaggio Solitario del Giovane Re"
@@ -1175,7 +1193,7 @@ Spiegano le vele verso il Creatore.]]
     Text = "Nessuna leggenda completa è priva di nemici divenuti alleati."
   },
   CollectionHall_121390_LockTip = {
-    Text = "Completa Livello Difficile 9-10"
+    Text = "Azzera i primi 10 Stadi di Eredità Sbiadita Finale: Difficile"
   },
   CollectionHall_121390_Title = {
     Text = "Nemici, Amici"
@@ -1184,13 +1202,13 @@ Spiegano le vele verso il Creatore.]]
     Text = "D'ora in avanti, ti ergi come Custode tra i molti studenti e studiosi di Mythag."
   },
   CollectionHall_121391_LockTip = {
-    Text = "Completa Livello Difficile 9-11"
+    Text = "Completa Stadio Difficile 9-11"
   },
   CollectionHall_121392_Desc = {
     Text = "Possiamo essere istanti fugaci nell'eternità, granelli di sabbia in un torrente furioso.\nEppure la nostra preziosa eternità risiede in questo mondo ordinario, poiché non importa quanto folle e caotico divenga il mondo—\nla dignità umana sarà edificata sullo splendore della ragione."
   },
   CollectionHall_121392_LockTip = {
-    Text = "Completa Livello 9-11"
+    Text = "Azzera Eredità Sbiadita Finale 9-11"
   },
   CollectionHall_121392_Title = {
     Text = "Inno Eterno"
@@ -1199,7 +1217,7 @@ Spiegano le vele verso il Creatore.]]
     Text = "Gli avventurieri si tuffarono a capofitto nelle fiabe; ogni fiaba era uguale, con bestie, diavoli, fate e l'ignoto oltre.\nMa alla fine della fiaba, oltre la libertà fugace e i desideri sfuggenti, giace un cuore finto che egli è condannato a portare."
   },
   CollectionHall_121393_LockTip = {
-    Text = "Completa il Paesaggio Onirico \"Oltre i cieli: Parte II\""
+    Text = "Clear Dreamscape \"Beyond the Skies: Part II\""
   },
   CollectionHall_121393_Title = {
     Text = "Verso le Stelle"
@@ -1235,7 +1253,7 @@ Spiegano le vele verso il Creatore.]]
     Text = "Chiama il mio nome, ti prego, prima dell'alba che mi condanna all'oblio."
   },
   CollectionHall_121397_LockTip = {
-    Text = "Completa Livello Difficile 9-11"
+    Text = "Completa Stadio Difficile 9-11"
   },
   CollectionHall_121397_Title = {
     Text = "Ex Oblivione @2"
@@ -1256,7 +1274,7 @@ Per risolvere rapidamente questa anomalia dello Spazio Fasico, non hai altra sce
     Text = "I futuri viandanti, sotto il peso del gravoso dono, troveranno questa nota a piè di pagina:\nColui che fuggì la corona dell'eroe divenne l'eroe; colui che ebbe cari i suoi amici li perse tutti, tranne uno."
   },
   CollectionHall_121399_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Giorno dell'Incoronazione\""
+    Text = "Azzera L'errante \"Giorno dell'incoronazione\""
   },
   CollectionHall_121399_Title = {
     Text = "Camminerò da Solo"
@@ -1265,7 +1283,7 @@ Per risolvere rapidamente questa anomalia dello Spazio Fasico, non hai altra sce
     Text = "Liberarsi dal Signore, ergersi dinanzi al Signore, sfidare il Signore.\nLa tua storia non è nota a nessuno, eppure il tuo ricordo dovrà Sopportare per sempre insieme al mondo."
   },
   CollectionHall_121400_LockTip = {
-    Text = "Completa Livello 9-13"
+    Text = "Completa Stadio 9-13"
   },
   CollectionHall_121400_Title = {
     Text = "Il Dio Cieco e Idiota"
@@ -1274,7 +1292,7 @@ Per risolvere rapidamente questa anomalia dello Spazio Fasico, non hai altra sce
     Text = "Tutto cessa di avere significato, e così ti trovi qui.\nTutto ciò che è accaduto in passato costituisce l'intero significato — come definito da te stesso — perché tu possa trovarti qui."
   },
   CollectionHall_121401_LockTip = {
-    Text = "Completa Livello 9-13"
+    Text = "Completa Stadio 9-13"
   },
   CollectionHall_121401_Title = {
     Text = "Esistenzialismo"
@@ -1283,7 +1301,7 @@ Per risolvere rapidamente questa anomalia dello Spazio Fasico, non hai altra sce
     Text = "È Il Sentiero verso di Loro; è Il Sentiero lontano da Loro.\nTutto sta per separarsi, per finire, per ricominciare.\nLa figura dinanzi al Cancello ha da allora iniziato una lunga Attesa, in Attesa della Chiave d'argento che guidi il tuo cammino verso casa."
   },
   CollectionHall_121402_LockTip = {
-    Text = "Completa Livello 9-13"
+    Text = "Completa Stadio 9-13"
   },
   CollectionHall_121402_Title = {
     Text = "Il Sentiero verso di Loro"
@@ -1292,7 +1310,7 @@ Per risolvere rapidamente questa anomalia dello Spazio Fasico, non hai altra sce
     Text = "I fili di possibilità di Loro si divisero, conversero e si dispersero.\nFinché l'unico e solo salvatore giunse, finché Loro infine varcarono la soglia dell'unica e sola Fine Ultima."
   },
   CollectionHall_121403_LockTip = {
-    Text = "Completa Livello Difficile 9-10"
+    Text = "Azzera i primi 11 Stadi di Eredità Sbiadita Finale: Difficile"
   },
   CollectionHall_121403_Title = {
     Text = "L'Unica Vera Fine"
@@ -1301,7 +1319,7 @@ Per risolvere rapidamente questa anomalia dello Spazio Fasico, non hai altra sce
     Text = "Il giovane re accettò il patto.\n\"Il mio regno sarà salvo e intatto,\" disse."
   },
   CollectionHall_121404_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Giorno dell'Incoronazione\""
+    Text = "Azzera L'errante \"Giorno dell'incoronazione\""
   },
   CollectionHall_121404_Title = {
     Text = "Coronazione"
@@ -1319,7 +1337,7 @@ Per risolvere rapidamente questa anomalia dello Spazio Fasico, non hai altra sce
     Text = "Il Creatore ha posato su di te Il Suo Sguardo, e tu hai perforato il Suo occhio."
   },
   CollectionHall_121406_LockTip = {
-    Text = "Completa Livello 9-13"
+    Text = "Completa Stadio 9-13"
   },
   CollectionHall_121406_Title = {
     Text = "Lo Sguardo della Fine"
@@ -1330,7 +1348,7 @@ Guerriero. Vendicatore. Schiavo. Padrone. Mercante.
 Stessa posizione? Posizioni diverse? La stessa posizione.]]
   },
   CollectionHall_121407_LockTip = {
-    Text = "Completa Livello 9-11"
+    Text = "Azzera Eredità Sbiadita Finale 9-11"
   },
   CollectionHall_121407_Title = {
     Text = "Canto di Battaglia del Multiverso"
@@ -1339,7 +1357,7 @@ Stessa posizione? Posizioni diverse? La stessa posizione.]]
     Text = "Sai che non stai combattendo per qualcosa di grandioso.\nÈ per marinare la scuola, per i compiti, per i dolci, per gli amici, per il calore del focolare, per oziare nelle ore vuote.\nSei soltanto una persona ordinaria, una che muore per un giorno ordinario."
   },
   CollectionHall_121408_LockTip = {
-    Text = "Completa Livello Difficile 9-11"
+    Text = "Completa Stadio Difficile 9-11"
   },
   CollectionHall_121408_Title = {
     Text = "Martire per un Giorno Ordinario"
@@ -1348,7 +1366,7 @@ Stessa posizione? Posizioni diverse? La stessa posizione.]]
     Text = "Gli animali, tutti gli animali superiori, sono inevitabilmente governati dai comportamenti sociali.\nEppure lei cammina verso la morte di propria volontà e, come desiderato, decostruisce la verità.\nUna geniale folle senza pari, preferisce portare la distruzione con le proprie mani, concedendo agli esseri senzienti la liberazione dal consumare l'arsenico chiamato Speranza."
   },
   CollectionHall_121409_LockTip = {
-    Text = "Completa Livello 9-13"
+    Text = "Completa Stadio 9-13"
   },
   CollectionHall_121409_Title = {
     Text = "Decostruzione del Comportamento Comunitario"
@@ -1357,7 +1375,7 @@ Stessa posizione? Posizioni diverse? La stessa posizione.]]
     Text = "Un flusso incessante di acqua amara fu inviato da Lui dagli alti cieli, raccogliendosi, confluendo;\nfinché non formò il fiume che siamo destinati ad attraversare prima che la nostra carne e il nostro sangue si intreccino."
   },
   CollectionHall_121410_LockTip = {
-    Text = "Completa il Paesaggio Onirico \"Oltre i cieli: Parte II\""
+    Text = "Clear Dreamscape \"Beyond the Skies: Part II\""
   },
   CollectionHall_121410_Title = {
     Text = "Fiume Amaro"
@@ -1366,7 +1384,7 @@ Stessa posizione? Posizioni diverse? La stessa posizione.]]
     Text = "Si congedarono con l'aspettativa di un ricongiungimento.\nPoiché questa è l'Amata, poiché la morte dell'Amata non è segnata dal fato."
   },
   CollectionHall_121411_LockTip = {
-    Text = "Completa Livello 9-11"
+    Text = "Azzera Eredità Sbiadita Finale 9-11"
   },
   CollectionHall_121411_Title = {
     Text = "La Morte di una Persona Amata"
@@ -1375,7 +1393,7 @@ Stessa posizione? Posizioni diverse? La stessa posizione.]]
     Text = "Fermati, riprendi fiato.\nAnche se l'argomento in questione è l'apocalisse, non Tutti hanno l'occasione di affrontare tre mentori così monumentali contemporaneamente."
   },
   CollectionHall_121412_LockTip = {
-    Text = "Completa Livello 9-13"
+    Text = "Completa Stadio 9-13"
   },
   CollectionHall_121412_Title = {Text = "Intermezzo"},
   CollectionHall_121413_Desc = {
@@ -1393,7 +1411,7 @@ In Traphase, ogni volta che giochi una carta, un bagliore di memoria dorata guiz
     Text = "La Follia, preludio alla distruzione, è la logica soggiacente del mondo ordinato.\nPerirà Esso? Il mondo sarà distrutto?\nNessuno lo sa.\nMa dinanzi al Creatore, la follia sta alimentando la rinascita di Loro e del mondo."
   },
   CollectionHall_121414_LockTip = {
-    Text = "Completa Livello 9-11"
+    Text = "Azzera Eredità Sbiadita Finale 9-11"
   },
   CollectionHall_121414_Title = {
     Text = "Fuga della Follia"
@@ -1402,14 +1420,16 @@ In Traphase, ogni volta che giochi una carta, un bagliore di memoria dorata guiz
     Text = "Qual è la cosa più irrazionale al mondo?\nEsso. Non ha scopo, non nutre rancori, non distingue il bene dal male.\nDesidera soltanto, al risveglio, ridurre in polvere e cenere tutto ciò che è sorto nel sogno."
   },
   CollectionHall_121415_LockTip = {
-    Text = "Completa Livello 9-13"
+    Text = "Completa Stadio 9-13"
   },
-  CollectionHall_121415_Title = {Text = "Percossa"},
+  CollectionHall_121415_Title = {
+    Text = "Carne in Polvere"
+  },
   CollectionHall_121416_Desc = {
     Text = "In quanto Frammento unico, diventare un dio è semplice.\nAllora, qual è il prezzo?"
   },
   CollectionHall_121416_LockTip = {
-    Text = "Completa Livello 9-13"
+    Text = "Completa Stadio 9-13"
   },
   CollectionHall_121416_Title = {
     Text = "Ascensione alla Divinità"
@@ -1418,7 +1438,7 @@ In Traphase, ogni volta che giochi una carta, un bagliore di memoria dorata guiz
     Text = "Nel lungo arco della civiltà umana, abbiamo costruito innumerevoli cose.\nVi sono materia, Spirito; vi sono sopravvivenza, amore, conflitto e guerra.\nEppure, tutto ciò non è che l'insignificante rumore nel sogno del Creatore, e una raccolta fittizia che abbiamo trascurato di decifrare."
   },
   CollectionHall_121417_LockTip = {
-    Text = "Completa Livello 9-13"
+    Text = "Completa Stadio 9-13"
   },
   CollectionHall_121417_Title = {
     Text = "Collezione Fittizia"
@@ -1427,7 +1447,7 @@ In Traphase, ogni volta che giochi una carta, un bagliore di memoria dorata guiz
     Text = "Il più codardo Custode nella storia di Mythag morì in una beatitudine assoluta."
   },
   CollectionHall_121418_LockTip = {
-    Text = "Completa Livello Difficile 9-11"
+    Text = "Completa Stadio Difficile 9-11"
   },
   CollectionHall_121418_Title = {
     Text = "L'Eroe Decise di Fuggire"
@@ -1457,7 +1477,7 @@ In Traphase, ogni volta che giochi una carta, un bagliore di memoria dorata guiz
     Text = "Esistono possibilità di un secondo incontro, persino con un Infante che non dovrebbe esistere, o un dio nato da un errore."
   },
   CollectionHall_124124_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124124_Title = {
     Text = "Secondo Incontro"
@@ -1466,7 +1486,7 @@ In Traphase, ogni volta che giochi una carta, un bagliore di memoria dorata guiz
     Text = "Oh... quindi esiste un finale ancora peggiore."
   },
   CollectionHall_124125_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124125_Title = {
     Text = "La Morte di Lei, di Lui e di Esso"
@@ -1475,7 +1495,7 @@ In Traphase, ogni volta che giochi una carta, un bagliore di memoria dorata guiz
     Text = "Come descriveresti un compagno che se n'è andato all'apice del suo splendore?\nNon parlare della sua brillantezza. Descrivi il freddo metallo del suo braccio; descrivi la fragranza di cedro che indugiava nella sua scia."
   },
   CollectionHall_124126_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124126_Title = {Text = "Cedro"},
   CollectionHall_124127_Desc = {
@@ -1484,7 +1504,7 @@ Qualcuno ti attende alla fine del tuo viaggio. Lo sai a memoria.
 Ma non sei ancora fuggito. Ancora una volta precipiti dall'alto.]]
   },
   CollectionHall_124127_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-10: Difficile"
+    Text = "Azzera Regno Astrale Capitolo 4 \"Paradiso\" Difficile"
   },
   CollectionHall_124127_Title = {Text = "La Caduta"},
   CollectionHall_124128_Desc = {
@@ -1493,7 +1513,7 @@ Il bambino non appartiene alla madre. "Lui" ha preso la Sua decisione: tutti dev
 Restare nel Suo dolce paradise, che perdura in eterno.]]
   },
   CollectionHall_124128_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-10: Difficile"
+    Text = "Azzera Regno Astrale Capitolo 4 \"Paradiso\" Difficile"
   },
   CollectionHall_124128_Title = {
     Text = "Dolce Paradise"
@@ -1502,7 +1522,7 @@ Restare nel Suo dolce paradise, che perdura in eterno.]]
     Text = "Sei arrivato troppo tardi. Questa versione di lei non è riuscita a fuggire.\nÈ stata spartita e divorata; è rimasta sola e inerme, legata a un falso cordone ombelicale."
   },
   CollectionHall_124129_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124129_Title = {
     Text = "Falso Cordone Ombelicale"
@@ -1511,7 +1531,7 @@ Restare nel Suo dolce paradise, che perdura in eterno.]]
     Text = "3,14159@2, 3,141592@3, 3,14159265@4...\nÈ un cerchio infinito nella neve, un Pi greco crudele, senza fine."
   },
   CollectionHall_124130_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-10: Difficile"
+    Text = "Azzera Regno Astrale Capitolo 4 \"Paradiso\" Difficile"
   },
   CollectionHall_124130_Title = {
     Text = "\"3,14159@4\""
@@ -1520,7 +1540,7 @@ Restare nel Suo dolce paradise, che perdura in eterno.]]
     Text = "Ancora una volta, sei arrivato troppo tardi. Non indugiare. Più in fretta, ancora più in fretta.\nCorri verso il prossimo finale."
   },
   CollectionHall_124131_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124131_Title = {
     Text = "Un Finale Possibile"
@@ -1529,7 +1549,7 @@ Restare nel Suo dolce paradise, che perdura in eterno.]]
     Text = "Abbracciami, mio caro bambino, mio caro... padre, mio destino."
   },
   CollectionHall_124132_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-10: Difficile"
+    Text = "Azzera Regno Astrale Capitolo 4 \"Paradiso\" Difficile"
   },
   CollectionHall_124132_Title = {
     Text = "Nel Grembo Oscuro di Sua Figlia"
@@ -1538,7 +1558,7 @@ Restare nel Suo dolce paradise, che perdura in eterno.]]
     Text = "Il cielo sta per rischiararsi. Diamo il nostro addio a ieri.\nAddio alla sofferenza, all'assurdità e alla confusione di ieri, e benvenuto a un domani più luminoso in cui ciascuno prenderà la propria strada."
   },
   CollectionHall_124133_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-10: Difficile"
+    Text = "Azzera Regno Astrale Capitolo 4 \"Paradiso\" Difficile"
   },
   CollectionHall_124133_Title = {
     Text = "Addio all'Alba"
@@ -1547,7 +1567,7 @@ Restare nel Suo dolce paradise, che perdura in eterno.]]
     Text = "Tra lei e la realtà, tra lei e l'illusione, un piccolo scudo è stato innalzato:\nUno scudo cotto con farina, uova, limone, miele, zucchero, lievito e burro."
   },
   CollectionHall_124134_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124134_Title = {
     Text = "Scudo di Pasta"
@@ -1556,7 +1576,7 @@ Restare nel Suo dolce paradise, che perdura in eterno.]]
     Text = "Il mondo gira come ha sempre fatto: il figlio dipende dalla Madre; il figlio mente alla Madre."
   },
   CollectionHall_124135_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124135_Title = {
     Text = "Accordo del Narratore di Menzogne"
@@ -1568,7 +1588,7 @@ Dio, oh dio...
 Non sei altro che un errore ridicolo, una falsa menzogna.]]
   },
   CollectionHall_124136_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-10: Difficile"
+    Text = "Azzera Regno Astrale Capitolo 4 \"Paradiso\" Difficile"
   },
   CollectionHall_124136_Title = {
     Text = "La Divinità Putrescente"
@@ -1577,7 +1597,7 @@ Non sei altro che un errore ridicolo, una falsa menzogna.]]
     Text = "Quieta ora, quieta, mia cara nata dal mare. Lascia che la luna nera proietti la sua luce sulle tue tenebre di fasce, e sprofondi il tuo Dormiveglia di un miliardo di millenni nell'eterna Illusione."
   },
   CollectionHall_124137_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124137_Title = {
     Text = "Chiaro di Luna Nera"
@@ -1588,7 +1608,7 @@ Corriamo. Due pesci compiono un salto nell'acqua.
 Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e vagare in esilio fianco a fianco.]]
   },
   CollectionHall_124138_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124138_Title = {
     Text = "Esilio Segreto"
@@ -1597,7 +1617,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Il Padre genera una Figlia. La Figlia poi concepisce il proprio Padre.\nIllusione, inversione — il destino ciclico, eternamente ripetuto, in cui ella è caduta."
   },
   CollectionHall_124139_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124139_Title = {
     Text = "Gravidanza di Menzogne Pervasive"
@@ -1606,7 +1626,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Cosa c'è di più terribile della morte e del dolore?\nPer te, questa non è una domanda difficile."
   },
   CollectionHall_124140_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124140_Title = {
     Text = "Ritorno al Primordiale"
@@ -1615,14 +1635,14 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Lei e Lei hanno ciascuna le proprie devozioni; Lui e Lui custodiscono ciascuno la propria ribellione e lealtà.\nLei tessé una menzogna colossale; Lui e Lui e Lei e Lei scelsero tutti di recitare la propria parte.\nFocolare. Tutti insieme formarono un dolce, inseparabile focolare."
   },
   CollectionHall_124141_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124141_Title = {Text = "Casa"},
   CollectionHall_124142_Desc = {
     Text = "Invochiamo il nome del Reame Divino che sorge dal mare — Lemuria, Lemuria."
   },
   CollectionHall_124142_LockTip = {
-    Text = "Si sblocca dopo aver completato Capitolo Astrale 4-16"
+    Text = "Azzera Regno Astrale 4-16"
   },
   CollectionHall_124142_Title = {Text = "Lemuria"},
   CollectionHall_124224_LockTip = {
@@ -1638,7 +1658,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Ossa della Fame Immortale"
   },
   CollectionHall_124397_Desc = {
-    Text = "Molti anni dopo, dinanzi ai navigatori prostrati in preghiera, Murphy: Falsonata avrebbe ricordato quel lontano pomeriggio in cui la \"Madre\" le raccontò la storia del polpo dagli anelli blu.\n\nLa reliquia nel barattolo era morbida e abbagliante, con uno strano, etereo blu che fluttuava nell'acqua, inducendo la sua giovane persona ad avvicinarsi involontariamente.\n\nNel frattempo, Miryam le accarezzava il capo, costringendola con una forza innegabile a guardare l'angolo buio della cabina — là giaceva il corpo senza vita di un navigatore, accasciato al suolo, che presentava un pallido vuoto come se fosse stato prosciugato di ogni tossina.\n\n\"Ricorda, ciò che nell'oceano è più tranquillo e letale è spesso ciò che è più bello.\"\n\nLa luce fredda riflessa dal barattolo di vetro illuminava la sua silhouette compassionevole, e Murphy: Falsonata avvertì una paura avvolta di bellezza.\n\n\nIl tempo trascorse silenzioso al ritmo delle stelle, e Murphy: Falsonata rimase capricciosa come sempre, eppure imparò a tacere e osservare.\n\n\"Lemuria, Lemuria...\"\n\nFinché, sull'altare, quel volto solitamente calmo e gentile non fu gradualmente macchiato dalla follia, ella comprese infine di non aver mai veramente conosciuto Miryam.\n\nLa mano che le accarezzava il capo, la sua dolce madre, poteva anche infliggere la più dura punizione ai nemici del Reame Divino.\n\nIn quell'istante, la paura sigillata nel profondo della sua memoria emerse impetuosa, cristallizzandosi infine in una fredda consapevolezza —\nla sua gentilezza era soltanto un sembiante del tentacolo, e il bell'anello blu trasformato da un'apparenza gentile era la tossina stessa capace di sigillare il destino col sangue.\n\n\nA tutt'oggi, la divinità fugace incoronò Murphy: Falsonata.\n\nElla abbassò lo sguardo sui navigatori striscianti, incontrando il bagliore di assurda speranza nello sguardo di Miryam, come se vedesse ancora una volta la piccola sé tremante che aveva fissato la bella creatura dinanzi al barattolo di vetro."
+    Text = "Molti anni dopo, di fronte ai naviganti prostrati in preghiera, Murphy: Falsonata avrebbe ricordato quel lontano pomeriggio in cui la \"Madre\" le raccontò la storia del polpo dagli anelli blu.\n\nLa reliquia nel barattolo era morbida e abbagliante, con uno strano blu etereo che fluttuava nell'acqua, invitando la sua giovane sé ad avvicinarsi involontariamente.\n\nNel frattempo, Miryam le accarezzava la testa, costringendola con una forza innegabile a guardare l'angolo buio della cabina—là giaceva il corpo senza vita di un navigante, accasciato a terra, che mostrava un pallore vuoto come se fosse stato svuotato di ogni tossina.\n\n\"Ricorda, ciò che nell'oceano è più tranquillo e letale è spesso anche il più bello.\"\n\nLa luce fredda riflessa dal barattolo di vetro illuminava la sua silhouette compassionevole, e Murphy: Falsonata provò una paura avvolta nella bellezza.\n\n\nIl tempo passò silenzioso al ritmo delle stelle, e Murphy: Falsonata rimase capricciosa come sempre, eppure imparò a tacere e osservare.\n\n\"Lemuria, Lemuria...\"\n\nFinché, sull'altare, quel volto solitamente calmo e gentile non fu gradualmente contaminato dalla follia, e lei finalmente comprese di non aver mai veramente conosciuto Miryam.\n\nLa mano che le accarezzava la testa, la sua dolce madre, poteva anche infliggere la punizione più dura ai nemici del Regno divino.\n\nIn quell'istante, la paura sigillata nel profondo della sua memoria emerse impetuosa, cristallizzandosi infine in una fredda consapevolezza—\nla sua gentilezza era soltanto una maschera del tentacolo, e il bell'anello blu trasformato da un aspetto gentile era la tossina stessa capace di sigillare il destino di qualcuno col sangue.\n\n\nA oggi, la divinità fugace ha incoronato Murphy: Falsonata.\n\nLei abbassò lo sguardo sui naviganti striscianti, incontrando il barlume di assurda speranza nello sguardo di Miryam, come se vedesse ancora una volta la piccola sé tremante che aveva fissato la bella creatura davanti al barattolo di vetro."
   },
   CollectionHall_124397_Title = {
     Text = "Tossina dell'Anello Blu"
@@ -1667,6 +1687,12 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
   CollectionHall_124407_Title = {
     Text = "Rota Fortunae"
   },
+  CollectionHall_124409_Desc = {
+    Text = "A Zvil Vivian non era mai piaciuta. Odiava tutto della sorella maggiore: dal suo nome noioso al fatto che avesse avuto la sfrontatezza di nascere qualche anno prima, per non parlare della sua detestabile personalità bifronte.\n\nZvil non riusciva a capire come le fosse capitata una sorella così. Di tanto in tanto, dopo una sessione particolarmente estenuante di convenevoli, sentiva Vivian borbottare e lamentarsi dietro la porta della sua camera. Ma per la maggior parte del tempo Vivian era così, così gentile e premurosa con tutti. Tutti tranne Zvil.\n\n«Zvil, mia cara sorellina.»\n\nVivian la tirò fuori dalla cavità dell'albero con una mano. Zvil si dimenò come un ragno saltatore che aveva fatto pessime scelte di vita e agitava tutte le zampe per protestare. Rossa in viso per l'umiliazione e la rabbia, si contorse e strillò.\n\n«Non andrò mai più a quelle lezioni noiose! Non voglio sentire un'altra parola! Tanto tu sei la più grande e la più intelligente. Finirò in qualche feudo minuscolo, a vivere in una misera cavità d'albero, passando tutta la vita a mangiare, giocare nel fango e dormire. Perché non cominciare subito?»\n\n«Non puoi fare i capricci solo perché alla tua età non hai imparato quanto avevo imparato io alla tua. E di certo non puoi rubarmi il mio sogno di vita.»\n\nGli occhi di Zvil si spalancarono.\n\n«Nascondermi in una cavità d'albero è il MIO piano. Tu sei affascinata da decreti fiscali e leggi da quando avevi quattro anni. Quanta parte della tua paghetta per i vestiti spendi di nascosto ogni anno per la gente comune? Li ami davvero. Io davvero non li sopporto.»\n\n«E non credere che farò favoritismi. Se i miei fratelli e le mie sorelle vogliono quella corona ridicolmente pesante... ognuno di voi dovrà divorare altrettanti libri e sopportare altrettanta miseria.»\n\n«Ma farò tutto il possibile. Vi insegnerò tutto quello che so. Vi proteggerò e vi aiuterò, fino al giorno in cui Madre e Padre avranno bisogno che uno di voi salga al trono e il migliore di voi sarà pronto.»\n\n«E quando quel giorno arriverà, correrò nella mia cavità d'albero, felicissima, senza fermarmi neanche un secondo, e non ne uscirò mai più. Voi lascerete regolarmente all'ingresso tutto ciò di cui ho bisogno, poi ve ne andrete il più lontano possibile.»\n\n...\n\nMolti anni dopo, lontano dalla sua terra natale, Zvil e il suo popolo costruirono un piccolo nuovo paese che non compare in nessun libro.\n\nA volte, nei pomeriggi d'autunno, fissava una cavità d'albero e si perdeva nei pensieri.\n\nAveva sempre la sensazione di aver dimenticato qualcosa. Ed era ovvio: quel potere oscuro aveva fatto dimenticare a tutti quel paese e tutti coloro che erano rimasti in quel palazzo.\n\nAveva dimenticato una principessa di nome Vivian.\n\nVivian era la peggiore principessa del mondo. Era intelligente, elegante e garbata.\n\nVivian era la migliore principessa del mondo. Era maleducata, pigra e faceva ciò che le pareva.\n\nVivian si fece ridurre a una pentola di zuppa."
+  },
+  CollectionHall_124409_Title = {
+    Text = "Lei e la cavità del suo albero"
+  },
   CollectionHall_124410_Desc = {
     Text = "Mangia mangia mangia mangia...\nDelirio nato dall'incantamento.\nSchiaccia schiaccia schiaccia schiaccia...\nMormorii incoerenti dell'abisso.\nDistruggi! Distruggi!! DISTRUGGI!!! DISTRUGGI!!!!\nFollia inarrestabile, sfrenata.\n \"Vortice ha fame.\"\nLa ragazza divorava bocconi di carne ancora grondanti di sangue. Per quanto mangiasse, il vuoto nel suo stomaco non accennava a svanire.\n \"Vortice ha sete.\"\nLa ragazza ingurgitava l'acqua marina rancida e putrida. Per quanto bevesse, l'arsura bruciante nella sua gola non si placava.\n \"Vortice ha sonno.\"\nLa ragazza si colpiva per restare sveglia. Per quanto dormisse, la spossatezza nella sua mente non si dissolveva mai.\nPoiché solo la pura distruzione può placare la Cosa che dimora dentro.\n \"Ma... Vortice dice NO!\"\nLa ragazza sfidò il canto ammaliante del destino. Si avvinse in acciaio specializzato — una gabbia di cui non potrà mai liberarsi.\nForgiò sé stessa in una prigione indistruttibile; usò la propria esistenza come catene per imprigionare la follia degli abissi.\n \"Vortice, chiudi la cosa cattiva!\"\nE così, il grande vortice Moskstraumen, apparso nell'anno AF 1■■ e costato innumerevoli vite, sprofondò nel silenzio assoluto alla fine dell'AF 31■."
   },
@@ -1691,8 +1717,14 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
   CollectionHall_124415_Title = {
     Text = "Verità Serena"
   },
+  CollectionHall_124418_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  CollectionHall_124418_Title = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
   CollectionHall_124844_Desc = {
-    Text = "Una ragazza misteriosa proveniente da Temurahn. Secondo il suo racconto, un tempo era una semplice studentessa universitaria, finché un \"fatidico incontro romantico\" non l'ha catapultata nel ruolo di avanguardia dell'A.U.G.E.—<Italic:Agenzia per le Urgenze Grandiose ed Enigmatiche>.\nDurante il \"Disastro della Nebbia\" della Setta dell'Alba Astrale, Mouchette è stata inaspettatamente evocata nel reame di Kadath. Lì, attraverso un sacro rituale di Argento e Sangue, ha subito un profondo battesimo, trascendendo i propri limiti umani per diventare una Risvegliatrice e ponendo infine termine al \"Disastro della Nebbia\".\nSebbene resti una viaggiatrice immersa in un mondo a cui non appartiene davvero, Mouchette continua a cercare una via per tornare a casa. Eppure, è altrettanto affascinata dalle maree mutevoli di questo reame, spinta dal desiderio di assistere alla \"fine del mondo\"."
+    Text = "<Title:Introduzione>\nUna ragazza misteriosa proveniente da Temurahn. Secondo il suo racconto, un tempo era una semplice studentessa universitaria, finché un \"fatidico incontro romantico\" non l'ha catapultata nel ruolo di avanguardia dell'A.U.G.E.—<Italic:Agenzia per le Urgenze Grandiose ed Enigmatiche>.\nDurante il \"Disastro della Nebbia\" della Setta dell'Alba Astrale, Mouchette è stata inaspettatamente evocata nel reame di Kadath. Lì, attraverso un sacro rituale di Argento e Sangue, ha subito un profondo battesimo, trascendendo i propri limiti umani per diventare una Risvegliatrice e ponendo infine termine al \"Disastro della Nebbia\".\nSebbene resti una viaggiatrice immersa in un mondo a cui non appartiene davvero, Mouchette continua a cercare una via per tornare a casa. Eppure, è altrettanto affascinata dalle maree mutevoli di questo reame, spinta dal desiderio di assistere alla \"fine del mondo\"."
   },
   CollectionHall_124844_LockTip = {
     Text = "Risveglio \"Mouchette\""
@@ -1753,7 +1785,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Rinascita nella Nebbia"
   },
   CollectionHall_126475_Desc = {
-    Text = "In un mondo crudele, una singola anima può ardere e ridursi in cenere in un istante.\nPerciò cerchiamo aiuto negli altri: nella famiglia, nell'amore, nella memoria.\nQuesti legami diventano una forza silenziosa che ci sostiene—permettendoci di ardere un po' più a lungo in questo mondo."
+    Text = "In un mondo crudele, una singola anima può ridursi in cenere in un istante.\nCosì cerchiamo aiuto negli altri: nella famiglia, nell'amore e nei ricordi.\nQuesti legami diventano una forza silenziosa che ci spinge ad andare avanti, permettendoci di ardere ancora un po' in questo mondo."
   },
   CollectionHall_126475_LockTip = {
     Text = "Completa il Collegamento Multiversale \"Battesimo d'Argento e Sangue\""
@@ -1786,7 +1818,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "La ninna nanna del piangente notturno"
   },
   CollectionHall_126989_Desc = {
-    Text = "La sua vera origine è ormai impossibile da verificare; le prime, frammentarie testimonianze di questa antica \"divinità\" risalgono a migliaia di anni fa.\nNessuno la vede allo stesso modo. Altera la memoria senza lasciare traccia, intessendo la propria immagine nella mente di chi la osserva, finché non si convince che lei sia l'unica cosa che abbia mai contato.\nA differenza della maggior parte degli altri Risvegliatori, è quasi del tutto priva di emozioni o sentimenti umani.\nÈ un pensiero, un capriccio delirante, un filo di nebbia alla deriva. Per alcuni è Xu; per altri Liu, Li, Qian o Zhang. È nata dall'Estasi e persegue il piacere infinito che scaturisce dal Caos.\nEppure non è del tutto incomprensibile. A coloro che predilige — coloro che le procurano il massimo diletto — può rivelare un barlume del suo vero nome, un nome che non muta né svanisce come gli altri:\n\nQiān Shàn Xuán Nǚ, <Italic:\"La Matriarca d'Ossidiana dai Mille Ventagli\">."
+    Text = "<Title:Introduzione>\nLa sua vera origine è ormai impossibile da verificare; le prime, frammentarie testimonianze di questa antica \"divinità\" risalgono a migliaia di anni fa.\nNessuno la vede allo stesso modo. Altera la memoria senza lasciare traccia, intessendo la propria immagine nella mente di chi la osserva, finché non si convince che lei sia l'unica cosa che abbia mai contato.\nA differenza della maggior parte degli altri Risvegliatori, è quasi del tutto priva di emozioni o sentimenti umani.\nÈ un pensiero, un capriccio delirante, un filo di nebbia alla deriva. Per alcuni è Xu; per altri Liu, Li, Qian o Zhang. È nata dall'Estasi e persegue il piacere infinito che scaturisce dal Caos.\nEppure non è del tutto incomprensibile. A coloro che predilige — coloro che le procurano il massimo diletto — può rivelare un barlume del suo vero nome, un nome che non muta né svanisce come gli altri:\n\nQiān Shàn Xuán Nǚ, <Italic:\"La Matriarca d'Ossidiana dai Mille Ventagli\">."
   },
   CollectionHall_126989_LockTip = {
     Text = "Sblocca dopo il risveglio di \"Xu\""
@@ -1853,13 +1885,13 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Bestia Celeste"
   },
   CollectionHall_127120_Desc = {
-    Text = "Quando il Duca lo nominò cavaliere, il ragazzo aveva visto soltanto sette cicli delle quattro stagioni.\n\nSebbene il gesto del Duca fosse nato da un capriccio scherzoso, la corte prese il giuramento sul serio. I cavalieri Veterano affinarono le sue abilità nel tiro con l'arco a cavallo, gli attendenti lo istruirono nelle sfumature dell'etichetta, e la Principessa — sopra tutti gli altri — ripose fiducia assoluta nel suo giovane protettore.\n\nPasseggiando attraverso gli altopiani selvaggi di Aequidan e addentrandosi nella gola profonda, il giovane cavaliere conduceva il cavallo della Principessa per le redini. Lei giaceva debole sulla sella, un'Oscurità nascosta che lentamente le divorava il corpo dall'interno.\n\n\"Principessa, non possiamo andare oltre,\" sussurrò.\n\nAttraversare la gola e il fiume oltre significava abbandonare la terra stessa che li aveva nutriti. Oltre i loro confini, la guerra infuriava; il nemico osservava le loro terre fertili con uno sguardo famelico e predatorio. Solo il grande abisso aveva preservato la loro pace, permettendo a questo piccolo Frammento di mondo di mantenere la dignità di una \"nazione.\"\n\nDalla sicurezza delle scogliere, avevano osservato la caduta di coloro al di là delle acque. Le suppliche degli innocenti annegavano nel fiume, destinate soltanto a divenire il tragico metro della poesia dei vincitori.\n\nMa per quanto grande sia una nazione, nessuna può davvero sfuggire alle correnti della storia.\n\nIl nemico infine giunse. Recisero le tenere mani del cavaliere, assicurandosi che non potesse mai più impugnare lancia o Scudo del Personaggio. Frantumarono le sue ginocchia Fragile, costringendolo a guardare in agonia impotente mentre la cavalleria sfondava le porte del palazzo. Anche allora, il cavaliere lottò, mordendo le zampe dei destrieri nemici, un disperato e vano tentativo di arrestare le loro atrocità.\n\nFu allora che vide per la prima volta la \"Peste nera\" di cui la Principessa lo aveva avvertito.\n\nUn'ondata di liquido oscuro eruppe dalle porte del palazzo. Sommerse i gambali della cavalleria, eppure gli invasori non cedettero. La \"Peste nera\" salì, riempiendo la bocca e il naso del cavaliere, soffocandogli i polmoni, eppure egli resistette all'impulso di soccombere.\n\nPoi, una Voce Familiare — dolce e conosciuta — riecheggiò nelle stanze della sua mente. \"Hai fatto abbastanza... mio cavaliere più leale.\"\n\nAlla fine, rimase soltanto un vasto, silenzioso vuoto."
+    Text = "Quando il Duca lo nominò cavaliere, il ragazzo aveva visto solo sette cicli delle quattro stagioni.\n\nSebbene il gesto del Duca fosse nato da un capriccioso scherzo, la corte prese a cuore quel giuramento. I cavalieri veterani affinarono le sue abilità nel tiro con l'arco a cavallo, i cortigiani lo istruirono nelle sfumature dell'etichetta e la Principessa — più di chiunque altro — ripose una fiducia cieca nel suo giovane protettore.\n\nMentre avanzavano attraverso i selvaggi altopiani di Aequidan verso la profonda gola, il giovane cavaliere conduceva il cavallo della Principessa per le redini. Lei giaceva debole sulla sella, mentre un'oscurità nascosta le divorava lentamente il corpo dall'interno.\n\n\"Principessa, non possiamo andare oltre\", sussurrò.\n\nAttraversare la gola e il fiume oltre di essa significava abbandonare la terra stessa che li aveva nutriti. Oltre i loro confini infuriava la guerra; il nemico osservava le loro fertili terre con sguardo famelico e predatore. Solo la grande voragine aveva preservato la loro pace, permettendo a questo piccolo frammento di mondo di mantenere la dignità di una \"nazione\".\n\nDalla sicurezza delle scogliere, avevano assistito alla caduta di coloro che si trovavano oltre l'acqua. Le suppliche degli innocenti erano annegate nel fiume, destinate unicamente a diventare la tragica metrica della poesia dei vincitori.\n\nMa per quanto grande sia la nazione, nessuna può davvero sfuggire alle correnti della storia.\n\nAlla fine il nemico arrivò. Recisero le tenere mani del cavaliere, assicurandosi che non potesse mai più levare lancia o scudo. Gli spezzarono le fragili ginocchia, costringendolo ad assistere in una straziante agonia alla cavalleria che abbatteva le porte del palazzo. Persino allora il cavaliere lottò, mordendo le zampe dei destrieri nemici, in un disperato e vano tentativo di fermare le loro atrocità.\n\nPoi, per la prima volta, vide la \"peste nera\" di cui la Principessa lo aveva avvertito.\n\nUna marea di liquido scuro eruppe dalle porte del palazzo. Si riversò sugli schinieri della cavalleria, eppure gli invasori non vacillarono. La \"peste nera\" salì, riempiendo la bocca e il naso del cavaliere e soffocandogli i polmoni, ma egli lottò per non soccombere.\n\nPoi, una voce familiare — dolce e conosciuta — echeggiò nei meandri della sua mente. \"Hai fatto abbastanza... mio lealissimo cavaliere.\"\n\nAlla fine, rimase solo un vuoto immenso e silenzioso."
   },
   CollectionHall_127120_Title = {
-    Text = "Il Voto di un Cavaliere"
+    Text = "Cuore di Cavaliere"
   },
   CollectionHall_127121_Desc = {
-    Text = "Nascono dall'immaginazione dell'umanità riguardo alla creatura sconosciuta, eppure non possiedono l'isteria e il comportamento feroce spesso immaginati.\n\nSono razionali; sono calmi.\n\nVengono per il futuro, vengono per l'esistenza.\n\nSono i più insoliti, i più incredibili miracoli.\n\nAll'inizio, la loro voce era simile al frinire degli insetti. Ma dopo aver compreso appieno i loro pensieri, quella voce tacque.\n\nEppure, in seguito, i padroni della voce tentarono di influenzare ogni decisione che lei prendeva.\n\nNel suo primo anno come <Awakener>, imparò a coesistere con le voci nella sua testa.\n\nSi immerse nella coscienza, divenendo parte della gestalt, afferrando le informazioni e la conoscenza di cui aveva bisogno, per poi disimpegnarsi in sicurezza e fare ritorno alla realtà.\n\nFece lo stesso quando la \"Peste Nera\" venne per questo corpo.\n\nMirava a separare il corpo dalla conoscenza, dalla memoria e dall'anima, rendendo il cervello un'entità immortale.\n\nDopo l'intervento, quasi sprofondò in un sonno vivido e meraviglioso — ma nel giro di pochi secondi, i suoi pensieri ripresero a operare.\n\nSapeva con chiarezza che si stava avvicinando a quella distruzione assoluta che trascende la forma, il potere e il caos della simmetria."
+    Text = "Nascono dall'immaginazione dell'umanità riguardo alla creatura sconosciuta, eppure non possiedono l'isteria e il comportamento feroce spesso immaginati.\n\nSono razionali; sono calmi.\n\nVengono per il futuro, vengono per l'esistenza.\n\nSono i più insoliti, i più incredibili miracoli.\n\nAll'inizio, la loro voce era simile al frinire degli insetti. Ma dopo aver compreso appieno i loro pensieri, quella voce tacque.\n\nEppure, in seguito, i padroni della voce tentarono di influenzare ogni decisione che lei prendeva.\n\nNel suo primo anno come Awakener, imparò a coesistere con le voci nella sua testa.\n\nSi immerse nella coscienza, divenendo parte della gestalt, afferrando le informazioni e la conoscenza di cui aveva bisogno, per poi disimpegnarsi in sicurezza e fare ritorno alla realtà.\n\nFece lo stesso quando la \"Peste Nera\" venne per questo corpo.\n\nMirava a separare il corpo dalla conoscenza, dalla memoria e dall'anima, rendendo il cervello un'entità immortale.\n\nDopo l'intervento, quasi sprofondò in un sonno vivido e meraviglioso — ma nel giro di pochi secondi, i suoi pensieri ripresero a operare.\n\nSapeva con chiarezza che si stava avvicinando a quella distruzione assoluta che trascende la forma, il potere e il caos della simmetria."
   },
   CollectionHall_127121_Title = {
     Text = "Ascesa Immortale"
@@ -1949,7 +1981,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Morte della Sig.ra Coral"
   },
   CollectionHall_127136_Desc = {
-    Text = "Madre. Madre.\nMurphy ha perso la maggior parte delle Memorie legate a lei.\nSi dice che la madre morente l'abbia protetta, soffocando nel proprio sangue.\nPoi la gente si precipitò avanti, separandole in modo brutale.\nIn quell'istante, Murphy vide il volto di sua madre. Quel volto era frenetico, eppure bellissimo.\nDopo che iniziò a ricordare, ebbe una nuova \"madre\".\nGentile e cauta, soddisfaceva ogni richiesta irragionevole di Murphy mantenendo una distanza né troppo ravvicinata né troppo distante.\nProprio quando Murphy pensava che il loro rapporto sarebbe continuato così per sempre, come l'Espressione immutabile di Miryam, fu sollevata in alto sul Trono oscuro e vide l'\"Uovo\" luminescente nei suoi sogni.\nBrillava nella notte buia, come un occhio o una stella. Canti eterei circondavano il santuario:\n<Italic:Dalla @1 di sua figlia, il Dio discende @1...>\nLe fu affidata una grande missione, al contempo legata e non legata a lei: diventare la madre che riporta in vita il Dio.\nChe stranezza. Ancora non comprende cosa sia una madre, cosa sia una figlia, eppure deve iniziare a imparare a essere una \"madre\".\nMurphy ricordò quel volto frenetico e bellissimo, e il sapore dolce eppure amaro sulla lingua.\nQuella persona bellissima non vuole che io cada nella fossa così, vero?"
+    Text = "Madre. Madre.\nMurphy ha perso la maggior parte dei ricordi legati a lei.\nSi dice che sua madre, morente, l'abbia protetta, con il sangue che le soffocava la gola.\nPoi la gente si precipitò in avanti, separandole bruscamente.\nIn quel momento, Murphy vide il volto di sua madre. Quel volto era sconvolto, eppure bellissimo.\nDa quando iniziò a ricordare, ebbe una nuova \"madre\".\nDolce e premurosa, esaudiva ogni irragionevole richiesta di Murphy, mantenendo al contempo una distanza né troppo lontana né troppo vicina.\nProprio quando Murphy pensava che il loro rapporto sarebbe continuato così per sempre, come l'immutabile espressione di Miryam, fu sollevata in alto sull'oscuro Trono e vide lo splendente \"Uovo\" nei suoi sogni.\nBrillava nella notte buia, come un occhio o una stella. Canti eterei circondavano il santuario:\n<Italic:Dal @1 di sua figlia, il Dio discende @1...>\nLe fu affidata una grande missione, che la riguardava e al contempo non la riguardava: diventare la madre che riporta in vita il Dio.\nChe strano. Non comprende ancora cosa sia una madre, cosa sia una figlia, eppure deve iniziare a imparare a essere una \"madre\".\nMurphy ricordò quel volto sconvolto e bellissimo, e il sapore dolce ma amaro sulla sua lingua.\nQuella persona bellissima non vuole che io cada nella tomba in questo modo, vero?"
   },
   CollectionHall_127136_Title = {
     Text = "Nascita Celata"
@@ -1961,7 +1993,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Editto della Regina"
   },
   CollectionHall_127138_Desc = {
-    Text = "\"O voi che camminate in una Penitenza che dura tutta la vita, possa questo dono scaldare la vostra anima, possa l'amore del Padre lenire la vostra agonia e portarvi sogni dolci e sereni.\"\n\nLa notte velata d'argento volgeva al termine, e la luce delle candele tremolava fioca.\nPer la prima volta dopo molto tempo, Salvador mise da parte le pesanti tavole di pietra.\nScambiò le sue vesti solenni e austere con un caldo abito di velluto cremisi.\nIn preparazione della Festa del Solstizio ormai prossima, aveva visitato il negozio di Daffodil per preparare sorprese natalizie per gli studenti di Mythag.\n\n\"Questa è l'ultima scatola regalo...\"\nSalvador si accomodò in silenzio su una vecchia sedia in un angolo del campus.\nLa stanchezza infine lo sopraffece, e scivolò inconsciamente in un Sonno Profondo.\nFu un dolce sogno.\nLa scatola regalo ai suoi piedi si aprì misteriosamente — quattro bambine di pan di zenzero ne balzarono fuori, i loro occhi punteggiati di glassa brillavano vivaci.\nI profumi di cannella e chiodi di garofano vorticavano in cerchio nell'aria fredda.\nQuel profumo risvegliò Memorie a lungo sepolte.\nSi ritrovò ancora una volta nei chiostri della cattedrale della sua Infanzia, il caramello che si scioglieva sulla lingua inviando quieti segnali di dolcezza.\nTutte le Benedizioni un tempo contaminate dalla sofferenza e dalla pestilenza ora si risvegliavano silenziosamente, volteggiando piano al ritmo di questo valzer zuccherino.\n\nNel frattempo, quattro piccole figure furtive strisciavano verso Salvador addormentato.\n\"Maestro... il Maestro penserà che siamo cattive...?\"\n\"Hehe... Aurita è così, così curiosa! Presto, apriamola! Uno, due... wow, quanti biscotti di pan di zenzero!\"\n\"Tu, tu hai detto il tuo nome ad alta voce...! E se... la gente ci odierà...!\"\n\"Allora possiamo dare la colpa a Brown! Noi siamo brave bambine! Non abbiamo fatto niente!\"\n\nSalvador udì le piccole bambine di pan di zenzero chiacchierare, e sentì una di loro saltargli in grembo, l'inconfondibile profumo di cannella sfiorare la sua mano rugosa.\nRealizzò con un dolce sussulto che queste non erano i dolci fantasma del suo sogno, ma le birichine fanciulle della realtà.\nPoteva facilmente immaginare i loro volti felici e raggianti mentre aprivano di nascosto la scatola regalo.\nPer questo istante di bellezza, felicità e pace, era disposto a sopportare qualsiasi dolore.\n\n\"Oh... la mia barba, la stanno legando ai miei capelli?\"\n\nSalvador finse di restare profondamente addormentato, lasciando che le bambine continuassero la loro gioiosa \"missione segreta.\""
+    Text = "\"O voi che camminate in una penitenza perpetua, possa questo dono riscaldare la vostra anima, possa l'amore del Padre lenire la vostra agonia e donarvi sogni dolci e sereni.\"\n\nLa notte argentata di brina volgeva al termine, e la fiamma della candela tremolava fioca.\nPer la prima volta dopo molto tempo, Salvador posò le pesanti tavole di pietra.\nCambiò le sue solenni e austere vesti con un caldo abito di velluto cremisi.\nIn preparazione per il prossimo Passaggio del Solstizio, aveva visitato il negozio di Daffodil per preparare sorprese natalizie per gli studenti di Mythag.\n\n\"Questo è l'ultimo pacco dono...\"\nSalvador si sistemò tranquillamente su una vecchia sedia in un angolo del campus.\nLa stanchezza lo sopraffece infine, e inconsapevolmente scivolò in un profondo sonno.\nFu un sogno dolce.\nIl pacco dono ai suoi piedi si aprì misteriosamente — quattro bambine di pan di zenzero balzarono fuori, i loro occhi punteggiati di glassa che brillavano vivacemente.\nI profumi di cannella e chiodi di garofano turbinavano in cerchio nell'aria fredda.\nQuella fragranza risvegliò ricordi a lungo sepolti.\nSi ritrovò ancora una volta nei chiostri della cattedrale della sua infanzia, il caramello mou che si scioglieva sulla sua lingua inviando silenziosi segnali di dolcezza.\nTutte le benedizioni un tempo contaminate dalla sofferenza e dalla pestilenza si risvegliarono silenziosamente, volteggiando dolcemente al ritmo di questo valzer zuccherino.\n\nNel frattempo, quattro piccole figure furtive si avvicinarono al dormiente Salvador.\n\"Maestro... il Maestro penserà che siamo cattive...?\"\n\"Ehehe... Aurita è così, così curiosa! Presto, apriamolo! Uno, due... wow, quanti biscotti di pan di zenzero!\"\n\"Tu, tu hai detto il tuo nome ad alta voce...! E se... la gente ci odiasse...!\"\n\"Allora possiamo dare la colpa a Brown! Noi siamo brave bambine! Non abbiamo fatto niente!\"\n\nSalvador sentì le piccole bambine di pan di zenzero chiacchierare, e sentì una di loro saltargli in grembo, il distinto profumo di cannella che sfiorava la sua mano rugosa.\nCapì con un dolce sobbalzo che quelle non erano i dolci fantasmatici del suo sogno, ma le bambine birichine della realtà.\nRiusciva facilmente a immaginare i loro visi felici e raggianti mentre aprivano di nascosto il pacco dono.\nPer questo momento di bellezza, felicità e pace, era disposto a sopportare qualsiasi dolore.\n\n\"Oh... la mia barba, la stanno legando ai miei capelli?\"\n\nSalvador finse di continuare a dormire profondamente, lasciando che le bambine proseguissero nella loro gioiosa \"missione segreta\"."
   },
   CollectionHall_127138_Title = {
     Text = "Caro Babbo Natale"
@@ -1985,7 +2017,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Nutrimento Misericordioso"
   },
   CollectionHall_127142_Desc = {
-    Text = "Quando aprì gli occhi nella serra, il fuoco aveva già divorato l'intero giardino, giungendo proprio davanti a lei.\nLa porta della serra era chiusa dall'esterno, e il forte odore di alcol e grasso impregnava l'aria. Chiamò a gran voce il nome di Colette finché la voce non le si spezzò per il fumo, e tutto ciò che le rispose fu il ruggito delle fiamme.\nProvò sollievo. Per fortuna Colette era uscita; altrimenti, con un incendio così vasto, anche lei sarebbe stata in pericolo.\nProvò tristezza. Nei suoi ultimi istanti di vita, non poteva vedere la sua migliore amica un'ultima volta. Quando Colette fosse tornata e avesse visto il giardino bruciato e lei stessa, ne sarebbe stata sicuramente molto addolorata, vero?\nProvò rimpianto. Le loro vite stavano appena migliorando, ma questo incendio vi avrebbe posto fine.\nBrucia. La casa brucia. Il cielo brucia. Le foglie bruciano. I petali bruciano. Le scene vissute nel giardino scorrono e si dipanano davanti a lei: l'aveva portata nel giardino, le aveva donato una rosa, le aveva portato del pane morbido dopo una giornata di fatica. Giocavano, si rincorrevano, giacevano sotto la luce tranquilla del sole, sognando il giorno in cui si sarebbero trasferite nella stanza della Contessa.\nBrucia. Il passato brucia. Il futuro brucia. Il giardino, con tutte le sue storie e le sue emozioni, arde furiosamente.\nLe lacrime le scivolarono sul viso, svanendo rapidamente sotto le fiamme roventi.\nProvò bellezza. Nella poesia, il dolore e il rimpianto sono belli. Si guardò intorno e trovò la carta e la penna quasi interamente consumate dalle fiamme.\nGratitudine, affetto, riluttanza, Benedizione, bellezza. Voleva lasciare tutto questo, il più bello, a Colette.\n\"...A Colette. Horla, nel fuoco.\"\nAlla fine del poema, lasciò la sua ultima firma.\nCento metri più in là, sulla strada di fronte al giardino, Colette sembrò percepire qualcosa. Alzò lo sguardo, le fiamme feroci riflesse sul suo volto.\nLe lacrime le scivolarono sul viso, svanendo rapidamente sotto le fiamme roventi."
+    Text = "Quando aprì gli occhi nella serra, il fuoco aveva già avvolto l'intero giardino, arrivandole proprio davanti.\nLa porta della serra era chiusa a chiave dall'esterno, e l'odore acre di alcol e grasso riempiva l'aria. Gridò a gran voce il nome di Colette finché la voce non le si spezzò per il fumo, ma a risponderle vi era solo il ruggito delle fiamme.\nProvò sollievo. Per fortuna Colette era uscita; altrimenti, con un incendio simile, anche lei si sarebbe trovata in pericolo.\nProvò tristezza. Negli ultimi istanti della sua vita, non poteva vedere la sua migliore amica un'ultima volta. Quando Colette fosse tornata e avesse visto il giardino bruciato e lei stessa, sarebbe stata sicuramente distrutta dal dolore, non è vero?\nProvò rimpianto. La loro vita stava appena cominciando a migliorare, ma quel fuoco vi avrebbe posto fine.\nBruciare. La casa sta bruciando. Il cielo sta bruciando. Le foglie stanno bruciando. I petali stanno bruciando. Le scene vissute nel giardino scorrono e fluiscono davanti a lei: l'aveva portata in giardino, le aveva offerto una rosa, le aveva portato pane morbido dopo una giornata di fatiche. Scherzavano, si rincorrevano, si sdraiavano sotto la placida luce del sole, sognando il giorno in cui si sarebbero trasferite nella stanza della Contessa.\nBruciare. Il passato sta bruciando. Il futuro sta bruciando. Il giardino, con tutte le sue storie e le sue emozioni, arde con ferocia.\nLe lacrime le rigavano il volto, svanendo rapidamente sotto le fiamme roventi.\nPercepì la bellezza. Nella poesia, il dolore e il rimpianto sono meravigliosi. Cercò intorno a sé e trovò la carta e la penna che erano state quasi del tutto consumate dalle fiamme.\nGratitudine, affetto, riluttanza, benedizione, bellezza. Voleva lasciare questo splendido tutto a Colette.\n\"...A Colette. Horla, tra le fiamme.\"\nAlla fine della poesia, lasciò la sua ultima firma.\nA cento metri di distanza, sulla strada di fronte al giardino, Colette sembrò avvertire qualcosa. Alzò lo sguardo, le fiamme feroci riflesse sul suo volto.\nLe lacrime le rigavano il volto, svanendo rapidamente sotto le fiamme roventi."
   },
   CollectionHall_127142_Title = {
     Text = "L'Ultimo Verso"
@@ -2049,7 +2081,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Tavola delle Scritture"
   },
   CollectionHall_127153_Desc = {
-    Text = "Egli è il re che tutto conosce, il supremo sovrano di Lemuria.\nIl lapislazzuli è il suo trono, l'oro la sua corona. Le anime sono il suo scettro, ed egli riposa sulla vetta.\nI sacerdoti che servono gli dèi servono anche lui, genuflessi al suo cospetto,\nsudditi leali e devoti credenti.\n\nDi notte, gli dèi inviano il chiaro di luna, invitandolo al palazzo eterno,\ndove condividono il cibo delle anime, conferendogli la saggezza divina.\nSogni senza fine gli permettono di contemplare il principio di ogni cosa e la fine del tempo.\nEgli ha appreso: ogni principio nasce dal caos; gli dèi si destarono e innalzarono palazzi fluttuanti nell'oscurità.\nEgli ha appreso: la fine del tempo è oscurità, e tutto ritorna al caos.\n\nRe dei re, amato dagli dèi,\nChi può eguagliarti?\nChi comanda nei sogni come te, brandendo la tua maestà?\nNobile re-dio, giovane sovrano,\nDormi sereno.\nI tuoi sudditi e seguaci attenderanno pazienti il tuo ritorno, portando con sé la profezia degli dèi.\nRispettato signore delle Nereidi, padrone dell'abisso,\nLascia che invochiamo il tuo nome e concedici protezione,\nTulu, Tulu."
+    Text = "Egli è il re che tutto conosce, il supremo sovrano di Lemuria.\n\nIl lapislazzuli è il suo trono, l'oro la sua corona. Le anime sono il suo scettro, ed egli riposa sulla vetta.\n\nI sacerdoti che servono gli dèi servono anche lui, genuflessi al suo cospetto,\n\nsudditi leali e credenti devoti.\n\n\nDi notte, gli dèi inviano il chiaro di luna, invitandolo al palazzo eterno,\n\ndove condividono il cibo delle anime, conferendogli la saggezza divina.\n\nSogni infiniti gli permettono di contemplare il principio di ogni cosa e la fine del tempo.\n\nEgli ha appreso: Ogni principio scaturisce dal caos; gli dèi si destarono e costruirono palazzi fluttuanti nell'oscurità.\n\nEgli ha appreso: La fine del tempo è oscurità, e tutto ritorna al caos.\n\n\nRe dei re, amato dagli dèi,\n\nChi può paragonarsi a te?\n\nChi comanda nei sogni come te, brandendo la tua maestà?\n\nNobile re-dio, giovane sovrano,\n\nDormi serenamente.\n\nI tuoi sudditi e seguaci attenderanno pazientemente il tuo ritorno, recando la profezia degli dèi.\n\nRispettato signore delle Nereidi, padrone dell'abisso,\n\nLascia che invochiamo il tuo nome e concedici protezione,\n\nTulu, Tulu."
   },
   CollectionHall_127153_Title = {
     Text = "Inno al Sovrano"
@@ -2115,7 +2147,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Nel cuore del diluvio"
   },
   CollectionHall_127164_Desc = {
-    Text = "Quando l'eroe conclude infine il suo grande viaggio, e la gente chiude l'ultima pagina del libro illustrato e scivola nel sonno.\n\nQuando cala la lunga notte, la storia di Helot ha inizio.\n\nViaggia verso nord lungo l'estesa linea costiera, attraversando ruscelli e scalando montagne, fino a raggiungere il confine della terra gelida.\nSono trascorsi anni dalla sconvolgente ribellione, durante i quali Helot portò pace e prosperità ovunque andasse. Un delicato equilibrio fu mantenuto tra schiavi e padroni, rendendo la ribellione violenta goffa e ridicola.\nFu messa in discussione, derisa e infine dimenticata.\nMa non si difese mai.\n\nLa guerriera Helot andava e veniva come il vento, piantando i semi della libertà nel cuore del Mare Internum. Cinque anni, dieci anni, cento anni...\nUn giorno, quei semi romperanno il terreno e fioriranno.\n\nNessuno sa dove questa assassina spartana fu sepolta, sebbene si dica che il suo vecchio amico Epaminonda si prese cura delle sue spoglie.\nAnni dopo, se vi capiterà di passare accanto a un poggio erboso coperto di gelsomini, potreste scorgere una piccola lapide che recita:\n\nSotto quest'erba giace una guerriera, o meglio,\nFu un tempo una guerriera.\nÈ la figlia del vecchio Pericle e l'orgoglio di Tilos.\nIl poeta Tracio ne lodò il valore in battaglia.\nE gli Spartani dai capelli scuri conoscevano le sue imprese ancor meglio."
+    Text = "Quando l'eroe conclude finalmente il suo grande viaggio, e la gente chiude l'ultima pagina del libro illustrato per addormentarsi.\n\nAl calare della lunga notte, ha inizio la storia di Helot.\n\nViaggia verso nord lungo l'estesa costa, attraversando corsi d'acqua e scalando montagne, fino a raggiungere il limitare della gelida landa.\nSono trascorsi anni dalla sconvolgente ribellione, in cui Helot ha portato pace e prosperità ovunque andasse. Veniva mantenuto un delicato equilibrio tra schiavi e padroni, facendo apparire la ribellione violenta goffa e ridicola.\nÈ stata messa in dubbio, derisa e infine dimenticata.\nMa non si è mai difesa.\n\nLa guerriera Helot andava e veniva come il vento, gettando i semi della libertà nel cuore del Mare interno. Cinque anni, dieci anni, cento anni...\nUn giorno, bucheranno la terra e fioriranno.\n\nNessuno sa dove sia stata sepolta questa letale spartana, anche se si dice che il suo vecchio amico Epaminonda si sia preso cura delle sue spoglie.\nAnni dopo, passando accanto a una collinetta erbosa ricoperta di gelsomini, potreste scorgere una piccola lapide che recita:\n\nSotto quest'erba giace una guerriera, o meglio,\nUn tempo è stata una guerriera.\nÈ la figlia del vecchio Pericle e l'orgoglio di Tilos.\nIl poeta Tracio ha lodato il suo valore in battaglia.\nE gli spartani dai capelli scuri conoscevano le sue imprese ancor meglio."
   },
   CollectionHall_127164_Title = {
     Text = "Catene Infrante"
@@ -2139,7 +2171,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Ninnananna Divorata"
   },
   CollectionHall_127168_Desc = {
-    Text = "Vide il campanile della chiesa sciogliersi come una candela, gocciolare sulle ali bianche e pure del sacerdote.\nI santi nelle vetrate si decomponevano in scheletri a grande velocità, per poi regredire istantaneamente in infanti.\nForme Geometriche aguzze e morbide venivano recitate dalle bocche dei fedeli, riempiendo l'intera sala.\n\nVide lo spazio della stazione ferroviaria piegarsi ripetutamente in uno spazio non euclideo, la piattaforma lontana a portata di mano, mentre il vicino tornello era impossibilmente distante.\nL'orologio nella sala ruotava in senso antiorario, e la folla ossuta camminava all'indietro, trascinata da fili invisibili, mentre un denso fumo violaceo si riversava dalle nuvole nella bocca del treno.\n\nVide il \"vuoto\" nella foresta prendere forma, con alberi, rocce e rampicanti che si limitavano a delineare il contorno traslucido tracciato dal \"vuoto\".\nLe piume del cigno mutavano costantemente in colori a mosaico, e dove nuotava, l'acqua del lago si solidificava in vetrate traslucide.\nSotto la panchina dove le coppie si stringevano, un'ombra vivida arancio-gialla tentava di rosicchiare la caviglia del proprio padrone.\n\nVide le note della sala dell'opera abbattersi sul pubblico come gocce di pioggia, e vide il cimitero sollevarsi e abbassarsi dolcemente, come la pelle di una gigantesca bestia che respira...\n\nVide molto, moltissimo. Raccontò ciò che vedeva a sua madre, ai suoi insegnanti, ai suoi amici, e dipinse ciò che vedeva nelle sue opere.\nVoleva portare il mondo che vedeva davanti alla gente, ma le persone intorno a lui si facevano sempre più rare, e un mondo si allontanava da lui.\n\nMa perché? Egli si limitava a registrare ciò che vedeva.\nPickman non riusciva a comprendere.\n\nIl triste Pickman stava davanti allo specchio.\nVide un ghoul che gli sorrideva con fauci aguzze e dentate.\n\n\"Non c'è nulla di più importante che testimoniare il reale. Follia, caos, avidità...\nVuoi vedere, Pickman?\"\n\nIl Pickman illuminato gli sorrise e varcò lo specchio.\n\nVoleva soltanto testimoniare con i propri occhi la Follia più estrema della realtà e raffigurarla fedelmente sulla sua tela.\n\nNon è né umano né ghoul.\n\nÈ semplicemente Pickman, il Pittore realista."
+    Text = "Vide la guglia della chiesa sciogliersi come una candela, gocciolando sulle ali candide del sacerdote.\nI santi nelle vetrate marcirono fino a diventare scheletri a una velocità impressionante, per poi regredire istantaneamente allo stato di neonati.\nForme geometriche affilate e morbide venivano recitate dalle bocche dei fedeli, riempiendo l'intera sala.\n\nVide lo spazio della stazione ferroviaria piegarsi ripetutamente in uno spazio non euclideo, la banchina lontana a portata di mano, mentre il vicino tornello era incredibilmente distante.\nL'orologio nel salone girava in senso antiorario e la folla scheletrica camminava all'indietro, mossa da fili invisibili, mentre un denso fumo violaceo scendeva dalle nuvole nella bocca del treno.\n\nVide il \"vuoto\" nella foresta prendere forma, con alberi, rocce e rampicanti che si limitavano a delineare il contorno traslucido tracciato dal \"vuoto\".\nLe piume del cigno cambiavano costantemente i colori di un mosaico, e dove nuotavano, l'acqua del lago si solidificava in una vetrata traslucida.\nSotto la panchina dove le coppie si scambiavano tenerezze, un'ombra di un vivido colore giallo-arancio cercava di rosicchiare la caviglia del suo proprietario.\n\nVide le note del teatro dell'opera abbattersi sul pubblico come gocce di pioggia, e vide il cimitero alzarsi e abbassarsi dolcemente, come la pelle di una bestia gigantesca che respirava...\n\nVide molto, tantissimo. Raccontò ciò che vide a sua madre, agli insegnanti e agli amici, e dipinse ciò che vide nelle sue opere d'arte.\nVoleva portare il mondo che vedeva davanti agli occhi della gente, ma le persone attorno a lui divennero sempre meno, e un intero mondo si allontanò da lui.\n\nMa perché? Si era limitato a registrare ciò che vedeva.\nPickman non riusciva a capire.\n\nTriste, Pickman si fermò davanti allo specchio.\nVide un ghoul che gli sorrideva con fauci aguzze e piene di denti.\n\n\"Non c'è nulla di più importante del testimoniare il reale. Follia, caos, avidità...\nVuoi vedere, Pickman?\"\n\nL'illuminato Pickman gli sorrise ed entrò nello specchio.\n\nVoleva solo assistere con i propri occhi alla follia più estrema della realtà e raffigurarla fedelmente sulla sua tela.\n\nNon è né un essere umano né un ghoul.\n\nÈ solo Pickman, il pittore realista."
   },
   CollectionHall_127168_Title = {
     Text = "Paradosso del Realismo"
@@ -2163,7 +2195,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Impero Panlong"
   },
   CollectionHall_129601_Desc = {
-    Text = "Una ragazza allegra e incredibilmente energica che vive su un'isola remota e isolata.\t\nA causa della sua personalità vivace e della sua mostruosa forza innata, molte persone trovano difficile abituarsi alla sua amicizia fin troppo entusiasta quando la incontrano per la prima volta. Ma se trascorrono un po' di tempo con lei, si renderanno conto che vuole semplicemente aiutare gli altri il più possibile.\t\nA volte i suoi metodi per aiutare sono... poco convenzionali, ma a giudicare dai risultati, riesce a risolvere i problemi nella maggior parte dei casi—probabilmente?\t\nUna volta che i suoi vincoli vengono rimossi, perde il controllo del suo potere e spesso causa esplosioni nel laboratorio.\t\nA causa della mancanza di un'istruzione formale, Vortice deve spesso gesticolare a lungo per farsi capire. Naturalmente, non ha bisogno che gli altri gesticolino a loro volta—la sua straordinaria intuizione di solito colma il divario senza problemi.\t\nÈ molto legata a Nautila e al Custode. Secondo lei, tutti e tre una volta fecero un patto per partire insieme all'avventura. Nautila, tuttavia, non ne ha assolutamente alcun ricordo, mentre il Custode si rifiuta di dire una sola parola su quell'esperienza.\t\nOccasionalmente, una lontra marina con un cappello da Mythag può essere vista al suo fianco. La chiama \"Carbonella II\". Ogni volta che appare, certi incarichi che dovevano essere svolti svaniscono misteriosamente nel nulla."
+    Text = "<Title:Introduzione>\nUna ragazza allegra e incredibilmente energica che vive su un'isola remota e isolata.\t\nA causa della sua personalità vivace e della sua mostruosa forza innata, molte persone trovano difficile abituarsi alla sua amicizia fin troppo entusiasta quando la incontrano per la prima volta. Ma se trascorrono un po' di tempo con lei, si renderanno conto che vuole semplicemente aiutare gli altri il più possibile.\t\nA volte i suoi metodi per aiutare sono... poco convenzionali, ma a giudicare dai risultati, riesce a risolvere i problemi nella maggior parte dei casi—probabilmente?\t\nUna volta che i suoi vincoli vengono rimossi, perde il controllo del suo potere e spesso causa esplosioni nel laboratorio.\t\nA causa della mancanza di un'istruzione formale, Vortice deve spesso gesticolare a lungo per farsi capire. Naturalmente, non ha bisogno che gli altri gesticolino a loro volta—la sua straordinaria intuizione di solito colma il divario senza problemi.\t\nÈ molto legata a Nautila e al Custode. Secondo lei, tutti e tre una volta fecero un patto per partire insieme all'avventura. Nautila, tuttavia, non ne ha assolutamente alcun ricordo, mentre il Custode si rifiuta di dire una sola parola su quell'esperienza.\t\nOccasionalmente, una lontra marina con un cappello da Mythag può essere vista al suo fianco. La chiama \"Carbonella II\". Ogni volta che appare, certi incarichi che dovevano essere svolti svaniscono misteriosamente nel nulla."
   },
   CollectionHall_129601_LockTip = {
     Text = "Risveglio \"Vortice\""
@@ -2203,7 +2235,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Arachne lavorava all'ombra di una futilità nota.\nGiorno dopo giorno, faceva girare il filatoio, tessendo nella sua vasta e senza tempo ragnatela le gioie e i dolori degli umani, la gloria e la rovina degli imperi, e la fugace scintilla della poesia e dell'amore.\nOperava con maestria: precisa, misurata e gentile.\nScartava i fili \"erranti\" e recuperava quelli \"giusti\". E così generazione dopo generazione sbocciava dal disfacimento; civiltà dopo civiltà risorgeva dalle ceneri per riscrivere se stessa.\nEppure la gioia un tempo accesa dal tessere, la stanchezza incisa nelle sue ossa, e ogni sua ultima tenerezza — tutto era da tempo appassito, ridotto a nulla dall'incessante girare della sua fatica.\nAveva reciso la propria vulnerabilità. Ciò che restava era soltanto volontà, lucida e fredda — affinché ogni scelta potesse nascere dal dovere, e mai dalla debolezza.\nLa vera tragedia, tuttavia, non risiedeva nel lavoro in sé, ma nella sua stessa spietata lucidità. Sapeva che per quanto fedelmente rammendasse e tessesse, il mondo alla fine avrebbe ceduto al richiamo del vuoto silenzioso.\nLe civiltà non erano che castelli di sabbia davanti a una marea inevitabile e inarrestabile.\nLa sua devozione era un grande spettacolo messo in scena per un teatro vuoto; una veglia a cui nulla, e nessuno, avrebbe mai risposto.\n\"Il fato ci ha da tempo condannati a un'eterna solitudine — perché dovremmo sopportare una sentenza così crudele?\"\n\"Strappala, distruggila... e sfuggirai a questa fatica...\"\nAbbassò lo sguardo, recidendo con delicatezza quei pensieri ribelli, poi si chinò ancora una volta sul suo lavoro: tessere, sostenere, soffrire, resistere...\nTutte le lotte vane e tutti i destini insolubili erano già stati intessuti in questa ragnatela.\nE lì, al centro della ragnatela, scorse se stessa."
   },
   CollectionHall_130221_Title = {
-    Text = "Trama dell'Eternità"
+    Text = "Intreccio eterno"
   },
   CollectionHall_131000_LockTip = {
     Text = "Completamento Evento: \"Richiamo del Moskstraumen: Vortice e il Mare\""
@@ -2212,7 +2244,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Richiamo del Moskstraumen: V ortice e il Mare"
   },
   CollectionHall_131388_Desc = {
-    Text = "All'ingresso di un club sfarzosamente dorato, un portiere in camicia bianca immacolata alza una mano, sbarrando cortesemente il passo a Ryker."
+    Text = "All'ingresso di un club sfarzosamente dorato, un portiere in camicia bianca alza una mano, sbarrando cortesemente il passo a Ryker.\n\"Signore, non possiede un invito e non è un nostro socio, non può entrare.\n\"\n\"Davvero?... È un bel problema...\"\nRyker si tocca il mento con una mano, fingendo di riflettere. In realtà, sta solo aspettando.\nAspetta il sospettato del caso di cui si occupa.\nAspetta quel predestinato favore del destino.\nE infatti, l'attesa viene ripagata —\n\"Ma non è il Detective Fortunato, celebre a Londinium! Venga, venga, le farò io da garante.\"\n\"Desideravo da tempo ammirare la sua leggendaria fortuna, non mi deluda, mi raccomando...\"\nDice il gentiluomo, con un sorriso all'apparenza benevolo ma colmo di malizia.\nUn'espressione del genere è fin troppo comune al club: dopotutto, non ci si può aspettare che dei giocatori d'azzardo a caccia di baldoria rispettino le regole. Perciò, quando capisce di essere finito in una trappola, Ryker non se ne cura; si limita a incurvare le labbra in un sorriso e afferra con calma le carte da whist.\nNiente fretta, il gioco è appena cominciato, no?\nCosì, la prima mano, la seconda, la terza... una partita dopo l'altra.\nFinché Ryker non perde tutte le sue fiches.\n\"Detective Fortunato, pare che oggi la sorte non le arrida. D'altronde, nessuno può godere per sempre del favore del destino...\"\n\"Vuole continuare? Che peccato, detective, ormai non le è rimasto più nulla.\"\n\"Nulla? Non ne sarei così sicuro.\" Il detective, sconfitto su tutta la linea, sorride e indica se stesso: \"Ho ancora questo abito impeccabile, questo costoso bastone da passeggio, e...\"\nIl detective fa una pausa, estrae un minuscolo dispositivo dal taschino dell'abito e, a voce bassa, lo rigira tra le dita con un sorriso: \"Ammetto che il suo trucco è straordinariamente ingegnoso, tanto che persino il proprietario di questo club non è riuscito a smascherarlo ed è stato costretto a chiedere il mio aiuto. Ma per quanto sia abile, ogni trucco richiede tempo, manovre e complicità.\"\n\"Che disdetta: questo gingillo marchiato Mythag ha registrato chiaramente le prove del modo in cui lei e il suo complice avete appena barato nel club.\"\nIl gentiluomo rimane impietrito, sconvolto e adirato, e il suo complice si infuria ancor di più, desideroso di dare una lezione al detective. Ma davanti a tutti, il gentiluomo non osa muovere un dito; per di più, il detective gli offre una scelta, una scelta che non può rifiutare.\n\"Un'altra mano, che ne dice? Se vince, questo aggeggio e la mia vita saranno suoi. Ha capito cosa intendo.\"\n\"E se perdo?\"\n\"Se perde, dovrà fare il disturbo di andare a costituirsi.\" Ryker sorride stringendosi nelle spalle, mostrando zanne luccicanti. \"Crede forse che perderà? Un vero giocatore d'azzardo crede soltanto che vincerà.\"\nEsatto, ogni giocatore d'azzardo crede che vincerà. Perciò nessuno potrebbe mai rifiutare una scommessa del genere.\nCosì, le carte da whist tornano a scorrere sul tavolo da gioco: giocate, scarti, prese, fino al verdetto finale.\n\"Lucky~\"\nSenza degnare il perdente di un secondo sguardo, Ryker sorride e alza la mano, lanciando in aria le vincite accumulate. Di colpo, il club già chiassoso si infiamma ulteriormente, tra le grida di chi si accapiglia, gli strilli e le risate di chi arraffa il denaro.\nE tra quelle grida, quegli strilli e quelle risate, Ryker rimette nel taschino il gingillo che Mythag fornisce a tutti, dà una pacca sulla tasca dei pantaloni dove custodisce l'invito con il proprio nome e, con un sorriso accennato, si abbassa la tesa del cappello.\nUn vero giocatore d'azzardo crede soltanto che vincerà.\nPerché è fermamente convinto che, qualsiasi cosa accada, il favore del destino sarà sempre al suo fianco.\n"
   },
   CollectionHall_131388_Title = {
     Text = "Posta della Saggezza"
@@ -2302,7 +2334,9 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
   CollectionHall_131672_Title = {
     Text = "Il suo @2 occhio@1"
   },
-  CollectionHall_131790_Title = {Text = "Indulgenza"},
+  CollectionHall_131790_Title = {
+    Text = "Mai più la riva"
+  },
   CollectionHall_132222_Desc = {
     Text = "Se i desideri potessero davvero avverarsi, Pontos avrebbe voluto che i commiati annunciassero il loro arrivo prima di presentarsi.\nI suoi genitori scomparvero in silenzio; in un tranquillo pomeriggio, sua sorella Leisha pagò un risciò, poi arrivò il lungo mostro di lamiera che lui ancora non conosceva, e tra odore di gasolio e fragore, raggiunse quella cittadina sul mare.\nLeisha non disse una parola sulla sorte dei genitori; dopo una violenta lite, lui si precipitò verso il porto impregnato di salsedine.\nI pescatori dagli occhi troppo distanti vendevano pesci dalle forme bizzarre, provenienti da abissi irraggiungibili per mano umana.\n\"Ehi, tieniti alla larga, questi pesci potrebbero essere Maledetti come le creature che li hanno catturati.\"\nUn passante abbassò la voce — nessuno voleva vedere quel bel giovane appena arrivato cacciarsi nei guai.\nLui sorrise all'altro per abitudine, ma Lo Sguardo cadde involontariamente su quella esca oscura e corrotta: la sua bocca spalancata era piena di denti aguzzi, orribile, Distorta, sfacciata, e una voce immaginaria narrava la vita di quella cosa morta.\nNei fondali bui e senza luce, essa seduceva, saccheggiava, non si fermava davanti a nulla; il suo corpo era una solida Gabbia Vivente che imprigionava la sua prole, i suoi amati, i suoi nemici e le sue prede.\nLe cose belle della sua vita avrebbero dovuto svanire in un istante, ma essa le aveva trattenute tutte — esse dimoravano nel suo corpo come sostrato, strette l'una all'altra, in Separazione mai.\nPontos scosse bruscamente la testa, guardandosi intorno con terrore tra i rumori assordanti che gli risuonavano nelle orecchie.\nLa voce svanì come un'onda; lui attribuì tutto a un momento di distrazione, ridendo interiormente della propria nevrosi.\nPoi, senza accorgersene, precipitò verso il Fato già scritto."
   },
@@ -2325,7 +2359,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Il cuore del vortice è freddo, silenzioso e solo. \nÈ una marea oscura che nemmeno la luce può penetrare."
   },
   CollectionHall_133768_LockTip = {
-    Text = "Completamento Psico-immersione \"La riva perduta\""
+    Text = "Completa l'Immersione Psichica \"Mai più la riva\""
   },
   CollectionHall_133768_Title = {
     Text = "Maree oscure nel vortice"
@@ -2334,7 +2368,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Sprofondare. Sprofondare. Sprofondare.\nSprofondare nel vortice nero pece.\nCome prezzo, non potrà mai più inghiottire un singolo krill."
   },
   CollectionHall_133769_LockTip = {
-    Text = "Completamento Psico-immersione \"La riva perduta\""
+    Text = "Completa l'Immersione Psichica \"Mai più la riva\""
   },
   CollectionHall_133769_Title = {
     Text = "Sprofondare"
@@ -2343,7 +2377,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Benvenuti, passeggeri!\nLa Festa di primavera si avvicina! In questa gioiosa stagione di riunioni e nuovi inizi, tutto il nostro equipaggio porge i più sentiti auguri a voi viaggiatori stanchi che affrontate il lungo viaggio verso casa:\n\nAuguri per una felice Festa di primavera, gioiosi ritrovi familiari, un viaggio veloce e il meglio assoluto! <(￣︶￣)↗[GO!]"
   },
   CollectionHall_133770_LockTip = {
-    Text = "Completa il Registro Operazioni Speciali \"Espresso del Festival di Primavera\""
+    Text = "Completa il Registro Operazioni Speciali \"Espresso della Festa di primavera\""
   },
   CollectionHall_133770_Title = {
     Text = "Frenetico · Ferrovia Celeste"
@@ -2352,7 +2386,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Attenzione passeggeri, ci scusiamo per il disagio: a causa dell'umore del conduttore, questo espresso effettuerà una sosta non programmata. Annunceremo l'orario esatto di partenza tramite l'altoparlante al termine del massacro reciproco.\nDurante questa sosta, l'aria condizionata, l'illuminazione e i servizi igienici rimarranno pienamente operativi. Vi invitiamo a utilizzarli a vostra discrezione in base alle vostre esigenze di massacro, per evitare di non trovarvi in pericolo.\nDopotutto, il solo dovere dell'espresso della gioia è portare allegria a tutti i nostri passeggeri! ~(￣▽￣~)(~￣▽￣)~"
   },
   CollectionHall_133771_LockTip = {
-    Text = "Completa il Registro Operazioni Speciali \"Espresso del Festival di Primavera\""
+    Text = "Completa il Registro Operazioni Speciali \"Espresso della Festa di primavera\""
   },
   CollectionHall_133771_Title = {
     Text = "Fermata d'Emergenza!"
@@ -2361,7 +2395,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Attenzione prego: la prossima stazione è l'Impero Panlong. Si consiglia vivamente ai passeggeri che scendono a Panlong di ripassare le tecniche vocali per <Italic:Che bel fiore di gelsomino>.\nPerché... tanto non scenderete mai da questo treno~ φ(≧ω≦*)♪"
   },
   CollectionHall_133772_LockTip = {
-    Text = "Completa il Registro Operazioni Speciali \"Espresso del Festival di Primavera\""
+    Text = "Completa il Registro Operazioni Speciali \"Espresso della Festa di primavera\""
   },
   CollectionHall_133772_Title = {
     Text = "<Italic:Che bel fiore di gelsomino>"
@@ -2370,7 +2404,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "La luce sprofonda nel mare, illuminando un blu più profondo del blu."
   },
   CollectionHall_133773_LockTip = {
-    Text = "Completamento Psico-immersione \"La riva perduta\""
+    Text = "Completa l'Immersione Psichica \"Mai più la riva\""
   },
   CollectionHall_133773_Title = {
     Text = "Blu e blu più profondo"
@@ -2405,7 +2439,7 @@ Per un istante, si lasciano tutto alle spalle, tentando di fuggire dal mondo e v
     Text = "Vaghi tra le nebulose, testimone di stelle cadenti che precipitano una dopo l'altra.\nAlcune roventi, alcune accecanti, alcune gelide, alcune spente — senza il tempo di un addio, trascinano le loro lunghe code e svaniscono dal firmamento, una a una.\nRaccogli le ceneri, desiderando imprimere nel cuore le tracce della loro esistenza.\nMa quelle immagini sfuggono tra le dita, attraversano ricordi sempre più labili, disperdendosi nell'infinità dello spazio-tempo.\nScopri di non essere che una tra le miriadi di stelle nella pioggia celeste.\nMa non ti fermerai. Continuerai a camminare, attraversando la lunga estinzione, fino alla prossima era.\nFino a quando il cielo tornerà a risplendere di stelle."
   },
   CollectionHall_140337_Title = {
-    Text = "Verso le Stelle"
+    Text = "Ex Stellaris"
   },
   CollectionHall_140428_LockTip = {
     Text = "Può essere sbloccato nell'Operazione d'indagine Regno Astrale 5-1"
@@ -2459,7 +2493,7 @@ Dal Vento giunge un Richiamo lontano, che attraversa un tempo immenso, provenien
     Text = "Azzera Collegamento Multiverso \"Semi d'amore dimenticati\""
   },
   CollectionHall_142156_Title = {
-    Text = "忘却の彼方"
+    Text = "忘却の彼方(Canzone dell'Oblio-いとうかなこ Ver.)"
   },
   CollectionHall_142157_Desc = {
     Text = "I ricordi Battono di Ciglia e si sovrappongono, il finale è di dubbia autenticità.\nMa questo è davvero importante?\nDopotutto, non tutte le storie iniziano necessariamente con l'amore, ma tutte avranno la morte come punto finale."
@@ -2556,7 +2590,7 @@ Proviamo qualcosa di nuovo: un altro orizzonte sta spalancando le sue fauci insa
     Text = "Il rintocco funebre ha già risuonato, e il traditore offre la rappresentazione più folle.\nInfiniti fili, quale epilogo andranno a tessere—\nspetta a Tu deciderlo."
   },
   CollectionHall_143468_LockTip = {
-    Text = "Completa l'Operazione·Difficile Regno Astrale 5-11 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\": Difficile"
   },
   CollectionHall_143468_Title = {
     Text = "Tessere il Finale Insieme"
@@ -2568,7 +2602,7 @@ Percorri il lungo corridoio, sali sul palcoscenico eterno.
 Sei Tu il protagonista assoluto dell'intera rappresentazione.]]
   },
   CollectionHall_143469_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143469_Title = {
     Text = "Spirale senza fine"
@@ -2577,14 +2611,14 @@ Sei Tu il protagonista assoluto dell'intera rappresentazione.]]
     Text = "Cantano insieme, ognuno svolge il proprio ruolo.\nMa sono tutti Lei.\nQuesto è il monologo eterno che non Cala il Sipario, che appartiene a Lei."
   },
   CollectionHall_143470_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143470_Title = {Text = "Monologo"},
   CollectionHall_143471_Desc = {
     Text = "Act I: Filare\nAct II: Misurare\nAct III: Recidere\nE così via, e così via......"
   },
   CollectionHall_143471_LockTip = {
-    Text = "Completa l'Operazione·Difficile Regno Astrale 5-11 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\": Difficile"
   },
   CollectionHall_143471_Title = {
     Text = "Dramma in tre atti"
@@ -2593,7 +2627,7 @@ Sei Tu il protagonista assoluto dell'intera rappresentazione.]]
     Text = "Non era che un giovane dal Fervore, che sparò a un angolo di strada qualunque.\nAlmeno in quel momento, Tutti la pensavano così."
   },
   CollectionHall_143472_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143472_Title = {
     Text = "[Prologo] del Fuoco di Guerra"
@@ -2602,7 +2636,7 @@ Sei Tu il protagonista assoluto dell'intera rappresentazione.]]
     Text = "Scricchiola, scricchiola.\nO Destino, la tua ruota gira senza sosta.\nPovertà e potere vengono da te dissolti come ghiaccio.\nTi veli e nascondi il tuo volto,\neppure risplendi anche su di me......"
   },
   CollectionHall_143473_LockTip = {
-    Text = "Completa l'Operazione·Difficile Regno Astrale 5-11 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\": Difficile"
   },
   CollectionHall_143473_Title = {
     Text = "O Destino, quanto sei crudele"
@@ -2611,7 +2645,7 @@ Sei Tu il protagonista assoluto dell'intera rappresentazione.]]
     Text = "Addio, nell'ultima melodia.\nAddio, sotto lo sguardo del Destino.\nIl protagonista della storia si incamminerà verso un nuovo viaggio."
   },
   CollectionHall_143474_LockTip = {
-    Text = "Completa l'Operazione·Difficile Regno Astrale 5-11 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\": Difficile"
   },
   CollectionHall_143474_Title = {
     Text = "E io canto ancora"
@@ -2620,7 +2654,7 @@ Sei Tu il protagonista assoluto dell'intera rappresentazione.]]
     Text = "Cara, lasciamo che l'ebbrezza del vino ci guidi in un altro ballo insieme."
   },
   CollectionHall_143475_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143475_Title = {
     Text = "Ballo dal Sapore brillo"
@@ -2631,7 +2665,7 @@ Il Pubblico versa lacrime per la separazione, e lacrime anche per la Riunione.
 E le prigioniere al centro del palco meritano di tributarsi reciprocamente un applauso.]]
   },
   CollectionHall_143476_LockTip = {
-    Text = "Completa l'Operazione·Difficile Regno Astrale 5-11 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\": Difficile"
   },
   CollectionHall_143476_Title = {
     Text = "Il Prigioniero fa il suo Inchino"
@@ -2640,7 +2674,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Gli uomini amano attribuire una guerra a Il grido di un'arma.\nMa il Destino riderà beffardo: questa è l'autoinganna dell'intera umanità."
   },
   CollectionHall_143477_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143477_Title = {
     Text = "Quando la Farfalla Batte le Ali"
@@ -2649,7 +2683,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Uno spettacolo senza epilogo è incompleto.\nModificare leggermente le battute, aggiustare le scenografie, cambiare gli attori — ogni bis è un atto completamente nuovo."
   },
   CollectionHall_143478_LockTip = {
-    Text = "Completa l'Operazione·Difficile Regno Astrale 5-11 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\": Difficile"
   },
   CollectionHall_143478_Title = {
     Text = "Variazione del Bis"
@@ -2658,7 +2692,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "La penna corre sulla carta bianca, inseguendo le parole, e le parole conducono a un epilogo già scritto.\nTutto accade prima che tu apra ogni libro."
   },
   CollectionHall_143479_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143479_Title = {
     Text = "Ciò che sarà stabilito, ciò che è già stabilito"
@@ -2667,14 +2701,14 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Un po' di bitter, 20ml di vermut dolce, un po' di sherry, riempire di ghiaccio e mescolare — è un ottimo aperitivo, e anche uno spettacolo andato in scena cinquecento volte."
   },
   CollectionHall_143480_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143480_Title = {Text = "Adonis"},
   CollectionHall_143481_Desc = {
     Text = "Se tratti il Destino come un pagliaccio, il Destino non ti renderà suo schiavo.\nAccoglilo con una risata che non si ferma mai, e invochiamo insieme il Suo nome —\nGioia."
   },
   CollectionHall_143481_LockTip = {
-    Text = "Completa l'Operazione·Difficile Regno Astrale 5-11 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\": Difficile"
   },
   CollectionHall_143481_Title = {
     Text = "L'arrivo del buffone"
@@ -2683,7 +2717,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "\"Ti odio, odio il tuo Bozzolo che ti sei costruito, odio la tua Senza Speranza, odio che tu abbia abbandonato te stessa.\"\n\"......Eppure questo odio brucia anche me, perché, ti amo anch'io.\""
   },
   CollectionHall_143482_LockTip = {
-    Text = "Completa l'Operazione·Difficile Regno Astrale 5-11 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\": Difficile"
   },
   CollectionHall_143482_Title = {
     Text = "Elegia del Fantasma Vendicatore"
@@ -2692,7 +2726,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Il mondo ti offre innumerevoli bivi tra cui scegliere, ma tutti confluono nello stesso punto — chiamato Distruzione, chiamato fine."
   },
   CollectionHall_143483_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143483_Title = {
     Text = "Copia del Mondo"
@@ -2701,7 +2735,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Il sipario si alza e cade, gli spettacoli si avvicendano, eppure lei è ancora nel teatro — è drammaturga, Il Pubblico e attrice al tempo stesso.\nO padrona del Destino, sei così crudele, eternamente silenziosa, eppure perché versi lacrime?"
   },
   CollectionHall_143484_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143484_Title = {
     Text = "Il Gioco del Destino Intrecciato"
@@ -2710,7 +2744,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Se la Distruzione è inevitabile, strappare la rete del Destino porterà forse la vera Redenzione?\nNessuno può rispondere, nessun dio può rispondere.\nMa almeno, anche le sofferenze infinite periranno insieme."
   },
   CollectionHall_143485_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143485_Title = {
     Text = "Spettacolo empio"
@@ -2719,7 +2753,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Quei volti che camminano nel mondo, così reali e apparentemente liberi, non sono altro che elementi fissi sul palcoscenico.\nOgni gesto, ogni movimento, è mosso dal filo del Destino."
   },
   CollectionHall_143486_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143486_Title = {
     Text = "Il Filo di Tutti gli Esseri"
@@ -2728,7 +2762,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Dopo il risveglio, tutto svanirà, cadendo nell'Oblio più totale — il maniero, il giardino fiorito, le canzoni, i dipinti......\nEra una Primavera che non è mai esistita."
   },
   CollectionHall_143487_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143487_Title = {
     Text = "Il sogno che fila la Primavera"
@@ -2737,7 +2771,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Gli archi si alzano lentamente, l'Ancella intona il suo canto.\nColei che stava dietro le quinte si avanza sul palco, ti fa un inchino e ti invita come Testimone Silenzioso di questo percorso già stabilito."
   },
   CollectionHall_143488_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143488_Title = {
     Text = "Sollevare il Suo Velo Nero"
@@ -2746,7 +2780,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Questa è una danza improvvisata che si può eseguire una sola volta nella vita.\nMa non importa, avrà la fortuna di diventare Tassidermia, cristallizzata per sempre."
   },
   CollectionHall_143489_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143489_Title = {
     Text = "Balletto: \"La morte del cigno\""
@@ -2755,7 +2789,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Il sipario si apre e i bizzarri personaggi entrano in scena uno dopo l'altro.\nCantano, Danzano, e prima che il Destino precipiti, portano ostinatamente lo spettacolo sul palco, anche se il finale è già scritto."
   },
   CollectionHall_143490_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143490_Title = {
     Text = "Duetto all'Alzarsi del Sipario"
@@ -2764,7 +2798,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Affinché tutto rimanga sul giusto binario, vi sono sempre cose che devono essere eliminate, scartate.\nLe esistenze non prescelte cadono tutte nell'abisso di tenebra, e i loro lamenti e le loro maledizioni non vengono mai uditi da nessuno."
   },
   CollectionHall_143491_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143491_Title = {
     Text = "L'\"Io\" Abbandonato"
@@ -2773,7 +2807,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Morire così, che bellezza. Lei pensò."
   },
   CollectionHall_143492_LockTip = {
-    Text = "Completa l'Operazione Regno Astrale 5-16 per sbloccare"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   CollectionHall_143492_Title = {
     Text = "Il risarcimento più sublime"
@@ -2792,7 +2826,7 @@ E le prigioniere al centro del palco meritano di tributarsi reciprocamente un ap
     Text = "Ti fu promessa un'utopia irraggiungibile, dove risiedono tutte le care anime antiche della tua memoria."
   },
   CollectionHall_144448_LockTip = {
-    Text = "Completa L'errante \"Ebwynnos Evermore\""
+    Text = "Azzera L'errante \"Ebwynnos Evermore\""
   },
   CollectionHall_144448_Title = {
     Text = "Anime Antiche"
@@ -2803,7 +2837,7 @@ I vivi cercavano disperatamente un cenotafio davanti a cui piangere.
 I morti semplicemente morirono.]]
   },
   CollectionHall_144449_LockTip = {
-    Text = "Completa L'errante \"Ebwynnos Evermore\""
+    Text = "Azzera L'errante \"Ebwynnos Evermore\""
   },
   CollectionHall_144449_Title = {
     Text = "Cicatrici del Cenotafio"
@@ -2821,7 +2855,7 @@ I morti semplicemente morirono.]]
     Text = "La luna ridacchia, la luna sussurra.\nFato, oh fato, dice la luna — il fato sta per cadere."
   },
   CollectionHall_144451_LockTip = {
-    Text = "Completa L'errante \"Ebwynnos Evermore\""
+    Text = "Azzera L'errante \"Ebwynnos Evermore\""
   },
   CollectionHall_144451_Title = {
     Text = "La Luna Cadente"
@@ -2830,7 +2864,7 @@ I morti semplicemente morirono.]]
     Text = "Inconsapevolmente, aveva fatto sì che le persone lasciassero qualcosa con lui.\nInconsapevolmente, aveva lasciato qualcosa dietro di sé, proprio come avevano fatto loro."
   },
   CollectionHall_144452_LockTip = {
-    Text = "Completa L'errante \"Ebwynnos Evermore\""
+    Text = "Azzera L'errante \"Ebwynnos Evermore\""
   },
   CollectionHall_144452_Title = {
     Text = "Il Loro Eros"
@@ -2848,7 +2882,7 @@ I morti semplicemente morirono.]]
     Text = "Stolto, superficiale, vanitoso, solitario — il fragile despota ha forgiato un regno tutto suo.\nGusci immutabili non respirano verità; poiché nulla può ricomporre, dal burrone, un cuore troppo timoroso del cambiamento — e così frantumato prima del tempo."
   },
   CollectionHall_144454_LockTip = {
-    Text = "Completa L'errante \"Ebwynnos Evermore\""
+    Text = "Azzera L'errante \"Ebwynnos Evermore\""
   },
   CollectionHall_144454_Title = {
     Text = "Il Trionfo Senza Fine"
@@ -2857,7 +2891,7 @@ I morti semplicemente morirono.]]
     Text = "Possa questa danza fugace diventare eterna nel fiume del tempo.\nAlla prossima notte della Festa di primavera, ci riuniremo sotto la luce della luna.\n*<Italic:Padre e figlia... che commozione>. (ノへ￣、)"
   },
   CollectionHall_144476_LockTip = {
-    Text = "Completa il Registro Operazioni Speciali \"Espresso del Festival di Primavera\""
+    Text = "Completa il Registro Operazioni Speciali \"Espresso della Festa di primavera\""
   },
   CollectionHall_144476_Title = {
     Text = "Fuochi d'artificio della Festa di primavera"
@@ -2875,7 +2909,7 @@ I morti semplicemente morirono.]]
     Text = "Rovina Celeste"
   },
   CollectionHall_146400_Desc = {
-    Text = "Incapace di placare la furia primordiale del Ceto Astrale, l'antica divinità separò il Suo spirito dalla Sua carne. Così la Sua volontà cadde sulla terra arida, incarnandosi in una guerriera di nome Lotan: Cetarchon.\nBellicosa per natura, considerava la ricerca della forza suprema come il suo unico istinto e onore. Entrò nella prova del Ceto Astrale e strinse un patto con Esso. Poi, all'apice del suo potere, abbatté il proprio maestro con la sua spadone, reclamando per sé il potere del colosso divoratore di stelle.\nAffilate ossa di balena le trapassarono la carne; oscure armature d'osso avvolsero la sua forma. Quegli occhi che un tempo contenevano il cosmo ora non riflettono altro che freddo scrutinio verso i suoi nemici.\nNon prova piacere nella distruzione, né si degna di partecipare a massacri privi di senso. Non brama nulla se non avversari sempre più esaltanti e una forza sempre maggiore.\nLa guerriera più pura caccia le ombre dei potenti attraverso il cosmo stellato — finché tutti cadono sotto la sua lama, e ogni sentiero è stato percorso fino alla sua ultima fine."
+    Text = "<Title:Introduzione>\nIncapace di placare la furia primordiale del Ceto Astrale, l'antica divinità separò il Suo spirito dalla Sua carne. Così la Sua volontà cadde sulla terra arida, incarnandosi in una guerriera di nome Lotan: Cetarchon.\nBellicosa per natura, considerava la ricerca della forza suprema come il suo unico istinto e onore. Entrò nella prova del Ceto Astrale e strinse un patto con Esso. Poi, all'apice del suo potere, abbatté il proprio maestro con la sua spadone, reclamando per sé il potere del colosso divoratore di stelle.\nAffilate ossa di balena le trapassarono la carne; oscure armature d'osso avvolsero la sua forma. Quegli occhi che un tempo contenevano il cosmo ora non riflettono altro che freddo scrutinio verso i suoi nemici.\nNon prova piacere nella distruzione, né si degna di partecipare a massacri privi di senso. Non brama nulla se non avversari sempre più esaltanti e una forza sempre maggiore.\nLa guerriera più pura caccia le ombre dei potenti attraverso il cosmo stellato — finché tutti cadono sotto la sua lama, e ogni sentiero è stato percorso fino alla sua ultima fine."
   },
   CollectionHall_146400_LockTip = {
     Text = "Azzera L'errante: \"Finché il Ceto Non Cade\""
@@ -2885,12 +2919,6 @@ I morti semplicemente morirono.]]
   },
   CollectionHall_146412_Title = {
     Text = "Finché il Ceto Non Cade"
-  },
-  CollectionHall_146867_LockTip = {
-    Text = "Completa un qualsiasi livello dell'evento a tempo limitato \"Testo Temporaneo\""
-  },
-  CollectionHall_146867_Title = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
   CollectionHall_147491_LockTip = {
     Text = "Completa un qualsiasi livello dell'evento a tempo limitato \"Testo Temporaneo\""
@@ -2980,7 +3008,7 @@ Ognuna attende il momento di affondare i denti nella gola dell'altra, e di sbran
     Text = "Sincronizzazione dell'Anima"
   },
   CollectionHall_148140_Desc = {
-    Text = "In una notte di neve e vento gelido, una bambina scalza offrì la sua anima al Verme Bianco.\nSe una cosa così a buon mercato poteva comprare la felicità che gli altri cercavano invano per tutta la vita, non aveva nulla su cui esitare.\nDa allora vagò per il mondo desolato come un'ombra bianca — tessendo templi di menzogne, forgiando benedizioni di dolciumi, scambiandoli per le offerte che la tenevano in vita.\nLei e il Verme formavano la coppia più perfetta.\nFinché dalla cima della montagna giunse una voce che proclamava a tutti un luogo sacro capace di esaudire ogni desiderio.\nIl fiammifero fu acceso.\nCon esso, avrebbe fatto sciogliere l'intera montagna innevata."
+    Text = "<Title:Introduzione>\nIn una notte di neve e vento gelido, una bambina scalza offrì la sua anima al Verme Bianco.\nSe una cosa così a buon mercato poteva comprare la felicità che gli altri cercavano invano per tutta la vita, non aveva nulla su cui esitare.\nDa allora vagò per il mondo desolato come un'ombra bianca — tessendo templi di menzogne, forgiando benedizioni di dolciumi, scambiandoli per le offerte che la tenevano in vita.\nLei e il Verme formavano la coppia più perfetta.\nFinché dalla cima della montagna giunse una voce che proclamava a tutti un luogo sacro capace di esaudire ogni desiderio.\nIl fiammifero fu acceso.\nCon esso, avrebbe fatto sciogliere l'intera montagna innevata."
   },
   CollectionHall_148140_LockTip = {
     Text = "Azzera Arco 2 Cap.6 \"Quando la Montagna Banchetta\""
@@ -2990,14 +3018,23 @@ Ognuna attende il momento di affondare i denti nella gola dell'altra, e di sbran
   CollectionHall_148163_Title = {
     Text = "Quando la Montagna Banchetta"
   },
+  CollectionHall_148958_LockTip = {
+    Text = "Azzera evento: \"Se la gloria dovesse svanire: Alla ricerca del Graal\""
+  },
+  CollectionHall_148958_Title = {
+    Text = "Se la gloria dovesse svanire: Alla ricerca del Graal"
+  },
   CollectionHall_149045_Desc = {
     Text = "\"Indossa la corona di fiori, questo è il tuo rito di investitura, caro piccolo cavaliere.\"\nQuando le margherite fiorivano su tutta la pianura, c'era sempre qualche soldato pigro che, con la scusa di fare la guardia, trascinava il giovane a vagabondare in quei luoghi.\nUn ornamento intrecciato con i fiori più comuni del Ducato di Aquitania, posato delicatamente sui capelli dorati.\n\"Signore, forse… dovremmo allenarci?\"\nIl giovane lo disse così, eppure obbediente raddrizzò la candida corona di fiori.\nQuesta piccola pianta, sempre immersa nella luce, era anche nel regno del giovane un simbolo di speranza.\nQuando riaprì gli occhi, quelle immagini luminose non esistevano più.\nI destrieri nitrivano, i nemici si lanciavano all'attacco con disprezzo, e in mezzo a migliaia di soldati, lui era solo.\nPoi, il frastuono assordante si spezzò di netto —\nUn'onda nera si riversò nella sua anima.\nA seguire, il suono lacerante della lancia che trapassava la carne, il gorgoglio del sangue, le urla dei nemici.\nIl disprezzo sui loro volti svanì senza traccia, sostituito da un terrore e da una ritirata che si estendevano a perdita d'occhio.\nE il giovane alzava meccanicamente la mano, colpiva, estraeva, e colpiva ancora.\nFinché l'ultimo soldato cadde.\nLa polvere nascose innumerevoli volti, i resti dei conquistatori e dei conquistati si accumularono a terra, senza più distinzione.\nL'ombra si avvinghiò alla sua schiena, ridendo beffarda: \"Continua. Abbassa la tua lancia, ancora una volta.\"\n\"Tra il guardiano e il distruttore c'è sempre stato solo un filo sottile. Ormai, hai già fatto la tua scelta.\"\nL'oscurità oscurò il cielo, il sangue impregnò la terra.\nGuardò verso la campagna lontana — in una sola breve notte, quel luogo aveva perso per sempre i colori di un tempo.\nIl vento sollevò l'orlo della veste del giovane, sfiorando anche quel lembo di prato sopravvissuto per puro caso.\nNel silenzio della notte, in un angolo che nemmeno i demoni conoscevano, un barlume di bianco purissimo rimase ancora nei suoi occhi.\nEra l'ultima margherita di quel regno, che cresceva in silenzio in un luogo di cui nessuno si curava.\nSebbene macchiata di rosso, con lo stelo piegato, non era ancora caduta."
   },
   CollectionHall_149045_Title = {
-    Text = "Genesi: Ogier"
+    Text = "Sempre verso il Sole"
+  },
+  CollectionHall_149758_Title = {
+    Text = "Racconto dei Cinque Giorni"
   },
   CollectionHall_149759_Desc = {
-    Text = "<Title:Introduzione>"
+    Text = "<Title:Introduzione>\nAlla fine Ogier ammise che, data la sua età e le sue forze, non era ancora pronto a diventare un cavaliere a difesa del regno.\nIn questo mondo, non aveva ricevuto quell'incoraggiamento cruciale.\nCosì, persuaso dalla principessa, fece ritorno alle terre del padre, vivendo come un qualunque giovane nobile.\n\nQuando divamparono le fiamme della guerra, Ogier, ancora incapace di rinunciare al proprio titolo di cavaliere, si precipitò a palazzo, ma era ormai troppo tardi.\nLa principessa si era tolta la vita nel modo più crudele; nessuno dei suoi compagni d'armi era sopravvissuto: avevano difeso la loro posizione fino all'ultimo respiro.\nQuando le truppe nemiche fecero irruzione nel palazzo ormai in rovina, con l'intento di saccheggiare ogni cosa, egli non riuscì a trattenere la rabbia e il dolore, e scelse di abbandonare il proprio corpo a quell'ammaliante potere oscuro.\nI nemici non ebbero il tempo di riorganizzarsi e caddero tutti per mano sua, eppure, una volta consumata la vendetta, il giovane non provò alcun sollievo.\n\nUn'ombra oscura s'impossessò del suo corpo e corruppe la sua anima; durante quel periodo di smarrimento e torpore, commise molti errori.\n\n— Massacri, distruzione, compiendo ogni atto contrario al suo giuramento... finché un raggio di sole non lo risvegliò da quel vuoto sconfinato.\n\nForse non è ancora troppo tardi per pentirsi.\nHa ancora la possibilità di impugnare nuovamente lancia e scudo, e combattere per proteggere la virtù."
   },
   CollectionHall_149759_LockTip = {
     Text = "Sbloccato dopo il Risveglio di \"Giuramento Infranto·Ogier\""
@@ -3017,6 +3054,328 @@ Ognuna attende il momento di affondare i denti nella gola dell'altra, e di sbran
   CollectionHall_149928_Title = {
     Text = "Una Notte Innevata"
   },
+  CollectionHall_150428_Desc = {
+    Text = "Vivian non apparteneva a quella gente, e lo sapeva fin da piccola. Le loro menti erano troppo lente e si preoccupavano di troppe cose. Probabilmente avrebbe potuto gestire tutta quella faccenda intricata di chi fosse imparentato con chi e di chi non parlasse con chi quella settimana, ma erano le cose meno, MENO importanti del mondo.\n\nDi tanto in tanto, uno strano pensiero le affiorava in testa. Il mondo era un enorme calderone, e tutto il resto erano ingredienti per una pozione. Distillalo, e ottieni l'onore. Congelalo, e ottieni la storia. Mescolalo per bene, e ottieni l'amore. E alla fine, dopo moltissimo tempo, ciò che avevi preparato era un'eternità di amarezza.\n\nAltrimenti perché tutto ciò che è piacevole dovrebbe farti male, e ogni ricompensa degna di essere ottenuta richiedere più sofferenze di quante chiunque possa immaginare?\n\nL'unica cosa dolce e affidabile al mondo era il sonno, il salario minimo più facile che qualunque creatura vivente potesse guadagnarsi.\n\nPerciò, quando fu scelta dall'antico tempio sacro di Aequidan, non ne fu affatto sorpresa.\n\nOdiava così tanto avere a che fare con le persone che, naturalmente, ci si aspettava che usasse il potere del Veggente per preparare la miseria.\n\nElisir o Veleno. Scegli da che parte stare. Poi, una volta nella vita, potrai scegliere l'altra.\n\n«È un'offerta che capita una volta sola nella vita, sai.»\n\nDalle ombre, il Veggente emise una risatina gorgogliante.\n\nScelse l'Elisir.\n\nIl Veggente, ora costretto a condividere con lei il Suo potere, le balzò tra le braccia, gracidando furioso.\n\n«Mi hai ingannato! Piccola impostora bifronte! Con quella vena cupa che ti tieni nascosta, avresti dovuto scegliere il veleno senza pensarci due volte! Avresti dovuto passare tutta la vita a inoltrarti sempre più giù per sentieri proibiti, diventare una strega il cui nome metteva in fuga la gente, poi imbatterti nell'unica persona capace di redimere la tua anima, commuoverti profondamente e infine usare la tua unica occasione per preparare un elisir e salvarla.»\n\n«E poi ti avrei detto che l'occasione era falsa, e sareste morti entrambi disperati. Era così che doveva andare!»\n\n«Quindi, qualunque parte avessi scelto, avrei potuto preparare solo veleno?»\n\n«Ma certo che no. Questo è un contratto autentico. Neanche io posso infrangerlo.»\n\n«Allora... significa che non ho nemmeno una possibilità di preparare del veleno?»\n\nIl Veggente non disse nulla. Beh, la possibilità era ancora lì. Quando qualcuno che aveva passato tutta la vita a preparare elisir avesse finalmente deciso di distillare una sola goccia d'amarezza...\n\nAh, sarebbe stato di certo un veleno magnifico."
+  },
+  CollectionHall_150428_Title = {
+    Text = "L'enigma del veggente"
+  },
+  CollectionHall_150831_Desc = {
+    Text = "<Title:Introduzione>\nNaraka—un nome derivato dalla parola sanscrita che significa \"Inferno.\"\nCalmo, affidabile e dotato di una resistenza straordinaria, era una volta una guida Sherpa di grande fiducia.\nFu grazie ai suoi passi che un certo Proxy raggiunse la vetta assoluta del mondo umano, compiendo un'impresa leggendaria ben oltre la portata dei comuni mortali.\nRispetto ai demoni caotici o agli dei dei cieli più alti, la sua nascita è umile, la sua esistenza minuscola, e la sua debolezza trascurabile. Così, nessuno ha mai sentito i suoi desideri più profondi—nemmeno in un mondo in cui i demoni non esistono."
+  },
+  CollectionHall_150831_LockTip = {
+    Text = "Azzera Arco 2 Cap.6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_150831_Title = {Text = "Naraka"},
+  CollectionHall_150832_Desc = {
+    Text = "<Title:Introduzione>\nUn'ordinaria archeologa che un tempo scalò innumerevoli vette pericolose al fianco del marito alpinista. Gentile e premurosa, il suo calore era come una tazza di cioccolata calda in una notte d'inverno, che confortava il cuore e le mani di innumerevoli viaggiatori stanchi.\nDopo che il marito scomparve durante la sua impresa di scalare l'Everest, sopportò infiniti giorni e notti vuoti, persi in un velo di dolore. Eppure, alla fine trovò la forza di intraprendere un ultimo viaggio per recuperare i resti del suo amato.\nComprende la storia, comprende il coraggio, comprende l'amore e comprende la saggezza di sapere quando fermarsi. La destinazione finale della sua vita è una scelta che fa per sé stessa.\nIn questo, ha superato gli dei."
+  },
+  CollectionHall_150832_LockTip = {
+    Text = "Azzera Arco 2 Cap.6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_150832_Title = {Text = "Evelyn"},
+  CollectionHall_151261_Desc = {
+    Text = "O tu che dormi nell'oscurità, ascolta la mia chiamata.\nIl mondo che un tempo conoscevi è assediato da una tenebra chiamata Oblio. Il caos silenzioso sta divorando ogni traccia della tua esistenza.\nDal lontano passato, prima ancora che nascesse la terra, fino a questo preciso istante—\nattraverso gli oltre tre secoli trascorsi dal Grande Diluvio, la marea nera ha raggiunto ogni luogo senza risparmiare alcunché.\nScorre sulla tua anima, lasciando gocce lucenti d'Argento.\nEsse sono la luce che guida il cammino.\nPreghiamo per il tuo risveglio, per il tuo legame con coloro che indicano la via.\nPreghiamo affinché lo splendore della tua anima diventi la roccia fondamentale della civiltà: fondamenta che resistono oltre l'oscurità, fino all'immortalità.\nChe la Chiave d'Argento ci guidi."
+  },
+  CollectionHall_151261_Title = {
+    Text = "Più oscuro dell'oscurità"
+  },
+  CollectionHall_151907_LockTip = {
+    Text = "Azzera evento: \"E poi non rimase nessuno: Serata del mistero omicida\""
+  },
+  CollectionHall_151907_Title = {
+    Text = "Serata del mistero omicida"
+  },
+  CollectionHall_151959_LockTip = {
+    Text = "Azzera qualsiasi fase in L'errante: Il Pentamerone"
+  },
+  CollectionHall_151959_Title = {
+    Text = "Pecora smarrita"
+  },
+  CollectionHall_152145_Desc = {
+    Text = [[
+I conigli sono creature feroci. Sotto un aspetto adorabile nascondono un temperamento violento.
+Purtroppo, ben pochi ne sono consapevoli prima di averli avvicinati.]]
+  },
+  CollectionHall_152145_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\": Difficile"
+  },
+  CollectionHall_152145_Title = {
+    Text = "Tana del coniglio"
+  },
+  CollectionHall_152146_Desc = {
+    Text = "Shh. Non disturbarlo.\nQuesto minuscolo e fugace frammento di tempo è l'unica cosa a cui possiamo aggrapparci in questa lunga notte."
+  },
+  CollectionHall_152146_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152146_Title = {
+    Text = "Conversazioni notturne"
+  },
+  CollectionHall_152147_Desc = {
+    Text = "L'universo dura ben più di mille o diecimila anni, e il Desolato si estende ben oltre migliaia di leghe.\nDue versioni di lei in due mondi diversi cantano l'una all'altra da lontano, separate da uno specchio d'acqua simile a una luna splendente."
+  },
+  CollectionHall_152147_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152147_Title = {
+    Text = "Duetto cosmico"
+  },
+  CollectionHall_152148_Desc = {
+    Text = "La fiducia è una maledizione: non puoi mai sapere se una mano tesa spontaneamente incontrerà una calorosa stretta o una lama diffidente."
+  },
+  CollectionHall_152148_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152148_Title = {
+    Text = "Maledizione della fiducia"
+  },
+  CollectionHall_152149_Desc = {
+    Text = "La lama stretta in pugno ti conferisce la capacità di ottenere la libertà;\nil miele spalmato sulle labbra è il tuo metodo per sopravvivere in solitudine.\nIn qualunque fase della vita ti trovi, non dimenticare gli insegnamenti del \"predecessore\"."
+  },
+  CollectionHall_152149_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\": Difficile"
+  },
+  CollectionHall_152149_Title = {
+    Text = "Lama e miele"
+  },
+  CollectionHall_152150_Desc = {
+    Text = "La pienezza della vita mortale non si trova mai sulla vetta di mille cime, ma dietro a una piccola finestra, nell'abbraccio della famiglia riunita."
+  },
+  CollectionHall_152150_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152150_Title = {
+    Text = "Compiutezza terrena"
+  },
+  CollectionHall_152151_Desc = {
+    Text = [[
+Le bandiere di preghiera volteggiano nella tormenta e i desideri dei viaggiatori, accompagnati dai sottili fili di fumo dei rami di gelso che bruciano, salgono verso la vetta della montagna innevata.
+Possa la Dea della Montagna Innevata perdonare tutti i profanatori.]]
+  },
+  CollectionHall_152151_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152151_Title = {
+    Text = "Tra le bandiere di preghiera"
+  },
+  CollectionHall_152152_Desc = {
+    Text = [[
+O voi che siete nati dal peccato originale, non attraversate quel fiume.
+Risalendo alla fonte, andando controcorrente, siamo nati tutti nella stessa terra beata e priva di colpa.]]
+  },
+  CollectionHall_152152_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152152_Title = {
+    Text = "Piuma dell'innocenza"
+  },
+  CollectionHall_152153_Desc = {
+    Text = "Vieni, viaggiatore solitario.\nSulla vetta delle mille cime innevate c'è una dea capace di esaudire ogni desiderio, pronta a placare con la sua benevolenza l'ansia e la brama di tutti i visitatori.\nNon esitare, viaggiatore silenzioso.\nSe un grande sogno alla fine svanirà, allora trasformiamoci insieme in quella pioggia d'argento che permea il mondo."
+  },
+  CollectionHall_152153_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152153_Title = {
+    Text = "Corona delle Vette Innevate"
+  },
+  CollectionHall_152154_Desc = {
+    Text = "Che differenza c'è tra una bugia e l'altra? Il piccolo vermicello non sa distinguerla.\nDopotutto, in quella casa gelida, con un solo camino sempre spento dalle infiltrazioni d'acqua dal soffitto, nessuno le ha mai insegnato le regole non scritte del linguaggio."
+  },
+  CollectionHall_152154_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152154_Title = {
+    Text = "Regole non scritte"
+  },
+  CollectionHall_152155_Desc = {
+    Text = "La piccola fata saltella al centro dell'attenzione di tutti gli spettatori: se volete realizzare tutti i vostri desideri, seguite la fata!"
+  },
+  CollectionHall_152155_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152155_Title = {
+    Text = "Manifesto della fata"
+  },
+  CollectionHall_152156_Desc = {
+    Text = "Una tempesta improvvisa manifesta il rifiuto della montagna.\nQuando la montagna dà voce al proprio volere, abbiate rispetto per la natura, altrimenti essa mostrerà la propria potenza."
+  },
+  CollectionHall_152156_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152156_Title = {
+    Text = "Il rifiuto della montagna"
+  },
+  CollectionHall_152157_Desc = {
+    Text = "Scroscio— scroscio—\nChe suono melodioso!\nContinua a scrosciare così, giù nelle viscere oscure della terra e fin nel profondo del cuore di tutti."
+  },
+  CollectionHall_152157_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152157_Title = {
+    Text = "Pioggia d'oro"
+  },
+  CollectionHall_152158_Desc = {
+    Text = "La luna nuova sorge alta nel cielo, il momento fatidico sta per giungere.\nSquarciate la Sua spoglia e fate sì che cuore e polmoni si trasformino in un torrente in piena, pronto a sommergere questo mondo vacillante."
+  },
+  CollectionHall_152158_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\": Difficile"
+  },
+  CollectionHall_152158_Title = {
+    Text = "Luna crescente alta nel cielo"
+  },
+  CollectionHall_152159_Desc = {
+    Text = [[
+Le parole pronunciate dall'ingannatrice sono vere o false? Faresti meglio a non indagare.
+Se ti ostini a cercare di distinguerle, cadrai nella sua trappola.]]
+  },
+  CollectionHall_152159_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152159_Title = {
+    Text = "Quando il falso diventa vero"
+  },
+  CollectionHall_152160_Desc = {
+    Text = "Quando le menzogne andranno in frantumi e svaniranno, e i sogni si ridurranno in fumo e polvere…\nQuelle ceneri fluttuanti saranno l'unica prova che siamo mai esistiti."
+  },
+  CollectionHall_152160_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\": Difficile"
+  },
+  CollectionHall_152160_Title = {
+    Text = "Ceneri di una bugia"
+  },
+  CollectionHall_152161_Desc = {
+    Text = "Per quale motivo gli esseri umani anelano a una scalata vana? Su quella vetta desolata, cosa attrae gli scalatori spingendoli a seguirsi gli uni dopo gli altri?\nForse la risposta si rivelerà solo nell'istante in cui si metterà piede sulla cima."
+  },
+  CollectionHall_152161_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152161_Title = {
+    Text = "L'assalto alla vetta"
+  },
+  CollectionHall_152162_Desc = {
+    Text = "Sette preghiere, tre giuramenti.\nDa oggi in poi, la tua anima appartiene alla montagna, e il tuo battito risuona all'unisono con essa.\nNon potrai più possedere nulla per te stesso.\nNemmeno un singolo pensiero."
+  },
+  CollectionHall_152162_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\": Difficile"
+  },
+  CollectionHall_152162_Title = {
+    Text = "Rito Settuplice"
+  },
+  CollectionHall_152163_Desc = {
+    Text = "O vento, ti prego, non portare il richiamo dell'amato. È una tentazione irresistibile, una ricerca irrefrenabile, una trappola da cui è impossibile fuggire.\nO vento, ti prego, non portare via la voce dell'amato. Fa' che aleggi di nuovo vicino alle mie orecchie, anche solo per un secondo, anche solo per un istante. Desidero dimorare qui per l'eternità."
+  },
+  CollectionHall_152163_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
+  },
+  CollectionHall_152163_Title = {
+    Text = "Sussurri persistenti del vento"
+  },
+  CollectionHall_152164_Desc = {
+    Text = [[
+Codice I-1021, un numero che appartiene ai defunti.
+Nella Biblioteca di Mythag, ogni volta che si volta una nuova pagina di storia e si traccia un appunto con la penna d'oca, ci sono nomi che svaniscono silenziosamente dai vecchi registri.]]
+  },
+  CollectionHall_152164_LockTip = {
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\": Difficile"
+  },
+  CollectionHall_152164_Title = {
+    Text = "Codice I-1021"
+  },
+  CollectionHall_152782_LockTip = {
+    Text = "Completa un qualsiasi livello dell'evento a tempo limitato \"Testo Temporaneo\""
+  },
+  CollectionHall_152782_Title = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  CollectionHall_152977_Desc = {
+    Text = "La pioggia e la notte avevano avvolto la città di Londinium. Un detective perfettamente ordinario, all’ultimo gradino della scala, bussò alla porta di quella stanza. Era stato mandato a indagare su un sospettato, eppure, in un batter d’occhio, si ritrovò già seduto al tavolo.\n\nLa fioca luce gialla della lampada proiettava sul muro l’ombra di un insetto, le cui antenne tremavano.\n\n«Sa, Dottore, non volevo nemmeno questo incarico... ma sono venuto lo stesso. Per me, non per nessun altro, al diavolo tutti... Sì, dev’essere così!»\n\nPolvere scintillante fluttuava nella luce della lampada come briciole di un’anima, o briciole di un biscotto inzuppato in troppo zucchero.\n\n«Il mio capo mi ha detto che sarebbe stato un lavoro facile... quel maiale! Lo dice sempre. L’ultima volta che l’ha detto, è morto il mio collega. La volta prima mi sono rotto due costole!»\n\nLa farfalla svolazzava su e giù, danzando, perché desiderava confessarsi, liberarsi, essere libera.\n\n«Ah! Ho interrogato così tanti sospettati che giuravano di avere le loro ragioni. Si lamentavano con me, mi urlavano contro, mi imploravano di capirli, ma chi capisce le mie sofferenze? Dottore, so che lei può fare miracoli. La prego, mi ascolti ancora un po’...»\n\n<Italic:Tac.> Proprio quando la farfalla raggiunse il culmine del suo volo, una lama invisibile le trafisse le ali, rendendola eterna, congelata nel suo momento più bello. Intitolata <Italic:Le sofferenze di un certo uomo>, era una rara opera d’arte che nessun collezionista si sarebbe lasciato sfuggire.\n\nClementine si limitò a sorridere e ad ascoltare. Il paziente, che continuava a parlare senza dare segno di volersi fermare, non aveva idea che ogni pensiero sepolto nel profondo del suo cuore, insieme a qualcuno che non aveva mai davvero avuto, gli venisse spremuto fino all’ultima goccia.\n\nE non sapeva nemmeno che il suo volto contorto e il suo urlo terribile venivano, proprio in quel momento, congelati sul posto, affinché la persona seduta di fronte a lui potesse ammirarli e assaporarli ancora e ancora.\n\n...\n\n«Che seduta deliziosa. Se qualche tuo collega ha problemi simili, mandamelo pure.»\n\nQuel giorno, lo studio di psicologia di Clementine si arricchì di un nuovo e piuttosto speciale esemplare di farfalla. Non sarebbe stato l’ultimo. La vetrina realizzata con tanto amore aveva ancora parecchio spazio: ce n’era abbastanza per altre, e altre, e altre ancora...\n\nLa cacciatrice sedeva al tavolo, gli occhi socchiusi, appagata. Aveva intenzione di assaporare quel particolare dolore ancora a lungo. Non aveva mai bisogno di attirare nessuno. Le persone le consegnavano sempre di persona i loro sentimenti dolci come il miele e molto spesso dimenticavano persino perché fossero venute.\n\nLa pioggia continuava a cadere, coprendo una gran quantità di suoni che non avrebbero dovuto esserci. Ma il secco schiocco di un insetto che usciva dal bozzolo e il ronzio che chiamava il caos arrivavano sempre puntuali, intrecciandosi in alto sopra la città in una sinfonia che apparteneva soltanto a lei e ai suoi simili. Ogni esemplare era una canzone sulla sofferenza."
+  },
+  CollectionHall_152977_Title = {
+    Text = "La clinica di Imago"
+  },
+  CollectionHall_153697_Desc = {
+    Text = "Guardate: il cavaliere avanza tra le fiamme.\nTi salverà dall'abisso; ti condurrà a quella riva lontana dove il sole ardente non tramonta mai.\nMia principessa."
+  },
+  CollectionHall_153697_LockTip = {
+    Text = "Completa L'errante \"The Pentameron\""
+  },
+  CollectionHall_153697_Title = {
+    Text = "Dalle fiamme"
+  },
+  CollectionHall_153698_Desc = {
+    Text = "Troviamo insieme il Santo Graal. Troviamo insieme l'Isola delle Mele.\nOvunque andremo, il cavaliere proteggerà sempre la sua principessa, vero?"
+  },
+  CollectionHall_153698_LockTip = {
+    Text = "Completa L'errante \"The Pentameron\""
+  },
+  CollectionHall_153698_Title = {
+    Text = "La promessa dell'Isola delle Mele"
+  },
+  CollectionHall_153699_Desc = {
+    Text = "Il primo raggio di sole. Un tenero germoglio. La rugiada sui rami. La Principessa strega posa la sua spada — un ramo avvizzito — sulla sua spalla, nominandolo cavaliere prima che la sua vita sia compiuta. In questo giorno, giura fedeltà all'alba."
+  },
+  CollectionHall_153699_LockTip = {
+    Text = "Completa L'errante \"The Pentameron\""
+  },
+  CollectionHall_153699_Title = {
+    Text = "Giuramento all'alba"
+  },
+  CollectionHall_153700_Desc = {
+    Text = "Tutto ciò che è passato è morto con il giorno di ieri. La principessa che un tempo aveva giurato di proteggere è svanita da questo mondo. Che senso ha ormai essere un cavaliere? A meno che... un'altra principessa non cada dal cielo... dalle fiamme."
+  },
+  CollectionHall_153700_LockTip = {
+    Text = "Completa L'errante \"The Pentameron\""
+  },
+  CollectionHall_153700_Title = {
+    Text = "Antico giuramento"
+  },
+  CollectionHall_153701_Desc = {
+    Text = "Qui presta giuramento, qui pronuncia la sua promessa—\nViaggerà oltre la fine e veglierà per l'eternità. Su una nuova Isola delle Mele, dove sorge il sole."
+  },
+  CollectionHall_153701_LockTip = {
+    Text = "Completa L'errante \"The Pentameron\""
+  },
+  CollectionHall_153701_Title = {
+    Text = "Dove sorge il Sole"
+  },
+  CollectionHall_153702_Desc = {
+    Text = "Le acque dell'inondazione sfondano la diga, sommergendo l'isola nascosta della pace eterna. Ma non disperate. Nulla può spezzare la determinazione delle fate a marciare verso il domani."
+  },
+  CollectionHall_153702_LockTip = {
+    Text = "Completa L'errante \"The Pentameron\": Difficile"
+  },
+  CollectionHall_153702_Title = {
+    Text = "Verso il domani"
+  },
+  CollectionHall_153910_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  CollectionHall_153910_Title = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  CollectionHall_153911_LockTip = {
+    Text = "Completa un qualsiasi livello dell'evento a tempo limitato \"Testo Temporaneo\""
+  },
+  CollectionHall_153911_Title = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  CollectionHall_153967_Title = {
+    Text = "I diari di una principessa"
+  },
+  CollectionHall_153970_Desc = {
+    Text = "<Title:Introduzione>\nVivian era la figlia maggiore del Granduca di Aequidan, cresciuta nell'affetto premuroso di tutta la corte.\nMarchiata come strega maledetta e confinata nel tempio da cui nessuno fa ritorno, Vivian fu condannata a servire come sacerdotessa reggente. Invece di svanire nell'oblio, imparò dal Veggente l'arte di preparare pozioni\nStudia le regole dei giochi da tavolo e si immerge nelle ricette delle pozioni, lasciando scorrere i giorni mentre sotto la superficie si agitano correnti oscure.\nVivian non presta attenzione ai sottili cambiamenti che la circondano. Del resto, non è mai stata vicina alla sua famiglia. Finché tutti esistono ancora da qualche parte in questo mondo, vivi e al sicuro, non sembra esserci motivo di cambiare nulla.\nFinché sono tutti ancora vivi e al sicuro da qualche parte in questo mondo.\nMa supponiamo, solo supponiamo, che un giorno quella memoria calda, tinta d'arancio, venga ridotta in pezzi da banditi avidi, da una pestilenza spietata o dagli stivali di ferro di un esercito crudele...\nAllora non le dispiacerebbe rinunciare a tutto ciò che possiede in cambio di una marea nera eterna che sommergesse il bene e il male allo stesso modo."
+  },
+  CollectionHall_153970_LockTip = {
+    Text = "Risveglia \"Vivian\""
+  },
+  CollectionHall_153970_Title = {Text = "Vivian"},
+  CollectionHall_154226_LockTip = {
+    Text = "Azzera una fase di L'errante: \"I diari di una principessa\""
+  },
+  CollectionHall_154226_Title = {
+    Text = "Corrispondenza di Essex"
+  },
   CollectionHall_48609_LockTip = {
     Text = "Sbloccato in: Capitolo 1-8"
   },
@@ -3028,7 +3387,7 @@ Ognuna attende il momento di affondare i denti nella gola dell'altra, e di sbran
   },
   CollectionHall_48611_Title = {Text = "Dimensione"},
   CollectionHall_48612_Desc = {
-    Text = "<Title:Definizione e Caratteristiche>\nUn fenomeno in cui una sostanza subisce una Dissoluzione speciale.\nLa maggior parte degli esseri umani, ad eccezione di pochi individui, non è in grado di osservare il D-fenomeno a occhio nudo.\nCon il progredire della Dissoluzione, l'esistenza dei soggetti colpiti verrà cancellata, incluse le tracce di vita, i documenti scritti e le Memorie correlate.\nVerranno dimenticati dal mondo.\n\n<Title:Trasmissione>\nLa via di trasmissione è sconosciuta.\nLa comparsa e la scomparsa della Dissoluzione sembrano casuali e imprevedibili. Può diffondersi solo attraverso metodi specifici, come rituali speciali o reliquie.\n\n<Title:Intervento>\nSolo l'Argento e i suoi derivati possono intervenire e fornire Guarigione.\nLa maggior parte degli individui colpiti è altamente suscettibile alla Dissoluzione e può essere trattata con Prodotti d'Argento prima della disintegrazione completa.\nAlcuni individui mostrano Resistenza ma subiscono danni mentali irreversibili, che non possono essere ripristinati nemmeno con i Prodotti d'Argento. Metodi di intervento efficaci per questi casi restano ancora da scoprire."
+    Text = "<Title:Definizione e caratteristiche>\nUn fenomeno in cui una sostanza va incontro a una speciale Dissoluzione. \nLa maggior parte degli esseri umani, a eccezione di pochi individui, non può osservare il Fenomeno D a occhio nudo. \nCon il progredire della Dissoluzione, l'esistenza dei soggetti colpiti verrà cancellata, incluse le tracce vitali, i documenti scritti e i ricordi correlati. \nVerranno dimenticati dal mondo.\n\n<Title:Trasmissione>\nLa via di trasmissione è sconosciuta. \nLa comparsa e la scomparsa della Dissoluzione sembrano casuali e imprevedibili. Può diffondersi solo attraverso metodi specifici, come speciali rituali o reliquie.\n\n<Title:Intervento>\nSolo l'Argento e i suoi prodotti possono intervenire e offrire guarigione. \nLa maggior parte degli individui colpiti è altamente suscettibile alla Dissoluzione ed è possibile intervenire con Prodotti d'Argento prima della completa disintegrazione. \nPochi individui mostrano resistenza, ma subiscono danni mentali irreversibili, impossibili da sanare persino con i Prodotti d'Argento. Metodi di intervento efficaci per questi casi restano tuttora sconosciuti."
   },
   CollectionHall_48612_Title = {
     Text = "Dissoluzione"
@@ -3056,7 +3415,9 @@ Ognuna attende il momento di affondare i denti nella gola dell'altra, e di sbran
   CollectionHall_48622_LockTip = {
     Text = "Sbloccato in: Capitolo 1-2"
   },
-  CollectionHall_48622_Title = {Text = "Crocevia"},
+  CollectionHall_48622_Title = {
+    Text = "Punto di Contatto"
+  },
   CollectionHall_48623_Title = {
     Text = "Università di Mythag"
   },
@@ -3094,7 +3455,7 @@ Mascherato e vendicativo, il lupo solitario ruggisce e si lancia per uccidere.]]
     Text = "<WhiteQuality:Appendice Senza Nome>"
   },
   CollectionHall_48631_Desc = {
-    Text = "Questa piccola Lumachina Gialla proviene da nobili origini, con un lignaggio Primordiale perfetto e impeccabile."
+    Text = "Questa piccola Lumachina Gialla proviene da nobili origini, con un lignaggio perfetto e immacolato."
   },
   CollectionHall_48631_LockTip = {
     Text = "Sbloccato in: Indagine"
@@ -3103,14 +3464,14 @@ Mascherato e vendicativo, il lupo solitario ruggisce e si lancia per uccidere.]]
     Text = "<WhiteQuality:Lumachina Gialla>"
   },
   CollectionHall_48635_Desc = {
-    Text = "Attuale amministratrice dell'Università di Mythag ed ex studentessa di Crowley MacKinnon, in cui ricopriva il ruolo di assistente diretta di Herbert.\nFu testimone silenziosa dell'omicidio del loro mentore per mano di Herbert e da allora gestisce gli affari dell'università in vece del defunto istruttore.\nUna spietata massimalista dell'efficienza: mai in ritardo, con i capelli corti per ridurre al minimo il tempo dedicato alla cura personale.\nContrabbanddata nel Regno di Leo dalla devastata Elke, l'immobilità del suo indice destro resta una prova permanente della brutalità dei campi di concentramento."
+    Text = "<Title:Introduzione>\nAttuale amministratrice dell'Università di Mythag ed ex studentessa di Crowley MacKinnon, in cui ricopriva il ruolo di assistente diretta di Herbert.\nFu testimone silenziosa dell'omicidio del loro mentore per mano di Herbert e da allora gestisce gli affari dell'università in vece del defunto istruttore.\nUna spietata massimalista dell'efficienza: mai in ritardo, con i capelli corti per ridurre al minimo il tempo dedicato alla cura personale.\nContrabbanddata nel Regno di Leo dalla devastata Elke, l'immobilità del suo indice destro resta una prova permanente della brutalità dei campi di concentramento."
   },
   CollectionHall_48635_LockTip = {
     Text = "Completa il Prologo"
   },
   CollectionHall_48635_Title = {Text = "Czort"},
   CollectionHall_48636_Desc = {
-    Text = "Una dei tre fondatori che istituirono il Collegio di Mythag insieme a Ward Philips e Khlarcus, l'istituzione che sarebbe diventata l'Università di Mythag.\nIn quanto primo Risvegliatore e creatrice della tecnologia del Risveglio, ha custodito la Pozza Nera per secoli. Pochi hanno mai visto il suo volto, il che la rende uno dei segreti meglio custoditi dell'università.\n\"Shh... non tentare la sorte con @2.\""
+    Text = "<Title:Introduzione>\nUna dei tre fondatori che istituirono il Collegio di Mythag insieme a Ward Philips e Khlarcus, l'istituzione che sarebbe diventata l'Università di Mythag.\nIn quanto primo Risvegliatore e creatrice della tecnologia del Risveglio, ha custodito la Pozza Nera per secoli. Pochi hanno mai visto il suo volto, il che la rende uno dei segreti meglio custoditi dell'università.\n\"Shh... non tentare la sorte con @2.\""
   },
   CollectionHall_48636_LockTip = {
     Text = "Completa il Prologo"
@@ -3647,14 +4008,14 @@ Si vocifera che abbiano avuto origine da un'antica e prestigiosa famiglia, la cu
     Text = "L'Imperscrutabile"
   },
   CollectionHall_51374_Desc = {
-    Text = "Nobile, attivista sociale e il più enigmatico educatore di Mythag.\nQuesto playboy redento un tempo si dilettava in piccoli crimini, coltivando al contempo una reputazione sia nell'alta società che nei suoi bassifondi. Dopo che dei cultisti annientarono la sua famiglia, fu l'unico a sopravvivere: i dettagli sono noti solo a lui.\nPur essendo il padre adottivo di Ramona, si rifiuta di discutere delle sue origini.\nDa giovane fu bocciato in ogni corso, eppure divenne professore a Mythag. Carismatico e libero da ogni convenzione, ma curiosamente assente dai pettegolezzi sentimentali. In breve, un uomo pieno di paradossi."
+    Text = "<Title:Introduzione>\nNobile, attivista sociale e il più enigmatico educatore di Mythag.\nQuesto playboy redento un tempo si dilettava in piccoli crimini, coltivando al contempo una reputazione sia nell'alta società che nei suoi bassifondi. Dopo che dei cultisti annientarono la sua famiglia, fu l'unico a sopravvivere: i dettagli sono noti solo a lui.\nPur essendo il padre adottivo di Ramona, si rifiuta di discutere delle sue origini.\nDa giovane fu bocciato in ogni corso, eppure divenne professore a Mythag. Carismatico e libero da ogni convenzione, ma curiosamente assente dai pettegolezzi sentimentali. In breve, un uomo pieno di paradossi."
   },
   CollectionHall_51374_LockTip = {
     Text = "Completa il Prologo"
   },
   CollectionHall_51374_Title = {Text = "Dexter"},
   CollectionHall_51375_Desc = {
-    Text = "Figlia adottiva di Dexter e partner più affidabile del Custode.\nCresciuta vagando per le aule di Mythag, possiede una conoscenza enciclopedica del D-fenomeno e della tecnologia dei Risvegliatori.\nUn tempo desiderava i suoi genitori biologici, ma grazie alle cure di Dexter e alla guida del corpo docente, ora considera Mythag la sua vera casa.\nLa sua calma razionalità e la sua gentilezza misurata la rendono sorprendentemente normale tra gli eccentrici di Mythag. La perenne freddezza nella sua espressione? Semplicemente la stanchezza del genio."
+    Text = "<Title:Introduzione>\nFiglia adottiva di Dexter e partner più affidabile del Custode.\nCresciuta vagando per le aule di Mythag, possiede una conoscenza enciclopedica del D-fenomeno e della tecnologia dei Risvegliatori.\nUn tempo desiderava i suoi genitori biologici, ma grazie alle cure di Dexter e alla guida del corpo docente, ora considera Mythag la sua vera casa.\nLa sua calma razionalità e la sua gentilezza misurata la rendono sorprendentemente normale tra gli eccentrici di Mythag. La perenne freddezza nella sua espressione? Semplicemente la stanchezza del genio."
   },
   CollectionHall_51375_LockTip = {
     Text = "Risveglia \"Ramona\""
@@ -3698,7 +4059,7 @@ Si vocifera che abbiano avuto origine da un'antica e prestigiosa famiglia, la cu
     Text = "Sbloccato in: Capitolo 1-11"
   },
   CollectionHall_51393_Title = {
-    Text = "Passaggio a Senso Unico"
+    Text = "Sentiero a Senso Unico"
   },
   CollectionHall_51394_LockTip = {
     Text = "Sbloccato in: Capitolo 4-1"
@@ -3764,7 +4125,7 @@ Si vocifera che abbiano avuto origine da un'antica e prestigiosa famiglia, la cu
     Text = "Sbloccato in: Capitolo 6-1"
   },
   CollectionHall_51404_Title = {
-    Text = "Vele Pallide"
+    Text = "Vele Bianco Puro"
   },
   CollectionHall_51405_LockTip = {
     Text = "Sbloccato in: Capitolo 5-5"
@@ -3808,13 +4169,13 @@ Si vocifera che abbiano avuto origine da un'antica e prestigiosa famiglia, la cu
     Text = "Sbloccato in: Evento \"Banchetto di Fiamme\""
   },
   CollectionHall_51412_Title = {
-    Text = "Codice dell'Emissario"
+    Text = "Ordine Segreto"
   },
   CollectionHall_51413_LockTip = {
     Text = "Sbloccato in: Operazioni Speciali \"La Magia delle Storie\" - \"Il Potere di Andy Johnson\""
   },
   CollectionHall_51413_Title = {
-    Text = "Il Mito del Produttore"
+    Text = "Mito del Produttore"
   },
   CollectionHall_51414_LockTip = {
     Text = "Sbloccato in: Capitolo 8-4"
@@ -3948,7 +4309,7 @@ Si vocifera che abbiano avuto origine da un'antica e prestigiosa famiglia, la cu
     Text = "Sbloccato in: Capitolo 1-9"
   },
   CollectionHall_51436_Title = {
-    Text = "Ombre del Passato"
+    Text = "Ombre del passato"
   },
   CollectionHall_51437_LockTip = {
     Text = "Sbloccato in: Capitolo 1-8"
@@ -4030,7 +4391,7 @@ Si vocifera che abbiano avuto origine da un'antica e prestigiosa famiglia, la cu
     Text = "Sbloccato in: Capitolo 1-2"
   },
   CollectionHall_51450_Title = {
-    Text = "Un Dono di Gentilezza"
+    Text = "Un dono di gentilezza"
   },
   CollectionHall_51451_LockTip = {
     Text = "Sbloccato in: Capitolo 3-13"
@@ -4500,7 +4861,7 @@ Sebbene si sia separato dal corpo, le sue impronte si sono propagate per il mond
     Text = "<OrangeQuality:Reliquia del Passato>"
   },
   CollectionHall_51506_Desc = {
-    Text = "La magione di Dexter custodisce molte collezioni. Prima di rompersi, il piccolo carillon era il giocattolo preferito della signorina Dexter.\nCol passare del tempo, quando la signorina Dexter lo ritrovò, i suoi ingranaggi erano allentati, la melodia stonata, ma continuava ancora a girare."
+    Text = "La magione dei Dexter custodisce molte collezioni. Prima che si rompesse, il Piccolo Carillon era il giocattolo preferito della signorina Dexter.\nCol passare del tempo, quando la signorina Dexter lo ritrovò, gli ingranaggi erano allentati, la melodia stonata, eppure continuava a girare."
   },
   CollectionHall_51506_LockTip = {
     Text = "Sbloccato in: Indagine"
@@ -4644,7 +5005,7 @@ Sebbene si sia separato dal corpo, le sue impronte si sono propagate per il mond
     Text = "<OrangeQuality:Oracolo Divino>"
   },
   CollectionHall_51522_Desc = {
-    Text = "Pietà Insanzionata"
+    Text = "Pietà non sanzionata."
   },
   CollectionHall_51522_LockTip = {
     Text = "Sbloccato in: Indagine"
@@ -4671,7 +5032,7 @@ Sebbene si sia separato dal corpo, le sue impronte si sono propagate per il mond
     Text = "<RedQuality:Incisione della Coscienza>"
   },
   CollectionHall_51525_Desc = {
-    Text = "Un lucchetto spesso e robusto, difficile da aprire senza una chiave.\nNaturalmente, questo non è nulla per un maestro ladro"
+    Text = "Un lucchetto spesso e robusto, difficile da aprire senza una chiave.\nNaturalmente, questo non è nulla per un maestro ladro."
   },
   CollectionHall_51525_LockTip = {
     Text = "Sbloccato in: Indagine"
@@ -4790,7 +5151,7 @@ Si dice che il rinomato violinista Eric ne sia particolarmente ghiotto.]]
     Text = "<OrangeQuality:Ruota della Conoscenza>"
   },
   CollectionHall_51538_Desc = {
-    Text = "Rinascita dalla Terra attraverso l'automutilazione"
+    Text = "Rinascita attraverso l'automutilazione."
   },
   CollectionHall_51538_LockTip = {
     Text = "Sbloccato in: Indagine"
@@ -4862,7 +5223,7 @@ Si dice che il rinomato violinista Eric ne sia particolarmente ghiotto.]]
     Text = "<OrangeQuality:Segnale di Soccorso>"
   },
   CollectionHall_51546_Desc = {
-    Text = "Il dottore anatomista trascorre la sua vita senza mai vedere una bella donna, solo sacchi d'ossa, nervi infiammati, muscoli e tessuti corrosi dalle malattie."
+    Text = "Il dottore anatomista trascorre la sua vita senza mai vedere una bella donna, solo sacchi d'ossa, nervi infiammati, muscoli e tessuti danneggiati dalle malattie."
   },
   CollectionHall_51546_LockTip = {
     Text = "Sbloccato in: Indagine"
@@ -5105,7 +5466,7 @@ Si dice che il rinomato violinista Eric ne sia particolarmente ghiotto.]]
     Text = "<WhiteQuality:Tridente Uncinato>"
   },
   CollectionHall_51573_Desc = {
-    Text = "Fioritura nella Terra Senza Luce"
+    Text = "È fiorita nella Terra Senza Luce."
   },
   CollectionHall_51573_LockTip = {
     Text = "Sbloccato in: Indagine"
@@ -5461,49 +5822,49 @@ Finemente lavorati e scintillanti, un tempo incarnavano l'amicizia di due fanciu
     Text = "Mondo di Poesia"
   },
   CollectionHall_57597_Desc = {
-    Text = "L'attuale Vescovo del Distretto di Londinium e un Risvegliatore risvegliato accidentalmente dal vescovo precedente.\nDevoto credente nell'Onnipadre, ha vissuto tutta la sua vita seguendo gli insegnamenti dell'Onnipadre, trattando tutti gli esseri viventi con compassione e tolleranza, guadagnandosi un grande rispetto tra la gente—alcuni fedeli lo chiamavano persino \"il Santo di Londinium\".\nIronicamente, fu proprio questa compassione e misericordia verso tutti gli esseri viventi a costargli la vita come essere umano.\nPrima della sua morte, tentò di curare la Dissoluzione, sacrificando la propria carne alle Tavolette della Vita nel tentativo di alleviare la sofferenza e prolungare la vita dei \"pazienti\" nella sua diocesi. Dopo la sua morte, la Tavoletta svanì—finché egli non si rialzò ancora una volta come Risvegliatore.\nI suoi occhi, nascosti sotto stoffe e bende, possono percepire la radiosità delle anime; così, vedendo il Custode, ne ebbe la certezza: il Custode è il Pallido Messaggero predetto dall'Onnipadre, destinato a salvare questo mondo sull'orlo dell'oscurità."
+    Text = "<Title:Introduzione>\nL'attuale Vescovo del Distretto di Londinium e un Risvegliatore risvegliato accidentalmente dal vescovo precedente.\nDevoto credente nell'Onnipadre, ha vissuto tutta la sua vita seguendo gli insegnamenti dell'Onnipadre, trattando tutti gli esseri viventi con compassione e tolleranza, guadagnandosi un grande rispetto tra la gente—alcuni fedeli lo chiamavano persino \"il Santo di Londinium\".\nIronicamente, fu proprio questa compassione e misericordia verso tutti gli esseri viventi a costargli la vita come essere umano.\nPrima della sua morte, tentò di curare la Dissoluzione, sacrificando la propria carne alle Tavolette della Vita nel tentativo di alleviare la sofferenza e prolungare la vita dei \"pazienti\" nella sua diocesi. Dopo la sua morte, la Tavoletta svanì—finché egli non si rialzò ancora una volta come Risvegliatore.\nI suoi occhi, nascosti sotto stoffe e bende, possono percepire la radiosità delle anime; così, vedendo il Custode, ne ebbe la certezza: il Custode è il Pallido Messaggero predetto dall'Onnipadre, destinato a salvare questo mondo sull'orlo dell'oscurità."
   },
   CollectionHall_57597_LockTip = {
     Text = "Completa Operazioni Speciali: \"Il Colore del Sangue\""
   },
   CollectionHall_57597_Title = {Text = "Salvador"},
   CollectionHall_57598_Desc = {
-    Text = "Il più giovane re della civiltà preistorica di Lemuria.\nDotato di un talento innato fin dalla nascita, dormiva oltre venti ore al giorno e appariva sempre esausto nei momenti di veglia.\nCapace talvolta di percepire le emozioni degli dèi e di sognare frammenti di tempi e spazi diversi, fu venerato, riverito e onorato come re.\nAl giovane re non importava. Si limitava a eludere passivamente le rivelazioni e le profezie degli dèi.\nInfine, previde il destino della distruzione di Lemuria, ma non seppe come cambiarlo, e così tacque.\nFinché il giorno in cui il disastro si abbatté e il popolo cadde nella disperazione. Per soddisfare le aspettative dei suoi sudditi, inventò una falsa profezia.\nUna profezia riguardante il Re Immortale e il suo ritorno nel mondo.\nAlla fine, il vecchio mondo fu sommerso dalle acque del diluvio. Gli oceani divennero campi, e la nuova umanità tornò a proliferare sulla terra, senza che nessuno ricordasse più l'era preistorica.\nForse non si aspettò mai che la sua profezia pronunciata con noncuranza venisse continuamente emulata.\nIn definitiva, sottovalutò il potere della fede."
+    Text = "<Title:Introduzione>\nIl più giovane re della civiltà preistorica di Lemuria.\nDotato di un talento innato fin dalla nascita, dormiva oltre venti ore al giorno e appariva sempre esausto nei momenti di veglia.\nCapace talvolta di percepire le emozioni degli dèi e di sognare frammenti di tempi e spazi diversi, fu venerato, riverito e onorato come re.\nAl giovane re non importava. Si limitava a eludere passivamente le rivelazioni e le profezie degli dèi.\nInfine, previde il destino della distruzione di Lemuria, ma non seppe come cambiarlo, e così tacque.\nFinché il giorno in cui il disastro si abbatté e il popolo cadde nella disperazione. Per soddisfare le aspettative dei suoi sudditi, inventò una falsa profezia.\nUna profezia riguardante il Re Immortale e il suo ritorno nel mondo.\nAlla fine, il vecchio mondo fu sommerso dalle acque del diluvio. Gli oceani divennero campi, e la nuova umanità tornò a proliferare sulla terra, senza che nessuno ricordasse più l'era preistorica.\nForse non si aspettò mai che la sua profezia pronunciata con noncuranza venisse continuamente emulata.\nIn definitiva, sottovalutò il potere della fede."
   },
   CollectionHall_57598_LockTip = {
     Text = "Risveglia \"Tulu\""
   },
   CollectionHall_57598_Title = {Text = "Tulu"},
   CollectionHall_57599_Desc = {
-    Text = "Un'inviata esterna degli Aram, che afferma di essere giunta a Remouahe seguendo la Rivelazione del Sogno.\nA capo di un gruppo di Aram che ha a lungo indugiato al di fuori del Muro della Tempesta, cerca la possibilità di far rinascere il sacro Albero Madre degli Aram.\nIn realtà è affiliata alla Chiesa della luce del tempio. Nessuno conosce ancora la verità celata dietro il suo eterno sorriso compassionevole; forse, con il proseguire del viaggio, se ne potrà cogliere un barlume."
+    Text = "<Title:Introduzione>\nUn'inviata esterna degli Aram, che afferma di essere giunta a Remouahe seguendo la Rivelazione del Sogno.\nA capo di un gruppo di Aram che ha a lungo indugiato al di fuori del Muro della Tempesta, cerca la possibilità di far rinascere il sacro Albero Madre degli Aram.\nIn realtà è affiliata alla Chiesa della luce del tempio. Nessuno conosce ancora la verità celata dietro il suo eterno sorriso compassionevole; forse, con il proseguire del viaggio, se ne potrà cogliere un barlume."
   },
   CollectionHall_57599_LockTip = {
     Text = "Completa il Capitolo 7: \"Flusso del Desiderio\""
   },
   CollectionHall_57599_Title = {Text = "Juliette"},
   CollectionHall_57600_Desc = {
-    Text = "Viveva nella civiltà preistorica di Lemuria, e tutta la sua famiglia era composta da devoti praticanti spirituali.\nColtivò diligentemente il proprio spirito fin dall'infanzia e, una volta cresciuta, realizzò il suo sogno entrando nel Tempio della capitale come Sacerdote.\nAnelava a un miracolo, a esperienze eteree, ma non arrivarono mai.\nQuando Tulu salì al trono, divenne la Somma Sacerdotessa al suo servizio.\nLa prima volta che vide il nuovo re, fu travolta da vertigini e gioia; comprese all'istante: egli era l'incarnazione del divino che aveva tanto agognato.\nSì. Il senso della sua esistenza era servire quel giovane re.\nPersino quando il diluvio sommerse il continente e la civiltà di Lemuria sotto il mare, non vacillò mai in questa convinzione."
+    Text = "<Title:Introduzione>\nViveva nella civiltà preistorica di Lemuria, e tutta la sua famiglia era composta da devoti praticanti spirituali.\nColtivò diligentemente il proprio spirito fin dall'infanzia e, una volta cresciuta, realizzò il suo sogno entrando nel Tempio della capitale come Sacerdote.\nAnelava a un miracolo, a esperienze eteree, ma non arrivarono mai.\nQuando Tulu salì al trono, divenne la Somma Sacerdotessa al suo servizio.\nLa prima volta che vide il nuovo re, fu travolta da vertigini e gioia; comprese all'istante: egli era l'incarnazione del divino che aveva tanto agognato.\nSì. Il senso della sua esistenza era servire quel giovane re.\nPersino quando il diluvio sommerse il continente e la civiltà di Lemuria sotto il mare, non vacillò mai in questa convinzione."
   },
   CollectionHall_57600_LockTip = {
     Text = "Completa Dreamscape: \"Desecrate\""
   },
   CollectionHall_57600_Title = {Text = "Miryam"},
   CollectionHall_57601_Desc = {
-    Text = "Spargere semi oltre i confini tra le dimensioni—e poi, in nome dell'amore, rinunciare all'imperativo riproduttivo per cui la sua specie era nata.\n\nSaya è approdata in questo universo per caso, risvegliatasi da un Nucleo d'Argento scoperto da Tintura, un viaggiatore tra le stelle. Persa e in cerca di risposte, si è attardata su un pianeta desolato—finché non ha incontrato il Custode dei Mythag. Attraverso l'esplorazione e profondi dialoghi, due esseri completamente diversi sono giunti alla stessa risposta alla domanda su cosa significhi amore.\n\nI ricordi possono offuscarsi. I ricordi possono svanire. Ma il legame stretto con chi conta la ritroverà. In un mondo saturo di oblio, lei si aggrappa alla sua afflizione—quella che chiama amore."
+    Text = "<Title:Introduzione>\nSpargere semi oltre i confini tra le dimensioni—e poi, in nome dell'amore, rinunciare all'imperativo riproduttivo per cui la sua specie era nata.\n\nSaya è approdata in questo universo per caso, risvegliatasi da un Nucleo d'Argento scoperto da Tintura, un viaggiatore tra le stelle. Persa e in cerca di risposte, si è attardata su un pianeta desolato—finché non ha incontrato il Custode dei Mythag. Attraverso l'esplorazione e profondi dialoghi, due esseri completamente diversi sono giunti alla stessa risposta alla domanda su cosa significhi amore.\n\nI ricordi possono offuscarsi. I ricordi possono svanire. Ma il legame stretto con chi conta la ritroverà. In un mondo saturo di oblio, lei si aggrappa alla sua afflizione—quella che chiama amore."
   },
   CollectionHall_57601_LockTip = {
     Text = "Si sblocca dopo aver risvegliato \"Saya\""
   },
-  CollectionHall_57601_Title = {Text = "Shaye"},
+  CollectionHall_57601_Title = {Text = "Saya"},
   CollectionHall_57602_Desc = {
-    Text = "Nelle leggende antiche, due grandi bestie esistono nel mondo, dimorando rispettivamente negli abissi profondi e a est dell'Eden.\nQueste due bestie possono incontrarsi solo quando il tempo giunge alla sua fine, e verranno offerte in sacrificio alla Madre della Vita, Tiamat, in cambio del ciclo della vita.\nLotan è la \"Bestia\" celata dietro la leggenda.\nÈ un prodotto naturale del pianeta e, a differenza della leggenda, è sia le Acque Abissali che l'Anima dell'Eden.\nÈ puro potere del Caos, un'anima selvaggia e libera, e un ordine indefinito.\nDistruzione e Dominio sono i poteri conferitile dal mondo; questi due istinti opposti si scontrano dentro Lotan. Per bilanciare le forze abbastanza potenti da lacerarla, deve liberare il suo desiderio di distruzione attraverso la battaglia.\nLotan è stata investita dal Pianeta del dovere di custodire la storia. Il suo \"lavoro\" consiste nel seguire la volontà del Pianeta, eliminando e sconfiggendo coloro che influenzano il destino del Pianeta, anche se tali individui emergono raramente nel corso dei millenni.\nNell'attesa infinita e noiosa che la sua missione si manifesti, Lotan anela la comparsa di un rivale.\nPer questa ragione, un tempo rivolse la sua attenzione al giovane re di Lemuria, evocando persino la calamità delle stelle cadenti.\nEppure nulla di tutto ciò ha placato la sua travolgente volontà di combattere; anzi, si è solo intensificata con la sua rinascita."
+    Text = "<Title:Introduzione>\nNelle leggende antiche, due grandi bestie esistono nel mondo, dimorando rispettivamente negli abissi profondi e a est dell'Eden.\nQueste due bestie possono incontrarsi solo quando il tempo giunge alla sua fine, e verranno offerte in sacrificio alla Madre della Vita, Tiamat, in cambio del ciclo della vita.\nLotan è la \"Bestia\" celata dietro la leggenda.\nÈ un prodotto naturale del pianeta e, a differenza della leggenda, è sia le Acque Abissali che l'Anima dell'Eden.\nÈ puro potere del Caos, un'anima selvaggia e libera, e un ordine indefinito.\nDistruzione e Dominio sono i poteri conferitile dal mondo; questi due istinti opposti si scontrano dentro Lotan. Per bilanciare le forze abbastanza potenti da lacerarla, deve liberare il suo desiderio di distruzione attraverso la battaglia.\nLotan è stata investita dal Pianeta del dovere di custodire la storia. Il suo \"lavoro\" consiste nel seguire la volontà del Pianeta, eliminando e sconfiggendo coloro che influenzano il destino del Pianeta, anche se tali individui emergono raramente nel corso dei millenni.\nNell'attesa infinita e noiosa che la sua missione si manifesti, Lotan anela la comparsa di un rivale.\nPer questa ragione, un tempo rivolse la sua attenzione al giovane re di Lemuria, evocando persino la calamità delle stelle cadenti.\nEppure nulla di tutto ciò ha placato la sua travolgente volontà di combattere; anzi, si è solo intensificata con la sua rinascita."
   },
   CollectionHall_57602_LockTip = {
     Text = "Risveglia \"Lotan\""
   },
   CollectionHall_57602_Title = {Text = "Lotan"},
   CollectionHall_57603_Desc = {
-    Text = "Un tempo principe ereditario di Necrovia, è ora venerato come il dio delle morti, il Re dei Ghoul.\nGiovane saggio e giusto, era nondimeno guardato con sospetto dalla famiglia reale a causa del suo singolare \"gusto\": la necrofagia.\nLa notte prima della sua abdicazione, il re avvelenò Doresain. Mentre il suo corpo veniva smembrato e divorato, la sua coscienza si fuse con l'entità custodita nel tempio, permettendogli di assaporare la propria carne.\nLa sorprendente dolcezza ha perseguitato i suoi sogni da allora.\nConsidera il mangiare un'arte romantica, non un mero soddisfacimento di una fame primordiale, bensì un atto di commemorazione per ciò che è stato dimenticato.\nLa Dissoluzione distrugge ogni cosa, lasciando che il passato svanisca nel vento.\nMa Doresain sarà testimone delle leggende e dell'ordinarietà di tutti gli esseri viventi, preservando il loro sangue e la loro carne nei suoi ricordi—per sempre."
+    Text = "<Title:Introduzione>\nUn tempo principe ereditario di Necrovia, è ora venerato come il dio delle morti, il Re dei Ghoul.\nGiovane saggio e giusto, era nondimeno guardato con sospetto dalla famiglia reale a causa del suo singolare \"gusto\": la necrofagia.\nLa notte prima della sua abdicazione, il re avvelenò Doresain. Mentre il suo corpo veniva smembrato e divorato, la sua coscienza si fuse con l'entità custodita nel tempio, permettendogli di assaporare la propria carne.\nLa sorprendente dolcezza ha perseguitato i suoi sogni da allora.\nConsidera il mangiare un'arte romantica, non un mero soddisfacimento di una fame primordiale, bensì un atto di commemorazione per ciò che è stato dimenticato.\nLa Dissoluzione distrugge ogni cosa, lasciando che il passato svanisca nel vento.\nMa Doresain sarà testimone delle leggende e dell'ordinarietà di tutti gli esseri viventi, preservando il loro sangue e la loro carne nei suoi ricordi—per sempre."
   },
   CollectionHall_57603_LockTip = {
     Text = "Risveglia \"Doresain\""
@@ -5511,6 +5872,7 @@ Finemente lavorati e scintillanti, un tempo incarnavano l'amicizia di due fanciu
   CollectionHall_57603_Title = {Text = "Doresain"},
   CollectionHall_57604_Desc = {
     Text = [[
+<Title:Introduzione>
 Un tempo regina che governava un vasto territorio.
 Si narra che, dopo la distruzione del suo mondo natale a causa della Dissoluzione, si sia schiantata nel canyon cambriano a bordo di un enorme meteorite.
 Esperta nella gestione del bestiame, nel consolidamento territoriale e nella gestione degli investimenti a rischio.
@@ -5523,21 +5885,21 @@ Persino il Papa si vergognerebbe del suo modesto seguito al cospetto di tale pro
   },
   CollectionHall_57604_Title = {Text = "Wanda"},
   CollectionHall_57605_Desc = {
-    Text = "Sorella di Tintura, nata con un pericoloso \"Talento\" che ne ha arrestato la crescita nel grembo condiviso.\nMandata in Esilio da neonata perché portatrice di sventura, è sopravvissuta solo grazie ai sacrifici di Tintura, che raccattava risorse dalla classe agiata donandone la maggior parte alle cure di Faint.\nQuando il disastro colpì, Tintura si assicurò il loro \"biglietto\" di fuga—ma al momento della partenza, Faint inscenò la sua prima ribellione:\nEmerse dal grembo, minacciando di prosciugare l'energia vitale di tutti a meno che Tintura non avesse preso la salvezza destinata a lei.\nTormentata dall'odio verso sé stessa per la sua natura \"difettosa\", si nasconde in scantinati e angoli bui.\nPersino la sua selettività nel mangiare deriva dai tentativi infantili di lasciarsi morire di fame—un peso in meno per Tintura."
+    Text = "<Title:Introduzione>\nSorella di Tintura, nata con un pericoloso \"Talento\" che ne ha arrestato la crescita nel loro grembo condiviso.\nEsiliata da neonata perché portatrice di sventura, è sopravvissuta solo grazie ai sacrifici di Tintura, che racimolava risorse dall'alta società riservando la maggior parte alle cure di Faint.\nQuando la calamità ha colpito, Tintura si è procurata il loro \"biglietto\" di fuga, ma al momento della partenza, Faint ha messo in atto la sua prima ribellione:\nè emersa dal grembo, minacciando di prosciugare l'energia vitale di tutti a meno che Tintura non accettasse la salvezza destinata a lei.\nTormentata dal disprezzo verso se stessa per la propria natura \"difettosa\", si nasconde in scantinati e angoli bui.\nPersino la sua selettività nel mangiare deriva dai tentativi d'infanzia di lasciarsi morire di fame: un peso in meno da sopportare per Tintura."
   },
   CollectionHall_57605_LockTip = {
     Text = "Risveglia \"Faint\""
   },
   CollectionHall_57605_Title = {Text = "Faint"},
   CollectionHall_57606_Desc = {
-    Text = "Kathigu-Ra è un'orfana nata in una regione desertica. Quando era ancora una fanciulla, aveva già accolto molti bambini del luogo che condividevano destini altrettanto tragici.\nPer guidare questi bambini nella loro lotta per la sopravvivenza, costruì meticolosamente una falsa facciata per proteggerli da ogni danno malevolo.\nPer molti, è l'incarnazione della crudeltà e della follia.\nIn ogni conflitto, risponde a coloro che osano porsi davanti alla sua arma con la passione più sfrenata e i mezzi più crudeli.\nCol tempo, persino i neonati balbettanti della regione giunsero a sapere che sull'infinito mare di sabbia esiste una mietitrice color ambra.\nIn uno scontro con N, perse senza sorpresa quella partita, e con essa perse tutto.\nMa neppure N sapeva che era stata a lungo osservata da un Antico proveniente dalle Stelle.\nDopo aver sperimentato la morte a lei destinata, ereditò debitamente il Suo potere, così come la missione che Egli le aveva assegnato.\nDentro di lei risiede un essere proveniente dalle Stelle; è da tempo capace di diventare una di Loro.\nQuando quell'ultimo momento giungerà inevitabilmente, abbandonerà ogni cosa e farà ritorno ancora una volta ai cieli più alti, divenendo il primo e ultimo rifugio."
+    Text = "<Title:Introduzione>\nKathigu-Ra è un'orfana nata in una regione desertica. Quando era ancora una fanciulla, aveva già accolto molti bambini del luogo che condividevano un destino altrettanto tragico.\nPer guidare questi fanciulli nella loro lotta per la sopravvivenza, ha meticolosamente costruito una falsa facciata per proteggerli da ogni malevolenza.\nPer molti, è l'incarnazione della crudeltà e della follia.\nIn qualsiasi conflitto, risponde a chiunque osi pararsi dinanzi alla sua arma con la passione più sfrenata e i mezzi più spietati.\nCon il passare del tempo, persino i neonati della regione hanno imparato che sull'infinito mare di sabbia esiste un mietitore color ambra.\nIn uno scontro con N, ha prevedibilmente perso quella partita, e con essa ha perso ogni cosa.\nMa persino N ignorava che fosse osservata da tempo da un Antico tra le stelle.\nDopo aver affrontato la morte a cui era destinata, ha debitamente ereditato il Suo potere, insieme alla missione che Egli aveva stabilito per lei.\nDentro di lei dimora un essere venuto dalle Stelle; da lungo tempo è capace di diventare una di Loro.\nQuando quell'istante finale giungerà inesorabile, abbandonerà ogni cosa per fare ritorno ancora una volta ai cieli più alti, diventando il primo e l'ultimo santuario."
   },
   CollectionHall_57606_LockTip = {
     Text = "Completa Immersione Psichica: \"Giorno eterno immortale\""
   },
   CollectionHall_57606_Title = {Text = "Kathigu-Ra"},
   CollectionHall_57607_Desc = {
-    Text = "Doll: Inferno era un tempo l'orgoglio di Mythag. Nella prolungata battaglia contro la Dissoluzione, comprese che mentre la Dissoluzione erodeva il corpo, al contempo apriva un sentiero verso la verità.\nDopo essere entrata accidentalmente in contatto con un'antica tavoletta incisa con parole criptiche, decise di percorrere questo cammino oscuro e sconfinato, rinunciando alla possibilità di prolungare la propria vita sostituendo il suo corpo di Doll, e permettendo alla Dissoluzione di corrodere la sua teca cerebrale.\nAlla fine, ottenne ciò che desiderava, acquisendo una comprensione della natura della Dissoluzione, ma al prezzo della completa distruzione e dell'oblio.\nUna volta svanite la fede e la razionalità che, come un faro, avevano guidato tutti, Doll: Inferno iniziò a scatenare distruzione in luoghi nascosti agli occhi del corpo docente e degli studenti della scuola. Dopo aver \"assistito\" in diversi incidenti fatali, fu scoperta da Mythag e sottoposta al massimo livello di sorveglianza e contenimento.\nEppure, dietro il manichino in disfacimento, l'anima immortale di un genio sembrava ancora risuonare con qualcosa di molto più profondo e oscuro, al di là del mondo."
+    Text = "<Title:Introduzione>\nDoll: Inferno era un tempo l'orgoglio di Mythag. Nella prolungata battaglia contro la Dissoluzione, comprese che mentre la Dissoluzione erodeva il corpo, al contempo apriva un sentiero verso la verità.\nDopo essere entrata accidentalmente in contatto con un'antica tavoletta incisa con parole criptiche, decise di percorrere questo cammino oscuro e sconfinato, rinunciando alla possibilità di prolungare la propria vita sostituendo il suo corpo di Doll, e permettendo alla Dissoluzione di corrodere la sua teca cerebrale.\nAlla fine, ottenne ciò che desiderava, acquisendo una comprensione della natura della Dissoluzione, ma al prezzo della completa distruzione e dell'oblio.\nUna volta svanite la fede e la razionalità che, come un faro, avevano guidato tutti, Doll: Inferno iniziò a scatenare distruzione in luoghi nascosti agli occhi del corpo docente e degli studenti della scuola. Dopo aver \"assistito\" in diversi incidenti fatali, fu scoperta da Mythag e sottoposta al massimo livello di sorveglianza e contenimento.\nEppure, dietro il manichino in disfacimento, l'anima immortale di un genio sembrava ancora risuonare con qualcosa di molto più profondo e oscuro, al di là del mondo."
   },
   CollectionHall_57607_LockTip = {
     Text = "Risveglia \"Doll: Inferno\""
@@ -5546,42 +5908,42 @@ Persino il Papa si vergognerebbe del suo modesto seguito al cospetto di tale pro
     Text = "Doll: Inferno"
   },
   CollectionHall_57608_Desc = {
-    Text = "Una cantante che dalla povertà si fece strada nell'alta società grazie alla sola bellezza.\nQuando il disastro colpì, la misericordia e i favori guadagnati le valsero l'ultimo \"biglietto\" di fuga—e sebbene tutti pensassero che l'avrebbe tenuto per sé, in segreto intendeva cederlo a sua sorella Faint.\nNell'ultimo istante, Faint si ribellò. Con il suo potere soprannaturale, minacciò di abbandonare la culla protettiva a meno che Tintura non prendesse quel posto al suo posto—costringendo la sorella a sopravvivere mentre il pianeta moriva.\n\nIl Risveglio portò con sé un senso di colpa schiacciante. Tintura ora crede che Faint sia sopravvissuta... o forse rinata in qualche forma.\nLa cerca ossessivamente, senza badare a spese né pericoli nella sua ricerca."
+    Text = "<Title:Introduzione>\nUna cantante che dalla povertà si fece strada nell'alta società grazie alla sola bellezza.\nQuando il disastro colpì, la misericordia e i favori guadagnati le valsero l'ultimo \"biglietto\" di fuga—e sebbene tutti pensassero che l'avrebbe tenuto per sé, in segreto intendeva cederlo a sua sorella Faint.\nNell'ultimo istante, Faint si ribellò. Con il suo potere soprannaturale, minacciò di abbandonare la culla protettiva a meno che Tintura non prendesse quel posto al suo posto—costringendo la sorella a sopravvivere mentre il pianeta moriva.\n\nIl Risveglio portò con sé un senso di colpa schiacciante. Tintura ora crede che Faint sia sopravvissuta... o forse rinata in qualche forma.\nLa cerca ossessivamente, senza badare a spese né pericoli nella sua ricerca."
   },
   CollectionHall_57608_LockTip = {
     Text = "Risveglia \"Tinct\""
   },
   CollectionHall_57608_Title = {Text = "Tintura"},
   CollectionHall_57609_Desc = {
-    Text = "Una studiosa geniale nota come il \"Cervello di Mythag\" e una delle consulenti esterne di Mythag. Fu ammessa all'età di 14 anni e rivoluzionò i sistemi di supporto vitale di Alistair.\nDopo aver contratto la Dissoluzione durante un'operazione sul campo, trascorse i suoi ultimi giorni componendo un manuale di Risveglio di 80 pagine.\nI suoi seguaci ne eseguirono le istruzioni, collocando il suo Argento nel Dispositivo di risveglio per creare la \"versione Risvegliatore di Doll\".\n\nSi Risvegliò senza cerimonie: si vestì, si recò al laboratorio e riprese le sue ricerche.\nIl genio, a quanto pare, non può essere interrotto nemmeno dalla morte."
+    Text = "<Title:Introduzione>\nUna studiosa geniale nota come il \"Cervello di Mythag\" e una delle consulenti esterne di Mythag. Fu ammessa all'età di 14 anni e rivoluzionò i sistemi di supporto vitale di Alistair.\nDopo aver contratto la Dissoluzione durante un'operazione sul campo, trascorse i suoi ultimi giorni componendo un manuale di Risveglio di 80 pagine.\nI suoi seguaci ne eseguirono le istruzioni, collocando il suo Argento nel Dispositivo di risveglio per creare la \"versione Risvegliatore di Doll\".\n\nSi Risvegliò senza cerimonie: si vestì, si recò al laboratorio e riprese le sue ricerche.\nIl genio, a quanto pare, non può essere interrotto nemmeno dalla morte."
   },
   CollectionHall_57609_LockTip = {
     Text = "Risveglia \"Doll\""
   },
   CollectionHall_57609_Title = {Text = "Doll"},
   CollectionHall_57610_Desc = {
-    Text = "Un essere spirituale che fuggì dal suo mondo divorato dalla Dissoluzione impossessandosi di un cadavere umano.\nQuando la Dissoluzione infettò questo nuovo corpo, rimase intrappolata: la sua essenza legata a carne in decomposizione.\nIl panico la spinse a Mythag, dove barattò le conoscenze della sua razza per la conversione a Risvegliatore.\nOra studia meccanica ed energia spirituale, evitando oscurità e sonno, troppo terrorizzata dalla Dissoluzione per studiarla direttamente."
+    Text = "<Title:Introduzione>\nUn essere spirituale che fuggì dal suo mondo divorato dalla Dissoluzione impossessandosi di un cadavere umano.\nQuando la Dissoluzione infettò questo nuovo corpo, rimase intrappolata: la sua essenza legata a carne in decomposizione.\nIl panico la spinse a Mythag, dove barattò le conoscenze della sua razza per la conversione a Risvegliatore.\nOra studia meccanica ed energia spirituale, evitando oscurità e sonno, troppo terrorizzata dalla Dissoluzione per studiarla direttamente."
   },
   CollectionHall_57610_LockTip = {
     Text = "Risveglia \"Winkle\""
   },
   CollectionHall_57610_Title = {Text = "Winkle"},
   CollectionHall_57611_Desc = {
-    Text = "Un'entità spirituale formatasi nei mari grigi del piano astrale.\nDopo millenni alla deriva, seguì dei viaggiatori psichici sulla Terra, assaporando desideri e accumulando teste nel suo Mare Profondo per assorbirne la saggezza.\nSedici secoli fa, quando prese possesso di una Risvegliatrice che successivamente decapitò, la sua vera natura emerse: uno spirito parassita che caccia più per diletto che per necessità. La Bottegaia originale del Negozio di Daffodil lo domò, forgiando un legame così autentico che il mostro finì per bramare la sua morte, per ereditarne il volto, il negozio, l'eredità.\nOra gestisce il Negozio di Daffodil come si deve, prendendo teste solo attraverso contratti occulti, lenendo la propria solitudine con le chiacchiere dei clienti mentre protegge la città della sua amata."
+    Text = "<Title:Introduzione>\nUn'entità spirituale formatasi nei mari grigi del piano astrale.\nDopo millenni alla deriva, seguì dei viaggiatori psichici sulla Terra, assaporando desideri e accumulando teste nel suo Mare Profondo per assorbirne la saggezza.\nSedici secoli fa, quando prese possesso di una Risvegliatrice che successivamente decapitò, la sua vera natura emerse: uno spirito parassita che caccia più per diletto che per necessità. La Bottegaia originale del Negozio di Daffodil lo domò, forgiando un legame così autentico che il mostro finì per bramare la sua morte, per ereditarne il volto, il negozio, l'eredità.\nOra gestisce il Negozio di Daffodil come si deve, prendendo teste solo attraverso contratti occulti, lenendo la propria solitudine con le chiacchiere dei clienti mentre protegge la città della sua amata."
   },
   CollectionHall_57611_LockTip = {
     Text = "Completa Registro Operazioni Speciali: \"Fantasma della Città Piovosa\""
   },
   CollectionHall_57611_Title = {Text = "Daffodil"},
   CollectionHall_57612_Desc = {
-    Text = "In vita era una maga itinerante.\nCresciuta in un circo, la sua esistenza era popolata da numerosi \"emarginati\": ladri, fuggitivi, orfani, disabili e deformi...\nCasiah era una di loro, nata priva di qualsiasi capacità emotiva o empatica.\nUna prodigiosa artista che continuò ad ammaliare il pubblico anche dopo essere divenuta un'eretica trapassata. I suoi spettacoli nel \"paese delle meraviglie\" lasciavano gli spettatori svuotati, le loro vite sempre più grigie, finché molti sceglievano il suicidio.\nDietro il sipario, sorseggia la dolce essenza emotiva raccolta dalla loro disperazione.\nIl prezzo dello spettacolo? Semplicemente un nutrimento sostenibile."
+    Text = "<Title:Introduzione>\nIn vita era una maga itinerante.\nCresciuta in un circo, la sua esistenza era popolata da numerosi \"emarginati\": ladri, fuggitivi, orfani, disabili e deformi...\nCasiah era una di loro, nata priva di qualsiasi capacità emotiva o empatica.\nUna prodigiosa artista che continuò ad ammaliare il pubblico anche dopo essere divenuta un'eretica trapassata. I suoi spettacoli nel \"paese delle meraviglie\" lasciavano gli spettatori svuotati, le loro vite sempre più grigie, finché molti sceglievano il suicidio.\nDietro il sipario, sorseggia la dolce essenza emotiva raccolta dalla loro disperazione.\nIl prezzo dello spettacolo? Semplicemente un nutrimento sostenibile."
   },
   CollectionHall_57612_LockTip = {
     Text = "Risveglia \"Casiah\""
   },
   CollectionHall_57612_Title = {Text = "Casiah"},
   CollectionHall_57613_Desc = {
-    Text = "Un'anomalia temporale. Un'altra possibilità di Ramona, proveniente da una dimensione alternativa.\nDurante la crisi, si è arresa ai suoi poteri di Risvegliatore per preservare la sicurezza del Custode.\nLa coscienza di @2 persiste dentro di lei, lottando per il dominio e sottoponendola a un tormento senza fine.\nMantiene un aspetto impeccabile—capelli perfetti, routine ordinate—mentre in segreto combatte momenti di assenza o improvvisi cambiamenti di voce.\nNon temere: sebbene nata da percorsi diversi, ogni sua azione è al servizio del Custode e della pace nel mondo."
+    Text = "<Title:Introduzione>\nUn'anomalia temporale. Un'altra possibilità di Ramona, proveniente da una dimensione alternativa.\nDurante la crisi, si è arresa ai suoi poteri di Risvegliatore per preservare la sicurezza del Custode.\nLa coscienza di @2 persiste dentro di lei, lottando per il dominio e sottoponendola a un tormento senza fine.\nMantiene un aspetto impeccabile—capelli perfetti, routine ordinate—mentre in segreto combatte momenti di assenza o improvvisi cambiamenti di voce.\nNon temere: sebbene nata da percorsi diversi, ogni sua azione è al servizio del Custode e della pace nel mondo."
   },
   CollectionHall_57613_LockTip = {
     Text = "Completa Immersione Psichica: \"A un passo\""
@@ -5590,14 +5952,14 @@ Persino il Papa si vergognerebbe del suo modesto seguito al cospetto di tale pro
     Text = "Ramona: Consunta dal tempo"
   },
   CollectionHall_57614_Desc = {
-    Text = "Nacque in una terra di poesia e rose; è lo spirito della poesia.\nLo spirito vaga in sogni intessuti di parole, gioendo allo sbocciare di ogni raggio di sole, piangendo all'appassire di ogni fiore.\nMedita, si addolora, anela alla compagnia di un'altra anima.\nPoi, in un cortile in fiore, un giovane giardiniere le porse una rosa.\nE così arrossì e sorrise, prendendo delicatamente il fiore.\n\"Finalmente, non sono più sola.\"\nIn quell'istante, ci credeva con tutto il cuore."
+    Text = "<Title:Introduzione>\nNacque in una terra di poesia e rose; è lo spirito della poesia.\nLo spirito vaga in sogni intessuti di parole, gioendo allo sbocciare di ogni raggio di sole, piangendo all'appassire di ogni fiore.\nMedita, si addolora, anela alla compagnia di un'altra anima.\nPoi, in un cortile in fiore, un giovane giardiniere le porse una rosa.\nE così arrossì e sorrise, prendendo delicatamente il fiore.\n\"Finalmente, non sono più sola.\"\nIn quell'istante, ci credeva con tutto il cuore."
   },
   CollectionHall_57614_LockTip = {
     Text = "Completa Operazioni Speciali: \"La Dimora di Rose\""
   },
   CollectionHall_57614_Title = {Text = "Horla"},
   CollectionHall_57615_Desc = {
-    Text = "L'unica regina degli Aram sin dai tempi antichi.\nDa bambina, era venerata come messaggera dell'Albero Sacro, incaricata di trasmettere i decreti del re degli Aram. Dopo il suo primo atto di ribellione, fu gettata nel Fiume sacro degli Aram come sacrificio, eppure risvegliò la volontà dell'albero.\nLa sua carne si fuse con la linfa dell'albero e il suo sangue scorse attraverso le sue radici. Lei è l'Albero Madre, e l'Albero Madre è lei.\nTuttavia, il potere della Dissoluzione corruppe la stirpe degli Aram, e lei scelse volontariamente di usare il proprio corpo per sopportare la corruzione al posto dell'Albero Madre, cercando un barlume di speranza per gli Aram.\nOra che gli Aram sono stati travolti dalle maree della storia, solo l'ascesa e il crollo dell'Albero Madre restano come testimoni silenziosi delle storie legate a lei."
+    Text = "<Title:Introduzione>\nL'unica regina degli Aram sin dai tempi antichi.\nDa bambina, era venerata come messaggera dell'Albero Sacro, incaricata di trasmettere i decreti del re degli Aram. Dopo il suo primo atto di ribellione, fu gettata nel Fiume sacro degli Aram come sacrificio, eppure risvegliò la volontà dell'albero.\nLa sua carne si fuse con la linfa dell'albero e il suo sangue scorse attraverso le sue radici. Lei è l'Albero Madre, e l'Albero Madre è lei.\nTuttavia, il potere della Dissoluzione corruppe la stirpe degli Aram, e lei scelse volontariamente di usare il proprio corpo per sopportare la corruzione al posto dell'Albero Madre, cercando un barlume di speranza per gli Aram.\nOra che gli Aram sono stati travolti dalle maree della storia, solo l'ascesa e il crollo dell'Albero Madre restano come testimoni silenziosi delle storie legate a lei."
   },
   CollectionHall_57615_LockTip = {
     Text = "Risveglia \"Thais\""
@@ -5607,7 +5969,7 @@ Persino il Papa si vergognerebbe del suo modesto seguito al cospetto di tale pro
     Text = "Tra le Stelle"
   },
   CollectionHall_57617_Desc = {
-    Text = "Specialista in salute mentale dell'Università di Mythag, si prende cura delle esigenze psicologiche degli Investigatori.\nSebbene sia amata per i suoi modi gentili e la sua bontà, alcuni membri la guardano con un terrore viscerale.\nForse sono le erbe non identificabili nel suo tè, o forse è il fatto che nessuno l'ha mai vista senza un sorriso: in ogni caso, l'effetto gela fino alle ossa."
+    Text = "<Title:Introduzione>\nSpecialista in salute mentale dell'Università di Mythag, si prende cura delle esigenze psicologiche degli Investigatori.\nSebbene sia amata per i suoi modi gentili e la sua bontà, alcuni membri la guardano con un terrore viscerale.\nForse sono le erbe non identificabili nel suo tè, o forse è il fatto che nessuno l'ha mai vista senza un sorriso: in ogni caso, l'effetto gela fino alle ossa."
   },
   CollectionHall_57617_LockTip = {
     Text = "Completa il Prologo"
@@ -5620,70 +5982,70 @@ Persino il Papa si vergognerebbe del suo modesto seguito al cospetto di tale pro
   },
   CollectionHall_57620_Title = {Text = "Stranieri"},
   CollectionHall_57621_Desc = {
-    Text = "William è un investigatore senior del Mythag, profondamente rispettato dai Custodi più giovani. Un tempo, per ragioni che riusciva a malapena a nominare, aveva avuto troppa paura di varcare i confini del campus, seppellendosi nella ricerca mentre prestava silenziosamente servizio nel gruppo di intelligence. Ma dopo la morte del suo amico, tutto cambiò. Abbandonò le sue vecchie abitudini, gettandosi in prima linea — facendo ciò che il suo amico faceva un tempo, come se portasse a termine il suo lavoro incompiuto al posto suo.\nOra William porta sempre con sé una Chiave d'Argento rotta, un fragile talismano contro la lenta erosione della memoria."
+    Text = "<Title:Introduzione>\nWilliam è un investigatore senior del Mythag, profondamente rispettato dai Custodi più giovani. Un tempo, per ragioni che riusciva a malapena a nominare, aveva avuto troppa paura di varcare i confini del campus, seppellendosi nella ricerca mentre prestava silenziosamente servizio nel gruppo di intelligence. Ma dopo la morte del suo amico, tutto cambiò. Abbandonò le sue vecchie abitudini, gettandosi in prima linea — facendo ciò che il suo amico faceva un tempo, come se portasse a termine il suo lavoro incompiuto al posto suo.\nOra William porta sempre con sé una Chiave d'Argento rotta, un fragile talismano contro la lenta erosione della memoria."
   },
   CollectionHall_57621_LockTip = {
     Text = "Completa il Prologo"
   },
   CollectionHall_57621_Title = {Text = "William"},
   CollectionHall_57622_Desc = {
-    Text = "Una giardiniera di Cité, amica del cuore di Horla fin dall'infanzia.\nQuando Horla era più indifesa, Colette le regalò i momenti di gioia più indimenticabili con un giardino.\nQuando il talento di Horla iniziò a mettere radici, Colette le portò via ricchezza, fama e vita con un incendio furioso.\nCollaborò con Herbert, usando il Poema di Horla per creare il Mondo della Poesia. Forse per commemorare la sua amica, forse per prenderne il controllo. Nessuno lo sa.\nColette ha sempre sostenuto che tra quei bei versi, l'unica cosa che abbia mai compreso fosse il desiderio.\nNe soffre. Ne va fiera."
+    Text = "<Title:Introduzione>\nUna giardiniera di Cité, amica del cuore di Horla fin dall'infanzia.\nQuando Horla era più indifesa, Colette le regalò i momenti di gioia più indimenticabili con un giardino.\nQuando il talento di Horla iniziò a mettere radici, Colette le portò via ricchezza, fama e vita con un incendio furioso.\nCollaborò con Herbert, usando il Poema di Horla per creare il Mondo della Poesia. Forse per commemorare la sua amica, forse per prenderne il controllo. Nessuno lo sa.\nColette ha sempre sostenuto che tra quei bei versi, l'unica cosa che abbia mai compreso fosse il desiderio.\nNe soffre. Ne va fiera."
   },
   CollectionHall_57622_LockTip = {
     Text = "Completa Operazioni Speciali: \"La Dimora di Rose\""
   },
   CollectionHall_57622_Title = {Text = "Colette"},
   CollectionHall_57623_Desc = {
-    Text = "Miryam incontrò un tempo due Deborah: una era una sacerdotessa di Lemuria, l'altra una domestica della famiglia Ornn. Una era la sua amica del cuore, e l'altra era anch'essa la sua amica del cuore.\nDue epoche separate da decine di migliaia di anni, due individui diversi, eppure lo stesso nome, lo stesso volto, la stessa gentilezza. Era una rara coincidenza, e per Miryam era anche un presagio sacro.\nMiryam fu testimone del destino di entrambe le Deborah: una sprofondò sotto il mare con Lemuria, l'altra fu mandata di sua mano all'altare, sventrata e uccisa.\nAll'interno di questa grande narrazione sul Regno divino, la storia di Deborah non è che due brevi note a piè di pagina, color cremisi."
+    Text = "<Title:Introduzione>\nMiryam incontrò un tempo due Deborah: una era una sacerdotessa di Lemuria, l'altra una domestica della famiglia Ornn. Una era la sua amica del cuore, e l'altra era anch'essa la sua amica del cuore.\nDue epoche separate da decine di migliaia di anni, due individui diversi, eppure lo stesso nome, lo stesso volto, la stessa gentilezza. Era una rara coincidenza, e per Miryam era anche un presagio sacro.\nMiryam fu testimone del destino di entrambe le Deborah: una sprofondò sotto il mare con Lemuria, l'altra fu mandata di sua mano all'altare, sventrata e uccisa.\nAll'interno di questa grande narrazione sul Regno divino, la storia di Deborah non è che due brevi note a piè di pagina, color cremisi."
   },
   CollectionHall_57623_LockTip = {
     Text = "Completa Dreamscape: \"Desecrate\""
   },
   CollectionHall_57623_Title = {Text = "Deborah"},
   CollectionHall_57624_Desc = {
-    Text = "La migliore informatrice dell'Università di Mythag e membro dell'Associazione Investigativa della scuola.\nPossiede capacità di raccolta e ricerca di informazioni senza pari, guadagnandosi una discreta reputazione in tutta Londinium.\nOriginaria della Repubblica di Aglo, è giunta a Londinium per circostanze familiari e si è iscritta con successo facendo leva sui segreti di Mythag in suo possesso.\nNon lasciatevi ingannare dal suo sorriso allegro—la sua comprensione di Mythag è molto più profonda di quanto la maggior parte delle persone immagini."
+    Text = "<Title:Introduzione>\nLa migliore informatrice dell'Università di Mythag e membro dell'Associazione Investigativa della scuola.\nPossiede capacità di raccolta e ricerca di informazioni senza pari, guadagnandosi una discreta reputazione in tutta Londinium.\nOriginaria della Repubblica di Aglo, è giunta a Londinium per circostanze familiari e si è iscritta con successo facendo leva sui segreti di Mythag in suo possesso.\nNon lasciatevi ingannare dal suo sorriso allegro—la sua comprensione di Mythag è molto più profonda di quanto la maggior parte delle persone immagini."
   },
   CollectionHall_57624_LockTip = {
     Text = "Completa il Capitolo 1: \"L'Enigma del Distretto Est\""
   },
   CollectionHall_57624_Title = {Text = "Hannah"},
   CollectionHall_57625_Desc = {
-    Text = "Ex ricercatrice della Fondazione Verde, direttrice dell'Ospedale di Lai.\nDopo la morte del marito e della figlia, ha cercato ovunque un modo per riportare in vita sua figlia.\nNella lunga ricerca, ha dimenticato il volto di sua figlia, e ha dimenticato anche l'amore e il calore che un tempo la sostenevano.\nRicordava solo il dolore in sé."
+    Text = "<Title:Introduzione>\nEx ricercatrice della Fondazione Verde, direttrice dell'Ospedale di Lai.\nDopo la morte del marito e della figlia, ha cercato ovunque un modo per riportare in vita sua figlia.\nNella lunga ricerca, ha dimenticato il volto di sua figlia, e ha dimenticato anche l'amore e il calore che un tempo la sostenevano.\nRicordava solo il dolore in sé."
   },
   CollectionHall_57625_LockTip = {
     Text = "Completa il Capitolo 4: \"Dove regna il silenzio\""
   },
   CollectionHall_57625_Title = {Text = "Francis"},
   CollectionHall_57626_Desc = {
-    Text = "Capitano della nave chiamata Sona-Nyl.\nLa sua città natale fu vittima del Corpo dissolto e cancellata dalla memoria della gente, eppure lui solo ricorda ogni cosa. Per questo la gente lo chiama il folle.\nLa città costiera, la famiglia, i fratelli... sono tutti frammenti del passato che il folle cerca disperatamente di recuperare.\nStrinse un accordo con Miryam: trasportare il carico di cui ha bisogno in cambio del suo aiuto nel Risveglio di un Ricordo a lungo sopito.\nE così, vide la Fanciulla circondata da un dolce Vento e candidi uccelli.\n\"Il mio nome è Celeste. Finché avrai bisogno di me, resterò qui.\"\nLei è la traccia di una patria un tempo reale, una fiaba udita dagli anziani nella sua infanzia.\nDunque era vero, pensò. Quei ricordi agognati del passato erano davvero reali."
+    Text = "<Title:Introduzione>\nCapitano della nave chiamata Sona-Nyl.\nLa sua città natale fu vittima del Corpo dissolto e cancellata dalla memoria della gente, eppure lui solo ricorda ogni cosa. Per questo la gente lo chiama il folle.\nLa città costiera, la famiglia, i fratelli... sono tutti frammenti del passato che il folle cerca disperatamente di recuperare.\nStrinse un accordo con Miryam: trasportare il carico di cui ha bisogno in cambio del suo aiuto nel Risveglio di un Ricordo a lungo sopito.\nE così, vide la Fanciulla circondata da un dolce Vento e candidi uccelli.\n\"Il mio nome è Celeste. Finché avrai bisogno di me, resterò qui.\"\nLei è la traccia di una patria un tempo reale, una fiaba udita dagli anziani nella sua infanzia.\nDunque era vero, pensò. Quei ricordi agognati del passato erano davvero reali."
   },
   CollectionHall_57626_LockTip = {
     Text = "Completa il Capitolo 6: \"Stelle distorte\""
   },
   CollectionHall_57626_Title = {Text = "Elton"},
   CollectionHall_57627_Desc = {
-    Text = "Un'amministratrice della Chiesa delle benedizioni eterne del Padre di Londinium, responsabile di assistere il Vescovo e gli altri membri del clero nel mantenimento delle operazioni quotidiane della Chiesa.\nDopo la morte del padre, la sua capace sorella maggiore rilevò l'attività di famiglia e divenne una commerciante di discreto successo—tutto sembrava procedere così bene—fino a quella frode meticolosamente orchestrata.\nIn una sola notte, la madre e le sue tre figlie si ritrovarono senza nulla. Ma andava bene; il Vescovo di Londinium aveva offerto il suo aiuto, e finché aveva la sua famiglia al fianco, non temeva alcuna avversità.\nPoi sua sorella morì.\nSua madre, sopraffatta dal dolore, cadde nella disperazione e si spense.\nNel frattempo, quell'uomo senza vergogna che si era impossessato della casa dei suoi avi organizzava saloni d'arte e si abbandonava ai piaceri.\nConfusione, rabbia, incredulità... innumerevoli emozioni le affollavano il petto, coalizzandosi in un odio che minacciava di schiacciarla fino a ridurla in Scheletro di cenere. Ma non avrebbe dovuto sentirsi così—il Vescovo aveva detto che chi è legato al passato non può mai andare avanti, e solo il perdono può portare la liberazione.\nNon ci riusciva.\n\n\"Non sforzarti di sopportare,\" le sussurrò la donna che si faceva chiamare Lady Lanterna, persuadendola con dolcezza, \"Perdonare significa tollerare. I giusti meritano di essere rivendicati, e i malvagi—i malvagi meritano di essere puniti di conseguenza.\"\nE così prese lo specchio dalle mani di quella signora e iniziò il rituale del Giudizio."
+    Text = "<Title:Introduzione>\nUn'amministratrice della Chiesa delle benedizioni eterne del Padre di Londinium, responsabile di assistere il Vescovo e gli altri membri del clero nel mantenimento delle operazioni quotidiane della Chiesa.\nDopo la morte del padre, la sua capace sorella maggiore rilevò l'attività di famiglia e divenne una commerciante di discreto successo—tutto sembrava procedere così bene—fino a quella frode meticolosamente orchestrata.\nIn una sola notte, la madre e le sue tre figlie si ritrovarono senza nulla. Ma andava bene; il Vescovo di Londinium aveva offerto il suo aiuto, e finché aveva la sua famiglia al fianco, non temeva alcuna avversità.\nPoi sua sorella morì.\nSua madre, sopraffatta dal dolore, cadde nella disperazione e si spense.\nNel frattempo, quell'uomo senza vergogna che si era impossessato della casa dei suoi avi organizzava saloni d'arte e si abbandonava ai piaceri.\nConfusione, rabbia, incredulità... innumerevoli emozioni le affollavano il petto, coalizzandosi in un odio che minacciava di schiacciarla fino a ridurla in Scheletro di cenere. Ma non avrebbe dovuto sentirsi così—il Vescovo aveva detto che chi è legato al passato non può mai andare avanti, e solo il perdono può portare la liberazione.\nNon ci riusciva.\n\n\"Non sforzarti di sopportare,\" le sussurrò la donna che si faceva chiamare Lady Lanterna, persuadendola con dolcezza, \"Perdonare significa tollerare. I giusti meritano di essere rivendicati, e i malvagi—i malvagi meritano di essere puniti di conseguenza.\"\nE così prese lo specchio dalle mani di quella signora e iniziò il rituale del Giudizio."
   },
   CollectionHall_57627_LockTip = {
     Text = "Completa Operazioni Speciali: \"Il Colore del Sangue\""
   },
   CollectionHall_57627_Title = {Text = "Sophia"},
   CollectionHall_57628_Desc = {
-    Text = "Uno schiavo di origini sconosciute, che un tempo succedette a Golia come capo della tribù.\nAll'età di 8 anni, uccise il suo padrone e si nascose dentro una botte di legno, lasciandosi trasportare dalla corrente fino all'isola dei Perishita.\nPorta in sé un lignaggio infimo: debole, volgare e ambizioso.\nFu decapitato entro un mese dalla presa del potere, e il suo regno si classifica al 13° posto per durata rispetto agli altri capi.\nEssere un capo dei Perishita non è una posizione che chiunque possa mantenere fino al ritiro."
+    Text = "<Title:Introduzione>\nUno schiavo di origini sconosciute, che un tempo succedette a Golia come capo della tribù.\nAll'età di 8 anni, uccise il suo padrone e si nascose dentro una botte di legno, lasciandosi trasportare dalla corrente fino all'isola dei Perishita.\nPorta in sé un lignaggio infimo: debole, volgare e ambizioso.\nFu decapitato entro un mese dalla presa del potere, e il suo regno si classifica al 13° posto per durata rispetto agli altri capi.\nEssere un capo dei Perishita non è una posizione che chiunque possa mantenere fino al ritiro."
   },
   CollectionHall_57628_LockTip = {
     Text = "Completa Immersione Psichica: \"La Caduta di un Gigante\""
   },
   CollectionHall_57628_Title = {Text = "Iglenn"},
   CollectionHall_57629_Desc = {
-    Text = "Un tempo era la stazione di collegamento del regno eterno, controllava il passaggio tra il reame e il mondo esterno ed era responsabile di guidare i sudditi smarriti verso casa.\nQuando il regno cadde in un sonno profondo e sprofondò sempre più nel vortice marino, Faros perse il collegamento con la sua patria.\nNon riusciva più a contattare la capitale, né a trovare alcuna traccia nel vasto oceano.\nUn faro in mezzo al mare, eppure incapace di illuminare la via di casa... che ironia.\nNel corso di ere lunghe e solitarie, impazzì gradualmente e divenne disfunzionale, causando numerosi disastri marittimi nel corso della storia, finché non fu infine sconfitta da un antico eroe dopo aver esaurito i suoi poteri.\nRicerche successive portarono alcuni studiosi a ipotizzare che fu proprio la follia di Faros a causare l'inabissamento di Atlantide.\nTutto resta una mera congettura. A tutt'oggi, il passato di questa fanatica devota rimane un mistero."
+    Text = "<Title:Introduzione>\nUn tempo era la stazione di collegamento del regno eterno, controllava il passaggio tra il reame e il mondo esterno ed era responsabile di guidare i sudditi smarriti verso casa.\nQuando il regno cadde in un sonno profondo e sprofondò sempre più nel vortice marino, Faros perse il collegamento con la sua patria.\nNon riusciva più a contattare la capitale, né a trovare alcuna traccia nel vasto oceano.\nUn faro in mezzo al mare, eppure incapace di illuminare la via di casa... che ironia.\nNel corso di ere lunghe e solitarie, impazzì gradualmente e divenne disfunzionale, causando numerosi disastri marittimi nel corso della storia, finché non fu infine sconfitta da un antico eroe dopo aver esaurito i suoi poteri.\nRicerche successive portarono alcuni studiosi a ipotizzare che fu proprio la follia di Faros a causare l'inabissamento di Atlantide.\nTutto resta una mera congettura. A tutt'oggi, il passato di questa fanatica devota rimane un mistero."
   },
   CollectionHall_57629_LockTip = {
     Text = "Risveglia \"Faros\""
   },
   CollectionHall_57629_Title = {Text = "Faros"},
   CollectionHall_57630_Desc = {
-    Text = "Era il figlio di una famiglia nobile minore di un ducato. Sebbene nato nella nobiltà, suo padre non aveva ottenuto nulla, e il suo futuro sembrava destinato a una vita del tutto ordinaria.\nLe cose cambiarono quando, durante un banchetto di Natale, suo padre lo portò al cospetto del Duca. La premurosa attenzione che dedicò a una Principessa malata della sua stessa età attirò l'attenzione del Duca, e in un momento di giocosità, il Duca lo nominò cavaliere apprendista del ducato, segnando l'inizio del suo addestramento formale con l'ordine cavalleresco.\nQuando la guerra arrivò, il debole esercito del ducato non poté resistere alla cavalleria invasore. Nel mezzo della carneficina, Ogier divenne l'ultimo \"cavaliere\" a proteggere la Principessa.\nStringendo una lancia ancora troppo alta per lui, rimase per sempre davanti alla camera privata della Principessa."
+    Text = "<Title:Introduzione>\nEra il figlio di una famiglia nobile minore di un ducato. Sebbene nato nella nobiltà, suo padre non aveva ottenuto nulla, e il suo futuro sembrava destinato a una vita del tutto ordinaria.\nLe cose cambiarono quando, durante un banchetto di Natale, suo padre lo portò al cospetto del Duca. La premurosa attenzione che dedicò a una Principessa malata della sua stessa età attirò l'attenzione del Duca, e in un momento di giocosità, il Duca lo nominò cavaliere apprendista del ducato, segnando l'inizio del suo addestramento formale con l'ordine cavalleresco.\nQuando la guerra arrivò, il debole esercito del ducato non poté resistere alla cavalleria invasore. Nel mezzo della carneficina, Ogier divenne l'ultimo \"cavaliere\" a proteggere la Principessa.\nStringendo una lancia ancora troppo alta per lui, rimase per sempre davanti alla camera privata della Principessa."
   },
   CollectionHall_57630_LockTip = {
     Text = "Completa Immersione Psichica: \"Desiderio di un Cavaliere\""
@@ -5697,7 +6059,7 @@ Persino il Papa si vergognerebbe del suo modesto seguito al cospetto di tale pro
   },
   CollectionHall_57631_Title = {Text = "Liz"},
   CollectionHall_57632_Desc = {
-    Text = "Schiavizzata, adottata, abbandonata... Fino a questo punto, la storia non differisce da quella di Helot in un'altra linea temporale. Eppure, con lo stesso sangue, un ramo divergente e avvizzito è stato finalmente innaffiato.\nFu solo quando cadde in prigione che il vero Inferno ebbe inizio. Con orrore, scoprì che la sua stessa gente, che avrebbe dovuto condividere l'odio verso il padrone schiavista, ora odiava anche lei — forse con ancora più intensità.\nGiorno dopo giorno, sprofondò in un tormento e un dolore eterni. Un dono del destino, con gli interessi, le frantumò completamente lo spirito.\nIl suo odio, originariamente diretto verso il padrone schiavista, si trasformò in odio verso tutti e, a sua volta, fu odiata da tutti, perdendo il suo posto nel mondo.\nQuando fuggì dalla prigione attraverso la Dissoluzione, la follia aveva ormai consumato completamente il suo cuore. Aggrappandosi alla forza ottenuta all'improvviso, scatenò con fervore il suo risentimento sconfinato.\nQuella notte, l'intera città fu inondata da una pioggia di sangue cremisi. In piedi nel fiume rosso, gettò la testa all'indietro e rise di cuore."
+    Text = "<Title:Introduzione>\nSchiavizzata, adottata, abbandonata... Fino a questo punto, la storia non differisce da quella di Helot in un'altra linea temporale. Eppure, con lo stesso sangue, un ramo divergente e avvizzito è stato finalmente innaffiato.\nFu solo quando cadde in prigione che il vero Inferno ebbe inizio. Con orrore, scoprì che la sua stessa gente, che avrebbe dovuto condividere l'odio verso il padrone schiavista, ora odiava anche lei — forse con ancora più intensità.\nGiorno dopo giorno, sprofondò in un tormento e un dolore eterni. Un dono del destino, con gli interessi, le frantumò completamente lo spirito.\nIl suo odio, originariamente diretto verso il padrone schiavista, si trasformò in odio verso tutti e, a sua volta, fu odiata da tutti, perdendo il suo posto nel mondo.\nQuando fuggì dalla prigione attraverso la Dissoluzione, la follia aveva ormai consumato completamente il suo cuore. Aggrappandosi alla forza ottenuta all'improvviso, scatenò con fervore il suo risentimento sconfinato.\nQuella notte, l'intera città fu inondata da una pioggia di sangue cremisi. In piedi nel fiume rosso, gettò la testa all'indietro e rise di cuore."
   },
   CollectionHall_57632_LockTip = {
     Text = "Risveglia \"Helot: Catena\""
@@ -5706,21 +6068,21 @@ Persino il Papa si vergognerebbe del suo modesto seguito al cospetto di tale pro
     Text = "Helot: catena"
   },
   CollectionHall_57633_Desc = {
-    Text = "Fondatore e leader de Gli scultori.\nUna meningite spinale contratta durante l'infanzia lo costrinse a studiare a casa, dove iniziò a riflettere sui limiti del corpo umano. A Mythag, il suo mentore lo aiutò a scoprire il fulcro delle sue ricerche e, involontariamente, a curare la sua stessa condizione.\nDietro il suo perenne sorriso caloroso si cela un completo distacco emotivo.\nI suoi capelli arruffati rispecchiano il caos del suo spazio di lavoro, con un'unica eccezione: i documenti archiviati di Crowley, meticolosamente organizzati nel cassetto della sua scrivania—il progetto più ordinato che Herbert abbia mai intrapreso."
+    Text = "<Title:Introduzione>\nFondatore e leader de Gli scultori.\nUna meningite spinale contratta durante l'infanzia lo costrinse a studiare a casa, dove iniziò a riflettere sui limiti del corpo umano. A Mythag, il suo mentore lo aiutò a scoprire il fulcro delle sue ricerche e, involontariamente, a curare la sua stessa condizione.\nDietro il suo perenne sorriso caloroso si cela un completo distacco emotivo.\nI suoi capelli arruffati rispecchiano il caos del suo spazio di lavoro, con un'unica eccezione: i documenti archiviati di Crowley, meticolosamente organizzati nel cassetto della sua scrivania—il progetto più ordinato che Herbert abbia mai intrapreso."
   },
   CollectionHall_57633_LockTip = {
     Text = "Completa il Capitolo 1: \"L'Enigma del Distretto Est\""
   },
   CollectionHall_57633_Title = {Text = "Herbert"},
   CollectionHall_57634_Desc = {
-    Text = "Il condottiero più valoroso che i Perishita abbiano mai conosciuto.\nImponente e dalla corporatura possente, in pochi anni dalla sua ascesa al potere guidò i Perishita in una travolgente conquista delle tribù circostanti, rimanendo imbattuto fino a oggi.\nTra lodi e onorificenze, la sua fama crebbe, ma egli ignorò gli avvertimenti del suo popolo e commise il grave errore di sottovalutare il nemico.\nUn piccolo sbaglio portò a una devastante disfatta dei Perishita. Così, accettò di buon grado la punizione e partì in esilio per mare con il suo unico seguace.\nRisentimento, riluttanza... Questo momento umiliante resterà impresso per sempre nella memoria. Preferirebbe offrire il suo fragile collo alla \"Strega,\" pur di riconquistare tutto ciò che gli apparteneva.\nHa già intrapreso il sanguinoso cammino della vendetta."
+    Text = "<Title:Introduzione>\nIl condottiero più valoroso che i Perishita abbiano mai conosciuto.\nImponente e dalla corporatura possente, in pochi anni dalla sua ascesa al potere guidò i Perishita in una travolgente conquista delle tribù circostanti, rimanendo imbattuto fino a oggi.\nTra lodi e onorificenze, la sua fama crebbe, ma egli ignorò gli avvertimenti del suo popolo e commise il grave errore di sottovalutare il nemico.\nUn piccolo sbaglio portò a una devastante disfatta dei Perishita. Così, accettò di buon grado la punizione e partì in esilio per mare con il suo unico seguace.\nRisentimento, riluttanza... Questo momento umiliante resterà impresso per sempre nella memoria. Preferirebbe offrire il suo fragile collo alla \"Strega,\" pur di riconquistare tutto ciò che gli apparteneva.\nHa già intrapreso il sanguinoso cammino della vendetta."
   },
   CollectionHall_57634_LockTip = {
     Text = "Completa Immersione Psichica: \"La Caduta di un Gigante\""
   },
   CollectionHall_57634_Title = {Text = "Golia"},
   CollectionHall_57635_Desc = {
-    Text = "Un tempo umile schiava, la sua brillantezza e bellezza infantili sembravano sigillare il suo tragico destino.\nEppure un'improvvisa fortuna le permise di prendere il posto della figlia defunta della famiglia del Reggente, diventando la loro obbediente figlia adottiva, e nessuno la guardò mai più come una schiava.\nAveva lasciato casa troppo giovane, e anni di convivenza le fecero considerare la gentile signora come la sua vera madre—finché non porse accidentalmente aiuto ai suoi vecchi consanguinei. Il Reggente, che disprezzava profondamente le alleanze tra schiavi, la ripudiò immediatamente.\nIl destino rivelò crudelmente il suo volto immutabile; da un giorno all'altro divenne una prigioniera, fermentando odio nella sua gabbia per tutta l'adolescenza.\nQuando la Dissoluzione eruppe nella prigione, scoprì che il liquido nero poteva corrodere le sue catene, e così la dea della vendetta lasciò finalmente la sua cella. Al suo ritorno, reclamò la testa del Reggente e portò la piena liberazione ai Tiriani.\nIl resto della sua vita lo trascorse dando la caccia agli ex padroni di schiavi, finché non si trasformò in una tomba anonima incisa con inni di lode."
+    Text = "<Title:Introduzione>\nUn tempo umile schiava, la sua brillantezza e bellezza infantili sembravano sigillare il suo tragico destino.\nEppure un'improvvisa fortuna le permise di prendere il posto della figlia defunta della famiglia del Reggente, diventando la loro obbediente figlia adottiva, e nessuno la guardò mai più come una schiava.\nAveva lasciato casa troppo giovane, e anni di convivenza le fecero considerare la gentile signora come la sua vera madre—finché non porse accidentalmente aiuto ai suoi vecchi consanguinei. Il Reggente, che disprezzava profondamente le alleanze tra schiavi, la ripudiò immediatamente.\nIl destino rivelò crudelmente il suo volto immutabile; da un giorno all'altro divenne una prigioniera, fermentando odio nella sua gabbia per tutta l'adolescenza.\nQuando la Dissoluzione eruppe nella prigione, scoprì che il liquido nero poteva corrodere le sue catene, e così la dea della vendetta lasciò finalmente la sua cella. Al suo ritorno, reclamò la testa del Reggente e portò la piena liberazione ai Tiriani.\nIl resto della sua vita lo trascorse dando la caccia agli ex padroni di schiavi, finché non si trasformò in una tomba anonima incisa con inni di lode."
   },
   CollectionHall_57635_LockTip = {
     Text = "Risveglia \"Ilota\""
@@ -5730,56 +6092,56 @@ Persino il Papa si vergognerebbe del suo modesto seguito al cospetto di tale pro
     Text = "Abitanti dell'Oscurità"
   },
   CollectionHall_57637_Desc = {
-    Text = "A differenza delle donne del suo tempo, che per lo più prestavano servizio come medici sul campo di battaglia, in vita fu una valorosa guerriera e ne andava molto fiera.\nCredeva fermamente che la sua patria fosse sacra e che la conquista di altre terre avrebbe portato un futuro migliore al mondo.\nIn una battaglia feroce, riportò gravi ferite mentre salvava una giovane recluta. Sopravvisse a malapena, ma le rimase una zoppia permanente. Determinata a continuare a servire il suo paese, rimase nell'esercito, lasciando la prima linea per diventare addestratrice delle nuove reclute.\nCol tempo, reclute arroganti che mal sopportavano di avere un'istruttrice \"storpia\" iniziarono a spettegolare su di lei tra i ranghi.\nQuando se ne rese conto, tentò di affrontare proprio la recluta che aveva salvato, ormai diventata maggiore. Eppure anche quel soldato derise la sua gamba ferita come tutti gli altri.\nUmiliata, abbandonò l'esercito in preda alla rabbia.\nAl di fuori dell'esercito e del campo di battaglia, vide finalmente il quadro completo del mondo: \"eroi di guerra\" traditi dalla propria gente, e la \"liberazione\" di cui un tempo andava fiera aveva portato solo colonizzazione e sofferenza agli abitanti locali.\nLe sue convinzioni andarono in frantumi. Da quel momento, si dedicò interamente alla vera liberazione, guidata da un feroce senso di giustizia e dal senso di colpa verso ciò che era veramente \"giusto\".\nTragicamente, l'infezione alla gamba ferita non guarì mai, e morì in agonia prima che la sua espiazione fosse completa.\nDopo il suo Risveglio e commossa dalla gentilezza di Thais, ha sempre fatto tutto il possibile per aiutare la Tribù degli Aram a resistere e sopravvivere."
+    Text = "<Title:Introduzione>\nA differenza delle donne del suo tempo, che per lo più prestavano servizio come medici sul campo di battaglia, in vita fu una valorosa guerriera e ne andava molto fiera.\nCredeva fermamente che la sua patria fosse sacra e che la conquista di altre terre avrebbe portato un futuro migliore al mondo.\nIn una battaglia feroce, riportò gravi ferite mentre salvava una giovane recluta. Sopravvisse a malapena, ma le rimase una zoppia permanente. Determinata a continuare a servire il suo paese, rimase nell'esercito, lasciando la prima linea per diventare addestratrice delle nuove reclute.\nCol tempo, reclute arroganti che mal sopportavano di avere un'istruttrice \"storpia\" iniziarono a spettegolare su di lei tra i ranghi.\nQuando se ne rese conto, tentò di affrontare proprio la recluta che aveva salvato, ormai diventata maggiore. Eppure anche quel soldato derise la sua gamba ferita come tutti gli altri.\nUmiliata, abbandonò l'esercito in preda alla rabbia.\nAl di fuori dell'esercito e del campo di battaglia, vide finalmente il quadro completo del mondo: \"eroi di guerra\" traditi dalla propria gente, e la \"liberazione\" di cui un tempo andava fiera aveva portato solo colonizzazione e sofferenza agli abitanti locali.\nLe sue convinzioni andarono in frantumi. Da quel momento, si dedicò interamente alla vera liberazione, guidata da un feroce senso di giustizia e dal senso di colpa verso ciò che era veramente \"giusto\".\nTragicamente, l'infezione alla gamba ferita non guarì mai, e morì in agonia prima che la sua espiazione fosse completa.\nDopo il suo Risveglio e commossa dalla gentilezza di Thais, ha sempre fatto tutto il possibile per aiutare la Tribù degli Aram a resistere e sopravvivere."
   },
   CollectionHall_57637_LockTip = {
     Text = "Risveglia \"Alva\""
   },
   CollectionHall_57637_Title = {Text = "Alva"},
   CollectionHall_57638_Desc = {
-    Text = "Un tempo golem dell'antica Roma, gladiatore stellare e ultimo guerriero rimasto.\nNato per eseguire la folle volontà dell'imperatore Caligola, eliminò tutti i rivali politici dell'imperatore: suo zio, suo fratello, sua sorella...\nIl giovane imperatore si inginocchiò davanti alla montagna di cadaveri dei suoi parenti, le braccia levate al cielo, piangendo e ridendo al tempo stesso.\nUvhash si sentì confuso: il golem sapeva piangere, sapeva ridere, ma non riusciva a ridere di gusto mentre le lacrime scorrevano come pioggia.\nIn seguito, l'imperatore tiranno fu giustiziato. Prima dell'esecuzione, abbracciò Uvhash.\nMa non disse nulla.\nL'arma, ormai senza padrone, vagò senza sosta—finché non trovò un nuovo maestro.\nTuttavia, l'umanità continua a lasciarlo perplesso."
+    Text = "<Title:Introduzione>\nUn tempo golem dell'antica Roma, gladiatore stellare e ultimo guerriero rimasto.\nNato per eseguire la folle volontà dell'imperatore Caligola, eliminò tutti i rivali politici dell'imperatore: suo zio, suo fratello, sua sorella...\nIl giovane imperatore si inginocchiò davanti alla montagna di cadaveri dei suoi parenti, le braccia levate al cielo, piangendo e ridendo al tempo stesso.\nUvhash si sentì confuso: il golem sapeva piangere, sapeva ridere, ma non riusciva a ridere di gusto mentre le lacrime scorrevano come pioggia.\nIn seguito, l'imperatore tiranno fu giustiziato. Prima dell'esecuzione, abbracciò Uvhash.\nMa non disse nulla.\nL'arma, ormai senza padrone, vagò senza sosta—finché non trovò un nuovo maestro.\nTuttavia, l'umanità continua a lasciarlo perplesso."
   },
   CollectionHall_57638_LockTip = {
     Text = "Completa Psico-Immersione: \"Sangue e Sabbia\""
   },
   CollectionHall_57638_Title = {Text = "Uvhash"},
   CollectionHall_57639_Desc = {
-    Text = "Conosciuta come \"il Gioiello della corona più abbagliante di Londinium\", ogni sua parola e ogni suo gesto sono sotto i riflettori di innumerevoli sguardi.\nUn tempo strinse un contratto con la divinità più malvagia, per poi rinascere attraverso la propria \"morte\".\nRiguardo alla sua identità, le speculazioni sono infinite.\nDonna di mondo, amante, mercante, politica, regina della moda...\nLa verità che cela è ormai da tempo offuscata.\nO forse, questa natura in continuo mutamento è proprio il suo vero io?"
+    Text = "<Title:Introduzione>\nConosciuta come \"il Gioiello della corona più abbagliante di Londinium\", ogni sua parola e ogni suo gesto sono sotto i riflettori di innumerevoli sguardi.\nUn tempo strinse un contratto con la divinità più malvagia, per poi rinascere attraverso la propria \"morte\".\nRiguardo alla sua identità, le speculazioni sono infinite.\nDonna di mondo, amante, mercante, politica, regina della moda...\nLa verità che cela è ormai da tempo offuscata.\nO forse, questa natura in continuo mutamento è proprio il suo vero io?"
   },
   CollectionHall_57639_LockTip = {
     Text = "Completa Registro Operazioni Speciali: \"Tributo alla Rosa\""
   },
   CollectionHall_57639_Title = {Text = "Sorel"},
   CollectionHall_57640_Desc = {
-    Text = "Un tempo nobildonna dell'antica Roma, suo padre gestiva un campo di addestramento per gladiatori.\nContando sui potenti schiavi gladiatori che la circondavano, seminava il caos e si comportava con arroganza a Capua.\nIronicamente, alla fine fu costretta a implorare lo schiavo che più disprezzava di ucciderla.\nAncora più ironicamente, dopo essere diventata una Risvegliatrice, ebbe la sfortuna di imbattersi nuovamente in quello \"Schiavo\" a Mythag.\nCom'era prevedibile, la scena che li attendeva fu tutt'altro che calorosa e tenera."
+    Text = "<Title:Introduzione>\nUn tempo nobildonna dell'antica Roma, suo padre gestiva un campo di addestramento per gladiatori.\nContando sui potenti schiavi gladiatori che la circondavano, seminava il caos e si comportava con arroganza a Capua.\nIronicamente, alla fine fu costretta a implorare lo schiavo che più disprezzava di ucciderla.\nAncora più ironicamente, dopo essere diventata una Risvegliatrice, ebbe la sfortuna di imbattersi nuovamente in quello \"Schiavo\" a Mythag.\nCom'era prevedibile, la scena che li attendeva fu tutt'altro che calorosa e tenera."
   },
   CollectionHall_57640_LockTip = {
     Text = "Completa Psico-Immersione: \"Discendente Pallido\""
   },
   CollectionHall_57640_Title = {Text = "Agrippa"},
   CollectionHall_57641_Desc = {
-    Text = "Una santa della nave, plasmata dalle tradizioni ignoranti dei marinai, in realtà non era altro che una figlia venduta dalla sua famiglia indigente, legata all'albero maestro giorno dopo giorno per proteggere il viaggio.\nUna vita priva di libertà e di scelta non la rese né triste né felice, quasi priva di sé, e la nave era il suo rifugio più familiare.\nNonostante la sua esistenza impotente, la gente riponeva in lei bei desideri. Le era proibito parlare con l'equipaggio, così si abituò a fissare il vuoto, lo sguardo attratto solo dai desideri più intensi e dai gabbiani che volteggiavano accanto all'albero.\nInfine, quando la nave che avrebbe dovuto proteggere cadde vittima della Dissoluzione subendo pesanti perdite, la gente inferocita la condannò a morte per annegamento."
+    Text = "<Title:Introduzione>\nUna santa della nave, plasmata dalle tradizioni ignoranti dei marinai, in realtà non era altro che una figlia venduta dalla sua famiglia indigente, legata all'albero maestro giorno dopo giorno per proteggere il viaggio.\nUna vita priva di libertà e di scelta non la rese né triste né felice, quasi priva di sé, e la nave era il suo rifugio più familiare.\nNonostante la sua esistenza impotente, la gente riponeva in lei bei desideri. Le era proibito parlare con l'equipaggio, così si abituò a fissare il vuoto, lo sguardo attratto solo dai desideri più intensi e dai gabbiani che volteggiavano accanto all'albero.\nInfine, quando la nave che avrebbe dovuto proteggere cadde vittima della Dissoluzione subendo pesanti perdite, la gente inferocita la condannò a morte per annegamento."
   },
   CollectionHall_57641_LockTip = {
     Text = "Risveglia \"Celeste\""
   },
   CollectionHall_57641_Title = {Text = "Celeste"},
   CollectionHall_57642_Desc = {
-    Text = "Scultore proveniente dalla Cité.\nA quanto si dice, nacque in una famiglia prestigiosa, ma ruppe i legami con i propri parenti per dedicarsi all'arte, viaggiando in solitaria fino alla Cité per studiare sotto la guida del celebre maestro scultore August.\nDotato di un talento così straordinario da rasentare la disperazione, eppure senza aver lasciato una sola parola negli annali della storia dell'arte.\nDopo essere diventato un Risvegliatore, ha acquisito una nuova comprensione della scultura e dell'intaglio, trasformandosi in quel tipo di \"artista folle\" che tutti conoscono.\nOra considera il Custode come una nuova fonte di ispirazione, e il suo sguardo verso il Custode porta sempre una lieve traccia di inquietante tenerezza.\nAh, quello è lo sguardo puro e genuino di chi valuta un materiale prediletto."
+    Text = "<Title:Introduzione>\nScultore proveniente dalla Cité.\nA quanto si dice, nacque in una famiglia prestigiosa, ma ruppe i legami con i propri parenti per dedicarsi all'arte, viaggiando in solitaria fino alla Cité per studiare sotto la guida del celebre maestro scultore August.\nDotato di un talento così straordinario da rasentare la disperazione, eppure senza aver lasciato una sola parola negli annali della storia dell'arte.\nDopo essere diventato un Risvegliatore, ha acquisito una nuova comprensione della scultura e dell'intaglio, trasformandosi in quel tipo di \"artista folle\" che tutti conoscono.\nOra considera il Custode come una nuova fonte di ispirazione, e il suo sguardo verso il Custode porta sempre una lieve traccia di inquietante tenerezza.\nAh, quello è lo sguardo puro e genuino di chi valuta un materiale prediletto."
   },
   CollectionHall_57642_LockTip = {
     Text = "Completa Psico-Immersione: \"Scultura Melodica\""
   },
   CollectionHall_57642_Title = {Text = "Sanga"},
   CollectionHall_57643_Desc = {
-    Text = "Un tempo ancella dell'antica Dinastia Achemenide.\nNon essendo stata scelta per servire gli ospiti al Banchetto del Centenario, annegò la sua compagna nel lago e ne prese il posto.\nDurante il banchetto si trasformò infine in un orrendo mostro verde.\nDotata di mente svelta e corpo agile, è capace di portare dieci piatti contemporaneamente sgusciando tra la folla.\nLa sua concezione di cucina è gravemente disconnessa dalla cultura culinaria contemporanea.\nTalvolta si chiede se la sua trasformazione in mostro sia una punizione per l'omicidio commesso.\nMa non impara mai la lezione, e in fretta fa finta di nulla.\nDopotutto, l'unica lezione che il popolo di Erivan ha mai tratto dalla storia è:\nil popolo di Erivan non impara mai."
+    Text = "<Title:Introduzione>\nUn tempo ancella dell'antica Dinastia Achemenide.\nNon essendo stata scelta per servire gli ospiti al Banchetto del Centenario, annegò la sua compagna nel lago e ne prese il posto.\nDurante il banchetto si trasformò infine in un orrendo mostro verde.\nDotata di mente svelta e corpo agile, è capace di portare dieci piatti contemporaneamente sgusciando tra la folla.\nLa sua concezione di cucina è gravemente disconnessa dalla cultura culinaria contemporanea.\nTalvolta si chiede se la sua trasformazione in mostro sia una punizione per l'omicidio commesso.\nMa non impara mai la lezione, e in fretta fa finta di nulla.\nDopotutto, l'unica lezione che il popolo di Erivan ha mai tratto dalla storia è:\nil popolo di Erivan non impara mai."
   },
   CollectionHall_57643_LockTip = {
     Text = "Risveglia \"Karen\""
   },
   CollectionHall_57643_Title = {Text = "Karen"},
   CollectionHall_57644_Desc = {
-    Text = "La guardia carceraria di stanza a @2. Prova grande piacere nel tormentare i prigionieri.\nI suoi superiori le avevano promesso un trasferimento a Londinium dopo tre anni, ma a causa dell'aggravarsi del D-fenomeno e dei cambiamenti nelle Linee Energetiche, fu dimenticata in questa terra remota.\nPandia non si perse d'animo. Rimase salda tra le rovine, in attesa del giorno in cui sarebbe stata richiamata.\nFinché l'ultimo prigioniero morì, e lei divenne l'unico essere vivente sull'isola.\nChe differenza c'è tra una guardia senza prigionieri e un prigioniero?\nPandia si rifiutò di rifletterci. Continuò ad attendere il giorno del suo richiamo."
+    Text = "<Title:Introduzione>\nLa guardia carceraria di stanza a @2. Prova grande piacere nel tormentare i prigionieri.\nI suoi superiori le avevano promesso un trasferimento a Londinium dopo tre anni, ma a causa dell'aggravarsi del D-fenomeno e dei cambiamenti nelle Linee Energetiche, fu dimenticata in questa terra remota.\nPandia non si perse d'animo. Rimase salda tra le rovine, in attesa del giorno in cui sarebbe stata richiamata.\nFinché l'ultimo prigioniero morì, e lei divenne l'unico essere vivente sull'isola.\nChe differenza c'è tra una guardia senza prigionieri e un prigioniero?\nPandia si rifiutò di rifletterci. Continuò ad attendere il giorno del suo richiamo."
   },
   CollectionHall_57644_LockTip = {
     Text = "Risveglia \"Pandia\""
@@ -5789,126 +6151,126 @@ Persino il Papa si vergognerebbe del suo modesto seguito al cospetto di tale pro
     Text = "Fuori dall'Eone"
   },
   CollectionHall_57646_Desc = {
-    Text = "L'\"animale domestico\" di Francis.\nOriginariamente una vivace Fanciulla di nome \"Lisa,\" fu trasformata dagli scultori in un ibrido Distorto tra umano e animale, e successivamente adottata da Lily, vivendo temporaneamente all'interno del manicomio.\nNonostante abbia perso il suo aspetto umano e la capacità di parlare, Koum conserva parte della mente di Lisa, riuscendo a comunicare le proprie intenzioni attraverso semplici gesti fisici.\nHa fatto la sua scelta."
+    Text = "<Title:Introduzione>\nL'\"animale domestico\" di Francis.\nOriginariamente una vivace Fanciulla di nome \"Lisa,\" fu trasformata dagli scultori in un ibrido Distorto tra umano e animale, e successivamente adottata da Lily, vivendo temporaneamente all'interno del manicomio.\nNonostante abbia perso il suo aspetto umano e la capacità di parlare, Koum conserva parte della mente di Lisa, riuscendo a comunicare le proprie intenzioni attraverso semplici gesti fisici.\nHa fatto la sua scelta."
   },
   CollectionHall_57646_LockTip = {
     Text = "Completa il Capitolo 4: \"Dove regna il silenzio\""
   },
   CollectionHall_57646_Title = {Text = "Koum"},
   CollectionHall_57647_Desc = {
-    Text = "Un enigmatico farmacista, attualmente consulente scientifico de Gli scultori.\nSi dice che sua madre fosse una contadina di campagna, scelta per generare la progenie del Grande Dio Serpente.\nHa ereditato l'albinismo e l'indole gentile della madre, il che lo rende l'unico amico di cui Herbert si fida davvero.\nAppassionato di anatomia, idrocarburi aromatici e del profumo della belladonna in fiamme.\nAutore prolifico, noto soprattutto per il \"Materia Medica\", considerato la bibbia della tossicologia.\nL'esposizione prolungata a svariati veleni ha reso persino il suo respiro altamente tossico. Mantenete le distanze: questo è il vostro ultimo avvertimento."
+    Text = "<Title:Introduzione>\nUn enigmatico farmacista, attualmente consulente scientifico de Gli scultori.\nSi dice che sua madre fosse una contadina di campagna, scelta per generare la progenie del Grande Dio Serpente.\nHa ereditato l'albinismo e l'indole gentile della madre, il che lo rende l'unico amico di cui Herbert si fida davvero.\nAppassionato di anatomia, idrocarburi aromatici e del profumo della belladonna in fiamme.\nAutore prolifico, noto soprattutto per il \"Materia Medica\", considerato la bibbia della tossicologia.\nL'esposizione prolungata a svariati veleni ha reso persino il suo respiro altamente tossico. Mantenete le distanze: questo è il vostro ultimo avvertimento."
   },
   CollectionHall_57647_LockTip = {
     Text = "Completa il Capitolo 2: \"Eredità di Cera\""
   },
   CollectionHall_57647_Title = {Text = "Albino"},
   CollectionHall_57648_Desc = {
-    Text = "Protetto di Ward Philips e primo Custode di Mythag.\nDimora in camere sotterranee segrete, ignote ai più, sostenendosi grazie a uno straordinario potere spirituale e a mezzi esoterici per proteggere Mythag.\nConvinto che il Custode si rivelerà determinante negli sconvolgimenti a venire, concede loro un accesso senza precedenti ai suoi consigli: sia per coltivare il loro talento, sia per osservare ogni loro mossa."
+    Text = "<Title:Introduzione>\nProtetto di Ward Philips e primo Custode di Mythag.\nDimora in camere sotterranee segrete, ignote ai più, sostenendosi grazie a uno straordinario potere spirituale e a mezzi esoterici per proteggere Mythag.\nConvinto che il Custode si rivelerà determinante negli sconvolgimenti a venire, concede loro un accesso senza precedenti ai suoi consigli: sia per coltivare il loro talento, sia per osservare ogni loro mossa."
   },
   CollectionHall_57648_LockTip = {
     Text = "Completa il Capitolo 2: \"Eredità di Cera\""
   },
   CollectionHall_57648_Title = {Text = "Alistair"},
   CollectionHall_57649_Desc = {
-    Text = "Un umano nato con una debole linea di sangue di Navigatore, proveniente dall'antica Casata di Ornn. Questa famiglia un tempo fu colpita da una malattia per cui alcuni membri, raggiunta l'età adulta, si trasformavano gradualmente in orrendi mostri, morendo infine tra atroci sofferenze; suo padre, incapace di sopportare la mutazione, si tolse la vita poco dopo la sua nascita.\nCresciuto nel disprezzo della madre e nel bullismo dei coetanei, sviluppò un carattere cupo e solitario.\nA sedici anni, scoprendo oscuri riferimenti alla nobile linea di sangue della famiglia nei manoscritti lasciati dallo zio, raggiunse una sorta di vittoria spirituale, trascorrendo ogni giorno a fantasticare sul momento in cui avrebbe ottenuto un potere trascendente, interpretando la crudeltà altrui come prove destinate a un prescelto, attendendo con impazienza il giorno in cui tutti si sarebbero prostrati ai suoi piedi.\nRaggiunta l'età adulta, si nascose in una grotta per affrontare la metamorfosi, ma rimase bloccato a metà tra umano e pesce, e fu cacciato via tra le urla della madre, impossibilitato a tornare a casa.\nAlla fine, si gettò in mare alla disperata ricerca dei suoi simili, solo per annegare a causa di branchie non completamente sviluppate."
+    Text = "<Title:Introduzione>\nUn umano nato con una debole linea di sangue di Navigatore, proveniente dall'antica Casata di Ornn. Questa famiglia un tempo fu colpita da una malattia per cui alcuni membri, raggiunta l'età adulta, si trasformavano gradualmente in orrendi mostri, morendo infine tra atroci sofferenze; suo padre, incapace di sopportare la mutazione, si tolse la vita poco dopo la sua nascita.\nCresciuto nel disprezzo della madre e nel bullismo dei coetanei, sviluppò un carattere cupo e solitario.\nA sedici anni, scoprendo oscuri riferimenti alla nobile linea di sangue della famiglia nei manoscritti lasciati dallo zio, raggiunse una sorta di vittoria spirituale, trascorrendo ogni giorno a fantasticare sul momento in cui avrebbe ottenuto un potere trascendente, interpretando la crudeltà altrui come prove destinate a un prescelto, attendendo con impazienza il giorno in cui tutti si sarebbero prostrati ai suoi piedi.\nRaggiunta l'età adulta, si nascose in una grotta per affrontare la metamorfosi, ma rimase bloccato a metà tra umano e pesce, e fu cacciato via tra le urla della madre, impossibilitato a tornare a casa.\nAlla fine, si gettò in mare alla disperata ricerca dei suoi simili, solo per annegare a causa di branchie non completamente sviluppate."
   },
   CollectionHall_57649_LockTip = {
     Text = "Risveglia \"Caecus\""
   },
   CollectionHall_57649_Title = {Text = "Caecus"},
   CollectionHall_57650_Desc = {
-    Text = "Proveniente dall'antica famiglia Cavendish del regno, un tempo Gioiello della corona dei suoi genitori, sfortunatamente contrasse la Dissoluzione.\nRinchiusa sottoterra per tre anni, il suo desiderio di Banchetto di Sangue cresceva ogni giorno di più.\nSuo fratello ordinò quindi di setacciare il Distretto Est in cerca di vagabondi e prostitute, usandoli come \"cibo\" quotidiano per la sorella.\nPer un periodo il panico si diffuse in tutta la città, e le forze di polizia lanciarono un'operazione su vasta scala, arrestando infine i due fratelli.\nFu così che l'\"Incidente del Vampiro\", che aveva sconvolto la città di Londinium, giunse finalmente al termine."
+    Text = "<Title:Introduzione>\nProveniente dall'antica famiglia Cavendish del regno, un tempo Gioiello della corona dei suoi genitori, sfortunatamente contrasse la Dissoluzione.\nRinchiusa sottoterra per tre anni, il suo desiderio di Banchetto di Sangue cresceva ogni giorno di più.\nSuo fratello ordinò quindi di setacciare il Distretto Est in cerca di vagabondi e prostitute, usandoli come \"cibo\" quotidiano per la sorella.\nPer un periodo il panico si diffuse in tutta la città, e le forze di polizia lanciarono un'operazione su vasta scala, arrestando infine i due fratelli.\nFu così che l'\"Incidente del Vampiro\", che aveva sconvolto la città di Londinium, giunse finalmente al termine."
   },
   CollectionHall_57650_LockTip = {
     Text = "Risveglia \"Leigh\""
   },
   CollectionHall_57650_Title = {Text = "Leigh"},
   CollectionHall_57651_Desc = {
-    Text = "Una lavoratrice tessile del Distretto Est di Londinium.\nInfettata dalla Dissoluzione, è stata rapita dagli Scultori e trasformata in una scultura di cera.\n\"24\" è sia il suo numero sperimentale sia il conteggio iniziale delle personalità diagnosticate.\nAl momento della stesura di questo rapporto, il numero delle sue personalità continua a crescere.\nCon il tempo, il regno composto dalle \"24\" prospererà sicuramente in popolazione."
+    Text = "<Title:Introduzione>\nUna lavoratrice tessile del Distretto Est di Londinium.\nInfettata dalla Dissoluzione, è stata rapita dagli Scultori e trasformata in una scultura di cera.\n\"24\" è sia il suo numero sperimentale sia il conteggio iniziale delle personalità diagnosticate.\nAl momento della stesura di questo rapporto, il numero delle sue personalità continua a crescere.\nCon il tempo, il regno composto dalle \"24\" prospererà sicuramente in popolazione."
   },
   CollectionHall_57651_LockTip = {
     Text = "Completa Operazioni Speciali: \"Fissione Serena\""
   },
   CollectionHall_57651_Title = {Text = "\"24\""},
   CollectionHall_57652_Desc = {
-    Text = "Fu infettata dalla Dissoluzione insieme a suo padre, sopportando le cure con obbedienza mentre la sua famiglia soffriva.\nDopo aver perso sia il marito che la figlia, la personalità di sua madre cambiò drasticamente. Durante un'esplorazione a Elworth, si imbatté per caso in un rituale della Chiesa della luce del tempio e provocò involontariamente il Risveglio di Lily. A causa del Risveglio anomalo, Lily divenne una bambola dallo sguardo vuoto, che reagiva solo quando le venivano impartiti ordini.\nSua madre, avendo perso a causa della Dissoluzione il ricordo dell'aspetto di Lily, considerò la Lily risvegliata come un mostro e continuò a condurre esperimenti, sperando nella Rinascita della vera figlia.\nInfine, seguì il Custode fino a Mythag, chiamando il Custode \"Madre\" e sviluppando una profonda dipendenza da lui."
+    Text = "<Title:Introduzione>\nFu infettata dalla Dissoluzione insieme a suo padre, sopportando le cure con obbedienza mentre la sua famiglia soffriva.\nDopo aver perso sia il marito che la figlia, la personalità di sua madre cambiò drasticamente. Durante un'esplorazione a Elworth, si imbatté per caso in un rituale della Chiesa della luce del tempio e provocò involontariamente il Risveglio di Lily. A causa del Risveglio anomalo, Lily divenne una bambola dallo sguardo vuoto, che reagiva solo quando le venivano impartiti ordini.\nSua madre, avendo perso a causa della Dissoluzione il ricordo dell'aspetto di Lily, considerò la Lily risvegliata come un mostro e continuò a condurre esperimenti, sperando nella Rinascita della vera figlia.\nInfine, seguì il Custode fino a Mythag, chiamando il Custode \"Madre\" e sviluppando una profonda dipendenza da lui."
   },
   CollectionHall_57652_LockTip = {
     Text = "Completa Operazioni Speciali: \"La Magia delle Storie\""
   },
   CollectionHall_57652_Title = {Text = "Lily"},
   CollectionHall_57653_Desc = {
-    Text = "La bambola di cera di Rogers.\nProprio come quei bambini rumorosi nella carrozza, è un ragazzo viziato.\nTutto ciò su cui fa affidamento sono i suoi occhi grigio-verdi—l'unica cosa che \"Mr. Cera\" ha lasciato a Rogers.\nUna volta ha incontrato una forza irresistibile nel Dominio Artificiale di \"24\" ed è stato schiacciato in un pezzo piatto di George, riuscendo a provocare la rabbia di Rogers."
+    Text = "<Title:Introduzione>\nLa bambola di cera di Rogers.\nProprio come quei bambini rumorosi nella carrozza, è un ragazzo viziato.\nTutto ciò su cui fa affidamento sono i suoi occhi grigio-verdi—l'unica cosa che \"Mr. Cera\" ha lasciato a Rogers.\nUna volta ha incontrato una forza irresistibile nel Dominio Artificiale di \"24\" ed è stato schiacciato in un pezzo piatto di George, riuscendo a provocare la rabbia di Rogers."
   },
   CollectionHall_57653_LockTip = {
     Text = "Completa il Capitolo 2: \"Eredità di Cera\""
   },
   CollectionHall_57653_Title = {Text = "George"},
   CollectionHall_57654_Desc = {
-    Text = "Un orfano del Laboratorio di Lilian e il compagno più caro di Jenkin.\nUn tempo soggetto di esperimenti umani degli Scultori e testimone della Morte Color Ambra di altri orfani, prova un'immensa colpa per la propria sopravvivenza e il proprio silenzio.\nAlla fine, si gettò dalla torre dell'orologio, liberandosi finalmente dalla sofferenza.\nTiene sempre in braccio un orsacchiotto, che ha chiamato \"Bobo.\"\nAma i Doni, le gonnelline e le caramelle dorate.\nHa paura del buio, e osa dormire solo stringendo \"Bobo.\" Se potessi cantarle una ninna nanna, la Ragazza ti sarà per sempre grata, ti amerà.\nProprio come faceva Jenkin per lei."
+    Text = "<Title:Introduzione>\nUn orfano del Laboratorio di Lilian e il compagno più caro di Jenkin.\nUn tempo soggetto di esperimenti umani degli Scultori e testimone della Morte Color Ambra di altri orfani, prova un'immensa colpa per la propria sopravvivenza e il proprio silenzio.\nAlla fine, si gettò dalla torre dell'orologio, liberandosi finalmente dalla sofferenza.\nTiene sempre in braccio un orsacchiotto, che ha chiamato \"Bobo.\"\nAma i Doni, le gonnelline e le caramelle dorate.\nHa paura del buio, e osa dormire solo stringendo \"Bobo.\" Se potessi cantarle una ninna nanna, la Ragazza ti sarà per sempre grata, ti amerà.\nProprio come faceva Jenkin per lei."
   },
   CollectionHall_57654_LockTip = {
     Text = "Risveglia \"Aigis\""
   },
   CollectionHall_57654_Title = {Text = "Aigis"},
   CollectionHall_57716_Desc = {
-    Text = "In origine una ricercatrice ossessionata dalla creazione di automi, ricevette da Daffodil un'unità di alimentazione basata sull'Argento.\nA causa della bramosia della sua amica ricercatrice per l'unità di alimentazione, le due litigarono ripetutamente, fino a provocare un'esplosione nel laboratorio durante una violenta colluttazione. Si risvegliò terrorizzata nel corpo dell'automa, rendendosi conto con orrore che, all'interno dell'automa privo di vita, accanto a lei esisteva un'altra coscienza.\nNessuno sa quale convinzione la spinse a salvare la sua amica dalle rovine in fiamme, né quale convinzione la condusse ai sobborghi. Questa ignota geniale meccanica svanì dal mondo, lasciando dietro di sé solo un servizio giornalistico sull'esplosione, componenti sparsi al suolo e un unico Argento sopravvissuto.\nChe tipo di essere ne ha avuto il Risveglio?"
+    Text = "<Title:Introduzione>\nIn origine una ricercatrice ossessionata dalla creazione di automi, ricevette da Daffodil un'unità di alimentazione basata sull'Argento.\nA causa della bramosia della sua amica ricercatrice per l'unità di alimentazione, le due litigarono ripetutamente, fino a provocare un'esplosione nel laboratorio durante una violenta colluttazione. Si risvegliò terrorizzata nel corpo dell'automa, rendendosi conto con orrore che, all'interno dell'automa privo di vita, accanto a lei esisteva un'altra coscienza.\nNessuno sa quale convinzione la spinse a salvare la sua amica dalle rovine in fiamme, né quale convinzione la condusse ai sobborghi. Questa ignota geniale meccanica svanì dal mondo, lasciando dietro di sé solo un servizio giornalistico sull'esplosione, componenti sparsi al suolo e un unico Argento sopravvissuto.\nChe tipo di essere ne ha avuto il Risveglio?"
   },
   CollectionHall_57716_LockTip = {
     Text = "Completa Psico-Immersione: \"Nucleo Distorto\""
   },
   CollectionHall_57716_Title = {Text = "Erica"},
   CollectionHall_57717_Desc = {
-    Text = "Emissario di @2 che cammina nel mondo sotto sembianze umane.\nUn demone puro, privo di futuro, fede o ideali, nutrito dal desiderio e dal caos.\nI Suoi contratti condannano sempre i firmatari: non esiste scappatoia, nessun avvocato può raggirarlo.\nTalvolta indossa il volto di un bambino, ma nessuno lo scambia per innocenza.\nDopotutto, il vero terrore non ha bisogno di un aspetto mostruoso."
+    Text = "<Title:Introduzione>\nEmissario di @2 che cammina nel mondo sotto sembianze umane.\nUn demone puro, privo di futuro, fede o ideali, nutrito dal desiderio e dal caos.\nI Suoi contratti condannano sempre i firmatari: non esiste scappatoia, nessun avvocato può raggirarlo.\nTalvolta indossa il volto di un bambino, ma nessuno lo scambia per innocenza.\nDopotutto, il vero terrore non ha bisogno di un aspetto mostruoso."
   },
   CollectionHall_57717_LockTip = {
     Text = "Completa Registro Operazioni Speciali: \"Tributo alla Rosa\""
   },
   CollectionHall_57717_Title = {Text = "\"N\""},
   CollectionHall_57718_Desc = {
-    Text = "Una psichiatra specializzata in epilessia, isteria e insonnia indotta dall'ansia.\nLe sue tecniche ipnotiche estraggono i segreti più profondi dei pazienti—per coincidenza, i suoi clienti finiscono invariabilmente per togliersi la vita con suicidi elaboratamente \"artistici\".\nSoprannominata \"la custode dei segreti di Londinium\" per la sua clientela di celebrità, si reinventa sempre prima che le autorità intervengano.\nRogers era tra i suoi pazienti di lunga data; alcuni ipotizzano che la sua arte macabra derivi dalla sua influenza."
+    Text = "<Title:Introduzione>\nUna psichiatra specializzata in epilessia, isteria e insonnia indotta dall'ansia.\nLe sue tecniche ipnotiche estraggono i segreti più profondi dei pazienti—per coincidenza, i suoi clienti finiscono invariabilmente per togliersi la vita con suicidi elaboratamente \"artistici\".\nSoprannominata \"la custode dei segreti di Londinium\" per la sua clientela di celebrità, si reinventa sempre prima che le autorità intervengano.\nRogers era tra i suoi pazienti di lunga data; alcuni ipotizzano che la sua arte macabra derivi dalla sua influenza."
   },
   CollectionHall_57718_LockTip = {
     Text = "Completa il Capitolo 1: \"L'Enigma del Distretto Est\""
   },
   CollectionHall_57718_Title = {Text = "Clementine"},
   CollectionHall_57719_Desc = {
-    Text = "Rogers, scultore di cere dedito all'eccellenza e attuale direttore del Museo delle Cere Rogers.\nDa bambino fu emarginato a causa della sua balbuzie e deriso con la frase \"così povero che non gli restano altro che soldi.\"\nUn padre di alto rango, una madre mentalmente instabile e quel caso di rapimento che sconvolse l'intera nazione...\nSchiacciato dal peso combinato di queste tragiche circostanze, Rogers non deluse le aspettative, superando la madre e diventando il più grande folle di Scarborough.\nIl membro più popolare tra le signore de Gli scultori: un gentiluomo di estrema stabilità emotiva, purché non si parli d'arte."
+    Text = "<Title:Introduzione>\nRogers, scultore di cere dedito all'eccellenza e attuale direttore del Museo delle Cere Rogers.\nDa bambino fu emarginato a causa della sua balbuzie e deriso con la frase \"così povero che non gli restano altro che soldi.\"\nUn padre di alto rango, una madre mentalmente instabile e quel caso di rapimento che sconvolse l'intera nazione...\nSchiacciato dal peso combinato di queste tragiche circostanze, Rogers non deluse le aspettative, superando la madre e diventando il più grande folle di Scarborough.\nIl membro più popolare tra le signore de Gli scultori: un gentiluomo di estrema stabilità emotiva, purché non si parli d'arte."
   },
   CollectionHall_57719_LockTip = {
     Text = "Completa il Capitolo 2: \"Eredità di Cera\""
   },
   CollectionHall_57719_Title = {Text = "Rogers"},
   CollectionHall_57720_Desc = {
-    Text = "La madre di Nautila era una meccanica eccezionale, molto ricercata per la sua abilità e i prezzi accessibili.\nQuando aveva otto anni, suo padre partì per mare e non fece mai ritorno. Da quel momento, lei e la madre mandarono avanti insieme l'officina di riparazioni, contando l'una sull'altra. Usando pezzi di recupero messi da parte, provò a costruire un motociclo monoruota, sognando di cavalcarlo insieme un giorno—per esaudire il desiderio che la madre custodiva da tempo.\nQuando aveva tredici anni, sua madre morì di malattia. Per ottenere più pezzi e completare il motociclo, accettò una missione ben pagata come accompagnatrice su una nave.\nDurante il viaggio di ritorno, la nave fu travolta da una tempesta e trascinata dalla corrente. Cedette l'unica tuta da immersione alla sua amica e, stringendo il ciondolo Nautilus di sua madre, morì nelle acque della Dissoluzione. Solo i suoi resti e il nucleo d'argento vagarono attraverso le correnti oceaniche, viaggiando senza fine."
+    Text = "<Title:Introduzione>\nLa madre di Nautila era una meccanica eccezionale, molto ricercata per la sua abilità e i prezzi accessibili.\nQuando aveva otto anni, suo padre partì per mare e non fece mai ritorno. Da quel momento, lei e la madre mandarono avanti insieme l'officina di riparazioni, contando l'una sull'altra. Usando pezzi di recupero messi da parte, provò a costruire un motociclo monoruota, sognando di cavalcarlo insieme un giorno—per esaudire il desiderio che la madre custodiva da tempo.\nQuando aveva tredici anni, sua madre morì di malattia. Per ottenere più pezzi e completare il motociclo, accettò una missione ben pagata come accompagnatrice su una nave.\nDurante il viaggio di ritorno, la nave fu travolta da una tempesta e trascinata dalla corrente. Cedette l'unica tuta da immersione alla sua amica e, stringendo il ciondolo Nautilus di sua madre, morì nelle acque della Dissoluzione. Solo i suoi resti e il nucleo d'argento vagarono attraverso le correnti oceaniche, viaggiando senza fine."
   },
   CollectionHall_57720_LockTip = {
     Text = "Risveglia \"Nautila\""
   },
   CollectionHall_57720_Title = {Text = "Nautila"},
   CollectionHall_58148_Desc = {
-    Text = "Una piccola principessa cresciuta dalla Somma Sacerdotessa degli Abissi Marini, venerata come la loro \"Santa Fanciulla\".\nAllevata nel lusso più sfrenato fin dall'infanzia, è una vera dama. Il piccolo parasole che stringe tra le mani non solo protegge la sua pelle delicata, ma tiene a distanza ogni impurità e presagio funesto.\nAnche se nel profondo del cuore sa di essere ella stessa il frutto di un \"cattivo presagio\" — la sua nascita sfida le leggi naturali, destinata a diventare la \"Madre\" e dare alla luce il bambino della profezia.\nDolci senza fine, gli abiti più alla moda, innumerevoli servitori che ruotano attorno a lei... Si muove in questo mondo di abbondanti agi materiali, rinchiudendo la paura e l'inquietudine che porta dentro di sé.\nQuesto tentativo alla fine fallisce, poiché un cuore libero non accetta compromessi."
+    Text = "<Title:Introduzione>\nUna piccola principessa cresciuta dalla Somma Sacerdotessa degli Abissi Marini, venerata come la loro \"Santa Fanciulla\".\nAllevata nel lusso più sfrenato fin dall'infanzia, è una vera dama. Il piccolo parasole che stringe tra le mani non solo protegge la sua pelle delicata, ma tiene a distanza ogni impurità e presagio funesto.\nAnche se nel profondo del cuore sa di essere ella stessa il frutto di un \"cattivo presagio\" — la sua nascita sfida le leggi naturali, destinata a diventare la \"Madre\" e dare alla luce il bambino della profezia.\nDolci senza fine, gli abiti più alla moda, innumerevoli servitori che ruotano attorno a lei... Si muove in questo mondo di abbondanti agi materiali, rinchiudendo la paura e l'inquietudine che porta dentro di sé.\nQuesto tentativo alla fine fallisce, poiché un cuore libero non accetta compromessi."
   },
   CollectionHall_58148_LockTip = {
     Text = "Risveglia \"Murphy\""
   },
   CollectionHall_58148_Title = {Text = "Murphy"},
   CollectionHall_59454_Desc = {
-    Text = "Una bambina di un villaggio di pescatori sulla costa, i cui genitori erano membri dell'equipaggio di pescherecci d'altura, viveva con la nonna, credendo ingenuamente alla favola che la nonna aveva inventato: che la loro famiglia discendeva da Atlantide, e che bastava crescere ubbidiente e farsi tanti amici, perché quegli amici l'avrebbero aiutata a tornare nella sua patria in fondo al mare.\nDopo la morte della nonna, il proprietario di un acquario la assunse come guida turistica allegra e vivace quando venne a raccogliere pesci, permettendole fortunatamente di godere di un'infanzia colorata.\nQuando i pesci contaminati dalla Dissoluzione infettarono l'intero acquario, questo fu costretto a dichiarare bancarotta. Dopo aver perso il lavoro, portò con sé la sua medusa preferita, sigillata in una bottiglia, e tornò al suo remoto villaggio. Ma presto la Dissoluzione la corrose, e poi l'intero villaggio...\nDopo il risveglio, i suoi ricordi divennero frammentati e caotici. È fermamente convinta di essere una dei cosiddetti \"Popolo degli Abissi\" e instancabilmente estende inviti agli amici, esortandoli a visitare la sua patria sottomarina."
+    Text = "<Title:Introduzione>\nUna bambina di un villaggio di pescatori sulla costa, i cui genitori erano membri dell'equipaggio di pescherecci d'altura, viveva con la nonna, credendo ingenuamente alla favola che la nonna aveva inventato: che la loro famiglia discendeva da Atlantide, e che bastava crescere ubbidiente e farsi tanti amici, perché quegli amici l'avrebbero aiutata a tornare nella sua patria in fondo al mare.\nDopo la morte della nonna, il proprietario di un acquario la assunse come guida turistica allegra e vivace quando venne a raccogliere pesci, permettendole fortunatamente di godere di un'infanzia colorata.\nQuando i pesci contaminati dalla Dissoluzione infettarono l'intero acquario, questo fu costretto a dichiarare bancarotta. Dopo aver perso il lavoro, portò con sé la sua medusa preferita, sigillata in una bottiglia, e tornò al suo remoto villaggio. Ma presto la Dissoluzione la corrose, e poi l'intero villaggio...\nDopo il risveglio, i suoi ricordi divennero frammentati e caotici. È fermamente convinta di essere una dei cosiddetti \"Popolo degli Abissi\" e instancabilmente estende inviti agli amici, esortandoli a visitare la sua patria sottomarina."
   },
   CollectionHall_59454_LockTip = {
     Text = "Completa Immersione Psichica: \"Eadem Omnia\""
   },
   CollectionHall_59454_Title = {Text = "Aurita"},
   CollectionHall_59455_Desc = {
-    Text = "Un uomo acclamato come possessore di una \"fortuna assoluta\".\nCon un tale talento, diventare un giocatore d'azzardo era solo naturale.\nEppure era anche un detective piuttosto abile.\nInoltre, era sempre al verde, dato che riusciva a sperperare le sue vincite alla velocità più fulminea possibile.\nParadossale, complesso. Questa è la nostra valutazione completa dell'uomo.\nLa dea del Destino lo favoriva, il misterioso \"N\" lo favoriva, e persino il taverniere più avaro era disposto a fargli uno sconto.\nTutti lo favorivano, eppure lui non si fermava mai — anzi, si lanciava in un nuovo giro di giochi avventurosi.\nLui favoriva solo l'ignoto."
+    Text = "<Title:Introduzione>\nUn uomo acclamato come possessore di una \"fortuna assoluta\".\nCon un tale talento, diventare un giocatore d'azzardo era solo naturale.\nEppure era anche un detective piuttosto abile.\nInoltre, era sempre al verde, dato che riusciva a sperperare le sue vincite alla velocità più fulminea possibile.\nParadossale, complesso. Questa è la nostra valutazione completa dell'uomo.\nLa dea del Destino lo favoriva, il misterioso \"N\" lo favoriva, e persino il taverniere più avaro era disposto a fargli uno sconto.\nTutti lo favorivano, eppure lui non si fermava mai — anzi, si lanciava in un nuovo giro di giochi avventurosi.\nLui favoriva solo l'ignoto."
   },
   CollectionHall_59455_LockTip = {
     Text = "Completa Registro Operazioni Speciali: \"Buona Caccia!\""
   },
   CollectionHall_59455_Title = {Text = "Ryker"},
   CollectionHall_59456_Desc = {
-    Text = "Nata in una famiglia nobile in declino, aveva ricevuto amore e cure in abbondanza dai suoi genitori, nonostante soffrisse di grave asma fin dalla nascita.\nConfinata in casa a causa della malattia e frequentemente tormentata da pensieri suicidi, i suoi genitori la portarono in un raro lungo viaggio per sollevarle il morale, ma inaspettatamente contrasse la Dissoluzione.\nAl ritorno a casa, i suoi genitori, colmi di sensi di colpa, la mandarono in un sanatorio mentre loro solcavano i mari per guadagnare denaro per le cure mediche e cercavano un rimedio in tutto il mondo.\nCon l'avanzare della Dissoluzione, il suo desiderio di morte si fece più forte, eppure, gravata dal senso di colpa per i problemi che causava ai genitori, continuò a sopportare il suo anelito verso la morte e la liberazione.\nDopo aver ricevuto la notizia che i suoi genitori erano annegati in un naufragio mentre erano in viaggio per farle visita, non avendo più alcun legame con il mondo terreno, lasciò silenziosamente il sanatorio di notte, camminando passo dopo passo verso le profondità del mare.\nNell'istante in cui l'acqua marina le coprì il capo, il fluido nero che gocciolava dal D-marchio triangolare si disperse, e il suo corpo a lungo sofferente provò un sollievo indescrivibile — quella fu la prima volta, e l'unica, in cui riuscì a respirare liberamente."
+    Text = "<Title:Introduzione>\nNata in una famiglia nobile in declino, aveva ricevuto amore e cure in abbondanza dai suoi genitori, nonostante soffrisse di grave asma fin dalla nascita.\nConfinata in casa a causa della malattia e frequentemente tormentata da pensieri suicidi, i suoi genitori la portarono in un raro lungo viaggio per sollevarle il morale, ma inaspettatamente contrasse la Dissoluzione.\nAl ritorno a casa, i suoi genitori, colmi di sensi di colpa, la mandarono in un sanatorio mentre loro solcavano i mari per guadagnare denaro per le cure mediche e cercavano un rimedio in tutto il mondo.\nCon l'avanzare della Dissoluzione, il suo desiderio di morte si fece più forte, eppure, gravata dal senso di colpa per i problemi che causava ai genitori, continuò a sopportare il suo anelito verso la morte e la liberazione.\nDopo aver ricevuto la notizia che i suoi genitori erano annegati in un naufragio mentre erano in viaggio per farle visita, non avendo più alcun legame con il mondo terreno, lasciò silenziosamente il sanatorio di notte, camminando passo dopo passo verso le profondità del mare.\nNell'istante in cui l'acqua marina le coprì il capo, il fluido nero che gocciolava dal D-marchio triangolare si disperse, e il suo corpo a lungo sofferente provò un sollievo indescrivibile — quella fu la prima volta, e l'unica, in cui riuscì a respirare liberamente."
   },
   CollectionHall_59456_LockTip = {
     Text = "Risveglia \"Nymphaea\""
@@ -5924,7 +6286,7 @@ Persino il Papa si vergognerebbe del suo modesto seguito al cospetto di tale pro
     Text = "08 Ultima Sinfonia"
   },
   CollectionHall_62184_Desc = {
-    Text = "Direttore d'orchestra e musicista di fama mondiale, la cui giovane età contrasta con il suo successo internazionale.\nSebbene il pubblico non sappia nulla delle origini di Hameln, il Comitato ha notato che le sedi dei suoi concerti coincidevano in modo sospetto con le attività della Chiesa dei Portatori di Luce.\nDurante le indagini, la Chiesa ha attaccato Mythag, con Hameln a dirigere l'invasione.\nIl suo vero palcoscenico non è mai stata la sala da concerto."
+    Text = "<Title:Introduzione>\nDirettore d'orchestra e musicista di fama mondiale, la cui giovane età contrasta con il suo successo internazionale.\nSebbene il pubblico non sappia nulla delle origini di Hameln, il Comitato ha notato che le sedi dei suoi concerti coincidevano in modo sospetto con le attività della Chiesa dei Portatori di Luce.\nDurante le indagini, la Chiesa ha attaccato Mythag, con Hameln a dirigere l'invasione.\nIl suo vero palcoscenico non è mai stata la sala da concerto."
   },
   CollectionHall_62184_LockTip = {
     Text = "Si sblocca dopo aver completato il Capitolo 8 della Storia principale \"Ultima Sinfonia\""
@@ -5934,7 +6296,7 @@ Persino il Papa si vergognerebbe del suo modesto seguito al cospetto di tale pro
     Text = "Il Ritornante di Elworth"
   },
   CollectionHall_65509_Desc = {
-    Text = "Una ragazzina di strada di Londinium Est, nonché sorella minore di \"24\".\nPossiede tre abilità uniche: rubare, litigare e fuggire al primo segno di guai.\nNessuno riesce mai ad avere la meglio su di lei.\nAh, giusto. Ha anche un topolino di nome \"Brown\" che le sta sempre accanto.\nBrown è maturo e posato, un complemento perfetto alla personalità di Jenkin.\nPertanto, anche se nel Distretto Est di Londinium si registrano tragici casi di persone affamate che cucinano i topi, Jenkin non ha mai preso in considerazione una simile idea."
+    Text = "<Title:Introduzione>\nUna ragazzina di strada di Londinium Est, nonché sorella minore di \"24\".\nPossiede tre abilità uniche: rubare, litigare e fuggire al primo segno di guai.\nNessuno riesce mai ad avere la meglio su di lei.\nAh, giusto. Ha anche un topolino di nome \"Brown\" che le sta sempre accanto.\nBrown è maturo e posato, un complemento perfetto alla personalità di Jenkin.\nPertanto, anche se nel Distretto Est di Londinium si registrano tragici casi di persone affamate che cucinano i topi, Jenkin non ha mai preso in considerazione una simile idea."
   },
   CollectionHall_65509_LockTip = {
     Text = "Completa il Capitolo 2: \"Eredità di Cera\""
@@ -6037,7 +6399,7 @@ Persino il Papa si vergognerebbe del suo modesto seguito al cospetto di tale pro
     Text = "Prima che la primavera appassisca: Giardino dei Ricordi"
   },
   CollectionHall_70839_Desc = {
-    Text = "Adulazione, meschinità, ipocrisia. La direttrice dell'Ospizio di Lilian era come un'attrice maldestra, che recitava il ruolo di un'umile mendicante nell'arena sociale di Londinium.\nCorreva instancabilmente, usando goffa adulazione per elemosinare briciole di denaro dalle celebrità, lottando per mantenere in funzione l'Ospizio. Ingoiava insulti e scherni da sola, cullando i Bambini dell'Ospizio fino a farli addormentare con dolci canzoni.\nLondinium li aveva abbandonati, ma l'Ospizio di Lilyan no. Sarah era pronta, determinata a fare tutto ciò che era in suo potere per proteggere quei bambini e aiutarli a sopravvivere alla nebbia e ai venti gelidi di Londinium.\nMa il suo umile sogno fallì. Lei e i Bambini perirono nella cospirazione degli Scultori. Per Gli scultori, lei e i Bambini che tanto amava non erano che granelli di sabbia sotto il loro grande edificio—privi di valore, privi di bellezza. Le loro vite non significavano nulla; le loro morti non meritavano menzione.\nSi consumò completamente. La fiamma si spense rapidamente, lasciando solo il vento gelido di Londinium, amaro e freddo come sempre."
+    Text = "<Title:Introduzione>\nAdulazione, meschinità, ipocrisia. La direttrice dell'Ospizio di Lilian era come un'attrice maldestra, che recitava il ruolo di un'umile mendicante nell'arena sociale di Londinium.\nCorreva instancabilmente, usando goffa adulazione per elemosinare briciole di denaro dalle celebrità, lottando per mantenere in funzione l'Ospizio. Ingoiava insulti e scherni da sola, cullando i Bambini dell'Ospizio fino a farli addormentare con dolci canzoni.\nLondinium li aveva abbandonati, ma l'Ospizio di Lilyan no. Sarah era pronta, determinata a fare tutto ciò che era in suo potere per proteggere quei bambini e aiutarli a sopravvivere alla nebbia e ai venti gelidi di Londinium.\nMa il suo umile sogno fallì. Lei e i Bambini perirono nella cospirazione degli Scultori. Per Gli scultori, lei e i Bambini che tanto amava non erano che granelli di sabbia sotto il loro grande edificio—privi di valore, privi di bellezza. Le loro vite non significavano nulla; le loro morti non meritavano menzione.\nSi consumò completamente. La fiamma si spense rapidamente, lasciando solo il vento gelido di Londinium, amaro e freddo come sempre."
   },
   CollectionHall_70839_LockTip = {
     Text = "Completa il Capitolo 1"
@@ -6154,7 +6516,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Denso liquido nero, una marea del tempo stesso, corrode realtà e percezione. Dove scorre la sua storia, memoria ed esistenza si tramutano in vuoto."
   },
   CollectionHall_71017_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71017_Title = {
     Text = "Dominio dell'Invasione della Marea Nera"
@@ -6163,7 +6525,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Verità occulte, disperse come stelle dimenticate, chiamano gli studenti del Mythag, esortandoli a esplorare un passo alla volta."
   },
   CollectionHall_71018_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71018_Title = {
     Text = "Odissea dei desolati"
@@ -6172,14 +6534,14 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Dove anime valorose si incontrano su sentieri angusti, i coraggiosi prevalgono."
   },
   CollectionHall_71019_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71019_Title = {Text = "Confronto"},
   CollectionHall_71020_Desc = {
     Text = "In qualità di Custode di Mythag, privilegio che si presenta una volta ogni secolo, la vostra missione non è impartire un'educazione prescolastica ai fanciulli del Distretto Est per le strade."
   },
   CollectionHall_71020_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71020_Title = {
     Text = "Conflitto nelle strade"
@@ -6188,7 +6550,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Intrappolati nella fitta nebbia non vi sono soltanto gli Investigatori del Mythag."
   },
   CollectionHall_71021_LockTip = {
-    Text = "Completa Livello 1-15"
+    Text = "Completa Stadio 1-15"
   },
   CollectionHall_71021_Title = {
     Text = "Un velo di notte e Nebbia"
@@ -6197,14 +6559,14 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Intrappolati nel conflitto, intrappolati nella follia. Lasciate che l'anima inquieta riversi il suo fervente lamento."
   },
   CollectionHall_71022_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71022_Title = {Text = "Escalation"},
   CollectionHall_71023_Desc = {
     Text = "Avvicinati, avvicinati, avvicinati."
   },
   CollectionHall_71023_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71023_Title = {
     Text = "Incontenibile"
@@ -6213,7 +6575,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Questo è sfogo, liberazione, un feroce grido di battaglia, una bestia di follia intrappolata nel caos."
   },
   CollectionHall_71024_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71024_Title = {
     Text = "La Follia colpisce"
@@ -6222,7 +6584,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Resisti ancora un solo minuto nelle avversità; il secondo successivo sarà il tuo trionfo."
   },
   CollectionHall_71025_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71025_Title = {
     Text = "Volontà d'acciaio"
@@ -6231,7 +6593,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "La nebbia di Londinium è densa e greve, persiste tutto l'anno."
   },
   CollectionHall_71026_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71026_Title = {
     Text = "Notte di Nebbia"
@@ -6246,7 +6608,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Il Museo delle Cere ha tre regole: primo, non toccare le sculture di cera; secondo, non rimuovere i loro rivestimenti; terzo, non far gocciolare sangue nel Museo delle Cere. Qualunque cosa facciate, vi prego, non violatele mai, per nessuna ragione."
   },
   CollectionHall_71028_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71028_Title = {
     Text = "Casa delle effigi di cera"
@@ -6255,7 +6617,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Nella notte onirica, un'esistenza dei tempi antichi si desta. Il suo respiro trabocca, e anche una lieve esalazione è sufficiente a scuotere la terra."
   },
   CollectionHall_71029_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71029_Title = {
     Text = "Illusioni eterne"
@@ -6264,7 +6626,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Quando ciò che ci circonda si fa gradualmente cupo e la ragione svanisce in silenzio insieme alla luce, la candela della speranza tremola e si affievolisce. Vago solo, nella confusione."
   },
   CollectionHall_71030_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71030_Title = {
     Text = "Avvolto nell'Ombra"
@@ -6273,7 +6635,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Nelle ombre si cela qualcosa, il suo occhio spettrale e verde lampeggia."
   },
   CollectionHall_71031_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71031_Title = {
     Text = "L'Oscurità colpisce"
@@ -6282,7 +6644,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Resta calmo, resta vigile, resta riflessivo."
   },
   CollectionHall_71032_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71032_Title = {
     Text = "Calma contemplazione"
@@ -6291,7 +6653,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "L'acciaio è lo Scheletro dell'industria, e il vapore è il respiro della tecnologia. L'inesauribile vapore arde nei polmoni dell'era."
   },
   CollectionHall_71033_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71033_Title = {
     Text = "Motore a vapore"
@@ -6300,7 +6662,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "In una notte che avrebbe dovuto essere silente, odi il rombo dell'acciaio."
   },
   CollectionHall_71034_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71034_Title = {
     Text = "Acciaio inquieto"
@@ -6309,7 +6671,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Il fiume stellato scorre, la vasta notte è sconfinata. Gli Echi del grande mare, le correnti fantasma si sollevano."
   },
   CollectionHall_71035_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71035_Title = {
     Text = "Mare Stellarum"
@@ -6318,7 +6680,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "La Stella della Morte ora risplende sopra il tuo capo."
   },
   CollectionHall_71036_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71036_Title = {
     Text = "Rovina imminente"
@@ -6327,7 +6689,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Prima di mettersi in cammino, gli studenti avevano sepolto un futuro lontano nella Tomba delle Chiavi. Con ferma determinazione, affrontarono le maree crescenti della morte."
   },
   CollectionHall_71037_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71037_Title = {
     Text = "Devozione Risoluta"
@@ -6336,7 +6698,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Le bambole si tengono per mano. Danzano insieme e sono buone amiche."
   },
   CollectionHall_71038_LockTip = {
-    Text = "Completa Livello 1-15"
+    Text = "Completa Stadio 1-15"
   },
   CollectionHall_71038_Title = {
     Text = "Danza della marionetta"
@@ -6345,7 +6707,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Ama spalancare il lucernario della torre dell'orologio e contemplare la luna dolce e luminosa insieme ai suoi compagni."
   },
   CollectionHall_71039_LockTip = {
-    Text = "Completa Livello 1-15"
+    Text = "Completa Stadio 1-15"
   },
   CollectionHall_71039_Title = {
     Text = "Luna velata"
@@ -6354,7 +6716,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Il soriano del vecchio Charlie, grasso e caro..."
   },
   CollectionHall_71040_LockTip = {
-    Text = "Completa Livello 1-15"
+    Text = "Completa Stadio 1-15"
   },
   CollectionHall_71040_Title = {
     Text = "Il vecchio Charlie e il suo soriano"
@@ -6363,7 +6725,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Puoi fuggire dal tavolo operatorio, fuggire dall'Ospizio dei Poveri? Fuggire dalla fitta nebbia, e fuggire dall'East End miserabile? I fanciulli sono senza via di fuga."
   },
   CollectionHall_71041_LockTip = {
-    Text = "Completa Livello Difficile 1-8"
+    Text = "Completa Stadio Difficile 1-8"
   },
   CollectionHall_71041_Title = {
     Text = "Corsa, Corsa, Corsa"
@@ -6372,7 +6734,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "La nebbia si fa più fitta. Ah, la nebbia soffocante."
   },
   CollectionHall_71042_LockTip = {
-    Text = "Completa Livello 1-15"
+    Text = "Completa Stadio 1-15"
   },
   CollectionHall_71042_Title = {
     Text = "Una fitta Nebbia"
@@ -6381,7 +6743,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Da allora, i suoi occhi hanno potuto solo contemplare il cielo, e i suoi pensieri sono stati condivisi soltanto con la luna."
   },
   CollectionHall_71043_LockTip = {
-    Text = "Completa Livello 1-15"
+    Text = "Completa Stadio 1-15"
   },
   CollectionHall_71043_Title = {
     Text = "Cosa le passa per la mente"
@@ -6390,7 +6752,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Mezzanotte all'ospizio, tra la fitta nebbia improvvisa, gli osservatori aprono i loro occhi cremisi."
   },
   CollectionHall_71044_LockTip = {
-    Text = "Completa Livello 1-15"
+    Text = "Completa Stadio 1-15"
   },
   CollectionHall_71044_Title = {
     Text = "Istante di Nebbia"
@@ -6399,7 +6761,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Una farfalla dorata è disegnata sulla carta, con i bordi stropicciati accuratamente spianati. Porta persino un lieve sentore di dolcezza zuccherina."
   },
   CollectionHall_71045_LockTip = {
-    Text = "Completa Livello Difficile 1-8"
+    Text = "Completa Stadio Difficile 1-8"
   },
   CollectionHall_71045_Title = {
     Text = "Carta da regalo"
@@ -6408,7 +6770,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Lo strano uccello rigonfio dispiega le ali sulla sommità della torre dell'orologio, prima di precipitare a terra nel suo tentativo di raggiungere il sole irraggiungibile."
   },
   CollectionHall_71046_LockTip = {
-    Text = "Completa Livello Difficile 1-8"
+    Text = "Completa Stadio Difficile 1-8"
   },
   CollectionHall_71046_Title = {
     Text = "Prenderò il volo"
@@ -6417,7 +6779,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Danzano selvaggiamente, cantano a gran voce, bramano carne e Sangue, e sono già risorti."
   },
   CollectionHall_71047_LockTip = {
-    Text = "Completa Livello Difficile 2-11"
+    Text = "Completa Stadio Difficile 2-11"
   },
   CollectionHall_71047_Title = {
     Text = "Fusione distorta"
@@ -6426,7 +6788,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Una grande determinazione racchiusa in un piccolo corpo. Corri avanti, portando con te la sua libertà e la sua speranza."
   },
   CollectionHall_71048_LockTip = {
-    Text = "Completa Livello Difficile 2-11"
+    Text = "Completa Stadio Difficile 2-11"
   },
   CollectionHall_71048_Title = {
     Text = "Coraggio di un Topo"
@@ -6435,7 +6797,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Hanno una pelle delicata, occhi vivaci e sorrisi raggianti. Benvenuto, benvenuto, nuovi amici."
   },
   CollectionHall_71049_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71049_Title = {
     Text = "Notte al Museo delle Cere"
@@ -6444,7 +6806,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "L'occasionale Dislocazione delle Sculture di Cera è un fenomeno normale nel museo. Se sentite dei Passi, voltatevi prontamente; se avvertite qualcuno che vi preme contro la schiena, non voltatevi affatto."
   },
   CollectionHall_71050_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71050_Title = {
     Text = "Volti ghiacciati"
@@ -6453,7 +6815,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "La luce delle candele tremola, le fruste schioccano. Benvenuto alla festa di Pandia. Seguite il ritmo del gioco e abbracciate le dolci ricompense."
   },
   CollectionHall_71051_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71051_Title = {
     Text = "Un dolce piccolo gioco"
@@ -6462,7 +6824,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Non muoverti! Lascia che ti disegni il sorriso più bello."
   },
   CollectionHall_71052_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71052_Title = {
     Text = "La Scultrice"
@@ -6471,7 +6833,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "La cabina è vuota, ti attende."
   },
   CollectionHall_71053_LockTip = {
-    Text = "Completa Livello Difficile 2-11"
+    Text = "Completa Stadio Difficile 2-11"
   },
   CollectionHall_71053_Title = {
     Text = "Quiete di cera"
@@ -6480,7 +6842,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Furono un tempo servitori, popolani e persino nobili. In passato erano estranei, ma ora camminano mano nella mano, recitando insieme la gioiosa commedia."
   },
   CollectionHall_71054_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71054_Title = {
     Text = "Scenario di gioco"
@@ -6489,7 +6851,7 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Dalla Scultura di Cera strisciarono fuori una bella dama, una dama impaurita, una dama timida e una dama folle. Non fraintendetemi: sono tutte la stessa dama."
   },
   CollectionHall_71055_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71055_Title = {
     Text = "Signorina 24"
@@ -6498,14 +6860,14 @@ In questo istante, l'erede incide una Tavoletta di pietra, e il cercatore pronun
     Text = "Quel singolo passo è un abisso insormontabile che non potrà mai varcare."
   },
   CollectionHall_71056_LockTip = {
-    Text = "Completa l'Immersione Psichica \"A un passo\""
+    Text = "Azzera L'errante \"A un Passo\""
   },
   CollectionHall_71056_Title = {Text = "A un passo"},
   CollectionHall_71057_Desc = {
     Text = "Le sue incursioni sono rapide come un fuoco selvaggio, e le sue lame sono innegabilmente affilate."
   },
   CollectionHall_71057_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71057_Title = {
     Text = "Avanzata fulminea"
@@ -6606,7 +6968,7 @@ Questo magnifico oro e rosso colma la pupilla.]]
     Text = "Disposti nel flusso dei comandi, si conquista la vittoria nelle decisioni fugaci della Battaglia."
   },
   CollectionHall_71068_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71068_Title = {
     Text = "Ultima resistenza"
@@ -6615,7 +6977,7 @@ Questo magnifico oro e rosso colma la pupilla.]]
     Text = "Correnti magnetiche dall'esterno interferiscono con i pensieri della fase corrente."
   },
   CollectionHall_71069_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71069_Title = {
     Text = "Realtà in Trappola"
@@ -6624,7 +6986,7 @@ Questo magnifico oro e rosso colma la pupilla.]]
     Text = "Le scorte sono abbondanti, e attendiamo con piacere le vostre scelte."
   },
   CollectionHall_71070_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71070_Title = {
     Text = "Attimo di tregua"
@@ -6633,7 +6995,7 @@ Questo magnifico oro e rosso colma la pupilla.]]
     Text = "L'abisso senza fondo spalanca le sue fauci, inghiottendo la sanità mentale del cercatore in un batter d'occhio."
   },
   CollectionHall_71071_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71071_Title = {
     Text = "I Terrori più profondi"
@@ -6642,7 +7004,7 @@ Questo magnifico oro e rosso colma la pupilla.]]
     Text = "Questo è un mondo privo di luce, costruito di linee verticali, dove tenaci esploratori usano strumenti di precisione per fendere le acque di pece, scrutando le Ombre Oltre la Porta."
   },
   CollectionHall_71072_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71072_Title = {
     Text = "Le Ombre più oscure"
@@ -6651,7 +7013,7 @@ Questo magnifico oro e rosso colma la pupilla.]]
     Text = "L'Antico Sogno tremò, rabbrividì e crollò a causa dell'intento bellicoso dei visitatori."
   },
   CollectionHall_71073_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71073_Title = {
     Text = "Disintegrazione"
@@ -6660,7 +7022,7 @@ Questo magnifico oro e rosso colma la pupilla.]]
     Text = "I sogni sono i vascelli della realtà, e il Suo Lungo Sogno è il Passaggio attraverso cui Mythag intravede i Segreti del mondo.\nImmergiti nel Fantasma costruito dal Rito ed esplora i misteri del Sogno Profondo."
   },
   CollectionHall_71074_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71074_Title = {
     Text = "Nel profondo di un Sogno"
@@ -6669,7 +7031,7 @@ Questo magnifico oro e rosso colma la pupilla.]]
     Text = "Il riflettore dell'Investigatore di Mythag non riesce a Penetrare la polvere delle rovine della Dissoluzione, ma il cammino di esplorazione e raccolta non cesserà.\nQuesta è l'ultima speranza dell'Umanità dall'Avvento della Dissoluzione."
   },
   CollectionHall_71075_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71075_Title = {
     Text = "Ceneri e polvere"
@@ -6678,7 +7040,7 @@ Questo magnifico oro e rosso colma la pupilla.]]
     Text = "Le piccole lotte dell'Umanità scorrono tra micrometri di precisione e lampade ad alcool che ardono senza sosta."
   },
   CollectionHall_71076_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71076_Title = {
     Text = "Il Sentiero del Cercatore"
@@ -6696,7 +7058,7 @@ Questo magnifico oro e rosso colma la pupilla.]]
     Text = "Nella stella appena desta dell'alba incerta, celebra la vittoria conquistata a caro prezzo."
   },
   CollectionHall_71078_LockTip = {
-    Text = "Completa Livello 2-16"
+    Text = "Completa Stadio 2-16"
   },
   CollectionHall_71078_Title = {
     Text = "Una stella nascente"
@@ -6786,7 +7148,7 @@ La bella storia continua da qui.]]
     Text = "L'inizio di un sogno avviene sempre nello stesso luogo."
   },
   CollectionHall_71088_LockTip = {
-    Text = "Completa l'Immersione Psichica \"A un passo\""
+    Text = "Azzera L'errante \"A un Passo\""
   },
   CollectionHall_71088_Title = {
     Text = "Ciclo di Sogno"
@@ -6795,7 +7157,7 @@ La bella storia continua da qui.]]
     Text = "Quanti cicli sono passati? Ha perso il conto molto tempo fa. Ebbene, diciamo che questa è la millesima volta."
   },
   CollectionHall_71089_LockTip = {
-    Text = "Completa l'Immersione Psichica \"A un passo\""
+    Text = "Azzera L'errante \"A un Passo\""
   },
   CollectionHall_71089_Title = {
     Text = "Il Millesimo Addio"
@@ -6804,7 +7166,7 @@ La bella storia continua da qui.]]
     Text = "La luce del sole si riversa, una brezza gentile sussurra. Pacifici e sereni, i pomeriggi di Mythag trascorrono giorno dopo giorno."
   },
   CollectionHall_71090_LockTip = {
-    Text = "Completa l'Immersione Psichica \"A un passo\""
+    Text = "Azzera L'errante \"A un Passo\""
   },
   CollectionHall_71090_Title = {
     Text = "Un Campus Sereno"
@@ -6813,7 +7175,7 @@ La bella storia continua da qui.]]
     Text = "Questo è il suo porto, ma non può essere la sua casa. Per salvare quel mondo, finirà per addentrarsi nel proprio abisso."
   },
   CollectionHall_71091_LockTip = {
-    Text = "Completa l'Immersione Psichica \"A un passo\" a difficoltà ardua"
+    Text = "Azzera L'errante \"A un Passo\": Difficile"
   },
   CollectionHall_71091_Title = {
     Text = "Ancora una Volta nell'Abisso"
@@ -6822,7 +7184,7 @@ La bella storia continua da qui.]]
     Text = "Non è mai stata brava a esprimere questi sentimenti."
   },
   CollectionHall_71092_LockTip = {
-    Text = "Completa l'Immersione Psichica \"A un passo\""
+    Text = "Azzera L'errante \"A un Passo\""
   },
   CollectionHall_71092_Title = {
     Text = "Le Acque Calme Scorrono Profonde"
@@ -6831,7 +7193,7 @@ La bella storia continua da qui.]]
     Text = "Se le lancette dell'orologio non potessero mai sovrapporsi, potrei restare per sempre?"
   },
   CollectionHall_71093_LockTip = {
-    Text = "Completa l'Immersione Psichica \"A un passo\" a difficoltà ardua"
+    Text = "Azzera L'errante \"A un Passo\": Difficile"
   },
   CollectionHall_71093_Title = {
     Text = "Capolinea Irraggiunto"
@@ -6873,9 +7235,7 @@ La bella storia continua da qui.]]
   CollectionHall_78803_LockTip = {
     Text = "Completa l'Evento: \"Inversione di Fase: Il Mio Turno\""
   },
-  CollectionHall_78803_Title = {
-    Text = "Il Mio Turno"
-  },
+  CollectionHall_78803_Title = {Text = "My Turn!"},
   CollectionHall_80175_LockTip = {
     Text = "Completamento Evento: \"Sepolto nella Memoria: Terapia della paura\""
   },
@@ -6925,7 +7285,7 @@ La bella storia continua da qui.]]
     Text = "Ci leviamo il cappello per i nostri amici più cari: i caduti, i valorosi, i grandi e i piccoli. A loro offriamo il nostro più profondo cordoglio e il nostro più alto rispetto."
   },
   CollectionHall_89341_LockTip = {
-    Text = "Completa Capitolo Astrale 2-18"
+    Text = "Completa Regno Astrale 2-18"
   },
   CollectionHall_89341_Title = {
     Text = "Lutto silenzioso"
@@ -6934,7 +7294,7 @@ La bella storia continua da qui.]]
     Text = "Pazienza, cautela, non lasciate che le luci abbaglianti vi accechino."
   },
   CollectionHall_89342_LockTip = {
-    Text = "Completa Livello 5-15"
+    Text = "Completa Stadio 5-15"
   },
   CollectionHall_89342_Title = {
     Text = "Velo di luce sinistra"
@@ -6954,7 +7314,7 @@ Il cavaliere giunge come evocato, accorrendo al fianco del suo signore.]]
     Text = "Il disco graffia la sua gola vischiosa, strappandole grida riluttanti."
   },
   CollectionHall_89344_LockTip = {
-    Text = "Completa Capitolo Astrale 1-14"
+    Text = "Completa Regno Astrale 1-14"
   },
   CollectionHall_89344_Title = {
     Text = "Lamento inciso"
@@ -6972,7 +7332,7 @@ Il cavaliere giunge come evocato, accorrendo al fianco del suo signore.]]
     Text = "Le catene che imprigionavano i mostri sono state infrante, e il cacciatore che non può essere ucciso né sfuggito è giunto."
   },
   CollectionHall_89346_LockTip = {
-    Text = "Completa Livello 4-16"
+    Text = "Completa Stadio 4-16"
   },
   CollectionHall_89346_Title = {
     Text = "Squarcio dimensionale"
@@ -6991,7 +7351,7 @@ Potente! Resiliente! Sotto la protezione del Divino Sovrano, Lemuria!
 Grande! Grande! L'eterna nazione, Lemuria!]]
   },
   CollectionHall_89348_LockTip = {
-    Text = "Completa Livello Difficile 5-10"
+    Text = "Completa Stadio Difficile 5-10"
   },
   CollectionHall_89348_Title = {
     Text = "Il Regno Eterno"
@@ -7000,7 +7360,7 @@ Grande! Grande! L'eterna nazione, Lemuria!]]
     Text = "Abbandono e Tradimento sono comuni tra i potenti; non esponete loro la schiena, per non diventare l'ultima luce e l'ultimo calore."
   },
   CollectionHall_89349_LockTip = {
-    Text = "Completa Livello Difficile 3-10"
+    Text = "Completa Stadio Difficile 3-10"
   },
   CollectionHall_89349_Title = {
     Text = "Gli abbandonati"
@@ -7009,7 +7369,7 @@ Grande! Grande! L'eterna nazione, Lemuria!]]
     Text = "La sua anima è dietro di te, e tu solo sei l'unico muro in questo istante, mentre l'impotenza del destino ti stringe in una morsa; non puoi cambiare quel finale.\nIl finale in cui lei viene sommersa dalla Marea nera."
   },
   CollectionHall_89350_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Nucleo Distorto\""
+    Text = "Azzera L'errante \"Nucleo Distorto\""
   },
   CollectionHall_89350_Title = {
     Text = "Salvataggio Solitario"
@@ -7018,7 +7378,7 @@ Grande! Grande! L'eterna nazione, Lemuria!]]
     Text = "Un sussurro si avvolge al tuo orecchio, mormorando in un silenzio senza fine.\nTi sforzi di cogliere le parole — ma quando lo stesso suono inizia a riecheggiare dall'interno del tuo cranio, comprendi: sono le ali di un milione di insetti che battono in perfetta, intima armonia: Fzzzt — fzzzt — torna a casa, torna a casa."
   },
   CollectionHall_89351_LockTip = {
-    Text = "Completa Capitolo Astrale 2-18"
+    Text = "Completa Regno Astrale 2-18"
   },
   CollectionHall_89351_Title = {
     Text = "Sussurro di un milione di ali"
@@ -7027,7 +7387,7 @@ Grande! Grande! L'eterna nazione, Lemuria!]]
     Text = "Nei momenti cruciali della vita, sembra sempre che vi sia una pioggerellina sottile ad accompagnarli.\nDì addio a quelle memorie tra la pioggia fine, seppellendo il vino amaro nel profondo del cuore, stringi la Chiave d'Argento nella mano e intraprendi un nuovo viaggio.\nChe la Chiave d'Argento ci Guidi."
   },
   CollectionHall_89352_LockTip = {
-    Text = "Completa Capitolo Astrale Difficile 1-10"
+    Text = "Completa Regno Astrale Difficile 1-10"
   },
   CollectionHall_89352_Title = {
     Text = "Addio del Maestrale"
@@ -7036,7 +7396,7 @@ Grande! Grande! L'eterna nazione, Lemuria!]]
     Text = "Il caldo sole primaverile, il palazzo da sogno, gli abiti volteggianti, il ballo colmo di risate e la bella e gentile principessa.\nQuesto è tutto ciò che i cavalieri desiderano proteggere."
   },
   CollectionHall_89353_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Il Desiderio del Cavaliere\""
+    Text = "Azzera L'errante \"Il Desiderio di un Cavaliere\""
   },
   CollectionHall_89353_Title = {
     Text = "Festino di Primavera a Corte"
@@ -7045,7 +7405,7 @@ Grande! Grande! L'eterna nazione, Lemuria!]]
     Text = "Sangue, massacri, mutamenti... sepolti sotto l'infinita sabbia gialla giacciono una storia crudele e comune nel fiume del tempo."
   },
   CollectionHall_89354_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Discendente Pallido\" a difficoltà ardua"
+    Text = "Azzera L'errante \"Discendente Pallido\": Difficile"
   },
   CollectionHall_89354_Title = {
     Text = "Sotto le Sabbie"
@@ -7054,14 +7414,14 @@ Grande! Grande! L'eterna nazione, Lemuria!]]
     Text = "Quando non sai come rispondere, fai semplicemente la carina, ah hey~"
   },
   CollectionHall_89355_LockTip = {
-    Text = "Completa Livello 3-14"
+    Text = "Completa Stadio 3-14"
   },
   CollectionHall_89355_Title = {Text = "Ehe!"},
   CollectionHall_89356_Desc = {
     Text = "La ritirata strategica può essere vergognosa, ma è utile."
   },
   CollectionHall_89356_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Discendente Pallido\""
+    Text = "Azzera L'errante \"Discendente Pallido\""
   },
   CollectionHall_89356_Title = {
     Text = "Fuga dal Labirinto"
@@ -7070,7 +7430,7 @@ Grande! Grande! L'eterna nazione, Lemuria!]]
     Text = "Il candido fiore che sboccia nell'Abisso si erge saldo davanti a tutti.\n\"Nonostante tutto, lei è ancora la mia unica madre.\"\n\"Ridatemi mia madre!\""
   },
   CollectionHall_89357_LockTip = {
-    Text = "Completa Livello Difficile 4-12"
+    Text = "Completa Stadio Difficile 4-12"
   },
   CollectionHall_89357_Title = {
     Text = "Fioritura Amara"
@@ -7079,7 +7439,7 @@ Grande! Grande! L'eterna nazione, Lemuria!]]
     Text = "Prima di diventare una fredda macchina vivente, possedeva un'anima vibrante."
   },
   CollectionHall_89358_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Nucleo Distorto\""
+    Text = "Azzera L'errante \"Nucleo Distorto\""
   },
   CollectionHall_89358_Title = {
     Text = "Cuore a Orologio"
@@ -7088,7 +7448,7 @@ Grande! Grande! L'eterna nazione, Lemuria!]]
     Text = "La ragazza, vestita di un solo indumento, camminava sulla neve, anelando un caldo Abbraccio."
   },
   CollectionHall_89359_LockTip = {
-    Text = "Completa Livello 3-14"
+    Text = "Completa Stadio 3-14"
   },
   CollectionHall_89359_Title = {
     Text = "La Solitaria Fanciulla di Neve"
@@ -7097,7 +7457,7 @@ Grande! Grande! L'eterna nazione, Lemuria!]]
     Text = "I Residenti sono calorosi ed entusiasti, e si mescolano tra gli Ospiti."
   },
   CollectionHall_89360_LockTip = {
-    Text = "Completa Livello 3-14"
+    Text = "Completa Stadio 3-14"
   },
   CollectionHall_89360_Title = {
     Text = "Residenti \"ospitali\""
@@ -7108,7 +7468,7 @@ Il Cielo ha concesso la venerata Dea per condurci nel Suo regno.
 Sia lodato "Nostro Signore"!]]
   },
   CollectionHall_89361_LockTip = {
-    Text = "Completa Livello 5-15"
+    Text = "Completa Stadio 5-15"
   },
   CollectionHall_89361_Title = {
     Text = "Madre Divina"
@@ -7117,7 +7477,7 @@ Sia lodato "Nostro Signore"!]]
     Text = "I cani leali e coraggiosi elaborano da soli i propri programmi di addestramento, e tutto ciò che serve a lenire ogni pianto e ogni fatica è un tuo sguardo d'incoraggiamento."
   },
   CollectionHall_89362_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Il Desiderio del Cavaliere\""
+    Text = "Azzera L'errante \"Il Desiderio di un Cavaliere\""
   },
   CollectionHall_89362_Title = {
     Text = "Di Cuccioli e Scudieri"
@@ -7126,7 +7486,7 @@ Sia lodato "Nostro Signore"!]]
     Text = "Il giovane cavaliere, la cui statura non raggiungeva la sua lancia, rimase fedele a ogni voto giurato alla sua principessa."
   },
   CollectionHall_89363_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Il Desiderio del Cavaliere\""
+    Text = "Azzera L'errante \"Il Desiderio di un Cavaliere\""
   },
   CollectionHall_89363_Title = {
     Text = "Giuramento Incrollabile"
@@ -7135,7 +7495,7 @@ Sia lodato "Nostro Signore"!]]
     Text = "Una nave in viaggio. Dove li condurrà tutti? La candida Fanciulla Benedetta, appollaiata sull'alto albero maestro, canta.\nIgnora la loro avidità, i loro deliri, le loro lotte e i tradimenti.\nNon canta dell'inversione del destino; canta soltanto del ritorno del vecchio capitano."
   },
   CollectionHall_89364_LockTip = {
-    Text = "Completa Livello 5-15"
+    Text = "Completa Stadio 5-15"
   },
   CollectionHall_89364_Title = {
     Text = "Nave fantasma delle Maree Spezzate"
@@ -7144,7 +7504,7 @@ Sia lodato "Nostro Signore"!]]
     Text = "Aiutatemi... qualcuno... vi prego, salvatemi..."
   },
   CollectionHall_89365_LockTip = {
-    Text = "Completa Livello Difficile 3-10"
+    Text = "Completa Stadio Difficile 3-10"
   },
   CollectionHall_89365_Title = {
     Text = "Un bambino senza Focolare"
@@ -7162,7 +7522,7 @@ Sia lodato "Nostro Signore"!]]
     Text = "Le maree si alzano, gli Stridi echeggiano, dolorose Memorie emergono come un'Ondata, dilaniando lo Spirito della ragazza. Le lacrime nere che scorrono dai Suoi Occhi sono le sue silenziose grida d'aiuto."
   },
   CollectionHall_89367_LockTip = {
-    Text = "Completa Livello Difficile 3-10"
+    Text = "Completa Stadio Difficile 3-10"
   },
   CollectionHall_89367_Title = {
     Text = "Memorie dolorose"
@@ -7171,7 +7531,7 @@ Sia lodato "Nostro Signore"!]]
     Text = "Non importava come scrivesse, poteva lasciare solo neri Frammenti Residui sul diario."
   },
   CollectionHall_89368_LockTip = {
-    Text = "Completa Livello 4-16"
+    Text = "Completa Stadio 4-16"
   },
   CollectionHall_89368_Title = {
     Text = "Neve Inviolata"
@@ -7182,7 +7542,7 @@ Il chiaro di luna si riversa nel cielo notturno, le onde sussurrano eterni sussu
 Te ne stai sul ponte avvolto nella foschia, tessendo oscuri notturni in solitudine.]]
   },
   CollectionHall_89369_LockTip = {
-    Text = "Completa Livello 5-15"
+    Text = "Completa Stadio 5-15"
   },
   CollectionHall_89369_Title = {
     Text = "Navigazione Eterna"
@@ -7193,7 +7553,7 @@ Queste lapidi respirano. Ogni uovo reca un epitaffio.
 Con la speranza negli occhi, entrarono reverenti nelle camere fittamente ammassate.]]
   },
   CollectionHall_89370_LockTip = {
-    Text = "Completa Capitolo Astrale 2-18"
+    Text = "Completa Regno Astrale 2-18"
   },
   CollectionHall_89370_Title = {
     Text = "Lapidi Viscide"
@@ -7202,7 +7562,7 @@ Con la speranza negli occhi, entrarono reverenti nelle camere fittamente ammassa
     Text = "Fragranze eleganti, una miriade di Beni, ma quanti possono permettersi il prezzo fissato da Lady Daffodil?"
   },
   CollectionHall_89371_LockTip = {
-    Text = "Completa Livello 3-14"
+    Text = "Completa Stadio 3-14"
   },
   CollectionHall_89371_Title = {
     Text = "Il Cottage di Daffodil"
@@ -7211,7 +7571,7 @@ Con la speranza negli occhi, entrarono reverenti nelle camere fittamente ammassa
     Text = "Mani calde accarezzano dolcemente la testa della ragazza, placando il suo cuore inquieto."
   },
   CollectionHall_89372_LockTip = {
-    Text = "Completa Livello 3-14"
+    Text = "Completa Stadio 3-14"
   },
   CollectionHall_89372_Title = {
     Text = "Non temere, sono qui"
@@ -7220,7 +7580,7 @@ Con la speranza negli occhi, entrarono reverenti nelle camere fittamente ammassa
     Text = "Il tempo ulula, il tempo ruggisce, il tempo insegue coloro che hanno fallito tre volte. Non tentate di fuggire, poiché l'esito è già predeterminato."
   },
   CollectionHall_89373_LockTip = {
-    Text = "Completa Livello Difficile 4-12"
+    Text = "Completa Stadio Difficile 4-12"
   },
   CollectionHall_89373_Title = {
     Text = "Mostro di Causa ed Effetto"
@@ -7238,7 +7598,7 @@ Con la speranza negli occhi, entrarono reverenti nelle camere fittamente ammassa
     Text = "Quando posizioni e volontà si scontrano, gli esseri umani spesso credono soltanto nei propri principi.\nPer la maggior parte delle persone, ciò in cui credono è l'unica giustizia."
   },
   CollectionHall_89375_LockTip = {
-    Text = "Completa Livello 4-16"
+    Text = "Completa Stadio 4-16"
   },
   CollectionHall_89375_Title = {
     Text = "Giustizia Contrapposta"
@@ -7247,7 +7607,7 @@ Con la speranza negli occhi, entrarono reverenti nelle camere fittamente ammassa
     Text = "L'incontro giunse troppo presto, la verità giunse troppo tardi, l'anima frantumata e lacerata dalla cruda realtà sta lentamente guarendo tra le sue piccole mani.  \nI due che si rincorrevano tra vento e neve infine si abbracciano e piangono nella fessura che trascende il tempo."
   },
   CollectionHall_89376_LockTip = {
-    Text = "Completa Livello 4-16"
+    Text = "Completa Stadio 4-16"
   },
   CollectionHall_89376_Title = {
     Text = "Una Riunione Inattesa"
@@ -7256,7 +7616,7 @@ Con la speranza negli occhi, entrarono reverenti nelle camere fittamente ammassa
     Text = "Una signora deve sempre mantenere l'eleganza! \nNaturalmente, intendo dire che qualsiasi cosa faccia una signora è elegante!"
   },
   CollectionHall_89377_LockTip = {
-    Text = "Completa Livello 5-15"
+    Text = "Completa Stadio 5-15"
   },
   CollectionHall_89377_Title = {
     Text = "Signora dell'Abisso"
@@ -7265,7 +7625,7 @@ Con la speranza negli occhi, entrarono reverenti nelle camere fittamente ammassa
     Text = "Il focolare caldo accoglie ogni Ospite. Ma attenzione, la notte ha cani feroci; non uscite fuori."
   },
   CollectionHall_89378_LockTip = {
-    Text = "Completa Livello 3-14"
+    Text = "Completa Stadio 3-14"
   },
   CollectionHall_89378_Title = {
     Text = "Un paese nella Neve"
@@ -7276,7 +7636,7 @@ Dietro questa porta, capace persino di imprigionare il tempo, si cela l'ultima s
 "Ti amo, Lily."]]
   },
   CollectionHall_89379_LockTip = {
-    Text = "Completa Livello Difficile 4-12"
+    Text = "Completa Stadio Difficile 4-12"
   },
   CollectionHall_89379_Title = {
     Text = "Prigione Eterna"
@@ -7285,7 +7645,7 @@ Dietro questa porta, capace persino di imprigionare il tempo, si cela l'ultima s
     Text = "La Caccia, una fuggitiva, un amore materno pietrificato, e un abbraccio oltre la vita e la morte."
   },
   CollectionHall_89380_LockTip = {
-    Text = "Completa Livello 4-16"
+    Text = "Completa Stadio 4-16"
   },
   CollectionHall_89380_Title = {
     Text = "Manicomio della Mente Infranta"
@@ -7305,7 +7665,7 @@ A quel tempo, la madre sfogliava le pagine, raccontando fiabe alla sua bambina.
 Il calore del pomeriggio fluiva attraverso quello spazio angusto, oltre il tempo.]]
   },
   CollectionHall_89382_LockTip = {
-    Text = "Completa Livello 4-16"
+    Text = "Completa Stadio 4-16"
   },
   CollectionHall_89382_Title = {
     Text = "Fiaba del pomeriggio"
@@ -7314,7 +7674,7 @@ Il calore del pomeriggio fluiva attraverso quello spazio angusto, oltre il tempo
     Text = "Quali menzogne bisogna raccontarsi per credere che la vita arda ancora sotto un letto di braci morenti?\nElla dorme in un bozzolo nero e rosso viscoso, contemplando in sogno costellazioni lontane.\n\"Fa così freddo,\" mormora, \"ma dov'è finito il mio calore?\""
   },
   CollectionHall_89383_LockTip = {
-    Text = "Completa Capitolo Astrale 2-18"
+    Text = "Completa Regno Astrale 2-18"
   },
   CollectionHall_89383_Title = {
     Text = "Congettura cinerea"
@@ -7323,7 +7683,7 @@ Il calore del pomeriggio fluiva attraverso quello spazio angusto, oltre il tempo
     Text = "Canta a gran voce, canta a gran voce!\nLascia che i macchinari fusi risuonino per l'intero universo, lodando la fine chiamata Oscurità Eterna!"
   },
   CollectionHall_89384_LockTip = {
-    Text = "Completa Capitolo Astrale Difficile 1-10"
+    Text = "Completa Regno Astrale Difficile 1-10"
   },
   CollectionHall_89384_Title = {
     Text = "Coda di arsura"
@@ -7332,7 +7692,7 @@ Il calore del pomeriggio fluiva attraverso quello spazio angusto, oltre il tempo
     Text = "Sangue e carne volano, Lame affilate danzano selvaggiamente, i Mostri cantano a gran voce parole incomprensibili. L'unico pensiero rimasto nel cervello in tumulto è: catturarla, a qualunque costo, catturarla."
   },
   CollectionHall_89385_LockTip = {
-    Text = "Completa Livello Difficile 3-10"
+    Text = "Completa Stadio Difficile 3-10"
   },
   CollectionHall_89385_Title = {
     Text = "Follia ossessiva"
@@ -7370,7 +7730,7 @@ Me lo avete promesso, tutti voi me lo avete promesso.
 Se non posso salvare Lemuria, allora andiamo insieme e seppelliamoci con essa!]]
   },
   CollectionHall_89389_LockTip = {
-    Text = "Completa Livello Difficile 5-10"
+    Text = "Completa Stadio Difficile 5-10"
   },
   CollectionHall_89389_Title = {
     Text = "Il Giudice dei Deliri"
@@ -7388,7 +7748,7 @@ Se non posso salvare Lemuria, allora andiamo insieme e seppelliamoci con essa!]]
     Text = "Le note che crollano danzano, e la realtà in frantumi ruggisce.\nNeppure i viticci del sogno raggiungono questo luogo."
   },
   CollectionHall_89391_LockTip = {
-    Text = "Completa Capitolo Astrale 1-14"
+    Text = "Completa Regno Astrale 1-14"
   },
   CollectionHall_89391_Title = {
     Text = "Una Partita in frantumi"
@@ -7397,7 +7757,7 @@ Se non posso salvare Lemuria, allora andiamo insieme e seppelliamoci con essa!]]
     Text = "La signora dell'Abisso è determinata a compiere la sua volontà e a perseguire l'irraggiungibile libertà."
   },
   CollectionHall_89392_LockTip = {
-    Text = "Completa Livello Difficile 5-10"
+    Text = "Completa Stadio Difficile 5-10"
   },
   CollectionHall_89392_Title = {
     Text = "Sfida alla Profezia"
@@ -7406,7 +7766,7 @@ Se non posso salvare Lemuria, allora andiamo insieme e seppelliamoci con essa!]]
     Text = "Ti riporterò indietro, indietro a incontrare il \"padrone\", solo così..."
   },
   CollectionHall_89393_LockTip = {
-    Text = "Completa Livello 3-14"
+    Text = "Completa Stadio 3-14"
   },
   CollectionHall_89393_Title = {
     Text = "Legami di Sangue"
@@ -7415,7 +7775,7 @@ Se non posso salvare Lemuria, allora andiamo insieme e seppelliamoci con essa!]]
     Text = "Il tuo nemico non è uno, ma molti. Un coro di anime concatenate, che tirano, resistono, chiamano. Deponi il tuo inutile io. Lascia che la tua mente cieca e ostinata si unisca al collettivo che non ha mai conosciuto la solitudine."
   },
   CollectionHall_89394_LockTip = {
-    Text = "Completa Capitolo Astrale Difficile 2-12"
+    Text = "Completa Regno Astrale Difficile 2-12"
   },
   CollectionHall_89394_Title = {
     Text = "Volontà dell'Alveare"
@@ -7435,7 +7795,7 @@ Prendi la mia mano. Accetta il fiore che non appassisce mai, colto dalla memoria
 Non voltarti indietro. Arriveremo infine, dinanzi al lucente portale d'argento.]]
   },
   CollectionHall_89396_LockTip = {
-    Text = "Completa Capitolo Astrale 2-18"
+    Text = "Completa Regno Astrale 2-18"
   },
   CollectionHall_89396_Title = {
     Text = "Il richiamo interiore"
@@ -7444,7 +7804,7 @@ Non voltarti indietro. Arriveremo infine, dinanzi al lucente portale d'argento.]
     Text = "Ciò che viene prodotto qui non è un comune prodotto industriale."
   },
   CollectionHall_89397_LockTip = {
-    Text = "Completa Capitolo Astrale 1-14"
+    Text = "Completa Regno Astrale 1-14"
   },
   CollectionHall_89397_Title = {
     Text = "La Fucina della Mente"
@@ -7453,7 +7813,7 @@ Non voltarti indietro. Arriveremo infine, dinanzi al lucente portale d'argento.]
     Text = "Il nero giorno del giudizio nel cielo lontano somiglia a un buco nei cieli.\nQuello è un totem delle terre non rivelate."
   },
   CollectionHall_89398_LockTip = {
-    Text = "Completa Capitolo Astrale 1-14"
+    Text = "Completa Regno Astrale 1-14"
   },
   CollectionHall_89398_Title = {
     Text = "Glifo dell'Eclissi"
@@ -7462,7 +7822,7 @@ Non voltarti indietro. Arriveremo infine, dinanzi al lucente portale d'argento.]
     Text = "Foschia grigia avvolge il sole nero, la polvere riempie bocca e narici.\nNon respirare dalla bocca — la speranza è stata sepolta prima di tutto questo."
   },
   CollectionHall_89399_LockTip = {
-    Text = "Completa Capitolo Astrale 1-14"
+    Text = "Completa Regno Astrale 1-14"
   },
   CollectionHall_89399_Title = {
     Text = "Fuliggine soffocante"
@@ -7471,7 +7831,7 @@ Non voltarti indietro. Arriveremo infine, dinanzi al lucente portale d'argento.]
     Text = "Apri la tua cavità cranica e risuona con le innumerevoli vasche cerebrali.\nLa risposta potrebbe celarsi al loro interno."
   },
   CollectionHall_89400_LockTip = {
-    Text = "Completa Capitolo Astrale Difficile 1-10"
+    Text = "Completa Regno Astrale Difficile 1-10"
   },
   CollectionHall_89400_Title = {
     Text = "Risonanza del Teschio"
@@ -7480,7 +7840,7 @@ Non voltarti indietro. Arriveremo infine, dinanzi al lucente portale d'argento.]
     Text = "L'inverno, la strega, i fanciulli, e una neve che non ha mai fine."
   },
   CollectionHall_89401_LockTip = {
-    Text = "Completa Livello 3-14"
+    Text = "Completa Stadio 3-14"
   },
   CollectionHall_89401_Title = {
     Text = "L'inverno di Shadowfen"
@@ -7489,7 +7849,7 @@ Non voltarti indietro. Arriveremo infine, dinanzi al lucente portale d'argento.]
     Text = "Strani sussurri riverberano nell'aria, mentre una melma nera divora le offerte, in attesa del ritorno del Dio dei tempi antichi."
   },
   CollectionHall_89402_LockTip = {
-    Text = "Completa Livello 4-16"
+    Text = "Completa Stadio 4-16"
   },
   CollectionHall_89402_Title = {
     Text = "Altare Polare"
@@ -7507,7 +7867,7 @@ Non voltarti indietro. Arriveremo infine, dinanzi al lucente portale d'argento.]
     Text = "Il treno si fermò all'improvviso, e i Gemelli giunsero seguendo il profumo del Sangue."
   },
   CollectionHall_89404_LockTip = {
-    Text = "Completa Livello 3-14"
+    Text = "Completa Stadio 3-14"
   },
   CollectionHall_89404_Title = {
     Text = "Una frenata improvvisa"
@@ -7516,7 +7876,7 @@ Non voltarti indietro. Arriveremo infine, dinanzi al lucente portale d'argento.]
     Text = "O mio Signore, ho seguito la profezia e atteso per diecimila anni, eppure perché il futuro è ancora così lontano?\nDovrei continuare a pregare, ma perdonatemi, non posso più attendere."
   },
   CollectionHall_89405_LockTip = {
-    Text = "Completa Livello 5-15"
+    Text = "Completa Stadio 5-15"
   },
   CollectionHall_89405_Title = {
     Text = "Un milione di Preghiere"
@@ -7527,7 +7887,7 @@ Il vile ladro ha rubato il potere del re, tentando di ostacolare il grande rito.
 L'irrispettoso impostore deve pagare con la morte!]]
   },
   CollectionHall_89406_LockTip = {
-    Text = "Completa Livello Difficile 5-10"
+    Text = "Completa Stadio Difficile 5-10"
   },
   CollectionHall_89406_Title = {
     Text = "Giuramento blasfemo"
@@ -7536,7 +7896,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Nella nebbia fitta e priva di sole, cammino solo verso una strada ignota.\nDa quella foschia ho raccolto polvere, sangue e fiamma — e con essi ho placato le lacrime dei solitari, degli smarriti, degli afflitti.\nEppure cammino senza paura, poiché l'eterno sole veglia ancora su di me."
   },
   CollectionHall_89407_LockTip = {
-    Text = "Completa Capitolo Astrale 2-18"
+    Text = "Completa Regno Astrale 2-18"
   },
   CollectionHall_89407_Title = {
     Text = "Percorro ciò che deve essere"
@@ -7545,7 +7905,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Tutti i fanciulli hanno udito la regola: non guardare direttamente il Sole. Anche se Egli è caduto, quella regola resta inviolabile."
   },
   CollectionHall_89408_LockTip = {
-    Text = "Completa Capitolo Astrale 1-14"
+    Text = "Completa Regno Astrale 1-14"
   },
   CollectionHall_89408_Title = {
     Text = "Alba del Sole Nero"
@@ -7554,7 +7914,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Benvenuto al sanatorio privato della Dottoressa Clementine. Segui la guida della dottoressa, scatena il dolore nella tua mente e avanza verso la guarigione definitiva."
   },
   CollectionHall_89409_LockTip = {
-    Text = "Completa Capitolo Astrale 2-18"
+    Text = "Completa Regno Astrale 2-18"
   },
   CollectionHall_89409_Title = {
     Text = "Sogno dell'Alveare Miriade"
@@ -7563,7 +7923,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "La gloria passata è ormai trascorsa, e non restano che rovine nella memoria."
   },
   CollectionHall_89410_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Discendente Pallido\""
+    Text = "Azzera L'errante \"Discendente Pallido\""
   },
   CollectionHall_89410_Title = {
     Text = "Bagliore Passato"
@@ -7572,7 +7932,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Sei sprofondato nell'abisso. Dalla tua tasca è volato via il suo ultimo messaggio — e nell'oscurità infinita, un singolo tremolio di luce si è rivelato."
   },
   CollectionHall_89411_LockTip = {
-    Text = "Completa Capitolo Astrale Difficile 2-12"
+    Text = "Completa Regno Astrale Difficile 2-12"
   },
   CollectionHall_89411_Title = {
     Text = "Rottura della Crisalide"
@@ -7581,7 +7941,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Chi un tempo ti stava dinanzi ora ti segue alle spalle.\nEppure tu credi: se corri con tutto ciò che sei, allora in attesa alla fine del tempo stesso vi saranno quelle mani familiari e calde."
   },
   CollectionHall_89412_LockTip = {
-    Text = "Completa Capitolo Astrale Difficile 2-12"
+    Text = "Completa Regno Astrale Difficile 2-12"
   },
   CollectionHall_89412_Title = {
     Text = "Scelta che Resiste"
@@ -7590,7 +7950,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Sebbene l'Attacco nella metropolitana sia sfortunato, è perfetto come spettacolo conclusivo per soddisfare la curiosità della ragazza."
   },
   CollectionHall_89413_LockTip = {
-    Text = "Completa Livello 3-14"
+    Text = "Completa Stadio 3-14"
   },
   CollectionHall_89413_Title = {
     Text = "Avventura nel Tunnel"
@@ -7599,7 +7959,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Gli eroi e la principessa corrono sotto il cielo notturno, la ghiaia sotto i loro piedi racconta la gioia di vivere. Quel cuore, sigillato per mille anni, lentamente riprende a battere col passaggio di una stella cadente."
   },
   CollectionHall_89414_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Discendente Pallido\" a difficoltà ardua"
+    Text = "Azzera L'errante \"Discendente Pallido\": Difficile"
   },
   CollectionHall_89414_Title = {
     Text = "Pioggia di Meteore per Due"
@@ -7608,14 +7968,14 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Non occorre che tu parli. Nell'istante in cui giungi, il più sincero aiuto ti troverà.\nUna guida sorridente ha già teso la mano — ti condurrà nei grovigli della tua stessa anima, più in profondità di quanto tu abbia mai osato guardare."
   },
   CollectionHall_89415_LockTip = {
-    Text = "Completa Capitolo Astrale 2-18"
+    Text = "Completa Regno Astrale 2-18"
   },
   CollectionHall_89415_Title = {Text = "La Mente"},
   CollectionHall_89416_Desc = {
     Text = "Quando il primo raggio di luce mattutina penetrò nel Labirinto, la Principessa degli Aracnidi, che aveva dormito per mille anni, accolse il suo ultimo Accolito."
   },
   CollectionHall_89416_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Discendente Pallido\""
+    Text = "Azzera L'errante \"Discendente Pallido\""
   },
   CollectionHall_89416_Title = {
     Text = "Alba Cambrian"
@@ -7624,7 +7984,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Il processo di pensiero di una geniale mente è sempre alquanto tortuoso, intricato e diverso, ma è proprio questo a renderla adorabile, non è vero?"
   },
   CollectionHall_89417_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Nucleo Distorto\""
+    Text = "Azzera L'errante \"Nucleo Distorto\""
   },
   CollectionHall_89417_Title = {
     Text = "Il Passo Falso del Prodigio"
@@ -7633,7 +7993,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Vieni a giocare con me, non preoccuparti, non è poi così pericoloso, solo per far passare il tempo noioso."
   },
   CollectionHall_89418_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Discendente Pallido\""
+    Text = "Azzera L'errante \"Discendente Pallido\""
   },
   CollectionHall_89418_Title = {
     Text = "Un Gioco Noioso"
@@ -7642,7 +8002,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "La marea fantasmatica, intessuta in un sipario sotto l'attrazione celeste, viene calpestata da esseri sinistri che camminano sulle onde."
   },
   CollectionHall_89419_LockTip = {
-    Text = "Completa Livello 5-15"
+    Text = "Completa Stadio 5-15"
   },
   CollectionHall_89419_Title = {
     Text = "Maree del Mare Etereo"
@@ -7651,13 +8011,13 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Il Signore è supremo, l'autorità del Signore è sconfinata, il Signore siede in disparte nel suo splendore, solitario, a contemplare il suo reame."
   },
   CollectionHall_89420_LockTip = {
-    Text = "Completa Livello 5-15"
+    Text = "Completa Stadio 5-15"
   },
   CollectionHall_89420_Title = {
     Text = "Re nell'Abisso"
   },
   CollectionHall_89706_Desc = {
-    Text = "Orfana di origini sconosciute, Corposant fu accolta dai membri di un equipaggio fin dai suoi primi ricordi e visse a bordo di una nave.\nGrazie a questa esperienza, Corposant ha nutrito fin dall'infanzia un profondo desiderio e una grande curiosità per il Mare Profondo.\nCrescendo, scelse naturalmente una carriera legata al Mare Profondo e alle navi: pilota.\nDa quel momento, la fanciulla che ama il Mare Profondo avrebbe vagato eternamente sulle onde, guidando le navi sotto una volta di stelle.\nÈ \"nata\" sul mare, sulla nave.\nE non teme la \"morte\" sul mare, sulla sua nave.\nÈ così che è destinata a vivere."
+    Text = "<Title:Introduzione>\nOrfana di origini sconosciute, Corposant fu accolta dai membri di un equipaggio fin dai suoi primi ricordi e visse a bordo di una nave.\nGrazie a questa esperienza, Corposant ha nutrito fin dall'infanzia un profondo desiderio e una grande curiosità per il Mare Profondo.\nCrescendo, scelse naturalmente una carriera legata al Mare Profondo e alle navi: pilota.\nDa quel momento, la fanciulla che ama il Mare Profondo avrebbe vagato eternamente sulle onde, guidando le navi sotto una volta di stelle.\nÈ \"nata\" sul mare, sulla nave.\nE non teme la \"morte\" sul mare, sulla sua nave.\nÈ così che è destinata a vivere."
   },
   CollectionHall_89706_LockTip = {
     Text = "Risveglia \"Corposant\""
@@ -7667,7 +8027,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Massacro, Odio, Follia e dolore; il campo di battaglia non ne è mai privo. Quando scommetti la tua vita al tavolo da poker del Mostro, dovresti chiederti quale vortice Cremisi ne scaturirà."
   },
   CollectionHall_89968_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Sangue e Sabbia\""
+    Text = "Azzera L'errante \"Sangue e Sabbia\""
   },
   CollectionHall_89968_Title = {
     Text = "Trappola Cremisi"
@@ -7676,7 +8036,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Secondo la leggenda, la navigatrice si trasformerà in un lampo bianco e azzurro sopra l'albero maestro dopo la morte, continuando a guidare il viaggio della nave.\nQuando ha dato fuoco alla propria vita in cima all'albero maestro, ha forse scorto Il Sentiero della speranza che ritornava?"
   },
   CollectionHall_89969_LockTip = {
-    Text = "Completa la peregrinazione della coscienza \"L'Ultima Navigazione\""
+    Text = "Azzera L'errante \"Timoneria Finale\""
   },
   CollectionHall_89969_Title = {
     Text = "Fuoco di Sant'Elmo"
@@ -7703,7 +8063,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Se questo mondo è sprofondato nell'Oscurità, allora io sarò l'ultima torcia.\nSe non vi è più Giustizia tra La Folla, allora io parlerò per i più deboli."
   },
   CollectionHall_89972_LockTip = {
-    Text = "Completa la peregrinazione della coscienza \"L'Ultima Navigazione\""
+    Text = "Azzera L'errante \"Timoneria Finale\""
   },
   CollectionHall_89972_Title = {
     Text = "Faro nella Notte Infinita"
@@ -7721,7 +8081,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Hey ho, hey ho, levate l'àncora, issate le vele, sciogliete l'ultima cima.\nLa nostra navigatrice si è arrampicata sull'albero maestro, e la bandiera variopinta sventola in alto.\nSpiega le Vele, Spiega le Vele, nella direzione che lei indica, noi salperemo!"
   },
   CollectionHall_89974_LockTip = {
-    Text = "Completa la peregrinazione della coscienza \"L'Ultima Navigazione\""
+    Text = "Azzera L'errante \"Timoneria Finale\""
   },
   CollectionHall_89974_Title = {
     Text = "Diario del Navigatore"
@@ -7730,7 +8090,7 @@ L'irrispettoso impostore deve pagare con la morte!]]
     Text = "Ogni volta che salpa, è preparata con l'ultimo testamento.\nIl canto tramandato di generazione in generazione agisce come una ninnananna in un sogno, abbracciando dolcemente la sua anima.\nLe bandiere luminose sventolano nel vento; la sua carne potrà crollare, marcire o sprofondare nel mare profondo, ma la sua anima starà sicuramente ritta sulla sua nave, irradiando luce eterna verso le stelle e il mare."
   },
   CollectionHall_89975_LockTip = {
-    Text = "Completa la peregrinazione della coscienza \"L'Ultima Navigazione\""
+    Text = "Azzera L'errante \"Timoneria Finale\""
   },
   CollectionHall_89975_Title = {
     Text = "Lamento del Navigatore"
@@ -7741,7 +8101,7 @@ Nel deserto, il vento e la sabbia sono ospiti implacabili: la polvere vorticosa 
 Solo le bestie che bramano la carne cercano delicatamente nel vento il dolce festino.]]
   },
   CollectionHall_89976_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Sangue e Sabbia\""
+    Text = "Azzera L'errante \"Sangue e Sabbia\""
   },
   CollectionHall_89976_Title = {
     Text = "Bestia delle Sabbie Gialle"
@@ -7750,7 +8110,7 @@ Solo le bestie che bramano la carne cercano delicatamente nel vento il dolce fes
     Text = "Il sole del deserto non somiglia a nessun altro — pallido, abbagliante e feroce, non mostra mai un lato gentile. Una bestia che conosce solo la sua luce rovente non può immaginare il tiepido sole primaverile che descrivi. Va' dunque, va', e trova per lui quel sole gentile."
   },
   CollectionHall_89977_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Sangue e Sabbia\""
+    Text = "Azzera L'errante \"Sangue e Sabbia\""
   },
   CollectionHall_89977_Title = {
     Text = "Sangue e Sabbia senza Ritorno"
@@ -7786,7 +8146,7 @@ Solo le bestie che bramano la carne cercano delicatamente nel vento il dolce fes
     Text = "Oltre i cieli: Parte I"
   },
   CollectionHall_90416_Desc = {
-    Text = "Uno di una serie di esperimenti coltivati dalla Chiesa della luce del tempio, sopravvissuto fortunosamente all'essere scartato nel cumulo di rifiuti grazie al fatto di essere nato come gemello.\nCresciuto insieme al fratello minore Pollux come Divus fin dall'infanzia, fu sottoposto a una rigida disciplina e costantemente indottrinato con la teologia della Chiesa della luce del tempio. L'unico contatto con il mondo esterno era un manoscritto pesante e splendidamente realizzato, offerto da un fedele.\nDa giovane, dopo che il fratello fu sottoposto a un crudele rituale di trasformazione da parte della Chiesa, i due decisero di fuggire insieme in cerca di libertà, ma furono rapidamente ricatturati.\nFu immerso nella vasca di Dissoluzione nota come la \"Vasca del Peccato\", dove il Rito di Cancellazione del Peccato fu usato per guarire le sue ferite, costringendolo a sopportare un tormento prolungato.\nAlla fine, fu dimenticato da tutti tranne che da Juliette—incluso Pollux—e il rapporto con il fratello divenne teso.\nDa allora, è rimasto in uno stato di dormienza, fingendo esteriormente obbedienza alla Chiesa senza mai abbandonare l'ossessione di fuggire di nuovo con il fratello, attendendo pazientemente un'altra occasione per riconquistare la libertà."
+    Text = "<Title:Introduzione>\nUno di una serie di esperimenti coltivati dalla Chiesa dei Portatori di Luce, sopravvissuto per pura fortuna all'abbandono tra i rifiuti dovuto alla nascita gemellare.\nCresciuto fin dall'infanzia insieme al fratello minore Pollux come Divus, è stato sottoposto a una rigida disciplina e costantemente indottrinato con la teologia del Portatore di Luce. Il suo unico contatto con il mondo esterno era un pesante manoscritto di squisita fattura offerto da un credente.\nIn gioventù, dopo che il fratello fu sottoposto a un crudele rituale di trasformazione da parte della Chiesa, i due decisero di fuggire insieme alla ricerca della libertà, ma furono rapidamente ricatturati.\nFu immerso nella vasca di Dissoluzione nota come \"Pozza del Peccato\", dove fu applicato il Rito di Cancellazione del Peccato per guarire le sue ferite, sopportando un tormento prolungato.\nAlla fine, venne dimenticato da tutti tranne che da Juliette — compreso Pollux — e il rapporto con il fratello divenne teso.\nDa allora è rimasto in quiescenza, fingendo all'esterno obbedienza verso la Chiesa senza mai abbandonare l'ossessione di fuggire di nuovo con il fratello, attendendo pazientemente un'altra opportunità per riconquistare la libertà."
   },
   CollectionHall_90416_LockTip = {
     Text = "Risveglia \"Castor\""
@@ -7799,7 +8159,7 @@ Solo le bestie che bramano la carne cercano delicatamente nel vento il dolce fes
     Text = "La Grande Conquista: Predazione Sacra"
   },
   CollectionHall_94553_Desc = {
-    Text = "Pollux era uno dei soggetti sperimentali gemelli artificiali creati dalla Chiesa della luce del tempio per un rituale di incarnazione divina. Proprio quando furono giudicati dei fallimenti e stavano per essere eliminati senza pietà, Pollux nacque miracolosamente, separandosi dalla carne e dal sangue del fratello.\nQuesto feroce e disperato attaccamento alla vita non fu una benedizione. Non fece altro che mutare il loro destino da una tragedia di breve durata a una ben più prolungata.\nForse a causa del mistero della loro natura gemellare, il suo incarnato e la sua personalità erano l'esatto opposto di quelli del fratello. Essendo il gemello più vivace e sveglio, si dedicava costantemente a comportamenti dispettosi che sfidavano la rigida indottrinazione a cui erano sottoposti, proprio come un bambino monello in una famiglia normale... almeno finché non fu selezionato come ricettacolo del divino e sottoposto a regolari, dolorosi e sanguinosi rituali di \"Trasformazione Divina\".\nIncapace di sopportare quel destino agonizzante e senza speranza, supplicò e complottò con il fratello. Nel corso di diversi anni, usarono un codice segreto per pianificare la fuga e infine riuscirono a superare innumerevoli ostacoli.\nTuttavia, la loro libertà fu di breve durata. Furono presto catturati dagli inseguitori della Chiesa. Juliette ordinò che le sue ali di libertà venissero tarpate e fu sottoposto a un lavaggio del cervello estremo. Questo alla fine lo portò a dimenticare completamente il fratello e a godere invece della sensazione di essere una figura venerata, un Divus.\nDopo la sua seconda fuga, Pollux recuperò i ricordi grazie alla morte del fratello e agli effetti del rituale di incarnazione. Il suo \"Sacro Cuore\" fu acceso dall'odio e dalla rabbia, e la sua vita prese una nuova direzione: affrontare e distruggere la Chiesa della luce del tempio."
+    Text = "<Title:Introduzione>\nPollux era uno dei soggetti sperimentali gemelli artificiali creati dalla Chiesa della luce del tempio per un rituale di incarnazione divina. Proprio quando furono giudicati dei fallimenti e stavano per essere eliminati senza pietà, Pollux nacque miracolosamente, separandosi dalla carne e dal sangue del fratello.\nQuesto feroce e disperato attaccamento alla vita non fu una benedizione. Non fece altro che mutare il loro destino da una tragedia di breve durata a una ben più prolungata.\nForse a causa del mistero della loro natura gemellare, il suo incarnato e la sua personalità erano l'esatto opposto di quelli del fratello. Essendo il gemello più vivace e sveglio, si dedicava costantemente a comportamenti dispettosi che sfidavano la rigida indottrinazione a cui erano sottoposti, proprio come un bambino monello in una famiglia normale... almeno finché non fu selezionato come ricettacolo del divino e sottoposto a regolari, dolorosi e sanguinosi rituali di \"Trasformazione Divina\".\nIncapace di sopportare quel destino agonizzante e senza speranza, supplicò e complottò con il fratello. Nel corso di diversi anni, usarono un codice segreto per pianificare la fuga e infine riuscirono a superare innumerevoli ostacoli.\nTuttavia, la loro libertà fu di breve durata. Furono presto catturati dagli inseguitori della Chiesa. Juliette ordinò che le sue ali di libertà venissero tarpate e fu sottoposto a un lavaggio del cervello estremo. Questo alla fine lo portò a dimenticare completamente il fratello e a godere invece della sensazione di essere una figura venerata, un Divus.\nDopo la sua seconda fuga, Pollux recuperò i ricordi grazie alla morte del fratello e agli effetti del rituale di incarnazione. Il suo \"Sacro Cuore\" fu acceso dall'odio e dalla rabbia, e la sua vita prese una nuova direzione: affrontare e distruggere la Chiesa della luce del tempio."
   },
   CollectionHall_94553_LockTip = {
     Text = "Completa il Paesaggio Onirico \"Oltre l'orizzonte: II\""
@@ -7854,7 +8214,7 @@ Solo le bestie che bramano la carne cercano delicatamente nel vento il dolce fes
     Text = "Rami di corallo bianco si attorcono in guglie svettanti, generando un palazzo di pallido splendore osseo.\nTra le sue colonne deformi, pesci prismatici intrecciano la loro danza senza fine.\nIl tuo corpo sprofonda. Il tuo Spirito fluttua.\nCedi il respiro volontariamente, annegando, annegando... Annegando con lei in questo madreperlaceo Delirium.\nÈ il Miracolo dell'oceano. È la tua calda, azzurra Terra dei Bianchi Uccelli."
   },
   CollectionHall_95441_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Scultura Melodica\""
+    Text = "Azzera L'errante \"Scultura Melodica\""
   },
   CollectionHall_95441_Title = {
     Text = "Il Palazzo d'Alabastro"
@@ -7863,7 +8223,7 @@ Solo le bestie che bramano la carne cercano delicatamente nel vento il dolce fes
     Text = "Din din—— Il trenino parte!\nLasciate che porti i miei amici nel regno eterno di fiabe gioiose, senza dolore."
   },
   CollectionHall_95442_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Eadem Omnia\""
+    Text = "Azzera L'errante \"Eadem Omnia\""
   },
   CollectionHall_95442_Title = {
     Text = "Delirium Infantile"
@@ -7897,7 +8257,7 @@ Solo le bestie che bramano la carne cercano delicatamente nel vento il dolce fes
     Text = "<Italic:«Oh? Sembri... diversa, adesso.»>\nIl tuo sguardo si è fatto più luminoso? I tuoi movimenti più vividi? O questo mediocre involucro ha accolto un'anima nuova?"
   },
   CollectionHall_95446_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Scultura Melodica\""
+    Text = "Azzera L'errante \"Scultura Melodica\""
   },
   CollectionHall_95446_Title = {
     Text = "Trasferimento d'Anima"
@@ -7924,7 +8284,7 @@ Solo le bestie che bramano la carne cercano delicatamente nel vento il dolce fes
     Text = "Ti ha promesso di portarti a casa. Insieme."
   },
   CollectionHall_95449_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Scultura Melodica\""
+    Text = "Azzera L'errante \"Scultura Melodica\""
   },
   CollectionHall_95449_Title = {
     Text = "Arte della Corallizzazione"
@@ -7951,7 +8311,7 @@ Solo le bestie che bramano la carne cercano delicatamente nel vento il dolce fes
     Text = "L'oceano ha udito il mio richiamo, portandoti così al mio fianco.\nDa allora, abbiamo parlato, giocato e gioito liberamente, destinati a diventare i migliori amici del mondo.\nIn questa città colma di Dissoluzione e silenzio mortale."
   },
   CollectionHall_95452_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Eadem Omnia\""
+    Text = "Azzera L'errante \"Eadem Omnia\""
   },
   CollectionHall_95452_Title = {
     Text = "Diventiamo Tutti Amici!"
@@ -7969,7 +8329,7 @@ Solo le bestie che bramano la carne cercano delicatamente nel vento il dolce fes
     Text = "Il vuoto nella sua anima infranta può essere colmato solo dalla più innocente delle favole. Un giorno, dirà addio al dolore e farà ritorno alla gioiosa terra natale delle sue fiabe."
   },
   CollectionHall_95454_LockTip = {
-    Text = "Completa l'Immersione Psichica \"Eadem Omnia\""
+    Text = "Azzera L'errante \"Eadem Omnia\""
   },
   CollectionHall_95454_Title = {
     Text = "Innocente Fiaba dell'Orrore"
@@ -8054,7 +8414,7 @@ I suoi capelli ondeggiano nel vento, le sue ossa e il suo sangue sono la sua sol
 Il mare si congela in quell'istante, un ghiacciaio rovesciato sospeso sotto la luna piena. Tutto tace, e la pace ritorna nel suo regno.]]
   },
   CollectionHall_98636_LockTip = {
-    Text = "Completa Capitolo Astrale Difficile 3-10"
+    Text = "Completa Regno Astrale Difficile 3-10"
   },
   CollectionHall_98636_Title = {
     Text = "Sacrificio di Luna Piena"
@@ -8063,7 +8423,7 @@ Il mare si congela in quell'istante, un ghiacciaio rovesciato sospeso sotto la l
     Text = "Cucinare i defunti è un'arte solenne.\nCon coltello da tavola e spatola, egli si informa sulle ultime volontà incompiute; con acqua e fuoco, esaudisce gli ultimi desideri.\nOgni ricordo — imbarazzante, doloroso, amaro — si trasformerà in un piatto brillante e fragrante, da assaporare e custodire."
   },
   CollectionHall_98637_LockTip = {
-    Text = "Completa Capitolo Astrale 3-11"
+    Text = "Completa Regno Astrale 3-11"
   },
   CollectionHall_98637_Title = {
     Text = "Signore di Necrovia"
@@ -8072,7 +8432,7 @@ Il mare si congela in quell'istante, un ghiacciaio rovesciato sospeso sotto la l
     Text = "L'Infante urla, pretende, infuria.\nÈ il centro dell'universo. È il decreto di ogni divenire.\nTutto ciò che ricade nel Suo sguardo deve servire, obbedire, o essere consumato."
   },
   CollectionHall_98638_LockTip = {
-    Text = "Completa Livello Difficile 6-10"
+    Text = "Completa Stadio Difficile 6-10"
   },
   CollectionHall_98638_Title = {
     Text = "Nascita di un Dio"
@@ -8086,7 +8446,7 @@ Quando soppesa un odio radicato, emette il giudizio in sua vece.
 Fece un voto solenne in nome del Signore di Necrovia: tutti coloro che profanano la morte svaniranno nella nebbia gelida e densa.]]
   },
   CollectionHall_98639_LockTip = {
-    Text = "Completa Capitolo Astrale 3-11"
+    Text = "Completa Regno Astrale 3-11"
   },
   CollectionHall_98639_Title = {
     Text = "Pietatis Mortis"
@@ -8095,7 +8455,7 @@ Fece un voto solenne in nome del Signore di Necrovia: tutti coloro che profanano
     Text = "Il dolce sapore della carne, la consistenza dei tendini che si lacerano: queste sono le sue memorie più familiari e indimenticabili.\nHa compreso da tempo che la Città di Necrovia perdura grazie al sacrificio dei suoi morti, non al potere dei suoi vivi.\nUn altro fiotto cremisi gli scende in gola. Chiude gli occhi, assaporando con cura ogni fragranza unica, imprimendo il gusto di ogni anima nella sua memoria. In questo modo, i suoi cari e il suo popolo ottengono la vita eterna nel suo corpo.\nÈ loro promesso di restare insieme, per sempre."
   },
   CollectionHall_98640_LockTip = {
-    Text = "Completa Capitolo Astrale Difficile 3-10"
+    Text = "Completa Regno Astrale Difficile 3-10"
   },
   CollectionHall_98640_Title = {
     Text = "Promessa Insanguinata"
@@ -8106,7 +8466,7 @@ Il Coltello Sacrificale luccica, affamato, sotto la luna.
 Lei se lo preme alla gola, non per arrendersi, ma per dimostrare il proprio libero arbitrio nell'unico modo che conosce.]]
   },
   CollectionHall_98641_LockTip = {
-    Text = "Completa Livello 6-15"
+    Text = "Completa Stadio 6-15"
   },
   CollectionHall_98641_Title = {
     Text = "Chiaro di Luna Gelido"
@@ -8115,7 +8475,7 @@ Lei se lo preme alla gola, non per arrendersi, ma per dimostrare il proprio libe
     Text = "Aveva insegnato al suo popolo a combattere, a uccidere, a sopravvivere. Ma non gli aveva mai insegnato a fuggire. Non di fronte a un nemico superiore. Non di fronte alla morte stessa.\nPerciò non sarebbe fuggito.\nProvassero pure a prendergli la testa!\nLo sapeva: il Potere divora chi lo insegue. E lui aveva fatto pace con questo da molto tempo."
   },
   CollectionHall_98642_LockTip = {
-    Text = "Completa l'Immersione Psichica \"La Caduta di un Gigante\""
+    Text = "Azzera L'errante \"La Caduta di un Gigante\""
   },
   CollectionHall_98642_Title = {
     Text = "Non Temo Alcuna Tomba"
@@ -8124,7 +8484,7 @@ Lei se lo preme alla gola, non per arrendersi, ma per dimostrare il proprio libe
     Text = "Crunch, crunch.\nIl dio neonato sogghigna, divorando con avidità la Devozione dei suoi Credenti, insieme ai Credenti stessi."
   },
   CollectionHall_98643_LockTip = {
-    Text = "Completa Livello 6-15"
+    Text = "Completa Stadio 6-15"
   },
   CollectionHall_98643_Title = {
     Text = "Prima Nutrizione"
@@ -8133,7 +8493,7 @@ Lei se lo preme alla gola, non per arrendersi, ma per dimostrare il proprio libe
     Text = "Il suo stesso popolo si rivoltò contro di lui, un signore della guerra caduto gettato in esilio. Ma il sovrano più potente nella storia di Filistea, un gigante dalla volontà indistruttibile, rispose loro con la carneficina.\nTra urla senza fine, la sua lama bevve a fondo, scolpendo il suo credo di battaglia nei cadaveri spezzati: tirannico, spietato, selvaggio, brutale.\nLa pietà non aveva posto qui.\nErano soltanto i gradini necessari sul suo cammino di ritorno al potere."
   },
   CollectionHall_98644_LockTip = {
-    Text = "Completa l'Immersione Psichica \"La Caduta di un Gigante\""
+    Text = "Azzera L'errante \"La Caduta di un Gigante\""
   },
   CollectionHall_98644_Title = {
     Text = "Carneficina Necessaria"
@@ -8142,7 +8502,7 @@ Lei se lo preme alla gola, non per arrendersi, ma per dimostrare il proprio libe
     Text = "Quando Elton volta le spalle e se ne va, per un istante torna quel ragazzo, lo sguardo fisso sull'orizzonte dove il cielo incontra il vasto mare blu, un mondo abbastanza grande perché ogni sogno si avveri.\nMa ora conosce la forma dei sogni realizzati. Ora porta con sé una mappa verso quella Terra dei Bianchi Uccelli."
   },
   CollectionHall_98645_LockTip = {
-    Text = "Completa Livello Difficile 6-10"
+    Text = "Completa Stadio Difficile 6-10"
   },
   CollectionHall_98645_Title = {
     Text = "Terra Natia"
@@ -8151,7 +8511,7 @@ Lei se lo preme alla gola, non per arrendersi, ma per dimostrare il proprio libe
     Text = "È giunta l'ora, la luna d'argento pende alta nel cielo.\nPresto, fate che le vostre fredde dita dei piedi si sollevino e danzino; stanotte celebriamo questo banchetto.\nElla ha raggiunto la fine del suo viaggio, e le offriamo un funerale con i nostri stomaci.\nUn boccone per te, un boccone per me; d'ora in poi, ella vivrà per sempre nelle nostre memorie."
   },
   CollectionHall_98646_LockTip = {
-    Text = "Completa Capitolo Astrale 3-11"
+    Text = "Completa Regno Astrale 3-11"
   },
   CollectionHall_98646_Title = {
     Text = "Ritmo del Requiem"
@@ -8162,7 +8522,7 @@ Se i miracoli avessero una forma, sarebbero la curva delle sue dita congiunte in
 Se il divino avesse mai indossato un volto, sarebbe il suo: sereno come un lago immobile in cui annegare.]]
   },
   CollectionHall_98647_LockTip = {
-    Text = "Completa Livello 6-15"
+    Text = "Completa Stadio 6-15"
   },
   CollectionHall_98647_Title = {
     Text = "Fanciulla Benedetta"
@@ -8171,7 +8531,7 @@ Se il divino avesse mai indossato un volto, sarebbe il suo: sereno come un lago 
     Text = "Gioisci, amico mio♪\nSotto il chiaro di luna, le ossa fioriscono in silenzio♪\nLa mia amata giace immobile su un piatto d'argento♪\nTutti gli ospiti sono arrivati♪Cantate! Danzate! Ora consacriamo!♪\nNon piangete mai i cadaveri♪Non pregate mai per i morti♪\nLe sue memorie nelle mie mani♪le sue lacrime tra i miei denti♪\nInghiottiamo la sua anima, la sua carne così dolce♪\nNel nostro banchetto mortale, dove i cari si ritrovano♪\""
   },
   CollectionHall_98648_LockTip = {
-    Text = "Completa Capitolo Astrale 3-11"
+    Text = "Completa Regno Astrale 3-11"
   },
   CollectionHall_98648_Title = {
     Text = "Canto dei Ghoul"
@@ -8180,7 +8540,7 @@ Se il divino avesse mai indossato un volto, sarebbe il suo: sereno come un lago 
     Text = "Temevano la sua forza. La veneravano.\nOdiavano la sua crudeltà. Maledicevano il suo nome.\nE quando cadde, lo incoronarono fallimento, solo un altro esiliato da cancellare dalla storia.\nMa il clamore dei codardi non significa nulla. Lo sguardo del gigante si posa solo sul potere.\nOra, esiliato in una landa desolata di maree dimenticate, scommette il suo ultimo respiro — non per vendetta, non per gloria, ma per l'unica cosa per cui valga la pena versare sangue: il dominio assoluto."
   },
   CollectionHall_98649_LockTip = {
-    Text = "Completa l'Immersione Psichica \"La Caduta di un Gigante\""
+    Text = "Azzera L'errante \"La Caduta di un Gigante\""
   },
   CollectionHall_98649_Title = {
     Text = "La Resa dei Conti"
@@ -8189,7 +8549,7 @@ Se il divino avesse mai indossato un volto, sarebbe il suo: sereno come un lago 
     Text = "Lui la ricorda.\nLa bambina che cullò nella tempesta, quella che consegnò all'Abisso — insieme alla propria coscienza — in cambio del suo sogno di una Terra dei Bianchi Uccelli.\nOra il sogno è reale.\nOra il debito viene a scadenza."
   },
   CollectionHall_98650_LockTip = {
-    Text = "Completa Livello 6-15"
+    Text = "Completa Stadio 6-15"
   },
   CollectionHall_98650_Title = {
     Text = "Debito Dovuto"
@@ -8198,7 +8558,7 @@ Se il divino avesse mai indossato un volto, sarebbe il suo: sereno come un lago 
     Text = "Separazione e morte sono le realtà ineluttabili di questo mondo.\nSebbene tu sia sfuggito a innumerevoli sacrifici per percorrere un cammino incerto, un tenue pianto indugia nel tuo cuore. Ma, avendo conosciuto un popolo che vive tra i propri morti, e il loro re che intesse la morte in un abbraccio gentile e sempiterno, non temi più l'ignoto.\nUn non ti scordar di me color porpora, dono d'addio di Doresain, si posa sulla tua spalla.\nOra sai che, qualunque cosa accada, il tuo viaggio verso casa non sarà solitario."
   },
   CollectionHall_98651_LockTip = {
-    Text = "Completa Capitolo Astrale Difficile 3-10"
+    Text = "Completa Regno Astrale Difficile 3-10"
   },
   CollectionHall_98651_Title = {
     Text = "Non ti scordar di me da Lui"
@@ -8207,7 +8567,7 @@ Se il divino avesse mai indossato un volto, sarebbe il suo: sereno come un lago 
     Text = "\"Come vostro amico, vostro re e signore di questo eterno luogo di riposo, vi imploro — destatevi! Fate ritorno alla Terra dei Bianchi Uccelli che tanto amate! Scacciate questi intrusi che turbano la pace dei nostri consanguinei, per sempre!\""
   },
   CollectionHall_98652_LockTip = {
-    Text = "Completa Capitolo Astrale 3-11"
+    Text = "Completa Regno Astrale 3-11"
   },
   CollectionHall_98652_Title = {
     Text = "Ira degli Spiriti"
@@ -8216,7 +8576,7 @@ Se il divino avesse mai indossato un volto, sarebbe il suo: sereno come un lago 
     Text = "Lei e Quello non potevano coesistere. Con un pugnale, conficcò il suo rifiuto nei loro cuori gemelli, una risposta incisa nel sangue."
   },
   CollectionHall_98653_LockTip = {
-    Text = "Completa Livello 6-15"
+    Text = "Completa Stadio 6-15"
   },
   CollectionHall_98653_Title = {
     Text = "Giorno della Nascita Divina"
@@ -8225,7 +8585,7 @@ Se il divino avesse mai indossato un volto, sarebbe il suo: sereno come un lago 
     Text = "Non avresti mai immaginato che la tua conversazione con il re dei ghoul sarebbe iniziata con una danza.\nUn avanzamento deciso, un sondaggio indugiante, attacco e difesa, confronto e cedimento... Vi siete impegnati in un duello segreto tra i vortici delle vostre vesti.\nLa transazione si è conclusa con eleganza nell'inchino finale. I suoi lunghi capelli color lavanda ricaddero morbidamente, e hai scorto un sorriso compiaciuto brillare nei suoi occhi velati di foschia.\nAspetta, sei stato appena raggirato?"
   },
   CollectionHall_98654_LockTip = {
-    Text = "Completa Capitolo Astrale 3-11"
+    Text = "Completa Regno Astrale 3-11"
   },
   CollectionHall_98654_Title = {
     Text = "Tango de Salon"
@@ -8234,7 +8594,7 @@ Se il divino avesse mai indossato un volto, sarebbe il suo: sereno come un lago 
     Text = "Il banchetto più orribile e profano a cui abbiate mai assistito era, per loro, il più tenero dei ricongiungimenti."
   },
   CollectionHall_98655_LockTip = {
-    Text = "Completa Capitolo Astrale 3-11"
+    Text = "Completa Regno Astrale 3-11"
   },
   CollectionHall_98655_Title = {
     Text = "Santuario dell'Ultimo Riposo"
@@ -8243,7 +8603,7 @@ Se il divino avesse mai indossato un volto, sarebbe il suo: sereno come un lago 
     Text = "Alle stelle non importa. Mantengono le loro orbite indifferenti, mentre le vite quaggiù si sgretolano in polvere, risorgono e si sgretolano ancora."
   },
   CollectionHall_98656_LockTip = {
-    Text = "Completa Livello 6-15"
+    Text = "Completa Stadio 6-15"
   },
   CollectionHall_98656_Title = {
     Text = "Stelle distorte"

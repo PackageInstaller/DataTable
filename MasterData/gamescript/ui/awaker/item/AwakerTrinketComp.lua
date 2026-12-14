@@ -23,8 +23,7 @@ function AwakerTrinketComp:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Awaker_Name, function()
     local tid = self.model.selectAwakerId
-    do return self.model.GetAwakerName, self.model end
-    return self.model.GetAwakerName, self.model, tid
+    return self.model:GetAwakerName(tid)
   end)
 end
 

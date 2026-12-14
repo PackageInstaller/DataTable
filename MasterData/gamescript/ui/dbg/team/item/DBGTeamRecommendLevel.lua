@@ -15,8 +15,7 @@ function DBGTeamRecommendLevel:OnBind(binder)
     return self.model.teamType ~= CommonDefine.TeamType.Daily
   end)
   binder:BindToText(self.ui.Text_Battle_Now_Name, function()
-    do return LT.Text end
-    return LT.Text, "Formation_RecommendLevel"
+    return LT.Text("Formation_RecommendLevel")
   end)
   binder:BindToText(self.ui.Text_Battle_Now_Number, function()
     local stageId = self.model.stageId

@@ -41,8 +41,7 @@ function MainCopyProgressItem:OnBind(binder)
       return CommonDefine.BtnType.High
     end
   end, function()
-    do return LT.Text end
-    return LT.Text, "TaskModule_btn_reward"
+    return LT.Text("TaskModule_btn_reward")
   end)
   local rewards = self.progressInfo.rewards or {}
   local maxRewardCount = 6

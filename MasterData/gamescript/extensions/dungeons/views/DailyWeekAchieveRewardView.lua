@@ -216,8 +216,7 @@ function DailyWeekAchieveRewardView:RefreshRed()
 end
 
 function DailyWeekAchieveRewardView:IsHaveReward(groupId)
-  do return DailyChallengeDataUtils.IsHaveAchievementReward end
-  return DailyChallengeDataUtils.IsHaveAchievementReward, groupId
+  return DailyChallengeDataUtils.IsHaveAchievementReward(groupId)
 end
 
 function DailyWeekAchieveRewardView:RegisterEvents()

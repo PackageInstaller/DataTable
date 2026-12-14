@@ -88,7 +88,7 @@ local Text_State = readonly({
   },
   State_100527_Name = {Text = "Fantasia"},
   State_100541_Desc = {
-    Text = "When Pickman has 10 stacks of \"Creativity\" and uses Exalt, he consumes all \"Creativity\" stacks to gain one stack of \"Fantasia., this also grants 15 Aliemus to all teammates. His \"Creativity\" can stack up to 10 and is preserved between battles."
+    Text = "When Pickman has 10 stacks of \"Creativity\" and releases Exalt, he consumes all \"Creativity\" stacks to gain one stack of \"Fantasia., this also grants 15 Aliemus to all teammates. His \"Creativity\" can stack up to 10 and is preserved between battles."
   },
   State_100541_Name = {
     Text = "<Chuangyi:Creativity>"
@@ -101,14 +101,14 @@ local Text_State = readonly({
   },
   State_100544_Name = {Text = "Sweet Slug"},
   State_100544_WeaponDesc = {
-    Text = "The wielder's Shield and HP Recovery +6%. If the wielder's Realm Mastery exceeds 50, Shield and HP Recovery further +6%."
+    Text = "The wielder's Shield Generation and HP Recovery +6%. If the wielder's Realm Mastery exceeds 50, Shield Generation and HP Recovery further +6%."
   },
   State_100545_Name = {Text = "Sweet Slug"},
   State_100545_WeaponDesc = {
-    Text = "The wielder's Shield and HP Recovery +6%. If the wielder's Realm Mastery exceeds 50, Shield and HP Recovery further +6%."
+    Text = "The wielder's Shield Generation and HP Recovery +6%. If the wielder's Realm Mastery exceeds 50, Shield Generation and HP Recovery further +6%."
   },
   State_100558_Desc = {
-    Text = "The Crit. Rate of the next Exalt released this turn by an Awakener other than the wielder of \"Thirsting Brush\" +[StateArg1]%. When an Awakener consumes \"Collaboration\" this way, they gain <Energy:[DescArg1]> Aliemus."
+    Text = "The Crit. Rate of the next Exalt released this turn by an Awakener other than the wielder of \"Thirsting Brush\" +[StateArg1]%. When an Awakener consumes \"Collaboration\" this way, they gain [DescArg1] Aliemus."
   },
   State_100558_Name = {
     Text = "Collaboration"
@@ -132,7 +132,7 @@ local Text_State = readonly({
     Text = "<Chuanggoukeyin:Painted Orison>"
   },
   State_100566_WeaponDesc = {
-    Text = "Change Arithmetica Cost before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_100617_Desc = {
     Text = "At turn end, Tentacle Limit +1."
@@ -159,22 +159,22 @@ local Text_State = readonly({
     Text = "Light of the Lost"
   },
   State_100639_Desc = {
-    Text = "Tentacle DMG is temporarily reduced by 50%."
+    Text = "Tentacle DMG Generation temporarily -50%."
   },
   State_100639_Name = {
     Text = "Lost City of Lemuria"
   },
   State_100644_Desc = {
-    Text = "Inflict an amount of <ExhaustionIconKeywords:STR▼> and gain an equivalent amount of <PowerIconKeywords:STR>."
+    Text = "Inflict an amount of STR▼ and gain an equivalent amount of STR."
   },
   State_100644_Name = {
     Text = "<TouquKeywords:Permanently Steal>"
   },
   State_100647_Desc = {
-    Text = "Immune to all damage."
+    Text = "Immune to all types of DMG."
   },
   State_100647_Name = {
-    Text = "Immune to all damage."
+    Text = "Immune to all types of DMG."
   },
   State_100694_Desc = {
     Text = "Each stack reduces your Base DMG by 30%. After dealing active or Tentacle DMG, reduce your Poison stacks."
@@ -329,7 +329,7 @@ local Text_State = readonly({
     Text = "Swarm Leap Extra Trigger"
   },
   State_117883_Desc = {
-    Text = "At 5 stacks, immediately seal all Awakeners and change the intention to: \"Glory of Lemuria! +\"."
+    Text = "At 5 stacks, immediately inflict 1 stack of <Exalt_Seal:Exalt Seal> on all Awakeners and change the intention to: \"Glory of Lemuria! +\"."
   },
   State_117883_Name = {Text = "Call"},
   State_117885_Desc = {
@@ -415,7 +415,7 @@ local Text_State = readonly({
     Text = "For every 1 Damage dealt, generate 1 Temporary Tentacle."
   },
   State_118324_Name = {
-    Text = "Serpent Rain Ritual"
+    Text = "Divine Grace"
   },
   State_118325_Desc = {
     Text = "When dealing unblocked Damage, shuffle [DescArg1] Suffocation cards into the top of the Draw Pile"
@@ -424,19 +424,19 @@ local Text_State = readonly({
     Text = "New World Serpent-Head Tremor"
   },
   State_118656_Desc = {
-    Text = "Take [StateArg1] DMG and remove 1 stack when playing a card. When stacks reach 0, hatch a weaker \"Sea Creature\". If still parasitized at turn end, hatch a \"Sea Creature\" with HP based on stacks."
+    Text = "Take [StateArg1] DMG and remove 1 stack when playing a card. When stacks reach 0, hatch a weaker \"Sea Creature\". If still Parasitized at turn end, hatch a \"Sea Creature\" with HP based on stacks."
   },
   State_118656_Name = {
-    Text = "Parastizied Repeatedly"
+    Text = "Superparasitism"
   },
   State_118657_Desc = {
-    Text = "Take [StateArg1] DMG and remove 1 stack when playing a card. When stacks reach 0, hatch a weaker \"Sea Creature\". If still parasitized at turn end, hatch a \"Sea Creature\" with HP based on stacks."
+    Text = "Take [StateArg1] DMG and remove 1 stack when playing a card. When stacks reach 0, hatch a weaker \"Sea Creature\". If still Parasitized at turn end, hatch a \"Sea Creature\" with HP based on stacks."
   },
   State_118657_Name = {
     Text = "Parasitized Again"
   },
   State_118659_Desc = {
-    Text = "Take [StateArg1] DMG and remove 1 stack when playing a card. When stacks reach 0, hatch a weaker \"Sea Creature\". If still parasitized at turn end, hatch a \"Sea Creature\" with HP based on stacks."
+    Text = "Take [StateArg1] DMG and remove 1 stack when playing a card. When stacks reach 0, hatch a weaker \"Sea Creature\". If still Parasitized at turn end, hatch a \"Sea Creature\" with HP based on stacks."
   },
   State_118659_Name = {
     Text = "Parasitized"
@@ -478,7 +478,7 @@ local Text_State = readonly({
     Text = "First Decay Hint"
   },
   State_118763_Name = {
-    Text = "First Neurotoxin Blood Piercing Hint"
+    Text = "First Neurotoxin Sanguine Pierce Hint"
   },
   State_118764_Name = {
     Text = "First Cursed Breath Hint"
@@ -530,7 +530,7 @@ local Text_State = readonly({
   },
   State_119053_Name = {Text = "Sacrifice"},
   State_119058_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: At the end of the turn, inflict [StateArg1] <PVPSacrificeKeyWords:Sacrifice> on the enemy with the least Sacrifice, repeating [StateArg2] times. All allies are no longer affected by <PVPCapKeywords:Arithmetica Limit> reduction effects."
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>: at turn end, inflict [StateArg1] <PVPSacrificeKeyWords:Sacrifice> on the enemy with the least Sacrifice, repeating [StateArg2] times. All allies are no longer affected by <PVPCapKeywords:Arithmetica Limit> reduction effects."
   },
   State_119058_Name = {
     Text = "Uteri Somnia"
@@ -568,13 +568,13 @@ local Text_State = readonly({
     Text = "Contract: Lemuria"
   },
   State_119077_Desc = {
-    Text = "When \"Call\" reaches 5 stacks, immediately seal all Awakeners."
+    Text = "When \"Call\" reaches 5 stacks, immediately inflict 1 stack of <Exalt_Seal:Exalt Seal> on all Awakeners."
   },
   State_119077_Name = {
     Text = "Miryam Rouse!"
   },
   State_119077_WeaponDesc = {
-    Text = "At the start of the next turn, gain Shield equal to the amount of HP lost in the previous turn."
+    Text = "At the start of next turn, gain Shield equal to the HP lost in the previous turn."
   },
   State_119080_Desc = {
     Text = "When unleashing \"Chaos Memories\" or \"Unforgotten Twilight,\" the selected Posse takes effect 1 additional time."
@@ -601,7 +601,7 @@ local Text_State = readonly({
     Text = "Silver Key Shockwave"
   },
   State_119085_Desc = {
-    Text = "After using Crimson Furnace, transform 1 Embryo into a Scion of Purity, with a cooldown of 3 turns."
+    Text = "After using Crimson Furnace, transform 1 Embryo into a Scion of Purity, 3-turn cooldown."
   },
   State_119085_Name = {
     Text = "Crimson Nurturing"
@@ -660,13 +660,10 @@ local Text_State = readonly({
     Text = "Aliemus Ritual Count"
   },
   State_119365_Desc = {
-    Text = "All Awakeners' Healing and Shield Generations +40%."
+    Text = "All Awakeners' HP Recovery and Shield Generations +40%."
   },
   State_119365_Name = {Text = "Composure"},
   State_119366_Desc = {
-    Text = "Return to hand after being discarded"
-  },
-  State_119366_Name = {
     Text = "Return to hand after being discarded"
   },
   State_119367_Name = {
@@ -771,7 +768,7 @@ local Text_State = readonly({
     Text = "Tide of the Dismal Abyss Count"
   },
   State_119754_Desc = {
-    Text = "All Awakeners Aliemus Generation -50%."
+    Text = "All Awakeners' Aliemus Generation -50%."
   },
   State_119754_Name = {
     Text = "Curse: Folly"
@@ -813,10 +810,10 @@ local Text_State = readonly({
     Text = "Hands Rejoined"
   },
   State_119847_Desc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_119847_Name = {
-    Text = "Change Arithmetica Cost before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_119928_Desc = {
     Text = "When played, will take effect [StateArg1] additional <plural value=\"[StateArg1]\" singular=\"time\" plural=\"times\">, then <DepleteIconKeywords:Exhaust>. <RippleKeywords:Aftershock>: Draw 2 cards."
@@ -840,7 +837,7 @@ local Text_State = readonly({
     Text = "Active and Tentacle DMG dealt -35%. This state is dispelled when your current HP is above 50%."
   },
   State_119960_Name = {
-    Text = "<PurpleKeyWord:Decay>"
+    Text = "<RedKeyWord:Decay>"
   },
   State_120215_Desc = {
     Text = "At the start of the Keeper's turn, apply 1 stack of <SlowIconKeywords:Stagnation> to their hand equal to the number of <Abyssallock:Dream Chain> stacks. Each time \"Paradise Veil\" is broken by Active DMG, reduce 1 stack and Fully Seal the attacking Awakener for 1 turn."
@@ -887,17 +884,17 @@ local Text_State = readonly({
   },
   State_120322_Desc = {
     Text = [[
-Hand Limit +2. <Italic:(Does not stack with other Wheels.)>
-The Final DMG dealt by and Shield gained from the wielder's Exalt, as well as the wielder's Keyflare Regen, each +<WeaponEffect_Num:[StateArg1]%>.
-When you switch to the "Tranquil Sea" stance, the wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus. This effect has a 3-turn cooldown.
-When you switch to the "Raging Waves" stance, inflict <WeaponEffect_Num:[StateArg3]> stacks of <DwmofeiKeywords:Birth Ritual> on all enemies. This effect has a 3-turn cooldown.]]
+Team Unique: Hand Limit +2. <Italic:(Does not stack with other Wheels.)>
+The wielder's Keyflare Regen and their Exalt's Final DMG & Shield Generation +<WeaponEffect_Num:[StateArg1]%>.
+Upon switching to the "Tranquil Sea" stance, the wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus. 3-turn cooldown.
+Upon switching to the "Raging Waves" stance, inflict <WeaponEffect_Num:[StateArg3]> stacks of <DwmofeiKeywords:Birth Ritual> on all enemies. 3-turn cooldown.]]
   },
   State_120322_WeaponDesc = {
     Text = [[
 Hand Limit +2. <Italic:(Does not stack with other Wheels.)>
-The Final DMG dealt by and Shield gained from the wielder's Exalt, as well as the wielder's Keyflare Regen, each +<WeaponEffect_Num:[StateArg1]%>.
-When you switch to the "Tranquil Sea" stance, the wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus. This effect has a 3-turn cooldown.
-When you switch to the "Raging Waves" stance, inflict <WeaponEffect_Num:[StateArg3]> stacks of <DwmofeiKeywords:Birth Ritual> on all enemies. This effect has a 3-turn cooldown.]]
+The wielder's Keyflare Regen and their Exalt's Final DMG & Shield Generation +<WeaponEffect_Num:[StateArg1]%>.
+Upon switching to the "Tranquil Sea" stance, the wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus. 3-turn cooldown.
+Upon switching to the "Raging Waves" stance, inflict <WeaponEffect_Num:[StateArg3]> stacks of <DwmofeiKeywords:Birth Ritual> on all enemies. 3-turn cooldown.]]
   },
   State_120324_Desc = {
     Text = "Each stack inflicts \"Sacrifice\" stacks equal to [Layer]% of Active or Tentacle DMG taken. Stacks up to 75. Removed at turn end."
@@ -926,7 +923,7 @@ When you switch to the "Raging Waves" stance, inflict <WeaponEffect_Num:[StateAr
   State_120357_Name = {Text = "Tentacle"},
   State_120357_WeaponDesc = {Text = "—"},
   State_120362_Desc = {
-    Text = "When taking DMG from sources other than <SacrificeKeyWord:Sacrifice>, gain 50% of the Damage as <SacrificeKeyWord:Sacrifice>."
+    Text = "Gain 50% of the DMG taken as <SacrificeKeyWord:Sacrifice> when the DMG is not from <SacrificeKeyWord:Sacrifice>."
   },
   State_120362_Name = {
     Text = "General Monster Sacrifice Management"
@@ -1004,7 +1001,7 @@ When you switch to the "Raging Waves" stance, inflict <WeaponEffect_Num:[StateAr
     Text = "Deep Sea Rites"
   },
   State_120941_Desc = {
-    Text = "Amplifies the enemy's skills. Enemy loses 1 stack upon taking DMG."
+    Text = "Enhances enemy skills. Lose one stack upon taking damage."
   },
   State_120941_Name = {Text = "Blood Oath"},
   State_121006_Desc = {
@@ -1028,20 +1025,20 @@ When you switch to the "Raging Waves" stance, inflict <WeaponEffect_Num:[StateAr
   State_121151_Name = {
     Text = "<SeastriderCurse:Seafarer Curse>"
   },
-  State_121210_Name = {
+  State_121210_Desc = {
     Text = "Grant all enemies a negative <PVPWonderfulEffectKeywords:Marvelous Effect>, effective 2 times"
   },
-  State_121211_Name = {
+  State_121211_Desc = {
     Text = "Draw 2 cards, gaining 2 Arithmetica"
   },
-  State_121212_Name = {
+  State_121212_Desc = {
     Text = "Grant all allies a positive <PVPWonderfulEffectKeywords:Marvelous Effect>, effective 2 times"
   },
   State_121213_Desc = {
-    Text = "Immune to all damage."
+    Text = "Immune to all types of DMG."
   },
   State_121213_Name = {
-    Text = "Immune to all damage."
+    Text = "Immune to all types of DMG."
   },
   State_121231_Desc = {
     Text = "Each stack grants the next \"Princess of Delusions\" +20% \"Birth Ritual,\" up to 5 stacks, at which point the next \"Princess of Delusions\" DMG count doubles."
@@ -1052,20 +1049,20 @@ When you switch to the "Raging Waves" stance, inflict <WeaponEffect_Num:[StateAr
   State_121365_Desc = {
     Text = "Take additional [Layer]% Tentacle DMG."
   },
-  State_121377_Name = {
+  State_121377_Desc = {
     Text = "<RetainIconKeywords:Retain>: At each turn start, gain 500 Keyflare"
   },
-  State_121378_Name = {
+  State_121378_Desc = {
     Text = "<RetainIconKeywords:Retain>: All Awakeners' HP Recovery and Shield Generation +40%"
   },
-  State_121380_Name = {
+  State_121380_Desc = {
     Text = "<RetainIconKeywords:Retain>: All Awakeners' Aliemus Generation +50%"
   },
-  State_121719_Name = {
+  State_121719_Desc = {
     Text = "<RippleKeywords:Aftershock>: Draw 1 card and gain [DescArg1] Temporary <PowerIconKeywords:STR>"
   },
   State_121734_Desc = {
-    Text = "For each Command Card played, discard one card with the lowest Arithmetica Cost of the Awakener."
+    Text = "For each Command Card played, discard one card with the lowest Arithmetica Cost from this Awakener."
   },
   State_121734_Name = {
     Text = "Flow of Madness"
@@ -1083,7 +1080,7 @@ When you switch to the "Raging Waves" stance, inflict <WeaponEffect_Num:[StateAr
     Text = "Flow of Birth"
   },
   State_121737_Desc = {
-    Text = "At the start of the battle, gain 15 stacks of \"Temporary Barrier.\" At turn end, gain 15 stacks of \"Temporary Barrier\" and apply \"Temporary Dissolve\" to 10 random cards."
+    Text = "At battle start, gain 15 stacks of \"Temporary Barrier.\" At turn end, gain 15 stacks of \"Temporary Barrier\" and apply \"Temporary Dissolve\" to 10 random cards."
   },
   State_121737_Name = {
     Text = "Flow of Scathe"
@@ -1101,13 +1098,13 @@ When you switch to the "Raging Waves" stance, inflict <WeaponEffect_Num:[StateAr
     Text = "Flow of Fear"
   },
   State_121740_Desc = {
-    Text = "Gain 2 stacks of Temporary <ResentChainsKeywords:Chains of Resentment> At battle start and at turn end."
+    Text = "Gain 2 stacks of Temporary <ResentChainsKeywords:Chains of Resentment> at battle start and at turn end."
   },
   State_121740_Name = {
     Text = "Flow of Deceit"
   },
   State_121797_Desc = {
-    Text = "All DMG dealt, Healing, and Shield effects are reduced by 10%, up to 2 stacks, cannot be dispelled. When the last caster of Spellbound dies, all Spellbound stacks on the target are removed."
+    Text = "All DMG dealt, Healing, and Shield effects are reduced by 10%, up to 2 stacks, cannot be dispelled. Removed when <StatusApplier:> is defeated."
   },
   State_121797_Name = {
     Text = "<PVPLostSoulKeyWords:Spellbound>"
@@ -1127,7 +1124,7 @@ Removed after killing <StatusApplier:>.]]
   State_121850_Name = {
     Text = "Goliath: Support"
   },
-  State_121863_Name = {
+  State_121863_Desc = {
     Text = "<RippleKeywords:Aftershock>: Draw 2 cards"
   },
   State_121878_Name = {
@@ -1182,7 +1179,7 @@ Removed after killing <StatusApplier:>.]]
   State_122654_Name = {
     Text = "Will attempt to reset an empty player deck at turn start and after turn end. A non-empty deck will not reset"
   },
-  State_122706_Name = {
+  State_122706_Desc = {
     Text = "<CardKeyWord:Reunion's Wish>"
   },
   State_122707_Desc = {
@@ -1237,14 +1234,14 @@ Removed after killing <StatusApplier:>.]]
   },
   State_123521_Desc = {
     Text = [[
-The Base DMG of the wielder's Exalt and Pursuit each +<WeaponEffect_Num:[StateArg1]%>.
-After any Awakener's Strike Command is played, DMG dealt by the wielder's Strike Commands this turn increases by <WeaponEffect_Num:[StateArg2]%> of the wielder's ATK.
+Team Unique: The Base DMG of the wielder's Exalt and Pursuit each +<WeaponEffect_Num:[StateArg1]%>.
+After any Awakener's "Strike" is played, DMG dealt by the wielder's "Strike"s this turn increases by <WeaponEffect_Num:[StateArg2]%> of the wielder's ATK.
 (This effect stacks up to 8 times.)]]
   },
   State_123521_WeaponDesc = {
     Text = [[
 The Base DMG of the wielder's Exalt and Pursuit each +<WeaponEffect_Num:[StateArg1]%>.
-After any Awakener's Strike Command is played, DMG dealt by the wielder's Strike Commands this turn +<WeaponEffect_Num:[DescArg2]>.
+After any Awakener's "Strike" is played, DMG dealt by the wielder's "Strike"s this turn +<WeaponEffect_Num:[DescArg2]>.
 (This effect stacks up to 8 times.)]]
   },
   State_123810_Desc = {
@@ -1284,7 +1281,7 @@ After any Awakener's Strike Command is played, DMG dealt by the wielder's Strike
     Text = "Shining☆Tornado"
   },
   State_124037_Desc = {
-    Text = "Mouchette's hits count +1, all Awakeners' \"Strike\" DMG +[StateArg1] for [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\">."
+    Text = "Mouchette's hit count +1, all Awakeners' \"Strike\" DMG +[StateArg1] for [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\">."
   },
   State_124037_Name = {
     Text = "Shining☆Tornado"
@@ -1313,7 +1310,7 @@ After any Awakener's Strike Command is played, DMG dealt by the wielder's Strike
   },
   State_124112_Name = {Text = "Not Roused"},
   State_124113_Desc = {
-    Text = "Opponent will not discard hand cards at turn end. At the end of the turn, inflict 2 stacks of <FragileIconKeywords:Fragile>, <WeaknessIconKeywords:Weakness>, <HeavyInjuryKeywords:Blighten>, and <VulnerabilityIconKeywords:Vulnerable> state in order."
+    Text = "Opponent will not discard hand cards at turn end. at turn end, inflict 2 stacks of <FragileIconKeywords:Fragile>, <WeaknessIconKeywords:Weakness>, <HeavyInjuryKeywords:Blighten>, and <VulnerabilityIconKeywords:Vulnerable> state in order."
   },
   State_124113_Name = {
     Text = "Voices from Beyond"
@@ -1418,7 +1415,7 @@ After any Awakener's Strike Command is played, DMG dealt by the wielder's Strike
     Text = "Listener Test 2"
   },
   State_124748_Desc = {
-    Text = "When the enemy plays cards with <BurningKeywords:Burn>, gain 1 stack of <MonsterExFlameKeywords:Combust>, but temporarily lose [DescArg1] <PowerIconKeywords:STR>."
+    Text = "When the enemy plays cards with <BurningKeywords:Burn>, gain 1 stack of <MonsterExFlameKeywords:Combust>, but temporarily lose [DescArg1] <ExhaustionIconKeywords:STR>."
   },
   State_124748_Name = {
     Text = "Everburning Flame"
@@ -1450,7 +1447,7 @@ After any Awakener's Strike Command is played, DMG dealt by the wielder's Strike
   },
   State_124766_Name = {Text = "Crit. Rate"},
   State_124766_WeaponDesc = {
-    Text = "Crit. Rate increases by [Layer]% for this battle."
+    Text = "Crit. Rate increased by [Layer]% in this battle."
   },
   State_124767_Desc = {
     Text = "Crit. DMG increased by [Layer]%."
@@ -1508,7 +1505,7 @@ After any Awakener's Strike Command is played, DMG dealt by the wielder's Strike
   State_124890_Name = {
     Text = "Eternal Weave"
   },
-  State_124892_Name = {
+  State_124892_Desc = {
     Text = "<CardKeyWord:Prophecy>"
   },
   State_124916_Desc = {
@@ -1572,7 +1569,7 @@ After any Awakener's Strike Command is played, DMG dealt by the wielder's Strike
   },
   State_125927_Name = {Text = "Four Wings"},
   State_125928_Desc = {
-    Text = "After playing a Command Card, seal the corresponding Awakener's Exalt and all Command Cards for 2 turns."
+    Text = "After playing a Command Card, seal the corresponding Awakener's Exalt and all cards for 2 turns."
   },
   State_125928_Name = {
     Text = "Pinions of Time"
@@ -1598,7 +1595,7 @@ After any Awakener's Strike Command is played, DMG dealt by the wielder's Strike
     Text = "When drawn, apply Weakness to self for 1 turn. When used, apply Weakness to all enemies for 1 turn. Cannot be sold."
   },
   State_125937_Desc = {
-    Text = "After playing a Command Card, seal the corresponding Awakener's Exalt and all Command Cards for 2 turns."
+    Text = "After playing a Command Card, seal the corresponding Awakener's Exalt and all cards for 2 turns."
   },
   State_125937_Name = {
     Text = "Pinions of Time"
@@ -1610,10 +1607,10 @@ After any Awakener's Strike Command is played, DMG dealt by the wielder's Strike
     Text = "The Silver Key Gate"
   },
   State_126010_Desc = {
-    Text = "Team Unique: The Fixed Poison & Poison Trigger effects caused by the wielder +<WeaponEffect_Num:[StateArg1]%>. Caro Realm's automatic <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[StateArg2]%>. When the wielder first triggers \"Resonance\" each turn, other Awakeners gain <WeaponEffect_Num:[StateArg3]> Aliemus."
+    Text = "Team Unique: The wielder's Fixed Poison Infliction and Poison Trigger +<WeaponEffect_Num:[StateArg1]%>, and Caro Realm's automatic <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[StateArg2]%>. When the wielder first triggers \"Resonance\" each turn, other Awakeners gain <WeaponEffect_Num:[StateArg3]> Aliemus."
   },
   State_126010_WeaponDesc = {
-    Text = "The Fixed Poison & Poison Trigger effects caused by the wielder +<WeaponEffect_Num:[StateArg1]%>. Caro Realm's automatic <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[StateArg2]%>. When the wielder first triggers \"Resonance\" each turn, other Awakeners gain <WeaponEffect_Num:[StateArg3]> Aliemus."
+    Text = "The wielder's Fixed Poison Infliction and Poison Trigger +<WeaponEffect_Num:[StateArg1]%>, and Caro Realm's automatic <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[StateArg2]%>. When the wielder first triggers \"Resonance\" each turn, other Awakeners gain <WeaponEffect_Num:[StateArg3]> Aliemus."
   },
   State_126463_Name = {
     Text = "State@Monster Liz Moth-Trapping Fire Damage Listener"
@@ -1737,10 +1734,10 @@ The max stacks of demo state is 1.]]
     Text = "Crystallized Tear"
   },
   State_126714_WeaponDesc = {
-    Text = "Whale Leap's total DMG hit count +1."
+    Text = "All Whale Leap DMG instances +1."
   },
   State_126715_WeaponDesc = {
-    Text = "Whale Leap's total DMG hit count +1."
+    Text = "All Whale Leap DMG instances +1."
   },
   State_126776_Desc = {
     Text = "For each stack, Fixed Poison taken +5%, DMG dealt -[DescArg1]%. Stacks up to [DescArg2]."
@@ -1783,7 +1780,7 @@ The max stacks of demo state is 1.]]
     Text = "State@Fate Ultra Pure Mark"
   },
   State_126895_Desc = {
-    Text = "This card's Final DMG, Fixed <PowerIconKeywords:STR> & <TentacleInjurieIconKeywords:Tentacle DMG> gain, Fixed <IntoxicationIconKeywords:Poison> & <RetaliateIconKeywords:Counter> each +[DescArg1]%; this card's Final Fixed Shield, Fixed HP Recovery, and <ExhaustionIconKeywords:STR▼> each +[DescArg2]%. Cards with \"Singularity Beacon\" cannot trigger \"Dimension Shuttle.\""
+    Text = "This card's Final DMG, Fixed STR & Tentacle DMG gain, Fixed Poison & Counter each +[DescArg1]%; this card's Final Fixed Shield, Fixed HP Recovery, and STR▼ each +[DescArg2]%. Cards with \"Singularity Beacon\" cannot trigger \"Dimension Shuttle.\""
   },
   State_126895_Name = {
     Text = "<SingularityKeywords:Singularity Beacon [DescArg2]>"
@@ -1801,10 +1798,10 @@ The max stacks of demo state is 1.]]
     Text = "State@Ultra Space Quasar Mark"
   },
   State_126927_Desc = {
-    Text = "Team Unique: The Fixed Poison & Poison Trigger effects caused by the wielder +<WeaponEffect_Num:[StateArg1]%>. The wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus the first time they trigger \"Resonance\" each turn."
+    Text = "Team Unique: The wielder's Fixed Poison Infliction and Poison Trigger +<WeaponEffect_Num:[StateArg1]%>. The wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus the first time they trigger \"Resonance\" each turn."
   },
   State_126927_WeaponDesc = {
-    Text = "The Fixed Poison & Poison Trigger effects caused by the wielder +<WeaponEffect_Num:[StateArg1]%>. The wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus the first time they trigger \"Resonance\" each turn."
+    Text = "The wielder's Fixed Poison Infliction and Poison Trigger +<WeaponEffect_Num:[StateArg1]%>. The wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus the first time they trigger \"Resonance\" each turn."
   },
   State_126990_Name = {
     Text = "<IntoxicationColour:Poison>"
@@ -1838,13 +1835,13 @@ The max stacks of demo state is 1.]]
   },
   State_127266_Name = {Text = "Not Roused"},
   State_127267_Desc = {
-    Text = "At the end of the turn, gain 1 stack of <MonsterTimeBeacon:Loop>."
+    Text = "at turn end, gain 1 stack of <MonsterTimeBeacon:Loop>."
   },
   State_127267_Name = {
     Text = "Entropy Undone"
   },
   State_127271_Desc = {
-    Text = "After releasing Posse, gain 1 stack of <MonsterTimeBeacon:Loop>."
+    Text = "After unleashing Posse, gain 1 stack of <MonsterTimeBeacon:Loop>."
   },
   State_127271_Name = {
     Text = "Mobius Captive"
@@ -1880,10 +1877,10 @@ The max stacks of demo state is 1.]]
     Text = "<CardKeyWord:Sabotage>"
   },
   State_127705_WeaponDesc = {
-    Text = "Card takes [StateArg1] damage when played."
+    Text = "Take [StateArg1] DMG whenever a card is played."
   },
   State_127708_Desc = {
-    Text = "After the enemy plays a non-Command Card, all allies gain [DescArg1] <plural value=\"[DescArg1]\" singular=\"stack\" plural=\"stacks\"> of <PowerIconKeywords:Strength>. Becomes inactive after Ancient Embers is Broken."
+    Text = "After the enemy plays a non-Command Card, all allies gain [DescArg1] <plural value=\"[DescArg1]\" singular=\"stack\" plural=\"stacks\"> of <PowerIconKeywords:STR>. Becomes inactive after Ancient Embers is Broken."
   },
   State_127708_Name = {
     Text = "Threads of Chaos"
@@ -1910,7 +1907,7 @@ The max stacks of demo state is 1.]]
     Text = "<CardKeyWord:Sabotage>"
   },
   State_128028_WeaponDesc = {
-    Text = "Card takes [StateArg1] damage when played."
+    Text = "Take [StateArg1] DMG whenever a card is played."
   },
   State_128029_Name = {
     Text = "White Silk Trigger"
@@ -1961,7 +1958,7 @@ The max stacks of demo state is 1.]]
     Text = "Black Cycle Player State"
   },
   State_128247_Desc = {
-    Text = "Upon death, revive with Immune to Damage and 100% HP. Switch intent to \"Destined Fervor\": After each action, gain [DescArg1] <PowerIconKeywords:Strength> and [DescArg2] <Chapter5_Monster_Fervor2:Fervor>."
+    Text = "Upon death, revive with Immune to Damage and 100% HP. Switch intent to \"Destined Fervor\": After each action, gain [DescArg1] <PowerIconKeywords:STR> and [DescArg2] <Chapter5_Monster_Fervor2:Fervor>."
   },
   State_128247_Name = {Text = "Emergence"},
   State_128248_Desc = {
@@ -2002,7 +1999,7 @@ The max stacks of demo state is 1.]]
     Text = "Intent is randomly selected from four options without repetition. Immediately switch intent after unleashing Exalt. Gain 1 stack of <Chapter5_Monster_Fervor3:Fervor> after playing a Command Card."
   },
   State_128645_Name = {
-    Text = "Omnifex Harmony"
+    Text = "Myriad Resonance"
   },
   State_128646_Name = {
     Text = "State@Deranged Fate Disqualification Heavy Blow Card Play Detection"
@@ -2014,7 +2011,7 @@ The max stacks of demo state is 1.]]
     Text = "Cocoon of Rage"
   },
   State_128692_Desc = {
-    Text = "When taking Active DMG or Tentacle DMG, remove an equivalent amount of <AshesPastKeyWord:Ancient Embers> and lose 300% that much HP. Other types of DMG only removes 50% as much <AshesPastKeyWord:Ancient Embers>. <AshesPastKeyWord:Ancient Embers> stacks reset each turn."
+    Text = "When taking Active DMG or Tentacle DMG, remove an equivalent amount of Ancient Embers and lose 300% that much HP. Other types of DMG only removes 50% as much Ancient Embers. Ancient Embers stacks reset each turn."
   },
   State_128692_Name = {
     Text = "<AshesPastKeyWord:Ancient Embers>"
@@ -2038,7 +2035,7 @@ The max stacks of demo state is 1.]]
     Text = "State@Deranged Fate Null Fleeting Trigger Record"
   },
   State_129612_Desc = {
-    Text = "The intention will be randomly chosen from four types, but will not repeat. Immediately switch intentions after releasing an Exalt. Gain 1 stack of <Chapter5_Monster_Fervor3:Fervor> after playing a Command Card."
+    Text = "Intent is randomly selected from four options without repetition. Immediately switch intent after unleashing Exalt. Gain 1 stack of <Chapter5_Monster_Fervor3:Fervor> after playing a Command Card."
   },
   State_129612_Name = {
     Text = "Myriad Resonance"
@@ -2047,7 +2044,7 @@ The max stacks of demo state is 1.]]
     Text = "The intention will be randomly chosen from four types, but will not repeat. Immediately switch intentions after releasing an Exalt. Gain 1 stack of <Chapter5_Monster_Fervor3:Fervor> after playing a Command Card. Gain 1 stack of \"Unraveled Destiny\" each time the intention is switched."
   },
   State_129625_Name = {
-    Text = "Omnifex Harmony"
+    Text = "Myriad Resonance"
   },
   State_129643_Desc = {
     Text = "Gain 1 stack each time the intention is switched. When having 10 stacks of \"Unraveled Destiny,\" the intention changes to the unchangeable \"Frenzied Emergence,\" which deals massive DMG and inflicts debuffs."
@@ -2073,7 +2070,7 @@ The max stacks of demo state is 1.]]
   State_129845_Desc = {
     Text = "This Awakener is still not Roused... They will Rouse when about to be defeated, restore HP, and fight with full power."
   },
-  State_129845_Name = {Text = "Not roused"},
+  State_129845_Name = {Text = "Not Roused"},
   State_129846_Name = {
     Text = "String Tremor Counter"
   },
@@ -2081,7 +2078,7 @@ The max stacks of demo state is 1.]]
     Text = "Every time [DescArg1] <plural value=\"[DescArg1]\" singular=\"card\" plural=\"cards\"> leave the Dimensional Rift, grant them [DescArg2] <plural value=\"[DescArg2]\" singular=\"stack\" plural=\"stacks\"> of <BrokenCard:Sabotage>."
   },
   State_129848_Name = {
-    Text = "Puppet Theater Unveiled"
+    Text = "Puppet Stage Unveiled"
   },
   State_129849_Desc = {
     Text = "Create a copy of the first Command Card played by the enemy each turn and place it into the Dimensional Rift. When the card enters the Dimensional Rift, grant it <DepleteIconKeywords:Exhaust>. The first time a Posse is unleashed each turn, take the leftmost card out and place it on top of the Draw Pile."
@@ -2102,7 +2099,7 @@ The max stacks of demo state is 1.]]
     Text = "String Tremor"
   },
   State_129864_Desc = {
-    Text = "Remove 1 stack of \"Drowsiness\" whenever a card is played. At the start of the turn, restore to 12 stacks of \"Drowsiness\"."
+    Text = "Remove 1 stack of \"Drowsiness\" whenever a card is played. At turn start, restore to 12 stacks of \"Drowsiness\"."
   },
   State_129864_Name = {Text = "Fury"},
   State_129865_Desc = {
@@ -2135,23 +2132,20 @@ The max stacks of demo state is 1.]]
   State_130387_Name = {
     Text = "The Funeral of Fate"
   },
-  State_130388_Name = {
+  State_130388_Desc = {
     Text = "<RetainIconKeywords:Retain>: Gain [DescArg1] Keyflare"
   },
   State_130389_Desc = {
     Text = "When played, grant all Awakeners [DescArg1] Aliemus"
   },
-  State_130389_Name = {
-    Text = "When played, grant all Awakeners [DescArg1] Aliemus"
-  },
   State_130390_Desc = {
-    Text = "Arithmetica Limit and Hand Size +1."
+    Text = "Arithmetica Limit and Hand Limit +1."
   },
   State_130390_Name = {
     Text = "Redundant Profile"
   },
   State_130391_Desc = {
-    Text = "Each time a \"Symptom Card\" is played, \"Marionette\"'s Arithmetica Cost -1."
+    Text = "Each time a Symptom Card is played, \"Marionette\"'s Arithmetica Cost -1."
   },
   State_130391_Name = {
     Text = "Echoes of Filth"
@@ -2178,7 +2172,7 @@ The max stacks of demo state is 1.]]
     Text = "The next Command Card's Arithmetica Cost is reduced to 0."
   },
   State_130501_WeaponDesc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_130512_Desc = {
     Text = "The next Command Card played takes effect 2 additional times and has its Arithmetica Cost reduced by 2."
@@ -2199,7 +2193,7 @@ The max stacks of demo state is 1.]]
   State_131047_Desc = {
     Text = "This turn, the next [Layer] uses of Posse will take effect twice."
   },
-  State_131047_Name = {Text = "Dual posse"},
+  State_131047_Name = {Text = "Dual Posse"},
   State_131048_Desc = {
     Text = "<PVPWeaponKeywords:Wheel of Destiny>: After playing a \"Skill\" for the first time each turn, deal <Damage:[Damage:StateArg1]> DMG to the <HPAndShieldMin:Lowest HP & Shield> enemy."
   },
@@ -2247,15 +2241,15 @@ The max stacks of demo state is 1.]]
   },
   State_131073_Desc = {
     Text = [[
-At the start of each battle, the wielder gains Aliemus equal to <WeaponEffect_Num:[StateArg1]%> of their Base Aliemus.
+Team Unique: At the start of each battle, the wielder gains Aliemus equal to <WeaponEffect_Num:[StateArg1]%> of their Base Aliemus.
 The Final DMG dealt by the wielder's Exalt increases by a percentage equal to <WeaponEffect_Num:[StateArg2]%> of their Base Aliemus.
-When you switch to the "Raging Waves" stance, gain Temp. <ProficientInRealmsIconKeywords:Realm Mastery> equal to <WeaponEffect_Num:[StateArg3]%> of current <ProficientInRealmsIconKeywords:Realm Mastery>. This effect has a 3-turn cooldown.]]
+Upon switching to the "Raging Waves" stance, gain Temp. Realm Mastery equal to <WeaponEffect_Num:[StateArg3]%> of current Realm Mastery. 3-turn cooldown.]]
   },
   State_131073_WeaponDesc = {
     Text = [[
-At the start of each battle, the wielder gains <WeaponEffect_Num:[DescArg1]> Aliemus.
-The Final DMG dealt by the wielder's Exalt +<WeaponEffect_Num:[DescArg2]%>.
-When you switch to the "Raging Waves" stance, gain <WeaponEffect_Num:[DescArg3]> Temp. <ProficientInRealmsIconKeywords:Realm Mastery>. This effect has a 3-turn cooldown. (Remaining: [DescArg4])]]
+At battle start, the wielder gains [DescArg1] Aliemus.
+The Final DMG dealt by the wielder's Exalt +[DescArg2]%.
+Upon switching to the "Raging Waves" stance, gain [DescArg3] Temp. Realm Mastery. This effect has a 3-turn cooldown. (Remaining: [DescArg4])]]
   },
   State_131078_Desc = {
     Text = "The first Posse activation each turn takes effect twice."
@@ -2438,13 +2432,13 @@ When you switch to the "Raging Waves" stance, gain <WeaponEffect_Num:[DescArg3]>
   },
   State_132539_WeaponDesc = {Text = "Test"},
   State_132560_WeaponDesc = {
-    Text = "Every [Damage:StateArg2] instances of DMG dealt by Emerald Fire grants a [Green Flames] with Exhaust."
+    Text = "Every [Damage:StateArg2] instances of DMG dealt by Emerald Fire grants a \"Green Flames\" with Exhaust."
   },
   State_132564_WeaponDesc = {
-    Text = "Every [Damage:StateArg2] instances of DMG dealt by Emerald Fire grants a [Green Flames] with Exhaust."
+    Text = "Every [Damage:StateArg2] instances of DMG dealt by Emerald Fire grants a \"Green Flames\" with Exhaust."
   },
   State_132565_WeaponDesc = {
-    Text = "Every [Damage:StateArg2] instances of DMG dealt by Emerald Fire grants a [Green Flames] with Exhaust."
+    Text = "Every [Damage:StateArg2] instances of DMG dealt by Emerald Fire grants a \"Green Flames\" with Exhaust."
   },
   State_132598_Desc = {
     Text = "When dealing Tentacle DMG this turn, additionally inflict Poison equal to [Layer]% of the DMG dealt."
@@ -2453,13 +2447,13 @@ When you switch to the "Raging Waves" stance, gain <WeaponEffect_Num:[DescArg3]>
     Text = "Abyssal Obsession"
   },
   State_132609_Desc = {
-    Text = "When The Sculptor applies a Shield, increase Tentacle DMG by [StateArg1]."
+    Text = "When the Sculptor generates Shield, Tentacle DMG +[StateArg1]."
   },
   State_132609_Name = {
     Text = "Realm of Oblivion"
   },
   State_132609_WeaponDesc = {
-    Text = "When The Sculptor applies a Shield, increase Tentacle DMG by [StateArg1]."
+    Text = "When the Sculptor generates Shield, Tentacle DMG +[StateArg1]."
   },
   State_132669_Desc = {
     Text = "DMG, Shield, HP Recovery, STR, Drain, Tentacle DMG, Fixed Poison, and Fixed Counter provided by this Awakener's cards are increased, independently multiplied by 1+[Layer]%."
@@ -2467,7 +2461,7 @@ When you switch to the "Raging Waves" stance, gain <WeaponEffect_Num:[DescArg3]>
   State_132669_Name = {
     Text = "Fated Ultra α"
   },
-  State_132840_Name = {
+  State_132840_Desc = {
     Text = "24\"'s Command Card personality effect bonus is doubled. After \"24\" unleashes Exalt, the doubled personality bonus effect expires this turn"
   },
   State_132891_Desc = {
@@ -2516,7 +2510,7 @@ When you switch to the "Raging Waves" stance, gain <WeaponEffect_Num:[DescArg3]>
     Text = "<CutKeywords:Final Verdict>"
   },
   State_133395_Desc = {
-    Text = "The next <plural value=\"[Layer]\" singular=\"Command Card\" plural=\"Command Cards\"> played trigger \"Dimension Shuttle\"."
+    Text = "The next [Layer] <plural value=\"[Layer]\" singular=\"Command Card\" plural=\"Command Cards\"> played will trigger \"Dimension Shuttle.\""
   },
   State_133395_Name = {
     Text = "Dimension Shuttle"
@@ -2528,13 +2522,13 @@ When you switch to the "Raging Waves" stance, gain <WeaponEffect_Num:[DescArg3]>
     Text = "Card Attribute Propagation"
   },
   State_133774_Desc = {
-    Text = "Each stack increases this card's Final DMG, Fixed <PowerIconKeywords:STR> & <TentacleInjurieIconKeywords:Tentacle DMG> gain, Fixed <IntoxicationIconKeywords:Poison> & <RetaliateIconKeywords:Counter> by 2%, and its Final Fixed Shield, Fixed HP Recovery, and <ExhaustionIconKeywords:STR▼> by 1% this card cannot trigger <SingularityKeywords3:Dimension Shuttle>."
+    Text = "Each stack increases this card's Final DMG, Fixed STR & Tentacle DMG gain, Fixed Poison & Counter by 2%, and its Final Fixed Shield, Fixed HP Recovery, and STR▼ by 1% this card cannot trigger Dimension Shuttle."
   },
   State_133774_Name = {
     Text = "<SingularityKeywords1:Singularity Beacon>"
   },
   State_133775_Desc = {
-    Text = "Each stack increases this card's Final DMG, Fixed <PowerIconKeywords:STR> & <TentacleInjurieIconKeywords:Tentacle DMG> gain, Fixed <IntoxicationIconKeywords:Poison> & <RetaliateIconKeywords:Counter> by 2%, and its Final Fixed Shield, Fixed HP Recovery, and <ExhaustionIconKeywords:STR▼> by 1%"
+    Text = "Each stack increases this card's Final DMG, Fixed STR & Tentacle DMG gain, Fixed Poison & Counter by 2%, and its Final Fixed Shield, Fixed HP Recovery, and STR▼ by 1%"
   },
   State_133775_Name = {
     Text = "<SingularityKeywords2:Singularity Prism>"
@@ -2546,19 +2540,13 @@ When you switch to the "Raging Waves" stance, gain <WeaponEffect_Num:[DescArg3]>
     Text = "After the exploration starts, shuffle 1 \"Vernal Message\" into the deck: Arithmetica Cost 1, gain <WeaponEffect_Num:[StateArg1]> Keyflare, permanently transforms into \"Sakura Blossoms\" after played: Arithmetica Cost 1, gain <WeaponEffect_Num:[StateArg2]> Keyflare, after playing it permanently transforms into \"Hanafubuki\": Arithmetica Cost 1, gain <WeaponEffect_Num:[StateArg3]> Keyflare, permanently transforms into \"Ichigo Ichie\" after played: Arithmetica Cost 1, choose 1 from 3 random unlocked Posse to immediately unleash and trigger 2 times, permanently transforms into \"Vernal Message\" after played. All of these cards have \"Retain\"."
   },
   State_133994_Desc = {
-    Text = "All Awakeners' Final DMG, Fixed <PowerIconKeywords:STR> & <TentacleInjurieIconKeywords:Tentacle DMG> gain, Fixed <IntoxicationIconKeywords:Poison> & <RetaliateIconKeywords:Counter> each +[DescArg1]%; this card's Final Fixed Shield, Fixed HP Recovery, and <ExhaustionIconKeywords:STR▼> each +[DescArg2]%"
+    Text = "All Awakeners' Final DMG, Fixed STR & Tentacle DMG gain, Fixed Poison & Counter each +[DescArg1]%; this card's Final Fixed Shield, Fixed HP Recovery, and STR▼ each +[DescArg2]%"
   },
   State_133994_Name = {
     Text = "Singularity Prism"
   },
-  State_133998_Desc = {
-    Text = "The DMG, Shield, and STR changes granted by this card +[DescArg2]%, and the final effect of Tentacle DMG, HP Recovery, Fixed Poison, and Fixed Counter +[DescArg1]%. Removed at turn end or after being played."
-  },
-  State_133998_Name = {
-    Text = "<TempPowerKeywords1:Temporary Enhance [DescArg1]>"
-  },
   State_133999_Desc = {
-    Text = "Each stack increases this card's Final DMG, Fixed <PowerIconKeywords:STR> & <TentacleInjurieIconKeywords:Tentacle DMG> gain, Fixed <IntoxicationIconKeywords:Poison> & <RetaliateIconKeywords:Counter> by 2%, and its Final Fixed Shield, Fixed HP Recovery, and <ExhaustionIconKeywords:STR▼> by 1%. Clears when played or at end of turn."
+    Text = "Each stack increases this card's Final DMG, Fixed STR & Tentacle DMG gain, Fixed Poison & Counter by 2%, and its Final Fixed Shield, Fixed HP Recovery, and STR▼ by 1%. Clears when played or at end of turn."
   },
   State_133999_Name = {
     Text = "<TempPowerKeywords:Temporary Enhance>"
@@ -2612,23 +2600,23 @@ When you switch to the "Raging Waves" stance, gain <WeaponEffect_Num:[DescArg3]>
     Text = "Triphase Force α2"
   },
   State_134227_Desc = {
-    Text = "The Fate-Weaver draws her threads. Max [DescArg1] stacks. Persists between battles. If Arachne's Exalt triggers <SingularityKeywords:Singularity Warp>, she can consume these to perform her Pursuit: \"Infinite Threads.\""
+    Text = "The Fate-Weaver draws her threads. Max [DescArg1] stacks. Persists between battles. If Arachne's Exalt triggers Singularity Warp, she can consume these to perform her Pursuit: \"Infinite Threads.\""
   },
   State_134227_Name = {
     Text = "<SilkKeywords:Weaver>"
   },
   State_134231_Desc = {
-    Text = "Team Unique: Shield generated by the wielder +<WeaponEffect_Num:[StateArg1]%>, and when the wielder uses \"Pursuit,\" Temporary Amplification +<WeaponEffect_Num:[StateArg2]%>, up to 5 times per turn. Whenever \"Dimension Shuttle\" is triggered, the wielder gains <WeaponEffect_Num:[StateArg3]> Aliemus."
+    Text = "Team Unique: The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>, and when the wielder uses \"Pursuit,\" Temporary Amplification +<WeaponEffect_Num:[StateArg2]%>, up to 5 times per turn. Whenever \"Dimension Shuttle\" is triggered, the wielder gains <WeaponEffect_Num:[StateArg3]> Aliemus."
   },
   State_134231_WeaponDesc = {
-    Text = "Shield generated by the wielder +<WeaponEffect_Num:[StateArg1]%>, and when the wielder uses \"Pursuit,\" Temporary Amplification +<WeaponEffect_Num:[StateArg2]%>, up to 5 times per turn. Whenever \"Dimension Shuttle\" is triggered, the wielder gains <WeaponEffect_Num:[StateArg3]> Aliemus."
+    Text = "The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>, and when the wielder uses \"Pursuit,\" Temporary Amplification +<WeaponEffect_Num:[StateArg2]%>, up to 5 times per turn. Whenever \"Dimension Shuttle\" is triggered, the wielder gains <WeaponEffect_Num:[StateArg3]> Aliemus."
   },
   State_134237_Desc = {
     Text = "The Fate Weaver draws her threads. Max [DescArg1] stacks, persist across battles, and can be consumed by Exalt to unleash Pursuit: \"<DerivativeCardKeywords_144:Infinite Threads>."
   },
   State_134237_Name = {Text = "Weaver"},
   State_134240_Desc = {
-    Text = "For the next <plural value=\"[Layer]\" singular=\"use\" plural=\"uses\"> of \"Eternal Weave,\" generate an extra \"Guiding Strings\" and place it into the Draw Pile and Discard Pile."
+    Text = "For the next [Layer] <plural value=\"[Layer]\" singular=\"use\" plural=\"uses\"> of \"Eternal Weave,\" generate an extra \"Guiding Strings\" and place it into the Draw Pile and Discard Pile."
   },
   State_134240_Name = {
     Text = "Fate-Binding Web"
@@ -2652,10 +2640,10 @@ When you switch to the "Raging Waves" stance, gain <WeaponEffect_Num:[DescArg3]>
     Text = "Final Verdict"
   },
   State_134313_Desc = {
-    Text = "Team Unique: Shield generated by the wielder +<WeaponEffect_Num:[StateArg1]%>, and when the wielder uses \"Pursuit,\" Temporary Amplification +<WeaponEffect_Num:[StateArg2]%>, up to 5 times per turn."
+    Text = "Team Unique: The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>, and when the wielder uses \"Pursuit,\" Temporary Amplification +<WeaponEffect_Num:[StateArg2]%>, up to 5 times per turn."
   },
   State_134313_WeaponDesc = {
-    Text = "Shield generated by the wielder +<WeaponEffect_Num:[StateArg1]%>, and when the wielder uses \"Pursuit,\" Temporary Amplification +<WeaponEffect_Num:[StateArg2]%>, up to 5 times per turn."
+    Text = "The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>, and when the wielder uses \"Pursuit,\" Temporary Amplification +<WeaponEffect_Num:[StateArg2]%>, up to 5 times per turn."
   },
   State_134384_Desc = {
     Text = "The next [Layer] <plural value=\"[Layer]\" singular=\"Command Card\" plural=\"Command Cards\"> played will trigger \"Dimension Shuttle.\""
@@ -2664,7 +2652,7 @@ When you switch to the "Raging Waves" stance, gain <WeaponEffect_Num:[DescArg3]>
     Text = "Dimension Shuttle"
   },
   State_134389_Desc = {
-    Text = "This card's Final DMG, Fixed <PowerIconKeywords:STR> & <TentacleInjurieIconKeywords:Tentacle DMG> gain, Fixed <IntoxicationIconKeywords:Poison> & <RetaliateIconKeywords:Counter> each +[DescArg1]%; this card's Final Fixed Shield, Fixed HP Recovery, and <ExhaustionIconKeywords:STR▼> each +[DescArg2]%. Cards with \"Singularity Beacon\" cannot trigger \"Dimension Shuttle.\""
+    Text = "This card's Final DMG, Fixed STR & Tentacle DMG gain, Fixed Poison & Counter each +[DescArg1]%; this card's Final Fixed Shield, Fixed HP Recovery, and STR▼ each +[DescArg2]%. Cards with \"Singularity Beacon\" cannot trigger \"Dimension Shuttle.\""
   },
   State_134389_Name = {
     Text = "<SingularityKeywords:Singularity Beacon [DescArg2]>"
@@ -2675,20 +2663,20 @@ When you switch to the "Raging Waves" stance, gain <WeaponEffect_Num:[DescArg3]>
   State_134391_Name = {
     Text = "<SingularityKeywords3:Dimension Shuttle>"
   },
-  State_135232_Name = {
+  State_135232_Desc = {
     Text = "<AwakerCard_24Lost:<SingularityKeywords:Singularity Warp>: For the rest of this turn, whenever another Awakener plays a Command Card, consume 1 <SilkKeywords:Weaver> to unleash Pursuit: \"<DerivativeCardKeywords_144:Infinite Threads>\">"
   },
-  State_135233_Name = {
+  State_135233_Desc = {
     Text = "<SingularityKeywords:Singularity Warp>: For the rest of this turn, whenever another Awakener plays a Command Card, consume 1 <SilkKeywords:Weaver> to unleash Pursuit: \"<DerivativeCardKeywords_144:Infinite Threads>\""
   },
-  State_135919_Name = {
+  State_135919_Desc = {
     Text = "<AwakerCard_24Lost:<SingularityKeywords:Singularity Warp>: For the rest of this turn, whenever another Awakener plays a Command Card, consume 1 <SilkKeywords:Weaver> to unleash Pursuit: \"<DerivativeCardKeywords_144:Infinite Threads>\">"
   },
-  State_135920_Name = {
+  State_135920_Desc = {
     Text = "<SingularityKeywords:Singularity Warp>: For the rest of this turn, whenever another Awakener plays a Command Card, consume 1 <SilkKeywords:Weaver> to unleash Pursuit: \"<DerivativeCardKeywords_144:Infinite Threads>\""
   },
   State_135921_Desc = {
-    Text = "DMG dealt by Awakeners +25%."
+    Text = "Awakener deals 25% more Damage."
   },
   State_135921_Name = {
     Text = "<CardKeyWord:Chastise, to Settle a Blood Debt>"
@@ -2712,21 +2700,21 @@ When you switch to the "Raging Waves" stance, gain <WeaponEffect_Num:[DescArg3]>
     Text = "<KaiHuajishu:Gynoecium>"
   },
   State_139688_Desc = {
-    Text = "Team Unique: Arithmetica Limit +1, effects of the same type cannot stack.\nFor every 10 Base Aliemus the wielder has, they inflict +<WeaponEffect_Num:[StateArg1]%> <Corrosion:Corrosion> stacks and cause +<WeaponEffect_Num:[Float:StateArg2]％> Embryo Fusion."
+    Text = "Team Unique: Arithmetica Limit +1. Effects of the same type cannot stack.\nFor every 10 Base Aliemus the wielder has, they inflict +<WeaponEffect_Num:[StateArg1]%> <Corrosion:Corrosion> stacks and cause +<WeaponEffect_Num:[Float:StateArg2]％> <EmbryoFusionIconKeywords:Embryo Fusion>."
   },
   State_139688_WeaponDesc = {
     Text = [[
-Arithmetica Limit +1, Effects of the same type cannot stack.
-For every 10 Base Aliemus the wielder has, they inflict +<WeaponEffect_Num:[StateArg1]%> Fixed <Corrosion:Corrosion> stacks and cause +<WeaponEffect_Num:[Float:StateArg2]%> Embryo Fusion.]]
+Arithmetica Limit +1. Effects of the same type cannot stack.
+For every 10 Base Aliemus the wielder has, they inflict +<WeaponEffect_Num:[StateArg1]%> Fixed <Corrosion:Corrosion> stacks and cause +<WeaponEffect_Num:[Float:StateArg2]%> <EmbryoFusionIconKeywords:Embryo Fusion>.]]
   },
   State_139689_Desc = {
-    Text = "Team Unique: After using \"Crimson Furnace\", the wielder gains Aliemus equal to <WeaponEffect_Num:[StateArg1]%> of Base Aliemus. 3 turns cooldown."
+    Text = "Team Unique: After using \"Crimson Furnace\", the wielder gains Aliemus equal to <WeaponEffect_Num:[StateArg1]%> of Base Aliemus. 3-turn cooldown."
   },
   State_139689_WeaponDesc = {
-    Text = "After using \"Crimson Furnace\", the wielder gains Aliemus equal to <WeaponEffect_Num:[StateArg1]%> of Base Aliemus. 3 turns cooldown."
+    Text = "After using \"Crimson Furnace\", the wielder gains Aliemus equal to <WeaponEffect_Num:[StateArg1]%> of Base Aliemus. 3-turn cooldown."
   },
   State_139977_Desc = {
-    Text = "This turn, if you play \"Strike,\" \"Strike\" deals +[DescArg1]% DMG with Pierce; otherwise, gain +[Layer] Barrier at turn end."
+    Text = "This turn, if you play \"Strike,\" \"Strike\" also deals 50% DMG on the unit behind; otherwise, gain +[Layer] Barrier at turn end."
   },
   State_139977_Name = {Text = "Starbeast"},
   State_140063_Desc = {
@@ -2734,7 +2722,7 @@ For every 10 Base Aliemus the wielder has, they inflict +<WeaponEffect_Num:[Stat
   },
   State_140063_Name = {Text = "In the Red"},
   State_140068_Desc = {
-    Text = "The next [DescArg1] Skill <plural value=\"[DescArg1] singular=\"Skill Card\" plural=\"Skill Cards\"> cost -[StateArg1] Arithmetica."
+    Text = "The next [DescArg1] Skill <plural value=\"[DescArg1]\" singular=\"Skill Card\" plural=\"Skill Cards\"> cost -[StateArg1] Arithmetica."
   },
   State_140068_Name = {Text = "Epiphany"},
   State_140135_Desc = {
@@ -2744,7 +2732,7 @@ For every 10 Base Aliemus the wielder has, they inflict +<WeaponEffect_Num:[Stat
     Text = "<BreedingKeywords1:Propagation Fiesta>"
   },
   State_140186_WeaponDesc = {
-    Text = "Whale Leap's total number of DMG instances +1."
+    Text = "All Whale Leap DMG instances +1."
   },
   State_140454_Desc = {
     Text = [[
@@ -2753,8 +2741,8 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
   },
   State_140454_WeaponDesc = {
     Text = [[
-For every 1% of Sigil Yield the wielder, their WoDs, and Covenants have, recover <WeaponEffect_Num:[DescArg2]%> Max HP ([DescArg1]) at the end of battle. This effect diminishes by 30% at the end of every turn, and is calculated individually for each battle.
-After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "Ashen Ruins" before you leave.]]
+Recover HP equal to <WeaponEffect_Num:[DescArg2]%> Max HP ([DescArg1]) after each battle. This effect diminishes by 30% at the end of every turn.
+After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "Ashen Ruins" before leaving.]]
   },
   State_140456_WeaponDesc = {
     Text = "Permanently remove it after use."
@@ -2788,10 +2776,10 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
     Text = "Embryo Fusion Double"
   },
   State_140645_Desc = {
-    Text = "Idle Effect"
+    Text = "Idle effect"
   },
   State_140645_Name = {
-    Text = "Idle Effect"
+    Text = "Idle effect"
   },
   State_140647_Name = {
     Text = "Paintover Play Listener"
@@ -2806,10 +2794,10 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
     Text = "Cognitive Alteration"
   },
   State_140651_Desc = {
-    Text = "Idle Effect"
+    Text = "Idle effect"
   },
   State_140651_Name = {
-    Text = "Idle Effect"
+    Text = "Idle effect"
   },
   State_140653_Desc = {
     Text = "This card has a 10% chance of -2, 25% chance of -1, 30% chance of no change, 25% chance of +1, and 10% chance of +2 to its Arithmetica Cost. Removed when played or discarded."
@@ -2818,10 +2806,10 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
     Text = "<ExclamationPointColour:Paintover>"
   },
   State_140654_Desc = {
-    Text = "Idle Effect"
+    Text = "Idle effect"
   },
   State_140654_Name = {
-    Text = "Idle Effect"
+    Text = "Idle effect"
   },
   State_140655_Desc = {
     Text = "This card is displayed in Dissolution text and has a 10% chance of -2, 25% chance of -1, 30% chance of no change, 25% chance of +1, and 10% chance of +2 to its Arithmetica Cost. Removed when played or discarded."
@@ -2845,10 +2833,10 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
     Text = "Paintover Count In Hand by Player"
   },
   State_140659_Desc = {
-    Text = "Idle Effect"
+    Text = "Idle effect"
   },
   State_140659_Name = {
-    Text = "Idle Effect"
+    Text = "Idle effect"
   },
   State_140662_Desc = {
     Text = "At each turn start, randomly apply \"Perception Warp\" to 2 Command Cards that do not have it."
@@ -2931,7 +2919,7 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
   State_140873_Name = {
     Text = "<AdaptKeywords:Adaptation>"
   },
-  State_140877_Name = {
+  State_140877_Desc = {
     Text = "Trigger +[DescArg1] <plural value=\"[DescArg1]\" singular=\"time\" plural=\"times\">"
   },
   State_141468_Desc = {
@@ -2993,7 +2981,7 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
     Text = "Crimson Invite"
   },
   State_142057_Desc = {
-    Text = "Switches own intent after using a Posse. At the start of battle, all Awakeners' Keyflare Regen Level increases by 25%."
+    Text = "Switches own intent after using a Posse. At battle start, all Awakeners' Keyflare Regen Lv. increases by 25%."
   },
   State_142057_Name = {
     Text = "Epiphany of Causality"
@@ -3035,7 +3023,7 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
     Text = "Insight of Essence"
   },
   State_142067_Desc = {
-    Text = "STR, Counter, and Tentacle DMG dealt are reduced by [DescArg1]%."
+    Text = "STR, Counter, and Tentacle DMG Generation -[DescArg1]%."
   },
   State_142067_Name = {
     Text = "Wings of Curse"
@@ -3053,7 +3041,7 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
     Text = "Six-Wing Doubling Count"
   },
   State_142092_Desc = {
-    Text = "All Awakeners' Keyflare Regen Level increases by 25%."
+    Text = "All Awakeners' Keyflare Regen Lv. increases by 25%."
   },
   State_142092_Name = {
     Text = "Epiphany of Causality"
@@ -3134,22 +3122,10 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
     Text = "Somewhat Paralyzed"
   },
   State_142954_Desc = {
-    Text = "The Arithmetica Limit minimum is 0. At the Start of each turn, if it is below 10, it increases by 1. After reaching 10, any additional Arithmetica Limit gained will be converted into drawing an equal number of Cards."
+    Text = "Arithmetica Limit (Min: 0, Max: 10). At the start of each turn, it increases by 1. Any excess Limit gained beyond 10 is converted into drawing that many cards."
   },
   State_142954_Name = {
     Text = "Arithmetica Limit"
-  },
-  State_143002_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
-  },
-  State_143002_Name = {
-    Text = "Tsathoggua SR (Suggested Translation)"
-  },
-  State_143004_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
-  },
-  State_143004_Name = {
-    Text = "Tsathoggua Signature Weapon (Placeholder Text)"
   },
   State_143005_Desc = {
     Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
@@ -3167,7 +3143,7 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
     Text = "<PVPWeaponKeywords:Wheel of Destiny>: When equipped and at turn start, apply [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of <PVPCompassKeywords:Compass to False North> to a random enemy."
   },
   State_143007_Name = {
-    Text = "Compass to False North"
+    Text = "The Errant Compass"
   },
   State_143008_Desc = {
     Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
@@ -3185,7 +3161,7 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
     Text = "<PVPWeaponKeywords:Wheel of Destiny>: Hand Limit +[StateArg1], when the wielder or an ally dies, their cards no longer transform into <PVPDerivativeCardKeywords_2:\"Illusion\">, but instead transform into <PVPDerivativeCardKeywords_30:\"Reave-Gaunt\">."
   },
   State_143010_Name = {
-    Text = "The Living Cage"
+    Text = "Living Cage"
   },
   State_143011_Desc = {
     Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
@@ -3198,12 +3174,6 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
   },
   State_143012_Name = {
     Text = "Shantak SR (Suggested Translation)"
-  },
-  State_143013_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
-  },
-  State_143013_Name = {
-    Text = "Genesis Ogier SR (Suggested Translation)"
   },
   State_143014_Desc = {
     Text = "<PVPWeaponKeywords:Wheel of Destiny>: Before \"Exalt\", lose 25% of current HP; after \"Exalt\", deal [StateArg1] DMG to all enemies and Drain an equal amount of HP."
@@ -3223,23 +3193,11 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
   State_143017_Name = {
     Text = "Rhan-Tegoth Signature Weapon (Temporary Text)"
   },
-  State_143018_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
-  },
-  State_143018_Name = {
-    Text = "Genesis Tulu SR (Suggested Translation)"
-  },
   State_143019_Desc = {
     Text = "<PVPWeaponKeywords:Wheel of Destiny>: After \"Exalt\", inflict [StateArg1] stacks of <PVPBless:Blessing> on all enemies."
   },
   State_143019_Name = {
     Text = "Serene Truth"
-  },
-  State_143020_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
-  },
-  State_143020_Name = {
-    Text = "Genesis Ogier Signature Weapon (Placeholder Text)"
   },
   State_143022_Desc = {
     Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
@@ -3295,14 +3253,14 @@ After choosing "Perception" at "Ashen Ruins," refreshes will be free at this "As
   State_143387_Name = {
     Text = "DMG Transfer"
   },
-  State_143406_Name = {
+  State_143406_Desc = {
     Text = "This Card takes effect [DescArg1] additional times"
   },
   State_143408_Desc = {
     Text = "When attacked by an enemy Awakener, the attacker gains [Layer] Aliemus."
   },
   State_143408_Name = {
-    Text = "Compass to False North"
+    Text = "The Errant Compass"
   },
   State_143409_Desc = {
     Text = "When attacked, the attacking Awakener gains Aliemus equal to the number of stacks."
@@ -3406,7 +3364,7 @@ If all "Gaunts" have been upgraded, place 1 "Adv. Insight" with <DestructionKeyw
     Text = "During this turn, Whenever Active DMG is received, add [Layer] <PVPDerivativeCardKeywords_30:\"Reave-Gaunt\"> <plural value=\"[Layer]\" singular=\"card\" plural=\"cards\"> to hand."
   },
   State_143578_Name = {
-    Text = "Lord's Rite"
+    Text = "Rite of the Lord"
   },
   State_143595_Desc = {
     Text = "This card has been given <PrepareKeywords:Prepare> [StateArg1]."
@@ -3415,16 +3373,16 @@ If all "Gaunts" have been upgraded, place 1 "Adv. Insight" with <DestructionKeyw
     Text = "Black Swan's Dance"
   },
   State_143597_Desc = {
-    Text = "Team Unique: The wielder's STR▼ effect +<WeaponEffect_Num:[StateArg1]%>. After switching to the \"Raging Waves\" stance, Temporary Crit. DMG increases by an amount equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's Base Crit. DMG, with a 3-turn cooldown."
+    Text = "Team Unique: The wielder's STR▼ effect +<WeaponEffect_Num:[StateArg1]%>. After switching to the \"Raging Waves\" stance, Temporary Crit. DMG increases by an amount equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's Base Crit. DMG, 3-turn cooldown."
   },
   State_143597_WeaponDesc = {
-    Text = "The wielder's STR▼ effect +<WeaponEffect_Num:[StateArg1]%>. After switching to the \"Raging Waves\" stance, Temporary Crit. DMG +<WeaponEffect_Num:[DescArg1]%>, with a 3-turn cooldown."
+    Text = "The wielder's STR▼ effect +<WeaponEffect_Num:[StateArg1]%>. After switching to the \"Raging Waves\" stance, Temporary Crit. DMG +<WeaponEffect_Num:[DescArg1]%>, 3-turn cooldown."
   },
   State_143598_Desc = {
-    Text = "Team Unique: The wielder's STR▼ effect +<WeaponEffect_Num:[StateArg1]%>. For the current exploration, each kill increases the wielder's fixed Aliemus recovery at turn end by 2, stacking up to <WeaponEffect_Num:[StateArg2]> times. After switching to the \"Raging Waves\" stance, Temporary Crit. DMG increases by an amount equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's Base Crit. DMG, with a 3-turn cooldown."
+    Text = "Team Unique: The wielder's STR▼ Infliction +<WeaponEffect_Num:[StateArg1]%>. For the current exploration, each kill increases the wielder's Fixed Aliemus recovery at turn end by 2, stacking up to <WeaponEffect_Num:[StateArg2]> times. After switching to the \"Raging Waves\" stance, Temporary Crit. DMG increases by an amount equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's Base Crit. DMG, 3-turn cooldown."
   },
   State_143598_WeaponDesc = {
-    Text = "The wielder's STR▼ effect +<WeaponEffect_Num:[StateArg1]%>. For the current exploration, each kill increases the wielder's fixed Aliemus recovery at turn end by 2, stacking up to <WeaponEffect_Num:[StateArg2]> times. After switching to the \"Raging Waves\" stance, Temporary Crit. DMG +<WeaponEffect_Num:[DescArg1]%>, with a 3-turn cooldown."
+    Text = "The wielder's STR▼ effect +<WeaponEffect_Num:[StateArg1]%>. For the current exploration, each kill increases the wielder's fixed Aliemus recovery at turn end by 2, stacking up to <WeaponEffect_Num:[StateArg2]> times. After switching to the \"Raging Waves\" stance, Temporary Crit. DMG +<WeaponEffect_Num:[DescArg1]%>, 3-turn cooldown."
   },
   State_143683_Desc = {
     Text = "This Awakener's Pursuit is Sealed and cannot be used. The Seal will be lifted after [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\">."
@@ -3472,7 +3430,7 @@ Veiled Malice: Inflicts 1 random negative effect on your team:
     Text = "<WormGrowth:Satiety>"
   },
   State_145229_Desc = {
-    Text = "You're a part of the Blessing~! Can be consumed by Caraboo's Exalt for a buff, stacks up to 5. Persists across battles."
+    Text = "<Italic:You're a part of the Blessing~!> Can be consumed by Caraboo's Exalt for a buff, stacks up to 5. Persists across battles."
   },
   State_145229_Name = {
     Text = "<SacrificialMark:Offering>"
@@ -3508,13 +3466,17 @@ Veiled Malice: Inflicts 1 random negative effect on your team:
     Text = "<CardKeyWord:Double Shot>"
   },
   State_145554_Desc = {
-    Text = "Team Unique: After the exploration begins, add 1 <Falltospace1[StateArg3]:\"Mortal Sojourn\"> to the deck. \"Mortal Sojourn\": Costs 0 Arithmetica. Deal fixed <Corrosion:Corrosion> DMG to all enemies equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK and <WeaponEffect_Num:[Float:StateArg4]%> of their Max HP, apply <ErosionColorInkKeywords:Perception Warp> to Command Cards of other Awakeners on the field, and shuffle 1 <Falltospace2[StateArg3]:\"Falling Upward\"> into the Draw Pile. <RetainIconKeywords:Retain>. <DepleteIconKeywords:Exhaust>."
+    Text = [[
+Team Unique: At the start of exploration, add 1 <Falltospace1[StateArg3]:"Mortal Sojourn"> to the deck.
+"Mortal Sojourn" (Costs 0 Arithmetica): Inflict Fixed <Corrosion:Corrosion> on all enemies equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK plus <WeaponEffect_Num:[Float:StateArg4]%> of their Max HP. Then, apply <ErosionColorInkKeywords:Perception Warp> to the Command Cards of all other Awakeners on the field, and shuffle 1 <Falltospace2[StateArg3]:"Falling Upward"> into the Draw Pile. <RetainIconKeywords:Retain>. <DepleteIconKeywords:Exhaust>]]
   },
   State_145554_Name = {
     Text = "Falling Upward"
   },
   State_145554_WeaponDesc = {
-    Text = "After the exploration begins, add 1 <Falltospace1[StateArg3]:\"Mortal Sojourn\"> to the deck. \"Mortal Sojourn\": Costs 0 Arithmetica. Deal fixed <Corrosion:Corrosion> DMG to all enemies equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK and <WeaponEffect_Num:[Float:StateArg4]%> of their Max HP, apply <ErosionColorInkKeywords:Perception Warp> to Command Cards of other Awakeners on the field, and shuffle 1 <Falltospace2[StateArg3]:\"Falling Upward\"> into the Draw Pile. <RetainIconKeywords:Retain>. <DepleteIconKeywords:Exhaust>"
+    Text = [[
+At the start of exploration, add 1 <Falltospace1[StateArg3]:"Mortal Sojourn"> to the deck.
+"Mortal Sojourn" (Costs 0 Arithmetica): Inflict Fixed <Corrosion:Corrosion> on all enemies equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK plus <WeaponEffect_Num:[Float:StateArg4]%> of their Max HP. Then, apply <ErosionColorInkKeywords:Perception Warp> to the Command Cards of all other Awakeners on the field, and shuffle 1 <Falltospace2[StateArg3]:"Falling Upward"> into the Draw Pile. <RetainIconKeywords:Retain>. <DepleteIconKeywords:Exhaust>]]
   },
   State_145572_Desc = {
     Text = "At the start of each turn, all other Awakeners deal <Damage:[Damage:Layer]> Pierce DMG."
@@ -3658,11 +3620,6 @@ Enemy
   State_145693_WeaponDesc = {
     Text = "Card will not enter the Discard Pile, but instead remains in your hand."
   },
-  State_145694_Desc = {Text = "—"},
-  State_145694_Name = {
-    Text = "Symbiosis with the Black Marsh"
-  },
-  State_145694_WeaponDesc = {Text = "—"},
   State_145698_Desc = {
     Text = "Prioritizes attacking the Lock-On <StatusApplier:>, and when selecting a single target, can only select the Lock-On target, ignoring Taunt and Stealth."
   },
@@ -3680,7 +3637,7 @@ After self dies, <StatusApplier:> gains "<PVPDerivativeCardKeywords_32:Come and 
     Text = "<WormGrowth1:Satiety>"
   },
   State_145710_Desc = {
-    Text = "You're a part of the Blessing~! Can be consumed by Caraboo's Exalt for a buff, stacks up to 5. Persists across battles."
+    Text = "<Italic:You're a part of the Blessing~!> Can be consumed by Caraboo's Exalt for a buff, stacks up to 5. Persists across battles."
   },
   State_145710_Name = {
     Text = "<SacrificialMark1:Offering>"
@@ -3719,28 +3676,28 @@ Ally
     Text = "Posse DEF Effect"
   },
   State_146079_Desc = {
-    Text = "Returns to hand when it leaves your hand."
+    Text = "This card returns to your hand after leaving it."
   },
   State_146079_Name = {
-    Text = "<Recycle:Recycle>"
+    Text = "<Recycle:Recall>"
   },
   State_146085_Desc = {
-    Text = "Change Card Arithmetica Before Playing This Turn"
+    Text = "This turn, Arithmetica changes before playing"
   },
   State_146085_Name = {
-    Text = "Change Card Arithmetica Before Playing This Turn"
+    Text = "This turn, Arithmetica changes before playing"
   },
   State_146085_WeaponDesc = {
-    Text = "Change the card's Arithmetica before playing."
+    Text = "Arithmetica changes before playing"
   },
   State_146086_Desc = {
-    Text = "Change Card Arithmetica Before Playing This Turn"
+    Text = "This turn, Arithmetica changes before playing"
   },
   State_146086_Name = {
-    Text = "Change Card Arithmetica Before Playing This Turn"
+    Text = "This turn, Arithmetica changes before playing"
   },
   State_146086_WeaponDesc = {
-    Text = "This card cannot be discarded or transformed."
+    Text = "Arithmetica changes before playing"
   },
   State_146117_Desc = {
     Text = "Can be consumed by \"<DerivativeCardKeywords_157:Bone of Blades>\" to gain a buff. This state can accumulate up to 15 stacks."
@@ -3769,7 +3726,7 @@ Ally
   State_146155_Desc = {
     Text = [[
 This Awakener feels great.
-The next [Layer] <plural value="[Layer] singular="Skill Card" plural="Skill Cards"> will be transformed into "Benediction?", consuming an equal number of stacks upon transformation.]]
+The next [Layer] <plural value="[Layer]" singular="Skill Card" plural="Skill Cards"> will be transformed into "Benediction?", consuming an equal number of stacks upon transformation.]]
   },
   State_146155_Name = {Text = "Blessing"},
   State_146155_WeaponDesc = {Text = "No"},
@@ -3831,7 +3788,7 @@ The next [Layer] <plural value="[Layer] singular="Skill Card" plural="Skill Card
     Text = "Team Unique: The wielder's \"Strike\" Crit. DMG +<WeaponEffect_Num:[StateArg1]%>. At the end of each turn, the wielder's next Exalt Crit. DMG is increased by a percentage equal to <WeaponEffect_Num:[StateArg2]%> of their Base Aliemus, stacking up to 5 times."
   },
   State_146452_WeaponDesc = {
-    Text = "Wielder's \"Strike\" Crit. DMG+<WeaponEffect_Num:[StateArg1]%>. At the end of the turn, the wielder's next Exalt Crit. DMG +<WeaponEffect_Num:[DescArg1]%>, stacking up to 5 times (currently benefiting by [DescArg2]%)."
+    Text = "Wielder's \"Strike\" Crit. DMG+<WeaponEffect_Num:[StateArg1]%>. at turn end, the wielder's next Exalt Crit. DMG +<WeaponEffect_Num:[DescArg1]%>, stacking up to 5 times (currently benefiting by [DescArg2]%)."
   },
   State_146456_Desc = {
     Text = "Team Unique: The wielder's \"Strike\" Crit. DMG +<WeaponEffect_Num:[StateArg1]%>."
@@ -3894,7 +3851,7 @@ The next [Layer] <plural value="[Layer] singular="Skill Card" plural="Skill Card
     Text = "Chaos · Defense"
   },
   State_146663_Desc = {
-    Text = "The next [Layer] <plural value=\"[Layer] singular=\"Strike Card\" plural=\"Stike Cards\"> of Lotan: Cetarchon take effect 1 additional time."
+    Text = "The next [Layer] <plural value=\"[Layer]\" singular=\"Strike Card\" plural=\"Stike Cards\"> of Lotan: Cetarchon take effect 1 additional time."
   },
   State_146663_Name = {
     Text = "Cetus-Devouring Storm"
@@ -3958,7 +3915,7 @@ The next [Layer] <plural value="[Layer] singular="Skill Card" plural="Skill Card
     Text = "State@Caraboo Event Add Temporary Keyflare Cap_Normal Chaos"
   },
   State_147797_Desc = {
-    Text = "May gain or lose Aliemus, <PowerIconKeywords:STR>, HP, Keyflare, and Arithmetica and draw cards."
+    Text = "May gain or lose Aliemus, HP, Keyflare, Arithmetica, and Card Draws. May also gain <PowerIconKeywords:STR> or reduce <ExhaustionIconKeywords:STR>."
   },
   State_147797_Name = {
     Text = "Pistoles de Marie"
@@ -3969,36 +3926,36 @@ The next [Layer] <plural value="[Layer] singular="Skill Card" plural="Skill Card
   State_147800_Name = {
     Text = "Pistoles de Marie"
   },
-  State_147869_Name = {
+  State_147869_Desc = {
     Text = "Draw [Layer] <plural value=\"[Layer]\" singular=\"card\" plural=\"cards\">"
   },
-  State_147870_Name = {
-    Text = "Inflict [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\"> of Weakness on all enemies"
+  State_147870_Desc = {
+    Text = "Inflict [Layer] turns of Weakness on all enemies"
   },
-  State_147871_Name = {
-    Text = "Gain [Energy:DescArg1] Aliemus"
+  State_147871_Desc = {
+    Text = "Gain [Energy:DescArg1] points of Aliemus"
   },
-  State_147872_Name = {
-    Text = "Inflict [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\"> of Vulnerable on all enemies"
+  State_147872_Desc = {
+    Text = "Cause [Layer] rounds of Vulnerability to all enemies"
   },
-  State_147873_Name = {
+  State_147873_Desc = {
     Text = "Gain [Layer] Arithmetica"
   },
-  State_147874_Name = {
-    Text = "Gain [Block:DescArg1] Shield"
+  State_147874_Desc = {
+    Text = "Gain a [Block:DescArg1] shield"
   },
   State_147962_Desc = {
-    Text = "When the player plays \"<DerivativeCardKeywords_158:Expiation>\", it only dispels 50% of <MonsterSinMarkKeywords:Sin Mark> stacks, and for each Command Card played, \"Divus: The White Night\" gains 1 stack of <MonsterSinMarkKeywords:Sin Mark>."
+    Text = "When \"<DerivativeCardKeywords_158:Expiation>\" is played, it only dispels 50% of <MonsterSinMarkKeywords:Sin Mark> stacks, and for each Command Card played, \"Divus: The White Night\" gains 1 stack of <MonsterSinMarkKeywords:Sin Mark>."
   },
   State_147962_Name = {
     Text = "Path of Ablution"
   },
   State_147967_Desc = {
-    Text = "Damage dealt by \"Divus: The White Night\" applies [DescArg1]% <BleedingIconKeywords:Bleed>."
+    Text = "\"Divus: The White Night\" inflicts [DescArg1]% of the DMG dealt as <BleedingIconKeywords:Bleed>."
   },
   State_147967_Name = {Text = "Sin Mark"},
   State_147968_Desc = {
-    Text = "Max 3 stacks. When switching to Attack Intent, the DMG dealt by \"Divus: The White Night\" +25% and consumes 1 stack."
+    Text = "Max 3 stacks. When switching to offensive intent, the DMG dealt by \"Divus: The White Night\" +25%, consume 1 stack."
   },
   State_147968_Name = {
     Text = "Atonement by Pain"
@@ -4010,53 +3967,41 @@ The next [Layer] <plural value="[Layer] singular="Skill Card" plural="Skill Card
     Text = "Divine Revelation"
   },
   State_147971_Desc = {
-    Text = "This Awakener is still not Roused... They will recover HP and gain 1 stack of <InvincibleUntilRoused:Silver Core Solidification> when about to be defeated; once Roused, they will lose the <InvincibleUntilRoused:Silver Core Solidification> stack and fight with full power."
+    Text = "This Awakener is still not Roused... They will recover HP and gain 1 stack of <InvincibleUntilRoused:Silver Core Solidification> when about to be defeated; once Roused and at turn end, they will lose the <InvincibleUntilRoused:Silver Core Solidification> stack and fight with full power."
   },
   State_147971_Name = {Text = "Not Roused"},
   State_147972_Desc = {
-    Text = "Each stack causes DMG dealt by \"Divus: The White Night\" to apply +1% <BleedingIconKeywords:Bleed>."
+    Text = "For each stack, \"Divus: The White Night\" inflicts 1% of the DMG dealt as <BleedingIconKeywords:Bleed>."
   },
   State_147972_Name = {
     Text = "<MonsterSinMarkKeywords:Sin Mark>"
   },
   State_147974_Desc = {
-    Text = "Cleared at turn start. Upon reaching 10 stacks, immediately acts after the next Card is played, removes Fervor and switches Intent to \"Sacred Heart\"."
+    Text = "Cleared at turn start. Upon reaching 10 stacks, immediately acts after the next card is played, removes Fervor and switches Intent to \"Sacred Heart\"."
   },
   State_147974_Name = {
     Text = "Temporary Fervor"
   },
   State_147975_Desc = {
-    Text = "At the start of battle, place one \"<DerivativeCardKeywords_158:Expiation>\" into hand. At turn end, gain 5 stacks of <MonsterSinMarkKeywords:Sin Mark>."
+    Text = "At battle start, place one \"<DerivativeCardKeywords_158:Expiation>\" into hand. At turn end, gain 5 stacks of <MonsterSinMarkKeywords:Sin Mark>."
   },
   State_147975_Name = {
     Text = "Lightbearer's Herald"
   },
   State_147993_Desc = {
-    Text = "Max 3 stacks. When switching to Attack Intent, the DMG dealt by \"Divus: The White Night\" +25% and consumes 1 stack."
+    Text = "Max 3 stacks. When switching to offensive intent, the DMG dealt by \"Divus: The White Night\" +25%, consume 1 stack."
   },
   State_147993_Name = {
     Text = "Atonement by Pain"
   },
   State_148020_Desc = {
-    Text = "Immune to all DMG and cannot lose HP, removed after Rouse."
+    Text = "Immune to all DMG and cannot lose HP, removed after Rouse at turn end."
   },
   State_148020_Name = {
     Text = "Silver Core Solidification"
   },
   State_148021_Name = {
     Text = "State@Monster Generic Revival Pre-Awaken Immune Clear Identifier"
-  },
-  State_148073_Name = {
-    Text = "Draw 1 card"
-  },
-  State_148074_Desc = {
-    Text = "Card will not enter the Discard Pile, but instead remains in your hand."
-  },
-  State_148074_Name = {
-    Text = "<RetainIconKeywords:Retain>"
-  },
-  State_148074_WeaponDesc = {
-    Text = "Card will not enter the Discard Pile, but instead remains in your hand."
   },
   State_148076_Name = {
     Text = "Path of Ablution Card Play Listener"
@@ -4076,9 +4021,7 @@ The next [Layer] <plural value="[Layer] singular="Skill Card" plural="Skill Card
   State_148383_Desc = {
     Text = "Max 3 stacks. If 3 stacks of \"Hatred\" are held, the next time Intent switches to \"Crimson Shackles\", switch Intent to \"Bloodthirsty Flail\" and clear \"Hatred\" instead."
   },
-  State_148383_Name = {
-    Text = "\"Resentment\""
-  },
+  State_148383_Name = {Text = "\"Hatred\""},
   State_148385_Desc = {
     Text = "Gain 2 stacks of <MonsterB05EXFever:Temporary Fervor> whenever the enemy plays a Command Card."
   },
@@ -4092,7 +4035,7 @@ The next [Layer] <plural value="[Layer] singular="Skill Card" plural="Skill Card
     Text = "Sanguine Fetters"
   },
   State_148387_Desc = {
-    Text = "This Awakener is still not Roused... They will recover HP and gain 1 stack of <InvincibleUntilRoused:Silver Core Solidification> when about to be defeated; once Roused, they will lose the <InvincibleUntilRoused:Silver Core Solidification> stack and fight with full power."
+    Text = "This Awakener is still not Roused... They will recover HP and gain 1 stack of <InvincibleUntilRoused:Silver Core Solidification> when about to be defeated; once Roused and at turn end, they will lose the <InvincibleUntilRoused:Silver Core Solidification> stack and fight with full power."
   },
   State_148387_Name = {Text = "Not Roused"},
   State_148391_Desc = {
@@ -4102,7 +4045,7 @@ The next [Layer] <plural value="[Layer] singular="Skill Card" plural="Skill Card
     Text = "Sanguine Fetters"
   },
   State_148392_Desc = {
-    Text = "Cleared at turn start. After reaching 10 stacks, act immediately after the next Card is played, remove Fervor, and switch Intent to \"Crimson Shackles\"."
+    Text = "Cleared at turn start. After reaching 10 stacks, act immediately after the next card is played, remove Fervor, and switch Intent to \"Crimson Shackles\"."
   },
   State_148392_Name = {
     Text = "Temporary Fervor"
@@ -4117,7 +4060,7 @@ The next [Layer] <plural value="[Layer] singular="Skill Card" plural="Skill Card
     Text = "Immune to all damage (including Pierce DMG) and cannot lose HP. Removed after the enemy's turn ends."
   },
   State_148395_Name = {
-    Text = "Reaper's Declaration - Bloodthirsty Flail"
+    Text = "Reaper's Declaration"
   },
   State_148421_Desc = {
     Text = "Temporarily reduce all enemies' [StateArg1] <ExhaustionIconKeywords:STR> by [Layer] <plural value=\"[Layer]\" singular=\"time\" plural=\"times\"> after 1 turn."
@@ -4171,7 +4114,7 @@ At the start of exploration, add 1 <Backupbody[StateArg3]:Soul Synchronization> 
 <RetainIconKeywords:Retain>: While in hand, this card accumulates Fixed HP Recovery (equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's CON) and <WeaponEffect_Num:[StateArg2]> Fixed Aliemus per turn. If the wielder takes fatal damage, this card prevents their death, releases all stored HP and Aliemus to them, and is then <DestructionKeywords:Destroyed>.]]
   },
   State_148513_Desc = {
-    Text = "Opponent will not discard hand cards at turn end. At the end of the turn, inflict 2 stacks of <FragileIconKeywords:Fragile>, <WeaknessIconKeywords:Weakness>, <HeavyInjuryKeywords:Blighten>, and <VulnerabilityIconKeywords:Vulnerable> state in order."
+    Text = "Opponent will not discard hand cards at turn end. at turn end, inflict 2 stacks of <FragileIconKeywords:Fragile>, <WeaknessIconKeywords:Weakness>, <HeavyInjuryKeywords:Blighten>, and <VulnerabilityIconKeywords:Vulnerable> state in order."
   },
   State_148513_Name = {
     Text = "Voices from Beyond"
@@ -4182,19 +4125,13 @@ At the start of exploration, add 1 <Backupbody[StateArg3]:Soul Synchronization> 
   State_148520_Name = {
     Text = "Fettered Malice"
   },
-  State_148522_Desc = {
-    Text = "Team Unique: The Shield and STR granted by the wielder's \"Exalt\" +<WeaponEffect_Num:[StateArg1]%>."
-  },
-  State_148524_Desc = {
-    Text = "Team Unique: Shield and STR granted by the wielder's \"Exalt\" +<WeaponEffect_Num:[StateArg1]%>. Shield from the wielder's \"Defense\" +<WeaponEffect_Num:[StateArg2]%>. After the wielder plays \"Defense\", gain STR equal to <WeaponEffect_Num:[StateArg3]%> of the wielder's ATK."
-  },
   State_148540_Desc = {
     Text = "Delay[Layer] : The [StateArg1] <plural value=\"[StateArg1]\" singular=\"Command Card\" plural=\"Command Cards\"> with the highest Arithmetica Cost for <AwakerName:[DescArg1]> have their Arithmetica Cost -[StateArg2]."
   },
   State_148540_Name = {
     Text = "Mirror of Foresight - Delay[Layer]"
   },
-  State_148541_Name = {
+  State_148541_Desc = {
     Text = "Remove the \"Stagnation\" effect from the selected Awakener's card in hand"
   },
   State_148544_Desc = {
@@ -4215,7 +4152,7 @@ At the start of exploration, add 1 <Backupbody[StateArg3]:Soul Synchronization> 
   State_148548_Name = {
     Text = "Absorbed in Reflection"
   },
-  State_148549_Name = {
+  State_148549_Desc = {
     Text = "Trigger all \"Prepare\" effects of cards in hand"
   },
   State_148553_Desc = {
@@ -4254,11 +4191,11 @@ At the start of exploration, add 1 <Backupbody[StateArg3]:Soul Synchronization> 
   State_148561_Name = {
     Text = "<ExclamationPointColour:Twisted Wish>"
   },
-  State_148562_Name = {
+  State_148562_Desc = {
     Text = "The selected Awakener gains 10 Aliemus"
   },
   State_148563_Desc = {
-    Text = "Delay[Layer] : <AwakerName:[DescArg1]>'s next Exalt gains [StateArg1]% increased Shield and HP Recovery."
+    Text = "Delay[Layer] : <AwakerName:[DescArg1]>'s next Exalt Final Shield Generation and HP Recovery +[StateArg1]%."
   },
   State_148563_Name = {
     Text = "Feather of Justice - Delay[Layer]"
@@ -4270,7 +4207,7 @@ At the start of exploration, add 1 <Backupbody[StateArg3]:Soul Synchronization> 
     Text = "Thread of Fate"
   },
   State_148569_Desc = {
-    Text = "<AwakerName:[DescArg1]>'s next Exalt gains [Layer]% increased Shield and HP Recovery."
+    Text = "<AwakerName:[DescArg1]>'s next Exalt Final Shield Generation and HP Recovery +[Layer]%."
   },
   State_148569_Name = {
     Text = "Feather of Justice"
@@ -4287,8 +4224,33 @@ At the start of exploration, add 1 <Backupbody[StateArg3]:Soul Synchronization> 
   State_148574_Name = {
     Text = "Thread of Fate - Delay[Layer]"
   },
-  State_148575_Name = {
+  State_148575_Desc = {
     Text = "The selected Awakener gains 20 Aliemus"
+  },
+  State_148973_WeaponDesc = {Text = "—"},
+  State_148975_Desc = {
+    Text = "Card will not enter the Discard Pile, but instead remains in your hand."
+  },
+  State_148975_Name = {
+    Text = "<RetainIconKeywords:Retain>"
+  },
+  State_148975_WeaponDesc = {
+    Text = "Card will not enter the Discard Pile, but instead remains in your hand."
+  },
+  State_148978_Desc = {
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
+  },
+  State_148978_Name = {
+    Text = "Ogier: Oathbound SR (Temporary Text)"
+  },
+  State_148980_Desc = {
+    Text = "Draw 1 card"
+  },
+  State_148985_Desc = {
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
+  },
+  State_148985_Name = {
+    Text = "Ogier: Oathbound Signature Weapon (Temporary Text)"
   },
   State_149089_Name = {
     Text = "State@Lantern Hound Small Devour Aliemus Marker"
@@ -4298,10 +4260,10 @@ At the start of exploration, add 1 <Backupbody[StateArg3]:Soul Synchronization> 
   },
   State_149092_Name = {Text = "Devour"},
   State_149094_Desc = {
-    Text = "Team Unique: The Base Shield generated by the wielder's Exalt +<WeaponEffect_Num:[StateArg1]%>. After the wielder plays a Command Card that inflicts <WeaknessIconKeywords:Weakness>, the Base Shield generated by the next equipment Command Card +<WeaponEffect_Num:[StateArg1]%>. Cannot stack. When using \"Crimson Furnace\", draw the wielder's skill card with the highest Arithmetica Cost, <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[StateArg1]%>, 3-turn cooldown."
+    Text = "Team Unique: The wielder's Exalt generates +<WeaponEffect_Num:[StateArg1]%> Base Shield. After the wielder plays a Command Card that inflicts <WeaknessIconKeywords:Weakness>, their next Command Card generates +<WeaponEffect_Num:[StateArg1]%> Base Shield. Upon using \"Crimson Furnace\", draw the wielder's Skill Card with the highest Arithmetica Cost and <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[StateArg1]>. 3-turn cooldown."
   },
   State_149094_WeaponDesc = {
-    Text = "The wielder's Exalt Base Shield +<WeaponEffect_Num:[StateArg1]%>. After the wielder plays a Command Card that inflicts <WeaknessIconKeywords:Weakness>, their Command Card Base Shield +<WeaponEffect_Num:[StateArg1]%>. When using \"Crimson Furnace\", Draw the wielder's Skill Card with the highest Arithmetica Cost, <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num: [StateArg1]>, 3-turn cooldown."
+    Text = "The wielder's Exalt generates +<WeaponEffect_Num:[StateArg1]%> Base Shield. After the wielder plays a Command Card that inflicts <WeaknessIconKeywords:Weakness>, their next Command Card generates +<WeaponEffect_Num:[StateArg1]%> Base Shield. Upon using \"Crimson Furnace\", draw the wielder's Skill Card with the highest Arithmetica Cost and <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[StateArg1]>. 3-turn cooldown."
   },
   State_149122_Desc = {
     Text = "Upon death, immediately summon a random \"The Hati Pack\" or \"The Skroll Pack\" with its \"Cluster Effect\" reduced by 1 stack."
@@ -4375,7 +4337,7 @@ At the start of exploration, add 1 <Backupbody[StateArg3]:Soul Synchronization> 
     Text = "<WormGrowth2:Satiety>"
   },
   State_149172_Desc = {
-    Text = "Team Unique: After the wielder plays a Command Card that inflicts <WeaknessIconKeywords:Weakness>, the Base Shield generated by the next equipment Command Card +<WeaponEffect_Num:[StateArg1]%>. Cannot stack."
+    Text = "Team Unique: After the wielder plays a Command Card that inflicts <WeaknessIconKeywords:Weakness>, the Base Shield generated by the next equipment Command Card +<WeaponEffect_Num:[StateArg1]>. Cannot stack."
   },
   State_149172_WeaponDesc = {
     Text = "After the wielder plays a Command Card that inflicts <WeaknessIconKeywords:Weakness>, their next Command Card Base Shield +<WeaponEffect_Num:[StateArg1]%>."
@@ -4513,7 +4475,7 @@ At the start of exploration, add 1 <Backupbody[StateArg3]:Soul Synchronization> 
     Text = "Exalt DMG taken +50%"
   },
   State_149265_Desc = {
-    Text = "Upon death, immediately summon a random \"Wendigo\", reducing its \"Cluster Effect\" by 1 stack."
+    Text = "Upon death, immediately summon \"The Snowdrifters\" or \"The Flamebounds\", reducing its \"Cluster Effect\" by 1 stack."
   },
   State_149265_Name = {
     Text = "Cluster Effect"
@@ -4531,7 +4493,7 @@ At the start of exploration, add 1 <Backupbody[StateArg3]:Soul Synchronization> 
     Text = "Shadow Shroud"
   },
   State_149270_Desc = {
-    Text = "Upon death, immediately summon a random \"Wendigo\", reducing its \"Cluster Effect\" by 1 stack."
+    Text = "Upon death, immediately summon \"The Snowdrifters\" or \"The Flamebounds\", reducing its \"Cluster Effect\" by 1 stack."
   },
   State_149270_Name = {
     Text = "Cluster Effect"
@@ -4540,7 +4502,7 @@ At the start of exploration, add 1 <Backupbody[StateArg3]:Soul Synchronization> 
     Text = "State@Lantern Prayer Stagnation Stack Record"
   },
   State_149391_Desc = {
-    Text = "This Awakener is still not Roused... They will recover HP and gain 1 stack of <InvincibleUntilRoused:Silver Core Solidification> when about to be defeated; once Roused, they will lose the <InvincibleUntilRoused:Silver Core Solidification> stack and fight with full power."
+    Text = "This Awakener is still not Roused... They will recover HP and gain 1 stack of <InvincibleUntilRoused:Silver Core Solidification> when about to be defeated; once Roused and at turn end, they will lose the <InvincibleUntilRoused:Silver Core Solidification> stack and fight with full power."
   },
   State_149391_Name = {Text = "Not Roused"},
   State_149398_Desc = {
@@ -4557,7 +4519,7 @@ At the start of exploration, add 1 <Backupbody[StateArg3]:Soul Synchronization> 
     Text = "Cannot Critical Hit, not considered Base DMG, and not affected by Final DMG bonuses or similar effects."
   },
   State_149418_Name = {
-    Text = "<RealDamage:Fixed DMG>"
+    Text = "<RealDamage:Fixed Damage>"
   },
   State_149419_Name = {
     Text = "<Rune_6:Bastion>"
@@ -4605,7 +4567,7 @@ Trigger following effects after 2 turns:
 Gain [DescArg1] Arithmetica.
 Gain [DescArg2] STR.
 Gain [DescArg3] Keyflare.
-Gain [DescArg5] Aliemus.
+Gain [DescArg5] Fixed Aliemus.
 Draw [DescArg6] <plural value="[DescArg6]" singular="card" plural="cards">.
 Gain [DescArg7] Temporary DMG Amplification.
 Temporarily reduce all enemies' STR by [DescArg4].]]
@@ -4619,7 +4581,7 @@ Trigger following effects after 1 turn:
 Gain [DescArg1] Arithmetica.
 Gain [DescArg2] STR.
 Gain [DescArg3] Keyflare.
-Gain [DescArg5] Aliemus.
+Gain [DescArg5] Fixed Aliemus.
 Draw [DescArg6] <plural value="[DescArg6]" singular="card" plural="cards">.
 Gain [DescArg7] Temporary DMG Amplification.
 Temporarily reduce all enemies' STR by [DescArg4].]]
@@ -4701,7 +4663,7 @@ Temporarily reduce all enemies' STR by [DescArg4].]]
     Text = "Honeyed Deceit"
   },
   State_149744_Desc = {
-    Text = "The next [Layer] Blessing played will not trigger negative effect"
+    Text = "Caraboo's next [Layer] \"Blessings\" will not trigger \"Price\" effects."
   },
   State_149744_Name = {
     Text = "Fairy's Blessing"
@@ -4724,35 +4686,17 @@ Temporarily reduce all enemies' STR by [DescArg4].]]
   State_149782_Name = {
     Text = "Protean Fruit"
   },
-  State_149787_Desc = {
-    Text = "For each stack, the Final DMG of Oath-Breaker·Ogier's Command Cards is boosted by [DescArg2]%. At the start of the turn, Draw -1. Crit. DMG is boosted by [DescArg3]%. Max [DescArg1] stacks. Not cleared at the end of battle."
-  },
-  State_149787_Name = {
-    Text = "<KuangNu:Undercurrent>"
-  },
-  State_149788_Desc = {
-    Text = "When playing Oath-Breaker·Ogier's \"Skill\", consume 1 stack to Draw 1 \"Defense\" card, which gains Retain before the next play. Maximum [DescArg1] stacks. Not cleared at the end of battle."
-  },
-  State_149788_Name = {
-    Text = "<ShuZui:Self-Guilt>"
-  },
   State_149789_Desc = {
-    Text = "For each layer, the Final DMG of Vow of Darkness·Ogier's Command Cards is increased by 33%, and the number of cards drawn at the start of the round is reduced by 1. Maximum [DescArg1] layers. Not cleared at the end of battle."
+    Text = "Each stack increases the Final DMG of Ogier: Oathbound's Command Cards by 33% and reduces turn-start draw by 1. Max [DescArg1] stacks. \"Undertow\" persists between battles."
   },
   State_149789_Name = {
-    Text = "<KuangNu:Undercurrent>"
-  },
-  State_149790_Desc = {
-    Text = "For each stack, the Final DMG of Oath-Breaker·Ogier's Command Cards is boosted by [DescArg2]%. At the start of the turn, Draw -1. Max [DescArg1] stacks. Not cleared at the end of battle."
-  },
-  State_149790_Name = {
-    Text = "<KuangNu:Undercurrent>"
+    Text = "<AnYong:Undertow>"
   },
   State_149791_Desc = {
-    Text = "When playing Oath-Breaker·Ogier's \"Skill\", consume 1 stack to Draw 1 \"Defense\" card, which gains Retain before the next play. Maximum [DescArg1] stacks. Not cleared at the end of battle."
+    Text = "When a \"Skill\" of Ogier: Oathbound is played, consume 1 stack to draw 1 of his Defense cards. The drawn card gains Retain until it is played. Max [DescArg1] stacks. \"Guilt\" persists between battles."
   },
   State_149791_Name = {
-    Text = "<ShuZui:Self-Guilt>"
+    Text = "<ZiZui:Guilt>"
   },
   State_149814_Desc = {
     Text = "Temp.DMG Amplification +[Layer]."
@@ -4761,7 +4705,7 @@ Temporarily reduce all enemies' STR by [DescArg4].]]
     Text = "Temporary DMG Amplification"
   },
   State_149819_Desc = {
-    Text = "Immune to all Damage"
+    Text = "Immune to all damage"
   },
   State_149819_Name = {Text = "Immune"},
   State_149892_Desc = {
@@ -4770,49 +4714,73 @@ Temporarily reduce all enemies' STR by [DescArg4].]]
   State_149892_Name = {
     Text = "Serene Truth"
   },
+  State_149913_Desc = {
+    Text = "Before the end of the turn, reflects own <WeaknessIconKeywords:Weakness> and <VulnerabilityIconKeywords:Vulnerable> states to the enemy. [Critically damaged, cannot take effect]"
+  },
   State_149913_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_Tinct Damaged"
+    Text = "(Broken) Mirror of Foresight"
+  },
+  State_149914_Desc = {
+    Text = "Protected with 50 stacks of Mist Shield. Removes 0 Keyflare from the enemy at turn end. [Completely destroyed, cannot take effect, cannot be repaired]"
   },
   State_149914_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_William Damaged"
+    Text = "(Broken) Key of Goetia"
+  },
+  State_149915_Desc = {
+    Text = "Protected with 50 stacks of Mist Shield. Removes 350 Keyflare from the enemy at turn end. [Permanently destroyed after casting \"Reforge: Silver Key\"]"
   },
   State_149915_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_William"
+    Text = "Key of Goetia"
+  },
+  State_149916_Desc = {
+    Text = "At the start of the turn, gain a <CardKeyWord:Frost Shield> equal to 0% of Max HP. [Severely damaged, cannot take effect]"
   },
   State_149916_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_Castor Damaged"
+    Text = "(Broken) Feather of Justice"
+  },
+  State_149917_Desc = {
+    Text = "Deals DMG with an additional 0% <BleedingIconKeywords:Bleed>. [Severely damaged, cannot take effect]"
   },
   State_149917_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_Chain Helot Damaged"
+    Text = "(Broken) Eye of Ruin"
   },
-  State_149918_Name = {
-    Text = "State@Macrophage Worm Turn Start Test"
+  State_149919_Desc = {
+    Text = "Before the end of the turn, reflects own <WeaknessIconKeywords:Weakness> and <VulnerabilityIconKeywords:Vulnerable> states to the enemy. [Destroyed after fully blocking the enemy's attacks for 1 turn]"
   },
   State_149919_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_Tinct"
+    Text = "Mirror of Foresight"
+  },
+  State_149920_Desc = {
+    Text = "Inflicts [DescArg1] stacks of <MonsterCutKeywords:Final Verdict> each turn. [Destroyed and clears Bottomless Scar upon gaining Bottomless Scar]"
   },
   State_149920_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_Arachne"
+    Text = "Thread of Fate"
+  },
+  State_149921_Desc = {
+    Text = "Inflicts [DescArg1] stacks of <MonsterCutKeywords:Final Verdict> each turn. [Severely damaged, cannot take effect]"
   },
   State_149921_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_Arachne Damaged"
+    Text = "(Broken) Thread of Fate"
+  },
+  State_149922_Desc = {
+    Text = "At the start of the turn, gain a <CardKeyWord:Frost Shield> equal to 3% of Max HP ([DescArg2]). [Destroyed after breaking <CardKeyWord:Frost Shield> 2 times, [DescArg1] remaining]"
   },
   State_149922_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_Castor"
+    Text = "Feather of Justice"
+  },
+  State_149923_Desc = {
+    Text = "Deals DMG with an additional 35% <BleedingIconKeywords:Bleed>. [Destroyed after releasing Exalt 5 times, [DescArg1] remaining]"
   },
   State_149923_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_Chain Helot"
+    Text = "Eye of Ruin"
   },
   State_149930_Desc = {
-    Text = "For each stack, Oath-Breaker·Ogier's Command Cards have their Final DMG increased by 50%. At the start of the turn, Draw count -1. Maximum [DescArg1] stacks. Not cleared at the end of battle."
+    Text = "Each stack increases the Final DMG of Ogier: Oathbound's Command Cards by 50% and reduces turn-start draw by 1. Max [DescArg1] stacks. \"Undertow\" persists between battles."
   },
   State_149930_Name = {
-    Text = "<KuangNu2:Undercurrent>"
+    Text = "<AnYong2:Undertow>"
   },
   State_149931_Desc = {
-    Text = "There are 7 types of Effects, including: gain Strength, Draw, gain Arithmetica, gain Keyflare, temporarily increase DMG Amplification, all Awakeners gain Aliemus, and temporarily reduce all enemies' Strength."
-  },
-  State_149931_Name = {
     Text = "<Blessing:Gift>"
   },
   State_149933_Name = {
@@ -4826,6 +4794,950 @@ Temporarily reduce all enemies' STR by [DescArg4].]]
   },
   State_149939_Name = {
     Text = "Sanguine Fetters"
+  },
+  State_150110_Desc = {
+    Text = "When dealing unblocked DMG, convert 5% into <IntoxicationIconKeywords:Poison> and increase own Max HP by 1%. Whenever HP is lost, only lose up to 5%  ([DescArg1]) Max HP each time."
+  },
+  State_150110_Name = {
+    Text = "Fruit of Temptation"
+  },
+  State_150116_Desc = {
+    Text = "Clears at the start of the turn. Upon reaching 10 stacks, act immediately after playing the next card and switch to the next intent."
+  },
+  State_150116_Name = {
+    Text = "Temporary Fervor"
+  },
+  State_150118_Desc = {
+    Text = "Start with 10 stacks of Temporary Fervor. For every instance of Active DMG taken, gain 1 stack of Temporary Fervor."
+  },
+  State_150118_Name = {
+    Text = "Agonized Frenzy"
+  },
+  State_150121_Desc = {
+    Text = "Start with 10 stacks of Temporary Fervor. For every instance of Active DMG taken, gain 1 stack of Temporary Fervor."
+  },
+  State_150121_Name = {
+    Text = "Agonized Frenzy"
+  },
+  State_150413_Desc = {
+    Text = "Clears at the start of the turn. Upon reaching 10 stacks, act immediately after playing the next card and switch to the next intent."
+  },
+  State_150413_Name = {
+    Text = "Temporary Fervor"
+  },
+  State_150441_Desc = {
+    Text = "Cannot act. Removes 1 stack at turn end."
+  },
+  State_150441_Name = {
+    Text = "Omni-Suffocation"
+  },
+  State_150483_Name = {
+    Text = "Highest-DMG Awakener"
+  },
+  State_150484_Name = {
+    Text = "Highest-DMG Awakener"
+  },
+  State_150488_Desc = {
+    Text = "Test display"
+  },
+  State_150488_Name = {
+    Text = "State@Macrophage Worm Current Treasure Count"
+  },
+  State_150510_Desc = {
+    Text = "<RetainIconKeywordsColour:Gather [Layer]>"
+  },
+  State_150512_Desc = {
+    Text = "<RetainIconKeywordsColour:Gather [Layer]>"
+  },
+  State_150534_Desc = {
+    Text = "Gain Ancient Embers equal to 1% of Max HP each turn. Make the enemy gain <BoneHitKeywords:Scathe> equal to 15% of their Max HP each turn."
+  },
+  State_150534_Name = {Text = "Scatter"},
+  State_150541_Name = {
+    Text = "Seven-Star Alignment"
+  },
+  State_150543_Desc = {
+    Text = "Cannot act. Removes 1 stack at turn end."
+  },
+  State_150543_Name = {
+    Text = "Omni-Suffocation"
+  },
+  State_150544_Desc = {
+    Text = "If you have 2 cards of the same name in hand, merge and upgrade the cards of the same name."
+  },
+  State_150544_Name = {Text = "Gather 2"},
+  State_150620_Name = {
+    Text = "Mirror of Foresight"
+  },
+  State_150634_Desc = {
+    Text = "Cannot act. [DescArg1] turns left."
+  },
+  State_150634_Name = {
+    Text = "Omni-Suffocation"
+  },
+  State_150861_Desc = {
+    Text = "<FeverTips:Enemy acts immediately after being played>"
+  },
+  State_151359_Name = {
+    Text = "<IntoxicationColour:Poison>"
+  },
+  State_151504_Desc = {
+    Text = [[
+Test. Player stat, optional.
+Modifies the <BlueKeyWord:test_gcrbf_target_flg> stat.
+0=Do not calculate target, 1=Front-row enemy, 2=Back-row enemy, 3=Random enemy.]]
+  },
+  State_151504_Name = {
+    Text = "Test · Target Flag"
+  },
+  State_151505_Desc = {
+    Text = [[
+Test. Player stat, optional.
+Modifies the <BlueKeyWord:test_gcrbf_caster_flg> stat.
+0=Default caster, 1/2/3/4=Awakener position index, 5=Player.]]
+  },
+  State_151505_Name = {
+    Text = "Test · Caster Flag"
+  },
+  State_151506_Desc = {
+    Text = [[
+Test. Player stat, required.
+Modifies the <BlueKeyWord:test_gcrbf_fm_flg> stat.
+1=Damage, 2=Heal, 3=Shield, 4=Aliemus, 5=Poison, 6=Strength, 7=Wound, 8=Counter, 9=Judgment, 10=Drain, 11=Corrosion.]]
+  },
+  State_151506_Name = {
+    Text = "Test · Type Flag"
+  },
+  State_151523_Desc = {
+    Text = "Each time damage is dealt this turn, deals [DescArg1]% <PowerIconKeywords:Temporary STR> as <FixedDamage:Pure DMG> to the target."
+  },
+  State_151523_Name = {
+    Text = "Lemuria Rally"
+  },
+  State_151539_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Necrovia Aura>"
+  },
+  State_151540_Desc = {
+    Text = "The first Command Card each turn costs [Layer] less Arithmetica."
+  },
+  State_151540_Name = {
+    Text = "<School_4:Theater of Fate Aura>"
+  },
+  State_151541_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Necrovia Aura>, <Unit7Resonance_Tips2: Lemuria Aura>"
+  },
+  State_151542_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips3: Theater of Fate Aura>"
+  },
+  State_151543_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Necrovia Aura>, <Unit7Resonance_Tips3: Theater of Fate Aura>"
+  },
+  State_151544_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Necrovia Aura>, <Unit7Resonance_Tips2: Lemuria Aura>, <Unit7Resonance_Tips3: Theater of Fate Aura>"
+  },
+  State_151545_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips2: Lemuria Aura>, <Unit7Resonance_Tips3: Theater of Fate Aura>"
+  },
+  State_151546_WeaponDesc = {
+    Text = "Arithmetica changes before playing"
+  },
+  State_151547_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips2: Lemuria Aura>"
+  },
+  State_151550_Desc = {
+    Text = "The first Command Card each turn costs [DescArg1] less Arithmetica. Consumed after rallying a faction."
+  },
+  State_151550_Name = {
+    Text = "<Unit7Resonance_Tips3: Theater of Fate Aura>"
+  },
+  State_151551_Desc = {
+    Text = "At the end of the round, deals damage equal to [DescArg1]% of their Max HP to the enemy with the highest HP. Consumed after gathering factions."
+  },
+  State_151551_Name = {
+    Text = "<Unit7Resonance_Tips2: Lemuria Aura>"
+  },
+  State_151552_Desc = {
+    Text = "After the turn ends, all Awakeners gain [DescArg1] Aliemus, consumed after rallying a faction."
+  },
+  State_151552_Name = {
+    Text = "<Unit7Resonance_Tips1: Necrovia Aura>"
+  },
+  State_151569_Desc = {
+    Text = "Test. Return value of the interface Calculate Result by Formula."
+  },
+  State_151569_Name = {
+    Text = "Test · Formula Result"
+  },
+  State_151909_Desc = {
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
+  },
+  State_151909_Name = {
+    Text = "The Seer's Riddle"
+  },
+  State_151910_Desc = {
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
+  },
+  State_151910_Name = {
+    Text = "She and Her Tree Hole"
+  },
+  State_151922_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips4: God King Aura>"
+  },
+  State_151923_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Necrovia Aura>, <Unit7Resonance_Tips4: God King Aura>"
+  },
+  State_151924_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips2: Lemuria Aura>, <Unit7Resonance_Tips4: God King Aura>"
+  },
+  State_151925_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Necrovia Aura>, <Unit7Resonance_Tips2: Lemuria Aura>, <Unit7Resonance_Tips4: God King Aura>"
+  },
+  State_151926_Desc = {
+    Text = "At turn end, all Command Cards with Prepare in hand cost [DescArg1] less Arithmetica. Consumed after rallying a faction."
+  },
+  State_151926_Name = {
+    Text = "<Unit7Resonance_Tips4: God-King Aura>"
+  },
+  State_151927_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips3: Theater of Fate Aura>, <Unit7Resonance_Tips4: God King Aura>"
+  },
+  State_151929_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips2: Lemuria Aura>, <Unit7Resonance_Tips3: Theater of Fate Aura>, <Unit7Resonance_Tips4: God King Aura>"
+  },
+  State_151930_Desc = {
+    Text = "The next Exalt of any Awakener is treated as an Over-Exaltation. If it is already an Over-Exaltation, restore 100% Base Aliemus instead. After it is released, draw all of that Awakener's Command Cards and set their Arithmetica Cost to 0."
+  },
+  State_151930_Name = {
+    Text = "Proof of the God-King"
+  },
+  State_151931_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Necrovia Aura>, <Unit7Resonance_Tips2: Lemuria Aura>, <Unit7Resonance_Tips3: Theater of Fate Aura>, <Unit7Resonance_Tips4: God King Aura>"
+  },
+  State_151932_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Necrovia Aura>, <Unit7Resonance_Tips3: Theater of Fate Aura>, <Unit7Resonance_Tips4: God King Aura>"
+  },
+  State_151948_Desc = {
+    Text = "Trigger +[DescArg1] <plural value=\"[DescArg1]\" singular=\"time\" plural=\"times\">"
+  },
+  State_151950_Desc = {
+    Text = "Gained Aliemus [Layer] times via \"Skill\" this round."
+  },
+  State_151950_Name = {Text = "Whisper"},
+  State_151995_Desc = {
+    Text = "After unleashing the next Posse, restore 10% Max HP."
+  },
+  State_151995_Name = {
+    Text = "Clementine Support"
+  },
+  State_152002_Desc = {
+    Text = [[
+Each stack makes their "Command Cards" count as having [DescArg2] <plural value="[DescArg2]" singular="stack" plural="stacks"> of <PowerKeywords:Enhance>, stacking up to 5 times.
+When a total of 5/10/15/20/25 stacks have been gained in this exploration, generate 1 <Chongzubiaoben:"Insect Taxidermy"> and permanently add it to the deck. (Total gained: [DescArg3])]]
+  },
+  State_152002_Name = {
+    Text = "Diagnostic Records"
+  },
+  State_152003_Desc = {
+    Text = "This turn, each time the wielder takes Active or Tentacle DMG, they gain 1 stack of \"Diagnostic Records\" at the start of next turn. Each stack makes their \"Command Cards\" count as having [DescArg1] <plural value=\"[DescArg1]\" singular=\"stack\" plural=\"stacks\"> of <PowerKeywords:Enhance>, stacking up to 5 times. Removed at turn end."
+  },
+  State_152003_Name = {Text = "Diagnosis"},
+  State_152004_Desc = {
+    Text = [[
+Each stack makes their "Command Cards" count as having [DescArg2] <plural value="[DescArg2]" singular="stack" plural="stacks"> of <PowerKeywords:Enhance>, stacking up to 5 times.
+When a total of 5/10/15/20/25 stacks have been gained in this exploration, generate 1 <Chongzubiaoben:"Insect Taxidermy"> and permanently add it to the deck. (Total gained: [DescArg3])]]
+  },
+  State_152004_Name = {
+    Text = "Diagnostic Records"
+  },
+  State_152006_Desc = {
+    Text = "This turn, each time the wielder takes Active or Tentacle DMG, they gain 1 stack of \"Diagnostic Records\" at the start of next turn. Each stack makes their \"Command Cards\" count as having [DescArg1] <plural value=\"[DescArg1]\" singular=\"stack\" plural=\"stacks\"> of <PowerKeywords:Enhance>, stacking up to 5 times. Removed at turn end."
+  },
+  State_152006_Name = {Text = "Diagnosis"},
+  State_152007_Desc = {
+    Text = "This turn, each time the wielder takes Active or Tentacle DMG, they gain 1 stack of \"Diagnostic Records\" at the start of next turn. Each stack makes their \"Command Cards\" count as having [DescArg1] <plural value=\"[DescArg1]\" singular=\"stack\" plural=\"stacks\"> of <PowerKeywords:Enhance>, stacking up to 5 times. Removed at turn end."
+  },
+  State_152007_Name = {Text = "Diagnosis"},
+  State_152008_Desc = {
+    Text = [[
+Each stack makes their "Command Cards" count as having [DescArg2] <plural value="[DescArg2]" singular="stack" plural="stacks"> of <PowerKeywords:Enhance>, stacking up to 5 times.
+When a total of 5/10/15/20/25 stacks have been gained in this exploration, generate 1 <Chongzubiaoben:"Insect Taxidermy"> and permanently add it to the deck. (Total gained: [DescArg3])]]
+  },
+  State_152008_Name = {
+    Text = "Diagnostic Records"
+  },
+  State_152009_Desc = {
+    Text = [[
+Each stack makes their "Command Cards" count as having [DescArg2] <plural value="[DescArg2]" singular="stack" plural="stacks"> of <PowerKeywords:Enhance>, stacking up to 5 times.
+When a total of 5/10/15/20/25 stacks have been gained in this exploration, generate 1 <Chongzubiaoben:"Insect Taxidermy"> and permanently add it to the deck. (Total gained: [DescArg3])]]
+  },
+  State_152009_Name = {
+    Text = "Diagnostic Records"
+  },
+  State_152010_Desc = {
+    Text = "This turn, each time the wielder takes Active or Tentacle DMG, they gain 1 stack of \"Diagnostic Records\" at the start of next turn. Each stack makes their \"Command Cards\" count as having [DescArg1] <plural value=\"[DescArg1]\" singular=\"stack\" plural=\"stacks\"> of <PowerKeywords:Enhance>, stacking up to 5 times. Removed at turn end."
+  },
+  State_152010_Name = {Text = "Diagnosis"},
+  State_152011_Desc = {
+    Text = "This turn, each time the wielder takes Active or Tentacle DMG, they gain 1 stack of \"Diagnostic Records\" at the start of next turn. Each stack makes their \"Command Cards\" count as having [DescArg1] <plural value=\"[DescArg1]\" singular=\"stack\" plural=\"stacks\"> of <PowerKeywords:Enhance>, stacking up to 5 times. Removed at turn end."
+  },
+  State_152011_Name = {Text = "Diagnosis"},
+  State_152012_Desc = {
+    Text = "This turn, each time the wielder takes Active or Tentacle DMG, they gain 1 stack of \"Diagnostic Records\" at the start of next turn. Each stack makes their \"Command Cards\" count as having [DescArg1] <plural value=\"[DescArg1]\" singular=\"stack\" plural=\"stacks\"> of <PowerKeywords:Enhance>, stacking up to 5 times. Removed at turn end."
+  },
+  State_152012_Name = {Text = "Diagnosis"},
+  State_152013_Desc = {
+    Text = [[
+Each stack makes the holder's "Command Cards" count as having [DescArg2] <plural value="[DescArg2]" singular="stack" plural="stacks"> of <PowerKeywords:Enhance>, stacking up to 5 times.
+When a total of 5/10/15/20/25 stacks have been gained in this exploration, generate 1 <Chongzubiaoben:"Insect Taxidermy"> and permanently add it to the deck.]]
+  },
+  State_152013_Name = {
+    Text = "Diagnostic Records"
+  },
+  State_152014_Desc = {
+    Text = "This turn, each time the wielder takes Active or Tentacle DMG, they gain 1 stack of \"Diagnostic Records\" at the start of next turn. Each stack makes their \"Command Cards\" count as having [DescArg1] <plural value=\"[DescArg1]\" singular=\"stack\" plural=\"stacks\"> of <PowerKeywords:Enhance>, stacking up to 5 times. Removed at turn end."
+  },
+  State_152014_Name = {Text = "Diagnosis"},
+  State_152015_Desc = {
+    Text = "This turn, each time the wielder takes Active or Tentacle DMG, they gain 1 stack of \"Diagnostic Records\" at the start of next turn. Each stack makes their \"Command Cards\" count as having [DescArg1] <plural value=\"[DescArg1]\" singular=\"stack\" plural=\"stacks\"> of <PowerKeywords:Enhance>, stacking up to 5 times. Removed at turn end."
+  },
+  State_152015_Name = {Text = "Diagnosis"},
+  State_152016_Desc = {
+    Text = [[
+Each stack makes the holder's "Command Cards" count as having [DescArg2] <plural value="[DescArg2]" singular="stack" plural="stacks"> of <PowerKeywords:Enhance>, stacking up to 5 times.
+When a total of 5/10/15/20/25 stacks have been gained in this exploration, generate 1 <Chongzubiaoben:"Insect Taxidermy"> and permanently add it to the deck.]]
+  },
+  State_152016_Name = {
+    Text = "Diagnostic Records"
+  },
+  State_152017_Desc = {
+    Text = [[
+Each stack makes the holder's "Command Cards" count as having [DescArg2] <plural value="[DescArg2]" singular="stack" plural="stacks"> of <PowerKeywords:Enhance>, stacking up to 5 times.
+When a total of 5/10/15/20/25 stacks have been gained in this exploration, generate 1 <Chongzubiaoben:"Insect Taxidermy"> and permanently add it to the deck.]]
+  },
+  State_152017_Name = {
+    Text = "Diagnostic Records"
+  },
+  State_152018_Desc = {
+    Text = [[
+Each stack makes the holder's "Command Cards" count as having [DescArg2] <plural value="[DescArg2]" singular="stack" plural="stacks"> of <PowerKeywords:Enhance>, stacking up to 5 times.
+When a total of 5/10/15/20/25 stacks have been gained in this exploration, generate 1 <Chongzubiaoben:"Insect Taxidermy"> and permanently add it to the deck.]]
+  },
+  State_152018_Name = {
+    Text = "Diagnostic Records"
+  },
+  State_152061_Desc = {
+    Text = "STR generated by all Awakeners +[DescArg1]%."
+  },
+  State_152061_Name = {Text = "Sprint"},
+  State_152062_Desc = {
+    Text = "Team Unique: The wielder's \"Exalt\" generates +<WeaponEffect_Num:[StateArg1]%> Base Shield and Fixed STR."
+  },
+  State_152064_Desc = {
+    Text = "Each stack increases the Final DMG of Ogier: Oathbound's Command Cards by [DescArg2]%, reduces turn-start draw by 1, and grants Ogier: Oathbound +[DescArg3]% Crit. DMG. Max [DescArg1] stacks. \"Undertow\" persists between battles."
+  },
+  State_152064_Name = {
+    Text = "<AnYong1:Undertow>"
+  },
+  State_152067_Desc = {
+    Text = "\"Defense\" Shield +64%, and gain Temporary STR equal to 32% of current Permanent STR."
+  },
+  State_152067_Name = {
+    Text = "Charge unto Glory"
+  },
+  State_152068_Desc = {
+    Text = "When a \"Skill\" of Ogier: Oathbound is played, consume 1 stack to draw 1 of his Defense cards. The drawn card gains Retain until it is played. Max [DescArg1] stacks. \"Guilt\" persists between battles."
+  },
+  State_152068_Name = {
+    Text = "<ZiZui1:Guilt>"
+  },
+  State_152071_Desc = {
+    Text = "Team Unique: The wielder's \"Exalt\" generates +<WeaponEffect_Num:[StateArg1]%> Base Shield and Fixed STR. The wielder's \"Defense\" generates +<WeaponEffect_Num:[StateArg2]%> Base Shield. After the wielder plays \"Defense,\" gain STR equal to <WeaponEffect_Num:[StateArg3]%> of the wielder's ATK."
+  },
+  State_152072_Desc = {
+    Text = "Each stack increases the Final DMG of Ogier: Oathbound's Command Cards by [DescArg2]% and reduces turn-start draw by 1. Max [DescArg1] stacks. \"Undertow\" persists between battles."
+  },
+  State_152072_Name = {
+    Text = "<AnYong1:Undertow>"
+  },
+  State_152073_Desc = {
+    Text = "All Awakeners' Shield generation and HP Recovery -[DescArg1]%. At turn start, all Awakeners gain [DescArg2] Aliemus."
+  },
+  State_152073_Name = {
+    Text = "Rush Headlong"
+  },
+  State_152087_Desc = {
+    Text = "Cards added: [DescArg1]. <DerivativeCardKeywords_165:\"Potion\"> gains effect: The effects of Recipes: Basic Strike, Basic Defense, and Skill +[DescArg2]%."
+  },
+  State_152087_Name = {
+    Text = "Formula: Buff"
+  },
+  State_152088_Desc = {
+    Text = "Cards added: [DescArg2]. <DerivativeCardKeywords_165:\"Potion\"> gains effect: Gain [Power:DescArg1] <PowerIconKeywords:STR>."
+  },
+  State_152088_Name = {
+    Text = "Recipe: Basic Strike"
+  },
+  State_152089_Desc = {
+    Text = "Cards added: [DescArg1]. Brewing with emptiness yields nothing useful."
+  },
+  State_152089_Name = {
+    Text = "Formula: Symptom"
+  },
+  State_152090_Desc = {
+    Text = "Cards added: [DescArg1]. <DerivativeCardKeywords_165:\"Potion\"> gains effect: Add [DescArg1] <DerivativeCardKeywords_115:\"Adv. Insight\"> to your hand."
+  },
+  State_152090_Name = {
+    Text = "Formula: Skill"
+  },
+  State_152091_Desc = {
+    Text = "Cards added: [DescArg1]. Brewing with emptiness yields nothing useful."
+  },
+  State_152091_Name = {
+    Text = "Formula: State"
+  },
+  State_152092_Desc = {
+    Text = "Cards added: [DescArg2]. <DerivativeCardKeywords_165:\"Potion\"> gains effect: Gain <Block:[Block:DescArg1]> Shield."
+  },
+  State_152092_Name = {
+    Text = "Formula: Basic Defense"
+  },
+  State_152101_Desc = {
+    Text = "This turn, \"Command Cards\" count as having [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of <PowerKeywords:Enhance>."
+  },
+  State_152101_Name = {
+    Text = "Imago's Clinic"
+  },
+  State_152115_Desc = {
+    Text = "This effect can trigger only once per turn."
+  },
+  State_152115_Name = {
+    Text = "<TurnUniqueKeywords:Turn Unique>"
+  },
+  State_152118_Desc = {
+    Text = [[
+Test.
+The player's test_expect_new_cost stat value determines what the current Arithmetica will be changed to after this card is played. Subject to max value rules. Needs to be verified in conjunction with <BlueKeyWord:State@Test_Set Current Arithmetica_Listener>.]]
+  },
+  State_152118_Name = {
+    Text = "Test · Operation Instructions"
+  },
+  State_152119_Desc = {
+    Text = [[
+Test.
+Listening for <BlueKeyWord:After Consuming Arithmetica> has triggered [Layer] times.]]
+  },
+  State_152119_Name = {
+    Text = "Test · Operation Instructions 2"
+  },
+  State_152120_Desc = {
+    Text = [[
+Test.
+Listens for <BlueKeyWord:After Gaining Arithmetica> and <BlueKeyWord:After Consuming Arithmetica> events.]]
+  },
+  State_152120_Name = {
+    Text = "Test · Arithmetica Listener"
+  },
+  State_152121_Desc = {
+    Text = [[
+Test.
+Listening for <BlueKeyWord:After Gaining Arithmetica> has triggered [Layer] times.]]
+  },
+  State_152121_Name = {
+    Text = "Test · Operation Instructions 1"
+  },
+  State_152165_Desc = {
+    Text = "The final DMG, fixed STR & Tentacle DMG Boost, fixed Poison, and fixed Counter effects dealt by this Card are increased by [DescArg2]%, and the final fixed Shield, fixed HP Healing, and STR▼ effects are increased by [DescArg1]%. Removed at the end of the round or after being played."
+  },
+  State_152165_Name = {
+    Text = "<TempPowerKeywords1:Temporary Enhance [DescArg1]>"
+  },
+  State_152219_Desc = {
+    Text = "Cards added: [DescArg1]. <DerivativeCardKeywords_165:\"Potion\"> gains effect: Add the Rouse cards put into the <DerivativeCardKeywords_164:\"Cauldron\"> to your hand and set their Arithmetica Cost to 0."
+  },
+  State_152219_Name = {
+    Text = "Formula: Rouse"
+  },
+  State_152225_Desc = {
+    Text = [[
+Test.
+After this State is applied and after the turn begins, Arithmetica will be set to 7 via <BlueKeyWord:Set Current Arithmetica>.]]
+  },
+  State_152225_Name = {
+    Text = "Test · Set Arithmetica"
+  },
+  State_152240_Desc = {
+    Text = "The next [Layer] \"Strike\" take effects 1 more time."
+  },
+  State_152240_Name = {
+    Text = "Black Tide Rebirth"
+  },
+  State_152241_Desc = {
+    Text = "<BlackTideReBirth:Team Unique>: At the start of exploration, add 1 <FallNight[StateArg2]:\"Fall into Night\"> card to the deck. <SpiritualEvolution:Spiritual Evolution>: Reduces the Arithmetica cost of \"Fall into Night\" by 1."
+  },
+  State_152241_Name = {
+    Text = "Darker than Darkness"
+  },
+  State_152241_WeaponDesc = {
+    Text = "After the start of exploration, generate 1 <FallNight[StateArg2]:\"Fall into Night\"> into the deck. <SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152251_Desc = {
+    Text = "Each stack increases STR generated by all Awakeners by 4%. Max 8 stacks."
+  },
+  State_152251_Name = {Text = "Sprint"},
+  State_152252_Desc = {
+    Text = "Each stack reduces all Awakeners' Shield generation and HP Recovery by 4% and grants all Awakeners 4 Aliemus at turn start. Max 16 stacks."
+  },
+  State_152252_Name = {
+    Text = "Rush Headlong"
+  },
+  State_152316_Desc = {
+    Text = "Add 3 Basic Strike. <DerivativeCardKeywords_165:\"Potion\"> gains effect: Fill your hand with random \"Basic Strike\" cards of deployed Awakeners with <DepleteIconKeywords:Exhaust>; they trigger 1 additional time when played."
+  },
+  State_152316_Name = {
+    Text = "<Red:Enhance>"
+  },
+  State_152317_Desc = {
+    Text = "Add 3 Basic Defense. <DerivativeCardKeywords_165:\"Potion\"> gains effect: Fill your hand with random \"Basic Defense\" cards of deployed Awakeners with <DepleteIconKeywords:Exhaust>; they trigger 1 additional time when played."
+  },
+  State_152317_Name = {
+    Text = "<Blue:Enhance>"
+  },
+  State_152318_Desc = {
+    Text = "Add 3 \"Skill. <DerivativeCardKeywords_165:\"Potion\"> gains effect: Fill your hand with random \"Skill\" cards of deployed Awakeners with <DepleteIconKeywords:Exhaust>; they trigger 1 additional time when played."
+  },
+  State_152318_Name = {
+    Text = "<Green:Enhance>"
+  },
+  State_152325_Desc = {
+    Text = "Add 3 \"Command Cards\" from different Awakeners, including at least two of \"Basic Strike\", \"Basic Defense\", and \"Skill\". <DerivativeCardKeywords_165:\"Potion\"> gains effect: The next Exalt of the Awakeners whose cards were added is treated as an Over-Exaltation. If it is already an Over-Exaltation, restore 100% Base Aliemus instead."
+  },
+  State_152325_Name = {
+    Text = "<Purple:Imperial Guard>"
+  },
+  State_152326_Desc = {
+    Text = "Add \"Basic Strike\", \"Basic Defense\", and \"Skill\" of the same Awakener. <DerivativeCardKeywords_165:\"Potion\"> gains effect: That Awakener gains <Yellow:[DescArg1]> fixed Aliemus at the start of each turn."
+  },
+  State_152326_Name = {
+    Text = "<Yellow:Ardor>"
+  },
+  State_152327_Desc = {
+    Text = "Add 3 identical non-Derived Command Cards. <DerivativeCardKeywords_165:\"Potion\"> gains effect: Final DMG +[DescArg1]%. Shield and HP Recovery generated +[DescArg1]%."
+  },
+  State_152327_Name = {
+    Text = "<WhiteQuality:Witch's Soup>"
+  },
+  State_152328_Desc = {
+    Text = "<AwakerName:[DescArg1]> gains <Yellow:[Layer]> fixed Aliemus at the start of each turn."
+  },
+  State_152328_Name = {
+    Text = "<Yellow:Ardor>"
+  },
+  State_152330_Desc = {
+    Text = "Cannot be played."
+  },
+  State_152330_Name = {Text = "Unplayable"},
+  State_152330_WeaponDesc = {
+    Text = "The card cannot be played."
+  },
+  State_152342_Desc = {
+    Text = "Magnitude: [DescArg1]. Stacks indicate star color (Red 1/Blue 2/Green 3)"
+  },
+  State_152342_Name = {Text = "Asterism 2"},
+  State_152343_Desc = {
+    Text = "Magnitude: [DescArg1]. Stacks indicate star color (Red 1/Blue 2/Green 3)"
+  },
+  State_152343_Name = {Text = "Asterism 3"},
+  State_152344_Desc = {
+    Text = "Magnitude: [DescArg1]. Stacks indicate star color (Red 1/Blue 2/Green 3)"
+  },
+  State_152344_Name = {Text = "Asterism 1"},
+  State_152347_Desc = {
+    Text = "Gain [Power:DescArg1] <PowerIconKeywords:Strength>"
+  },
+  State_152359_Desc = {
+    Text = "Meaningless emptiness, with no special effect"
+  },
+  State_152360_Desc = {
+    Text = "Gain <Block:[Block:DescArg1]> Shield"
+  },
+  State_152361_Desc = {
+    Text = "Add the Rouse cards put into the <DerivativeCardKeywords_164:\"Cauldron\"> to your hand and set their Arithmetica Cost to 0"
+  },
+  State_152362_Desc = {
+    Text = "Add [DescArg1] <DerivativeCardKeywords_115:\"Adv. Insight\"> to hand"
+  },
+  State_152363_Desc = {
+    Text = "Meaningless emptiness, with no special effect"
+  },
+  State_152364_Desc = {
+    Text = "Meaningless emptiness, with no special effect"
+  },
+  State_152377_Desc = {
+    Text = "Upon play, generate 1 <DerivativeCardKeywords_164:\"Cauldron\"> and add it to your hand"
+  },
+  State_152542_Desc = {
+    Text = "When Quality Nap would trigger, consume 1 stack to prevent Vivian from falling asleep. The STR Gain, Corrosion, and Aliemus Gain from that action are increased by [DescArg1]%. All stacks are removed at turn end."
+  },
+  State_152542_Name = {
+    Text = "<WrathKeywords1:Boiling Anger>"
+  },
+  State_152833_Desc = {
+    Text = "Before dying, grant all allies [DescArg1] STR for each stack of Containment. Switches intent to \"Self-Destruct\" after 6 turns."
+  },
+  State_152833_Name = {Text = "Curse"},
+  State_152834_Desc = {
+    Text = "This Command Card has been contained by the Vessel Dissolver and will be returned when the Vessel Dissolver dies."
+  },
+  State_152834_Name = {Text = "Contained"},
+  State_152835_Desc = {
+    Text = "Card was tampered with! Take [Layer] DMG when played. Reduce <CardKeyWord:Sabotage> stacks by half."
+  },
+  State_152835_Name = {
+    Text = "<CardKeyWord:Sabotage>"
+  },
+  State_152836_Desc = {
+    Text = "Contained [DescArg1] Command <plural value=\"[DescArg1]\" singular=\"Card\" plural=\"Cards\">. Contained Command Cards are returned before this unit dies, and they empower \"Enchant\" and \"Curse\"."
+  },
+  State_152836_Name = {
+    Text = "Containment"
+  },
+  State_152858_Desc = {
+    Text = "Records the number of contained cards. Contained Command Cards are returned before this unit dies, and they empower \"Enchant\" and \"Curse\"."
+  },
+  State_152858_Name = {
+    Text = "Containment"
+  },
+  State_152890_Desc = {
+    Text = "Each stack reduces the Final DMG, HP Recovery, and Shield dealt by self by 20%, up to 5 stacks. +1 stack at turn end, -1 stack when a Command Card is played. Upon reaching 5 stacks, remove Entwined and 50% of Aliemus, and Base Aliemus +50."
+  },
+  State_152890_Name = {
+    Text = "<BlueKeyWord:Entwined>"
+  },
+  State_152892_Desc = {
+    Text = "When an Awakener plays a card, consume 1 stack to inflict 2 stacks of Entwined on them."
+  },
+  State_152892_Name = {
+    Text = "Viscid Tendril"
+  },
+  State_152894_Desc = {
+    Text = "Gain 1 stack of Sticky Tentacle at turn end."
+  },
+  State_152894_Name = {
+    Text = "Spirit Latch"
+  },
+  State_152895_Desc = {
+    Text = "Base Aliemus +50."
+  },
+  State_152895_Name = {Text = "Blossomed"},
+  State_152896_Desc = {
+    Text = "Each stack reduces the Final DMG, HP Recovery, and Shield dealt by the Awakener by 20%, up to 5 stacks. +1 stack at turn end, -1 stack when a Command Card is played. Upon reaching 5 stacks, remove Entwined and 50% of Aliemus, and Base Aliemus +50."
+  },
+  State_152896_Name = {
+    Text = "<BoneHitKeywords:Entwined>"
+  },
+  State_152897_Desc = {
+    Text = [[
+Gain 1 stack of <WrathKeywords1:Boiling Anger>.
+Effects differ based on the type of Potion concocted:
+<Blue:Creekwort Potion>: Draw 2 cards.
+<Blue:Beadlily Potion>: Gain 2 Arithmetica.
+<Blue:Howlberry Potion>: All Awakeners gain 10 Fixed Aliemus.
+A chosen ingredient is removed from Vivian's stock until all ingredients have been chosen, then the stock resets.]]
+  },
+  State_152897_Name = {
+    Text = "<MatterKeywords:Potions>"
+  },
+  State_152898_Desc = {
+    Text = "When Quality Nap would trigger, consume 1 stack to prevent Vivian from falling asleep. The STR Gain, Corrosion, and Aliemus Gain from that action are increased by [DescArg1]%. All stacks are removed at turn end."
+  },
+  State_152898_Name = {
+    Text = "<WrathKeywords:Boiling Anger>"
+  },
+  State_152904_Desc = {
+    Text = "Strike takes effect 1 additional time. <TurnUniqueKeywords:Turn Unique>: When \"Strike\" is played, draw 1 \"Sin-Stained Spear\"."
+  },
+  State_152904_Name = {
+    Text = "Bear the Glimmer"
+  },
+  State_152906_Desc = {
+    Text = "At turn end, Max HP +0.5% for each \"Entwined\" Awakener."
+  },
+  State_152906_Name = {
+    Text = "Dreamrot Spread"
+  },
+  State_152946_Desc = {
+    Text = "Active DMG taken -[Layer]%. After taking Active or Tentacle DMG, \"Symbiotic Host\" takes <FixedDamage:Pure DMG> equal to [DescArg1]% of the DMG. Upon death, \"Symbiotic Host\" gains [DescArg2] <plural value=\"[DescArg2]\" singular=\"stack\" plural=\"stacks\"> of <ReinforcePVEKeywords:Temporary Fortress>"
+  },
+  State_152946_Name = {Text = "Symbiosis"},
+  State_152948_Desc = {
+    Text = "At battle start, grant \"Symbiosis\" to other allies. Active and Tentacle DMG taken -[Layer]%, but other \"Symbiosis\" units take <FixedDamage:Pure DMG> equal to [DescArg1]% of the DMG. While other \"Symbiosis\" allies are on the field, DMG dealt by self +20%."
+  },
+  State_152948_Name = {
+    Text = "Symbiotic Host"
+  },
+  State_152976_Name = {
+    Text = "Symbiote Count"
+  },
+  State_152980_Desc = {
+    Text = "Meaningless emptiness, with no special effect"
+  },
+  State_153000_Desc = {
+    Text = "At battle start, grant \"Symbiosis\" to other allies. Active and Tentacle DMG taken -[Layer]%, but other \"Symbiosis\" units take <FixedDamage:Pure DMG> equal to [DescArg1]% of the DMG. While other \"Symbiosis\" allies are on the field, DMG dealt by self +30%."
+  },
+  State_153000_Name = {
+    Text = "Symbiotic Host"
+  },
+  State_153022_Desc = {
+    Text = "If there are empty spaces in front, lose 1 stack after the action and summon 1 \"Flora Dissolver\"."
+  },
+  State_153022_Name = {
+    Text = "Mutual Pact: Flora Dissolver"
+  },
+  State_153068_Desc = {
+    Text = "Asterisms in Orbit: [DescArg1]"
+  },
+  State_153068_Name = {Text = "Orbit"},
+  State_153069_Desc = {
+    Text = "Sequence: [DescArg1] (Mixed 1/Ordered 2/Uniform 3)"
+  },
+  State_153069_Name = {Text = "Sequence"},
+  State_153075_WeaponDesc = {
+    Text = "At battle start, this card is fixed in hand."
+  },
+  State_153126_Desc = {
+    Text = [[
+<AwakerName:[DescArg1]>: [DescArg2] stacks.
+<AwakerName:[DescArg3]>: [DescArg4] stacks.
+<AwakerName:[DescArg5]>: [DescArg6] stacks.
+<AwakerName:[DescArg7]>: [DescArg8] stacks.
+]]
+  },
+  State_153126_Name = {Text = "Entwined"},
+  State_153131_Desc = {
+    Text = "Final DMG, HP Recovery, and Shield dealt by self -[DescArg1]%."
+  },
+  State_153131_Name = {
+    Text = "<BlueKeyWord:Entwined [Layer]>"
+  },
+  State_153169_Desc = {
+    Text = "All Awakeners' Final DMG +[DescArg1]%, and Shield and HP Recovery generated +[DescArg1]%."
+  },
+  State_153169_Name = {
+    Text = "<WhiteQuality:Witch's Soup>"
+  },
+  State_153175_Desc = {
+    Text = "At turn end, if this State's stacks are greater than or equal to the target's HP, remove all <MonsterCutKeywords:Final Verdict> and instantly kill the target."
+  },
+  State_153175_Name = {
+    Text = "<PurpleKeyWord:Final Verdict>"
+  },
+  State_153200_Desc = {
+    Text = "All DMG taken +50%."
+  },
+  State_153200_Name = {
+    Text = "Temporarily Disabled"
+  },
+  State_153201_Desc = {
+    Text = [[
+While other allies exist, gain 50 stacks of <ReinforcePVEKeywords:Fortress> and apply [DescArg1] <plural value="[DescArg1]" singular="stack" plural="stacks"> of <MonsterCutKeywords:Final Verdict> to the enemy at the end of each turn.
+If no other allies exist and all <MutualAid4:Mutual Pact: Abyssal Squire> stacks are cleared, permanently destroy <RetainIconKeywordsColour:Cocoon of Fate>.]]
+  },
+  State_153201_Name = {
+    Text = "Fated Theater"
+  },
+  State_153202_Desc = {
+    Text = "At the start of each turn, <AshesPastKeyWord:Ancient Embers> +[DescArg1]. After <AshesPastKeyWord:Ancient Embers> is completely removed, reduce the enemy's <MonsterCutKeywords:Final Verdict> by an amount equal to 20% of their Max HP."
+  },
+  State_153202_Name = {
+    Text = "Destiny Embers"
+  },
+  State_153204_Name = {
+    Text = "State@Awakener Nefraea Minion Death Listener"
+  },
+  State_153205_Desc = {
+    Text = "If there are empty spaces in front, lose 1 stack after the action and summon 1 \"Abyssal Spider\" or \"Leng Spider\"."
+  },
+  State_153205_Name = {
+    Text = "Mutual Pact: Abyssal Squire"
+  },
+  State_153208_Desc = {
+    Text = "This unit will not lose more than [DescArg1]% Max HP at a time."
+  },
+  State_153208_Name = {
+    Text = "Cocoon of Fate"
+  },
+  State_153220_Name = {
+    Text = "State@Awakener Nefraea Minion Mark"
+  },
+  State_153696_Desc = {
+    Text = "Active and Tentacle DMG taken this turn increased by [DescArg1]%."
+  },
+  State_153696_Name = {
+    Text = "Pact of the Temple"
+  },
+  State_153706_Desc = {
+    Text = "For each stack, the DMG dealt by this card, Fixed STR and Tentacle DMG Boost, and the final effect of Fixed Poison and Fixed Counter +2%; the final effect of Fixed Shield, Fixed HP Recovery, and STR▼ +1%."
+  },
+  State_153706_Name = {
+    Text = "<PowerKeywords:Enhance>"
+  },
+  State_153707_Desc = {
+    Text = "Team Unique: At the start of exploration, add 1 <Cuimian[StateArg2]:\"Imago's Clinic\"> to the deck.<Chongzubiaoben:>"
+  },
+  State_153707_Name = {
+    Text = "Imago's Clinic"
+  },
+  State_153707_WeaponDesc = {
+    Text = "At the start of exploration, add 1 <Cuimian[StateArg2]:\"Imago's Clinic\"> to the deck.<Chongzubiaoben:>"
+  },
+  State_153708_Desc = {
+    Text = "At turn end, if this State's stacks are greater than or equal to the target's HP, remove all <MonsterCutKeywords:Final Verdict> and instantly kill the target."
+  },
+  State_153708_Name = {
+    Text = "<MonsterCutKeywords:Final Verdict>"
+  },
+  State_153712_Desc = {
+    Text = "The next Exalt of <AwakerName:[DescArg1]>, <AwakerName:[DescArg2]>, and <AwakerName:[DescArg3]> is treated as an Over-Exaltation. If it is already an Over-Exaltation, restore 100% Base Aliemus instead."
+  },
+  State_153712_Name = {
+    Text = "<Purple:Imperial Guard>"
+  },
+  State_153927_Desc = {
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Not configured"
+  },
+  State_153927_Name = {
+    Text = "Tulu: Godking SR (Temporary Text)"
+  },
+  State_153930_Desc = {
+    Text = "Can be consumed by Tulu: Godking to gain buffs."
+  },
+  State_153930_Name = {
+    Text = "<BlueKeyWord:Memory Inscription>"
+  },
+  State_153991_Desc = {
+    Text = "After this effect resolves, the Awakener falls asleep and cannot act for the rest of this turn."
+  },
+  State_153991_Name = {
+    Text = "<CardKeyWord:Quality Nap>"
+  },
+  State_153993_Desc = {
+    Text = "After this effect resolves, the Awakener falls asleep and cannot act for the rest of this turn."
+  },
+  State_153993_Name = {
+    Text = "<CardKeyWord:Quality Nap>"
+  },
+  State_154016_Desc = {
+    Text = "Team Unique: The wielder's Fixed <Corrosion:Corrosion> effects +<WeaponEffect_Num:[StateArg1]%>, and Fixed HP Recovery from Exalt +<WeaponEffect_Num:[StateArg2]%>."
+  },
+  State_154016_WeaponDesc = {
+    Text = "The wielder's Fixed <Corrosion:Corrosion> effects +<WeaponEffect_Num:[StateArg1]%>, and Fixed HP Recovery from Exalt +<WeaponEffect_Num:[StateArg2]%>."
+  },
+  State_154017_Desc = {
+    Text = "Team Unique: The wielder's Fixed <Corrosion:Corrosion> effects +<WeaponEffect_Num:[StateArg1]%>, and Fixed HP Recovery from Exalt +<WeaponEffect_Num:[StateArg2]%>. After the wielder releases Exalt, gain Temporary STR equal to <WeaponEffect_Num:[StateArg3]%> of their current Permanent STR. 3-turn cooldown."
+  },
+  State_154017_WeaponDesc = {
+    Text = "The wielder's Fixed <Corrosion:Corrosion> effects +<WeaponEffect_Num:[StateArg1]%>, and Fixed HP Recovery from Exalt +<WeaponEffect_Num:[StateArg2]%>. After the wielder releases Exalt, gain Temporary STR equal to <WeaponEffect_Num:[StateArg3]%> of their current Permanent STR. 3-turn cooldown."
+  },
+  State_154024_Desc = {
+    Text = "Turn Unique: After Vivian plays a basic \"Strike\" or \"Defense\", draw 1 of her Skills, prioritizing a Skill not already in hand."
+  },
+  State_154024_Name = {
+    Text = "Unclean Toad God"
+  },
+  State_154040_Desc = {
+    Text = "Unable to Exalt. Remove 1 stack at the end of each turn."
+  },
+  State_154040_Name = {
+    Text = "<Seal1:Aliemus Seal>"
+  },
+  State_154061_Desc = {
+    Text = "Star Color: [DescArg1] (Mixed 1/Tricolor 2/Monochrome 3)"
+  },
+  State_154061_Name = {Text = "Star Color"},
+  State_154072_Desc = {
+    Text = "Remove the card from the deck for this battle."
+  },
+  State_154072_Name = {
+    Text = "<DepleteIconKeywords2:Exhaust>"
+  },
+  State_154072_WeaponDesc = {
+    Text = "When played, the card will not enter the Discard Pile and cannot be played again in this battle."
+  },
+  State_154082_Desc = {
+    Text = "This turn, Command Cards apply 100% <CutKeywords:Final Verdict> when dealing DMG. For each Command Card played, reduce the Active and Tentacle DMG dealt by enemies this turn by 2%."
+  },
+  State_154082_Name = {
+    Text = "Theater of Fate Rally"
+  },
+  State_154083_Desc = {
+    Text = "Active and Tentacle DMG dealt -[DescArg1]%."
+  },
+  State_154083_Name = {
+    Text = "Theater of Fate Rally"
+  },
+  State_154087_Desc = {
+    Text = "Delay [Layer]: Trigger the Theater of Fate effect once more."
+  },
+  State_154087_Name = {
+    Text = "Theater of Fate - Delay [Layer]"
+  },
+  State_154097_Desc = {
+    Text = "The next Exalt of any Awakener is treated as an Over-Exaltation. If it is already an Over-Exaltation, restore 100% Base Aliemus instead. After it is released, draw all of that Awakener's Command Cards and set their Arithmetica Cost to 0."
+  },
+  State_154097_Name = {
+    Text = "Proof of the God-King"
+  },
+  State_154098_Desc = {
+    Text = "After choosing a faction to rally, add 1 \"Silver Key Gleam\" to your hand"
+  },
+  State_154099_Desc = {
+    Text = "When consumed, grant all Awakeners [DescArg1] Aliemus"
+  },
+  State_154104_Desc = {
+    Text = [[
+Each Concoct increases the "Cauldron" countdown by 3. 
+Each "Cauldron" can be Concocted up to [DescArg1] times ([DescArg2]/[DescArg1]). 
+If there is no Cauldron in hand: generate 1 Cauldron and select 1 type of Potion to make.
+If a Cauldron is already in hand: instead, all of the Potion's effects are increased by 100%, and gain +1 "Boiling Anger" stack.]]
+  },
+  State_154104_Name = {
+    Text = "<LianyaoKeywords:Concoct>"
+  },
+  State_154114_Desc = {
+    Text = "Test. Treat Divine Realm Descent as having been triggered."
+  },
+  State_154114_Name = {
+    Text = "Test Divine Realm Descent Flag 1"
+  },
+  State_154115_Desc = {
+    Text = "Test. Trigger Divine Realm Descent after listening for the player's death."
+  },
+  State_154115_Name = {
+    Text = "Test Divine Realm Descent Manager"
+  },
+  State_154116_Desc = {
+    Text = "Test. Divine Realm Descent Mechanism Initialization."
+  },
+  State_154116_Name = {
+    Text = "Test Divine Realm Descent Initialization"
+  },
+  State_154124_Desc = {
+    Text = "Test. Treat Divine Realm Descent as having been exited."
+  },
+  State_154124_Name = {
+    Text = "Test Divine Realm Descent Flag 2"
+  },
+  State_154164_Desc = {
+    Text = [[
+Gain 1 stack of <WrathKeywords1:Boiling Anger>. All enemies take +10% Active or Tentacle DMG this turn.
+Effects differ based on the type of Potion concocted:
+<Blue:Creekwort Potion>: Draw 2 cards.
+<Blue:Beadlily Potion>: Gain 2 Arithmetica.
+<Blue:Howlberry Potion>: All Awakeners gain 10 Fixed Aliemus.
+A chosen ingredient is removed from Vivian's stock until all ingredients have been chosen, then the stock resets.]]
+  },
+  State_154164_Name = {
+    Text = "<MatterKeywords:Potions>"
   },
   State_19507_Desc = {
     Text = "Active DMG and Bleed stacks received +25% until next turn starts, offset by Fortress stacks."
@@ -4855,7 +5767,7 @@ Temporarily reduce all enemies' STR by [DescArg4].]]
     Text = "Apply Deathmatch"
   },
   State_19516_Name = {
-    Text = "Temporarily change the card's Arithmetica"
+    Text = "Temporarily Change Arithmetica Cost"
   },
   State_19517_Desc = {
     Text = "Gain 1 Aliemus for every 2% HP lost"
@@ -4880,7 +5792,7 @@ Temporarily reduce all enemies' STR by [DescArg4].]]
     Text = "Permanently Change Arithmetica Cost"
   },
   State_19524_Desc = {
-    Text = "Before the start of next turn, deal [Layer] Pure DMG to the attacker each time you are attacked."
+    Text = "Before the start of next turn, deal [Layer] Pure DMG to the attacker upon being attacked."
   },
   State_19524_Name = {Text = "Counter"},
   State_19525_Desc = {
@@ -4910,7 +5822,7 @@ Temporarily reduce all enemies' STR by [DescArg4].]]
   State_19530_Desc = {
     Text = [[
 Opponents must prioritize this unit for attacks and single-target abilities.
-On Activation: Self: Removes Stealth. Allies: Removes their Taunt. Enemies: Dispels all enemy Stealth.]]
+On Activation: Self: Removes current Stealth. Allies: Removes their Taunt. Enemies: Dispels all enemy Stealth.]]
   },
   State_19530_Name = {
     Text = "<TauntColour:Taunt>"
@@ -4969,10 +5881,10 @@ Fierce Fight cannot be dispelled and affects dead Awakeners.]]
     Text = "This card is considered \"Strike\""
   },
   State_19546_Desc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_19546_Name = {
-    Text = "Change Arithmetica Cost before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_19547_Desc = {
     Text = "At turn end, take [Layer] Pure DMG. Permanent."
@@ -5004,9 +5916,6 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
   },
   State_19555_Name = {Text = "Stagnation"},
   State_19556_Desc = {
-    Text = "At turn end, this card's Arithmetica Cost -[Layer]."
-  },
-  State_19556_Name = {
     Text = "<PrepareKeywords:Prepare [Layer] >"
   },
   State_19557_Desc = {
@@ -5020,7 +5929,7 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
     Text = "Cannot use Exalt until turn end."
   },
   State_19560_Name = {Text = "Sealed"},
-  State_19561_Name = {
+  State_19561_Desc = {
     Text = "Can be used 3 times"
   },
   State_19990_Desc = {
@@ -5048,13 +5957,13 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
     Text = "<StrengthenColour:Enhance>"
   },
   State_19998_Desc = {
-    Text = "Before the next turn starts, each time you are attacked, inflict an equal number of stacks of Pure DMG on the attacker."
+    Text = "Before the next turn starts, upon being attacked, inflict an equal number of stacks of Pure DMG on the attacker."
   },
   State_19998_Name = {
     Text = "<RetaliateColour:Counter>"
   },
   State_20012_Desc = {
-    Text = "Each remaining Arithmetica allows you to draw 1 card at the start of next turn; each remaining card grants you 1 Arithmetica at the start of next turn."
+    Text = "Each remaining Arithmetica allows you to draw 1 card at the start of next turn; each remaining card in hand grants you 1 Arithmetica at the start of next turn."
   },
   State_20012_Name = {
     Text = "Forgotten Prelude"
@@ -5075,7 +5984,7 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
     Text = "Relic Arcane Gloves"
   },
   State_20017_Desc = {
-    Text = "The next card played that has <TransitionIconKeywords:Leap> will have its <TransitionIconKeywords:Leap> effects trigger."
+    Text = "The next card played that has Leap will have its Leap effects trigger."
   },
   State_20017_Name = {Text = "Leap"},
   State_20021_Desc = {
@@ -5085,13 +5994,13 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
     Text = "State@Chrono Pendulum Mirror"
   },
   State_20023_Desc = {
-    Text = "At the start of the battle, shuffle two Aliemus Charge cards into the deck."
+    Text = "At battle start, shuffle two Aliemus Regen cards into the deck."
   },
   State_20023_Name = {
     Text = "Chaos Stitcher"
   },
   State_20023_WeaponDesc = {
-    Text = "At the start of the battle, shuffle two Aliemus Regen cards into the deck."
+    Text = "At battle start, shuffle two Aliemus Regen cards into the deck."
   },
   State_20024_Desc = {
     Text = "Gain 1 \"Toxic Infusion\" that can apply [Arg1] Poison upon releasing Exaslt. At turn end, for every 3 \"Toxic Infusion\" cards in hand, synthesize 1 \"Toxic Outbreak\" that triggers Poison."
@@ -5106,7 +6015,7 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
     Text = "<RetainIconKeywords:Retain>"
   },
   State_20026_WeaponDesc = {
-    Text = "After being played, the card will not go into the Discard Pile and cannot be used again in this battle."
+    Text = "When played, the card will not enter the Discard Pile and cannot be played again in this battle."
   },
   State_20028_Desc = {
     Text = "<ProficientInRealmsIconKeywords:Realm Mastery> increases by 100. Each card played grants +10 Embryo Fusion. When HP is below 25%, this increases to 20. Triggers up to 10 times per turn."
@@ -5130,13 +6039,13 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
     Text = "When the team consists of Chaos and other classes, all Awakeners obtain 20 Aliemus at the start of their turn."
   },
   State_20039_Desc = {
-    Text = "If in hand at end of turn, <DepleteIconKeywords:Exhaust> this card. Some cards have effects that trigger when this occurs."
+    Text = "If kept in hand during discard phase, Exhaust. Won't reappear."
   },
   State_20039_Name = {
     Text = "<NothingnessIconKeywords:Fleeting>"
   },
   State_20039_WeaponDesc = {
-    Text = "After being played, the card will not go into the Discard Pile and cannot be used again in this battle."
+    Text = "When played, the card will not enter the Discard Pile and cannot be played again in this battle."
   },
   State_20040_Name = {
     Text = "State@Chrono Pendulum Sleepless Count"
@@ -5196,7 +6105,7 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
   },
   State_20604_Name = {Text = "Suction"},
   State_20605_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: When equipped, <ComaKeywords:Fainted> self. Dispel all debuffs of allies before \"Exalt\"."
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>: When equipped, inflict <ComaKeywords:Fainted> on self. Dispel all debuffs on allies before \"Exalt\"."
   },
   State_20605_Name = {
     Text = "Nobleman's Staff"
@@ -5212,7 +6121,7 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
     Text = "Sever and Scar"
   },
   State_20608_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: After using a \"Skill\" and at turn end, gain <Energy:[Energy:StateArg1]> Aliemus."
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>: After playing a Skill, gain <Energy:[Energy:StateArg1]> Aliemus, up to 5 times per turn (currently [DescArg1] times)."
   },
   State_20608_Name = {Text = "Whisper"},
   State_20609_Desc = {
@@ -5222,7 +6131,7 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
     Text = "Dream of the Sea"
   },
   State_20610_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: \"Strike\" DMG increased by [DescArg1]%, After \"Exalt,\" grant <PVPPowerIconKeywords:Strength>+ [StateArg2] and increases \"Strike\" DMG by an additional [StateArg3]%, up to 100%."
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>: \"Strike\" DMG increased by [DescArg1]%, After \"Exalt,\" grant <PVPPowerIconKeywords:STR>+ [StateArg2] and increases \"Strike\" DMG by an additional [StateArg3]%, up to 100%."
   },
   State_20610_Name = {
     Text = "Celestial Beast"
@@ -5300,7 +6209,7 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
   },
   State_20623_Name = {Text = "Emerge"},
   State_20624_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: After \"Exalt,\" draw [StateArg1] <plural value=\"[StateArg1]\" singular=\"card plural=\"cards\">, prioritize \"Skill\" cards. If a \"Skill\" is drawn, place [StateArg2] <plural value=\"[StateArg2]\" singular=\"copy\" plural=\"copies\"> of it into hand."
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>: After \"Exalt,\" draw [StateArg1] <plural value=\"[StateArg1]\" singular=\"card\" plural=\"cards\">, prioritize \"Skill\" cards. If a \"Skill\" is drawn, place [StateArg2] <plural value=\"[StateArg2]\" singular=\"copy\" plural=\"copies\"> of it into hand."
   },
   State_20624_Name = {
     Text = "Hour of Fortune"
@@ -5549,7 +6458,7 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
     Text = "Tablet of Scriptures"
   },
   State_20670_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: \"Strike\" inflicts <PVPSeriousInjuryKeywords:Serious Injury>, increasing DMG by [StateArg1]%, but causing the caster to lose half of the inflicted DMG as HP."
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>: \"Strike\" inflicts <PVPSeriousInjuryKeywords:Blighten>, increasing DMG by [StateArg1]%, but causing the caster to lose half of the inflicted DMG as HP."
   },
   State_20670_Name = {
     Text = "Fin of Sorrow"
@@ -5602,9 +6511,7 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
   State_20802_Desc = {
     Text = "This card cannot be played"
   },
-  State_20802_Name = {
-    Text = "Cannot Play"
-  },
+  State_20802_Name = {Text = "Unplayable"},
   State_20803_Desc = {
     Text = "This card reduces Arithmetica Cost by 1. After using another card, this card transforms into a random Wheel of Destiny card."
   },
@@ -5742,10 +6649,10 @@ After playing a "Skill", if stacks exceed 1, stacks -1.]]
   State_21671_Name = {
     Text = "Deal Area Damage"
   },
-  State_21688_Name = {
+  State_21688_Desc = {
     Text = "Can be used 1 time"
   },
-  State_21689_Name = {
+  State_21689_Desc = {
     Text = "Can be used 2 times"
   },
   State_21720_Desc = {
@@ -5976,10 +6883,10 @@ Equipping to a dead Awakener destroys it, grants 1 Illusion, and refunds the cos
   State_23520_Name = {
     Text = "Intention 2c"
   },
-  State_23521_Name = {
+  State_23521_Desc = {
     Text = "On discard, Exhaust and all Awakeners' Aliemus -[StateArg1]. Shuffle 5 \"Symptom\" Cards into the Draw Pile"
   },
-  State_23522_Name = {
+  State_23522_Desc = {
     Text = "On discard, Exhaust and all Awakeners' Aliemus -[StateArg1]"
   },
   State_23524_Name = {
@@ -6155,7 +7062,7 @@ Equipping to a dead Awakener destroys it, grants 1 Illusion, and refunds the cos
     Text = "After restoring HP, all Awakeners gain 3 Aliemus. For every 5th HP restoration, Exalt DMG +[Arg1] for this battle."
   },
   State_2400_Desc = {
-    Text = "Increase the Tentacle Limit by 1. When HP is below 50%, increase Tentacle DMG by [StateArg1]."
+    Text = "Tentacle Limit increased by 1. When HP is below 50%, Tentacle DMG +[StateArg1]."
   },
   State_2400_Name = {
     Text = "Creation Relic of the Past"
@@ -6170,7 +7077,7 @@ Equipping to a dead Awakener destroys it, grants 1 Illusion, and refunds the cos
     Text = "At turn start, gain [Arg1] Temporary STR for each card in Ultra Space this turn."
   },
   State_2403_Desc = {
-    Text = "Shield increased by [Layer] in this battle."
+    Text = "Shield Generation increased by [Layer] in this battle."
   },
   State_2403_Name = {Text = "Alert"},
   State_2403_WeaponDesc = {
@@ -6189,7 +7096,7 @@ Equipping to a dead Awakener destroys it, grants 1 Illusion, and refunds the cos
     Text = "Temporarily change the card's Arithmetica"
   },
   State_2406_Desc = {
-    Text = "When you deplete the last 1 Arithmetica, gain 2 Arithmetica. Maximum 2 triggers per turn."
+    Text = "When the last 1 Arithmetica is depleted, gain 2 Arithmetica. Triggers up to twice per turn."
   },
   State_2407_Name = {
     Text = "Observations"
@@ -6198,7 +7105,7 @@ Equipping to a dead Awakener destroys it, grants 1 Illusion, and refunds the cos
     Text = "Sailor Whistle"
   },
   State_2409_Desc = {
-    Text = "This turn, each [Strike] card played reduces Arithmetica Cost by 1."
+    Text = "This turn, each played [Strike] card reduces Arithmetica Cost by 1."
   },
   State_2409_Name = {
     Text = "Blade of Defiance"
@@ -6222,7 +7129,7 @@ Equipping to a dead Awakener destroys it, grants 1 Illusion, and refunds the cos
     Text = "Blood Lantern"
   },
   State_2411_WeaponDesc = {
-    Text = "At turn end, apply [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of Bleed to team."
+    Text = "Inflict [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of Bleed on team at turn end."
   },
   State_2412_Desc = {
     Text = "Double the DMG dealt next turn."
@@ -6232,29 +7139,6 @@ Equipping to a dead Awakener destroys it, grants 1 Illusion, and refunds the cos
   },
   State_2412_WeaponDesc = {
     Text = "Double the DMG dealt next turn."
-  },
-  State_2413_Desc = {
-    Text = "Aliemus gained from Strike and Defense -[Layer]%."
-  },
-  State_2413_Name = {Text = "Void"},
-  State_2413_WeaponDesc = {
-    Text = "Gain [StateArg1]% Aliemus from Strike and Defense."
-  },
-  State_2415_Desc = {
-    Text = "If you took DMG last turn, gain immunity for 1 turn at the start of this turn."
-  },
-  State_2415_Name = {Text = "Adapt"},
-  State_2415_WeaponDesc = {
-    Text = "If you took DMG last turn, obtain immunity for 1 turn at the start of this turn."
-  },
-  State_2416_Desc = {
-    Text = "The summoned monsters' HP and DMG are doubled."
-  },
-  State_2416_Name = {
-    Text = "\"Wax Sculpture World\""
-  },
-  State_2416_WeaponDesc = {
-    Text = "The HP and DMG of the monsters it summons are doubled."
   },
   State_24174_Desc = {
     Text = "This Awakener will not have its HP drop below 1 due to Damage."
@@ -6293,13 +7177,13 @@ Equipping to a dead Awakener destroys it, grants 1 Illusion, and refunds the cos
     Text = [[
 
 At turn end, deal [DescArg4] <plural value="[DescArg4]" singular="instance" plural="instances"> of [DescArg2] DMG to front-row enemies. If an enemy is killed, the DMG +[DescArg3], up to 5 times (currently [DescArg6] <plural value="[DescArg6]" singular="time" plural="times">).
-Each time the Awakener uses Exalt, an additional attack will be triggered this turn.
+Each time the Awakener releases Exalt, an additional attack will be triggered this turn.
 After the Keeper uses Posse, the attack target for this turn will change to all enemies. If it's a Boss Battle, the DMG dealt by "Divine Limb" will also +[DescArg5].]]
   },
   State_24211_Name = {
     Text = "Divine Limb"
   },
-  State_24213_Name = {
+  State_24213_Desc = {
     Text = "If this card is in your hand, gain 150 Keyflare at turn end"
   },
   State_24214_Desc = {
@@ -6314,16 +7198,16 @@ After the Keeper uses Posse, the attack target for this turn will change to all 
   State_24215_Name = {
     Text = "Divine Limb"
   },
-  State_24217_Name = {
+  State_24217_Desc = {
     Text = "Dispel self <VulnerabilityIconKeywords:Vulnerable>, <WeaknessIconKeywords:Weakness>, and <FragileIconKeywords:Fragile> states"
   },
-  State_24220_Name = {
-    Text = "Gain [DescArg1] Shield Points"
+  State_24220_Desc = {
+    Text = "Gain [DescArg1] Shield"
   },
   State_24222_Desc = {
     Text = [[
 At turn end, deal [DescArg4] <plural value="[DescArg4]" singular="instance" plural="instances"> of [DescArg2] DMG to front-row enemies. If an enemy is killed, the DMG +[DescArg3], up to 5 times (currently [DescArg5] <plural value="[DescArg5]" singular="time" plural="times">).
-Each time an Awakener uses Exalt, perform an additional attack this turn.
+Each time an Awakener releases Exalt, perform an additional attack this turn.
 Each time a Keeper uses Posse this turn, the attack targets all enemies.]]
   },
   State_24222_Name = {
@@ -6349,7 +7233,7 @@ Each time an Awakener Exalts this turn, perform an additional attack.]]
     Text = [[
 
 At turn end, deal [DescArg4] <plural value="[DescArg4]" singular="instance" plural="instances"> of [DescArg2] DMG to the front row enemies. If an enemy is killed, the DMG +[DescArg3], up to 5 times (currently [DescArg6] <plural value="[DescArg6]" singular="time" plural="times">).
-Each time the Awakener uses Exalt, an additional attack will be triggered this turn.
+Each time the Awakener releases Exalt, an additional attack will be triggered this turn.
 In a Boss Battle, each time the Keeper uses Posse, the DMG of the "Divine Limb" +[DescArg5].]]
   },
   State_24226_Name = {
@@ -6365,7 +7249,7 @@ After the Keeper uses the Posse, the attack target for this turn will change to 
     Text = "Divine Limb"
   },
   State_2422_Desc = {
-    Text = "When played, gain <Block:[StateArg1]> Shield."
+    Text = "When played, gain [StateArg1] Shield."
   },
   State_2422_Name = {
     Text = "<Rune_6:Bastion>"
@@ -6410,7 +7294,7 @@ After the Keeper uses the Posse, the attack target for this turn will change to 
     Text = "Move the Front Row Back"
   },
   State_2429_Desc = {
-    Text = "Reduce all DMG dealt by [Layer]%."
+    Text = "All DMG dealt -[Layer]%."
   },
   State_2429_Name = {
     Text = "Temporary DMG Reduction"
@@ -6418,26 +7302,14 @@ After the Keeper uses the Posse, the attack target for this turn will change to 
   State_2429_WeaponDesc = {
     Text = "All DMG dealt -[Layer]%."
   },
-  State_2430_Desc = {
-    Text = "At battle start, all allies gain 3 stacks of [Waxed Armor]. At turn end, it inflicts [Arg1] <plural value=\"[Arg1]\" singular=\"stack\" plural=\"stacks\"> of Bleeding on team."
-  },
-  State_2430_Name = {
-    Text = "\"Wax Gentleman\""
-  },
-  State_2430_WeaponDesc = {
-    Text = "At battle start, all allies gain 3 stacks of [Waxed Armor]. At turn end, it inflicts [Arg1] <plural value=\"[Arg1]\" singular=\"stack\" plural=\"stacks\"> of Bleed on team."
-  },
   State_2431_Desc = {
     Text = [[
-Shield gained from and HP recovered by the wielder each increase by <WeaponEffect_Num:[StateArg1]%> of their CON, and <RetaliateIconKeywords:Counter> gained from them +<WeaponEffect_Num:[StateArg3]%>.
-Whenever one of the wielder's Defense Commands is played, gain <RetaliateIconKeywords:Counter> equal to <WeaponEffect_Num:[StateArg4]%> of their DEF.
-At the start of battle, gain <PowerIconKeywords:STR> and <TentacleInjurieIconKeywords:Tentacle DMG> equal to <WeaponEffect_Num:[StateArg2]%> of the wielder's CON.]]
+Team Unique: The wielder's Shield Generation and HP Recovery each increase by <WeaponEffect_Num:[StateArg1]%> of the wielder's CON, and Counter Generation +<WeaponEffect_Num:[StateArg3]%>.
+Whenever one of the wielder's "Defense"s is played, gain <RetaliateIconKeywords:Counter> equal to <WeaponEffect_Num:[StateArg4]%> of the wielder's DEF.
+At battle start, gain <PowerIconKeywords:STR> and Tentacle DMG equal to <WeaponEffect_Num:[StateArg2]%> of the wielder's CON.]]
   },
   State_2431_WeaponDesc = {
-    Text = [[
-Shield gained from and HP recovered by the wielder each +<WeaponEffect_Num:[DescArg1]>, and <RetaliateIconKeywords:Counter> gained from them +<WeaponEffect_Num:[StateArg3]>.
-Whenever one of the wielder's Defense Commands is played, gain <WeaponEffect_Num:[Counterattack:DescArg3]> <RetaliateIconKeywords:Counter>.
-At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywords:STR> & <TentacleInjurieIconKeywords:Tentacle DMG>.]]
+    Text = "The wielder's Shield Generation and HP Recovery each +<WeaponEffect_Num:[DescArg1]>, and Counter Generation +<WeaponEffect_Num:[StateArg3]%>. Whenever one of the wielder's \"Defense\"s is played, gain <WeaponEffect_Num:[Counterattack:DescArg3]> <RetaliateIconKeywords:Counter>. At battle start, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywords:STR> & Tentacle DMG."
   },
   State_2432_Desc = {
     Text = "Active and Tentacle DMG taken +50%, remove 1 stack at turn end."
@@ -6481,25 +7353,25 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
   State_2438_WeaponDesc = {
     Text = "State@Relic Differential Engine Count"
   },
-  State_2440_Name = {
+  State_2440_Desc = {
     Text = "Draw 1 card"
   },
-  State_2441_Name = {
+  State_2441_Desc = {
     Text = "Obtain 1 Arithmetica"
   },
-  State_2442_Name = {
+  State_2442_Desc = {
     Text = "Inflict <VulnerabilityIconKeywords:Vulnerable> on all enemies for 1 stack"
   },
-  State_2443_Name = {
+  State_2443_Desc = {
     Text = "Inflict <WeaknessIconKeywords:Weakness> on all enemies for 1 stack"
   },
-  State_2444_Name = {
+  State_2444_Desc = {
     Text = "Gain <Energy:[DescArg1]> Aliemus"
   },
-  State_2445_Name = {
+  State_2445_Desc = {
     Text = "Other Awakeners gain <Energy:[DescArg1]> Aliemus"
   },
-  State_2446_Name = {
+  State_2446_Desc = {
     Text = "Add 1 <DerivativeCardKeywords_4:\"Insight\"> to your Draw Pile"
   },
   State_2447_Desc = {
@@ -6514,24 +7386,11 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
   State_2448_Name = {
     Text = "<CardKeyWord:Retain>"
   },
-  State_2449_Desc = {
-    Text = "Gain [Layer] Shield after receiving actual Damage."
-  },
-  State_2449_Name = {Text = "Buffer"},
-  State_2449_WeaponDesc = {
-    Text = "Obtain [Layer] Shield after receiving actual Damage."
-  },
   State_2450_Desc = {
     Text = "\"Strike\" guarantees a Critical Hit. Crit. DMG increased by 50%."
   },
-  State_2451_Desc = {
-    Text = "At turn end, other allies gain [Layer] STR."
-  },
-  State_2451_Name = {
-    Text = "\"Flame of Enlightenment\""
-  },
   State_2452_Desc = {
-    Text = "After being played, gain [StateArg1] <PowerIconKeywords:STR>."
+    Text = "After being played, gain [StateArg1] STR."
   },
   State_2452_Name = {
     Text = "<Rune_14_High:Adv. Might>"
@@ -6540,7 +7399,7 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
     Text = "Accessory Photosynthesis Rite"
   },
   State_2453_WeaponDesc = {
-    Text = "At the start of the battle, all of the wielder's cards obtain Retain."
+    Text = "At battle start, all of the wielder's cards obtain Retain."
   },
   State_2454_Desc = {
     Text = "After playing, this card is removed from deck instead of discarded."
@@ -6549,7 +7408,7 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
     Text = "<DepleteIconKeywords:Exhaust>"
   },
   State_2454_WeaponDesc = {
-    Text = "After being played, the card will not go into the Discard Pile and cannot be used again in this battle."
+    Text = "When played, the card will not enter the Discard Pile and cannot be played again in this battle."
   },
   State_24556_Name = {
     Text = "State@Great Magician Houdini@Lucky Audience Add Cheers"
@@ -6570,13 +7429,13 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
     Text = "Penrose Pilgrim"
   },
   State_24564_Desc = {
-    Text = "Ramona: Timeworn can accrue this negative entropy during battle, and utilizes it to power her Command Cards' <TimeBeacon:Loop> effects. Max 3 stacks. <TimeBeacon2:Negentropy> stacks persist between battles."
+    Text = "Ramona: Timeworn can accrue this negative entropy during battle, and utilizes it to power her Command Cards' Loop effects. Max 3 stacks. Negentropy stacks persist between battles."
   },
   State_24564_Name = {Text = "Negentropy"},
   State_2456_Name = {
     Text = "State@Balefire Ballerina Enlighten 15"
   },
-  State_2457_Name = {
+  State_2457_Desc = {
     Text = "Draw 1 card"
   },
   State_24584_Name = {
@@ -6601,7 +7460,7 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
     Text = "Team Unique: The wielder's Base DMG, <IntoxicationIconKeywords:Poison>, and <RetaliateIconKeywords:Counter> +<WeaponEffect_Num:[StateArg1]%>. Crit. Rate and Crit. DMG +<WeaponEffect_Num:[StateArg2]%>."
   },
   State_2460_WeaponDesc = {
-    Text = "Wielder's Base DMG, <IntoxicationIconKeywords:Poison>, and <RetaliateIconKeywords:Counter> +<WeaponEffect_Num:[StateArg1]%>. Crit. Rate and Crit. DMG +<WeaponEffect_Num:[StateArg2]%>."
+    Text = "The wielder's Base DMG, <IntoxicationIconKeywords:Poison>, and <RetaliateIconKeywords:Counter> +<WeaponEffect_Num:[StateArg1]%>. Crit. Rate and Crit. DMG +<WeaponEffect_Num:[StateArg2]%>."
   },
   State_2461_Desc = {
     Text = "In this battle, when receiving Fatal DMG, resurrect, recover [Layer] HP, and grant all Awakeners [StateArg1] Aliemus. This effect cannot be dispelled."
@@ -6610,13 +7469,13 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
     Text = "Undying Bird of Paradise"
   },
   State_2463_Desc = {
-    Text = "At the start of battle, Embryo Fusion +20%. For each Awakener with maximum Aliemus, Embryo Fusion +an additional +20%."
+    Text = "At battle start, Embryo Fusion +20%. For each Awakener with maximum Aliemus, Embryo Fusion +an additional +20%."
   },
   State_24640_Desc = {
     Text = "At battle start, Embryo Fusion +[Blood:DescArg1]. Each time Death Resistance is triggered, Embryo Fusion +[Blood:DescArg1]. For each instance of DMG Sorel deals this turn, the DMG she deals +4% of her ATK this turn."
   },
   State_24640_Name = {
-    Text = "Crown Jewel"
+    Text = "Lustrous Pearl"
   },
   State_2464_Desc = {
     Text = "Card Arithmetica Increase"
@@ -6631,7 +7490,7 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
     Text = "Daffodil permanently increases the team's Crit. Rate by 5% each time she kills an enemy, stacking up to 5 times in this run. (Current stacks: [DescArg1])"
   },
   State_24654_Name = {
-    Text = "Mist of greed"
+    Text = "Mist of Avarice"
   },
   State_2466_Desc = {
     Text = "Until the start of next turn, for each instance of DMG taken, the Tentacle counterattacks the attacker once. Temporary Tentacle DMG +[Layer]."
@@ -6711,13 +7570,6 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
   State_24719_WeaponDesc = {
     Text = "At the start of next turn, gain Shield equal to the HP lost in the previous turn."
   },
-  State_2471_Desc = {
-    Text = "At turn start, reduce my team's Alert by 1."
-  },
-  State_2471_Name = {Text = "Corrosion"},
-  State_2471_WeaponDesc = {
-    Text = "At turn start, reduce team's Alert by 1."
-  },
   State_24720_Desc = {
     Text = "This unknown entity still lurks beneath the Black Pool. It will fully awaken and revive upon imminent defeat, ready to fight in its liberated form."
   },
@@ -6756,19 +7608,19 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
     Text = "[Defense] Lose 1 Tentacle, restore [StateArg1] HP. [Strike] Lose [StateArg2] HP, generate 1 Tentacle."
   },
   State_2474_Desc = {
-    Text = "Increase Attack by [Layer]%"
+    Text = "ATK +[Layer]%."
   },
   State_2474_Name = {
     Text = "Increase general Attack by a percentage"
   },
   State_2474_WeaponDesc = {
-    Text = "Increase ATK by [Layer]%."
+    Text = "ATK +[Layer]%."
   },
   State_2475_Desc = {
-    Text = "Team Unique: The wielder's Active DMG +an amount equal to the wielder's ATK ×<WeaponEffect_Num:[StateArg3]%>. After playing or discarding 1 of the wielder's Command Cards, deal DMG equal to the wielder's ATK ×<WeaponEffect_Num:[StateArg1]%> as <IntoxicationIconKeywords:Poison> to a random enemy once. After the Ultra Round ends, there is a <WeaponEffect_Num:[StateArg2]%> chance to trigger 100% Poison on all enemies."
+    Text = "Team Unique: The wielder's Active DMG +an amount equal to the wielder's ATK ×<WeaponEffect_Num:[StateArg3]%>. After playing or discarding 1 of the wielder's Command Cards, deal <IntoxicationIconKeywords:Poison> equal to the wielder's ATK ×<WeaponEffect_Num:[StateArg1]%> to a random enemy once. After the Ultra Round ends, there is a <WeaponEffect_Num:[StateArg2]%> chance to trigger 100% Poison on all enemies."
   },
   State_2475_WeaponDesc = {
-    Text = "Wielder's Active DMG +<WeaponEffect_Num:[DescArg2]> points. After playing or discarding 1 Command Card from the wielder, deal <WeaponEffect_Num:[DescArg1]> stacks of <IntoxicationIconKeywords:Poison> to a random enemy. When the Ultra Round ends, there is a <WeaponEffect_Num:[StateArg2]>% chance to trigger [DescArg3]% Poison on all enemies."
+    Text = "The wielder's Active DMG +<WeaponEffect_Num:[DescArg2]> points. After playing or discarding 1 of the wielder's Command Cards, inflict <WeaponEffect_Num:[DescArg1]> stacks of <IntoxicationIconKeywords:Poison> on a random enemy. When the Ultra Round ends, there is a <WeaponEffect_Num:[StateArg2]>% chance to trigger [DescArg3]% Poison on all enemies."
   },
   State_2476_Name = {
     Text = "State@Genesis Sage Enlighten 1"
@@ -6777,13 +7629,13 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
     Text = "The Shield applied by Nautilus is doubled."
   },
   State_2478_Name = {
-    Text = "Maintenance expert"
+    Text = "Maintenance Expert"
   },
   State_2478_WeaponDesc = {
     Text = "The Shield applied by Nautilus is doubled."
   },
   State_2479_Desc = {
-    Text = "Emerald Fire adds one stack with each instance of DMG"
+    Text = "+1 Stack for each instance of DMG Emerald Fire deals"
   },
   State_2479_Name = {
     Text = "Emerald Reflection Count"
@@ -6811,7 +7663,7 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
   },
   State_2482_Name = {Text = "Summon"},
   State_2482_WeaponDesc = {
-    Text = "HP below 50% summon 1 Dissolution Triangle with equal HP"
+    Text = "Summon a Dissolution Triangle with equal HP when HP is below 50%"
   },
   State_2486_Desc = {
     Text = "At turn start, gain 1 Arithmetica per enemy. When an enemy is defeated by Active DMG, deal excess DMG as Bleeding to other enemies."
@@ -6823,7 +7675,7 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
     Text = "Phantom Doppelgänger"
   },
   State_2488_Desc = {
-    Text = "When a Buff Card, Symptom Card, or State Card, the Awakener with the lowest Aliemus gains 10 Aliemus."
+    Text = "Whenever a Buff Card, Symptom Card, or State Card is played, the Awakener with the lowest Aliemus gains 10 Aliemus."
   },
   State_2489_Desc = {
     Text = "Crit. Rate +10%. After the first Critical Hit each turn, increase Crit. Rate by an extra 20%. After the 3rd Critical Hit each turn, increase Crit. DMG by an extra 50%."
@@ -6837,13 +7689,6 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
   },
   State_2491_Name = {
     Text = "Temporary Hardening"
-  },
-  State_2492_Desc = {
-    Text = "Immune to the first Active DMG each turn."
-  },
-  State_2492_Name = {Text = "Resolute"},
-  State_2492_WeaponDesc = {
-    Text = "Immune to the first Active DMG each turn."
   },
   State_2493_Desc = {
     Text = "Reduce Active DMG by [Layer]."
@@ -6871,7 +7716,7 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
     Text = "At battle start, Embryo Fusion +[Blood:DescArg2]. Each time Death Resistance is triggered, Embryo Fusion +[Blood:DescArg2]. For each instance of DMG Sorel deals this turn, the DMG she deals +[DescArg1] this turn."
   },
   State_24968_Name = {
-    Text = "Crown Jewel"
+    Text = "Lustrous Pearl"
   },
   State_2496_Desc = {
     Text = "At turn start, restore [Arg1] HP. If HP is below 50%, restore [Arg2] HP instead."
@@ -6905,23 +7750,19 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
     Text = "Accessory Cursed Rabbit"
   },
   State_2498_WeaponDesc = {
-    Text = "Shield Generation and HP Recovery caused by the wielder +6%. If the wielder's Realm Mastery is greater than 50, Shield Generation and HP Recovery are additionally increased by 6%."
+    Text = "The wielder's Shield Generation and HP Recovery +6%. If the wielder's Realm Mastery exceeds 50, Shield Generation and HP Recovery further +6%."
   },
   State_2499_Name = {
     Text = "Stagnant Curse"
   },
-  State_2500_Desc = {
-    Text = "Inflict Poison when dealing actual Damage."
-  },
-  State_2500_Name = {Text = "Toxin"},
   State_2501_Desc = {
-    Text = "Team Unique: The team's Max HP +10%. The Healing and Shield provided by the wielder increase by <WeaponEffect_Num:[StateArg3]%>. After playing the wielder's \"Strike,\" restore <WeaponEffect_Num:[StateArg1]%> of lost HP. After playing the wielder's \"Defense,\" gain Shield equal to <WeaponEffect_Num:[StateArg2]%> of current life. This effect can trigger up to 1 time each per turn."
+    Text = "Team Unique: The team's Max HP +10%. The wielder's HP Recovery and Shield Generation +<WeaponEffect_Num:[StateArg3]%>. After playing the wielder's \"Strike,\" restore <WeaponEffect_Num:[StateArg1]%> of lost HP. After playing the wielder's \"Defense,\" gain Shield equal to <WeaponEffect_Num:[StateArg2]%> of current HP. Each effect can trigger up to 1 time per turn."
   },
   State_2501_Name = {
     Text = "Birth of a Soul"
   },
   State_2501_WeaponDesc = {
-    Text = "Team's Max HP +10%. The wielder's Healing and Shield Generation +<WeaponEffect_Num:[StateArg3]%>. After playing the wielder's \"Strike,\" restore [StateArg1]%(<WeaponEffect_Num:[Heal:DescArg1]>) of lost HP. After playing the wielder's \"Defense,\" gain Shield equal to [StateArg1]%(<WeaponEffect_Num:[Block:DescArg2]>) of current HP. This effect triggers up to 1 time each turn."
+    Text = "The team's Max HP +10%. The wielder's HP Recovery and Shield Generation +<WeaponEffect_Num:[StateArg3]%>. After playing the wielder's \"Strike,\" restore [StateArg1]% (<WeaponEffect_Num:[Heal:DescArg1]>) of lost HP. After playing the wielder's \"Defense,\" gain Shield equal to [StateArg1]% (<WeaponEffect_Num:[Block:DescArg2]>) of current HP. Each effect can trigger up to 1 time per turn."
   },
   State_2502_Desc = {
     Text = "All Active and Tentacle DMG dealt -50%."
@@ -6934,15 +7775,15 @@ At the start of battle, gain <WeaponEffect_Num:[Power:DescArg2]> <PowerIconKeywo
   },
   State_2503_Desc = {
     Text = [[
-The Base DMG of the wielder's cards +<WeaponEffect_Num:[StateArg1]%>.
-At the start of each turn, there is a <WeaponEffect_Num:[StateArg2]%> chance to create a Basic Copy of a random one of the wielder's non-Derived Command Cards; the copy has <DepleteIconKeywords:Exhaust>.
-Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their next Strike Command +<WeaponEffect_Num:[StateArg3]%>.]]
+Team Unique: The Base DMG of the wielder's cards +<WeaponEffect_Num:[StateArg1]%>.
+At the start of each turn, there is a <WeaponEffect_Num:[StateArg2]%> chance to create a Basic Copy of a random one of the wielder's non-Derived Command Cards; the copy has Exhaust.
+Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their next "Strike" +<WeaponEffect_Num:[StateArg3]%>.]]
   },
   State_2503_WeaponDesc = {
     Text = [[
 The Base DMG of the wielder's cards +<WeaponEffect_Num:[StateArg1]%>.
-At the start of each turn, there is a <WeaponEffect_Num:[StateArg2]%> chance to create a Basic Copy of a random one of the wielder's non-Derived Command Cards; the copy has <DepleteIconKeywords:Exhaust>.
-Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their next Strike Command +<WeaponEffect_Num:[StateArg3]%>.]]
+At the start of each turn, there is a <WeaponEffect_Num:[StateArg2]%> chance to create a Basic Copy of a random one of the wielder's non-Derived Command Cards; the copy has Exhaust.
+Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their next "Strike" +<WeaponEffect_Num:[StateArg3]%>.]]
   },
   State_2504_Desc = {
     Text = "\"Strike\" gains 2 Arithmetica and discards 1 random card; \"Defense\" draws 2 cards and loses 1 Arithmetica."
@@ -6959,7 +7800,7 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
     Text = "Accessory April Tribute"
   },
   State_2505_WeaponDesc = {
-    Text = "At the start of battle, if the wielder is an Ultra class, increase ATK by 25%."
+    Text = "At battle start, if the wielder is an Ultra class, increase ATK by 25%."
   },
   State_2507_Desc = {
     Text = "Increases Max HP by 100% when picked up. Lose [Arg1] HP at turn start."
@@ -6980,7 +7821,7 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
     Text = "When you play a card with an Arithmetica Cost of 3 or more, draw 1 card and gain 1 Arithmetica."
   },
   State_2514_Desc = {
-    Text = "Shield reduced by [Layer] in this battle."
+    Text = "Shield Generation reduced by [Layer] in this battle."
   },
   State_2514_Name = {
     Text = "Alert Lowered"
@@ -7001,13 +7842,13 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
     Text = "Shadows of the Past"
   },
   State_25165_Desc = {
-    Text = "Ramona: Timeworn's Command Cards will trigger their <TimeBeacon:Loop> effects when played by consuming 3 stacks of <TimeBeacon2:Negentropy>."
+    Text = "Ramona: Timeworn's Command Cards will trigger their Loop effects when played by consuming 3 stacks of Negentropy."
   },
   State_25165_Name = {
     Text = "<TimeBeacon:Loop>"
   },
   State_25166_Desc = {
-    Text = "Ramona: Timeworn can accrue this negative entropy during battle, and utilizes it to power her Command Cards' <TimeBeacon:Loop> effects. Max 3 stacks. <TimeBeacon2:Negentropy> stacks persist between battles."
+    Text = "Ramona: Timeworn can accrue this negative entropy during battle, and utilizes it to power her Command Cards' Loop effects. Max 3 stacks. Negentropy stacks persist between battles."
   },
   State_25166_Name = {
     Text = "<TimeBeacon2:Negentropy>"
@@ -7023,10 +7864,10 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
     Text = "Aliemus Judgment"
   },
   State_2517_Desc = {
-    Text = "After team releases Exalt, we lose STR for the current turn. Once per turn."
+    Text = "After the Keeper's team releases Exalt, this unit temporarily loses STR. Once per turn."
   },
   State_2517_Name = {
-    Text = "Fear Aliemus"
+    Text = "Fear of Exalts"
   },
   State_25181_Name = {
     Text = "Reincarnation Retain"
@@ -7083,7 +7924,7 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
     Text = "At the start of odd turns, gain [Arg1] STR this turn. At the start of even turns, gain [Arg2] Alert this turn."
   },
   State_2524_Desc = {
-    Text = "At the start of the battle, gain 1 Strength"
+    Text = "At battle start, gain 1 Strength"
   },
   State_2524_Name = {
     Text = "Renowned Far and Wide"
@@ -7102,19 +7943,19 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
     Text = "Crit. DMG +[Layer]% this turn."
   },
   State_2529_Name = {
-    Text = "Temporary Crit. DMG"
+    Text = "Temp. Crit. DMG"
   },
   State_2529_WeaponDesc = {
     Text = "Crit. DMG +[Layer]% this turn."
   },
   State_2531_Desc = {
-    Text = "Every [Damage:StateArg2] times Emerald Fire deals DMG, gain one [Green Flames] that is exhausted."
+    Text = "Every [Damage:StateArg2] instances of DMG dealt by Emerald Fire grants a \"Green Flames\" with Exhaust."
   },
   State_2531_Name = {
     Text = "Emerald Reflection"
   },
   State_2531_WeaponDesc = {
-    Text = "Every [Damage:StateArg2] times Cinderfire deals DMG, obtain one [Green Flames] with Exhaust."
+    Text = "Every [Damage:StateArg2] instances of DMG dealt by Emerald Fire grants a \"Green Flames\" with Exhaust."
   },
   State_2532_Name = {
     Text = "Accessory Crimson Pulse"
@@ -7141,16 +7982,16 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
     Text = "State@Temporary Strike Card Crit. DMG Boost"
   },
   State_2537_Desc = {
-    Text = "When a Shield is applied by Blade of Utopia, gain [StateArg2] Temporary Alert."
+    Text = "When Blade of Utopia generates Shield, gain [StateArg2] Temporary Alert."
   },
   State_2537_Name = {
-    Text = "Sage of the Battlefield"
+    Text = "Outstanding Veteran"
   },
   State_2537_WeaponDesc = {
-    Text = "When the Blade of Utopia applies a shield, gain [StateArg2] Temporary Alert."
+    Text = "When Blade of Utopia generates Shield, gain [StateArg2] Temporary Alert."
   },
   State_2538_Desc = {
-    Text = "When played, gain [StateArg1] <RetaliateIconKeywords:Counter>, then deal <FixedDamage:Pure DMG> to all enemies equal to [StateArg2]% of your <RetaliateIconKeywords:Counter>."
+    Text = "When played, gain [StateArg1] Counter, then deal <FixedDamage:Pure DMG> to all enemies equal to [StateArg2]% of your Counter."
   },
   State_2538_Name = {
     Text = "<Rune_9_High:Adv. Spike>"
@@ -7198,7 +8039,7 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
     Text = "Abyss Madness"
   },
   State_25415_Desc = {
-    Text = "After releasing Posse, gain [Layer] Posse Energy."
+    Text = "After unleashing Posse, gain [Layer] Posse Energy."
   },
   State_25415_Name = {
     Text = "Chaos Temporary Keyflare Overflow"
@@ -7221,13 +8062,13 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
     Text = "State@Prologue Monster Passive"
   },
   State_2545_Desc = {
-    Text = "At the start of battle, Embryo Fusion +20%. For each Awakener with maximum Aliemus, Embryo Fusion +an additional +20%."
+    Text = "At battle start, Embryo Fusion +20%. For each Awakener with maximum Aliemus, Embryo Fusion +an additional +20%."
   },
   State_2547_Desc = {
     Text = "At turn start, add a \"Barbed Trident\" that grants [Arg1] STR to hand. After releasing Exalt, increase the STR of all \"Barbed Trident\" in hand by [Arg2]."
   },
   State_2548_Desc = {
-    Text = "Immune to one death, restores 50 HP after triggering, and permanently disables this Relic."
+    Text = "Immune to one death, restores 50 HP after triggering and permanently disables this Relic."
   },
   State_2548_Name = {
     Text = "Relic Stand-In Doll"
@@ -7236,7 +8077,7 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
     Text = "Immune to one death, restores 50 HP after triggering and permanently disables this Relic."
   },
   State_2549_Desc = {
-    Text = "Active DMG is reduced by 1 for each stack of <ExhaustionIconKeywords:STR▼>.\n(Tentacle DMG is reduced by half this amount.)"
+    Text = "Active DMG is reduced by 1 for each stack of STR▼.\n(Tentacle DMG is reduced by half this amount.)"
   },
   State_2549_Name = {
     Text = "<ExhaustionIconKeywords:STR▼>"
@@ -7309,7 +8150,7 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
     Text = "Opus of Isolation"
   },
   State_2560_WeaponDesc = {
-    Text = "Obtain a [Layer] shield after the start of next turn."
+    Text = "Gain a [Layer] Shield at the start of next turn."
   },
   State_2561_Desc = {
     Text = "Melancholy Talent"
@@ -7347,21 +8188,6 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
   State_2565_WeaponDesc = {
     Text = "Gain 20 Keyflare when the wielder deals DMG, or 50 Keyflare for a Critical Hit. This effect can trigger up to 3 times per turn."
   },
-  State_2566_Desc = {
-    Text = "After receiving 3 attacks in one turn, gain 1 stack of Temporary <MadnessColour:Madness>."
-  },
-  State_2566_Name = {
-    Text = "\"Sweet Agony\""
-  },
-  State_2567_Desc = {
-    Text = "Has taken DMG [Layer] times; at 3 times, \"Sweet Malevolence\" gains 1 <MadnessColour:Madness> during this turn."
-  },
-  State_2567_Name = {
-    Text = "\"Sweet Agony\" Count"
-  },
-  State_2567_WeaponDesc = {
-    Text = "Has taken DMG [Layer] <plural value=\"[Layer]\" singular=\"time\" plural=\"times\">. Upon reaching 3 times, \"Sweet Demon\" obtains 1 stack of Madness this turn."
-  },
   State_2569_Desc = {
     Text = "The recommended Realm bonus effect +50%, and your Realm Mastery +100 at the start of the level."
   },
@@ -7375,13 +8201,13 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
     Text = "<Rune_3:Finesse>"
   },
   State_2571_Desc = {
-    Text = "For every [Chaos] Awakener in the team, all members' Max HP (unfinished), DEF, and ATK increase by 50%"
+    Text = "For every Chaos Awakener on the team, all teammates' Max HP (Not completed), DEF, and ATK +50%"
   },
   State_2571_Name = {
     Text = "Chaos Bonus"
   },
   State_2571_WeaponDesc = {
-    Text = "For every [Chaos] Awakener in the team, all members' Max HP (Not completed), Defense, and Attack increase by 50%"
+    Text = "For every Chaos Awakener on the team, all teammates' Max HP (Not completed), DEF, and ATK +50%"
   },
   State_2572_Desc = {
     Text = "When played, Embryo Fusion +[StateArg1]."
@@ -7389,28 +8215,21 @@ Whenever an "Embryo" is played targeting the wielder, the Crit. Rate of their ne
   State_2572_Name = {
     Text = "<Rune_12:Bloodlust>"
   },
-  State_2573_Desc = {
-    Text = "Gain 5 stacks of [Fuse]. Decrease by 1 when playing a card. When it hits 0, self-destruct, dealing Attack * 2.5 Damage."
-  },
-  State_2573_Name = {Text = "Bomb"},
-  State_2573_WeaponDesc = {
-    Text = "Gain 5 stacks of [Fuse]. Decrease by 1 when you play a card. When it reaches 0, self-destruct, dealing ATK * 2.5 DMG."
-  },
   State_2574_Desc = {
-    Text = "Crit. DMG +50%. If no Attack is performed this turn, a Critical Hit is guaranteed next turn."
+    Text = "Crit. DMG +50%. If no attack is performed this turn, a Critical Hit is guaranteed next turn."
   },
   State_2574_Name = {
     Text = "State@Dream Silver Key: Dance"
   },
   State_2575_Desc = {
     Text = [[
-At the start of battle, the Crit. Rate of the wielder's Command Cards +[StateArg1]% for each Relic acquired.
-After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <Energy:X> Aliemus, where X is <WeaponEffect_Num:[StateArg2]> times the result. If the result is 4 or higher, also grant other Awakeners half of this effect.]]
+Team Unique: At battle start, the Crit. Rate of the wielder's Command Cards +[StateArg1]% for each Relic acquired.
+After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & X Aliemus, where X is <WeaponEffect_Num:[StateArg2]> times the result. If the result is 4 or higher, also grant other Awakeners half of this effect.]]
   },
   State_2575_WeaponDesc = {
     Text = [[
-At the start of battle, the Crit. Rate of the wielder's Command Cards +[StateArg1]% for each Relic acquired.
-After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <Energy:X> Aliemus, where X is <WeaponEffect_Num:[StateArg2]> times the result. If the result is 4 or higher, also grant other Awakeners half of this effect.]]
+At battle start, the Crit. Rate of the wielder's Command Cards +[StateArg1]% for each Relic acquired.
+After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & X Aliemus, where X is <WeaponEffect_Num:[StateArg2]> times the result. If the result is 4 or higher, also grant other Awakeners half of this effect.]]
   },
   State_2576_Desc = {
     Text = "Each time a card enters Ultra Space, reduce its Arithmetica Cost by 1."
@@ -7428,7 +8247,7 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
     Text = "Dimensional Projection"
   },
   State_2581_Desc = {
-    Text = "All Awakeners' Keyflare Regen +30. After releasing Posse, shuffle 3 <DerivativeCardKeywords_4:\"Insight\"> into your deck."
+    Text = "All Awakener's Keyflare Regen +30. After unleashing Posse, shuffle 3 <DerivativeCardKeywords_4:\"Insight\"> into the deck."
   },
   State_2581_Name = {
     Text = "State@Chrono Pendulum Insight"
@@ -7440,7 +8259,7 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
     Text = "State@Prototype Laser Cannon Aliemus"
   },
   State_2583_Desc = {
-    Text = "Add a stack to the team each time Active DMG is received"
+    Text = "Add a stack to team each time Active DMG is received"
   },
   State_2583_Name = {
     Text = "State@Vengeance Blade Decapitation Damage Count"
@@ -7459,15 +8278,6 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
   },
   State_2586_WeaponDesc = {
     Text = "All Shield obtained -25%."
-  },
-  State_2587_Desc = {
-    Text = "Wound DMG doubles. Each time actual DMG is dealt, gain [Layer] Shield."
-  },
-  State_2587_Name = {
-    Text = "\"Heaven-Devouring Maw\""
-  },
-  State_2587_WeaponDesc = {
-    Text = "Wound DMG doubles. Each time actual DMG is dealt, obtain [Layer] shield points."
   },
   State_2588_Desc = {
     Text = "Take [Layer] <FixedDamage:Pure DMG> and remove this state at turn end. When restoring HP, remove bleeding stacks equal to twice the amount restored."
@@ -7502,15 +8312,6 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
   State_2593_Name = {
     Text = "State@Crimson Hymn of Blood and Sand"
   },
-  State_2594_Desc = {
-    Text = "Gain Shield by dealing actual DMG"
-  },
-  State_2594_Name = {
-    Text = "\"Heaven-Devouring Maw\""
-  },
-  State_2594_WeaponDesc = {
-    Text = "Gain Shield by dealing actual DMG"
-  },
   State_2595_Desc = {
     Text = "Gain [StateArg2] Temporary STR for each hit."
   },
@@ -7518,26 +8319,19 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
     Text = "Sage Queen's Sword"
   },
   State_2597_Desc = {
-    Text = "At turn start, gain <Block:[Layer]> Shield."
+    Text = "At turn start, gain [Layer] Shield."
   },
   State_2597_Name = {
     Text = "Delayed Shield"
   },
   State_2597_WeaponDesc = {
-    Text = "At turn start, gain <Block:[Layer]> Shield."
+    Text = "At turn start, gain [Layer] Shield."
   },
   State_2600_Desc = {
     Text = "Whenever you lose HP, the Awakener with the lowest Aliemus gains 10 Aliemus. Whenever you lose HP 5 times, gain 1 stack of Barrier."
   },
   State_2600_Name = {
     Text = "Chrono Pendulum \"Parsing\""
-  },
-  State_2601_Desc = {
-    Text = "Even turns: DMG received reduced by 50%, DMG dealt increased by 33%."
-  },
-  State_2601_Name = {Text = "Fickle"},
-  State_2601_WeaponDesc = {
-    Text = "Even turns: DMG received -50%, DMG dealt +33%."
   },
   State_2602_Desc = {
     Text = "You are the target! After playing, Eternal Zealot gains [StateArg1] Temporary STR and removes the Mark of Abyss from this command."
@@ -7617,10 +8411,10 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
     Text = "Ancient Imitator"
   },
   State_2614_Desc = {
-    Text = "Whenever one of the wielder's cards is played, there is a <WeaponEffect_Num:[StateArg1]%> chance to return it to your hand from the Discard Pile. This effect triggers only once each turn."
+    Text = "Team Unique: Whenever one of the wielder's cards is played, there is a <WeaponEffect_Num:[StateArg1]%> chance to return it to hand from the Discard Pile. This effect triggers only once each turn."
   },
   State_2614_WeaponDesc = {
-    Text = "Whenever one of the wielder's cards is played, there is a <WeaponEffect_Num:[StateArg1]%> chance to return it to your hand from the Discard Pile. This effect triggers only once each turn."
+    Text = "Whenever one of the wielder's cards is played, there is a <WeaponEffect_Num:[StateArg1]%> chance to return it to hand from the Discard Pile. This effect triggers only once each turn."
   },
   State_2617_Desc = {
     Text = "Draw [DescArg1] additional cards at the start of next turn."
@@ -7643,7 +8437,7 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
     Text = "At turn start, gain 1 Arithmetica."
   },
   State_2624_Desc = {
-    Text = "When played, inflict [StateArg1] Temp. <ExhaustionIconKeywords:STR▼> on all enemies."
+    Text = "When played, inflict [StateArg1] Temp. STR▼ on all enemies."
   },
   State_2624_Name = {
     Text = "<Rune_18:Drain>"
@@ -7657,7 +8451,7 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
   State_2626_Desc = {
     Text = "Tentacle Limit -1. At turn end, make all Tentacles attack 1 additional time."
   },
-  State_2627_Name = {
+  State_2627_Desc = {
     Text = "Gain [StateArg1] Keyflare"
   },
   State_2627_WeaponDesc = {
@@ -7733,10 +8527,10 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
     Text = "Relic Vitality Injection"
   },
   State_2637_WeaponDesc = {
-    Text = "At turn start, obtain [StateArg1] Arithmetica."
+    Text = "At turn start, gain [StateArg1] Arithmetica."
   },
   State_2639_Desc = {
-    Text = "When taking fatal DMG, there is a chance to trigger <DeathResistanceIconKeywords:Death Resistance> and survive at 1 HP. Each trigger halves your current <DeathResistanceIconKeywords:Death Resistance> as well as all subsequent <DeathResistanceIconKeywords:Death Resistance> gains during this investigation."
+    Text = "When taking fatal DMG, there is a chance to trigger Death Resistance and survive at 1 HP. Each trigger halves your current Death Resistance as well as all subsequent Death Resistance gains during this investigation."
   },
   State_2639_Name = {
     Text = "<DeathResistanceIconKeywords:Death Resistance>"
@@ -7826,17 +8620,13 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
     Text = "State@Prologue Monster Passive 9"
   },
   State_2655_Desc = {
-    Text = "Heal for an amount equal to unblocked DMG dealt. Removed upon dealing Damage."
+    Text = "Heal for an amount equal to unblocked DMG dealt. Removed upon dealing DMG."
   },
   State_2655_Name = {Text = "Life Drain"},
   State_2656_Desc = {
     Text = "Run away at the start of next turn!"
   },
-  State_2656_Name = {Text = "Escape"},
-  State_2660_Desc = {
-    Text = "At battle start, gain STR, but take DMG 5 more times."
-  },
-  State_2660_Name = {Text = "Last Cry"},
+  State_2656_Name = {Text = "Run!"},
   State_2661_Desc = {
     Text = "At battle start, all enemies lose [Arg1] STR."
   },
@@ -7862,16 +8652,16 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
     Text = "Strike DMG+"
   },
   State_2667_WeaponDesc = {
-    Text = "Strike card DMG increased by [Layer]%."
+    Text = "\"Strike\" DMG increased by [Layer]%."
   },
   State_2668_Desc = {
-    Text = "Increase Attack by [Layer]%"
+    Text = "ATK +[Layer]%."
   },
   State_2668_Name = {
     Text = "Increase universal permanent attack percentage"
   },
   State_2668_WeaponDesc = {
-    Text = "Increase ATK by [Layer]%."
+    Text = "ATK +[Layer]%."
   },
   State_2669_Desc = {
     Text = "Crit. DMG +[Layer]% in this battle."
@@ -7887,13 +8677,6 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
     Text = "This Awakener is still not Roused... They will Rouse when about to be defeated, restore HP, and fight with full power."
   },
   State_2671_Name = {Text = "Not Roused"},
-  State_2672_Desc = {
-    Text = "At turn start, apply [Bind] to my team."
-  },
-  State_2672_Name = {Text = "Bondage"},
-  State_2672_WeaponDesc = {
-    Text = "At turn start, apply a stack of [Bondage] to team."
-  },
   State_2674_Desc = {
     Text = "Crit. Rate increased by [Layer]% this turn."
   },
@@ -7905,15 +8688,6 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
   },
   State_2676_WeaponDesc = {
     Text = "After releasing the Posse, the wielder gains 15% Temporary Crit. Rate. If the wielder's Current Crit. DMG is greater than 80%, they gain an additional 15% Temporary Crit. Rate."
-  },
-  State_2677_Desc = {
-    Text = "The first 3 instances of Active/Tentacle DMG per turn -75%."
-  },
-  State_2677_Name = {
-    Text = "\"Immortal Remnant\""
-  },
-  State_2677_WeaponDesc = {
-    Text = "The first 3 instances of DMG taken from active/Tentacle attacks each turn -75%."
   },
   State_2679_Name = {
     Text = "State@Chapter3_Resonance7_Flag"
@@ -7929,10 +8703,10 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
     Text = "Shield and Healing Amplification +50%."
   },
   State_2682_Name = {
-    Text = "Guardian of the Alienated Garden"
+    Text = "Mutated Garden Guardian"
   },
   State_2682_WeaponDesc = {
-    Text = "Shield & Healing Amp. increased by 50%."
+    Text = "Shield and Healing Amplification +50%."
   },
   State_2683_Desc = {
     Text = "Card that draws state stacks."
@@ -7940,12 +8714,12 @@ After the wielder Exalts, roll a 4-sided die; they gain +X% Temp. Crit. DMG & <E
   State_2683_Name = {Text = "Draw"},
   State_2684_Desc = {
     Text = [[
-The wielder's Strike Commands have a <WeaponEffect_Num:[StateArg1]%> chance to gain 1 Arithmetica and trigger 10% of each enemy's <IntoxicationIconKeywords:Poison>. This effect triggers only once each turn.
+Team Unique: The wielder's "Strike"s have a <WeaponEffect_Num:[StateArg1]%> chance to generate 1 Arithmetica and trigger 10% of each enemy's <IntoxicationIconKeywords:Poison>. This effect triggers only once each turn.
 If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
   },
   State_2684_WeaponDesc = {
     Text = [[
-The wielder's Strike Commands have a <WeaponEffect_Num:[StateArg1]%> chance to gain 1 Arithmetica and trigger [DescArg1]% of each enemy's <IntoxicationIconKeywords:Poison>. This effect triggers only once each turn.
+The wielder's "Strike"s have a <WeaponEffect_Num:[StateArg1]%> chance to generate 1 Arithmetica and trigger [DescArg1]% of each enemy's <IntoxicationIconKeywords:Poison>. This effect triggers only once each turn.
 If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
   },
   State_2685_Desc = {
@@ -7964,10 +8738,10 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
     Text = "<CardKeyWord:State Card>"
   },
   State_2687_Desc = {
-    Text = "Crit. Rate increased by 100% this turn"
+    Text = "Crit. Rate +100% this turn"
   },
   State_2687_Name = {
-    Text = "Guaranteed Crit."
+    Text = "Temp. Guaranteed Crit"
   },
   State_2687_WeaponDesc = {
     Text = "Crit. Rate +100% this turn"
@@ -7976,13 +8750,13 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
     Text = "After playing the 3rd card each turn, place 1 \"Insight\" into the Discard Pile. After playing the 6th card each turn, place 1 \"Insight\" from the Discard Pile into hand."
   },
   State_2689_Desc = {
-    Text = "Draw 2 cards at turn start. Increase Ultra card slot capacity by 2."
+    Text = "Draw 2 cards at turn start. Increase Ultra Round card slots +2."
   },
   State_2689_Name = {
     Text = "Relic Trickster's Hat"
   },
   State_2689_WeaponDesc = {
-    Text = "Draw 2 cards at turn start. Ultra card slot capacity +2."
+    Text = "Draw 2 cards at turn start. Increase Ultra Round card slots +2."
   },
   State_2690_Desc = {
     Text = "When Virtue Knight plays a card, they gain [StateArg1] STR."
@@ -7991,10 +8765,10 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
     Text = "Knight's Zeal"
   },
   State_2691_Desc = {
-    Text = "Team Unique: After the wielder releases an Exalt, they gain <WeaponEffect_Num:[StateArg1]> Aliemus and <WeaponEffect_Num:[StateArg2]> Keyflare, repeating once for every 4 cards in hand. If the current Realm is \"Ultra,\" after the wielder's cards enter Ultra space, they gain Temporary STR equal to <WeaponEffect_Num:[StateArg3]%> of the wielder's Attack, triggering up to 2 times per turn."
+    Text = "Team Unique: After the wielder releases Exalt, they gain <WeaponEffect_Num:[StateArg1]> Aliemus and <WeaponEffect_Num:[StateArg2]> Keyflare, repeating once for every 4 cards in hand. If the current Realm is \"Ultra,\" after the wielder's cards enter Ultra Space, gain Temporary STR equal to <WeaponEffect_Num:[StateArg3]%> of the wielder's ATK, triggering up to 2 times per turn."
   },
   State_2691_WeaponDesc = {
-    Text = "After the wielder releases Exalt, gain <WeaponEffect_Num:[StateArg1]> Aliemus and <WeaponEffect_Num:[StateArg2]> Keyflare, repeating once for every 4 cards in hand. If the current Realm is \"Ultra,\" after the wielder's cards enter Ultra Space, gain <WeaponEffect_Num:[Power:DescArg1]> Temporary STR, triggering a maximum of 2 times per turn."
+    Text = "After the wielder releases Exalt, they gain <WeaponEffect_Num:[StateArg1]> Aliemus and <WeaponEffect_Num:[StateArg2]> Keyflare, repeating once for every 4 cards in hand. If the current Realm is \"Ultra,\" after the wielder's cards enter Ultra Space, gain <WeaponEffect_Num:[Power:DescArg1]> Temporary STR, triggering up to 2 times per turn."
   },
   State_2693_Desc = {
     Text = "State@Prologue Aliemus 0_1_2 Effect"
@@ -8012,7 +8786,7 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
     Text = "Relic Reversal Flower State"
   },
   State_2694_WeaponDesc = {
-    Text = "For each consumed Black Sigil, all Awakeners obtain 1 Aliemus"
+    Text = "For each consumed Black Sigil, all Awakeners gain 1 Aliemus"
   },
   State_2695_Desc = {
     Text = "Each time a card of an Awakener enters Ultra Space, the corresponding Awakener gains 15 Aliemus."
@@ -8026,20 +8800,20 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
   State_2696_WeaponDesc = {
     Text = "State@Prologue Aliemus 0_1_2 Active"
   },
-  State_2698_Name = {
+  State_2698_Desc = {
     Text = "Gain +1 Arithmetica at the start of next turn"
   },
-  State_2699_Name = {
+  State_2699_Desc = {
     Text = "Gain +2 Arithmetica at the start of next turn"
   },
   State_2701_Desc = {
     Text = "Lady of the Depths increases [StateArg1] Temporary Tentacle DMG upon gaining Shield."
   },
   State_2701_Name = {
-    Text = "Made Into Being"
+    Text = "Made into Being"
   },
   State_2701_WeaponDesc = {
-    Text = "Lady of the Depths increases [StateArg1] Temporary Tentacle DMG upon obtaining a shield."
+    Text = "Lady of the Depths increases [StateArg1] Temporary Tentacle DMG upon gaining Shield."
   },
   State_2702_Desc = {
     Text = "Gain 100% Death Resistance upon pickup. After triggering Death Resistance, restore [Arg1] HP at turn start in this battle."
@@ -8074,10 +8848,10 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
     Text = "Tentacle Full-Scale Attack"
   },
   State_2707_WeaponDesc = {
-    Text = "This turn, the Tentacles attack all enemies"
+    Text = "This turn, the Tentacle attacks all enemies"
   },
   State_2708_Desc = {
-    Text = "Increase the Tentacle Limit by 1. When HP is below 50%, increase Tentacle DMG by [StateArg1]."
+    Text = "Tentacle Limit increased by 1. When HP is below 50%, Tentacle DMG +[StateArg1]."
   },
   State_2708_Name = {
     Text = "Mutated Relic of the Past"
@@ -8119,7 +8893,7 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
     Text = "At the start of next turn, gain Shield equal to the HP lost in the previous turn."
   },
   State_2715_Desc = {
-    Text = "Shield generation in this stage +[Layer]."
+    Text = "Shield Generation +[Layer] in this stage."
   },
   State_2715_Name = {
     Text = "Permanent Alert"
@@ -8133,24 +8907,17 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
   State_2718_WeaponDesc = {
     Text = "At turn end, the wielder gains <WeaponEffect_Num:[StateArg1]> Aliemus and Keyflare equal to the wielder's Keyflare Regen."
   },
-  State_2720_Desc = {
-    Text = "After dealing actual Damage, reduce the highest Aliemus Awakener's Aliemus by 10."
-  },
-  State_2720_Name = {Text = "Fleeting"},
-  State_2720_WeaponDesc = {
-    Text = "After dealing actual Damage, reduce the highest Aliemus Awakener's Aliemus by 10."
-  },
   State_2721_Name = {
     Text = "State@Stage2_9 Battle5 Bubble1"
   },
   State_2722_Desc = {
-    Text = "When played, shuffle [StateArg1] <DerivativeCardKeywords_4:\"Insight\"> into the Draw Pile."
+    Text = "When played, shuffle [StateArg1] \"Insight\" into the Draw Pile."
   },
   State_2722_Name = {
     Text = "<Rune_17_High:Adv. Insight>"
   },
   State_2723_Desc = {
-    Text = "When played, inflict [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of <VulnerabilityIconKeywords:Vulnerable> on all enemies."
+    Text = "When played, inflict [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of Vulnerable on all enemies."
   },
   State_2723_Name = {
     Text = "<Rune_1_High:Adv. Vulnerable>"
@@ -8162,17 +8929,10 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
     Text = "Phantom Core Counterattack"
   },
   State_2726_Desc = {
-    Text = "When played, inflict [StateArg1] <IntoxicationIconKeywords:Poison> on all enemies, then trigger [StateArg2]% of each enemy's <IntoxicationIconKeywords:Poison>."
+    Text = "When played, inflict [StateArg1] Poison on all enemies, then trigger [StateArg2]% of each enemy's Poison."
   },
   State_2726_Name = {
     Text = "<Rune_10_High:Adv. Toxin>"
-  },
-  State_2727_Desc = {
-    Text = "When on the verge of death, restore 1 HP and remove this State."
-  },
-  State_2727_Name = {Text = "Grit"},
-  State_2727_WeaponDesc = {
-    Text = "When on the verge of death, heal 1 HP and remove this State."
   },
   State_2728_Desc = {
     Text = "At turn start, gain 1 stack of <ParcloseIconKeywords:Barrier> for each other friendly unit."
@@ -8205,11 +8965,11 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
   State_2732_WeaponDesc = {
     Text = "State@Prologue Aliemus Init 0_2_3"
   },
-  State_2734_Name = {
+  State_2734_Desc = {
     Text = "Draw +1 card at the start of next turn"
   },
   State_2735_Desc = {
-    Text = "A card's Leap effects will trigger when played during an Ultra Round or if it triggers \"<SingularityKeywords3:Dimension Shuttle>.\""
+    Text = "A card's Leap effects will trigger when played during an Ultra Round or if it triggers \"Dimension Shuttle.\""
   },
   State_2735_Name = {
     Text = "<TransitionIconKeywords:Leap>"
@@ -8264,7 +9024,7 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
   },
   State_2746_Name = {Text = "Anxiety"},
   State_2747_Desc = {
-    Text = "When played, all other Awakeners gain <Energy:[StateArg1]> Aliemus."
+    Text = "When played, all other Awakeners gain [StateArg1] Aliemus."
   },
   State_2747_Name = {
     Text = "<Rune_16:Catalyst>"
@@ -8297,7 +9057,7 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
     Text = "Drowning in Sorrow"
   },
   State_2752_WeaponDesc = {
-    Text = "When Water Lily deals DMG, obtain [StateArg2] Aliemus."
+    Text = "When Water Lily deals DMG, gain [StateArg2] Aliemus."
   },
   State_2753_Desc = {
     Text = "If HP is above [Arg1] at turn start, lose [Arg1] HP, gain [Arg2] STR and [Arg3] Alert for the turn."
@@ -8319,13 +9079,13 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
     Text = "Each time an Awakener performs a Devour, other Awakeners gain 10 Aliemus."
   },
   State_2762_Desc = {
-    Text = "When played, takes effect [StateArg1] additional <plural value=\"[StateArg1]\" singular=\"time\" plural=\"times\">, and you receive [StateArg2] Black Sigils. (This Orison also affixed <DepleteIconKeywords:Exhaust> and <GuyouKeywords:Innate> to the card.)"
+    Text = "When played, takes effect [StateArg1] additional <plural value=\"[StateArg1]\" singular=\"time\" plural=\"times\">, and you receive [StateArg2] Black Sigils. (This Orison also affixes Exhaust and Innate to the card.)"
   },
   State_2762_Name = {
     Text = "<Rune_7_High:Adv. Echo>"
   },
   State_2762_WeaponDesc = {
-    Text = "When played, takes effect [StateArg1] additional <plural value=\"[StateArg1]\" singular=\"time\" plural=\"times\">. (This Orison also affixed <DepleteIconKeywords:Exhaust> to the card.)"
+    Text = "After being played, it takes effect an additional [StateArg1] <plural value=\"[StateArg1]\" singular=\"time\" plural=\"times\">. Exhaust."
   },
   State_2763_Desc = {
     Text = "Each time the Slumbering Sovereign consumes 1 Arithmetica, increase [StateArg1] Tentacle DMG."
@@ -8377,7 +9137,7 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
     Text = "State@Chapter3_EmptyState"
   },
   State_2778_Desc = {
-    Text = "At the start of the battle, gain [Arg1] Shield. After playing 7 \"Defenses\" in this battle, immediately gain [Arg2] Shield."
+    Text = "At battle start, gain [Arg1] Shield. After playing 7 \"Defenses\" in this battle, immediately gain [Arg2] Shield."
   },
   State_2778_Name = {
     Text = "Putney Morning Post"
@@ -8409,21 +9169,18 @@ If the Realm includes Aequor, this effect also triggers 1 Tentacle attack.]]
   },
   State_2785_Desc = {
     Text = [[
-Whenever one of the wielder's cards is played, they gain 1 Aliemus.
-At the start of battle, gain <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK and <CardKeyWord:Tentacle DMG> equal to <WeaponEffect_Num:[StateArg2]%> of their ATK.
+Team Unique: Whenever one of the wielder's cards is played, they gain 1 Aliemus.
+At battle start, gain <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK and <CardKeyWord:Tentacle DMG> equal to <WeaponEffect_Num:[StateArg2]%> of their ATK.
 At the start of each following turn, gain <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg3]%> of the wielder's ATK and <CardKeyWord:Tentacle DMG> equal to <WeaponEffect_Num:[StateArg4]%> of their ATK.]]
   },
   State_2785_WeaponDesc = {
     Text = [[
 Whenever one of the wielder's cards is played, they gain 1 Aliemus.
-At the start of battle, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKeywords:STR> & <WeaponEffect_Num:[DescArg2]> <CardKeyWord:Tentacle DMG>.
+At battle start, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKeywords:STR> & <WeaponEffect_Num:[DescArg2]> <CardKeyWord:Tentacle DMG>.
 At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <PowerIconKeywords:STR> & <WeaponEffect_Num:[DescArg4]> <CardKeyWord:Tentacle DMG>.]]
   },
-  State_2786_Name = {
-    Text = "Relic Bloody Pebble Count"
-  },
   State_2787_Desc = {
-    Text = "Restore HP, shuffle 1 [Illusion's End] into the Discard Pile. Permanent, Destroy."
+    Text = "HP Recovery, shuffle 1 [Illusion's End] into the Discard Pile. Permanent, Destroy."
   },
   State_2787_Name = {
     Text = "<CardKeyWord:Truth Seeker>"
@@ -8447,7 +9204,7 @@ At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <P
     Text = "<CardKeyWord:Takes [Layer] DMG when played>"
   },
   State_2789_WeaponDesc = {
-    Text = "Card takes [StateArg1] DMG when played."
+    Text = "Take [StateArg1] DMG whenever a card is played."
   },
   State_2790_Desc = {
     Text = "At turn end, you can choose to retain [StateArg1] <plural value=\"[StateArg1]\" singular=\"card\" plural=\"cards\">. in your hand."
@@ -8456,14 +9213,7 @@ At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <P
     Text = "Relic Prophet's Lamp 2"
   },
   State_2790_WeaponDesc = {
-    Text = "At the end of your turn, you can choose to retain [StateArg1] <plural value=\"[StateArg1]\" singular=\"card\" plural=\"cards\">. in your hand."
-  },
-  State_2792_Desc = {
-    Text = "At battle start, all allies gain 3 stacks of [Waxed Armor]. At turn start, shuffle a [Convulsion] into the Draw Pile of team."
-  },
-  State_2792_Name = {Text = "\"Wax Lady\""},
-  State_2792_WeaponDesc = {
-    Text = "At battle start, all allies gain 3 stacks of [Waxed Armor]. At turn start, shuffle a [Convulsion] into team's Draw Pile."
+    Text = "At turn end, you can choose to retain [StateArg1] <plural value=\"[StateArg1]\" singular=\"card\" plural=\"cards\">. in your hand."
   },
   State_2793_Desc = {
     Text = "State@Petrifying Eyes Death Throes"
@@ -8481,13 +9231,13 @@ At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <P
     Text = "At turn start, add a \"Parasol\" with [Arg1] Alert obtained this turn to hand. After playing 6 cards, increase the Alert of all \"Parasols\" in hand by [Arg2]."
   },
   State_2798_Desc = {
-    Text = "When the Benevolent Priest applies a Shield, reduce the Arithmetica Cost of 1 random card in hand by 1 until it is played."
+    Text = "The Bishop of Balms reduces the Arithmetica Cost of 1 random card in hand by 1 until it is played when applying Shield."
   },
   State_2798_Name = {
     Text = "All-Father's Compassion"
   },
   State_2798_WeaponDesc = {
-    Text = "The Benevolent Bishop reduces the Arithmetica Cost of 1 random card in hand by 1 until it is played when applying Shield."
+    Text = "The Bishop of Balms reduces the Arithmetica Cost of 1 random card in hand by 1 until it is played when applying Shield."
   },
   State_2799_Desc = {
     Text = "When Moon Jelly deals Active DMG, triggers [StateArg1] Tentacle attacks on the target."
@@ -8525,12 +9275,6 @@ At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <P
   State_2804_Name = {
     Text = "State@Prototype Laser Cannon Crit DMG"
   },
-  State_2805_Desc = {
-    Text = "At turn end, other allies gain Strength"
-  },
-  State_2805_Name = {
-    Text = "\"Flame of Enlightenment\""
-  },
   State_2807_Desc = {
     Text = "At turn start, add a \"Parasol\" with [Arg1] Alert obtained this turn to hand. After playing 6 cards, increase the Alert of all \"Parasols\" in hand by [Arg2]."
   },
@@ -8541,7 +9285,7 @@ At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <P
     Text = "Alienated Hemostat"
   },
   State_2808_WeaponDesc = {
-    Text = "At turn end, generate 1 Fusion Level. If there is an Embryo card in hand, recover 15 HP."
+    Text = "At turn end, generate 1 Embryo Fusion. If there is an Embryo card in hand, recover 15 HP."
   },
   State_2809_Desc = {
     Text = "Permanently lose [Arg1] STR upon pickup. Recover [Arg2] HP when dealing DMG, up to 6 times per turn."
@@ -8591,7 +9335,7 @@ At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <P
     Text = "Splits into Dissolution Triangle A and Dissolution Triangle B."
   },
   State_2820_Desc = {
-    Text = "When played, first gain [StateArg1] Temp. <PowerIconKeywords:STR>, then resolve the card's effects. (Its DMG will benefit from this STR.)"
+    Text = "When played, first gain [StateArg1] Temp. STR, then resolve the card's effects. (Its DMG will benefit from this STR.)"
   },
   State_2820_Name = {
     Text = "<Rune_15:Burst>"
@@ -8600,10 +9344,10 @@ At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <P
     Text = "Temporary immunity to Vulnerable"
   },
   State_2823_Desc = {
-    Text = "Team Unique: At the start of combat, apply 2 stacks of <VulnerabilityIconKeywords:Vulnerable> to front-row enemies. At the start of each turn, enemies in the Vulnerable state lose Temporary <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK. If the current Realm is \"Caro\", after the wielder Unleashes \"Exalt\", Embryo Fusion +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Team Unique: At battle start, inflict 2 stacks of <VulnerabilityIconKeywords:Vulnerable> on front-row enemies. At the start of each turn, enemies in the Vulnerable state lose Temporary <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK. If the current Realm is \"Caro\", after the wielder Unleashes \"Exalt\", <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2823_WeaponDesc = {
-    Text = "At the start of combat, apply 2 stacks of <VulnerabilityIconKeywords:Vulnerable> to front-row enemies. At the start of the turn, enemies in the Vulnerable state lose <WeaponEffect_Num:[Power:DescArg1]> Temporary <PowerIconKeywords:STR>. If the current Realm is \"Caro\", after the wielder Unleashes \"Exalt\", Embryo Fusion +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "At battle start, inflict 2 stacks of <VulnerabilityIconKeywords:Vulnerable> on front-row enemies. At the start of the turn, enemies in the Vulnerable state lose <WeaponEffect_Num:[Power:DescArg1]> Temporary <PowerIconKeywords:STR>. If the current Realm is \"Caro\", after the wielder Unleashes \"Exalt\", <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2825_Desc = {
     Text = "Monster Ultra Slot Limit"
@@ -8626,14 +9370,8 @@ At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <P
   State_2827_Name = {
     Text = "<CardKeyWord:Upgrade>"
   },
-  State_2829_Desc = {
-    Text = "Gain [Layer] STR after dealing actual Damage."
-  },
-  State_2829_Name = {
-    Text = "\"Chaotic Persona\""
-  },
   State_2830_Desc = {
-    Text = "For each [Aequor] class Awakener in the team, the entire team's Max HP (not finished), Defense, and Attack +50%"
+    Text = "For each [Aequor] class Awakener in the team, the entire team's Max HP (Not completed), Defense, and Attack +50%"
   },
   State_2830_Name = {
     Text = "Aequor Enhancement"
@@ -8672,7 +9410,7 @@ At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <P
     Text = "At turn end, take [Layer] DMG and remove this state. Each heal reduces the stacks by half."
   },
   State_2842_Desc = {
-    Text = "When played, gain [StateArg1] <RetaliateIconKeywords:Counter>, then deal <FixedDamage:Pure DMG> to all enemies equal to [StateArg2]% of your <RetaliateIconKeywords:Counter>."
+    Text = "When played, gain [StateArg1] Counter, then deal <FixedDamage:Pure DMG> to all enemies equal to [StateArg2]% of your Counter."
   },
   State_2842_Name = {
     Text = "<Rune_9:Spike>"
@@ -8684,7 +9422,7 @@ At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <P
     Text = "Feather Blizzard"
   },
   State_2843_WeaponDesc = {
-    Text = "Team gains [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of Shield for each card played. Lasts 1 turn."
+    Text = "Each time team plays a card, gain [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of Shield for 1 turn."
   },
   State_2844_Desc = {
     Text = "Gain a Barrier that blocks 1 DMG the first time you lose HP in each battle."
@@ -8716,13 +9454,6 @@ At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <P
   State_2853_Desc = {
     Text = "Relic Eternal Recliner Count"
   },
-  State_2854_Desc = {
-    Text = "No Aliemus for Awakeners after death."
-  },
-  State_2854_Name = {Text = "Selfish"},
-  State_2854_WeaponDesc = {
-    Text = "No Aliemus for Awakeners after death."
-  },
   State_2855_Desc = {
     Text = "\"Strike\" DMG +[StateArg1]%, lasting [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\">."
   },
@@ -8733,16 +9464,10 @@ At the start of each following turn, gain <WeaponEffect_Num:[Power:DescArg3]> <P
     Text = "This turn, \"Strike\" DMG +[Layer]%."
   },
   State_2856_Desc = {
-    Text = [[
-Shield gained from the wielder +<WeaponEffect_Num:[StateArg1]%>.
-Whenever the wielder or their equipment provide Shield, all Awakeners gain +<WeaponEffect_Num:[StateArg3]%> Temp. Crit. Rate, and you gain Keyflare equal to <WeaponEffect_Num:[StateArg4]%> of the wielder's Keyflare Regen, up to 2 times per turn.
-Whenever a Tentacle attacks, the wielder gains <Energy:1> Aliemus (up to <WeaponEffect_Num:[StateArg2]> per turn).]]
+    Text = "Team Unique: The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>. Whenever the wielder generates Shield, all Awakeners gain +<WeaponEffect_Num:[StateArg3]%> Temporary Crit. Rate, and the team gains Keyflare equal to <WeaponEffect_Num:[StateArg4]%> of the wielder's Keyflare Regen, up to 2 times per turn. If the current Realm is \"Aequor,\" whenever a Tentacle attacks, the wielder gains 1 Aliemus (up to <WeaponEffect_Num:[StateArg2]> per turn)."
   },
   State_2856_WeaponDesc = {
-    Text = [[
-Shield gained from the wielder +<WeaponEffect_Num:[StateArg1]%>.
-Whenever the wielder or their equipment provide Shield, all Awakeners gain +<WeaponEffect_Num:[StateArg3]%> Temp. Crit. Rate, and you gain Keyflare equal to <WeaponEffect_Num:[StateArg4]%> of the wielder's Keyflare Regen, up to 2 times per turn.
-Whenever a Tentacle attacks, the wielder gains <Energy:1> Aliemus (up to <WeaponEffect_Num:[StateArg2]> per turn).]]
+    Text = "The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>. Whenever the wielder generates Shield, all Awakeners gain +<WeaponEffect_Num:[StateArg3]%> Temporary Crit. Rate, and the team gains Keyflare equal to <WeaponEffect_Num:[StateArg4]%> of the wielder's Keyflare Regen, up to 2 times per turn. If the current Realm is \"Aequor,\" whenever a Tentacle attacks, the wielder gains 1 Aliemus (up to <WeaponEffect_Num:[StateArg2]> per turn)."
   },
   State_2857_Desc = {
     Text = "All Awakeners gain 10 Aliemus at turn start. Max HP -50%."
@@ -8751,7 +9476,7 @@ Whenever a Tentacle attacks, the wielder gains <Energy:1> Aliemus (up to <Weapon
     Text = "Gain 2 extra stacks of Barrier when played"
   },
   State_2859_Desc = {
-    Text = "At the start of the battle, this card is fixed in hand."
+    Text = "At battle start, this card is fixed in hand."
   },
   State_2859_Name = {
     Text = "<CardKeyWord:Innate>"
@@ -8763,10 +9488,10 @@ Whenever a Tentacle attacks, the wielder gains <Energy:1> Aliemus (up to <Weapon
     Text = "State Curse Dissolution"
   },
   State_2860_WeaponDesc = {
-    Text = "Upon drawing, reduce self's Max HP by 10%. After use, increase all Awakeners' Crit. DMG by 100% for this turn. Cannot be sold."
+    Text = "Upon drawing, reduce Max HP by 10%. When used, increase all Awakeners' Crit. DMG by 100% for this turn. Cannot be sold."
   },
-  State_2861_Name = {
-    Text = "(Remaining:[Layer])"
+  State_2861_Desc = {
+    Text = "(Remaining: [Layer])"
   },
   State_2862_Desc = {
     Text = "At turn end, take an additional instance of Poison DMG"
@@ -8793,10 +9518,10 @@ Whenever a Tentacle attacks, the wielder gains <Energy:1> Aliemus (up to <Weapon
     Text = "At the start of next turn, gain Shield equal to the HP lost in the previous turn."
   },
   State_2866_Desc = {
-    Text = "Team Unique: Hand Limit +2. At turn end, gain Keyflare equal to the wielder's <WeaponEffect_Num:[StateArg1]%> Keyflare Regen. After each Posse is Unleashed, all Awakeners gain <WeaponEffect_Num:[StateArg2]> Aliemus. If the current Realm is \"Caro\", also trigger Embryo Fusion <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Team Unique: Hand Limit +2. At turn end, gain Keyflare equal to the wielder's <WeaponEffect_Num:[StateArg1]%> Keyflare Regen. After each Posse is Unleashed, all Awakeners gain <WeaponEffect_Num:[StateArg2]> Aliemus. If the current Realm is \"Caro\", also trigger <EmbryoFusionIconKeywords:Embryo Fusion> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_2866_WeaponDesc = {
-    Text = "Hand Limit +2, and gain <WeaponEffect_Num:[DescArg1]> Keyflare at the end of your turn. Each time a Posse is Unleashed, all Awakeners gain <WeaponEffect_Num:[StateArg2]> Aliemus. If the current Realm is \"Caro\", also trigger Embryo Fusion <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Hand Limit +2, and gain <WeaponEffect_Num:[DescArg1]> Keyflare at the end of your turn. Each time a Posse is Unleashed, all Awakeners gain <WeaponEffect_Num:[StateArg2]> Aliemus. If the current Realm is \"Caro\", also trigger <EmbryoFusionIconKeywords:Embryo Fusion> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_2868_Desc = {
     Text = "At turn end, for each unplayed card in hand, all Awakeners gain 2 Aliemus."
@@ -8829,13 +9554,6 @@ Whenever a Tentacle attacks, the wielder gains <Energy:1> Aliemus (up to <Weapon
   State_2877_Name = {
     Text = "Host Lady's Privilege"
   },
-  State_2878_Desc = {
-    Text = "Number of attacks increased by 1, but DMG reduced by 25%."
-  },
-  State_2878_Name = {Text = "Frenzy"},
-  State_2878_WeaponDesc = {
-    Text = "DMG times increased by 1, but DMG reduced by 25%."
-  },
   State_2879_Name = {Text = "Sweet Slug"},
   State_2879_WeaponDesc = {
     Text = "After using \"Annihilation,\" if in Tranquil Sea Stance, the wielder's Shield and Healing effects this turn +30%."
@@ -8855,17 +9573,17 @@ Whenever a Tentacle attacks, the wielder gains <Energy:1> Aliemus (up to <Weapon
   State_2883_WeaponDesc = {
     Text = "After the wielder deals Active DMG, there is a <WeaponEffect_Num:[StateArg1]%> chance to draw 1 of their Command Cards and reduce its Arithmetica Cost by 1. This effect activates only once per turn."
   },
-  State_2884_Name = {
+  State_2884_Desc = {
     Text = "Deal <PunctureDamagewords:Pierce DMG>. Reduce the Arithmetica Cost of the card with the highest cost in your hand by 1"
   },
   State_2885_Name = {
     Text = "State@Draw +2 at Start of Turn"
   },
   State_2887_Desc = {
-    Text = "After the wielder Exalts, their Crit. DMG +<WeaponEffect_Num:[StateArg1]%> this turn, and each of their cards in your hand has a <WeaponEffect_Num:[StateArg2]%> chance to have their Arithmetica Cost reduced by 1 until the end of the turn."
+    Text = "Team Unique: After the wielder Exalts, their Crit. DMG +<WeaponEffect_Num:[StateArg1]%> this turn, and each of their cards in hand has a <WeaponEffect_Num:[StateArg2]%> chance to have their Arithmetica Cost reduced by 1 until the end of the turn."
   },
   State_2887_WeaponDesc = {
-    Text = "After the wielder Exalts, their Crit. DMG +<WeaponEffect_Num:[StateArg1]%> this turn, and each of their cards in your hand has a <WeaponEffect_Num:[StateArg2]%> chance to have their Arithmetica Cost reduced by 1 until the end of the turn."
+    Text = "After the wielder Exalts, their Crit. DMG +<WeaponEffect_Num:[StateArg1]%> this turn, and each of their cards in hand has a <WeaponEffect_Num:[StateArg2]%> chance to have their Arithmetica Cost reduced by 1 until the end of the turn."
   },
   State_2888_Desc = {
     Text = "Caro Awakeners' Exalts will consume an Embryo card in hand to trigger Devour, modifying the effects of their Exalt."
@@ -8876,17 +9594,8 @@ Whenever a Tentacle attacks, the wielder gains <Energy:1> Aliemus (up to <Weapon
   State_2888_WeaponDesc = {
     Text = "Exhaust embryos in hand, triggering a powerful Devouring effect."
   },
-  State_2889_Name = {
+  State_2889_Desc = {
     Text = "Choose an Awakener to gain <Energy:[DescArg1]> Aliemus"
-  },
-  State_2890_Desc = {
-    Text = "At battle start, apply 1 stack of Fragile to team."
-  },
-  State_2890_Name = {
-    Text = "Armor Penetration"
-  },
-  State_2890_WeaponDesc = {
-    Text = "When the battle begins, apply 1 stack of Fragile to team."
   },
   State_2891_Name = {
     Text = "Battle Start Aliemus Regen+"
@@ -8904,7 +9613,7 @@ Whenever a Tentacle attacks, the wielder gains <Energy:1> Aliemus (up to <Weapon
     Text = "Upon the arrival of Genesis, reduce enemies' Temporary STR."
   },
   State_2897_Name = {
-    Text = "Fear Aliemus"
+    Text = "Fear of Exalts"
   },
   State_2899_Desc = {
     Text = "If the opponent has 4 or more cards in hand, gain [StateArg1] Shield when taking Damage."
@@ -8944,27 +9653,21 @@ Whenever a Tentacle attacks, the wielder gains <Energy:1> Aliemus (up to <Weapon
     Text = "State@Prototype Knife Critical Hit"
   },
   State_2904_Desc = {
-    Text = "Gain 10 Shield after taking actual Damage."
+    Text = "Gain 10 Shield after taking actual DMG"
   },
   State_2904_Name = {Text = "Buffer"},
   State_2904_WeaponDesc = {
-    Text = "After taking actual Damage, obtain 10 Shield."
+    Text = "Gain 10 Shield after taking actual DMG"
   },
   State_2905_Desc = {
     Text = [[
-Shield gained from the wielder's Exalt +<WeaponEffect_Num:[StateArg2]%>.
-After the wielder Exalts, gain Temporary <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's DEF. If Awakeners were <FragileIconKeywords:Fragile> before the Exalt was released, <PowerIconKeywords:STR> gained this way is doubled.]]
+Team Unique: The wielder's Exalt Shield Generation +<WeaponEffect_Num:[StateArg2]%>.
+After the wielder Exalts, gain <PowerIconKeywords:Temporary STR> equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's DEF. If Awakeners were <FragileIconKeywords:Fragile> before the Exalt was released, STR gained this way is doubled.]]
   },
   State_2905_WeaponDesc = {
     Text = [[
-Shield gained from the wielder's Exalt +<WeaponEffect_Num:[StateArg2]%>.
-After the wielder Exalts, gain [Power:DescArg1] Temporary <PowerIconKeywords:STR>. If Awakeners were <FragileIconKeywords:Fragile> before the Exalt was released, <PowerIconKeywords:STR> gained this way is doubled.]]
-  },
-  State_2906_Desc = {
-    Text = "After dealing actual DMG, temporarily reduce team's STR by [Layer]."
-  },
-  State_2906_Name = {
-    Text = "Paralysis Shock"
+The wielder's Exalt Shield Generation +<WeaponEffect_Num:[StateArg2]%>.
+After the wielder Exalts, gain [Power:DescArg1] <PowerIconKeywords:Temporary STR>. If Awakeners were <FragileIconKeywords:Fragile> before the Exalt was released, STR gained this way is doubled.]]
   },
   State_2909_Desc = {
     Text = "Has [Layer] Aliemus. If Aliemus is greater than or equal to 5, the intention becomes \"Twisted Carrion Revel,\" and Aliemus will recover upon decrease."
@@ -9000,7 +9703,7 @@ After the wielder Exalts, gain [Power:DescArg1] Temporary <PowerIconKeywords:STR
     Text = "After the card is played, the Deep Diver Bodyguard obtains [StateArg1] Temporary STR."
   },
   State_2913_Desc = {
-    Text = "At the start of the battle, become Vulnerable for 3 turns."
+    Text = "Fragile self for 3 turns when the battle begins."
   },
   State_2913_Name = {
     Text = "Relic Eerie Hook 2"
@@ -9008,34 +9711,18 @@ After the wielder Exalts, gain [Power:DescArg1] Temporary <PowerIconKeywords:STR
   State_2913_WeaponDesc = {
     Text = "Fragile self for 3 turns when the battle begins."
   },
-  State_2914_Desc = {
-    Text = "When HP is below 50%, intention changes to summon a [Dissolution Triangle] with equal HP."
-  },
-  State_2914_Name = {Text = "Fission"},
-  State_2914_WeaponDesc = {
-    Text = "When HP is below 50%, the intention changes to summon a [Dissolution Triangle] with equal HP."
-  },
   State_2915_Desc = {
-    Text = "Increase the number of DMG instances of \"Chain of Resentment\" by +[Layer]."
+    Text = "Increase the DMG instances of \"Chain of Resentment\" by +[Layer]."
   },
   State_2915_Name = {Text = "Hatred"},
   State_2915_WeaponDesc = {
-    Text = "Increases the DMG of \"Chain of resentment\" by [Layer] <plural value=\"[Layer]\" singular=\"time\" plural=\"times\">."
+    Text = "Increase the DMG instances of \"Chain of Resentment\" by +[Layer]."
   },
   State_2917_Desc = {
     Text = "At turn end, for each remaining card in hand, gain 1 Arithmetica at the start of next turn."
   },
   State_2917_Name = {
     Text = "State@Dream Silver Key: Calculation"
-  },
-  State_2918_Desc = {
-    Text = "Reduce DMG taken by 99%. Remove 1 stack after receiving Active DMG, and restore to 3 stacks at turn start."
-  },
-  State_2918_Name = {
-    Text = "\"Immortal Remnant\""
-  },
-  State_2918_WeaponDesc = {
-    Text = "Reduce DMG taken by 99%. Remove 1 stack after taking Active DMG, and restore to 3 stacks at the start of your turn."
   },
   State_2919_Desc = {
     Text = "State@Emerald Fire Emerald Reflection Advance"
@@ -9056,10 +9743,10 @@ After the wielder Exalts, gain [Power:DescArg1] Temporary <PowerIconKeywords:STR
     Text = "Divine Descent Ritual"
   },
   State_2923_WeaponDesc = {
-    Text = "You obtain [Layer] STR at the end of each turn."
+    Text = "Gain [Layer] STR at the end of each turn."
   },
   State_2925_Desc = {
-    Text = "Emerald Fire adds one stack with each instance of DMG"
+    Text = "+1 Stack for each instance of DMG Emerald Fire deals"
   },
   State_2925_Name = {
     Text = "Emerald Reflection Count"
@@ -9071,10 +9758,10 @@ After the wielder Exalts, gain [Power:DescArg1] Temporary <PowerIconKeywords:STR
     Text = "State@Cursed Hallucinations Change"
   },
   State_2929_Desc = {
-    Text = "Team Unique: For every instance of DMG dealt by the wielder, there is a <WeaponEffect_Num:[StateArg3]%> chance for the wielder to gain 2% Temporary Crit. DMG. After the wielder releases Exalt, they deal Active DMG 3 times to a random enemy equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK. If the current realm is \"Caro,\" for every embryo devoured, Embryo Fusion +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Team Unique: For every instance of DMG dealt by the wielder, there is a <WeaponEffect_Num:[StateArg3]%> chance for the wielder to gain 2% Temporary Crit. DMG. After the wielder releases Exalt, they deal Active DMG 3 times to a random enemy equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK. If the current realm is \"Caro,\" for every embryo devoured, <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2929_WeaponDesc = {
-    Text = "For every instance of DMG dealt by the wielder, there is a <WeaponEffect_Num:[StateArg3]%> chance for the wielder to gain 2% Temporary Crit. DMG. After the wielder releases Exalt, they deal [DescArg1] Active DMG 3 times to a random enemy. If the current realm is \"Caro,\" for every embryo devoured, Embryo Fusion +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "For every instance of DMG dealt by the wielder, there is a <WeaponEffect_Num:[StateArg3]%> chance for the wielder to gain 2% Temporary Crit. DMG. After the wielder releases Exalt, they deal [DescArg1] Active DMG 3 times to a random enemy. If the current realm is \"Caro,\" for every embryo devoured, <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2930_Name = {
     Text = "State@George@Gain Strength on Death"
@@ -9116,7 +9803,7 @@ After the wielder Exalts, gain [Power:DescArg1] Temporary <PowerIconKeywords:STR
     Text = "Growing Stronger with Aberrant Blood"
   },
   State_2941_Desc = {
-    Text = "When played, inflict [StateArg1] <IntoxicationIconKeywords:Poison> on all enemies, then trigger [StateArg2]% of each enemy's <IntoxicationIconKeywords:Poison>."
+    Text = "When played, inflict [StateArg1] Poison on all enemies, then trigger [StateArg2]% of each enemy's Poison."
   },
   State_2941_Name = {
     Text = "<Rune_10:Toxin>"
@@ -9127,24 +9814,15 @@ After the wielder Exalts, gain [Power:DescArg1] Temporary <PowerIconKeywords:STR
   State_2942_Name = {
     Text = "Battlefield Medic"
   },
-  State_2946_Desc = {
-    Text = "Frenzied combo grants an extremely high Shield."
-  },
-  State_2946_Name = {
-    Text = "\"Static Fortress\""
-  },
-  State_2946_WeaponDesc = {
-    Text = "Frenzied combo grants an extremely high Shield."
-  },
   State_2947_Name = {Text = "Dissolve 2"},
   State_2948_Desc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_2948_Name = {
-    Text = "Change Arithmetica Cost before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_2948_WeaponDesc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_2949_Name = {
     Text = "Wheel of Destiny Battle: Abandon Orison"
@@ -9182,15 +9860,6 @@ After the wielder Exalts, gain [Power:DescArg1] Temporary <PowerIconKeywords:STR
   State_2956_WeaponDesc = {
     Text = "Each instance of DMG taken grants all Awakeners [StateArg1] Aliemus."
   },
-  State_2957_Desc = {
-    Text = "After death, summon a [Dissolution Triangle] with 1/3 of your HP in place"
-  },
-  State_2957_Name = {
-    Text = "Dissolution"
-  },
-  State_2957_WeaponDesc = {
-    Text = "After death, summon a [Dissolution Triangle] with 1/3 of your HP at the location"
-  },
   State_2960_Desc = {
     Text = "On even turns, gain 2 Arithmetica if your Arithmetica is 0."
   },
@@ -9198,22 +9867,19 @@ After the wielder Exalts, gain [Power:DescArg1] Temporary <PowerIconKeywords:STR
     Text = "Antique Puzzle"
   },
   State_2960_WeaponDesc = {
-    Text = "On even turns, obtain 2 Arithmetica if your Arithmetica is 0."
+    Text = "On even turns, gain 2 Arithmetica if your Arithmetica is 0."
   },
   State_2961_Desc = {
     Text = [[
-<IntoxicationIconKeywords:Poison> inflicted by the wielder +<WeaponEffect_Num:[StateArg1]%>.
-As part of the wielder's Exalt, first they inflict <IntoxicationIconKeywords:Poison> on all enemies equal to <WeaponEffect_Num:[StateArg2]%> of their ATK; then resolve the Exalt's effects.
-Whenever you unleash a Posse, the wielder gains <WeaponEffect_Num:[StateArg3]> Aliemus.]]
+Team Unique: The wielder's Poison Infliction +<WeaponEffect_Num:[StateArg1]%>.
+As part of the wielder's Exalt, first inflict <IntoxicationIconKeywords:Poison> equal to <WeaponEffect_Num:[StateArg2]%> of the wielder's ATK on all enemies; then resolve the Exalt's effects.
+Whenever Posse is unleashed, the wielder gains <WeaponEffect_Num:[StateArg3]> Aliemus.]]
   },
   State_2961_WeaponDesc = {
-    Text = [[
-<IntoxicationIconKeywords:Poison> inflicted by the wielder +<WeaponEffect_Num:[StateArg1]%>.
-As part of the wielder's Exalt, first they inflict <WeaponEffect_Num:[Poison:DescArg1]> <IntoxicationIconKeywords:Poison> on all enemies; then resolve the Exalt's effects.
-Whenever you unleash a Posse, the wielder gains <WeaponEffect_Num:[StateArg3]> Aliemus.]]
+    Text = "The wielder's Poison Infliction +<WeaponEffect_Num:[StateArg1]%>. As part of the wielder's Exalt, first inflict <WeaponEffect_Num:[Poison:DescArg1]> <IntoxicationIconKeywords:Poison> on all enemies; then resolve the Exalt's effects. Whenever Posse is unleashed, the wielder gains <WeaponEffect_Num:[StateArg3]> Aliemus."
   },
   State_2962_Desc = {
-    Text = "When played, inflict [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of <WeaknessIconKeywords:Weakness> on all enemies."
+    Text = "When played, inflict [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of Weakness on all enemies."
   },
   State_2962_Name = {
     Text = "<Rune_2:Weakness>"
@@ -9274,27 +9940,23 @@ Whenever you unleash a Posse, the wielder gains <WeaponEffect_Num:[StateArg3]> A
     Text = "Antique Puzzle"
   },
   State_2977_WeaponDesc = {
-    Text = "On odd turns, when you have 0 cards in hand, draw 2 cards"
+    Text = "On odd turns, if you have 0 cards in hand, draw 2 cards"
   },
   State_2978_Desc = {
-    Text = "Reduces by 1 stack for each point of DMG taken. Switch to Defense mode when the number of stacks reaches 0."
+    Text = "Loses 1 stack for every 1 DMG taken. Switches to Defense mode when stacks reach 0."
   },
   State_2978_Name = {Text = "Card Count"},
   State_2978_WeaponDesc = {
     Text = "Loses 1 stack for every 1 DMG taken. Switches to Defense mode when stacks reach 0."
   },
   State_2979_Desc = {
-    Text = [[
-<IntoxicationIconKeywords:Poison> inflicted by and Shield gained from the wielder each +<WeaponEffect_Num:[StateArg3]%>, and the Crit. Rate & Crit. DMG of the wielder's Strike Commands +<WeaponEffect_Num:[StateArg1]%>.
-The first time one of their Strike Commands is played each turn, gain Shield equal to <WeaponEffect_Num:[StateArg2]%> of Max HP.]]
+    Text = "Team Unique: The wielder's Poison Infliction and Shield Generation +<WeaponEffect_Num:[StateArg3]%>, and the Crit. Rate & Crit. DMG of the wielder's \"Strike\"s +<WeaponEffect_Num:[StateArg1]%>. The first time one of their \"Strike\"s is played each turn, gain Shield equal to <WeaponEffect_Num:[StateArg2]%> of Max HP."
   },
   State_2979_Name = {
     Text = "Grace Through Pain"
   },
   State_2979_WeaponDesc = {
-    Text = [[
-<IntoxicationIconKeywords:Poison> inflicted by and Shield gained from the wielder each +<WeaponEffect_Num:[StateArg3]%>, and the Crit. Rate & Crit. DMG of the wielder's Strike Commands +<WeaponEffect_Num:[StateArg1]%>.
-The first time one of their Strike Commands is played each turn, gain Shield equal to <WeaponEffect_Num:[StateArg2]%> of Max HP (<Block:[DescArg1]>).]]
+    Text = "The wielder's Poison Infliction and Shield Generation +<WeaponEffect_Num:[StateArg3]%>, and the Crit. Rate & Crit. DMG of the wielder's \"Strike\"s +<WeaponEffect_Num:[StateArg1]%>. The first time one of their \"Strike\"s is played each turn, gain Shield equal to [StateArg2]% of Max HP ([DescArg1])."
   },
   State_2983_Desc = {
     Text = "If kept in hand during discard phase, Exhaust. Won't reappear."
@@ -9318,29 +9980,29 @@ The first time one of their Strike Commands is played each turn, gain Shield equ
   State_2987_Name = {Text = "Event 19_1"},
   State_2987_WeaponDesc = {Text = "Event 19_1"},
   State_2988_Desc = {
-    Text = "When devouring embryos, they return from the Discard Pile to the hand, and arithmetica becomes zero"
+    Text = "When an Embryo is devoured, return from the Discard Pile to hand with 0 Arithmetica Cost."
   },
   State_2988_Name = {
     Text = "Malefic Offspring"
   },
   State_2988_WeaponDesc = {
-    Text = "When devouring embryos, they return from the Discard Pile to the hand Deck, and Arithmetica becomes zero"
+    Text = "When an Embryo is devoured, return from the Discard Pile to hand with 0 Arithmetica Cost."
   },
   State_2989_Desc = {
     Text = "After playing an Awakener card, shuffle a Temporary copy of that card with its cost reduced by 1 into the deck."
   },
   State_2990_Desc = {
-    Text = "When played, inflict [StateArg1] Temp. <ExhaustionIconKeywords:STR▼> on all enemies."
+    Text = "When played, inflict [StateArg1] Temp. STR▼ on all enemies."
   },
   State_2990_Name = {
     Text = "<Rune_18_High:Adv. Drain>"
   },
   State_2992_Desc = {
-    Text = "After drawing \"Void,\" reduce all Awakeners' gained Aliemus by 50% this turn."
+    Text = "After drawing \"Void,\" all Awakeners gain 50% less Aliemus this turn."
   },
   State_2992_Name = {Text = "Void"},
   State_2992_WeaponDesc = {
-    Text = "After drawing \"Void,\" all Awakeners' obtained Aliemus -50% this turn."
+    Text = "After drawing \"Void,\" all Awakeners gain 50% less Aliemus this turn."
   },
   State_2993_Name = {
     Text = "Relic Serpent's Husk Count"
@@ -9376,13 +10038,13 @@ The first time one of their Strike Commands is played each turn, gain Shield equ
     Text = "State@Prototype Laser Cannon Luck"
   },
   State_3003_Desc = {
-    Text = "After playing, this card is removed from deck instead of entering the Discard Pile."
+    Text = "After playing, this card is removed from deck instead of discarded."
   },
   State_3003_Name = {
     Text = "<DepleteIconKeywords:Exhaust>"
   },
   State_3003_WeaponDesc = {
-    Text = "After being played, the card will not go into the Discard Pile and cannot be used again in this battle."
+    Text = "When played, the card will not enter the Discard Pile and cannot be played again in this battle."
   },
   State_3004_Desc = {
     Text = "[Layer] Immune to being inflicted with the Poison state during the turn."
@@ -9401,13 +10063,13 @@ The first time one of their Strike Commands is played each turn, gain Shield equ
   },
   State_3011_Desc = {
     Text = [[
-The Crit. Rate & Crit. DMG of the wielder's Exalt each +<WeaponEffect_Num:[StateArg2]%>.
+Team Unique: The Crit. Rate & Crit. DMG of the wielder's Exalt each +<WeaponEffect_Num:[StateArg2]%>.
 After the wielder Exalts, gain <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg1]%> of their CON. If <CardKeyWord:Devour> was triggered, gain <PowerIconKeywords:STR> one more time.]]
   },
   State_3011_WeaponDesc = {
     Text = [[
 The Crit. Rate & Crit. DMG of the wielder's Exalt each +<WeaponEffect_Num:[StateArg2]%>.
-After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKeywords:STR>. If <CardKeyWord:Devour> was triggered, gain <PowerIconKeywords:STR> one more time.]]
+After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> STR. If <CardKeyWord:Devour> was triggered, gain <PowerIconKeywords:STR> one more time.]]
   },
   State_3012_Desc = {
     Text = "Useless empty state"
@@ -9437,15 +10099,6 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
   State_3015_WeaponDesc = {
     Text = "State@Waxed Armor Allied Team"
   },
-  State_3016_Desc = {
-    Text = "The summoned monsters' HP is doubled."
-  },
-  State_3016_Name = {
-    Text = "\"Overflowing Guilt\""
-  },
-  State_3016_WeaponDesc = {
-    Text = "The summoned monsters' HP is doubled."
-  },
   State_3017_Name = {
     Text = "State@Cursed Hallucinations"
   },
@@ -9462,14 +10115,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "Relic Reversal Root State"
   },
   State_3019_WeaponDesc = {
-    Text = "Consuming 10 Black Sigils restores 1% HP"
-  },
-  State_3020_Desc = {
-    Text = "If you took DMG last turn, gain immunity for 1 turn at the start of this turn."
-  },
-  State_3020_Name = {Text = "Adapt"},
-  State_3020_WeaponDesc = {
-    Text = "If you took DMG last turn, obtain immunity for 1 turn at the start of this turn."
+    Text = "For every 10 consumed Black Sigils, restore 1% of HP"
   },
   State_3021_Desc = {
     Text = "At turn start, gain 1 Arithmetica."
@@ -9496,13 +10142,13 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "Each card played increases the Crit. Rate by 10% this turn."
   },
   State_3026_Desc = {
-    Text = "At the start of battle, [StateArg1] <plural value=\"[StateArg1]\" singular=\"copy\" plural=\"copies\"> of this card were shuffled into the Draw Pile. (This Orison affixed <RetainIconKeywords:Retain> to the cards.)"
+    Text = "At battle start, [StateArg1] <plural value=\"[StateArg1]\" singular=\"copy\" plural=\"copies\"> of this card were shuffled into the Draw Pile. (This Orison affixed Retain to the cards.)"
   },
   State_3026_Name = {
     Text = "<Rune_8_High:Adv. Mirror>"
   },
   State_3026_WeaponDesc = {
-    Text = "At the start of battle, [StateArg1] <plural value=\"[StateArg1]\" singular=\"copy\" plural=\"copies\"> of this card were shuffled into the Draw Pile. (This Orison affixed <RetainIconKeywords:Retain> to the cards.)"
+    Text = "At battle start, [StateArg1] <plural value=\"[StateArg1]\" singular=\"copy\" plural=\"copies\"> of this card were shuffled into the Draw Pile. (This Orison affixed Retain to the cards.)"
   },
   State_3027_Desc = {
     Text = "After the battle, obtain an extra 50 Black Sigils, but develop a random Symptom."
@@ -9511,7 +10157,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "State@Arithmetica +2 at Start of Turn"
   },
   State_3029_Desc = {
-    Text = "Reduces by 1 stack for each point of DMG taken. Switch to Defense mode when the number of stacks reaches 0."
+    Text = "Loses 1 stack for every 1 DMG taken. Switches to Defense mode when stacks reach 0."
   },
   State_3029_Name = {Text = "Card Count"},
   State_3029_WeaponDesc = {
@@ -9545,27 +10191,11 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "Hand Limit this turn increased by +[Layer]."
   },
   State_30369_Name = {Text = "Hand Limit"},
-  State_3036_Desc = {
-    Text = "Increase the effect of Fragile and Weakness from 33% to 50%."
-  },
-  State_3036_Name = {
-    Text = "\"Echoes of Annihilation\""
-  },
-  State_3036_WeaponDesc = {
-    Text = "The effect of Fragile and Weakness is increased from 33% to 50%."
-  },
   State_3038_Desc = {
     Text = "Team Unique: After triggering Posse, the wielder gains <WeaponEffect_Num:[StateArg1]> Aliemus."
   },
   State_3038_WeaponDesc = {
     Text = "After releasing the Posse, the wielder gains <WeaponEffect_Num:[StateArg1]> Aliemus."
-  },
-  State_3040_Desc = {
-    Text = "At turn start, apply [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of [Bind] to my team."
-  },
-  State_3040_Name = {Text = "Bondage"},
-  State_3040_WeaponDesc = {
-    Text = "At turn start, apply [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of Bondage to team."
   },
   State_3041_Desc = {
     Text = "Persists in the deck between battles. Cannot be sold."
@@ -9574,14 +10204,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "<CardKeyWord:Symptom Card>"
   },
   State_3042_Desc = {
-    Text = "Gain [Arg1] STR this turn when dealing Damage, stacking up to 3 times. Double the effect when fully stacked."
-  },
-  State_3043_Desc = {
-    Text = "Even turns: DMG received reduced by 50%, DMG dealt increased by 33%."
-  },
-  State_3043_Name = {Text = "Fickle"},
-  State_3043_WeaponDesc = {
-    Text = "Even turns: DMG received -50%, DMG dealt +33%."
+    Text = "Gain [Arg1] STR this turn when dealing DMG, stacking up to 3 times. Double the effect when fully stacked."
   },
   State_3045_Desc = {
     Text = "After Exalt, the corresponding Awakener gains 20 Aliemus."
@@ -9590,7 +10213,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "Veil of the Nameless Deity"
   },
   State_3046_Desc = {
-    Text = "Team Unique: Gain [StateArg1] Black Sigils each time an enemy dies. After the wielder kills an enemy, the wielder's Crit. DMG in this level permanently +<WeaponEffect_Num:[StateArg2]%>, stacking up to 5 stacks. Each time the wielder triggers the Leap effect, increase the Final DMG dealt by the wielder this turn by <WeaponEffect_Num:[StateArg3]%>, stacking up to 3 stacks."
+    Text = "Team Unique: Gain [StateArg1] Black Sigils each time an enemy dies. After the wielder kills an enemy, the wielder's Crit. DMG in this stage permanently +<WeaponEffect_Num:[StateArg2]%>, stacking up to 5 stacks. Each time the wielder triggers the Leap effect, increase the Final DMG dealt by the wielder this turn by <WeaponEffect_Num:[StateArg3]%>, stacking up to 3 stacks."
   },
   State_3046_WeaponDesc = {
     Text = "Gain [StateArg1] Black Sigil each time an enemy dies. When the wielder kills an enemy, the wielder's Crit. DMG in this encounter permanently +<WeaponEffect_Num:[StateArg2]%>, stacking up to 5 stacks. Each time the wielder triggers a Leap effect, the Final DMG dealt by the wielder this turn +<WeaponEffect_Num:[StateArg3]%>, stacking up to 3 stacks."
@@ -9614,31 +10237,8 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
   State_3049_WeaponDesc = {
     Text = "Increases the number of DMG instances for George's next attack by 1."
   },
-  State_3050_Desc = {
-    Text = "At the start of battle, shuffle one [Convulsion] into your Draw Pile."
-  },
-  State_3050_Name = {Text = "Fear"},
-  State_3050_WeaponDesc = {
-    Text = "At the start of battle, shuffle one [Convulsion] into your Draw Pile."
-  },
-  State_3051_Desc = {
-    Text = "Shuffle a Cry into the Draw Pile when dealing unblockable Damage."
-  },
-  State_3051_Name = {
-    Text = "Wax-Hot Desire"
-  },
-  State_3051_WeaponDesc = {
-    Text = "Shuffle a \"Cry Out\" card into the Draw Pile after dealing actual Damage."
-  },
   State_3054_Name = {
     Text = "State@Curse Shock"
-  },
-  State_3055_Desc = {
-    Text = "At battle start, apply 1 stack of Fragile to team."
-  },
-  State_3055_Name = {Text = "Penetrate"},
-  State_3055_WeaponDesc = {
-    Text = "When the battle begins, apply 1 stack of Fragile to team."
   },
   State_3056_Desc = {
     Text = "At turn end, remove 1 stack of Weakness and Vulnerable."
@@ -9658,17 +10258,6 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
   },
   State_3060_WeaponDesc = {
     Text = "Draw [Layer] <plural value=\"[Layer]\" singular=\"card\" plural=\"cards\">. at the start of next turn."
-  },
-  State_3063_Desc = {
-    Text = "Inflict [Layer] Poison when dealing actual Damage."
-  },
-  State_3063_Name = {Text = "Toxin"},
-  State_3064_Desc = {
-    Text = "Take an equal number of DMG stacks before playing the card. Remove at turn end."
-  },
-  State_3064_Name = {Text = "Bondage"},
-  State_3064_WeaponDesc = {
-    Text = "Take an equal number of DMG stacks before playing the card. Remove at turn end."
   },
   State_3065_Name = {
     Text = "State@Relic Relic of the Past 2"
@@ -9692,7 +10281,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "Team Unique: The wielder's \"Strike\" causes the target enemy to lose Temporary <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg1]%> the wielder's ATK. This effect can trigger a maximum of 3 times per turn."
   },
   State_3070_WeaponDesc = {
-    Text = "The wielder's \"Strike\" temporarily reduces the target enemy's <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKeywords:STR>. This effect can trigger a maximum of 3 times per turn."
+    Text = "The wielder's \"Strike\" temporarily reduces the target enemy's <WeaponEffect_Num:[Power:DescArg1]> <ExhaustionIconKeywords:STR>. This effect can trigger a maximum of 3 times per turn."
   },
   State_3071_Desc = {
     Text = "Team Unique: After playing the wielder's \"Defense,\" gain Temporary <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg1]%> the wielder's ATK."
@@ -9707,25 +10296,25 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "After killing an enemy, the wielder gains <WeaponEffect_Num:[StateArg1]> Aliemus and 1% Crit. DMG, effective for the entire exploration."
   },
   State_3073_Desc = {
-    Text = "Team Unique: After the wielder uses Exalt, all allies' Crit. Rate + <WeaponEffect_Num:[StateArg1]%> this turn."
+    Text = "Team Unique: After the wielder releases Exalt, all allies' Crit. Rate + <WeaponEffect_Num:[StateArg1]%> this turn."
   },
   State_3073_WeaponDesc = {
     Text = "After the wielder releases Exalt, all allies' Crit. Rate + <WeaponEffect_Num:[StateArg1]%> this turn."
   },
   State_3074_Desc = {
-    Text = "Team Unique: After playing a Symptom card, the wielder gains <WeaponEffect_Num:[StateArg1]> Aliemus. This effect triggers up to 2 times per turn. After playing a Command Card, the wielder gains 1 Aliemus."
+    Text = "Team Unique: After playing a Symptom Card, the wielder gains <WeaponEffect_Num:[StateArg1]> Aliemus. This effect triggers up to 2 times per turn. After playing a Command Card, the wielder gains 1 Aliemus."
   },
   State_3074_WeaponDesc = {
     Text = "Play a Symptom Card. The wielder gains <WeaponEffect_Num:[StateArg1]> Aliemus. This effect can trigger up to 2 times per turn. When the wielder plays 1 Command Card, they gain 1 Aliemus."
   },
   State_3075_Desc = {
-    Text = "Team Unique: After Exalt, gain Shield equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's DEF."
+    Text = "Team Unique: After the wielder releases Exalt, gain Shield equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's DEF."
   },
   State_3075_Name = {
     Text = "Mind Barrier"
   },
   State_3075_WeaponDesc = {
-    Text = "After the wielder releases Exalt, gain <WeaponEffect_Num:[Block:DescArg1]> Shields."
+    Text = "After the wielder releases Exalt, gain <WeaponEffect_Num:[Block:DescArg1]> Shield."
   },
   State_3076_Desc = {
     Text = "Team Unique: After dealing Active DMG, the wielder's Crit. Rate + <WeaponEffect_Num:[StateArg1]%>. After a critical hit, the Crit. Rate gained from this effect is reset."
@@ -9737,7 +10326,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "This turn, all DMG dealt is guaranteed to be a Critical Hit."
   },
   State_3078_Name = {
-    Text = "Temporary Guaranteed Crit"
+    Text = "Temp. Guaranteed Crit"
   },
   State_3078_WeaponDesc = {
     Text = "Crit. Rate +100% this turn"
@@ -9755,7 +10344,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "<Rune_13_High:Adv. Warp>"
   },
   State_3084_WeaponDesc = {
-    Text = "When played, add [StateArg1] <plural value=\"[StateArg1]\" singular=\"copy\" plural=\"copies\"> of it to Temporary <DimensionalSpaceIconKeywords:Ultra Space> slots."
+    Text = "When played, add [StateArg1] <plural value=\"[StateArg1]\" singular=\"copy\" plural=\"copies\"> of it to Temporary Ultra Space slots."
   },
   State_3087_Desc = {
     Text = "\"Strike\" DMG increased by [Layer]%."
@@ -9764,7 +10353,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "Attack card DMG temporarily increased"
   },
   State_3087_WeaponDesc = {
-    Text = "Strike card DMG increased by [Layer]%."
+    Text = "\"Strike\" DMG increased by [Layer]%."
   },
   State_3088_Desc = {
     Text = "Active DMG received +[Layer]. Dissolution wounds expand with each hit and recover at turn start."
@@ -9775,7 +10364,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
   State_3088_WeaponDesc = {
     Text = "Active DMG taken +[Layer]. Each time DMG is taken, the Dissolution Wound expands and recovers at the start of the Turn."
   },
-  State_3092_Name = {
+  State_3092_Desc = {
     Text = "In Boss Battles, all Awakeners gain 30 Aliemus and are released from the Sealed State"
   },
   State_3093_Name = {
@@ -9791,7 +10380,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "When drawn, make self Fragile for 1 turn. Upon use, make all enemies Vulnerable for 1 turn. Cannot be sold."
   },
   State_3095_Desc = {
-    Text = "DMG dealt in this stage increased by [Layer]."
+    Text = "DMG dealt in this stage +[Layer]."
   },
   State_3095_Name = {
     Text = "Permanent Strength"
@@ -9806,7 +10395,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "Lotan Rouse"
   },
   State_3098_Desc = {
-    Text = "Upon pickup, choose a card to permanently reduce its Arithmetica Cost to 1."
+    Text = "Upon pickup, choose a card to permanently set its Arithmetica Cost to 1."
   },
   State_3099_Desc = {
     Text = "After releasing Exalt, gain [Arg1] STR this turn."
@@ -9821,7 +10410,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "Shared Suffering"
   },
   State_3104_WeaponDesc = {
-    Text = "This turn, for each time it takes Active DMG, the \"Sweet Demon\" DMG times +1."
+    Text = "This turn, for each instance of Active DMG received, increase the DMG count of \"Sweet Demon\" by +1."
   },
   State_3106_Desc = {
     Text = "When HP is below 50% ([StateArg1]), it will split into 2 \"Experimental Creations\" with equal HP."
@@ -9836,18 +10425,6 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
   State_3108_WeaponDesc = {
     Text = "At the start of even turns, obtain 1 Arithmetica."
   },
-  State_3109_Name = {
-    Text = "State@Chapter4Resonance@Arithmetica-1"
-  },
-  State_3109_WeaponDesc = {
-    Text = "\"Innocent Return Gift\" Arithmetica Cost -1"
-  },
-  State_3110_Name = {
-    Text = "State@Chapter4Resonance@Arithmetica-1"
-  },
-  State_3110_WeaponDesc = {
-    Text = "\"Innocent Return Gift\" Arithmetica Cost -1"
-  },
   State_3111_Desc = {
     Text = "At next turn start, convert remaining Shield into 2× HP"
   },
@@ -9855,26 +10432,22 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKey
     Text = "Eternal Flower"
   },
   State_3112_Desc = {
-    Text = [[
-<IntoxicationIconKeywords:Poison> inflicted by the wielder +<WeaponEffect_Num:[StateArg3]%>.
-After the wielder Exalts, recover HP equal to <WeaponEffect_Num:[StateArg1]%> of their CON, plus another <WeaponEffect_Num:[StateArg2]%> of their CON for each unspent Arithmetica.]]
+    Text = "Team Unique: The wielder's Poison Infliction +<WeaponEffect_Num:[StateArg3]%>. After the wielder Exalts, recover HP equal to <WeaponEffect_Num:[StateArg1]%> of their CON, plus another <WeaponEffect_Num:[StateArg2]%> of their CON for each unspent Arithmetica."
   },
   State_3112_Name = {
     Text = "Silent Banquet"
   },
   State_3112_WeaponDesc = {
-    Text = [[
-<IntoxicationIconKeywords:Poison> inflicted by the wielder +<WeaponEffect_Num:[StateArg3]%>.
-After the wielder Exalts, recover <WeaponEffect_Num:[Heal:DescArg1]> HP, plus another <WeaponEffect_Num:[Heal:DescArg2]> HP for each unspent Arithmetica.]]
+    Text = "The wielder's Poison Infliction +<WeaponEffect_Num:[StateArg3]%>. After the wielder Exalts, recover <WeaponEffect_Num:[Heal:DescArg1]> HP, plus another <WeaponEffect_Num:[Heal:DescArg2]> HP for each unspent Arithmetica."
   },
   State_3113_Desc = {
-    Text = "State@Prologue Aliemus 0_1_4"
+    Text = "State@Prologue Aliemus 0_1_4__「仅开发用」"
   },
   State_3113_Name = {
-    Text = "State@Prologue Aliemus 0_1_4"
+    Text = "State@Prologue Aliemus 0_1_4__「仅开发用」"
   },
   State_3113_WeaponDesc = {
-    Text = "State@Prologue Aliemus 0_1_4"
+    Text = "State@Prologue Aliemus 0_1_4__「仅开发用」"
   },
   State_3114_Desc = {
     Text = "State@Prologue Aliemus 0_1_2"
@@ -9899,13 +10472,13 @@ After the wielder Exalts, recover <WeaponEffect_Num:[Heal:DescArg1]> HP, plus an
   },
   State_3117_Desc = {
     Text = [[
-The Base DMG of the wielder's Exalt and Strike Commands each +<WeaponEffect_Num:[StateArg1]%>.
-Whenever one of their Strike Commands is played, the wielder's Crit. Rate +5% this turn. This effect stacks up to 3 times, and when stacks reach 3, the wielder's Crit. DMG +15% this turn.]]
+Team Unique: The Base DMG of the wielder's Exalt and "Strike"s each +<WeaponEffect_Num:[StateArg1]%>.
+Whenever one of their "Strike"s is played, the wielder's Crit. Rate +5% this turn. This effect stacks up to 3 times, and when stacks reach 3, the wielder's Crit. DMG +15% this turn.]]
   },
   State_3117_WeaponDesc = {
     Text = [[
-The Base DMG of the wielder's Exalt and Strike Commands each +<WeaponEffect_Num:[StateArg1]%>.
-Whenever one of their Strike Commands is played, the wielder's Crit. Rate +5% this turn. This effect stacks up to 3 times, and when stacks reach 3, the wielder's Crit. DMG +15% this turn.]]
+The Base DMG of the wielder's Exalt and "Strike"s each +<WeaponEffect_Num:[StateArg1]%>.
+Whenever one of their "Strike"s is played, the wielder's Crit. Rate +5% this turn. This effect stacks up to 3 times, and when stacks reach 3, the wielder's Crit. DMG +15% this turn.]]
   },
   State_3118_Desc = {
     Text = "At turn start, recover [Layer]% of missing HP."
@@ -9920,16 +10493,10 @@ Whenever one of their Strike Commands is played, the wielder's Crit. Rate +5% th
     Text = "If the enemy's intention is not to attack, deal Active or Tentacle DMG to inflict Bleed equal to half the DMG dealt."
   },
   State_3123_Desc = {
-    Text = [[
-<RetaliateIconKeywords:Counter> gained from the wielder +<WeaponEffect_Num:[StateArg3]%>.
-Whenever an enemy attacks you, gain Temporary <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK for each hit.
-After the wielder Exalts, gain <RetaliateIconKeywords:Counter> equal to <WeaponEffect_Num:[StateArg2]%> of the wielder's ATK.]]
+    Text = "Team Unique: The wielder's <RetaliateIconKeywords:Counter> Generation +<WeaponEffect_Num:[StateArg3]%>. Whenever an enemy attacks, gain Temporary <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK for each hit. After the wielder Exalts, gain <RetaliateIconKeywords:Counter> equal to <WeaponEffect_Num:[StateArg2]%> of the wielder's ATK."
   },
   State_3123_WeaponDesc = {
-    Text = [[
-<RetaliateIconKeywords:Counter> gained from the wielder +<WeaponEffect_Num:[StateArg3]%>.
-Whenever an enemy attacks you, gain <WeaponEffect_Num:[Power:DescArg1]> Temporary <PowerIconKeywords:STR>.
-After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <RetaliateIconKeywords:Counter>.]]
+    Text = "The wielder's Counter Generation +<WeaponEffect_Num:[StateArg3]%>. Whenever an enemy attacks, gain <WeaponEffect_Num:[Power:DescArg1]> Temporary <PowerIconKeywords:STR>. After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> Counter."
   },
   State_3124_Desc = {
     Text = "The number of Black Sigils obtained by the Lucky Detective is doubled."
@@ -9956,11 +10523,9 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
   State_3130_Desc = {
     Text = "This turn, DMG dealt +[Layer]."
   },
-  State_3130_Name = {
-    Text = "Temporary STR"
-  },
+  State_3130_Name = {Text = "Temp. STR"},
   State_3130_WeaponDesc = {
-    Text = "This turn, DMG +[Layer]."
+    Text = "This turn, DMG dealt +[Layer]."
   },
   State_3135_Desc = {
     Text = "Each stack increases instances of DMG dealt by 1."
@@ -9970,29 +10535,25 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
   },
   State_3136_Name = {Text = "Aliemus"},
   State_3137_Desc = {
-    Text = "At the start of the battle, gain 1 Tentacle. Tentacle DMG permanently +[Arg1]."
+    Text = "At battle start, gain 1 Tentacle. Tentacle DMG permanently +[Arg1]."
   },
   State_3138_Name = {
     Text = "Accessory Paradox"
   },
   State_3138_WeaponDesc = {
-    Text = "After the wielder uses Exalt, allies gain <RetaliateIconKeywords:Counter> based on 100% of the wielder's DEF. It also increases the wielder's current <RetaliateIconKeywords:Counter> by 10%."
+    Text = "After the wielder releases Exalt, allies gain <RetaliateIconKeywords:Counter> based on 100% of the wielder's DEF. It also increases the wielder's current <RetaliateIconKeywords:Counter> by 10%."
   },
   State_3139_Desc = {
     Text = "Upon entering the Ultra Round, remove the Weakness and Fragile states from self and apply Weakness and Vulnerable to all enemies for 2 turns."
   },
   State_3140_Desc = {
-    Text = "At the start of battle, place \"Phantasm\" in Ultra Space until you have 4 cards in Ultra Space."
+    Text = "At battle start, place \"Phantasm\" in Ultra Space until you have 4 cards in Ultra Space."
   },
-  State_3143_Desc = {
-    Text = "After dealing actual DMG, team loses [Layer] Temporary STR."
-  },
-  State_3143_Name = {Text = "Paralysis"},
-  State_3144_Name = {
-    Text = "The number of \"Poison\" and \"Bleed\" stacks in team is halved"
+  State_3144_Desc = {
+    Text = "Poison & Bleed stacks on your team -50%"
   },
   State_3145_Desc = {
-    Text = "Cannot use cards for [Layer] <plural singular=\"turn\" plural=\"turns\">."
+    Text = "Cannot use cards for [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\">."
   },
   State_3145_Name = {Text = "Unplayable"},
   State_3146_Desc = {
@@ -10002,7 +10563,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
     Text = "Divine Proxy"
   },
   State_3146_WeaponDesc = {
-    Text = "When the Apostle of the Sea plays 1 card, it generates [StateArg1] temporary Tentacles that ignore the Tentacle limit."
+    Text = "When the Apostle of the Sea plays a card, it generates [StateArg1] Temporary Tentacles that ignore the Tentacle Limit."
   },
   State_3149_Desc = {
     Text = "At the start of the next turn, all Active and Tentacle DMG taken +50%."
@@ -10012,12 +10573,6 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
   },
   State_3149_WeaponDesc = {
     Text = "All DMG taken +50%."
-  },
-  State_3150_Desc = {
-    Text = "After receiving 3 attacks in one turn, gain 1 stack of Temporary <MadnessColour:Madness>."
-  },
-  State_3150_Name = {
-    Text = "\"Sweet Agony\""
   },
   State_3151_Desc = {
     Text = "Gain [Arg1] STR permanently upon pickup."
@@ -10030,14 +10585,6 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
   },
   State_3153_Name = {
     Text = "State@Curse Hallucinations Restoration"
-  },
-  State_3154_Name = {Text = "Crit. Rate"},
-  State_3155_Desc = {
-    Text = "Recover 10% of the lost HP each turn."
-  },
-  State_3155_Name = {Text = "Medic"},
-  State_3155_WeaponDesc = {
-    Text = "Recover 10% of lost HP each turn."
   },
   State_3156_Desc = {
     Text = "The first instance of DMG received each turn is multiplied by five."
@@ -10055,7 +10602,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
     Text = "Our team's card draw quantity -[Layer], and all cards gain Retain"
   },
   State_3163_Desc = {
-    Text = "After triggering Death Resistance, restore [Layer] HP."
+    Text = "Triggers Death Resistance, healing [Layer] HP."
   },
   State_3163_Name = {
     Text = "Cradle of Stars"
@@ -10071,8 +10618,8 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
   State_3165_Name = {
     Text = "The Scuttler Enlighten 3"
   },
-  State_3166_Name = {
-    Text = "This battle has been triggered"
+  State_3166_Desc = {
+    Text = "Already triggered this battle"
   },
   State_3168_Desc = {
     Text = "At turn start, increase the attack count for all monsters"
@@ -10081,25 +10628,19 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
     Text = "State@Vengeance Blade Decapitation Damage"
   },
   State_3168_WeaponDesc = {
-    Text = "Add an attack count to all monsters at turn start"
+    Text = "At turn start, increase the attack count for all monsters"
   },
   State_3170_Desc = {
     Text = "Inflict Price of Impulsiveness"
   },
   State_3170_Name = {
-    Text = "Price of Impulsiveness"
+    Text = "Inflict Price of Impulsiveness"
   },
   State_3170_WeaponDesc = {
     Text = "Inflict Price of Impulsiveness"
   },
   State_3171_Name = {
     Text = "State@Stage2_1 Battle3 Bubble1"
-  },
-  State_3172_Desc = {
-    Text = "Gain [StateArg1] Temporary STR when dealing Damage, stacking up to [StateArg2] <plural value=\"[StateArg2]\" singular=\"time\" plural=\"times\">. Double the effect when fully stacked."
-  },
-  State_3172_Name = {
-    Text = "Relic Bloody Pebble"
   },
   State_3174_Desc = {
     Text = "Max HP reduced by 30%."
@@ -10117,7 +10658,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
     Text = "Relic Sextant 1"
   },
   State_3175_WeaponDesc = {
-    Text = "All Awakeners obtain 10 Aliemus at turn start."
+    Text = "All Awakeners gain 10 Aliemus at turn start."
   },
   State_3176_Desc = {
     Text = "Prologue: Reset Deck 0_1_1_1"
@@ -10133,7 +10674,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
   },
   State_3177_Name = {Text = "Vigilance"},
   State_3177_WeaponDesc = {
-    Text = "When \"Vigilance\" reaches 3 stacks, retreat and summon a \"Decoy Wax Sculpture\". Stacks are cleared at turn start."
+    Text = "When \"Vigilance\" reaches 3 stacks, retreat and summon a \"Decoy Wax Sculpture\". Stacks reset at turn start."
   },
   State_3178_Desc = {
     Text = "Increase a card's Arithmetica Cost."
@@ -10145,10 +10686,10 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
     Text = "Each stack of Stagnation increases the Arithmetica Cost of cards by 1."
   },
   State_3179_Desc = {
-    Text = "At the start of battle, gain 20 Shield. If you have Shield at turn start, Shield and Heal effectiveness increase by 50% that turn."
+    Text = "Obtain 20 Shield when the battle begins. At turn start, if you have Shield, Shield Generation and Healing Amp. increase by 50% for that turn."
   },
   State_3179_Name = {
-    Text = "Guardian of the Alienated Garden"
+    Text = "Mutated Garden Guardian"
   },
   State_3179_WeaponDesc = {
     Text = "Obtain 20 Shield when the battle begins. At turn start, if you have Shield, Shield Generation and Healing Amp. increase by 50% for that turn."
@@ -10159,12 +10700,11 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
   State_3180_Name = {
     Text = "State@Dream Silver Key: Critical Hit Healing"
   },
-  State_3181_Name = {Text = "Crit. Rate"},
   State_3183_Desc = {
     Text = "Crit. DMG +[Layer]% this turn."
   },
   State_3183_Name = {
-    Text = "Temporary Crit. DMG"
+    Text = "Temp. Crit. DMG"
   },
   State_3185_Desc = {
     Text = "Extra stress when moving"
@@ -10186,7 +10726,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
     Text = "The Lost Art"
   },
   State_3193_WeaponDesc = {
-    Text = "Obtain a [Layer] shield after the start of next turn."
+    Text = "Gain a [Layer] Shield at the start of next turn."
   },
   State_3196_Desc = {
     Text = "When played, gain [StateArg1] Arithmetica."
@@ -10204,20 +10744,10 @@ After the wielder Exalts, gain <WeaponEffect_Num:[Counterattack:DescArg2]> <Reta
     Text = "Hemostatic Clamp"
   },
   State_3200_Desc = {
-    Text = [[
-The wielder's Base DMG and Shield gained from them each +<WeaponEffect_Num:[StateArg1]%>.
-At the start of investigation, add 1 of the wielder's Basic Strike and 1 of their Basic Defense to the deck.
-Whenever one of their Strike Commands is played, Shield gained from their next Defense Command +15%;
-Whenever one of their Defense Commands is played, the Crit. Rate & Crit. DMG of their next Strike Command +15%.
-These effects can stack up to 3 times, and persist between battles.]]
+    Text = "Team Unique: The wielder's Base DMG and Shield Generation +<WeaponEffect_Num:[StateArg1]%>. At the start of investigation, add 1 of the wielder's Basic Strike and 1 of their Basic Defense to the deck. Whenever one of their \"Strike\"s is played, Shield gained from their next \"Defense\" +15%; whenever one of their \"Defense\"s is played, the Crit. Rate & Crit. DMG of their next \"Strike\" +15%. These effects can stack up to 3 times and persist between battles."
   },
   State_3200_WeaponDesc = {
-    Text = [[
-The wielder's Base DMG and Shield gained from them each +<WeaponEffect_Num:[StateArg1]%>.
-At the start of investigation, add 1 of the wielder's Basic Strike and 1 of their Basic Defense to the deck.
-Whenever one of their Strike Commands is played, Shield gained from their next Defense Command +15%;
-Whenever one of their Defense Commands is played, the Crit. Rate & Crit. DMG of their next Strike Command +15%.
-These effects can stack up to 3 times, and persist between battles.]]
+    Text = "The wielder's Base DMG and Shield Generation +<WeaponEffect_Num:[StateArg1]%>. At the start of investigation, add 1 of the wielder's Basic Strike and 1 of their Basic Defense to the deck. Whenever one of their \"Strike\"s is played, Shield gained from their next \"Defense\" +15%; whenever one of their \"Defense\"s is played, the Crit. Rate & Crit. DMG of their next \"Strike\" +15%. These effects can stack up to 3 times and persist between battles."
   },
   State_3201_Desc = {Text = "—"},
   State_3201_Name = {
@@ -10225,16 +10755,10 @@ These effects can stack up to 3 times, and persist between battles.]]
   },
   State_3201_WeaponDesc = {Text = "—"},
   State_3203_Desc = {
-    Text = [[
-Shield gained from the wielder +<WeaponEffect_Num:[StateArg3]%>.
-The wielder's Defense Commands inflict <IntoxicationIconKeywords:Poison> equal to <WeaponEffect_Num:[StateArg1]%> of their DEF on the enemy with the highest HP.
-Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <EmbryoFusionIconKeywords:Embryo Fusion> by +<WeaponEffect_Num:[Blood:StateArg2]>, up to 3 times per turn.]]
+    Text = "Team Unique: The wielder's Shield Generation +<WeaponEffect_Num:[StateArg3]%>. The wielder's \"Defense\"s inflict <IntoxicationIconKeywords:Poison> equal to <WeaponEffect_Num:[StateArg1]%> of their DEF on the enemy with the highest HP. If the current Realm is \"Caro,\" whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <EmbryoFusionIconKeywords:Embryo Fusion> by +<WeaponEffect_Num:[Blood:StateArg2]>, up to 3 times per turn."
   },
   State_3203_WeaponDesc = {
-    Text = [[
-Shield gained from the wielder +<WeaponEffect_Num:[StateArg3]%>.
-The wielder's Defense Commands inflict <WeaponEffect_Num:[Poison:DescArg1]> <IntoxicationIconKeywords:Poison> on the enemy with the highest HP.
-Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <EmbryoFusionIconKeywords:Embryo Fusion> by +<WeaponEffect_Num:[Blood:StateArg2]>, up to 3 times per turn.]]
+    Text = "The wielder's Shield Generation +<WeaponEffect_Num:[StateArg3]%>. The wielder's \"Defense\"s inflict <WeaponEffect_Num:[Poison:DescArg1]> <IntoxicationIconKeywords:Poison> on the enemy with the highest HP. If the current Realm is \"Caro,\" whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <EmbryoFusionIconKeywords:Embryo Fusion> by +<WeaponEffect_Num:[Blood:StateArg2]>, up to 3 times per turn."
   },
   State_3204_Desc = {
     Text = "When dealing actual Damage, shuffle [StateArg1] \"Wound\" into the Draw Pile."
@@ -10244,7 +10768,7 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
     Text = "When drawn, apply Weakness to self for 1 turn. When used, apply Weakness to all enemies for 1 turn. Cannot be sold."
   },
   State_3206_Desc = {
-    Text = "Each card played increases the Crit. Rate by [StateArg1]% this turn, stacking up to [StateArg2] <plural value=\"[StateArg2]\" singular=\"time\" plural=\"times\">. When the stacks are full, the effect is doubled."
+    Text = "Each card played increases the Crit. Rate by [StateArg1]% this turn, stacking up to [StateArg2] <plural value=\"[StateArg2]\" singular=\"time\" plural=\"times\">. The effect doubles when the stacks are full."
   },
   State_3206_Name = {
     Text = "Relic Memphis Ritual Mirror"
@@ -10268,7 +10792,7 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
     Text = "Accessory Life Drain"
   },
   State_3209_WeaponDesc = {
-    Text = "At the start of battle, if the wielder is of the Caro class, increase ATK by 25%."
+    Text = "At battle start, if the wielder is of the Caro class, increase ATK by 25%."
   },
   State_3210_Name = {
     Text = "State@Vengeance Blade Enlighten 1"
@@ -10307,7 +10831,7 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
     Text = "After the battle, obtain an extra 100 Black Sigils, but develop a random Symptom."
   },
   State_3220_Desc = {
-    Text = "After releasing an Exalt, draw 1 card. If HP is below 25%, draw an additional card."
+    Text = "After releasing Exalt, draw 1 card. If HP is below 25%, draw an additional card."
   },
   State_3223_Desc = {
     Text = "Increases the Weakness effect by 10%. Adds 1 stack of Weakness to all enemies every 3 turns."
@@ -10319,14 +10843,14 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
     Text = "Skull Reaver"
   },
   State_3226_Desc = {
-    Text = "After being played, the card will not enter the Discard Pile and cannot be used again in this battle."
+    Text = "When played, the card will not enter the Discard Pile and cannot be played again in this battle."
   },
   State_3226_Name = {Text = "Exhaust"},
   State_3226_WeaponDesc = {
-    Text = "After being played, the card will not go into the Discard Pile and cannot be used again in this battle."
+    Text = "When played, the card will not enter the Discard Pile and cannot be played again in this battle."
   },
   State_3227_Desc = {
-    Text = "All Relic prices reduced by 50%."
+    Text = "All Relic prices -50%."
   },
   State_3227_Name = {
     Text = "Relic Trade Medal"
@@ -10364,16 +10888,8 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
   State_3232_WeaponDesc = {
     Text = "State@Monster Ultra Card Slot Trigger"
   },
-  State_3234_Desc = {
-    Text = "At battle start, gain 3 STR, but take 5 more Damage."
-  },
-  State_3234_Name = {Text = "Last Cry"},
-  State_3235_Desc = {
-    Text = "At the start of the battle, gain [Layer] STR, but take +5 instances of DMG."
-  },
-  State_3235_Name = {Text = "Last Cry"},
   State_3236_Desc = {
-    Text = "When played, all other Awakeners gain <Energy:[StateArg1]> Aliemus."
+    Text = "When played, all other Awakeners gain [StateArg1] Aliemus."
   },
   State_3236_Name = {
     Text = "<Rune_16_High:Adv. Catalysis>"
@@ -10382,24 +10898,24 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
     Text = "Gain 3 Tentacles every 3 turns. These Tentacles ignore the Tentacle Limit and will be removed at turn end."
   },
   State_3238_Desc = {
-    Text = "At the start of the battle, grant the state where all DMG dealt to monsters is increased"
+    Text = "At battle start, grant the state that increases all DMG dealt to monsters"
   },
   State_3238_Name = {
-    Text = "At the start of the battle, grant the state where all DMG dealt to monsters is increased"
+    Text = "At battle start, grant the state that increases all DMG dealt to monsters"
   },
   State_3238_WeaponDesc = {
-    Text = "At the start of the battle, grant the state that increases all DMG dealt to monsters"
+    Text = "At battle start, grant the state that increases all DMG dealt to monsters"
   },
   State_3239_Desc = {
-    Text = "Increase Attack by [Layer]."
+    Text = "ATK +[Layer]."
   },
   State_3239_Name = {
     Text = "Increase General Attack"
   },
   State_3239_WeaponDesc = {
-    Text = "Increase [Layer] ATK."
+    Text = "ATK +[Layer]."
   },
-  State_3242_Name = {
+  State_3242_Desc = {
     Text = "Add 2 <DerivativeCardKeywords_4:\"Insight\"> cards to the Draw Pile"
   },
   State_3243_Desc = {
@@ -10411,33 +10927,17 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
   State_3243_WeaponDesc = {
     Text = "Card Arithmetica Increase"
   },
-  State_3244_Desc = {
-    Text = "The summoned monsters' HP is doubled."
-  },
-  State_3244_Name = {
-    Text = "\"Overflowing Guilt\""
-  },
-  State_3244_WeaponDesc = {
-    Text = "The summoned monsters' HP is doubled."
-  },
-  State_3245_Desc = {
-    Text = "At the start of the battle, the team's Crit. Rate decreases by 30%, and Crit. DMG +30%."
-  },
-  State_3245_Name = {Text = "Suppress"},
-  State_3245_WeaponDesc = {
-    Text = "At battle start, team's Crit. Rate -30% and Crit. DMG +30%."
-  },
   State_3246_Desc = {
-    Text = "At the start of battle, all normal enemies' HP +30%. Upon victory, gain an extra 25 Black Sigils."
+    Text = "At battle start, all ordinary enemies' HP +30%. Upon battle victory, gain an additional 25 Black Sigils."
   },
   State_3246_Name = {
     Text = "Relic Tattered War Banner"
   },
   State_3246_WeaponDesc = {
-    Text = "At the start of battle, all ordinary enemies' HP +30%. Upon battle victory, gain an additional 25 Black Sigils."
+    Text = "At battle start, all ordinary enemies' HP +30%. Upon battle victory, gain an additional 25 Black Sigils."
   },
   State_3247_Desc = {
-    Text = "[Exalt] Reduce the Arithmetica Cost of all cards by 1."
+    Text = "[Exalt] Reduces the Arithmetica Cost of all cards in hand by 1."
   },
   State_3247_Name = {
     Text = "Mutated Light of Civilization"
@@ -10445,17 +10945,8 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
   State_3247_WeaponDesc = {
     Text = "[Exalt] Reduces the Arithmetica Cost of all cards in hand by 1."
   },
-  State_3249_Desc = {
-    Text = "Other allies gain 1 stack of <MadnessColour:Madness>, which is removed upon this unit's death."
-  },
-  State_3249_Name = {
-    Text = "Restlessness"
-  },
-  State_3249_WeaponDesc = {
-    Text = "Other allies obtain 1 stack of Madness, which is removed upon the caster's death."
-  },
   State_3250_Desc = {
-    Text = "Remains in deck after battle, but permanently removed once played or consumed."
+    Text = "Stays in the deck after battle, but permanently removed once played or consumed."
   },
   State_3250_Name = {
     Text = "<DestructionKeywords:Destroy>"
@@ -10464,19 +10955,19 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
     Text = "Permanently remove it after use."
   },
   State_3251_Desc = {
-    Text = "When taking Active or Tentacle DMG, immune to DMG and lose 1 stack. Removed at turn start."
+    Text = "When taking Active or Tentacle DMG, become immune to DMG and lose 1 stack. Removed at turn start."
   },
   State_3251_Name = {
     Text = "<ParcloseColour:Temporary Barrier>"
   },
   State_3252_Desc = {
-    Text = "When applying Shield, Blossom of Sludge Max HP +[StateArg2]."
+    Text = "When Blossom of Sludge generates Shield, Max HP +[StateArg2]."
   },
   State_3252_Name = {
     Text = "Slime Convergence"
   },
   State_3252_WeaponDesc = {
-    Text = "Blossom of Sludge increases Max HP by [StateArg2] when applying Shield."
+    Text = "When Blossom of Sludge generates Shield, Max HP +[StateArg2]."
   },
   State_3253_Desc = {
     Text = "Gain [StateArg1] Temporary Alert."
@@ -10506,15 +10997,6 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
   State_3260_WeaponDesc = {
     Text = "When Ultra Space reaches its limit, obtain an additional Ultra Round and add all Ultra Space cards to your hand."
   },
-  State_3261_Desc = {
-    Text = "The DMG of summoned monsters is doubled."
-  },
-  State_3261_Name = {
-    Text = "\"Wax Sculpture Army\""
-  },
-  State_3261_WeaponDesc = {
-    Text = "The DMG of summoned monsters is doubled."
-  },
   State_3262_Desc = {
     Text = "State@Wax Coating Allied Team"
   },
@@ -10530,7 +11012,7 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
   State_3264_Name = {
     Text = "Guaranteed Crit"
   },
-  State_3265_Name = {
+  State_3265_Desc = {
     Text = "Removed When Discarded"
   },
   State_3266_Desc = {
@@ -10539,15 +11021,6 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
   State_3266_Name = {
     Text = "State@Necropolis of Dreams Enhance Leap"
   },
-  State_3267_Desc = {
-    Text = "At the start of battle, gain 5 stacks of [Waxed Armor]."
-  },
-  State_3267_Name = {
-    Text = "\"Wax Gentleman\""
-  },
-  State_3267_WeaponDesc = {
-    Text = "When the battle begins, obtain 5 stacks of [Waxed Armor]."
-  },
   State_3268_Desc = {
     Text = "Draw 1 card at turn start. Each card drawn randomly alters its Arithmetica Cost (0-4)."
   },
@@ -10555,7 +11028,7 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
     Text = "Relic Kaleidoscope"
   },
   State_3268_WeaponDesc = {
-    Text = "Draw 1 card at the start of your turn. Whenever you draw a card, randomly alter its Arithmetica Cost (0-4)."
+    Text = "Draw 1 card at turn start. Each card drawn randomly alters its Arithmetica Cost (0-4)."
   },
   State_3269_Desc = {
     Text = "Gain [Arg1] <plural value=\"[Arg1]\" singular=\"stack\" plural=\"stacks\"> of Counter when gaining the second Shield each turn. Deal 1 Counter DMG to all enemies upon gaining the 4th Shield each turn."
@@ -10570,12 +11043,12 @@ Whenever <IntoxicationIconKeywords:Poison> is inflicted on an enemy, increase <E
     Text = "[Strike] Applies [Arg1] <plural value=\"[Arg1]\" singular=\"stack\" plural=\"stacks\"> of Poison to all enemies."
   },
   State_3272_Desc = {
-    Text = "When dealing DMG that is not blocked, heal for 3 times the actual DMG dealt. This effect is removed upon dealing Damage."
+    Text = "When dealing DMG that is not blocked, heal for 3 times the actual DMG dealt. This effect is removed upon dealing DMG."
   },
   State_3272_Name = {Text = "Life Drain"},
   State_3273_Desc = {
     Text = [[
-Whenever one of the wielder's cards is played, gain Shield equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's DEF, plus another <WeaponEffect_Num:[StateArg2]%> of their DEF for each Tentacle.
+Team Unique: Whenever one of the wielder's cards is played, gain Shield equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's DEF, plus another <WeaponEffect_Num:[StateArg2]%> of their DEF for each Tentacle.
 This effect triggers only once each turn.]]
   },
   State_3273_Name = {
@@ -10587,7 +11060,7 @@ Whenever one of the wielder's cards is played, gain <WeaponEffect_Num:[Block:Des
 This effect triggers only once each turn.]]
   },
   State_3274_Desc = {
-    Text = "Add a stack to the team each time Active DMG is received"
+    Text = "Add a stack to team each time Active DMG is received"
   },
   State_3274_Name = {
     Text = "State@Vengeance Blade Decapitation Damage Ally Team Count"
@@ -10596,7 +11069,7 @@ This effect triggers only once each turn.]]
     Text = "Add a stack to team each time Active DMG is received"
   },
   State_3277_Desc = {
-    Text = "When played, this card's Awakener gains <Energy:[StateArg1]> Aliemus."
+    Text = "When played, this card's Awakener gains [StateArg1] Aliemus."
   },
   State_3277_Name = {
     Text = "<Rune_5:Berserk>"
@@ -10606,8 +11079,8 @@ This effect triggers only once each turn.]]
   },
   State_3281_Desc = {
     Text = [[
-Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
-(Tentacle DMG benefits from 50% of <PowerIconKeywords:STR>.)]]
+Active DMG is increased by 1 for each stack of STR.
+(Tentacle DMG benefits from 50% of STR.)]]
   },
   State_3281_Name = {
     Text = "<PowerIconKeywords:STR>"
@@ -10631,10 +11104,10 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Relic Resin Compound"
   },
   State_3283_WeaponDesc = {
-    Text = "At turn start, restore [StateArg1] HP. If HP is below 50%, healing becomes [StateArg2]."
+    Text = "At turn start, restore [StateArg1] HP. If HP is below 50%, restore [StateArg2] HP instead."
   },
   State_3287_Desc = {
-    Text = "At the start of the battle, shuffle 2 \"Insight\" cards into your deck. Each battle victory upgrades this relic, up to 3 times."
+    Text = "At battle start, shuffle 2 \"Insight\" cards into your deck. Each battle victory upgrades this relic, up to 3 times."
   },
   State_3288_Desc = {
     Text = "State@Empty State"
@@ -10658,10 +11131,6 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "The creature once known as \"Miryam\" fell into extreme paranoia and despair. Shatter her last delusions to end thousands of years of madness."
   },
   State_3290_Name = {Text = "Obsession"},
-  State_3291_Desc = {
-    Text = "After dealing actual DMG, team loses 3 Temporary STR."
-  },
-  State_3291_Name = {Text = "Paralysis"},
   State_3292_Desc = {
     Text = "When unleashing Exalt, each time an enemy is about to deal 1 instance of DMG, apply [Arg1] <plural value=\"[Arg1]\" singular=\"stack\" plural=\"stacks\"> of Poison to them"
   },
@@ -10694,13 +11163,13 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "State@Queen of Thorns Enlighten_Form"
   },
   State_3298_Desc = {
-    Text = "The next card played that has <TransitionIconKeywords:Leap> will have its <TransitionIconKeywords:Leap> effects trigger."
+    Text = "The next card played that has Leap will have its Leap effects trigger."
   },
   State_3298_Name = {
     Text = "Guaranteed Leap"
   },
   State_3298_WeaponDesc = {
-    Text = "The next card played that has <TransitionIconKeywords:Leap> will have its <TransitionIconKeywords:Leap> effects trigger."
+    Text = "The next card played that has Leap will have its Leap effects trigger."
   },
   State_3301_Name = {
     Text = "Stellar Brew Count"
@@ -10718,13 +11187,13 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "At the end of each turn, when the corresponding Awakener for the last Command Card is played, gain 15 Aliemus. If also possessing \"Mother Effigy,\" grant other Awakeners 5 Aliemus."
   },
   State_3305_Desc = {
-    Text = "When played, shuffle [StateArg1] <DerivativeCardKeywords_4:\"Insight\"> into the Draw Pile."
+    Text = "When played, shuffle [StateArg1] \"Insight\" into the Draw Pile."
   },
   State_3305_Name = {
     Text = "<Rune_17:Insight>"
   },
-  State_3307_Name = {
-    Text = "(Remaining:[Layer])"
+  State_3307_Desc = {
+    Text = "(Remaining: [Layer])"
   },
   State_3308_Desc = {
     Text = "At turn start, if more than 2 cards remained in hand during the last turn, gain 2 Arithmetica."
@@ -10736,13 +11205,13 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "State@Prototype Longsword Death Resist"
   },
   State_3310_Desc = {
-    Text = "When the Migrator applies a Shield, gain [Energy:StateArg2] Aliemus."
+    Text = "When the Dimension Shifter generates Shield, gain [Energy:StateArg2] Aliemus."
   },
   State_3310_Name = {
     Text = "Self-Imprisonment"
   },
   State_3310_WeaponDesc = {
-    Text = "When the Migrant applies a shield, obtain [Energy:StateArg2] Aliemus."
+    Text = "When the Dimension Shifter generates Shield, gain [Energy:StateArg2] Aliemus."
   },
   State_3312_Desc = {
     Text = "Each time you restore HP, gain [Arg1] Counter. If your HP is above 75%, gain an additional [Arg2] Counter."
@@ -10788,20 +11257,13 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Crit. DMG +[Layer]% this turn."
   },
   State_3324_Name = {
-    Text = "Temporary Crit. DMG"
+    Text = "Temp. Crit. DMG"
   },
   State_3324_WeaponDesc = {
     Text = "Crit. DMG +[Layer]% this turn."
   },
   State_3325_Desc = {
     Text = "Each time the deck is reset, add 2 \"Barbed Trident\" that have gained [Arg1] STR this turn and 1 \"Parasol\" that has gained [Arg2] Alert this turn to hand."
-  },
-  State_3326_Desc = {
-    Text = "Immune to the first Active DMG each turn."
-  },
-  State_3326_Name = {Text = "Resolute"},
-  State_3326_WeaponDesc = {
-    Text = "Immune to the first Active DMG each turn."
   },
   State_3327_Desc = {
     Text = "Monster's HP before death."
@@ -10837,7 +11299,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "<ParcloseColour:Barrier>"
   },
   State_3335_Desc = {
-    Text = "At the start of the battle, apply 1 stack of Vulnerable to all enemies. \"Stagnant Curse\" increases the effect of Vulnerable on enemies by 25%."
+    Text = "At battle start, apply 1 stack of Vulnerable to all enemies. \"Stagnant Curse\" increases the effect of Vulnerable on enemies by 25%."
   },
   State_3335_Name = {
     Text = "Stone Eye Enlighten 6"
@@ -10851,13 +11313,13 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
   },
   State_3337_WeaponDesc = {Text = "—"},
   State_3339_Desc = {
-    Text = "Increase Attack by [Layer]."
+    Text = "ATK +[Layer]."
   },
   State_3339_Name = {
     Text = "Temporary Attack Boost"
   },
   State_3339_WeaponDesc = {
-    Text = "Increase [Layer] ATK."
+    Text = "ATK +[Layer]."
   },
   State_3340_Desc = {
     Text = "After using Exalt, increase Exalt DMG by [Arg1] for this battle, stacking up to 5 times. When fully stacked, the Awakener who used this Exalt gains 100 Aliemus."
@@ -10989,7 +11451,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "State@Prologue Reset Deck 0_1_4_1"
   },
   State_3364_Desc = {
-    Text = "Upon pickup, choose a card and apply two three-choice strengthening effects to it. (Note: similar to Thousand Mirage card crafting)"
+    Text = "Upon pickup, choose a card and apply two three-choice enhancement effects to it. (Note: similar to Thousand Mirage card crafting)"
   },
   State_3365_Desc = {
     Text = "State@Prologue Reset Deck 0_1_4_1"
@@ -11012,7 +11474,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
   State_3368_Desc = {
     Text = "If the Arithmetica Cost exceeds 5 before the discard phase, it turns to stone."
   },
-  State_3368_Name = {Text = "Petrify"},
+  State_3368_Name = {Text = "Shocked"},
   State_3368_WeaponDesc = {
     Text = "Before the discard phase, turn your hand into Stone"
   },
@@ -11026,7 +11488,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "All your devouring effects become Infinite Devour."
   },
   State_3370_Desc = {
-    Text = "Shield reduced by [Layer] in this stage."
+    Text = "Shield Generation reduced by [Layer] in this stage."
   },
   State_3370_Name = {
     Text = "Permanent Alert-"
@@ -11064,22 +11526,13 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "State@Dream Silver Key: Burst"
   },
   State_3379_Desc = {
-    Text = "When HP is below 50%, the Chain Breaker will go berserk."
+    Text = "When HP is below 50%, the Chainbreaker will go berserk."
   },
   State_3379_Name = {
     Text = "Moment of Vengeance"
   },
   State_3379_WeaponDesc = {
     Text = "When HP is below 50%, the Chainbreaker will go berserk."
-  },
-  State_3380_Desc = {
-    Text = "At the start of battle, shuffle one [Confusion] into your Draw Pile."
-  },
-  State_3380_Name = {
-    Text = "Enchantment"
-  },
-  State_3380_WeaponDesc = {
-    Text = "At the start of battle, shuffle one [Confusion] into your Draw Pile."
   },
   State_3381_Name = {
     Text = "Ultra Dimension Class Initialization"
@@ -11089,15 +11542,6 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
   },
   State_3383_Name = {
     Text = "Ultra Dimension Class Initialization"
-  },
-  State_3385_Desc = {
-    Text = "Reduce Active and Tentacle DMG by 33%."
-  },
-  State_3385_Name = {
-    Text = "Mirror Shield"
-  },
-  State_3385_WeaponDesc = {
-    Text = "Reduces incoming active and Tentacle DMG by 33%."
   },
   State_3386_Desc = {
     Text = "The wielder's Damage, Shield, and Healing +[StateArg1]%. (Temporary)"
@@ -11109,7 +11553,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "State@Stage2_3 Battle3 Bubble1"
   },
   State_3388_Desc = {
-    Text = "After being played, gain [StateArg1] <PowerIconKeywords:STR>."
+    Text = "After being played, gain [StateArg1] STR."
   },
   State_3388_Name = {
     Text = "<Rune_14:Might>"
@@ -11119,7 +11563,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
   },
   State_3389_Name = {Text = "Not Roused"},
   State_3390_Desc = {
-    Text = "At the start of the battle, all enemies are inflicted with Weakness and Vulnerable for 1 turn."
+    Text = "At battle start, all enemies are inflicted with Weakness and Vulnerable for 1 turn."
   },
   State_3392_Desc = {
     Text = "Gain [Arg1] STR when picked up. Each time an \"Embryo\" is fused, gain [Arg2] STR this turn."
@@ -11127,7 +11571,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
   State_3393_Desc = {
     Text = "At turn start, Embryo Fusion +30%. All your devouring effects become unlimited Devour."
   },
-  State_3394_Name = {
+  State_3394_Desc = {
     Text = "Add 1 <DerivativeCardKeywords_4:\"Insight\"> to the Draw Pile"
   },
   State_3395_Desc = {
@@ -11143,7 +11587,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Elite and Boss enemies' maximum HP reduced by 20%."
   },
   State_3401_Desc = {
-    Text = "When played, takes effect [StateArg1] additional <plural value=\"[StateArg1]\" singular=\"time\" plural=\"times\">, and you receive [StateArg2] Black Sigils. (This Orison also affixes <DepleteIconKeywords:Exhaust> and <GuyouKeywords:Innate> to the card.)"
+    Text = "When played, takes effect [StateArg1] additional <plural value=\"[StateArg1]\" singular=\"time\" plural=\"times\">, and you receive [StateArg2] Black Sigils. (This Orison also affixes Exhaust and Innate to the card.)"
   },
   State_3401_Name = {
     Text = "<Rune_7:Echo>"
@@ -11161,25 +11605,25 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "This Awakener is still not Roused... They will Rouse when about to be defeated, restore HP, and fight with full power."
   },
   State_3403_Name = {Text = "Not Roused"},
-  State_3405_Name = {
-    Text = "All enemies temporarily lose [Power:StateArg1] <PowerIconKeywords:STR>, and their Shield and <PowerIconKeywords:STR> Generation -50% for 1 turn"
+  State_3405_Desc = {
+    Text = "All enemies temporarily lose [Exhaustion:StateArg1] <ExhaustionIconKeywords:STR>, and their Shield and <ExhaustionIconKeywords:STR> Generation -50% for 1 turn"
   },
-  State_3406_Name = {
-    Text = "Obtain [StateArg1] <PowerIconKeywords:STR>"
+  State_3406_Desc = {
+    Text = "Obtain [Power:StateArg1] <PowerIconKeywords:STR>"
   },
-  State_3407_Name = {
+  State_3407_Desc = {
     Text = "Choose 1 card from the Draw Pile, add it to your hand, and reduce its Arithmetica Cost by 1"
   },
-  State_3408_Name = {
-    Text = "Gains <Posse:[DescArg1]> Keyflare. In this battle, the Base DMG of \"Beheading\" and \"Thousand Mirage\" +10%"
+  State_3408_Desc = {
+    Text = "Gain <Posse:[DescArg1]> Keyflare. In this battle, the Base DMG of \"Beheading\" and \"Thousand Mirage\" +10%"
   },
-  State_3409_Name = {
+  State_3409_Desc = {
     Text = "Choose an Awakener to gain <Energy:[DescArg1]> Aliemus"
   },
-  State_3410_Name = {
-    Text = "This card's Crit. Rate and Crit. DMG increase by 50%, dealing Pierce DMG"
+  State_3410_Desc = {
+    Text = "This card's Crit. Rate and Crit. DMG +50%, dealing Pierce DMG"
   },
-  State_3411_Name = {
+  State_3411_Desc = {
     Text = "Become Immune to <FragileIconKeywords:Fragile>, <WeaknessIconKeywords:Weakness>, <VulnerabilityIconKeywords:Vulnerable> for 1 turn. Gain <Block:[Block:StateArg1]> shield"
   },
   State_3412_Desc = {
@@ -11192,7 +11636,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Each stack reduces incoming DMG by 10%. Loses 1 stack when taking a critical hit."
   },
   State_3415_Desc = {
-    Text = "Choose 1 from 3 Corrupted Orisons when picked up. Corrupted Orisons are stronger but exhaust a card when played."
+    Text = "Choose 1 from 3 Corrupted Orisons when picked up. Corrupted Orisons are stronger than ordinary Orisons, but the card will be Exhausted when played."
   },
   State_3415_Name = {
     Text = "Relic Jade Imprint"
@@ -11201,10 +11645,10 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Choose 1 from 3 Corrupted Orisons when picked up. Corrupted Orisons are stronger than ordinary Orisons, but the card will be Exhausted when played."
   },
   State_3416_Desc = {
-    Text = "Team Unique: At the start of battle, gain Counter equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's DEF. After triggering <DeathResistanceIconKeywords: Death Resistance>, gain up to 2 stacks of \"Cradle\" in total: Shield gained from and HP recovered by all allies +<WeaponEffect_Num:[StateArg2]%>, remove 1 stack at the end of the turn. If the current Realm is \"Caro,\" after triggering <DeathResistanceIconKeywords: Death Resistance>, Embryo Fusion <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Team Unique: At battle start, gain Counter equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's DEF. After triggering <DeathResistanceIconKeywords: Death Resistance>, gain up to 2 stacks of \"Cradle\" in total: Shield gained from and HP recovered by all allies +<WeaponEffect_Num:[StateArg2]%>, remove 1 stack at turn end. If the current Realm is \"Caro,\" after triggering <DeathResistanceIconKeywords: Death Resistance>, <EmbryoFusionIconKeywords:Embryo Fusion> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_3416_WeaponDesc = {
-    Text = "After the battle starts, gain <WeaponEffect_Num:[Counterattack:DescArg1]> stack(s) of Counter. After triggering <DeathResistanceIconKeywords: Death Resistance>, gain up to a total of 2 stack(s) of \"Cradle\": HP Recovery bonus and Shield granted by all allies increases by <WeaponEffect_Num:[StateArg2]%>, remove 1 stack at the end of the turn. If the current Realm is \"Caro\", after triggering <DeathResistanceIconKeywords: Death Resistance>, Embryo Fusion <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "At battle start, gain <WeaponEffect_Num:[Counterattack:DescArg1]> Counter. After triggering <DeathResistanceIconKeywords: Death Resistance>, gain up to a total of 2 stack(s) of \"Cradle\": HP Recovery bonus and Shield granted by all allies increases by <WeaponEffect_Num:[StateArg2]%>, remove 1 stack at turn end. If the current Realm is \"Caro\", after triggering <DeathResistanceIconKeywords: Death Resistance>, <EmbryoFusionIconKeywords:Embryo Fusion> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_3418_Desc = {
     Text = "After turn end, lose Temporary STR"
@@ -11215,13 +11659,6 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
   State_3419_Desc = {
     Text = "Show 3 cards with Advanced or Cursed Orisons upon pickup, choose one to assign its Orison."
   },
-  State_3420_Desc = {
-    Text = "Each action causes Bleed. Healing can halve the number of Bleed stacks."
-  },
-  State_3420_Name = {Text = "Bloodstain"},
-  State_3420_WeaponDesc = {
-    Text = "Each action causes Bleed. Healing can reduce the number of Bleed stacks by half."
-  },
   State_3421_Desc = {
     Text = "At turn start, add a \"Barbed Trident\" that grants [Arg1] STR to hand. After releasing Exalt, increase the STR of all \"Barbed Trident\" in hand by [Arg2]."
   },
@@ -11229,7 +11666,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "State@Accessory The Pure Chronicle"
   },
   State_3422_WeaponDesc = {
-    Text = "After releasing Posse, heal [DescArg1] HP. If the wielder's Keyflare Regen Level is greater than 20, additionally heal [DescArg1] HP. Similar effects do not stack."
+    Text = "After unleashing Posse, heal [DescArg1] HP. If the wielder's Keyflare Regen Lv. is greater than 20, additionally heal [DescArg1] HP. Similar effects do not stack."
   },
   State_3423_Desc = {
     Text = "Realm Mastery 100 increases DMG and Temporary Tentacle DMG."
@@ -11241,22 +11678,13 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "At turn start, if you played more than 3 cards last turn, draw 2 cards."
   },
   State_3425_Desc = {
-    Text = "When HP drops below 50%([StateArg1]), the intention shifts to \"Surviving Impasse\": removes Fragile, Weakness, and Poison states, inflicting 99 stacks of Weakness and Fragility on team"
+    Text = "When HP drops below 50% ([StateArg1]), the intention shifts to \"Surviving Impasse\": removes Fragile, Weakness, and Poison states, inflicting 99 stacks of Weakness and Fragility on team"
   },
   State_3425_Name = {
     Text = "Moment of Vengeance"
   },
   State_3425_WeaponDesc = {
     Text = "When HP drops below 50% ([StateArg1]), the intention shifts to \"Surviving Impasse\": removes Fragile, Weakness, and Poison states, inflicting 99 stacks of Weakness and Fragility on team"
-  },
-  State_3429_Desc = {
-    Text = "Each action adds Bleeding; healing removes the Bleeding effect"
-  },
-  State_3429_Name = {
-    Text = "Severe Injury"
-  },
-  State_3429_WeaponDesc = {
-    Text = "Adds Bleed on each action. Heal can remove the Bleed effect"
   },
   State_3430_Desc = {
     Text = "After releasing an Exalt, gain [Arg1] Counter. If this is the 6th time it has been triggered in this battle, double your Counter."
@@ -11305,7 +11733,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Gilded Guide"
   },
   State_3441_Desc = {
-    Text = "On odd turns, draw 2 cards if you have no cards in hand; on even turns, gain 2 Arithmetica if you have none left."
+    Text = "On odd turns, draw 2 cards if you have 0 cards in hand; on even turns, gain 2 Arithmetica if you have 0 Arithmetica left."
   },
   State_3441_Name = {
     Text = "Antique Puzzle"
@@ -11323,7 +11751,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Draw 1 card at turn start."
   },
   State_3445_Desc = {
-    Text = "Increase DEF by [Layer]%"
+    Text = "Increase DEF by [Layer]%."
   },
   State_3445_Name = {
     Text = "Increase Generic Defense Percentage"
@@ -11331,28 +11759,14 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
   State_3445_WeaponDesc = {
     Text = "Increase DEF by [Layer]%."
   },
-  State_3446_Desc = {
-    Text = "Gain 5 stacks of [Fuse]. Decrease by 1 when playing a card. When it hits 0, self-destruct, dealing Attack * 2.5 Damage."
-  },
-  State_3446_Name = {Text = "Bomb"},
-  State_3446_WeaponDesc = {
-    Text = "Gain 5 stacks of [Fuse]. Decrease by 1 when you play a card. When it reaches 0, self-destruct, dealing ATK * 2.5 DMG."
-  },
-  State_3447_Desc = {
-    Text = "Gain 5 stacks of [Fuse]. Decrease by 1 when playing a card. When it hits 0, self-destruct, dealing Attack * 2.5 Damage."
-  },
-  State_3447_Name = {Text = "Bomb"},
-  State_3447_WeaponDesc = {
-    Text = "Gain 5 stacks of [Fuse]. Decrease by 1 when you play a card. When it reaches 0, self-destruct, dealing ATK * 2.5 DMG."
-  },
   State_3448_Desc = {
-    Text = "At the end of each turn, activate all Tentacles"
+    Text = "At the end of each turn, command all Tentacles to attack"
   },
   State_3448_Name = {
     Text = "Tentacle Auto-Activation"
   },
   State_3448_WeaponDesc = {
-    Text = "At the end of each turn, activate all Tentacles"
+    Text = "At the end of each turn, command all Tentacles to attack"
   },
   State_3449_Desc = {
     Text = "State@Prologue Aliemus 0_1_1 Active"
@@ -11371,15 +11785,6 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
   },
   State_3450_WeaponDesc = {
     Text = "Reduce DMG taken by 99%. After taking DMG, lose 1 stack."
-  },
-  State_3451_Desc = {
-    Text = "All Awakeners gain 10 Aliemus upon death."
-  },
-  State_3451_Name = {
-    Text = "Lingering Silver Flakes"
-  },
-  State_3451_WeaponDesc = {
-    Text = "All Awakeners obtain 10 Aliemus upon death."
   },
   State_3452_Desc = {
     Text = "Each time you play a card, take [StateArg1] DMG and remove 1 stack. At turn end, if any stacks remain, hatch a \"Sea Creature\". For every stack, HP +10%."
@@ -11418,7 +11823,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Exalt DMG Boost"
   },
   State_3461_Desc = {
-    Text = "Your fifth attack always deals Crit. DMG."
+    Text = "Your every 5th attack always deals a Critical Hit."
   },
   State_3462_Name = {
     Text = "State@Vengeance Blade Strength Multiplier 3"
@@ -11439,7 +11844,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "This card can be carried out of battle and is effective within the stage."
   },
   State_3466_Desc = {
-    Text = "Upon pickup, choose an Awakener to Awaken. The Arithmetica Cost of its Rouse card is permanently reduced by 1."
+    Text = "Upon pickup, choose an Awakener to Rouse. Their Rouse card's Arithmetica Cost is permanently reduced by 1."
   },
   State_34671_Desc = {
     Text = "Returns to hand after being played."
@@ -11511,7 +11916,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Brand of the Wick"
   },
   State_3473_WeaponDesc = {
-    Text = "When HP drops below 50%, \"Lantern Pastor\" will pray for \"The Divine's Descent,\" and go berserk after absorbing all followers."
+    Text = "When HP drops below 50%, the \"Lantern Pastor\" will pray for \"The Divine's Descent,\" going berserk after absorbing all followers."
   },
   State_3475_Desc = {
     Text = "[Strike] and [Defense] Arithmetica Cost +1."
@@ -11541,10 +11946,10 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Relic Reversal Flower"
   },
   State_3479_WeaponDesc = {
-    Text = "For each consumed Black Sigil, all Awakeners obtain 1 Aliemus"
+    Text = "For each consumed Black Sigil, all Awakeners gain 1 Aliemus"
   },
   State_3480_Desc = {
-    Text = "Until turn end, HP won't drop to 0"
+    Text = "Until turn end, HP will not drop to 0."
   },
   State_3480_Name = {
     Text = "Diamond in the Rough: Undying"
@@ -11560,21 +11965,6 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
   },
   State_3482_Desc = {
     Text = "Increase Vulnerable effect by 25%. Every 3 turns, add 1 stack of Vulnerable to all enemies."
-  },
-  State_3483_Desc = {
-    Text = "Each action adds Bleeding; healing removes the Bleeding effect"
-  },
-  State_3483_Name = {
-    Text = "Severe Injury"
-  },
-  State_3483_WeaponDesc = {
-    Text = "Adds Bleed on each action. Heal can remove the Bleed effect"
-  },
-  State_3484_Desc = {
-    Text = "Gain STR after dealing actual DMG."
-  },
-  State_3484_Name = {
-    Text = "\"Chaotic Persona\""
   },
   State_3485_Desc = {
     Text = "State@Lantern Ceremony Active"
@@ -11592,7 +11982,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Take [StateArg1] DMG and remove 1 stack when playing a card. When stacks reach 0, hatch a weaker \"Sea Creature\". If still Parasitized at turn end, hatch a \"Sea Creature\" with HP based on stacks."
   },
   State_3488_Name = {
-    Text = "Repeatedly Parasitized"
+    Text = "Superparasitism"
   },
   State_3489_Name = {
     Text = "At turn end, if in hand or <DimensionalSpaceIconKeywords:Ultra Space>, upgrade to \"Corrupted Flames\""
@@ -11605,19 +11995,6 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
   },
   State_3490_Name = {
     Text = "Parasitized Again"
-  },
-  State_3492_Desc = {
-    Text = "Reduces the team's STR by [Layer] every even-numbered turn."
-  },
-  State_3492_Name = {Text = "Unload"},
-  State_3495_Desc = {
-    Text = "Each action applies [Layer] Bleed"
-  },
-  State_3495_Name = {
-    Text = "Severe Injury"
-  },
-  State_3495_WeaponDesc = {
-    Text = "Each action adds [Layer] Bleed; healing can remove the Bleed effect"
   },
   State_34964_Desc = {
     Text = "At the beginning of the turn, gain 10% Max HP from <PainWord:Endure>."
@@ -11638,7 +12015,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Mixed Bonus"
   },
   State_3497_WeaponDesc = {
-    Text = "When the team consists of Awakeners of different professions, the team's HP and all Awakeners' Attack and Defense increase by 200%"
+    Text = "When the team is composed of Awakeners of different classes, the team's HP and all Awakeners' Attack and Defense +200%"
   },
   State_3499_Desc = {
     Text = "Team Unique: The Aliemus generated by the wielder +<WeaponEffect_Num:[StateArg1]%>. The wielder gains <WeaponEffect_Num:[StateArg2]>  Keyflare after releasing Exalt."
@@ -11665,13 +12042,13 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Accessory Organic Form"
   },
   State_3507_WeaponDesc = {
-    Text = "After the wielder uses Exalt, their Shield and Healing Amp. are doubled this turn."
+    Text = "After the wielder releases Exalt, their Shield and Healing Amp. are doubled this turn."
   },
   State_3508_Name = {
     Text = "Accessory Chrysalis of the Maiden"
   },
   State_3508_WeaponDesc = {
-    Text = "At the start of battle, if the wielder is a Chaos class, increase ATK by 25%."
+    Text = "At battle start, if the wielder is of the Chaos Realm, ATK +25%."
   },
   State_3510_Desc = {
     Text = "The Awakener's Shield +[Layer]."
@@ -11729,10 +12106,10 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Spatial Deflector"
   },
   State_3519_WeaponDesc = {
-    Text = "Even outside of Ultra Rounds, you can trigger a Leap Effect once per turn."
+    Text = "Even outside Ultra Rounds, you can trigger a Leap Effect once per turn."
   },
   State_3520_Desc = {
-    Text = "At the start of the battle, select an Awakener and grant them 50 Aliemus."
+    Text = "At battle start, select an Awakener and grant them 50 Aliemus."
   },
   State_35228_Name = {
     Text = "Chrono Pendulum \"Charge\""
@@ -11741,34 +12118,25 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "Relic Barbed Trident Count"
   },
   State_35238_Desc = {
-    Text = "Team Unique: The Shields and Poison caused by the wielder increase by <WeaponEffect_Num:[StateArg1]%>. Each time Resistance is triggered, all Awakeners gain <WeaponEffect_Num:[StateArg2]%> Temporary Crit. Rate and Crit. DMG."
+    Text = "Team Unique: The wielder's Shield Generation and Poison Infliction +<WeaponEffect_Num:[StateArg1]%>. Upon triggering Death Resistance, all Awakeners gain <WeaponEffect_Num:[StateArg2]%> Temporary Crit. Rate and Crit. DMG."
   },
   State_35238_WeaponDesc = {
-    Text = "Increase the wielder's Shield Generation and Poison by <WeaponEffect_Num:[StateArg1]%>. Upon triggering Death Resistance, all Awakeners obtain <WeaponEffect_Num:[StateArg2]%> Temporary Crit. Rate and Crit. DMG."
+    Text = "The wielder's Shield Generation and Poison Infliction +<WeaponEffect_Num:[StateArg1]%>. Upon triggering Death Resistance, all Awakeners gain <WeaponEffect_Num:[StateArg2]%> Temporary Crit. Rate and Crit. DMG."
   },
   State_3523_Desc = {
-    Text = "When played, inflict [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of <WeaknessIconKeywords:Weakness> on all enemies."
+    Text = "When played, inflict [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of Weakness on all enemies."
   },
   State_3523_Name = {
     Text = "<Rune_1_High:Adv. Weakness>"
   },
   State_3524_Desc = {
-    Text = "Damage taken increased by [Layer]."
+    Text = "DMG taken increased by [Layer]."
   },
   State_3524_Name = {
     Text = "Dissolution Wound"
   },
   State_3524_WeaponDesc = {
     Text = "DMG taken increased by [Layer]."
-  },
-  State_3525_Desc = {
-    Text = "Every time my team plays a card, apply 2 stacks of [Bind]."
-  },
-  State_3525_Name = {
-    Text = "\"East District Exclusive\""
-  },
-  State_3525_WeaponDesc = {
-    Text = "Every time team plays a card, apply 2 stacks of [Bondage] to it."
   },
   State_35264_Desc = {
     Text = "This turn, \"The Sorcerer\" gains 1 stack of Phantasm for each card played."
@@ -11789,7 +12157,7 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
     Text = "State@Prototype Laser Cannon Realm"
   },
   State_3529_Desc = {
-    Text = "Immune to all Damage. Removed at turn start."
+    Text = "Immune to all types of DMG. Removed at turn start."
   },
   State_3529_Name = {
     Text = "Immune to Damage"
@@ -11805,15 +12173,15 @@ Active DMG is increased by 1 for each stack of <PowerIconKeywords:STR>.
   },
   State_3531_Desc = {
     Text = [[
-At the start of each battle, the wielder gains <WeaponEffect_Num:[StateArg1]> Aliemus.
+Team Unique: At the start of each battle, the wielder gains <WeaponEffect_Num:[StateArg1]> Aliemus.
 Whenever another Awakener Exalts, the wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus.
-After the wielder Exalts, gain <TentacleInjurieIconKeywords:Tentacle DMG> equal to <WeaponEffect_Num:[StateArg3]%> of their ATK.]]
+After the wielder Exalts, gain Tentacle DMG equal to <WeaponEffect_Num:[StateArg3]%> of their ATK.]]
   },
   State_3531_WeaponDesc = {
     Text = [[
 At the start of each battle, the wielder gains <WeaponEffect_Num:[StateArg1]> Aliemus.
 Whenever another Awakener Exalts, the wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus.
-After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIconKeywords:Tentacle DMG>.]]
+After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> Tentacle DMG.]]
   },
   State_3532_Desc = {
     Text = "At turn start, gain [StateArg1] Arithmetica."
@@ -11828,18 +12196,18 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "<GuyouKeywords:Innate>"
   },
   State_3533_WeaponDesc = {
-    Text = "At the start of the battle, this card is fixed in hand."
+    Text = "At battle start, this card is fixed in hand."
   },
   State_3535_Desc = {
     Text = "Card's Arithmetica Cost +[Layer]. This debuff will be removed at turn end or after the card is played."
   },
   State_3535_Name = {
-    Text = "<SlowColour:Temp. Stagnant [Layer]>"
+    Text = "<SlowColour:Temp. Stagnation [Layer]>"
   },
   State_3535_WeaponDesc = {
     Text = "Card's Arithmetica Cost +[Layer]."
   },
-  State_3536_Name = {
+  State_3536_Desc = {
     Text = "Can be used upto 3 times in boss battles"
   },
   State_3537_Desc = {
@@ -11896,24 +12264,6 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   State_3545_WeaponDesc = {
     Text = "Gain [StateArg1]% Death Resistance for each card played. Heal [StateArg2] HP when you gain Death Resistance."
   },
-  State_3546_Desc = {
-    Text = "Every time my team plays a card, apply [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of [Bind]."
-  },
-  State_3546_Name = {
-    Text = "\"East District Exclusive\""
-  },
-  State_3546_WeaponDesc = {
-    Text = "For every 1 card team plays, apply [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of Bondage to it."
-  },
-  State_3547_Desc = {
-    Text = "Every time my team plays a card, apply [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of [Bind]."
-  },
-  State_3547_Name = {
-    Text = "\"East District Exclusive\""
-  },
-  State_3547_WeaponDesc = {
-    Text = "For every 1 card team plays, apply [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of Bondage to it."
-  },
   State_3548_Desc = {
     Text = "When drawn, apply Weakness to self for 1 turn. When used, apply Weakness to all enemies for 1 turn. Cannot be sold."
   },
@@ -11927,7 +12277,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "State Accessory Steppenwolf"
   },
   State_3549_WeaponDesc = {
-    Text = "The Base DMG dealt by the wielder +10%. If the wielder's DMG Amplification is greater than 20%, the Base DMG is further increased by 10%."
+    Text = "The wielder's Base DMG +10%. If the wielder's DMG Amplification exceeds 20%, Base DMG further +10%."
   },
   State_35503_Name = {
     Text = "Chrono Pendulum \"Proliferate\""
@@ -11939,7 +12289,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "Relic Differential Engine"
   },
   State_3551_WeaponDesc = {
-    Text = "At turn start, if more than [StateArg1] <plural value=\"[StateArg1]\" singular=\"card\" plural=\"cards\">. remained in hand last turn, obtain [StateArg2] Arithmetica."
+    Text = "At turn start, if more than [StateArg1] <plural value=\"[StateArg1]\" singular=\"card\" plural=\"cards\">. remained in hand last turn, gain [StateArg2] Arithmetica."
   },
   State_35539_Desc = {
     Text = "Take double DMG for [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\">."
@@ -11984,12 +12334,6 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   State_3561_Name = {
     Text = "State@Dream Silver Key: Wild Slash Count"
   },
-  State_3562_Desc = {
-    Text = "After death, the STR of other allies +[Layer]."
-  },
-  State_3562_Name = {
-    Text = "Death Whisper"
-  },
   State_35635_Name = {
     Text = "State@Awakener Casiah Telekinesis Allowed to Activate"
   },
@@ -12016,19 +12360,19 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "Draw Reduction"
   },
   State_3564_Desc = {
-    Text = "When played, first gain [StateArg1] Temp. <PowerIconKeywords:STR>, then resolve the card's effects. (Its DMG will benefit from this STR.)"
+    Text = "When played, first gain [StateArg1] Temp. STR, then resolve the card's effects. (Its DMG will benefit from this STR.)"
   },
   State_3564_Name = {
     Text = "<Rune_15_High:Adv. Burst>"
   },
   State_3565_Desc = {
-    Text = "When the Sculptors apply Shield, [StateArg1] Tentacle DMG is increased."
+    Text = "When the Sculptor generates Shield, Tentacle DMG +[StateArg1]."
   },
   State_3565_Name = {
     Text = "Realm of Oblivion"
   },
   State_3565_WeaponDesc = {
-    Text = "When the Sculptor applies a shield, [StateArg1] Tentacle DMG is increased."
+    Text = "When the Sculptor generates Shield, Tentacle DMG +[StateArg1]."
   },
   State_3566_Desc = {
     Text = "At turn start, gain 3 Temporary STR. [Exalt] doubles this Temporary STR, up to 2 stacks."
@@ -12043,16 +12387,16 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "State@Prototype Laser Cannon Critical Hit"
   },
   State_35684_Desc = {
-    Text = "After team releases Exalt, we lose STR for the current turn. Once per turn."
+    Text = "After the Keeper's team releases Exalt, this unit temporarily loses STR. Once per turn."
   },
   State_35684_Name = {
-    Text = "Fear Aliemus"
+    Text = "Fear of Exalts"
   },
   State_35685_Desc = {
     Text = "Upon the arrival of Genesis, reduce enemies' Temporary STR."
   },
   State_35685_Name = {
-    Text = "Fear Aliemus"
+    Text = "Fear of Exalts"
   },
   State_3568_Desc = {
     Text = "When Ramona deals DMG, she gains [StateArg1] Arithmetica."
@@ -12061,20 +12405,13 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "First Doctrine"
   },
   State_3568_WeaponDesc = {
-    Text = "When Ramona deals DMG, she obtains [StateArg1] Arithmetica."
+    Text = "When Ramona deals DMG, she gains [StateArg1] Arithmetica."
   },
-  State_3570_Name = {
+  State_3570_Desc = {
     Text = "Draw +2 cards at the start of next turn"
   },
   State_3571_Name = {
     Text = "Temporary Immunity to Weakness"
-  },
-  State_3572_Desc = {
-    Text = "The DMG of summoned monsters is doubled."
-  },
-  State_3572_Name = {Text = "Commander"},
-  State_3572_WeaponDesc = {
-    Text = "The DMG of summoned monsters is doubled."
   },
   State_3573_Desc = {
     Text = "The first instance of DMG received each turn is multiplied by five."
@@ -12086,16 +12423,16 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   State_3574_Desc = {
     Text = "When playing consecutive cards of the same Awakener, that Awakener gains 10 Aliemus."
   },
-  State_35768_Name = {
+  State_35768_Desc = {
     Text = "Gain 300 Keyflare"
   },
-  State_35769_Name = {
+  State_35769_Desc = {
     Text = "Obtain 1 Arithmetica"
   },
-  State_35770_Name = {
+  State_35770_Desc = {
     Text = "Dispel self <IntoxicationIconKeywords:Poison>, Sealed, <SlowIconKeywords:Stagnation> states"
   },
-  State_35771_Name = {
+  State_35771_Desc = {
     Text = "Gain Shield equal to [DescArg1]% (<Block:[DescArg2]>) of Max HP"
   },
   State_35772_Name = {
@@ -12132,7 +12469,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "Delusion's Heir"
   },
   State_35819_Desc = {
-    Text = "At turn end, Murphy gains 5 Aliemus. Upon releasing Posse, remove 2% of Max HP with <SacrificeKeyWord:Sacrifice>."
+    Text = "At turn end, Murphy gains 5 Aliemus. Upon unleashing Posse, remove 2% of Max HP with <SacrificeKeyWord:Sacrifice>."
   },
   State_35819_Name = {
     Text = "Black Tea and Cake"
@@ -12144,7 +12481,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "State@Madam in Red Carousel of Ambition Count"
   },
   State_3582_Desc = {
-    Text = "Even outside of Ultra Rounds, you can trigger a Leap effect once per turn. Upon triggering, draw a card corresponding to the Awakener."
+    Text = "Even outside of Ultra Rounds, you can trigger a Leap effect once per turn. When triggered, draw a card corresponding to the Awakener."
   },
   State_3582_Name = {
     Text = "Mutated Spatial Deflector"
@@ -12159,7 +12496,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "State@Prototype Dagger Realm"
   },
   State_35858_Desc = {
-    Text = "At turn end, Murphy gains 5 Aliemus. After releasing Posse, deal Tentacle DMG equal to 3% of Murphy's attack."
+    Text = "At turn end, Murphy gains 5 Aliemus. After unleashing Posse, deal Tentacle DMG equal to 3% of Murphy's attack."
   },
   State_35858_Name = {
     Text = "Black Tea and Cake"
@@ -12171,7 +12508,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "Brand of the Wick"
   },
   State_3585_WeaponDesc = {
-    Text = "When HP drops below 50%([StateArg1]), \"Lantern Pastor\" will pray for \"The Divine's Descent,\" and go berserk after absorbing all followers."
+    Text = "When HP drops below 50%([StateArg1]), the \"Lantern Pastor\" will pray for \"The Divine's Descent,\" going berserk after absorbing all followers."
   },
   State_3588_Name = {
     Text = "Creation Arcana Relic Arithmetica"
@@ -12183,13 +12520,13 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "<ParcloseColour:Barrier>"
   },
   State_3591_Desc = {
-    Text = "Team Unique: The wielder's <RetaliateIconKeywords:Counter> +<WeaponEffect_Num:[StateArg1]%>. \"Defense\" grants Temporary Counter equal to <WeaponEffect_Num:[StateArg2]%> of the wielder's DEF. In Boss Battles, this becomes 3 times the Temporary Counter. After Death Resistance triggers, trigger [StateArg3]% <RetaliateIconKeywords:Counter> against all enemies."
+    Text = "Team Unique: The wielder's <RetaliateIconKeywords:Counter> Generation +<WeaponEffect_Num:[StateArg1]%>. \"Defense\" grants Temporary Counter equal to <WeaponEffect_Num:[StateArg2]%> of the wielder's DEF. In Boss Battles, this becomes 3 times the Temporary Counter. After Death Resistance triggers, trigger [StateArg3]% <RetaliateIconKeywords:Counter> against all enemies."
   },
   State_3591_Name = {
     Text = "Cloaked in the Night"
   },
   State_3591_WeaponDesc = {
-    Text = "Wielder's <RetaliateIconKeywords:Counter> +<WeaponEffect_Num:[StateArg1]%>. After playing the wielder's \"Defense\", gain <WeaponEffect_Num:[Counterattack:DescArg1]> stacks of Temporary Counter. In Boss Battles, this becomes 3 times the Temporary Counter. After Death Resistance triggers, trigger [StateArg3]% <RetaliateIconKeywords:Counter> against all enemies."
+    Text = "The wielder's <RetaliateIconKeywords:Counter> Generation +<WeaponEffect_Num:[StateArg1]%>. After playing \"Defense\", gain <WeaponEffect_Num:[Counterattack:DescArg1]> stacks of Temporary Counter. In Boss Battles, this becomes 3 times the Temporary Counter. After Death Resistance triggers, trigger [StateArg3]% <RetaliateIconKeywords:Counter> against all enemies."
   },
   State_3592_Desc = {
     Text = "Increases Tentacle DMG."
@@ -12201,13 +12538,10 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "Increase the amount of DMG dealt by Tentacles."
   },
   State_3593_Desc = {
-    Text = "Team Unique: The wielder's <IntoxicationIconKeywords:Poison> inflicted +<WeaponEffect_Num:[StateArg1]%>. \"Strike\" deals DMG equal to <WeaponEffect_Num:[StateArg2]%> of the attacker's ATK as <IntoxicationIconKeywords:Poison>. This effect can trigger a maximum of 3 times per turn."
+    Text = "Team Unique: The wielder's <IntoxicationIconKeywords:Poison> Infliction +<WeaponEffect_Num:[StateArg1]%>. \"Strike\" inflicts <IntoxicationIconKeywords:Poison> equal to <WeaponEffect_Num:[StateArg2]%> of the wielder's ATK on the target enemy. This effect can trigger a maximum of 3 times per turn."
   },
   State_3593_WeaponDesc = {
-    Text = "Wielder's <IntoxicationIconKeywords:Poison> inflicted +<WeaponEffect_Num:[StateArg1]%>. \"Strike\" inflicts <WeaponEffect_Num:[Poison:DescArg1]> stacks of <IntoxicationIconKeywords:Poison> on the target enemy. This effect can trigger a maximum of 3 times per turn."
-  },
-  State_3596_Name = {
-    Text = "Residual Silver"
+    Text = "The wielder's <IntoxicationIconKeywords:Poison> Infliction +<WeaponEffect_Num:[StateArg1]%>. \"Strike\" inflicts <WeaponEffect_Num:[Poison:DescArg1]> stacks of <IntoxicationIconKeywords:Poison> on the target enemy. This effect can trigger a maximum of 3 times per turn."
   },
   State_35970_Desc = {
     Text = "After death, inflict 1 turn of <VulnerabilityIconKeywords:Vulnerable> on team."
@@ -12219,12 +12553,6 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "Gains Shield equal to 50% of Max HP upon appearance."
   },
   State_35971_Name = {Text = "Eggshell"},
-  State_3597_Name = {
-    Text = "Residual Silver"
-  },
-  State_3598_Name = {
-    Text = "Residual Silver"
-  },
   State_3599_Desc = {
     Text = "When you play a card with an actual Arithmetica Cost of 4 or more, reduce the Arithmetica Cost of other cards in your hand by 1"
   },
@@ -12233,9 +12561,6 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   },
   State_36006_Name = {
     Text = "Incarnation"
-  },
-  State_3600_Name = {
-    Text = "Residual Silver"
   },
   State_36013_Desc = {
     Text = "This status also counts as <SacrificeKeyWord:Sacrifice>, gaining [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of the <SacrificeKeyWord:Sacrifice> state at the start of next turn."
@@ -12268,8 +12593,8 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   State_36024_Name = {
     Text = "Incarnation"
   },
-  State_3603_Name = {
-    Text = "In Boss Battles, can be used twice and returns to hand after the first use"
+  State_3603_Desc = {
+    Text = "In Boss Battles: Can be used twice. Returns to hand after the first use"
   },
   State_3604_Desc = {
     Text = "When the team is composed of Awakeners of different classes, the team's HP and all Awakeners' Attack and Defense +200%"
@@ -12278,7 +12603,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "State@MixedBonus"
   },
   State_3604_WeaponDesc = {
-    Text = "When the team consists of Awakeners of different professions, the team's HP and all Awakeners' Attack and Defense increase by 200%"
+    Text = "When the team is composed of Awakeners of different classes, the team's HP and all Awakeners' Attack and Defense +200%"
   },
   State_3607_Desc = {
     Text = "Grants the Awakener permanent combat boosts. Repeated Rouse uses don't stack."
@@ -12289,7 +12614,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   State_3607_WeaponDesc = {
     Text = "After playing Rouse, the Awakener gains a special ability enhancement in this battle. However, playing Rouse multiple times does not stack the effect."
   },
-  State_3608_Name = {
+  State_3608_Desc = {
     Text = "All allies gain [StateArg1] Aliemus"
   },
   State_36092_Desc = {
@@ -12310,8 +12635,8 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   State_36094_Name = {
     Text = "Host of the Spirit Sense"
   },
-  State_3609_Name = {
-    Text = "In the Boss Battle, can be used twice and returns to hand after first use, with Arithmetica Cost reduced by 1 for the rest of the turn"
+  State_3609_Desc = {
+    Text = "In Boss Battles: Can be used twice. Returns to hand after the first use, with Arithmetica Cost -1 for the rest of the turn"
   },
   State_36111_Desc = {
     Text = "Upon death, add 1 \"Coral Hyperplasia\" to your hand."
@@ -12343,8 +12668,8 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   State_3612_WeaponDesc = {
     Text = "State@Prologue Monster Passive 13"
   },
-  State_36136_Name = {
-    Text = "While in hand, take [StateArg1] <FixedDamage:Pure DMG> for each other card played."
+  State_36136_Desc = {
+    Text = "While in hand, take [StateArg1] <FixedDamage:Pure DMG> for each other card played"
   },
   State_3613_Desc = {
     Text = "State@Prologue Monster Passive 10"
@@ -12365,7 +12690,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "State@Prologue Monster Passive 11"
   },
   State_36152_Desc = {
-    Text = "At turn end, take 1 DMG for each stack of <SacrificeKeyWord:Sacrifice>, then remove 50% of <SacrificeKeyWord:Sacrifice> stacks. <SacrificeKeyWord:Sacrifice> persists between battles."
+    Text = "At turn end, take 1 DMG for each stack of Sacrifice, then remove 50% of <SacrificeKeyWord:Sacrifice> stacks. Sacrifice persists between battles."
   },
   State_36152_Name = {
     Text = "<SacrificeKeyWord:Sacrifice>"
@@ -12388,10 +12713,10 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   State_3616_WeaponDesc = {
     Text = "State@Prologue Monster Passive 14"
   },
-  State_36173_Name = {
+  State_36173_Desc = {
     Text = "Can use [DescArg1] times in Boss Battles"
   },
-  State_36174_Name = {
+  State_36174_Desc = {
     Text = "([Layer] <plural value=\"[Layer]\" singular=\"time\" plural=\"times\"> remaining)"
   },
   State_3617_Desc = {
@@ -12403,15 +12728,8 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   State_3617_WeaponDesc = {
     Text = "State@Prologue Monster Passive 15"
   },
-  State_36182_Name = {
+  State_36182_Desc = {
     Text = "Gain Shield equal to [DescArg1]% (<Block:[DescArg2]>) of Max HP and restore the same amount of HP; the Shield increases with lost HP"
-  },
-  State_3618_Desc = {
-    Text = "Gain Shield when taking actual DMG."
-  },
-  State_3618_Name = {Text = "Buffer"},
-  State_3618_WeaponDesc = {
-    Text = "Gain Shield when taking actual DMG."
   },
   State_36196_Desc = {
     Text = "Lotan's \"Strike\" DMG increased by 30%."
@@ -12447,7 +12765,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "Hunting Mark"
   },
   State_36242_Desc = {
-    Text = "At the start of the battle, gain [StateArg1] Shield. After losing HP, \"Divine Fetus\" will wake up from its deep sleep and begin to cry."
+    Text = "At battle start, gain [StateArg1] Shield. After losing HP, \"Divine Fetus\" will wake up from its deep sleep and begin to cry."
   },
   State_36242_Name = {
     Text = "Deep Slumber"
@@ -12468,20 +12786,20 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   State_3628_Name = {
     Text = "State@Defense Break After Play"
   },
-  State_3629_Name = {
+  State_3629_Desc = {
     Text = "Draw 2 cards"
   },
-  State_3630_Name = {
+  State_3630_Desc = {
     Text = "Inflict 2 stacks of <VulnerabilityIconKeywords:Vulnerable> on all enemies"
   },
   State_36315_Desc = {
     Text = "Gain [Layer] STR at turn end."
   },
   State_36315_Name = {Text = "Blessed"},
-  State_3631_Name = {
+  State_3631_Desc = {
     Text = "Obtain 2 Arithmetica"
   },
-  State_3632_Name = {
+  State_3632_Desc = {
     Text = "Gain <Energy:[DescArg1]> Aliemus"
   },
   State_36332_Desc = {
@@ -12496,8 +12814,8 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   State_36334_Name = {
     Text = "The Call of Lemuria"
   },
-  State_3633_Name = {
-    Text = "Inflict <WeaknessIconKeywords:Weakness> on all enemies for 2 stacks"
+  State_3633_Desc = {
+    Text = "Inflict 2 stacks of <WeaknessIconKeywords:Weakness> on all enemies"
   },
   State_36346_Desc = {
     Text = "When HP drops to 0, it will be set to 1 point, no longer taking Damage, prepare to release \"Seed of Birth\"."
@@ -12505,10 +12823,10 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   State_36346_Name = {
     Text = "Birthing Spore"
   },
-  State_3634_Name = {
+  State_3634_Desc = {
     Text = "Add 2 <DerivativeCardKeywords_4:\"Insight\"> to your Draw Pile"
   },
-  State_3635_Name = {
+  State_3635_Desc = {
     Text = "Other Awakeners gain <Energy:[DescArg1]> Aliemus"
   },
   State_36360_Desc = {
@@ -12551,7 +12869,7 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
     Text = "The Third Philosophy"
   },
   State_3639_WeaponDesc = {
-    Text = "When Ramona deals DMG, she obtains [StateArg1] Arithmetica."
+    Text = "When Ramona deals DMG, she gains [StateArg1] Arithmetica."
   },
   State_3641_Desc = {
     Text = "Select a card at the \"Unfinished Wax Sculpture\" node to reduce its Arithmetica Cost by 1"
@@ -12579,16 +12897,16 @@ After the wielder Exalts, gain <WeaponEffect_Num:[DescArg1]> <TentacleInjurieIco
   },
   State_3648_Desc = {
     Text = [[
-HP recovered by the wielder +<WeaponEffect_Num:[StateArg2]%>.
-At the start of each turn, gain Temporary <PowerIconKeywords:STR> and Shield equal to <WeaponEffect_Num:[StateArg1]%> of the total amount of HP you lost last turn.]]
+Team Unique: The wielder's HP Recovery +<WeaponEffect_Num:[StateArg2]%>.
+At the start of each turn, gain Temporary <PowerIconKeywords:STR> and Shield equal to <WeaponEffect_Num:[StateArg1]%> of the total amount of HP lost last turn.]]
   },
   State_3648_WeaponDesc = {
     Text = [[
-HP recovered by the wielder +<WeaponEffect_Num:[StateArg2]%>.
-Whenever you lose HP, gain Delayed Shield and Delayed Temp. <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg1]%> of that lost HP.]]
+The wielder's HP Recovery +<WeaponEffect_Num:[StateArg2]%>.
+At the start of each turn, gain Temporary <PowerIconKeywords:STR> and Shield equal to <WeaponEffect_Num:[StateArg1]%> of the total amount of HP lost last turn.]]
   },
   State_3649_Desc = {
-    Text = "For each [Ultra] class Awakener in the team, the entire team's Max HP (not finished), Defense, and Attack +50%"
+    Text = "For each [Ultra] class Awakener in the team, the entire team's Max HP (Not completed), Defense, and Attack +50%"
   },
   State_3649_Name = {
     Text = "Ultra Bonus"
@@ -12597,13 +12915,13 @@ Whenever you lose HP, gain Delayed Shield and Delayed Temp. <PowerIconKeywords:S
     Text = "For each [Ultra] class Awakener in the team, the entire team's Max HP (Not completed), Defense, and Attack +50%"
   },
   State_3651_Desc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_3651_Name = {
-    Text = "Change Arithmetica Cost before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_3651_WeaponDesc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_3652_Desc = {
     Text = "At turn start, if more than [StateArg1] <plural value=\"[StateArg1]\" singular=\"card\" plural=\"cards\">. were played last turn, draw [StateArg2] <plural value=\"[StateArg2]\" singular=\"card\" plural=\"cards\">."
@@ -12705,10 +13023,10 @@ Whenever you lose HP, gain Delayed Shield and Delayed Temp. <PowerIconKeywords:S
     Text = "Gain 3 Aliemus at the end of the wielder's turn. Gain an additional 2 Aliemus if the wielder's Aliemus Regen is greater than 10."
   },
   State_3667_Desc = {
-    Text = "Team Unique: The wielder's <RetaliateIconKeywords:Counter> Generation +<WeaponEffect_Num:[StateArg4]%>. After playing a card, gain <WeaponEffect_Num:Counter> equal to <RetaliateIconKeywords:[StateArg1]%> of the wielder's DEF, up to 2 times per turn. If the card played enters Ultra Space, the wielder also gains <WeaponEffect_Num:[StateArg2]> Aliemus. After releasing Exalt, all enemies lose <WeaponEffect_Num:[StateArg3]%> Temporary STR equal to the wielder's DEF."
+    Text = "Team Unique: The wielder's <RetaliateIconKeywords:Counter> Generation +<WeaponEffect_Num:[StateArg4]%>. After the wielder plays a card, gain <RetaliateIconKeywords:Counter> equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's DEF, up to 2 times per turn. If the card played enters Ultra Space, the wielder also gains <WeaponEffect_Num:[StateArg2]> Aliemus. After releasing Exalt, all enemies lose Temporary STR equal to <WeaponEffect_Num:[StateArg3]%> of the wielder's DEF."
   },
   State_3667_WeaponDesc = {
-    Text = "Increases <RetaliateIconKeywords:Counter> inflicted by the wielder by <WeaponEffect_Num:[StateArg4]%>. After the wielder plays a card, they gain <WeaponEffect_Num:[Counterattack:DescArg1]> <RetaliateIconKeywords:Counter>, up to 2 times per turn. If the card played enters Ultra Space, they also gain <WeaponEffect_Num:[StateArg2]> Aliemus. After Exalt, all enemies temporarily lose <WeaponEffect_Num:[Power:DescArg2]> STR."
+    Text = "The wielder's <RetaliateIconKeywords:Counter> Generation +<WeaponEffect_Num:[StateArg4]%>. After the wielder plays a card, they gain <WeaponEffect_Num:[Counterattack:DescArg1]> <RetaliateIconKeywords:Counter>, up to 2 times per turn. If the card played enters Ultra Space, they also gain <WeaponEffect_Num:[StateArg2]> Aliemus. After Exalt, all enemies temporarily lose <WeaponEffect_Num:[Power:DescArg2]> STR."
   },
   State_3668_Desc = {
     Text = "State@Mutated Garden Guardian Mark"
@@ -12737,15 +13055,8 @@ Whenever you lose HP, gain Delayed Shield and Delayed Temp. <PowerIconKeywords:S
   State_3673_Name = {
     Text = "Relic Black Star Ember"
   },
-  State_3674_Desc = {
-    Text = "At turn end, reduce all Awakeners' Aliemus by 10"
-  },
-  State_3674_Name = {Text = "Oblivion"},
-  State_3674_WeaponDesc = {
-    Text = "At turn end, reduce all Awakeners' Aliemus by 10."
-  },
-  State_3675_Name = {
-    Text = "Draw Discarded Card Count +1× cards"
+  State_3675_Desc = {
+    Text = "Draw Discarded Card Count +1 cards"
   },
   State_3676_Desc = {
     Text = "Take [Layer]% less DMG during the opponent's turn."
@@ -12755,7 +13066,7 @@ Whenever you lose HP, gain Delayed Shield and Delayed Temp. <PowerIconKeywords:S
     Text = "Monsters gain [Layer]% DMG reduction during team's turn"
   },
   State_3677_Desc = {
-    Text = "Increase DEF by [Layer]%"
+    Text = "Increase DEF by [Layer]%."
   },
   State_3677_Name = {
     Text = "Temporary Defense Percentage Increase"
@@ -12764,7 +13075,7 @@ Whenever you lose HP, gain Delayed Shield and Delayed Temp. <PowerIconKeywords:S
     Text = "Increase DEF by [Layer]%."
   },
   State_36781_Desc = {
-    Text = "When STR is reduced, only 50% of the STR stacks are reduced."
+    Text = "STR Reduction taken is lessened by 50%."
   },
   State_36781_Name = {
     Text = "Will to Embody Craving"
@@ -12793,23 +13104,14 @@ Whenever you lose HP, gain Delayed Shield and Delayed Temp. <PowerIconKeywords:S
   State_3681_WeaponDesc = {
     Text = "At the start of next turn, gain Shield equal to the HP lost in the previous turn."
   },
-  State_3682_Desc = {
-    Text = "For every 10% HP lost, all Awakeners gain 10 Aliemus, and Tentacle DMG increases upon death."
-  },
-  State_3682_Name = {
-    Text = "Buried Silver"
-  },
-  State_3682_WeaponDesc = {
-    Text = "For every 10% HP lost, all Awakeners gain 10 Aliemus, and Tentacle DMG increases upon death."
-  },
   State_3683_Desc = {
     Text = [[
-HP recovered by the wielder's Command Cards +<WeaponEffect_Num:[StateArg2]%>.
+Team Unique: The wielder's Command Card HP Recovery +<WeaponEffect_Num:[StateArg2]%>.
 After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1]> Aliemus. If Awakeners were <VulnerabilityIconKeywords:Vulnerable> before the Exalt was released, Aliemus granted this way is doubled.]]
   },
   State_3683_WeaponDesc = {
     Text = [[
-HP recovered by the wielder's Command Cards +<WeaponEffect_Num:[StateArg2]%>.
+The wielder's Command Card HP Recovery +<WeaponEffect_Num:[StateArg2]%>.
 After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1]> Aliemus. If Awakeners were <VulnerabilityIconKeywords:Vulnerable> before the Exalt was released, Aliemus granted this way is doubled.]]
   },
   State_3684_Desc = {
@@ -12820,13 +13122,6 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
   },
   State_3684_WeaponDesc = {
     Text = "Loses 1 stack for every 1 DMG taken. Switches to Defense mode when stacks reach 0."
-  },
-  State_3685_Desc = {
-    Text = "When drawn, lose 1 Arithmetica and draw 1 card."
-  },
-  State_3685_Name = {Text = "Confusion"},
-  State_3685_WeaponDesc = {
-    Text = "When drawn, lose 1 Arithmetica and draw 1 card."
   },
   State_3686_Desc = {
     Text = "When drawn, lose 1 Arithmetica and draw 1 card."
@@ -12850,13 +13145,13 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Relic Arcana Archive"
   },
   State_3688_WeaponDesc = {
-    Text = "When you play 2 cards with a higher Arithmetica Cost than the previous one, obtain 2 Arithmetica."
+    Text = "When you play 2 cards with higher Arithmetica Cost than the previous one, gain 2 Arithmetica."
   },
   State_3689_Desc = {
     Text = "At turn start, increase Realm Mastery by 30. When not in a debuff, Realm Mastery +100."
   },
   State_3692_Desc = {
-    Text = "Mysterious cards with a thousand forms. Choose the one you need the most!"
+    Text = "Mysterious cards with a thousand forms. Choose the one you need most!"
   },
   State_3692_Name = {
     Text = "<CardKeyWord:Thousand Mirage>"
@@ -12880,22 +13175,19 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Draw 1 card at turn start. Draw 1 additional card if you play 2 cards with the same Arithmetica Cost consecutively."
   },
   State_3698_Desc = {
-    Text = "When played, add [StateArg1] copy of it to a Temporary <DimensionalSpaceIconKeywords:Ultra Space> slot."
+    Text = "When played, add [StateArg1] <plural value=\"[StateArg1]\" singular=\"copy\" plural=\"copies\"> of it to Temporary <DimensionalSpaceIconKeywords:Ultra Space> slots."
   },
   State_3698_Name = {
     Text = "<Rune_13:Warp>"
   },
-  State_3699_Name = {
-    Text = "Residual Silver"
-  },
   State_3700_Desc = {
-    Text = "Increase Attack by [Layer]%"
+    Text = "ATK +[Layer]%."
   },
   State_3700_Name = {
     Text = "Temporary Attack Increase Percentage"
   },
   State_3700_WeaponDesc = {
-    Text = "Increase ATK by [Layer]%."
+    Text = "ATK +[Layer]%."
   },
   State_3702_Desc = {
     Text = "State@Generic Modify Max HP"
@@ -12916,13 +13208,13 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Aequor Enlighten 3"
   },
   State_3707_Desc = {
-    Text = "At the start of battle, [StateArg1] copy of this card was shuffled into the Draw Pile. (This Orison affixed <RetainIconKeywords:Retain> to the cards.)"
+    Text = "At battle start, [StateArg1] <plural value=\"[StateArg1]\" singular=\"copy\" plural=\"copies\"> of this card were shuffled into the Draw Pile. (This Orison affixed Retain to the cards.)"
   },
   State_3707_Name = {
     Text = "<Rune_8:Mirror>"
   },
   State_3708_Desc = {
-    Text = "At the end of even turns, gain 1 Arithmetica for each remaining card at the start of next turn."
+    Text = "At the end of even turns, gain 1 Arithmetica for each remaining card in hand at the start of next turn."
   },
   State_3708_Name = {
     Text = "Relic Forgotten Prelude 2"
@@ -12939,19 +13231,12 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
   State_3709_WeaponDesc = {
     Text = "At the end of odd-numbered turns, each remaining Arithmetica allows you to draw 1 additional card at the start of next turn."
   },
-  State_3711_Desc = {
-    Text = "Each action inflicts [Layer] Bleeding"
-  },
-  State_3711_Name = {Text = "Bloodstain"},
-  State_3711_WeaponDesc = {
-    Text = "Each action inflicts [Layer] Bleed; healing reduces Bleed stacks by half."
-  },
   State_3712_Desc = {
     Text = "After playing the card, it is exhausted. Command Cards provide 3× DMG and defense for 1 turn."
   },
   State_3712_Name = {Text = "Dissolve"},
   State_3714_Desc = {
-    Text = "When played, gain <Block:[StateArg1]> Shield."
+    Text = "When played, gain [StateArg1] Shield."
   },
   State_3714_Name = {
     Text = "<Rune_6:Bastion>"
@@ -12976,20 +13261,11 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Increase DEF by [Layer]."
   },
   State_3721_Desc = {
-    Text = "After playing, this card is removed from deck instead of entering the Discard Pile."
+    Text = "After playing, this card is removed from deck instead of discarded."
   },
   State_3721_Name = {Text = "Exhaust"},
   State_3721_WeaponDesc = {
-    Text = "After being played, the card will not go into the Discard Pile and cannot be used again in this battle."
-  },
-  State_3722_Desc = {
-    Text = "Temporarily increase Tentacle DMG by [StateArg1] when dealing Damage, stacking up to 5 times. Generate a Tentacle when fully stacked."
-  },
-  State_3722_Name = {
-    Text = "Relic Hierophant's Staff"
-  },
-  State_3722_WeaponDesc = {
-    Text = "Temporarily increase Tentacle DMG by [StateArg1] when dealing DMG, stacking up to 5 times. Generate 1 Tentacle when fully stacked."
+    Text = "When played, the card will not enter the Discard Pile and cannot be played again in this battle."
   },
   State_3723_Name = {
     Text = "Relic of the Black Mirror"
@@ -13001,13 +13277,13 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Twisted Carrion Revel"
   },
   State_3728_Desc = {
-    Text = "At the start of the battle, gain a [Strike] card."
+    Text = "At battle start, obtain a [Strike]."
   },
   State_3728_Name = {
     Text = "Whale Leap Enlighten 1"
   },
   State_3728_WeaponDesc = {
-    Text = "At the start of the battle, obtain a [Strike]."
+    Text = "At battle start, obtain a [Strike]."
   },
   State_3730_Desc = {
     Text = "State@Monster Sweet Demon Honey-Colored Tragedy"
@@ -13022,7 +13298,7 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Every time you purchase at the D-Mark Store, draw 1 extra card and gain 1 Arithmetica each turn during the next battle."
   },
   State_3732_Desc = {
-    Text = "Every 3 turns, gain 3 Temporary Tentacles, ignoring the Tentacle Limit."
+    Text = "Every 3 turns, obtain 3 temporary Tentacles. These Tentacles ignore the Tentacle Limit."
   },
   State_3732_Name = {
     Text = "Relic Nameless Appendage"
@@ -13033,8 +13309,8 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
   State_3733_Desc = {
     Text = "At the end of odd turns, remaining Arithmetica is converted into extra draws for the next turn; at the end of even turns, remaining cards are converted into extra Arithmetica for the next turn."
   },
-  State_3735_Name = {
-    Text = "\"Poison\" stacks on team halved"
+  State_3735_Desc = {
+    Text = "Poison stacks on your team -50%"
   },
   State_3738_Desc = {
     Text = "At turn end, Embryo Fusion +15%. If there is an \"Embryo\" in your hand, restore [Arg1] HP."
@@ -13046,7 +13322,7 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Accessory Organic Form Effect"
   },
   State_3739_WeaponDesc = {
-    Text = "After the wielder uses Exalt, their Shield and Healing Amp. are doubled this turn."
+    Text = "After the wielder releases Exalt, their Shield and Healing Amp. are doubled this turn."
   },
   State_3740_Name = {
     Text = "State@Sweet Demon Critical Hit Count"
@@ -13055,7 +13331,7 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "At the start of turn 3, add 1 card \"Echoes of the Past—Discard all cards, reset current HP and Shield to the state at the end of the previous turn. Retain, Exhaust.\" to your hand."
   },
   State_3742_Desc = {
-    Text = "When played, inflict [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of <VulnerabilityIconKeywords:Vulnerable> on all enemies."
+    Text = "When played, inflict [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of Vulnerable on all enemies."
   },
   State_3742_Name = {
     Text = "<Rune_1:Vulnerable>"
@@ -13069,19 +13345,19 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
   State_3744_Name = {
     Text = "Relic Memphis Ritual Mirror Count"
   },
-  State_3747_Name = {
+  State_3747_Desc = {
     Text = "Choose 1 card from the Draw Pile and add it to your hand"
   },
-  State_3748_Name = {
-    Text = "Increase Crit. Rate by [DescArg1]% and crit. dmg by [DescArg2]%"
+  State_3748_Desc = {
+    Text = "Increase Crit. Rate by [DescArg1]% and Crit. DMG by [DescArg2]%"
   },
-  State_3750_Name = {
+  State_3750_Desc = {
     Text = "Temporary Crit. Rate +[DescArg1]%. In this battle, the Base DMG of \"Skull Reaver\" and \"Thousand Mirage\" +5%"
   },
-  State_3751_Name = {
-    Text = "Obtain [StateArg1] <PowerIconKeywords:STR>"
+  State_3751_Desc = {
+    Text = "Obtain [Power:StateArg1] <PowerIconKeywords:STR>"
   },
-  State_3752_Name = {
+  State_3752_Desc = {
     Text = "Gain <Posse:[DescArg1]> Keyflare. Gain <Block:[Block:StateArg1]> Shield"
   },
   State_3753_Desc = {
@@ -13097,10 +13373,10 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "When dealing Active DMG, increase Tentacle DMG by [Arg1] for this turn, stacking up to 3 times. Generate 1 Tentacle when fully stacked, which will be removed at turn end."
   },
   State_3755_Desc = {
-    Text = "Team Unique: The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>, and HP Recovery +<WeaponEffect_Num:[StateArg1]%>. At the end of odd turns, the wielder's Crit. Rate + <WeaponEffect_Num:[StateArg2]%>, gaining <WeaponEffect_Num:[StateArg3]> Aliemus; at the end of even turns, the wielder's Crit. DMG +<WeaponEffect_Num:[StateArg2]%>, gaining <WeaponEffect_Num:[StateArg4]> Keyflare. If the current realm is \"Caro,\" the maximum accumulation of the Crimson Furnace +<WeaponEffect_Num:[StateArg5]%>."
+    Text = "Team Unique: The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>, and HP Recovery +<WeaponEffect_Num:[StateArg1]%>. At the end of odd turns, the wielder's Crit. Rate +<WeaponEffect_Num:[StateArg2]%>, gaining <WeaponEffect_Num:[StateArg3]> Aliemus; at the end of even turns, the wielder's Crit. DMG +<WeaponEffect_Num:[StateArg2]%>, gaining <WeaponEffect_Num:[StateArg4]> Keyflare. If the current realm is \"Caro,\" the Crimson Furnace maximum accumulation +<WeaponEffect_Num:[StateArg5]%>."
   },
   State_3755_WeaponDesc = {
-    Text = "The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>, and HP Recovery +<WeaponEffect_Num:[StateArg1]%>. At the end of odd turns, the wielder's Crit. Rate + <WeaponEffect_Num:[StateArg2]%>, obtaining <WeaponEffect_Num:[StateArg3]> Aliemus; at the end of even turns, the wielder's Crit. DMG +<WeaponEffect_Num:[StateArg2]%>, obtaining <WeaponEffect_Num:[StateArg4]> Keyflare. If the current realm is \"Caro,\" the Crimson Furnace cap +<WeaponEffect_Num:[StateArg5]%>."
+    Text = "The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>, and HP Recovery +<WeaponEffect_Num:[StateArg1]%>. At the end of odd turns, the wielder's Crit. Rate +<WeaponEffect_Num:[StateArg2]%>, gaining <WeaponEffect_Num:[StateArg3]> Aliemus; at the end of even turns, the wielder's Crit. DMG +<WeaponEffect_Num:[StateArg2]%>, gaining <WeaponEffect_Num:[StateArg4]> Keyflare. If the current realm is \"Caro,\" the Crimson Furnace cap +<WeaponEffect_Num:[StateArg5]%>."
   },
   State_3757_Desc = {
     Text = "Each time team plays a card, gain [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of Shield for 1 turn."
@@ -13109,11 +13385,11 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Feather Blizzard"
   },
   State_3757_WeaponDesc = {
-    Text = "Team gains [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of Shield for each card played. Lasts 1 turn."
+    Text = "Each time team plays a card, gain [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of Shield for 1 turn."
   },
   State_3759_Name = {Text = "Mecha 1"},
   State_3760_Desc = {
-    Text = "If you have at least [StateArg1] Black Sigils, [Exalt] consumes [StateArg1] Black Sigils and makes all enemies Vulnerable and Weak for 1 turn."
+    Text = "If you have at least [StateArg1] Black Sigils, [Exalt] consumes [StateArg1] Black Sigils and makes all enemies Vulnerable and Weakness for 1 turn."
   },
   State_3760_Name = {
     Text = "Relic Omen Ritual Bird"
@@ -13128,7 +13404,7 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Lantern Ceremony"
   },
   State_3761_WeaponDesc = {
-    Text = "Whenever team draws 1 Stagger, obtain [Layer] STR."
+    Text = "Whenever team draws 1 Stagger, gain [Layer] STR."
   },
   State_3763_Desc = {
     Text = "For each hit dealt by The Scuttler this turn, Crit. DMG +[StateArg3]%."
@@ -13137,7 +13413,7 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Passage Fold"
   },
   State_3763_WeaponDesc = {
-    Text = "For each hit dealt by the Skulker this turn, Crit. DMG +[StateArg3]%."
+    Text = "For each hit dealt by The Scuttler this turn, Crit. DMG +[StateArg3]%."
   },
   State_3764_Name = {Text = "Mecha 2"},
   State_3766_Name = {
@@ -13154,13 +13430,13 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
   },
   State_3768_Name = {Text = "(Falter)"},
   State_3768_WeaponDesc = {
-    Text = "Active DMG taken will critically hit for sure, and it will be removed at turn end."
+    Text = "Active DMG always crits and is removed at turn end."
   },
   State_3770_Name = {
     Text = "Relic Arcana Relic Count"
   },
   State_3771_Desc = {
-    Text = "At the start of the battle, gain 3 Arithmetica."
+    Text = "At battle start, gain 3 Arithmetica."
   },
   State_3772_Desc = {
     Text = "For each hit, Vengeance Blade gains Temporary STR equal to the current Tentacle DMG."
@@ -13181,20 +13457,20 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Gain 1 \"Toxic Infusion\" that can apply [Arg1] Poison upon releasing Exaslt. At turn end, for every 3 \"Toxic Infusion\" cards in hand, synthesize 1 \"Toxic Outbreak\" that triggers Poison."
   },
   State_3776_Desc = {
-    Text = "Every time you receive Active DMG, gain a stack of \"Alertness\". When \"Alertness\" reaches 3 stacks, retreat."
+    Text = "Upon taking Active DMG, gain a stack of \"Vigilance\". Retreat when \"Vigilance\" reaches 3 stacks."
   },
   State_3776_Name = {Text = "Timid Doll"},
   State_3776_WeaponDesc = {
-    Text = "Every time you take Active DMG, gain a stack of \"Vigilance\". Retreat when \"Vigilance\" reaches 3 stacks."
+    Text = "Upon taking Active DMG, gain a stack of \"Vigilance\". Retreat when \"Vigilance\" reaches 3 stacks."
   },
   State_3777_Desc = {
-    Text = "When played, this card's Awakener gains <Energy:[StateArg1]> Aliemus."
+    Text = "When played, this card's Awakener gains [StateArg1] Aliemus."
   },
   State_3777_Name = {
     Text = "<Rune_5_High:Adv. Berserk>"
   },
   State_3777_WeaponDesc = {
-    Text = "When played, this card's Awakener gains <Energy:[StateArg1]> Aliemus."
+    Text = "When played, this card's Awakener gains [StateArg1] Aliemus."
   },
   State_3778_Desc = {
     Text = "Deal 25% more DMG to enemies with debuffs, and gain 20 Aliemus upon killing them."
@@ -13207,15 +13483,6 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
   },
   State_3779_WeaponDesc = {
     Text = "Reduce the Tentacle limit by 2. At the end of each turn, all Tentacles make an additional attack."
-  },
-  State_3781_Desc = {
-    Text = "At turn start, apply \"Stagnation Curse\" to the top 2 cards of the deck."
-  },
-  State_3781_Name = {
-    Text = "\"Cursed Eye of the Abyss\""
-  },
-  State_3781_WeaponDesc = {
-    Text = "At turn start, apply \"Stagnant Curse\" to the top 2 cards in the deck."
   },
   State_3782_Desc = {
     Text = "Team Unique: At the start of exploration, add one \"Defense\" of the wielder to the deck, increasing the Shield of the wielder's \"Defense\" by <WeaponEffect_Num:[StateArg1]%>."
@@ -13278,7 +13545,7 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "No longer petrified, now takes triple DMG"
   },
   State_3793_Desc = {
-    Text = "Crit. DMG in this stage +[Layer]%."
+    Text = "Crit. DMG +[Layer]% in this stage."
   },
   State_3793_Name = {
     Text = "Permanent Crit. DMG"
@@ -13291,15 +13558,6 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
   },
   State_3794_Name = {
     Text = "State@Prototype Longsword Crit DMG"
-  },
-  State_3796_Desc = {
-    Text = "For every 20% HP lost, all Awakeners gain 10 Aliemus, and Tentacle DMG increases upon death"
-  },
-  State_3796_Name = {
-    Text = "Extracted Silver Grains"
-  },
-  State_3796_WeaponDesc = {
-    Text = "HP decreases by 20%, all Awakeners obtain 10 Aliemus, adds Tentacle DMG upon death"
   },
   State_3797_Desc = {
     Text = "Gain [StateArg1] Temporary STR per DMG taken, removed at turn start."
@@ -13314,7 +13572,7 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Realm Mastery"
   },
   State_3798_Desc = {
-    Text = "Restore HP after dealing actual Damage."
+    Text = "Restore HP after dealing actual DMG."
   },
   State_3798_Name = {
     Text = "Vampire Blade"
@@ -13323,7 +13581,7 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Restore HP after dealing actual DMG."
   },
   State_3799_Desc = {
-    Text = "For each [Caro] class Awakener in the team, the entire team's Max HP (not finished), Defense, and Attack +50%"
+    Text = "For each [Caro] class Awakener in the team, the entire team's Max HP (Not completed), Defense, and Attack +50%"
   },
   State_3799_Name = {Text = "Caro Bonus"},
   State_3799_WeaponDesc = {
@@ -13349,7 +13607,7 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "While in hand, using each card creates a copy with 0 Arithmetica."
   },
   State_3803_Desc = {
-    Text = "At the start of the battle, all cards with a current Arithmetica Cost of 1 gain +[Arg1] Damage, Shield, and Healing for this battle."
+    Text = "At battle start, all cards with a current Arithmetica Cost of 1 gain +[Arg1] Damage, Shield, and Healing for this battle."
   },
   State_3804_Desc = {
     Text = "Mutated Trident Count"
@@ -13364,7 +13622,7 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "Accessory Dream of Medicine"
   },
   State_3807_WeaponDesc = {
-    Text = "At the start of the battle, shuffle an additional set of the wielder's cards into the Draw Pile."
+    Text = "At battle start, shuffle an additional set of the wielder's cards into the Draw Pile."
   },
   State_3808_Desc = {
     Text = "State@Generic Modify Current HP"
@@ -13374,12 +13632,6 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
   },
   State_3808_WeaponDesc = {
     Text = "State@Generic Modify Current HP"
-  },
-  State_3810_Desc = {
-    Text = "After death, the STR of other allies increases."
-  },
-  State_3810_Name = {
-    Text = "Death Whisper"
   },
   State_3811_Desc = {
     Text = "State@Prologue Reset Deck 0_1_4_1"
@@ -13430,7 +13682,11 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
     Text = "At the start of next turn, gain Shield equal to the HP lost in the previous turn."
   },
   State_3824_Desc = {
-    Text = "The Base DMG of the wielder's Exalt +[StateArg1]%.\nAt the start of investigation, the wielder's Scholar alter begins to front. After the wielder Exalts, they switch between Scholar and Jester.\n<Italic:Scholar>—The wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus at the end of each turn.\n<Italic:Jester>—The wielder's Crit. Rate & Crit. DMG +<WeaponEffect_Num:[StateArg3]%> at the end of each turn."
+    Text = [[
+Team Unique: The Base DMG of the wielder's Exalt +[StateArg1]%.
+At the start of investigation, the wielder gains "Scholar Persona". After the wielder Exalts, they switch between Scholar and Jester Personas.
+Scholar: The wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus at the end of each turn.
+Jester: The wielder's Crit. Rate & Crit. DMG +<WeaponEffect_Num:[StateArg3]%> at the end of each turn.]]
   },
   State_3824_WeaponDesc = {
     Text = "The Base DMG of the wielder's Exalt +[StateArg1]%.\nThe wielder began investigation with Scholar fronting. After the wielder Exalts, they switch between Scholar and Jester.\n<Italic:Scholar>—The wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus at the end of each turn.\n<Italic:Jester>—The wielder's Crit. Rate & Crit. DMG +<WeaponEffect_Num:[StateArg3]%> at the end of each turn."
@@ -13449,15 +13705,15 @@ After the wielder Exalts, grant all other Awakeners <WeaponEffect_Num:[StateArg1
   },
   State_3827_Desc = {
     Text = [[
-HP recovered by the wielder +<WeaponEffect_Num:[StateArg1]%>.
-When the wielder Exalts, recover <WeaponEffect_Num:[StateArg2]%> of missing HP at the start of your next turn.]]
+Team Unique: The wielder's HP Recovery +<WeaponEffect_Num:[StateArg1]%>.
+When the wielder Exalts, recover <WeaponEffect_Num:[StateArg2]%> of missing HP at the start of next turn.]]
   },
   State_3827_WeaponDesc = {
     Text = [[
-HP recovered by the wielder +<WeaponEffect_Num:[StateArg1]%>.
-When they release their Exalt, recover <WeaponEffect_Num:[DescArg1]%> of missing HP at the start of your next turn.]]
+The wielder's HP Recovery +<WeaponEffect_Num:[StateArg1]%>.
+When they release their Exalt, recover <WeaponEffect_Num:[DescArg1]%> of missing HP at the start of next turn.]]
   },
-  State_3830_Name = {
+  State_3830_Desc = {
     Text = "Takes effect 1 additional time"
   },
   State_3831_Name = {
@@ -13473,7 +13729,7 @@ When they release their Exalt, recover <WeaponEffect_Num:[DescArg1]%> of missing
     Text = "Crit. DMG +[Layer]% this turn."
   },
   State_3835_Name = {
-    Text = "Temporary Crit. DMG"
+    Text = "Temp. Crit. DMG"
   },
   State_3835_WeaponDesc = {
     Text = "Crit. DMG +[Layer]% this turn."
@@ -13482,14 +13738,14 @@ When they release their Exalt, recover <WeaponEffect_Num:[DescArg1]%> of missing
   State_3836_Name = {Text = "Test 123"},
   State_3837_Desc = {
     Text = [[
-Team Unique: Aliemus generated by the wielder +<WeaponEffect_Num:[StateArg1]%>, and <IntoxicationIconKeywords:Poison> inflicted by the wielder +<WeaponEffect_Num:[StateArg2]%>.
+Team Unique: The wielder's Aliemus Generation +<WeaponEffect_Num:[StateArg1]%>, and Poison Infliction +<WeaponEffect_Num:[StateArg2]%>.
 After the wielder deals Active DMG, all Awakeners gain Temporary Crit. DMG equal to <WeaponEffect_Num:[StateArg3]%> of the wielder's Base Crit. DMG.
 If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle start.]]
   },
   State_3837_WeaponDesc = {
     Text = [[
-Aliemus generated by the wielder +<WeaponEffect_Num:[StateArg1]%>, and <IntoxicationIconKeywords:Poison> inflicted by the wielder +<WeaponEffect_Num:[StateArg2]%>.
-After the wielder deals Active DMG, all Awakeners Temporary Crit. DMG +<WeaponEffect_Num:[DescArg1]%>.
+The wielder's Aliemus Generation +<WeaponEffect_Num:[StateArg1]%>, and Poison Infliction +<WeaponEffect_Num:[StateArg2]%>.
+After the wielder deals Active DMG, all Awakeners Temporary Crit. DMG +<WeaponEffect_Num:[DescArg1]%>, up to 1 time per turn.
 If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle start.]]
   },
   State_3839_Desc = {
@@ -13506,15 +13762,6 @@ If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle 
   State_3842_WeaponDesc = {
     Text = "All DMG dealt -[DescArg1]%."
   },
-  State_3843_Desc = {
-    Text = "Each action applies [Layer] Bleed"
-  },
-  State_3843_Name = {
-    Text = "Severe Injury"
-  },
-  State_3843_WeaponDesc = {
-    Text = "Each action adds [Layer] Bleed; healing can remove the Bleed effect"
-  },
   State_3844_Desc = {
     Text = "All Whale Leap DMG instances +1."
   },
@@ -13528,7 +13775,7 @@ If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle 
     Text = "Card Arithmetica-"
   },
   State_3845_Name = {
-    Text = "Card Arithmetica Decrease"
+    Text = "Card Arithmetica-"
   },
   State_3845_WeaponDesc = {
     Text = "Card Arithmetica-"
@@ -13541,7 +13788,7 @@ If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle 
   },
   State_3848_Name = {Text = "Sealed"},
   State_3850_Desc = {
-    Text = "For every [StateArg1] <plural value=\"[StateArg1]\" singular=\"card\" plural=\"cards\">. played, increase Tentacle DMG by [StateArg2] and make all Tentacles attack once."
+    Text = "Every time you play the [StateArg1]th card, increase Tentacle DMG by [StateArg2] and make all Tentacles attack once."
   },
   State_3850_Name = {
     Text = "Mutated Trident"
@@ -13556,7 +13803,7 @@ If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle 
     Text = "All DMG dealt +10% of the wielder's Max HP"
   },
   State_3852_Desc = {
-    Text = "Increase the number of bite DMG instances by [Layer]."
+    Text = "Increase the number of Bite DMG instances by [Layer]."
   },
   State_3852_Name = {
     Text = "Insistent Bites"
@@ -13620,7 +13867,7 @@ If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle 
     Text = "Ultra Class Counter"
   },
   State_3868_Desc = {
-    Text = "Increase the Shield generated this turn by [Layer]."
+    Text = "Shield Generation +[Layer] this turn."
   },
   State_3868_Name = {
     Text = "Temporary Alert"
@@ -13654,12 +13901,6 @@ If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle 
   },
   State_3874_Name = {
     Text = "State@Chime Card Restoration"
-  },
-  State_3876_Desc = {
-    Text = "Reduces the team's STR every even turn."
-  },
-  State_3876_Name = {
-    Text = "\"Hole of Dying Dream\""
   },
   State_3878_Desc = {
     Text = "For every 2 HP lost, gain [Layer] Shield at the start of next turn."
@@ -13696,7 +13937,7 @@ If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle 
     Text = "Crit. Rate +[Layer]% in this stage."
   },
   State_3884_Desc = {
-    Text = "Generate 1 additional Embryo Fusion each turn. All your devouring effects become Infinite Devouring."
+    Text = "Generate 1 additional Embryo Fusion each turn. All your devouring effects become Infinite Devour."
   },
   State_3884_Name = {
     Text = "Relic Wriggling Cord"
@@ -13713,17 +13954,17 @@ If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle 
   State_3888_WeaponDesc = {
     Text = "All Awakeners' Exalt is unusable."
   },
-  State_3890_Name = {
-    Text = "Draw Number of Discards +[DescArg1] × cards"
+  State_3890_Desc = {
+    Text = "Draw Discarded Card Count +[DescArg1] cards"
   },
   State_3893_Desc = {
-    Text = "Gain [Arg1] Shield when dealing Damage. Gain [Arg2] Temporary STR when healing HP."
+    Text = "Gain [Arg1] Shield when dealing DMG. Gain [Arg2] Temporary STR when healing HP."
   },
   State_3893_Name = {Text = "Our Home"},
   State_3894_Desc = {
-    Text = "Before the discard phase, turn your hand cards into stones"
+    Text = "Before the discard phase, turn your hand into Stone"
   },
-  State_3894_Name = {Text = "Petrify"},
+  State_3894_Name = {Text = "Shocked"},
   State_3894_WeaponDesc = {
     Text = "Before the discard phase, turn your hand into Stone"
   },
@@ -13745,9 +13986,6 @@ If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle 
   State_3900_Name = {
     Text = "The card is sealed and cannot be played. Discard it to unseal"
   },
-  State_3901_Name = {
-    Text = "Relic Hierophant's Staff Count"
-  },
   State_3902_Desc = {
     Text = "This turn, Active DMG dealt -[Layer]."
   },
@@ -13768,12 +14006,6 @@ If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle 
   State_3905_WeaponDesc = {
     Text = "Each time Active DMG is taken, deal [Layer] <FixedDamage:Pure DMG> to the Attacker."
   },
-  State_3906_Name = {
-    Text = "Residual Silver"
-  },
-  State_3907_Name = {
-    Text = "Residual Silver"
-  },
   State_3908_Desc = {
     Text = "When Brain in a Vat applies healing, draw [Arg2] <plural value=\"[Arg2]\" singular=\"card\" plural=\"cards\">."
   },
@@ -13783,36 +14015,14 @@ If the Realm includes Aequor, Tentacle Limit +1, and spawn 1 Tentacle at battle 
   State_3908_WeaponDesc = {
     Text = "When Brain in a Vat applies healing, draw [Arg2] <plural value=\"[Arg2]\" singular=\"card\" plural=\"cards\">."
   },
-  State_3909_Name = {
-    Text = "Residual Silver"
-  },
-  State_3910_Name = {
-    Text = "Residual Silver"
-  },
-  State_3911_Name = {
-    Text = "Residual Silver"
-  },
-  State_3912_Name = {
-    Text = "Residual Silver"
-  },
   State_3913_Desc = {
-    Text = [[
-Shield gained from the wielder +<WeaponEffect_Num:[StateArg1]%>.
-At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to <WeaponEffect_Num:[StateArg3]%> of Max HP.]]
+    Text = "Team Unique: The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>. At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to <WeaponEffect_Num:[StateArg3]%> of Max HP."
   },
   State_3913_WeaponDesc = {
-    Text = [[
-Shield gained from the wielder +<WeaponEffect_Num:[StateArg1]%>.
-At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to <WeaponEffect_Num:[StateArg3]%> of Max HP.]]
+    Text = "The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>. At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to <WeaponEffect_Num:[StateArg3]%> of Max HP."
   },
   State_3914_Desc = {
     Text = "After releasing the 2nd Exalt each turn, all Awakeners gain 10 Aliemus. After releasing the 3rd Exalt each turn, reset all Awakeners' Aliemus cooldown and grant an additional 10 Aliemus."
-  },
-  State_3915_Name = {
-    Text = "Residual Silver"
-  },
-  State_3916_Name = {
-    Text = "Residual Silver"
   },
   State_3917_Desc = {
     Text = "Gain Temporary STR next turn"
@@ -13823,7 +14033,7 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
   },
   State_3918_Name = {Text = "Arrogance"},
   State_3918_WeaponDesc = {
-    Text = "Obtain the State of doubling the first DMG taken at the Start of each Turn"
+    Text = "At turn start, gain a state where the first DMG received is doubled"
   },
   State_3921_Desc = {
     Text = "In this turn, cards will not enter the Discard Pile, but instead remains in hand."
@@ -13858,7 +14068,7 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
   },
   State_3927_Name = {Text = "Void"},
   State_3927_WeaponDesc = {
-    Text = "After drawing \"Void,\" all Awakeners' obtained Aliemus -[Layer]% this turn."
+    Text = "After drawing \"Void,\" reduce all Awakeners' gained Aliemus by [Layer]% this turn."
   },
   State_3928_Desc = {
     Text = "When Sweet Demon deals DMG, gain [StateArg2] Counter."
@@ -13882,7 +14092,7 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
     Text = "State@Crimson Hymn of Blood and Sand"
   },
   State_3932_Desc = {
-    Text = "Grant the card \"Retain\". Each stack of Stagnant Curse increases the card's cost by 1. Remove the Stagnant Curse after playing."
+    Text = "Grant the card Retain. Each stack of Stagnant Curse increases the card's cost by 1. Remove the Stagnant Curse after playing."
   },
   State_3932_Name = {
     Text = "Stagnant Curse ([Layer])"
@@ -13930,7 +14140,7 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
     Text = "Create Wax Sculpture"
   },
   State_3941_Desc = {
-    Text = "When devouring Embryos, they return from the Discard Pile to the hand"
+    Text = "When devouring an embryo, return from the Discard Pile to the hand Deck"
   },
   State_3941_Name = {
     Text = "Colorless Spiral"
@@ -13942,23 +14152,23 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
     Text = "Accessory Returnal Line"
   },
   State_3942_WeaponDesc = {
-    Text = "At the start of battle, if the wielder is of the Aequor class, increase ATK by 25%."
+    Text = "At battle start, if the wielder is of the Aequor class, increase ATK by 25%."
   },
   State_3943_Desc = {
     Text = "This Awakener is still not Roused... They will Rouse when about to be defeated, restore HP, and fight with full power."
   },
   State_3943_Name = {Text = "Not Roused"},
   State_3944_Desc = {
-    Text = "After the turn ends, all Awakeners gain 5 Aliemus. For each remaining Arithmetica, all Awakeners gain an additional 3 Aliemus."
+    Text = "At turn end, all Awakeners gain 5 Aliemus. For every remaining Arithmetica, all Awakeners gain an additional 3 Aliemus."
   },
   State_3945_Desc = {
-    Text = "All Relic prices reduced by 50%."
+    Text = "All Relic prices -50%."
   },
   State_39547_Desc = {
     Text = "After the battle, gain 5 extra Black Sigils. This effect is enhanced by Sigil Yield. After Wanda plays a card, gain 1 stack of Dreamlure. This effect can trigger up to 2 times per turn. Currently, [DescArg1] <plural value=\"[DescArg1]\" singular=\"time\" plural=\"times\"> remaining."
   },
   State_39547_Name = {
-    Text = "Venus and fur"
+    Text = "Salvation's Hand"
   },
   State_40483_Name = {
     Text = "Shattered Halberd"
@@ -13976,10 +14186,10 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
     Text = "Victory of Roses: Healing"
   },
   State_41340_Desc = {
-    Text = "Team Unique: Increases the wielder's Shield and Counter by <WeaponEffect_Num:[StateArg1]%>. When attacked, there is a <WeaponEffect_Num:[StateArg2]%> chance for all Awakeners to gain 1 Aliemus."
+    Text = "Team Unique: The wielder's Shield Generation and Counter Generation +<WeaponEffect_Num:[StateArg1]%>. When attacked, there is a <WeaponEffect_Num:[StateArg2]%> chance for all Awakeners to gain 1 Aliemus."
   },
   State_41340_WeaponDesc = {
-    Text = "Increases the wielder's Shield Generation and Counter by <WeaponEffect_Num:[StateArg1]%>. Whenever attacked, there is a <WeaponEffect_Num:[StateArg2]%> chance for all Awakeners to gain 1 Aliemus."
+    Text = "The wielder's Shield Generation and Counter Generation +<WeaponEffect_Num:[StateArg1]%>. Whenever attacked, there is a <WeaponEffect_Num:[StateArg2]%> chance for all Awakeners to gain 1 Aliemus."
   },
   State_41342_Name = {
     Text = "Effect Changes"
@@ -14009,8 +14219,8 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
   State_44484_Name = {
     Text = "Can be used 3 times in Boss Battles"
   },
-  State_44485_Name = {
-    Text = "(Remaining:[Layer])"
+  State_44485_Desc = {
+    Text = "(Remaining: [Layer])"
   },
   State_44491_Name = {
     Text = "Disable Effect"
@@ -14046,7 +14256,7 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
     Text = "Blessed: Swarm Mind"
   },
   State_44711_Desc = {
-    Text = "Relic Capacity +5, +1 refresh in [D-Mark]. After battle, obtain 125 Black Sigils. When picked up, you can choose to destroy up to 6 Symptom cards."
+    Text = "Relic Capacity +5, +1 refresh in [D-Mark]. After battle, obtain 125 Black Sigils. When picked up, you can choose to destroy up to 6 Symptom Cards."
   },
   State_44713_Desc = {
     Text = "After the battle, obtain an extra 100 Black Sigils, but develop 2 random Symptoms."
@@ -14187,7 +14397,7 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
     Text = "Miracle's Dawn"
   },
   State_45049_Desc = {
-    Text = "Negate the DMG of the next active attack (up to 3 stacks). Each stack of Deathmatch reduces Max Barrier stacks by 1, but does not remove Barriers already obtained."
+    Text = "Negate the HP loss from the next active attack received (up to 3 stacks). Each stack of Deathmatch reduces Max Barrier stacks by 1, but does not remove Barriers already obtained."
   },
   State_45049_Name = {Text = "Barrier"},
   State_45050_Desc = {
@@ -14250,7 +14460,7 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
     Text = "Deep Sea's Call"
   },
   State_45331_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>:Upon equipping and after \"Strike,\" the wielder's Non-Derived \"Skills\" in hand will sequentially change to their other \"Skills\" [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>:Upon equipping and before \"Strike,\" the wielder's Non-Derived \"Skills\" in hand will sequentially change to their other \"Skills\" [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_45331_Name = {
     Text = "Poetic Bygone Days"
@@ -14322,7 +14532,7 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
     Text = "Delay Charge"
   },
   State_45407_Desc = {
-    Text = "The gained Aliemus and Delayed Aliemus -50%; immediately remove all Delayed Aliemus."
+    Text = "Gain 50% less Aliemus and Delayed Aliemus; immediately remove all Delayed Aliemus."
   },
   State_45407_Name = {Text = "Void"},
   State_45656_Desc = {
@@ -14369,7 +14579,7 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
   State_46124_Desc = {
     Text = "Cannot perform any actions until turn end."
   },
-  State_46124_Name = {Text = "Petrify"},
+  State_46124_Name = {Text = "Shocked"},
   State_46138_Desc = {
     Text = "Becomes the last \"Skill\" played by the opponent, reducing its cost by -1."
   },
@@ -14414,7 +14624,7 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
     Text = "Jenkin Trial"
   },
   State_46329_Desc = {
-    Text = "At the start of the battle, gain 600 Keyflare. Lotan gains 50 Aliemus. After Lotan's Exalt, an additional 44 Aliemus is gained."
+    Text = "At battle start, gain 600 Keyflare. Lotan gains 50 Aliemus. After Lotan's Exalt, an additional 44 Aliemus is gained."
   },
   State_46329_Name = {
     Text = "Trial Bonus"
@@ -14524,90 +14734,90 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
     Text = "Each time a \"Insight\" card is played, Daffodil gains [StateArg1] Aliemus and [StateArg2] STR, triggering a maximum of 5 times per turn. (Currently [DescArg1] <plural value=\"[DescArg1]\" singular=\"time\" plural=\"times\"> remaining)"
   },
   State_47096_Name = {
-    Text = "Essence Sedimentation"
+    Text = "Essence Sediment"
   },
-  State_47189_Name = {
+  State_47189_Desc = {
     Text = "Switch to Manic Persona. Caro: Depression: <EmbryoFusionIconKeywords:Embryo Fusion> +[Blood:StateArg5], accumulate [StateArg6] Crimson Furnace"
   },
-  State_47192_Name = {
+  State_47192_Desc = {
     Text = "Depressed Persona: Also grant other Awakeners [DescArg1]× Aliemus. Manic Persona: Gain another [DescArg2]× Aliemus"
   },
-  State_47199_Name = {
+  State_47199_Desc = {
     Text = "Switch to Depressed Persona. Caro: Mania: DMG enjoys [DescArg1]x <PowerIconKeywords:STR> Buff and inflicts <BleedingIconKeywords:Bleed> equal to 200% DMG dealt on the Target. Obtain [StateArg7] <PowerIconKeywords:STR>"
   },
-  State_47204_Name = {
+  State_47204_Desc = {
     Text = "Switch to Manic Persona. Chaos: Depression: Gain <Posse:[StateArg1]> Keyflare. The next Posse activation will occur 2 times"
   },
-  State_47206_Name = {
+  State_47206_Desc = {
     Text = "Switch to Manic Persona. Aequor: Depression: Apply <WeaknessIconKeywords:Weakness> and <VulnerabilityIconKeywords:Vulnerable> to the target for 2 turns, generate 1 Tentacle, <TentacleInjurieIconKeywords:Tentacle DMG> +[TentaclePower:StateArg3]"
   },
-  State_47209_Name = {
+  State_47209_Desc = {
     Text = "Switch to Depressed Persona. Ultra: Mania: Obtain 15% of DMG dealt as <RetaliateIconKeywords:Counter>, then deal an equal amount of <FixedDamage:Pure DMG> to other enemies. For each \"Insight\" card played this turn, increase this DMG by [StateArg9] for the remainder of the turn, up to [StateArg10]"
   },
-  State_47211_Name = {
+  State_47211_Desc = {
     Text = "Depressed Persona: Reduces the Arithmetica Cost of [DescArg1] <plural value=\"[DescArg1]\" singular=\"card\" plural=\"cards\"> with the highest cost in your hand by 1, and obtain Temporary <RetainIconKeywords:Retain>. Manic Persona: DMG instances +[DescArg2]"
   },
-  State_47212_Name = {
+  State_47212_Desc = {
     Text = "\"24\" switches between Depressed and Manic Personas. Trigger additional effects based on the current Realm and Persona"
   },
-  State_47216_Name = {
+  State_47216_Desc = {
     Text = "Switch to Depressed Persona. Aequor: Mania: This attack enjoys a [StateArg4]% <TentacleInjurieIconKeywords:Tentacle DMG> bonus. Inflict 30% of the DMG dealt as <IntoxicationIconKeywords:Poison> on all enemies"
   },
-  State_47217_Name = {
+  State_47217_Desc = {
     Text = "Switch to Depressed Persona. Chaos: Mania: Deal 3 instances of DMG and increase all DMG dealt by \"24\" by [StateArg2]"
   },
-  State_47218_Name = {
-    Text = "Switch to Manic Persona. Ultra: Depression: Add 2 \"Insight\" cards to hand, temporarily reduce target's [Power:StateArg8] <PowerIconKeywords:STR>"
+  State_47218_Desc = {
+    Text = "Switch to Manic Persona. Ultra: Depression: Add 2 \"Insight\" cards to hand, temporarily reduce target's [Power:StateArg8] <ExhaustionIconKeywords:STR>"
   },
-  State_47222_Name = {
+  State_47222_Desc = {
     Text = "Depressed Persona: Reduces the Arithmetica Cost of [DescArg1] <plural value=\"[DescArg1]\" singular=\"card\" plural=\"cards\"> with the highest cost in your hand by 1, and grant it Temporary <RetainIconKeywords:Retain>. <AwakerCard_24Lost:Manic Persona: DMG instances +[DescArg2]>"
   },
-  State_47224_Name = {
+  State_47224_Desc = {
     Text = "Depressed Persona: Also grant other Awakeners [DescArg1]× Aliemus. <AwakerCard_24Lost:Manic Persona: Gain another [DescArg2]× Aliemus>"
   },
-  State_47228_Name = {
+  State_47228_Desc = {
     Text = "<AwakerCard_24Lost:Depressed Persona: Also grant other Awakeners [DescArg1]× Aliemus.> Manic Persona: Gain another [DescArg2]× Aliemus"
   },
-  State_47229_Name = {
+  State_47229_Desc = {
     Text = "<AwakerCard_24Lost:Depressed Persona: Reduces the Arithmetica Cost of [DescArg1] <plural value=\"[DescArg1]\" singular=\"card\" plural=\"cards\"> with the highest cost in hand by 1, and grant it Temporary <RetainIconKeywords:Retain>.> Manic Persona: DMG instances +[DescArg2]"
   },
   State_47451_Name = {
     Text = "Ryker Posse disables Wheel of Destiny effects"
   },
-  State_47485_Name = {
+  State_47485_Desc = {
     Text = "Depressed Persona: Reduces the Arithmetica Cost of [DescArg1] <plural value=\"[DescArg1]\" singular=\"card\" plural=\"cards\"> with the highest cost in your hand by 2, and grant it Temporary <RetainIconKeywords:Retain>. Manic Persona: DMG instances +[DescArg2]"
   },
-  State_47486_Name = {
+  State_47486_Desc = {
     Text = "Depressed Persona: Reduces the Arithmetica Cost of [DescArg1] <plural value=\"[DescArg1]\" singular=\"card\" plural=\"cards\"> with the highest cost in your hand by 2, and grant it Temporary <RetainIconKeywords:Retain>. <AwakerCard_24Lost:Manic Persona: DMG instances +[DescArg2]>"
   },
-  State_47488_Name = {
+  State_47488_Desc = {
     Text = "Depressed Persona: Gain an additional <Energy: [DescArg1]> Aliemus. Manic Persona: Gain [DescArg2] additional instance of Shield"
   },
-  State_47489_Name = {
+  State_47489_Desc = {
     Text = "<AwakerCard_24Lost:Depressed Persona: Reduces the Arithmetica Cost of [DescArg1] <plural value=\"[DescArg1]\" singular=\"card\" plural=\"cards\"> with the highest cost in your hand by 1, and grant it Temporary <RetainIconKeywords:Retain>.> Manic Persona: DMG instances +[DescArg2]"
   },
-  State_47492_Name = {
+  State_47492_Desc = {
     Text = "Depressed Persona: Gain an additional <Energy: [DescArg1]> Aliemus. <AwakerCard_24Lost:Manic Persona: Deal [DescArg2] additional instance of DMG>"
   },
-  State_47493_Name = {
+  State_47493_Desc = {
     Text = "Depressed Persona: Gain an additional <Energy: [DescArg1]> Aliemus. Manic Persona: Deal [DescArg2] additional instance of DMG"
   },
-  State_47494_Name = {
+  State_47494_Desc = {
     Text = "Depressed Persona: Also grant other Awakeners [DescArg1]× Aliemus, inflict <WeaknessIconKeywords:Weakness> on all enemies for [DescArg3] <plural value=\"[DescArg3]\" singular=\"turn\" plural =\"turns\">. Manic Persona: Gain another [DescArg2]× Aliemus, inflict <VulnerabilityIconKeywords:Vulnerable> on all enemies for [DescArg3] turn"
   },
-  State_47495_Name = {
-    Text = "Depressed Persona: Also grant other Awakeners [DescArg1]× Aliemus, inflict <WeaknessIconKeywords:Weakness> on all enemies for [DescArg3] <plural value=\"[DescArg3]\" singular=\"turn\" plural =\"turns\">. <AwakerCard_24Lost:Manic Persona: Gain another [DescArg2]× Aliemus, inflict <VulnerabilityIconKeywords:Vulnerable> on all enemies for [DescArg3] <plural value=\"[DescArg3]\" singular=\"turn\" plural =\"turns\">>"
+  State_47495_Desc = {
+    Text = "Depressed Persona: Also grant other Awakeners [DescArg1]× Aliemus, inflict <WeaknessIconKeywords:Weakness> on all enemies for [DescArg3] <plural value=\"[DescArg3]\" singular=\"turn\" plural =\"turns\">. <AwakerCard_24Lost:Manic Persona: Gain another [DescArg2]× Aliemus, inflict Vulnerable on all enemies for [DescArg3] <plural value=\"[DescArg3]\" singular=\"turn\" plural =\"turns\">>"
   },
-  State_47496_Name = {
-    Text = "<AwakerCard_24Lost:Depressed Persona: Also grant other Awakeners [DescArg1]× Aliemus, inflict <WeaknessIconKeywords:Weakness> on all enemies for [DescArg3] <plural value=\"[DescArg3]\" singular=\"turn\" plural =\"turns\">.> <AwakerCard_24Lost:Manic Persona: Gain another [DescArg2]× Aliemus, inflict <VulnerabilityIconKeywords:Vulnerable> on all enemies for [DescArg3] turn>"
+  State_47496_Desc = {
+    Text = "<AwakerCard_24Lost:Depressed Persona: Also grant other Awakeners [DescArg1]× Aliemus, inflict Weakness on all enemies for [DescArg3] turns.> Manic Persona: Gain another [DescArg2]× Aliemus, inflict <VulnerabilityIconKeywords:Vulnerable> on all enemies for [DescArg3] turns"
   },
-  State_47498_Name = {
+  State_47498_Desc = {
     Text = "<AwakerCard_24Lost:Depressed Persona: Gain an additional [DescArg1] Aliemus.> Manic Persona: Deal [DescArg2] additional instance of DMG"
   },
-  State_47499_Name = {
+  State_47499_Desc = {
     Text = "<AwakerCard_24Lost:Depressed Persona: Gain an additional [DescArg1] Aliemus.> Manic Persona: Gain [DescArg2] additional instance of Shield"
   },
-  State_47500_Name = {
+  State_47500_Desc = {
     Text = "Depressed Persona: Gain an additional <Energy: [DescArg1]> Aliemus. <AwakerCard_24Lost:Manic Persona: Gain [DescArg2] additional instance of Shield>"
   },
   State_47517_Desc = {
@@ -14620,7 +14830,7 @@ At turn start, retain <WeaponEffect_Num:[StateArg2]%> of unbroken Shield, up to 
     Text = "Silver Cod's Determination Counter__\"Dev Only\""
   },
   State_47528_Desc = {
-    Text = "This turn, \"Strike\" deals +[DescArg1]% DMG. <PVPPenetrateKeywords:Pierce 1>."
+    Text = "This turn, if you play \"Strike,\" \"Strike\" also deals 50% DMG on the unit behind."
   },
   State_47528_Name = {Text = "Afterglow"},
   State_47530_Desc = {
@@ -14698,7 +14908,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
   },
   State_47841_Name = {Text = "Dual Posse"},
   State_47842_Desc = {
-    Text = "Gaini 50% less Aliemus and Delayed Aliemus; immediately remove all Delayed Aliemus."
+    Text = "Gain 50% less Aliemus and Delayed Aliemus; immediately remove all Delayed Aliemus."
   },
   State_47842_Name = {
     Text = "<PVPEmptinessColour:Void>"
@@ -14727,19 +14937,19 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
   State_47873_Name = {
     Text = "<PVPVulnerabilityIconColour:Bleed>"
   },
-  State_47887_Name = {
+  State_47887_Desc = {
     Text = "Different effects based on the current team's Realm"
   },
-  State_47888_Name = {
+  State_47888_Desc = {
     Text = "Caro: For every 1 Arithmetica \"24\" consumes, <EmbryoFusionIconKeywords:Embryo Fusion> +[Blood:DescArg1], gain [StateArg3] <PowerIconKeywords:STR>, \"24\"'s Exalt enjoys an additional 300% STR bonus"
   },
-  State_47889_Name = {
+  State_47889_Desc = {
     Text = "Aequor: The DMG \"24\" deals enjoys a [StateArg2]% <TentacleInjurieIconKeywords:Tentacle DMG> bonus and inflicts <IntoxicationIconKeywords:Poison> equal to 10% of DMG dealt. \"24\"'s Exalt can trigger [StateArg6]% <IntoxicationIconKeywords:Poison> on enemies"
   },
-  State_47892_Name = {
+  State_47892_Desc = {
     Text = "Chaos: The Crit. Rate and Crit. DMG of \"24\" +[StateArg4]%. Each time a Posse is used, the Exalt Final DMG of \"24\" +[StateArg1]%"
   },
-  State_47894_Name = {
+  State_47894_Desc = {
     Text = "Ultra: The DMG \"24\" deals enjoys a [StateArg5]% <RetaliateIconKeywords:Counter> bonus. Shuffle 1 \"Insight\" into the Discard Pile at turn end, Hand Limit +2"
   },
   State_48009_Desc = {
@@ -14775,16 +14985,16 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
   State_48013_Name = {
     Text = "<CardKeyWord:Adv. Ensemble>"
   },
-  State_48019_Name = {
+  State_48019_Desc = {
     Text = "<CardKeyWord:Echoed Simulation>"
   },
-  State_48020_Name = {
+  State_48020_Desc = {
     Text = "<CardKeyWord:Birth of a Soul>"
   },
-  State_48021_Name = {
+  State_48021_Desc = {
     Text = "<CardKeyWord:Truth Behind Grey Mist>"
   },
-  State_48078_Name = {
+  State_48078_Desc = {
     Text = "<CardKeyWord:Starborn Mimic>"
   },
   State_48099_Desc = {
@@ -14819,7 +15029,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Man in the Mirror"
   },
   State_48140_Desc = {
-    Text = "At the start of the exploration, \"24\" enters Depressed Persona state.\n<School_1:Chaos: Depressed>: Gain <Posse:[StateArg1]> Keyflare. Next Posse takes effect 2 times.\n<School_1:Chaos: Manic>: Inflict DMG 3 times, increasing all DMG dealt by \"24\" by [StateArg2].\n<School_2:Aequor: Depressed>: Inflict <WeaknessIconKeywords:Weakness> and <VulnerabilityIconKeywords:Vulnerable> on the target for 2 turns, generating 1 Tentacle with <TentacleInjurieIconKeywords:Tentacle DMG> +[StateArg3].\n<School_2:Aequor: Manic>: This instance of DMG enjoys [StateArg4]% <TentacleInjurieIconKeywords:Tentacle DMG> bonus and inflicts <IntoxicationIconKeywords:Poison> for 30% of DMG to all enemies.\n<School_3:Caro: Depressed>: <EmbryoFusionIconKeywords:Embryo Fusion> +[Blood:StateArg5], accumulating [StateArg6] Crimson Furnace.\n<School_3:Caro: Manic>: DMG enjoys a 6× <PowerIconKeywords:STR> bonus and inflicts <BleedingIconKeywords:Bleed> for 200% of DMG on the target, gaining [StateArg7] <PowerIconKeywords:STR>.\n<School_4:Ultra: Depressed>: Add 2 \"Insight\" cards to hand, temporarily reducing the target's <PowerIconKeywords:STR> by [StateArg8].\n<School_4:Ultra: Manic>: Gain <RetaliateIconKeywords:Counter> equal to 15% of DMG dealt, then inflict the same amount of <FixedDamage:Pure DMG> on other enemies. For each \"Insight\" played this turn, increase that DMG by [StateArg9], up to [StateArg10]."
+    Text = "At the start of the exploration, \"24\" enters Depressed Persona state.\n<School_1:Chaos: Depressed>: Gain <Posse:[StateArg1]> Keyflare. Next Posse takes effect 2 times.\n<School_1:Chaos: Manic>: Inflict DMG 3 times, increasing all DMG dealt by \"24\" by [StateArg2].\n<School_2:Aequor: Depressed>: Inflict <WeaknessIconKeywords:Weakness> and <VulnerabilityIconKeywords:Vulnerable> on the target for 2 turns, generating 1 Tentacle with <TentacleInjurieIconKeywords:Tentacle DMG> +[StateArg3].\n<School_2:Aequor: Manic>: This instance of DMG enjoys [StateArg4]% <TentacleInjurieIconKeywords:Tentacle DMG> bonus and inflicts <IntoxicationIconKeywords:Poison> for 30% of DMG to all enemies.\n<School_3:Caro: Depressed>: <EmbryoFusionIconKeywords:Embryo Fusion> +[Blood:StateArg5], accumulating [StateArg6] Crimson Furnace.\n<School_3:Caro: Manic>: DMG enjoys a 6× <PowerIconKeywords:STR> bonus and inflicts <BleedingIconKeywords:Bleed> for 200% of DMG on the target, gaining [StateArg7] <PowerIconKeywords:STR>.\n<School_4:Ultra: Depressed>: Add 2 \"Insight\" cards to hand, temporarily reducing the target's <ExhaustionIconKeywords:STR> by [StateArg8].\n<School_4:Ultra: Manic>: Gain <RetaliateIconKeywords:Counter> equal to 15% of DMG dealt, then inflict the same amount of <FixedDamage:Pure DMG> on other enemies. For each \"Insight\" played this turn, increase that DMG by [StateArg9], up to [StateArg10]."
   },
   State_48140_Name = {
     Text = "Realm and Persona Effects"
@@ -14897,7 +15107,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
   State_49149_WeaponDesc = {
     Text = "Permanently remove it after use."
   },
-  State_49207_Name = {
+  State_49207_Desc = {
     Text = "Gain 100 Keyflare"
   },
   State_49225_Desc = {
@@ -14907,10 +15117,10 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "<CardKeyWord:Tentacle Gathering>"
   },
   State_49226_Desc = {
-    Text = "At turn end, for each card in hand, inflict 3% Poison on all enemies and gain 3 Aliemus."
+    Text = "At turn end, for each card in hand, trigger 3% Poison on all enemies and gain 3 Aliemus."
   },
   State_49226_Name = {
-    Text = "Dimmed candle"
+    Text = "Faint Candlelight"
   },
   State_49260_Desc = {
     Text = "Restores HP equal to 7.5% of CON at turn end."
@@ -14925,7 +15135,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Strike DMG+"
   },
   State_49270_WeaponDesc = {
-    Text = "Strike card DMG increased by [Layer]%."
+    Text = "\"Strike\" DMG increased by [Layer]%."
   },
   State_49278_Desc = {
     Text = "At turn end, restore HP equal to 5% of lost HP. If HP is below 50% ([StateArg1]), gain [StateArg2] STR."
@@ -14954,7 +15164,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
   },
   State_49526_Name = {Text = "Sow"},
   State_49542_Desc = {
-    Text = "Team Unique: After the battle starts, gain STR equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK. If the current realm is \"Aequor,\" also increase Tentacle DMG by <WeaponEffect_Num:[StateArg2]%> of the wielder's ATK."
+    Text = "Team Unique: After battle start, gain STR equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK. If the current realm is \"Aequor,\" also increase Tentacle DMG by <WeaponEffect_Num:[StateArg2]%> of the wielder's ATK."
   },
   State_49542_WeaponDesc = {
     Text = "At battle start, gain <WeaponEffect_Num:[Power:DescArg1]> STR; if the current Realm is \"Aequor,\" also gain <WeaponEffect_Num:[DescArg2]> Tentacle DMG."
@@ -15002,19 +15212,19 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Already Paralyzed This Turn"
   },
   State_49600_Desc = {
-    Text = "Inflict 2 stacks of <WeaknessIconKeywords:Weakness> on all enemies."
+    Text = "Inflict 2 stacks of Weakness on all enemies."
   },
   State_49600_Name = {
     Text = "Blood of Fear"
   },
   State_49601_Desc = {
-    Text = "Inflict 2 stacks of <VulnerabilityIconKeywords:Vulnerable> on all enemies."
+    Text = "Inflict 2 stacks of Vulnerable on all enemies."
   },
   State_49601_Name = {
     Text = "Blood of Decay"
   },
   State_49602_Desc = {
-    Text = "Inflict 1 stack of <VulnerabilityIconKeywords:Vulnerable> on all enemies."
+    Text = "Inflict 1 stack of Vulnerable on all enemies."
   },
   State_49602_Name = {
     Text = "Blood of Decay"
@@ -15032,7 +15242,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Blood of Coition"
   },
   State_49605_Desc = {
-    Text = "Inflict 1 stack of <WeaknessIconKeywords:Weakness> on all enemies."
+    Text = "Inflict 1 stack of Weakness on all enemies."
   },
   State_49605_Name = {
     Text = "Blood of Fear"
@@ -15068,7 +15278,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Dust Barrier"
   },
   State_49844_Desc = {
-    Text = "Team Unique: Gain <WeaponEffect_Num:[StateArg1]> Keyflare at turn end. Gain <WeaponEffect_Num:[StateArg2]> Keyflare after triggering Death Resistance. Using Emergency Gnosis increases Arithmetica cap by 3 and allows you to draw 3 cards per turn."
+    Text = "Team Unique: Gain <WeaponEffect_Num:[StateArg1]> Keyflare at turn end. Gain <WeaponEffect_Num:[StateArg2]> Keyflare after triggering Death Resistance. Using Emergency Gnosis increases Arithmetica Limit by 3 and allows you to draw 3 cards per turn."
   },
   State_49844_WeaponDesc = {
     Text = "Gain <WeaponEffect_Num:[StateArg1]> Keyflare at turn end. Gain <WeaponEffect_Num:[StateArg2]> Keyflare after triggering Death Resistance. Using Emergency Gnosis increases the Arithmetica limit by 3 and allows you to draw 3 more cards per turn."
@@ -15083,7 +15293,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Each stack of Stagnation increases the Arithmetica Cost of cards by 1."
   },
   State_49954_Desc = {
-    Text = "All Awakener Crit DMG is halved."
+    Text = "All Awakeners' Crit. DMG is halved."
   },
   State_49954_Name = {
     Text = "<BlindingKeywords:Blind>"
@@ -15158,7 +15368,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "<ConcealmentKeywords:Conceal>"
   },
   State_50375_Desc = {
-    Text = "Possible effects include: Gain <Energy:10> Aliemus; Grant other Awakeners <Energy:5> Aliemus; Inflict 1 stack of <VulnerabilityIconKeywords:Vulnerable> on all enemies; Inflict 1 stack of <WeaknessIconKeywords:Weakness> on all enemies; Draw 1 card; or Gain <Posse:200> Keyflare."
+    Text = "Possible effects include: Gain 10 Aliemus; Grant other Awakeners 5 Aliemus; Inflict 1 stack of Vulnerable on all enemies; Inflict 1 stack of Weakness on all enemies; Draw 1 card; or Gain 200 Keyflare."
   },
   State_50375_Name = {
     Text = "<MysterybuffKeywords:Marvelous Buff>"
@@ -15185,7 +15395,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Futile Resolve"
   },
   State_50854_Desc = {
-    Text = "At the start of battle, gain [StateArg1] <RetaliateIconKeywords:Counter>. After your turn, gain [StateArg2] shield, this Shield Generations by [StateArg3] each turn."
+    Text = "At battle start, gain [StateArg1] <RetaliateIconKeywords:Counter>. After your turn, gain [StateArg2] shield, this Shield Generations by [StateArg3] each turn."
   },
   State_50854_Name = {
     Text = "Sturdy Bark"
@@ -15223,7 +15433,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Withered and Decayed"
   },
   State_51607_Desc = {
-    Text = "Immune to all Damage. Removed at turn start."
+    Text = "Immune to all types of DMG. Removed at turn start."
   },
   State_51607_Name = {
     Text = "Immune to Damage"
@@ -15248,7 +15458,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "The End of Belief"
   },
   State_51740_Desc = {
-    Text = "At the start of the battle, place 1 \"Obsession\" into hand."
+    Text = "At battle start, place 1 \"Obsession\" into hand."
   },
   State_51740_Name = {
     Text = "Undying Piety"
@@ -15278,7 +15488,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Divine Proxy"
   },
   State_51745_WeaponDesc = {
-    Text = "When the Apostle of the Sea plays 1 card, it generates [StateArg1] temporary Tentacles that ignore the Tentacle limit."
+    Text = "When the Apostle of the Sea plays a card, it generates [StateArg1] Temporary Tentacles that ignore the Tentacle Limit."
   },
   State_51811_Name = {
     Text = "Healing Effect of the Guiding Sail"
@@ -15366,14 +15576,14 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
   },
   State_53758_Name = {Text = "Anger"},
   State_53759_Desc = {
-    Text = "All Awakeners' Shield gain and HP Recovery effects, as well as the <PowerIconKeywords:STR> reduction effect applied, +[DescArg1]%. Increase the HP Recovery of \"Resplendent Chapters\"."
+    Text = "All Awakeners' Shield gain and HP Recovery effects, as well as the <ExhaustionIconKeywords:STR> reduction effect applied, +[DescArg1]%. Increase the HP Recovery of \"Resplendent Chapters\"."
   },
   State_53759_Name = {Text = "Grief"},
   State_53772_Name = {
     Text = "Accessory Paradox"
   },
   State_53772_WeaponDesc = {
-    Text = "After the wielder uses Exalt, allies gain <RetaliateIconKeywords:Counter> based on 100% of the wielder's DEF. It also increases the wielder's current <RetaliateIconKeywords:Counter> by 10%."
+    Text = "After the wielder releases Exalt, allies gain <RetaliateIconKeywords:Counter> based on 100% of the wielder's DEF. It also increases the wielder's current <RetaliateIconKeywords:Counter> by 10%."
   },
   State_53870_Name = {
     Text = "Accessory Ring of Chamber 36"
@@ -15385,25 +15595,25 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Accessory Dream of Medicine Black Sigil Correction"
   },
   State_53981_WeaponDesc = {
-    Text = "At the start of the battle, shuffle an additional set of the wielder's cards into the Draw Pile."
+    Text = "At battle start, shuffle an additional set of the wielder's cards into the Draw Pile."
   },
   State_54002_Name = {
     Text = "State@Accessory Dream of Medicine Filter Mark"
   },
   State_54002_WeaponDesc = {
-    Text = "After the wielder uses Exalt, allies gain <RetaliateIconKeywords:Counter> based on 100% of the wielder's DEF. It also increases the wielder's current <RetaliateIconKeywords:Counter> by 10%."
+    Text = "After the wielder releases Exalt, allies gain <RetaliateIconKeywords:Counter> based on 100% of the wielder's DEF. It also increases the wielder's current <RetaliateIconKeywords:Counter> by 10%."
   },
   State_54011_Name = {
     Text = "State@Accessory Dream of Medicine Copy 1 Available"
   },
   State_54011_WeaponDesc = {
-    Text = "After the wielder uses Exalt, allies gain <RetaliateIconKeywords:Counter> based on 100% of the wielder's DEF. It also increases the wielder's current <RetaliateIconKeywords:Counter> by 10%."
+    Text = "After the wielder releases Exalt, allies gain <RetaliateIconKeywords:Counter> based on 100% of the wielder's DEF. It also increases the wielder's current <RetaliateIconKeywords:Counter> by 10%."
   },
   State_54012_Name = {
     Text = "State@Accessory Dream of Medicine Copy 2 Available"
   },
   State_54012_WeaponDesc = {
-    Text = "After the wielder uses Exalt, allies gain <RetaliateIconKeywords:Counter> based on 100% of the wielder's DEF. It also increases the wielder's current <RetaliateIconKeywords:Counter> by 10%."
+    Text = "After the wielder releases Exalt, allies gain <RetaliateIconKeywords:Counter> based on 100% of the wielder's DEF. It also increases the wielder's current <RetaliateIconKeywords:Counter> by 10%."
   },
   State_54013_Desc = {
     Text = "This turn, Realm Mastery +[Layer]."
@@ -15418,7 +15628,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Realm Mastery"
   },
   State_54043_WeaponDesc = {
-    Text = "After the wielder uses Exalt, their Shield and Healing Amp. are doubled this turn."
+    Text = "After the wielder releases Exalt, their Shield and Healing Amp. are doubled this turn."
   },
   State_54044_Desc = {
     Text = "Deal double DMG and additionally gain 600% Keyflare equal to Ramona: Timeworn's Keyflare Regen, but <DepleteIconKeywords:Exhaust> after play."
@@ -15442,13 +15652,13 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Ogier's Active DMG count +1, lasting [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\">."
   },
   State_54071_Name = {
-    Text = "Seven Arts, Eight Virtues"
+    Text = "Resolute Devotion"
   },
   State_54121_Desc = {
     Text = "The Base DMG dealt by \"Beast of Chaos\" +[Layer]% in this battle."
   },
   State_54121_Name = {
-    Text = "Beast of chaos"
+    Text = "Beast of Chaos"
   },
   State_54138_Desc = {
     Text = "Sorel's Command Card played in [Layer] takes effect twice."
@@ -15472,10 +15682,10 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Exhaust embryos in hand, triggering a powerful Devouring effect."
   },
   State_54561_Desc = {
-    Text = "Team Unique: Increases the DMG dealt by the wielder by <WeaponEffect_Num:[StateArg1]%> of their Attack. If the current Realm is \"Caro,\" each time the Devouring Effect is triggered, it further increases the DMG dealt by the wielder by 3% of their Attack."
+    Text = "Team Unique: The wielder's DMG Dealt +<WeaponEffect_Num:[StateArg1]%> of the wielder's ATK. If the current Realm is \"Caro,\" each time Devour is triggered, the wielder's DMG Dealt is further increased by 3% of the wielder's ATK."
   },
   State_54561_WeaponDesc = {
-    Text = "The DMG dealt by the wielder +[DescArg1]. If the current realm is \"Caro,\" each time the devouring effect is triggered, the DMG dealt by the wielder is further increased by [DescArg2]."
+    Text = "The wielder's DMG Dealt +[DescArg1]. If the current realm is \"Caro,\" each time Devour is triggered, the wielder's DMG Dealt is further increased by [DescArg2]."
   },
   State_54568_Name = {
     Text = "Until the Planet's End"
@@ -15493,7 +15703,7 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Twisted Carrion Revel"
   },
   State_54798_Desc = {
-    Text = "All Awakeners' Shield Generated, HP Recovery, and <PowerIconKeywords:STR> Reduction effect +[StateArg1]%. Increase the HP Recovery of Resplendent Chapters."
+    Text = "All Awakeners' Shield Generated, HP Recovery, and STR Reduction effect +[StateArg1]%. Increase the HP Recovery of Resplendent Chapters."
   },
   State_54798_Name = {Text = "\"Grief\""},
   State_54799_Desc = {
@@ -15519,26 +15729,26 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
   State_55113_Name = {
     Text = "Blossoms and Verses Reunited"
   },
-  State_55465_Name = {
-    Text = "Consume [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> o \"Anger\" to deal +[DescArg1] <plural value=\"[DescArg1]\" singular=\"instance\" plural=\"instances\"> of DMG"
+  State_55465_Desc = {
+    Text = "Consume [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> o \"Anger\", deal +[DescArg1] <plural value=\"[DescArg1]\" singular=\"instance\" plural=\"instances\"> of DMG"
   },
-  State_55466_Name = {
-    Text = "Consume [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of \"Grief\"to restore <Heal:[Heal:DescArg1]> HP"
+  State_55466_Desc = {
+    Text = "Consume [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of \"Grief\", restore +<Heal:[Heal:DescArg1]> HP"
   },
-  State_55467_Name = {
-    Text = "Consume [Layer] stack of metaphor \"Fear,\" gain additional [Power:DescArg1] <PowerIconKeywords:STR>"
+  State_55467_Desc = {
+    Text = "Consume [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of  \"Fear,\" gain +[Power:DescArg1] <PowerIconKeywords:STR>"
   },
-  State_55469_Name = {
-    Text = "Consume [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of \"Happiness\" to grant an additional <Energy:[Energy:DescArg1]> Aliemus"
+  State_55469_Desc = {
+    Text = "Consume [Layer] <plural value=\"[Layer]\" singular=\"stack\" plural=\"stacks\"> of \"Happiness\", grant +<Energy:[Energy:DescArg1]> Aliemus"
   },
   State_55470_Name = {
     Text = "Skull Reaver"
   },
   State_55485_Desc = {
-    Text = "The next [Layer] cards Casiah plays gain STR equal to 10% of her ATK."
+    Text = "The next [Layer] Casiah plays generate [StateArg1] <PowerIconKeywords:STR>."
   },
   State_55485_Name = {
-    Text = "Merry Laughter"
+    Text = "Unfettered Mirth"
   },
   State_55486_Name = {
     Text = "The Over-Exaltation of the City of Dead Dreams exempts Dreamlure consumption"
@@ -15552,16 +15762,16 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
   State_55489_Name = {
     Text = "Space-Time Fold"
   },
-  State_55806_Name = {
-    Text = "<PoetryKeywords:Offering>: Grant all enemies a negative <PVPWonderfulEffectKeywords:Marvelous Effect> or grant all allies a positive <PVPWonderfulEffectKeywords:Marvelous Effect> or draw 1 card and gain 1 Arithmetica. The last Offering takes effect 2 times"
+  State_55806_Desc = {
+    Text = "<PoetryKeywords:Verse>: Grant all enemies a negative <PVPWonderfulEffectKeywords:Marvelous Effect> or grant all allies a positive <PVPWonderfulEffectKeywords:Marvelous Effect> or draw 1 card and gain 1 Arithmetica. The last Verse takes effect 2 times"
   },
-  State_55807_Name = {
+  State_55807_Desc = {
     Text = "Draw 1 card, gain 1 Arithmetica"
   },
-  State_55808_Name = {
-    Text = "<PoetryKeywords:Offering>: Grant all allies a positive <PVPWonderfulEffectKeywords:Marvelous Effect> or draw 1 card and gain 1 Arithmetica. The last Offering takes effect 2 times"
+  State_55808_Desc = {
+    Text = "<PoetryKeywords:Verse>: Grant all allies a positive <PVPWonderfulEffectKeywords:Marvelous Effect> or draw 1 card and gain 1 Arithmetica. The last Verse takes effect 2 times"
   },
-  State_55809_Name = {
+  State_55809_Desc = {
     Text = "Apply negative <PVPWonderfulEffectKeywords:Marvelous Effect> to all enemies"
   },
   State_55811_Desc = {
@@ -15570,20 +15780,20 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
   State_55811_Name = {
     Text = "<ComaColour:Choice>"
   },
-  State_55813_Name = {
-    Text = "<PoetryKeywords:Offering>: Give all enemies a negative <PVPWonderfulEffectKeywords:Marvelous Effect> or draw 1 card and gain 1 Arithmetica. The last Offering takes effect 2 times"
+  State_55813_Desc = {
+    Text = "<PoetryKeywords:Verse>: Give all enemies a negative <PVPWonderfulEffectKeywords:Marvelous Effect> or draw 1 card and gain 1 Arithmetica. The last Verse takes effect 2 times"
   },
-  State_55814_Name = {
-    Text = "<PoetryKeywords:Offering>: Grant all enemies a negative <PVPWonderfulEffectKeywords:Marvelous Effect> or grant all allies a positive <PVPWonderfulEffectKeywords:Marvelous Effect>. The last Offering takes effect 2 times"
+  State_55814_Desc = {
+    Text = "<PoetryKeywords:Verse>: Grant all enemies a negative <PVPWonderfulEffectKeywords:Marvelous Effect> or grant all allies a positive <PVPWonderfulEffectKeywords:Marvelous Effect>. The last Verse takes effect 2 times"
   },
-  State_55816_Name = {
+  State_55816_Desc = {
     Text = "Apply positive <PVPWonderfulEffectKeywords:Marvelous Effect> to all allies"
   },
   State_55824_Desc = {
     Text = "Choose one option from the listed ones. After selection, remove the chosen option. If any options remain, place this card into the opponent's hand."
   },
   State_55824_Name = {
-    Text = "<ComaColour:Offering>"
+    Text = "<ComaColour:Verse>"
   },
   State_55836_Desc = {
     Text = "At turn end, reduce the Arithmetica Cost of Horla's Command Cards in hand by 1."
@@ -15595,10 +15805,10 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Lose all other relics upon pickup. Randomly gain 2 Golden Relics."
   },
   State_55866_Desc = {
-    Text = "Team Unique: At the start of battle, draw 1 Command Card of the wielder and have a <WeaponEffect_Num:[StateArg1]%> chance to reduce its Arithmetica Cost by 1. Each time Resistance is triggered, this effect is repeated once."
+    Text = "Team Unique: At battle start, draw 1 Command Card of the wielder and have a <WeaponEffect_Num:[StateArg1]%> chance to reduce its Arithmetica Cost by 1. Each time Death Resistance is triggered, this effect is repeated once."
   },
   State_55866_WeaponDesc = {
-    Text = "At the start of battle, draw 1 Command Card of the wielder and have a <WeaponEffect_Num:[StateArg1]%> chance to reduce its Arithmetica Cost by 1. Each time Death Resistance is triggered, this effect is triggered again."
+    Text = "At battle start, draw 1 Command Card of the wielder and have a <WeaponEffect_Num:[StateArg1]%> chance to reduce its Arithmetica Cost by 1. Each time Death Resistance is triggered, this effect is triggered again."
   },
   State_55992_Desc = {
     Text = "When Arithmetica is insufficient, cards will be marked and exhausted."
@@ -15609,20 +15819,20 @@ Silver Cod: Gain <WeaponEffect_Num:[StateArg1]> Keyflare after dealing Active DM
     Text = "Max HP +[Layer]% in this battle."
   },
   State_56018_Name = {
-    Text = "Muzus Blessing: Life"
+    Text = "The Muse's Favor: Life"
   },
   State_56020_Desc = {
     Text = "In this battle, DMG +[Layer]%."
   },
   State_56020_Name = {
-    Text = "Muzus Blessing: Strength"
+    Text = "The Muse's Favor: Strength"
   },
   State_56030_Desc = {
     Text = "This turn, the Shield and Healing provided by Awakeners +[Layer]%."
   },
   State_56030_Name = {Text = "Snow"},
   State_56031_Desc = {
-    Text = "For each instance of DMG dealt this turn, Temporary Crit. Rate +[Layer]%."
+    Text = "For each instance of Active or Tentacle DMG dealt this turn, Temporary Crit. Rate +[Layer]%."
   },
   State_56031_Name = {Text = "Butterfly"},
   State_56034_Desc = {
@@ -15693,13 +15903,13 @@ Moon's Anthem: Crit. Rate +[DescArg4]% this turn.]]
     Text = "Advanced Imagery"
   },
   State_56338_Desc = {
-    Text = "Obtain 3 Arithmetica."
+    Text = "Gain 3 Arithmetica."
   },
   State_56338_Name = {
     Text = "Advanced Imagery"
   },
   State_56339_Desc = {
-    Text = "Dispel a random debuffs. This card activates 3 additional times. Exhaust."
+    Text = "Dispel a random debuff. This card takes effect 3 additional times, Exhaust."
   },
   State_56339_Name = {
     Text = "Advanced Imagery"
@@ -15755,7 +15965,7 @@ Moon's Anthem: Crit. Rate +[DescArg4]% this turn.]]
     Text = "Hand Limit +2. At turn end, choose 1 card in hand to retain and reduce its Arithmetica Cost by 1 for 3 turns."
   },
   State_57170_Name = {
-    Text = "Guiding light"
+    Text = "Light of the Lost"
   },
   State_57316_Desc = {
     Text = "At turn start, transform 1 \"Embryo\" into \"Scion of Purity\". If there are no \"Embryos,\" <EmbryoFusionIconKeywords:Embryo Fusion> +[Blood:DescArg1], which is unaffected by Embyro Fusion enhancement effects. Lasts for [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\">."
@@ -15787,7 +15997,7 @@ Moon's Anthem: Crit. Rate +[DescArg4]% this turn.]]
   State_57326_Name = {
     Text = "Poetic Bygone Days"
   },
-  State_57335_Name = {
+  State_57335_Desc = {
     Text = "This card's DMG gains an additional [DescArg1] <plural value=\"[DescArg1]\" singular=\"time\" plural=\"times\"> STR Bonus."
   },
   State_57356_Name = {
@@ -15796,7 +16006,7 @@ Moon's Anthem: Crit. Rate +[DescArg4]% this turn.]]
   State_57368_Name = {
     Text = "State@Abyss Dweller Counter Springboard"
   },
-  State_57413_Name = {
+  State_57413_Desc = {
     Text = "Each point of Shield increases this card's DMG by [DescArg1]"
   },
   State_57417_Desc = {
@@ -15824,10 +16034,10 @@ Moon's Anthem: Crit. Rate +[DescArg4]% this turn.]]
     Text = "Gift of Surging Blood"
   },
   State_57751_Desc = {
-    Text = "Team Unique: The Shield generated by the wielder +<WeaponEffect_Num:[StateArg1]%>. After releasing the Posse, all Awakeners gain an additional <WeaponEffect_Num:[StateArg2]%> Temporary Crit. Rate and Crit. DMG, but incur a sacrifice of 3% of Max HP. If the current Realm is \"Aequor,\" releasing the Posse will also increase Tentacle DMG by <WeaponEffect_Num:[StateArg3]%> of the wielder's Attack."
+    Text = "Team Unique: The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>. After unleashing Posse, all Awakeners gain <WeaponEffect_Num:[StateArg2]%> Temporary Crit. Rate and Crit. DMG, but incur a Sacrifice of 3% of Max HP. If the current Realm is \"Aequor,\" unleashing Posse also increases Tentacle DMG by <WeaponEffect_Num:[StateArg3]%> of the wielder's ATK."
   },
   State_57751_WeaponDesc = {
-    Text = "The Shield Generation effects caused by the wielder +<WeaponEffect_Num:[StateArg1]%>. After releasing the Posse, all Awakeners obtain <WeaponEffect_Num:[StateArg2]%> Temporary Crit. Rate and Crit. DMG, but gain [DescArg1] Sacrifice. If the current realm is \"Aequor,\" releasing a Posse also increases Tentacle DMG by [DescArg2]."
+    Text = "The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>. After unleashing Posse, all Awakeners gain <WeaponEffect_Num:[StateArg2]%> Temporary Crit. Rate and Crit. DMG, but gain [DescArg1] Sacrifice. If the current realm is \"Aequor,\" unleashing Posse also increases Tentacle DMG by [DescArg2]."
   },
   State_57753_Desc = {
     Text = "<PVPWeaponKeywords:Wheel of Destiny>: Gain [StateArg1] <plural value=\"[StateArg1]\" singular=\"stack\" plural=\"stacks\"> of <PVPSleepKeywords:Quality Nap> when equipped."
@@ -15893,7 +16103,7 @@ Moon's Anthem: Crit. Rate +[DescArg4]% this turn.]]
     Text = "Fusion Level"
   },
   State_57952_Desc = {
-    Text = "When STR is reduced, only 50% of the STR stacks are reduced."
+    Text = "STR Reduction taken is lessened by 50%."
   },
   State_57952_Name = {Text = "Deep Dive"},
   State_57953_Desc = {
@@ -15991,15 +16201,15 @@ Includes the following three relics:
   },
   State_58493_Name = {Text = "Fury"},
   State_58947_Desc = {
-    Text = "Crit. Rate +[Layer]%."
+    Text = "Crit. Rate +[Layer]% in this stage."
   },
-  State_59078_Name = {
+  State_59078_Desc = {
     Text = ", can be used 1 time"
   },
-  State_59079_Name = {
+  State_59079_Desc = {
     Text = ", can be used 2 times"
   },
-  State_59080_Name = {
+  State_59080_Desc = {
     Text = ", can be used 3 times"
   },
   State_59117_Desc = {
@@ -16057,7 +16267,7 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
   State_59439_Name = {
     Text = "If you have a certain state, receive double damage"
   },
-  State_59519_Name = {
+  State_59519_Desc = {
     Text = "Choose 1 Command Card from the Draw Pile or Discard Pile and add it to your hand, setting its Arithmetica Cost to 0"
   },
   State_59520_Desc = {
@@ -16066,16 +16276,16 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
   State_59520_Name = {
     Text = "<WhiteQuality:Lex Nous>"
   },
-  State_59521_Name = {
+  State_59521_Desc = {
     Text = "Lose 10% of current HP ([DescArg1])"
   },
   State_59522_Desc = {
-    Text = "Upon use, discard all cards in hand that does not belong to this Awakener. Gain 5 non-Command Cards. Takes effect once per battle."
+    Text = "Upon use, discard all cards in hand that do not belong to this Awakener. Gain 5 random non-Awakener cards. Takes effect once per battle."
   },
   State_59522_Name = {
     Text = "<WhiteQuality:Lex Volis>"
   },
-  State_59525_Name = {
+  State_59525_Desc = {
     Text = "Owner of this Command Card gains 50 Aliemus"
   },
   State_59526_Desc = {
@@ -16087,7 +16297,7 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
   State_59534_Name = {
     Text = "When this marker is present, it indicates that this card is prohibited from triggering phantasm"
   },
-  State_59560_Name = {
+  State_59560_Desc = {
     Text = "Choose a card that has received the Three Aeons' Orisons to add to your hand"
   },
   State_59671_Desc = {
@@ -16108,10 +16318,10 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
   State_59878_Name = {
     Text = "Chaos Arrival"
   },
-  State_59991_Name = {
+  State_59991_Desc = {
     Text = ", this card consumes up to 5 stacks of <EnergyStorageKeywords:Charge> when played"
   },
-  State_59993_Name = {
+  State_59993_Desc = {
     Text = "Recover 10% of lost HP ([DescArg1])"
   },
   State_60000_Desc = {
@@ -16126,8 +16336,8 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
   State_60028_Name = {
     Text = "Delirium Cage"
   },
-  State_60044_Name = {
-    Text = "\"Consumed after [Layer] uses\""
+  State_60044_Desc = {
+    Text = "After [Layer] uses, Exhaust"
   },
   State_60083_Desc = {
     Text = "DMG taken this turn -[Layer]%."
@@ -16200,10 +16410,10 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
   },
   State_60118_Name = {Text = "Rhapsody"},
   State_60128_Desc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_60128_WeaponDesc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_60129_Desc = {
     Text = "The next [Layer] non-Derived Command Cards you play has -2 Arithmetica Cost."
@@ -16246,10 +16456,10 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
     Text = "Unleash: Mecha"
   },
   State_60167_Desc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_60167_WeaponDesc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_60184_Desc = {
     Text = "Each time a card is played, \"Twins of Contradiction\" change their intention."
@@ -16271,7 +16481,7 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
     Text = "<Rune_14_High:Fragile Amplification>"
   },
   State_60264_Desc = {
-    Text = "Bleeding effects caused will only be automatically removed by 50% at the end of each turn."
+    Text = "Bleed stacks inflicted will only be automatically removed by 50% at the end of each turn."
   },
   State_60264_Name = {
     Text = "<Rune_14_High:Hemolysis>"
@@ -16282,8 +16492,8 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
   State_60265_Name = {
     Text = "<BleedingColour:Hemolysis>"
   },
-  State_60279_Name = {
-    Text = "This card will be consumed at turn end"
+  State_60279_Desc = {
+    Text = "This card will be Exhausted at turn end"
   },
   State_60284_Desc = {
     Text = "Gain Temporary Fortress at the start of Battle and each turn; the lower your HP, the more stacks gained, up to 50."
@@ -16317,11 +16527,11 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
     Text = "After releasing Exalt this turn, recover 5% of lost HP ([DescArg1])."
   },
   State_60315_Name = {Text = "Requiem"},
-  State_60336_Name = {
+  State_60336_Desc = {
     Text = "Gain 1 Arithmetica and draw 1 card, but this card will be Exhausted"
   },
-  State_60339_Name = {
-    Text = "Gain 1 Arithmetica and draw 1 card after playing this turn, but this card will be exhausted"
+  State_60339_Desc = {
+    Text = "Gain 1 Arithmetica and draw 1 card after playing this turn, but this card will be Exhausted"
   },
   State_60367_Desc = {
     Text = "At turn start, the Arithmetica Cost of one random card is set to 3. Upon death, remove this effect, reduce the Arithmetica Cost of the killer's cards by 1 for that turn."
@@ -16330,7 +16540,7 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
     Text = "Delirium Cage"
   },
   State_60386_Desc = {
-    Text = "Possible inflictions include: <BleedingIconKeywords:Bleed> equal to 150% of DMG dealt; <IntoxicationIconKeywords:Poison> equal to 75% of DMG dealt; 1 stack of <VulnerabilityIconKeywords:Vulnerable>; 1 stack of <WeaknessIconKeywords:Weakness>; or [DescArg1] Temp. <ExhaustionIconKeywords:STR▼>."
+    Text = "Possible inflictions include: Bleed equal to 150% of DMG dealt; Poison equal to 75% of DMG dealt; 1 stack of Vulnerable; 1 stack of Weakness; or [DescArg1] Temp. STR▼."
   },
   State_60386_Name = {
     Text = "<MysterydebuffKeywords:Marvelous Debuff>"
@@ -16399,7 +16609,7 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
     Text = "State@Awakener Hameln@Primal Chord Listener"
   },
   State_60486_Desc = {
-    Text = "At the start of battle, all Awakeners' Aliemus -half."
+    Text = "At battle start, all Awakeners' Aliemus -half."
   },
   State_60486_Name = {
     Text = "Mother God Absorption"
@@ -16415,7 +16625,7 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
     Text = "Will to Live"
   },
   State_60491_Desc = {
-    Text = "Reduce Aliemus caused by all Awakeners by 50%."
+    Text = "All Awakeners' Aliemus Generation -50%."
   },
   State_60491_Name = {
     Text = "Mother Tree Ceremony"
@@ -16433,13 +16643,13 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
     Text = "Hidden in the Woods"
   },
   State_60511_Desc = {
-    Text = "Guaranteed as part of the starting hand of each battle."
+    Text = "Always appears in the starting hand."
   },
   State_60511_Name = {
     Text = "<GuyouKeywords:Innate>"
   },
   State_60511_WeaponDesc = {
-    Text = "After being played, the card will not go into the Discard Pile and cannot be used again in this battle."
+    Text = "When played, the card will not enter the Discard Pile and cannot be played again in this battle."
   },
   State_60522_Desc = {
     Text = "Increases Fragile and Blighten effects to 50%."
@@ -16472,14 +16682,14 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
   State_60543_Name = {
     Text = "Lampwick Flame"
   },
-  State_60554_Name = {
+  State_60554_Desc = {
     Text = "<HuihuanbKeywords:Rondino>"
   },
-  State_60558_Name = {
+  State_60558_Desc = {
     Text = "<HuihuanbKeywords:Rondino>"
   },
   State_60562_Desc = {
-    Text = "When played, takes effect 2 times and changes to \"Crescendo\""
+    Text = "Upon playing, take effect +1 time, become <HuihuanaKeywords:Rondino>."
   },
   State_60562_Name = {
     Text = "<HuihuanaKeywords:Rondino>"
@@ -16494,12 +16704,12 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
     Text = "Play this card to grant Hameln 3 Aliemus."
   },
   State_60567_Name = {
+    Text = "<XushiBKeywords:Crescendo>"
+  },
+  State_60568_Desc = {
     Text = "<XushiAKeywords:Crescendo>"
   },
-  State_60568_Name = {
-    Text = "<XushiAKeywords:Crescendo>"
-  },
-  State_60569_Name = {
+  State_60569_Desc = {
     Text = "<XushiBKeywords:Crescendo>"
   },
   State_60570_Desc = {
@@ -16508,7 +16718,7 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
   State_60570_Name = {
     Text = "<XushiBKeywords:Crescendo>"
   },
-  State_60571_Name = {
+  State_60571_Desc = {
     Text = "<HuihuanaKeywords:Rondino>"
   },
   State_60576_Desc = {
@@ -16525,15 +16735,15 @@ After obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and a
   },
   State_60592_Desc = {
     Text = [[
-At exploration start, add 1 "Silver Key Dawn" with <DestructionKeywords:Destroy> to the deck.
+Team Unique: At exploration start, add 1 "Silver Key Dawn" with <DestructionKeywords:Destroy> to the deck.
 Whenever Posse is unleashed, the wielder's Crit. DMG +<WeaponEffect_Num:[StateArg1]%>.
-Whenever the wielder deals Active DMG, their Crit. Rate +<WeaponEffect_Num:[StateArg3]%> this turn and you gain Keyflare equal to <WeaponEffect_Num:[StateArg2]%> of their Keyflare Regen, up to 5 times each turn.]]
+Whenever the wielder deals Active DMG, their Crit. Rate +<WeaponEffect_Num:[StateArg3]%> this turn, and team gains Keyflare equal to <WeaponEffect_Num:[StateArg2]%> of their Keyflare Regen, up to 5 times each turn.]]
   },
   State_60592_WeaponDesc = {
     Text = [[
 At exploration start, add 1 "Silver Key Dawn" with <DestructionKeywords:Destroy> to the deck.
 Whenever Posse is unleashed, the wielder's Crit. DMG +<WeaponEffect_Num:[StateArg1]%>.
-Whenever the wielder deals Active DMG, their Temp. Crit. Rate +<WeaponEffect_Num:[StateArg3]%> and you gain <WeaponEffect_Num:[DescArg1]> Keyflare, up to 5 times each turn.]]
+Whenever the wielder deals Active DMG, their Temp. Crit. Rate +<WeaponEffect_Num:[StateArg3]%>, and Keyflare +<WeaponEffect_Num:[DescArg1]>, up to 5 times each turn.]]
   },
   State_60594_Desc = {
     Text = "Team Unique: At turn end, the wielder gains 5 Aliemus. After the wielder releases Exalt, the next Command Card played by the wielder this turn increases its Crit. Rate, Crit. DMG, Shield, and health recovery by <WeaponEffect_Num:[StateArg1]%>."
@@ -16599,7 +16809,7 @@ Whenever the wielder deals Active DMG, their Temp. Crit. Rate +<WeaponEffect_Num
     Text = "Symphony Fourth"
   },
   State_61085_Desc = {
-    Text = "Arithmetica Cost -2, takes effect 2 times, then changes to \"Crescendo\""
+    Text = "Arithmetica Cost -2. Upon playing, take effect +1 time, become <HuihuanbKeywords:Rondino>."
   },
   State_61085_Name = {
     Text = "<HuihuanbKeywords:Rondino>"
@@ -16626,7 +16836,7 @@ Whenever the wielder deals Active DMG, their Temp. Crit. Rate +<WeaponEffect_Num
     Text = "Blade of Vengeance"
   },
   State_61185_Desc = {
-    Text = "Enhances enemy skills. Lose one stack upon taking Damage."
+    Text = "Enhances enemy skills. Lose one stack upon taking damage."
   },
   State_61185_Name = {Text = "Blood Oath"},
   State_62213_Desc = {
@@ -16680,16 +16890,16 @@ Whenever the wielder deals Active DMG, their Temp. Crit. Rate +<WeaponEffect_Num
   },
   State_65346_Name = {Text = "Frostfall"},
   State_65358_Desc = {
-    Text = "Team Unique: The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. Before Exalt, Temporary hand size +1, draw 1 Command Card. In \"Caro\" realm, triggering devour temporarily increases Crit. DMG by <WeaponEffect_Num:[StateArg1]%>, once per turn"
+    Text = "Team Unique: The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. Before the wielder releases Exalt, temporary hand size +1, and draw 1 of the wielder's Command Cards. If the current realm is \"Caro,\" when the wielder triggers Devour, Temporary Crit. DMG +<WeaponEffect_Num:[StateArg1]%>, up to 1 time per turn."
   },
   State_65358_WeaponDesc = {
-    Text = "The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. Before releasing Exalt, the wielder's temporary hand limit +1, and they draw 1 of the wielder's Command Cards. If the current realm is \"Caro,\" when the wielder triggers Devour, their Temporary Crit. DMG +<WeaponEffect_Num:[StateArg1]%>, with the effect activating once per turn."
+    Text = "The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. Before releasing Exalt, the wielder's temporary hand limit +1, and they draw 1 of the wielder's Command Cards. If the current realm is \"Caro,\" when the wielder triggers Devour, their Temporary Crit. DMG +<WeaponEffect_Num:[StateArg1]%>, activating once per turn."
   },
   State_65360_Desc = {
-    Text = "Team Unique: The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. At the start of the battle, the wielder gains 25 stacks of \"Snow\". Playing a card grants 2 Aliemus and removes 1 stack. Once all \"Snow\" stacks are removed, the wielder gains <WeaponEffect_Num:[StateArg2]%> Crit. Rate."
+    Text = "Team Unique: The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. At battle start, the wielder gains 25 stacks of \"Snow\". Playing a card grants 2 Aliemus and removes 1 stack. Once all \"Snow\" stacks are removed, the wielder gains <WeaponEffect_Num:[StateArg2]%> Crit. Rate."
   },
   State_65360_WeaponDesc = {
-    Text = "The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. At the start of the battle, the wielder gains 25 stacks of \"Snow,\" gaining 2 Aliemus and removing 1 stack after playing a card. After \"Snow\" is completely removed, the wielder gains <WeaponEffect_Num:[StateArg2]%> Crit. Rate (currently [DescArg1] <plural value=\"[DescArg1]\" singular=\"stack\" plural=\"stacks\"> of Snow remaining)"
+    Text = "The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. At battle start, the wielder gains 25 stacks of \"Snow,\" gaining 2 Aliemus and removing 1 stack after playing a card. After \"Snow\" is completely removed, the wielder gains <WeaponEffect_Num:[StateArg2]%> Crit. Rate (currently [DescArg1] <plural value=\"[DescArg1]\" singular=\"stack\" plural=\"stacks\"> of Snow remaining)"
   },
   State_65362_Desc = {
     Text = "After receiving [StateArg1] <plural value=\"[StateArg1]\" singular=\"instance\" plural=\"instances\"> of Active DMG (remaining: [Layer]), randomly freeze 1 Command Card in hand."
@@ -16697,8 +16907,8 @@ Whenever the wielder deals Active DMG, their Temp. Crit. Rate +<WeaponEffect_Num
   State_65362_Name = {
     Text = "Frost Return"
   },
-  State_65463_Name = {
-    Text = "Gain 5 Black Sigil points"
+  State_65463_Desc = {
+    Text = "Gain 5 Black Sigil"
   },
   State_65490_Desc = {
     Text = "At turn end, gain [StateArg1] Frost Shield and [StateArg2] STR."
@@ -16731,27 +16941,27 @@ Whenever the wielder deals Active DMG, their Temp. Crit. Rate +<WeaponEffect_Num
   State_65559_Name = {
     Text = "\"Ancient Fragments\""
   },
-  State_65564_Name = {
+  State_65564_Desc = {
     Text = [[
 
 <D05EX_Relic:The research team's suspicion of Helot is growing, and you must come up with a way to calm them down before the enemies find you.>]]
   },
-  State_65565_Name = {
+  State_65565_Desc = {
     Text = [[
 
 <D05EX_Relic:Ignore the team's suspicion and keep moving forward>]]
   },
-  State_65566_Name = {
+  State_65566_Desc = {
     Text = [[
 
 <D05EX_Relic:Explain the situation to the Research Team>]]
   },
-  State_65567_Name = {
+  State_65567_Desc = {
     Text = [[
 
 <D05EX_Relic:Restrict Helot to further protect the team members>]]
   },
-  State_65568_Name = {
+  State_65568_Desc = {
     Text = [[
 
 <D05EX_Relic:Restrict Helot and utilize the power of other Awakeners to protect all team members>]]
@@ -16865,10 +17075,10 @@ Whenever the wielder deals Active DMG, their Temp. Crit. Rate +<WeaponEffect_Num
     Text = "Every 8th card you play takes effect twice."
   },
   State_66522_Name = {
-    Text = "Stellar Brew+"
+    Text = "Stellar Brew"
   },
   State_66553_Desc = {
-    Text = "After using \"Strike\" and \"Defense,\" the corresponding Awakeners gain 35 Aliemus. However, their Arithmetica Cost +1."
+    Text = "After playing \"Strike\" and \"Defense,\" the corresponding Awakener gains 35 Aliemus. However, their Arithmetica Cost +1."
   },
   State_66553_Name = {
     Text = "Broken Visage"
@@ -16916,7 +17126,7 @@ Whenever the wielder deals Active DMG, their Temp. Crit. Rate +<WeaponEffect_Num
     Text = "Joyous Record"
   },
   State_66561_Desc = {
-    Text = "Every 3 turns, add 1 stack of <VulnerabilityIconKeywords:Vulnerable> to all enemies. After dealing DMG to a <VulnerabilityIconKeywords:Vulnerable> enemy, cause them to lose [DescArg1] Temporary <PowerIconKeywords:STR>, with a maximum of 3 triggers per turn."
+    Text = "Every 3 turns, add 1 stack of <VulnerabilityIconKeywords:Vulnerable> to all enemies. After dealing DMG to a <VulnerabilityIconKeywords:Vulnerable> enemy, cause them to lose [DescArg1] Temporary <ExhaustionIconKeywords:STR>, with a maximum of 3 triggers per turn."
   },
   State_66561_Name = {
     Text = "Rite of Spring"
@@ -16940,31 +17150,31 @@ Whenever the wielder deals Active DMG, their Temp. Crit. Rate +<WeaponEffect_Num
     Text = "Pocketwatch Mirror"
   },
   State_66565_Desc = {
-    Text = "When picked up, impose 1 turn of <WeaknessIconKeywords:Weakness> and <VulnerabilityIconKeywords:Vulnerable> to all enemies."
+    Text = "When picked up, inflict 1 turn of <WeaknessIconKeywords:Weakness> and <VulnerabilityIconKeywords:Vulnerable> on all enemies."
   },
   State_66565_Name = {
     Text = "Shifting Straitjacket"
   },
   State_66566_Desc = {
-    Text = "At turn start, <DeathResistanceIconKeywords:Death Resistance> +10% (each time Death Resistance triggers in this level, the gained Death Resistance is halved). When <DeathResistanceIconKeywords:Death Resistance> is above 100%, <ProficientInRealmsIconKeywords:Realm Mastery> +100."
+    Text = "At turn start, <DeathResistanceIconKeywords:Death Resistance> +10% (each time Death Resistance triggers in this stage, the gained Death Resistance is halved). When <DeathResistanceIconKeywords:Death Resistance> is above 100%, <ProficientInRealmsIconKeywords:Realm Mastery> +100."
   },
   State_66566_Name = {
     Text = "Siren's Tear"
   },
   State_66703_Desc = {
     Text = [[
-Hand Limit +2. <Italic:(Does not stack with other Wheels.)>
-Keyflare Cap +<Posse:100%>.
+Team Unique: Hand Limit +2. <Italic:(Does not stack with other Wheels.)>
+Keyflare Limit +100%.
 The wielder's Keyflare Regen +<WeaponEffect_Num:[StateArg1]%>.
-After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliemus generated by, and Shield & <PowerIconKeywords:STR> gained from the wielder's cards each +<WeaponEffect_Num:[StateArg2]%> this turn.
+After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliemus generated by, and Shield & STR gained from the wielder's Command Cards each +<WeaponEffect_Num:[StateArg2]%> this turn.
 (This effect stacks up to 5 times.)]]
   },
   State_66703_WeaponDesc = {
     Text = [[
 Hand Limit +2. <Italic:(Does not stack with other Wheels.)>
-Keyflare Cap +<Posse:100%>.
+Keyflare Limit +100%.
 The wielder's Keyflare Regen +<WeaponEffect_Num:[DescArg2]>.
-After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliemus generated by, and Shield & <PowerIconKeywords:STR> gained from the wielder's cards each +<WeaponEffect_Num:[StateArg2]%> this turn.
+After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliemus generated by, and Shield & STR gained from the wielder's Command Cards each +<WeaponEffect_Num:[StateArg2]%> this turn.
 (This effect has stacked [DescArg1]/5 times this turn.)]]
   },
   State_66722_Desc = {
@@ -16986,7 +17196,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "<PrepareKeypvewords:Prepare 1>"
   },
   State_66888_Desc = {
-    Text = "Team Unique: Upon releasing Posse, gain <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK as <PowerIconKeywords:STR> and Shield equal to <WeaponEffect_Num:[StateArg2]%> of their DEF. Upon using an Emergency Gnosis, all Awakeners gain <WeaponEffect_Num:[StateArg3]> Aliemus at turn end."
+    Text = "Team Unique: Upon unleashing Posse, gain <WeaponEffect_Num:[StateArg1]%> of the wielder's ATK as <PowerIconKeywords:STR> and Shield equal to <WeaponEffect_Num:[StateArg2]%> of their DEF. Upon using an Emergency Gnosis, all Awakeners gain <WeaponEffect_Num:[StateArg3]> Aliemus at turn end."
   },
   State_66888_Name = {
     Text = "Heart of Silver"
@@ -16995,13 +17205,13 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "After releasing the Posse, obtain <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKeywords:STR> and <WeaponEffect_Num:[Block:DescArg2]> Shield. After using Emergency Gnosis, all Awakeners obtain <WeaponEffect_Num:[StateArg3]> Aliemus at the turn ended."
   },
   State_66893_Desc = {
-    Text = "Team Unique: After the start of the battle, gain Keyflare equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's Keyflare Regen. The first Posse issuance in each battle repeats this effect."
+    Text = "Team Unique: After the battle begins, gain Keyflare equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's Keyflare Regen. After the first time you release a Posse in each battle, this effect triggers again."
   },
   State_66893_WeaponDesc = {
     Text = "After the battle begins, obtain <WeaponEffect_Num:[DescArg1]> Keyflare. After the first time you release a Posse in each battle, this effect triggers again."
   },
   State_66896_WeaponDesc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_66900_Desc = {
     Text = "This card's Damage, Healing, and Shield Generation +[StateArg1]%"
@@ -17108,7 +17318,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Gradually Breaking Link"
   },
   State_67258_Desc = {
-    Text = "At the start of battle, gain <Block:[Block:DescArg1]> stacks of Shield. The Shield will not disappear at turn end."
+    Text = "At battle start, gain <Block:[Block:DescArg1]> stacks of Shield. The Shield will not disappear at turn end."
   },
   State_67258_Name = {
     Text = "Knight's Resolve"
@@ -17136,7 +17346,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Face the Myriad of Genesis"
   },
   State_67418_Desc = {
-    Text = "Upon use, discard all cards in hand that does not belong to this Awakener. Gain 5 non-Command Cards. Takes effect once per battle."
+    Text = "Upon use, discard all cards in hand that do not belong to this Awakener. Gain 5 random non-Awakener cards. Takes effect once per battle."
   },
   State_67418_Name = {
     Text = "<WhiteQuality:Adv. Lex Volis>"
@@ -17191,11 +17401,11 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Dove Feather Fan"
   },
   State_67606_Desc = {
-    Text = "At turn start, obtain 1 Arithmetica for each enemy. When an enemy is killed by Active DMG, inflict <BleedingIconKeywords:Bleed> on other enemies equal to the excess Damage."
+    Text = "At turn start, gain 1 Arithmetica for each enemy. When an enemy is killed by Active DMG, inflict <BleedingIconKeywords:Bleed> on other enemies equal to the excess Damage."
   },
   State_67606_Name = {Text = "Mob Song"},
   State_67607_Desc = {
-    Text = "After releasing 5 Exalts, the Awakener who released the Exalts gains 100 Aliemus."
+    Text = "After releasing Exalt 5 times, the Awakener who next releases Exalt gains 100 Aliemus."
   },
   State_67607_Name = {
     Text = "Tiny Cradle"
@@ -17226,7 +17436,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Blessed: Nightmare Manifest β"
   },
   State_67615_Desc = {
-    Text = "Playing the 6th Command Card returns it to your hand from the Discard Pile."
+    Text = "Every 6th Command Card played returns it from the Discard Pile to your hand."
   },
   State_67615_Name = {
     Text = "In Twilight"
@@ -17254,7 +17464,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Blessed: Omen Ritual Bird"
   },
   State_67622_Desc = {
-    Text = "When you deplete the last 1 Arithmetica, gain 2 Arithmetica. Maximum 2 triggers per turn."
+    Text = "When the last 1 Arithmetica is depleted, gain 2 Arithmetica. Triggers up to twice per turn."
   },
   State_67622_Name = {
     Text = "Differential Engine"
@@ -17267,13 +17477,13 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
   },
   State_67624_Name = {Text = "Abandoned"},
   State_67625_Desc = {
-    Text = "When a Command Card first enters the Discard Pile each turn, shuffle a Temporary copy of it with Arithmetica Cost reduced by 1 into the Draw Pile."
+    Text = "When a Command Card you first played each turn enters the Discard Pile, shuffle a Temporary copy of it with its Arithmetica Cost reduced by 1 into the Draw Pile."
   },
   State_67625_Name = {
     Text = "Mute Jukebox"
   },
   State_67626_Desc = {
-    Text = "Max Arithmetica +1. When you play 2 cards with Arithmetica Costs higher than the previous card in succession, gain 1 Arithmetica."
+    Text = "Max Arithmetica +1. When 2 cards with Arithmetica Costs higher than the previous card are played in succession, gain 1 Arithmetica."
   },
   State_67626_Name = {
     Text = "Arcana Archive"
@@ -17300,7 +17510,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Signal Relay +β"
   },
   State_67636_Desc = {
-    Text = "Crit. DMG +15%. Guaranteed Critical Hits against Shielded enemies."
+    Text = "Crit. DMG +15%. Guaranteed Critical Hit against enemies with Shield."
   },
   State_67636_Name = {
     Text = "Principles of Aesthetics"
@@ -17360,7 +17570,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Enthralling Chime"
   },
   State_67650_Desc = {
-    Text = "\"Attack\"and \"Defense\"gain an additional 50 Keyflare. Each time you play a card with an Arithmetica Cost of 2 or more, draw a card with an Arithmetica Cost of 1 and reduce its cost to 0, up to 3 times per turn."
+    Text = "\"Strike\" and \"Defense\" generate +50 Keyflare. Every time a card with an Arithmetica Cost of 2 or more is played, draw a card with an Arithmetica Cost of 1 and reduce its cost to 0, up to 3 times per turn."
   },
   State_67650_Name = {
     Text = "Chrono Pendulum: Twins"
@@ -17377,8 +17587,8 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
   State_67653_Name = {
     Text = "Forsaken Blood"
   },
-  State_67654_Name = {
-    Text = "Trigger +[DescArg1]"
+  State_67654_Desc = {
+    Text = "Trigger +[DescArg1] <plural value=\"[DescArg1]\" singular=\"time\" plural=\"times\">"
   },
   State_67656_Desc = {
     Text = "Crit. Rate increased by 50%, <FragileIconKeywords:Fragile> self for 3 turns."
@@ -17397,7 +17607,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Chrono Pendulum: Eye"
   },
   State_67659_Desc = {
-    Text = "At turn start, obtain 2 Arithmetica for each enemy. When an enemy is killed by Active DMG, deal double excess DMG to other enemies as <BleedingIconKeywords:Bleed>."
+    Text = "At turn start, gain 2 Arithmetica for each enemy. When an enemy is killed by Active DMG, deal double excess DMG to other enemies as <BleedingIconKeywords:Bleed>."
   },
   State_67659_Name = {Text = "Mob Song +"},
   State_67660_Desc = {
@@ -17419,7 +17629,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Foreign Stamp Album"
   },
   State_67665_Desc = {
-    Text = "Max Arithmetica +2. After playing \"Strike\" or \"Defense,\" the corresponding Awakener gains 5 Aliemus. After releasing Exalt, gain 1 \"Strike\" of the corresponding Awakener with Exhaust and Fleeting attached. After releasing Posse, randomly gain a \"Defense\" with Exhaust and Fleeting."
+    Text = "Max Arithmetica +2. After playing \"Strike\" or \"Defense,\" the corresponding Awakener gains 5 Aliemus. After releasing Exalt, gain 1 \"Strike\" of the corresponding Awakener with Exhaust and Fleeting attached. After unleashing Posse, randomly gain a \"Defense\" with Exhaust and Fleeting."
   },
   State_67665_Name = {
     Text = "Chrono Pendulum: Wings"
@@ -17431,20 +17641,20 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Filigree Agate"
   },
   State_67667_Desc = {
-    Text = "After the turn ends, all Awakeners gain 5 Aliemus. For each remaining Arithmetica, all Awakeners gain an additional 3 Aliemus."
+    Text = "At turn end, all Awakeners gain 5 Aliemus. For every remaining Arithmetica, all Awakeners gain an additional 3 Aliemus."
   },
   State_67667_Name = {
     Text = "Proto Battery"
   },
   State_67668_Desc = {
-    Text = "Crit. DMG increased by 15%. \"Strike\" Crit. Rate increased by 40%."
+    Text = "Crit. DMG +15%. \"Strike\" Crit. Rate +40%."
   },
   State_67668_Name = {
     Text = "Ivory Raven Beak"
   },
   State_67669_Name = {Text = "Abandoned"},
   State_67670_Desc = {
-    Text = "After releasing an Exalt, draw 1 card. If HP is below 25%, draw an additional card."
+    Text = "After releasing Exalt, draw 1 card. If HP is below 25%, draw an additional card."
   },
   State_67670_Name = {
     Text = "Knowledge Wheel"
@@ -17459,7 +17669,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "The <WeaknessIconKeywords:Weakness> effect +8%, and the <VulnerabilityIconKeywords:Vulnerable> effect +25%. When applying <WeaknessIconKeywords:Weakness> or <VulnerabilityIconKeywords:Vulnerable>, temporarily steal [DescArg1] <PowerIconKeywords:STR> from the target."
   },
   State_67672_Name = {
-    Text = "Faded Photo +"
+    Text = "Faded Photo+"
   },
   State_67673_Desc = {
     Text = "Draw 1 card at turn start."
@@ -17468,7 +17678,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "True North Compass"
   },
   State_67674_Desc = {
-    Text = "Obtain [DescArg2]% <DeathResistanceIconKeywords:Death Resistance> each time you play a Command Card (each trigger of Death Resistance in this level will halve the gained Death Resistance). If your <DeathResistanceIconKeywords:Death Resistance> is greater than or equal to 100%, gain [DescArg1] Temporary <PowerIconKeywords:STR> instead."
+    Text = "Obtain [DescArg2]% <DeathResistanceIconKeywords:Death Resistance> each time you play a Command Card (each trigger of Death Resistance in this stage will halve the gained Death Resistance). If your <DeathResistanceIconKeywords:Death Resistance> is greater than or equal to 100%, gain [DescArg1] Temporary <PowerIconKeywords:STR> instead."
   },
   State_67674_Name = {
     Text = "Serpent's Husk"
@@ -17477,7 +17687,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "At turn end, if there is remaining Arithmetica, draw 2 extra cards next turn; if there are remaining cards in hand, gain 2 extra Arithmetica next turn."
   },
   State_67675_Name = {
-    Text = "Solar Disc+ +"
+    Text = "Solar Disc+"
   },
   State_67677_Desc = {
     Text = "When you inflict <WeaknessIconKeywords:Weakness>, gain [DescArg1] shield; when you inflict <VulnerabilityIconKeywords:Vulnerable>, gain [DescArg2] temp <PowerIconKeywords:STR>. If both effects are triggered within 1 turn, gain an additional [DescArg1] shield and [DescArg2] temp <PowerIconKeywords:STR>."
@@ -17497,11 +17707,11 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
   State_67704_Name = {
     Text = "Veil of the Nameless Deity"
   },
-  State_67796_Name = {
+  State_67796_Desc = {
     Text = "<TongxiaoKeywords:Omniscient Verity>: Restore after use and gain <Energy:[StateArg1]> Aliemus"
   },
   State_67841_WeaponDesc = {
-    Text = "Change the card's Arithmetica before playing"
+    Text = "Arithmetica changes before playing"
   },
   State_67844_Desc = {
     Text = "After taking Fatal DMG, recover all HP. Can be triggered @1 times. Currently triggered [DescArg1] <plural value=\"[DescArg1]\" singular=\"time\" plural=\"times\">."
@@ -17510,7 +17720,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Primordial Chaos"
   },
   State_67866_Name = {
-    Text = "<BleedingColour:Bleeding>"
+    Text = "<BleedingColour:Bleed>"
   },
   State_68298_Desc = {
     Text = "After receiving Fatal DMG, convert intention into \"Gaze of Deepspace\" and gain 80 stacks of Temporary Fortress, restoring all HP. Can trigger [DescArg1] <plural value=\"[DescArg1]\" singular=\"time\" plural=\"times\">. At turn end, remove 20 stacks of Fortress."
@@ -17523,13 +17733,13 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Ancient Chaos Debris"
   },
   State_68621_Desc = {
-    Text = "At battle start and at turn end, gain 2 stacks of Temporary <ResentChainsKeywords:Chains of Resentment>."
+    Text = "Gain 2 stacks of Temporary <ResentChainsKeywords:Chains of Resentment> at battle start and at turn end."
   },
   State_68621_Name = {
     Text = "Flow of Deceit"
   },
   State_68622_Desc = {
-    Text = "The STR effect applied by the Awakener -75%. Each time HP is lost, gain [DescArg1] Shield and 1 stack of Temporary Fortress."
+    Text = "The STR Generation of Awakeners -75%. Whenever HP is lost, gain [DescArg1] Shield and 1 stack of Temporary Fortress."
   },
   State_68622_Name = {
     Text = "Flow of Heresy"
@@ -17541,7 +17751,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Flow of Madness"
   },
   State_68624_Desc = {
-    Text = "At turn end, restore 10% of lost HP, and remove its own debuff & your buffs."
+    Text = "At turn end, restore 10% lost HP, remove debuffs from self and buffs from team."
   },
   State_68624_Name = {
     Text = "Flow of Birth"
@@ -17553,19 +17763,19 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Flow of Fear"
   },
   State_68627_Desc = {
-    Text = "At the start of the battle, gain 15 stacks of \"Temporary Barrier\". At turn end, gain 15 stacks of \"Temporary Barrier,\" applying \"Temporary Dissolve\" to 10 random cards."
+    Text = "At battle start, gain 15 stacks of \"Temporary Barrier.\" At turn end, gain 15 stacks of \"Temporary Barrier\" and apply \"Temporary Dissolve\" to 10 random cards."
   },
   State_68627_Name = {
     Text = "Flow of Scathe"
   },
   State_68632_Desc = {
-    Text = "The Arithmetica Cost of all Command Cards +1. At the end of every 3 turns, draw 1 \"Gradually Petrify\" into hand"
+    Text = "All Command Cards Arithmetica Cost +1. At the end of every 3 turns, add 1 \"Gradually Petrify\" to your hand."
   },
   State_68632_Name = {
     Text = "Flow of Sorrow"
   },
   State_68635_Name = {
-    Text = "Pure Silver Core· Fear"
+    Text = "Pure Silver Core: Fear"
   },
   State_68637_Desc = {
     Text = "When losing HP, lose the same amount of stacks. At 0 stacks, grant you 2 stacks of Temporary Barrier, and gain [DescArg1] Shield, [DescArg2] Temporary Fortress and regain [DescArg3] <plural value=\"[DescArg3]\" singular=\"stack\" plural=\"stacks\"> of Dimensional Barrier."
@@ -17574,7 +17784,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Dimensional Barrier"
   },
   State_68638_Name = {
-    Text = "Pure Silver Core· Heresy"
+    Text = "Pure Silver Core: Heresy"
   },
   State_68646_Desc = {
     Text = "Base DMG and Shield value increased by 200%, but will be exhausted after use."
@@ -17583,7 +17793,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "<RedQuality1:Temporary Dissolve>"
   },
   State_68647_Name = {
-    Text = "Pure Tone Core·Madness"
+    Text = "Pure Silver Core: Madness"
   },
   State_68680_Desc = {
     Text = "Remove Ancient Debris"
@@ -17613,10 +17823,10 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "<OrangeQuality:Undying Reign>"
   },
   State_70031_Desc = {
-    Text = "Team Unique: At the start of the battle, grant the \"Immortal Dominion\" effect to all Command Cards in the Draw Pile with Arithmetica consumption greater than or equal to 3. This card has the \"Retain\" effect. After being played, all Awakeners temporarily increase their Crit. Rate by <WeaponEffect_Num:[StateArg1]%> and remove \"Immortal Dominion.\" If the current Realm is Aequor, gain 1 Arithmetica after \"Immortal Dominion\" is removed."
+    Text = "Team Unique: At battle start, grant the \"Immortal Dominion\" effect to all Command Cards in the Draw Pile with Arithmetica consumption greater than or equal to 3. This card has the \"Retain\" effect. After being played, all Awakeners temporarily increase their Crit. Rate by <WeaponEffect_Num:[StateArg1]%> and remove \"Immortal Dominion.\" If the current Realm is Aequor, gain 1 Arithmetica after \"Immortal Dominion\" is removed."
   },
   State_70031_WeaponDesc = {
-    Text = "At the start of battle, grant all Command Cards in the wielder's Draw Pile with an Arithmetica Cost greater than or equal to 3 the \"Undying Reign\" effect: this card has \"Retain,\" and after playing it, all Awakeners temporarily gain a Crit. Rate increase of <WeaponEffect_Num:[StateArg1]%> and \"Undying Reign\" is removed. If the current realm is Aequor, obtain 1 Arithmetica after \"Undying Reign\" is removed."
+    Text = "At battle start, grant all Command Cards in the wielder's Draw Pile with an Arithmetica Cost greater than or equal to 3 the \"Undying Reign\" effect: this card has \"Retain,\" and after playing it, all Awakeners temporarily gain a Crit. Rate increase of <WeaponEffect_Num:[StateArg1]%> and \"Undying Reign\" is removed. If the current realm is Aequor, obtain 1 Arithmetica after \"Undying Reign\" is removed."
   },
   State_70182_Desc = {
     Text = "All Shield gained -[DescArg1]%."
@@ -17664,11 +17874,11 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
   },
   State_70330_Name = {Text = "Elation"},
   State_70346_Desc = {
-    Text = "Inflict <WeaknessIconKeywords:Weakness> to all enemies for [StateArg1] <plural value=\"[StateArg1]\" singular=\"turn\" plural=\"turns\">, and decrease their <PowerIconKeywords:STR> by [Exhaustion:StateArg3] this turn."
+    Text = "Inflict <WeaknessIconKeywords:Weakness> to all enemies for [StateArg1] <plural value=\"[StateArg1]\" singular=\"turn\" plural=\"turns\">, and decrease their <ExhaustionIconKeywords:STR> by [Exhaustion:StateArg3] this turn."
   },
   State_70346_Name = {Text = "Curse"},
   State_70347_Desc = {
-    Text = "Reduce all enemies' [Exhaustion:StateArg3] <PowerIconKeywords:STR> this turn."
+    Text = "Reduce all enemies' [Exhaustion:StateArg3] <ExhaustionIconKeywords:STR> this turn."
   },
   State_70347_Name = {Text = "Curse"},
   State_70374_Desc = {
@@ -17695,13 +17905,13 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "After using Embryo directly for the first time each turn, Active DMG dealt this turn will cause Bleed equivalent to 15/30% of the Damage."
   },
   State_70593_Desc = {
-    Text = "After playing a non-Derived Command Card, reduce the Arithmetica Cost of that card by 2 and shuffle 1/2 Temporary copies of it into the Draw Pile. This effect has a cooldown of 3 turns."
+    Text = "After playing a non-Derived Command Card, reduce the Arithmetica Cost of that card by 2 and shuffle 1/2 Temporary copies of it into the Draw Pile. 3-turn cooldown."
   },
   State_70594_Desc = {
-    Text = "At turn end, if in the Surging Tides stance, gain 32/64 Tentacle DMG, with a cooldown of 3 turns."
+    Text = "At turn end, if in the Surging Tides stance, gain 32/64 Tentacle DMG, 3-turn cooldown."
   },
   State_70595_Desc = {
-    Text = "At the start of the battle, apply 1280 Poison to all enemies, doubling the effect in Boss Battles."
+    Text = "At battle start, apply 1280 Poison to all enemies, doubling the effect in Boss Battles."
   },
   State_70598_Desc = {
     Text = "Whenever a card enters Ultra Space, if this card belongs to a different owner than other cards in Ultra Space, place 1/2 of the Inspiration in hand."
@@ -17779,7 +17989,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "At the beginning of the battle, increase the Tentacle Limit by 1/2 and gain 1/2 of a Tentacle."
   },
   State_70641_Desc = {
-    Text = "Gain 160/320 Shield from Annihilation, with a cooldown of 3 turns."
+    Text = "Gain 160/320 Shield from Annihilation, 3-turn cooldown."
   },
   State_70641_Name = {
     Text = "Hyperstring Pocketwatch"
@@ -17800,7 +18010,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "All Awakeners increase Base DMG by 30%."
   },
   State_70648_Desc = {
-    Text = "At the start of the battle, apply 640 Poison to all enemies, doubling the effect in Boss Battles."
+    Text = "At battle start, apply 640 Poison to all enemies, doubling the effect in Boss Battles."
   },
   State_70656_Desc = {
     Text = "\"Strike\" deals an additional 1/2 instance of DMG equal to 60% of the Awakener's Attack, triggering up to 3 times per turn."
@@ -17824,19 +18034,19 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Gain 16 STR after Keyflare Rouse."
   },
   State_70666_Desc = {
-    Text = "At the start of the battle, gain 100/200 Realm Mastery. Base Poison caused by all Awakeners and Poison caused by Relics increase by 10%/20%."
+    Text = "At battle start, gain 100/200 Realm Mastery. Base Poison caused by all Awakeners and Poison caused by Relics increase by 10%/20%."
   },
   State_70667_Desc = {
     Text = "Gain 4 Arithmetica after Keyflare Rouse."
   },
   State_70670_Desc = {
-    Text = "At the start of the battle, gain 320 Counter. In Boss Battles, the effect is doubled."
+    Text = "At battle start, gain 320 Counter. In Boss Battles, the effect is doubled."
   },
   State_70671_Desc = {
     Text = "After entering the Ultra Round, the first non-Derived Command Card played will additionally activate 1/2 times."
   },
   State_70678_Desc = {
-    Text = "At the start of the battle, gain 640 Counter. In Boss Battles, the effect is doubled."
+    Text = "At battle start, gain 640 Counter. In Boss Battles, the effect is doubled."
   },
   State_70681_Desc = {
     Text = "All Awakeners increase Base DMG by 60%."
@@ -17845,7 +18055,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "When the number of cards in hand is less than or equal to 2, draw 1/2 cards. This effect can be triggered up to 2 times per turn."
   },
   State_70683_Desc = {
-    Text = "The Awakener with the lowest Aliemus gains 50/100 Aliemus, with a cooldown of 3 turns."
+    Text = "The Awakener with the lowest Aliemus gains 50/100 Aliemus, 3-turn cooldown."
   },
   State_70684_Desc = {
     Text = "At turn start, if HP is below 25%, gain 72/144 Temporary STR."
@@ -17863,7 +18073,7 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Apply 832 Poison to all enemies after Keyflare Rouse."
   },
   State_70690_Desc = {
-    Text = "At the start of the battle, gain 100/200 Realm Mastery. The base Counter caused by all Awakeners and the Counter caused by Relics increase by 10%/20%."
+    Text = "At battle start, gain 100/200 Realm Mastery. The Base Counter caused by all Awakeners and the Counter caused by Relics increase by 10%/20%."
   },
   State_70691_Desc = {
     Text = "Gain 4/8 Temporary STR each time DMG is dealt, triggering up to 15 times per turn."
@@ -17881,19 +18091,19 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Gain 208 Counter after Keyflare Rouse."
   },
   State_70698_Desc = {
-    Text = "Defense gains 200/400 Temporary counters, triggered a maximum of 3 times per turn."
+    Text = "Defense gains 200/400 Temporary counters, triggers up to 3 times per turn."
   },
   State_70804_Name = {
-    Text = "Life-and-Death Time Limit"
+    Text = "Life & Death"
   },
   State_70805_Desc = {
-    Text = "At the start of the battle, apply 1/2 stacks of Weakness to all enemies, doubling the effect on Bosses. All Awakeners increase their Base DMG by 15%/30%."
+    Text = "At battle start, inflict 1/2 stacks of Weakness on all enemies, doubling the effect on Bosses. All Awakeners increase their Base DMG by 15%/30%."
   },
   State_70806_Name = {
     Text = "Guardian hand+"
   },
   State_70808_Desc = {
-    Text = "In Tranquil Sea Stance, inflict 64/128 Drain on all enemies. 3 turns cooldown."
+    Text = "In Tranquil Sea Stance, inflict 64/128 Drain on all enemies. 3-turn cooldown."
   },
   State_70809_Desc = {
     Text = "At turn start, if HP is below 25%, gain 100/200 Shield."
@@ -17902,32 +18112,28 @@ After one of the wielder's cards is played, the Crit. Rate & Crit. DMG of, Aliem
     Text = "Guardian Hand"
   },
   State_70810_Desc = {
-    Text = "Activate all Tentacle attacks on enemies immediately using the Anger Wave stance 1/2 times, with a 3-turn cooldown."
+    Text = "Activate all Tentacle attacks on enemies immediately using the Anger Wave stance 1/2 times, 3-turn cooldown."
   },
   State_70812_Desc = {
-    Text = "At the start of the battle, apply 1/2 stack of Vulnerable to all enemies, doubling the effect on Bosses. All Awakeners increase their Base DMG by 15%/30%."
+    Text = "At battle start, apply 1/2 stack of Vulnerable to all enemies, doubling the effect on Bosses. All Awakeners increase their Base DMG by 15%/30%."
   },
   State_70832_Desc = {
-    Text = "Team Unique: At the start of the battle, the equipped gains Aliemus equal to <WeaponEffect_Num:[StateArg1]%> of the wielder Aliemus Regen. After the equipped releases Exalt for the first time in each battle, this effect repeats once."
+    Text = "Team Unique: At battle start, the wielder gains Aliemus equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's Aliemus Regen. After the wielder releases Exalt for the first time in each battle, this effect repeats once."
   },
   State_70832_WeaponDesc = {
-    Text = "At the start of battle, the wielder gains Exalt equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's Aliemus Regen (<WeaponEffect_Num:[DescArg1]>). After the wielder releases Exalt for the first time in each battle, this effect repeats once."
+    Text = "At battle start, the wielder gains Exalt equal to <WeaponEffect_Num:[StateArg1]%> of the wielder's Aliemus Regen (<WeaponEffect_Num:[DescArg1]>). After the wielder releases Exalt for the first time in each battle, this effect repeats once."
   },
   State_70835_Desc = {
-    Text = [[
-<IntoxicationIconKeywords:Poison> inflicted, Aliemus generated, and HP recovered by the wielder each +<WeaponEffect_Num:[StateArg1]%>.
-After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg2]%> of the Aliemus consumed by that Exalt. <Italic:(Aliemus generation bonuses, such as this Wheel, can affect this amount.)>]]
+    Text = "Team Unique: The wielder's Poison Infliction, Aliemus Generation, and HP Recovery each +<WeaponEffect_Num:[StateArg1]%>. After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg2]%> of the Aliemus consumed by that Exalt. <Italic:(Aliemus generation bonuses, such as this Wheel, can affect this amount.)>"
   },
   State_70835_WeaponDesc = {
-    Text = [[
-<IntoxicationIconKeywords:Poison> inflicted, Aliemus generated, and HP recovered by the wielder each +<WeaponEffect_Num:[StateArg1]%>.
-After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg2]%> of the Aliemus consumed by that Exalt. <Italic:(Aliemus generation bonuses, such as this Wheel, can affect this amount.)>]]
+    Text = "The wielder's Poison Infliction, Aliemus Generation, and HP Recovery each +<WeaponEffect_Num:[StateArg1]%>. After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg2]%> of the Aliemus consumed by that Exalt. <Italic:(Aliemus generation bonuses, such as this Wheel, can affect this amount.)>"
   },
   State_70989_Desc = {
-    Text = "After using Exalt 4 times in one turn, gain 3/6 Arithmetica, with a cooldown of 3 turns."
+    Text = "After using Exalt 4 times in one turn, gain 3/6 Arithmetica, 3-turn cooldown."
   },
   State_71001_Desc = {
-    Text = "After playing 4 Command Cards belonging to different Awakeners in one turn, all Awakeners gain 20/40 Aliemus, with a cooldown of 3 turns."
+    Text = "After playing 4 Command Cards belonging to different Awakeners in one turn, all Awakeners gain 20/40 Aliemus, 3-turn cooldown."
   },
   State_71153_Desc = {
     Text = "At turn start, Caecus gains 15 Aliemus. When Caecus gains Shield, he regains 50% of the Shield amount as HP."
@@ -17942,7 +18148,7 @@ After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg
     Text = "At turn start, Agrippa gains 15 Aliemus. \"Reluctant Alms\" will also reduce Agrippa's Arithmetica Cost by 1 for this turn, triggering a maximum of once per turn."
   },
   State_71157_Desc = {
-    Text = "At turn start, Sanga gains 15 Aliemus. At the start of the battle, grant all of Sanga's Command Cards Retain and Prepare 1, and gain 24 Shield."
+    Text = "At turn start, Sanga gains 15 Aliemus. At battle start, grant all of Sanga's Command Cards Retain and Prepare 1, and gain 24 Shield."
   },
   State_71157_Name = {
     Text = "Dimensional Image: Sanga"
@@ -17960,7 +18166,7 @@ After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg
     Text = "At turn start, Faint gains 15 Aliemus. Each time Death Resistance is triggered, it increases the Shield, Counter, and HP recovery effects caused by Faint during this exploration by 20%, up to 5 times."
   },
   State_71162_Desc = {
-    Text = "At turn start, Goliath gains 15 Aliemus. If Goliath deals DMG 3 times within 1 turn, the DMG dealt by Goliath in this battle gains an additional 1× STR bonus, with a 3-turn cooldown."
+    Text = "At turn start, Goliath gains 15 Aliemus. If Goliath deals DMG 3 times within 1 turn, the DMG dealt by Goliath in this battle gains an additional 1× STR bonus, 3-turn cooldown."
   },
   State_71163_Desc = {
     Text = "At turn start, Helot: Catena gains 15 Aliemus. Helot: Catena's Active DMG applies an additional 20% Bleeding, and killing an enemy inflicts Bleeding equal to the excess DMG on other enemies."
@@ -17996,7 +18202,7 @@ After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg
     Text = "At turn start, Nautila gains 15 Aliemus. After using Nautila's \"Exalt,\" she gains Counter equal to 50% of the current Shield, triggered up to 1 time per turn."
   },
   State_71177_Desc = {
-    Text = "At turn start, Liz gains 15 Aliemus. Cards discarded by \"Dance to Destruction\" gain an extra effect once, with a cooldown of 3 turns."
+    Text = "At turn start, Liz gains 15 Aliemus. Cards discarded by \"Dance to Destruction\" gain an extra effect once, 3-turn cooldown."
   },
   State_71178_Desc = {
     Text = "At turn start, Ramona gains 15 Aliemus. Every 3rd Command Card played by Ramona grants an additional effect 1 time."
@@ -18014,7 +18220,7 @@ After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg
     Text = "At turn start, Hameln gains 15 Aliemus. The Arithmetica Cost of \"Soul Overture\" -1, and the Base DMG count +1."
   },
   State_71183_Desc = {
-    Text = "At turn start, Thais gains 15 Aliemus. After playing 3 Command Cards in one turn, Thais gains 1 \"Scion of Purity\" and 72 Temporary STR, with a cooldown of 3 turns."
+    Text = "At turn start, Thais gains 15 Aliemus. After playing 3 Command Cards in one turn, Thais gains 1 \"Scion of Purity\" and 72 Temporary STR, 3-turn cooldown."
   },
   State_71187_Desc = {
     Text = "At turn start, Celeste gains 15 Aliemus. Before turn end, for each Command Card of Celeste in hand, 1 Tentacle attacks an enemy and restores 8 HP."
@@ -18068,17 +18274,20 @@ After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg
     Text = "DMG Amplification +[StateArg1]% for [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\">."
   },
   State_71279_Name = {Text = "Elation"},
-  State_71503_Name = {
-    Text = "\"Final Form\": Draw 3 additional cards, gain 3 Arithmetica, trigger [DescArg1]% of all enemies' <IntoxicationIconKeywords:Poison>, increase Doll: Inferno's Aliemus Limit by 50, up to 3 times"
+  State_71503_Desc = {
+    Text = "\"Finale Form\": Draw 3 additional cards, gain 3 Arithmetica, trigger [DescArg1]% of all enemies' <IntoxicationIconKeywords:Poison>, increase Doll: Inferno's Aliemus Limit by 50, up to 3 times"
   },
   State_71581_Name = {
     Text = "Soulforge Aptitude"
   },
   State_71589_Name = {
-    Text = "Trigger 1 Tentacle Attack against the enemy and restore 8."
+    Text = "Command 1 Tentacle to attack and recover 8 HP."
+  },
+  State_71605_Desc = {
+    Text = "Gain [StateArg1] Shield"
   },
   State_71605_Name = {
-    Text = "Gain [StateArg1] Shield"
+    Text = "<OrangeQuality:Dimensional Image: Sanga>"
   },
   State_71650_Desc = {
     Text = "Upon death, revive and summon different numbers of clones. Surprisingly, it does not gain any Fortress or Immunity effects upon revival. The effect can still be triggered [Layer] <plural value=\"[Layer]\" singular=\"time\" plural=\"times\">."
@@ -18199,19 +18408,19 @@ After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg
   State_72137_Name = {
     Text = "Arithmetica Overflow"
   },
-  State_72206_Name = {
+  State_72206_Desc = {
     Text = "Research Progress \"[DescArg1]/15\""
   },
-  State_72208_Name = {
+  State_72208_Desc = {
     Text = "Research Progress \"[DescArg1]/2\""
   },
-  State_72212_Name = {
+  State_72212_Desc = {
     Text = "Research Progress \"[DescArg1]/10\""
   },
-  State_72213_Name = {
+  State_72213_Desc = {
     Text = "Research Progress \"[DescArg1]/30\""
   },
-  State_72220_Name = {
+  State_72220_Desc = {
     Text = "Research Progress \"[DescArg1]/5\""
   },
   State_73518_Desc = {
@@ -18225,7 +18434,7 @@ After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg
     Text = "\"Connector\""
   },
   State_73533_Desc = {
-    Text = "No longer discard cards at the end of turns. At the start of the battle, set your Hand Limit to 8."
+    Text = "No longer discard cards at the end of turns. At battle start, set your Hand Limit to 8."
   },
   State_73533_Name = {
     Text = "Hive Resonance"
@@ -18273,7 +18482,7 @@ After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg
     Text = "Accessory Organic Form Effect"
   },
   State_73664_WeaponDesc = {
-    Text = "After the wielder uses Exalt, their Shield and Healing Amp. are doubled this turn."
+    Text = "After the wielder releases Exalt, their Shield and Healing Amp. are doubled this turn."
   },
   State_74012_Desc = {
     Text = "Deal [StateArg1]% of all enemies' max HP as <FixedDamage:Pure DMG> (minimum [DescArg1]). After use, \"Doll: Inferno\"'s specific skill changes to \"Finale.\""
@@ -18299,6 +18508,9 @@ After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg
   State_74015_Name = {
     Text = "Illusion's End"
   },
+  State_74016_Name = {
+    Text = "(Deprecated)"
+  },
   State_74019_Desc = {
     Text = "All Awakeners' Poison, Counter, and Base DMG +[Layer]%."
   },
@@ -18311,7 +18523,7 @@ After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg
   State_74142_Name = {
     Text = "Soulforge Aptitude"
   },
-  State_74219_Name = {
+  State_74219_Desc = {
     Text = "Returns to your hand after playing"
   },
   State_74273_Desc = {
@@ -18329,7 +18541,7 @@ After the wielder Exalts, they gain Aliemus equal to <WeaponEffect_Num:[StateArg
   State_74788_Desc = {
     Text = [[
 Existence Paradox: At the start of the exploration, 75% of Death Resistance is converted into Max HP bonus, with a maximum conversion of 300% Death Resistance, increasing Max HP by up to 10%. Each time Death Resistance is triggered, an additional "Silver Key Gleam" is added to the hand. 
-Bottomless Scar: In Boss Battles, for every 100% of the HP limit reached by our side's healing received, the subsequent healing effects -25%, but the total Death Resistance +25%, triggering up to 3 times. 
+Bottomless Scar: In Boss Battles, for every 100% of the HP limit reached by our side's HP Recovery received, the subsequent HP Recovery effects -25%, but the total Death Resistance +25%, triggering up to 3 times. 
 Prismatic Lens: At the start of the turn, if Counter exceeds 750% of the HP limit, the excess stacks are halved, and Permanent Counter can stack up to 2250% of the HP limit; if the enemy is Poisoned exceeding 1000% of the HP limit, the excess stacks are halved, and Poison can stack up to 3000% of the HP limit. The Awakener's damage bonus from Counter -70%, but all Poison and Counter damage dealt +10%. At the start of the enemy's turn, for each Gnosis activated, gain 25% of the current Permanent Counter as Temporary Counter, and trigger 25% Poison on all enemies. 
 Light Cone of Fate: The number of turns for ordinary Monsters to release "Gaze" is changed to 6 turns. All battles have a limit of 15 turns, but at the start of the 15th turn, add a "Light Cone Boundary" to the hand: Max out Keyflare and all Awakeners' Aliemus.]]
   },
@@ -18346,34 +18558,26 @@ Aliemus Harmony: Effect of increased Aliemus % is halved. Each Exalt raises the 
   State_74791_Name = {
     Text = "Harmony of the Keyflare"
   },
-  State_74809_Name = {
-    Text = "\"Final Form\": Draw 3 additional cards, gain 3 Arithmetica, trigger [DescArg1]％ <IntoxicationIconKeywords:Poison> on all enemies, increase the Aliemus Limit of \"Doll: Inferno\" by 50, up to 3 times"
+  State_74809_Desc = {
+    Text = "\"Finale Form\": Draw 3 additional cards, gain 3 Arithmetica, trigger [DescArg1]% of all enemies' <IntoxicationIconKeywords:Poison>, increase Doll: Inferno's Aliemus Limit by 50, up to 3 times"
   },
-  State_74826_Name = {
-    Text = "Randomly deal [DescArg1] <FixedDamage:Pure DMG> [DescArg2] <plural value=\"[DescArg2]\" singular=\"time\" plural=\"times\"> (benefits from 1× <PowerIconKeywords:STR>)"
+  State_74826_Desc = {
+    Text = "Randomly deal [DescArg1] <FixedDamage:Pure DMG> [DescArg2] <plural value=\"[DescArg2]\" singular=\"time\" plural=\"times\"> (benefits from 1× STR)"
   },
-  State_74827_Name = {
-    Text = [[
-
-Gain +[DescArg1]% Temporary Crit. Rate & Crit. DMG]]
+  State_74827_Desc = {
+    Text = "Gain +[DescArg1]% Temporary Crit. Rate & Crit. DMG"
   },
-  State_74828_Name = {
-    Text = [[
-
-Inflict [DescArg1] <IntoxicationIconKeywords:Poison> on all enemies]]
+  State_74828_Desc = {
+    Text = "Inflict [DescArg1] Poison on all enemies"
   },
-  State_74829_Name = {
+  State_74829_Desc = {
     Text = "Deal <FixedDamage:Pure DMG> to all enemies equal to [DescArg1]% of their missing HP"
   },
-  State_74830_Name = {
-    Text = [[
-
-Gain [DescArg1] <PowerIconKeywords:STR>]]
+  State_74830_Desc = {
+    Text = "Gain [DescArg1] STR"
   },
-  State_74831_Name = {
-    Text = [[
-
-Grant all Awakeners <Energy:[DescArg1]> Aliemus]]
+  State_74831_Desc = {
+    Text = "Grant all Awakeners [DescArg1] Aliemus"
   },
   State_74847_Desc = {
     Text = "Team Unique: The Base DMG dealt by the first Command Card used by the wielder each turn +<WeaponEffect_Num:[StateArg1]%>. If they enter the Ultra space, the wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus."
@@ -18381,56 +18585,38 @@ Grant all Awakeners <Energy:[DescArg1]> Aliemus]]
   State_74847_WeaponDesc = {
     Text = "The Base DMG dealt by the first Command Card used by the wielder each turn +<WeaponEffect_Num:[StateArg1]%>. If they enter the Ultra Space, the wielder gains <WeaponEffect_Num:[StateArg2]> Aliemus."
   },
-  State_74879_Name = {
-    Text = [[
-
-Gain [DescArg1] Arithmetica]]
+  State_74879_Desc = {
+    Text = "Gain [DescArg1] Arithmetica"
   },
-  State_74881_Name = {
-    Text = [[
-
-Grant a chosen Awakener <Energy:[DescArg1]> Aliemus]]
+  State_74881_Desc = {
+    Text = "Grant a chosen Awakener [DescArg1] Aliemus"
   },
-  State_74882_Name = {
-    Text = [[
-
-Gain [DescArg1] <ProficientInRealmsIconKeywords:Realm Mastery>]]
+  State_74882_Desc = {
+    Text = "Gain [DescArg1] Realm Mastery"
   },
-  State_74883_Name = {
-    Text = [[
-
-The next [DescArg1] Command Cards played will grant an extra <Posse:[DescArg2]> Keyflare]]
+  State_74883_Desc = {
+    Text = "The next [DescArg1] Command Cards played will grant extra [DescArg2] Keyflare"
   },
-  State_74884_Name = {
-    Text = [[
-
-<RetaliateIconKeywords:Counter> gained and <IntoxicationIconKeywords:Poison> & <BleedingIconKeywords:Bleed> inflicted each +[DescArg1]% this turn]]
+  State_74884_Desc = {
+    Text = "Counter gained and Poison & Bleed inflicted each +[DescArg1]% this turn"
   },
-  State_74885_Name = {
-    Text = [[
-
-Grant all Awakeners <Energy:[DescArg1]> Aliemus]]
+  State_74885_Desc = {
+    Text = "Grant all Awakeners [DescArg1] Aliemus"
   },
-  State_74887_Name = {
-    Text = [[
-
-Gain <Block:[DescArg1]> Shield]]
+  State_74887_Desc = {
+    Text = "Gain [DescArg1] Shield"
   },
-  State_74888_Name = {
-    Text = [[
-
-Increase <DeathResistanceIconKeywords:Death Resistance> by +[DescArg1]%]]
+  State_74888_Desc = {
+    Text = "Increase Death Resistance by +[DescArg1]%"
   },
-  State_74889_Name = {
-    Text = [[
-
-Gain [DescArg1] <RetaliateIconKeywords:Counter>]]
+  State_74889_Desc = {
+    Text = "Gain [DescArg1] Counter"
   },
-  State_74890_Name = {
+  State_74890_Desc = {
     Text = "Steal [DescArg1] Temp. STR from All"
   },
-  State_74891_Name = {
-    Text = "Randomly deal [DescArg1] <FixedDamage:Pure DMG> [DescArg2] <plural value=\"[DescArg2]\" singular=\"time\" plural=\"times\"> (benefits from 1× <PowerIconKeywords:STR>)"
+  State_74891_Desc = {
+    Text = "Randomly deal [DescArg1] <FixedDamage:Pure DMG> [DescArg2] <plural value=\"[DescArg2]\" singular=\"time\" plural=\"times\"> (benefits from 1× STR)"
   },
   State_74910_Desc = {
     Text = "Team Unique: If the wielder is the Awakener \"Ramona,\" the Affinity gained upon completing the stage +<WeaponEffect_Num:[StateArg1]%>."
@@ -18521,10 +18707,10 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
     Text = "After the level starts, gain <WeaponEffect_Num:[StateArg1]> Keyflare. After the Boss Battle starts, gain 2 Arithmetica. In \"Astral Reign,\" the effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\""
   },
   State_76286_Desc = {
-    Text = "Team Unique: Rest Areas provide an additional option: Destroy up to 3 Symptom cards, obtain <WeaponEffect_Num:[StateArg1]> Black Sigils. In \"Astral Reign,\" this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\""
+    Text = "Team Unique: Rest Areas provide an additional option: Destroy up to 3 Symptom Cards, obtain <WeaponEffect_Num:[StateArg1]> Black Sigils. In \"Astral Reign,\" this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\""
   },
   State_76286_WeaponDesc = {
-    Text = "Rest Areas provide an additional option: Destroy up to 3 Symptom cards, obtain <WeaponEffect_Num:[StateArg1]> Black Sigils. In \"Astral Reign,\" this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\""
+    Text = "Rest Areas provide an additional option: Destroy up to 3 Symptom Cards, obtain <WeaponEffect_Num:[StateArg1]> Black Sigils. In \"Astral Reign,\" this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\""
   },
   State_76287_Desc = {
     Text = "Team Unique: After a normal battle ends, the number of available Orisons becomes 4. Orisons on the wielder's cards has a <WeaponEffect_Num:[StateArg1]%> chance to upgrade to Advanced. In \"Astral Reign,\" this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\""
@@ -18593,7 +18779,7 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
     Text = "Bottomless Scar"
   },
   State_76430_Name = {
-    Text = "Dimensional Image·Lily"
+    Text = "Dimensional Image: Lily"
   },
   State_76433_Name = {
     Text = "Arithmetica Harmony"
@@ -18607,7 +18793,7 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
   State_76435_Name = {
     Text = "Prismatic Lens"
   },
-  State_76528_Name = {
+  State_76528_Desc = {
     Text = "This card counts as a \"Strike\""
   },
   State_76529_Desc = {
@@ -18653,7 +18839,7 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
     Text = "Overclock Paralysis"
   },
   State_78694_Desc = {
-    Text = "Gain [Arg1] STR At battle start. At turn start, for each [Arg2] Permanent STR, gain [Arg3] Temporary STR, up to [Arg4] Temporary STR, and lose half of the Temporary STR gained by that Relic at turn end."
+    Text = "Gain [Arg1] STR at battle start. At turn start, for every [Arg2] permanent STR, gain [Arg3] Temporary STR, up to [Arg4] Temporary STR, and lose Shield equals to half of the Temporary STR gained by that Relic at turn end."
   },
   State_78696_Desc = {
     Text = "After using Keyflare Rouse, select [Arg1] \"Skill\" of the corresponding Awakener to Exhaust, and shuffle [Arg2] <plural value=\"[Arg2]\" singular=\"copy\" plural=\"copies\"> with Exhaust into the Draw Pile."
@@ -18674,10 +18860,10 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
     Text = "At turn start, if there are more than [Arg1] Permanent Tentacles, lose [Arg2] Tentacles to gain [Arg3] Temporary Tentacles; otherwise, gain [Arg4] Temporary Tentacles."
   },
   State_78702_Desc = {
-    Text = "After using Keyflare Rouse, consume an additional [Arg1] Keyflare, reducing the Arithmetica exhaustion of the received Rouse card to 0. Upon playing, the corresponding Awakener gains an additional [Arg2] Aliemus."
+    Text = "After Keyflare Rouse, additionally consumes [Arg1] Keyflare to make the Arithmetica Cost of gained Rouse cards 0. Playing it causes the corresponding Awakener to additionally gain [Arg2] Aliemus."
   },
   State_78703_Desc = {
-    Text = "At the start of the battle, inflict [Arg1] Poison on all enemies. Before each turn start, remove [Arg2]% of the enemy's Poison and inflict [Arg3]% of the removed amount as Bleeding."
+    Text = "At battle start, inflict [Arg1] Poison on all enemies. Before each turn start, remove [Arg2]% of the enemy's Poison and inflict [Arg3]% of the removed amount as Bleeding."
   },
   State_78710_Desc = {
     Text = "For each Command Card played, the corresponding Awakener's Final DMG for that turn +[Arg1]%, but they lose [Arg2] Aliemus. This effect can trigger up to [Arg3] <plural value=\"[Arg3]\" singular=\"time\" plural=\"times\"> per turn."
@@ -18689,7 +18875,7 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
     Text = "At turn start, gain [Arg1] Counter. After using Exalt [Arg2] <plural value=\"[Arg2]\" singular=\"time\" plural=\"times\"> in one turn, remove [Arg3]% of Permanent Counter, and gain [Arg4]% of the removed amount as Temporary Counter. Cooldown: [Arg5] <plural value=\"[Arg5]\" singular=\"turn\" plural=\"turns\">."
   },
   State_78781_Desc = {
-    Text = "Inflict an amount of Temporary <ExhaustionIconKeywords:STR▼> and gain an equivalent amount of Temporary <PowerIconKeywords:STR>."
+    Text = "Inflict an amount of Temporary STR▼ and gain an equivalent amount of Temporary STR."
   },
   State_78781_Name = {
     Text = "<TouquKeywords:Steal>"
@@ -18714,13 +18900,13 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
     Text = "The wielder's Exalt Base DMG +<WeaponEffect_Num:[StateArg1]%>, and Keyflare Regen +<WeaponEffect_Num:[DescArg1]%>. After entering Ultra Round, all Awakeners obtain <WeaponEffect_Num:[StateArg4]> Aliemus. After releasing \"Annihilation,\" the wielder obtains <WeaponEffect_Num:[StateArg3]> Aliemus."
   },
   State_80174_Desc = {
-    Text = "Team Unique: Increases the wielder's Keyflare Regen by <WeaponEffect_Num:[StateArg1]%>. At the start of the first battle, apply 1 stack of weakness and vulnerability to all enemies."
+    Text = "Team Unique: Increases the wielder's Keyflare Regen by <WeaponEffect_Num:[StateArg1]%>. At the start of the first battle, inflict 1 stack of Weakness and Vulnerable on all enemies."
   },
   State_80174_WeaponDesc = {
     Text = "Increases the wielder's Keyflare Regen by <WeaponEffect_Num:[DescArg1]>. At the start of the first battle, inflict 1 stack of Weakness and Vulnerable on all enemies."
   },
   State_80207_Desc = {
-    Text = "A card's Quasar effects will trigger if it triggers \"<SingularityKeywords3:Dimension Shuttle>\" when played. This card's Arithmetica Cost reduces by 1 when it's pulled from Ultra Space."
+    Text = "A card's Quasar effects will trigger if it triggers \"Dimension Shuttle\" when played. This card's Arithmetica Cost reduces by 1 when it's pulled from Ultra Space."
   },
   State_80207_Name = {
     Text = "<WormholeKeywords:Quasar>"
@@ -18809,13 +18995,13 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
     Text = "Hive Empathy: Fission"
   },
   State_80785_Desc = {
-    Text = "STR Reduction only takes 50% effect on this enemy. Each time the player uses Exalt, gain 1 stack of \"Temporary <MadnessIconKeywords:Madness>.\""
+    Text = "STR Reduction only takes 50% effect on this enemy. Each time the player releases Exalt, gain 1 stack of \"Temporary <MadnessIconKeywords:Madness>.\""
   },
   State_80785_Name = {
     Text = "Hive Empathy: Dimension"
   },
   State_80788_Desc = {
-    Text = "STR Reduction only takes 25% effect on this enemy. Each time the player uses Exalt, gain 1 stack of \"Temporary <MadnessIconKeywords:Madness>.\""
+    Text = "STR Reduction only takes 25% effect on this enemy. Each time the player releases Exalt, gain 1 stack of \"Temporary <MadnessIconKeywords:Madness>.\""
   },
   State_80788_Name = {
     Text = "Hive Empathy: Dimension"
@@ -18836,17 +19022,11 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
   State_80792_Name = {
     Text = "Hive Empathy: Dimension"
   },
-  State_80794_Desc = {
-    Text = "Cards cannot be played and remain in hand at turn end."
-  },
-  State_80794_Name = {
-    Text = "<Boundkeywords:Binding>"
-  },
   State_80807_Desc = {
     Text = "When the fifth turn begins or is about to die, remove all other enemies and switch the intention to \"Metamorphosis Moment\"."
   },
   State_80807_Name = {
-    Text = "Moment of Transformation"
+    Text = "Metamorphosis Moment"
   },
   State_80809_Desc = {
     Text = "At turn end, cards with Fleeting in hand will be discarded."
@@ -18855,7 +19035,7 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
     Text = "<PVPVoidKeyColour:Fleeting>"
   },
   State_80810_Desc = {
-    Text = "After suffering Active DMG or Tentacle DMG, remove an equivalent amount of \"Ancient Embers\" and lose 300% of the removal amount in HP; when suffering other types Damage, remove half. The number of \"Ancient Embers\" resets each turn."
+    Text = "After suffering Active DMG or Tentacle DMG, remove an equivalent amount of \"Ancient Embers\" and lose 300% of the removal amount in HP; when suffering other types of DMG, remove half. The number of \"Ancient Embers\" resets each turn."
   },
   State_80810_Name = {
     Text = "Ancient Embers"
@@ -18933,7 +19113,7 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
     Text = "At turn start, choose 1 Awakener, sealing all their cards and Exalt for 3 turns."
   },
   State_81331_Name = {
-    Text = "Consciousness Imprisonment"
+    Text = "Mind Incarceration"
   },
   State_81340_Desc = {
     Text = "This card is sealed and cannot be played until [Layer] <plural value=\"[Layer]\" singular=\"turn\" plural=\"turns\"> later when the seal is lifted."
@@ -19080,7 +19260,7 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
   State_84140_Name = {
     Text = "Clamorous Ocean"
   },
-  State_84184_Name = {
+  State_84184_Desc = {
     Text = "Enjoys an additional [Layer]% STR bonus"
   },
   State_84255_Desc = {
@@ -19090,19 +19270,19 @@ Archive Mark: For each Posse the Keeper has, the "Esoteric Research" and "Occult
     Text = "Navigator at Sea"
   },
   State_84255_WeaponDesc = {
-    Text = "At the start of battle, obtain <WeaponEffect_Num:[Block:DescArg1]> Shield. After triggering Death Resistance, trigger this effect again at the start of next turn."
+    Text = "At battle start, obtain <WeaponEffect_Num:[Block:DescArg1]> Shield. After triggering Death Resistance, trigger this effect again at the start of next turn."
   },
   State_84257_Desc = {
     Text = [[
 Team Unique: Shield gained from the wielder's Exalt +<WeaponEffect_Num:[StateArg1]%>.
 After the wielder Exalts, all Awakeners gain +<WeaponEffect_Num:[StateArg2]%> Temp. Crit. DMG, and another +1% for each Tentacle.
-The first time <DeathResistanceIconKeywords:Death Resistance> triggers each investigation, recover <WeaponEffect_Num:[StateArg3]%> of Max HP at the start of your next turn.]]
+The first time Death Resistance triggers each investigation, recover <WeaponEffect_Num:[StateArg3]%> of Max HP at the start of your next turn.]]
   },
   State_84257_WeaponDesc = {
     Text = [[
 Shield gained from the wielder's Exalt +<WeaponEffect_Num:[StateArg1]%>.
 After the wielder Exalts, all Awakeners gain +<WeaponEffect_Num:[StateArg2]%> Temp. Crit. DMG, and another +1% for each Tentacle.
-The first time <DeathResistanceIconKeywords:Death Resistance> triggers during this investigation, recover <WeaponEffect_Num:[StateArg3]%> of Max HP at the start of your next turn.]]
+The first time Death Resistance triggers during this investigation, recover <WeaponEffect_Num:[StateArg3]%> of Max HP at the start of your next turn.]]
   },
   State_84272_Desc = {
     Text = "<PVPWeaponKeywords:Wheel of Destiny>: At turn end, restore HP to the ally that has lost the most HP <Heal:[Heal:StateArg1]>."
@@ -19127,13 +19307,13 @@ The first time <DeathResistanceIconKeywords:Death Resistance> triggers during th
     Text = "Sunken in the Profound"
   },
   State_84375_Desc = {
-    Text = "At turn start, gain <Block:[Layer]> Shield."
+    Text = "At turn start, gain [Layer] Shield."
   },
   State_84375_Name = {
     Text = "Navigator at Sea"
   },
   State_84376_Desc = {
-    Text = "At turn start, recover <Heal:[Layer]> HP."
+    Text = "At turn start, recover [Layer] HP."
   },
   State_84376_Name = {
     Text = "Flamebound Navigator"
@@ -19167,7 +19347,7 @@ The first time <DeathResistanceIconKeywords:Death Resistance> triggers during th
     Text = "\"Unyielding Heart\""
   },
   State_89447_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Hand Limit +[StateArg3]. After Exalt, the Skill Card with [StateArg1] base Arithmetica Cost in hand costs -[StateArg2] Arithmetica. Gain [StateArg1] Arithmetica after \"Exalt\"."
+    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Hand Limit +[StateArg3]. After Exalt, the Skill Card with [StateArg1] base Arithmetica Cost in hand costs -[StateArg2] Arithmetica."
   },
   State_89447_Name = {
     Text = "Unbearable Freedom"
@@ -19195,9 +19375,9 @@ The first time <DeathResistanceIconKeywords:Death Resistance> triggers during th
 
 <Blue:Existence Paradox:> At the start of exploration, 75% of Death Resistance is converted into Max HP Bonus, up to 300% Death Resistance, increasing Max HP by up to 10%. Each time Death Resistance is triggered, place 1 "Silver Key Gleam" into hand.
 
-<Blue:Bottomless Scar>: In Boss Battle, every time the HP recovered by team reaches 100% of Max HP, subsequent healing effects -25%. This also multiplies the total amount of current Death Resistance by 1.25 (a 25% increase). Triggers a maximum of 3 times.
+<Blue:Bottomless Scar>: In Boss Battle, every time the HP recovered by team reaches 100% of Max HP, subsequent HP Recovery effects -25%. This also multiplies the total amount of current Death Resistance by 1.25 (a 25% increase). Triggers a maximum of 3 times.
 
-<Blue:Prismatic Lens>: At the start of the turn: if Counter exceeds 2000% of Max HP, the excess stacks are halved, and Permanent Counter can stack up to 6000% of Max HP; if an enemy's Poison exceeds 3000% of Max HP, the excess stacks are halved, and Poison can stack up to 9000% of Max HP. The DMG increase Awakeners gain from Counter -70%, but all Poison and Counter effects dealt +10%. Each time an Awakener is roused: at the end of the turn, gain Temporary Counter equal to 25% of the current Permanent Counter, and at the end of the enemy's turn, trigger an additional 25% Poison on all enemies.
+<Blue:Prismatic Lens>: At the start of the turn: if Counter exceeds 2000% of Max HP, the excess stacks are halved, and Permanent Counter can stack up to 6000% of Max HP; if an enemy's Poison exceeds 3000% of Max HP, the excess stacks are halved, and Poison can stack up to 9000% of Max HP. The DMG increase Awakeners gain from Counter -70%, but all Poison and Counter effects dealt +10%. Each time an Awakener is roused: at turn end, gain Temporary Counter equal to 25% of the current Permanent Counter, and at the end of the enemy's turn, trigger an additional 25% Poison on all enemies.
 
 <Blue:Light Cone of Fate>: The number of turns for normal monsters to unleash "Gaze" is changed to 6 turns. At the start of the 15th turn, place 1 "Light Cone Boundary" into hand: Maximize the Keyflare and all Awakeners' Aliemus.]]
   },
@@ -19234,7 +19414,7 @@ The first time <DeathResistanceIconKeywords:Death Resistance> triggers during th
   State_89634_Desc = {Text = "Rouse 4"},
   State_89634_Name = {Text = "Rouse 4"},
   State_89637_Desc = {
-    Text = "The first Command Card of each turn will take effect an extra time. Generate 1 Tentacle upon Annilation. After switching the Tentacle to \"Raging Tide\" stance, the Leap effect of 2 Command Cards in this turn must trigger, entering the Ultra Space, with a cooldown of 3 turns."
+    Text = "The first Command Card of each turn will take effect an extra time. Generate 1 Tentacle upon Annilation. After switching the Tentacle to \"Raging Tide\" stance, the Leap effect of 2 Command Cards in this turn must trigger, entering the Ultra Space, 3-turn cooldown."
   },
   State_89640_Desc = {
     Text = "Realm Mastery increased by 200 points. When consuming the Crimson Furnace, Tentacle DMG increased by 15%. Accumulate [Arg3] Crimson Furnace with each Tentacle attack."
@@ -19264,18 +19444,15 @@ The first time <DeathResistanceIconKeywords:Death Resistance> triggers during th
   State_90094_Name = {Text = "Onyx Plume"},
   State_90218_Desc = {
     Text = [[
-Team Unique: Hand Limit +2. Effects of the same type cannot stack. The wielder's Base DMG and Shield Generation +<WeaponEffect_Num:[StateArg1]%>.
+Team Unique: Hand Limit +2. <Italic:(Does not stack with other Wheels.)> The wielder's Base DMG and Shield Generation +<WeaponEffect_Num:[StateArg1]%>.
 Obtain <WeaponEffect_Num:[StateArg2]> Aliemus upon entering the Ultra Round.
-Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect_Num:[StateArg3]%>. This effect has a Cooldown of 3 turns.]]
+Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect_Num:[StateArg3]%>. 3-turn cooldown.]]
   },
   State_90218_WeaponDesc = {
-    Text = [[
-Hand Limit +2. Effects of the same type cannot stack. The wielder's Base DMG and Shield Generation +<WeaponEffect_Num:[StateArg1]%>.
-Obtain <WeaponEffect_Num:[StateArg2]> Aliemus upon entering the Ultra Round.
-Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect_Num:[StateArg3]%>. This effect has a Cooldown of 3 turns.]]
+    Text = "Hand Limit +2. Effects of the same type cannot stack. The wielder's Shield Generation and Base DMG +<WeaponEffect_Num:[StateArg1]%>. Obtain <WeaponEffect_Num:[StateArg2]> Aliemus upon entering the Ultra Round. Release \"Annihilation\" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect_Num:[StateArg3]%>. 3-turn cooldown."
   },
   State_90221_Desc = {
-    Text = "Team Unique: The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>. Gain Shield equal to <WeaponEffect_Num:[StateArg2]%> of the wielder's DEF at turn end, which +2% of the wielder's DEF per turn."
+    Text = "Team Unique: The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>. At turn end, gain Shield equal to <WeaponEffect_Num:[StateArg2]%> of the wielder's DEF, which +2% of the wielder's DEF per turn."
   },
   State_90221_Name = {
     Text = "Lone Feather"
@@ -19284,30 +19461,30 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
     Text = "The wielder's Shield Generation +<WeaponEffect_Num:[StateArg1]%>. Gain Shield equal to <WeaponEffect_Num:[Block:DescArg1]> at turn end."
   },
   State_90294_Desc = {
-    Text = "When taking Active DMG or Tentacle DMG, remove an equivalent amount of <Corrosion:Corrosion> and lose [DescArg1]% that much HP. Other types of DMG only removes 50% as much <Corrosion:Corrosion>. <Corrosion:Corrosion> stacks clear at end of turn."
+    Text = "When taking Active DMG or Tentacle DMG, remove an equivalent amount of Corrosion stacks and suffer HP loss equal to [DescArg1]% of the removed stacks. Other types of DMG removes Corrosion stacks at 50% effectiveness."
   },
   State_90294_Name = {
     Text = "<Corrosion:Corrosion>"
   },
-  State_90591_Name = {
+  State_90591_Desc = {
     Text = "Put [Layer] \"Insight\" cards into hand"
   },
-  State_90594_Name = {
+  State_90594_Desc = {
     Text = "with [Layer] Temporary Alert"
   },
-  State_90599_Name = {
+  State_90599_Desc = {
     Text = "All Awakeners gain [Layer] Aliemus"
   },
-  State_90600_Name = {
+  State_90600_Desc = {
     Text = "Gain [Layer] Keyflare points"
   },
-  State_90601_Name = {
+  State_90601_Desc = {
     Text = "([DescArg1] <harmonyKeyWord: \"Seasoning\"> attempts left)"
   },
-  State_90603_Name = {
+  State_90603_Desc = {
     Text = "Gain [Layer] Temporary STR"
   },
-  State_90604_Name = {
+  State_90604_Desc = {
     Text = "Restore [Layer] HP, increases with lost HP"
   },
   State_90696_Desc = {
@@ -19465,7 +19642,7 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
     Text = "Furious Waves Count Reset"
   },
   State_94994_Desc = {
-    Text = "Each stack adds 1 to the number of attacks, loses 1 stack upon receiving critical damage, with a minimum of 1 stack, and loses all stacks at the end of the turn."
+    Text = "Each stack adds 1 to the number of attacks, loses 1 stack upon receiving critical damage, with a minimum of 1 stack, and loses all stacks at turn end."
   },
   State_94994_Name = {
     Text = "Furious Waves Count"
@@ -19474,7 +19651,7 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
     Text = "Each time taking Crit. DMG, gain 3% <Baojidikang:Temporary Crit. Resistance>. Each time dealing DMG, apply \"Mark of Abyss\" to a random card."
   },
   State_94995_Name = {
-    Text = "Deep Sea Rite"
+    Text = "Deep Sea Rites"
   },
   State_94996_Desc = {
     Text = "When taking DMG, gain an equal number of Temporary STR."
@@ -19484,7 +19661,7 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
     Text = "Each time taking Crit. DMG, gain 5% <Baojidikang:Temporary Crit. Resistance>. Each time dealing DMG, apply \"Mark of Abyss\" to a random card."
   },
   State_94997_Name = {
-    Text = "Deep Sea Rite"
+    Text = "Deep Sea Rites"
   },
   State_94998_Desc = {
     Text = "When <Guaiwusiwangdikang:Death Resistance> is triggered, apply <SlowIconKeywords:Stagnation> to a random card in the Draw Pile or hand."
@@ -19505,13 +19682,13 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
     Text = "Immune to Debuffs"
   },
   State_95001_Desc = {
-    Text = "Each stack adds 1 to the number of attacks, loses 1 stack upon receiving critical damage, with a minimum of 1 stack, and loses all stacks at the end of the turn."
+    Text = "Each stack adds 1 to the number of attacks, loses 1 stack upon receiving critical damage, with a minimum of 1 stack, and loses all stacks at turn end."
   },
   State_95001_Name = {
     Text = "Devouring Waves Count"
   },
   State_95002_Desc = {
-    Text = "The chance of being critically hit -[Layer]% this turn."
+    Text = "Critical Hit chance reduced by [Layer]% this turn."
   },
   State_95002_Name = {
     Text = "Temporary Crit. Resistance"
@@ -19554,13 +19731,13 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
     Text = "The damage dealt is temporarily reduced by 30%."
   },
   State_95943_Name = {
-    Text = "Frontal Interference"
+    Text = "Interference"
   },
   State_95944_Desc = {
-    Text = "Team Unique: The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%> During this exploration, every time the wielder kills an enemy, their Crit. Rate +2% and Exalt Base DMG +<WeaponEffect_Num:[StateArg2]%>, up to 10 times. If the current Realm is Caro, the wielder gains an extra <WeaponEffect_Num:[StateArg4]> Aliemus when they directly consume Embryo (cooldown 3 turns)."
+    Text = "Team Unique: The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. During this exploration, every time the wielder kills an enemy, their Crit. Rate +2% and Exalt Base DMG +<WeaponEffect_Num:[StateArg2]%>, up to 10 times. If the current Realm is Caro, the wielder gains an extra <WeaponEffect_Num:[StateArg4]> Aliemus when they directly consume Embryo. 3-turn cooldown."
   },
   State_95944_WeaponDesc = {
-    Text = "Team Unique: The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%> During this exploration, every time the wielder kills an enemy, their Crit. Rate +2% and Exalt Base DMG +<WeaponEffect_Num:[StateArg2]%>, up to 10 times. If the current Realm is Caro, the wielder gains an extra <WeaponEffect_Num:[StateArg4]> Aliemus when they directly consume Embryo (cooldown 3 turns)."
+    Text = "The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. During this exploration, every time the wielder kills an enemy, their Crit. Rate +2% and Exalt Base DMG +<WeaponEffect_Num:[StateArg2]%>, up to 10 times. If the current Realm is Caro, the wielder gains an extra <WeaponEffect_Num:[StateArg4]> Aliemus when they directly consume Embryo. 3-turn cooldown."
   },
   State_95948_Name = {
     Text = "Siphon Ghoul"
@@ -19568,9 +19745,7 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
   State_95949_Desc = {
     Text = "After playing, Doresain loses half of the <Guaiwucanhai:Corpse>."
   },
-  State_95949_Name = {
-    Text = "Ambush Reserve"
-  },
+  State_95949_Name = {Text = "Ambush"},
   State_95953_Desc = {
     Text = "The healing effect of Death Resistance is 5× increased."
   },
@@ -19586,13 +19761,13 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
   State_95960_Name = {Text = "Corpse"},
   State_95962_Name = {Text = "Kill Count"},
   State_95964_Desc = {
-    Text = "Team Unique: The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. Whenever the wielder kills an enemy, accumulate Crimson Furnace equal to <WeaponEffect_Num:[StateArg2]%> of the wielder's ATK if the current Realm is Caro."
+    Text = "Team Unique: The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. If the current Realm is \"Caro,\" whenever the wielder kills an enemy, accumulate Crimson Furnace equal to <WeaponEffect_Num:[StateArg2]%> of the wielder's ATK."
   },
   State_95964_WeaponDesc = {
-    Text = "The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>%. Whenever the wielder kills an enemy, accumulate Crimson Furnace equal to <WeaponEffect_Num:[DescArg1]>."
+    Text = "The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. If the current realm is \"Caro,\" whenever the wielder kills an enemy, accumulate <WeaponEffect_Num:[DescArg1]> Crimson Furnace."
   },
   State_95966_Desc = {
-    Text = "At the start of the next turn, draw [Layer] <plural value=\"[Layer]\" singular=\"card\" plural=\"cards\">. of this Awakener."
+    Text = "At the start of turn, draw [Layer] <plural value=\"[Layer]\" singular=\"card\" plural=\"cards\">. of this Awakener."
   },
   State_95966_Name = {
     Text = "Cruel Homage"
@@ -19625,7 +19800,7 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
     Text = "Feast's Overture"
   },
   State_96330_Desc = {
-    Text = "For every 1% HP lost, the Base DMG, Shield, and Aliemus provided by Doresain's Command Cards increase by 1%."
+    Text = "For every 1% HP missing, Doresain's Command Cards' Base DMG, Shield, and Aliemus +1%."
   },
   State_96330_Name = {
     Text = "Hollow Whispers"
@@ -19672,7 +19847,7 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
   State_96416_Name = {
     Text = "Crit. Resistance"
   },
-  State_96603_Name = {
+  State_96603_Desc = {
     Text = "If not played this turn, trigger the \"Harmony\" effect once at the start of the next turn"
   },
   State_96610_Name = {
@@ -19694,7 +19869,7 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
     Text = "Endless Combustion"
   },
   State_96731_Desc = {
-    Text = "No longer gain <Heat:Blackened Flame> when playing cards with <BurningKeywords:Burn> this turn. Instead, consume 1 stack of <Heat:Blackened Flame> to make said card take effect twice. Clear all <Heat:Blackened Flame> at turn end."
+    Text = "When playing cards with <BurningKeywords:Burn> this turn, consume 1 stack of <Heat:Blackened Flame> to make said card take effect twice. Clear all <Heat:Blackened Flame> at turn end."
   },
   State_96731_Name = {
     Text = "<Overload:Endless Combustion>"
@@ -19706,7 +19881,7 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
     Text = "<Heat:Blackened Flame>"
   },
   State_96740_Desc = {
-    Text = "Active DMG taken +50%. Removed when taking damage or at turn start."
+    Text = "Active DMG and Bleed stacks taken +50%. Removed when taking DMG or at turn start."
   },
   State_96740_Name = {
     Text = "<CardKeyWord:Falter>"
@@ -19753,7 +19928,7 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
   },
   State_96784_Name = {Text = "Chaos"},
   State_96808_Desc = {
-    Text = "For every [DescArg1] HP lost, gain 15 stacks of \"<ReinforcePVEKeywords:Fortress>,\" up to 75 stacks. When broken, remove all stacks and gain 1 stack of \"<Chaos:Chaos>\". If Reformation has not been unleashed, upon receiving Fatal DMG, switch Intention to \"Reformation\" and become Immune to all damage."
+    Text = "For every [DescArg1] HP lost, gain 15 stacks of \"<ReinforcePVEKeywords:Fortress>,\" up to 75 stacks. When broken, remove all stacks and gain 1 stack of \"<Chaos:Chaos>\". If Flesh Reconstruction has not been unleashed, upon receiving Fatal DMG, switch Intention to \"Flesh Reconstruction\" and become Immune to all DMG."
   },
   State_96808_Name = {
     Text = "Chimera Puppet"
@@ -19780,7 +19955,7 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
     Text = "Chimeric Puppet Break"
   },
   State_97119_Desc = {
-    Text = "The card is Retained, but when played or discarded, remove Pollution and summon 1 \"Seafarer Excrescence,\" up to 2. If there is no space to summon, the Puppet of Putrescence immediately gains [DescArg1] STR and [DescArg2] HP."
+    Text = "The card is Retained, but when played or discarded, remove Pollution and summon 1 \"Seafarer Excrescence,\" up to 2. If there is no space to summon, immediately grant the Puppet of Putrescence [DescArg1] STR and [DescArg2] HP."
   },
   State_97119_Name = {
     Text = "<Kuangluan:Seafarer Frenzy>"
@@ -19798,7 +19973,7 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
     Text = "Amber-Tinted Death"
   },
   State_97134_Desc = {
-    Text = "Final DMG +50%"
+    Text = "Final DMG dealt +50%."
   },
   State_97134_Name = {
     Text = "Celina's Chant"
@@ -19825,7 +20000,7 @@ Release "Annihilation" to grant all Awakeners Temporary Crit. DMG +<WeaponEffect
     Text = "When drawn, apply Weakness to self for 1 turn. When used, apply Weakness to all enemies for 1 turn. Cannot be sold."
   },
   State_97219_Desc = {
-    Text = "The next <plural value=\"[Layer]\" singular=\"card\" plural=\"cards\"> Wanda plays take effect 1 additional time."
+    Text = "The next [Layer] <plural value=\"[Layer]\" singular=\"card\" plural=\"cards\"> Wanda plays take effect 1 additional time."
   },
   State_97219_Name = {
     Text = "Queen of Thorns"
@@ -19866,7 +20041,7 @@ On Activation: Removes current Stealth and any allies' Taunt.]]
     Text = "<ReinforceColour:Fortress>"
   },
   State_97744_WeaponDesc = {
-    Text = "Reduce all damage dealt by [DescArg1]%."
+    Text = "All DMG dealt -[DescArg1]%."
   },
   State_97938_Desc = {
     Text = "Final DMG increased by [DescArg1]%."
@@ -19896,7 +20071,7 @@ On Activation: Removes current Stealth and any allies' Taunt.]]
     Text = "Arithmetica Retain Count"
   },
   State_98055_Desc = {
-    Text = "At the end of the turn, generate 1 Tentacle. State is removed upon Awaken."
+    Text = "At turn end, generate 1 Tentacle. State is removed upon Awaken."
   },
   State_98055_Name = {Text = "Slumber"},
   State_98060_Desc = {
@@ -19922,7 +20097,7 @@ On Activation: Removes current Stealth and any allies' Taunt.]]
     Text = "<BurningColor:Combust>"
   },
   State_98147_Desc = {
-    Text = "When the enemy plays cards with <BurningKeywords:Burn>, gain 1 stack of <MonsterExFlameKeywords:Combust>, but temporarily lose [DescArg1] <PowerIconKeywords:STR>."
+    Text = "When the enemy plays cards with <BurningKeywords:Burn>, gain 1 stack of <MonsterExFlameKeywords:Combust>, but temporarily lose [DescArg1] <ExhaustionIconKeywords:STR>."
   },
   State_98147_Name = {
     Text = "Everburning Flame"
@@ -19932,25 +20107,19 @@ On Activation: Removes current Stealth and any allies' Taunt.]]
   },
   State_98148_Name = {Text = "Not Roused"},
   State_98302_Desc = {
-    Text = [[
-The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>, and <PowerIconKeywords:STR> gained from them +<WeaponEffect_Num:[StateArg2]%>.
-Whenever one of the wielder's Command Cards is played, gain Temporary <PowerIconKeywords:STR> equal to <WeaponEffect_Num:[StateArg3]%> of their ATK.
-(This effect stacks up to 5 times.)]]
+    Text = "Team Unique: The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>, and STR Generation +<WeaponEffect_Num:[StateArg2]%>. Whenever one of the wielder's Command Cards is played, gain Temporary STR equal to <WeaponEffect_Num:[StateArg3]%> of their ATK. (This effect stacks up to 5 times.)"
   },
   State_98302_WeaponDesc = {
-    Text = [[
-The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>, and <PowerIconKeywords:STR> gained from them +<WeaponEffect_Num:[StateArg2]%>.
-Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[Power:DescArg1]> Temp. <PowerIconKeywords:STR>.
-(This effect has stacked [DescArg2]/5 times this turn.)]]
+    Text = "The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>, and STR Generation +<WeaponEffect_Num:[StateArg2]%>. Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[Power:DescArg1]> Temporary STR. (This effect has stacked [DescArg2]/5 times this turn.)"
   },
   State_98323_Desc = {
     Text = "The card returns to your hand after being discarded"
   },
   State_98323_Name = {
-    Text = "Returns to Hand"
+    Text = "Return to hand after being discarded"
   },
   State_98341_Desc = {
-    Text = "Can be mixed with other primary colors to create new colors."
+    Text = "Can be blended with other primary colors to create new hues."
   },
   State_98341_Name = {
     Text = "<Yellow:Color: Yellow>"
@@ -19962,7 +20131,7 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "<Red:Color: Red>"
   },
   State_98345_Desc = {
-    Text = "Can be mixed with other primary colors to create new colors."
+    Text = "Can be blended with other primary colors to create new hues."
   },
   State_98345_Name = {
     Text = "<Blue:Color: Blue>"
@@ -20013,18 +20182,18 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "<ExclamationPointColour:Vision: Orange>"
   },
   State_98444_Desc = {
-    Text = "Team Unique: The wielder's Base DMG is boosted by <WeaponEffect_Num:[StateArg1]%>. After playing 5 Command Cards from the wielder, the wielder gains <WeaponEffect_Num:[StateArg2]%> Temporary Crit. Rate. This effect can only trigger once per turn."
+    Text = "Team Unique: The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. After playing 5 of the wielder's Command Cards, the wielder gains <WeaponEffect_Num:[StateArg2]%> Temporary Crit. Rate. This effect can only trigger once per turn."
   },
   State_98444_WeaponDesc = {
-    Text = "Base DMG dealt by the wielder +<WeaponEffect_Num:[StateArg1]%>. After playing 5 Command Cards of the wielder, the wielder gains <WeaponEffect_Num:[StateArg2]%> Temporary Crit. Rate, and this effect can only trigger once per turn (currently played [DescArg1]/5 cards)."
+    Text = "The wielder's Base DMG +<WeaponEffect_Num:[StateArg1]%>. After playing 5 of the wielder's Command Cards, the wielder gains <WeaponEffect_Num:[StateArg2]%> Temporary Crit. Rate. This effect can only trigger once per turn (currently played [DescArg1]/5 cards)."
   },
-  State_98466_Name = {
+  State_98466_Desc = {
     Text = "<HuoyanKeywords1:Fiamma1>"
   },
-  State_98468_Name = {
+  State_98468_Desc = {
     Text = "<HuoyanKeywords3:Fiamma3>"
   },
-  State_98470_Name = {
+  State_98470_Desc = {
     Text = "<HuoyanKeywords2:Fiamma2>"
   },
   State_98474_Desc = {
@@ -20059,19 +20228,19 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "<HuoyanKeywords:Fiamma>"
   },
   State_98492_Desc = {
-    Text = "At the start of exploration, CON, ATK, and DEF increase by [StateArg1]%"
+    Text = "At the start of exploration, CON, ATK and DEF +[StateArg1]%"
   },
   State_98492_Name = {
     Text = "Soulforge Aptitude"
   },
   State_98495_Desc = {
-    Text = "At the start of exploration, CON, ATK, and DEF increase by [StateArg1]%"
+    Text = "At the start of exploration, CON, ATK and DEF +[StateArg1]%"
   },
   State_98495_Name = {
     Text = "Soulforge Aptitude"
   },
   State_98507_Desc = {
-    Text = "At the start of exploration, CON, ATK, and DEF increase by [StateArg1]%"
+    Text = "At the start of exploration, CON, ATK and DEF +[StateArg1]%"
   },
   State_98507_Name = {
     Text = "Soulforge Aptitude"
@@ -20080,16 +20249,16 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "Obtain Derived Card"
   },
   State_98551_Desc = {
-    Text = "At the start of the battle, Realm Mastery +[Arg1]. At the beginning of odd-numbered turns, draw 1 card. At the beginning of even-numbered turns, gain 1 Arithmetica."
+    Text = "At battle start, Realm Mastery +[Arg1]. At the beginning of odd-numbered turns, draw 1 card. At the beginning of even-numbered turns, gain 1 Arithmetica."
   },
   State_98553_Desc = {
     Text = "Whenever 1 \"Embryo\" is generated, gain [Arg1] Crimson Furnace, up to 3 times per turn."
   },
   State_98555_Desc = {
-    Text = "At the start of the battle, gain [Arg1]% Amplification. After applying Poison for the first time each turn, draw [Arg2] <plural value=\"[Arg2]\" singular=\"card\" plural=\"cards\">."
+    Text = "At battle start, gain [Arg1]% Amplification. After applying Poison for the first time each turn, draw [Arg2] <plural value=\"[Arg2]\" singular=\"card\" plural=\"cards\">."
   },
   State_98556_Desc = {
-    Text = "All Awakeners' base effects for HP Recovery and Shield +[Arg1]%."
+    Text = "All Awakeners' base effects for HP Recovery and Shield Generation +[Arg1]%."
   },
   State_98557_Desc = {
     Text = "Whenever 1 \"Embryo\" is generated, gain [Arg1] Crimson Furnace, up to 3 times per turn."
@@ -20098,7 +20267,7 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "Gain [Arg1] Temporary STR each time you draw or discard a card, up to [Arg2] Temporary STR."
   },
   State_98560_Desc = {
-    Text = "All Awakeners deal increased Base DMG by [Arg1]%. Before unleashing Exalt, temporarily increase the Base DMG dealt by the Awakener unleashing Exalt by [Arg2]%."
+    Text = "All Awakeners Base DMG +[Arg1]%. Immediately before unleashing Exalt, temporarily increase the Base DMG dealt by this Awakener by [Arg2]%."
   },
   State_98561_Desc = {
     Text = "At the start of the turn, if HP is below 50%, temporarily gain DMG Amplification +[Arg1]%. If HP is below 25%, draw [Arg2] additional cards and gain [Arg2] Arithmetica."
@@ -20119,7 +20288,7 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "Before turn end, each Awakener to which a Command Card in hand belongs gains [Arg1] Aliemus."
   },
   State_98568_Desc = {
-    Text = "At the start of the battle, gain DMG Amplification +[Arg1]%. After dealing Active DMG, inflict [Arg2] Poison on all enemies, with a maximum of 5 additional triggers per turn."
+    Text = "At battle start, gain DMG Amplification +[Arg1]%. After dealing Active DMG, inflict [Arg2] Poison on all enemies, with a maximum of 5 additional triggers per turn."
   },
   State_98569_Desc = {
     Text = "After your first \"Posse\" each turn, apply [Arg1] Poison to all enemies and gain [Arg2] Counter."
@@ -20134,13 +20303,13 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "After releasing the second \"Posse\" each turn, gain [Arg1] Keyflare, and all Awakeners gain [Arg2] Aliemus."
   },
   State_98575_Desc = {
-    Text = "At the start of the battle, gain DMG Amplification +[Arg1]%. After dealing Active DMG, inflict [Arg2] Poison on all enemies, with a maximum of 5 additional triggers per turn."
+    Text = "At battle start, gain DMG Amplification +[Arg1]%. After dealing Active DMG, inflict [Arg2] Poison on all enemies, with a maximum of 5 additional triggers per turn."
   },
   State_98576_Desc = {
-    Text = "At the start of battle, apply [Arg1] Weakness and Vulnerable to all enemies. This effect is also triggered after \"Annihilation,\" but has a 3 turn cooldown."
+    Text = "At battle start, apply [Arg1] Weakness and Vulnerable to all enemies. This effect is also triggered after \"Annihilation,\" but has a 3 turn cooldown."
   },
   State_98577_Desc = {
-    Text = "All Awakeners deal increased Base DMG by [Arg1]%. Before unleashing Exalt, temporarily increase the Base DMG dealt by the Awakener unleashing Exalt by [Arg2]%."
+    Text = "All Awakeners Base DMG +[Arg1]%. Immediately before unleashing Exalt, temporarily increase the Base DMG dealt by this Awakener by [Arg2]%."
   },
   State_98579_Desc = {
     Text = "At the start of the turn, if HP is below 50%, temporarily gain DMG Amplification +[Arg1]%. If HP is below 25%, draw [Arg2] additional cards and gain [Arg2] Arithmetica."
@@ -20167,7 +20336,7 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "At battle start, all enemies temporarily lose [Arg1] STR. Using the \"Crimson Furnace\" also triggers this effect, but has a 3 turn cooldown."
   },
   State_98590_Desc = {
-    Text = "At the start of the battle, gain [Arg1]% Amplification. After applying Poison for the first time each turn, draw [Arg2] <plural value=\"[Arg2]\" singular=\"card\" plural=\"cards\">."
+    Text = "At battle start, gain [Arg1]% Amplification. After applying Poison for the first time each turn, draw [Arg2] <plural value=\"[Arg2]\" singular=\"card\" plural=\"cards\">."
   },
   State_98591_Desc = {
     Text = "After your first \"Posse\" each turn, apply [Arg1] Poison to all enemies and gain [Arg2] Counter."
@@ -20188,13 +20357,13 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "At battle start, all enemies temporarily lose [Arg1] STR. Using the \"Crimson Furnace\" also triggers this effect, but has a 3 turn cooldown."
   },
   State_98602_Desc = {
-    Text = "At the start of the battle, gain [Arg1]% DMG Amplification. When obtaining Counter for the first time each turn, gain 1/2 Arithmetica."
+    Text = "At battle start, gain [Arg1]% DMG Amplification. When obtaining Counter for the first time each turn, gain 1/2 Arithmetica."
   },
   State_98603_Desc = {
-    Text = "At the start of the battle, gain DMG Amplification +[Arg1]%. After taking Active or Tentacle DMG, gain [Arg2] Counter, up to 3 times per turn."
+    Text = "At battle start, gain DMG Amplification +[Arg1]%. After taking Active or Tentacle DMG, gain [Arg2] Counter, up to 3 times per turn."
   },
   State_98604_Desc = {
-    Text = "At the start of the battle, gain DMG Amplification +[Arg1]%. After taking Active or Tentacle DMG, gain [Arg2] Counter, up to 3 times per turn."
+    Text = "At battle start, gain DMG Amplification +[Arg1]%. After taking Active or Tentacle DMG, gain [Arg2] Counter, up to 3 times per turn."
   },
   State_98606_Desc = {
     Text = "Whenever a card enters the Ultra Space, draw [Arg1] Command Cards belonging to this card's owner from the Draw Pile. If unable to draw, gain an equal amount of Arithmetica instead. This effect can trigger at most 2 times per turn."
@@ -20203,19 +20372,19 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "The first \"Posse\" activation each turn triggers all Tentacle attacks [Arg1] <plural value=\"[Arg1]\" singular=\"time\" plural=\"times\"> against enemies, dealing 50% DMG."
   },
   State_98608_Desc = {
-    Text = "At the start of battle, gain [Arg1]% DMG Amplification. For each different Awakener Command Card played, gain an additional 15/30% Temporary DMG Amplification."
+    Text = "At battle start, gain [Arg1]% DMG Amplification. For each different Awakener Command Card played, gain an additional 15/30% Temporary DMG Amplification."
   },
   State_98610_Desc = {
     Text = "After using Keyflare Rouse, the 2/4 cards with the highest Arithmetica in hand gain Retain and Prepare before being played next, and gain 100/200 Keyflare."
   },
   State_98611_Desc = {
-    Text = "At the start of the battle, Realm Mastery +[Arg1]. At the beginning of odd-numbered turns, draw 1 card. At the beginning of even-numbered turns, gain 1 Arithmetica."
+    Text = "At battle start, Realm Mastery +[Arg1]. At the beginning of odd-numbered turns, draw 1 card. At the beginning of even-numbered turns, gain 1 Arithmetica."
   },
   State_98612_Desc = {
     Text = "The first \"Posse\" each turn grants Temporary DMG Amplification +[Arg1]%, with stronger effects at lower HP."
   },
   State_98613_Desc = {
-    Text = "At the start of battle, gain [Arg1]% DMG Amplification. For each different Awakener Command Card played, gain an additional 15/30% Temporary DMG Amplification."
+    Text = "At battle start, gain [Arg1]% DMG Amplification. For each different Awakener Command Card played, gain an additional 15/30% Temporary DMG Amplification."
   },
   State_98614_Desc = {
     Text = "After every 5 uses of \"Exalt,\" the next [Arg1] Non-Derived Command Card takes effect 1 additional time."
@@ -20224,7 +20393,7 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "The first \"Posse\" each turn refunds [Arg1]% of the consumed Keyflare."
   },
   State_98616_Desc = {
-    Text = "All Awakeners' base effects for HP Recovery and Shield +[Arg1]%."
+    Text = "All Awakeners' base effects for HP Recovery and Shield Generation +[Arg1]%."
   },
   State_98617_Desc = {
     Text = "After dealing active or Tentacle DMG, increases the target's Tentacle DMG taken by [Arg1]% for the remainder of the turn. Can trigger up to 20 times per turn."
@@ -20239,10 +20408,10 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "At turn start, all Awakeners whose Aliemus is insufficient to unleash Exalt gain [Arg1] Aliemus."
   },
   State_98624_Desc = {
-    Text = "At the start of battle and after triggering Death Resistance, gain [Arg1] Keyflare."
+    Text = "At battle start and after triggering Death Resistance, gain [Arg1] Keyflare."
   },
   State_98625_Desc = {
-    Text = "At the start of battle, apply [Arg1] Weakness and Vulnerable to all enemies. This effect is also triggered after \"Annihilation,\" but has a 3 turn cooldown."
+    Text = "At battle start, apply [Arg1] Weakness and Vulnerable to all enemies. This effect is also triggered after \"Annihilation,\" but has a 3 turn cooldown."
   },
   State_98626_Desc = {
     Text = "The first \"Posse\" each turn grants Temporary DMG Amplification +[Arg1]%, with stronger effects at lower HP."
@@ -20257,10 +20426,16 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "After releasing the second \"Posse\" each turn, gain [Arg1] Keyflare, and all Awakeners gain [Arg2] Aliemus."
   },
   State_98630_Desc = {
-    Text = "At the start of battle and after triggering Death Resistance, gain [Arg1] Keyflare."
+    Text = "At battle start and after triggering Death Resistance, gain [Arg1] Keyflare."
   },
   State_98632_Desc = {
-    Text = "At the start of the battle, gain [Arg1]% DMG Amplification. When obtaining Counter for the first time each turn, gain 1/2 Arithmetica."
+    Text = "At battle start, gain [Arg1]% DMG Amplification. When obtaining Counter for the first time each turn, gain 1/2 Arithmetica."
+  },
+  State_98685_Desc = {
+    Text = "Card will not enter the Discard Pile, but instead remains in your hand."
+  },
+  State_98685_Name = {
+    Text = "<RetainIconKeywords:Retain>"
   },
   State_98686_Desc = {
     Text = "The next [Layer] Non-Derived Command Card takes effect 1 additional time."
@@ -20293,7 +20468,7 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "<BurningKeywords2:Burn>"
   },
   State_98752_WeaponDesc = {
-    Text = "Each stack of Slowness increases the Arithmetica Cost of cards by 1."
+    Text = "Each stack of Stagnation increases the Arithmetica Cost of cards by 1."
   },
   State_98887_Name = {
     Text = "Lamp of Salvation"
@@ -20305,7 +20480,7 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "Lamp of Salvation"
   },
   State_98912_Desc = {
-    Text = "Each stack reduces the Final DMG dealt by all Awakeners by 10%."
+    Text = "Each stack reduces all Awakeners' Shield and HP Recovery by 10%."
   },
   State_98912_Name = {
     Text = "<LostWay:Lost>"
@@ -20315,7 +20490,7 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
   },
   State_98913_Name = {Text = "Lost"},
   State_99007_Desc = {
-    Text = "When played, it will not enter the Discard Pile but will be removed from the deck."
+    Text = "After playing, this card is removed from deck instead of discarded."
   },
   State_99007_Name = {
     Text = "<DepleteIconKeywords:Exhaust>"
@@ -20351,19 +20526,19 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "State Accessory Ascension"
   },
   State_99237_WeaponDesc = {
-    Text = "The wielder's Base DMG +10%. If the wearer's DMG Amplification exceeds 20%, the Base DMG further +10%."
+    Text = "The wielder's Base DMG +10%. If the wielder's DMG Amplification exceeds 20%, Base DMG further +10%."
   },
   State_99238_Name = {
     Text = "State Accessory Humus"
   },
   State_99238_WeaponDesc = {
-    Text = "The wielder's Base DMG +10%. If the wearer's DMG Amplification exceeds 20%, the Base DMG further + 10%."
+    Text = "The wielder's Base DMG +10%. If the wielder's DMG Amplification exceeds 20%, Base DMG further +10%."
   },
   State_99239_Name = {
     Text = "State Accessory Styx"
   },
   State_99239_WeaponDesc = {
-    Text = "The wielder's Base DMG +10%. If the wearer's DMG Amplification exceeds 20%, the Base DMG further + 10%."
+    Text = "The wielder's Base DMG +10%. If the wielder's DMG Amplification exceeds 20%, Base DMG further +10%."
   },
   State_99258_Desc = {
     Text = "Team Unique: After releasing the 2nd Posse in each turn, there is a <WeaponEffect_Num:[StateArg1]%> chance to draw 1 Command Card of the wielder. After playing the 3rd Command Card of the wielder in each turn, gain <WeaponEffect_Num:[StateArg2]> Keyflare."
@@ -20393,21 +20568,21 @@ Whenever one of the wielder's Command Cards is played, gain <WeaponEffect_Num:[P
     Text = "Accessory Chrysalis of the Maiden"
   },
   State_99533_WeaponDesc = {
-    Text = "At the start of the battle, if the wielder is of the Chaos Realm, ATK +25%."
+    Text = "At battle start, if the wielder is of the Chaos Realm, ATK +25%."
   },
   State_99534_Name = {Text = "Sweet Slug"},
   State_99534_WeaponDesc = {
-    Text = "The wielder's Shield and HP Recovery +6%. If the wielder's Realm Mastery exceeds 50, Shield and HP Recovery further +6%."
+    Text = "The wielder's Shield Generation and HP Recovery +6%. If the wielder's Realm Mastery exceeds 50, Shield Generation and HP Recovery further +6%."
   },
   State_99640_Desc = {
-    Text = "If Pickman currently has 10 stacks of Creativity, consume all Creativity after he uses Exalt. All Awakeners gain 15 Aliemus. Gain 1 stack of \"Fantasia\". Pickman can hold up to 10 stacks of Creativity. can carry over to the next battle."
+    Text = "If Pickman currently has 10 stacks of Creativity, consume all Creativity after he releases Exalt. All Awakeners gain 15 Aliemus. Gain 1 stack of \"Fantasia\". Pickman can hold up to 10 stacks of Creativity. can carry over to the next battle."
   },
   State_99640_Name = {Text = "Creativity"},
   State_99723_Desc = {
-    Text = "Team Unique: The wielder's Aliemus and STR Generation +<WeaponEffect_Num:[StateArg1]%>. After unleashing Exalt, the Final DMG, Shield, and HP Recovery from the next Exalt released by other Awakeners this turn +<WeaponEffect_Num:[StateArg2]%>. If this Exalt triggered \"Devour,\" the wielder gains <WeaponEffect_Num:[StateArg3]> Aliemus."
+    Text = "Team Unique: The wielder's Aliemus Generation and STR Generation +<WeaponEffect_Num:[StateArg1]%>. After unleashing Exalt, the Final DMG, Shield, and HP Recovery from the next Exalt released by other Awakeners this turn +<WeaponEffect_Num:[StateArg2]%>. If this Exalt triggered \"Devour,\" the wielder gains <WeaponEffect_Num:[StateArg3]> Aliemus."
   },
   State_99723_WeaponDesc = {
-    Text = "The Aliemus and STR generated by the wielder +<WeaponEffect_Num:[StateArg1]%>. After unleashing Exalt, the Final DMG, Shield, and HP Recovery from the next Exalt released by other Awakeners this turn +<WeaponEffect_Num:[StateArg2]%>. If this Exalt triggered \"Devour,\" the wielder gains <WeaponEffect_Num:[StateArg3]> Aliemus."
+    Text = "The wielder's Aliemus Generation and STR Generation +<WeaponEffect_Num:[StateArg1]%>. After unleashing Exalt, the Final DMG, Shield, and HP Recovery from the next Exalt released by other Awakeners this turn +<WeaponEffect_Num:[StateArg2]%>. If this Exalt triggered \"Devour,\" the wielder gains <WeaponEffect_Num:[StateArg3]> Aliemus."
   }
 })
 return Text_State

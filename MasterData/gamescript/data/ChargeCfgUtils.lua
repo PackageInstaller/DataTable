@@ -35,14 +35,12 @@ end
 
 function ChargeCfgUtils.CheckUsePlayCoin(chargeTid)
   local playCoinCfg = ChargeCfgUtils.GetCfgField("PlayCoin", chargeTid)
-  do return ChargeCfgUtils.CheckCoinEnough end
-  return ChargeCfgUtils.CheckCoinEnough, playCoinCfg
+  return ChargeCfgUtils.CheckCoinEnough(playCoinCfg)
 end
 
 function ChargeCfgUtils.CheckUseVoucher(chargeTid)
   local voucherCfg = ChargeCfgUtils.GetCfgField("Voucher", chargeTid)
-  do return ChargeCfgUtils.CheckCoinEnough end
-  return ChargeCfgUtils.CheckCoinEnough, voucherCfg
+  return ChargeCfgUtils.CheckCoinEnough(voucherCfg)
 end
 
 function ChargeCfgUtils.CheckCoinEnough(cfgInfo)
@@ -66,14 +64,12 @@ end
 
 function ChargeCfgUtils.GetPlayCoinCostData(chargeTid)
   local playCoinCfg = ChargeCfgUtils.GetCfgField("PlayCoin", chargeTid)
-  do return ChargeCfgUtils.GetCostData end
-  return ChargeCfgUtils.GetCostData, playCoinCfg
+  return ChargeCfgUtils.GetCostData(playCoinCfg)
 end
 
 function ChargeCfgUtils.GetVoucherCostData(chargeTid)
   local voucherCfg = ChargeCfgUtils.GetCfgField("Voucher", chargeTid)
-  do return ChargeCfgUtils.GetCostData end
-  return ChargeCfgUtils.GetCostData, voucherCfg
+  return ChargeCfgUtils.GetCostData(voucherCfg)
 end
 
 function ChargeCfgUtils.GetCostData(cfgInfo)

@@ -35,12 +35,10 @@ end
 function PvPBattleRankSettlePanel:OnBindWinFailTitle()
   local binder = self.binder
   binder:BindToText(self.ui.Text_Victory, function()
-    do return LT.Text end
-    return LT.Text, "Battle_Win_Title_CHN"
+    return LT.Text("Battle_Win_Title_CHN")
   end)
   binder:BindToText(self.ui.Text_Fail, function()
-    do return LT.Text end
-    return LT.Text, "Battle_Defeated_Title_CHN"
+    return LT.Text("Battle_Defeated_Title_CHN")
   end)
   binder:BindToVisible(self.ui.Image_Fail, function()
     return not self.isWin
@@ -73,8 +71,7 @@ function PvPBattleRankSettlePanel:OnBindLeftRankStar()
     if 0 == model.battleRstStarNum then
       symbol = self.isWin and "+" or "-"
     end
-    do return string.format, "%s%s%s", showText, symbol, math.abs(model.battleRstStarNum) end
-    return string.format, "%s%s%s", showText, symbol, math.abs(model.battleRstStarNum)
+    return string.format("%s%s%s", showText, symbol, math.abs(model.battleRstStarNum))
   end)
   binder:BindTimer(2, 0, nil, function()
     self:PlayScoreAnim()
@@ -214,8 +211,7 @@ function PvPBattleRankSettlePanel:OnBindRightSettleData()
     return not self.isWin
   end)
   binder:BindToText(self.ui.Text_Tale, function()
-    do return LT.Text end
-    return LT.Text, "PVPFailTips"
+    return LT.Text("PVPFailTips")
   end)
   if PvPSettleDataUtils.GetSettleReason() == CommonDefine.PvpSettleReason.GiveUpPrepare then
     binder:SetActive(self.ui.Group_Awaker_Favor, false)

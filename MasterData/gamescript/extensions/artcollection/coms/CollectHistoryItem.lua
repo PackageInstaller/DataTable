@@ -49,8 +49,7 @@ function CollectHistoryItem:_RefreshRedComp()
     if not self._unLock then
       return false
     end
-    do return RedPointDataUtils.IsShowCollectionItem end
-    return RedPointDataUtils.IsShowCollectionItem, self._collectTid
+    return RedPointDataUtils.IsShowCollectionItem(self._collectTid)
   end)
 end
 

@@ -98,9 +98,11 @@ local Text_CommonID = readonly({
   CommonID_Card_Extend_Desc = {Text = "衍生卡"},
   CommonID_Card_Fraud_Desc = {Text = "欺诈"},
   CommonID_Card_Imagery_Desc = {Text = "意象"},
+  CommonID_Card_Inscription_Desc = {Text = "铭文卡"},
   CommonID_Card_KeeperSkill_Desc = {Text = "钥令卡"},
   CommonID_Card_Potion_Desc = {Text = "药水卡"},
   CommonID_Card_Skill_Desc = {Text = "技能卡"},
+  CommonID_Card_StarSign_Desc = {Text = "星象卡"},
   CommonID_Card_State_Desc = {Text = "状态卡"},
   CommonID_Card_Strike_Desc = {Text = "打击卡"},
   CommonID_Card_Weapon_Desc = {Text = "命轮卡"},
@@ -414,6 +416,7 @@ local Text_CommonID = readonly({
   CommonID_MessagePush_Desc = {
     Text = "消息推送"
   },
+  CommonID_Message_Desc = {Text = "消息"},
   CommonID_Middle_Desc = {Text = "中"},
   CommonID_Modify_Desc = {
     Text = "点击修改"
@@ -508,6 +511,9 @@ local Text_CommonID = readonly({
   },
   CommonID_StageDropAdd_Desc = {
     Text = "副本增加产出"
+  },
+  CommonID_StageGroupAllClear_Desc = {
+    Text = "任务完成条件：指定章节的某一个范围内的关卡通关，若无指定关卡则代表整个关卡组通关\n参数1：关卡组ID\n参数2：Stage.Sequence"
   },
   CommonID_Switch_Desc = {Text = "开关"},
   CommonID_System_Desc = {Text = "系统"},

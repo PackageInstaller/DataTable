@@ -15,8 +15,7 @@ local HttpDnsAdapter = {
 }
 
 local function escape_pattern(text)
-  do return text.gsub, text, "([^%w])" end
-  return text.gsub, text, "([^%w])", "%%%1"
+  return text:gsub("([^%w])", "%%%1")
 end
 
 local function dnspod_read(data, ttl)
@@ -105,11 +104,9 @@ function HttpDnsAdapter.Dnspod:gethostbyname(domain, cb)
   local HTTP_Adapter = require("ejoysdk_lua.ejoysdk_http_adapter")
   HTTP_Adapter.http_get_adapter_security(url, {}, function(resp)
     if resp.status == 200 and resp.body and 0 ~= #resp.body then
-      do return cb, dnspod_read(resp.body, self.ttl) end
-      return cb, dnspod_read(resp.body, self.ttl)
+      return cb(dnspod_read(resp.body, self.ttl))
     end
-    do return end
-    return cb, dnspod_read(resp.body, self.ttl)
+    return cb()
   end)
 end
 
@@ -126,13 +123,7 @@ function HttpDnsAdapter.Dnspod:preload(domains, cb)
         loop(rest, acc)
       end)
     else
-      do return cb end
-      return cb, acc, domain, function(ips)
-        if ips then
-          acc[domain] = ips
-        end
-        loop(rest, acc)
-      end
+      return cb(acc)
     end
   end
   
@@ -148,11 +139,9 @@ function HttpDnsAdapter.Ejoy:gethostbyname(domain, cb)
   local HTTP_Adapter = require("ejoysdk_lua.ejoysdk_http_adapter")
   HTTP_Adapter.http_get_adapter_security(url, {}, function(resp)
     if resp.status == 200 and resp.body and 0 ~= #resp.body then
-      do return cb, dnspod_read(resp.body, self.ttl) end
-      return cb, dnspod_read(resp.body, self.ttl)
+      return cb(dnspod_read(resp.body, self.ttl))
     end
-    do return cb end
-    return cb, {}, dnspod_read(resp.body, self.ttl)
+    return cb({})
   end)
 end
 
@@ -177,38 +166,31 @@ function HttpDnsAdapter.Ejoy:preload(domains, cb)
   local HTTP_Adapter = require("ejoysdk_lua.ejoysdk_http_adapter")
   HTTP_Adapter.http_get_adapter_security(url, {}, function(resp)
     if resp.status == 200 and resp.body and 0 ~= #resp.body then
-      do return cb, ejoy_preload_read(resp.body, self.ttl) end
-      return cb, ejoy_preload_read(resp.body, self.ttl)
+      return cb(ejoy_preload_read(resp.body, self.ttl))
     end
-    do return end
-    return cb, ejoy_preload_read(resp.body, self.ttl)
+    return cb()
   end)
 end
 
 function HttpDns.is_numeric(domain)
-  do return string.find, domain end
-  return string.find, domain, "^%d+%.%d+%.%d+%.%d+$"
+  return string.find(domain, "^%d+%.%d+%.%d+%.%d+$")
 end
 
 function HttpDns.gethostbyname(domain, cb, return_array)
   if HttpDns.is_numeric(domain) then
-    do return cb end
-    return cb, domain, nil, nil, nil, nil
+    return cb(domain)
   end
   local cache = make_dns_resp(DnsCache[domain], return_array)
   if cache then
-    do return cb end
-    return cb, cache, nil, nil, nil
+    return cb(cache)
   end
   local adapter = HttpDnsAdapter[HttpDnsAdapter.Adapter]
   adapter:gethostbyname(domain, function(ips)
     if ips then
       DnsCache[domain] = ips
-      do return cb, make_dns_resp(ips, return_array) end
-      return cb, make_dns_resp(ips, return_array)
+      return cb(make_dns_resp(ips, return_array))
     else
-      do return end
-      return cb, make_dns_resp(ips, return_array)
+      return cb()
     end
   end)
 end

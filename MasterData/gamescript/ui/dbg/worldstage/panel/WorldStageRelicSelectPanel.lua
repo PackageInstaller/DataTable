@@ -20,14 +20,12 @@ function WorldStageRelicSelectPanel:OnBind(binder)
       return CommonDefine.BtnType.High
     end
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalConfirmButton"
+    return LT.Text("UniversalConfirmButton")
   end, nil, nil, nil)
   binder:BindZ1Button(self.ui.Btn_Cancel, System.fn(self, self.Close), function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalCancelButton"
+    return LT.Text("UniversalCancelButton")
   end, nil, nil, nil)
   binder:SetActive(self.ui.Btn_Cancel, self.showData.mustSelect == false)
   binder:BindToCircularListView(self.ui.ScrollView_Relic, function()

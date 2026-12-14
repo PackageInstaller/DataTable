@@ -30,8 +30,7 @@ function SocialRelationMainPanel:_OnInitData(binder)
       page = SocialRelationPage.Follow,
       toggleUI = self.ui.Btn_Attention,
       openPageFunc = function()
-        do return UIManager.Instance.Reopen, UIManager.Instance end
-        return UIManager.Instance.Reopen, UIManager.Instance, Urls.SocialRelationFollowPanel
+        return UIManager.Instance:Reopen(Urls.SocialRelationFollowPanel)
       end,
       label = LT.Text("SocialSystemFollow"),
       sort = 1
@@ -40,24 +39,21 @@ function SocialRelationMainPanel:_OnInitData(binder)
       page = SocialRelationPage.Fans,
       toggleUI = self.ui.Btn_Fans,
       openPageFunc = function()
-        do return UIManager.Instance.Reopen, UIManager.Instance end
-        return UIManager.Instance.Reopen, UIManager.Instance, Urls.SocialRelationFansPanel
+        return UIManager.Instance:Reopen(Urls.SocialRelationFansPanel)
       end,
       label = LT.Text("SocialSystemFans"),
       sort = 2,
       redFunc = function()
-        do return SocialRedUtils.GetSocialRed end
-        return SocialRedUtils.GetSocialRed, {
+        return SocialRedUtils.GetSocialRed({
           RedTypeDefine.SocialSubType.NewFans
-        }, RedTypeDefine.SocialSubType.NewFans
+        })
       end
     },
     [SocialRelationPage.Visiter] = {
       page = SocialRelationPage.Visiter,
       toggleUI = self.ui.Btn_Visitor,
       openPageFunc = function()
-        do return UIManager.Instance.Reopen, UIManager.Instance end
-        return UIManager.Instance.Reopen, UIManager.Instance, Urls.SocialRelationVisiterPanel
+        return UIManager.Instance:Reopen(Urls.SocialRelationVisiterPanel)
       end,
       label = LT.Text("SocialSystemVisitor"),
       sort = 3
@@ -66,8 +62,7 @@ function SocialRelationMainPanel:_OnInitData(binder)
       page = SocialRelationPage.Bans,
       toggleUI = self.ui.Btn_Blacklist,
       openPageFunc = function()
-        do return UIManager.Instance.Reopen, UIManager.Instance end
-        return UIManager.Instance.Reopen, UIManager.Instance, Urls.SocialRelationBanPanel
+        return UIManager.Instance:Reopen(Urls.SocialRelationBanPanel)
       end,
       label = LT.Text("TextBanTitle"),
       sort = 4
@@ -76,8 +71,7 @@ function SocialRelationMainPanel:_OnInitData(binder)
       page = SocialRelationPage.Search,
       toggleUI = self.ui.Btn_Find,
       openPageFunc = function()
-        do return UIManager.Instance.Reopen, UIManager.Instance end
-        return UIManager.Instance.Reopen, UIManager.Instance, Urls.SocialRelationSearchPanel
+        return UIManager.Instance:Reopen(Urls.SocialRelationSearchPanel)
       end,
       label = LT.Text("SocialSystemLookup"),
       sort = 5
@@ -86,8 +80,7 @@ function SocialRelationMainPanel:_OnInitData(binder)
       page = SocialRelationPage.Rank,
       toggleUI = self.ui.Btn_Rank,
       openPageFunc = function()
-        do return UIManager.Instance.Reopen, UIManager.Instance end
-        return UIManager.Instance.Reopen, UIManager.Instance, Urls.SocialRankView
+        return UIManager.Instance:Reopen(Urls.SocialRankView)
       end,
       label = LT.Text("SocialSystemRank"),
       sort = 6
@@ -96,28 +89,24 @@ function SocialRelationMainPanel:_OnInitData(binder)
       page = SocialRelationPage.Invitation,
       toggleUI = self.ui.Btn_Invitation,
       openPageFunc = function()
-        do return UIManager.Instance.Reopen, UIManager.Instance end
-        return UIManager.Instance.Reopen, UIManager.Instance, Urls.InvitaionCodeView
+        return UIManager.Instance:Reopen(Urls.InvitaionCodeView)
       end,
       label = LT.Text("SocialSystemInvitation"),
       sort = 7,
       redFunc = function()
-        do return end
-        return RedPointDataUtils.IsShowSocialInviteRed, nil
+        return RedPointDataUtils.IsShowSocialInviteRed()
       end
     },
     [SocialRelationPage.Community] = {
       page = SocialRelationPage.Community,
       toggleUI = self.ui.Btn_Community,
       openPageFunc = function()
-        do return UIManager.Instance.Reopen, UIManager.Instance end
-        return UIManager.Instance.Reopen, UIManager.Instance, Urls.CommunityJumpPanel
+        return UIManager.Instance:Reopen(Urls.CommunityJumpPanel)
       end,
       label = LT.Text("SocialSystemCommunity"),
       sort = 8,
       redFunc = function()
-        do return end
-        return RedPointDataUtils.GetCommunityRed, nil
+        return RedPointDataUtils.GetCommunityRed()
       end
     }
   }
@@ -176,12 +165,10 @@ end
 function SocialRelationMainPanel:_OnBindTitle()
   local model, binder = self.model, self.binder
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, "SocialSystemSocialInteraction"
+    return LT.Text("SocialSystemSocialInteraction")
   end)
   binder:BindToText(self.ui.Text_Label, function()
-    do return LT.Text end
-    return LT.Text, self.pageInfoMap[model.page].label, model.page
+    return LT.Text(self.pageInfoMap[model.page].label)
   end)
 end
 

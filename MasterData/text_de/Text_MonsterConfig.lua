@@ -75,19 +75,19 @@ local Text_MonsterConfig = readonly({
     Text = "Neuer Welt Schlangenmenschen BOSS"
   },
   MonsterConfig_118025_Desc = {
-    Text = "Temporärer Text"
+    Text = "Göttliche Mutter"
   },
   MonsterConfig_118025_MonsterName = {
     Text = "Blauer-Ring-Oktopus-Elite"
   },
   MonsterConfig_118026_Desc = {
-    Text = "Temporärer Text"
+    Text = "Göttliche Mutter"
   },
   MonsterConfig_118026_MonsterName = {
     Text = "Blauer-Ring-Oktopus-BOSS"
   },
   MonsterConfig_118027_Desc = {
-    Text = "Temporärer Text"
+    Text = "Göttliche Mutter"
   },
   MonsterConfig_118027_MonsterName = {
     Text = "Blauer-Ring-Oktopus"
@@ -117,7 +117,7 @@ local Text_MonsterConfig = readonly({
     Text = "“ Meerestapfer “"
   },
   MonsterConfig_118032_Desc = {
-    Text = "Temporärer Text"
+    Text = "Göttliche Mutter"
   },
   MonsterConfig_118032_MonsterName = {
     Text = "Erwecker Geburt Illusion Murphy"
@@ -326,7 +326,7 @@ local Text_MonsterConfig = readonly({
     Text = "Das Mädchen aus einer anderen Welt, das von der “Sternen-Dämmerung“ beschworen wurde, verbirgt unter ihrem niedlichen Äußeren einen Wahnsinn, den Sterbliche nur schwer verstehen können."
   },
   MonsterConfig_122412_MonsterName = {
-    Text = "\"Versiegelte 'Dämmerung'\""
+    Text = "„Nebelbestie\""
   },
   MonsterConfig_122781_Desc = {
     Text = "Alles falsche Glauben kehrt zum Ursprünglichen zurück. Senkt eure Häupter. Glaubt an Ihn. Betet Ihn an."
@@ -371,36 +371,40 @@ local Text_MonsterConfig = readonly({
     Text = "“Sternenriss·Blick der Trauer“"
   },
   MonsterConfig_123647_Desc = {
-    Text = "Eine Sängerin unter den Sternen, doch ihre schöne Stimme erhebt sich nur, um ihre Schwester in den Schlaf zu wiegen."
+    Text = "Die Sängerin zwischen den Sternen, doch ihre wunderbare Stimme ertönt nur, um ihrer Schwester den Schlaf zu bringen."
   },
-  MonsterConfig_123647_MonsterName = {Text = "\"Chanter\""},
+  MonsterConfig_123647_MonsterName = {
+    Text = "„Die Sängerin\""
+  },
   MonsterConfig_124068_Desc = {
-    Text = "Das \"Unglück\", das unzählige Leben rauben kann, bin ich bereit, alles für das Glück meiner Schwester zu opfern."
+    Text = "Das „Unglück\", das zahlreiche Leben rauben kann, bin ich bereit, alles für das Glück meiner Schwester zu opfern."
   },
   MonsterConfig_124068_MonsterName = {
-    Text = "\"Sterngeschlüpftes Sprössling\""
+    Text = "„Sternenspross\""
   },
   MonsterConfig_124837_Desc = {
-    Text = "Eine Sängerin unter den Sternen, doch ihre schöne Stimme erhebt sich nur, um ihre Schwester in den Schlaf zu wiegen."
+    Text = "Die Sängerin zwischen den Sternen, doch ihre wunderbare Stimme ertönt nur, um ihrer Schwester den Schlaf zu bringen."
   },
-  MonsterConfig_124837_MonsterName = {Text = "\"Chanter\""},
+  MonsterConfig_124837_MonsterName = {
+    Text = "„Die Sängerin\""
+  },
   MonsterConfig_124838_Desc = {
-    Text = "Das \"Unglück\", das unzählige Leben rauben kann, bin ich bereit, alles für das Glück meiner Schwester zu opfern."
+    Text = "Das „Unglück\", das zahlreiche Leben rauben kann, bin ich bereit, alles für das Glück meiner Schwester zu opfern."
   },
   MonsterConfig_124838_MonsterName = {
-    Text = "\"Sterngeschlüpftes Sprössling\""
+    Text = "„Sternenspross\""
   },
   MonsterConfig_125901_Desc = {
-    Text = "Hüter des Ultimativen Tores, ein Wesen jenseits von Zeit und Raum, ein Symbol absoluter Weisheit."
+    Text = "Der Wächter des Tor der Armut, ein Wesen jenseits von Zeit und Raum, ein Symbol absoluter Weisheit."
   },
   MonsterConfig_125901_MonsterName = {
-    Text = "\"Schlüssel zum Tor\""
+    Text = "„Türschlüssel\""
   },
   MonsterConfig_126444_Desc = {
-    Text = "Die Liebe zum Ballett, die Ehrfurcht vor der Kunst... Die Tänzerin wird all dies durch das Brennen von verschmutzten smaragdgrünen Flammen ausdrücken."
+    Text = "Die Liebe zum Ballett, die Ehrfurcht vor der Kunst... Der Tänzer wird all dies durch das Verbrennen der verunreinigten grünen Flammen ausdrücken."
   },
   MonsterConfig_126444_MonsterName = {
-    Text = "\"Balefire-Ballerina\""
+    Text = "„Feuerballerina\""
   },
   MonsterConfig_127225_Desc = {
     Text = "Ein durch Erosion zunehmend wilder werdender Streuner, dessen ANGe schnell und unaufhörlich sind, schwer abzuwehren"
@@ -412,7 +416,7 @@ local Text_MonsterConfig = readonly({
     Text = "Eine Rückkehrerin, die durch endlose gestrige Tage wandelt. Ihre verhüllten Augen spiegeln eine Ewigkeit wider, die noch nicht eingetreten ist."
   },
   MonsterConfig_127245_MonsterName = {
-    Text = "\"Der Wahrnehmende\""
+    Text = "„Warnehmende\""
   },
   MonsterConfig_127695_Desc = {
     Text = "Die in den Abgrund geworfenen Fragmente des fehlerhaften Schicksals haben sich unter dem Willen von Nefraea zur Form einer Spinne verdichtet."
@@ -594,7 +598,7 @@ local Text_MonsterConfig = readonly({
     Text = "Ich werde dir die Wahrheit dieser Welt zeigen..."
   },
   MonsterConfig_129795_MonsterName = {
-    Text = "„Der Maler“"
+    Text = "„Zeichner\""
   },
   MonsterConfig_129796_Desc = {
     Text = "Das Mädchen Lily, das durch seltsame Flüstern in den Wahnsinn getrieben wurde"
@@ -681,22 +685,22 @@ local Text_MonsterConfig = readonly({
     Text = "Kältespinnenschwarm"
   },
   MonsterConfig_131421_Desc = {
-    Text = "Sie ahmen den Gang der Kältespinnen nach, doch haben keine Fäden, an denen sie sich festhalten könnten. Herrenlose Diener, die einer bereits gelöschten Zukunft dienen."
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "Abgrund-Spinnenschwarm"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "Ein Schwarm von Kältespinnen, Partikel des Schicksalsnetzes. Was sich aus den zahllosen Spinnenkörpern zusammenballt, ist das Schicksal selbst."
   },
-  MonsterConfig_131422_MonsterName = {
+  MonsterConfig_131421_MonsterName = {
     Text = "Kältespinnenschwarm"
   },
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131422_Desc = {
     Text = "Sie ahmen den Gang der Kältespinnen nach, doch haben keine Fäden, an denen sie sich festhalten könnten. Herrenlose Diener, die einer bereits gelöschten Zukunft dienen."
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "Abgrund-Spinnenschwarm"
+  },
+  MonsterConfig_131423_Desc = {
+    Text = "Ein Schwarm von Kältespinnen, Partikel des Schicksalsnetzes. Was sich aus den zahllosen Spinnenkörpern zusammenballt, ist das Schicksal selbst."
+  },
+  MonsterConfig_131423_MonsterName = {
+    Text = "Kältespinnenschwarm"
   },
   MonsterConfig_131424_Desc = {
     Text = "Ein Schwarm von Kältespinnen, Partikel des Schicksalsnetzes. Was sich aus den zahllosen Spinnenkörpern zusammenballt, ist das Schicksal selbst."
@@ -705,10 +709,10 @@ local Text_MonsterConfig = readonly({
     Text = "Kältespinnenschwarm"
   },
   MonsterConfig_131425_Desc = {
-    Text = "Ein Schwarm von Kältespinnen, Partikel des Schicksalsnetzes. Was sich aus den zahllosen Spinnenkörpern zusammenballt, ist das Schicksal selbst."
+    Text = "Sie ahmen den Gang der Kältespinnen nach, doch haben keine Fäden, an denen sie sich festhalten könnten. Herrenlose Diener, die einer bereits gelöschten Zukunft dienen."
   },
   MonsterConfig_131425_MonsterName = {
-    Text = "Kältespinnenschwarm"
+    Text = "Abgrund-Spinnenschwarm"
   },
   MonsterConfig_131426_Desc = {
     Text = "Sie ahmen den Gang der Kältespinnen nach, doch haben keine Fäden, an denen sie sich festhalten könnten. Herrenlose Diener, die einer bereits gelöschten Zukunft dienen."
@@ -729,16 +733,16 @@ local Text_MonsterConfig = readonly({
     Text = "Abgrund-Spinnenschwarm"
   },
   MonsterConfig_131429_Desc = {
-    Text = "Sie ahmen den Gang der Kältespinnen nach, doch haben keine Fäden, an denen sie sich festhalten könnten. Herrenlose Diener, die einer bereits gelöschten Zukunft dienen."
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "Abgrund-Spinnenschwarm"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "Ein Schwarm von Kältespinnen, Partikel des Schicksalsnetzes. Was sich aus den zahllosen Spinnenkörpern zusammenballt, ist das Schicksal selbst."
   },
-  MonsterConfig_131430_MonsterName = {
+  MonsterConfig_131429_MonsterName = {
     Text = "Kältespinnenschwarm"
+  },
+  MonsterConfig_131430_Desc = {
+    Text = "Sie ahmen den Gang der Kältespinnen nach, doch haben keine Fäden, an denen sie sich festhalten könnten. Herrenlose Diener, die einer bereits gelöschten Zukunft dienen."
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "Abgrund-Spinnenschwarm"
   },
   MonsterConfig_131431_Desc = {
     Text = "Sie ahmen den Gang der Kältespinnen nach, doch haben keine Fäden, an denen sie sich festhalten könnten. Herrenlose Diener, die einer bereits gelöschten Zukunft dienen."
@@ -843,10 +847,10 @@ local Text_MonsterConfig = readonly({
     Text = "Fadenmutter"
   },
   MonsterConfig_131822_Desc = {
-    Text = "Hüter des Ultimativen Tores, ein Wesen jenseits von Zeit und Raum, ein Symbol absoluter Weisheit."
+    Text = "Der Wächter des Tor der Armut, ein Wesen jenseits von Zeit und Raum, ein Symbol absoluter Weisheit."
   },
   MonsterConfig_131822_MonsterName = {
-    Text = "\"Schlüssel zum Tor\""
+    Text = "„Türschlüssel\""
   },
   MonsterConfig_131839_Desc = {
     Text = "Sie ahmen den Gang der Kältespinnen nach, doch haben keine Fäden, an denen sie sich festhalten könnten. Herrenlose Diener, die einer bereits gelöschten Zukunft dienen."
@@ -1691,13 +1695,13 @@ local Text_MonsterConfig = readonly({
     Text = "Fernöstliche Erinnerung"
   },
   MonsterConfig_14091_Desc = {
-    Text = "Die Gestaltwandler wählten diesen Körper, uralt und beständig. Vorsicht vor ihren parasitären ANGen"
+    Text = "Die Gestaltwandler haben diese Form gewählt—uralt und beständig. Hüte dich vor ihrem Parasitenangriff."
   },
   MonsterConfig_14091_MonsterName = {
     Text = "Meereswesen"
   },
   MonsterConfig_14092_Desc = {
-    Text = "Die Gestaltwandler wählten diesen Körper, flexibel und zäh. Vorsicht vor ihren parasitären ANGen"
+    Text = "Die Gestaltwandler haben diese Form gewählt—flexibel und widerstandsfähig. Hüte dich vor ihrem Parasitenangriff."
   },
   MonsterConfig_14092_MonsterName = {
     Text = "Meereswesen"
@@ -1859,9 +1863,11 @@ local Text_MonsterConfig = readonly({
     Text = "„Seelenjäger\""
   },
   MonsterConfig_148509_Desc = {
-    Text = "Eine Sängerin unter den Sternen, doch ihre schöne Stimme erhebt sich nur, um ihre Schwester in den Schlaf zu wiegen."
+    Text = "Die Sängerin zwischen den Sternen, doch ihre wunderbare Stimme ertönt nur, um ihrer Schwester den Schlaf zu bringen."
   },
-  MonsterConfig_148509_MonsterName = {Text = "\"Chanter\""},
+  MonsterConfig_148509_MonsterName = {
+    Text = "„Die Sängerin\""
+  },
   MonsterConfig_149048_Desc = {
     Text = "Besessen von der Wahrheit, die er erblickte, begraben von der Wahrheit, die er aussprach."
   },
@@ -2016,8 +2022,90 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "Das Hati-Rudel"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "„Der gigantische Wurm“"
+  MonsterConfig_150109_Desc = {
+    Text = "Es ist der Wunsch. Es ist die Völlerei. Es ist die Gier.\nEs ist der Berg."
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "„Bergwurm“"
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "Gefäß-Erosionsmonster"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "Gefäß-Erosionsmonster"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "Pflanzen-Erosionsmonster B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "Pflanzen-Erosionsmonster A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "Elite-Pflanzen-Erosionsmonster"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "Pflanzen-Erosionsmonster-Anführer"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "Pflanzen-Erosionsmonster A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "Pflanzen-Erosionsmonster B"
+  },
+  MonsterConfig_153213_MonsterName = {Text = "Nefraea"},
+  MonsterConfig_153987_MonsterName = {
+    Text = "Vorläufiger Platzhaltertext"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "Vorläufiger Platzhaltertext"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "Vorläufiger Platzhaltertext"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "Temporärer Text"
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "Vorläufiger Platzhaltertext"
   },
   MonsterConfig_20789_Desc = {
     Text = "Die von dem auflösenden Schleim gezeichneten Mythag-Studierenden haben ein trauriges Aussehen"
@@ -3541,7 +3629,7 @@ local Text_MonsterConfig = readonly({
     Text = "Ich werde dir die Wahrheit dieser Welt zeigen..."
   },
   MonsterConfig_99114_MonsterName = {
-    Text = "„Der Maler“"
+    Text = "„Zeichner\""
   }
 })
 return Text_MonsterConfig

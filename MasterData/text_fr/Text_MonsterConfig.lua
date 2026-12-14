@@ -3,59 +3,57 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_MonsterConfig = readonly({
   MonsterConfig_117855_Desc = {
-    Text = "Une mutation se produit sous l'influence du rituel, répandant la malchance du jeune poisson."
+    Text = "Jeune poisson déformé par un rituel, répandant malchance et calamité."
   },
   MonsterConfig_117855_MonsterName = {
-    Text = "Doomscale fry"
+    Text = "Malédiction des jeunes poissons"
   },
   MonsterConfig_117856_Desc = {
-    Text = "Une mutation se produit sous l'influence du rituel, héritant de la lignée de sang contaminée du jeune poisson."
+    Text = "Jeune poisson corrompu par un rituel, héritier de lignées souillées."
   },
   MonsterConfig_117856_MonsterName = {
-    Text = "Friture de Sang Corrompu"
+    Text = "Poisson juvénile de sang impur"
   },
   MonsterConfig_117857_Desc = {
-    Text = "Une mutation se produit sous l'influence du rituel, le jeune poisson est entièrement en décomposition et pourri."
+    Text = "Jeune poisson muté sous l'influence d'un rituel, désormais putréfié et en décomposition."
   },
   MonsterConfig_117857_MonsterName = {
-    Text = "Alevin Blightfin"
+    Text = "Poisson juvénile pourri"
   },
   MonsterConfig_117858_Desc = {
-    Text = "Les alevins putrides se rassemblent, formant une marée de poissons nauséabonde et en décomposition."
+    Text = "Des jeunes poissons putrides s'assemblent, un essaim nauséabond de décomposition."
   },
   MonsterConfig_117858_MonsterName = {
-    Text = "Essaim de Blightfin"
+    Text = "Marée de poissons pourris"
   },
   MonsterConfig_117859_Desc = {
-    Text = "Les fries de sang corrompu se rassemblent pour former une marée de poisson sale et profanée."
+    Text = "Des jeunes poissons au sang corrompu se rassemblent, formant une marée souillée d'immondices."
   },
   MonsterConfig_117859_MonsterName = {
-    Text = "Essaim de sang impur"
+    Text = "Marée des poissons de sang impur"
   },
   MonsterConfig_117860_Desc = {
-    Text = "Les jeunes poissons maudits se rassemblent, formant une marée de poissons qui répand le désastre."
+    Text = "Des jeunes poissons maudits convergent, une vague cataclysmique de perdition."
   },
   MonsterConfig_117860_MonsterName = {
-    Text = "Essaim de Doomscale"
+    Text = "Marée des poissons maudits"
   },
   MonsterConfig_118019_Desc = {
-    Text = "Congrégation ordinaire de l'église des porteurs de lumière, qui sont venus ici loin de chez eux à cause de leur foi."
+    Text = "Dévots ordinaires du Sanctuaire des Porteurs de Lumière, ayant quitté leur foyer par foi."
   },
   MonsterConfig_118019_MonsterName = {
-    Text = "Croyant de la lanterne"
+    Text = "Croyant de la Lanterne"
   },
   MonsterConfig_118020_Desc = {
-    Text = "Peu importe quelle identité il avait avant, maintenant il n'est qu'un objet rituel attendant le \"messager\" qui va le posséder."
+    Text = "Quoi qu'il ait été autrefois, il n'est désormais qu'un réceptacle attendant le «Messager Divin»."
   },
   MonsterConfig_118020_MonsterName = {
     Text = "«Sacrifice»"
   },
   MonsterConfig_118021_Desc = {
-    Text = "Une existence tordue créée par le \"grand prêtre\", faible en puissance et couramment trouvée."
+    Text = "Une création difforme de la Grande Prêtresse, faible et ordinaire."
   },
-  MonsterConfig_118021_MonsterName = {
-    Text = "Le prédicateur"
-  },
+  MonsterConfig_118021_MonsterName = {Text = "Prêcheur"},
   MonsterConfig_118022_Desc = {
     Text = "« Que la lanterne reste toujours allumée... »"
   },
@@ -63,38 +61,40 @@ local Text_MonsterConfig = readonly({
     Text = "« Vénérable de la Lanterne »"
   },
   MonsterConfig_118023_Desc = {
-    Text = "Une existence tordue créée par le \"grand prêtre\", poussée par sa loyauté absolue envers le \"grand prêtre\"."
+    Text = "Un être grotesque façonné par la Grande Prêtresse, animé d'une loyauté absolue."
   },
-  MonsterConfig_118023_MonsterName = {Text = "L'élu"},
+  MonsterConfig_118023_MonsterName = {
+    Text = "Élu(e) divin(e)"
+  },
   MonsterConfig_118024_Desc = {
-    Text = "Une existence tordue créée par le \"grand prêtre\", puissante et digne de confiance envers le \"grand prêtre\"."
+    Text = "Une entité distordue forgée par la Grande Prêtresse, puissante et profondément digne de confiance."
   },
   MonsterConfig_118024_MonsterName = {
     Text = "« Prêtre Béni »"
   },
   MonsterConfig_118025_Desc = {
-    Text = "Les Servants qui changent de forme pour se rapprocher de la volonté de la \"Mère Déesse\" sont prêts à tout donner pour la \"Mère Déesse\""
+    Text = "Un serviteur qui altère sa forme pour s'aligner sur la volonté de la « Mère divine », sacrifiant tout pour elle."
   },
   MonsterConfig_118025_MonsterName = {
     Text = "Majordome personnel"
   },
   MonsterConfig_118026_Desc = {
-    Text = "Les Servants qui changent de forme pour se rapprocher de la volonté de la \"Mère Déesse\" ont le devoir d'assurer que le décret de la \"Mère Déesse\" soit transmis et exécuté"
+    Text = "Un serviteur refaçonné pour incarner la volonté de la « Mère divine », chargé de veiller à l'accomplissement de ses commandements."
   },
   MonsterConfig_118026_MonsterName = {
     Text = "« Apôtre de l'Édit »"
   },
   MonsterConfig_118027_Desc = {
-    Text = "Les Servants qui changent de forme pour se rapprocher de la volonté de la \"Mère Déesse\" sont fiers de leur mission"
+    Text = "Un serviteur qui se remodèle pour mieux servir la volonté de la « Mère divine », fier de sa mission."
   },
   MonsterConfig_118027_MonsterName = {
-    Text = "Serviteur normal"
+    Text = "Serviteur ordinaire"
   },
   MonsterConfig_118028_Desc = {
-    Text = "Ce rêve finira par s'effondrer, mais ce n'est pas grave, il redémarrera toujours."
+    Text = "Ce rêve se brisera, mais peu importe — il recommencera toujours."
   },
   MonsterConfig_118028_MonsterName = {
-    Text = "« Voile du Paradis »"
+    Text = "« Voile du paradis »"
   },
   MonsterConfig_118029_Desc = {
     Text = "«Je ne suis pas la première matrice à être sacrifiée, ni la dernière… mais je veux vivre !»"
@@ -103,13 +103,13 @@ local Text_MonsterConfig = readonly({
     Text = "«Dame des abysses»"
   },
   MonsterConfig_118030_Desc = {
-    Text = "Ceux qui croient que \"la mèche qui se consume soi-même obtiendra sûrement la rédemption\" sont dévoués et intrépides en raison de leur foi."
+    Text = "Croyants en « la mèche qui brûle sera rachetée », intrépides grâce à leur dévotion."
   },
   MonsterConfig_118030_MonsterName = {
-    Text = "Dévot de la lanterne"
+    Text = "Dévot de la Lanterne"
   },
   MonsterConfig_118031_Desc = {
-    Text = "À ce moment-là, ses actions ne sont pas motivées par la folie causée par la dimension spirituelle, mais par la foi la plus dévouée en Dieu."
+    Text = "En cet instant, elle n'agit pas par folie, mais par la foi la plus profonde."
   },
   MonsterConfig_118031_MonsterName = {
     Text = "« Apôtre de la mer »"
@@ -121,31 +121,31 @@ local Text_MonsterConfig = readonly({
     Text = "«Mère divine des descendants marins»"
   },
   MonsterConfig_118033_Desc = {
-    Text = "Peu importe quelle identité il avait avant, maintenant il n'est qu'un objet rituel attendant le \"messager\" qui va le posséder."
+    Text = "Quoi qu'il ait été autrefois, il n'est désormais qu'un réceptacle attendant le «Messager Divin»."
   },
   MonsterConfig_118033_MonsterName = {
     Text = "«Sacrifice»"
   },
   MonsterConfig_118644_Desc = {
-    Text = "Les jeunes poissons maudits se rassemblent, formant une marée de poissons qui répand le désastre."
+    Text = "Des jeunes poissons maudits convergent, une vague cataclysmique de perdition."
   },
   MonsterConfig_118644_MonsterName = {
-    Text = "Essaim de Doomscale"
+    Text = "Marée des poissons maudits"
   },
   MonsterConfig_118645_Desc = {
-    Text = "Les alevins putrides se rassemblent, formant une marée de poissons nauséabonde et en décomposition."
+    Text = "Des jeunes poissons putrides s'assemblent, un essaim nauséabond de décomposition."
   },
   MonsterConfig_118645_MonsterName = {
-    Text = "Essaim de Blightfin"
+    Text = "Marée de poissons pourris"
   },
   MonsterConfig_118646_Desc = {
-    Text = "Les fries de sang corrompu se rassemblent pour former une marée de poisson sale et profanée."
+    Text = "Des jeunes poissons au sang corrompu se rassemblent, formant une marée souillée d'immondices."
   },
   MonsterConfig_118646_MonsterName = {
-    Text = "Essaim de sang impur"
+    Text = "Marée des poissons de sang impur"
   },
   MonsterConfig_118647_Desc = {
-    Text = "L'honteux échec. Sa coquille faible n'est pas suffisante pour supporter le pouvoir du \"Messager de Dieu.\""
+    Text = "Un pitoyable échec — sa frêle enveloppe ne peut supporter la puissance du «Messager Divin»."
   },
   MonsterConfig_118647_MonsterName = {
     Text = "«Messager Divin?»"
@@ -328,7 +328,7 @@ local Text_MonsterConfig = readonly({
     Text = "La jeune fille d'un autre monde, invoquée par la « L'aube des étoiles », cache une folie au-delà de la compréhension mortelle sous son apparence mignonne."
   },
   MonsterConfig_122412_MonsterName = {
-    Text = "«Scellé 'aube'»"
+    Text = "«Bête terrifiante dans le brouillard»"
   },
   MonsterConfig_122781_Desc = {
     Text = "Toute hérésie retourne à l'originel. Baissez vos têtes. Croyez en Lui. Adorez-Le."
@@ -373,36 +373,40 @@ local Text_MonsterConfig = readonly({
     Text = "«Fissure des Étoiles·Regard de Tristesse»"
   },
   MonsterConfig_123647_Desc = {
-    Text = "Une chanteuse parmi les étoiles, mais sa belle voix ne s'élève que pour endormir sa sœur."
+    Text = "La Chanteuse entre les Étoiles, mais sa voix merveilleuse ne s'élève que pour le sommeil de sa sœur."
   },
-  MonsterConfig_123647_MonsterName = {Text = "Chanter"},
+  MonsterConfig_123647_MonsterName = {
+    Text = "«La Chanteuse»"
+  },
   MonsterConfig_124068_Desc = {
-    Text = "Le « malheur » qui peut piller d'innombrables vies, je suis prêt à tout sacrifier pour le bonheur de ma sœur."
+    Text = "«malheur» capable de piller une grande quantité de PV, prêt à tout sacrifier pour le bonheur de ma sœur."
   },
   MonsterConfig_124068_MonsterName = {
-    Text = "\"Germe né sous les étoiles\""
+    Text = "«Germe Stellaire»"
   },
   MonsterConfig_124837_Desc = {
-    Text = "Une chanteuse parmi les étoiles, mais sa belle voix ne s'élève que pour endormir sa sœur."
+    Text = "La Chanteuse entre les Étoiles, mais sa voix merveilleuse ne s'élève que pour le sommeil de sa sœur."
   },
-  MonsterConfig_124837_MonsterName = {Text = "Chanter"},
+  MonsterConfig_124837_MonsterName = {
+    Text = "«La Chanteuse»"
+  },
   MonsterConfig_124838_Desc = {
-    Text = "Le « malheur » qui peut piller d'innombrables vies, je suis prêt à tout sacrifier pour le bonheur de ma sœur."
+    Text = "«malheur» capable de piller une grande quantité de PV, prêt à tout sacrifier pour le bonheur de ma sœur."
   },
   MonsterConfig_124838_MonsterName = {
-    Text = "\"Germe né sous les étoiles\""
+    Text = "«Germe Stellaire»"
   },
   MonsterConfig_125901_Desc = {
-    Text = "Gardien de la Porte Suprême, une existence au-delà du temps et de l'espace, un symbole de sagesse absolue."
+    Text = "Le Gardien de la Porte de l'Extrémité, une existence au-delà du temps et de l'espace, symbole de la connaissance absolue."
   },
   MonsterConfig_125901_MonsterName = {
-    Text = "\"Clé de la porte\""
+    Text = "«Clé de la porte»"
   },
   MonsterConfig_126444_Desc = {
-    Text = "L'amour pour le ballet, le respect pour l'art... La danseuse l'exprimera tout à travers la combustion de flammes émeraude souillées."
+    Text = "L'amour du ballet, le respect de l'art... Le danseur racontera tout avec la flamme verte qui consume le souillé."
   },
   MonsterConfig_126444_MonsterName = {
-    Text = "\"Danseuse de Balefire\""
+    Text = "«Ballerine de Feu»"
   },
   MonsterConfig_127225_Desc = {
     Text = "Chien errant devenu fou à cause de la corrosion, ses attaques sont rapides et continues, difficile à parer"
@@ -414,7 +418,7 @@ local Text_MonsterConfig = readonly({
     Text = "Celle qui remonte le cours des hiers sans fin, ses yeux voilés reflétant une éternité qui n'a pas encore eu lieu."
   },
   MonsterConfig_127245_MonsterName = {
-    Text = "«Le Percepteur»"
+    Text = "« L'Observatrice »"
   },
   MonsterConfig_127695_Desc = {
     Text = "Fragments d'un destin brisé jetés dans le Gouffre, coalescés en formes arachnides par la volonté de Nefraea."
@@ -569,7 +573,7 @@ local Text_MonsterConfig = readonly({
     Text = "« Plongeur des abysses »"
   },
   MonsterConfig_129791_Desc = {
-    Text = "\"Vainquez-les, apaiserez-les. Même si tu entrevois mon phantasme, cela en vaudra la peine.\""
+    Text = "«Brise-les, apaise-les, même si tu aperçois mon fantasme, cela ne fait rien.»"
   },
   MonsterConfig_129791_MonsterName = {
     Text = "Souffle de Fertilité"
@@ -596,7 +600,7 @@ local Text_MonsterConfig = readonly({
     Text = "Je vais te montrer la vérité de ce monde..."
   },
   MonsterConfig_129795_MonsterName = {
-    Text = "\"Le Peintre\""
+    Text = "« Dessinateur »"
   },
   MonsterConfig_129796_Desc = {
     Text = "Lily, la fille devenue folle à cause de murmures étranges"
@@ -683,22 +687,22 @@ local Text_MonsterConfig = readonly({
     Text = "Nuée d'araignées de givre"
   },
   MonsterConfig_131421_Desc = {
-    Text = "Elles imitent la démarche des araignées de givre, mais n'ont aucun fil auquel se suspendre. Serviteurs sans maître, au service d'un futur déjà effacé."
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "Nuée d'araignées abyssales"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "Essaim d'araignées de givre, molécules de la toile du destin. Ce que forment ces corps arachnéens agrégés n'est autre que le destin lui-même."
   },
-  MonsterConfig_131422_MonsterName = {
+  MonsterConfig_131421_MonsterName = {
     Text = "Nuée d'araignées de givre"
   },
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131422_Desc = {
     Text = "Elles imitent la démarche des araignées de givre, mais n'ont aucun fil auquel se suspendre. Serviteurs sans maître, au service d'un futur déjà effacé."
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "Nuée d'araignées abyssales"
+  },
+  MonsterConfig_131423_Desc = {
+    Text = "Essaim d'araignées de givre, molécules de la toile du destin. Ce que forment ces corps arachnéens agrégés n'est autre que le destin lui-même."
+  },
+  MonsterConfig_131423_MonsterName = {
+    Text = "Nuée d'araignées de givre"
   },
   MonsterConfig_131424_Desc = {
     Text = "Essaim d'araignées de givre, molécules de la toile du destin. Ce que forment ces corps arachnéens agrégés n'est autre que le destin lui-même."
@@ -707,10 +711,10 @@ local Text_MonsterConfig = readonly({
     Text = "Nuée d'araignées de givre"
   },
   MonsterConfig_131425_Desc = {
-    Text = "Essaim d'araignées de givre, molécules de la toile du destin. Ce que forment ces corps arachnéens agrégés n'est autre que le destin lui-même."
+    Text = "Elles imitent la démarche des araignées de givre, mais n'ont aucun fil auquel se suspendre. Serviteurs sans maître, au service d'un futur déjà effacé."
   },
   MonsterConfig_131425_MonsterName = {
-    Text = "Nuée d'araignées de givre"
+    Text = "Nuée d'araignées abyssales"
   },
   MonsterConfig_131426_Desc = {
     Text = "Elles imitent la démarche des araignées de givre, mais n'ont aucun fil auquel se suspendre. Serviteurs sans maître, au service d'un futur déjà effacé."
@@ -731,16 +735,16 @@ local Text_MonsterConfig = readonly({
     Text = "Nuée d'araignées abyssales"
   },
   MonsterConfig_131429_Desc = {
-    Text = "Elles imitent la démarche des araignées de givre, mais n'ont aucun fil auquel se suspendre. Serviteurs sans maître, au service d'un futur déjà effacé."
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "Nuée d'araignées abyssales"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "Essaim d'araignées de givre, molécules de la toile du destin. Ce que forment ces corps arachnéens agrégés n'est autre que le destin lui-même."
   },
-  MonsterConfig_131430_MonsterName = {
+  MonsterConfig_131429_MonsterName = {
     Text = "Nuée d'araignées de givre"
+  },
+  MonsterConfig_131430_Desc = {
+    Text = "Elles imitent la démarche des araignées de givre, mais n'ont aucun fil auquel se suspendre. Serviteurs sans maître, au service d'un futur déjà effacé."
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "Nuée d'araignées abyssales"
   },
   MonsterConfig_131431_Desc = {
     Text = "Elles imitent la démarche des araignées de givre, mais n'ont aucun fil auquel se suspendre. Serviteurs sans maître, au service d'un futur déjà effacé."
@@ -845,10 +849,10 @@ local Text_MonsterConfig = readonly({
     Text = "Matrice enfilée"
   },
   MonsterConfig_131822_Desc = {
-    Text = "Gardien de la Porte Suprême, une existence au-delà du temps et de l'espace, un symbole de sagesse absolue."
+    Text = "Le Gardien de la Porte de l'Extrémité, une existence au-delà du temps et de l'espace, symbole de la connaissance absolue."
   },
   MonsterConfig_131822_MonsterName = {
-    Text = "\"Clé de la porte\""
+    Text = "«Clé de la porte»"
   },
   MonsterConfig_131839_Desc = {
     Text = "Elles imitent la démarche des araignées de givre, mais n'ont aucun fil auquel se suspendre. Serviteurs sans maître, au service d'un futur déjà effacé."
@@ -1713,13 +1717,13 @@ local Text_MonsterConfig = readonly({
     Text = "« Souvenirs d'océan »"
   },
   MonsterConfig_14091_Desc = {
-    Text = "Les métamorphes ont choisi ce corps, ancien et éternel. Méfiez-vous de leurs attaques parasitaires"
+    Text = "Les Métamorphes ont choisi cette forme — ancienne et endurante. Méfiez-vous de leur Attaque de Parasite."
   },
   MonsterConfig_14091_MonsterName = {
     Text = "Les créatures des mers"
   },
   MonsterConfig_14092_Desc = {
-    Text = "Les métamorphes ont choisi ce corps, agile et résistant. Méfiez-vous de leurs attaques parasitaires"
+    Text = "Les Métamorphes ont choisi cette forme — souple et résistante. Méfiez-vous de leur Attaque de Parasite."
   },
   MonsterConfig_14092_MonsterName = {
     Text = "Les créatures des mers"
@@ -1879,9 +1883,11 @@ local Text_MonsterConfig = readonly({
     Text = "«Récupérateur d'âmes»"
   },
   MonsterConfig_148509_Desc = {
-    Text = "Une chanteuse parmi les étoiles, mais sa belle voix ne s'élève que pour endormir sa sœur."
+    Text = "La Chanteuse entre les Étoiles, mais sa voix merveilleuse ne s'élève que pour le sommeil de sa sœur."
   },
-  MonsterConfig_148509_MonsterName = {Text = "Chanter"},
+  MonsterConfig_148509_MonsterName = {
+    Text = "«La Chanteuse»"
+  },
   MonsterConfig_149048_Desc = {
     Text = "Obsédé par la vérité qu'il a contemplée, enseveli par la vérité qu'il a proclamée."
   },
@@ -2036,8 +2042,90 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "La Meute de Hati"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "« Le Ver colossal »"
+  MonsterConfig_150109_Desc = {
+    Text = "Il est le désir. Il est la gloutonnerie. Il est la cupidité.\nIl est la montagne."
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "«Ver de Montagne»"
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "Monstre d'érosion de vaisseau"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "Monstre d'érosion de vaisseau"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "Monstre d'érosion végétale B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "Monstre d'érosion végétale A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "Monstre d'érosion végétale élite"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "Monstre d'érosion végétale boss"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "Monstre d'érosion végétale A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "Monstre d'érosion végétale B"
+  },
+  MonsterConfig_153213_MonsterName = {Text = "Nefraea"},
+  MonsterConfig_153987_MonsterName = {
+    Text = "Texte de remplacement temporaire"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "Texte de remplacement temporaire"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "Texte de remplacement temporaire"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "Texte temporaire"
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "Texte de remplacement temporaire"
   },
   MonsterConfig_20789_Desc = {
     Text = "Les étudiants de mythag corrodés par d-boue ont un aspect pitoyable"
@@ -2186,7 +2274,7 @@ local Text_MonsterConfig = readonly({
     Text = "«Grand Magicien Houdini»"
   },
   MonsterConfig_24176_Desc = {
-    Text = "Un des clones de \"N\". Il joue de la flûte de manière maladroite."
+    Text = "Un des avatars de «N». Il souffle maladroitement dans une flûte"
   },
   MonsterConfig_24176_MonsterName = {Text = "Aveugle"},
   MonsterConfig_24248_Desc = {
@@ -2218,11 +2306,11 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_24592_MonsterName = {Text = "« N »"},
   MonsterConfig_24643_Desc = {
-    Text = "Un des avatars de \"N\". Il danse lentement"
+    Text = "Un des avatars de «N». Il danse lentement"
   },
   MonsterConfig_24643_MonsterName = {Text = "Chaos"},
   MonsterConfig_24644_Desc = {
-    Text = "Un des clones de \"N\". Il récite absurde des poèmes."
+    Text = "Un des avatars de «N». Il récite des poèmes de manière absurde"
   },
   MonsterConfig_24644_MonsterName = {Text = "Brouillard"},
   MonsterConfig_24742_Desc = {
@@ -2442,7 +2530,7 @@ local Text_MonsterConfig = readonly({
     Text = "«Néferure»"
   },
   MonsterConfig_44177_Desc = {
-    Text = "L'Ectype du Désir, la source de la Sainte Rivière, noyau éternel et unique de la lignée d'Aram, est connu sous le nom de—\"L'Arbre Mère\"."
+    Text = "Le corps de désir, source de l'eau sacrée, cœur ancien et unique du sang éternel d'Arala, se nomme — «l'arbre mère»"
   },
   MonsterConfig_44177_MonsterName = {
     Text = "« Arbre Mère de Fertilité »"
@@ -2472,7 +2560,7 @@ local Text_MonsterConfig = readonly({
     Text = "« Généreux » Kenny"
   },
   MonsterConfig_44631_Desc = {
-    Text = "Il était autrefois un homme bon, prêt à protéger chaque passant lors des nuits pluvieuses, juste pour s'assurer que tout le monde \"rentre chez soi en sécurité\"."
+    Text = "Il était autrefois une bonne personne, prêt à protéger chaque passant sous la pluie, juste pour que tout le monde puisse «rentrer chez eux en sécurité»"
   },
   MonsterConfig_44631_MonsterName = {
     Text = "« Aimer aider les autres » Jackson"
@@ -2700,13 +2788,13 @@ local Text_MonsterConfig = readonly({
     Text = "Fleur de Convoitise"
   },
   MonsterConfig_54465_Desc = {
-    Text = "\"Dans notre humble royaume, je supporterai toutes les épines pour toi.\""
+    Text = "«Dans notre petit royaume, je te protégerai de toutes les épines»"
   },
   MonsterConfig_54465_MonsterName = {
     Text = "Garde Épineux"
   },
   MonsterConfig_54466_Desc = {
-    Text = "\"Dans notre humble royaume, je supporterai toutes les épines pour toi.\""
+    Text = "«Dans notre petit royaume, je te protégerai de toutes les épines»"
   },
   MonsterConfig_54466_MonsterName = {
     Text = "Garde Épineux"
@@ -2730,7 +2818,7 @@ local Text_MonsterConfig = readonly({
     Text = "Personnage du poème"
   },
   MonsterConfig_56170_Desc = {
-    Text = "\"Chère Comtesse, mon désir passé. Maintenant, tu es ma garde fidèle. S'il te plaît, récite un poème pour elle, veux-tu ?\""
+    Text = "«Chère Comtesse, mon ancien désir. Maintenant, tu es mon fidèle garde. Offre-lui un poème pour moi.»"
   },
   MonsterConfig_56170_MonsterName = {Text = "Comtesse"},
   MonsterConfig_56172_Desc = {
@@ -2742,7 +2830,7 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_56173_MonsterName = {Text = "Assoiffé"},
   MonsterConfig_56424_Desc = {
-    Text = "\"Vainquez-nous. Tuez-nous. Puis, sauvez-nous.\""
+    Text = "«Vaincs-nous. Tue-nous. Puis, sauve-nous.»"
   },
   MonsterConfig_56424_MonsterName = {
     Text = "« Conflit des Jumeaux »"
@@ -2852,7 +2940,7 @@ local Text_MonsterConfig = readonly({
     Text = "Agent Avancé"
   },
   MonsterConfig_60092_Desc = {
-    Text = "\"Vainquez-les, apaiserez-les. Même si tu entrevois mon phantasme, cela en vaudra la peine.\""
+    Text = "«Brise-les, apaise-les, même si tu aperçois mon fantasme, cela ne fait rien.»"
   },
   MonsterConfig_60092_MonsterName = {
     Text = "Souffle de Fertilité"
@@ -3410,7 +3498,7 @@ local Text_MonsterConfig = readonly({
     Text = "Métamorphe"
   },
   MonsterConfig_84437_Desc = {
-    Text = "Calculer, planifier, agiter le drapeau. Elle accomplira sa mission à tout prix !"
+    Text = "Elle calcule, planifie et lève l'étendard. Elle accomplira sa mission, quel qu'en soit le prix."
   },
   MonsterConfig_84437_MonsterName = {
     Text = "« Lumière Froide »"
@@ -3544,7 +3632,7 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_96656_MonsterName = {Text = "Suiveur"},
   MonsterConfig_96657_Desc = {
-    Text = "\"Chère Comtesse, mon désir passé. Maintenant, tu es ma garde fidèle. S'il te plaît, récite un poème pour elle, veux-tu ?\""
+    Text = "«Chère Comtesse, mon ancien désir. Maintenant, tu es mon fidèle garde. Offre-lui un poème pour moi.»"
   },
   MonsterConfig_96657_MonsterName = {Text = "Comtesse"},
   MonsterConfig_96658_Desc = {
@@ -3585,7 +3673,7 @@ local Text_MonsterConfig = readonly({
     Text = "Je vais te montrer la vérité de ce monde..."
   },
   MonsterConfig_99114_MonsterName = {
-    Text = "\"Le Peintre\""
+    Text = "« Dessinateur »"
   }
 })
 return Text_MonsterConfig

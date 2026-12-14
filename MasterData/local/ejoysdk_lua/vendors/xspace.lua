@@ -17,11 +17,9 @@ local function get_body_signature(body)
   local body_json = JSON.encode(body)
   local secret = "4c7e8e8f2950482ba1df770759d99645"
   if type(_ejoysdk_crypt.md5) == "function" then
-    do return _ejoysdk_crypt.hexencode, _ejoysdk_crypt.md5(body_json .. secret) end
-    return _ejoysdk_crypt.hexencode, _ejoysdk_crypt.md5(body_json .. secret)
+    return _ejoysdk_crypt.hexencode(_ejoysdk_crypt.md5(body_json .. secret))
   elseif type(_ejoysdk_crypt.md5) == "table" and _ejoysdk_crypt.md5.sum then
-    do return _ejoysdk_crypt.hexencode, _ejoysdk_crypt.md5.sum(body_json .. secret) end
-    return _ejoysdk_crypt.hexencode, _ejoysdk_crypt.md5.sum(body_json .. secret)
+    return _ejoysdk_crypt.hexencode(_ejoysdk_crypt.md5.sum(body_json .. secret))
   end
 end
 

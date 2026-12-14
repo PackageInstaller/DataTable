@@ -28,15 +28,18 @@ function ShopCfgUtils.IsClothShopType(shopTid)
   if not cfgShopType then
     return false
   end
-  do return ShopTypeCfgUtils.CheckShopTypeByTag, cfgShopType end
-  return ShopTypeCfgUtils.CheckShopTypeByTag, cfgShopType, CommonDefine.MainShopTypeTag.ClothersShop
+  return ShopTypeCfgUtils.CheckShopTypeByTag(cfgShopType, CommonDefine.MainShopTypeTag.ClothersShop)
 end
 
 function ShopCfgUtils.IsLimitByMaxPotency(viewData)
-  local isAwakerChip = ItemDataUtils.IsAwakerChip(viewData.shopItemData.itemList[1])
-  local qualitySR = ItemDataUtils.GetItemConfig(viewData.shopItemData.itemList[1]).Quality == CommonDefine.CommonQuality.Purple
-  local isMaxPotency = MainShopDataUtils.IsMaxPotencyByShopId(viewData.shopItemData.tid)
-  return (isAwakerChip or not qualitySR) and isMaxPotency
+  local shopCfgId = viewData.shopItemData.tid
+  local itemTid = viewData.shopItemData.itemList[1]
+  if MainShopDataUtils.IsMainExchangeShop(shopCfgId) then
+    return MainShopDataUtils.IsMaxPotencyByShopId(shopCfgId)
+  end
+  local isAwakerChip = ItemDataUtils.IsAwakerChip(itemTid)
+  local qualitySR = ItemDataUtils.GetItemConfig(itemTid).Quality == CommonDefine.CommonQuality.Purple
+  return (isAwakerChip or not qualitySR) and MainShopDataUtils.IsMaxPotencyByShopId(shopCfgId)
 end
 
 function ShopCfgUtils.GetAllCfg()

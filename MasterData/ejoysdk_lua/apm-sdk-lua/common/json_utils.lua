@@ -28,11 +28,9 @@ function M.init()
   
   local function encodeFunction(obj)
     if type(JSON.encode_with_option) == "function" then
-      do return JSON.encode_with_option, obj end
-      return JSON.encode_with_option, obj, {encode_empty_array = true}
+      return JSON.encode_with_option(obj, {encode_empty_array = true})
     end
-    do return JSON.encode end
-    return JSON.encode, obj, {encode_empty_array = true}
+    return JSON.encode(obj)
   end
   
   M.encode = encodeFunction

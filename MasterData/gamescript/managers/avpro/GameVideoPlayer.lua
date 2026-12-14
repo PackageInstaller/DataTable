@@ -160,12 +160,10 @@ function GameVideoPlayer:GetLength()
     return self.length
   end
   if not self.useBakMediaPlayer then
-    do return self.mediaPlayer.GetLength end
-    return self.mediaPlayer.GetLength, self.mediaPlayer
+    return self.mediaPlayer:GetLength()
   end
   if self.bakMediaPlayer then
-    do return self.bakMediaPlayer.GetLength end
-    return self.bakMediaPlayer.GetLength, self.bakMediaPlayer
+    return self.bakMediaPlayer:GetLength()
   end
   return 0
 end
@@ -270,12 +268,10 @@ function GameVideoPlayer:GetCurrentTime()
     return 0
   end
   if not self.useBakMediaPlayer then
-    do return self.mediaPlayer.GetCurrentTime end
-    return self.mediaPlayer.GetCurrentTime, self.mediaPlayer
+    return self.mediaPlayer:GetCurrentTime()
   end
   if self.bakMediaPlayer then
-    do return self.bakMediaPlayer.GetCurrentTime end
-    return self.bakMediaPlayer.GetCurrentTime, self.bakMediaPlayer
+    return self.bakMediaPlayer:GetCurrentTime()
   end
 end
 
@@ -285,12 +281,10 @@ function GameVideoPlayer:GetTexture(idx)
   end
   idx = idx or 0
   if not self.useBakMediaPlayer then
-    do return self.mediaPlayer.GetTexture, self.mediaPlayer end
-    return self.mediaPlayer.GetTexture, self.mediaPlayer, idx
+    return self.mediaPlayer:GetTexture(idx)
   end
   if self.bakMediaPlayer then
-    do return self.bakMediaPlayer.GetTexture, self.bakMediaPlayer end
-    return self.bakMediaPlayer.GetTexture, self.bakMediaPlayer, idx
+    return self.bakMediaPlayer:GetTexture(idx)
   end
 end
 
@@ -299,12 +293,10 @@ function GameVideoPlayer:RequiresVerticalFlip()
     return false
   end
   if not self.useBakMediaPlayer then
-    do return self.mediaPlayer.RequiresVerticalFlip end
-    return self.mediaPlayer.RequiresVerticalFlip, self.mediaPlayer
+    return self.mediaPlayer:RequiresVerticalFlip()
   end
   if self.bakMediaPlayer then
-    do return self.bakMediaPlayer.RequiresVerticalFlip end
-    return self.bakMediaPlayer.RequiresVerticalFlip, self.bakMediaPlayer
+    return self.bakMediaPlayer:RequiresVerticalFlip()
   end
 end
 
@@ -313,12 +305,10 @@ function GameVideoPlayer:UseGammaMaterial()
     return false
   end
   if not self.useBakMediaPlayer then
-    do return self.mediaPlayer.UseGammaMaterial end
-    return self.mediaPlayer.UseGammaMaterial, self.mediaPlayer
+    return self.mediaPlayer:UseGammaMaterial()
   end
   if self.bakMediaPlayer then
-    do return self.bakMediaPlayer.UseGammaMaterial end
-    return self.bakMediaPlayer.UseGammaMaterial, self.bakMediaPlayer
+    return self.bakMediaPlayer:UseGammaMaterial()
   end
   return false
 end
@@ -328,12 +318,10 @@ function GameVideoPlayer:IsSupportedYpCbCr()
     return false
   end
   if not self.useBakMediaPlayer then
-    do return self.mediaPlayer.IsSupportedYpCbCr end
-    return self.mediaPlayer.IsSupportedYpCbCr, self.mediaPlayer
+    return self.mediaPlayer:IsSupportedYpCbCr()
   end
   if self.bakMediaPlayer then
-    do return self.bakMediaPlayer.IsSupportedYpCbCr end
-    return self.bakMediaPlayer.IsSupportedYpCbCr, self.bakMediaPlayer
+    return self.bakMediaPlayer:IsSupportedYpCbCr()
   end
 end
 
@@ -342,19 +330,16 @@ function GameVideoPlayer:GetYpCbCrTransform()
     return Matrix4x4_Identity
   end
   if not self.useBakMediaPlayer then
-    do return self.mediaPlayer.GetYpCbCrTransform end
-    return self.mediaPlayer.GetYpCbCrTransform, self.mediaPlayer
+    return self.mediaPlayer:GetYpCbCrTransform()
   end
   if self.bakMediaPlayer then
-    do return self.bakMediaPlayer.GetYpCbCrTransform end
-    return self.bakMediaPlayer.GetYpCbCrTransform, self.bakMediaPlayer
+    return self.bakMediaPlayer:GetYpCbCrTransform()
   end
   return Matrix4x4_Identity
 end
 
 function GameVideoPlayer:GetYpCbCrTexture()
-  do return self.GetTexture, self end
-  return self.GetTexture, self, 1
+  return self:GetTexture(1)
 end
 
 function GameVideoPlayer:Stop()
@@ -506,11 +491,9 @@ end
 
 function GameVideoPlayer:_GetCurrentRenderNode()
   if self.useBakMediaPlayer then
-    do return self._GetBakRenderNode end
-    return self._GetBakRenderNode, self
+    return self:_GetBakRenderNode()
   end
-  do return self._GetMainRenderNode end
-  return self._GetMainRenderNode, self
+  return self:_GetMainRenderNode()
 end
 
 function GameVideoPlayer:_GetMainRenderNode()
@@ -535,10 +518,9 @@ function GameVideoPlayer:_StartNodeFade(node, targetAlpha, duration)
   if IsNil(graphic) then
     return nil
   end
-  do return graphic:DOFade(targetAlpha, duration).OnComplete, (graphic:DOFade(targetAlpha, duration)) end
-  return graphic:DOFade(targetAlpha, duration).OnComplete, graphic:DOFade(targetAlpha, duration), function()
+  return graphic:DOFade(targetAlpha, duration):OnComplete(function()
     self:_OnFadeComplete()
-  end, duration
+  end)
 end
 
 function GameVideoPlayer:_OnFadeComplete()

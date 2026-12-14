@@ -14,16 +14,13 @@ function DBGTeamListAwakerGroupItem:OnBind(binder)
     return self.model.indexTranMap[self.index]
   end)
   binder:BindToText(self.ui.Text_Fight, function()
-    do return LT.Text end
-    return LT.Text, "Formation_Administration_Current_Team_String"
+    return LT.Text("Formation_Administration_Current_Team_String")
   end)
   binder:BindToText(self.ui.Text_Team_Name, function()
-    do return LT.Text, DBGTeamDataUtils.GetDBGTeamName(self.model.teamType, self.index) end
-    return LT.Text, DBGTeamDataUtils.GetDBGTeamName(self.model.teamType, self.index)
+    return LT.Text(DBGTeamDataUtils.GetDBGTeamName(self.model.teamType, self.index))
   end)
   binder:BindToImage(self.ui.Image_Awaker, function()
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, self.model.config.ID
+    return AwakerDataUtils.GetLittleIcon(self.model.config.ID)
   end)
   binder:BindToVisible(self.ui.Image_D_Bg, function()
     return self.model.teamTempChooseIndex == self.index

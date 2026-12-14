@@ -17,8 +17,7 @@ function Node.new(val, name)
     n = name,
     c = {}
   }
-  do return setmetatable, obj end
-  return setmetatable, obj, Node
+  return setmetatable(obj, Node)
 end
 
 local MAX_STACK_DEPTH = 1000

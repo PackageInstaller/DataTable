@@ -29,7 +29,6 @@ local Text_AvgRole = readonly({
   AvgRole_1008_RoleName = {
     Text = "ম্যাসন"
   },
-  AvgRole_1008_Tittle = {Text = "\"২৪\""},
   AvgRole_1009_RoleName = {
     Text = "নিরাপত্তা প্রহরী"
   },
@@ -81,7 +80,7 @@ local Text_AvgRole = readonly({
   AvgRole_1026_RoleName = {Text = "???"},
   AvgRole_1027_RoleName = {Text = "???"},
   AvgRole_1028_RoleName = {
-    Text = "রহস্যময়ী নারী"
+    Text = "রহস্যময় ভদ্রমহিলা..."
   },
   AvgRole_1029_RoleName = {Text = "???"},
   AvgRole_1030_RoleName = {
@@ -367,7 +366,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1120_RoleName = {Text = "ডল"},
   AvgRole_1120_Sign = {
-    Text = "অফিস সময়: সোমবার থেকে রবিবার, সকাল ৮:০০ - রাত ১১:৩০"
+    Text = "অফিস সময়: সোমবার থেকে রবিবার, সকাল 8:00 - রাত 11:30"
   },
   AvgRole_1121_RoleName = {Text = "ডল"},
   AvgRole_1122_RoleName = {
@@ -391,7 +390,6 @@ local Text_AvgRole = readonly({
   AvgRole_1125_Sign = {
     Text = "ভাগ্য আমার সহায়।"
   },
-  AvgRole_1126_RoleName = {Text = "\"২৪\""},
   AvgRole_1126_Sign = {
     Text = "যদি জেনকিনকে দেখতে পান, দয়া করে আমার সাথে যোগাযোগ করবেন।"
   },
@@ -506,7 +504,7 @@ local Text_AvgRole = readonly({
     Text = "গুলদের রাজা"
   },
   AvgRole_1145_RoleName = {
-    Text = "কারাবু"
+    Text = "কারাব"
   },
   AvgRole_1145_Sign = {
     Text = "পরীর আশীর্বাদ, গোলগাপ্পা নয়, বিস্তারিত ব্যক্তিগত বার্তায়"
@@ -573,7 +571,7 @@ local Text_AvgRole = readonly({
     Text = "ম্যাজিক কার্নিভালের প্রতিদিনের প্রদর্শনী!"
   },
   AvgRole_1157_RoleName = {
-    Text = "অ্যারাকনি"
+    Text = "আরাকনি"
   },
   AvgRole_1157_Sign = {
     Text = "ভাগ্য পাশা ছোড়ে না।"
@@ -709,7 +707,7 @@ local Text_AvgRole = readonly({
     Text = "ক্লেমেন্টাইন"
   },
   AvgRole_1189_Sign = {
-    Text = "আমি তোমার সাথে এক আধ্যাত্মিক যাত্রায় পাড়ি দিতে চাই।"
+    Text = "আমরা কি একসাথে এক আধ্যাত্মিক যাত্রায় পাড়ি দেব?"
   },
   AvgRole_1189_Tittle = {
     Text = "ডাক্তার"
@@ -916,13 +914,13 @@ local Text_AvgRole = readonly({
     Text = "সৈনিকেরা"
   },
   AvgRole_1244_RoleName = {
-    Text = "হেলট: ক্যাটেনা"
+    Text = "「「হেলট」「"
   },
   AvgRole_1244_Sign = {
     Text = "আমাকে একা থাকতে দাও"
   },
   AvgRole_1245_RoleName = {
-    Text = "রামোনা"
+    Text = "「রামোনা」"
   },
   AvgRole_1245_Sign = {
     Text = "আপনার সাথে সাক্ষাতের অপেক্ষায় রইলাম।"
@@ -2738,7 +2736,7 @@ local Text_AvgRole = readonly({
     Text = "ক্লেমেন্টাইন"
   },
   AvgRole_1913_Sign = {
-    Text = "আমি তোমার সাথে এক আধ্যাত্মিক যাত্রায় পাড়ি দিতে চাই।"
+    Text = "আমরা কি একসাথে এক আধ্যাত্মিক যাত্রায় পাড়ি দেব?"
   },
   AvgRole_1914_RoleName = {
     Text = "জেনকিন"
@@ -3087,13 +3085,13 @@ local Text_AvgRole = readonly({
     Text = "অস্থিপ্রাসাদের গৃহরক্ষক"
   },
   AvgRole_2038_RoleName = {
-    Text = "<WhiteQuality:রূঢ় সম্ভ্রান্ত>"
+    Text = "রূঢ় সম্ভ্রান্ত"
   },
   AvgRole_2039_RoleName = {
-    Text = "<WhiteQuality:গম্ভীর অভিজাত>"
+    Text = "গম্ভীর অভিজাত"
   },
   AvgRole_2040_RoleName = {
-    Text = "<WhiteQuality:উল্লাসিত সম্ভ্রান্ত>"
+    Text = "উল্লাসিত সম্ভ্রান্ত"
   },
   AvgRole_2041_RoleName = {
     Text = "নম্র নর্তকী"
@@ -3177,7 +3175,7 @@ local Text_AvgRole = readonly({
     Text = "পলাক্স"
   },
   AvgRole_2100_RoleName = {
-    Text = "মার্ফি"
+    Text = "「মার্ফি」"
   },
   AvgRole_2100_Sign = {
     Text = "আমি কীভাবে সব লিমিটেড এডিশন পাব?"
@@ -3270,7 +3268,7 @@ local Text_AvgRole = readonly({
     Text = "মুশেট"
   },
   AvgRole_2202_Sign = {
-    Text = "“মুশেট-এর অন্য জগতে অভিযান” এর জন্য মজার সব উপাদান সংগ্রহ করা হচ্ছে, সবার কাছ থেকে লেখা আহ্বান করা হলো!"
+    Text = "「মুশেট-এর অন্য জগতে অভিযান」 এর জন্য মজার সব উপাদান সংগ্রহ করা হচ্ছে, সবার কাছ থেকে লেখা আহ্বান করা হলো!"
   },
   AvgRole_2203_RoleName = {Text = "???"},
   AvgRole_2204_RoleName = {
@@ -3461,10 +3459,10 @@ local Text_AvgRole = readonly({
     Text = "মুকুট যুবরাজের প্রহরী"
   },
   AvgRole_2286_RoleName = {
-    Text = "\"রোমান্স\""
+    Text = "「রোমান্স」"
   },
   AvgRole_2287_RoleName = {
-    Text = "নেফারুরে"
+    Text = "নেফ্রেয়া"
   },
   AvgRole_2288_RoleName = {
     Text = "ভদ্র বণিক"
@@ -3497,7 +3495,7 @@ local Text_AvgRole = readonly({
     Text = "ঘোষক"
   },
   AvgRole_2298_RoleName = {
-    Text = "\"দয়া\""
+    Text = "「দয়া」"
   },
   AvgRole_2299_RoleName = {
     Text = "「স্মৃতিচারণ」"
@@ -3545,7 +3543,7 @@ local Text_AvgRole = readonly({
     Text = "「N」-এর মায়ামূর্তি"
   },
   AvgRole_2315_RoleName = {
-    Text = "\"অ্যাপোস্টল\""
+    Text = "「অ্যাপোস্টল」"
   },
   AvgRole_2316_RoleName = {
     Text = "অপেরা গায়িকা"
@@ -3557,7 +3555,7 @@ local Text_AvgRole = readonly({
     Text = "লেং মাকড়সা পরিচারিকা"
   },
   AvgRole_2319_RoleName = {
-    Text = "অ্যারাকনি"
+    Text = "আরাকনি"
   },
   AvgRole_2320_RoleName = {
     Text = "ব্যঙ্গাত্মক যুবক"
@@ -3569,7 +3567,7 @@ local Text_AvgRole = readonly({
     Text = "প্রাণবন্ত নারী"
   },
   AvgRole_2323_RoleName = {
-    Text = "\"রোমান্স\""
+    Text = "「রোমান্স」"
   },
   AvgRole_2324_RoleName = {
     Text = "অতল স্কোয়ায়ার"
@@ -3578,10 +3576,10 @@ local Text_AvgRole = readonly({
     Text = "লেং মাকড়সা পরিচারিকা"
   },
   AvgRole_2326_RoleName = {
-    Text = "\"অ্যাপোস্টল\""
+    Text = "「অ্যাপোস্টল」"
   },
   AvgRole_2327_RoleName = {
-    Text = "\"অ্যাপোস্টল\""
+    Text = "「অ্যাপোস্টল」"
   },
   AvgRole_2328_RoleName = {
     Text = "ঘোষক"
@@ -3604,7 +3602,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_2345_RoleName = {Text = "???"},
   AvgRole_2346_RoleName = {
-    Text = "শায়ে"
+    Text = "সায়া"
   },
   AvgRole_2347_RoleName = {
     Text = "সায়ার কণ্ঠ"
@@ -3667,7 +3665,7 @@ local Text_AvgRole = readonly({
     Text = "উফ, আইগিস কি কোনো কাজে এসেছে?"
   },
   AvgRole_2369_RoleName = {
-    Text = "শায়ে"
+    Text = "সায়া"
   },
   AvgRole_2370_RoleName = {
     Text = "উদ্বিগ্ন পুরুষ"
@@ -3685,7 +3683,7 @@ local Text_AvgRole = readonly({
     Text = "এপোয়ান্সের মানুষেরা"
   },
   AvgRole_2375_RoleName = {
-    Text = "শায়ে"
+    Text = "সায়া"
   },
   AvgRole_2375_Sign = {
     Text = "ড্যান্ডেলিয়ন পছন্দ করা কি যায়?"
@@ -3796,7 +3794,7 @@ local Text_AvgRole = readonly({
     Text = "খালা রোজা"
   },
   AvgRole_2409_RoleName = {
-    Text = "কারাবু"
+    Text = "কারাব"
   },
   AvgRole_2410_RoleName = {
     Text = "হেনরি"
@@ -3829,53 +3827,62 @@ local Text_AvgRole = readonly({
     Text = "ক্যাস্টর"
   },
   AvgRole_2420_RoleName = {
-    Text = "ওজিয়ার"
+    Text = "「ওজিয়ার」"
   },
-  AvgRole_2421_RoleName = {Text = "???"},
-  AvgRole_2422_RoleName = {
-    Text = "ভণ্ড পাদ্রি"
+  AvgRole_2420_Sign = {
+    Text = "যদি কোনো মিশন নির্ধারিত থাকে, অনুগ্রহ করে সরাসরি যোগাযোগ করবেন।"
+  },
+  AvgRole_2421_RoleName = {
+    Text = "「ওজিয়ার」"
+  },
+  AvgRole_2421_Tittle = {
+    Text = "আপনার নাইট"
+  },
+  AvgRole_2422_RoleName = {Text = "???"},
+  AvgRole_2422_Tittle = {
+    Text = "আপনার নাইট"
   },
   AvgRole_2423_RoleName = {
-    Text = "মূর্খ গ্রামবাসী"
+    Text = "ভণ্ড পাদ্রি"
   },
   AvgRole_2424_RoleName = {
     Text = "মূর্খ গ্রামবাসী"
   },
   AvgRole_2425_RoleName = {
-    Text = "দয়ালু সন্ন্যাসিনী"
+    Text = "মূর্খ গ্রামবাসী"
   },
   AvgRole_2426_RoleName = {
-    Text = "পাগলাটে জমিদার"
+    Text = "মূর্খ গ্রামবাসী"
   },
   AvgRole_2427_RoleName = {
-    Text = "টহলরত প্রহরী"
+    Text = "দয়ালু সন্ন্যাসিনী"
   },
   AvgRole_2428_RoleName = {
-    Text = "কবরস্থানের তত্ত্বাবধায়ক"
+    Text = "পাগলাটে জমিদার"
   },
   AvgRole_2429_RoleName = {
-    Text = "মৃত্যুপথযাত্রী প্রহরী"
+    Text = "টহলরত প্রহরী"
   },
   AvgRole_2430_RoleName = {
-    Text = "গুরুতর অসুস্থ প্রভু"
+    Text = "কবরস্থানের তত্ত্বাবধায়ক"
   },
   AvgRole_2431_RoleName = {
-    Text = "সরলমনা তরুণী"
+    Text = "মৃত্যুপথযাত্রী প্রহরী"
   },
   AvgRole_2432_RoleName = {
-    Text = "স্বল্পভাষী শল্যচিকিৎসক-নাপিত"
+    Text = "গুরুতর অসুস্থ প্রভু"
   },
   AvgRole_2433_RoleName = {
-    Text = "বিচলিত গ্রামবাসী"
+    Text = "সরলমনা তরুণী"
   },
   AvgRole_2434_RoleName = {
-    Text = "আতঙ্কিত গ্রামবাসী"
+    Text = "স্বল্পভাষী শল্যচিকিৎসক-নাপিত"
   },
   AvgRole_2435_RoleName = {
-    Text = "শপথভঙ্গ·ওজিয়ার"
+    Text = "বিচলিত গ্রামবাসী"
   },
   AvgRole_2436_RoleName = {
-    Text = "মূর্খ গ্রামবাসী"
+    Text = "আতঙ্কিত গ্রামবাসী"
   },
   AvgRole_2437_RoleName = {
     Text = "আতঙ্কিত কামার"
@@ -3888,6 +3895,90 @@ local Text_AvgRole = readonly({
   },
   AvgRole_2440_RoleName = {
     Text = "দানব"
+  },
+  AvgRole_2441_RoleName = {
+    Text = "অলস কণ্ঠ"
+  },
+  AvgRole_2442_RoleName = {
+    Text = "কটূ কণ্ঠ"
+  },
+  AvgRole_2442_Tittle = {
+    Text = "ভবিষ্যদ্বক্তা"
+  },
+  AvgRole_2443_RoleName = {
+    Text = "কমিটি সদস্যবৃন্দ"
+  },
+  AvgRole_2444_RoleName = {
+    Text = "@1 গ্র্যান্ড ডিউক"
+  },
+  AvgRole_2445_RoleName = {
+    Text = "ভীতু শিশু"
+  },
+  AvgRole_2446_RoleName = {
+    Text = "বিষণ্ণ পুরুষ"
+  },
+  AvgRole_2447_RoleName = {
+    Text = "ক্রুদ্ধ নারী"
+  },
+  AvgRole_2448_RoleName = {
+    Text = "ফিসফিস করতে থাকা লোকজন"
+  },
+  AvgRole_2449_RoleName = {
+    Text = "জভিয়ার"
+  },
+  AvgRole_2450_RoleName = {
+    Text = "স্যামু"
+  },
+  AvgRole_2451_RoleName = {
+    Text = "জভিয়ার ও স্যামু"
+  },
+  AvgRole_2452_RoleName = {
+    Text = "পরিচারিকারা"
+  },
+  AvgRole_2453_RoleName = {Text = "???"},
+  AvgRole_2454_RoleName = {Text = "???"},
+  AvgRole_2455_RoleName = {Text = "???"},
+  AvgRole_2456_RoleName = {Text = "???"},
+  AvgRole_2457_RoleName = {
+    Text = "কোমল নারী কণ্ঠ"
+  },
+  AvgRole_2458_RoleName = {
+    Text = "@2 ডাচেস"
+  },
+  AvgRole_2459_RoleName = {Text = "???"},
+  AvgRole_2460_RoleName = {
+    Text = "স্কাউট"
+  },
+  AvgRole_2461_RoleName = {
+    Text = "সার্জেন্ট"
+  },
+  AvgRole_2462_RoleName = {
+    Text = "গুড়গুড়"
+  },
+  AvgRole_2462_Tittle = {
+    Text = "সাধারণ জীবন্ত টুপি"
+  },
+  AvgRole_2463_Tittle = {
+    Text = "ভবিষ্যদ্বক্তা"
+  },
+  AvgRole_2464_RoleName = {
+    Text = "ভিভিয়ান"
+  },
+  AvgRole_2465_RoleName = {
+    Text = "ভিভিয়ান"
+  },
+  AvgRole_2466_RoleName = {Text = "???"},
+  AvgRole_2466_Sign = {
+    Text = "আপনার নাইট"
+  },
+  AvgRole_2467_RoleName = {
+    Text = "উদ্বিগ্ন দাদি"
+  },
+  AvgRole_2468_RoleName = {
+    Text = "ভিভিয়ান"
+  },
+  AvgRole_2468_Sign = {
+    Text = "ঘুমিয়ে পড়েছি, বিরক্ত করবেন না।"
   },
   AvgRole_7777001_RoleName = {
     Text = "মার্ফি"

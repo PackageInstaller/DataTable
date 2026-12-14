@@ -144,8 +144,7 @@ function CommentModel:GetCommentSequence(commentId, sortMode)
 end
 
 function CommentModel:GetCommentLimitCharNum()
-  do return DT.GetOriginalConstant end
-  return DT.GetOriginalConstant, "CardReviewWordLimit"
+  return DT.GetOriginalConstant("CardReviewWordLimit")
 end
 
 function CommentModel:IsCommented(commentId)

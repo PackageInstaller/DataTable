@@ -35,8 +35,7 @@ local function get_initial_log_level()
   if not M.cfg.is_formal_env() then
     default_log_level = M.log.DEBUG
   end
-  do return M.cfg.get, M.cfg.CATEGORY_LOG, "level" end
-  return M.cfg.get, M.cfg.CATEGORY_LOG, "level", default_log_level
+  return M.cfg.get(M.cfg.CATEGORY_LOG, "level", default_log_level)
 end
 
 local function init()

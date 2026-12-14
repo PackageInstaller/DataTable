@@ -79,8 +79,7 @@ local function ensure_dir_exists(dir_path)
   if not exists then
     local ok = ejoysdk.File.make_dirs(ejoysdk.File.get_ext_file_dir() .. "/" .. dir_path)
     if not ok then
-      do return string.format, "创建目录失败: %s" end
-      return string.format, "创建目录失败: %s", dir_path
+      return string.format("创建目录失败: %s", dir_path)
     end
   end
   return nil
@@ -88,8 +87,7 @@ end
 
 local function generate_random_dir_name()
   math.randomseed(os.time())
-  do return string.format, "%d_%06x", os.time(), math.random(0, 16777215) end
-  return string.format, "%d_%06x", os.time(), math.random(0, 16777215)
+  return string.format("%d_%06x", os.time(), math.random(0, 16777215))
 end
 
 local function load_internal_config()

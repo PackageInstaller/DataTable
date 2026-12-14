@@ -77,7 +77,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_AbyssChallengeStageClearance_CN = {Text = "Pasar {s1}"},
   LanguageConfig_AbyssChallengeTipsTitle_CN = {Text = "Reglas"},
   LanguageConfig_AbyssChallengeTipsV2_CN = {
-    Text = "<Title:Zona Prohibida de Catástrofe de Fusión>\n\nLa Zona Prohibida de Catástrofe de Fusión es un sistema de juego de alta dificultad. Los Gardians del secreto deben ensamblar de forma flexible múltiples equipos de desafío para ganar la mayor cantidad posible de Puntos de Entrenamiento y obtener más recompensas.\n\n<Title:Reglas básicas>\n\nLa Zona Prohibida de Catástrofe de Fusión se divide en 5 oleadas, cada una con etapas de distintos niveles de dificultad.\nAl pasar una etapa, obtendrás la cantidad correspondiente de Puntos de Entrenamiento, que pueden consultarse en la pantalla de detalles de la etapa.\nUna vez que los Puntos de Entrenamiento alcancen los requisitos especificados, además de reclamar la Ofrenda de Núcleo de plata y la Ofrenda negra, ¡también podrás obtener los materiales raros Núcleo Espiritual Original y Esencia del Núcleo Espiritual Original! ¡Son misteriosos núcleos producidos en el Black Pool en las profundidades del Misaq, capaces de elevar el límite de nivel de un Despertado hasta el nivel 90!\nLa Zona Prohibida de Catástrofe de Fusión actualiza periódicamente el contenido de sus etapas y recompensas, generalmente cada 14 días. Cuando el período actual finalice, todos los desafíos en curso del período anterior concluirán de inmediato y las recompensas no reclamadas ya no podrán obtenerse. ¡Gardians del secreto, recuerden completar y reclamar las recompensas a tiempo~\n\n<Title:Reglas especiales>\n\nLa Zona Prohibida de Catástrofe de Fusión tiene sus propias reglas de restricción únicas: el mismo Despertado y Posse, o Ruedas del destino con el mismo nombre, no pueden ser utilizados más de una vez. Los Gardians del secreto pueden elegir libremente su equipo para cada desafío según las Reliquias iniciales, los enemigos y el nivel recomendado.\nTras completar un desafío, si un Gardian del secreto encuentra una mejor combinación, puede usar la función Reiniciar para restablecer el equipo del desafío de la etapa correspondiente. Tras reiniciar, los Despertados, Posses y Ruedas del destino podrán volver a utilizarse, pero los Puntos de Entrenamiento obtenidos al pasar esa etapa también serán deducidos (esto no afecta el estado de las recompensas).\nPuedes usar Apoyo 1 vez en la Zona Prohibida de Catástrofe de Fusión. El Despertado de Apoyo y la Rueda del destino no están sujetos a las reglas de restricción. Al reiniciar un equipo de desafío que incluya un Despertado de Apoyo, también se devolverá 1 uso de Apoyo.\nDurante un desafío, puedes usar un Cuerpo de Gnosis de Emergencia para ayudar a pasar la etapa. Cada uso consume 3 Cuerpos de Gnosis de Emergencia. Los desafíos completados tras usar uno serán marcados de forma especial y las recompensas de Puntos de Entrenamiento podrán reclamarse con normalidad, pero no contarán para la clasificación.\n\n<Title:Desafío adicional>\n\nTras pasar cualquier etapa, puedes desbloquear el Desafío adicional de esa etapa y enfrentarte a una prueba de mayor dificultad.\nLos Desafíos adicionales requieren un equipo de desafío ensamblado por separado y también están sujetos a las reglas de restricción: el mismo Despertado y Posse, o Ruedas del destino con el mismo nombre, no pueden ser utilizados más de una vez. Los usos de Apoyo se comparten con los desafíos normales (1 uso en total entre todos los modos).\nPasar un Desafío adicional otorga 5 Puntos de Entrenamiento, que cuentan para el total de Puntos de Entrenamiento del período actual, ayudándote a reclamar más recompensas y mejorar tu posición en la clasificación.\nPuedes usar la función Reiniciar para restablecer por separado el equipo del Desafío adicional o el equipo del desafío normal.\nSi reinicias el equipo del desafío normal tras completar el Desafío adicional, el equipo del Desafío adicional se convertirá en el nuevo equipo del desafío normal, el progreso del Desafío adicional se borrará y los Puntos de Entrenamiento del Desafío adicional serán deducidos.\n\n<Title:Clasificación>\n\nAhora puedes consultar la clasificación de Puntos de Entrenamiento del período actual y del anterior, así como la información de progreso de otros Gardians del secreto en la Zona Prohibida de Catástrofe de Fusión, proporcionando información de referencia para los Gardians del secreto.\nLa clasificación muestra los Puntos de Entrenamiento y la información de progreso en el momento en que se alcanzaron los Puntos de Entrenamiento más altos del período actual. Los reinicios no afectarán la clasificación ni la visualización de la información del equipo de progreso.\nTen en cuenta que los Puntos de Entrenamiento obtenidos al pasar desafíos usando un Cuerpo de Gnosis de Emergencia serán marcados de forma especial y no contarán para la clasificación."
+    Text = "<Title:Zona Prohibida de Catástrofe de Fusión>\n\nLa Zona Prohibida de Catástrofe de Fusión es un sistema de juego de alta dificultad. Los Gardianes del secreto deben armar de forma flexible múltiples alineaciones de desafío para ganar tantos Puntos de Entrenamiento como sea posible y obtener más recompensas.\n\n<Title:Reglas minimalistas>\n\nLa Zona Prohibida de Catástrofe de Fusión se divide en 5 oleadas, cada una de las cuales contiene fases de diversos niveles de dificultad.\nTras pasar una fase, puedes obtener la cantidad correspondiente de Puntos de Entrenamiento, que se pueden consultar en la pantalla de detalles de la fase.\nUna vez que los Puntos de Entrenamiento alcancen los requisitos especificados, además de reclamar Núcleo de plata y Ofrenda negra, ¡también puedes obtener los materiales raros Fragmento de núcleo espiritual, Núcleo Espiritual Original y Fragmento de núcleo espiritual esencial! ¡Estas son misteriosas Gnosis producidas desde el Black Pool en las profundidades bajo Misaq, capaces de elevar el límite de nivel de un Despertado hasta el nivel 90!\nLa Zona Prohibida de Catástrofe de Fusión actualiza periódicamente el contenido de sus fases y sus recompensas—por lo general, una vez cada 14 días. Tras finalizar el periodo actual, cualquier desafío en curso del periodo anterior concluirá de inmediato y las recompensas no reclamadas ya no se podrán obtener. Gardianes del secreto, recuerden completar y reclamar las recompensas a tiempo~\n\n<Title:Reglas especiales>\n\nLa Zona Prohibida de Catástrofe de Fusión cuenta con sus propias reglas de restricción únicas: el mismo Despertado y Posse, o Ruedas del destino con el mismo nombre, no se pueden desplegar más de una vez. Los Gardianes del secreto pueden elegir con flexibilidad su alineación para cada desafío según las Reliquias iniciales, los enemigos y el nivel recomendado.\nTras completar un desafío, si un Gardian del secreto encuentra una combinación mejor, puede usar la función Reiniciar para restablecer la alineación de desafío de la fase correspondiente. Tras reiniciar, los Despertados, Posses y Ruedas del destino podrán desplegarse de nuevo, pero los Puntos de Entrenamiento obtenidos al pasar esa fase también se descontarán (esto no afecta el estado de las recompensas).\nPuedes usar Apoyo 1 vez en la Zona Prohibida de Catástrofe de Fusión. El Despertado y la Rueda del destino de Apoyo no están sujetos a las reglas de restricción. Al reiniciar una alineación de desafío que incluya un Despertado de Apoyo, también se devolverá 1 uso de Apoyo.\nDurante un desafío, puedes usar un Cuerpo de Gnosis de Emergencia como asistencia para pasar. Cada uso consume 3 Cuerpos de Gnosis de Emergencia. Los desafíos completados tras usar uno estarán marcados especialmente y las recompensas de Puntos de Entrenamiento aún se podrán reclamar con normalidad, pero no contarán para la tabla de clasificación.\n\n<Title:Desafío adicional>\n\nTras pasar cualquier fase, puedes desbloquear el Desafío adicional de esa fase y afrontar una prueba de mayor dificultad.\nLos Desafíos adicionales requieren una alineación de desafío armada por separado y también están sujetos a las reglas de restricción: el mismo Despertado y Posse, o Ruedas del destino con el mismo nombre, no se pueden desplegar más de una vez. Los usos de Apoyo se comparten con los desafíos normales (1 uso en total entre todos los modos).\nPasar un Desafío adicional otorga 5 Puntos de Entrenamiento, los cuales cuentan para los Puntos de Entrenamiento totales del periodo actual, lo que te ayuda a reclamar más recompensas y mejorar tu puesto en la tabla de clasificación.\nPuedes usar la función Reiniciar para restablecer por separado la alineación del Desafío adicional o la alineación del desafío normal.\nSi reinicias la alineación del desafío normal tras pasar el Desafío adicional, la alineación del Desafío adicional se convertirá en la nueva alineación del desafío normal, el progreso del Desafío adicional se borrará y se descontarán los Puntos de Entrenamiento del Desafío adicional.\n\n<Title:Tabla de clasificación>\n\nAhora puedes consultar la tabla de clasificación de Puntos de Entrenamiento del periodo actual y del anterior, así como la información de superación de otros Gardianes del secreto en la Zona Prohibida de Catástrofe de Fusión, lo que proporciona información de referencia para los Gardianes del secreto.\nLa tabla de clasificación muestra los Puntos de Entrenamiento y la información de superación en el momento en que se alcanzaron los Puntos de Entrenamiento más altos del periodo actual. Los reinicios no afectarán las posiciones ni la visualización de la información de la alineación con la que se pasó.\nTen en cuenta que los Puntos de Entrenamiento obtenidos al pasar desafíos usando un Cuerpo de Gnosis de Emergencia estarán marcados de forma especial y no contarán para la tabla de clasificación."
   },
   LanguageConfig_AbyssChallengeTips_CN = {
     Text = "<Title:\"Zona Prohibida de Catástrofe de Fusión\">\n·La Zona Prohibida de Catástrofe de Fusión es un sistema de juego de alta dificultad. Los Gardians del secreto deben combinar de forma flexible múltiples equipos de desafío para obtener la mayor cantidad posible de Puntos de Entrenamiento y así conseguir más recompensas.\n\n<Title:\"Reglas básicas de la Zona Prohibida\">\n·La Zona Prohibida de Catástrofe de Fusión se divide en 5 oleadas, cada una con Niveles de diferente dificultad.\n·Al Superar un Nivel, se obtendrá la cantidad correspondiente de Puntos de Entrenamiento, que puede consultarse en la pantalla de detalles del Nivel.\n·Cuando los Puntos de Entrenamiento alcancen el requisito especificado, además de poder reclamar \"Núcleo de plata\" y \"Ofrenda negra\", también podrás obtener los valiosos recursos \"Núcleo Espiritual Original\" y \"Esencia del Núcleo Espiritual Original\". ¡Son misteriosos núcleos espirituales provenientes del Black Pool subterráneo de Misaq, capaces de ayudar a los Despertados a aumentar su límite de nivel hasta un máximo de nivel 90!\n·La \"Zona Prohibida de Catástrofe de Fusión\" actualiza periódicamente el contenido de los Niveles y las recompensas; en general, se actualiza cada 14 días. Una vez finalizado el período actual, las recompensas no reclamadas no podrán obtenerse. ¡Recuerda completarlas y reclamarlas a tiempo, Gardian del secreto~\n\n<Title:\"Reglas especiales de la Zona Prohibida\">\n·En la Zona Prohibida de Catástrofe de Fusión existen restricciones únicas: el mismo Despertado y Posse, así como las Ruedas del destino del mismo nombre, no pueden participar más de una vez. Los Gardians del secreto pueden elegir el equipo para el desafío de forma flexible según las Reliquias iniciales, los monstruos y el nivel recomendado.\n·Tras completar un desafío, si el Gardian del secreto descubre una mejor combinación, puede usar la función \"Reiniciar\" para restablecer el equipo de desafío del Nivel correspondiente. Tras el reinicio, los Despertados, Posses y Ruedas del destino podrán volver a participar, pero los Puntos de Entrenamiento obtenidos en ese Nivel también serán deducidos (sin afectar el Estado de las recompensas).\n·En la \"Zona Prohibida de Catástrofe de Fusión\" se puede usar 1 vez el Apoyo. El Despertado y la Rueda del destino de Apoyo no se verán afectados por las restricciones; al reiniciar un equipo de desafío que incluya un Despertado de Apoyo, también se devolverá 1 uso de Apoyo.\n\n<Title:\"Desafío adicional\">\n·Tras Superar cualquier Nivel, se desbloqueará el \"Desafío adicional\" de ese Nivel para enfrentar una prueba de mayor dificultad.\n·El Desafío adicional requiere formar un equipo de desafío independiente y también está sujeto a las restricciones: el mismo Despertado y Posse, así como las Ruedas del destino del mismo nombre, no pueden participar más de una vez. Los usos de Apoyo se comparten con el desafío normal (1 uso en total para todo el modo).\n·Superar el Desafío adicional otorga 5 Puntos de Entrenamiento, que se suman al total del período actual, ayudando a reclamar más recompensas y mejorar la posición en el ranking.\n·Se puede usar la función \"Reiniciar\" para restablecer de forma independiente el equipo del Desafío adicional o el equipo del desafío normal.\n·Si se reinicia el equipo del desafío normal tras haber superado el Desafío adicional, el equipo del Desafío adicional se convertirá en el nuevo equipo del desafío normal, el progreso del Desafío adicional se borrará y se deducirán los Puntos de Entrenamiento del Desafío adicional superado.\n\n<Title:\"Ranking\">\n·Ahora puedes consultar el ranking de Puntos de Entrenamiento del período actual y del anterior, así como la información de progreso de otros Gardians del secreto en la Zona Prohibida de Catástrofe de Fusión, como referencia.\n·El ranking mostrará los Puntos de Entrenamiento e información de progreso correspondientes al momento en que se alcanzó el máximo de Puntos de Entrenamiento del período actual. El reinicio no afectará la clasificación ni la visualización de la información de la Formación completada."
@@ -211,7 +211,7 @@ local Text_LanguageConfig = readonly({
     Text = "El pacto actual está bloqueado"
   },
   LanguageConfig_AlchemyDecomposeTrinketRuleContent_CN = {
-    Text = "1. El Guardián del Secreto puede descomponer pactos aquí, la descomposición no se puede revertir, por favor, elija con cuidado. \n2. Si la rueda del destino seleccionada para la descomposición incluye pactos mejorados, el Guardián del Secreto debe responder preguntas para poder descomponer. \n3. Los pactos utilizados en cualquier \"Formación\", \"Plan de Pacto\" o \"Despertar de Asistencia\" no se pueden descomponer."
+    Text = "Aquí puedes descomponer un Pacto; como la descomposición es irreversible, elige con cuidado.\n2. Si el Pacto seleccionado está reforzado, debes completar un cuestionario para proceder con la descomposición.\n3. Los Pactos que se utilicen actualmente en una \"Formación del equipo\", \"Plan de pactos\" o que estén equipados en un Despertado no se pueden descomponer."
   },
   LanguageConfig_AlchemyDecomposeWeaponConfirmTIps_CN = {
     Text = "Los materiales de esta descomposición incluyen <Blue: ruedas del destino de nivel SSR o ya apiladas>, el valor material es alto, para confirmar la descomposición, ingrese <Blue: respuesta correcta> en el cuadro de entrada, luego haga clic en confirmar para proceder con la descomposición"
@@ -287,7 +287,7 @@ local Text_LanguageConfig = readonly({
     Text = "Para ayudarte a familiarizarte con su estilo de juego único, la batalla automática está desactivada en las Pruebas. ¡Disfruta del combate!"
   },
   LanguageConfig_AutocConversion_Title_CN = {
-    Text = "Elige los materiales para reemplazar el Sello de las Mil Caras"
+    Text = "Elige materiales de conversión automática"
   },
   LanguageConfig_AwakerAchievement_CN = {
     Text = "Logros/Logros de despertado"
@@ -296,7 +296,7 @@ local Text_LanguageConfig = readonly({
     Text = "Reglas de asistencia en batalla"
   },
   LanguageConfig_AwakerAssistRule_CN = {
-    Text = "·Al realizar Ruinas de Fusión, Registro Prohibido, Inmersión fantasmal, Existencia trascendental y otros modos de juego, puedes elegir utilizar un Despertado de asistencia de un Guardián del Secreto con el que sigas mutuamente. \n·El Despertado de asistencia debe cumplir con las limitaciones del reino de la formación actual; los Despertados de asistencia que no cumplan con los requisitos no podrán participar, el Guardián del Secreto puede regresar y ajustar la formación antes de volver a participar. \n·Algunas actividades pueden tener reglas especiales adicionales de asistencia, por favor consulta la \"Descripción de la actividad\" para más detalles."
+    Text = "Al participar en modos de juego como Ruinas de Fusión, Compilación Tabú, Inmersión fantasmal y Existencia trascendental, puedes elegir usar 1 Despertado de Apoyo de un Gardian del secreto al que sigas mutuamente como unidad de asistencia de combate.\nEl Despertado asistente debe cumplir con las restricciones de reino de la formación actual; cualquier Despertado asistente que no cumpla las condiciones no podrá entrar al campo de batalla. Los Gardianes del secreto pueden regresar y ajustar la formación antes de participar.\nAlgunos eventos pueden tener reglas especiales adicionales de asistencia de combate. Para más detalles, consulta la \"Descripción de la actividad\" de ese evento."
   },
   LanguageConfig_AwakerChipChestPreviewTitle_CN = {
     Text = "Fragmento del Despertado - Vista Previa"
@@ -315,7 +315,7 @@ local Text_LanguageConfig = readonly({
     Text = "¿Confirmas usar Símbolo de Concordia ×1 para realizar la Sincronía Somática?"
   },
   LanguageConfig_AwakerFavorBreakThroughSuccessSubTip_CN = {
-    Text = "Límite de Tasa de sincronización aumentado al Nv{s1}"
+    Text = "Límite de Tasa de sincronización aumentado al Nv{s1}/{s2}"
   },
   LanguageConfig_AwakerFavorBreakThroughSuccessTip_CN = {
     Text = "Sincronía Somática completada"
@@ -440,7 +440,7 @@ local Text_LanguageConfig = readonly({
     Text = "Característica"
   },
   LanguageConfig_AwakerTrialActivityTitle_CN = {
-    Text = "Prueba del equipo"
+    Text = "Prueba del Despertado"
   },
   LanguageConfig_AwakerTrinketStrengthenBtnText_CN = {Text = "Refuerzo"},
   LanguageConfig_AwakerTypeName_CN = {Text = "Despertado"},
@@ -531,7 +531,7 @@ local Text_LanguageConfig = readonly({
     Text = "\n\n<Title:[Tema especial]>\n·El período de este tema es {s1} - {s2} (GMT+8). Completa las tareas para obtener experiencia doble del tema y acelerar el ascenso del nivel de tarea.\n\n."
   },
   LanguageConfig_BPRuleTxt_CN = {
-    Text = "<Title:[Categoría del tema]>\n·En cada período del tema, los Cursos básicos se desbloquean y obtienen por defecto, y el Guardián también puede desbloquear Temas avanzados para obtener recompensas más sustanciales.\n·Normalmente, cada período del tema dura 28 días. A veces, Misaq abrirá temas especiales de menor duración. Durante los temas especiales, la experiencia del tema obtenida se duplicará, ¡ayudando al Guardián a completar el tema actual más rápido!\n \n·Tema de 28 días:\n  ·Desbloquear el \"Tema avanzado\" requiere \"Líquido de origen\"×680, y se obtiene inmediatamente \"Núcleo de plata\"×680.\n  ·Desbloquear el \"Tema principal\" requiere \"Líquido de origen\"×1280, y se obtiene inmediatamente \"Núcleo de plata\"×1460.\n  ·Mejorar el \"Tema avanzado\" al \"Tema principal\" requiere \"Líquido de origen\"×780, y se obtiene inmediatamente \"Núcleo de plata\"×780.\n \n·Tema especial:\n  ·La \"Experiencia del tema\" obtenida durante el período del tema se duplica.\n  ·Desbloquear el \"Tema avanzado\" requiere \"Líquido de origen\"×680, y se obtiene inmediatamente \"Núcleo de plata\"×680.\n  ·Desbloquear el \"Tema principal\" requiere \"Líquido de origen\"×980, y se obtiene inmediatamente \"Núcleo de plata\"×1070.\n  ·Mejorar el \"Tema avanzado\" al \"Tema principal\" requiere \"Líquido de origen\"×390, y se obtiene inmediatamente \"Núcleo de plata\"×390.\n\n<Title:[Privilegios del Tema principal]>\n·Tras desbloquear el \"Tema principal\", se pueden obtener privilegios durante el período del tema actual.\n·El \"Punto de partida real\", el \"Núcleo Puro\", la \"Experiencia\" y el \"Núcleo de plata\" obtenidos en las recompensas acumuladas de \"Ion Activo Básico\" del \"Entrenamiento diario\" se multiplican por 3. Tras comprar el \"Tema principal\", se compensará la parte adicional de las recompensas acumuladas de \"Ion Activo Básico\" ya reclamadas en el período actual.\n·Se puede usar \"Inversión temporal\" en combate para volver a turnos anteriores.\n·Se pueden desbloquear temporalmente todas las Cartas en la \"Fase de Duelo\".\n\n<Title:[Nivel del tema]>\n·El Guardián puede obtener experiencia del tema completando el Entrenamiento diario y las Pruebas Semanales del Manual, aumentando el nivel del tema y obteniendo recompensas sustanciales.\n·El \"Entrenamiento diario\" se refrescará a las 9:00, y las \"Pruebas Semanales\" se refrescarán cada lunes a las 9:00 (GMT+8).\n·Después de alcanzar el nivel 50 del tema, por cada nivel que aumente, se puede obtener una recompensa adicional."
+    Text = "<Title:[Categorías de temas]>\nEn cada edición, los Cursos básicos se desbloquean por defecto. Los Gardian del secreto también pueden desbloquear el Tema avanzado para obtener una mayor variedad de recompensas.\nLas ediciones estándar duran 28 días. De vez en cuando, Misaq abre Temas especiales de menor duración; durante estos eventos, ¡la Experiencia de tema se duplica para ayudar a los Gardian del secreto a completar el tema más rápido!\n<Blue:Temas estándar (28 días):>\nDesbloquear el «Tema avanzado» requiere 680 Líquido de Origen de Núcleo de Plata (recibirás inmediatamente 680 Núcleos de plata).\nDesbloquear el «Tema principal» requiere 1280 Líquido de Origen de Núcleo de Plata (recibirás inmediatamente 1460 Núcleos de plata).\nMejorar de «Avanzado» a «Colección» requiere 780 Líquido de Origen de Núcleo de Plata (recibirás inmediatamente 780 Núcleos de plata).\n<Blue:Temas especiales:>\nLa Experiencia de tema obtenida durante este período se duplica.\nDesbloquear el «Tema avanzado» requiere 680 Líquido de Origen de Núcleo de Plata (recibirás inmediatamente 680 Núcleos de plata).\nDesbloquear el «Tema principal» requiere 980 Líquido de Origen de Núcleo de Plata (recibirás inmediatamente 1070 Núcleos de plata).\nMejorar de «Avanzado» a «Colección» requiere 390 Líquido de Origen de Núcleo de Plata (recibirás inmediatamente 390 Núcleos de plata).\n<Title:[Privilegios del Tema principal]>\nDesbloquear el «Tema principal» otorga privilegios específicos durante la edición actual:\nDurante esta temporada del Registro de temas, las recompensas de Ion Activo Básico (Puntos de partida reales, Núcleos Puros, Núcleos de plata y Experiencia) se triplican. (Si completaste el Entrenamiento diario antes de comprar la Colección, recibirás retroactivamente las recompensas de bonificación ×3).\nPuedes usar la «Inversión temporal» en combate para volver a turnos anteriores un número ilimitado de veces.\nDesbloqueas temporalmente todas las cartas de «Fase de Duelo».\n<Title:[Niveles de tema]>\nLos Gardian del secreto obtienen Experiencia de tema al completar tareas de tema para aumentar su Nivel de tema y reclamar recompensas.\nEl Entrenamiento diario se actualiza a las 09:00, y las Pruebas Semanales se actualizan cada lunes a las 09:00 (GMT+8).\nAl alcanzar el Nivel 50, recibirás una recompensa adicional por cada Nivel que subas a partir de entonces."
   },
   LanguageConfig_BPSingleChooseTitle_CN = {
     Text = "Elige la recompensa obtenida"
@@ -555,6 +555,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BacktrackCannotSkipTips_CN = {
     Text = "Bajo investigación, no se puede saltar."
+  },
+  LanguageConfig_BacktrackDailyFreeTimesTips_CN = {
+    Text = "Intentos gratis diarios {s1}/{s2}"
+  },
+  LanguageConfig_BacktrackMoreTimesBtn_CN = {
+    Text = "Más intentos"
   },
   LanguageConfig_BacktrackRedirectHint_CN = {
     Text = "Ir a desbloquear"
@@ -955,6 +961,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_BonusRuleContent_DoresainActivity_CN = {
     Text = "1. El guardián del secreto que tiene un Despertado específico o una Rueda del destino (no es necesario que esté en la batalla) puede hacer que la recompensa de la misión del nivel \"Banquete de Devorar Almas\" tenga un aumento adicional en la caída de \"Huesos Podridos\", con los siguientes aumentos específicos: \n· Despertado \"Doresain\": Despertar Espiritual 0/1/2/3 y más, aumento del 20%/30%/40%/50%. \n· Rueda del destino SSR \"Beso del Descanso\": Posición superpuesta 0/1/2/3 y más, aumento del 20%/30%/40%/50%. \n· Rueda del destino SR \"Manjar Exquisito\": Posición superpuesta 0/1/2/3 y más, aumento del 20%/30%/40%/50%. \n2. Los \"aumentos de actividad\" de diferentes Despertados o Ruedas del destino se calcularán de forma acumulativa."
   },
+  LanguageConfig_BonusRuleContent_GenesisOgierActivity_CN = {
+    Text = "1. Los Gardianes del secreto que posean Despertados o Ruedas del destino específicos (no es necesario desplegarlos) pueden obtener bonificaciones de obtención adicionales para \"Medalla antigua\" en las recompensas de misión del nivel \"Búsqueda del Grial\". Las bonificaciones específicas son las siguientes:\nDespertado \"Ogier: Juramentado\": Despertar Espiritual 0/1/2/3 o superior, bonificación del 20%/30%/40%/50%.\nRueda del destino SSR \"Siempre hacia el sol\": Posición superpuesta 0/1/2/3 o superior, bonificación del 20%/30%/40%/50%.\nRueda del destino SR \"A la sombra del pasado\": Posición superpuesta 0/1/2/3 o superior, bonificación del 20%/30%/40%/50%.\n2. Las \"Bonificaciones de evento\" de diferentes Despertados o Ruedas del destino se calculan de forma acumulativa."
+  },
   LanguageConfig_BonusRuleContent_GenesisTinctActivity_CN = {
     Text = "1. Los Gardians del secreto que posean Despertados o Ruedas del destino específicos (no es necesario desplegarlos) obtienen bonificaciones de botín adicionales para \"Suggested Translation\" en las recompensas de misión del nivel \"Suggested Translation\" (incluido Reproducir). Las bonificaciones específicas son las siguientes:\nDespertado \"Lotan: Cetarconte\": Despertar Espiritual 0/1/2/3 o superior, bonificación 20%/30%/40%/50%.\nRueda del destino SSR \"Suggested Translation\": Posición superpuesta 0/1/2/3 o superior, bonificación 20%/30%/40%/50%.\nRueda del destino SR \"Suggested Translation\": Posición superpuesta 0/1/2/3 o superior, bonificación 20%/30%/40%/50%.\n2. Las \"Bonificaciones de evento\" de diferentes Despertados o Ruedas del destino se calculan de forma acumulativa."
   },
@@ -992,7 +1001,7 @@ local Text_LanguageConfig = readonly({
     Text = "1. El Guardián del Secreto que tenga un Despertado específico o una Rueda del Destino (sin requerir estar en el equipo) puede hacer que las recompensas de la misión del nivel \"Ambición de la Bestia\", como \"Brote helado\", \"Brote de flor plateada con escarcha\" y \"Brote de sol\", obtengan un bono de caída adicional (incluyendo la reproducción), los bonos específicos son los siguientes: \n·Despertado \"Cadena de sangre·Helot\": Despertar Espiritual 0/1/2/3 y superior, bono 20%/30%/40%/50% \n·Rueda del destino SSR \"Sumergirse en Carmesí\": Posición superpuesta 0/1/2/3 y superior, bono 20%/30%/40%/50% \n·Rueda del destino SR \"Hasta la fusión de la montaña de nieve\": Posición superpuesta 0/1/2/3 y superior, bono 20%/30%/40%/50% \n2. Los \"bonos de capullo\" de diferentes Despertados o Ruedas del Destino se calculan de manera acumulativa."
   },
   LanguageConfig_BonusRuleContent_OriginMurphyActivity_CN = {
-    Text = "1. El Guardián posee un despertador específico o rueda del destino (no se requiere utilizar) que puede proporcionar bonificaciones adicionales de caída para \"Incienso Calmante,\" \"Incienso Repelente de Pesadillas,\" y \"Incienso Atrapa Sueños\" en las recompensas de la tarea de la etapa \"Creación Siete Días\". Las bonificaciones específicas son las siguientes:\n· Despertador \"Murphy: Fauxborn\": Iluminar 0/1/2/3 y más, bonificación 20%/30%/40%/50%.\n· Rueda del Destino SSR \"Sueño en la Oscuridad\": Ascensión 0/1/2/3 y más, bonificación 20%/30%/40%/50%.\n· Rueda del Destino SR \"Tóxico de Anillo Azul\": Ascensión 0/1/2/3 y más, bonificación 20%/30%/40%/50%.\n2. La \"Bonificación de Actividad\" de los diferentes despertadores o ruedas del destino se calcula de manera acumulativa."
+    Text = "1. El Guardián del Secreto que posea un Despertado o Rueda del Destino específicos (sin necesidad de estar en el campo de batalla) puede hacer que las recompensas de la misión del Nivel de \"Siete días de creación\" obtengan un aumento adicional en la caída de \"Incienso calmante\", \"Aroma de pesadilla\" e \"Incienso atrapasueños\", con los siguientes aumentos específicos: \n· Despertado \"Dama de las profundidades del Origen\": Despertar Espiritual 0/1/2/3 y superior, aumento del 20%/30%/40%/50%. \n· Rueda del Destino SSR \"Sueño en la Oscuridad\": Posición superpuesta 0/1/2/3 y superior, aumento del 20%/30%/40%/50%. \n· Rueda del Destino SR \"Toxina del anillo azul\": Posición superpuesta 0/1/2/3 y superior, aumento del 20%/30%/40%/50%. \n2. Los \"aumentos de actividad\" de diferentes Despertados o Ruedas del Destino se calculan de manera acumulativa."
   },
   LanguageConfig_BonusRuleContent_PickmanActivity_CN = {
     Text = "1. El guardián que tenga un Despertado o Rueda del destino específico (no se requiere que esté en el campo) puede obtener un aumento adicional en las recompensas de la misión del nivel \"Papel de otro mundo\" en \"Tinte real\", \"Tinte de ilusión\" y \"Tinte de locura\", con los siguientes aumentos específicos: \n· Despertado \"Pickman\": Despertar 0/1/2/3 y superior, aumento del 20%/30%/40%/50%. \n· Rueda del destino SSR \"Paradoja del Realismo\": Posición superpuesta 0/1/2/3 y superior, aumento del 20%/30%/40%/50%. \n· Rueda del destino SR \"Brocha Anhelada\": Posición superpuesta 0/1/2/3 y superior, aumento del 20%/30%/40%/50%. \n2. Los \"aumentos de actividad\" de diferentes Despertados o Ruedas del destino se calcularán de manera acumulativa."
@@ -1019,7 +1028,7 @@ local Text_LanguageConfig = readonly({
     Text = "1. El Guardián que tenga un Despertado específico o una Rueda del Destino (no es necesario que esté en la batalla) puede hacer que la recompensa de la misión de la etapa \"Perdido en las Profundidades\" incluya un aumento adicional en la caída de la \"bandera de señal\" (incluyendo la reproducción), los aumentos específicos son los siguientes: \n· Despertado \"Corposant\": Despertar 0/1/2/3 o más, aumento del 20%/30%/40%/50% \n· Rueda del Destino SSR \"Guía del Fuego Sagrado\": Posición superpuesta 0/1/2/3 o más, aumento del 20%/30%/40%/50% \n· Rueda del Destino SR \"Navegante de los Mares\": Posición superpuesta 0/1/2/3 o más, aumento del 20%/30%/40%/50% \n2. Los \"aumentos de actividad\" de diferentes Despertados o Ruedas del Destino se calculan de manera acumulativa."
   },
   LanguageConfig_BonusRuleContent_Summer2Activity_CN = {
-    Text = "1. El Guardián desbloquea \"Archivos Premium\" en las \"Crónicas de Vacaciones\", obteniendo un extra del 100% de caída de \"Conchas Especiales del Litoral\" (incluyendo recreación) en las recompensas de la tarea de nivel \"Nuevos Asuntos Bajo el Sol\". \n2. Notablemente, las recompensas del desafío por finalización de primera vez en dificultad de Locura no se verán afectadas por las \"bonificaciones de actividad\""
+    Text = "1. El Guardián del Secreto que desbloquee el \"Archivo Premium\" en el \"Viaje de vacaciones\" podrá obtener un 100% adicional de caídas de \"Concha de especialidad costera\" en las recompensas de la misión del nivel \"Nuevas cosas a la luz solar\" (incluyendo Repetir).\n2. Especialmente, las recompensas del desafío de primera vez en dificultad locura no se verán afectadas por el \"incremento de actividad\"."
   },
   LanguageConfig_BonusRuleContent_TaisuiActivity_CN = {
     Text = "1. Los Guardianes que posean Despertados o Ruedas del destino específicos (no es necesario desplegarlos) pueden obtener bonificaciones adicionales de botín para \"Texto de marcador\" en las recompensas de misión de Nivel de \"Texto de marcador\". Las bonificaciones específicas son las siguientes:\n·Despertado \"Taisui\": Despertar Espiritual 0/1/2/3 o superior, bonificación 20%/30%/40%/50%.\n·Rueda del destino SSR \"Texto de marcador\": Posición superpuesta 0/1/2/3 o superior, bonificación 20%/30%/40%/50%.\n·Rueda del destino SR \"Texto de marcador\": Posición superpuesta 0/1/2/3 o superior, bonificación 20%/30%/40%/50%.\n2. El \"Bono de Evento\" de diferentes Despertados o Ruedas del destino se calcula de forma acumulativa."
@@ -1032,6 +1041,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BonusRuleContent_TuluActivity_CN = {
     Text = "1. El guardián que posea un Despertado específico o una Rueda del destino (no es necesario que estén en el equipo) puede obtener un aumento adicional en las recompensas de la misión del nivel \"Mirada del Mar Profundo\" para \"Pensamientos cansados\", \"Pensamientos melancólicos\" y \"Pensamientos alegres\" (incluyendo la reproducción), con los siguientes aumentos específicos: \n· Despertado \"Tulu\": Despertar Espiritual 0/1/2/3 y superior, aumento del 20%/30%/40%/50% \n· Rueda del destino SSR \"Himno al Dios-Rey\": Posición superpuesta 0/1/2/3 y superior, aumento del 20%/30%/40%/50% \n· Rueda del destino SR \"Trono de piedra azul\": Posición superpuesta 0/1/2/3 y superior, aumento del 20%/30%/40%/50% \n2. Los \"aumentos de pensamientos\" de diferentes Despertados o Ruedas del destino se contabilizan de manera acumulativa."
+  },
+  LanguageConfig_BonusRuleContent_TuluGodkingActivity_CN = {
+    Text = "1, el Gardian del secreto que posea un Despertado o una Rueda del destino específicos (no es necesario que estén en el equipo) puede otorgar una bonificación de botín adicional a «Texto temporal» entre las recompensas de las misiones del Nivel \"Texto temporal\". Las bonificaciones son las siguientes:\n·Despertado \"Tulu: Soberano\": con Despertar Espiritual 0/1/2/3 o superior, bonificación del 20%/30%/40%/50%.\n·Rueda del destino SSR \"Texto temporal\": con Posición superpuesta 0/1/2/3 o superior, bonificación del 20%/30%/40%/50%.\n·Rueda del destino SR \"Texto temporal\": con Posición superpuesta 0/1/2/3 o superior, bonificación del 20%/30%/40%/50%.\n2, las \"Bonificaciones del evento\" de distintos Despertados o Ruedas del destino se acumulan."
+  },
+  LanguageConfig_BonusRuleContent_VivianActivity_CN = {
+    Text = "1. El Gardián del secreto que posea cierto Despertado o Rueda del destino (no es necesario que esté desplegado) puede hacer que las \"Ficha de sapo funesto\", \"Ficha de sapo pálido\" y \"Ficha de la dama sapo\" obtenidas como recompensa de las misiones del Nivel \"Noche de misterio y asesinato\" reciban bonificaciones adicionales de drop, según se indica a continuación:\n·Despertado \"Vivian\": Despertar Espiritual 0/1/2/3 o superior, bonificación 20%/30%/40%/50%.\n·Rueda del destino SSR \"El enigma de la vidente\": Posición superpuesta 0/1/2/3 o superior, bonificación 20%/30%/40%/50%.\n·Rueda del destino SR \"Ella y su agujero en el árbol\": Posición superpuesta 0/1/2/3 o superior, bonificación 20%/30%/40%/50%.\n2. Las \"bonificaciones de actividad\" de distintos Despertados o Ruedas del destino se calculan de forma acumulativa."
   },
   LanguageConfig_BonusRuleContent_WandaActivity_CN = {
     Text = "1. Los guardianes que posean un Despertado específico o una Rueda del Destino (no es necesario que estén en el equipo) pueden obtener un bono adicional en las recompensas de la misión del nivel \"Fiesta Ardiente\" en los \"Tibias Primitivas\", \"Ammonites de Hoja Redonda\" y \"Reliquias Espirales\" (incluyendo reproducción), los bonos específicos son los siguientes: \n· Despertado \"Wanda\": Despertar Espiritual 0/1/2/3 y más, bono 20%/30%/40%/50%\n· Rueda del Destino SSR \"Edicto de la Reina\": Posición superpuesta 0/1/2/3 y más, bono 20%/30%/40%/50%\n· Rueda del Destino SR \"La mirada de Isarau\": Posición superpuesta 0/1/2/3 y más, bono 20%/30%/40%/50%\n2. Los \"bonos extraordinarios\" de diferentes Despertados o Ruedas del Destino se contabilizan de manera acumulativa."
@@ -1293,6 +1308,9 @@ Aparece en la mano al comienzo de la batalla]]
   LanguageConfig_Card_Select_Discard_Tips2_CN = {
     Text = "Elige 2 cartas para descartar"
   },
+  LanguageConfig_Card_Select_Exhaust_CN = {
+    Text = "Elige una carta para colocarla en el Caldero como ingrediente."
+  },
   LanguageConfig_Card_Select_Get_Tips1_CN = {
     Text = "Elige 1 carta para añadir a tu mano"
   },
@@ -1322,6 +1340,9 @@ Aparece en la mano al comienzo de la batalla]]
   },
   LanguageConfig_Card_Select_Get_Tips3_CN = {
     Text = "Elige 3 cartas para añadir a tu mano"
+  },
+  LanguageConfig_Card_Select_Get_TipsMingWen_CN = {
+    Text = "Elige 1 «Glifo» para añadirlo a tu mano, otórgale «Retener» y fija su coste en 0."
   },
   LanguageConfig_Card_Select_Get_Tips_Caroboo_CN = {
     Text = "¿A que no adivinas?"
@@ -1369,13 +1390,16 @@ Aparece en la mano al comienzo de la batalla]]
     Text = "Elige 1 carta para agregar a tu mano, el resto va a la pila de descarte"
   },
   LanguageConfig_Card_Select_Get_Tipslaxiang_CN = {
-    Text = "Elige 1 carta en la mano, estableciendo su coste de aritmética en 0,"
+    Text = "Elige 1 carta de la mano y haz que su Coste de Aritmética sea 0."
   },
   LanguageConfig_Card_Select_Get_Tipslengcai_CN = {
     Text = "Elige 1 creación maravillosa"
   },
+  LanguageConfig_Card_Select_Get_Tipslianyao_CN = {
+    Text = "Selecciona 1 tipo de material para colocarlo en el \"Caldero de pociones\"."
+  },
   LanguageConfig_Card_Select_Get_Tipspikeman1_CN = {
-    Text = "Elige 1 carta para añadir a tu mano y dale \"Agotamiento\" y \"Retener\"."
+    Text = "Elige 1 carta para añadir a tu mano y asígnale \"Consumo\" y \"Retención\"."
   },
   LanguageConfig_Card_Select_Get_Tipspikeman2_CN = {
     Text = "Elige y obtén 1 Reliquia Pintada por Pickman, será removida al comienzo del siguiente turno."
@@ -1393,10 +1417,13 @@ Aparece en la mano al comienzo de la batalla]]
     Text = "Elige 1 efecto de recuerdo y libéralo."
   },
   LanguageConfig_Card_Select_Get_Unit4BossBuff_CN = {
-    Text = "Elige obtener 1 \"Bendición del Elefante Sagrado\""
+    Text = "Elige 1 Bendición"
   },
   LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN = {
-    Text = "Elija 1 \"Bendición del Elefante Sagrado\" y transfórmela en \"Maldición\"."
+    Text = "Elige 1 Bendición y conviértela en una Maldición"
+  },
+  LanguageConfig_Card_Select_Get_Unit7Resonance_CN = {
+    Text = "Consume grabados para seleccionar y convocar una facción."
   },
   LanguageConfig_Card_Select_Get_tawil_CN = {
     Text = "Elige 3 cartas de comando para consumir"
@@ -1718,7 +1745,7 @@ Esta carta no se puede jugar desde la mano]]
   LanguageConfig_CommonReceive_CN = {Text = "Recibir"},
   LanguageConfig_CommonTabAll_CN = {Text = "Todo"},
   LanguageConfig_CommonTipsOwnedText_CN = {
-    Text = "Posees: {s1}"
+    Text = "Ya poseído: {s1}"
   },
   LanguageConfig_Common_Button_Confirm_CN = {Text = "Aceptar"},
   LanguageConfig_CommonlyAssistCount_CN = {
@@ -1747,10 +1774,10 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Configuración de intercambio"
   },
   LanguageConfig_ConductPasswordBattle1_CN = {
-    Text = "Conducción de combate por contraseña - modo pre-grupo..."
+    Text = "Pacto con valor de fase: Pregrupo"
   },
   LanguageConfig_ConductPasswordBattle2_CN = {
-    Text = "Conducción de combate por contraseña - modo de selección de ronda..."
+    Text = "Pacto con valor de fase: Modo de selección de rueda"
   },
   LanguageConfig_ConfessionEventRulesDesc_CN = {
     Text = "<Title:Reglas>\n1. Después de completar Trama 7–3: Normal, ¡se desbloquea \"Frenesí de reproducción\"!\n2. Bajo la influencia de fuerzas misteriosas, los Despertados han caído en un estado de \"Frenesí de reproducción\"... ¡Cuidado, Guardianes!\n3. Cuando la Tasa de sincronización de un Despertado alcance el Nivel 10, se puede desbloquear el \"Evento de Frenesí de Reproducción\" de ese Despertado, consumiendo \"Punto de partida real\" *3 para desbloquearlo. Al completarlo, se puede obtener \"Núcleo Puro\" *1!"
@@ -1789,7 +1816,7 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Copiar alineación"
   },
   LanguageConfig_CopyPassword_CN = {
-    Text = "Copia <color=#5EF2FF>valor de fase</color>"
+    Text = "Copiar <color=#5EF2FF>valor de fase</color>"
   },
   LanguageConfig_CopyRecording_CN = {
     Text = "Copiar repetición"
@@ -1830,7 +1857,7 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Dominio recomendado:"
   },
   LanguageConfig_CosmeticsRandChestRateText_CN = {
-    Text = "<Title: Probabilidades>\n1. Después de cada uso:\n  – 10% de probabilidad: \"Vale del Formless One\" (avatar exclusivo y expresión de combate)\n  – 90% de probabilidad: Avatares/expresiones limitados de Temas principales y temporadas de Fase de Duelo anteriores\n\n2. Todos los objetos exclusivos tienen una probabilidad de caída igual del 10%. Consulta la \"Lista de avatares y expresiones de combate exclusivos\" más abajo.\n\n3. Cronología de disponibilidad:\n  – Objetos de Tema principal: Se añaden a las caídas ~1 año después de que finalice el Registro de temas\n  – Objetos de temporada de Fase de Duelo: Se añaden inmediatamente después de que finalice la temporada\n\n4. Los objetos limitados de temporadas anteriores comparten el 90% de probabilidad:\n  – Incluye la \"Invitación del Ser Inmaterial\"\n  – Cuando no existan otros objetos limitados de temporadas anteriores, la \"Invitación del Ser Inmaterial\" ocupará el 90% completo\n\n5. Conversión de duplicados:\n  – Objetos ya poseídos → 1 \"Invitación del Ser Inmaterial\"\n  – Acumula Invitaciones para canjear cualquier objeto no obtenido del \"Voucher del Wraith\"\n\n<Title: Lista de avatares y expresiones de combate exclusivos>\n1. Avatares exclusivos:\n  – Por la Llave de Plata: [Alva, Goliath, Uvhash, Casiah, Czort, Dexter, Sylvia, William]\n\n2. Expresiones de combate exclusivas:\n  – Misaq Louco: [Yū Hashi: Quiero, Marrón: Confundido, Shiro: ¡Mata! ¡Mata! ¡Mata]\n  – Fácil Misaq: [Sylvia: Hora del té, Khôlert: Nocturno, Ogier: Saludo, Lotan: ¡Compas, Ramona: Facepalm, Dor: Batería baja]\n  – Comunicación de fase: Guardián del secreto–¿Yo?\n  – Sabio Missaga: [Goliath: Fuerte, Reya: Lágrimas, Nodira: ¿Eh?, Jenkin: Pensando, Agrippa: Observar en secreto, Caecus: Rencoroso]\n  – Mini Misaq: Jenkin: Bleh"
+    Text = "<Title:Probabilidades>\n1. Después de cada uso:\n  – 10% de probabilidad: \"Vale del Formless One\" (avatar exclusivo y expresión de combate)\n  – 90% de probabilidad: Avatares/expresiones limitados de Temas principales y temporadas de Fase de Duelo anteriores\n\n2. Todos los objetos exclusivos tienen una probabilidad de caída igual del 10%. Consulta la \"Lista de avatares y expresiones de combate exclusivos\" más abajo.\n\n3. Cronología de disponibilidad:\n  – Objetos de Tema principal: Se añaden a las caídas ~1 año después de que finalice el Registro de temas\n  – Objetos de temporada de Fase de Duelo: Se añaden inmediatamente después de que finalice la temporada\n\n4. Los objetos limitados de temporadas anteriores comparten el 90% de probabilidad:\n  – Incluye la \"Invitación del Ser Inmaterial\"\n  – Cuando no existan otros objetos limitados de temporadas anteriores, la \"Invitación del Ser Inmaterial\" ocupará el 90% completo\n\n5. Conversión de duplicados:\n  – Objetos ya poseídos → 1 \"Invitación del Ser Inmaterial\"\n  – Acumula Invitaciones para canjear cualquier objeto no obtenido del \"Voucher del Wraith\"\n\n<Title:Lista de avatares y expresiones de combate exclusivos>\n1. Avatares exclusivos:\n  – Por la Llave de Plata: [Alva, Goliath, Uvhash, Casiah, Czort, Dexter, Sylvia, William]\n\n2. Expresiones de combate exclusivas:\n  – Misaq Louco: [Yū Hashi: Quiero, Marrón: Confundido, Shiro: ¡Mata! ¡Mata! ¡Mata]\n  – Fácil Misaq: [Sylvia: Hora del té, Khôlert: Nocturno, Ogier: Saludo, Lotan: ¡Compas, Ramona: Facepalm, Dor: Batería baja]\n  – Comunicación de fase: Guardián del secreto–¿Yo?\n  – Sabio Missaga: [Goliath: Fuerte, Reya: Lágrimas, Nodira: ¿Eh?, Jenkin: Pensando, Agrippa: Observar en secreto, Caecus: Rencoroso]\n  – Mini Misaq: Jenkin: Bleh"
   },
   LanguageConfig_CosmeticsRandChestRateTitle_CN = {
     Text = "Explicación de probabilidades"
@@ -1856,6 +1883,8 @@ Esta carta no se puede jugar desde la mano]]
   LanguageConfig_CurrencyNotEnoughTitle_CN = {
     Text = "Falta de prime de plata"
   },
+  LanguageConfig_CurrencyUnitWan_CN = {Text = "10K"},
+  LanguageConfig_CurrencyUnitYi_CN = {Text = "100M"},
   LanguageConfig_CurrentLevelFavorability_1_CN = {
     Text = "（Actual: {s1}）"
   },
@@ -1994,10 +2023,10 @@ Esta carta no se puede jugar desde la mano]]
     Text = "({s1}) \"{s2}\": {s3}"
   },
   LanguageConfig_DailyChallengeInstructionsV2_CN = {
-    Text = "<Title:[Inmersión fantasmal]>\nLas Reliquias iniciales y las Reliquias de Nivel se actualizan cada Lunes a las 9:00 AM (GMT+8).\nCada desafío entra aleatoriamente en un escenario único.\n<Title:[Experiencia de Inmersión profunda]>\nCuando el \"Nivel del Guardián\" coincide con el nivel recomendado del Nivel, completar el desafío cumple los Logros de Inmersión profunda y otorga \"Experiencia de Inmersión profunda\".\n\"Viaje Desafío\": Obtén Experiencia base de Inmersión profunda cuando el \"Nivel Recomendado\" de la dificultad del desafío supere el \"Nivel del Guardián\" - 40.\n\"Viaje Trascendencia\": Obtén Experiencia base adicional de Inmersión profunda cuando el \"Nivel Recomendado\" de la dificultad del desafío supere el \"Nivel del Guardián\" - 20.\n<Title:[Nivel de Inmersión profunda]>\nAl acumular suficiente Experiencia de Inmersión profunda, el Nivel de Inmersión profunda aumenta. Cada subida de nivel otorga abundantes recompensas.\n<Title:[Actualización de temporada]>\nLa temporada generalmente se reinicia cada 28 días.\nLas puntuaciones de Operación de investigación se calculan al completarla. Cada temporada registra la puntuación más alta de la operación para los rankings. Los intentos repetidos pueden mejorar las puntuaciones. Las puntuaciones idénticas resultan en empate en el ranking.\nAl final de la temporada, los rankings se finalizan y las recompensas se entregan por correo. Accede a las recompensas del ranking a través de \"Tabla de clasificación\" — \"Recompensas\".\nCada temporada incluye Misiones de temporada. Completarlas otorga abundantes recompensas. Las misiones se reinician al final de la temporada.\n<Title: [Mejora de Cuerpo Despertado de temporada]>\nCada temporada, dos Cuerpos Despertados aleatorios por Reino entran en frenesí durante la Inmersión fantasmal, aumentando CON, ATQ y DEF en un 50%.\n<Title: [Puntuación de Operación de investigación]>\nLas puntuaciones de Operación de investigación combinan la puntuación base de dificultad del Nivel con los elementos de puntuación completados. Mayor dificultad genera puntuaciones base más altas.\nElementos de puntuación:\n1. \"Reloj de arena temporal\": El conteo inicial de rondas es 50, con 20 puntos adicionales por cada ronda restante.\n2. \"Invocación del Abismo\": Al desplegar 1 / 2 / 3 / 4 Cuerpos Despertados mejorados, obtén 250 / 500 / 750 / 1000 puntos.\n3. \"Rescate Oportuno\": Cada vez que se usa 1 Cuerpo de Gnosis de Emergencia, la puntuación de la operación -20%, multiplicándose la reducción con cada activación adicional.\n4. \"Pionero Fantasmal\": Obtén 500 puntos por la primera partida de cada día."
+    Text = "<Title:[Inmersión fantasmal]>\nLas Reliquias iniciales y las Reliquias del Nivel se actualizan todos los lunes a las 9:00 a. m. (GMT+8).\nCada desafío accede aleatoriamente a un escenario único.\n<Title:[Experiencia de Inmersión profunda]>\nCuando el \"Nivel de Gardian del secreto\" coincide con el nivel recomendado del Nivel, completar el desafío cumple los logros de Inmersión profunda y otorga \"Experiencia de Inmersión profunda\".\n\"Viaje Desafío\": Obtén Experiencia de Inmersión profunda básica cuando el \"Nivel recomendado\" de la dificultad del desafío supere el \"Nivel de Gardian del secreto\" - 40.\n\"Viaje Trascendencia\": Obtén Experiencia de Inmersión profunda básica adicional cuando el \"Nivel recomendado\" de la dificultad del desafío supere el \"Nivel de Gardian del secreto\" - 20.\n<Title:[Nivel de Inmersión profunda]>\nAl alcanzar suficiente Experiencia de Inmersión profunda, el Nivel de Inmersión profunda aumenta. Cada subida de nivel otorga abundantes recompensas.\n<Title:[Actualización de temporada]>\nLa temporada normalmente se reinicia cada 28 días.\nLas puntuaciones de la Operación de investigación se calculan al completarla. Cada temporada registra la puntuación de investigación más alta para las clasificaciones. Los intentos repetidos pueden mejorar las puntuaciones. Las puntuaciones idénticas resultan en clasificaciones empatadas.\nAl final de la temporada, las clasificaciones se finalizan y las recompensas se entregan por correo. Accede a las recompensas de clasificación a través de \"Clasificación\" — \"Recompensas\".\nCada temporada incluye misiones de temporada. Completarlas otorga abundantes recompensas. Las misiones se reinician al final de la temporada.\n<Title:[Mejora de Despertados de temporada]>\nCada temporada, dos Despertados aleatorios por Reino entran en frenesí durante la Inmersión fantasmal, aumentando su CON, ATQ y DEF en un 50%.\n<Title:[Puntuación de la Operación de investigación]>\nLas puntuaciones de la Operación de investigación combinan la puntuación de dificultad base del Nivel con los elementos de puntuación completados. Una mayor dificultad otorga puntuaciones base más altas.\nElementos de puntuación:\n1. \"Reloj de arena temporal\": El recuento inicial de rondas es 50, con 20 puntos adicionales por cada ronda restante.\n2. \"Invocación del Abismo\": Al desplegar 1 / 2 / 3 / 4 Despertados mejorados, obtén 250 / 500 / 750 / 1000 puntos.\n3. \"Rescate en la Ilusión\": Cada vez que se usa 1 Cuerpo de Gnosis de Emergencia, la puntuación de la operación de investigación se reduce en un 20%, multiplicándose la reducción con múltiples activaciones.\n4. \"Pionero Fantasmal\": Obtén 500 puntos por la primera partida de cada día."
   },
   LanguageConfig_DailyChallengeInstructions_CN = {
-    Text = "<Title:Inmersión fantasmal>\n·Las reliquias iniciales y las reliquias de nivel cambiarán todos los lunes a las 9:00 (GMT+8).\n·Cada desafío ingresará aleatoriamente a un escenario de desafío diferente.\n\n<Title:Experiencia de Inmersión>\n·Si el \"nivel del guardián\" está cerca del nivel recomendado del escenario, se completará el logro de inmersión al ganar el desafío, obteniendo \"experiencia de inmersión\".\n   ·\"Ruta de desafío\": Cuando el \"nivel recomendado\" de dificultad del desafío sea superior a \"nivel del guardián\" - 40 niveles, se puede obtener experiencia básica de inmersión.\n   ·\"Ruta de Trascendencia\": Cuando el \"nivel recomendado\" de dificultad del desafío sea superior a \"nivel del guardián\" - 20 niveles, se obtendrá una porción adicional de experiencia básica de inmersión.\n\n<Title:Nivel de Inmersión>\n·Cuando la experiencia de inmersión alcance un cierto valor, el nivel de inmersión aumentará. Cada vez que se suba un nivel, se pueden obtener recompensas abundantes.\n\n<Title:Reinicio de Temporada>\n·En circunstancias normales, las temporadas se reinician cada 28 días.\n·Las operaciones de investigación otorgan una puntuación. La puntuación más alta de cada temporada se registra para la clasificación de temporada. Puedes repetir las investigaciones para mejorar tu puntuación. Las puntuaciones iguales resultan en el mismo rango.\n·Las clasificaciones de temporada se liquidan al final de cada temporada, y las recompensas de clasificación se envían por correo. Consulta las recompensas en \"Clasificación\" - \"Recompensas de Clasificación\".\n·Cada temporada incluye misiones de temporada. Complétalas para obtener recompensas abundantes. Las misiones de temporada se reinician al final de la temporada.\n\n<Title:Despertados Mejorados de Temporada>\n·Cada temporada, dos Despertados aleatorios de cada Reino se vuelven \"frenéticos\" en la Inmersión fantasmal, aumentando su CON, ATQ y DEF en un 50%.\n\n<Title:Puntuación de Investigación>\n·Al finalizar la investigación, se calculará la puntuación utilizando la puntuación base de dificultad del nivel actual y los elementos de puntuación completados, siendo mayor la puntuación base de dificultad cuanto más alto sea el desafío.\n·A continuación se detallan los elementos de puntuación específicos.\n1. \"Reloj de arena temporal\": la ronda inicial es 50, y se obtienen 20 puntos adicionales por cada ronda restante.\n2. \"Llamado del Abismo\": al usar 1/2/3/4 Despertados mejorados en combate, se obtienen 250 / 500 / 750 / 1000 puntos.\n3. \"Rescate en la Ilusión\": al usar 1 vez el Cuerpo de Gnosis de Emergencia, la puntuación de investigación disminuye un 20%, multiplicándose en caso de múltiples activaciones.\n4. \"Pionero de los Sueños\": se obtienen 500 puntos por la primera vez que se juegue cada día."
+    Text = "<Title:Inmersión fantasmal>\nLas Reliquias iniciales y las Reliquias del Nivel cambian todos los lunes a las 9:00 (GMT+8).\nCada desafío accede aleatoriamente a un escenario de desafío diferente.\n\n<Title:Experiencia de inmersión>\nLos Gardianes del secreto obtienen \"Experiencia de inmersión\" al completar logros de inmersión cuando su \"Nivel de Gardian del secreto\" se aproxima al nivel recomendado del nivel.\n\"Viaje Desafío\": Obtén Experiencia de inmersión básica cuando el nivel recomendado sea superior a [Nivel de Gardian del secreto - 40].\n\"Viaje Trascendencia\": Obtén una porción adicional de Experiencia de inmersión básica cuando el nivel recomendado sea superior a [Nivel de Gardian del secreto - 20].\n\n<Title:Nivel de inmersión>\nA medida que la Experiencia de inmersión alcanza ciertos hitos, tu Nivel de inmersión aumenta, otorgando abundantes recompensas en cada nivel.\n\n<Title:Reinicio de temporada>\nEn circunstancias normales, las temporadas se reinician cada 28 días.\nLas Operaciones de investigación otorgan una puntuación. La puntuación más alta de cada temporada se registra para la clasificación de temporada. Puedes repetir las operaciones de investigación para mejorar tu puntuación. Las puntuaciones empatadas resultan en el mismo puesto.\nLas clasificaciones de la temporada se liquidan al final de cada temporada, y las recompensas de clasificación se envían por correo. Puedes ver las recompensas a través de \"Clasificación\" - \"Recompensas de clasificación\".\nCada temporada cuenta con misiones de temporada. Complétalas para ganar abundantes recompensas. Las misiones de temporada se reinician al final de la temporada.\n\n<Title:Despertados mejorados de la temporada>\nCada temporada, dos Despertados aleatorios de cada Reino entran en estado \"Maníaco\" en la Inmersión fantasmal, aumentando su CON, ATQ y DEF en un 50%.\n\n<Title:Puntuación de la Operación de investigación>\nLas puntuaciones se calculan en función de la puntuación de dificultad base del nivel y de los elementos de puntuación completados. Las dificultades más altas ofrecen puntuaciones base más altas.\nElementos de puntuación:\n1. \"Reloj de arena temporal\": Comienza en 50 turnos; obtén 20 puntos por cada turno restante.\n2. \"Llamada del abismo\": Obtén 250 / 500 puntos por desplegar 1 / 2 Despertados mejorados.\n3. \"Rescate fantasmal\": Cada uso de Cuerpo de Gnosis de Emergencia reduce la puntuación de la operación de investigación en un 20% (multiplicativo).\n4. \"Pionero del sueño\": Obtén 500 puntos al jugar por primera vez en el día."
   },
   LanguageConfig_DailyChallengeLevel_CN = {Text = "Nivel {s1}"},
   LanguageConfig_DailyChallengeLimitedDoubleLessTip_CN = {Text = "Doble"},
@@ -2026,7 +2055,7 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Ultra Mar Profundo"
   },
   LanguageConfig_DailyChallengeRankingRuleDesc_CN = {
-    Text = "1. El intervalo de clasificación para los títulos de investigación cambiará dinámicamente según el número total de participantes. Las proporciones son las siguientes:\n· Leyenda del Fantasma: Top 0.2%\n· Gobernante del Fantasma: 0.2%~1%\n· Maestro del Buceo Profundo: 1%~5%\n· Académico del Buceo Profundo: 5%~15%\n· Aprendiz del Sueño: 15%~35%\n· Novato de la Inmersión: 35%~75%\n· Paciente de Insomnio: Después del 75%\n2. En caso de empate con otros Guardianes, las clasificaciones se ordenarán según el tiempo de finalización del desafío, pero las recompensas de clasificación se basarán en el rango más alto para ese puntaje."
+    Text = "1. El rango de clasificación de los títulos de Inmersión Fantasmal se ajusta dinámicamente según el número total de participantes:\nLeyenda de Sueños Ilusorios: 0.2% superior\nSeñor de los sueños: 0.2% a 1%\nMaestro de Inmersión profunda: 1% a 5%\nErudito de inmersión profunda: 5% a 15%\nAprendiz de sueños: 15% a 35%\nInmersión principiante: 35% a 75%\nPaciente insomne: después del 75%.\nEn caso de empate con otros Guardianes, la clasificación se ordenará según el tiempo de desafío, pero las recompensas se basarán en la clasificación más alta de esa puntuación."
   },
   LanguageConfig_DailyChallengeRankingRuleTitle_CN = {
     Text = "Reglas de ranking"
@@ -2071,7 +2100,7 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Faltan {s1}<Star> para obtener la siguiente recompensa"
   },
   LanguageConfig_DailyChallengeTips_CN = {
-    Text = "Interludio: todos los niveles de los despertadores y habilidades se ajustan a 1, la fuerza de las reliquias es igual a la fuerza a nivel 1 de los guardianes"
+    Text = "Entrenamiento de Interludio: el nivel y el nivel de habilidad de todos los Despertados se establecen en 1. La fuerza de las Reliquias coincide con el Nivel de Gardian del secreto en el nivel 1."
   },
   LanguageConfig_DailyChallengeTodayRelicGetConfirmButton_CN = {Text = "Aceptar"},
   LanguageConfig_DailyChallengeTodayRelicGetTitle_CN = {
@@ -2094,7 +2123,7 @@ Esta carta no se puede jugar desde la mano]]
     Text = "(Actual:{s1})"
   },
   LanguageConfig_DailyChallengexSettlementBasicScoreTips_CN = {
-    Text = "Puntuación básica basada en la dificultad del nivel desafiado obtenido"
+    Text = "Puntuación base obtenida por la dificultad del Nivel"
   },
   LanguageConfig_DailyChallengexSettlementBasicScoreTitle_CN = {
     Text = "Puntuación base"
@@ -2147,7 +2176,7 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Estadísticas de datos"
   },
   LanguageConfig_DataTransmissionTips_CN = {
-    Text = "Transfiriendo datos, por favor espere"
+    Text = "Transferencia de datos en curso. Por favor, espera."
   },
   LanguageConfig_DateFormat_CN = {
     Text = "{s1}～{s2}"
@@ -2362,7 +2391,7 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Dispersar {s1}"
   },
   LanguageConfig_DissolutionJewelShopRules_CN = {
-    Text = "1. El guardián puede intercambiar bienes consumiendo una cierta cantidad de \"d-jewel\".\n2. Cuando el nivel de investigación del guardián aumente, la tienda de intercambio de d-jewel mejorará en consecuencia y desbloqueará nuevo contenido.\n3. Los bienes en la tienda de intercambio de d-jewel refrescarán automáticamente el inventario después de un cierto tiempo.\n4. El guardián puede obtener \"d-jewel\" a través de la \"Misión de Entrenamiento Regular: Prueba Semanal\"."
+    Text = "1. El guardián puede intercambiar ciertos artículos consumiendo \"Perla de erosión\".\n2. Cuando el nivel del Guardián aumenta, la tienda de Intercambio de perlas se actualizará y desbloqueará nuevo contenido.\n3. Los artículos en la tienda de Intercambio de perlas se renovarán automáticamente después de un tiempo determinado.\n4. El guardián puede obtener \"Perla de erosión\" a través de \"Tarea de entrenamiento regular: Prueba semanal\"."
   },
   LanguageConfig_Dot_CN = {Text = "."},
   LanguageConfig_DoubleExperience_01_CN = {
@@ -2512,10 +2541,10 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Esta semana, {s1} se volverá maníaco al actuar en la Inmersión fantasmal, aumentando su CON, ATQ y DEF en un 50%."
   },
   LanguageConfig_EnterPassword_CN = {
-    Text = "Introduce <color=#5EF2FF>valor de fase</color>"
+    Text = "Introduzca el <color=#5EF2FF>valor de fase</color>"
   },
   LanguageConfig_Event_ItemOwnCnt_CN = {
-    Text = "Cantidad: {s1}"
+    Text = "Ya poseído: {s1}"
   },
   LanguageConfig_Event_ItemUseCancel_CN = {Text = "Cancelar"},
   LanguageConfig_Event_ItemUseCnt_CN = {
@@ -2715,7 +2744,7 @@ Esta carta no se puede jugar desde la mano]]
     Text = "\"Tawil: Puerta de los Mil Fenómenos\""
   },
   LanguageConfig_FinalBoss_Tips1_CN = {
-    Text = "Incluso una deidad omnisciente tiene sus puntos débiles. Usar una Posse hará que cambie Su intención. ¡Ajusta tu estrategia para atacar con mayor eficacia!"
+    Text = "Incluso una deidad omnisciente tiene debilidades. Usar una Posse hará que cambie su intención, por lo que adaptar tu estrategia puede ayudarte a superarla con mayor eficacia."
   },
   LanguageConfig_FinalBoss_Tips2_CN = {
     Text = "Jugar una gran cantidad de Tarjetas de comando hará que acelere Su Acción. ¡Prepárate con antelación!"
@@ -2851,7 +2880,7 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Invitación a partido amistoso{s1}<size=24> personas</size>"
   },
   LanguageConfig_FriendGameInviteTipsDraft_CN = {
-    Text = "Te invitamos a participar en el modo de selección de ronda..."
+    Text = "Te estamos invitando a participar en el Modo de selección de rueda..."
   },
   LanguageConfig_FriendGameInviteTipsNormal_CN = {
     Text = "Te estamos invitando a participar en el duelo de pregrupo..."
@@ -2886,6 +2915,12 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Función incompleta"
   },
   LanguageConfig_GMNetText_CN = {Text = "{s1} ms"},
+  LanguageConfig_GMNowVersionShowDirty_CN = {
+    Text = "(No actualizado)"
+  },
+  LanguageConfig_GMNowVersionShow_CN = {
+    Text = "{s1}Versión: <color=#75ecff>{s2}</color>({s3})"
+  },
   LanguageConfig_GMUserIdText_CN = {Text = "UID: {s1}"},
   LanguageConfig_GMVersionText_CN = {Text = "Ver: {s1}"},
   LanguageConfig_GamePassportTip_CN = {
@@ -2906,9 +2941,6 @@ Esta carta no se puede jugar desde la mano]]
   LanguageConfig_GenderChangeSuccessfulTips_CN = {
     Text = "Género cambiado a: {s1}"
   },
-  LanguageConfig_GetAchievementPopTipsText_CN = {
-    Text = "[原文内容]"
-  },
   LanguageConfig_GetConditionStr_CN = {
     Text = "En la {s1}ª vez hay una oportunidad de obtener"
   },
@@ -2921,7 +2953,7 @@ Esta carta no se puede jugar desde la mano]]
   LanguageConfig_GiftDiamondDeductTip_CN = {
     Text = "<size=30><color=#ACBFCA>Al consumir \"Líquido de origen\", se deducirá primero el \"Líquido de origen\" obsequiado.\n(Extraído: {s1}, Obsequiado: {s2})</color></size>"
   },
-  LanguageConfig_GiveAwayItem_CN = {Text = "Don"},
+  LanguageConfig_GiveAwayItem_CN = {Text = "Regalo"},
   LanguageConfig_GoGetWord_CN = {
     Text = "Ir a comprar"
   },
@@ -2951,7 +2983,7 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Cumple cualquiera de las condiciones:"
   },
   LanguageConfig_GuideNote_CrazyOmen_CN = {
-    Text = "Condiciones de Obtener mejora de Presagio de Locura"
+    Text = "Presagio de Locura\nUn tipo de Talento de Despertado. El Despertado comienza cada Exploración con más Alienación.\n\nCómo subir de nivel:"
   },
   LanguageConfig_GuideNote_ExplorationProgress_CN = {
     Text = "Progreso actual"
@@ -2966,14 +2998,44 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Objetos aún necesarios"
   },
   LanguageConfig_GuideNote_MoreImprovement_CN = {Text = "Más"},
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_Abyss_CN = {
+    Text = "Uso alto en Zona Prohibida de Catástrofe de Fusión"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_CN = {
+    Text = "Formación sugerida"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_DailyChallenge_CN = {
+    Text = "Uso alto en Inmersión fantasmal"
+  },
   LanguageConfig_GuideNote_RecommendMystic_CN = {
     Text = "Pacto recom."
+  },
+  LanguageConfig_GuideNote_Recommend_Attributes_CN = {
+    Text = "Atributos recomendados:"
+  },
+  LanguageConfig_GuideNote_ResExploration_MainCopy_CN = {
+    Text = "Investigación"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Achieve_CN = {Text = "Logro"},
+  LanguageConfig_GuideNote_ResExploration_Tag_First_CN = {
+    Text = "Primera vez completada"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Hide_CN = {Text = "Ocultar"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Perfect_CN = {
+    Text = "Tres estrellas"
+  },
+  LanguageConfig_GuideNote_ResSummary_Achievement_CN = {
+    Text = "Recompensa de logro"
+  },
+  LanguageConfig_GuideNote_ResSummary_Infinity_CN = {Text = "Ilimitado"},
+  LanguageConfig_GuideNote_ResSummary_Shop_CN = {
+    Text = "Canje de tienda"
   },
   LanguageConfig_GuideNote_ResetTime_CN = {
     Text = "Hora de Retroceso"
   },
   LanguageConfig_GuideNote_Rules_Description3_CN = {
-    Text = "<Title:Guía de crecimiento>\nSelecciona un Cuerpo Despertado para ver los materiales necesarios y los Pactos recomendados. Los costes de materiales se calculan en función de lo que tienes actualmente y tu límite alcanzable."
+    Text = "<Title:Refuerzo de ritual>\nSelecciona un Despertado para ver los materiales necesarios y las formaciones de equipo y los Pactos recomendados. Los costes de materiales se calculan según lo que tienes actualmente y el límite que puedes alcanzar."
   },
   LanguageConfig_GuideNote_Rules_Title1_CN = {
     Text = "Ejercicios diarios"
@@ -2998,7 +3060,7 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Notas del dominio"
   },
   LanguageConfig_GuideNote_Title2_CN = {
-    Text = "Ejercicios diarios"
+    Text = "Tareas periódicas"
   },
   LanguageConfig_GuideNote_Title3_CN = {
     Text = "Pruebas semanales"
@@ -3035,7 +3097,7 @@ Esta carta no se puede jugar desde la mano]]
     Text = "Inmunidad a la reducción de Aritmética"
   },
   LanguageConfig_InGameDownloadChecking_CN = {
-    Text = "Verificando los recursos, por favor espere... {s1}%"
+    Text = "Verificando los recursos, por favor espere...{s1}%"
   },
   LanguageConfig_InGameDownloadReady_CN = {
     Text = "Preparar descarga de recursos"
@@ -3255,7 +3317,7 @@ Activar Despertar Espiritual]]
     Text = "Aumento del límite de nivel"
   },
   LanguageConfig_LevelSuppression_Description_Detail_CN = {
-    Text = "·El nivel recomendado sirve como referencia para la dificultad de esta investigación para los Guardianes del Secreto. Si el nivel promedio del equipo o el nivel de investigación del Guardián del Secreto es inferior al recomendado, podrían enfrentar grandes desafíos durante la investigación"
+    Text = "El nivel recomendado indica la dificultad de la Operación de investigación. Si el nivel promedio del equipo o tu Nivel de Gardian del secreto está por debajo de esta recomendación, se deben esperar desafíos significativos."
   },
   LanguageConfig_LevelSuppression_Description_Title_CN = {
     Text = "Nivel recomendado"
@@ -3527,22 +3589,22 @@ Activar Despertar Espiritual]]
     Text = "Tan cerca, ¡solo un poquitín más! ¿Un intento más, eh?"
   },
   LanguageConfig_LotteryPhoneticDialogue61_CN = {
-    Text = "Texto temporal"
+    Text = "Je, je... ¿Crees que puedes echarle el guante a la poción todopoderosa? ¿Tú, un debilucho? ¡Sigue soñando!"
   },
   LanguageConfig_LotteryPhoneticDialogue62_CN = {
-    Text = "Texto temporal"
+    Text = "¡¿Qué?! ¿Acabas de robar mi poción? ¡Imposible! ¡¡Deja de correr!!"
   },
   LanguageConfig_LotteryPhoneticDialogue63_CN = {
-    Text = "Texto temporal"
+    Text = "No pasa nada. Puede que nos desviemos por el camino equivocado, pero al final llegaremos a la legendaria Isla de la Manzana."
   },
   LanguageConfig_LotteryPhoneticDialogue64_CN = {
-    Text = "Texto temporal"
+    Text = "¡Sabía que podías hacerlo!"
   },
   LanguageConfig_LotteryPhoneticDialogue65_CN = {
-    Text = "Texto temporal"
+    Text = "Bostezo... ¿Todavía no hay suerte? Date prisa, necesito echar una siesta."
   },
   LanguageConfig_LotteryPhoneticDialogue66_CN = {
-    Text = "Texto temporal"
+    Text = "Ajá, claro. Coge lo que quieras."
   },
   LanguageConfig_LotteryPhoneticDialogue6_CN = {
     Text = "Oh, no está mal. A diferencia del gran John de al lado, mis cosas son prácticas. Espero que te sirvan"
@@ -3772,11 +3834,9 @@ Activar Despertar Espiritual]]
   LanguageConfig_MapNodeKeyDescription_CN = {
     Text = "Un conjunto de llaves oxidadas, que puede ayudar al guardián a abrir la puerta oxidada"
   },
-  LanguageConfig_MatchSuccessful_CN = {
-    Text = "Prepárate para la Batalla"
-  },
+  LanguageConfig_MatchSuccessful_CN = {Text = "Preparar"},
   LanguageConfig_MatchingPasswordBattle_CN = {
-    Text = "Batalla de contraseña coincidente..."
+    Text = "Por favor, espera..."
   },
   LanguageConfig_MaxHp_CN = {Text = "PV Max"},
   LanguageConfig_MaxLevelWeaponShopTips_CN = {
@@ -3802,22 +3862,22 @@ Activar Despertar Espiritual]]
     Text = "No es... mi... culpa..."
   },
   LanguageConfig_MonsterMeatReaction2_CN = {
-    Text = "Noﾉ esｲ...驫mi8 culpaﾃ...Pｬ..."
+    Text = "Noﾉ esｲ...§mi8 culpaﾃ...Pｬ..."
   },
   LanguageConfig_MonsterMeatReaction3_CN = {
     Text = "Solo quiero... seguir viviendo..."
   },
   LanguageConfig_MonsterMeatReaction4_CN = {
-    Text = "Soloﾗ quieroｸ...ﾎ麤seguirﾑ viviendow ｦ..."
+    Text = "Soloﾗ quieroｸ...ﾎ¿seguirﾑ viviendow ｦ..."
   },
   LanguageConfig_MonsterMeatTips1_CN = {
-    Text = "LaﾑCarne wparece ｦJserﾒ capazｩ deﾇ齉 reconocerｯ las7 Cartasﾘ deL CuerpoﾝDespertado ,peroQ elｱ exceso ﾏde rreconocimientoｮ puedeﾌ corroerd suﾙ conciencia3 ｪdeﾔ龥 estaG manera ｽ...ﾈ..."
+    Text = "LaﾑCarne wparece ｦJserﾒ capazｩ deﾇæ reconocerｯ las7 Cartasﾘ deL CuerpoﾝDespertado ,peroQ elｱ exceso ﾏde rreconocimientoｮ puedeﾌ corroerd suﾙ conciencia3 ｪdeﾔ† estaG manera ｽ...ﾈ..."
   },
   LanguageConfig_MonsterMeatTips2_CN = {
     Text = "La Carne parece ser capaz de reconocer las Cartas de Cuerpo Despertado, pero el exceso de reconocimiento puede corroer su conciencia..."
   },
   LanguageConfig_MonsterMeat_Bubble1_CN = {
-    Text = "Puedeﾐ 4Pｾ......comérseloqｪ齉ﾙ Kt......nの東鬱ｿ7西ｪ"
+    Text = "Puedeｾ......comｪæﾙerseKt......nloのþðｿ7 esoｪ"
   },
   LanguageConfig_MonsterMeat_Bubble2_CN = {
     Text = "Cosas que... se pueden... comer"
@@ -4407,19 +4467,19 @@ Activar Despertar Espiritual]]
     Text = "El enemigo está rodeado por la \"Barrera Dimensional\" y obtendrá un gran escudo cuando su vida baje a cierto nivel"
   },
   LanguageConfig_Monster_Decay_Tips_CN = {
-    Text = "Recuperar hp que exceda 50% del hp máximo para eliminar el estado de descomposición—"
+    Text = "Recuperación de PV superior al 50% para eliminar el estado de podredumbre—"
   },
   LanguageConfig_Monster_DeepSeaAcolyte_Tips_CN = {
     Text = "¡El \"Juramento de Sangre\" del enemigo aumentará significativamente el daño temporal de los tentáculos! ¡Causa daño para romper su \"Juramento de Sangre\"!"
   },
   LanguageConfig_Monster_Doresain_01_CN = {
-    Text = "No me molestes mientras estoy comiendo."
+    Text = "No me molestes mientras como..."
   },
   LanguageConfig_Monster_Doresain_02_CN = {
-    Text = "Conviértete en mi comida."
+    Text = "Sí, déjame darte un festín..."
   },
   LanguageConfig_Monster_Doresain_03_CN = {
-    Text = "Tendrás que pagar el precio por tus acciones."
+    Text = "Pagarás por tus acciones..."
   },
   LanguageConfig_Monster_Doresain_04_CN = {
     Text = "¡Ten cuidado! Cuantos más escombros consuma el enemigo, más fuerte será el efecto de aumento de poder en esta ocasión."
@@ -4515,7 +4575,7 @@ Activar Despertar Espiritual]]
     Text = "¡Cuidado! ¡La defensa contra el daño de tentáculo incluirá efectos de veneno!"
   },
   LanguageConfig_Monster_FishLeap_Bubble_CN = {
-    Text = "¡Salto escolar!!"
+    Text = "¡¡Cardumen saltando!!"
   },
   LanguageConfig_Monster_Ghoul_01_CN = {
     Text = "Ciudad de los Huesos, protege mi alma..."
@@ -4560,7 +4620,7 @@ Activar Despertar Espiritual]]
     Text = "No importa cuál elijas, ¡no sirve!"
   },
   LanguageConfig_Monster_KathiguRa_01_CN = {
-    Text = "Jugar una carta en llamas aumentará la explosión de ambos lados!"
+    Text = "Jugar una carta en llamas otorgará <BurningKeywords:quemadura> de ambos lados!"
   },
   LanguageConfig_Monster_KathiguRa_02_CN = {
     Text = "¡Arde en mil millones de destellos!"
@@ -4611,7 +4671,7 @@ Activar Despertar Espiritual]]
     Text = "Si no bloqueas completamente el daño, recibirás una \"herida\" adicional"
   },
   LanguageConfig_Monster_Mofei_Tips_CN = {
-    Text = "El daño infligido a ella en este turno será definitivamente un golpe crítico; ¡aprovecha la oportunidad!"
+    Text = "El daño infligido en este turno será siempre Golpe crítico—¡aprovecha la oportunidad!"
   },
   LanguageConfig_Monster_Mouchette_Bubble1_CN = {
     Text = "¡Tornado☆Resplandeciente——!!"
@@ -4629,10 +4689,10 @@ Activar Despertar Espiritual]]
     Text = "¡Cuidado! Cada vez que el ataque de \"Bestia aterradora en la niebla\" cause daño, ¡ella se vuelve más ferviente!"
   },
   LanguageConfig_Monster_Neurotoxin_Bubble_CN = {
-    Text = "¡Actúa según la voluntad de la \"Diosa Madre\"!"
+    Text = "¡Actúa según la voluntad de la \"Madre divina\"!"
   },
   LanguageConfig_Monster_Neurotoxin_Tips_CN = {
-    Text = "¡El enemigo está a punto de infligir daño perforante, ten cuidado!"
+    Text = "¡El enemigo va a causar daño penetrante, ten cuidado!"
   },
   LanguageConfig_Monster_NewUnit4_EndBoss_Bubble1_CN = {
     Text = "Cayendo en el ciclo... disfrutando para siempre de la tierra de placer..."
@@ -4661,6 +4721,75 @@ Activar Despertar Espiritual]]
   LanguageConfig_Monster_NewUnit5_EndBoss_Tips2_CN = {
     Text = "Al jugar una carta de orden, entrarás en la grieta dimensional y otorgarás a las cartas del mismo nombre \"Fragmento del Destino\". ¡Acumula Fragmentos del Destino para que Aracne corrija este destino distorsionado!"
   },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken1_CN = {
+    Text = "¡Llave de Goecia gravemente dañada!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken2_CN = {
+    Text = "¡Pluma de la Justicia gravemente dañada!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken3_CN = {
+    Text = "¡Ojo de la Ruina gravemente dañado!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken4_CN = {
+    Text = "¡Hilo del Destino gravemente dañado!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken5_CN = {
+    Text = "¡Espejo de Presciencia gravemente dañado!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble1_CN = {
+    Text = "¡Ofrecedme plegarias, ofrecedme juramentos… seréis engullidos por la marea!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble2_CN = {
+    Text = "Los tesoros… son todos míos… ¡mi poder!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble3_CN = {
+    Text = "¡Déjame masticarte bien!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble4_CN = {
+    Text = "¡Reflexiona en mis entrañas!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble5_CN = {
+    Text = "¡¡Mi Caro, mis tesoros, mi poder!! ¡¡Devuélvelos, devuélvelos todos!!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt1_CN = {
+    Text = "¡Llave de Goecia dañada!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt2_CN = {
+    Text = "¡Pluma de la Justicia dañada!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt3_CN = {
+    Text = "¡Ojo de la Ruina dañado!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt4_CN = {
+    Text = "¡Hilo del Destino dañado!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt5_CN = {
+    Text = "¡Espejo de Presciencia dañado!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Name_CN = {
+    Text = "Lu@1·Shako@3"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips1_CN = {
+    Text = "¡El enemigo ha lanzado una Emboscada rápida! ¡Bloquea el daño enemigo para evitar que acumulen Reserva!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips2_CN = {
+    Text = "¡El enemigo ha tomado el poder de un gran tesoro! ¡Destruye el tesoro para estabilizar la situación!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips3_CN = {
+    Text = "El Efecto del \"Fruto de la Tentación\" ha sido eliminado, pero un frío Scathe se está extendiendo… ¡Pon Fin a esta batalla lo antes posible!"
+  },
+  LanguageConfig_Monster_NewUnit6_N_Bless_CN = {
+    Text = "La Bendición del \"Éxtasis\" no es igual a la de una hada embustera."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble1_CN = {
+    Text = "Nadie puede escapar al veredicto del destino, ni siquiera el propio destino."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble2_CN = {
+    Text = "¡Venid, hijos, tomad los hilos; que comience esta gran tragedia!"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Tips1_CN = {
+    Text = "¡Cuidado! El Daño no bloqueado infligirá Veredicto Final."
+  },
   LanguageConfig_Monster_O01_SideDia1_CN = {Text = "Zzz..."},
   LanguageConfig_Monster_O01_SideDia2_CN = {
     Text = "*&...%￥...@...&...zzzzZZZZ..."
@@ -4681,7 +4810,7 @@ Activar Despertar Espiritual]]
     Text = "¡Sacrifícate, ofrenda del Reino de Dios!"
   },
   LanguageConfig_Monster_Ocean_Tips_CN = {
-    Text = "Al comienzo de cada ronda, todos los tentáculos realizarán 1 ataque."
+    Text = "Al inicio de cada turno, todos los Tentáculos realizan 1 ataque."
   },
   LanguageConfig_Monster_Ocean_Title_CN = {Text = "Tentáculo"},
   LanguageConfig_Monster_Pickman_bubble_01_CN = {
@@ -4835,7 +4964,7 @@ Activar Despertar Espiritual]]
     Text = "Hoy, ¿qué caos puedo causar...?"
   },
   LanguageConfig_Monster_Z0001_SideDia2_CN = {
-    Text = "<Velvet:¡Un duelo de caballeros!>"
+    Text = "¡Un duelo de caballeros!"
   },
   LanguageConfig_Monster_Z0001_SideDia3_CN = {
     Text = "¡Ups, el núcleo de plata cayó del sombrero...!"
@@ -5105,6 +5234,12 @@ Activar Despertar Espiritual]]
   LanguageConfig_PVPSettleAccelerateField_CN = {
     Text = "Aceleración de experiencia del Guardián del Secreto"
   },
+  LanguageConfig_PVPSpectateAttentionBtnUnClickableStateTips_CN = {
+    Text = "Ya sigues a este jugador."
+  },
+  LanguageConfig_PVPSpectateGoodBtnUnClickableStateTips_CN = {
+    Text = "Ya le has dado «Me gusta» a este jugador."
+  },
   LanguageConfig_PVPTargetErrorTips_CN = {
     Text = "Habilidad objetivo incorrecta, por favor seleccione nuevamente el objetivo"
   },
@@ -5121,13 +5256,13 @@ Activar Despertar Espiritual]]
     Text = "Gato de la escuela Misaq"
   },
   LanguageConfig_PVPTraning_ResetCooldown_CN = {
-    Text = "Función de reinicio en enfriamiento, inténtelo más tarde"
+    Text = "La función de reinicio está en enfriamiento. Por favor, inténtalo de nuevo más tarde."
   },
   LanguageConfig_PVPWinningStreak_CN = {
     Text = "Victoria continua"
   },
   LanguageConfig_PVP_Opponent_Exited_CN = {
-    Text = "El oponente ha abandonado el juego"
+    Text = "El oponente se ha retirado"
   },
   LanguageConfig_PVPandDailyChallengeExpTips_CN = {
     Text = "A través de la «inmersión fantasmal» y el «traphase», se puede obtener experiencia del guardián. Se pueden conseguir hasta {s1} puntos por día, hoy se han obtenido {s2} puntos"
@@ -5164,7 +5299,7 @@ Activar Despertar Espiritual]]
   },
   LanguageConfig_PasswordBattleQueueButton_CN = {Text = "En cola"},
   LanguageConfig_PasswordBattleRuleTips_CN = {
-    Text = "·Batalla de contraseña: Después de crear una batalla, puedes invitar al grupo en redes sociales o software de mensajería publicando <color=#5EF2FF>valor de fase</color>, otros guardianes pueden unirse a tu batalla ingresando <color=#5EF2FF>valor de fase</color>, ya que solo puedes iniciar una batalla con una persona a la vez, los lugares son por orden de llegada, y después de iniciar la batalla con éxito, otros guardianes invitados serán rechazados.\n·Rechazar batalla: Si te encuentras con un creador de guardianes con el que no deseas luchar, también puedes negarte a batallar, rechazar demasiado hará que se active una advertencia de bloqueo, que puedes usar para evitar que se unan a tu batalla hasta que el bloqueo se levante."
+    Text = "Batalla con Contraseña: tras crear una batalla, puedes invitar a otros a través de redes sociales o aplicaciones de mensajería compartiendo la <color=#5EF2FF>Contraseña</color>.\nOtros Gardianes del secreto pueden unirse a tu batalla introduciendo esa misma <color=#5EF2FF>Contraseña</color>.\nComo solo puedes iniciar una batalla con una persona a la vez, los puestos se asignan por orden de llegada. Una vez que la batalla comience con éxito, los demás Gardianes del secreto invitados serán rechazados.\n\nRechazar batalla: si te encuentras con un Gardian del secreto con el que no deseas combatir, puedes rechazar el enfrentamiento.\nRechazar demasiadas batallas activará una advertencia de bloqueo, lo que impedirá que ese Gardian del secreto se una a tus futuras batallas hasta que se levante el bloqueo."
   },
   LanguageConfig_PasswordBattle_CN = {
     Text = "Batalla de contraseñas"
@@ -5423,7 +5558,7 @@ Cae en @2, cae en el solitario {s3}]]
     Text = "Reclamar inmediatamente tras la compra"
   },
   LanguageConfig_PreOrderPurchaseCountdownTips_CN = {
-    Text = "{S1} después no se puede comprar"
+    Text = "{s1} después no se puede comprar"
   },
   LanguageConfig_PreOrderPurchasedTips_CN = {
     Text = [[
@@ -5532,7 +5667,7 @@ Reclama todas las recompensas oportunamente]]
   },
   LanguageConfig_PvPReplayCode_Copy_CN = {Text = "Copiado"},
   LanguageConfig_PvPReplayCode_ErrorPaste_CN = {
-    Text = "Contenido de entrada no válido o caducado"
+    Text = "El contenido ingresado no es válido o ha caducado"
   },
   LanguageConfig_PvPReplayModeDisp1_CN = {
     Text = "Modo de pregrupo"
@@ -5556,10 +5691,10 @@ Reclama todas las recompensas oportunamente]]
     Text = "Sin registros de traphase"
   },
   LanguageConfig_PvPReplay_CheckBot_CN = {
-    Text = "No se pueden ver los detalles del oponente simulado"
+    Text = "No se puede ver los detalles del oponente simulado"
   },
   LanguageConfig_PvPTeamBuildChallengeNotFullTips_CN = {
-    Text = "Necesitas llenar la alineación antes de poder emparejarte"
+    Text = "Es necesario completar la formación para poder emparejarse"
   },
   LanguageConfig_PvPTeamBuildPanelSaveBtnText_CN = {Text = "En batalla"},
   LanguageConfig_PvPTeamMultiBuildTitle_CN = {
@@ -5588,7 +5723,7 @@ Reclama todas las recompensas oportunamente]]
     Text = "Publicar comentario"
   },
   LanguageConfig_PvpCollectCommentEditLabel_CN = {
-    Text = "Entrada máxima de {s1} caracteres"
+    Text = "Máximo {s1} caracteres"
   },
   LanguageConfig_PvpCollectCommentEditTimeOutTips_CN = {
     Text = "Los comentarios con más de 30 días no se pueden editar"
@@ -5597,7 +5732,7 @@ Reclama todas las recompensas oportunamente]]
     Text = "No se puede dar me gusta a los propios comentarios"
   },
   LanguageConfig_PvpCollectCommentPublishTime_CN = {
-    Text = "Lanzado en {s1}"
+    Text = "Publicado el {s1}"
   },
   LanguageConfig_PvpCollectCommentSortModePublishTime_CN = {Text = "Último"},
   LanguageConfig_PvpCollectCommentSortModeRecommend_CN = {Text = "Recomendar"},
@@ -5650,14 +5785,23 @@ Reclama todas las recompensas oportunamente]]
   },
   LanguageConfig_PvpMatchCanceling_CN = {Text = "Cancelando"},
   LanguageConfig_PvpMatchEmptyPvpTypeTips_CN = {
-    Text = "Por favor, selecciona al menos un modo antes de emparejar"
+    Text = "Por favor, selecciona al menos uno primero"
   },
   LanguageConfig_PvpOnlyKeeperSkillClickTips_CN = {
     Text = "Esta llave es exclusiva del «traphase» y actualmente no puede usarse en las investigaciones."
   },
+  LanguageConfig_PvpRecoverHideBtnText_CN = {Text = "Restaurar"},
   LanguageConfig_PvpRuleTipsCreationTitle_CN = {
     Text = "[Reliquia de modo de selección de rueda]"
   },
+  LanguageConfig_PvpSpectateExitBtn_CN = {
+    Text = "Salir del modo espectador"
+  },
+  LanguageConfig_PvpSpectateWaitTip_CN = {
+    Text = "Entrando en modo espectador..."
+  },
+  LanguageConfig_PvpSpectateWaitTitle_CN = {Text = "Espectar"},
+  LanguageConfig_PvpSpectateWatchingTip_CN = {Text = "Espectando"},
   LanguageConfig_PvpTaskViewTitle_CN = {
     Text = "Récord de ajedrez"
   },
@@ -5669,11 +5813,11 @@ Reclama todas las recompensas oportunamente]]
   },
   LanguageConfig_PvpVoiceName_PlayerEnter_CN = {Text = "Apertura"},
   LanguageConfig_PvpVoiceName_ReletedAwakerInEnemies_CN = {
-    Text = "Chat·Sobre{s1}"
+    Text = "Charla: Sobre {s1}"
   },
   LanguageConfig_PvpVoiceName_SkillReady_CN = {Text = "matanza"},
   LanguageConfig_QuantityHeld_CN = {
-    Text = "Cantidad en posesión: {s1}"
+    Text = "Ya poseído: {s1}"
   },
   LanguageConfig_QuestionnaireEmailSender_CN = {
     Text = "Oficina de administración de la Universidad de Mitag"
@@ -5813,9 +5957,6 @@ Reclama todas las recompensas oportunamente]]
   LanguageConfig_RankListPlayerLevel_CN = {
     Text = "Nivel/Experiencia del Guardián del Secreto"
   },
-  LanguageConfig_RankingPercentDesc_CN = {
-    Text = "[原文内容]"
-  },
   LanguageConfig_RateStrColored_CN = {
     Text = "Multiplicador <color=#5EF2FF>×{s1}</color>"
   },
@@ -5848,7 +5989,7 @@ Reclama todas las recompensas oportunamente]]
     Text = "Límite alcanzado, no se puede sintetizar"
   },
   LanguageConfig_ReadAllStr_CN = {
-    Text = "<Todo>Leído todo</Todo>"
+    Text = "TodoLeído todo"
   },
   LanguageConfig_RecClass_Description_Detail_CN = {
     Text = "· Si el equipo activa un Dominio recomendado, todos los Despertados en combate recibirán un aumento fijo en constitución, ataque y defensa"
@@ -5914,7 +6055,7 @@ Reclama todas las recompensas oportunamente]]
     Text = "Ha alcanzado el límite de uso de códigos similares"
   },
   LanguageConfig_RedemptionTips_10607_CN = {
-    Text = "Sistema ocupado, inténtelo de nuevo más tarde"
+    Text = "Sistema ocupado. Por favor, inténtalo de nuevo más tarde."
   },
   LanguageConfig_RedemptionTips_10608_CN = {
     Text = "El número o nombre del personaje que ingresó es incorrecto, por favor intente de nuevo"
@@ -5932,13 +6073,13 @@ Reclama todas las recompensas oportunamente]]
     Text = "No cumple con los requisitos para este código de recompensa"
   },
   LanguageConfig_RedemptionTips_200_CN = {
-    Text = "¡Intercambio exitoso! Por favor, revisa tu buzón más tarde"
+    Text = "¡Redención exitosa! Por favor, comprueba tu buzón en breve."
   },
   LanguageConfig_RedemptionTips_419_CN = {
     Text = "El código de intercambio no existe"
   },
   LanguageConfig_RedemptionTips_429_CN = {
-    Text = "Demasiadas solicitudes, inténtalo más tarde."
+    Text = "Acción demasiado frecuente. Por favor, inténtalo de nuevo más tarde."
   },
   LanguageConfig_RedemptionTips_430_CN = {
     Text = "Recompensa de código de intercambio no disponible"
@@ -6067,7 +6208,7 @@ Reclama todas las recompensas oportunamente]]
     Text = "Función de cambiar de género disponible después de {s1}"
   },
   LanguageConfig_RepairTipsContent_CN = {
-    Text = "La función de reparación eliminará todos los recursos del juego descargados. Al confirmar, se volverán a descargar.\nSe recomienda usar esta función solo si el juego no funciona correctamente o se cierra inesperadamente.\n¿Confirmar eliminación de recursos?"
+    Text = "Esto eliminará todos los recursos descargados del juego y los volverá a descargar tras la confirmación.\nEsta función solo se recomienda cuando el juego experimenta problemas como bloqueos o fallos al iniciarse correctamente.\n¿Confirmar la eliminación de recursos?"
   },
   LanguageConfig_RepairTipsTitle_CN = {
     Text = "Reparación de recursos"
@@ -6101,10 +6242,19 @@ Reclama todas las recompensas oportunamente]]
     Text = "Al usar, obtén <Blue:{s1}> Morfina"
   },
   LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN = {
-    Text = "Consume <Blue:{s1}> Plata, obtiene <Blue:{s2}> Morfina. Veces restantes para obtener hoy: <Blue:{s3}>"
+    Text = "Consume <Blue:{s1}> Núcleos de plata y obtén <Blue:{s2}> Morfina."
   },
   LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN = {
-    Text = "Cuantas más reposiciones diarias, más Plata se requiere"
+    Text = "Intentos restantes hoy: <Blue:{s3}>"
+  },
+  LanguageConfig_ReplenishEnergy_PayCountLimit_CN = {
+    Text = "Límite de compras alcanzado hoy"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewCountTip_CN = {
+    Text = "Cantidad de intercambios"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewTitle_CN = {
+    Text = "Intercambio rápido"
   },
   LanguageConfig_ReplenishEnergy_Supplement_CN = {
     Text = "Método de recarga"
@@ -6230,13 +6380,16 @@ Reclama todas las recompensas oportunamente]]
     Text = "En el evento \"Ritual previo al banquete\", coloca 1 carta \"Mezcla Especial de la Noche de Ofrendas\" en el mazo. \n\"Mezcla Especial de la Noche de Ofrendas\": Coste de Aritmética 1, aumenta temporalmente en un 10% la Probabilidad de Crítico y el Daño Crítico de todos los Despertados. Al jugar \"Mezcla Especial de la Noche de Ofrendas\", coloca 1 tipo de material dentro de ella, ¡para que obtenga permanentemente efectos específicos en esta batalla!"
   },
   LanguageConfig_Resonance_Group_Desc_x4_CN = {
-    Text = "En el evento \"Ilusión de Murphy\", coloca 3 \"Reflejos del Ciclo\" en el mazo.\nAl jugar \"Reflejos del Ciclo\", descubre un \"Efecto de Recuerdo\" para desatarlo, consume. Réplica: Todos los despertadores ganan 5 puntos de aliemus."
+    Text = "En el evento \"El Fantasma de Murphy\", coloca 3 \"Reflejo en bucle\" en el mazo.\nAl jugar \"Reflejo en bucle\", descubre un \"Efecto de Recuerdo\" para desatarlo, Agotar. Réplica: Todos los Cuerpos Despertados obtienen 5 Aliemus."
   },
   LanguageConfig_Resonance_Group_Desc_x5_CN = {
     Text = "Texto temporal, descripción de la función de Resonancia del Capítulo Cinco de las Estrellas."
   },
   LanguageConfig_Resonance_Group_Desc_x6_CN = {
     Text = "Texto de marcador, descripción de la función de Resonancia del capítulo seis de las estrellas."
+  },
+  LanguageConfig_Resonance_Group_Desc_x7_CN = {
+    Text = "Texto temporal, descripción de la función de resonancia del Capítulo 7 de las Estrellas."
   },
   LanguageConfig_Resonance_Group_Name_1_CN = {
     Text = "Canción infantil"
@@ -6370,7 +6523,7 @@ Reclama todas las recompensas oportunamente]]
     Text = "Elige 1 carta para grabar un sello"
   },
   LanguageConfig_SDKLogining_CN = {
-    Text = "Iniciando sesión en el Centro de Usuario..."
+    Text = "Iniciando sesión en el Centro de usuarios..."
   },
   LanguageConfig_SEWDResonance1_1_CN = {
     Text = "Obtén creación de culpa aleatoria"
@@ -6553,13 +6706,13 @@ Reclama todas las recompensas oportunamente]]
     Text = "Conexión interrumpida"
   },
   LanguageConfig_Server_Warn_10_CN = {
-    Text = "Dominio correspondiente no encontrado"
+    Text = "Dominio no encontrado"
   },
   LanguageConfig_Server_Warn_11_CN = {
     Text = "El evento en el dominio ha sido completado"
   },
   LanguageConfig_Server_Warn_12_CN = {
-    Text = "Error en el llenado del tipo de configuración del evento en el dominio"
+    Text = "Tipo de configuración del evento de Dominio incorrecto"
   },
   LanguageConfig_Server_Warn_13_CN = {
     Text = "El evento en el dominio no existe"
@@ -6680,7 +6833,7 @@ Reclama todas las recompensas oportunamente]]
   LanguageConfig_ShopConfirmExchange_CN = {
     Text = "Confirmar canje"
   },
-  LanguageConfig_ShopEnchantGiftText_CN = {Text = "Un regalo"},
+  LanguageConfig_ShopEnchantGiftText_CN = {Text = "Don"},
   LanguageConfig_ShopExchangeQuantity_CN = {
     Text = "Cantidad de intercambio"
   },
@@ -6717,6 +6870,9 @@ Reclama todas las recompensas oportunamente]]
     Text = "Altar de la Arena"
   },
   LanguageConfig_ShopName_ActivityShop20_CN = {
+    Text = "Fardo del buhonero"
+  },
+  LanguageConfig_ShopName_ActivityShop21_CN = {
     Text = "Texto temporal"
   },
   LanguageConfig_ShopName_ActivityShop2_CN = {
@@ -6796,7 +6952,7 @@ Reclama todas las recompensas oportunamente]]
     Text = "Intercambiar"
   },
   LanguageConfig_Shop_Now_Num_Goods_Str_CN = {
-    Text = "Cantidad: {s1}"
+    Text = "Ya poseído: {s1}"
   },
   LanguageConfig_Shop_Refresh_Cost_Text_CN = {
     Text = "Consume {s1} el sigilo negro"
@@ -6845,13 +7001,16 @@ Reclama todas las recompensas oportunamente]]
     Text = "Mejora de habilidad exitosa"
   },
   LanguageConfig_SkinTurntableActivityDesc1_CN = {
-    Text = "Robar <color=#e3c96e>{s1}</color> nuevamente para obtener la oportunidad de conseguir un atuendo fantasma de 4 estrellas"
+    Text = "La Ilusión de vestimenta puede caer en <color=#e3c96e>{s1}</color> tiradas más"
   },
   LanguageConfig_SkinTurntableActivityDesc2_CN = {
-    Text = "Este sorteo tiene un <color=#e3c96e>{s1}%</color> de probabilidad de obtener una prenda de sueño de 4 estrellas"
+    Text = "<color=#e3c96e>{s1}%</color> de probabilidad de obtener la Ilusión de vestimenta de 4 estrellas"
   },
   LanguageConfig_SkinTurntableActivityDesc3_CN = {
     Text = "Continúa robando para obtener los premios restantes"
+  },
+  LanguageConfig_SkinTurntableActivityOwnedTip_CN = {
+    Text = "Ya tienes «Caso de robo de dulces». Los duplicados se convertirán en «Núcleo de Retroceso del Alma» ×1."
   },
   LanguageConfig_SmallPotencyDesc_CN = {
     Text = "Iluminar secundario (obsoleto)"
@@ -7085,6 +7244,12 @@ Reclama todas las recompensas oportunamente]]
   LanguageConfig_SocializeOnLineState_Manual_CN = {
     Text = "Consultando el progreso académico..."
   },
+  LanguageConfig_SocializeOnLineState_PVPDraft_CN = {
+    Text = "Buscando partida de Fase de Duelo (Modo de selección de rueda)..."
+  },
+  LanguageConfig_SocializeOnLineState_PVPPreBuilt_CN = {
+    Text = "Buscando partida de Fase de Duelo (Modo de pregrupo)..."
+  },
   LanguageConfig_SocializeOnLineState_PVP_CN = {
     Text = "Jugando traphase"
   },
@@ -7238,6 +7403,12 @@ Reclama todas las recompensas oportunamente]]
   },
   LanguageConfig_StageInitialStateTitle_CN = {
     Text = "Efecto negativo"
+  },
+  LanguageConfig_StageMadnessDifficultTipsContent_CN = {
+    Text = "El camino adelante está lleno de peligros, con cosas que los humanos no pueden igualar.\nPrepárate bien y toma decisiones con cuidado.\nUn homenaje a aquellos que se atreven a desafiar la oscuridad y lo desconocido.\nQue la llave plateada guíe tu camino"
+  },
+  LanguageConfig_StageMadnessDifficultTipsTitle_CN = {
+    Text = "Advertencia"
   },
   LanguageConfig_StageOpenCountdownText_CN = {
     Text = "Se abre después de {s1}"
@@ -7424,7 +7595,7 @@ Reclama todas las recompensas oportunamente]]
     Text = "Cómo volverse más fuerte"
   },
   LanguageConfig_StrongerWay_CN = {
-    Text = "· Desbloquear \"Operación de Investigación\" 1-2: Normal para acceder a \"Ruinas de Disolución\", que otorga una gran cantidad de materiales de desarrollo para Despertadores. \n · Desbloquear \"Operación de Investigación\" 3-10: Normal para acceder a \"Existencia Trascendental\", que proporciona una cantidad sustancial de materiales para mejorar habilidades de Despertadores. \n · Desbloquear \"Nivel de Investigación\" 15 para acceder al \"Segundo Ciclo de Destino\", permitiendo equipar un segundo Ciclo para aumentar el poder de combate. \n · Desbloquear \"Nivel de Investigación\" 25 para acceder al \"Pacto Prohibido\", que proporciona un gran número de Pactos para mejorar las habilidades de los Despertadores."
+    Text = "·Pasar Capítulo 1-2 Normal para desbloquear: \"Ruinas de Fusión\", se pueden obtener materiales para el desarrollo del Despertado.\n·Pasar Capítulo 3-10 Normal para desbloquear: \"Existencia trascendental\", se pueden obtener materiales para la mejora de habilidades del Despertado.\n·Alcanzar Nivel de Guardián 15 para desbloquear: Segunda ranura de Rueda del destino.\n·Alcanzar Nivel de Guardián 25 para desbloquear: \"Registro Prohibido\", se pueden obtener Pactos, mejorando las habilidades del Despertado."
   },
   LanguageConfig_SubPlotAvgPreviewItemName_CN = {
     Text = "Resumen previo{s1}"
@@ -7486,7 +7657,7 @@ Tiempo restante:
     Text = "Iniciar selección"
   },
   LanguageConfig_SummonSelectAwakePanelDesc_CN = {
-    Text = "1. Chronos Mandate: El Guardián puede seleccionar 1 Despertador de la lista de Despertadores seleccionables en el Evento de Despertar de este período como el objetivo para el despertar dirigido.\n2. Rueda del Destino Recomendada: Después de seleccionar al Despertador, la Rueda del Destino recomendada para ese Despertador se seleccionará automáticamente.\n3. Probabilidad de Despertar AUMENTADA:\n· Cada vez que se obtiene un SSR a través del despertar, hay un 33.33% de probabilidad de que sea el Despertador SSR seleccionado o la Rueda del Destino recomendada para este período, y el Despertador y la Rueda recomendada compartirán la probabilidad AUMENTADA.\n· Si el SSR obtenido de este despertar no es el Despertador SSR seleccionado o la Rueda del Destino para este período, el siguiente SSR obtenido a través del despertar será definitivamente el Despertador SSR seleccionado o la Rueda del Destino para este período.\n· Si se obtiene el mismo ítem AUMENTADO a través del despertar dos veces seguidas, el próximo AUMENTADO obtenido a través del despertar será definitivamente otro ítem AUMENTADO para este período.\n4. Una vez que se seleccionen el Despertador y su Rueda del Destino recomendada, no se pueden cambiar para el despertar dirigido en este período."
+    Text = "1. Orden Cronológico:\nEl Guardián del Secreto puede elegir 1 Despertado de la lista de Despertados seleccionables en la Actividad de Despertar de este período como objetivo para el Despertar específico.\n2. Rueda del destino recomendada:\nUna vez seleccionado el Despertado, se seleccionará automáticamente la rueda del destino recomendada para ese Despertado.\n3. Probabilidad de Despertar UP:\nCada vez que se obtenga un SSR a través del Despertar, hay un 33.33% de probabilidad de que sea el Despertado SSR o la rueda del destino recomendada seleccionados para este período, y la probabilidad de Despertado y rueda del destino recomendada se repartirá equitativamente.\nSi el SSR obtenido no es el Despertado SSR o rueda del destino seleccionados para este período, el próximo SSR obtenido a través del Despertar será necesariamente el Despertado SSR o rueda del destino seleccionados para este período.\nSi en 2 Despertares consecutivos se obtiene el mismo objeto UP de este período, el próximo UP obtenido a través del Despertar será necesariamente otro objeto UP de este período.\n4. Una vez que se haya seleccionado el Despertado y su rueda del destino recomendada, no se podrá cambiar el objeto de Despertar específico en este período."
   },
   LanguageConfig_SummonSelectAwakerBtnUnClickTips_CN = {
     Text = "Selecciona primero un Despertado"
@@ -7568,7 +7739,7 @@ Tiempo restante:
     Text = "Una vez seleccionado, no se puede modificar en este período"
   },
   LanguageConfig_SummonType_17FinishSelect_CN = {
-    Text = "Confirmar selección"
+    Text = "Finalizar selección"
   },
   LanguageConfig_SummonType_17SelectPanelDesc_CN = {
     Text = "1. Despertar de Selección Múltiple: los Gardians del secreto pueden seleccionar 5 Despertados de la lista de Despertados disponibles en el evento de Despertar de Selección Múltiple de este período. Los Despertados seleccionados y sus Ruedas del Destino recomendadas servirán como la lista SSR para esta Actividad de Despertar.\n2. Cada vez que se obtenga un SSR mediante el Despertar, hay una probabilidad del 100% de que sea uno de los Despertados seleccionados o sus Ruedas del Destino recomendadas para este período.\n3. Una vez seleccionados los objetivos de tasa aumentada, los objetos de Despertar objetivo no pueden cambiarse durante este período."
@@ -7716,6 +7887,7 @@ Despertar activo]]
   LanguageConfig_TDJZMainDia1_CN = {
     Text = "La noche eterna se acerca, la luz redimida"
   },
+  LanguageConfig_TagRemaining_CN = {Text = "Restante"},
   LanguageConfig_TalentActivationConditionPrompt_CN = {
     Text = "Requiere cumplir condiciones de activación"
   },
@@ -8231,7 +8403,7 @@ Se puede incrustar en cualquier carta excepto cartas de habilidad, y aplicar efe
   },
   LanguageConfig_TrinketEquipped_CN = {Text = "Equipado"},
   LanguageConfig_TrinketFilterMainAttrTitle_CN = {
-    Text = "Atributo principal: (el atributo principal depende de la posición)"
+    Text = "Atributo principal"
   },
   LanguageConfig_TrinketFilterPartTitle_CN = {Text = "Ubicación"},
   LanguageConfig_TrinketFilterSubAttrTitle_CN = {
@@ -8522,10 +8694,10 @@ Se puede incrustar en cualquier carta excepto cartas de habilidad, y aplicar efe
     Text = "Haciendo fila para entrar al campus, por favor espera pacientemente"
   },
   LanguageConfig_WaitngTimeout2_CN = {
-    Text = "Esperando tiempo agotado..."
+    Text = "El tiempo de emparejamiento ha expirado..."
   },
   LanguageConfig_WaitngTimeout_CN = {
-    Text = "Esperando tiempo agotado..."
+    Text = "El tiempo de emparejamiento ha expirado..."
   },
   LanguageConfig_WakeFromSleep_CN = {
     Text = "¡Aquí voy!"
@@ -8667,7 +8839,7 @@ Se puede incrustar en cualquier carta excepto cartas de habilidad, y aplicar efe
     Text = "Estrellas de desafío alcanzadas"
   },
   LanguageConfig_WeeklyBossInstructions_CN = {
-    Text = "\n<Title:Count de Recompensas>\n·El conteo de recompensas se reinicia cada lunes a las 9 AM (GMT+8). Completar cualquier nivel de \"Dominio Arcano\" consumirá 1 conteo de recompensa para recibir la recompensa de tarea.\n·Los conteos de recompensa no utilizados no se llevarán a la siguiente semana.\n\n<Title:Recreación>\n·Desbloquear la recollection después de completar por primera vez el desafío de nivel \"Dominio Arcano\" consumirá 1 conteo de recompensa y otorgará directamente la recompensa de tarea.\n·Si se completa un nivel de alta dificultad con tres estrellas, el progreso de los niveles de dificultad inferior se marcará automáticamente como completado con tres estrellas."
+    Text = "\n<Title:Intentos de Recompensa>\nLos intentos de recompensa se reinician todos los lunes a las 9:00 (GMT+8). Al completar cualquier nivel de \"Existencia trascendental\" se consumirá 1 intento de recompensa para obtener la recompensa de la misión.\nLos intentos de recompensa no utilizados no se transferirán a la semana siguiente.\n\n<Title:Repetir>\nLa opción de Repetir se desbloqueará después de completar por primera vez el desafío del nivel de \"Existencia trascendental\". Repetir consumirá 1 intento de recompensa y otorgará directamente la recompensa de la misión.\nSi completas un nivel de alta dificultad con tres estrellas, el progreso de los niveles de dificultad más bajos se marcará automáticamente como completado con tres estrellas."
   },
   LanguageConfig_WeeklyBossRemainTimes_CN = {
     Text = "Esta semana\"Existencia trascendental\"veces restantes:<color={s1}>{s2}</color>/{s3}"
@@ -8712,7 +8884,7 @@ Se puede incrustar en cualquier carta excepto cartas de habilidad, y aplicar efe
   },
   LanguageConfig_WorldstageShopRelicStrengthTitle_CN = {Text = "Ritual"},
   LanguageConfig_WorldstageShopRelicStrength_CN = {
-    Text = "Gasta sigilo negro para mejorar una reliquia de plata a oro. Cada mejora requiere más sigilo negro."
+    Text = "Mejora las Creaciones de plata a oro con Marcas Negras. El coste aumenta tras cada mejora."
   },
   LanguageConfig_XLMainDia1_CN = {
     Text = "Hm, solo ustedes"
@@ -8754,10 +8926,10 @@ Se puede incrustar en cualquier carta excepto cartas de habilidad, y aplicar efe
     Text = "Se detectó comportamiento inapropiado, por favor contacte al servicio al cliente en [Entrada de servicio al cliente] para apelar"
   },
   LanguageConfig_risk_error_msg_maliciousEnv_CN = {
-    Text = "Error en el dispositivo o red, inténtalo más tarde"
+    Text = "Se ha detectado un problema en el dispositivo o en la red. Por favor, inténtalo de nuevo más tarde."
   },
   LanguageConfig_risk_error_msg_requestLimit_CN = {
-    Text = "Sistema ocupado, inténtelo más tarde"
+    Text = "El sistema está ocupado. Por favor, inténtalo de nuevo más tarde."
   },
   LanguageConfig_setUp_CN = {
     Text = "Configuración"
@@ -8790,7 +8962,7 @@ Se puede incrustar en cualquier carta excepto cartas de habilidad, y aplicar efe
   LanguageConfig_statistic_state_concept_sacrifice_CN = {
     Text = "Ritual de sacrificio"
   },
-  LanguageConfig_statistic_type_filter_block_CN = {Text = "Escudo"},
+  LanguageConfig_statistic_type_filter_block_CN = {Text = "Blindaje"},
   LanguageConfig_statistic_type_filter_damage_CN = {Text = "Daño"},
   LanguageConfig_statistic_type_filter_heal_CN = {Text = "Curar"},
   LanguageConfig_test_api_a1_CN = {

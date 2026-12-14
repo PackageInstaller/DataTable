@@ -59,8 +59,7 @@ function PVPBattleRoleStateUI:BindState(binder)
   binder:BindToRaw(function()
     self:DelayUpdateStateList()
   end, function()
-    do return self.roleData.GetBlock end
-    return self.roleData.GetBlock, self.roleData
+    return self.roleData:GetBlock()
   end)
   self:BindClickAreaToMonsterShape()
   self:DelayUpdateStateList()

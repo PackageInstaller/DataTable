@@ -50,8 +50,7 @@ function PopupTutorialAvgComp:CheckPopup()
 end
 
 function PopupTutorialAvgComp:_OnBusySafetyCheck()
-  do return AvgStoryManager.Instance.IsPlaying end
-  return AvgStoryManager.Instance.IsPlaying, AvgStoryManager.Instance
+  return AvgStoryManager.Instance:IsPlaying()
 end
 
 return PopupTutorialAvgComp

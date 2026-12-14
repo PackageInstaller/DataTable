@@ -53,10 +53,7 @@ function M.new(name, sparams)
     })
   end
   parse_params(params, sparams)
-  do return mod.new, params.file_pattern end
-  return mod.new, params.file_pattern, params, mod.default_params, [[
-
-	]], table.concat(errs, "\n"), errs, "\n", s(name)
+  return mod.new(params.file_pattern, params)
 end
 
 local default_bucket = {type = "console"}
@@ -67,8 +64,7 @@ function M.set_default(bucket)
 end
 
 function M.get_default()
-  do return M.new, default_bucket.type end
-  return M.new, default_bucket.type, default_bucket.conf
+  return M.new(default_bucket.type, default_bucket.conf)
 end
 
 return M

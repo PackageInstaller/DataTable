@@ -45,10 +45,19 @@ function StageExitPanelManager:SetDisabled()
   self.isEnabled = false
 end
 
+function StageExitPanelManager:SetDeferTownMainPanel(defer)
+  self._deferTownMainPanel = defer and true or false
+end
+
+function StageExitPanelManager:ShouldOpenTownMainPanelOnEnter()
+  return not self._deferTownMainPanel
+end
+
 function StageExitPanelManager:Clear()
   table.clear(self.panelOrCallbackQueue)
   self.lastUrl = nil
   self.isExitStage = false
+  self._deferTownMainPanel = false
   CopyBackJumpUtils.Reset()
 end
 
@@ -196,10 +205,16 @@ end
 function StageExitPanelManager:FinishExitPanelQueue()
   print("-------------finish exit panel stack")
   self.isExitStage = false
+  self._deferTownMainPanel = false
   if not CopyBackJumpUtils.needStackJump then
     SceneMgr.Instance:EnterTown(true)
     if not UIManager.Instance:GetWindow(Urls.MainPanel) then
       UIManager.Instance:Reopen(Urls.MainPanel)
+    else
+      local mainPanel = UIManager.Instance:GetWindow(Urls.MainPanel)
+      if mainPanel and not mainPanel.isRendering then
+        mainPanel:SetRendered(true)
+      end
     end
   end
 end
@@ -256,18 +271,23 @@ function StageExitPanelManager:PushWhenWorldStageRecover(stageTid)
 end
 
 function StageExitPanelManager:PushWhenMainCopyExit(stageTid)
+  local stageGroupTid = CopyDataUtils.GetStageGroupId(stageTid)
+  if not CopyController.Instance:ShouldOpenTownMainPanelOnMainCopyExit(stageGroupTid) then
+    self:SetDeferTownMainPanel(true)
+  end
   StageExitPanelManager.Instance:PushOnlyCallback(function()
-    local stageGroupTid = CopyDataUtils.GetStageGroupId(stageTid)
-    if not UIManager.Instance.GetWindow(Urls.MainPanel) then
+    if CopyController.Instance:ShouldOpenTownMainPanelOnMainCopyExit(stageGroupTid) and not UIManager.Instance:GetWindow(Urls.MainPanel) then
       UIManager.Instance:Reopen(Urls.MainPanel)
     end
     if PlayerDataUtils.IsFirstTimeOpenNextStageChapter() then
+      self:SetDeferTownMainPanel(false)
       return
     end
     local cb = CopyController.Instance:GetBattleFinishJumper(stageGroupTid)
     if cb then
       cb()
     end
+    self:SetDeferTownMainPanel(false)
   end, false)
 end
 

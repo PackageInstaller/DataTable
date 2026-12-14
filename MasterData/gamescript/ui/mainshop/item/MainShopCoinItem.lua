@@ -14,16 +14,14 @@ function MainShopCoinItem:OnBind(binder)
     if -1 == itemId then
       return 0
     end
-    do return ItemDataUtils.GetItemNum end
-    return ItemDataUtils.GetItemNum, itemId
+    return ItemDataUtils.GetItemNum(itemId)
   end)
   binder:BindToImage(self.ui.Icon_Money, function()
     local itemId = self.itemId.value
     if -1 == itemId then
       return ""
     end
-    do return ItemDataUtils.GetIcon end
-    return ItemDataUtils.GetIcon, itemId
+    return ItemDataUtils.GetIcon(itemId)
   end)
   binder:SetActive(self.ui.Btn_Arithmetic_Add, self.callBack ~= nil)
   binder:BindButtonClick(self.ui.Btn_Arithmetic_Add, System.fn(self, self.OnBtnAddClick))

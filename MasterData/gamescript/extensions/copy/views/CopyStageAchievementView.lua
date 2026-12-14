@@ -25,11 +25,9 @@ function CopyStageAchievementView:OnEnterView()
     end
     return #self.stageAchieveList
   end, function(view, index)
-    do return self.StageAchieveCellByIndex, self, view end
-    return self.StageAchieveCellByIndex, self, view, index
+    return self:StageAchieveCellByIndex(view, index)
   end, function(view, index)
-    do return self.StageAchieveCellSize, self, view end
-    return self.StageAchieveCellSize, self, view, index
+    return self:StageAchieveCellSize(view, index)
   end)
   self:_RefreshUI()
   self:_RefreshOnekeyBtnState()

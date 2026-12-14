@@ -2,18 +2,15 @@ local function createMainShopPanelState()
   local state = {}
   
   function state.showShopItemList()
-    do return MainShopDataUtils.GetShopItemList end
-    return MainShopDataUtils.GetShopItemList, state.curShopType
+    return MainShopDataUtils.GetShopItemList(state.curShopType)
   end
   
   function state.battlePassCountDown()
     local endCountDown = BattlePassDataUtils.GetEndCountDown()
     if endCountDown then
-      do return LT.Text end
-      return LT.Text, endCountDown
+      return LT.Text(endCountDown)
     else
-      do return LT.Text end
-      return LT.Text, ""
+      return LT.Text("")
     end
   end
   
@@ -21,8 +18,7 @@ local function createMainShopPanelState()
   state.curShopType = nil
   
   function state.shopTypeId()
-    do return MainShopDataUtils.GetShopTypeIDByTag end
-    return MainShopDataUtils.GetShopTypeIDByTag, state.curShopType
+    return MainShopDataUtils.GetShopTypeIDByTag(state.curShopType)
   end
   
   function state.currencyList()
@@ -34,8 +30,7 @@ local function createMainShopPanelState()
   end
   
   function state.productList()
-    do return SdkMgr.Instance.GetProductList end
-    return SdkMgr.Instance.GetProductList, SdkMgr.Instance
+    return SdkMgr.Instance:GetProductList()
   end
   
   function state.moonCardSdkData()

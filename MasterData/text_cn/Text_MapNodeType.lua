@@ -41,6 +41,12 @@ local Text_MapNodeType = readonly({
   MapNodeType_149067_Name = {
     Text = "上现蜃景"
   },
+  MapNodeType_151501_Desc = {
+    Text = "银钥将你指引向此地，与存在于此之物共鸣吧。"
+  },
+  MapNodeType_151501_Name = {
+    Text = "上现蜃景"
+  },
   MapNodeType_18391_Desc = {
     Text = "危险还是机遇，取决于你的抉择。"
   },

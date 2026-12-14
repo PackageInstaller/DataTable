@@ -105,8 +105,7 @@ end
 
 function NetworkMgr:Call(_, protoCommand, msg)
   RpcMgr.Instance:Call(protoCommand, msg, RpcCallback, corunning())
-  do return end
-  return coyield, RpcMgr.Instance, protoCommand, msg, RpcCallback, corunning()
+  return coyield()
 end
 
 function NetworkMgr:Send(_, protoCommand, msg)

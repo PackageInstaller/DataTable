@@ -180,12 +180,10 @@ end
 function TaskParentChildPage:InitAllBtnComp()
   self.binder:BindButtonClick(self.ui.Btn_Get, System.fn(self, self.FatherTaskClickCb))
   self.binder:BindToText(self.ui.Text_Normal_Get, function()
-    do return LT.Text end
-    return LT.Text, "TaskAward_Btn_Completed"
+    return LT.Text("TaskAward_Btn_Completed")
   end)
   self.binder:BindToText(self.ui.Text_Disable_Get, function()
-    do return LT.Text end
-    return LT.Text, "TaskAward_Btn_Completed"
+    return LT.Text("TaskAward_Btn_Completed")
   end)
   self:SetReceiveState(CommonDefine.BtnType.Normal)
   self.binder:BindButtonClick(self.ui.Btn_Click_UP, System.fn(self, self.PreviousClickCb))
@@ -343,17 +341,14 @@ function TaskParentChildPage:BindFatherAwardGroup(binder)
         if itemCfg.Type == "DropItem" then
           return ""
         end
-        do return StrUtils.NumberConvert end
-        return StrUtils.NumberConvert, data.num
+        return StrUtils.NumberConvert(data.num)
       end)
       binder:BindToImage(itemRes.Icon_Article, function()
-        do return ItemDataUtils.GetItemIcon end
-        return ItemDataUtils.GetItemIcon, data.tid
+        return ItemDataUtils.GetItemIcon(data.tid)
       end)
       binder:BindToImage(itemRes.Image_Quality, function()
         local config = DT.Item[data.tid]
-        do return ItemDataUtils.GetCommonItemBottomQualityFrame, config end
-        return ItemDataUtils.GetCommonItemBottomQualityFrame, config, itemRes.Image_Bg_Black
+        return ItemDataUtils.GetCommonItemBottomQualityFrame(config, itemRes.Image_Bg_Black)
       end)
       binder:BindLongPressButton(itemRes.Btn_Click, function()
       end, function()
@@ -380,8 +375,7 @@ function TaskParentChildPage:GetFirstUnCompleteFatherChapter()
     end
     rst = rst + 1
   end
-  do return math.min, rst end
-  return math.min, rst, #self.taskCareerGroupData, pairs(self.taskCareerGroupData)
+  return math.min(rst, #self.taskCareerGroupData)
 end
 
 function TaskParentChildPage:OnOpen()

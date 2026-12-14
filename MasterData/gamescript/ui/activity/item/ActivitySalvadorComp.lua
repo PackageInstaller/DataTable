@@ -45,10 +45,9 @@ function ActivitySalvadorComp:BindDonationBoxEntrance(binder)
   end
   binder:SetText(self.ui.Text_Fundraising, DonationBoxModel.Instance:GetBoxName(self.produceTid))
   binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_1, nil, nil, function()
-    do return RedPointDataUtils.GetDonationBoxRed end
-    return RedPointDataUtils.GetDonationBoxRed, {
+    return RedPointDataUtils.GetDonationBoxRed({
       self.produceTid
-    }, self.produceTid
+    })
   end))
   binder:BindZ1Button(self.ui.Btn_Limit_1, System.fn(self, self._OnClickDonationBox))
   binder:BindEvent(EventMgr.Instance.OnDonationBoxDataUpdate, function()
@@ -165,8 +164,7 @@ function ActivitySalvadorComp:BindShopItem()
       local moneyItemCfg = showMoneyId and ItemDataUtils.GetItemConfig(showMoneyId)
       if moneyItemCfg and imageGo and numTextGo then
         self.binder:BindToText(numTextGo, function()
-          do return ItemDataUtils.GetItemNum end
-          return ItemDataUtils.GetItemNum, showMoneyId
+          return ItemDataUtils.GetItemNum(showMoneyId)
         end)
         self.binder:SetImageSync(imageGo, ItemDataUtils.GetIcon(showMoneyId))
       end

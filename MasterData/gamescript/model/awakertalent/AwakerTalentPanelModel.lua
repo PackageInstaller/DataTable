@@ -6,8 +6,7 @@ local function createAwakerTalentPanelState()
   state.curList = {}
   
   function state.allTalentList()
-    do return end
-    return TalentDataUtils.GetALLTalents, nil
+    return TalentDataUtils.GetALLTalents()
   end
   
   return state
@@ -25,8 +24,7 @@ local function createAwakerTalentPanelViews(data)
   end
   
   function views:GetActiveNumStr()
-    do return string.format, "%s/%s", TalentDataUtils.GetActiveNum(), tostring(#data.allTalentList) end
-    return string.format, "%s/%s", TalentDataUtils.GetActiveNum(), tostring(#data.allTalentList)
+    return string.format("%s/%s", TalentDataUtils.GetActiveNum(), tostring(#data.allTalentList))
   end
   
   return views

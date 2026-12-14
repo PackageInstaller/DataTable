@@ -38,10 +38,9 @@ function ActivityTwentyFourComp:BindDonationBoxEntrance(binder)
   end
   binder:SetText(self.ui.Text_Fundraising, DonationBoxModel.Instance:GetBoxName(self.produceTid))
   binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_1, nil, nil, function()
-    do return RedPointDataUtils.GetDonationBoxRed end
-    return RedPointDataUtils.GetDonationBoxRed, {
+    return RedPointDataUtils.GetDonationBoxRed({
       self.produceTid
-    }, self.produceTid
+    })
   end))
   binder:BindZ1Button(self.ui.Btn_Limit_1, System.fn(self, self._OnClickDonationBox))
   binder:BindEvent(EventMgr.Instance.OnDonationBoxDataUpdate, function()
@@ -58,8 +57,6 @@ function ActivityTwentyFourComp:BindDonationBoxEntrance(binder)
     if not isDonationBoxActive then
       return
     end
-    local isFullReward = DonationBoxModel.Instance:IsReachMaxReward(self.produceTid)
-    self.ui.Image_Max:SetActive(isFullReward)
     self.ui.Text_C_Fill_Up:SetActive(not isFullReward)
     self.ui.Text_Fill_Up_Time:SetActive(not isFullReward)
     if isFullReward then
@@ -140,8 +137,7 @@ function ActivityTwentyFourComp:BindShopItem()
       currencyIconObj:SetActive(isValidCurrency)
       if isValidCurrency then
         binder:BindToText(currencyTextObj, function()
-          do return ItemDataUtils.GetItemNum end
-          return ItemDataUtils.GetItemNum, currencyTid
+          return ItemDataUtils.GetItemNum(currencyTid)
         end)
         binder:SetImageSync(currencyIconObj, ItemDataUtils.GetIcon(currencyTid))
       end
@@ -164,7 +160,7 @@ function ActivityTwentyFourComp:BindShopItem()
     return valueTable
   end)
   self.binder:BindZ1Button(self.ui.Btn_Shop, function()
-    ShopController.Instance:OpenActivityShopView(self.activityTid)
+    MainShopController.Instance:OpenActivityShopView(self.activityTid)
   end)
   self.binder:BindComponent(RedDotComponent(self.ui.Red_Shop, nil, nil, System.fn(self, self._RedFunc)))
 end
@@ -192,8 +188,7 @@ end
 
 function ActivityTwentyFourComp:_RedFunc()
   local shopTypeList = ShopExtModel.Instance:GetShopTypeListByActivityTid(self.activityTid)
-  do return RedPointDataUtils.GetShopRedByShopTypes end
-  return RedPointDataUtils.GetShopRedByShopTypes, shopTypeList
+  return RedPointDataUtils.GetShopRedByShopTypes(shopTypeList)
 end
 
 function ActivityTwentyFourComp:OnOpenAnim(callback)

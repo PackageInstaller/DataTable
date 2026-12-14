@@ -656,8 +656,7 @@ function M.set_cloud_info(_key, _value)
 end
 
 function M.get_cloud_mode()
-  do return end
-  return cloud_config.get_cloud_mode, nil
+  return cloud_config.get_cloud_mode()
 end
 
 local function login_begin_handler(_vendor_name)
@@ -939,8 +938,7 @@ end
 function M.get_cloud_static_config()
   E.LOG.debug(TAG, "get_cloud_static_config begin")
   local cur_vendor = find_cloud_vendor()
-  do return end
-  return cur_vendor.get_cloud_static_config, "get_cloud_static_config begin"
+  return cur_vendor.get_cloud_static_config()
 end
 
 function M.get_cloud_server_config()

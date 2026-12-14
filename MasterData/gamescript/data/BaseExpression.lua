@@ -25,8 +25,7 @@ function BaseExpression:InitGetter()
           local func = preMt.__index[key]
           if func then
             func = System.fn(self, func)
-            do return end
-            return func, self, func, string.format("表达式访问属性:%s, 值:%s", key, attrValue)
+            return func()
           else
             return 0
           end

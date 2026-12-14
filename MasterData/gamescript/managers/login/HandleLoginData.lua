@@ -5,6 +5,9 @@ return function(loginResponseData)
   end
   local playerProfileData = loginResponseData.playerProfile
   DiamondShopDataUtils.SetDiamondExchangeStates(playerProfileData.Recharge)
+  if playerProfileData.Recharge then
+    MainShopDataUtils.OnRefreshChargeData(playerProfileData.Recharge)
+  end
   PlayerDataUtils.InitBaseData(playerProfileData.base)
   CareerLevelModel.Instance:UpdateBySvrData(playerProfileData.base.careerReward)
   if playerProfileData.itembag then

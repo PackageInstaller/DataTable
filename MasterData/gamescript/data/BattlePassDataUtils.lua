@@ -113,7 +113,7 @@ function BattlePassDataUtils.LoadServerData(svrData)
     BattlePassDataUtils.SetDailyNotGainExtraReward(svrData.dailyNotGainExtraReward)
   end
   BattlePassDataUtils.UpdateRewardList()
-  GlobalDispatcher:Dispatch(NotifyId.OnBattlePassDataChanged)
+  GlobalDispatcher:Dispatch(NotifyId.OnMainShopBattlePassDataChanged)
 end
 
 function BattlePassDataUtils.OnSyncBPData(svrData)
@@ -152,7 +152,7 @@ function BattlePassDataUtils.OnSyncBPData(svrData)
     BattlePassDataUtils.SetDailyNotGainExtraReward(svrData.dailyNotGainExtraReward)
   end
   BattlePassDataUtils.UpdateRewardList()
-  GlobalDispatcher:Dispatch(NotifyId.OnBattlePassDataChanged)
+  GlobalDispatcher:Dispatch(NotifyId.OnMainShopBattlePassDataChanged)
 end
 
 function BattlePassDataUtils.OpenLevelUpTips(numLevel)
@@ -230,17 +230,14 @@ end
 function BattlePassDataUtils.GetBpPriceList(bpTid)
   local isDoubleEx = BattlePassDataUtils.IsDoubleExBP(bpTid)
   if isDoubleEx then
-    do return DT.GetOriginalConstant end
-    return DT.GetOriginalConstant, "DoubleExBPPriceList"
+    return DT.GetOriginalConstant("DoubleExBPPriceList")
   end
-  do return DT.GetOriginalConstant end
-  return DT.GetOriginalConstant, "BPPriceList"
+  return DT.GetOriginalConstant("BPPriceList")
 end
 
 function BattlePassDataUtils.IsDoubleExBP(bpTid)
   bpTid = bpTid or BattlePassDataUtils.GetTid()
-  do return BattlePassCfgUtils.GetCfgField, "IFDoubleEx" end
-  return BattlePassCfgUtils.GetCfgField, "IFDoubleEx", bpTid
+  return BattlePassCfgUtils.GetCfgField("IFDoubleEx", bpTid)
 end
 
 function BattlePassDataUtils.ExecuteBuyBp(key, callback, withPreview, price)
@@ -486,8 +483,7 @@ function BattlePassDataUtils.GetStartCountDown()
   if startTs > curTs then
     local openCountDown = startTs - curTs
     local d, h = TimeUtils.ConvertTime(openCountDown)
-    do return LT.Textf, "BPOpenPreviewTxt", d end
-    return LT.Textf, "BPOpenPreviewTxt", d, h
+    return LT.Textf("BPOpenPreviewTxt", d, h)
   end
   return nil
 end
@@ -515,11 +511,9 @@ function BattlePassDataUtils.GetEndCountDown()
     local openCountDown = endTs - curTs
     local d, h, m = TimeUtils.ConvertTime(openCountDown)
     if openCountDown >= 86400 then
-      do return LT.Textf, "BattlePassLeftTimeMore", d end
-      return LT.Textf, "BattlePassLeftTimeMore", d, h
+      return LT.Textf("BattlePassLeftTimeMore", d, h)
     end
-    do return LT.Textf, "BattlePassLeftTimeLess", h end
-    return LT.Textf, "BattlePassLeftTimeLess", h, m
+    return LT.Textf("BattlePassLeftTimeLess", h, m)
   end
 end
 
@@ -623,8 +617,7 @@ function BattlePassDataUtils.GetRewardMap()
 end
 
 function BattlePassDataUtils.GetExp()
-  do return math.min, BattlePassData.exp, BattlePassDataUtils.GetLevelUpExp() end
-  return math.min, BattlePassData.exp, BattlePassDataUtils.GetLevelUpExp()
+  return math.min(BattlePassData.exp, BattlePassDataUtils.GetLevelUpExp())
 end
 
 function BattlePassDataUtils.GetWeeklyExp()

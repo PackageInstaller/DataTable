@@ -310,8 +310,7 @@ function M.write_file(full_path, filedata, append, is_b64)
   if E.is_support_function(CC.NATIVE_SUPPORT_FUNCTION_NAMES.MAKE_DIRS) then
     E.File.make_dirs(parent_path)
   end
-  do return M._do_write_file, full_path, filedata, append end
-  return M._do_write_file, full_path, filedata, append, is_b64
+  return M._do_write_file(full_path, filedata, append, is_b64)
 end
 
 return M

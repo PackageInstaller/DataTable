@@ -10,7 +10,7 @@ local Text_CollectionHall = readonly({
     Text = "Everburning Vex"
   },
   CollectionHall_100442_Desc = {
-    Text = "Born into a wealthy human merchant family, yet coursing through his veins was the blood of a ghoul. This dual heritage granted him a unique talent—the ability to perceive a world invisible to ordinary people. A world mad and absurd, painted in dazzling, intoxicating colours.\nWithout hesitation, Pickman chose to record everything he saw with his brush. He immersed himself completely, honing his skills until his artistry became superlative.\nMainstream aesthetics rejected Pickman utterly; no one could accept his insane visions. Though often saddened by this isolation, he never surrendered.\nIn the end, Pickman embraced Dissolution, awakening the ghoul blood within him fully. He left the human world behind and journeyed to the royal city of the ghouls. One day, he would unveil the fantastic and maddening splendors of the true world to all."
+    Text = "<Title:Introduction>\nBorn into a wealthy human merchant family, yet coursing through his veins was the blood of a ghoul. This dual heritage granted him a unique talent—the ability to perceive a world invisible to ordinary people. A world mad and absurd, painted in dazzling, intoxicating colours.\nWithout hesitation, Pickman chose to record everything he saw with his brush. He immersed himself completely, honing his skills until his artistry became superlative.\nMainstream aesthetics rejected Pickman utterly; no one could accept his insane visions. Though often saddened by this isolation, he never surrendered.\nIn the end, Pickman embraced Dissolution, awakening the ghoul blood within him fully. He left the human world behind and journeyed to the royal city of the ghouls. One day, he would unveil the fantastic and maddening splendors of the true world to all."
   },
   CollectionHall_100442_LockTip = {
     Text = "Awaken \"Pickman\""
@@ -22,7 +22,7 @@ Let worries fade and weariness drift away on the smoke.
 Here by the warming flames, we rest awhile.]]
   },
   CollectionHall_100458_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Everburning Vex\""
+    Text = "Clear Psyche Deepdive \"Everburning Vex\""
   },
   CollectionHall_100458_Title = {
     Text = "Fireside Respite"
@@ -33,7 +33,7 @@ Burn, burn, let all that is yours be consumed in flames.
 Then, in the boundless fire, let the funeral for you and this world commence!]]
   },
   CollectionHall_100459_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Everburning Vex\""
+    Text = "Clear Psyche Deepdive \"Everburning Vex\""
   },
   CollectionHall_100459_Title = {
     Text = "Funeral in Flames"
@@ -47,19 +47,19 @@ By my name, Kathigu-Ra!
 Now I bring the dawn!"]]
   },
   CollectionHall_100460_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Everburning Vex\""
+    Text = "Clear Psyche Deepdive \"Everburning Vex\""
   },
   CollectionHall_100460_Title = {
     Text = "The Dawn That Burns All"
   },
   CollectionHall_100461_Desc = {
     Text = [[
-The frenzied whirl in kaleidoscope frenzy: that sweet rot of plague and corpses their sacred perfume.
+The frenzied whirl in kaleidoscope craze: that sweet rot of plague and corpses their sacred perfume.
 Across a sea of the doomed, you raise your glass in a toast to her:
 If death is inevitable, then let us gladly waltz into its embrace; at the dance's final step, we shall fall together through the waiting jaws of hell.]]
   },
   CollectionHall_100461_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Feast of Flames\" (Hard)"
+    Text = "Clear Psyche Deepdive \"Feast of Flames\": Hard"
   },
   CollectionHall_100461_Title = {
     Text = "Wine, Flowers, and Glorious Death"
@@ -70,7 +70,7 @@ Long, long ago, she was the sole monarch of the universe, and all that was seen 
 Long, long after, her eyes beheld only endless dust, and all that remained in her grasp was desolation and silence.]]
   },
   CollectionHall_100462_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Feast of Flames\""
+    Text = "Clear Psyche Deepdive \"Feast of Flames\""
   },
   CollectionHall_100462_Title = {
     Text = "Queen of Desolation"
@@ -83,7 +83,7 @@ All living things upon this land must kneel at her feet, reverently chanting her
 Drown yourself in the Queen's ball, and then descend with her into the eternal black flames.]]
   },
   CollectionHall_100463_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Feast of Flames\""
+    Text = "Clear Psyche Deepdive \"Feast of Flames\""
   },
   CollectionHall_100463_Title = {
     Text = "A Toast to Death"
@@ -94,7 +94,7 @@ If but one final act remains before the end, she muses, let it be a dance. Let m
 She demands this much: when the world comes to an end, let its last reflection in her eyes a shimmering haze of gold.]]
   },
   CollectionHall_100464_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Feast of Flames\" (Hard)"
+    Text = "Clear Psyche Deepdive \"Feast of Flames\": Hard"
   },
   CollectionHall_100464_Title = {
     Text = "Masquerade with Plague"
@@ -106,7 +106,7 @@ Her memories have been fading into false dreams: visions of herself seated amids
 And when even that dream is on the verge of dissolving away, the flute-playing envoy emerges from the mist, guiding her toward the path of the departed.]]
   },
   CollectionHall_100465_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Feast of Flames\""
+    Text = "Clear Psyche Deepdive \"Feast of Flames\""
   },
   CollectionHall_100465_Title = {
     Text = "Reflection in the Lake"
@@ -115,7 +115,7 @@ And when even that dream is on the verge of dissolving away, the flute-playing e
     Text = "From the eternal stars, the ever-burning Presence opens Its eyes once more, pouring undying power upon this turbid, tainted, yet beautifully azure world: a planet as radiantly blue as when the sky-devouring sun first descended upon it, four billion years ago."
   },
   CollectionHall_100466_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Everburning Vex\""
+    Text = "Clear Psyche Deepdive \"Everburning Vex\""
   },
   CollectionHall_100466_Title = {
     Text = "Four Billion Years' Reunion"
@@ -143,13 +143,13 @@ And when even that dream is on the verge of dissolving away, the flute-playing e
     Text = "Complete Free Draw in Event: \"Trick or Treat\""
   },
   CollectionHall_117957_Title = {
-    Text = "Candy Ghost's Story"
+    Text = "Ghost Story Time"
   },
   CollectionHall_117958_Desc = {
     Text = "She drifts beyond memory and the past, passing through the silt of death and life to be reunited with you in silence."
   },
   CollectionHall_117958_LockTip = {
-    Text = "Complete Stage 7-19"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   CollectionHall_117958_Title = {
     Text = "Reunion in the Coffin"
@@ -158,7 +158,7 @@ And when even that dream is on the verge of dissolving away, the flute-playing e
     Text = "Poetry, emotion, memory, morality... all are burdens. It's a truth poets never seem to grasp."
   },
   CollectionHall_117959_LockTip = {
-    Text = "Complete Special Ops: \"Rose's Abode\" (Hard)"
+    Text = "Complete Special Ops: \"Rose's Abode\": Hard"
   },
   CollectionHall_117959_Title = {
     Text = "Cité Festival"
@@ -169,7 +169,7 @@ She insisted on performing alone, or she'd put a bullet in you.
 Anyway, she ended up with a good student and a wolf in row.]]
   },
   CollectionHall_117960_LockTip = {
-    Text = "Complete Dreamscape: \"See You in Neverland\""
+    Text = "Clear Dreamscape \"See You in Neverland\""
   },
   CollectionHall_117960_Title = {
     Text = "A Monodrama"
@@ -181,7 +181,7 @@ A bridge between madness and reality, built from color and art!
 Only we are here. Only we can see the truth!]]
   },
   CollectionHall_117961_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Ghastly Canvas\""
+    Text = "Clear Psyche Deepdive \"Ghastly Canvas\""
   },
   CollectionHall_117961_Title = {
     Text = "Welcome, Avery!"
@@ -192,7 +192,7 @@ She thinks, <Italic:With every line of poetry I write, a petal will grow.>
 She nourishes the words with her life; once the final poem is complete, they will be able to return to the garden of the past.]]
   },
   CollectionHall_117962_LockTip = {
-    Text = "Complete Special Ops: \"Rose's Abode\" (Hard)"
+    Text = "Complete Special Ops: \"Rose's Abode\": Hard"
   },
   CollectionHall_117962_Title = {Text = "Final Poem"},
   CollectionHall_117963_Desc = {
@@ -202,7 +202,7 @@ Say goodbye to him, but do not forget Him.
 He will remind you, He will watch you: that madman, that genius painter, and the moon hanging high in the night sky.]]
   },
   CollectionHall_117963_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Ghastly Canvas\""
+    Text = "Clear Psyche Deepdive \"Ghastly Canvas\""
   },
   CollectionHall_117963_Title = {
     Text = "To the Other Side"
@@ -211,7 +211,7 @@ He will remind you, He will watch you: that madman, that genius painter, and the
     Text = "Sing! Dance! As mead and milk mingle by the firelight, The End is drawing near.\nClimb with your feet, intertwine your arms, kiss each other's necks—Reproduce! Procreate! For under the protection of the Mother Tree, a remnant of our descendants will one day find mercy!"
   },
   CollectionHall_117964_LockTip = {
-    Text = "Complete Stage 7-19"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   CollectionHall_117964_Title = {
     Text = "Reproduce! Procreate!"
@@ -220,7 +220,7 @@ He will remind you, He will watch you: that madman, that genius painter, and the
     Text = "Defeat us. End us. And then, save us."
   },
   CollectionHall_117965_LockTip = {
-    Text = "Complete Hard Stage 8-10"
+    Text = "Clear Faded Legacy Chapter 8 \"Last Symphony\": Hard"
   },
   CollectionHall_117965_Title = {
     Text = "Fate Is Looming"
@@ -229,7 +229,7 @@ He will remind you, He will watch you: that madman, that genius painter, and the
     Text = "One lady has an arm fitted with a retractable link rope. Another lady, along with the lady who died twice, conjured a false ghost."
   },
   CollectionHall_117966_LockTip = {
-    Text = "Complete Special Ops: \"Happy Hunting!\""
+    Text = "Clear Special Ops: \"Happy Hunting!\""
   },
   CollectionHall_117966_Title = {Text = "Got You"},
   CollectionHall_117967_Desc = {
@@ -238,7 +238,7 @@ The Queen's flesh has been eroded, the people of Aram are exiled in the yellow s
 Time is witnessed through the gaps, by the departed, witnessing the fate that could not affect Aram for hundreds of years.]]
   },
   CollectionHall_117967_LockTip = {
-    Text = "Complete Hard Stage 7-12"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\": Hard"
   },
   CollectionHall_117967_Title = {
     Text = "Centuries of Witness"
@@ -249,7 +249,7 @@ That indescribable, irresistible, blind being.
 He has surfaced, half-awakened, unveiling His horrible and immense domination.]]
   },
   CollectionHall_117969_LockTip = {
-    Text = "Complete Hard Stage 8-10"
+    Text = "Clear Faded Legacy Chapter 8 \"Last Symphony\": Hard"
   },
   CollectionHall_117969_Title = {
     Text = "The Supreme Authority"
@@ -260,7 +260,7 @@ Silence. Advance. The prelude has long since begun.
 I'll walk you to the destined, sublime, and ultimate finale.]]
   },
   CollectionHall_117970_LockTip = {
-    Text = "Complete Stage 8-14"
+    Text = "Clear Faded Legacy Chapter 8 \"Last Symphony\""
   },
   CollectionHall_117970_Title = {
     Text = "The Grand Melody"
@@ -269,7 +269,7 @@ I'll walk you to the destined, sublime, and ultimate finale.]]
     Text = "Please Note: This is a dual instruction for the match—\nDo not hold back against your opponents, and above all, do not hold back from your teammates."
   },
   CollectionHall_117971_LockTip = {
-    Text = "Complete Dreamscape: \"See You in Neverland\" (Hard)"
+    Text = "Clear Dreamscape \"See You in Neverland\": Hard"
   },
   CollectionHall_117971_Title = {
     Text = "No False Modesty"
@@ -278,7 +278,7 @@ I'll walk you to the destined, sublime, and ultimate finale.]]
     Text = "The blossoms of Cité extend their invitation, beckoning you to join them in this dream."
   },
   CollectionHall_117972_LockTip = {
-    Text = "Complete Special Ops: \"Rose's Abode\""
+    Text = "Clear Special Ops: \"Rose's Abode\""
   },
   CollectionHall_117972_Title = {
     Text = "World of Poetry"
@@ -287,7 +287,7 @@ I'll walk you to the destined, sublime, and ultimate finale.]]
     Text = "The \"Chivalry\" is made up of one-quarter chivalry and three-quarters battle mania."
   },
   CollectionHall_117973_LockTip = {
-    Text = "Complete Dreamscape: \"See You in Neverland\""
+    Text = "Clear Dreamscape \"See You in Neverland\""
   },
   CollectionHall_117973_Title = {
     Text = "Knight and Maniac"
@@ -298,7 +298,7 @@ The queen of old, the forgotten queen, she waits still in boundless solitude.
 She waits for her blood and seed to be carried toward a new world, after annihilation.]]
   },
   CollectionHall_117974_LockTip = {
-    Text = "Complete Stage 7-19"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   CollectionHall_117974_Title = {
     Text = "Seed of Grotesque Abundance"
@@ -307,7 +307,7 @@ She waits for her blood and seed to be carried toward a new world, after annihil
     Text = "The Garden is a puzzle, and Spring its last piece."
   },
   CollectionHall_117975_LockTip = {
-    Text = "Complete Special Ops: \"Rose's Abode\""
+    Text = "Clear Special Ops: \"Rose's Abode\""
   },
   CollectionHall_117975_Title = {
     Text = "A Bouquet for Spring"
@@ -318,7 +318,7 @@ The sunlight streams through the conservatory glass, falling upon Horla's face. 
 Every time Colette wakes her up, she makes sure to hide a rose behind her back.]]
   },
   CollectionHall_117976_LockTip = {
-    Text = "Complete Special Ops: \"Rose's Abode\""
+    Text = "Clear Special Ops: \"Rose's Abode\""
   },
   CollectionHall_117976_Title = {
     Text = "Morning in the Flower House"
@@ -329,7 +329,7 @@ She writes the garden's stories onto a page.
 She casts the garden's stories into the fire.]]
   },
   CollectionHall_117977_LockTip = {
-    Text = "Complete Special Ops: \"Rose's Abode\""
+    Text = "Clear Special Ops: \"Rose's Abode\""
   },
   CollectionHall_117977_Title = {
     Text = "Embers of a Poem"
@@ -338,7 +338,7 @@ She casts the garden's stories into the fire.]]
     Text = "A place free of poverty, hunger, sickness, and betrayal. A Cité of only flowers and poems, a haven that belongs to them alone."
   },
   CollectionHall_117978_LockTip = {
-    Text = "Complete Special Ops: \"Rose's Abode\""
+    Text = "Clear Special Ops: \"Rose's Abode\""
   },
   CollectionHall_117978_Title = {
     Text = "The Promised Land"
@@ -350,7 +350,7 @@ You've already conceived the story to tell her when you meet again.
 It was a dream: one that started with a brilliant sun's descent and ended with a pitch-black sun's fall.]]
   },
   CollectionHall_117979_LockTip = {
-    Text = "Complete Dreamscape: \"See You in Neverland\" (Hard)"
+    Text = "Clear Dreamscape \"See You in Neverland\": Hard"
   },
   CollectionHall_117979_Title = {
     Text = "Sun's Descent"
@@ -359,7 +359,7 @@ It was a dream: one that started with a brilliant sun's descent and ended with a
     Text = "The mead has been poured, the honored guests have arrived. Please, bring new seeds to Remouahe! Please, indulge in the passion steeped in desire!"
   },
   CollectionHall_117980_LockTip = {
-    Text = "Complete Stage 7-19"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   CollectionHall_117980_Title = {
     Text = "Moment of Passion"
@@ -368,7 +368,7 @@ It was a dream: one that started with a brilliant sun's descent and ended with a
     Text = "Time, life, void, fate．\nAll the obscure dreams, the vague realities, are equally converged into the torrent, vanishing without a trace, forging ahead, heading towards the sea．"
   },
   CollectionHall_117981_LockTip = {
-    Text = "Complete Hard Stage 7-12"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\": Hard"
   },
   CollectionHall_117981_Title = {
     Text = "Toward the Sea"
@@ -379,7 +379,7 @@ She steps into the sand, creating black ripples. She leads you, she holds you, e
 Tonight, the moon conceals a grand, obscure secret. With one dance, she answers your questions and leaves you with a greater mystery.]]
   },
   CollectionHall_117982_LockTip = {
-    Text = "Complete Stage 7-19"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   CollectionHall_117982_Title = {
     Text = "Dance of the Silver Sands"
@@ -388,14 +388,14 @@ Tonight, the moon conceals a grand, obscure secret. With one dance, she answers 
     Text = "Indulged with His favor, the rebel, the victim of His wicked taste, also shares His vice."
   },
   CollectionHall_117983_LockTip = {
-    Text = "Complete Special Ops: \"Happy Hunting!\""
+    Text = "Clear Special Ops: \"Happy Hunting!\""
   },
   CollectionHall_117983_Title = {Text = "The Vice"},
   CollectionHall_117984_Desc = {
     Text = "Ill omens and sweet melodies interwove upon his arrival. Inscrutable as he is, he may be your friend, or your foe."
   },
   CollectionHall_117984_LockTip = {
-    Text = "Complete Stage 8-14"
+    Text = "Clear Faded Legacy Chapter 8 \"Last Symphony\""
   },
   CollectionHall_117984_Title = {
     Text = "Destiny's Prelude"
@@ -406,7 +406,7 @@ Seize every single note and strike the proper tempo.
 Take heed, be wary. Any small mistake before the fastidious conductor will lead you to utter ruin.]]
   },
   CollectionHall_117985_LockTip = {
-    Text = "Complete Stage 8-14"
+    Text = "Clear Faded Legacy Chapter 8 \"Last Symphony\""
   },
   CollectionHall_117985_Title = {
     Text = "Keep the Beat"
@@ -417,7 +417,7 @@ One rose, for a poem.
 In our desolate hearts, the roses dwell in deep red.]]
   },
   CollectionHall_117986_LockTip = {
-    Text = "Complete Special Ops: \"Rose's Abode\" (Hard)"
+    Text = "Complete Special Ops: \"Rose's Abode\": Hard"
   },
   CollectionHall_117986_Title = {
     Text = "Rose, O Rose"
@@ -426,7 +426,7 @@ In our desolate hearts, the roses dwell in deep red.]]
     Text = "We've prepared you a perfect holiday! There're beaches, sunshine, volleyball matches, old and new friends...\nBe sure to pack sunscreen, and if you see the sun falling, please don't panic—it's quite natural, actually."
   },
   CollectionHall_117987_LockTip = {
-    Text = "Complete Dreamscape: \"See You in Neverland\""
+    Text = "Clear Dreamscape \"See You in Neverland\""
   },
   CollectionHall_117987_Title = {
     Text = "Summer in Londinium"
@@ -437,7 +437,7 @@ You are neither skilled in music nor fond of solving puzzles.
 But he weaves you into the symphony, calmly and elegantly, presenting his riddle with a mysterious insolence.]]
   },
   CollectionHall_117988_LockTip = {
-    Text = "Complete Stage 8-14"
+    Text = "Clear Faded Legacy Chapter 8 \"Last Symphony\""
   },
   CollectionHall_117988_Title = {
     Text = "The Conductor's Riddle"
@@ -449,7 +449,7 @@ He was trapped in the lounge with the other guests, for a moment of peaceful gam
 His usual luck was somehow gone, and in that game, he lost over ten thousand Leonian Florin.]]
   },
   CollectionHall_117989_LockTip = {
-    Text = "Complete Special Ops: \"Happy Hunting!\""
+    Text = "Clear Special Ops: \"Happy Hunting!\""
   },
   CollectionHall_117989_Title = {Text = "Bad Hands"},
   CollectionHall_117990_Desc = {
@@ -458,7 +458,7 @@ Same hat, same rose, same laugh.
 The curtain's drawn, the audience's in place. Come and find out which one, emerging from the fading black fog, is the murderer?]]
   },
   CollectionHall_117990_LockTip = {
-    Text = "Complete Special Ops: \"Happy Hunting!\""
+    Text = "Clear Special Ops: \"Happy Hunting!\""
   },
   CollectionHall_117990_Title = {
     Text = "The Tiny \"N\""
@@ -469,7 +469,7 @@ A good day always starts with a nightmare, and ends in the graveyard.
 Oh, this is life, my friend. Taste the bitter honey.]]
   },
   CollectionHall_117991_LockTip = {
-    Text = "Complete Special Ops: \"Happy Hunting!\" (Hard)"
+    Text = "Complete Special Ops: \"Happy Hunting!\": Hard"
   },
   CollectionHall_117991_Title = {
     Text = "C'est La Vie"
@@ -480,7 +480,7 @@ Hold my hand.
 And when our fingers touch, I shall gift you a Spring.]]
   },
   CollectionHall_117992_LockTip = {
-    Text = "Complete Special Ops: \"Rose's Abode\""
+    Text = "Clear Special Ops: \"Rose's Abode\""
   },
   CollectionHall_117992_Title = {
     Text = "A Spring for Two"
@@ -492,7 +492,7 @@ They are alike, yet unalike, friends.
 Oh, friend, friend! Everyone needs a friend. What can I offer you, my dear friend?]]
   },
   CollectionHall_117993_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Ghastly Canvas\""
+    Text = "Clear Psyche Deepdive \"Ghastly Canvas\""
   },
   CollectionHall_117993_Title = {
     Text = "Unalike Friends"
@@ -503,7 +503,7 @@ The roulette wheel grinds its way out of the coffin; the past still hounds throu
 Game after game... The Wolf's warm pelt and good fortune will surely bring the next sunny Monday.]]
   },
   CollectionHall_117994_LockTip = {
-    Text = "Complete Special Ops: \"Happy Hunting!\""
+    Text = "Clear Special Ops: \"Happy Hunting!\""
   },
   CollectionHall_117994_Title = {
     Text = "Next Lucky Monday"
@@ -512,7 +512,7 @@ Game after game... The Wolf's warm pelt and good fortune will surely bring the n
     Text = "The people of Aram have journeyed across the great desert. They were born here, they grew here, and they are destined to prosper and perish here."
   },
   CollectionHall_117995_LockTip = {
-    Text = "Complete Stage 7-19"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   CollectionHall_117995_Title = {
     Text = "Abundance's End"
@@ -521,7 +521,7 @@ Game after game... The Wolf's warm pelt and good fortune will surely bring the n
     Text = "Good child, my dear one, may the Holy River soothe your stillborn cries, may her gentle currents hold your fading soul."
   },
   CollectionHall_117996_LockTip = {
-    Text = "Complete Stage 7-19"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   CollectionHall_117996_Title = {
     Text = "Returned to the Holy River"
@@ -530,7 +530,7 @@ Game after game... The Wolf's warm pelt and good fortune will surely bring the n
     Text = "Fragments of the garden and the ashes of memory fall upon this tiny place. They drift mournfully in a haze of sorrow and vanish in the fever of ambition."
   },
   CollectionHall_117997_LockTip = {
-    Text = "Complete Special Ops: \"Rose's Abode\" (Hard)"
+    Text = "Complete Special Ops: \"Rose's Abode\": Hard"
   },
   CollectionHall_117997_Title = {
     Text = "Garden of Recollections"
@@ -539,7 +539,7 @@ Game after game... The Wolf's warm pelt and good fortune will surely bring the n
     Text = "The bizarre feeds the artist's inspiration, growing and growing. The painter uses color to deconstruct reality; madness and obsession bloom in the chaotic lines."
   },
   CollectionHall_117998_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Ghastly Canvas\""
+    Text = "Clear Psyche Deepdive \"Ghastly Canvas\""
   },
   CollectionHall_117998_Title = {
     Text = "Frontier Art"
@@ -548,7 +548,7 @@ Game after game... The Wolf's warm pelt and good fortune will surely bring the n
     Text = "There's one place that can only be reached within a Midsummer Night's Dream—a Neverland where we can finally meet again."
   },
   CollectionHall_117999_LockTip = {
-    Text = "Complete Dreamscape: \"See You in Neverland\""
+    Text = "Clear Dreamscape \"See You in Neverland\""
   },
   CollectionHall_117999_Title = {
     Text = "Neverland Holiday"
@@ -557,7 +557,7 @@ Game after game... The Wolf's warm pelt and good fortune will surely bring the n
     Text = "The painter had finally found his terrifying art. He pulled back the canvas, and before he dove in, invited a friend on a wild journey with a chaotic explosion of color."
   },
   CollectionHall_118000_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Ghastly Canvas\""
+    Text = "Clear Psyche Deepdive \"Ghastly Canvas\""
   },
   CollectionHall_118000_Title = {
     Text = "A Painter's Mad Adventure"
@@ -568,7 +568,7 @@ They embrace bloodlines, siblings, lovers, and bosom friends; they offer themsel
 Their bones return to the Mother tree, their flesh flows into the Holy river.]]
   },
   CollectionHall_118001_LockTip = {
-    Text = "Complete Hard Stage 7-12"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\": Hard"
   },
   CollectionHall_118001_Title = {Text = "Mother"},
   CollectionHall_118002_Desc = {
@@ -577,7 +577,7 @@ The scorching sun is dying, and the wind, a tide of sand and grit, will soon ext
 The sinking sun falls toward the boundary of sky and sand.]]
   },
   CollectionHall_118002_LockTip = {
-    Text = "Complete Stage 7-19"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   CollectionHall_118002_Title = {
     Text = "Falling into the Yellow Sands"
@@ -588,7 +588,7 @@ Why can a single fire burn away all promises?
 Why is the world of poetry also filled with so much sorrow?]]
   },
   CollectionHall_118003_LockTip = {
-    Text = "Complete Special Ops: \"Rose's Abode\""
+    Text = "Clear Special Ops: \"Rose's Abode\""
   },
   CollectionHall_118003_Title = {
     Text = "Contrasting Rhetoric"
@@ -597,16 +597,14 @@ Why is the world of poetry also filled with so much sorrow?]]
     Text = "The path to reclaiming our blood's origin is paved with countless lives. Roar against it! Resist the inevitable destruction! Return our bloodline to Aram!"
   },
   CollectionHall_118004_LockTip = {
-    Text = "Complete Stage 7-19"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
-  CollectionHall_118004_Title = {
-    Text = "The Stormy Wall"
-  },
+  CollectionHall_118004_Title = {Text = "Storm Wall"},
   CollectionHall_118005_Desc = {
     Text = "This is reality, this is a nightmare, this is the shadow side, this is a dream.\nThe madman and the genius whisper in turn. Lean in, closer—don't look away."
   },
   CollectionHall_118005_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Ghastly Canvas\""
+    Text = "Clear Psyche Deepdive \"Ghastly Canvas\""
   },
   CollectionHall_118005_Title = {
     Text = "Descent into Delirium"
@@ -615,7 +613,7 @@ Why is the world of poetry also filled with so much sorrow?]]
     Text = "Freeze, tricks, heavy snow—none of it can foil the beast's keen nose."
   },
   CollectionHall_118006_LockTip = {
-    Text = "Complete Special Ops: \"Happy Hunting!\""
+    Text = "Clear Special Ops: \"Happy Hunting!\""
   },
   CollectionHall_118006_Title = {
     Text = "Beast's Scent"
@@ -624,7 +622,7 @@ Why is the world of poetry also filled with so much sorrow?]]
     Text = "Stay alert. Not just your old pal will lay the boot into you... your volleyball."
   },
   CollectionHall_118007_LockTip = {
-    Text = "Complete Dreamscape: \"See You in Neverland\""
+    Text = "Clear Dreamscape \"See You in Neverland\""
   },
   CollectionHall_118007_Title = {
     Text = "The Newcomer"
@@ -635,7 +633,7 @@ Nuh-uh. All-in isn't about the win!
 The point of all-in lies in the act itself; all-in is all about all-in.]]
   },
   CollectionHall_118008_LockTip = {
-    Text = "Complete Special Ops: \"Happy Hunting!\" (Hard)"
+    Text = "Complete Special Ops: \"Happy Hunting!\": Hard"
   },
   CollectionHall_118008_Title = {
     Text = "Detective's All-In"
@@ -644,7 +642,7 @@ The point of all-in lies in the act itself; all-in is all about all-in.]]
     Text = "Closer, that dead god, the final breath, a legendary yet unknown past, frozen and casually portrayed departure."
   },
   CollectionHall_118009_LockTip = {
-    Text = "Complete Hard Stage 7-12"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\": Hard"
   },
   CollectionHall_118009_Title = {
     Text = "Toll of the Forerunner"
@@ -655,7 +653,7 @@ What descended from her lips was either a divine oracle or a royal decree, eithe
 The tree spirit resonated with the puppet, promising her eternal solitude in emptiness.]]
   },
   CollectionHall_118010_LockTip = {
-    Text = "Complete Hard Stage 7-12"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\": Hard"
   },
   CollectionHall_118010_Title = {
     Text = "Silent Oracle"
@@ -667,7 +665,7 @@ But I will let go of my selfishness, I am willing to turn into a silver ant, wai
 Waiting for her to embrace me, waiting for her to deny that sigh.]]
   },
   CollectionHall_118011_LockTip = {
-    Text = "Complete Hard Stage 7-12"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\": Hard"
   },
   CollectionHall_118011_Title = {
     Text = "For the Departed"
@@ -678,7 +676,7 @@ On the garden's lawn, they lie gazing at the clouds, watching them shift with th
 <Italic:"Colette, look! Those two clouds chasing each other: that's Madame Butterfly and Monsieur Caterpillar dancing.">]]
   },
   CollectionHall_118012_LockTip = {
-    Text = "Complete Special Ops: \"Rose's Abode\""
+    Text = "Clear Special Ops: \"Rose's Abode\""
   },
   CollectionHall_118012_Title = {
     Text = "Like Chasing Clouds"
@@ -690,7 +688,7 @@ She draws close to her fated one, her breath twining with yours, your forms a si
 Bow your head. Offer your neck.]]
   },
   CollectionHall_118013_LockTip = {
-    Text = "Complete Stage 7-19"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   CollectionHall_118013_Title = {
     Text = "She Offers Her Neck"
@@ -701,14 +699,14 @@ Close your eyes, and let her kiss fall upon your fingertips.
 For she is so deeply devoted to you. The long journey may weary you, but it will never make you hesitate.]]
   },
   CollectionHall_118014_LockTip = {
-    Text = "Complete Stage 7-19"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   CollectionHall_118014_Title = {Text = "Her Eyes"},
   CollectionHall_118015_Desc = {
     Text = "People often fall into a daze and silence at dusk—for the dwindling sun, for the meager good times."
   },
   CollectionHall_118015_LockTip = {
-    Text = "Complete Stage 8-14"
+    Text = "Clear Faded Legacy Chapter 8 \"Last Symphony\""
   },
   CollectionHall_118015_Title = {Text = "At Dusk"},
   CollectionHall_118558_LockTip = {
@@ -722,6 +720,15 @@ For she is so deeply devoted to you. The long journey may weary you, but it will
   },
   CollectionHall_118559_Title = {
     Text = "Virtual-Reality Comm"
+  },
+  CollectionHall_118561_Desc = {
+    Text = "It may take many more centuries for anyone to figure out: why a story set in a midnight forest under a blood moon—with Witches and Seers—still needs to hold an election for a Sheriff."
+  },
+  CollectionHall_118561_LockTip = {
+    Text = "Unlocked in: Event \"And Then There Were None\""
+  },
+  CollectionHall_118561_Title = {
+    Text = "<OrangeQuality:Sheriff Badge>"
   },
   CollectionHall_118563_LockTip = {
     Text = "Unlocked in: Chapter 4-10"
@@ -797,7 +804,7 @@ For she is so deeply devoted to you. The long journey may weary you, but it will
     Text = "<OrangeQuality:Lamp of Salvation>"
   },
   CollectionHall_118578_Desc = {
-    Text = "Introduce phantasm."
+    Text = "Deep into the dreams."
   },
   CollectionHall_118578_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -807,7 +814,7 @@ For she is so deeply devoted to you. The long journey may weary you, but it will
   },
   CollectionHall_118580_Desc = {
     Text = [[
-Pulses when the Pale Child is about to be born.
+Pulses when the pale child is about to be born.
 Be careful, they are coming soon.]]
   },
   CollectionHall_118580_LockTip = {
@@ -852,6 +859,17 @@ Be careful, they are coming soon.]]
   CollectionHall_118586_Title = {
     Text = "<OrangeQuality:Dimensional Image>"
   },
+  CollectionHall_118589_Desc = {
+    Text = [[
+A symbol of knighthood, gilded in gold and bestowed by the king.
+Yet as a mere squire, he was granted only a pair of silver spurs. As for the gilded promise... that hope was severed long ago.]]
+  },
+  CollectionHall_118589_LockTip = {
+    Text = "Unlocked in the event \"Should Glory Fade\""
+  },
+  CollectionHall_118589_Title = {
+    Text = "<OrangeQuality:Ceremonial Spur>"
+  },
   CollectionHall_118592_LockTip = {
     Text = "Unlocked in: Chapter 7-11"
   },
@@ -881,7 +899,9 @@ Ding-a-ling, ding-a-ling, it hungers, you see.]]
     Text = "<RedQuality:Wailing Bell>"
   },
   CollectionHall_118597_Desc = {
-    Text = "\"This incense burner is made imitating the craftsmanship of Lemuria, may it help you sleep peacefully every night.—Miryam\""
+    Text = [[
+"This incense burner is made imitating the craftsmanship of Lemuria, may it help you sleep peacefully every night. 
+Yours, Miryam."]]
   },
   CollectionHall_118597_LockTip = {
     Text = "Unlocked in: Event \"Rites of Divine Birth\""
@@ -891,7 +911,7 @@ Ding-a-ling, ding-a-ling, it hungers, you see.]]
   },
   CollectionHall_118599_Desc = {
     Text = [[
-The smiling button loves everything round, such as the moon, chips, and fresh eyeballs.
+The Big Mouth Button loves everything round, such as the moon, chips, and fresh eyeballs.
 It will spew black mist on a full moon night for unknown reasons.]]
   },
   CollectionHall_118599_LockTip = {
@@ -901,20 +921,18 @@ It will spew black mist on a full moon night for unknown reasons.]]
     Text = "<OrangeQuality:Big Mouth Button>"
   },
   CollectionHall_118600_LockTip = {
-    Text = "Unlocked in: Special Ops \"The Color of Blood\" - \"Our Faults\""
+    Text = "Unlocked in: Special Ops \"The Color of Blood\" - \"Our Mistake\""
   },
   CollectionHall_118600_Title = {
     Text = "Future Mire"
   },
-  CollectionHall_118602_LockTip = {
-    Text = "Coming Soon"
-  },
+  CollectionHall_118602_LockTip = {Text = "Stay Tuned"},
   CollectionHall_118602_Title = {Text = "Soul Games"},
   CollectionHall_118603_Desc = {
     Text = [[
 "Come, listen to me."
-"Let me transform your memories and dreams"
-"into an incredibly delicious dessert."]]
+"Let me transform your memories and dreams."
+"Into an incredibly delicious dessert."]]
   },
   CollectionHall_118603_LockTip = {
     Text = "Unlocked in: Event \"Buried in Memory\""
@@ -1008,7 +1026,7 @@ It merely reminds the earth that winter never left.]]
     Text = "<OrangeQuality:Concubines' Conceit>"
   },
   CollectionHall_118616_LockTip = {
-    Text = "Unlocked in: Special Ops \"Serene Fission\" - \"Grand Slam Contract\""
+    Text = "Unlocked in: Special Ops \"Serene Fission\" - \"Grand Slam Covenant\""
   },
   CollectionHall_118616_Title = {
     Text = "Disassembly and Fusion"
@@ -1061,7 +1079,7 @@ It merely reminds the earth that winter never left.]]
     Text = "<OrangeQuality:Armor of Whalebone>"
   },
   CollectionHall_118628_Desc = {
-    Text = "In the vision, we will witness the birth of \"art\"."
+    Text = "In the Vision, we will witness the birth of \"art\"."
   },
   CollectionHall_118628_LockTip = {
     Text = "Unlocked in: Event \"Dark Side of the Canvas\""
@@ -1119,9 +1137,7 @@ Miss Vortice insists this is a Relic.
   CollectionHall_120463_Title = {
     Text = "Record Innocence"
   },
-  CollectionHall_120464_LockTip = {
-    Text = "Coming Soon"
-  },
+  CollectionHall_120464_LockTip = {Text = "Stay Tuned"},
   CollectionHall_120464_Title = {
     Text = "Gluttonous Purse"
   },
@@ -1137,7 +1153,7 @@ Miss Vortice insists this is a Relic.
   },
   CollectionHall_121154_Title = {Text = "Paradise"},
   CollectionHall_121341_Desc = {
-    Text = "The \"Princess\" has fully embraced her role: she is now the \"Divine Mother,\" tasked with nurturing the \"Divine Fetus\"—the pivotal being within the Order of the Seafarers. \nShe was once a girl who desperately sought freedom, embarking on the same escape journey aboard the Sona-nyl as documented by Mythag's Murphy. \nYet, in a world devoid of benevolent keepers, fate brutally broke the noble neck of the young swan. \nHer twisted bloodline entangled her without respite; even the death of her body could not offer escape. She forces herself to repeat, again and again, \"I am the noble Divine Mother,\" using the phrase as a mere act of self-suggestion and persuasion. \nOnly obedience remains, only the compulsion to obey. To submit to the false oracle, to yield to the absurd fate. Only then, from the endless bitterness of her existence, can she reluctantly savor a hint of sweet, fleeting fantasy."
+    Text = "<Title:Introduction>\nThe \"Princess\" has fully embraced her role: she is now the \"Divine Mother,\" tasked with nurturing the \"Divine Fetus\"—the pivotal being within the Order of the Seafarers. \nShe was once a girl who desperately sought freedom, embarking on the same escape journey aboard the Sona-nyl as documented by Mythag's Murphy. \nYet, in a world devoid of benevolent keepers, fate brutally broke the noble neck of the young swan. \nHer twisted bloodline entangled her without respite; even the death of her body could not offer escape. She forces herself to repeat, again and again, \"I am the noble Divine Mother,\" using the phrase as a mere act of self-suggestion and persuasion. \nOnly obedience remains, only the compulsion to obey. To submit to the false oracle, to yield to the absurd fate. Only then, from the endless bitterness of her existence, can she reluctantly savor a hint of sweet, fleeting fantasy."
   },
   CollectionHall_121341_LockTip = {
     Text = "Awaken \"Murphy: Fauxborn\""
@@ -1153,7 +1169,7 @@ A story of helplessness and reluctance, of old friends and new.
 A story that once was.]]
   },
   CollectionHall_121381_LockTip = {
-    Text = "Complete Multiverse Link: \"My Turn\""
+    Text = "Clear Multiverse Link \"My Turn\""
   },
   CollectionHall_121381_Title = {
     Text = "The Echo of Cosmic Tavern"
@@ -1164,7 +1180,7 @@ A long, long time after, a ballad is finally sung of the twin birds.
 It's about the redemption through resurrection, about the twin souls that were bound together.]]
   },
   CollectionHall_121382_LockTip = {
-    Text = "Complete Dreamscape: \"Beyond the Skies: Part II\""
+    Text = "Clear Dreamscape \"Beyond the Skies: Part II\""
   },
   CollectionHall_121382_Title = {
     Text = "Ballad of the Wingless Birds"
@@ -1176,7 +1192,7 @@ Now, only the silent scepter keeps him company.
 The young king shall fall asleep, and in his dreams, he shall meet the end of the world.]]
   },
   CollectionHall_121383_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Day of Coronation\""
+    Text = "Clear Psyche Deepdive \"Day of Coronation\""
   },
   CollectionHall_121383_Title = {
     Text = "Boundless Land of Sorrow"
@@ -1187,7 +1203,7 @@ They surround you, they revere you, they accompany you.
 They set sail toward the Creator.]]
   },
   CollectionHall_121384_LockTip = {
-    Text = "Complete Stage 9-11"
+    Text = "Clear Faded Legacy Finale 9-11"
   },
   CollectionHall_121384_Title = {
     Text = "Set Sail to the Creator God"
@@ -1198,7 +1214,7 @@ That is a pair of wings reborn from destruction, exchanged through sacrifice for
 The prophecy of fate has been fulfilled. In bitter remorse, he swears that the blood debts shall be repaid in blood.]]
   },
   CollectionHall_121385_LockTip = {
-    Text = "Complete Dreamscape: \"Beyond the Skies: Part II\""
+    Text = "Clear Dreamscape \"Beyond the Skies: Part II\""
   },
   CollectionHall_121385_Title = {
     Text = "When the Storm Rises"
@@ -1210,7 +1226,7 @@ Yet They have experienced too much, and defined too much.
 They have resolved, with the maximum sanity a human can retain, to gaze upon Their own origin: The Supreme Will.]]
   },
   CollectionHall_121386_LockTip = {
-    Text = "Complete Stage 9-11"
+    Text = "Clear Faded Legacy Finale 9-11"
   },
   CollectionHall_121386_Title = {
     Text = "War of Primordial Destiny"
@@ -1221,7 +1237,7 @@ To gain, to lose, to sever, to sacrifice.
 The hero paid every last bit of the price, and the Authorities to shelter treasure is Their recompense.]]
   },
   CollectionHall_121387_LockTip = {
-    Text = "Complete Stage 9-13"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\""
   },
   CollectionHall_121387_Title = {
     Text = "Pupilless Eye"
@@ -1232,7 +1248,7 @@ He crowned himself with the crown; he shackled himself with the throne.
 That was a brief and illusory warmth; that was the past glory destined to be undone.]]
   },
   CollectionHall_121388_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Day of Coronation\""
+    Text = "Clear Psyche Deepdive \"Day of Coronation\""
   },
   CollectionHall_121388_Title = {
     Text = "Young King's Lonely Journey"
@@ -1244,7 +1260,7 @@ Despite the unfavorable situation, a faint smile curls at the corner of your lip
 Whether at the Cosmic Tavern or in Mythag, underestimating the damage capability of a support will cost you dearly, Ignatiss!]]
   },
   CollectionHall_121389_LockTip = {
-    Text = "Complete Multiverse Link: \"My Turn\""
+    Text = "Clear Multiverse Link \"My Turn\""
   },
   CollectionHall_121389_Title = {
     Text = "It's My Turn!"
@@ -1253,7 +1269,7 @@ Whether at the Cosmic Tavern or in Mythag, underestimating the damage capability
     Text = "No complete legend is without foes turned friends."
   },
   CollectionHall_121390_LockTip = {
-    Text = "Complete Hard Stage 9-10"
+    Text = "Clear Faded Legacy Finale First 10 Stages: Hard"
   },
   CollectionHall_121390_Title = {
     Text = "Enemies, Friends"
@@ -1262,13 +1278,13 @@ Whether at the Cosmic Tavern or in Mythag, underestimating the damage capability
     Text = "Henceforth, you stand as a Keeper among Mythag's many students and scholars."
   },
   CollectionHall_121391_LockTip = {
-    Text = "Complete Hard Stage 9-11"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\": Hard"
   },
   CollectionHall_121392_Desc = {
     Text = "We may be fleeting moments in eternity, grains of sand in a raging torrent.\nYet our precious eternity lies in this mundane world, for no matter how mad and chaotic the world becomes—\nhuman dignity shall be built upon the radiance of reason."
   },
   CollectionHall_121392_LockTip = {
-    Text = "Complete Stage 9-11"
+    Text = "Clear Faded Legacy Finale 9-11"
   },
   CollectionHall_121392_Title = {
     Text = "Eternal Hymn"
@@ -1279,7 +1295,7 @@ The adventurers plunged headlong into the fairytales; each fairytale being the s
 But at the end of the fairytale, beyond the fleeting freedom and elusive yearnings, there lies a fake heart he's doomed to bear.]]
   },
   CollectionHall_121393_LockTip = {
-    Text = "Complete Dreamscape: \"Beyond the Skies: Part II\""
+    Text = "Clear Dreamscape \"Beyond the Skies: Part II\""
   },
   CollectionHall_121393_Title = {
     Text = "To the Stars"
@@ -1291,7 +1307,7 @@ The portal connecting different universes shimmers with the vast starlight, welc
 Wait a minute... Where on earth are we?]]
   },
   CollectionHall_121394_LockTip = {
-    Text = "Complete Multiverse Link: \"My Turn\""
+    Text = "Clear Multiverse Link \"My Turn\""
   },
   CollectionHall_121394_Title = {
     Text = "Welcome to the Cosmic Tavern"
@@ -1303,7 +1319,7 @@ The bond between you and your partner is unbreakable.
 This will never change, even if you find yourselves in different universes one day.]]
   },
   CollectionHall_121395_LockTip = {
-    Text = "Complete Multiverse Link: \"My Turn\""
+    Text = "Clear Multiverse Link \"My Turn\""
   },
   CollectionHall_121395_Title = {
     Text = "Mythag's Blade!"
@@ -1315,7 +1331,7 @@ This will never change, even if you find yourselves in different universes one d
 "This is Traphase, not Cosmic Cards! I'll gather 1000 acorns, just you watch!"]]
   },
   CollectionHall_121396_LockTip = {
-    Text = "Complete Multiverse Link: \"My Turn\""
+    Text = "Clear Multiverse Link \"My Turn\""
   },
   CollectionHall_121396_Title = {
     Text = "Let's Play Cosmic Card!"
@@ -1324,7 +1340,7 @@ This will never change, even if you find yourselves in different universes one d
     Text = "Call my name, please, before the dawn that dooms me to be forgotten."
   },
   CollectionHall_121397_LockTip = {
-    Text = "Complete Hard Stage 9-11"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\": Hard"
   },
   CollectionHall_121397_Title = {
     Text = "Ex Oblivione @2"
@@ -1336,7 +1352,7 @@ This dragon maiden from another world extends an enthusiastic yet baffling invit
 To quickly resolve this Phase Space anomaly, you have no choice but to comply.]]
   },
   CollectionHall_121398_LockTip = {
-    Text = "Complete Multiverse Link: \"My Turn\""
+    Text = "Clear Multiverse Link \"My Turn\""
   },
   CollectionHall_121398_Title = {
     Text = "Ignatiss, the Tavern Keeper!"
@@ -1347,7 +1363,7 @@ Future arrivals, under the weight of the heavy bestowment, will find this footno
 He who fled the hero's crown, became the hero; he who cherished his friends, lost all but one.]]
   },
   CollectionHall_121399_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Day of Coronation\""
+    Text = "Clear Psyche Deepdive \"Day of Coronation\""
   },
   CollectionHall_121399_Title = {
     Text = "I Shall Walk Alone"
@@ -1358,7 +1374,7 @@ To break from the Lord, to stand before the Lord, to defy the Lord.
 Your story is known to none, yet your memory shall forever endure with the world.]]
   },
   CollectionHall_121400_LockTip = {
-    Text = "Complete Stage 9-13"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\""
   },
   CollectionHall_121400_Title = {
     Text = "The Blind Idiot God"
@@ -1367,7 +1383,7 @@ Your story is known to none, yet your memory shall forever endure with the world
     Text = "Everything ceases to hold meaning, and thus you stand here.\nAll that has transpired in the past constitutes the entire meaning—as defined by yourself—for you to stand here."
   },
   CollectionHall_121401_LockTip = {
-    Text = "Complete Stage 9-13"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\""
   },
   CollectionHall_121401_Title = {
     Text = "Existentialism"
@@ -1379,7 +1395,7 @@ All is about to part, to end, to start.
 The figure before the Gate has since begun a long wait, awaiting the Silver Key to guide your way home.]]
   },
   CollectionHall_121402_LockTip = {
-    Text = "Complete Stage 9-13"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\""
   },
   CollectionHall_121402_Title = {
     Text = "The Path to Them"
@@ -1390,7 +1406,7 @@ The possibility threads of Them diverged, converged, and scattered.
 Until the one and only savior arrived, until They finally stepped into the one and only finale.]]
   },
   CollectionHall_121403_LockTip = {
-    Text = "Complete Hard Stage 9-10"
+    Text = "Clear Faded Legacy Finale First 11 Stages: Hard"
   },
   CollectionHall_121403_Title = {
     Text = "The One True End"
@@ -1401,7 +1417,7 @@ The young king accepted the deal.
 "My country shall be safe and sound," he said.]]
   },
   CollectionHall_121404_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Day of Coronation\""
+    Text = "Clear Psyche Deepdive \"Day of Coronation\""
   },
   CollectionHall_121404_Title = {
     Text = "The Coronation"
@@ -1413,7 +1429,7 @@ The portals connecting different universes once shimmered with the vast starligh
 And you are the proof that all of this once existed.]]
   },
   CollectionHall_121405_LockTip = {
-    Text = "Complete Multiverse Link: \"My Turn\""
+    Text = "Clear Multiverse Link \"My Turn\""
   },
   CollectionHall_121405_Title = {
     Text = "Goodbye, Card Master!"
@@ -1422,7 +1438,7 @@ And you are the proof that all of this once existed.]]
     Text = "The Creator cast you Its Gaze, and you pierced Its eye."
   },
   CollectionHall_121406_LockTip = {
-    Text = "Complete Stage 9-13"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\""
   },
   CollectionHall_121406_Title = {
     Text = "The End's Gaze"
@@ -1433,7 +1449,7 @@ Warrior. Avenger. Slave. Master. Merchant.
 Same stance? Different stances? The same stance.]]
   },
   CollectionHall_121407_LockTip = {
-    Text = "Complete Stage 9-11"
+    Text = "Clear Faded Legacy Finale 9-11"
   },
   CollectionHall_121407_Title = {
     Text = "Multiverse Battle Song"
@@ -1445,7 +1461,7 @@ It's for skipping class, for homework, for desserts, for friends, for the warmth
 You are merely an ordinary person, one who dies for the ordinary day.]]
   },
   CollectionHall_121408_LockTip = {
-    Text = "Complete Hard Stage 9-11"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\": Hard"
   },
   CollectionHall_121408_Title = {
     Text = "Martyr for an Ordinary Day"
@@ -1457,7 +1473,7 @@ Yet she walks toward death herself, and as desired, deconstructs the truth.
 A mad, peerless genius, she would rather bring about destruction with her own hands, granting sentient beings deliverance from consuming the arsenic named Hope.]]
   },
   CollectionHall_121409_LockTip = {
-    Text = "Complete Stage 9-13"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\""
   },
   CollectionHall_121409_Title = {
     Text = "Deconstruction of Community Behavior"
@@ -1468,7 +1484,7 @@ An endless flow of bitter water was sent by Him from the high heavens, gathering
 until it formed the river we're destined to traverse before our flesh and blood intertwine.]]
   },
   CollectionHall_121410_LockTip = {
-    Text = "Complete Dreamscape: \"Beyond the Skies: Part II\""
+    Text = "Clear Dreamscape \"Beyond the Skies: Part II\""
   },
   CollectionHall_121410_Title = {
     Text = "Bitter River"
@@ -1479,7 +1495,7 @@ They bid farewell with the expectation of reunion.
 For this is the Beloved, for the death of the Beloved is not fated.]]
   },
   CollectionHall_121411_LockTip = {
-    Text = "Complete Stage 9-11"
+    Text = "Clear Faded Legacy Finale 9-11"
   },
   CollectionHall_121411_Title = {
     Text = "The Death of a Beloved"
@@ -1490,7 +1506,7 @@ Take a break, catch your breath.
 Even if the subject at hand is the apocalypse, not everyone gets the chance to face three such monumental mentors simultaneously.]]
   },
   CollectionHall_121412_LockTip = {
-    Text = "Complete Stage 9-13"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\""
   },
   CollectionHall_121412_Title = {
     Text = "Intermission"
@@ -1501,7 +1517,7 @@ The story of a thousand acorns must always begin with the first one.
 In Traphase, each time you play a card, a glimmer of golden memory flits in Ignatiss's eyes.]]
   },
   CollectionHall_121413_LockTip = {
-    Text = "Complete Multiverse Link: \"My Turn\""
+    Text = "Clear Multiverse Link \"My Turn\""
   },
   CollectionHall_121413_Title = {
     Text = "Unlimited Refills!"
@@ -1514,7 +1530,7 @@ No one knows.
 But before the Creator, madness is fostering the rebirth of Them and the world.]]
   },
   CollectionHall_121414_LockTip = {
-    Text = "Complete Stage 9-11"
+    Text = "Clear Faded Legacy Finale 9-11"
   },
   CollectionHall_121414_Title = {
     Text = "Madness Fugue"
@@ -1526,7 +1542,7 @@ It. It has no purpose, bears no grudges, distinguishes no good from evil.
 It merely wishes, upon awakening, to reduce everything that arose in the dream into dust and ashes.]]
   },
   CollectionHall_121415_LockTip = {
-    Text = "Complete Stage 9-13"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\""
   },
   CollectionHall_121415_Title = {
     Text = "Powdered Meat"
@@ -1537,7 +1553,7 @@ As that unique Fragment, becoming a god is simple.
 Then, what's the price?]]
   },
   CollectionHall_121416_LockTip = {
-    Text = "Complete Stage 9-13"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\""
   },
   CollectionHall_121416_Title = {
     Text = "Ascension to Godhood"
@@ -1549,7 +1565,7 @@ There are substance, spirit; there are survival, love, conflict, and war.
 Yet, these are but the insignificant noise in the Creator's dream, and a fictional collection that we have been negligent in deciphering.]]
   },
   CollectionHall_121417_LockTip = {
-    Text = "Complete Stage 9-13"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\""
   },
   CollectionHall_121417_Title = {
     Text = "Fictional Collection"
@@ -1558,7 +1574,7 @@ Yet, these are but the insignificant noise in the Creator's dream, and a fiction
     Text = "The most cowardly Keeper in Mythag's history died in utter bliss."
   },
   CollectionHall_121418_LockTip = {
-    Text = "Complete Hard Stage 9-11"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\": Hard"
   },
   CollectionHall_121418_Title = {
     Text = "The Hero Decided to Flee"
@@ -1586,7 +1602,7 @@ Yet, these are but the insignificant noise in the Creator's dream, and a fiction
     Text = "Possibilities exist for a second encounter, even with an infant that should not be, or a god born from an error."
   },
   CollectionHall_124124_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124124_Title = {
     Text = "Second Encounter"
@@ -1595,7 +1611,7 @@ Yet, these are but the insignificant noise in the Creator's dream, and a fiction
     Text = "Oh... so there exists an even worse ending."
   },
   CollectionHall_124125_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124125_Title = {
     Text = "Her, His, and Its Death"
@@ -1606,7 +1622,7 @@ How would you describe a companion who left at the height of his radiance?
 Do not speak of his brilliance. Describe the cold metal of his arm; describe the cedar fragrance that lingered in his wake.]]
   },
   CollectionHall_124126_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124126_Title = {Text = "Cedar"},
   CollectionHall_124127_Desc = {
@@ -1615,7 +1631,7 @@ A certain someone is waiting for you at the end of your journey. You know it by 
 But you have not yet escaped. Once more you fall from the heights.]]
   },
   CollectionHall_124127_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-10: Hard"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise\" Hard"
   },
   CollectionHall_124127_Title = {Text = "The Fall"},
   CollectionHall_124128_Desc = {
@@ -1624,7 +1640,7 @@ The child does not belong to the mother. "He" has made up His mind: everyone mus
 Stay in His eternally enduring, sweet paradise.]]
   },
   CollectionHall_124128_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-10: Hard"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise\" Hard"
   },
   CollectionHall_124128_Title = {
     Text = "Sweet Paradise"
@@ -1635,7 +1651,7 @@ You were too late. This version of her couldn't escape.
 She was partitioned and devoured; she stood helplessly alone, tethered to a false umbilical cord.]]
   },
   CollectionHall_124129_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124129_Title = {
     Text = "False Umbilical Cord"
@@ -1646,7 +1662,7 @@ She was partitioned and devoured; she stood helplessly alone, tethered to a fals
 It's an endless circle in the snow, a cruel, never-ending Pi.]]
   },
   CollectionHall_124130_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-10: Hard"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise\" Hard"
   },
   CollectionHall_124130_Title = {
     Text = "\"3.14159@4\""
@@ -1657,7 +1673,7 @@ Again, you were too late. Do not linger. Faster, faster still.
 Hurry toward the next ending.]]
   },
   CollectionHall_124131_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124131_Title = {
     Text = "One Possible Ending"
@@ -1666,7 +1682,7 @@ Hurry toward the next ending.]]
     Text = "Embrace me, my dear baby, my dear... father, my destiny."
   },
   CollectionHall_124132_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-10: Hard"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise\" Hard"
   },
   CollectionHall_124132_Title = {
     Text = "In His Daughter's Darkling Womb"
@@ -1677,7 +1693,7 @@ The sky is about to brighten. Let us bid farewell to yesterday.
 Farewell to yesterday's suffering, absurdity, and confusion, and welcome a brighter tomorrow where we each go our separate ways.]]
   },
   CollectionHall_124133_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-10: Hard"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise\" Hard"
   },
   CollectionHall_124133_Title = {
     Text = "Farewell at Dawn"
@@ -1688,7 +1704,7 @@ Between her and reality, between her and illusion, a small shield has been raise
 A shield baked from flour, eggs, lemon, honey, sugar, baking powder, and butter.]]
   },
   CollectionHall_124134_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124134_Title = {
     Text = "Dough Shield"
@@ -1697,7 +1713,7 @@ A shield baked from flour, eggs, lemon, honey, sugar, baking powder, and butter.
     Text = "The world turns as it always has: the child relies on the mother; the child lies to the mother."
   },
   CollectionHall_124135_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124135_Title = {
     Text = "Chord of the Lie-Teller"
@@ -1709,7 +1725,7 @@ God, oh god...
 You're nothing but a ludicrous error, a false lie.]]
   },
   CollectionHall_124136_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-10: Hard"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise\" Hard"
   },
   CollectionHall_124136_Title = {
     Text = "The Rotting Deity"
@@ -1718,7 +1734,7 @@ You're nothing but a ludicrous error, a false lie.]]
     Text = "Hush now, hush, my seaborne dear. Let the black moon cast its light upon your darkling swaddle, and sink your slumber of a billion millennia into eternal illusion."
   },
   CollectionHall_124137_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124137_Title = {
     Text = "Black Moonlight"
@@ -1729,7 +1745,7 @@ Let's run. Two fish leap into the water.
 For a moment, they cast everything aside, trying to flee the world and wander into exile side by side.]]
   },
   CollectionHall_124138_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124138_Title = {
     Text = "Secret Exile"
@@ -1738,7 +1754,7 @@ For a moment, they cast everything aside, trying to flee the world and wander in
     Text = "The Father births a Daughter. The Daughter then conceives Her Father.\nIllusion, inversion—the cyclical, ever-repeating fate into which she has fallen."
   },
   CollectionHall_124139_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124139_Title = {
     Text = "Pregnancy of Pervase Lies"
@@ -1749,7 +1765,7 @@ What is more terrible than death and pain?
 For you, this is not a difficult question.]]
   },
   CollectionHall_124140_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124140_Title = {
     Text = "Return to Origin"
@@ -1761,14 +1777,14 @@ She weaved a colossal lie; He and He and She and She all chose to act their part
 Home. Everyone together formed a sweet, inseparable home.]]
   },
   CollectionHall_124141_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124141_Title = {Text = "Home"},
   CollectionHall_124142_Desc = {
     Text = "Let us call upon the name of the Divine Realm that rises from the sea—Lemuria, Lemuria."
   },
   CollectionHall_124142_LockTip = {
-    Text = "Unlocks after completing Astral Reign 4-16"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   CollectionHall_124142_Title = {Text = "Lemuria"},
   CollectionHall_124224_LockTip = {
@@ -1790,10 +1806,10 @@ Home. Everyone together formed a sweet, inseparable home.]]
     Text = "Blue-Ringed Toxin"
   },
   CollectionHall_124400_Desc = {
-    Text = "An unnamed plague devoured towns and villages; warmongers slaughtered freely amid the chaos; a symphony of iron and blood boiled into madness.\nOut of fear, or exploiting fear.\nFear is an invisible enemy, an ancient enemy, a lethal enemy.\nHe was an unworthy knight — he had been defeated by fear.\nYet the vow he had once solemnly sworn still echoed in his ears, year after year, passing through a homeland already reduced to nothing.\n\"I shall treat the weak with mercy, and face the strong with courage.\"\nThe night concealed the footprints of wrongdoers; floods of screams and weeping drowned the streets and alleys; the crowds scattered like panicked sheep.\n\"I shall oppose the wicked without reservation, and fight for those who cannot fight for themselves.\"\nThe lance tip was stained with blood, the silver shield corroded with rust; the shadow smiled in satisfaction; crows circled overhead; a demonic gleam flickered in his pupils.\n\"I shall help those who need my help.\"\n\"It's him, he's come.\" The people murmured in hushed voices, fear twisting their faces. \"The hollow monster, the ghost of vengeance, returned from the depths of death to drag his enemies into the black mire of hatred.\"\nIt was him. He had not forgotten — he had never forgotten.\nWhy persist? If all things must eventually perish, even glory and faith.\nWhy retreat? Since no matter how fate mocks, a person can only submit and kneel.\nIs it only to be loyal to loyalty itself, to dedicate oneself to dedication?\nThe last knight of the duchy asked in vain; his soul was as desolate as his broken body; the lingering filth of fear flowed unchecked, gathering into a vast ocean of destruction.\nYet the hollow chest remained silent, and the lost answer was still nowhere to be found."
+    Text = "A nameless plague devoured towns and villages. People who hungered for war slaughtered at will amid the turmoil, a symphony of iron and blood rising in frenzy.\nThey acted out of fear, or they fed upon it.\nFear—the formless foe, the ancient foe, the deadly foe.\nHe was a knight of no merit; he had succumbed to fear.\nYet the vows once solemnly sworn still rang in his ears—year upon year—echoing through a homeland long turned to naught.\n<Italic:\"I shall show mercy to the weak. I shall stand valiant against the mighty.\">\nThe night concealed the footprints of the killer. A deluge of screams and weeping drowned the streets. The crowds fled like panicked sheep.\n<Italic:\"I shall confront the wicked without reserve. I shall fight for those who cannot fight.\">\nSpearpoint stained with blood, silver shield rusted; the shadow smiled in sated glee as ravens circled overhead, a devilish glint in their eyes.\n<Italic:\"I shall aid all those who have need of me.\">\n\"It is him... he has come,\" the people stammered, their faces twisted by fear. \"The hollow monster, the vengeful ghost, returned from the abyss of death to drag his enemies into the mire of hatred.\"\nIt was him. He had not forgotten. He had never forgotten.\nWhy persist, if all must end in dust, glory and faith alike?\nWhy flinch, since fate only laughs and forces a man to his knees?\nLoyalty, devotion... what was it all for?\nThe last knight of the Duchy asked in vain—his soul as barren as his broken frame, and the dregs of fear flowing unchecked, gathering into a sea of ruin.\nBut his hollow chest remained silent, the lost answer nowhere to be found."
   },
   CollectionHall_124400_Title = {
-    Text = "Days Gone By Like a Shadow"
+    Text = "Shadowed by the Past"
   },
   CollectionHall_124404_Desc = {
     Text = "That was the second year after my father and I had moved to Shanghai. Evelyne's tearful complaints in her letter left me distraught, and I had already resolved to part ways with her.\n\nShanghai is a land draped in silk and ebony, where every vulture has sensed the chaos stirring in its slumber. Here, paper notes trade for their weight in gold, and whoever commands the shipping routes can move mountains of wealth at a pittance.\n\nYet Evelyne—perhaps driven by the neurosis of her obscure and tainted lineage—clung to her so-called ancestral message. She believed that in the East, sinister deities are worshipped by Their offshoots; that like deep-sea fish, They dangle swaying, delicious bait to lure prey into a slow, imperceptible feast.\n\nShe was wrong. Shanghai bears not the faintest tang of the brine. There is only the pervasive scent of white magnolia—so cloyingly sweet it drowns the senses in equal parts rapture and terror. The very magnolias that ensnared both my father and me.\n\n...Then, I saw her. The instant the woman named \"Xu\" appeared, I knew I could never tear myself away from this ancient soil.\n\nShe made me want to pull her close; she made me want to make her mine; she made me want to @3. She made made MADE Me mE want WANT wAnTwantWANT to SLICE HER, CUT HER, HACK HER forever forEVERFOREVERforever... @2@3@2!!\n\nAh... Why am I here? What am I supposed to take away? Who... am I? It no longer matters. She invited me, and now I sit at the table in that grand mansion.\n\nMy father—as mad now as I—wears a docile smile. A dazzling array of exquisite side dishes fills the table, though the lidded metal tray seems... out of place.\n\nXu sits in the sunset, a golden halo rimming her silhouette against the dying light. Slowly, she lowers her black fan. \n\nShe looks like Evelyne, like my childhood playmate, like a fleeting lover from some hazy romance... like my mother. Her face is as serene and exquisitely sculpted as a gilded temple idol.\n\nI hear no slurping. I smell no copper tang of blood from my father. I only stare, entranced, at that face—then at the pale, slender hand that reaches out, lifts the lid, and selects a choice piece of meat. With two thin wooden sticks, she pinches it up, raising it toward me.\n\nShe calls to me. The rendered animal fat drips onto the corner of my mouth. \"Young sir,\" she says, \"you should eat something.\"\n\nObedient and numb, I open my mouth. The magnolia is already in bloom; it rustles softly, swaying down toward me. \n\n—\"Journal of the Nameless.\""
@@ -1864,6 +1880,49 @@ And the wheel of fate would go on turning. It would bear witness to the battle s
   CollectionHall_124407_Title = {
     Text = "Rota Fortunae"
   },
+  CollectionHall_124409_Desc = {
+    Text = [[
+Zvil never liked Vivian. She hated everything about her big sister, from her boring name, to the fact that she'd had the nerve to be born a few years earlier, let alone her utterly detestable two-faced personality.
+
+Zvil couldn't understand how she had ended up with a sister like that. Now and then, after a particularly grueling bout of socializing, Zvil would hear Vivian muttering and grumbling behind her bedroom door. But most of the time, Vivian was so very, very kind and gentle to everyone. Everyone except Zvil.
+
+"Zvil, my darling little sister."
+
+Vivian plucked her out of the tree hollow with one hand. Zvil thrashed about like a jumping spider that had made some poor life choices and was waving every leg it had in protest. Red-faced with humiliation and rage, she twisted round and shrieked.
+
+"I'm never going to those boring lessons again! Not one more word! You're the oldest and the cleverest anyway. I'll end up in some tiny fief, living in some shabby tree hollow, spending my whole life eating, playing in the mud, and sleeping. So why not start now?"
+
+"You can't throw a tantrum just because you haven't learned as much at your age as I had at mine. And you certainly can't steal my life's ambition."
+
+Zvil's eyes went very wide.
+
+"Hiding in a tree hollow is MY plan. You've been fascinated by tax decrees and laws since you were four. How much of your clothing allowance do you secretly spend on the common folk every year? You truly love them. I truly can't stand them."
+
+"And don't think I'll play favorites. If my siblings want that ridiculously heavy crown... every one of you will have just as many books to chew through and just as much misery to suffer."
+
+"But I'll do everything I can. I'll teach you everything I know. I'll protect you and help you, right up until the day Mother and Father need one of you on that throne, and the best of you is ready for it."
+
+"And when that day comes, I'll dash into my tree hollow, happy as anything, without stopping for a single second, and I will never come out again. You lot will leave everything I need at the entrance on a regular schedule, and then clear off as far as you possibly can."
+
+...
+
+Many years later, far from her homeland, Zvil and her people built a small new country that appears in no book anywhere.
+
+Sometimes, on autumn afternoons, she would stare at a tree hollow and drift away into thought.
+
+She always felt she had forgotten something. Of course she had. That black power had made everyone forget that country, and everyone who had stayed behind in that palace.
+
+She had forgotten a princess named Vivian.
+
+Vivian was the worst princess in the world. She was clever, elegant, and gracious.
+
+Vivian was the best princess in the world. She was rude, lazy, and did whatever she pleased.
+
+Vivian boiled herself down into a pot of soup.]]
+  },
+  CollectionHall_124409_Title = {
+    Text = "She and Her Tree Hole"
+  },
   CollectionHall_124410_Desc = {
     Text = "Eat eat eat eat...\nDelusions born of bewitchment.\nCrush crush crush crush...\nIncoherent murmurs of the abyss.\nDestroy! Destroy!! DESTROY!!! DESTROY!!!!\nUnstoppable, unbridled madness.\n\"Vortice hungry.\"\nThe girl gorged on chunks of flesh still dripping with blood. No matter how much she ate, the emptiness in her stomach refused to fade.\n\"Vortice thirsty.\"\nThe girl gulped the rank, rotting seawater. No matter how much she drank, the parched burning in her throat would not relent.\n\"Vortice sleepy.\"\nThe girl hit herself to stay awake. No matter how long she slept, the exhaustion in her mind never lifted.\nFor only pure destruction can appease the Thing within.\n\"But... Vortice says NO!\"\nThe girl defied the siren call of fate. She bound herself in specialized steel—a cage she can never shed.\nShe forged herself into an unbreakable prison; she used her own existence as the shackles to imprison the madness from the deep.\n\"Vortice, lock the bad thing!\"\nAnd so, the great whirlpool Moskstraumen, which appeared in AF 1■■ and claimed countless lives, fell into absolute silence at the end of AF 31■."
   },
@@ -1880,7 +1939,7 @@ And the wheel of fate would go on turning. It would bear witness to the battle s
     Text = "The old witch drifted between merchant ships, her figure always cloaked in the shadows of her tattered robe. The compass, she said, would guide people exactly where they were meant to go. The sailors laughed and jeered at her herb-scented nonsense, tossed down five Leonian Florins, and walked away with the exquisite brass trinket.\nLater, they docked at a small harbor town—one that would eventually lose its name.\nPontos loved this story. The compass's owner was charmed by Pontos.\nAfter all, no one could dislike Pontos—he was humorous, cheerful, as carefree as a passing breeze.\nGifted to his beloved nephew, it was meant to be a wonderful keepsake, a key to awaken his yearning for the distant town. Yet, it concealed the boy from him. Pontos would not allow it, nor would he ever permit his nephew's life to take any other course.\nYears passed, and as Pontos wandered through countless moonlit nights, searching for the figure who should have returned to Ebwynnos, this was exactly what he thought.\nOh right, that futile, protective spell had worn off at last. Pontos could finally bring him back.\nPontos knew the old tale well—that the compass guides people exactly where they are meant to go. What he failed to realize, however, was that just as every ship charts its own course, different travelers will inevitably choose different paths."
   },
   CollectionHall_124414_Title = {
-    Text = "Compass to False North"
+    Text = "The Errant Compass"
   },
   CollectionHall_124415_Desc = {
     Text = "\"Won't you buy a match?\" the girl whispered, her hands and feet red with cold. It was a winter night. \"Just one. Please.\"\n\n\"I'm sorry, little one. I won't be buying your matches,\" said the person in white, bowing just slightly, blotting out the winter moon. \"But I have something to sell to you.\"\n\n\"But I don't have any money...\"\n\n\"That's all right. Trust in the fairy's blessing, and you'll be selling your matches in no time.\"\n\nThe fairy in white pressed a sweet into the girl's hand, then leaned close to her ear.\n\n\"Do you see that middle-aged woman across the street, the one in the fur cloak? Take hold of her hem and cry as hard as you can. Say: Kind lady, it's so terribly cold, and my grandmother is gravely ill—if she can't get one good meal she'll die of sickness by morning. Please, I'm begging you, give me a little money.\"\n\n\"But Grandmother left me a long, long time ago...\"\n\n\"Better still! Just try to remember how that felt, and it'll make the crying more convincing...\"\n\n\"And if she's still stingy and won't open her purse, I have another trick. A woman out wandering the streets on a night like New Year's Eve—her home life is surely an unhappy one. So you add: Grandmother is the only family I have, and tonight of all nights, on New Year's Eve, no one wants to be all alone. Please, beautiful lady, only three pennies, so I can sell out my matches early and go home to be with Grandmother again.\"\n\n\"But a match costs one penny...\"\n\n\"The other two pennies—one is my commission, and the last one is an offering to it.\" Caraboo gave the wand in her hand a little shake, and the sleeping white grubs flowed like ripples over water.\n\n\"Don't think too hard about it. Just trust in the fairy's blessing, and this trick will work every time. Now remember: Don't let go of her hem until she's got the money out. And if it fails, we'll simply go and find the next lonely rich woman. Don't you worry; in a world like this one, there are more than enough rich women with spare coin to feed the two of us.\"\n\nWhy a trick that worked every time should ever fail—no one bothered to look into that anymore. In any case, after updating the script one hundred and eighty-two times, the little girl did sell out her matches.\n\nThere is no Fairy Godmother in the real world, but a counterfeit fairy saved the poor, pitiful girl from freezing to death all the same.\n\nHow wonderful. How wonderful indeed."
@@ -1888,8 +1947,14 @@ And the wheel of fate would go on turning. It would bear witness to the battle s
   CollectionHall_124415_Title = {
     Text = "Serene Truth"
   },
+  CollectionHall_124418_Desc = {
+    Text = "Suggested Translation"
+  },
+  CollectionHall_124418_Title = {
+    Text = "Suggested Translation"
+  },
   CollectionHall_124844_Desc = {
-    Text = "A mysterious girl hailing from Temurahn. By her own account, she was once a mere university student until a \"fateful romantic encounter\" thrust her into the role of vanguard for the A.U.G.E.—<Italic:Agency for the Unidentified Great Emergency>.\nDuring the Sect of Astral Dawn's \"Mist Disaster,\" Mouchette was unexpectedly summoned to the realm of Kadath. There, through a sacred ritual of Silver and Blood, she underwent a profound baptism—transcending her human limits to become an Awakener and ultimately bringing the \"Mist Disaster\" to its end.\nThough she remains a traveler immersed in a world where she does not truly belong, Mouchette continues to search for a path home. Yet, she is equally captivated by the shifting tides of this realm, driven by a yearning to witness \"the end of the world.\""
+    Text = "<Title:Introduction>\nA mysterious girl hailing from Temurahn. By her own account, she was once a mere university student until a \"fateful romantic encounter\" thrust her into the role of vanguard for the A.U.G.E.—<Italic:Agency for the Unidentified Great Emergency>.\nDuring the Sect of Astral Dawn's \"Mist Disaster,\" Mouchette was unexpectedly summoned to the realm of Kadath. There, through a sacred ritual of Silver and Blood, she underwent a profound baptism—transcending her human limits to become an Awakener and ultimately bringing the \"Mist Disaster\" to its end.\nThough she remains a traveler immersed in a world where she does not truly belong, Mouchette continues to search for a path home. Yet, she is equally captivated by the shifting tides of this realm, driven by a yearning to witness \"the end of the world.\""
   },
   CollectionHall_124844_LockTip = {
     Text = "Awaken \"Mouchette\""
@@ -1921,7 +1986,7 @@ This time will be no different.
 She will walk out of the mist of this new world and return to her own... whatever the cost might be.]]
   },
   CollectionHall_126471_LockTip = {
-    Text = "Complete Multiverse Link \"Baptism of Silver and Blood\""
+    Text = "Clear Multiverse Link \"Baptism of Silver and Blood\""
   },
   CollectionHall_126471_Title = {
     Text = "Unveiling a New World"
@@ -1930,7 +1995,7 @@ She will walk out of the mist of this new world and return to her own... whateve
     Text = "Every mist must one day lift.\nWhen it does, the cries that once pierced the fog will fall silent, and the blood on the altar will be washed away.\nLong-lost souls will find their rest, guided at last to their true path—\nwhether toward the shimmering stars or the solid earth below."
   },
   CollectionHall_126472_LockTip = {
-    Text = "Complete Multiverse Link \"Baptism of Silver and Blood\""
+    Text = "Clear Multiverse Link \"Baptism of Silver and Blood\""
   },
   CollectionHall_126472_Title = {
     Text = "When the Mist Clears"
@@ -1939,7 +2004,7 @@ She will walk out of the mist of this new world and return to her own... whateve
     Text = "The cosmos birthed worlds; worlds birthed life; life birthed divergent laws and beliefs.\nWhen these lives collide, it is never a simple trial of strength or will.\nIt is the collision of two universes—eternally parallel, yet forced to intersect."
   },
   CollectionHall_126473_LockTip = {
-    Text = "Complete Multiverse Link \"Baptism of Silver and Blood\""
+    Text = "Clear Multiverse Link \"Baptism of Silver and Blood\""
   },
   CollectionHall_126473_Title = {
     Text = "Clash of Beliefs"
@@ -1948,7 +2013,7 @@ She will walk out of the mist of this new world and return to her own... whateve
     Text = "When the mission ends, I will part with my old self.\nGoodbye to the past I can never go back to. To Temurahn, to the human I once was.\nI will mist that mist-shrouded place.\nI'll start over here, where the mist is gone—in this strange, terrifying new home."
   },
   CollectionHall_126474_LockTip = {
-    Text = "Complete Multiverse Link \"Baptism of Silver and Blood\" on Hard Mode"
+    Text = "Clear Multiverse Link \"Baptism of Silver and Blood\": Hard"
   },
   CollectionHall_126474_Title = {
     Text = "Rebirth in the Mist"
@@ -1957,7 +2022,7 @@ She will walk out of the mist of this new world and return to her own... whateve
     Text = "In a cruel world, a single soul can burn to ash in an instant.\nSo we look to others for help: to family, love, and memory.\nThese bonds become a quiet strength that keeps us going—letting us burn a little longer in this world."
   },
   CollectionHall_126475_LockTip = {
-    Text = "Complete Multiverse Link \"Baptism of Silver and Blood\""
+    Text = "Clear Multiverse Link \"Baptism of Silver and Blood\""
   },
   CollectionHall_126475_Title = {
     Text = "Cruel Survival Wisdom"
@@ -1968,7 +2033,7 @@ The ancient stars have seen worlds begin, thrive, and fade. Inevitably, they wil
 For those who want to survive: salvation isn't found in the dirt or on this treacherous earth. Look up. It lies in the reach of the stars, in that everlasting realm.]]
   },
   CollectionHall_126476_LockTip = {
-    Text = "Complete Multiverse Link \"Baptism of Silver and Blood\""
+    Text = "Clear Multiverse Link \"Baptism of Silver and Blood\""
   },
   CollectionHall_126476_Title = {
     Text = "Where the Stars Abide"
@@ -1981,7 +2046,7 @@ A world someone gave their life for shouldn't be destroyed.
 At least not now. And certainly not by her own hand.]]
   },
   CollectionHall_126477_LockTip = {
-    Text = "Complete Multiverse Link \"Baptism of Silver and Blood\" on Hard Mode"
+    Text = "Clear Multiverse Link \"Baptism of Silver and Blood\": Hard"
   },
   CollectionHall_126477_Title = {
     Text = "Incomprehensible Choice"
@@ -1993,7 +2058,7 @@ At least not now. And certainly not by her own hand.]]
     Text = "The Night-Cryer's Lull"
   },
   CollectionHall_126989_Desc = {
-    Text = "Her true origin is now beyond verification; the earliest, most fragmented records of this ancient \"deity\" date back thousands of years.\nNo two eyes see her the same. She alters memory without a trace, weaving her image into the minds of those who look upon her until they believe she is the only thing that has ever mattered.\nUnlike most other Awakeners, she is almost entirely void of human emotion or sentiment.\nShe is a thought, a delirious whim, a wisp of drifting mist. To some, she is Xu; to others, Liu, Li, Qian, or Zhang. She is born of Rapture and pursues the endless pleasure derived from Chaos.\nYet she is not entirely beyond comprehension. To those she favors—those who grant her the utmost delight—she may reveal a glimpse of her true name, a name that does not shift or fade like the rest:\n\nQiān Shàn Xuán Nǚ, <Italic:\"The Obsidian Matriarch of Thousand Fans\">."
+    Text = "<Title:Introduction>\nHer true origin is now beyond verification; the earliest, most fragmented records of this ancient \"deity\" date back thousands of years.\nNo two eyes see her the same. She alters memory without a trace, weaving her image into the minds of those who look upon her until they believe she is the only thing that has ever mattered.\nUnlike most other Awakeners, she is almost entirely void of human emotion or sentiment.\nShe is a thought, a delirious whim, a wisp of drifting mist. To some, she is Xu; to others, Liu, Li, Qian, or Zhang. She is born of Rapture and pursues the endless pleasure derived from Chaos.\nYet she is not entirely beyond comprehension. To those she favors—those who grant her the utmost delight—she may reveal a glimpse of her true name, a name that does not shift or fade like the rest:\n\nQiān Shàn Xuán Nǚ, <Italic:\"The Obsidian Matriarch of Thousand Fans\">."
   },
   CollectionHall_126989_LockTip = {
     Text = "Unlock after awakening \"Xu\""
@@ -2068,7 +2133,7 @@ Only on some weary nights did she reluctantly take them out and gently savor the
     Text = "Incalculable Factor"
   },
   CollectionHall_127114_Desc = {
-    Text = "Pain, intense pain filled her every sense.\n\nThe metal diving suit was insignificant under the water pressure, its shell buckling inward, screws bursting. Something pressed against her abdomen, something pierced her arm. Cold seawater squeezed in through the damaged suit, and only the thickened metal helmet barely held its form, preserving a meager amount of oxygen for her.\n\nThrough the lone peephole of the helmet, she watched as the water outside turned from azure to ink blue, and from ink blue to pitch black. The vapor from her breath condensed on the glass, and the roar of the whirlpool gradually faded, becoming mere phantasms in her ears. She gradually lost sensation in her limbs, her breathing growing heavier.\n\nShe guessed she must have fainted, from cold, blood loss, and lack of oxygen; any would be enough to cloud her consciousness. Yet she was unsure because, no matter how much she blinked, all she saw was the same darkness.\n\nThis was a place where light could not reach, an uncharted domain in Aequor.\n\nA dull excitement finally stirred her blood—an unknown domain, the final adventure. Wouldn't she have fulfilled her dream? Even though she couldn't see anything now.\n\nA strange sensation came from her ankle. Instinctively looking down, she discovered that, in the darkness, something seemed to climb up her leg. Was it a peculiar deep-sea creature, colder than the sea itself? How... in such darkness, she seemed able to see its outline?\n\nBlack, writhing, like sludge...\nWhat is this? Where is she? Who... is she?"
+    Text = "Pain—searing pain—filled every one of her senses.\nThe metal diving suit was no match for the pressure. Its shell buckled inward, and screws shot loose. Something crushed against her abdomen; something else pierced her arm. Cold seawater forced its way through the ruptured suit. Only the thickened metal helmet retained its shape, preserving a meager supply of oxygen.\nThrough the helmet's single peephole, she watched the water outside shift from azure to ink blue, then from ink blue to absolute black. Her breath fogged the glass. The roar of the whirlpool gradually faded, becoming little more than a phantom in her ears. Sensation slowly left her limbs, and each breath grew heavier than the last.\n\nShe assumed she had fainted from the cold, blood loss, or lack of oxygen. Any one of them would have been enough to cloud her consciousness. Yet she could not be certain. No matter how many times she blinked, all she saw was the same darkness.\nThis was a place beyond the reach of light—an uncharted domain in the deep sea.\nA dull excitement finally stirred within her. An unknown realm. Her final adventure. Had she not dreamed of this moment all her life? She couldn't see anything, though...\n \nThen she felt something strange around her ankle.\nShe instinctively looked down and saw something moving up her leg through the darkness. Was it some peculiar creature, colder than the sea itself?\n\nHow could she see its outline in such darkness?\nIt was black and writhing, like sludge...\n\n<Italic:\"What is this? Where am I? Who... am I?\">"
   },
   CollectionHall_127114_Title = {
     Text = "Memory Spiral"
@@ -2086,7 +2151,7 @@ Only on some weary nights did she reluctantly take them out and gently savor the
     Text = "Gift of Decay"
   },
   CollectionHall_127117_Desc = {
-    Text = "A.F.@1/06/05\nAlbinor brought back some rare Silvers from the D-Rift. Truly impressive.\nI made some improvements to the purification method.\nThis time, I introduced a sufficient amount of carbon dioxide and chlorine gas, followed by low-temperature evaporation and crystallization...\nThese mechanical steps aren't worth recording in detail.\n\nA.F.@1/06/06\nI dissected the internal organs and limbs of specimen 024.\nThis material was brought back by Albinor from the clinic and has generated 13 dissolution holes, with a maximum diameter of 8mm.\nCutting the parasitic organisms of the OS-106 D-Rift monster.\nAccording to the comparison of various test data, it shows the highest resonance compatibility with 024.\nThe only issue is... those tentacles are a bit too \"lively.\"\nI think I won't want to eat octopus for a long time.\nI hope the final result doesn't disappoint me.\n\n@1 Year 6 Month 6 Day\nThe grafting experiment succeeded, but the vital signs of the specimen disappeared.\nThis is a common occurrence; we just need to ensure that the grafting site hasn't spread infection.\nSent for a week of observation—what follows won't be my responsibility anymore.\nToday, I read two articles criticizing living Awakener experiments in the \"Internal Journal.\"\nNeedless to say, the signatures reveal they are my old friends from Mythag.\nIt's laughable—if these old fogeys would just move their hefty butts and visit the lab, they'd know my conclusions are unshakable.\nThe experiment with 024 will serve as an excellent counterattack.\n\nA.F.@1/06/22\nTwo weeks have passed, and the vital signs of 024 remain unstable—or rather, the personality within her is dividing and multiplying rapidly like cellular mitosis.\nThe experiment has failed in an astonishing manner.\nSend 024 to the wax museum; I don't need her following me daily, reminding me of my foolishness and rashness."
+    Text = "A.F.@1/06/05\nAlbino brought back some rare Silver Cores from the D-Rift. Truly impressive.\nI made some improvements to the purification method.\nThis time, I introduced a sufficient amount of carbon dioxide and chlorine gas, followed by low-temperature evaporation and crystallization...\nThese mechanical steps aren't worth recording in detail.\n\nA.F.@1/06/06\nI dissected the internal organs and limbs of specimen 024.\nThis material was brought back by Albino from the clinic and has generated 13 dissolution holes, with a maximum diameter of 8mm.\nCutting the parasitic organisms of the OS-106 D-Rift monster.\nAccording to the comparison of various test data, it shows the highest resonance compatibility with 024.\nThe only issue is... those tentacles are a bit too \"lively.\"\nI think I won't want to eat octopus for a long time.\nI hope the final result doesn't disappoint me.\n\n@1/06/06\nThe grafting experiment succeeded, but the vital signs of the specimen disappeared.\nThis is a common occurrence; we just need to ensure that the grafting site hasn't spread infection.\nSent for a week of observation—what follows won't be my responsibility anymore.\nToday, I read two articles criticizing living Awakener experiments in the \"Internal Journal.\"\nNeedless to say, the signatures reveal they are my old friends from Mythag.\nIt's laughable—if these old fogeys would just move their hefty butts and visit the lab, they'd know my conclusions are unshakable.\nThe experiment with 024 will serve as an excellent counterattack.\n\nA.F.@1/06/22\nTwo weeks have passed, and the vital signs of 024 remain unstable—or rather, the personality within her is dividing and multiplying rapidly like cellular mitosis.\nThe experiment has failed in an astonishing manner.\nSend 024 to the wax museum; I don't need her following me daily, reminding me of my foolishness and rashness."
   },
   CollectionHall_127117_Title = {
     Text = "Aberrant Devour"
@@ -2105,7 +2170,7 @@ But as death's shadow fell, it returned at last to its original form.]]
     Text = "Heart of Silver"
   },
   CollectionHall_127119_Desc = {
-    Text = "Time flowed, and Lotan could no longer clearly recall her memories of the planet's birth.\nShe only remembered that she was a chosen being.\n\nThis was a story that took place before all concepts had arisen.\n\"Life\" had not yet taken root, and the \"Gods\" were still far beyond the heavens.\nWithin this chaotic nebula, Chaos collided with Chaos, and matter gradually took form amidst the impacts and turbulence.\nStars gathered dust, rocks rose into mountainous shapes, and atmospheres condensed into vast bodies of water.\nThen, this place was declared a \"planet.\"\n\nThe soul of Chaos, trapped within the cage of time, crashed against the newborn soil.\nUnable to control its savage nature, driven by the urge to destroy, It toppled countless mountains and filled countless rivers and lakes.\nThen—The \"Gods\" crossed the distant stars and descended upon the barren world.\n\nThe \"Gods\" brought the seeds of civilization, and also imprisoned the soul of Chaos within a \"structured\" body.\n\"Make a pact with me...\"\nFacing the roaring Spirit of Chaos, the white-robed \"God\" whispered.\n\"A great civilization will be born here.\"\n\"You will meet wise but inactive philosophers, and clash with uncertain blades... In the future, you will no longer be ruled by destruction and devastation.\"\n\"Until that day comes... Until we are reunited, protect this place for me.\""
+    Text = "Time flowed, and Lotan could no longer clearly recall her memories of the planet's birth.\n\nShe only remembered that she was a chosen being.\n\n\nThis was a story that took place before all concepts had arisen.\n\n\"Life\" had not yet taken root, and the \"Gods\" were still far beyond the heavens.\n\nWithin this chaotic nebula, Chaos collided with Chaos, and matter gradually took form amidst the impacts and turbulence.\n\nStars gathered dust, rocks rose into mountainous shapes, and atmospheres condensed into vast bodies of water.\n\nThen, this place was declared a \"planet.\"\n\n\nThe soul of Chaos, trapped within the cage of time, crashed against the newborn soil.\n\nUnable to control its savage nature, driven by the urge to destroy, It toppled countless mountains and filled countless rivers and lakes.\n\nThen—The \"Gods\" crossed the distant stars and descended upon the barren world.\n\n\nThe \"Gods\" brought the seeds of civilization, and also imprisoned the soul of Chaos within a \"structured\" body.\n\n\"Make a pact with me...\"\n\nFacing the roaring Spirit of Chaos, the white-robed \"God\" whispered.\n\n\"A great civilization will be born here.\"\n\n\"You will meet wise but inactive philosophers, and clash with uncertain blades... In the future, you will no longer be ruled by destruction and devastation.\"\n\n\"Until that day comes... Until we are reunited, protect this place for me.\""
   },
   CollectionHall_127119_Title = {
     Text = "Celestial Beast"
@@ -2114,10 +2179,10 @@ But as death's shadow fell, it returned at last to its original form.]]
     Text = "When the Duke appointed him a knight, the boy had witnessed only seven cycles of the four seasons.\n\nThough the Duke's gesture was born of a whimsical tease, the court took the oath to heart. The veteran knights honed his skills in horseback archery, the attendants drilled him in the nuances of etiquette, and the Princess—above all others—placed her absolute trust in her young protector.\n\nWhile strolling across the wild highlands of Aequidan and into the deep gorge, the young knight led the Princess's horse by the reigns. She lay weakly across the saddle, a hidden darkness slowly devouring her body from within.\n\n\"Princess, we can't go any further,\" he whispered.\n\nTo cross the gorge and the river beyond was to abandon the very soil that nurtured them. Outside their borders, war raged; the enemy watched their fertile lands with a hungry, predatory gaze. Only the great chasm had preserved their peace, allowing this small fragment of the world to maintain the dignity of a \"nation.\"\n\nFrom the safety of the cliffs, they had watched the downfall of those across the water. The pleas of the innocent drowned in the river, destined only to become the tragic meter of the victors' poetry.\n\nBut no matter how great the nation, none can truly escape the currents of history.\n\nThe enemy eventually came. They severed the knight's tender hands, ensuring he could never again raise spear or shield. They crushed his fragile knees, forcing him to watch in helpless agony as the cavalry smashed through the palace doors. Even then, the knight struggled, biting at the legs of the enemy's warhorses, a desperate and futile effort to halt their atrocities.\n\nThen, for the first time, he saw the \"black plague\" the Princess had warned of.\n\nA flood of dark liquid burst from the palace doors. It surged over the cavalry's greaves, yet the invaders did not falter. The \"black plague\" rose, filling the knight's mouth and nose and choking his lungs, yet he fought the urge to succumb.\n\nThen, a familiar voice—gentle and known—echoed in the chambers of his mind. \"You've done enough... my most loyal knight.\"\n\nIn the end, only a vast, silent blankness remained."
   },
   CollectionHall_127120_Title = {
-    Text = "Heart of a Knight"
+    Text = "A Knight's Vow"
   },
   CollectionHall_127121_Desc = {
-    Text = "They are born from humanity's imagination of the unknown, yet they do not possess the hysteria and clawing behavior often imagined.\n\nThey are rational; they are calm.\n\nThey come for the future, they come for existence.\n\nThey are the most unusual, the most incredible miracles.\n\nAt first, their voice was like the chirping of insects. But after fully comprehending their thoughts, that voice fell silent.\n\nYet afterward, the masters of the voice attempted to influence every decision she made.\n\nIn her first year as an <Awakener>, she learned to coexist with the voices in her head.\n\nShe plunged into consciousness, becoming part of the gestalt, seizing the information and knowledge she needed, and finally disengaging safely to return to reality.\n\nShe did the same when the \"Black Plague\" came for this body.\n\nShe aimed to separate the body from knowledge, memory, and soul, making the brain an immortal entity.\n\nAfter the surgery, she nearly entered a vivid and wonderful sleep—but within mere seconds, her thoughts began to operate once more.\n\nShe knew clearly that she was approaching that absolute destruction surpassing form, power, and the chaos of symmetry."
+    Text = "They are born from humanity's imagination of the unknown, yet they do not possess the hysteria and clawing behavior often imagined.\n\nThey are rational; they are calm.\n\nThey come for the future, they come for existence.\n\nThey are the most unusual, the most incredible miracles.\n\nAt first, their voice was like the chirping of insects. But after fully comprehending their thoughts, that voice fell silent.\n\nYet afterward, the masters of the voice attempted to influence every decision she made.\n\nIn her first year as an Awakener, she learned to coexist with the voices in her head.\n\nShe plunged into consciousness, becoming part of the gestalt, seizing the information and knowledge she needed, and finally disengaging safely to return to reality.\n\nShe did the same when the \"Black Plague\" came for this body.\n\nShe aimed to separate the body from knowledge, memory, and soul, making the brain an immortal entity.\n\nAfter the surgery, she nearly entered a vivid and wonderful sleep—but within mere seconds, her thoughts began to operate once more.\n\nShe knew clearly that she was approaching that absolute destruction surpassing form, power, and the chaos of symmetry."
   },
   CollectionHall_127121_Title = {
     Text = "Deathless Ascent"
@@ -2151,7 +2216,7 @@ But in my eyes, you are no different.
     Text = "Kiss of Repose"
   },
   CollectionHall_127124_Desc = {
-    Text = "The first time you saw a living golem was at the scholar lady's house.\n\"Even now, she still amazes me. To me, she is the universe itself.\"\nThe golem gives you a mechanical smile, muttering incomprehensibly.\nYou gaze into her gray eyes, feeling like you are in a surging gray ocean, the shimmering waves moving from one horizon to another.\n\nBefore leaving, the scholar lady hands you a worn booklet with notes on making golems.\nThat night, you spread it out to study the scribbled formulas and spells, but your mind is filled with the golem's elusive smile.\nYou never forget her.\n\nDays later, you find an excuse to visit again.\nYou step over piles of books, tools, and skeletons, pull aside heavy curtains and entwined cobwebs, finally squatting before the golem.\nThe scholar lady is huddled in a corner, looking haggard and drained of light in just a few days.\n\"You came... just like them.\"\nThe scholar lady coughs weakly.\n\"Yes... I came.\"\nYou pick up the golem's hand and kiss it repeatedly.\nIts cool fingertips brush against your neck, causing a slight pain. You close your eyes.\n\nWhen you wake up, you are bathed in warm white sunlight, your body fluctuating with gentle waves.\nYou feel unprecedented lightness, as if your soul has left your body.\nYou turn your head and see gray-black heads.\nThey wail, twist, like dark wildflowers scattered across the gray primeval ocean.\n\"No—\"\nYour throat chokes out black mucus, and you can no longer move.\nIt turns out you have become one of those heads.\n\n\"In June of Year 2, renowned alchemist Romalin Ludwig was found mysteriously dead in his study, his head missing. The mysterious alchemy manual also disappeared...\"\n\n(This content is recorded in Volume 2 of \"Alchemy Anecdotes\" from Mythag Library)"
+    Text = "The first time you saw a living golem was at the scholar lady's house.\n\n\"Even now, she still amazes me. To me, she is the universe itself.\"\n\nThe golem gave you a mechanical smile and muttered something incomprehensible. You gazed into her gray eyes and felt as though you had fallen into a surging gray ocean, its shimmering waves stretching from one horizon to the other.\n\nBefore you left, the scholar lady handed you a worn booklet containing notes on the creation of golems. That night, you spread it open and studied its scribbled formulas and spells, but your mind remained filled with the golem's elusive smile.\n\nYou could never forget her.\n\nSeveral days later, you found an excuse to visit again. You stepped over piles of books, tools, and skeletons, pulled aside heavy curtains tangled with cobwebs, and finally crouched before the golem.\n\nThe scholar lady was huddled in a corner. In just a few days, she had become haggard and drained of light.\n\n\"You came... just like the others.\"\n\nThe scholar lady coughed weakly.\n\n\"Yes... I came.\"\n\nYou took the golem's hand and kissed it again and again.\n\nIts cool fingertips brushed against your neck, causing a brief stab of pain. You closed your eyes.\n\nWhen you awoke, warm white sunlight bathed you. Your body undulated in gentle waves.\n\nYou felt lighter than ever before, as though your soul had slipped free of your body.\n\nYou turned your head and saw gray-black heads.\n\nThey wailed and writhed like dark wildflowers scattered across a gray primeval ocean.\n\n\"No—\"\n\nBlack mucus caught in your throat, and you could no longer move.\n\nYou realized that you had become one of those heads.\n\n\"In June of Year 2, the renowned alchemist Romalin Ludwig was found mysteriously dead in his study. His head was missing, and the mysterious alchemical manual had disappeared...\"\n\n—Recorded in Volume 2 of <Italic:Alchemy Anecdotes>, Mythag Library"
   },
   CollectionHall_127124_Title = {
     Text = "Treasured Rarity"
@@ -2167,21 +2232,16 @@ But in my eyes, you are no different.
 Amidst the wind and rain-swept night, the daughter of the deity sat alone beneath the porthole.
 
 The icy moonlight shone upon the swaddling clothes, where the Divine Fetus, dripping with black viscous fluid, slept peacefully.
-
 She began to sing a lullaby.
 
 <Italic:"Hush now, hush, my seaborne dear.">
-
 <Italic:"The Black Moon holds your cradle near...">
-
 <Italic:"Swallow the stars in your dream's mere.">
 
 The song was also a prayer, and deep-sea fish gathered at its call.
-
 The entire vessel became a gigantic altar, much like the day she gave birth to the Divine Fetus.
 
 She cut open her own chest, removed the dripping flesh and bone, repaying the kindness of her upbringing and the destiny of her race with her life.
-
 Her sacrifice did not earn the freedom she craved; death was not eternal rest, but merely the beginning of tragedy.
 
 Since then, her only peace came in the night.
@@ -2189,7 +2249,6 @@ Since then, her only peace came in the night.
 <Italic:"Hush now, hush, my seaborne dear...">
 
 When this lullaby concludes, the great Eternal Realm will pierce the surface and rise from the turbulent ocean.
-
 Embracing this futile illusion, Murphy gently closed her eyes.]]
   },
   CollectionHall_127126_Title = {
@@ -2265,7 +2324,7 @@ They will remember the pain of abandonment, forever crawling through the white d
     Text = "Amber-Tinted Death"
   },
   CollectionHall_127131_Desc = {
-    Text = "<Italic:\"Do you regret it now?\">\n\nThe ancient deity, reborn from a resplendent glazed goblet, inhaled her scent. It lingered like a ghost upon her shoulder as he pushed open the window to usher in a night breeze laced with a faint fragrance.\n\n\"A single furrow of my brow causes beacon fires to flare along the city walls. If I smile, tribute boats from every land sail up the rivers, laden with wonders: rare treasures, exotic beasts, honeyed brews, and delicacies. I am the most precious treasure of the entire dynasty—why should I regret?\"\n\nFlushed with wine, she giggled and nestled into plush cushions of silk and fur, drowsy and content.\n...\n<Italic:\"Do you regret it now?\">\n\nThe ancient deity, bound to a wisp of incense, conversed with her. Faint, illusory smoke drifted down from the pavilion, tracing the outline of a flower bud as its petals unfurled.\n\n\"They exhaust themselves in a fever of plots and rivalries, while I reap the rewards without lifting a finger. The higher they climb, the harder they fall—but I? I already have everything. If anyone is due for regret, it certainly isn't me.\"\n\nWith a cheeky grin, he refilled the jug and casually plucked a soft twig to tease the insects chirping in their cage.\n...\n<Italic:\"Do you regret it now?\">\n\nThe ancient deity, emerging from the well in the form of swirling mist, chuckled softly in her ear. Its tendrils brushed through her hair and shook loose a plump white magnolia from its branch.\n\n\"I have love, I have bonds, I have warm congee when I return home at sunset, and I also have fine wine for joyous gatherings. How could I regret? Truly, I do not.\"\n\nShe picked up the <Italic:huadian> to put it on her forehead. The warm, golden candlelight swayed along the hem of her skirt; her gaze clung earnestly to the window, waiting for the one who would return.\n...\n<Italic:\"Do you regret it now?\">\n\nThe hem of her skirt, once elegant, is now spattered with the foul mire before the Palace Gates. The guards who yesterday offered her fawning gifts now stand deaf to her wailing pleas; two cold halberds cross and fall, sealing away her last path to life. \n\nThe mist heaves a long, lingering sigh. Then, crimson blood blooms upon the snow, only to be utterly buried by the next winter squall.\n...\n<Italic:\"Do you regret it now?\"> \n\nPearls from the South Seas spill from sandalwood chests, shattering against the green-stone floor. The crisp, clattering music of their fall is more melodious than any music. \n\nThe scrolls he most cherished—those he hung before his desk to admire daily—tumble into the hall. The brushwork of a master's landscape is pierced and shredded by a blade's tip, much like the sovereign lands he ignored as they were poisoned by the fires of war. \n\nThe mist curls in mockery. Then, a fire ignites, and the carved beams and painted rafters are reduced to the dying embers of a fallen dynasty.\n\n<Italic:\"Do you regret it now?\"> \n\nThe man whose name she once tasted upon her tongue never returns. Along a distant river lie withered bones; upon a silken pillow a beauty waits in vain. \n\nDid he become a trusted minister to the Emperor, or a consort to the Princess? Did he linger amidst the \"flowers\" of the pleasure quarters, never to look back? Or was he devoured by famished refugees, serving as mere grain for a year of disaster? \n\nThe mist murmurs in ambiguous tones, yet it never grants her the answer she so desperately seeks.\n\nThe most precious treasure in the dynasty's heyday becomes the most cherished burial offering when the dynasty falls.\nThe most carefree favorite of a flourishing family becomes the most ideal scapegoat when the family declines.\n\nAnd as for the last story—it is one that is all too common in this world."
+    Text = "<Italic:\"Do you regret it now?\">\n\nThe ancient deity, reborn from a resplendent glazed goblet, inhaled her scent. It lingered like a ghost upon her shoulder as he pushed open the window to usher in a night breeze laced with a faint fragrance.\n\n\"A single furrow of my brow causes beacon fires to flare along the city walls. If I smile, tribute boats from every land sail up the rivers, laden with wonders: rare treasures, exotic beasts, honeyed brews, and delicacies. I am the most precious treasure of the entire dynasty—why should I regret?\"\n\nFlushed with wine, she giggled and nestled into plush cushions of silk and fur, drowsy and content.\n...\n<Italic:\"Do you regret it now?\">\n\nThe ancient deity, bound to a wisp of incense, conversed with him. Faint, illusory smoke drifted down from the pavilion, tracing the outline of a flower bud as its petals unfurled.\n\n\"They exhaust themselves in a fever of plots and rivalries, while I reap the rewards without lifting a finger. The higher they climb, the harder they fall—but I? I already have everything. If anyone is due for regret, it certainly isn't me.\"\n\nWith a cheeky grin, he refilled the jug and casually plucked a soft twig to tease the insects chirping in their cage.\n...\n<Italic:\"Do you regret it now?\">\n\nThe ancient deity, emerging from the well in the form of swirling mist, chuckled softly in her ear. Its tendrils brushed through her hair and shook loose a plump white magnolia from its branch.\n\n\"I have love, I have bonds, I have warm congee when I return home at sunset, and I also have fine wine for joyous gatherings. How could I regret? Truly, I do not.\"\n\nShe picked up the <Italic:huadian> to put it on her forehead. The warm, golden candlelight swayed along the hem of her skirt; her gaze clung earnestly to the window, waiting for the one who would return.\n...\n<Italic:\"Do you regret it now?\">\n\nThe hem of her skirt, once elegant, is now spattered with the foul mire before the Palace Gates. The guards who yesterday offered her fawning gifts now stand deaf to her wailing pleas; two cold halberds cross and fall, sealing away her last path to life. \n\nThe mist heaves a long, lingering sigh. Then, crimson blood blooms upon the snow, only to be utterly buried by the next winter squall.\n...\n<Italic:\"Do you regret it now?\"> \n\nPearls from the South Seas spill from sandalwood chests, shattering against the green-stone floor. The crisp, clattering music of their fall is more melodious than any music. \n\nThe scrolls he most cherished—those he hung before his desk to admire daily—tumble into the hall. The brushwork of a master's landscape is pierced and shredded by a blade's tip, much like the sovereign lands he ignored as they were poisoned by the fires of war. \n\nThe mist curls in mockery. Then, a fire ignites, and the carved beams and painted rafters are reduced to the dying embers of a fallen dynasty.\n\n<Italic:\"Do you regret it now?\"> \n\nThe man whose name she once tasted upon her tongue never returns. Along a distant river lie withered bones; upon a silken pillow a beauty waits in vain. \n\nDid he become a trusted minister to the Emperor, or a consort to the Princess? Did he linger amidst the \"flowers\" of the pleasure quarters, never to look back? Or was he devoured by famished refugees, serving as mere grain for a year of disaster? \n\nThe mist murmurs in ambiguous tones, yet it never grants her the answer she so desperately seeks.\n\nThe most precious treasure in the dynasty's heyday becomes the most cherished burial offering when the dynasty falls.\nThe most carefree favorite of a flourishing family becomes the most ideal scapegoat when the family declines.\n\nAnd as for the last story—it is one that is all too common in this world."
   },
   CollectionHall_127131_Title = {
     Text = "Vain Regrets"
@@ -2316,7 +2375,7 @@ When all the pain and despair were over, she would heal, return to the place cal
     Text = "Veiled Anguish"
   },
   CollectionHall_127135_Desc = {
-    Text = "She never dreams.\n\nThe young apprentice sculptor firmly believes in absolute rationality and order, just like her cold, lifeless works.\nFrom the moment she first laid eyes on it, she was captivated.\nSoft, pure—it was the perfect coloring material.\nUnder the moonlight, she worked tirelessly, bringing the black goo from the graveyard back to her studio.\n\nA week later, a sculpture titled \"@2\" was exhibited at the fair.\nThat night, she heard waves from afar.\nFor the first time, she dreamed.\nUnder the tranquil morning light, the dust-covered underwater palace lay peacefully asleep.\nShe wandered through the white coral clusters, breathing in an atmosphere thick with loneliness and forgetfulness.\n\nWhen she awoke, her fingers were curling, turning black, and eventually sprouted white coral.\nShe inhaled repeatedly, sensing the murmurs of ancient times, the countless whispers of long-departed creatures.\nIt was a truly soft fossil.\nNervously, she began to laugh—so this is what dreaming feels like.\nShe locked herself in the studio, starting to create obsessively.\nMolding, sculpting, coloring...\nChaotic yet orderly. Inorganic yet organic.\n\nShe will forever dream."
+    Text = "She had never dreamed.\n\nThe young apprentice sculptor believed firmly in absolute rationality and order, just like the cold, lifeless works she created.\nFrom the moment she first laid eyes on it, she was captivated. Soft and pure, it was the perfect coloring material.\nBy moonlight, she worked tirelessly, carrying the black goo from the graveyard back to her studio.\nA week later, a sculpture titled \"@2\" was displayed at the fair.\n\nThat night, she heard the distant sound of waves.\nFor the first time, she dreamed.\nBeneath the tranquil light of morning, a dust-covered underwater palace lay peacefully asleep. She wandered among clusters of white coral, breathing in an atmosphere heavy with loneliness and oblivion.\n\nWhen she awoke, her fingers had begun to curl and turn black. Eventually, white coral sprouted from them.\nShe held the coral to her nose again and again, sensing the murmurs of ancient times—the countless whispers of creatures that had long since passed away.\nIt was a truly soft fossil.\nNervously, she began to laugh. \n\"So this is what dreaming feels like.\"\n\nShe locked herself in her studio and began creating obsessively.\n\nMolding. Sculpting. Coloring...\nChaotic yet orderly. Inorganic yet organic.\n\nShe would dream forever."
   },
   CollectionHall_127135_Title = {
     Text = "Death of Ms. Coral"
@@ -2342,36 +2401,7 @@ That beautiful person does not want me to fall into the grave like this, right?]
     Text = "Shrouded Birth"
   },
   CollectionHall_127137_Desc = {
-    Text = [[
-The exact origins of Wanda are widely debated among the locals of Cambrian.
-
-Some say they have seen Wanda sitting on a giant stone sinking into the lakeside.
-Others say she is a pharaoh from Lemmash, who he once saw with the same spine needle on a mummy.
-Still, some say she is a duchess from the Franco Highlands, who inherited a vast fortune after killing her four husbands in succession.
-..
-
-Rumors blew away like the wind, and the villagers continued to farm, weave, and grind.
-In those hard years, heavy taxes hung overhead like a razor, cutting off all the budding branches and illusions.
-Only... whenever passing by the lake area where the queen resides, the music from the thicket easily captivated everyone's hearts.
-That was a melody that shouldn't be here.
-It was too pleasant, too lazy, making it seem evil, like a devil's whisper.
-
-"Come, cast all this aside."
-"Merciful king sits at the lake's center, waiting for the service of blind servants..."
-
-So, on a windless night, the weary villagers put down their tools and decided to satisfy their curious desire to sneak away.
-He circumvented the forest, crossed the small bridge, the path blooming with flowers, not a glance spared.
-He saw the green lake.
-It connected to the low-hanging starry sky, with an ancient castle rising at the edge.
-
-The thorn-crowned queen sat in the center of the lake, patiently awaiting the pilgrims.
-She extended her hand, enjoying the kisses and worship of mere mortals.
-The dark clouds dispersed, the bright moon rose.
-The queen drove the spine needle into his back.
-The paralyzing liquid spread through his veins, and he knelt on the ground, dismembered and gouged of his eyes.
-
-At this point, the heavy gravity from the earth could no longer attract him, all his poetry and dreams were solely tethered to that queen.
-He finally welcomed his destiny]]
+    Text = "The true origins of Wanda remain a subject of widespread debate among the people of Cambrian.\n\nSome claim to have seen Wanda fall onto the lakeshore while seated upon a massive boulder.\n\nOne man insists that she was once a pharaoh from Remouahe. He claims to have seen the same spinal needles embedded in a mummy.\n\nOthers say she was a duchess from the Franco Highlands who inherited a vast fortune after all four of her husbands died in succession.\n\n...\n\nThe rumors scattered like leaves in the wind, while the villagers continued to farm, weave, and grind.\n\nIn those harsh years, heavy taxes hung over them like a razor, cutting away every budding hope and illusion.\n\nYet whenever they passed the lake where the queen resided, music from the thicket easily captivated their hearts.\n\nIt was a melody that had no place in that land—too beautiful, too languid. It seemed almost wicked, like a devil's whisper.\n\n\"Come. Cast all of this aside.\"\n\n\"The merciful queen sits at the center of the lake, waiting to receive the service of her blind servants...\"\n\nSo, on a windless night, the weary villagers put down their tools and decided to satisfy their curiosity.\n\nThey skirted the forest and crossed a small bridge. Flowers bloomed along the path, but they spared them not a glance.\n\nBefore them lay a green lake connected to the low-hanging, star-filled sky. An ancient castle rose along its edge.\n\nThe thorn-crowned queen sat at the center of the lake, patiently awaiting the pilgrims.\n\nShe extended her hand and reveled in the kisses and worship of mere mortals.\n\nThe dark clouds parted, and the bright moon emerged.\n\nThe queen drove a spinal needle into the villager's back.\n\nParalyzing liquid spread through his veins. He fell to his knees as his limbs were dismembered and his eyes gouged out.\n\nAt that moment, the earth's heavy gravity could no longer hold him. All his poetry and dreams were tethered solely to the queen.\n\nAt last, he welcomed his destiny."
   },
   CollectionHall_127137_Title = {
     Text = "Queen's Edict"
@@ -2383,7 +2413,7 @@ He finally welcomed his destiny]]
     Text = "Dear Papa Noel"
   },
   CollectionHall_127139_Desc = {
-    Text = "You and Ramona couldn't promise to meet again.\nAs the Gate slowly closed, the temporary farewell you'd envisioned in your hearts solidified into an inevitable eternity.\n\nSo, when she lightly hooked your little finger in those final, fleeting moments...\nit was already an unexpected and fortunate reunion.\n\n\"You haven't changed at all,\" she says.\n\nFor these words—for the faint warmth of her fingertip—you would give everything to leap across the galaxy and meet her, even across two worlds.\n\nNext year on this day, you vow with a pinky promise."
+    Text = "You and Ramona couldn't promise to meet again.\nAs the Gate slowly closed, the temporary farewell you'd envisioned in your hearts solidified into an inevitable eternity.\nSo, when she lightly hooked your little finger in those final, fleeting moments...\nit was already an unexpected and fortunate reunion.\n\"You haven't changed at all,\" she says.\nFor these words—for the faint warmth of her fingertip—you would give everything to leap across the galaxy and meet her, even across two worlds.\nNext year on this day, you vow with a pinky promise."
   },
   CollectionHall_127139_Title = {
     Text = "We Will Meet Again"
@@ -2634,30 +2664,7 @@ The nightmare's unease still trembled in his heart, where his slumbering soul we
     Text = "Twisted Knight Ballad"
   },
   CollectionHall_127149_Desc = {
-    Text = [[
-<Bold:January 24>
-I smell terrible.
-Today, while riding home with Teresa the housekeeper, we passed through the South Anpus District.
-It was not a pleasant experience.
-It's a dangerous place. Some people have strange wounds, like triangular holes.
-Teresa the housekeeper says it's the punishment from the Arrival for the heretics.
-
-<Bold:February 22>
-I've had a fever for a month.
-Finally, I ate something today. Fresh steak, tender, juicy...
-Yes, juicy.
-Red, sweet, and delicious.
-All the mirrors at home have been removed, and even Bobby doesn't dare look at me.
-Hehe. They don't know that at night, I can see my reflection in the window's shadow.
-On my face, neck, chest... from top to bottom, densely packed,
-grown with black triangles.
-
-<Bold:March 17>
-My cornea feels as if covered with a red veil.
-The world turned the color of blood.
-Father yelled at me from within the blood mist, the first time he spoke to me so loudly.
-He was close, but his voice was distant. I smelled despair, disgust, and blood.
-Do not take me away, do not...]]
+    Text = "<Bold:January 24>\nI smell awful.\nToday, while riding home with our housekeeper, Teresa, we passed through the South Hamp@1on District. It was not a pleasant experience.\nIt's a dangerous place. Some people there had strange wounds—triangular holes in their bodies.\n\nTeresa said it was the Lord's punishment for heretics.\n\n<Bold:February 22>\nI've had a fever for a month.\nToday, I finally managed to eat something: fresh steak, tender and juicy...\nYes, juicy.\nRed, sweet, and delicious.\nAll the mirrors in the house have been removed, and even Bobby is afraid to look at me.\n\nHehe. They don't know that at night, I can still see my reflection in the shadowed window.\nMy face, neck, and chest—from top to bottom—are densely covered in black @2 triangles.\n\n<Bold:March 17>\nIt feels as though a red veil has been draped over my eyes.\nThe world has turned the color of blood.\n\nFather shouted at me from within the crimson mist. It was the first time he had ever spoken to me so loudly.\nHe was close, yet his voice sounded distant. I could smell despair, disgust, and blood.\n\nNo...@2... Please... take me away... No..."
   },
   CollectionHall_127149_Title = {
     Text = "The Glutton's Tale"
@@ -2694,7 +2701,7 @@ Whether the Erivinians feel lonely about this is of no importance.]]
     Text = "Silent Banquet"
   },
   CollectionHall_127151_Desc = {
-    Text = "The girl opens her eyes to find herself in darkness.\n\"Hey!\" she shouts, \"Is anyone there?\"\nThe echo wavers and fades in the space with no visible boundaries as she takes a deep breath and shouts again, \"Sister, Brown, Westie!\"\n\"Is anyone there—\"\nA louder question than before drifts away and slowly returns. A few strands of bluish light seem to be drawn in by the echo from afar, formed by countless hovering, dust-like particles, winding through the air like serpents, rising and falling like waves. A continuous stream of light passes by the girl standing still, quickly turning the entire realm into a sea of stars, the tiny particles swishing through the girl's fingers and hair, leaving no trace.\n\"What is this...?\"\nThe glowing dust undulates slightly around her, offering no response.\n\"I remember the wax museum, I remember my sister, I... seem to have died. Is this heaven?\" She looks around, \"Why is there not even an angel here? It can't be hell, can it!\"\nHer voice falls beside her ear, and this time, even the echo does not appear again.\nAn inexplicable sense of loneliness arises from deep within her heart, and in a daze, she feels as if she has returned to before she met her sister and Brown. The foul odor from the dark sewer permeates, she is cold and hungry, yet unable to leave because someone pushed her down and a large barrel pressed down on top of the sewer.\nShe slaps her face and steps forward.\nThe dust parts in front of her, then gathers behind her. Lift a leg, set it down, lift a leg, set it down. She keeps walking and walking, unsure how long she has been walking or how far. Ahead of her are more dust and darkness, and behind her, whether the direction she came from or the path she had walked, has already left no trace until —\n\"Awake succeeded, Jenkin, Jenkin, can you hear me?\""
+    Text = "The girl opens her eyes and finds herself surrounded by darkness.\n\n\"Hey!\" she shouts. \"Is anyone there?\"\nHer voice wavers and fades into the boundless space. She takes a deep breath and calls out again.\n\"Sister? Brown? West-whelp?\"\n\"Is anyone there...?\"\n\nHer second question, louder than the first, drifts away and slowly returns. The echo seems to draw in strands of bluish light from the distance. Countless dust-like particles hover in the air, winding like serpents and rising and falling like waves.\nA continuous stream of light sweeps past the motionless girl, quickly transforming the entire realm into a sea of stars. The tiny particles slip through her fingers and hair, leaving no trace behind.\n\n\"What is this...?\"\nThe glowing dust undulates gently around her but offers no answer.\n\"I remember the wax museum. I remember my sister. I... think I died. Is this heaven?\"\nShe looks around.\n\"Why isn't there even an angel here? This can't be hell, can it?\"\nHer voice dies beside her ear. This time, even the echo fails to return.\n\nAn inexplicable loneliness rises from deep within her heart. Dazed, she feels as though she has returned to the time before she met her sister and Brown.\nThe foul stench of the dark sewer fills the air. She is cold and hungry, yet unable to escape. Someone had pushed her down, and a large barrel had been placed over the sewer, trapping her beneath it.\nShe slaps her face and steps forward.\nThe dust parts before her, then gathers behind her.\n\nLift a leg. Set it down.\nLift a leg. Set it down.\n\nShe continues walking, unsure how much time has passed or how far she has gone. Ahead lie only more dust and darkness. Behind her, the direction she came from and the path she has walked have vanished without a trace.\nUntil—\n\n\"You've been awakened... Jenkin? Jenkin, can you hear me?\""
   },
   CollectionHall_127151_Title = {
     Text = "Path Forsaken"
@@ -2903,39 +2910,32 @@ May you end my wait, return to the world, and let me hear your words of wisdom.]
     Text = "Dream of the Sea"
   },
   CollectionHall_127157_Desc = {
-    Text = "A countryside village girl wearing an extravagant gown, gold and silver jewelry, and a feather fan sneaks into the world of the elite...\nNothing could be more improper than this. A person of lower status trespassing into our ranks is simply scandalous...!\nI say, there should be mandatory identification badges indicating their status, so they are not mistaken for one of us.\n—Duke Philip Harold\n\nIf you live in Londinium, you must be familiar with the so-called \"Sorel Effect.\" \nStill worried that your clothes won't sell? You'd better pray you have some connections to gain the favor of Lady Sorel—yes, even a ridiculously silly pig-tail dress hat, if placed on Lady Sorel's head, will sell like hotcakes.\nShe is the pop idol of the new era.\n—\"The Fame Quiz of Lady Sorel,\" The Lady's Guide\n\nIt was a clear summer night.\nWe sat together on the marble-paved terrace, sipping aged noble botrytis wine, discussing poetry and world peace.\nAnd then something happened @4\nGet to the point? Ahem, my apologies...\nIn short, this woman cheated me out of three thousand Leo Fang, two properties in Soreland, and a sincere heart!\n—A heartbroken viscount who wishes to remain anonymous"
+    Text = "A country girl from the provinces, dressed in an extravagant gown and adorned with gold and silver jewelry, sneaks into the world of the elite with a feather fan in hand...\nNothing could be more improper. Someone of inferior status trespassing among our ranks is simply scandalous!\nI say, there should be mandatory identification badges displaying one's social standing, so such people cannot be mistaken for one of us.\n\n—Duke Philip Harold\n\nIf you live in Londinium, you must be familiar with the so-called \"Sorel Effect.\"\nStill worried that your clothes will not sell? You had better pray that you have connections enough to win Lady Sorel's favor. Even a ridiculously silly pig-tail dress hat will sell like hotcakes if placed on Lady Sorel's head.\nShe is the pop idol of the new era.\n\n—\"The Fame Quiz of Lady Sorel,\" <Italic:The Lady's Guide>\n\nIt was a clear summer night.\nWe sat together on the marble-paved terrace, sipping aged noble botrytis wine and discussing poetry and world peace.\nAnd then something happened @4\nGet to the point? Ahem, my apologies...\nIn short, this woman cheated me out of three thousand Leo Fang, two properties in Sc@1and, and a sincere heart!\n\n—A heartbroken viscount who wishes to remain anonymous"
   },
   CollectionHall_127157_Title = {
     Text = "By Rose Alone"
   },
   CollectionHall_127158_Desc = {
     Text = [[
-Separate. Experience. Flood in. Invade.
+Separate. Experience. Swarm. Invade.
+Scholars have long debated the true meaning of the Semitic root "p-l-sh" among the Philistines. For the first time in his life, Goliath felt that those ancient scholars had possessed genuine insight. These four brief words nearly encapsulated the entire life of a Philistine.
 
-Scholars have long debated the true meaning of the Semitic root "p-l-sh" among the Perishites.
-For the first time in his life, Goliath felt that these old scholars possessed some genuine insight, for these four brief words almost encapsulated his life as a Perishite.
+The Philistines were, indeed, a maritime people. They were like shoals of long-tailed sharks, drawn by the scent of blood toward islands where they could settle, only to slaughter the natives who lived there.
+The Philistines never tired. They never lingered. Once everything had been taken, their restless instincts drove them onward in search of new prey.
+They cared nothing for tomorrow. They squandered their plundered wealth with astonishing speed, drinking the last drop of wine, then breeding, fighting, and betraying one another with reckless abandon...
 
-The Perishites are indeed a maritime people.
-They are like schools of long-tailed sharks, drawn to inhabitable islands by the scent of blood, then slaughtering all the natives there.
+As they set sail, Goliath looked back at the trail their ships had left across the sea.
+The blood of the Philistines. The blood of the natives. The blood of their enemies. The blood of seabirds...
+It all merged together, like dark-red ink spilling into an endless blue.
 
-The Perishites never tire.
-They never linger; when everything settles, their restless instincts drive them to move on, seeking new prey.
-
-The Perishites don't care about tomorrow.
-They squander their plundered wealth at an astonishing speed, drinking the last drop of wine, then breeding, fighting, and betraying with reckless abandon...
-
-As they set sail, Goliath looked back at the trail left by the ships on the sea.
-The blood of the Perishites, the blood of the natives, the blood of enemies, the blood of seabirds...
-It merged into one, like dark red ink spilling into an endless blue.
-
-The next day, the sun rose as usual, the sea shimmered like countless shards of broken gold, and everything vanished without a trace.
+The next day, the sun rose as usual. The sea shimmered like countless shards of broken gold, and everything vanished without a trace.
 They were in the ocean, yet the ocean had forgotten them.]]
   },
   CollectionHall_127158_Title = {
     Text = "Blade of the Titan"
   },
   CollectionHall_127159_Desc = {
-    Text = "In Cathuria, legends tell of a sunken civilization.\n\nIt is said that before recorded history, an abnormal shift in the stars caused a prehistoric civilization to sink beneath the sea, and the Cathurians are its descendants.\nAside from trading and fishing, one major reason Cathurians venture into the sea is to search for their lost ancestral civilization.\nThey believe that girls born under specific star alignments can sense this ancient civilization, guiding them to its location and protecting the fleet from storms.\n\nCeleste was chosen for this purpose.\nBound to the mast of a ship with white sails, she watched the people below bustling about.\nShe felt neither interest nor curiosity.\n\nCeleste could sense the weather at sea through the wind and birds, and sometimes even catch a faint trace of the distant sunken land.\nShe felt as though she belonged to the sea and the ship—often thinking that her captivity did not stir any emotion within her.\nSometimes she would leave the mast, chasing the white birds flying across the sky, with the ship closely following her.\nThe people believed that the girl symbolized safe voyages, bringing blessings to ships so they could return safely laden with wealth and advanced knowledge.\nBut she knew nothing of this."
+    Text = "In Cathuria, legends speak of a civilization lost beneath the sea.\n\nAccording to those legends, an unnatural shift in the stars caused a prehistoric civilization to sink beneath the waves. The Cathurians believe they are its descendants. Although they make their living through trade and fishing, many also take to the sea in search of their ancestral homeland.\n\nThey believe that girls born under certain celestial alignments can sense the lost civilization's presence. These girls are said to guide ships toward it and protect their crews from storms.\n\nCeleste had been chosen for this purpose.\nBound to the mast of a white-sailed ship, she watched the people below go about their work. She felt neither interest nor curiosity.\n\nCeleste could sense changes in the weather through the wind and the flight of birds. At times, she could even detect a faint trace of the distant sunken land. She felt as though she belonged to the sea and the ship, and often found herself unmoved by her captivity.\n\nSometimes, she would briefly leave her post atop the mast, following with her eyes the white birds gliding across the sky while the crew watched her closely. The people believed that the girl was a symbol of safe voyages—a blessing that would allow their ships to return laden with wealth and advanced knowledge.\n\nBut back then, Celeste knew nothing of what they believed."
   },
   CollectionHall_127159_Title = {
     Text = "Sail of Providence"
@@ -3027,7 +3027,7 @@ And the dark-haired Spartans knew her achievements better.]]
     Text = "Core Meltdown"
   },
   CollectionHall_127166_Desc = {
-    Text = "\"With mundane copper and iron, we measure the trajectories of stars, but the endless abyss has its own algorithm, ever-changing.\"\n\nIn the gradually sinking cruise ship, Corposant recited the \"Elegy of the Coxwain.\"\n\nShe had long been aware of her fate and had already chosen her destiny; thus, facing death, she felt no fear, only calmness—calmly burning, calmly completing her last navigation.\n\nBut the burning flames were too intense; she could not see the way ahead, could not make a sound, nor wave a flag. In such imperfect guidance, could the ship navigate correctly?\n\nShe did not know, and thus felt fear and worry.\n\nAt this moment, the \"Elegy of the Coxwain\" offered guidance: \"Young navigator, you shall be embraced by the brine, becoming the guiding phosphorescence.\"\n\nGuiding phosphorescence? Corposant fell silent. She had indeed heard the tales of St. Elmo's Fire among sailors, but how could a mere mortal body transform into the sacred light illuminating the world?\n\nYet even with hope fading, Corposant continuously prayed within her heart: praying that she could fulfill her duty, completing the final guidance.\n\nNo one could hear this prayer except for Corposant herself, but that was enough—\n\nIn the darkness, the Silver core, nourished by Dissolution slime, burst forth with intense light, fulfilling her final wish.\n\n\"The Tidal Black Book will record your name, causing the raging waves to compose an eternal requiem for you.\"\n\nUltimately, she died to the sea as foretold in the \"Elegy of the Coxwain.\"\n\nBut she transcended the \"Elegy of the Coxwain.\"\n\nThat was the arrogance and counsel of human navigators when facing the sea, yet now, she had become St. Elmo's Fire, eternally guiding the ships."
+    Text = "\"With mundane copper and iron, we measure the trajectories of the stars. But the endless abyss follows an algorithm of its own—one that is ever-changing.\"\n\nAboard the slowly sinking cruise ship, Corposant recited the <Italic:Elegy of the Coxwain.>\nShe had long known what awaited her and had already chosen her fate. Thus, as death approached, she felt no fear—only a quiet resolve. She would burn calmly and complete her final act of navigation.\nBut the flames were too fierce. She could no longer see the way ahead, call out, or signal with a flag. With her guidance so imperfect, could the ship still find its course?\nShe did not know. And for the first time, fear and worry took hold of her.\n\nThen the <Italic:Elegy of the Coxwain> offered her an answer:\n\"Young navigator, you shall be embraced by the brine and become the guiding phosphorescence.\"\n\nGuiding phosphorescence?\nCorposant fell silent. She had heard sailors' tales of St. Elmo's fire, but how could a mortal body become the sacred light that illuminated the world?\nEven as hope dwindled, Corposant continued to pray in her heart. She prayed that she might fulfill her duty—that she might complete the final guidance.\n\nNo one could hear her prayer but Corposant herself.\nBut that was enough.\n\nIn the darkness, her Silver Core, nourished by D-Slime, erupted in a blaze of brilliant light, granting her final wish.\n\"The Tidal Black Book shall record your name, and the raging waves shall compose an eternal requiem for you.\"\nIn the end, Corposant gave herself to the sea, just as the <Italic:Elegy of the Coxwain> had foretold.\n\nYet she also transcended it.\n\nThe Elegy was the arrogance and wisdom of human navigators confronting the sea. But now, Corposant had become St. Elmo's fire—an eternal light to guide ships through the darkness."
   },
   CollectionHall_127166_Title = {
     Text = "Flamebound Navigator"
@@ -3051,39 +3051,7 @@ Sleep, sleep, I love you even in dreams."]]
     Text = "Lullaby Devoured"
   },
   CollectionHall_127168_Desc = {
-    Text = [[
-He saw the church spire melting like a candle, dripping down onto the priest's pure white wings.
-The saints in the stained glass rotted into skeletons at high speed, then instantaneously regressed into infants.
-Sharp and soft geometric shapes were recited from the mouths of the faithful, filling the entire hall.
-
-He saw the train station's space folding repeatedly into non-Euclidean space, the distant platform just within reach, while the nearby ticket gate was impossibly far away.
-The clock in the hall rotated counter-clockwise, and the bony crowd walked backwards, pulled by invisible lines, as thick violet smoke drifted from the clouds into the mouth of the train.
-
-He saw the "void" in the forest take shape, with trees, rocks, and vines merely outlining the translucent contour drawn by the "void".
-The swan's feathers were constantly changing mosaic colors, and where they swam, the lake water solidified into translucent stained glass.
-Beneath the bench where couples cuddled, a vivid orange-yellow shadow was trying to gnaw at its owner's ankle.
-
-He saw the notes of the opera hall beating down on the audience like raindrops, and he saw the graveyard gently rise and fall, like the skin of a breathing giant beast...
-
-He saw a lot, so much. He told what he saw to his mother, teachers, and friends, and painted what he saw into his artwork.
-He wanted to bring the world he saw before people, but the number of people around him grew fewer, and one world drifted further from him.
-
-But why is this? He merely recorded what he saw.
-Pickman couldn't understand.
-
-Sad Pickman stood before the mirror.
-He saw a ghoul grinning at him with sharp, toothy jaws.
-
-"There is nothing more important than witnessing the real. Madness, chaos, greed...
-Do you want to see, Pickman?"
-
-The enlightened Pickman smiled at him and stepped into the mirror.
-
-He only wanted to witness the most extreme madness of reality with his own eyes and faithfully depict it on his canvas.
-
-He is neither human nor ghoul.
-
-He is just Pickman, the realist painter.]]
+    Text = "He saw the church spire melting like a candle, its waxen remains dripping onto the priest's pure-white wings.\nThe saints depicted in the stained-glass windows rapidly rotted into skeletons, then instantly regressed into infants.\nSharp and soft geometric shapes spilled from the mouths of the faithful, filling the entire hall.\n\nHe saw the train station fold repeatedly into non-Euclidean space. The distant platform was almost within reach, while the nearby ticket gate lay impossibly far away.\nThe clock in the hall turned counterclockwise. The bony crowd walked backward, pulled along by invisible strings, as thick violet smoke drifted from the clouds into the mouth of the train.\n\nHe saw the \"void\" in the forest take shape. Trees, rocks, and vines merely traced the translucent outline drawn by the void.\nThe swan's feathers shifted constantly through mosaic colors, and wherever it swam, the lake water hardened into translucent stained glass.\nBeneath the bench where couples cuddled, a vivid orange-yellow shadow gnawed at its owner's ankle.\n\nHe saw the notes of the opera hall rain down upon the audience. He saw the graveyard gently rise and fall, like the skin of a breathing giant.\n\nHe saw so much—far too much.\n\nHe told his mother, his teachers, and his friends what he saw, and painted those visions into his artwork. He wanted to place the world he had witnessed before the eyes of others.\nBut the people around him gradually grew fewer, while one world drifted farther and farther away from him.\n\nWhy was this happening?\nHe was merely recording what he saw.\nPickman could not understand.\n\nA sorrowful Pickman stood before the mirror.\nIn its reflection, he saw a ghoul grinning at him with sharp, bloodstained teeth.\n\n\"There is nothing more important than witnessing reality. Madness, chaos, greed...\n\"Do you want to see, Pickman?\"\n\nThe enlightened Pickman smiled at him and stepped into the mirror.\nHe had only wanted to witness reality's most extreme madness with his own eyes and faithfully depict it on canvas.\n\nHe was neither human nor ghoul.\nHe was simply Pickman, the realist painter."
   },
   CollectionHall_127168_Title = {
     Text = "Paradoxical Realism"
@@ -3095,7 +3063,36 @@ He is just Pickman, the realist painter.]]
     Text = "Wheel Unseen"
   },
   CollectionHall_127170_Desc = {
-    Text = "In the new year, you decide to hold an unprecedented ceremony to solemnly welcome the passage of time.\nTo this end, you have been preparing for a long time. You light candles, letting their warm glow illuminate the winter night on campus; you set up a high platform in the center of the training ground, covered with a deep red velvet cloth adorned with intricate patterns. you even cut countless colorful ribbons wrapped in gold foil and silver gauze by hand, hoping that this countdown moment transcends the melancholy of farewell, transforming into an everlasting mark embraced by the year-end and the new year.\nBut... something is still missing.\nYou walk deep into the old warehouse, brushing away layers of dust, and finally find that antique clock. Its shell is worn, the hands have long since broken and fallen due to the erosion of time, and it is clearly unusable.\nJust when you are at your wits end, Thais appears, quietly standing behind a brand new clock.\nThat clock feels incredibly familiar. She still smiles playfully, but there is a certain gentle certainty hidden in her eyes.\n\"What do you think? This clock, paired with my dance, will surely be the grandest ceremony.\"\n\"This... can't be Tavi's clock, can it?\"\n\"Oh, you know she has been all alone in the pool, it's too dull for her.\"\n\"Letting her join our ceremony and feel my love might spark her interest a bit~\"\nMidnight quietly arrives, and Thais stands before the giant clock, like a gft wrapped by time itself.\nThe ribbons swirl around her body like unburned fireworks, creating golden-red and silver-blue ripples in the flowing light. The plump bow at her waist is the last knot tied by the new year—she is the grandest gift of the year-end, wrapped in joyful satin, waiting to be unsealed by time.\nHer arms slowly rise, her fingertips tracing the light and shadow, ultimately pointing to the hanging clock behind her. Twelve numbers connect in a halo on the clock face, dancing at her fingertips.\nThe congregation gazes at Thais's exuberant dance, seemingly infected by the joyous atmostphere, beginning to sway in rhythm with her.\nAnd as the chime falls, she lightly taps with her fingertip, touching the beginning of eternity. The bound gift opens its arms, transforming all the celebration stored at year-end into a shower of blessings that scatter across the world."
+    Text = [[
+In the new year, you decided to hold an unprecedented ceremony to welcome the passage of time.
+
+You had been preparing for it for a long time. You lit candles, letting their warm glow illuminate the winter night on campus. You erected a high platform at the center of the training ground and covered it with deep-red velvet cloth adorned with intricate patterns. You even cut countless colorful ribbons by hand, wrapping them in gold foil and silver gauze. You hoped to transform the melancholy of farewell into an everlasting moment embraced by both the departing year and the new one.
+
+But something was still missing.
+
+You ventured deep into the old warehouse, brushing away layers of dust, and finally found an antique clock. Its casing was worn, and its hands had long since broken off and fallen away under the erosion of time. It was clearly unusable.
+
+Just as you were at your wits' end, Thais appeared, standing quietly behind a brand-new clock.
+
+The clock seemed strangely familiar. Thais still wore her playful smile, but a gentle certainty shone in her eyes.
+
+"What do you think? This clock, paired with my dance, will surely make this the grandest ceremony ever."
+
+"This... isn't Tawil's clock, is it?"
+
+"Oh, you know she's been all alone in the pool. It must be terribly dull for her."
+
+"Letting her join our ceremony and feel my love might spark her interest a little~"
+
+Midnight arrived quietly, and Thais stood before the giant clock like a gift wrapped in time itself.
+
+Ribbons swirled around her like unfired fireworks, forming golden-red and silver-blue ripples in the flowing light. The plump bow at her waist was the final knot tied by the new year. She was the grandest gift of the year's end, wrapped in joyful satin and waiting for time to unseal her.
+
+Her arms rose slowly, her fingertips tracing the light and shadows before finally pointing toward the clock hanging behind her. Twelve numbers formed a halo around the clock face, dancing at her fingertips.
+
+The congregation watched Thais's exuberant dance, seemingly infected by the joyous atmosphere, and began to sway along with her.
+
+When the final chime rang out, she lightly tapped the clock with one fingertip, touching the beginning of eternity. The bound gift opened its arms, transforming all the celebration stored at the year's end into a shower of blessings that scattered across the world.]]
   },
   CollectionHall_127170_Title = {
     Text = "Countdown Moment"
@@ -3107,7 +3104,7 @@ He is just Pickman, the realist painter.]]
     Text = "Panlong Empire"
   },
   CollectionHall_129601_Desc = {
-    Text = "A cheerful and wildly energetic girl living on a remote, secluded island.\t\nDue to her lively personality and innate monstrous strength, many people find it hard to get used to her overly enthusiastic friendliness when they first meet her. But if they spend some time with her, they will realize she simply wants to help others as much as possible.\t\nSometimes her methods of helping are... unconventional, but judging by the results, she does manage to solve the problems most of the time—probably?\t\nOnce her restraints are lifted, she loses control of her power and often causes explosions in the laboratory.\t\nDue to a lack of formal education, Vortice often has to gesture for quite a while to make herself understood. Of course, she doesn't need others to gesture back—her extraordinary intuition usually bridges the gap just fine.\t\nShe is very close to Nautila and the Keeper. According to her, the three of them once made a pact to go on an adventure together. Nautila, however, has no memory of it whatsoever, while the Keeper refuses to speak a word about that experience.\t\nOccasionally, a sea otter wearing a Mythag hat can be seen by her side. She calls it \"Coalsie II\". Whenever it appears, certain assignments that were supposed to be done mysteriously vanish without a trace."
+    Text = "<Title:Introduction>\nA cheerful and wildly energetic girl living on a remote, secluded island.\t\nDue to her lively personality and innate monstrous strength, many people find it hard to get used to her overly enthusiastic friendliness when they first meet her. But if they spend some time with her, they will realize she simply wants to help others as much as possible.\t\nSometimes her methods of helping are... unconventional, but judging by the results, she does manage to solve the problems most of the time—probably?\t\nOnce her restraints are lifted, she loses control of her power and often causes explosions in the laboratory.\t\nDue to a lack of formal education, Vortice often has to gesture for quite a while to make herself understood. Of course, she doesn't need others to gesture back—her extraordinary intuition usually bridges the gap just fine.\t\nShe is very close to Nautila and the Keeper. According to her, the three of them once made a pact to go on an adventure together. Nautila, however, has no memory of it whatsoever, while the Keeper refuses to speak a word about that experience.\t\nOccasionally, a sea otter wearing a Mythag hat can be seen by her side. She calls it \"Coalsie II\". Whenever it appears, certain assignments that were supposed to be done mysteriously vanish without a trace."
   },
   CollectionHall_129601_LockTip = {
     Text = "Awaken \"Vortice\""
@@ -3199,10 +3196,13 @@ And there, at the center of the web, she beheld herself.]]
     Text = "Audio Transcript #O-1841"
   },
   CollectionHall_131664_Desc = {
-    Text = "Let me think... what story shall I spin for you today?\nAh, I have it. A tale for the little lords and ladies...\n<Italic:\"Recount no crime at midnight’s chime, lest the souls you wronged begin their climb.\">"
+    Text = [[
+Let me think... what story shall I spin for you today?
+Ah, I have it. A tale for the little lords and ladies...
+<Italic:"Recount no crime at midnight's chime, lest the souls you wronged begin their climb.">]]
   },
   CollectionHall_131664_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Whispers Behind the Fan\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131664_Title = {
     Text = "Strange Tales from the Dreamless Land"
@@ -3211,7 +3211,7 @@ And there, at the center of the web, she beheld herself.]]
     Text = "Should you happen upon a Fox and a Specter in their midnight discourse: veil your face, cover your ears, and hold them at a reverent distance."
   },
   CollectionHall_131665_LockTip = {
-    Text = "Clear Psyche Deepdive: \"Whispers Behind the Fan\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131665_Title = {
     Text = "Discourse of Fox and Specter"
@@ -3220,7 +3220,7 @@ And there, at the center of the web, she beheld herself.]]
     Text = "To resume our tale: that gentleman, blundering like a headless fly, knew not his own end. There was naught to do but to let him... pay his respects at Fengdu, and find his rest upon Mount Luo, the Seat of the Dead."
   },
   CollectionHall_131666_LockTip = {
-    Text = "Clear Psyche Deepdive: \"Whispers Behind the Fan\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131666_Title = {
     Text = "To Mount Luo"
@@ -3229,16 +3229,16 @@ And there, at the center of the web, she beheld herself.]]
     Text = "The auspicious hour draws nigh. Unseal the coffin, raise the shroud—and behold the great revival."
   },
   CollectionHall_131667_LockTip = {
-    Text = "Clear Psyche Deepdive: \"Whispers Behind the Fan\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131667_Title = {
-    Text = "The Soul’s Return"
+    Text = "The Soul's Return"
   },
   CollectionHall_131668_Desc = {
     Text = "Old and strange, strange and old! The dead wife crawls from the midnight mold.\nThat faithless rake, so bold and cruel—We'll toss him in the pot to boil.\nOur Shapeless Goddess hears her cry, She'll flay his face, She'll drain the guy!\nWe'll carve his chest and take his bone, to lay before our Lady's throne."
   },
   CollectionHall_131668_LockTip = {
-    Text = "Clear Psyche Deepdive: \"Whispers Behind the Fan\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131668_Title = {
     Text = "Obsidian Matriarch"
@@ -3247,7 +3247,7 @@ And there, at the center of the web, she beheld herself.]]
     Text = "At most, you slice and she slaughters; a pair of lovers bound for the Yellow Springs. \nPeace, peace—let your sorrows cease."
   },
   CollectionHall_131669_LockTip = {
-    Text = "Clear Psyche Deepdive: \"Whispers Behind the Fan\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131669_Title = {
     Text = "Pearled Dew"
@@ -3256,14 +3256,14 @@ And there, at the center of the web, she beheld herself.]]
     Text = "Did you enjoy the bedtime story, my little Jasmine?"
   },
   CollectionHall_131670_LockTip = {
-    Text = "Clear Psyche Deepdive: \"Whispers Behind the Fan\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131670_Title = {Text = "Ah!"},
   CollectionHall_131671_Desc = {
     Text = "The finest things in this world are never robust. All is bitterness, all is grief... an eternity of profound tedium."
   },
   CollectionHall_131671_LockTip = {
-    Text = "Clear Psyche Deepdive: \"Whispers Behind the Fan\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131671_Title = {
     Text = "Lament of the Glass"
@@ -3272,7 +3272,7 @@ And there, at the center of the web, she beheld herself.]]
     Text = "She. <Italic:It.> She. She. She. <Italic:It.> <Italic:It.> <Italic:It.> <Italic:It.> She. She. Mother. <Italic:Muma.> Beautiful eyes. Mother. Mother. Mother. <Italic:Muma.> <Italic:Muma.> <Italic:Muma.> Mother. Mo@3r. She. <Italic:It.> <Italic:It.> She. @2e. Sh@1. S@1e. @3"
   },
   CollectionHall_131672_LockTip = {
-    Text = "Clear Psyche Deepdive: \"Whispers Behind the Fan\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131672_Title = {
     Text = "Her @2 Eye@1"
@@ -3284,16 +3284,16 @@ And there, at the center of the web, she beheld herself.]]
     Text = "If wishes could truly come true, Pontos would wish for farewells to announce themselves before they arrived.\nHis parents vanished without a trace. On a quiet afternoon, his sister Leisha hired a rickshaw, which later brought them to a long iron behemoth reeking of diesel, rattling and roaring, until it spat him out at a seaside town.\nLeisha never breathed a single word about their parents' whereabouts. After a fierce argument, he stormed off, rushing into the harbor thick with the stench of brine and fish.\nThe sea folk, with unnaturally wide-set eyes, were peddling bizarre fish dredged from the abyss—depths no human strength could ever reach.\n\"Hey, stay back. Those fish might be cursed, just like the creatures that caught them,\" a passerby warned in a hushed tone.\nNo one wanted to see this handsome, newly arrived young man get mixed up in trouble.\nHe offered his habitual easygoing smile, but his gaze was irresistibly drawn to a dark, decaying lure. Right beneath it lay a gaping maw bristling with sharp teeth, ugly and contorted, curving inward in savage disarray. A phantom voice murmured from the depths of his mind, recounting the life of this dead creature.\n<Italic:Down in the lightless deep, it lured, plundered, and stopped at nothing. Its body was a fortress, a living cage, trapping its offspring, its lovers, its enemies, and its prey.>\n<Italic:All the beautiful things in its life were meant to be fleeting, but it held them all fast. It made its own body their vessel, fusing them in an inseparable, eternal embrace.>\nPontos gave his head a sharp shake, looking around in terror amidst a sharp, ringing noise in his ears.\nThe voice receded like a tide. He dismissed the whole episode as a fleeting delusion, silently mocking his own frayed nerves.\nAnd so, entirely unaware, he began his descent into his preordained fate."
   },
   CollectionHall_132222_Title = {
-    Text = "The Living Cage"
+    Text = "Living Cage"
   },
   CollectionHall_133709_Desc = {
-    Text = "Morning rides meant trotting with local squires to gauge their stance on the Reform Bill; luncheons required trading flattery with high-society matrons. At dinner, there were hollow, endless pre-meal prayers under silver candelabras, and even after the opera, the theater corridors were a gauntlet of ceaseless social pleasantries.\n\n\"Only afternoon tea on the back lawn feels like the only time that's truly mine.\"\n\"You are my first guest for afternoon tea. I’ll let you choose the topic then.\"\n\nSorel lifted a freshly poured cup of black tea.\n\"What would you like to know? Count de Crémay’s stance on the Reform Bill? The Beaumont family’s political gambling? Or perhaps a Viscountess’s secrets?\"\n\"None? You only care about the taste of this pink dessert?\"\nShe took a slow sip, her gaze finally settling on you.\n\"Then, by all means, have a taste.\"\n\"Some things must be experienced firsthand to be truly understood.\"\n\"Wouldn't you agree, my esteemed—Excellency?\"\n\nBlack mist began to seep from the collar and cuffs of the guest's uniform, churning into a mass of dark chaos.\n\"Hehehe... do you really think you can escape your fate?\"\n\"The sun is perfect, and I intend to enjoy my rare moment of leisure first,\" Sorel replied. \"If you wish to sample the season’s finest tea and sponge cake, help yourself. Otherwise, come back when my break is over.\""
+    Text = "Morning rides meant trotting with local squires to gauge their stance on the Reform Bill; luncheons required trading flattery with high-society matrons. At dinner, there were hollow, endless pre-meal prayers under silver candelabras, and even after the opera, the theater corridors were a gauntlet of ceaseless social pleasantries.\n\n\"Only afternoon tea on the back lawn feels like the only time that's truly mine.\"\n\"You are my first guest for afternoon tea. I'll let you choose the topic then.\"\n\nSorel lifted a freshly poured cup of black tea.\n\"What would you like to know? Count de Crémay's stance on the Reform Bill? The Beaumont family's political gambling? Or perhaps a Viscountess's secrets?\"\n\"None? You only care about the taste of this pink dessert?\"\nShe took a slow sip, her gaze finally settling on you.\n\"Then, by all means, have a taste.\"\n\"Some things must be experienced firsthand to be truly understood.\"\n\"Wouldn't you agree, my esteemed—Excellency?\"\n\nBlack mist began to seep from the collar and cuffs of the guest's uniform, churning into a mass of dark chaos.\n\"Hehehe... do you really think you can escape your fate?\"\n\"The sun is perfect, and I intend to enjoy my rare moment of leisure first,\" Sorel replied. \"If you wish to sample the season's finest tea and sponge cake, help yourself. Otherwise, come back when my break is over.\""
   },
   CollectionHall_133709_Title = {
     Text = "Private Afternoon"
   },
   CollectionHall_133710_Desc = {
-    Text = "As a top student at Mythag, Ramona operates on pure logic and reason. She is calm, witty, and incredibly reliable.\nYet occasionally, even she falls into quiet reverie when faced with the world’s absolute terror—or its absolute splendor.\nGazing at the endless sea of pink, Ramona fell silent.\nShe knew these cherry blossoms would fade within three weeks, their lush branches soon turning bare and desolate.\nA human life lasts far longer than three weeks or thirty years, yet like these trees, it comes only once.\nThe greatest human illusion is the belief that one will live forever.\nRamona understands this.\nLike the blooming and wilting of flowers, human life and death are ultimately just phenomena of nature.\nRamona understands this, too.\nBut humans always seek to give their existence meaning; that is why every new student enters the gates of Mythag.\nThey are the pioneers against Dissolution, the final line of defense for humanity’s future.\nTheir lives aren't just natural phenomena; even destined to perish, they are actively shaping the course of this world.\nThey fight side by side, weathering every storm together.\nLike two blossoms on the same branch, they bud together, sway in the wind together, and wither together.\nNow, it is time to go back.\nThe one who relies on her—and whom she can rely on in return—is still waiting."
+    Text = "As a top student at Mythag, Ramona operates on pure logic and reason. She is calm, witty, and incredibly reliable.\nYet occasionally, even she falls into quiet reverie when faced with the world's absolute terror—or its absolute splendor.\nGazing at the endless sea of pink, Ramona fell silent.\nShe knew these cherry blossoms would fade within three weeks, their lush branches soon turning bare and desolate.\nA human life lasts far longer than three weeks or thirty years, yet like these trees, it comes only once.\nThe greatest human illusion is the belief that one will live forever.\nRamona understands this.\nLike the blooming and wilting of flowers, human life and death are ultimately just phenomena of nature.\nRamona understands this, too.\nBut humans always seek to give their existence meaning; that is why every new student enters the gates of Mythag.\nThey are the pioneers against Dissolution, the final line of defense for humanity's future.\nTheir lives aren't just natural phenomena; even destined to perish, they are actively shaping the course of this world.\nThey fight side by side, weathering every storm together.\nLike two blossoms on the same branch, they bud together, sway in the wind together, and wither together.\nNow, it is time to go back.\nThe one who relies on her—and whom she can rely on in return—is still waiting."
   },
   CollectionHall_133710_Title = {
     Text = "Sakura Reveries"
@@ -3323,16 +3323,16 @@ As the price, It will never be able to swallow a single krill again.]]
     Text = "Greetings, passengers!\nThe Spring Festival is fast approaching! In this joyous season of reunions and new beginnings, our entire crew extends the most heartfelt wishes to all you weary travelers making the long journey home:\n\nWishing you a happy Spring Festival, joyous family gatherings, a swift ride, and the absolute best! <(￣︶￣)↗[GO!]"
   },
   CollectionHall_133770_LockTip = {
-    Text = "Complete Special Ops: \"Spring Festival Express\""
+    Text = "Clear Special Ops \"Spring Festival Express\""
   },
   CollectionHall_133770_Title = {
-    Text = "Hectic · Skybound Rail"
+    Text = "Hectic Skybound Rail"
   },
   CollectionHall_133771_Desc = {
     Text = "Attention passengers, we regret to inform you that due to the conductor's mood, this express will be making an unscheduled stop here. We will announce the exact departure time over the PA system once the mutual slaughter has concluded.\nDuring this stop, the air conditioning, lighting, and restrooms will remain fully operational. Please use them at your discretion based on your slaughtering needs, so as to avoid not being in danger.\nAfter all, the sole duty of joyous express is to bring laughter to all our passengers! ~(￣▽￣~)(~￣▽￣)~"
   },
   CollectionHall_133771_LockTip = {
-    Text = "Complete Special Ops: \"Spring Festival Express\""
+    Text = "Clear Special Ops \"Spring Festival Express\""
   },
   CollectionHall_133771_Title = {
     Text = "Emergency Stop!"
@@ -3341,7 +3341,7 @@ As the price, It will never be able to swallow a single krill again.]]
     Text = "Attention please: The next station is the Panlong Empire. Passengers disembarking at Panlong are strongly advised to brush up on their vocal techniques for <Italic:What a Lovely Jasmine Flower>.\nBecause... well, you're never getting off this train anyway~ φ(≧ω≦*)♪"
   },
   CollectionHall_133772_LockTip = {
-    Text = "Complete Special Ops: \"Spring Festival Express\""
+    Text = "Clear Special Ops \"Spring Festival Express\""
   },
   CollectionHall_133772_Title = {
     Text = "<Italic:What a Lovely Jasmine Flower>"
@@ -3356,7 +3356,7 @@ As the price, It will never be able to swallow a single krill again.]]
     Text = "Blue and Deeper Blue"
   },
   CollectionHall_134293_Desc = {
-    Text = "Master of the Theater of Fate, playwright, actor, the eternal weaver and the perpetual captive...\nFrom the moment of her birth, Arachne possessed the ability to perceive the Threads of Fate. Seated before the spinning wheel known as \"Moirae,\" she wove the destinies of the world without respite, upholding the precarious balance of fate. To this end, she banished every tenderness and vulnerability from her soul, culling the most righteous paths for all existence, and bearing the crushing guilt of every destiny alone.\nShe had long known that at the terminus of the Web of Fate, ruin was inescapable. Yet still she wove on, tireless and unceasing, watching all that she had ever loved sink slowly toward that final, all-consuming point of annihilation.\nShe wove. She waited. Waited for the one thread she had never foreseen—the thread that might extricate the Web of Fate from the abyss."
+    Text = "<Title:Introduction>\nMaster of the Theater of Fate, playwright, actor, the eternal weaver and the perpetual captive...\nFrom the moment of her birth, Arachne possessed the ability to perceive the Threads of Fate. Seated before the spinning wheel known as \"Moirae,\" she wove the destinies of the world without respite, upholding the precarious balance of fate. To this end, she banished every tenderness and vulnerability from her soul, culling the most righteous paths for all existence, and bearing the crushing guilt of every destiny alone.\nShe had long known that at the terminus of the Web of Fate, ruin was inescapable. Yet still she wove on, tireless and unceasing, watching all that she had ever loved sink slowly toward that final, all-consuming point of annihilation.\nShe wove. She waited. Waited for the one thread she had never foreseen—the thread that might extricate the Web of Fate from the abyss."
   },
   CollectionHall_134293_LockTip = {
     Text = "Unlocked after Awakening \"Arachne\""
@@ -3588,7 +3588,7 @@ An eternal, unfettered odyssey of love.]]
     Text = "Hymn of the Unveiling"
   },
   CollectionHall_142868_Desc = {
-    Text = "Pontos never forgot how he felt the day he learned of his family's history. Before that, responsibility was the furthest thing from his mind. Everyone loved him—he was handsome, charming, and utterly carefree.\nThe endless stream of ships calling at @1 Port washed away the tedium of ordinary life; he had heard so many tales and was so frequently called knowledgeable that he refused to believe he would ever fade into obscurity.\nSo when the truth of his lineage was finally revealed to him, he was overwhelmed by an enormous, unexpected yet perfectly natural euphoria. Moreover, the supreme, unfathomable entity behind the Night-Gaunt his family had commanded for generations had acknowledged him. He was born for greatness.\nThen, a mere whim of \"N\" set the cultists loose, their indiscriminate coastal raid reducing his entire village to ashes.\nBroken by the sudden devastation, Pontos sacrificed his body—and all his future possibilities—to @3 in exchange for the power of the abyss.\nBut it no longer mattered. Nothing would ever slip from his grasp again.\nNothing could ever be taken from him again."
+    Text = "<Title:Introduction>\nPontos never forgot how he felt the day he learned of his family's history. Before that, responsibility was the furthest thing from his mind. Everyone loved him—he was handsome, charming, and utterly carefree.\nThe endless stream of ships calling at @1 Port washed away the tedium of ordinary life; he had heard so many tales and was so frequently called knowledgeable that he refused to believe he would ever fade into obscurity.\nSo when the truth of his lineage was finally revealed to him, he was overwhelmed by an enormous, unexpected yet perfectly natural euphoria. Moreover, the supreme, unfathomable entity behind the Night-Gaunt his family had commanded for generations had acknowledged him. He was born for greatness.\nThen, a mere whim of \"N\" set the cultists loose, their indiscriminate coastal raid reducing his entire village to ashes.\nBroken by the sudden devastation, Pontos sacrificed his body—and all his future possibilities—to @3 in exchange for the power of the abyss.\nBut it no longer mattered. Nothing would ever slip from his grasp again.\nNothing could ever be taken from him again."
   },
   CollectionHall_142868_LockTip = {
     Text = "Unlocked after Awakening \"Pontos\""
@@ -3601,7 +3601,7 @@ An eternal, unfettered odyssey of love.]]
     Text = "The death knell has tolled; the betrayers offer up their maddest performance yet.\nWhat ending shall these countless threads weave together—\nthat, you shall decide."
   },
   CollectionHall_143468_LockTip = {
-    Text = "Complete Astral Reign 5-11: Hard"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\": Hard"
   },
   CollectionHall_143468_Title = {
     Text = "Finale, Interwoven"
@@ -3610,7 +3610,7 @@ An eternal, unfettered odyssey of love.]]
     Text = "Come now, come now—everyone awaits you.\nWalk the long corridor, ascend the eternal stage.\nYou are, after all, the sole protagonist of the entire play."
   },
   CollectionHall_143469_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143469_Title = {
     Text = "Endless Spiral"
@@ -3622,7 +3622,7 @@ Yet all of them are her.
 This is her own monodrama, where the curtain shall never fall.]]
   },
   CollectionHall_143470_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143470_Title = {
     Text = "One-Man Show"
@@ -3635,7 +3635,7 @@ Act III: The Cutting
 Thus it goes, thus it goes, again and again...]]
   },
   CollectionHall_143471_LockTip = {
-    Text = "Complete Astral Reign 5-11: Hard"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\": Hard"
   },
   CollectionHall_143471_Title = {
     Text = "A Play in Three Acts"
@@ -3646,7 +3646,7 @@ Merely a fervent youth, firing a shot upon some ordinary street corner.
 So, at least, did everyone believe at the time.]]
   },
   CollectionHall_143472_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143472_Title = {
     Text = "Prelude to War"
@@ -3660,7 +3660,7 @@ You veil yourself, and hide your countenance,
 yet still you shine upon me...]]
   },
   CollectionHall_143473_LockTip = {
-    Text = "Complete Astral Reign 5-11: Hard"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\": Hard"
   },
   CollectionHall_143473_Title = {
     Text = "Mia Cruda Sorte"
@@ -3672,7 +3672,7 @@ Farewell, beneath the gaze of fate.
 The protagonists of the story shall set forth upon a new journey.]]
   },
   CollectionHall_143474_LockTip = {
-    Text = "Complete Astral Reign 5-11: Hard"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\": Hard"
   },
   CollectionHall_143474_Title = {
     Text = "And Still I Sing"
@@ -3681,7 +3681,7 @@ The protagonists of the story shall set forth upon a new journey.]]
     Text = "My dear, let us, in our wine-warmed mirth, share one more dance."
   },
   CollectionHall_143475_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143475_Title = {
     Text = "The Tipsy Ball"
@@ -3692,7 +3692,7 @@ The audience weeps at parting, and weeps again at reunion.
 And the prisoners at center stage shall, at last, give one another their applause.]]
   },
   CollectionHall_143476_LockTip = {
-    Text = "Complete Astral Reign 5-11: Hard"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\": Hard"
   },
   CollectionHall_143476_Title = {
     Text = "The Prisoner Bows"
@@ -3701,7 +3701,7 @@ And the prisoners at center stage shall, at last, give one another their applaus
     Text = "The world loves to lay the blame for war upon a single gunshot.\nBut fate only sneers—such is the self-deception of all mankind."
   },
   CollectionHall_143477_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143477_Title = {
     Text = "A Butterfly's Wingbeat"
@@ -3710,7 +3710,7 @@ And the prisoners at center stage shall, at last, give one another their applaus
     Text = "A performance without an epilogue is incomplete.\nA slight alteration to the lines, an adjustment of the scenery, a rotation of the cast—every encore is a brand-new act."
   },
   CollectionHall_143478_LockTip = {
-    Text = "Complete Astral Reign 5-11: Hard"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\": Hard"
   },
   CollectionHall_143478_Title = {
     Text = "Encore: Variations"
@@ -3721,7 +3721,7 @@ The pen's tip races across the white page, chasing after the words, and the word
 All of it transpired before ever you opened the book.]]
   },
   CollectionHall_143479_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143479_Title = {
     Text = "What Was, What Shall Be"
@@ -3730,14 +3730,14 @@ All of it transpired before ever you opened the book.]]
     Text = "A dash of bitters, 20ml of sweet vermouth, a measure of sherry, brimming with ice and stirred—a fine aperitif indeed, and a play performed five hundred times over.\nMy dear, let us, in our wine-warmed mirth, share one more dance."
   },
   CollectionHall_143480_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143480_Title = {Text = "Adonis"},
   CollectionHall_143481_Desc = {
     Text = "Treat fate as a clown, and you shall not be enslaved by it.\nGreet Them with laughter that never ceases—let us call out Their name together—\nRapture."
   },
   CollectionHall_143481_LockTip = {
-    Text = "Complete Astral Reign 5-11: Hard"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\": Hard"
   },
   CollectionHall_143481_Title = {
     Text = "The Jester Arrives"
@@ -3746,7 +3746,7 @@ All of it transpired before ever you opened the book.]]
     Text = "I hate you—hate you for spinning your own cocoon, hate you for your helplessness, hate you for forsaking yourself.\n\"...Yet this hatred sears me as well, for I love you, too.\""
   },
   CollectionHall_143482_LockTip = {
-    Text = "Complete Astral Reign 5-11: Hard"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\": Hard"
   },
   CollectionHall_143482_Title = {
     Text = "Avenger's Lament"
@@ -3755,7 +3755,7 @@ All of it transpired before ever you opened the book.]]
     Text = "The world offers you countless branching paths, yet all converge upon a single point—called ruin, called the end."
   },
   CollectionHall_143483_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143483_Title = {
     Text = "Replica World"
@@ -3764,7 +3764,7 @@ All of it transpired before ever you opened the book.]]
     Text = "Curtains rise and fall, programs change, yet she remains within the theatre—playwright, audience, and actress all at once.\nO Mistress of Fate, so cruel and ever silent—for whom, then, do your tears fall?"
   },
   CollectionHall_143484_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143484_Title = {
     Text = "Play of Interwoven Fates"
@@ -3776,7 +3776,7 @@ No mortal can answer; no god can answer.
 But at least, the boundless suffering shall perish along with it.]]
   },
   CollectionHall_143485_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143485_Title = {
     Text = "Sacrilege in Performance"
@@ -3785,7 +3785,7 @@ But at least, the boundless suffering shall perish along with it.]]
     Text = "Those faces that walk the world—so real, so seemingly free—are but fixed properties upon the stage.\nTheir every gesture is drawn along by the threads of fate."
   },
   CollectionHall_143486_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143486_Title = {
     Text = "Threads of the Living"
@@ -3794,7 +3794,7 @@ But at least, the boundless suffering shall perish along with it.]]
     Text = "When the dream ends, all shall vanish, utterly forgotten—the manor, the flower garden, the songs, the paintings...\nIt was a spring that never was."
   },
   CollectionHall_143487_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143487_Title = {
     Text = "Spring-Spinner's Reverie"
@@ -3805,14 +3805,14 @@ The strings rise softly; the handmaiden lifts her voice.
 She who dwelt behind the curtain steps forth to the front, bowing to you, inviting you to bear witness to this predestined orbit of fate.]]
   },
   CollectionHall_143488_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143488_Title = {Text = "Unveil Her"},
   CollectionHall_143489_Desc = {
     Text = "This is an improvised dance one may perform but once in a lifetime.\nNo matter—it shall have the honor of becoming a specimen, frozen forever in place."
   },
   CollectionHall_143489_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143489_Title = {
     Text = "Ballet: Le Cygne"
@@ -3821,7 +3821,7 @@ She who dwelt behind the curtain steps forth to the front, bowing to you, inviti
     Text = "The curtain parts, and absurd characters take the stage in turn.\nThey sing, they dance, and ere fate descends, they steadfastly bring their drama to the boards—though the ending has long since been written."
   },
   CollectionHall_143490_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143490_Title = {
     Text = "Opening Duet"
@@ -3830,7 +3830,7 @@ She who dwelt behind the curtain steps forth to the front, bowing to you, inviti
     Text = "That all may keep its proper course, certain things must be excised, cast aside.\nThe unchosen tumble, one and all, into a pitch-black abyss—their wails and curses heard by none."
   },
   CollectionHall_143491_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143491_Title = {
     Text = "The Forsaken \"I\""
@@ -3839,7 +3839,7 @@ She who dwelt behind the curtain steps forth to the front, bowing to you, inviti
     Text = "To die like this—how beautiful, she thought."
   },
   CollectionHall_143492_LockTip = {
-    Text = "Complete Astral Reign 5-16"
+    Text = "Clear Astral Reign Chapter 5 \"Fated Theater\""
   },
   CollectionHall_143492_Title = {
     Text = "Recompense of Beauty"
@@ -3858,7 +3858,7 @@ She who dwelt behind the curtain steps forth to the front, bowing to you, inviti
     Text = "You were promised an unreachable utopia, where all the dear old souls in your memory reside."
   },
   CollectionHall_144448_LockTip = {
-    Text = "Complete the Psyche Deepdive \"Ebwynnos Evermore\""
+    Text = "Clear Psyche Deepdive \"Ebwynnos Evermore\""
   },
   CollectionHall_144448_Title = {Text = "Old Souls"},
   CollectionHall_144449_Desc = {
@@ -3867,7 +3867,7 @@ The living desperately sought a cenotaph to mourn by.
 The dead simply died.]]
   },
   CollectionHall_144449_LockTip = {
-    Text = "Complete the Psyche Deepdive \"Ebwynnos Evermore\""
+    Text = "Clear Psyche Deepdive \"Ebwynnos Evermore\""
   },
   CollectionHall_144449_Title = {
     Text = "Scars of the Cenotaph"
@@ -3878,7 +3878,7 @@ The sun has slipped beneath the tide, the last thread of light veiled behind him
 Dawn and dusk will trade places in the next breath, and he will keep all things here as they are.]]
   },
   CollectionHall_144450_LockTip = {
-    Text = "Complete the Psyche Deepdive \"Ebwynnos Evermore\" on Hard difficulty"
+    Text = "Clear Psyche Deepdive \"Ebwynnos Evermore\": Hard"
   },
   CollectionHall_144450_Title = {
     Text = "The Sinking Sun"
@@ -3887,7 +3887,7 @@ Dawn and dusk will trade places in the next breath, and he will keep all things 
     Text = "The moon giggles, the moon whispers.\nFate, oh fate, the moon says—fate is about to fall."
   },
   CollectionHall_144451_LockTip = {
-    Text = "Complete the Psyche Deepdive \"Ebwynnos Evermore\""
+    Text = "Clear Psyche Deepdive \"Ebwynnos Evermore\""
   },
   CollectionHall_144451_Title = {
     Text = "The Falling Moon"
@@ -3898,14 +3898,14 @@ Unwittingly, he had people leave something with him.
 Unwittingly, he left something behind, just as they did.]]
   },
   CollectionHall_144452_LockTip = {
-    Text = "Complete the Psyche Deepdive \"Ebwynnos Evermore\""
+    Text = "Clear Psyche Deepdive \"Ebwynnos Evermore\""
   },
   CollectionHall_144452_Title = {Text = "Their Eros"},
   CollectionHall_144453_Desc = {
     Text = "For the shoal, to leave the sea is to know nothing but suffocation."
   },
   CollectionHall_144453_LockTip = {
-    Text = "Complete the Psyche Deepdive \"Ebwynnos Evermore\" on Hard difficulty"
+    Text = "Clear Psyche Deepdive \"Ebwynnos Evermore\": Hard"
   },
   CollectionHall_144453_Title = {
     Text = "Trapped in the Sea"
@@ -3914,7 +3914,7 @@ Unwittingly, he left something behind, just as they did.]]
     Text = "Foolish, shallow, vainglorious, solitary—the brittle despot has forged a kingdom of his own.\nImmutable shells breathe no truth; for nothing can piece together, from the ravine, a heart too afraid of change—and so shattered before its time."
   },
   CollectionHall_144454_LockTip = {
-    Text = "Complete the Psyche Deepdive \"Ebwynnos Evermore\""
+    Text = "Clear Psyche Deepdive \"Ebwynnos Evermore\""
   },
   CollectionHall_144454_Title = {
     Text = "The Unending Triumph"
@@ -3923,7 +3923,7 @@ Unwittingly, he left something behind, just as they did.]]
     Text = "May this fleeting dance become eternal within the river of time.\nCome the night of the next Spring Festival, we shall reunite beneath the moonlight.\n*<Italic:Father and daughter... how touching>. (ノへ￣、)"
   },
   CollectionHall_144476_LockTip = {
-    Text = "Complete the Special Ops \"Spring Festival Express\""
+    Text = "Clear Special Ops \"Spring Festival Express\""
   },
   CollectionHall_144476_Title = {
     Text = "Spring Festival Fireworks"
@@ -3941,7 +3941,7 @@ Unwittingly, he left something behind, just as they did.]]
     Text = "Cetus Occasus"
   },
   CollectionHall_146400_Desc = {
-    Text = "Unable to quell the primeval fury of the Astral Cetus, the ancient deity severed Its spirit from Its flesh. Thus Its will fell upon the barren land, incarnating as a warrior named Lotan: Cetarchon.\nWarlike by nature, she regarded the pursuit of ultimate strength as her sole instinct and honor. She entered the Astral Cetus’s trial and forged a pact with It. Then, at the zenith of her power, she struck down her own master with her greatsword, claiming the power of the star-devouring behemoth as her own.\nSharp whalebone pierced her flesh; dark bone armor encased her form. Those eyes that once held the cosmos now reflect nothing but cold scrutiny for her foes.\nShe takes no pleasure in destruction, nor does she deign to engage in meaningless slaughter. She craves nothing but more thrilling foes and ever-greater strength.\nThe purest warrior hunts the shadows of the mighty across the starry cosmos—until all of them fall beneath her blade, and every path has been walked to its very end."
+    Text = "<Title:Introduction>\nUnable to quell the primeval fury of the Astral Cetus, the ancient deity severed Its spirit from Its flesh. Thus Its will fell upon the barren land, incarnating as a warrior named Lotan: Cetarchon.\nWarlike by nature, she regarded the pursuit of ultimate strength as her sole instinct and honor. She entered the Astral Cetus's trial and forged a pact with It. Then, at the zenith of her power, she struck down her own master with her greatsword, claiming the power of the star-devouring behemoth as her own.\nSharp whalebone pierced her flesh; dark bone armor encased her form. Those eyes that once held the cosmos now reflect nothing but cold scrutiny for her foes.\nShe takes no pleasure in destruction, nor does she deign to engage in meaningless slaughter. She craves nothing but more thrilling foes and ever-greater strength.\nThe purest warrior hunts the shadows of the mighty across the starry cosmos—until all of them fall beneath her blade, and every path has been walked to its very end."
   },
   CollectionHall_146400_LockTip = {
     Text = "Clear Psyche Deepdive: \"Till the Cetus Falls\""
@@ -3951,12 +3951,6 @@ Unwittingly, he left something behind, just as they did.]]
   },
   CollectionHall_146412_Title = {
     Text = "Till the Cetus Falls"
-  },
-  CollectionHall_146867_LockTip = {
-    Text = "Requires Clearing any Stage of the limited-time event \"Suggested Translation\""
-  },
-  CollectionHall_146867_Title = {
-    Text = "Suggested Translation"
   },
   CollectionHall_147491_LockTip = {
     Text = "Requires Clearing any Stage of the limited-time event \"Suggested Translation\""
@@ -3976,7 +3970,7 @@ A rope shall tie down its tongue, a cord shall pass through its nose, and a hook
 And so the proud king falls, and so the sky falls too.]]
   },
   CollectionHall_147986_LockTip = {
-    Text = "Complete Psyche Deepdive \"Till the Cetus Falls\""
+    Text = "Clear Psyche Deepdive \"Till the Cetus Falls\""
   },
   CollectionHall_147986_Title = {
     Text = "Leviathan's Dying Song"
@@ -3987,7 +3981,7 @@ Upon the desolate waste, glaring beasts prowl.
 Each awaits the moment to sink its fangs deep into the throat, and tear the other to shreds.]]
   },
   CollectionHall_147987_LockTip = {
-    Text = "Complete Psyche Deepdive \"Till the Cetus Falls\""
+    Text = "Clear Psyche Deepdive \"Till the Cetus Falls\""
   },
   CollectionHall_147987_Title = {
     Text = "Fangs Bared"
@@ -3996,7 +3990,7 @@ Each awaits the moment to sink its fangs deep into the throat, and tear the othe
     Text = "Put away your tedious crown; I never gave it a second glance. Draw your blade—the world is mad for blood! \nFor this, and for this alone— \nSlay! Devour! Perish!"
   },
   CollectionHall_147988_LockTip = {
-    Text = "Complete Psyche Deepdive \"Till the Cetus Falls\""
+    Text = "Clear Psyche Deepdive \"Till the Cetus Falls\""
   },
   CollectionHall_147988_Title = {
     Text = "Star-Slaying Frenzy"
@@ -4005,7 +3999,7 @@ Each awaits the moment to sink its fangs deep into the throat, and tear the othe
     Text = "Back when I was still the lowliest of servants, I once bore witness to a campaign of utter cruelty.\nThat legendary master—power forged her very flesh and bone, her seething blood became an undying flame, and that firelight in turn set her eyes ablaze—\nKeep this memory alive for me, my child... In the end, she triumphed, and conquered the sea of stars."
   },
   CollectionHall_147989_LockTip = {
-    Text = "Complete Psyche Deepdive \"Till the Cetus Falls\""
+    Text = "Clear Psyche Deepdive \"Till the Cetus Falls\""
   },
   CollectionHall_147989_Title = {
     Text = "Conquest Never Rests"
@@ -4014,7 +4008,7 @@ Each awaits the moment to sink its fangs deep into the throat, and tear the othe
     Text = "Panem et circenses—the masses rejoice at nothing else.\nIt watches, yet It cares not.\nShe lives it, yet she cares not."
   },
   CollectionHall_147990_LockTip = {
-    Text = "Complete Psyche Deepdive \"Till the Cetus Falls\""
+    Text = "Clear Psyche Deepdive \"Till the Cetus Falls\""
   },
   CollectionHall_147990_Title = {
     Text = "Apparitions of Desire"
@@ -4023,7 +4017,7 @@ Each awaits the moment to sink its fangs deep into the throat, and tear the othe
     Text = "The dead tumble behind the dying, and the strong kneel before the stronger. Upon the cold, ruthless blade, only the standing silhouette remains."
   },
   CollectionHall_147991_LockTip = {
-    Text = "Complete Psyche Deepdive \"Till the Cetus Falls\""
+    Text = "Clear Psyche Deepdive \"Till the Cetus Falls\""
   },
   CollectionHall_147991_Title = {
     Text = "Wading the Crimson"
@@ -4032,7 +4026,7 @@ Each awaits the moment to sink its fangs deep into the throat, and tear the othe
     Text = "On the road to victory, there are always methods less than glorious."
   },
   CollectionHall_147992_LockTip = {
-    Text = "Complete Psyche Deepdive \"Till the Cetus Falls\""
+    Text = "Clear Psyche Deepdive \"Till the Cetus Falls\""
   },
   CollectionHall_147992_Title = {
     Text = "Whispering Serpent"
@@ -4048,7 +4042,7 @@ Each awaits the moment to sink its fangs deep into the throat, and tear the othe
     Text = "Soul Synchronization"
   },
   CollectionHall_148140_Desc = {
-    Text = "On a snowy night of bone-piercing wind, a barefoot girl offered her soul to the Whte Worm.\nIf so cheap a thing could buy the happiness others spent their lives yearning for in vain, she had nothing to hesitate over.\nFrom then on she drifted through the desolate world like a white shadow—weaving temples out of lies, forging blessings out of sweets, trading them for the offerings that kept her fed.\nShe and the Worm made the finest of pairs.\nUntil word came down from the mountaintop, proclaiming to all a holy site that could grant every wish.\nThe match was struck.\nWith it, she would melt the whole snow-clad mountain down."
+    Text = "<Title:Introduction>\nOn a snowy night of bone-piercing wind, a barefoot girl offered her soul to the Whte Worm.\nIf so cheap a thing could buy the happiness others spent their lives yearning for in vain, she had nothing to hesitate over.\nFrom then on she drifted through the desolate world like a white shadow—weaving temples out of lies, forging blessings out of sweets, trading them for the offerings that kept her fed.\nShe and the Worm made the finest of pairs.\nUntil word came down from the mountaintop, proclaiming to all a holy site that could grant every wish.\nThe match was struck.\nWith it, she would melt the whole snow-clad mountain down."
   },
   CollectionHall_148140_LockTip = {
     Text = "Clear Arc 2 Ch.6 \"When the Mountain Feasts\""
@@ -4058,20 +4052,29 @@ Each awaits the moment to sink its fangs deep into the throat, and tear the othe
   CollectionHall_148163_Title = {
     Text = "When the Mountain Feasts"
   },
+  CollectionHall_148958_LockTip = {
+    Text = "Clear Event: \"Should Glory Fade: Quest for the Grail\""
+  },
+  CollectionHall_148958_Title = {
+    Text = "Should Glory Fade: Quest for the Grail"
+  },
   CollectionHall_149045_Desc = {
-    Text = "\"Put the wreath on properly — this is your knighting ceremony, my dear little knight.\"\nWhen daisies bloomed across the meadows, there were always idle soldiers who, under the pretense of standing guard, would drag the young man along to wander here.\nAn ornament woven from the most common flowers of the Duchy of Aquitaine was gently placed upon golden hair.\n\"My lord, perhaps... we should be training?\"\nThe young man said as much, yet obediently straightened the white wreath on his head.\nThese small, delicate plants always bathed in the light, and in the young man's homeland, they were also a symbol of hope.\nWhen he opened his eyes again, those bright and vivid scenes were gone.\nWar horses were screaming, enemies surged forward with contempt, and amid the thousands of troops, he stood alone.\nThen, the grating clamor ceased abruptly —\nA black tide poured into his soul.\nFollowing it came the tearing sound of a lance piercing flesh, the rush of flowing blood, the wailing of enemies.\nThe scorn on those faces vanished without a trace, replaced by overwhelming fear and retreat.\nAnd the young man only raised his hand mechanically — thrust, withdraw, raise again.\nUntil the last soldier fell.\nDust and smoke swallowed countless faces; the remains of conquerors and conquered alike piled upon the ground, indistinguishable from one another.\nThe shadow coiled around his spine and sneered: \"Keep going. Let your lance fall — just one more time.\"\n\"Between guardian and destroyer, there has always been only a thin line. Now, you have made your choice.\"\nDarkness shrouded the sky, and blood soaked the earth.\nHe looked toward the distant countryside — in just a single night, it had forever lost the colors it once held.\nThe wind lifted the hem of the young man's clothes, and swept across that patch of grass that had somehow survived.\nIn the silent night, in a corner even demons did not know of, a barely perceptible trace of pure white still lingered in the depths of his eyes.\nIt was the last daisy in this land, growing quietly in a place no one cared to notice.\nThough stained with red and its stem bent, it had not yet fallen."
+    Text = "\"Wear your garland straight, my dear young knight; let this be your accolade.\"\nIn those days, when daisies carpeted the fields, idle men-at-arms would often draw the lad along in their sauntering under the guise of patrol.\nA garland, woven from the commonest blooms of the Duchy of Aequidan, was laid gently upon his golden hair.\n\"Sir, perhaps... we ought to return to our drills?\"\nThe boy murmured, yet he meekly straightened the pure white garland upon his head.\nThis little flower, always bathed in light, was a symbol of hope in the boy's homeland.\n\nWhen his eyes opened again, all those sunlit visions were gone.\nWarhorses screamed; the enemy swarmed forward in disdain. Amid a thundering press of steel, he stood utterly alone.\nSuddenly, the cacophony ceased—\nA tide of viscous blackness surged into his soul.\nThere followed the sickening tear of a spear through flesh, the gurgle of welling blood, and the wailing of the enemy.\nThe scorn upon the enemy's faces vanished, replaced by all-engulfing dread.\nThe youth moved with soulless rhythm—thrust, withdraw, raise again.\nUntil the last soldier fell.\nSmoke and dust obscured countless faces. Conqueror and conquered lay heaped together, indistinguishable at last.\n\nThe shadow coiled about his spine, sneering. <Italic:\"Go on... Bring your spear down... Just once more.\">\n<Italic:\"Between the guardian and the destroyer, there is but a hair's breadth. And now... you have already made your choice.\">\n\nDarkness eclipsed the heavens; blood soaked the soil.\nHe looked toward the distant fields—in a single night, their former hues were lost forever.\nThe wind lifted his hem and brushed against a patch of meadow the slaughter had spared.\nThere, in the silent dark, in a corner hidden even from the fiend, a faint trace of white still lingered in his eyes.\nIt was the last daisy of this realm, growing quietly where none cared to look.\nThough its stem was bent and its petals stained with crimson, it refused to fall."
   },
   CollectionHall_149045_Title = {
-    Text = "And the Daisies Still Effloresce"
+    Text = "Ever Sunward"
+  },
+  CollectionHall_149758_Title = {
+    Text = "The Pentameron"
   },
   CollectionHall_149759_Desc = {
-    Text = "<Title:Introduction>\nOgier finally admitted that, at his age and with his strength, he was not yet fit to be a knight-protector of the realm.\nIn this world, he never received that crucial word of support.\nAnd so, persuaded by the princess, he returned to his father's domain and lived as an ordinary young nobleman.\n\nWhen the flames of war came, Ogier — unable to cast aside his identity as a knight — rushed back to the royal palace, but it was too late.\nThe princess had destroyed herself in the most brutal way; not one of his familiar comrades had survived — they had held their ground until the very last moment.\nWhen enemy soldiers stormed the already ruined palace, intent on plundering it bare, he could not suppress his rage and grief, and chose to surrender his body to that seductive dark power.\nThe enemies had no time to regroup, and fell at his hands to the last man — yet after his revenge, the young man felt not a shred of relief.\n\nThe pitch-black shadow claimed his body and stained his soul, and in those dazed and hollow days, he committed many wrongs.\n\n— Slaughter, destruction, doing all manner of things that violated his vows... until a ray of sunlight Awakened him from the boundless void.\n\nPerhaps it was not too late to begin regretting now.\nHe still had the chance to take up spear and shield once more, and fight in defense of virtue."
+    Text = "<Title:Introduction>\nOgier eventually accepted the truth: at his age, with his strength, he was not yet fit to be a knight of the realm.\nIn this world, that crucial word of support never came.\nSo, at the Princess's urging, he returned to his father's estate, settling into the life of an ordinary young nobleman.\n\nWhen the war came, Ogier—still unable to cast off his knighthood—rushed back to the palace, only to find he was too late.\nThe Princess had taken her own life in the cruelest way. None of his old comrades survived—they had held their ground to the very last.\nAs the enemy broke into the ruined palace to plunder, rage and grief overtook him. He chose to yield his body to that tempting darkness.\nThe enemy never had time to rally—every last one fell by his hand. Yet the vengeance brought the boy no relief at all.\n\nThe black shadow claimed his body and tainted his soul, and in those dazed and clouded days he committed many wrongs.\n\n—Killing, destroying, breaking every vow he had sworn... until a ray of sunlight roused him from the boundless void.\n\nPerhaps it wasn't too late to repent.\nHe still had the chance to take up spear and shield again, and fight in defense of virtue."
   },
   CollectionHall_149759_LockTip = {
-    Text = "Unlocked after Awakening \"Oath-Breaker·Ogier\""
+    Text = "Awaken \"Ogier: Oathbound\""
   },
   CollectionHall_149759_Title = {
-    Text = "Oath-Breaker·Ogier"
+    Text = "Ogier: Oathbound"
   },
   CollectionHall_149927_LockTip = {
     Text = "Unlocked by clearing Investigation Astral Reign 6-1"
@@ -4085,10 +4088,403 @@ Each awaits the moment to sink its fangs deep into the throat, and tear the othe
   CollectionHall_149928_Title = {
     Text = "A Snowy Night"
   },
+  CollectionHall_150428_Desc = {
+    Text = [[
+Vivian did not belong among these people, and she had known it from an early age. Their minds turned too slowly, and they worried about far too many things. She could probably have managed the whole tangled business of who was related to whom and who wasn't speaking to whom this week, but those were the least, LEAST important things in the world.
+
+Every so often, a strange idea would bubble up in her head. The world was one enormous cauldron, and everything else was ingredients for a potion. Distill it, and you got honor. Freeze it, and you got history. Give it a good stir, and you got love. And at the very end, after a very long time, what you had brewed was an eternity of bitterness.
+
+Why else would everything enjoyable be bad for you, and every reward worth having demand more hardship than anyone could imagine?
+
+The only sweet, dependable thing in the world was sleep, the easiest minimum wage any living creature could earn.
+
+So when she was chosen by Aequidan's ancient sacred temple, she wasn't the least bit surprised.
+
+She disliked dealing with people so much that, naturally, she'd be expected to use the Seer's power to cook up misery.
+
+Elixir or Poison. Pick a side. Then, once in your life, you may pick the other.
+
+"It's a once-in-a-lifetime offer, you know."
+
+The Seer gave a gurgling chuckle from the shadows.
+
+She chose the Elixir.
+
+The Seer, now obliged to share Their power with her, leapt into her arms, croaking with fury.
+
+"You tricked me! You two-faced little fraud! With the gloomy streak you keep tucked away, you should've picked poison without a second thought! You were supposed to spend your whole life wandering further and further down forbidden paths, become a witch whose name sent people running, then stumble across the one person who could redeem your soul, be deeply moved, and finally use your once-in-a-lifetime chance to brew an elixir and save them."
+
+"And then I'd tell you the chance was fake, and you'd both die in despair. That's how it was supposed to go!"
+
+"So whichever side I picked, I'd only ever have been able to brew poison?"
+
+"Of course not. This is a genuine contract. Even I can't break it."
+
+"Then... that means I don't actually get one chance to brew poison either?"
+
+The Seer said nothing. Well, the chance was still there. When someone who had spent her whole life brewing elixirs finally decided to distill a single drop of bitterness...
+
+Ah, it would be a magnificent poison, for sure.]]
+  },
+  CollectionHall_150428_Title = {
+    Text = "The Seer's Riddle"
+  },
+  CollectionHall_150831_Desc = {
+    Text = "<Title:Introduction>\nNaraka—a name derived from the Sanskrit word for \"Hell.\"\nCalm, dependable, and possessing extraordinary endurance, he was once a deeply trusted Sherpa guide.\nIt was by his feet that a certain Proxy summited the absolute zenith of the human world, achieving a legendary feat far beyond the reach of ordinary mortals.\nCompared to the chaotic demons or the gods of the high heavens, his birth is humble, his existence minuscule, and his weakness negligible. Thus, no one has ever heard his own deepest wishes—not even in a world where demons do not exist."
+  },
+  CollectionHall_150831_LockTip = {
+    Text = "Clear Arc 2 Ch.6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_150831_Title = {Text = "Naraka"},
+  CollectionHall_150832_Desc = {
+    Text = [[
+<Title:Introduction>
+An ordinary archaeologist who once scaled countless perilous peaks alongside her mountaineer husband. Gentle and considerate, her warmth was like a cup of hot chocolate on a winter's night, comforting the hearts and hands of countless weary travelers.
+After her husband vanished during his quest to summit Mount Everest, she endured countless hollow days and nights lost in a haze of grief. Yet, she ultimately found the resolve to embark on a final journey to retrieve her beloved's remains.
+She understands history, she understands courage, she understands love, and she understands the wisdom of knowing when to stop. The final destination of her life is a choice she makes for herself.
+In this, she has surpassed the gods.]]
+  },
+  CollectionHall_150832_LockTip = {
+    Text = "Clear Arc 2 Ch.6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_150832_Title = {Text = "Evelyn"},
+  CollectionHall_151261_Desc = {
+    Text = "O you who sleep in darkness, hear my call.\nThe world you once knew is besieged by a darkness called Oblivion. Silent chaos is devouring every trace of your existence.\nFrom the distant past, before land was born, to this very moment—\nthrough the three centuries and more since the Great Flood, the black tide has reached everywhere and spared nothing.\nIt washes over your soul, leaving shining drops of silver.\nThey are the light that guides the way.\nWe pray for your awakening, for your bond with those who lead the way.\nWe pray that the radiance of your soul may become the bedrock of civilization—a foundation that endures beyond darkness, unto immortality.\nMay the Silver Key guide us."
+  },
+  CollectionHall_151261_Title = {
+    Text = "Darker than Darkness"
+  },
+  CollectionHall_151907_LockTip = {
+    Text = "Clear Event: \"And Then There Were None: Murder Mystery Night\""
+  },
+  CollectionHall_151907_Title = {
+    Text = "Murder Mystery Night"
+  },
+  CollectionHall_151959_LockTip = {
+    Text = "Clear any stage in Psyche Deepdive: The Pentameron"
+  },
+  CollectionHall_151959_Title = {
+    Text = "Sheep Gone Astray"
+  },
+  CollectionHall_152145_Desc = {
+    Text = [[
+Rabbits are fierce creatures. Beneath their cute exterior lies a violent temper.
+Unfortunately, few realize this before getting up close.]]
+  },
+  CollectionHall_152145_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\": Hard"
+  },
+  CollectionHall_152145_Title = {
+    Text = "Rabbit Hole"
+  },
+  CollectionHall_152146_Desc = {
+    Text = [[
+Hush. Don't disturb it.
+This narrow, fleeting sliver of time is the only thing we can hold onto in this long, endless night.]]
+  },
+  CollectionHall_152146_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152146_Title = {Text = "Night Talk"},
+  CollectionHall_152147_Desc = {
+    Text = [[
+The universe spans far more than thousands of years, and the Desolate spans far more than thousands of miles.
+Two versions of her, from two different worlds, sing to each other across the lake that resembles a bright moon.]]
+  },
+  CollectionHall_152147_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152147_Title = {
+    Text = "Cosmic Duet"
+  },
+  CollectionHall_152148_Desc = {
+    Text = "Trust is a curse; you never know whether an outstretched hand will be met with a friendly clasp or a wary blade."
+  },
+  CollectionHall_152148_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152148_Title = {
+    Text = "Curse of Trust"
+  },
+  CollectionHall_152149_Desc = {
+    Text = [[
+A blade held in hand grants you the power to attain freedom;
+Honey smeared upon the lips is how you survive alone.
+No matter what stage of life you are in, never forget the "senior's" advice.]]
+  },
+  CollectionHall_152149_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\": Hard"
+  },
+  CollectionHall_152149_Title = {
+    Text = "Blade and Honey"
+  },
+  CollectionHall_152150_Desc = {
+    Text = "Fulfillment in the mortal world is never found atop a thousand peaks, but within a small window, where family gathers in reunion."
+  },
+  CollectionHall_152150_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152150_Title = {
+    Text = "Earthly Fulfillment"
+  },
+  CollectionHall_152151_Desc = {
+    Text = [[
+Prayer flags billow in the wind and snow, as travelers' wishes rise to the summit of the snow mountain with the wisps of smoke from burning mulberry branches.
+May the goddess of the snow mountain forgive all desecrators.]]
+  },
+  CollectionHall_152151_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152151_Title = {
+    Text = "Fluttering Prayer Flags"
+  },
+  CollectionHall_152152_Desc = {
+    Text = [[
+O ye born of original sin, cross not that river.
+Trace back to the source, journey against the current, and we were all born in the same sinless paradise.]]
+  },
+  CollectionHall_152152_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152152_Title = {
+    Text = "Feather of Innocence"
+  },
+  CollectionHall_152153_Desc = {
+    Text = [[
+Come, lonely traveler.
+At the summit of the snowy realm's thousand peaks, there is a goddess who can grant all wishes, soothing the anxieties and longings of all visitors with her benevolence.
+Hesitate not, silent traveler.
+If a grand dream must eventually disperse, let us transform together into the silver rain that drenches the world.]]
+  },
+  CollectionHall_152153_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152153_Title = {
+    Text = "Crown of the Snowbound Peaks"
+  },
+  CollectionHall_152154_Desc = {
+    Text = [[
+What is the difference between one lie and another? The little worm cannot tell.
+After all, in that freezing home where the fireplace was constantly extinguished by leaks from the ceiling, no one had ever taught her the unspoken rules of language.]]
+  },
+  CollectionHall_152154_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152154_Title = {
+    Text = "Unspoken Rules"
+  },
+  CollectionHall_152155_Desc = {
+    Text = "The tiny fairy bounced into the center of every onlooker's gaze: If you want all your wishes granted, just follow the fairy!"
+  },
+  CollectionHall_152155_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152155_Title = {
+    Text = "Fairy Manifesto"
+  },
+  CollectionHall_152156_Desc = {
+    Text = "A sudden blizzard manifested the mountain's rejection.\nWhen the mountain speaks its heart, revere nature—or else, it will demonstrate its might."
+  },
+  CollectionHall_152156_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152156_Title = {
+    Text = "The Mountain's Refusal"
+  },
+  CollectionHall_152157_Desc = {
+    Text = "Patter—patter—\nWhat a melodious sound!\nJust like that, it fell, pattering into the pitch-black depths of the earth, and into the depths of everyone's hearts."
+  },
+  CollectionHall_152157_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152157_Title = {
+    Text = "Golden Rain"
+  },
+  CollectionHall_152158_Desc = {
+    Text = [[
+The crescent moon hangs high; the fated moment draws near.
+Cut open His vessel, and let the heart and lungs turn into a deluge to drown this crumbling world.]]
+  },
+  CollectionHall_152158_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\": Hard"
+  },
+  CollectionHall_152158_Title = {
+    Text = "Crescent Moon Hangs High"
+  },
+  CollectionHall_152159_Desc = {
+    Text = [[
+Are the deceiver's words true or false? Better not pry.
+If you obsess over telling them apart, you will have stepped into her trap.]]
+  },
+  CollectionHall_152159_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152159_Title = {
+    Text = "When Falsehood Becomes Truth"
+  },
+  CollectionHall_152160_Desc = {
+    Text = [[
+When lies shatter and dissipate, and dreams turn to dust...
+The drifting embers are the only proof that we ever existed.]]
+  },
+  CollectionHall_152160_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\": Hard"
+  },
+  CollectionHall_152160_Title = {
+    Text = "Ashes of a Lie"
+  },
+  CollectionHall_152161_Desc = {
+    Text = [[
+Why do humans yearn for a futile ascent? What lies atop that barren peak, luring climbers one after another?
+Perhaps it can only be revealed the moment one sets foot upon the summit.]]
+  },
+  CollectionHall_152161_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152161_Title = {
+    Text = "Summit Push"
+  },
+  CollectionHall_152162_Desc = {
+    Text = [[
+Seven acts of worship, three solemn vows.
+From this day forth, your soul belongs to the mountain, your heartbeat resonates in unison with the mountain.
+You may no longer possess anything of your own.
+Not even a single thought.]]
+  },
+  CollectionHall_152162_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\": Hard"
+  },
+  CollectionHall_152162_Title = {
+    Text = "Sevenfold Rite"
+  },
+  CollectionHall_152163_Desc = {
+    Text = [[
+O wind, please do not bring my beloved's call. It is an irresistible temptation, an uncontrollable pursuit, an inescapable trap.
+O wind, please do not carry away my beloved's voice. Let it linger by my ear once more, if only for a second, if only for a fleeting breath. Here, I would gladly dwell forever.]]
+  },
+  CollectionHall_152163_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
+  },
+  CollectionHall_152163_Title = {
+    Text = "Lingering Wind"
+  },
+  CollectionHall_152164_Desc = {
+    Text = [[
+No. I-1021, a number belonging to the dead.
+In the Mythag Library, each time a new page of history is turned and notes are penned with a quill, names are quietly fading away within the old records.]]
+  },
+  CollectionHall_152164_LockTip = {
+    Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\": Hard"
+  },
+  CollectionHall_152164_Title = {Text = "No. I-1021"},
+  CollectionHall_152782_LockTip = {
+    Text = "Requires Clearing any Stage of the limited-time event \"Suggested Translation\""
+  },
+  CollectionHall_152782_Title = {
+    Text = "Suggested Translation"
+  },
+  CollectionHall_152977_Desc = {
+    Text = "Rain and night had wrapped themselves around the city of Londinium. A perfectly ordinary detective from the very bottom rung of the ladder knocked on the door of this room. He had been sent to investigate a suspect, yet in the blink of an eye, he found himself already sitting at the table.\n\nThe dim yellow lamp cast the shadow of an insect onto the wall, its feelers trembling.\n\n\"You know, Doctor, I didn't even want this assignment... but I came anyway. For myself, not for anyone else, damn them all... Yes, that must be it!\"\n\nGlittering dust drifted down through the lamplight like crumbs of a soul, or crumbs of a biscuit that had been dunked in far too much sugar.\n\n\"My boss told me this job would be easy—that pig! He always says that. Last time he said it, my partner died. The time before that, I got two ribs broken!\"\n\nThe butterfly fluttered up and down, dancing, because it longed to confess, longed to let go, longed to be free.\n\n\"Ha! I've interrogated so many suspects who swore they had their reasons. They complained to me, shouted at me, begged me to understand, but who understands my suffering? Doctor, I know you can work wonders. Please, just listen to me a little longer...\"\n\n<Italic:Snap.> Just as the butterfly reached the top of its flight, an invisible blade pierced its wings and made it eternal, frozen at its most beautiful moment. Titled <Italic:A Certain Man's Suffering>, it was a rare piece of art no collector would miss.\n\nClementine simply smiled and listened. The patient, who was still talking and showed no sign of stopping, had no idea that every thought buried deep in his heart, along with a few he had never actually had, was being squeezed out of him down to the very last drop.\n\nNor did he know that his twisted face and his dreadful howl were, at that very moment, being frozen in place, for the person across the table to admire and savor again and again.\n\n...\n\n\"What a delightful session. If any of your colleagues have similar troubles, do send them my way.\"\n\nThat day, Clementine's psychology practice gained a new and rather special butterfly specimen. It would not be the last. The lovingly crafted display cabinet still had plenty of room, enough for more, and more, and more...\n\nThe hunter sat at the table, eyes half-closed and contented. She meant to savor this particular pain for a good long while. She never had to lure anyone. People always delivered their honey-sweet feelings to her in person, and quite often forgot why they had come in the first place.\n\nThe rain kept falling, covering up a great many sounds that shouldn't have been there. But the crisp crack of an insect breaking out of its cocoon, and the hum that called out to chaos, always arrived right on time, weaving together high above the city into a symphony that belonged to her and her kind alone. Every specimen was a song about suffering."
+  },
+  CollectionHall_152977_Title = {
+    Text = "Imago's Clinic"
+  },
+  CollectionHall_153697_Desc = {
+    Text = "Look—the knight comes striding through the flames. \nHe will save you from the abyss; he will lead you to that far shore where the blazing sun never sets. \nMy princess."
+  },
+  CollectionHall_153697_LockTip = {
+    Text = "Clear Psyche Deepdive \"The Pentameron\""
+  },
+  CollectionHall_153697_Title = {
+    Text = "From the Flames"
+  },
+  CollectionHall_153698_Desc = {
+    Text = [[
+Let's find the Holy Grail together. Let's find the Apple Isle together. 
+Wherever we go, the knight will always protect his princess, won't he?]]
+  },
+  CollectionHall_153698_LockTip = {
+    Text = "Clear Psyche Deepdive \"The Pentameron\""
+  },
+  CollectionHall_153698_Title = {
+    Text = "The Apple Isle Promise"
+  },
+  CollectionHall_153699_Desc = {
+    Text = "The first ray of sunlight. A tender new shoot. Dew upon the boughs. The Witch Princess rests her sword—a withered branch—upon his shoulder, knighting a life yet unfinished. This day, he swears his oath unto the dawn."
+  },
+  CollectionHall_153699_LockTip = {
+    Text = "Clear Psyche Deepdive \"The Pentameron\""
+  },
+  CollectionHall_153699_Title = {
+    Text = "Vow Unto the Dawn"
+  },
+  CollectionHall_153700_Desc = {
+    Text = "All that is past has died with yesterday. The princess he once swore to protect has faded from this world. What meaning is left in being a knight? Unless—another princess falls from the heavens… from the flames."
+  },
+  CollectionHall_153700_LockTip = {
+    Text = "Clear Psyche Deepdive \"The Pentameron\""
+  },
+  CollectionHall_153700_Title = {Text = "Old Oath"},
+  CollectionHall_153701_Desc = {
+    Text = "Here he swears his oath, and here he makes his vow—\nHe shall journey beyond the end and keep watch for eternity. On a new Apple Isle, where the sun rises."
+  },
+  CollectionHall_153701_LockTip = {
+    Text = "Clear Psyche Deepdive \"The Pentameron\""
+  },
+  CollectionHall_153701_Title = {
+    Text = "Where the Sun Rises"
+  },
+  CollectionHall_153702_Desc = {
+    Text = "Floodwaters breach the dam, drowning the hidden isle of eternal peace. But do not fall into despair. For nothing can sweep away the fairies' resolve to stride towards the morrow."
+  },
+  CollectionHall_153702_LockTip = {
+    Text = "Clear Psyche Deepdive \"The Pentameron\": Hard"
+  },
+  CollectionHall_153702_Title = {
+    Text = "Towards the Morrow"
+  },
+  CollectionHall_153910_Desc = {
+    Text = "Suggested Translation"
+  },
+  CollectionHall_153910_Title = {
+    Text = "Suggested Translation"
+  },
+  CollectionHall_153911_LockTip = {
+    Text = "Requires Clearing any Stage of the limited-time event \"Suggested Translation\""
+  },
+  CollectionHall_153911_Title = {
+    Text = "Suggested Translation"
+  },
+  CollectionHall_153967_Title = {
+    Text = "The Diaries of a Princess"
+  },
+  CollectionHall_153970_Desc = {
+    Text = [[
+<Title:Introduction>
+Vivian was the eldest daughter of the Grand Duke of Aequidan, raised on the doting affection of the entire court.
+Branded a cursed witch and consigned to the temple from which no one returns, Vivian was condemned to serve as its presiding priestess. Instead of fading into obscurity, she learned the art of potion-brewing from the Seer.
+She studies the rules of board games and pores over potion recipes, letting the days slip by while dark currents swirl beneath the surface.
+Vivian pays no attention to the subtle changes around her. She was never close to her family to begin with. As long as everyone still exists somewhere in this world, alive and safe, there seems no reason for her to change a thing.
+As long as they are all still alive and safe somewhere in this world.
+But suppose, just suppose, that warm, orange-tinted memory were someday smashed to pieces by greedy bandits, merciless plague, or the iron boots of some cruel army...
+Then she wouldn't mind giving up everything she has in exchange for an eternal black tide that would drown good and evil alike.]]
+  },
+  CollectionHall_153970_LockTip = {
+    Text = "Awaken \"Vivian\""
+  },
+  CollectionHall_153970_Title = {Text = "Vivian"},
+  CollectionHall_154226_LockTip = {
+    Text = "Clear any stage in Psyche Deepdive: \"The Diaries of a Princess\""
+  },
+  CollectionHall_154226_Title = {
+    Text = "Essex Correspondence"
+  },
   CollectionHall_48609_LockTip = {
     Text = "Unlocked in: Chapter 1-8"
   },
-  CollectionHall_48609_Title = {Text = "Rusted Key"},
+  CollectionHall_48609_Title = {
+    Text = "Rusted Keys"
+  },
   CollectionHall_48611_Desc = {
     Text = [[
 <Title:Physical Dimension>
@@ -4169,7 +4565,9 @@ Numerous offices have been established in various countries, each responsible fo
   CollectionHall_48622_LockTip = {
     Text = "Unlocked in: Chapter 1-2"
   },
-  CollectionHall_48622_Title = {Text = "Junction"},
+  CollectionHall_48622_Title = {
+    Text = "Contact Point"
+  },
   CollectionHall_48623_Title = {
     Text = "Mythag University"
   },
@@ -4216,7 +4614,7 @@ Masked and vengeful, the lone wolf roars and springs for the kill.]]
     Text = "<WhiteQuality:Yellow Snail>"
   },
   CollectionHall_48635_Desc = {
-    Text = "Current steward of Mythag University and former student of Crowley MacKinnon, serving as Herbert's immediate junior.\nShe witnessed Herbert murder their mentor in silence and has managed college affairs in the deceased instructor's stead ever since.\nA ruthless efficiency maximalist—never late, with cropped hair to minimize grooming time.\nSmuggled into the Kingdom of Leo from war-torn Elke, the immobility of her right index finger stands as permanent evidence of concentration camp brutality."
+    Text = "<Title:Introduction>\nCurrent steward of Mythag University and former student of Crowley MacKinnon, serving as Herbert's immediate junior.\nShe witnessed Herbert murder their mentor in silence and has managed college affairs in the deceased instructor's stead ever since.\nA ruthless efficiency maximalist—never late, with cropped hair to minimize grooming time.\nSmuggled into the Kingdom of Leo from war-torn Elke, the immobility of her right index finger stands as permanent evidence of concentration camp brutality."
   },
   CollectionHall_48635_LockTip = {
     Text = "Clear Prologue"
@@ -4224,6 +4622,7 @@ Masked and vengeful, the lone wolf roars and springs for the kill.]]
   CollectionHall_48635_Title = {Text = "Czort"},
   CollectionHall_48636_Desc = {
     Text = [[
+<Title:Introduction>
 One of three founders who established Mythag College alongside Ward Philips and Khlarcus, the institution that would become Mythag University.
 As the first Awakener and originator of Awakener technology, she has guarded the Black Pool for centuries. Few have ever seen her face, making her one of the university's most closely kept secrets.
 "Shh... don't try your luck with @2."]]
@@ -4331,6 +4730,7 @@ They take turns as the affirmative or negative side, arguing endlessly about the
 Miss Tawil is a silent observer, never easily offering her suggestions.
 He himself strives to be an impartial scorekeeper, occasionally doubling as a referee, and even had to use some combat skills once to prevent the small conference table from facing mishap.
 
+
 Now, only two members remain in the meeting: one can never leave the Black Pool, and the other can no longer leave the underground in pursuit of that possible "future."
 As for that table, it has been lost since that incident.]]
   },
@@ -4338,7 +4738,7 @@ As for that table, it has been lost since that incident.]]
     Text = "Moment of Reunion"
   },
   CollectionHall_48974_Desc = {
-    Text = "Tawil sleeps at the bottom of the Black Pool.\n\nThere, it is eternally silent and dark, filled only with a despairing blackness.\nNo guests have ever visited here, and no sounds have ever reached here.\nThis is a place where Destruction cannot reach—\n\nBecause the Cataclysm have already arrived.\n\nAs the master of time and sequences, she has witnessed far too many painful ends.\nAs a part of the rules, she is powerless to stop the night from falling.\nIn this case, she can only lie dormant in the realm of non-existence, awaiting the arrival of the one who can be called a \"variable.\"\n\nThat person will undoubtedly come."
+    Text = "Tawil sleeps at the bottom of the Black Pool.\n\nThere, it is eternally silent and dark, filled only with a despairing blackness.\n\nNo guests have ever visited here, and no sounds have ever reached here.\n\nThis is a place where Destruction cannot reach—\n\nBecause disaster have already arrived.\n\nAs the master of time and sequences, she has witnessed far too many painful ends.\n\nAs a part of the rules, she is powerless to stop the night from falling.\n\nIn this case, she can only lie dormant in the realm of non-existence, awaiting the arrival of the one who can be called a \"variable.\"\n\nThat person will undoubtedly come."
   },
   CollectionHall_48974_Title = {
     Text = "The Land of Nonexistence"
@@ -4403,23 +4803,17 @@ For you have found a rare peace in death.]]
   CollectionHall_48984_Title = {Text = "Paradox"},
   CollectionHall_48985_Desc = {
     Text = [[
-The acting dean is an oddity on the Mythag campus.
-
-Almost each Mythag investigator has unique abilities, while she is one of the very few with no powers beyond ordinary human limits.
-
-Yet she holds this vital role.
-
-Born into an ordinary family in the Elke Kingdom, she grew fierce and tenacious, shaped by local traditions.
-
-Later, her fellow prisoner in the camp, Sophia, ignited her passion for academic research.
+The acting dean was an oddity on the Mythag campus.
+Nearly every Mythag investigator possessed unique abilities, while she was one of the few with no powers beyond ordinary human limits.
+Yet she held this vital position.
+Born into an ordinary family in the Kingdom of Elke, she had grown fierce and tenacious, shaped by the traditions of her homeland.
+Later, her fellow prisoner in the camp, Sophia, had ignited her passion for academic research.
 
 Her remarkable academic achievements made her the most trusted student of her mentor, the former dean of the Mythag University Biological Institute.
-
 Thus, after her mentor disappeared, she naturally stepped in as acting dean.
+Under her steadfast leadership, the institute's research continued to run smoothly.
 
-Under her steadfast leadership, the institute's research continues to run smoothly.
-
-"Fear no violence, fear no power. And so, fear no duty."]]
+"Fear no violence. Fear no power. And so, fear no duty."]]
   },
   CollectionHall_48985_Title = {
     Text = "Duty's Gravitas"
@@ -4531,7 +4925,7 @@ Where her hands once cut, the flesh seems to draw strength from those words, slo
     Text = "Unlocked in: Investigation"
   },
   CollectionHall_48994_Title = {
-    Text = "<WhiteQuality:Severed Head Worm>"
+    Text = "<WhiteQuality:Sparganum>"
   },
   CollectionHall_48995_Desc = {
     Text = "Dreams are the stars and the sea!"
@@ -4551,23 +4945,23 @@ Where her hands once cut, the flesh seems to draw strength from those words, slo
   },
   CollectionHall_48997_Title = {Text = "Punishment"},
   CollectionHall_48998_Desc = {
-    Text = "All things become mine."
+    Text = "All things come to me. Eventually."
   },
   CollectionHall_48998_Title = {Text = "Gluttony"},
   CollectionHall_48999_Desc = {
-    Text = "Neither dwell on the past nor yearn for the future."
+    Text = "No past to mourn. No future to want."
   },
   CollectionHall_48999_Title = {Text = "Frenzy"},
   CollectionHall_49000_Desc = {
-    Text = "Offer love and death to the world."
+    Text = "To the world, my love. And then my death."
   },
   CollectionHall_49000_Title = {Text = "Favor"},
   CollectionHall_49001_Desc = {
-    Text = "After a great many years of amassing tremendous power, we hereby declare—"
+    Text = "Ages of labour, oceans of knowledge. Now, we hereby decree—"
   },
   CollectionHall_49001_Title = {Text = "Emerge"},
   CollectionHall_49002_Desc = {
-    Text = "Call its name: Erexis."
+    Text = "Call it by its name: Erexis."
   },
   CollectionHall_49002_Title = {Text = "Delirium"},
   CollectionHall_49003_Desc = {
@@ -4872,7 +5266,7 @@ It is rumored they originated from an ancient and prestigious family whose colle
     Text = "Clear Chapter 4: \"Where Silence Reigns\""
   },
   CollectionHall_49759_Title = {
-    Text = "Church of the Lightbearers"
+    Text = "Lightbearers"
   },
   CollectionHall_49760_Desc = {
     Text = [[
@@ -4955,9 +5349,7 @@ Their symbol is a sculptor's flat chisel, supposedly honoring the Cypriot king w
   CollectionHall_49764_LockTip = {
     Text = "Clear Chapter 3: \"Beware of Hounds\""
   },
-  CollectionHall_49764_Title = {
-    Text = "Sculptors' Association"
-  },
+  CollectionHall_49764_Title = {Text = "Sculptors"},
   CollectionHall_49765_Desc = {
     Text = [[
 <Title:Overview>
@@ -4994,24 +5386,24 @@ They hold higher authority than investigators, granting them access to deeper se
 In this prolonged war against dissolution, they stand at the forefront of humanity.
 
 <Title:Selection>
-Typically, special individuals selected by mythags during the investigator screening process.
-When an individual reacts particularly strongly to the Silver Key, selectors will evaluate whether that individual can be trained as a keeper, based on the descriptions and entries in the "Keeper's Spirit Composition and Potential," supplemented by a period of observation.
+Typically, special individuals selected by Mythag during the investigator screening process.
+When an individual reacts particularly strongly to the Silver Key, selectors will evaluate whether that individual can be trained as a Keeper, based on the descriptions and entries in the "Keeper's Spirit Composition and Potential," supplemented by a period of observation.
 
 <Title:Training>
-Apart from basic theoretical courses and combat training, keepers undergo additional spirit power training.
+Apart from basic theoretical courses and combat training, Keepers undergo additional spirit power training.
 They engage with Awakeners and execute field tasks earlier than other investigators to hone their abilities.
 
 <Title:Keygrave Ceremony>
-After evaluation, keepers participate in the Keygrave Ceremony alongside regular investigators to acquire their own Silver Key.
-Unlike investigators, the Silver Key numbers of keepers begin with "K".
-From then on, the Silver Key becomes a marker of the keepers' identity and provides significant support for future field tasks.
+After evaluation, Keepers participate in the Keygrave Ceremony alongside regular investigators to acquire their own Silver Key.
+Unlike investigators, the Silver Key numbers of Keepers begin with "K".
+From then on, the Silver Key becomes a marker of the Keepers' identity and provides significant support for future field tasks.
 
 <Title:Keepers and Awakeners>
 Keepers can use the power of Awakeners to combat dissolution. Thus, the ability to command Awakeners in battle is particularly crucial.
 They undergo rigorous command training in the preparatory phase, and after the Keygrave Ceremony, must partake in a supervisor-led field task with their assigned Awakener to ensure they can independently execute future field tasks.
 
 <Title:Retirement>
-If a keeper is unable to perform field tasks for any reason, mythags respect their decision and transfer them to safer departments such as logistics or information support.
+If a Keeper is unable to perform field tasks for any reason, mythags respect their decision and transfer them to safer departments such as logistics or information support.
 Keepers can retire by returning their key, sealing their files, and signing confidentiality agreements, but so far, very few have done so.]]
   },
   CollectionHall_49766_Title = {Text = "Keeper"},
@@ -5094,7 +5486,7 @@ After the "Remouahe Incident," the Aramites vanished without a trace, with no fu
     Text = "The Unknowable"
   },
   CollectionHall_51374_Desc = {
-    Text = "Nobleman, social activist, and Mythag's most enigmatic educator.\nThis reformed playboy once dabbled in petty crimes while cultivating reputations in both high society and its underworld. After cultists annihilated his family, he alone survived—the details known only to him.\nThough Ramona's adoptive father, he refuses to discuss her origins.\nHe failed every course as a youth yet became a Mythag professor. Charismatic and unbound by convention, yet conspicuously absent from romantic gossip. In short, this is a man full of paradox."
+    Text = "<Title:Introduction>\nNobleman, social activist, and Mythag's most enigmatic educator.\nThis reformed playboy once dabbled in petty crimes while cultivating reputations in both high society and its underworld. After cultists annihilated his family, he alone survived—the details known only to him.\nThough Ramona's adoptive father, he refuses to discuss her origins.\nHe failed every course as a youth yet became a Mythag professor. Charismatic and unbound by convention, yet conspicuously absent from romantic gossip. In short, this is a man full of paradox."
   },
   CollectionHall_51374_LockTip = {
     Text = "Clear Prologue"
@@ -5102,6 +5494,7 @@ After the "Remouahe Incident," the Aramites vanished without a trace, with no fu
   CollectionHall_51374_Title = {Text = "Dexter"},
   CollectionHall_51375_Desc = {
     Text = [[
+<Title:Introduction>
 Dexter's adopted daughter and the Keeper's most reliable partner.
 Raised wandering Mythag's lecture halls, she possesses encyclopedic knowledge of the Dissolution Phenomenon and Awakener technology.
 Once yearned for biological parents, but under Dexter's care and the faculty's guidance, she now considers Mythag her true home.
@@ -5126,7 +5519,7 @@ Her calm rationality and measured kindness make her strikingly normal amidst Myt
   CollectionHall_51388_LockTip = {
     Text = "Unlocked in: Chapter 5-3"
   },
-  CollectionHall_51388_Title = {Text = "Unknown"},
+  CollectionHall_51388_Title = {Text = "???"},
   CollectionHall_51389_LockTip = {
     Text = "Unlocked in: Chapter 1-7"
   },
@@ -5151,7 +5544,7 @@ Her calm rationality and measured kindness make her strikingly normal amidst Myt
     Text = "Unlocked in: Chapter 1-11"
   },
   CollectionHall_51393_Title = {
-    Text = "One-Way Passage"
+    Text = "One-Way Path"
   },
   CollectionHall_51394_LockTip = {
     Text = "Unlocked in: Chapter 4-1"
@@ -5210,7 +5603,9 @@ Her calm rationality and measured kindness make her strikingly normal amidst Myt
   CollectionHall_51404_LockTip = {
     Text = "Unlocked in: Chapter 6-1"
   },
-  CollectionHall_51404_Title = {Text = "Pale Sails"},
+  CollectionHall_51404_Title = {
+    Text = "Pure White Sails"
+  },
   CollectionHall_51405_LockTip = {
     Text = "Unlocked in: Chapter 5-5"
   },
@@ -5249,19 +5644,17 @@ Her calm rationality and measured kindness make her strikingly normal amidst Myt
     Text = "Unlocked in: Chapter 5-1"
   },
   CollectionHall_51411_Title = {
-    Text = "The Agent's Promise"
+    Text = "Emissary's Promise"
   },
   CollectionHall_51412_LockTip = {
     Text = "Unlocked in: Event \"Feast of Flames\""
   },
-  CollectionHall_51412_Title = {
-    Text = "Secret Order"
-  },
+  CollectionHall_51412_Title = {Text = "Proxy Code"},
   CollectionHall_51413_LockTip = {
     Text = "Unlocked in: Special Ops \"The Magic of Stories\" - \"The Power of Andy Johnson\""
   },
   CollectionHall_51413_Title = {
-    Text = "Producer's Myth"
+    Text = "Producer's Dilemma"
   },
   CollectionHall_51414_LockTip = {
     Text = "Unlocked in: Chapter 8-4"
@@ -5364,34 +5757,34 @@ Her calm rationality and measured kindness make her strikingly normal amidst Myt
     Text = "Behemoth's Eye"
   },
   CollectionHall_51432_LockTip = {
-    Text = "Unlocked in: Special Ops \"The Color of Blood\" - \"Our Faults\""
+    Text = "Unlocked in: Special Ops \"The Color of Blood\" - \"Our Mistake\""
   },
   CollectionHall_51432_Title = {
     Text = "The Bishop's \"Blessing\""
   },
   CollectionHall_51433_LockTip = {
-    Text = "Unlocked in: Special Ops \"Serene Fission\" - \"Grand Slam Contract\""
+    Text = "Unlocked in: Special Ops \"Serene Fission\" - \"Grand Slam Covenant\""
   },
   CollectionHall_51433_Title = {
     Text = "\"Hypnotic Snake\""
   },
   CollectionHall_51434_LockTip = {
-    Text = "Unlocked in: Special Ops \"The Color of Blood\" - \"Our Faults\""
+    Text = "Unlocked in: Special Ops \"The Color of Blood\" - \"Our Mistake\""
   },
   CollectionHall_51434_Title = {
     Text = "The Darkness Within"
   },
   CollectionHall_51435_LockTip = {
-    Text = "Unlocked in: Special Ops \"The Color of Blood\" - \"Our Faults\""
+    Text = "Unlocked in: Special Ops \"The Color of Blood\" - \"Our Mistake\""
   },
   CollectionHall_51435_Title = {
-    Text = "Guilt and Forgiveness"
+    Text = "Guilt And Forgiveness"
   },
   CollectionHall_51436_LockTip = {
     Text = "Unlocked in: Chapter 1-9"
   },
   CollectionHall_51436_Title = {
-    Text = "Shadows of the past"
+    Text = "Shadows of the Past"
   },
   CollectionHall_51437_LockTip = {
     Text = "Unlocked in: Chapter 1-8"
@@ -5420,16 +5813,16 @@ Her calm rationality and measured kindness make her strikingly normal amidst Myt
     Text = "Psyche Appraisal"
   },
   CollectionHall_51442_LockTip = {
-    Text = "Unlocked in: Special Ops \"Rose's Abode\" - \"Poem 1843\""
+    Text = "Unlocked in: Special Ops \"Rose's Abode\" - \"Psalm 1843\""
   },
   CollectionHall_51442_Title = {
-    Text = "Muzus Blessing"
+    Text = "The Muse's Favor"
   },
   CollectionHall_51443_LockTip = {
-    Text = "Unlocked in: Special Ops \"Rose's Abode\" - \"Poem 1843\""
+    Text = "Unlocked in: Special Ops \"Rose's Abode\" - \"Psalm 1843\""
   },
   CollectionHall_51443_Title = {
-    Text = "Spring's Gift"
+    Text = "Gift of Spring"
   },
   CollectionHall_51444_LockTip = {
     Text = "Unlocked in: Astral Reign Chapter 1-2"
@@ -5471,7 +5864,7 @@ Her calm rationality and measured kindness make her strikingly normal amidst Myt
     Text = "Unlocked in: Chapter 1-2"
   },
   CollectionHall_51450_Title = {
-    Text = "A Gift of Kindness"
+    Text = "Gift of Kindness"
   },
   CollectionHall_51451_LockTip = {
     Text = "Unlocked in: Chapter 3-13"
@@ -5590,7 +5983,7 @@ Even though it has separated from the body, its footprints have spread across th
     Text = "<OrangeQuality:Stellar Brew>"
   },
   CollectionHall_51466_Desc = {
-    Text = "\"How foolish humans are, to trust things blindly simply because they're antiquated.\""
+    Text = "\"How foolish humans are, blindly believing simply because it's antiquated.\""
   },
   CollectionHall_51466_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -5646,7 +6039,7 @@ It is now empty, containing nothing.]]
     Text = "<WhiteQuality:Lucky Rabbit's Paw>"
   },
   CollectionHall_51472_Desc = {
-    Text = "Grant your wish."
+    Text = "It grants your wish."
   },
   CollectionHall_51472_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -5893,7 +6286,7 @@ It has been incorporated into the university's collection since the Flood.]]
     Text = "<WhiteQuality:Time Scarab>"
   },
   CollectionHall_51500_Desc = {
-    Text = "It entwines the neck."
+    Text = "Entwined around the neck."
   },
   CollectionHall_51500_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -6124,7 +6517,7 @@ Now, it can no longer be played.]]
   CollectionHall_51525_Desc = {
     Text = [[
 A thick and sturdy lock, difficult to open without a key.
-Of course, this is nothing for some master thief.]]
+Of course, this is nothing difficult to a certain master thief.]]
   },
   CollectionHall_51525_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -6276,7 +6669,7 @@ Stay still; They prefer quiet exhibits.]]
     Text = "<RedQuality:Inverted View>"
   },
   CollectionHall_51541_Desc = {
-    Text = "A kind mother mending the wounds of the heart."
+    Text = "A kind mother mends the wounds of the heart."
   },
   CollectionHall_51541_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -6285,7 +6678,7 @@ Stay still; They prefer quiet exhibits.]]
     Text = "<OrangeQuality:Forgotten Loom>"
   },
   CollectionHall_51542_Desc = {
-    Text = "\"Wear it, and you're a member of the Londinium Guild of Commerce.\""
+    Text = "\"Wear it, and you're a member of the Londinium Chamber of Commerce.\""
   },
   CollectionHall_51542_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -6330,7 +6723,7 @@ Stay still; They prefer quiet exhibits.]]
     Text = "<WhiteQuality:Rusted Saw>"
   },
   CollectionHall_51547_Desc = {
-    Text = "Plague—an unconscious, restless manifestation of nature."
+    Text = "Plague— an unconscious, restless manifestation of nature."
   },
   CollectionHall_51547_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -6429,7 +6822,7 @@ Stay still; They prefer quiet exhibits.]]
     Text = "<WhiteQuality:Ritual Dagger>"
   },
   CollectionHall_51558_Desc = {
-    Text = "Entwine, symbiosis, swarm; fear, unknown, control."
+    Text = "Entwine, Symbiosis, Swarm; Fear, Unknown, Control."
   },
   CollectionHall_51558_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -6485,7 +6878,7 @@ In the desolate outskirts, a phone rings in the lonely booth.
     Text = "<OrangeQuality:Abyss Link>"
   },
   CollectionHall_51564_Desc = {
-    Text = "A portable hope."
+    Text = "Portable hope."
   },
   CollectionHall_51564_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -6536,7 +6929,7 @@ In the desolate outskirts, a phone rings in the lonely booth.
     Text = "Unlocked in: Investigation"
   },
   CollectionHall_51569_Title = {
-    Text = "<OrangeQuality:Solar Disc+>"
+    Text = "<OrangeQuality:Solar Disc>"
   },
   CollectionHall_51570_Desc = {
     Text = "They were together in the past, and they will always be together in the future. They are a close-knit and loving family."
@@ -6568,7 +6961,7 @@ Since then, it has been able to summon flames.]]
     Text = "<WhiteQuality:Barbed Trident>"
   },
   CollectionHall_51573_Desc = {
-    Text = "Bloom in the lightless land."
+    Text = "It blossomed in the lightless land."
   },
   CollectionHall_51573_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -6658,7 +7051,7 @@ Since then, it has been able to summon flames.]]
     Text = "<OrangeQuality:Spatial Deflector>"
   },
   CollectionHall_51583_Desc = {
-    Text = "Reflect a twisted shadow."
+    Text = "It reflects a twisted shadow."
   },
   CollectionHall_51583_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -6712,7 +7105,7 @@ Since then, it has been able to summon flames.]]
     Text = "<OrangeQuality:Other Tongue>"
   },
   CollectionHall_51590_Desc = {
-    Text = "Let's take a photo together and experience the feeling of real pain."
+    Text = "Let's take a photo together! Experience the feeling of real pain."
   },
   CollectionHall_51590_LockTip = {
     Text = "Unlocked in: Investigation"
@@ -6879,19 +7272,19 @@ Finely crafted and gleaming, they once embodied the friendship of two children.]
     Text = "Blood and Sand"
   },
   CollectionHall_56259_Title = {
-    Text = "The Fall of Giant"
+    Text = "The Fall of A Giant"
   },
   CollectionHall_56260_Title = {
     Text = "Pale Descendant"
   },
   CollectionHall_56267_Title = {
-    Text = "The Knight's Wish"
+    Text = "A Knight's Wish"
   },
   CollectionHall_56269_Title = {
     Text = "The Color of Blood"
   },
   CollectionHall_56270_Title = {
-    Text = "Sculpted Like a Song"
+    Text = "Melodic Sculpting"
   },
   CollectionHall_56276_Title = {
     Text = "Twisted Core"
@@ -6903,13 +7296,13 @@ Finely crafted and gleaming, they once embodied the friendship of two children.]
     Text = "Serene Fission"
   },
   CollectionHall_56289_Title = {
-    Text = "Phantom of the Rain"
+    Text = "Phantom of the Rainy Town"
   },
   CollectionHall_56290_Title = {
     Text = "One Step Away"
   },
   CollectionHall_56294_Title = {
-    Text = "The Magic of Storytelling"
+    Text = "The Magic of Stories"
   },
   CollectionHall_56295_Title = {Text = "Desecrate"},
   CollectionHall_56296_Title = {
@@ -6928,7 +7321,7 @@ Finely crafted and gleaming, they once embodied the friendship of two children.]
     Text = "World of Poetry"
   },
   CollectionHall_57597_Desc = {
-    Text = "The current Bishop of the Londinium District and an Awakener accidentally Awakened by the previous bishop.\nA devout believer in the All-Father, he lived by the All-Father's teachings through his life, treating all living beings with compassion and tolerance, earning great respect among the crowd—some believers even called him \"the Saint of Londinium.\"\nIronically, it was precisely this compassion and mercy toward all living beings that cost him his life as a human.\nBefore his death, he attempted to cure Dissolution, sacrificing his own flesh to the Tablets of Life in an effort to alleviate suffering and prolong the lives of the \"patients\" in his diocese. After his death, the Tablet vanished—until he arose once more as an Awakener.\nHis eyes, hidden beneath cloth and bandages, can perceive the radiance of souls; thus, upon seeing the Keeper, he became certain: the Keeper is the Pale Messenger foretold by the All-Father, destined to save this world on the brink of darkness."
+    Text = "<Title:Introduction>\nThe current Bishop of the Londinium District and an Awakener accidentally Awakened by the previous bishop.\nA devout believer in the All-Father, he lived by the All-Father's teachings through his life, treating all living beings with compassion and tolerance, earning great respect among the crowd—some believers even called him \"the Saint of Londinium.\"\nIronically, it was precisely this compassion and mercy toward all living beings that cost him his life as a human.\nBefore his death, he attempted to cure Dissolution, sacrificing his own flesh to the Tablets of Life in an effort to alleviate suffering and prolong the lives of the \"patients\" in his diocese. After his death, the Tablet vanished—until he arose once more as an Awakener.\nHis eyes, hidden beneath cloth and bandages, can perceive the radiance of souls; thus, upon seeing the Keeper, he became certain: the Keeper is the Pale Messenger foretold by the All-Father, destined to save this world on the brink of darkness."
   },
   CollectionHall_57597_LockTip = {
     Text = "Clear Special Ops: \"The Color of Blood\""
@@ -6936,6 +7329,7 @@ Finely crafted and gleaming, they once embodied the friendship of two children.]
   CollectionHall_57597_Title = {Text = "Salvador"},
   CollectionHall_57598_Desc = {
     Text = [[
+<Title:Introduction>
 The youngest king of the prehistoric civilization of Lemuria.
 Gifted since birth, he slept over twenty hours a day and always appeared weary when awake.
 Occasionally sensing the gods' emotions and dreaming fragments of various times and spaces, he was worshipped, revered, and honored as king.
@@ -6953,6 +7347,7 @@ He ultimately underestimated the power of faith.]]
   CollectionHall_57598_Title = {Text = "Tulu"},
   CollectionHall_57599_Desc = {
     Text = [[
+<Title:Introduction>
 An outsider envoy of the Aramites, claiming to have come to Remouahe following the Dream Revelation.
 Leading a group of Aramites who have long lingered outside the Storm Wall, she seeks the possibility of reviving the Aramites' sacred Mother Tree.
 She is actually affiliated with the Church of the Lightbearers. No one yet knows the hidden truth behind her eternal compassionate smile; perhaps, as the journey continues, a glimpse may be caught.]]
@@ -6962,28 +7357,28 @@ She is actually affiliated with the Church of the Lightbearers. No one yet knows
   },
   CollectionHall_57599_Title = {Text = "Juliette"},
   CollectionHall_57600_Desc = {
-    Text = "Living in the prehistoric civilization of Lemuria, her entire family were devout spiritual practitioners.\nShe diligently cultivated her spirit from childhood, and upon growing up, she fulfilled her dream by entering the capital's Temple as a priest.\nShe yearned for a miracle, for ethereal experiences, yet they never came.\nWhen Tulu ascended the throne, she became the High Priestess serving beside him.\nThe first time she saw the new king, she felt overwhelming dizziness and joy; she instantly understood—he was the embodiment of the divine she had longed for.\nYes. The meaning of her existence was to serve this young king.\nEven when the flood submerged the continent and Lemuria's civilization beneath the sea, she never wavered in this belief."
+    Text = "<Title:Introduction>\nLiving in the prehistoric civilization of Lemuria, her entire family were devout spiritual practitioners.\nShe diligently cultivated her spirit from childhood, and upon growing up, she fulfilled her dream by entering the capital's Temple as a priest.\nShe yearned for a miracle, for ethereal experiences, yet they never came.\nWhen Tulu ascended the throne, she became the High Priestess serving beside him.\nThe first time she saw the new king, she felt overwhelming dizziness and joy; she instantly understood—he was the embodiment of the divine she had longed for.\nYes. The meaning of her existence was to serve this young king.\nEven when the flood submerged the continent and Lemuria's civilization beneath the sea, she never wavered in this belief."
   },
   CollectionHall_57600_LockTip = {
     Text = "Clear Dreamscape: \"Desecrate\""
   },
   CollectionHall_57600_Title = {Text = "Miryam"},
   CollectionHall_57601_Desc = {
-    Text = "To scatter seeds across the boundaries between dimensions—and then, for the sake of love, to forsake the very reproductive imperative her kind was born to fulfill.\nSaya drifted into this universe by accident, awakened from a Silver Core discovered by Tinct, a traveler between the stars. Lost and searching, she lingered on a desolate planet—until she encountered the Keeper of Mythag. Through exploration and deep conversation, two utterly unlike beings arrived at the same answer to the question of what love means.\nMemory may blur. Memory may fade. But the bond once formed with those who matter will find her again. In a world saturated with forgetting, she holds fast to her affliction—the one she calls love."
+    Text = "<Title:Introduction>\nTo scatter seeds across the boundaries between dimensions—and then, for the sake of love, to forsake the very reproductive imperative her kind was born to fulfill.\nSaya drifted into this universe by accident, awakened from a Silver Core discovered by Tinct, a traveler between the stars. Lost and searching, she lingered on a desolate planet—until she encountered the Keeper of Mythag. Through exploration and deep conversation, two utterly unlike beings arrived at the same answer to the question of what love means.\nMemory may blur. Memory may fade. But the bond once formed with those who matter will find her again. In a world saturated with forgetting, she holds fast to her affliction—the one she calls love."
   },
   CollectionHall_57601_LockTip = {
     Text = "Unlocks after Awakening \"Saya\""
   },
   CollectionHall_57601_Title = {Text = "Saya"},
   CollectionHall_57602_Desc = {
-    Text = "In ancient legends, two great beasts exist in the world, dwelling respectively in the abyssal depths and east of Eden.\nThese two beasts can only meet when time reaches its end, and they will be offered as sacrifice to the Mother of Life, Tiamat, in exchange for the cycle of life.\nLotan is the \"Beast\" hidden behind the legend.\nShe is a natural product of the planet, and unlike the legend, she is both the Abyssal Waters and the Soul of Eden.\nShe is pure Chaos power, a wild free soul, and undefined order.\nDestruction and Rule are the powers bestowed upon her by the world; these two opposing instincts collide within Lotan. To balance the forces powerful enough to tear her apart, she must release her desire for destruction through battle.\nLotan has been entrusted by the Planet with the duty to guard history. Her \"work\" is to follow the Planet's will, eliminating and defeating those who influence the Planet's fate—though such individuals rarely emerge across millennia.\nIn the endless, boring wait for her mission to descend, Lotan yearns for the appearance of a rival.\nFor this reason, she once turned toward Lemuria's young king, even summoning the calamity of falling stars.\nYet none of this has diminished her surging battle will; they have only intensified with her revive."
+    Text = "<Title:Introduction>\nIn ancient legends, two great beasts exist in the world, dwelling respectively in the abyssal depths and east of Eden.\nThese two beasts can only meet when time reaches its end, and they will be offered as sacrifice to the Mother of Life, Tiamat, in exchange for the cycle of life.\nLotan is the \"Beast\" hidden behind the legend.\nShe is a natural product of the planet, and unlike the legend, she is both the Abyssal Waters and the Soul of Eden.\nShe is pure Chaos power, a wild free soul, and undefined order.\nDestruction and Rule are the powers bestowed upon her by the world; these two opposing instincts collide within Lotan. To balance the forces powerful enough to tear her apart, she must release her desire for destruction through battle.\nLotan has been entrusted by the Planet with the duty to guard history. Her \"work\" is to follow the Planet's will, eliminating and defeating those who influence the Planet's fate—though such individuals rarely emerge across millennia.\nIn the endless, boring wait for her mission to descend, Lotan yearns for the appearance of a rival.\nFor this reason, she once turned toward Lemuria's young king, even summoning the calamity of falling stars.\nYet none of this has diminished her surging battle will; they have only intensified with her revive."
   },
   CollectionHall_57602_LockTip = {
     Text = "Awaken \"Lotan\""
   },
   CollectionHall_57602_Title = {Text = "Lotan"},
   CollectionHall_57603_Desc = {
-    Text = "Once the crown prince of Necrovia, he is now revered as the god of deaths, the King of the Ghouls.\nA wise and fair young man, he was nonetheless regarded with suspicion by the royal family due to his unique \"taste\"—necrophagy.\nThe night before his abdication, the king poisoned Doresain. As his body was disassembled and devoured, his consciousness merged with the entity enshrined in the temple, allowing him to taste his own flesh.\nThe astonishing sweetness has haunted his dreams ever since.\nHe regards eating as a romantic art, not merely satisfying a primal hunger, but acting as a commemoration for what has been forgotten.\nDissolution destroys everything, letting the past fade with the wind.\nBut Doresain will bear witness to the legends and ordinariness of all living beings, preserving their blood and flesh within his memories—forever."
+    Text = "<Title:Introduction>\nOnce the crown prince of Necrovia, he is now revered as the god of deaths, the King of the Ghouls.\nA wise and fair young man, he was nonetheless regarded with suspicion by the royal family due to his unique \"taste\"—necrophagy.\nThe night before his abdication, the king poisoned Doresain. As his body was disassembled and devoured, his consciousness merged with the entity enshrined in the temple, allowing him to taste his own flesh.\nThe astonishing sweetness has haunted his dreams ever since.\nHe regards eating as a romantic art, not merely satisfying a primal hunger, but acting as a commemoration for what has been forgotten.\nDissolution destroys everything, letting the past fade with the wind.\nBut Doresain will bear witness to the legends and ordinariness of all living beings, preserving their blood and flesh within his memories—forever."
   },
   CollectionHall_57603_LockTip = {
     Text = "Awaken \"Doresain\""
@@ -6991,6 +7386,7 @@ She is actually affiliated with the Church of the Lightbearers. No one yet knows
   CollectionHall_57603_Title = {Text = "Doresain"},
   CollectionHall_57604_Desc = {
     Text = [[
+<Title:Introduction>
 Formerly a queen who ruled over a territory.
 It is said that after her homeworld was destroyed by Dissolution, she crashed into the Cambrian Valley aboard a massive meteorite.
 Skilled in livestock management, land consolidation, and risk investment management.
@@ -7003,7 +7399,7 @@ Even the Pope would feel ashamed of his modest entourage upon seeing this.]]
   },
   CollectionHall_57604_Title = {Text = "Wanda"},
   CollectionHall_57605_Desc = {
-    Text = "Tinct's sister, born with a dangerous \"Talent\" that stunted her growth within their shared womb.\nExiled as an infant for bringing misfortune, she survived only through Tinct's sacrifices—scavenging resources from the upper class while giving most to Faint's care.\nWhen disaster struck, Tinct secured their escape \"ticket\"—but at departure, Faint staged her first rebellion:\nShe emerged from the womb, threatening to drain the life energy of Everyone unless Tinct took the salvation meant for her.\nPlagued by self-loathing over her \"defective\" nature, she hides in basements and dark corners.\nEven her picky eating stems from childhood attempts to starve herself—one less burden for Tinct to bear."
+    Text = "<Title:Introduction>\nTinct's sister, born with a dangerous \"Talent\" that stunted her growth within their shared womb.\nExiled as an infant for bringing misfortune, she survived only through Tinct's sacrifices—scavenging resources from the upper class while giving most to Faint's care.\nWhen disaster struck, Tinct secured their escape \"ticket\"—but at departure, Faint staged her first rebellion:\nShe emerged from the womb, threatening to drain the life energy of Everyone unless Tinct took the salvation meant for her.\nPlagued by self-loathing over her \"defective\" nature, she hides in basements and dark corners.\nEven her picky eating stems from childhood attempts to starve herself—one less burden for Tinct to bear."
   },
   CollectionHall_57605_LockTip = {
     Text = "Awaken \"Faint\""
@@ -7011,6 +7407,7 @@ Even the Pope would feel ashamed of his modest entourage upon seeing this.]]
   CollectionHall_57605_Title = {Text = "Faint"},
   CollectionHall_57606_Desc = {
     Text = [[
+<Title:Introduction>
 Kathigu-Ra is an orphan born in a desert region. When she was still a maiden, she had already taken in many local children who shared similarly tragic fates.
 To lead these children in their struggle for survival, she meticulously crafted a false exterior to shield them from malicious harm.
 To many, she is the embodiment of cruelty and madness.
@@ -7028,6 +7425,7 @@ When that final moment inevitably arrives, she will cast aside everything and re
   CollectionHall_57606_Title = {Text = "Kathigu-Ra"},
   CollectionHall_57607_Desc = {
     Text = [[
+<Title:Introduction>
 Doll: Inferno was once the pride of Mythag. In the prolonged battle against Dissolution, she realized that while Dissolution was eroding the body, it also paved a path toward truth.
 After accidentally coming into contact with an ancient tablet inscribed with cryptic words, she resolved to walk this dark and boundless path, forsaking the chance to prolong her life by replacing her doll body, and allowing Dissolution to corrode her brain case.
 In the end, she got what she desired, gaining insight into the nature of Dissolution, but at the cost of complete destruction and oblivion.
@@ -7041,7 +7439,7 @@ Yet behind the collapsing mannequin, the immortal soul of a genius seemed to sti
     Text = "Doll: Inferno"
   },
   CollectionHall_57608_Desc = {
-    Text = "A singer who rose from poverty to high society through beauty alone.\nWhen the disaster struck, mercy and favors earned her the last escape \"ticket\"—though everyone assumed she'd keep it for herself, she secretly intended it for her sister Faint.\nAt the final moment, Faint rebelled. With her supernatural power, she threatened to leave their protective cradle unless Tinct took the seat instead—forcing her sister's survival as the planet died.\n\nAwakening brought crushing guilt. Tinct now believes Faint survived... or perhaps revived in some form.\nShe searches obsessively, sparing no expense or danger in her quest."
+    Text = "<Title:Introduction>\nA singer who rose from poverty to high society through beauty alone.\nWhen the disaster struck, mercy and favors earned her the last escape \"ticket\"—though everyone assumed she'd keep it for herself, she secretly intended it for her sister Faint.\nAt the final moment, Faint rebelled. With her supernatural power, she threatened to leave their protective cradle unless Tinct took the seat instead—forcing her sister's survival as the planet died.\n\nAwakening brought crushing guilt. Tinct now believes Faint survived... or perhaps revived in some form.\nShe searches obsessively, sparing no expense or danger in her quest."
   },
   CollectionHall_57608_LockTip = {
     Text = "Awaken \"Tinct\""
@@ -7049,6 +7447,7 @@ Yet behind the collapsing mannequin, the immortal soul of a genius seemed to sti
   CollectionHall_57608_Title = {Text = "Tinct"},
   CollectionHall_57609_Desc = {
     Text = [[
+<Title:Introduction>
 A genius scholar known as the "Brain of Mythag"and one of Mythag's external advisors. She was admitted at the age of 14 and revolutionized Alistair's life-support systems.
 After contracting Dissolution during fieldwork, she spent her final days composing an 80-page Awakening manual.
 Her followers obeyed its instructions, placing her Silver into the Awakening Device to create the "Awakener version of Doll".
@@ -7061,28 +7460,28 @@ Genius, it seems, cannot be interrupted even by death.]]
   },
   CollectionHall_57609_Title = {Text = "Doll"},
   CollectionHall_57610_Desc = {
-    Text = "A spirit being who fled her Dissolution-devoured world by possessing a dead human.\nWhen Dissolution infected this new body, she became trapped—her essence bound to decaying flesh.\nPanic drove her to Mythag, where she traded her race's knowledge for Awakener conversion.\nNow she researches mechanics and spiritual energy, avoiding darkness and sleep—too terrified of Dissolution to study it directly."
+    Text = "<Title:Introduction>\nA spirit being who fled her Dissolution-devoured world by possessing a dead human.\nWhen Dissolution infected this new body, she became trapped—her essence bound to decaying flesh.\nPanic drove her to Mythag, where she traded her race's knowledge for Awakener conversion.\nNow she researches mechanics and spiritual energy, avoiding darkness and sleep—too terrified of Dissolution to study it directly."
   },
   CollectionHall_57610_LockTip = {
     Text = "Awaken \"Winkle\""
   },
   CollectionHall_57610_Title = {Text = "Winkle"},
   CollectionHall_57611_Desc = {
-    Text = "A spiritual entity formed in the gray seas of the astral plane.\nAfter millennia adrift, it followed psychic travelers to Earth, sampling desires and amassing heads in its Deep Sea to absorb their wisdom.\nSixteen centuries ago, when it possessed an Awakener who she subsequently beheaded, its true nature emerged—a spirit parasite that hunts more for sport than need.The original Shopkeeper of Daffodil's Shop tamed it, forging a bond so genuine the monster came to crave her death—to inherit her face, her shop, her legacy.\nNow it runs Daffodil's Shop properly, taking heads only through occult contracts, soothing its loneliness with customer chatter while guarding its beloved's city."
+    Text = "<Title:Introduction>\nA spiritual entity formed in the gray seas of the astral plane.\nAfter millennia adrift, it followed psychic travelers to Earth, sampling desires and amassing heads in its Deep Sea to absorb their wisdom.\nSixteen centuries ago, when it possessed an Awakener who she subsequently beheaded, its true nature emerged—a spirit parasite that hunts more for sport than need.The original Shopkeeper of Daffodil's Shop tamed it, forging a bond so genuine the monster came to crave her death—to inherit her face, her shop, her legacy.\nNow it runs Daffodil's Shop properly, taking heads only through occult contracts, soothing its loneliness with customer chatter while guarding its beloved's city."
   },
   CollectionHall_57611_LockTip = {
     Text = "Clear Special Ops: \"Phantom of the Rainy Town\""
   },
   CollectionHall_57611_Title = {Text = "Daffodil"},
   CollectionHall_57612_Desc = {
-    Text = "She was once a traveling magician in life.\nGrowing up in a circus, her life was filled with many \"outcasts\"—thieves, fugitives, orphans, the disabled, and the deformed...\nCasiah belonged among them—born without capacity for emotion or empathy.\nA prodigious performer who kept enchanting audiences even after becoming a departed heretic. Her \"wonderland\" shows left spectators feeling hollow, their lives grayer until many chose suicide.\nBehind the curtain, she sips the sweet emotional essence harvested from their despair.\nThe price of spectacle? Merely sustainable nutrition."
+    Text = "<Title:Introduction>\nShe was once a traveling magician in life.\nGrowing up in a circus, her life was filled with many \"outcasts\"—thieves, fugitives, orphans, the disabled, and the deformed...\nCasiah belonged among them—born without capacity for emotion or empathy.\nA prodigious performer who kept enchanting audiences even after becoming a departed heretic. Her \"wonderland\" shows left spectators feeling hollow, their lives grayer until many chose suicide.\nBehind the curtain, she sips the sweet emotional essence harvested from their despair.\nThe price of spectacle? Merely sustainable nutrition."
   },
   CollectionHall_57612_LockTip = {
     Text = "Awaken \"Casiah\""
   },
   CollectionHall_57612_Title = {Text = "Casiah"},
   CollectionHall_57613_Desc = {
-    Text = "A timeline anomaly. Another possibility of Ramona, from an alternate dimension.\nDuring the crisis, she surrendered to her Awakener powers to preserve the Keeper's safety.\n@2's consciousness persists within her, warring for dominance and subjecting her to unending torment.\nShe maintains perfect appearances—impeccable hair, orderly routines—while secretly battling lapses into dazed states or sudden vocal shifts.\nWorry not: though born of different paths, her every action serves the Keeper and world's peace."
+    Text = "<Title:Introduction>\nA timeline anomaly. Another possibility of Ramona, from an alternate dimension.\nDuring the crisis, she surrendered to her Awakener powers to preserve the Keeper's safety.\n@2's consciousness persists within her, warring for dominance and subjecting her to unending torment.\nShe maintains perfect appearances—impeccable hair, orderly routines—while secretly battling lapses into dazed states or sudden vocal shifts.\nWorry not: though born of different paths, her every action serves the Keeper and world's peace."
   },
   CollectionHall_57613_LockTip = {
     Text = "Clear Psyche Deepdive: \"One Step Away\""
@@ -7092,6 +7491,7 @@ Genius, it seems, cannot be interrupted even by death.]]
   },
   CollectionHall_57614_Desc = {
     Text = [[
+<Title:Introduction>
 She was born in a land of poetry and roses; she is the spirit of poetry.
 The spirit wanders in dreams woven by words, rejoicing at the bloom of every ray of sunlight, weeping at the withering of every flower.
 She muses, she grieves, she yearns for the companionship of another soul.
@@ -7106,6 +7506,7 @@ At that moment, she believed it wholeheartedly.]]
   CollectionHall_57614_Title = {Text = "Horla"},
   CollectionHall_57615_Desc = {
     Text = [[
+<Title:Introduction>
 The sole queen of the Aramites since ancient times.
 As a child, she was revered as the messenger of the Holy Tree, delivering the Aramite king's decrees. After her first act of defiance, she was cast into the Aramites' Holy River as a sacrifice, yet Awakened the will of the tree.
 Her flesh merged with the sap of the tree, and her blood flowed through the tree's roots. She is the Mother Tree, and the Mother Tree is her.
@@ -7120,7 +7521,7 @@ Now that the Aramites have been lost to the tides of history, only the rise and 
     Text = "Among the Stars"
   },
   CollectionHall_57617_Desc = {
-    Text = "Mythag University's mental health specialist, tending to Investigators' psychological needs.\nWhile beloved for her gentle demeanor and kindness, certain members regard her with visceral terror.\nPerhaps it's the unidentifiable herbs in her tea, or perhaps it's that no one has ever seen her without a smile—either way, the effect chills to the bone."
+    Text = "<Title:Introduction>\nMythag University's mental health specialist, tending to Investigators' psychological needs.\nWhile beloved for her gentle demeanor and kindness, certain members regard her with visceral terror.\nPerhaps it's the unidentifiable herbs in her tea, or perhaps it's that no one has ever seen her without a smile—either way, the effect chills to the bone."
   },
   CollectionHall_57617_LockTip = {
     Text = "Clear Prologue"
@@ -7133,14 +7534,14 @@ Now that the Aramites have been lost to the tides of history, only the rise and 
   },
   CollectionHall_57620_Title = {Text = "Outlanders"},
   CollectionHall_57621_Desc = {
-    Text = "William is a senior investigator at Mythag, deeply respected by the junior Keepers. Once, for reasons he could scarcely bring himself to name, he had been too afraid to step beyond the campus walls, burying himself in research while quietly serving in the intelligence group. But after his friend's death, everything changed. He abandoned his old ways, throwing himself onto the front lines—doing what his friend once did, as if carrying out his unfinished work in his stead.\nNow, William keeps a broken Silver Key with him at all times, a fragile talisman against the slow erosion of memory."
+    Text = "<Title:Introduction>\nWilliam is a senior investigator at Mythag, deeply respected by the junior Keepers. Once, for reasons he could scarcely bring himself to name, he had been too afraid to step beyond the campus walls, burying himself in research while quietly serving in the intelligence group. But after his friend's death, everything changed. He abandoned his old ways, throwing himself onto the front lines—doing what his friend once did, as if carrying out his unfinished work in his stead.\nNow, William keeps a broken Silver Key with him at all times, a fragile talisman against the slow erosion of memory."
   },
   CollectionHall_57621_LockTip = {
     Text = "Clear Prologue"
   },
   CollectionHall_57621_Title = {Text = "William"},
   CollectionHall_57622_Desc = {
-    Text = "A gardener from Cité, Horla's childhood bosom friend.\nWhen Horla was most helpless, Colette brought her the most unforgettable joyful moments with a garden.\nWhen Horla's talent began to take root, Colette took away her wealth, fame, and life with a raging fire.\nShe collaborated with Herbert, using Horla's Poem to create the World of Poetry. Perhaps to memorialize her friend, perhaps to seize control. No one knows.\nColette has always claimed that among those beautiful verses, the only thing she ever understood was desire.\nShe suffers from it. She takes pride in it."
+    Text = "<Title:Introduction>\nA gardener from Cité, Horla's childhood bosom friend.\nWhen Horla was most helpless, Colette brought her the most unforgettable joyful moments with a garden.\nWhen Horla's talent began to take root, Colette took away her wealth, fame, and life with a raging fire.\nShe collaborated with Herbert, using Horla's Poem to create the World of Poetry. Perhaps to memorialize her friend, perhaps to seize control. No one knows.\nColette has always claimed that among those beautiful verses, the only thing she ever understood was desire.\nShe suffers from it. She takes pride in it."
   },
   CollectionHall_57622_LockTip = {
     Text = "Clear Special Ops: \"Rose's Abode\""
@@ -7148,6 +7549,7 @@ Now that the Aramites have been lost to the tides of history, only the rise and 
   CollectionHall_57622_Title = {Text = "Colette"},
   CollectionHall_57623_Desc = {
     Text = [[
+<Title:Introduction>
 Miryam once encountered two Deborahs: one was a priestess of Lemuria, the other a maid of the Ornn family. One was her bosom friend, and the other was also her bosom friend.
 Two eras separated by tens of thousands of years, two different individuals, yet the same name, the same face, the same kindness. It was a rare coincidence, and to Miryam, it was also a sacred omen.
 Miryam witnessed the fates of both Deborahs: one sank beneath the sea with Lemuria, the other was sent by her own hand to the altar, disemboweled and slain.
@@ -7158,7 +7560,7 @@ Within this grand narrative about the Divine Realm, Deborah's story is merely tw
   },
   CollectionHall_57623_Title = {Text = "Deborah"},
   CollectionHall_57624_Desc = {
-    Text = "Mythag University's top information broker and a member of the school's Detective Association.\nPossesses unparalleled information gathering and excavation abilities, earning a modest reputation throughout Londinium.\nOriginally from the Aglo Republic, she came to Londinium due to family circumstances and successfully enrolled by leveraging the Mythag secrets she holds.\nDon't be deceived by her cheerful smile—her understanding of Mythag runs far deeper than most people realize."
+    Text = "<Title:Introduction>\nMythag University's top information broker and a member of the school's Detective Association.\nPossesses unparalleled information gathering and excavation abilities, earning a modest reputation throughout Londinium.\nOriginally from the Aglo Republic, she came to Londinium due to family circumstances and successfully enrolled by leveraging the Mythag secrets she holds.\nDon't be deceived by her cheerful smile—her understanding of Mythag runs far deeper than most people realize."
   },
   CollectionHall_57624_LockTip = {
     Text = "Clear Chapter 1: \"East District's Enigma\""
@@ -7166,6 +7568,7 @@ Within this grand narrative about the Divine Realm, Deborah's story is merely tw
   CollectionHall_57624_Title = {Text = "Hannah"},
   CollectionHall_57625_Desc = {
     Text = [[
+<Title:Introduction>
 Former researcher of the Green Foundation, director of Rye Sanatorium.
 After her husband and daughter died, she has been searching everywhere for a way to revive her daughter.
 In the long quest, she forgot her daughter's face, and also forgot the love and warmth that once sustained her.
@@ -7177,6 +7580,7 @@ She only remembered the pain itself.]]
   CollectionHall_57625_Title = {Text = "Francis"},
   CollectionHall_57626_Desc = {
     Text = [[
+<Title:Introduction>
 Captain of the ship named Sona-Nyl.
 His hometown was Dissoluted and wiped from people's memories, yet he alone remembers everything. Thus, people call him the madman.
 The seaside town, family, siblings... these are all fragments of the past the madman desperately seeks to reclaim.
@@ -7191,21 +7595,21 @@ So it was true, he thought. Those longed-for memories of the past were indeed re
   },
   CollectionHall_57626_Title = {Text = "Elton"},
   CollectionHall_57627_Desc = {
-    Text = "An administrator of the Church of All-Father's Redemption in Londinium, responsible for assisting the Bishop and other clergy in maintaining the Church's daily operations.\nAfter her father's death, her capable older sister took over the family business and became a moderately successful merchant—everything seemed to be going so smoothly—until that meticulously orchestrated fraud.\nIn a single night, the mother and her three daughters were left with nothing. But that was alright; the Bishop of Londinium had extended his help, and as long as she had her family by her side, she feared no hardship.\nThen her sister died.\nHer mother, overcome with grief, fell into despair and passed away.\nMeanwhile, that shameless man who had seized her ancestral home was hosting art salons and indulging in pleasure.\nConfusion, anger, disbelief... countless emotions crowded in her chest, coalescing into hatred that threatened to crush her into Ashen Remains. But she shouldn't feel this way—the Bishop had said that those bound by the past could never move forward, and only forgiveness could bring liberation.\nShe couldn't do it.\n\n\"Don't force yourself to endure,\" the woman who called herself Lady Lantern whispered to her, gently persuading, \"To forgive is to condone. The righteous should be vindicated, and the wicked—the wicked deserve to be punished accordingly.\"\nAnd so she took the mirror from that lady's hand and began the ritual of Judgment."
+    Text = "<Title:Introduction>\nAn administrator of the Church of All-Father's Redemption in Londinium, responsible for assisting the Bishop and other clergy in maintaining the Church's daily operations.\nAfter her father's death, her capable older sister took over the family business and became a moderately successful merchant—everything seemed to be going so smoothly—until that meticulously orchestrated fraud.\nIn a single night, the mother and her three daughters were left with nothing. But that was alright; the Bishop of Londinium had extended his help, and as long as she had her family by her side, she feared no hardship.\nThen her sister died.\nHer mother, overcome with grief, fell into despair and passed away.\nMeanwhile, that shameless man who had seized her ancestral home was hosting art salons and indulging in pleasure.\nConfusion, anger, disbelief... countless emotions crowded in her chest, coalescing into hatred that threatened to crush her into Ashen Remains. But she shouldn't feel this way—the Bishop had said that those bound by the past could never move forward, and only forgiveness could bring liberation.\nShe couldn't do it.\n\n\"Don't force yourself to endure,\" the woman who called herself Lady Lantern whispered to her, gently persuading, \"To forgive is to condone. The righteous should be vindicated, and the wicked—the wicked deserve to be punished accordingly.\"\nAnd so she took the mirror from that lady's hand and began the ritual of Judgment."
   },
   CollectionHall_57627_LockTip = {
     Text = "Clear Special Ops: \"The Color of Blood\""
   },
   CollectionHall_57627_Title = {Text = "Sophia"},
   CollectionHall_57628_Desc = {
-    Text = "A slave of unknown origin, who once succeeded Goliath as the tribe's leader.\nAt the age of 8, he killed his master and hid inside a wooden barrel, drifting all the way to the Philistines' island.\nHe carries a base bloodline—weak, vulgar, and ambitious.\nHe was beheaded within a month of taking power, with his reign ranking 13th in terms of length compared to other leaders.\nBeing a Philistine leader isn't a position anyone can hold until retirement."
+    Text = "<Title:Introduction>\nA slave of unknown origin, who once succeeded Goliath as the tribe's leader.\nAt the age of 8, he killed his master and hid inside a wooden barrel, drifting all the way to the Philistines' island.\nHe carries a base bloodline—weak, vulgar, and ambitious.\nHe was beheaded within a month of taking power, with his reign ranking 13th in terms of length compared to other leaders.\nBeing a Philistine leader isn't a position anyone can hold until retirement."
   },
   CollectionHall_57628_LockTip = {
     Text = "Clear Psyche Deepdive: \"The Fall of A Giant\""
   },
   CollectionHall_57628_Title = {Text = "Iglenn"},
   CollectionHall_57629_Desc = {
-    Text = "She was once the relay station of the eternal kingdom, controlling the gateway between the realm and the outside world, responsible for guiding lost subjects back home.\nWhen the kingdom fell into slumber and continuously plunged deeper into the sea vortex, Faros lost her link to her homeland.\nShe could no longer contact the capital, nor find any trace within the vast ocean.\nAs a lighthouse at sea, yet unable to illuminate the path home—how ironic.\nOver long and lonely ages, she gradually went mad and became dysfunctional, causing multiple marine disasters throughout history, until she was finally defeated by an ancient hero after exhausting her power.\nLater research even led some scholars to speculate that it was Faros's madness that caused the sinking of Atlantis.\nAll remains mere conjecture. To this day, the past of this fanatical believer remains a mystery."
+    Text = "<Title:Introduction>\nShe was once the relay station of the eternal kingdom, controlling the gateway between the realm and the outside world, responsible for guiding lost subjects back home.\nWhen the kingdom fell into slumber and continuously plunged deeper into the sea vortex, Faros lost her link to her homeland.\nShe could no longer contact the capital, nor find any trace within the vast ocean.\nAs a lighthouse at sea, yet unable to illuminate the path home—how ironic.\nOver long and lonely ages, she gradually went mad and became dysfunctional, causing multiple marine disasters throughout history, until she was finally defeated by an ancient hero after exhausting her power.\nLater research even led some scholars to speculate that it was Faros's madness that caused the sinking of Atlantis.\nAll remains mere conjecture. To this day, the past of this fanatical believer remains a mystery."
   },
   CollectionHall_57629_LockTip = {
     Text = "Awaken \"Faros\""
@@ -7213,6 +7617,7 @@ So it was true, he thought. Those longed-for memories of the past were indeed re
   CollectionHall_57629_Title = {Text = "Faros"},
   CollectionHall_57630_Desc = {
     Text = [[
+<Title:Introduction>
 He was the son of a minor noble family from a duchy. Though born into nobility, his father achieved nothing, and his future seemed destined for an utterly ordinary life.
 That changed when, during a Christmas banquet, his father brought him to meet the Duke. His attentive care for a sick Princess of the same age caught the Duke's attention, and in a moment of jest, the Duke named him a prepare knight of the duchy, marking the start of his formal training with the knightly order.
 When war came, the duchy's weak army could not withstand the invading cavalry. Amidst the carnage, Ogier became the last "knight" to guard the Princess.
@@ -7223,14 +7628,14 @@ Clutching a spear still too tall for him, he stood forever before the Princess's
   },
   CollectionHall_57630_Title = {Text = "Ogier"},
   CollectionHall_57631_Desc = {
-    Text = "A genius ballerina who dances in flames.\nFor hundreds of years, her family has existed as court dancers. Thus, even as kingdoms changed and schools disappeared, she never lost her elegant and beautiful dance soul.\nAt the age of eighteen, she joined a local ballet troupe and quickly became the undisputed prima ballerina.\nHowever, after a successful debut, the troupe manager sent Liz into a wealthy merchant's room under the guise of \"introduction.\"\nIt turned out ballet had long ceased to be pure—its elegance had become capital for girls to raise their value.\nSo she ran away, was caught and brought back, then ran away again... Finally, her \"aloofness\" enraged those powerful figures.\nThey tormented Liz in both body and mind. She had to keep spinning, keep dancing, never stopping even as her toes shattered and blackened blood dripped onto the floor.\nFinally, during an ordinary performance, as the dance reached its climax, flames rose from the soles of her feet, spreading upward.\nShe would burn away all injustice and sin."
+    Text = "<Title:Introduction>\nA genius ballerina who dances in flames.\nFor hundreds of years, her family has existed as court dancers. Thus, even as kingdoms changed and schools disappeared, she never lost her elegant and beautiful dance soul.\nAt the age of eighteen, she joined a local ballet troupe and quickly became the undisputed prima ballerina.\nHowever, after a successful debut, the troupe manager sent Liz into a wealthy merchant's room under the guise of \"introduction.\"\nIt turned out ballet had long ceased to be pure—its elegance had become capital for girls to raise their value.\nSo she ran away, was caught and brought back, then ran away again... Finally, her \"aloofness\" enraged those powerful figures.\nThey tormented Liz in both body and mind. She had to keep spinning, keep dancing, never stopping even as her toes shattered and blackened blood dripped onto the floor.\nFinally, during an ordinary performance, as the dance reached its climax, flames rose from the soles of her feet, spreading upward.\nShe would burn away all injustice and sin."
   },
   CollectionHall_57631_LockTip = {
     Text = "Awaken \"Liz\""
   },
   CollectionHall_57631_Title = {Text = "Liz"},
   CollectionHall_57632_Desc = {
-    Text = "Enslaved, adopted, abandoned... Up to this point, the story holds no difference from that of Helot in another timeline. Yet with the same blood, a divergent withered branch has finally been watered.\nIt was not until she fell into prison that true Hell began. To her horror, she discovered that her own people, who should have shared hatred toward the slavemaster, were now hating her as well—perhaps even more intensely.\nDay after day, she fell into eternal torment and pain. A gift of fate, with interest, crushed her spirit utterly.\nHer hatred, originally directed at the slavemaster, transformed into hatred for everyone, and in turn, she was hated by all, losing her place of existence.\nBy the time she escaped the prison through Dissolution, madness had completely consumed her heart. Clutching the strength she suddenly obtained, she eagerly unleashed her boundless resentment.\nThat night, the entire city was showered in crimson blood rain. Standing in the red river, she threw her head back and laughed heartily."
+    Text = "<Title:Introduction>\nEnslaved, adopted, abandoned... Up to this point, the story holds no difference from that of Helot in another timeline. Yet with the same blood, a divergent withered branch has finally been watered.\nIt was not until she fell into prison that true Hell began. To her horror, she discovered that her own people, who should have shared hatred toward the slavemaster, were now hating her as well—perhaps even more intensely.\nDay after day, she fell into eternal torment and pain. A gift of fate, with interest, crushed her spirit utterly.\nHer hatred, originally directed at the slavemaster, transformed into hatred for everyone, and in turn, she was hated by all, losing her place of existence.\nBy the time she escaped the prison through Dissolution, madness had completely consumed her heart. Clutching the strength she suddenly obtained, she eagerly unleashed her boundless resentment.\nThat night, the entire city was showered in crimson blood rain. Standing in the red river, she threw her head back and laughed heartily."
   },
   CollectionHall_57632_LockTip = {
     Text = "Awaken \"Helot: Catena\""
@@ -7239,7 +7644,7 @@ Clutching a spear still too tall for him, he stood forever before the Princess's
     Text = "Helot: Catena"
   },
   CollectionHall_57633_Desc = {
-    Text = "Founder and leader of the Sculptors' Association.\nChildhood spinal meningitis confined him to home study, where he first contemplated the body's limitations. At Mythag, his mentor helped him discover his research focus—and inadvertently cure his own condition.\nBehind his perpetual warm smile lies complete emotional detachment.\nHis unkempt hair mirrors the chaos of his workspace, though one exception exists: Crowley's archived papers, meticulously organized in his desk drawer—the most orderly project Herbert has ever undertaken."
+    Text = "<Title:Introduction>\nFounder and leader of the Sculptors' Association.\nChildhood spinal meningitis confined him to home study, where he first contemplated the body's limitations. At Mythag, his mentor helped him discover his research focus—and inadvertently cure his own condition.\nBehind his perpetual warm smile lies complete emotional detachment.\nHis unkempt hair mirrors the chaos of his workspace, though one exception exists: Crowley's archived papers, meticulously organized in his desk drawer—the most orderly project Herbert has ever undertaken."
   },
   CollectionHall_57633_LockTip = {
     Text = "Clear Chapter 1: \"East District's Enigma\""
@@ -7247,6 +7652,7 @@ Clutching a spear still too tall for him, he stood forever before the Princess's
   CollectionHall_57633_Title = {Text = "Herbert"},
   CollectionHall_57634_Desc = {
     Text = [[
+<Title:Introduction>
 The most valiant leader ever in the eyes of the Philistines.
 Towering and powerfully built, within just a few years of rising to power, he led the Philistines to sweep through surrounding tribes, remaining undefeated to this day.
 Amid praise and accolades, his renown grew, yet he ignored his people's warnings and committed the grave error of underestimating his enemy.
@@ -7259,7 +7665,7 @@ He has already taken the bloody path of vengeance.]]
   },
   CollectionHall_57634_Title = {Text = "Goliath"},
   CollectionHall_57635_Desc = {
-    Text = "Once a lowly slave, her childhood brilliance and beauty seemed to seal her tragic fate.\nYet sudden fortune allowed her to take the place of the deceased daughter of the Regent family, becoming their obedient adopted daughter, and no one ever looked at her as a slave again.\nShe left home too young, and years of living together made her regard the gentle lady as her true mother—until she accidentally extended help to her former kin. The Regent, who deeply despised alliances among slaves, immediately cast her aside.\nFate cruelly revealed its unchanging face; overnight, she became a prisoner, fermenting hatred in her cage throughout her adolescence.\nWhen Dissolution erupted in the prison, she discovered that the black liquid could corrode her shackles, and thus the goddess of vengeance finally left her cell. Upon her return, she claimed the head of the Regent and brought full liberation to the Tyrians.\nThe rest of her life was spent hunting down former slave masters, until she turned into an anonymous grave inscribed with hymns of praise."
+    Text = "<Title:Introduction>\nOnce a lowly slave, her childhood brilliance and beauty seemed to seal her tragic fate.\nYet sudden fortune allowed her to take the place of the deceased daughter of the Regent family, becoming their obedient adopted daughter, and no one ever looked at her as a slave again.\nShe left home too young, and years of living together made her regard the gentle lady as her true mother—until she accidentally extended help to her former kin. The Regent, who deeply despised alliances among slaves, immediately cast her aside.\nFate cruelly revealed its unchanging face; overnight, she became a prisoner, fermenting hatred in her cage throughout her adolescence.\nWhen Dissolution erupted in the prison, she discovered that the black liquid could corrode her shackles, and thus the goddess of vengeance finally left her cell. Upon her return, she claimed the head of the Regent and brought full liberation to the Tyrians.\nThe rest of her life was spent hunting down former slave masters, until she turned into an anonymous grave inscribed with hymns of praise."
   },
   CollectionHall_57635_LockTip = {
     Text = "Awaken \"Helot\""
@@ -7269,14 +7675,14 @@ He has already taken the bloody path of vengeance.]]
     Text = "Dwellers of Darkness"
   },
   CollectionHall_57637_Desc = {
-    Text = "Unlike the women of her time, who mostly served as medics on the battlefield, she was a valiant warrior in life and took great pride in it.\nShe firmly believed her homeland was holy, and that its conquest of other lands would bring a better future to the world.\nIn a fierce battle, she suffered severe injury while rescuing a young recruit. Though she barely survived, she was left with a permanent limp. Determined to continue serving her country, she remained in the military, leaving the front lines to become a trainer for new recruits.\nOver time, arrogant recruits who resented having a \"crippled\" instructor began gossiping about her within the ranks.\nWhen she realized this, she attempted to confront the very recruit she had saved—now a major. Yet even that soldier mocked her injured leg like the others.\nHumiliated, she stormed out of the military in rage.\nBeyond the army and battlefield, she finally saw the full picture of the world: \"war heroes\" betrayed by their own people, and the \"liberation\" she once took pride in had only brought colonization and suffering to the local residents.\nHer beliefs were shattered. From then on, she devoted herself entirely to true liberation, guided by a fierce sense of justice and guilt toward doing what was truly \"right.\"\nTragically, the infection in her wounded leg never healed, and she died in agony before her atonement was complete.\nAfter being Awakened once more and moved by Thais's kindness, she has always done her utmost to help the Aram Tribe endure and survive."
+    Text = "<Title:Introduction>\nUnlike the women of her time, who mostly served as medics on the battlefield, she was a valiant warrior in life and took great pride in it.\nShe firmly believed her homeland was holy, and that its conquest of other lands would bring a better future to the world.\nIn a fierce battle, she suffered severe injury while rescuing a young recruit. Though she barely survived, she was left with a permanent limp. Determined to continue serving her country, she remained in the military, leaving the front lines to become a trainer for new recruits.\nOver time, arrogant recruits who resented having a \"crippled\" instructor began gossiping about her within the ranks.\nWhen she realized this, she attempted to confront the very recruit she had saved—now a major. Yet even that soldier mocked her injured leg like the others.\nHumiliated, she stormed out of the military in rage.\nBeyond the army and battlefield, she finally saw the full picture of the world: \"war heroes\" betrayed by their own people, and the \"liberation\" she once took pride in had only brought colonization and suffering to the local residents.\nHer beliefs were shattered. From then on, she devoted herself entirely to true liberation, guided by a fierce sense of justice and guilt toward doing what was truly \"right.\"\nTragically, the infection in her wounded leg never healed, and she died in agony before her atonement was complete.\nAfter being Awakened once more and moved by Thais's kindness, she has always done her utmost to help the Aram Tribe endure and survive."
   },
   CollectionHall_57637_LockTip = {
     Text = "Awaken \"Alva\""
   },
   CollectionHall_57637_Title = {Text = "Alva"},
   CollectionHall_57638_Desc = {
-    Text = "Once the ancient Roman golem, a star gladiator, and the last remaining warrior.\nBorn to carry out the deranged will of Emperor Caligula, he eliminated all of the emperor's political rivals: his uncle, his brother, his sister...\nThe youth emperor knelt before the mountain of his relatives' corpses, arms raised high, both weeping and laughing.\nUvhash felt confused: the golem could cry, could laugh, but could not laugh heartily while tears poured down like rain.\nLater, the tyrannical emperor was executed. Before his execution, he embraced Uvhash.\nBut he said nothing.\nThe weapon, now masterless, wandered endlessly—until he found a new master.\nStill, he remains perplexed by humanity."
+    Text = "<Title:Introduction>\nOnce the ancient Roman golem, a star gladiator, and the last remaining warrior.\nBorn to carry out the deranged will of Emperor Caligula, he eliminated all of the emperor's political rivals: his uncle, his brother, his sister...\nThe youth emperor knelt before the mountain of his relatives' corpses, arms raised high, both weeping and laughing.\nUvhash felt confused: the golem could cry, could laugh, but could not laugh heartily while tears poured down like rain.\nLater, the tyrannical emperor was executed. Before his execution, he embraced Uvhash.\nBut he said nothing.\nThe weapon, now masterless, wandered endlessly—until he found a new master.\nStill, he remains perplexed by humanity."
   },
   CollectionHall_57638_LockTip = {
     Text = "Clear Psyche Deepdive: \"Blood and Sand\""
@@ -7284,6 +7690,7 @@ He has already taken the bloody path of vengeance.]]
   CollectionHall_57638_Title = {Text = "Uvhash"},
   CollectionHall_57639_Desc = {
     Text = [[
+<Title:Introduction>
 Known as "Londinium's most dazzling Lustrous Pearl," every word and action is under the spotlight of countless eyes.
 Once forged a contract with the most evil deity, then achieved rebirth through her own "death."
 Regarding her identity, people have endless speculations.
@@ -7297,6 +7704,7 @@ Or perhaps, this ever-changing nature is precisely her true self?]]
   CollectionHall_57639_Title = {Text = "Sorel"},
   CollectionHall_57640_Desc = {
     Text = [[
+<Title:Introduction>
 Formerly a noblewoman of ancient Rome, her father ran a gladiator training camp.
 Relying on the powerful gladiator slaves surrounding her, she wreaked havoc and acted arrogantly in Capua.
 Ironically, in the end, she had to beg the slave she despised most to kill her.
@@ -7309,6 +7717,7 @@ Unsurprisingly, the scene that awaited them was anything but warm and tender.]]
   CollectionHall_57640_Title = {Text = "Agrippa"},
   CollectionHall_57641_Desc = {
     Text = [[
+<Title:Introduction>
 A ship's saintess shaped by the ignorant traditions of sailors, she was in reality just a daughter sold by her impoverished family, bound to the mast day after day to safeguard the voyage.
 A life devoid of freedom and choice left her neither sorrowful nor joyful, almost devoid of self, with the ship being her most familiar refuge.
 Despite her powerless existence, people placed beautiful wishes upon her. Forbidden from speaking with the crew, she grew accustomed to spacing out, her gaze drawn only by the strongest of yearnings and the seabirds soaring beside the mast.
@@ -7319,7 +7728,7 @@ Eventually, when the ship she was meant to protect fell victim to Dissolution an
   },
   CollectionHall_57641_Title = {Text = "Celeste"},
   CollectionHall_57642_Desc = {
-    Text = "A sculptor from Cité.\nReportedly born into a prestigious family, they broke ties with their kin in pursuit of art, journeying alone to Cité to study under the renowned master sculptor August.\nPossessing talent so extraordinary it borders on despair, yet never leaving a single word in the annals of art history.\nAfter becoming an Awakener, they gained a new understanding of sculpture and carving, transforming into the kind of \"mad artist\" everyone knows.\nThey now regard the Keeper as a fresh source of insight, their gaze toward the Keeper always carrying a faint trace of eerie tenderness.\nAh, that is the pure, unadulterated look of someone appraising a beloved material."
+    Text = "<Title:Introduction>\nA sculptor from Cité.\nReportedly born into a prestigious family, they broke ties with their kin in pursuit of art, journeying alone to Cité to study under the renowned master sculptor August.\nPossessing talent so extraordinary it borders on despair, yet never leaving a single word in the annals of art history.\nAfter becoming an Awakener, they gained a new understanding of sculpture and carving, transforming into the kind of \"mad artist\" everyone knows.\nThey now regard the Keeper as a fresh source of insight, their gaze toward the Keeper always carrying a faint trace of eerie tenderness.\nAh, that is the pure, unadulterated look of someone appraising a beloved material."
   },
   CollectionHall_57642_LockTip = {
     Text = "Clear Psyche Deepdive: \"Melodic Sculpting\""
@@ -7327,6 +7736,7 @@ Eventually, when the ship she was meant to protect fell victim to Dissolution an
   CollectionHall_57642_Title = {Text = "Sanga"},
   CollectionHall_57643_Desc = {
     Text = [[
+<Title:Introduction>
 Once a maid of the ancient Achaemenid Dynasty.
 Failed to be chosen to serve guests at the Centennial Banquet, she drowned her companion in the lake and took her place.
 Finally transformed into a hideous green monster during the banquet.
@@ -7343,6 +7753,7 @@ Erivan people never learn lessons.]]
   CollectionHall_57643_Title = {Text = "Karen"},
   CollectionHall_57644_Desc = {
     Text = [[
+<Title:Introduction>
 The prison guard stationed at @2. She takes great pleasure in tormenting prisoners.
 Her superiors once promised her a transfer back to Londinium after three years, but due to the worsening of the Dissolution Phenomenon and shifts in the Ley Lines, she was forgotten in this remote land.
 Pandia did not lose heart. She remained steadfast in the ruins, waiting for the day she would be recalled.
@@ -7355,10 +7766,11 @@ Pandia refused to ponder. She continued to wait for the day of her recall.]]
   },
   CollectionHall_57644_Title = {Text = "Pandia"},
   CollectionHall_57645_Title = {
-    Text = "Out of the Aeons"
+    Text = "Out of the Aeon"
   },
   CollectionHall_57646_Desc = {
     Text = [[
+<Title:Introduction>
 Francis's "pet."
 Originally a lively Maiden named "Lisa," she was transformed by the Sculptors' Association into a Distorted human-animal hybrid, and later adopted by Lily, temporarily living within the asylum.
 Despite losing her human appearance and ability to speak, Koum retains part of Lisa's mind, capable of conveying her intention through simple physical gestures.
@@ -7369,14 +7781,14 @@ She has made her own choice.]]
   },
   CollectionHall_57646_Title = {Text = "Koum"},
   CollectionHall_57647_Desc = {
-    Text = "An enigmatic pharmacist, currently serving as the scientific advisor to the Sculptors' Association.\nIt is said his mother was a rural peasant woman, chosen to bear the offspring of the Great Serpent God.\nHe inherited his mother's albinism and gentle disposition, making him the only friend Herbert truly trusts.\nPassionate about anatomy, aromatic hydrocarbons, and the scent of burning belladonna.\nProlific author, best known for \"Materia Medica,\" hailed as the bible of toxicology.\nLong-term immersion in various poisons has rendered even his exhaled breath highly toxic. Keep your distance—this is your last warning."
+    Text = "<Title:Introduction>\nAn enigmatic pharmacist, currently serving as the scientific advisor to the Sculptors' Association.\nIt is said his mother was a rural peasant woman, chosen to bear the offspring of the Great Serpent God.\nHe inherited his mother's albinism and gentle disposition, making him the only friend Herbert truly trusts.\nPassionate about anatomy, aromatic hydrocarbons, and the scent of burning belladonna.\nProlific author, best known for \"Materia Medica,\" hailed as the bible of toxicology.\nLong-term immersion in various poisons has rendered even his exhaled breath highly toxic. Keep your distance—this is your last warning."
   },
   CollectionHall_57647_LockTip = {
     Text = "Clear Chapter 2: \"Waxen Legacy\""
   },
   CollectionHall_57647_Title = {Text = "Albino"},
   CollectionHall_57648_Desc = {
-    Text = "Ward Philips' protégé and Mythag's inaugural Keeper.\nHe dwells in secret underground chambers unknown to most, sustaining himself through extraordinary spiritual power and esoteric means to protect Mythag.\nConvinced that the Keeper will prove pivotal in coming upheavals, he grants them unprecedented access to his counsel: both to nurture their talent and to observe their every move."
+    Text = "<Title:Introduction>\nWard Philips' protégé and Mythag's inaugural Keeper.\nHe dwells in secret underground chambers unknown to most, sustaining himself through extraordinary spiritual power and esoteric means to protect Mythag.\nConvinced that the Keeper will prove pivotal in coming upheavals, he grants them unprecedented access to his counsel: both to nurture their talent and to observe their every move."
   },
   CollectionHall_57648_LockTip = {
     Text = "Clear Chapter 2: \"Waxen Legacy\""
@@ -7384,6 +7796,7 @@ She has made her own choice.]]
   CollectionHall_57648_Title = {Text = "Alistair"},
   CollectionHall_57649_Desc = {
     Text = [[
+<Title:Introduction>
 A human born with a faint Seafarer bloodline, hailing from the ancient House of Ornn. This family once suffered a disease wherein some members would gradually transform into hideous monsters after reaching adulthood, ultimately dying in agony; his father, unable to bear the mutation, committed suicide shortly after his birth.
 Growing up under his mother's disdain and peers' bullying, he became dark and reclusive in personality.
 At sixteen, upon discovering obscure references to the family's noble bloodline in his uncle's remaining manuscripts, he attained a sense of spiritual victory, spending each day fantasizing about one day gaining transcendent power, interpreting others' cruelty as trials destined for a chosen one, eagerly anticipating the day they would grovel before him.
@@ -7396,6 +7809,7 @@ In the end, he leapt into the sea in desperate search of his kin, only to drown 
   CollectionHall_57649_Title = {Text = "Caecus"},
   CollectionHall_57650_Desc = {
     Text = [[
+<Title:Introduction>
 From the oldest Cavendish family in the kingdom, once the cherished Lustrous Pearl of her parents, she unfortunately contracted Dissolution.
 Locked underground for three years, her craving for Bloodfeast grew stronger each day.
 Her brother thus ordered people to scour the East District for stray homeless men and streetwalkers, using them as his sister's daily "food."
@@ -7408,6 +7822,7 @@ Thus, the "Vampire Event," which had shocked the city of Londinium, finally came
   CollectionHall_57650_Title = {Text = "Leigh"},
   CollectionHall_57651_Desc = {
     Text = [[
+<Title:Introduction>
 A textile worker from the East District of Londinium.
 Infected with Dissolution, she was abducted by the Sculptors' Association and turned into a wax sculpture.
 "24" is both her experimental number and the initial count of her diagnosed personalities.
@@ -7420,6 +7835,7 @@ Given time, the kingdom composed of "24"s will surely flourish in population.]]
   CollectionHall_57651_Title = {Text = "\"24\""},
   CollectionHall_57652_Desc = {
     Text = [[
+<Title:Introduction>
 She was infected with Dissolution along with her father, enduring treatment obediently amidst her family's suffering.
 After losing both her husband and daughter, her mother's personality changed drastically. During an exploration in Elworth, she accidentally stumbled upon a Church of the Lightbearers ritual and inadvertently Awakened Lily. Due to the abnormal Awakening, Lily became a blank-eyed doll, only responding when given commands.
 Her mother, her memory of Lily's appearance lost to Dissolution, regarded the awakened Lily as a Monster and continuously performed experiments, hoping for the true daughter's Revival.
@@ -7430,7 +7846,7 @@ Eventually, she followed the Keeper to Mythag, calling the Keeper her "Mother" a
   },
   CollectionHall_57652_Title = {Text = "Lily"},
   CollectionHall_57653_Desc = {
-    Text = "Rogers' wax doll.\nJust like those noisy kids in the carriage, he's a spoiled brat.\nAll he relies on are his gray-green eyes—the only thing \"Mr. Wax Sculpture\" left to Rogers.\nHe once encountered an irresistible force in \"24\"'s Artificial Domain and got smashed into a flat piece of George, successfully provoking Rogers' anger."
+    Text = "<Title:Introduction>\nRogers' wax doll.\nJust like those noisy kids in the carriage, he's a spoiled brat.\nAll he relies on are his gray-green eyes—the only thing \"Mr. Wax Sculpture\" left to Rogers.\nHe once encountered an irresistible force in \"24\"'s Artificial Domain and got smashed into a flat piece of George, successfully provoking Rogers' anger."
   },
   CollectionHall_57653_LockTip = {
     Text = "Clear Chapter 2: \"Waxen Legacy\""
@@ -7438,6 +7854,7 @@ Eventually, she followed the Keeper to Mythag, calling the Keeper her "Mother" a
   CollectionHall_57653_Title = {Text = "George"},
   CollectionHall_57654_Desc = {
     Text = [[
+<Title:Introduction>
 An orphan from the Lilian's Workhouse and Jenkin's closest companion.
 Once a human experiment subject of the Sculptors' Association and witnessed the Amber-Tinted Death of other orphans, she feels immense guilt over her survival and silence.
 Ultimately, she jumped from the clock tower and finally freed herself from the suffering.
@@ -7452,6 +7869,7 @@ Just as Jenkin once did for her.]]
   CollectionHall_57654_Title = {Text = "Aigis"},
   CollectionHall_57716_Desc = {
     Text = [[
+<Title:Introduction>
 Originally a researcher obsessed with creating automatons, she received a Silver-based power unit from Daffodil.
 Due to her researcher friend's coveting of the power unit, they argued repeatedly, ultimately causing a laboratory explosion during a fiercely angry struggle. She awoke in terror within the automaton's body, realizing with horror: inside the lifeless automaton, alongside her, existed another consciousness.
 No one knows what belief drove her to save her friend from the burning ruins, or what belief led her to the outskirts. This unknown mechanical genius vanished from the world, leaving only a news report about the explosion, scattered parts across the ground, and one surviving Silver.
@@ -7462,56 +7880,56 @@ What kind of being has been Awakened from it?]]
   },
   CollectionHall_57716_Title = {Text = "Erica"},
   CollectionHall_57717_Desc = {
-    Text = "@2's emissary who walks the world in human guise.\nA pure demon devoid of future, faith, or ideals, nourished by desire and chaos.\nHis contracts always damn their signers—no loophole exists, no lawyer outwits Him.\nSometimes He wears a child's face, though none mistake this for innocence.\nAfter all, true terror needs no monstrous visage."
+    Text = "<Title:Introduction>\n@2's emissary who walks the world in human guise.\nA pure demon devoid of future, faith, or ideals, nourished by desire and chaos.\nHis contracts always damn their signers—no loophole exists, no lawyer outwits Him.\nSometimes He wears a child's face, though none mistake this for innocence.\nAfter all, true terror needs no monstrous visage."
   },
   CollectionHall_57717_LockTip = {
     Text = "Clear Special Ops: \"Tribute to the Rose\""
   },
   CollectionHall_57717_Title = {Text = "\"N\""},
   CollectionHall_57718_Desc = {
-    Text = "A psychiatrist specializing in epilepsy, hysteria, and anxiety induced insomnia.\nHer hypnotic techniques extract patients' deepest secrets—coincidentally, her clients invariably die by elaborately \"artistic\" suicides.\nDubbed \"Londinium's secret-keeper\" for her celebrity clientele, she always reinvents herself before authorities intervene.\nRogers numbered among her long-term patients; some speculate his morbid artistry stems from her influence."
+    Text = "<Title:Introduction>\nA psychiatrist specializing in epilepsy, hysteria, and anxiety induced insomnia.\nHer hypnotic techniques extract patients' deepest secrets—coincidentally, her clients invariably die by elaborately \"artistic\" suicides.\nDubbed \"Londinium's secret-keeper\" for her celebrity clientele, she always reinvents herself before authorities intervene.\nRogers numbered among her long-term patients; some speculate his morbid artistry stems from her influence."
   },
   CollectionHall_57718_LockTip = {
     Text = "Clear Chapter 1: \"East District's Enigma\""
   },
   CollectionHall_57718_Title = {Text = "Clementine"},
   CollectionHall_57719_Desc = {
-    Text = "Rogers, a wax sculptor dedicated to excellence and the current director of the Rogers Wax Museum.\nAs a child, he was ostracized due to his stutter and was mocked with the phrase \"so poor he's left with nothing but money.\"\nWith a high-ranking father, a mentally unstable mother, and that nationally shocking kidnapping case...\nUnder the combined weight of these tragic circumstances, Rogers lived up to expectations by transcending his mother, becoming Scarborough's foremost madman.\nThe most popular member among ladies in the Sculptors' Association—a gentleman of extreme emotional stability, as long as art is not discussed."
+    Text = "<Title:Introduction>\nRogers, a wax sculptor dedicated to excellence and the current director of the Rogers Wax Museum.\nAs a child, he was ostracized due to his stutter and was mocked with the phrase \"so poor he's left with nothing but money.\"\nWith a high-ranking father, a mentally unstable mother, and that nationally shocking kidnapping case...\nUnder the combined weight of these tragic circumstances, Rogers lived up to expectations by transcending his mother, becoming Scarborough's foremost madman.\nThe most popular member among ladies in the Sculptors' Association—a gentleman of extreme emotional stability, as long as art is not discussed."
   },
   CollectionHall_57719_LockTip = {
     Text = "Clear Chapter 2: \"Waxen Legacy\""
   },
   CollectionHall_57719_Title = {Text = "Rogers"},
   CollectionHall_57720_Desc = {
-    Text = "Nautila's mother was an outstanding mechanic, widely sought after for her skill and affordable prices.\nWhen she was eight, her father went out to sea and never returned. From then on, Mother and she ran the repair shop together, relying on each other. Using salvaged parts they saved up, she tried building a unicycle motorcycle, dreaming of riding it together one day—fulfilling her mother's long-held wish.\nWhen she was thirteen, her mother passed away from illness. To obtain more parts and finish the motorcycle, she took on a high-paying mission to accompany a ship.\nOn the return voyage, the ship was caught in a storm and swept into the current. She gave the only diving suit to her friend, and holding her mother's Nautilus pendant, died in the waters of Dissolution. Only her wreckage and silver core drifted through the ocean currents, traveling endlessly."
+    Text = "<Title:Introduction>\nNautila's mother was an outstanding mechanic, widely sought after for her skill and affordable prices.\nWhen she was eight, her father went out to sea and never returned. From then on, Mother and she ran the repair shop together, relying on each other. Using salvaged parts they saved up, she tried building a unicycle motorcycle, dreaming of riding it together one day—fulfilling her mother's long-held wish.\nWhen she was thirteen, her mother passed away from illness. To obtain more parts and finish the motorcycle, she took on a high-paying mission to accompany a ship.\nOn the return voyage, the ship was caught in a storm and swept into the current. She gave the only diving suit to her friend, and holding her mother's Nautilus pendant, died in the waters of Dissolution. Only her wreckage and silver core drifted through the ocean currents, traveling endlessly."
   },
   CollectionHall_57720_LockTip = {
     Text = "Awaken \"Nautila\""
   },
   CollectionHall_57720_Title = {Text = "Nautila"},
   CollectionHall_58148_Desc = {
-    Text = "A little princess reared by the High Priestess of the Deep Sea, revered as their \"Holy Maiden.\"\nRaised in pampered luxury since childhood, she is a true lady. The small parasol in her hand not only protects her delicate skin but also keeps all impurities and ominous things at bay.\nEven though she knows deep down that she herself is a product of some \"ill omen\"—her birth defying natural laws, destined to become the \"Mother\" and give birth to the prophesied child.\nEndless pastries, the latest fashionable gowns, countless servants revolving around her... She moves through this world of abundant material comforts, locking away her inner fear and unease.\nThis attempt ultimately fails, for a free heart accepts no compromise."
+    Text = "<Title:Introduction>\nA little princess reared by the High Priestess of the Deep Sea, revered as their \"Holy Maiden.\"\nRaised in pampered luxury since childhood, she is a true lady. The small parasol in her hand not only protects her delicate skin but also keeps all impurities and ominous things at bay.\nEven though she knows deep down that she herself is a product of some \"ill omen\"—her birth defying natural laws, destined to become the \"Mother\" and give birth to the prophesied child.\nEndless pastries, the latest fashionable gowns, countless servants revolving around her... She moves through this world of abundant material comforts, locking away her inner fear and unease.\nThis attempt ultimately fails, for a free heart accepts no compromise."
   },
   CollectionHall_58148_LockTip = {
     Text = "Awaken \"Murphy\""
   },
   CollectionHall_58148_Title = {Text = "Murphy"},
   CollectionHall_59454_Desc = {
-    Text = "A little girl from a coastal fishing village, her parents crew members who worked on long-distance fishing vessels, lived with her grandmother, naively believing the fairy tale her grandmother made up—that their family were descendants of Atlantis, and as long as she grew up obediently and made many friends, those friends would help her return to her homeland beneath the sea.\nAfter her grandmother passed away, the owner of an aquarium hired her as a cheerful and lively tour guide when coming to collect fish, allowing her to luckily enjoy a colorful childhood.\nWhen polluted fish suffering from Dissolution contaminated the entire aquarium, it was forced to declare bankruptcy. After losing her job, she took her favorite jellyfish, sealed in a bottle, back to her remote village. But soon, Dissolution corroded her, and then the entire village...\nAfter being awakened, her memories became fragmented and chaotic. She firmly believes she is one of the so-called \"Deep Sea People,\" and tirelessly extends the invitation to friends, urging them to visit her underwater homeland."
+    Text = "<Title:Introduction>\nA little girl from a coastal fishing village, her parents crew members who worked on long-distance fishing vessels, lived with her grandmother, naively believing the fairy tale her grandmother made up—that their family were descendants of Atlantis, and as long as she grew up obediently and made many friends, those friends would help her return to her homeland beneath the sea.\nAfter her grandmother passed away, the owner of an aquarium hired her as a cheerful and lively tour guide when coming to collect fish, allowing her to luckily enjoy a colorful childhood.\nWhen polluted fish suffering from Dissolution contaminated the entire aquarium, it was forced to declare bankruptcy. After losing her job, she took her favorite jellyfish, sealed in a bottle, back to her remote village. But soon, Dissolution corroded her, and then the entire village...\nAfter being awakened, her memories became fragmented and chaotic. She firmly believes she is one of the so-called \"Deep Sea People,\" and tirelessly extends the invitation to friends, urging them to visit her underwater homeland."
   },
   CollectionHall_59454_LockTip = {
     Text = "Clear Psyche Deepdive: \"Eadem Omnia\""
   },
   CollectionHall_59454_Title = {Text = "Aurita"},
   CollectionHall_59455_Desc = {
-    Text = "A man hailed as possessing \"absolute luck.\"\nWith such a talent, becoming a gambler was only natural.\nYet he was also a fairly skilled detective.\nMoreover, he was penniless, as he could always squander his winnings at the fastest possible rate.\nParadoxical, complex. This is our complete assessment of the man.\nThe goddess of Fate favored him, the mysterious \"N\" favored him, and even the stingiest tavern owner was willing to give him a discount.\nEveryone favored him, yet he never stopped—instead, he launched into a new round of adventurous games.\nHe only favored the unknown."
+    Text = "<Title:Introduction>\nA man hailed as possessing \"absolute luck.\"\nWith such a talent, becoming a gambler was only natural.\nYet he was also a fairly skilled detective.\nMoreover, he was penniless, as he could always squander his winnings at the fastest possible rate.\nParadoxical, complex. This is our complete assessment of the man.\nThe goddess of Fate favored him, the mysterious \"N\" favored him, and even the stingiest tavern owner was willing to give him a discount.\nEveryone favored him, yet he never stopped—instead, he launched into a new round of adventurous games.\nHe only favored the unknown."
   },
   CollectionHall_59455_LockTip = {
     Text = "Clear Special Ops: \"Happy Hunting!\""
   },
   CollectionHall_59455_Title = {Text = "Ryker"},
   CollectionHall_59456_Desc = {
-    Text = "Born into a declining noble family, she had been given abundant love and care by her parents despite suffering from severe asthma since birth.\nConfined to the house due to her illness and frequently plagued by suicidal thoughts, her parents took her on a rare long journey to lift her spirits, only for her to unexpectedly contract Dissolution.\nUpon returning home, her parents, filled with guilt, sent her to a sanatorium while they traveled the seas to earn medical expenses and searched the world for a cure.\nAs Dissolution advanced, her desire for death grew stronger, yet burdened by guilt over troubling her parents, she continued to endure her longing for death and release.\nAfter receiving news that her parents had drowned in a shipwreck while en route to visit her, having no further attachments to the mortal world, she quietly left the sanatorium at night, walking step by step into the depths of the sea.\nAt the moment the seawater covered her head, the black fluid dripping from the triangular D-Mark dispersed, and her long-suffering body experienced indescribable relief—this was the first time, and the only time, she was able to breathe freely."
+    Text = "<Title:Introduction>\nBorn into a declining noble family, she had been given abundant love and care by her parents despite suffering from severe asthma since birth.\nConfined to the house due to her illness and frequently plagued by suicidal thoughts, her parents took her on a rare long journey to lift her spirits, only for her to unexpectedly contract Dissolution.\nUpon returning home, her parents, filled with guilt, sent her to a sanatorium while they traveled the seas to earn medical expenses and searched the world for a cure.\nAs Dissolution advanced, her desire for death grew stronger, yet burdened by guilt over troubling her parents, she continued to endure her longing for death and release.\nAfter receiving news that her parents had drowned in a shipwreck while en route to visit her, having no further attachments to the mortal world, she quietly left the sanatorium at night, walking step by step into the depths of the sea.\nAt the moment the seawater covered her head, the black fluid dripping from the triangular D-Mark dispersed, and her long-suffering body experienced indescribable relief—this was the first time, and the only time, she was able to breathe freely."
   },
   CollectionHall_59456_LockTip = {
     Text = "Awaken \"Nymphaea\""
@@ -7527,10 +7945,10 @@ What kind of being has been Awakened from it?]]
     Text = "08 Last Symphony"
   },
   CollectionHall_62184_Desc = {
-    Text = "World-renowned conductor and musician whose youth belies his global acclaim.\nWhile the public knows nothing of Hameln's origins, the Mystia Treaty Committee noticed his concert venues overlapped suspiciously with Lightbearer Church activities.\nDuring their investigation, the Church assaulted Mythag—with Hameln conducting the invasion.\nHis true stage was never the concert hall."
+    Text = "<Title:Introduction>\nWorld-renowned conductor and musician whose youth belies his global acclaim.\nWhile the public knows nothing of Hameln's origins, the Mystia Treaty Committee noticed his concert venues overlapped suspiciously with Lightbearer Church activities.\nDuring their investigation, the Church assaulted Mythag—with Hameln conducting the invasion.\nHis true stage was never the concert hall."
   },
   CollectionHall_62184_LockTip = {
-    Text = "Unlock after completing Main Story Chapter 8 \"Last Symphony\""
+    Text = "Clear Faded Legacy Chapter 8 \"Last Symphony\""
   },
   CollectionHall_62184_Title = {Text = "Hameln"},
   CollectionHall_65503_Title = {
@@ -7538,6 +7956,7 @@ What kind of being has been Awakened from it?]]
   },
   CollectionHall_65509_Desc = {
     Text = [[
+<Title:Introduction>
 A street kid from East Londinium, and also the younger sister of "24."
 She possesses three unique skills: stealing, arguing, and fleeing at the first sign of trouble.
 No one ever gets the better of her.
@@ -7646,7 +8065,7 @@ Therefore, even though there are tragic cases in Londinium's East District of st
     Text = "Before Spring Fades: Garden of Recollections"
   },
   CollectionHall_70839_Desc = {
-    Text = "Flattery, pettiness, hypocrisy. The matron of Lilian's Workhouse was like a clumsy actor, playing the role of a humble beggar in Londinium's social arena.\nShe ran around tirelessly, using awkward flattery to beg for scraps of money from celebrities, struggling to keep the Workhouse running. She swallowed insults and mockery alone, soothing the Children of the Workhouse to sleep with gentle songs.\nLondinium had abandoned them, but Lilyan Workhouse had not. Sarah was ready, determined to do everything in her power to protect these children and help them survive the mist and cold winds of Londinium.\nBut her humble dream failed. She and the Children perished in the conspiracy of the Sculptors' Association. To the Sculptors' Association, she and the Children she cherished were mere grains of sand beneath their grand edifice—devoid of value, lacking in beauty. Their lives meant nothing; their deaths were not worth mentioning.\nShe burned herself completely. The flame quickly extinguished, leaving only the icy wind of Londinium as bitterly cold as ever."
+    Text = "<Title:Introduction>\nFlattery, pettiness, hypocrisy. The matron of Lilian's Workhouse was like a clumsy actor, playing the role of a humble beggar in Londinium's social arena.\nShe ran around tirelessly, using awkward flattery to beg for scraps of money from celebrities, struggling to keep the Workhouse running. She swallowed insults and mockery alone, soothing the Children of the Workhouse to sleep with gentle songs.\nLondinium had abandoned them, but Lilyan Workhouse had not. Sarah was ready, determined to do everything in her power to protect these children and help them survive the mist and cold winds of Londinium.\nBut her humble dream failed. She and the Children perished in the conspiracy of the Sculptors' Association. To the Sculptors' Association, she and the Children she cherished were mere grains of sand beneath their grand edifice—devoid of value, lacking in beauty. Their lives meant nothing; their deaths were not worth mentioning.\nShe burned herself completely. The flame quickly extinguished, leaving only the icy wind of Londinium as bitterly cold as ever."
   },
   CollectionHall_70839_LockTip = {
     Text = "Clear Chapter 1"
@@ -7702,7 +8121,7 @@ Herbert receives funding from the Green Foundation and, with the help of the Chu
 In the same year, Doll enrolls at Mythag University. As a genius scholar, Doll directly participates in the research conducted by graduate students and PhD candidates upon joining, greatly advancing the development of Silver chip technology at Mythag in the following days.
 
 <Title:A.F.307>
-Herbert and the Church of the Lightbearers attack Mythag University, attempting to retrieve the "Saintess" who was swapped out years ago.
+Herbert and the Church of the Lightbearers attack Mythag University, attempting to retrieve the "Divus" who was swapped out years ago.
 
 <Title:A.F.309>
 William, a survivor of a Dissolution event, joins Mythag University under the recommendation of Investigator Fingal.
@@ -7881,7 +8300,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Thick black liquid, a tide of time itself, corrodes reality and perception. Where its story flows, memory and existence turn to void."
   },
   CollectionHall_71017_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71017_Title = {
     Text = "Dark Tide's Invasion"
@@ -7890,7 +8309,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Occult truths, scattered like forgotten stars, call to Mythag students, urging them to explore one step at a time."
   },
   CollectionHall_71018_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71018_Title = {
     Text = "Odyssey of the Forlorn"
@@ -7899,7 +8318,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Where brave souls meet on narrow paths, the courageous prevail."
   },
   CollectionHall_71019_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71019_Title = {
     Text = "Confrontation"
@@ -7908,7 +8327,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "As a once-in-a-century Keeper of Mythag, your mission is not to provide preschool education for the children of the East District on the streets."
   },
   CollectionHall_71020_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71020_Title = {
     Text = "Conflict in the Streets"
@@ -7917,7 +8336,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Trapped within the thick fog are not only Mythag's Investigators."
   },
   CollectionHall_71021_LockTip = {
-    Text = "Complete Stage 1-15"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\""
   },
   CollectionHall_71021_Title = {
     Text = "A Veil of Night and Fog"
@@ -7926,14 +8345,14 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Caught in conflict, caught in madness. Let the restless soul pour out its fervent wail."
   },
   CollectionHall_71022_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71022_Title = {Text = "Escalation"},
   CollectionHall_71023_Desc = {
     Text = "Approach, approach, approach."
   },
   CollectionHall_71023_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71023_Title = {
     Text = "Irrepressible"
@@ -7942,7 +8361,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "This is venting, liberation, a fierce battle cry, a beast of madness trapped in chaos."
   },
   CollectionHall_71024_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71024_Title = {
     Text = "Madness Strikes"
@@ -7951,7 +8370,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Hold on for just one more minute in adversity; the next second will be your triumph."
   },
   CollectionHall_71025_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71025_Title = {
     Text = "Will of Steel"
@@ -7960,7 +8379,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "The mist of Londinium is dense and heavy, lingering all year round."
   },
   CollectionHall_71026_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71026_Title = {
     Text = "Misty Night"
@@ -7975,7 +8394,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "The Wax Museum has three rules: first, do not touch the wax sculptures; second, do not remove their coverings; third, do not drip blood into the Wax Museum. Whatever you do, please never, ever, violate them."
   },
   CollectionHall_71028_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71028_Title = {
     Text = "House of Waxen Effigies"
@@ -7984,7 +8403,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "In the dreamlike night, an existence from ancient times awakens. Its breath overflows, and even a slight exhalation is enough to shake the earth."
   },
   CollectionHall_71029_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71029_Title = {
     Text = "Eternal Illusions"
@@ -7993,7 +8412,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "When the surroundings gradually grow dim and reason quietly fades with the light, the candle of hope flickers and wanes. I wander alone in confusion."
   },
   CollectionHall_71030_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71030_Title = {
     Text = "Enclosed in Shadow"
@@ -8002,7 +8421,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "In the shadows lurks something, its ghostly green eye flashing."
   },
   CollectionHall_71031_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71031_Title = {
     Text = "Darkness Strikes"
@@ -8011,7 +8430,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Stay calm, stay vigilant, stay thoughtful."
   },
   CollectionHall_71032_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71032_Title = {
     Text = "Calm Contemplation"
@@ -8020,7 +8439,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Steel is the skeleton of industry, and steam is the breath of technology. The inexhaustible steam burns within the lungs of the era."
   },
   CollectionHall_71033_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71033_Title = {
     Text = "Steam Engine"
@@ -8029,7 +8448,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "In a night that should have been silent, hear the roar of steel."
   },
   CollectionHall_71034_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71034_Title = {
     Text = "Restless Steel"
@@ -8038,7 +8457,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "The starry river flows, the vast night is boundless. The echoes of the great sea, the phantom currents surge."
   },
   CollectionHall_71035_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71035_Title = {
     Text = "Mare Stellarum"
@@ -8047,7 +8466,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "The Star of Death is now shining above your head."
   },
   CollectionHall_71036_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71036_Title = {
     Text = "Impending Doom"
@@ -8056,7 +8475,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Before setting out, the students had buried a distant future in the Key Tomb. With clear resolve, they faced the surging tides of death."
   },
   CollectionHall_71037_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71037_Title = {
     Text = "Determined Devotion"
@@ -8065,7 +8484,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Dolls hold hands with dolls. They dance together and are good friends."
   },
   CollectionHall_71038_LockTip = {
-    Text = "Complete Stage 1-15"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\""
   },
   CollectionHall_71038_Title = {
     Text = "Puppet's Dance"
@@ -8074,14 +8493,14 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "She loves to push open the skylight of the clock tower and gaze up at the gentle, bright moon with her companions."
   },
   CollectionHall_71039_LockTip = {
-    Text = "Complete Stage 1-15"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\""
   },
   CollectionHall_71039_Title = {Text = "Hazy Moon"},
   CollectionHall_71040_Desc = {
     Text = "Old Charlie's tabby, fat and dear..."
   },
   CollectionHall_71040_LockTip = {
-    Text = "Complete Stage 1-15"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\""
   },
   CollectionHall_71040_Title = {
     Text = "Old Charlie and His Tabby"
@@ -8090,7 +8509,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Can you escape the operating table, escape the workhouse? Escape the thick fog, and escape the impoverished East End? The children have nowhere to run."
   },
   CollectionHall_71041_LockTip = {
-    Text = "Complete Hard Stage 1-8"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\": Hard"
   },
   CollectionHall_71041_Title = {
     Text = "Run, Run, Run"
@@ -8099,7 +8518,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "The fog is growing thicker. Ah, the suffocating fog."
   },
   CollectionHall_71042_LockTip = {
-    Text = "Complete Stage 1-15"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\""
   },
   CollectionHall_71042_Title = {
     Text = "A Heavy Fog"
@@ -8108,7 +8527,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Since then, her eyes have only been able to gaze at the sky, and her thoughts have only been shared with the moon."
   },
   CollectionHall_71043_LockTip = {
-    Text = "Complete Stage 1-15"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\""
   },
   CollectionHall_71043_Title = {
     Text = "What's On Her Mind"
@@ -8117,7 +8536,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Midnight at the almshouse, amidst the sudden thick fog, the watchers open their crimson eyes."
   },
   CollectionHall_71044_LockTip = {
-    Text = "Complete Stage 1-15"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\""
   },
   CollectionHall_71044_Title = {
     Text = "Misty Moment"
@@ -8126,7 +8545,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "A golden butterfly is drawn on the paper, with its crinkled edges carefully pressed flat. It even carries a hint of candy sweetness."
   },
   CollectionHall_71045_LockTip = {
-    Text = "Complete Hard Stage 1-8"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\": Hard"
   },
   CollectionHall_71045_Title = {
     Text = "Wrapping Paper"
@@ -8135,7 +8554,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "The bloated, strange bird spreads its wings atop the clock tower's roof before falling to the ground in its attempt to reach the unreachable sun."
   },
   CollectionHall_71046_LockTip = {
-    Text = "Complete Hard Stage 1-8"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\": Hard"
   },
   CollectionHall_71046_Title = {
     Text = "I Shall Take Flight"
@@ -8144,7 +8563,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "They dance wildly, they sing loudly, they hunger for flesh and blood, and they have already been resurrected."
   },
   CollectionHall_71047_LockTip = {
-    Text = "Complete Hard Stage 2-11"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\": Hard"
   },
   CollectionHall_71047_Title = {
     Text = "Twisted Melt"
@@ -8153,7 +8572,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "A great determination packed into a small body. Run forward, carrying her freedom and hope."
   },
   CollectionHall_71048_LockTip = {
-    Text = "Complete Hard Stage 2-11"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\": Hard"
   },
   CollectionHall_71048_Title = {
     Text = "Courage of a Mouse"
@@ -8162,7 +8581,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "They have delicate skin, agile eyes, and radiant smiles. Welcome, welcome, new friends."
   },
   CollectionHall_71049_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71049_Title = {
     Text = "Night at the Wax Museum"
@@ -8171,7 +8590,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "The occasional displacement of wax sculptures is a normal phenomenon in the museum. If you hear footsteps, please turn around promptly; if you feel someone pressing against your back, do not turn around at all."
   },
   CollectionHall_71050_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71050_Title = {
     Text = "Frozen Faces"
@@ -8180,7 +8599,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "The candlelight flickers, the whips crack. Welcome to Pandia's party. Please follow the rhythm of the game and embrace the sweet rewards."
   },
   CollectionHall_71051_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71051_Title = {
     Text = "Sweet Little Game"
@@ -8189,7 +8608,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Don't move! Let me draw the most beautiful smile on you."
   },
   CollectionHall_71052_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71052_Title = {
     Text = "The Sculptor"
@@ -8198,7 +8617,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "The booth is empty, waiting for you."
   },
   CollectionHall_71053_LockTip = {
-    Text = "Complete Hard Stage 2-11"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\": Hard"
   },
   CollectionHall_71053_Title = {
     Text = "Waxen Stillness"
@@ -8207,7 +8626,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "They were once servants, commoners, and even nobles. In the past, they were strangers, but now they walk hand in hand, jointly performing the joyful comedy."
   },
   CollectionHall_71054_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71054_Title = {
     Text = "Scenario Play"
@@ -8216,14 +8635,14 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Crawling out of the Wax Sculpture were a beautiful lady, a fearful lady, a timid lady, and a mad lady. Don't get me wrong—they are all the same lady."
   },
   CollectionHall_71055_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71055_Title = {Text = "Miss 24"},
   CollectionHall_71056_Desc = {
     Text = "That one step is an insurmountable chasm she can never cross."
   },
   CollectionHall_71056_LockTip = {
-    Text = "Complete Psyche Deepdive: \"One Step Away\""
+    Text = "Clear Psyche Deepdive \"One Step Away\""
   },
   CollectionHall_71056_Title = {
     Text = "One Step Away"
@@ -8232,7 +8651,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "His raids are as swift as wildfire, and his blades are undeniably sharp."
   },
   CollectionHall_71057_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71057_Title = {
     Text = "Swift Advancement"
@@ -8241,7 +8660,7 @@ That is humanity's last hope after the arrival of Dissolution.]]
     Text = "Come to my garden at night. Hush now, this is a secret rendezvous between the rose and you."
   },
   CollectionHall_71058_LockTip = {
-    Text = "Complete Special Ops: \"Tribute to the Rose\""
+    Text = "Clear Special Ops: \"Tribute to the Rose\""
   },
   CollectionHall_71058_Title = {
     Text = "The Rose's Secret"
@@ -8253,7 +8672,7 @@ Let the orchestra soar, even if I am to wither tonight.
 Sing until the final act.]]
   },
   CollectionHall_71059_LockTip = {
-    Text = "Complete Special Ops: \"Tribute to the Rose\" (Hard)"
+    Text = "Complete Special Ops: \"Tribute to the Rose\": Hard"
   },
   CollectionHall_71059_Title = {
     Text = "Ending Rhapsody"
@@ -8264,7 +8683,7 @@ Father's gaze was like candlelight, once shining brightly upon her, allowing her
 Until that flame finally extinguished, she realized it was nothing but an ugly lump of wax, and the warmth of that gaze had long since faded into distant memories.]]
   },
   CollectionHall_71060_LockTip = {
-    Text = "Complete Special Ops: \"Tribute to the Rose\""
+    Text = "Clear Special Ops: \"Tribute to the Rose\""
   },
   CollectionHall_71060_Title = {
     Text = "Your Cold Eyes"
@@ -8275,7 +8694,7 @@ Killing intent follows like a shadow, and death looms overhead.
 Hurry and escape while you still have a chance.]]
   },
   CollectionHall_71061_LockTip = {
-    Text = "Complete Special Ops: \"Tribute to the Rose\""
+    Text = "Clear Special Ops: \"Tribute to the Rose\""
   },
   CollectionHall_71061_Title = {
     Text = "Dance of Death"
@@ -8284,7 +8703,7 @@ Hurry and escape while you still have a chance.]]
     Text = "Fluttering, towards the most splendid finale."
   },
   CollectionHall_71062_LockTip = {
-    Text = "Complete Special Ops: \"Tribute to the Rose\""
+    Text = "Clear Special Ops: \"Tribute to the Rose\""
   },
   CollectionHall_71062_Title = {
     Text = "Withered Blossoms"
@@ -8293,7 +8712,7 @@ Hurry and escape while you still have a chance.]]
     Text = "An uninvited guest, trailing in your shadow."
   },
   CollectionHall_71063_LockTip = {
-    Text = "Complete Special Ops: \"Tribute to the Rose\""
+    Text = "Clear Special Ops: \"Tribute to the Rose\""
   },
   CollectionHall_71063_Title = {
     Text = "Looming Shadow"
@@ -8302,7 +8721,7 @@ Hurry and escape while you still have a chance.]]
     Text = "There is a pair of eyes gazing at you through the bead curtain."
   },
   CollectionHall_71064_LockTip = {
-    Text = "Complete Special Ops: \"Tribute to the Rose\""
+    Text = "Clear Special Ops: \"Tribute to the Rose\""
   },
   CollectionHall_71064_Title = {
     Text = "Veils Lifted"
@@ -8313,7 +8732,7 @@ That figure is solitary, that song is desolate.
 On this tranquil and deserted night.]]
   },
   CollectionHall_71065_LockTip = {
-    Text = "Complete Special Ops: \"Tribute to the Rose\""
+    Text = "Clear Special Ops: \"Tribute to the Rose\""
   },
   CollectionHall_71065_Title = {
     Text = "Prologue of Roses"
@@ -8324,7 +8743,7 @@ This hidden story is fraught with turbulent undercurrents, unheard by anyone.
 From this day forward, may we never forget each other.]]
   },
   CollectionHall_71066_LockTip = {
-    Text = "Complete Special Ops: \"Tribute to the Rose\" (Hard)"
+    Text = "Complete Special Ops: \"Tribute to the Rose\": Hard"
   },
   CollectionHall_71066_Title = {
     Text = "A Heart's Wish"
@@ -8335,16 +8754,16 @@ Behold, and sing praises.
 This magnificent gold and red fills the pupil.]]
   },
   CollectionHall_71067_LockTip = {
-    Text = "Complete Special Ops: \"Tribute to the Rose\" (Hard)"
+    Text = "Complete Special Ops: \"Tribute to the Rose\": Hard"
   },
   CollectionHall_71067_Title = {
-    Text = "Ode of Roses"
+    Text = "Tribute to the Rose"
   },
   CollectionHall_71068_Desc = {
     Text = "Laid out amidst the flow of commands, achieving victory in the fleeting decisions of battle."
   },
   CollectionHall_71068_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71068_Title = {
     Text = "Final Stand"
@@ -8353,7 +8772,7 @@ This magnificent gold and red fills the pupil.]]
     Text = "Magnetic currents from outside interfere with the thoughts of the current phase."
   },
   CollectionHall_71069_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71069_Title = {
     Text = "Traphasing Reality"
@@ -8362,7 +8781,7 @@ This magnificent gold and red fills the pupil.]]
     Text = "The supply is abundant, and we look forward to your selections."
   },
   CollectionHall_71070_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71070_Title = {
     Text = "Moment of Respite"
@@ -8371,7 +8790,7 @@ This magnificent gold and red fills the pupil.]]
     Text = "The bottomless abyss tears open its maw, swallowing the seeker's sanity in the blink of an eye."
   },
   CollectionHall_71071_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71071_Title = {
     Text = "Deepest Fears"
@@ -8380,7 +8799,7 @@ This magnificent gold and red fills the pupil.]]
     Text = "This is a lightless world constructed of vertical lines, where tenacious explorers use precision instruments to part the pitch-black waters, peering into the shadows behind the Gate."
   },
   CollectionHall_71072_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71072_Title = {
     Text = "Darkest Shadows"
@@ -8389,7 +8808,7 @@ This magnificent gold and red fills the pupil.]]
     Text = "The Ancient Dream trembled, shuddered, and collapsed because of the visitors' intent to fight."
   },
   CollectionHall_71073_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71073_Title = {
     Text = "Disintegration"
@@ -8400,7 +8819,7 @@ Dreams are the vessels of reality, and Its long dream is the passage for Mythag 
 Dive into the phantasm constructed by the ritual and explore the mysteries of the deep dream.]]
   },
   CollectionHall_71074_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71074_Title = {
     Text = "Deep in a Dream"
@@ -8411,7 +8830,7 @@ The spotlight of the Mythag Investigator cannot penetrate the dust of Dissolutio
 That is humanity's last hope since the arrival of Dissolution.]]
   },
   CollectionHall_71075_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71075_Title = {
     Text = "Ashes and Dust"
@@ -8420,7 +8839,7 @@ That is humanity's last hope since the arrival of Dissolution.]]
     Text = "Humanity's small struggles flow between precision micrometers and steadily burning alcohol lamps."
   },
   CollectionHall_71076_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71076_Title = {
     Text = "A Seeker's Path"
@@ -8429,7 +8848,7 @@ That is humanity's last hope since the arrival of Dissolution.]]
     Text = "Have a good dream—one you will never have to wake from."
   },
   CollectionHall_71077_LockTip = {
-    Text = "Complete Special Ops: \"The Magic of Stories\""
+    Text = "Clear Special Ops: \"The Magic of Stories\""
   },
   CollectionHall_71077_Title = {
     Text = "Unfinished Fable"
@@ -8438,7 +8857,7 @@ That is humanity's last hope since the arrival of Dissolution.]]
     Text = "In the newly awakened star of the uncertain dawn, celebrate the hard-earned victory."
   },
   CollectionHall_71078_LockTip = {
-    Text = "Complete Stage 2-16"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   CollectionHall_71078_Title = {
     Text = "A Rising Star"
@@ -8447,7 +8866,7 @@ That is humanity's last hope since the arrival of Dissolution.]]
     Text = "Spin, jump, and let the audience see your hard work and sweat!"
   },
   CollectionHall_71079_LockTip = {
-    Text = "Complete Special Ops: \"The Magic of Stories\" (Hard)"
+    Text = "Complete Special Ops: \"The Magic of Stories\": Hard"
   },
   CollectionHall_71079_Title = {
     Text = "A Dance to Duel"
@@ -8458,7 +8877,7 @@ The dark clouds will eventually be driven away by the dawn that pierces through 
 The beautiful story continues from here.]]
   },
   CollectionHall_71080_LockTip = {
-    Text = "Complete Special Ops: \"The Magic of Stories\" (Hard)"
+    Text = "Complete Special Ops: \"The Magic of Stories\": Hard"
   },
   CollectionHall_71080_Title = {
     Text = "Brand New Dawn"
@@ -8467,7 +8886,7 @@ The beautiful story continues from here.]]
     Text = "The magical fantasy world slowly opens the Door."
   },
   CollectionHall_71081_LockTip = {
-    Text = "Complete Special Ops: \"The Magic of Stories\""
+    Text = "Clear Special Ops: \"The Magic of Stories\""
   },
   CollectionHall_71081_Title = {
     Text = "Where Dream Begins"
@@ -8476,7 +8895,7 @@ The beautiful story continues from here.]]
     Text = "The heroes of the story stride into the set. Get ready to face justice, villains!"
   },
   CollectionHall_71082_LockTip = {
-    Text = "Complete Special Ops: \"The Magic of Stories\""
+    Text = "Clear Special Ops: \"The Magic of Stories\""
   },
   CollectionHall_71082_Title = {
     Text = "Enter Heroes"
@@ -8485,14 +8904,14 @@ The beautiful story continues from here.]]
     Text = "A beautiful story inevitably encounters some comical accidents."
   },
   CollectionHall_71083_LockTip = {
-    Text = "Complete Special Ops: \"The Magic of Stories\""
+    Text = "Clear Special Ops: \"The Magic of Stories\""
   },
   CollectionHall_71083_Title = {Text = "Oops!"},
   CollectionHall_71084_Desc = {
     Text = "Actors, please take your positions, relax, and don't blink. The show is about to begin."
   },
   CollectionHall_71084_LockTip = {
-    Text = "Complete Special Ops: \"The Magic of Stories\""
+    Text = "Clear Special Ops: \"The Magic of Stories\""
   },
   CollectionHall_71084_Title = {
     Text = "3, 2, 1, Action"
@@ -8501,7 +8920,7 @@ The beautiful story continues from here.]]
     Text = "A good idea or a bad one?"
   },
   CollectionHall_71085_LockTip = {
-    Text = "Complete Special Ops: \"The Magic of Stories\""
+    Text = "Clear Special Ops: \"The Magic of Stories\""
   },
   CollectionHall_71085_Title = {
     Text = "A Meeting of Fools"
@@ -8510,7 +8929,7 @@ The beautiful story continues from here.]]
     Text = "Hurry, hurry, hurry, put your clever little brain to work and come up with a solution!"
   },
   CollectionHall_71086_LockTip = {
-    Text = "Complete Special Ops: \"The Magic of Stories\""
+    Text = "Clear Special Ops: \"The Magic of Stories\""
   },
   CollectionHall_71086_Title = {
     Text = "Hurry, Hurry!"
@@ -8519,7 +8938,7 @@ The beautiful story continues from here.]]
     Text = "Move forward, move forward. Everything is arranged in the script."
   },
   CollectionHall_71087_LockTip = {
-    Text = "Complete Special Ops: \"The Magic of Stories\" (Hard)"
+    Text = "Complete Special Ops: \"The Magic of Stories\": Hard"
   },
   CollectionHall_71087_Title = {
     Text = "Special Operations"
@@ -8528,14 +8947,14 @@ The beautiful story continues from here.]]
     Text = "The beginning of a dream always occurs in the same place."
   },
   CollectionHall_71088_LockTip = {
-    Text = "Complete Psyche Deepdive: \"One Step Away\""
+    Text = "Clear Psyche Deepdive \"One Step Away\""
   },
   CollectionHall_71088_Title = {Text = "Dream Loop"},
   CollectionHall_71089_Desc = {
     Text = "How many loops has it been? She lost count long ago. Well then, let's just say it's the thousandth time."
   },
   CollectionHall_71089_LockTip = {
-    Text = "Complete Psyche Deepdive: \"One Step Away\""
+    Text = "Clear Psyche Deepdive \"One Step Away\""
   },
   CollectionHall_71089_Title = {
     Text = "1000th Farewell"
@@ -8544,7 +8963,7 @@ The beautiful story continues from here.]]
     Text = "Sunlight spills down, a gentle breeze whispers. Peaceful and leisurely, the afternoons of Mythag pass day by day."
   },
   CollectionHall_71090_LockTip = {
-    Text = "Complete Psyche Deepdive: \"One Step Away\""
+    Text = "Clear Psyche Deepdive \"One Step Away\""
   },
   CollectionHall_71090_Title = {
     Text = "A Serene Campus"
@@ -8553,7 +8972,7 @@ The beautiful story continues from here.]]
     Text = "This is her harbor, but it cannot be her home. To save that world, she will ultimately step into her own abyss."
   },
   CollectionHall_71091_LockTip = {
-    Text = "Complete Psyche Deepdive: \"One Step Away\" (Hard)"
+    Text = "Clear Psyche Deepdive \"One Step Away\": Hard"
   },
   CollectionHall_71091_Title = {
     Text = "Once More Into the Abyss"
@@ -8562,7 +8981,7 @@ The beautiful story continues from here.]]
     Text = "She has never been good at expressing these feelings."
   },
   CollectionHall_71092_LockTip = {
-    Text = "Complete Psyche Deepdive: \"One Step Away\""
+    Text = "Clear Psyche Deepdive \"One Step Away\""
   },
   CollectionHall_71092_Title = {
     Text = "Still Waters Run Deep"
@@ -8571,7 +8990,7 @@ The beautiful story continues from here.]]
     Text = "If the clock hands could never overlap, would I be able to stay forever?"
   },
   CollectionHall_71093_LockTip = {
-    Text = "Complete Psyche Deepdive: \"One Step Away\" (Hard)"
+    Text = "Clear Psyche Deepdive \"One Step Away\": Hard"
   },
   CollectionHall_71093_Title = {
     Text = "Unreached Terminus"
@@ -8596,24 +9015,24 @@ The beautiful story continues from here.]]
     Text = "Half Step Away: Gate of Oblivion"
   },
   CollectionHall_74793_Title = {
-    Text = "Decisive: Primal Shade"
+    Text = "Final Battle: Primordial Shades"
   },
   CollectionHall_76206_LockTip = {
     Text = "Clear Chapter 9-13"
   },
   CollectionHall_76206_Title = {
-    Text = "Dream in a Vault"
+    Text = "Dream in a Vat"
   },
   CollectionHall_77667_LockTip = {
     Text = "Clear Event: \"Phantom of the Rainy Town: Witch's Shop\""
   },
   CollectionHall_77667_Title = {
-    Text = "Phantom of the Rain"
+    Text = "Phantom of the Rainy Town"
   },
   CollectionHall_78803_LockTip = {
     Text = "Clear Event: \"Phase Reversal: My Turn\""
   },
-  CollectionHall_78803_Title = {Text = "My Turn"},
+  CollectionHall_78803_Title = {Text = "My Turn!"},
   CollectionHall_80175_LockTip = {
     Text = "Clear Event: \"Buried in Memory: Fear Therapy\""
   },
@@ -8663,7 +9082,7 @@ The beautiful story continues from here.]]
     Text = "We doff our hats for our dearest friends: the fallen, the brave, the grand and the small. To them, we offer our deepest sorrow and our highest respect."
   },
   CollectionHall_89341_LockTip = {
-    Text = "Complete Astral Reign 2-18"
+    Text = "Clear Astral Reign Chapter 2 \"Metamorphosis\""
   },
   CollectionHall_89341_Title = {
     Text = "Silent Mourning"
@@ -8672,7 +9091,7 @@ The beautiful story continues from here.]]
     Text = "Patience, caution, do not let the dazzling lights blind your eyes."
   },
   CollectionHall_89342_LockTip = {
-    Text = "Complete Stage 5-15"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\""
   },
   CollectionHall_89342_Title = {
     Text = "Veil of Eerie Light"
@@ -8683,7 +9102,7 @@ The link deep within the soul calls out.
 The knight arrives as summoned, coming to the lord's side.]]
   },
   CollectionHall_89343_LockTip = {
-    Text = "Complete Special Ops: \"The Color of Blood\""
+    Text = "Clear Special Ops: \"The Color of Blood\""
   },
   CollectionHall_89343_Title = {
     Text = "All-Father's Call"
@@ -8692,7 +9111,7 @@ The knight arrives as summoned, coming to the lord's side.]]
     Text = "The record tears at its sticky throat, pulling forth unwilling cries."
   },
   CollectionHall_89344_LockTip = {
-    Text = "Complete Astral Reign 1-14"
+    Text = "Clear Astral Reign Chapter 1 \"Return to the Big Smoke\""
   },
   CollectionHall_89344_Title = {
     Text = "Grooved Lament"
@@ -8701,7 +9120,7 @@ The knight arrives as summoned, coming to the lord's side.]]
     Text = "She chose to die as a human, and the ashes of that bundle of Souls will eventually rest within this human-shaped coffin."
   },
   CollectionHall_89345_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Twisted Core\" (Hard)"
+    Text = "Clear Psyche Deepdive \"Twisted Core\": Hard"
   },
   CollectionHall_89345_Title = {
     Text = "Ashen Soulfire"
@@ -8710,7 +9129,7 @@ The knight arrives as summoned, coming to the lord's side.]]
     Text = "The shackles binding the monsters have been shattered, and the hunter who cannot be killed or escape has come."
   },
   CollectionHall_89346_LockTip = {
-    Text = "Complete Stage 4-16"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\""
   },
   CollectionHall_89346_Title = {
     Text = "Tearing Through Dimensions"
@@ -8719,7 +9138,7 @@ The knight arrives as summoned, coming to the lord's side.]]
     Text = "People scramble to kill each other, hoping that this way they can cleanse their sins, being the first to step into the pure and flawless the Divine Realm."
   },
   CollectionHall_89347_LockTip = {
-    Text = "Complete Special Ops: \"The Color of Blood\""
+    Text = "Clear Special Ops: \"The Color of Blood\""
   },
   CollectionHall_89347_Title = {Text = "Delusion"},
   CollectionHall_89348_Desc = {
@@ -8729,7 +9148,7 @@ Powerful! Resilient! Under the protection of the Divine Sovereign, Lemuria!
 Great! Great! The eternal country, Lemuria!]]
   },
   CollectionHall_89348_LockTip = {
-    Text = "Complete Hard Stage 5-10"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\": Hard"
   },
   CollectionHall_89348_Title = {
     Text = "The Eternal Kingdom"
@@ -8738,7 +9157,7 @@ Great! Great! The eternal country, Lemuria!]]
     Text = "Abandonment and betrayal are common among the high-ranking; don't expose your back to them to avoid becoming the last light and heat."
   },
   CollectionHall_89349_LockTip = {
-    Text = "Complete Hard Stage 3-10"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\": Hard"
   },
   CollectionHall_89349_Title = {
     Text = "The Abandoned"
@@ -8749,7 +9168,7 @@ Her soul is behind you, and you alone are the only wall at this moment, while th
 The ending where she is submerged by the black tide.]]
   },
   CollectionHall_89350_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Twisted Core\""
+    Text = "Clear Psyche Deepdive \"Twisted Core\""
   },
   CollectionHall_89350_Title = {
     Text = "Solitary Rescue"
@@ -8758,7 +9177,7 @@ The ending where she is submerged by the black tide.]]
     Text = "A whisper coils at your ear, murmuring in endless hush.\nYou strain to catch the words—but when the same sound begins to echo from within your skull, you realize: it is the wings of a million insects beating in perfect, intimate harmony: Fzzzt—fzzzt—come home, come home."
   },
   CollectionHall_89351_LockTip = {
-    Text = "Complete Astral Reign 2-18"
+    Text = "Clear Astral Reign Chapter 2 \"Metamorphosis\""
   },
   CollectionHall_89351_Title = {
     Text = "Million Wings Whisper"
@@ -8770,7 +9189,7 @@ Bid farewell to those memories amidst the fine rain, burying the bitter wine dee
 May the Silver key guide us.]]
   },
   CollectionHall_89352_LockTip = {
-    Text = "Complete Hard Astral Reign 1-10"
+    Text = "Clear Astral Reign Chapter 1 \"Return to the Big Smoke\" Hard"
   },
   CollectionHall_89352_Title = {
     Text = "Mistral Farewell"
@@ -8781,7 +9200,7 @@ The warm spring sun, the dreamlike palace, the swirling dresses, the laughter-fi
 These are all that the knights wish to protect.]]
   },
   CollectionHall_89353_LockTip = {
-    Text = "Complete Psyche Deepdive: \"A Knight's Wish\""
+    Text = "Clear Psyche Deepdive \"A Knight's Wish\""
   },
   CollectionHall_89353_Title = {
     Text = "Courtly Spring Feast"
@@ -8790,7 +9209,7 @@ These are all that the knights wish to protect.]]
     Text = "Blood, slaughter, change... buried beneath the endless yellow sand is a cruel and common history within the river of time."
   },
   CollectionHall_89354_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Pale Descendant\" (Hard)"
+    Text = "Clear Psyche Deepdive \"Pale Descendant\": Hard"
   },
   CollectionHall_89354_Title = {
     Text = "Under the Sands"
@@ -8799,14 +9218,14 @@ These are all that the knights wish to protect.]]
     Text = "When unsure how to respond, just act cute, ah hey~"
   },
   CollectionHall_89355_LockTip = {
-    Text = "Complete Stage 3-14"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\""
   },
   CollectionHall_89355_Title = {Text = "Ehe!"},
   CollectionHall_89356_Desc = {
     Text = "Strategic retreat may be shameful, but it is useful."
   },
   CollectionHall_89356_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Pale Descendant\""
+    Text = "Clear Psyche Deepdive \"Pale Descendant\""
   },
   CollectionHall_89356_Title = {
     Text = "Labyrinth Escape"
@@ -8818,7 +9237,7 @@ The pure white flower blooming in the Abyss stands firmly in front of everyone.
 "Return my mother to me!"]]
   },
   CollectionHall_89357_LockTip = {
-    Text = "Complete Hard Stage 4-12"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\": Hard"
   },
   CollectionHall_89357_Title = {
     Text = "Bittersweet Blossom"
@@ -8827,7 +9246,7 @@ The pure white flower blooming in the Abyss stands firmly in front of everyone.
     Text = "Before she became a cold, living machine, she once possessed a vibrant soul."
   },
   CollectionHall_89358_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Twisted Core\""
+    Text = "Clear Psyche Deepdive \"Twisted Core\""
   },
   CollectionHall_89358_Title = {
     Text = "Clockwork Heart"
@@ -8836,7 +9255,7 @@ The pure white flower blooming in the Abyss stands firmly in front of everyone.
     Text = "The girl, dressed in a single garment, walked on the snow, yearning for a warm embrace."
   },
   CollectionHall_89359_LockTip = {
-    Text = "Complete Stage 3-14"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\""
   },
   CollectionHall_89359_Title = {
     Text = "The Solitary Snow Maiden"
@@ -8845,7 +9264,7 @@ The pure white flower blooming in the Abyss stands firmly in front of everyone.
     Text = "The residents are warm and enthusiastic, mingling with the guests."
   },
   CollectionHall_89360_LockTip = {
-    Text = "Complete Stage 3-14"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\""
   },
   CollectionHall_89360_Title = {
     Text = "\"Hospitable\" Residents"
@@ -8856,7 +9275,7 @@ Heaven has bestowed the esteemed Goddess to take us to His kingdom.
 Praise "Our Lord"!]]
   },
   CollectionHall_89361_LockTip = {
-    Text = "Complete Stage 5-15"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\""
   },
   CollectionHall_89361_Title = {
     Text = "Divine Mother"
@@ -8865,7 +9284,7 @@ Praise "Our Lord"!]]
     Text = "Loyal and brave dogs will formulate their own training schedules, and all it takes to soothe all sorrow and fatigue is a glance of encouragement from you."
   },
   CollectionHall_89362_LockTip = {
-    Text = "Complete Psyche Deepdive: \"A Knight's Wish\""
+    Text = "Clear Psyche Deepdive \"A Knight's Wish\""
   },
   CollectionHall_89362_Title = {
     Text = "Of Pups and Squires"
@@ -8874,7 +9293,7 @@ Praise "Our Lord"!]]
     Text = "The young knight, whose stature fell short of his spear, remained true to every vow sworn to his princess."
   },
   CollectionHall_89363_LockTip = {
-    Text = "Complete Psyche Deepdive: \"A Knight's Wish\""
+    Text = "Clear Psyche Deepdive \"A Knight's Wish\""
   },
   CollectionHall_89363_Title = {
     Text = "Unwavering Oath"
@@ -8886,7 +9305,7 @@ She ignores their greed, their delusions, their struggles, and betrayals.
 She does not sing of fate's reversal; she sings only of the old captain's return.]]
   },
   CollectionHall_89364_LockTip = {
-    Text = "Complete Stage 5-15"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\""
   },
   CollectionHall_89364_Title = {
     Text = "Ghost Ship of Sundered Tides"
@@ -8895,7 +9314,7 @@ She does not sing of fate's reversal; she sings only of the old captain's return
     Text = "Help me... anyone... please save me..."
   },
   CollectionHall_89365_LockTip = {
-    Text = "Complete Hard Stage 3-10"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\": Hard"
   },
   CollectionHall_89365_Title = {
     Text = "A Homeless Child"
@@ -8904,7 +9323,7 @@ She does not sing of fate's reversal; she sings only of the old captain's return
     Text = "O great All-Father, may Your light shine upon us all."
   },
   CollectionHall_89366_LockTip = {
-    Text = "Complete Special Ops: \"The Color of Blood\""
+    Text = "Clear Special Ops: \"The Color of Blood\""
   },
   CollectionHall_89366_Title = {
     Text = "The Pale Saint"
@@ -8913,7 +9332,7 @@ She does not sing of fate's reversal; she sings only of the old captain's return
     Text = "Tides rise, shrieks echo, painful memories surge up, tearing the girl's spirit apart. The black tears flowing from her eyes are her silent cries for help."
   },
   CollectionHall_89367_LockTip = {
-    Text = "Complete Hard Stage 3-10"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\": Hard"
   },
   CollectionHall_89367_Title = {
     Text = "Painful Memories"
@@ -8922,7 +9341,7 @@ She does not sing of fate's reversal; she sings only of the old captain's return
     Text = "No matter how she wrote, she could only leave black remnants on the diary."
   },
   CollectionHall_89368_LockTip = {
-    Text = "Complete Stage 4-16"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\""
   },
   CollectionHall_89368_Title = {
     Text = "Unfallen Snow"
@@ -8933,7 +9352,7 @@ Moonlight spills into the night sky, the waves whispering eternal whispers, and 
 You stand on the misty deck, weaving obscure nocturnes all alone.]]
   },
   CollectionHall_89369_LockTip = {
-    Text = "Complete Stage 5-15"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\""
   },
   CollectionHall_89369_Title = {
     Text = "Eternal Voyage"
@@ -8944,7 +9363,7 @@ These gravestones breathe. Each egg bears an epitaph.
 With hope in their eyes, they stepped reverently into the tightly clustered chambers.]]
   },
   CollectionHall_89370_LockTip = {
-    Text = "Complete Astral Reign 2-18"
+    Text = "Clear Astral Reign Chapter 2 \"Metamorphosis\""
   },
   CollectionHall_89370_Title = {
     Text = "Viscid Gravestones"
@@ -8953,7 +9372,7 @@ With hope in their eyes, they stepped reverently into the tightly clustered cham
     Text = "Elegant fragrance, a myriad of goods, but how many can afford the price set by Lady Daffodil?"
   },
   CollectionHall_89371_LockTip = {
-    Text = "Complete Stage 3-14"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\""
   },
   CollectionHall_89371_Title = {
     Text = "Daffodil's Cottage"
@@ -8962,7 +9381,7 @@ With hope in their eyes, they stepped reverently into the tightly clustered cham
     Text = "Warm hands gently stroke the girl's head, calming her restless heart."
   },
   CollectionHall_89372_LockTip = {
-    Text = "Complete Stage 3-14"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\""
   },
   CollectionHall_89372_Title = {
     Text = "Worry Not, I'm Here"
@@ -8971,7 +9390,7 @@ With hope in their eyes, they stepped reverently into the tightly clustered cham
     Text = "Time is howling, time is roaring, time is chasing those who have failed thrice. Don't try to run, for the outcome is already predetermined."
   },
   CollectionHall_89373_LockTip = {
-    Text = "Complete Hard Stage 4-12"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\": Hard"
   },
   CollectionHall_89373_Title = {
     Text = "Monster of Cause and Effect"
@@ -8982,7 +9401,7 @@ The judgment will not stop; the judgment must be executed.
 Monsters are born from the mirror, with their own flesh and blood as the wick, spreading the fire of purification throughout the world.]]
   },
   CollectionHall_89374_LockTip = {
-    Text = "Complete Special Ops: \"The Color of Blood\" (Hard)"
+    Text = "Complete Special Ops: \"The Color of Blood\": Hard"
   },
   CollectionHall_89374_Title = {
     Text = "Flesh and Flame"
@@ -8993,7 +9412,7 @@ When positions and wills collide, humans often only believe in their own princip
 For most people, what they believe in is the only justice.]]
   },
   CollectionHall_89375_LockTip = {
-    Text = "Complete Stage 4-16"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\""
   },
   CollectionHall_89375_Title = {
     Text = "Opposing Justice"
@@ -9004,7 +9423,7 @@ The meeting came too early, the truth came too late, the shattered soul torn apa
 The two chasing each other through wind and snow finally embrace and weep in the crevice that transcends time.]]
   },
   CollectionHall_89376_LockTip = {
-    Text = "Complete Stage 4-16"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\""
   },
   CollectionHall_89376_Title = {
     Text = "An Unexpected Reunion"
@@ -9015,7 +9434,7 @@ As a lady, one must always maintain elegance!
 Of course, I mean, whatever a lady does is elegant!]]
   },
   CollectionHall_89377_LockTip = {
-    Text = "Complete Stage 5-15"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\""
   },
   CollectionHall_89377_Title = {
     Text = "Lady of the Abyss"
@@ -9024,7 +9443,7 @@ Of course, I mean, whatever a lady does is elegant!]]
     Text = "The warm hearth welcomes every guest. But beware, the night has fierce dogs; do not go outside."
   },
   CollectionHall_89378_LockTip = {
-    Text = "Complete Stage 3-14"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\""
   },
   CollectionHall_89378_Title = {
     Text = "A Town in the Snow"
@@ -9035,7 +9454,7 @@ Behind this door, which can even imprison time, is a mother's final choice to pr
 "I love you, Lily."]]
   },
   CollectionHall_89379_LockTip = {
-    Text = "Complete Hard Stage 4-12"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\": Hard"
   },
   CollectionHall_89379_Title = {
     Text = "Eternal Prison"
@@ -9044,7 +9463,7 @@ Behind this door, which can even imprison time, is a mother's final choice to pr
     Text = "Pursuit, a runaway, a solidified maternal love, and an embrace across life and death."
   },
   CollectionHall_89380_LockTip = {
-    Text = "Complete Stage 4-16"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\""
   },
   CollectionHall_89380_Title = {
     Text = "Shattered Mind Asylum"
@@ -9053,7 +9472,7 @@ Behind this door, which can even imprison time, is a mother's final choice to pr
     Text = "Almighty Lord, please grant me the punishment I deserve."
   },
   CollectionHall_89381_LockTip = {
-    Text = "Complete Special Ops: \"The Color of Blood\""
+    Text = "Clear Special Ops: \"The Color of Blood\""
   },
   CollectionHall_89381_Title = {
     Text = "The Blind Saint"
@@ -9064,7 +9483,7 @@ At that time, the mother turned the pages, telling fairy tales to her child.
 The afternoon warmth flowed through this narrow space across time.]]
   },
   CollectionHall_89382_LockTip = {
-    Text = "Complete Stage 4-16"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\""
   },
   CollectionHall_89382_Title = {
     Text = "Afternoon Fairy Tale"
@@ -9076,7 +9495,7 @@ She slumbers in black cocoon and viscous red, gazing through dreams at distant c
 "It's so cold," she mumbles, "but where did my warmth go?"]]
   },
   CollectionHall_89383_LockTip = {
-    Text = "Complete Astral Reign 2-18"
+    Text = "Clear Astral Reign Chapter 2 \"Metamorphosis\""
   },
   CollectionHall_89383_Title = {
     Text = "Ashen Conjecture"
@@ -9087,7 +9506,7 @@ Sing loudly, sing loudly!
 Let the melted machinery resonate throughout the universe, praising the end named Eternal Darkness!]]
   },
   CollectionHall_89384_LockTip = {
-    Text = "Complete Hard Astral Reign 1-10"
+    Text = "Clear Astral Reign Chapter 1 \"Return to the Big Smoke\" Hard"
   },
   CollectionHall_89384_Title = {
     Text = "Coda of Scorch"
@@ -9096,7 +9515,7 @@ Let the melted machinery resonate throughout the universe, praising the end name
     Text = "Blood and flesh fly, sharp blades dance wildly, monsters sing loudly in incomprehensible words. The only thought left in the raging brain is—capture her, at any cost, capture her."
   },
   CollectionHall_89385_LockTip = {
-    Text = "Complete Hard Stage 3-10"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\": Hard"
   },
   CollectionHall_89385_Title = {
     Text = "Obsessive Madness"
@@ -9105,7 +9524,7 @@ Let the melted machinery resonate throughout the universe, praising the end name
     Text = "Look, the Crimson Moon has risen, and all sinners will be purified."
   },
   CollectionHall_89386_LockTip = {
-    Text = "Complete Special Ops: \"The Color of Blood\""
+    Text = "Clear Special Ops: \"The Color of Blood\""
   },
   CollectionHall_89386_Title = {
     Text = "Bloody Moon"
@@ -9116,7 +9535,7 @@ Merciful Father, I will burn my bone flesh, incinerate my soul, to serve as kind
 Please place all suffering upon me, so those lost children can continue on their path.]]
   },
   CollectionHall_89387_LockTip = {
-    Text = "Complete Special Ops: \"The Color of Blood\" (Hard)"
+    Text = "Complete Special Ops: \"The Color of Blood\": Hard"
   },
   CollectionHall_89387_Title = {
     Text = "Divine Grace"
@@ -9127,7 +9546,7 @@ The Lantern will expel all evil.
 You must repent devoutly, shed every drop of blood, in order to cleanse the sins and ascend to heaven.]]
   },
   CollectionHall_89388_LockTip = {
-    Text = "Complete Special Ops: \"The Color of Blood\""
+    Text = "Clear Special Ops: \"The Color of Blood\""
   },
   CollectionHall_89388_Title = {
     Text = "Eternal Lantern"
@@ -9138,7 +9557,7 @@ You promised me, you all promised me.
 If I cannot save Lemuria, then let's go together and be buried with it!]]
   },
   CollectionHall_89389_LockTip = {
-    Text = "Complete Hard Stage 5-10"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\": Hard"
   },
   CollectionHall_89389_Title = {
     Text = "The Judge of Delusions"
@@ -9147,7 +9566,7 @@ If I cannot save Lemuria, then let's go together and be buried with it!]]
     Text = "A true knight, if they cannot bring victory, should die in front of the protector."
   },
   CollectionHall_89390_LockTip = {
-    Text = "Complete Psyche Deepdive: \"A Knight's Wish\" (Hard)"
+    Text = "Clear Psyche Deepdive \"A Knight's Wish\": Hard"
   },
   CollectionHall_89390_Title = {
     Text = "Unyielding Silhouette"
@@ -9158,7 +9577,7 @@ The collapsing notes dance, and the crumbled reality roars.
 Not even the dream's tendrils reach this place.]]
   },
   CollectionHall_89391_LockTip = {
-    Text = "Complete Astral Reign 1-14"
+    Text = "Clear Astral Reign Chapter 1 \"Return to the Big Smoke\""
   },
   CollectionHall_89391_Title = {
     Text = "A Collapsed Partita"
@@ -9167,7 +9586,7 @@ Not even the dream's tendrils reach this place.]]
     Text = "The lady of the Abyss is determined to carry out her will and pursue the unreachable freedom."
   },
   CollectionHall_89392_LockTip = {
-    Text = "Complete Hard Stage 5-10"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\": Hard"
   },
   CollectionHall_89392_Title = {
     Text = "Prophecy Defiance"
@@ -9176,7 +9595,7 @@ Not even the dream's tendrils reach this place.]]
     Text = "I will take you back, back to meet the \"master,\" only thus..."
   },
   CollectionHall_89393_LockTip = {
-    Text = "Complete Stage 3-14"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\""
   },
   CollectionHall_89393_Title = {
     Text = "Kin in Blood"
@@ -9185,14 +9604,14 @@ Not even the dream's tendrils reach this place.]]
     Text = "Your enemy is not one but many. A chorus of linked souls, pulling, resisting, beckoning. Lay down your useless self. Let your blind, stubborn mind join the collective that has never known loneliness."
   },
   CollectionHall_89394_LockTip = {
-    Text = "Complete Hard Astral Reign 2-12"
+    Text = "Clear Astral Reign Chapter 2 \"Metamorphosis\" Hard"
   },
   CollectionHall_89394_Title = {Text = "Hive Will"},
   CollectionHall_89395_Desc = {
     Text = "Child, would you do me a favor?"
   },
   CollectionHall_89395_LockTip = {
-    Text = "Complete Special Ops: \"The Color of Blood\""
+    Text = "Clear Special Ops: \"The Color of Blood\""
   },
   CollectionHall_89395_Title = {
     Text = "Selfless Benevolence"
@@ -9203,7 +9622,7 @@ Take my hand. Accept the flower that never withers, plucked from memory.
 Do not look back. We will arrive at last, before the shining silver gateway.]]
   },
   CollectionHall_89396_LockTip = {
-    Text = "Complete Astral Reign 2-18"
+    Text = "Clear Astral Reign Chapter 2 \"Metamorphosis\""
   },
   CollectionHall_89396_Title = {
     Text = "The Pull Within"
@@ -9212,7 +9631,7 @@ Do not look back. We will arrive at last, before the shining silver gateway.]]
     Text = "Things produced here are no ordinary industrial products."
   },
   CollectionHall_89397_LockTip = {
-    Text = "Complete Astral Reign 1-14"
+    Text = "Clear Astral Reign Chapter 1 \"Return to the Big Smoke\""
   },
   CollectionHall_89397_Title = {
     Text = "The Mind's Foundry"
@@ -9223,7 +9642,7 @@ The black doomsday in the far sky resembles a hole in the heavens.
 That is a totem from the unrevealed lands.]]
   },
   CollectionHall_89398_LockTip = {
-    Text = "Complete Astral Reign 1-14"
+    Text = "Clear Astral Reign Chapter 1 \"Return to the Big Smoke\""
   },
   CollectionHall_89398_Title = {
     Text = "Eclipse Glyph"
@@ -9232,7 +9651,7 @@ That is a totem from the unrevealed lands.]]
     Text = "Gray mist shrouds the black sun, dust fills the mouth and nose.\nDo not breathe through your mouth—hope has been buried before this."
   },
   CollectionHall_89399_LockTip = {
-    Text = "Complete Astral Reign 1-14"
+    Text = "Clear Astral Reign Chapter 1 \"Return to the Big Smoke\""
   },
   CollectionHall_89399_Title = {
     Text = "Choking Soot"
@@ -9243,7 +9662,7 @@ Open your cranial cavity and resonate with the countless brain vats.
 The answer may be hidden within.]]
   },
   CollectionHall_89400_LockTip = {
-    Text = "Complete Hard Astral Reign 1-10"
+    Text = "Clear Astral Reign Chapter 1 \"Return to the Big Smoke\" Hard"
   },
   CollectionHall_89400_Title = {
     Text = "Skull Resonance"
@@ -9252,7 +9671,7 @@ The answer may be hidden within.]]
     Text = "Winter, the witch, the children, and a snow that never ends."
   },
   CollectionHall_89401_LockTip = {
-    Text = "Complete Stage 3-14"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\""
   },
   CollectionHall_89401_Title = {
     Text = "Wintering of Shadowfen"
@@ -9261,7 +9680,7 @@ The answer may be hidden within.]]
     Text = "Strange whispers reverberate in the air, as black slime devours the offerings, waiting for the return of the God from ancient times."
   },
   CollectionHall_89402_LockTip = {
-    Text = "Complete Stage 4-16"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\""
   },
   CollectionHall_89402_Title = {
     Text = "Polar Altar"
@@ -9273,7 +9692,7 @@ It was pale and weak, yet incredibly warm, filled with power.
 May this faint light erase your suffering and soothe your heart, my child.]]
   },
   CollectionHall_89403_LockTip = {
-    Text = "Complete Special Ops: \"The Color of Blood\" (Hard)"
+    Text = "Complete Special Ops: \"The Color of Blood\": Hard"
   },
   CollectionHall_89403_Title = {
     Text = "Pale Fire of Salvation"
@@ -9282,7 +9701,7 @@ May this faint light erase your suffering and soothe your heart, my child.]]
     Text = "The train suddenly stopped, and the twins came following the bloodline scent."
   },
   CollectionHall_89404_LockTip = {
-    Text = "Complete Stage 3-14"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\""
   },
   CollectionHall_89404_Title = {
     Text = "A Sudden Brake"
@@ -9293,7 +9712,7 @@ O my Lord, I have followed the prophecy and waited for ten thousand years, yet w
 I should continue to pray, but forgive me, I can no longer wait.]]
   },
   CollectionHall_89405_LockTip = {
-    Text = "Complete Stage 5-15"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\""
   },
   CollectionHall_89405_Title = {
     Text = "A Million Prayers"
@@ -9304,7 +9723,7 @@ The lowly thief stole the power of the king, attempting to obstruct the great ri
 The disrespectful counterfeit must pay with death!]]
   },
   CollectionHall_89406_LockTip = {
-    Text = "Complete Hard Stage 5-10"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\": Hard"
   },
   CollectionHall_89406_Title = {
     Text = "Blasphemous Oath"
@@ -9313,7 +9732,7 @@ The disrespectful counterfeit must pay with death!]]
     Text = "Within the dense, sunless fog, I walk alone toward an unknown road.\nFrom that mist I gathered dust, blood, and flame—and with them, quieted the tears of the lonely, the lost, the grief-stricken.\nYet I walk unafraid, for the eternal sun watches over me still."
   },
   CollectionHall_89407_LockTip = {
-    Text = "Complete Astral Reign 2-18"
+    Text = "Clear Astral Reign Chapter 2 \"Metamorphosis\""
   },
   CollectionHall_89407_Title = {
     Text = "I Tread What Must Be"
@@ -9322,7 +9741,7 @@ The disrespectful counterfeit must pay with death!]]
     Text = "Children have all heard the rule: Do not look directly at the Sun. Even though He has fallen, that rule remains inviolate."
   },
   CollectionHall_89408_LockTip = {
-    Text = "Complete Astral Reign 1-14"
+    Text = "Clear Astral Reign Chapter 1 \"Return to the Big Smoke\""
   },
   CollectionHall_89408_Title = {
     Text = "Dawn of the Black Sun"
@@ -9331,7 +9750,7 @@ The disrespectful counterfeit must pay with death!]]
     Text = "Welcome to Doctor Clementine's private sanatorium. Follow the doctor's guidance, unleash the pain in your mind, and move toward ultimate recovery."
   },
   CollectionHall_89409_LockTip = {
-    Text = "Complete Astral Reign 2-18"
+    Text = "Clear Astral Reign Chapter 2 \"Metamorphosis\""
   },
   CollectionHall_89409_Title = {
     Text = "Dream of Myriad Hive"
@@ -9340,17 +9759,17 @@ The disrespectful counterfeit must pay with death!]]
     Text = "The past glory has already passed, leaving only the ruins in memory."
   },
   CollectionHall_89410_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Pale Descendant\""
+    Text = "Clear Psyche Deepdive \"Pale Descendant\""
   },
   CollectionHall_89410_Title = {Text = "Past Glow"},
   CollectionHall_89411_Desc = {
     Text = "You sank into the abyss. From your pocket fluttered her final message—and in the infinite dark, a single flicker of light revealed itself."
   },
   CollectionHall_89411_LockTip = {
-    Text = "Complete Hard Astral Reign 2-12"
+    Text = "Clear Astral Reign Chapter 2 \"Metamorphosis\" Hard"
   },
   CollectionHall_89411_Title = {
-    Text = "The Husk Breaks"
+    Text = "Chrysalis Break"
   },
   CollectionHall_89412_Desc = {
     Text = [[
@@ -9358,7 +9777,7 @@ Who once stood before you now follows behind.
 Still, you believe: if you run with all you are, then waiting at the end of time itself will be those familiar, warm hands.]]
   },
   CollectionHall_89412_LockTip = {
-    Text = "Complete Hard Astral Reign 2-12"
+    Text = "Clear Astral Reign Chapter 2 \"Metamorphosis\" Hard"
   },
   CollectionHall_89412_Title = {
     Text = "Choice That Holds"
@@ -9367,7 +9786,7 @@ Still, you believe: if you run with all you are, then waiting at the end of time
     Text = "Though the attack on the subway is unfortunate, it is just right as an after-show to satisfy the girl's curiosity."
   },
   CollectionHall_89413_LockTip = {
-    Text = "Complete Stage 3-14"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\""
   },
   CollectionHall_89413_Title = {
     Text = "Tunnel Adventure"
@@ -9376,7 +9795,7 @@ Still, you believe: if you run with all you are, then waiting at the end of time
     Text = "Heroes and the princess run under the night sky, the gravel beneath their feet tells the joy of life. That heart, sealed for a thousand years, slowly begins to beat with the passage of a shooting star."
   },
   CollectionHall_89414_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Pale Descendant\" (Hard)"
+    Text = "Clear Psyche Deepdive \"Pale Descendant\": Hard"
   },
   CollectionHall_89414_Title = {
     Text = "Meteor Shower for Two"
@@ -9385,14 +9804,14 @@ Still, you believe: if you run with all you are, then waiting at the end of time
     Text = "You need not speak. The moment you arrive, the truest aid will find you.\nA smiling guide has extended her hand—she will lead you into the thickets of your own soul, deeper than you have ever dared to see."
   },
   CollectionHall_89415_LockTip = {
-    Text = "Complete Astral Reign 2-18"
+    Text = "Clear Astral Reign Chapter 2 \"Metamorphosis\""
   },
   CollectionHall_89415_Title = {Text = "The Mind"},
   CollectionHall_89416_Desc = {
     Text = "When the first ray of morning light entered the Maze, the Princess of the Arachnids, who had slumbered for a thousand years, greeted her final Acolyte."
   },
   CollectionHall_89416_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Pale Descendant\""
+    Text = "Clear Psyche Deepdive \"Pale Descendant\""
   },
   CollectionHall_89416_Title = {
     Text = "Cambrian Dawn"
@@ -9401,7 +9820,7 @@ Still, you believe: if you run with all you are, then waiting at the end of time
     Text = "A genius's thought process is always somewhat winding, intricate, and different, but that is precisely what makes her adorable, isn't it?"
   },
   CollectionHall_89417_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Twisted Core\""
+    Text = "Clear Psyche Deepdive \"Twisted Core\""
   },
   CollectionHall_89417_Title = {
     Text = "Prodigy's Faux Pas"
@@ -9410,7 +9829,7 @@ Still, you believe: if you run with all you are, then waiting at the end of time
     Text = "Come play a game with me, don't worry, it's not that dangerous, just to pass the boring time."
   },
   CollectionHall_89418_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Pale Descendant\""
+    Text = "Clear Psyche Deepdive \"Pale Descendant\""
   },
   CollectionHall_89418_Title = {
     Text = "A Boring Game"
@@ -9419,7 +9838,7 @@ Still, you believe: if you run with all you are, then waiting at the end of time
     Text = "The phantasmal tide, woven into a curtain under the celestial pull, is trodden upon by the eerie beings walking upon the waves."
   },
   CollectionHall_89419_LockTip = {
-    Text = "Complete Stage 5-15"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\""
   },
   CollectionHall_89419_Title = {
     Text = "Ethereal Sea Tides"
@@ -9428,13 +9847,13 @@ Still, you believe: if you run with all you are, then waiting at the end of time
     Text = "The Lord is supreme, the Lord's authority is boundless, the Lord sits aloof in splendor, lonely, overlooking his realm."
   },
   CollectionHall_89420_LockTip = {
-    Text = "Complete Stage 5-15"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\""
   },
   CollectionHall_89420_Title = {
     Text = "King in the Abyss"
   },
   CollectionHall_89706_Desc = {
-    Text = "Orphan of unknown origin, Corposant was taken in by crew members since the beginning of her memory and lived aboard a ship.\nBecause of this experience, Corposant has harbored a deep longing and curiosity for the Deep Sea since childhood.\nWhen she grew up, she naturally chose a career related to the Deep Sea and ships—pilot.\nFrom then on, the maiden who loves the Deep Sea would eternally drift upon the waves, guiding ships beneath a canopy of stars.\nShe was \"born\" upon the sea, upon the ship.\nShe also fears no \"death\" upon the sea, upon her ship.\nThis is how she is destined to live."
+    Text = "<Title:Introduction>\nOrphan of unknown origin, Corposant was taken in by crew members since the beginning of her memory and lived aboard a ship.\nBecause of this experience, Corposant has harbored a deep longing and curiosity for the Deep Sea since childhood.\nWhen she grew up, she naturally chose a career related to the Deep Sea and ships—pilot.\nFrom then on, the maiden who loves the Deep Sea would eternally drift upon the waves, guiding ships beneath a canopy of stars.\nShe was \"born\" upon the sea, upon the ship.\nShe also fears no \"death\" upon the sea, upon her ship.\nThis is how she is destined to live."
   },
   CollectionHall_89706_LockTip = {
     Text = "Awaken \"Corposant\""
@@ -9444,7 +9863,7 @@ Still, you believe: if you run with all you are, then waiting at the end of time
     Text = "Slaughter, hatred, madness, and pain; the battlefield never lacks these. When you bet your life on the monster's poker table, you ought to think about what kind of crimson vortex it will cause."
   },
   CollectionHall_89968_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Blood and Sand\""
+    Text = "Clear Psyche Deepdive \"Blood and Sand\""
   },
   CollectionHall_89968_Title = {
     Text = "Crimson Snare"
@@ -9455,7 +9874,7 @@ According to legend, the navigator will transform into a blue and white flash ab
 When she ignited her life at the very top of the mast, did she see the path of hope returning?]]
   },
   CollectionHall_89969_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Final Steersmanship\""
+    Text = "Clear Psyche Deepdive \"Final Steersmanship\""
   },
   CollectionHall_89969_Title = {
     Text = "St. Elmo's Fire"
@@ -9464,7 +9883,7 @@ When she ignited her life at the very top of the mast, did she see the path of h
     Text = "She was born into a fate of hatred, bloodshed, and endless conflict. When she abandoned all tender illusions and chose to take up the knife and gun, fate's triumphal song had already begun to play for her. She was destined to become a warrior, washing away her hatred with her enemies' blood, then living a life that may not be glorious, but is fearless and without regret."
   },
   CollectionHall_89970_LockTip = {
-    Text = "Complete Special Ops: \"Elworth's Returnee\""
+    Text = "Clear Special Ops: \"Elworth's Returnee\""
   },
   CollectionHall_89970_Title = {
     Text = "Vengeance in Crimson"
@@ -9476,7 +9895,7 @@ The strongest warrior stands on the battlefield about to sink into the night, re
 Countless screaming vultures rise, blocking the last rays of sunlight. In the great eastern expedition, the desert is filled with the undead, accompanying him in his burial.]]
   },
   CollectionHall_89971_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Blood and Sand\" (Hard)"
+    Text = "Clear Psyche Deepdive \"Blood and Sand\": Hard"
   },
   CollectionHall_89971_Title = {
     Text = "Bloodied Sunset"
@@ -9487,7 +9906,7 @@ If this world has fallen into darkness, then I will be the last torch.
 If there is no more justice among the crowd, then I will speak for the weakest.]]
   },
   CollectionHall_89972_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Final Steersmanship\""
+    Text = "Clear Psyche Deepdive \"Final Steersmanship\""
   },
   CollectionHall_89972_Title = {
     Text = "Beacon in the Endless Night"
@@ -9500,7 +9919,7 @@ She has no regrets, for she has understood the true meaning of fighting in this 
 She is not alone; the blade in her hand reflects, the wild face of another self.]]
   },
   CollectionHall_89973_LockTip = {
-    Text = "Complete Special Ops: \"Elworth's Returnee\" (Hard)"
+    Text = "Complete Special Ops: \"Elworth's Returnee\": Hard"
   },
   CollectionHall_89973_Title = {
     Text = "Question the Mountains"
@@ -9512,7 +9931,7 @@ Our navigator has climbed the mast, and the colorful flag flies high.
 Set sail, set sail, in the direction she points, we shall set sail!]]
   },
   CollectionHall_89974_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Final Steersmanship\""
+    Text = "Clear Psyche Deepdive \"Final Steersmanship\""
   },
   CollectionHall_89974_Title = {
     Text = "Navigator's Diary"
@@ -9524,7 +9943,7 @@ The song that has been passed down through generations acts like a lullaby in a 
 The bright flags flutter in the wind; her flesh may crumble, rot, or sink into the deep sea, but her soul will surely stand upon her ship, sending forth eternal light toward the stars and the sea.]]
   },
   CollectionHall_89975_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Final Steersmanship\""
+    Text = "Clear Psyche Deepdive \"Final Steersmanship\""
   },
   CollectionHall_89975_Title = {
     Text = "Elegy of the Coxwain"
@@ -9535,7 +9954,7 @@ In the desert, the wind and sand are relentless guests, as the swirling grit fil
 Only the beasts that crave flesh search delicately in the wind for the sweet feast.]]
   },
   CollectionHall_89976_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Blood and Sand\""
+    Text = "Clear Psyche Deepdive \"Blood and Sand\""
   },
   CollectionHall_89976_Title = {
     Text = "Beast of the Yellow Sands"
@@ -9544,7 +9963,7 @@ Only the beasts that crave flesh search delicately in the wind for the sweet fea
     Text = "The desert sun is unlike any other—pale, glaring, and fierce, it never shows a gentle side. A beast that knows only its scorching light cannot imagine the warm spring you describe. Go then, go, and find that gentle sun for him."
   },
   CollectionHall_89977_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Blood and Sand\""
+    Text = "Clear Psyche Deepdive \"Blood and Sand\""
   },
   CollectionHall_89977_Title = {
     Text = "Blood and Sand of No Return"
@@ -9559,7 +9978,7 @@ One day she may triumph, or she may fall forever on the battlefield, but even at
 To prevent losing everything again, this time she chooses to raise the sword of protection before seeking revenge, heading alone to her battlefield.]]
   },
   CollectionHall_89978_LockTip = {
-    Text = "Complete Special Ops: \"Elworth's Returnee\""
+    Text = "Clear Special Ops: \"Elworth's Returnee\""
   },
   CollectionHall_89978_Title = {
     Text = "For the Promised Tomorrow"
@@ -9586,7 +10005,7 @@ To prevent losing everything again, this time she chooses to raise the sword of 
     Text = "Beyond the Skies: Part I"
   },
   CollectionHall_90416_Desc = {
-    Text = "One of a series of experiments cultivated by the Church of the Lightbearers, who luckily survived being discarded into the waste heap due to being born as twins.\nRaised alongside his younger brother Pollux as Divus from childhood, he underwent strict discipline and was constantly indoctrinated with the theology of the Lightbearer. The only exposure to the outside world was a beautifully crafted, heavy manuscript offered by a believer.\nAs a youth, after his brother underwent a cruel transformation ritual by the Church, the two decided to escape together in search of freedom, but were quickly recaptured.\nHe was submerged in the Dissolution pool known as the \"Pool of Sin,\" where the Sin-Effacement Rite was used to heal his wounds, enduring prolonged torment.\nUltimately, he was forgotten by everyone except Juliette—including Pollux—and his relationship with his brother grew strained.\nSince then, he has remained in dormancy, outwardly feigning obedience to the Church while never abandoning his obsession to escape with his brother again, patiently awaiting another chance to regain freedom."
+    Text = "<Title:Introduction>\nOne of a series of experiments cultivated by the Church of the Lightbearers, who luckily survived being discarded into the waste heap due to being born as twins.\nRaised alongside his younger brother Pollux as Divus from childhood, he underwent strict discipline and was constantly indoctrinated with the theology of the Lightbearer. The only exposure to the outside world was a beautifully crafted, heavy manuscript offered by a believer.\nAs a youth, after his brother underwent a cruel transformation ritual by the Church, the two decided to escape together in search of freedom, but were quickly recaptured.\nHe was submerged in the Dissolution pool known as the \"Pool of Sin,\" where the Sin-Effacement Rite was used to heal his wounds, enduring prolonged torment.\nUltimately, he was forgotten by everyone except Juliette—including Pollux—and his relationship with his brother grew strained.\nSince then, he has remained in dormancy, outwardly feigning obedience to the Church while never abandoning his obsession to escape with his brother again, patiently awaiting another chance to regain freedom."
   },
   CollectionHall_90416_LockTip = {
     Text = "Awaken \"Castor\""
@@ -9599,7 +10018,7 @@ To prevent losing everything again, this time she chooses to raise the sword of 
     Text = "The Great Conquering: Divine Predation"
   },
   CollectionHall_94553_Desc = {
-    Text = "Pollux was one of the artificial twin test subjects created by the Church of the Lightbearers for a divine incarnation ritual. Just as they were deemed failures and about to be ruthlessly disposed of, Pollux was miraculously born, splitting from his brother's very flesh and blood.\nThis fierce, desperate attachment to life was not a blessing. It merely changed their destiny from a short-lived tragedy to a far more protracted one.\nPerhaps due to the mystery of their twin nature, his skin tone and personality were the complete opposite of his brother's. As the more lively and clever twin, he constantly engaged in mischievous behaviors that defied their strict indoctrination, much like a naughty boy in a normal family—that is, until he was selected to be a vessel for the divine and subjected to regular, painful, and bloody \"Divine Transformation\" rituals.\nUnable to endure the agonizing and hopeless fate, he pleaded and schemed with his brother. Over several years, they used a secret code to plan their escape and finally broke through numerous obstacles.\nHowever, their freedom was short-lived. They were soon captured by the Church's pursuers. Juliette ordered that his wings of freedom be clipped, and he was subjected to extreme brainwashing. This ultimately made him completely forget his brother and instead enjoy the feeling of being a revered figure, a Divus.\nAfter his second escape, Pollux recovered his memories due to his brother's death and the effects of the incarnation ritual. His \"Sacred Heart\" was ignited by hatred and rage, and he set his life on a new course: confronting and destroying the Church of the Lightbearers."
+    Text = "<Title:Introduction>\nPollux was one of the artificial twin test subjects created by the Church of the Lightbearers for a divine incarnation ritual. Just as they were deemed failures and about to be ruthlessly disposed of, Pollux was miraculously born, splitting from his brother's very flesh and blood.\nThis fierce, desperate attachment to life was not a blessing. It merely changed their destiny from a short-lived tragedy to a far more protracted one.\nPerhaps due to the mystery of their twin nature, his skin tone and personality were the complete opposite of his brother's. As the more lively and clever twin, he constantly engaged in mischievous behaviors that defied their strict indoctrination, much like a naughty boy in a normal family—that is, until he was selected to be a vessel for the divine and subjected to regular, painful, and bloody \"Divine Transformation\" rituals.\nUnable to endure the agonizing and hopeless fate, he pleaded and schemed with his brother. Over several years, they used a secret code to plan their escape and finally broke through numerous obstacles.\nHowever, their freedom was short-lived. They were soon captured by the Church's pursuers. Juliette ordered that his wings of freedom be clipped, and he was subjected to extreme brainwashing. This ultimately made him completely forget his brother and instead enjoy the feeling of being a revered figure, a Divus.\nAfter his second escape, Pollux recovered his memories due to his brother's death and the effects of the incarnation ritual. His \"Sacred Heart\" was ignited by hatred and rage, and he set his life on a new course: confronting and destroying the Church of the Lightbearers."
   },
   CollectionHall_94553_LockTip = {
     Text = "Clear Dreamscape \"Beyond the Horizon: II\""
@@ -9612,7 +10031,7 @@ Yet he did not know an invisible thread had always been tied to his foot. Even i
 And now, the string was tightening.]]
   },
   CollectionHall_95436_LockTip = {
-    Text = "Complete Dreamscape: \"Beyond the Skies: Part I\""
+    Text = "Clear Dreamscape: \"Beyond the Skies: Part I\""
   },
   CollectionHall_95436_Title = {
     Text = "A Pitiful Kite"
@@ -9621,7 +10040,7 @@ And now, the string was tightening.]]
     Text = "You saw that face—gentle, serene, unbearably beautiful.\nIt dissolves like mist in memory, yet you'll always remember the soft glow of dawn after that endless night of rain."
   },
   CollectionHall_95437_LockTip = {
-    Text = "Complete Special Ops: \"Phantom of the Rainy Town\""
+    Text = "Clear Special Ops: \"Phantom of the Rainy Town\""
   },
   CollectionHall_95437_Title = {
     Text = "In the Depths of the Rain Mist"
@@ -9632,7 +10051,7 @@ To be a cat, just a cat, pressed into sun-warmed laps. To stay always by her bel
 No shadows, no voices, only love and the safety of smallness. But dreams are glass, and glass was made to break.]]
   },
   CollectionHall_95438_LockTip = {
-    Text = "Complete Special Ops: \"Serene Fission\""
+    Text = "Clear Special Ops: \"Serene Fission\""
   },
   CollectionHall_95438_Title = {
     Text = "The Cat's Only Wish"
@@ -9643,7 +10062,7 @@ Even if the world turns to ash, even if everything is dissolved in D-slime, the 
 In there, everything is as it was. Only laughter. Only joy.]]
   },
   CollectionHall_95439_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Eadem Omnia\" (Hard)"
+    Text = "Clear Psyche Deepdive \"Eadem Omnia\": Hard"
   },
   CollectionHall_95439_Title = {
     Text = "Sinking in Rotten Bliss"
@@ -9657,7 +10076,7 @@ And in that year's first true storm, another one of "her" came home.
 Sweet dreams, snowflake. Sweet dreams, "24."]]
   },
   CollectionHall_95440_LockTip = {
-    Text = "Complete Special Ops: \"Serene Fission\""
+    Text = "Clear Special Ops: \"Serene Fission\""
   },
   CollectionHall_95440_Title = {
     Text = "Sweet Dreams, Snowflake"
@@ -9671,7 +10090,7 @@ You surrender breath willingly, drowning, drowning... Drowning with her in this 
 It is the ocean's miracle. It is your warm, blue homeland.]]
   },
   CollectionHall_95441_LockTip = {
-    Text = "Clear Psyche Deepdive: \"Melodic Sculpting\""
+    Text = "Clear Psyche Deepdive \"Melodic Sculpting\""
   },
   CollectionHall_95441_Title = {
     Text = "The Alabaster Palace"
@@ -9680,7 +10099,7 @@ It is the ocean's miracle. It is your warm, blue homeland.]]
     Text = "Ding ding——The little train departs!\nLet me take my friends to the eternal kingdom of joyous fairy tales without pain."
   },
   CollectionHall_95442_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Eadem Omnia\""
+    Text = "Clear Psyche Deepdive \"Eadem Omnia\""
   },
   CollectionHall_95442_Title = {
     Text = "Childish Delirium"
@@ -9692,7 +10111,7 @@ Rainwater, dead leaves, and the narcotic perfume of night-blooming flowers. You 
 She offers no explanations. The fog thickens, and you fall into her ashen dream.]]
   },
   CollectionHall_95443_LockTip = {
-    Text = "Complete Special Ops: \"Phantom of the Rainy Town\""
+    Text = "Clear Special Ops: \"Phantom of the Rainy Town\""
   },
   CollectionHall_95443_Title = {
     Text = "The Suspect"
@@ -9705,7 +10124,7 @@ She is lucky: her long wandering is over. She clutches warm memories like bones 
 Now she takes her kindred by the hand, guiding this trembling lost soul into the quiet darkness of dreams.]]
   },
   CollectionHall_95444_LockTip = {
-    Text = "Complete Special Ops: \"Phantom of the Rainy Town\" (Hard)"
+    Text = "Complete Special Ops: \"Phantom of the Rainy Town\": Hard"
   },
   CollectionHall_95444_Title = {
     Text = "A Beast's Dream"
@@ -9718,7 +10137,7 @@ Fate is a pitiless scribe, and life inks its pages bitter. I am small beneath th
 The questions coil like smoke, but the mirror refuses answers.]]
   },
   CollectionHall_95445_LockTip = {
-    Text = "Complete Special Ops: \"Serene Fission\""
+    Text = "Clear Special Ops: \"Serene Fission\""
   },
   CollectionHall_95445_Title = {Text = "Answer Me"},
   CollectionHall_95446_Desc = {
@@ -9727,7 +10146,7 @@ The questions coil like smoke, but the mirror refuses answers.]]
 Has your gaze grown brighter? Your movements more vivid? Or has this mediocre shell welcomed a new soul?]]
   },
   CollectionHall_95446_LockTip = {
-    Text = "Clear Psyche Deepdive: \"Melodic Sculpting\""
+    Text = "Clear Psyche Deepdive \"Melodic Sculpting\""
   },
   CollectionHall_95446_Title = {
     Text = "Soul Transference"
@@ -9736,7 +10155,7 @@ Has your gaze grown brighter? Your movements more vivid? Or has this mediocre sh
     Text = "Whether snow falls, rain weeps, sun blazes, or clouds brood—today, like all days, the river moves on, silent, untroubled."
   },
   CollectionHall_95447_LockTip = {
-    Text = "Complete Special Ops: \"Serene Fission\""
+    Text = "Clear Special Ops: \"Serene Fission\""
   },
   CollectionHall_95447_Title = {
     Text = "Still the River Flows"
@@ -9745,7 +10164,7 @@ Has your gaze grown brighter? Your movements more vivid? Or has this mediocre sh
     Text = "The tide roars. The skulls scream.\nA thousand eyes fix upon you. A thousand mouths curse your name.\nThey will drown you. They will devour you.\nYou squeeze your eyes shut in terror—and when you open them, they surround you."
   },
   CollectionHall_95448_LockTip = {
-    Text = "Complete Special Ops: \"Phantom of the Rainy Town\""
+    Text = "Clear Special Ops: \"Phantom of the Rainy Town\""
   },
   CollectionHall_95448_Title = {
     Text = "Sea of Skulls"
@@ -9754,7 +10173,7 @@ Has your gaze grown brighter? Your movements more vivid? Or has this mediocre sh
     Text = "She promised to take you home. Together.\n—In eternal form, to that quiet homeland of miracles and beauty."
   },
   CollectionHall_95449_LockTip = {
-    Text = "Clear Psyche Deepdive: \"Melodic Sculpting\""
+    Text = "Clear Psyche Deepdive \"Melodic Sculpting\""
   },
   CollectionHall_95449_Title = {
     Text = "Art of Corallization"
@@ -9763,7 +10182,7 @@ Has your gaze grown brighter? Your movements more vivid? Or has this mediocre sh
     Text = "That Esteemed Guest once gazed at Castor's hopeful back beneath the moonlight, softly whispering a prophecy: \"He will walk out, and he will struggle desperately in the storm. Yet what lifts him to fly will also bring him crashing down.\""
   },
   CollectionHall_95450_LockTip = {
-    Text = "Complete Dreamscape: \"Beyond the Skies: Part I\""
+    Text = "Clear Dreamscape: \"Beyond the Skies: Part I\""
   },
   CollectionHall_95450_Title = {
     Text = "Eye of the Tempest"
@@ -9776,7 +10195,7 @@ Her scorching love preserves you: a flawless masterpiece in flesh.
 She embraces you, lifts your marble-cold fingers. Together you'll return home, where art reigns eternal.]]
   },
   CollectionHall_95451_LockTip = {
-    Text = "Clear Psyche Deepdive: \"Melodic Sculpting: Hard\""
+    Text = "Clear Psyche Deepdive \"Melodic Sculpting\": Hard"
   },
   CollectionHall_95451_Title = {
     Text = "Death by Beauty"
@@ -9788,7 +10207,7 @@ From then on, we have talked, played, and rejoiced freely, destined to become th
 In this city full of dissolution and deathly silence.]]
   },
   CollectionHall_95452_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Eadem Omnia\""
+    Text = "Clear Psyche Deepdive \"Eadem Omnia\""
   },
   CollectionHall_95452_Title = {
     Text = "Let's All Be Friends!"
@@ -9797,7 +10216,7 @@ In this city full of dissolution and deathly silence.]]
     Text = "Come home, brave one. Come home, coward. Clever girl, foolish child, warrior and waif—every one of me, come home, come home.\nLet every splintered heart dissolve: the joyous, the grieving, the furious, the aching, the so very tired.\nWe are together.\nAlways and forever, they stay together."
   },
   CollectionHall_95453_LockTip = {
-    Text = "Complete Special Ops: \"Serene Fission\" (Hard)"
+    Text = "Complete Special Ops: \"Serene Fission\": Hard"
   },
   CollectionHall_95453_Title = {
     Text = "Every One of Her"
@@ -9806,7 +10225,7 @@ In this city full of dissolution and deathly silence.]]
     Text = "The void within her shattered soul can only be filled by the most innocent of fables. One day, she will bid farewell to pain and return to the joyful homeland of her fairy tales."
   },
   CollectionHall_95454_LockTip = {
-    Text = "Complete Psyche Deepdive: \"Eadem Omnia\""
+    Text = "Clear Psyche Deepdive \"Eadem Omnia\""
   },
   CollectionHall_95454_Title = {
     Text = "Innocent Horror Fairytale"
@@ -9815,7 +10234,7 @@ In this city full of dissolution and deathly silence.]]
     Text = "The alleyways coiled like serpents in the gloom, narrow and suffocating, their cobbled stones steeped in the echoes of fate's cruel whims. Reunions, quarrels, partings—even violence, cruelty, and murder.\nFortunately, today's tale did not descend into the latter bloodshed. But who could say that the former did not lead to a tragedy far more profound?"
   },
   CollectionHall_95455_LockTip = {
-    Text = "Complete Dreamscape: \"Beyond the Skies: Part I\""
+    Text = "Clear Dreamscape: \"Beyond the Skies: Part I\""
   },
   CollectionHall_95455_Title = {
     Text = "The Dark Alley"
@@ -9827,7 +10246,7 @@ In this city full of dissolution and deathly silence.]]
     Text = "Summer under Black Sun"
   },
   CollectionHall_95981_LockTip = {
-    Text = "Clear Event: \"Necrotic Aesthetics: Soulfeast\""
+    Text = "Clear Event: \"Necrotic Aesthetics: Soulsfeast\""
   },
   CollectionHall_95981_Title = {
     Text = "Necrotic Aesthetics: Soulsfeast"
@@ -9874,7 +10293,7 @@ In this city full of dissolution and deathly silence.]]
     Text = "Clear Event: \"If Life Was As Usual: New Thing Under the Sun\""
   },
   CollectionHall_97896_Title = {
-    Text = "If everything is as usual"
+    Text = "If Life Was As Usual"
   },
   CollectionHall_98502_LockTip = {
     Text = "Clear any stage in Psyche Deepdive: \"Everburning Vex\""
@@ -9889,7 +10308,7 @@ His hair flutters in the wind, his bones and blood his solemn proclamation. With
 The sea freezes in that instant, an inverted glacier suspended beneath the full moon. Everything falls silent, and peace returns to his kingdom.]]
   },
   CollectionHall_98636_LockTip = {
-    Text = "Complete Hard Astral Reign 3-10"
+    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\": Hard"
   },
   CollectionHall_98636_Title = {
     Text = "Full Moon Sacrifice"
@@ -9898,7 +10317,7 @@ The sea freezes in that instant, an inverted glacier suspended beneath the full 
     Text = "To cook the deceased is a solemn art.\nWith dining knife and spatula, he inquires about unfinished last words; with water and fire, he fulfills final wishes.\nEvery memory—awkward, painful, bitter—will transform into a brilliant and fragrant dish, for people to taste and cherish."
   },
   CollectionHall_98637_LockTip = {
-    Text = "Complete Astral Reign 3-11"
+    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\""
   },
   CollectionHall_98637_Title = {
     Text = "Lord of Necrovia"
@@ -9910,7 +10329,7 @@ It is the center of the universe. It is the statute of all becomings.
 All within Its sight must serve, obey, or be consumed.]]
   },
   CollectionHall_98638_LockTip = {
-    Text = "Complete Hard Stage 6-10"
+    Text = "Clear Faded Legacy Chapter 6 \"Twisted Stars\": Hard"
   },
   CollectionHall_98638_Title = {
     Text = "Birth of a God"
@@ -9924,7 +10343,7 @@ When he weighs deep-seated hatred, he delivers judgment in its stead.
 He made a solemn vow in the name of the Lord of Necrovia: all who profane death will vanish into the icy, dense mist.]]
   },
   CollectionHall_98639_LockTip = {
-    Text = "Complete Astral Reign 3-11"
+    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\""
   },
   CollectionHall_98639_Title = {
     Text = "Pietatis Mortis"
@@ -9933,7 +10352,7 @@ He made a solemn vow in the name of the Lord of Necrovia: all who profane death 
     Text = "The sweet taste of flesh, the texture of tearing tendons—these are his most familiar and unforgettable memories.\nHe has long understood that the City of Necrovia endures because of its dead's sacrifice, not its living's power.\nAnother splash of crimson goes down his throat. He closes his eyes, carefully savoring each unique fragrance, imprinting the taste of every soul into his memory. In this way, his loved ones and his people achieve eternal life within his body.\nThey are promised to be together, forever."
   },
   CollectionHall_98640_LockTip = {
-    Text = "Complete Hard Astral Reign 3-10"
+    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\": Hard"
   },
   CollectionHall_98640_Title = {
     Text = "Bloodied Promise"
@@ -9944,7 +10363,7 @@ The Sacrificial Knife glimmers, hungry, under the moon.
 She presses it to her own throat, not in surrender, but to prove her free will with the only way she knows.]]
   },
   CollectionHall_98641_LockTip = {
-    Text = "Complete Stage 6-15"
+    Text = "Clear Faded Legacy Chapter 6 \"Twisted Stars\""
   },
   CollectionHall_98641_Title = {
     Text = "Cold Moonlight"
@@ -9957,7 +10376,7 @@ Let them try to take his head!
 He knew: Power devours those who chase it. And he had long since made his peace with that.]]
   },
   CollectionHall_98642_LockTip = {
-    Text = "Complete Psyche Deepdive: \"The Fall of A Giant\""
+    Text = "Clear Psyche Deepdive \"The Fall of A Giant\""
   },
   CollectionHall_98642_Title = {
     Text = "I Fear No Grave"
@@ -9968,7 +10387,7 @@ Crunch, crunch.
 The newborn god grins, hungrily savoring Its believers' devotion, along with the believers themselves.]]
   },
   CollectionHall_98643_LockTip = {
-    Text = "Complete Stage 6-15"
+    Text = "Clear Faded Legacy Chapter 6 \"Twisted Stars\""
   },
   CollectionHall_98643_Title = {
     Text = "First Feeding"
@@ -9981,7 +10400,7 @@ Mercy had no place here.
 They were merely the necessary stepping stones on his path back to power.]]
   },
   CollectionHall_98644_LockTip = {
-    Text = "Complete Psyche Deepdive: \"The Fall of A Giant\""
+    Text = "Clear Psyche Deepdive \"The Fall of A Giant\""
   },
   CollectionHall_98644_Title = {
     Text = "Necessary Carnage"
@@ -9992,7 +10411,7 @@ When Elton turns his back and leaves, for a moment, he is that boy again, starin
 But now he knows the shape of dreams fulfilled. Now he carries a map back to that land of white birds.]]
   },
   CollectionHall_98645_LockTip = {
-    Text = "Complete Hard Stage 6-10"
+    Text = "Clear Faded Legacy Chapter 6 \"Twisted Stars\": Hard"
   },
   CollectionHall_98645_Title = {Text = "Homeland"},
   CollectionHall_98646_Desc = {
@@ -10003,7 +10422,7 @@ She has reached the end of her journey, and we offer her a funeral with our stom
 A bite for you, a bite for me; from now on, she lives forever in our memories.]]
   },
   CollectionHall_98646_LockTip = {
-    Text = "Complete Astral Reign 3-11"
+    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\""
   },
   CollectionHall_98646_Title = {
     Text = "Requiem's Rhythm"
@@ -10014,16 +10433,16 @@ If miracles had a shape, they would be the curve of her fingers clasped in praye
 If the divine ever wore a face, it would be hers: serene as a still lake to drown in.]]
   },
   CollectionHall_98647_LockTip = {
-    Text = "Complete Stage 6-15"
+    Text = "Clear Faded Legacy Chapter 6 \"Twisted Stars\""
   },
   CollectionHall_98647_Title = {
     Text = "Blessed Maiden"
   },
   CollectionHall_98648_Desc = {
-    Text = "\"Celebrate, my friend♪\nThe bones beneath the moon hum a rotting tune♪\nA beloved lies still on the silver plate♪\nAll guests have arrived♪Sing! Dance! Now we consecrate!♪\nNever mourn the corpses♪Never pray for the dead♪\nHer memories in my hands♪her tears in my teeth♪\nLet us swallow her soul, her flesh so sweet ♪\nIn our deathly banquet, where loved ones meet♪\""
+    Text = "Celebrate, my friend♪\nThe bones beneath the moon hum a rotting tune♪\nA beloved lies still on the silver plate♪\nAll guests have arrived♪Sing! Dance! Now we consecrate!♪\nNever mourn the corpses♪Never pray for the dead♪\nHer memories in my hands♪her tears in my teeth♪\nLet us swallow her soul, her flesh so sweet ♪\nIn our deathly banquet, where loved ones meet♪"
   },
   CollectionHall_98648_LockTip = {
-    Text = "Complete Astral Reign 3-11"
+    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\""
   },
   CollectionHall_98648_Title = {
     Text = "Song of the Ghouls"
@@ -10032,7 +10451,7 @@ If the divine ever wore a face, it would be hers: serene as a still lake to drow
     Text = "They feared his strength. Worshipped it.\nThey hated his cruelty. Cursed his name.\nAnd when he fell, they crowned him failure, Just another exile to be erased from history.\nBut the clamor of cowards means nothing. The giant's gaze lingers only on power.\nNow, exiled to a wasteland of forgotten tides, he gambles his last breath—not for vengeance, not for glory, but for the one thing worth bleeding for: dominion absolute."
   },
   CollectionHall_98649_LockTip = {
-    Text = "Complete Psyche Deepdive: \"The Fall of A Giant\""
+    Text = "Clear Psyche Deepdive \"The Fall of A Giant\""
   },
   CollectionHall_98649_Title = {
     Text = "The Reckoning"
@@ -10041,7 +10460,7 @@ If the divine ever wore a face, it would be hers: serene as a still lake to drow
     Text = "He remembers her.\nThe child he cradled in the storm, the one he gave to the Abyss—along with his conscience—in exchange for his dream of a homeland where white birds soar.\nNow the dream is real.\nNow the debt comes due."
   },
   CollectionHall_98650_LockTip = {
-    Text = "Complete Stage 6-15"
+    Text = "Clear Faded Legacy Chapter 6 \"Twisted Stars\""
   },
   CollectionHall_98650_Title = {Text = "Due Debt"},
   CollectionHall_98651_Desc = {
@@ -10052,7 +10471,7 @@ A purple forget-me-not, a farewell gift from Doresain, drifts onto your shoulder
 You know now that no matter what, your journey home will not be a lonely one.]]
   },
   CollectionHall_98651_LockTip = {
-    Text = "Complete Hard Astral Reign 3-10"
+    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\": Hard"
   },
   CollectionHall_98651_Title = {
     Text = "Forget-Me-Not from Him"
@@ -10061,7 +10480,7 @@ You know now that no matter what, your journey home will not be a lonely one.]]
     Text = "\"As your friend, your king, and the master of this eternal resting place, I implore you—awake! Return to the homeland you cherish! Banish these trespassers who disturb the peace of our kin, forever!\""
   },
   CollectionHall_98652_LockTip = {
-    Text = "Complete Astral Reign 3-11"
+    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\""
   },
   CollectionHall_98652_Title = {
     Text = "Wrath of the Spirits"
@@ -10070,7 +10489,7 @@ You know now that no matter what, your journey home will not be a lonely one.]]
     Text = "She and It could not coexist. With a dagger, she drove her no into their twin hearts, an answer etched in blood."
   },
   CollectionHall_98653_LockTip = {
-    Text = "Complete Stage 6-15"
+    Text = "Clear Faded Legacy Chapter 6 \"Twisted Stars\""
   },
   CollectionHall_98653_Title = {
     Text = "Day of Divine Parturition"
@@ -10083,7 +10502,7 @@ The transaction ended elegantly with the final bow. His long lavender-colored ha
 Wait, were you just played?]]
   },
   CollectionHall_98654_LockTip = {
-    Text = "Complete Astral Reign 3-11"
+    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\""
   },
   CollectionHall_98654_Title = {
     Text = "Tango de Salon"
@@ -10092,7 +10511,7 @@ Wait, were you just played?]]
     Text = "The most horrifying and profane feast you've ever witnessed was, for them, the most tender of reunions."
   },
   CollectionHall_98655_LockTip = {
-    Text = "Complete Astral Reign 3-11"
+    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\""
   },
   CollectionHall_98655_Title = {
     Text = "Sanctuary of Final Repose"
@@ -10101,7 +10520,7 @@ Wait, were you just played?]]
     Text = "The stars do not care. They keep their indifferent orbits, while the lives below crumble to dust, rise, and crumble again."
   },
   CollectionHall_98656_LockTip = {
-    Text = "Complete Stage 6-15"
+    Text = "Clear Faded Legacy Chapter 6 \"Twisted Stars\""
   },
   CollectionHall_98656_Title = {
     Text = "Twisted Stars"
@@ -10114,13 +10533,13 @@ He saw that power and hungered for it. Not as a supplicant, but as a conqueror. 
 And when he did, he would rise again... Until his name thundered across every land the Philistines had ever claimed.]]
   },
   CollectionHall_98657_LockTip = {
-    Text = "Complete Psyche Deepdive: \"The Fall of A Giant\" (Hard)"
+    Text = "Clear Psyche Deepdive \"The Fall of A Giant\": Hard"
   },
   CollectionHall_98657_Title = {
     Text = "The Titan's Ambition"
   },
   CollectionHall_99651_Desc = {
-    Text = "<Bold:Silver Cod 24>\nEvery time I pass that fish and chips restaurant, I can't help but want to scream.\nWhy is it always the silver cod that suffers? We're not even real cod!\nIs it our fault that our flesh is firm and delicious?\n\n<Bold:Cat 24>\nSlurp slurp... meow, meow (indeed, indeed)!\n\n<Bold:Silver Cod 24>\nIn the Leonian Kingdom, a silver cod dies every minute to become a human meal.\nYes, as we speak, 10 silver cod have already perished.\nTen in total! Father above, do you hear their cries?\n\n<Bold:Cat 24>\nUh... meow? Meow meow, meow meow (where is it)?\n\n<Bold:Silver Cod 24>\nIt's just a metaphor, silly. You may be a bit dim, but you have a heart of gold, overcoming the base instincts and shortsightedness of a cat.\nListen, I have a plan. I need your help to make it happen...\n\n—Excerpt from \"Explosion at Big John's Fish and Chips: Case Summary Testimony B-03.\" Due to overcrowding at Bethlehem Mental Hospital, the suspect was rejected and held in Londinium Tower for 23 days before being released."
+    Text = "<Bold:Silver Cod 24>\nEvery time I pass that fish-and-chips restaurant, I can't help wanting to scream.\n\nWhy is it always the silver cod that suffers? We aren't even real cod!\n\nIs it our fault that our flesh is firm and delicious?\n\n<Bold:Cat 24>\nSlurp, slurp... Meow, meow. (Indeed, indeed!)\n\n<Bold:Silver Cod 24>\nIn the Kingdom of Leonia, one silver cod dies every minute to become a human meal.\n\nYes, as we speak, ten silver cod have already perished.\n\nTen in total! Father above, do you hear their cries?\n\n<Bold:Cat 24>\nUh... meow? Meow, meow, meow, meow. (Where is it?)\n\n<Bold:Silver Cod 24>\nIt's just a metaphor, silly. You may be a little dim, but you have a heart of gold, overcoming the base instincts and shortsightedness of a cat.\n\nListen, I have a plan. I need your help to make it happen...\n\n—Excerpt from \"Explosion at Big John's Fish and Chips: Case Summary Testimony B-03.\" Due to overcrowding at Bethlehem Mental Hospital, the suspect was rejected and held in Londinium Tower for 23 days before being released."
   },
   CollectionHall_99651_Title = {
     Text = "Silver Cod's Determination"
@@ -10140,28 +10559,13 @@ And when he did, he would rise again... Until his name thundered across every la
   CollectionHall_99655_Desc = {
     Text = [[
 A bouquet that has withered and dried from being left for too long.
-
 It will never see its master return.]]
   },
   CollectionHall_99655_Title = {
     Text = "Unsent Flowers"
   },
   CollectionHall_99656_Desc = {
-    Text = [[
-Since their birth, the twins have not been allowed to freely fly with their wings.
-The second pair of arms growing on their backs resembles two ceremonial vessels displaying the majesty of the Son, always mandated to maintain a certain posture.
-In childhood, Pollux was the most protective of those wings among the two, daily grooming and applying essential oils to keep those feathers shining like satin.
-He always took advantage of brief moments of solitude to secretly flap those newly flourishing wings, wobbling off the ground in Castor's astonishment, reaching out to touch the embellished dome above.
-Compared to how Pollux could make his wings dance in various agile poses, Castor often felt that his wings were as clumsy as two wooden planks.
-During their secret time after going to bed each day, Castor quietly watched Pollux leap and spin in the dark, imitating flight within the small confines.
-"My brother's wings are so beautiful, but as for me, I might never learn to fly," Castor thought.
-So it was on the night of their escape that Castor first felt the coolness and ease of the evening breeze lifting his wings.
-The more skilled Pollux tightly held onto his clumsily flying brother, laughing joyously in the sky, drawing arcs of dive and spin like a real bird of the sky.
-Castor turned his head to see the moonlight gilding Pollux' long and powerful wings, reflecting a dazzling bluish-green halo among the feathers.
-"That must be the most beautiful thing in the world; no matter what happens, I will protect Pollux and safeguard those wings."
-Soon, the harsh wilderness life left Pollux's wings injured by beasts.
-Castor, heartbroken, picked up the fallen feathers of Pollux and tucked them into his bosom, silently vowing that such a thing would not happen again.
-But what he did not know was that this solitary feather would later become his most treasured possession, the last relic he would hold onto about those wings.]]
+    Text = "Since birth, the twins had never been allowed to fly freely with their wings.\n\nThe second pair of arms growing from their backs resembled ceremonial vessels that displayed the majesty of the Twin Divi. They were always required to maintain a prescribed posture.\n\nAs a child, Pollux had been the more protective of their wings. Every day, he groomed them and applied essential oils, keeping the feathers shining like satin.\n\nWhenever they were briefly alone, he secretly flapped his newly flourishing wings. To Castor's astonishment, he could even lift himself unsteadily from the ground and reach toward the embellished dome above.\n\nCompared with Pollux, who could make his wings dance through a variety of agile poses, Castor often felt that his own were as clumsy as two wooden planks.\n\nEach night, after they went to bed, Castor quietly watched Pollux leap and spin in the darkness, imitating flight within the cramped confines of their room.\n\n<Italic:My brother's wings are so beautiful. But as for me, I may never learn to fly,> Castor thought.\n\nIt was on the night of their escape that Castor first felt the cool, liberating evening breeze lift his wings.\n\nPollux, the more skilled flyer, held tightly to his clumsy brother as they laughed joyfully in the sky, tracing arcs of dives and spins like true birds.\n\nCastor turned his head and saw moonlight gilding Pollux's long, powerful wings, casting a dazzling blue-green halo across the feathers.\n\n<Italic:That must be the most beautiful sight in the world. No matter what happens, I will protect Pollux and safeguard those wings.>\n\nBefore long, the harsh wilderness left Pollux's wings wounded by beasts.\n\nHeartbroken, Castor gathered the feathers Pollux had shed and tucked them against his chest, silently vowing that such a thing would never happen again.\n\nBut he did not know that one solitary feather would later become his most treasured possession—the last relic he would keep of those wings."
   },
   CollectionHall_99656_Title = {
     Text = "Lone Feather"
@@ -10221,23 +10625,21 @@ Even if it meant betting everything.]]
   },
   CollectionHall_99666_Desc = {
     Text = [[
-Vast flocks of sheep wander over vast grasslands.
-There are many, many sheep in this world, and sheep are born to be led by a shepherd.
-She has always been the prophet of this world, holding the staff of Knowledge.
-She has always been a good shepherd, determined to lead the flock on the right path.
-She disciplines the lambs with that staff, drives away the wolves with that staff.
-She raises the shepherd's staff high, for she can always foresee the road ahead.
-Once she led the flock to abundant water, to fresh pasture.
-Now she sees the truth of the world, so she leads the flock into the ultimate embrace.
-This way; don't look back.
-She smiles, waving her staff of wisdom.
-So the sheep cannot see the cliff ahead.
-One by one.
-The sheep fall, the shepherd sings.
-Follow the selfless shepherd, for she has shown you the truest path.
-Do not fear, even though you walk through the valley of the shadow of death, her staff is still with you.
-Until you both step into the Abyss of annihilation.
-]]
+Vast flocks of sheep wandered across endless grasslands.
+There were countless sheep in the world, and sheep were born to be led by a shepherd.
+She had always been the world's prophet, carrying the staff of Knowledge. She had always been a good shepherd, determined to lead her flock along the righteous path.
+With that staff, she disciplined the lambs and drove away the wolves. She raised it high, for she could always foresee the road ahead.
+Once, she had led her flock to abundant water and fresh pasture. Now that she had seen the truth of the world, she led them into its final embrace.
+
+"This way. Don't look back."
+She smiled and waved her staff of wisdom.
+The sheep could not see the cliff ahead.
+
+One by one, they fell.
+The shepherd sang.
+
+Follow the selfless shepherd, for she had shown you the truest path. Do not be afraid. Though you walked through the valley of the shadow of death, her staff remained with you.
+Until you both stepped into the Abyss of Annihilation.]]
   },
   CollectionHall_99666_Title = {
     Text = "Shepherd's Staff"
@@ -10345,21 +10747,33 @@ Aside from music, he had nothing.]]
   },
   CollectionHall_99676_Desc = {
     Text = [[
-The first Queen's Consort came from Isarawu.
-He had a pair of unique Isarawuan eyes, a faint golden hue that shimmered with a weak light in the pitch-black night sky.
-But that light faded with the fall of Isarawu, and Wanda retrieved the last vessel from the dark mire, carefully keeping it as a treasured possession.
-She met the second and third Queen's Consorts in the Fran Highlands.
-They were a pair of greedy twin lords, and Wanda had hoped to use their strength to rebuild the lost City in the Lake.
-She was deceived, and thus, the Spine Needles were deeply embedded in their marrow. In their Paralysis, Wanda extracted those two pairs of despicable and rude eyes, leaving them behind as traces of her presence.
-The fourth Queen's Consort, Wanda remembered him as "John."
-He was a dull mute, but served her well enough. What pleased her more was that "John" also had a pair of faint golden eyes, almost identical to hers. 
+The first consort had come from Isarawu.
 
- "Let's gouge out the Queen's Consort's eyes."
-"As you wish... but did the Queen's Consort do something wrong?"
-Wanda swirled the murky water in her cup, feeling the Toxin linger on her tongue. What a fool, even poisoning was done so clumsily.
-Watching "John" covered in wounds from Dissolution, she recalled the pairs of lifeless eyes that had seen her off from her homeland while she was still far away among the stars.
-They were just like "John's" eyes at that moment.
-"...let's say he lacks a sense of humor."]]
+He had possessed a pair of unique Isarawuan eyes: faintly golden, they shimmered with a weak light in the pitch-black night.
+
+But that light had faded with the fall of Isarawu. Wanda had retrieved the last vessel from the dark mire and carefully preserved it as a treasured possession.
+
+She had met the second and third consorts in the Franco Highlands.
+
+They had been a pair of greedy twin lords, and Wanda had hoped to use their strength to rebuild the lost City in the Lake.
+
+They deceived her, and so she embedded the Spine Needles deep in their marrow. While they were paralyzed, Wanda extracted their two pairs of despicable, insolent eyes and kept them as traces of her presence.
+
+The fourth consort was someone Wanda remembered as "John."
+
+He had been a dull-witted mute, but he had served her well enough. What pleased her more was that "John" also possessed a pair of faintly golden eyes, almost identical to her own.
+
+"Gouge his eyes out for me."
+
+"As you wish, my lady... but did the consort do something wrong?"
+
+Wanda swirled the murky water in her cup, feeling the toxin linger on her tongue. What a fool. Even his attempt at poisoning had been clumsy.
+
+As she watched "John," covered in wounds from Dissolution, she recalled the pairs of lifeless eyes that had watched her depart from her homeland while it still lay far away among the stars.
+
+They had looked just like "John's" eyes at that moment.
+
+"...Let's just say he lacked a sense of humor."]]
   },
   CollectionHall_99676_Title = {
     Text = "The Gaze of Isarawu"
@@ -10425,7 +10839,7 @@ Our faith abides with Him, till the stars decay, till time meets its end.]]
     Text = "Deep Sea's Call"
   },
   CollectionHall_99684_Desc = {
-    Text = "On the seventh day of his transformation into a ghoul, he moans in agony as his limbs gradually rot. Every slight movement tugs at his sensitive nerves, erupting in tearing pain... mixed with horrifying sparks of inspiration.\nYet, the perplexing shadows always loom over this artist—what kind of brush can depict the most extreme reality?\nPickman's weak eyes scan the area, from the stones by the mansion to the branches above the graves, and finally, his gaze locks onto the exposed white bone in his shriveled, rotting right leg.\nAs if hearing a sacred summons, Pickman extracts the leg bone, repeatedly rubbing away the adhered flesh and blood, turning it into a hard brush.\nHe sharpens the tip into a menacing fang, but before it can bite into the canvas, it first pierces the owner's bony fingertip. Pickman, in pain, releases his grip, and the brush escapes his control.\nIt dances! It leaps! It twirls! It wildly sweeps across the canvas, carving chaotic lines of madness. The lines proliferate and grow wildly, dragging out a constantly expanding, strangely shaped dark smear that slowly but decisively gnaws at Pickman's throat.\nA momentary ecstasy pierces his remaining heart like a sharp blade—the swollen organ, in its chaotic form, fills him with tremors of fear, yet revives his waning senses. They directly and sharply signify pain, strangeness, and desire in a disordered manner, erupting with unabashed, shocking power.\nIn this inversion, Pickman seems to draw closer to the sacred realm of 'beauty'.\nOnce everything has calmed down, Pickman extends his clawed hand, now corroded, repeatedly stroking the pale brush. From this still humanoid shell, a more intense and urgent desire spews forth.\nHe will together with this brush, complete the final stroke of that monumental painting."
+    Text = "On the seventh day of his transformation into a ghoul, he moans in agony as his limbs gradually rot. Every slight movement tugs at his sensitive nerves, erupting in tearing pain... mixed with horrifying sparks of inspiration.\nYet, the perplexing shadows always loom over this artist—what kind of brush can depict the most extreme reality?\nPickman's weak eyes scan the area, from the stones by the mansion to the branches above the graves, and finally, his gaze locks onto the exposed white bone in his shriveled, rotting right leg.\nAs if hearing a sacred summons, Pickman extracts the leg bone, repeatedly rubbing away the adhered flesh and blood, turning it into a hard brush.\nHe sharpens the tip into a menacing fang, but before it can bite into the canvas, it first pierces the owner's bony fingertip. Pickman, in pain, releases his grip, and the brush escapes his control.\nIt dances! It leaps! It twirls! It wildly sweeps across the canvas, carving chaotic lines of madness. The lines proliferate and grow wildly, dragging out a constantly expanding, strangely shaped dark smear that slowly but decisively gnaws at Pickman's throat.\nA momentary ecstasy pierces his remaining heart like a sharp blade—the swollen organ, in its chaotic form, fills him with tremors of fear, yet revives his waning senses. They directly and sharply signify pain, strangeness, and desire in a disordered manner, erupting with unabashed, shocking power.\nIn this inversion, Pickman seems to draw closer to the sacred realm of \"beauty.\"\nOnce everything has calmed down, Pickman extends his clawed hand, now corroded, repeatedly stroking the pale brush. From this still humanoid shell, a more intense and urgent desire spews forth.\nHe will together with this brush, complete the final stroke of that monumental painting."
   },
   CollectionHall_99684_Title = {
     Text = "Thirsting Brush"

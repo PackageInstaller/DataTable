@@ -51,7 +51,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Você está exagerando, minha loja apenas faz transações justas. Se vier muitos clientes que só olham e não compram, vou acabar com dores de cabeça também."
   },
   PVPOpeningVoice_100016_AwakerVoiceContent = {
-    Text = "Um escravo que teme o que não compreende? Muito bom, muito interessante de ser treinado."
+    Text = "Um escravo que não tem medo do desconhecido? Perfeito. Muito divertido de treinar."
   },
   PVPOpeningVoice_100017_AwakerVoiceContent = {
     Text = "Surpreendente que um deus exija que seus fiéis abandonem todos os seus desejos. Que fé sem graça."
@@ -228,7 +228,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Ah, esqueci de colocar o sal?"
   },
   PVPOpeningVoice_100075_AwakerVoiceContent = {
-    Text = "Hmph, apenas sorte de侥幸..."
+    Text = "Hum, foi só sorte..."
   },
   PVPOpeningVoice_100076_AwakerVoiceContent = {
     Text = "Ladrão lendário - Brown e Jenkins estão aqui!"
@@ -423,7 +423,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Transforme-se em... cinzas..."
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "Nautilus, à velocidade máxima!"
+    Text = "Ilusão, à velocidade máxima!"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
     Text = "Um erro merece punição, dois erros são estupidez, e odeio servos estúpidos."
@@ -447,7 +447,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Mete a mão, de qualquer jeito a vitória final será minha!"
   },
   PVPOpeningVoice_100148_AwakerVoiceContent = {
-    Text = "Sinto muito..."
+    Text = "Desculpe..."
   },
   PVPOpeningVoice_100149_AwakerVoiceContent = {
     Text = "Chore e implore!"
@@ -799,7 +799,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Eu purificarei os pecados em seu coração."
   },
   PVPOpeningVoice_120281_AwakerVoiceContent = {
-    Text = "Hmph, desrespeitoso."
+    Text = "Hum, desrespeitoso"
   },
   PVPOpeningVoice_120282_AwakerVoiceContent = {
     Text = "Você vai me oferecer o supremo pergaminho do nascimento do divino?"
@@ -823,7 +823,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Não, não... o deus da inspiração já deu o nome a esta obra: \"A Mãe Santa na Jaula\"!"
   },
   PVPOpeningVoice_123996_AwakerVoiceContent = {
-    Text = "Seus olhos ainda estão envoltos em névoa, então você naturalmente não pode conhecer o peso da responsabilidade."
+    Text = "Seus olhos ainda estão encobertos pela névoa, então você naturalmente não pode conhecer o peso da responsabilidade."
   },
   PVPOpeningVoice_123997_AwakerVoiceContent = {
     Text = "Hahaha, agora isso está ficando interessante! Não subestime meu poder de luta!"
@@ -838,67 +838,67 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Caçador ou presa em outro mundo? Vamos ter um confronto."
   },
   PVPOpeningVoice_124001_AwakerVoiceContent = {
-    Text = "Isso é! O poder do Tornado Brilhante☆"
+    Text = "Isso é! O poder do Brilho☆Redemoinho!"
   },
   PVPOpeningVoice_124002_AwakerVoiceContent = {
-    Text = "Então é assim que é a sensação de estar morto..."
+    Text = "Então, a morte é essa sensação..."
   },
   PVPOpeningVoice_124004_AwakerVoiceContent = {
-    Text = "Você quer escolher o destino certo? Por que se envolver em um empreendimento tão chato?"
+    Text = "Você quer escolher o destino certo? Por que fazer algo tão chato?"
   },
   PVPOpeningVoice_124005_AwakerVoiceContent = {
-    Text = "Não fique arrastando os pés! Acelere e tome uma decisão!"
+    Text = "Pare de enrolar, tome uma decisão rapidamente!"
   },
   PVPOpeningVoice_124006_AwakerVoiceContent = {
-    Text = "Que tédio! Eu fui acorrentado pelo mundano por tempo demais; é hora de reivindicar meu verdadeiro eu!"
+    Text = "Que tédio! Eu já fui acorrentado pelos grilhões do mundano por tempo demais; é hora de reivindicar meu verdadeiro eu!"
   },
   PVPOpeningVoice_124007_AwakerVoiceContent = {
-    Text = "Quando a névoa se levanta, sua alma é ofuscada pelo desejo e pela violência. Somente aqueles que perseveram até o fim podem alcançar a redenção."
+    Text = "Quando a névoa se levanta, sua alma é ofuscada pelo desejo e pela violência. Somente aqueles que perseveram com paciência até o fim podem alcançar a redenção."
   },
   PVPOpeningVoice_124008_AwakerVoiceContent = {
-    Text = "Tão chato! Deveria haver atividades mais interessantes no outro mundo, certo?"
+    Text = "Tão chato, deve haver atividades de entretenimento mais interessantes no outro mundo, certo?"
   },
   PVPOpeningVoice_124009_AwakerVoiceContent = {
-    Text = "Eis! Este é o favorito de todos... TORNADO BRILHANTE☆!"
+    Text = "Venha e veja! Isso é algo que todos, jovens e velhos, adoram! Brilho☆Redemoinho!!!"
   },
   PVPOpeningVoice_125384_AwakerVoiceContent = {
-    Text = "...Ter crianças tão enérgicas pode ser um pouco cansativo para mim. Ah, vamos terminar isso rapidamente."
+    Text = "......Crianças tão enérgicas podem me dar dor de cabeça, ufa, vamos acabar logo com isso."
   },
   PVPOpeningVoice_127006_AwakerVoiceContent = {
-    Text = "Ah, receio que tenho pouco interesse em ser mãe novamente tão cedo. No entanto... você gostaria de ouvir uma história para dormir?"
+    Text = "Ah, receio que não tenho interesse em ser mãe novamente tão cedo. No entanto... você gostaria de ouvir uma história de ninar?"
   },
   PVPOpeningVoice_127007_AwakerVoiceContent = {
-    Text = "Ver você se esforçando tanto para pensar... realmente faz meu coração doer por você, querido."
+    Text = "Tanta dedicação realmente faz meu coração doer."
   },
   PVPOpeningVoice_127008_AwakerVoiceContent = {
-    Text = "Saiba seu lugar!"
+    Text = "Não se pode usurpar!"
   },
   PVPOpeningVoice_127009_AwakerVoiceContent = {
-    Text = "Oh céus. Se você fizesse uma expressão um pouco mais lamentável e falasse de forma um pouco mais doce... eu poderia considerar te dar um."
+    Text = "Ah, se você for um pouco mais doce e fizer uma expressão mais triste, eu considerarei te dar uma, viu?"
   },
   PVPOpeningVoice_127010_AwakerVoiceContent = {
-    Text = "Hehe... deixe-me ver, que tipo de diversão temos aqui?"
+    Text = "Hehe, deixe-me ver, o que há de divertido aqui?"
   },
   PVPOpeningVoice_127011_AwakerVoiceContent = {
-    Text = "Hmmm. Deixe-me ver qual \"carta na manga\" você tem."
+    Text = "Hum, eu gostaria de ver o que você esconde."
   },
   PVPOpeningVoice_127012_AwakerVoiceContent = {
-    Text = "Que tédio. Acho que é hora de eu procurar uma nova gaiola para grilos."
+    Text = "Hu~ sem graça, eu preciso trocar a gaiola de grilos."
   },
   PVPOpeningVoice_127013_AwakerVoiceContent = {
-    Text = "Ah, então você é daquele... império alguma coisa? Uau, fãs bem legais... agora entregue-os!"
+    Text = "Ah! Você é daquela nação, não é? Um leque bonito... Rápido, entregue o tesouro!"
   },
   PVPOpeningVoice_127014_AwakerVoiceContent = {
-    Text = "E-eu serei bom, eu prometo... Por favor... Por favor, não me odeie..."
+    Text = "Eu, eu sou muito obediente, por favor... por favor, não odeie a Aigis..."
   },
   PVPOpeningVoice_127015_AwakerVoiceContent = {
     Text = "Hmm? Isso é um interesse que eu nunca tive antes..."
   },
   PVPOpeningVoice_127016_AwakerVoiceContent = {
-    Text = "Uma coisinha submissa como essa... realmente parece um pouco familiar."
+    Text = "Essa coisinha submissa me faz sentir um pouco familiar."
   },
   PVPOpeningVoice_127017_AwakerVoiceContent = {
-    Text = "Lily. Gosta da mãe."
+    Text = "Lily, gosta da mãe."
   },
   PVPOpeningVoice_131808_AwakerVoiceContent = {
     Text = "Teia de aranha, assustador! Mosk, esconda-se..."
@@ -1145,6 +1145,72 @@ local Text_PVPOpeningVoice = readonly({
   },
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "Agora, qual de vocês parece um petisquinho fácil...?"
+  },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "Texto temporário reservado para o Deus-Rei Tulu"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_154173_AwakerVoiceContent = {
+    Text = "Texto temporário"
+  },
+  PVPOpeningVoice_154174_AwakerVoiceContent = {
+    Text = "Texto temporário"
   },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "Parece que você pisou em um galho enquanto se movia furtivamente..."
@@ -1711,7 +1777,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Testemunhe, esta visão real ——"
   },
   PVPOpeningVoice_99927_AwakerVoiceContent = {
-    Text = "Ouça este poema de amor do rouxinol para a rosa!"
+    Text = "Por favor, ouça o poema de amor deste rouxinol para a rosa!"
   },
   PVPOpeningVoice_99928_AwakerVoiceContent = {
     Text = "Entendido, instrutora Alva!"

@@ -1,8 +1,7 @@
 local UICompPvpDraftAdjustItemKeeperSkill, Super = NewViewComponent("UICompPvpDraftAdjustItemKeeperSkill", UICompPvpDraftAdjustItemBase)
 
 function UICompPvpDraftAdjustItemKeeperSkill:_GetCollectImage()
-  do return PvpCollectCfgUtils.GetCfgField, "DetailsImage" end
-  return PvpCollectCfgUtils.GetCfgField, "DetailsImage", self._collectionTid
+  return PvpCollectCfgUtils.GetCfgField("DetailsImage", self._collectionTid)
 end
 
 function UICompPvpDraftAdjustItemKeeperSkill:_OnClick()

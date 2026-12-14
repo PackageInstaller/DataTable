@@ -25,21 +25,18 @@ local function createPVPCollectionMainPanelModelViews(data)
     if not tid then
       return
     end
-    do return PvpCollectCfgUtils.GetCollectionType end
-    return PvpCollectCfgUtils.GetCollectionType, tid
+    return PvpCollectCfgUtils.GetCollectionType(tid)
   end
   
   function views:GetCollectionName(tid)
     if not tid then
       return
     end
-    do return PvpCollectCfgUtils.GetCollectionName end
-    return PvpCollectCfgUtils.GetCollectionName, tid
+    return PvpCollectCfgUtils.GetCollectionName(tid)
   end
   
   function views:GetAwakerCollectionSchoolIcon(tid)
-    do return PVPCollectionDataUtils.GetAwakerSchoolIcon end
-    return PVPCollectionDataUtils.GetAwakerSchoolIcon, tid
+    return PVPCollectionDataUtils.GetAwakerSchoolIcon(tid)
   end
   
   return views

@@ -44,8 +44,7 @@ end
 
 local function get_notify_url()
   local ejoy_pay = require("ejoysdk_lua.vendors.ejoy_pay")
-  do return end
-  return ejoy_pay.get_notify_url
+  return ejoy_pay.get_notify_url()
 end
 
 local function ios_upload_receipt_method(product_id, trans_id, trade_id, trans_state, original_trans_id, cb, retry_number)

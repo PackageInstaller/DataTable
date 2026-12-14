@@ -117,13 +117,11 @@ local function createWeaponDetailViews()
   end
   
   function views:GetPrimaryAttrs()
-    do return GetWeaponPrimAttrList end
-    return GetWeaponPrimAttrList, self.weapon
+    return GetWeaponPrimAttrList(self.weapon)
   end
   
   function views:GetSecondaryAttr()
-    do return ItemDataUtils.GetWeaponSecAttr end
-    return ItemDataUtils.GetWeaponSecAttr, self.weapon
+    return ItemDataUtils.GetWeaponSecAttr(self.weapon)
   end
   
   function views:GetEnhanceAttrPreview()
@@ -166,8 +164,7 @@ local function createWeaponDetailViews()
   
   function views:GetEnhanceExpToNextLevel()
     local currLevel = self:GetEnhanceLevel()
-    do return self.GetEnhanceExpToLevel, self end
-    return self.GetEnhanceExpToLevel, self, currLevel + 1
+    return self:GetEnhanceExpToLevel(currLevel + 1)
   end
   
   function views:GetEnhanceExpToLevel(level)
@@ -202,8 +199,7 @@ local function createWeaponDetailViews()
       return 0
     end
     local currLevel = self:GetEnhanceLevel()
-    do return TotalExpOfLevel, currLevel end
-    return TotalExpOfLevel, currLevel, expType
+    return TotalExpOfLevel(currLevel, expType)
   end
   
   function views:GetTotalExpToNextEnhanceLevel()
@@ -216,8 +212,7 @@ local function createWeaponDetailViews()
       return 0
     end
     local currLevel = self:GetEnhanceLevel()
-    do return TotalExpOfLevel, currLevel + 1 end
-    return TotalExpOfLevel, currLevel + 1, expType
+    return TotalExpOfLevel(currLevel + 1, expType)
   end
   
   function views:GetTotalExpToEnhanceLevelLimit()
@@ -230,8 +225,7 @@ local function createWeaponDetailViews()
       return 0
     end
     local levelLimit = self:GetEnhanceLevelLimit()
-    do return TotalExpOfLevel, levelLimit end
-    return TotalExpOfLevel, levelLimit, expType
+    return TotalExpOfLevel(levelLimit, expType)
   end
   
   function views:GetTotalExpToNextLevelOfEnhanceLevelLimit()
@@ -244,8 +238,7 @@ local function createWeaponDetailViews()
       return 0
     end
     local levelLimit = self:GetEnhanceLevelLimit()
-    do return TotalExpOfLevel, levelLimit + 1 end
-    return TotalExpOfLevel, levelLimit + 1, expType
+    return TotalExpOfLevel(levelLimit + 1, expType)
   end
   
   function views:GetBreakthroughStar()
@@ -276,8 +269,7 @@ local function createWeaponDetailViews()
     if self.weaponConfig == nil then
       return ""
     end
-    do return LT.Text end
-    return LT.Text, self.weaponConfig.Name
+    return LT.Text(self.weaponConfig.Name)
   end
   
   function views:GetWeaponPainting()
@@ -309,8 +301,7 @@ local function createWeaponDetailViews()
       return self.weapon.level
     end
     if self.weapon.tid then
-      do return ItemDataUtils.GetItemDefaultLevel end
-      return ItemDataUtils.GetItemDefaultLevel, self.weapon.tid
+      return ItemDataUtils.GetItemDefaultLevel(self.weapon.tid)
     end
     return 0
   end
@@ -319,16 +310,14 @@ local function createWeaponDetailViews()
     if self.weapon == nil then
       return ""
     end
-    do return ItemDataUtils.GetItemSubTypeName end
-    return ItemDataUtils.GetItemSubTypeName, self.weapon.tid
+    return ItemDataUtils.GetItemSubTypeName(self.weapon.tid)
   end
   
   function views:GetItemType()
     if self.weapon == nil then
       return
     end
-    do return ItemDataUtils.GetItemType end
-    return ItemDataUtils.GetItemType, self.weapon.tid
+    return ItemDataUtils.GetItemType(self.weapon.tid)
   end
   
   function views:IsPrimitiveWeapon()
@@ -342,8 +331,7 @@ local function createWeaponDetailViews()
     if self.weapon == nil then
       return ""
     end
-    do return ItemDataUtils.GetWeaponAttrName end
-    return ItemDataUtils.GetWeaponAttrName, self.weapon.tid
+    return ItemDataUtils.GetWeaponAttrName(self.weapon.tid)
   end
   
   function views:HasOwner()
@@ -367,8 +355,7 @@ local function createWeaponDetailViews()
       ownAwaker = AwakerDataUtils.GetChangerForm(ownAwaker)
     end
     local awakerConfig = DT.AwakerConfig[ownAwaker]
-    do return LT.Text end
-    return LT.Text, awakerConfig.Title
+    return LT.Text(awakerConfig.Title)
   end
   
   function views:GetAwakerIcon()
@@ -384,8 +371,7 @@ local function createWeaponDetailViews()
     elseif not AwakerDataUtils.IsAwakerShow(ownAwaker) then
       ownAwaker = AwakerDataUtils.GetChangerForm(ownAwaker)
     end
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, ownAwaker
+    return AwakerDataUtils.GetLittleIcon(ownAwaker)
   end
   
   function views:GetAwakerQualityDesc()
@@ -403,8 +389,7 @@ local function createWeaponDetailViews()
     end
     local awakerConfig = DT.AwakerConfig[ownAwaker]
     local key = string.format("Quality%s", awakerConfig.Quality)
-    do return LT.Text end
-    return LT.Text, key
+    return LT.Text(key)
   end
   
   function views:GetSchoolIcon()
@@ -422,8 +407,7 @@ local function createWeaponDetailViews()
     end
     local awakerConfig = DT.AwakerConfig[self.weapon.awaker]
     local schoolConfig = DT.SchoolConfig[awakerConfig.School]
-    do return LT.Text end
-    return LT.Text, schoolConfig.Name
+    return LT.Text(schoolConfig.Name)
   end
   
   function views:GetWeaponQualityDesc()
@@ -431,16 +415,14 @@ local function createWeaponDetailViews()
       return ""
     end
     local key = string.format("Quality%s", self.weaponConfig.Quality)
-    do return LT.Text end
-    return LT.Text, key
+    return LT.Text(key)
   end
   
   function views:GetStateDesc()
     if self.weapon == nil then
       return ""
     end
-    do return SkillUtils.GetWeaponStateDesc, self.weapon.tid end
-    return SkillUtils.GetWeaponStateDesc, self.weapon.tid, self.weapon.level
+    return SkillUtils.GetWeaponStateDesc(self.weapon.tid, self.weapon.level)
   end
   
   function views:GetExclusiveDesc()
@@ -464,8 +446,7 @@ local function createWeaponDetailViews()
     local exclusiveAwakerConfig = DT.AwakerConfig[awakerTid]
     local exclusiveAwakerName = LT.Text(exclusiveAwakerConfig.Title)
     local tips = LT.Textf("WeaponExclusiveTips", exclusiveAwakerName, exclusiveAwakerName)
-    do return string.format, "<Color='%s'>%s</Color>", color end
-    return string.format, "<Color='%s'>%s</Color>", color, tips
+    return string.format("<Color='%s'>%s</Color>", color, tips)
   end
   
   function views:GetStory()
@@ -479,8 +460,7 @@ local function createWeaponDetailViews()
     if self.weapon == nil then
       return 0
     end
-    do return ItemDataUtils.GetWeaponAttrValue end
-    return ItemDataUtils.GetWeaponAttrValue, self.weapon.tid
+    return ItemDataUtils.GetWeaponAttrValue(self.weapon.tid)
   end
   
   return views

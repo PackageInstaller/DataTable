@@ -122,8 +122,7 @@ function M.simple_token()
 end
 
 function M.merge_info(a, b)
-  do return M.merge_helper, a end
-  return M.merge_helper, a, b
+  return M.merge_helper(a, b)
 end
 
 function M.check_token(_outsource, _info)
@@ -169,8 +168,7 @@ function M.make_token(info)
     sign_version = info.sign_version or ""
   }
   local jsonstr = JSON.encode(token)
-  do return _ejoysdk_crypt.base64encode end
-  return _ejoysdk_crypt.base64encode, jsonstr
+  return _ejoysdk_crypt.base64encode(jsonstr)
 end
 
 M:is_implemented({"PAY"})

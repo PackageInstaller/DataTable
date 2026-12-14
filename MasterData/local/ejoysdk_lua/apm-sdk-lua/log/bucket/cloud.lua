@@ -38,11 +38,9 @@ local function build_args(values, msg)
       end
       structured_keys[idx] = mid
       structured_keys[idx + 1] = nil
-      do return sformat, "%s%s:%s%s", left, mid, values[idx] end
-      return sformat, "%s%s:%s%s", left, mid, values[idx], right
+      return sformat("%s%s:%s%s", left, mid, values[idx], right)
     end
-    do return sformat, "%s%s%s", left, mid end
-    return sformat, "%s%s%s", left, mid, right, right
+    return sformat("%s%s%s", left, mid, right)
   end
   
   sgsub(msg, slog_fmt, fargs)

@@ -14,8 +14,7 @@ function AwakerOriginUnlockMaterialItem:OnBind(binder)
   end)
   binder:BindToImage(self.ui.Image_Quality, function()
     local config = self:GetItemCfg()
-    do return ItemDataUtils.GetCommonItemBottomQualityFrame, config end
-    return ItemDataUtils.GetCommonItemBottomQualityFrame, config, self.ui.Image_Bg_Black
+    return ItemDataUtils.GetCommonItemBottomQualityFrame(config, self.ui.Image_Bg_Black)
   end)
   binder:BindToText(self.ui.Text_Article_Number, function()
     local itemId = self.data.itemId

@@ -24,8 +24,7 @@ end
 
 function AwakerSpecialSkillAdditionItem:BindRedDotComponent()
   self.binder:BindComponent(RedDotComponent(self.ui.Group_Sub_RedDot, CommonDefine.RedDotType.Dot, function()
-    do return self.model.IsSpecialSkill_Can_Active, self.model, self.effectType end
-    return self.model.IsSpecialSkill_Can_Active, self.model, self.effectType, self.funcModule
+    return self.model:IsSpecialSkill_Can_Active(self.effectType, self.funcModule)
   end))
 end
 

@@ -40,21 +40,17 @@ function ActivitySignReceiveAwakeComp:OnBind(binder)
   end, function()
     local num = self:_GetCanReceiveAwakeNum()
     if self:_IsAwakerReceived(self.selectItemTid) or 0 == num then
-      do return LT.Text end
-      return LT.Text, "TextAlreadyReceived", self.selectItemTid
+      return LT.Text("TextAlreadyReceived")
     end
-    do return LT.Text end
-    return LT.Text, "InviteAwaker", self.selectItemTid
+    return LT.Text("InviteAwaker")
   end, function()
-    do return self._IsAbleToReceive end
-    return self._IsAbleToReceive, self
+    return self:_IsAbleToReceive()
   end)
   binder:BindToRaw(function(_, num)
     self:_GetReceiveBtnObj():SetActive(num > 0)
     self.ui.Group_Received:SetActive(num <= 0)
   end, function()
-    do return self._GetCanReceiveAwakeNum end
-    return self._GetCanReceiveAwakeNum, self
+    return self:_GetCanReceiveAwakeNum()
   end)
   binder:BindButtonClick(self.ui.UI_Summon_Btn_Jump, function()
     local awakerBasePanelData = {}
@@ -85,8 +81,7 @@ function ActivitySignReceiveAwakeComp:_OnBindReceiveCount()
     self.ui.Text_ReceiveCount:SetActive(num > 0)
     self.binder:SetText(self.ui.Text_ReceiveCount, LT.Textf("ActivitySignReceiveTaskTextAndCount", LT.Text("ActivitySignReceiveRewardTimeLabel"), num))
   end, function()
-    do return self._GetCanReceiveAwakeNum end
-    return self._GetCanReceiveAwakeNum, self
+    return self:_GetCanReceiveAwakeNum()
   end)
 end
 
@@ -175,8 +170,7 @@ function ActivitySignReceiveAwakeComp:_IsAwakerReceived(awakerTid)
   if not (self.activityData and self.activityData.base) or not self.activityData.selectedReward then
     return true
   end
-  do return table.contains, self.activityData.selectedReward end
-  return table.contains, self.activityData.selectedReward, awakerTid
+  return table.contains(self.activityData.selectedReward, awakerTid)
 end
 
 function ActivitySignReceiveAwakeComp:_GetTargetTaskData()
@@ -330,8 +324,7 @@ function ActivitySignReceiveAwakeComp:_ReqReceiveAwaker()
 end
 
 function ActivitySignReceiveAwakeComp:_IsAwakerPotencyMax(itemTid)
-  do return ItemDataUtils.IsAwakerChipOverFlow end
-  return ItemDataUtils.IsAwakerChipOverFlow, itemTid
+  return ItemDataUtils.IsAwakerChipOverFlow(itemTid)
 end
 
 function ActivitySignReceiveAwakeComp:_GetAwakerTidByItemId(itemTid)

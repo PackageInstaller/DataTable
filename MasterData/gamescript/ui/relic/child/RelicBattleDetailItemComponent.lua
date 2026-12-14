@@ -25,8 +25,7 @@ function RelicBattleDetailItemComponent:OnBind(binder)
     return relicTypeMap[relicConfig.Quality]
   end)
   binder:BindToText(self.ui.Text_Relic_Name, function()
-    do return LT.Text end
-    return LT.Text, relicConfig.Name
+    return LT.Text(relicConfig.Name)
   end)
   local desc = RelicDataUtils.GetRelicDesc(self.relic.value.relicTid)
   binder:SetText(self.ui.TextMeshPro_Desc, desc)

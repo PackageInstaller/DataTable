@@ -45,7 +45,7 @@ local Text_ErrCode = readonly({
     Text = "Condizioni di potenziamento dell'abilità non soddisfatte"
   },
   ErrCode_ERR_AWAKER_NOT_BREAKLEVEL_Desc = {
-    Text = "Il livello di Elevazione del Risvegliato è insufficiente"
+    Text = "Livello insufficiente"
   },
   ErrCode_ERR_AWAKER_START_DROP_DATE_Desc = {
     Text = "Il Risvegliatore non è ancora disponibile"
@@ -70,6 +70,9 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_BATTLE_CREATE_FAILED_Desc = {
     Text = "Creazione Battaglia Fallita"
+  },
+  ErrCode_ERR_BATTLE_FINISH_Desc = {
+    Text = "Battaglia terminata"
   },
   ErrCode_ERR_BP_BUYLEVEL_NOT_ENOUGH_Desc = {
     Text = "Valuta insufficiente per acquistare il livello del Lasciapassare"
@@ -141,7 +144,7 @@ local Text_ErrCode = readonly({
     Text = "Nessuna missione della trama trovata per le sfide dell'istanza"
   },
   ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc = {
-    Text = "Immersione Fantasmatica in aggiornamento. Riprova più tardi."
+    Text = "Aggiornamento dei dati dell'Immersione Fantasmatica in corso. Riprova più tardi."
   },
   ErrCode_ERR_CHALLENGE_TASK_FINISH_Desc = {
     Text = "Sfida completata. Le ricompense non possono essere riscattate di nuovo."
@@ -336,7 +339,7 @@ local Text_ErrCode = readonly({
     Text = "Condizioni insufficienti per potenziare/costruire edifici"
   },
   ErrCode_ERR_FACTORY_UPGRADE_ITEMS_Desc = {
-    Text = "Oggetti insufficienti per il potenziamento/costruzione"
+    Text = "Oggetti insufficienti per il Potenziamento/la costruzione"
   },
   ErrCode_ERR_GAIN_BATTLE_PRIZE_Desc = {
     Text = "Nessuna ricompensa disponibile al nodo attuale."
@@ -394,6 +397,9 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_IN_COPIES_Desc = {
     Text = "Errore di stato dell'istanza, effettua nuovamente l'accesso"
+  },
+  ErrCode_ERR_IN_PVP_WATCH_Desc = {
+    Text = "Stai già assistendo."
   },
   ErrCode_ERR_ITEM_BAG_FULL_Desc = {
     Text = "Inventario pieno"
@@ -504,6 +510,12 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_NOT_HAVE_ITEM_Desc = {
     Text = "Oggetto non posseduto"
   },
+  ErrCode_ERR_NOT_IN_PVP_Desc = {
+    Text = "L'altro giocatore ha abbandonato il PvP."
+  },
+  ErrCode_ERR_NOT_IN_PVP_WATCH_Desc = {
+    Text = "Non stai più assistendo."
+  },
   ErrCode_ERR_NOT_MOVE_Desc = {
     Text = "Impossibile muoversi"
   },
@@ -514,7 +526,7 @@ local Text_ErrCode = readonly({
     Text = "Condizioni di ricompensa non soddisfatte. Impossibile riscuotere."
   },
   ErrCode_ERR_NO_AWAKER_DETAIL_Desc = {
-    Text = "Profilo in aggiornamento, ricontrolla più tardi"
+    Text = "Aggiornamento del profilo in corso, ricontrolla più tardi"
   },
   ErrCode_ERR_NO_FRIEND_GAME_Desc = {
     Text = "Nessuna Partita Amichevole in corso"
@@ -848,6 +860,15 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_VERSION_TOO_OLD_Desc = {
     Text = "Versione non corrispondente, effettua l'aggiornamento. Se già aggiornato, attendi il termine della manutenzione del campus."
+  },
+  ErrCode_ERR_WATCH_FULL_Desc = {
+    Text = "Gli slot spettatore dell'altro giocatore sono al completo."
+  },
+  ErrCode_ERR_WATCH_HIDE_Desc = {
+    Text = "L'altro giocatore ha disattivato la modalità spettatore."
+  },
+  ErrCode_ERR_WATCH_KICKED_Desc = {
+    Text = "Non puoi più assistere a questa partita e non puoi rientrare."
   },
   ErrCode_FAILED_Desc = {Text = "Sconfitta"},
   ErrCode_IS_CREATE_ROLE_Desc = {

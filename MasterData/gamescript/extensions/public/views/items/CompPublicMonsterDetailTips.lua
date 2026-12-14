@@ -26,8 +26,7 @@ function CompPublicMonsterDetailTips:_CreateStateTableView()
     end
     return #self.stateList
   end, function(tableView, index)
-    do return self._ProgressCellAtIndex, self, tableView end
-    return self._ProgressCellAtIndex, self, tableView, index
+    return self:_ProgressCellAtIndex(tableView, index)
   end, function()
     return width, height
   end)

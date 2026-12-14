@@ -16,8 +16,7 @@ end
 function UI_Bag_Item_EmojGroup:OnBind(binder)
   self.binder = binder
   self.binder:BindToText(self.ui.Text_EmojiType, function()
-    do return LT.Text end
-    return LT.Text, DT.CommonID[self.groupId] and DT.CommonID[self.groupId].Desc or "", self.groupId
+    return LT.Text(DT.CommonID[self.groupId] and DT.CommonID[self.groupId].Desc or "")
   end)
   self.binder:BindToRaw(function()
     binder:BindTimer(0.01, 0, nil, function()

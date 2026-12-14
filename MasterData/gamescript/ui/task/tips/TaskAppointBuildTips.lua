@@ -149,8 +149,7 @@ function TaskAppointBuildTips:BindRightPart(binder)
   binder:BindToText(self.ui.Text_ProgressNum1, function()
     local condInfo = TaskDataUtils.GetConditionInfo(self.model.taskCfg.CompleteCond, self.model.taskCfg.CompleteCondPara, self.model.chooseAwakerGroup)
     local before, after = string.match(condInfo.conditionStr, "(.-)/(.+)")
-    do return string.format, "%s%s", LT.Text(before), string.color("/" .. LT.Text(after), "#ACBFCA") end
-    return string.format, "%s%s", LT.Text(before), string.color("/" .. LT.Text(after), "#ACBFCA")
+    return string.format("%s%s", LT.Text(before), string.color("/" .. LT.Text(after), "#ACBFCA"))
   end)
 end
 
@@ -173,13 +172,11 @@ function TaskAppointBuildTips:BindAwakerGroup(binder)
     end
     
     local function selectBgFunc()
-      do return table.contains, self.model.chooseAwakerGroup end
-      return table.contains, self.model.chooseAwakerGroup, awakerData.tid
+      return table.contains(self.model.chooseAwakerGroup, awakerData.tid)
     end
     
     local function wrongBgFunc()
-      do return TaskDataUtils.AwakerInTask end
-      return TaskDataUtils.AwakerInTask, awakerData.tid
+      return TaskDataUtils.AwakerInTask(awakerData.tid)
     end
     
     local itemData = {
@@ -188,8 +185,7 @@ function TaskAppointBuildTips:BindAwakerGroup(binder)
       selectBgFunc = selectBgFunc,
       wrongBgFunc = wrongBgFunc,
       showPotencyInfoFunc = function()
-        do return AwakerDataUtils.HasOwnedAwaker end
-        return AwakerDataUtils.HasOwnedAwaker, awakerData.tid
+        return AwakerDataUtils.HasOwnedAwaker(awakerData.tid)
       end
     }
     itemBinder:BindComponent(CommonAwakerListItem(obj, itemData))
@@ -211,8 +207,7 @@ function TaskAppointBuildTips:BindBottomBtn(binder)
     end
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "DispatchNormal"
+    return LT.Text("DispatchNormal")
   end)
 end
 
@@ -226,11 +221,9 @@ end
 
 function TaskAppointBuildTips:_GetLeftBtnText()
   if self.model.IsEmptyTeam() then
-    do return LT.Text end
-    return LT.Text, "DispatchOneClickFormation"
+    return LT.Text("DispatchOneClickFormation")
   else
-    do return LT.Text end
-    return LT.Text, "DispatchClear"
+    return LT.Text("DispatchClear")
   end
 end
 
@@ -259,8 +252,7 @@ function TaskAppointBuildTips:_IsShowExtraAwardTips()
   if not tid then
     return
   end
-  do return TaskDataUtils.HasExtraAward end
-  return TaskDataUtils.HasExtraAward, tid
+  return TaskDataUtils.HasExtraAward(tid)
 end
 
 function TaskAppointBuildTips:Challenge()

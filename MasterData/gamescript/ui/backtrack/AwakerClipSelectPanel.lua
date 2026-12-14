@@ -35,8 +35,7 @@ function AwakerClipSelectPanel:OnBind(binder)
       local awakerData = AwakerDataUtils.GetAwakerData(awakerId)
       
       local function fullAwakenFunc()
-        do return ItemDataUtils.IsAwakerChipOverFlow end
-        return ItemDataUtils.IsAwakerChipOverFlow, itemTid
+        return ItemDataUtils.IsAwakerChipOverFlow(itemTid)
       end
       
       local function clickFunc()
@@ -50,8 +49,7 @@ function AwakerClipSelectPanel:OnBind(binder)
         fullAwakenFunc = fullAwakenFunc,
         showTextFunc = showTextFunc,
         showPotencyInfoFunc = function()
-          do return AwakerDataUtils.HasOwnedAwaker end
-          return AwakerDataUtils.HasOwnedAwaker, awakerId
+          return AwakerDataUtils.HasOwnedAwaker(awakerId)
         end
       }
       itemBinder:BindComponent(CommonAwakerListItem(item, itemData))

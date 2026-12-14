@@ -161,8 +161,7 @@ local function update_info(type, id, new_info, scene, async, cb)
       cb(util.deepcopy(old_entity.value))
       return
     else
-      do return util.deepcopy end
-      return util.deepcopy, old_entity.value, util.deepcopy(old_entity.value)
+      return util.deepcopy(old_entity.value)
     end
   else
     player_log.warn(player_log_util.header(), TAG, "update_player_cache_failed", {target_player_id = id}, {})
@@ -307,8 +306,7 @@ local function get_scene_info_with_expire(type, id, scene, expire_time, ignore_e
   end
   
   if ignore_expire_time then
-    do return end
-    return get_cache_data, nil, nil, nil
+    return get_cache_data()
   else
     local now = os.time()
     local diff = now - create_ts
@@ -316,8 +314,7 @@ local function get_scene_info_with_expire(type, id, scene, expire_time, ignore_e
       M.trigger_expire_event(id)
       return nil
     else
-      do return end
-      return get_cache_data, id
+      return get_cache_data()
     end
   end
 end
@@ -358,11 +355,9 @@ end
 
 local function get_info(type, id, scene, ignore_expire_time)
   if scene then
-    do return get_scene_info_with_expire, type, id, scene, scene_expire_time[scene] or DEFAULT_EXPIRE_TIME end
-    return get_scene_info_with_expire, type, id, scene, scene_expire_time[scene] or DEFAULT_EXPIRE_TIME, ignore_expire_time
+    return get_scene_info_with_expire(type, id, scene, scene_expire_time[scene] or DEFAULT_EXPIRE_TIME, ignore_expire_time)
   else
-    do return get_info_with_expire, type, id, cache_expire_time end
-    return get_info_with_expire, type, id, cache_expire_time, ignore_expire_time, ignore_expire_time
+    return get_info_with_expire(type, id, cache_expire_time, ignore_expire_time)
   end
 end
 

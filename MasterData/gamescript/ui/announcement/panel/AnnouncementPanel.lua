@@ -129,8 +129,7 @@ function AnnouncementPanel:_SetTitle()
   if not data then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, data.title
+  return LT.Text(data.title)
 end
 
 function AnnouncementPanel:_SetSubTitle()
@@ -138,8 +137,7 @@ function AnnouncementPanel:_SetSubTitle()
   if not data then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, data.subTitle
+  return LT.Text(data.subTitle)
 end
 
 function AnnouncementPanel:_SetContent()
@@ -147,8 +145,7 @@ function AnnouncementPanel:_SetContent()
   if not data then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, data.content
+  return LT.Text(data.content)
 end
 
 function AnnouncementPanel:_SetContentImage()
@@ -308,8 +305,7 @@ function AnnouncementPanel:GetBtnReadAllState()
 end
 
 function AnnouncementPanel:GetBtnReadAllText()
-  do return LT.Text end
-  return LT.Text, "ReadAllStr"
+  return LT.Text("ReadAllStr")
 end
 
 function AnnouncementPanel:OnUnbind()

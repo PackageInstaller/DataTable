@@ -19,8 +19,7 @@ function ActivityWorldOceanBossComp:OnBind(binder)
   binder:BindToRaw(function(_, _, _)
     self:SetProgressText()
   end, function()
-    do return self.GetProgress end
-    return self.GetProgress, self
+    return self:GetProgress()
   end)
   self:BindActivitName()
   self:_SetActivityPlot()
@@ -75,18 +74,15 @@ function ActivityWorldOceanBossComp:BindChallengeCount()
     if 0 ~= limitCount then
       local countText = string.format("%d/%d", winCount, limitCount)
       if limitCount <= winCount then
-        do return LT.Textf, "DeepSeaInvasionDefensiveActiviityTips4", string.color(countText, "#FF0000") end
-        return LT.Textf, "DeepSeaInvasionDefensiveActiviityTips4", string.color(countText, "#FF0000")
+        return LT.Textf("DeepSeaInvasionDefensiveActiviityTips4", string.color(countText, "#FF0000"))
       else
-        do return LT.Textf, "DeepSeaInvasionDefensiveActiviityTips4" end
-        return LT.Textf, "DeepSeaInvasionDefensiveActiviityTips4", countText, string.color(countText, "#FF0000")
+        return LT.Textf("DeepSeaInvasionDefensiveActiviityTips4", countText)
       end
     end
   end)
   self.binder:BindToTextColorOld(self.ui.Text_ChallengeCount, function()
     if self:IsMaxChallengeCount() then
-      do return ColorUtils.GetColorHexCode, "UXWarning" end
-      return ColorUtils.GetColorHexCode, "UXWarning", cd.ColorType.Dark
+      return ColorUtils.GetColorHexCode("UXWarning", cd.ColorType.Dark)
     end
   end)
 end

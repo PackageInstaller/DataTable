@@ -106,8 +106,7 @@ function SummonGiftTask:TimerFixedUpdate()
   else
     timeText = LT.Text("ActivityTimeExpired")
     self.binder:BindToTextColorOld(self.ui.Text_Time, function()
-      do return ColorUtils.GetColorHexCode, "UXWarning" end
-      return ColorUtils.GetColorHexCode, "UXWarning", cd.ColorType.Dark
+      return ColorUtils.GetColorHexCode("UXWarning", cd.ColorType.Dark)
     end)
     self.binder:SetActive(self.ui.Group_Expired, true)
   end
@@ -115,8 +114,7 @@ function SummonGiftTask:TimerFixedUpdate()
 end
 
 function SummonGiftTask:GetTaskEndTs()
-  do return DT.GetConstant end
-  return DT.GetConstant, "DeepSeaInvasionDefensiveActiviityTaskEnd"
+  return DT.GetConstant("DeepSeaInvasionDefensiveActiviityTaskEnd")
 end
 
 function SummonGiftTask:ClearTimer()

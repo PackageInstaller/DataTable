@@ -64,16 +64,14 @@ function GroupDownloadMgr:IsGroupDownload(group)
   end
   local groupFiles = "DownloadGroup_" .. group
   local path = DownloadHelper.GetDownloadPathDefault() .. "/" .. groupFiles
-  do return AssetLoadUtil.IsFileExist end
-  return AssetLoadUtil.IsFileExist, path
+  return AssetLoadUtil.IsFileExist(path)
 end
 
 function GroupDownloadMgr:LoadDownloadingVersion()
   local groupFiles = "DownloadGroup_Ver_Download"
   local path = DownloadHelper.GetDownloadPathDefault() .. "/" .. groupFiles
   if AssetLoadUtil.ReadFile ~= nil and AssetLoadUtil.IsFileExist(path) then
-    do return AssetLoadUtil.ReadFile end
-    return AssetLoadUtil.ReadFile, path
+    return AssetLoadUtil.ReadFile(path)
   end
 end
 

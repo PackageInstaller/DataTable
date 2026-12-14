@@ -14,12 +14,10 @@ function AwakerMiniListItem:OnBind(binder)
     return self.model.selectAwakerId ~= self.awakerData.tid
   end)
   binder:BindToImage(self.ui.Image_Awaker, function()
-    do return self.model.GetLittleIcon, self.model end
-    return self.model.GetLittleIcon, self.model, self.awakerData.tid
+    return self.model:GetLittleIcon(self.awakerData.tid)
   end)
   binder:BindToImage(self.ui.Image_Quality, function()
-    do return AwakerDataUtils.GetAwakerQualityColor end
-    return AwakerDataUtils.GetAwakerQualityColor, self.awakerData.tid
+    return AwakerDataUtils.GetAwakerQualityColor(self.awakerData.tid)
   end)
   binder:BindToVisible(self.ui.Image_Select, function()
     return self.model.selectAwakerId == self.awakerData.tid

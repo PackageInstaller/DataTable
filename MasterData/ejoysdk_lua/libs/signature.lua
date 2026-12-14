@@ -180,8 +180,7 @@ function M.save_secret(client_private, m_token, exchange_data, signature_version
 end
 
 function M.get_secret(m_token)
-  do return get_sign end
-  return get_sign, m_token
+  return get_sign(m_token)
 end
 
 function M.get_server_signature_versions(m_token)

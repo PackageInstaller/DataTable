@@ -10,8 +10,7 @@ local function createCommonIconItemModelState()
     if not uid or 0 == uid then
       return nil
     end
-    do return state.GetDataByUid, state end
-    return state.GetDataByUid, state, uid
+    return state:GetDataByUid(uid)
   end
   
   state.multiChosenUidMap = {}
@@ -57,8 +56,7 @@ local function createCommonIconItemModelViews(data)
   end
   
   function views:GetItemType(tid)
-    do return ItemDataUtils.GetItemType end
-    return ItemDataUtils.GetItemType, tid
+    return ItemDataUtils.GetItemType(tid)
   end
   
   function views:GetDataByUid(uid)
@@ -68,8 +66,7 @@ local function createCommonIconItemModelViews(data)
     if data.itemDataMap then
       return data.itemDataMap[uid]
     end
-    do return ItemDataUtils.GetItemByUid end
-    return ItemDataUtils.GetItemByUid, uid
+    return ItemDataUtils.GetItemByUid(uid)
   end
   
   function views:GetDataByTid(tid)
@@ -85,8 +82,7 @@ local function createCommonIconItemModelViews(data)
       end
       Logger.Debug("注意, 有自定义数据池, 却找不到对应数据, tid ==>", tid)
     end
-    do return ItemDataUtils.GetItemByTid end
-    return ItemDataUtils.GetItemByTid, tid, tid, pairs(data.itemDataMap)
+    return ItemDataUtils.GetItemByTid(tid)
   end
   
   function views:GetItemNumByTid(tid)
@@ -98,8 +94,7 @@ local function createCommonIconItemModelViews(data)
       end
       Logger.Debug("注意, 有自定义数据池, 却找不到对应数据, tid ==>", tid)
     end
-    do return ItemDataUtils.GetItemNum end
-    return ItemDataUtils.GetItemNum, tid, tid, pairs(data.itemDataMap)
+    return ItemDataUtils.GetItemNum(tid)
   end
   
   function views:GetIcon(tid)
@@ -107,8 +102,7 @@ local function createCommonIconItemModelViews(data)
       Logger.Error("Error Parameter: nil")
       return
     end
-    do return ItemDataUtils.GetIcon end
-    return ItemDataUtils.GetIcon, tid
+    return ItemDataUtils.GetIcon(tid)
   end
   
   function views:GetIsCanUse(uid)
@@ -130,8 +124,7 @@ local function createCommonIconItemModelViews(data)
     if not tid or "" == tid then
       return ""
     end
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, tid
+    return AwakerDataUtils.GetLittleIcon(tid)
   end
   
   function views:GetAwakerCircleHeadIcon(tid)
@@ -140,16 +133,14 @@ local function createCommonIconItemModelViews(data)
   end
   
   function views:GetAwakerName(tid)
-    do return AwakerDataUtils.GetAwakerName end
-    return AwakerDataUtils.GetAwakerName, tid
+    return AwakerDataUtils.GetAwakerName(tid)
   end
   
   function views:GetCurWeaponRefineLevel()
     if 0 == data.chosenUid or data.chosenUid == nil then
       return 0
     end
-    do return self.GetWeaponRefineLevelByUid, self end
-    return self.GetWeaponRefineLevelByUid, self, data.chosenUid
+    return self:GetWeaponRefineLevelByUid(data.chosenUid)
   end
   
   function views:GetWeaponRefineLevelByUid(uid)
@@ -182,8 +173,7 @@ local function createCommonIconItemModelViews(data)
     if 0 == data.chosenUid or data.chosenUid == nil then
       return 0
     end
-    do return self.GetTrinketLevelByUid, self end
-    return self.GetTrinketLevelByUid, self, data.chosenUid
+    return self:GetTrinketLevelByUid(data.chosenUid)
   end
   
   function views:GetTrinketLevelByUid(uid)
@@ -213,13 +203,11 @@ local function createCommonIconItemModelViews(data)
   end
   
   function views:GetItemQualityImage(tid)
-    do return ItemDataUtils.GetQualityFramePath end
-    return ItemDataUtils.GetQualityFramePath, tid
+    return ItemDataUtils.GetQualityFramePath(tid)
   end
   
   function views:GetItemLocked(uid)
-    do return ItemDataUtils.GetItemLocked end
-    return ItemDataUtils.GetItemLocked, uid
+    return ItemDataUtils.GetItemLocked(uid)
   end
   
   function views:IsItemNew(uid)

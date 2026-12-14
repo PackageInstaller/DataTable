@@ -45,8 +45,7 @@ function BattleCardDeckExpClient:GetAttr(attrName)
     return #self.cardList
   end
   if "GetCardByType" == attrName then
-    do return self._GetEmptyCard end
-    return self._GetEmptyCard, self
+    return self:_GetEmptyCard()
   end
   return 0
 end
@@ -66,8 +65,7 @@ end
 
 function BattleCardDeckExpClient:DefaultFunc(funcName)
   if "GetCardByType" == funcName then
-    do return self._GetEmptyCard end
-    return self._GetEmptyCard, self
+    return self:_GetEmptyCard()
   end
   return 0
 end

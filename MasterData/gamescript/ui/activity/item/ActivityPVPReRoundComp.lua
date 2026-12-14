@@ -116,8 +116,7 @@ function ActivityPVPReRoundComp:BindCoin(showMoneyGroup)
       local moneyItemCfg = showMoneyId and ItemDataUtils.GetItemConfig(showMoneyId)
       if moneyItemCfg and imageGo and numTextGo then
         self.binder:BindToText(numTextGo, function()
-          do return ItemDataUtils.GetItemNum end
-          return ItemDataUtils.GetItemNum, showMoneyId
+          return ItemDataUtils.GetItemNum(showMoneyId)
         end)
         self.binder:SetImageSync(imageGo, ItemDataUtils.GetIcon(showMoneyId))
       end
@@ -162,8 +161,7 @@ function ActivityPVPReRoundComp:BindAchievementProgress()
     end
     cbinder:BindComponent(NewRedCom(self.ui.Red_Achieve)):BindTaskList(redTaskList)
   end, function()
-    do return ActivityDataUtils.GetActivityData end
-    return ActivityDataUtils.GetActivityData, self.activityTid
+    return ActivityDataUtils.GetActivityData(self.activityTid)
   end)
 end
 
@@ -173,8 +171,7 @@ end
 
 function ActivityPVPReRoundComp:_RedFunc()
   local shopTypeList = ShopExtModel.Instance:GetShopTypeListByActivityTid(self.activityTid)
-  do return RedPointDataUtils.GetShopRedByShopTypes end
-  return RedPointDataUtils.GetShopRedByShopTypes, shopTypeList
+  return RedPointDataUtils.GetShopRedByShopTypes(shopTypeList)
 end
 
 function ActivityPVPReRoundComp:PlayTimeline(timelinePath)

@@ -12,8 +12,7 @@ end
 
 function WeaponSlotComp:OnBind(binder)
   binder:BindToVisible(self.ui.Group_Lock, function()
-    do return self.weaponSlotModel.IsLocked end
-    return self.weaponSlotModel.IsLocked, self.weaponSlotModel
+    return self.weaponSlotModel:IsLocked()
   end)
   binder:BindToVisible(self.ui.Group_Empty, function()
     if table.next(AwakerDataUtils.GetMockAwakerMap()) then
@@ -22,24 +21,20 @@ function WeaponSlotComp:OnBind(binder)
     return not self.weaponSlotModel:IsLocked() and not self.weaponSlotModel:HasWeapon()
   end)
   binder:BindToVisible(self.ui.Group_Weapon_Info, function()
-    do return self.weaponSlotModel.HasWeapon end
-    return self.weaponSlotModel.HasWeapon, self.weaponSlotModel
+    return self.weaponSlotModel:HasWeapon()
   end)
   binder:BindToRaw(function(childBinder, path)
     if "" ~= path then
       childBinder:BindComponent(AwakerWeaponPrefab(self.ui.Image_Weapon_Large, path, 0.8))
     end
   end, function()
-    do return self.weaponSlotModel.GetWeaponIconLarge end
-    return self.weaponSlotModel.GetWeaponIconLarge, self.weaponSlotModel
+    return self.weaponSlotModel:GetWeaponIconLarge()
   end)
   binder:BindToImage(self.ui.Image_Weapon_Quality, function()
-    do return self.weaponSlotModel.GetWeaponQualityLarge end
-    return self.weaponSlotModel.GetWeaponQualityLarge, self.weaponSlotModel
+    return self.weaponSlotModel:GetWeaponQualityLarge()
   end)
   binder:BindToText(self.ui.Text_WeaponName, function()
-    do return self.weaponSlotModel.GetWeaponName end
-    return self.weaponSlotModel.GetWeaponName, self.weaponSlotModel
+    return self.weaponSlotModel:GetWeaponName()
   end)
   binder:BindToRaw(function(_, refineLevel)
     for idx = 1, self.refineStage1Stars:NumStars() do
@@ -56,8 +51,7 @@ function WeaponSlotComp:OnBind(binder)
       self.ui.RootLevel:SetActive(false)
     end
   end, function()
-    do return self.weaponSlotModel.GetWeaponRefineLevel end
-    return self.weaponSlotModel.GetWeaponRefineLevel, self.weaponSlotModel
+    return self.weaponSlotModel:GetWeaponRefineLevel()
   end)
   binder:BindToRaw(function(_, attr)
     if attr.id then
@@ -70,12 +64,10 @@ function WeaponSlotComp:OnBind(binder)
       binder:SetText(self.ui.Attr_Num, value)
     end
   end, function()
-    do return self.weaponSlotModel.GetWeaponSecondaryAttr end
-    return self.weaponSlotModel.GetWeaponSecondaryAttr, self.weaponSlotModel
+    return self.weaponSlotModel:GetWeaponSecondaryAttr()
   end)
   binder:BindToText(self.ui.Text_WeaponInfo, function()
-    do return self.weaponSlotModel.GetStateDesc end
-    return self.weaponSlotModel.GetStateDesc, self.weaponSlotModel
+    return self.weaponSlotModel:GetStateDesc()
   end)
   binder:BindButtonClick(self.ui.Btn_Click, function()
     if table.next(AwakerDataUtils.GetMockAwakerMap()) then

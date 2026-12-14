@@ -38,6 +38,9 @@ function LoginPanel:OnBind(binder)
     end
     return ApplicationUtils.is_debug_mode() and not SdkMgr.Instance:IsSdkLogin()
   end)
+  if ApplicationUtils.IsEditor() then
+    binder:BindComponent(QuickAccountComp(self.ui.Btn_Server))
+  end
   binder:BindToVisible(self.ui.InputField_Account, function()
     return not SdkMgr.Instance:IsSdkLogin()
   end)
@@ -84,25 +87,20 @@ function LoginPanel:OnBind(binder)
     SdkMgr.Instance:OpenSdkAgeView()
   end)
   binder:BindToRaw(System.fn(self, self.SetAccountInputInteractable), function()
-    do return SdkMgr.Instance.IsSdkLogin end
-    return SdkMgr.Instance.IsSdkLogin, SdkMgr.Instance
+    return SdkMgr.Instance:IsSdkLogin()
   end)
   binder:BindToRaw(System.fn(self, self.SetAccountInputText), function()
     if not SdkMgr.Instance:IsSdkLogin() then
       local account = LoginMgr.Instance.model.account
       if nil ~= account then
-        do return LT.Text end
-        return LT.Text, account
+        return LT.Text(account)
       end
-      do return LoginMgr.Instance.model.GetLocalCacheAccount end
-      return LoginMgr.Instance.model.GetLocalCacheAccount, LoginMgr.Instance.model
+      return LoginMgr.Instance.model:GetLocalCacheAccount()
     end
-    do return SdkMgr.Instance.GetPid end
-    return SdkMgr.Instance.GetPid, SdkMgr.Instance, LoginMgr.Instance.model
+    return SdkMgr.Instance:GetPid()
   end)
   binder:BindToText(self.accountInputField.placeholder, function()
-    do return LT.Text end
-    return LT.Text, "Dev_EnterAccount"
+    return LT.Text("Dev_EnterAccount")
   end)
   binder:BindToText(self.ui.Text_ServerName, function()
     local serverName = LoginMgr.Instance.model:GetServerName()
@@ -113,8 +111,7 @@ function LoginPanel:OnBind(binder)
           return serverName
         end
       end
-      do return LT.Text end
-      return LT.Text, "Dev_SelectServer", cd.LocalSaveKeyCommon.ServerName
+      return LT.Text("Dev_SelectServer")
     end
     return serverName
   end)
@@ -553,16 +550,14 @@ function LoginPanel:OnClickBtnSetting()
 end
 
 function LoginPanel:IsShowUserCenter()
-  do return self.GetPlatformEntryVisiable end
-  return self.GetPlatformEntryVisiable, self
+  return self:GetPlatformEntryVisiable()
 end
 
 function LoginPanel:IsShowService()
   if SdkMgr:IsXiao7() then
     return false
   end
-  do return self.GetPlatformEntryVisiable end
-  return self.GetPlatformEntryVisiable, self
+  return self:GetPlatformEntryVisiable()
 end
 
 function LoginPanel:GetPlatformEntryVisiable()

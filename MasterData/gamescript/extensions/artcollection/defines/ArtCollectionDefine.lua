@@ -41,5 +41,4 @@ ArtCollectionDefine.CGList = Readonly({
   ArtCollectionDefine.RewardType.RadioDrama
 })
 ArtCollectionDefine.CGType = "CG"
-do return Readonly, ArtCollectionDefine end
-return Readonly, ArtCollectionDefine, "ArtCollectionDefine", ArtCollectionDefine.RewardType.ScenesCG, ArtCollectionDefine.RewardType.PromotionVideo, ArtCollectionDefine.RewardType.ActivityCG, ArtCollectionDefine.RewardType.RadioDrama
+return Readonly(ArtCollectionDefine, "ArtCollectionDefine")

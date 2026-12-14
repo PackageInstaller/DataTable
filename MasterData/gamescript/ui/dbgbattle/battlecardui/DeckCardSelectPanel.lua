@@ -48,11 +48,9 @@ function DeckCardSelectPanel:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Chinese, function()
     if self.extraProperties.desc then
-      do return LT.Text end
-      return LT.Text, self.extraProperties.desc, nil, nil
+      return LT.Text(self.extraProperties.desc)
     else
-      do return LT.Textf, "Battle_ChooseCardToHand", tostring(self.selectNum) end
-      return LT.Textf, "Battle_ChooseCardToHand", tostring(self.selectNum)
+      return LT.Textf("Battle_ChooseCardToHand", tostring(self.selectNum))
     end
   end)
   self.ui.UI_Common_Btn_Back1:SetActive(self.cancelable)

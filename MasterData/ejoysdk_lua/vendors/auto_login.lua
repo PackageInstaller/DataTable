@@ -54,8 +54,7 @@ local function can_channel_login()
     local init_args = E.CONFIG.get_config(E.CONFIG.KEY.INIT_ARGS)
     local channel_vendor = EV.get(channel)
     if channel_vendor and channel_vendor.check_args then
-      do return channel_vendor.check_args end
-      return channel_vendor.check_args, init_args
+      return channel_vendor.check_args(init_args)
     end
   end
   return false
@@ -128,8 +127,7 @@ local function auto_login_support(type)
     flag = THIRDPARTY_APP.IOS[type]
   end
   if flag then
-    do return E.Sysinfo.is_app_install end
-    return E.Sysinfo.is_app_install, flag, "SYNC_IS_SUPPORT_PLAY_SERVICE", {}
+    return E.Sysinfo.is_app_install(flag)
   else
     return true
   end
@@ -221,13 +219,11 @@ function M.need_auto_login_with_vendor_name(vendor_name)
 end
 
 local function need_steam_auto_login()
-  do return M.need_auto_login_with_vendor_name end
-  return M.need_auto_login_with_vendor_name, "STEAM"
+  return M.need_auto_login_with_vendor_name("STEAM")
 end
 
 local function need_epic_auto_login()
-  do return M.need_auto_login_with_vendor_name end
-  return M.need_auto_login_with_vendor_name, "EPIC"
+  return M.need_auto_login_with_vendor_name("EPIC")
 end
 
 local function need_dmm_auto_login()
@@ -411,8 +407,7 @@ function M.init(opt, cb)
 end
 
 function M.get_last_login()
-  do return LAST_OFFICIAL_LOGIN_VENDOR.get end
-  return LAST_OFFICIAL_LOGIN_VENDOR.get, LAST_OFFICIAL_LOGIN_VENDOR
+  return LAST_OFFICIAL_LOGIN_VENDOR:get()
 end
 
 function M.set_last_login(vendor)
@@ -428,8 +423,7 @@ function M.clear_last_login()
 end
 
 function M.merge_info(info, pinfo)
-  do return M.merge_helper, info end
-  return M.merge_helper, info, pinfo
+  return M.merge_helper(info, pinfo)
 end
 
 function M.simple_token()

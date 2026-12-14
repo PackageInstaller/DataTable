@@ -168,8 +168,7 @@ function CITA.login(_ext, cb)
 end
 
 function CITA.merge_info(info, pinfo)
-  do return CITA.merge_helper, info end
-  return CITA.merge_helper, info, pinfo
+  return CITA.merge_helper(info, pinfo)
 end
 
 function CITA.simple_token()

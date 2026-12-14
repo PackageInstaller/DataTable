@@ -40,8 +40,7 @@ end
 
 function CommonConceptView:InitCollectRate()
   self:AddViewComponentOnce(self.ui.Image_Mail, CollectionRewardCom, self:_GetRewardType(), function()
-    do return ArtCollectionController.Instance.CollectUnlockCntByTids, ArtCollectionController.Instance end
-    return ArtCollectionController.Instance.CollectUnlockCntByTids, ArtCollectionController.Instance, self.list
+    return ArtCollectionController.Instance:CollectUnlockCntByTids(self.list)
   end)
 end
 

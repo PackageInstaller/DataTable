@@ -62,8 +62,7 @@ function ActivityPreOrderItem:IsTaskCanGet()
 end
 
 function ActivityPreOrderItem:IsTaskGot()
-  do return TaskDataUtils.TaskFinshAndGetedAward end
-  return TaskDataUtils.TaskFinshAndGetedAward, self.taskId
+  return TaskDataUtils.TaskFinshAndGetedAward(self.taskId)
 end
 
 function ActivityPreOrderItem:IsTaskBought()
@@ -88,18 +87,15 @@ function ActivityPreOrderItem:GetTaskTimeText()
   if isCanGet and isTimeOk then
     return "PreOrderTobeClaimed"
   elseif isBought then
-    do return LT.Textf, "PreOrderNeedWaitTobeClaimed" end
-    return LT.Textf, "PreOrderNeedWaitTobeClaimed", timeStr
+    return LT.Textf("PreOrderNeedWaitTobeClaimed", timeStr)
   else
     if bookingTimeStr then
-      do return LT.Textf, "NewPreOrderPurchaseTobeClaimed" end
-      return LT.Textf, "NewPreOrderPurchaseTobeClaimed", bookingTimeStr
+      return LT.Textf("NewPreOrderPurchaseTobeClaimed", bookingTimeStr)
     end
     if isTimeOk then
       return "PreOrderNotPurchasedTobeClaimed"
     else
-      do return LT.Textf, "PreOrderNotPurchasedNeedWait" end
-      return LT.Textf, "PreOrderNotPurchasedNeedWait", timeStr
+      return LT.Textf("PreOrderNotPurchasedNeedWait", timeStr)
     end
   end
 end
@@ -110,8 +106,7 @@ function ActivityPreOrderItem:GetBookingLeftTimeStr()
   end
   local leftBookingTime = self.bookExpiredTime - self.curTime.value
   if leftBookingTime > 0 then
-    do return TimeUtils.format2 end
-    return TimeUtils.format2, leftBookingTime
+    return TimeUtils.format2(leftBookingTime)
   end
 end
 
@@ -130,16 +125,13 @@ function ActivityPreOrderItem:CreateTaskItems(taskId, gameObjList)
           return not self:IsTaskCanGet() and not self:IsTaskGot()
         end,
         isGotFunc = function()
-          do return TaskDataUtils.TaskFinshAndGetedAward end
-          return TaskDataUtils.TaskFinshAndGetedAward, taskId
+          return TaskDataUtils.TaskFinshAndGetedAward(taskId)
         end,
         isShowRing = function()
-          do return self.IsTaskCanGet end
-          return self.IsTaskCanGet, self
+          return self:IsTaskCanGet()
         end,
         redFunc = function()
-          do return self.IsTaskCanGet end
-          return self.IsTaskCanGet, self
+          return self:IsTaskCanGet()
         end
       }
       self.binder:BindComponent(CommonIconItemType2(gameObj, itemData))
@@ -148,8 +140,7 @@ function ActivityPreOrderItem:CreateTaskItems(taskId, gameObjList)
 end
 
 function ActivityPreOrderItem:IsTaskRewardCanGet(taskId)
-  do return TaskDataUtils.IsTaskCanReward end
-  return TaskDataUtils.IsTaskCanReward, taskId
+  return TaskDataUtils.IsTaskCanReward(taskId)
 end
 
 function ActivityPreOrderItem:ClickItem(taskId, itemId)

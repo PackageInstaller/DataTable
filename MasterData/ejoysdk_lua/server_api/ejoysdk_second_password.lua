@@ -10,8 +10,7 @@ local function encrypt_password(password)
   local rc4_init_key = "rc4_key_ZWxpeGlyaQ=="
   local rc4_key = _ejoysdk_crypt.rc4_key(rc4_init_key)
   local encrypt_key = _ejoysdk_crypt.rc4_encrypt(password, rc4_key)
-  do return _ejoysdk_crypt.base64encode end
-  return _ejoysdk_crypt.base64encode, encrypt_key
+  return _ejoysdk_crypt.base64encode(encrypt_key)
 end
 
 function M.get_status(cb)

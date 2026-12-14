@@ -12,8 +12,7 @@ function Rand.new(seed, battleEngine)
 end
 
 function Rand:getstate()
-  do return self.crand.getstate end
-  return self.crand.getstate, self.crand
+  return self.crand:getstate()
 end
 
 function Rand:setstate(state)
@@ -36,11 +35,9 @@ end
 function Rand:randomseed(seed)
   local crand = self.crand
   if nil == seed then
-    do return crand.randomseed, crand, os.time() end
-    return crand.randomseed, crand, os.time()
+    return crand:randomseed(os.time())
   end
-  do return crand.randomseed, crand end
-  return crand.randomseed, crand, seed
+  return crand:randomseed(seed)
 end
 
 return Rand

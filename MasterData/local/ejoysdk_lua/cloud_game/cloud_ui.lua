@@ -658,8 +658,7 @@ function M.set_instant_mode()
 end
 
 function M.is_instant_mode()
-  do return end
-  return UI.is_instant_mode, nil
+  return UI.is_instant_mode()
 end
 
 function M.show_network_quality_low()

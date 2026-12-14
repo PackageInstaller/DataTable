@@ -172,8 +172,7 @@ local function parse_qrcode(content)
   if parse_succ then
     return true, qr_info
   end
-  do return parse_url end
-  return parse_url, content, "扫码解析 json 成功？" .. tostring(parse_succ), tostring(parse_succ), parse_succ
+  return parse_url(content)
 end
 
 function M.qrcode_scan_with_permission_dialog(cb)
@@ -434,8 +433,7 @@ function M.show_qrcode(content)
 end
 
 function M.gen_qrcode_bmp(content)
-  do return E.QRCode.gen_bmp end
-  return E.QRCode.gen_bmp, content
+  return E.QRCode.gen_bmp(content)
 end
 
 function M.get_qrcode(type, cb)

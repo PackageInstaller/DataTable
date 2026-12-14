@@ -1,8 +1,7 @@
 local CommunityCfgUtils = {}
 
 function CommunityCfgUtils.GetCommunityNameList()
-  do return DT.GetOriginalConstant end
-  return DT.GetOriginalConstant, "Community"
+  return DT.GetOriginalConstant("Community")
 end
 
 function CommunityCfgUtils.GetCommunityConstantKey(communityName)

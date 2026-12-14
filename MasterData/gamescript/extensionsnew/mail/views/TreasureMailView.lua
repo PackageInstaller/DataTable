@@ -18,25 +18,23 @@ function TreasureMailView:OnBuildView()
     clickFunc = System.fn(self, self.Close)
   }
   self:AddViewComponentOnce(self.ui.UI_Common_Popup_Tips_L, UICompCommonPopupTips, commonPopupConfirmTipsData)
-  UIUtils.ReplaceCircularListWithTable(self.ui.ScrollView_Mail, self.ui.Btn_Mail)
-  UIUtils.ReplaceCircularListWithTable(self.ui.ScrollView_Goods, self.ui.UI_Common_Item_WuPin_Type2)
   self:_InitTableviews()
 end
 
 function TreasureMailView:_InitTableviews()
   self._mailTableview = self:CreateTableview(self.ui.ScrollView_Mail, function(_)
-    if self.model.treasureNeedSort then
-      self.model:SortTreasureMailList()
-      self.model:SetTreasureNeedSort(false)
-    end
     return #self.model.treasureMailList
   end, function(view, index)
-    local mailData = self.model.treasureMailList[index]
+    local mailList = self.model.treasureMailList
+    local mailData = mailList[index]
     local cell = self:DequeueCell(view, self.ui.Btn_Mail)
     local isSelected = mailData:GetMailUid() == self.model.selectTreasureMailUid
     self:AddViewComponentOnce(cell.gameObject, TreasureMailListItemComp, mailData, isSelected, function(uid)
       self:_OnClickMailItem(uid, index)
     end)
+    if index >= #mailList - 2 and self.model:CanTreasureMailLoadMore() then
+      MailController.Instance:ReqTreasureMailListMore()
+    end
     return cell
   end, function(_, index)
     local rt = self.ui.Btn_Mail:GetComponent(typeof(CS.UnityEngine.RectTransform))
@@ -71,10 +69,8 @@ function TreasureMailView:_InitTableviews()
     if not IsNil(rt) then
       return rt.sizeDelta.x, rt.sizeDelta.y
     end
-    return 156, 198
+    return 124.80000000000001, 124.80000000000001
   end)
-  self:_SetupTableview(self.ui.ScrollView_Mail, self._mailTableview)
-  self:_SetupTableview(self.ui.ScrollView_Goods, self._goodsTableview)
   local rawMailTableview = self.ui.ScrollView_Mail:GetComponent(typeof(CS.UITableview))
   if not IsNil(rawMailTableview) then
     function rawMailTableview.tableCellWillRemove(_, idx)
@@ -89,31 +85,11 @@ function TreasureMailView:_InitTableviews()
   end
 end
 
-function TreasureMailView:_SetupTableview(scrollView, tableView)
-  if IsNil(tableView) then
-    return
-  end
-  local scrollRect = scrollView:GetComponent(typeof(CS.UnityEngine.UI.ScrollRect))
-  if IsNil(scrollRect) then
-    return
-  end
-  local content = scrollRect.content
-  if IsNil(content) then
-    return
-  end
-  local vlg = content:GetComponent(typeof(CS.UnityEngine.UI.VerticalLayoutGroup))
-  if not IsNil(vlg) then
-    vlg.enabled = false
-  end
-  local hlg = content:GetComponent(typeof(CS.UnityEngine.UI.HorizontalLayoutGroup))
-  if not IsNil(hlg) then
-    hlg.enabled = false
-  end
-end
-
 function TreasureMailView:RegisterNotifications()
   Super.RegisterNotifications(self)
   self:RegisterLocalNotify(NotifyId.OnChangeTreasureMailData, self._RefreshAll, self)
+  self:RegisterLocalNotify(NotifyId.OnMailDeleteSuccess, self._OnMailDeleteSuccess, self)
+  self:RegisterLocalNotify(NotifyId.OnMailReadSuccess, self._OnMailReadSuccess, self)
 end
 
 function TreasureMailView:RegisterEvents()
@@ -125,13 +101,15 @@ end
 
 function TreasureMailView:OnEnterView()
   Super.OnEnterView(self)
-  self:_RefreshAll()
+  if self.model:NeedReqTreasureList() and not self.model.treasureMailLoading then
+    MailController.Instance:ReqTreasureMailList()
+  else
+    self:_RefreshAll()
+  end
   self:PlayTableViewFadeInAnim(self.ui.ScrollView_Mail)
 end
 
 function TreasureMailView:OnExitView()
-  UIUtils.DestroyRuntimeTableComponent(self.ui.ScrollView_Mail)
-  UIUtils.DestroyRuntimeTableComponent(self.ui.ScrollView_Goods)
   Super.OnExitView(self)
   self.model:SetSelectTreasureMailUid()
   self.model:SetSelectTreasureMailIndex()
@@ -150,9 +128,10 @@ end
 
 function TreasureMailView:_RefreshText()
   local uid = self.model.selectTreasureMailUid
-  local title = uid and self.model:GetMailTitle(uid) or ""
-  local publisher = uid and self.model:GetPublisher(uid) or ""
-  local timeText = uid and self.model:GetTimeInfoText(uid) or ""
+  local mail = uid and self.model:GetMail(uid)
+  local title = mail and mail:GetDisplayTitle() or ""
+  local publisher = mail and mail:GetDisplaySender() or ""
+  local timeText = mail and mail:GetTimeInfoText() or ""
   self:SetText(self.ui.Text_Introduce, title)
   self:SetText(self.ui.Text_Info, publisher)
   self:SetText(self.ui.Text_TimeInfo, LT.Textf("Mail_SendTime", timeText))
@@ -180,7 +159,8 @@ function TreasureMailView:_RefreshGoodsList()
 end
 
 function TreasureMailView:_RefreshContent()
-  local content = self.model:ParseMailText(self.model.selectTreasureMailUid)
+  local mail = self.model:GetMail(self.model.selectTreasureMailUid)
+  local content = mail and mail:ParseDisplayText()
   self:_RenderContent(content)
 end
 
@@ -245,7 +225,7 @@ function TreasureMailView:_OnClickLink(linkText)
   if linkInfo.cfgName == "Survey" then
     local mail = self.model:GetMail(self.model.selectTreasureMailUid)
     if mail then
-      self.model:ReqShowSurvey(mail)
+      MailController.Instance:ReqShowSurvey(mail)
     end
     return
   end
@@ -289,18 +269,27 @@ function TreasureMailView:_OnClickMailItem(uid, index)
   if uid == self.model.selectTreasureMailUid then
     return
   end
-  
-  local function callback()
-    self.model:SetSelectTreasureMailUid(uid)
-    self.model:SetSelectTreasureMailIndex(index)
-    self:_RefreshAll()
-  end
-  
-  self.model:ReqReadMail(uid, callback)
+  MailController.Instance:ReqReadMail(uid, index, true)
 end
 
 function TreasureMailView:_OnClickDeleteMail()
-  MailController.Instance:DeleteTreasureMail(nil, nil, System.fn(self, self._OnDeleteTreasureMailWithAnim))
+  MailController.Instance:DeleteTreasureMail()
+end
+
+function TreasureMailView:_OnMailDeleteSuccess(mail, index, isTreasure)
+  if not isTreasure then
+    return
+  end
+  self:_OnDeleteTreasureMailWithAnim(mail, index)
+end
+
+function TreasureMailView:_OnMailReadSuccess(uid, index, isTreasure)
+  if not isTreasure then
+    return
+  end
+  self.model:SetSelectTreasureMailUid(uid)
+  self.model:SetSelectTreasureMailIndex(index)
+  self:_RefreshAll()
 end
 
 function TreasureMailView:_OnDeleteTreasureMailWithAnim(mail, index)

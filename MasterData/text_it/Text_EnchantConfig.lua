@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Av. Eco>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "Dopo averla giocata, fa perdere a tutti i nemici [Arg1] punti di <PowerIconKeywords:Potere> Temporaneo."
+    Text = "Dopo averla giocata, fa perdere a tutti i nemici [Arg1] punti di <ExhaustionIconKeywords:Potere> Temporaneo."
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:Esaurimento>"
@@ -57,7 +57,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Dominio>"
   },
   EnchantConfig_18177_Desc = {
-    Text = "Pesca [Arg1] carte."
+    Text = "Quando giocata, pesca [Arg1] carte."
   },
   EnchantConfig_18177_Name = {
     Text = "<OrangeQuality:Av. Destrezza>"
@@ -75,7 +75,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Potenza Avanzata>"
   },
   EnchantConfig_18180_Desc = {
-    Text = "Quando giocata, aumenta l'Aliemus del suo Risvegliato di <Energy:[Arg1]>."
+    Text = "Quando giocata, aumenta l'Aliemus del suo Risvegliato di [Arg1]."
   },
   EnchantConfig_18180_Name = {
     Text = "<OrangeQuality:Furia Avanzata>"
@@ -99,7 +99,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Vulnerabile>"
   },
   EnchantConfig_18184_Desc = {
-    Text = "Quando giocata, ottieni <Block:[Arg1]> Scudo del Personaggio."
+    Text = "Quando giocata, ottieni [Arg1] Scudo del Personaggio."
   },
   EnchantConfig_18184_Name = {
     Text = "<OrangeQuality:Bastione Avanzato>"
@@ -123,7 +123,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Esplosione Avanzata>"
   },
   EnchantConfig_18188_Desc = {
-    Text = "Pesca [Arg1] carte."
+    Text = "Quando giocata, pesca [Arg1] carte."
   },
   EnchantConfig_18188_Name = {
     Text = "<WhiteQuality:Finezza>"
@@ -153,7 +153,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Debolezza>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "Dopo averla giocata, fa perdere a tutti i nemici [Arg1] punti di <PowerIconKeywords:Potere> Temporaneo."
+    Text = "Dopo averla giocata, fa perdere a tutti i nemici [Arg1] punti di <ExhaustionIconKeywords:Potere> Temporaneo."
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:Esaurimento Avanzato>"
@@ -171,7 +171,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Potenza>"
   },
   EnchantConfig_18196_Desc = {
-    Text = "Quando giocata, ottieni <Block:[Arg1]> Scudo del Personaggio."
+    Text = "Quando giocata, ottieni [Arg1] Scudo del Personaggio."
   },
   EnchantConfig_18196_Name = {
     Text = "<WhiteQuality:Bastion>"
@@ -183,7 +183,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Calcolo Avanzato>"
   },
   EnchantConfig_18198_Desc = {
-    Text = "Quando giocata, aumenta l'Aliemus di tutti gli altri Risvegliati di <Energy:[Arg1]>."
+    Text = "Quando giocata, aumenta l'Aliemus di tutti gli altri Risvegliati di [Arg1]."
   },
   EnchantConfig_18198_Name = {
     Text = "<OrangeQuality:Av. Catalisi>"
@@ -201,7 +201,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Eco>"
   },
   EnchantConfig_18201_Desc = {
-    Text = "Quando giocata, aumenta l'Aliemus del suo Risvegliato di <Energy:[Arg1]>."
+    Text = "Quando giocata, aumenta l'Aliemus del suo Risvegliato di [Arg1]."
   },
   EnchantConfig_18201_Name = {
     Text = "<WhiteQuality:Berserk>"
@@ -213,7 +213,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Esplosione>"
   },
   EnchantConfig_18203_Desc = {
-    Text = "Quando giocata, aumenta l'Aliemus di tutti gli altri Risvegliati di <Energy:[Arg1]>."
+    Text = "Quando giocata, aumenta l'Aliemus di tutti gli altri Risvegliati di [Arg1]."
   },
   EnchantConfig_18203_Name = {
     Text = "<WhiteQuality:Catalizzatore>"

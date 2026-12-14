@@ -30,8 +30,7 @@ function AwakerLevelUpItemUseAwakerModel:GetSortType()
 end
 
 function AwakerLevelUpItemUseAwakerModel:GetAwakerName(tid)
-  do return AwakerDataUtils.GetAwakerName end
-  return AwakerDataUtils.GetAwakerName, tid
+  return AwakerDataUtils.GetAwakerName(tid)
 end
 
 function AwakerLevelUpItemUseAwakerModel:GetAwakerLevel(tid)
@@ -49,8 +48,7 @@ function AwakerLevelUpItemUseAwakerModel:GetAwakerCurrLevelLimit(tid)
   if not awaker then
     return 0
   end
-  do return AwakerDataUtils.GetAwakerCurrLevelLimit end
-  return AwakerDataUtils.GetAwakerCurrLevelLimit, awaker
+  return AwakerDataUtils.GetAwakerCurrLevelLimit(awaker)
 end
 
 function AwakerLevelUpItemUseAwakerModel:GetAwakerConfig(tid)
@@ -70,8 +68,7 @@ function AwakerLevelUpItemUseAwakerModel:GetSortTypeTagContent(sortType, awakerT
   if not awaker then
     return
   end
-  do return AwakerDataUtils.GetSortTypeTagContent, sortType end
-  return AwakerDataUtils.GetSortTypeTagContent, sortType, awaker
+  return AwakerDataUtils.GetSortTypeTagContent(sortType, awaker)
 end
 
 function AwakerLevelUpItemUseAwakerModel:GetBaseTypeAwakerId()
@@ -102,8 +99,7 @@ function AwakerLevelUpItemUseAwakerModel:HasOwnedAwaker(tid)
   if not tid then
     return false
   end
-  do return AwakerDataUtils.HasOwnedAwaker end
-  return AwakerDataUtils.HasOwnedAwaker, tid
+  return AwakerDataUtils.HasOwnedAwaker(tid)
 end
 
 return AwakerLevelUpItemUseAwakerModel

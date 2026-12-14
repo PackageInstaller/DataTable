@@ -9,7 +9,7 @@ local Text_PVPCollect = readonly({
     Text = "彷徨う船"
   },
   PVPCollect_120526_UnknownName = {
-    Text = "霧境より"
+    Text = "霧の彼方より"
   },
   PVPCollect_121139_UnknownName = {
     Text = "再会の願い"
@@ -29,6 +29,9 @@ local Text_PVPCollect = readonly({
   PVPCollect_132237_UnknownName = {
     Text = "新世界に捧ぐ"
   },
+  PVPCollect_141356_UnknownName = {
+    Text = "うつろな人"
+  },
   PVPCollect_145480_UnknownName = {
     Text = "鯨を呑み込む嵐"
   },
@@ -38,8 +41,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "一時的なテキスト"
   },
-  PVPCollect_149734_UnknownName = {
-    Text = "永続新章"
+  PVPCollect_152050_UnknownName = {
+    Text = "終わらぬ新章"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "闇より生まれし邪悪"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "一時的なテキスト"
   },
   PVPCollect_18229_UnknownName = {
     Text = "不朽の葬儀"
@@ -81,7 +90,7 @@ local Text_PVPCollect = readonly({
     Text = "灰霧の正体"
   },
   PVPCollect_45310_UnknownName = {
-    Text = "ブラックスワン"
+    Text = "黒鳥の舞"
   },
   PVPCollect_45312_UnknownName = {
     Text = "最後の誓い"

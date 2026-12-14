@@ -71,7 +71,9 @@ function BattleAssetPreloader:PrepareAwakerAnimationAssets(resPaths)
       local spineFileName = animationConfig.spineName
       local spineName = PathStrUtils.GetBaseName(spineFileName)
       if v.roleType == bc.RoleType.Awaker then
-        self:PrepareAwakerSkillList(resPaths, animationConfig, spineName, v.configData.SkillList)
+        if not bg.isPVP then
+          self:PrepareAwakerSkillList(resPaths, animationConfig, spineName, v.configData.SkillList)
+        end
       elseif v.roleType == bc.RoleType.Monster then
         for key, keyData in pairs(v.configData) do
           if string.find(key, "SkillList") and keyData then

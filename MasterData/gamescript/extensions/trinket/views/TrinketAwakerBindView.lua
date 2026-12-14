@@ -62,6 +62,7 @@ function TrinketAwakerBindView:OnEnterView()
 end
 
 function TrinketAwakerBindView:OnExitView()
+  TrinketBindModel.Instance:ClearAwakerSession()
   self.waitingBindSuccessTips = false
   if self.clickScrollViewParts then
     self.clickScrollViewParts:Dispose()
@@ -329,13 +330,11 @@ function TrinketAwakerBindView:_ReloadTrinketListData()
     end
     
     local function isChoosed(uid)
-      do return self._IsTrinketChoosenItem, self end
-      return self._IsTrinketChoosenItem, self, uid
+      return self:_IsTrinketChoosenItem(uid)
     end
     
     local function getOwnerTid(uid)
-      do return self._GetTrinketOwnerTid, self end
-      return self._GetTrinketOwnerTid, self, uid
+      return self:_GetTrinketOwnerTid(uid)
     end
     
     for i = 1, #self.trinketViewDatas do
@@ -361,8 +360,7 @@ function TrinketAwakerBindView:_IsTrinketChoosenItem(uid)
 end
 
 function TrinketAwakerBindView:_GetTrinketOwnerTid(uid)
-  do return TrinketBindModel.Instance.GetTrinketOwnerTid, TrinketBindModel.Instance end
-  return TrinketBindModel.Instance.GetTrinketOwnerTid, TrinketBindModel.Instance, uid
+  return TrinketBindModel.Instance:GetTrinketOwnerTid(uid)
 end
 
 function TrinketAwakerBindView:_RefreshTrinketSortEditor()
@@ -451,8 +449,7 @@ function TrinketAwakerBindView:_HasAnyBoundTrinkets()
   if 0 == awakerTid then
     return false
   end
-  do return AwakerTrinketDataUtils.HasAnyValidBoundTrinket end
-  return AwakerTrinketDataUtils.HasAnyValidBoundTrinket, awakerTid
+  return AwakerTrinketDataUtils.HasAnyValidBoundTrinket(awakerTid)
 end
 
 function TrinketAwakerBindView:_ShowItemDetailTips(uid)
@@ -575,7 +572,7 @@ function TrinketAwakerBindView:_OnClickBtnStrengthen()
     return
   end
   local selectUid = TrinketBindModel.Instance:GetCurChoosenTrinketUid()
-  UIManager.Instance:Reopen(Urls.TrinketStrengthenPanel, nil, selectUid)
+  UIManager.Instance:Reopen(Urls.TrinketStrengthenPanel, nil, selectUid, nil, TrinketBindModel.Instance:GetCurAwakerTid())
 end
 
 function TrinketAwakerBindView:_OnClickTrinketFilter()

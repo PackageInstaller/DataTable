@@ -33,8 +33,7 @@ function CompTrinketEquipList:OnEnterComponent()
     end
     return #self.model.trinketShowList
   end, function(view, index)
-    do return self._TrinketCellAtIndex, self, view end
-    return self._TrinketCellAtIndex, self, view, index
+    return self:_TrinketCellAtIndex(view, index)
   end, function()
     return width, height
   end)

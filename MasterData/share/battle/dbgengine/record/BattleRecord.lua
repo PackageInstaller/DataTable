@@ -644,15 +644,14 @@ function BattleRecord:OnSelectCardEffect(effectUid, showList, num)
   self:PushRecord(frameData)
 end
 
-function BattleRecord:OnConfirm(effectUid, confirmType, lives, reason)
+function BattleRecord:OnConfirm(effectUid, confirmType, data)
   local frameData = {
     time = self.battleEngine:GetCurPassTime(),
     eventId = BattleRenderEvent.Confirm,
     data = {
       effectUid = effectUid,
       confirmType = confirmType,
-      lives = lives,
-      reason = reason or bc.ConfirmReason.None
+      data = data
     }
   }
   self:PushRecord(frameData)
@@ -846,6 +845,20 @@ function BattleRecord:OnRunTimeline(roleUid, targetUids, timelinePath, runType)
   self:PushRecord(frameData)
 end
 
+function BattleRecord:OnTargetMarkTimeline(awakerUid, skillId, switchIdle, idleName)
+  local frameData = {
+    time = self.battleEngine:GetCurPassTime(),
+    eventId = BattleRenderEvent.TargetMarkTimeline,
+    data = {
+      awakerUid = awakerUid,
+      skillId = skillId,
+      switchIdle = switchIdle,
+      idleName = idleName
+    }
+  }
+  self:PushRecord(frameData)
+end
+
 function BattleRecord:OnUpdateMonsterDamage(monsterDamage, damageOrder)
   local frameData = {
     time = self.battleEngine:GetCurPassTime(),
@@ -869,6 +882,15 @@ function BattleRecord:OnMonsterChangeName(uid, showNameKey)
     time = self.battleEngine:GetCurPassTime(),
     eventId = BattleRenderEvent.MonsterChangeName,
     data = {uid = uid, showName = showNameKey}
+  }
+  self:PushRecord(frameData)
+end
+
+function BattleRecord:OnMonsterChangeMiniIcon(uid, miniIcon)
+  local frameData = {
+    time = self.battleEngine:GetCurPassTime(),
+    eventId = BattleRenderEvent.MonsterChangeMiniIcon,
+    data = {uid = uid, miniIcon = miniIcon}
   }
   self:PushRecord(frameData)
 end

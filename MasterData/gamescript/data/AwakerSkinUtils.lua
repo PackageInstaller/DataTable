@@ -132,8 +132,7 @@ function AwakerSkinUtils.ReplaceSkinRes(resName, curSkin)
   if not awakerTid then
     return resName
   end
-  do return AwakerDataUtils.ReplaceSkinTidRes, resName, awakerTid end
-  return AwakerDataUtils.ReplaceSkinTidRes, resName, awakerTid, curSkin
+  return AwakerDataUtils.ReplaceSkinTidRes(resName, awakerTid, curSkin)
 end
 
 function AwakerSkinUtils.GetAwakerSkinListWithDefault(awakerTid)
@@ -158,8 +157,7 @@ function AwakerSkinUtils.IsOwnSkin(skinTid, awakerTid)
   skinTid = AwakerSkinUtils.UnifyToSkinTid(skinTid)
   if skinTid == CommonDefine.DefaultSkinTid then
     if awakerTid then
-      do return AwakerDataUtils.HasOwnedAwaker end
-      return AwakerDataUtils.HasOwnedAwaker, awakerTid, nil, nil
+      return AwakerDataUtils.HasOwnedAwaker(awakerTid)
     end
     return true
   end
@@ -179,8 +177,7 @@ function AwakerSkinUtils.GetSkinByShopItem(shopItemTid)
   if not item then
     return
   end
-  do return AwakerSkinUtils.GetSkinByItem end
-  return AwakerSkinUtils.GetSkinByItem, item
+  return AwakerSkinUtils.GetSkinByItem(item)
 end
 
 function AwakerSkinUtils.GetAwakerTidBySkin(skinTid)
@@ -207,8 +204,7 @@ end
 
 function AwakerSkinUtils.GetSkinName(skinTid)
   if not skinTid or skinTid == CommonDefine.DefaultSkinTid then
-    do return LT.Text end
-    return LT.Text, "DefaultWord"
+    return LT.Text("DefaultWord")
   end
   skinTid = AwakerSkinUtils.UnifyToSkinTid(skinTid)
   local skinCfg = DT.AwakerSkin[skinTid]
@@ -227,8 +223,7 @@ function AwakerSkinUtils.GetAwakerDressedSkin(awakerTid, isJumpMockData)
   if skinItemTid == CommonDefine.DefaultSkinTid then
     return nil
   end
-  do return AwakerSkinUtils.GetSkinByItem end
-  return AwakerSkinUtils.GetSkinByItem, skinItemTid
+  return AwakerSkinUtils.GetSkinByItem(skinItemTid)
 end
 
 function AwakerSkinUtils.IsDressing(skinTid, awakerTid)
@@ -274,8 +269,7 @@ function AwakerSkinUtils.GetAwakerDefaultFullHeadImg(awakerTid)
   if not config then
     return
   end
-  do return string.format, "Portraits/Fullhead/Portrait_Fullhead_Awaker_%s.png" end
-  return string.format, "Portraits/Fullhead/Portrait_Fullhead_Awaker_%s.png", config.AwakerResNum
+  return string.format("Portraits/Fullhead/Portrait_Fullhead_Awaker_%s.png", config.AwakerResNum)
 end
 
 function AwakerSkinUtils.IsAwakerOwnSkil(awakerTid)
@@ -290,8 +284,7 @@ end
 function AwakerSkinUtils.GetSkinResNum(skinTid, awakerTid)
   if not skinTid or skinTid == CommonDefine.DefaultSkinTid then
     if awakerTid then
-      do return AwakerDataUtils.GetAwakerResNum, awakerTid end
-      return AwakerDataUtils.GetAwakerResNum, awakerTid, true
+      return AwakerDataUtils.GetAwakerResNum(awakerTid, true)
     end
     return
   end
@@ -302,8 +295,7 @@ end
 
 function AwakerSkinUtils.GetSkinFullHeadImg(skinTid)
   local resNum = AwakerSkinUtils.GetSkinResNum(skinTid)
-  do return string.format, "Portraits/Fullhead/Portrait_Fullhead_Awaker_%s.png" end
-  return string.format, "Portraits/Fullhead/Portrait_Fullhead_Awaker_%s.png", resNum
+  return string.format("Portraits/Fullhead/Portrait_Fullhead_Awaker_%s.png", resNum)
 end
 
 return AwakerSkinUtils

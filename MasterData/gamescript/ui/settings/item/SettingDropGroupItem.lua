@@ -22,8 +22,7 @@ function SettingDropGroupItem:GetConfirmFunc(setUpUid)
   if not setUpUid then
     return
   end
-  do return SettingManager.Instance.GetConfirmFunc, SettingManager.Instance end
-  return SettingManager.Instance.GetConfirmFunc, SettingManager.Instance, setUpUid
+  return SettingManager.Instance:GetConfirmFunc(setUpUid)
 end
 
 function SettingDropGroupItem:OnBind(binder)
@@ -67,15 +66,13 @@ function SettingDropGroupItem:OnBind(binder)
       end)
     end
     itemBinder:BindToText(itemRes.Text_Drop_Item_Tips, function()
-      do return LT.Text end
-      return LT.Text, showVal
+      return LT.Text(showVal)
     end)
     itemBinder:BindToVisible(itemRes.Group_Nor, function()
       return not self:_IsSameVal(showVal)
     end)
     itemBinder:BindToVisible(itemRes.Group_Sel, function()
-      do return self._IsSameVal, self end
-      return self._IsSameVal, self, showVal
+      return self:_IsSameVal(showVal)
     end)
     itemBinder:BindToTextColorOld(itemRes.Text_Drop_Item_Tips, function()
       return self:_IsSameVal(showVal) and "#FFFFFF" or "#B1B0A0"
@@ -123,8 +120,7 @@ end
 
 function SettingDropGroupItem:GetLocalPosition(gameObj)
   local localPos = CS.Framework.UIUtilTool.ConvertUIWorldPosToLocalPos(gameObj.transform.position, CS.UnityEngine.GameObject.Find("UIRoot"):GetComponent(typeof(RectTransform)), CameraManager:GetUICamera())
-  do return CS.UnityEngine.Vector2, localPos.x end
-  return CS.UnityEngine.Vector2, localPos.x, localPos.y, CameraManager:GetUICamera()
+  return CS.UnityEngine.Vector2(localPos.x, localPos.y)
 end
 
 function SettingDropGroupItem:OnMaskClicked()

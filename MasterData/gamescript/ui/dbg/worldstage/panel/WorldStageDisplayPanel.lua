@@ -10,26 +10,21 @@ end
 function WorldStageDisplayPanel:OnBind(binder)
   local displayModel = binder:createModel(WorldStageDisplayModel, self.itemType, self.itemTid)
   binder:BindToText(self.ui.Text_Special, function()
-    do return displayModel.GetSpecialDesc end
-    return displayModel.GetSpecialDesc, displayModel
+    return displayModel:GetSpecialDesc()
   end)
   binder:BindToText(self.ui.Text_Introduce, function()
-    do return displayModel.GetDescription end
-    return displayModel.GetDescription, displayModel
+    return displayModel:GetDescription()
   end)
   StrUtils.SetPreferredHeight(self.ui.Text_Special)
   StrUtils.SetPreferredHeight(self.ui.Text_Introduce)
   binder:BindToText(self.ui.Text_Enchantment, function()
-    do return displayModel.GetSubName end
-    return displayModel.GetSubName, displayModel
+    return displayModel:GetSubName()
   end)
   binder:BindToText(self.ui.Text_Title, function()
-    do return displayModel.GetName end
-    return displayModel.GetName, displayModel
+    return displayModel:GetName()
   end)
   binder:BindToImage(self.ui.Image_Icon, function()
-    do return displayModel.GetDisplayIcon end
-    return displayModel.GetDisplayIcon, displayModel
+    return displayModel:GetDisplayIcon()
   end)
   binder:BindButtonClick(self.ui.Btn_Mask, System.fn(self, self.Close))
 end

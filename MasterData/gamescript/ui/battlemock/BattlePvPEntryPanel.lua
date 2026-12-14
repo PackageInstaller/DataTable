@@ -82,8 +82,7 @@ function BattlePvPEntryPanel:SaveLocalFile()
 end
 
 function BattlePvPEntryPanel:GetTextObj(objName)
-  do return Item_Gm_Battle_Art_Entry_InputFieldResource end
-  return Item_Gm_Battle_Art_Entry_InputFieldResource, self.ui[objName]
+  return Item_Gm_Battle_Art_Entry_InputFieldResource(self.ui[objName])
 end
 
 function BattlePvPEntryPanel:ReadTextFromLoclFileByUiName(uiName)

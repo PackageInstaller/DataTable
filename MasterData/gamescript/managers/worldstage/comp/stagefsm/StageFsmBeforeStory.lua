@@ -1,4 +1,8 @@
 local StageFsmBeforeStory, Super = System.NewClass("StageFsmBeforeStory", LinearFsmState)
+local HIGH_DIFFICULT_TIPS_URL = {
+  [CommonDefine.StageDiffType.High] = Urls.HighDifficultTips,
+  [CommonDefine.StageDiffType.Madness] = Urls.MadnessDifficultTips
+}
 
 function StageFsmBeforeStory:ctor(...)
   Super.ctor(self, ...)
@@ -24,8 +28,8 @@ function StageFsmBeforeStory:Enter()
   self:EnterStory()
 end
 
-function StageFsmBeforeStory:ShowHighDifficultTips(callback)
-  UIManager.Instance:Reopen(Urls.HighDifficultTips, callback)
+function StageFsmBeforeStory:ShowHighDifficultTips(url, callback)
+  UIManager.Instance:Reopen(url, callback)
 end
 
 function StageFsmBeforeStory:EnterStory()
@@ -39,13 +43,12 @@ function StageFsmBeforeStory:EnterStory()
       self:SetFinish()
       return
     end
-    local isHold = self.entity:IsStoryStage()
     AvgStoryManager.Instance:StartStoryById(storyId, nil, function()
       self:SetFinish()
     end, function()
       if self.entity:IsStoryStage() then
         if not self.entity:GetEndStoryId() and not MainCopyDataUtils.IsPlayChapterFinishPlay(self.entity.stageData.stageId) then
-          local timer = TimerManager.Instance:CreateTimer(CommonDefine.AvgConst.EndFadeTime - 0.2, 0, nil, function()
+          TimerManager.Instance:CreateTimer(CommonDefine.AvgConst.EndFadeTime - 0.2, 0, nil, function()
             AudioManager.Instance:PostSoundEvent("CHAPTER_WIN_MUSIC")
           end)
         end
@@ -55,10 +58,9 @@ function StageFsmBeforeStory:EnterStory()
     end)
   end
   
-  local stageCfg = DT.Stage[self.entity.stageData.stageId] or {}
-  local isHighDiff = 1 == stageCfg.StageHighDifficulty
-  if isHighDiff and not self.entity:IsRecover() then
-    self:ShowHighDifficultTips(startStoryFunc)
+  local tipsUrl = HIGH_DIFFICULT_TIPS_URL[CopyDataUtils.GetStageDiffType(self.entity.stageData.stageId)]
+  if tipsUrl and not self.entity:IsRecover() then
+    self:ShowHighDifficultTips(tipsUrl, startStoryFunc)
   elseif storyId then
     startStoryFunc()
   else

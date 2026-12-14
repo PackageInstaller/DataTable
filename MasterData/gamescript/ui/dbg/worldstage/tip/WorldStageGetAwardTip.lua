@@ -16,14 +16,12 @@ end
 function WorldStageGetAwardTip:OnBind(binder)
   self:OnBindAwardGroup(binder)
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, "AwardNodeGetItemTitle"
+    return LT.Text("AwardNodeGetItemTitle")
   end)
   binder:BindZ1Button(self.ui.Btn_Comfirm, System.fn(self, self.Close), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "AwardNodeGetItemButton"
+    return LT.Text("AwardNodeGetItemButton")
   end)
   binder:SetActive(self.ui.Text_Alert, false)
   local stageData = WorldStageManager.Instance:GetCurStageData()

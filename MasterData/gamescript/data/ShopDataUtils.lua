@@ -216,7 +216,7 @@ function ShopDataUtils.OpenRuneCardSelectPanel(runeTid, enchantCb)
     end
   end
   
-  UIManager.Instance:Reopen(Urls.WorldStageShopCardPanel, showCards, langInfo, confirmCallback, runeTid)
+  UIManager.Instance:Reopen(Urls.WorldStageShopCardView, showCards, langInfo, confirmCallback, runeTid)
 end
 
 function ShopDataUtils.UpdateShopDataRed(data)
@@ -271,8 +271,7 @@ function ShopDataUtils.GetChargePriceStr(chargeId)
   end
   local symbol = chargeCfg.RegionPriceSymbol[showCountryCode] or ""
   local price = tostring(chargeCfg.RegionPrice[showCountryCode]) or ""
-  do return string.format, "%s %s", symbol end
-  return string.format, "%s %s", symbol, price
+  return string.format("%s %s", symbol, price)
 end
 
 function ShopDataUtils.indexOf(t, v)

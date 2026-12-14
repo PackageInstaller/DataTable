@@ -185,8 +185,7 @@ end
 local CLOUD_SDK_ERR_CODE = {ALREADY_START = 20002}
 
 local function get_cloud_config()
-  do return end
-  return CC.get_cloud_meta_config, nil
+  return CC.get_cloud_meta_config()
 end
 
 function M.get_cloud_mode()
@@ -537,8 +536,7 @@ end
 function M.get_cloud_static_config()
   local cur_env_cloudgame_namespace = get_current_env_namespace()
   E.LOG.debug(TAG, "return config data for namespace:" .. tostring(cur_env_cloudgame_namespace))
-  do return ECC.get_config end
-  return ECC.get_config, cur_env_cloudgame_namespace, "return config data for namespace:" .. tostring(cur_env_cloudgame_namespace), tostring(cur_env_cloudgame_namespace), cur_env_cloudgame_namespace
+  return ECC.get_config(cur_env_cloudgame_namespace)
 end
 
 local function read_params_from_command_line()

@@ -106,6 +106,9 @@ local Text_CommonID = readonly({
   CommonID_Card_Imagery_Desc = {
     Text = "イメージ"
   },
+  CommonID_Card_Inscription_Desc = {
+    Text = "刻印カード"
+  },
   CommonID_Card_KeeperSkill_Desc = {
     Text = "キーオーダーカード"
   },
@@ -114,6 +117,9 @@ local Text_CommonID = readonly({
   },
   CommonID_Card_Skill_Desc = {
     Text = "スキルカード"
+  },
+  CommonID_Card_StarSign_Desc = {
+    Text = "星座カード"
   },
   CommonID_Card_State_Desc = {
     Text = "状態カード"
@@ -420,6 +426,9 @@ local Text_CommonID = readonly({
   CommonID_MessagePush_Desc = {
     Text = "メッセージ通知"
   },
+  CommonID_Message_Desc = {
+    Text = "メッセージ"
+  },
   CommonID_Modify_Desc = {
     Text = "クリックして変更"
   },
@@ -519,6 +528,9 @@ local Text_CommonID = readonly({
   },
   CommonID_StageDropAdd_Desc = {
     Text = "ダンジョン報酬増加"
+  },
+  CommonID_StageGroupAllClear_Desc = {
+    Text = "タスククリア条件：指定された章のいずれかの範囲内にあるステージをクリアする。ステージが指定されていない場合は、ステージグループ全体をクリアすることを意味する\nパラメータ1：ステージグループID\nパラメータ2：ステージ.Sequence"
   },
   CommonID_Switch_Desc = {
     Text = "スイッチ"

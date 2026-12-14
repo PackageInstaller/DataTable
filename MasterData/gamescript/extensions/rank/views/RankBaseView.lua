@@ -48,10 +48,16 @@ function RankBaseView:_RequestRankPage()
   local count = self._rankPageSize
   self:_DoRequestRankData(startIndex, count, function()
     self._rankIsRequesting = false
+    if not self.ui then
+      return
+    end
     self:_OnRankPageSuccess()
     self:_ScheduleInvalidRankRefresh()
   end, function()
     self._rankIsRequesting = false
+    if not self.ui then
+      return
+    end
     self._rankPage = math.max(1, self._rankPage - 1)
     self:_OnRankPageFail()
   end)
@@ -221,10 +227,16 @@ function RankBaseView:_RequestInvalidRankRanges(rankType, subTid, ranges, rangeI
   self._rankInvalidRefreshing = true
   self:_DoRequestRankData(startIndex, count, function()
     self._rankInvalidRefreshing = false
+    if not self.ui then
+      return
+    end
     self:_RequestInvalidRankRanges(rankType, subTid, ranges, rangeIdx + 1)
   end, function()
     self._rankInvalidRefreshing = false
     self._rankPendingInvalidRefresh = false
+    if not self.ui then
+      return
+    end
     self:_OnInvalidRankRefreshFail()
   end)
 end

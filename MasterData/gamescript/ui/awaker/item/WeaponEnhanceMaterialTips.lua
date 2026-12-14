@@ -10,24 +10,19 @@ end
 function WeaponEnhanceMaterialTips:OnBind(binder)
   local mtrlTID = self.mtrl.tid
   binder:BindToText(self.ui.Text_Name, function()
-    do return ItemDataUtils.GetName end
-    return ItemDataUtils.GetName, mtrlTID
+    return ItemDataUtils.GetName(mtrlTID)
   end)
   binder:BindToText(self.ui.Text_Type, function()
-    do return ItemDataUtils.GetItemSubTypeName end
-    return ItemDataUtils.GetItemSubTypeName, mtrlTID
+    return ItemDataUtils.GetItemSubTypeName(mtrlTID)
   end)
   binder:BindToImage(self.ui.Image_Icon, function()
-    do return ItemDataUtils.GetIcon end
-    return ItemDataUtils.GetIcon, mtrlTID
+    return ItemDataUtils.GetIcon(mtrlTID)
   end)
   binder:BindToImage(self.ui.Image_Title_Quality, function()
-    do return ItemDataUtils.GetTitleQualityFramePath end
-    return ItemDataUtils.GetTitleQualityFramePath, mtrlTID
+    return ItemDataUtils.GetTitleQualityFramePath(mtrlTID)
   end)
   binder:BindToImage(self.ui.Image_Bg_Quality, function()
-    do return ItemDataUtils.GetBgQualityFramePath end
-    return ItemDataUtils.GetBgQualityFramePath, mtrlTID
+    return ItemDataUtils.GetBgQualityFramePath(mtrlTID)
   end)
   self.ui.UI_Common_Btn_Lock:SetActive(false)
   if self.mtrl.isWeapon then
@@ -42,8 +37,7 @@ function WeaponEnhanceMaterialTips:OnBind(binder)
       local uiValue = self.ui.Textt_Main_Property_Count
       self:_SetAttr(binder, uiName, uiValue, attr)
     end, function()
-      do return weaponDetailModel.GetSecondaryAttr end
-      return weaponDetailModel.GetSecondaryAttr, weaponDetailModel
+      return weaponDetailModel:GetSecondaryAttr()
     end)
     binder:BindToRaw(function(_, primaryAttrs)
       local uiName_1 = self.ui.Text_Prim_Attr_Name_1
@@ -56,22 +50,19 @@ function WeaponEnhanceMaterialTips:OnBind(binder)
       local uiValue_3 = self.ui.Text_Prim_Attr_Value_3
       self:_SetAttr(binder, uiName_3, uiValue_3, primaryAttrs[3])
     end, function()
-      do return weaponDetailModel.GetPrimaryAttrs end
-      return weaponDetailModel.GetPrimaryAttrs, weaponDetailModel
+      return weaponDetailModel:GetPrimaryAttrs()
     end)
     binder:BindToRaw(function(_, enhanceLevel)
       local enhanceLevelLimit = self.mtrl.enhanceLevelLimit
       binder:SetText(self.ui.Text_Grade, string.format("Lv.%s/%s", enhanceLevel, enhanceLevelLimit))
     end, function()
-      do return weaponDetailModel.GetEnhanceLevel end
-      return weaponDetailModel.GetEnhanceLevel, weaponDetailModel
+      return weaponDetailModel:GetEnhanceLevel()
     end)
     binder:BindToRaw(function(_, enhanceLevelLimit)
       local enhanceLevel = self.mtrl.enhanceLevel
       binder:SetText(self.ui.Text_Grade, string.format("Lv.%s/%s", enhanceLevel, enhanceLevelLimit))
     end, function()
-      do return weaponDetailModel.GetEnhanceLevelLimit end
-      return weaponDetailModel.GetEnhanceLevelLimit, weaponDetailModel
+      return weaponDetailModel:GetEnhanceLevelLimit()
     end)
     binder:BindToRaw(function(_, breakthroughStar)
       local rootStarsTrans = self.ui.Group_Breakthrough_Stars.transform
@@ -80,12 +71,10 @@ function WeaponEnhanceMaterialTips:OnBind(binder)
         starGO:SetActive(breakthroughStar >= idx + 1)
       end
     end, function()
-      do return weaponDetailModel.GetBreakthroughStar end
-      return weaponDetailModel.GetBreakthroughStar, weaponDetailModel
+      return weaponDetailModel:GetBreakthroughStar()
     end)
     binder:BindToText(self.ui.Text_Weapon_Level, function()
-      do return LT.Textf, "WeaponRefineLevel", weaponDetailModel:GetWeaponlevel() end
-      return LT.Textf, "WeaponRefineLevel", weaponDetailModel:GetWeaponlevel()
+      return LT.Textf("WeaponRefineLevel", weaponDetailModel:GetWeaponlevel())
     end)
     binder:BindToRaw(function(cb, value)
       cb:BindTimer(0.01, 0, nil, function()
@@ -98,8 +87,7 @@ function WeaponEnhanceMaterialTips:OnBind(binder)
       self.ui.Text_Weapon_Desc_1:SetActive(true)
       binder:SetText(self.ui.Text_Weapon_Desc_1, value)
     end, function()
-      do return weaponDetailModel.GetStateDesc end
-      return weaponDetailModel.GetStateDesc, weaponDetailModel
+      return weaponDetailModel:GetStateDesc()
     end)
     binder:BindToRaw(function(_, value)
       if "" == value then
@@ -109,12 +97,10 @@ function WeaponEnhanceMaterialTips:OnBind(binder)
       self.ui.Text_Weapon_Desc_2:SetActive(true)
       binder:SetText(self.ui.Text_Weapon_Desc_2, value)
     end, function()
-      do return weaponDetailModel.GetExclusiveDesc end
-      return weaponDetailModel.GetExclusiveDesc, weaponDetailModel
+      return weaponDetailModel:GetExclusiveDesc()
     end)
     binder:BindToText(self.ui.Text_Story, function()
-      do return weaponDetailModel.GetStory end
-      return weaponDetailModel.GetStory, weaponDetailModel
+      return weaponDetailModel:GetStory()
     end)
   else
     self.ui.UI_Common_Btn_Lock:SetActive(false)
@@ -123,8 +109,7 @@ function WeaponEnhanceMaterialTips:OnBind(binder)
     self.ui.Group_Weapon_Attrs:SetActive(false)
     self.ui.Group_Weapon:SetActive(false)
     binder:BindToText(self.ui.Text_Story, function()
-      do return ItemDataUtils.GetItemDesc end
-      return ItemDataUtils.GetItemDesc, mtrlTID
+      return ItemDataUtils.GetItemDesc(mtrlTID)
     end)
   end
 end

@@ -112,8 +112,7 @@ end
 function ItemOverflowTipsView:_GetBtnType(btnCfgValue)
   if 1 == btnCfgValue then
     if self.leftBtnTypeFunc then
-      do return end
-      return self.leftBtnTypeFunc
+      return self.leftBtnTypeFunc()
     else
       return CommonDefine.BtnType.High
     end

@@ -22,9 +22,9 @@ function CommunityEntryItem:OnEnterComponent()
   self:SetImage(self.ui.Image_Item, ItemDataUtils.GetItemIcon(RewardTid))
   self.ui.Group_Reward.gameObject:SetActive(self:_CheckCanReceiveReward())
   self:AddViewComponentOnce(self.ui.Com_RedDot, UICompRedDot, CommonDefine.RedDotType.Dot, function()
-    do return self._CheckCanReceiveReward end
-    return self._CheckCanReceiveReward, self
+    return self:_CheckCanReceiveReward()
   end)
+  self:_InitBindAccountEntry()
 end
 
 function CommunityEntryItem:OnExitComponent()
@@ -34,6 +34,14 @@ end
 
 function CommunityEntryItem:_CheckCanReceiveReward()
   return 1 ~= PlayerDataUtils.GetAttentionCommunityStatsData(self.communityName)
+end
+
+function CommunityEntryItem:_InitBindAccountEntry()
+  self.ui.Group_BindAccount.gameObject:SetActive(false)
+end
+
+function CommunityEntryItem:_OnClickBindAccount()
+  SdkMgr.Instance:OpenDiscordBind()
 end
 
 function CommunityEntryItem:_OnClick()

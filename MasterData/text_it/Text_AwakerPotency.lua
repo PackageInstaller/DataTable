@@ -141,7 +141,7 @@ local Text_AwakerPotency = readonly({
     Text = "Divertiamoci tutti insieme!"
   },
   AwakerPotency_13060_PotencyDesc = {
-    Text = "\"Scambio Equivalente\" aumenta il recupero PV base e gli effetti di recupero PV da scarto del 20%. Per ogni carta scartata, viene recuperata una quantità aggiuntiva di PV e si ottiene una quantità equivalente di scudo."
+    Text = "\"Quid pro quo\" aumenta gli effetti di Recupero PV base e di Recupero PV da scarto del 20%. Per ogni carta scartata, viene ripristinata una quantità aggiuntiva di Vita e si ottiene una pari quantità di Scudo."
   },
   AwakerPotency_13060_PotencyName = {
     Text = "Oltre la Morte"
@@ -1309,7 +1309,7 @@ Per ogni punto di Padronanza del Reame posseduto da Vortice, i suoi WoD e i Patt
     Text = "Impulso della Psiche"
   },
   AwakerPotency_13271_PotencyDesc = {
-    Text = "Fa sì che le successive 3 Carte di comando di Sorel abbiano effetto 2 volte. Ogni volta che questa Esaltazione infligge DAN, a fine turno, cura PV pari a COS [Arg1]%."
+    Text = "Fa sì che le prossime 3 Carte di comando di Sorel abbiano effetto 2 volte. Ogni volta che questa Esaltazione infligge DAN, a fine turno ripristina Vita pari al [Arg1]% di COS."
   },
   AwakerPotency_13271_PotencyName = {
     Text = "Desiderio della Rosa Infinita"
@@ -2097,7 +2097,7 @@ Potenzia l'effetto bonus corrispondente allo stato emotivo attuale quando si uti
     Text = "Impulso della Psiche"
   },
   AwakerPotency_13471_PotencyDesc = {
-    Text = "Scudo attuale +50%, ignora il limite dello Scudo. Il Tasso di attivazione del Contrattacco aumenta al 500%."
+    Text = "La generazione di Scudo di questo Esaltato ignora il limite di Scudo e il moltiplicatore dell'attivazione del Contrattacco aumenta al 500%."
   },
   AwakerPotency_13471_PotencyName = {
     Text = "Vroom Vroom!"
@@ -2888,7 +2888,7 @@ Potenzia l'effetto bonus corrispondente allo stato emotivo attuale quando si uti
     Text = "Dopo la battaglia, ottieni 5 Sigilli Neri aggiuntivi. Questo effetto è potenziato dal Bottino di Sigilli. Dopo che Wanda gioca una carta, ottieni 1 accumulo di <DreamGuide:Esca Onirica>. Questo effetto può attivarsi fino a 2 volte per turno."
   },
   AwakerPotency_13686_PotencyName = {
-    Text = "Venere e Pelliccia"
+    Text = "Offrire la salvezza"
   },
   AwakerPotency_13687_PotencyName = {
     Text = "Impulso della Psiche"
@@ -3118,7 +3118,7 @@ Potenzia l'effetto bonus corrispondente allo stato emotivo attuale quando si uti
     Text = "Il DAN base di Devastazione Gaunt aumenta del 25%, il Danno e l'effetto Aliemus si attivano X+1 volte."
   },
   AwakerPotency_142836_PotencyName = {
-    Text = "Guscio vuoto"
+    Text = "Guscio Vuoto"
   },
   AwakerPotency_142837_PotencyName = {
     Text = "Impulso della Psiche"
@@ -3246,13 +3246,15 @@ Per ogni 1% di Bottino di Sigilli fornito da Lotan: Cetarchon e dal suo WoD e Pa
     Text = "Impulso della Psiche"
   },
   AwakerPotency_148465_PotencyDesc = {
-    Text = "Il moltiplicatore di Scudo e Forza di \"Cuore del Cavaliere Inestinguibile\" aumenta del 20%, e ogni stack di \"Corrente Sotterranea\" aumenta il DAN crit. di Giuramento Infranto·Ogier del 10%.\nPer ogni 1% di Tasso critico sul Risvegliatore, la Ruota del destino e il Patto di Giuramento Infranto·Ogier, il moltiplicatore di Scudo e Forza di \"Cuore del Cavaliere Inestinguibile\" aumenta ulteriormente dello 0,6%, e ogni stack di \"Corrente Sotterranea\" aumenta ulteriormente il DAN crit. di Giuramento Infranto·Ogier dello 0,3%."
+    Text = [[
+I moltiplicatori di generazione di Scudo e FOR di "Cuore incrollabile" +10%. Ogni accumulo di "Risacca" conferisce a Ogier: Vincolato dal giuramento +10% di DAN crit.
+Per ogni 1% di Tasso critico fornito da Ogier: Vincolato dal giuramento e dal suo WoD & Patto equipaggiati, i moltiplicatori di generazione di Scudo e FOR di "Cuore incrollabile" aumentano ulteriormente dello 0,3% e il DAN crit. conferito da ciascun accumulo di "Risacca" aumenta ulteriormente dello 0,3%.]]
   },
   AwakerPotency_148465_PotencyName = {
     Text = "Guardia per la Causa"
   },
   AwakerPotency_148466_PotencyDesc = {
-    Text = "Il Risveglio \"Simbiosi con la Palude Nera\" viene Potenziato, il DAN base di \"Punta di Lancia Macchiata dal Peccato\" aumenta del 100%, gode inoltre di un bonus di Potere del 200%, e l'Effetto di Potenziamento Scudo di \"Difesa\" diventa il 100%."
+    Text = "Il Risveglio \"Carne come fortezza\" è potenziato.\n\"Lancia macchiata dal peccato\" ottiene +200% di DAN base e un ulteriore bonus FOR del 400%. L'incremento dello Scudo Base per le carte \"Difesa\" di Ogier: Vincolato dal giuramento diventa del 100%."
   },
   AwakerPotency_148466_PotencyName = {
     Text = "Voto, Come Fu dall'Inizio"
@@ -3267,10 +3269,10 @@ Per ogni 1% di Bottino di Sigilli fornito da Lotan: Cetarchon e dal suo WoD e Pa
     Text = "La Forza ottenuta diventa 3 volte la quantità originale."
   },
   AwakerPotency_148469_PotencyName = {
-    Text = "Sono il Muro"
+    Text = "Giuramento al domani"
   },
   AwakerPotency_148470_PotencyDesc = {
-    Text = "Ogni stack di \"Corrente Sotterranea\" modifica l'Effetto di Potenziamento Danno Finale della Carta di comando al 50%, e per ogni stack di \"Corrente Sotterranea\" consumato da \"Cuore del Cavaliere Inestinguibile\", l'Effetto di Potenziamento di Scudo e Forza cambia al 50%."
+    Text = "Ogni accumulo di \"Risacca\" ora aumenta il Danno Finale delle Carte di comando di Ogier: Vincolato dal giuramento del 50%. L'aumento di Scudo Base e FOR fornito da \"Cuore incrollabile\" per ogni accumulo di \"Risacca\" consumato diventa del 50%."
   },
   AwakerPotency_148470_PotencyName = {
     Text = "Caduto per il Bene Comune"
@@ -3285,10 +3287,127 @@ Per ogni 1% di Bottino di Sigilli fornito da Lotan: Cetarchon e dal suo WoD e Pa
     Text = "Impulso della Psiche"
   },
   AwakerPotency_148474_PotencyDesc = {
-    Text = "\"Colpo\" Ha effetto 1 volta aggiuntiva."
+    Text = "\"Colpo\" ha effetto 1 volta aggiuntiva. <TurnUniqueKeywords:Unico per turno>: Quando viene giocato \"Colpo\", pesca 1 \"Lancia macchiata dal peccato\"."
   },
   AwakerPotency_148474_PotencyName = {
     Text = "Ricordato dal Bagliore"
+  },
+  AwakerPotency_152482_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_152483_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_152484_PotencyDesc = {
+    Text = "La FRZ Permanente ottenuta da \"Il dormiente delle brughiere\" aumenta del 50%. Inoltre, tutte le Pozioni fanno sì che tutti i nemici subiscano il 10% in più di Danni Attivi e Danni da tentacolo in questo turno."
+  },
+  AwakerPotency_152484_PotencyName = {
+    Text = "Patto del Tempio"
+  },
+  AwakerPotency_152485_PotencyDesc = {
+    Text = "Il Risveglio \"Rotolo di pergamena\" viene potenziato. Le Abilità di Vivian costano 1 Arithmetica in meno."
+  },
+  AwakerPotency_152485_PotencyName = {
+    Text = "Pozione irripetibile"
+  },
+  AwakerPotency_152486_PotencyDesc = {
+    Text = "Il Recupero PV triplica."
+  },
+  AwakerPotency_152486_PotencyName = {
+    Text = "L'oscurità sazia"
+  },
+  AwakerPotency_152487_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_152488_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_152489_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_152490_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_152491_PotencyDesc = {
+    Text = "\"Piovono zuppe dall'alto\" aumenta il bonus alla Forza di +100%; inoltre, per ogni 1% di tasso critico del Risvegliatore di Vivian stesso, della Ruota del destino e del Patto, il bonus alla Forza aumenta di +5%. \"Quel che si ha a portata di mano\" conferisce al Risvegliatore selezionato +10% di tasso di crit. temporaneo; inoltre, per ogni 1% di tasso critico del Risvegliatore di Vivian stesso, della Ruota del destino e del Patto, il suo tasso di crit. temporaneo aumenta di +0.3%. Questo Effetto è potenziato da \"Rabbia bollente\"."
+  },
+  AwakerPotency_152491_PotencyName = {
+    Text = "Erede al trono"
+  },
+  AwakerPotency_152492_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_152493_PotencyDesc = {
+    Text = "Unico per turno: dopo che Vivian gioca un \"Colpo\" base o una \"Difesa\", pesca 1 delle sue Abilità, dando la priorità a un'Abilità che non ha già in mano."
+  },
+  AwakerPotency_152493_PotencyName = {
+    Text = "Dio Rospo Impuro"
+  },
+  AwakerPotency_152494_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_152495_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_152496_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_153812_PotencyDesc = {
+    Text = "I Danni, lo Scudo e il Recupero PV di Tulu: Re Divino aumentano temporaneamente del 35%. In alternativa, Scopri 3 carte tra 10 carte Abilità del Reame attuale e ottieni immediatamente 3 Arithmetica."
+  },
+  AwakerPotency_153812_PotencyName = {
+    Text = "Infinito Splendore Radioso"
+  },
+  AwakerPotency_153813_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_153814_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_153815_PotencyDesc = {
+    Text = "\"Colpo Base\" e \"Difesa Base\" conferiscono a Tulu: Re Divino il 3% di Tasso critico e DAN crit., fino a un massimo del 30%. La prima volta che la Resistenza alla morte si attiva durante l'esplorazione, aggiungi 1 \"Echi del Passato\" alla tua mano."
+  },
+  AwakerPotency_153815_PotencyName = {
+    Text = "Esistenza Inesistente"
+  },
+  AwakerPotency_153816_PotencyDesc = {
+    Text = "Il Tasso critico di \"Orbita rotante\" e \"Colpo Base\" aumenta di +10%. Per ogni livello di Rigenerazione di Aliemus fornito da Tulu: Re Divino e dal suo WoD e Patto equipaggiati, \"Orbita rotante\" e \"Colpo Base\" ottengono un ulteriore +0,75% di Tasso critico."
+  },
+  AwakerPotency_153816_PotencyName = {
+    Text = "Potere del Re Divino"
+  },
+  AwakerPotency_153817_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_153818_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_153819_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_153820_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_153821_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_153822_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_153823_PotencyDesc = {
+    Text = "Le carte \"Convergenza Omnifex\" ottenute tramite Scoperta ottengono Preparazione 1."
+  },
+  AwakerPotency_153823_PotencyName = {
+    Text = "Onnisciente e Onnipotente"
+  },
+  AwakerPotency_153824_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_153825_PotencyName = {
+    Text = "Impulso della Psiche"
+  },
+  AwakerPotency_153826_PotencyName = {
+    Text = "Impulso della Psiche"
   },
   AwakerPotency_21727_PotencyDesc = {
     Text = "\"Sette arti e virtù\" aumenta Scudo e FOR temp. del 20%. Se il personaggio è in stato fragile, \"Sette arti e virtù\" conferisce uno Scudo aggiuntivo del 33%."
@@ -3567,7 +3686,7 @@ Per ogni punto di Padronanza del Reame fornito da Caraboo e dal suo WoD e Patto 
     Text = "Devozioni Velate"
   },
   AwakerPotency_78998_PotencyDesc = {
-    Text = "Scopri 2 set di carte \"Benedizione\" con \"Doni\" diversi, ogni set contiene 2 carte. Scegli 1 set da aggiungere alla mano. Riduci permanentemente la FOR di tutti i nemici del 9% della DIF di Caraboo."
+    Text = "Scopri 2 set di carte \"Benedizione\" con \"Doni\" e \"Prezzi\" differenti; ciascun set contiene 2 carte. Scegli 1 set da aggiungere alla mano. Riduce permanentemente la FOR di tutti i nemici del 9% della DIF di Caraboo."
   },
   AwakerPotency_78998_PotencyName = {
     Text = "Fiaba Perfetta"
@@ -3583,12 +3702,6 @@ Per ogni punto di Padronanza del Reame fornito da Caraboo e dal suo WoD e Patto 
   },
   AwakerPotency_79001_PotencyName = {
     Text = "Impulso della Psiche"
-  },
-  AwakerPotency_79002_PotencyDesc = {
-    Text = "Danno, Scudo e recupero Vita causati da Genesi Dormiente aumentano temporaneamente del 35%. In alternativa, scopri 3 carte abilità su 10 nel reame attuale e ottieni immediatamente 3 Arithmetica."
-  },
-  AwakerPotency_79002_PotencyName = {
-    Text = "Infinito Splendore Radioso"
   },
   AwakerPotency_79003_PotencyName = {
     Text = "Impulso della Psiche"
@@ -3611,9 +3724,6 @@ Per ogni punto di Padronanza del Reame fornito da Caraboo e dal suo WoD e Patto 
   AwakerPotency_79009_PotencyName = {
     Text = "Impulso della Psiche"
   },
-  AwakerPotency_79010_PotencyName = {
-    Text = "Impulso della Psiche"
-  },
   AwakerPotency_79011_PotencyName = {
     Text = "Impulso della Psiche"
   },
@@ -3626,15 +3736,6 @@ Per ogni punto di Padronanza del Reame fornito da Caraboo e dal suo WoD e Patto 
   AwakerPotency_79013_PotencyName = {
     Text = "Bussare al Portale della Mente"
   },
-  AwakerPotency_79014_PotencyName = {
-    Text = "Impulso della Psiche"
-  },
-  AwakerPotency_79016_PotencyDesc = {
-    Text = "\"Verità Onnisciente\" riduce l'Arithmetica della carta in cui si trasforma di 1. \"Pignoni del Tempo\" aggiunge un'ulteriore \"Intuizione\" alla mano."
-  },
-  AwakerPotency_79016_PotencyName = {
-    Text = "Saggezza Infinita"
-  },
   AwakerPotency_79017_PotencyName = {
     Text = "Impulso della Psiche"
   },
@@ -3642,9 +3743,6 @@ Per ogni punto di Padronanza del Reame fornito da Caraboo e dal suo WoD e Patto 
     Text = "Impulso della Psiche"
   },
   AwakerPotency_79020_PotencyName = {
-    Text = "Impulso della Psiche"
-  },
-  AwakerPotency_79021_PotencyName = {
     Text = "Impulso della Psiche"
   },
   AwakerPotency_79024_PotencyDesc = {
@@ -3684,9 +3782,6 @@ Per ogni punto di Padronanza del Reame fornito da Caraboo e dal suo WoD e Patto 
     Text = "Impulso della Psiche"
   },
   AwakerPotency_79031_PotencyName = {
-    Text = "Impulso della Psiche"
-  },
-  AwakerPotency_79033_PotencyName = {
     Text = "Impulso della Psiche"
   },
   AwakerPotency_79034_PotencyName = {
@@ -3745,15 +3840,6 @@ Per ogni punto di Padronanza del Reame fornito da Caraboo e dal suo WoD e Patto 
   },
   AwakerPotency_79050_PotencyName = {
     Text = "Impulso della Psiche"
-  },
-  AwakerPotency_79051_PotencyName = {
-    Text = "Impulso della Psiche"
-  },
-  AwakerPotency_79052_PotencyDesc = {
-    Text = "Le carte \"Convergenza Omnifex\" ottenute tramite Scoperta ottengono Preparazione 1."
-  },
-  AwakerPotency_79052_PotencyName = {
-    Text = "Onnisciente e Onnipotente"
   },
   AwakerPotency_79053_PotencyDesc = {
     Text = "Ogni 7ª volta che Caraboo gioca \"Colpo\" o \"Difesa\", ottieni 1 stack di \"Offerta\" e Scopri 2 carte \"Benedizione\" con \"Prezzi\" diversi. Scegline 1 da aggiungere alla mano."
@@ -3848,12 +3934,6 @@ Per ogni punto di Padronanza del Reame fornito da Caraboo e dal suo WoD e Patto 
   AwakerPotency_79076_PotencyName = {
     Text = "Impulso della Psiche"
   },
-  AwakerPotency_79077_PotencyName = {
-    Text = "Impulso della Psiche"
-  },
-  AwakerPotency_79078_PotencyName = {
-    Text = "Impulso della Psiche"
-  },
   AwakerPotency_79079_PotencyName = {
     Text = "Impulso della Psiche"
   },
@@ -3905,16 +3985,10 @@ Per ogni punto di Padronanza del Reame fornito da Caraboo e dal suo WoD e Patto 
   AwakerPotency_79093_PotencyName = {
     Text = "Impulso della Psiche"
   },
-  AwakerPotency_79096_PotencyName = {
-    Text = "Impulso della Psiche"
-  },
   AwakerPotency_79097_PotencyName = {
     Text = "Impulso della Psiche"
   },
   AwakerPotency_79098_PotencyName = {
-    Text = "Impulso della Psiche"
-  },
-  AwakerPotency_79099_PotencyName = {
     Text = "Impulso della Psiche"
   },
   AwakerPotency_79100_PotencyDesc = {
@@ -3962,9 +4036,6 @@ Per ogni punto di Padronanza del Reame fornito da Caraboo e dal suo WoD e Patto 
   AwakerPotency_79120_PotencyName = {
     Text = "Impulso della Psiche"
   },
-  AwakerPotency_79121_PotencyName = {
-    Text = "Impulso della Psiche"
-  },
   AwakerPotency_79122_PotencyName = {
     Text = "Impulso della Psiche"
   },
@@ -3995,12 +4066,6 @@ Per ogni punto di Padronanza del Reame fornito da Caraboo e dal suo WoD e Patto 
   AwakerPotency_79129_PotencyName = {
     Text = "Impulso della Psiche"
   },
-  AwakerPotency_79131_PotencyDesc = {
-    Text = "\"Colpo Base\" e \"Difesa Base\" conferiscono a Genesi Sognatore il 3% di probabilità di critico e danno critico, fino al 30%. Quando la resistenza alla morte viene attivata per la prima volta durante l'esplorazione, aggiungi una carta \"Echi del Passato\" alla mano."
-  },
-  AwakerPotency_79131_PotencyName = {
-    Text = "Esistenza Inesistente"
-  },
   AwakerPotency_79132_PotencyDesc = {
     Text = "\"Ricostruzione della Forma Vitale\" ottiene inoltre il 200% della Rigenerazione Keyflare di Clementine come Keyflare. Per ogni accumulo di \"Simbiosi\" rimosso, il DAN Base di Clementine aumenta del 3%. Alla fine di ogni battaglia, il DAN Base di Clementine aumenta del 25%."
   },
@@ -4011,9 +4076,6 @@ Per ogni punto di Padronanza del Reame fornito da Caraboo e dal suo WoD e Patto 
     Text = "A fine turno, ottieni 2 cariche di \"Simbiosi\". Il limite di accumulo per \"Simbiosi\", \"Trauma Psichico\" e \"Fissazione fobica\" è aumentato a 15."
   },
   AwakerPotency_79133_PotencyName = {Text = "Guarirai"},
-  AwakerPotency_79134_PotencyName = {
-    Text = "Impulso della Psiche"
-  },
   AwakerPotency_79135_PotencyName = {
     Text = "Impulso della Psiche"
   },

@@ -38,11 +38,9 @@ function WeaponAttrComp:OnBind(binder)
     self:_SetAttr(binder, preview.prim[3], uiName_3, uiValueBefore_3, uiValueAfter_3, uiHArrow_3, uiVArrow_3)
   end, function()
     if self.showEnhanceAttr then
-      do return self.model.GetEnhanceAttrPreview end
-      return self.model.GetEnhanceAttrPreview, self.model
+      return self.model:GetEnhanceAttrPreview()
     else
-      do return self.model.GetBreakthroughAttrPreview end
-      return self.model.GetBreakthroughAttrPreview, self.model
+      return self.model:GetBreakthroughAttrPreview()
     end
   end)
 end

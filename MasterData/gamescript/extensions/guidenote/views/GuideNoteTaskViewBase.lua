@@ -1,12 +1,31 @@
 local TYPEOF_RectTransform = typeof(CS.UnityEngine.RectTransform)
+local T_ScrollRect = typeof(CS.UnityEngine.UI.ScrollRect)
 local GuideNoteExtra = CommonDefine.ItemReason.GuideNoteExtra
 local BattlePassDoubleEx = CommonDefine.ItemReason.BattlePassDoubleEx
 local BP_EXP_ITEM_TID = DT.GetConstant("BPExpItemTid")
+local TaskServerIndex = CommonDefine.TaskServerIndex
+local GuideNoteLevelType = GuideNoteDefine.LevelType
+local GuideNoteModuleType = GuideNoteDefine.ModuleType
+local SUB_TAB_CFG = {
+  [TaskServerIndex.Daily] = {
+    levelType = GuideNoteLevelType.Daily,
+    moduleType = GuideNoteModuleType.DailyActivity,
+    activityItemConstKey = "GuideNoteDailyActivityItem",
+    tierRewardConstKey = "GuideNoteDailyActivityTierRewards"
+  },
+  [TaskServerIndex.Weekly] = {
+    levelType = GuideNoteLevelType.Weekly,
+    moduleType = GuideNoteModuleType.WeeklyActivity,
+    activityItemConstKey = "GuideNoteWeeklyActivityItem",
+    tierRewardConstKey = "GuideNoteWeeklyActivityTierRewards"
+  }
+}
 local GuideNoteTaskViewBase, Super = NewClass("GuideNoteTaskViewBase", BaseView)
 GuideNoteTaskViewBase.uiResCls = "UI/UI_GuideNote/UI_GuideNote_Prefab/UI_GuideNote_Panel_Task.prefab"
 
 function GuideNoteTaskViewBase:ctor()
   Super.ctor(self)
+  self._curSubTab = TaskServerIndex.Daily
   self._tierRewardItems = nil
   self._livenessRewardCfgCache = nil
   self._sidebarTierRewardCfgCache = nil
@@ -43,6 +62,10 @@ function GuideNoteTaskViewBase:RegisterEvents()
       self:_TryShowBpLevelUpTips()
     end)
   end)
+  self:_RegisterSubTabToggles()
+  if self.ui.Btn_OneKey then
+    self:SetActive(self.ui.Btn_OneKey, false)
+  end
 end
 
 function GuideNoteTaskViewBase:RegisterNotifications()
@@ -55,6 +78,7 @@ function GuideNoteTaskViewBase:OnEnterView()
   self._bpObservedLevel = BattlePassDataUtils.GetLevel()
   BpTaskModel.Instance:SetCurSelectTab(self:_GetTaskServerIndex())
   self:_ReqOpenGuideNote()
+  self:_SyncSubTabToggle()
   self:_RefreshView()
   self:_StartResetCountDownTimer()
 end
@@ -100,6 +124,7 @@ function GuideNoteTaskViewBase:_RefreshView()
   self:_RefreshActivityItemIcon()
   self:_RefreshActivityRewardView()
   self:_RefreshSidebarRedDot()
+  self:_RefreshDoneMarkers()
 end
 
 function GuideNoteTaskViewBase:_OnBagItemDataChanged(_, tid)
@@ -123,8 +148,7 @@ function GuideNoteTaskViewBase:_GetActivityItemImageNode()
 end
 
 function GuideNoteTaskViewBase:_GetActivityItemNum()
-  do return self._GetActivityExpValue end
-  return self._GetActivityExpValue, self
+  return self:_GetActivityExpValue()
 end
 
 function GuideNoteTaskViewBase:_RefreshActivityItemIcon()
@@ -365,7 +389,7 @@ function GuideNoteTaskViewBase:_ReqGetGuideNoteReward(level)
     sendRequest()
   end
   
-  local stageOver = actualRewards and TaskDataUtils.TryShowStageGroupUnlockItemOverLimitTipByAward(actualRewards, checkEnergyThenSend) or false
+  local stageOver = actualRewards and TaskDataUtils.TryShowStageGroupUnlockItemOverLimitTipByAward(actualRewards, System.fn(self, self._ClaimGuideNoteRewardsAfterConfirm)) or false
   if stageOver then
     return
   end
@@ -472,8 +496,7 @@ function GuideNoteTaskViewBase:_InitTaskItemGroupView()
     end
     return #BpTaskModel.Instance.curTaskList
   end, function(view, index)
-    do return self._TaskItemCellAtIndex, self, view end
-    return self._TaskItemCellAtIndex, self, view, index
+    return self:_TaskItemCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -563,18 +586,16 @@ function GuideNoteTaskViewBase:_StartResetCountDownTimer()
   self._resetCountDownTimerId = self:BindTimer(1, -1, System.fn(self, self._RefreshResetCountDown))
 end
 
-function GuideNoteTaskViewBase:_GetResetCountDownSeconds()
-  local svrIdx = self:_GetTaskServerIndex()
+function GuideNoteTaskViewBase:_GetResetCountDownSeconds(subTab)
+  local svrIdx = subTab or self:_GetTaskServerIndex()
   local now = TimeUtils.GetServerTime()
   if svrIdx == CommonDefine.TaskServerIndex.Daily then
     local refreshHour = DT.GetConstant("Server_Refresh_Time")
     local nextTs = TimeCfgUtils.Get_Future_DailyRefresh_TimeStamp(refreshHour, now)
-    do return math.max, 0 end
-    return math.max, 0, nextTs - now
+    return math.max(0, nextTs - now)
   end
   if svrIdx == CommonDefine.TaskServerIndex.Weekly then
-    do return math.max, 0, TimeCfgUtils.GetNextMonday() end
-    return math.max, 0, TimeCfgUtils.GetNextMonday()
+    return math.max(0, TimeCfgUtils.GetNextMonday())
   end
   return 0
 end
@@ -585,67 +606,87 @@ function GuideNoteTaskViewBase:_FormatResetCountDownSeconds(countDown)
   end
   local d, h, m = TimeUtils.ConvertTime(countDown)
   if countDown >= TimeUtils.OneDaySeconds then
-    do return LT.Textf, "BattlePassLeftTimeMore", d end
-    return LT.Textf, "BattlePassLeftTimeMore", d, h
+    return LT.Textf("BattlePassLeftTimeMore", d, h)
   end
-  do return LT.Textf, "BattlePassLeftTimeLess", h end
-  return LT.Textf, "BattlePassLeftTimeLess", h, m
-end
-
-function GuideNoteTaskViewBase:_GetResetCountdownPrefixText()
-  do return LT.Text end
-  return LT.Text, "GuideNote_ResetTime"
+  return LT.Textf("BattlePassLeftTimeLess", h, m)
 end
 
 function GuideNoteTaskViewBase:_RefreshResetCountDown()
-  if not self.ui or not self.ui.Text_Time then
-    return
+  for _, subTab in ipairs({
+    TaskServerIndex.Daily,
+    TaskServerIndex.Weekly
+  }) do
+    local res = self:_GetSubTabRes(subTab)
+    if res and res.Text_Time then
+      local timeStr = self:_FormatResetCountDownSeconds(self:_GetResetCountDownSeconds(subTab))
+      self:SetText(res.Text_Time, timeStr)
+      if res.Group_Time then
+        self:SetActive(res.Group_Time, "" ~= timeStr)
+      end
+    end
   end
-  local sec = self:_GetResetCountDownSeconds()
-  local timeStr = self:_FormatResetCountDownSeconds(sec)
-  local prefix = self:_GetResetCountdownPrefixText()
-  local full
-  if "" ~= prefix and "" ~= timeStr then
-    full = prefix .. " " .. timeStr
-  elseif "" ~= prefix then
-    full = prefix
-  else
-    full = timeStr
-  end
-  self:SetText(self.ui.Text_Time, full)
-  if self.ui.Group_Time then
-    self:SetActive(self.ui.Group_Time, "" ~= full)
-  end
+end
+
+function GuideNoteTaskViewBase:_GetCurSubTab()
+  return self._curSubTab or TaskServerIndex.Daily
+end
+
+function GuideNoteTaskViewBase:_GetSubTabCfg(subTab)
+  return SUB_TAB_CFG[subTab or self:_GetCurSubTab()]
 end
 
 function GuideNoteTaskViewBase:_GetTaskServerIndex()
-  return CommonDefine.TaskServerIndex.Daily
+  return self:_GetCurSubTab()
 end
 
 function GuideNoteTaskViewBase:_GetRewardLevelType()
-  return GuideNoteDefine.LevelType.Daily
+  local cfg = self:_GetSubTabCfg()
+  return cfg and cfg.levelType or GuideNoteLevelType.Daily
 end
 
 function GuideNoteTaskViewBase:_GetActivityExpValue()
-  do return GuideNoteModel.Instance.GetActivityExp, GuideNoteModel.Instance, self:_GetRewardLevelType() end
-  return GuideNoteModel.Instance.GetActivityExp, GuideNoteModel.Instance, self:_GetRewardLevelType()
+  return GuideNoteModel.Instance:GetActivityExp(self:_GetRewardLevelType())
 end
 
 function GuideNoteTaskViewBase:_GetSidebarModuleType()
-  return GuideNoteDefine.ModuleType.DailyActivity
+  local cfg = self:_GetSubTabCfg()
+  return cfg and cfg.moduleType or GuideNoteModuleType.DailyActivity
 end
 
 function GuideNoteTaskViewBase:_GetActivityItemTid()
-  return 0
+  local cfg = self:_GetSubTabCfg()
+  if not cfg then
+    return 0
+  end
+  return DT.GetConstant(cfg.activityItemConstKey) or 0
+end
+
+function GuideNoteTaskViewBase:_BuildLivenessRewardCfgBySubTab(subTab)
+  local cfg = SUB_TAB_CFG[subTab]
+  if not cfg then
+    return {}
+  end
+  local result = {}
+  local raw = DT.GetOriginalConstant(cfg.tierRewardConstKey, {}) or {}
+  for i = 1, #raw, 2 do
+    local need = raw[i]
+    local rewards = raw[i + 1]
+    if need then
+      table.insert(result, {
+        need = need,
+        rewards = rewards or {}
+      })
+    end
+  end
+  return result
 end
 
 function GuideNoteTaskViewBase:_BuildLivenessRewardCfg()
-  return {}
+  return self:_BuildLivenessRewardCfgBySubTab(self:_GetCurSubTab())
 end
 
 function GuideNoteTaskViewBase:_BuildSidebarTierRewardCfg()
-  do return self._BuildLivenessRewardCfg end
-  return self._BuildLivenessRewardCfg, self
+  return self:_BuildLivenessRewardCfg()
 end
 
 function GuideNoteTaskViewBase:_GetActivityItemTipExtraParam()
@@ -661,6 +702,172 @@ function GuideNoteTaskViewBase:_SetRewardNodeHint(btnGo, available)
   else
     self:SetButtonState(btnGo, CommonDefine.Z1ButtonState.Normal)
   end
+end
+
+function GuideNoteTaskViewBase:_GetSubTabNode(subTab)
+  if subTab == TaskServerIndex.Weekly then
+    return self.ui.TaskType_Week
+  end
+  return self.ui.TaskType_Daily
+end
+
+function GuideNoteTaskViewBase:_GetSubTabRes(subTab)
+  local tabGo = self:_GetSubTabNode(subTab)
+  if not tabGo then
+    return nil
+  end
+  self._subTabRes = self._subTabRes or {}
+  local res = self._subTabRes[subTab]
+  if not res then
+    res = UIBaseResource(tabGo)
+    self._subTabRes[subTab] = res
+  end
+  return res
+end
+
+function GuideNoteTaskViewBase:_RegisterSubTabToggles()
+  for _, subTab in ipairs({
+    TaskServerIndex.Daily,
+    TaskServerIndex.Weekly
+  }) do
+    local res = self:_GetSubTabRes(subTab)
+    if res and res.Btn_Click then
+      self:AddButtonClickListener(res.Btn_Click, function()
+        self:_SwitchSubTab(subTab)
+      end)
+    end
+    self:AddRedPoint(res.RedDot, RedDotDefine.DynamicRedDotID.GuideNoteSubTab, {
+      moduleType = SUB_TAB_CFG[subTab].moduleType
+    })
+  end
+end
+
+function GuideNoteTaskViewBase:_SwitchSubTab(subTab)
+  if not SUB_TAB_CFG[subTab] or self._curSubTab == subTab then
+    return
+  end
+  self._curSubTab = subTab
+  self._livenessRewardCfgCache = nil
+  self._sidebarTierRewardCfgCache = nil
+  BpTaskModel.Instance:SetCurSelectTab(self:_GetTaskServerIndex())
+  BpTaskModel.Instance:SetCurTaskList(self:_GetTaskServerIndex())
+  self:_RefreshView()
+  self:_ResetTaskListScrollPos()
+  self:_StartResetCountDownTimer()
+  self:_SyncSubTabToggle()
+end
+
+function GuideNoteTaskViewBase:_ResetTaskListScrollPos()
+  if not self.ui.TaskView then
+    return
+  end
+  local scrollRect = self.ui.TaskView:GetComponent(T_ScrollRect)
+  if scrollRect then
+    scrollRect.verticalNormalizedPosition = 1
+  end
+end
+
+function GuideNoteTaskViewBase:_SyncSubTabToggle()
+  local curSubTab = self:_GetCurSubTab()
+  for _, subTab in ipairs({
+    TaskServerIndex.Daily,
+    TaskServerIndex.Weekly
+  }) do
+    local res = self:_GetSubTabRes(subTab)
+    if res and res.Image_Select then
+      self:SetActive(res.Image_Select, subTab == curSubTab)
+    end
+  end
+end
+
+function GuideNoteTaskViewBase:_RefreshDoneMarkers()
+  for _, subTab in ipairs({
+    TaskServerIndex.Daily,
+    TaskServerIndex.Weekly
+  }) do
+    self:_SetSubTabDoneMarker(subTab)
+  end
+end
+
+function GuideNoteTaskViewBase:_SetSubTabDoneMarker(subTab)
+  local res = self:_GetSubTabRes(subTab)
+  if not res or not res.Group_Done then
+    return
+  end
+  self:SetActive(res.Group_Done, self:_IsSubTabAllDone(subTab))
+end
+
+function GuideNoteTaskViewBase:_IsSubTabAllDone(subTab)
+  if not GuideNoteModel or not GuideNoteModel.Instance then
+    return false
+  end
+  local cfg = SUB_TAB_CFG[subTab]
+  if not cfg then
+    return false
+  end
+  local tierCfg = self:_BuildLivenessRewardCfgBySubTab(subTab)
+  if 0 == #tierCfg then
+    return false
+  end
+  for idx, rewardCfg in ipairs(tierCfg) do
+    local level = tonumber(rewardCfg.need) or idx
+    if not GuideNoteModel.Instance:IsRewardReceived(cfg.levelType, level) then
+      return false
+    end
+  end
+  local maxNeed = 0
+  for _, rewardCfg in ipairs(tierCfg) do
+    local need = tonumber(rewardCfg.need) or 0
+    if maxNeed < need then
+      maxNeed = need
+    end
+  end
+  local isActivityFull = maxNeed > 0 and maxNeed <= GuideNoteModel.Instance:GetActivityExp(cfg.levelType)
+  if not isActivityFull and RedPointDataUtils.IsShowTaskReceiveRedDot({subTab}) then
+    return false
+  end
+  return true
+end
+
+function GuideNoteTaskViewBase:_CollectClaimableTaskRewards()
+  local rawRewardsList = {}
+  local taskList = TaskDataUtils.GetTaskDataListBySvrIdx(self:_GetTaskServerIndex()) or {}
+  for _, taskData in pairs(taskList) do
+    if taskData.state == CommonDefine.TaskState.Receive then
+      local rawRewards = {}
+      for _, rewardInfo in ipairs(TaskDataUtils.GetTaskCompleteAward(taskData.tid) or {}) do
+        rawRewards[#rawRewards + 1] = rewardInfo.tid
+        rawRewards[#rawRewards + 1] = rewardInfo.num
+      end
+      rawRewardsList[#rawRewardsList + 1] = self:_ScaleCompleteAward(rawRewards, 1)
+    end
+  end
+  return self:_MergeRawRewards(rawRewardsList)
+end
+
+function GuideNoteTaskViewBase:_ClaimGuideNoteRewardsAfterConfirm()
+  local rewardLevelType = self:_GetRewardLevelType()
+  local claimableLevelList = self:_CollectClaimableRewardLevels(rewardLevelType, nil)
+  if 0 == #claimableLevelList then
+    return
+  end
+  
+  local function sendRequest()
+    for _, claimLevel in ipairs(claimableLevelList) do
+      self:_SendGuideNoteRewardRequest(claimLevel, rewardLevelType)
+    end
+  end
+  
+  local rewardsByLevel = self:_CollectRewardsByLevel(claimableLevelList)
+  local mergedRawRewards = self:_MergeRawRewards(rewardsByLevel)
+  local multiplier = self:_GetCoreRewardMultiplier()
+  local actualRewards = self:_ScaleCompleteAward(mergedRawRewards, multiplier)
+  local energyOver = actualRewards and GetEnergyCheckUtils.CompleteAwardCheckEnergyOver(actualRewards) or false
+  if energyOver then
+    GetEnergyCheckUtils.TipsShow(sendRequest)
+    return
+  end
+  sendRequest()
 end
 
 return GuideNoteTaskViewBase

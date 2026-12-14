@@ -7,7 +7,7 @@ local Text_ItemGets = readonly({
   },
   ItemGets_116329_Desc = {Text = "이벤트"},
   ItemGets_116337_Desc = {
-    Text = "메인 스토리 일반 1-15"
+    Text = "메인 스토리 보통 1-15"
   },
   ItemGets_116766_Desc = {
     Text = "폴룩스 체험판"
@@ -139,61 +139,61 @@ local Text_ItemGets = readonly({
     Text = "「‘이몽 시야’ 하늘 저편·하」"
   },
   ItemGets_118159_Desc = {
-    Text = "별자리 편 일반 4-6"
+    Text = "성신편 일반 4-6"
   },
   ItemGets_118160_Desc = {
-    Text = "별들의 편 일반 4-15"
+    Text = "성신편 일반 4-15"
   },
   ItemGets_118161_Desc = {
-    Text = "별자리 편 일반 4-4"
+    Text = "성신편 일반 4-4"
   },
   ItemGets_118162_Desc = {
-    Text = "별들의 편 일반 4-11"
+    Text = "성신편 일반 4-11"
   },
   ItemGets_118163_Desc = {
-    Text = "별자리 편 일반 4-8"
+    Text = "성신편 일반 4-8"
   },
   ItemGets_118164_Desc = {
-    Text = "별들의 편 일반 4-13"
+    Text = "성신편 일반 4-13"
   },
   ItemGets_118165_Desc = {
-    Text = "별자리 편 일반 4-5"
+    Text = "성신편 일반 4-5"
   },
   ItemGets_118166_Desc = {
-    Text = "메인 스토리 난이도 클리어 - 별의 장 제4장"
+    Text = "메인 스토리 어려움 첫 클리어 - 성신편 제4장"
   },
   ItemGets_118167_Desc = {
-    Text = "별자리 편 일반 4-16"
+    Text = "성신편 일반 4-16"
   },
   ItemGets_118168_Desc = {
-    Text = "별자리 편 일반 4-7"
+    Text = "성신편 일반 4-7"
   },
   ItemGets_118169_Desc = {
-    Text = "별자리 편 일반 4-3"
+    Text = "성신편 일반 4-3"
   },
   ItemGets_118170_Desc = {
-    Text = "별들의 편 일반 4-1"
+    Text = "성신편 일반 4-1"
   },
   ItemGets_118171_Desc = {
-    Text = "메인 스토리 레벨 클리어 - 별의 장 제4장"
+    Text = "메인 스토리 첫 클리어 - 성신편 제4장"
   },
   ItemGets_118172_Desc = {
-    Text = "별들의 편 일반 4-0"
+    Text = "성신편 일반 4-0"
   },
   ItemGets_118173_Desc = {
-    Text = "별자리 편 일반 4-9"
+    Text = "성신편 일반 4-9"
   },
   ItemGets_118174_Desc = {
-    Text = "별들의 편 일반 4-12"
+    Text = "성신편 일반 4-12"
   },
   ItemGets_118175_Desc = {
-    Text = "별자리 편 일반 4-2"
+    Text = "성신편 일반 4-2"
   },
   ItemGets_118176_Desc = {
-    Text = "별들의 편 일반 4-10"
+    Text = "성신편 일반 4-10"
   },
   ItemGets_118177_Desc = {
-    Text = "별들의 편 일반 4-14"
+    Text = "성신편 일반 4-14"
   },
   ItemGets_120497_Desc = {
     Text = "「조사 작전」 성신편 제4장"
@@ -224,61 +224,61 @@ local Text_ItemGets = readonly({
     Text = "「24」혼돈 시연"
   },
   ItemGets_125877_Desc = {
-    Text = "메인 스토리 첫 클리어 - 스타즈 챕터 제5장"
+    Text = "메인 스토리 첫 클리어 - 성신편 제5장"
   },
   ItemGets_126367_Desc = {
-    Text = "별빛 이야기 보통 5-6"
+    Text = "성신편 보통 5-6"
   },
   ItemGets_126368_Desc = {
-    Text = "별빛 이야기 보통 5-1"
+    Text = "성신편 보통 5-1"
   },
   ItemGets_126369_Desc = {
-    Text = "별빛 이야기 보통 5-9"
+    Text = "성신편 보통 5-9"
   },
   ItemGets_126370_Desc = {
     Text = "「조사 작전」 성신편 제5장"
   },
   ItemGets_126371_Desc = {
-    Text = "별빛 이야기 보통 5-2"
+    Text = "성신편 보통 5-2"
   },
   ItemGets_126372_Desc = {
-    Text = "별빛 이야기 보통 5-12"
+    Text = "성신편 보통 5-12"
   },
   ItemGets_126373_Desc = {
-    Text = "별빛 이야기 보통 5-14"
+    Text = "성신편 보통 5-14"
   },
   ItemGets_126374_Desc = {
-    Text = "별빛 이야기 보통 5-8"
+    Text = "성신편 보통 5-8"
   },
   ItemGets_126375_Desc = {
-    Text = "별빛 이야기 보통 5-15"
+    Text = "성신편 보통 5-15"
   },
   ItemGets_126376_Desc = {
-    Text = "별빛 이야기 보통 5-16"
+    Text = "성신편 보통 5-16"
   },
   ItemGets_126377_Desc = {
-    Text = "별빛 이야기 보통 5-3"
+    Text = "성신편 보통 5-3"
   },
   ItemGets_126378_Desc = {
-    Text = "별빛 이야기 보통 5-5"
+    Text = "성신편 보통 5-5"
   },
   ItemGets_126379_Desc = {
-    Text = "별빛 이야기 보통 5-11"
+    Text = "성신편 보통 5-11"
   },
   ItemGets_126380_Desc = {
-    Text = "별빛 이야기 보통 5-13"
+    Text = "성신편 보통 5-13"
   },
   ItemGets_126381_Desc = {
-    Text = "별빛 이야기 보통 5-10"
+    Text = "성신편 보통 5-10"
   },
   ItemGets_126382_Desc = {
-    Text = "메인 스토리 어려움 최초 클리어 - 스타즈 챕터 제5장"
+    Text = "메인 스토리 어려움 첫 클리어 - 성신편 제5장"
   },
   ItemGets_126383_Desc = {
-    Text = "별빛 이야기 보통 5-7"
+    Text = "성신편 보통 5-7"
   },
   ItemGets_126384_Desc = {
-    Text = "별빛 이야기 보통 5-4"
+    Text = "성신편 보통 5-4"
   },
   ItemGets_127177_Desc = {
     Text = "「의식 잠수」 부채 아래 밤담화"
@@ -311,73 +311,70 @@ local Text_ItemGets = readonly({
     Text = "유저 센터"
   },
   ItemGets_144538_Desc = {
-    Text = "질주하는 즐거움 특급 열차-순위 보상"
+    Text = "질주하는 환희 특급 열차-순위 보상"
   },
   ItemGets_144539_Desc = {
-    Text = "환몽심잠-순위 보상"
+    Text = "환몽 심잠-순위 보상"
   },
   ItemGets_144540_Desc = {
     Text = "페이즈 체스-순위 보상"
   },
   ItemGets_145385_Desc = {
-    Text = "의식 잠항-별하늘 고래의 침몰 클리어"
+    Text = "의식 잠수-별하늘 고래의 침몰 클리어"
   },
   ItemGets_146358_Desc = {
-    Text = "메인 스토리 첫 클리어-별의 시대 6장"
+    Text = "메인 스토리 첫 클리어 - 성신편 제6장"
   },
   ItemGets_146364_Desc = {
-    Text = "별빛 이야기 보통 6-14"
+    Text = "성신편 보통 6-14"
   },
   ItemGets_146365_Desc = {
-    Text = "별빛 이야기 보통 6-15"
+    Text = "성신편 보통 6-15"
   },
   ItemGets_146366_Desc = {
-    Text = "별빛 이야기 보통 6-1"
+    Text = "성신편 보통 6-1"
   },
   ItemGets_146367_Desc = {
-    Text = "별빛 이야기 보통 6-9"
+    Text = "성신편 보통 6-9"
   },
   ItemGets_146368_Desc = {
-    Text = "별빛 이야기 보통 6-5"
+    Text = "성신편 보통 6-5"
   },
   ItemGets_146369_Desc = {
-    Text = "별빛 이야기 보통 6-16"
+    Text = "성신편 보통 6-16"
   },
   ItemGets_146370_Desc = {
-    Text = "별빛 이야기 보통 6-11"
+    Text = "성신편 보통 6-11"
   },
   ItemGets_146371_Desc = {
-    Text = "별빛 이야기 보통 6-13"
+    Text = "성신편 보통 6-13"
   },
   ItemGets_146372_Desc = {
-    Text = "별빛 이야기 보통 6-2"
+    Text = "성신편 보통 6-2"
   },
   ItemGets_146373_Desc = {
-    Text = "별빛 이야기 보통 6-10"
+    Text = "성신편 보통 6-10"
   },
   ItemGets_146374_Desc = {
-    Text = "별빛 이야기 보통 6-4"
+    Text = "성신편 보통 6-4"
   },
   ItemGets_146375_Desc = {
-    Text = "별빛 이야기 보통 6-3"
+    Text = "성신편 보통 6-3"
   },
   ItemGets_146376_Desc = {
-    Text = "별빛 이야기 보통 6-7"
+    Text = "성신편 보통 6-7"
   },
   ItemGets_146377_Desc = {
-    Text = "별빛 이야기 보통 6-12"
+    Text = "성신편 보통 6-12"
   },
   ItemGets_146378_Desc = {
-    Text = "별빛 이야기 보통 6-17"
+    Text = "성신편 보통 6-17"
   },
   ItemGets_146379_Desc = {
-    Text = "별빛 이야기 보통 6-8"
+    Text = "성신편 보통 6-8"
   },
   ItemGets_146380_Desc = {
-    Text = "별빛 이야기 보통 6-6"
-  },
-  ItemGets_146982_Desc = {
-    Text = "클리어 의식 잠수-임시 텍스트"
+    Text = "성신편 보통 6-6"
   },
   ItemGets_147550_Desc = {
     Text = "클리어 의식 잠수-임시 텍스트"
@@ -388,8 +385,71 @@ local Text_ItemGets = readonly({
   ItemGets_147803_Desc = {
     Text = "「영혼 회귀 파편」 분해"
   },
+  ItemGets_148891_Desc = {
+    Text = "의식 침잠 클리어-오일담"
+  },
+  ItemGets_151451_Desc = {
+    Text = "성신편 보통 7-2"
+  },
+  ItemGets_151452_Desc = {
+    Text = "성신편 보통 7-6"
+  },
+  ItemGets_151453_Desc = {
+    Text = "성신편 보통 7-12"
+  },
+  ItemGets_151454_Desc = {
+    Text = "성신편 보통 7-13"
+  },
+  ItemGets_151455_Desc = {
+    Text = "성신편 보통 7-7"
+  },
+  ItemGets_151456_Desc = {
+    Text = "성신편 보통 7-9"
+  },
+  ItemGets_151457_Desc = {
+    Text = "성신편 보통 7-17"
+  },
+  ItemGets_151458_Desc = {
+    Text = "메인 스토리 첫 클리어 - 성신편 제7장"
+  },
+  ItemGets_151459_Desc = {
+    Text = "성신편 보통 7-5"
+  },
+  ItemGets_151460_Desc = {
+    Text = "성신편 보통 7-14"
+  },
+  ItemGets_151461_Desc = {
+    Text = "성신편 보통 7-16"
+  },
+  ItemGets_151462_Desc = {
+    Text = "성신편 보통 7-10"
+  },
+  ItemGets_151463_Desc = {
+    Text = "성신편 보통 7-8"
+  },
+  ItemGets_151464_Desc = {
+    Text = "성신편 보통 7-3"
+  },
+  ItemGets_151465_Desc = {
+    Text = "성신편 보통 7-15"
+  },
+  ItemGets_151466_Desc = {
+    Text = "성신편 보통 7-4"
+  },
+  ItemGets_151467_Desc = {
+    Text = "성신편 보통 7-11"
+  },
+  ItemGets_151468_Desc = {
+    Text = "성신편 보통 7-1"
+  },
+  ItemGets_151853_Desc = {
+    Text = "클리어 의식 잠항 - 공주의 일기"
+  },
+  ItemGets_154062_Desc = {
+    Text = "Discord 계정 연동"
+  },
   ItemGets_17853_Desc = {
-    Text = "금권 수사"
+    Text = "금권 수색"
   },
   ItemGets_17854_Desc = {
     Text = "메인 스토리 보통 5-14"
@@ -398,19 +458,19 @@ local Text_ItemGets = readonly({
     Text = "메인 스토리 첫 클리어"
   },
   ItemGets_17856_Desc = {
-    Text = "혼돈의 군집"
+    Text = "혼돈의 무리"
   },
   ItemGets_17857_Desc = {
     Text = "메인 스토리 조사 평가 - 제6장"
   },
   ItemGets_17858_Desc = {
-    Text = "깨어남체 명륜"
+    Text = "각성체 명륜"
   },
   ItemGets_17859_Desc = {
     Text = "재료 합성"
   },
   ItemGets_17860_Desc = {
-    Text = "깨어남체 비밀 계약"
+    Text = "각성체 비밀 계약"
   },
   ItemGets_17861_Desc = {
     Text = "메인 스토리 조사 평가 - 제1장"
@@ -515,10 +575,10 @@ local Text_ItemGets = readonly({
     Text = "메인 스토리 조사 평가 - 제2장"
   },
   ItemGets_17896_Desc = {
-    Text = "벌레의 소굴"
+    Text = "벌레 소굴"
   },
   ItemGets_17897_Desc = {
-    Text = "블랙홀의 목구멍"
+    Text = "슈바르츠실트 길목"
   },
   ItemGets_17898_Desc = {
     Text = "재료 합성"
@@ -632,7 +692,7 @@ local Text_ItemGets = readonly({
     Text = "재료 합성"
   },
   ItemGets_17936_Desc = {
-    Text = "학적 문서 - 임무 보고"
+    Text = "안내서-미션 보고"
   },
   ItemGets_17937_Desc = {
     Text = "과제 기록"
@@ -650,16 +710,16 @@ local Text_ItemGets = readonly({
     Text = "칠흑의 사슬"
   },
   ItemGets_17942_Desc = {
-    Text = "비밀 계약 재인쇄"
+    Text = "비밀계약 재각인"
   },
   ItemGets_17944_Desc = {
     Text = "재료 합성"
   },
   ItemGets_17945_Desc = {
-    Text = "혼돈 잔상"
+    Text = "혼탁한 잔상"
   },
   ItemGets_17946_Desc = {
-    Text = "깨어남체 레벨 재료"
+    Text = "각성체 레벨 재료"
   },
   ItemGets_17947_Desc = {
     Text = "메인 스토리 어려움 1-8"
@@ -692,7 +752,7 @@ local Text_ItemGets = readonly({
     Text = "메인 스토리 보통 3-2"
   },
   ItemGets_17957_Desc = {
-    Text = "깨어남체 스킬 재료"
+    Text = "각성체 스킬 재료"
   },
   ItemGets_17958_Desc = {
     Text = "메인 스토리 첫 클리어 - 제5장"
@@ -814,7 +874,7 @@ local Text_ItemGets = readonly({
   ItemGets_17998_Desc = {
     Text = "포나페의 폐허"
   },
-  ItemGets_17999_Desc = {Text = "깨어남"},
+  ItemGets_17999_Desc = {Text = "각성"},
   ItemGets_18000_Desc = {
     Text = "은심 구매"
   },
@@ -867,7 +927,7 @@ local Text_ItemGets = readonly({
     Text = "유기 잔상"
   },
   ItemGets_18018_Desc = {
-    Text = "해연 잔상"
+    Text = "심해의 잔상"
   },
   ItemGets_19950_Desc = {
     Text = "혈육의 늪지"
@@ -924,18 +984,18 @@ local Text_ItemGets = readonly({
     Text = "무광 교환"
   },
   ItemGets_20793_Desc = {
-    Text = "학적 문서 - 영역 숙련"
+    Text = "안내서-영역 숙련"
   },
   ItemGets_20794_Desc = {
-    Text = "학적 문서 - 업적"
+    Text = "안내서-업적"
   },
   ItemGets_20795_Desc = {
-    Text = "학적 문서 - 성장 기록"
+    Text = "안내서-성장 보고"
   },
   ItemGets_20796_Desc = {
     Text = "페이즈 체스"
   },
-  ItemGets_21698_Desc = {Text = "매뉴얼"},
+  ItemGets_21698_Desc = {Text = "안내서"},
   ItemGets_21700_Desc = {
     Text = "일일 훈련"
   },
@@ -974,7 +1034,7 @@ local Text_ItemGets = readonly({
     Text = "융재금지구역"
   },
   ItemGets_35498_Desc = {
-    Text = "SSR 깨어남체 파편 초과"
+    Text = "SSR 각성체 파편 초과"
   },
   ItemGets_35499_Desc = {
     Text = "SSR 명륜 분해"
@@ -1127,7 +1187,7 @@ local Text_ItemGets = readonly({
     Text = "이몽세계 - 모독"
   },
   ItemGets_54068_Desc = {
-    Text = "깨어남체 체험"
+    Text = "각성체 체험"
   },
   ItemGets_54374_Desc = {Text = "동창회"},
   ItemGets_56211_Desc = {
@@ -1299,7 +1359,7 @@ local Text_ItemGets = readonly({
     Text = "메인 스토리 첫 클리어 - 성신편 제2장"
   },
   ItemGets_80272_Desc = {
-    Text = "메인 스토리 어려움 첫 클리어 - 성신편 제1장"
+    Text = "메인 스토리 어려움 첫 클리어 - 성신편 제2장"
   },
   ItemGets_80400_Desc = {
     Text = "성신편 보통 2-7"
@@ -1374,7 +1434,7 @@ local Text_ItemGets = readonly({
     Text = "성신편 보통 3-2"
   },
   ItemGets_95551_Desc = {
-    Text = "메인 스토리 어려움 첫 클리어 - 성신편 제1장"
+    Text = "메인 스토리 어려움 첫 클리어 - 성신편 제3장"
   },
   ItemGets_95552_Desc = {
     Text = "성신편 보통 3-5"

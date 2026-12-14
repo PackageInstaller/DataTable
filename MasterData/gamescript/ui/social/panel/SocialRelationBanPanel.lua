@@ -44,12 +44,10 @@ function SocialRelationBanPanel:_OnBindFollowNum()
   self.binder:SetActive(self.ui.Group_Tips, false)
   self.binder:SetActive(self.ui.Btn_Click_Fans, false)
   binder:BindToText(self.ui.Text_Concern, function()
-    do return LT.Text end
-    return LT.Text, "TextBanTitle"
+    return LT.Text("TextBanTitle")
   end)
   binder:BindToText(self.ui.Text_Num, function()
-    do return LT.Text end
-    return LT.Text, model.banNum
+    return LT.Text(model.banNum)
   end)
 end
 

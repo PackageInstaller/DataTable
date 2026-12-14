@@ -15,12 +15,10 @@ function SummonPopTipItem:OnBind(binder)
     return DT.Item[self.itemId].Icon
   end)
   binder:BindToText(self.ui.Text_Desc, function()
-    do return ItemNumUtils.GetNextLineStr, self.itemId end
-    return ItemNumUtils.GetNextLineStr, self.itemId, self.num
+    return ItemNumUtils.GetNextLineStr(self.itemId, self.num)
   end)
   binder:BindToText(self.ui.Text_Note, function()
-    do return LT.Text end
-    return LT.Text, "GetSSRDecompose"
+    return LT.Text("GetSSRDecompose")
   end)
 end
 

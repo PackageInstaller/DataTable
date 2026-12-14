@@ -62,8 +62,7 @@ function AlertConfirm2Panel:OnBind(binder)
   local function _GetBtnType(btnCfgValue)
     if 1 == btnCfgValue then
       if self.leftBtnTypeFunc then
-        do return end
-        return self.leftBtnTypeFunc
+        return self.leftBtnTypeFunc()
       else
         return CommonDefine.BtnType.High
       end
@@ -194,8 +193,7 @@ function AlertConfirm2Panel:BindCost(costData)
   self.ui.Group_Need:SetActive(true)
   local itemId = costData.tid
   self.binder:BindToImage(self.ui.Image_icon_2, function()
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, itemId
+    return ItemDataUtils.GetItemIcon(itemId)
   end)
   local costNum = costData.num
   local haveNum = ItemDataUtils.GetItemNum(costData.tid)

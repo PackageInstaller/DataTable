@@ -32,8 +32,7 @@ function BtnTips:OnBind(binder)
     if self.redFunc then
       binder:SetActive(redObj, true)
       binder:BindComponent(RedDotComponent(redObj, nil, nil, function()
-        do return end
-        return self.redFunc, nil
+        return self.redFunc()
       end))
     else
       binder:SetActive(redObj, false)

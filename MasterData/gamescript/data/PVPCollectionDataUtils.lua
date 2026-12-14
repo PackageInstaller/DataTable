@@ -131,8 +131,7 @@ function PVPCollectionDataUtils.SortForWeapon(cfgA, cfgB)
   if 0 == aItemData.tid or 0 == bItemData.tid then
     return cfgA.BaseSortID < cfgB.BaseSortID
   end
-  do return AwakerTrinketDataUtils.SortWeaponBySchool, aItemData, bItemData end
-  return AwakerTrinketDataUtils.SortWeaponBySchool, aItemData, bItemData, CommonDefine.SortOrder.Descend
+  return AwakerTrinketDataUtils.SortWeaponBySchool(aItemData, bItemData, CommonDefine.SortOrder.Descend)
 end
 
 function PVPCollectionDataUtils.SortForKeeperSkill(cfgA, cfgB)
@@ -162,8 +161,7 @@ function PVPCollectionDataUtils.SortCollections(list)
       local typeSortValueA = __CollectionSecondSortValue[collectCfgA.Type]
       local typeSortValueB = __CollectionSecondSortValue[collectCfgB.Type]
       if typeSortValueA == typeSortValueB then
-        do return __CollectionThirdSortFuncs[collectCfgA.Type], collectCfgA end
-        return __CollectionThirdSortFuncs[collectCfgA.Type], collectCfgA, collectCfgB
+        return __CollectionThirdSortFuncs[collectCfgA.Type](collectCfgA, collectCfgB)
       end
       return typeSortValueA < typeSortValueB
     end
@@ -180,13 +178,11 @@ function PVPCollectionDataUtils.GetCollectionPotrait(tid)
     return
   end
   if config.Type == PVPCollectionType.KeeperSkill and not PVPCollectionDataUtils.IsRealOwnedCollection(tid) then
-    do return PVPCollectionDataUtils.GetKeeperSkillPosseUnknowIcon end
-    return PVPCollectionDataUtils.GetKeeperSkillPosseUnknowIcon, tid, nil
+    return PVPCollectionDataUtils.GetKeeperSkillPosseUnknowIcon(tid)
   end
   local awakerTid = PvpCollectCfgUtils.GetCollectAwakerTid(tid)
   if awakerTid then
-    do return AwakerDataUtils.GetAwakerBust end
-    return AwakerDataUtils.GetAwakerBust, awakerTid
+    return AwakerDataUtils.GetAwakerBust(awakerTid)
   end
   return config.CollectImage
 end
@@ -211,8 +207,7 @@ end
 
 function PVPCollectionDataUtils.GetAwakerSchoolIcon(collectTid)
   local schoolTid = PVPCollectionDataUtils.GetAwakerCollectionSchool(collectTid)
-  do return AwakerDataUtils.GetSchoolIcon end
-  return AwakerDataUtils.GetSchoolIcon, schoolTid
+  return AwakerDataUtils.GetSchoolIcon(schoolTid)
 end
 
 function PVPCollectionDataUtils.GetKeeperSkillDetailsImage(collectTid)
@@ -225,8 +220,7 @@ function PVPCollectionDataUtils.GetKeeperSkillDetailsImage(collectTid)
     return
   end
   if config.Type == PVPCollectionType.KeeperSkill and not PVPCollectionDataUtils.IsRealOwnedCollection(collectTid) then
-    do return PVPCollectionDataUtils.GetKeeperSkillDetailUnknowIcon end
-    return PVPCollectionDataUtils.GetKeeperSkillDetailUnknowIcon, collectTid
+    return PVPCollectionDataUtils.GetKeeperSkillDetailUnknowIcon(collectTid)
   end
   return config.DetailsImage
 end
@@ -240,8 +234,7 @@ function PVPCollectionDataUtils.GetWeaponCollectionPortrait(collectTid)
   if not config or not config.Item then
     return
   end
-  do return ItemDataUtils.GetSpIcon end
-  return ItemDataUtils.GetSpIcon, config.Item
+  return ItemDataUtils.GetSpIcon(config.Item)
 end
 
 function PVPCollectionDataUtils.GetKeeperSkillCollectionPortrait(collectTid)
@@ -254,8 +247,7 @@ function PVPCollectionDataUtils.GetKeeperSkillCollectionPortrait(collectTid)
     return
   end
   if config.Type == PVPCollectionType.KeeperSkill and not PVPCollectionDataUtils.IsRealOwnedCollection(collectTid) then
-    do return PVPCollectionDataUtils.GetKeeperSkillPosseUnknowMiniIcon end
-    return PVPCollectionDataUtils.GetKeeperSkillPosseUnknowMiniIcon, collectTid
+    return PVPCollectionDataUtils.GetKeeperSkillPosseUnknowMiniIcon(collectTid)
   end
   return config.DetailsMiniImage
 end
@@ -330,8 +322,7 @@ function PVPCollectionDataUtils.GetCollectionNameFrameImage(tid)
   end
   local collectType = config.Type
   if collectType == PVPCollectionType.Awaker then
-    do return PVPCollectionDataUtils.GetPositionColorFrameImage end
-    return PVPCollectionDataUtils.GetPositionColorFrameImage, tid
+    return PVPCollectionDataUtils.GetPositionColorFrameImage(tid)
   elseif collectType == PVPCollectionType.Weapon then
     return CommonRes.PVPCollectionNameFrame.Weapon
   elseif collectType == PVPCollectionType.KeeperSkill then
@@ -401,8 +392,7 @@ function PVPCollectionDataUtils.HasOwnedCollection(tid)
   if PVPCollectionDataUtils.IsRealOwnedCollection(tid) then
     return true
   end
-  do return PVPCollectionDataUtils.IsUnlockByBattlePass end
-  return PVPCollectionDataUtils.IsUnlockByBattlePass, tid
+  return PVPCollectionDataUtils.IsUnlockByBattlePass(tid)
 end
 
 function PVPCollectionDataUtils.IsUnlockByBattlePass(tid)
@@ -413,8 +403,7 @@ function PVPCollectionDataUtils.IsUnlockByBattlePass(tid)
   if data and data.owned then
     return false
   end
-  do return end
-  return BattlePassDataUtils.IsCore
+  return BattlePassDataUtils.IsCore()
 end
 
 function PVPCollectionDataUtils.IsAvailable(tid)
@@ -465,15 +454,6 @@ end
 
 function PVPCollectionDataUtils.OpenCollectionListPanel(filterType)
   UIManager.Instance:Reopen(Urls.PVPCollectionListPanel, filterType)
-end
-
-function PVPCollectionDataUtils.OpenCollectionDetailPanel(selectCollectionFunc)
-  local initData = {currCollectTidFunc = selectCollectionFunc}
-  UIManager.Instance:Reopen(Urls.PVPCollectionDetailPanel, initData)
-end
-
-function PVPCollectionDataUtils.CloseCollectionDetailPanel()
-  UIManager.Instance:CloseByUrl(Urls.PVPCollectionDetailPanel)
 end
 
 return PVPCollectionDataUtils

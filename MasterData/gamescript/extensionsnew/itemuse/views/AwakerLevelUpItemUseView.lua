@@ -54,11 +54,9 @@ end
 function AwakerLevelUpItemUseView:_InitAwakerList()
   self.awakerModel:ClearDarkTid()
   self.awakerListView = self:CreateTableview(self.ui.ScrollView_Awaker_List, function()
-    do return self.model.GetAwakerListCount end
-    return self.model.GetAwakerListCount, self.model
+    return self.model:GetAwakerListCount()
   end, function(view, index)
-    do return self._AwakerCellAtIndex, self, view end
-    return self._AwakerCellAtIndex, self, view, index
+    return self:_AwakerCellAtIndex(view, index)
   end)
   if self.awakerListView then
     self.awakerListView:ReloadData()

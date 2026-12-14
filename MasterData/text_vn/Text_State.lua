@@ -349,7 +349,7 @@ local Text_State = readonly({
     Text = "Những đàn cá nhảy kích hoạt thêm"
   },
   State_117883_Desc = {
-    Text = "Khi đạt được 5 tầng, ngay lập tức phong ấn toàn bộ thể thức tỉnh, hãy thay đổi ý định thành:\"Vinh quang của Lemuria! +\"."
+    Text = "Sau khi đạt 5 tầng, lập tức áp dụng 1 tầng <Exalt_Seal:Phong ấn điên cuồng> lên tất cả Thể thức tỉnh, đồng thời đổi ý định thành: \"Sự vinh quang của Lemuria!+\"."
   },
   State_117883_Name = {Text = "Gọi"},
   State_117885_Desc = {
@@ -594,7 +594,7 @@ local Text_State = readonly({
     Text = "Khế ước hỗ trợ: Lemuria"
   },
   State_119077_Desc = {
-    Text = "\"Gọi\"đạt đến 5 cấp độ thì lập tức phong ấn tất cả thể thức tỉnh."
+    Text = "Sau khi \"Gọi\" đạt 5 tầng, lập tức áp dụng 1 tầng <Exalt_Seal:Phong ấn điên cuồng> lên tất cả Thể thức tỉnh."
   },
   State_119077_Name = {
     Text = "Miriam Thức tỉnh!"
@@ -696,9 +696,6 @@ local Text_State = readonly({
     Text = "Bình tĩnh như thường"
   },
   State_119366_Desc = {
-    Text = "Trở lại tay sau khi bị bỏ rơi"
-  },
-  State_119366_Name = {
     Text = "Trở lại tay sau khi bị bỏ rơi"
   },
   State_119367_Name = {
@@ -805,7 +802,7 @@ local Text_State = readonly({
     Text = "Bắt đầu mỗi lượt nhận <PowerIconKeywords: sức mạnh> bằng 5% sinh lực tối đa, tỉ lệ chí mạng tạm thời +25%."
   },
   State_119752_Name = {
-    Text = "Thánh tượng ban phước: Giấc mơ của sức mạnh"
+    Text = "Phúc lành thánh tượng: Giấc mơ quyền năng"
   },
   State_119753_Name = {
     Text = "Đếm số cơn sóng từ vực sâu u ám"
@@ -835,7 +832,7 @@ local Text_State = readonly({
     Text = "Bắt đầu mỗi lượt tất cả thể thức tỉnh được 10 điểm điên loạn."
   },
   State_119758_Name = {
-    Text = "Thánh tượng ban phước: Giấc mơ của tri thức"
+    Text = "Phúc lành thánh tượng: Giấc mơ tri thức"
   },
   State_119760_Name = {
     Text = "Giám sát cái chết"
@@ -880,7 +877,7 @@ local Text_State = readonly({
     Text = "Sát thương chủ động và thương tổn xúc tu gây ra giảm 35%, xóa khi Sinh lực hiện tại của người chơi cao hơn 50%."
   },
   State_119960_Name = {
-    Text = "<PurpleKeyWord:Thối rữa>"
+    Text = "<RedKeyWord:mục nát>"
   },
   State_120215_Desc = {
     Text = "Tại lượt bắt đầu của Người Giữ Gìn, áp dụng 1 lớp <SlowIconKeywords:trì trệ> lên số lớp tay bài tương đương với \"<Abyssallock:Xiềng xích giấc mơ>\". Mỗi lần \"Màn che khu vui chơi\" bị sát thương chủ động phá vỡ sẽ giảm 1 lớp, và khiến thể thức tỉnh bị phá vỡ\"phong ấn hoàn toàn\" trong 1 lượt."
@@ -1057,13 +1054,13 @@ local Text_State = readonly({
   State_121151_Name = {
     Text = "<SeastriderCurse:Lời nguyền Thủy thủ>"
   },
-  State_121210_Name = {
+  State_121210_Desc = {
     Text = "Cung cấp hiệu ứng tiêu cực <PVPWonderfulEffectKeywords:hiệu ứng kỳ diệu> cho tất cả kẻ địch, hiệu lực 2 lần"
   },
-  State_121211_Name = {
+  State_121211_Desc = {
     Text = "Rút 2 thẻ, nhận 2 điểm tính toán"
   },
-  State_121212_Name = {
+  State_121212_Desc = {
     Text = "Cung cấp hiệu ứng tích cực <PVPWonderfulEffectKeywords:hiệu ứng kỳ diệu> cho tất cả đồng minh, hiệu lực 2 lần"
   },
   State_121213_Desc = {
@@ -1081,16 +1078,16 @@ local Text_State = readonly({
   State_121365_Desc = {
     Text = "Chịu thêm [Layer]% thiệt hại xúc tu."
   },
-  State_121377_Name = {
+  State_121377_Desc = {
     Text = "<RetainIconKeywords:giữ lại>: Mỗi lượt bắt đầu nhận 500 điểm năng lượng chìa khóa bạc"
   },
-  State_121378_Name = {
+  State_121378_Desc = {
     Text = "<RetainIconKeywords:giữ lại>: Tất cả thể thức tỉnh hồi sinh lực và Khiên tăng 40%"
   },
-  State_121380_Name = {
+  State_121380_Desc = {
     Text = "<RetainIconKeywords:giữ lại>: tất cả thể thức tỉnh gây ra điên loạn tăng 50%"
   },
-  State_121719_Name = {
+  State_121719_Desc = {
     Text = "<RippleKeywords:Dư âm>:Rút 1 lá bài, nhận được [DescArg1] điểm sức mạnh tạm thời<PowerIconKeywords:Sức mạnh>"
   },
   State_121734_Desc = {
@@ -1136,7 +1133,7 @@ local Text_State = readonly({
     Text = "Dòng Chảy Kì Quái"
   },
   State_121797_Desc = {
-    Text = "Tất cả sát thương, hồi phục và hiệu quả khiên gây ra giảm 10%, tối đa 2 tầng, không thể xua tan. Khi người thi triển cuối cùng của Si Túy chết, tất cả Si Túy trên người bị thi triển sẽ bị xóa."
+    Text = "Tất cả sát thương, hồi phục và hiệu quả khiên gây ra giảm 10%, tối đa 2 tầng, không thể xua tan. Tiêu diệt <StatusApplier:> sẽ xóa tất cả Si Túy trên người bị thi triển."
   },
   State_121797_Name = {
     Text = "<PVPLostSoulKeyWords:cuồng si>"
@@ -1154,7 +1151,7 @@ local Text_State = readonly({
   State_121850_Name = {
     Text = "Goliath: Hỗ trợ"
   },
-  State_121863_Name = {
+  State_121863_Desc = {
     Text = "<RippleKeywords:Sóng dư chấn>:Rút 2 lá bài"
   },
   State_121878_Name = {
@@ -1170,7 +1167,7 @@ local Text_State = readonly({
     Text = "Mouchette gây sát thương không bị chặn, nhận được 2 lớp<Monster_Fervor:tạm thời cuồng nhiệt>."
   },
   State_122431_Name = {
-    Text = "Di tích sương mù"
+    Text = "Di Sản Cõi Sương Mù"
   },
   State_122441_Desc = {
     Text = "<PVPWeaponKeywords:vòng mệnh>: Khi trang bị, nhận được 3 lớp <PVPReciprocalKeywords:Giờ phút đếm ngược>."
@@ -1211,7 +1208,7 @@ local Text_State = readonly({
   State_122654_Name = {
     Text = "Mỗi lần bắt đầu lượt và kết thúc hành động sẽ cố gắng tái lập bộ bài của người chơi nếu trống, nếu không trống thì sẽ không tái lập.__\"Chỉ dùng cho phát triển\""
   },
-  State_122706_Name = {
+  State_122706_Desc = {
     Text = "<CardKeyWord:Gặp lại ước nguyện>"
   },
   State_122707_Desc = {
@@ -1267,10 +1264,10 @@ local Text_State = readonly({
     Text = "Sau khi giải phóng lệnh khóa lần đầu trong mỗi lượt, có xác suất <WeaponEffect_Num:[StateArg1]>% rút 1 thẻ \"Đánh\" của người trang bị."
   },
   State_123521_Desc = {
-    Text = "Đội duy nhất: Sát thương cơ bản của cơn thịnh nộ bùng phát và đuổi theo tăng lên <WeaponEffect_Num:[StateArg1]%.> Sau khi chơi bất kỳ thể thức tỉnh nào trong lượt này, sát thương「Đánh」của người trang bị tạm thời tăng <WeaponEffect_Num:[StateArg2]>, tối đa có hiệu lực 8 lần mỗi lượt."
+    Text = "Đội duy nhất: Sát thương cơ bản của cơn thịnh nộ bùng phát và đuổi theo tăng lên <WeaponEffect_Num:[StateArg1]%.> Sau khi chơi bất kỳ thể thức tỉnh nào trong lượt này, sát thương\"Đánh\"của người trang bị tạm thời tăng <WeaponEffect_Num:[StateArg2]>, tối đa có hiệu lực 8 lần mỗi lượt."
   },
   State_123521_WeaponDesc = {
-    Text = "Người trang bị sát thương cơ bản của cơn thịnh nộ bùng phát và đuổi theo tăng lên <WeaponEffect_Num:[StateArg1]%.> Sau khi chơi bất kỳ thể thức tỉnh nào trong lượt này, sát thương「Đánh」của người trang bị tạm thời tăng <WeaponEffect_Num:[DescArg2]>, tối đa có hiệu lực 8 lần mỗi lượt."
+    Text = "Người trang bị sát thương cơ bản của cơn thịnh nộ bùng phát và đuổi theo tăng lên <WeaponEffect_Num:[StateArg1]%.> Sau khi chơi bất kỳ thể thức tỉnh nào trong lượt này, sát thương\"Đánh\"của người trang bị tạm thời tăng <WeaponEffect_Num:[DescArg2]>, tối đa có hiệu lực 8 lần mỗi lượt."
   },
   State_123810_Desc = {
     Text = "Thay thế ý định hiện tại của kẻ địch bằng \"không thể hành động\"."
@@ -1291,7 +1288,7 @@ local Text_State = readonly({
     Text = "Giấc ngủ tinh tế"
   },
   State_124010_Desc = {
-    Text = "Vào đầu vòng tiếp theo, nhận được [Số học]."
+    Text = "Vào đầu vòng tiếp theo, nhận được [Layer]."
   },
   State_124010_Name = {
     Text = "Điểm tính toán trễ"
@@ -1300,19 +1297,19 @@ local Text_State = readonly({
     Text = "Trong lượt này đã đánh ra [Layer] lá đánh, kích hoạt [DescArg1] lần \"gặp gỡ kịch tính\"."
   },
   State_124024_Name = {
-    Text = "Cuộc gặp gỡ kịch tính"
+    Text = "Chạm Trán☆Hoành Tráng"
   },
   State_124034_Desc = {
     Text = "Tất cả các thân thể được đánh thức có sát thương \"đánh\" tăng [StateArg1], kéo dài [Layer] lượt."
   },
   State_124034_Name = {
-    Text = "Bão táp☆Rực rỡ"
+    Text = "Cuồng Phong☆Lấp Lánh"
   },
   State_124037_Desc = {
     Text = "Sát thương của Mộc Hạ tăng +1, tất cả các thực thể được đánh thức \"đánh\" tăng sát thương [StateArg1], kéo dài [Layer] lượt."
   },
   State_124037_Name = {
-    Text = "Bão táp☆Rực rỡ"
+    Text = "Cuồng Phong☆Lấp Lánh"
   },
   State_124107_Desc = {
     Text = "\"Mầm Sao\" chết đi, miễn dịch mọi sát thương và thức tỉnh, máu tối đa gấp đôi và nhận được lượng máu tối đa tương đương với số máu còn lại. Sau khi thức tỉnh, xóa bỏ tất cả trạng thái tiêu cực."
@@ -1447,7 +1444,7 @@ local Text_State = readonly({
     Text = "Kiểm tra nghe 2"
   },
   State_124748_Desc = {
-    Text = "Khi kẻ địch đánh ra thẻ bài <BurningKeywords:đốt cháy>, khiến bản thân nhận 1 lớp <MonsterExFlameKeywords:ngọn lửa bùng cháy>, nhưng tạm thời giảm [DescArg1] <PowerIconKeywords:lực lượng>."
+    Text = "Khi kẻ địch đánh ra thẻ bài <BurningKeywords:đốt cháy>, khiến bản thân nhận 1 lớp <MonsterExFlameKeywords:ngọn lửa bùng cháy>, nhưng tạm thời giảm [DescArg1] <ExhaustionIconKeywords:lực lượng>."
   },
   State_124748_Name = {
     Text = "Ngọn Lửa Bất Diệt"
@@ -1532,7 +1529,7 @@ local Text_State = readonly({
   },
   State_124887_Name = {Text = "Dệt"},
   State_124888_Desc = {
-    Text = "Sau mỗi lần chơi thẻ bài, biến đổi thành \"Kỹ Năng\" ngẫu nhiên trong tay đối phương và giảm Giá trị Điểm tính toán của nó -2."
+    Text = "Mỗi lần chơi thẻ bài, biến thành \"Kỹ Năng\" ngẫu nhiên trên tay phe địch, đồng thời khiến Giá trị Điểm tính toán của nó -1."
   },
   State_124888_Name = {
     Text = "<CardKeyWord:Lời tiên tri>"
@@ -1543,7 +1540,7 @@ local Text_State = readonly({
   State_124890_Name = {
     Text = "Lưới dệt vĩnh hằng"
   },
-  State_124892_Name = {
+  State_124892_Desc = {
     Text = "<CardKeyWord:Lời tiên tri>"
   },
   State_124916_Desc = {
@@ -1613,7 +1610,7 @@ local Text_State = readonly({
     Text = "Bốn cánh dần mọc"
   },
   State_125928_Desc = {
-    Text = "Chơi thẻ lệnh, phong ấn cơn thịnh nộ bùng phát và tất cả thẻ lệnh của thể thức tỉnh tương ứng trong 2 lượt."
+    Text = "Sau khi chơi thẻ lệnh, Phong ấn Bùng nổ và tất cả thẻ bài của Thể thức tỉnh tương ứng trong 2 lượt."
   },
   State_125928_Name = {
     Text = "Cánh xuyên qua dòng thời gian"
@@ -1631,7 +1628,7 @@ local Text_State = readonly({
     Text = "Cánh đôi lần đầu tiên mở rộng"
   },
   State_125934_Desc = {
-    Text = "Khi tiêu hao sức tính toán, năng lượng chìa khóa bạc nhận được giảm 50%. Sau khi Tà Vĩ gây ra thương không bị chặn, thêm 1 lá \"<DerivativeCardKeywords_131:Chân · Luân Hồi Bác Luận>\" vào tay."
+    Text = "Khi tiêu hao Sức Tính Toán, năng lượng Chìa Khóa Bạc nhận được giảm 50%. Sau khi Tavi gây sát thương không bị đỡ, đặt 1 lá\"<DerivativeCardKeywords_131:Chân·Nghịch Lý Luân Hồi>\" vào tay."
   },
   State_125934_Name = {
     Text = "Trải qua cửa khóa bạc"
@@ -1641,7 +1638,7 @@ local Text_State = readonly({
     Text = "Sau khi rút khiến bản thân yếu đuối 1 lượt. Sau khi sử dụng, khiến tất cả kẻ địch yếu đuối 1 lượt. Không thể bán."
   },
   State_125937_Desc = {
-    Text = "Chơi thẻ lệnh, phong ấn cơn thịnh nộ bùng phát và tất cả thẻ lệnh của thể thức tỉnh tương ứng trong 2 lượt."
+    Text = "Sau khi chơi thẻ lệnh, Phong ấn Bùng nổ và tất cả thẻ bài của Thể thức tỉnh tương ứng trong 2 lượt."
   },
   State_125937_Name = {
     Text = "Cánh xuyên qua dòng thời gian"
@@ -2190,13 +2187,10 @@ local Text_State = readonly({
   State_130387_Name = {
     Text = "Lễ tang của số phận"
   },
-  State_130388_Name = {
+  State_130388_Desc = {
     Text = "<RetainIconKeywords:Giữ lại>:Nhận được [DescArg1] năng lượng chìa khóa bạc"
   },
   State_130389_Desc = {
-    Text = "Sau khi chơi, khiến tất cả các thể thức tỉnh nhận được [DescArg1] điểm điên cuồng"
-  },
-  State_130389_Name = {
     Text = "Sau khi chơi, khiến tất cả các thể thức tỉnh nhận được [DescArg1] điểm điên cuồng"
   },
   State_130390_Desc = {
@@ -2206,7 +2200,7 @@ local Text_State = readonly({
     Text = "Kiến thức dư thừa"
   },
   State_130391_Desc = {
-    Text = "Mỗi lần chơi 1 thẻ triệu chứng, tiêu thụ sức tính toán của「Rối dây」giảm 1."
+    Text = "Mỗi lần chơi 1 thẻ triệu chứng, tiêu thụ sức tính toán của\"Rối dây\"giảm 1."
   },
   State_130391_Name = {
     Text = "Âm vang ô uế"
@@ -2240,7 +2234,7 @@ local Text_State = readonly({
   },
   State_130512_Name = {Text = "Rối dây"},
   State_130517_Desc = {
-    Text = "<PVPWeaponKeywords:Mệnh Luân>: Khi trang bị và khi bắt đầu lượt, kích hoạt ngẫu nhiên một trong các hiệu quả sau: Nhận <Energy:[Energy:StateArg1]> cuồng khí và <PVPSlowKeywords:Trì hoãn> bản thân; Nhận <Energy:[Energy:StateArg3]> cuồng khí; Nhận <Energy:[Energy:StateArg4]> và [StateArg5] lá <PVPDerivativeCardKeywords_17:「Linh Cảm」>."
+    Text = "<PVPWeaponKeywords:Mệnh Luân>: Khi trang bị và khi bắt đầu lượt, kích hoạt ngẫu nhiên một trong các hiệu quả sau: Nhận <Energy:[Energy:StateArg1]> cuồng khí và <PVPSlowKeywords:Trì hoãn> bản thân; Nhận <Energy:[Energy:StateArg3]> cuồng khí; Nhận <Energy:[Energy:StateArg4]> và [StateArg5] lá <PVPDerivativeCardKeywords_17:\"Linh Cảm\">."
   },
   State_130517_Name = {
     Text = "Trí tuệ của cuộc đánh bạc lớn"
@@ -2520,7 +2514,7 @@ local Text_State = readonly({
   State_132669_Name = {
     Text = "Mệnh Định Siêu Chiều α"
   },
-  State_132840_Name = {
+  State_132840_Desc = {
     Text = "Hiệu ứng gia thành nhân cách thẻ chỉ lệnh của \"24\"được nhân đôi. Sau khi giải phóng bùng nổ cuồng khí, hiệu ứng nhân đôi gia thành nhân cách mất hiệu lực trong lượt này"
   },
   State_132891_Desc = {
@@ -2569,7 +2563,7 @@ local Text_State = readonly({
     Text = "<CutKeywords:Phán Quyết Vận Mệnh>"
   },
   State_133395_Desc = {
-    Text = "[Layer] lá bài chỉ lệnh tiếp theo được đánh ra sẽ kích hoạt \"Xuyên Không Chiều Không Gian\"."
+    Text = "[Layer] thẻ lệnh chơi tiếp theo sẽ kích hoạt \"Xuyên Không Chiều Không Gian\"."
   },
   State_133395_Name = {
     Text = "Xuyên Không Chiều Không Gian"
@@ -2603,12 +2597,6 @@ local Text_State = readonly({
   },
   State_133994_Name = {
     Text = "Lăng Kính Kỳ Điểm"
-  },
-  State_133998_Desc = {
-    Text = "Sát thương, khiên, thay đổi sức mạnh do thẻ bài này gây ra tăng [DescArg2]%, hiệu quả cuối cùng của sát thương xúc tu, hồi phục sinh mệnh, trúng độc cố định, phản kích cố định tăng [DescArg1]%, bị loại bỏ khi kết thúc lượt hoặc sau khi đánh ra."
-  },
-  State_133998_Name = {
-    Text = "<TempPowerKeywords1:Cường Hóa Tạm Thời [DescArg1]>"
   },
   State_133999_Desc = {
     Text = "Mỗi lớp làm tăng sát thương, lực lượng và thương tổn xúc tu cố định, ngộ độc cố định, phản công cố định của thẻ bài này thêm 2%; tăng lá chắn cố định, hồi phục sinh lực cố định, sức mạnh giảm xuống thêm 1%, bị xóa khi kết thúc lượt hoặc sau khi chơi."
@@ -2683,7 +2671,7 @@ local Text_State = readonly({
     Text = "Dệt Mệnh"
   },
   State_134240_Desc = {
-    Text = "[Layer] lần \"Dệt Vĩnh Hằng\" tiếp theo sẽ tạo thêm \"Khiên Ti Dẫn Mệnh\" đưa vào chồng rút bài và chồng bài bỏ."
+    Text = "Trong [Layer] lượt \"Dệt Vĩnh Cửu\" tiếp theo, tạo thêm \"Sợi Tơ Định Mệnh\" và đặt vào bộ rút cùng rác bài."
   },
   State_134240_Name = {
     Text = "Lưới Trói Mệnh"
@@ -2713,7 +2701,7 @@ local Text_State = readonly({
     Text = "Khiên do người trang bị gây ra tăng <WeaponEffect_Num:[StateArg1]%>, khi người trang bị gây \"Truy Kích\"+ <WeaponEffect_Num:[StateArg2]%> cường hóa tạm thời, mỗi lượt tối đa có hiệu lực 5 lần."
   },
   State_134384_Desc = {
-    Text = "[Layer] lá bài chỉ lệnh tiếp theo được đánh ra sẽ kích hoạt \"Xuyên Không Chiều Không Gian\"."
+    Text = "[Layer] thẻ lệnh chơi tiếp theo sẽ kích hoạt \"Xuyên Không Chiều Không Gian\"."
   },
   State_134384_Name = {
     Text = "Xuyên Không Chiều Không Gian"
@@ -2730,17 +2718,17 @@ local Text_State = readonly({
   State_134391_Name = {
     Text = "<SingularityKeywords3:Xuyên Không Chiều>"
   },
-  State_135232_Name = {
-    Text = "<AwakerCard_24Lost:<SingularityKeywords:Kỳ Điểm Chiết Dược>: Trong thời gian còn lại của lượt này, sau khi Giác Tỉnh Thể khác đánh ra lá bài chỉ lệnh, tiêu hao 1 tầng <SilkKeywords:Chức Mệnh> để giải phóng \"<DerivativeCardKeywords_137:Vô Tận Tuyến Lũ>\" truy kích>"
+  State_135232_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:Kỳ Điểm Chiết Dược>: Trong thời gian còn lại của lượt này, sau khi Giác Tỉnh Thể khác đánh ra lá bài chỉ lệnh, tiêu hao 1 tầng <SilkKeywords:Chức Mệnh> để giải phóng \"<DerivativeCardKeywords_144:Vô Tận Tuyến Lũ>\" truy kích>"
   },
-  State_135233_Name = {
-    Text = "<SingularityKeywords:Kỳ Điểm Chiết Dược>: Trong thời gian còn lại của lượt này, sau khi Giác Tỉnh Thể khác đánh ra lá bài chỉ lệnh, tiêu hao 1 tầng <SilkKeywords:Chức Mệnh> để giải phóng \"<DerivativeCardKeywords_137:Vô Tận Tuyến Lũ>\" truy kích"
+  State_135233_Desc = {
+    Text = "<SingularityKeywords:Kỳ Điểm Chiết Dược>: Trong thời gian còn lại của lượt này, sau khi Giác Tỉnh Thể khác đánh ra lá bài chỉ lệnh, tiêu hao 1 tầng <SilkKeywords:Chức Mệnh> để giải phóng \"<DerivativeCardKeywords_144:Vô Tận Tuyến Lũ>\" truy kích"
   },
-  State_135919_Name = {
-    Text = "<AwakerCard_24Lost:<SingularityKeywords:Kỳ Điểm Chiết Dược>: Trong thời gian còn lại của lượt này, sau khi Giác Tỉnh Thể khác đánh ra lá bài chỉ lệnh, tiêu hao 1 tầng <SilkKeywords:Chức Mệnh> để giải phóng \"<DerivativeCardKeywords_137:Vô Tận Tuyến Lũ>\" truy kích>"
+  State_135919_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:Kỳ Điểm Chiết Dược>: Trong thời gian còn lại của lượt này, sau khi Giác Tỉnh Thể khác đánh ra lá bài chỉ lệnh, tiêu hao 1 tầng <SilkKeywords:Chức Mệnh> để giải phóng \"<DerivativeCardKeywords_144:Vô Tận Tuyến Lũ>\" truy kích>"
   },
-  State_135920_Name = {
-    Text = "<SingularityKeywords:Kỳ Điểm Chiết Dược>: Trong thời gian còn lại của lượt này, sau khi Giác Tỉnh Thể khác đánh ra lá bài chỉ lệnh, tiêu hao 1 tầng <SilkKeywords:Chức Mệnh> để giải phóng \"<DerivativeCardKeywords_137:Vô Tận Tuyến Lũ>\" truy kích"
+  State_135920_Desc = {
+    Text = "<SingularityKeywords:Kỳ Điểm Chiết Dược>: Trong thời gian còn lại của lượt này, sau khi Giác Tỉnh Thể khác đánh ra lá bài chỉ lệnh, tiêu hao 1 tầng <SilkKeywords:Chức Mệnh> để giải phóng \"<DerivativeCardKeywords_144:Vô Tận Tuyến Lũ>\" truy kích"
   },
   State_135921_Desc = {
     Text = "Sát thương gây ra bởi thân thể được đánh thức tăng 25%."
@@ -2767,10 +2755,10 @@ local Text_State = readonly({
     Text = "<KaiHuajishu:Vũ Chủng>"
   },
   State_139688_Desc = {
-    Text = "Đội duy nhất: Giới hạn Điểm tính toán +1, các hiệu ứng cùng loại không thể cộng dồn. Cứ mỗi 10 điểm căn bản điên cuồng của Người trang bị, hiệu ứng <Corrosion:Xói mòn> cố định gây ra tăng <WeaponEffect_Num:[StateArg1]%>, Dung hợp Phôi thai gây ra tăng <WeaponEffect_Num:[Float:StateArg2]%>."
+    Text = "Đội duy nhất: Giới hạn Điểm tính toán +1, các hiệu ứng cùng loại không thể chồng chất. Cứ mỗi 10 điểm căn bản điên cuồng của Người trang bị, hiệu ứng <Corrosion:Xói mòn> cố định gây ra tăng <WeaponEffect_Num:[StateArg1]%>, <EmbryoFusionIconKeywords:Dung hợp Phôi thai> gây ra tăng <WeaponEffect_Num:[Float:StateArg2]%>."
   },
   State_139688_WeaponDesc = {
-    Text = "Giới hạn Điểm tính toán +1, các hiệu ứng cùng loại không thể cộng dồn. Cứ mỗi 10 điểm căn bản điên cuồng của Người trang bị, hiệu ứng <Corrosion:Xói mòn> cố định gây ra tăng <WeaponEffect_Num:[StateArg1]%>, Dung hợp Phôi thai gây ra tăng <WeaponEffect_Num:[Float:StateArg2]%>."
+    Text = "Giới hạn Điểm tính toán +1, các hiệu ứng cùng loại không thể chồng chất. Cứ mỗi 10 điểm căn bản điên cuồng của Người trang bị, hiệu ứng <Corrosion:Xói mòn> cố định gây ra tăng <WeaponEffect_Num:[StateArg1]%>, <EmbryoFusionIconKeywords:Dung hợp Phôi thai> gây ra tăng <WeaponEffect_Num:[Float:StateArg2]%>."
   },
   State_139689_Desc = {
     Text = "Đội duy nhất: Sau khi sử dụng \"Lò nung đỏ thẫm\", người trang bị nhận được điên cuồng bằng <WeaponEffect_Num:[StateArg1]%> căn bản điên cuồng, hồi chiêu 3 lượt."
@@ -2779,7 +2767,7 @@ local Text_State = readonly({
     Text = "Sau khi sử dụng \"Lò nung đỏ thẫm\", Người trang bị nhận được Điên loạn bằng <WeaponEffect_Num:[StateArg1]%> Cuồng khí cơ bản, hồi chiêu 3 lượt."
   },
   State_139977_Desc = {
-    Text = "Nếu đánh ra \"Đả Kích\" trong lượt này, thì\"Đả Kích\"+ [DescArg1]% xuyên thấu sát thương; nếu không, kết thúc lượt +[Layer] Khiên chắn."
+    Text = "Trong lượt này, \"Đánh\" cũng gây một nửa sát thương lên kẻ địch phía sau mục tiêu; nếu không chơi \"Đánh\", khi kết thúc lượt nhận +[Layer] rào cản."
   },
   State_139977_Name = {Text = "Tinh Thú"},
   State_140063_Desc = {
@@ -2796,7 +2784,7 @@ local Text_State = readonly({
     Text = "Mỗi lớp sở hữu, lần Bùng nổ tiếp theo trong vòng này của Thể thức tỉnh, hiệu ứng cuối cùng của thương gây ra, lá chắn cố định, Sinh lực Trả lời cố định, Sức mạnh cố định, sức mạnh giảm xuống, thương tổn xúc tu tăng lên, Ngộ độc cố định, phản công cố định được tăng thêm 1%."
   },
   State_140135_Name = {
-    Text = "<BreedingKeywords2:Lễ hội phối giống>"
+    Text = "<BreedingKeywords1:Lễ hội phối giống>"
   },
   State_140186_WeaponDesc = {
     Text = "Số lần gây thương của Cá Voi Nhảy tăng thêm 1."
@@ -2992,7 +2980,7 @@ local Text_State = readonly({
   State_140873_Name = {
     Text = "<AdaptKeywords:Thích ứng>"
   },
-  State_140877_Name = {
+  State_140877_Desc = {
     Text = "Kích hoạt thêm [DescArg1] lần"
   },
   State_141468_Desc = {
@@ -3202,18 +3190,6 @@ local Text_State = readonly({
   State_142954_Name = {
     Text = "Giới hạn Điểm tính toán"
   },
-  State_143002_Desc = {
-    Text = "<PVPWeaponKeywords:Vòng mệnh>: Chưa cấu hình"
-  },
-  State_143002_Name = {
-    Text = "Sartogua SR (văn bản tạm thời)"
-  },
-  State_143004_Desc = {
-    Text = "<PVPWeaponKeywords:Vòng mệnh>: Chưa cấu hình"
-  },
-  State_143004_Name = {
-    Text = "Vũ khí riêng Sát-tô-gia (văn bản tạm thời)"
-  },
   State_143005_Desc = {
     Text = "<PVPWeaponKeywords:Vòng mệnh>: Chưa cấu hình"
   },
@@ -3262,12 +3238,6 @@ local Text_State = readonly({
   State_143012_Name = {
     Text = "Chim Shatak SR (văn bản tạm thời)"
   },
-  State_143013_Desc = {
-    Text = "<PVPWeaponKeywords:Vòng mệnh>: Chưa cấu hình"
-  },
-  State_143013_Name = {
-    Text = "Khởi nguyên Ogier SR (Văn bản tạm thời)"
-  },
   State_143014_Desc = {
     Text = "<PVPWeaponKeywords:Vòng mệnh>: Trước \"Bùng nổ\" mất 25% Sinh lực hiện tại; Sau \"Bùng nổ\" gây [StateArg1] thương cho toàn bộ kẻ địch và Hút Lấy lượng Sinh lực tương đương."
   },
@@ -3286,23 +3256,11 @@ local Text_State = readonly({
   State_143017_Name = {
     Text = "Vũ khí riêng Lantigos (văn bản tạm thời)"
   },
-  State_143018_Desc = {
-    Text = "<PVPWeaponKeywords:Vòng mệnh>: Chưa cấu hình"
-  },
-  State_143018_Name = {
-    Text = "Nguồn gốc tulô SR (văn bản tạm thời)"
-  },
   State_143019_Desc = {
-    Text = "<PVPWeaponKeywords:Vòng mệnh>: Sau \"Bùng nổ\" áp [StateArg1] lớp <PVPBless:phúc lành> lên toàn bộ kẻ địch."
+    Text = "<PVPWeaponKeywords:vòng mệnh>: Sau \"Bùng nổ\", gây cho toàn thể phe địch [StateArg1] lớp <PVPBless:Phép Màu>."
   },
   State_143019_Name = {
     Text = "Sự Thật Dịu Dàng"
-  },
-  State_143020_Desc = {
-    Text = "<PVPWeaponKeywords:Vòng mệnh>: Chưa cấu hình"
-  },
-  State_143020_Name = {
-    Text = "Vũ khí riêng Nguồn gốc Orci (văn bản tạm thời)"
   },
   State_143022_Desc = {
     Text = "<PVPWeaponKeywords:Vòng mệnh>: Chưa cấu hình"
@@ -3323,13 +3281,13 @@ local Text_State = readonly({
     Text = "Khai sáng Nhân quả"
   },
   State_143331_Desc = {
-    Text = "Trước khi vòng tiếp theo kết thúc, chịu thay một nửa thương cho <StatusApplier:>, Trạng thái này Đội duy nhất, khi bất kỳ ai trong hai bên bị ràng buộc chết thì xóa hiệu ứng này, không thể xua đuổi."
+    Text = "Trước khi hiệp sau kết thúc, gánh chịu thay <StatusApplier:> một nửa tổn thất Sinh lực do sát thương, Trạng thái này mỗi Đội duy nhất, khi đơn vị liên kết này hoặc <StatusApplier:> bất kỳ ai tử vong sẽ xóa hiệu ứng này, không thể giải trừ."
   },
   State_143331_Name = {
     Text = "Gánh Thương"
   },
   State_143333_Desc = {
-    Text = "Trước khi vòng tiếp theo Bắt đầu, <StatusApplier:> chịu thay một nửa thương, Trạng thái này Đội duy nhất, khi bất kỳ ai trong hai bên bị ràng buộc chết thì xóa hiệu ứng này, không thể xua đuổi."
+    Text = "Trước khi hiệp sau bắt đầu, <StatusApplier:> gánh chịu thay một nửa tổn thất Sinh lực do sát thương, Trạng thái này mỗi Đội duy nhất, khi đơn vị liên kết này hoặc <StatusApplier:> bất kỳ ai tử vong sẽ xóa hiệu ứng này, không thể giải trừ."
   },
   State_143333_Name = {
     Text = "Chuyển Dịch Thương"
@@ -3344,7 +3302,7 @@ local Text_State = readonly({
     Text = "Trao cho \"Giam Mộng Quỷ\" Có hiệu lực thêm 1 lần. Khi chơi \"Giam Mộng Quỷ\" sẽ tiêu thụ 1 lớp, tối đa 9 lớp, không xóa khi kết thúc chiến đấu."
   },
   State_143340_Name = {
-    Text = "<BattueKeywords:Săn bắn>"
+    Text = "<BattueKeywords1:Săn bắn>"
   },
   State_143386_Desc = {
     Text = "Chịu thay một nửa thương cho <StatusApplier:>, không thể xua đuổi."
@@ -3358,7 +3316,7 @@ local Text_State = readonly({
   State_143387_Name = {
     Text = "Chuyển Dịch Thương"
   },
-  State_143406_Name = {
+  State_143406_Desc = {
     Text = "Thẻ bài này có hiệu lực thêm [DescArg1] lần"
   },
   State_143408_Desc = {
@@ -3529,7 +3487,7 @@ local Text_State = readonly({
     Text = "<WormGrowth:No Nê>"
   },
   State_145229_Desc = {
-    Text = "Bạn cũng là một phần của Phép Màu đấy~. Có thể bị Bùng nổ điên cuồng của Caraboo tiêu thụ để nhận lợi ích, trạng thái này tích lũy tối đa 5 lớp. Không xóa sau khi kết thúc chiến đấu"
+    Text = "Bạn cũng là một phần của Phép Màu đấy~. Có thể bị Bùng nổ điên cuồng của Calabu tiêu thụ để nhận buff, trạng thái này tích lũy tối đa 5 lớp, không xóa sau khi chiến đấu kết thúc."
   },
   State_145229_Name = {
     Text = "<SacrificialMark:Cúng Tế>"
@@ -3711,9 +3669,6 @@ local Text_State = readonly({
   State_145693_WeaponDesc = {
     Text = "Thẻ bài sẽ không được đưa vào rác bài trong giai đoạn bỏ bài, mà sẽ được giữ lại trong tay bài."
   },
-  State_145694_Name = {
-    Text = "Cộng Sinh Cùng Đầm Đen"
-  },
   State_145698_Desc = {
     Text = "Ưu tiên tấn công <StatusApplier:> bị Khóa Định, khi chọn mục tiêu đơn chỉ có thể chọn mục tiêu bị khóa, bỏ qua Chế nhạo và ẩn thân."
   },
@@ -3730,13 +3685,13 @@ local Text_State = readonly({
     Text = "Mỗi lớp tăng giới hạn Sinh lực bằng 10% Thể chất của Caraboo, \"No Nê\" tối đa tích lũy 50 lớp. Khi nhận Trạng thái này nếu đã đạt giới hạn, mỗi lớp vượt quá sẽ chuyển thành hồi phục Sinh lực gấp 3 lần lượng tương đương. Mỗi trận chiến không phải Trận chiến Lãnh đạo tối đa nhận 10 lớp \"No Nê\". Không xóa khi kết thúc chiến đấu."
   },
   State_145709_Name = {
-    Text = "<WormGrowth:No Nê>"
+    Text = "<WormGrowth1:No Nê>"
   },
   State_145710_Desc = {
-    Text = "Bạn cũng là một phần của Phép Màu đấy~. Có thể bị Bùng nổ điên cuồng của Caraboo tiêu thụ để nhận lợi ích, trạng thái này tích lũy tối đa 5 lớp. Không xóa sau khi kết thúc chiến đấu"
+    Text = "Bạn cũng là một phần của Phép Màu đấy~. Có thể bị Bùng nổ điên cuồng của Calabu tiêu thụ để nhận buff, trạng thái này tích lũy tối đa 5 lớp, không xóa sau khi chiến đấu kết thúc."
   },
   State_145710_Name = {
-    Text = "<SacrificialMark:Cúng Tế>"
+    Text = "<SacrificialMark1:Cúng Tế>"
   },
   State_145901_Desc = {
     Text = [=[
@@ -3750,7 +3705,7 @@ Phe ta
     Text = "Thay đổi Sinh lực sau Hồi Truy"
   },
   State_146041_Desc = {
-    Text = "Thể thức tỉnh này cảm thấy thoát khỏi sự ồn ào của trần thế.\n·Trước khi kết thúc lượt không thể thực hiện bất kỳ Hành động nào, giảm 99% thương, nếu mục tiêu không có Sức chống cự thì sẽ khiến mục tiêu nhận Sức chống cự.\n·Khi hiệu ứng kết thúc, gây <Damage:[Layer]> Sát Thương Thuần Túy lên toàn bộ đồng đội.\n·Nếu khi áp dụng mục tiêu đã có Sức chống cự, thì lập tức kết thúc Lừa Phỉnh và thương lên mục tiêu tăng gấp đôi."
+    Text = "Thể thức tỉnh này cảm thấy tách biệt khỏi sự ồn ào của trần thế.\n· Trước khi kết thúc lượt không thể thực hiện bất kỳ hành động nào, giảm 99% sát thương, nếu mục tiêu không có Sức chống cự sẽ khiến mục tiêu nhận Sức chống cự.\n· Khi hiệu ứng kết thúc, gây <Damage:[Layer]> Sát Thương Thuần Túy cho toàn thể phe ta.\n· Nếu khi thi triển mục tiêu đã có Sức chống cự, lập tức kết thúc Lừa Phỉnh và sát thương lên mục tiêu tăng gấp đôi."
   },
   State_146041_Name = {
     Text = "Lừa Phỉnh"
@@ -3829,7 +3784,7 @@ Phe ta
   },
   State_146155_WeaponDesc = {Text = "Không"},
   State_146202_Desc = {
-    Text = "Khiến Thể thức tỉnh này cảm thấy thoát khỏi sự ồn ào của trần thế.\n·Trước khi kết thúc lượt không thể thực hiện bất kỳ Hành động nào, giảm 99% thương, nếu mục tiêu không có Sức chống cự thì sẽ khiến mục tiêu nhận Sức chống cự.\n·Khi hiệu ứng kết thúc gây Sát Thương Thuần Túy tương đương số lớp cho toàn bộ đồng minh.\n·Nếu khi áp dụng mục tiêu đã có Sức chống cự, thì lập tức kết thúc Lừa Phỉnh và thương gây cho mục tiêu tăng gấp đôi."
+    Text = "Khiến Thể thức tỉnh này cảm thấy tách biệt khỏi sự ồn ào của trần thế.\n· Trước khi kết thúc lượt không thể thực hiện bất kỳ hành động nào, giảm 99% sát thương, nếu mục tiêu không có Sức chống cự sẽ khiến mục tiêu nhận Sức chống cự.\n· Khi hiệu ứng kết thúc, gây Sát Thương Thuần Túy tương đương số lớp cho toàn thể phe ta.\n· Nếu khi thi triển mục tiêu đã có Sức chống cự, lập tức kết thúc Lừa Phỉnh và sát thương lên mục tiêu tăng gấp đôi."
   },
   State_146202_Name = {
     Text = "<CardKeyWord:Lừa Phỉnh>"
@@ -3977,7 +3932,7 @@ Phe ta
     Text = "Hiệu ứng <Blessing:ân huệ> của <DerivativeCardKeywords_152:\"Tiên Nữ Ban Ân\"> tiếp theo được chơi tăng 50%"
   },
   State_147737_Desc = {
-    Text = "<PVPWeaponKeywords:Vòng mệnh>: Khi trang bị nhận được [StateArg1] <MaxHPKeywords:Sinh lực tối đa>. Khi lượt bắt đầu, gây <Damage:[Damage:StateArg2]> sát thương <PVPBleedingKeywords:Chảy máu> cho toàn bộ kẻ địch,"
+    Text = "<PVPWeaponKeywords:vòng mệnh>: Khi trang bị nhận [StateArg1] <MaxHPKeywords:Sinh lực tối đa>. Khi bắt đầu lượt, gây <Damage:[Damage:StateArg2]> sát thương <PVPBleedingKeywords:Chảy máu> cho toàn thể phe địch."
   },
   State_147737_Name = {
     Text = "Từ tối đến tối"
@@ -4013,7 +3968,7 @@ Phe ta
     Text = "Trạng thái@Hoạt động Caraboo thêm giới hạn Năng lượng chìa khóa tạm thời_Hỗn Mang thường"
   },
   State_147797_Desc = {
-    Text = "Có thể nhận hoặc mất điên cuồng, <PowerIconKeywords:sức mạnh>, Sinh lực, Năng lượng chìa khóa bạc và Điểm tính toán cùng việc Rút bài."
+    Text = "Có thể nhận hoặc mất điên cuồng, Sinh lực, Năng lượng chìa khóa bạc, Điểm tính toán và Rút, cũng có thể nhận <PowerIconKeywords:Sức mạnh> hoặc khiến <ExhaustionIconKeywords:Sức mạnh> giảm."
   },
   State_147797_Name = {
     Text = "Sô Cô La Đồng Xu của Quý Cô Marie"
@@ -4024,22 +3979,22 @@ Phe ta
   State_147800_Name = {
     Text = "Sô Cô La Đồng Xu của Quý Cô Marie"
   },
-  State_147869_Name = {
+  State_147869_Desc = {
     Text = "Rút [Layer] lá bài"
   },
-  State_147870_Name = {
+  State_147870_Desc = {
     Text = "Khiến kẻ địch yếu đuối trong [Layer] lượt"
   },
-  State_147871_Name = {
+  State_147871_Desc = {
     Text = "Nhận được [Energy:DescArg1] điểm điên cuồng"
   },
-  State_147872_Name = {
+  State_147872_Desc = {
     Text = "Gây yếu điểm sát thương lên tất cả kẻ địch trong [Layer] lượt"
   },
-  State_147873_Name = {
+  State_147873_Desc = {
     Text = "Nhận được [Layer] sức tính toán"
   },
-  State_147874_Name = {
+  State_147874_Desc = {
     Text = "Nhận được [Block:DescArg1] giáp bảo vệ"
   },
   State_147962_Desc = {
@@ -4049,31 +4004,31 @@ Phe ta
     Text = "Con Đường Gột Rửa"
   },
   State_147967_Desc = {
-    Text = "「Thánh Tử·Bạch Dạ」gây ra sát thương kèm theo [DescArg1]% <BleedingIconKeywords:Chảy máu>."
+    Text = "\"Thánh Tử·Bạch Dạ\"gây ra sát thương kèm theo [DescArg1]% <BleedingIconKeywords:Chảy máu>."
   },
   State_147967_Name = {
     Text = "Dấu ấn tội lỗi"
   },
   State_147968_Desc = {
-    Text = "Giới hạn 3 lớp, khi chuyển sang ý định tấn công, khiến sát thương của 「Thánh Tử·Bạch Dạ」Tăng Sát Thương 25% và tiêu thụ 1 lớp."
+    Text = "Giới hạn 3 lớp, khi chuyển sang ý định tấn công, khiến sát thương của \"Thánh Tử·Bạch Dạ\"Tăng Sát Thương 25% và tiêu thụ 1 lớp."
   },
   State_147968_Name = {
     Text = "Cứu rỗi bằng đau khổ"
   },
   State_147969_Desc = {
-    Text = "Khi 「Thánh Tử·Bạch Dạ」đang ở ý định \"Thánh Tâm\", mỗi khi chơi 1 thẻ lệnh tích lũy 2 lớp <MonsterPolluxFever:Cuồng nhiệt>."
+    Text = "Khi \"Thánh Tử·Bạch Dạ\"đang ở ý định \"Thánh Tâm\", mỗi khi chơi 1 thẻ lệnh tích lũy 2 lớp <MonsterPolluxFever:Cuồng nhiệt>."
   },
   State_147969_Name = {
     Text = "Định Thế Đọa Thiên"
   },
   State_147971_Desc = {
-    Text = "Thể thức tỉnh này chưa thức tỉnh… khi sắp bị đánh ngã sẽ hồi phục sinh lực và nhận 1 lớp <InvincibleUntilRoused:Lõi Bạc Cứng Hóa>, sau khi thức tỉnh sẽ xóa <InvincibleUntilRoused:Lõi Bạc Cứng Hóa> và bắt đầu chiến đấu ở hình thái thực sự."
+    Text = "Thể thức tỉnh này chưa thức tỉnh… Khi sắp bị đánh ngã sẽ Hồi phục sinh lực và nhận được 1 lớp <InvincibleUntilRoused:Lõi Bạc Cứng Hóa>, sau khi giải phóng thức tỉnh, vào cuối lượt sẽ xóa <InvincibleUntilRoused:Lõi Bạc Cứng Hóa> và bắt đầu chiến đấu với hình thái thực sự."
   },
   State_147971_Name = {
     Text = "Chưa Khai mở linh trí"
   },
   State_147972_Desc = {
-    Text = "Mỗi lớp khiến sát thương của 「Thánh Tử·Bạch Dạ」kèm theo thêm 1% <BleedingIconKeywords:Chảy máu>."
+    Text = "Mỗi lớp khiến sát thương của \"Thánh Tử·Bạch Dạ\"kèm theo thêm 1% <BleedingIconKeywords:Chảy máu>."
   },
   State_147972_Name = {
     Text = "<MonsterSinMarkKeywords:Dấu ấn tội lỗi>"
@@ -4091,31 +4046,19 @@ Phe ta
     Text = "Sứ Giả Minh Quang"
   },
   State_147993_Desc = {
-    Text = "Giới hạn 3 lớp, khi chuyển sang ý định tấn công, khiến sát thương của 「Thánh Tử·Bạch Dạ」Tăng Sát Thương 25% và tiêu thụ 1 lớp."
+    Text = "Giới hạn 3 lớp, khi chuyển sang ý định tấn công, khiến sát thương của \"Thánh Tử·Bạch Dạ\"Tăng Sát Thương 25% và tiêu thụ 1 lớp."
   },
   State_147993_Name = {
     Text = "Cứu rỗi bằng đau khổ"
   },
   State_148020_Desc = {
-    Text = "Miễn dịch mọi sát thương và không thể mất sinh lực, bị xóa sau khi thức tỉnh."
+    Text = "Miễn dịch mọi sát thương và không thể mất Sinh lực. Sau khi giải phóng thức tỉnh, sẽ bị xóa vào cuối lượt."
   },
   State_148020_Name = {
     Text = "Lõi Bạc Cứng Hóa"
   },
   State_148021_Name = {
     Text = "Trạng thái@Nhãn xóa Miễn dịch trước khi thức tỉnh Sự phục sinh chung của quái vật"
-  },
-  State_148073_Name = {
-    Text = "Rút 1 lá bài"
-  },
-  State_148074_Desc = {
-    Text = "Thẻ bài sẽ không được đưa vào rác bài trong giai đoạn bỏ bài, mà sẽ được giữ lại trong tay bài."
-  },
-  State_148074_Name = {
-    Text = "<RetainIconKeywords:giữ lại>"
-  },
-  State_148074_WeaponDesc = {
-    Text = "Thẻ bài sẽ không được đưa vào rác bài trong giai đoạn bỏ bài, mà sẽ được giữ lại trong tay bài."
   },
   State_148076_Name = {
     Text = "Theo dõi đánh bài Đường thanh tẩy thế giới"
@@ -4151,7 +4094,7 @@ Phe ta
     Text = "Ràng Buộc Thân Thể"
   },
   State_148387_Desc = {
-    Text = "Thể thức tỉnh này chưa thức tỉnh… khi sắp bị đánh ngã sẽ hồi phục sinh lực và nhận 1 lớp <InvincibleUntilRoused:Lõi Bạc Cứng Hóa>, sau khi thức tỉnh sẽ xóa <InvincibleUntilRoused:Lõi Bạc Cứng Hóa> và bắt đầu chiến đấu ở hình thái thực sự."
+    Text = "Thể thức tỉnh này chưa thức tỉnh… Khi sắp bị đánh ngã sẽ Hồi phục sinh lực và nhận được 1 lớp <InvincibleUntilRoused:Lõi Bạc Cứng Hóa>, sau khi giải phóng thức tỉnh, vào cuối lượt sẽ xóa <InvincibleUntilRoused:Lõi Bạc Cứng Hóa> và bắt đầu chiến đấu với hình thái thực sự."
   },
   State_148387_Name = {
     Text = "Chưa Khai mở linh trí"
@@ -4237,19 +4180,13 @@ Phe ta
   State_148520_Name = {
     Text = "Rancor Bị Xiềng Xích"
   },
-  State_148522_Desc = {
-    Text = "Đội duy nhất: Lá chắn và sức mạnh từ \"Bùng nổ\" của người trang bị tăng <WeaponEffect_Num:[StateArg1]%>."
-  },
-  State_148524_Desc = {
-    Text = "Đội duy nhất: Lá chắn và sức mạnh từ \"Bùng nổ\" của người trang bị tăng <WeaponEffect_Num:[StateArg1]%>. Lá chắn từ \"phòng thủ\" của người trang bị tăng <WeaponEffect_Num:[StateArg2]%>. Sau khi người trang bị chơi \"phòng thủ\", nhận được sức mạnh bằng <WeaponEffect_Num:[StateArg3]%> Tấn công của người trang bị."
-  },
   State_148540_Desc = {
     Text = "Trì hoãn[Layer]: Giá trị Điểm tính toán của [StateArg1] thẻ lệnh có Điểm tính toán cao nhất của <AwakerName:[DescArg1]> giảm [StateArg2]."
   },
   State_148540_Name = {
     Text = "Gương Tiên Tri - Trì hoãn[Layer]"
   },
-  State_148541_Name = {
+  State_148541_Desc = {
     Text = "Xóa hiệu ứng \"Trì trệ\" khỏi thẻ bài Thể thức tỉnh được chọn trong tay"
   },
   State_148544_Desc = {
@@ -4270,7 +4207,7 @@ Phe ta
   State_148548_Name = {
     Text = "Thu Vào Bóng Ngược"
   },
-  State_148549_Name = {
+  State_148549_Desc = {
     Text = "Kích hoạt tất cả hiệu ứng \"Chuẩn bị\" trong tay"
   },
   State_148553_Desc = {
@@ -4309,11 +4246,11 @@ Phe ta
   State_148561_Name = {
     Text = "<ExclamationPointColour:Tâm Nguyện Bị Bóp Méo>"
   },
-  State_148562_Name = {
+  State_148562_Desc = {
     Text = "Thể thức tỉnh được chọn nhận 10 điểm điên cuồng"
   },
   State_148563_Desc = {
-    Text = "Trì hoãn[Layer]: Lá chắn và Tăng Hồi Phục Sinh lực mà <AwakerName:[DescArg1]> nhận được trong lần Bùng nổ tiếp theo tăng [StateArg1]%."
+    Text = "Trì hoãn[Layer] ：Lá chắn cuối cùng và Sinh lực hồi phục mà <AwakerName:[DescArg1]> nhận được từ lần Cuồng Khí Bùng Nổ tiếp theo tăng [StateArg1]％."
   },
   State_148563_Name = {
     Text = "Lông Vũ Công Lý - Trì hoãn[Layer]"
@@ -4325,7 +4262,7 @@ Phe ta
     Text = "Sợi Chỉ Số Mệnh"
   },
   State_148569_Desc = {
-    Text = "Lá chắn và Tăng Hồi Phục Sinh lực mà <AwakerName:[DescArg1]> nhận được trong lần Bùng nổ tiếp theo tăng [Layer]%."
+    Text = "Lá chắn cuối cùng và Sinh lực hồi phục mà <AwakerName:[DescArg1]> nhận được từ lần Cuồng Khí Bùng Nổ tiếp theo tăng [Layer]％."
   },
   State_148569_Name = {
     Text = "Lông Vũ Công Lý"
@@ -4342,8 +4279,32 @@ Phe ta
   State_148574_Name = {
     Text = "Sợi Chỉ Số Mệnh - Trì hoãn[Layer]"
   },
-  State_148575_Name = {
+  State_148575_Desc = {
     Text = "Thể thức tỉnh được chọn nhận 20 điểm điên cuồng"
+  },
+  State_148975_Desc = {
+    Text = "Thẻ bài sẽ không được đưa vào rác bài trong giai đoạn bỏ bài, mà sẽ được giữ lại trong tay bài."
+  },
+  State_148975_Name = {
+    Text = "<RetainIconKeywords:giữ lại>"
+  },
+  State_148975_WeaponDesc = {
+    Text = "Thẻ bài sẽ không được đưa vào rác bài trong giai đoạn bỏ bài, mà sẽ được giữ lại trong tay bài."
+  },
+  State_148978_Desc = {
+    Text = "<PVPWeaponKeywords:Vòng mệnh>: Chưa cấu hình"
+  },
+  State_148978_Name = {
+    Text = "Ogier: Tử Thệ SR (Văn bản tạm thời)"
+  },
+  State_148980_Desc = {
+    Text = "Rút 1 lá bài"
+  },
+  State_148985_Desc = {
+    Text = "<PVPWeaponKeywords:Vòng mệnh>: Chưa cấu hình"
+  },
+  State_148985_Name = {
+    Text = "Vũ khí chuyên dụng Ogier: Tử Thệ (văn bản tạm thời)"
   },
   State_149089_Name = {
     Text = "Trạng thái@Nhãn điên cuồng nuốt chửng của Chó Đèn Lồng nhỏ"
@@ -4355,10 +4316,10 @@ Phe ta
     Text = "Nuốt Chửng"
   },
   State_149094_Desc = {
-    Text = "Đội duy nhất: Khiên cơ bản từ Bùng nổ của Người trang bị tăng <WeaponEffect_Num:[StateArg1]%>. Sau khi Người trang bị chơi thẻ lệnh gây <WeaknessIconKeywords:Suy nhược>, Khiên cơ bản của thẻ lệnh tiếp theo của Người trang bị tăng <WeaponEffect_Num:[StateArg1]%>. Khi sử dụng \"Lò nung đỏ thẫm\", Rút 1 thẻ kỹ năng có Giá trị Điểm tính toán cao nhất của Người trang bị, <EmbryoFusionIconKeywords:Dung hợp Phôi thai> +<WeaponEffect_Num: [StateArg1]>, hồi chiêu 3 lượt."
+    Text = "Đội duy nhất: Khiên cơ bản do Bùng nổ của Người trang bị gây ra tăng <WeaponEffect_Num:[StateArg1]%>. Sau khi Người trang bị chơi thẻ lệnh gây ra <WeaknessIconKeywords:Suy nhược>, Khiên cơ bản mà thẻ lệnh tiếp theo của Người trang bị gây ra tăng <WeaponEffect_Num:[StateArg1]%>. Khi sử dụng \"Lò nung đỏ thẫm\", rút một thẻ kỹ năng có Giá trị Điểm tính toán cao nhất của Người trang bị, <EmbryoFusionIconKeywords:Dung hợp Phôi thai> +<WeaponEffect_Num: [StateArg1]>, hồi chiêu 3 lượt."
   },
   State_149094_WeaponDesc = {
-    Text = "Khiên cơ bản từ Bùng nổ của Người trang bị tăng <WeaponEffect_Num:[StateArg1]%>. Sau khi Người trang bị chơi thẻ lệnh gây <WeaknessIconKeywords:Suy nhược>, Khiên cơ bản của thẻ lệnh tiếp theo của Người trang bị tăng <WeaponEffect_Num:[StateArg1]%>. Khi sử dụng \"Lò nung đỏ thẫm\", Rút 1 thẻ kỹ năng có Giá trị Điểm tính toán cao nhất của Người trang bị, <EmbryoFusionIconKeywords:Dung hợp Phôi thai> +<WeaponEffect_Num: [StateArg1]>, hồi chiêu 3 lượt."
+    Text = "Khiên cơ bản do Bùng nổ của Người trang bị gây ra tăng <WeaponEffect_Num:[StateArg1]%>. Sau khi Người trang bị chơi thẻ lệnh gây ra <WeaknessIconKeywords:Suy nhược>, Khiên cơ bản mà thẻ lệnh tiếp theo của Người trang bị gây ra tăng <WeaponEffect_Num:[StateArg1]%>. Khi sử dụng \"Lò nung đỏ thẫm\", rút một thẻ kỹ năng có Giá trị Điểm tính toán cao nhất của Người trang bị, <EmbryoFusionIconKeywords:Dung hợp Phôi thai> +<WeaponEffect_Num: [StateArg1]>, hồi chiêu 3 lượt."
   },
   State_149122_Desc = {
     Text = "Sau khi chết lập tức gọi một \"Đàn Hati\" hoặc \"Đàn Skul\" ngẫu nhiên, khiến \"Hiệu ứng tập trung\" của nó giảm 1 lớp."
@@ -4427,13 +4388,13 @@ Phe ta
     Text = "Sinh lực tối đa giảm [Layer], giảm một nửa sau khi kết thúc chiến đấu."
   },
   State_149167_Name = {
-    Text = "<BoneHitKeywords:Scathe>"
+    Text = "<BlueKeyWord:Scathe>"
   },
   State_149169_Desc = {
     Text = "Mỗi lớp tăng giới hạn Sinh lực bằng 15% Thể chất của Caraboo, \"No Nê\" tối đa tích lũy 50 lớp. Khi nhận Trạng thái này nếu đã đạt giới hạn, mỗi lớp vượt quá sẽ chuyển thành hồi phục Sinh lực gấp 3 lần lượng tương đương. Mỗi trận chiến không phải Trận chiến Lãnh đạo tối đa nhận 10 lớp \"No Nê\". Không xóa khi kết thúc chiến đấu."
   },
   State_149169_Name = {
-    Text = "<WormGrowth:No Nê>"
+    Text = "<WormGrowth2:No Nê>"
   },
   State_149172_Desc = {
     Text = "Đội duy nhất: Sau khi Người trang bị chơi thẻ lệnh gây <WeaknessIconKeywords:Suy nhược>, Khiên cơ bản của thẻ lệnh tiếp theo của Người trang bị tăng <WeaponEffect_Num:[StateArg1]%>."
@@ -4574,7 +4535,7 @@ Phe ta
     Text = "Sát thương Bùng nổ nhận vào +50%"
   },
   State_149265_Desc = {
-    Text = "Sau khi chết lập tức gọi một \"Wendigo\" ngẫu nhiên, giảm \"Hiệu ứng tập trung\" của nó đi 1 tầng."
+    Text = "Sau khi chết, lập tức gọi một \"Tập hợp kẻ diệt tuyết\" hoặc \"Tập hợp kẻ nuốt wick\", khiến \"Hiệu ứng tập trung\" của chúng giảm 1 tầng."
   },
   State_149265_Name = {
     Text = "Hiệu ứng tập trung"
@@ -4592,7 +4553,7 @@ Phe ta
     Text = "Chìm Vào Bóng Tối"
   },
   State_149270_Desc = {
-    Text = "Sau khi chết lập tức gọi một \"Wendigo\" ngẫu nhiên, giảm \"Hiệu ứng tập trung\" của nó đi 1 tầng."
+    Text = "Sau khi chết, lập tức gọi một \"Tập hợp kẻ nuốt wick\" hoặc \"Tập hợp kẻ diệt tuyết\", khiến \"Hiệu ứng tập trung\" của chúng giảm 1 tầng."
   },
   State_149270_Name = {
     Text = "Hiệu ứng tập trung"
@@ -4601,7 +4562,7 @@ Phe ta
     Text = "Trạng thái@Ghi lại số lớp Trì trệ của Người Cầu Nguyện Đèn Lồng"
   },
   State_149391_Desc = {
-    Text = "Thể thức tỉnh này chưa thức tỉnh… khi sắp bị đánh ngã sẽ hồi phục sinh lực và nhận 1 lớp <InvincibleUntilRoused:Lõi Bạc Cứng Hóa>, sau khi thức tỉnh sẽ xóa <InvincibleUntilRoused:Lõi Bạc Cứng Hóa> và bắt đầu chiến đấu ở hình thái thực sự."
+    Text = "Thể thức tỉnh này chưa thức tỉnh… Khi sắp bị đánh ngã sẽ Hồi phục sinh lực và nhận được 1 lớp <InvincibleUntilRoused:Lõi Bạc Cứng Hóa>, sau khi giải phóng thức tỉnh, vào cuối lượt sẽ xóa <InvincibleUntilRoused:Lõi Bạc Cứng Hóa> và bắt đầu chiến đấu với hình thái thực sự."
   },
   State_149391_Name = {
     Text = "Chưa Khai mở linh trí"
@@ -4663,13 +4624,13 @@ Phe ta
   },
   State_149576_Name = {Text = "No Nê"},
   State_149618_Desc = {
-    Text = "Sau 2 lượt, kích hoạt các hiệu ứng sau:\nNhận [DescArg1] điểm Điểm tính toán. \nNhận [DescArg2] điểm sức mạnh. \nNhận [DescArg3] điểm Năng lượng chìa khóa bạc. \nNhận [DescArg5] điểm điên cuồng. \nRút [DescArg6] lá bài.\nNhận [DescArg7] điểm Khuếch đại sát thương tạm thời.\nLàm tất cả kẻ thù tạm thời giảm [DescArg4] điểm sức mạnh."
+    Text = "Sau 2 lượt, kích hoạt các hiệu ứng sau:\nNhận [DescArg1] điểm Điểm tính toán. \nNhận [DescArg2] điểm sức mạnh. \nNhận [DescArg3] điểm Năng lượng chìa khóa bạc. \nNhận [DescArg5] điểm điên cuồng cố định. \nRút [DescArg6] lá bài.\nNhận [DescArg7] điểm Khuếch đại sát thương tạm thời.\nLàm tất cả kẻ địch tạm thời giảm [DescArg4] điểm sức mạnh."
   },
   State_149618_Name = {
     Text = "Lỡ Thời Cơ 2"
   },
   State_149619_Desc = {
-    Text = "Sau 1 lượt, kích hoạt các hiệu ứng sau:\nNhận [DescArg1] điểm Điểm tính toán. \nNhận [DescArg2] điểm sức mạnh. \nNhận [DescArg3] điểm Năng lượng chìa khóa bạc. \nNhận [DescArg5] điểm điên cuồng. \nRút [DescArg6] lá bài.\nNhận [DescArg7] điểm Khuếch đại sát thương tạm thời.\nLàm tất cả kẻ thù tạm thời giảm [DescArg4] điểm sức mạnh."
+    Text = "Sau 1 lượt, kích hoạt các hiệu ứng sau:\nNhận [DescArg1] điểm Điểm tính toán. \nNhận [DescArg2] điểm sức mạnh. \nNhận [DescArg3] điểm Năng lượng chìa khóa bạc. \nNhận [DescArg5] điểm điên cuồng cố định. \nRút [DescArg6] lá bài.\nNhận [DescArg7] điểm Khuếch đại sát thương tạm thời.\nLàm tất cả kẻ địch tạm thời giảm [DescArg4] điểm sức mạnh."
   },
   State_149619_Name = {
     Text = "Lỡ Thời Cơ 1"
@@ -4750,7 +4711,7 @@ Phe ta
     Text = "Lời Ngon Quả Ngọt"
   },
   State_149744_Desc = {
-    Text = "[Layer] thẻ Phép Màu được chơi tiếp theo sẽ không kích hoạt hiệu ứng tiêu cực"
+    Text = "[Layer] lá bài \"phước lành\" tiếp theo của Calabu sẽ không kích hoạt \"Cái Giá\"."
   },
   State_149744_Name = {
     Text = "Tiên Nữ Phù Hộ"
@@ -4773,35 +4734,17 @@ Phe ta
   State_149782_Name = {
     Text = "Quả Vạn Hóa"
   },
-  State_149787_Desc = {
-    Text = "Mỗi lớp sở hữu, Sát thương cuối cùng của thẻ lệnh của Orci·Thệ Nguyền tăng [DescArg2]%, số lá bài rút khi bắt đầu lượt -1, Sát thương chí mạng tăng [DescArg3]%, giới hạn [DescArg1] lớp, không xóa khi kết thúc chiến đấu."
-  },
-  State_149787_Name = {
-    Text = "<KuangNu:Ám Dũng>"
-  },
-  State_149788_Desc = {
-    Text = "Khi chơi \"Kỹ năng\" của Phụ Thệ·Orci, tiêu thụ 1 lớp để Rút 1 thẻ \"phòng thủ\", nhận Giữ lại trước lần chơi tiếp theo, giới hạn [DescArg1] lớp, không xóa khi kết thúc chiến đấu."
-  },
-  State_149788_Name = {
-    Text = "<ShuZui:Tự Tội>"
-  },
   State_149789_Desc = {
-    Text = "Mỗi lớp sở hữu, Sát thương cuối cùng của thẻ lệnh của Orci·Thệ Nguyền tăng 33%, số lá bài rút khi bắt đầu lượt -1, giới hạn [DescArg1] lớp, không xóa khi kết thúc chiến đấu."
+    Text = "Mỗi sở hữu 1 tầng, sát thương cuối cùng từ Thẻ Lệnh của Ogier: Tử Thệ tăng 33%, số lá rút khi bắt đầu lượt -1, tối đa [DescArg1] tầng, không xóa khi kết thúc chiến đấu."
   },
   State_149789_Name = {
-    Text = "<KuangNu:Ám Dũng>"
-  },
-  State_149790_Desc = {
-    Text = "Mỗi lớp sở hữu, Sát thương cuối cùng của thẻ lệnh của Orci·Thệ Nguyền tăng [DescArg2]%, số lá bài rút khi bắt đầu lượt -1, giới hạn [DescArg1] lớp, không xóa khi kết thúc chiến đấu."
-  },
-  State_149790_Name = {
-    Text = "<KuangNu:Ám Dũng>"
+    Text = "<AnYong:Sôi Sục>"
   },
   State_149791_Desc = {
-    Text = "Khi chơi \"Kỹ năng\" của Phụ Thệ·Orci, tiêu thụ 1 lớp để Rút 1 thẻ \"phòng thủ\", nhận Giữ lại trước lần chơi tiếp theo, giới hạn [DescArg1] lớp, không xóa khi kết thúc chiến đấu."
+    Text = "Khi sử dụng \"Kỹ Năng\" của Ogier: Tử Thệ, tiêu hao 1 tầng để rút 1 lá \"Phòng Thủ\" của Ogier: Tử Thệ, nhận Giữ Lại trước lần sử dụng tiếp theo, tối đa [DescArg1] tầng, không xóa khi kết thúc chiến đấu."
   },
   State_149791_Name = {
-    Text = "<ShuZui:Tự Tội>"
+    Text = "<ZiZui:Tội Lỗi>"
   },
   State_149814_Desc = {
     Text = "Khuếch đại sát thương tạm thời +[Layer]%."
@@ -4821,49 +4764,73 @@ Phe ta
   State_149892_Name = {
     Text = "Chân Lý Thanh Yên"
   },
+  State_149913_Desc = {
+    Text = "Trước khi kết thúc lượt, đảo ngược Trạng thái <WeaknessIconKeywords:Suy nhược>, <VulnerabilityIconKeywords:Trọng thương> sang phía kẻ địch. [Hư hỏng nghiêm trọng, không thể kích hoạt]"
+  },
   State_149913_Name = {
-    Text = "Trạng thái@Hiệu ứng bảo vật sâu đại thực_tinkerer hư hỏng"
+    Text = "Gương Tiên Tri (Hư Hỏng)"
+  },
+  State_149914_Desc = {
+    Text = "Sở hữu 0 lớp khiên sương, cuối lượt loại bỏ 0 điểm Năng lượng chìa khóa bạc của kẻ địch. [Hư hỏng hoàn toàn, không thể kích hoạt, không thể sửa chữa]"
   },
   State_149914_Name = {
-    Text = "Trạng thái@Hiệu Ứng Bảo Vật Giun Thực Bào_William Hư Hỏng"
+    Text = "Chìa Khóa Ác Quỷ (Hư Hỏng)"
+  },
+  State_149915_Desc = {
+    Text = "Sở hữu 50 lớp khiên sương, cuối lượt loại bỏ 350 điểm Năng lượng chìa khóa bạc của kẻ địch. [Bị phá hủy vĩnh viễn sau khi giải phóng \"Nhân Danh Chìa Khóa Bạc·Đúc Lại\"]"
   },
   State_149915_Name = {
-    Text = "Trạng thái@Hiệu Ứng Bảo Vật Giun Thực Bào_William"
+    Text = "Chìa Khóa Ác Quỷ"
+  },
+  State_149916_Desc = {
+    Text = "Đầu lượt nhận <CardKeyWord:Khiên Băng> bằng 0% Sinh lực tối đa. [Hư hỏng nghiêm trọng, không thể kích hoạt]"
   },
   State_149916_Name = {
-    Text = "Trạng thái@Hiệu Ứng Bảo Vật Giun Thực Bào_Cas-tơ-lơ Hư Hỏng"
+    Text = "Lông Vũ Công Lý (Hư Hỏng)"
+  },
+  State_149917_Desc = {
+    Text = "Gây sát thương kèm thêm 0% <BleedingIconKeywords:Chảy máu>. [Hư hỏng nghiêm trọng, không thể kích hoạt]"
   },
   State_149917_Name = {
-    Text = "Trạng thái@Hiệu ứng bảo vật sâu đại thực_Dây máu Hiro hư hỏng"
+    Text = "Mắt Tất Diệt (Hư Hỏng)"
   },
-  State_149918_Name = {
-    Text = "Trạng thái@Kiểm tra đầu lượt sâu đại thực"
+  State_149919_Desc = {
+    Text = "Trước khi kết thúc lượt, phản chiếu trạng thái <WeaknessIconKeywords:Suy nhược>, <VulnerabilityIconKeywords:Trọng thương> sang kẻ địch. [Phá hủy sau khi chặn hoàn toàn tấn công của kẻ địch 1 lượt]"
   },
   State_149919_Name = {
-    Text = "Trạng thái@Hiệu ứng bảo vật sâu đại thực_tinkerer"
+    Text = "Gương Tiên Tri"
+  },
+  State_149920_Desc = {
+    Text = "Mỗi lượt gây [DescArg1] tầng <MonsterCutKeywords:Phán Quyết Mệnh Vận>. [Sau khi nhận Vết thương vô đáy, phá hủy và xóa bỏ Vết thương vô đáy]"
   },
   State_149920_Name = {
-    Text = "Trạng thái@Hiệu ứng bảo vật sâu đại thực_Arachne"
+    Text = "Sợi Chỉ Số Mệnh"
+  },
+  State_149921_Desc = {
+    Text = "Mỗi lượt gây [DescArg1] tầng <MonsterCutKeywords:Phán Quyết Mệnh Vận>. [Hư hại nghiêm trọng, không thể có hiệu lực]"
   },
   State_149921_Name = {
-    Text = "Trạng thái@Hiệu ứng bảo vật sâu đại thực_Arachne hư hỏng"
+    Text = "Sợi Chỉ Số Mệnh (Hư Hỏng)"
+  },
+  State_149922_Desc = {
+    Text = "Đầu lượt nhận <CardKeyWord:Khiên Băng> bằng 3% Sinh lực tối đa ([DescArg2]). [Phá vỡ sau khi Phá vỡ <CardKeyWord:Khiên Băng> 2 lần, còn lại [DescArg1] lần]"
   },
   State_149922_Name = {
-    Text = "Trạng thái@Hiệu Ứng Bảo Vật Giun Thực Bào_Cas-tơ-lơ"
+    Text = "Lông Vũ Công Lý"
+  },
+  State_149923_Desc = {
+    Text = "Gây sát thương kèm thêm 35% <BleedingIconKeywords:Chảy máu>. [Phá hủy sau khi giải phóng Bùng nổ 5 lần, còn lại [DescArg1] lần]"
   },
   State_149923_Name = {
-    Text = "Trạng thái@Hiệu ứng bảo vật sâu đại thực_Dây máu Hiro"
+    Text = "Mắt Tất Diệt"
   },
   State_149930_Desc = {
-    Text = "Mỗi lớp sở hữu, Sát thương cuối cùng của thẻ lệnh Phụ Thệ·Orci tăng 50%, số thẻ rút đầu lượt -1, giới hạn [DescArg1] lớp, không xóa khi kết thúc chiến đấu."
+    Text = "Mỗi sở hữu 1 tầng, sát thương cuối cùng từ Thẻ Lệnh của Ogier: Tử Thệ tăng 50%, số lá rút khi bắt đầu lượt -1, tối đa [DescArg1] tầng, không xóa khi kết thúc chiến đấu."
   },
   State_149930_Name = {
-    Text = "<KuangNu2:Dòng Chảy Ngầm>"
+    Text = "<AnYong2:Sôi Sục>"
   },
   State_149931_Desc = {
-    Text = "Có tất cả 7 loại hiệu ứng, bao gồm: nhận sức mạnh, Rút thẻ bài, nhận Điểm tính toán, nhận Năng lượng chìa khóa bạc, tạm thời tăng Khuếch đại sát thương, tất cả Thể thức tỉnh nhận điên cuồng, tạm thời giảm sức mạnh của tất cả kẻ thù."
-  },
-  State_149931_Name = {
     Text = "<Blessing:Quà Tặng>"
   },
   State_149933_Name = {
@@ -4877,6 +4844,926 @@ Phe ta
   },
   State_149939_Name = {
     Text = "Ràng Buộc Thân Thể"
+  },
+  State_150110_Desc = {
+    Text = "Khi gây ra sát thương không bị chặn, chuyển đổi 5% thành <IntoxicationIconKeywords:Ngộ độc>, đồng thời tăng Sinh lực tối đa của bản thân lên 1%. Mỗi lần mất Sinh lực, tối đa mất 5% Sinh lực tối đa ([DescArg1])."
+  },
+  State_150110_Name = {
+    Text = "Quả Cám Dỗ"
+  },
+  State_150116_Desc = {
+    Text = "Xóa sau khi lượt bắt đầu. Sau khi đạt 10 tầng, lần tiếp theo chơi bài sẽ lập tức hành động và chuyển sang ý định tiếp theo."
+  },
+  State_150116_Name = {
+    Text = "Tạm thời cuồng nhiệt"
+  },
+  State_150118_Desc = {
+    Text = "Ban đầu có 10 lớp Tạm thời cuồng nhiệt. Mỗi lần nhận 1 đòn Sát thương chủ động, nhận thêm 1 lớp Tạm thời cuồng nhiệt."
+  },
+  State_150118_Name = {
+    Text = "Cuồng Loạn Đau Đớn"
+  },
+  State_150121_Desc = {
+    Text = "Ban đầu có 10 lớp Tạm thời cuồng nhiệt. Mỗi lần nhận 1 đòn Sát thương chủ động, nhận thêm 1 lớp Tạm thời cuồng nhiệt."
+  },
+  State_150121_Name = {
+    Text = "Cuồng Loạn Đau Đớn"
+  },
+  State_150413_Desc = {
+    Text = "Xóa sau khi lượt bắt đầu. Sau khi đạt 10 tầng, lần tiếp theo chơi bài sẽ lập tức hành động và chuyển sang ý định tiếp theo."
+  },
+  State_150413_Name = {
+    Text = "Tạm thời cuồng nhiệt"
+  },
+  State_150441_Desc = {
+    Text = "Không thể hành động, khi kết thúc lượt sẽ xóa 1 lớp."
+  },
+  State_150441_Name = {
+    Text = "Vạn Vật Ngạt Thở"
+  },
+  State_150483_Name = {
+    Text = "Thực Thể Thức Tỉnh Sát Thương Cao Nhất"
+  },
+  State_150484_Name = {
+    Text = "Thực Thể Thức Tỉnh Sát Thương Cao Nhất"
+  },
+  State_150488_Desc = {
+    Text = "Hiển thị thử nghiệm"
+  },
+  State_150488_Name = {
+    Text = "Trạng thái@Số lượng bảo vật hiện tại của Sâu Đại Thực"
+  },
+  State_150510_Desc = {
+    Text = "<RetainIconKeywordsColour:Tích Tụ [Layer]>"
+  },
+  State_150512_Desc = {
+    Text = "<RetainIconKeywordsColour:Tích Tụ [Layer]>"
+  },
+  State_150534_Desc = {
+    Text = "Mỗi lượt sẽ nhận được Tàn tro cũ bằng 1% Sinh lực tối đa, nhưng kẻ địch mỗi lượt nhận được <BoneHitKeywords:Scathe> bằng 15% Sinh lực tối đa."
+  },
+  State_150534_Name = {Text = "Phân Ly"},
+  State_150541_Name = {
+    Text = "Thất Tinh Liên Châu"
+  },
+  State_150543_Desc = {
+    Text = "Không thể hành động, khi kết thúc lượt sẽ xóa 1 lớp."
+  },
+  State_150543_Name = {
+    Text = "Vạn Vật Ngạt Thở"
+  },
+  State_150544_Desc = {
+    Text = "Nếu trong tay có 2 lá bài cùng tên, thì hợp nhất và Nâng cấp các lá bài cùng tên đó."
+  },
+  State_150544_Name = {
+    Text = "Tích Tụ 2"
+  },
+  State_150620_Name = {
+    Text = "Gương Tiên Tri"
+  },
+  State_150634_Desc = {
+    Text = "Không thể Hành động, Còn Lại [DescArg1] vòng."
+  },
+  State_150634_Name = {
+    Text = "Vạn Vật Ngạt Thở"
+  },
+  State_150861_Desc = {
+    Text = "<FeverTips:Sau khi chơi phe địch lập tức hành động>"
+  },
+  State_151359_Name = {
+    Text = "<IntoxicationColour:trúng độc>"
+  },
+  State_151504_Desc = {
+    Text = "Thử nghiệm. Thuộc tính người chơi, tùy chọn.\nSửa đổi thuộc tính <BlueKeyWord:test_gcrbf_target_flg>.\n0=không tính mục tiêu, 1=kẻ địch hàng trước, 2=kẻ địch hàng sau, 3=kẻ địch ngẫu nhiên."
+  },
+  State_151504_Name = {
+    Text = "Thử nghiệm · Nhận diện mục tiêu"
+  },
+  State_151505_Desc = {
+    Text = "Thử nghiệm. Thuộc tính người chơi, tùy chọn.\nSửa đổi thuộc tính <BlueKeyWord:test_gcrbf_caster_flg>.\n0=người thi pháp mặc định, 1/2/3/4=thứ tự vị trí Thể thức tỉnh, 5=người chơi."
+  },
+  State_151505_Name = {
+    Text = "Thử nghiệm · Nhận diện thi pháp"
+  },
+  State_151506_Desc = {
+    Text = "Thử nghiệm. Thuộc tính người chơi, bắt buộc.\nSửa đổi thuộc tính <BlueKeyWord:test_gcrbf_fm_flg>.\n1=sát thương, 2=trị liệu, 3=lá chắn, 4=điên cuồng, 5=Ngộ độc, 6=sức mạnh, 7=xúc thương, 8=phản công, 9=phán xét, 10=Hấp thụ, 11=Xói mòn."
+  },
+  State_151506_Name = {
+    Text = "Thử nghiệm · Nhận diện loại"
+  },
+  State_151523_Desc = {
+    Text = "Hiệp này mỗi khi gây 1 lần sát thương đều sẽ gây cho mục tiêu 1 lần <FixedDamage:Sát Thương Thuần Túy> bằng [DescArg1]% <PowerIconKeywords:Sức mạnh tạm thởi>."
+  },
+  State_151523_Name = {
+    Text = "Triệu tập Lemuria"
+  },
+  State_151539_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips1: Hào quang Thành Phố Mộ Bia>"
+  },
+  State_151540_Desc = {
+    Text = "Mỗi lượt, Giá trị Điểm tính toán của thẻ lệnh đầu tiên -[Layer]."
+  },
+  State_151540_Name = {
+    Text = "<School_4:Hào quang Nhà hát số phận>"
+  },
+  State_151541_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips1: Hào quang Thành Phố Mộ Bia>, <Unit7Resonance_Tips2: Hào quang Lemuria>"
+  },
+  State_151542_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips3: Hào quang Nhà hát số phận>"
+  },
+  State_151543_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips1: Hào quang Thành Phố Mộ Bia>, <Unit7Resonance_Tips3: Hào quang Nhà hát số phận>"
+  },
+  State_151544_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips1: Hào quang Thành Phố Mộ Bia>, <Unit7Resonance_Tips2: Hào quang Lemuria>, <Unit7Resonance_Tips3: Hào quang Nhà hát số phận>"
+  },
+  State_151545_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips2: Hào quang Lemuria>, <Unit7Resonance_Tips3: Hào quang Nhà hát số phận>"
+  },
+  State_151546_WeaponDesc = {
+    Text = "Trước khi đánh ra, thay đổi chỉ số thẻ"
+  },
+  State_151547_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips2: Hào quang Lemuria>"
+  },
+  State_151550_Desc = {
+    Text = "Mỗi lượt, Giá trị Điểm tính toán của thẻ lệnh đầu tiên -[DescArg1]; tiêu hao sau khi triệu tập thế lực."
+  },
+  State_151550_Name = {
+    Text = "<Unit7Resonance_Tips3:Hào quang Nhà hát số phận>"
+  },
+  State_151551_Desc = {
+    Text = "Sau khi kết thúc hiệp, gây cho kẻ địch có Sinh lực cao nhất lượng sát thương bằng [DescArg1]% Sinh lực tối đa của hắn, tiêu hao sau khi triệu tập thế lực."
+  },
+  State_151551_Name = {
+    Text = "<Unit7Resonance_Tips2:Hào quang Lemuria>"
+  },
+  State_151552_Desc = {
+    Text = "Sau khi kết thúc hiệp, tất cả Thể thức tỉnh nhận [DescArg1] điểm điên cuồng, tiêu hao sau khi triệu tập thế lực."
+  },
+  State_151552_Name = {
+    Text = "<Unit7Resonance_Tips1: Hào quang Thành Phố Mộ Bia>"
+  },
+  State_151569_Desc = {
+    Text = "Thử nghiệm. Giá trị trả về của giao diện Kết quả tính theo công thức."
+  },
+  State_151569_Name = {
+    Text = "Thử nghiệm · Kết quả công thức"
+  },
+  State_151909_Desc = {
+    Text = "<PVPWeaponKeywords:Vòng mệnh>: Chưa cấu hình"
+  },
+  State_151909_Name = {
+    Text = "Câu Đố Của Tiên Tri"
+  },
+  State_151910_Desc = {
+    Text = "<PVPWeaponKeywords:Vòng mệnh>: Chưa cấu hình"
+  },
+  State_151910_Name = {
+    Text = "Công Chúa Và Hốc Cây"
+  },
+  State_151922_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips4: Hào quang Thần Vương>"
+  },
+  State_151923_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips1: Hào quang Thành Phố Mộ Bia>, <Unit7Resonance_Tips4: Hào quang Thần Vương>"
+  },
+  State_151924_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips2: Hào quang Lemuria>, <Unit7Resonance_Tips4: Hào quang Thần Vương>"
+  },
+  State_151925_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips1: Hào quang Thành Phố Mộ Bia>, <Unit7Resonance_Tips2: Hào quang Lemuria>, <Unit7Resonance_Tips4: Hào quang Thần Vương>"
+  },
+  State_151926_Desc = {
+    Text = "Cuối lượt, Giá trị Điểm tính toán của tất cả thẻ lệnh kèm Chuẩn bị trên tay -[DescArg1]; tiêu hao sau khi triệu tập thế lực."
+  },
+  State_151926_Name = {
+    Text = "<Unit7Resonance_Tips4:Hào quang Thần Vương>"
+  },
+  State_151927_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips3: Hào quang Nhà hát số phận>, <Unit7Resonance_Tips4: Hào quang Thần Vương>"
+  },
+  State_151929_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips2: Hào quang Lemuria>, <Unit7Resonance_Tips3: Hào quang Nhà hát số phận>, <Unit7Resonance_Tips4: Hào quang Thần Vương>"
+  },
+  State_151930_Desc = {
+    Text = "Cuồng khí bùng nổ tiếp theo của bất kỳ Thể thức tỉnh nào được tính là bùng nổ siêu giới hạn. Nếu đã là bùng nổ siêu giới hạn, hoàn trả 100% cuồng khí căn bản. Sau khi giải phóng, rút tất cả thẻ lệnh của nó và khiến Giá trị Điểm tính toán của chúng bằng 0."
+  },
+  State_151930_Name = {
+    Text = "Minh Chứng Thần Vương"
+  },
+  State_151931_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips1: Hào quang Thành Phố Mộ Bia>, <Unit7Resonance_Tips2: Hào quang Lemuria>, <Unit7Resonance_Tips3: Hào quang Nhà hát số phận>, <Unit7Resonance_Tips4: Hào quang Thần Vương>"
+  },
+  State_151932_Desc = {
+    Text = "<RetainIconKeywords:Giữ lại>: <Unit7Resonance_Tips1: Hào quang Thành Phố Mộ Bia>, <Unit7Resonance_Tips3: Hào quang Nhà hát số phận>, <Unit7Resonance_Tips4: Hào quang Thần Vương>"
+  },
+  State_151948_Desc = {
+    Text = "Kích hoạt thêm [DescArg1] lần"
+  },
+  State_151950_Desc = {
+    Text = "Lượt này đã nhận điên cuồng thông qua \"Kỹ Năng\" [Layer] lần."
+  },
+  State_151950_Name = {
+    Text = "Thì thầm"
+  },
+  State_151995_Desc = {
+    Text = "Sau lần tiếp theo giải phóng Mật lệnh, Trả lời 10% Sinh lực tối đa."
+  },
+  State_151995_Name = {
+    Text = "Clementine chi viện"
+  },
+  State_152002_Desc = {
+    Text = "Mỗi lớp khiến \"thẻ lệnh\" của họ được tính là có [DescArg2] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp.\nKhi tổng số lớp nhận được trong chuyến thám hiểm này đạt 5/10/15/20/25, tạo 1 lá <Chongzubiaoben:\"Tiêu Bản Côn Trùng\"> và vĩnh viễn đưa vào bộ bài. (Hiện đã nhận tổng cộng [DescArg3] lớp)"
+  },
+  State_152002_Name = {
+    Text = "Hồ Sơ Chẩn Đoán"
+  },
+  State_152003_Desc = {
+    Text = "Mỗi lần chịu sát thương chủ động hoặc thương tổn xúc tu trong lượt này, vào đầu lượt sau, Người trang bị nhận 1 số lớp \"Hồ Sơ Chẩn Đoán\". Mỗi lớp khiến \"thẻ lệnh\" của họ được tính là có [DescArg1] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp. Xóa vào cuối lượt."
+  },
+  State_152003_Name = {
+    Text = "Chẩn Đoán"
+  },
+  State_152004_Desc = {
+    Text = "Mỗi lớp khiến \"thẻ lệnh\" của họ được tính là có [DescArg2] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp.\nKhi tổng số lớp nhận được trong chuyến thám hiểm này đạt 5/10/15/20/25, tạo 1 lá <Chongzubiaoben:\"Tiêu Bản Côn Trùng\"> và vĩnh viễn đưa vào bộ bài. (Hiện đã nhận tổng cộng [DescArg3] lớp)"
+  },
+  State_152004_Name = {
+    Text = "Hồ Sơ Chẩn Đoán"
+  },
+  State_152006_Desc = {
+    Text = "Mỗi lần chịu sát thương chủ động hoặc thương tổn xúc tu trong lượt này, vào đầu lượt sau, Người trang bị nhận 1 số lớp \"Hồ Sơ Chẩn Đoán\". Mỗi lớp khiến \"thẻ lệnh\" của họ được tính là có [DescArg1] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp. Xóa vào cuối lượt."
+  },
+  State_152006_Name = {
+    Text = "Chẩn Đoán"
+  },
+  State_152007_Desc = {
+    Text = "Mỗi lần chịu sát thương chủ động hoặc thương tổn xúc tu trong lượt này, vào đầu lượt sau, Người trang bị nhận 1 số lớp \"Hồ Sơ Chẩn Đoán\". Mỗi lớp khiến \"thẻ lệnh\" của họ được tính là có [DescArg1] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp. Xóa vào cuối lượt."
+  },
+  State_152007_Name = {
+    Text = "Chẩn Đoán"
+  },
+  State_152008_Desc = {
+    Text = "Mỗi lớp khiến \"thẻ lệnh\" của họ được tính là có [DescArg2] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp.\nKhi tổng số lớp nhận được trong chuyến thám hiểm này đạt 5/10/15/20/25, tạo 1 lá <Chongzubiaoben:\"Tiêu Bản Côn Trùng\"> và vĩnh viễn đưa vào bộ bài. (Hiện đã nhận tổng cộng [DescArg3] lớp)"
+  },
+  State_152008_Name = {
+    Text = "Hồ Sơ Chẩn Đoán"
+  },
+  State_152009_Desc = {
+    Text = "Mỗi lớp khiến \"thẻ lệnh\" của họ được tính là có [DescArg2] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp.\nKhi tổng số lớp nhận được trong chuyến thám hiểm này đạt 5/10/15/20/25, tạo 1 lá <Chongzubiaoben:\"Tiêu Bản Côn Trùng\"> và vĩnh viễn đưa vào bộ bài. (Hiện đã nhận tổng cộng [DescArg3] lớp)"
+  },
+  State_152009_Name = {
+    Text = "Hồ Sơ Chẩn Đoán"
+  },
+  State_152010_Desc = {
+    Text = "Mỗi lần chịu sát thương chủ động hoặc thương tổn xúc tu trong lượt này, vào đầu lượt sau, Người trang bị nhận 1 số lớp \"Hồ Sơ Chẩn Đoán\". Mỗi lớp khiến \"thẻ lệnh\" của họ được tính là có [DescArg1] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp. Xóa vào cuối lượt."
+  },
+  State_152010_Name = {
+    Text = "Chẩn Đoán"
+  },
+  State_152011_Desc = {
+    Text = "Mỗi lần chịu sát thương chủ động hoặc thương tổn xúc tu trong lượt này, vào đầu lượt sau, Người trang bị nhận 1 số lớp \"Hồ Sơ Chẩn Đoán\". Mỗi lớp khiến \"thẻ lệnh\" của họ được tính là có [DescArg1] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp. Xóa vào cuối lượt."
+  },
+  State_152011_Name = {
+    Text = "Chẩn Đoán"
+  },
+  State_152012_Desc = {
+    Text = "Mỗi lần chịu sát thương chủ động hoặc thương tổn xúc tu trong lượt này, vào đầu lượt sau, Người trang bị nhận 1 số lớp \"Hồ Sơ Chẩn Đoán\". Mỗi lớp khiến \"thẻ lệnh\" của họ được tính là có [DescArg1] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp. Xóa vào cuối lượt."
+  },
+  State_152012_Name = {
+    Text = "Chẩn Đoán"
+  },
+  State_152013_Desc = {
+    Text = "Mỗi lớp khiến \"thẻ lệnh\" của người sở hữu được tính là có [DescArg2] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp.\nKhi tổng số lớp nhận được trong chuyến thám hiểm này đạt 5/10/15/20/25, tạo 1 lá <Chongzubiaoben:\"Tiêu Bản Côn Trùng\"> và vĩnh viễn đưa vào bộ bài."
+  },
+  State_152013_Name = {
+    Text = "Hồ Sơ Chẩn Đoán"
+  },
+  State_152014_Desc = {
+    Text = "Mỗi lần chịu sát thương chủ động hoặc thương tổn xúc tu trong lượt này, vào đầu lượt sau, Người trang bị nhận 1 số lớp \"Hồ Sơ Chẩn Đoán\". Mỗi lớp khiến \"thẻ lệnh\" của họ được tính là có [DescArg1] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp. Xóa vào cuối lượt."
+  },
+  State_152014_Name = {
+    Text = "Chẩn Đoán"
+  },
+  State_152015_Desc = {
+    Text = "Mỗi lần chịu sát thương chủ động hoặc thương tổn xúc tu trong lượt này, vào đầu lượt sau, Người trang bị nhận 1 số lớp \"Hồ Sơ Chẩn Đoán\". Mỗi lớp khiến \"thẻ lệnh\" của họ được tính là có [DescArg1] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp. Xóa vào cuối lượt."
+  },
+  State_152015_Name = {
+    Text = "Chẩn Đoán"
+  },
+  State_152016_Desc = {
+    Text = "Mỗi lớp khiến \"thẻ lệnh\" của người sở hữu được tính là có [DescArg2] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp.\nKhi tổng số lớp nhận được trong chuyến thám hiểm này đạt 5/10/15/20/25, tạo 1 lá <Chongzubiaoben:\"Tiêu Bản Côn Trùng\"> và vĩnh viễn đưa vào bộ bài."
+  },
+  State_152016_Name = {
+    Text = "Hồ Sơ Chẩn Đoán"
+  },
+  State_152017_Desc = {
+    Text = "Mỗi lớp khiến \"thẻ lệnh\" của người sở hữu được tính là có [DescArg2] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp.\nKhi tổng số lớp nhận được trong chuyến thám hiểm này đạt 5/10/15/20/25, tạo 1 lá <Chongzubiaoben:\"Tiêu Bản Côn Trùng\"> và vĩnh viễn đưa vào bộ bài."
+  },
+  State_152017_Name = {
+    Text = "Hồ Sơ Chẩn Đoán"
+  },
+  State_152018_Desc = {
+    Text = "Mỗi lớp khiến \"thẻ lệnh\" của người sở hữu được tính là có [DescArg2] lớp <PowerKeywords:tăng cường>, cộng dồn tối đa 5 lớp.\nKhi tổng số lớp nhận được trong chuyến thám hiểm này đạt 5/10/15/20/25, tạo 1 lá <Chongzubiaoben:\"Tiêu Bản Côn Trùng\"> và vĩnh viễn đưa vào bộ bài."
+  },
+  State_152018_Name = {
+    Text = "Hồ Sơ Chẩn Đoán"
+  },
+  State_152061_Desc = {
+    Text = "Sức mạnh do tất cả Thể thức tỉnh tạo ra tăng [DescArg1]%."
+  },
+  State_152061_Name = {Text = "Chạy"},
+  State_152062_Desc = {
+    Text = "Đội duy nhất: Khiên cơ bản và sức mạnh cố định do Người trang bị tạo ra từ \"Bùng nổ\" tăng <WeaponEffect_Num:[StateArg1]%>."
+  },
+  State_152064_Desc = {
+    Text = "Mỗi khi có 1 tầng, sát thương cuối cùng từ Thẻ Lệnh của Ogier: Tử Thệ tăng [DescArg2]%, số lá rút khi bắt đầu hiệp -1, Sát Thương Bạo Kích tăng [DescArg3]%, tối đa [DescArg1] tầng, không xóa khi kết thúc chiến đấu."
+  },
+  State_152064_Name = {
+    Text = "<AnYong1:Sôi Sục>"
+  },
+  State_152067_Desc = {
+    Text = "Lá chắn \"phòng thủ\" +64%, đồng thời nhận Sức mạnh tạm thởi tương đương 32% Sức mạnh vĩnh viễn hiện tại."
+  },
+  State_152067_Name = {
+    Text = "Tiến Đến Vinh Quang"
+  },
+  State_152068_Desc = {
+    Text = "Khi sử dụng \"Kỹ Năng\" của Ogier: Tử Thệ, tiêu hao 1 tầng để rút 1 lá \"Phòng Thủ\" của Ogier: Tử Thệ, nhận Giữ Lại trước lần sử dụng tiếp theo, tối đa [DescArg1] tầng, không xóa khi kết thúc chiến đấu."
+  },
+  State_152068_Name = {
+    Text = "<ZiZui1:Tội Lỗi>"
+  },
+  State_152071_Desc = {
+    Text = "Đội duy nhất: Khiên cơ bản và sức mạnh cố định do Người trang bị tạo ra từ \"Bùng nổ\" tăng <WeaponEffect_Num:[StateArg1]%>. Khiên cơ bản do Người trang bị tạo ra từ \"phòng thủ\" tăng <WeaponEffect_Num:[StateArg2]%>. Sau khi Người trang bị chơi \"phòng thủ\", nhận được sức mạnh bằng <WeaponEffect_Num:[StateArg3]%> Tấn công của Người trang bị."
+  },
+  State_152072_Desc = {
+    Text = "Mỗi khi có 1 tầng, sát thương cuối cùng từ Thẻ Lệnh của Ogier: Tử Thệ tăng [DescArg2]%, số lá rút khi bắt đầu hiệp -1, tối đa [DescArg1] tầng, không xóa khi kết thúc chiến đấu."
+  },
+  State_152072_Name = {
+    Text = "<AnYong1:Sôi Sục>"
+  },
+  State_152073_Desc = {
+    Text = "hiệu ứng lá chắn và Trả lời Sinh lực do tất cả Thể thức tỉnh tạo ra giảm [DescArg1]%, khi bắt đầu hiệp tất cả Thể thức tỉnh nhận [DescArg2] điểm điên cuồng."
+  },
+  State_152073_Name = {Text = "Xung Phong"},
+  State_152087_Desc = {
+    Text = "Đã bỏ vào [DescArg1] lá. <DerivativeCardKeywords_165:\"Thuốc\"> nhận hiệu ứng: Tăng [DescArg2]% hiệu quả của công thức: Đánh cơ bản, Phòng thủ cơ bản, Kỹ năng."
+  },
+  State_152087_Name = {
+    Text = "Công thức: Tăng ích"
+  },
+  State_152088_Desc = {
+    Text = "Đã bỏ vào [DescArg2] lá. <DerivativeCardKeywords_165:\"Thuốc\"> nhận hiệu ứng: Nhận [Power:DescArg1] điểm <PowerIconKeywords:Sức mạnh>."
+  },
+  State_152088_Name = {
+    Text = "Công thức: Đánh cơ bản"
+  },
+  State_152089_Desc = {
+    Text = "Đã bỏ vào [DescArg1] lá. Dùng sự trống rỗng làm nguyên liệu, sẽ không thu được kết quả hữu ích nào."
+  },
+  State_152089_Name = {
+    Text = "Công thức: Triệu chứng"
+  },
+  State_152090_Desc = {
+    Text = "Đã bỏ vào [DescArg1] lá. <DerivativeCardKeywords_165:\"Thuốc\"> nhận hiệu ứng: Đưa [DescArg1] lá <DerivativeCardKeywords_115:\"Cảm hứng nâng cao\"> vào Tay."
+  },
+  State_152090_Name = {
+    Text = "Công thức: Kỹ năng"
+  },
+  State_152091_Desc = {
+    Text = "Đã bỏ vào [DescArg1] lá. Dùng sự trống rỗng làm nguyên liệu, sẽ không thu được kết quả hữu ích nào."
+  },
+  State_152091_Name = {
+    Text = "Công thức: Trạng thái"
+  },
+  State_152092_Desc = {
+    Text = "Đã bỏ vào [DescArg2] lá. <DerivativeCardKeywords_165:\"Thuốc\"> nhận hiệu ứng: Nhận <Block:[Block:DescArg1]> điểm lá chắn."
+  },
+  State_152092_Name = {
+    Text = "Công thức: Phòng thủ cơ bản"
+  },
+  State_152101_Desc = {
+    Text = "Trong lượt này, \"thẻ lệnh\" được tính là có [Layer] lớp <PowerKeywords:tăng cường>."
+  },
+  State_152101_Name = {
+    Text = "Phòng Khám Của Imago"
+  },
+  State_152115_Desc = {
+    Text = "Hiệu ứng này có hiệu lực tối đa 1 lần mỗi lượt."
+  },
+  State_152115_Name = {
+    Text = "<TurnUniqueKeywords:Duy Nhất Trong Lượt>"
+  },
+  State_152118_Desc = {
+    Text = "Thử nghiệm.\nGiá trị thuộc tính test_expect_new_cost của người chơi sẽ quyết định Điểm tính toán hiện tại đổi thành bao nhiêu sau khi chơi thẻ bài này. Chịu sự ràng buộc của quy tắc giới hạn trên. Cần phối hợp <BlueKeyWord:Trạng thái@Thử nghiệm_Thiết lập Điểm tính toán hiện tại_Lắng nghe> để nghiệm thu."
+  },
+  State_152118_Name = {
+    Text = "Thử nghiệm · Hướng dẫn thao tác"
+  },
+  State_152119_Desc = {
+    Text = "Thử nghiệm.\nTheo dõi <BlueKeyWord:sau khi tiêu hao Điểm tính toán> đã kích hoạt [Layer] lần."
+  },
+  State_152119_Name = {
+    Text = "Thử nghiệm · Hướng dẫn thao tác 2"
+  },
+  State_152120_Desc = {
+    Text = "Thử nghiệm.\nLắng nghe sự kiện <BlueKeyWord:sau khi nhận Điểm tính toán> và <BlueKeyWord:sau khi tiêu hao Điểm tính toán>."
+  },
+  State_152120_Name = {
+    Text = "Thử nghiệm · Lắng nghe Điểm tính toán"
+  },
+  State_152121_Desc = {
+    Text = "Thử nghiệm.\nLắng nghe <BlueKeyWord:sau khi nhận Điểm tính toán> đã kích hoạt [Layer] lần."
+  },
+  State_152121_Name = {
+    Text = "Thử nghiệm · Hướng dẫn thao tác 1"
+  },
+  State_152165_Desc = {
+    Text = "Sát thương do thẻ bài này gây ra, lực lượng và thương tổn xúc tu cố định tăng, hiệu ứng cuối cùng của Ngộ độc cố định, phản công cố định tăng [DescArg2]%, hiệu ứng cuối cùng của lá chắn cố định, Trả lời Sinh lực cố định, sức mạnh giảm xuống tăng [DescArg1]%. Kết thúc lượt hoặc sau khi chơi sẽ bị loại bỏ."
+  },
+  State_152165_Name = {
+    Text = "<TempPowerKeywords1:Cường Hóa Tạm Thời [DescArg1]>"
+  },
+  State_152219_Desc = {
+    Text = "Đã bỏ vào [DescArg1] lá. <DerivativeCardKeywords_165:\"Thuốc\"> nhận hiệu ứng: Đưa Khai mở linh trí đã bỏ vào <DerivativeCardKeywords_164:\"Vạc Chế Phép\"> vào Tay và giảm Giá trị Điểm tính toán của nó xuống 0."
+  },
+  State_152219_Name = {
+    Text = "Công thức: Khai mở linh trí"
+  },
+  State_152225_Desc = {
+    Text = "Thử nghiệm.\nSau khi thi triển Trạng thái hiện tại, sau khi hiệp bắt đầu, đều sẽ thông qua <BlueKeyWord:thiết lập Điểm tính toán hiện tại> biến Điểm tính toán thành 7 điểm."
+  },
+  State_152225_Name = {
+    Text = "Thử nghiệm · Thiết lập Điểm tính toán"
+  },
+  State_152240_Desc = {
+    Text = "[Layer] lá \"Đánh\" tiếp theo Có hiệu lực thêm 1 lần."
+  },
+  State_152240_Name = {
+    Text = "Hắc Triều Tái Sinh"
+  },
+  State_152241_Desc = {
+    Text = "Đội duy nhất: Sau khi bắt đầu thám hiểm tạo 1 lá <FallNight[StateArg2]:\"Rơi Vào Màn Đêm\"> đặt vào bộ bài.<SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152241_Name = {
+    Text = "Từ tối đến tối"
+  },
+  State_152241_WeaponDesc = {
+    Text = "Sau khi bắt đầu thám hiểm tạo 1 lá <FallNight[StateArg2]:\"Rơi Vào Màn Đêm\"> đặt vào bộ bài.<SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152251_Desc = {
+    Text = "Mỗi khi có 1 lớp, sức mạnh do tất cả Thể thức tỉnh tạo ra tăng 4%, tối đa 8 lớp."
+  },
+  State_152251_Name = {Text = "Chạy"},
+  State_152252_Desc = {
+    Text = "Mỗi khi có 1 lớp, hiệu ứng lá chắn và Trả lời Sinh lực do tất cả Thể thức tỉnh tạo ra giảm 4%, khi bắt đầu hiệp tất cả Thể thức tỉnh nhận 4 điểm điên cuồng. Tối đa 16 lớp."
+  },
+  State_152252_Name = {Text = "Xung Phong"},
+  State_152316_Desc = {
+    Text = "Bỏ vào 3 \"Đánh cơ bản\", <DerivativeCardKeywords_165:\"Thuốc\"> nhận hiệu ứng: Tạo ngẫu nhiên \"Đánh cơ bản\" của Thể thức tỉnh ra trận, kèm thêm <DepleteIconKeywords:Giá trị Điểm tính toán> tiêu hao, để lấp đầy Tay. Sau khi chơi, có hiệu lực thêm 1 lần."
+  },
+  State_152316_Name = {
+    Text = "<Red:Tăng cường>"
+  },
+  State_152317_Desc = {
+    Text = "Bỏ vào 3 \"Phòng thủ cơ bản\", <DerivativeCardKeywords_165:\"Thuốc\"> nhận hiệu ứng: Tạo ngẫu nhiên \"Phòng thủ cơ bản\" của Thể thức tỉnh ra trận, kèm thêm <DepleteIconKeywords:Giá trị Điểm tính toán> tiêu hao, để lấp đầy Tay. Sau khi chơi, có hiệu lực thêm 1 lần."
+  },
+  State_152317_Name = {
+    Text = "<Red:Tăng cường>"
+  },
+  State_152318_Desc = {
+    Text = "Bỏ vào 3 \"Kỹ năng\", <DerivativeCardKeywords_165:\"Thuốc\"> nhận hiệu ứng: Tạo ngẫu nhiên \"Kỹ năng\" của Thể thức tỉnh ra trận, kèm thêm <DepleteIconKeywords:Giá trị Điểm tính toán> tiêu hao, để lấp đầy Tay. Sau khi chơi, có hiệu lực thêm 1 lần."
+  },
+  State_152318_Name = {
+    Text = "<Red:Tăng cường>"
+  },
+  State_152325_Desc = {
+    Text = "Bỏ vào \"thẻ lệnh\" của 3 Thể thức tỉnh khác nhau, trong đó phải có ít nhất hai loại: \"Đánh cơ bản\", \"Phòng thủ cơ bản\", \"Kỹ năng\". <DerivativeCardKeywords_165:\"Thuốc\"> nhận hiệu ứng: Lần Bùng nổ tiếp theo của Thể thức tỉnh sở hữu các thẻ được bỏ vào được xem là bùng nổ siêu giới hạn. Nếu đã là bùng nổ siêu giới hạn thì hoàn trả 100% điên cuồng căn bản."
+  },
+  State_152325_Name = {
+    Text = "<Purple:Thân vệ>"
+  },
+  State_152326_Desc = {
+    Text = "Bỏ vào \"Đánh cơ bản\", \"Phòng thủ cơ bản\", \"Kỹ năng\" của cùng một Thể thức tỉnh, <DerivativeCardKeywords_165:\"Thuốc\"> nhận hiệu ứng: Khi bắt đầu mỗi lượt, Thể thức tỉnh đó nhận <Yellow:[DescArg1]> điểm điên cuồng cố định."
+  },
+  State_152326_Name = {
+    Text = "<Yellow:Hăng hái>"
+  },
+  State_152327_Desc = {
+    Text = "Bỏ vào 3 thẻ lệnh không phái sinh giống nhau, <DerivativeCardKeywords_165:\"Thuốc\"> nhận hiệu ứng: Sát thương cuối cùng +[DescArg1]%. Lá chắn và hồi Sinh lực gây ra +[DescArg1]%."
+  },
+  State_152327_Name = {
+    Text = "<WhiteQuality:Canh phù thủy>"
+  },
+  State_152328_Desc = {
+    Text = "Khi bắt đầu mỗi lượt, <AwakerName:[DescArg1]> nhận <Yellow:[Layer]> điểm điên cuồng cố định."
+  },
+  State_152328_Name = {
+    Text = "<Yellow:Hăng hái>"
+  },
+  State_152330_Desc = {
+    Text = "Không thể được chơi ra."
+  },
+  State_152330_Name = {
+    Text = "Không thể đánh ra"
+  },
+  State_152330_WeaponDesc = {
+    Text = "Thẻ bài không thể chơi."
+  },
+  State_152342_Desc = {
+    Text = "Cấp sao là [DescArg1], số lớp đại diện cho màu sao (đỏ 1/lam 2/lục 3)"
+  },
+  State_152342_Name = {
+    Text = "Tinh tượng 2"
+  },
+  State_152343_Desc = {
+    Text = "Cấp sao là [DescArg1], số lớp đại diện cho màu sao (đỏ 1/lam 2/lục 3)"
+  },
+  State_152343_Name = {
+    Text = "Tinh tượng 3"
+  },
+  State_152344_Desc = {
+    Text = "Cấp sao là [DescArg1], số lớp đại diện cho màu sao (đỏ 1/lam 2/lục 3)"
+  },
+  State_152344_Name = {
+    Text = "Tinh tượng 1"
+  },
+  State_152347_Desc = {
+    Text = "Nhận [Power:DescArg1] điểm <PowerIconKeywords:sức mạnh>"
+  },
+  State_152359_Desc = {
+    Text = "Khoảng không trống rỗng vô nghĩa, không có hiệu ứng đặc biệt nào"
+  },
+  State_152360_Desc = {
+    Text = "Nhận <Block:[Block:DescArg1]> điểm lá chắn"
+  },
+  State_152361_Desc = {
+    Text = "Đưa Khai mở linh trí đã được bỏ vào <DerivativeCardKeywords_164:\"Vạc Chế Phép\"> vào Tay, đồng thời Giá trị Điểm tính toán của nó giảm còn 0"
+  },
+  State_152362_Desc = {
+    Text = "Đưa [DescArg1] lá <DerivativeCardKeywords_115:\"Cảm hứng nâng cao\"> vào tay"
+  },
+  State_152363_Desc = {
+    Text = "Khoảng không trống rỗng vô nghĩa, không có hiệu ứng đặc biệt nào"
+  },
+  State_152364_Desc = {
+    Text = "Khoảng không trống rỗng vô nghĩa, không có hiệu ứng đặc biệt nào"
+  },
+  State_152377_Desc = {
+    Text = "Sau khi chơi, tạo 1 lá bài <DerivativeCardKeywords_164:\"Vạc Chế Phép\"> và đưa vào tay"
+  },
+  State_152542_Desc = {
+    Text = "Khi Vivian kích hoạt Phụ lục \"Ngủ Ngon\", tiêu hao 1 số lớp để ngăn hiệu ứng có hiệu lực; đồng thời tăng [DescArg1]% Sức mạnh, Xói mòn và điên cuồng gây ra trong hành động đó. Xóa vào cuối lượt."
+  },
+  State_152542_Name = {
+    Text = "<WrathKeywords1:Nổi Quạu>"
+  },
+  State_152833_Desc = {
+    Text = "Trước khi bản thân chết, mỗi 1 tầng thu chứa khiến tất cả đồng minh nhận [DescArg1] tầng Sức mạnh. Sau 6 lượt, chuyển ý định sang \"Tự nổ\"."
+  },
+  State_152833_Name = {
+    Text = "lời nguyền"
+  },
+  State_152834_Desc = {
+    Text = "Thẻ lệnh này bị Quái rỗng rỗng đồ chứa thu chứa, sẽ được trả lại khi Quái rỗng rỗng đồ chứa chết."
+  },
+  State_152834_Name = {
+    Text = "Bị thu chứa"
+  },
+  State_152835_Desc = {
+    Text = "Thẻ bài đã bị can thiệp! Sau khi chơi sẽ nhận [Layer] điểm sát thương và khiến số lớp <CardKeyWord:Phá Hoại Ngầm> giảm một nửa."
+  },
+  State_152835_Name = {
+    Text = "<CardKeyWord:phá hoại trong bóng tối>"
+  },
+  State_152836_Desc = {
+    Text = "Đã thu giữ [DescArg1] thẻ lệnh; trước khi tử vong sẽ trả lại các thẻ lệnh đã thu giữ. Các thẻ bài được thu giữ sẽ tăng cường \"Mê hoặc\" và \"lời nguyền\"."
+  },
+  State_152836_Name = {Text = "Thu chứa"},
+  State_152858_Desc = {
+    Text = "Ghi nhận số lượng thẻ bài trong Bình chứa; trước khi tử vong sẽ trả lại các thẻ lệnh đã thu giữ. Các thẻ bài được thu giữ sẽ tăng cường \"Mê hoặc\" và \"lời nguyền\"."
+  },
+  State_152858_Name = {Text = "Thu chứa"},
+  State_152890_Desc = {
+    Text = "Mỗi lớp khiến Sát thương cuối cùng, Sinh lực Trả lời và lá chắn do bản thân gây ra giảm 20%, tối đa 5 lớp. Khi kết thúc lượt, số lớp +1; khi chơi thẻ lệnh, số lớp -1. Nếu đạt 5 lớp, xóa hiệu ứng Vướng víu và loại bỏ 50% điên cuồng, đồng thời căn bản điên cuồng +50."
+  },
+  State_152890_Name = {
+    Text = "<BoneHitKeywords:Vướng víu>"
+  },
+  State_152892_Desc = {
+    Text = "Khi Thể thức tỉnh chơi bài, tiêu hao 1 lớp để gây 2 lớp Vướng víu lên mục tiêu."
+  },
+  State_152892_Name = {
+    Text = "Xúc tu dính"
+  },
+  State_152894_Desc = {
+    Text = "Sau khi kết thúc lượt, nhận 1 lớp Xúc tu dính."
+  },
+  State_152894_Name = {
+    Text = "Hấp phụ linh tính"
+  },
+  State_152895_Desc = {
+    Text = "Căn bản điên cuồng tăng 50 điểm."
+  },
+  State_152895_Name = {
+    Text = "Đã nở hoa"
+  },
+  State_152896_Desc = {
+    Text = "Mỗi lớp khiến Sát thương cuối cùng, Sinh lực Trả lời và lá chắn do Thể thức tỉnh gây ra giảm 20%, tối đa 5 lớp. Khi kết thúc lượt, số lớp +1; khi chơi thẻ lệnh, số lớp -1. Nếu đạt 5 lớp, xóa hiệu ứng Vướng víu và loại bỏ 50% điên cuồng, đồng thời căn bản điên cuồng +50."
+  },
+  State_152896_Name = {
+    Text = "<BoneHitKeywords:Vướng víu>"
+  },
+  State_152897_Desc = {
+    Text = "Nhận 1 số lớp <WrathKeywords:Nổi Quạu>.\nNhận hiệu ứng khác nhau tùy theo nguyên liệu bỏ vào:\n\"Cỏ Lưu Tuyền\": Rút 2 lá bài.\n\"Hoa Châu Lan\": Nhận 2 Điểm tính toán.\n\"Hồng Việt Quất\": Tất cả Thể thức tỉnh nhận 10 điểm điên cuồng cố định.\nNguyên liệu được chọn sẽ bị loại khỏi kho nguyên liệu cho đến khi tất cả nguyên liệu đều được chọn thì kho được đặt lại."
+  },
+  State_152897_Name = {
+    Text = "<MatterKeywords:Nguyên liệu>"
+  },
+  State_152898_Desc = {
+    Text = "Khi Vivian kích hoạt Phụ lục \"Ngủ Ngon\", tiêu hao 1 số lớp để ngăn hiệu ứng có hiệu lực; đồng thời tăng [DescArg1]% Sức mạnh, Xói mòn và điên cuồng gây ra trong hành động đó. Xóa vào cuối lượt."
+  },
+  State_152898_Name = {
+    Text = "<WrathKeywords:Nổi Quạu>"
+  },
+  State_152904_Desc = {
+    Text = "\"Đánh\" có hiệu lực thêm 1 lần. <TurnUniqueKeywords:Duy Nhất Trong Lượt>: Khi chơi \"Đánh\", rút 1 lá \"Mũi Giáo Tội Lỗi\"."
+  },
+  State_152904_Name = {
+    Text = "Tia Sáng Nhỏ Nhoi"
+  },
+  State_152906_Desc = {
+    Text = "Sau khi kết thúc lượt, mỗi Thể thức tỉnh đang bị \"Vướng víu\", Sinh lực tối đa tăng 0.5%."
+  },
+  State_152906_Name = {
+    Text = "Mộng thực sinh trưởng"
+  },
+  State_152946_Desc = {
+    Text = "Giảm [Layer]% sát thương chủ động nhận vào. Sau khi nhận sát thương chủ động và thương tổn xúc tu, khiến \"Mẫu thể cộng sinh\" nhận [DescArg1]% sát thương dưới dạng <FixedDamage:Sát Thương Thuần Túy>. Sau khi chết, khiến \"Mẫu thể cộng sinh\" nhận [DescArg2] tầng <ReinforcePVEKeywords:Gia cố tạm thời>"
+  },
+  State_152946_Name = {
+    Text = "Cộng sinh"
+  },
+  State_152948_Desc = {
+    Text = "Khi bắt đầu trận chiến, khiến các đồng minh khác nhận \"Cộng sinh\". Giảm [Layer]% sát thương chủ động và thương tổn xúc tu nhận vào, nhưng khiến các đơn vị \"Cộng sinh\" khác nhận [DescArg1]% sát thương dưới dạng <FixedDamage:Sát Thương Thuần Túy>. Khi trên sân có đồng minh \"Cộng sinh\" khác, sát thương tự gây ra tăng 20%."
+  },
+  State_152948_Name = {
+    Text = "Mẫu thể cộng sinh"
+  },
+  State_152976_Name = {
+    Text = "Số lượng cộng sinh"
+  },
+  State_152980_Desc = {
+    Text = "Khoảng không trống rỗng vô nghĩa, không có hiệu ứng đặc biệt nào"
+  },
+  State_153000_Desc = {
+    Text = "Khi bắt đầu trận chiến, khiến các đồng minh khác nhận \"Cộng sinh\". Giảm [Layer]% sát thương chủ động và thương tổn xúc tu nhận vào, nhưng khiến các đơn vị \"Cộng sinh\" khác nhận [DescArg1]% sát thương dưới dạng <FixedDamage:Sát Thương Thuần Túy>. Khi trên sân có đồng minh \"Cộng sinh\" khác, sát thương tự gây ra tăng 30%."
+  },
+  State_153000_Name = {
+    Text = "Mẫu thể cộng sinh"
+  },
+  State_153022_Desc = {
+    Text = "Nếu hàng trước còn chỗ trống, sau khi hành động sẽ mất 1 tầng và gọi 1 \"Quái rỗng rỗng thực vật\"."
+  },
+  State_153022_Name = {
+    Text = "Khế Ước tương trợ: Quái rỗng rỗng thực vật"
+  },
+  State_153068_Desc = {
+    Text = "Số thiên tượng trong quỹ đạo sao là [DescArg1]"
+  },
+  State_153068_Name = {
+    Text = "Quỹ đạo sao"
+  },
+  State_153069_Desc = {
+    Text = "Thứ tự sao là [DescArg1] (thứ tự lộn xộn 1/thứ tự thuận 2/cùng thứ tự 3)"
+  },
+  State_153069_Name = {
+    Text = "Thứ tự sao"
+  },
+  State_153075_WeaponDesc = {
+    Text = "Sau khi chiến đấu bắt đầu, lá bài này cố định trong tay."
+  },
+  State_153126_Desc = {
+    Text = "<AwakerName:[DescArg1]>: [DescArg2] tầng.\n<AwakerName:[DescArg3]>: [DescArg4] tầng.\n<AwakerName:[DescArg5]>: [DescArg6] tầng.\n<AwakerName:[DescArg7]>: [DescArg8] tầng.\n"
+  },
+  State_153126_Name = {
+    Text = "Vướng víu"
+  },
+  State_153131_Desc = {
+    Text = "Sát thương cuối cùng, Sinh lực Trả lời và lá chắn do bản thân gây ra giảm [DescArg1]%."
+  },
+  State_153131_Name = {
+    Text = "<BlueKeyWord:Vướng víu [Layer]>"
+  },
+  State_153169_Desc = {
+    Text = "Sát thương cuối cùng của tất cả Thể thức tỉnh +[DescArg1]%, lá chắn và hồi Sinh lực gây ra +[DescArg1]%."
+  },
+  State_153169_Name = {
+    Text = "<WhiteQuality:Canh phù thủy>"
+  },
+  State_153175_Desc = {
+    Text = "Cuối lượt, nếu số lớp của Trạng thái này lớn hơn hoặc bằng Sinh lực mục tiêu, xóa toàn bộ <MonsterCutKeywords:Phán Quyết Mệnh Vận> và Giết mục tiêu ngay lập tức."
+  },
+  State_153175_Name = {
+    Text = "<PurpleKeyWord:Phán Quyết Mệnh Vận>"
+  },
+  State_153200_Desc = {
+    Text = "Tăng 50% toàn bộ sát thương phải chịu."
+  },
+  State_153200_Name = {
+    Text = "Dừng sử dụng tạm thời"
+  },
+  State_153201_Desc = {
+    Text = "Nếu có đồng minh khác, bản thân có 50 số lớp <ReinforcePVEKeywords:Gia cố>; cuối mỗi lượt áp dụng [DescArg1] số lớp <MonsterCutKeywords:Phán Quyết Mệnh Vận> lên kẻ địch.\nNếu không có đồng minh khác và toàn bộ <MutualAid4:Khế Ước tương trợ: Phục vụ của Địa Ngục> bị xóa, vĩnh viễn phá hủy <RetainIconKeywordsColour:Kén Ngàn Tơ>."
+  },
+  State_153201_Name = {
+    Text = "Nhà Hát Dệt Mệnh"
+  },
+  State_153202_Desc = {
+    Text = "Vào đầu mỗi lượt, <AshesPastKeyWord:Tàn tro cũ> tăng [DescArg1]. Sau khi <AshesPastKeyWord:Tàn tro cũ> bị loại bỏ hoàn toàn, gây <MonsterCutKeywords:Phán Quyết Mệnh Vận>, giảm 20% Sinh lực tối đa của địch."
+  },
+  State_153202_Name = {
+    Text = "Tàn tro số phận"
+  },
+  State_153204_Name = {
+    Text = "Trạng thái@theo dõi quái nhỏ Thể thức tỉnh Nephreya tử vong"
+  },
+  State_153205_Desc = {
+    Text = "Nếu hàng trước còn chỗ trống, sau khi hành động sẽ mất 1 số lớp, gọi 1 \"Nhện Uyên Ngục\" hoặc \"Nhện Lạnh\"."
+  },
+  State_153205_Name = {
+    Text = "Khế Ước tương trợ: Phục vụ của Địa Ngục"
+  },
+  State_153208_Desc = {
+    Text = "Mỗi khi nhận sát thương hoặc mất Sinh lực, không thể vượt quá [DescArg1]% Sinh lực tối đa."
+  },
+  State_153208_Name = {
+    Text = "Kén Ngàn Tơ"
+  },
+  State_153220_Name = {
+    Text = "Trạng thái@đánh dấu quái nhỏ Thể thức tỉnh Nephreya"
+  },
+  State_153696_Desc = {
+    Text = "Tăng [DescArg1]% sát thương chủ động và thương tổn xúc tu phải chịu trong lượt này."
+  },
+  State_153696_Name = {
+    Text = "Khế Ước Thần Điện"
+  },
+  State_153706_Desc = {
+    Text = "Mỗi số lớp tăng 2% sát thương do lá bài này gây ra, lực cố định và thương tổn xúc tu, đồng thời tăng hiệu ứng cuối cùng của Ngộ độc cố định và phản công cố định; tăng 1% hiệu ứng cuối cùng của lá chắn cố định, hồi phục Sinh lực cố định và sức mạnh giảm xuống."
+  },
+  State_153706_Name = {
+    Text = "<PowerKeywords:Tăng cường>"
+  },
+  State_153707_Desc = {
+    Text = "Đội duy nhất: Sau khi bắt đầu thám hiểm, tạo 1 lá <Cuimian[StateArg2]:\"Phòng Khám Của Imago\"> và đưa vào bộ bài.<Chongzubiaoben:>"
+  },
+  State_153707_Name = {
+    Text = "Phòng Khám Của Imago"
+  },
+  State_153707_WeaponDesc = {
+    Text = "Sau khi bắt đầu thám hiểm, tạo 1 lá <Cuimian[StateArg2]:\"Phòng Khám Của Imago\"> và đưa vào bộ bài.<Chongzubiaoben:>"
+  },
+  State_153708_Desc = {
+    Text = "Cuối lượt, nếu số lớp của Trạng thái này lớn hơn hoặc bằng Sinh lực mục tiêu, xóa toàn bộ <MonsterCutKeywords:Phán Quyết Mệnh Vận> và Giết mục tiêu ngay lập tức."
+  },
+  State_153708_Name = {
+    Text = "<MonsterCutKeywords:Phán Quyết Mệnh Vận>"
+  },
+  State_153712_Desc = {
+    Text = "<AwakerName:[DescArg1]>、<AwakerName:[DescArg2]>、<AwakerName:[DescArg3]> lần Bùng nổ tiếp theo được xem là bùng nổ siêu giới hạn. Nếu đã là bùng nổ siêu giới hạn thì hoàn trả 100% điên cuồng căn bản."
+  },
+  State_153712_Name = {
+    Text = "<Purple:Thân vệ>"
+  },
+  State_153927_Desc = {
+    Text = "<PVPWeaponKeywords:Vòng mệnh>: Chưa cấu hình"
+  },
+  State_153927_Name = {
+    Text = "Thần Vương·TulôSR(văn bản tạm thời)"
+  },
+  State_153930_Desc = {
+    Text = "Có thể được Thần Vương·Tulô tiêu hao để nhận hiệu ứng tăng cường."
+  },
+  State_153930_Name = {
+    Text = "<BlueKeyWord:Minh Văn Ký Ức>"
+  },
+  State_153991_Desc = {
+    Text = "Sau khi hiệu ứng có hiệu lực, Thể thức tỉnh này không thể hành động trong lượt này."
+  },
+  State_153991_Name = {
+    Text = "<CardKeyWord:Ngủ Ngon>"
+  },
+  State_153993_Desc = {
+    Text = "Sau khi hiệu ứng có hiệu lực, Thể thức tỉnh này không thể hành động trong lượt này."
+  },
+  State_153993_Name = {
+    Text = "<CardKeyWord:Ngủ Ngon>"
+  },
+  State_154016_Desc = {
+    Text = "Đội duy nhất: hiệu ứng <Corrosion:Xói mòn> cố định do Người trang bị gây ra tăng <WeaponEffect_Num:[StateArg1]%>, hồi Sinh lực cố định do <WeaponEffect_Num:Bùng nổ> gây ra tăng ⟦T4⟧[StateArg2]%⟦/T4⟧."
+  },
+  State_154016_WeaponDesc = {
+    Text = "Hiệu ứng <Corrosion:Xói mòn> cố định do Người trang bị gây ra tăng <WeaponEffect_Num:[StateArg1]%>, hồi Sinh lực cố định do <WeaponEffect_Num:Bùng nổ> gây ra tăng ⟦T4⟧[StateArg2]%⟦/T4⟧."
+  },
+  State_154017_Desc = {
+    Text = "Đội duy nhất: hiệu ứng <Corrosion:Xói mòn> cố định do Người trang bị gây ra tăng <WeaponEffect_Num:[StateArg1]%>, hồi Sinh lực cố định do <WeaponEffect_Num:Bùng nổ> gây ra tăng <WeaponEffect_Num:[StateArg2]%>. Sau khi Người trang bị kích hoạt Bùng nổ, nhận được ⟦T5⟧Sức mạnh tạm thời⟦/T5⟧ bằng ⟦T6⟧[StateArg3]%⟦/T6⟧ ⟦T7⟧Sức mạnh vĩnh viễn⟦/T7⟧ hiện tại, hồi chiêu 3 lượt."
+  },
+  State_154017_WeaponDesc = {
+    Text = "Hiệu ứng <Corrosion:Xói mòn> cố định do Người trang bị gây ra tăng <WeaponEffect_Num:[StateArg1]%>, hồi Sinh lực cố định do <WeaponEffect_Num:Bùng nổ> gây ra tăng <WeaponEffect_Num:[StateArg2]%>. Sau khi Người trang bị kích hoạt Bùng nổ, nhận được ⟦T5⟧Sức mạnh tạm thời⟦/T5⟧ bằng ⟦T6⟧[StateArg3]%⟦/T6⟧ ⟦T7⟧Sức mạnh vĩnh viễn⟦/T7⟧ hiện tại, hồi chiêu 3 lượt."
+  },
+  State_154024_Desc = {
+    Text = "Duy Nhất Trong Lượt: Sau khi Vivian chơi \"Đánh\" hoặc \"Phòng thủ\", rút 1 \"Kỹ năng\" của cô ấy, ưu tiên rút \"Kỹ năng\" chưa có trên tay."
+  },
+  State_154024_Name = {
+    Text = "Cóc Thần Ô Uế"
+  },
+  State_154040_Desc = {
+    Text = "Không thể kích hoạt cơn thịnh nộ bùng phát, loại bỏ 1 lớp vào cuối lượt."
+  },
+  State_154040_Name = {
+    Text = "<Seal1:Phong ấn điên cuồng>"
+  },
+  State_154061_Desc = {
+    Text = "Màu sao là [DescArg1] (màu lộn xộn 1/ba màu 2/cùng màu 3)"
+  },
+  State_154061_Name = {Text = "Màu sao"},
+  State_154072_Desc = {
+    Text = "Loại bỏ lá bài khỏi bộ bài trong trận chiến này."
+  },
+  State_154072_Name = {
+    Text = "<DepleteIconKeywords2:Tiêu hao>"
+  },
+  State_154072_WeaponDesc = {
+    Text = "Sau khi đánh, thẻ bài sẽ không vào rác bài và không thể sử dụng lại trong cuộc chiến đấu này."
+  },
+  State_154082_Desc = {
+    Text = "Khi thẻ lệnh gây sát thương trong lượt này, gây thêm 100% <CutKeywords:Phán Quyết Mệnh Vận>. Mỗi khi chơi 1 thẻ lệnh, sát thương chủ động và thương tổn xúc tu mà kẻ địch gây ra trong lượt này giảm 2%."
+  },
+  State_154082_Name = {
+    Text = "Triệu tập Nhà hát số phận"
+  },
+  State_154083_Desc = {
+    Text = "Sát thương chủ động và thương tổn xúc tu gây ra giảm [DescArg1]%."
+  },
+  State_154083_Name = {
+    Text = "Triệu tập Nhà hát số phận"
+  },
+  State_154087_Desc = {
+    Text = "Trì hoãn[Layer]: Kích hoạt hiệu ứng Nhà hát số phận thêm 1 lần."
+  },
+  State_154087_Name = {
+    Text = "Nhà hát số phận - Trì hoãn[Layer]"
+  },
+  State_154097_Desc = {
+    Text = "Cuồng khí bùng nổ tiếp theo của bất kỳ Thể thức tỉnh nào được tính là bùng nổ siêu giới hạn. Nếu đã là bùng nổ siêu giới hạn, hoàn trả 100% cuồng khí căn bản. Sau khi giải phóng, rút tất cả thẻ lệnh của nó và khiến Giá trị Điểm tính toán của chúng bằng 0."
+  },
+  State_154097_Name = {
+    Text = "Minh Chứng Thần Vương"
+  },
+  State_154098_Desc = {
+    Text = "Sau khi chọn triệu tập, đưa 1 \"Ánh sáng tinh tế của chìa khóa bạc\" vào Tay"
+  },
+  State_154099_Desc = {
+    Text = "Sau khi tiêu hao, tất cả Thể thức tỉnh nhận [DescArg1] điên cuồng"
+  },
+  State_154104_Desc = {
+    Text = "Mỗi lần pha chế \"Vạc Chế Phép Thuốc\" sẽ tăng 3 vào bộ đếm ngược; mỗi \"Vạc Chế Phép Thuốc\" có thể pha chế tối đa [DescArg1] lần ([DescArg2]/[DescArg1]). Nếu trên tay không có \"Vạc Chế Phép Thuốc\", tạo một cái và chọn 1 nguyên liệu làm hiệu ứng thuốc; nếu không, hiệu ứng thuốc tăng 100%."
+  },
+  State_154104_Name = {
+    Text = "<LianyaoKeywords:Pha Chế>"
+  },
+  State_154114_Desc = {
+    Text = "Kiểm thử. Coi như Thần Quốc giáng lâm đã được kích hoạt."
+  },
+  State_154114_Name = {
+    Text = "Kiểm thử dấu hiệu Thần Quốc giáng lâm 1"
+  },
+  State_154115_Desc = {
+    Text = "Kiểm thử. Theo dõi để kích hoạt Thần Quốc giáng lâm sau khi người chơi tử vong."
+  },
+  State_154115_Name = {
+    Text = "Kiểm thử quản lý Thần Quốc giáng lâm"
+  },
+  State_154116_Desc = {
+    Text = "Kiểm thử. Cơ chế khởi tạo Thần Quốc giáng lâm."
+  },
+  State_154116_Name = {
+    Text = "Kiểm thử khởi tạo Thần Quốc giáng lâm"
+  },
+  State_154124_Desc = {
+    Text = "Kiểm thử. Coi như Thần Quốc giáng lâm đã kết thúc."
+  },
+  State_154124_Name = {
+    Text = "Kiểm thử dấu hiệu Thần Quốc giáng lâm 2"
+  },
+  State_154164_Desc = {
+    Text = "Nhận 1 số lớp <WrathKeywords1:Nổi Quạu>; tất cả kẻ địch chịu thêm 10% sát thương chủ động hoặc thương tổn xúc tu trong lượt này.\nNhận hiệu ứng khác nhau tùy theo nguyên liệu bỏ vào:\n\"Cỏ Lưu Tuyền\": Rút 2 lá bài.\n\"Hoa Châu Lan\": Nhận 2 Điểm tính toán.\n\"Hồng Việt Quất\": Tất cả Thể thức tỉnh nhận 10 điểm điên cuồng cố định.\nNguyên liệu được chọn sẽ bị loại khỏi kho nguyên liệu cho đến khi tất cả nguyên liệu đều được chọn thì kho được đặt lại."
+  },
+  State_154164_Name = {
+    Text = "<MatterKeywords:Nguyên liệu>"
   },
   State_19507_Desc = {
     Text = "Sát thương từ các đòn tấn công chủ động và số lớp chảy máu phải chịu trước khi bắt đầu lượt tiếp theo tăng 25%, khi áp dụng sẽ bị triệt tiêu khi kết hợp với củng cố."
@@ -5058,9 +5945,6 @@ Phe ta
   },
   State_19555_Name = {Text = "Trì trệ"},
   State_19556_Desc = {
-    Text = "Vào cuối lượt, sức tính toán tiêu thụ của lá bài này -[Layer]."
-  },
-  State_19556_Name = {
     Text = "<PrepareKeywords:Sẵn sàng [Layer] >"
   },
   State_19557_Desc = {
@@ -5074,7 +5958,7 @@ Phe ta
     Text = "Không thể sử dụng cơn thịnh nộ bùng phát trước khi lượt kết thúc."
   },
   State_19560_Name = {Text = "Phong ấn"},
-  State_19561_Name = {
+  State_19561_Desc = {
     Text = "Có thể sử dụng 3 lần"
   },
   State_19990_Desc = {
@@ -5150,7 +6034,7 @@ Phe ta
     Text = "Sau khi chiến đấu bắt đầu, đưa hai lá bài Điên Cuồng vào bộ bài."
   },
   State_20024_Desc = {
-    Text = "Mỗi lần kích hoạt cơn thịnh nộ bùng phát, nhận được một lá có thể gây [Arg1] điểm trúng độc mang tên \"Độc Tính Xâm Nhập\". Cuối lượt, nếu trong tay có đủ 3 lá \"Độc Tính Xâm Nhập\", có thể hợp thành một lá \"Độc Tính Phát Tác\" gây trúng độc."
+    Text = "Mỗi khi thi triển Bùng nổ, nhận một lá \"Nhiễm độc\" có thể gây [Arg1] điểm Ngộ độc. Khi kết thúc hiệp nếu trên tay cứ có 3 lá \"Nhiễm độc\" có thể hợp thành một lá \"Độc tính phát tác\" kích hoạt Ngộ độc."
   },
   State_20024_Name = {
     Text = "Trạng thái @sáng tạo dị chủng bị biến đổi"
@@ -5171,7 +6055,7 @@ Phe ta
     Text = "Trạng thái @ bàn lắc thời linh xâm thực"
   },
   State_20029_Desc = {
-    Text = "Mỗi lần kích hoạt cơn thịnh nộ bùng phát, nhận được một lá có thể gây [Arg1] điểm trúng độc mang tên \"Độc Tính Xâm Nhập\". Cuối lượt, nếu trong tay có đủ 3 lá \"Độc Tính Xâm Nhập\", có thể hợp thành một lá \"Độc Tính Phát Tác\" gây trúng độc."
+    Text = "Mỗi khi thi triển Bùng nổ, nhận một lá \"Nhiễm độc\" có thể gây [Arg1] điểm Ngộ độc. Khi kết thúc hiệp nếu trên tay cứ có 3 lá \"Nhiễm độc\" có thể hợp thành một lá \"Độc tính phát tác\" kích hoạt Ngộ độc."
   },
   State_20029_Name = {
     Text = "Trạng thái @sáng tạo dị chủng bị biến đổi"
@@ -5272,7 +6156,7 @@ Phe ta
     Text = "Vết cắt và Sẹo"
   },
   State_20608_Desc = {
-    Text = "<PVPWeaponKeywords:vòng mệnh>:\"kỹ năng\" và khi kết thúc lượt, bản thân nhận được <Energy:[Energy:StateArg1]> điên cuồng."
+    Text = "<PVPWeaponKeywords:vòng mệnh>: Sau \"Kỹ Năng\", bản thân nhận <Energy:[Energy:StateArg1]> điên cuồng, mỗi lượt kích hoạt tối đa 5 lần (hiện đã kích hoạt [DescArg1] lần)."
   },
   State_20608_Name = {
     Text = "Thì thầm"
@@ -5364,7 +6248,7 @@ Phe ta
     Text = "Hiện diện"
   },
   State_20624_Desc = {
-    Text = "<PVPWeaponKeywords:vòng mệnh>:「Bùng nổ」sau đó rút [StateArg1] lá「Kỹ năng」, đặt [StateArg2] lá sao chép vào tay."
+    Text = "<PVPWeaponKeywords:vòng mệnh>:\"Bùng nổ\"sau đó rút [StateArg1] lá\"Kỹ năng\", đặt [StateArg2] lá sao chép vào tay."
   },
   State_20624_Name = {
     Text = "Thời khắc may mắn"
@@ -5436,11 +6320,11 @@ Phe ta
     Text = "sức mạnh thành tâm"
   },
   State_20636_Desc = {
-    Text = "<PVPWeaponKeywords:Vòng mệnh>: Khi kết thúc lượt, nhận được một lá <PVPDerivativeCardKeywords_2:「ảo ảnh」>. Mỗi khi trong tay có hai lá <PVPDerivativeCardKeywords_2:「ảo ảnh」> sẽ kết hợp chúng thành một lá <PVPDerivativeCardKeywords_12:「ước nguyện nhỏ nhỏ」>."
+    Text = "<PVPWeaponKeywords:Vòng mệnh>: Khi kết thúc lượt, nhận được một lá <PVPDerivativeCardKeywords_2:\"ảo ảnh\">. Mỗi khi trong tay có hai lá <PVPDerivativeCardKeywords_2:\"ảo ảnh\"> sẽ kết hợp chúng thành một lá <PVPDerivativeCardKeywords_12:\"ước nguyện nhỏ nhỏ\">."
   },
   State_20636_Name = {Text = "Lão hóa"},
   State_20637_Desc = {
-    Text = "<PVPWeaponKeywords:vòng mệnh>:Khi lượt kết thúc, thêm [StateArg1] lá bài <PVPDerivativeCardKeywords_11:「đổi chỗ không công bằng」> vào bộ bài rút."
+    Text = "<PVPWeaponKeywords:vòng mệnh>:Khi lượt kết thúc, thêm [StateArg1] lá bài <PVPDerivativeCardKeywords_11:\"đổi chỗ không công bằng\"> vào bộ bài rút."
   },
   State_20637_Name = {
     Text = "Dữ liệu cuộc sống"
@@ -5452,7 +6336,7 @@ Phe ta
     Text = "Món quà suy tàn"
   },
   State_20640_Desc = {
-    Text = "<PVPWeaponKeywords:vòng mệnh>:khi trang bị và khi bắt đầu lượt, gây <Damage:[Damage:StateArg1]> <PVPBleedingKeywords:chảy máu> sát thương lên tất cả kẻ địch, với mỗi lá bài trên tay tăng <PVPBleedingKeywords:chảy máu> sát thương +[StateArg2]."
+    Text = "<PVPWeaponKeywords:vòng mệnh>: Khi trang bị và khi bắt đầu lượt, gây <Damage:[Damage:StateArg1]> sát thương <PVPBleedingKeywords:Chảy máu> cho toàn thể phe địch. Mỗi thẻ trên Tay của mục tiêu tăng sát thương <PVPBleedingKeywords:Chảy máu> +[StateArg2]."
   },
   State_20640_Name = {
     Text = "Yến tiệc đẫm máu"
@@ -5491,7 +6375,7 @@ Phe ta
     Text = "Khúc ru thôn phệ"
   },
   State_20647_Desc = {
-    Text = "<PVPWeaponKeywords:vòng mệnh>:「Bùng nổ」sau đó đặt [StateArg1] lá<PVPDerivativeCardKeywords_11:「Trao đổi không công bằng」>vào tay."
+    Text = "<PVPWeaponKeywords:vòng mệnh>:\"Bùng nổ\"sau đó đặt [StateArg1] lá<PVPDerivativeCardKeywords_11:\"Trao đổi không công bằng\">vào tay."
   },
   State_20647_Name = {
     Text = "Giữa tâm bão"
@@ -5826,10 +6710,10 @@ Phe ta
   State_21671_Name = {
     Text = "Gây sát thương phạm vi__\"Chỉ dùng cho phát triển\""
   },
-  State_21688_Name = {
+  State_21688_Desc = {
     Text = "Có thể sử dụng 1 lần"
   },
-  State_21689_Name = {
+  State_21689_Desc = {
     Text = "Có thể sử dụng 2 lần"
   },
   State_21720_Desc = {
@@ -6010,7 +6894,7 @@ Phe ta
     Text = "<PVPAlertKeywords:giữ mình>"
   },
   State_22702_Desc = {
-    Text = "Mỗi lượt chơi, 「thẻ bài」 đầu tiên được đánh ra sẽ kích hoạt 「hiệu ứng」 bổ sung."
+    Text = "Mỗi lượt chơi, \"thẻ bài\" đầu tiên được đánh ra sẽ kích hoạt \"hiệu ứng\" bổ sung."
   },
   State_22702_Name = {
     Text = "<CardKeyWord:đột kích>"
@@ -6066,10 +6950,10 @@ Phe ta
   State_23520_Name = {
     Text = "Ý định 2c"
   },
-  State_23521_Name = {
+  State_23521_Desc = {
     Text = "Loại bỏ khi tiêu thụ, trừ tất cả thân thể được đánh thức[StateArg1] điên cuồng, và trộn 5 lá \"triệu chứng\" vào rút bài từ bộ bài của người chơi"
   },
-  State_23522_Name = {
+  State_23522_Desc = {
     Text = "Loại bỏ khi tiêu thụ, trừ hết tất cả thân thể được thức tỉnh [StateArg1] điên cuồng"
   },
   State_23524_Name = {
@@ -6181,7 +7065,7 @@ Phe ta
     Text = "Bắt đầu lượt tiếp theo nhận được lá chắn bằng với sức sống đã mất trong lượt trước."
   },
   State_23782_Desc = {
-    Text = "Sau khi đạt 10 lớp 「hình bóng」, xóa số lớp 「hình bóng」 và gọi 1 phân thân ở phía trước, tối đa có thể tồn tại 2 phân thân. Khi được triệu hồi, phân thân sẽ mang theo 3 lớp <ParcloseIconKeywords:rào cản>."
+    Text = "Sau khi đạt 10 lớp \"hình bóng\", xóa số lớp \"hình bóng\" và gọi 1 phân thân ở phía trước, tối đa có thể tồn tại 2 phân thân. Khi được triệu hồi, phân thân sẽ mang theo 3 lớp <ParcloseIconKeywords:rào cản>."
   },
   State_23782_Name = {Text = "Ảo ảnh"},
   State_23786_Name = {
@@ -6289,7 +7173,7 @@ Phe ta
     Text = "Thay đổi tạm thời sức tính toán của thẻ bài"
   },
   State_2406_Desc = {
-    Text = "Khi dùng hết điểm sức tính toán cuối cùng, nhận được 2 điểm sức tính toán. Mỗi lượt tối đa kích hoạt 2 lần."
+    Text = "Khi tiêu hao hết 1 Điểm tính toán cuối cùng, nhận 2 Điểm tính toán. Mỗi hiệp kích hoạt tối đa 2 lần."
   },
   State_2407_Name = {
     Text = "Giá trị quan sát"
@@ -6316,11 +7200,11 @@ Phe ta
     Text = "Làm cho quái vật bị choáng một lượt."
   },
   State_2411_Desc = {
-    Text = "Vào cuối lượt, gây [Số lớp] chảy máu cho đội của tôi."
+    Text = "Vào cuối lượt, gây [Layer] chảy máu cho đội của tôi."
   },
   State_2411_Name = {Text = "Đèn máu"},
   State_2411_WeaponDesc = {
-    Text = "Vào cuối lượt, gây [Số lớp] chảy máu cho đội của tôi."
+    Text = "Vào cuối lượt, gây [Layer] chảy máu cho đội của tôi."
   },
   State_2412_Desc = {
     Text = "Thương gây ra trong lượt tiếp theo sẽ được nhân đôi."
@@ -6330,31 +7214,6 @@ Phe ta
   },
   State_2412_WeaponDesc = {
     Text = "Thương gây ra trong lượt tiếp theo sẽ được nhân đôi."
-  },
-  State_2413_Desc = {
-    Text = "Đánh và phòng thủ thu được giảm điên cuồng [Layer] %."
-  },
-  State_2413_Name = {Text = "Hư vô"},
-  State_2413_WeaponDesc = {
-    Text = "Đánh và phòng thủ nhận được [StateArg1]% điên cuồng."
-  },
-  State_2415_Desc = {
-    Text = "Nếu đã bị thương trong lượt trước, bắt đầu lượt với 1 lượt kháng hiệu ứng."
-  },
-  State_2415_Name = {
-    Text = "thích ứng"
-  },
-  State_2415_WeaponDesc = {
-    Text = "Nếu đã bị thương trong lượt trước, bắt đầu lượt với 1 lượt kháng hiệu ứng."
-  },
-  State_2416_Desc = {
-    Text = "Quái vật được triệu hồi có sức sống và sát thương tăng gấp đôi."
-  },
-  State_2416_Name = {
-    Text = "\"thế giới tượng sáp\""
-  },
-  State_2416_WeaponDesc = {
-    Text = "Quái vật được triệu hồi có sức sống và sát thương tăng gấp đôi."
   },
   State_24174_Desc = {
     Text = "Thân thể được đánh thức này sẽ không còn bị giảm sức sống xuống dưới 1 do sát thương."
@@ -6395,7 +7254,7 @@ Phe ta
   State_24211_Name = {
     Text = "Cánh tay thần quốc"
   },
-  State_24213_Name = {
+  State_24213_Desc = {
     Text = "Nếu lá bài này ở trong tay, vào cuối lượt sẽ nhận được 150 điểm năng lượng chìa khóa bạc"
   },
   State_24214_Desc = {
@@ -6410,10 +7269,10 @@ Phe ta
   State_24215_Name = {
     Text = "Cánh tay thần quốc"
   },
-  State_24217_Name = {
+  State_24217_Desc = {
     Text = "Xóa trạng thái <VulnerabilityIconKeywords:tăng sát thương>, <WeaknessIconKeywords:yếu đuối> và <FragileIconKeywords:mỏng manh> của bản thân"
   },
-  State_24220_Name = {
+  State_24220_Desc = {
     Text = "Nhận được [DescArg1]điểm lá chắn"
   },
   State_24222_Desc = {
@@ -6435,13 +7294,13 @@ Phe ta
     Text = "Cánh tay thần quốc"
   },
   State_24226_Desc = {
-    Text = "·Cuối lượt, gây [DescArg4] lần [DescArg2] điểm thương cho kẻ địch tiền tuyến, nếu tiêu diệt kẻ địch, thương này tăng thêm [DescArg3] điểm, tối đa tăng 5 lần (hiện tại [DescArg6] lần). \n·Mỗi khi thân thể được đánh thức sử dụng cơn thịnh nộ bùng phát, lượt này sẽ tấn công thêm 1 lần. \n·Trong trận chiến với thủ lĩnh, mỗi khi Người Giữ Gìn sử dụng lệnh khóa, thương của 「thần quốc」 「cánh tay」 tăng thêm [DescArg5] điểm."
+    Text = "·Cuối lượt, gây [DescArg4] lần [DescArg2] điểm thương cho kẻ địch tiền tuyến, nếu tiêu diệt kẻ địch, thương này tăng thêm [DescArg3] điểm, tối đa tăng 5 lần (hiện tại [DescArg6] lần). \n·Mỗi khi thân thể được đánh thức sử dụng cơn thịnh nộ bùng phát, lượt này sẽ tấn công thêm 1 lần. \n·Trong trận chiến với thủ lĩnh, mỗi khi Người Giữ Gìn sử dụng lệnh khóa, thương của \"thần quốc\" \"cánh tay\" tăng thêm [DescArg5] điểm."
   },
   State_24226_Name = {
     Text = "Cánh tay thần quốc"
   },
   State_24227_Desc = {
-    Text = "·Cuối lượt, gây [DescArg2] điểm thương cho kẻ địch hàng đầu, nếu tiêu diệt kẻ địch, thương này tăng [DescArg3] điểm, tối đa tăng 5 lần(hiện tại [DescArg5] lần). \n·Người giữ bí mật sử dụng lệnh khóa sau, mục tiêu của các đợt tấn công trong lượt này sẽ là tất cả kẻ địch, nếu đang trong trận đấu với Boss, thương từ \"thần quốcchân tay\" còn tăng [DescArg4] điểm."
+    Text = "·Sau khi kết thúc lượt, gây [DescArg2] điểm sát thương lên kẻ địch hàng trước, nếu Giết kẻ địch, sát thương này tăng [DescArg3] điểm, tăng tối đa 5 lần (hiện tại [DescArg5] lần).\n·Sau khi người giữ bí mật sử dụng Mật lệnh, khiến mục tiêu tấn công phát động trong hiệp này chuyển thành toàn thể kẻ địch, nếu trong Trận chiến Lãnh đạo, sát thương do \"Cánh tay thần quốc\" gây ra sẽ tăng thêm [DescArg4] điểm."
   },
   State_24227_Name = {
     Text = "Cánh tay thần quốc"
@@ -6500,15 +7359,6 @@ Phe ta
   State_2429_WeaponDesc = {
     Text = "Tất cả sát thương gây ra sẽ giảm [Layer] %."
   },
-  State_2430_Desc = {
-    Text = "Khi trận chiến bắt đầu, tất cả đồng minh nhận được 3 lớp [Giáp Sáp]. Khi lượt kết thúc, gây ra [Arg1] lớp chảy máu cho đội của tôi."
-  },
-  State_2430_Name = {
-    Text = "\"Quý ông sáp\""
-  },
-  State_2430_WeaponDesc = {
-    Text = "Khi trận chiến bắt đầu, tất cả đồng minh nhận được 3 lớp [Giáp Sáp]. Khi lượt kết thúc, gây ra [Arg1] lớp chảy máu cho đội của tôi."
-  },
   State_2431_Desc = {
     Text = "Đội duy nhất: Khi trang bị, tăng lượng tạo lá chắn và hồi sức sống của người trang bị dựa trên <WeaponEffect_Num:[StateArg1]%> thể chất của họ. Tăng lượng phản công của người trang bị lên <WeaponEffect_Num:[StateArg3]%>. Khi thực hiện \"phòng thủ\", người trang bị sẽ nhận được <WeaponEffect_Num:[StateArg4]%> khả năng phòng thủ dưới dạng <RetaliateIconKeywords:phản công>. Sau khi chiến đấu bắt đầu, nhận được <WeaponEffect_Num:[StateArg2]%> thể chất của người trang bị dưới dạng <PowerIconKeywords:lực lượng>. Nếu giới vực hiện tại là \"biển sâu\", sẽ nhận thêm lượng thương râu chạm tương đương."
   },
@@ -6563,26 +7413,26 @@ Phe ta
   State_2438_WeaponDesc = {
     Text = "Trạng thái @ sáng tạo bạc trắng và bộ đếm chênh lệch"
   },
-  State_2440_Name = {
+  State_2440_Desc = {
     Text = "Rút 1 lá bài"
   },
-  State_2441_Name = {
+  State_2441_Desc = {
     Text = "Nhận được 1 điểm sức tính toán"
   },
-  State_2442_Name = {
+  State_2442_Desc = {
     Text = "Áp dụng 1 lớp <VulnerabilityIconKeywords:tăng sát thương> lên tất cả kẻ địch"
   },
-  State_2443_Name = {
+  State_2443_Desc = {
     Text = "Áp dụng 1 lớp<WeaknessIconKeywords:yếu đuối> lên tất cả kẻ địch"
   },
-  State_2444_Name = {
+  State_2444_Desc = {
     Text = "Nhận <Energy:[DescArg1]> điểm điên cuồng"
   },
-  State_2445_Name = {
+  State_2445_Desc = {
     Text = "Các thân thể được đánh thức khác nhận được <Energy:[DescArg1]> điểm điên cuồng"
   },
-  State_2446_Name = {
-    Text = "Thêm 1 lá bài<DerivativeCardKeywords_4:「cảm hứng」>vào bộ bài để rút"
+  State_2446_Desc = {
+    Text = "Thêm 1 lá bài<DerivativeCardKeywords_4:\"cảm hứng\">vào bộ bài để rút"
   },
   State_2447_Desc = {
     Text = "Đội duy nhất: Tỷ lệ chí mạng và thương harming chí mạng của thẻ lệnh trang bị, lá chắn tạo ra bởi thẻ lệnh, hồi sức sống, điên cuồng và lực lượng tăng <WeaponEffect_Num:[StateArg1]%>. Nếu giới vực hiện tại là \"siêu việt\", sau khi sử dụng \"tiêu diệt\", nhận <WeaponEffect_Num:[StateArg2]> điểm năng lượng chìa khóa bạc. Khi vào lượt siêu việt, lệnh khóa tiếp theo trong lượt này được kích hoạt 2 lần."
@@ -6596,23 +7446,8 @@ Phe ta
   State_2448_Name = {
     Text = "<CardKeyWord:bảo lưu>"
   },
-  State_2449_Desc = {
-    Text = "Sau khi nhận thương thực tế, nhận được [Layer] lá chắn."
-  },
-  State_2449_Name = {
-    Text = "bộ đệm"
-  },
-  State_2449_WeaponDesc = {
-    Text = "Sau khi nhận thương thực tế, nhận được [Layer] lá chắn."
-  },
   State_2450_Desc = {
     Text = "\"Đánh\" chắc chắn gây chí mạng. Thương harming chí mạng tăng 50%."
-  },
-  State_2451_Desc = {
-    Text = "Vào cuối lượt, các đồng minh khác nhận được [Layer] sức mạnh."
-  },
-  State_2451_Name = {
-    Text = "\"Lửa Minh Triết\""
   },
   State_2452_Desc = {
     Text = "Sau khi đánh ra, nhận được [StateArg1] điểm lực lượng."
@@ -6660,7 +7495,7 @@ Phe ta
   State_2456_Name = {
     Text = "Trạng thái@Hỏa Thanh Vũ Công 15"
   },
-  State_2457_Name = {
+  State_2457_Desc = {
     Text = "Rút 1 lá bài"
   },
   State_24584_Name = {
@@ -6678,7 +7513,7 @@ Phe ta
   },
   State_24595_Name = {Text = "Phân tán"},
   State_24596_Desc = {
-    Text = "Gọi \"N\" phân thân, với mỗi tầng \"Tối\" sẽ gọi 1 phân thân."
+    Text = "Khi triệu hồi phân thân của \"N\", mỗi 1 số lớp \"bóng tối\" sẽ triệu hồi 1 phân thân."
   },
   State_24596_Name = {Text = "tối"},
   State_2460_Desc = {
@@ -6793,15 +7628,6 @@ Phe ta
   State_24719_WeaponDesc = {
     Text = "Bắt đầu lượt tiếp theo nhận được lá chắn bằng với sức sống đã mất trong lượt trước."
   },
-  State_2471_Desc = {
-    Text = "Vào đầu lượt, đội ta giảm 1 giữ mình."
-  },
-  State_2471_Name = {
-    Text = "bệnh rỉ sét"
-  },
-  State_2471_WeaponDesc = {
-    Text = "Vào đầu lượt, đội ta giảm 1 giữ mình."
-  },
   State_24720_Desc = {
     Text = "Lực lượng tồn tại chưa biết vẫn đang ẩn náu dưới hồ đen, sẽ hồi phục hoàn toàn và bắt đầu chiến đấu với tư thế được giải phóng ngay trước khi bị đánh bại."
   },
@@ -6897,11 +7723,11 @@ Phe ta
     Text = "Trạng thái@mở đầu đặt lại bộ bài 0_2_3_1"
   },
   State_2482_Desc = {
-    Text = "Sinh mệnh dưới 50% gọi ra một tam giác rỗng với lượng sức sống tương đương"
+    Text = "Sinh lực dưới 50% gọi 1 Tam Giác rỗng rỗng có Sinh lực tương đương"
   },
   State_2482_Name = {Text = "gọi"},
   State_2482_WeaponDesc = {
-    Text = "Sinh mệnh dưới 50% gọi ra một tam giác rỗng với lượng sức sống tương đương"
+    Text = "Sinh lực dưới 50% gọi 1 Tam Giác rỗng rỗng có Sinh lực tương đương"
   },
   State_2486_Desc = {
     Text = "Mỗi khi bắt đầu lượt, nhận được 1 sức tính toán cho mỗi kẻ địch. Khi tiêu diệt kẻ địch bằng sát thương chủ động, gây chảy máu tương đương với sát thương dư thừa lên các kẻ địch khác."
@@ -6929,15 +7755,6 @@ Phe ta
   },
   State_2491_Name = {
     Text = "Cứng tạm thời"
-  },
-  State_2492_Desc = {
-    Text = "Mỗi lượt miễn nhiễm sát thương chủ động lần đầu."
-  },
-  State_2492_Name = {
-    Text = "Kiên định"
-  },
-  State_2492_WeaponDesc = {
-    Text = "Mỗi lượt miễn nhiễm sát thương chủ động lần đầu."
   },
   State_2493_Desc = {
     Text = "Thương chủ động gây ra giảm [Layer] điểm."
@@ -7005,12 +7822,6 @@ Phe ta
   },
   State_2499_Name = {
     Text = "Lời nguyền trì trệ"
-  },
-  State_2500_Desc = {
-    Text = "Mỗi lần gây thương thực tế, thêm trạng thái trúng độc."
-  },
-  State_2500_Name = {
-    Text = "Độc tố"
   },
   State_2501_Desc = {
     Text = "Đội duy nhất: Giới hạn sức sống của đội tăng 10%. Hiệu ứng chữa trị và lá chắn do người trang bị tạo ra tăng <WeaponEffect_Num:[StateArg3]%>. Sau khi thực hiện \"tấn công\" của người trang bị, hồi <WeaponEffect_Num:[StateArg1]%> sức sống đã mất. Sau khi thực hiện \"phòng thủ\" của người trang bị, nhận lá chắn bằng <WeaponEffect_Num:[StateArg2]%> sức sống hiện tại. Hiệu ứng này mỗi lượt chỉ có thể kích hoạt tối đa 1 lần."
@@ -7244,7 +8055,7 @@ Phe ta
     Text = "Khi Kiếm Hư Không áp dụng lá chắn, nhận được [StateArg2] điểm phòng thủ tạm thời."
   },
   State_2537_Name = {
-    Text = "Nhìn thấu chiến trường"
+    Text = "kiến thức chiến trường"
   },
   State_2537_WeaponDesc = {
     Text = "Khi Kiếm Hư Không áp dụng lá chắn, nhận được [StateArg2] điểm phòng thủ tạm thời."
@@ -7447,21 +8258,6 @@ Phe ta
   State_2565_WeaponDesc = {
     Text = "Khi người dùng gây sát thương, nhận được 20 điểm năng lượng chìa khóa bạc; nếu gây sát thương chí mạng, nhận được 50 điểm năng lượng chìa khóa bạc. Mỗi lượt tối đa kích hoạt 3 lần."
   },
-  State_2566_Desc = {
-    Text = "Sau khi bị tấn công 3 lần trong một vòng, nhận 1 lớp tạm thời <MadnessColour:điên rồ>."
-  },
-  State_2566_Name = {
-    Text = "\"nỗi đau ngọt ngào\""
-  },
-  State_2567_Desc = {
-    Text = "Đã nhận [Layer] lần thương, sau khi đạt 3 lần \"Quỷ Ngọt Ngào\" nhận 1 lớp <MadnessColour:điên rồ> trong vòng này."
-  },
-  State_2567_Name = {
-    Text = "Số lần Đau Ngọt"
-  },
-  State_2567_WeaponDesc = {
-    Text = "Đã nhận [Layer] lần thương, sau khi đạt 3 lần, \"Ác Quỷ Ngọt Ngào\" sẽ nhận được 1 lớp điên rồ trong lượt này."
-  },
   State_2569_Desc = {
     Text = "Tăng cường hiệu ứng đề xuất giới vực lên 50%, khi bắt đầu cấp độ, sự thạo giới vực của bạn tăng 100%."
   },
@@ -7488,13 +8284,6 @@ Phe ta
   },
   State_2572_Name = {
     Text = "<Rune_12:khát máu>"
-  },
-  State_2573_Desc = {
-    Text = "Có 5 tầng [Dây dẫn]. Sau khi đánh ra thẻ bài, số tầng giảm đi 1. Khi số tầng giảm về 0, nó sẽ tự nổ và gây sát thương bằng 2.5 lần sức tấn công."
-  },
-  State_2573_Name = {Text = "Bom nổ"},
-  State_2573_WeaponDesc = {
-    Text = "Có 5 tầng [Dây dẫn]. Sau khi đánh ra thẻ bài, số tầng giảm đi 1. Khi số tầng giảm về 0, nó sẽ tự nổ và gây sát thương bằng 2.5 lần sức tấn công."
   },
   State_2574_Desc = {
     Text = "Thương chí mạng +50%. Nếu lượt này không tấn công, lượt sau chắc chắn chí mạng."
@@ -7524,7 +8313,7 @@ Phe ta
     Text = "Chiếu chiều"
   },
   State_2581_Desc = {
-    Text = "Tất cả thân thể được đánh thức sạc chìa khóa bạc tăng 30. Sau khi phát hành lệnh khóa, trộn 3 thẻ <DerivativeCardKeywords_4:「cảm hứng」> vào bộ bài của bạn."
+    Text = "Tất cả thân thể được đánh thức sạc chìa khóa bạc tăng 30. Sau khi phát hành lệnh khóa, trộn 3 thẻ <DerivativeCardKeywords_4:\"cảm hứng\"> vào bộ bài của bạn."
   },
   State_2581_Name = {
     Text = "Trạng thái @ bàn lắc thời linh tất cả"
@@ -7536,13 +8325,13 @@ Phe ta
     Text = "Trạng thái@pháo laser thử nghiệm điên cuồng"
   },
   State_2583_Desc = {
-    Text = "Mỗi lần bị sát thương chủ động, tăng một lớp cộng dồn cho đội của tôi"
+    Text = "Mỗi lần nhận Sát thương chủ động sẽ tăng thêm một lớp đếm cho đội ngũ phe ta"
   },
   State_2583_Name = {
     Text = "Trạng thái@lưỡi kiếm trả thù cắt đầu trọng thương"
   },
   State_2583_WeaponDesc = {
-    Text = "Mỗi lần bị sát thương chủ động, tăng một lớp cộng dồn cho đội của tôi"
+    Text = "Mỗi lần nhận Sát thương chủ động sẽ tăng thêm một lớp đếm cho đội ngũ phe ta"
   },
   State_2584_Desc = {
     Text = "Mỗi lần bộ bài được đặt lại, nhận [Arg1] sức mạnh."
@@ -7555,15 +8344,6 @@ Phe ta
   },
   State_2586_WeaponDesc = {
     Text = "Tất cả các lá chắn nhận được sẽ giảm 25%."
-  },
-  State_2587_Desc = {
-    Text = "Thương tổn vết thương tăng gấp đôi. Mỗi lần gây sát thương thực tế, sẽ nhận được [Layer] điểm lá chắn."
-  },
-  State_2587_Name = {
-    Text = "\"Răng Sắt Thiên Sát\""
-  },
-  State_2587_WeaponDesc = {
-    Text = "Thương tổn vết thương tăng gấp đôi. Mỗi lần gây sát thương thực tế, sẽ nhận được [Layer] điểm lá chắn."
   },
   State_2588_Desc = {
     Text = "Sau khi kết thúc lượt, nhận [Layer] điểm <FixedDamage:Sát Thương Thuần Túy> và xóa Trạng thái này. Khi Hồi phục sinh lực, xóa số lớp Chảy máu gấp đôi lượng hồi phục."
@@ -7578,7 +8358,7 @@ Phe ta
     Text = "Trang sức song sinh méo mó đen"
   },
   State_2589_WeaponDesc = {
-    Text = "Sau khi bắt đầu lượt lẻ, thêm một 「Đòn đánh」 của người trang bị có thuộc tính 「Hư vô」 và 「Tiêu thụ」 vào tay."
+    Text = "Sau khi bắt đầu lượt lẻ, thêm một \"Đòn đánh\" của người trang bị có thuộc tính \"Hư vô\" và \"Tiêu thụ\" vào tay."
   },
   State_2590_Desc = {
     Text = "Khi di chuyển, nhận 10 dấu đen"
@@ -7597,15 +8377,6 @@ Phe ta
   },
   State_2593_Name = {
     Text = "Trạng thái @Bài Ca của Máu Đỏ và Cát"
-  },
-  State_2594_Desc = {
-    Text = "Gây thương thực sự nhận được lá chắn"
-  },
-  State_2594_Name = {
-    Text = "\"Răng Sắt Thiên Sát\""
-  },
-  State_2594_WeaponDesc = {
-    Text = "Gây thương thực sự nhận được lá chắn"
   },
   State_2595_Desc = {
     Text = "Mỗi lần gây sát thương, nhận được [StateArg2] điểm lực lượng tạm thời."
@@ -7627,15 +8398,6 @@ Phe ta
   },
   State_2600_Name = {
     Text = "Linh Bài Thời Gian \"Giải Tích\""
-  },
-  State_2601_Desc = {
-    Text = "Số lượt chẵn, giảm 50% sát thương nhận vào, tăng 33% sát thương gây ra."
-  },
-  State_2601_Name = {
-    Text = "Biến đổi"
-  },
-  State_2601_WeaponDesc = {
-    Text = "Số lượt chẵn, giảm 50% sát thương nhận vào, tăng 33% sát thương gây ra."
   },
   State_2602_Desc = {
     Text = "Bạn đã bị khóa! Sau khi đánh ra, Eternal Fanatic nhận được [StateArg1] điểm lực lượng tạm thời và xóa dấu ấn Deep One của lệnh này."
@@ -7759,7 +8521,7 @@ Phe ta
   State_2626_Desc = {
     Text = "Giảm 1 râu chạm. Cuối lượt, tất cả râu chạm tấn công thêm 1 lần."
   },
-  State_2627_Name = {
+  State_2627_Desc = {
     Text = "Nhận được [StateArg1] năng lượng đặc biệt"
   },
   State_2627_WeaponDesc = {
@@ -7939,12 +8701,6 @@ Phe ta
   State_2656_Name = {
     Text = "trốn chạy"
   },
-  State_2660_Desc = {
-    Text = "Khi trận chiến bắt đầu, nhận thêm lực lượng, nhưng mỗi lần chịu thương sẽ tăng thêm 5 điểm."
-  },
-  State_2660_Name = {
-    Text = "Lưng dựa vào nước"
-  },
   State_2661_Desc = {
     Text = "Khi trận chiến bắt đầu, tất cả kẻ địch giảm [Arg1] sức mạnh."
   },
@@ -7999,15 +8755,6 @@ Phe ta
   State_2671_Name = {
     Text = "Chưa Khai mở linh trí"
   },
-  State_2672_Desc = {
-    Text = "Mỗi đầu lượt, đặt trạng thái [Hạn chế] lên đội của tôi."
-  },
-  State_2672_Name = {
-    Text = "Hạn chế"
-  },
-  State_2672_WeaponDesc = {
-    Text = "Mỗi đầu lượt, đặt trạng thái [Hạn chế] lên đội của tôi."
-  },
   State_2674_Desc = {
     Text = "Trong vòng này tỷ lệ chí mạng tăng [Layer] %."
   },
@@ -8019,15 +8766,6 @@ Phe ta
   },
   State_2676_WeaponDesc = {
     Text = "Sau khi kích hoạt lệnh khóa, người trang bị nhận được 15% tỷ lệ chí mạng tạm thời. Nếu thương harming chí mạng hiện tại của người trang bị lớn hơn 80%, họ sẽ nhận thêm 15% tỷ lệ chí mạng tạm thời."
-  },
-  State_2677_Desc = {
-    Text = "Trong mỗi lượt, 3 lần đầu tiên chịu sát thương từ chủ động hoặc râu chạm sẽ giảm 75%."
-  },
-  State_2677_Name = {
-    Text = "\"Thân Xác Bất Diệt\""
-  },
-  State_2677_WeaponDesc = {
-    Text = "Trong mỗi lượt, 3 lần đầu tiên chịu sát thương từ chủ động hoặc râu chạm sẽ giảm 75%."
   },
   State_2679_Name = {
     Text = "Trạng thái@Chương 3_cảm ứng 7_Đánh dấu"
@@ -8138,10 +8876,10 @@ Phe ta
   State_2696_WeaponDesc = {
     Text = "Trạng thái @Chương mở đầu điên cuồng 0_1_2 đã kích hoạt"
   },
-  State_2698_Name = {
+  State_2698_Desc = {
     Text = "Bắt đầu lượt tiếp theo, sức tính toán +1"
   },
-  State_2699_Name = {
+  State_2699_Desc = {
     Text = "Bắt đầu lượt tiếp theo, sức tính toán +2"
   },
   State_2701_Desc = {
@@ -8243,13 +8981,6 @@ Phe ta
   State_2718_WeaponDesc = {
     Text = "Vào cuối lượt, người trang bị nhận được <WeaponEffect_Num:[StateArg1]> điểm điên cuồng, và nhận năng lượng chìa khóa bạc tương đương với mức sạc chìa khóa bạc của người trang bị."
   },
-  State_2720_Desc = {
-    Text = "Khi gây thương thực sự, giảm 10 điên cuồng của thân thể được đánh thức có điên cuồng cao nhất."
-  },
-  State_2720_Name = {Text = "Hư vô"},
-  State_2720_WeaponDesc = {
-    Text = "Khi gây thương thực sự, giảm 10 điên cuồng của thân thể được đánh thức có điên cuồng cao nhất."
-  },
   State_2721_Name = {
     Text = "Trạng thái@quan2_9 chiến đấu5 bong1"
   },
@@ -8276,13 +9007,6 @@ Phe ta
   },
   State_2726_Name = {
     Text = "<Rune_10_High:độc cấp cao>"
-  },
-  State_2727_Desc = {
-    Text = "Khi sắp chết, hồi phục 1 sức sống và loại bỏ trạng thái đó."
-  },
-  State_2727_Name = {Text = "Racine"},
-  State_2727_WeaponDesc = {
-    Text = "Khi sắp chết, hồi phục 1 sức sống và loại bỏ trạng thái đó."
   },
   State_2728_Desc = {
     Text = "Vào đầu lượt, với mỗi đồng minh khác, nhận được 1 lớp <ParcloseIconKeywords:rào cản>."
@@ -8315,7 +9039,7 @@ Phe ta
   State_2732_WeaponDesc = {
     Text = "Trạng thái@Mở đầu điên cuồng khởi tạo 0_2_3"
   },
-  State_2734_Name = {
+  State_2734_Desc = {
     Text = "Vào lượt tiếp theo, rút thêm +1 lá bài"
   },
   State_2735_Desc = {
@@ -8522,13 +9246,10 @@ Phe ta
     Text = "Ngay cả khi không ở trong vòng chơi siêu việt, mỗi vòng chơi cũng có thể kích hoạt hiệu ứng nhảy vọt một lần. Dung lượng không gian siêu việt tăng 2."
   },
   State_2785_Desc = {
-    Text = "Đội duy nhất: Khi người trang bị đánh ra <CardKeyWord:thẻ bài>, người trang bị nhận được 1 điểm <PowerIconKeywords:điên cuồng>. Khi <CardKeyWord:chiến đấu> bắt đầu, nhận được lượng <PowerIconKeywords:lực lượng> tương đương với <WeaponEffect_Num:[StateArg1]%> <CardKeyWord:sức tấn công> của người trang bị, nếu <CardKeyWord:giới vực> hiện tại là \"<CardKeyWord:biển sâu>\", nhận thêm <WeaponEffect_Num:[StateArg2]%> <CardKeyWord:thương tổn xúc tu>. Sau mỗi lượt tiếp theo, nhận được lượng <PowerIconKeywords:lực lượng> tương đương với <WeaponEffect_Num:[StateArg3]%> <CardKeyWord:sức tấn công> của người trang bị, nếu <CardKeyWord:giới vực> hiện tại là \"<CardKeyWord:biển sâu>\", nhận thêm <WeaponEffect_Num:[StateArg4]%> <CardKeyWord:thương tổn xúc tu>."
+    Text = "Đội duy nhất: Khi người trang bị đánh ra thẻ bài, người trang bị nhận được 1 điểm điên cuồng. Khi chiến đấu bắt đầu, nhận được lượng <PowerIconKeywords:lực lượng> tương đương với <WeaponEffect_Num:[StateArg1]%> sức tấn công của người trang bị, nếu giới vực hiện tại là \"biển sâu\", nhận thêm <WeaponEffect_Num:[StateArg2]%> <CardKeyWord:thương tổn xúc tu>. Sau mỗi lượt tiếp theo, nhận được lượng <PowerIconKeywords:lực lượng> tương đương với <WeaponEffect_Num:[StateArg3]%> sức tấn công của người trang bị, nếu giới vực hiện tại là \"biển sâu\", nhận thêm <WeaponEffect_Num:[StateArg4]%> <CardKeyWord:thương tổn xúc tu>."
   },
   State_2785_WeaponDesc = {
     Text = "Người trang bị đánh ra thẻ bài, người trang bị nhận được 1 điểm điên cuồng. Khi chiến đấu bắt đầu, nhận được <WeaponEffect_Num:[Power:DescArg1]> điểm <PowerIconKeywords:lực lượng>. Nếu giới vực hiện tại đang ở \"biển sâu\", nhận thêm <WeaponEffect_Num:[DescArg2]> điểm <CardKeyWord:thương tổn râu chạm>, sau đó mỗi lượt bắt đầu, nhận được <WeaponEffect_Num:[Power:DescArg3]> điểm <PowerIconKeywords:lực lượng>. Nếu giới vực hiện tại đang ở \"biển sâu\", nhận thêm <WeaponEffect_Num:[DescArg4]> điểm <CardKeyWord:thương tổn râu chạm>."
-  },
-  State_2786_Name = {
-    Text = "Đếm đá cuội nhuốm máu của sáng tạo"
   },
   State_2787_Desc = {
     Text = "Phục hồi sinh lực, trộn 1 lá [Hư Vô Kết Thúc] vào rác bài. Hiệu ứng vĩnh viễn, sau đó bị phá hủy."
@@ -8565,15 +9286,6 @@ Phe ta
   },
   State_2790_WeaponDesc = {
     Text = "Vào cuối lượt, bạn có thể chọn giữ lại [StateArg1] lá bài trong tay."
-  },
-  State_2792_Desc = {
-    Text = "Khi chiến đấu bắt đầu, tất cả đồng minh nhận được 3 lớp [Giáp Sáp]. Khi lượt bắt đầu, thêm một lá Bài Co Giật vào rút bài từ bộ bài của đội mình."
-  },
-  State_2792_Name = {
-    Text = "\"phu nhân sáp\""
-  },
-  State_2792_WeaponDesc = {
-    Text = "Khi chiến đấu bắt đầu, tất cả đồng minh nhận được 3 lớp [Giáp Sáp]. Khi lượt bắt đầu, thêm một lá Bài Co Giật vào rút bài từ bộ bài của đội mình."
   },
   State_2793_Desc = {
     Text = "Trạng thái@con mắt đá trong cơn hấp hối cuối cùng"
@@ -8634,12 +9346,6 @@ Phe ta
   },
   State_2804_Name = {
     Text = "Trạng thái@thử nghiệm pháo laser sát thương nổ"
-  },
-  State_2805_Desc = {
-    Text = "Vào cuối lượt, các đồng minh khác sẽ nhận thêm lực lượng"
-  },
-  State_2805_Name = {
-    Text = "\"Lửa Minh Triết\""
   },
   State_2807_Desc = {
     Text = "Vào đầu lượt, thêm một lá \"dù\" có [Arg1] Giữ mình vào tay, sau khi đánh ra 6 lá thẻ bài, tăng Giữ mình của tất cả các lá \"dù\" trong tay lên [Arg2]."
@@ -8710,10 +9416,10 @@ Phe ta
     Text = "Miễn dịch tạm thời với tăng sát thương"
   },
   State_2823_Desc = {
-    Text = "Đội duy nhất: Khi chiến đấu bắt đầu, gây 2 lớp <VulnerabilityIconKeywords:Trọng thương> lên kẻ địch hàng đầu. Khi lượt bắt đầu, kẻ địch đang ở trạng thái Trọng thương mất <WeaponEffect_Num:[StateArg1]%> Tấn công của Người trang bị dưới dạng <PowerIconKeywords:Sức mạnh> tạm thời. Nếu Cõi hiện tại là \"Huyết Nhục\", sau khi Người trang bị tung \"Bùng nổ\", Dung hợp Phôi thai +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Đội duy nhất: Khi chiến đấu bắt đầu, áp lên kẻ địch hàng trước 2 lớp <VulnerabilityIconKeywords:Trọng thương>. Khi lượt bắt đầu, kẻ địch đang ở trạng thái Trọng thương mất đi lượng <WeaponEffect_Num:[StateArg1]%> Tấn công của Người trang bị dưới dạng <PowerIconKeywords:sức mạnh> tạm thời. Nếu Cõi hiện tại là \"Huyết Nhục\", sau khi Người trang bị giải phóng \"Bùng nổ\", <EmbryoFusionIconKeywords:Dung hợp Phôi thai> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2823_WeaponDesc = {
-    Text = "Khi chiến đấu bắt đầu, gây 2 lớp <VulnerabilityIconKeywords:Trọng thương> lên kẻ địch hàng đầu. Khi lượt bắt đầu, kẻ địch đang ở trạng thái Trọng thương mất <WeaponEffect_Num:[Power:DescArg1]> điểm <PowerIconKeywords:Sức mạnh> tạm thời. Nếu Cõi hiện tại là \"Huyết Nhục\", sau khi Người trang bị tung \"Bùng nổ\", Dung hợp Phôi thai +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Khi chiến đấu bắt đầu, áp lên kẻ địch hàng trước 2 lớp <VulnerabilityIconKeywords:Trọng thương>. Khi lượt bắt đầu, kẻ địch đang ở trạng thái Trọng thương mất đi <WeaponEffect_Num:[Power:DescArg1]> điểm <PowerIconKeywords:sức mạnh> tạm thời. Nếu Cõi hiện tại là \"Huyết Nhục\", sau khi Người trang bị giải phóng \"Bùng nổ\", <EmbryoFusionIconKeywords:Dung hợp Phôi thai> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2825_Desc = {
     Text = "Giới hạn khe cắm thẻ quái vật siêu việt"
@@ -8735,12 +9441,6 @@ Phe ta
   },
   State_2827_Name = {
     Text = "<CardKeyWord:nâng cấp>"
-  },
-  State_2829_Desc = {
-    Text = "Khi gây thương thực tế, nhận được [Layer] điểm lực lượng."
-  },
-  State_2829_Name = {
-    Text = "\"tính cách hỗn loạn\""
   },
   State_2830_Desc = {
     Text = "Mỗi khi có một thân thể được đánh thức thuộc nghề nghiệp [biển sâu], toàn đội sẽ tăng máu tối đa (chưa hoàn thành), phòng thủ, và tấn công lên 50%"
@@ -8826,13 +9526,6 @@ Phe ta
   State_2853_Desc = {
     Text = "Số lượng ghế nghỉ thoải mái của sáng tạo"
   },
-  State_2854_Desc = {
-    Text = "Sau khi chết, không cung cấp điên cuồng cho thân thể được đánh thức."
-  },
-  State_2854_Name = {Text = "ích kỷ"},
-  State_2854_WeaponDesc = {
-    Text = "Sau khi chết, không cung cấp điên cuồng cho thân thể được đánh thức."
-  },
   State_2855_Desc = {
     Text = "Thương từ thẻ đánh tăng [StateArg1]%, kéo dài [Layer] lượt."
   },
@@ -8869,7 +9562,7 @@ Phe ta
   State_2860_WeaponDesc = {
     Text = "Khi rút, giảm 10% sức sống tối đa của bản thân. Sau khi sử dụng, tăng 100% thương harming chí mạng cho tất cả thân thể được đánh thức trong lượt này. Không thể bán."
   },
-  State_2861_Name = {
+  State_2861_Desc = {
     Text = "(còn lại:[Layer])"
   },
   State_2862_Desc = {
@@ -8897,20 +9590,20 @@ Phe ta
     Text = "Bắt đầu lượt tiếp theo nhận được lá chắn bằng với sức sống đã mất trong lượt trước."
   },
   State_2866_Desc = {
-    Text = "Đội duy nhất: Kích tước tay tối đa +2, vào cuối lượt nhận được năng lượng chìa khóa bạc tương đương với <WeaponEffect_Num:[StateArg1]%> sạc năng lượng chìa khóa bạc của người trang bị. Mỗi lần phát động mật lệnh, tất cả các thể thức tỉnh nhận được <WeaponEffect_Num:[StateArg2]> điểm điên cuồng, nếu cõi hiện tại là\"Huyết Nhục\", còn làm dung hợp phôi thai <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Đội duy nhất: Kích tước tay tối đa +2, cuối lượt nhận được Năng lượng chìa khóa bạc bằng <WeaponEffect_Num:[StateArg1]%> Sạc năng lượng chìa khóa bạc của Người trang bị. Mỗi lần giải phóng Mật lệnh, tất cả Thể thức tỉnh nhận được <WeaponEffect_Num:[StateArg2]> điểm điên cuồng. Nếu Cõi hiện tại là \"Huyết Nhục\", còn khiến <EmbryoFusionIconKeywords:Dung hợp Phôi thai> <WeaponEffect_Num:+[Blood:StateArg3]> ."
   },
   State_2866_WeaponDesc = {
-    Text = "Kích tước tay tối đa +2, khi kết thúc lượt nhận <WeaponEffect_Num:[DescArg1]> điểm Năng lượng chìa khóa bạc. Mỗi lần kích hoạt Mật lệnh, tất cả Thể thức tỉnh nhận <WeaponEffect_Num:[StateArg2]> điểm Điên loạn, nếu Cõi hiện tại là \"Huyết Nhục\", còn khiến Dung hợp Phôi thai <WeaponEffect_Num:+[Blood:StateArg3]> ."
+    Text = "Kích tước tay tối đa +2, cuối lượt nhận được <WeaponEffect_Num:[DescArg1]> điểm Năng lượng chìa khóa bạc. Mỗi lần giải phóng Mật lệnh, tất cả Thể thức tỉnh nhận được <WeaponEffect_Num:[StateArg2]> điểm điên cuồng. Nếu Cõi hiện tại là \"Huyết Nhục\", còn khiến <EmbryoFusionIconKeywords:Dung hợp Phôi thai> <WeaponEffect_Num:+[Blood:StateArg3]> ."
   },
   State_2868_Desc = {
     Text = "Vào cuối lượt, mỗi thẻ bài chưa sử dụng sẽ khiến tất cả các thân thể được đánh thức nhận được 2 điên cuồng."
   },
   State_2871_Desc = {
-    Text = "Khi sức sống dưới 50% ([StateArg1]), gọi ra một tam giác rỗng có sức sống tương đương"
+    Text = "Sinh lực dưới 50%([StateArg1]) gọi 1 Tam Giác rỗng rỗng có Sinh lực tương đương"
   },
   State_2871_Name = {Text = "gọi"},
   State_2871_WeaponDesc = {
-    Text = "Khi sức sống dưới 50% ([StateArg1]), gọi ra một tam giác rỗng có sức sống tương đương"
+    Text = "Sinh lực dưới 50%([StateArg1]) gọi 1 Tam Giác rỗng rỗng có Sinh lực tương đương"
   },
   State_2874_Desc = {
     Text = "Thân thể được đánh thức khi bị Săn Đầu Lâu chú ý, sử dụng thẻ bài của nó có thể rút thêm 2 thẻ bài."
@@ -8933,15 +9626,6 @@ Phe ta
   State_2877_Name = {
     Text = "quyền đặc biệt đón khách"
   },
-  State_2878_Desc = {
-    Text = "Tăng số lần gây thương lên 1, nhưng giảm 25% sát thương."
-  },
-  State_2878_Name = {
-    Text = "Điên cuồng"
-  },
-  State_2878_WeaponDesc = {
-    Text = "Tăng số lần gây thương lên 1, nhưng giảm 25% sát thương."
-  },
   State_2879_Name = {
     Text = "Slime Ngọt"
   },
@@ -8963,7 +9647,7 @@ Phe ta
   State_2883_WeaponDesc = {
     Text = "Sau khi Người trang bị gây Sát thương chủ động, có <WeaponEffect_Num:[StateArg1]%> xác suất Rút 1 thẻ lệnh của Người trang bị và giảm Giá trị Điểm tính toán của nó xuống 1. hiệu ứng này chỉ có hiệu lực 1 lần trong một lượt."
   },
-  State_2884_Name = {
+  State_2884_Desc = {
     Text = "Gây thương là <PunctureDamagewords:thương xuyên thủng>. Giảm 1 tiêu thụ sức tính toán của 1 lá bài có sức tính toán cao nhất trong tay"
   },
   State_2885_Name = {
@@ -8984,17 +9668,8 @@ Phe ta
   State_2888_WeaponDesc = {
     Text = "Tiêu thụ bài trên tay phôi thai, kích hoạt hiệu ứng nuốt chửng mạnh mẽ."
   },
-  State_2889_Name = {
+  State_2889_Desc = {
     Text = "Chọn một thân thể được đánh thức để nhận <Energy:[DescArg1]> điểm Điên Cuồng"
-  },
-  State_2890_Desc = {
-    Text = "Khi chiến đấu bắt đầu, gây 1 lớp yếu đuối cho đội của tôi."
-  },
-  State_2890_Name = {
-    Text = "Xuyên giáp"
-  },
-  State_2890_WeaponDesc = {
-    Text = "Khi chiến đấu bắt đầu, gây 1 lớp yếu đuối cho đội của tôi."
   },
   State_2891_Name = {
     Text = "Nâng cao hồi phục mở đầu điên cuồng"
@@ -9068,12 +9743,6 @@ Phe ta
   State_2905_WeaponDesc = {
     Text = "Khi người sử dụng kích hoạt \"điên cuồng bùng nổ\", lượng lá chắn tạo ra tăng <WeaponEffect_Num:[StateArg2]%>. Sau khi người sử dụng giải phóng \"điên cuồng bùng nổ\", nhận được [Power:DescArg1] sức mạnh tạm thời <PowerIconKeywords:sức mạnh>. Nếu đội của chúng ta đang ở trạng thái <FragileIconKeywords:mong manh>, hiệu ứng sẽ gấp đôi."
   },
-  State_2906_Desc = {
-    Text = "Sau khi gây ra thương thực tế, đội tôi tạm thời mất [Layer] điểm lực lượng."
-  },
-  State_2906_Name = {
-    Text = "Chích điện"
-  },
   State_2909_Desc = {
     Text = "Có [Layer] điểm điên cuồng. Nếu điên cuồng lớn hơn hoặc bằng 5, ý định trở thành \"Bữa tiệc điên rồ của xác chết biến dạng\", sau khi điên cuồng giảm xuống, ý định sẽ khôi phục."
   },
@@ -9116,15 +9785,6 @@ Phe ta
   State_2913_WeaponDesc = {
     Text = "Khi trận chiến bắt đầu, áp dụng yếu đuối lên bản thân trong 3 lượt."
   },
-  State_2914_Desc = {
-    Text = "Khi sức sống dưới 50%, ý định sẽ thay đổi thành gọi một [Tam giác Rỗng rỗng Trung] có sức sống tương đương."
-  },
-  State_2914_Name = {
-    Text = "Phân hạch"
-  },
-  State_2914_WeaponDesc = {
-    Text = "Khi sức sống dưới 50%, ý định sẽ thay đổi thành gọi một [Tam giác Rỗng rỗng Trung] có sức sống tương đương."
-  },
   State_2915_Desc = {
     Text = "Tăng số lượt sát thương của \"nỗi hận dài dằng dặc\" thêm [Layer] lần."
   },
@@ -9139,15 +9799,6 @@ Phe ta
   },
   State_2917_Name = {
     Text = "Trạng thái @chìa khóa bạc ảo mộng: Tính toán"
-  },
-  State_2918_Desc = {
-    Text = "Giảm 99% thương nhận phải. Sau khi nhận sát thương chủ động, loại bỏ 1 lớp; đầu mỗi lượt phục hồi về 3 lớp."
-  },
-  State_2918_Name = {
-    Text = "\"Thân Xác Bất Diệt\""
-  },
-  State_2918_WeaponDesc = {
-    Text = "Giảm 99% thương nhận phải. Sau khi nhận sát thương chủ động, loại bỏ 1 lớp; đầu mỗi lượt phục hồi về 3 lớp."
   },
   State_2919_Desc = {
     Text = "Trạng thái @hình ảnh ngọc bích xanh lục sớm"
@@ -9183,10 +9834,10 @@ Phe ta
     Text = "Trạng thái @lời nguyền cuồng ngôn thay đổi"
   },
   State_2929_Desc = {
-    Text = "Đội duy nhất: Mỗi lần Người trang bị gây 1 lần thương, có <WeaponEffect_Num:[StateArg3]%> xác suất khiến Người trang bị nhận 2% Sát thương bạo kích tạm thời. Sau khi Người trang bị kích hoạt Bùng nổ, gây 3 lần Sát thương chủ động tương đương <WeaponEffect_Num:[StateArg1]%> Tấn Công của Người trang bị lên kẻ thù ngẫu nhiên. Nếu Cõi hiện tại là \"Huyết Nhục\", mỗi lần Người trang bị Nuốt chửng một Phôi thai, khiến Dung hợp Phôi thai +<WeaponEffect_Num:[Blood:StateArg2]> ."
+    Text = "Đội duy nhất: Mỗi lần Người trang bị gây ra 1 lần sát thương, có <WeaponEffect_Num:[StateArg3]%> xác suất khiến Người trang bị nhận được 2% Sát thương chí mạng tạm thời. Sau khi Người trang bị giải phóng Bùng nổ, gây ra 3 lần Sát thương chủ động bằng <WeaponEffect_Num:[StateArg1]%> Tấn công của Người trang bị lên kẻ địch ngẫu nhiên. Nếu Cõi hiện tại là \"Huyết Nhục\", mỗi lần Người trang bị Nuốt chửng một Phôi thai, <EmbryoFusionIconKeywords:Dung hợp Phôi thai> +<WeaponEffect_Num:[Blood:StateArg2]> ."
   },
   State_2929_WeaponDesc = {
-    Text = "Mỗi lần Người trang bị gây 1 lần thương, có <WeaponEffect_Num:[StateArg3]%> xác suất khiến Người trang bị nhận 2% Sát thương bạo kích tạm thời. Sau khi Người trang bị kích hoạt Bùng nổ, gây 3 lần [DescArg1] điểm Sát thương chủ động lên kẻ thù ngẫu nhiên. Nếu Cõi hiện tại là \"Huyết Nhục\", mỗi lần Người trang bị Nuốt chửng một Phôi thai, khiến Dung hợp Phôi thai +<WeaponEffect_Num:[Blood:StateArg2]> ."
+    Text = "Mỗi lần Người trang bị gây ra 1 lần sát thương, có <WeaponEffect_Num:[StateArg3]%> xác suất khiến Người trang bị nhận được 2% Sát thương chí mạng tạm thời. Sau khi Người trang bị giải phóng Bùng nổ, gây ra 3 lần Sát thương chủ động [DescArg1] điểm lên kẻ địch ngẫu nhiên. Nếu Cõi hiện tại là \"Huyết Nhục\", mỗi lần Người trang bị Nuốt chửng một Phôi thai, <EmbryoFusionIconKeywords:Dung hợp Phôi thai> +<WeaponEffect_Num:[Blood:StateArg2]> ."
   },
   State_2930_Name = {
     Text = "Trạng thái @George@ khi chết sẽ được tăng lực lượng"
@@ -9201,7 +9852,7 @@ Phe ta
     Text = "Trang sức song sinh xoắn trắng"
   },
   State_2933_WeaponDesc = {
-    Text = "Khi lượt chẵn bắt đầu, thêm một lá 「Phòng thủ」 được tăng cường bởi 「Hư vô」 và tiêu thụ từ người mang trang bị vào bộ bài trên tay."
+    Text = "Khi lượt chẵn bắt đầu, thêm một lá \"Phòng thủ\" được tăng cường bởi \"Hư vô\" và tiêu thụ từ người mang trang bị vào bộ bài trên tay."
   },
   State_2934_Desc = {
     Text = "Tăng Sát Thương chủ động và thương tổn xúc tu nhận vào thêm [DescArg1] %."
@@ -9238,15 +9889,6 @@ Phe ta
   },
   State_2942_Name = {
     Text = "Cứu hộ chiến trường"
-  },
-  State_2946_Desc = {
-    Text = "Liên kích điên cuồng nhận được lượng lá chắn cực cao."
-  },
-  State_2946_Name = {
-    Text = "\"pháo đài bất động\""
-  },
-  State_2946_WeaponDesc = {
-    Text = "Liên kích điên cuồng nhận được lượng lá chắn cực cao."
   },
   State_2947_Name = {Text = "Hòa tan 2"},
   State_2948_Desc = {
@@ -9293,15 +9935,6 @@ Phe ta
   },
   State_2956_WeaponDesc = {
     Text = "Mỗi lần chịu thương, tất cả thân thể được đánh thức nhận được [StateArg1] điểm điên cuồng."
-  },
-  State_2957_Desc = {
-    Text = "Sau khi chết, gọi ra một bản sao có 1/3 sức sống tại chỗ [Tam giác Rỗng rỗng]"
-  },
-  State_2957_Name = {
-    Text = "rỗng rỗng"
-  },
-  State_2957_WeaponDesc = {
-    Text = "Sau khi chết, gọi ra một bản sao có 1/3 sức sống tại chỗ [Tam giác Rỗng rỗng]"
   },
   State_2960_Desc = {
     Text = "Trong lượt chẵn, khi sức tính toán của bạn là 0, bạn sẽ nhận được 2 sức tính toán."
@@ -9545,15 +10178,6 @@ Phe ta
   State_3015_WeaponDesc = {
     Text = "Trạng thái @giáp sáp đội ta"
   },
-  State_3016_Desc = {
-    Text = "Quái vật được triệu hồi có sức sống tăng gấp đôi."
-  },
-  State_3016_Name = {
-    Text = "\"sự xấu hổ tràn ngập\""
-  },
-  State_3016_WeaponDesc = {
-    Text = "Quái vật được triệu hồi có sức sống tăng gấp đôi."
-  },
   State_3017_Name = {
     Text = "Trạng thái @ lời nguyền điên cuồng"
   },
@@ -9571,15 +10195,6 @@ Phe ta
   },
   State_3019_WeaponDesc = {
     Text = "Cứ mỗi 10 dấu đen tiêu thụ hồi phục 1% sức sống"
-  },
-  State_3020_Desc = {
-    Text = "Nếu đã bị thương trong lượt trước, bắt đầu lượt với 1 lượt kháng hiệu ứng."
-  },
-  State_3020_Name = {
-    Text = "thích ứng"
-  },
-  State_3020_WeaponDesc = {
-    Text = "Nếu đã bị thương trong lượt trước, bắt đầu lượt với 1 lượt kháng hiệu ứng."
   },
   State_3021_Desc = {
     Text = "Nhận 1 sức tính toán vào đầu lượt."
@@ -9659,29 +10274,11 @@ Phe ta
   State_30369_Name = {
     Text = "Kích tước tay tối đa"
   },
-  State_3036_Desc = {
-    Text = "Hiệu ứng suy yếu và yếu đuối tăng từ 33% lên 50%."
-  },
-  State_3036_Name = {
-    Text = "\"dư âm diệt vong\""
-  },
-  State_3036_WeaponDesc = {
-    Text = "Hiệu ứng suy yếu và yếu đuối tăng từ 33% lên 50%."
-  },
   State_3038_Desc = {
     Text = "Đội duy nhất: Sau khi giải phóng lệnh khóa, người trang bị nhận được <WeaponEffect_Num:[StateArg1]> sức mạnh điên cuồng."
   },
   State_3038_WeaponDesc = {
     Text = "Sau khi giải phóng lệnh khóa, người trang bị nhận được <WeaponEffect_Num:[StateArg1]> sự điên cuồng."
-  },
-  State_3040_Desc = {
-    Text = "Mỗi đầu lượt, gây [Layer] lớp [hạn chế] cho đội của tôi."
-  },
-  State_3040_Name = {
-    Text = "Hạn chế"
-  },
-  State_3040_WeaponDesc = {
-    Text = "Mỗi đầu lượt, gây [Layer] lớp [hạn chế] cho đội của tôi."
   },
   State_3041_Desc = {
     Text = "Được giữ vĩnh viễn trong bộ bài."
@@ -9691,15 +10288,6 @@ Phe ta
   },
   State_3042_Desc = {
     Text = "Mỗi lần gây thương, nhận được [Arg1] sức mạnh trong lượt này, tối đa 3 lần. Khi đạt mức tối đa, hiệu ứng sẽ tăng gấp đôi."
-  },
-  State_3043_Desc = {
-    Text = "Số lượt chẵn, giảm 50% sát thương nhận vào, tăng 33% sát thương gây ra."
-  },
-  State_3043_Name = {
-    Text = "Biến đổi"
-  },
-  State_3043_WeaponDesc = {
-    Text = "Số lượt chẵn, giảm 50% sát thương nhận vào, tăng 33% sát thương gây ra."
   },
   State_3045_Desc = {
     Text = "Sau khi giải phóng cơn thịnh nộ bùng phát, thân thể được đánh thức tương ứng nhận được 20 điểm điên cuồng."
@@ -9732,31 +10320,8 @@ Phe ta
   State_3049_WeaponDesc = {
     Text = "Tăng số lần sát thương trong đòn tấn công tiếp theo của George lên 1."
   },
-  State_3050_Desc = {
-    Text = "Khi trận đấu bắt đầu, trộn 1 lá [Cơn co giật] vào rút bài từ bộ bài."
-  },
-  State_3050_Name = {Text = "Sốc"},
-  State_3050_WeaponDesc = {
-    Text = "Khi trận đấu bắt đầu, trộn 1 lá [Cơn co giật] vào rút bài từ bộ bài."
-  },
-  State_3051_Desc = {
-    Text = "Khi gây thương không bị chặn, sẽ trộn một lá Khóc thét vào rút bài từ bộ bài."
-  },
-  State_3051_Name = {
-    Text = "lòng tham của giọt sáp cháy"
-  },
-  State_3051_WeaponDesc = {
-    Text = "Khi gây thương thực tế, sẽ trộn một lá Khóc thét vào rút bài từ bộ bài."
-  },
   State_3054_Name = {
     Text = "Trạng thái@sốc nguyền rủa"
-  },
-  State_3055_Desc = {
-    Text = "Khi chiến đấu bắt đầu, gây 1 lớp yếu đuối cho đội của tôi."
-  },
-  State_3055_Name = {Text = "Qua thấu"},
-  State_3055_WeaponDesc = {
-    Text = "Khi chiến đấu bắt đầu, gây 1 lớp yếu đuối cho đội của tôi."
   },
   State_3056_Desc = {
     Text = "Khi kết thúc lượt, loại bỏ 1 lớp yếu đuối và tăng sát thương."
@@ -9776,21 +10341,6 @@ Phe ta
   },
   State_3060_WeaponDesc = {
     Text = "Đầu lượt tới, rút [Layer] lá bài."
-  },
-  State_3063_Desc = {
-    Text = "Mỗi lần gây thương thực tế, thêm [Layer] trúng độc."
-  },
-  State_3063_Name = {
-    Text = "Độc tố"
-  },
-  State_3064_Desc = {
-    Text = "Chịu số tầng thương tương ứng trước khi đánh ra thẻ bài. Kết thúc lượt, giải trừ."
-  },
-  State_3064_Name = {
-    Text = "Hạn chế"
-  },
-  State_3064_WeaponDesc = {
-    Text = "Chịu số tầng thương tương ứng trước khi đánh ra thẻ bài. Kết thúc lượt, giải trừ."
   },
   State_3065_Name = {
     Text = "Trạng thái@lễ vật của quá khứ 2"
@@ -9814,7 +10364,7 @@ Phe ta
     Text = "Đội duy nhất: \"Đánh\" của người trang bị khiến mục tiêu mất <WeaponEffect_Num:[StateArg1]%> <PowerIconKeywords:lực lượng> tạm thời tương đương với sức tấn công của người trang bị. Hiệu ứng này chỉ có thể kích hoạt tối đa 3 lần trong một lượt."
   },
   State_3070_WeaponDesc = {
-    Text = "Kẻ sử dụng \"đánh\" làm giảm tạm thời <WeaponEffect_Num:[Power:DescArg1]> điểm <PowerIconKeywords:lực lượng> của mục tiêu địch. Hiệu ứng này có thể kích hoạt tối đa 3 lần trong một lượt."
+    Text = "Kẻ sử dụng \"đánh\" làm giảm tạm thời <WeaponEffect_Num:[Power:DescArg1]> điểm <ExhaustionIconKeywords:lực lượng> của mục tiêu địch. Hiệu ứng này có thể kích hoạt tối đa 3 lần trong một lượt."
   },
   State_3071_Desc = {
     Text = "Đội duy nhất: Sau khi kích hoạt \"phòng thủ\" của người mang trang bị, nhận được <WeaponEffect_Num:[StateArg1]%> sức tấn công của người mang trang bị dưới dạng <PowerIconKeywords:lực lượng> tạm thời."
@@ -9877,7 +10427,7 @@ Phe ta
     Text = "<Rune_13_High:cao cấp dịch chuyển>"
   },
   State_3084_WeaponDesc = {
-    Text = "Đánh ra sau đó tiêu thụ, nhưng sẽ đưa [StateArg1] lá tạm thời vào không gian siêu việt."
+    Text = "Tiêu hao sau khi chơi, nhưng sẽ đặt [StateArg1] Bản gốc tạm thời vào Khoảng không gian siêu việt."
   },
   State_3087_Desc = {
     Text = "Sát thương từ lá bài tăng [Layer] %."
@@ -9897,7 +10447,7 @@ Phe ta
   State_3088_WeaponDesc = {
     Text = "Thương chủ động nhận phải tăng [Layer]. Mỗi lần nhận thương, vết loét sẽ rỗng rỗng và mở rộng, hồi phục vào đầu lượt."
   },
-  State_3092_Name = {
+  State_3092_Desc = {
     Text = "Nếu là trận chiến với thủ lĩnh, tất cả thức tỉnh giả nhận được 30 điểm điên cuồng và giải trừ trạng thái phong ấn"
   },
   State_3093_Name = {
@@ -9958,18 +10508,6 @@ Phe ta
   State_3108_WeaponDesc = {
     Text = "Sau khi bắt đầu lượt chẵn, nhận được 1 điểm năng lực tính toán."
   },
-  State_3109_Name = {
-    Text = "Trạng thái @ Chương 4 cảm ứng @ sức tính toán giảm 1"
-  },
-  State_3109_WeaponDesc = {
-    Text = "\"Quà đáp lại ngây thơ\" giảm 1 tiêu thụ sức tính toán"
-  },
-  State_3110_Name = {
-    Text = "Trạng thái @ Chương 4 cảm ứng @ sức tính toán giảm 1"
-  },
-  State_3110_WeaponDesc = {
-    Text = "\"Quà đáp lại ngây thơ\" giảm 1 tiêu thụ sức tính toán"
-  },
   State_3111_Desc = {
     Text = "Vào đầu lượt tiếp theo, chuyển đổi lá chắn còn lại thành gấp đôi sức sống"
   },
@@ -9986,13 +10524,13 @@ Phe ta
     Text = "Người trang bị gây ra ngộ độc tăng <WeaponEffect_Num:[StateArg3]%>. Sau khi người trang bị phát động bùng nổ, hồi phục <WeaponEffect_Num:[Heal:DescArg1]> điểm sinh lực, mỗi 1 điểm điểm tính toán còn lại sẽ hồi phục thêm <WeaponEffect_Num:[Heal:DescArg2]> điểm sinh lực."
   },
   State_3113_Desc = {
-    Text = "Trạng thái@Chương mở đầu điên cuồng 0_1_4"
+    Text = "Trạng thái@Chương mở đầu điên cuồng 0_1_4__「仅开发用」"
   },
   State_3113_Name = {
-    Text = "Trạng thái@Chương mở đầu điên cuồng 0_1_4"
+    Text = "Trạng thái@Chương mở đầu điên cuồng 0_1_4__「仅开发用」"
   },
   State_3113_WeaponDesc = {
-    Text = "Trạng thái@Chương mở đầu điên cuồng 0_1_4"
+    Text = "Trạng thái@Chương mở đầu điên cuồng 0_1_4__「仅开发用」"
   },
   State_3114_Desc = {
     Text = "Trạng thái@Phần mở đầu điên cuồng 0_1_2"
@@ -10031,7 +10569,7 @@ Phe ta
     Text = "[Phòng thủ] nhận được [Arg1] lượt phản công."
   },
   State_3121_Desc = {
-    Text = "Nếu ý định của kẻ địch không phải là tấn công, sau khi gây thương tổn chủ động hoặc thương tổn xúc tu, sẽ thêm chảy máu tương đương với một nửa số lớp thương."
+    Text = "Nếu ý định của kẻ địch không phải là tấn công, sau khi gây sát thương chủ động hoặc thương tổn xúc tu lên hắn, kèm thêm Chảy máu tương đương một nửa sát thương."
   },
   State_3123_Desc = {
     Text = "Đội duy nhất: <RetaliateIconKeywords: Phản công> do người trang bị gây ra tăng <WeaponEffect_Num:[StateArg3]%>. Mỗi khi bị tấn công 1 lần, nhận được <WeaponEffect_Num:[StateArg1]%> <PowerIconKeywords:lực lượng> tạm thời tương đương với sức tấn công của người trang bị. Sau khi người trang bị sử dụng cơn thịnh nộ bùng phát, nhận được <WeaponEffect_Num:[StateArg2]%><RetaliateIconKeywords: phản công> tương đương với sức tấn công của người trang bị."
@@ -10094,14 +10632,8 @@ Phe ta
   State_3140_Desc = {
     Text = "Khi bắt đầu chiến đấu, đặt \"ảo giác\" vào không gian siêu việt, cho đến khi không gian siêu việt của bạn đạt 4 lá."
   },
-  State_3143_Desc = {
-    Text = "Khi gây thương thực tế, khiến đội của tôi mất [Layer] lực lượng."
-  },
-  State_3143_Name = {
-    Text = "chích điện"
-  },
-  State_3144_Name = {
-    Text = "Đội của chúng tôi giảm một nửa lớp \"trúng độc\" và \"chảy máu\""
+  State_3144_Desc = {
+    Text = "Số lớp Ngộ độc và Chảy máu của đội ta giảm một nửa"
   },
   State_3145_Desc = {
     Text = "Trong [Layer] lượt, không thể sử dụng thẻ bài."
@@ -10127,12 +10659,6 @@ Phe ta
   State_3149_WeaponDesc = {
     Text = "Mọi sát thương nhận vào tăng 50%."
   },
-  State_3150_Desc = {
-    Text = "Sau khi bị tấn công 3 lần trong một vòng, nhận 1 lớp tạm thời <MadnessColour:điên rồ>."
-  },
-  State_3150_Name = {
-    Text = "\"nỗi đau ngọt ngào\""
-  },
   State_3151_Desc = {
     Text = "Nhặt được sẽ nhận vĩnh viễn [Arg1] điểm lực lượng."
   },
@@ -10144,16 +10670,6 @@ Phe ta
   },
   State_3153_Name = {
     Text = "Trạng thái @lời nguyền loạn trí hoàn lại"
-  },
-  State_3154_Name = {
-    Text = "Tỉ lệ chí mạng"
-  },
-  State_3155_Desc = {
-    Text = "Mỗi lượt phục hồi 10% sức sống đã mất."
-  },
-  State_3155_Name = {Text = "Y tế"},
-  State_3155_WeaponDesc = {
-    Text = "Mỗi lượt phục hồi 10% sức sống đã mất."
   },
   State_3156_Desc = {
     Text = "Mỗi vòng, đoạn thương đầu tiên nhận phải sẽ tăng lên 5 lần."
@@ -10185,7 +10701,7 @@ Phe ta
   State_3165_Name = {
     Text = "Kẻ lẩn trốn Khởi Linh 3"
   },
-  State_3166_Name = {
+  State_3166_Desc = {
     Text = "Cuộc chiến này đã được kích hoạt"
   },
   State_3168_Desc = {
@@ -10208,12 +10724,6 @@ Phe ta
   },
   State_3171_Name = {
     Text = "Trạng thái@vòng 2_1 chiến đấu 3 bong bóng 1"
-  },
-  State_3172_Desc = {
-    Text = "Mỗi lần gây sát thương, nhận được [StateArg1] điểm lực lượng tạm thời, tối đa [StateArg2] lần. Khi số lớp đầy, hiệu ứng tăng gấp đôi."
-  },
-  State_3172_Name = {
-    Text = "Đá cuội ánh máu sáng tạo"
   },
   State_3174_Desc = {
     Text = "Giảm sức sống 30%."
@@ -10274,9 +10784,6 @@ Phe ta
   },
   State_3180_Name = {
     Text = "Trạng thái @Chìa Khóa Bạc Mộng Ảo: Chữa trị chí mạng"
-  },
-  State_3181_Name = {
-    Text = "Tỉ lệ chí mạng"
   },
   State_3183_Desc = {
     Text = "Trong lượt này, sát thương chí mạng tăng [Layer]%."
@@ -10470,18 +10977,6 @@ Phe ta
   State_3232_WeaponDesc = {
     Text = "Trạng thái@quái vật siêu việt khe cắm bộ kích hoạt"
   },
-  State_3234_Desc = {
-    Text = "Khi bắt đầu chiến đấu, nhận được 3 lực lượng, và nhận thêm 5 sát thương mỗi lần chịu đòn."
-  },
-  State_3234_Name = {
-    Text = "Lưng dựa vào nước"
-  },
-  State_3235_Desc = {
-    Text = "Khi trận chiến bắt đầu, nhận được [Layer] lực lượng, nhưng mỗi lần bị thương sẽ tăng 5."
-  },
-  State_3235_Name = {
-    Text = "Lưng dựa vào nước"
-  },
   State_3236_Desc = {
     Text = "Sau khi đánh ra, các thân thể được đánh thức khác nhận được [StateArg1] điên cuồng."
   },
@@ -10509,8 +11004,8 @@ Phe ta
   State_3239_WeaponDesc = {
     Text = "Tăng [Layer] điểm sức tấn công."
   },
-  State_3242_Name = {
-    Text = "Đặt 2 lá<DerivativeCardKeywords_4:「cảm hứng」>vào rút bài từ bộ bài"
+  State_3242_Desc = {
+    Text = "Đặt 2 lá<DerivativeCardKeywords_4:\"cảm hứng\">vào rút bài từ bộ bài"
   },
   State_3243_Desc = {
     Text = "Sức mạnh tính toán của thẻ bài tăng lên"
@@ -10520,22 +11015,6 @@ Phe ta
   },
   State_3243_WeaponDesc = {
     Text = "Sức mạnh tính toán của thẻ bài tăng lên"
-  },
-  State_3244_Desc = {
-    Text = "Quái vật được triệu hồi có sức sống tăng gấp đôi."
-  },
-  State_3244_Name = {
-    Text = "\"sự xấu hổ tràn ngập\""
-  },
-  State_3244_WeaponDesc = {
-    Text = "Quái vật được triệu hồi có sức sống tăng gấp đôi."
-  },
-  State_3245_Desc = {
-    Text = "Khi chiến đấu bắt đầu, tỷ lệ chí mạng của đội ta giảm 30%, nhưng thương chí mạng tăng 30%."
-  },
-  State_3245_Name = {Text = "ức chế"},
-  State_3245_WeaponDesc = {
-    Text = "Khi chiến đấu bắt đầu, tỷ lệ chí mạng của đội ta giảm 30%, nhưng thương chí mạng tăng 30%."
   },
   State_3246_Desc = {
     Text = "Khi trận chiến bắt đầu, sức sống của kẻ địch thông thường tăng 30%, sau khi chiến thắng, cung cấp thêm 25 dấu đen."
@@ -10554,15 +11033,6 @@ Phe ta
   },
   State_3247_WeaponDesc = {
     Text = "[cơn thịnh nộ bùng phát] làm giảm tiêu thụ sức tính toán của tất cả các lá bài trong tay đi 1."
-  },
-  State_3249_Desc = {
-    Text = "Các đồng đội khác nhận 1 lớp <MadnessColour:điên rồ>, giải trừ sau khi bản thân chết."
-  },
-  State_3249_Name = {
-    Text = "Bồn chồn"
-  },
-  State_3249_WeaponDesc = {
-    Text = "Các đồng minh khác nhận được 1 lớp điên rồ, và sẽ được gỡ bỏ sau khi bản thân tử vong."
   },
   State_3250_Desc = {
     Text = "Sau khi chiến đấu kết thúc vẫn được giữ lại trong bộ bài, nhưng sẽ bị xóa vĩnh viễn sau khi chơi hoặc bị tiêu thụ."
@@ -10618,15 +11088,6 @@ Phe ta
   State_3260_WeaponDesc = {
     Text = "Khi siêu việt không gian đạt giới hạn, nhận thêm một lượt chơi siêu việt, đưa tất cả các thẻ bài siêu việt không gian vào bộ bài trên tay."
   },
-  State_3261_Desc = {
-    Text = "Quái vật được gọi gây sát thương gấp đôi."
-  },
-  State_3261_Name = {
-    Text = "\"bình tượng nến lữ đoàn\""
-  },
-  State_3261_WeaponDesc = {
-    Text = "Quái vật được gọi gây sát thương gấp đôi."
-  },
   State_3262_Desc = {
     Text = "Trạng thái @lớp phủ sáp đội ta"
   },
@@ -10642,7 +11103,7 @@ Phe ta
   State_3264_Name = {
     Text = "Phát nổ chắc chắn"
   },
-  State_3265_Name = {
+  State_3265_Desc = {
     Text = "Bỏ đi và xóa nó"
   },
   State_3266_Desc = {
@@ -10650,15 +11111,6 @@ Phe ta
   },
   State_3266_Name = {
     Text = "Trạng thái@thành phố của những giấc mơ chết tăng cường nhảy vọt"
-  },
-  State_3267_Desc = {
-    Text = "Khi bắt đầu chiến đấu, nhận được 5 lớp [Giáp sáp]."
-  },
-  State_3267_Name = {
-    Text = "\"Quý ông sáp\""
-  },
-  State_3267_WeaponDesc = {
-    Text = "Khi bắt đầu chiến đấu, nhận được 5 lớp [Giáp sáp]."
   },
   State_3268_Desc = {
     Text = "Vào đầu lượt, rút 1 lá bài. Mỗi khi bạn rút được 1 lá bài, ngẫu nhiên thay đổi sức tính toán tiêu thụ của nó (0-4)."
@@ -10697,13 +11149,13 @@ Phe ta
     Text = "Đánh ra thẻ bài của người trang bị, nhận được <WeaponEffect_Num:[Block:DescArg1]> lá chắn, mỗi râu chạm sẽ gia tăng lá chắn thêm <WeaponEffect_Num:[DescArg2]>. Hiệu ứng này chỉ có hiệu lực 1 lần trong mỗi lượt."
   },
   State_3274_Desc = {
-    Text = "Mỗi lần bị sát thương chủ động, tăng một lớp cộng dồn cho đội của tôi"
+    Text = "Mỗi lần nhận Sát thương chủ động sẽ tăng thêm một lớp đếm cho đội ngũ phe ta"
   },
   State_3274_Name = {
     Text = "Trạng thái @ lưỡi dao trả thù cắt đầu trọng thương đội số lần"
   },
   State_3274_WeaponDesc = {
-    Text = "Mỗi lần bị sát thương chủ động, tăng một lớp cộng dồn cho đội của tôi"
+    Text = "Mỗi lần nhận Sát thương chủ động sẽ tăng thêm một lớp đếm cho đội ngũ phe ta"
   },
   State_3277_Desc = {
     Text = "Đánh ra, thân thể được đánh thức có được [StateArg1] điểm điên cuồng."
@@ -10768,12 +11220,6 @@ Phe ta
   State_3290_Name = {
     Text = "Ảo tưởng"
   },
-  State_3291_Desc = {
-    Text = "Khi gây thương thực tế, khiến đội của tôi mất đi 3 điểm lực lượng tạm thời."
-  },
-  State_3291_Name = {
-    Text = "chích điện"
-  },
   State_3292_Desc = {
     Text = "Khi kích hoạt cơn thịnh nộ bùng phát, mỗi khi kẻ địch chuẩn bị gây thương, sẽ áp đặt [Arg1] lớp trúng độc lên chúng"
   },
@@ -10837,7 +11283,7 @@ Phe ta
   State_3305_Name = {
     Text = "<Rune_17:cảm hứng>"
   },
-  State_3307_Name = {
+  State_3307_Desc = {
     Text = "(còn lại:[Layer])"
   },
   State_3308_Desc = {
@@ -10911,15 +11357,6 @@ Phe ta
   },
   State_3325_Desc = {
     Text = "Mỗi lần reset bộ bài, thêm 2 lá \"dòng nĩa\" có được [Arg1] điểm lực lượng trong lượt này và 1 lá \"Dù\" có được [Arg2] điểm giữ mình trong lượt này vào tay."
-  },
-  State_3326_Desc = {
-    Text = "Mỗi lượt miễn nhiễm sát thương chủ động lần đầu."
-  },
-  State_3326_Name = {
-    Text = "Kiên định"
-  },
-  State_3326_WeaponDesc = {
-    Text = "Mỗi lượt miễn nhiễm sát thương chủ động lần đầu."
   },
   State_3327_Desc = {
     Text = "Giá trị sức sống của quái vật trước khi chết."
@@ -11192,13 +11629,6 @@ Phe ta
   State_3379_WeaponDesc = {
     Text = "Khi sức sống dưới 50%, Kẻ Phá Liên sẽ trở nên cuồng nộ."
   },
-  State_3380_Desc = {
-    Text = "Khi trận chiến bắt đầu, trộn 1 lá [Hỗn Loạn] vào rút bài từ bộ bài."
-  },
-  State_3380_Name = {Text = "Hypnotise"},
-  State_3380_WeaponDesc = {
-    Text = "Khi trận chiến bắt đầu, trộn 1 lá [Hỗn Loạn] vào rút bài từ bộ bài."
-  },
   State_3381_Name = {
     Text = "Khởi tạo chức nghiệp siêu việt"
   },
@@ -11207,15 +11637,6 @@ Phe ta
   },
   State_3383_Name = {
     Text = "Khởi tạo chức nghiệp siêu việt"
-  },
-  State_3385_Desc = {
-    Text = "Giảm 33% sát thương từ tấn công chủ động và râu chạm."
-  },
-  State_3385_Name = {
-    Text = "Khiên Gương"
-  },
-  State_3385_WeaponDesc = {
-    Text = "Giảm 33% sát thương từ tấn công chủ động và râu chạm."
   },
   State_3386_Desc = {
     Text = "Người trang bị gây sát thương, tạo lá chắn và tăng hiệu ứng chữa trị [StateArg1]%. (tạm thời)"
@@ -11247,8 +11668,8 @@ Phe ta
   State_3393_Desc = {
     Text = "Vào đầu lượt, phôi hợp tử +30%. Tất cả hiệu ứng tiêu thụ của bạn đều trở thành tiêu thụ vô hạn."
   },
-  State_3394_Name = {
-    Text = "Đặt 1 lá<DerivativeCardKeywords_4:「cảm hứng」>vào rút bài từ bộ bài"
+  State_3394_Desc = {
+    Text = "Đặt 1 lá<DerivativeCardKeywords_4:\"cảm hứng\">vào rút bài từ bộ bài"
   },
   State_3395_Desc = {
     Text = "Đội duy nhất: Sát thương cơ bản của \"Đánh\" của người trang bị tăng 25%, Khiên cơ bản của \"Phòng thủ\" tăng 25%. Khi chơi \"Đánh\" của người trang bị, nhận <WeaponEffect_Num:[StateArg1]%> Tấn Công của người trang bị dưới dạng <PowerIconKeywords:Sức mạnh> tạm thời, khi chơi \"Phòng thủ\" của người trang bị, nhận <WeaponEffect_Num:[StateArg2]%> Phòng thủ của người trang bị dưới dạng <AlertIconKeywords:Báo động> tạm thời. Nếu Cõi hiện tại là \"Siêu Chiều\", khi vào Vòng Siêu Chiều sẽ nhận một lần <PowerIconKeywords:Sức mạnh> tạm thời và <AlertIconKeywords:Báo động> tạm thời."
@@ -11283,25 +11704,25 @@ Phe ta
   State_3403_Name = {
     Text = "Chưa Khai mở linh trí"
   },
-  State_3405_Name = {
-    Text = "Tất cả kẻ địch tạm thời giảm [Power:StateArg1] điểm <PowerIconKeywords:lực lượng>. Trong 1 lượt, giảm 50% lá chắn và <PowerIconKeywords:lực lượng> nhận được"
+  State_3405_Desc = {
+    Text = "Tất cả kẻ địch tạm thời giảm [Exhaustion:StateArg1] điểm <ExhaustionIconKeywords:Sức mạnh>, trong 1 lượt, lá chắn nhận được và <ExhaustionIconKeywords:Sức mạnh> bị giảm 50%"
   },
-  State_3406_Name = {
-    Text = "Nhận thêm [StateArg1] điểm <PowerIconKeywords:lực lượng>"
+  State_3406_Desc = {
+    Text = "Nhận [Power:StateArg1] điểm <PowerIconKeywords:Sức mạnh>"
   },
-  State_3407_Name = {
+  State_3407_Desc = {
     Text = "Chọn 1 thẻ bài từ bộ bài và thêm vào tay bài, giảm tiêu thụ sức tính toán của nó đi 1"
   },
-  State_3408_Name = {
+  State_3408_Desc = {
     Text = "Nhận được <Posse:[DescArg1]> điểm năng lượng chìa khóa bạc. Trong trận chiến này, \"đòn tấn công gãy cổ\" và \"Hình Ảnh Ngàn Mặt\" có sát thương cơ bản tăng 10%"
   },
-  State_3409_Name = {
+  State_3409_Desc = {
     Text = "Chọn một thân thể được đánh thức để nhận <Energy:[DescArg1]> điểm Điên Cuồng"
   },
-  State_3410_Name = {
+  State_3410_Desc = {
     Text = "Thẻ bài này tăng 50% tỷ lệ chí mạng và thương harming chí mạng, gây ra sát thương xuyên thấu"
   },
-  State_3411_Name = {
+  State_3411_Desc = {
     Text = "Tự miễn <FragileIconKeywords:yếu đuối>, <WeaknessIconKeywords:suy nhược>, <VulnerabilityIconKeywords:tăng sát thương> 1 lượt. Nhận được <Block:[Block:StateArg1]> điểm lá chắn"
   },
   State_3412_Desc = {
@@ -11323,10 +11744,10 @@ Phe ta
     Text = "Khi nhặt lên, hãy chọn 1 trong 3 **khắcăng** bị hư hỏng. **Khắcăng** bị hư hỏng mạnh hơn **khắcăng** thông thường, nhưng khi được sử dụng sẽ tiêu tốn thẻ bài."
   },
   State_3416_Desc = {
-    Text = "Đội duy nhất: Sau khi chiến đấu bắt đầu, nhận phản công bằng <WeaponEffect_Num:[StateArg1]%> Phòng thủ của Người trang bị. Sau khi kích hoạt <DeathResistanceIconKeywords: kháng cự tử vong>, nhận tối đa tổng cộng 2 lớp \"Nôi\": Lá chắn và hồi phục Sinh lực mà toàn bộ đồng đội gây ra tăng <WeaponEffect_Num:[StateArg2]%>, cuối lượt xóa 1 lớp, nếu Cõi hiện tại là \"Huyết Nhục\", sau khi kích hoạt <DeathResistanceIconKeywords: kháng cự tử vong>, Dung hợp Phôi thai <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Đội duy nhất: Sau khi chiến đấu bắt đầu, nhận được lượng phản công bằng <WeaponEffect_Num:[StateArg1]%> Phòng thủ của Người trang bị. Sau khi kích hoạt <DeathResistanceIconKeywords:kháng cự tử vong>, nhận được tối đa tổng cộng 2 lớp \"nôi\": lá chắn và hồi phục sinh lực mà toàn bộ đồng đội gây ra tăng <WeaponEffect_Num:[StateArg2]%>, cuối lượt xóa 1 lớp. Nếu Cõi hiện tại là \"Huyết Nhục\", sau khi kích hoạt <DeathResistanceIconKeywords:kháng cự tử vong>, <EmbryoFusionIconKeywords:Dung hợp Phôi thai> <WeaponEffect_Num:+[Blood:StateArg3]> ."
   },
   State_3416_WeaponDesc = {
-    Text = "Sau khi chiến đấu bắt đầu, nhận <WeaponEffect_Num:[Counterattack:DescArg1]> lớp phản công. Sau khi kích hoạt <DeathResistanceIconKeywords: kháng cự tử vong>, nhận tối đa tổng cộng 2 lớp \"Nôi\": Lá chắn và hồi phục Sinh lực mà toàn bộ đồng đội gây ra tăng <WeaponEffect_Num:[StateArg2]%>, cuối lượt xóa 1 lớp, nếu Cõi hiện tại là \"Huyết Nhục\", sau khi kích hoạt <DeathResistanceIconKeywords: kháng cự tử vong>, Dung hợp Phôi thai <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Sau khi chiến đấu bắt đầu, nhận được <WeaponEffect_Num:[Counterattack:DescArg1]> lớp phản công. Sau khi kích hoạt <DeathResistanceIconKeywords:kháng cự tử vong>, nhận được tối đa tổng cộng 2 lớp \"nôi\": lá chắn và hồi phục sinh lực mà toàn bộ đồng đội gây ra tăng <WeaponEffect_Num:[StateArg2]%>, cuối lượt xóa 1 lớp. Nếu Cõi hiện tại là \"Huyết Nhục\", sau khi kích hoạt <DeathResistanceIconKeywords:kháng cự tử vong>, <EmbryoFusionIconKeywords:Dung hợp Phôi thai> <WeaponEffect_Num:+[Blood:StateArg3]> ."
   },
   State_3418_Desc = {
     Text = "Sau khi lượt kết thúc, mất đi lực lượng tạm thời"
@@ -11336,15 +11757,6 @@ Phe ta
   },
   State_3419_Desc = {
     Text = "Khi nhặt, hiển thị 3 thẻ bài có khắcăng cao cấp hoặc nguyền rủa, chọn một thẻ và gán cho nó khắcăng tương ứng."
-  },
-  State_3420_Desc = {
-    Text = "Mỗi lần hành động gây chảy máu, chữa trị có thể giảm một nửa số lớp trạng thái chảy máu."
-  },
-  State_3420_Name = {
-    Text = "Vết máu bắn"
-  },
-  State_3420_WeaponDesc = {
-    Text = "Mỗi lần hành động gây chảy máu, chữa trị có thể giảm một nửa số lớp trạng thái chảy máu."
   },
   State_3421_Desc = {
     Text = "Vào đầu lượt, thêm một lá \"dòng nĩa\" có lực lượng [Arg1] trong lượt này vào tay. Sau khi phát động cơn thịnh nộ bùng phát, tăng lực lượng của tất cả các lá \"dòng nĩa\" trong tay lên [Arg2]."
@@ -11372,15 +11784,6 @@ Phe ta
   },
   State_3425_WeaponDesc = {
     Text = "Khi sức sống dưới 50%([StateArg1]), thay đổi ý định thành \"Sinh tồn trong tuyệt cảnh\": loại bỏ trạng thái yếu đuối(mỏng manh), suy nhược và trúng độc, gây 99 tầng suy nhược và mỏng manh cho đội của tôi"
-  },
-  State_3429_Desc = {
-    Text = "Mỗi lần hành động gây chảy máu, chữa trị có thể loại bỏ hiệu ứng này"
-  },
-  State_3429_Name = {
-    Text = "Thương nặng"
-  },
-  State_3429_WeaponDesc = {
-    Text = "Mỗi lần hành động gây chảy máu, chữa trị có thể loại bỏ hiệu ứng này"
   },
   State_3430_Desc = {
     Text = "Sau khi kích hoạt cơn thịnh nộ bùng phát, nhận được [Arg1] điểm phản công. Nếu đây là lần thứ 6 kích hoạt trong trận chiến này, phản công của bạn sẽ tăng gấp đôi."
@@ -11457,20 +11860,6 @@ Phe ta
   State_3445_WeaponDesc = {
     Text = "Tăng [Layer]% khả năng phòng thủ."
   },
-  State_3446_Desc = {
-    Text = "Có 5 tầng [Dây dẫn]. Sau khi đánh ra thẻ bài, số tầng giảm đi 1. Khi số tầng giảm về 0, nó sẽ tự nổ và gây sát thương bằng 2.5 lần sức tấn công."
-  },
-  State_3446_Name = {Text = "Bom nổ"},
-  State_3446_WeaponDesc = {
-    Text = "Có 5 tầng [Dây dẫn]. Sau khi đánh ra thẻ bài, số tầng giảm đi 1. Khi số tầng giảm về 0, nó sẽ tự nổ và gây sát thương bằng 2.5 lần sức tấn công."
-  },
-  State_3447_Desc = {
-    Text = "Có 5 tầng [Dây dẫn]. Sau khi đánh ra thẻ bài, số tầng giảm đi 1. Khi số tầng giảm về 0, nó sẽ tự nổ và gây sát thương bằng 2.5 lần sức tấn công."
-  },
-  State_3447_Name = {Text = "Bom nổ"},
-  State_3447_WeaponDesc = {
-    Text = "Có 5 tầng [Dây dẫn]. Sau khi đánh ra thẻ bài, số tầng giảm đi 1. Khi số tầng giảm về 0, nó sẽ tự nổ và gây sát thương bằng 2.5 lần sức tấn công."
-  },
   State_3448_Desc = {
     Text = "Sau mỗi lượt, kích hoạt tất cả các râu"
   },
@@ -11497,15 +11886,6 @@ Phe ta
   },
   State_3450_WeaponDesc = {
     Text = "Giảm 99% sát thương phải chịu, sau khi chịu sát thương giảm 1 lớp."
-  },
-  State_3451_Desc = {
-    Text = "Khi chết, tất cả các thân thể được đánh thức nhận được 10 điểm cuồng nộ."
-  },
-  State_3451_Name = {
-    Text = "Vảy bạc hấp hối"
-  },
-  State_3451_WeaponDesc = {
-    Text = "Khi chết, tất cả các thân thể được đánh thức nhận được 10 điểm cuồng nộ."
   },
   State_3452_Desc = {
     Text = "Mỗi lần đánh ra thẻ bài, nhận [StateArg1] thương và loại bỏ 1 lớp. Cuối lượt, nếu vẫn tồn tại, ấp nở một \"Vật Thể Biển Sâu\", mỗi lớp sức sống tăng 10%."
@@ -11687,21 +12067,6 @@ Phe ta
   State_3482_Desc = {
     Text = "Tăng hiệu ứng tăng sát thương thêm 25%. Cứ sau 3 lượt, áp dụng 1 lớp tăng sát thương lên tất cả kẻ địch."
   },
-  State_3483_Desc = {
-    Text = "Mỗi lần hành động gây chảy máu, chữa trị có thể loại bỏ hiệu ứng này"
-  },
-  State_3483_Name = {
-    Text = "Thương nặng"
-  },
-  State_3483_WeaponDesc = {
-    Text = "Mỗi lần hành động gây chảy máu, chữa trị có thể loại bỏ hiệu ứng này"
-  },
-  State_3484_Desc = {
-    Text = "Khi gây ra thương thực tế, nhận được lực lượng."
-  },
-  State_3484_Name = {
-    Text = "\"tính cách hỗn loạn\""
-  },
   State_3485_Desc = {
     Text = "Trạng thái@lễ thức đèn dầu hiệu lực"
   },
@@ -11731,21 +12096,6 @@ Phe ta
   },
   State_3490_Name = {
     Text = "Bị ký sinh lại"
-  },
-  State_3492_Desc = {
-    Text = "Mỗi lượt chẵn làm giảm lực lượng của đội tôi [Layer] ."
-  },
-  State_3492_Name = {
-    Text = "Giảm lực"
-  },
-  State_3495_Desc = {
-    Text = "Mỗi lần hành động gây ra [Layer] chảy máu"
-  },
-  State_3495_Name = {
-    Text = "Thương nặng"
-  },
-  State_3495_WeaponDesc = {
-    Text = "Mỗi lần hành động gây thêm [Layer] hiệu ứng chảy máu, chữa trị có thể loại bỏ hiệu ứng chảy máu"
   },
   State_34964_Desc = {
     Text = "Sau khi bắt đầu lượt, nhận thêm 10% máu tối đa <PainWord:kiên nhẫn>."
@@ -11891,15 +12241,6 @@ Phe ta
   State_3524_WeaponDesc = {
     Text = "Thương phải chịu tăng [Layer] điểm."
   },
-  State_3525_Desc = {
-    Text = "Mỗi khi đội của tôi đánh ra 1 thẻ bài, sẽ áp đặt 2 lớp [phong tỏa] lên nó."
-  },
-  State_3525_Name = {
-    Text = "\"đông khu đặc biệt\""
-  },
-  State_3525_WeaponDesc = {
-    Text = "Mỗi khi đội của tôi đánh ra 1 thẻ bài, sẽ áp đặt 2 lớp [phong tỏa] lên nó."
-  },
   State_35264_Desc = {
     Text = "Trong lượt này, mỗi lần đánh ra 1 lá bài, \"Kỳ Thuật Sư\" sẽ nhận được 1 lớp hình bóng."
   },
@@ -11963,17 +12304,17 @@ Phe ta
   State_3535_WeaponDesc = {
     Text = "Số điểm tiêu thụ sức tính toán của thẻ bài tăng thêm [Layer]."
   },
-  State_3536_Name = {
+  State_3536_Desc = {
     Text = "Trong trận đấu với thủ lĩnh, có thể sử dụng 3 lần"
   },
   State_3537_Desc = {
-    Text = "Khi nhận được \"Quà tặng ngây thơ\", có thể thực hiện một lần khắcăng"
+    Text = "Khi nhận được \"Quà tặng ngây thơ\" có thể tiến hành Khắc ấn một lần"
   },
   State_3537_Name = {
     Text = "Trạng thái@Chương Một_cảm ứng4"
   },
   State_3537_WeaponDesc = {
-    Text = "Khi nhận được \"Quà tặng ngây thơ\", có thể thực hiện một lần khắcăng"
+    Text = "Khi nhận được \"Quà tặng ngây thơ\" có thể tiến hành Khắc ấn một lần"
   },
   State_3538_Desc = {
     Text = "Sử dụng \"Quà Trả Ngây Thơ\" để tăng cường điên cuồng"
@@ -12019,24 +12360,6 @@ Phe ta
   },
   State_3545_WeaponDesc = {
     Text = "Mỗi khi đánh ra 1 lá bài, nhận được [StateArg1]% kháng cự tử vong. Khi nhận được kháng cự tử vong, hồi phục [StateArg2] sức sống."
-  },
-  State_3546_Desc = {
-    Text = "Mỗi khi đội của chúng ta đánh ra 1 thẻ bài, sẽ áp dụng [Layer] lớp [ràng buộc]."
-  },
-  State_3546_Name = {
-    Text = "\"đông khu đặc biệt\""
-  },
-  State_3546_WeaponDesc = {
-    Text = "Mỗi khi đội của chúng ta đánh ra 1 thẻ bài, sẽ áp dụng [Layer] lớp [ràng buộc]."
-  },
-  State_3547_Desc = {
-    Text = "Mỗi khi đội của chúng ta đánh ra 1 thẻ bài, sẽ áp dụng [Layer] lớp [ràng buộc]."
-  },
-  State_3547_Name = {
-    Text = "\"đông khu đặc biệt\""
-  },
-  State_3547_WeaponDesc = {
-    Text = "Mỗi khi đội của chúng ta đánh ra 1 thẻ bài, sẽ áp dụng [Layer] lớp [ràng buộc]."
   },
   State_3548_Desc = {
     Text = "Sau khi rút khiến bản thân yếu đuối 1 lượt. Sau khi sử dụng, khiến tất cả kẻ địch yếu đuối 1 lượt. Không thể bán."
@@ -12107,12 +12430,6 @@ Phe ta
   },
   State_3561_Name = {
     Text = "Trạng thái @Chìa Khóa Bạc Ảo Mộng: Loạn Trảm đếm"
-  },
-  State_3562_Desc = {
-    Text = "Sau khi chết, lực lượng của các đồng minh khác tăng [Layer]."
-  },
-  State_3562_Name = {
-    Text = "ngôn ngữ chết"
   },
   State_35635_Name = {
     Text = "Trạng thái @ thân thể được đánh thức Kassia có thể kích hoạt kỹ năng lấy vật từ xa"
@@ -12189,20 +12506,11 @@ Phe ta
   State_3568_WeaponDesc = {
     Text = "Khi Ramona gây sát thương, cô nhận được [StateArg1] sức tính toán."
   },
-  State_3570_Name = {
+  State_3570_Desc = {
     Text = "Khi bắt đầu lượt tiếp theo, số lần rút bài tăng +2"
   },
   State_3571_Name = {
     Text = "Tạm thời miễn dịch với yếu đuối"
-  },
-  State_3572_Desc = {
-    Text = "Quái vật được gọi gây sát thương gấp đôi."
-  },
-  State_3572_Name = {
-    Text = "Lệnh Giả"
-  },
-  State_3572_WeaponDesc = {
-    Text = "Quái vật được gọi gây sát thương gấp đôi."
   },
   State_3573_Desc = {
     Text = "Mỗi lượt, lần đầu chịu thương sẽ gấp 5 lần."
@@ -12214,16 +12522,16 @@ Phe ta
   State_3574_Desc = {
     Text = "Mỗi khi đánh liên tục các lá bài cùng một thức tỉnh thể, thức tỉnh thể đó sẽ nhận được 10 điên cuồng."
   },
-  State_35768_Name = {
+  State_35768_Desc = {
     Text = "Nhận được 300 đơn vị năng lượng chìa khóa bạc"
   },
-  State_35769_Name = {
+  State_35769_Desc = {
     Text = "Nhận được 1 điểm sức tính toán"
   },
-  State_35770_Name = {
+  State_35770_Desc = {
     Text = "Giải trừ các trạng thái: <IntoxicationIconKeywords:trúng độc>, phong ấn, <SlowIconKeywords:chậm>"
   },
-  State_35771_Name = {
+  State_35771_Desc = {
     Text = "Nhận được [DescArg1]%(<Block:[DescArg2]>) máu tối đa như lá chắn"
   },
   State_35772_Name = {
@@ -12334,9 +12642,6 @@ Phe ta
   State_3593_WeaponDesc = {
     Text = "Trang bị gây <IntoxicationIconKeywords:trúng độc> tăng <WeaponEffect_Num:[StateArg1]%>. \"Đòn đánh\" gây <WeaponEffect_Num:[Poison:DescArg1]> tầng <IntoxicationIconKeywords:trúng độc> lên mục tiêu địch. Hiệu ứng này mỗi lượt chỉ có thể kích hoạt tối đa 3 lần."
   },
-  State_3596_Name = {
-    Text = "Bạc tâm còn lại"
-  },
   State_35970_Desc = {
     Text = "Sau khi chết, áp dụng 1 lượt <VulnerabilityIconKeywords:tăng sát thương> cho người chơi."
   },
@@ -12349,12 +12654,6 @@ Phe ta
   State_35971_Name = {
     Text = "vỏ trứng"
   },
-  State_3597_Name = {
-    Text = "Bạc tâm còn lại"
-  },
-  State_3598_Name = {
-    Text = "Bạc tâm còn lại"
-  },
   State_3599_Desc = {
     Text = "Khi đánh 1 thẻ bài có sức tính toán thực tế tiêu thụ là 4 hoặc cao hơn, tiêu thụ sức tính toán của các thẻ bài khác trong tay giảm 1 điểm"
   },
@@ -12363,9 +12662,6 @@ Phe ta
   },
   State_36006_Name = {
     Text = "Nhận thịt"
-  },
-  State_3600_Name = {
-    Text = "Bạc tâm còn lại"
   },
   State_36013_Desc = {
     Text = "Trạng thái này cũng được coi là <SacrificeKeyWord:hiến tế>, bắt đầu từ đầu lượt tiếp theo sẽ nhận được [Layer] lớp trạng thái <SacrificeKeyWord:hiến tế>."
@@ -12400,7 +12696,7 @@ Phe ta
   State_36024_Name = {
     Text = "Nhận thịt"
   },
-  State_3603_Name = {
+  State_3603_Desc = {
     Text = "Trong trận đấu với thủ lĩnh, có thể sử dụng 2 lần và lần đầu tiên sử dụng sẽ đưa về tay người chơi"
   },
   State_3604_Desc = {
@@ -12421,7 +12717,7 @@ Phe ta
   State_3607_WeaponDesc = {
     Text = "Thức tỉnh linh tri thức sau khi được đánh ra có thể khiến thân thể được đánh thức nhận được sự gia tăng khả năng đặc biệt trong trận chiến này. Tuy nhiên, Thức tỉnh linh tri thức đánh ra lặp lại không thể cộng dồn hiệu quả."
   },
-  State_3608_Name = {
+  State_3608_Desc = {
     Text = "Tất cả đồng minh được tăng thêm [StateArg1] điểm điên cuồng"
   },
   State_36092_Desc = {
@@ -12442,7 +12738,7 @@ Phe ta
   State_36094_Name = {
     Text = "Chủ nhà linh giác"
   },
-  State_3609_Name = {
+  State_3609_Desc = {
     Text = "Trong trận chiến với thủ lĩnh, có thể sử dụng 2 lần và sau lần sử dụng đầu tiên sẽ trở lại bài trong tay, bài được rút lại trong lượt này sẽ giảm 1 điểm tiêu thụ sức tính toán"
   },
   State_36111_Desc = {
@@ -12475,8 +12771,8 @@ Phe ta
   State_3612_WeaponDesc = {
     Text = "Trạng thái @Chương mở đầu quái vật bị động 13"
   },
-  State_36136_Name = {
-    Text = "Khi ở trong tay, cứ mỗi 1 thẻ bài khác được chơi, nhận [StateArg1] điểm <FixedDamage:Sát Thương Thuần Túy>."
+  State_36136_Desc = {
+    Text = "Khi ở trên tay, mỗi khi chơi 1 lá bài khác, sẽ chịu [StateArg1] điểm <FixedDamage:Sát Thương Thuần Túy>"
   },
   State_3613_Desc = {
     Text = "Trạng thái @ Chương mở đầu quái vật bị động 10"
@@ -12520,10 +12816,10 @@ Phe ta
   State_3616_WeaponDesc = {
     Text = "Trạng thái @Chương mở đầu quái vật bị động 14"
   },
-  State_36173_Name = {
+  State_36173_Desc = {
     Text = "Trận thủ lĩnh có thể sử dụng [DescArg1] lần"
   },
-  State_36174_Name = {
+  State_36174_Desc = {
     Text = "（còn lại [Layer] hiệu ứng）"
   },
   State_3617_Desc = {
@@ -12535,17 +12831,8 @@ Phe ta
   State_3617_WeaponDesc = {
     Text = "Trạng thái @ Chương mở đầu: Quái vật - Bị động 15"
   },
-  State_36182_Name = {
+  State_36182_Desc = {
     Text = "Nhận được [DescArg1]%(<Block:[DescArg2]>) sức sống tối đa dưới dạng lá chắn và hồi phục lượng sức sống tương đương, lá chắn tăng theo sức sống đã mất"
-  },
-  State_3618_Desc = {
-    Text = "Nhận được lá chắn khi chịu thương."
-  },
-  State_3618_Name = {
-    Text = "bộ đệm"
-  },
-  State_3618_WeaponDesc = {
-    Text = "Nhận được lá chắn khi chịu thương."
   },
   State_36196_Desc = {
     Text = "Sát thương của \"Đánh\" của lơ-tan tăng 30%."
@@ -12604,20 +12891,20 @@ Phe ta
   State_3628_Name = {
     Text = "Trạng thái @ đánh ra và phá phòng"
   },
-  State_3629_Name = {
+  State_3629_Desc = {
     Text = "Rút 2 lá bài"
   },
-  State_3630_Name = {
+  State_3630_Desc = {
     Text = "Gây 2 lớp<VulnerabilityIconKeywords:tăng sát thương> cho tất cả kẻ địch"
   },
   State_36315_Desc = {
     Text = "Cuối lượt, nhận được [Layer] điểm sức mạnh."
   },
   State_36315_Name = {Text = "Monen"},
-  State_3631_Name = {
+  State_3631_Desc = {
     Text = "Nhận được 2 điểm tính toán"
   },
-  State_3632_Name = {
+  State_3632_Desc = {
     Text = "Nhận <Energy:[DescArg1]> điểm điên cuồng"
   },
   State_36332_Desc = {
@@ -12632,7 +12919,7 @@ Phe ta
   State_36334_Name = {
     Text = "Gọi của Lo Aân"
   },
-  State_3633_Name = {
+  State_3633_Desc = {
     Text = "Áp dụng 2 lớp<WeaknessIconKeywords:yếu đuối> lên tất cả kẻ địch"
   },
   State_36346_Desc = {
@@ -12641,10 +12928,10 @@ Phe ta
   State_36346_Name = {
     Text = "Hạt giống của Sự ra đời"
   },
-  State_3634_Name = {
-    Text = "Thêm 2 lá bài<DerivativeCardKeywords_4:「cảm hứng」>vào rút bài từ bộ bài"
+  State_3634_Desc = {
+    Text = "Thêm 2 lá bài<DerivativeCardKeywords_4:\"cảm hứng\">vào rút bài từ bộ bài"
   },
-  State_3635_Name = {
+  State_3635_Desc = {
     Text = "Các thân thể được đánh thức khác nhận được <Energy:[DescArg1]> điểm điên cuồng"
   },
   State_36360_Desc = {
@@ -12812,7 +13099,7 @@ Phe ta
   },
   State_36637_Name = {Text = "Mang thai"},
   State_3663_Desc = {
-    Text = "Mỗi lượt, sau khi đánh thẻ bài lần đầu tiên, đặt một thẻ 「「Đánh」」 tương ứng với thân thể được đánh thức vào tay."
+    Text = "Mỗi lượt, sau khi đánh thẻ bài lần đầu tiên, đặt một thẻ \"\"Đánh\"\" tương ứng với thân thể được đánh thức vào tay."
   },
   State_3664_Desc = {
     Text = "Sau khi đánh ra, nhận được 5 điểm điên cuồng."
@@ -12877,16 +13164,7 @@ Phe ta
   State_3673_Name = {
     Text = "Sáng tạo tàn tro sao đen cháy rực"
   },
-  State_3674_Desc = {
-    Text = "Khi kết thúc lượt, giảm 10 điên cuồng của tất cả các thân thể được đánh thức."
-  },
-  State_3674_Name = {
-    Text = "Tịch diệt"
-  },
-  State_3674_WeaponDesc = {
-    Text = "Khi kết thúc lượt, giảm 10 điên cuồng của tất cả các thân thể được đánh thức."
-  },
-  State_3675_Name = {
+  State_3675_Desc = {
     Text = "Rút số lá bài bị bỏ + 1 lá bài"
   },
   State_3676_Desc = {
@@ -12929,22 +13207,13 @@ Phe ta
     Text = "Mỗi lần gây 1 điểm thương, sẽ áp dụng [Arg1] lớp trúng độc lên mục tiêu. Nếu số lần kích hoạt trong trận chiến này đạt 25 lần, khiến tất cả kẻ địch trúng độc ngay lập tức."
   },
   State_3681_Desc = {
-    Text = "Khi gây sát thương không bị chặn, áp [DescArg1] lớp <BrokenCard:Phá Hoại Ngầm> lên 2 \"thẻ lệnh\" ngẫu nhiên."
+    Text = "Khi gây sát thương không bị đỡ đòn, thi triển lên 2 \"thẻ lệnh\" ngẫu nhiên [DescArg1] lớp <BrokenCard:Phá Hoại Ngầm>."
   },
   State_3681_Name = {
     Text = "Jenkin thức tỉnh!"
   },
   State_3681_WeaponDesc = {
     Text = "Bắt đầu lượt tiếp theo nhận được lá chắn bằng với sức sống đã mất trong lượt trước."
-  },
-  State_3682_Desc = {
-    Text = "Mỗi khi sức sống giảm 10%, tất cả thân thể được đánh thức nhận được 10 điên cuồng, và tăng thương tổn râu chạm sau khi chết."
-  },
-  State_3682_Name = {
-    Text = "bạc tâm chôn sâu"
-  },
-  State_3682_WeaponDesc = {
-    Text = "Mỗi khi sức sống giảm 10%, tất cả thân thể được đánh thức nhận được 10 điên cuồng, và tăng thương tổn râu chạm sau khi chết."
   },
   State_3683_Desc = {
     Text = "Đội duy nhất: Thẻ lệnh của người trang bị tăng cường chữa trị <WeaponEffect_Num:[StateArg2]%>. Khi người trang bị kích hoạt \"cơn thịnh nộ bùng phát\", các thân thể được đánh thức khác nhận được <WeaponEffect_Num:[StateArg1]> điểm điên cuồng. Nếu đội của chúng ta đang ở trạng thái <VulnerabilityIconKeywords:tăng sát thương>, hiệu ứng sẽ tăng gấp đôi."
@@ -12960,15 +13229,6 @@ Phe ta
   },
   State_3684_WeaponDesc = {
     Text = "Mỗi khi nhận 1 điểm thương, giảm 1 lớp. Khi số lớp đạt đến 0, chuyển sang chế độ phòng thủ."
-  },
-  State_3685_Desc = {
-    Text = "Khi rút mất 1 sức tính toán, rút thêm 1 lá bài."
-  },
-  State_3685_Name = {
-    Text = "Hỗn loạn"
-  },
-  State_3685_WeaponDesc = {
-    Text = "Khi rút mất 1 sức tính toán, rút thêm 1 lá bài."
   },
   State_3686_Desc = {
     Text = "Khi rút mất 1 sức tính toán, rút thêm 1 lá bài."
@@ -13027,9 +13287,6 @@ Phe ta
   State_3698_Name = {
     Text = "<Rune_13:truyền tống>"
   },
-  State_3699_Name = {
-    Text = "Bạc tâm còn lại"
-  },
   State_3700_Desc = {
     Text = "Tăng [Layer]% sức tấn công."
   },
@@ -13081,15 +13338,6 @@ Phe ta
   State_3709_WeaponDesc = {
     Text = "Khi kết thúc lượt lẻ, mỗi điểm sức tính toán còn lại sẽ giúp bạn rút được 1 lá bài vào đầu lượt tiếp theo."
   },
-  State_3711_Desc = {
-    Text = "Mỗi khi hành động gây ra [Layer] chảy máu"
-  },
-  State_3711_Name = {
-    Text = "Vết máu bắn"
-  },
-  State_3711_WeaponDesc = {
-    Text = "Mỗi lần hành động gây ra [Layer] chảy máu, chữa trị có thể giảm một nửa chảy máu."
-  },
   State_3712_Desc = {
     Text = "Đánh ra thẻ bài sau đó tiêu thụ nó, thẻ lệnh tạo ra 3 lần sát thương và khả năng phòng thủ, kéo dài 1 lượt."
   },
@@ -13129,15 +13377,6 @@ Phe ta
   },
   State_3721_WeaponDesc = {
     Text = "Sau khi đánh, thẻ bài sẽ không vào rác bài và không thể sử dụng lại trong cuộc chiến đấu này."
-  },
-  State_3722_Desc = {
-    Text = "Mỗi lần gây thương tổn, tạm thời tăng thương tổn râu chạm [StateArg1], tối đa 5 lần. Khi số lớp đầy, tạo ra 1 râu chạm."
-  },
-  State_3722_Name = {
-    Text = "Trượng linh mục sáng tạo"
-  },
-  State_3722_WeaponDesc = {
-    Text = "Mỗi lần gây thương tổn, tạm thời tăng thương tổn râu chạm [StateArg1], tối đa 5 lần. Khi số lớp đầy, tạo ra 1 râu chạm."
   },
   State_3723_Name = {
     Text = "Sáng tạo gương đen"
@@ -13181,8 +13420,8 @@ Phe ta
   State_3733_Desc = {
     Text = "Vào cuối lượt lẻ, chuyển đổi sức tính toán còn lại thành rút bài thêm trong lượt tiếp theo; vào cuối lượt chẵn, chuyển số lá bài còn lại trong tay thành sức tính toán thêm cho lượt sau."
   },
-  State_3735_Name = {
-    Text = "Đội của chúng tôi \"trúng độc\" giảm một nửa lớp."
+  State_3735_Desc = {
+    Text = "Số lớp trúng độc của đội ta giảm một nửa."
   },
   State_3738_Desc = {
     Text = "Khi kết thúc lượt, phôi hợp tử tăng +15%, nếu có \"phôi thai\" trong tay, hồi phục [Arg1] sức sống."
@@ -13217,19 +13456,19 @@ Phe ta
   State_3744_Name = {
     Text = "Sáng tạo nghi thức gương Memphis đếm"
   },
-  State_3747_Name = {
+  State_3747_Desc = {
     Text = "Chọn một thẻ từ bộ bài rút và thêm vào tay"
   },
-  State_3748_Name = {
+  State_3748_Desc = {
     Text = "Sát thương gây ra có tỷ lệ chí mạng tăng [DescArg1]%, và thương harming chí mạng tăng [DescArg2]%"
   },
-  State_3750_Name = {
+  State_3750_Desc = {
     Text = "Tỷ lệ chí mạng tạm thời +[DescArg1]%. Trong trận chiến này, thương cơ bản của \"đòn gãy cổ\" và \"Hình Ảnh Ngàn Mặt\" tăng 5%"
   },
-  State_3751_Name = {
-    Text = "Nhận thêm [StateArg1] điểm <PowerIconKeywords:lực lượng>"
+  State_3751_Desc = {
+    Text = "Nhận [Power:StateArg1] điểm <PowerIconKeywords:Sức mạnh>"
   },
-  State_3752_Name = {
+  State_3752_Desc = {
     Text = "Nhận được <Posse:[DescArg1]> điểm năng lượng chìa khóa bạc. nhận được <Block:[Block:StateArg1]> điểm lá chắn"
   },
   State_3753_Desc = {
@@ -13332,7 +13571,7 @@ Phe ta
     Text = "Bị thương khi bắt đầu lượt."
   },
   State_3774_Desc = {
-    Text = "Mỗi lần kích hoạt cơn thịnh nộ bùng phát, nhận được một lá có thể gây [Arg1] điểm trúng độc mang tên \"Độc Tính Xâm Nhập\". Cuối lượt, nếu trong tay có đủ 3 lá \"Độc Tính Xâm Nhập\", có thể hợp thành một lá \"Độc Tính Phát Tác\" gây trúng độc."
+    Text = "Mỗi khi thi triển Bùng nổ, nhận một lá \"Nhiễm độc\" có thể gây [Arg1] điểm Ngộ độc. Khi kết thúc hiệp nếu trên tay cứ có 3 lá \"Nhiễm độc\" có thể hợp thành một lá \"Độc tính phát tác\" kích hoạt Ngộ độc."
   },
   State_3776_Desc = {
     Text = "Mỗi lần nhận thương chủ động, tăng một lớp \"Cảnh giác\". Khi \"Cảnh giác\"đạt 3 lớp, tiến hành rút lui."
@@ -13363,15 +13602,6 @@ Phe ta
   },
   State_3779_WeaponDesc = {
     Text = "Giảm giới hạn râu chạm đi 2. Cuối lượt, tất cả các râu chạm sẽ tấn công thêm 1 lần."
-  },
-  State_3781_Desc = {
-    Text = "Vào đầu lượt, áp dụng \"Lời nguyền chậm trễ\" lên 2 thẻ bài trên cùng của bộ bài."
-  },
-  State_3781_Name = {
-    Text = "\"mắt nguyền hố sâu\""
-  },
-  State_3781_WeaponDesc = {
-    Text = "Vào đầu lượt, áp dụng \"Lời nguyền chậm trễ\" lên 2 thẻ bài trên cùng của bộ bài."
   },
   State_3782_Desc = {
     Text = "Hiệu ứng độc nhất cho đội: Khi bắt đầu khám phá, thêm một lá bài \"phòng thủ\" từ người trang bị vào bộ bài, và tăng \"phòng thủ\" lá chắn của người trang bị thêm <WeaponEffect_Num:[StateArg1]%>."
@@ -13447,15 +13677,6 @@ Phe ta
   },
   State_3794_Name = {
     Text = "Trạng thái@kiếm thử nghiệm dài bạo thương"
-  },
-  State_3796_Desc = {
-    Text = "Mỗi khi sức sống giảm 20%, tất cả thân thể được đánh thức nhận 10 điên cuồng, sau khi chết tăng thương tổn râu chạm"
-  },
-  State_3796_Name = {
-    Text = "Partikel Bạc Tách Ra"
-  },
-  State_3796_WeaponDesc = {
-    Text = "Mỗi khi sức sống giảm 20%, tất cả thân thể được đánh thức nhận 10 điên cuồng, sau khi chết tăng thương tổn râu chạm"
   },
   State_3797_Desc = {
     Text = "Mỗi lần nhận thương sẽ được [StateArg1] điểm lực lượng tạm thời, biến mất vào đầu lượt."
@@ -13535,12 +13756,6 @@ Phe ta
   State_3808_WeaponDesc = {
     Text = "Trạng thái@điều chỉnh sức sống hiện tại"
   },
-  State_3810_Desc = {
-    Text = "Sau khi chết, đồng minh còn lại được tăng sức mạnh."
-  },
-  State_3810_Name = {
-    Text = "ngôn ngữ chết"
-  },
   State_3811_Desc = {
     Text = "Trạng thái@Chương mở đầu đặt lại bộ bài 0_1_4_1"
   },
@@ -13611,7 +13826,7 @@ Phe ta
   State_3827_WeaponDesc = {
     Text = "Trang bị tăng hồi phục sức sống <WeaponEffect_Num:[StateArg1]%>. Sau khi sử dụng cơn thịnh nộ bùng phát, hồi phục <WeaponEffect_Num:[DescArg1]%> sức sống đã mất vào đầu lượt tiếp theo."
   },
-  State_3830_Name = {
+  State_3830_Desc = {
     Text = "Có hiệu lực thêm 1 lần"
   },
   State_3831_Name = {
@@ -13661,15 +13876,6 @@ Phe ta
   },
   State_3842_WeaponDesc = {
     Text = "Mọi sát thương gây ra bị giảm [DescArg1] %."
-  },
-  State_3843_Desc = {
-    Text = "Mỗi lần hành động gây ra [Layer] chảy máu"
-  },
-  State_3843_Name = {
-    Text = "Thương nặng"
-  },
-  State_3843_WeaponDesc = {
-    Text = "Mỗi lần hành động gây thêm [Layer] hiệu ứng chảy máu, chữa trị có thể loại bỏ hiệu ứng chảy máu"
   },
   State_3844_Desc = {
     Text = "Số lần gây thương của Cá Voi Nhảy tăng thêm 1."
@@ -13817,12 +14023,6 @@ Phe ta
   State_3874_Name = {
     Text = "Trạng thái @thẻ bài Phong Linh phục hồi"
   },
-  State_3876_Desc = {
-    Text = "Mỗi lượt chẵn làm giảm lực lượng của đội tôi."
-  },
-  State_3876_Name = {
-    Text = "\"lỗ hổng từ cơn ác mộng tử vong\""
-  },
   State_3878_Desc = {
     Text = "Mỗi khi mất 2 điểm sức sống, bắt đầu lượt tiếp theo, sẽ nhận được [Layer] điểm lá chắn."
   },
@@ -13877,7 +14077,7 @@ Phe ta
   State_3888_WeaponDesc = {
     Text = "Tất cả cơn điên cuồng của thân thể được đánh thức không thể sử dụng."
   },
-  State_3890_Name = {
+  State_3890_Desc = {
     Text = "Rút ra số lá bài bỏ + [DescArg1] lá bài"
   },
   State_3893_Desc = {
@@ -13911,9 +14111,6 @@ Phe ta
   State_3900_Name = {
     Text = "Thẻ bài bị phong ấn, không thể đánh ra, khi bỏ bài thì giải trừ"
   },
-  State_3901_Name = {
-    Text = "Bộ đếm quyền trượng của linh mục sáng tạo"
-  },
   State_3902_Desc = {
     Text = "Sát thương chủ động gây ra trong lượt này giảm [Layer] điểm."
   },
@@ -13938,12 +14135,6 @@ Phe ta
   State_3905_WeaponDesc = {
     Text = "Mỗi lần chịu Sát thương chủ động, gây [Layer] điểm <FixedDamage:Sát Thương Thuần Túy> lên kẻ tấn công."
   },
-  State_3906_Name = {
-    Text = "Bạc tâm còn lại"
-  },
-  State_3907_Name = {
-    Text = "Bạc tâm còn lại"
-  },
   State_3908_Desc = {
     Text = "Khi não trong bình áp dụng hiệu ứng hồi phục, rút [Arg2] lá bài."
   },
@@ -13953,18 +14144,6 @@ Phe ta
   State_3908_WeaponDesc = {
     Text = "Khi não trong bình áp dụng hiệu ứng hồi phục, rút [Arg2] lá bài."
   },
-  State_3909_Name = {
-    Text = "Bạc tâm còn lại"
-  },
-  State_3910_Name = {
-    Text = "Bạc tâm còn lại"
-  },
-  State_3911_Name = {
-    Text = "Bạc tâm còn lại"
-  },
-  State_3912_Name = {
-    Text = "Bạc tâm còn lại"
-  },
   State_3913_Desc = {
     Text = "Đội duy nhất: Khiên do người trang bị gây ra tăng <WeaponEffect_Num:[StateArg1]%>. Vào đầu lượt, giữ lại <WeaponEffect_Num:[StateArg2]%> lá chắn còn lại, lá chắn giữ lại tối đa đạt <WeaponEffect_Num:[StateArg3]%> sinh lực tối đa."
   },
@@ -13973,12 +14152,6 @@ Phe ta
   },
   State_3914_Desc = {
     Text = "Mỗi lượt, sau khi bùng nổ điên cuồng lần thứ 2, tất cả thể thức tỉnh nhận được 10 điểm điên cuồng. Mỗi lượt, sau khi bùng nổ điên cuồng lần thứ 3, tất cả thể thức tỉnh sẽ được làm mới thời gian hồi chiêu điên cuồng và nhận thêm 10 điểm điên cuồng."
-  },
-  State_3915_Name = {
-    Text = "Bạc tâm còn lại"
-  },
-  State_3916_Name = {
-    Text = "Bạc tâm còn lại"
   },
   State_3917_Desc = {
     Text = "Tăng lực lượng tạm thời vào lượt tiếp theo"
@@ -14179,7 +14352,7 @@ Phe ta
   State_44484_Name = {
     Text = "Có thể sử dụng 3 lần trong các trận đấu với Trưởng nhóm"
   },
-  State_44485_Name = {
+  State_44485_Desc = {
     Text = "(còn lại:[Layer])"
   },
   State_44491_Name = {
@@ -14279,7 +14452,7 @@ Phe ta
     Text = "Sáng tạo nến đen 1"
   },
   State_44752_Desc = {
-    Text = "Mỗi khi \"Sophia\" mất 1 điểm sức sống sẽ giảm 1 tầng, khi số tầng về 0, sẽ thay thế ý định bằng \"trả đũa\" và nhận được [StateArg2] lá chắn. Lần đầu tiên kích hoạt sẽ khôi phục tất cả các tầng."
+    Text = "Mỗi khi \"Sophia\" mất 1 điểm Sinh lực thì giảm 1 số lớp; khi số lớp về 0, thay thế ý định bằng \"Răng trả răng\" và nhận [StateArg2] lá chắn. Lần kích hoạt đầu tiên sẽ khôi phục tất cả số lớp."
   },
   State_44752_Name = {
     Text = "Sức mạnh chôn vùi"
@@ -14440,7 +14613,7 @@ Phe ta
     Text = "Gọi của Biển Sâu"
   },
   State_45331_Desc = {
-    Text = "<PVPWeaponKeywords:vòng mệnh>: Khi trang bị và sau khi \"đánh\", các \"kỹ năng\" không phái sinh của người trang bị trong tay sẽ lần lượt biến thành các \"kỹ năng\" khác của người trang bị [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "<PVPWeaponKeywords:vòng mệnh>: Khi trang bị và trước khi \"Đánh\", lần lượt biến các \"Kỹ năng\" không phái sinh của Người trang bị trên Tay thành các \"Kỹ năng\" khác của Người trang bị [ShowIfState:， <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_45331_Name = {
     Text = "Hoa và Thơ của Quá Khứ"
@@ -14732,88 +14905,88 @@ Phe ta
   State_47096_Name = {
     Text = "Đọng lại nguyên chất"
   },
-  State_47189_Name = {
+  State_47189_Desc = {
     Text = "Chuyển sang Nhân cách cuồng loạn. Huyết Nhục·U uất: <EmbryoFusionIconKeywords:Dung hợp Phôi thai> +[Blood:StateArg5], tích lũy [StateArg6] điểm lượng hồi phục Lò nung đỏ thẫm"
   },
-  State_47192_Name = {
+  State_47192_Desc = {
     Text = "Nhân cách u uất: Cũng sẽ khiến các thân thể được đánh thức khác nhận được [DescArg1] lần điên cuồng. Nhân cách cuồng loạn: Lượng điên cuồng nhận được tăng lên [DescArg2] lần"
   },
-  State_47199_Name = {
+  State_47199_Desc = {
     Text = "Chuyển sang nhân cách trầm cảm. Thịt máu·Cường độ: Sát thương nhận [DescArg1] lần <PowerIconKeywords:lực lượng> và gây 200% sát thương <BleedingIconKeywords:chảy máu> lên mục tiêu, nhận [StateArg7] điểm <PowerIconKeywords:lực lượng>"
   },
-  State_47204_Name = {
+  State_47204_Desc = {
     Text = "Chuyển sang tính cách cuồng loạn. Hỗn loạn · u uất: nhận được <Posse:[StateArg1]> điểm năng lượng chìa khóa bạc, lệnh khóa tiếp theo có hiệu lực 2 lần"
   },
-  State_47206_Name = {
+  State_47206_Desc = {
     Text = "Chuyển đổi thành nhân cách hưng cảm. Aequor·Trầm cảm: <WeaknessIconKeywords:Điểm yếu> và <VulnerabilityIconKeywords:Dễ tổn thương> mục tiêu 2 lượt, sinh ra 1 xúc tu, <TentacleInjurieIconKeywords:Thiệt hại xúc tu>+ [TentaclePower:StateArg3]"
   },
-  State_47209_Name = {
+  State_47209_Desc = {
     Text = "Chuyển sang Nhân cách u uất. Siêu Chiều·Hưng cảm: Nhận được <RetaliateIconKeywords:phản công> gây 15% sát thương, sau đó gây <FixedDamage:Sát Thương Thuần Túy> tương đương cho các kẻ thù khác. Mỗi lần chơi 1 thẻ \"Cảm hứng\" trong lượt này, tăng sát thương đó lên [StateArg9] điểm trong lượt này, tối đa tăng [StateArg10] điểm"
   },
-  State_47211_Name = {
+  State_47211_Desc = {
     Text = "Nhân cách u uất: Giảm 1 điểm tiêu thụ sức tính toán của [DescArg1] thẻ bài có sức tính toán cao nhất trong tay và nhận được tạm thời <RetainIconKeywords:giữ lại>. Nhân cách hưng phấn: Gây thêm [DescArg2] lần thương"
   },
-  State_47212_Name = {
+  State_47212_Desc = {
     Text = "Khiến \"24\" chuyển đổi giữa tính cách trầm cảm và hưng cảm, và dựa trên giới vực hiện tại cùng tính cách, kích hoạt hiệu ứng bổ sung"
   },
-  State_47216_Name = {
+  State_47216_Desc = {
     Text = "Chuyển sang nhân cách trầm cảm. Biển sâu · Cuồng loạn: Sát thương này được tăng thêm [StateArg4]% <TentacleInjurieIconKeywords:thương tổn râu chạm> và gây 30% thương từ <IntoxicationIconKeywords:trúng độc>"
   },
-  State_47217_Name = {
+  State_47217_Desc = {
     Text = "Chuyển sang nhân cách trầm cảm. Hỗn loạn·Hưng cảm: gây ra 3 đợt sát thương, tăng [StateArg2] điểm sát thương của \"24\""
   },
-  State_47218_Name = {
-    Text = "Chuyển sang tính cách cuồng loạn. Siêu việt · trầm cảm: Thêm 2 lá \"cảm hứng\" vào tay, làm cho mục tiêu tạm thời giảm [Power:StateArg8] điểm <PowerIconKeywords:lực lượng>"
+  State_47218_Desc = {
+    Text = "Chuyển sang tính cách cuồng loạn. Siêu việt · trầm cảm: Thêm 2 lá \"cảm hứng\" vào tay, làm cho mục tiêu tạm thời giảm [Power:StateArg8] điểm <ExhaustionIconKeywords:lực lượng>"
   },
-  State_47222_Name = {
+  State_47222_Desc = {
     Text = "Nhân cách trầm cảm: Giảm 1 điểm tiêu thụ sức tính toán của [DescArg1] thẻ bài có sức tính toán cao nhất trong tay và nhận được tạm thời <RetainIconKeywords:giữ lại>. <AwakerCard_24Lost:Nhân cách cuồng loạn: gây thêm [DescArg2] lần thương.>"
   },
-  State_47224_Name = {
+  State_47224_Desc = {
     Text = "Nhân cách u uất: Cũng giúp các thân thể được đánh thức khác nhận [DescArg1] lần số điên cuồng.<AwakerCard_24Lost:Nhân cách cuồng uất: Lượng điên cuồng nhận được tăng lên [DescArg2] lần>"
   },
-  State_47228_Name = {
+  State_47228_Desc = {
     Text = "<AwakerCard_24Lost:Nhân cách u uất: Cũng sẽ làm cho các thân thể được đánh thức khác nhận được [DescArg1] lần điên cuồng.>Nhân cách cuồng uất: Lượng điên cuồng nhận được tăng gấp [DescArg2] lần"
   },
-  State_47229_Name = {
+  State_47229_Desc = {
     Text = "<AwakerCard_24Lost:Nhân cách trầm cảm: Giảm 1 điểm tiêu thụ sức tính toán của [DescArg1] thẻ bài có sức tính toán cao nhất trong tay, và được <RetainIconKeywords:giữ lại> tạm thời.> Nhân cách hưng phấn: Gây thêm [DescArg2] lần thương"
   },
   State_47451_Name = {
     Text = "Lắc Mật lệnh vô hiệu hóa hiệu ứng vòng mệnh__\"Chỉ dùng cho phát triển\""
   },
-  State_47485_Name = {
+  State_47485_Desc = {
     Text = "Nhân cách trầm cảm: Trong số các thẻ bài trên tay, chọn [DescArg1] thẻ có sức tính toán cao nhất. Giảm 2 điểm tiêu thụ sức tính toán của thẻ này và nhận được tạm thời <RetainIconKeywords:giữ lại>. Nhân cách hưng phấn: Gây ra thêm [DescArg2] đợt sát thương"
   },
-  State_47486_Name = {
+  State_47486_Desc = {
     Text = "Nhân cách trầm cảm: Giảm 2 điểm tiêu thụ sức tính toán của [DescArg1] thẻ bài có sức tính toán cao nhất trong tay và nhận được tạm thời <RetainIconKeywords:giữ lại>. <AwakerCard_24Lost:Nhân cách hưng cảm: gây thêm [DescArg2] lần thương>"
   },
-  State_47488_Name = {
+  State_47488_Desc = {
     Text = "Nhân cách u uất: Nhận thêm <Energy: [DescArg1]> điểm điên cuồng. Nhân cách hưng cảm: Nhận thêm [DescArg2] lần lá chắn"
   },
-  State_47489_Name = {
+  State_47489_Desc = {
     Text = "<AwakerCard_24Lost:Bản chất u uất: Giảm 2 điểm tiêu thụ sức tính toán của [DescArg1] thẻ bài có sức tính toán cao nhất trong tay và nhận được tạm <RetainIconKeywords:giữ>.>Bản chất hưng phấn: Gây thêm [DescArg2] lần thương"
   },
-  State_47492_Name = {
+  State_47492_Desc = {
     Text = "Nhân cách u uất: Nhận thêm <Energy: [DescArg1]> điểm điên cuồng. <AwakerCard_24Lost:Nhân cách cuồng loạn: gây thêm [DescArg2] lần sát thương>"
   },
-  State_47493_Name = {
+  State_47493_Desc = {
     Text = "Nhân cách trầm cảm: Nhận thêm <Energy: [DescArg1]> điểm điên cuồng. Nhân cách hưng cảm: Gây thêm [DescArg2] lần sát thương"
   },
-  State_47494_Name = {
+  State_47494_Desc = {
     Text = "Nhân cách u uất: cũng sẽ làm cho các thân thể được đánh thức khác nhận được [DescArg1] lần lượng điên cuồng, <WeaknessIconKeywords:Suy nhược> tất cả kẻ địch trong [DescArg3] lượt. Nhân cách cuồng loạn: lượng điên cuồng nhận được tăng gấp [DescArg2] lần, <VulnerabilityIconKeywords:Trọng thương> tất cả kẻ địch trong [DescArg3] lượt"
   },
-  State_47495_Name = {
+  State_47495_Desc = {
     Text = "Nhân cách u uất: Cũng sẽ khiến các thể thức tỉnh khác nhận được [DescArg1] lần lượng điên cuồng, <WeaknessIconKeywords:Suy nhược> tất cả kẻ địch trong [DescArg3] lượt. <AwakerCard_24Lost:Nhân cách cuồng loạn: Lượng điên cuồng nhận được tăng lên [DescArg2] lần, trọng thương tất cả kẻ địch trong [DescArg3] lượt>"
   },
-  State_47496_Name = {
+  State_47496_Desc = {
     Text = "<AwakerCard_24Lost:Nhân cách u uất: cũng sẽ làm cho các thân thể được đánh thức khác nhận được [DescArg1] lần lượng điên cuồng, làm suy nhược tất cả kẻ địch trong [DescArg3] lượt.>Nhân cách cuồng loạn: lượng điên cuồng nhận được tăng gấp [DescArg2] lần, <VulnerabilityIconKeywords:Trọng thương> tất cả kẻ địch trong [DescArg3] lượt"
   },
-  State_47498_Name = {
+  State_47498_Desc = {
     Text = "<AwakerCard_24Lost:Nhân cách u uất: nhận thêm [DescArg1] điểm điên cuồng.>Nhân cách cuồng loạn: tăng thêm [DescArg2] đòn tấn công gây thương tích"
   },
-  State_47499_Name = {
+  State_47499_Desc = {
     Text = "<AwakerCard_24Lost:Nhân cách u uất: nhận thêm [DescArg1] điểm điên cuồng.>Nhân cách hưng phấn: nhận thêm [DescArg2] lần lá chắn"
   },
-  State_47500_Name = {
+  State_47500_Desc = {
     Text = "Nhân cách u uất: Nhận thêm <Energy: [DescArg1] > điểm điên cuồng. <AwakerCard_24Lost:Nhân cách cuồng loạn: Nhận thêm [DescArg2] lần lá chắn>"
   },
   State_47517_Desc = {
@@ -14826,7 +14999,7 @@ Phe ta
     Text = "Bảng đếm của quyết tâm của Cá Tuyết Bạc__\"chỉ dùng cho phát triển\""
   },
   State_47528_Desc = {
-    Text = "Trong lượt này, \"Đánh\"+ [DescArg1]% sát thương <PVPPenetrateKeywords:xuyên thấu>."
+    Text = "Trong lượt này, \"Đánh\" cũng gây một nửa sát thương lên kẻ địch phía sau mục tiêu."
   },
   State_47528_Name = {Text = "Dư Uy"},
   State_47530_Desc = {
@@ -14931,19 +15104,19 @@ Phe ta
   State_47873_Name = {
     Text = "<PVPVulnerabilityIconColour:chảy máu>"
   },
-  State_47887_Name = {
+  State_47887_Desc = {
     Text = "Tùy thuộc vào giới vực của đội hình hiện tại, nhận các hiệu ứng khác nhau"
   },
-  State_47888_Name = {
+  State_47888_Desc = {
     Text = "Huyết Nhục:\"24\" mỗi tiêu thụ 1 điểm Điểm tính toán <EmbryoFusionIconKeywords:Dung hợp Phôi thai> +[Blood:DescArg1], nhận [StateArg3] điểm <PowerIconKeywords:Sức mạnh>, bùng nổ điên cuồng của \"24\"được hưởng thêm 300% tăng cường Sức mạnh"
   },
-  State_47889_Name = {
+  State_47889_Desc = {
     Text = "Hải Vực: Sát thương do \"24\" gây ra được hưởng [StateArg2]% <TentacleInjurieIconKeywords:thương tổn xúc tu> tăng cường, và gây <IntoxicationIconKeywords:ngộ độc> 10% sát thương. Bùng nổ điên cuồng của \"24\" có thể kích hoạt [StateArg6]% <IntoxicationIconKeywords:ngộ độc> của kẻ địch."
   },
-  State_47892_Name = {
+  State_47892_Desc = {
     Text = "Hỗn Mang: Tỉ lệ chí mạng và Sát thương chí mạng của \"24\"+[StateArg4]%. Mỗi lần sử dụng Mật lệnh, Sát thương cuối cùng của Bùng nổ điên cuồng của \"24\" tăng thêm [StateArg1]%"
   },
-  State_47894_Name = {
+  State_47894_Desc = {
     Text = "Siêu việt:\"24\" gây sát thương nhận thêm [StateArg5]% từ <RetaliateIconKeywords:phản công>. Khi kết thúc lượt, trộn 1 lá \"cảm hứng\" vào rác bài. Giới hạn bài trên tay tăng thêm 2"
   },
   State_48009_Desc = {
@@ -14979,20 +15152,20 @@ Phe ta
   State_48013_Name = {
     Text = "<CardKeyWord:khắcăng: hợp tấu cao cấp>"
   },
-  State_48019_Name = {
+  State_48019_Desc = {
     Text = "<CardKeyWord:mô phỏng diễn dịch>"
   },
-  State_48020_Name = {
+  State_48020_Desc = {
     Text = "<CardKeyWord:linh hồn sinh ra>"
   },
-  State_48021_Name = {
+  State_48021_Desc = {
     Text = "<CardKeyWord:Sương mù xám>"
   },
-  State_48078_Name = {
+  State_48078_Desc = {
     Text = "<CardKeyWord:tinh tú giả lập>"
   },
   State_48099_Desc = {
-    Text = "Khi kết thúc lượt, 「24」 nhận được [DescArg1] điểm điên cuồng, mỗi lần 「24」 giải phóng cơn thịnh nộ bùng phát, hiệu ứng này tăng thêm 1 điểm điên cuồng「.」"
+    Text = "Khi kết thúc lượt, \"24\" nhận được [DescArg1] điểm điên cuồng, mỗi lần \"24\" giải phóng cơn thịnh nộ bùng phát, hiệu ứng này tăng thêm 1 điểm điên cuồng\".\""
   },
   State_48099_Name = {
     Text = "Nghiên cứu hành vi của Pavlov"
@@ -15023,7 +15196,7 @@ Phe ta
     Text = "người trong gương"
   },
   State_48140_Desc = {
-    Text = "Khi bắt đầu khám phá, \"24\" vào trạng thái Nhân cách u uất.\n<School_1:Hỗn Mang·U uất>: Nhận <Posse:[StateArg1]> điểm Năng lượng chìa khóa bạc, lần tiếp theo Mật lệnh có hiệu lực 2 lần.\n<School_1:Hỗn Mang·Cuồng loạn>: Gây thương 3 lần, khiến tất cả sát thương mà \"24\" gây ra tăng lên [StateArg2] điểm.\n<School_2:Hải Vực·U uất>: <WeaknessIconKeywords:Suy nhược> và <VulnerabilityIconKeywords:Trọng thương> mục tiêu 2 lượt, tạo ra 1 Xúc tu, <TentacleInjurieIconKeywords:thương tổn xúc tu>+ [StateArg3].\n<School_2:Hải Vực·Cuồng loạn>: Sát thương này được hưởng [StateArg4]% tăng sát thương <TentacleInjurieIconKeywords:thương tổn xúc tu>, và gây <IntoxicationIconKeywords:Ngộ độc> bằng 30% sát thương gây ra cho tất cả kẻ địch.\n<School_3:Huyết Nhục·U uất>: <EmbryoFusionIconKeywords:Dung hợp Phôi thai> +[Blood:StateArg5], tích lũy [StateArg6] điểm lượng hồi phục Lò nung đỏ thẫm.\n<School_3:Huyết Nhục·Cuồng loạn>: Sát thương được hưởng 6 lần tăng sát thương <PowerIconKeywords:Sức mạnh> và gây <BleedingIconKeywords:Chảy máu> bằng 200% sát thương gây ra lên mục tiêu, nhận [StateArg7] điểm <PowerIconKeywords:Sức mạnh>.\n<School_4:Siêu Chiều·U uất>: Thêm 2 lá \"Cảm hứng\" vào tay, khiến <PowerIconKeywords:Sức mạnh> của mục tiêu tạm thời giảm [StateArg8] điểm.\n<School_4:Siêu Chiều·Cuồng loạn>: Nhận <RetaliateIconKeywords:phản công> bằng 15% sát thương gây ra, sau đó gây <FixedDamage:Sát Thương Thuần Túy> tương đương cho các kẻ địch khác. Mỗi lá \"Cảm hứng\" được chơi trong lượt này, khiến sát thương đó tăng lên [StateArg9] điểm trong lượt này, tối đa tăng [StateArg10] điểm."
+    Text = "Khi bắt đầu thám hiểm, \"24\" bước vào trạng thái Nhân cách u uất.\n<School_1:Hỗn Mang · U uất>: nhận <Posse:[StateArg1]> điểm Năng lượng chìa khóa bạc, Mật lệnh lần tới có hiệu lực 2 lần.\n<School_1:Hỗn Mang · Hưng Cảm>: gây 3 lần sát thương, khiến toàn bộ sát thương mà \"24\" gây ra Tăng Sát Thương [StateArg2] điểm.\n<School_2:Hải Vực · U uất>: khiến mục tiêu chịu <WeaknessIconKeywords:Suy nhược> và <VulnerabilityIconKeywords:Trọng thương> 2 hiệp, tạo ra 1 Xúc tu, <TentacleInjurieIconKeywords:thương tổn xúc tu> + [StateArg3].\n<School_2:Hải Vực · Hưng Cảm>: sát thương này nhận [StateArg4]% tăng thêm từ <TentacleInjurieIconKeywords:thương tổn xúc tu>, đồng thời gây <IntoxicationIconKeywords:Ngộ độc> bằng 30% sát thương gây ra lên toàn bộ kẻ địch.\n<School_3:Huyết Nhục · U uất>: <EmbryoFusionIconKeywords:Dung hợp Phôi thai> +[Blood:StateArg5], tích lũy [StateArg6] điểm Trả lời Lò nung đỏ thẫm.\n<School_3:Huyết Nhục · Hưng Cảm>: sát thương nhận 6 lần tăng thêm từ <PowerIconKeywords:Sức mạnh> và gây cho mục tiêu <BleedingIconKeywords:Chảy máu> bằng 200% sát thương gây ra, nhận [StateArg7] điểm <PowerIconKeywords:Sức mạnh>.\n<School_4:Siêu Chiều · U uất>: thêm 2 lá \"Cảm hứng\" vào tay, khiến <ExhaustionIconKeywords:Sức mạnh> của mục tiêu tạm thời giảm [StateArg8] điểm.\n<School_4:Siêu Chiều · Hưng Cảm>: nhận <RetaliateIconKeywords:phản công> bằng 15% sát thương gây ra, sau đó gây <FixedDamage:Sát Thương Thuần Túy> tương đương lên những kẻ địch khác. Hiệp này mỗi khi chơi 1 lá \"Cảm hứng\", khiến sát thương này trong hiệp tăng thêm [StateArg9] điểm, tối đa tăng [StateArg10] điểm."
   },
   State_48140_Name = {
     Text = "Giới vực và Hiệu ứng Nhân cách"
@@ -15109,7 +15282,7 @@ Phe ta
   State_49149_WeaponDesc = {
     Text = "Sau khi sử dụng, hãy loại bỏ nó vĩnh viễn."
   },
-  State_49207_Name = {
+  State_49207_Desc = {
     Text = "Nhận 100 Năng lượng chìa khóa"
   },
   State_49225_Desc = {
@@ -15188,7 +15361,7 @@ Phe ta
     Text = "trung thành"
   },
   State_49558_Desc = {
-    Text = "Mỗi lượt lực lượng tăng <StateArg1> điểm."
+    Text = "Mỗi lượt lực lượng tăng [StateArg1] điểm."
   },
   State_49558_Name = {
     Text = "Lời cầu nguyện của cát"
@@ -15323,7 +15496,7 @@ Phe ta
     Text = "Mỗi lớp làm chậm khiến tiêu thụ sức tính toán của thẻ bài tăng thêm 1 điểm."
   },
   State_49958_Desc = {
-    Text = "Khi chịu Sát thương chủ động và thương tổn xúc tu, Phong ấn Bùng nổ và tất cả thẻ bài của Thể thức tỉnh tấn công trong 1 lượt, xóa 1 lớp <ResentChainsKeywords:Dây xích oán hận>."
+    Text = "Khi nhận Sát thương chủ động, Phong ấn đòn tấn công của Thể thức tỉnh, Bùng nổ và tất cả thẻ lệnh trong 1 lượt, loại bỏ 1 lớp <ResentChainsKeywords:Dây xích oán hận>."
   },
   State_49958_Name = {
     Text = "<ResentChainsKeywords1:Dây xích oán hận>"
@@ -15574,7 +15747,7 @@ Phe ta
     Text = "<CardKeyWord:dâng hiến cho sự khai sáng>"
   },
   State_53673_Desc = {
-    Text = "Số lượng tuyến thể phân chia có thể đạt tối đa 10 cái."
+    Text = "Phân chia tuyến sở hữu tối đa 10 lá."
   },
   State_53673_Name = {
     Text = "Giới hạn phân chia tuyến"
@@ -15604,7 +15777,7 @@ Phe ta
     Text = "Bài thơ hoang tưởng · Nộ"
   },
   State_53759_Desc = {
-    Text = "Tất cả các thân thể được đánh thức tạo ra lá chắn và phục hồi sức sống, hiệu ứng giảm <PowerIconKeywords:lực lượng> được cải thiện [DescArg1]%, \"Phân Hoa Chương\" tăng cường khả năng hồi phục."
+    Text = "Tất cả các thân thể được đánh thức tạo ra lá chắn và phục hồi sức sống, hiệu ứng giảm <ExhaustionIconKeywords:lực lượng> được cải thiện [DescArg1]%, \"Phân Hoa Chương\" tăng cường khả năng hồi phục."
   },
   State_53759_Name = {
     Text = "Bi thương thi phẩm · Ai"
@@ -15682,7 +15855,7 @@ Phe ta
     Text = "Số lần Sát thương chủ động của Orci gây ra +1, kéo dài [Layer] lượt."
   },
   State_54071_Name = {
-    Text = "Bảy Nghệ Thuật, Tám Đức Hảo"
+    Text = "Sự hiến dâng quyết tâm"
   },
   State_54121_Desc = {
     Text = "Trong trận chiến này, \"Quái thú hỗn loạn\" gây ra sát thương cơ bản tăng [Layer]%."
@@ -15733,11 +15906,11 @@ Phe ta
     Text = "Bữa tiệc điên rồ của xác chết biến dạng"
   },
   State_54798_Desc = {
-    Text = "Tất cả thân thể được đánh thức gây lá chắn, hồi sức sống, hiệu ứng giảm <PowerIconKeywords:lực lượng> tăng [StateArg1]%, hiệu quả hồi phục của chương Phức Hoa được tăng cường."
+    Text = "Tất cả thân thể được đánh thức gây lá chắn, hồi sức sống, hiệu ứng giảm lực lượng tăng [StateArg1]%, hiệu quả hồi phục của chương Phức Hoa được tăng cường."
   },
   State_54798_Name = {Text = "\"ai\""},
   State_54799_Desc = {
-    Text = "Tất cả các hiệu ứng <RetaliateIconKeywords:phản công>, <IntoxicationIconKeywords:trúng độc>, nhận <PowerIconKeywords:lực lượng> do thân thể được đánh thức gây ra tăng [StateArg1]%. Lực lượng của Chương Phức Hoa được tăng cường."
+    Text = "Tất cả các hiệu ứng phản công, trúng độc, nhận lực lượng do thân thể được đánh thức gây ra tăng [StateArg1]%. Lực lượng của Chương Phức Hoa được tăng cường."
   },
   State_54799_Name = {Text = "\"sợ\""},
   State_54800_Desc = {
@@ -15759,23 +15932,23 @@ Phe ta
   State_55113_Name = {
     Text = "Sự tái ngộ của hoa và thơ"
   },
-  State_55465_Name = {
+  State_55465_Desc = {
     Text = "Tiêu thụ [Layer] lớp ẩn dụ\"nộ\" và gây thêm [DescArg1] lần thương"
   },
-  State_55466_Name = {
+  State_55466_Desc = {
     Text = "Tiêu thụ [Layer] lớp ẩn dụ\"buồn\", hồi phục <Heal:[Heal:DescArg1]> điểm sức sống"
   },
-  State_55467_Name = {
+  State_55467_Desc = {
     Text = "Tiêu thụ [Layer] lớp ẩn dụ\"sợ\", đồng thời nhận thêm [Power:DescArg1] điểm<PowerIconKeywords:lực lượng>"
   },
-  State_55469_Name = {
+  State_55469_Desc = {
     Text = "Tiêu thụ [Layer] lớp ẩn dụ \"hỷ\", thêm vào đó nhận được <Energy:[Energy:DescArg1]> điểm điên cuồng"
   },
   State_55470_Name = {
     Text = "đòn tấn công gãy cổ"
   },
   State_55485_Desc = {
-    Text = "Cassia đánh ra [Layer] lá bài tiếp theo sẽ nhận được lực lượng bằng 10% sức tấn công của bản thân."
+    Text = "[Layer] lá bài tiếp theo Kasia chơi nhận [StateArg1] điểm <PowerIconKeywords:sức mạnh>."
   },
   State_55485_Name = {
     Text = "Cười thả ga"
@@ -15792,16 +15965,16 @@ Phe ta
   State_55489_Name = {
     Text = "Bước nhảy không-thời gian"
   },
-  State_55806_Name = {
+  State_55806_Desc = {
     Text = "<PoetryKeywords:Thơ dâng>: tạo hiệu ứng xấu lên tất cả kẻ địch <PVPWonderfulEffectKeywords:hiệu ứng kỳ diệu> hoặc cho toàn bộ đồng minh hiệu ứng tích cực <PVPWonderfulEffectKeywords:hiệu ứng kỳ diệu> hoặc rút 1 lá bài, nhận 1 Điểm tính toán. Lần thơ dâng cuối cùng kích hoạt 2 lần"
   },
-  State_55807_Name = {
+  State_55807_Desc = {
     Text = "Rút 1 lá bài, nhận được 1 sức tính toán"
   },
-  State_55808_Name = {
+  State_55808_Desc = {
     Text = "<PoetryKeywords:Thơ dâng>: Cung cấp cho tất cả đồng minh hiệu ứng tích cực <PVPWonderfulEffectKeywords:hiệu ứng tuyệt diệu> hoặc rút một lá bài, nhận một sức tính toán. Lần thơ dâng cuối cùng kích hoạt 2 lần"
   },
-  State_55809_Name = {
+  State_55809_Desc = {
     Text = "Gây hiệu ứng tiêu cực lên tất cả kẻ địch <PVPWonderfulEffectKeywords:hiệu ứng kỳ diệu>"
   },
   State_55811_Desc = {
@@ -15810,13 +15983,13 @@ Phe ta
   State_55811_Name = {
     Text = "<ComaColour:quyết định>"
   },
-  State_55813_Name = {
+  State_55813_Desc = {
     Text = "<PoetryKeywords:Thơ dâng>:tạo hiệu ứng xấu lên tất cả kẻ địch <PVPWonderfulEffectKeywords:hiệu ứng kỳ diệu> hoặc rút 1 lá bài, nhận 1 sức tính toán. Lần thơ dâng cuối cùng kích hoạt 2 lần"
   },
-  State_55814_Name = {
+  State_55814_Desc = {
     Text = "<PoetryKeywords:Thơ dâng>: cho toàn bộ địch hiệu ứng tiêu cực <PVPWonderfulEffectKeywords:hiệu ứng kỳ diệu> hoặc cho toàn bộ đồng minh hiệu ứng tích cực <PVPWonderfulEffectKeywords:hiệu ứng kỳ diệu>. Lần thơ dâng cuối cùng kích hoạt 2 lần"
   },
-  State_55816_Name = {
+  State_55816_Desc = {
     Text = "Cho tất cả đồng minh hiệu ứng có lợi <PVPWonderfulEffectKeywords:hiệu ứng kỳ diệu>"
   },
   State_55824_Desc = {
@@ -15864,7 +16037,7 @@ Phe ta
   },
   State_56030_Name = {Text = "Tuyết"},
   State_56031_Desc = {
-    Text = "Mỗi lần gây ra sát thương trong lượt này, tỷ lệ chí mạng tạm thời +[Layer]%."
+    Text = "Hiệp này mỗi khi gây 1 lần sát thương chủ động hoặc thương tổn xúc tu, Tỷ lệ chí mạng tạm thời +[Layer]%."
   },
   State_56031_Name = {Text = "bướm"},
   State_56034_Desc = {
@@ -15966,13 +16139,13 @@ Phe ta
     Text = "Hoa và Thơ"
   },
   State_56400_Desc = {
-    Text = "Sau khi \"đánh\", các \"kỹ năng\" của bản thân trong tay sẽ lần lượt biến thành các \"kỹ năng\" khác theo thứ tự [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "Sau \"Đánh\", biến \"Kỹ Năng\" của bản thân trên Tay theo thứ tự thành \"Kỹ Năng\" khác [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_56400_Name = {
     Text = "Hoa và Thơ của Quá Khứ"
   },
   State_56402_Desc = {
-    Text = "Sở hữu ẩn dụ <D06CardKeyWordnu:「nộ」> [DescArg2] tầng: 「Bài thơ cuồng tưởng」khi nhảy vọt, gây thêm thương. \n sở hữu ẩn dụ <D06CardKeyWordai:「ai」> [DescArg3] tầng: 「Bài thơ ai động」khi nhảy vọt, hồi phục thêm sức sống. \n sở hữu ẩn dụ <D06CardKeyWordxi:「hỷ」> [DescArg1] tầng: 「Bài thơ ảo mộng」khi nhảy vọt, làm thân thể được đánh thức nhận được điên cuồng. \n sở hữu ẩn dụ <D06CardKeyWordju:「sợ hãi」> [DescArg4] tầng: 「Trang thơ quái đản」khi nhảy vọt, nhận thêm lực lượng."
+    Text = "Sở hữu ẩn dụ <D06CardKeyWordnu:\"nộ\"> [DescArg2] tầng: \"Bài thơ cuồng tưởng\"khi nhảy vọt, gây thêm thương. \n sở hữu ẩn dụ <D06CardKeyWordai:\"ai\"> [DescArg3] tầng: \"Bài thơ ai động\"khi nhảy vọt, hồi phục thêm sức sống. \n sở hữu ẩn dụ <D06CardKeyWordxi:\"hỷ\"> [DescArg1] tầng: \"Bài thơ ảo mộng\"khi nhảy vọt, làm thân thể được đánh thức nhận được điên cuồng. \n sở hữu ẩn dụ <D06CardKeyWordju:\"sợ hãi\"> [DescArg4] tầng: \"Trang thơ quái đản\"khi nhảy vọt, nhận thêm lực lượng."
   },
   State_56402_Name = {Text = "Ẩn dụ"},
   State_57166_Desc = {
@@ -16014,7 +16187,7 @@ Phe ta
   State_57326_Name = {
     Text = "Hoa và Thơ của Quá Khứ"
   },
-  State_57335_Name = {
+  State_57335_Desc = {
     Text = "Thẻ này gây sát thương tăng thêm [DescArg1] lần sức mạnh"
   },
   State_57356_Name = {
@@ -16023,7 +16196,7 @@ Phe ta
   State_57368_Name = {
     Text = "Trạng thái@Bệ phản công từ vực sâu"
   },
-  State_57413_Name = {
+  State_57413_Desc = {
     Text = "Mỗi điểm lá chắn làm tăng sát thương của thẻ này [DescArg1] điểm"
   },
   State_57417_Desc = {
@@ -16069,7 +16242,7 @@ Phe ta
     Text = "Cây gậy của người chăn cừu"
   },
   State_57767_Desc = {
-    Text = "<PVPWeaponKeywords:Bánh xe định mệnh>:Khi kết thúc lượt, trừ <Energy:[Energy:StateArg1]> Aliemus để chuyển hóa thành <PVPDerivativeCardKeywords_12:「Ước nguyện Nhỏ」>, nếu chuyển hóa thất bại thì nhận <Energy:[Energy:StateArg2]> Aliemus."
+    Text = "<PVPWeaponKeywords:Bánh xe định mệnh>:Khi kết thúc lượt, trừ <Energy:[Energy:StateArg1]> Aliemus để chuyển hóa thành <PVPDerivativeCardKeywords_12:\"Ước nguyện Nhỏ\">, nếu chuyển hóa thất bại thì nhận <Energy:[Energy:StateArg2]> Aliemus."
   },
   State_57767_Name = {
     Text = "Buổi biểu diễn không bao giờ ngừng"
@@ -16177,7 +16350,7 @@ Phe ta
     Text = "Bản cập nhật này tăng tỷ lệ chí mạng trong [Layer] %."
   },
   State_58259_Desc = {
-    Text = "Đội duy nhất: Tỉ lệ chí mạng của người trang bị tăng <WeaponEffect_Num:[StateArg1]%. Người trang bị sau khi giết kẻ địch sẽ nhận được <WeaponEffect_Num:[StateArg2]> dấu đen, có thể kích hoạt tối đa 3 lần trong cuộc thám hiểm. Sau khi kích hoạt 3 lần, tỉ lệ chí mạng của người trang bị sẽ vĩnh viễn tăng <WeaponEffect_Num:[StateArg3]%> trong cuộc thám hiểm này."
+    Text = "Đội duy nhất: Tỉ lệ chí mạng của người trang bị tăng <WeaponEffect_Num:[StateArg1]%>. Người trang bị sau khi giết kẻ địch sẽ nhận được <WeaponEffect_Num:[StateArg2]> dấu đen, có thể kích hoạt tối đa 3 lần trong cuộc thám hiểm. Sau khi kích hoạt 3 lần, tỉ lệ chí mạng của người trang bị sẽ vĩnh viễn tăng <WeaponEffect_Num:[StateArg3]%> trong cuộc thám hiểm này."
   },
   State_58259_WeaponDesc = {
     Text = "Tỉ lệ chí mạng của người trang bị tăng <WeaponEffect_Num:[StateArg1]%>. Sau khi người trang bị giết kẻ thù, nhận được <WeaponEffect_Num:[DescArg2]> điểm dấu đen, có thể kích hoạt tối đa 3 lần trong cuộc thám hiểm ([DescArg1]/3). Sau khi kích hoạt 3 lần, tỉ lệ chí mạng của người trang bị sẽ tăng vĩnh viễn <WeaponEffect_Num:[StateArg3]%> trong lần khám phá này."
@@ -16221,13 +16394,13 @@ Phe ta
   State_58947_Desc = {
     Text = "Bản cập nhật này tăng tỷ lệ chí mạng trong [Layer] %."
   },
-  State_59078_Name = {
+  State_59078_Desc = {
     Text = ", có thể sử dụng 1 lần"
   },
-  State_59079_Name = {
+  State_59079_Desc = {
     Text = ", có thể sử dụng 2 lần"
   },
-  State_59080_Name = {
+  State_59080_Desc = {
     Text = ",có thể sử dụng 3 lần"
   },
   State_59117_Desc = {
@@ -16287,16 +16460,16 @@ Phe ta
   State_59439_Name = {
     Text = "Nếu có trạng thái nào đó, sát thương nhận phải sẽ gấp đôi__\"Chỉ dùng cho phát triển\""
   },
-  State_59519_Name = {
+  State_59519_Desc = {
     Text = "Chọn 1 thẻ lệnh từ bộ bài rút hoặc đống bài bỏ, đưa vào tay và giảm tiêu thụ sức tính toán xuống 0"
   },
   State_59520_Desc = {
-    Text = "Sau khi đánh ra, rút 2 thẻ bài và giảm sức tính toán của chúng tương đương với sức tính toán thực tế của thẻ bài khắcăng, mỗi trận chiến chỉ có hiệu lực 1 lần."
+    Text = "Chi phí sức tính toán của thẻ bài khắcăng +1. Sau khi sử dụng, rút 3 thẻ bài và giảm sức tính toán của chúng tương đương với sức tính toán của thẻ bài khắcăng. Trong trận chiến này, hiệu lực khắcăng sẽ bị vô hiệu."
   },
   State_59520_Name = {
     Text = "<WhiteQuality:lý của tri thức>"
   },
-  State_59521_Name = {
+  State_59521_Desc = {
     Text = "Mất 10% sinh lực hiện tại([DescArg1])"
   },
   State_59522_Desc = {
@@ -16305,7 +16478,7 @@ Phe ta
   State_59522_Name = {
     Text = "<WhiteQuality:Lý thuyết về niềm vui>"
   },
-  State_59525_Name = {
+  State_59525_Desc = {
     Text = "Thẻ lệnh tương ứng nhận được 50 điểm điên cuồng từ thân thể được đánh thức"
   },
   State_59526_Desc = {
@@ -16317,7 +16490,7 @@ Phe ta
   State_59534_Name = {
     Text = "Khi dấu hiệu này tồn tại, thẻ này sẽ bị cấm kích hoạt ảo ảnh.__\"Chỉ dùng cho phát triển\""
   },
-  State_59560_Name = {
+  State_59560_Desc = {
     Text = "Chọn một thẻ bài đã nhận được ba đại chất thể khắcăng để thêm vào tay"
   },
   State_59671_Desc = {
@@ -16333,15 +16506,15 @@ Phe ta
     Text = "Khi nhặt, mất tất cả các sáng tạo khác, nhận ngẫu nhiên 2 đồ tạo tác vàng."
   },
   State_59878_Desc = {
-    Text = "Khi kết thúc lượt, giảm thêm 1 lớp \"Hỗn Mang\" và nhận [StateArg1] <PowerIconKeywords:lực lượng>. Máu của phân thân \"N\"được triệu hồi sau đó tăng 200%, sau khi chết sẽ không làm giảm số lớp \"Hỗn Mang\" của \"N\" và không nhận <PowerIconKeywords:lực lượng>."
+    Text = "Khi kết thúc hiệp, giảm thêm 1 lớp \"Hỗn Mang\" và nhận [StateArg1] <PowerIconKeywords:Sức Mạnh>. Phân thân của \"N\" được gọi sau đó tăng 200% lượng máu, sau khi chết không còn khiến \"N\" giảm số lớp \"Hỗn Mang\" và nhận <PowerIconKeywords:Sức Mạnh>."
   },
   State_59878_Name = {
     Text = "hỗn loạn đến"
   },
-  State_59991_Name = {
+  State_59991_Desc = {
     Text = ",lá bài này khi đánh ra sẽ tiêu thụ tối đa 5 tầng <EnergyStorageKeywords:chứa lực>"
   },
-  State_59993_Name = {
+  State_59993_Desc = {
     Text = "Phục hồi 10% sức sống đã mất([DescArg1])"
   },
   State_60000_Desc = {
@@ -16354,7 +16527,7 @@ Phe ta
   State_60028_Name = {
     Text = "Lồng điên cuồng"
   },
-  State_60044_Name = {
+  State_60044_Desc = {
     Text = "Dùng [Layer] lần rồi tiêu thụ"
   },
   State_60083_Desc = {
@@ -16410,7 +16583,7 @@ Phe ta
     Text = "Mọi sát thương gây ra bị giảm [DescArg1] %."
   },
   State_60106_Desc = {
-    Text = "Sau khi bắt đầu lượt, một lá bài ngẫu nhiên trong tay sẽ có sức tính toán tiêu thụ thay đổi thành 3, và sẽ được khôi phục vào cuối lượt."
+    Text = "Sau khi bắt đầu hiệp, ngẫu nhiên khiến Giá trị Điểm tính toán của 1 lá trên Tay đổi thành 3, khôi phục khi kết thúc hiệp."
   },
   State_60106_Name = {
     Text = "Lồng điên cuồng"
@@ -16512,7 +16685,7 @@ Phe ta
   State_60265_Name = {
     Text = "<BleedingColour: huyết tan>"
   },
-  State_60279_Name = {
+  State_60279_Desc = {
     Text = "Thẻ này sẽ bị tiêu thụ vào cuối lượt"
   },
   State_60284_Desc = {
@@ -16547,10 +16720,10 @@ Phe ta
     Text = "Sau khi kích hoạt cơn thịnh nộ bùng phát trong lượt này, hồi phục 5% sức sống đã mất ([DescArg1])."
   },
   State_60315_Name = {Text = "Requiem"},
-  State_60336_Name = {
+  State_60336_Desc = {
     Text = "Đánh ra để nhận 1 điểm sức tính toán và rút 1 lá bài, nhưng lá bài này sẽ bị hao phí"
   },
-  State_60339_Name = {
+  State_60339_Desc = {
     Text = "Vòng này sau khi sử dụng sẽ nhận được 1 điểm sức tính toán và rút 1 thẻ bài, nhưng thẻ bài này sẽ bị tiêu thụ"
   },
   State_60367_Desc = {
@@ -16704,16 +16877,16 @@ Phe ta
     Text = "Khi kết thúc lượt, nhận 10 tầng \"Huyết Thệ\", \"Huyết Thệ\" sẽ bị loại bỏ 1 tầng khi nhận thương."
   },
   State_60543_Name = {
-    Text = "Ngọn lửa của tim đèn"
+    Text = "Ngọn lửa wick"
   },
-  State_60554_Name = {
+  State_60554_Desc = {
     Text = "<HuihuanbKeywords:âm nhạc vòng quay>"
   },
-  State_60558_Name = {
+  State_60558_Desc = {
     Text = "<HuihuanbKeywords:âm nhạc vòng quay>"
   },
   State_60562_Desc = {
-    Text = "Sau khi được đánh ra, hiệu lực sẽ kích hoạt 2 lần và chuyển thành \"âm nhạc tích tụ\""
+    Text = "Sau khi chơi, có hiệu lực thêm 1 lần và biến thành \"Nhạc điệu tích lũy\"."
   },
   State_60562_Name = {
     Text = "<HuihuanaKeywords:nhạc hồi âm>"
@@ -16728,12 +16901,12 @@ Phe ta
     Text = "Sau khi đánh ra, Hamlin nhận được 3 điểm điên cuồng."
   },
   State_60567_Name = {
-    Text = "<XushiAKeywords:xứ thế âm nhạc>"
+    Text = "<XushiBKeywords:âm nhạc tích lũy sức mạnh>"
   },
-  State_60568_Name = {
-    Text = "<XushiAKeywords:xứ thế âm nhạc>"
+  State_60568_Desc = {
+    Text = "<XushiAKeywords:Nhạc điệu tích lũy>"
   },
-  State_60569_Name = {
+  State_60569_Desc = {
     Text = "<XushiBKeywords:âm nhạc tích lũy sức mạnh>"
   },
   State_60570_Desc = {
@@ -16742,7 +16915,7 @@ Phe ta
   State_60570_Name = {
     Text = "<XushiBKeywords:âm nhạc tích lũy sức mạnh>"
   },
-  State_60571_Name = {
+  State_60571_Desc = {
     Text = "<HuihuanaKeywords:nhạc hồi âm>"
   },
   State_60576_Desc = {
@@ -16768,7 +16941,7 @@ Phe ta
     Text = "Sau khi lượt hành động kết thúc, người trang bị nhận được 5 điểm điên cuồng. Sau khi người trang bị phát động cơn thịnh nộ bùng nổ, tỷ lệ chí mạng, sát thương chí mạng, lá chắn và hồi phục sinh lực của thẻ lệnh tiếp theo được đánh trong lượt này tăng <WeaponEffect_Num:[StateArg1]%>."
   },
   State_60898_Desc = {
-    Text = "Khi chịu Sát thương chủ động và thương tổn xúc tu, Phong ấn Bùng nổ và tất cả thẻ bài của Thể thức tỉnh tấn công trong 1 lượt, xóa 1 lớp <ResentChainsKeywords:Dây xích oán hận>."
+    Text = "Khi nhận Sát thương chủ động, Phong ấn đòn tấn công của Thể thức tỉnh, Bùng nổ và tất cả thẻ lệnh trong 1 lượt, loại bỏ 1 lớp <ResentChainsKeywords:Dây xích oán hận>."
   },
   State_60898_Name = {
     Text = "<ResentChainsKeywords1:Dây xích oán hận>"
@@ -16829,7 +17002,7 @@ Phe ta
     Text = "Chương thứ tư"
   },
   State_61085_Desc = {
-    Text = "Sức tính toán tiêu thụ - 2, có hiệu lực sau khi đánh 2 lần, đổi thành \"âm nhạc tích thế\""
+    Text = "Giá trị Điểm tính toán -2; sau khi chơi, có hiệu lực thêm 1 lần và biến thành \"Nhạc điệu tích lũy\"."
   },
   State_61085_Name = {
     Text = "<HuihuanbKeywords:âm nhạc vòng quay>"
@@ -16926,12 +17099,12 @@ Phe ta
     Text = "Trang bị tăng sát thương cơ bản <WeaponEffect_Num:[StateArg1]%>. Khi chiến đấu bắt đầu, người trang bị nhận được 25 lớp \"Băng Tuyết\", sau khi người trang bị đánh ra thẻ bài, họ nhận được 2 điểm điên cuồng và loại bỏ 1 lớp. Khi \"Băng Tuyết\" bị loại bỏ hoàn toàn, người trang bị nhận được <WeaponEffect_Num:[StateArg2]%> tỷ lệ chí mạng(còn lại [DescArg1] lớp Băng Tuyết)"
   },
   State_65362_Desc = {
-    Text = "Mỗi khi tích lũy nhận [StateArg1] lần thương chủ động (còn lại [Layer] lần), ngẫu nhiên đóng băng 1 thẻ lệnh trong tay."
+    Text = "Mỗi khi tích lũy chịu [StateArg1] lần Sát thương chủ động (còn lại [Layer] lần), ngẫu nhiên Đóng băng 1 thẻ lệnh trên Tay."
   },
   State_65362_Name = {
     Text = "Sương trở lại"
   },
-  State_65463_Name = {
+  State_65463_Desc = {
     Text = "Nhận được 5 điểm ấn đen"
   },
   State_65490_Desc = {
@@ -16965,19 +17138,19 @@ Phe ta
   State_65559_Name = {
     Text = "Bản vụn cổ xưa"
   },
-  State_65564_Name = {
+  State_65564_Desc = {
     Text = "\n<D05EX_Relic:Các thành viên của đoàn khảo sát ngày càng nghi ngờ Hiro, bạn phải đưa ra quyết định trước khi kẻ thù đến gần, để ổn định đội ngũ>"
   },
-  State_65565_Name = {
+  State_65565_Desc = {
     Text = "\n<D05EX_Relic:bỏ qua sự nghi ngờ của đồng đội, tiếp tục tiến lên>"
   },
-  State_65566_Name = {
+  State_65566_Desc = {
     Text = "\n<D05EX_Relic:giải thích tình hình với thành viên đoàn khảo sát>"
   },
-  State_65567_Name = {
+  State_65567_Desc = {
     Text = "\n<D05EX_Relic:Kìm hãm Hiro để tiếp tục bảo vệ các thành viên trong nhóm>"
   },
-  State_65568_Name = {
+  State_65568_Desc = {
     Text = "\n<D05EX_Relic:khống chế Hiro và sử dụng lực lượng của thân thể được đánh thức để bảo vệ thành viên trong nhóm>"
   },
   State_65585_Desc = {
@@ -16993,7 +17166,7 @@ Phe ta
     Text = "Khóa từ cổ xưa đến nay"
   },
   State_66306_Desc = {
-    Text = "Khi chịu Sát thương chủ động và thương tổn xúc tu, Phong ấn Bùng nổ và tất cả thẻ bài của Thể thức tỉnh tấn công trong 1 lượt, xóa 1 lớp <ResentChainsKeywords:Dây xích oán hận>."
+    Text = "Khi nhận Sát thương chủ động, Phong ấn đòn tấn công của Thể thức tỉnh, Bùng nổ và tất cả thẻ lệnh trong 1 lượt, loại bỏ 1 lớp <ResentChainsKeywords:Dây xích oán hận>."
   },
   State_66306_Name = {
     Text = "<ResentChainsKeywords1:Dây xích oán hận>"
@@ -17102,7 +17275,7 @@ Phe ta
     Text = "Gương mặt khuyết thiếu"
   },
   State_66554_Desc = {
-    Text = "Khi nhặt lên, hãy đặt 1 thẻ <DerivativeCardKeywords_1:「Dư Ảnh Hồi Hưởng」> vào tay."
+    Text = "Khi nhặt lên, hãy đặt 1 thẻ <DerivativeCardKeywords_1:\"Dư Ảnh Hồi Hưởng\"> vào tay."
   },
   State_66554_Name = {
     Text = "thiết bị liên lạc"
@@ -17144,7 +17317,7 @@ Phe ta
     Text = "đĩa hát vui vẻ"
   },
   State_66561_Desc = {
-    Text = "Mỗi 3 lượt, thêm 1 lớp <VulnerabilityIconKeywords:dễ bị tổn thương> cho tất cả kẻ địch. Sau khi gây thương lên kẻ địch có <VulnerabilityIconKeywords:dễ bị tổn thương>, làm mất [DescArg1] điểm <PowerIconKeywords:lực lượng> tạm thời, tối đa 3 lần mỗi lượt."
+    Text = "Mỗi 3 lượt, thêm 1 lớp <VulnerabilityIconKeywords:dễ bị tổn thương> cho tất cả kẻ địch. Sau khi gây thương lên kẻ địch có <VulnerabilityIconKeywords:dễ bị tổn thương>, làm mất [DescArg1] điểm <ExhaustionIconKeywords:lực lượng> tạm thời, tối đa 3 lần mỗi lượt."
   },
   State_66561_Name = {
     Text = "Lễ hội mùa xuân"
@@ -17380,7 +17553,7 @@ Phe ta
     Text = "<WhiteQuality:nguyên lý nhân giống nâng cao>"
   },
   State_67420_Desc = {
-    Text = "Sau khi đánh ra, rút 4 thẻ bài và giảm sức tính toán của chúng tương ứng với mức tiêu thụ sức tính toán thực tế của thẻ bài khắcăng, mỗi trận chiến chỉ có hiệu lực 1 lần."
+    Text = "Chi phí sức tính toán của thẻ bài khắcăng +1. Sau khi đánh, rút 5 thẻ bài và giảm sức tiêu thụ của chúng tương ứng với mức tiêu thụ của thẻ bài khắcăng. Hiệu ứng khắcăng vô hiệu trong trận chiến này."
   },
   State_67420_Name = {
     Text = "<WhiteQuality:Cao cấp lý của tri thức>"
@@ -17398,7 +17571,7 @@ Phe ta
     Text = "bàn lắc thời linh·Đạn bắn"
   },
   State_67600_Desc = {
-    Text = "Sức tính toán tối đa tăng 4, mỗi lần đặt lại bộ bài sẽ thêm 4 lá <DerivativeCardKeywords_4:「cảm hứng」> vào rút bài từ bộ bài."
+    Text = "Sức tính toán tối đa tăng 4, mỗi lần đặt lại bộ bài sẽ thêm 4 lá <DerivativeCardKeywords_4:\"cảm hứng\"> vào rút bài từ bộ bài."
   },
   State_67600_Name = {
     Text = "Được chúc·Nến đen"
@@ -17448,7 +17621,7 @@ Phe ta
     Text = "Thân thể được chúc phúc·Hành đạo"
   },
   State_67612_Desc = {
-    Text = "Tất cả 「tấn công」 gây ra tăng 20% thương harming chí mạng. Khi nhặt, thêm 1 lá <DerivativeCardKeywords_40:「khoảnh khắc đẹp」> vào tay."
+    Text = "Tất cả \"tấn công\" gây ra tăng 20% thương harming chí mạng. Khi nhặt, thêm 1 lá <DerivativeCardKeywords_40:\"khoảnh khắc đẹp\"> vào tay."
   },
   State_67612_Name = {
     Text = "Khoảnh khắc đẹp β"
@@ -17476,7 +17649,7 @@ Phe ta
     Text = "Được chúc · Ý thức khắc ghi β"
   },
   State_67620_Desc = {
-    Text = "Mỗi lượt sau khi đánh lá bài thứ 3, thêm 1 lá <DerivativeCardKeywords_4:「cảm hứng」> vào rác bài. Mỗi lượt sau khi đánh lá bài thứ 6, nhặt 1 lá <DerivativeCardKeywords_4:「cảm hứng」> từ rác bài và thêm vào tay bài."
+    Text = "Mỗi lượt sau khi đánh lá bài thứ 3, thêm 1 lá <DerivativeCardKeywords_4:\"cảm hứng\"> vào rác bài. Mỗi lượt sau khi đánh lá bài thứ 6, nhặt 1 lá <DerivativeCardKeywords_4:\"cảm hứng\"> từ rác bài và thêm vào tay bài."
   },
   State_67620_Name = {
     Text = "Ánh sáng của văn minh"
@@ -17488,7 +17661,7 @@ Phe ta
     Text = "Chúc phúc·nghi thức chim xui xẻo"
   },
   State_67622_Desc = {
-    Text = "Khi dùng hết điểm sức tính toán cuối cùng, nhận được 2 điểm sức tính toán. Mỗi lượt tối đa kích hoạt 2 lần."
+    Text = "Khi tiêu hao hết 1 Điểm tính toán cuối cùng, nhận 2 Điểm tính toán. Mỗi hiệp kích hoạt tối đa 2 lần."
   },
   State_67622_Name = {
     Text = "Máy phân biệt bạc trắng"
@@ -17515,7 +17688,7 @@ Phe ta
   State_67628_Name = {Text = "Bỏ đi"},
   State_67630_Name = {Text = "Bỏ đi"},
   State_67631_Desc = {
-    Text = "Tăng sức tính toán lên 2. Mỗi lần reset bộ bài, thêm 1 lá <DerivativeCardKeywords_9:「chập chững」> vào nguồn rút bài."
+    Text = "Tăng sức tính toán lên 2. Mỗi lần reset bộ bài, thêm 1 lá <DerivativeCardKeywords_9:\"chập chững\"> vào nguồn rút bài."
   },
   State_67631_Name = {Text = "nến đen"},
   State_67632_Name = {Text = "Bỏ đi"},
@@ -17526,7 +17699,7 @@ Phe ta
     Text = "Cân Bất Cân Xứng"
   },
   State_67635_Desc = {
-    Text = "Khi nhặt, tất cả các thân thể được đánh thức nhận được 50 điểm điên cuồng, trộn 2 lá <DerivativeCardKeywords_1:「Di ảnh hồi vang」> vào rút bài từ bộ bài."
+    Text = "Khi nhặt, tất cả các thân thể được đánh thức nhận được 50 điểm điên cuồng, trộn 2 lá <DerivativeCardKeywords_1:\"Di ảnh hồi vang\"> vào rút bài từ bộ bài."
   },
   State_67635_Name = {
     Text = "Thiết bị liên lạc +β"
@@ -17615,7 +17788,7 @@ Phe ta
   State_67653_Name = {
     Text = "Máu của những người bị lãng quên"
   },
-  State_67654_Name = {
+  State_67654_Desc = {
     Text = "Kích hoạt thêm [DescArg1] lần"
   },
   State_67656_Desc = {
@@ -17739,7 +17912,7 @@ Phe ta
   State_67704_Name = {
     Text = "Màn che của thần vô danh"
   },
-  State_67796_Name = {
+  State_67796_Desc = {
     Text = "<TongxiaoKeywords:thông hiểu vạn vật>: Sau khi đánh ra, phục hồi lại trạng thái, nhận được <Energy:[StateArg1]> điểm năng lượng điên cuồng"
   },
   State_67841_WeaponDesc = {
@@ -17904,19 +18077,19 @@ Phe ta
     Text = "Cuối cùng"
   },
   State_70330_Desc = {
-    Text = "Nhận Trạng thái \"Hưng phấn\" 1 lượt: Khuếch đại sát thương +[Arg2]%."
+    Text = "Nhận Trạng thái \"Hưng phấn\" 1 lượt: Khuếch đại sát thương +[StateArg2]%."
   },
   State_70330_Name = {
     Text = "Hưng phấn"
   },
   State_70346_Desc = {
-    Text = "Đặt trạng thái [StateArg1] vòng <WeaknessIconKeywords:yếu đuối> cho tất cả kẻ địch, và làm giảm [Exhaustion:StateArg3] điểm <PowerIconKeywords:lực lượng> của chúng trong vòng này."
+    Text = "Đặt trạng thái [StateArg1] vòng <WeaknessIconKeywords:yếu đuối> cho tất cả kẻ địch, và làm giảm [Exhaustion:StateArg3] điểm <ExhaustionIconKeywords:lực lượng> của chúng trong vòng này."
   },
   State_70346_Name = {
     Text = "lời nguyền"
   },
   State_70347_Desc = {
-    Text = "Giảm [Exhaustion:StateArg3] điểm <PowerIconKeywords:lực lượng> cho tất cả kẻ địch trong lượt này."
+    Text = "Giảm [Exhaustion:StateArg3] điểm <ExhaustionIconKeywords:lực lượng> cho tất cả kẻ địch trong lượt này."
   },
   State_70347_Name = {
     Text = "lời nguyền"
@@ -18249,7 +18422,7 @@ Phe ta
     Text = "Vào đầu lượt, Liz nhận được 15 điên cuồng. \"Vũ điệu báo tử\" kích hoạt thêm 1 lần hiệu ứng của các thẻ bài bị vứt đi, làm mới sau 3 lượt."
   },
   State_71178_Desc = {
-    Text = "Vào đầu lượt, Ramona nhận được 15 điên cuồng. Cứ mỗi 3 thẻ lệnh của Ramona được đánh ra, thẻ lệnh ấy sẽ kích hoạt thêm một lần nữa."
+    Text = "Khi bắt đầu hiệp Ramona nhận 15 điên cuồng. Mỗi khi chơi thẻ lệnh thứ 3 của Ramona, thẻ lệnh đó Có hiệu lực thêm 1 lần."
   },
   State_71179_Desc = {
     Text = "Vào đầu mỗi lượt, Uvhash nhận được 15 điểm Aliemus. Lượng tiêu hao Aliemus của Uvhash giảm 10 điểm, mỗi lần phát động Aliemus bùng nổ, lượng tiêu hao Aliemus giảm thêm 5 điểm, mỗi lượt có thể phát động 2 lần Aliemus bùng nổ."
@@ -18309,7 +18482,7 @@ Phe ta
     Text = "Vào đầu lượt, Erika nhận được 15 điên cuồng. Sau khi Erika đánh 3 thẻ lệnh trong 1 lượt, cô ấy nhận được 1 thẻ \"cảm hứng\" và tăng gấp đôi lực lượng và giữ mình của \"Điện từ bạo phá\" trong trận chiến này."
   },
   State_71277_Desc = {
-    Text = "Vào đầu lượt, Kassia nhận được 15 điên cuồng. Cứ mỗi lá bài rút ra, Kassia nhận được 1 điểm điên cuồng. Khi Kassia thi triển cơn thịnh nộ bùng phát, tất cả kẻ địch mất 32 điểm lực lượng."
+    Text = "Khi bắt đầu hiệp Kasia nhận 15 điểm điên cuồng. Mỗi khi rút 1 lá bài sẽ khiến Kasia nhận 1 điểm điên cuồng. Khi Kasia thi triển Bùng nổ, tất cả kẻ địch mất 32 điểm sức mạnh."
   },
   State_71278_Desc = {
     Text = "Vào đầu mỗi lượt, Wenkel nhận được 15 điên cuồng. Mỗi khi các thân thể được đánh thức khác kích hoạt cơn thịnh nộ, Wenkel sẽ nhận thêm 5 điểm điên cuồng và giảm 1 điểm tiêu thụ sức tính toán cho \"xây dựng tinh thần\" trong tay."
@@ -18320,17 +18493,20 @@ Phe ta
   State_71279_Name = {
     Text = "Hưng phấn"
   },
-  State_71503_Name = {
+  State_71503_Desc = {
     Text = "\"Hình thái cuối cùng\": rút thêm 3 lá bài, nhận được 3 điểm sức tính toán, kích hoạt tất cả địch [DescArg1]% <IntoxicationIconKeywords:trúng độc>, \"Nóng chảy · Đóa\" giới hạn điên cuồng tăng 50 điểm, tối đa tăng 3 lần"
   },
   State_71581_Name = {
     Text = "Khả năng thích ứng hình thái linh hồn"
   },
   State_71589_Name = {
-    Text = "Kích hoạt 1 râu chạm tấn công kẻ địch và phục hồi 8 điểm."
+    Text = "Kích hoạt 1 Xúc tu tấn công kẻ địch và Trả lời 8 điểm Sinh lực."
+  },
+  State_71605_Desc = {
+    Text = "Nhận được [StateArg1] điểm lá chắn"
   },
   State_71605_Name = {
-    Text = "Nhận được [StateArg1] điểm lá chắn"
+    Text = "<OrangeQuality:Hình ảnh chiều không gian·Sơn>"
   },
   State_71650_Desc = {
     Text = "Sau khi chết và phục sinh, nó sẽ gọi một số lượng phân thân khác nhau, nhưng sau khi phục sinh, nó không nhận được bất kỳ sự củng cố hay miễn dịch nào. Vẫn còn hiệu lực [Layer] lần."
@@ -18445,19 +18621,19 @@ Phe ta
   State_72137_Name = {
     Text = "Sức tính toán đầy"
   },
-  State_72206_Name = {
+  State_72206_Desc = {
     Text = "Nghiên cứu \"[DescArg1] / 15\""
   },
-  State_72208_Name = {
+  State_72208_Desc = {
     Text = "Tiến độ nghiên cứu \"[DescArg1] / 2\""
   },
-  State_72212_Name = {
+  State_72212_Desc = {
     Text = "Tiến độ nghiên cứu \"[DescArg1] / 10\""
   },
-  State_72213_Name = {
+  State_72213_Desc = {
     Text = "Nghiên cứu \"[DescArg1] / 30\""
   },
-  State_72220_Name = {
+  State_72220_Desc = {
     Text = "Tiến độ nghiên cứu \"[DescArg1] / 5\""
   },
   State_73518_Desc = {
@@ -18547,6 +18723,9 @@ Phe ta
   State_74015_Name = {
     Text = "Kết thúc hư vô"
   },
+  State_74016_Name = {
+    Text = "(Đã phế bỏ)"
+  },
   State_74019_Desc = {
     Text = "Tất cả thức tỉnh giả gây ra trúng độc, phản công, tăng [Layer]％ thương cơ bản."
   },
@@ -18559,11 +18738,11 @@ Phe ta
   State_74142_Name = {
     Text = "Khả năng thích ứng hình thái linh hồn"
   },
-  State_74219_Name = {
+  State_74219_Desc = {
     Text = "Đánh ra sau đó trả về tay"
   },
   State_74273_Desc = {
-    Text = "Khi Chuỗi Máu · Hiro gây thương chủ động, thêm [StateArg1]% chảy máu, kéo dài [Layer] lượt."
+    Text = "Khi Máu Liên · Shiro gây Sát thương chủ động, kèm thêm [StateArg1]% Chảy máu, duy trì [Layer] lượt."
   },
   State_74273_Name = {
     Text = "Ràng Buộc Thân Thể"
@@ -18586,25 +18765,25 @@ Phe ta
   State_74791_Name = {
     Text = "Năng Lượng Khóa Điều Hòa"
   },
-  State_74809_Name = {
+  State_74809_Desc = {
     Text = "\"Hình thái cuối cùng\": rút thêm 3 lá bài, nhận được 3 điểm sức tính toán, kích hoạt tất cả địch [DescArg1]% <IntoxicationIconKeywords:trúng độc>, \"Nóng chảy · Đóa\" giới hạn điên cuồng tăng 50 điểm, tối đa tăng 3 lần"
   },
-  State_74826_Name = {
+  State_74826_Desc = {
     Text = "Gây ngẫu nhiên [DescArg1] điểm <FixedDamage:Sát Thương Thuần Túy> [DescArg2] lần (sát thương này nhận hệ số sức mạnh nhân 1)"
   },
-  State_74827_Name = {
+  State_74827_Desc = {
     Text = "Trong lượt này, tất cả các thân thể được đánh thức tăng [DescArg1]% tỷ lệ chí mạng và thương chí mạng"
   },
-  State_74828_Name = {
+  State_74828_Desc = {
     Text = "Gây trúng độc [DescArg1] điểm cho tất cả địch"
   },
-  State_74829_Name = {
+  State_74829_Desc = {
     Text = "Gây <FixedDamage:Sát Thương Thuần Túy> bằng [DescArg1]% Sinh lực đã mất cho toàn bộ kẻ thù"
   },
-  State_74830_Name = {
+  State_74830_Desc = {
     Text = "Nhận được [DescArg1] điểm sức mạnh"
   },
-  State_74831_Name = {
+  State_74831_Desc = {
     Text = "Tất cả các thân thể được đánh thức có [DescArg1] điểm điên cuồng"
   },
   State_74847_Desc = {
@@ -18613,37 +18792,37 @@ Phe ta
   State_74847_WeaponDesc = {
     Text = "Trang bị mỗi lượt sử dụng lá thẻ lệnh đầu tiên gây thương cơ bản tăng <WeaponEffect_Num:[StateArg1]%>. Nếu họ vào không gian siêu việt, trang bị nhận được <WeaponEffect_Num:[StateArg2]> điểm điên cuồng."
   },
-  State_74879_Name = {
+  State_74879_Desc = {
     Text = "Nhận được [DescArg1] điểm sức tính toán"
   },
-  State_74881_Name = {
+  State_74881_Desc = {
     Text = "Chọn một thân thể được đánh thức để nhận [DescArg1] điên cuồng"
   },
-  State_74882_Name = {
+  State_74882_Desc = {
     Text = "Nhận được [DescArg1] điểm giới vực tinh thông"
   },
-  State_74883_Name = {
+  State_74883_Desc = {
     Text = "Trong [DescArg1] thẻ lệnh tiếp theo được sử dụng, nhận thêm [DescArg2] điểm năng lượng cốt lõi"
   },
-  State_74884_Name = {
+  State_74884_Desc = {
     Text = "Bản lượt này gây trúng độc, phản công, chảy máu tăng [DescArg1]%"
   },
-  State_74885_Name = {
+  State_74885_Desc = {
     Text = "Tất cả các thân thể được đánh thức có [DescArg1] điểm điên cuồng"
   },
-  State_74887_Name = {
+  State_74887_Desc = {
     Text = "Nhận được [DescArg1]điểm lá chắn"
   },
-  State_74888_Name = {
+  State_74888_Desc = {
     Text = "Được [DescArg1] điểm kháng cự tử vong"
   },
-  State_74889_Name = {
+  State_74889_Desc = {
     Text = "Nhận được [DescArg1] lượt phản công"
   },
-  State_74890_Name = {
+  State_74890_Desc = {
     Text = "Đánh cắp [DescArg1] điểm lực lượng tạm thời của tất cả kẻ địch"
   },
-  State_74891_Name = {
+  State_74891_Desc = {
     Text = "Gây ngẫu nhiên [DescArg1] điểm <FixedDamage:Sát Thương Thuần Túy> [DescArg2] lần (sát thương này nhận hệ số sức mạnh nhân 1)"
   },
   State_74910_Desc = {
@@ -18817,11 +18996,11 @@ Phe ta
   State_76435_Name = {
     Text = "Thấu kính lăng kính"
   },
-  State_76528_Name = {
+  State_76528_Desc = {
     Text = "Thẻ này được xem là\"đánh\""
   },
   State_76529_Desc = {
-    Text = "Khi nhặt, chọn một thẻ bài 「thức tỉnh」, làm giảm tiêu thụ sức tính toán của nó đi 1, sau khi đánh rút 1 thẻ bài và coi đó là 「đánh」."
+    Text = "Khi nhặt, chọn một thẻ bài \"thức tỉnh\", làm giảm tiêu thụ sức tính toán của nó đi 1, sau khi đánh rút 1 thẻ bài và coi đó là \"đánh\"."
   },
   State_76533_Desc = {
     Text = "<PVPWeaponKeywords:Bánh xe định mệnh>：Khi trang bị và kết thúc lượt, đưa [StateArg1] lá bài ngẫu nhiên của đối thủ [StateArg2] lớp <PVPAcheKeywords:đau khổ tiềm ẩn>。"
@@ -18845,7 +19024,7 @@ Phe ta
     Text = "Thịt yếu"
   },
   State_77690_Desc = {
-    Text = "Sau khi chuyển sang 「hình thái Bán Cơ Giới」, mỗi lớp 「Chung Nhị」 sẽ cung cấp thêm 10% máu tối đa. Trong 「hình thái Bán Cơ Giới」, 「Rã Chảy · Đóa」 sẽ phát hành kỹ năng đe dọa hơn khi số lớp 「Chung Nhị」 tăng lên."
+    Text = "Sau khi chuyển sang \"hình thái Bán Cơ Giới\", mỗi lớp \"Chung Nhị\" sẽ cung cấp thêm 10% máu tối đa. Trong \"hình thái Bán Cơ Giới\", \"Rã Chảy · Đóa\" sẽ phát hành kỹ năng đe dọa hơn khi số lớp \"Chung Nhị\" tăng lên."
   },
   State_77690_Name = {
     Text = "Cuối cùng"
@@ -19058,12 +19237,6 @@ Phe ta
   State_80792_Name = {
     Text = "Cảm ứng Tổ Ong: Chiều Không Gian"
   },
-  State_80794_Desc = {
-    Text = "Thẻ không thể chơi được, và vẫn giữ lại trong tay khi kết thúc lượt."
-  },
-  State_80794_Name = {
-    Text = "<Boundkeywords:Trói buộc>"
-  },
   State_80807_Desc = {
     Text = "Khi bắt đầu vòng thứ năm hoặc sắp chết, gỡ bỏ tất cả kẻ thù khác, chuyển đổi ý định thành \"Khoảnh khắc biến hình\"."
   },
@@ -19083,7 +19256,7 @@ Phe ta
     Text = "Tàn tro cũ"
   },
   State_80827_Desc = {
-    Text = "Mỗi khi đánh ra 15 thẻ bài, sẽ thay thế dự định hiện tại bằng \"Tổn thương chí mạng\" (hiện còn lại [Layer] thẻ)."
+    Text = "Mỗi khi tích lũy chơi 15 lá bài, thay thế ý đồ hiện tại thành \"Đòn đánh gây thương tích\" (hiện còn lại [Layer] lá)."
   },
   State_80827_Name = {
     Text = "Trừng phạt giận dữ"
@@ -19308,7 +19481,7 @@ Phe ta
   State_84140_Name = {
     Text = "Biển ồn ào"
   },
-  State_84184_Name = {
+  State_84184_Desc = {
     Text = "Kỹ năng này được hưởng thêm [Layer]% sức mạnh"
   },
   State_84255_Desc = {
@@ -19324,7 +19497,7 @@ Phe ta
     Text = "Đội duy nhất: Lá chắn do người trang bị gây ra khi cơn điên cuồng bùng phát tăng <WeaponEffect_Num:[StateArg1]%>, sau khi giải phóng cơn điên cuồng, sát thương chí mạng tạm thời của tất cả thể thức tỉnh tăng <WeaponEffect_Num:[StateArg2]%>, mỗi xúc tu có thêm 1% tăng. Mỗi lần khám phá kích hoạt kháng cự tử vong lần đầu tiên, vào đầu lượt tiếp theo hồi phục <WeaponEffect_Num:[StateArg3]%> sinh lực tối đa."
   },
   State_84257_WeaponDesc = {
-    Text = "Người trang bị gây tăng cường lá chắn từ cơn thịnh nộ bùng nổ <WeaponEffect_Num:[StateArg1]%>, sau khi phát động cơn thịnh nộ bùng nổ, sát thương bạo kích tạm thời của tất cả thể thức tỉnh tăng <WeaponEffect_Num:[StateArg2]%, mỗi khi có 1 xúc tu sẽ tăng thêm 1%. Mỗi lần kích hoạt kháng cự tử vong trong cuộc thám hiểm, vào đầu lượt tiếp theo sẽ hồi phục <WeaponEffect_Num:[StateArg3]%> sinh lực tối đa."
+    Text = "Người trang bị gây tăng cường lá chắn từ cơn thịnh nộ bùng nổ <WeaponEffect_Num:[StateArg1]%>, sau khi phát động cơn thịnh nộ bùng nổ, sát thương bạo kích tạm thời của tất cả thể thức tỉnh tăng <WeaponEffect_Num:[StateArg2]%>, mỗi khi có 1 xúc tu sẽ tăng thêm 1%. Mỗi lần kích hoạt kháng cự tử vong trong cuộc thám hiểm, vào đầu lượt tiếp theo sẽ hồi phục <WeaponEffect_Num:[StateArg3]%> sinh lực tối đa."
   },
   State_84272_Desc = {
     Text = "<PVPWeaponKeywords:Bánh xe định mệnh>: Cuối lượt, hồi phục lượng máu đã mất nhiều nhất của đồng đội <Heal:[Heal:StateArg1]>."
@@ -19393,13 +19566,13 @@ Phe ta
     Text = "\"Trái tim bất khuất\""
   },
   State_89447_Desc = {
-    Text = "<PVPWeaponKeywords:vòng mệnh>: Giới hạn bài trên tay + [StateArg2]. Sau \"Bùng nổ cuồng khí\" nhận được [StateArg1] Điểm tính toán."
+    Text = "<PVPWeaponKeywords:vòng mệnh>: Giới hạn số lá bài trên tay + [StateArg3]. Sau khi «Cuồng khí bộc phát», mức tiêu hao tính lực của các «Kỹ năng» trên tay có mức tiêu hao tính lực cơ bản là [StateArg1] giảm [StateArg2]."
   },
   State_89447_Name = {
     Text = "Tự do không thể chịu đựng nổi"
   },
   State_89448_Desc = {
-    Text = "<PVPWeaponKeywords:vòng mệnh>: Khi kết thúc lượt, khiến đồng minh có sinh lực và lá chắn thấp nhất nhận được  [StateArg1]  lá <PVPDerivativeCardKeywords_16:「Lông đen」>."
+    Text = "<PVPWeaponKeywords:vòng mệnh>: Khi kết thúc lượt, khiến đồng minh có sinh lực và lá chắn thấp nhất nhận được  [StateArg1]  lá <PVPDerivativeCardKeywords_16:\"Lông đen\">."
   },
   State_89448_Name = {
     Text = "Lông vũ cô độc"
@@ -19462,7 +19635,7 @@ Phe ta
     Text = "Thành thạo cõi tăng 200 điểm. Khi tiêu hao lò nung đỏ thẫm, tăng thiệt hại xúc tu lên 15%. Mỗi lần tấn công xúc tu, tích lũy [Arg3] điểm lò nung đỏ thẫm."
   },
   State_89642_Desc = {
-    Text = "Giới hạn thẻ +2, sau khi phát phóng Aliemus kíp nổ, sát thương cuối cùng tạm thời tăng 10%. Thẻ vào không gian Ultra sau đó, 1 phôi thai trong tay chuyển thành 「Thánh tử」. Mỗi khi tạo ra 1 phôi thai, giảm 1 số học tiêu thụ của một thẻ ngẫu nhiên trong không gian Ultra."
+    Text = "Giới hạn thẻ +2, sau khi phát phóng Aliemus kíp nổ, sát thương cuối cùng tạm thời tăng 10%. Thẻ vào không gian Ultra sau đó, 1 phôi thai trong tay chuyển thành \"Thánh tử\". Mỗi khi tạo ra 1 phôi thai, giảm 1 số học tiêu thụ của một thẻ ngẫu nhiên trong không gian Ultra."
   },
   State_89669_Desc = {
     Text = "Silver key awaken 4"
@@ -19505,25 +19678,25 @@ Phe ta
   State_90294_Name = {
     Text = "<Corrosion:Xói mòn>"
   },
-  State_90591_Name = {
+  State_90591_Desc = {
     Text = "Đặt [Layer] tấm \"cảm hứng\" vào tay"
   },
-  State_90594_Name = {
+  State_90594_Desc = {
     Text = "Và [Layer] chuẩn bị tình trạng cảnh giác tạm thời"
   },
-  State_90599_Name = {
+  State_90599_Desc = {
     Text = "Kích hoạt tất cả người đánh thức nhận được [Layer] điểm điên cuồng"
   },
-  State_90600_Name = {
+  State_90600_Desc = {
     Text = "Nhận được [Layer] điểm năng lượng S-bạc"
   },
-  State_90601_Name = {
-    Text = "(Số lần còn lại [DescArg1] lần<harmonyKeyWord:「Điều hòa」>)"
+  State_90601_Desc = {
+    Text = "(Số lần còn lại [DescArg1] lần<harmonyKeyWord:\"Điều hòa\">)"
   },
-  State_90603_Name = {
+  State_90603_Desc = {
     Text = "Nhận được [Layer] điểm sức mạnh tạm thời"
   },
-  State_90604_Name = {
+  State_90604_Desc = {
     Text = "Hồi phục [Layer] điểm Cuộc sống, tăng theo số Cuộc sống đã mất."
   },
   State_90696_Desc = {
@@ -19542,7 +19715,7 @@ Phe ta
     Text = "Trứng nhợt nhạt"
   },
   State_91235_Desc = {
-    Text = "Khi mất Sinh lực sẽ giảm số lớp tương đương, khi vết thương về 0, tất cả Thể thức tỉnh nhận 10 điên cuồng, đặt lại số lớp vết thương."
+    Text = "Khi mất Sinh lực giảm số lớp tương đương, khi vết thương về 0, tất cả Thể thức tỉnh nhận 10 điên cuồng, đặt lại số lớp vết thương."
   },
   State_91235_Name = {
     Text = "Thương tích"
@@ -19555,7 +19728,7 @@ Phe ta
   },
   State_91329_Name = {Text = "Món ngon"},
   State_91521_Desc = {
-    Text = "<PVPWeaponKeywords:Bánh xe định mệnh>: Khi hết lượt, đặt [StateArg1] lá <PVPDerivativeCardKeywords_17:「Cảm hứng」> vào bài trên tay."
+    Text = "<PVPWeaponKeywords:Bánh xe định mệnh>: Khi hết lượt, đặt [StateArg1] lá <PVPDerivativeCardKeywords_17:\"Cảm hứng\"> vào bài trên tay."
   },
   State_91521_Name = {
     Text = "Huấn luyện đồng đội"
@@ -19767,7 +19940,7 @@ Phe ta
     Text = "Hấp thụ xác sống chờ đợi"
   },
   State_95937_Desc = {
-    Text = "<PVPWeaponKeywords:vòng mệnh>:\"Bùng nổ\" rút [StateArg1] lá bài, ưu tiên rút \"kỹ năng\" của bản thân, và tiêu thụ sức tính toán - [StateArg2]."
+    Text = "<PVPWeaponKeywords:vòng mệnh>: Sau \"Bùng nổ\", rút [StateArg1] thẻ, ưu tiên rút \"Kỹ Năng\" của bản thân, và khiến Giá trị Điểm tính toán của nó - [StateArg2]."
   },
   State_95937_Name = {Text = "Món ngon"},
   State_95938_Desc = {
@@ -19820,7 +19993,7 @@ Phe ta
     Text = "Sát thương cơ bản gây ra bởi người trang bị được tăng <WeaponEffect_Num:[StateArg1]%>. Nếu cõi hiện tại là “Caro”, khi người trang bị giết chết kẻ thù sẽ tích lũy <WeaponEffect_Num:[DescArg1]> điểm Bạc."
   },
   State_95966_Desc = {
-    Text = "Lúc bắt đầu lượt tiếp theo, rút [Layer] lá bài thể người đánh thức này."
+    Text = "Khi bắt đầu lượt tiếp theo, rút [Layer] thẻ bài của Thể thức tỉnh này."
   },
   State_95966_Name = {
     Text = "Lời chào tàn nhẫn"
@@ -19900,7 +20073,7 @@ Phe ta
   State_96416_Name = {
     Text = "Kháng chí mạng"
   },
-  State_96603_Name = {
+  State_96603_Desc = {
     Text = "Nếu lượt này không sử dụng, đầu lượt sau kích hoạt 1 lần \"Điều hòa\" hiệu ứng"
   },
   State_96610_Name = {
@@ -20152,7 +20325,7 @@ Phe ta
     Text = "<BurningColor:ngọn lửa bùng cháy>"
   },
   State_98147_Desc = {
-    Text = "Khi kẻ địch đánh ra thẻ bài <BurningKeywords:đốt cháy>, khiến bản thân nhận 1 lớp <MonsterExFlameKeywords:ngọn lửa bùng cháy>, nhưng tạm thời giảm [DescArg1] <PowerIconKeywords:lực lượng>."
+    Text = "Khi kẻ địch đánh ra thẻ bài <BurningKeywords:đốt cháy>, khiến bản thân nhận 1 lớp <MonsterExFlameKeywords:ngọn lửa bùng cháy>, nhưng tạm thời giảm [DescArg1] <ExhaustionIconKeywords:lực lượng>."
   },
   State_98147_Name = {
     Text = "Ngọn Lửa Bất Diệt"
@@ -20194,7 +20367,7 @@ Phe ta
     Text = "<Blue:Nguyên sắc·Xanh>"
   },
   State_98366_Desc = {
-    Text = "Khi bắt đầu lượt, nếu năng lượng Chìa khóa bạc lớn hơn [Arg1], tiêu hao [Arg1] điểm năng lượng Chìa khóa bạc để đặt 1 thẻ <DerivativeCardKeywords_115:「Cảm hứng cao cấp」> vào tay bạn."
+    Text = "Khi bắt đầu lượt, nếu năng lượng Chìa khóa bạc lớn hơn [Arg1], tiêu hao [Arg1] điểm năng lượng Chìa khóa bạc để đặt 1 thẻ <DerivativeCardKeywords_115:\"Cảm hứng cao cấp\"> vào tay bạn."
   },
   State_98435_Desc = {
     Text = "Được điều hòa bởi màu đỏ và màu xanh, mỗi khi gây 1 lần Sát thương chủ động, nhận được <Block: [DescArg1]> điểm Khiên."
@@ -20244,13 +20417,13 @@ Phe ta
   State_98444_WeaponDesc = {
     Text = "Thiệt hại cơ bản do người trang bị gây ra tăng <WeaponEffect_Num:[StateArg1]%>. Sau khi đánh ra 5 thẻ lệnh của người trang bị, người trang bị nhận được <WeaponEffect_Num:[StateArg2]%> tỉ lệ chí mạng tạm thời, hiệu ứng này chỉ có thể kích hoạt 1 lần mỗi lượt (hiện tại đã đánh ra [DescArg1]/5 thẻ)."
   },
-  State_98466_Name = {
+  State_98466_Desc = {
     Text = "<HuoyanKeywords1:Hỏa diễm1>"
   },
-  State_98468_Name = {
+  State_98468_Desc = {
     Text = "<HuoyanKeywords3:Hỏa diễm3>"
   },
-  State_98470_Name = {
+  State_98470_Desc = {
     Text = "<HuoyanKeywords2:Hỏa diễm2>"
   },
   State_98474_Desc = {
@@ -20401,7 +20574,7 @@ Phe ta
     Text = "Sau khi phát động \"Nhóm người\" lần đầu mỗi lượt, áp dụng [Arg1] tầng độc dược cho tất cả kẻ địch, và nhận [Arg2] tầng phản kích."
   },
   State_98596_Desc = {
-    Text = "Lần đầu mỗi lượt \"Nhóm người\" hoàn trả [Arg1]% chìa khóa bạc năng lượng tiêu hết."
+    Text = "\"Mật lệnh\" đầu tiên mỗi hiệp hoàn trả [Arg1]% Năng lượng chìa khóa bạc đã tiêu hao."
   },
   State_98597_Desc = {
     Text = "Sau khi sử dụng Silver key awaken, hồi [Arg1] cuộc sống, nhận [Arg2] điểm S-energy."
@@ -20449,7 +20622,7 @@ Phe ta
     Text = "Sau mỗi 5 lần kích hoạt \"Cơn thịnh nộ bùng phát\", [Arg1] lá thẻ lệnh không phải là thẻ phái sinh tiếp theo sẽ có hiệu lực thêm 1 lần."
   },
   State_98615_Desc = {
-    Text = "Lần đầu mỗi lượt \"Nhóm người\" hoàn trả [Arg1]% chìa khóa bạc năng lượng tiêu hết."
+    Text = "\"Mật lệnh\" đầu tiên mỗi hiệp hoàn trả [Arg1]% Năng lượng chìa khóa bạc đã tiêu hao."
   },
   State_98616_Desc = {
     Text = "Hiệu suất cơ bản của hồi phục cuộc sống và khiên mà người đánh thức gây ra tăng [Arg1]%."
@@ -20489,6 +20662,12 @@ Phe ta
   },
   State_98632_Desc = {
     Text = "Khi trận chiến bắt đầu, nhận [Arg1]% sát thương mạnh. Mỗi lần đầu tiên nhận quầy mỗi lượt, nhận 1/2 số học."
+  },
+  State_98685_Desc = {
+    Text = "Thẻ bài sẽ không được đưa vào rác bài trong giai đoạn bỏ bài, mà sẽ được giữ lại trong tay bài."
+  },
+  State_98685_Name = {
+    Text = "<RetainIconKeywords:giữ lại>"
   },
   State_98686_Desc = {
     Text = "Làm cho [Layer] thẻ lệnh không phát sinh hiệu ứng thêm một lần."

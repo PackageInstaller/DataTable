@@ -41,6 +41,12 @@ local Text_MapNodeType = readonly({
   MapNodeType_149067_Name = {
     Text = "উর্ধ্ব মরীচিকা"
   },
+  MapNodeType_151501_Desc = {
+    Text = "রৌপ্য চাবি তোমাকে এখানে এনেছে। এই স্থানে যা বিদ্যমান, তার সঙ্গে অনুরণিত হও।"
+  },
+  MapNodeType_151501_Name = {
+    Text = "উর্ধ্ব মরীচিকা"
+  },
   MapNodeType_18391_Desc = {
     Text = "বিপদ নাকি সুযোগ, নির্বাচন আপনার।"
   },
@@ -69,7 +75,7 @@ local Text_MapNodeType = readonly({
     Text = "একটি সাক্ষাৎ, একটি সংকট, অথবা একটি স্মৃতি।"
   },
   MapNodeType_18395_Name = {
-    Text = "কাহিনি"
+    Text = "কাহিনী"
   },
   MapNodeType_18396_Desc = {
     Text = "অবশেষে, এ-ই সবচেয়ে শক্তিশালী শত্রু। তাকে পরাজিত করলেই এই তদন্তের ইতি ঘটবে।"

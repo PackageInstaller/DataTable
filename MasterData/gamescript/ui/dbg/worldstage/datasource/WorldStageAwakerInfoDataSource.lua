@@ -23,8 +23,7 @@ function WorldStageAwakerInfoDataSource:GetAwakerLevel()
 end
 
 function WorldStageAwakerInfoDataSource:IsAwakeSkillVisible()
-  do return self.HasAwaked end
-  return self.HasAwaked, self
+  return self:HasAwaked()
 end
 
 function WorldStageAwakerInfoDataSource:HasAwaked()
@@ -93,8 +92,7 @@ function WorldStageAwakerInfoDataSource:GetUltiSkillDesc()
   end
   local tid = ultiSkill.tid
   local lv = ultiSkill.level
-  do return SkillUtils.GetAwakerSkillDesc, awakerData, tid, lv end
-  return SkillUtils.GetAwakerSkillDesc, awakerData, tid, lv, awakerData.descArgs
+  return SkillUtils.GetAwakerSkillDesc(awakerData, tid, lv, awakerData.descArgs)
 end
 
 function WorldStageAwakerInfoDataSource:GetSuperUltlSkillDesc()
@@ -108,8 +106,7 @@ function WorldStageAwakerInfoDataSource:GetSuperUltlSkillDesc()
   end
   local tid = ultiSkill.tid
   local lv = ultiSkill.level
-  do return SkillUtils.GetAwakerSkillDesc, awakerData, tid, lv, awakerData.descArgs, nil, nil end
-  return SkillUtils.GetAwakerSkillDesc, awakerData, tid, lv, awakerData.descArgs, nil, nil, true
+  return SkillUtils.GetAwakerSkillDesc(awakerData, tid, lv, awakerData.descArgs, nil, nil, true)
 end
 
 function WorldStageAwakerInfoDataSource:GetUltiSkillName()
@@ -126,8 +123,7 @@ function WorldStageAwakerInfoDataSource:GetUltiSkillName()
   local _, potencyLevel = AwakerDataUtils.GetBreakAndPotencyLevel(awakerData)
   local breakSkillLevel = AwakerDataUtils.GetBreakSkillLevel(awakerData)
   local skillName = BattleSkillUtils.GetSkillName(skillConfig, breakSkillLevel, potencyLevel)
-  do return LT.Text end
-  return LT.Text, skillName, potencyLevel
+  return LT.Text(skillName)
 end
 
 function WorldStageAwakerInfoDataSource:GetAwakerCardName()
@@ -158,20 +154,17 @@ function WorldStageAwakerInfoDataSource:GetAwakeCardDesc()
   end
   local tid = ultiSkill.tid
   local lv = ultiSkill.level
-  do return SkillUtils.GetAwakerSkillDesc, awakerData, tid end
-  return SkillUtils.GetAwakerSkillDesc, awakerData, tid, lv, skill.slot
+  return SkillUtils.GetAwakerSkillDesc(awakerData, tid, lv)
 end
 
 function WorldStageAwakerInfoDataSource:GetWeapon(slotType)
   local awakerData = CopyAwakerDataUtils.GetBattleAwakerData(self.awakerTid)
-  do return CopyAwakerDataUtils.GetWeapon, awakerData end
-  return CopyAwakerDataUtils.GetWeapon, awakerData, slotType
+  return CopyAwakerDataUtils.GetWeapon(awakerData, slotType)
 end
 
 function WorldStageAwakerInfoDataSource:GetWeaponConfig(slotType)
   local awakerData = CopyAwakerDataUtils.GetBattleAwakerData(self.awakerTid)
-  do return CopyAwakerDataUtils.GetWeaponConfig, awakerData end
-  return CopyAwakerDataUtils.GetWeaponConfig, awakerData, slotType
+  return CopyAwakerDataUtils.GetWeaponConfig(awakerData, slotType)
 end
 
 function WorldStageAwakerInfoDataSource:GetAwakerUid()

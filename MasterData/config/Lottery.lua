@@ -1802,7 +1802,7 @@ local Lottery = readonly({
     SingleDrawconsume = {52039, 150},
     MultipleDraw = 5,
     CurrencyColumn = {52039},
-    OpenDate = 1793581200,
+    OpenDate = 4102448400,
     BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_Miriam01.png",
     NPCPaintingResources = "Portraits/Middle/Portrait_Middle_SpChar_ChildMiliyam1_NF.png",
     Icon = {
@@ -1926,7 +1926,7 @@ local Lottery = readonly({
     SingleDrawconsume = {52038, 150},
     MultipleDraw = 5,
     CurrencyColumn = {52038},
-    OpenDate = 1793754000,
+    OpenDate = 4102621200,
     BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_Miriam02.png",
     NPCPaintingResources = "Portraits/Middle/Portrait_Middle_SpChar_ChildMiliyam1_NF.png",
     Icon = {
@@ -2047,7 +2047,7 @@ local Lottery = readonly({
     SingleDrawconsume = {52037, 150},
     MultipleDraw = 5,
     CurrencyColumn = {52037},
-    OpenDate = 1793926800,
+    OpenDate = 4102794000,
     BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_Miriam03.png",
     NPCPaintingResources = "Portraits/Middle/Portrait_Middle_SpChar_ChildMiliyam1_NF.png",
     Icon = {
@@ -2696,7 +2696,7 @@ local Lottery = readonly({
     },
     DrawTitle = "Lottery_79567_DrawTitle|神经诊疗室",
     DrawBtnText = "Lottery_79567_DrawBtnText|提交报告",
-    RuleContent = "Lottery_79567_RuleContent|<Title:简介>\n1、每次「提交报告」将消耗 1000「诊断报告」，随机获得「 神经诊疗室」中的五个物品奖励。\n2、「 神经诊疗室」的物品奖励分为「特殊物品」和「普通物品」两种，重置时可以使特殊物品奖励的剩余数量重置至上限，具体规则为：\n（1）前 5 次重置：当「特殊物品」无剩余数量后，守密人可以选择重置，重置后会将「特殊物品」和「普通物品」的剩余数量重置至上限；也可以选择继续交换，当「普通物品」也无剩余数量后，须进行重置才可以继续交换。\n（2）第 6 次及之后重置：当「普通物品」无剩余数量后才可以进行重置，重置会将「普通物品」的剩余数量重置至上限，「特殊物品」不再重置。",
+    RuleContent = "Lottery_79567_RuleContent|<Title:简介>\n1、每次「提交报告」将消耗 1000「诊断报告」，随机获得「神经诊疗室」中的五个物品奖励。\n2、「神经诊疗室」的物品奖励分为「特殊物品」和「普通物品」两种，重置时可以使特殊物品奖励的剩余数量重置至上限，具体规则为：\n（1）前 5 次重置：当「特殊物品」无剩余数量后，守密人可以选择重置，重置后会将「特殊物品」和「普通物品」的剩余数量重置至上限；也可以选择继续交换，当「普通物品」也无剩余数量后，须进行重置才可以继续交换。\n（2）第 6 次及之后重置：当「普通物品」无剩余数量后才可以进行重置，重置会将「普通物品」的剩余数量重置至上限，「特殊物品」不再重置。",
     MinimumGuaranteeTimes = {99999999, 133040}
   },
   [81263] = {
@@ -3063,7 +3063,7 @@ local Lottery = readonly({
     SingleDrawconsume = {96827, 150},
     MultipleDraw = 5,
     CurrencyColumn = {96827},
-    OpenDate = 1757293200,
+    OpenDate = 1793581200,
     BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_Pickman01.png",
     NPCPaintingResources = "Portraits/Middle/Portrait_Middle_Awaker_B12_AF.png",
     Icon = {
@@ -3186,7 +3186,7 @@ local Lottery = readonly({
     SingleDrawconsume = {96825, 150},
     MultipleDraw = 5,
     CurrencyColumn = {96825},
-    OpenDate = 1757466000,
+    OpenDate = 1793667600,
     BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_Pickman02.png",
     NPCPaintingResources = "Portraits/Middle/Portrait_Middle_Awaker_B12_AF.png",
     Icon = {
@@ -3306,7 +3306,7 @@ local Lottery = readonly({
     SingleDrawconsume = {96826, 150},
     MultipleDraw = 5,
     CurrencyColumn = {96826},
-    OpenDate = 1757638800,
+    OpenDate = 1793754000,
     BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_Pickman03.png",
     NPCPaintingResources = "Portraits/Middle/Portrait_Middle_Awaker_B12_AF.png",
     Icon = {
@@ -5269,10 +5269,342 @@ local Lottery = readonly({
       "Play_Anim_Activity_Unveil_ContentA_Nor"
     }
   },
+  [151582] = {
+    ID = 151582,
+    CnID = "抽奖@薇薇安奖池1",
+    BaseSortID = 47,
+    Name = "Lottery_151582_Name|双枪对决",
+    DropWeight = {
+      151626,
+      1,
+      151642,
+      2,
+      151608,
+      2,
+      151643,
+      3,
+      151612,
+      10,
+      151637,
+      4,
+      151664,
+      16,
+      151629,
+      32,
+      151628,
+      3,
+      151668,
+      9,
+      151674,
+      18
+    },
+    CoreDrop = {
+      151626,
+      151642,
+      151608
+    },
+    ResetCondition = {
+      151626,
+      1,
+      151642,
+      2,
+      151608,
+      2
+    },
+    ResetConditionNoneCoreDrop = {
+      151643,
+      3,
+      151612,
+      10,
+      151637,
+      4,
+      151664,
+      16,
+      151629,
+      32,
+      151628,
+      3,
+      151668,
+      9,
+      151674,
+      18
+    },
+    ResetTimes = 2,
+    SingleDrawconsume = {151700, 150},
+    MultipleDraw = 5,
+    CurrencyColumn = {151700},
+    OpenDate = 1792371600,
+    BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_Vivian02.png",
+    NPCPaintingResources = "Portraits/Middle/Portrait_Middle_SpChar_Frog_NF.png",
+    NPCOffsetAndScale = {
+      180,
+      220,
+      1
+    },
+    Icon = {
+      "UIResources/AtlasSource/UI_Events_Image/UI_Events_Image_Icon_57.png",
+      "UIResources/AtlasSource/UI_Events_Image/UI_Events_Image_Icon_56.png"
+    },
+    CoreRewardDialogue = {
+      "LotteryPhoneticDialogue62"
+    },
+    RegularRewardDialogue = {
+      "LotteryPhoneticDialogue61"
+    },
+    CoreRewardSE = {
+      "Play_Anim_Activity_Unveil_ContentA_Adv"
+    },
+    RegularRewardSE = {
+      "Play_Anim_Activity_Unveil_ContentA_Nor"
+    },
+    DrawTitle = "Lottery_151582_DrawTitle|魔药坩埚",
+    DrawBtnText = "Lottery_151582_DrawBtnText|炼药",
+    RuleContent = "Lottery_151582_RuleContent|<Title:简介>\n1、每次交换将消耗「黑蟾蜍王指示物」/「白蟾蜍王指示物」/「蟾蜍美人指示物」× 750，随机获得「魔药坩埚」中的五个物品奖励。\n2、每个「魔药坩埚」的物品奖励分为「特殊物品」和「普通物品」两种，重置时可以使特殊物品奖励的剩余数量重置至上限，具体规则为：\n（1）前 2 次重置：当「特殊物品」无剩余数量后，守密人可以选择重置，重置后会将「特殊物品」和「普通物品」的剩余数量重置至上限；也可以选择继续交换，当「普通物品」也无剩余数量后，须进行重置才可以继续交换。\n（2）第 3 次开始重置：当「普通物品」无剩余数量后才可以进行重置，重置会将「普通物品」的剩余数量重置至上限，「特殊物品」不再重置。"
+  },
+  [151583] = {
+    ID = 151583,
+    CnID = "抽奖@薇薇安奖池2",
+    BaseSortID = 48,
+    Name = "Lottery_151583_Name|自爆卡车",
+    DropWeight = {
+      151626,
+      1,
+      151593,
+      2,
+      151641,
+      2,
+      151643,
+      3,
+      151612,
+      10,
+      151630,
+      1,
+      151663,
+      1,
+      151645,
+      1,
+      151656,
+      1,
+      151617,
+      2,
+      151678,
+      2,
+      151654,
+      2,
+      151587,
+      2,
+      151647,
+      10,
+      151662,
+      10,
+      151605,
+      10,
+      151689,
+      10,
+      151628,
+      3,
+      151668,
+      9,
+      151674,
+      18
+    },
+    CoreDrop = {
+      151626,
+      151593,
+      151641
+    },
+    ResetCondition = {
+      151626,
+      1,
+      151593,
+      2,
+      151641,
+      2
+    },
+    ResetConditionNoneCoreDrop = {
+      151643,
+      3,
+      151612,
+      10,
+      151630,
+      1,
+      151663,
+      1,
+      151645,
+      1,
+      151656,
+      1,
+      151617,
+      2,
+      151678,
+      2,
+      151654,
+      2,
+      151587,
+      2,
+      151647,
+      10,
+      151662,
+      10,
+      151605,
+      10,
+      151689,
+      10,
+      151628,
+      3,
+      151668,
+      9,
+      151674,
+      18
+    },
+    ResetTimes = 2,
+    SingleDrawconsume = {151734, 150},
+    MultipleDraw = 5,
+    CurrencyColumn = {151734},
+    OpenDate = 1792458000,
+    BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_Vivian03.png",
+    NPCPaintingResources = "Portraits/Middle/Portrait_Middle_Awaker_C03EX_AF.png",
+    Icon = {
+      "UIResources/AtlasSource/UI_Events_Image/UI_Events_Image_Icon_59.png",
+      "UIResources/AtlasSource/UI_Events_Image/UI_Events_Image_Icon_58.png"
+    },
+    CoreRewardDialogue = {
+      "LotteryPhoneticDialogue64"
+    },
+    RegularRewardDialogue = {
+      "LotteryPhoneticDialogue63"
+    },
+    CoreRewardSE = {
+      "Play_Anim_Activity_Unveil_ContentA_Adv"
+    },
+    RegularRewardSE = {
+      "Play_Anim_Activity_Unveil_ContentA_Nor"
+    }
+  },
+  [151581] = {
+    ID = 151581,
+    CnID = "抽奖@薇薇安奖池3",
+    BaseSortID = 49,
+    Name = "Lottery_151581_Name|浪漫双人舞",
+    DropWeight = {
+      151626,
+      1,
+      151659,
+      2,
+      151586,
+      2,
+      151643,
+      3,
+      151612,
+      10,
+      151614,
+      1,
+      151585,
+      1,
+      151670,
+      1,
+      151646,
+      1,
+      151692,
+      2,
+      151679,
+      2,
+      151665,
+      2,
+      151636,
+      2,
+      151619,
+      10,
+      151597,
+      10,
+      151648,
+      10,
+      151613,
+      10,
+      151628,
+      3,
+      151668,
+      9,
+      151674,
+      18
+    },
+    CoreDrop = {
+      151626,
+      151659,
+      151586
+    },
+    ResetCondition = {
+      151626,
+      1,
+      151659,
+      2,
+      151586,
+      2
+    },
+    ResetConditionNoneCoreDrop = {
+      151643,
+      3,
+      151612,
+      10,
+      151614,
+      1,
+      151585,
+      1,
+      151670,
+      1,
+      151646,
+      1,
+      151692,
+      2,
+      151679,
+      2,
+      151665,
+      2,
+      151636,
+      2,
+      151619,
+      10,
+      151597,
+      10,
+      151648,
+      10,
+      151613,
+      10,
+      151628,
+      3,
+      151668,
+      9,
+      151674,
+      18
+    },
+    ResetTimes = 2,
+    SingleDrawconsume = {151713, 150},
+    MultipleDraw = 5,
+    CurrencyColumn = {151713},
+    OpenDate = 1792544400,
+    BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_Vivian04.png",
+    NPCPaintingResources = "Portraits/Middle/Portrait_Middle_Awaker_C20_AF.png",
+    Icon = {
+      "UIResources/AtlasSource/UI_Events_Image/UI_Events_Image_Icon_61.png",
+      "UIResources/AtlasSource/UI_Events_Image/UI_Events_Image_Icon_60.png"
+    },
+    CoreRewardDialogue = {
+      "LotteryPhoneticDialogue66"
+    },
+    RegularRewardDialogue = {
+      "LotteryPhoneticDialogue65"
+    },
+    CoreRewardSE = {
+      "Play_Anim_Activity_Unveil_ContentA_Adv"
+    },
+    RegularRewardSE = {
+      "Play_Anim_Activity_Unveil_ContentA_Nor"
+    }
+  },
   [147105] = {
     ID = 147105,
     CnID = "抽奖@暮星·汀克特奖池1",
-    BaseSortID = 47,
+    BaseSortID = 50,
     Name = "Lottery_147105_Name|临时文本",
     DropWeight = {
       147144,
@@ -5333,7 +5665,7 @@ local Lottery = readonly({
     SingleDrawconsume = {147274, 150},
     MultipleDraw = 5,
     CurrencyColumn = {147274},
-    OpenDate = 1798419600,
+    OpenDate = 1799024400,
     BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_GenesisTinct03.png",
     NPCPaintingResources = "Portraits/Middle/Portrait_Middle_Awaker_D03EX_AF.png",
     Icon = {
@@ -5359,7 +5691,7 @@ local Lottery = readonly({
   [147104] = {
     ID = 147104,
     CnID = "抽奖@暮星·汀克特奖池2",
-    BaseSortID = 48,
+    BaseSortID = 51,
     Name = "Lottery_147104_Name|临时文本",
     DropWeight = {
       147144,
@@ -5456,7 +5788,7 @@ local Lottery = readonly({
     SingleDrawconsume = {147299, 150},
     MultipleDraw = 5,
     CurrencyColumn = {147299},
-    OpenDate = 1798506000,
+    OpenDate = 1799110800,
     BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_GenesisTinct04.png",
     NPCPaintingResources = "Portraits/Middle/Portrait_Middle_Awaker_D03EX_AF.png",
     Icon = {
@@ -5479,7 +5811,7 @@ local Lottery = readonly({
   [147106] = {
     ID = 147106,
     CnID = "抽奖@暮星·汀克特奖池3",
-    BaseSortID = 49,
+    BaseSortID = 52,
     Name = "Lottery_147106_Name|临时文本",
     DropWeight = {
       147144,
@@ -5576,7 +5908,7 @@ local Lottery = readonly({
     SingleDrawconsume = {147254, 150},
     MultipleDraw = 5,
     CurrencyColumn = {147254},
-    OpenDate = 1798592400,
+    OpenDate = 1799197200,
     BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_GenesisTinct05.png",
     NPCPaintingResources = "Portraits/Middle/Portrait_Middle_Awaker_D03EX_AF.png",
     Icon = {
@@ -5588,333 +5920,6 @@ local Lottery = readonly({
     },
     RegularRewardDialogue = {
       "LotteryPhoneticDialogue66"
-    },
-    CoreRewardSE = {
-      "Play_Anim_Activity_Unveil_ContentA_Adv"
-    },
-    RegularRewardSE = {
-      "Play_Anim_Activity_Unveil_ContentA_Nor"
-    }
-  },
-  [143761] = {
-    ID = 143761,
-    CnID = "抽奖@太岁奖池1",
-    BaseSortID = 50,
-    Name = "Lottery_143761_Name|临时文本",
-    DropWeight = {
-      143773,
-      1,
-      143788,
-      2,
-      143803,
-      2,
-      143818,
-      3,
-      143874,
-      10,
-      143806,
-      4,
-      143829,
-      16,
-      143810,
-      32,
-      143802,
-      3,
-      143854,
-      9,
-      143872,
-      18
-    },
-    CoreDrop = {
-      143773,
-      143788,
-      143803
-    },
-    ResetCondition = {
-      143773,
-      1,
-      143788,
-      2,
-      143803,
-      2
-    },
-    ResetConditionNoneCoreDrop = {
-      143818,
-      3,
-      143874,
-      10,
-      143806,
-      4,
-      143829,
-      16,
-      143810,
-      32,
-      143802,
-      3,
-      143854,
-      9,
-      143872,
-      18
-    },
-    ResetTimes = 2,
-    SingleDrawconsume = {143937, 150},
-    MultipleDraw = 5,
-    CurrencyColumn = {143937},
-    OpenDate = 1800838800,
-    BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_Saya03.png",
-    NPCPaintingResources = "Portraits/Middle/Portrait_Middle_Awaker_B15_AF.png",
-    Icon = {
-      "UIResources/AtlasSource/UI_Events_Image/UI_Events_Image_Icon_57.png",
-      "UIResources/AtlasSource/UI_Events_Image/UI_Events_Image_Icon_56.png"
-    },
-    CoreRewardDialogue = {
-      "LotteryPhoneticDialogue49"
-    },
-    RegularRewardDialogue = {
-      "LotteryPhoneticDialogue50"
-    },
-    CoreRewardSE = {
-      "Play_Anim_Activity_Unveil_ContentA_Adv"
-    },
-    RegularRewardSE = {
-      "Play_Anim_Activity_Unveil_ContentA_Nor"
-    },
-    DrawTitle = "Lottery_143761_DrawTitle|临时文本",
-    DrawBtnText = "Lottery_143761_DrawBtnText|临时文本",
-    RuleContent = "Lottery_143761_RuleContent|<Title:简介>\n1、每次交换将消耗「临时文本」/「临时文本」/「临时文本」× 750，随机获得「临时文本」中的五个物品奖励。\n2、每个「临时文本」的物品奖励分为「特殊物品」和「普通物品」两种，重置时可以使特殊物品奖励的剩余数量重置至上限，具体规则为：\n（1）前 2 次重置：当「特殊物品」无剩余数量后，守密人可以选择重置，重置后会将「特殊物品」和「普通物品」的剩余数量重置至上限；也可以选择继续交换，当「普通物品」也无剩余数量后，须进行重置才可以继续交换。\n（2）第 3 次开始重置：当「普通物品」无剩余数量后才可以进行重置，重置会将「普通物品」的剩余数量重置至上限，「特殊物品」不再重置。"
-  },
-  [143763] = {
-    ID = 143763,
-    CnID = "抽奖@太岁奖池2",
-    BaseSortID = 51,
-    Name = "Lottery_143763_Name|临时文本",
-    DropWeight = {
-      143773,
-      1,
-      143822,
-      2,
-      143842,
-      2,
-      143818,
-      3,
-      143874,
-      10,
-      143856,
-      1,
-      143797,
-      1,
-      143868,
-      1,
-      143873,
-      1,
-      143764,
-      2,
-      143847,
-      2,
-      143850,
-      2,
-      143789,
-      2,
-      143817,
-      10,
-      143869,
-      10,
-      143843,
-      10,
-      143855,
-      10,
-      143802,
-      3,
-      143854,
-      9,
-      143872,
-      18
-    },
-    CoreDrop = {
-      143773,
-      143822,
-      143842
-    },
-    ResetCondition = {
-      143773,
-      1,
-      143822,
-      2,
-      143842,
-      2
-    },
-    ResetConditionNoneCoreDrop = {
-      143818,
-      3,
-      143874,
-      10,
-      143856,
-      1,
-      143797,
-      1,
-      143868,
-      1,
-      143873,
-      1,
-      143764,
-      2,
-      143847,
-      2,
-      143850,
-      2,
-      143789,
-      2,
-      143817,
-      10,
-      143869,
-      10,
-      143843,
-      10,
-      143855,
-      10,
-      143802,
-      3,
-      143854,
-      9,
-      143872,
-      18
-    },
-    ResetTimes = 2,
-    SingleDrawconsume = {143938, 150},
-    MultipleDraw = 5,
-    CurrencyColumn = {143938},
-    OpenDate = 1800925200,
-    BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_Saya04.png",
-    NPCPaintingResources = "Portraits/Middle/Portrait_Middle_Awaker_B15_AF.png",
-    Icon = {
-      "UIResources/AtlasSource/UI_Events_Image/UI_Events_Image_Icon_59.png",
-      "UIResources/AtlasSource/UI_Events_Image/UI_Events_Image_Icon_58.png"
-    },
-    CoreRewardDialogue = {
-      "LotteryPhoneticDialogue51"
-    },
-    RegularRewardDialogue = {
-      "LotteryPhoneticDialogue52"
-    },
-    CoreRewardSE = {
-      "Play_Anim_Activity_Unveil_ContentA_Adv"
-    },
-    RegularRewardSE = {
-      "Play_Anim_Activity_Unveil_ContentA_Nor"
-    }
-  },
-  [143762] = {
-    ID = 143762,
-    CnID = "抽奖@太岁奖池3",
-    BaseSortID = 52,
-    Name = "Lottery_143762_Name|临时文本",
-    DropWeight = {
-      143773,
-      1,
-      143795,
-      2,
-      143801,
-      2,
-      143818,
-      3,
-      143874,
-      10,
-      143840,
-      1,
-      143798,
-      1,
-      143814,
-      1,
-      143827,
-      1,
-      143823,
-      2,
-      143824,
-      2,
-      143792,
-      2,
-      143832,
-      2,
-      143767,
-      10,
-      143784,
-      10,
-      143799,
-      10,
-      143825,
-      10,
-      143802,
-      3,
-      143854,
-      9,
-      143872,
-      18
-    },
-    CoreDrop = {
-      143773,
-      143795,
-      143801
-    },
-    ResetCondition = {
-      143773,
-      1,
-      143795,
-      2,
-      143801,
-      2
-    },
-    ResetConditionNoneCoreDrop = {
-      143818,
-      3,
-      143874,
-      10,
-      143840,
-      1,
-      143798,
-      1,
-      143814,
-      1,
-      143827,
-      1,
-      143823,
-      2,
-      143824,
-      2,
-      143792,
-      2,
-      143832,
-      2,
-      143767,
-      10,
-      143784,
-      10,
-      143799,
-      10,
-      143825,
-      10,
-      143802,
-      3,
-      143854,
-      9,
-      143872,
-      18
-    },
-    ResetTimes = 2,
-    SingleDrawconsume = {143940, 150},
-    MultipleDraw = 5,
-    CurrencyColumn = {143940},
-    OpenDate = 1801011600,
-    BgResources = "UIResources/UIBigImages/UI_Large/UI_Large_Events_Bg/UI_Events_Bg_Saya05.png",
-    NPCPaintingResources = "Portraits/Middle/Portrait_Middle_Awaker_B15_AF.png",
-    Icon = {
-      "UIResources/AtlasSource/UI_Events_Image/UI_Events_Image_Icon_61.png",
-      "UIResources/AtlasSource/UI_Events_Image/UI_Events_Image_Icon_60.png"
-    },
-    CoreRewardDialogue = {
-      "LotteryPhoneticDialogue53"
-    },
-    RegularRewardDialogue = {
-      "LotteryPhoneticDialogue54"
     },
     CoreRewardSE = {
       "Play_Anim_Activity_Unveil_ContentA_Adv"

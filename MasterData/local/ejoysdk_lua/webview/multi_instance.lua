@@ -60,12 +60,10 @@ function Instance:operator(op_type, params)
       params.enable_multi_instance = self._data and self._data.enable_multi_instance or false
     end
     local parmasString = JSON.encode({type = op_type, data = params})
-    do return E.sync_call, SYNC_WEBVIEW_OPERATOR end
-    return E.sync_call, SYNC_WEBVIEW_OPERATOR, parmasString
+    return E.sync_call(SYNC_WEBVIEW_OPERATOR, parmasString)
   else
     local SYNC_WEBVIEW_OPERATOR = "WEBVIEW_OPERATOR"
-    do return E.sync_call, SYNC_WEBVIEW_OPERATOR end
-    return E.sync_call, SYNC_WEBVIEW_OPERATOR, {type = op_type, data = params}, SYNC_WEBVIEW_OPERATOR, parmasString
+    return E.sync_call(SYNC_WEBVIEW_OPERATOR, {type = op_type, data = params})
   end
 end
 

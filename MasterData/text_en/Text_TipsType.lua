@@ -53,9 +53,7 @@ local Text_TipsType = readonly({
     Text = "Friendly Match invitation declined."
   },
   TipsType_100012_LeftBtnDesc = {Text = "Confirm"},
-  TipsType_100012_Title = {
-    Text = "Investigation in Progress"
-  },
+  TipsType_100012_Title = {Text = "Notice"},
   TipsType_100013_Desc = {
     Text = "The other party is offline."
   },
@@ -69,16 +67,12 @@ local Text_TipsType = readonly({
     Text = "The other player has canceled the Friendly Match."
   },
   TipsType_100016_LeftBtnDesc = {Text = "Confirm"},
-  TipsType_100016_Title = {
-    Text = "Investigation in Progress"
-  },
+  TipsType_100016_Title = {Text = "Notice"},
   TipsType_100017_Desc = {
     Text = "This player is currently in a Friendly Match."
   },
   TipsType_100017_LeftBtnDesc = {Text = "Confirm"},
-  TipsType_100017_Title = {
-    Text = "Investigation in Progress"
-  },
+  TipsType_100017_Title = {Text = "Notice"},
   TipsType_100018_Desc = {
     Text = [[
 This team includes time-limited cards. You need to unlock this Season's Premium Topics to continue. Looking forward to fighting side by side with you again!
@@ -179,7 +173,7 @@ Go unlock the Premium Topics now?]]
     Text = "No Such Reward"
   },
   TipsType_10027_Desc = {
-    Text = "Reward Claimed"
+    Text = "Rewards Claimed"
   },
   TipsType_10028_Desc = {
     Text = "Event data error"
@@ -497,10 +491,10 @@ Go unlock the Premium Topics now?]]
     Text = "Fix Complete"
   },
   TipsType_10133_Desc = {
-    Text = "GM add item by item name [\"..arg1..\"] no matching item found."
+    Text = "GM Add Item: No item found matching the item name [{s1}]."
   },
   TipsType_10134_Desc = {
-    Text = "Event [\"..arg1..\"] does not exist."
+    Text = "Event [{s1}] does not exist."
   },
   TipsType_10135_Desc = {
     Text = "Current: Press {s1}"
@@ -637,9 +631,9 @@ This temporary version only has some buildings available.]]
     Text = "No Command Card Selected"
   },
   TipsType_10181_Desc = {
-    Text = "The shop is not yet open. Stay tuned."
+    Text = "The shop is not yet open. Stay Tuned."
   },
-  TipsType_10182_Desc = {Text = "Stay tuned"},
+  TipsType_10182_Desc = {Text = "Stay Tuned"},
   TipsType_10183_Desc = {
     Text = "The target area is too far away to locate."
   },
@@ -722,7 +716,7 @@ This temporary version only has some buildings available.]]
     Text = "Requires {s1} to reach level {s2} to perform Enlighten."
   },
   TipsType_10210_Desc = {
-    Text = "\"{s1}\" Is Insufficient"
+    Text = "\"{s1}\" is insufficient"
   },
   TipsType_10211_Desc = {
     Text = "Do not currently possess \"{s1}\""
@@ -796,10 +790,10 @@ This temporary version only has some buildings available.]]
     Text = "Can't Be Reduced Any Further"
   },
   TipsType_10237_Desc = {
-    Text = "{s1} is not yet available. Stay tuned."
+    Text = "{s1} is not yet available. Stay Tuned."
   },
   TipsType_10238_Desc = {
-    Text = "Summon is not yet available. Stay tuned."
+    Text = "Summon is not yet available. Stay Tuned."
   },
   TipsType_10239_Desc = {
     Text = "Campus mini-map feature is not yet available."
@@ -930,7 +924,7 @@ This temporary version only has some buildings available.]]
     Text = "No Such Reward"
   },
   TipsType_10283_Desc = {
-    Text = "Reward Claimed"
+    Text = "Rewards Claimed"
   },
   TipsType_10284_Desc = {
     Text = "Config data error"
@@ -984,10 +978,10 @@ This temporary version only has some buildings available.]]
     Text = "View Terrain Effects and enemy information."
   },
   TipsType_10301_Desc = {
-    Text = "{s1} reaches {s2} to unlock {s3}."
+    Text = "Unlock {s3} when {s1} reaches {s2}"
   },
   TipsType_10302_Desc = {
-    Text = "{s1} reaches {s2} to unlock {s3}."
+    Text = "Unlock {s3} when {s1} reaches {s2}"
   },
   TipsType_10303_Desc = {
     Text = "Building unlock conditions not met."
@@ -1037,13 +1031,13 @@ This temporary version only has some buildings available.]]
   },
   TipsType_10319_Desc = {Text = "Used"},
   TipsType_10320_Desc = {
-    Text = "Insufficient Black Sigil"
+    Text = "Insufficient Black Sigils"
   },
   TipsType_10321_Desc = {
-    Text = "Insufficient Black Sigil"
+    Text = "Insufficient Black Sigils"
   },
   TipsType_10322_Desc = {
-    Text = "Insufficient Black Sigil"
+    Text = "Insufficient Black Sigils"
   },
   TipsType_10323_Desc = {
     Text = "Cannot obtain a Relic you already have."
@@ -1087,7 +1081,7 @@ This temporary version only has some buildings available.]]
     Text = "Choose the enhancement direction for the exclusive card."
   },
   TipsType_10338_Desc = {
-    Text = "The main city minimap is not yet available. Stay tuned."
+    Text = "The main city minimap is not yet available. Stay Tuned."
   },
   TipsType_10339_Desc = {
     Text = "{s1}{s2} Value"
@@ -1175,7 +1169,7 @@ This temporary version only has some buildings available.]]
   },
   TipsType_10367_Desc = {Text = "Upgraded"},
   TipsType_10368_Desc = {
-    Text = "The Relic inventory interface is under development. Please stay tuned."
+    Text = "The Relic inventory interface is under development. Please Stay Tuned."
   },
   TipsType_10369_Desc = {
     Text = "Select a Relic to Transform"
@@ -1236,7 +1230,7 @@ This temporary version only has some buildings available.]]
     Text = "Max level reached"
   },
   TipsType_10389_Desc = {
-    Text = "Under development, please stay tuned."
+    Text = "Under development, please Stay Tuned."
   },
   TipsType_10390_Desc = {
     Text = "No more manual upgrade slots available"
@@ -1547,9 +1541,7 @@ This temporary version only has some buildings available.]]
   },
   TipsType_10497_Desc = {Text = "Shop Reset"},
   TipsType_10498_Desc = {Text = "Replaced"},
-  TipsType_10499_Desc = {
-    Text = "Set as Favorite"
-  },
+  TipsType_10499_Desc = {Text = "Favorited"},
   TipsType_10500_Desc = {Text = "Ascended"},
   TipsType_10501_Desc = {
     Text = "Current Challenge Is Locked"
@@ -1640,7 +1632,7 @@ This temporary version only has some buildings available.]]
     Text = "All attachments in the mailbox have been claimed."
   },
   TipsType_10531_Desc = {
-    Text = "Unlocks after completing Main Story Prologue"
+    Text = "Clear Main Story Prologue"
   },
   TipsType_10532_Desc = {
     Text = "Inventory is full. Some items could not be collected. Please clear your inventory and try again."
@@ -1705,7 +1697,7 @@ This temporary version only has some buildings available.]]
   TipsType_10552_Desc = {
     Text = "The Awakener Level and Skill Level have exceeded the Level provided by the Gnosis Amplifier and cannot be used."
   },
-  TipsType_10553_Desc = {Text = "Stay tuned"},
+  TipsType_10553_Desc = {Text = "Stay Tuned"},
   TipsType_10554_Desc = {
     Text = "Unlocked after clearing the previous Stage."
   },
@@ -1713,7 +1705,7 @@ This temporary version only has some buildings available.]]
     Text = "No Turning Back on the Fragile Path"
   },
   TipsType_10556_Desc = {
-    Text = "Not yet available. Stay tuned."
+    Text = "Not yet available. Stay Tuned."
   },
   TipsType_10557_Desc = {
     Text = "You already own this Relic and cannot obtain it again."
@@ -1760,7 +1752,7 @@ Are you sure?]]
     Text = "Please Select a Server First"
   },
   TipsType_10569_Desc = {
-    Text = "Not yet unlocked"
+    Text = "Not Unlocked"
   },
   TipsType_10570_Desc = {
     Text = "Please enter your account"
@@ -1960,9 +1952,7 @@ Please enable the following option in Steam:
 and restart the game for the changes to take effect.]]
   },
   TipsType_10626_RightBtnDesc = {Text = "Confirm"},
-  TipsType_10626_Title = {
-    Text = "Investigation in Progress"
-  },
+  TipsType_10626_Title = {Text = "Notice"},
   TipsType_10628_Desc = {
     Text = "The new name cannot be the same as the current one."
   },
@@ -2014,7 +2004,7 @@ and restart the game for the changes to take effect.]]
   TipsType_10640_LeftBtnDesc = {Text = "Cancel"},
   TipsType_10640_RightBtnDesc = {Text = "Confirm"},
   TipsType_10640_Title = {
-    Text = "Investigation in Progress"
+    Text = "Remove All Covenants?"
   },
   TipsType_10641_Desc = {
     Text = "A client restart is required to apply the new language settings. Confirm?"
@@ -2339,7 +2329,7 @@ Proceed anyway?]]
     Text = "Cannot equip Covenant for story-preset Awakener."
   },
   TipsType_10838_Desc = {
-    Text = "The number of emotes equipped has maxed."
+    Text = "You cannot equip more emotes."
   },
   TipsType_10839_Desc = {
     Text = "Emote in use. Click on an emote to remove it."
@@ -2357,7 +2347,7 @@ Proceed anyway?]]
     Text = "This Entry Is Still Locked"
   },
   TipsType_10844_Desc = {
-    Text = "Not yet unlocked"
+    Text = "Not Unlocked"
   },
   TipsType_10850_Desc = {
     Text = "The team contains unequippable Posse. Unable to start investigation."
@@ -2365,13 +2355,13 @@ Proceed anyway?]]
   TipsType_10901_Desc = {Text = "Paralysis"},
   TipsType_10902_Desc = {Text = "Fainted"},
   TipsType_10903_Desc = {
-    Text = "Not Yet Owned: {s1}"
+    Text = "Not Owned: {s1}"
   },
   TipsType_10904_Desc = {
     Text = "Clear this chapter's \"Normal\" mode to unlock \"Story\" mode and watch the Story."
   },
   TipsType_10905_Desc = {
-    Text = "Unlocks after completing \"Investigation Operation\" 1-15: Normal, and unlocks the \"Remembrance\" storyline."
+    Text = "Clear Faded Legacy 1-15: Normal to unlock the \"Remembrance\" Story Mode"
   },
   TipsType_10906_Desc = {
     Text = "Insufficient Reality Verge"
@@ -2753,7 +2743,7 @@ Research Effect: {s2}]]
   TipsType_20048_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20048_RightBtnDesc = {Text = "Confirm"},
   TipsType_20048_Title = {
-    Text = "Purchase Confirmation"
+    Text = "Confirmation"
   },
   TipsType_20049_Desc = {
     Text = "<Blue:\"{s1}\"> is already equipped by <Blue:\"{s2}\">. Do you confirm the replacement?"
@@ -2982,7 +2972,7 @@ Confirm dismantling {s1} to obtain {s2}?
     Text = "Confirm Dismantle"
   },
   TipsType_20075_BottomDesc = {
-    Text = "Consuming: {s1} research permits"
+    Text = "Cost: {s1} Research Permits"
   },
   TipsType_20075_Desc = {
     Text = "Start {s1} Research?\nProduction Efficiency: {s2} Rose Scrip/Every 6hrs\n     —>{s3} Rose Scrip/Every 6hrs"
@@ -2993,7 +2983,7 @@ Confirm dismantling {s1} to obtain {s2}?
     Text = "Confirm Research"
   },
   TipsType_20076_BottomDesc = {
-    Text = "Consuming: {s1} research permits"
+    Text = "Cost: {s1} Research Permits"
   },
   TipsType_20076_Desc = {
     Text = "Start research on {s1}?\nProduction Efficiency: {s2} Gnosis Elixir/6 hours\n     —>{s3} Gnosis Elixir/6 hours"
@@ -3004,7 +2994,7 @@ Confirm dismantling {s1} to obtain {s2}?
     Text = "Confirm Research"
   },
   TipsType_20077_BottomDesc = {
-    Text = "Consuming: {s1} research permits"
+    Text = "Cost: {s1} Research Permits"
   },
   TipsType_20077_Desc = {
     Text = "Start research on {s1}?\nProduction Efficiency: {s2} Covenant Traces/6 hours\n     —>{s3} Covenant Traces/6 hours"
@@ -3060,7 +3050,7 @@ Silver Key senses a fatal crisis. Activate Emergency Gnosis?
   TipsType_20083_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20083_RightBtnDesc = {Text = "Confirm"},
   TipsType_20083_Title = {
-    Text = "Confirm Consumption"
+    Text = "Confirmation"
   },
   TipsType_20084_Desc = {
     Text = "Your team's average level is too low for this stage. The investigation may encounter significant challenges. Proceed anyway?"
@@ -3198,9 +3188,7 @@ The number of Wheels of Destiny has reached the limit. You need to clear some Wh
   },
   TipsType_20099_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20099_RightBtnDesc = {Text = "Confirm"},
-  TipsType_20099_Title = {
-    Text = "Investigation in Progress"
-  },
+  TipsType_20099_Title = {Text = "Notice"},
   TipsType_20100_Desc = {
     Text = "A new game version has been detected. Please restart the game to update resources."
   },
@@ -3233,8 +3221,10 @@ The number of Wheels of Destiny has reached the limit. You need to clear some Wh
   TipsType_20105_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20105_LeftBtnDesc = {Text = "Return"},
-  TipsType_20105_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20105_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20105_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20105_Title = {
     Text = "Continue Investigation?"
   },
@@ -3244,7 +3234,7 @@ The number of Wheels of Destiny has reached the limit. You need to clear some Wh
   TipsType_20106_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20106_RightBtnDesc = {Text = "Purchase"},
   TipsType_20106_Title = {
-    Text = "Purchase Confirmation"
+    Text = "Confirmation"
   },
   TipsType_20107_Desc = {
     Text = "Are you sure you want to select <Blue:{s1}>?"
@@ -3285,16 +3275,20 @@ This cannot be changed.]]
   TipsType_20111_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20111_LeftBtnDesc = {Text = "Return"},
-  TipsType_20111_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20111_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20111_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20111_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_20112_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20112_LeftBtnDesc = {Text = "Return"},
-  TipsType_20112_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20112_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20112_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20112_Title = {
     Text = "Continue Investigation?"
   },
@@ -3317,20 +3311,20 @@ This action is irreversible. Please confirm carefully.]]
     Text = "Reset Selection"
   },
   TipsType_201151_Desc = {
-    Text = "The current Awakener is at Enlighten Lv.0. No need for Enlightenment Reset."
+    Text = "The current Awakener is at Enlighten 0. No need for Enlightenment Reset."
   },
   TipsType_20115_Desc = {
-    Text = "The current Awakener has not undergone any development, so no Development Reset is required."
+    Text = "The current Awakener has not undergone any development yet. No need for Development Reset."
   },
   TipsType_20116_Desc = {
     Text = [[
-<WeaponEffect_Num:{s1}>Reset has been activated.
-Would you like to proceed with the Reset now?]]
+<WeaponEffect_Num:{s1}> is now available for Resets.
+Proceed now?]]
   },
   TipsType_20116_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20116_RightBtnDesc = {Text = "Proceed"},
   TipsType_20116_Title = {
-    Text = "Unlock Success"
+    Text = "Reset Unlocked"
   },
   TipsType_20117_Desc = {
     Text = [[
@@ -3345,7 +3339,7 @@ Confirm Development Reset for <WeaponEffect_Num:{s1}>?]]
   TipsType_20118_Desc = {
     Text = [[
 Resetting the Awakener's Enlightenment status and refunding the Enlightenment costs.
-Confirm Enlightenment Reset <WeaponEffect_Num:{s1}>?]]
+Proceed with Enlightenment Reset for <WeaponEffect_Num:{s1}>?]]
   },
   TipsType_20118_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20118_RightBtnDesc = {Text = "Confirm"},
@@ -3355,33 +3349,33 @@ Confirm Enlightenment Reset <WeaponEffect_Num:{s1}>?]]
   TipsType_20119_Desc = {
     Text = [[
 Resetting the Awakener's Level, Edification, Skills, Talents, Enlightenment, and Gnostic Advance statuses. This Awakener will be returned to the Dark Pool.
-Confirm Genesis Return for <WeaponEffect_Num:{s1}>?]]
+Proceed with Genesis Return for <WeaponEffect_Num:{s1}>?]]
   },
   TipsType_20119_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20119_RightBtnDesc = {Text = "Confirm"},
   TipsType_20119_Title = {
-    Text = "Genesis return"
+    Text = "Genesis Return"
   },
   TipsType_20120_Desc = {
-    Text = "Special Awakeners cannot be reset."
+    Text = "Special Awakeners are not available for Genesis Return."
   },
   TipsType_20121_Desc = {
-    Text = "About to reset Ascension status and refund all costs. Confirm reset for <WeaponEffect_Num:{s1}>?"
+    Text = "About to reset Ascension status and refund all costs. Proceed with resetting <WeaponEffect_Num:{s1}>?"
   },
   TipsType_20121_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20121_RightBtnDesc = {Text = "Confirm"},
   TipsType_20121_Title = {
-    Text = "Stack Traceback"
+    Text = "Ascension Reset"
   },
   TipsType_20122_Desc = {
     Text = [[
 About to reset Ascension status, refund all costs, and return the Wheel of Destiny to the Genesis Pool.
-Confirm Genesis Return for <WeaponEffect_Num:{s1}>?]]
+Proceed with Genesis Return for <WeaponEffect_Num:{s1}>?]]
   },
   TipsType_20122_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20122_RightBtnDesc = {Text = "Confirm"},
   TipsType_20122_Title = {
-    Text = "Genesis return"
+    Text = "Genesis Return"
   },
   TipsType_20123_Desc = {
     Text = "After completing the challenge, Awakeners, Wheels of Destiny, and Posse in the team will not be able to participate in other Regional D-Effect Zones. Confirm?"
@@ -3392,7 +3386,7 @@ Confirm Genesis Return for <WeaponEffect_Num:{s1}>?]]
     Text = "Challenge Confirm"
   },
   TipsType_20124_Desc = {
-    Text = "After resetting, Awakeners, the Wheel of Destiny, and Keys in the Investigation team can be redeployed, but the Training Value gained from this stage will be deducted."
+    Text = "After resetting, Awakeners, the Wheel of Destiny, and Posses can be redeployed, but the Training Pts gained from this stage will be deducted."
   },
   TipsType_20124_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20124_RightBtnDesc = {Text = "Confirm"},
@@ -3421,24 +3415,30 @@ Confirm Genesis Return for <WeaponEffect_Num:{s1}>?]]
   TipsType_20129_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20129_LeftBtnDesc = {Text = "Return"},
-  TipsType_20129_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20129_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20129_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20129_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_20130_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20130_LeftBtnDesc = {Text = "Return"},
-  TipsType_20130_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20130_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20130_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20130_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_20131_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20131_LeftBtnDesc = {Text = "Return"},
-  TipsType_20131_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20131_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20131_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20131_Title = {
     Text = "Continue Investigation?"
   },
@@ -3463,8 +3463,10 @@ If supply is insufficient, <TipsHighlightText:"{s1}"> will be consumed instead.]
   TipsType_20134_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20134_LeftBtnDesc = {Text = "Return"},
-  TipsType_20134_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20134_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20134_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20134_Title = {
     Text = "Continue Investigation?"
   },
@@ -3594,7 +3596,7 @@ Are you sure you want to use <TipsHighlightText:Reality Verge*1> to unlock?
   TipsType_20158_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20158_RightBtnDesc = {Text = "Confirm"},
   TipsType_20158_Title = {
-    Text = "Exit Confirmation"
+    Text = "Confirmation"
   },
   TipsType_20159_Desc = {
     Text = "<TipsHighlightText:\"{s1}\"> has exceeded the limit by <TipsHighlightText: {s2} >, each converted into <Blue:\"Formless One's Invitation\" × 1>"
@@ -3645,17 +3647,17 @@ Confirm Genesis Return for <WeaponEffect_Num:{s1}>?]]
   TipsType_20164_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20164_RightBtnDesc = {Text = "Confirm"},
   TipsType_20164_Title = {
-    Text = "Genesis return"
+    Text = "Genesis Return"
   },
   TipsType_20165_Desc = {
     Text = [[
-<WeaponEffect_Num:{s1}> is a Special Awakener. Only their Level, Edification, Skills, Talents, and Gnostic Advance statuses may be reset. Their <Red:Enlightenment status> cannot be reset. Are you sure you want to use <WeaponEffect_Num:{s1}> on this Awakener?
+<WeaponEffect_Num:{s1}> is a Special Awakener. Only their Level, Edification, Skills, Talents, and Gnostic Advance statuses may be reset. Their <Red:Enlightenment status> cannot be reset. Are you sure you want to Reset <WeaponEffect_Num:{s1}>?
 This operation cannot be reversed.]]
   },
   TipsType_20165_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20165_RightBtnDesc = {Text = "Confirm"},
   TipsType_20165_Title = {
-    Text = "Select Reset"
+    Text = "Reset Selection"
   },
   TipsType_20166_Desc = {
     Text = "Enlightenment Reset is not available for Special Awakeners"
@@ -3874,15 +3876,17 @@ Do you wish to continue?]]
     Text = "We recommend clearing the following stages first:"
   },
   TipsType_20210_LeftBtnDesc = {Text = "Exit"},
-  TipsType_20210_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20210_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20210_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_20211_Desc = {
-    Text = "Unlocking in {s1}d {s2}hrs"
+    Text = "Unlocking in {s1}d {s2}h"
   },
   TipsType_20212_Desc = {
-    Text = "Unlocking in {s1}hrs {s2}min"
+    Text = "Unlocking in {s1}h {s2}m"
   },
   TipsType_20213_Desc = {
     Text = [[
@@ -3902,7 +3906,7 @@ Reset <WeaponEffect_Num:{s1}> to refund all costs. Overlimit Causality will be d
   TipsType_20214_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20214_RightBtnDesc = {Text = "Confirm"},
   TipsType_20214_Title = {
-    Text = "Stack Traceback"
+    Text = "Ascension Reset"
   },
   TipsType_20215_Desc = {
     Text = [[
@@ -3912,7 +3916,7 @@ Reset <WeaponEffect_Num:{s1}> and return it to the Black Pool. All costs will be
   TipsType_20215_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20215_RightBtnDesc = {Text = "Confirm"},
   TipsType_20215_Title = {
-    Text = "Genesis return"
+    Text = "Genesis Return"
   },
   TipsType_20216_Desc = {
     Text = "Purchase with <Blue:{s1} × {s2}>?"
@@ -3944,8 +3948,8 @@ Downloading ({s1}) will consume cellular data. Continue?]]
   TipsType_20221_LeftBtnDesc = {Text = "Confirm"},
   TipsType_20222_Desc = {
     Text = [[
-Storage Almost Full. 
-At least {s1} is required to avoid data loss. Continue anyway?]]
+Low Storage Space. 
+You need {s1} free to avoid data loss. Continue download?]]
   },
   TipsType_20222_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20222_RightBtnDesc = {Text = "Confirm"},
@@ -4007,7 +4011,9 @@ Remaining quantity: {s2}]]
     Text = "We recommend clearing the following stages first:"
   },
   TipsType_20230_LeftBtnDesc = {Text = "Exit"},
-  TipsType_20230_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20230_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20230_Title = {
     Text = "Continue Investigation?"
   },
@@ -4015,7 +4021,9 @@ Remaining quantity: {s2}]]
     Text = "We recommend clearing the following stages first:"
   },
   TipsType_20231_LeftBtnDesc = {Text = "Exit"},
-  TipsType_20231_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20231_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20231_Title = {
     Text = "Continue Investigation?"
   },
@@ -4023,12 +4031,14 @@ Remaining quantity: {s2}]]
     Text = "We recommend clearing the following stages first:"
   },
   TipsType_20232_LeftBtnDesc = {Text = "Exit"},
-  TipsType_20232_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20232_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20232_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_20233_Desc = {
-    Text = "Insufficient required materials. Would you like to consume the following materials instead?"
+    Text = "Insufficient materials. Substitute with the following?"
   },
   TipsType_20233_LeftBtnDesc = {Text = "Cancel"},
   TipsType_20233_RightBtnDesc = {Text = "Confirm"},
@@ -4041,40 +4051,50 @@ Remaining quantity: {s2}]]
   TipsType_20235_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20235_LeftBtnDesc = {Text = "Return"},
-  TipsType_20235_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20235_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20235_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20235_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_20236_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20236_LeftBtnDesc = {Text = "Return"},
-  TipsType_20236_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20236_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20236_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20236_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_20237_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20237_LeftBtnDesc = {Text = "Return"},
-  TipsType_20237_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20237_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20237_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20237_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_20238_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20238_LeftBtnDesc = {Text = "Return"},
-  TipsType_20238_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20238_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20238_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20238_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_20239_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20239_LeftBtnDesc = {Text = "Return"},
-  TipsType_20239_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20239_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20239_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20239_Title = {
     Text = "Continue Investigation?"
   },
@@ -4096,29 +4116,35 @@ Would you like to continue purchasing?]]
   TipsType_20250_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20250_LeftBtnDesc = {Text = "Return"},
-  TipsType_20250_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20250_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20250_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20250_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_20251_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20251_LeftBtnDesc = {Text = "Return"},
-  TipsType_20251_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20251_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20251_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20251_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_20252_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_20252_LeftBtnDesc = {Text = "Return"},
-  TipsType_20252_RightBtnDesc = {Text = "Proceed"},
+  TipsType_20252_LeftBtnDesc = {Text = "Exit"},
+  TipsType_20252_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_20252_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_20259_Desc = {
-    Text = "Saved exchange settings for when the \"Thousand Faces Seal\" is insufficient"
+    Text = "Thousand Faces Seal Conversion Settings Saved"
   },
   TipsType_20300_Desc = {
     Text = "Already have {s1} Traphase Roles Awakener, unable to use the same Traphase Roles Awakener in the same team."
@@ -4208,7 +4234,7 @@ Proceed anyway?]]
     Text = "Side tip without icon"
   },
   TipsType_30003_Desc = {
-    Text = "{s1} Unlocked"
+    Text = "To Unlock: {s1}"
   },
   TipsType_30004_Desc = {
     Text = "{s1} Advanced Mode Unlocked"
@@ -4284,7 +4310,7 @@ Realm Mastery Effect: Has a chance to add 1 "Insight" to hand at the start of tu
   TipsType_40005_Desc = {
     Text = "Keepers gain Keeper EXP through Investigations, Interludes, and challenges. Higher Keeper Levels unlock more gameplay options."
   },
-  TipsType_40005_Title = {Text = "Keeper EXP"},
+  TipsType_40005_Title = {Text = "Level"},
   TipsType_40006_Desc = {
     Text = "Command Cards spend Arithmetica. Unused points don't carry over. Arithmerica is fully restored at each turn start."
   },
@@ -4315,12 +4341,10 @@ Turn start: +1 cap, restore to cap. Current turn: {s1}.]]
     Text = "Arithmetica"
   },
   TipsType_AbyssChallengeResetTips_Desc = {
-    Text = "The D-Effect Restricted Zone has been reset. Any ongoing challenge will end immediately."
+    Text = "The D-Effect Zone has been reset. Any ongoing challenge will end immediately."
   },
   TipsType_AbyssChallengeResetTips_RightBtnDesc = {Text = "Confirm"},
-  TipsType_AbyssChallengeResetTips_Title = {
-    Text = "Investigation in Progress"
-  },
+  TipsType_AbyssChallengeResetTips_Title = {Text = "Notice"},
   TipsType_AbyssChallengeRevivalTips_Desc = {
     Text = [[
 Silver Key senses a fatal crisis. Activate Emergency Gnosis?
@@ -4337,7 +4361,7 @@ Silver Key senses a fatal crisis. Activate Emergency Gnosis?
   TipsType_AcceptConfirm_LeftBtnDesc = {Text = "Refuse"},
   TipsType_AcceptConfirm_RightBtnDesc = {Text = "Accept"},
   TipsType_AcceptConfirm_Title = {
-    Text = "Password Mode"
+    Text = "Password Battle"
   },
   TipsType_ActivitySignRewardTaskNotCompleteTips_Desc = {
     Text = "Complete Tasks to Awaken"
@@ -4346,7 +4370,7 @@ Silver Key senses a fatal crisis. Activate Emergency Gnosis?
     Text = "Already set as current BGM"
   },
   TipsType_AwakerAutoInsertCoinNotEnoughTips_Desc = {
-    Text = "\"Rose Scrip\" is insufficient to fully use the currently owned \"Gnosis Elixir\". Please replenish \"Rose Scrip\" and try again."
+    Text = "You need more Rose Scrip to use the Gnosis Elixir."
   },
   TipsType_AwakerNotOpenTips_Desc = {
     Text = "Awakener is not yet available. Stay tuned!"
@@ -4359,6 +4383,26 @@ Silver Key senses a fatal crisis. Activate Emergency Gnosis?
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "Use Confirmation"
   },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = [[
+Unlock Premium Topics to use unlimited Battle Rewinds for the duration of this Curriculum.
+Go unlock now?]]
+  },
+  TipsType_BacktrackJumptoPassportTips_LeftBtnDesc = {Text = "Cancel"},
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {Text = "Confirm"},
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "Time Reversal"
+  },
+  TipsType_BacktrackNoActionTips_Desc = {
+    Text = [[
+You have not performed any actions this turn.
+Proceed with Time Reversal?]]
+  },
+  TipsType_BacktrackNoActionTips_LeftBtnDesc = {Text = "Cancel"},
+  TipsType_BacktrackNoActionTips_RightBtnDesc = {Text = "Confirm"},
+  TipsType_BacktrackNoActionTips_Title = {
+    Text = "Time Reversal"
+  },
   TipsType_BattleCreateFail_Desc = {
     Text = "Battle Creation Failed"
   },
@@ -4366,7 +4410,7 @@ Silver Key senses a fatal crisis. Activate Emergency Gnosis?
     Text = "All current Archives have been completed."
   },
   TipsType_BestExperienceTips_Chapter3_Desc = {
-    Text = "Clear the following stages first for best experience"
+    Text = "We recommend clearing the following stages first:"
   },
   TipsType_BestExperienceTips_Chapter3_LeftBtnDesc = {Text = "Exit"},
   TipsType_BestExperienceTips_Chapter3_RightBtnDesc = {
@@ -4378,45 +4422,55 @@ Silver Key senses a fatal crisis. Activate Emergency Gnosis?
   TipsType_BestExperienceTips_Chapter7_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_BestExperienceTips_Chapter7_LeftBtnDesc = {Text = "Return"},
-  TipsType_BestExperienceTips_Chapter7_RightBtnDesc = {Text = "Proceed"},
+  TipsType_BestExperienceTips_Chapter7_LeftBtnDesc = {Text = "Exit"},
+  TipsType_BestExperienceTips_Chapter7_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_BestExperienceTips_Chapter7_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_BestExperienceTips_Chapter8_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_BestExperienceTips_Chapter8_LeftBtnDesc = {Text = "Return"},
-  TipsType_BestExperienceTips_Chapter8_RightBtnDesc = {Text = "Proceed"},
+  TipsType_BestExperienceTips_Chapter8_LeftBtnDesc = {Text = "Exit"},
+  TipsType_BestExperienceTips_Chapter8_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_BestExperienceTips_Chapter8_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_BestExperienceTips_ChapterS2_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_BestExperienceTips_ChapterS2_LeftBtnDesc = {Text = "Return"},
-  TipsType_BestExperienceTips_ChapterS2_RightBtnDesc = {Text = "Proceed"},
+  TipsType_BestExperienceTips_ChapterS2_LeftBtnDesc = {Text = "Exit"},
+  TipsType_BestExperienceTips_ChapterS2_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_BestExperienceTips_ChapterS2_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_BestExperienceTips_ChapterS3_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_BestExperienceTips_ChapterS3_LeftBtnDesc = {Text = "Return"},
-  TipsType_BestExperienceTips_ChapterS3_RightBtnDesc = {Text = "Proceed"},
+  TipsType_BestExperienceTips_ChapterS3_LeftBtnDesc = {Text = "Exit"},
+  TipsType_BestExperienceTips_ChapterS3_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_BestExperienceTips_ChapterS3_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_BestExperienceTips_ChapterS4_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_BestExperienceTips_ChapterS4_LeftBtnDesc = {Text = "Return"},
-  TipsType_BestExperienceTips_ChapterS4_RightBtnDesc = {Text = "Proceed"},
+  TipsType_BestExperienceTips_ChapterS4_LeftBtnDesc = {Text = "Exit"},
+  TipsType_BestExperienceTips_ChapterS4_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_BestExperienceTips_ChapterS4_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_BestExperienceTips_ChapterS5_Desc = {
-    Text = "Clear the following stages first for best experience"
+    Text = "We recommend clearing the following stages first:"
   },
   TipsType_BestExperienceTips_ChapterS5_LeftBtnDesc = {Text = "Exit"},
   TipsType_BestExperienceTips_ChapterS5_RightBtnDesc = {
@@ -4426,7 +4480,7 @@ Silver Key senses a fatal crisis. Activate Emergency Gnosis?
     Text = "Continue Investigation?"
   },
   TipsType_BestExperienceTips_MainStoryS1_6_Desc = {
-    Text = "Clear the following stages first for best experience"
+    Text = "We recommend clearing the following stages first:"
   },
   TipsType_BestExperienceTips_MainStoryS1_6_LeftBtnDesc = {Text = "Exit"},
   TipsType_BestExperienceTips_MainStoryS1_6_RightBtnDesc = {
@@ -4436,7 +4490,7 @@ Silver Key senses a fatal crisis. Activate Emergency Gnosis?
     Text = "Continue Investigation?"
   },
   TipsType_BestExperienceTips_TwoAnniversarySubStage_Desc = {
-    Text = "Clear the following stages first for best experience"
+    Text = "We recommend clearing the following stages first:"
   },
   TipsType_BestExperienceTips_TwoAnniversarySubStage_LeftBtnDesc = {Text = "Exit"},
   TipsType_BestExperienceTips_TwoAnniversarySubStage_RightBtnDesc = {
@@ -4449,12 +4503,12 @@ Silver Key senses a fatal crisis. Activate Emergency Gnosis?
     Text = "Unfavorited"
   },
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "Consume \"Rose Gold Voucher\" × {s1} to make a purchase?"
+    Text = "Purchase with \"{s1}\" × {s2}?"
   },
   TipsType_CoinBulkBuyConfirm_LeftBtnDesc = {Text = "Cancel"},
   TipsType_CoinBulkBuyConfirm_RightBtnDesc = {Text = "Confirm"},
   TipsType_CoinBulkBuyConfirm_Title = {
-    Text = "Purchase Confirmation"
+    Text = "Confirmation"
   },
   TipsType_CollectAwakerTips_Desc = {Text = "Favorited"},
   TipsType_CommonUseBattleHelpLimitTips_Desc = {
@@ -4477,13 +4531,22 @@ Purchase with <Blue:{s1}> Silver Prime?
   TipsType_DoubleExBPBuyConfirm_LeftBtnDesc = {Text = "Cancel"},
   TipsType_DoubleExBPBuyConfirm_RightBtnDesc = {Text = "Purchase"},
   TipsType_DoubleExBPBuyConfirm_Title = {
-    Text = "Purchase Confirmation"
+    Text = "Confirmation"
   },
   TipsType_EnterSix_DigitPasswordTips_Desc = {
     Text = "Please enter the <color=#5EF2FF>Password</color>"
   },
   TipsType_FilterMaxAwakerCountTips_Desc = {
     Text = "Select up to {s1} Awakeners to filter"
+  },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = [[
+The Silver Key has detected a lethal threat. Use Emergency Gnosis?
+<Blue:(Your first revival does not consume Emergency Gnosis)>]]
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {Text = "Confirm"},
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "Revive Now?"
   },
   TipsType_FollowBackConfirm_Desc = {
     Text = [[
@@ -4506,6 +4569,16 @@ This action will consume a large amount of resources. It is best suited for vete
   TipsType_FrenziedOmenUpgradeConfirm_RightBtnDesc = {Text = "Confirm"},
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "Enhance Confirm"
+  },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = [[
+A new version has been detected. Please update promptly:
+{s1}
+(Can be disabled in GM)]]
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {Text = "Confirm"},
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "Version Info"
   },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
     Text = [[
@@ -4532,6 +4605,9 @@ This action will consume a large amount of resources. It is best suited for vete
   TipsType_LimitAwakerEnlightenmentOverflowTips_RightBtnDesc = {Text = "Continue"},
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "Confirm Selection"
+  },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "Unlocks after completing {s1} stage \"{s2}\"."
   },
   TipsType_MainResetBG_Desc = {
     Text = "Restore the dormitory background <Blue:Image> and <Blue:Music> to default?"
@@ -4574,7 +4650,7 @@ What choice will you make now?]]
   },
   TipsType_PVEReplayMaxRounds_Desc = {
     Text = [[
-The Replay has reached the maximum limit of 25 turns.
+The Replay has reached the maximum limit of {s1} turns.
 Replay ends.]]
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {Text = "Confirm"},
@@ -4598,7 +4674,7 @@ Replay ends.]]
   },
   TipsType_PVETeamShareCodeCopyTips_Desc = {Text = "Copied"},
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "No <color=#5EF2FF>Investigation</color> Liineup found in clipboard"
+    Text = "No <color=#5EF2FF>Investigation</color> Lineup found in clipboard"
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = [[
@@ -4632,7 +4708,7 @@ The items not held will be left empty.]]
     Text = "Surrender Confirmation"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "No <color=#5EF2FF>Traphase</color> Liineup found in clipboard"
+    Text = "No <color=#5EF2FF>Traphase</color> Lineup found in clipboard"
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "Do you need to block this Keeper?"
@@ -4655,7 +4731,7 @@ The items not held will be left empty.]]
   TipsType_PVP_PasswordBattle_QuitTips_LeftBtnDesc = {Text = "Cancel"},
   TipsType_PVP_PasswordBattle_QuitTips_RightBtnDesc = {Text = "Exit"},
   TipsType_PVP_PasswordBattle_QuitTips_Title = {
-    Text = "Exit Confirmation"
+    Text = "Confirmation"
   },
   TipsType_PVP_PasswordBattle_RejectedTips_Desc = {
     Text = "The opponent refused to fight you"
@@ -4666,7 +4742,9 @@ The items not held will be left empty.]]
   TipsType_PassportHoistTips2_Desc = {
     Text = [[
 Time Reversal:
-Return to any of the last 25 turns during battle. This feature remains usable even after retrying the challenge.]]
+Return to any of the previous turns during battle. You get 5 free uses per day.
+Unlock Premium Topics to get <color=#5EF2FF>Unlimited</color> uses.
+This feature remains usable even after retrying the challenge.]]
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = [[
@@ -4682,7 +4760,7 @@ During this Curriculum Season, all cards are unlocked in Traphase (including one
   TipsType_PayMoneyBuyConfirmDescDetail_LeftBtnDesc = {Text = "Cancel"},
   TipsType_PayMoneyBuyConfirmDescDetail_RightBtnDesc = {Text = "Purchase"},
   TipsType_PayMoneyBuyConfirmDescDetail_Title = {
-    Text = "Purchase Confirmation"
+    Text = "Confirmation"
   },
   TipsType_PublishEmptyCommentTips_Desc = {
     Text = "Comment content cannot be empty."
@@ -4704,18 +4782,36 @@ During this Curriculum Season, all cards are unlocked in Traphase (including one
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "Network anomaly detected. Matchmaking interrupted."
   },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "Restore all of their comments?"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc = {Text = "No"},
+  TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc = {Text = "Yes"},
+  TipsType_PvpRecoverHideCommentConfirm_Title = {Text = "Unhide"},
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "Spectating is only available between mutual followers."
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "You have been removed from spectating this match."
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {Text = "Confirm"},
+  TipsType_PvpSpectateNotKickTip_Title = {Text = "Notice"},
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "The other player is not currently in Traphase. Unable to spectate."
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "This Keeper has not enabled spectating."
+  },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = [[
 You are still in combat. Continue the previous battle? 
- The "Express of Joy" season has been updated. Continuing the challenge allows you to complete the latest season missions, but you will not be able to enter the "VIP Registry".]]
+ The "Hectic Skybound Rail" season has been updated. Continuing the challenge allows you to complete the latest season missions, but you will not be able to enter the "VIP List".]]
   },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_LeftBtnDesc = {Text = "Cancel"},
   TipsType_RailWayContinueReconnectSeasonSwitchTips_RightBtnDesc = {Text = "Confirm"},
-  TipsType_RailWayContinueReconnectSeasonSwitchTips_Title = {
-    Text = "Investigation in Progress"
-  },
+  TipsType_RailWayContinueReconnectSeasonSwitchTips_Title = {Text = "Notice"},
   TipsType_RailWayContinueSaveStageSeasonSwitchTips_Desc = {
-    Text = "Your last challenge progress was {s1} - Stage {s2} - Battle {s3}, with \"VIP Points\" × {s4} earned.\nThe season has been updated. Continuing the challenge allows you to complete the latest season missions, but you will not be able to enter the \"VIP Registry\". Do you wish to continue the challenge?"
+    Text = "Your last challenge progress was {s1} - Stage {s2} - Battle {s3}, with \"VIP Points\" × {s4} earned.\nThe season has been updated. Continuing the challenge allows you to complete the latest season missions, but you will not be able to enter the \"VIP List\". Do you wish to continue the challenge?"
   },
   TipsType_RailWayContinueSaveStageSeasonSwitchTips_LeftBtnDesc = {Text = "Cancel"},
   TipsType_RailWayContinueSaveStageSeasonSwitchTips_RightBtnDesc = {Text = "Confirm"},
@@ -4757,7 +4853,7 @@ The current progress will be saved, and you can choose to continue from here nex
     Text = "Save and Exit"
   },
   TipsType_RailWaySeasonSwitchTips_Desc = {
-    Text = "The season has been updated. Continuing the challenge allows you to complete the latest season missions, but you will not be able to enter the \"VIP Registry\"."
+    Text = "The season has been updated. Continuing the challenge allows you to complete the latest season missions, but you will not be able to enter the \"VIP List\"."
   },
   TipsType_ReplayNullTips_Desc = {
     Text = "Replay information cannot be empty"
@@ -4769,7 +4865,7 @@ The current progress will be saved, and you can choose to continue from here nex
     Text = "Exceeded the selected quantity"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "The ranking data has not finished loading yet. Please reopen the page later."
+    Text = "Leaderboard data has not finished loading. Please reopen the screen later."
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {Text = "Confirm"},
   TipsType_ServerRankDataLoading_Title = {
@@ -4786,6 +4882,14 @@ The current progress will be saved, and you can choose to continue from here nex
   TipsType_SocialRecordHideTips_Desc = {
     Text = "Battle records are hidden"
   },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "This difficulty poses no challenge for the Keeper. Hard difficulty offers exclusive rewards. Would you like to take on the challenge?"
+  },
+  TipsType_StageOverkillTips_LeftBtnDesc = {
+    Text = "Maybe Next Time"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {Text = "Confirm"},
+  TipsType_StageOverkillTips_Title = {Text = "Effortless"},
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "Please enable \"Enable the Steam overlay while in-game\" in Steam \"Settings - In-Game\" and in the game's \"Properties - General\", then restart the game and try again."
   },
@@ -4799,29 +4903,43 @@ The current progress will be saved, and you can choose to continue from here nex
     Text = "Login Error"
   },
   TipsType_SubBestExperienceTips_Chapter3_Desc = {
-    Text = "Clear the following stages first for best experience"
+    Text = "We recommend clearing the following stages first:"
   },
   TipsType_SubBestExperienceTips_Chapter3_LeftBtnDesc = {Text = "Exit"},
-  TipsType_SubBestExperienceTips_Chapter3_RightBtnDesc = {Text = "Proceed"},
+  TipsType_SubBestExperienceTips_Chapter3_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_SubBestExperienceTips_Chapter3_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_SubBestExperienceTips_Chapter5_Desc = {
     Text = "We recommend clearing the following stages first:"
   },
-  TipsType_SubBestExperienceTips_Chapter5_LeftBtnDesc = {Text = "Return"},
-  TipsType_SubBestExperienceTips_Chapter5_RightBtnDesc = {Text = "Proceed"},
+  TipsType_SubBestExperienceTips_Chapter5_LeftBtnDesc = {Text = "Exit"},
+  TipsType_SubBestExperienceTips_Chapter5_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
   TipsType_SubBestExperienceTips_Chapter5_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_SubBestExperienceTips_ChapterS2_Desc = {
-    Text = "Clear the following stages first for best experience"
+    Text = "We recommend clearing the following stages first:"
   },
   TipsType_SubBestExperienceTips_ChapterS2_LeftBtnDesc = {Text = "Exit"},
   TipsType_SubBestExperienceTips_ChapterS2_RightBtnDesc = {
     Text = "Proceed Anyway"
   },
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
+    Text = "Continue Investigation?"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "We recommend clearing the following stages first:"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_LeftBtnDesc = {Text = "Exit"},
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "Proceed Anyway"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
     Text = "Continue Investigation?"
   },
   TipsType_SummonFailureTips_Desc = {
@@ -4836,7 +4954,7 @@ The current progress will be saved, and you can choose to continue from here nex
     Text = "Redemption Confirmation"
   },
   TipsType_SummonType_14SelectConfirm_BottomDesc = {
-    Text = "<Blue:Note: Once selected, your choice cannot be changed for the current event!>"
+    Text = "<Blue:Note: This selection is permanent!>"
   },
   TipsType_SummonType_14SelectConfirm_Desc = {
     Text = "Confirm selecting Awakener <OrangeQuality:{s1}, {s2}, {s3}, {s4}>?"
@@ -4847,7 +4965,7 @@ The current progress will be saved, and you can choose to continue from here nex
     Text = "Confirm Selection"
   },
   TipsType_SummonType_14SelectLimitTips_BottomDesc = {
-    Text = "<Blue:Note: Once selected, your choice cannot be changed for the current event!>"
+    Text = "<Blue:Note: This selection is permanent!>"
   },
   TipsType_SummonType_14SelectLimitTips_Desc = {
     Text = "Selection limit reached"
@@ -4899,7 +5017,7 @@ Consume up to]]
     Text = "There are bound Covenants. You cannot save this as a plan yet."
   },
   TipsType_TrinketBindTips_Desc = {
-    Text = "Confirm binding the following Covenant? Any Covenant equipped by another Awakener or present in a formation/preset/support will be automatically unequipped."
+    Text = "Confirm binding the following Covenant? Any Covenant equipped by another Awakener or present in a lineup/preset/support will be automatically unequipped."
   },
   TipsType_TrinketBindTips_LeftBtnDesc = {Text = "Cancel"},
   TipsType_TrinketBindTips_RightBtnDesc = {Text = "Confirm"},
@@ -4966,7 +5084,7 @@ to accept <Blue:{s2}> invitation...]]
   },
   TipsType_WaitOppositeSideAccept_LeftBtnDesc = {Text = "Cancel"},
   TipsType_WaitOppositeSideAccept_Title = {
-    Text = "Password Mode"
+    Text = "Password Battle"
   },
   TipsType_WaitOthersEnter_Desc = {
     Text = [[
@@ -4979,7 +5097,7 @@ Matching Password Battle]]
     Text = "Copy <color=#5EF2FF>Password</color>"
   },
   TipsType_WaitOthersEnter_Title = {
-    Text = "Password Mode"
+    Text = "Password Battle"
   },
   TipsType_WeaponRandomChestConfirm_Desc = {
     Text = "Confirm using <Blue:{s1}> to obtain 1 <Blue:random> Wheel of Destiny?"

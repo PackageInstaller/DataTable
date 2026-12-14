@@ -24,8 +24,7 @@ function RailWayModel:OnReset()
 end
 
 function RailWayModel:_GetCurrentStageGroupId()
-  do return end
-  return SeasonRotationCfgUtils.GetCurrentRailWayStageGroupId
+  return SeasonRotationCfgUtils.GetCurrentRailWayStageGroupId()
 end
 
 function RailWayModel:_InitRailWayMO()

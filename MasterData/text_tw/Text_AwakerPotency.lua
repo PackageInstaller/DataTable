@@ -69,7 +69,7 @@ local Text_AwakerPotency = readonly({
     Text = "笑呵呵玩樂"
   },
   AwakerPotency_13060_PotencyDesc = {
-    Text = "「等價交換」基礎回復生命和棄牌回復生命效果提高 20%，每棄掉 1 張牌，額外回復生命同時並獲得等量的護盾。"
+    Text = "「等價交換」基礎回復生命和棄牌回復生命效果提高 20%，每棄掉 1 張牌，額外回復生命，同時獲得等量的護盾。"
   },
   AwakerPotency_13060_PotencyName = {
     Text = "逃離死亡"
@@ -81,13 +81,13 @@ local Text_AwakerPotency = readonly({
     Text = "無限通道"
   },
   AwakerPotency_13064_PotencyDesc = {
-    Text = "使寧菲亞造成的中毒提高 50%、持續 3 回合。"
+    Text = "使寧菲亞造成的中毒提高 50%，持續 3 回合。"
   },
   AwakerPotency_13064_PotencyName = {
     Text = "永淪深海的葬儀"
   },
   AwakerPotency_13074_PotencyDesc = {
-    Text = "使 1 條觸腕攻擊 5 次、獲得 25% 造成傷害的反擊。"
+    Text = "使 1 條觸腕攻擊 5 次，獲得 25% 造成傷害的反擊。"
   },
   AwakerPotency_13074_PotencyName = {
     Text = "倔強意志"
@@ -136,7 +136,7 @@ local Text_AwakerPotency = readonly({
     Text = "燃燒的致禮"
   },
   AwakerPotency_130903_PotencyDesc = {
-    Text = "「深淵！漩渦！炮！」對生命最高的敵人造成的傷害由雙倍提高為三倍、每消耗 20 點狂氣就使其他喚醒體獲得 1 點狂氣。"
+    Text = "「深淵！漩渦！炮！」對生命最高的敵人造成的傷害由雙倍提高為三倍，每消耗 20 點狂氣就使其他喚醒體獲得 1 點狂氣。"
   },
   AwakerPotency_130903_PotencyName = {
     Text = "受縛的衝動"
@@ -220,7 +220,7 @@ local Text_AwakerPotency = readonly({
     Text = "最終黎明"
   },
   AwakerPotency_13129_PotencyDesc = {
-    Text = "將附加虛無和消耗的「尖嘯吧、血！」填滿手牌、本回合尤烏哈希傷害次數提高 1。"
+    Text = "將附加虛無和消耗的「尖嘯吧，血！」填滿手牌，本回合尤烏哈希傷害次數提高 1。"
   },
   AwakerPotency_13129_PotencyName = {
     Text = "血湧的饋贈"
@@ -265,13 +265,13 @@ local Text_AwakerPotency = readonly({
     Text = "最終降臨"
   },
   AwakerPotency_13157_PotencyDesc = {
-    Text = "無需消耗夢引、同時觸發「催眠脈絡」、「深眠反擊」和「喃喃自語的回音」。"
+    Text = "無需消耗夢引，同時觸發「催眠脈絡」、「深眠反擊」和「喃喃自語的回音」。"
   },
   AwakerPotency_13157_PotencyName = {
     Text = "迷途夢引"
   },
   AwakerPotency_13161_PotencyDesc = {
-    Text = "「血鏈·希洛」暴擊傷害 +35%。臨時手牌上限+2。將 1 張「恨意宣洩」和「鮮血鏈條」置入手中、並使它們算力消耗-1。"
+    Text = "「血鏈·希洛」暴擊傷害 +35%。臨時手牌上限+2。將 1 張「恨意宣洩」和「鮮血鏈條」置入手中，並使它們算力消耗-1。"
   },
   AwakerPotency_13165_PotencyDesc = {
     Text = "「魔術嘉年華」額外抽 1 張牌，抽到症狀或狀態卡也會對隨機敵人造成 1 次傷害。"
@@ -349,7 +349,7 @@ local Text_AwakerPotency = readonly({
     Text = "為你變成怪物就好"
   },
   AwakerPotency_13187_PotencyDesc = {
-    Text = "獲得的力量提升 100%、所有喚醒體的暴擊率與暴擊傷害提升 10%。"
+    Text = "獲得的力量提升 100%，所有喚醒體的暴擊率與暴擊傷害提升 10%。"
   },
   AwakerPotency_13187_PotencyName = {
     Text = "蒼白的血吻"
@@ -376,7 +376,7 @@ local Text_AwakerPotency = readonly({
     Text = "固守陣地"
   },
   AwakerPotency_13209_PotencyDesc = {
-    Text = "獲得 24 點界域精通、「24」的下一張指令卡生效 3 次。"
+    Text = "獲得 24 點界域精通，「24」的下一張指令卡生效 3 次。"
   },
   AwakerPotency_13209_PotencyName = {
     Text = "畸變的解剖"
@@ -455,7 +455,7 @@ local Text_AwakerPotency = readonly({
     Text = "三相之啟"
   },
   AwakerPotency_13236_PotencyDesc = {
-    Text = "回合開始時回覆等同於朵爾 [Arg1]% 體質的生命、持續 3 回合。（效果隨「理性、真理與現實」的等級提升）"
+    Text = "回合開始時回覆等同於朵爾 [Arg1]% 體質的生命，持續 3 回合。（效果隨「理性，真理與現實」的等級提升）"
   },
   AwakerPotency_132378_PotencyName = {
     Text = "超限爆發"
@@ -554,7 +554,7 @@ local Text_AwakerPotency = readonly({
     Text = "自由誓願"
   },
   AwakerPotency_13271_PotencyDesc = {
-    Text = "使索蕾爾接下來 3 張指令卡生效 2 次。本次狂氣爆發每造成 1 次傷害、回合結束時恢復等同於體質 [Arg1]% 點生命。"
+    Text = "使索蕾爾接下來 3 張指令卡生效 2 次。本次狂氣爆發每造成 1 次傷害，回合結束時回復等同於體質 [Arg1]% 生命。"
   },
   AwakerPotency_13271_PotencyName = {
     Text = "無盡薔薇之慾"
@@ -662,7 +662,7 @@ local Text_AwakerPotency = readonly({
     Text = "靈知覺醒「受造之物」獲得強化，墨菲每回合首次打出的「螺湮逆流」傷害次數和每回合首次打出的「聖女作成」獲得算力翻倍。"
   },
   AwakerPotency_13329_PotencyDesc = {
-    Text = "選擇「篡奪」時、置入手中的「巨刃之威」基礎傷害提高 400%、算力消耗變為 0 。選擇「蟄伏」時、不再置入「巨刃之威」、改為將 2 張「斬首重創」置入手中、並使其獲得「消耗」「預備 1」和「保留」。"
+    Text = "選擇「篡奪」時，置入手中的「巨刃之威」基礎傷害提高 400%，算力消耗變為 0 。選擇「蟄伏」時，不再置入「巨刃之威」，改為將 2 張「斬首重創」置入手中，並使其獲得「消耗」「預備 1」和「保留」。"
   },
   AwakerPotency_13334_PotencyDesc = {
     Text = "釋放鑰令後，拉蒙娜臨時暴擊率提高 50％。「世界演繹法」將 1 張「靈感」洗入抽牌堆。"
@@ -701,7 +701,7 @@ local Text_AwakerPotency = readonly({
     Text = "發酵料理書"
   },
   AwakerPotency_13349_PotencyDesc = {
-    Text = "本場戰鬥內忍耐上限提升 100%、獲得等同於最大生命值的忍耐。將 2 張附加消耗的「報償打擊」置入手中。"
+    Text = "本場戰鬥內忍耐上限提升 100%，獲得等同於最大生命值的忍耐。將 2 張附加消耗的「報償打擊」置入手中。"
   },
   AwakerPotency_13349_PotencyName = {
     Text = "聽從所願"
@@ -807,7 +807,7 @@ local Text_AwakerPotency = readonly({
     Text = "額外獲得 24% 攻擊力的力量和觸腕傷害。之後 5 次打出「腺體分裂」時，都會抽 1 張牌。"
   },
   AwakerPotency_13419_PotencyDesc = {
-    Text = "額外將 2 張「聖禮」置入手中、觸腕上限和觸腕數量 +1。"
+    Text = "額外將 2 張「聖禮」置入手中，觸腕上限和觸腕數量 +1。"
   },
   AwakerPotency_13419_PotencyName = {
     Text = "未經他人之苦"
@@ -904,7 +904,7 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_13465_PotencyName = {Text = "佳釀"},
   AwakerPotency_13471_PotencyDesc = {
-    Text = "提高當前護盾 50% 的效果變為無視護盾上限，觸發反擊倍率提高為 500％。"
+    Text = "護盾百分比提升效果可以無視護盾上限，觸發反擊倍率提高為 500％"
   },
   AwakerPotency_13471_PotencyName = {
     Text = "引擎啟動！"
@@ -925,7 +925,7 @@ local Text_AwakerPotency = readonly({
     Text = "超越萬古的凝視"
   },
   AwakerPotency_13489_PotencyDesc = {
-    Text = "<WeaknessIconKeywords:虛弱>和<VulnerabilityIconKeywords:易傷>所有敵人 1 回合、下個釋放的鑰令生效 2 次。"
+    Text = "<WeaknessIconKeywords:虛弱>和<VulnerabilityIconKeywords:易傷>所有敵人 1 回合，下個釋放的鑰令生效 2 次。"
   },
   AwakerPotency_13489_PotencyName = {
     Text = "無限思維迷宮"
@@ -949,7 +949,7 @@ local Text_AwakerPotency = readonly({
     Text = "死而後生"
   },
   AwakerPotency_13509_PotencyDesc = {
-    Text = "臨時手牌上限+2、並將 2 張「不規則形態」置入手中、希洛獲得 25% 暴擊傷害。"
+    Text = "臨時手牌上限+2，並將 2 張「不規則形態」置入手中，希洛獲得 25% 暴擊傷害。"
   },
   AwakerPotency_13509_PotencyName = {
     Text = "以血還血"
@@ -988,7 +988,7 @@ local Text_AwakerPotency = readonly({
     Text = "純粹理性"
   },
   AwakerPotency_13536_PotencyDesc = {
-    Text = "獲得的護盾提升 200%、奧吉爾造成的傷害次數 +1、持續 3 回合。"
+    Text = "獲得的護盾提升 200%，奧吉爾造成的傷害次數 +1，持續 3 回合。"
   },
   AwakerPotency_13536_PotencyName = {
     Text = "奉獻決心"
@@ -1078,7 +1078,7 @@ local Text_AwakerPotency = readonly({
     Text = "彭羅斯行者"
   },
   AwakerPotency_13574_PotencyDesc = {
-    Text = "使選擇的喚醒體回合開始時獲得 35 點狂氣、持續 3 回合。"
+    Text = "使選擇的喚醒體回合開始時獲得 35 點狂氣，持續 3 回合。"
   },
   AwakerPotency_13574_PotencyName = {
     Text = "時空折躍"
@@ -1123,7 +1123,7 @@ local Text_AwakerPotency = readonly({
     Text = "王牌機械師"
   },
   AwakerPotency_13600_PotencyDesc = {
-    Text = "額外將「千面幻象」的 2 張複製置入手中、「斷頸一擊」本場戰鬥中基礎傷害提升 50%。"
+    Text = "額外將「千面幻象」的 2 張複製置入手中，「斷頸一擊」本場戰鬥中基礎傷害提升 50%。"
   },
   AwakerPotency_13600_PotencyName = {
     Text = "幻霧迷煙"
@@ -1150,7 +1150,7 @@ local Text_AwakerPotency = readonly({
     Text = "餘孽送葬"
   },
   AwakerPotency_13620_PotencyDesc = {
-    Text = "造成傷害前對全體敵方施加 1 層「易傷」、獲得等同於攻擊力 [Arg1]% 的反擊。"
+    Text = "造成傷害前對全體敵方施加 1 層「易傷」，獲得等同於攻擊力 [Arg1]% 的反擊。"
   },
   AwakerPotency_13620_PotencyName = {
     Text = "甘之如飴"
@@ -1193,7 +1193,7 @@ local Text_AwakerPotency = readonly({
     Text = "超限爆發"
   },
   AwakerPotency_13673_PotencyDesc = {
-    Text = "抽 2 張阿格里帕的非打擊防禦指令卡、使 2 張手中阿格里帕的非打擊防禦指令卡本回合算力消耗 -1。"
+    Text = "抽 2 張阿格里帕的非打擊防禦指令卡，使 2 張手中阿格里帕的非打擊防禦指令卡本回合算力消耗 -1。"
   },
   AwakerPotency_13673_PotencyName = {
     Text = "迷宮之主"
@@ -1305,7 +1305,7 @@ local Text_AwakerPotency = readonly({
     Text = "「純白夢境」每保留 1 回合，下次打出時回復生命就額外提高等同於體質的 [Arg1]%（效果隨「純白夢境」的等級提升）。"
   },
   AwakerPotency_13726_PotencyDesc = {
-    Text = "獲得 3 層無視上限的負熵、使獲得的複製卡算力消耗變為 0 。"
+    Text = "獲得 3 層無視上限的負熵，使獲得的複製卡算力消耗變為 0 。"
   },
   AwakerPotency_13726_PotencyName = {
     Text = "伸向舊日的指尖"
@@ -1391,13 +1391,13 @@ local Text_AwakerPotency = readonly({
     Text = "她的搖籃曲"
   },
   AwakerPotency_148465_PotencyDesc = {
-    Text = "「未隕的騎士心」造成的護盾和力量倍率提高 20%，每層「暗涌」使負誓·奧吉爾暴擊傷害提高 10%。\n負誓·奧吉爾喚醒體自身、命輪、密契每有 1% 暴擊率，「未隕的騎士心」造成的護盾和力量倍率額外提高 0.6%，每層「暗涌」使負誓·奧吉爾暴擊傷害額外提高 0.3%。"
+    Text = "「未隕的騎士心」造成的護盾和力量倍率提高 10%，每層「暗湧」使負誓·奧吉爾暴擊傷害提高 10%。\n負誓·奧吉爾喚醒體自身、命輪、密契每有 1％ 暴擊率，「未隕的騎士心」造成的護盾和力量倍率額外提高 0.3%，每層「暗湧」使負誓·奧吉爾暴擊傷害額外提高 0.3%。"
   },
   AwakerPotency_148465_PotencyName = {
     Text = "為扞衛佇立"
   },
   AwakerPotency_148466_PotencyDesc = {
-    Text = "靈知覺醒「與黑沼共生」獲得強化，「染罪槍鋒」基礎傷害提高 100%，額外享受 200% 力量加成，「防禦」的護盾提高效果變為 100%。"
+    Text = "靈知覺醒「以身為壁」獲得強化，「染罪槍鋒」基礎傷害提高 200％，額外享受 400％ 力量加成，負誓·奧吉爾的「防禦」基礎護盾提高效果變為 100％。"
   },
   AwakerPotency_148466_PotencyName = {
     Text = "誓約，一如往初"
@@ -1406,19 +1406,67 @@ local Text_AwakerPotency = readonly({
     Text = "獲得的力量變為 3 倍。"
   },
   AwakerPotency_148469_PotencyName = {
-    Text = "以我為壁"
+    Text = "致明日的誓約"
   },
   AwakerPotency_148470_PotencyDesc = {
-    Text = "每層「暗涌」使指令卡最終傷害提高效果變為 50%，「未隕的騎士心」每消耗 1 層「暗涌」造成的護盾和力量提高效果變為 50%。"
+    Text = "每層「暗湧」使指令卡最終傷害提高效果變為 50%，「未隕的騎士心」每消耗 1 層「暗湧」造成的基礎護盾和力量提高效果變為 50%。"
   },
   AwakerPotency_148470_PotencyName = {
     Text = "為大義殞身"
   },
   AwakerPotency_148474_PotencyDesc = {
-    Text = "「打擊」額外生效 1 次。"
+    Text = "「打擊」額外生效 1 次。<TurnUniqueKeywords:回合唯一>：打出「打擊」時抽 1 張「染罪槍鋒」。"
   },
   AwakerPotency_148474_PotencyName = {
     Text = "為微光銘記"
+  },
+  AwakerPotency_152484_PotencyDesc = {
+    Text = "「沉睡荒丘之物」獲得的永久力量倍率提高 50％。所有魔藥材料附加「使所有敵人本回合受到的主動或觸腕傷害提高 10％」的效果。"
+  },
+  AwakerPotency_152484_PotencyName = {
+    Text = "神廟契約"
+  },
+  AwakerPotency_152485_PotencyDesc = {
+    Text = "靈知覺醒「羊皮卷軸」獲得強化，薇薇安「技能」算力消耗 -1。"
+  },
+  AwakerPotency_152485_PotencyName = {
+    Text = "一生一次的煉製"
+  },
+  AwakerPotency_152486_PotencyDesc = {
+    Text = "生命回覆變為 3 倍。"
+  },
+  AwakerPotency_152486_PotencyName = {
+    Text = "黑淵饜足之刻"
+  },
+  AwakerPotency_152491_PotencyDesc = {
+    Text = "「天降沸湯」力量加成 +100％，薇薇安喚醒體自身、命輪、密契每有 1％ 暴擊率額外使力量加成 +5％。「就地取材」使選擇的喚醒體臨時暴擊率 +10％，薇薇安喚醒體自身、命輪、密契每有 1％ 暴擊率額外使其臨時暴擊率 +0.3％，該效果受「焚心怒火」加成。"
+  },
+  AwakerPotency_152491_PotencyName = {
+    Text = "王室後裔"
+  },
+  AwakerPotency_152493_PotencyDesc = {
+    Text = "回合唯一：薇薇安打出「打擊」或「防禦」後，抽 1 張其「技能」，優先抽手中沒有的「技能」。"
+  },
+  AwakerPotency_152493_PotencyName = {
+    Text = "不潔蟾神"
+  },
+  AwakerPotency_153812_PotencyDesc = {
+    Text = "神王·圖魯造成的傷害、護盾、生命回覆臨時提高 35％。改為從 10 張當前界域的技能卡中發現 3 張，並立即獲得 3 算力。"
+  },
+  AwakerPotency_153812_PotencyName = {
+    Text = "無限億萬光輝"
+  },
+  AwakerPotency_153815_PotencyDesc = {
+    Text = "「基礎打擊」和「基礎防禦」使神王·圖魯獲得 3％ 暴擊率和暴擊傷害，至多 30％。探索中首次觸發死亡抵抗時，將一張「過往回音」置入手中。"
+  },
+  AwakerPotency_153816_PotencyDesc = {
+    Text = "「星軌流轉」和「基礎打擊」暴擊率 +10％，神王·圖魯喚醒體自身、命輪、密契每擁有 1 點狂氣回充等級，就使「星軌流轉」和「基礎打擊」的暴擊率額外提高 0.75％。"
+  },
+  AwakerPotency_153816_PotencyName = {
+    Text = "神王權能"
+  },
+  AwakerPotency_153823_PotencyDesc = {
+    Text = "「萬物歸一」發現的卡牌獲得預備 1。"
   },
   AwakerPotency_21727_PotencyDesc = {
     Text = "「七藝，傳承美德」獲得的護盾和臨時力量提高 20%， 若自身處於脆弱狀態，「七藝，傳承美德」額外獲得 33% 的護盾。"
@@ -1460,7 +1508,7 @@ local Text_AwakerPotency = readonly({
     Text = "觸發「樂音」效果或打出 「協樂的交響」後，哈姆林獲得 1% 暴擊率和暴擊傷害。每觸發 10 次，本場戰鬥「靈魂序曲」和「原初的樂音」傷害次數提高 1，最多提高 3 次。"
   },
   AwakerPotency_54169_PotencyDesc = {
-    Text = "每次造成傷害會對目標隨機施加 1 種奇妙負面效果、額外選擇 1 張不具有「樂音」的非消耗且非衍生的指令卡添加「回環樂音」。"
+    Text = "每次造成傷害會對目標隨機施加 1 種奇妙負面效果，額外選擇 1 張不具有「樂音」的非消耗且非衍生的指令卡添加「回環樂音」。"
   },
   AwakerPotency_54169_PotencyName = {
     Text = "終末的奏鳴"
@@ -1550,7 +1598,7 @@ local Text_AwakerPotency = readonly({
     Text = "「粉雪魔咒」造成的固定傷害提高 30%，並獲得 10 點狂氣。卡拉布喚醒體自身、命輪、密契每擁有1 點界域精通，「粉雪魔咒」造成的固定傷害提高 0.15%，獲得的狂氣提高 0.05 點"
   },
   AwakerPotency_78998_PotencyDesc = {
-    Text = "發現 2 組「禮物」不同的「賜福」，每組包含 2 張，選擇 1 組置入手中。 使所有敵人永久降低等同於防禦力 9% 的力量。"
+    Text = "發現 2 組「禮物」不同，擁有「代價」的「賜福」，每組包含 2 張，選擇 1 組置入手中。 使所有敵人永久降低等同於防禦力 9% 的力量。"
   },
   AwakerPotency_78998_PotencyName = {
     Text = "童話天衣無縫"
@@ -1561,23 +1609,11 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79000_PotencyName = {
     Text = "潛意識侵蝕"
   },
-  AwakerPotency_79002_PotencyDesc = {
-    Text = "本源沉睡之主造成的傷害、護盾、生命回覆臨時提高 35%。改為從 10 張當前界域的技能卡中發現 3 張，並立即獲得 3 算力。"
-  },
-  AwakerPotency_79002_PotencyName = {
-    Text = "無限億萬光輝"
-  },
   AwakerPotency_79013_PotencyDesc = {
     Text = "戰鬥開始時獲得 5 層「共感」。「生命重構治療」基礎傷害提高 20%。"
   },
   AwakerPotency_79013_PotencyName = {
     Text = "叩響心智門扉"
-  },
-  AwakerPotency_79016_PotencyDesc = {
-    Text = "「通曉萬物之理」變化的指令卡算力消耗 -1。「縱貫時序之翼」額外將一張「靈感」置入手中。"
-  },
-  AwakerPotency_79016_PotencyName = {
-    Text = "無窮智慧"
   },
   AwakerPotency_79024_PotencyDesc = {
     Text = "「萬物歸一」發現的卡牌獲得預備 1。"
@@ -1623,9 +1659,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79048_PotencyName = {
     Text = "無窮智慧"
-  },
-  AwakerPotency_79052_PotencyDesc = {
-    Text = "「萬物歸一」發現的卡牌獲得預備 1。"
   },
   AwakerPotency_79053_PotencyDesc = {
     Text = "卡拉布每第 7 次打出「打擊」或「防禦」時，獲得 1 層「供奉」並發現 2 張「代價」不同的「賜福」，選擇 1 張置入手中。"
@@ -1713,9 +1746,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79125_PotencyName = {
     Text = "無限億萬光輝"
-  },
-  AwakerPotency_79131_PotencyDesc = {
-    Text = "「基礎打擊」和「基礎防禦」使本源沉睡之主獲得 3％ 暴擊率和暴擊傷害，至多 30％。探索中首次觸發死亡抵抗時，將一張「過往回聲」置入手中。"
   },
   AwakerPotency_79132_PotencyDesc = {
     Text = "「生命重構治療」額外獲得 200％ 克萊門汀銀鑰充能的銀鑰能量。每移除 1 層「共感」，使克萊門汀造成的基礎傷害提高 3%。每場戰鬥結束後，使克萊門汀造成的基礎傷害提高 25％。"

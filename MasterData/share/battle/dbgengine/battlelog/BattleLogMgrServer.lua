@@ -122,8 +122,7 @@ function BattleLogMgrServer:AllStats()
     local curBout = getRoleStatValue(statsMgr.curBoutStats, statKey, roleTid)
     local battle = getRoleStatValue(statsMgr.battleStats, statKey, roleTid)
     local global = getRoleStatValue(statsMgr.globalStats, statKey, roleTid)
-    do return string.format, "\n\t\t本回合 %s：%d\n\t\t本战斗 %s：%d\n\t\t本探索 %s：%d", categoryName, curBout, categoryName, battle, categoryName end
-    return string.format, "\n\t\t本回合 %s：%d\n\t\t本战斗 %s：%d\n\t\t本探索 %s：%d", categoryName, curBout, categoryName, battle, categoryName, global
+    return string.format("\n\t\t本回合 %s：%d\n\t\t本战斗 %s：%d\n\t\t本探索 %s：%d", categoryName, curBout, categoryName, battle, categoryName, global)
   end
   
   local function getHistoryStats(roleTid)
@@ -134,11 +133,9 @@ function BattleLogMgrServer:AllStats()
       local lastBattleDamage = getRoleStatValue(statsMgr.lastBattleStats, bc.StatsKey.AwakerDoDamage, roleTid)
       local lastBattleBlock = getRoleStatValue(statsMgr.lastBattleStats, bc.StatsKey.AwakerDoBlock, roleTid)
       local lastBattleHeal = getRoleStatValue(statsMgr.lastBattleStats, bc.StatsKey.AwakerDoHeal, roleTid)
-      do return string.format, "\t\t上回合 输出：%d\n\t\t上回合 护盾：%d\n\t\t上回合 治疗：%d\n\t\t上战斗 输出：%d\n\t\t上战斗 护盾：%d\n\t\t上战斗 治疗：%d", lastBoutDamage, lastBoutBlock, lastBoutHeal, lastBattleDamage, lastBattleBlock end
-      return string.format, "\t\t上回合 输出：%d\n\t\t上回合 护盾：%d\n\t\t上回合 治疗：%d\n\t\t上战斗 输出：%d\n\t\t上战斗 护盾：%d\n\t\t上战斗 治疗：%d", lastBoutDamage, lastBoutBlock, lastBoutHeal, lastBattleDamage, lastBattleBlock, lastBattleHeal
+      return string.format("\t\t上回合 输出：%d\n\t\t上回合 护盾：%d\n\t\t上回合 治疗：%d\n\t\t上战斗 输出：%d\n\t\t上战斗 护盾：%d\n\t\t上战斗 治疗：%d", lastBoutDamage, lastBoutBlock, lastBoutHeal, lastBattleDamage, lastBattleBlock, lastBattleHeal)
     else
-      do return string.format, "\t\t上回合 输出：%d\n\t\t上回合 护盾：%d\n\t\t上回合 治疗：%d", lastBoutDamage, lastBoutBlock end
-      return string.format, "\t\t上回合 输出：%d\n\t\t上回合 护盾：%d\n\t\t上回合 治疗：%d", lastBoutDamage, lastBoutBlock, lastBoutHeal, lastBoutDamage, lastBoutBlock, lastBoutHeal, lastBattleDamage, lastBattleBlock, lastBattleHeal
+      return string.format("\t\t上回合 输出：%d\n\t\t上回合 护盾：%d\n\t\t上回合 治疗：%d", lastBoutDamage, lastBoutBlock, lastBoutHeal)
     end
   end
   

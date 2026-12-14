@@ -18,7 +18,7 @@ local Text_PVPCollect = readonly({
     Text = "Netzrotation"
   },
   PVPCollect_125437_UnknownName = {
-    Text = "Echos des Herrenhauses"
+    Text = "Erinnerungen an das alte Herrenhaus"
   },
   PVPCollect_129562_UnknownName = {
     Text = "Jahresendfeuerwerk"
@@ -39,8 +39,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "Temporärer Text"
   },
-  PVPCollect_149734_UnknownName = {
+  PVPCollect_152050_UnknownName = {
     Text = "Permanent Neues Kapitel"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "Böses aus der Nacht"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "Temporärer Text"
   },
   PVPCollect_18229_UnknownName = {
     Text = "Funus Aeternum"

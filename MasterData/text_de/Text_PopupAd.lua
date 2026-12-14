@@ -3,13 +3,13 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_PopupAd = readonly({
   PopupAd_100436_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_100436_TitleText = {
     Text = "“Triadisches Gleichgewicht“ – Zeitlich begrenzter Erwachungsprozess"
   },
   PopupAd_100437_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_100437_TitleText = {
     Text = "Karmischer Keimergarten – zeitlich begrenzte Erweckung"
@@ -33,13 +33,13 @@ local Text_PopupAd = readonly({
     Text = "“Die Nacht der Mitternachtssonne“zeitlich begrenztes Event"
   },
   PopupAd_116722_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_116722_TitleText = {
     Text = "“Heiliges Herz reinigt die Welt“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_116723_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_116723_TitleText = {
     Text = "“Zurück auf den Scheideweg“- Zeitlich begrenzte Erweckung"
@@ -54,25 +54,25 @@ local Text_PopupAd = readonly({
     Text = "“Eingravierter Aufbruch“zeitlich begrenzte Reise"
   },
   PopupAd_117624_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_117624_TitleText = {
     Text = "“Schwarze Flügel“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_117772_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_117772_TitleText = {
     Text = "Karmischer Keimergarten – zeitlich begrenzte Erweckung"
   },
   PopupAd_117773_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_117773_TitleText = {
     Text = "“Triadisches Gleichgewicht“ – Zeitlich begrenzter Erwachungsprozess"
   },
   PopupAd_117788_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_117788_TitleText = {
     Text = "“Herz aus Stein“- Zeitlich begrenzte Erweckung"
@@ -87,205 +87,205 @@ local Text_PopupAd = readonly({
     Text = "„Mehrfachheilung·Klone\"zeitlich begrenztes Event"
   },
   PopupAd_119666_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119666_TitleText = {
     Text = "“Triadisches Gleichgewicht“ – Zeitlich begrenzter Erwachungsprozess"
   },
   PopupAd_119667_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119667_TitleText = {
     Text = "Karmischer Keimergarten – zeitlich begrenzte Erweckung"
   },
   PopupAd_119858_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119858_TitleText = {
-    Text = "<Title:Wenn die Galaxie leuchtet> - Zeitlich begrenzte Erweckung"
+    Text = "Wenn die Galaxie leuchtet - Zeitlich begrenzte Erweckung"
   },
   PopupAd_119859_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119859_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119860_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119860_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119865_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119865_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119868_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119868_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119869_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119869_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119870_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119870_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119871_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119871_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119876_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119876_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119877_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119877_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119878_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119878_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119880_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119880_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119881_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119881_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119882_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119882_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“ - Zeitlich begrenzte Erweckung"
   },
   PopupAd_119885_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119885_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119886_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119886_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119889_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119889_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119890_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119890_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119891_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119891_TitleText = {
-    Text = "<Title:Wenn die Galaxie leuchtet> - Zeitlich begrenzte Erweckung"
+    Text = "Wenn die Galaxie leuchtet - Zeitlich begrenzte Erweckung"
   },
   PopupAd_119893_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119893_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119894_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119894_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119898_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119898_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119901_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119901_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119902_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119902_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119903_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119903_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119905_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119905_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119906_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119906_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119911_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119911_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119918_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119918_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119919_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119919_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119920_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119920_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_119921_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_119921_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
@@ -294,7 +294,7 @@ local Text_PopupAd = readonly({
     Text = "·5 brandneue garantierte Event-Erweckungen sind geöffnet!\n·Garantierte Erweckung für Angriff\n·Garantierte Erweckung für Verteidigung\n·Garantierte Erweckung für Unterstützung\n·Garantierte Erweckung für Männer\n·Garantierte Erweckung für Frauen\n·Bei 5 Erweckungen erhältst du garantiert 2 zufällige limitierte SSR-Erwecker des entsprechenden Typs und 3 zufällige limitierte SSR-Schicksalsräder! Darunter erhältst du garantiert 1 limitierten Erwecker aus dem Sternekapitel und 1 limitiertes Schicksalsrad aus dem Sternekapitel sowie zusätzlich 1 “Urweltseelenkern“!"
   },
   PopupAd_120304_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_120304_TitleText = {
     Text = "“Sich mit den Sternen treffen“- Zeitlich begrenzte Erweckung"
@@ -345,193 +345,193 @@ local Text_PopupAd = readonly({
     Text = "“Opferritual der Göttlichen Geburt“- zeitlich begrenztes Event"
   },
   PopupAd_121077_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121077_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121078_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121078_TitleText = {
-    Text = "<Title:Wenn die Galaxie leuchtet> - Zeitlich begrenzte Erweckung"
+    Text = "Wenn die Galaxie leuchtet - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121079_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121079_TitleText = {
-    Text = "<Title:Wenn die Galaxie leuchtet> - Zeitlich begrenzte Erweckung"
+    Text = "Wenn die Galaxie leuchtet - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121080_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121080_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121081_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121081_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121082_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121082_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121083_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121083_TitleText = {
-    Text = "<Title:Wenn die Galaxie leuchtet> - Zeitlich begrenzte Erweckung"
+    Text = "Wenn die Galaxie leuchtet - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121084_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121084_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121085_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121085_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121086_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121086_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121087_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121087_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“ - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121088_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121088_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“ - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121089_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121089_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“ - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121090_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121090_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“ - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121091_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121091_TitleText = {
-    Text = "<Title:Wenn die Galaxie leuchtet> - Zeitlich begrenzte Erweckung"
+    Text = "Wenn die Galaxie leuchtet - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121092_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121092_TitleText = {
-    Text = "<Title>Wenn die Galaxie leuchtet</Title> - Zeitlich begrenzte Erweckung"
+    Text = "Wenn die Galaxie leuchtet - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121093_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121093_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121094_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121094_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121095_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121095_TitleText = {
-    Text = "<Title:Wenn die Galaxie leuchtet> - Zeitlich begrenzte Erweckung"
+    Text = "Wenn die Galaxie leuchtet - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121096_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121096_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121097_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121097_TitleText = {
     Text = "Wenn die Galaxie leuchtet - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121098_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121098_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121099_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121099_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121100_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121100_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121101_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121101_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121102_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121102_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“ - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121103_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121103_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121104_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121104_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121105_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121105_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121106_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121106_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121107_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121107_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121108_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121108_TitleText = {
     Text = "“Wenn die Galaxie leuchtet“- Zeitlich begrenzte Erweckung"
@@ -546,13 +546,13 @@ local Text_PopupAd = readonly({
     Text = "“Fleischliche Begierden·Klone“zeitlich begrenztes Event"
   },
   PopupAd_121879_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121879_TitleText = {
     Text = "“Ursprung der Geburt“- Zeitlich begrenzte Erweckung"
   },
   PopupAd_121880_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_121880_TitleText = {
     Text = "“Geheimes Ritual der Geburt des Ehrwürdigen“- Zeitlich begrenzte Erweckung"
@@ -561,16 +561,16 @@ local Text_PopupAd = readonly({
     Text = "Während der Veranstaltung können Sie die Erwecker aus dem Vergessenen Kapitel im Ultra-Reich sowie das empfohlene Schicksalsrad erwecken. \n· Wenn die letzten 2 Erweckungen keine Erwecker-SSR ergeben, wird die nächste Erweckung garantiert eine Erwecker-SSR sein. \n· Wenn die letzten 2 Erweckungen keine Schicksalsrad-SSR ergeben, wird die nächste Erweckung garantiert eine Schicksalsrad-SSR sein."
   },
   PopupAd_121881_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_121881_TitleText = {
-    Text = "<Title:Tausend Lichtbrechungen> - Zeitlich begrenzte Erweckung"
+    Text = "Tausend Lichtbrechungen - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121882_DescriptionText = {
     Text = "Während der Veranstaltung können Sie den limitierten Erwecker des Vergessenheitskapitels im Aequor-Reich und das empfohlene Schicksalsrad erwecken. \n·Wenn die letzten 2 Erweckungen kein SSR-Erwecker waren, wird das nächste SSR garantiert ein Erwecker sein. \n·Wenn die letzten 2 Erweckungen kein Schicksalsrad waren, wird das nächste SSR garantiert ein Schicksalsrad sein."
   },
   PopupAd_121882_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_121882_TitleText = {
     Text = "“Erosionstauchfahrt“- Zeitlich begrenzte Erweckung"
@@ -579,28 +579,28 @@ local Text_PopupAd = readonly({
     Text = "Während der Veranstaltung können Sie die limitierten Erwecker aus dem Reich der Vergessenheit und deren empfohlene Schicksalsräder erwecken. \n·Wenn die SSR, die aus zwei aufeinanderfolgenden Erweckungen erhalten wird, kein Erwecker ist, wird die nächste Erweckung garantiert einen Erwecker ergeben. \n·Wenn die SSR, die aus zwei aufeinanderfolgenden Erweckungen erhalten wird, kein Schicksalsrad ist, wird die nächste Erweckung garantiert ein Schicksalsrad ergeben."
   },
   PopupAd_121883_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_121883_TitleText = {
-    Text = "<Del:“Grenzenloser Klang“> - Zeitlich begrenzte Erweckung"
+    Text = "“Grenzenloser Klang“ - Zeitlich begrenzte Erweckung"
   },
   PopupAd_121884_DescriptionText = {
     Text = "Während des Events können Sie aus dem Vergessenheitsbereich des Fleisch-Reichs limitierte Erwecker und die empfohlenen Schicksalsräder erwecken. \n·Wenn die letzten 2 Erweckungen keine SSR-Erwecker ergeben haben, wird die nächste Erweckung garantiert einen Erwecker liefern. \n·Wenn die letzten 2 Erweckungen keine SSR-Schicksalsräder ergeben haben, wird die nächste Erweckung garantiert ein Schicksalsrad liefern."
   },
   PopupAd_121884_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_121884_TitleText = {
-    Text = "<Del:“Blutstrom“> - Zeitlich begrenzter Erwachensvorgang"
+    Text = "“Blutstrom“ - Zeitlich begrenzter Erwachensvorgang"
   },
   PopupAd_122566_DescriptionText = {
-    Text = "·Durch die Teilnahme an der Veranstaltung kannst du verdienen: \n Event-exklusives SR Rad \"Lampe der Vernunft\", event-exklusiven Avatar \"Im Namen des Silberschlüssels: Moxia\" sowie Belohnungen wie \"Silberkern\", \"Reiner Kern\" und \"Leuchtender Kern\"!"
+    Text = "·An der Aktivität teilnehmen und folgende Belohnungen erhalten: \n limitiertes SR-Schicksalsrad „Vernunftslaterne\", limitiertes Avatar „Im Namen des Silbernen Schlüssels: Mouchette\". Sowie „Silberkern\", „Unbefleckter Kern\", „Lumenkern\" und andere Belohnungen!"
   },
   PopupAd_122566_SubTitleText = {
     Text = "Aktivitätsbeschreibung"
   },
   PopupAd_122566_TitleText = {
-    Text = "«Ritus des Nebelreichs» – Zeitlich begrenztes Event"
+    Text = "„Opfer des Nebelreichs\"- zeitlich begrenztes Event"
   },
   PopupAd_122835_DescriptionText = {
     Text = "·Vom 15. Dezember 9:00 bis 12. Januar 9:00 (GMT+8) können die Geheimnisträger nach Erfüllung bestimmter Ziele Belohnungen im “Zucht des Segens“ erhalten, insgesamt können sie “Silberkern“ ×2100 und die brandneue Phantomrobe “Sündenfest der Begierde“ von Thais erhalten!"
@@ -612,16 +612,16 @@ local Text_PopupAd = readonly({
     Text = "“Phantasma-Robe des Silbernen Zentrums“: Neue Inhalte verfügbar"
   },
   PopupAd_123102_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_123102_TitleText = {
-    Text = "\"Verriegelnde Dämmerung\" zeitlich begrenztes Erwachen"
+    Text = "„Verriegelnde Dämmerung\"- Zeitlich begrenzte Erweckung"
   },
   PopupAd_123103_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_123103_TitleText = {
-    Text = "\"Besucher aus dem Nebelreich\" zeitlich begrenztes Erwachen"
+    Text = "„Gast aus dem Nebelreich\"- Zeitlich begrenzte Erweckung"
   },
   PopupAd_123153_DescriptionText = {
     Text = "·Durch die Teilnahme an der Veranstaltung kannst du folgende Belohnungen erhalten: \n limitiertes SR-Schicksalsrad “Hexenbreitkrempenhut“, limitiertes Avatar “Im Namen des Silbernen Schlüssels: Daffodil“. Sowie “Silberkern“, “Unbefleckter Kern“, “Lumenkern“ und andere Belohnungen!"
@@ -633,13 +633,13 @@ local Text_PopupAd = readonly({
     Text = "“Schatten der Regenstadt·Klone“zeitlich begrenztes Event"
   },
   PopupAd_123154_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_123154_TitleText = {
     Text = "“Triadisches Gleichgewicht“ – Zeitlich begrenzter Erwachungsprozess"
   },
   PopupAd_123155_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_123155_TitleText = {
     Text = "Karmischer Keimergarten – zeitlich begrenzte Erweckung"
@@ -663,85 +663,76 @@ local Text_PopupAd = readonly({
     Text = "Silberfrostreise"
   },
   PopupAd_124056_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_124056_TitleText = {
     Text = "“Triadisches Gleichgewicht“ – Zeitlich begrenzter Erwachungsprozess"
   },
-  PopupAd_124057_DescriptionText = {
-    Text = "·An der Aktivität teilnehmen und folgende Belohnungen erhalten:\nlimitiertes SR-Schicksalsrad „Ruf der Tiefsee“, limitiertes Avatar „Im Namen des Silberschlüssels: Miriam“ sowie „Silberkern“, „Unbefleckter Kern“, „Lumenkern“ und andere Belohnungen!"
-  },
-  PopupAd_124057_SubTitleText = {
-    Text = "Aktivitätsbeschreibung"
-  },
-  PopupAd_124057_TitleText = {
-    Text = "“Gefährliche Tiefen - Wiederholung“- zeitlich begrenzte Aktion"
-  },
   PopupAd_124058_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_124058_TitleText = {
     Text = "Karmischer Keimergarten – zeitlich begrenzte Erweckung"
   },
   PopupAd_124803_DescriptionText = {
-    Text = "·Durch die Teilnahme an der Veranstaltung kannst du verdienen: \n Event-exklusiven Avatar „Mein Zug: Kosmische Karte“, mehrere event-exklusive Emotes sowie Belohnungen wie „Silber“, „Reiner Kern“, „Traumfunke“, „Ätherfragment“ und „Erinnerungsfeder“!"
+    Text = "·An der Aktivität teilnehmen und folgende Belohnungen erhalten: \n limitiertes Avatar „Ich bin dran: Wankard-Karte\", mehrere event-exklusive Emojis. Sowie „Silberkern\", „Unbefleckter Kern\", „Sternenrestträume\", „Weisheitsstein Splitter\", „Verfolgungsfeder\" und andere Belohnungen!"
   },
   PopupAd_124803_SubTitleText = {
     Text = "Aktivitätsbeschreibung"
   },
   PopupAd_124803_TitleText = {
-    Text = "«Phasenumkehr: Wiederholung» – Zeitlich begrenztes Event"
+    Text = "„Phasenumschaltung·Klone\"zeitlich begrenztes Event"
   },
   PopupAd_124836_DescriptionText = {
-    Text = "Morimens × Nebelsequenz Kollaboration Spezial Einladung\nSchließe Verblasste Erbschaft Kapitel 1 ab, um den neuen limitierten SSR-Erwecker \"Mouchette\" kostenlos zu erhalten!"
+    Text = "·Vergessene Vorabend × Nebelreich-Sequenz besondere Einladung\n·Abschluss von „Ermittlungseinsatz - Vergessenes Kapitel - Erster Kapitel\", um die brandneue limitierte SSR-Erwecker „Mouchette\" kostenlos zu erhalten"
   },
   PopupAd_124836_SubTitleText = {
     Text = "Aktivitätsbeschreibung"
   },
   PopupAd_124836_TitleText = {
-    Text = "«Ritus des Nebelreichs» – Zeitlich begrenztes Event"
+    Text = "„Im Namen des Nebels\"- Zeitlich begrenztes Event"
   },
   PopupAd_124989_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_124989_TitleText = {
     Text = "“Triadisches Gleichgewicht“ – Zeitlich begrenzter Erwachungsprozess"
   },
   PopupAd_124990_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_124990_TitleText = {
     Text = "Karmischer Keimergarten – zeitlich begrenzte Erweckung"
   },
   PopupAd_125444_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_125444_TitleText = {
-    Text = "\"Blick der Auflehnung\" zeitlich begrenztes Erwachen"
+    Text = "„Verführerische Augen\"- Zeitlich begrenzte Erweckung"
   },
   PopupAd_125445_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_125445_TitleText = {
-    Text = "\"Nocturnale Ekstase\" zeitlich begrenztes Erwachen"
+    Text = "„Freudennebel\"- Zeitlich begrenzte Erweckung"
   },
   PopupAd_125446_DescriptionText = {
-    Text = "Durch die Teilnahme an der Veranstaltung kannst du verdienen: \n Event-exklusives SR Schicksalsrad \"Magnolienverführung\", event-exklusiven Avatar \"Im Namen des Silberschlüssels: Xu.\" Sowie Belohnungen wie \"Silber\", \"Reiner Kern\" und \"Leuchtender Kern\"!"
+    Text = "·An der Aktivität teilnehmen und folgende Belohnungen erhalten: \n limitiertes SR-Schicksalsrad „Magnolienköder\", limitiertes Avatar „Im Namen des Silbernen Schlüssels: Xu\". Sowie „Silberkern\", „Unbefleckter Kern\", „Lumenkern\" und andere Belohnungen!"
   },
   PopupAd_125446_SubTitleText = {
     Text = "Aktivitätsbeschreibung"
   },
   PopupAd_125446_TitleText = {
-    Text = "\"Flüstern von Huangpu\" zeitlich begrenztes Event"
+    Text = "„Nachrichten aus Haicheng\"zeitlich begrenztes Event"
   },
   PopupAd_126316_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_126316_TitleText = {
     Text = "„Unvergängliches Netz\" zeitlich begrenzte Erweckung"
   },
   PopupAd_126318_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_126318_TitleText = {
     Text = "„Virtuelle Saiten weben Schicksal\" zeitlich begrenzte Erweckung"
@@ -762,7 +753,7 @@ local Text_PopupAd = readonly({
     Text = "Aktivitätsbeschreibung"
   },
   PopupAd_126520_TitleText = {
-    Text = "«Panlong Monologe» – Begrenzte Vorbestellung"
+    Text = "„Alter Reich Mischbuch\" – Zeitlich begrenzte Vorbestellung"
   },
   PopupAd_126521_DescriptionText = {
     Text = "·Jeder Schutzherr kann kostenlos „Silberkern \"×100 erhalten!\n·Nach dem Kauf des „Alter Reich Mischbuch\" können alle Pakete rechtzeitig abgeholt werden! Insgesamt können bis zu „Silberkern \"×20000, „Lumenkern\" ×30, „Schleifenmaster \", „Prototypenhorizont\" usw. erhalten werden.\n·Der Kauf des „Alter Reich Mischbuch \" ist zeitlich begrenzt, nach Ablauf der Frist kann es nicht mehr gekauft werden. Bitte kaufen Sie nach eigenem Ermessen bis zum 23. Februar um 9:00 Uhr."
@@ -771,13 +762,13 @@ local Text_PopupAd = readonly({
     Text = "Aktivitätsbeschreibung"
   },
   PopupAd_126521_TitleText = {
-    Text = "«Panlong Monologe» – Zeitlich begrenzte Archive"
+    Text = "„Alter Reich Mischbuch\" zeitlich begrenzte Reise"
   },
   PopupAd_129766_DescriptionText = {
     Text = "·Sie können eines der Erwecker im aktuellen Chaos-Reich auswählen, um das Ziel der gezielten Erweckung in dieser Runde zu sein!\n·Jedes Mal, wenn Sie einen SSR bei der Erweckung erhalten, besteht eine Wahrscheinlichkeit von 33,33 %, dass es sich um den für diese Runde ausgewählten SSR-Erwecker oder das empfohlene Schicksalsrad handelt, wobei die Erwecker und das empfohlene Schicksalsrad die UP-Wahrscheinlichkeit teilen.\n·Falls der bei dieser Erweckung erhaltene SSR nicht der für diese Runde ausgewählte SSR-Erwecker oder das empfohlene Schicksalsrad ist, wird der nächste durch Erweckung erhaltene SSR garantiert der für diese Runde ausgewählte SSR-Erwecker oder das empfohlene Schicksalsrad sein."
   },
   PopupAd_129766_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_129766_TitleText = {
     Text = "“Von tausend Blicken·Chaos“- Zeitlich begrenzte Erweckung"
@@ -786,34 +777,34 @@ local Text_PopupAd = readonly({
     Text = "·Neue Schicksalsbahn-Bindungs-Erweckungsaktivität zeitlich begrenzt geöffnet!\n·Bei 5 Erweckungen erhältst du garantiert 2 zufällige limitierte SSR-Erwecker der entsprechenden Art und 3 zufällige limitierte SSR-Schicksalsräder sowie zusätzlich 1 “Urweltseelenkern“!"
   },
   PopupAd_129767_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_129767_TitleText = {
-    Text = "<Title:Zeitlich begrenzte Erweckung> - Zeitlich begrenzter Erwachensvorgang"
+    Text = "Zeitlich begrenzte Erweckung - Zeitlich begrenzter Erwachensvorgang"
   },
   PopupAd_129768_DescriptionText = {
     Text = "·Sie können eines der Erwecker aus der aktuellen Liste der Ultra-Reich Erwecker als Ziel für die aktuelle gezielte Erweckung auswählen!\n·Jedes Mal, wenn Sie einen SSR bei der Erweckung erhalten, besteht eine Wahrscheinlichkeit von 33,33 %, dass es sich um den in dieser Runde gewählten SSR-Erwecker oder das empfohlene Schicksalsrad handelt. Der Erwecker und das empfohlene Schicksalsrad teilen sich die UP-Wahrscheinlichkeit.\n·Wenn der erhaltene SSR bei dieser Erweckung nicht der in dieser Runde gewählte SSR-Erwecker oder das empfohlene Schicksalsrad ist, wird der nächste durch Erweckung erhaltene SSR garantiert der in dieser Runde gewählte SSR-Erwecker oder das empfohlene Schicksalsrad sein."
   },
   PopupAd_129768_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_129768_TitleText = {
-    Text = "<Del:“In der tausendfachen Ferne·Ultra“> - Zeitlich begrenzte Erweckung"
+    Text = "“In der tausendfachen Ferne·Ultra“ - Zeitlich begrenzte Erweckung"
   },
   PopupAd_129769_DescriptionText = {
     Text = "·Sie können eines der Erwecker im aktuellen Tiefsee-Reich auswählen, um das Ziel der gezielten Erweckung in dieser Runde zu sein!\n·Jedes Mal, wenn Sie einen SSR bei der Erweckung erhalten, besteht eine Wahrscheinlichkeit von 33,33 %, dass es sich um den in dieser Runde ausgewählten SSR-Erwecker oder das empfohlene Schicksalsrad handelt, wobei die Erwecker und das empfohlene Schicksalsrad die UP-Wahrscheinlichkeit teilen.\n·Wenn der SSR, den Sie bei dieser Erweckung erhalten, nicht der in dieser Runde ausgewählte SSR-Erwecker oder das empfohlene Schicksalsrad ist, wird der nächste durch Erweckung erhaltene SSR garantiert der in dieser Runde ausgewählte SSR-Erwecker oder das empfohlene Schicksalsrad sein."
   },
   PopupAd_129769_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_129769_TitleText = {
-    Text = "<Title:Von tausend Blicken in die Tiefe> - Zeitlich begrenzte Erweckung"
+    Text = "Von tausend Blicken in die Tiefe - Zeitlich begrenzte Erweckung"
   },
   PopupAd_129770_DescriptionText = {
     Text = "·Wählen Sie eines der aktuellen Fleisch-Reich-Erwecker in dieser Runde als Ziel der gezielten Erweckung!\n·Jedes Mal, wenn Sie einen SSR bei der Erweckung erhalten, besteht eine Wahrscheinlichkeit von 33,33 %, dass es sich um den in dieser Runde ausgewählten SSR-Erwecker oder das empfohlene Schicksalsrad handelt. Der Erwecker und das empfohlene Schicksalsrad teilen sich die UP-Wahrscheinlichkeit.\n·Wenn der bei dieser Erweckung erhaltene SSR nicht der in dieser Runde ausgewählte SSR-Erwecker oder das empfohlene Schicksalsrad ist, wird der nächste durch Erweckung erhaltene SSR garantiert der in dieser Runde ausgewählte SSR-Erwecker oder das empfohlene Schicksalsrad sein."
   },
   PopupAd_129770_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_129770_TitleText = {
     Text = "“In der unzähligen Ferne·Fleisch“- Zeitlich begrenzte Erweckung"
@@ -837,7 +828,7 @@ local Text_PopupAd = readonly({
     Text = "“Die glanzvollen Fragmente des Jahresbeginns“ – Zeitlich begrenzte Aktion"
   },
   PopupAd_131001_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_131001_TitleText = {
     Text = "„Vergessene Insel\"- Zeitlich begrenzte Erweckung"
@@ -849,13 +840,13 @@ local Text_PopupAd = readonly({
     Text = "Aktivitätsbeschreibung"
   },
   PopupAd_131002_TitleText = {
-    Text = "<Title:Ruf von Mosk> - zeitlich begrenztes Event"
+    Text = "Ruf von Mosk - zeitlich begrenztes Event"
   },
   PopupAd_131003_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_131003_TitleText = {
-    Text = "<Title:Wirbel des Ertrinkens> - Zeitlich begrenzte Erweckung"
+    Text = "Wirbel des Ertrinkens - Zeitlich begrenzte Erweckung"
   },
   PopupAd_131092_DescriptionText = {
     Text = "·An der Aktivität teilnehmen und folgende Belohnungen erhalten: \n limitiertes SR-Schicksrad „Der Blick von Isarau\". limitiertes Avatar „Im Namen des Silbernen Schlüssels: Wanda\". Sowie „Silberkern\".„Unbefleckter Kern\".„Lumenkern\" und andere Belohnungen"
@@ -888,7 +879,7 @@ local Text_PopupAd = readonly({
     Text = "·Du kannst 4 limitierte Erwecker aus dem Vergessenen Kapitel als Ziel für die Wahrscheinlichkeitssteigerung frei wählen!\n·Wenn der erhaltene SSR bei dieser Erweckung nicht der ausgewählte SSR-Erwecker dieser Runde ist, erhältst du beim nächsten Erwecken garantiert den ausgewählten SSR-Erwecker dieser Runde."
   },
   PopupAd_131763_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_131763_TitleText = {
     Text = "„Dunkle Nacht führt das Licht\" Zeitlich begrenzte Erweckung"
@@ -903,16 +894,16 @@ local Text_PopupAd = readonly({
     Text = "„Glücklicher Gewinner\"zeitlich begrenzte Reise"
   },
   PopupAd_132336_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_132336_TitleText = {
-    Text = "„Ursache und Wirkung Kinderkrippe“ Limitierte Erw awakening"
+    Text = "Karmischer Keimergarten – zeitlich begrenzte Erweckung"
   },
   PopupAd_132337_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_132337_TitleText = {
-    Text = "„Drei-Phasen-Balance“ Limitierte Erw awakening"
+    Text = "„Drei-Phasen-Gleichgewicht\" – Zeitlich begrenzter Erwachensvorgang"
   },
   PopupAd_132338_DescriptionText = {
     Text = "·Durch die Teilnahme an der Veranstaltung können Sie erhalten: \n Veranstaltungsbeschränkter SR-Schicksrad „Thron aus Blauem Stein\", Veranstaltungsbeschränkter Avatar „Im Namen des Silbernen Schlüssels: Tulu\". Und Belohnungen wie „Silberkern\", „Unbefleckter Kern\" und „Lumenkern\""
@@ -933,7 +924,7 @@ local Text_PopupAd = readonly({
     Text = "“Phantasma-Robe des Silbernen Zentrums“: Neue Inhalte verfügbar"
   },
   PopupAd_133274_DescriptionText = {
-    Text = "Durch die Teilnahme erhältst du „Unbefleckter Kern,\" „Kern der Leere,\"„Weisheitsstein Splitter,\" „Mimetische Kristall\" und mehr.\nDie Abweichende Traumwelt „Küchen erobern \" wird während des Events kostenlos freigeschaltet. Schließe sie ab, um die Posse „Unersättliche Entschlossenheit\" zu erhalten."
+    Text = "Die Teilnahme gewährt \"Unbefleckter Kern\", \"Kern der Leere\", \"Weisheitsstein Splitter\", \"Mimetische Kristall\" und mehr.\nDie Abweichende Traumwelt \"Küchen erobern\" wird während des Events kostenlos freigeschaltet. Schließe sie ab, um die Posse \"Jägerentschlossenheit\" zu erhalten."
   },
   PopupAd_133274_SubTitleText = {
     Text = "Aktivitätsbeschreibung"
@@ -951,16 +942,16 @@ local Text_PopupAd = readonly({
     Text = "„L'Heure du Thé\" Zeitlich begrenzte Reise"
   },
   PopupAd_81453_DescriptionText = {
-    Text = "Erhalte 2 Das schwarze Siegel für jeden besiegten Feind. Nach dem Besiegen eines Feindes erhöht sich der kritische Schaden des Trägers dauerhaft, bis zu 5 Schichten stapelbar."
+    Text = "Bei jedem Feindtod 2 schwarze Siegel erhalten. Wenn der Ausrüster einen Feind tötet, erhöht sich der kritische Schaden des Ausrüsters dauerhaft, maximal 5 Stapel."
   },
   PopupAd_81453_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_81453_TitleText = {
     Text = "Neues Schicksalsrad verfügbar"
   },
   PopupAd_81454_DescriptionText = {
-    Text = "Das Strategieereignis bietet die Chance, zu erhalten:\nEreignis-exklusive SR Rad des Schicksals \"Blauer Stein Thron\",\nEreignis-exklusive Avatar \"Im Namen des Silber Schlüssels: Tulu\""
+    Text = "Bei der Aktivität gibt es die Chance, folgende Belohnungen zu erhalten:\nlimitiertes SR-Schicksalsrad „Thron aus blauem Stein\", \nlimitiertes Avatar „Im Namen des Silberschlüssels: Turu\""
   },
   PopupAd_81454_SubTitleText = {
     Text = "Aktivitätsbeschreibung"
@@ -972,16 +963,16 @@ local Text_PopupAd = readonly({
     Text = "Eine Hexe, die mächtige Tausend-Fata-Morgana individuell gestalten und in den Ultra-Bereich einfügen kann."
   },
   PopupAd_81455_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_81455_TitleText = {
     Text = "Neuer Erwecker erscheint"
   },
   PopupAd_81456_DescriptionText = {
-    Text = "Zu Beginn des Kampfes und wenn andere Erwachte ihre Exalt freisetzen, erhält der Träger Aliemus. Wenn das aktuelle Reich \"Aequor\" ist, erhält der Träger nach der Freisetzung von Exalt Tentakelschaden in Höhe seines Angriffs."
+    Text = "Beim Kampfbeginn und wenn andere Erwecker exaltieren, erhält der Ausrüster Aelius. Wenn das aktuelle Reich „Tiefsee\" ist, erhöht sich nach dem Exaltieren des Ausrüsters der Tentakelschaden um einen Betrag, der seiner Angriffsstärke entspricht."
   },
   PopupAd_81456_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_81456_TitleText = {
     Text = "Neues Schicksalsrad verfügbar"
@@ -990,13 +981,13 @@ local Text_PopupAd = readonly({
     Text = "Er befehligt die Tentakel mit königlicher Autorität, um die Feinde zu bestrafen, und aktiviert mit dem Blut des Königs schnell das explosionsartige Schadenspotenzial der Tentakel."
   },
   PopupAd_81457_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_81457_TitleText = {
     Text = "Neuer Erwecker erscheint"
   },
   PopupAd_81458_DescriptionText = {
-    Text = "Das Strategieereignis bietet die Chance, zu erhalten:\nEreignis-exklusive SR Rad des Schicksals \"Hexe mit breitem Hut\",\nEreignis-exklusive Avatar \"Im Namen des Silber Schlüssels: Narzisse\""
+    Text = "An der Aktivität könnt ihr folgende Gegenstände erhalten:\nexklusives SR-Schicksalsrad „Hexenhut\", \nexklusiver Avatar „Im Namen des Silberschlüssels: Daphne\""
   },
   PopupAd_81458_SubTitleText = {
     Text = "Aktivitätsbeschreibung"
@@ -1035,19 +1026,19 @@ local Text_PopupAd = readonly({
     Text = "·Aufteilung in 4 Bereichs-Aufrufe. Von jedem Bereichs-Aufruf ist jeweils nur ein 5-facher Aufruf möglich. \n·5 Aufrufe garantieren zufällig 2 exklusive SSR-Aufrufkörper und 3 exklusive SSR-Schicksalsräder des entsprechenden Bereichs! \n·Die garantierten SSRs sind entweder exklusive Aufrufkörper oder exklusive Schicksalsräder aus dem „Vergessenen Kapitel“!"
   },
   PopupAd_89993_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_89993_TitleText = {
-    Text = "<Nicht vergessenes> - Zeitlich begrenzter Erwachensvorgang"
+    Text = "Nicht vergessenes - Zeitlich begrenzter Erwachensvorgang"
   },
   PopupAd_89994_DescriptionText = {
     Text = "·Bei einem SSR handelt es sich immer um einen limitierten Erwachenskörper aus dem „Vergessenen Kapitel“ oder ein limitiertes Schicksalsrad! \n·Wenn bei zwei aufeinanderfolgenden Erwachensvorgängen kein limitierter Erwachenskörper erlangt wurde, ist der bei einem nächsten Erwachen erhaltene SSR garantiert ein limitierter Erwachenskörper!"
   },
   PopupAd_89994_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_89994_TitleText = {
-    Text = "<Title:Tausend Vorhänge Reisebericht> - Zeitlich begrenzter Aktivierungsprozess"
+    Text = "Tausend Vorhänge Reisebericht - Zeitlich begrenzter Aktivierungsprozess"
   },
   PopupAd_89995_DescriptionText = {
     Text = "·Jeder Hüter kann täglich maximal “Silberkern“ x 1000 sowie verschiedene andere seltene Materialien erhalten! \n ·Die Aktionsmission hat keine Zeitbegrenzung, doch die Aktion endet automatisch, sobald alle “Anomalien der Gezeiten“ vollständig besiegt wurden. Nutzt die Gelegenheit, Hüter!\n\n!"
@@ -1056,7 +1047,7 @@ local Text_PopupAd = readonly({
     Text = "Aktivitätsbeschreibung"
   },
   PopupAd_89995_TitleText = {
-    Text = "1.5 Jubiläumsspecial-Event"
+    Text = "1,5-jähriges Jubiläums-Sonderevent"
   },
   PopupAd_91772_DescriptionText = {
     Text = "Aktivitätshinweis\nVom 30. Juni um 9:00 Uhr bis zum 14. Juli um 9:00 Uhr:\n\nVerwende Einfacher Phantasiekleidervoucher(2. Auflage), um im „Laden: Fantastische Kleidung bestellen \" spezielle Skins einzulösen!\nNach Ende der Aktion werden die ursprünglichen Preise wiederhergestellt.\nDurch die Teilnahme an entsprechenden Aktivitäten können Sie insgesamt bis zu 2 Einfacher Phantasiekleidervoucher(2. Auflage) sammeln!"
@@ -1080,10 +1071,10 @@ local Text_PopupAd = readonly({
     Text = "·Man kann aus der Liste der Erwachten dieser Runde einen beliebigen Erwachten als Ziel für das gezielte Erwachen dieser Runde auswählen! \n·Bei jedem Erwachen erhält man bei einem SSR eine 33,33 %ige Chance, dass es sich um den in dieser Runde ausgewählten SSR-Erweckten oder das empfohlene Schicksalsrad handelt. Der Erwachenskörper und das empfohlene Schicksalsrad teilen sich diese UP-Chance."
   },
   PopupAd_94536_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_94536_TitleText = {
-    Text = "<Del:“Ewiger Ruf“> – Zeitlich begrenzter Erwachensvorgang"
+    Text = "“Ewiger Ruf“ – Zeitlich begrenzter Erwachensvorgang"
   },
   PopupAd_94939_DescriptionText = {
     Text = "·Jeder Schutzherr kann kostenlos Silber*100 erhalten! \n · Mit dem Kauf von „Ossuariums-Antiphon: Zeitlich begrenzte Reise„ können alle Geschenkpakete rechtzeitig abgeholt werden! Insgesamt bis zu Silber*20000, Lumenkern*30, Schleifenmaster, Prototypenhorizont und vieles mehr erhalten. \n · Verfügbar bis: 18. August 9:00 Uhr (GMT+8).\n\n."
@@ -1095,7 +1086,7 @@ local Text_PopupAd = readonly({
     Text = "Schädelhofklage – Zeitbegrenzter Pfad"
   },
   PopupAd_96001_DescriptionText = {
-    Text = "Während der Aktivitätsphase erhältst du bei insgesamt 7 Tagen Anmeldung „Lumenkern\" *10. Am 7. Tag erhältst du zusätzlich das limitierte Avatar „Volleyball-'Tiefseetauchmeister'\".\nWährend der Aktivitätsphase wird die Abweichende Traumwelt „Auf Wiedersehen, Nimmerland\" kostenlos freigeschaltet. Nach dem Abschließen erhältst du die neue Posse „Eingefrorener Mittsommer\"."
+    Text = "Logge dich während des Events an insgesamt 7 Tagen ein, um \"Lumenkern\" *10 abzuholen, und am 7. Tag kannst du zusätzlich den begrenzten Avatar \"Volleyball 'Tiefseetauchmeister'\" erhalten.\nWährend des Events kann die Abweichende Traumwelt \"Auf Wiedersehen, Nimmerland\" kostenlos freigeschaltet werden. Nach dem Abschluss erhältst du die neue Posse \"Eingefrorener Mittsommer\"."
   },
   PopupAd_96001_SubTitleText = {
     Text = "Aktivitätsbeschreibung"
@@ -1104,19 +1095,19 @@ local Text_PopupAd = readonly({
     Text = "Neues Event gestartet"
   },
   PopupAd_96046_DescriptionText = {
-    Text = "·Man kann alle SSR-Erweckten und SSR-Schicksalsräder aus dem „Vergessenen Kapitel“ erwachen. !\n·Die bei Erwachen erhaltenen SSR-Karten sind garantiert exklusive SSR-Erweckte oder exklusive SSR-Schicksalsräder des „Vergessenen Kapitels“. \n·Wenn bei zwei aufeinanderfolgenden Erwachungen kein Erwachener erhalten wird, erhält man beim nächsten Erwachen garantiert einen Erwachten!"
+    Text = "Der erhaltene SSR ist garantiert ein begrenzter Erwecker oder ein begrenztes Schicksrad aus \"Vergessenes Kapitel\"!\nWenn der bei den letzten beiden aufeinanderfolgenden Erweckungen erhaltene SSR kein begrenzter Erwecker ist, wird der SSR der nächsten Erweckung definitiv ein begrenzter Erwecker sein!"
   },
   PopupAd_96046_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_96046_TitleText = {
-    Text = "<Title:Tausend Vorhänge Reisebericht> - Zeitlich begrenzter Aktivierungsprozess"
+    Text = "Tausend Vorhänge Reisebericht - Zeitlich begrenzter Aktivierungsprozess"
   },
   PopupAd_96257_DescriptionText = {
     Text = "Eleganter Esser, der Gegnern mit niedrigem verbleibenden Leben erheblichen Schaden zufügt. Stärkt sich und heilt Lebenspunkte, wenn er die Trümmer der Toten verzehrt."
   },
   PopupAd_96257_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_96257_TitleText = {
     Text = "«Festmahl aller Geister» – Zeitlich begrenzter Erwachungsprozess"
@@ -1125,10 +1116,10 @@ local Text_PopupAd = readonly({
     Text = "Kann den Basisschaden des Halters verstärken und während der Erkundung kontinuierlich den Schaden sowie die kritische Trefferchance der Wahnsinnsexplosion erhöhen. Beim Verzehr von Embryonen wird zudem periodisch zusätzlicher Wahnsinn gewonnen."
   },
   PopupAd_96258_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_96258_TitleText = {
-    Text = "\"Seelenverschlingender Eid\" zeitlich begrenzte Erweckung"
+    Text = "„Eid der Seelenfresser\" Zeitlich begrenzte Erweckung"
   },
   PopupAd_96259_DescriptionText = {
     Text = "·Durch die Teilnahme an der Veranstaltung können folgende Belohnungen erhalten werden: \nVeranstaltungsbeschränktes SR-Rad „Delikatesse“, veranstaltungsbeschränktes Avatar „Im Namen des silbernen Schlüssels: Dulsain“. Sowie „Silberkern“, „Reiner Kern“, „Lumenkern“ und weitere Belohnungen!"
@@ -1149,16 +1140,16 @@ local Text_PopupAd = readonly({
     Text = "“Gefährliche Tiefen - Wiederholung“- zeitlich begrenzte Aktion"
   },
   PopupAd_97151_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_97151_TitleText = {
     Text = "“Ewiges Feuer“ - Zeitlich begrenzter Erwachensvorgang"
   },
   PopupAd_97152_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_97152_TitleText = {
-    Text = "\"Ziehen Albtraum · Wahnsinniges Herz\" Zeitlich begrenztes Erwache"
+    Text = "„Malende Albtraum: Wahnsinn“ – Zeitlich begrenzter Erwachensvorgang"
   },
   PopupAd_97153_DescriptionText = {
     Text = "·An der Veranstaltung teilnehmen und folgende Belohnungen erhalten: \n limitiertes SR-Schicksalsrad „Begehrter Pinsel“, limitiertes Avatar „Im Namen des Silberschlüssels: Pickman“. Sowie „Silberkern“, „Reiner Kern“, „Lumenkern“ und weitere Belohnungen!"
@@ -1167,7 +1158,7 @@ local Text_PopupAd = readonly({
     Text = "Aktivitätsbeschreibung"
   },
   PopupAd_97153_TitleText = {
-    Text = "\"Die dunkle Seite der Leinwand\" Zeitlich begrenztes Ereignis"
+    Text = "„Die dunkle Seite der Leinwand\" – Zeitgebundene Aktion"
   },
   PopupAd_97154_DescriptionText = {
     Text = "·An der Aktivität teilnehmen und folgende Belohnungen erhalten: \nlimitiertes SR-Schicksalsrad „Sich nähernde Sonne“, limitiertes Avatar „Im Namen des Silberschlüssels: Katigora“ sowie „Silberkern“, „Reiner Kern“, „Lumenkern“ und andere Belohnungen!"
@@ -1179,16 +1170,16 @@ local Text_PopupAd = readonly({
     Text = "„Die tausendfältigen strahlenden Lichter des Herabfallens“ – Zeitbegrenztes Event"
   },
   PopupAd_97155_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_97155_TitleText = {
-    Text = "<Title:Tod wie verabredet> - Zeitlich begrenzter Erwachensvorgang"
+    Text = "Tod wie verabredet - Zeitlich begrenzter Erwachensvorgang"
   },
   PopupAd_97156_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_97156_TitleText = {
-    Text = "\"Verschiebung der Zwillinge\" Zeitlich begrenztes Erwache"
+    Text = "„Verschiebung der Zwillinge\" – Zeitlich begrenzter Erwachensvorgang"
   },
   PopupAd_97313_DescriptionText = {
     Text = "·Alle Bestattungschronik-Aufgaben abschließen und insgesamt kostenlos „Unbefleckter Kern\"*10 und „Silberkern\"*800 erhalten.\n·Nach dem Kauf von „Fortgeschrittene Chronik\" können alle Bestattungschronik-Aufgaben abgeschlossen werden, um zusätzlich die neue Einfache Phantasiekleidung „Doresain: Vergissmeinnicht\"*1, „Lumenkern\"*20 und „Seelenkernsplitter\"*25 zu erhalten.\n·Die „Bestattungschronik\" ist zeitlich begrenzt bis zum 18. August um 9:00 Uhr verfügbar."
@@ -1200,31 +1191,31 @@ local Text_PopupAd = readonly({
     Text = "“Requiem der Knochen“ Zeitlich begrenzte Endreise"
   },
   PopupAd_97325_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_97325_TitleText = {
     Text = "Karmischer Keimergarten – zeitlich begrenzte Erweckung"
   },
   PopupAd_97326_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_97326_TitleText = {
     Text = "«Drei-Phasen-Gleichgewicht» – Zeitlich begrenzter Erwachensvorgang"
   },
   PopupAd_97734_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_97734_TitleText = {
-    Text = "<Karmischer Keimergarten> zeitlich begrenzt wachrufen"
+    Text = "Karmischer Keimergarten zeitlich begrenzt wachrufen"
   },
   PopupAd_97735_SubTitleText = {
-    Text = "Gameplay-Funktionen"
+    Text = "Spielmerkmale"
   },
   PopupAd_97735_TitleText = {
     Text = "“Triadisches Gleichgewicht“ – Zeitlich begrenzter Erwachungsprozess"
   },
   PopupAd_97969_DescriptionText = {
-    Text = "·An der Aktivität teilnehmen und folgende Belohnungen erhalten: \n “Reiner Kern“, “Lumenkern“, “Edelsteinfragment“, “Mimetic-Kristall“ und andere Belohnungen! \n Während der Veranstaltung wird die Traumlandschaft “Leb wohl, Niemandsland“ kostenlos freigeschaltet. Nach dem Abschluss erhältst du die neue Schlüsselmarke “Schöne Träume“."
+    Text = "Nimm teil, um Folgendes zu erhalten:\n\"Unbefleckter Kern\", \"Lumenkern\", \"Weisheitsstein Splitter\", \"Mimetische Kristall\" und andere Belohnungen!\nWährend des Events wird die Abweichende Traumwelt \"Leb wohl, Niemandsland\" kostenlos freigeschaltet. Nach dem Abschluss erhältst du die brandneue Posse \"Ein schöner Traum\"."
   },
   PopupAd_97969_SubTitleText = {
     Text = "Aktivitätsbeschreibung"
@@ -1272,19 +1263,19 @@ local Text_PopupAd = readonly({
     Text = "·Aus der Liste der Erwachten dieser Runde kann einer als Ziel für das gezielte Erwachen ausgewählt werden! \n·Bei jedem Erwachen erhältst du mit einer Wahrscheinlichkeit von 33,33 %, sofern ein SSR-Erwachter erscheint, entweder den in dieser Runde ausgewählten SSR-Erwachten oder das empfohlene Schicksalsrad. Die UP-Wahrscheinlichkeit wird zwischen dem Erwachenden und dem empfohlenen Schicksalsrad aufgeteilt."
   },
   PopupAd_98114_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_98114_TitleText = {
-    Text = "<Title:Ewiger Ruf> - Zeitbegrenzter Erwachensvorgang"
+    Text = "Ewiger Ruf - Zeitbegrenzter Erwachensvorgang"
   },
   PopupAd_98115_DescriptionText = {
     Text = "·Man kann alle SSR-Erweckten und SSR-Schicksalsräder aus dem „Kapitel des Vergessens“ erwachen. !\n·Die bei Erwachen erhaltenen SSR sind garantiert exklusive SSR-Erweckte oder exklusive SSR-Schicksalsräder aus dem „Kapitel des Vergessens“. \n·Wenn bei 2 aufeinanderfolgenden Erwachungen keine SSR-Erweckten dabei sind, erhält man beim nächsten Erwachen garantiert einen SSR-Erweckten!"
   },
   PopupAd_98115_SubTitleText = {
-    Text = "Erwachen Übersicht"
+    Text = "Wach-Einführung"
   },
   PopupAd_98115_TitleText = {
-    Text = "<Title:Tausend Vorhänge Reisebericht> - Zeitlich begrenzter Aktivierungsprozess"
+    Text = "Tausend Vorhänge Reisebericht - Zeitlich begrenzter Aktivierungsprozess"
   },
   PopupAd_98152_DescriptionText = {
     Text = "·Jeder Schutzherr kann kostenlos „Silberkern \"×100 erhalten!\n·Nach dem Kauf der „Kindsbewegung des Abgrundmeeres·Zeitlich begrenzte Reise\" können alle Pakete rechtzeitig abgeholt werden! Insgesamt können „Silberkern \"×20000, „Lumenkern\" ×30, „Schleifenmaster \", „Prototypenhorizont\" usw. erhalten werden.\n·Der Kauf der „Kindsbewegung des Abgrundmeeres·Zeitlich begrenzte Reise \" ist zeitlich begrenzt, nach Ablauf der Frist kann sie nicht mehr gekauft werden. Bitte kaufen Sie nach eigenem Ermessen vor dem 15. Dezember um 9:00 Uhr."
@@ -1293,7 +1284,7 @@ local Text_PopupAd = readonly({
     Text = "Aktivitätsbeschreibung"
   },
   PopupAd_98152_TitleText = {
-    Text = "«Temporärer Text» zeitlich begrenzter Pfad"
+    Text = "«Kindsbewegung des Abgrundmeeres» zeitlich begrenzter Pfad"
   },
   PopupAd_98153_DescriptionText = {
     Text = "·Jeder Geheimnisträger kann kostenlos „Silber \" *100 erhalten! \n ·Nach dem Kauf von „Kindsbewegung des Abgrundmeeres: Zeitlich begrenzte Reise\" kannst du zu festgelegten Terminen alle Geschenktaschen abholen! Du kannst insgesamt bis zu „Silber \" *20000, „Lumenkern\"*30, „Schleifenmaster \", „Prototypenhorizont\" und andere Belohnungen sammeln. \n ·Wenn du vor dem 17. November um 9:00 Uhr kaufst, erhältst du zusätzlich das exklusive Avatar „Klagelied der Tiefsee \" und „Einladung des Unstofflichen\"*10! \n ·Der Kauf von „Kindsbewegung des Abgrundmeeres: Zeitlich begrenzte Reise \" ist zeitlich begrenzt - danach ist kein Kauf mehr möglich. Bitte kaufe den Geheimnisträger bis zum 15. Dezember um 9:00 Uhr nach eigenem Ermessen."
@@ -1305,13 +1296,13 @@ local Text_PopupAd = readonly({
     Text = "«Vorübergehender Text» – Zeitlich begrenzte Vorbestellung"
   },
   PopupAd_98280_DescriptionText = {
-    Text = "·Schließe alle Chronik-Aufgaben ab, um insgesamt 20 \"Reine Kerne\" und 850 \"Silber\" kostenlos zu erhalten. \n·Nach dem Kauf der \"Premium-Archive\" schließe alle Chronik-Aufgaben ab, um zusätzlich ein brandneues Outfit \"24: Karmesinroter Kaede\" ×1, 20 \"Leuchtende Kerne\" und 2980 \"Silber\" zu erhalten. \n·Der Kauf von \"Mehrere Schattierungen von Ahornrot\" ist zeitlich begrenzt; nach Ablauf der Frist kann es nicht mehr gekauft werden. Hüter sollten es vor dem 23. März um 9:00 Uhr (GMT+8) erwerben."
+    Text = "·Nach dem Abschluss aller Chronikaufgaben können kostenlos „Unbefleckter Kern \"×20 und „Silberkern\" ×850 erhalten werden. \n·Nach dem Kauf der „Fortgeschrittenen Chronik \" können nach dem Abschluss aller Chronikaufgaben zusätzlich das neue Phantasma-„24·Blutrote Ahornblätter\" ×1, „Lumenkern \"×20 und „Silberkern\" ×2980 erhalten werden. \n·Der Kauf von „Mehrere Grade von Ahornrot \" ist zeitlich begrenzt, nach Ablauf kann es nicht mehr gekauft werden. Bitte Schutzherren berücksichtigen den Kauf bis zum 23. März um 9:00(GMT+8)."
   },
   PopupAd_98280_SubTitleText = {
     Text = "Aktivitätsbeschreibung"
   },
   PopupAd_98280_TitleText = {
-    Text = "„Mehrere Schattierungen von Ahornrot“ – Limitierte Archive"
+    Text = "„Mehrere Grade von Ahornrot\" zeitlich begrenzte Reise"
   },
   PopupAd_98500_DescriptionText = {
     Text = "·An der Veranstaltung teilnehmen und folgende Belohnungen erhalten: \n limitiertes SR-Schicksalsrad „Blumen und Gedichte der Vergangenheit“, limitiertes Profilbild „Im Namen des Silberschlüssels: Orla“. Sowie „Silberkern“, „Unbefleckter Kern“, „Lumenkern“ und weitere Belohnungen!"

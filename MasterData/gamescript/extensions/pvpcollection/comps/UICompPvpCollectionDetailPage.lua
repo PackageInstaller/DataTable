@@ -76,8 +76,7 @@ function UICompPvpCollectionDetailPage:_GetAwakerUltiSkillDesc()
   if not awakerData then
     return
   end
-  do return SkillUtils.GetAwakerSkillDesc, awakerData, ultiSkillTid end
-  return SkillUtils.GetAwakerSkillDesc, awakerData, ultiSkillTid, 1
+  return SkillUtils.GetAwakerSkillDesc(awakerData, ultiSkillTid, 1)
 end
 
 function UICompPvpCollectionDetailPage:_GetJumpItemTid()

@@ -1,4 +1,9 @@
-local StageFsmExitCopy = System.NewClass("StageFsmExitCopy", LinearFsmState)
+local StageFsmExitCopy, Super = System.NewClass("StageFsmExitCopy", LinearFsmState)
+
+function StageFsmExitCopy:ctor(...)
+  Super.ctor(self, ...)
+  self._endStoryId = self.entity:GetEndStoryId()
+end
 
 function StageFsmExitCopy:CheckEnter()
   if self.entity:GetStageExitData() then
@@ -32,8 +37,7 @@ function StageFsmExitCopy:Enter()
   local finishQueue = self.finishQueue
   finishQueue:Insert("WaitBattleFinish", function()
     if self.entity:GetIsGiveUp() then
-      do return finishQueue.Next end
-      return finishQueue.Next, finishQueue, nil
+      return finishQueue:Next()
     end
     if not SceneMgr.Instance:IsInBattle() then
       finishQueue:Next()
@@ -64,24 +68,19 @@ function StageFsmExitCopy:Enter()
   if not StageFsmBeforeBattle.isSkipRecoverBattle and not WorldStageComp.isSkipRecoverWorldStage and not self.entity.isSaveAndExit then
     finishQueue:Insert("PlayEndStory", function()
       if self.entity.isGiveUp then
-        do return finishQueue.Next end
-        return finishQueue.Next, finishQueue, nil, nil, nil, nil, nil
+        return finishQueue:Next()
       end
       local exitData = self.entity:GetStageExitData()
       if not exitData.isFinish then
-        do return finishQueue.Next end
-        return finishQueue.Next, finishQueue, nil, nil, nil, nil
+        return finishQueue:Next()
       end
-      local storyId = self.entity:GetEndStoryId()
+      local storyId = self._endStoryId
       if storyId then
         AvgStoryManager.Instance:StartStoryById(storyId, nil, function()
           finishQueue:Next()
         end)
       else
-        do return finishQueue.Next end
-        return finishQueue.Next, finishQueue, storyId, nil, function()
-          finishQueue:Next()
-        end
+        return finishQueue:Next()
       end
     end)
     finishQueue:Insert("PlayAudio", function()
@@ -121,18 +120,14 @@ function StageFsmExitCopy:Enter()
       local stageId = stageData.stageId
       local exitData = self.entity:GetStageExitData()
       if exitData and exitData.isFinish == false then
-        do return finishQueue.Next end
-        return finishQueue.Next, finishQueue, nil, nil, nil
+        return finishQueue:Next()
       end
       if MainCopyDataUtils.IsPlayChapterFinishPlay(self.entity.stageData.stageId) then
         UIManager.Instance:Reopen(Urls.AvgFinishPanel, stageId, function()
           finishQueue:Next()
         end)
       else
-        do return finishQueue.Next end
-        return finishQueue.Next, finishQueue, Urls.AvgFinishPanel, stageId, function()
-          finishQueue:Next()
-        end
+        return finishQueue:Next()
       end
     end)
   else

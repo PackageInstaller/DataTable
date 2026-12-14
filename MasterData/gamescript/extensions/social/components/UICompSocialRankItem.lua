@@ -69,8 +69,7 @@ function UICompSocialRankItem:_RefreshLikeBtn()
 end
 
 function UICompSocialRankItem:_GetName()
-  do return SocialDataUtils.GetPlayerNameByUid, (self:_GetUid()) end
-  return SocialDataUtils.GetPlayerNameByUid, self:_GetUid(), self.data.name
+  return SocialDataUtils.GetPlayerNameByUid(self:_GetUid(), self.data.name)
 end
 
 function UICompSocialRankItem:_GetUid()
@@ -79,8 +78,7 @@ end
 
 function UICompSocialRankItem:_GetSign()
   if string.isempty(self.data.note) then
-    do return LT.Text end
-    return LT.Text, "SocialSystemIntroductionNone", nil
+    return LT.Text("SocialSystemIntroductionNone")
   end
   return StrUtils.TruncateChineseString(self.data.note, INTRO_MAX_SHOW_CHARA) or LT.Text("SocialSystemIntroductionNone")
 end
@@ -91,8 +89,7 @@ function UICompSocialRankItem:_GetRankText()
 end
 
 function UICompSocialRankItem:_GetAwakerLikeScore()
-  do return self._GetRankText end
-  return self._GetRankText, self
+  return self:_GetRankText()
 end
 
 function UICompSocialRankItem:_GetAwakerLikeLevel()
@@ -101,8 +98,7 @@ function UICompSocialRankItem:_GetAwakerLikeLevel()
 end
 
 function UICompSocialRankItem:_GetRankIndex()
-  do return RankDataUtils.GetRankText end
-  return RankDataUtils.GetRankText, self.data
+  return RankDataUtils.GetRankText(self.data)
 end
 
 function UICompSocialRankItem:_OnClickAvatar()

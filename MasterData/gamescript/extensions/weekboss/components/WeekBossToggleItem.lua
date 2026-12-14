@@ -42,8 +42,7 @@ end
 
 function WeekBossToggleItem:SetRedPoint()
   self:AddViewComponentOnce(self.ui.Com_RedDot, UICompRedDot, CommonDefine.RedDotType.TextNew, nil, function()
-    do return WeekBossExtModel.Instance.IsShowRed, WeekBossExtModel.Instance end
-    return WeekBossExtModel.Instance.IsShowRed, WeekBossExtModel.Instance, self.stageGroupId
+    return WeekBossExtModel.Instance:IsShowRed(self.stageGroupId)
   end)
 end
 

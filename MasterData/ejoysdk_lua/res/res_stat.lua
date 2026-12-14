@@ -128,8 +128,7 @@ local function get_ns_rs_key(namespace, res_key)
 end
 
 local function get_storage_size()
-  do return tostring end
-  return tostring, (E.Sysinfo.get_storage_info() or {}).internal_total_storage_size or 0
+  return tostring((E.Sysinfo.get_storage_info() or {}).internal_total_storage_size or 0)
 end
 
 local function get_is_first_update()

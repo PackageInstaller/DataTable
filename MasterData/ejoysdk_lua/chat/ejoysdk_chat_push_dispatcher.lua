@@ -191,8 +191,7 @@ function M.is_message_for_module(module_name, header)
   if "friend" == module_name then
     return start_with(method, "friend") or start_with(method, "favor") or start_with(method, "follow")
   elseif "mail" == module_name then
-    do return start_with, method end
-    return start_with, method, "mail"
+    return start_with(method, "mail")
   elseif "client_chat_server" == module_name then
     return "stop_conn" == method or "force_stop_conn" == method
   end
@@ -217,8 +216,7 @@ end
 function M.handle_chat_server_message(header, msg)
   local is_chat_server_msg = M.is_message_for_module(M.DESTINATION.CLIENT_CHAT_SERVER, header)
   if is_chat_server_msg then
-    do return exe_chat_server_handlers, header end
-    return exe_chat_server_handlers, header, msg
+    return exe_chat_server_handlers(header, msg)
   else
     return false
   end

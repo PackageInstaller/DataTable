@@ -20,8 +20,7 @@ function BattlePanelRightTopBtnUI:OnBind(binder)
       local cfgCoff = 1 - bg.DT.GetConstant("Death_resist_coefficient", 0.5)
       local coffPlus = bg.battleDataCenter:GetPlayerRoleProperty(BP.death_resist_coefficient_plus) or 0
       local deathResistCoff = 1 - (cfgCoff - coffPlus / 100)
-      do return string.format, "%d%%", math.ceil(deathResist * deathResistCoff ^ deathResistTimes) end
-      return string.format, "%d%%", math.ceil(deathResist * deathResistCoff ^ deathResistTimes)
+      return string.format("%d%%", math.ceil(deathResist * deathResistCoff ^ deathResistTimes))
     end,
     popTipTittle = deathResistName,
     popTipDesFunc = function()
@@ -39,24 +38,22 @@ function BattlePanelRightTopBtnUI:OnBind(binder)
       local boutNum = bg.battleRender.boutMgr:GetBoutNum()
       if layer > 0 then
         if layer <= boutNum then
-          do return string.color, (string.format("%s/%s", boutNum, layer)) end
-          return string.color, string.format("%s/%s", boutNum, layer), "#ff5a5a", boutNum, layer
+          return string.color(string.format("%s/%s", boutNum, layer), "#ff5a5a")
         end
-        do return string.format, "%s/%s", boutNum end
-        return string.format, "%s/%s", boutNum, layer, layer
+        return string.format("%s/%s", boutNum, layer)
       end
-      do return tostring, bg.battleRender.boutMgr:GetBoutNum() end
-      return tostring, bg.battleRender.boutMgr:GetBoutNum()
+      return tostring(bg.battleRender.boutMgr:GetBoutNum())
     end,
     popTipTittle = LT.Text("Battle_Btn_TurnInfo"),
     popTipDesFunc = function()
-      do return LT.Text, "Battle_Tips_TurnInfo" end
-      return LT.Text, "Battle_Tips_TurnInfo", true
+      return LT.Text("Battle_Tips_TurnInfo", true)
     end
   }
   self:BindBtnInfo(boutBtnInfo)
   self:RefreshTrackBackNewTag()
   binder:BindEvent(EventMgr.Instance.CloseUIPanel, System.fn(self, self.OnCloseUIPanel))
+  binder:BindEvent(EventMgr.Instance.OnDayRefresh, System.fn(self, self.RefreshTrackBackNewTag))
+  binder:BindEvent(EventMgr.Instance.BpPrivilegeLevelChange, System.fn(self, self.RefreshTrackBackNewTag))
   binder:BindToVisible(self.ui.Group_BeHit, function()
     return true
   end)
@@ -64,13 +61,11 @@ function BattlePanelRightTopBtnUI:OnBind(binder)
     go = self.ui.Group_BeHit,
     title = nil,
     textFunc = function()
-      do return self.GetHitDamage end
-      return self.GetHitDamage, self
+      return self:GetHitDamage()
     end,
     popTipTittle = LT.Text("Battle_Btn_BeDamageInfo"),
     popTipDesFunc = function()
-      do return LT.Text, "Battle_Tips_BeDamageInfo" end
-      return LT.Text, "Battle_Tips_BeDamageInfo", true
+      return LT.Text("Battle_Tips_BeDamageInfo", true)
     end
   }
   self:BindBtnInfo(beHitInfo)
@@ -80,13 +75,11 @@ function BattlePanelRightTopBtnUI:OnBind(binder)
     title = enchantName,
     textFunc = function()
       local property = bg.battleDataCenter:GetPlayerRoleProperty(bc.RoleProperty.blackcoin_upgrade_per)
-      do return string.format, "%s%%" end
-      return string.format, "%s%%", property
+      return string.format("%s%%", property)
     end,
     popTipTittle = enchantName,
     popTipDesFunc = function()
-      do return LT.Text, "Battle_Tips_PhiloStoneDropBonusesTips" end
-      return LT.Text, "Battle_Tips_PhiloStoneDropBonusesTips", true
+      return LT.Text("Battle_Tips_PhiloStoneDropBonusesTips", true)
     end
   }
   self:BindBtnInfo(luckyEnchant)
@@ -112,8 +105,7 @@ function BattlePanelRightTopBtnUI:OnBind(binder)
     end
     self.binder:SetImage(self.ui.Image_Icon_Suppress, btnIconPath)
     self.binder:BindToText(self.ui.Text_Suppress, function()
-      do return LT.Text, StageInitialStateModel.Instance:GetStageInitStateText(stageData.stageId) end
-      return LT.Text, StageInitialStateModel.Instance:GetStageInitStateText(stageData.stageId)
+      return LT.Text(StageInitialStateModel.Instance:GetStageInitStateText(stageData.stageId))
     end)
     self.binder:BindButtonClick(self.ui.Group_Dissolution, function()
       UIManager.Instance:Reopen(Urls.StageInitialStateDetailView, stageData.stageId)
@@ -139,16 +131,13 @@ end
 function BattlePanelRightTopBtnUI:GetHitDamage()
   local blind = bg.battleDataCenter:GetPlayerRoleProperty(bc.BattleProperty.blind)
   if blind and blind > 0 then
-    do return LT.Text end
-    return LT.Text, "MonsterHideIntention", nil, nil
+    return LT.Text("MonsterHideIntention")
   end
   local totalDmg = bg.battleDataCenter.monsterDamage.value
   if type(totalDmg) == "table" then
-    do return tostring end
-    return tostring, bc.NumberToK(totalDmg) and bc.NumberToK(totalDmg).totalDamage or 0, totalDmg
+    return tostring(bc.NumberToK(totalDmg) and bc.NumberToK(totalDmg).totalDamage or 0)
   else
-    do return tostring end
-    return tostring, bc.NumberToK(totalDmg) or 0, totalDmg
+    return tostring(bc.NumberToK(totalDmg) or 0)
   end
 end
 
@@ -234,10 +223,15 @@ function BattlePanelRightTopBtnUI:OnCloseUIPanel(url)
 end
 
 function BattlePanelRightTopBtnUI:RefreshTrackBackNewTag()
-  local shouldShow = BattleBackTrackUtils.ShouldShowNewTag()
+  local shouldShow = BattleBackTrackUtils.ShouldShowNewTag() and not bg.isReplay
   local redDotRes = UIBaseResource(self.ui.RedDot_Times)
   self.binder:SetActive(self.ui.RedDot_Times, shouldShow)
   self.binder:SetActive(redDotRes.Group_New, shouldShow)
+  local showFreeCount = not shouldShow and not BattleBackTrackUtils.IsOpen() and BattleBackTrackUtils.IsFeatureUnlock() and not bg.isReplay
+  self.binder:SetActive(self.ui.Group_FreeCount, showFreeCount)
+  if showFreeCount then
+    self.binder:SetText(self.ui.Text_FreeCount, BattleBackTrackUtils.GetDailyFreeRemainTimes())
+  end
 end
 
 function BattlePanelRightTopBtnUI:OnUnbind()

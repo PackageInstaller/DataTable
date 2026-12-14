@@ -130,9 +130,7 @@ end
 function CGItem:GetRedShowFunc()
   if self.redFunc == nil then
     function self.redFunc()
-      do return RedPointDataUtils.IsShowCollectionItem end
-      
-      return RedPointDataUtils.IsShowCollectionItem, self.cfgId
+      return RedPointDataUtils.IsShowCollectionItem(self.cfgId)
     end
   end
   return self.redFunc

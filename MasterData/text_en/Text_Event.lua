@@ -6,7 +6,9 @@ local Text_Event = readonly({
   Event_116371_Desc = {
     Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_116371_Name = {Text = "Junction"},
+  Event_116371_Name = {
+    Text = "Contact Point"
+  },
   Event_116372_ChoiceDesc1 = {Text = "[Leave]"},
   Event_116372_Desc = {
     Text = "You triggered an unknown Room."
@@ -23,7 +25,9 @@ local Text_Event = readonly({
   Event_116374_Desc = {
     Text = "The mist clings heavy as your badge flickers a pale silver glow. The communicator crackles to life. Someone's calling."
   },
-  Event_116374_Name = {Text = "Junction"},
+  Event_116374_Name = {
+    Text = "Contact Point"
+  },
   Event_116389_ChoiceDesc1 = {Text = "[Leave]"},
   Event_116389_Desc = {
     Text = "Neao is still sleeping...zzZZ"
@@ -78,15 +82,9 @@ When the false sun finally rises, the mist shatters into nothingness, and her pr
   Event_117280_Name = {
     Text = "Murphy's Illusion"
   },
-  Event_118414_ChoiceDesc1 = {
-    Text = "[Three Points]"
-  },
-  Event_118414_ChoiceDesc2 = {
-    Text = "[Six Points]"
-  },
-  Event_118414_ChoiceDesc3 = {
-    Text = "[One Point]"
-  },
+  Event_118414_ChoiceDesc1 = {Text = "[3]"},
+  Event_118414_ChoiceDesc2 = {Text = "[6]"},
+  Event_118414_ChoiceDesc3 = {Text = "[1]"},
   Event_118414_Desc = {
     Text = [[
 The dice roll, emitting a gurgling sound.
@@ -125,11 +123,11 @@ And there, a wave-shaped flower blooms.]]
     Text = "[Join the Gamble] Develop \"(Skill.Arg1),\" enter the gamble"
   },
   Event_118417_ChoiceDesc2 = {
-    Text = "[Forget It] Obtain 25 Black Sigils"
+    Text = "[Forget It] Receive 25 Black Sigils"
   },
   Event_118417_Desc = {
     Text = [[
-In a state of daze, your consciousness drifted through layers of mist, scattering into the unknown space.
+In a state of daze, your consciousness drifted through stacks of mist, scattering into the unknown space.
 Two dice were tossed in front of you, but the unknown existence that forcibly brought you here remained unseen.
 You could only hear the chaotic voices from all directions.
 "Want to go back? Then let's play a round."
@@ -385,7 +383,7 @@ The only certain fact is that you received the information and sensed your exist
     Text = "Cerebral Prison"
   },
   Event_118436_ChoiceDesc1 = {
-    Text = "[Leave] Gain 50 Black Sigils"
+    Text = "[Leave] Receive 50 Black Sigils"
   },
   Event_118436_Desc = {
     Text = [[
@@ -405,7 +403,7 @@ The unknown existence did not answer your question, only releasing a disdainful 
     Text = "Binding Desires"
   },
   Event_118438_ChoiceDesc1 = {
-    Text = "[Listen to the Singing] Gain 25 black sigils, but develop \"(Skill.Arg2),\" continue to choose"
+    Text = "[Listen to the Singing] Gain 25 Black Sigils, but develop \"(Skill.Arg2),\" continue to choose"
   },
   Event_118438_ChoiceDesc2 = {
     Text = "[Ignore It] Leave"
@@ -446,7 +444,7 @@ This time, it comes from within you.
 To others, you are but a beating heart adrift in the abyss.]]
   },
   Event_118441_Name = {
-    Text = "Survival of the fittest"
+    Text = "Survival of the Fittest"
   },
   Event_118442_ChoiceDesc1 = {Text = "[Leave]"},
   Event_118442_Desc = {
@@ -476,7 +474,7 @@ Intimidated by your resolute stance, they scatter in panic.]]
     Text = "A beating heart drifts in the pitch-black deep.\nIt may belong to a swimming fish, or some gilled creature.\nYou cannot see clearly—only the pulsing heart, and behind it, a bloody maw slowly opening.\nTo hunt or be hunted is the law of nature,\nwhether on land or in the sea."
   },
   Event_118444_Name = {
-    Text = "Survival of the fittest"
+    Text = "Survival of the Fittest"
   },
   Event_118445_ChoiceDesc1 = {
     Text = "[Wave Away] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards, but develop \"(Skill.Arg2)\"."
@@ -521,7 +519,7 @@ After a moment of silence, something was tossed into your arms.
     Text = "Soul Beacon"
   },
   Event_118448_ChoiceDesc1 = {
-    Text = "[Leave] Obtain 50 Black Sigils, but develop the Symptom \"(Skill.Arg1)\"."
+    Text = "[Leave] Receive 50 Black Sigils, but develop the Symptom \"(Skill.Arg1)\""
   },
   Event_118448_Desc = {
     Text = [[
@@ -546,7 +544,7 @@ What a sorrowful regret.]]
     Text = "Desecrating Melody"
   },
   Event_118450_ChoiceDesc1 = {
-    Text = "[Leave] Obtain 50 Black Sigils, but develop the Symptom \"(Skill.Arg1)\"."
+    Text = "[Leave] Receive 50 Black Sigils, but develop the Symptom \"(Skill.Arg1)\""
   },
   Event_118450_Desc = {
     Text = [[
@@ -626,7 +624,7 @@ No one can completely empathize with another being.]]
     Text = "Unperceived Grievance"
   },
   Event_118458_ChoiceDesc1 = {
-    Text = "[Listen to the Singing] Gain 35 black sigils, but develop \"(Skill.Arg2),\" continue to choose"
+    Text = "[Listen to the Singing] Gain 35 Black Sigils, but develop \"(Skill.Arg2),\" continue to choose"
   },
   Event_118458_ChoiceDesc2 = {
     Text = "[Ignore It] Leave"
@@ -675,10 +673,10 @@ Your only choice is to move forward.]]
     Text = "Soul Beacon"
   },
   Event_118462_ChoiceDesc1 = {
-    Text = "[Listen to the Singing] Gain 40 black sigils, but develop \"(Skill.Arg2),\" continue to choose"
+    Text = "[Listen to the Singing] Gain 40 Black Sigils, but develop \"(Skill.Arg2),\" continue to choose"
   },
   Event_118462_ChoiceDesc2 = {
-    Text = "[Ignore It] Obtain 25 Black Sigils and leave."
+    Text = "[Ignore It] Receive 25 Black Sigils and leave."
   },
   Event_118462_Desc = {
     Text = [[
@@ -755,7 +753,7 @@ The last one silently watched you, hoping you would take your own life to prove 
     Text = "The Best Sacrifice"
   },
   Event_118468_ChoiceDesc1 = {
-    Text = "[Listen to the Singing] Gain 30 black sigils, but develop \"(Skill.Arg2),\" continue to choose"
+    Text = "[Listen to the Singing] Gain 30 Black Sigils, but develop \"(Skill.Arg2),\" continue to choose"
   },
   Event_118468_ChoiceDesc2 = {
     Text = "[Ignore It] Leave"
@@ -808,7 +806,7 @@ a mark of the Deep Sea's claim upon you.]]
     Text = "Eye of the Deep Sea"
   },
   Event_118472_ChoiceDesc1 = {
-    Text = "[Listen to the Singing] Gain 20 black sigils, but develop \"(Skill.Arg2)\""
+    Text = "[Listen to the Singing] Gain 20 Black Sigils, but develop \"(Skill.Arg2)\""
   },
   Event_118472_ChoiceDesc2 = {
     Text = "[Ignore It] Leave"
@@ -871,7 +869,7 @@ The beating heart leaps toward the horizon.
 Soon, the sound of flesh being chewed echoed from the pitch-black Aequor.]]
   },
   Event_118478_Name = {
-    Text = "Survival of the fittest"
+    Text = "Survival of the Fittest"
   },
   Event_118479_ChoiceDesc1 = {
     Text = "[Accept the Invitation] Develop \"(Skill.Arg1),\" gain Cursed Relic\"(RelicConfig.Arg2)\""
@@ -990,7 +988,7 @@ The playwright closes her eyes in contemplation. She is dissatisfied with this c
     Text = "The Play's End"
   },
   Event_125703_ChoiceDesc1 = {
-    Text = "[Listen to the Singing] Gain 35 black sigils, but develop \"(Skill.Arg2),\" continue to choose"
+    Text = "[Listen to the Singing] Gain 35 Black Sigils, but develop \"(Skill.Arg2),\" continue to choose"
   },
   Event_125703_ChoiceDesc2 = {
     Text = "[Ignore It] Leave"
@@ -1045,7 +1043,7 @@ You came here to grant her release.]]
     Text = "Curtain Call for the Web of Fate"
   },
   Event_125707_ChoiceDesc1 = {
-    Text = "[Listen to the Singing] Gain 20 black sigils, but develop \"(Skill.Arg2)\""
+    Text = "[Listen to the Singing] Gain 20 Black Sigils, but develop \"(Skill.Arg2)\""
   },
   Event_125707_ChoiceDesc2 = {
     Text = "[Ignore It] Leave"
@@ -1124,7 +1122,7 @@ The black cat rolls its eyes in disdain and turns away.
     Text = "Shifting Forms"
   },
   Event_125714_ChoiceDesc1 = {
-    Text = "[Take Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards"
+    Text = "[Take Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
   },
   Event_125714_ChoiceDesc2 = {
     Text = "[Change Pose] Develop the Symptom \"(Skill.Arg1)\" and change the Orison to engrave. (Uses: 2/2)"
@@ -1171,7 +1169,7 @@ Amidst the tangled thoughts, you fall into a tranquil, deep sea.]]
     Text = "[Take a Bite] Rouse 1 random Awakener, but develop \"(Skill.Arg1)\""
   },
   Event_125718_ChoiceDesc2 = {
-    Text = "[Refuse] Obtain 1 out of 3 Orisons"
+    Text = "[Refuse] Engrave 1 out of 3 Orisons"
   },
   Event_125718_Desc = {
     Text = [[
@@ -1214,7 +1212,7 @@ You hear the applause.]]
     Text = "Pas de Trois"
   },
   Event_125722_ChoiceDesc1 = {
-    Text = "[Listen to the Singing] Gain 25 black sigils, but develop \"(Skill.Arg2),\" continue to choose"
+    Text = "[Listen to the Singing] Gain 25 Black Sigils, but develop \"(Skill.Arg2),\" continue to choose"
   },
   Event_125722_ChoiceDesc2 = {
     Text = "[Ignore It] Leave"
@@ -1236,7 +1234,7 @@ You hear the applause.]]
     Text = "[Take a Gamble] Develop \"(Skill.Arg1)\" and try your luck"
   },
   Event_125724_ChoiceDesc2 = {
-    Text = "[Forget It] Obtain 25 Black Sigils"
+    Text = "[Forget It] Receive 25 Black Sigils"
   },
   Event_125724_Desc = {
     Text = [[
@@ -1425,7 +1423,7 @@ To shift into feline form to hide... the monster cannot escape your eyes.]]
     Text = "Shifting Forms"
   },
   Event_125742_ChoiceDesc1 = {
-    Text = "[Accept Fate] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards. (Uses: 0/2)"
+    Text = "[Accept Fate] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards"
   },
   Event_125742_Desc = {
     Text = [[
@@ -1436,7 +1434,7 @@ The voice grows despondent and distant. You are unsure if she speaks to you, or 
     Text = "The Cage of Fate"
   },
   Event_125743_ChoiceDesc1 = {
-    Text = "[Listen to the Singing] Gain 30 black sigils, but develop \"(Skill.Arg2),\" continue to choose"
+    Text = "[Listen to the Singing] Gain 30 Black Sigils, but develop \"(Skill.Arg2),\" continue to choose"
   },
   Event_125743_ChoiceDesc2 = {
     Text = "[Ignore It] Leave"
@@ -1672,7 +1670,7 @@ Soon, you shall grant them the crescendo of the story.]]
     Text = "Goodnight, Mr. Edgar"
   },
   Event_125766_ChoiceDesc1 = {
-    Text = "[Take Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards"
+    Text = "[Take Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
   },
   Event_125766_ChoiceDesc2 = {
     Text = "[Change Again] Develop the Symptom \"(Skill.Arg1)\" and change the Orison to engrave. (Uses: 1/2)"
@@ -1730,10 +1728,10 @@ You strike out to dispel them. The butterflies scatter, leaving behind a sorrowf
     Text = "Bloom in Dissolution"
   },
   Event_125771_ChoiceDesc1 = {
-    Text = "[Listen to the Singing] Gain 40 black sigils, but develop \"(Skill.Arg2),\" continue to choose"
+    Text = "[Listen to the Singing] Gain 40 Black Sigils, but develop \"(Skill.Arg2),\" continue to choose"
   },
   Event_125771_ChoiceDesc2 = {
-    Text = "[Ignore It] Obtain 25 Black Sigils and leave."
+    Text = "[Ignore It] Receive 25 Black Sigils and leave."
   },
   Event_125771_Desc = {
     Text = "The scattered crows that have crossed your path converge into one. It perches before you and sings, its melody desolate—like the final prophecy."
@@ -1749,7 +1747,7 @@ You strike out to dispel them. The butterflies scatter, leaving behind a sorrowf
     Text = "Past, Future"
   },
   Event_125773_ChoiceDesc1 = {
-    Text = "[Take Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards. (Uses: 0/2)"
+    Text = "[Take Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
   },
   Event_125773_Desc = {
     Text = [[
@@ -2032,7 +2030,7 @@ Where they disappeared, a gift awaits.]]
     Text = "[Look Up] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards, but develop \"(Skill.Arg2)\"."
   },
   Event_125871_ChoiceDesc2 = {
-    Text = "[Leave] Gain 25 Black Sigils"
+    Text = "[Leave] Receive 25 Black Sigils"
   },
   Event_125871_Desc = {
     Text = "The cacophony vanishes for a fleeting moment. The crowds upon the street fall into silence, lifting their heads toward the sky."
@@ -2283,7 +2281,7 @@ Is it the symphony from the ghost ship's audio system, or a midnight rhapsody bo
     Text = "[Read] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards twice."
   },
   Event_129200_ChoiceDesc3 = {
-    Text = "[Put it back]Gain 50 The black sigil"
+    Text = "[Put it back] Receive 50 Black Sigils"
   },
   Event_129200_Desc = {
     Text = [[
@@ -2501,9 +2499,9 @@ In the swirling dust, countless giant eyes seem to gaze down upon the distorted 
   },
   Event_129218_Desc = {
     Text = [[
-Even a little butterfly has many dreams.
-These dreams are scattered among fields of flowers, hospital wards, and a @2 altar filled with flesh and blood.
-Now, it has finally found its kindred soul. Would you be willing to listen to its tiny, tiny wish?]]
+The little butterfly carries many dreams.
+These dreams are scattered across the sea of flowers, the ward, and the altar filled with blood and flesh of @2.
+Finally, it has awaited its bond, wondering if you are willing to listen to its tiny little wish.]]
   },
   Event_129218_Name = {
     Text = "Lepidopteran Dream"
@@ -2556,7 +2554,7 @@ The typewriter abruptly spits out ink, with an eye-piercing number of exclamatio
     Text = "Urgent Missive"
   },
   Event_129222_ChoiceDesc1 = {
-    Text = "[Cut the Red Ribbon] Destroy a Command Card and receive Arg1 Black Sigils."
+    Text = "[Cut the Red Ribbon] Destroy a Command Card and receive Arg1 Black Sigils"
   },
   Event_129222_ChoiceDesc2 = {
     Text = "[Resist] Duplicate a Command Card, but develop the Symptom \"(Skill.Arg1)\"."
@@ -2685,7 +2683,7 @@ You casually pick up a nearby notebook and flip through it:
     Text = "Organ Registry"
   },
   Event_129236_ChoiceDesc1 = {
-    Text = "[Detour] Destroy a Command Card and receive Arg1 Black Sigils."
+    Text = "[Detour] Destroy a Command Card and receive Arg1 Black Sigils"
   },
   Event_129236_ChoiceDesc2 = {
     Text = "[Ask Why It Sank] Duplicate a Command Card, but develop the Symptom \"(Skill.Arg1)\"."
@@ -2823,7 +2821,7 @@ Dark, bark-like patterns that you had seen on infants' skin appeared on them as 
     Text = "Oblivion Chapter 6@"
   },
   Event_129249_ChoiceDesc1 = {
-    Text = "[Struggle Forward] Destroy a Command Card and receive Arg1 Black Sigils."
+    Text = "[Struggle Forward] Destroy a Command Card and receive Arg1 Black Sigils"
   },
   Event_129249_ChoiceDesc2 = {
     Text = "[Snap the Thread] Duplicate a Command Card, but develop the Symptom \"(Skill.Arg1)\"."
@@ -2892,7 +2890,7 @@ The butterfly lightly landed on your palm. The dreadful howls ceased, replaced b
     Text = "Ironway Mirage"
   },
   Event_129255_ChoiceDesc1 = {
-    Text = "[Refuse] Destroy a Command Card and receive Arg1 Black Sigils."
+    Text = "[Refuse] Destroy a Command Card and receive Arg1 Black Sigils"
   },
   Event_129255_ChoiceDesc2 = {
     Text = "[Comply] Duplicate a Command Card, but develop the Symptom \"(Skill.Arg1)\"."
@@ -2903,7 +2901,9 @@ The butterfly lightly landed on your palm. The dreadful howls ceased, replaced b
   Event_129255_Desc = {
     Text = "\"I am a caged bird, trapped in a yard filled with many rooms.\"\nVague figures wander in the darkness—remnants of the deceased's obsessions.\n\"They say it's an asylum, but I know it is a special cage for humans, imprisoning free birds that refuse to obey social rules.\"\n\"But if a bird cannot fly, can it still be called a bird?\"\nThe obsessions gather around you, pleading for redemption.\n\"Please break my wings, I am tired of flying.\""
   },
-  Event_129255_Name = {Text = "Hollow one"},
+  Event_129255_Name = {
+    Text = "The Hollow One"
+  },
   Event_129256_ChoiceDesc1 = {
     Text = "[Placeholder] Suggested Translation."
   },
@@ -3283,7 +3283,7 @@ You watch the puppeteer of fate in silence. If given another chance, what choice
     Text = "[Forsake Memory] Rouse 2 random Awakeners, but develop \"(Skill.Arg1)\" twice"
   },
   Event_131271_ChoiceDesc3 = {
-    Text = "[Leave] Gain 50 Black Sigils"
+    Text = "[Leave] Receive 50 Black Sigils"
   },
   Event_131271_Desc = {
     Text = [[
@@ -3357,10 +3357,10 @@ The crisp clang of metal rings out across the open ground, where several people 
     Text = "Special Training"
   },
   Event_141997_ChoiceDesc1 = {
-    Text = "[Bet Big] 50% chance to receive a random Orison and place another bet, 50% chance to receive 75 Black Sigils."
+    Text = "[Bet Big] 50% chance to receive a random Orison and place another bet, 50% chance to receive 75 Black Sigils"
   },
   Event_141997_ChoiceDesc2 = {
-    Text = "[Bet Small] 50% chance to receive a random Orison and place another bet, 50% chance to receive 75 Black Sigils."
+    Text = "[Bet Small] 50% chance to receive a random Orison and place another bet, 50% chance to receive 75 Black Sigils"
   },
   Event_141997_Desc = {
     Text = "The waiter maintains his unchanging smile, lifts the dice cup, and a crisp sound echoes through the air. The other players make their choices one by one. \"No more bets,\" he says. \"Place your wagers—\""
@@ -3382,7 +3382,7 @@ The crisp clang of metal rings out across the open ground, where several people 
     Text = "Clamorous Casino"
   },
   Event_141999_ChoiceDesc1 = {
-    Text = "[Barter] Remove 1 Relic, 50% chance to acquire 1 out of 3 Golden Relics, 50% chance to receive 25 Black Sigils."
+    Text = "[Barter] Remove 1 Relic, 50% chance to acquire 1 out of 3 Golden Relics, 50% chance to receive 25 Black Sigils"
   },
   Event_141999_ChoiceDesc2 = {Text = "[Leave]"},
   Event_141999_Desc = {
@@ -3444,7 +3444,7 @@ A small building with warm, glowing lights stands quietly in a corner of the pla
     Text = "[Draw Once] Receive 1 Symptom Card."
   },
   Event_142003_ChoiceDesc2 = {
-    Text = "[Leave] Receive 75 Black Sigils."
+    Text = "[Leave] Receive 75 Black Sigils"
   },
   Event_142003_Desc = {
     Text = "You arrive at an extraordinarily lively place, with joy radiating from every face. Colorful lights flash wildly, leaving no room for the night. Signs everywhere read: \"Welcome to the Carnival! Dreams here never end, and the revelry never ceases!\"\nYou notice a lottery stall by the roadside, swarming with people. All eyes fixed on the carefully shrouded grand prize—the stallholder is touting its rarity, and people eagerly jostle to take part."
@@ -3514,7 +3514,7 @@ A small building with warm, glowing lights stands quietly in a corner of the pla
     Text = "[Draw Again] Receive 1 Symptom Card."
   },
   Event_142105_ChoiceDesc2 = {
-    Text = "[Leave] Receive 75 Black Sigils."
+    Text = "[Leave] Receive 75 Black Sigils"
   },
   Event_142105_Desc = {
     Text = [[
@@ -3528,7 +3528,7 @@ You try your luck and draw once, but nothing happens. However, the back of the c
     Text = "[Draw Again] Receive 1 Symptom Card."
   },
   Event_142106_ChoiceDesc2 = {
-    Text = "[Leave] Receive 75 Black Sigils."
+    Text = "[Leave] Receive 75 Black Sigils"
   },
   Event_142106_Desc = {
     Text = [[
@@ -3553,7 +3553,7 @@ You try your luck and draw once, but nothing happens. However, the back of the c
     Text = "[Draw Again] Receive 1 Symptom Card."
   },
   Event_142108_ChoiceDesc2 = {
-    Text = "[Leave] Receive 75 Black Sigils."
+    Text = "[Leave] Receive 75 Black Sigils"
   },
   Event_142108_Desc = {
     Text = [[
@@ -3576,7 +3576,7 @@ Listening to your heartbeat, you reveal the lottery ticket, and dazzling golden 
     Text = "[Draw Again] Receive 1 Symptom Card."
   },
   Event_142110_ChoiceDesc2 = {
-    Text = "[Leave] Receive 75 Black Sigils."
+    Text = "[Leave] Receive 75 Black Sigils"
   },
   Event_142110_Desc = {
     Text = [[
@@ -3587,11 +3587,11 @@ You try your luck and draw once, but nothing happens. However, the back of the c
     Text = "Lucky Draw Challenge"
   },
   Event_142118_ChoiceDesc1 = {
-    Text = "[Barter] Remove 1 Relic, 25% chance to acquire 1 out of 3 Chrono Pendulums, 50% chance to acquire 2 random Golden Relics, 25% chance to receive 25 Black Sigils."
+    Text = "[Barter] Remove 1 Relic, 25% chance to acquire 1 out of 3 Chrono Pendulums, 50% chance to acquire 2 random Golden Relics, 25% chance to receive 25 Black Sigils"
   },
   Event_142118_ChoiceDesc2 = {Text = "[Leave]"},
   Event_142118_Desc = {
-    Text = "The merchant takes the item you hand over and turns it over and over against the moonlight, his eyes nearly bulging out. After what feels like an eternity, he finally cracks a grin and pulls a rusty iron box from his bag. \"Open it up and see. This is a blind box—all the rage these days.\"\nYou open it, only to find nothing but some disappointing black sigils. The merchant rubs his hands together and expresses his apologies, suggesting you try once more."
+    Text = "The merchant takes the item you hand over and turns it over and over against the moonlight, his eyes nearly bulging out. After what feels like an eternity, he finally cracks a grin and pulls a rusty iron box from his bag. \"Open it up and see. This is a blind box—all the rage these days.\"\nYou open it, only to find nothing but some disappointing Black Sigils. The merchant rubs his hands together and expresses his apologies, suggesting you try once more."
   },
   Event_142118_Name = {
     Text = "Ragged Merchant"
@@ -3626,7 +3626,7 @@ You open the blind box again, only to find it still lacks what you desired. The 
     Text = "Blacksmith's Shop"
   },
   Event_142139_ChoiceDesc1 = {
-    Text = "[Smelt Down] Choose and remove 1 Golden Relic, acquire 2 Silver Relics, and receive 50 Black Sigils."
+    Text = "[Smelt Down] Choose and remove 1 Golden Relic, acquire 2 Silver Relics, and receive 50 Black Sigils"
   },
   Event_142139_ChoiceDesc2 = {
     Text = "[Refine] Choose and remove 2 Relics, and acquire the Golden Relic \"(RelicConfig.Arg1)\"."
@@ -3651,7 +3651,7 @@ You open the blind box again, only to find it still lacks what you desired. The 
     Text = "Blacksmith's Shop"
   },
   Event_142141_ChoiceDesc1 = {
-    Text = "[Smelt Down] Choose and remove 1 Golden Relic, acquire 2 Silver Relics, and receive 50 Black Sigils."
+    Text = "[Smelt Down] Choose and remove 1 Golden Relic, acquire 2 Silver Relics, and receive 50 Black Sigils"
   },
   Event_142141_ChoiceDesc2 = {
     Text = "[Refine] Choose and remove 2 Relics, and acquire the Golden Relic \"(RelicConfig.Arg1)\"."
@@ -3666,7 +3666,7 @@ You open the blind box again, only to find it still lacks what you desired. The 
     Text = "Blacksmith's Shop"
   },
   Event_142142_ChoiceDesc1 = {
-    Text = "[Smelt Down] Choose and remove 1 Golden Relic, acquire 2 Silver Relics, and receive 50 Black Sigils."
+    Text = "[Smelt Down] Choose and remove 1 Golden Relic, acquire 2 Silver Relics, and receive 50 Black Sigils"
   },
   Event_142142_ChoiceDesc2 = {
     Text = "[Refine] Choose and remove 2 Relics, and acquire the Golden Relic \"(RelicConfig.Arg1)\"."
@@ -3706,7 +3706,7 @@ Your vision suddenly becomes shrouded in mist, and the world begins to blur. In 
     Text = "The staff accepts payment and provides you with the standard service. They take the item you hand over into a pitch-black compartment. The wait is not long, and when they reappear, the item is back on the tray—looking somewhat different from before."
   },
   Event_142925_Name = {
-    Text = "Special Club"
+    Text = "Exclusive Club"
   },
   Event_142926_ChoiceDesc1 = {
     Text = "[Remove a Golden Relic] (Requires a Golden Relic)"
@@ -3723,7 +3723,7 @@ Your vision suddenly becomes shrouded in mist, and the world begins to blur. In 
     Text = "The staff accepts payment and provides you with the premium service. They solemnly place your item into a case and carry it into a pitch-black compartment. You wait for quite some time until they reappear, presenting the item with both hands, their expression as calm as ever."
   },
   Event_142927_Name = {
-    Text = "Special Club"
+    Text = "Exclusive Club"
   },
   Event_142928_ChoiceDesc1 = {
     Text = "[Select up to 2 Awakeners to fill with Aliemus]"
@@ -3819,7 +3819,7 @@ Using the same tools, you accidentally cause what was meant to be "eliminated" t
     Text = "The club staff provides you with a complimentary service. They take the item you hand over into a pitch-black compartment, and return shortly after, placing it back in your hands without a word."
   },
   Event_142940_Name = {
-    Text = "Special Club"
+    Text = "Exclusive Club"
   },
   Event_142941_ChoiceDesc1 = {Text = "[Leave]"},
   Event_142941_Desc = {
@@ -3969,7 +3969,7 @@ You open your mouth, but choose to say nothing. Silence is the better choice her
     Text = "Tender Submergence"
   },
   Event_146267_ChoiceDesc1 = {
-    Text = "[Leave] Acquire the Silver Relic \"(RelicConfig.Arg1)\""
+    Text = "[Leave] Acquire the Relic \"(RelicConfig.Arg1),\" but develop the Symptom \"(Skill.Arg2)\"."
   },
   Event_146267_Desc = {
     Text = [[
@@ -4101,7 +4101,12 @@ It stumbles, retreating into the devouring fog, leaving only a dry, rasping whis
   },
   Event_146277_ChoiceDesc1 = {Text = "[Leave]"},
   Event_146277_Desc = {
-    Text = "It’s a distant dream. A dream of your childhood.\n\n\"Snap out of it,\" you remind yourself. \"We aren't there anymore.\"\n\nYou come back to reality, only to find yourself standing in the freezing snow, surrounded by a ring of cultists, with Pollux’s blade pointed directly at your chest."
+    Text = [[
+It's a distant dream. A dream of your childhood.
+
+"Snap out of it," you remind yourself. "We aren't there anymore."
+
+You come back to reality, only to find yourself standing in the freezing snow, surrounded by a ring of cultists, with Pollux's blade pointed directly at your chest.]]
   },
   Event_146277_Name = {
     Text = "An Old Dream: I"
@@ -4201,7 +4206,7 @@ Anubis and his scales? If the underworld's gravity obeys the laws of physics, yo
     Text = "[Apologize] Gain 25 Black Sigils"
   },
   Event_146287_Desc = {
-    Text = "\"Senior William, when the Wendigo's spell took hold of everyone else, you seemed to be the first to snap out of it. We're about to face them head-on. Any advice?\"\nWilliam’s eyes flicker. In them, you catch a fleeting glimpse of something elusive, sorrowful, and serene—like a body drifting through sunlit waters, sinking slowly toward the dark sea floor.\n\n\"Sorry,\" he says. \"I'm afraid i can't help you there.\""
+    Text = "\"Senior William, when the Wendigo's spell took hold of everyone else, you seemed to be the first to snap out of it. We're about to face them head-on. Any advice?\"\nWilliam's eyes flicker. In them, you catch a fleeting glimpse of something elusive, sorrowful, and serene—like a body drifting through sunlit waters, sinking slowly toward the dark sea floor.\n\n\"Sorry,\" he says. \"I'm afraid i can't help you there.\""
   },
   Event_146287_Name = {
     Text = "Tender Submergence"
@@ -4460,7 +4465,7 @@ The laughter of the bell fades into the distance.]]
     Text = "Pavlovian Reflex"
   },
   Event_146312_ChoiceDesc1 = {
-    Text = "[Leave] Infect [(Skill.Arg1)], gain 50 black sigils"
+    Text = "[Leave] Acquire the Relic \"(RelicConfig.Arg1),\" but develop the Symptom \"(Skill.Arg2)\"."
   },
   Event_146312_Desc = {
     Text = [[
@@ -4687,7 +4692,7 @@ Whichever way you turn to follow it, it echoes in your ears with the same relent
     Text = "[Take a Bite] Rouse 1 random Awakener, but develop \"(Skill.Arg1)\""
   },
   Event_146330_ChoiceDesc2 = {
-    Text = "[Refuse]Gain 1 of 3 Orison"
+    Text = "[Refuse] Engrave 1 out of 3 Orisons"
   },
   Event_146330_Desc = {
     Text = "Deep within the snow-choked mist crouches a skeletal frame, dry, cracked skin stretched taut over stark ribs. Atop its head, gnarled, withered antlers pierce the fog. A hollow, ravenous rumble echoes from its belly.\n\nWhen your eyes meet, fractured images swirl within its sunken sockets—your memories. It has already caught the scent; it has already tasted them.\n\n\"Not enough, never enough...\" it groans, a dry rasping sound. It stretches out a withered hand, its posture almost... pleading."
@@ -4755,7 +4760,10 @@ High on the thermal updrafts, bearded vultures circle, patrolling their domain. 
     Text = "[Leave] Acquire the Silver Relic \"(RelicConfig.Arg1)\""
   },
   Event_146338_Desc = {
-    Text = "The person who once murdered William stands before you now.\n\nIn the stagnant, sickening air of Aram’s tent, the memories rise like ghosts: William’s bloodless, floating form; his pale, upturned face; and upon the table, the dissected, hollow shell of that little lantern."
+    Text = [[
+The person who once murdered William stands before you now.
+
+In the stagnant, sickening air of Aram's tent, the memories rise like ghosts: William's bloodless, floating form; his pale, upturned face; and upon the table, the dissected, hollow shell of that little lantern.]]
   },
   Event_146338_Name = {
     Text = "From the Other Shore"
@@ -4795,7 +4803,7 @@ You can't run from them.]]
     Text = "Absurd Fairness"
   },
   Event_146342_ChoiceDesc1 = {
-    Text = "[Leave] Infect [(Skill.Arg1)], gain 50 black sigils"
+    Text = "[Leave] Acquire the Relic \"(RelicConfig.Arg1),\" but develop the Symptom \"(Skill.Arg2)\"."
   },
   Event_146342_Desc = {
     Text = [[
@@ -4818,13 +4826,1494 @@ Whichever it is, it has nothing to do with your journey.]]
     Text = "The Sunken Reflection"
   },
   Event_148532_ChoiceDesc1 = {
-    Text = "[Receive the Blessing] At the start of battle, add 1 random \"Protean Fruit\" to your deck."
+    Text = "[Receive the Blessing] At battle start, add 1 random \"Protean Fruit\" to your deck."
   },
   Event_148532_Desc = {
     Text = "The boundless snowfield stretches to the horizon, the biting wind unable to stir even a whisper of sound. An apparition of unknown origin quietly coalesces, offering you a warm, tender fruit.\n\nA sweet fragrance, mingling with the mist, invades your frost-numbed senses.\n\nThis frozen waste has long been steeped in death, the air thick with the nauseating stench of frost and decay. Yet the fruit in your palm is plump and glistening—like a maiden's seductive promise."
   },
   Event_148532_Name = {
     Text = "Skyward Mirage"
+  },
+  Event_151112_ChoiceDesc1 = {
+    Text = "[Accept] Acquire 1 out of 3 Silver Relics"
+  },
+  Event_151112_ChoiceDesc2 = {
+    Text = "[Flee] Acquire the Silver Relics \"(RelicConfig.Arg1)\" & \"(RelicConfig.Arg2),\" but develop \"(Skill.Arg3)\" twice"
+  },
+  Event_151112_Desc = {
+    Text = "Tap-tap, tap-tap... Heels strike the floorboards with a bright, cheerful crack.\nTwo puppets in school uniforms are dancing upon the stage. Suddenly, they halt their steps—and turn to extend their hands toward you."
+  },
+  Event_151112_Name = {
+    Text = "Pas de Trois"
+  },
+  Event_151113_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151113_Desc = {
+    Text = [[
+The moment you pick up the pen, the letter burns in the Domain, ashes falling into hand.
+When you come to your senses, something has disappeared along with the letter.]]
+  },
+  Event_151113_Name = {Text = "Monologue"},
+  Event_151114_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151114_Desc = {
+    Text = [[
+Brute force cannot unravel destiny, but perhaps wisdom can?
+You observe the web closely, searching for some thread of fate's design within it...]]
+  },
+  Event_151114_Name = {
+    Text = "The Snare of Fate"
+  },
+  Event_151115_ChoiceDesc1 = {
+    Text = "[The Mountain Fears Hunger]"
+  },
+  Event_151115_ChoiceDesc2 = {
+    Text = "[The Mountain Fears Loss]"
+  },
+  Event_151115_ChoiceDesc3 = {
+    Text = "[The Mountain Fears Death]"
+  },
+  Event_151115_Desc = {
+    Text = "You walk upon the body of the mountain. Its shudders betray its secrets. What the mountain craves defines what the mountain fears."
+  },
+  Event_151115_Name = {
+    Text = "Secret of the Mountain"
+  },
+  Event_151116_ChoiceDesc1 = {
+    Text = "[Feed the Rats] Gain Silver Relic \"(RelicConfig.Arg1),\" develop 1 Symptom"
+  },
+  Event_151116_ChoiceDesc2 = {
+    Text = "[Drive the Rats Away] Engrave Orison on 1 out of 3 cards:\"(EnchantConfig.Arg1),\" but develop \"(Skill.Arg2)\""
+  },
+  Event_151116_ChoiceDesc3 = {
+    Text = "[Ignore the Rats] Gain 25 Black Sigils"
+  },
+  Event_151116_Desc = {
+    Text = "Everything on this ship is trapped in the time loop.\nEven those disgusting, furry little creatures struggling to survive here cannot escape their fate.\nCycle after cycle, they devour everything in sight, yet their hunger is never sated.\n\"So... hungry...\"\nHordes of rats emit sickly, piercing shrieks.\nThe endless cycles have left them ravenous and deranged—they must eat something.\nNow. Immediately."
+  },
+  Event_151116_Name = {
+    Text = "Hungry Rat Pack"
+  },
+  Event_151117_ChoiceDesc1 = {
+    Text = "[Embrace Pain] Acquire the Silver Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."
+  },
+  Event_151117_ChoiceDesc2 = {
+    Text = "[Refuse Pain] Acquire the Golden Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\" and \"(Skill.Arg3)\"."
+  },
+  Event_151117_ChoiceDesc3 = {
+    Text = "[Ignore Pain] Receive 25 Black Sigils"
+  },
+  Event_151117_Desc = {
+    Text = "Pain is rooted in your mind like a stubborn rock. The spreading agony entwines every nerve, twisting your consciousness."
+  },
+  Event_151117_Name = {
+    Text = "Flesh Anguish"
+  },
+  Event_151118_ChoiceDesc1 = {
+    Text = "[Recipient: ∞] Develop the Symptom \"(Skill.Arg1)\""
+  },
+  Event_151118_ChoiceDesc2 = {
+    Text = "[Recipient: Self] Destroy a card"
+  },
+  Event_151118_ChoiceDesc3 = {
+    Text = "[Recipient: Teacher] Receive 25 Black Sigils"
+  },
+  Event_151118_Desc = {
+    Text = [[
+He offered the Domain Walker a chance: a chance to connect with the unknown.
+A few tattered papers, a typewriter exuding ink, and an unknown, one-way recipient.
+Perhaps the will can determine where your message is conveyed.]]
+  },
+  Event_151118_Name = {Text = "Monologue"},
+  Event_151119_ChoiceDesc1 = {
+    Text = "[Leave] Acquire the Silver Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."
+  },
+  Event_151119_Desc = {
+    Text = [[
+"Cunning... and a correct answer."
+The voice sounded intrigued by the response, as a silver object emerged from the water.
+"Remember, everything comes at a price."]]
+  },
+  Event_151119_Name = {
+    Text = "Voices from Beyond"
+  },
+  Event_151120_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151120_Desc = {
+    Text = "Expansion, contraction, on the verge."
+  },
+  Event_151120_Name = {
+    Text = "Astral Harmonies"
+  },
+  Event_151121_ChoiceDesc1 = {
+    Text = "[Gaze into the Abyss]"
+  },
+  Event_151121_ChoiceDesc2 = {
+    Text = "[Pull Away] Receive 25 Black Sigils"
+  },
+  Event_151121_Desc = {
+    Text = [[
+The sea surface has vanished from the porthole.
+The glass reflects your pale face, while in your pupil, "you" gaze back at the porthole.
+Reality and Domain overlap and intertwine, ultimately distorting into an intricate spiral.]]
+  },
+  Event_151121_Name = {Text = "Abyss"},
+  Event_151122_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151122_Desc = {
+    Text = [[
+You continue to stroke those restless hands, trying to calm them down.
+In no time, your world becomes completely silent.
+Love always brings its own reward.]]
+  },
+  Event_151122_Name = {
+    Text = "Gloomslough"
+  },
+  Event_151123_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151123_Desc = {
+    Text = [[
+"Dull." She gives a languid yawn.
+"Take your power and go brawl at the club."]]
+  },
+  Event_151123_Name = {
+    Text = "The Chains of Fate"
+  },
+  Event_151124_ChoiceDesc1 = {
+    Text = "[Leave] Receive 25 Black Sigils, but develop the Symptom \"(Skill.Arg1)\""
+  },
+  Event_151124_Desc = {
+    Text = [[
+"Do you humans have no other answers?"
+The owner of the voice let out an impatient growl, shaking the entire space.
+"Greedy and ignorant... This is why I am tired of you."]]
+  },
+  Event_151124_Name = {
+    Text = "Voices from Beyond"
+  },
+  Event_151125_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151125_Desc = {
+    Text = [[
+You sink into the viscous liquid.
+No matter how hard you struggle, you only sink deeper.
+You can't escape this mire alone.]]
+  },
+  Event_151125_Name = {Text = "Abyssbound"},
+  Event_151126_ChoiceDesc1 = {
+    Text = "[Let Pointer] Acquire the Golden Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."
+  },
+  Event_151126_ChoiceDesc2 = {
+    Text = "[Hold Pointer] Acquire the Golden Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."
+  },
+  Event_151126_ChoiceDesc3 = {
+    Text = "[Leave] Receive 50 Black Sigils"
+  },
+  Event_151126_Desc = {
+    Text = "Crack, crunch, crack—\nThe hands of fate tick forward inch by inch, the cold clicking of gears moving relentlessly toward the direction you dread."
+  },
+  Event_151126_Name = {
+    Text = "Beyond the Needle"
+  },
+  Event_151127_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151127_Desc = {
+    Text = "You notice an unusual hand. It is delicate, pale, and has remained calm all along.\nMore importantly—you recognize it as your own hand.\nYou gently grasp it.\nThe hand grips back. You feel a bone-chilling cold and an illusion, and then the swamp vanishes."
+  },
+  Event_151127_Name = {
+    Text = "Gloomslough"
+  },
+  Event_151128_ChoiceDesc1 = {
+    Text = "[Discuss with Her] Destroy a Command Card, and receive Arg1 Black Sigils"
+  },
+  Event_151128_ChoiceDesc2 = {
+    Text = "[Remain Silent]"
+  },
+  Event_151128_Desc = {
+    Text = [[
+"A tragic end is truthful, yet our reality is already so wretched. Can we not grant her a gentler fate even within a story...?"
+The playwright closes her eyes in contemplation. She is dissatisfied with this conclusion.]]
+  },
+  Event_151128_Name = {
+    Text = "The Play's End"
+  },
+  Event_151129_ChoiceDesc1 = {
+    Text = "[Leave] Acquire the Relic \"(RelicConfig.Arg1),\" but develop the Symptom \"(Skill.Arg2)\"."
+  },
+  Event_151129_Desc = {
+    Text = [[
+Machines dismantled, truth unveiled.
+The bustling life fades into nothingness, leaving you with the satisfaction of uncovering the truth.]]
+  },
+  Event_151129_Name = {Text = "Cartomancy"},
+  Event_151130_ChoiceDesc1 = {
+    Text = "[Throw into the Flames] Destroy a card"
+  },
+  Event_151130_ChoiceDesc2 = {
+    Text = "[Attempt Interpretation] Acquire the Relic \"(RelicConfig.Arg1),\" but develop the Symptom \"(Skill.Arg2)\"."
+  },
+  Event_151130_Desc = {
+    Text = "Your consciousness floats and drifts within an endless sea of black mist, traversing the mental landscapes of countless living and dead souls.\nIn your dream, a strange typewriter produces a passage of unfamiliar verse. Whose story is this?\nIt is imprinted upon paper of unknown origin, its distorted handwriting resembling that of a sober drunkard.\nDriven by an indescribable impulse within the dream, you pick up the sheet—the ink dancing in the flickering light of the hearth."
+  },
+  Event_151130_Name = {
+    Text = "Dream Revelation"
+  },
+  Event_151131_ChoiceDesc1 = {
+    Text = "[Stare Back] Acquire the Golden Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."
+  },
+  Event_151131_ChoiceDesc2 = {
+    Text = "[Tear Curtain] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+  },
+  Event_151131_Desc = {
+    Text = [[
+The curtain reveals countless twisted eyes.
+The immense being lurking behind them exudes an intense hunger, eager to pounce.]]
+  },
+  Event_151131_Name = {Text = "Magic Eye"},
+  Event_151132_ChoiceDesc1 = {
+    Text = "[Power to Protect] Acquire the Silver Relic \"(RelicConfig.Arg1)\""
+  },
+  Event_151132_ChoiceDesc2 = {
+    Text = "[Freedom to Flee] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 random Command Card"
+  },
+  Event_151132_ChoiceDesc3 = {
+    Text = "[Refuse to Answer] Receive 50 Black Sigils"
+  },
+  Event_151132_Desc = {
+    Text = [[
+The liquor of Midnight Masquerade creeps into your mind like chains winding themselves tight. Along the cold iron links, a young woman's voice haunts your consciousness.
+"Tell me, dear. What fate do you truly desire?"]]
+  },
+  Event_151132_Name = {
+    Text = "The Chains of Fate"
+  },
+  Event_151133_ChoiceDesc1 = {
+    Text = "[Alternative Path] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+  },
+  Event_151133_ChoiceDesc2 = {
+    Text = "[Let It Be] Engrave the Orison \"(EnchantConfig.Arg1)\" on 3 random Command Cards, but develop \"(Skill.Arg2)\"."
+  },
+  Event_151133_Desc = {
+    Text = "\"Drive the soul—you must lead the dead to the end.\"\nAs Doresain speaks, you feel a sudden epiphany.\nIt is not knowledge, nor memory—it feels more like a weight, entering through your eyes and flooding your mind like a torrent.\nYour emotions no longer seem to belong to this moment; they recede, revealing a gap overlooked by the universe.\nEverything you can perceive simply stops there, as if you've reached the very end of a path."
+  },
+  Event_151133_Name = {Text = "Soul's End"},
+  Event_151134_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151134_Desc = {
+    Text = "Strangely, although it's a language you've never learned, you somehow understand its meaning.\nThe verse is filled with longing for loved ones, a longing that transcends life and death, conveyed to you through your dream.\nYou vaguely recognize the handwriting at the end of the poem—\nIt's Celina."
+  },
+  Event_151134_Name = {
+    Text = "Dream Revelation"
+  },
+  Event_151135_ChoiceDesc1 = {
+    Text = "[Gaze at Light] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards, but develop \"(Skill.Arg2)\"."
+  },
+  Event_151135_ChoiceDesc2 = {
+    Text = "[Touch Chest] Rouse an Awakener, but develop the Symptom \"(Skill.Arg1)\"."
+  },
+  Event_151135_ChoiceDesc3 = {
+    Text = "[Keep Running] Receive 25 Black Sigils"
+  },
+  Event_151135_Desc = {
+    Text = [[
+You are lost and can only run frantically, with no time to think.
+Suddenly, you feel an emptiness in your chest.
+Looking down, you see a key-shaped light where your heart should be.
+The light grows brighter, spreading across your entire body.
+You see yourself transforming into a star.
+You suddenly realize that perhaps this has always been your mission.]]
+  },
+  Event_151135_Name = {Text = "Peek"},
+  Event_151136_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151136_Desc = {
+    Text = [[
+"Keeper, if you can't hold on, please don't bear the pain alone."
+You won't avoid pain, as it is part of fleeting life.
+You won't fear the shadows of night, for you do not dread being devoured by its darkness.]]
+  },
+  Event_151136_Name = {
+    Text = "Flesh Anguish"
+  },
+  Event_151137_ChoiceDesc1 = {
+    Text = "[Leave] Acquire the Relic \"(RelicConfig.Arg1),\" but develop the Symptom \"(Skill.Arg2)\"."
+  },
+  Event_151137_Desc = {
+    Text = [[
+"Give it back, give it back! That is my power!"
+
+The mountain weeps; the mountain wails. It cannot bear to be stripped of everything it once possessed.]]
+  },
+  Event_151137_Name = {
+    Text = "Secret of the Mountain"
+  },
+  Event_151138_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151138_Desc = {
+    Text = [[
+"Coward." She makes no effort to hide the mockery in her laughter.
+"Go, then. The further, the better."]]
+  },
+  Event_151138_Name = {
+    Text = "The Chains of Fate"
+  },
+  Event_151139_ChoiceDesc1 = {
+    Text = "[Look Up] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards, but develop \"(Skill.Arg2)\"."
+  },
+  Event_151139_ChoiceDesc2 = {
+    Text = "[Leave] Receive 25 Black Sigils"
+  },
+  Event_151139_Desc = {
+    Text = "The cacophony vanishes for a fleeting moment. The crowds upon the street fall into silence, lifting their heads toward the sky."
+  },
+  Event_151139_Name = {
+    Text = "Looking Upward"
+  },
+  Event_151140_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151140_Desc = {
+    Text = [[
+Driven by curiosity, you peer into the Shadow Pool.
+The images are submerged in the scarlet liquid, and the sinner covered in black filth bears a face identical to yours.]]
+  },
+  Event_151140_Name = {Text = "Oblivion"},
+  Event_151141_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151141_Desc = {
+    Text = "Perhaps she is right. That is you—the most obscured, foulest thoughts deep within your soul.\nEvery man is selfish; you were never as noble as others believed.\nYou savor that wretched pain. You know the past is gone, and your salvation lies ahead."
+  },
+  Event_151141_Name = {
+    Text = "Spreading Agony"
+  },
+  Event_151142_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151142_Desc = {
+    Text = "Meeting, parting, and passing by."
+  },
+  Event_151142_Name = {
+    Text = "Astral Harmonies"
+  },
+  Event_151143_ChoiceDesc1 = {
+    Text = "[Listen to the Moon] Develop the Symptom \"(Skill.Arg1)\""
+  },
+  Event_151143_ChoiceDesc2 = {
+    Text = "[Listen to the Dwarf Star] Develop the Symptom \"(Skill.Arg1)\""
+  },
+  Event_151143_ChoiceDesc3 = {
+    Text = "[Listen to the Meteor] Lose 25 Black Sigils"
+  },
+  Event_151143_Desc = {
+    Text = "Fervent, bright, never-ending."
+  },
+  Event_151143_Name = {
+    Text = "Astral Harmonies"
+  },
+  Event_151144_ChoiceDesc1 = {
+    Text = "[Descend Further] Develop the Symptom \"(Skill.Arg1)\""
+  },
+  Event_151144_ChoiceDesc2 = {
+    Text = "[Pull Away] Receive 25 Black Sigils"
+  },
+  Event_151144_Desc = {
+    Text = [[
+"You" invites you deeper.
+In the depths of the spiral, the past and future "you" send you "gifts" from different dimensions.]]
+  },
+  Event_151144_Name = {Text = "Abyss"},
+  Event_151145_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151145_Desc = {
+    Text = [[
+You wrapped your consciousness, thereby insulating yourself from unknown temptations.
+You were lost at the end of your soul, seeing only yourself.
+As expected, as a living person, you cannot possess the abilities of a ghoul.]]
+  },
+  Event_151145_Name = {Text = "Soul's End"},
+  Event_151146_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151146_Desc = {
+    Text = [[
+As the letter dissipates in the Domain, you hear a gentle yet weak expression of concern.
+"In such a situation, remembering me is an honor as your teacher.
+However, it has been far too long since I last walked through the Domain. Now, I can only assist you this much..."]]
+  },
+  Event_151146_Name = {Text = "Monologue"},
+  Event_151147_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151147_Desc = {
+    Text = [[
+"What a pity, your caution has cost you the only chance to learn the truth."
+It sighs, silently dissolving.]]
+  },
+  Event_151147_Name = {
+    Text = "Deep Memory"
+  },
+  Event_151148_ChoiceDesc1 = {
+    Text = "[It's the Memphis Ritual Mirror]"
+  },
+  Event_151148_ChoiceDesc2 = {
+    Text = "[It's a True North Compass]"
+  },
+  Event_151148_ChoiceDesc3 = {
+    Text = "[I Haven't Dropped Anything]"
+  },
+  Event_151148_Desc = {
+    Text = [[
+"O Pioneer of Dimension Crossing."
+
+An ancient voice echoes in your ears, as if from prehistory, transcending the ages.
+
+In extreme tension, you hear the voice ask a somewhat familiar question.
+
+"What is this turn object you dropped that allows you to draw cards at turn start?"]]
+  },
+  Event_151148_Name = {
+    Text = "Voices from Beyond"
+  },
+  Event_151149_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151149_Desc = {
+    Text = [[
+You look around at those gazes, and raise a hand in greeting.
+Soon, you shall grant them the crescendo of the story.]]
+  },
+  Event_151149_Name = {
+    Text = "The Audience"
+  },
+  Event_151150_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151150_Desc = {
+    Text = "You turn away, attempting to forget the eyes behind you. But you find your body no longer moves as freely as it once did.\nYou know—from those staring gazes, you will never escape."
+  },
+  Event_151150_Name = {
+    Text = "The Audience"
+  },
+  Event_151151_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151151_Desc = {
+    Text = "A silver light flashed before my eyes, and a dull wind swept away all sounds."
+  },
+  Event_151151_Name = {
+    Text = "Unbidden Thought"
+  },
+  Event_151152_ChoiceDesc1 = {
+    Text = "[Cut the Rope] Develop \"(Skill.Arg1),\" gain Cursed Relic \"(RelicConfig.Arg2)\""
+  },
+  Event_151152_ChoiceDesc2 = {
+    Text = "[Unbound Him] Develop \"(Skill.Arg1)\" twice, gain Silver Relics \"(RelicConfig.Arg2)\" and \"(RelicConfig.Arg3)\""
+  },
+  Event_151152_ChoiceDesc3 = {
+    Text = "[Free Him Forever] Gain Silver Relic \"(RelicConfig.Arg1)\""
+  },
+  Event_151152_Desc = {
+    Text = [[
+"Some say endless desire is the driving force for progress.
+But when that desire grows so powerful it can no longer be ignored or severed... I feel it transform from within into a cage."
+A weak voice emerged from the darkness. You could not see the speaker's face, only a pair of bound hands.
+"These desires feed on my fear, my weakness, my hope, my pain... and in doing so, they only grow stronger."
+The voice issued one final, desperate plea.
+"I am willing to sacrifice everything! Kind soul, please... save me. Or grant me release."]]
+  },
+  Event_151152_Name = {
+    Text = "Binding Desires"
+  },
+  Event_151153_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151153_Desc = {
+    Text = [[
+As the letter dissipates in the Domain, you hear a cold sigh.
+"If only you were this eager to seek help when you fail exams."]]
+  },
+  Event_151153_Name = {Text = "Monologue"},
+  Event_151154_ChoiceDesc1 = {
+    Text = "[Leave with Sorrow] Copy a card. If a Symptom Card is copied, receive 75 Black Sigils"
+  },
+  Event_151154_ChoiceDesc2 = {
+    Text = "[Leave in Anger] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+  },
+  Event_151154_Desc = {
+    Text = "Liquid gushed from the pupils, cold and turbulent, taking away a part of the soul."
+  },
+  Event_151154_Name = {
+    Text = "Styx's Lament"
+  },
+  Event_151155_ChoiceDesc1 = {
+    Text = "[Recipient: Academic Office] Acquire the Silver Relic \"(RelicConfig.Arg1)\""
+  },
+  Event_151155_ChoiceDesc2 = {
+    Text = "[Recipient: My Partner] Acquire the Silver Relic \"(RelicConfig.Arg1)\""
+  },
+  Event_151155_Desc = {
+    Text = "As you write down the recipient's name, smoke rises from the letter. An invisible hand forcefully snatches it from your grasp—\nAccompanied by a chewing sound, your body suddenly becomes heavy.\nBut the relic in your hand tells you that this trip was not entirely fruitless."
+  },
+  Event_151155_Name = {Text = "Monologue"},
+  Event_151156_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151156_Desc = {
+    Text = "As the opponents launch their attack, you immediately retaliate.\nYou astutely identified their true nature—they are nothing but beasts revealing their fangs.\nYou are fortunate to emerge victorious.\nNow, flee for your life and make sure they don't catch you."
+  },
+  Event_151156_Name = {Text = "Abyssbound"},
+  Event_151157_ChoiceDesc1 = {
+    Text = "[Leave] Acquire the Relic \"(RelicConfig.Arg1),\" but develop the Symptom \"(Skill.Arg2)\"."
+  },
+  Event_151157_Desc = {
+    Text = [[
+"Hungry, so hungry."
+
+
+The mountain weeps; the mountain wails. It cannot bear the vast, hollow void within its belly.]]
+  },
+  Event_151157_Name = {
+    Text = "Secret of the Mountain"
+  },
+  Event_151158_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151158_Desc = {
+    Text = [[
+You lean closer, straining to hear its whisper.
+The butterfly flutters its wings and departs from your palm.
+You hear nothing at all.]]
+  },
+  Event_151158_Name = {
+    Text = "A Butterfly's Repose"
+  },
+  Event_151159_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151159_Desc = {
+    Text = [[
+Sophistry can never sway you. You know clearly the path you tread and the destination you seek.
+The thorns dissolve within you. You set foot upon the road, as you always have.]]
+  },
+  Event_151159_Name = {
+    Text = "Spreading Agony"
+  },
+  Event_151160_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151160_Desc = {
+    Text = "You strike a pose before the camera—composed, curious, immersed. Like a true spectator.\nGurgle—\nThe shutter clicks. Black sludge erupts from the camera's body, splattering across the entire stage.\nIn the hollow center of the camera's body, the film remains empty."
+  },
+  Event_151160_Name = {
+    Text = "Snapshots of the Stands"
+  },
+  Event_151161_ChoiceDesc1 = {
+    Text = "[Patch Her Up] Destroy a Command Card, and acquire the Relic \"(RelicConfig.Arg1)\"."
+  },
+  Event_151161_ChoiceDesc2 = {
+    Text = "[Touch] Destroy a Strike or Defense card, and engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+  },
+  Event_151161_ChoiceDesc3 = {
+    Text = "[Disgust] Receive 25 Black Sigils"
+  },
+  Event_151161_Desc = {
+    Text = [[
+"Do you like my remains? If possible, could you help me piece my body together?"
+The lips of the half-body plaster statue moved, and a delicate voice, as soft as silk, emerged from her lips that should have been hard and cold.]]
+  },
+  Event_151161_Name = {
+    Text = "Patchwork Remains"
+  },
+  Event_151162_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151162_Desc = {
+    Text = "You read the tattered, fragmented paper, broken sentences spilling from your mouth. Words like \"Ancestors,\" \"Divus,\" \"Eternal Death,\" and \"Long Memory\" flood your mind, agitating your already fragile nerves plagued by nightmares."
+  },
+  Event_151162_Name = {
+    Text = "Cipher-Edict: Part I"
+  },
+  Event_151163_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151163_Desc = {
+    Text = [[
+The air in your alveoli gradually disappears, and you attempt to breathe underwater.
+What a foolish act, yet you succeed.
+Your alveoli refill, and you can breathe freely once again.
+But what exactly are you inhaling?]]
+  },
+  Event_151163_Name = {Text = "Abyssbound"},
+  Event_151164_ChoiceDesc1 = {
+    Text = "[Avoid Gaze] Rouse a random Awakener"
+  },
+  Event_151164_ChoiceDesc2 = {
+    Text = "[Stare] Choose an Awakener to Rouse, reduce that card's Arithmetica Cost by 2, but develop \"(Skill.Arg1)\"."
+  },
+  Event_151164_ChoiceDesc3 = {
+    Text = "[Leave] Receive 50 Black Sigils"
+  },
+  Event_151164_Desc = {
+    Text = [[
+As you step onto the stage, you hear a flurry of whispers. You turn; ten thousand pairs of eyes float around the stage, gazing at you.
+Come! they say. Surely the exquisite drama does not end here?
+Dance! they say. Bring us the climax of this dance!]]
+  },
+  Event_151164_Name = {
+    Text = "The Audience"
+  },
+  Event_151165_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151165_Desc = {
+    Text = "The pale pupils of that mutilated body slowly turned, watching your departing figure and revealing a faint smile."
+  },
+  Event_151165_Name = {
+    Text = "Patchwork Remains"
+  },
+  Event_151166_ChoiceDesc1 = {
+    Text = "[Pick up the photo] Remove up to 3 Symptom Cards"
+  },
+  Event_151166_ChoiceDesc2 = {
+    Text = "[Observe It] 100% chance to get 25 Black Sigils"
+  },
+  Event_151166_Desc = {
+    Text = [[
+
+"So, you've recorded everything truthfully."
+"Yes, the truth lies in the film."
+The conversation abruptly stopped, and countless invisible eyes turned toward you, seemingly awaiting your final verdict.]]
+  },
+  Event_151166_Name = {Text = "Oblivion"},
+  Event_151167_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151167_Desc = {
+    Text = [[
+A memory beyond comprehension is infused into your brain, directly shattering your sanity.
+In that rapid, flashing torrent of images, you only remember one scene: the triangular temple.
+It is a great monument built by the Sha@2gai for the Blind Idiot God @4.]]
+  },
+  Event_151167_Name = {
+    Text = "Deep Memory"
+  },
+  Event_151168_ChoiceDesc1 = {
+    Text = "[Read] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+  },
+  Event_151168_ChoiceDesc2 = {
+    Text = "[Store in Suitcase] Acquire the Relic \"(RelicConfig.Arg2),\" but develop the Symptom \"(Skill.Arg1)\"."
+  },
+  Event_151168_Desc = {
+    Text = [[
+A yellowed page fell from the Lightbearer Devotee's robe.
+It was covered in strange texts, some resembling hieroglyphs, some oddly slanted, and some overlapping. Only a few words were barely legible.]]
+  },
+  Event_151168_Name = {
+    Text = "Cipher-Edict: Part I"
+  },
+  Event_151169_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151169_Desc = {
+    Text = [[
+It is a telegram addressed to the Abyss.
+"Do not fret, my children. The gates of the prison shall soon swing wide; your liberation is at hand."]]
+  },
+  Event_151169_Name = {
+    Text = "Dimensional Telegram"
+  },
+  Event_151170_ChoiceDesc1 = {
+    Text = "[Descend Further] Develop the Symptom \"(Skill.Arg1)\""
+  },
+  Event_151170_ChoiceDesc2 = {
+    Text = "[Pull Away] Receive 25 Black Sigils"
+  },
+  Event_151170_Desc = {
+    Text = [[
+"You" invites you deeper.
+In the depths of the spiral, the past and future "you" send you "gifts" from different dimensions.]]
+  },
+  Event_151170_Name = {Text = "Abyss"},
+  Event_151171_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151171_Desc = {
+    Text = [[
+"I see. I understand now, sis..."
+"A playwright can never rewrite a character's end. That miserable fate was sealed long ago; even you could never change it..."
+The sorrowful sobbing fades. The playwright's typewriter dissolves into butterflies, scattering into the vacant Theater of Fate until not a trace remains.]]
+  },
+  Event_151171_Name = {
+    Text = "The Play's End"
+  },
+  Event_151172_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151172_Desc = {
+    Text = [[
+You tear the curtain with unwavering focus.
+Under your hand, the giant eye turns into a piece of flat, shredded fabric.]]
+  },
+  Event_151172_Name = {Text = "Magic Eye"},
+  Event_151173_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151173_Desc = {
+    Text = "\"How can one who asks nothing of fate hope for fate's reply?\""
+  },
+  Event_151173_Name = {
+    Text = "The Chains of Fate"
+  },
+  Event_151174_ChoiceDesc1 = {
+    Text = "[Ignore It] Engrave 1 out of 3 Orisons"
+  },
+  Event_151174_ChoiceDesc2 = {
+    Text = "[Touch it] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 random Command Card, but develop \"(Skill.Arg2)\"."
+  },
+  Event_151174_Desc = {
+    Text = [[
+A strange, spore-like thing catches your attention.
+It is like the delicate flesh of a jellyfish, or nerve fibers that carry signals from deep within the brain.
+"Come touch me," it silently tempts you, "I will show you a cruel memory."]]
+  },
+  Event_151174_Name = {
+    Text = "Deep Memory"
+  },
+  Event_151175_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151175_Desc = {
+    Text = [[
+You gaze at your hands and your entire body, filled with hope and determination.
+If all of this is part of fate's design, you are prepared to face it all.
+In the final moments, should there be doors to heaven or hell, you will be the one to open them for the world.]]
+  },
+  Event_151175_Name = {Text = "Peek"},
+  Event_151176_ChoiceDesc1 = {
+    Text = "[Wait and See] Try to Survive"
+  },
+  Event_151176_ChoiceDesc2 = {
+    Text = "[Swing Weapon] Attempt to Break Through"
+  },
+  Event_151176_ChoiceDesc3 = {
+    Text = "[Hold a Hand] Receive 25 Black Sigils"
+  },
+  Event_151176_Desc = {
+    Text = "A black swamp suddenly forms beneath your feet, with countless hands emerging from it.\nThey display a variety of colors, textures, and materials—peacock blue, scaly, or even with eyes—appearing to traverse countless dimensions and spaces, attempting to drag the next unlucky soul into their family.\nYou decide to—"
+  },
+  Event_151176_Name = {
+    Text = "Gloomslough"
+  },
+  Event_151177_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151177_Desc = {
+    Text = "As usual, destruction arrives as promised. Precious items are buried in the unburned remnants, shining brilliantly in the shadows."
+  },
+  Event_151177_Name = {
+    Text = "Beyond the Needle"
+  },
+  Event_151178_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151178_Desc = {
+    Text = "Unknown actors, perilous steps. Indeed, flight is the only safe harbor.\nYou turn and run, tearing through the theater curtains—only to find yourself standing upon the stage. The puppets take your hand, spinning you into a joyous dance.\nOn the stage of destiny, there is never a choice."
+  },
+  Event_151178_Name = {
+    Text = "Pas de Trois"
+  },
+  Event_151179_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151179_Desc = {
+    Text = [[
+Machines dismantled, truth unveiled.
+The bustling life fades into nothingness, leaving you with the satisfaction of uncovering the truth.]]
+  },
+  Event_151179_Name = {Text = "Relic Slot"},
+  Event_151180_ChoiceDesc1 = {
+    Text = "[Take Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+  },
+  Event_151180_Desc = {
+    Text = [[
+You feel a flicker of trepidation before the lens. Perhaps this pose would be better? Or that one?
+You hesitate still, but you can sense the camera's mounting annoyance.]]
+  },
+  Event_151180_Name = {
+    Text = "Snapshots of the Stands"
+  },
+  Event_151181_ChoiceDesc1 = {
+    Text = "[Resist Malice] Acquire the Silver Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."
+  },
+  Event_151181_ChoiceDesc2 = {
+    Text = "[Embrace Malice] Acquire the Silver Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."
+  },
+  Event_151181_ChoiceDesc3 = {
+    Text = "[Clear-Minded Departure] Receive 25 Black Sigils"
+  },
+  Event_151181_Desc = {
+    Text = [[
+Evil thoughts become blades, or sharp teeth.
+They gnaw at the weakening sanity in the Domain, devouring the remaining will, just as reality inflicts cruelty upon you...]]
+  },
+  Event_151181_Name = {
+    Text = "Unbidden Thought"
+  },
+  Event_151182_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151182_Desc = {
+    Text = [[
+Twisting, writhing, crawling... You tried every method to escape those pesky arms.
+In the end, you managed to escape at the cost of a brand-new uniform, two ribs, and hundreds of hairs.]]
+  },
+  Event_151182_Name = {
+    Text = "Gloomslough"
+  },
+  Event_151183_ChoiceDesc1 = {
+    Text = "[Struggle] Destroy 1 of 3 random Command Cards, and receive 75 Black Sigils"
+  },
+  Event_151183_ChoiceDesc2 = {
+    Text = "[Rest] Duplicate 1 of 3 Command Cards, and receive 25 Black Sigils"
+  },
+  Event_151183_ChoiceDesc3 = {
+    Text = "[Rest] Receive 50 Black Sigils"
+  },
+  Event_151183_Desc = {
+    Text = [[
+A familiar sensation assails you. Yet this time, the viscous touch and the instinct of helplessness are more intense, more lethal.
+The moth falls into the spider's web. And you have already stepped onto the stage.]]
+  },
+  Event_151183_Name = {
+    Text = "The Snare of Fate"
+  },
+  Event_151184_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151184_Desc = {
+    Text = [[
+You panic and let out a sharp scream.
+Distracted by your voice, the previously restless hand hesitates for a moment.
+Seizing the chance, you immediately escape.]]
+  },
+  Event_151184_Name = {
+    Text = "Gloomslough"
+  },
+  Event_151185_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151185_Desc = {
+    Text = [[
+You let your soul wander far away.
+At the boundary of the "self," you seem to hear the whisper of the deceased.
+But when you listen carefully, everything disappears.]]
+  },
+  Event_151185_Name = {Text = "Soul's End"},
+  Event_151186_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151186_Desc = {
+    Text = "You notice an unusual hand. It is delicate, fair, and remains calm throughout.\nMore importantly—you recognize it as your own.\nWithout hesitation, you wrench it off forcefully.\nCountless shrill screams echo, and the swamp finally vanishes."
+  },
+  Event_151186_Name = {
+    Text = "Gloomslough"
+  },
+  Event_151187_ChoiceDesc1 = {
+    Text = "[Perceive] Upgrade 1 Relic into the Golden Relic \"(RelicConfig.Arg1)\""
+  },
+  Event_151187_ChoiceDesc2 = {
+    Text = "[Stare] Acquire the Silver Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."
+  },
+  Event_151187_ChoiceDesc3 = {
+    Text = "[Ignore] Receive 25 Black Sigils"
+  },
+  Event_151187_Desc = {
+    Text = "On the streets of Kasalim, the brilliant radiance of a crystal shop draws you in. You stand before the storefront and pick up a crystal shaped like a Silver Core."
+  },
+  Event_151187_Name = {
+    Text = "Secret of the Crystal"
+  },
+  Event_151188_ChoiceDesc1 = {
+    Text = "[Dispel] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 random Command Card, but develop \"(Skill.Arg2)\"."
+  },
+  Event_151188_ChoiceDesc2 = {
+    Text = "[Listen] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards"
+  },
+  Event_151188_ChoiceDesc3 = {
+    Text = "[Leave] Receive 25 Black Sigils"
+  },
+  Event_151188_Desc = {
+    Text = [[
+A butterfly alights gently upon your palm. Its exquisite patterns resemble unblinking eyes, gazing at you in silence.
+Perhaps it seeks to tell you something?]]
+  },
+  Event_151188_Name = {
+    Text = "A Butterfly's Repose"
+  },
+  Event_151189_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151189_Desc = {
+    Text = [[
+"Do not look up. Leave this place."
+You hear the voice of fate. Though you yearn to gaze at the sky, you know she is right.]]
+  },
+  Event_151189_Name = {
+    Text = "Looking Upward"
+  },
+  Event_151190_ChoiceDesc1 = {
+    Text = "[Leave] Acquire the Relic \"(RelicConfig.Arg1),\" but develop the Symptom \"(Skill.Arg2)\"."
+  },
+  Event_151190_Desc = {
+    Text = [[
+Driven by curiosity, you peer into the Shadow Pool.
+The images are submerged in the scarlet liquid, and the sinner covered in black filth bears a face identical to yours.]]
+  },
+  Event_151190_Name = {Text = "Cartomancy"},
+  Event_151191_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151191_Desc = {
+    Text = [[
+You never accept fate. You never accept imprisonment.
+You struggle with all your might. After sacrificing a moth's limb, you finally win your escape...]]
+  },
+  Event_151191_Name = {
+    Text = "The Snare of Fate"
+  },
+  Event_151192_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151192_Desc = {
+    Text = "\"Do you think I haven't tried to sever them? No—resisting desire only makes it stronger!\"\nAs the ropes of desire tighten, cutting into flesh, the voice releases a desperate howl.\n\"I can never be free of them... never!\""
+  },
+  Event_151192_Name = {
+    Text = "Binding Desires"
+  },
+  Event_151193_ChoiceDesc1 = {
+    Text = "[Listen to the Sun] Acquire the Silver Relic \"(RelicConfig.Arg1)\""
+  },
+  Event_151193_ChoiceDesc2 = {
+    Text = "[Leave] Receive 25 Black Sigils"
+  },
+  Event_151193_Desc = {
+    Text = [[
+In the intertwining of reality and Illusion, celestial bodies eternally rotate along their predetermined orbits.
+Countless brushes past have played a strange and eerie symphony...]]
+  },
+  Event_151193_Name = {
+    Text = "Astral Harmonies"
+  },
+  Event_151194_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151194_Desc = {
+    Text = "Important physical evidence should be carefully preserved and handed over to the history department for research and analysis."
+  },
+  Event_151194_Name = {
+    Text = "Cipher-Edict: Part I"
+  },
+  Event_151195_ChoiceDesc1 = {
+    Text = "[Descend Further] Acquire the Silver Relic \"(RelicConfig.Arg1)\""
+  },
+  Event_151195_ChoiceDesc2 = {
+    Text = "[Pull Away] Receive 25 Black Sigils"
+  },
+  Event_151195_Desc = {
+    Text = [[
+"You" invites you deeper.
+In the depths of the spiral, the past and future "you" send you "gifts" from different dimensions.]]
+  },
+  Event_151195_Name = {Text = "Abyss"},
+  Event_151196_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151196_Desc = {
+    Text = "Fickle, cold, and distant."
+  },
+  Event_151196_Name = {
+    Text = "Astral Harmonies"
+  },
+  Event_151197_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151197_Desc = {
+    Text = "You didn't fall for it. You turned around decisively and left."
+  },
+  Event_151197_Name = {
+    Text = "Crawling Fissure"
+  },
+  Event_151198_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151198_Desc = {
+    Text = "You stop the needle, silver shards flashing as they cut into your soft palm. Destruction has yet to arrive, but the shadow beneath your feet is being swallowed by an inky darkness."
+  },
+  Event_151198_Name = {
+    Text = "Beyond the Needle"
+  },
+  Event_151199_ChoiceDesc1 = {Text = "[Withdraw]"},
+  Event_151199_Desc = {
+    Text = [[
+This is merely a Domain.
+What you wish to protect and seek to escape from is a unique reality.]]
+  },
+  Event_151199_Name = {Text = "Abyss"},
+  Event_151200_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151200_Desc = {
+    Text = [[
+The flames curled around ink stains, leaving behind a trail of bloodstains.
+At that moment, you fell on the edge between dream and reality. You saw yourself transformed into a little girl, taking Doresain's hand and dancing with him.
+When you woke up and looked at Doresain again, a heavy sadness overwhelmed your mind.]]
+  },
+  Event_151200_Name = {
+    Text = "Dream Revelation"
+  },
+  Event_151201_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151201_Desc = {
+    Text = [[
+Driven by curiosity, you peer into the Shadow Pool.
+The images are submerged in the scarlet liquid, and the sinner covered in black filth bears a face identical to yours.]]
+  },
+  Event_151201_Name = {Text = "Pawn"},
+  Event_151202_ChoiceDesc1 = {
+    Text = "[Strike One by One] Upgrade a random Silver Relic into the Golden Relic \"(RelicConfig.Arg1)\""
+  },
+  Event_151202_ChoiceDesc2 = {
+    Text = "[Surround the Two] Acquire the Silver Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."
+  },
+  Event_151202_ChoiceDesc3 = {
+    Text = "[Eavesdrop] Receive 25 Black Sigils"
+  },
+  Event_151202_Desc = {
+    Text = [[
+Two Aramite guards are keeping watch over the factory gate.
+One of them idly wanders around, striking up a conversation with the other.
+"Some say Lady Juliette is counting the teams attempting to break through the Storm Wall again."
+"I really hope I don't get selected."]]
+  },
+  Event_151202_Name = {
+    Text = "Idle Gatekeeper"
+  },
+  Event_151202_Tips1 = {
+    Text = "Silver Relic not yet acquired"
+  },
+  Event_151203_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151203_Desc = {
+    Text = [[
+Machines dismantled, truth unveiled.
+The bustling life fades into nothingness, leaving you with the satisfaction of uncovering the truth.]]
+  },
+  Event_151203_Name = {Text = "Oblivion"},
+  Event_151204_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151204_Desc = {
+    Text = "Your fingertips touch the statue, sensing unexpectedly soft indentations. You always assumed it was an illusion."
+  },
+  Event_151204_Name = {
+    Text = "Patchwork Remains"
+  },
+  Event_151205_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151205_Desc = {
+    Text = [[
+You muster the courage to glare back.
+The gigantic eye behind the curtain twists into a hideous grin, and your steadfast resistance shakes and crumbles.]]
+  },
+  Event_151205_Name = {Text = "Magic Eye"},
+  Event_151206_ChoiceDesc1 = {
+    Text = "[Cut Off Hand] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+  },
+  Event_151206_ChoiceDesc2 = {
+    Text = "[Soothe Them] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+  },
+  Event_151206_Desc = {
+    Text = [[
+You swing your blade, cutting them down one by one.
+Blood splatters onto your body, face, and hair, but you remain oblivious.
+Countless hands scream in agony, and the swamp vanishes.
+It takes a week for the cries to stop haunting your nightmares.]]
+  },
+  Event_151206_Name = {
+    Text = "Gloomslough"
+  },
+  Event_151207_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151207_Desc = {
+    Text = [[
+You have no time for sentiment; your sole aim is to save this crumbling world.
+If you must become a star, then be a shooting star.
+Even if you fall, as long as you illuminate the night sky.]]
+  },
+  Event_151207_Name = {Text = "Peek"},
+  Event_151208_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151208_Desc = {
+    Text = [[
+Despite their numbers, the filthy rats possess more courage than strength.
+Intimidated by your resolute stance, they scatter in panic.]]
+  },
+  Event_151208_Name = {
+    Text = "Hungry Rat Pack"
+  },
+  Event_151209_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151209_Desc = {
+    Text = "You know you must keep moving forward, even if you stumble, even if you fall."
+  },
+  Event_151209_Name = {
+    Text = "Flesh Anguish"
+  },
+  Event_151210_ChoiceDesc1 = {
+    Text = "[Descend Further] Engrave the Orison \"(EnchantConfig.Arg1)\" on a random Command Card."
+  },
+  Event_151210_ChoiceDesc2 = {
+    Text = "[Pull Away] Receive 25 Black Sigils"
+  },
+  Event_151210_Desc = {
+    Text = [[
+"You" invites you deeper.
+In the depths of the spiral, the past and future "you" send you "gifts" from different dimensions.]]
+  },
+  Event_151210_Name = {Text = "Abyss"},
+  Event_151211_ChoiceDesc1 = {
+    Text = "[Pick up the photo] Relic Capacity -1, obtain Golden Relic \"(RelicConfig.Arg1)\""
+  },
+  Event_151211_ChoiceDesc2 = {
+    Text = "[Observe it] Relic Capacity -2, obtain Golden Relic \"(RelicConfig.Arg1)\", obtain Silver Relic \"(RelicConfig.Arg2)\""
+  },
+  Event_151211_Desc = {
+    Text = [[
+
+"So, you've recorded everything truthfully."
+"Yes, the truth lies in the film."
+The conversation abruptly stopped, and countless invisible eyes turned toward you, seemingly awaiting your final verdict.]]
+  },
+  Event_151211_Name = {Text = "Pawn"},
+  Event_151212_ChoiceDesc1 = {
+    Text = "[Leave] Develop the Symptom \"(Skill.Arg1)\""
+  },
+  Event_151212_ChoiceDesc2 = {
+    Text = "[Leave] Develop the Symptom \"(Skill.Arg1)\""
+  },
+  Event_151212_ChoiceDesc3 = {
+    Text = "[Leave] Develop the Symptom \"(Skill.Arg1)\""
+  },
+  Event_151212_Desc = {
+    Text = [[
+"No! We refuse this! We crave something more... delectable."
+"Then it shall be... your blood and flesh!"
+A swarm of rats screeches, surging toward you.
+It seems an overflowing good heart can sometimes bring more trouble than relief.]]
+  },
+  Event_151212_Name = {
+    Text = "Hungry Rat Pack"
+  },
+  Event_151213_ChoiceDesc1 = {
+    Text = "[Endure Agony] Increase Max HP by Arg1"
+  },
+  Event_151213_ChoiceDesc2 = {
+    Text = "[Refute Agony] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 random Command Card, but develop \"(Skill.Arg2)\"."
+  },
+  Event_151213_Desc = {
+    Text = [[
+"You never cared for Liz's death. You never cared for anyone."
+"You care only for yourself... everyone around you is merely a tool for your journey toward freedom and peace."
+"Is it not so... Keeper?"
+The Announcer's whisper grates against your ear. Your heart constricts; a sharp agony spreads through your frame with her words...]]
+  },
+  Event_151213_Name = {
+    Text = "Spreading Agony"
+  },
+  Event_151214_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151214_Desc = {
+    Text = [[
+You split into two groups. You and Ramona go left, Ryker goes right, flanking from both sides.
+You signal, and Ramona and Ryker strike simultaneously. The two Aramite guards fall silently.]]
+  },
+  Event_151214_Name = {
+    Text = "Idle Gatekeeper"
+  },
+  Event_151215_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151215_Desc = {
+    Text = "Any resistance or prying into fate is futile. You quietly close your eyes, permitting destiny to take you where you are meant to go."
+  },
+  Event_151215_Name = {
+    Text = "The Snare of Fate"
+  },
+  Event_151216_ChoiceDesc1 = {
+    Text = "[Take Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+  },
+  Event_151216_ChoiceDesc2 = {
+    Text = "[Change Again] Develop the Symptom \"(Skill.Arg1)\" and change the Orison to engrave. (Uses: 1/2)"
+  },
+  Event_151216_Desc = {
+    Text = "You feel a flicker of trepidation before the lens. Perhaps this pose would be better? Or that one?"
+  },
+  Event_151216_Name = {
+    Text = "Snapshots of the Stands"
+  },
+  Event_151217_ChoiceDesc1 = {
+    Text = "[Ignore] Destroy a Command Card, and receive 25 Black Sigils"
+  },
+  Event_151217_ChoiceDesc2 = {
+    Text = "[Read] Duplicate 1 card from the deck, but develop the Symptom \"(Skill.Arg1)\""
+  },
+  Event_151217_Desc = {
+    Text = [[
+Tap, tap, tap... Tap, tap, tap...
+The corner of the bar is deserted; the fax machine rings with a crisp, rhythmic cadence, like a graceful piano sonata.]]
+  },
+  Event_151217_Name = {
+    Text = "Dimensional Telegram"
+  },
+  Event_151218_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151218_Desc = {
+    Text = "The butterfly is unmoved by your gestures.\nIt pursues your palm with a quiet persistence—and only when you raise your arm one final time does it choose to leave.\nA flicker of regret stirs. Perhaps... you should have listened?"
+  },
+  Event_151218_Name = {
+    Text = "A Butterfly's Repose"
+  },
+  Event_151219_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151219_Desc = {
+    Text = [[
+
+"You cannot escape; no one can resist the inner evil."
+Malicious thoughts tear at your nerves, attempting to drag you into the abyss. But the pain only makes your mind feel unprecedented clarity.
+The evil cannot possess you; you will remain yourself.]]
+  },
+  Event_151219_Name = {
+    Text = "Unbidden Thought"
+  },
+  Event_151220_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151220_Desc = {
+    Text = [[
+"Why not?"
+Once you embrace those terrifying thoughts, all difficulties will be easily resolved, and the world will no longer have a paradox called "ethics."]]
+  },
+  Event_151220_Name = {
+    Text = "Unbidden Thought"
+  },
+  Event_151221_ChoiceDesc1 = {
+    Text = "[Ignore It] Acquire a Relic, but develop the Symptom \"(Skill.Arg1)\""
+  },
+  Event_151221_ChoiceDesc2 = {
+    Text = "[Turn Away] Rouse a random Awakener"
+  },
+  Event_151221_Desc = {
+    Text = [[
+Cruel fate crawls beneath the traveler's feet. The path is as clear as a mirror, with a faint cracking sound behind.
+Who crushed the fate underfoot? Is it illusion, a trap, or merely murmurs, deceit...
+Before your eyes, a slowly creeping crack appears.
+<Italic:As if it will sink for the awakening Gnosis.>]]
+  },
+  Event_151221_Name = {
+    Text = "Crawling Fissure"
+  },
+  Event_151222_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151222_Desc = {
+    Text = [[
+The moment you touch the rope of Desire, a sharp pain surges from the depths of your soul.
+Your fear, weakness, hope, and agony surge forth, twisting into a bloodied cord that binds your hands.
+In that instant, you hear a voice cheer with malice.
+"Good-hearted one, you shall be rewarded... and cursed."]]
+  },
+  Event_151222_Name = {
+    Text = "Binding Desires"
+  },
+  Event_151223_ChoiceDesc1 = {
+    Text = "[Discuss with Her] Destroy a Command Card, and receive Arg1 Black Sigils"
+  },
+  Event_151223_ChoiceDesc2 = {
+    Text = "[Remain Silent]"
+  },
+  Event_151223_Desc = {
+    Text = [[
+"What a sorrowful play... Was that poor girl abandoned by the one she cherished, sis?"
+Within that familiar voice, you hear no trace of madness or malice. It is clear and mournful, like a gentle stream through a woodland.
+"The singer, a withered leaf drifting helpless, left to the ravages of fate... What a piteous soul..."
+"Sis, if I were the author... what ending should I write for her?"]]
+  },
+  Event_151223_Name = {
+    Text = "The Play's End"
+  },
+  Event_151224_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151224_Desc = {
+    Text = [[
+You lean in, gazing at it intently.
+A glimmer of light flickers within your eyes, as if seeking to tell you something...]]
+  },
+  Event_151224_Name = {
+    Text = "Secret of the Crystal"
+  },
+  Event_151225_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151225_Desc = {
+    Text = [[
+At your signal, Ryker knocks out the silent Aram guard with a dice, then quietly approaches another guy who is still chattering.
+"Hey, brother, what if that Lady Juliette is a fraud?"
+"I don't know either."
+Ryker grins happily, causing the guard to shiver. Just as he is about to scream, Ryker covers his mouth and nose.]]
+  },
+  Event_151225_Name = {
+    Text = "Idle Gatekeeper"
+  },
+  Event_151226_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151226_Desc = {
+    Text = "Curiosity is kindled. You merge into the throng and raise your head as they do.\nThere is nothing there, yet for reasons unknown, you are loath to look away. You wish to watch like this—to watch forever..."
+  },
+  Event_151226_Name = {
+    Text = "Looking Upward"
+  },
+  Event_151227_ChoiceDesc1 = {
+    Text = "[Take Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+  },
+  Event_151227_ChoiceDesc2 = {
+    Text = "[Change Pose] Develop the Symptom \"(Skill.Arg1)\" and change the Orison to engrave. (Uses: 2/2)"
+  },
+  Event_151227_Desc = {
+    Text = [[
+A lone camera stands upon the stage, its pitch-black lens fixed upon you like the cryptic compound eye crafted by a mechanical deity.
+This theater has been vacant for so long... Welcome! Welcome! Come, take a photo! It's entirely free!
+The camera shrieks with excitement. On this forsaken stage, it is the sole protagonist.]]
+  },
+  Event_151227_Name = {
+    Text = "Snapshots of the Stands"
+  },
+  Event_151228_ChoiceDesc1 = {
+    Text = "[Pick up the photo] Choose 1 Golden Relic to replace with a random Silver Relic and increase Relic Capacity by +2"
+  },
+  Event_151228_ChoiceDesc2 = {
+    Text = "[Observe It] 100% chance to get 25 Black Sigils"
+  },
+  Event_151228_Desc = {
+    Text = [[
+
+"So, you've recorded everything truthfully."
+"Yes, the truth lies in the film."
+The conversation abruptly stopped, and countless invisible eyes turned toward you, seemingly awaiting your final verdict.]]
+  },
+  Event_151228_Name = {Text = "Relic Slot"},
+  Event_151229_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151229_Desc = {
+    Text = "A part of the rage is boiling, but the tears keep flowing toward an unknown past."
+  },
+  Event_151229_Name = {
+    Text = "Styx's Lament"
+  },
+  Event_151230_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151230_Desc = {
+    Text = [[
+"Hey, brother, what if that Juliette is a liar? What do you think we should do?"
+"Don't talk nonsense. Ever since Juliette arrived, everything has been managed in an orderly fashion. If she's a liar, why would she help the Aramites so much?"
+As they chat, Ryker quietly moves into his ambush position, and with a bang, two dice fly out, knocking the two of them to the ground.]]
+  },
+  Event_151230_Name = {
+    Text = "Idle Gatekeeper"
+  },
+  Event_151231_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151231_Desc = {
+    Text = [[
+Unknown actors, perilous steps... what does it matter? Nothing can be worse than fate itself.
+You reach out and step onto the stage. The puppets take your hand, spinning you into a joyous dance.
+You hear the applause.]]
+  },
+  Event_151231_Name = {
+    Text = "Pas de Trois"
+  },
+  Event_151232_ChoiceDesc1 = {
+    Text = "[Move Slowly] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+  },
+  Event_151232_ChoiceDesc2 = {
+    Text = "[Lie Down] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+  },
+  Event_151232_Desc = {
+    Text = [[
+"When encountering swamps, never struggle."
+You keep this survival rule in mind, standing as still as an Easter Island statue.
+Five minutes, ten minutes, an hour... the black mud finally lost patience and disappeared from beneath your feet.]]
+  },
+  Event_151232_Name = {
+    Text = "Gloomslough"
+  },
+  Event_151233_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151233_Desc = {
+    Text = "You lower your head, picking up fragments of plaster, piecing her back together bit by bit. Part of her body gradually takes shape under your hands."
+  },
+  Event_151233_Name = {
+    Text = "Patchwork Remains"
+  },
+  Event_151234_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151234_Desc = {
+    Text = "You force yourself to focus on the immediate crisis, sternly demanding that you ignore the pain."
+  },
+  Event_151234_Name = {
+    Text = "Flesh Anguish"
+  },
+  Event_151235_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151235_Desc = {
+    Text = "A portion of the sorrow is evaporating, yet tears continue to flow endlessly toward the mystical past."
+  },
+  Event_151235_Name = {
+    Text = "Styx's Lament"
+  },
+  Event_151236_ChoiceDesc1 = {
+    Text = "[Leave] Obtain a Silver Relic when fewer than 3 Awakeners are awakened \"(RelicConfig.Arg1)\""
+  },
+  Event_151236_ChoiceDesc2 = {
+    Text = "[Leave] Obtain a Golden Relic when at least 3 Awakeners are awakened\"(RelicConfig.Arg1)\""
+  },
+  Event_151236_Desc = {
+    Text = [[
+You ignore the mark and step forward.
+<Italic:The weight of awakened Gnosis is so heavy>, the mark widens and twists with your steps, as if a hand could reach out from the crack at any moment and drag you into the depths.]]
+  },
+  Event_151236_Name = {
+    Text = "Crawling Fissure"
+  },
+  Event_151237_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151237_Desc = {
+    Text = [[
+Your fingers touch the familiar feel of the Silver Key, the core of all light.
+It embodies your life and destiny.
+Memories flash before your eyes.
+Your choices are now inextricably linked to the world's fate.
+Your destiny is tied to many others.]]
+  },
+  Event_151237_Name = {Text = "Peek"},
+  Event_151238_ChoiceDesc1 = {
+    Text = "[Leave] Receive 25 Black Sigils"
+  },
+  Event_151238_Desc = {
+    Text = "Your coldness leaves the voice's owner feeling regretful, as the water lazily ripples and then returns to stillness."
+  },
+  Event_151238_Name = {
+    Text = "Voices from Beyond"
+  },
+  Event_151239_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151239_Desc = {
+    Text = "The sounds and scripts bore into your mind like a swarming hive. You hold your breath, purging the useless static from your consciousness.\nTo ignore is far more arduous than to read—yet, you have succeeded."
+  },
+  Event_151239_Name = {
+    Text = "Dimensional Telegram"
+  },
+  Event_151240_ChoiceDesc1 = {
+    Text = "[Breath] Acquire the Silver Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."
+  },
+  Event_151240_ChoiceDesc2 = {
+    Text = "[Counterattack] Acquire the Golden Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\" and \"(Skill.Arg3)\"."
+  },
+  Event_151240_ChoiceDesc3 = {
+    Text = "[Struggle] Receive 25 Black Sigils"
+  },
+  Event_151240_Desc = {
+    Text = [[
+Heavy footsteps echo as a group of Committee Agents block your way.
+"Please cooperate with our investigation."
+The cold voice carries a hint of malice.
+With a splash, the calm water is disturbed, and they throw you into the depths.]]
+  },
+  Event_151240_Name = {Text = "Abyssbound"},
+  Event_151241_ChoiceDesc1 = {
+    Text = "[Leave] Acquire the Relic \"(RelicConfig.Arg1),\" but develop the Symptom \"(Skill.Arg2)\"."
+  },
+  Event_151241_Desc = {
+    Text = [[
+"I cannot die! Not yet!"
+The mountain weeps; the mountain wails. In its insatiable greed, it has consumed its own tomorrow.]]
+  },
+  Event_151241_Name = {
+    Text = "Secret of the Mountain"
+  },
+  Event_151242_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151242_Desc = {
+    Text = [[
+With one swift, decisive motion, the hands go limp.
+But you do not miss the final sigh of the other.
+At last, he is free from his endless desires.]]
+  },
+  Event_151242_Name = {
+    Text = "Binding Desires"
+  },
+  Event_151243_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151243_Desc = {
+    Text = [[
+You close your eyes, sensing it with care.
+A glimmer of light flickers within your consciousness, as if seeking to tell you something...]]
+  },
+  Event_151243_Name = {
+    Text = "Secret of the Crystal"
+  },
+  Event_151244_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151244_Desc = {
+    Text = [[
+Driven by curiosity, you peer into the Shadow Pool.
+The images are submerged in the scarlet liquid, and the sinner covered in black filth bears a face identical to yours.]]
+  },
+  Event_151244_Name = {Text = "Relic Slot"},
+  Event_151245_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151245_Desc = {
+    Text = [[
+As the letter disintegrated in the Domain, you heard an urgent exclamation.
+"Keeper, if there is anything uncomfortable, please be sure to let me know.
+As your partner, I will spare no effort to assist you."]]
+  },
+  Event_151245_Name = {Text = "Monologue"},
+  Event_151246_ChoiceDesc1 = {
+    Text = "[Discuss with Her] Destroy a Command Card, and receive Arg1 Black Sigils"
+  },
+  Event_151246_ChoiceDesc2 = {
+    Text = "[Remain Silent]"
+  },
+  Event_151246_Desc = {
+    Text = [[
+"A happy ending is fine, yet such hollow joy can never touch the hearts of the audience..."
+The playwright closes her eyes in contemplation. She is dissatisfied with this conclusion.]]
+  },
+  Event_151246_Name = {
+    Text = "The Play's End"
+  },
+  Event_151247_ChoiceDesc1 = {
+    Text = "[Pick up the photo]"
+  },
+  Event_151247_ChoiceDesc2 = {
+    Text = "[Observe it]"
+  },
+  Event_151247_Desc = {
+    Text = [[
+
+"So, you've recorded everything truthfully."
+"Yes, the truth lies in the film."
+The conversation abruptly stopped, and countless invisible eyes turned toward you, seemingly awaiting your final verdict.]]
+  },
+  Event_151247_Name = {Text = "Cartomancy"},
+  Event_151248_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151248_Desc = {
+    Text = [[
+Machines dismantled, truth unveiled.
+The bustling life fades into nothingness, leaving you with the satisfaction of uncovering the truth.]]
+  },
+  Event_151248_Name = {Text = "Pawn"},
+  Event_151499_ChoiceDesc1 = {
+    Text = "[Receive the Blessing] At battle start, add 1 random \"Protean Fruit\" to your deck."
+  },
+  Event_151499_Desc = {
+    Text = "Temporary event description"
+  },
+  Event_151499_Name = {
+    Text = "Suggested Translation"
   },
   Event_20778_ChoiceDesc1 = {
     Text = "[Leave It to Her] All Awakeners gain Arg1 Aliemus"
@@ -4861,7 +6350,7 @@ Whichever it is, it has nothing to do with your journey.]]
   Event_20781_Desc = {
     Text = [[
 In the distance, it seems that a volcanic cone has erupted, and smoke in the shape of a human rises in the stormy sky.
-But this is Elworth, where there are only endless towering snow mountains and limestone karst caves.
+But this is Elworth, where there are only endless towering snowy mountains and limestone karst caves.
 Have the continuous abnormalities driven you to spiritual confusion?]]
   },
   Event_20781_Name = {
@@ -4943,7 +6432,7 @@ You would never be willing to mortgage your soul for that]]
   Event_22059_Desc = {
     Text = [[
 You hungrily bite into the bleeding scone, the aroma of a peppered heart baked into the dough filling your senses with a familiar scent.
-"Gaining power comes at a cost."
+"Power comes at a cost."
 You drink the last drop of blood.]]
   },
   Event_22059_Name = {
@@ -5238,7 +6727,7 @@ In the intertwining of stars and moon, whispers are ceaseless.
   },
   Event_24254_ChoiceDesc1 = {Text = "[Leave]"},
   Event_24254_Desc = {
-    Text = "The storm of Gnosis surrounds Tulu. You exchange a glance with him and step into the darkness right after him."
+    Text = "The storm of Gnosis surrounds Tulu. You exchange a glance with him and step into the darkness one after another."
   },
   Event_24254_Name = {
     Text = "From the Sea"
@@ -5379,21 +6868,23 @@ A figure emerges in the hazy shadows; you squint but cannot see its face, only h
 "Opportunity knocks but once, don't hesitate!"]]
   },
   Event_35039_Name = {
-    Text = "Producer's Myth"
+    Text = "Producer's Dilemma"
   },
   Event_35103_ChoiceDesc1 = {
-    Text = "[Connect] Recover Arg2 HP [ExDesc1] [ExDesc2]."
+    Text = "[Connect] Recover Arg2 HP; [ExDesc1] [ExDesc2]."
   },
   Event_35103_ChoiceDesc2 = {
     Text = "[Meditate] Rouse an Awakener."
   },
   Event_35103_ChoiceDesc3 = {
-    Text = "[Expel] Destroy up to 3 Symptom cards, and obtain Arg2 Black Sigils."
+    Text = "[Expel] Destroy up to 3 Symptom Cards, and receive Arg2 Black Sigils."
   },
   Event_35103_Desc = {
     Text = "The mist clings heavy as your badge flickers a pale silver glow. The communicator crackles to life. Someone's calling."
   },
-  Event_35103_Name = {Text = "Junction"},
+  Event_35103_Name = {
+    Text = "Contact Point"
+  },
   Event_35103_Tips3 = {
     Text = "You are not currently exhibiting any Symptoms."
   },
@@ -5406,7 +6897,7 @@ A hearty laugh echoed from the other side of the Silver communicator, and they e
 "By the way, make sure to keep this from Ramona."]]
   },
   Event_35165_Name = {
-    Text = "Producer's Myth"
+    Text = "Producer's Dilemma"
   },
   Event_35236_ChoiceDesc1 = {Text = "[Leave]"},
   Event_35236_Desc = {
@@ -5417,10 +6908,10 @@ The expenses incurred by Lotan during the set arrangement, the snacks consumed b
 By the way, what are Casiah's magic spheres?]]
   },
   Event_35236_Name = {
-    Text = "Producer's Myth"
+    Text = "Producer's Dilemma"
   },
   Event_35259_ChoiceDesc1 = {
-    Text = "[Dispel the Illusion] Develop Symptom [ExDesc1][ExDesc2]."
+    Text = "[Dispel the Illusion] Develop Symptom: [ExDesc1][ExDesc2]."
   },
   Event_35259_ChoiceDesc2 = {Text = "[Leave]"},
   Event_35259_Desc = {
@@ -5435,7 +6926,7 @@ Behind the phenomenon of extreme fanaticism, there needs to be a facilitator, an
 "If this is the Keeper's first service request, you only need to pay the cost of three cafeteria curry meals!"]]
   },
   Event_35497_Name = {
-    Text = "Producer's Myth"
+    Text = "Producer's Dilemma"
   },
   Event_35887_ChoiceDesc1 = {
     Text = "[Move Forward]"
@@ -5445,14 +6936,18 @@ Behind the phenomenon of extreme fanaticism, there needs to be a facilitator, an
 You raise the sail, only to find nothing beneath it. When you come to your senses, the sail has already vanished.
 The pure white sail and the faint visage of a girl form a message, reminding you that no matter the journey ahead, you are not alone.]]
   },
-  Event_35887_Name = {Text = "Pale Sails"},
+  Event_35887_Name = {
+    Text = "Pure White Sails"
+  },
   Event_35888_ChoiceDesc1 = {
     Text = "[Raise the Sail]"
   },
   Event_35888_Desc = {
     Text = "There is no wind here, yet a pristine white sailboat stands with its sail proudly raised, anchored on the tranquil blue sea.\nYou vaguely see the face of a young girl, her features blurred, as if viewed through a thin mist or a rippling water surface. Her presence seems isolated from everything around, yet she remains the focal point of this scene.\nThough her image alternates between clarity and obscurity, there is no doubt—you know who she is."
   },
-  Event_35888_Name = {Text = "Pale Sails"},
+  Event_35888_Name = {
+    Text = "Pure White Sails"
+  },
   Event_35894_ChoiceDesc1 = {
     Text = "[Fall Downwards] Receive 35 Black Sigils, develop \"(Skill.Arg2)\" and continue choosing."
   },
@@ -5733,7 +7228,7 @@ However, the lingering sense of loss and confusion feels genuine.]]
   },
   Event_35919_ChoiceDesc1 = {Text = "[Leave]"},
   Event_35919_Desc = {
-    Text = "The instant your fingertips make contact, a complex sensation surges—both scorching and freezing.\nThe souls forgotten by the world howl, seeking eternity."
+    Text = "The instant your fingertips make contact, a complex sensation surges—both scorching and freezing.\nThe souls forgotten by the world are howling, seeking eternity."
   },
   Event_35919_Name = {
     Text = "Mithril Monument"
@@ -5963,7 +7458,7 @@ Several cat-like shadows flit indistinctly along the cold hull.]]
     Text = "Sona-Nyl's Master"
   },
   Event_36726_ChoiceDesc1 = {
-    Text = "[Detour] Destroy a Command Card and receive Arg1 Black Sigils."
+    Text = "[Detour] Destroy a Command Card and receive Arg1 Black Sigils"
   },
   Event_36726_ChoiceDesc2 = {
     Text = "[Ask Why It Sank] Duplicate a Command Card, but develop the Symptom \"(Skill.Arg1)\"."
@@ -6070,7 +7565,7 @@ But they will not affect your will, absolutely not.]]
     Text = "From the Sea"
   },
   Event_36738_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+    Text = "[Pick Up the Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
   },
   Event_36738_Desc = {
     Text = [[
@@ -6213,7 +7708,7 @@ You don't know.]]
     Text = "From the Sea"
   },
   Event_36752_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+    Text = "[Pick Up the Photo] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
   },
   Event_36752_ChoiceDesc2 = {
     Text = "[Check Film] Develop the Symptom \"(Skill.Arg1)\" and change the Orison to engrave. (Uses: 1/2)"
@@ -6302,14 +7797,12 @@ You turn your head toward the direction pointed out by Aurita, and the pathways 
     Text = "[Secure Funding] Obtain Arg1 Black Sigils"
   },
   Event_37983_ChoiceDesc2 = {
-    Text = "[Secure Funding] Obtain Arg1 Black Sigils [ExDesc1]."
+    Text = "[Secure Funding] Obtain Arg1 Black Sigils; [ExDesc1]."
   },
   Event_37983_Desc = {
     Text = "\"No lord will leave a mysterious guest unwatched, let alone a monk.\"\nThe queen sat high on her Throne, a flicker of tyranny in her eyes.\n\"Prove your usefulness, or else...\"\nUsefulness? You glance at the barren land outside the window, a thought suddenly arises: perhaps using your economic Knowledge to help Wanda manage the estate?\nYou strain to recall your studies—in Mythag, economics was just a minor elective...\nPatience running out. The queen yawns.\n\"Disappointing. Execute—\"\nJust as the guillotine drops, the spirits of Adam Smith, Malthus, David Ricardo, and other great predecessors descend into your mind.\nDivision of labor! Taxation! Population, damn population!\nYou may remember..."
   },
-  Event_37983_Name = {
-    Text = "Secret Order"
-  },
+  Event_37983_Name = {Text = "Proxy Code"},
   Event_37984_ChoiceDesc1 = {Text = "[Leave]"},
   Event_37984_Desc = {
     Text = [[
@@ -6317,9 +7810,7 @@ You reluctantly present the decree.
 The queen glances over it and gives a cold smile:
 "If it proves useless, you know what will happen."]]
   },
-  Event_37984_Name = {
-    Text = "Secret Order"
-  },
+  Event_37984_Name = {Text = "Proxy Code"},
   Event_37985_ChoiceDesc1 = {
     Text = "[Propose Decree] Acquire the Silver Relic \"(RelicConfig.Arg1)\""
   },
@@ -6337,22 +7828,22 @@ The queen rested her chin on one hand, casually looking at you.
 Whether she admits it or not, she is indeed curious about this.
 "Now then, tell me your plan, great reformer."]]
   },
-  Event_37985_Name = {
-    Text = "Secret Order"
-  },
+  Event_37985_Name = {Text = "Proxy Code"},
   Event_38700_ChoiceDesc1 = {
-    Text = "[Connect] Recover Arg2 HP [ExDesc1]."
+    Text = "[Connect] Recover Arg2 HP; [ExDesc1]."
   },
   Event_38700_ChoiceDesc2 = {
     Text = "[Meditate] Rouse an Awakener."
   },
   Event_38700_ChoiceDesc3 = {
-    Text = "[Expel] Destroy up to 3 Symptom cards, and obtain Arg2 Black Sigils."
+    Text = "[Expel] Destroy up to 3 Symptom Cards, and receive Arg2 Black Sigils."
   },
   Event_38700_Desc = {
     Text = "The mist clings heavy as your badge flickers a pale silver glow. The communicator crackles to life. Someone's calling."
   },
-  Event_38700_Name = {Text = "Junction"},
+  Event_38700_Name = {
+    Text = "Contact Point"
+  },
   Event_38700_Tips3 = {
     Text = "You are not currently exhibiting any Symptoms."
   },
@@ -6384,9 +7875,7 @@ The queen rested her chin on one hand, casually looking at you.
 Whether she admits it or not, she is indeed curious about this.
 "Now then, tell me your plan, great reformer."]]
   },
-  Event_38715_Name = {
-    Text = "Secret Order"
-  },
+  Event_38715_Name = {Text = "Proxy Code"},
   Event_40452_ChoiceDesc1 = {
     Text = "[Ask Identity] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
   },
@@ -6454,7 +7943,7 @@ You ignore the prisoner's pleas and walk away.]]
   },
   Event_40457_Name = {Text = "Prisoner"},
   Event_40458_ChoiceDesc1 = {
-    Text = "[Tear Letter] Transform a Relic into the Cursed Relic \"(RelicConfig.Arg1)\""
+    Text = "[Tear the Letter] Transform a Relic into the Cursed Relic \"(RelicConfig.Arg1)\""
   },
   Event_40458_ChoiceDesc2 = {
     Text = "[Ignore the Letter] Acquire the Silver Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."
@@ -6546,7 +8035,7 @@ You gather the ashes.]]
     Text = "Guilt And Forgiveness"
   },
   Event_44395_ChoiceDesc1 = {
-    Text = "[Want for the Worldly] Receive Arg1 Black Sigils. The Bishop takes a Symptom, if you have one."
+    Text = "[Want for the Worldly] Receive Arg1 Black Sigils The Bishop takes a Symptom, if you have one."
   },
   Event_44395_ChoiceDesc2 = {
     Text = "[Want for Blood] The Bishop takes 2 Symptoms. Engrave the Orison \"(EnchantConfig.Arg1)\"."
@@ -6612,7 +8101,7 @@ You know what awaits it. An absurd life is about to unfold, and you are the only
     Text = "[Leave] Look for Searchlight"
   },
   Event_44445_ChoiceDesc2 = {
-    Text = "[Break into Mist] Lose Arg2 HP"
+    Text = "[Enter the Mist] Lose Arg2 HP"
   },
   Event_44445_ChoiceDesc3 = {
     Text = "[Discard Extraneous Items] Lose 5 Black Sigils and add 1 \"Insight\" to the deck."
@@ -6622,7 +8111,7 @@ You know what awaits it. An absurd life is about to unfold, and you are the only
 Ahead lies a thick black fog; entering rashly will bring disaster.
 Perhaps you should find a "Searchlight" to disperse the fog.]]
   },
-  Event_44445_Name = {Text = "Unknown"},
+  Event_44445_Name = {Text = "???"},
   Event_44469_ChoiceDesc1 = {
     Text = "[Want for Caro] The Bishop takes 4 Symptoms. Acquire 1 out of 3 Golden Relics+."
   },
@@ -6785,9 +8274,9 @@ The bishop drew his soul from deep within his chest. The gentle light merged int
   },
   Event_46144_Desc = {
     Text = [[
-The hazy figure gradually becomes clear, and it is neither a Dissolute nor signs of Cataclysm, but a wingless, normal-looking Clementine.
-"What a coincidence, are you here to enjoy the moonlight too?" she says with a smile, and you feel a wave of dizziness. "On misty nights, do stay cautious.
-Those little ones here don't seem very well-behaved."]]
+The hazy figure gradually becomes clear; neither a Dissolute nor signs of Cataclysm, but a wingless, entirely ordinary Clementine.
+"What a coincidence, are you here to enjoy the moonlight too?" she says with a smile, and you feel a wave of dizziness. "On misty nights, do stay cautious."
+"The little ones here aren't terribly well-behaved."]]
   },
   Event_46144_Name = {
     Text = "Mist-Shrouded Figure"
@@ -6921,7 +8410,7 @@ This is a new form of therapy that brings unreserved, completely naked conscious
 So, how about it? Do you want to give it a try?"]]
   },
   Event_47463_Name = {
-    Text = "\"Hypnosis Snake\""
+    Text = "\"Hypnotic Snake\""
   },
   Event_47464_ChoiceDesc1 = {
     Text = "[Shining Memory] [ExDesc1][ExDesc2]"
@@ -6985,7 +8474,7 @@ In the darkness, a soft voice whispers.]]
     Text = "Before going into hypnosis, the doctor said:\n\"Don't open your eyes without my permission.\"\nSo she kept her eyes shut, inhaling... exhaling...\nHalf-asleep, she seemed to hear a \"hiss\" sound.\nThen she felt the gaze of cold eyes—\nSomething was watching her.\nShould she sneak a peek?"
   },
   Event_47848_Name = {
-    Text = "\"Hypnosis Snake\""
+    Text = "\"Hypnotic Snake\""
   },
   Event_47876_ChoiceDesc1 = {Text = "[Leave]"},
   Event_47876_Desc = {
@@ -7065,14 +8554,14 @@ The Doctor, at some point, had moved his face closer, his cobalt-yellow eyes gle
 "Tell me, what did you just see?"]]
   },
   Event_47900_Name = {
-    Text = "\"Hypnosis Snake\""
+    Text = "\"Hypnotic Snake\""
   },
   Event_47901_ChoiceDesc1 = {Text = "[Leave]"},
   Event_47901_Desc = {
     Text = "She opened her eyes.\nIn the hazy interplay of light and shadow, she seemed to see a tranquil white serpent coiled in the darkness, moving slowly.\nOh, and its eyes—\nPure, unblemished gold.\nNo sorrow, no joy, no judgment,\nEnough to wake a dormouse from a midsummer nightmare."
   },
   Event_47901_Name = {
-    Text = "\"Hypnosis Snake\""
+    Text = "\"Hypnotic Snake\""
   },
   Event_47909_ChoiceDesc1 = {Text = "[Leave]"},
   Event_47909_Desc = {
@@ -7083,7 +8572,7 @@ A faint golden flash flickered within the light, as if warning her of her transg
 She didn't dare to look any further.]]
   },
   Event_47909_Name = {
-    Text = "\"Hypnosis Snake\""
+    Text = "\"Hypnotic Snake\""
   },
   Event_47910_ChoiceDesc1 = {Text = "[Leave]"},
   Event_47910_Desc = {
@@ -7094,7 +8583,7 @@ After a while, everything returned to normal.
 As if nothing had happened.]]
   },
   Event_47910_Name = {
-    Text = "\"Hypnosis Snake\""
+    Text = "\"Hypnotic Snake\""
   },
   Event_47911_ChoiceDesc1 = {Text = "[Leave]"},
   Event_47911_Desc = {
@@ -7108,7 +8597,7 @@ The doctor said nothing further, the faintest hint of a smile appearing at the c
 "Thank you."]]
   },
   Event_47911_Name = {
-    Text = "\"Hypnosis Snake\""
+    Text = "\"Hypnotic Snake\""
   },
   Event_47912_ChoiceDesc1 = {Text = "[Leave]"},
   Event_47912_Desc = {
@@ -7121,7 +8610,7 @@ And...
 It appears fatigued, as if it has just awakened from a millennium of hibernation.]]
   },
   Event_47912_Name = {
-    Text = "\"Hypnosis Snake\""
+    Text = "\"Hypnotic Snake\""
   },
   Event_47992_ChoiceDesc1 = {
     Text = "[Connect] Recover Arg2 HP."
@@ -7130,12 +8619,14 @@ It appears fatigued, as if it has just awakened from a millennium of hibernation
     Text = "[Meditate] Rouse an Awakener."
   },
   Event_47992_ChoiceDesc3 = {
-    Text = "[Expel] Destroy up to 3 Symptom cards, and receive Arg2 Black Sigils."
+    Text = "[Expel] Destroy up to 3 Symptom Cards, and receive Arg2 Black Sigils."
   },
   Event_47992_Desc = {
     Text = "The mist clings heavy as your badge flickers a pale silver glow. The communicator crackles to life. Someone's calling."
   },
-  Event_47992_Name = {Text = "Junction"},
+  Event_47992_Name = {
+    Text = "Contact Point"
+  },
   Event_47992_Tips3 = {
     Text = "You are not currently exhibiting any Symptoms."
   },
@@ -7146,7 +8637,9 @@ It appears fatigued, as if it has just awakened from a millennium of hibernation
   Event_47993_Desc = {
     Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_47993_Name = {Text = "Junction"},
+  Event_47993_Name = {
+    Text = "Contact Point"
+  },
   Event_48225_ChoiceDesc1 = {Text = "[Leave]"},
   Event_48225_Desc = {
     Text = [[
@@ -7724,7 +9217,7 @@ As  these words are spoken, the searing sun high above closes its eye.]]
   },
   Event_50031_Name = {Text = "Lost Shoal"},
   Event_50064_ChoiceDesc1 = {
-    Text = "[Cut the Red Ribbon] Destroy a Command Card and receive Arg1 Black Sigils."
+    Text = "[Cut the Red Ribbon] Destroy a Command Card and receive Arg1 Black Sigils"
   },
   Event_50064_ChoiceDesc2 = {
     Text = "[Resist] Duplicate a Command Card, but develop the Symptom \"(Skill.Arg1)\"."
@@ -8270,10 +9763,10 @@ In the ocean, you glimpsed the outline of the Divine Realm.]]
     Text = "Ocean's Roar"
   },
   Event_52384_ChoiceDesc1 = {
-    Text = "[Devout Prayer] Destroy all Basic Symptom cards in your deck. Receive that many plus 2 random \"Divine Realm's Illusion\" cards."
+    Text = "[Devout Prayer] Destroy all Basic Symptom Cards in your deck. Receive that many plus 2 random \"Divine Realm's Illusion\" cards."
   },
   Event_52384_ChoiceDesc2 = {
-    Text = "[Devout Prayer] Destroy all Basic Symptom cards in your deck. Receive that many plus 2 random \"Divine Realm's Illusion\" cards."
+    Text = "[Devout Prayer] Destroy all Basic Symptom Cards in your deck. Receive that many plus 2 random \"Divine Realm's Illusion\" cards."
   },
   Event_52384_Desc = {
     Text = [[
@@ -8288,7 +9781,9 @@ You are only one step away from the Divine Realm.]]
   Event_53140_Desc = {
     Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_53140_Name = {Text = "Junction"},
+  Event_53140_Name = {
+    Text = "Contact Point"
+  },
   Event_53141_ChoiceDesc1 = {
     Text = "[Connect] Recover Arg2 HP."
   },
@@ -8296,7 +9791,7 @@ You are only one step away from the Divine Realm.]]
     Text = "[Meditate] Rouse an Awakener."
   },
   Event_53141_ChoiceDesc3 = {
-    Text = "[Expel] Destroy up to 3 Symptom cards, and obtain Arg2 Black Sigils."
+    Text = "[Expel] Destroy up to 3 Symptom Cards, and receive Arg2 Black Sigils."
   },
   Event_53141_ChoiceDesc4 = {
     Text = "[Fall into Madness] Rouse 2 random Awakeners, but develop a random Symptom."
@@ -8307,7 +9802,9 @@ You are only one step away from the Divine Realm.]]
   Event_53141_Desc = {
     Text = "The mist clings heavy as your badge flickers a pale silver glow. The communicator crackles to life. Someone's calling."
   },
-  Event_53141_Name = {Text = "Junction"},
+  Event_53141_Name = {
+    Text = "Contact Point"
+  },
   Event_53141_Tips3 = {
     Text = "You are not currently exhibiting any Symptoms."
   },
@@ -8315,14 +9812,18 @@ You are only one step away from the Divine Realm.]]
   Event_53142_Desc = {
     Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_53142_Name = {Text = "Junction"},
+  Event_53142_Name = {
+    Text = "Contact Point"
+  },
   Event_53143_ChoiceDesc1 = {Text = "[Leave]"},
   Event_53143_Desc = {
     Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_53143_Name = {Text = "Junction"},
+  Event_53143_Name = {
+    Text = "Contact Point"
+  },
   Event_53147_ChoiceDesc1 = {
-    Text = "[Expel] Destroy up to 3 Symptom cards, and obtain Arg2 Black Sigils."
+    Text = "[Expel] Destroy up to 3 Symptom Cards, and receive Arg2 Black Sigils."
   },
   Event_53147_ChoiceDesc2 = {
     Text = "[Fall into Madness] Rouse 2 random Awakeners, but develop a random Symptom."
@@ -8330,7 +9831,9 @@ You are only one step away from the Divine Realm.]]
   Event_53147_Desc = {
     Text = "The mist clings heavy as your badge flickers a pale silver glow. The communicator crackles to life. Someone's calling."
   },
-  Event_53147_Name = {Text = "Junction"},
+  Event_53147_Name = {
+    Text = "Contact Point"
+  },
   Event_53147_Tips1 = {
     Text = "You are not currently exhibiting any Symptoms."
   },
@@ -8340,56 +9843,58 @@ You are only one step away from the Divine Realm.]]
 You establish the connection. A voice, both maddening and intoxicating, comes through the device.
 "Remember this: it is a blessing from the Divine Realm."]]
   },
-  Event_53148_Name = {Text = "Junction"},
+  Event_53148_Name = {
+    Text = "Contact Point"
+  },
   Event_55782_ChoiceDesc1 = {
-    Text = "[Cut Through Thorns] Compose Arg1 Imagery \"(Skill.Arg2)\". Next battle, enemies have +30% HP and deal +15% DMG."
+    Text = "[Cut Through the Thorns] Gain Arg1 Imagery \"(Skill.Arg2)\". In the next battle, enemies gain +30% Max HP and +15% DMG."
   },
   Event_55782_ChoiceDesc2 = {
-    Text = "[Cut Through Thorns] Compose Arg1 Imagery \"(Skill.Arg2)\". Next battle, enemies have +30% HP and deal +15% DMG."
+    Text = "[Cut Through the Thorns] Gain Arg1 Imagery \"(Skill.Arg2)\". In the next battle, enemies gain +30% Max HP and +15% DMG."
   },
   Event_55782_ChoiceDesc3 = {
-    Text = "[Part the Thorns] Compose Arg1 Imagery \"(Skill.Arg2),\" but develop the Symptom \"(Skill.Arg3)\"."
+    Text = "[Part the Thorns] Add Arg1 Imagery \"(Skill.Arg2)\" to your deck, but develop \"(Skill.Arg3)\"."
   },
   Event_55782_ChoiceDesc4 = {
-    Text = "[Part the Thorns] Compose Arg1 Imagery \"(Skill.Arg2),\" but develop the Symptom \"(Skill.Arg3)\"."
+    Text = "[Part the Thorns] Add Arg1 Imagery \"(Skill.Arg2)\" to your deck, but develop \"(Skill.Arg3)\"."
   },
   Event_55782_ChoiceDesc5 = {
-    Text = "[Leave the Thorns] \"Horla's Pen and Ink\" gains <plural value=\"Arg1\" singular=\"stack\" plural=\"stacks\"> of \"Ink\"."
+    Text = "[Leave the Thorns] \"Horla's Pen and Ink\" gains Arg1 stacks of \"Ink\"."
   },
   Event_55782_Desc = {
     Text = [[
-Something touched your heartstrings. You stopped and gazed at the corner of the garden. Beneath the stacks of thorns, a light flickers, struggling to break free.
-What is it? A butterfly? A bird? You move closer to it.]]
+Something stirs your heartstrings. You pause, casting your gaze toward a tangled corner of the garden. Beneath heavy stacks of thorns, a glimmer of light dances, struggling to break free from its bonds.
+What is it? A butterfly? A bird? You draw closer.]]
   },
   Event_55782_Name = {
-    Text = "Muse's Blessing"
+    Text = "The Muse's Favor"
   },
   Event_55782_Tips1 = {
-    Text = "The enemies in the next battle have been enhanced and cannot be chosen again."
+    Text = "Enemies in the next battle have already been enhanced. This option is no longer available."
   },
   Event_55783_ChoiceDesc1 = {
-    Text = "[Create Offering] Choose 3 \"Imagery\" cards and let Horla compose an \"Verse\" for you."
+    Text = "[Compose a Verse] Select 3 Imagery cards to have Horla compose a \"Verse\" for you."
   },
   Event_55783_ChoiceDesc2 = {Text = "[Leave]"},
   Event_55783_Desc = {
     Text = [[
-You come to a beautiful greenhouse and look inside through the window, but see nothing.
-A gust of wind blows, stirring the petals and leaves inside. Amidst the flowers and leaves, you see a girl's figure.
-"Ah! A guest in the garden!" The girl looks at you with surprise and nervousness. "Sorry, Colette is out... I don't know the prices of these flowers..."
-The girl suddenly stops, approaches you, and examines you closely. "Ah, dear guest, I sense poetic imagery in you... Perhaps we can create a poem together?"]]
+You arrive before a beautiful greenhouse. You peer through the glass, but see nothing within.
+A sudden breeze stirs, sweeping up petals and fallen leaves inside, sending them dancing and gathering in the air. Amidst the flurry of flora, the silhouette of a young girl appears.
+"Ah! A... a guest in the garden!" she exclaims, looking at you with a mix of delight and apprehension. "I'm sorry, Colette is out... If you're here to buy flowers, I'm not quite sure of their prices..."
+She pauses abruptly, stepping closer to study you. "Ah, traveler... I sense the imagery of poetry within you. Perhaps... we could compose a verse together?"]]
   },
   Event_55783_Name = {
-    Text = "Spring's Gift"
+    Text = "Gift of Spring"
   },
   Event_55783_Tips1 = {
-    Text = "Insufficient \"Imagery\" cards. At least 3 are required."
+    Text = "Fewer than 3 Imagery cards; cannot compose."
   },
   Event_55799_ChoiceDesc1 = {Text = "[Leave]"},
   Event_55799_Desc = {
-    Text = "The living thorns seem restless, but these costs are trivial— at that light spark, you hear the Muse's call."
+    Text = "The animate thorns seem to stir restlessly, but such costs are trivial—within that dancing light, you hear the call of the Muse."
   },
   Event_55799_Name = {
-    Text = "Muse's Blessing"
+    Text = "The Muse's Favor"
   },
   Event_55819_ChoiceDesc1 = {
     Text = "[Follow the Body's Memory] Skip the battle and claim instant victory, but lose Arg1 HP."
@@ -8405,97 +9910,105 @@ The girl suddenly stops, approaches you, and examines you closely. "Ah, dear gue
   },
   Event_55997_ChoiceDesc1 = {Text = "[Leave]"},
   Event_55997_Desc = {
-    Text = "You selected a few from the gathered images and handed them to the girl.\n\"Such beautiful imagery! Esteemed guest, please wait a moment... Here. This is an offering unique to spring, exclusively for you!\"\nA poem materialized in your hand, like a flower blooming just for you.\nYou wanted to thank the girl, but when you looked up, her figure had already vanished. In the desolate greenhouse, only withered flowers and leaves remained.\n—The ashes left after spring's blaze."
+    Text = "From the imageries you gathered, you select a few and place them in her hands.\n\"What exquisite imagery! Dear guest, please wait... Here. A gift from spring—a verse written just for you!\"\nA poem materializes in your hands, blooming like a flower meant solely for you.\nYou turn to thank the girl, but when you look up, her figure has already vanished. Inside the desolate greenhouse, only withered petals and dry leaves litter the floor.\n—The ashes left behind once spring has burned away."
   },
   Event_55997_Name = {
-    Text = "Spring's Gift"
+    Text = "Gift of Spring"
   },
   Event_55999_ChoiceDesc1 = {Text = "[Leave]"},
   Event_55999_Desc = {
-    Text = "Thick thorns make you hesitate. You leave the light spot, but the brief gaze still fills your heart with new inspiration— at that spot, you hear the muse's call."
+    Text = "The dense thicket of thorns makes you hesitate. You turn away from the light, yet even that fleeting glance has filled your mind with new inspiration—within that dancing light, you hear the call of the Muse."
   },
   Event_55999_Name = {
-    Text = "Muse's Blessing"
+    Text = "The Muse's Favor"
   },
   Event_56000_ChoiceDesc1 = {Text = "[Leave]"},
   Event_56000_Desc = {
-    Text = "You push aside the thorns with your hand, sustaining minor injuries, but the cost is negligible—at that light spot, you hear the Muse's call."
+    Text = "You part the thorns with your bare hands, sustaining some cuts in the process. Yet, the price is trivial—within that dancing light, you hear the call of the Muse."
   },
   Event_56000_Name = {
-    Text = "Muse's Blessing"
+    Text = "The Muse's Favor"
   },
   Event_56024_ChoiceDesc1 = {Text = "[Leave]"},
   Event_56024_Desc = {
     Text = [[
-Not enough... You continue towards the light. The thorns are provoked, revealing their sharp points. But it's all worth it.
-The light disperses from your palm, and amidst the glowing screen, you clearly feel Muzus' blessing.]]
+It is not enough... You draw closer to the light. Incensed, the thorns bare their sharp needles at you, but it is all worth it.
+The spark of light disperses from your palm, and amidst a shimmering shroud of radiance, you clearly feel the Muse's favor.]]
   },
   Event_56024_Name = {
-    Text = "Muse's Blessing"
+    Text = "The Muse's Favor"
   },
   Event_56025_ChoiceDesc1 = {
-    Text = "[Approach Light Points] Upgrade an Imagery card. Next battle, enemies have +30% HP and deal +15% DMG."
+    Text = "[Approach the Light] Upgrade 1 Imagery card. In the next battle, enemies gain an additional +30% Max HP and +15% DMG."
   },
   Event_56025_ChoiceDesc2 = {Text = "[Leave]"},
   Event_56025_Desc = {
-    Text = "You used your tools to cut through the thorns. The living thorns seemed restless, but the cost was negligible— at that bright spot, you heard the Muse's call."
+    Text = "Using your tools, you hack through the brambles. The animate thorns stir restlessly, but such costs are trivial—within that dancing light, you hear the call of the Muse."
   },
   Event_56025_Name = {
-    Text = "Muse's Blessing"
+    Text = "The Muse's Favor"
   },
   Event_56146_ChoiceDesc1 = {Text = "[Leave]"},
   Event_56146_Desc = {
     Text = [[
-Not enough... You move closer to the light. Sharp thorns pierce your hand, causing blood to flow endlessly. But it's worth it.
-The light disperses from your palm, and amidst the glowing screen, you clearly feel Muzus' blessing.]]
+It is not enough... You press further toward the light. The razor-sharp thorns tear into hands, leaving you bleeding freely. But it is all worth it.
+The spark of light disperses from your palm, and amidst a shimmering shroud of radiance, you clearly feel the Muse's favor.]]
   },
   Event_56146_Name = {
-    Text = "Muse's Blessing"
+    Text = "The Muse's Favor"
   },
   Event_56147_ChoiceDesc1 = {
-    Text = "[Creative Impulse] All Awakeners lose all Aliemus. Choose 3 Imagery cards and let Horla create an \"Offering\" for you."
+    Text = "[Creative Impulse] All Awakeners lose all Aliemus. Select 3 Imagery cards to have Horla compose a \"Verse\" for you."
   },
   Event_56147_ChoiceDesc2 = {Text = "[Leave]"},
   Event_56147_Desc = {
     Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_56147_Name = {Text = "Junction"},
+  Event_56147_Name = {
+    Text = "Contact Point"
+  },
   Event_56147_Tips1 = {
-    Text = "Insufficient Imagery. At least 3 are required."
+    Text = "Fewer than 3 Imagery cards; cannot compose."
   },
   Event_56148_ChoiceDesc1 = {Text = "[Leave]"},
   Event_56148_Desc = {
     Text = "The silver light on the emblem stirs your emotions. Following the guidance of your heart, you throw what you have into the thorns. The light beneath begins to shine— in that light, you gain new inspiration."
   },
-  Event_56148_Name = {Text = "Junction"},
+  Event_56148_Name = {
+    Text = "Contact Point"
+  },
   Event_56149_ChoiceDesc1 = {
-    Text = "[Approach Light Points] Upgrade an Imagery card, but reduce your Max HP by 10%."
+    Text = "[Approach the Light] Lose 10% Max HP to upgrade 1 Imagery card."
   },
   Event_56149_ChoiceDesc2 = {Text = "[Leave]"},
   Event_56149_Desc = {
-    Text = "You push aside the thorns with your hand, sustaining minor injuries, but the cost is negligible—at that light spot, you hear the Muse's call."
+    Text = "You part the thorns with your bare hands, sustaining some cuts in the process. Yet, the price is trivial—within that dancing light, you hear the call of the Muse."
   },
   Event_56149_Name = {
-    Text = "Muse's Blessing"
+    Text = "The Muse's Favor"
   },
   Event_56149_Tips1 = {
-    Text = "That Imagery can't be upgraded."
+    Text = "No upgradable Imagery cards available."
   },
   Event_56150_ChoiceDesc1 = {Text = "[Leave]"},
   Event_56150_Desc = {
-    Text = "The silver light on the emblem stirs your emotions. You feel a strong urge to record the poem in your mind."
+    Text = "The silver shimmer of the school emblem stirs something deep within you. Swept up in a sudden, intense urge, you begin to pen down the verses taking shape in your mind."
   },
-  Event_56150_Name = {Text = "Junction"},
+  Event_56150_Name = {
+    Text = "Contact Point"
+  },
   Event_56151_ChoiceDesc1 = {
-    Text = "[New Inspiration] Destroy an Imagery card, and upgrade a random Imagery card."
+    Text = "[New Inspiration] Remove 1 Imagery card to upgrade a random Imagery card."
   },
   Event_56151_ChoiceDesc2 = {Text = "[Leave]"},
   Event_56151_Desc = {
     Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_56151_Name = {Text = "Junction"},
+  Event_56151_Name = {
+    Text = "Contact Point"
+  },
   Event_56151_Tips1 = {
-    Text = "Insufficient Imagery"
+    Text = "No Imagery cards currently in deck."
   },
   Event_57738_ChoiceDesc1 = {
     Text = "[Forceful Entry] Increase all Awakeners' Aliemus by 30, but add two \"(Skill.Arg1)\" cards to the deck."
@@ -8512,7 +10025,7 @@ You peek out from the blind spot at the corner. The Committee Agents are watchin
 Memories of past training flash through your mind, and you quickly come up with a way to deal with the enemies blocking your path.]]
   },
   Event_57738_Name = {
-    Text = "Committee Agents"
+    Text = "Committee Agent"
   },
   Event_57738_Tips3 = {
     Text = "No Awakeners have Aliemus."
@@ -8520,8 +10033,8 @@ Memories of past training flash through your mind, and you quickly come up with 
   Event_57739_ChoiceDesc1 = {Text = "[Leave]"},
   Event_57739_Desc = {
     Text = [[
-You observed carefully. The Committee's Agents blocked your path, diligently monitoring the area.
-Facing numerous enemies, you couldn't fight them.
+You observe carefully. The Committee Agents are blocking your path, diligently monitoring the area.
+Faced with numerous enemies, you are no match for them.
 Advance or retreat?]]
   },
   Event_57739_Name = {
@@ -8554,7 +10067,7 @@ Advance or retreat?]]
     Text = "Entrance Ceremony"
   },
   Event_59527_ChoiceDesc1 = {
-    Text = "Choose a card to comprehend \"Lex Nous\" Orison. \"Lex Nous\": After playing, draw 2 cards; their Arithmetica Cost reduces the actual Arithmetica Cost of Orison cards, and it only takes effect once per battle."
+    Text = "Choose a card to comprehend \"Lex Nous\" Orison. \"Lex Nous\": After playing, draw 2 cards; the drawn cards' Arithmetica Cost will be reduced by te Orisoned card's Arithmetica Cost. Only takes effect once per turn."
   },
   Event_59527_Desc = {
     Text = [[
@@ -9163,9 +10676,7 @@ If this is a necessary trial, then you shall become the most ruthless executione
   Event_59611_Name = {
     Text = "Shadows of the Past"
   },
-  Event_59612_ChoiceDesc1 = {
-    Text = "[Leave] Receive 25 Black Sigils"
-  },
+  Event_59612_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59612_Desc = {
     Text = [[
 Its soft fur and clear eyes naturally inspire trust.
@@ -9515,7 +11026,7 @@ You look down and see the star still glowing in your stomach.]]
     Text = "Wishing Star"
   },
   Event_59641_ChoiceDesc1 = {
-    Text = "[Struggle Forward] Destroy a Command Card and receive Arg1 Black Sigils."
+    Text = "[Struggle Forward] Destroy a Command Card and receive Arg1 Black Sigils"
   },
   Event_59641_ChoiceDesc2 = {
     Text = "[Snap the Thread] Duplicate a Command Card, but develop the Symptom \"(Skill.Arg1)\"."
@@ -9627,7 +11138,7 @@ Time is running out, so you choose the most direct approach and break through th
 As for the increased enemy alertness, it is not a concern.]]
   },
   Event_60944_Name = {
-    Text = "Committee Agents"
+    Text = "Committee Agent"
   },
   Event_60945_ChoiceDesc1 = {Text = "[Leave]"},
   Event_60945_Desc = {
@@ -9636,7 +11147,7 @@ Before the agent can react, you circle behind and seize his weapon. Before reinf
 Sadly, the word is out, and the next enemies will be more prepared. Be ready.]]
   },
   Event_60945_Name = {
-    Text = "Committee Agents"
+    Text = "Committee Agent"
   },
   Event_60946_ChoiceDesc1 = {Text = "[Leave]"},
   Event_60946_Desc = {
@@ -9645,7 +11156,7 @@ The agent is drawn by a whistle, approaching your hiding spot. As he gets close,
 A perfect ambush. The threat here has been permanently eliminated.]]
   },
   Event_60946_Name = {
-    Text = "Committee Agents"
+    Text = "Committee Agent"
   },
   Event_60947_ChoiceDesc1 = {Text = "[Leave]"},
   Event_60947_Desc = {
@@ -9688,7 +11199,7 @@ In the final moments, should there be doors to heaven or hell, you will be the o
     Text = "You don't rush into battle but calmly try to figure out the situation. This sudden conductor seems both friend and foe; you're unsure of his intentions. Nevertheless, you decide to fully prepare, ready to meet his challenge before observing his true motives."
   },
   Event_61059_Name = {
-    Text = "Demon Conductor"
+    Text = "Devil's Maestro"
   },
   Event_61060_ChoiceDesc1 = {
     Text = "[Listen] Engrave 1 out of 3 Adv. Orisons"
@@ -9826,7 +11337,7 @@ The last trace of sound fades away, leaving only silence.]]
     Text = "You stop thinking further and command the Awakeners to line up to meet his challenge."
   },
   Event_61070_Name = {
-    Text = "Demon Conductor"
+    Text = "Devil's Maestro"
   },
   Event_61071_ChoiceDesc1 = {Text = "[Leave]"},
   Event_61071_Desc = {
@@ -9884,7 +11395,7 @@ He lifts his baton gracefully, marking the start.
 "Play, Keeper. Show me what you can do."]]
   },
   Event_61074_Name = {
-    Text = "Demon Conductor"
+    Text = "Devil's Maestro"
   },
   Event_61075_ChoiceDesc1 = {
     Text = "[Ready for Battle] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
@@ -9893,7 +11404,7 @@ He lifts his baton gracefully, marking the start.
     Text = "Whatever his intentions, he saved you from the Committee's enforcers. If he meant to harm you, he wouldn't have helped. Steeling yourself, you prepare for the worst."
   },
   Event_61075_Name = {
-    Text = "Demon Conductor"
+    Text = "Devil's Maestro"
   },
   Event_65400_ChoiceDesc1 = {Text = "[Leave]"},
   Event_65400_Desc = {
@@ -9905,7 +11416,7 @@ He lifts his baton gracefully, marking the start.
   Event_65401_ChoiceDesc1 = {Text = "[Leave]"},
   Event_65401_Desc = {
     Text = [[
-None of the expedition members made it out of the snow mountain. In the face of disaster, you always choose yourself, and the lives of ordinary people mean nothing to you. You abandoned your humanity and safely reached the end.
+None of the expedition members made it out of the snowy mountain. In the face of disaster, you always choose yourself, and the lives of ordinary people mean nothing to you. You abandoned your humanity and safely reached the end.
 The rescuers looked at you with complex emotions, but you remained unfazed and walked into the snowstorm. Perhaps at midnight, the souls who perished due to your indifference will gather around your bed, silently watching you.]]
   },
   Event_65401_Name = {Text = "Safe Exit"},
@@ -9930,20 +11441,22 @@ But you know that the real crisis is far from resolved. The giant beast still lu
   Event_65403_Desc = {
     Text = "You trudge through the snowstorm, following the flickering lights of the distant emergency contact point.\n○ Finally, after countless prayers, you catch sight of the small hut that holds hope."
   },
-  Event_65403_Name = {Text = "Junction"},
+  Event_65403_Name = {
+    Text = "Contact Point"
+  },
   Event_65403_Tips3 = {
     Text = "Too Few Expedition Members"
   },
   Event_65404_ChoiceDesc1 = {Text = "[Leave]"},
   Event_65404_Desc = {
-    Text = "You obtained the warehouse code from the liaison and found a two-day supply of inventory for everyone. At least you won't starve or freeze to death on the snow mountain."
+    Text = "You obtained the warehouse code from the liaison and found a two-day supply of inventory for everyone. At least you won't starve or freeze to death on the snowy mountain."
   },
   Event_65404_Name = {
     Text = "Contact Point"
   },
   Event_65415_ChoiceDesc1 = {Text = "[Confirm]"},
   Event_65415_Desc = {
-    Text = "The snow mountain instantly completed its \"meal,\" with two people forever disappearing into the bottomless crevasses, completely unnoticed by all of you."
+    Text = "The snowy mountain instantly completed its \"meal,\" with two people forever disappearing into the bottomless crevasses, completely unnoticed by all of you."
   },
   Event_65415_Name = {Text = "Illusion"},
   Event_65416_ChoiceDesc1 = {
@@ -9954,17 +11467,17 @@ But you know that the real crisis is far from resolved. The giant beast still lu
   },
   Event_65416_Desc = {
     Text = [[
-A sudden gale sweeps across the snow mountain, the howling wind akin to a beast's scream, blinding you with snow fog. Something seems to be moving in the endless white.
+A sudden gale sweeps across the snowy mountain, the howling wind akin to a beast's scream, blinding you with snow fog. Something seems to be moving in the endless white.
 You are forced to stop, planting your legs firmly in the snow to avoid sliding down the slope.]]
   },
-  Event_65416_Name = {Text = "Unknown"},
+  Event_65416_Name = {Text = "???"},
   Event_65417_ChoiceDesc1 = {
     Text = "[Silent Evaporation] Lose 2 Expedition Members"
   },
   Event_65417_ChoiceDesc2 = {Text = "[Leave]"},
   Event_65417_Desc = {
     Text = [[
-Roaring sounds emerge from the bowels of the snow mountain, like the growls of a hungry beast. The ground trembles, the ice beneath the snow silently cracking, as if the snow mountain has opened its maw.
+Roaring sounds emerge from the bowels of the snowy mountain, like the growls of a hungry beast. The ground trembles, the ice beneath the snow silently cracking, as if the snowy mountain has opened its maw.
 When the tremors finally cease, people look around in confusion, and you turn to check on the group.]]
   },
   Event_65417_Name = {Text = "Illusion"},
@@ -9978,14 +11491,14 @@ When the tremors finally cease, people look around in confusion, and you turn to
   Event_65483_ChoiceDesc1 = {Text = "[Leave]"},
   Event_65483_Desc = {
     Text = [[
-You saved some people, but more remained in the snow mountain. At least you did your best.
+You saved some people, but more remained in the snowy mountain. At least you did your best.
 The rescuers said your efforts would be recognized later. You waved them off and walked back into the snowstorm.]]
   },
   Event_65483_Name = {Text = "Safe Exit"},
   Event_65484_ChoiceDesc1 = {Text = "[Leave]"},
   Event_65484_Desc = {
     Text = [[
-You focused solely on escaping the snow mountain, choosing the most efficient path. In the eyes of the last survivor, you might appear as a demon.
+You focused solely on escaping the snowy mountain, choosing the most efficient path. In the eyes of the last survivor, you might appear as a demon.
 The rescuers mentioned that your contributions would soon be honored. You waved them off and walked into the snowstorm.]]
   },
   Event_65484_Name = {Text = "Safe Exit"},
@@ -9993,7 +11506,7 @@ The rescuers mentioned that your contributions would soon be honored. You waved 
   Event_65485_Desc = {
     Text = [[
 Under your relentless protection, the entire expedition team emerged unscathed. Meeting you was their greatest stroke of luck amidst misfortune; you are their true savior.
-You created a miracle amidst the disaster, and soon, tales of the Snow Mountain hero will spread far and wide. The rescuers solemnly stated that your remarkable contributions would soon be honored. With a smile, you waved your hand and walked back into the snowstorm.]]
+You created a miracle amidst the disaster, and soon, tales of the snowy mountain hero will spread far and wide. The rescuers solemnly stated that your remarkable contributions would soon be honored. With a smile, you waved your hand and walked back into the snowstorm.]]
   },
   Event_65485_Name = {Text = "Safe Exit"},
   Event_65486_ChoiceDesc1 = {Text = "[Leave]"},
@@ -10051,7 +11564,7 @@ The hands do not speak; they ask you through the music.]]
     Text = "Others' Ears"
   },
   Event_6820_ChoiceDesc1 = {
-    Text = "[Clean the Typewriter] Destroy a Command Card, and receive 25 Black Sigils."
+    Text = "[Clean the Typewriter] Destroy a Command Card, and receive 25 Black Sigils"
   },
   Event_6820_ChoiceDesc2 = {
     Text = "[Try to Identify Text] Duplicate a card, but develop the Symptom \"(Skill.Arg1)\"."
@@ -10184,7 +11697,7 @@ Behind the door on the right, muffled voices can be heard.]]
     Text = "Endless Doors"
   },
   Event_6831_ChoiceDesc1 = {
-    Text = "[Read the Letter] Destroy a Command Card, and receive Arg1 Black Sigils."
+    Text = "[Read the Letter] Destroy a Command Card, and receive Arg1 Black Sigils"
   },
   Event_6831_ChoiceDesc2 = {
     Text = "[Close the Box]"
@@ -10254,7 +11767,7 @@ A strange rope connects your spirits; it seems they have something to say to you
     Text = "Outcast Crow"
   },
   Event_6837_ChoiceDesc1 = {
-    Text = "[Give Up Resistance] Destroy a Command Card, and receive Arg1 Black Sigils."
+    Text = "[Give Up Resistance] Destroy a Command Card, and receive Arg1 Black Sigils"
   },
   Event_6837_ChoiceDesc2 = {
     Text = "[Pull Back Hands]"
@@ -10446,7 +11959,7 @@ Alice leaps down and continues falling in the endless rabbit hole, seeing mirror
   Event_6854_ChoiceDesc1 = {Text = "[Leave]"},
   Event_6854_Desc = {
     Text = [[
-You gaze through the snow-covered window at the snow mountain, many black ants chasing a single black ant...
+You gaze through the snow-covered window at the snowy mountain, many black ants chasing a single black ant...
 Your train of thought is interrupted.]]
   },
   Event_6854_Name = {
@@ -10577,17 +12090,19 @@ Sigh, what time did they vote for?]]
     Text = "Patchwork Remains"
   },
   Event_6867_ChoiceDesc1 = {
-    Text = "[Pick Up Key]"
+    Text = "[Pick Up Keys]"
   },
   Event_6867_Desc = {
     Text = "A string of rusty keys. Can be used to unlock doors."
   },
-  Event_6867_Name = {Text = "Rusted Key"},
+  Event_6867_Name = {
+    Text = "Rusted Keys"
+  },
   Event_6868_ChoiceDesc1 = {
-    Text = "[Heads] 50% chance to acquire the Golden Relic \"(RelicConfig.Arg2),\" 50% chance to develop \"(Skill.Arg3)\""
+    Text = "[Silver Chip] 50% chance to acquire the Golden Relic \"(RelicConfig.Arg2),\" 50% chance to develop \"(Skill.Arg3)\""
   },
   Event_6868_ChoiceDesc2 = {
-    Text = "[Tails] 50% chance to receive 75 Black Sigils, 50% chance to develop \"(Skill.Arg3)\""
+    Text = "[Red Chip] 50% chance to receive 75 Black Sigils, 50% chance to develop \"(Skill.Arg3)\""
   },
   Event_6868_ChoiceDesc3 = {
     Text = "[Let Them Choose] 50% chance to acquire the Cursed Relic \"(RelicConfig.Arg2),\" 50% chance to develop \"(Skill.Arg3)\""
@@ -10735,7 +12250,7 @@ What kind of gift will you receive if you dissect it?]]
   },
   Event_6885_ChoiceDesc1 = {Text = "[Take It]"},
   Event_6885_Desc = {
-    Text = "A near-mercury-like silver substance, refined from D-Slime, containing strong mental power, used to link more Awakeners in rituals A near-mercury-like silver substance, refined from D-Slime, containing strong mental power, used to link more Awakeners in rituals."
+    Text = "A near-mercury-like silver substance, refined from D-Slime, containing strong mental power, used to link more Awakeners in rituals."
   },
   Event_6885_Name = {Text = "Silver"},
   Event_6886_ChoiceDesc1 = {Text = "[Leave]"},
@@ -10770,7 +12285,7 @@ Laughter pours out of the box, and after the warm glow fades, you see a card wit
     Text = "Piano Lesson"
   },
   Event_6889_ChoiceDesc1 = {
-    Text = "[Give Up Resistance] Destroy a Command Card, and receive Arg1 Black Sigils."
+    Text = "[Give Up Resistance] Destroy a Command Card, and receive Arg1 Black Sigils"
   },
   Event_6889_ChoiceDesc2 = {
     Text = "[Pull Back Hands]"
@@ -11058,7 +12573,7 @@ You didn't dare to look back and fled the scene as fast as you could.]]
     Text = "Wandering Dweller"
   },
   Event_6915_ChoiceDesc1 = {
-    Text = "[Read the Letter] Destroy a Command Card, and receive Arg1 Black Sigils."
+    Text = "[Read the Letter] Destroy a Command Card, and receive Arg1 Black Sigils"
   },
   Event_6915_ChoiceDesc2 = {
     Text = "[Close the Box]"
@@ -11175,7 +12690,7 @@ At the edge of your vision, a sliver of light shines through a gap resembling a 
 The Silver Key emits a faint glow, guiding you into the Secret Passage.]]
   },
   Event_6926_Name = {
-    Text = "One-Way Passage"
+    Text = "One-Way Path"
   },
   Event_6927_ChoiceDesc1 = {
     Text = "[Infect \"(Skill.Arg1),\" acquire Relic: \"(RelicConfig.Arg2)\"]"
@@ -11614,7 +13129,7 @@ Let the butterflies linger inside your body, even if their wings tear your organ
     Text = "[Leave] Acquire a random Golden Relic, but develop the Symptom \"(Skill.Arg1)\"."
   },
   Event_6969_Desc = {
-    Text = "Seeing you still hesitating, Koum pounced on the dirt pile, quickly digging with his front paws and pushed something in front of you."
+    Text = "Seeing you still hesitating, Koum pounced on the dirt pile, quickly digging with its front paws and pushed something in front of you."
   },
   Event_6969_Name = {
     Text = "Deep-Buried"
@@ -11809,7 +13324,9 @@ Reality and Domain overlap and intertwine, ultimately distorting into an intrica
   Event_6986_Desc = {
     Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_6986_Name = {Text = "Junction"},
+  Event_6986_Name = {
+    Text = "Contact Point"
+  },
   Event_6987_ChoiceDesc1 = {Text = "[Agree]"},
   Event_6987_ChoiceDesc2 = {Text = "[Disagree]"},
   Event_6987_ChoiceDesc3 = {
@@ -11969,10 +13486,10 @@ Its reflection is hazy, enveloped in an unyielding dark mist. It feels strangely
     Text = "Beyond the Needle"
   },
   Event_7000_ChoiceDesc1 = {
-    Text = "[Turn a Deaf Ear] Destroy 1 of 3 Command Cards, and receive 75 Black Sigils."
+    Text = "[Turn a Deaf Ear] Destroy 1 of 3 Command Cards, and receive 75 Black Sigils"
   },
   Event_7000_ChoiceDesc2 = {
-    Text = "[Carefully Inspect] Duplicate 1 of 3 Command Cards, and receive 25 Black Sigils."
+    Text = "[Carefully Inspect] Duplicate 1 of 3 Command Cards, and receive 25 Black Sigils"
   },
   Event_7000_ChoiceDesc3 = {
     Text = "[Turn and Leave] Receive 50 Black Sigils"
@@ -12138,7 +13655,7 @@ The voice sounded intrigued by the response, as a silver object emerged from the
     Text = "Voices from Beyond"
   },
   Event_7016_ChoiceDesc1 = {
-    Text = "[Catch the Second Butterfly] Destroy a Command Card, and receive Arg1 Black Sigils."
+    Text = "[Catch the Second Butterfly] Destroy a Command Card, and receive Arg1 Black Sigils"
   },
   Event_7016_ChoiceDesc2 = {
     Text = "[Linger No Longer]"
@@ -12152,7 +13669,7 @@ With questions in mind, you walk into a storm of butterflies.]]
     Text = "Gnosis Tempest"
   },
   Event_7017_ChoiceDesc1 = {
-    Text = "[Observe the Third Butterfly] Destroy a Command Card, and receive Arg1 Black Sigils."
+    Text = "[Observe the Third Butterfly] Destroy a Command Card, and receive Arg1 Black Sigils"
   },
   Event_7017_ChoiceDesc2 = {
     Text = "[Linger No Longer]"
@@ -12248,7 +13765,7 @@ It's a compass, its glass shattered and covered in D-Slime. Carefully flipping i
   },
   Event_7026_Name = {Text = "Her Choice"},
   Event_7027_ChoiceDesc1 = {
-    Text = "[Read the Letter] Destroy a Command Card, and receive Arg1 Black Sigils."
+    Text = "[Read the Letter] Destroy a Command Card, and receive Arg1 Black Sigils"
   },
   Event_7027_ChoiceDesc2 = {
     Text = "[Close the Box]"
@@ -12494,7 +14011,7 @@ A woman's voice drifts from within the goo's chest, slightly panicked, as if hid
     Text = "Others' Ears"
   },
   Event_7049_ChoiceDesc1 = {
-    Text = "[Focus] Destroy up to 2 Symptom cards."
+    Text = "[Focus] Destroy up to 2 Symptom Cards."
   },
   Event_7049_ChoiceDesc2 = {
     Text = "[Meditate] Rouse an Awakener."
@@ -12505,7 +14022,9 @@ A woman's voice drifts from within the goo's chest, slightly panicked, as if hid
   Event_7049_Desc = {
     Text = "The mist clings heavy as your badge flickers a pale silver glow. The communicator crackles to life. Someone's calling."
   },
-  Event_7049_Name = {Text = "Junction"},
+  Event_7049_Name = {
+    Text = "Contact Point"
+  },
   Event_7050_ChoiceDesc1 = {
     Text = "[Handle Carefully] Increase Max HP by Arg1"
   },
@@ -12644,7 +14163,7 @@ Is it the symphony from the ghost ship's audio system, or a midnight rhapsody bo
     Text = "Nameless Echo"
   },
   Event_7065_ChoiceDesc1 = {
-    Text = "[They're Searching for Someone] Destroy a Command Card, and receive 25 Black Sigils."
+    Text = "[They're Searching for Someone] Destroy a Command Card, and receive 25 Black Sigils"
   },
   Event_7065_ChoiceDesc2 = {
     Text = "[They're Searching for Something] Duplicate a card, but develop the Symptom \"(Skill.Arg1)\"."
@@ -12754,7 +14273,7 @@ The conversation abruptly stopped, and countless invisible eyes turned toward yo
     Text = "Eyewitness Account"
   },
   Event_7074_ChoiceDesc1 = {
-    Text = "[Leave] Increase Max HP by Arg1 and receive 25 Black Sigils."
+    Text = "[Leave] Increase Max HP by Arg1 and receive 25 Black Sigils"
   },
   Event_7074_Desc = {
     Text = [[
@@ -12831,7 +14350,7 @@ Too many thoughts are entangled within. The exit is within sight, yet towering w
   Event_7080_Desc = {
     Text = [[
 In the distance, it seems that a volcanic cone has erupted, and smoke in the shape of a human rises in the stormy sky.
-But this is Elworth, where there are only endless towering snow mountains and limestone karst caves.
+But this is Elworth, where there are only endless towering snowy mountains and limestone karst caves.
 Have the continuous abnormalities driven you to spiritual confusion?]]
   },
   Event_7080_Name = {
@@ -13056,18 +14575,20 @@ In the end, he tears off one of his ears and asks you to take it with you.
     Text = "Listen Closely"
   },
   Event_7101_ChoiceDesc1 = {
-    Text = "[Connect] Recover Arg2 HP [ExDesc1]."
+    Text = "[Connect] Recover Arg2 HP; [ExDesc1]."
   },
   Event_7101_ChoiceDesc2 = {
     Text = "[Meditate] Rouse an Awakener. [ExDesc1]"
   },
   Event_7101_ChoiceDesc3 = {
-    Text = "[Expel] Destroy up to 3 Symptom cards, and receive Arg2 Black Sigils."
+    Text = "[Expel] Destroy up to 3 Symptom Cards, and receive Arg2 Black Sigils."
   },
   Event_7101_Desc = {
     Text = "The mist clings heavy as your badge flickers a pale silver glow. The communicator crackles to life. Someone's calling."
   },
-  Event_7101_Name = {Text = "Junction"},
+  Event_7101_Name = {
+    Text = "Contact Point"
+  },
   Event_7101_Tips3 = {
     Text = "You are not currently exhibiting any Symptoms."
   },
@@ -13149,15 +14670,9 @@ However, the buried mud churned, and amidst the screams, a limp moon crawled out
   Event_7109_Name = {
     Text = "Moon Silver Shard"
   },
-  Event_7110_ChoiceDesc1 = {
-    Text = "[Three Points]"
-  },
-  Event_7110_ChoiceDesc2 = {
-    Text = "[Six Points]"
-  },
-  Event_7110_ChoiceDesc3 = {
-    Text = "[One Point]"
-  },
+  Event_7110_ChoiceDesc1 = {Text = "[3]"},
+  Event_7110_ChoiceDesc2 = {Text = "[6]"},
+  Event_7110_ChoiceDesc3 = {Text = "[1]"},
   Event_7110_Desc = {
     Text = [[
 Looks like you're having some good luck today.
@@ -13370,7 +14885,7 @@ Countless brushes past have played a strange and eerie symphony...]]
     Text = "Astral Harmonies"
   },
   Event_7128_ChoiceDesc1 = {
-    Text = "[Leave with Sorrow] Copy a card. If a Symptom card is copied, receive 75 Black Sigils."
+    Text = "[Leave with Sorrow] Copy a card. If a Symptom Card is copied, receive 75 Black Sigils"
   },
   Event_7128_ChoiceDesc2 = {
     Text = "[Leave in Anger] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
@@ -13475,12 +14990,12 @@ Before they vanished, they gave you a small gift as a "reunion memorial".]]
   },
   Event_7136_Name = {Text = "Her Eyes"},
   Event_7137_ChoiceDesc1 = {
-    Text = "[Switch On] Expand current vision[ExDesc1]."
+    Text = "[Switch On] Expand current vision; [ExDesc1]."
   },
   Event_7137_Desc = {
     Text = [[
-An ancient lighting device dispels the black mist around it.
-The mist surrounding it fluctuates rhythmically, as if disturbed by its breath.]]
+An ancient lighting device dispels the black Mist around it.
+The Mist surrounding it fluctuates rhythmically, as if disturbed by its breath.]]
   },
   Event_7137_Name = {
     Text = "Searchlight"
@@ -13692,7 +15207,6 @@ The faerie smacked her lips in satisfaction and reluctantly said goodbye to you.
   },
   Event_7157_Desc = {
     Text = [[
-
 "Come on, come and take back your wallet!" A distant child waved their hand.
 You ran forward, and as you reached out, a sudden loud and chaotic noise rang in your mind.
 "Where did this dirty kid come from?"
@@ -14267,10 +15781,10 @@ Spine: Andy Crawford A.F.177-A.F.203 Narragansett
   },
   Event_7204_Name = {Text = "Nameplate"},
   Event_7205_ChoiceDesc1 = {
-    Text = "[Check Fragment] Destroy 1 of 3 Command Cards, and receive 75 Black Sigils."
+    Text = "[Check Fragment] Destroy 1 of 3 Command Cards, and receive 75 Black Sigils"
   },
   Event_7205_ChoiceDesc2 = {
-    Text = "[Ask Doll] Duplicate 1 of 3 Command Cards, and receive 25 Black Sigils."
+    Text = "[Ask Doll] Duplicate 1 of 3 Command Cards, and receive 25 Black Sigils"
   },
   Event_7205_ChoiceDesc3 = {
     Text = "[Disregard] Receive 50 Black Sigils"
@@ -14655,7 +16169,7 @@ Now, choose the chip you desire.]]
     Text = "Unsettling Brooch"
   },
   Event_7247_ChoiceDesc1 = {
-    Text = "[Leave] Destroy a Command Card and receive 25 Black Sigils."
+    Text = "[Leave] Destroy a Command Card and receive 25 Black Sigils"
   },
   Event_7247_Desc = {
     Text = [[
@@ -14830,7 +16344,7 @@ By the time you awake, Clementine is long gone.]]
     Text = "Rusted Door"
   },
   Event_7260_Tips1 = {
-    Text = "You need to find the \"Rusted Key\"."
+    Text = "You need to find the \"Rusted Keys\"."
   },
   Event_7261_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7261_Desc = {
@@ -14839,9 +16353,7 @@ By the time you awake, Clementine is long gone.]]
   Event_7261_Name = {
     Text = "Whose Gaze?"
   },
-  Event_7262_ChoiceDesc1 = {
-    Text = "[Leave] Receive 25 Black Sigils"
-  },
+  Event_7262_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7262_Desc = {
     Text = "The black cat cautiously approaches and vomits a dark mass into your palm."
   },
@@ -15102,7 +16614,9 @@ Unfortunately, the meat is expired. It fills their empty stomachs but brings lit
   Event_7289_Desc = {
     Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_7289_Name = {Text = "Junction"},
+  Event_7289_Name = {
+    Text = "Contact Point"
+  },
   Event_7290_ChoiceDesc1 = {
     Text = "[Stay Here] Acquire the Silver Relic \"(RelicConfig.Arg1)\""
   },
@@ -15145,7 +16659,9 @@ It kneads, mixes, and claws, sprinkling fragments of joy and blending the remnan
   Event_7293_Desc = {
     Text = "The mist clings heavy as your badge flickers a pale silver glow. The communicator crackles to life. Someone's calling."
   },
-  Event_7293_Name = {Text = "Junction"},
+  Event_7293_Name = {
+    Text = "Contact Point"
+  },
   Event_7294_ChoiceDesc1 = {
     Text = "[Feel Fear] Acquire the Golden Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."
   },
@@ -15188,7 +16704,7 @@ You pull this sheet from the typewriter.]]
     Text = "Butterfly Chapter"
   },
   Event_7297_ChoiceDesc1 = {
-    Text = "[Go to the Butterflies] Destroy a Command Card, and receive Arg1 Black Sigils."
+    Text = "[Go to the Butterflies] Destroy a Command Card, and receive Arg1 Black Sigils"
   },
   Event_7297_ChoiceDesc2 = {
     Text = "[Linger No Longer]"
@@ -15489,7 +17005,9 @@ Before you could ask, Clementine's figure was already long gone.]]
   Event_7323_Desc = {
     Text = "The mist clings heavy as your badge flickers a pale silver glow. The communicator crackles to life. Someone's calling."
   },
-  Event_7323_Name = {Text = "Junction"},
+  Event_7323_Name = {
+    Text = "Contact Point"
+  },
   Event_7324_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7324_Desc = {
     Text = "Important physical evidence should be carefully preserved and handed over to the history department for research and analysis."
@@ -15599,7 +17117,7 @@ It is the last ray of sunset before dusk, a fleeting remnant of warmth.]]
   Event_7335_Name = {
     Text = "Lingering Warmth"
   },
-  Event_7336_ChoiceDesc1 = {Text = "[Chase]"},
+  Event_7336_ChoiceDesc1 = {Text = "[Chase It]"},
   Event_7336_Desc = {
     Text = "You carefully searched the wall and finally discovered a hidden sewer entrance behind the bushes. You crawled through the sewer, but the monster had already fled."
   },
@@ -15824,7 +17342,7 @@ Intense guilt overwhelms you. The silhouettes vanish, leaving you clutching your
     Text = "[Keep Covering Ears] Recover Arg1 HP; an amount increased by the number of Black Sigils owned."
   },
   Event_7359_Desc = {
-    Text = "You yielded to the malicious whispers in your ear. A shrieking pain, sharp as a needle, twists deep into your skull.\n\n\"Stop—please stop—I did what you asked—make it stop—\"\n\nYou clutch your head in agony, hearing only the distant, mocking laughter of the crows."
+    Text = "You followed the malicious counsel whispered in your ear, and a shriek like a twisting needle pierces deep into your skull.\n\n\"Stop—please stop—I did what you asked—make it stop—!!\"\n\nClutching your head in agony, you hear, through the fading haze, the mocking laughter of the crows."
   },
   Event_7359_Name = {
     Text = "Song of Crows"
@@ -16441,7 +17959,7 @@ The lens was aimed at you, as if gazing and prying...]]
     Text = "Record Innocence"
   },
   Event_74145_ChoiceDesc1 = {
-    Text = "[Read] Destroy a Command Card, and receive 25 Black Sigils."
+    Text = "[Read] Destroy a Command Card, and receive 25 Black Sigils"
   },
   Event_74145_ChoiceDesc2 = {
     Text = "[Continue Typing] Duplicate a card, but develop the Symptom \"(Skill.Arg1)\"."
@@ -16776,10 +18294,10 @@ But don't let yourself be assimilated by them.]]
     Text = "Nightmare's Mirror"
   },
   Event_74171_ChoiceDesc1 = {
-    Text = "[Avert Gaze] Increase Max HP by Arg1"
+    Text = "[Avert Your Eyes] Increase Max HP by Arg1"
   },
   Event_74171_ChoiceDesc2 = {
-    Text = "[Maintain Gaze] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 random Command Card, but develop \"(Skill.Arg2)\"."
+    Text = "[Keep Staring] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 random Command Card, but develop \"(Skill.Arg2)\"."
   },
   Event_74171_Desc = {
     Text = [[
@@ -17051,10 +18569,10 @@ What are these dice truly made of?]]
     Text = "Last Words' Whisper"
   },
   Event_74251_ChoiceDesc1 = {
-    Text = "[Advance] Destroy 1 of 3 Command Cards, and receive 75 Black Sigils."
+    Text = "[Advance] Destroy 1 of 3 Command Cards, and receive 75 Black Sigils"
   },
   Event_74251_ChoiceDesc2 = {
-    Text = "[Rest] Duplicate 1 of 3 Command Cards, and receive 25 Black Sigils."
+    Text = "[Rest] Duplicate 1 of 3 Command Cards, and receive 25 Black Sigils"
   },
   Event_74251_ChoiceDesc3 = {
     Text = "[Look Back] Receive 50 Black Sigils"
@@ -17270,7 +18788,7 @@ Moreover, thanks to those people from Mythag, the Whitechapel District is curren
     Text = "Raven's Gaze"
   },
   Event_7436_ChoiceDesc1 = {
-    Text = "[Give Up Resistance] Destroy a Command Card, and receive Arg1 Black Sigils."
+    Text = "[Give Up Resistance] Destroy a Command Card, and receive Arg1 Black Sigils"
   },
   Event_7436_ChoiceDesc2 = {
     Text = "[Pull Back Hands]"
@@ -17297,12 +18815,16 @@ You sigh as the black fluid from the butterfly's tail drips onto your cheek.]]
   Event_7438_Desc = {
     Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_7438_Name = {Text = "Junction"},
+  Event_7438_Name = {
+    Text = "Contact Point"
+  },
   Event_7439_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7439_Desc = {
     Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_7439_Name = {Text = "Junction"},
+  Event_7439_Name = {
+    Text = "Contact Point"
+  },
   Event_7440_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7440_Desc = {
     Text = "Your doubts hang in the air, unanswered. Warm yellow light streams through the window, as comforting as memories."
@@ -17410,14 +18932,14 @@ Now, it's your turn to ensure her sacrifice was not in vain.]]
     Text = "May the wind and snow grant you eternal tranquility."
   },
   Event_7450_Name = {
-    Text = "Ancestral Leavings"
+    Text = "Ancient Legacy"
   },
   Event_7451_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7451_Desc = {
     Text = [[
-You remain resilient, staying true to yourself amid the chants of the raven.
+You remain resilient, chanting while staying true to yourself.
 You don't trust the whispers in your ears, relying solely on human reason.
-However... when the solid ground you depend on is engulfed by thick black slime, gouging out your eyes to use as tools for observation will be your only choice in your final moments.]]
+However... when the solid ground you depend on is engulfed by thick black sludge, gouging out your eyes to use as tools for observation will be your only choice in your final moments.]]
   },
   Event_7451_Name = {
     Text = "Murder's Chant"
@@ -17539,7 +19061,7 @@ In this world of fear, such scenes are common. You can't save all living beings.
 Ahead lies a thick black fog; entering rashly will bring disaster.
 Perhaps you should find a "Searchlight" to disperse the fog.]]
   },
-  Event_7463_Name = {Text = "Unknown"},
+  Event_7463_Name = {Text = "???"},
   Event_7464_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7464_Desc = {
     Text = [[
@@ -17863,7 +19385,7 @@ They gnaw at the weakening sanity in the Domain, devouring the remaining will, j
     Text = "Unbidden Thought"
   },
   Event_7495_ChoiceDesc1 = {
-    Text = "[Struggle Fully] Destroy a Command Card and receive Arg1 Black Sigils."
+    Text = "[Struggle Fully] Destroy a Command Card and receive Arg1 Black Sigils"
   },
   Event_7495_ChoiceDesc2 = {
     Text = "[Light the Web] Duplicate a Command Card, but develop the Symptom \"(Skill.Arg1)\"."
@@ -18005,7 +19527,9 @@ Sharpen your eyes and observe your opponents. You don't need to defeat them all;
   Event_7507_Desc = {
     Text = "The mist clings heavy as your badge flickers a pale silver glow. The communicator crackles to life. Someone's calling."
   },
-  Event_7507_Name = {Text = "Junction"},
+  Event_7507_Name = {
+    Text = "Contact Point"
+  },
   Event_7508_ChoiceDesc1 = {Text = "[Tail Him]"},
   Event_7508_ChoiceDesc2 = {
     Text = "[Greet Them]"
@@ -18446,7 +19970,7 @@ The butterfly evades your hostile action and silently vanishes into the distance
 Ahead lies a thick black fog; entering rashly will bring disaster.
 Perhaps you should find a "Searchlight" to disperse the fog.]]
   },
-  Event_7546_Name = {Text = "Unknown"},
+  Event_7546_Name = {Text = "???"},
   Event_7547_ChoiceDesc1 = {
     Text = "[Accept the Illusion] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards, but develop \"(Skill.Arg2)\"."
   },
@@ -19104,7 +20628,7 @@ In the depths of the spiral, the past and future "you" send you "gifts" from dif
 Ahead lies a thick black fog; entering rashly will bring disaster.
 Perhaps you should find a "Searchlight" to disperse the fog.]]
   },
-  Event_7608_Name = {Text = "Unknown"},
+  Event_7608_Name = {Text = "???"},
   Event_7609_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7609_Desc = {
     Text = [[
@@ -19414,7 +20938,7 @@ The "work" is finally completed, but apart from the "work" itself, what have you
   },
   Event_80468_Name = {Text = "Dream-Call"},
   Event_80469_ChoiceDesc1 = {
-    Text = "[Start \"Working\"] Destroy a Command Card and receive Arg1 Black Sigils."
+    Text = "[Start \"Working\"] Destroy a Command Card and receive Arg1 Black Sigils"
   },
   Event_80469_ChoiceDesc2 = {
     Text = "[Retreat Far Away]"
@@ -19523,7 +21047,7 @@ You hold nothing back, going all out. This obviously pleases Clementine.
     Text = "Special Test"
   },
   Event_80478_ChoiceDesc1 = {
-    Text = "[Start \"Working\"] Destroy a Command Card and receive Arg1 Black Sigils."
+    Text = "[Start \"Working\"] Destroy a Command Card and receive Arg1 Black Sigils"
   },
   Event_80478_ChoiceDesc2 = {
     Text = "[Retreat Far Away]"
@@ -19549,7 +21073,7 @@ The sound of the typewriter rings out, and during the "work," you are nothing mo
     Text = "The \"Clementines\""
   },
   Event_80480_ChoiceDesc1 = {
-    Text = "[Start \"Working\"] Destroy a Command Card and receive Arg1 Black Sigils."
+    Text = "[Start \"Working\"] Destroy a Command Card and receive Arg1 Black Sigils"
   },
   Event_80480_ChoiceDesc2 = {
     Text = "[Retreat Far Away]"
@@ -19721,7 +21245,9 @@ The shadow remains silent, wanting to cry but has lost the ability to do so.
 In the end, he only sighs deeply.
 "Friend, hope you can guard your most precious things."]]
   },
-  Event_80618_Name = {Text = "Hollow One"},
+  Event_80618_Name = {
+    Text = "The Hollow One"
+  },
   Event_80619_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80619_Desc = {
     Text = [[
@@ -19814,7 +21340,9 @@ Your neglect enrages the swarm of rats. They rush towards you with screeches, an
 "This final dream, of course, does not belong to me."
 "Because I am just a bird locked away and deprived of freedom."]]
   },
-  Event_80626_Name = {Text = "Hollow One"},
+  Event_80626_Name = {
+    Text = "The Hollow One"
+  },
   Event_80627_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80627_Desc = {
     Text = [[
@@ -19854,7 +21382,7 @@ Your brain trembles, and in this tremor, you hear the "voice" of the universe.
     Text = "[Read] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
   },
   Event_80630_ChoiceDesc3 = {
-    Text = "[Put it back] Receive 50 Black Sigils."
+    Text = "[Put it back] Receive 50 Black Sigils"
   },
   Event_80630_Desc = {
     Text = [[
@@ -19913,7 +21441,7 @@ The buzzing sound fades into silence, leaving only a final whisper.
     Text = "Dark Salvation"
   },
   Event_80637_ChoiceDesc1 = {
-    Text = "[Refuse] Destroy a Command Card and receive Arg1 Black Sigils."
+    Text = "[Refuse] Destroy a Command Card and receive Arg1 Black Sigils"
   },
   Event_80637_ChoiceDesc2 = {
     Text = "[Comply] Duplicate a Command Card, but develop the Symptom \"(Skill.Arg1)\"."
@@ -19924,7 +21452,9 @@ The buzzing sound fades into silence, leaving only a final whisper.
   Event_80637_Desc = {
     Text = "\"I am a caged bird, trapped in a yard filled with many rooms.\"\nVague figures wander in the darkness—remnants of the deceased's obsessions.\n\"They say it's an asylum, but I know it is a special cage for humans, imprisoning free birds that refuse to obey social rules.\"\n\"But if a bird cannot fly, can it still be called a bird?\"\nThe obsessions gather around you, pleading for redemption.\n\"Please break my wings, I am tired of flying.\""
   },
-  Event_80637_Name = {Text = "Hollow One"},
+  Event_80637_Name = {
+    Text = "The Hollow One"
+  },
   Event_80638_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80638_Desc = {
     Text = [[
@@ -19935,7 +21465,9 @@ The shadow suddenly trembles and melts into your body.
 "Friend, move forward, to protect your most precious things."
 "Although we have already passed away, we are still willing to offer our final blessing... for your dream."]]
   },
-  Event_80638_Name = {Text = "Hollow One"},
+  Event_80638_Name = {
+    Text = "The Hollow One"
+  },
   Event_80639_ChoiceDesc1 = {
     Text = "[Choose Emotion] Recover Arg1 HP"
   },
@@ -19967,7 +21499,14 @@ Your brain sinks into madness, writhing away from the body, while the heart seem
     Text = "[Attack \"Them\"] Acquire the Silver Relic \"(RelicConfig.Arg1)\""
   },
   Event_80641_Desc = {
-    Text = "\"Little William, what a freak,\nSleeps in graves, cold and bleak.\nNobody loves him, stay away,\nOr he’ll stab you in the back one day.\"\nThe figures, their shapes blurred and bodies twisting, speak with the voices of young children.\nThey jeer and chant, watching you with eyes full of both contempt and a strange eagerness.\nPure malice radiates from them."
+    Text = [[
+"Little William, what a freak,
+Sleeps in graves, cold and bleak.
+Nobody loves him, stay away,
+Or he'll stab you in the back one day."
+The figures, their shapes blurred and bodies twisting, speak with the voices of young children.
+They jeer and chant, watching you with eyes full of both contempt and a strange eagerness.
+Pure malice radiates from them.]]
   },
   Event_80641_Name = {
     Text = "\"His\" Childhood"
@@ -20112,7 +21651,7 @@ Driven by a nearly desecrating curiosity, or perhaps a desperate courage to conf
 You see a girl dancing with a tall man whose face is indistinct, and an inexplicable joy fills your heart.]]
   },
   Event_91471_Name = {
-    Text = "Shadows of The Past"
+    Text = "Shadows of the Past"
   },
   Event_91472_ChoiceDesc1 = {
     Text = "[End Record] Destroy any 2 cards"
@@ -20230,13 +21769,13 @@ They fly low around you, as if foreseeing your death, patiently awaiting the sta
     Text = "Butterfly Shadows"
   },
   Event_91483_ChoiceDesc1 = {
-    Text = "[Reobserve] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
+    Text = "[Reexamine] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
   },
   Event_91483_Desc = {
     Text = "The once-clear dinner has turned into a bloody, indistinct feast. You recall the ingredients on the stove, and the stench of decay assaults your nostrils.\nFear grips your heart—you must make a choice."
   },
   Event_91483_Name = {
-    Text = "Shadows of The Past"
+    Text = "Shadows of the Past"
   },
   Event_91484_ChoiceDesc1 = {
     Text = "[Ignore the Ring] Engrave 1 out of 3 Adv. Orisons"
@@ -20294,7 +21833,7 @@ You resolutely avert your gaze, yet those images linger like phantoms in your vi
 It is a sorrowful duet.]]
   },
   Event_91488_Name = {
-    Text = "Shadows of The Past"
+    Text = "Shadows of the Past"
   },
   Event_91489_ChoiceDesc1 = {
     Text = "[Consume] Engrave the Orison \"(EnchantConfig.Arg1)\" on 1 of 3 Command Cards."
@@ -20407,7 +21946,7 @@ You really want to take another bite.]]
     Text = "In a damp corner of the ancient castle, you discovered that roll of film.\nThe images resemble phantoms drowned in the river of time, freezing in slow motion—sometimes expanding into indescribable colossal forms, sometimes collapsing into flickering stars.\nLost within them, a sudden dizziness reminded you of the passage of time."
   },
   Event_91498_Name = {
-    Text = "Shadows of The Past"
+    Text = "Shadows of the Past"
   },
   Event_91499_ChoiceDesc1 = {
     Text = "[Gaze at the Stars] Acquire the Golden Relic \"(RelicConfig.Arg1),\" but develop \"(Skill.Arg2)\"."

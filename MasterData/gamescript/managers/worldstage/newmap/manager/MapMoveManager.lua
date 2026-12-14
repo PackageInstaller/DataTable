@@ -80,11 +80,9 @@ function MapMoveManager:MoveDuringGearTrigger(gridX, gridY, callback, gear)
     gearUid = self:GetGearUidForTriggerMove(gear)
   }
   if self:IsEnablePathfinding() then
-    do return self.Move, self, gridX, gridY, callback end
-    return self.Move, self, gridX, gridY, callback, opts
+    return self:Move(gridX, gridY, callback, opts)
   end
-  do return self.DirectMove, self, gridX, gridY, callback end
-  return self.DirectMove, self, gridX, gridY, callback, opts
+  return self:DirectMove(gridX, gridY, callback, opts)
 end
 
 function MapMoveManager:DirectMoveDuringGearTrigger(gridX, gridY, callback, gear)
@@ -92,8 +90,7 @@ function MapMoveManager:DirectMoveDuringGearTrigger(gridX, gridY, callback, gear
     ignoreGearTrigger = true,
     gearUid = self:GetGearUidForTriggerMove(gear)
   }
-  do return self.DirectMove, self, gridX, gridY, callback end
-  return self.DirectMove, self, gridX, gridY, callback, opts
+  return self:DirectMove(gridX, gridY, callback, opts)
 end
 
 function MapMoveManager:CanMove(opts)
@@ -109,7 +106,7 @@ function MapMoveManager:CanMove(opts)
   end
   if not self:IsGearTriggerMove(opts) and MapModel.Instance and MapModel.Instance:InGearTrigger() then
     local uid = MapModel.Instance:GetTriggerGearUid()
-    local hasEventPanel = UIManager.Instance:GetWindow(Urls.WorldStageEventPanel) ~= nil
+    local hasEventPanel = UIManager.Instance:GetWindow(Urls.WorldStageEventView) ~= nil
     if uid and not MapModel.Instance:IsGearWaitingForProto(uid) and not MapModel.Instance:IsGearEventPanelOpen(uid) and not hasEventPanel then
       Logger.Warn("[NewMap] gear is in trigger, force cleanup", "uid:", uid, "tid:", MapModel.Instance:GetGearTid(uid), "type:", MapModel.Instance:GetGearType(uid))
       MapModel.Instance:EndGearTrigger(uid)
@@ -149,8 +146,7 @@ end
 function MapMoveManager:IsInMoveArea(curPosX, curPosY, destPosX, destPosY)
   local terrainMgr = self:GetComponent(MapTerrainManager)
   if terrainMgr then
-    do return terrainMgr.IsInMoveArea, terrainMgr, curPosX, curPosY, destPosX end
-    return terrainMgr.IsInMoveArea, terrainMgr, curPosX, curPosY, destPosX, destPosY
+    return terrainMgr:IsInMoveArea(curPosX, curPosY, destPosX, destPosY)
   end
   return false
 end
@@ -158,8 +154,7 @@ end
 function MapMoveManager:IsForbidBack(curPosX, curPosY, destPosX, destPosY)
   local terrainMgr = self:GetComponent(MapTerrainManager)
   if terrainMgr then
-    do return terrainMgr.IsForbidBack, terrainMgr, curPosX, curPosY, destPosX end
-    return terrainMgr.IsForbidBack, terrainMgr, curPosX, curPosY, destPosX, destPosY
+    return terrainMgr:IsForbidBack(curPosX, curPosY, destPosX, destPosY)
   end
   return false
 end
@@ -503,24 +498,20 @@ function MapMoveManager:IsMoving()
 end
 
 function MapMoveManager:GetServerPos()
-  do return MapModel.Instance.GetServerPos end
-  return MapModel.Instance.GetServerPos, MapModel.Instance
+  return MapModel.Instance:GetServerPos()
 end
 
 function MapMoveManager:GetCurrentPos()
-  do return MapModel.Instance.GetCurrentPos end
-  return MapModel.Instance.GetCurrentPos, MapModel.Instance
+  return MapModel.Instance:GetCurrentPos()
 end
 
 function MapMoveManager:IsWalkable(x, y)
   local terrainMgr = self:GetComponent(MapTerrainManager)
-  do return MapModel.Instance.IsWalkable, MapModel.Instance, x, y end
-  return MapModel.Instance.IsWalkable, MapModel.Instance, x, y, terrainMgr
+  return MapModel.Instance:IsWalkable(x, y, terrainMgr)
 end
 
 function MapMoveManager:IsAdjacent(x1, y1, x2, y2)
-  do return MapModel.Instance.IsAdjacent, MapModel.Instance, x1, y1, x2 end
-  return MapModel.Instance.IsAdjacent, MapModel.Instance, x1, y1, x2, y2
+  return MapModel.Instance:IsAdjacent(x1, y1, x2, y2)
 end
 
 function MapMoveManager:FindBestAdjacentTerrain(gearX, gearY, startX, startY)
@@ -558,8 +549,7 @@ function MapMoveManager:FindBestAdjacentTerrain(gearX, gearY, startX, startY)
 end
 
 function MapMoveManager:FindPath(startX, startY, endX, endY)
-  do return HexAStarPathfinder.FindPath, startX, startY, endX, endY, System.fn(self, self.IsWalkable), self.parent:GetMapWidth(), self.parent:GetMapHeight() end
-  return HexAStarPathfinder.FindPath, startX, startY, endX, endY, System.fn(self, self.IsWalkable), self.parent:GetMapWidth(), self.parent:GetMapHeight()
+  return HexAStarPathfinder.FindPath(startX, startY, endX, endY, System.fn(self, self.IsWalkable), self.parent:GetMapWidth(), self.parent:GetMapHeight())
 end
 
 function MapMoveManager:OnDestroy()

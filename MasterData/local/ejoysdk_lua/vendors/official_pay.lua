@@ -662,16 +662,14 @@ end
 
 function M.skip_official_order()
   if platform_pay_vendor and platform_pay_vendor.skip_official_order then
-    do return end
-    return platform_pay_vendor.skip_official_order, nil
+    return platform_pay_vendor.skip_official_order()
   end
   return false
 end
 
 function M.skip_gp_order()
   if platform_pay_vendor and platform_pay_vendor.skip_gp_order then
-    do return end
-    return platform_pay_vendor.skip_gp_order, nil
+    return platform_pay_vendor.skip_gp_order()
   end
   return false
 end

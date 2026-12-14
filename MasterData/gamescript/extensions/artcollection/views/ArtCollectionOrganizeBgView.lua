@@ -63,8 +63,7 @@ function ArtCollectionOrganizeBgView:UpdateCollectRate()
     return
   end
   self:AddViewComponentOnce(self.ui.Image_Mail, CollectionRewardCom, self:_GetRewardType(), function()
-    do return ArtCollectionController.Instance.CollectCnt, ArtCollectionController.Instance, self:_GetFeature(), self:_GetKey() end
-    return ArtCollectionController.Instance.CollectCnt, ArtCollectionController.Instance, self:_GetFeature(), self:_GetKey()
+    return ArtCollectionController.Instance:CollectCnt(self:_GetFeature(), self:_GetKey())
   end)
 end
 

@@ -13,8 +13,7 @@ function SkillCfgUtils.GetCfgField(field, cfgTid)
     return
   end
   if "Name" == field then
-    do return BattleSkillUtils.GetSkillName, cfg, 0 end
-    return BattleSkillUtils.GetSkillName, cfg, 0, 0
+    return BattleSkillUtils.GetSkillName(cfg, 0, 0)
   end
   return cfg[field]
 end

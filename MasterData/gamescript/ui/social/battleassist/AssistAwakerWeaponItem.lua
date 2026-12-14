@@ -14,13 +14,11 @@ function AssistAwakerWeaponItem:OnBind(binder)
   end)
   binder:BindToImage(self.ui.Image_Quality, function()
     local config = DT.Item[self.tid.value]
-    do return ItemDataUtils.GetCommonItemBottomQualityFrame, config end
-    return ItemDataUtils.GetCommonItemBottomQualityFrame, config, self.ui.Image_Bg_Black
+    return ItemDataUtils.GetCommonItemBottomQualityFrame(config, self.ui.Image_Bg_Black)
   end)
   binder:BindToVisible(self.ui.Group_Get, function()
     if self.showReceivedFunc then
-      do return end
-      return self.showReceivedFunc, nil
+      return self.showReceivedFunc()
     end
   end)
   binder:SetActive(self.ui.Group_Refine_Level, false)
@@ -29,13 +27,11 @@ function AssistAwakerWeaponItem:OnBind(binder)
     if itemType ~= ItemType.Weapon then
       return 0
     end
-    do return self.model.GetWeaponRefineLevelByUid, self.model end
-    return self.model.GetWeaponRefineLevelByUid, self.model, self.uid.value
+    return self.model:GetWeaponRefineLevelByUid(self.uid.value)
   end)
   binder:BindToVisible(self.ui.Group_Stars, function()
     if self.weaponStarShowFunc then
-      do return end
-      return self.weaponStarShowFunc, nil, nil
+      return self.weaponStarShowFunc()
     end
     local itemType = self.model:GetItemType(self.tid.value)
     return itemType == ItemType.Weapon
@@ -67,8 +63,7 @@ function AssistAwakerWeaponItem:OnBind(binder)
       if level < 0 then
         level = 0
       end
-      do return string.format, "+%s" end
-      return string.format, "+%s", level
+      return string.format("+%s", level)
     else
       local num = self.model:GetItemNumByTid(self.tid.value)
       if self.articleNumberShowFunc then
@@ -81,8 +76,7 @@ function AssistAwakerWeaponItem:OnBind(binder)
     if not self.selectNumFunc then
       return ""
     end
-    do return end
-    return self.selectNumFunc, nil
+    return self.selectNumFunc()
   end)
 end
 

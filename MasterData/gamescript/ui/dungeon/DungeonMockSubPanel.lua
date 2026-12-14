@@ -16,7 +16,7 @@ function DungeonMockSubPanel:OnBind(binder)
   end))
   binder:BindComponent(StageStarComponent(self.ui.Group_Star, CopyDataUtils.GetStageData(model.curStageGroupId, model.curStageId)))
   binder:BindButtonClick(self.ui.Btn_Relics, function()
-    UIManager.Instance:Reopen(Urls.MainCopyRelicGroupPanel, model.curStageId)
+    UIManager.Instance:Reopen(Urls.CopyRelicGroupView, model.curStageId)
   end)
   binder:BindToText(self.ui.Text_Title, function()
     return model.curStageGroupCfg.Name
@@ -33,8 +33,7 @@ function DungeonMockSubPanel:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "DailyCopy_Start"
+    return LT.Text("DailyCopy_Start")
   end, nil, nil, nil)
   binder:BindToCircularListView(self.ui.ScrollView_Difficulty, function()
     return self.model.curStageList
@@ -43,8 +42,7 @@ function DungeonMockSubPanel:OnBind(binder)
     local stageCfg = DT.Stage[stageId]
     local itemUI = UI_Dungeons_Item_Common_TierResource(item)
     childBinder:BindToText(itemUI.Text_Title, function()
-      do return LT.Text end
-      return LT.Text, stageCfg.Name
+      return LT.Text(stageCfg.Name)
     end)
     childBinder:BindButtonClick(itemUI.Btn_Click, function()
       model:SetCurStageId(stageId)

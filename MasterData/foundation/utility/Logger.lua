@@ -283,8 +283,7 @@ function Logger.split(str, delimiter)
   assert("" ~= delimiter, "empty separator")
   local pos, arr = 0, {}
   for st, sp in function()
-    do return string.find, str, delimiter, pos end
-    return string.find, str, delimiter, pos, true
+    return string.find(str, delimiter, pos, true)
   end, nil, nil, nil do
     table.insert(arr, string.sub(str, pos, st - 1))
     pos = sp + 1
@@ -294,8 +293,7 @@ function Logger.split(str, delimiter)
 end
 
 function Logger.color(str, color)
-  do return string.format, "<color=%s>%s</color>", color end
-  return string.format, "<color=%s>%s</color>", color, str
+  return string.format("<color=%s>%s</color>", color, str)
 end
 
 function Logger.colorFirstLine(str, color)

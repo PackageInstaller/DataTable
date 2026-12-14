@@ -2,7 +2,7 @@ local M = {}
 M.FeatureZone = {Global = 1, Japan = 2}
 
 function M.GetVersion()
-  return "20260824_260"
+  return "20261019_262"
 end
 
 function M.GetFeatureZone()

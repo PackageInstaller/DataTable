@@ -24,16 +24,13 @@ function MainShopChargeItem:OnBind(binder)
     SdkMgr.Instance:Pay(self.config.PayCode, self.config.ID)
   end)
   binder:BindToText(self.ui.Text_Double_Num, function()
-    do return LT.Text, string.format("+%s", firstPayGet) end
-    return LT.Text, string.format("+%s", firstPayGet)
+    return LT.Text(string.format("+%s", firstPayGet))
   end)
   binder:BindToText(self.ui.Text_Extra_Num, function()
-    do return LT.Text, string.format("+%s", nonFirstPayGet) end
-    return LT.Text, string.format("+%s", nonFirstPayGet)
+    return LT.Text(string.format("+%s", nonFirstPayGet))
   end)
   binder:BindToText(self.ui.Text_Get_Tips, function()
-    do return LT.Textf, "ShopChargeDesc", itemGetNum, LT.Text(DT.Item[CommonDefine.CurrencyType.PayMoney].Name) end
-    return LT.Textf, "ShopChargeDesc", itemGetNum, LT.Text(DT.Item[CommonDefine.CurrencyType.PayMoney].Name)
+    return LT.Textf("ShopChargeDesc", itemGetNum, LT.Text(DT.Item[CommonDefine.CurrencyType.PayMoney].Name))
   end)
   self:BindShowPrice()
   binder:BindToVisible(self.ui.Group_Nor, function()
@@ -53,16 +50,14 @@ function MainShopChargeItem:OnBind(binder)
     if not itemTid then
       return ""
     end
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, itemTid
+    return ItemDataUtils.GetItemIcon(itemTid)
   end)
   binder:BindToImage(self.ui.Image_Extra_Icon, function()
     local itemTid = ChargeCfgUtils.GetNonFirstPayGetGetItemTid(self.chargeId)
     if not itemTid then
       return ""
     end
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, itemTid
+    return ItemDataUtils.GetItemIcon(itemTid)
   end)
 end
 
@@ -95,20 +90,17 @@ function MainShopChargeItem:BindShowPrice()
       local beforeStr, _ = self:ParseStrDot(price)
       showPrice = beforeStr
     end
-    do return LT.Text end
-    return LT.Text, showPrice, price
+    return LT.Text(showPrice)
   end)
   self.binder:BindToText(self.ui.Text_CostNun, function()
     if "" ~= price and haveDot then
       local _, afterStr = self:ParseStrDot(price)
-      do return LT.Text end
-      return LT.Text, afterStr
+      return LT.Text(afterStr)
     end
     return ""
   end)
   self.binder:BindToText(self.ui.Text_Cost_Symbol, function()
-    do return LT.Text, string.format("%s", symbol) end
-    return LT.Text, string.format("%s", symbol)
+    return LT.Text(string.format("%s", symbol))
   end)
 end
 

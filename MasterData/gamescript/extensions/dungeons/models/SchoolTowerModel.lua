@@ -199,17 +199,14 @@ function SchoolTowerModel:GetShowUnlockTips(stageId)
   local showLevelLimit = DungeonUtils.IsShowStageLevelLimit(type)
   if showLevelLimit and not CopyDataUtils.CheckLevelReach(stageId) then
     local limitLv = playerLevel
-    do return LT.Textf, "WeeklyBoss_LvLimit" end
-    return LT.Textf, "WeeklyBoss_LvLimit", limitLv
+    return LT.Textf("WeeklyBoss_LvLimit", limitLv)
   else
-    do return string.format, "%s%s", (LT.Text("Copy_Recommend_Level")) end
-    return string.format, "%s%s", LT.Text("Copy_Recommend_Level"), stageLevel
+    return string.format("%s%s", LT.Text("Copy_Recommend_Level"), stageLevel)
   end
 end
 
 function SchoolTowerModel:GetTowerRedStage(stageGroupId)
-  do return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.MainStageGetAward end
-  return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.MainStageGetAward, {stageGroupId}, stageGroupId
+  return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.MainStageGetAward, {stageGroupId})
 end
 
 function SchoolTowerModel:GetTowerFeatureUnlock(stageGroupId)

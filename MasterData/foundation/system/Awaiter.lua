@@ -62,8 +62,7 @@ function Awaiter.Get()
     awaiter.inPool = false
     return awaiter
   else
-    do return end
-    return Awaiter, 1
+    return Awaiter()
   end
 end
 

@@ -38,8 +38,7 @@ function AwakerChatDataUtils.InsertServerData(data)
 end
 
 function AwakerChatDataUtils.IsGmTest()
-  do return MobileFileDataManager.Instance.GetCommFileValue, MobileFileDataManager.Instance end
-  return MobileFileDataManager.Instance.GetCommFileValue, MobileFileDataManager.Instance, "AvgComTest"
+  return MobileFileDataManager.Instance:GetCommFileValue("AvgComTest")
 end
 
 function AwakerChatDataUtils.ReqCurrentDialogs(callback)
@@ -181,8 +180,7 @@ end
 
 function AwakerChatDataUtils.IsChatFinished(chatId)
   local completeList = AwakerChatDataUtils.GetCompleteDialogList()
-  do return table.contains, completeList end
-  return table.contains, completeList, chatId
+  return table.contains(completeList, chatId)
 end
 
 function AwakerChatDataUtils.GetSavedChatList(chatId)
@@ -327,14 +325,12 @@ function AwakerChatDataUtils.GetChatRoleId(chatId)
     end
   end
   local firstLine = AwakerChatDataUtils.GetFirstLineData(chatId)
-  do return table.unpack end
-  return table.unpack, firstLine and firstLine.TalkRole or {}, ipairs(list)
+  return table.unpack(firstLine and firstLine.TalkRole or {})
 end
 
 function AwakerChatDataUtils.GetChatIcon(chatId)
   local roleId, expression = AwakerChatDataUtils.GetChatRoleId(chatId)
-  do return AwakerChatDataUtils.GetChatRoleIcon, roleId end
-  return AwakerChatDataUtils.GetChatRoleIcon, roleId, expression
+  return AwakerChatDataUtils.GetChatRoleIcon(roleId, expression)
 end
 
 function AwakerChatDataUtils.GetRoleCfg(roleId)
@@ -351,15 +347,13 @@ function AwakerChatDataUtils.GetChatRoleIcon(roleId, expression)
     if PlayerDataUtils.IsInAprileFool() then
       local replacementTid = DT.GetConstant(CommonDefine.AvatarReplacementItemIdKey)
       if replacementTid and ItemDataUtils.IsAvatarItem(replacementTid) then
-        do return ItemDataUtils.GetAvatarIcon end
-        return ItemDataUtils.GetAvatarIcon, replacementTid
+        return ItemDataUtils.GetAvatarIcon(replacementTid)
       end
     end
     return genderItem.AVGAvatarRes
   else
     if roleCfg.AwakerResource then
-      do return PortraitUtils.GetMiniHead, roleCfg.AwakerResource end
-      return PortraitUtils.GetMiniHead, roleCfg.AwakerResource, expression
+      return PortraitUtils.GetMiniHead(roleCfg.AwakerResource, expression)
     end
     if roleCfg.HeadIcon then
       local headUrl = string.format("Portraits/Minihead/%s.png", roleCfg.HeadIcon)
@@ -377,8 +371,7 @@ function AwakerChatDataUtils.GetChatName(roleId)
   if roleCfg and roleCfg.RoleName then
     roleName = LT.Text(roleCfg.RoleName)
   end
-  do return StrUtils.ReplaceAvgContent end
-  return StrUtils.ReplaceAvgContent, roleName
+  return StrUtils.ReplaceAvgContent(roleName)
 end
 
 function AwakerChatDataUtils.GetChatSign(roleId)
@@ -386,8 +379,7 @@ function AwakerChatDataUtils.GetChatSign(roleId)
   if not roleCfg then
     return
   end
-  do return LT.Text end
-  return LT.Text, roleCfg.Sign
+  return LT.Text(roleCfg.Sign)
 end
 
 function AwakerChatDataUtils.TranslateContent(showText)

@@ -617,7 +617,7 @@ local Text_MonsterConfig = readonly({
     Text = "\"Serangga hipnosis\""
   },
   MonsterConfig_129799_Desc = {
-    Text = "Astaga! Di mana aku meletakkan 《Catatan Kejahatan Londinium》?! Ini kan aku susah payah pinjam dari kantor polisi——di tengah ratapan pustakawan, sang master sulap Casiah sedang menyerap \"emosi\" baru dari lautan pengetahuan."
+    Text = "Astaga! Di mana aku meletakkan \"Catatan Kejahatan Londinium\"?! Ini kan aku susah payah pinjam dari kantor polisi——di tengah ratapan pustakawan, sang master sulap Casiah sedang menyerap \"emosi\" baru dari lautan pengetahuan."
   },
   MonsterConfig_129799_MonsterName = {
     Text = "\"Ahli Sihir\""
@@ -683,22 +683,22 @@ local Text_MonsterConfig = readonly({
     Text = "Kawanan Laba-laba Dingin"
   },
   MonsterConfig_131421_Desc = {
-    Text = "Mereka meniru gerak Laba-laba Dingin saat berjalan, namun tak memiliki benang untuk berpegangan. Pelayan tanpa tuan, mengabdi pada masa depan yang telah dihapus."
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "Kawanan Laba-laba Jurang"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "Gerombolan Laba-laba Dingin, partikel dari jaring takdir. Yang terbentuk dari kumpulan tubuh laba-laba itu, adalah takdir itu sendiri."
   },
-  MonsterConfig_131422_MonsterName = {
+  MonsterConfig_131421_MonsterName = {
     Text = "Kawanan Laba-laba Dingin"
   },
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131422_Desc = {
     Text = "Mereka meniru gerak Laba-laba Dingin saat berjalan, namun tak memiliki benang untuk berpegangan. Pelayan tanpa tuan, mengabdi pada masa depan yang telah dihapus."
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "Kawanan Laba-laba Jurang"
+  },
+  MonsterConfig_131423_Desc = {
+    Text = "Gerombolan Laba-laba Dingin, partikel dari jaring takdir. Yang terbentuk dari kumpulan tubuh laba-laba itu, adalah takdir itu sendiri."
+  },
+  MonsterConfig_131423_MonsterName = {
+    Text = "Kawanan Laba-laba Dingin"
   },
   MonsterConfig_131424_Desc = {
     Text = "Gerombolan Laba-laba Dingin, partikel dari jaring takdir. Yang terbentuk dari kumpulan tubuh laba-laba itu, adalah takdir itu sendiri."
@@ -707,10 +707,10 @@ local Text_MonsterConfig = readonly({
     Text = "Kawanan Laba-laba Dingin"
   },
   MonsterConfig_131425_Desc = {
-    Text = "Gerombolan Laba-laba Dingin, partikel dari jaring takdir. Yang terbentuk dari kumpulan tubuh laba-laba itu, adalah takdir itu sendiri."
+    Text = "Mereka meniru gerak Laba-laba Dingin saat berjalan, namun tak memiliki benang untuk berpegangan. Pelayan tanpa tuan, mengabdi pada masa depan yang telah dihapus."
   },
   MonsterConfig_131425_MonsterName = {
-    Text = "Kawanan Laba-laba Dingin"
+    Text = "Kawanan Laba-laba Jurang"
   },
   MonsterConfig_131426_Desc = {
     Text = "Mereka meniru gerak Laba-laba Dingin saat berjalan, namun tak memiliki benang untuk berpegangan. Pelayan tanpa tuan, mengabdi pada masa depan yang telah dihapus."
@@ -731,16 +731,16 @@ local Text_MonsterConfig = readonly({
     Text = "Kawanan Laba-laba Jurang"
   },
   MonsterConfig_131429_Desc = {
-    Text = "Mereka meniru gerak Laba-laba Dingin saat berjalan, namun tak memiliki benang untuk berpegangan. Pelayan tanpa tuan, mengabdi pada masa depan yang telah dihapus."
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "Kawanan Laba-laba Jurang"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "Gerombolan Laba-laba Dingin, partikel dari jaring takdir. Yang terbentuk dari kumpulan tubuh laba-laba itu, adalah takdir itu sendiri."
   },
-  MonsterConfig_131430_MonsterName = {
+  MonsterConfig_131429_MonsterName = {
     Text = "Kawanan Laba-laba Dingin"
+  },
+  MonsterConfig_131430_Desc = {
+    Text = "Mereka meniru gerak Laba-laba Dingin saat berjalan, namun tak memiliki benang untuk berpegangan. Pelayan tanpa tuan, mengabdi pada masa depan yang telah dihapus."
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "Kawanan Laba-laba Jurang"
   },
   MonsterConfig_131431_Desc = {
     Text = "Mereka meniru gerak Laba-laba Dingin saat berjalan, namun tak memiliki benang untuk berpegangan. Pelayan tanpa tuan, mengabdi pada masa depan yang telah dihapus."
@@ -1691,13 +1691,13 @@ local Text_MonsterConfig = readonly({
     Text = "\"Kenangan Samudra\""
   },
   MonsterConfig_14091_Desc = {
-    Text = "Para Pengubah Bentuk memilih kerangka ini, abadi dan konstan. Waspadai serangan parasit mereka."
+    Text = "Para Pengubah Wujud memilih raga ini, purba dan kekal. Waspadalah terhadap serangan parasit mereka."
   },
   MonsterConfig_14091_MonsterName = {
     Text = "Kreatur Laut"
   },
   MonsterConfig_14092_Desc = {
-    Text = "Para Transformator memilih kerangka tubuh ini, lincah dan tangguh. Waspadai serangan parasit mereka."
+    Text = "Para Pengubah Wujud memilih raga ini, lincah dan tangguh. Waspadalah terhadap serangan parasit mereka."
   },
   MonsterConfig_14092_MonsterName = {
     Text = "Kreatur Laut"
@@ -2014,8 +2014,92 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "Kawanan Pemburu Hati"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "\"Cacing Makrofag\""
+  MonsterConfig_150109_Desc = {
+    Text = [[
+Dia adalah keinginan. Dia adalah kerakusan. Dia adalah ketamakan.
+Dia adalah gunung.]]
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "\"Cacing Gunung\""
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "Monster Pelarut Bejana"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "Monster Pelarut Bejana"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "Monster Pelarut Tumbuhan B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "Monster Pelarut Tumbuhan A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "Monster Pelarut Tumbuhan Elite"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "Pemimpin Monster Pelarut Tumbuhan"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "Monster Pelarut Tumbuhan A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "Monster Pelarut Tumbuhan B"
+  },
+  MonsterConfig_153213_MonsterName = {Text = "Nefraea"},
+  MonsterConfig_153987_MonsterName = {
+    Text = "Teks Placeholder Sementara"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "Teks Placeholder Sementara"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "Teks Placeholder Sementara"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "Teks sementara"
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "Teks Placeholder Sementara"
   },
   MonsterConfig_20789_Desc = {
     Text = "Siswa Mythag yang terkorosi oleh D-lendir, penampilannya memilukan."
@@ -2152,7 +2236,7 @@ local Text_MonsterConfig = readonly({
     Text = "\"Pemburu Tengkorak\""
   },
   MonsterConfig_23773_Desc = {
-    Text = "Astaga! Di mana aku meletakkan 《Catatan Kejahatan Londinium》?! Ini kan aku susah payah pinjam dari kantor polisi——di tengah ratapan pustakawan, sang master sulap Casiah sedang menyerap \"emosi\" baru dari lautan pengetahuan."
+    Text = "Astaga! Di mana aku meletakkan \"Catatan Kejahatan Londinium\"?! Ini kan aku susah payah pinjam dari kantor polisi——di tengah ratapan pustakawan, sang master sulap Casiah sedang menyerap \"emosi\" baru dari lautan pengetahuan."
   },
   MonsterConfig_23773_MonsterName = {
     Text = "\"Ahli Sihir\""
@@ -2838,7 +2922,7 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_60100_Desc = {
     Text = "Sebuah lelucon."
   },
-  MonsterConfig_60100_MonsterName = {Text = "「N?」"},
+  MonsterConfig_60100_MonsterName = {Text = "\"N?\""},
   MonsterConfig_60101_Desc = {
     Text = "Komandan penjaga lentera yang luar biasa dari Komite. Dia memelihara cahaya hingga sinarnya menyebar ke setiap sudut."
   },

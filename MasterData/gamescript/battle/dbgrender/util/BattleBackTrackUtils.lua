@@ -1,13 +1,33 @@
 local BattleBackTrackUtils = {}
 
 function BattleBackTrackUtils.IsOpen()
-  do return end
-  return BattlePassDataUtils.IsCore, nil
+  return BattlePassDataUtils.IsCore()
+end
+
+function BattleBackTrackUtils.GetDailyFreeMaxTimes()
+  return DT.GetOriginalConstant("BacktrackDailyFreeTimes", 5)
+end
+
+function BattleBackTrackUtils.GetDailyFreeRemainTimes()
+  local battleRender = bg.battleRender
+  return battleRender and battleRender.freeRewindLeftTimes or 0
+end
+
+function BattleBackTrackUtils.IsFeatureUnlock()
+  local _, unlocked = PlayerDataUtils.IsFeatureUnlock(CommonDefine.FeatureId.BattlePass, PlayerDataUtils.GetFeatureMainTypeKey())
+  return unlocked
+end
+
+function BattleBackTrackUtils.HasDailyFreeChance()
+  return BattleBackTrackUtils.GetDailyFreeRemainTimes() > 0
+end
+
+function BattleBackTrackUtils.CanUse()
+  return not BattleBackTrackUtils.IsFeatureUnlock() or BattleBackTrackUtils.IsOpen() or BattleBackTrackUtils.HasDailyFreeChance()
 end
 
 function BattleBackTrackUtils.GetCorePrivilegeLockTipText()
-  do return PlayerDataUtils.GetFeatureLogicUnlockTips, CommonDefine.FeatureId.BattlePass, PlayerDataUtils.GetFeatureMainTypeKey() end
-  return PlayerDataUtils.GetFeatureLogicUnlockTips, CommonDefine.FeatureId.BattlePass, PlayerDataUtils.GetFeatureMainTypeKey()
+  return PlayerDataUtils.GetFeatureLogicUnlockTips(CommonDefine.FeatureId.BattlePass, PlayerDataUtils.GetFeatureMainTypeKey())
 end
 
 function BattleBackTrackUtils.TryShowCorePrivilegeLockedTip()
@@ -19,8 +39,21 @@ function BattleBackTrackUtils.TryShowCorePrivilegeLockedTip()
   return false
 end
 
+function BattleBackTrackUtils.JumpToPassportBuyCore()
+  if BattleBackTrackUtils.IsFeatureUnlock() then
+    BattlePassDataUtils.OpenBuyCore()
+  else
+    BattleBackTrackUtils.TryShowCorePrivilegeLockedTip()
+  end
+end
+
+function BattleBackTrackUtils.ShowJumpToPassportTips()
+  Alert.ShowStr(LT.Text("BacktrackJumptoPassportTips"), function()
+  end, BattleBackTrackUtils.JumpToPassportBuyCore)
+end
+
 function BattleBackTrackUtils.BackToRound(round, forBattleRestart)
-  if not forBattleRestart and not BattleBackTrackUtils.IsOpen() then
+  if not forBattleRestart and not BattleBackTrackUtils.CanUse() then
     return
   end
   Logger.Info("[BattleBackTrack] BackToRound round=%s forBattleRestart=%s", round, tostring(forBattleRestart))
@@ -66,20 +99,45 @@ function BattleBackTrackUtils.ShowFailTips(cancelCallback, confirmCallback, effe
 end
 
 function BattleBackTrackUtils.CheckShowBackTrackTutorial()
-  if BattleBackTrackUtils.IsOpen() and ClientDataUtils.GetClientSubData(cd.ClientSubKey.BattleTrackBackTutorial) == nil then
+  if BattleBackTrackUtils.CanUse() and ClientDataUtils.GetClientSubData(cd.ClientSubKey.BattleTrackBackTutorial) == nil then
     ClientDataUtils.SetClientSubData(cd.ClientSubKey.BattleTrackBackTutorial, 1)
     UIManager.Instance:Reopen(Urls.TutorialSimpleView, 120371)
   end
 end
 
 function BattleBackTrackUtils.ShouldShowNewTag()
-  return BattleBackTrackUtils.IsOpen() and ClientDataUtils.GetClientSubData(cd.ClientSubKey.BattleTrackBackNewTag) == nil
+  return BattleBackTrackUtils.CanUse() and ClientDataUtils.GetClientSubData(cd.ClientSubKey.BattleTrackBackNewTag) == nil
 end
 
 function BattleBackTrackUtils.MarkNewTagClicked()
   if BattleBackTrackUtils.ShouldShowNewTag() then
     ClientDataUtils.SetClientSubData(cd.ClientSubKey.BattleTrackBackNewTag, 1)
   end
+end
+
+function BattleBackTrackUtils.GetCurBoutHasAction()
+  if not bg.battleDataCenter then
+    return nil
+  end
+  return bg.battleDataCenter:GetPlayerRoleProperty(bc.BattleProperty.rewind_bout_has_action)
+end
+
+function BattleBackTrackUtils.TryShowRewindCurBoutNoActionTips(round, confirmCb)
+  if BattleBackTrackUtils.IsOpen() or not BattleBackTrackUtils.HasDailyFreeChance() then
+    return false
+  end
+  if round <= 1 then
+    return false
+  end
+  if not bg.battleDataCenter or round ~= bg.battleDataCenter:GetCurBout() then
+    return false
+  end
+  if 0 ~= BattleBackTrackUtils.GetCurBoutHasAction() then
+    return false
+  end
+  Alert.ShowStr(LT.Text("BacktrackNoActionTips"), function()
+  end, confirmCb)
+  return true
 end
 
 function BattleBackTrackUtils.OpenRebirthChargeView(viewData)

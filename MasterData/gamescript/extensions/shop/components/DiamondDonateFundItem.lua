@@ -101,13 +101,11 @@ function DiamondDonateFundItem:_CalRankReward(rst, rankReward)
 end
 
 function DiamondDonateFundItem:_IsGot()
-  do return DiamondShopDataUtils.IsDiamondExchangeGot, self.curGroup end
-  return DiamondShopDataUtils.IsDiamondExchangeGot, self.curGroup, self.index
+  return DiamondShopDataUtils.IsDiamondExchangeGot(self.curGroup, self.index)
 end
 
 function DiamondDonateFundItem:_GetCyclesNum(index)
-  do return math.floor end
-  return math.floor, (index - 1) / #self.awardsData, #self.awardsData
+  return math.floor((index - 1) / #self.awardsData)
 end
 
 function DiamondDonateFundItem:_GetOneCycleTotalExchange()

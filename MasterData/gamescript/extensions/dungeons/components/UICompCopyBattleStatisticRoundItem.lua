@@ -225,8 +225,7 @@ function UICompCopyBattleStatisticRoundItem:_IsSingleOwnerStatisticRow(row)
 end
 
 function UICompCopyBattleStatisticRoundItem:_GetSingleOwnerStatisticLabel(row)
-  do return CopyBattleStatisticsDataUtils.ResolveSkillRowDisplayLabel end
-  return CopyBattleStatisticsDataUtils.ResolveSkillRowDisplayLabel, row
+  return CopyBattleStatisticsDataUtils.ResolveSkillRowDisplayLabel(row)
 end
 
 function UICompCopyBattleStatisticRoundItem:_RefreshSingleOwnerStatisticRow(row, ui)

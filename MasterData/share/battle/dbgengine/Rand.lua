@@ -28,11 +28,9 @@ end
 
 function Rand:randomseed(seed)
   if nil == seed then
-    do return math.randomseed, os.time() end
-    return math.randomseed, os.time()
+    return math.randomseed(os.time())
   end
-  do return math.randomseed end
-  return math.randomseed, seed
+  return math.randomseed(seed)
 end
 
 return Rand

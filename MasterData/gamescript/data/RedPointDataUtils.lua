@@ -119,6 +119,13 @@ function RedPointDataUtils.AddRedpointDataByServerNotice(dat)
     if redType == RedPointDataUtils.RedType.Item then
       RedPointDataUtils.UpdateEmojiNew()
     end
+    if redType == RedPointDataUtils.RedType.Mail then
+      if MailModel and MailModel.Instance then
+        MailModel.Instance:MarkInboxDirty()
+      end
+    elseif redType == RedPointDataUtils.RedType.TreasureMail and MailModel and MailModel.Instance then
+      MailModel.Instance:MarkTreasureDirty()
+    end
   end
   SocialRedUtils.UpdateAvatarRed()
 end
@@ -313,10 +320,13 @@ end
 
 function RedPointDataUtils.IsShowStageGroupAchievementReward(stageGroupId)
   local MainCopyDataUtils = require("Data.MainCopyDataUtils")
+  if not stageGroupId then
+    return false
+  end
   for _, stageData in ipairs(MainCopyDataUtils.GetStageList(stageGroupId)) do
     if not stageData.achivement or not table.next(stageData.achivement) then
     else
-      for stageId, achieveState in pairs(stageData.achivement) do
+      for _, achieveState in pairs(stageData.achivement) do
         if achieveState == cd.MainCopyAchieveState.IsFinish then
           return RedPointDataUtils.RedAttrType.Red
         end
@@ -408,8 +418,7 @@ function RedPointDataUtils.IsAwakerAffectionBreakthroughRedShow(awakerId, lv)
     if not canBreak then
       return false
     end
-    do return AwakerFavorabilityCfgUtils.HasEnoughBreakoutItems, awakerId end
-    return AwakerFavorabilityCfgUtils.HasEnoughBreakoutItems, awakerId, lv
+    return AwakerFavorabilityCfgUtils.HasEnoughBreakoutItems(awakerId, lv)
   end
   local likeLevel = AwakerFavorabilityCfgUtils.GetAwkerLikeLevel(awakerId)
   if breakthroughLv > likeLevel then
@@ -521,13 +530,11 @@ function RedPointDataUtils.GetActivityKarenTaskEntryRed()
 end
 
 function RedPointDataUtils.GetActivityKarenSignEntryRed()
-  do return RedPointDataUtils._GetActivitySignEntryRed end
-  return RedPointDataUtils._GetActivitySignEntryRed, ActivityDefine.ActivityType.GoldenWeekActivity
+  return RedPointDataUtils._GetActivitySignEntryRed(ActivityDefine.ActivityType.GoldenWeekActivity)
 end
 
 function RedPointDataUtils.GetSummerChapter1SignEntryRed()
-  do return RedPointDataUtils._GetActivitySignEntryRed end
-  return RedPointDataUtils._GetActivitySignEntryRed, ActivityDefine.ActivityType.SummerChapter1Activity
+  return RedPointDataUtils._GetActivitySignEntryRed(ActivityDefine.ActivityType.SummerChapter1Activity)
 end
 
 function RedPointDataUtils._GetActivitySignEntryRed(activityType)
@@ -579,8 +586,7 @@ function RedPointDataUtils.IsShowTalentRed(talentTid)
   if not AwakerTalentExtModel.Instance:IsUnlocked(talentTid) then
     return false
   end
-  do return RedPointDataUtils.IsItemEnoughRedShow end
-  return RedPointDataUtils.IsItemEnoughRedShow, requireItems, talentTid
+  return RedPointDataUtils.IsItemEnoughRedShow(requireItems)
 end
 
 function RedPointDataUtils.IsItemEnoughRedShow(itemList)
@@ -704,8 +710,7 @@ function RedPointDataUtils.GetRedPointStateByRedData(dat, args)
     local ret = RedPointDataUtils.ShowRedPointState(dat)
     return ret
   else
-    do return RedPointDataUtils.ShowRedPointState end
-    return RedPointDataUtils.ShowRedPointState, dat, ipairs(args)
+    return RedPointDataUtils.ShowRedPointState(dat)
   end
 end
 
@@ -735,10 +740,9 @@ function RedPointDataUtils.GetSocialRed()
   if communityRed then
     return communityRed
   end
-  do return SocialRedUtils.GetSocialRed end
-  return SocialRedUtils.GetSocialRed, {
+  return SocialRedUtils.GetSocialRed({
     SocialSubType.NewFans
-  }, SocialSubType.NewFans
+  })
 end
 
 function RedPointDataUtils.ShowMainAwaker()
@@ -847,8 +851,7 @@ function RedPointDataUtils.CheckSummonRed(poolId)
   if summonPoolCfg and summonPoolCfg.SummonTask and TaskDataUtils.IsCanGetRward(summonPoolCfg.SummonTask) then
     table.insert(redReturnGroup, RedPointDataUtils.RedAttrType.Red)
   end
-  do return RedPointDataUtils.PickHighWeightRedData end
-  return RedPointDataUtils.PickHighWeightRedData, redReturnGroup, RedPointDataUtils.RedAttrType.Red
+  return RedPointDataUtils.PickHighWeightRedData(redReturnGroup)
 end
 
 function RedPointDataUtils.IsShowPoolsCurrencyEnough()
@@ -892,8 +895,7 @@ function RedPointDataUtils.IsShowSummonRecommend()
   for _, poolData in pairs(SummonDataUtils.GetSortedPoolList()) do
     table.insert(redDataGroup, RedPointDataUtils.GetRedPointState(SummonDataUtils.GetRedTypeByPoolId(poolData.tid)))
   end
-  do return RedPointDataUtils.PickHighWeightRedData end
-  return RedPointDataUtils.PickHighWeightRedData, redDataGroup, pairs(SummonDataUtils.GetSortedPoolList())
+  return RedPointDataUtils.PickHighWeightRedData(redDataGroup)
 end
 
 function RedPointDataUtils.IsShowSummon()
@@ -939,8 +941,7 @@ function RedPointDataUtils.IsShowArenaNew()
 end
 
 function RedPointDataUtils.IsShowMock()
-  do return RedPointDataUtils.GetRedPointState end
-  return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.MockCopy
+  return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.MockCopy)
 end
 
 function RedPointDataUtils.IsShowSchoolTowerNew()
@@ -955,8 +956,7 @@ function RedPointDataUtils.IsShowSchoolTowerNew()
   local redReturnGroup = {}
   table.insert(redReturnGroup, RedPointDataUtils.IsShowSchoolTowerByStageGroupType(cd.StageGroupType.AlternationSchoolTower))
   table.insert(redReturnGroup, RedPointDataUtils.IsShowSchoolTowerByStageGroupType(cd.StageGroupType.DisposableSchoolTower))
-  do return RedPointDataUtils.PickHighWeightRedData end
-  return RedPointDataUtils.PickHighWeightRedData, redReturnGroup, RedPointDataUtils.IsShowSchoolTowerByStageGroupType(cd.StageGroupType.DisposableSchoolTower)
+  return RedPointDataUtils.PickHighWeightRedData(redReturnGroup)
 end
 
 function RedPointDataUtils.IsShowAbyssScorePrize()
@@ -964,8 +964,7 @@ function RedPointDataUtils.IsShowAbyssScorePrize()
   if not unlocked then
     return false
   end
-  do return RedPointDataUtils.GetRedPointState end
-  return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.AbyssChallengeScorePrize
+  return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.AbyssChallengeScorePrize)
 end
 
 function RedPointDataUtils.IsShowAbyssRed()
@@ -977,8 +976,7 @@ function RedPointDataUtils.IsShowAbyssRed()
   if dat and dat.isNew then
     return RedPointDataUtils.RedAttrType.IsNew
   end
-  do return end
-  return RedPointDataUtils.IsShowAbyssScorePrize
+  return RedPointDataUtils.IsShowAbyssScorePrize()
 end
 
 function RedPointDataUtils.IsShowSchoolTowerByStageGroupType(stageGroupType)
@@ -992,8 +990,7 @@ function RedPointDataUtils.IsShowSchoolTowerByStageGroupType(stageGroupType)
       table.insert(redReturnGroup, RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.MainStageGetAward, {id}))
     end
   end
-  do return RedPointDataUtils.PickHighWeightRedData end
-  return RedPointDataUtils.PickHighWeightRedData, redReturnGroup, pairs(disposableTowerIds)
+  return RedPointDataUtils.PickHighWeightRedData(redReturnGroup)
 end
 
 function RedPointDataUtils.PickHighWeightRedData(redReturnGroup)
@@ -1034,8 +1031,7 @@ function RedPointDataUtils.IsShowDailyChallengeWeekRewardNew()
   if not unlocked then
     return false
   end
-  do return RedPointDataUtils.GetRedPointState end
-  return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.DailyChallengeWeekReward
+  return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.DailyChallengeWeekReward)
 end
 
 function RedPointDataUtils.IsShowDailyChallengeWeekAchieveRewardNew()
@@ -1043,13 +1039,11 @@ function RedPointDataUtils.IsShowDailyChallengeWeekAchieveRewardNew()
   if not unlocked then
     return false
   end
-  do return RedPointDataUtils.GetRedPointState end
-  return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.DailyChallengeWeekAchieveReward
+  return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.DailyChallengeWeekAchieveReward)
 end
 
 function RedPointDataUtils.IsMonthCardExpire()
-  do return RedPointDataUtils.GetRedPointState end
-  return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.MonthCardExpire
+  return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.MonthCardExpire)
 end
 
 function RedPointDataUtils.IsShowPVPRankReward()
@@ -1058,8 +1052,7 @@ function RedPointDataUtils.IsShowPVPRankReward()
 end
 
 function RedPointDataUtils.IsPVPChallengeTaskReward()
-  do return TaskDataUtils.IsTaskTypeHaveReceiveState end
-  return TaskDataUtils.IsTaskTypeHaveReceiveState, cd.TaskType.TaskType_PVPRewardTask
+  return TaskDataUtils.IsTaskTypeHaveReceiveState(cd.TaskType.TaskType_PVPRewardTask)
 end
 
 function RedPointDataUtils.IsSeasonGameplayTaskRewardAvailable(gameplayType)
@@ -1071,8 +1064,7 @@ function RedPointDataUtils.IsSeasonGameplayTaskRewardAvailable(gameplayType)
   if not taskTid or 0 == taskTid then
     return false
   end
-  do return TaskDataUtils.IsTaskCanReward end
-  return TaskDataUtils.IsTaskCanReward, taskTid
+  return TaskDataUtils.IsTaskCanReward(taskTid)
 end
 
 function RedPointDataUtils.IsPvpSeasonRotationTaskRewardAvailable()
@@ -1081,8 +1073,7 @@ function RedPointDataUtils.IsPvpSeasonRotationTaskRewardAvailable()
 end
 
 function RedPointDataUtils.IsRailWayTaskCanReceive()
-  do return TaskDataUtils.IsTaskTypeHaveReceiveState end
-  return TaskDataUtils.IsTaskTypeHaveReceiveState, cd.TaskType.TaskType_RailWay
+  return TaskDataUtils.IsTaskTypeHaveReceiveState(cd.TaskType.TaskType_RailWay)
 end
 
 function RedPointDataUtils.IsRailWayEntryRed()
@@ -1095,8 +1086,7 @@ function RedPointDataUtils.IsRailWayEntryRed()
 end
 
 function RedPointDataUtils.IsShowCareerLevelReward(careerLevelType)
-  do return CareerLevelModel.Instance.IsCareerCanReceive, CareerLevelModel.Instance end
-  return CareerLevelModel.Instance.IsCareerCanReceive, CareerLevelModel.Instance, careerLevelType
+  return CareerLevelModel.Instance:IsCareerCanReceive(careerLevelType)
 end
 
 function RedPointDataUtils.UpdateEmojiNew()
@@ -1155,16 +1145,14 @@ end
 
 function RedPointDataUtils.IsGiftBagRefresh()
   if RedPointDataUtils.IsShowEnergyCardRed() then
-    do return end
-    return RedPointDataUtils.IsShowEnergyCardRed, nil, nil, nil
+    return RedPointDataUtils.IsShowEnergyCardRed()
   end
   local shopKey = MainShopDataUtils.GetShopRealType(cd.MainShopTypeTag.GiftBag)
   local _, unlocked = PlayerDataUtils.IsFeatureUnlock(cd.FeatureId.Shop, shopKey)
   if not unlocked then
     return false
   end
-  do return end
-  return RedPointDataUtils.GetFirstClearShopListRed
+  return RedPointDataUtils.GetFirstClearShopListRed()
 end
 
 function RedPointDataUtils.IsShowEnergyCardRed()
@@ -1204,8 +1192,7 @@ function RedPointDataUtils.IsShowSocialInviteRed()
       return RedPointDataUtils.RedAttrType.Red
     end
   end
-  do return RedPointDataUtils.GetRedDataByTid, RedPointDataUtils.RedType.InvitationCode end
-  return RedPointDataUtils.GetRedDataByTid, RedPointDataUtils.RedType.InvitationCode, 0, ipairs(taskList)
+  return RedPointDataUtils.GetRedDataByTid(RedPointDataUtils.RedType.InvitationCode, 0)
 end
 
 function RedPointDataUtils.ClearActivityTaskGroupFirstOpenRed(taskGroupTid, activityTid)
@@ -1218,8 +1205,7 @@ end
 
 function RedPointDataUtils.IsStageFirstClearGoodFirstOpen(shopTid)
   local saveKey = tostring(shopTid)
-  do return RedPointDataUtils.IsShowClientRed, cd.ClientDataMainKey.FirstClearGoodsFirstOpen, saveKey end
-  return RedPointDataUtils.IsShowClientRed, cd.ClientDataMainKey.FirstClearGoodsFirstOpen, saveKey, RedPointDataUtils.RedAttrType.IsNew
+  return RedPointDataUtils.IsShowClientRed(cd.ClientDataMainKey.FirstClearGoodsFirstOpen, saveKey, RedPointDataUtils.RedAttrType.IsNew)
 end
 
 function RedPointDataUtils.ClearStageFirstClearGoodFirstOpen(shopTid)
@@ -1232,8 +1218,7 @@ function RedPointDataUtils.IsLimitGoodFirstOpen(shopTid)
   if MainShopDataUtils.IsOwnSkinInSale(shopTid) then
     return
   end
-  do return RedPointDataUtils.IsShowClientRed, cd.ClientDataMainKey.LimitGoodFirstOpen, saveKey end
-  return RedPointDataUtils.IsShowClientRed, cd.ClientDataMainKey.LimitGoodFirstOpen, saveKey, RedPointDataUtils.RedAttrType.IsNew
+  return RedPointDataUtils.IsShowClientRed(cd.ClientDataMainKey.LimitGoodFirstOpen, saveKey, RedPointDataUtils.RedAttrType.IsNew)
 end
 
 function RedPointDataUtils.ClearLimitGoodFirstOpen(shopTid)
@@ -1319,18 +1304,15 @@ function RedPointDataUtils.IsShowShop()
     return RedPointDataUtils.RedAttrType.Red
   end
   if RedPointDataUtils.IsShowEnergyCardRed() then
-    do return end
-    return RedPointDataUtils.IsShowEnergyCardRed, pairs(tabTypeGroup)
+    return RedPointDataUtils.IsShowEnergyCardRed()
   end
   if RedPointDataUtils.GetShopDataRed() then
-    do return end
-    return RedPointDataUtils.GetShopDataRed, pairs(tabTypeGroup)
+    return RedPointDataUtils.GetShopDataRed()
   end
-  do return end
-  return RedPointDataUtils.HasFreeGoods, pairs(tabTypeGroup)
+  return RedPointDataUtils.HasFreeGoods()
 end
 
-function RedPointDataUtils.GetShopTagRedData(typeTag)
+function RedPointDataUtils.GetShopTagRedData(typeTag, shopTypeTid)
   local multiUiGroups = MainShopDataUtils.GetMultiUIGroups()
   if multiUiGroups[typeTag] then
     local ret
@@ -1354,23 +1336,18 @@ function RedPointDataUtils.GetShopTagRedData(typeTag)
     end
     return ret
   elseif typeTag == cd.MainShopTypeTag.LimitedTimeGiftBox then
-    do return end
-    return RedPointDataUtils.IsShowLimitedTimeGiftBoxRed, MainShopDataUtils.IsHaveFreeGoodsInShopType(typeTag)
+    return RedPointDataUtils.IsShowLimitedTimeGiftBoxRed()
   end
   if not MainShopDataUtils.GetFeatrueUnlockByMainShopTypeTag(typeTag) then
     return false
   end
-  local ret = RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.Shop, {
-    MainShopDataUtils.GetShopRealType(typeTag)
-  })
-  if ret then
-    return ret
-  end
-  ret = RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.MainShop, {
-    MainShopDataUtils.GetShopRealType(typeTag)
-  })
-  if ret then
-    return ret
+  local queryShopTypeId = shopTypeTid or MainShopDataUtils.GetShopRealType(typeTag)
+  if queryShopTypeId then
+    local ret = RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.Shop, {queryShopTypeId})
+    ret = ret or RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.MainShop, {queryShopTypeId})
+    if ret then
+      return ret
+    end
   end
   local isFree, redType = MainShopDataUtils.IsHaveFreeGoodsInShopType(typeTag)
   if isFree then
@@ -1460,8 +1437,7 @@ function RedPointDataUtils.GetShopTypeRed(shopTypeTid)
     return ret
   end
   if typeTag == cd.MainShopTypeTag.GiftBag then
-    do return end
-    return RedPointDataUtils.IsGiftBagRefresh, {shopTypeTid}, shopTypeTid
+    return RedPointDataUtils.IsGiftBagRefresh()
   end
   return false
 end
@@ -1765,8 +1741,7 @@ function RedPointDataUtils.TrialStageHasAward(stageId)
 end
 
 function RedPointDataUtils.HasFreeTrialAward()
-  do return FreeTrialController.Instance.HasFreeTrialAward end
-  return FreeTrialController.Instance.HasFreeTrialAward, FreeTrialController.Instance
+  return FreeTrialController.Instance:HasFreeTrialAward()
 end
 
 function RedPointDataUtils.IsShowTaskReceiveRedDot(pageList)
@@ -1876,8 +1851,7 @@ function RedPointDataUtils.IsShowCollectionItem(tid)
 end
 
 function RedPointDataUtils.IsShowAllCollection()
-  do return RedPointDataUtils.GetRedPointState end
-  return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.Collection
+  return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.Collection)
 end
 
 function RedPointDataUtils.NewAllCollectionReward()
@@ -1905,8 +1879,7 @@ function RedPointDataUtils.NewCollectionReward(rewardType)
     return false
   end
   if rewardType == ArtCollectionDefine.CGType then
-    do return end
-    return RedPointDataUtils.NewCGCollectionReward, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return RedPointDataUtils.NewCGCollectionReward()
   end
   local cfgList = ArtCollectionRewardModel.Instance:GetTaskCfg()[rewardType]
   local taskDataList = ArtCollectionRewardModel.Instance:GetTaskData()
@@ -1942,8 +1915,7 @@ function RedPointDataUtils.IsShowMainCopy()
   table.insert(redReturnGroup, SubplotRedUtils.GetLargeSubplotRed())
   table.insert(redReturnGroup, SubplotRedUtils.GetSpecialSubplotRed())
   table.insert(redReturnGroup, RedPointDataUtils.IsFeatureFirstOpen(cd.FeatureId.ConfessionEvent))
-  do return RedPointDataUtils.PickHighWeightRedData end
-  return RedPointDataUtils.PickHighWeightRedData, redReturnGroup, RedPointDataUtils.IsFeatureFirstOpen(cd.FeatureId.ConfessionEvent)
+  return RedPointDataUtils.PickHighWeightRedData(redReturnGroup)
 end
 
 function RedPointDataUtils.IsMainStageResonanceShow(resonanceGroupId, isShowExtraItem, fromActivityId)
@@ -1993,8 +1965,7 @@ function RedPointDataUtils.IsStageGroupResonanceRedShow(stageGroupTid)
 end
 
 function RedPointDataUtils.IsResonanceShow(resonanceId)
-  do return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.MainStageResonance end
-  return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.MainStageResonance, {resonanceId}, resonanceId
+  return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.MainStageResonance, {resonanceId})
 end
 
 function RedPointDataUtils.UpdateMainStageResonance(resonanceGroupId)
@@ -2039,15 +2010,13 @@ function RedPointDataUtils.IsShowResCopy()
   end
   local red = RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.ResCopyNew)
   if not red then
-    do return RedPointDataUtils.IsTaskListRedByConstKey end
-    return RedPointDataUtils.IsTaskListRedByConstKey, "DailyMaterialPerfectRewardTaskGroup"
+    return RedPointDataUtils.IsTaskListRedByConstKey("DailyMaterialPerfectRewardTaskGroup")
   end
   return red
 end
 
 function RedPointDataUtils.IsShowResSubCopyNew(stageGroupId)
-  do return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.ResCopyNew end
-  return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.ResCopyNew, {stageGroupId}, stageGroupId
+  return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.ResCopyNew, {stageGroupId})
 end
 
 function RedPointDataUtils.IsShowTrinketCopy()
@@ -2073,8 +2042,7 @@ function RedPointDataUtils.IsShowTrinketNew()
 end
 
 function RedPointDataUtils.IsShowTrinketSubCopyNew(stageGroupId)
-  do return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.TrinketCopyNew end
-  return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.TrinketCopyNew, {stageGroupId}, stageGroupId
+  return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.TrinketCopyNew, {stageGroupId})
 end
 
 function RedPointDataUtils.IsShowBattle()
@@ -2083,8 +2051,7 @@ end
 
 function RedPointDataUtils.IsTaskListRedByConstKey(constKey)
   local allTaskMap = TaskDataUtils.GetConstKeyTaskMap(constKey)
-  do return RedPointDataUtils.IsTaskListRed end
-  return RedPointDataUtils.IsTaskListRed, allTaskMap
+  return RedPointDataUtils.IsTaskListRed(allTaskMap)
 end
 
 function RedPointDataUtils.IsTaskListRed(taskList)
@@ -2138,8 +2105,7 @@ function RedPointDataUtils.IsShowBagRedPoint()
       return "red"
     end
   end
-  do return RedPointDataUtils.GetRedPointState end
-  return RedPointDataUtils.GetRedPointState, RedTypeDefine.RedType.SpecificItemOnceRed, ipairs(list)
+  return RedPointDataUtils.GetRedPointState(RedTypeDefine.RedType.SpecificItemOnceRed)
 end
 
 function RedPointDataUtils.InitSpecificItemOnceRed()
@@ -2315,14 +2281,12 @@ end
 
 function RedPointDataUtils.IsBackTrackShowOnceRed(uid)
   local redType = RedTypeDefine.RedType.BackTrackOnce
-  do return RedPointDataUtils._IsBackTrackShowRed, uid end
-  return RedPointDataUtils._IsBackTrackShowRed, uid, redType
+  return RedPointDataUtils._IsBackTrackShowRed(uid, redType)
 end
 
 function RedPointDataUtils.IsBackTrackResidentShowRed(uid)
   local redType = RedTypeDefine.RedType.BackTrack
-  do return RedPointDataUtils._IsBackTrackShowRed, uid end
-  return RedPointDataUtils._IsBackTrackShowRed, uid, redType
+  return RedPointDataUtils._IsBackTrackShowRed(uid, redType)
 end
 
 function RedPointDataUtils.IsBackTrackShowRed(uid)
@@ -2722,8 +2686,7 @@ function RedPointDataUtils.GetDonationBoxRed(args)
   if ret then
     return ret
   end
-  do return RedPointDataUtils.GetRedPointState, RedTypeDefine.RedType.DonationBox end
-  return RedPointDataUtils.GetRedPointState, RedTypeDefine.RedType.DonationBox, args
+  return RedPointDataUtils.GetRedPointState(RedTypeDefine.RedType.DonationBox, args)
 end
 
 function RedPointDataUtils.IsShowBattleTeachingEntryRed()
@@ -2744,8 +2707,7 @@ function RedPointDataUtils.ClearBattleTeachingItemRed(stageTid)
 end
 
 function RedPointDataUtils.IsShowBattleTeachingItemRed(stageTid)
-  do return RedPointDataUtils.IsShowClientRed, CommonDefine.ClientDataMainKey.BattleTeachingStage, (tostring(stageTid)) end
-  return RedPointDataUtils.IsShowClientRed, CommonDefine.ClientDataMainKey.BattleTeachingStage, tostring(stageTid), RedPointDataUtils.RedAttrType.IsNew
+  return RedPointDataUtils.IsShowClientRed(CommonDefine.ClientDataMainKey.BattleTeachingStage, tostring(stageTid), RedPointDataUtils.RedAttrType.IsNew)
 end
 
 function RedPointDataUtils.GetCommunityRed()
@@ -2805,8 +2767,7 @@ function RedPointDataUtils.IsShowDailyChallengeAchieveRewardNew(parentTaskId)
   if not unlocked then
     return false
   end
-  do return DailyChallengeDataUtils.IsHaveAchievementReward end
-  return DailyChallengeDataUtils.IsHaveAchievementReward, parentTaskId
+  return DailyChallengeDataUtils.IsHaveAchievementReward(parentTaskId)
 end
 
 function RedPointDataUtils.IsShowDailyChallengeExpRewardNew()

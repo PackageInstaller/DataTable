@@ -3,10 +3,10 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Charge = readonly({
   Charge_119930_Name = {
-    Text = "১৯৮০ সিলভার প্রাইম"
+    Text = "1980 সিলভার প্রাইম"
   },
   Charge_119934_Name = {
-    Text = "৩০০ সিলভার প্রাইম"
+    Text = "300 সিলভার প্রাইম"
   },
   Charge_119936_Name = {
     Text = "প্রথমবার সুপার ভ্যালু গিফটবক্স"
@@ -18,16 +18,16 @@ local Text_Charge = readonly({
     Text = "পুনরাবৃত্ত সংকলন"
   },
   Charge_119942_Name = {
-    Text = "৬০ সিলভার প্রাইম"
+    Text = "60 সিলভার প্রাইম"
   },
   Charge_119943_Name = {
-    Text = "৯৮০ সিলভার প্রাইম"
+    Text = "980 সিলভার প্রাইম"
   },
   Charge_119945_Name = {
-    Text = "৩২৮০ সিলভার প্রাইম"
+    Text = "3280 সিলভার প্রাইম"
   },
   Charge_119948_Name = {
-    Text = "৬৪৮০ সিলভার প্রাইম"
+    Text = "6480 সিলভার প্রাইম"
   },
   Charge_133298_Name = {
     Text = "12800 উৎস তরল"
@@ -77,23 +77,32 @@ local Text_Charge = readonly({
   Charge_140509_Name = {
     Text = "ট্রিপল লাকি ব্যাগ প্রতিরক্ষা ধরন hk"
   },
+  Charge_153709_Name = {
+    Text = "বিশেষ ওষধ সরবরাহ"
+  },
+  Charge_153710_Name = {
+    Text = "নিরাকারের উপহার কার্ড"
+  },
+  Charge_153711_Name = {
+    Text = "গোলাপ স্ক্রিপ"
+  },
   Charge_18362_Name = {
-    Text = "চন্দ্রপর্ব প্রহর"
+    Text = "চন্দ্রকলা প্রহর"
   },
   Charge_18363_Name = {
-    Text = "৬৪৮০ সিলভার প্রাইম"
+    Text = "6480 সিলভার প্রাইম"
   },
   Charge_18364_Name = {
-    Text = "১৯৮০ সিলভার প্রাইম"
+    Text = "1980 সিলভার প্রাইম"
   },
   Charge_18365_Name = {
-    Text = "৩২৮০ সিলভার প্রাইম"
+    Text = "3280 সিলভার প্রাইম"
   },
   Charge_18366_Name = {
-    Text = "৩০০ সিলভার প্রাইম"
+    Text = "300 সিলভার প্রাইম"
   },
   Charge_18367_Name = {
-    Text = "৯৮০ সিলভার প্রাইম"
+    Text = "980 সিলভার প্রাইম"
   },
   Charge_18368_Name = {
     Text = "উন্নত বিষয়সমূহ"
@@ -102,61 +111,61 @@ local Text_Charge = readonly({
     Text = "প্রিমিয়াম বিষয়"
   },
   Charge_18371_Name = {
-    Text = "৬০ সিলভার প্রাইম"
+    Text = "60 সিলভার প্রাইম"
   },
   Charge_18372_Name = {
-    Text = "৯৮০ সিলভার প্রাইম"
+    Text = "980 সিলভার প্রাইম"
   },
   Charge_18373_Name = {
-    Text = "৩০০ সিলভার প্রাইম"
+    Text = "300 সিলভার প্রাইম"
   },
   Charge_18374_Name = {
-    Text = "৩২৮০ সিলভার প্রাইম"
+    Text = "3280 সিলভার প্রাইম"
   },
   Charge_18375_Name = {
-    Text = "১৯৮০ সিলভার প্রাইম"
+    Text = "1980 সিলভার প্রাইম"
   },
   Charge_18376_Name = {
-    Text = "৬৪৮০ সিলভার প্রাইম"
+    Text = "6480 সিলভার প্রাইম"
   },
   Charge_18377_Name = {
-    Text = "৬০ সিলভার প্রাইম"
+    Text = "60 সিলভার প্রাইম"
   },
   Charge_18378_Name = {
-    Text = "৬৪৮০ সিলভার প্রাইম"
+    Text = "6480 সিলভার প্রাইম"
   },
   Charge_18379_Name = {
-    Text = "১৯৮০ সিলভার প্রাইম"
+    Text = "1980 সিলভার প্রাইম"
   },
   Charge_18380_Name = {
-    Text = "৩২৮০ সিলভার প্রাইম"
+    Text = "3280 সিলভার প্রাইম"
   },
   Charge_18381_Name = {
-    Text = "৩০০ সিলভার প্রাইম"
+    Text = "300 সিলভার প্রাইম"
   },
   Charge_18382_Name = {
-    Text = "৯৮০ সিলভার প্রাইম"
+    Text = "980 সিলভার প্রাইম"
   },
   Charge_18383_Name = {
-    Text = "৬০ সিলভার প্রাইম"
+    Text = "60 সিলভার প্রাইম"
   },
   Charge_18384_Name = {
-    Text = "৩০০ সিলভার প্রাইম"
+    Text = "300 সিলভার প্রাইম"
   },
   Charge_18385_Name = {
-    Text = "৯৮০ সিলভার প্রাইম"
+    Text = "980 সিলভার প্রাইম"
   },
   Charge_18386_Name = {
-    Text = "৬০ সিলভার প্রাইম"
+    Text = "60 সিলভার প্রাইম"
   },
   Charge_18387_Name = {
-    Text = "৬৪৮০ সিলভার প্রাইম"
+    Text = "6480 সিলভার প্রাইম"
   },
   Charge_18388_Name = {
-    Text = "১৯৮০ সিলভার প্রাইম"
+    Text = "1980 সিলভার প্রাইম"
   },
   Charge_18389_Name = {
-    Text = "৩২৮০ সিলভার প্রাইম"
+    Text = "3280 সিলভার প্রাইম"
   },
   Charge_18390_Name = {
     Text = "বেসিক বিষয়"

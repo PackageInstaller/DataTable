@@ -18,8 +18,7 @@ function sproto.new(bin)
     __tcache = setmetatable({}, weak_mt),
     __pcache = setmetatable({}, weak_mt)
   }
-  do return setmetatable, self end
-  return setmetatable, self, sproto_mt
+  return setmetatable(self, sproto_mt)
 end
 
 function sproto.sharenew(cobj)
@@ -28,15 +27,13 @@ function sproto.sharenew(cobj)
     __tcache = setmetatable({}, weak_mt),
     __pcache = setmetatable({}, weak_mt)
   }
-  do return setmetatable, self end
-  return setmetatable, self, sproto_nogc
+  return setmetatable(self, sproto_nogc)
 end
 
 function sproto.parse(ptext)
   local parser = require("sprotoparser")
   local pbin = parser.parse(ptext)
-  do return sproto.new end
-  return sproto.new, pbin
+  return sproto.new(pbin)
 end
 
 function sproto:host(packagename)
@@ -46,8 +43,7 @@ function sproto:host(packagename)
     __package = assert(core.querytype(self.__cobj, packagename), "type package not found:" .. packagename),
     __session = {}
   }
-  do return setmetatable, obj end
-  return setmetatable, obj, host_mt, packagename
+  return setmetatable(obj, host_mt)
 end
 
 local function querytype(self, typename)
@@ -70,26 +66,22 @@ end
 
 function sproto:encode(typename, tbl)
   local st = querytype(self, typename)
-  do return core.encode, st end
-  return core.encode, st, tbl
+  return core.encode(st, tbl)
 end
 
 function sproto:decode(typename, ...)
   local st = querytype(self, typename)
-  do return core.decode, st, ... end
-  return core.decode, st, ...
+  return core.decode(st, ...)
 end
 
 function sproto:pencode(typename, tbl)
   local st = querytype(self, typename)
-  do return core.pack, core.encode(st, tbl) end
-  return core.pack, core.encode(st, tbl)
+  return core.pack(core.encode(st, tbl))
 end
 
 function sproto:pdecode(typename, ...)
   local st = querytype(self, typename)
-  do return core.decode, st, core.unpack(...) end
-  return core.decode, st, core.unpack(...)
+  return core.decode(st, core.unpack(...))
 end
 
 local function queryproto(self, pname)
@@ -135,8 +127,7 @@ function sproto:response_encode(protoname, tbl)
   local p = queryproto(self, protoname)
   local response = p.response
   if response then
-    do return core.encode, response end
-    return core.encode, response, tbl
+    return core.encode(response, tbl)
   else
     return ""
   end
@@ -156,8 +147,7 @@ function sproto:response_decode(protoname, ...)
   local p = queryproto(self, protoname)
   local response = p.response
   if response then
-    do return core.decode, response, ... end
-    return core.decode, response, ...
+    return core.decode(response, ...)
   end
 end
 
@@ -166,19 +156,16 @@ sproto.unpack = core.unpack
 
 function sproto:default(typename, type)
   if nil == type then
-    do return core.default, querytype(self, typename) end
-    return core.default, querytype(self, typename)
+    return core.default(querytype(self, typename))
   else
     local p = queryproto(self, typename)
     if "REQUEST" == type then
       if p.request then
-        do return core.default end
-        return core.default, p.request, querytype(self, typename)
+        return core.default(p.request)
       end
     elseif "RESPONSE" == type then
       if p.response then
-        do return core.default end
-        return core.default, p.response, querytype(self, typename)
+        return core.default(p.response)
       end
     else
       error("Invalid type")
@@ -196,11 +183,9 @@ local function gen_response(self, response, session)
     local header = core.encode(self.__package, header_tmp)
     if response then
       local content = core.encode(response, args)
-      do return core.pack end
-      return core.pack, header .. content, content
+      return core.pack(header .. content)
     else
-      do return core.pack end
-      return core.pack, header, header .. content, content
+      return core.pack(header)
     end
   end
 end
@@ -248,11 +233,9 @@ function host:attach(sp)
     end
     if proto.request then
       local content = core.encode(proto.request, args)
-      do return core.pack end
-      return core.pack, header .. content, content
+      return core.pack(header .. content)
     else
-      do return core.pack end
-      return core.pack, header, header .. content, content
+      return core.pack(header)
     end
   end
 end

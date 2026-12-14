@@ -60,8 +60,7 @@ function BattleKeeperSkillServer:GetCmdID()
       skillConfigId = self:GetID(),
       skillLevel = 1
     }
-    do return self.battleEngine.GetValByCondList, self.battleEngine, ctorData, (self:GetID()) end
-    return self.battleEngine.GetValByCondList, self.battleEngine, ctorData, self:GetID(), "CmdList"
+    return self.battleEngine:GetValByCondList(ctorData, self:GetID(), "CmdList")
   end
   return self.configData.CmdList
 end
@@ -75,8 +74,7 @@ function BattleKeeperSkillServer:GetPreCmdID()
       skillConfigId = self:GetID(),
       skillLevel = 1
     }
-    do return self.battleEngine.GetValByCondList, self.battleEngine, ctorData, (self:GetID()) end
-    return self.battleEngine.GetValByCondList, self.battleEngine, ctorData, self:GetID(), "PreCmd"
+    return self.battleEngine:GetValByCondList(ctorData, self:GetID(), "PreCmd")
   end
   return self.configData.PreCmd
 end
@@ -95,8 +93,7 @@ function BattleKeeperSkillServer:GetCmdTarget()
   local castRoleUid = player.uid
   local skillId = self:GetID()
   local skillLevel = 1
-  do return self.battleEngine.GetSkillTargetType, self.battleEngine, castRoleUid, skillId end
-  return self.battleEngine.GetSkillTargetType, self.battleEngine, castRoleUid, skillId, skillLevel
+  return self.battleEngine:GetSkillTargetType(castRoleUid, skillId, skillLevel)
 end
 
 function BattleKeeperSkillServer:ClearCmdServerStats()

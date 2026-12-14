@@ -21,39 +21,32 @@ function DBGTeamChooseAwakerItem:OnBind(binder)
     return strongAwakerTidList and table.contains(strongAwakerTidList, self.awakerData.tid)
   end)
   binder:BindToText(self.ui.Text_AttrBonus, function()
-    do return LT.Text end
-    return LT.Text, "DailyChallengeAttrBonus"
+    return LT.Text("DailyChallengeAttrBonus")
   end)
   binder:BindToVisible(self.ui.Image_wrong, function()
     return self:IsWrongCareer() or self:IsNoFight() or self.model:IsBanTid(self.awakerData.tid)
   end)
   binder:BindToText(self.ui.Text_Wrong, function()
     if self:IsWrongCareer() then
-      do return LT.Text end
-      return LT.Text, "Formation_SelectRole_DifferentOccupation_String", nil
+      return LT.Text("Formation_SelectRole_DifferentOccupation_String")
     elseif self:IsNoFight() or self.model:IsBanTid(self.awakerData.tid) then
-      do return LT.Text end
-      return LT.Text, "Formation_SelectRole_NotBattle_String", self.awakerData.tid
+      return LT.Text("Formation_SelectRole_NotBattle_String")
     end
   end)
   binder:BindToVisible(self.ui.Image_NOFight, function()
     if self.model:IsSpecialTeamAssignBan(self.awakerData.tid) then
       return false
     end
-    do return self.HasTheSameAwaker end
-    return self.HasTheSameAwaker, self, self.awakerData.tid
+    return self:HasTheSameAwaker()
   end)
   binder:BindToVisible(self.ui.Image_Disable, function()
-    do return self.model.IsSpecialTeamAssignBan, self.model end
-    return self.model.IsSpecialTeamAssignBan, self.model, self.awakerData.tid
+    return self.model:IsSpecialTeamAssignBan(self.awakerData.tid)
   end)
   binder:BindToVisible(self.ui.Group_None, function()
-    do return self.model.IsSpecialTeamAssignBan, self.model end
-    return self.model.IsSpecialTeamAssignBan, self.model, self.awakerData.tid
+    return self.model:IsSpecialTeamAssignBan(self.awakerData.tid)
   end)
   binder:BindToText(self.ui.Text_Fight, function()
-    do return LT.Text end
-    return LT.Text, "Formation_SelectRole_NotBattle_String"
+    return LT.Text("Formation_SelectRole_NotBattle_String")
   end)
   binder:BindToImage(self.ui.Image_Career_Icon, function()
     local awakerTid = self:GetAbsTid()
@@ -66,8 +59,7 @@ function DBGTeamChooseAwakerItem:OnBind(binder)
   end)
   binder:BindToVisible(self.ui.Image_IconHelp, function()
     if self.type == self.model.BuildTeamType.ChooseBuild then
-      do return self.model.InTeamAndNotCurSelect, self.model end
-      return self.model.InTeamAndNotCurSelect, self.model, self.awakerData.tid
+      return self.model:InTeamAndNotCurSelect(self.awakerData.tid)
     else
       return false
     end
@@ -83,8 +75,7 @@ function DBGTeamChooseAwakerItem:OnBind(binder)
       return false
     end
     if self.type == self.model.BuildTeamType.QuickBuild then
-      do return self.model.QuickBuildCanSelect, self.model end
-      return self.model.QuickBuildCanSelect, self.model, self.awakerData.tid
+      return self.model:QuickBuildCanSelect(self.awakerData.tid)
     end
     return false
   end)
@@ -96,12 +87,10 @@ function DBGTeamChooseAwakerItem:OnBind(binder)
     return showText
   end)
   binder:BindToImage(self.ui.Image_Awaker, function()
-    do return AwakerDataUtils.GetAwakerBust, self:GetAbsTid() end
-    return AwakerDataUtils.GetAwakerBust, self:GetAbsTid()
+    return AwakerDataUtils.GetAwakerBust(self:GetAbsTid())
   end)
   binder:BindToImage(self.ui.Image_D_Quality_Color, function()
-    do return AwakerDataUtils.GetAwakerQualityColor, self:GetAbsTid() end
-    return AwakerDataUtils.GetAwakerQualityColor, self:GetAbsTid()
+    return AwakerDataUtils.GetAwakerQualityColor(self:GetAbsTid())
   end)
   self:_BindPotencyShow(binder)
   self:_BindAwakerFavor(binder)
@@ -109,12 +98,10 @@ end
 
 function DBGTeamChooseAwakerItem:GetOnwedAwakerTypeStr()
   if self.awakerData.IsOwnedAwaker == cd.TeamAssignAwaker.SwitchSameAwaker then
-    do return LT.Text end
-    return LT.Text, "SpecialTeamPreset"
+    return LT.Text("SpecialTeamPreset")
   end
   if self.awakerData.IsOwnedAwaker == cd.TeamAssignAwaker.Trail then
-    do return LT.Text end
-    return LT.Text, "SpecialTeamTryOut"
+    return LT.Text("SpecialTeamTryOut")
   end
 end
 
@@ -154,15 +141,13 @@ function DBGTeamChooseAwakerItem:_BindAwakerFavor(binder)
     return
   end
   binder:BindToVisible(self.ui.Image_AwakerFavor, function()
-    do return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, (self:GetAbsTid()) end
-    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, self:GetAbsTid(), self.awakerData
+    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(self:GetAbsTid(), self.awakerData, FavorabilityVisualUtils.IsOtherPlayerAwakerData(self.awakerData))
   end)
 end
 
 function DBGTeamChooseAwakerItem:HasTheSameAwaker()
   if self.type == self.model.BuildTeamType.ChooseBuild then
-    do return self.model.CheckChangerFormAwaker, self.model, table.clone(self.model.teamAwakerTids), self.model.curAwakerSlot, self:GetAbsTid() end
-    return self.model.CheckChangerFormAwaker, self.model, table.clone(self.model.teamAwakerTids), self.model.curAwakerSlot, self:GetAbsTid()
+    return self.model:CheckChangerFormAwaker(table.clone(self.model.teamAwakerTids), self.model.curAwakerSlot, self:GetAbsTid())
   end
   return false
 end
@@ -176,8 +161,7 @@ function DBGTeamChooseAwakerItem:GetPotency()
     return awakerData.potencyLevel
   end
   if awakerData.potency then
-    do return AwakerDataUtils.GetAwakerPotencyIndex, (math.abs(awakerData.tid)) end
-    return AwakerDataUtils.GetAwakerPotencyIndex, math.abs(awakerData.tid), awakerData.potency
+    return AwakerDataUtils.GetAwakerPotencyIndex(math.abs(awakerData.tid), awakerData.potency)
   end
   return 0
 end
@@ -190,13 +174,11 @@ function DBGTeamChooseAwakerItem:IsWrongCareer()
 end
 
 function DBGTeamChooseAwakerItem:IsNoFight()
-  do return self.model.IsForbidden, self.model end
-  return self.model.IsForbidden, self.model, self.awakerData.tid
+  return self.model:IsForbidden(self.awakerData.tid)
 end
 
 function DBGTeamChooseAwakerItem:GetAbsTid()
-  do return math.abs end
-  return math.abs, self.awakerData.tid
+  return math.abs(self.awakerData.tid)
 end
 
 return DBGTeamChooseAwakerItem

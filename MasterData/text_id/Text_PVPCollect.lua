@@ -39,8 +39,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "Teks sementara"
   },
-  PVPCollect_149734_UnknownName = {
-    Text = "Babak Baru Permanent"
+  PVPCollect_152050_UnknownName = {
+    Text = "Lembaran Baru"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "Kejahatan Malam"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "Teks sementara"
   },
   PVPCollect_18229_UnknownName = {
     Text = "Funus Aeternum"

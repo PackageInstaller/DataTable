@@ -20,8 +20,7 @@ function ArtCollectionRoleView:_GetFeature()
 end
 
 function ArtCollectionRoleView:_GetKey()
-  do return end
-  return PlayerDataUtils.GetFeatureMainTypeKey
+  return PlayerDataUtils.GetFeatureMainTypeKey()
 end
 
 function ArtCollectionRoleView:_GetCollectCompRes()

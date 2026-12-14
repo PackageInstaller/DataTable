@@ -116,7 +116,7 @@ local Text_ItemTag = readonly({
     Text = "Moldura do avatar"
   },
   ItemTag_74095_Name = {
-    Text = "Material de Aptidão de塑灵"
+    Text = "Material de Aptidão da Forja de Almas"
   },
   ItemTag_74297_Name = {
     Text = "Material de Habilidade de Alto Nível"

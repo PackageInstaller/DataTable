@@ -107,8 +107,7 @@ end
 function AvgDialogTextComp:_GetSliderEndPos()
   local lineHeight = self:_GetTextLineHeight()
   local extraLineCnt = self:_GetExtraLineCnt()
-  do return math.max, 0 end
-  return math.max, 0, extraLineCnt * lineHeight
+  return math.max(0, extraLineCnt * lineHeight)
 end
 
 function AvgDialogTextComp:_GetTextLineCnt()
@@ -141,8 +140,7 @@ function AvgDialogTextComp:_GetTextLineSpace()
 end
 
 function AvgDialogTextComp:_GetTextLineTotalHeight()
-  do return math.max, self._contentTmpComp.preferredHeight - TextContentExtraBottom end
-  return math.max, self._contentTmpComp.preferredHeight - TextContentExtraBottom, self._contentTmpComp.textBounds.size.y
+  return math.max(self._contentTmpComp.preferredHeight - TextContentExtraBottom, self._contentTmpComp.textBounds.size.y)
 end
 
 function AvgDialogTextComp:_GetTextLineHeight()
@@ -335,18 +333,12 @@ end
 
 function AvgDialogTextComp:_IsAsiaLanguage()
   local currTextLanguage = DataCenter.gameData.CurrTextLanguage
-  do return table.contains, {
+  return table.contains({
     "CN",
     "TW",
     "JP",
     "KR"
-  } end
-  return table.contains, {
-    "CN",
-    "TW",
-    "JP",
-    "KR"
-  }, currTextLanguage, "TW", "JP", "KR"
+  }, currTextLanguage)
 end
 
 function AvgDialogTextComp:_ShowNextDialogText(showText)

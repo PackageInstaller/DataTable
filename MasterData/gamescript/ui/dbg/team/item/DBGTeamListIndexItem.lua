@@ -27,8 +27,7 @@ function DBGTeamListIndexItem:OnBind(binder)
   binder:BindToRaw(function(_, isUnlocked)
     binder:SetActive(self.ui.Group_Locked, not isUnlocked)
   end, function()
-    do return self.model.IsTeamUnlocked, self.model end
-    return self.model.IsTeamUnlocked, self.model, self.idx
+    return self.model:IsTeamUnlocked(self.idx)
   end)
   binder:BindToRaw(function(_, interactable)
     binder:SetZ1ToggleInteractable(self.ui.uiNode, interactable)

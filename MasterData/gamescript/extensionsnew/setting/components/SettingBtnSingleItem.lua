@@ -8,8 +8,7 @@ function SettingBtnSingleItem:OnEnterComponent()
   self:SetText(self.ui.Text_JumpName, LT.Text(DT.CommonID[self.data.range].Desc))
   local tid = self.data.tid
   self:AddViewComponentOnce(self.ui.Com_RedDot, UICompRedDot, CommonDefine.RedDotType.Dot, function()
-    do return SettingManager.Instance.EnableRed, SettingManager.Instance end
-    return SettingManager.Instance.EnableRed, SettingManager.Instance, tid
+    return SettingManager.Instance:EnableRed(tid)
   end)
 end
 

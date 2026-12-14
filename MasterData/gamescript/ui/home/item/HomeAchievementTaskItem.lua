@@ -67,8 +67,7 @@ function HomeAchievementTaskItem:BindLeftDescPart(binder)
   binder:BindToText(self.ui.Text_Count, function()
     local taskData = TaskDataUtils.GetTaskData(self.taskUid)
     local totalProgress = TaskDataUtils.GetTaskProgressLimit(taskData.tid)
-    do return LT.Text, string.format("%s/%s", math.min(taskData.count, totalProgress), totalProgress) end
-    return LT.Text, string.format("%s/%s", math.min(taskData.count, totalProgress), totalProgress)
+    return LT.Text(string.format("%s/%s", math.min(taskData.count, totalProgress), totalProgress))
   end)
 end
 
@@ -102,8 +101,7 @@ function HomeAchievementTaskItem:BindRightStatePart(binder)
     return self.taskState == TaskState.Receive
   end)
   binder:BindZ1Button(self.ui.Btn_Get, System.fn(self, self.OnTaskReceive), nil, function()
-    do return LT.Text end
-    return LT.Text, "TaskModule_btn_reward"
+    return LT.Text("TaskModule_btn_reward")
   end, function()
     return RedPointDataUtils.RedAttrType.Red
   end)
@@ -112,8 +110,7 @@ function HomeAchievementTaskItem:BindRightStatePart(binder)
     if self.taskCfg.AchieveCommemorativeData then
       showVal = DT.CommonID[self.taskCfg.AchieveCommemorativeData].Desc
     end
-    do return LT.Text end
-    return LT.Text, showVal
+    return LT.Text(showVal)
   end)
   binder:BindToText(self.ui.Text_Num, function()
     local taskData = TaskDataUtils.GetTaskData(self.taskUid)
@@ -123,8 +120,7 @@ function HomeAchievementTaskItem:BindRightStatePart(binder)
     if handleFunc then
       showVal = handleFunc(historyData)
     end
-    do return LT.Text end
-    return LT.Text, showVal
+    return LT.Text(showVal)
   end)
 end
 
@@ -134,8 +130,7 @@ end
 
 function HomeAchievementTaskItem.ConvertTimeStamp(historyData)
   local y, m, d = TimeUtils.GetTimestampYmdHMS(tonumber(historyData))
-  do return string.format, "%s-%s-%s", y, m end
-  return string.format, "%s-%s-%s", y, m, d
+  return string.format("%s-%s-%s", y, m, d)
 end
 
 function HomeAchievementTaskItem.ShowDirectly(historyData)

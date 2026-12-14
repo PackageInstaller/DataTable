@@ -112,6 +112,9 @@ local Text_CommonID = readonly({
     Text = "Мошенничество"
   },
   CommonID_Card_Imagery_Desc = {Text = "Образ"},
+  CommonID_Card_Inscription_Desc = {
+    Text = "Карта с надписью"
+  },
   CommonID_Card_KeeperSkill_Desc = {
     Text = "Ключевая Карта"
   },
@@ -120,6 +123,9 @@ local Text_CommonID = readonly({
   },
   CommonID_Card_Skill_Desc = {
     Text = "Карта умения"
+  },
+  CommonID_Card_StarSign_Desc = {
+    Text = "Карта астрологии"
   },
   CommonID_Card_State_Desc = {
     Text = "Карта состояния"
@@ -478,6 +484,9 @@ local Text_CommonID = readonly({
   CommonID_MessagePush_Desc = {
     Text = "Уведомление о сообщении"
   },
+  CommonID_Message_Desc = {
+    Text = "Сообщение"
+  },
   CommonID_Middle_Desc = {Text = "Центр"},
   CommonID_Modify_Desc = {
     Text = "Нажмите для изменения"
@@ -596,6 +605,9 @@ local Text_CommonID = readonly({
   },
   CommonID_StageDropAdd_Desc = {
     Text = "Выпуск копии увеличен"
+  },
+  CommonID_StageGroupAllClear_Desc = {
+    Text = "Условие выполнения задания: пройти уровни в указанном диапазоне главы. Если конкретный уровень не указан, необходимо пройти всю группу уровней.\nПараметр 1: ID группы уровней\nПараметр 2: Уровень.Sequence"
   },
   CommonID_Switch_Desc = {
     Text = "Переключатель"

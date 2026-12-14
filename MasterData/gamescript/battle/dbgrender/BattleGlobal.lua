@@ -45,8 +45,7 @@ function bg.IsRelayOrAutoBattle()
   if bg.battleRender then
     local battlePanel = UIManager.Instance:GetWindow(Urls.DbgBattlePanel)
     if battlePanel then
-      do return battlePanel.IsAutoFight end
-      return battlePanel.IsAutoFight, battlePanel
+      return battlePanel:IsAutoFight()
     end
   end
   return false

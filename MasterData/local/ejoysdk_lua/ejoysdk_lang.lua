@@ -31,8 +31,7 @@ ET.subscribe(ET.config.CONFIG_CHANGED .. "_" .. LANG_CONFIG_KEY, lang_config_cha
 
 local function get_system_lang()
   local E = require("ejoysdk_lua.ejoysdk")
-  do return E.Sysinfo.language_and_script().lower end
-  return E.Sysinfo.language_and_script().lower, (E.Sysinfo.language_and_script())
+  return E.Sysinfo.language_and_script():lower()
 end
 
 local function find_match_lang()
@@ -53,9 +52,7 @@ local function find_match_lang()
   local match_lang = system_lang
   if lang_list then
     local function escape_lang(lang)
-      do return lang.gsub, lang, "%-" end
-      
-      return lang.gsub, lang, "%-", ""
+      return lang:gsub("%-", "")
     end
     
     system_lang = escape_lang(system_lang)
@@ -101,8 +98,7 @@ function M.set_lang_list(lang_list_param, default_lang_param)
 end
 
 function M.get()
-  do return EJOYSDK_CONFIG.get_config end
-  return EJOYSDK_CONFIG.get_config, LANG_CONFIG_KEY
+  return EJOYSDK_CONFIG.get_config(LANG_CONFIG_KEY)
 end
 
 function M.set(value)

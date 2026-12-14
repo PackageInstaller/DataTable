@@ -28,8 +28,7 @@ function PvpReplayAngleItem:OnBind(binder)
     return self.recordData.finalScore
   end)
   binder:BindToText(self.ui.Text_Value, function()
-    do return self.SetValue end
-    return self.SetValue, self
+    return self:SetValue()
   end)
   binder:BindButtonClick(self.ui.Btn_HeadClick, function()
     if self.recordData.isAI then
@@ -67,11 +66,9 @@ function PvpReplayAngleItem:SetValue()
   local greenColor = "#74ce96"
   local redColor = "#bb646d"
   if value > 0 then
-    do return string.format, "<color=%s>+%s</color>", greenColor end
-    return string.format, "<color=%s>+%s</color>", greenColor, value
+    return string.format("<color=%s>+%s</color>", greenColor, value)
   elseif value < 0 then
-    do return string.format, "<color=%s>%s</color>", redColor end
-    return string.format, "<color=%s>%s</color>", redColor, value
+    return string.format("<color=%s>%s</color>", redColor, value)
   else
     return ""
   end

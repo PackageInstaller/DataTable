@@ -471,7 +471,9 @@ CommonDefine.TaskCond = {
   TargetCardsCountLow = "TargetCardsCountLow",
   TargetCampCureCountLow = "TargetCampCureCountLow",
   DeathResistTriggerLow = "DeathResistTriggerLow",
-  AppointTotalLevel = "AppointTotalLevel"
+  AppointTotalLevel = "AppointTotalLevel",
+  BossBattleLifeCountHigh = "BossBattleLifeCountHigh",
+  BossBattleRoundCountLow = "BossBattleRoundCountLow"
 }
 CommonDefine.StageTaskShowType = {
   Common = 1,
@@ -976,12 +978,13 @@ CommonDefine.LocalSaveKey = {
   BackTrackOnce = "BackTrackOnce_",
   BattleAssistDailyRefresh = "BattleAssistDailyRefresh",
   DailyChallengeLastId = "DailyChallengeLastId",
-  ShopOneKeyPurchaseIds = "ShopOneKeyPurchaseIds",
+  ShopOneKeyPurchaseSelectMap = "ShopOneKeyPurchaseSelectMap",
   BattleTriggeredGuideList = "BattleTriggeredGuideList"
 }
 CommonDefine.LocalSaveKeyCommon = {
   ServerId = "serverId",
   RecentLoginServerIds = "recentLoginServerIds",
+  RecentLoginAccounts = "recentLoginAccounts",
   Account = "account",
   SDKLoginType = "SDKLoginType",
   GMPrefix = "Gm",
@@ -1362,8 +1365,13 @@ CommonDefine.CurrencyType = {
   AwakerLike = 10056,
   ResearchMoney = 18,
   InvitationCoin = 91157,
-  FavorBreakThroughTicket = DT.GetConstant("FavorBreakThroughItemTid")
+  FavorBreakThroughTicket = DT.GetConstant("FavorBreakThroughItemTid"),
+  TopSkillMaterialShard = 9676,
+  AwakerTalentMaterialLow = DT.GetConstant("Alchemy_SeasonS1SmallMtrl"),
+  AwakerTalentMaterialHigh = DT.GetConstant("Alchemy_SeasonS1BigMtrl"),
+  UniversalWeeklyShard = 9966
 }
+CommonDefine.ItemTagType = {AscendMaterial = 18682, ActivityCurrency = 34758}
 CommonDefine.CommonIconExtraDescBgType = {Default = "Default", Blue = "Blue"}
 CommonDefine.ExtraDescBgType2GoNameMap = {
   [CommonDefine.CommonIconExtraDescBgType.Default] = "Group_Tab_Special_Bg_Default",
@@ -1737,6 +1745,7 @@ CommonDefine.ClientDataMainKey = {
   GM = "GM",
   LoginByMonthActivityPopup = "LoginByMonthActivityPopupStamp",
   BackTrack = "BackTrack",
+  CardAppearance = "CardAppearance",
   TimeLimitedLuckyBagGroupFirstOpen = "TimeLimitedLuckyBagGroupFirstOpen",
   Aniversary2ndInviteTips = "Aniversary2ndInviteTips",
   PvpMatchParam = "PvpMatchParam",
@@ -1790,7 +1799,8 @@ CommonDefine.JumpFuncType = {
   ItemConversion = "ItemConversion",
   Trinket = "Trinket",
   Settings = "Settings",
-  MaterialDecompose = "MaterialDecompose"
+  MaterialDecompose = "MaterialDecompose",
+  DiscordBind = "DiscordBind"
 }
 CommonDefine.AwakerJumpPage = {
   Skill = "Skill",
@@ -1924,6 +1934,7 @@ CommonDefine.MainShopTypeTag = {
   ActivityShop10 = "ActivityShop10",
   ActivityShop11 = "ActivityShop11",
   ActivityShop18 = "ActivityShop18",
+  ActivityShop20 = "ActivityShop20",
   DailyFreeGiftBagShop = "DailyFreeGiftBagShop",
   ChangeShop = "ChangeShop",
   LimitedTimeGiftBox = "LimitedTimeGiftBox",
@@ -2239,7 +2250,13 @@ CommonDefine.StageGroupType2TeamTypeMap = {
 CommonDefine.StageDiffType = {
   Normal = 0,
   High = 1,
-  Boss = 2
+  Boss = 2,
+  Madness = 3
+}
+CommonDefine.MadnessLevel = {
+  None = 0,
+  Nightmare = 1,
+  Madness = 2
 }
 CommonDefine.StageSkipStory = {WinToSkip = 1, SkipAfterFirstTime = 2}
 CommonDefine.CopyRecordsSortType = {TimeAscend = 1, TimeDescend = -1}
@@ -2247,6 +2264,11 @@ CommonDefine.Difficulty = {
   Normal = 0,
   Hard = 1,
   Super = 2
+}
+CommonDefine.SkipPlotType = {
+  None = 0,
+  AlwaysSkip = 1,
+  RelatedCleared = 2
 }
 CommonDefine.BothSideUILimitDeltaLen = {
   Batltle = 170,
@@ -2734,7 +2756,8 @@ CommonDefine.SettingTab = {
   Voice = "Voice",
   Language = "Language",
   Key = "Key",
-  Account = "Account"
+  Account = "Account",
+  Message = "Message"
 }
 CommonDefine.SettingPanelTabSequence = {
   CommonDefine.SettingTab.System,
@@ -2742,7 +2765,8 @@ CommonDefine.SettingPanelTabSequence = {
   CommonDefine.SettingTab.Language,
   CommonDefine.SettingTab.Key,
   CommonDefine.SettingTab.Voice,
-  CommonDefine.SettingTab.Account
+  CommonDefine.SettingTab.Account,
+  CommonDefine.SettingTab.Message
 }
 CommonDefine.SettingValue = {Open = "Open", Close = "Close"}
 CommonDefine.SettingToServerUse = {Open = 1, Close = 0}
@@ -2756,6 +2780,13 @@ CommonDefine.SettingUniqueName = {
   InfomationPush = "InfomationPush",
   EnergyFull = "EnergyFull",
   TaskFinish = "TaskFinish",
+  ChangeShopUpdagte = "ChangeShopUpdagte",
+  RestrictedZoneSeasonExpire = "RestrictedZoneSeasonExpire",
+  PhantasmalDiveSeasonTaskExpire = "PhantasmalDiveSeasonTaskExpire",
+  AllPickSeasonTaskExpire = "AllPickSeasonTaskExpire",
+  DraftPickSeasonTaskExpire = "DraftPickSeasonTaskExpire",
+  TrainSeasonTaskExpire = "TrainSeasonTaskExpire",
+  GiftsfromMythagUpdate = "GiftsfromMythagUpdate",
   ResBuildingFullPush = "ResBuildingFullPush",
   DevicePerformance = "DevicePerformance",
   GraphicQuality = "GraphicQuality",
@@ -2811,7 +2842,8 @@ CommonDefine.SettingUniqueName = {
   KeyTraning5 = "KeyTraning5",
   BackTrackItemHideRed = "BackTrackItemHideRed",
   Outline = "Outline",
-  CardBorderEffect = "CardBorderEffect"
+  CardBorderEffect = "CardBorderEffect",
+  MouseCustomization = "MouseCustomization"
 }
 CommonDefine.rtpcWwiseName = {
   Main = "Main_Vol",
@@ -2920,6 +2952,7 @@ CommonDefine.ResonancePrefab = {
   ResonanceGroup2Chapter4 = "UI/UI_Chapter/UI_Chapter_Prefab/ResonanceGroup2Chapter4.prefab",
   ResonanceGroup2Chapter5 = "UI/UI_Chapter/UI_Chapter_Prefab/ResonanceGroup2Chapter5.prefab",
   ResonanceGroup2Chapter6 = "UI/UI_Chapter/UI_Chapter_Prefab/ResonanceGroup2Chapter6.prefab",
+  ResonanceGroup2Chapter7 = "UI/UI_Chapter/UI_Chapter_Prefab/ResonanceGroup2Chapter7.prefab",
   ResonanceGroupMagicStoryActivity = "UI/UI_Chapter/UI_Chapter_Prefab/ResonanceGroupMagicStoryActivity.prefab",
   ResonanceGroupWangda = "UI/UI_Chapter/UI_Chapter_Prefab/ResonanceGroupWandaGameplay.prefab",
   ResonanceGroupSEWD = "UI/UI_Chapter/UI_Chapter_Prefab/ResonanceGroupSalvadorGameplay.prefab",
@@ -2945,6 +2978,7 @@ CommonDefine.ResonanceRes = {
   ResonanceGroup2Chapter4 = "UI.UIPackages.ResonanceGroup2Chapter4Resource",
   ResonanceGroup2Chapter5 = "UI.UIPackages.ResonanceGroup2Chapter5Resource",
   ResonanceGroup2Chapter6 = "UI.UIPackages.ResonanceGroup2Chapter6Resource",
+  ResonanceGroup2Chapter7 = "UI.UIPackages.ResonanceGroup2Chapter7Resource",
   ResonanceGroupMagicStoryActivity = "UI.UIPackages.ResonanceGroupMagicStoryActivityResource",
   ResonanceGroupWangda = "UI.UIPackages.ResonanceGroupWandaGameplayResource",
   ResonanceGroupSEWD = "UI.UIPackages.ResonanceGroupSalvadorGameplayResource",
@@ -2965,20 +2999,18 @@ CommonDefine.BackCommandBlacklist = {
   [Urls.TrinketAutoRefineSuccessView] = true,
   [Urls.CommonVideoPanel] = true,
   [Urls.CommonFloatTipsPanel] = true,
-  [Urls.DbgCopyTaskPanel] = true,
-  [Urls.WorldStageCardFlyPanel] = true,
-  [Urls.WorldStageSelectSingleCardPanel] = true,
+  [Urls.WorldStageCardFlyView] = true,
+  [Urls.WorldStageSelectSingleCardView] = true,
   [Urls.WorldStageBattleSettleTip] = true,
-  [Urls.WorldStageMainPanel] = true,
-  [Urls.WorldStageAwakerSelectPanel] = true,
-  [Urls.WorldStageRelicThreeSelectPanel] = true,
-  [Urls.WorldStageEnterPanel] = true,
-  [Urls.WorldStageCardSelectPanel] = true,
+  [Urls.WorldStageMainView] = true,
+  [Urls.WorldStageRelicThreeSelectView] = true,
+  [Urls.WorldStageEnterView] = true,
+  [Urls.WorldStageCardSelectView] = true,
   [Urls.WorldStageOpeningAnim] = true,
-  [Urls.WorldStageDescPanel] = true,
-  [Urls.DailyChallengeDescPanel] = true,
+  [Urls.WorldStageDescView] = true,
+  [Urls.WorldStageDailyChallengeDescView] = true,
   [Urls.SummonResultPanel] = true,
-  [Urls.WorldStageEventPanel] = true,
+  [Urls.WorldStageEventView] = true,
   [Urls.DbgAwakerSkillPanel] = true,
   [Urls.DbgBattlePanel] = true,
   [Urls.PvPBattleMainPanel] = true,
@@ -2992,7 +3024,7 @@ CommonDefine.BackCommandBlacklist = {
   [Urls.ResUpdatePanel] = true,
   [Urls.VideoCaptionPanel] = true,
   [Urls.CardUnlockAbPanel] = true,
-  [Urls.WorldStageBattleRewardPanel] = true,
+  [Urls.WorldStageBattleRewardView] = true,
   [Urls.PVEReplayBattlePanel] = true,
   [Urls.PVPReplayBattlePanel] = true,
   [Urls.DbgAwakerSelectionPanel] = true,
@@ -3007,6 +3039,7 @@ CommonDefine.BackCommandBlacklist = {
   [Urls.KeyMaskView] = true,
   [Urls.SkillCastSelectPanel] = true,
   [Urls.AlertConfirm2Panel] = true,
+  [Urls.MainShopLimitView] = true,
   [Urls.TaskSchoolView] = true,
   [Urls.TaskCareerView] = true,
   [Urls.TaskPlayerLevelView] = true,
@@ -3024,15 +3057,15 @@ CommonDefine.BackCommandBlacklist = {
   [Urls.AlchemyExchangeItemBagPanel] = true,
   [Urls.AlchemyDecomposePanel] = true,
   [Urls.AlchemyCompositePanel] = true,
-  [Urls.WorldStageRelicSelectPanel] = true,
+  [Urls.WorldStageRelicSelectView] = true,
   [Urls.KeeperSkillSelectPanel] = true,
   [Urls.DeckCardSelectPanel] = true,
-  [Urls.DbgMainCopyAwakerSelectionPanel] = true,
+  [Urls.WorldStageCopyAwakerSelectionView] = true,
   [Urls.PvPMatchingPanel] = true,
-  [Urls.WorldStageBattleFailTip] = true,
+  [Urls.PvpBattleFailTip] = true,
   [Urls.PvPBattleRankSettlePanel] = true,
   [Urls.PVPBattleDataSettlePanel] = true,
-  [Urls.WorldStageBattleWinTip] = true,
+  [Urls.PvpBattleWinTip] = true,
   [Urls.NewbieGuideView] = true,
   [Urls.FriendMatchWaitPanel] = true,
   [Urls.FriendMatchWaitFormation] = true,
@@ -3132,6 +3165,7 @@ CommonDefine.PlayerStatsType = {
   LevelHideCount = "LevelHideCount",
   TrinketTrain = "TrinketTrain",
   TranslateGratitudeReward = "TranslateGratitudeReward",
+  StageOverkillConsecutive = "StageOverkillConsecutive",
   OSLoginReward_PC = "OSLoginReward_PC",
   OSLoginReward_MOBILE = "OSLoginReward_MOBILE"
 }

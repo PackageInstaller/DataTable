@@ -165,8 +165,7 @@ function SevenDayLoginComp:_UpdateAwardItem(day, awardData, state)
   local receivedTextObj = self.ui["Text_Receive_" .. day]
   if receivedTextObj then
     binder:BindToText(receivedTextObj, function()
-      do return self._GetStateText, self end
-      return self._GetStateText, self, day
+      return self:_GetStateText(day)
     end)
   end
 end
@@ -208,8 +207,7 @@ function SevenDayLoginComp:_BindLastAwardItemStateShow()
 end
 
 function SevenDayLoginComp:_GetBgImage()
-  do return ActivityDataUtils.GetBgImage end
-  return ActivityDataUtils.GetBgImage, self.activityTid
+  return ActivityDataUtils.GetBgImage(self.activityTid)
 end
 
 function SevenDayLoginComp:_BindGiftTask()

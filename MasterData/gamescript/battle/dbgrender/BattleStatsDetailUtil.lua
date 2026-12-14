@@ -36,8 +36,7 @@ local function BuildStatsDetailCsvHeader()
     end
     titles[i] = title
   end
-  do return table.concat, titles end
-  return table.concat, titles, ",", ipairs(headerDefs)
+  return table.concat(titles, ",")
 end
 
 local STATS_DETAIL_CSV_HEADER = BuildStatsDetailCsvHeader()
@@ -77,8 +76,7 @@ local function TrimStatsDetailFileCount()
   end
   local dir = rootDir .. "\\BattleLog"
   local ok, fileList = pcall(function()
-    do return CS.System.IO.Directory.GetFiles, dir end
-    return CS.System.IO.Directory.GetFiles, dir, "*_StatsDetail*.csv"
+    return CS.System.IO.Directory.GetFiles(dir, "*_StatsDetail*.csv")
   end)
   if not (ok and fileList) or fileList.Length <= 10 then
     return
@@ -166,8 +164,7 @@ function BattleStatsDetailUtil.ClearStatsDetailCsv()
   end
   local dir = rootDir .. "\\BattleLog"
   local ok, fileList = pcall(function()
-    do return CS.System.IO.Directory.GetFiles, dir end
-    return CS.System.IO.Directory.GetFiles, dir, baseName .. "*.csv", "*.csv"
+    return CS.System.IO.Directory.GetFiles(dir, baseName .. "*.csv")
   end)
   local maxIndex = -1
   if ok and fileList and fileList.Length > 0 then

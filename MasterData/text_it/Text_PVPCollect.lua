@@ -30,7 +30,7 @@ local Text_PVPCollect = readonly({
     Text = "Per il Nuovo Mondo"
   },
   PVPCollect_141356_UnknownName = {
-    Text = "L'uomo vuoto"
+    Text = "Il Senz'anima"
   },
   PVPCollect_145480_UnknownName = {
     Text = "Tempesta Divoratrice di Cetus"
@@ -41,8 +41,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
-  PVPCollect_149734_UnknownName = {
+  PVPCollect_152050_UnknownName = {
     Text = "Nuovo Capitolo Permanente"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "Male Notturno"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
   PVPCollect_18229_UnknownName = {
     Text = "Funus Aeternum"

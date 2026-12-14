@@ -18,15 +18,13 @@ function AlertToolTipsPanel:OnBind(binder)
   self:BindOutSideClick()
   local model = binder:createModel(AlertModel, self.data)
   binder:BindToText(self.ui.Text_Title, function()
-    do return model.GetTitle end
-    return model.GetTitle, model
+    return model:GetTitle()
   end)
   binder:BindToVisible(self.ui.Text_Title, function()
     return not string.isempty(model:GetTitle())
   end)
   binder:BindToText(self.ui.Text_Copywriting, function()
-    do return model.GetDesc end
-    return model.GetDesc, model
+    return model:GetDesc()
   end)
   self.transform = self.ui.ScrollView.transform
   binder:SetActive(self.ui.uiNode, true)
@@ -96,8 +94,7 @@ function AlertToolTipsPanel:GetRootPosition()
   local localPos = CS.Framework.UIUtilTool.ConvertUIWorldPosToLocalPos(self.rootGameObject.transform.position, CS.UnityEngine.GameObject.Find("UIRoot"):GetComponent(typeof(RectTransform)), CameraManager:GetUICamera())
   local rootSize = self.rootGameObject:GetComponent(typeof(RectTransform)).sizeDelta
   local Pivot = self.rootGameObject.transform.pivot
-  do return CS.UnityEngine.Vector2, localPos.x - Pivot.x * rootSize.x end
-  return CS.UnityEngine.Vector2, localPos.x - Pivot.x * rootSize.x, localPos.y + (1 - Pivot.y) * rootSize.y, (1 - Pivot.y) * rootSize.y, rootSize.y
+  return CS.UnityEngine.Vector2(localPos.x - Pivot.x * rootSize.x, localPos.y + (1 - Pivot.y) * rootSize.y)
 end
 
 function AlertToolTipsPanel:_AdjustByWorldPosition()

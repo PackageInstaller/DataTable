@@ -50,11 +50,9 @@ end
 
 function BattlePropertyClient:ChangeProperty(propertyName, value)
   if value >= 0 then
-    do return self.AddProperty, self, propertyName end
-    return self.AddProperty, self, propertyName, value, nil
+    return self:AddProperty(propertyName, value)
   else
-    do return self.SubProperty, self, propertyName, math.abs(value) end
-    return self.SubProperty, self, propertyName, math.abs(value)
+    return self:SubProperty(propertyName, math.abs(value))
   end
 end
 
@@ -85,8 +83,7 @@ function BattlePropertyClient:SubProperty(propertyName, value)
 end
 
 function BattlePropertyClient:Serialize()
-  do return table.deepclone end
-  return table.deepclone, self.properties
+  return table.deepclone(self.properties)
 end
 
 return BattlePropertyClient

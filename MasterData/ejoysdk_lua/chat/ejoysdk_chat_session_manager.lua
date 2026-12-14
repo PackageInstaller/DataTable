@@ -170,8 +170,7 @@ function SOCKET_SESSION_LISTENERS.on_message(socket_session, header, msg)
     if M.is_current_session_switching() then
       E.LOG.debug(TAG, "on_message in switching state, from socket_id:" .. tostring(socket_session:get_socket_id()))
     end
-    do return static_outside_listeners.on_message, header end
-    return static_outside_listeners.on_message, header, msg, tostring(socket_session:get_socket_id()), socket_session:get_socket_id()
+    return static_outside_listeners.on_message(header, msg)
   else
     return true
   end
@@ -256,8 +255,7 @@ end
 
 function M.get_status()
   if static_running_socket_session then
-    do return static_running_socket_session.get_socket_status end
-    return static_running_socket_session.get_socket_status, static_running_socket_session
+    return static_running_socket_session:get_socket_status()
   else
     return nil
   end
@@ -265,8 +263,7 @@ end
 
 function M.get_curr_socket_server()
   if static_running_socket_session then
-    do return static_running_socket_session.get_server end
-    return static_running_socket_session.get_server, static_running_socket_session
+    return static_running_socket_session:get_server()
   else
     return nil
   end

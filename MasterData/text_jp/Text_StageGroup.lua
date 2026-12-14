@@ -108,7 +108,7 @@ local Text_StageGroup = readonly({
     Text = "幻夢の深奥"
   },
   StageGroup_122187_Desc = {
-    Text = "我が子よ、苦痛と悲しみは霧のように、あなたの目を覆っています。\nしかし心配しないで、もし自らを救いたいのなら、神は必ずあなたを助け、浄化してくださいます。\nたとえそれが銀と血を用いてでも。"
+    Text = "我が子よ、苦しみと悲しみは霧の如く、お前の目を覆う。\nだが案ずるな、\n救いを求むれば、神は必ずお前を救い、洗礼を施す。\nたとえ銀と血をもってしても。"
   },
   StageGroup_122187_Name = {
     Text = "銀と血の洗礼"
@@ -120,43 +120,43 @@ local Text_StageGroup = readonly({
     Text = "心臓を叩き砕く"
   },
   StageGroup_122188_TypeText = {
-    Text = "迷子の自分"
+    Text = "失われた自我"
   },
   StageGroup_122189_Name = {
     Text = "四肢を支配する"
   },
   StageGroup_122189_TypeText = {
-    Text = "迷子の自分"
+    Text = "失われた自我"
   },
   StageGroup_122190_Name = {
     Text = "真の自分の解放"
   },
   StageGroup_122190_TypeText = {
-    Text = "迷子の自分"
+    Text = "失われた自我"
   },
   StageGroup_122191_Name = {
     Text = "言語を制御する"
   },
   StageGroup_122191_TypeText = {
-    Text = "迷子の自分"
+    Text = "失われた自我"
   },
   StageGroup_122192_Name = {
     Text = "目を覆う"
   },
   StageGroup_122192_TypeText = {
-    Text = "迷子の自分"
+    Text = "失われた自我"
   },
   StageGroup_122193_Name = {
     Text = "盲腸切除"
   },
   StageGroup_122193_TypeText = {
-    Text = "迷子の自分"
+    Text = "失われた自我"
   },
   StageGroup_122194_TypeText = {
-    Text = "迷子の自分"
+    Text = "失われた自我"
   },
   StageGroup_123114_Desc = {
-    Text = "我が子よ、苦痛と悲しみは霧のように、あなたの目を覆っています。\nしかし心配しないで、もし自らを救いたいのなら、神は必ずあなたを助け、浄化してくださいます。\nたとえそれが銀と血を用いてでも。"
+    Text = "我が子よ、苦しみと悲しみは霧の如く、お前の目を覆う。\nだが案ずるな、\n救いを求むれば、神は必ずお前を救い、洗礼を施す。\nたとえ銀と血をもってしても。"
   },
   StageGroup_123114_Name = {
     Text = "銀と血の洗礼"
@@ -165,7 +165,7 @@ local Text_StageGroup = readonly({
     Text = "多次元接続"
   },
   StageGroup_123115_Desc = {
-    Text = "我が子よ、苦痛と悲しみは霧のように、あなたの目を覆っています。\nしかし心配しないで、もし自らを救いたいのなら、神は必ずあなたを助け、浄化してくださいます。\nたとえそれが銀と血を用いてでも。"
+    Text = "我が子よ、苦しみと悲しみは霧の如く、お前の目を覆う。\nだが案ずるな、\n救いを求むれば、神は必ずお前を救い、洗礼を施す。\nたとえ銀と血をもってしても。"
   },
   StageGroup_123115_Name = {
     Text = "銀と血の洗礼"
@@ -486,7 +486,7 @@ local Text_StageGroup = readonly({
   StageGroup_141792_TypeText = {
     Text = "ウマーパティの宝物"
   },
-  StageGroup_141793_Name = {Text = "目"},
+  StageGroup_141793_Name = {Text = "眼"},
   StageGroup_141793_TypeText = {
     Text = "ウマーパティの宝物"
   },
@@ -623,81 +623,6 @@ local Text_StageGroup = readonly({
   },
   StageGroup_146257_Name = {Text = "山の宴"},
   StageGroup_146257_TypeText = {Text = "調査"},
-  StageGroup_146787_Desc = {
-    Text = "過ぎ去った世代は誰にも記憶されず、来たるべき世代もまた、後の人々に記憶されることはない。\n失われたものへの執着は風を捕まえるようなもの、それゆえ私は生を憎む。"
-  },
-  StageGroup_146787_Name = {Text = "五日談"},
-  StageGroup_146787_TypeText = {
-    Text = "意識潜行"
-  },
-  StageGroup_146788_Name = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146788_TypeText = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146789_Name = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146789_TypeText = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146790_Name = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146790_TypeText = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146791_Name = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146791_TypeText = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146792_Desc = {
-    Text = "過ぎ去った世代は誰にも記憶されず、来たるべき世代もまた、後の人々に記憶されることはない。\n失われたものへの執着は風を捕まえるようなもの、それゆえ私は生を憎む。"
-  },
-  StageGroup_146792_Name = {Text = "五日談"},
-  StageGroup_146792_TypeText = {
-    Text = "意識潜行"
-  },
-  StageGroup_146793_Name = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146793_TypeText = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146794_Name = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146794_TypeText = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146795_Desc = {
-    Text = "過ぎ去った世代は誰にも記憶されず、来たるべき世代もまた、後の人々に記憶されることはない。\n失われたものへの執着は風を捕まえるようなもの、それゆえ私は生を憎む。"
-  },
-  StageGroup_146795_Name = {Text = "五日談"},
-  StageGroup_146795_TypeText = {
-    Text = "意識潜行"
-  },
-  StageGroup_146796_Name = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146796_TypeText = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146797_Name = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146797_TypeText = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146798_Name = {
-    Text = "一時的なテキスト"
-  },
-  StageGroup_146798_TypeText = {
-    Text = "一時的なテキスト"
-  },
   StageGroup_147362_Name = {
     Text = "一時的なテキスト"
   },
@@ -773,6 +698,183 @@ local Text_StageGroup = readonly({
   StageGroup_147780_TypeText = {
     Text = "疾走する歓楽特急"
   },
+  StageGroup_148848_Name = {
+    Text = "危険な席"
+  },
+  StageGroup_148848_TypeText = {
+    Text = "聖杯を求める旅"
+  },
+  StageGroup_148849_Name = {
+    Text = "怨嗟への巡礼"
+  },
+  StageGroup_148849_TypeText = {
+    Text = "聖杯を求める旅"
+  },
+  StageGroup_148850_Name = {
+    Text = "無形の騎士"
+  },
+  StageGroup_148850_TypeText = {
+    Text = "聖杯を求める旅"
+  },
+  StageGroup_148851_Desc = {
+    Text = "過ぎ去った世代は誰にも記憶されず、来たるべき世代もまた、後の人々に記憶されることはない。\n失われたものへの執着は風を捕まえるようなもの、それゆえ私は生を憎む。"
+  },
+  StageGroup_148851_Name = {
+    Text = "五日間の物語"
+  },
+  StageGroup_148851_TypeText = {
+    Text = "意識潜行"
+  },
+  StageGroup_148852_Name = {
+    Text = "荒原の果て"
+  },
+  StageGroup_148852_TypeText = {
+    Text = "聖杯を求める旅"
+  },
+  StageGroup_148853_Name = {
+    Text = "果たされぬ約束"
+  },
+  StageGroup_148853_TypeText = {
+    Text = "聖杯を求める旅"
+  },
+  StageGroup_148854_Name = {
+    Text = "光へと帰す"
+  },
+  StageGroup_148854_TypeText = {
+    Text = "聖杯を求める旅"
+  },
+  StageGroup_148855_Desc = {
+    Text = "過ぎ去った世代は誰にも記憶されず、来たるべき世代もまた、後の人々に記憶されることはない。\n失われたものへの執着は風を捕まえるようなもの、それゆえ私は生を憎む。"
+  },
+  StageGroup_148855_Name = {
+    Text = "五日間の物語"
+  },
+  StageGroup_148855_TypeText = {
+    Text = "意識潜行"
+  },
+  StageGroup_148856_Name = {
+    Text = "戦禍の枯骨"
+  },
+  StageGroup_148856_TypeText = {
+    Text = "聖杯を求める旅"
+  },
+  StageGroup_148857_Desc = {
+    Text = "過ぎ去った世代は誰にも記憶されず、来たるべき世代もまた、後の人々に記憶されることはない。\n失われたものへの執着は風を捕まえるようなもの、それゆえ私は生を憎む。"
+  },
+  StageGroup_148857_Name = {
+    Text = "五日間の物語"
+  },
+  StageGroup_148857_TypeText = {
+    Text = "意識潜行"
+  },
+  StageGroup_148858_TypeText = {
+    Text = "聖杯を求める旅"
+  },
+  StageGroup_148859_Name = {
+    Text = "妖影の誘惑"
+  },
+  StageGroup_148859_TypeText = {
+    Text = "聖杯を求める旅"
+  },
+  StageGroup_151447_Desc = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_151447_Name = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_151447_TypeText = {
+    Text = "調査高難度"
+  },
+  StageGroup_151448_Desc = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_151448_Name = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_151448_TypeText = {Text = "調査"},
+  StageGroup_151834_Name = {
+    Text = "朝になって"
+  },
+  StageGroup_151834_TypeText = {
+    Text = "闇夜の殺人劇"
+  },
+  StageGroup_151835_Name = {Text = "霊能者"},
+  StageGroup_151835_TypeText = {
+    Text = "闇夜の殺人劇"
+  },
+  StageGroup_151836_Name = {Text = "狩人"},
+  StageGroup_151836_TypeText = {
+    Text = "闇夜の殺人劇"
+  },
+  StageGroup_151837_Desc = {
+    Text = "物語の結末はみんな知っている。さあ、最初からもう一度始めよう。\nむかしむかし、カッコウが一羽、スズメの巣の中で目を覚ました。"
+  },
+  StageGroup_151837_Name = {
+    Text = "王女の日記"
+  },
+  StageGroup_151837_TypeText = {
+    Text = "意識潜行"
+  },
+  StageGroup_151838_Name = {Text = "人狼"},
+  StageGroup_151838_TypeText = {
+    Text = "闇夜の殺人劇"
+  },
+  StageGroup_151839_Name = {Text = "占い"},
+  StageGroup_151839_TypeText = {
+    Text = "闇夜の殺人劇"
+  },
+  StageGroup_151840_Name = {Text = "護衛"},
+  StageGroup_151840_TypeText = {
+    Text = "闇夜の殺人劇"
+  },
+  StageGroup_151841_Name = {
+    Text = "夜、目を閉じて"
+  },
+  StageGroup_151841_TypeText = {
+    Text = "闇夜の殺人劇"
+  },
+  StageGroup_152734_Name = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_152734_TypeText = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_152735_Name = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_152735_TypeText = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_153806_Name = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_153806_TypeText = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_153807_Name = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_153807_TypeText = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_153808_Name = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_153808_TypeText = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_153809_Name = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_153809_TypeText = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_153810_Name = {
+    Text = "一時的なテキスト"
+  },
+  StageGroup_153810_TypeText = {
+    Text = "一時的なテキスト"
+  },
   StageGroup_15868_Desc = {
     Text = "崩れた偶像はその民を静かに見つめる。彼らの生存、繁栄、争い——そして偶像を完全に忘れる様を。それでもなお偶像は己の民を懐かしむ。"
   },
@@ -822,7 +924,7 @@ local Text_StageGroup = readonly({
     Text = "次元の残像"
   },
   StageGroup_15873_Desc = {
-    Text = "ロンディニウムは輝かしい工業文明と、市街を覆う鉛灰色の濃霧で有名。霧はどこにでもあり、通行人にとっては偶然の、不便なものに過ぎない。"
+    Text = "ロンディニウムは輝かしい産業文明と、市街地を覆う鉛色の濃霧で知られている。\n霧は至る所に満ち、道行く人々にとっては偶然で無意味な不便に過ぎない。"
   },
   StageGroup_15873_Name = {
     Text = "怪霧の都"
@@ -852,7 +954,7 @@ local Text_StageGroup = readonly({
     Text = "特務記録"
   },
   StageGroup_15876_Desc = {
-    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多量の希望と同時に多量の墓標をもたらす。"
+    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多くの希望と同時に多くの墓標をもたらす。"
   },
   StageGroup_15876_Name = {
     Text = "幻夢の深奥"
@@ -900,7 +1002,7 @@ local Text_StageGroup = readonly({
     Text = "幻夢の深奥"
   },
   StageGroup_15881_Desc = {
-    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多量の希望と同時に多量の墓標をもたらす。"
+    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多くの希望と同時に多くの墓標をもたらす。"
   },
   StageGroup_15881_Name = {
     Text = "幻夢の深奥"
@@ -1391,7 +1493,7 @@ local Text_StageGroup = readonly({
     Text = "幻夢の深奥"
   },
   StageGroup_15934_Desc = {
-    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多量の希望と同時に多量の墓標をもたらす。"
+    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多くの希望と同時に多くの墓標をもたらす。"
   },
   StageGroup_15934_Name = {
     Text = "幻夢の深奥"
@@ -1579,7 +1681,7 @@ local Text_StageGroup = readonly({
     Text = "幻夢の深奥"
   },
   StageGroup_15954_Desc = {
-    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多量の希望と同時に多量の墓標をもたらす。"
+    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多くの希望と同時に多くの墓標をもたらす。"
   },
   StageGroup_15954_Name = {
     Text = "幻夢の深奥"
@@ -3218,51 +3320,51 @@ local Text_StageGroup = readonly({
     Text = "諸世の門"
   },
   StageGroup_56449_TypeText = {
-    Text = "最終テスト"
+    Text = "最終試験"
   },
   StageGroup_56450_Name = {
     Text = "帰一の門"
   },
   StageGroup_56450_TypeText = {
-    Text = "最終テスト"
+    Text = "最終試験"
   },
   StageGroup_56451_Name = {
     Text = "知行の門"
   },
   StageGroup_56451_TypeText = {
-    Text = "最終テスト"
+    Text = "最終試験"
   },
   StageGroup_56452_Name = {
-    Text = "理智の門"
+    Text = "理知の門"
   },
   StageGroup_56452_TypeText = {
-    Text = "最終テスト"
+    Text = "最終試験"
   },
   StageGroup_56453_Name = {
-    Text = "是非の扉"
+    Text = "是非の門"
   },
   StageGroup_56453_TypeText = {
-    Text = "最終テスト"
+    Text = "最終試験"
   },
   StageGroup_56454_Name = {
     Text = "本性の門"
   },
   StageGroup_56454_TypeText = {
-    Text = "最終テスト"
+    Text = "最終試験"
   },
   StageGroup_56455_Name = {Text = "旅立ち"},
   StageGroup_56455_TypeText = {
-    Text = "最終テスト"
+    Text = "最終試験"
   },
-  StageGroup_56456_Name = {Text = "扉の中"},
+  StageGroup_56456_Name = {Text = "扉の内"},
   StageGroup_56456_TypeText = {
-    Text = "最終テスト"
+    Text = "最終試験"
   },
   StageGroup_56457_Name = {
-    Text = "窮地の門"
+    Text = "究極の門"
   },
   StageGroup_56457_TypeText = {
-    Text = "最終テスト"
+    Text = "最終試験"
   },
   StageGroup_56458_Name = {
     Text = "狂乱舞踏会"
@@ -3277,6 +3379,9 @@ local Text_StageGroup = readonly({
   StageGroup_56460_Name = {Text = "狂災"},
   StageGroup_56460_TypeText = {
     Text = "虚無の扉"
+  },
+  StageGroup_56461_Name = {
+    Text = "輝かしい消滅"
   },
   StageGroup_56461_TypeText = {
     Text = "虚無の扉"
@@ -3303,7 +3408,9 @@ local Text_StageGroup = readonly({
   StageGroup_56465_TypeText = {
     Text = "虚無の扉"
   },
-  StageGroup_56466_Name = {Text = "傀儡線"},
+  StageGroup_56466_Name = {
+    Text = "操りの糸"
+  },
   StageGroup_56466_TypeText = {
     Text = "虚無の扉"
   },
@@ -3544,26 +3651,26 @@ local Text_StageGroup = readonly({
     Text = "共戦原初"
   },
   StageGroup_67785_Desc = {
-    Text = "彼は長い夢を見た。\n神と星、塵が文明へと変わり、文明が塵に戻る夢を見た。\n憎しみと愛、歓喜と恐怖の夢を見た。\n彼は夢から覚めた。夢の中のすべてが存在しない。"
+    Text = "それは長い夢を見ていた。\nそれは神と星々の夢を見た。塵が文明に、文明が再び塵へと還る夢を見た。\nそれは憎しみと愛の夢を見た。歓びと恐怖の夢を見た。\nそれはは眠りから目覚め、驚いた。夢のすべては、元より存在していなかった。"
   },
   StageGroup_67785_Name = {
-    Text = "長き夢の尽きる時"
+    Text = "長い夢の終わり"
   },
   StageGroup_67785_TypeText = {
     Text = "調査高難度"
   },
   StageGroup_67786_Desc = {
-    Text = "彼は長い夢を見た。\n神と星、塵が文明へと変わり、文明が塵に戻る夢を見た。\n憎しみと愛、歓喜と恐怖の夢を見た。\n彼は夢から覚めた。夢の中のすべてが存在しない。"
+    Text = "それは長い夢を見ていた。\nそれは神と星々の夢を見た。塵が文明に、文明が再び塵へと還る夢を見た。\nそれは憎しみと愛の夢を見た。歓びと恐怖の夢を見た。\nそれはは眠りから目覚め、驚いた。夢のすべては、元より存在していなかった。"
   },
   StageGroup_67786_Name = {
-    Text = "長き夢の尽きる時"
+    Text = "長い夢の終わり"
   },
   StageGroup_67786_TypeText = {Text = "調査"},
   StageGroup_67787_Desc = {
-    Text = "彼は長い夢を見た。\n神と星、塵が文明へと変わり、文明が塵に戻る夢を見た。\n憎しみと愛、歓喜と恐怖の夢を見た。\n彼は夢から覚めた。夢の中のすべてが存在しない。"
+    Text = "それは長い夢を見ていた。\nそれは神と星々の夢を見た。塵が文明に、文明が再び塵へと還る夢を見た。\nそれは憎しみと愛の夢を見た。歓びと恐怖の夢を見た。\nそれはは眠りから目覚め、驚いた。夢のすべては、元より存在していなかった。"
   },
   StageGroup_67787_Name = {
-    Text = "長き夢の尽きる時"
+    Text = "長い夢の終わり"
   },
   StageGroup_67787_TypeText = {
     Text = "調査超難度"
@@ -3907,12 +4014,12 @@ local Text_StageGroup = readonly({
     Text = "校猫挑戦"
   },
   StageGroup_70938_Desc = {
-    Text = "群体の潜在意識が築いた療養所\nここでは、肉体の消失は終わりではなく、心の死が終結である。\n踏み入れる者よ、理性を保て、人性は心の迷宮を巡るための唯一の拠り所だ。"
+    Text = "集合的無意識が築いた療養所。\n此処では、肉体の溶解は終点ではない。心の死こそが終わりだ。\n踏み入る者よ、理性を保て。人間性だけが心の迷宮を渡る頼りだ。"
   },
   StageGroup_70938_Name = {Text = "変身"},
   StageGroup_70938_TypeText = {Text = "調査"},
   StageGroup_70939_Desc = {
-    Text = "灰霧に埋没された旧日廃都。光のない星々を越え、至高の意志の断片と壊れた次元で再会する。"
+    Text = "灰色の霧に葬られた在りし日の廃都。光なき星々を越え、壊れた次元で至高の意思の欠片と再会する。"
   },
   StageGroup_70939_Name = {
     Text = "霧の都への再訪"
@@ -3940,14 +4047,14 @@ local Text_StageGroup = readonly({
     Text = "調査高難度"
   },
   StageGroup_72074_Desc = {
-    Text = "群体の潜在意識が築いた療養所\nここでは、肉体の消失は終わりではなく、心の死が終結である。\n踏み入れる者よ、理性を保て、人性は心の迷宮を巡るための唯一の拠り所だ。"
+    Text = "集合的無意識が築いた療養所。\n此処では、肉体の溶解は終点ではない。心の死こそが終わりだ。\n踏み入る者よ、理性を保て。人間性だけが心の迷宮を渡る頼りだ。"
   },
   StageGroup_72074_Name = {Text = "変身"},
   StageGroup_72074_TypeText = {
     Text = "調査高難度"
   },
   StageGroup_72075_Desc = {
-    Text = "灰霧に埋没された旧日廃都。光のない星々を越え、至高の意志の断片と壊れた次元で再会する。"
+    Text = "灰色の霧に葬られた在りし日の廃都。光なき星々を越え、壊れた次元で至高の意思の欠片と再会する。"
   },
   StageGroup_72075_Name = {
     Text = "霧の都への再訪"
@@ -4010,7 +4117,7 @@ local Text_StageGroup = readonly({
     Text = "幻夢の深奥"
   },
   StageGroup_75265_Desc = {
-    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多量の希望と同時に多量の墓標をもたらす。"
+    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多くの希望と同時に多くの墓標をもたらす。"
   },
   StageGroup_75265_Name = {
     Text = "幻夢の深奥"
@@ -4055,7 +4162,7 @@ local Text_StageGroup = readonly({
     Text = "幻夢の深奥"
   },
   StageGroup_75270_Desc = {
-    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多量の希望と同時に多量の墓標をもたらす。"
+    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多くの希望と同時に多くの墓標をもたらす。"
   },
   StageGroup_75270_Name = {
     Text = "幻夢の深奥"
@@ -4136,7 +4243,7 @@ local Text_StageGroup = readonly({
     Text = "幻夢の深奥"
   },
   StageGroup_75279_Desc = {
-    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多量の希望と同時に多量の墓標をもたらす。"
+    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多くの希望と同時に多くの墓標をもたらす。"
   },
   StageGroup_75279_Name = {
     Text = "幻夢の深奥"
@@ -4199,7 +4306,7 @@ local Text_StageGroup = readonly({
     Text = "幻夢の深奥"
   },
   StageGroup_75286_Desc = {
-    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多量の希望と同時に多量の墓標をもたらす。"
+    Text = "「それは唯一、それは全、それは真実の扉を開く希望」無数の鍵が円環をなし空から降る。それは多くの希望と同時に多くの墓標をもたらす。"
   },
   StageGroup_75286_Name = {
     Text = "幻夢の深奥"
@@ -4511,28 +4618,28 @@ local Text_StageGroup = readonly({
     Text = "火を追う蛾"
   },
   StageGroup_79569_TypeText = {
-    Text = "不安の緩和"
+    Text = "恐怖治療"
   },
   StageGroup_79570_TypeText = {
-    Text = "不安の緩和"
+    Text = "恐怖治療"
   },
   StageGroup_79571_Name = {
     Text = "侵夢の時"
   },
   StageGroup_79571_TypeText = {
-    Text = "不安の緩和"
+    Text = "恐怖治療"
   },
   StageGroup_79572_Name = {
     Text = "記憶クリニック"
   },
   StageGroup_79572_TypeText = {
-    Text = "不安の緩和"
+    Text = "恐怖治療"
   },
   StageGroup_79573_Name = {
     Text = "燃える世界"
   },
   StageGroup_79573_TypeText = {
-    Text = "不安の緩和"
+    Text = "恐怖治療"
   },
   StageGroup_80832_TypeText = {
     Text = "チーム編成-融災禁区"
@@ -4913,58 +5020,58 @@ local Text_StageGroup = readonly({
     Text = "古代海図"
   },
   StageGroup_81251_TypeText = {
-    Text = "深海漂流"
+    Text = "深淵の漂流"
   },
   StageGroup_81252_Name = {
     Text = "古びたコンパス"
   },
   StageGroup_81252_TypeText = {
-    Text = "深海漂流"
+    Text = "深淵の漂流"
   },
   StageGroup_81253_Name = {
     Text = "古風な六分儀"
   },
   StageGroup_81253_TypeText = {
-    Text = "深海漂流"
+    Text = "深淵の漂流"
   },
   StageGroup_81254_Name = {
     Text = "航海士マニュアル"
   },
   StageGroup_81254_TypeText = {
-    Text = "深海漂流"
+    Text = "深淵の漂流"
   },
   StageGroup_81255_Name = {
     Text = "信号旗語"
   },
   StageGroup_81255_TypeText = {
-    Text = "深海漂流"
+    Text = "深淵の漂流"
   },
   StageGroup_81256_TypeText = {
-    Text = "深海漂流"
+    Text = "深淵の漂流"
   },
   StageGroup_81257_Name = {
     Text = "星辰軌跡"
   },
   StageGroup_81257_TypeText = {
-    Text = "深海漂流"
+    Text = "深淵の漂流"
   },
   StageGroup_81259_Name = {
     Text = "航海の光"
   },
   StageGroup_81259_TypeText = {
-    Text = "深海漂流"
+    Text = "深淵の漂流"
   },
   StageGroup_81260_Name = {
     Text = "最終挽歌"
   },
   StageGroup_81260_TypeText = {
-    Text = "深海漂流"
+    Text = "深淵の漂流"
   },
   StageGroup_81262_Desc = {
-    Text = "それは本来、歓声と笑い声に満ちた航海になるはずだった。\n豪華客船は大西洋を巡り、戦利品と、海を征服せんとする人々の野望を載せていた。\nだが、海には海の「気性」がある。\n理解を越えた恐怖と未知の前では、人間など所詮、蟻のように小さな存在に過ぎないのだ。"
+    Text = "本来なら笑い声に満ちた航海になるはずだった。\n豪華客船が大西洋を巡る。戦利品と、海を征する人々の野望を乗せて。\nだが、海には海の気性がある。\n理解を越えた恐怖と未知の前では、人間など蟻のように小さい。"
   },
   StageGroup_81262_Name = {
-    Text = "最後の誘導"
+    Text = "最後の航路案内"
   },
   StageGroup_81262_TypeText = {
     Text = "意識潜行"
@@ -4976,7 +5083,7 @@ local Text_StageGroup = readonly({
     Text = "異動の海潮"
   },
   StageGroup_81765_Name = {
-    Text = "聖像の視線"
+    Text = "聖像の眼差し"
   },
   StageGroup_81765_TypeText = {
     Text = "異動の海潮"
@@ -5011,123 +5118,163 @@ local Text_StageGroup = readonly({
   StageGroup_81770_TypeText = {
     Text = "異動の海潮"
   },
+  StageGroup_83339_Name = {Text = "第3禁区"},
   StageGroup_83339_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83340_Name = {Text = "第2禁区"},
   StageGroup_83340_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83341_Name = {Text = "第1禁区"},
   StageGroup_83341_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83342_Name = {Text = "第5禁区"},
   StageGroup_83342_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83343_Name = {Text = "第4禁区"},
   StageGroup_83343_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83344_Name = {Text = "第2禁区"},
   StageGroup_83344_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83345_Name = {Text = "第3禁区"},
   StageGroup_83345_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83346_Name = {Text = "第1禁区"},
   StageGroup_83346_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83347_Name = {Text = "第4禁区"},
   StageGroup_83347_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83348_Name = {Text = "第5禁区"},
   StageGroup_83348_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83349_Name = {Text = "第4禁区"},
   StageGroup_83349_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83350_Name = {Text = "第5禁区"},
   StageGroup_83350_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83351_Name = {Text = "第2禁区"},
   StageGroup_83351_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83352_Name = {Text = "第3禁区"},
   StageGroup_83352_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83353_Name = {Text = "第1禁区"},
   StageGroup_83353_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83354_Name = {Text = "第5禁区"},
   StageGroup_83354_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83355_Name = {Text = "第4禁区"},
   StageGroup_83355_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83356_Name = {Text = "第1禁区"},
   StageGroup_83356_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83357_Name = {Text = "第3禁区"},
   StageGroup_83357_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83358_Name = {Text = "第2禁区"},
   StageGroup_83358_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83359_Name = {Text = "第4禁区"},
   StageGroup_83359_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83360_Name = {Text = "第5禁区"},
   StageGroup_83360_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83361_Name = {Text = "第1禁区"},
   StageGroup_83361_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83362_Name = {Text = "第2禁区"},
   StageGroup_83362_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83363_Name = {Text = "第3禁区"},
   StageGroup_83363_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83364_Name = {Text = "第4禁区"},
   StageGroup_83364_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83365_Name = {Text = "第5禁区"},
   StageGroup_83365_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83366_Name = {Text = "第2禁区"},
   StageGroup_83366_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83367_Name = {Text = "第3禁区"},
   StageGroup_83367_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83368_Name = {Text = "第1禁区"},
   StageGroup_83368_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83369_Name = {Text = "第5禁区"},
   StageGroup_83369_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83370_Name = {Text = "第4禁区"},
   StageGroup_83370_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83371_Name = {Text = "第1禁区"},
   StageGroup_83371_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83372_Name = {Text = "第3禁区"},
   StageGroup_83372_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83373_Name = {Text = "第2禁区"},
   StageGroup_83373_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83374_Name = {Text = "第4禁区"},
   StageGroup_83374_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83375_Name = {Text = "第5禁区"},
   StageGroup_83375_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83376_Name = {Text = "第1禁区"},
   StageGroup_83376_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83377_Name = {Text = "第2禁区"},
   StageGroup_83377_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83378_Name = {Text = "第3禁区"},
   StageGroup_83378_TypeText = {
     Text = "チーム編成-融災禁区"
   },
@@ -5191,333 +5338,443 @@ local Text_StageGroup = readonly({
   StageGroup_83398_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83399_Name = {Text = "第5禁区"},
   StageGroup_83399_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83400_Name = {Text = "第4禁区"},
   StageGroup_83400_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83401_Name = {Text = "第1禁区"},
   StageGroup_83401_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83402_Name = {Text = "第3禁区"},
   StageGroup_83402_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83403_Name = {Text = "第2禁区"},
   StageGroup_83403_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83404_Name = {Text = "第4禁区"},
   StageGroup_83404_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83405_Name = {Text = "第5禁区"},
   StageGroup_83405_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83406_Name = {Text = "第1禁区"},
   StageGroup_83406_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83407_Name = {Text = "第2禁区"},
   StageGroup_83407_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83408_Name = {Text = "第3禁区"},
   StageGroup_83408_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83409_Name = {Text = "第3禁区"},
   StageGroup_83409_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83410_Name = {Text = "第2禁区"},
   StageGroup_83410_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83411_Name = {Text = "第1禁区"},
   StageGroup_83411_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83412_Name = {Text = "第5禁区"},
   StageGroup_83412_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83413_Name = {Text = "第4禁区"},
   StageGroup_83413_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83414_Name = {Text = "第2禁区"},
   StageGroup_83414_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83415_Name = {Text = "第3禁区"},
   StageGroup_83415_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83416_Name = {Text = "第1禁区"},
   StageGroup_83416_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83417_Name = {Text = "第4禁区"},
   StageGroup_83417_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83418_Name = {Text = "第5禁区"},
   StageGroup_83418_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83419_Name = {Text = "第5禁区"},
   StageGroup_83419_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83420_Name = {Text = "第4禁区"},
   StageGroup_83420_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83421_Name = {Text = "第3禁区"},
   StageGroup_83421_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83422_Name = {Text = "第2禁区"},
   StageGroup_83422_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83423_Name = {Text = "第1禁区"},
   StageGroup_83423_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83424_Name = {Text = "第1禁区"},
   StageGroup_83424_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83425_Name = {Text = "第3禁区"},
   StageGroup_83425_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83426_Name = {Text = "第2禁区"},
   StageGroup_83426_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83427_Name = {Text = "第5禁区"},
   StageGroup_83427_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83428_Name = {Text = "第4禁区"},
   StageGroup_83428_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83429_Name = {Text = "第1禁区"},
   StageGroup_83429_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83430_Name = {Text = "第2禁区"},
   StageGroup_83430_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83431_Name = {Text = "第3禁区"},
   StageGroup_83431_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83432_Name = {Text = "第4禁区"},
   StageGroup_83432_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83433_Name = {Text = "第5禁区"},
   StageGroup_83433_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83434_Name = {Text = "第5禁区"},
   StageGroup_83434_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83435_Name = {Text = "第4禁区"},
   StageGroup_83435_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83436_Name = {Text = "第3禁区"},
   StageGroup_83436_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83437_Name = {Text = "第2禁区"},
   StageGroup_83437_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83438_Name = {Text = "第1禁区"},
   StageGroup_83438_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83439_Name = {Text = "第4禁区"},
   StageGroup_83439_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83440_Name = {Text = "第5禁区"},
   StageGroup_83440_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83441_Name = {Text = "第2禁区"},
   StageGroup_83441_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83442_Name = {Text = "第3禁区"},
   StageGroup_83442_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83443_Name = {Text = "第5禁区"},
   StageGroup_83443_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83444_Name = {Text = "第1禁区"},
   StageGroup_83444_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83445_Name = {Text = "第4禁区"},
   StageGroup_83445_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83446_Name = {Text = "第5禁区"},
   StageGroup_83446_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83447_Name = {Text = "第2禁区"},
   StageGroup_83447_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83448_Name = {Text = "第3禁区"},
   StageGroup_83448_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83449_Name = {Text = "第1禁区"},
   StageGroup_83449_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83450_Name = {Text = "第1禁区"},
   StageGroup_83450_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83451_Name = {Text = "第3禁区"},
   StageGroup_83451_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83452_Name = {Text = "第2禁区"},
   StageGroup_83452_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83453_Name = {Text = "第5禁区"},
   StageGroup_83453_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83454_Name = {Text = "第4禁区"},
   StageGroup_83454_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83455_Name = {Text = "第1禁区"},
   StageGroup_83455_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83456_Name = {Text = "第2禁区"},
   StageGroup_83456_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83457_Name = {Text = "第3禁区"},
   StageGroup_83457_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83458_Name = {Text = "第4禁区"},
   StageGroup_83458_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83459_Name = {Text = "第5禁区"},
   StageGroup_83459_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83460_Name = {Text = "第5禁区"},
   StageGroup_83460_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83461_Name = {Text = "第4禁区"},
   StageGroup_83461_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83462_Name = {Text = "第3禁区"},
   StageGroup_83462_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83463_Name = {Text = "第2禁区"},
   StageGroup_83463_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83464_Name = {Text = "第1禁区"},
   StageGroup_83464_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83465_Name = {Text = "第5禁区"},
   StageGroup_83465_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83466_Name = {Text = "第4禁区"},
   StageGroup_83466_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83467_Name = {Text = "第3禁区"},
   StageGroup_83467_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83468_Name = {Text = "第2禁区"},
   StageGroup_83468_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83469_Name = {Text = "第1禁区"},
   StageGroup_83469_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83470_Name = {Text = "第3禁区"},
   StageGroup_83470_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83471_Name = {Text = "第2禁区"},
   StageGroup_83471_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83472_Name = {Text = "第5禁区"},
   StageGroup_83472_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83473_Name = {Text = "第4禁区"},
   StageGroup_83473_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83474_Name = {Text = "第1禁区"},
   StageGroup_83474_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83475_Name = {Text = "第2禁区"},
   StageGroup_83475_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83476_Name = {Text = "第3禁区"},
   StageGroup_83476_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83477_Name = {Text = "第4禁区"},
   StageGroup_83477_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83478_Name = {Text = "第5禁区"},
   StageGroup_83478_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83479_Name = {Text = "第1禁区"},
   StageGroup_83479_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83480_Name = {Text = "第4禁区"},
   StageGroup_83480_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83481_Name = {Text = "第5禁区"},
   StageGroup_83481_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83482_Name = {Text = "第2禁区"},
   StageGroup_83482_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83483_Name = {Text = "第3禁区"},
   StageGroup_83483_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83484_Name = {Text = "第1禁区"},
   StageGroup_83484_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83485_Name = {Text = "第1禁区"},
   StageGroup_83485_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83486_Name = {Text = "第4禁区"},
   StageGroup_83486_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83487_Name = {Text = "第3禁区"},
   StageGroup_83487_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83488_Name = {Text = "第2禁区"},
   StageGroup_83488_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83489_Name = {Text = "第3禁区"},
   StageGroup_83489_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83490_Name = {Text = "第2禁区"},
   StageGroup_83490_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83491_Name = {Text = "第1禁区"},
   StageGroup_83491_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83492_Name = {Text = "第5禁区"},
   StageGroup_83492_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83493_Name = {Text = "第4禁区"},
   StageGroup_83493_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83494_Name = {Text = "第2禁区"},
   StageGroup_83494_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83495_Name = {Text = "第3禁区"},
   StageGroup_83495_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83496_Name = {Text = "第1禁区"},
   StageGroup_83496_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83497_Name = {Text = "第4禁区"},
   StageGroup_83497_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83498_Name = {Text = "第5禁区"},
   StageGroup_83498_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83499_Name = {Text = "第5禁区"},
   StageGroup_83499_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83500_Name = {Text = "第4禁区"},
   StageGroup_83500_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83501_Name = {Text = "第1禁区"},
   StageGroup_83501_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83502_Name = {Text = "第3禁区"},
   StageGroup_83502_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83503_Name = {Text = "第2禁区"},
   StageGroup_83503_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83504_Name = {Text = "第4禁区"},
   StageGroup_83504_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83505_Name = {Text = "第5禁区"},
   StageGroup_83505_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83506_Name = {Text = "第1禁区"},
   StageGroup_83506_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83507_Name = {Text = "第2禁区"},
   StageGroup_83507_TypeText = {
     Text = "チーム編成-融災禁区"
   },
+  StageGroup_83508_Name = {Text = "第3禁区"},
   StageGroup_83508_TypeText = {
     Text = "チーム編成-融災禁区"
   },

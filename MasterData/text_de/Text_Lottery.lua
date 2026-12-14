@@ -18,15 +18,15 @@ local Text_Lottery = readonly({
   Lottery_116468_Name = {
     Text = "Sünden ausscheiden"
   },
-  Lottery_125044_DrawBtnText = {Text = "Opfergabe"},
+  Lottery_125044_DrawBtnText = {Text = "Verehrung"},
   Lottery_125044_DrawTitle = {
-    Text = "Verlassene Opfergabe"
+    Text = "Verlassene Wildhaus"
   },
   Lottery_125044_Name = {
-    Text = "Verlassene Opfergabe"
+    Text = "Verzierte Opferstätte"
   },
   Lottery_125044_RuleContent = {
-    Text = "<Title:Einführung>\n1. Jedes „Opfer“ verbraucht 750 „Birnensirupbonbons“ und belohnt zufällig mit fünf Gegenständen aus dem „Verlassenen Opfer“.\n2. Die Gegenstandsbelohnungen aus dem „Verlassenen Opfer“ sind in „Spezialgegenstände“ und „Normalgegenstände“ unterteilt. Nach dem Zurücksetzen kann die verbleibende Menge der Spezialgegenstände auf das Limit zurückgesetzt werden. Die spezifischen Regeln sind wie folgt:\n(1) Für die ersten 5 Zurücksetzungen: Wenn keine „Spezialgegenstände“ mehr vorhanden sind, kann der Hüter wählen, ob er zurücksetzen möchte, was die verbleibenden Mengen der „Spezialgegenstände“ und „Normalgegenstände“ auf ihre Limits zurücksetzt; alternativ kann der Hüter wählen, weiterhin zu tauschen, aber wenn auch keine „Normalgegenstände“ mehr vorhanden sind, muss ein Zurücksetzen durchgeführt werden, um mit dem Tausch fortzufahren.\n(2) Ab der 6. Zurücksetzung: Ein Zurücksetzen kann nur durchgeführt werden, wenn keine „Normalgegenstände“ mehr vorhanden sind. Das Zurücksetzen stellt die verbleibende Menge der „Normalgegenstände“ auf das Limit wieder her, und „Spezialgegenstände“ werden nicht mehr zurückgesetzt."
+    Text = "<Title:Einführung>\n1. Bei jeder „Verehrung„ werden 750 „Birnenpaste„ verbraucht, um zufällig fünf Gegenstandsbelohnungen aus „Verlassenes Wildhaus„ zu erhalten.\n2. Die Gegenstandsbelohnungen aus „Verlassenes Wildhaus„ sind in „Spezielle Gegenstände„ und „Normale Gegenstände„ unterteilt. Bei der Zurücksetzung kann die verbleibende Menge der speziellen Gegenstände auf das Maximum zurückgesetzt werden. Die genauen Regeln sind:\n(1) Bei den ersten 5 Zurücksetzungen: Wenn keine speziellen Gegenstände mehr verbleiben, kann der Schutzherr die Zurücksetzung wählen. Nach der Zurücksetzung werden die verbleibenden Mengen von „Spezialgegenständen„ und „Normalgegenständen„ auf das Maximum zurückgesetzt; alternativ kann der Schutzherr auch entscheiden, mit dem Tausch fortzufahren. Wenn keine normalen Gegenstände mehr verbleiben, muss eine Zurücksetzung erfolgen, um mit dem Tausch fortzufahren.\n(2) Ab der 6. Zurücksetzung: Eine Zurücksetzung kann nur erfolgen, wenn keine normalen Gegenstände mehr verbleiben. Die Zurücksetzung wird die verbleibenden Mengen der normalen Gegenstände auf das Maximum zurücksetzen, während die speziellen Gegenstände nicht mehr zurückgesetzt werden."
   },
   Lottery_126065_DrawBtnText = {
     Text = "Geschenk-Tausch"
@@ -94,24 +94,6 @@ local Text_Lottery = readonly({
   Lottery_141554_Name = {
     Text = "Segen des Weiß"
   },
-  Lottery_143761_DrawBtnText = {
-    Text = "Temporärer Text"
-  },
-  Lottery_143761_DrawTitle = {
-    Text = "Temporärer Text"
-  },
-  Lottery_143761_Name = {
-    Text = "Temporärer Text"
-  },
-  Lottery_143761_RuleContent = {
-    Text = "<Title:Einführung>\n1, Jeder Tausch verbraucht „Temporär \"/„Temporär\"/„Temporär \" × 750 und gewährt zufällig fünf Gegenstandsbelohnungen aus „Temporär\".\n2, Die Gegenstandsbelohnungen jedes „Temporär \" sind in „Spezielle Gegenstände\" und „Normale Gegenstände \" unterteilt. Beim Zurücksetzen kann die verbleibende Anzahl der speziellen Gegenstandsbelohnungen auf das Maximum zurückgesetzt werden. Die genauen Regeln lauten:\n(1)Erste 2 Zurücksetzungen: Wenn bei den „Speziellen Gegenständen\" keine verbleibende Anzahl mehr vorhanden ist, kann der Hüter das Zurücksetzen wählen. Nach dem Zurücksetzen wird die verbleibende Anzahl der „Speziellen Gegenstände \" und „Normalen Gegenstände\" auf das Maximum zurückgesetzt. Es kann auch weiter getauscht werden. Wenn auch bei den „Normalen Gegenständen \" keine verbleibende Anzahl mehr vorhanden ist, muss zurückgesetzt werden, um weiter tauschen zu können.\n(2)Ab der 3. Zurücksetzung: Das Zurücksetzen ist erst möglich, wenn bei den „Normalen Gegenständen\" keine verbleibende Anzahl mehr vorhanden ist. Das Zurücksetzen setzt die verbleibende Anzahl der „Normalen Gegenstände \" auf das Maximum zurück; „Spezielle Gegenstände\" werden nicht mehr zurückgesetzt."
-  },
-  Lottery_143762_Name = {
-    Text = "Temporärer Text"
-  },
-  Lottery_143763_Name = {
-    Text = "Temporärer Text"
-  },
   Lottery_147104_Name = {
     Text = "Temporärer Text"
   },
@@ -130,8 +112,24 @@ local Text_Lottery = readonly({
   Lottery_147106_Name = {
     Text = "Temporärer Text"
   },
+  Lottery_151581_Name = {
+    Text = "Bis dass der Tod uns scheidet"
+  },
+  Lottery_151582_DrawBtnText = {Text = "Brauen"},
+  Lottery_151582_DrawTitle = {
+    Text = "Brodelnder Kessel"
+  },
+  Lottery_151582_Name = {
+    Text = "Tödliches Duell"
+  },
+  Lottery_151582_RuleContent = {
+    Text = "<Title:Einführung>\n1, Bei jedem Tausch werden „Schreckenskröten-Token“ / „Blasskröten-Token“ / „Kröten-Schönheit-Token“ × 750 verbraucht, und man erhält zufällig fünf Gegenstände als Belohnung aus dem „Zaubertrank-Tiegel“.\n2, Die Gegenstandsbelohnungen jedes „Zaubertrank-Tiegels“ sind in „Spezielle Gegenstände“ und „Normale Gegenstände“ unterteilt. Beim Zurücksetzen kann die verbleibende Anzahl der speziellen Belohnungen auf das Maximum zurückgesetzt werden. Die genauen Regeln lauten:\n(1) Die ersten 2 Zurücksetzungen: Sobald keine „Speziellen Gegenstände“ mehr übrig sind, kann der Schutzherr zurücksetzen; nach dem Zurücksetzen werden die verbleibenden Mengen der „Speziellen Gegenstände“ und „Normalen Gegenstände“ auf das Maximum zurückgesetzt. Alternativ kann er weiter tauschen; wenn auch keine „Normalen Gegenstände“ mehr übrig sind, muss zurückgesetzt werden, um weiter tauschen zu können.\n(2) Ab der 3. Zurücksetzung: Ein Zurücksetzen ist erst möglich, wenn keine „Normalen Gegenstände“ mehr übrig sind. Dabei werden nur die verbleibenden Mengen der „Normalen Gegenstände“ auf das Maximum zurückgesetzt; „Spezielle Gegenstände“ werden nicht mehr zurückgesetzt."
+  },
+  Lottery_151583_Name = {
+    Text = "Das Wagnis des Märtyrers"
+  },
   Lottery_44279_DrawBtnText = {
-    Text = "Gegenstände austauschen"
+    Text = "Waren tauschen"
   },
   Lottery_44279_DrawTitle = {
     Text = "Bazar der Kirche"
@@ -140,13 +138,13 @@ local Text_Lottery = readonly({
     Text = "Mrs. Greys kleiner Laden"
   },
   Lottery_44279_RuleContent = {
-    Text = "<Title:Einleitung>\n· Willkommen alle Hüter zum \"Kirchen-Wohltätigkeitsverkauf\"! Hier könnt ihr \"Wohltätigkeitscoupons\" verwenden, um Waren in den Läden zu tauschen. Limitierte SR-Rad des Schicksals \"Mann im Spiegel\", Reiner Kern, Reine Saat und andere Artikel warten auf euren Tausch!\n\n<Title:Läden>\n1. Der Kirchen-Wohltätigkeitsverkauf bietet drei Läden mit folgenden Öffnungszeiten:\n· Laden \"Frau Grays kleiner Laden\": Öffnet zunächst.\n· Laden \"Johns magische Wohltätigkeit\": Öffnet am 4. Tag des Events.\n· Laden \"Smiths Schnäppchen\": Öffnet am 7. Tag des Events.\n2. Verschiedene Läden bieten unterschiedliche Artikel an, und die Hüter können Artikel auswählen, die ihren Bedürfnissen für den Tausch entsprechen.\n3. Jeder Laden enthält spezielle und gewöhnliche Artikel. Jeder Tausch verbraucht 600 \"Wohltätigkeitscoupons\" und gewährt zufällig fünf Artikel aus dem Laden.\n\n<Title:Auffüllen>\n1. Wenn alle speziellen Artikel in einem Laden getauscht wurden, kann der Hüter den Laden bitten, nachzufüllen, oder entscheiden, weiterhin zu tauschen. Wenn alle Artikel im Laden getauscht wurden, muss der Hüter wählen, ob er nachfüllen möchte, bevor er mit dem Tauschen fortfährt.\n2. Bei den ersten beiden Nachfüllungen in jedem Laden werden die verbleibenden Mengen aller Artikel auf das Maximum aufgefüllt. Ab der dritten Nachfüllung werden spezielle Artikel nicht mehr aufgefüllt, es werden nur gewöhnliche Artikel nachgefüllt. Nach dem Nachfüllen werden die verbleibenden Mengen der zuvor nicht getauschten Artikel nicht behalten. Daher sollten die Hüter sorgfältig überlegen, bevor sie sich entscheiden, nachzufüllen!\n\n"
+    Text = "<Title:Einführung>\n· Willkommen, Hüter, am „Markt der Kirche\"! Hier können Sie mit den „Marktscheinen\" in den Geschäften Waren eintauschen. Die Veranstaltung bietet limitierte SR-Rad des Schicksals „Mann im Spiegel\", der reiner Kern und andere Waren, die auf Sie warten!\n\n<Title: Geschäfte>\n1. Der Markt der Kirche umfasst drei Geschäfte, deren Öffnungszeiten wie folgt sind:\n· Geschäft „Miss Grays kleines Geschäft\": Zu Beginn geöffnet.\n· Geschäft „Mr. Johns wundersamer Markt\": Am 4. Tag der Veranstaltung geöffnet.\n· Geschäft „Smiths Sonderverkauf\": Am 7. Tag der Veranstaltung geöffnet.\n2. Die Waren in den Geschäften variieren. Hüter können Waren nach Bedarf auswählen und eintauschen.\n3. Jedes Geschäft enthält besondere Waren und normale Waren. Jedes Mal, wenn Sie eintauschen, werden 600 „Marktscheine\" verbraucht und Sie erhalten zufällig fünf Waren aus dem Geschäft.\n\n<Title: Nachschub>\n1. Wenn alle besonderen Waren in einem Geschäft eingetauscht wurden, können Hüter verlangen, dass Waren nachgefüllt werden, oder weiterhin eintauschen. Wenn alle Waren in einem Geschäft eingetauscht wurden, müssen Hüter Waren nachfüllen, um weiterhin eintauschen zu können.\n2. Bei den ersten zwei Nachfüllungen in jedem Geschäft wird die verbleibende Anzahl aller Waren im Geschäft auf das Maximum aufgefüllt. Ab der 3. Nachfüllung werden besondere Waren nicht mehr nachgefüllt, nur normale Waren werden nachgefüllt. Nach der Warenauffüllung wird die verbleibende Anzahl noch nicht eingetauschter Waren nicht aufbewahrt. Bitte denken Sie sorgfältig nach, bevor Sie Waren nachfüllen~\n\n"
   },
   Lottery_44280_Name = {
-    Text = "Smiths Sonderverkauf"
+    Text = "Smith Sonderverkauf"
   },
   Lottery_44281_Name = {
-    Text = "Johns Wunderbasar"
+    Text = "Großjohns Wunderbasar"
   },
   Lottery_48730_DrawBtnText = {
     Text = "Austausch von Samenkernen"
@@ -161,22 +159,20 @@ local Text_Lottery = readonly({
     Text = "<Title:Beschreibung>\n1. Jeder „Austauschhändler\" verbraucht 750 „Samen der Fülle\" und gewährt zufällig fünf Belohnungsgegenstände aus „Begierde-Sünde\".\n2. Die Belohnungsgegenstände von „Begierde-Sünde\" sind in „Spezielle Gegenstände\" und „Normale Gegenstände\" unterteilt. Durch Rückverfolgung kann die verbleibende Anzahl an speziellen Gegenständen wieder auf das Limit erhöht werden. Die genauen Regeln lauten:\n(1) Bei den ersten 4 Rückverfolgungen: Wenn keine „Speziellen Gegenstände\" mehr vorhanden sind, kann der Schutzherr entscheiden, ob er eine Rückverfolgung durchführen möchte. Bei der Rückverfolgung werden sowohl die verbleibenden Mengen an „Speziellen Gegenständen\" als auch an „Normalen Gegenständen\" wiederhergestellt. Alternativ kann er weiterhin tauschen. Wenn keine „Normalen Gegenstände\" mehr vorhanden sind, muss eine Rückverfolgung durchgeführt werden, um weiterhin tauschen zu können.\n(2) Ab der 5. Rückverfolgung: Eine Rückverfolgung kann nur durchgeführt werden, wenn keine „Normalen Gegenstände\" mehr vorhanden sind. Bei der Rückverfolgung wird nur die Anzahl der „Normalen Gegenstände\" wiederhergestellt, während die „Speziellen Gegenstände\" nicht mehr zurückgesetzt werden."
   },
   Lottery_52046_Name = {
-    Text = "Altar der Seelen"
+    Text = "Seelenaltar"
   },
-  Lottery_52047_Name = {
-    Text = "Altar des Blutes"
-  },
+  Lottery_52047_Name = {Text = "Blutaltar"},
   Lottery_52048_DrawBtnText = {
-    Text = "Opfere Opfer"
+    Text = "Opfer darbringen"
   },
   Lottery_52048_DrawTitle = {
     Text = "Antwort des Abgrunds"
   },
   Lottery_52048_Name = {
-    Text = "Altar der Tränen"
+    Text = "Erins Altar"
   },
   Lottery_52048_RuleContent = {
-    Text = "<Title:Introduction>\n1. \"Antwort des Abgrunds\" hat drei Altäre mit folgenden Öffnungszeiten:\n· \"Erins Altar\": 17. Juni, 9:00 Uhr ~ 8. Juli, 9:00 Uhr.\n· \"Blutaltar\": 19. Juni, 9:00 Uhr ~ 8. Juli, 9:00 Uhr.\n· \"Seelenaltar\": 21. Juni, 9:00 Uhr ~ 8. Juli, 9:00 Uhr.\n2. Jedes Opfer benötigt 500 \"Opfertränen\"/\"Opferblut\"/\"Opfermark\", wodurch fünf zufällige Belohnungen vom Altar gewährt werden.\n3. Die Gegenstandsbelohnungen von jedem Altar sind in \"Geschenke des Gottesreichs\" und \"Gewöhnliche Belohnungen\" unterteilt. Bei Rücksetzungen kann die verbleibende Menge der spezifischen Gegenstandsbelohnungen gemäß folgenden Regeln auf das Maximum zurückgesetzt werden:\n(1) Bei den ersten beiden Rücksetzungen: Wenn \"Geschenke des Gottesreichs\" keine verbleibende Menge haben, kann der Hüter wählen, ob er zurücksetzen möchte. Nach der Rücksetzung werden die verbleibenden Mengen sowohl von \"Geschenke des Gottesreichs\" als auch von \"Gewöhnlichen Belohnungen\" auf das Maximum zurückgesetzt. Alternativ kann der Hüter weiterhin Opfer bringen, aber wenn auch die \"Gewöhnlichen Belohnungen\" keine verbleibende Menge mehr haben, ist eine Rücksetzung erforderlich, um mit dem Opfer fortzufahren.\n(2) Ab der dritten Rücksetzung: Eine Rücksetzung ist nur möglich, wenn \"Gewöhnliche Belohnungen\" keine verbleibende Menge haben. Die Rücksetzung wird die verbleibende Menge der \"Gewöhnlichen Belohnungen\" auf das Maximum zurücksetzen, während \"Geschenke des Gottesreichs\" nicht mehr zurückgesetzt werden."
+    Text = "<Title:Einführung>\n1. Es gibt drei Altäre in der „Antwort der Abgründe \", die Öffnungszeiten sind wie folgt:\n·„Erins Altar\": von 17. Juni 9:00 Uhr bis 8. Juli 9:00 Uhr.\n·„Blutaltar \": von 19. Juni 9:00 Uhr bis 8. Juli 9:00 Uhr.\n·„Seelenaltar\": von 21. Juni 9:00 Uhr bis 8. Juli 9:00 Uhr.\n2. Jedes Opfer verbraucht 500„Opfertränen \"/„Opferblut\"/„Opfermark \" und gewährt zufällig fünf Belohnungsgegenstände aus dem Altar.\n3. Die Belohnungsgegenstände eines jeden Altars sind in zwei Kategorien unterteilt:„Göttliche Gaben\" und„gewöhnliche Belohnungen \". Bei einer Rücksetzung kann die verbleibende Menge des bestimmten Gegenstands auf das Maximum zurückgesetzt werden, die genauen Regeln sind:\n(1)Für die ersten 2 Rücksetzungen: Wenn keine„Göttlichen Gaben\" mehr vorhanden sind, kann der Hüter eine Rücksetzung durchführen, wodurch die Mengen der„Göttlichen Gaben \"und„gewöhnlichen Belohnungen\" auf das Maximum zurückgesetzt werden; man kann auch weiterhin opfern, wenn keine„gewöhnlichen Belohnungen \"mehr vorhanden sind, muss eine Rücksetzung erfolgen, um mit dem Opfern fortzufahren.\n(2)Ab der 3. Rücksetzung: Eine Rücksetzung kann erst erfolgen, wenn keine„gewöhnlichen Belohnungen\" mehr vorhanden sind, und die Rücksetzung setzt die Menge der„gewöhnlichen Belohnungen \"auf das Maximum zurück, „Göttliche Gaben\" werden nicht mehr zurückgesetzt"
   },
   Lottery_55169_DrawBtnText = {
     Text = "Gedichtaustausch"
@@ -189,19 +185,19 @@ local Text_Lottery = readonly({
     Text = "<Title:Einführung>\n1, „Kolettes Blumenhaus \" verfügt über drei Blumenbeete, die zu folgenden Zeiten geöffnet werden:\n·„Schwertlilien-Beet\": Öffnung am 10. August um 9 Uhr.\n·„Glockenblumen-Beet \": Öffnung am 12. August um 9 Uhr.\n·„Rosen-Beet\": Öffnung am 14. August um 9 Uhr.\n2, Jeder Tausch verbraucht 750 „melancholische Poesie \"/„Poem des Bedauerns\"/„Fröhliches Gedicht \" und gewährt zufällig fünf Gegenstandsbelohnungen aus dem Blumenbeet.\n3, Die Gegenstandsbelohnungen jedes Blumenbeetes sind in „Spezielle Gegenstände\" und „Normale Gegenstände \" unterteilt. Beim Zurücksetzen kann die verbleibende Anzahl der speziellen Gegenstandsbelohnungen auf das Maximum zurückgesetzt werden. Die genauen Regeln lauten:\n(1)Erste 2 Zurücksetzungen: Wenn bei den „Speziellen Gegenständen\" keine verbleibende Anzahl mehr vorhanden ist, kann der Hüter das Zurücksetzen wählen. Nach dem Zurücksetzen wird die verbleibende Anzahl der „Speziellen Gegenstände \" und „Normalen Gegenstände\" auf das Maximum zurückgesetzt. Es kann auch weiter getauscht werden. Wenn auch bei den „Normalen Gegenständen \" keine verbleibende Anzahl mehr vorhanden ist, muss zurückgesetzt werden, um weiter tauschen zu können.\n(2)Ab der 3. Zurücksetzung: Das Zurücksetzen ist erst möglich, wenn bei den „Normalen Gegenständen\" keine verbleibende Anzahl mehr vorhanden ist. Das Zurücksetzen setzt die verbleibende Anzahl der „Normalen Gegenstände \" auf das Maximum zurück; „Spezielle Gegenstände\" werden nicht mehr zurückgesetzt.\n4, Nach dem 14. September um 9:00 Uhr(GMT+8) werden die verbleibenden nicht getauschten „Gedichte \" im Verhältnis von je einem gegen „Rosenskript*40\" zurückgenommen. Bitte achte darauf, deine E-Mails zu überprüfen, Hüter."
   },
   Lottery_55170_Name = {
-    Text = "Kikyo-Blumenbeet"
+    Text = "Glockenblumenbeet"
   },
   Lottery_55171_Name = {
     Text = "Rosengarten"
   },
   Lottery_58139_Name = {
-    Text = "Smiths Sonderverkauf"
+    Text = "Smith Sonderverkauf"
   },
   Lottery_58140_Name = {
-    Text = "Johns Wunderbasar"
+    Text = "Großjohns Wunderbasar"
   },
   Lottery_58141_DrawBtnText = {
-    Text = "Gegenstände austauschen"
+    Text = "Waren tauschen"
   },
   Lottery_58141_DrawTitle = {
     Text = "Bazar der Kirche"
@@ -213,40 +209,38 @@ local Text_Lottery = readonly({
     Text = "<Title:Einführung>\n1. Der „Wohltätigkeitsmarkt des Sanktuariums“ verfügt insgesamt über drei Läden, die zu folgenden Zeiten geöffnet werden:\n· „Mrs. Grays kleiner Laden“: Öffnung am 24. März um 9 Uhr.\n· „Der großartige John veranstaltet einen Wohltätigkeitsverkauf“: Öffnung am 27. März um 9 Uhr.\n· „Smiths Sonderverkauf“: Öffnung am 30. März um 9 Uhr.\n2. Jeder Tauschvorgang verbraucht 750 „Wohltätigkeitsgutscheine“ und es werden zufällig fünf Gegenstände aus dem Laden als Belohnung erhalten.\n3. Die Belohnungsgegenstände jedes Ladens sind in zwei Arten unterteilt: „besondere Gegenstände“ und „gewöhnliche Gegenstände“. Beim Zurücksetzen kann die verbleibende Anzahl an „besonderen Gegenständen“ wieder auf das Maximum zurückgesetzt werden. Die genauen Regeln lauten wie folgt:\n(1) Bei den ersten beiden Zurücksetzungen: Wenn keine „besonderen Gegenstände“ mehr vorhanden sind, kann der Geheimnisträger entscheiden, ob ein Zurücksetzen erfolgen soll. Nach dem Zurücksetzen werden sowohl die verbleibenden Mengen an „besonderen Gegenständen“ als auch an „gewöhnlichen Gegenständen“ wieder auf das Maximum gesetzt. Alternativ kann man auch weiterhin Gegenstände tauschen und erst dann das Zurücksetzen durchführen, wenn keine „gewöhnlichen Gegenstände“ mehr vorhanden sind.\n(2) Ab dem dritten Zurücksetzen: Erst wenn keine „gewöhnlichen Gegenstände“ mehr vorhanden sind, kann ein Zurücksetzen erfolgen. Beim Zurücksetzen wird die verbleibende Anzahl an „gewöhnlichen Gegenständen“ wieder auf das Maximum gesetzt, während die Anzahl an „besonderen Gegenständen“ nicht mehr zurückgesetzt wird."
   },
   Lottery_58889_DrawBtnText = {
-    Text = "Opfere Opfer"
+    Text = "Opfer darbringen"
   },
   Lottery_58889_DrawTitle = {
     Text = "Antwort des Abgrunds"
   },
   Lottery_58889_Name = {
-    Text = "Altar der Tränen"
+    Text = "Erins Altar"
   },
   Lottery_58889_RuleContent = {
-    Text = "<Title:Einführung>\n1. \"Der Abgrund antwortet\" umfasst drei Altäre, die folgende Öffnungszeiten haben:\n· \"Altar der Tränen\": Öffnet am 9. März um 9 Uhr.\n· \"Altar des Blutes\": Öffnet am 11. März um 9 Uhr.\n· \"Altar der Seelen\": Öffnet am 13. März um 9 Uhr.\n2. Jedes Angebot verbraucht 750 \"Opferritualtränen\"/\"Opferblut\"/\"Opfermark\" und belohnt zufällig mit fünf Gegenständen vom Altar.\n3. Die Gegenstandsbelohnungen von jedem Altar sind in \"Spezialgegenstände\" und \"Normalgegenstände\" unterteilt. Bei einem Zurücksetzen kann die verbleibende Menge der angegebenen Gegenstandsbelohnungen auf das maximale Limit zurückgesetzt werden. Die spezifischen Regeln sind wie folgt:\n(1) Bei den ersten drei Zurücksetzungen: Wenn keine verbleibenden Mengen von \"Spezialgegenständen\" vorhanden sind, kann der Hüter wählen, zurückzusetzen. Nach dem Zurücksetzen werden die verbleibenden Mengen sowohl von \"Spezialgegenständen\" als auch von \"Normalgegenständen\" auf das maximale Limit zurückgesetzt; alternativ kann der Hüter wählen, weiterhin Gegenstände anzubieten. Wenn auch keine verbleibenden Mengen von \"Normalgegenständen\" vorhanden sind, muss ein Zurücksetzen durchgeführt werden, um weiterhin Gegenstände anzubieten.\n(2) Ab der vierten Zurücksetzung: Ein Zurücksetzen kann nur durchgeführt werden, wenn keine verbleibenden Mengen von \"Normalgegenständen\" vorhanden sind, was die verbleibende Menge von \"Normalgegenständen\" auf das maximale Limit zurücksetzt, während \"Spezialgegenstände\" nicht mehr zurückgesetzt werden."
+    Text = "<Title:Beschreibung>\n1. Es gibt drei Altäre in der „Antwort des Abgrunds \", die jeweils zu folgenden Zeiten geöffnet werden:\n· „Altar der Schimmernden Tränen\": Wird am 28. Juli um 9 Uhr geöffnet.\n· „Affeblutaltar \": Wird am 30. Juli um 9 Uhr geöffnet.\n· „Altar der Seelenmedulla\": Wird am 1. August um 9 Uhr geöffnet.\n2. Bei jedem Opfer von Gegenständen werden 1000 „Sacrificer-Tränen \" / „Sacrificer-Blut\"/ „Sacrificer-Mark \" verbraucht, dafür erhält man zufällig fünf Belohnungsgegenstände aus dem Altar.\n3. Die Belohnungsgegenstände jedes Altars sind in zwei Arten unterteilt: „besondere Gegenstände\" und „normale Gegenstände \". Beim Zurücksetzen kann die verbleibende Anzahl der Belohnungsgegenstände auf das Maximum zurückgesetzt werden. Die genauen Regeln lauten wie folgt:\n(1) Erste drei Zurücksetzungen: Wenn keine „besonderen Gegenstände\" mehr vorhanden sind, kann der Hüter sich dafür entscheiden, die Anzahl zurückzusetzen. Nach dem Zurücksetzen werden die verbleibenden Mengen sowohl der „besonderen Gegenstände \" als auch der „normalen Gegenstände\" auf das Maximum gesetzt. Alternativ kann man weiterhin Opfer darbringen. Wenn auch keine „normalen Gegenstände \" mehr vorhanden sind, muss man zuerst eine Zurücksetzung durchführen, bevor man weiterhin Opfer darbringen kann.\n(2) Ab der 4. Zurücksetzung: Erst wenn keine „normalen Gegenstände\" mehr vorhanden sind, kann eine Zurücksetzung durchgeführt werden. Dabei wird nur die verbleibende Anzahl der „normalen Gegenstände \" auf das Maximum zurückgesetzt, während die „besonderen Gegenstände\" nicht mehr zurückgesetzt werden."
   },
   Lottery_58890_Name = {
-    Text = "Altar der Seelen"
+    Text = "Seelenaltar"
   },
-  Lottery_58891_Name = {
-    Text = "Altar des Blutes"
-  },
+  Lottery_58891_Name = {Text = "Blutaltar"},
   Lottery_62136_DrawBtnText = {
-    Text = "Knospentausch"
+    Text = "Blütenknospen-Austausch"
   },
   Lottery_62136_DrawTitle = {
     Text = "Riesenmaul des Berges"
   },
   Lottery_62136_Name = {
-    Text = "Unstillbarer Ehrgeiz"
+    Text = "Verschlingende Ambition"
   },
   Lottery_62136_RuleContent = {
     Text = "<Title:Einführung>\n1, „Riesenmaul des Berges \" verfügt über drei Tauschläden, die zu folgenden Zeiten geöffnet werden:\n·„Verschlingende Ambitionen\": Öffnung am 13. Juli um 9 Uhr.\n·„Rachekampfgeist \": Öffnung am 15. Juli um 9 Uhr.\n·„Auferstehungshoffnung\": Öffnung am 17. Juli um 9 Uhr.\n2, Jeder Tausch verbraucht 750 „Eisige Blütenknospe \"/„Silberfrostknospe\"/„Sonnenblumenknospe \" und gewährt zufällig fünf Gegenstandsbelohnungen aus dem Tauchladen.\n3, Die Gegenstandsbelohnungen jedes Tauschladens sind in „Spezielle Gegenstände\" und „Normale Gegenstände \" unterteilt. Beim Zurücksetzen kann die verbleibende Anzahl der speziellen Gegenstandsbelohnungen auf das Maximum zurückgesetzt werden. Die genauen Regeln lauten:\n(1)Erste 2 Zurücksetzungen: Wenn bei den „Speziellen Gegenständen\" keine verbleibende Anzahl mehr vorhanden ist, kann der Hüter das Zurücksetzen wählen. Nach dem Zurücksetzen wird die verbleibende Anzahl der „Speziellen Gegenstände \" und „Normalen Gegenstände\" auf das Maximum zurückgesetzt. Es kann auch weiter getauscht werden. Wenn auch bei den „Normalen Gegenständen \" keine verbleibende Anzahl mehr vorhanden ist, muss zurückgesetzt werden, um weiter tauschen zu können.\n(2)Ab der 3. Zurücksetzung: Das Zurücksetzen ist erst möglich, wenn bei den „Normalen Gegenständen\" keine verbleibende Anzahl mehr vorhanden ist. Das Zurücksetzen setzt die verbleibende Anzahl der „Normalen Gegenstände \" auf das Maximum zurück; „Spezielle Gegenstände\" werden nicht mehr zurückgesetzt.\n4, Nach dem 17. August um 9:00 Uhr(GMT+8) werden die verbleibenden nicht getauschten „Blütenknospen \" im Verhältnis von je einer gegen „Rosenskript*40\" zurückgenommen. Bitte achte darauf, deine E-Mails zu überprüfen, Hüter."
   },
   Lottery_62137_Name = {
-    Text = "Zorn der Rache"
+    Text = "Rachekampfgeist"
   },
   Lottery_62138_Name = {
-    Text = "Hoffnung auf Wiederbelebung"
+    Text = "Auferstehungshoffnung"
   },
   Lottery_71333_DrawBtnText = {
     Text = "Austauschteile"
@@ -267,7 +261,7 @@ local Text_Lottery = readonly({
     Text = "Prächtischer Schatz"
   },
   Lottery_76319_DrawBtnText = {
-    Text = "Gegenstände austauschen"
+    Text = "Austauschgegenstände"
   },
   Lottery_76319_DrawTitle = {
     Text = "Hexen-Schatzkammer"
@@ -288,16 +282,16 @@ local Text_Lottery = readonly({
     Text = "Neurodiagnosezimmer"
   },
   Lottery_79567_RuleContent = {
-    Text = "<Title:Übersicht>\n1. Bei jedem „Bericht einreichen“ werden 1000 „Diagnoseberichte“ verbraucht und zufällig eine von fünf Gegenstandsbelohnungen im „Neurologischen Behandlungsraum“ erhalten.\n2. Die Gegenstandsbelohnungen im „Neurologischen Behandlungsraum“ sind in zwei Arten unterteilt: „Spezialgegenstände“ und „Normalgegenstände“. Durch Zurücksetzen kann die verbleibende Anzahl an Spezialgegenständen auf das Maximum zurückgesetzt werden. Die genauen Regeln lauten wie folgt:\n(1) Erste 5-maliges Zurücksetzen: Wenn keine „Spezialgegenstände“ mehr vorhanden sind, kann der Hüter entscheiden, ob er zurücksetzen möchte. Nach dem Zurücksetzen werden die verbleibenden Mengen an „Spezialgegenständen“ und „Normalgegenständen“ auf das Maximum gesetzt; alternativ kann man weiterhin „Austausch“ wählen, und erst wenn auch keine „Normalgegenstände“ mehr vorhanden sind, muss zurückgesetzt werden, um den Austausch fortzusetzen.\n(2) Ab dem 6. Mal und danach: Erst wenn keine „Normalgegenstände“ mehr vorhanden sind, kann zurückgesetzt werden. Durch das Zurücksetzen wird die verbleibende Menge an „Normalgegenständen“ auf das Maximum gesetzt, während die „Spezialgegenstände“ nicht mehr zurückgesetzt werden."
+    Text = "<Title:Einführung>\n1. Jedes „Bericht einreichen“ verbraucht 1000 „Diagnoseberichte“, um zufällig fünf Gegenstandsbelohnungen aus dem „Neuro-Behandlungsraum“ zu erhalten.\n2. Belohnungen im „Neuro-Behandlungsraum“ sind in „Spezielle Gegenstände“ und „Normale Gegenstände“ unterteilt. Ein Zurücksetzen füllt den Vorrat an speziellen Gegenständen wieder auf das Maximum auf. Die genauen Regeln lauten wie folgt:\n(1) Erste 5 Zurücksetzungen: Sobald „Spezielle Gegenstände“ aufgebraucht sind, kann der Schutzherr zurücksetzen, um sowohl „Spezielle Gegenstände“ als auch „Normale Gegenstände“ vollständig aufzufüllen; der Schutzherr kann auch weiter eintauschen, bis auch die „Normalen Gegenstände“ aufgebraucht sind, und dann zurücksetzen, um mit dem Eintauschen fortzufahren.\n(2) Ab der 6. Zurücksetzung: Der Schutzherr kann erst zurücksetzen, nachdem „Normale Gegenstände“ aufgebraucht sind. Ein Zurücksetzen füllt nur „Normale Gegenstände“ wieder auf; „Spezielle Gegenstände“ werden nicht mehr aufgefüllt."
   },
   Lottery_81263_DrawBtnText = {
     Text = "Flagge übergeben"
   },
   Lottery_81263_DrawTitle = {
-    Text = "<Yellow:Matrose>的<Sapphire:Geheimnis>"
+    Text = "Besatzungsschätze"
   },
   Lottery_81263_Name = {
-    Text = "<Yellow:Matrose><Del:“Matrose“>s geheimes Schatzstück"
+    Text = "<Yellow:Matrose>“Matrose“s geheimes Schatzstück"
   },
   Lottery_81263_RuleContent = {
     Text = "<Title:Beschreibung>\n1. Bei jedem “Flaggenabgabe“ werden 750 “Signalflaggen“ verbraucht und zufällig fünf Gegenstände aus dem “Geheimnis des Crews“ als Belohnung erhalten.\n2. Die Belohnungen des “Geheimnis des Crews“ werden in “Spezialgegenstände“ und “Normalgegenstände“ unterteilt. Beim Zurücksetzen kann die verbleibende Anzahl der Spezialgegenstände auf das Maximum zurückgesetzt werden. Die genauen Regeln lauten:\n(1) Erste 5-maliges Zurücksetzen: Wenn keine “Spezialgegenstände“ mehr vorhanden sind, kann der Hüter entscheiden, ob er zurückgesetzt werden soll. Nach dem Zurücksetzen werden die verbleibenden Mengen von “Spezialgegenständen“ und “Normalgegenständen“ auf das Maximum gesetzt. Alternativ kann man weiterhin tauschen, jedoch muss ein Zurücksetzen erfolgen, sobald auch keine “Normalgegenstände“ mehr vorhanden sind, um weiterhin tauschen zu können.\n(2) 6. und nachfolgende Zurücksetzungen: Erst wenn keine “Normalgegenstände“ mehr vorhanden sind, kann ein Zurücksetzen erfolgen. Beim Zurücksetzen werden die verbleibenden Mengen der “Normalgegenstände“ auf das Maximum gesetzt, während die “Spezialgegenstände“ nicht mehr zurückgesetzt werden."

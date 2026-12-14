@@ -20,8 +20,7 @@ function BaseItemDispatch:GetItemName(tid)
   if not itemCfg then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, itemCfg.Name
+  return LT.Text(itemCfg.Name)
 end
 
 function BaseItemDispatch:GetRichItemName(tid, appendStr, isUnderLine)
@@ -33,11 +32,9 @@ function BaseItemDispatch:GetRichItemName(tid, appendStr, isUnderLine)
   itemName = itemName .. (appendStr or "")
   local color = DT.ColorConfig.OptionHighlight.Dark
   if not isUnderLine then
-    do return string.format, "<color=%s>%s</color>", color end
-    return string.format, "<color=%s>%s</color>", color, itemName
+    return string.format("<color=%s>%s</color>", color, itemName)
   else
-    do return string.format, "<color=%s><u>%s</u></color>", color end
-    return string.format, "<color=%s><u>%s</u></color>", color, itemName
+    return string.format("<color=%s><u>%s</u></color>", color, itemName)
   end
 end
 
@@ -57,8 +54,7 @@ function BaseItemDispatch:GetItemIcon(tid)
     return config.Icon or ""
   end
   local awakerTid = ItemDataUtils.GetAwakerTidByItemTid(tid)
-  do return AwakerDataUtils.GetLittleIcon end
-  return AwakerDataUtils.GetLittleIcon, awakerTid
+  return AwakerDataUtils.GetLittleIcon(awakerTid)
 end
 
 function BaseItemDispatch:CheckItemCount(tid, count)

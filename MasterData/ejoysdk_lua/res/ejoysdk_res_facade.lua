@@ -66,29 +66,25 @@ function M.publish_res_update(_namespace, _res_key, _res_version, _ext)
 end
 
 function M.get_game_res_locations()
-  do return M.get_res_locations end
-  return M.get_res_locations, M.NAMESPACES.GAME_RES
+  return M.get_res_locations(M.NAMESPACES.GAME_RES)
 end
 
 function M.get_game_res_location(res_key)
-  do return M.get_res_location, M.NAMESPACES.GAME_RES end
-  return M.get_res_location, M.NAMESPACES.GAME_RES, res_key
+  return M.get_res_location(M.NAMESPACES.GAME_RES, res_key)
 end
 
 function M.get_res_locations(namespace)
   if EU.is_text_empty(namespace) then
     return nil, EC.BASE_API_COMMON_ERROR.CODE_INVALID_PARAMETER, "namespace is invalid"
   end
-  do return ER.get_res_locations_with_namespace end
-  return ER.get_res_locations_with_namespace, namespace, "namespace is invalid"
+  return ER.get_res_locations_with_namespace(namespace)
 end
 
 function M.get_res_location(namespace, res_key)
   if EU.is_text_empty(namespace) or EU.is_text_empty(res_key) then
     return nil, EC.BASE_API_COMMON_ERROR.CODE_INVALID_PARAMETER, "namespace or res_key is invalid"
   end
-  do return ER.get_res_location_with_namespace, namespace end
-  return ER.get_res_location_with_namespace, namespace, res_key
+  return ER.get_res_location_with_namespace(namespace, res_key)
 end
 
 function M.get_game_res_states()
@@ -98,13 +94,11 @@ function M.get_game_res_state(_res_key)
 end
 
 function M.get_res_states(_namespace)
-  do return ER.get_res_states end
-  return ER.get_res_states, _namespace
+  return ER.get_res_states(_namespace)
 end
 
 function M.get_res_state(_namespace, _res_key)
-  do return ER.get_res_state, _namespace end
-  return ER.get_res_state, _namespace, _res_key
+  return ER.get_res_state(_namespace, _res_key)
 end
 
 function M.start_download_game_res(_res_key)

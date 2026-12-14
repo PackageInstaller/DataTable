@@ -223,8 +223,7 @@ function MapTerrainManager:RemoveTerrain(x, y)
 end
 
 function MapTerrainManager:IsInMoveArea(curPosX, curPosY, destPosX, destPosY)
-  do return MapModel.Instance.IsInMoveArea, MapModel.Instance, curPosX, curPosY, destPosX end
-  return MapModel.Instance.IsInMoveArea, MapModel.Instance, curPosX, curPosY, destPosX, destPosY
+  return MapModel.Instance:IsInMoveArea(curPosX, curPosY, destPosX, destPosY)
 end
 
 function MapTerrainManager:IsForbidBack(curPosX, curPosY, destPosX, destPosY)
@@ -234,14 +233,12 @@ function MapTerrainManager:IsForbidBack(curPosX, curPosY, destPosX, destPosY)
     return
   end
   local prex, prey = role:GetPrevPos()
-  do return MapModel.Instance.IsForbidBack, MapModel.Instance, curPosX, curPosY, destPosX, destPosY, prex end
-  return MapModel.Instance.IsForbidBack, MapModel.Instance, curPosX, curPosY, destPosX, destPosY, prex, prey
+  return MapModel.Instance:IsForbidBack(curPosX, curPosY, destPosX, destPosY, prex, prey)
 end
 
 function MapTerrainManager:GetTerrainByPos(x, y)
   local idx = self.parent:GetIdxByPos(x, y)
-  do return self.GetTerrainByIdx, self end
-  return self.GetTerrainByIdx, self, idx
+  return self:GetTerrainByIdx(idx)
 end
 
 function MapTerrainManager:GetAllTerrain()

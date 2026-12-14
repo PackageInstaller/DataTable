@@ -68,8 +68,7 @@ end
 
 function DungeonMaterialView:RegisterAchievementRedDot()
   self.binder:BindComponent(RedDotComponent(self.ui.RedDot_ActivityAchievement, CommonDefine.RedDotType.Red, nil, function()
-    do return RedPointDataUtils.IsTaskListRedByConstKey end
-    return RedPointDataUtils.IsTaskListRedByConstKey, "DailyMaterialPerfectRewardTaskGroup"
+    return RedPointDataUtils.IsTaskListRedByConstKey("DailyMaterialPerfectRewardTaskGroup")
   end))
 end
 
@@ -159,8 +158,7 @@ function DungeonMaterialView:_InitStageTableView()
     end
     return #self.stageGroupData
   end, function(view, index)
-    do return self._StageCellAtIndex, self, view end
-    return self._StageCellAtIndex, self, view, index
+    return self:_StageCellAtIndex(view, index)
   end)
 end
 
@@ -199,8 +197,7 @@ function DungeonMaterialView:_InitRewardTableView()
     end
     return #self.rewardData
   end, function(view, index)
-    do return self._RewardCellAtIndex, self, view end
-    return self._RewardCellAtIndex, self, view, index
+    return self:_RewardCellAtIndex(view, index)
   end)
 end
 

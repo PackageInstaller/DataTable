@@ -97,6 +97,15 @@ function BattleInstantRecord:OnSyncLives(lives)
   self:PushRecord(frameData)
 end
 
+function BattleInstantRecord:OnSyncFreeRewind(freeRewindLeftTimes)
+  local frameData = {
+    time = self.battleEngine:GetCurPassTime(),
+    eventId = BattleRenderEvent.SyncFreeRewind,
+    data = {freeRewindLeftTimes = freeRewindLeftTimes}
+  }
+  self:PushRecord(frameData)
+end
+
 function BattleInstantRecord:OnSwitchTargetModel(playerUid, model)
   local frameData = {
     time = self.battleEngine:GetCurPassTime(),

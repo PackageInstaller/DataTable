@@ -65,8 +65,7 @@ function TentacleItem:OnBind(binder)
       self.OceanModel = model
     end
   end, function()
-    do return bg.battleDataCenter.GetOceanModel end
-    return bg.battleDataCenter.GetOceanModel, bg.battleDataCenter
+    return bg.battleDataCenter:GetOceanModel()
   end)
 end
 

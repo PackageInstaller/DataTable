@@ -78,7 +78,7 @@ local Text_PanelText = readonly({
     Text = "No new messages"
   },
   PanelText_UI_Address_Panel_NewMessage_Text_Time_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Address_Panel_NewMessage_Text_Title_Content = {
     Text = "Communicator"
@@ -86,7 +86,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Alchemy_Panel_Main_Text_C_Achievement_Content = {
     Text = "Covenant Dismantle"
   },
-  PanelText_UI_Alchemy_Panel_Main_Text_C_Alchemy_Content = {Text = "Synthesis"},
+  PanelText_UI_Alchemy_Panel_Main_Text_C_Alchemy_Content = {
+    Text = "Material Synthesis"
+  },
   PanelText_UI_Alchemy_Panel_Main_Text_C_Permute_Content = {
     Text = "Material Conversion"
   },
@@ -94,10 +96,10 @@ local Text_PanelText = readonly({
     Text = "Covenant Reprint"
   },
   PanelText_UI_Alchemy_Panel_Main_Text_C_ResolveItem_Content = {
-    Text = "Material Breakdown"
+    Text = "Material Dismantle"
   },
   PanelText_UI_Alchemy_Panel_Main_Text_C_ResolveWeapon_Content = {
-    Text = "Wheel Dismantle"
+    Text = "Wheels Dismantle"
   },
   PanelText_UI_Alchemy_Panel_Main_Text_Title_Content = {Text = "Foundry"},
   PanelText_UI_Alchemy_Popup_Break_Down_Placeholder_Content = {
@@ -170,7 +172,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Alchemy_Popup_ResolveMaterials_Text_C_Sel_Content = {Text = "Selected"},
   PanelText_UI_Alchemy_Popup_ResolveMaterials_Text_Time_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Alchemy_Popup_ResolveWeapon_Optimize_Text_C_All_Content = {Text = "Select All"},
   PanelText_UI_Alchemy_Popup_ResolveWeapon_Optimize_Text_C_Cap_Content = {
@@ -210,16 +212,16 @@ local Text_PanelText = readonly({
     Text = "No related Wheel of Destiny"
   },
   PanelText_UI_Alchemy_Popup_ResolveWeapon_Text_Time_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Alchemy_Popup_Resolve_Text_C_Name_Content = {Text = "Dismantle"},
   PanelText_UI_Alchemy_Popup_Resolve_Text_C_Whole_Content = {Text = "Select All"},
-  PanelText_UI_Alchemy_Popup_Resolve_Text_Need_Content = {Text = "Consumes"},
+  PanelText_UI_Alchemy_Popup_Resolve_Text_Need_Content = {Text = "Requires"},
   PanelText_UI_Alchemy_Popup_Resolve_Text_None_Tips_Content = {
     Text = "Select the items to dismantle from the left."
   },
   PanelText_UI_Alchemy_Popup_Resolve_Text_Possess_Tips_Content = {
-    Text = "About to Dismantle"
+    Text = "To be Dismantled"
   },
   PanelText_UI_Alchemy_Popup_Resolve_Text_Slider_Tips_Content = {
     Text = "Number of Dismantles"
@@ -234,6 +236,8 @@ local Text_PanelText = readonly({
   PanelText_UI_Alchemy_Popup_Suit_Item1_Text_C_Not_Content = {Text = "NO"},
   PanelText_UI_Announcement_Item_Title_Text_New_Info_Content = {Text = "NEW"},
   PanelText_UI_Awaker_Button_Addition_Text_C_Tips_Content = {Text = "Bonus"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {Text = "Select"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Using_Content = {Text = "In Use"},
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {Text = "Attributes"},
   PanelText_UI_Awaker_Item_Info_Text_C_Attributes_Title_Content = {Text = "Attributes"},
   PanelText_UI_Awaker_Item_Info_Text_C_Configuration_Content = {Text = "Lineup"},
@@ -259,7 +263,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Item_List_3_Text_C_Got_Content = {Text = "Awakened"},
   PanelText_UI_Awaker_Item_List_Text_C_Already_Content = {
-    Text = "Already Owned"
+    Text = "In Possession"
   },
   PanelText_UI_Awaker_Item_List_Text_C_Disable_Content = {
     Text = "Cannot be replaced"
@@ -359,6 +363,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Item_Skill_Detail_Text_C_Warning_CN_Content = {Text = "Activated"},
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {Text = "Attributes"},
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "Card Cosmetic"
+  },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
     Text = "Max Lv. Reached"
   },
@@ -378,7 +385,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Skill_Tag_Content = {Text = "Exalt"},
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Tale_Content = {Text = "Story"},
-  PanelText_UI_Awaker_Item_Skill_Training_Text_C_Text_Need_Content = {Text = "Consumes"},
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_Text_Need_Content = {Text = "Requires"},
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Attribute_Content = {Text = "Attributes"},
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Maniac_Content = {Text = "Exalt"},
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Material_Content = {Text = "Materials"},
@@ -387,7 +394,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Name_3_Content = {Text = "Next Level"},
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Name_4_Content = {Text = "Next Level"},
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Tale_Content = {Text = "Story"},
-  PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Text_Content = {Text = "Consumes"},
+  PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Text_Content = {Text = "Requires"},
   PanelText_UI_Awaker_Item_Topped_DetailUp_Text_C_Material_Content = {Text = "Materials"},
   PanelText_UI_Awaker_Item_Topped_DetailUp_Text_C_Tips_Content = {
     Text = "Auto Insert"
@@ -401,9 +408,9 @@ local Text_PanelText = readonly({
     Text = "Prerequisites"
   },
   PanelText_UI_Awaker_Item_Topped_Detail_Text_C_Material_Content = {Text = "Materials"},
-  PanelText_UI_Awaker_Item_Topped_Detail_Text_C_Need_Content = {Text = "Consumes"},
+  PanelText_UI_Awaker_Item_Topped_Detail_Text_C_Need_Content = {Text = "Requires"},
   PanelText_UI_Awaker_Item_Topped_Detail_Text_C_New_Content = {
-    Text = "New Skill Can Be Activated"
+    Text = "New Skill Available"
   },
   PanelText_UI_Awaker_Item_Topped_Detail_Text_C_Title_Content = {
     Text = "Prerequisites <WordSize20:(Choose One)>"
@@ -422,6 +429,9 @@ local Text_PanelText = readonly({
     Text = "Transcription"
   },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {Text = "Upgrade"},
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "Recc. Stats"
+  },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "Covenant Details"
   },
@@ -432,17 +442,18 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Voice_Text_C_Battle_Select_Content = {Text = "Battle"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Normal_Content = {Text = "Daily"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Select_Content = {Text = "Daily"},
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "Download Audio"
+  },
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Normal_Content = {Text = "Traphase"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Select_Content = {Text = "Traphase"},
-  PanelText_UI_Awaker_Item_Weapon_Refine_Text_C_Coin_Need_Content = {Text = "Consumes"},
-  PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Blackpool_Content = {
-    Text = "Return to Preview"
-  },
+  PanelText_UI_Awaker_Item_Weapon_Refine_Text_C_Coin_Need_Content = {Text = "Requires"},
+  PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Blackpool_Content = {Text = "Preview"},
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Confirm_3_Content = {
     Text = "Genesis Return"
   },
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Confirm_4_Content = {
-    Text = "Stack Traceback"
+    Text = "Ascension Reset"
   },
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Cost_Content = {Text = "Materials"},
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Current_Content = {
@@ -459,13 +470,11 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Name_4_Content = {Text = "Stacked"},
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Name_5_Content = {Text = "Next"},
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Name_6_Content = {Text = "Next"},
-  PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Need_Content = {Text = "Consumes"},
+  PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Need_Content = {Text = "Requires"},
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Next_Content = {
     Text = "<Blue:Next Phase Effect>"
   },
-  PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Overlay_Content = {
-    Text = "Return to Preview"
-  },
+  PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Overlay_Content = {Text = "Preview"},
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Refine_Level_Content = {
     Text = "WoD Ascension Rank"
   },
@@ -490,8 +499,8 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Fast_Content = {
     Text = "Quick Insert"
   },
-  PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Need_1_Content = {Text = "Consumes"},
-  PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Need_Content = {Text = "Consumes"},
+  PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Need_1_Content = {Text = "Requires"},
+  PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Need_Content = {Text = "Requires"},
   PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Refine_Content = {Text = "Ascension"},
   PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Skill_Click_Content = {Text = "Ascension"},
   PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Skill_Content = {Text = "Ascension"},
@@ -526,7 +535,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Panel_Trinket_BindDetail_Text_C_Strengthen_Content = {Text = "Enhance"},
   PanelText_UI_Awaker_Panel_Trinket_BindDetail_Text_C_Title_Content = {
-    Text = "Covenant Bind"
+    Text = "Covenant Binding"
   },
   PanelText_UI_Awaker_Panel_Trinket_BindDetail_Text_C_UnBindAll_Content = {Text = "Unbind All"},
   PanelText_UI_Awaker_Panel_Weapon_Main_Text_C_Contrast_Content = {Text = "Compare"},
@@ -567,10 +576,10 @@ Unlock the Second WoD]]
     Text = "Wheel of Destiny"
   },
   PanelText_UI_Awaker_Popup_Backtrace_Tip_Text_Time_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "Covenants equipped by other Awakeners or present in lineups/plans/support have been automatically removed"
+    Text = "Covenants equipped or present in lineups/plans/support will be automatically removed upon binding."
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "Confirm binding the following Covenant?"
@@ -578,7 +587,10 @@ Unlock the Second WoD]]
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "Bind Confirmation"
   },
-  PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {Text = "Needs"},
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "Card Cosmetic"
+  },
+  PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {Text = "Requires"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Cancel_Name_Content = {Text = "Cancel"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Confirm_Name_Content = {Text = "Confirm"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Tip_Content = {
@@ -599,11 +611,11 @@ Unlock the Second WoD]]
   },
   PanelText_UI_Awaker_Popup_Levelup_Tip_Text_C_Content_Content = {Text = "Level Max"},
   PanelText_UI_Awaker_Popup_Levelup_Tip_Text_C_Title_Content = {Text = "Level Up"},
-  PanelText_UI_Awaker_Popup_Levelup_Tip_Text_C_Xuyao_Content = {Text = "Consumes"},
+  PanelText_UI_Awaker_Popup_Levelup_Tip_Text_C_Xuyao_Content = {Text = "Requires"},
   PanelText_UI_Awaker_Popup_MyTeam_List_Text_C_William_Content = {
     Text = "No upgrade materials available"
   },
-  PanelText_UI_Awaker_Popup_Potential_Text_C_Coin_Count_Content = {Text = "Consumes"},
+  PanelText_UI_Awaker_Popup_Potential_Text_C_Coin_Count_Content = {Text = "Requires"},
   PanelText_UI_Awaker_Popup_Potential_Text_C_Material_Content = {Text = "Materials"},
   PanelText_UI_Awaker_Popup_Potential_Text_C_Name_Content = {
     Text = "Gnostic Advance"
@@ -621,7 +633,7 @@ Unlock the Second WoD]]
   PanelText_UI_Awaker_Popup_Skillup_Tip_Text_C_Title_Content = {
     Text = "Skill Upgrade"
   },
-  PanelText_UI_Awaker_Popup_Skillup_Tip_Text_C_Xuyao_Content = {Text = "Consumes"},
+  PanelText_UI_Awaker_Popup_Skillup_Tip_Text_C_Xuyao_Content = {Text = "Requires"},
   PanelText_UI_Awaker_Popup_Talent_Main_Text_C_Condition_Content = {
     Text = "Unlock Conditions"
   },
@@ -640,7 +652,7 @@ Unlock the Second WoD]]
     Text = "Click anywhere to close"
   },
   PanelText_UI_Awaker_Popup_Tip_Succeed_Text_C_New_Content = {
-    Text = "New Skill Can Be Activated"
+    Text = "New Skill Available"
   },
   PanelText_UI_Awaker_Popup_Tip_Succeed_Text_C_Succeed_Content = {
     Text = "Successfully Edified"
@@ -653,7 +665,7 @@ Unlock the Second WoD]]
     Text = "Level Rewards"
   },
   PanelText_UI_Awaker_Popup_Topped_Tip2_Text_C_Screening_Content = {
-    Text = "Reward Claimed"
+    Text = "Rewards Claimed"
   },
   PanelText_UI_Awaker_Popup_Topped_Tip2_Text_C_Tips_Content = {Text = "View"},
   PanelText_UI_Awaker_Popup_Topped_Tip2_Text_C_Title_Content = {Text = "Affinity"},
@@ -690,11 +702,11 @@ Unlock the Second WoD]]
     Text = "Will Unlock"
   },
   PanelText_UI_Awaker_Popup_Topped_Tip_Text_C_Material_Content = {Text = "Materials"},
-  PanelText_UI_Awaker_Popup_Topped_Tip_Text_C_Need_Content = {Text = "Needs"},
+  PanelText_UI_Awaker_Popup_Topped_Tip_Text_C_Need_Content = {Text = "Requires"},
   PanelText_UI_Awaker_Popup_Topped_Tip_Text_C_Reward_Content = {Text = "Reward"},
   PanelText_UI_Awaker_Popup_Topped_Tip_Text_C_Title_Content = {Text = "Preview"},
   PanelText_UI_Awaker_Popup_Topped_Tip_Text_Screening_Content = {
-    Text = "Reward Claimed"
+    Text = "Rewards Claimed"
   },
   PanelText_UI_Awaker_Popup_Trinket_Bind_Text_C_BindTip_Content = {
     Text = "After binding, the Covenant's main attribute is increased by an additional 50%!"
@@ -730,7 +742,7 @@ Unlock the Second WoD]]
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Skip_Content = {
     Text = "Skip Animation"
   },
-  PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Text_Content = {Text = "Consumes"},
+  PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Text_Content = {Text = "Requires"},
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_illustrate_Content = {
     Text = "Transcription Instructions"
   },
@@ -806,7 +818,7 @@ Unlock the Second WoD]]
     Text = "Level Up to Maximum"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Name_3_Content = {Text = "Upgrade"},
-  PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Title_Content = {Text = "Keeper EXP"},
+  PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Title_Content = {Text = "Level"},
   PanelText_UI_Awaker_Popup_UnBindTrinket_Text_C_AutoSelect_Content = {
     Text = "Auto-Select"
   },
@@ -829,9 +841,7 @@ Unlock the Second WoD]]
     Text = "Awakener Talent"
   },
   PanelText_UI_Awaker_Special_Skill_Main_Text_C_Type_Content = {Text = "Type"},
-  PanelText_UI_Awaker_Weapon_Enhance_Success_Text_C_Succeed_Content = {
-    Text = "Enhancing Success"
-  },
+  PanelText_UI_Awaker_Weapon_Enhance_Success_Text_C_Succeed_Content = {Text = "Enhanced"},
   PanelText_UI_Awaker_Weapon_Refine_Success_Text_C_Info_Content = {
     Text = "Click anywhere to close"
   },
@@ -885,7 +895,7 @@ Unlock the Second WoD]]
     Text = "Select an Awakener"
   },
   PanelText_UI_Bag_Obtain_Awaken_Tips_Text_C_Yes_Content = {
-    Text = "Already Owned"
+    Text = "In Possession"
   },
   PanelText_UI_Bag_Obtain_Awaken_Tips_Text_Cancel_Name_Content = {
     Text = "View Details"
@@ -920,7 +930,7 @@ Unlock the Second WoD]]
   PanelText_UI_Bag_Panel_Main_Text_Normotopia_Content = {Text = "Ascension"},
   PanelText_UI_Bag_Panel_Main_Text_Title_Content = {Text = "Inventory"},
   PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_BtnName_Content = {Text = "Claim"},
-  PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_Emoji_Content = {Text = "Expression"},
+  PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_Emoji_Content = {Text = "Emote"},
   PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_Head_Content = {Text = "Avatar"},
   PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_NoTask_Content = {
     Text = "No data available"
@@ -929,7 +939,7 @@ Unlock the Second WoD]]
     Text = "Appearance Preview"
   },
   PanelText_UI_Battle_Item_CounterAwaker_Text_C_CounterAwaker_Content = {
-    Text = "Attack Bonus Awakeners"
+    Text = "Bonus Awakener"
   },
   PanelText_UI_Battle_Panel_CardStack_Text_C_Disabled_CN_Content = {Text = "Confirm"},
   PanelText_UI_Battle_Panel_CardStack_Text_C_Display_Content = {
@@ -1027,7 +1037,7 @@ Unlock the Second WoD]]
   PanelText_UI_Battle_Popup_RebirthTip_Text_C_CostTips_Content = {
     Text = "Emergency Gnosis is depleted. Use the following item"
   },
-  PanelText_UI_Battle_Popup_RebirthTip_Text_C_Cost_Content = {Text = "Consumes"},
+  PanelText_UI_Battle_Popup_RebirthTip_Text_C_Cost_Content = {Text = "Exhaust"},
   PanelText_UI_Battle_Popup_RebirthTip_Text_C_Tips_Content = {
     Text = "(Redeeming will directly consume it and trigger a revival; if retreating, the Emergency Gnosis will be refunded)"
   },
@@ -1066,12 +1076,12 @@ Unlock the Second WoD]]
   PanelText_UI_Battle_Popup_SelectAwaker_Text_C_Title_Content = {
     Text = "Select an Awakener"
   },
-  PanelText_UI_Battle_Popup_Settle_Text_C_Succeed_Content = {Text = "Victory"},
+  PanelText_UI_Battle_Popup_Settle_Text_C_Succeed_Content = {Text = "Victory!"},
   PanelText_UI_Battle_Popup_Settle_Text_C_Victory_Content = {Text = "You Win!"},
   PanelText_UI_Battle_ShenHai_Switch_Text_C_Activate_Content = {
     Text = "Current Command"
   },
-  PanelText_UI_Battle_ShenHai_Switch_Text_C_Defense_Content = {Text = "Defense"},
+  PanelText_UI_Battle_ShenHai_Switch_Text_C_Defense_Content = {Text = "DEF"},
   PanelText_UI_Battle_ShenHai_Switch_Text_C_Disable_1_Content = {
     Text = "Cannot Select"
   },
@@ -1111,10 +1121,22 @@ Unlock the Second WoD]]
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Screening_Content = {
     Text = "No more reminders today"
   },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {Text = "Hard"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content = {Text = "Normal"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {Text = "Claim All"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "Achievements"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {Text = "Hard"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content = {Text = "Normal"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {Text = "Claim All"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "Cumulative Rewards"
+  },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Bright_Content = {Text = "Orison"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Content = {Text = "Orison"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Begone_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Creation_Content = {Text = "Relic"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Darkactivity_Content = {Text = "Orison"},
@@ -1128,10 +1150,10 @@ Unlock the Second WoD]]
     Text = "No Relics available"
   },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Walk_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Chaper_Popup_Level_Success_Text_C_Title_Content = {
-    Text = "Stage Achievement"
+    Text = "Achievements"
   },
   PanelText_UI_Chaper_Popup_Particulars_New_Text_C_Achievement_Content = {
     Text = "Enemy Preview"
@@ -1149,19 +1171,19 @@ Unlock the Second WoD]]
     Text = "Realm Recommendation"
   },
   PanelText_UI_Chaper_Popup_Particulars_New_Text_C_Reward_Content = {
-    Text = "Reward Preview"
+    Text = "Rewards Preview"
   },
-  PanelText_UI_Chaper_Popup_Particulars_New_Text_C_Suppress_Content = {
-    Text = "D-Tide Onslaught"
-  },
+  PanelText_UI_Chaper_Popup_Particulars_New_Text_C_Suppress_Content = {Text = "D-Tide"},
   PanelText_UI_Chaper_Popup_Particulars_New_Text_C_Title_Content = {
-    Text = "Reward Preview"
+    Text = "Rewards Preview"
   },
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Monster_Content = {Text = "Monster"},
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
-    Text = "Reward Preview"
+    Text = "Rewards Preview"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {Text = "Hard"},
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {Text = "Record"},
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content = {Text = "Normal"},
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {Text = "Claim All"},
   PanelText_UI_Chapter_Dream_View_Text_C_Difficulty_Content = {Text = "Hard"},
   PanelText_UI_Chapter_Dream_View_Text_C_Nightmare_Content = {Text = "Madness"},
@@ -1170,23 +1192,27 @@ Unlock the Second WoD]]
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Difficulty_Content = {Text = "Hard"},
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Nightmare_Content = {Text = "Nightmare"},
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Remember_Content = {Text = "Story"},
-  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "Easy"},
+  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "Normal"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {
     Text = "Not Achieved"
   },
   PanelText_UI_Chapter_Item_Achievement_List_Text_Lost_Content = {
     Text = "Not Achieved"
   },
-  PanelText_UI_Chapter_Item_Chapter_Big_Text_C_Expect_Content = {Text = "Stay tuned"},
+  PanelText_UI_Chapter_Item_Chapter_Big_Text_C_Expect_Content = {Text = "Stay Tuned"},
   PanelText_UI_Chapter_Item_Chapter_Big_Text_C_Tips_Content = {Text = "Progress"},
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Expect1_Content = {
-    Text = "Not yet unlocked"
+    Text = "Not Unlocked"
   },
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Expect2_Content = {
-    Text = "Not yet unlocked"
+    Text = "Not Unlocked"
   },
-  PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Expect_Content = {Text = "Stay tuned"},
-  PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {Text = "Progress"},
+  PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Expect_Content = {Text = "Stay Tuned"},
+  PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
+    Text = "Normal Mode"
+  },
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {Text = "Hard Mode"},
+  PanelText_UI_Chapter_Item_Dream_01_Text_C_Chaoter_Content = {Text = "Dreamscape"},
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Free_Unlock_Content = {
     Text = "Free Unlock Event"
   },
@@ -1197,13 +1223,14 @@ Unlock the Second WoD]]
     Text = "Free Unlock Event"
   },
   PanelText_UI_Chapter_Item_Dream_04_Text_C_Free_Unlock_Content = {
-    Text = "Limited Free Unlock"
+    Text = "Free Unlock Event"
   },
   PanelText_UI_Chapter_Item_Dream_05_Text_C_Chaoter_Content = {Text = "Dreamscape"},
   PanelText_UI_Chapter_Item_Dream_05_Text_C_Free_Unlock_Content = {
-    Text = "Limited Free Unlock"
+    Text = "Free Unlock Event"
   },
   PanelText_UI_Chapter_Item_Skill_Text_C_Level_Content = {Text = "State"},
+  PanelText_UI_Chapter_Item_Special_01_Text_C_Chaoter_Content = {Text = "Dreamscape"},
   PanelText_UI_Chapter_Item_Special_01_Text_C_Free_Unlock_Content = {
     Text = "Free Unlock Event"
   },
@@ -1236,13 +1263,13 @@ Unlock the Second WoD]]
   },
   PanelText_UI_Chapter_Panel_Main2_Text_C_Simple_Content = {Text = "Normal"},
   PanelText_UI_Chapter_Panel_Main2_Text_C_Time_Content = {
-    Text = "12/21/2023 05: 00 New arrivals, stay tuned"
+    Text = "Coming 2023/12/21 05:00. Stay tuned!"
   },
   PanelText_UI_Chapter_Panel_Main2_Text_C_Title_Content = {
     Text = "Investigate"
   },
   PanelText_UI_Chapter_Panel_Main_Text_C_Tishi_2_Content = {
-    Text = "Achievement"
+    Text = "Achievements"
   },
   PanelText_UI_Chapter_Panel_Main_Text_C_Tishi_Content = {
     Text = "Level Score"
@@ -1263,17 +1290,17 @@ Unlock the Second WoD]]
     Text = "Limited-Time Event"
   },
   PanelText_UI_Chapter_Panel_Spur_Text_C_Tishi_Content = {
-    Text = "Achievement"
+    Text = "Achievements"
   },
   PanelText_UI_Chapter_Popup_Achievement_Text_C_Title_Content = {
     Text = "Achievements"
   },
-  PanelText_UI_Chapter_Popup_Chapter_Text_C_Need_Content = {Text = "Consumes"},
+  PanelText_UI_Chapter_Popup_Chapter_Text_C_Need_Content = {Text = "Requires"},
   PanelText_UI_Chapter_Popup_Monster_Details_Text_C_Title_Content = {
     Text = "Enemy Details"
   },
   PanelText_UI_Chapter_Popup_Vibes_List_Text_C_Effect_Content = {Text = "Effect"},
-  PanelText_UI_Chapter_Popup_Vibes_List_Text_C_Need_Content = {Text = "Consumes"},
+  PanelText_UI_Chapter_Popup_Vibes_List_Text_C_Need_Content = {Text = "Requires"},
   PanelText_UI_Chapter_Popup_Vibes_List_Text_C_Story_Content = {Text = "Story"},
   PanelText_UI_Chapter_Popup_Yuanxing_Text_Title_Content = {Text = "Evaluation"},
   PanelText_UI_Chapter_Special_Spur_View_Text_C_Difficulty_Content = {Text = "Hard"},
@@ -1301,7 +1328,7 @@ Unlock the Second WoD]]
   PanelText_UI_Chapter_Vindicate_View_Text_C_Name_Content = {
     Text = "Start Story"
   },
-  PanelText_UI_Chapter_Vindicate_View_Text_C_Need_Content = {Text = "Consumes"},
+  PanelText_UI_Chapter_Vindicate_View_Text_C_Need_Content = {Text = "Requires"},
   PanelText_UI_Chapter_Vindicate_View_Text_C_NoTask_Content = {
     Text = "Reproduction Frenzy not yet unlocked"
   },
@@ -1315,7 +1342,7 @@ Unlock the Second WoD]]
     Text = "Party Invitation"
   },
   PanelText_UI_Chapter_Vindicate_View_Text_Time_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Collection_History_Details_Text_C_Lock_Content = {
     Text = "Image materials have not yet been acquired."
@@ -1332,7 +1359,7 @@ Unlock the Second WoD]]
   PanelText_UI_Collection_Item_Music_Text_C_Label_Content = {Text = "Phonograph"},
   PanelText_UI_Collection_Item_Music_Text_C_Mail_Content = {Text = "Progress"},
   PanelText_UI_Collection_Item_Music_Text_C_Title_Content = {Text = "Library"},
-  PanelText_UI_Collection_Item_Music_Toggle_Text_C_Need_Content = {Text = "Consumes"},
+  PanelText_UI_Collection_Item_Music_Toggle_Text_C_Need_Content = {Text = "Requires"},
   PanelText_UI_Collection_Item_Music_Toggle_Text_C_UnLock_Content = {Text = "Unlock"},
   PanelText_UI_Collection_Item_Video_Text_C_UnLock_Content = {Text = "Unlock"},
   PanelText_UI_Collection_Panel_EquipDetail_Text_C_Title_Content = {Text = "A Story..."},
@@ -1343,7 +1370,7 @@ Unlock the Second WoD]]
     Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Collection_Panel_Event_Text_C_Placeholder_Content = {
-    Text = "Search for a term..."
+    Text = "Enter a term..."
   },
   PanelText_UI_Collection_Panel_History_Text_C_Label_Content = {Text = "Chronicles"},
   PanelText_UI_Collection_Panel_History_Text_C_Mail_Content = {Text = "Progress"},
@@ -1395,12 +1422,14 @@ Unlock the Second WoD]]
     Text = "Set as Dormitory Background"
   },
   PanelText_UI_Collection_Panel_SetMainBg_Text_C_Save_Content = {Text = "Save"},
-  PanelText_UI_Collection_Panel_Unlock_Text_C_Cost_Content = {Text = "Consumes"},
+  PanelText_UI_Collection_Panel_Unlock_Text_C_Cost_Content = {Text = "Exhaust"},
   PanelText_UI_Collection_Panel_World_Text_C_Chronicle_Content = {Text = "Chronicles"},
   PanelText_UI_Collection_Panel_World_Text_C_Comprehensive_Content = {
     Text = "Encyclopedia"
   },
-  PanelText_UI_Collection_Panel_World_Text_C_Label_Content = {Text = "World"},
+  PanelText_UI_Collection_Panel_World_Text_C_Label_Content = {
+    Text = "Worldbuilding"
+  },
   PanelText_UI_Collection_Panel_World_Text_C_Organize_Content = {Text = "Factions"},
   PanelText_UI_Collection_Panel_World_Text_C_Title_Content = {Text = "Library"},
   PanelText_UI_Collection_Panel_World_Text_Progress_Content = {Text = "Progress"},
@@ -1417,7 +1446,7 @@ Unlock the Second WoD]]
   PanelText_UI_Common_Btn_Small_240x90_Text_Name_Content = {
     Text = "Activate Talent"
   },
-  PanelText_UI_Common_Group_Coin_Text_C_Text_Content = {Text = "Consumes"},
+  PanelText_UI_Common_Group_Coin_Text_C_Text_Content = {Text = "Requires"},
   PanelText_UI_Common_Item_Detail_Text_C_AavtarName_Content = {
     Text = "Avatar and Expression"
   },
@@ -1450,7 +1479,7 @@ Unlock the Second WoD]]
   },
   PanelText_UI_Common_Item_WuPin_Type2_Text_C_Tab_Double_Content = {Text = "Double"},
   PanelText_UI_Common_Item_WuPin_Type2_Text_C_Tab_Nor_Content = {Text = "Extra"},
-  PanelText_UI_Common_Melt_Disaster_Text_C_Suppress_Content = {Text = "D-tide"},
+  PanelText_UI_Common_Melt_Disaster_Text_C_Suppress_Content = {Text = "D-Tide"},
   PanelText_UI_Common_Popup_Card_List_Text_C_AbandonCard_Content = {
     Text = "Discard pile"
   },
@@ -1462,12 +1491,20 @@ Unlock the Second WoD]]
     Text = "No cards available"
   },
   PanelText_UI_Common_Popup_Card_List_Text_C_Time_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Common_Popup_Consume_Text_C_Cancel_Content = {Text = "Cancel"},
   PanelText_UI_Common_Popup_Consume_Text_C_Confirm_Content = {Text = "Confirm"},
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "Item Use Confirmation"
+  },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Cancel_Content = {Text = "Exit"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {Text = "Confirm"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "Resource Download"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "Resource Download"
   },
   PanelText_UI_Common_Popup_Tip_01_Text_C_Screening_Content = {
     Text = "Do not show again today"
@@ -1482,10 +1519,10 @@ Unlock the Second WoD]]
     Text = "Do not show again today"
   },
   PanelText_UI_Common_Popup_Tip_4_Text_C_Info_Content = {
-    Text = "<WhiteQuality:Click to close>"
+    Text = "<WhiteQuality:Click anywhere to close>"
   },
   PanelText_UI_Common_Popup_Tip_5_Text_C_Info_Content = {
-    Text = "Click blank area to close"
+    Text = "Click anywhere to close"
   },
   PanelText_UI_Common_Popup_Tip_6_Text_C_Tips_Content = {
     Text = "You cannot change your name again for 72 hours after the modification."
@@ -1500,16 +1537,23 @@ Unlock the Second WoD]]
   },
   PanelText_UI_Common_Popup_Tips_6_Text_null_Content = {Text = "(Damaged)"},
   PanelText_UI_Common_Popup_Tips_Confirm_L_Text_C_Material_Content = {Text = "Materials"},
-  PanelText_UI_Common_Popup_Tips_Confirm_L_Text_C_Need_Content = {Text = "Consumes"},
+  PanelText_UI_Common_Popup_Tips_Confirm_L_Text_C_Need_Content = {Text = "Requires"},
   PanelText_UI_Common_Popup_Tips_Confirm_L_Text_C_Reward_Content = {Text = "Reward"},
   PanelText_UI_Common_Popup_Tips_Confirm_L_Text_C_Title_Content = {Text = "Preview"},
   PanelText_UI_Common_Popup_Tips_Confirm_S_Text_C_Day_Content = {Text = "d"},
   PanelText_UI_Common_Popup_Tips_Confirm_S_Text_C_Month_Content = {Text = "/"},
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
-    Text = "Swipe up and down to view more rewards"
+    Text = "Swipe to view more"
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "Ability Introduction"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {Text = "Awaken"},
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {
     Text = "Proceed to Evaluation"
+  },
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "Link Account"
   },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "Special Thanks"
@@ -1542,7 +1586,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Free Unlock Event"
   },
   PanelText_UI_Copy_Item_StoryChapter_Text_C_Lock_Content = {
-    Text = "Not yet unlocked"
+    Text = "Not Unlocked"
   },
   PanelText_UI_Copy_Story_View_Text_C_ReadTip_Content = {
     Text = "Suggested order is for reading guidance only, not strict chronology."
@@ -1556,7 +1600,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Course_Panel_Text_Title_Content = {Text = "Tutorial"},
   PanelText_UI_Dbgcopy_Item_Select_Goods_Text_C_Sellout_Content = {Text = "Sold Out"},
   PanelText_UI_Dbgcopy_Item_Target_Title_Text_C_Achievement_Content = {
-    Text = "Stage Achievement"
+    Text = "Achievements"
   },
   PanelText_UI_Dbgcopy_Item_Target_Title_Text_C_Star_Content = {Text = "Rating"},
   PanelText_UI_Dbgcopy_Panel_Action_Text_C_Arousal_Sellout_Content = {Text = "Sold Out"},
@@ -1614,7 +1658,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Dungeons_Item_Level_Content_Text_C_Name_Content = {Text = "Reset"},
   PanelText_UI_Dungeons_Item_Level_Content_Text_C_Name_Extra_Content = {Text = "Reset"},
   PanelText_UI_Dungeons_Item_Level_Content_Text_C_Undone_Content = {
-    Text = "Incomplete Challenge"
+    Text = "Challenge Incomplete"
   },
   PanelText_UI_Dungeons_Item_RailWayRank_Text_C_Null_Content = {
     Text = "No lineup available"
@@ -1636,10 +1680,10 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Dungeons_Panel_CopyStatistics_Text_C_RoundStatistics_Content = {Text = "By Turn"},
   PanelText_UI_Dungeons_Panel_CopyStatistics_Text_C_Shield_Content = {Text = "Shield"},
   PanelText_UI_Dungeons_Panel_CopyStatistics_Text_C_Time_BattleStatistics_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Dungeons_Panel_CopyStatistics_Text_C_Time_RoundStatistics_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Dungeons_Panel_Daily_Challenge_New_Text_C_Experience_Content = {Text = "Dive Level"},
   PanelText_UI_Dungeons_Panel_Daily_Challenge_New_Text_C_Highest_Content = {
@@ -1677,7 +1721,9 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Dungeons_Panel_Daily_Challenge_Text_C_Title_Content = {
     Text = "Highest Title"
   },
-  PanelText_UI_Dungeons_Panel_Daily_Challenge_Text_C_illustrate_Content = {Text = "Rules"},
+  PanelText_UI_Dungeons_Panel_Daily_Challenge_Text_C_illustrate_Content = {
+    Text = "Gameplay Rules"
+  },
   PanelText_UI_Dungeons_Panel_Daily_Challenge_Text_list_Content = {
     Text = "Leaderboard"
   },
@@ -1698,7 +1744,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   },
   PanelText_UI_Dungeons_Panel_Daily_Out_Text_C_Synthesis_Content = {Text = "(=sum ×3)"},
   PanelText_UI_Dungeons_Panel_Daily_Text_C_Award_Content = {
-    Text = "Completion Rewards"
+    Text = "Clear Reward"
   },
   PanelText_UI_Dungeons_Panel_Daily_Text_C_Highest_Content = {
     Text = "Highest Record"
@@ -1756,7 +1802,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Rotation gap"
   },
   PanelText_UI_Dungeons_Panel_Realms_Text_C_Name_1_Content = {
-    Text = "Realm of Chaos"
+    Text = "Chaos Domain"
   },
   PanelText_UI_Dungeons_Panel_Realms_Text_C_Name_2_Content = {
     Text = "Bloodmoon Tower"
@@ -1782,9 +1828,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   },
   PanelText_UI_Dungeons_Panel_SurveyData_Text_C_Card_Content = {Text = "Cards"},
   PanelText_UI_Dungeons_Panel_SurveyData_Text_C_KeyToken_Content = {Text = "Posse"},
-  PanelText_UI_Dungeons_Panel_SurveyData_Text_C_NoTask_Content = {
-    Text = "No records available"
-  },
+  PanelText_UI_Dungeons_Panel_SurveyData_Text_C_NoTask_Content = {Text = "No Records"},
   PanelText_UI_Dungeons_Panel_SurveyData_Text_C_Null_Content = {
     Text = "No Relics Available"
   },
@@ -1803,7 +1847,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   },
   PanelText_UI_Dungeons_Panel_SurveyData_Text_C_Uid_Content = {Text = "Keeper ID:"},
   PanelText_UI_Dungeons_Panel_SurveyData_Text_Time_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Dungeons_Panel_Trinket_Text_C_Award_Content = {
     Text = "Quest Rewards"
@@ -1811,8 +1855,8 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Dungeons_Panel_Try_Text_C_Activity_Awaker_Content = {
     Text = "Limited: Faded Legacy"
   },
-  PanelText_UI_Dungeons_Panel_Try_Text_C_Award_Content = {Text = "Reward"},
-  PanelText_UI_Dungeons_Panel_Try_Text_C_Emoji_Content = {Text = "Expression"},
+  PanelText_UI_Dungeons_Panel_Try_Text_C_Award_Content = {Text = "Rewards"},
+  PanelText_UI_Dungeons_Panel_Try_Text_C_Emoji_Content = {Text = "Emote"},
   PanelText_UI_Dungeons_Panel_Try_Text_C_Introduce_Content = {
     Text = "Ability Introduction"
   },
@@ -1824,7 +1868,9 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Dungeons_Panel_Try_Text_C_Star_Awaker_Content = {
     Text = "Limited: Astral Reign"
   },
-  PanelText_UI_Dungeons_Panel_Try_Text_C_Undone_Content = {Text = "Incomplete"},
+  PanelText_UI_Dungeons_Panel_Try_Text_C_Undone_Content = {
+    Text = "In Progress"
+  },
   PanelText_UI_Dungeons_Panel_Try_Text_C_Wake_Content = {Text = "Awaken"},
   PanelText_UI_Dungeons_Panel_WeekBOSS_Optimized_Text_C_ActivityAchievement_Content = {
     Text = "Achievements"
@@ -1841,15 +1887,21 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "Quest Rewards"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {Text = "Friends"},
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {Text = "Friends"},
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Info_Content = {
-    Text = "Keeper Information"
+    Text = "Keeper Info"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_More_Content = {Text = "Details"},
-  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_NoTask_Content = {
-    Text = "No records available"
-  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_NoTask_Content = {Text = "No Records"},
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Rank_Content = {Text = "Rank"},
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {Text = "Replay"},
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "Leaderboard"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "Leaderboard"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {
     Text = "Training Points"
   },
@@ -1884,12 +1936,12 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "High Score Rankings"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {Text = "Rank Range"},
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {Text = "Friends"},
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {Text = "Friends"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "Current Rewards"
   },
-  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Empty_Content = {
-    Text = "No records available"
-  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Empty_Content = {Text = "No Records"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_FilterAwaker_Content = {Text = "Filter"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Grade_Content = {
     Text = "Investigation Title"
@@ -1901,7 +1953,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Highest Record"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_1_Content = {
-    Text = "Keeper Information"
+    Text = "Keeper Info"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_2_Content = {
     Text = "Ranking Title"
@@ -1913,9 +1965,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_5_Content = {Text = "Lineup"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_6_Content = {Text = "Record"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Me_Content = {Text = "My Ranking"},
-  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_NoTask_Content = {
-    Text = "No records available"
-  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_NoTask_Content = {Text = "No Records"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Prompt_Content = {
     Text = "Rewards are determined based on the investigation titles and will be sent to your mail at 9:00 AM every Monday"
   },
@@ -1937,6 +1987,8 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Title_Content = {Text = "Ranking"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_illustrate_Content = {Text = "Rewards"},
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {Text = "Rank Range"},
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {Text = "Friends"},
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {Text = "Friends"},
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
     Text = "Ranking Title"
   },
@@ -1947,11 +1999,9 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Ranking Title"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Info_Content = {
-    Text = "Keeper Information"
+    Text = "Keeper Info"
   },
-  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_NoTask_Content = {
-    Text = "No records available"
-  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_NoTask_Content = {Text = "No Records"},
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_RankAward_Nor_Content = {Text = "Rewards"},
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_RankAward_Sel_Content = {Text = "Rewards"},
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Rank_Content = {Text = "Rank"},
@@ -2020,6 +2070,12 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "Total Stars"
   },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "Total Stars Reach:"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {
+    Text = "Not Achieved"
+  },
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {
     Text = "Not Achieved"
   },
@@ -2073,7 +2129,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Recommended Realm"
   },
   PanelText_UI_Dungeous_Panel_BossSel_Text_C_Reward_Content = {
-    Text = "Completion Rewards"
+    Text = "Clear Reward"
   },
   PanelText_UI_Dungeous_Panel_BossSel_Text_C_Special_Content = {
     Text = "Initial Relic"
@@ -2101,7 +2157,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Initial Relic"
   },
   PanelText_UI_Dungeous_Panel_Difficulty_Optimized_Text_RewardShow_Content = {
-    Text = "Reward Preview"
+    Text = "Rewards Preview"
   },
   PanelText_UI_Dungeous_Panel_Difficulty_Optimized_Text_StrongAwakers_Content = {
     Text = "Enhanced Awakener"
@@ -2111,7 +2167,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   },
   PanelText_UI_Dungeous_Panel_Difficulty_Text_C_Suppress_Content = {Text = "D-Tide"},
   PanelText_UI_Dungeous_Panel_Lake_City_Text_C_Creation_Content = {
-    Text = "Stagel Relic"
+    Text = "Stage Relics"
   },
   PanelText_UI_Dungeous_Panel_Lake_City_Text_C_Remuneration_Content = {
     Text = "Character Rewards"
@@ -2136,7 +2192,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Special Training Rewards"
   },
   PanelText_UI_Dungeous_Panel_Melt_Erosion_Text_C_Hint_Content = {
-    Text = "*After clearing, the Awakeners, Wheels of Destiny, and Posse used in this battle cannot be deployed in other Regional D-Effect Zones."
+    Text = "*Once cleared, the Awakeners, Wheels of Destiny, and Posses cannot be deployed in other Regional D-Effect Zones."
   },
   PanelText_UI_Dungeous_Panel_Melt_Erosion_Text_C_Title_Content = {
     Text = "Regional D-Effect Zone"
@@ -2172,7 +2228,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Initial Relic"
   },
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_Extra_None_Content = {
-    Text = "Challenge not yet completed"
+    Text = "Challenge Incomplete"
   },
   PanelText_UI_Dungeous_Panel_Molten_Text_C_Creation_Content = {
     Text = "Stage Relics"
@@ -2186,7 +2242,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   },
   PanelText_UI_Dungeous_Panel_Molten_Text_C_Name_Content = {Text = "Reset"},
   PanelText_UI_Dungeous_Panel_Molten_Text_C_None_Content = {
-    Text = "Challenge not yet completed"
+    Text = "Challenge Incomplete"
   },
   PanelText_UI_Dungeous_Panel_Molten_Text_C_Special_Content = {
     Text = "Initial Relic"
@@ -2242,14 +2298,12 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Enemy Details"
   },
   PanelText_UI_Dungeous_Panel_Realms_Text_C_Boundaries_Tips_Content = {Text = "Rec. Realm"},
-  PanelText_UI_Dungeous_Panel_Realms_Text_C_Cost_Tips_Content = {
-    Text = "Requirements:"
-  },
+  PanelText_UI_Dungeous_Panel_Realms_Text_C_Cost_Tips_Content = {Text = "Require:"},
   PanelText_UI_Dungeous_Panel_Realms_Text_C_Creation_Content = {
     Text = "Stage Relics"
   },
   PanelText_UI_Dungeous_Panel_Realms_Text_C_Reward_Content = {
-    Text = "Reward Preview"
+    Text = "Rewards Preview"
   },
   PanelText_UI_Dungeous_Panel_Realms_Text_C_Special_Content = {
     Text = "Initial Relic"
@@ -2261,7 +2315,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Reward +50% Today"
   },
   PanelText_UI_Dungeous_Panel_SecEntrance_Text_C_AwardNum_Content = {
-    Text = "2× Reward Chances"
+    Text = "2× Reward Chances Today"
   },
   PanelText_UI_Dungeous_Panel_SecEntrance_Text_C_Award_Content = {
     Text = "Quest Rewards"
@@ -2290,7 +2344,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "*An Awakener can equip only one SSR Wheel of Destiny."
   },
   PanelText_UI_Dungeous_Popup_Awaker_List_Text_C_Title_Content = {
-    Text = "WoD Selection"
+    Text = "Select Wheel of Destiny"
   },
   PanelText_UI_Dungeous_Popup_FailTip_Text_C_Title_Content = {
     Text = "Power-up Tips"
@@ -2310,12 +2364,12 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   },
   PanelText_UI_Dungeous_Popup_Swept_Tip2_Text_C_Explain_Content = {Text = "Rules"},
   PanelText_UI_Dungeous_Popup_Swept_Tip2_Text_C_RewardPreview_Content = {
-    Text = "Reward Preview"
+    Text = "Rewards Preview"
   },
   PanelText_UI_Dungeous_Popup_Swept_Tip2_Text_C_Swept_Content = {
-    Text = "Number of Reenacts"
+    Text = "Reenact Times"
   },
-  PanelText_UI_Dungeous_Popup_Swept_Tip2_Text_C_Text_Content = {Text = "Consumes"},
+  PanelText_UI_Dungeous_Popup_Swept_Tip2_Text_C_Text_Content = {Text = "Requires"},
   PanelText_UI_Dungeous_Popup_Swept_Tip2_Text_C_Tips_Content = {
     Text = "Unlock upon achieving a three-star investigation rating."
   },
@@ -2330,14 +2384,12 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   },
   PanelText_UI_Dungeous_Popup_Swept_Tip_Text_C_Team_Content = {Text = "Team"},
   PanelText_UI_Dungeous_Popup_Swept_Tip_Text_C_Title_Content = {
-    Text = "Confirm Reenact"
+    Text = "Reenact Now?"
   },
   PanelText_UI_Dungeous_Popup_Team_Tip_Text_C_Difficulty_Content = {Text = "Reset"},
-  PanelText_UI_Dungeous_Popup_Team_Tip_Text_C_NoTask_Content = {
-    Text = "No records available"
-  },
+  PanelText_UI_Dungeous_Popup_Team_Tip_Text_C_NoTask_Content = {Text = "No Records"},
   PanelText_UI_Dungeous_Popup_Team_Tip_Text_C_Prohibit_Content = {
-    Text = "Posse disabled for this Stage"
+    Text = "Posse disabled for this stage"
   },
   PanelText_UI_Dungeous_Popup_Team_Tip_Text_C_Skill_Content = {
     Text = "Keeper Skills"
@@ -2377,7 +2429,9 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Initial Relic"
   },
   PanelText_UI_Dungeous_Weekly_Difficulty_Text_C_Xr_Content = {Text = "Caro"},
-  PanelText_UI_Dungeous_Weekly_Difficulty_Text_C_illustrate_Content = {Text = "Rules"},
+  PanelText_UI_Dungeous_Weekly_Difficulty_Text_C_illustrate_Content = {
+    Text = "Gameplay Rules"
+  },
   PanelText_UI_Dungeous_Weekly_Main_Text_C_Again_Content = {
     Text = "Reset Challenge"
   },
@@ -2385,24 +2439,24 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Reward Details"
   },
   PanelText_UI_Dungeous_Weekly_Main_Text_C_Title_Content = {
-    Text = "Reward Preview"
+    Text = "Rewards Preview"
   },
-  PanelText_UI_Dungeous_Weekly_Main_Text_C_illustrate_Content = {Text = "Rules"},
+  PanelText_UI_Dungeous_Weekly_Main_Text_C_illustrate_Content = {
+    Text = "Gameplay Rules"
+  },
   PanelText_UI_Dungeous_illustrate_Tip_Text_C_Title_Content = {
     Text = "Lightless Realm"
   },
   PanelText_UI_Event_Activity_Castor_Text_C_Finish_Content = {
-    Text = "The event has ended, and acquisition has stopped."
+    Text = "Event has ended. Refill has stopped."
   },
   PanelText_UI_Event_Activity_Castor_Text_C_Full_Content = {
-    Text = "Storage limit has been reached."
+    Text = "Storage Limit Reached"
   },
   PanelText_UI_Event_Activity_Castor_Text_C_Reward_Content = {
-    Text = "Obtain Inventory"
+    Text = "Obtain Items"
   },
-  PanelText_UI_Event_Activity_Castor_Text_C_SpeedTitle_Content = {
-    Text = "Storage Speed:"
-  },
+  PanelText_UI_Event_Activity_Castor_Text_C_SpeedTitle_Content = {Text = "Speed"},
   PanelText_UI_Event_Activity_Castor_Text_None_Content = {
     Text = "Nothing Yet..."
   },
@@ -2423,16 +2477,12 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "The event has ended."
   },
   PanelText_UI_Event_Activity_Horla_Text_C_Full_Content = {
-    Text = "Storage limit has been reached."
+    Text = "Storage Full"
   },
-  PanelText_UI_Event_Activity_Horla_Text_C_Reward_Content = {
-    Text = "Store Information"
-  },
-  PanelText_UI_Event_Activity_Horla_Text_C_SpeedTitle_Content = {
-    Text = "Storage Speed"
-  },
+  PanelText_UI_Event_Activity_Horla_Text_C_Reward_Content = {Text = "Content"},
+  PanelText_UI_Event_Activity_Horla_Text_C_SpeedTitle_Content = {Text = "Speed"},
   PanelText_UI_Event_Activity_KathiguRa_Text_C_Finish_Content = {
-    Text = "The event has ended, and acquisition has stopped."
+    Text = "Event has ended. Refill has stopped."
   },
   PanelText_UI_Event_Activity_KathiguRa_Text_C_Full_Content = {
     Text = "Storage Limit Reached"
@@ -2440,9 +2490,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Event_Activity_KathiguRa_Text_C_Reward_Content = {
     Text = "Obtain Items"
   },
-  PanelText_UI_Event_Activity_KathiguRa_Text_C_SpeedTitle_Content = {
-    Text = "Storage Speed:"
-  },
+  PanelText_UI_Event_Activity_KathiguRa_Text_C_SpeedTitle_Content = {Text = "Speed"},
   PanelText_UI_Event_Activity_KathiguRa_Text_None_Content = {Text = "No Item"},
   PanelText_UI_Event_Activity_Main_Text_C_Label_Content = {
     Text = "Mrs. Gray's Shop"
@@ -2463,15 +2511,15 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Event_Activity_Miriam_Text_C_Full_Content = {
     Text = "Storage Limit Reached"
   },
-  PanelText_UI_Event_Activity_Miriam_Text_C_Reward_Content = {Text = "Supplies"},
+  PanelText_UI_Event_Activity_Miriam_Text_C_Reward_Content = {
+    Text = "Obtain Items"
+  },
   PanelText_UI_Event_Activity_Miriam_Text_C_SpeedTitle_Content = {
     Text = "Acquisition Speed"
   },
-  PanelText_UI_Event_Activity_Miriam_Text_None_Content = {
-    Text = "No inventory"
-  },
+  PanelText_UI_Event_Activity_Miriam_Text_None_Content = {Text = "No Item"},
   PanelText_UI_Event_Activity_OriMurphy_Text_C_Finish_Content = {
-    Text = "The event has ended, and acquisition has stopped."
+    Text = "Event has ended. Refill has stopped."
   },
   PanelText_UI_Event_Activity_OriMurphy_Text_C_Full_Content = {
     Text = "Storage Limit Reached"
@@ -2479,9 +2527,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Event_Activity_OriMurphy_Text_C_Reward_Content = {
     Text = "Obtain Items"
   },
-  PanelText_UI_Event_Activity_OriMurphy_Text_C_SpeedTitle_Content = {
-    Text = "Storage Speed:"
-  },
+  PanelText_UI_Event_Activity_OriMurphy_Text_C_SpeedTitle_Content = {Text = "Speed"},
   PanelText_UI_Event_Activity_OriMurphy_Text_None_Content = {Text = "No Item"},
   PanelText_UI_Event_Activity_Pollux_Text_None_Content = {Text = "No Item"},
   PanelText_UI_Event_Activity_RewardList_Text_C_Reward_Content = {
@@ -2533,9 +2579,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Event_Activity_TwentyFour_Text_C_Reward_Content = {
     Text = "Stored Matter"
   },
-  PanelText_UI_Event_Activity_TwentyFour_Text_C_SpeedTitle_Content = {
-    Text = "Storage Speed:"
-  },
+  PanelText_UI_Event_Activity_TwentyFour_Text_C_SpeedTitle_Content = {Text = "Speed"},
   PanelText_UI_Event_Activity_TwentyFour_Text_C_Title_Content = {
     Text = "Manic Accumulation"
   },
@@ -2557,7 +2601,7 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
     Text = "Rewards Ready"
   },
   PanelText_UI_Event_Item_WeaponOptional_Text_C_Got_Content = {
-    Text = "Already Owned"
+    Text = "In Possession"
   },
   PanelText_UI_Event_Panel_Activity_Fundraising_Text_C_Resonance_Content = {Text = "Resonance"},
   PanelText_UI_Event_Panel_Activity_Fundraising_Text_C_Title_Content = {
@@ -2619,7 +2663,9 @@ Mythag University sincerely thanks the following Keepers for their outstanding c
   PanelText_UI_Event_RewardGroup_Text_C_Reset_Content = {
     Text = "Remaining Resets:"
   },
-  PanelText_UI_Event_Reward_Item_Text_C_Not_Content = {Text = "Incomplete"},
+  PanelText_UI_Event_Reward_Item_Text_C_Not_Content = {
+    Text = "In Progress"
+  },
   PanelText_UI_Event_Reward_Item_Text_C_Receive_Content = {Text = "Claim"},
   PanelText_UI_Event_Task_Item_Text_C_Not_Content = {
     Text = "Not Achieved"
@@ -2642,22 +2688,24 @@ That which Our Lord promised is nigh.
 The waiting of millennia shall meet a joyous finality, and the promised land shall rise from the sea.
 He shall be reborn from the Divine Mother's chest; when the seventh day concludes, a new world shall descend.]]
   },
-  PanelText_UI_Events_Activity_StageGroup_Text_C_Title_Content = {Text = "Seven Days"},
+  PanelText_UI_Events_Activity_StageGroup_Text_C_Title_Content = {
+    Text = "Week of Theophany"
+  },
   PanelText_UI_Events_Item_Castor_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Castor_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_Clementine_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Clementine_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_Daffodil_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Daffodil_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_Doresain_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Doresain_Text_C_LockTips_Content = {
-    Text = "Unlock Tips"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_GiftBag_Text_C_Free_Content = {Text = "Free"},
   PanelText_UI_Events_Item_GiftBag_Text_C_High_Content = {Text = "Free"},
@@ -2665,28 +2713,30 @@ He shall be reborn from the Divine Mother's chest; when the seventh day conclude
   PanelText_UI_Events_Item_GiftBag_Text_C_Soldout_Content = {Text = "Claimed"},
   PanelText_UI_Events_Item_Hamline_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Hamline_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_KathiguRa_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_KathiguRa_Text_C_LockTips_Content = {
-    Text = "Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_Lake_City_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Lake_City_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
-  PanelText_UI_Events_Item_Miriam_Text_C_Fall_Content = {Text = "Drops"},
+  PanelText_UI_Events_Item_Miriam_Text_C_Fall_Content = {
+    Text = "Drops Preview"
+  },
   PanelText_UI_Events_Item_Miriam_Text_C_LockTips_Content = {
     Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_Murphy_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Murphy_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_OceanBoss_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_OceanBoss_Text_C_Killed_Content = {Text = "Killed!"},
   PanelText_UI_Events_Item_OceanBoss_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_OceanBoss_Text_C_Progress_Content = {
     Text = "Challengeable"
@@ -2695,21 +2745,21 @@ He shall be reborn from the Divine Mother's chest; when the seventh day conclude
     Text = "Fully Ascended"
   },
   PanelText_UI_Events_Item_Optional_Text_C_Have_Content = {
-    Text = "Already Owned"
+    Text = "In Possession"
   },
   PanelText_UI_Events_Item_OriDoll_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_OriDoll_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_OriMurphy_Text_C_Fall_Content = {
     Text = "Drops Preview"
   },
   PanelText_UI_Events_Item_OriMurphy_Text_C_LockTips_Content = {
-    Text = "Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_Pickman_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Pickman_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_Pollux_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Pollux_Text_C_LockTips_Content = {
@@ -2730,29 +2780,31 @@ He shall be reborn from the Divine Mother's chest; when the seventh day conclude
   },
   PanelText_UI_Events_Item_Rome_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Rome_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_Ryker_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Ryker_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_SignDiamond_Text_C_Receive_Content = {Text = "Claimed"},
   PanelText_UI_Events_Item_Sorel_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Sorel_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_StElmosFire_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_StElmosFire_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
-  PanelText_UI_Events_Item_Stage_Text_C_Undone_Content = {Text = "Incomplete"},
+  PanelText_UI_Events_Item_Stage_Text_C_Undone_Content = {
+    Text = "In Progress"
+  },
   PanelText_UI_Events_Item_Summer1_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Summer1_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_Summer2_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Summer2_Text_C_LockTips_Content = {
-    Text = "Stage Unlock Guide"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_Summer2_Text_C_NormalTip_Content = {
     Text = "Normal Difficulty Pending Clear"
@@ -2763,16 +2815,14 @@ He shall be reborn from the Divine Mother's chest; when the seventh day conclude
   },
   PanelText_UI_Events_Item_Tawil_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Tawil_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
-  PanelText_UI_Events_Item_TeamSchool_Text_C_Career_Content = {
-    Text = "Party Requirements"
-  },
+  PanelText_UI_Events_Item_TeamSchool_Text_C_Career_Content = {Text = "Require:"},
   PanelText_UI_Events_Item_TeamSchool_Text_C_Finish_Content = {Text = "Ended"},
   PanelText_UI_Events_Item_TeamSchool_Text_CareerLimit_Content = {Text = "Unlimited"},
   PanelText_UI_Events_Item_Tulu_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Tulu_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_TwentyFour_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_TwentyFour_Text_C_LockTips_Content = {
@@ -2780,14 +2830,14 @@ He shall be reborn from the Divine Mother's chest; when the seventh day conclude
   },
   PanelText_UI_Events_Item_Wanda_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_Wanda_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_WorldBoss_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_Item_WorldBoss_Text_C_Killed_Content = {
     Text = "Eliminated!"
   },
   PanelText_UI_Events_Item_WorldBoss_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Item_WorldBoss_Text_C_Progress_Content = {
     Text = "Number of Remaining Clones"
@@ -2809,7 +2859,7 @@ He is your only one. He is also your all.]]
   },
   PanelText_UI_Events_OriHelot_Text_C_Fall_Content = {Text = "Drops"},
   PanelText_UI_Events_OriHelot_Text_C_LockTips_Content = {
-    Text = "Level Unlock Notification"
+    Text = "How to Unlock"
   },
   PanelText_UI_Events_Panel_2ndAnnivWorldBoss_Text_C_Challenge_Content = {
     Text = "Stellar Requiem"
@@ -2832,7 +2882,7 @@ He is your only one. He is also your all.]]
     Text = "The displayed price is for reference only. Actual payments will be processed in the applicable currency at the current exchange rate."
   },
   PanelText_UI_Events_Panel_Arachne_StageGroup_Text_C_Introduction_Content = {
-    Text = "The lights flare up. The applause dies down. The audience waits in anticipation.\nIt's time to take the stage, my dear children. Go forth—perform, tear open your very souls, and sell your deepest secrets. Take your most devastating wounds and fashion them into sweets for the audience’s pleasure. Bask greedily in that single beam of light lit only for you, until the curtain falls to bury both you and your audience alike.\n\nThis is the stage you were destined for—ascend! Do not be afraid; there is no need for stage fright."
+    Text = "The lights flare up. The applause dies down. The audience waits in anticipation.\nIt's time to take the stage, my dear children. Go forth—perform, tear open your very souls, and sell your deepest secrets. Take your most devastating wounds and fashion them into sweets for the audience's pleasure. Bask greedily in that single beam of light lit only for you, until the curtain falls to bury both you and your audience alike.\n\nThis is the stage you were destined for—ascend! Do not be afraid; there is no need for stage fright."
   },
   PanelText_UI_Events_Panel_Arachne_StageGroup_Text_C_Resonance_Content = {Text = "Resonance"},
   PanelText_UI_Events_Panel_Arachne_StageGroup_Text_C_Title_Content = {
@@ -2889,7 +2939,7 @@ He is your only one. He is also your all.]]
     Text = "Sacrosanct Path"
   },
   PanelText_UI_Events_Panel_Banquet_Text_C_Fill_Up_Content = {
-    Text = "(Til Maxed:"
+    Text = "(Til Storage Limit:"
   },
   PanelText_UI_Events_Panel_Banquet_Text_C_Finish_Content = {Text = "Ended"},
   PanelText_UI_Events_Panel_Banquet_Text_C_Finished_Content = {Text = "Ended"},
@@ -2924,20 +2974,18 @@ He is your only one. He is also your all.]]
   PanelText_UI_Events_Panel_Branch_Text_C_Award_Content = {
     Text = "Limited Time Rewards"
   },
-  PanelText_UI_Events_Panel_Branch_Text_C_Limit_Content = {
-    Text = "Survey Rewards"
-  },
+  PanelText_UI_Events_Panel_Branch_Text_C_Limit_Content = {Text = "Rewards"},
   PanelText_UI_Events_Panel_Branch_Text_C_Over_Content = {
     Text = "All rewards have been claimed"
   },
   PanelText_UI_Events_Panel_Branch_Text_C_Pass_Content = {
-    Text = "Completion Reward"
+    Text = "Clear Reward"
   },
   PanelText_UI_Events_Panel_Branch_Text_C_Title_Content = {
-    Text = "Reward Preview"
+    Text = "Rewards Preview"
   },
   PanelText_UI_Events_Panel_Caraboo_StageGroup_Text_C_Introduction_Content = {
-    Text = "♪~~♫~~♪~~♫~~♪~~♫~~\nBeneath the snow mountain, every guide remembers it, and every child still sings it. She is the will of the towering mountain made flesh, she is the merciful goddess Umapati. Her divine power lies scattered through the mortal world; her treasures cannot be found. They are near enough to touch; they leave no trace at all. \nSurrender something. Hold onto something. Any whose heart is false toward the goddess's true form shall be buried in the snow mountain forever, alongside the mountain that died."
+    Text = "♪~~♫~~♪~~♫~~♪~~♫~~\nBeneath the snowy mountain, every guide remembers it, and every child still sings it. She is the will of the towering mountain made flesh, she is the merciful goddess Umapati. Her divine power lies scattered through the mortal world; her treasures cannot be found. They are near enough to touch; they leave no trace at all. \nSurrender something. Hold onto something. Any whose heart is false toward the goddess's true form shall be buried in the snowy mountain forever, alongside the mountain that died."
   },
   PanelText_UI_Events_Panel_Caraboo_StageGroup_Text_C_Resonance_Content = {Text = "Resonance"},
   PanelText_UI_Events_Panel_Caraboo_StageGroup_Text_C_Title_Content = {
@@ -2979,10 +3027,10 @@ He is your only one. He is also your all.]]
     Text = "Skybound Spirit"
   },
   PanelText_UI_Events_Panel_Castor_Text_C_Fill_Up_Content = {
-    Text = "(Countdown:"
+    Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_Castor_Text_C_Finished_Content = {Text = "Ended"},
-  PanelText_UI_Events_Panel_Castor_Text_C_Not_unlocked_Content = {Text = "Unlocked"},
+  PanelText_UI_Events_Panel_Castor_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_Castor_Text_C_Receive_Content = {
     Text = "Till Claimable:"
   },
@@ -2991,7 +3039,7 @@ He is your only one. He is also your all.]]
   },
   PanelText_UI_Events_Panel_Castor_Text_C_Record_Content = {Text = "Dreamscape"},
   PanelText_UI_Events_Panel_Castor_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_Castor_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -3020,10 +3068,10 @@ She is the most successful psychologist, and this is her most successful treatme
     Text = "Fear Therapy"
   },
   PanelText_UI_Events_Panel_Clementine_Text_C_Fill_Up_Content = {
-    Text = "(Til Refill:"
+    Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_Clementine_Text_C_Finished_Content = {Text = "Ended"},
-  PanelText_UI_Events_Panel_Clementine_Text_C_Not_unlocked_Content = {Text = "Unlocked"},
+  PanelText_UI_Events_Panel_Clementine_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_Clementine_Text_C_Receive_Content = {
     Text = "Till Claimable:"
   },
@@ -3078,10 +3126,10 @@ The only exception is a small shop on the corner, a quaint little place filled w
     Text = "Witch's Shop"
   },
   PanelText_UI_Events_Panel_Daffodil_Text_C_Fill_Up_Content = {
-    Text = "(Til Refill:"
+    Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_Daffodil_Text_C_Finished_Content = {Text = "Ended"},
-  PanelText_UI_Events_Panel_Daffodil_Text_C_Not_unlocked_Content = {Text = "Unlocked"},
+  PanelText_UI_Events_Panel_Daffodil_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_Daffodil_Text_C_Receive_Content = {
     Text = "Till Claimable:"
   },
@@ -3092,7 +3140,7 @@ The only exception is a small shop on the corner, a quaint little place filled w
     Text = "Special Ops"
   },
   PanelText_UI_Events_Panel_Daffodil_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_Daffodil_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -3131,7 +3179,7 @@ Tonight, the mother's throat envelops us whole.]]
     Text = "Assignments Record"
   },
   PanelText_UI_Events_Panel_Doresain_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour the Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_Doresain_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -3153,6 +3201,38 @@ Tonight, the mother's throat envelops us whole.]]
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "Event Description"
   },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = [[
+They say only the purest of heart may find the golden grail.
+Cloaked in the dark, the mage whispers from the shadows:
+"Charge into the flocks, and pierce the eyes of the windmill giants. Go, go on. "
+A pilgrimage with no promised end, born of utter despair and injustice. Blood, fire, and wailing spread in his wake, trailing into the far distance.]]
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {Text = "Resonance"},
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "Quest for the Grail"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "Limited-Time Event"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "Quest for the Grail"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "Free Unlock Event"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "Psyche Deepdive"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "Achievements"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "Peddler's Pack"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "Should Glory Fade"
+  },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = [[
 Roaring Machines, played on the tip of his spear.
@@ -3170,10 +3250,10 @@ Immersed in a Long Dream, until the Destruction's final chapter.]]
     Text = "Roaring Machines"
   },
   PanelText_UI_Events_Panel_Hamline_Text_C_Fill_Up_Content = {
-    Text = "(Til Refill:"
+    Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_Hamline_Text_C_Finished_Content = {Text = "Ended"},
-  PanelText_UI_Events_Panel_Hamline_Text_C_Not_unlocked_Content = {Text = "Unlocked"},
+  PanelText_UI_Events_Panel_Hamline_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_Hamline_Text_C_Receive_Content = {
     Text = "Till Claimable:"
   },
@@ -3207,13 +3287,13 @@ Immersed in a Long Dream, until the Destruction's final chapter.]]
     Text = "Limited-Time Event"
   },
   PanelText_UI_Events_Panel_Horla_Text_C_Challenge_Content = {
-    Text = "Garden Memories"
+    Text = "Garden of Recollections"
   },
   PanelText_UI_Events_Panel_Horla_Text_C_Fill_Up_Content = {
     Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_Horla_Text_C_Finished_Content = {Text = "Ended"},
-  PanelText_UI_Events_Panel_Horla_Text_C_Not_unlocked_Content = {Text = "Unlocked"},
+  PanelText_UI_Events_Panel_Horla_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_Horla_Text_C_Receive_Content = {
     Text = "Till Claimable:"
   },
@@ -3281,13 +3361,13 @@ He will hunt down everything until all is reduced to ash.]]
     Text = "Till Claimable:"
   },
   PanelText_UI_Events_Panel_KathiguRa_Text_C_RecordTip_Content = {
-    Text = "Limited Free Unlock"
+    Text = "Free Unlock Event"
   },
   PanelText_UI_Events_Panel_KathiguRa_Text_C_Record_Content = {
     Text = "Psyche Deepdive"
   },
   PanelText_UI_Events_Panel_KathiguRa_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour the Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_KathiguRa_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -3305,7 +3385,9 @@ He will hunt down everything until all is reduced to ash.]]
   PanelText_UI_Events_Panel_Lake_City_Text_C_Title_Content = {
     Text = "Sacrosanct Path"
   },
-  PanelText_UI_Events_Panel_Lake_City_Text_C_illustrate_Content = {Text = "Rules"},
+  PanelText_UI_Events_Panel_Lake_City_Text_C_illustrate_Content = {
+    Text = "Gameplay Rules"
+  },
   PanelText_UI_Events_Panel_Lily_StageGroup_Text_C_Introduction_Content = {
     Text = [[
 The tasks assigned by Doll are never simple.
@@ -3336,7 +3418,7 @@ But remember to "have fun," okay.]]
     Text = "Achievements"
   },
   PanelText_UI_Events_Panel_Lily_Text_C_Shop_Content = {
-    Text = "Arcane codex emporium"
+    Text = "Arcane Codex Emporium"
   },
   PanelText_UI_Events_Panel_Lily_Text_C_Topic_Content = {
     Text = "The Magic of Stories: Rerun"
@@ -3384,7 +3466,7 @@ Even though she repeatedly reminds everyone to "have fun," how can the Keeper no
 But remember to "have fun," okay.]]
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Own_Content = {
-    Text = "Currently Owned"
+    Text = "In Possession"
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_RecordTip_Content = {
     Text = "Free Unlock Event"
@@ -3399,7 +3481,7 @@ But remember to "have fun," okay.]]
     Text = "Achievements"
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Shop_Content = {
-    Text = "Arcane codex emporium"
+    Text = "Arcane Codex Emporium"
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Topic_Content = {
     Text = "The Magic of Stories"
@@ -3421,9 +3503,7 @@ But remember to "have fun," okay.]]
   PanelText_UI_Events_Panel_Miriam_StageGroup_Text_C_Title_Content = {
     Text = "Divine Rebirth"
   },
-  PanelText_UI_Events_Panel_Miriam_Text_C_Can_Unlockable_Content = {
-    Text = "Available to Claim"
-  },
+  PanelText_UI_Events_Panel_Miriam_Text_C_Can_Unlockable_Content = {Text = "Available"},
   PanelText_UI_Events_Panel_Miriam_Text_C_ChallengeTip_Content = {
     Text = "Limited-Time Event"
   },
@@ -3431,7 +3511,7 @@ But remember to "have fun," okay.]]
     Text = "Divine Rebirth"
   },
   PanelText_UI_Events_Panel_Miriam_Text_C_Fill_Up_Content = {
-    Text = "(Till Full Refill:"
+    Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_Miriam_Text_C_Finished_Content = {Text = "Ended"},
   PanelText_UI_Events_Panel_Miriam_Text_C_Not_unlocked_Content = {Text = "Locked"},
@@ -3439,7 +3519,7 @@ But remember to "have fun," okay.]]
     Text = "Till Claimable:"
   },
   PanelText_UI_Events_Panel_Miriam_Text_C_RecordTip_Content = {
-    Text = "Limited-Time Free Unlock"
+    Text = "Free Unlock Event"
   },
   PanelText_UI_Events_Panel_Miriam_Text_C_Record_Content = {Text = "Dreamscape"},
   PanelText_UI_Events_Panel_Miriam_Text_C_Resonance_Content = {
@@ -3506,13 +3586,13 @@ Then, let's set off first~]]
     Text = "The Lost Self"
   },
   PanelText_UI_Events_Panel_Mouchette_Text_C_RecordTip_Content = {
-    Text = "Limited Free Unlock"
+    Text = "Free Unlock Event"
   },
   PanelText_UI_Events_Panel_Mouchette_Text_C_Record_Content = {
     Text = "Multiverse Link"
   },
   PanelText_UI_Events_Panel_Mouchette_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour the Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_Mouchette_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -3534,7 +3614,7 @@ Then, let's set off first~]]
     Text = "Limited-Time Event"
   },
   PanelText_UI_Events_Panel_Murphy_Text_C_Challenge_Content = {
-    Text = "Dark Uterus"
+    Text = "Darkling Womb"
   },
   PanelText_UI_Events_Panel_Murphy_Text_C_Homology_Content = {
     Text = "During the event, Affinity Gain is doubled!"
@@ -3586,10 +3666,10 @@ She should have known: gifts given so freely always demand the steepest price.]]
     Text = "Gate of Oblivion"
   },
   PanelText_UI_Events_Panel_OriDoll_Text_C_Fill_Up_Content = {
-    Text = "(Til Refill:"
+    Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_OriDoll_Text_C_Finished_Content = {Text = "Ended"},
-  PanelText_UI_Events_Panel_OriDoll_Text_C_Not_unlocked_Content = {Text = "Unlocked"},
+  PanelText_UI_Events_Panel_OriDoll_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_OriDoll_Text_C_Receive_Content = {
     Text = "Till Claimable:"
   },
@@ -3619,10 +3699,10 @@ She should have known: gifts given so freely always demand the steepest price.]]
     Text = "Beastly Ambition"
   },
   PanelText_UI_Events_Panel_OriHelot_Text_C_Fill_Up_Content = {
-    Text = "(Til Refill:"
+    Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_OriHelot_Text_C_Finished_Content = {Text = "Ended"},
-  PanelText_UI_Events_Panel_OriHelot_Text_C_Not_unlocked_Content = {Text = "Unlocked"},
+  PanelText_UI_Events_Panel_OriHelot_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_OriHelot_Text_C_Receive_Content = {
     Text = "Till Claimable:"
   },
@@ -3633,7 +3713,7 @@ She should have known: gifts given so freely always demand the steepest price.]]
     Text = "Special Ops"
   },
   PanelText_UI_Events_Panel_OriHelot_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_OriHelot_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -3669,7 +3749,7 @@ He shall be reborn from the Divine Mother's chest; when the seventh day conclude
     Text = "Till Claimable:"
   },
   PanelText_UI_Events_Panel_OriMurphy_Text_C_RecordTip_Content = {
-    Text = "Limited Free Unlock"
+    Text = "Free Unlock Event"
   },
   PanelText_UI_Events_Panel_OriMurphy_Text_C_Record_Content = {
     Text = "Special Ops"
@@ -3689,19 +3769,19 @@ He shall be reborn from the Divine Mother's chest; when the seventh day conclude
   },
   PanelText_UI_Events_Panel_PVPReRound_Text_C_Challenge_Content = {Text = "Traphase"},
   PanelText_UI_Events_Panel_PVPReRound_Text_C_Fill_Up_Content = {
-    Text = "(Til Refill:"
+    Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_PVPReRound_Text_C_Finished_Content = {Text = "Ended"},
-  PanelText_UI_Events_Panel_PVPReRound_Text_C_Not_unlocked_Content = {Text = "Unlocked"},
+  PanelText_UI_Events_Panel_PVPReRound_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_PVPReRound_Text_C_Receive_Content = {
     Text = "Till Claimable:"
   },
   PanelText_UI_Events_Panel_PVPReRound_Text_C_RecordTip_Content = {
     Text = "Free Unlock Event"
   },
-  PanelText_UI_Events_Panel_PVPReRound_Text_C_Record_Content = {Text = "My Turn"},
+  PanelText_UI_Events_Panel_PVPReRound_Text_C_Record_Content = {Text = "My Turn!"},
   PanelText_UI_Events_Panel_PVPReRound_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_PVPReRound_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -3723,22 +3803,22 @@ The only truth that never lies.]]
   },
   PanelText_UI_Events_Panel_Pickman_StageGroup_Text_C_Resonance_Content = {Text = "Resonance"},
   PanelText_UI_Events_Panel_Pickman_StageGroup_Text_C_Title_Content = {
-    Text = "Bizzare Sketch"
+    Text = "Bizarre Sketch"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_ChallengeTip_Content = {
     Text = "Limited-Time Event"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_Challenge_Content = {
-    Text = "Bizzare Sketch"
+    Text = "Bizarre Sketch"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_RecordTip_Content = {
-    Text = "Limited Free Unlock"
+    Text = "Free Unlock Event"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_Record_Content = {
     Text = "Psyche Deepdive"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour the Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -3769,16 +3849,16 @@ The only truth that never lies.]]
   PanelText_UI_Events_Panel_Pollux_Text_C_Finished_Content = {Text = "Ended"},
   PanelText_UI_Events_Panel_Pollux_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_Pollux_Text_C_Receive_Content = {
-    Text = "Till Claimable"
+    Text = "Till Claimable:"
   },
   PanelText_UI_Events_Panel_Pollux_Text_C_RecordTip_Content = {
-    Text = "Limited Free Unlock"
+    Text = "Free Unlock Event"
   },
   PanelText_UI_Events_Panel_Pollux_Text_C_Record_Content = {
     Text = "Beyond the Skies: Part II"
   },
   PanelText_UI_Events_Panel_Pollux_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour the Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_Pollux_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -3871,10 +3951,10 @@ The only truth that never lies.]]
     Text = "Divine Predation"
   },
   PanelText_UI_Events_Panel_Rome_Text_C_Fill_Up_Content = {
-    Text = "(Til Refill:"
+    Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_Rome_Text_C_Finished_Content = {Text = "Ended"},
-  PanelText_UI_Events_Panel_Rome_Text_C_Not_unlocked_Content = {Text = "Unlocked"},
+  PanelText_UI_Events_Panel_Rome_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_Rome_Text_C_Receive_Content = {
     Text = "Till Claimable:"
   },
@@ -3883,7 +3963,7 @@ The only truth that never lies.]]
   },
   PanelText_UI_Events_Panel_Rome_Text_C_Record_Content = {Text = "Dreamscape"},
   PanelText_UI_Events_Panel_Rome_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_Rome_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -3989,14 +4069,12 @@ Now, the writer has compiled these fragmented words into a book, dedicated to al
   PanelText_UI_Events_Panel_Sorel_Text_C_Topic_Content = {
     Text = "Epistle to the Rose"
   },
-  PanelText_UI_Events_Panel_Spur_Text_C_Limit_Content = {
-    Text = "Investigation Reward"
-  },
+  PanelText_UI_Events_Panel_Spur_Text_C_Limit_Content = {Text = "Rewards"},
   PanelText_UI_Events_Panel_Spur_Text_C_Over_Content = {
     Text = "All reward conditions have been achieved."
   },
   PanelText_UI_Events_Panel_Spur_Text_C_Pass_Content = {
-    Text = "Completion Rewards"
+    Text = "Clear Reward"
   },
   PanelText_UI_Events_Panel_Spur_Text_C_Title_Content = {
     Text = "Complete the Awakener trial to receive a reward."
@@ -4019,9 +4097,11 @@ May All guides never become lost.]]
     Text = "Lost in Deep Sea"
   },
   PanelText_UI_Events_Panel_StElmosFire_Text_C_Fill_Up_Content = {
-    Text = "(Remaining:"
+    Text = "(Till Refilled:"
   },
-  PanelText_UI_Events_Panel_StElmosFire_Text_C_Finished_Content = {Text = "Event End"},
+  PanelText_UI_Events_Panel_StElmosFire_Text_C_Finished_Content = {
+    Text = "Event Ended"
+  },
   PanelText_UI_Events_Panel_StElmosFire_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_StElmosFire_Text_C_Receive_Content = {
     Text = "Till Claimable:"
@@ -4067,11 +4147,11 @@ May All guides never become lost.]]
     Text = "Till Claimable:"
   },
   PanelText_UI_Events_Panel_Summer1_Text_C_RecordTip_Content = {
-    Text = "Limited Free Unlock"
+    Text = "Free Unlock Event"
   },
   PanelText_UI_Events_Panel_Summer1_Text_C_Record_Content = {Text = "Dreamscape"},
   PanelText_UI_Events_Panel_Summer1_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_Summer1_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -4108,7 +4188,7 @@ You gaze at the azure sky, just like in a fairy tale, and decide to tear open th
   },
   PanelText_UI_Events_Panel_Summer2_Text_C_Record_Content = {Text = "Dreamscape"},
   PanelText_UI_Events_Panel_Summer2_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour the Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_Summer2_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -4140,10 +4220,10 @@ This is the Final Test bestowed upon you by Them.]]
   },
   PanelText_UI_Events_Panel_Tawil_Text_C_Challenge_Content = {Text = "Final Test"},
   PanelText_UI_Events_Panel_Tawil_Text_C_Fill_Up_Content = {
-    Text = "(Til Refill:"
+    Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_Tawil_Text_C_Finished_Content = {Text = "Ended"},
-  PanelText_UI_Events_Panel_Tawil_Text_C_Not_unlocked_Content = {Text = "Unlocked"},
+  PanelText_UI_Events_Panel_Tawil_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_Tawil_Text_C_Receive_Content = {
     Text = "Till Claimable:"
   },
@@ -4154,7 +4234,7 @@ This is the Final Test bestowed upon you by Them.]]
     Text = "Special Ops"
   },
   PanelText_UI_Events_Panel_Tawil_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_Tawil_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -4210,7 +4290,9 @@ This is the Final Test bestowed upon you by Them.]]
   PanelText_UI_Events_Panel_Thais_Text_C_Topic_Content = {
     Text = "Carnal Desires"
   },
-  PanelText_UI_Events_Panel_Try_Text_C_Fail_Content = {Text = "Incomplete"},
+  PanelText_UI_Events_Panel_Try_Text_C_Fail_Content = {
+    Text = "In Progress"
+  },
   PanelText_UI_Events_Panel_Try_Text_C_Summon_Content = {Text = "Awaken"},
   PanelText_UI_Events_Panel_Tulu_StageGroup_Text_C_Introduction_Content = {
     Text = [[
@@ -4229,10 +4311,10 @@ Yet this farce occasionally leaves traces, in the gaze of the God-King... or in 
     Text = "Gaze of the Abyss"
   },
   PanelText_UI_Events_Panel_Tulu_Text_C_Fill_Up_Content = {
-    Text = "(Til Refill:"
+    Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_Tulu_Text_C_Finished_Content = {Text = "Ended"},
-  PanelText_UI_Events_Panel_Tulu_Text_C_Not_unlocked_Content = {Text = "Unlocked"},
+  PanelText_UI_Events_Panel_Tulu_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_Tulu_Text_C_Receive_Content = {
     Text = "Till Claimable:"
   },
@@ -4240,10 +4322,10 @@ Yet this farce occasionally leaves traces, in the gaze of the God-King... or in 
     Text = "Free Unlock Event"
   },
   PanelText_UI_Events_Panel_Tulu_Text_C_Record_Content = {
-    Text = "Day of Coronation"
+    Text = "Coronation Day"
   },
   PanelText_UI_Events_Panel_Tulu_Text_C_Resonance_Content = {
-    Text = "Resonance: Devour Mountains"
+    Text = "Resonance: Mountain's Maw"
   },
   PanelText_UI_Events_Panel_Tulu_Text_C_Reward_Content = {
     Text = "Achievements"
@@ -4262,7 +4344,7 @@ Yet this farce occasionally leaves traces, in the gaze of the God-King... or in 
     Text = "Memory Code"
   },
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Fill_Up_Content = {
-    Text = "(Til Maxed:"
+    Text = "(Til Storage Limit:"
   },
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Finish_Content = {Text = "Ended"},
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Finished_Content = {Text = "Ended"},
@@ -4291,6 +4373,34 @@ Yet this farce occasionally leaves traces, in the gaze of the God-King... or in 
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "Manifold Healing: Rerun"
   },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = "Take your seats, dear friends—the blood moon calls. It summons a silent slaughter, a soundless demise."
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {Text = "Resonance"},
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {
+    Text = "Murder Mystery Night"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "Limited-Time Event"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {
+    Text = "Murder Mystery Night"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "Free Unlock Event"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "Psyche Deepdive"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "Achievements"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {
+    Text = "Bubbling Cauldron"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "And Then There Were None"
+  },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = [[
 Isarawu, City in the Lake, is said to be the homeland of Wanda.
@@ -4314,7 +4424,7 @@ This time you will pass through the Gate of Dreams and arrive at the ancient tow
     Text = "(Till Refilled:"
   },
   PanelText_UI_Events_Panel_Wanda_Text_C_Finished_Content = {Text = "Ended"},
-  PanelText_UI_Events_Panel_Wanda_Text_C_Not_unlocked_Content = {Text = "Unlocked"},
+  PanelText_UI_Events_Panel_Wanda_Text_C_Not_unlocked_Content = {Text = "Locked"},
   PanelText_UI_Events_Panel_Wanda_Text_C_Pv_Content = {Text = "Play Video"},
   PanelText_UI_Events_Panel_Wanda_Text_C_Receive_Content = {
     Text = "Till Claimable:"
@@ -4332,7 +4442,7 @@ This time you will pass through the Gate of Dreams and arrive at the ancient tow
     Text = "Achievements"
   },
   PanelText_UI_Events_Panel_Wanda_Text_C_Shop_Content = {
-    Text = "Wanda's Treasures"
+    Text = "Wanda's Treasure Vault"
   },
   PanelText_UI_Events_Panel_Wanda_Text_C_Topic_Content = {
     Text = "Feast of Flames"
@@ -4350,7 +4460,7 @@ This time you will pass through the Gate of Dreams and arrive at the ancient tow
     Text = "Special Ops"
   },
   PanelText_UI_Events_Panel_WorldBoss_Text_C_Topic_Content = {
-    Text = "Final Gambit: Primal Shadow"
+    Text = "Final Battle: Primordial Shades"
   },
   PanelText_UI_Events_Panel_Xu_StageGroup_Text_C_Introduction_Content = {
     Text = "From love is born resentment; from resentment, a thick and suffocating hate. The heavens remain silent to your pleas, and the earth offers no grave for escape. Only the laughter drifting through the Night Haze answers your call—and for this, she asks no price. Look upon her. Follow her. Dissolve into her. Become her."
@@ -4424,12 +4534,8 @@ Choose 1 Standard Awakener!]]
   PanelText_UI_Events_Popup_WorldBossRank_Text_C_Assist_Content = {
     Text = "Support Ranking"
   },
-  PanelText_UI_Events_Popup_WorldBossRank_Text_C_Empty_Assist_Content = {
-    Text = "No records available"
-  },
-  PanelText_UI_Events_Popup_WorldBossRank_Text_C_Empty_Kill_Content = {
-    Text = "No records available"
-  },
+  PanelText_UI_Events_Popup_WorldBossRank_Text_C_Empty_Assist_Content = {Text = "No Records"},
+  PanelText_UI_Events_Popup_WorldBossRank_Text_C_Empty_Kill_Content = {Text = "No Records"},
   PanelText_UI_Events_Popup_WorldBossRank_Text_C_Information_Assist_Content = {
     Text = "Keeper Info"
   },
@@ -4453,9 +4559,7 @@ Choose 1 Standard Awakener!]]
   PanelText_UI_Events_RAID_StageGroup_Text_C_Title_Content = {
     Text = "Tide of Silver Paws"
   },
-  PanelText_UI_Events_Stage_Tip_Text_C_Title_Content = {
-    Text = "Investigation Reward"
-  },
+  PanelText_UI_Events_Stage_Tip_Text_C_Title_Content = {Text = "Rewards"},
   PanelText_UI_Events_TeamSchool_StageGroup_Text_C_Introduction_Content = {
     Text = [[
 Black, the black tide surges endlessly.
@@ -4473,6 +4577,7 @@ The maddened cats surrounded you, rushing towards you from countless dimensions.
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
     Text = "Awakener Description"
   },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {Text = "Remaining"},
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "Materials Ready"
   },
@@ -4491,18 +4596,58 @@ The maddened cats surrounded you, rushing towards you from countless dimensions.
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Choose_Content = {
     Text = "Select Awakener"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content = {
+    Text = "General Materials"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {Text = "Details"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "Cannot be replaced"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {Text = "Talent"},
-  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {Text = "Keeper EXP"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "You Have All Items"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "Level-Up Materials"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {Text = "Level"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content = {Text = "Materials"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_More_Content = {Text = "More"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "No recommendations yet"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
     Text = "Select an Awakener"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "Switch to another Awakener to view"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "Switch to another Awakener to view"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "Recc. Teams"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "Recc. Covenant"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {Text = "Recc. WoD"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {Text = "Overview"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content = {
+    Text = "Skill Materials"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Skill_Content = {Text = "Skill"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Talent_Content = {Text = "Talent"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Time_Content = {
     Text = "Nothing here. Go look somewhere else?"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "Covenant Binding"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "Recc. Covenant"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {Text = "Recc. WoD"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {Text = "Proceed"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_DailyChallenge_Content = {Text = "Proceed"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Pvp_Content = {Text = "Proceed"},
@@ -4537,7 +4682,24 @@ The maddened cats surrounded you, rushing towards you from countless dimensions.
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
     Text = "Traphase - Draft Pick"
   },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content = {Text = "All"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {Text = "Limited"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {Text = "Permanent"},
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "Daily Drills"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {Text = "Claim All"},
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "Weekly Trials"
+  },
   PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {Text = "Proceed"},
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {Text = "Archived"},
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "Remaining rewards from uncompleted content"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {
+    Text = "Investigation"
+  },
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {Text = "Proceed"},
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_ItemsPreview_Content = {
     Text = "Rewards to be Claimed:"
@@ -4621,7 +4783,7 @@ Lead souls across the infinite universe on a journey of Dissolution.]]
   },
   PanelText_UI_InvitationCode_Popup_PlayerList_Text_C_OneKey_Content = {Text = "Claim All"},
   PanelText_UI_InvitationCode_Popup_PlayerList_Text_C_Title2_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_InvitationCode_Popup_PlayerList_Text_C_Title_Content = {
     Text = "Invites List"
@@ -4706,14 +4868,14 @@ Lead souls across the infinite universe on a journey of Dissolution.]]
   },
   PanelText_UI_Mail_Text_C_Time_Content = {Text = "Time:"},
   PanelText_UI_Mail_Text_C_Tips_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Mail_Text_C_Title_Content = {Text = "Mail Box"},
   PanelText_UI_Mail_Text_Time2_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Mail_Text_Time_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Main_Daily_Tips_Text_C_Close_Content = {
     Text = "Click anywhere to close"
@@ -4725,9 +4887,7 @@ Lead souls across the infinite universe on a journey of Dissolution.]]
     Text = "Tasks completed today"
   },
   PanelText_UI_Main_Daily_Tips_Text_C_Receive_Content = {Text = "Claimed"},
-  PanelText_UI_Main_Daily_Tips_Text_C_Reward_Content = {
-    Text = "Completion Rewards"
-  },
+  PanelText_UI_Main_Daily_Tips_Text_C_Reward_Content = {Text = "Rewards"},
   PanelText_UI_Main_Daily_Tips_Text_C_Skill_Tag_Content = {
     Text = "Investigation Approach"
   },
@@ -4747,7 +4907,9 @@ Lead souls across the infinite universe on a journey of Dissolution.]]
   PanelText_UI_Main_Helicopter_Tips_Text_ResetBg_Content = {
     Text = "Default Setting"
   },
-  PanelText_UI_Main_Item_ActiveTasks_Text_C_Not_Content = {Text = "Incomplete"},
+  PanelText_UI_Main_Item_ActiveTasks_Text_C_Not_Content = {
+    Text = "In Progress"
+  },
   PanelText_UI_Main_Item_ActiveTasks_Text_C_Proxy_Content = {Text = "Use Proxy"},
   PanelText_UI_Main_Item_ActiveTasks_Text_C_Receive_Content = {Text = "Claim"},
   PanelText_UI_Main_Panel_1_Text_Abyss_Content = {Text = "D-Zone"},
@@ -4783,16 +4945,14 @@ Lead souls across the infinite universe on a journey of Dissolution.]]
     Text = "Claim Various Limited-Time Rewards!"
   },
   PanelText_UI_Main_Panel_1_Text_Diving_Content = {Text = "P-Dive"},
-  PanelText_UI_Main_Popup_ActiveTasks_Text_C_OneKey_Content = {
-    Text = "Collect All"
-  },
+  PanelText_UI_Main_Popup_ActiveTasks_Text_C_OneKey_Content = {Text = "Claim All"},
   PanelText_UI_Main_Popup_ActiveTasks_Text_C_Title_Content = {
     Text = "Training Tasks"
   },
   PanelText_UI_Michi_Popup_Strengthen_Succeed_Text_C_Info_Content = {
-    Text = "Click anywhere to continue"
+    Text = "Click anywhere to close"
   },
-  PanelText_UI_Other_Donate_Tips_Text_C_Consume_Content = {Text = "Consumes"},
+  PanelText_UI_Other_Donate_Tips_Text_C_Consume_Content = {Text = "Exhaust"},
   PanelText_UI_Other_Donate_Tips_Text_C_Donated_Content = {
     Text = "Total Donations"
   },
@@ -4831,7 +4991,7 @@ Lead souls across the infinite universe on a journey of Dissolution.]]
     Text = "Energy Consumption:"
   },
   PanelText_UI_Other_Popup_Key_Obtain_Text_C_Info_Content = {
-    Text = "Click on the blank area to close"
+    Text = "Click anywhere to close"
   },
   PanelText_UI_Other_Popup_Key_Time_Revert_Text_C_Cost_Title_Next_Content = {
     Text = "Consume Silver Crystals"
@@ -4859,14 +5019,20 @@ Lead souls across the infinite universe on a journey of Dissolution.]]
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
     Text = "Click to change Awakener positions"
   },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "Exit Spectating"
+  },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_My_Content = {Text = "Ready!"},
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_Other_Content = {Text = "Ready!"},
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {Text = "Select"},
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "Exit Spectating"
+  },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "Please select rewards"
   },
   PanelText_UI_Passport_Exchange_Text_C_Buy_Title_Content = {Text = "Level Up"},
-  PanelText_UI_Passport_Exchange_Text_C_Cost_Tips_Content = {Text = "Consumes"},
+  PanelText_UI_Passport_Exchange_Text_C_Cost_Tips_Content = {Text = "Requires"},
   PanelText_UI_Passport_Exchange_Text_C_Title_Content = {
     Text = "Upgrade Topic Level"
   },
@@ -4898,7 +5064,7 @@ Lead souls across the infinite universe on a journey of Dissolution.]]
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
     Text = [[
 Combat
-Undo Turns]]
+Unlimited Undos]]
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = [[
@@ -4978,7 +5144,7 @@ All Cards]]
   PanelText_UI_Passport_Popup_Recharge_Text_Cancel_Name_Content = {Text = "Cancel"},
   PanelText_UI_Passport_Popup_Recharge_Text_Confirm_Name_Content = {Text = "Confirm"},
   PanelText_UI_Passport_Popup_Recharge_Text_Title_Content = {
-    Text = "Purchase Confirmation"
+    Text = "Confirmation"
   },
   PanelText_UI_Passport_Praising_Item_Text_C_Content_Content = {
     Text = "A finely crafted honor box containing a precious Wheel of Destiny, handmade.\nUnlock Advanced Topics and reach level 40 to select a Wheel of Destiny or Luminous Core ×5."
@@ -4994,9 +5160,7 @@ All Cards]]
   PanelText_UI_Passport_Reward_Item_New_Text_C_Name_2_Content = {
     Text = "Purchase Level"
   },
-  PanelText_UI_Passport_Reward_Item_New_Text_C_Name_Content = {
-    Text = "Collect All"
-  },
+  PanelText_UI_Passport_Reward_Item_New_Text_C_Name_Content = {Text = "Claim All"},
   PanelText_UI_Passport_Reward_Item_New_Text_C_Online_Content = {
     Text = "Weekly Limit"
   },
@@ -5015,20 +5179,20 @@ All Cards]]
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Experience_Content = {Text = "Topic EXP"},
   PanelText_UI_Passport_Reward_Item_Text_C_Full_Content = {
-    Text = "Max Level Reached"
+    Text = "Level Maxed"
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Name_2_Content = {
     Text = "Purchase Level"
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Name_Content = {Text = "Claim All"},
   PanelText_UI_Passport_Reward_Item_Text_C_Online_Content = {
-    Text = "This Week's Limit"
+    Text = "Weekly Limit"
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Ordinary_Title_Content = {
     Text = "Basic Topics"
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Senior_Content = {
-    Text = "Extra curriculum"
+    Text = "Extra Curriculum"
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Senior_Title_Content = {
     Text = "Advanced Topics"
@@ -5046,22 +5210,20 @@ All Cards]]
   PanelText_UI_Passport_Show_Item_Text_C_Time_1_Content = {
     Text = "Event Time Remaining"
   },
-  PanelText_UI_Passport_Task_Choose_Text_C_Double_Content = {Text = "Double EXP"},
+  PanelText_UI_Passport_Task_Choose_Text_C_Double_Content = {Text = "2× EXP"},
   PanelText_UI_Passport_Task_Choose_Text_C_Tab_Special_Content = {Text = "Event"},
   PanelText_UI_Passport_Task_Description_Text_C_Name_Content = {Text = "Claim"},
   PanelText_UI_Passport_Task_Description_Text_C_Tab_Special_Content = {Text = "Event"},
   PanelText_UI_Passport_Task_Item_Text_C_Experience_Content = {Text = "Topic EXP"},
   PanelText_UI_Passport_Task_Item_Text_C_Full_Content = {
-    Text = "Max Level Reached"
+    Text = "Level Maxed"
   },
   PanelText_UI_Passport_Task_Item_Text_C_Name_3_Content = {
     Text = "Purchase Level"
   },
-  PanelText_UI_Passport_Task_Item_Text_C_Name_Content = {
-    Text = "Collect All"
-  },
+  PanelText_UI_Passport_Task_Item_Text_C_Name_Content = {Text = "Claim All"},
   PanelText_UI_Passport_Task_Item_Text_C_Online_Content = {
-    Text = "This Week's Limit"
+    Text = "Weekly Limit"
   },
   PanelText_UI_Passport_Task_Item_Text_C_Time_Content = {
     Text = "Remaining Time:"
@@ -5073,7 +5235,7 @@ All Cards]]
     Text = "Number of Collections"
   },
   PanelText_UI_Pocket_Mail_Text_C_Title2_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Pocket_Mail_Text_C_Title_Content = {
     Text = "No mail available"
@@ -5092,7 +5254,7 @@ All Cards]]
   PanelText_UI_Pvp_Blood_Share_Text_C_Release_Content = {Text = "Exalt"},
   PanelText_UI_Pvp_Item_Card_Text_C_Replace_Content = {Text = "Replace"},
   PanelText_UI_Pvp_Item_Collection_Comment_Text_C_Done_Content = {
-    Text = "Followed Me"
+    Text = "Follows You"
   },
   PanelText_UI_Pvp_Item_Collection_Comment_Text_C_Mutual_Content = {Text = "Mutual"},
   PanelText_UI_Pvp_Item_Dan_Text_C_Current_Content = {
@@ -5114,6 +5276,7 @@ All Cards]]
   PanelText_UI_Pvp_Item_Role_Text_C_Decks_Content = {Text = "Deck"},
   PanelText_UI_Pvp_Item_Role_Text_C_Maniac_Content = {Text = "Aliemus"},
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {Text = "Wins"},
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {Text = "Spectate"},
   PanelText_UI_Pvp_Panel_Battle_Text_High_Content = {Text = "Surrender"},
   PanelText_UI_Pvp_Panel_Collection_Comment_Text_C_NoTask_Content = {
     Text = "No comments yet"
@@ -5149,14 +5312,14 @@ All Cards]]
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Toggle_2_Content = {Text = "Ranking"},
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Toggle_3_Content = {Text = "Comment"},
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Train_Name_Content = {
-    Text = "Awakener trial"
+    Text = "Awakener Trial"
   },
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Weapon_Name_Content = {
     Text = "Wheel of Destiny"
   },
   PanelText_UI_Pvp_Panel_Collection_Rank_Text_C_NoTask_Content = {Text = "No Records"},
   PanelText_UI_Pvp_Panel_Collection_Rank_Text_C_SeasonWins_Content = {
-    Text = "Season Wins"
+    Text = "Monthly Wins"
   },
   PanelText_UI_Pvp_Panel_Collection_Rank_Text_C_TotalWins_Content = {Text = "Total Wins"},
   PanelText_UI_Pvp_Panel_Detail_Text_C_Decks_Content = {Text = "Deck"},
@@ -5165,10 +5328,10 @@ All Cards]]
   PanelText_UI_Pvp_Panel_Detail_Text_C_Role_Wins_Content = {Text = "Wins"},
   PanelText_UI_Pvp_Panel_Detail_Text_C_Wins_Content = {Text = "Wins"},
   PanelText_UI_Pvp_Panel_Formation_Text_C_Detail_Content = {
-    Text = "Please select from the left to enter the field."
+    Text = "Select from the left"
   },
   PanelText_UI_Pvp_Panel_Formation_Text_C_Empty_1_Content = {
-    Text = "Please select from the left to enter the field."
+    Text = "Select from the left"
   },
   PanelText_UI_Pvp_Panel_Formation_Text_C_Empty_Content = {
     Text = "Select from the left"
@@ -5178,7 +5341,10 @@ All Cards]]
     Text = "No relevant filter results"
   },
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
-    Text = "Can be obtained through specific methods"
+    Text = "Can be obtained through specific means."
+  },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "Allow Spectators"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {Text = "Rewards"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_CardEdit_Content = {Text = "Teams"},
@@ -5223,6 +5389,7 @@ All Cards]]
   PanelText_UI_Pvp_Panel_Main_1_Text_C_RotationMode_Content = {Text = "Draft Pick"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_RotationMode_Score_Content = {Text = "PTS"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {Text = "Rules"},
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {Text = "Spectators"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Speed_Content = {
     Text = "Precise Match"
   },
@@ -5267,7 +5434,7 @@ All Cards]]
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Commend_2_Content = {Text = "Praised"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Enemy_Content = {Text = "Enemy"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Fail_Content = {Text = "Failure"},
-  PanelText_UI_Pvp_Panel_Settlement_Text_C_Harm_Content = {Text = "Dmg"},
+  PanelText_UI_Pvp_Panel_Settlement_Text_C_Harm_Content = {Text = "DMG"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Ourside_Content = {Text = "You"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Outcome_Content = {Text = "Victory"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_OwnRespectable_Content = {
@@ -5306,6 +5473,34 @@ All Cards]]
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "Winning Streak Bonus"
   },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "Overall Trend"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {Text = "Message"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {Text = "No Records"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "All Pick Trend"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content = {Text = "Rank"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "Draft Pick Trend"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {Text = "Rules"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "*Indicates that the sample size for this entry was low in at least one of the past 4 weeks. The data may be unstable; use with caution."
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "Current Pick Rate"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "Historical Pick Rate"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "Current Win Rate"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "Historical Win Rate"
+  },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {Text = "Enlighten"},
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Use_Content = {
     Text = "Currently in use"
@@ -5320,7 +5515,7 @@ All Cards]]
     Text = "Manage Emotes"
   },
   PanelText_UI_Pvp_Popup_Expression_Manage_Text_C_Title_Content = {
-    Text = "Emotes Management"
+    Text = "Manage Emotes"
   },
   PanelText_UI_Pvp_Popup_Expression_Manage_Text_C_Use_Content = {Text = "Emotes"},
   PanelText_UI_Pvp_Popup_Fail_Text_C_Close_Content = {
@@ -5332,7 +5527,7 @@ All Cards]]
     Text = "You Lost..."
   },
   PanelText_UI_Pvp_Popup_Fail_Text_C_Victory_Content = {
-    Text = "Battle Failed"
+    Text = "You Lost..."
   },
   PanelText_UI_Pvp_Popup_Fail_Text_Reward_1_Content = {
     Text = "Battle Style Rewards"
@@ -5369,7 +5564,7 @@ All Cards]]
   },
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Cancel_Content = {Text = "Cancel"},
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Done_Content = {
-    Text = "Followed me"
+    Text = "Follows You"
   },
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Mutual_Content = {Text = "Mutual"},
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Ready_Content = {Text = "Prepare"},
@@ -5399,6 +5594,15 @@ All Cards]]
     Text = "Click anywhere to continue"
   },
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {Text = "Victory!"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {Text = "Spectate"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {
+    Text = "No data available"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content = {
+    Text = "Nothing here. Go look somewhere else?"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content = {Text = "Refresh"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {Text = "Traphase"},
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "Highest Points"
   },
@@ -5408,6 +5612,8 @@ All Cards]]
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity2_Content = {Text = "Rankings"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity3_Content = {Text = "Rankings"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {Text = "Rewards"},
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {Text = "Friends"},
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {Text = "Friends"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {Text = "Rewards"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Big_Content = {
     Text = "Keeper Info"
@@ -5420,14 +5626,9 @@ All Cards]]
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Grade_Content = {Text = "Rank"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content = {
-    Text = "Win one match this season to receive settlement rewards at the end of the season."
+    Text = "Win one match this season to receive settlement rewards at the end of the season"
   },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {
-    Text = "No records available"
-  },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "Participate in one match this season to enter the Seasonal Leaderboard."
-  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {Text = "No Records"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {Text = "All Pick"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_RotationMode_Content = {Text = "Draft Pick"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Reward_Content = {
@@ -5440,8 +5641,11 @@ All Cards]]
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "Traphase Title"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "Participate in one match this season to enter the Seasonal Leaderboard"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_Time_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Pvp_Popup_Victory_Text_C_Fail_Content = {Text = "Failure"},
   PanelText_UI_Pvp_Popup_Victory_Text_C_Red_Content = {Text = "Continue"},
@@ -5485,9 +5689,10 @@ All Cards]]
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "Quick Lineup"
   },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {Text = "Remove All"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {Text = "Copy"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Done_Content = {
-    Text = "Followed Me"
+    Text = "Follows You"
   },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Mutual_Content = {Text = "Mutual"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Proficiency_Content = {Text = "Total Wins"},
@@ -5496,16 +5701,21 @@ All Cards]]
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "Comment Details"
   },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content = {Text = "Cancel"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {Text = "Confirm"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {
+    Text = "Select Turn"
+  },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {Text = "Bonus"},
   PanelText_UI_Recharge_Courtesy_Item_Text_C_DiscountMultipleTitle_Content = {Text = "VALUE"},
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Haved_Content = {
-    Text = "Already Owned"
+    Text = "In Possession"
   },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Sellout_Content = {Text = "Sold Out"},
   PanelText_UI_Recharge_Exchange_Text_C_Buy_Title_Content = {
     Text = "Silvers Redeemed"
   },
-  PanelText_UI_Recharge_Exchange_Text_C_Cost_Tips_Content = {Text = "Consumes"},
+  PanelText_UI_Recharge_Exchange_Text_C_Cost_Tips_Content = {Text = "Exhaust"},
   PanelText_UI_Recharge_Exchange_Text_C_Least_Content = {Text = "Min"},
   PanelText_UI_Recharge_Exchange_Text_C_Redeemed_Content = {Text = "Total"},
   PanelText_UI_Recharge_Exchange_Text_C_Utmost_Content = {Text = "Max"},
@@ -5513,12 +5723,14 @@ All Cards]]
     Text = "Insufficient Currency"
   },
   PanelText_UI_Recharge_Exchange_Tips_Text_C_Title_Content = {Text = "Confirm"},
-  PanelText_UI_Recharge_Exchange_Tips_Text_C_illustrate_Content = {Text = "Rules"},
+  PanelText_UI_Recharge_Exchange_Tips_Text_C_illustrate_Content = {
+    Text = "Gameplay Rules"
+  },
   PanelText_UI_Recharge_Instructions_Text_C_Title_Content = {Text = "Curriculum"},
   PanelText_UI_Recharge_Instructions_Text_Name_Content = {Text = "Proceed"},
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Cost_Tips_Content = {Text = "Total"},
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "You can deselect items you don't want."
+    Text = "Select items to purchase."
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "Confirmation"
@@ -5559,7 +5771,7 @@ Choose 1 Standard Awakener!]]
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Buttom_Tips_Content = {
     Text = "Get double the amount of Silver. One-time offer."
   },
-  PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Cost_Tips_Content = {Text = "Consumes"},
+  PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Cost_Tips_Content = {Text = "Exhaust"},
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Expired_Content = {Text = "Expired"},
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Flushed_Content = {Text = "Refresh"},
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Get1_Title_Content = {Text = "Obtain Now"},
@@ -5567,7 +5779,7 @@ Choose 1 Standard Awakener!]]
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Illustrate_Content = {
     Text = "This item may be purchased multiple times."
   },
-  PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Need_Content = {Text = "Consumes"},
+  PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Need_Content = {Text = "Requires"},
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_OnekeyPurchase_Content = {
     Text = "Purchase All"
   },
@@ -5575,7 +5787,7 @@ Choose 1 Standard Awakener!]]
     Text = "Customer Support"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "300 + 3000 Silver in total!"
+    Text = "*Obtain a total of 6,300 Silver!"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "Claimed Today"
@@ -5591,7 +5803,7 @@ Choose 1 Standard Awakener!]]
     Text = "Get bonus Silver equal to your top-up amount for each first-time tier purchase. (One-time offer per tier)"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Buy_Content = {Text = "Purchase"},
-  PanelText_UI_Recharge_Panel_Main_Text_C_Cost_Tips_Content = {Text = "Consumes"},
+  PanelText_UI_Recharge_Panel_Main_Text_C_Cost_Tips_Content = {Text = "Exhaust"},
   PanelText_UI_Recharge_Panel_Main_Text_C_Double_Content = {Text = "Extra"},
   PanelText_UI_Recharge_Panel_Main_Text_C_Expired_Content = {Text = "Expired"},
   PanelText_UI_Recharge_Panel_Main_Text_C_Extra_Content = {Text = "Bonus"},
@@ -5606,7 +5818,7 @@ Choose 1 Standard Awakener!]]
   PanelText_UI_Recharge_Panel_Main_Text_C_Illustrate_Content = {
     Text = "Multiple purchase available!"
   },
-  PanelText_UI_Recharge_Panel_Main_Text_C_Need_Content = {Text = "Consumes"},
+  PanelText_UI_Recharge_Panel_Main_Text_C_Need_Content = {Text = "Requires"},
   PanelText_UI_Recharge_Panel_Main_Text_C_OnekeyPurchase_Content = {
     Text = "Purchase All"
   },
@@ -5633,7 +5845,7 @@ Login daily to claim
     Text = "In-Sheath Supply"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "*300 + 6000 Silver in total!"
+    Text = "*Obtain a total of 6,300 Silver!"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {
     Text = "Mythag Shop"
@@ -5676,7 +5888,7 @@ Login daily to claim
   },
   PanelText_UI_Recharge_Popup_OptionGift_Text_C_Cancel_Content = {Text = "Cancel"},
   PanelText_UI_Recharge_Popup_OptionGift_Text_C_Confirm_Content = {Text = "Purchase"},
-  PanelText_UI_Recharge_Popup_OptionGift_Text_C_Cost_Tips_Content = {Text = "Consumes"},
+  PanelText_UI_Recharge_Popup_OptionGift_Text_C_Cost_Tips_Content = {Text = "Exhaust"},
   PanelText_UI_Recharge_Popup_OptionGift_Text_C_Title_Content = {Text = "Confirm"},
   PanelText_UI_Recharge_Popup_OptionGift_Text_C_Title_En_Content = {Text = "Title"},
   PanelText_UI_Recharge_Reset_Item_Text_C_Double_Content = {
@@ -5694,7 +5906,9 @@ Login daily to claim
   PanelText_UI_Research_Panel_Ceri_Text_C_Title_Content = {
     Text = "Talents Overview"
   },
-  PanelText_UI_Research_Panel_Challenge_Item_Text_C_Undone_Content = {Text = "Incomplete"},
+  PanelText_UI_Research_Panel_Challenge_Item_Text_C_Undone_Content = {
+    Text = "In Progress"
+  },
   PanelText_UI_Research_Panel_Challenge_Text_C_PlanName_Content = {
     Text = "Current Progress"
   },
@@ -5721,7 +5935,7 @@ Login daily to claim
     Text = "In Progress"
   },
   PanelText_UI_Research_Panel_Dispatch_Item_Text_Tine_Title_Content = {Text = "Remaining"},
-  PanelText_UI_Research_Panel_Dispatch_Item_Text_Tine_Title_Normal_Content = {Text = "Consumes"},
+  PanelText_UI_Research_Panel_Dispatch_Item_Text_Tine_Title_Normal_Content = {Text = "Exhaust"},
   PanelText_UI_Research_Panel_Dispatch_Text_Title_Content = {Text = "Dispatch"},
   PanelText_UI_Research_Popup_Dispatch_Text_Title_Content = {
     Text = "Bonuses Overview"
@@ -5801,14 +6015,16 @@ Login daily to claim
   PanelText_UI_Social_Item_Data_Left_Text_C_Conclude_Content = {
     Text = "Achievements"
   },
-  PanelText_UI_Social_Item_Data_Left_Text_C_Difficulty_Content = {Text = "Operation"},
+  PanelText_UI_Social_Item_Data_Left_Text_C_Difficulty_Content = {
+    Text = "Investigation"
+  },
   PanelText_UI_Social_Item_Data_Left_Text_C_Dream_Content = {
     Text = "Phantasmal Dive"
   },
   PanelText_UI_Social_Item_Data_Left_Text_C_Fans_Content = {Text = "Follower"},
   PanelText_UI_Social_Item_Data_Left_Text_C_Highest_Content = {Text = "Score"},
   PanelText_UI_Social_Item_Data_Left_Text_C_Indestructible_Content = {
-    Text = "Lightless Realm: Rotation Gap"
+    Text = "Lightless Realm: Rotation"
   },
   PanelText_UI_Social_Item_Data_Left_Text_C_Pagoda_Content = {
     Text = "Lightless Realm"
@@ -5829,18 +6045,16 @@ Login daily to claim
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Abyss_Content = {
     Text = "D-Effect Zone"
   },
-  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Assist_Content = {
-    Text = "Support Count"
-  },
+  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Assist_Content = {Text = "Supports"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Attention_Content = {Text = "Follow"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Awaker_Content = {Text = "Awakeners"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Ban_Content = {Text = "Block"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Birthday_Content = {Text = "Birthday"},
-  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Collection_Content = {Text = "Progress"},
-  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Concern2_Content = {Text = "Followed"},
-  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Conclude_Content = {
-    Text = "Achievements"
+  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Collection_Content = {
+    Text = "Collections"
   },
+  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Concern2_Content = {Text = "Followed"},
+  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Conclude_Content = {Text = "Trophies"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Difficulty_Content = {Text = "Main Story"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Dream_Content = {
     Text = "Phantasmal Dive"
@@ -5850,20 +6064,18 @@ Login daily to claim
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Hard_Content = {Text = "Hard"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Highest_Content = {Text = "Score"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Indestructible_Content = {
-    Text = "Lightless Realm: Rotation Gap"
+    Text = "Lightless Realm: Rotation"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Interrelated_Content = {Text = "Mutual"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Normal_Content = {Text = "Normal"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Notset_Content = {Text = "Not Set"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Pagoda_Content = {
-    Text = "Lightless Realm: Fissure"
+    Text = "Lightless Realm"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Privacy_Content = {
     Text = "This Keeper has privated their progress."
   },
-  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Register_Content = {
-    Text = "Active Days"
-  },
+  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Register_Content = {Text = "Login Days"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Society_Content = {Text = "Guild"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Survey_Content = {
     Text = "Investigation Progress"
@@ -5920,20 +6132,16 @@ Login daily to claim
     Text = "Watch Replay"
   },
   PanelText_UI_Social_Item_Pvp_Text_Time_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Social_Item_Rank_Text_C_Attention_Content = {Text = "Follow"},
   PanelText_UI_Social_Item_Rank_Text_C_Following_Content = {Text = "Followed"},
   PanelText_UI_Social_Item_Rank_Text_C_Interrelated_Content = {Text = "Mutual"},
-  PanelText_UI_Social_Panel_Data_Text_C_Assist_Content = {
-    Text = "Support Count"
-  },
+  PanelText_UI_Social_Panel_Data_Text_C_Assist_Content = {Text = "Supports"},
   PanelText_UI_Social_Panel_Data_Text_C_Awaker_Content = {Text = "Awakeners"},
   PanelText_UI_Social_Panel_Data_Text_C_Birthday_Content = {Text = "Birthday"},
   PanelText_UI_Social_Panel_Data_Text_C_Concern2_Content = {Text = "Follow"},
-  PanelText_UI_Social_Panel_Data_Text_C_Conclude_Content = {
-    Text = "Achievements"
-  },
+  PanelText_UI_Social_Panel_Data_Text_C_Conclude_Content = {Text = "Trophies"},
   PanelText_UI_Social_Panel_Data_Text_C_Difficulty_Content = {Text = "Hard"},
   PanelText_UI_Social_Panel_Data_Text_C_Dream_Content = {
     Text = "Phantasmal Dive"
@@ -6002,7 +6210,7 @@ Login daily to claim
   },
   PanelText_UI_Social_Panel_Main_Item_Text_C_Attention_Content = {Text = "Follow"},
   PanelText_UI_Social_Panel_Main_Item_Text_C_Done_Content = {
-    Text = "Following You"
+    Text = "Follows You"
   },
   PanelText_UI_Social_Panel_Main_Item_Text_C_Following_Content = {Text = "Followed"},
   PanelText_UI_Social_Panel_Main_Item_Text_C_Interrelated_Content = {Text = "Mutual"},
@@ -6034,25 +6242,23 @@ Login daily to claim
     Text = "Search by Name"
   },
   PanelText_UI_Social_Panel_RankList_Text_C_Interaction_Content = {Text = "Interact"},
-  PanelText_UI_Social_Panel_RankList_Text_C_NoTask_Content = {
-    Text = "No records available"
-  },
+  PanelText_UI_Social_Panel_RankList_Text_C_NoTask_Content = {Text = "No Records"},
   PanelText_UI_Social_Panel_RankList_Text_C_PlayerInfo_Content = {Text = "Master"},
   PanelText_UI_Social_Panel_RankList_Text_C_Rank_Content = {Text = "Rank"},
   PanelText_UI_Social_Panel_RankList_Text_C_Uid_Title_Content = {Text = "UID:"},
   PanelText_UI_Social_Panel_Rank_Text_C_All_Content = {Text = "All"},
   PanelText_UI_Social_Panel_Rank_Text_C_Friend_Content = {Text = "Follow"},
   PanelText_UI_Social_Panel_Rank_Text_C_Interaction_Content = {Text = "Interact"},
-  PanelText_UI_Social_Panel_Rank_Text_C_NoTask_Content = {
-    Text = "No records available"
-  },
+  PanelText_UI_Social_Panel_Rank_Text_C_NoTask_Content = {Text = "No Records"},
   PanelText_UI_Social_Panel_Rank_Text_C_PlayerInfo_Content = {
-    Text = "Keeper Information"
+    Text = "Keeper Info"
   },
   PanelText_UI_Social_Panel_Rank_Text_C_Rank_Content = {Text = "Rank"},
   PanelText_UI_Social_Panel_Rank_Text_C_Sign_Content = {Text = "Bio"},
   PanelText_UI_Social_Panel_Rank_Text_C_Uid_Title_Content = {Text = "UID:"},
-  PanelText_UI_Social_Popup_Awaker_Text_C_Owned_Content = {Text = "Owned"},
+  PanelText_UI_Social_Popup_Awaker_Text_C_Owned_Content = {
+    Text = "In Possession"
+  },
   PanelText_UI_Social_Popup_Birthday_Text_C_Day_Content = {Text = "d"},
   PanelText_UI_Social_Popup_Birthday_Text_C_Month_Content = {Text = "/"},
   PanelText_UI_Social_Popup_Birthday_Text_C_Title_Content = {
@@ -6065,7 +6271,7 @@ Login daily to claim
   PanelText_UI_Social_Popup_CommonlyAssist_Text_C_Search_Content = {Text = "Search"},
   PanelText_UI_Social_Popup_CommonlyAssist_Text_C_Title_Content = {Text = "Favorite"},
   PanelText_UI_Social_Popup_CommonlyAssist_Text_Time_Content = {
-    Text = "Check out other places"
+    Text = "Nothing here. Go look somewhere else?"
   },
   PanelText_UI_Social_Popup_FriendlyInvite_Text_Title_Content = {
     Text = "Traphase Match Invite"
@@ -6103,7 +6309,7 @@ Login daily to claim
   PanelText_UI_Social_Popup_Situation_Tips_Text_C_AffixInfo_Content = {
     Text = "Investigation Status"
   },
-  PanelText_UI_Social_Popup_SwitchGender_Text_C_Cost_Content = {Text = "Consumes"},
+  PanelText_UI_Social_Popup_SwitchGender_Text_C_Cost_Content = {Text = "Exhaust"},
   PanelText_UI_Social_Popup_SwitchGender_Text_Cancel_Name_Content = {Text = "Cancel"},
   PanelText_UI_Social_Popup_SwitchGender_Text_Confirm_Name_Content = {Text = "Confirm"},
   PanelText_UI_Social_Popup_SwitchGender_Text_Title_Content = {
@@ -6145,7 +6351,7 @@ Login daily to claim
     Text = "Fully Ascended"
   },
   PanelText_UI_Summon_Item_OptionalLimit_Text_C_Have_Content = {
-    Text = "Already Owned"
+    Text = "In Possession"
   },
   PanelText_UI_Summon_Item_Probability_Text_C_Name_Content = {Text = "Name"},
   PanelText_UI_Summon_Item_Probability_Text_C_Role_Content = {
@@ -6192,9 +6398,7 @@ Login daily to claim
   PanelText_UI_Summon_Panel_Main_Text_C_School_Intro_Title_Content = {
     Text = "Realm Characteristics:"
   },
-  PanelText_UI_Summon_Panel_Main_Text_C_Summon_Content = {
-    Text = "Awake 5 times"
-  },
+  PanelText_UI_Summon_Panel_Main_Text_C_Summon_Content = {Text = "Awaken ×5"},
   PanelText_UI_Summon_Panel_Main_Text_C_System_Name_Content = {Text = "Awaken"},
   PanelText_UI_Summon_Panel_Main_Text_C_TryName_Content = {
     Text = "Awakener Trial"
@@ -6215,7 +6419,7 @@ Login daily to claim
   PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Detail_Content = {Text = "Rules"},
   PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Inventory_Content = {Text = "Inventory"},
   PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Name_Content = {Text = "Name"},
-  PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Not_Content = {Text = "No records"},
+  PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Not_Content = {Text = "No Records"},
   PanelText_UI_Summon_Popup_Detail_Tip_Text_C_Prompt_Content = {
     Text = "You can check the past 6 months of Awakening records on this page. Data may be delayed by about an hour."
   },
@@ -6234,9 +6438,7 @@ Login daily to claim
     Text = "Rate-Up Item"
   },
   PanelText_UI_Summon_Popup_Main_Text_C_Name_Content = {Text = "Name"},
-  PanelText_UI_Summon_Popup_Main_Text_C_Not_Content = {
-    Text = "No records available"
-  },
+  PanelText_UI_Summon_Popup_Main_Text_C_Not_Content = {Text = "No Records"},
   PanelText_UI_Summon_Popup_Main_Text_C_Prompt_Content = {
     Text = "You can check the past 6 months of Awakening records on this page. Data may be delayed by about an hour."
   },
@@ -6257,7 +6459,7 @@ Login daily to claim
     Text = "Instructions"
   },
   PanelText_UI_Summon_Popup_MixPoolLimit_Text_Title_Content = {
-    Text = "Choose an Awakener"
+    Text = "Select Awakener"
   },
   PanelText_UI_Summon_Popup_OptionalLimit_Text_C_Confirm_Content = {
     Text = "Confirm Selection"
@@ -6272,7 +6474,7 @@ Login daily to claim
     Text = "Long press an Awakener to view details"
   },
   PanelText_UI_Summon_Popup_OptionalMixPoolLimit_Text_C_Title_Content = {
-    Text = "Choose an Awakener"
+    Text = "Select Awakener"
   },
   PanelText_UI_Summon_Popup_Presented_Tip_Text_C_Activity_Content = {
     Text = "Free Wheel of Destiny"
@@ -6281,7 +6483,7 @@ Login daily to claim
     Text = "Free Awakener"
   },
   PanelText_UI_Summon_Popup_Presented_Tip_Text_C_Info_Content = {
-    Text = "For every 150 [Realm Study] Awakenings, you can obtain 1 Awakener/Wheel of Destiny of your choice from the ones listed above."
+    Text = "For every 150 [Realms Research] Awakenings, you can obtain 1 Awakener/Wheel of Destiny of your choice from the ones listed above."
   },
   PanelText_UI_Summon_Popup_Presented_Tip_Text_C_Plan_Content = {Text = "Progress"},
   PanelText_UI_Summon_Popup_Presented_Tip_Text_Check_Content = {Text = "About"},
@@ -6301,7 +6503,7 @@ Login daily to claim
     Text = "You can check the past 6 months of Awakening records on this page. Data may be delayed by about an hour."
   },
   PanelText_UI_Summon_Popup_SelectLimit_Text_C_ChooseTitle_Content = {
-    Text = "Select Awakeners"
+    Text = "Select Awakener"
   },
   PanelText_UI_Summon_Popup_SelectLimit_Text_C_Choose_Content = {
     Text = "Select Awakeners"
@@ -6310,7 +6512,7 @@ Login daily to claim
     Text = "Event Rules"
   },
   PanelText_UI_Summon_Popup_SelectLimit_Text_Title_Content = {
-    Text = "Choose an Awakener"
+    Text = "Select Awakener"
   },
   PanelText_UI_Summon_Popup_Share_Text_C_Share_Content = {Text = "Share to:"},
   PanelText_UI_Summon_Popup_Show_Legend_Text_Autofine_Content = {
@@ -6330,9 +6532,7 @@ Login daily to claim
   },
   PanelText_UI_Summon_Popup_Total_Show_Text_Confirm_Name_Content = {Text = "Confirm"},
   PanelText_UI_Summon_Popup_Total_Show_Text_Name_Content = {Text = "Reawaken"},
-  PanelText_UI_Summon_Popup_Total_Show_Text_ReSummon_Content = {
-    Text = "Awaken 5 Times"
-  },
+  PanelText_UI_Summon_Popup_Total_Show_Text_ReSummon_Content = {Text = "Awaken ×5"},
   PanelText_UI_Summon_Popup_Total_Show_Text_Toggle_Content = {
     Text = "Fast Awaken"
   },
@@ -6366,7 +6566,7 @@ Login daily to claim
     Text = "Mission Report"
   },
   PanelText_UI_Task_Panel_Main_New_Text_C_GrowUp_Content = {
-    Text = "Growth Record"
+    Text = "Journey Record"
   },
   PanelText_UI_Task_Panel_Main_New_Text_C_Master_Content = {
     Text = "Realm Mastery"
@@ -6385,15 +6585,11 @@ Login daily to claim
   PanelText_UI_Task_Popup_Career_New_Text_C_1_Content = {
     Text = "Current Progress"
   },
-  PanelText_UI_Task_Popup_Career_New_Text_C_Chapter_Award_Content = {
-    Text = "Completion Rewards"
-  },
+  PanelText_UI_Task_Popup_Career_New_Text_C_Chapter_Award_Content = {Text = "Rewards"},
   PanelText_UI_Task_Popup_Career_Text_C_1_Content = {
     Text = "Current Progress"
   },
-  PanelText_UI_Task_Popup_Career_Text_C_Award_Content = {
-    Text = "Completion Rewards"
-  },
+  PanelText_UI_Task_Popup_Career_Text_C_Award_Content = {Text = "Rewards"},
   PanelText_UI_Task_Popup_Career_Text_C_Get_Content = {
     Text = "Rewards Claimed"
   },
@@ -6443,15 +6639,11 @@ Login daily to claim
   PanelText_UI_Team_Item_MyTeam_List_Text_C_Current_Content = {
     Text = "Currently Deployed"
   },
-  PanelText_UI_Team_Item_Secret_Contract_Text_C_Guide_Content = {
-    Text = "Recommended"
-  },
+  PanelText_UI_Team_Item_Secret_Contract_Text_C_Guide_Content = {Text = "Rec."},
   PanelText_UI_Team_Item_Secret_Contract_Text_C_Hint_Content = {
     Text = "*Each Awakener can only equip one SSR Wheel of Destiny."
   },
-  PanelText_UI_Team_Item_Secret_Contract_Text_C_Recommend_Content = {
-    Text = "Recommended"
-  },
+  PanelText_UI_Team_Item_Secret_Contract_Text_C_Recommend_Content = {Text = "Rec."},
   PanelText_UI_Team_Item_Secret_Contract_Text_C_Remove_Content = {
     Text = "Unequip All"
   },
@@ -6506,9 +6698,7 @@ Login daily to claim
   PanelText_UI_Team_Panel_Awaker_Main_Text_C_Zhanli_Content = {
     Text = "Combat Power"
   },
-  PanelText_UI_Team_Panel_Edit_Suit_Text_C_Recommend_Content = {
-    Text = "Recommended"
-  },
+  PanelText_UI_Team_Panel_Edit_Suit_Text_C_Recommend_Content = {Text = "Rec."},
   PanelText_UI_Team_Panel_Edit_Suit_Text_C_Remove_Content = {
     Text = "Unequip All"
   },
@@ -6526,7 +6716,7 @@ Login daily to claim
   },
   PanelText_UI_Team_Panel_Main_Text_C_Frequency_Content = {Text = "Attempts"},
   PanelText_UI_Team_Panel_Main_Text_C_Hint_Content = {
-    Text = "The Awakeners, Wheels of Destiny, and Posse used in this battle cannot be deployed in other Regional D-Effect Zones."
+    Text = "*Once cleared, the Awakeners, Wheels of Destiny, and Posses cannot be deployed in other Regional D-Effect Zones."
   },
   PanelText_UI_Team_Panel_Main_Text_C_Lives_Desc_Content = {
     Text = "Emergency Gnoses Left:"
@@ -6535,7 +6725,7 @@ Login daily to claim
   PanelText_UI_Team_Panel_Main_Text_C_Name_2_Content = {Text = "Support"},
   PanelText_UI_Team_Panel_Main_Text_C_NoActivate_Content = {Text = "Inactive"},
   PanelText_UI_Team_Panel_Main_Text_C_Prohibit_Content = {
-    Text = "Posse disabled for this level"
+    Text = "Posse disabled for this stage"
   },
   PanelText_UI_Team_Panel_Main_Text_C_Skill_Content = {Text = "Posse"},
   PanelText_UI_Team_Panel_Main_Text_C_Tips2_Content = {Text = "Team Info"},
@@ -6546,7 +6736,7 @@ Login daily to claim
     Text = "Realm Requirement"
   },
   PanelText_UI_Team_Panel_Main_Text_Madness_Content = {
-    Text = "Madness difficulty only grants First-Clear Rewards."
+    Text = "First-Clear Reward Only"
   },
   PanelText_UI_Team_Panel_Trinket_Equip_Text_C_Delete_Content = {Text = "Delete Set"},
   PanelText_UI_Team_Panel_Trinket_Equip_Text_C_Edit_Content = {Text = "Edit Set"},
@@ -6557,9 +6747,7 @@ Login daily to claim
     Text = "Unequip All"
   },
   PanelText_UI_Team_Panel_Trinket_Equip_Text_C_Save_Content = {Text = "Save Plan"},
-  PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Guide_Content = {
-    Text = "Recommended"
-  },
+  PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Guide_Content = {Text = "Rec."},
   PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Hint_Content = {
     Text = "*Each Awakener can only equip one SSR Wheel of Destiny."
   },
@@ -6613,7 +6801,7 @@ Login daily to claim
   PanelText__Text_C_Empty_Content = {Text = "Removed"},
   PanelText__Text_C_Goto_Content = {Text = "Purchase"},
   PanelText__Text_C_Have_Content = {
-    Text = "Already Owned"
+    Text = "In Possession"
   },
   PanelText__Text_C_Reveal_Content = {Text = "Hidden"}
 })

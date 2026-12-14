@@ -77,6 +77,15 @@ local Text_Charge = readonly({
   Charge_140509_Name = {
     Text = "Túi phúc x3 Phòng thủ hk"
   },
+  Charge_153709_Name = {
+    Text = "Thuốc An Thần"
+  },
+  Charge_153710_Name = {
+    Text = "Thẻ Quà Tặng Vô Dạng"
+  },
+  Charge_153711_Name = {
+    Text = "Ngân Phiếu"
+  },
   Charge_18362_Name = {
     Text = "quan sát pha Mặt Trăng"
   },

@@ -14,8 +14,7 @@ local function createPvPSingleBuildPanelState(mainModel, type, buildIdx)
     local curAwakerGroup = table.clone(mainModel.awakerGroup)
     curAwakerGroup[buildIdx] = 0
     local awakerTids = PvPTeamBuildDataUtils.GetAwakerTidsByCollectTids(curAwakerGroup)
-    do return AwakerDataUtils.GetAwakerTeamEffectSchool end
-    return AwakerDataUtils.GetAwakerTeamEffectSchool, awakerTids
+    return AwakerDataUtils.GetAwakerTeamEffectSchool(awakerTids)
   end
   
   function state.curChosenPosTids()

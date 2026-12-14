@@ -93,19 +93,14 @@ function LoginServerSelectView:_RefreshRecentServerButtons()
 end
 
 function LoginServerSelectView:_BuildServerListView()
-  local cellPrefab = UIUtils.ReplaceCircularListWithTable(self.ui.ServerList)
-  if not cellPrefab then
-    return
-  end
-  self._cellPrefab = cellPrefab
-  local cellW = cellPrefab.transform.sizeDelta.x
-  local cellH = cellPrefab.transform.sizeDelta.y
+  local cellTrans = self.ui.Btn_SubType.transform
+  local cellW = cellTrans.sizeDelta.x
+  local cellH = cellTrans.sizeDelta.y
   self._tableView = self:CreateTableview(self.ui.ServerList, function()
     local list = self.model:GetFilteredServerList()
     return list and #list or 0
   end, function(view, idx)
-    do return self._OnServerCellAtIndex, self, view end
-    return self._OnServerCellAtIndex, self, view, idx
+    return self:_OnServerCellAtIndex(view, idx)
   end, function()
     return cellW, cellH
   end)
@@ -120,7 +115,7 @@ function LoginServerSelectView:_OnServerCellAtIndex(view, idx)
   if self.model:GetSelectIndex() == nil and LoginMgr.Instance.model.serverId == data.id then
     self.model:SetSelectIndex(idx)
   end
-  local cell = self:DequeueCell(view, self._cellPrefab)
+  local cell = self:DequeueCell(view, self.ui.Btn_SubType)
   self:AddButtonClickListener(cell.gameObject, function()
     self:_OnServerSelect(idx, data.id)
   end)

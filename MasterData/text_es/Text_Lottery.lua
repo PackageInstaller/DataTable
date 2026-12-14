@@ -94,24 +94,6 @@ local Text_Lottery = readonly({
   Lottery_141554_Name = {
     Text = "Bendición de Blanco"
   },
-  Lottery_143761_DrawBtnText = {
-    Text = "Texto temporal"
-  },
-  Lottery_143761_DrawTitle = {
-    Text = "Texto temporal"
-  },
-  Lottery_143761_Name = {
-    Text = "Texto temporal"
-  },
-  Lottery_143761_RuleContent = {
-    Text = "<Title:Introducción>\n1,Cada intercambio consumirá \"Temporal\"/\"Temporal\"/\"Temporal\" × 750, obteniendo aleatoriamente cinco recompensas de objetos de \"Temporal\".\n2,Las recompensas de objetos de cada \"Temporal\" se dividen en \"Objeto especial\" y \"Objeto normal\". Al reiniciar, se puede restablecer la cantidad restante de recompensas de Objeto especial al límite máximo. Las reglas específicas son:\n(1)Primeros 2 reinicios: Cuando el \"Objeto especial\" no tenga cantidad restante, el Guardián puede elegir reiniciar; tras el reinicio, la cantidad restante de \"Objeto especial\" y \"Objeto normal\" se restablecerá al límite máximo. También puede elegir continuar intercambiando; cuando el \"Objeto normal\" tampoco tenga cantidad restante, será necesario reiniciar para continuar intercambiando.\n(2)A partir del 3.er reinicio: Solo se puede reiniciar cuando el \"Objeto normal\" no tenga cantidad restante. El reinicio restablecerá la cantidad restante de \"Objeto normal\" al límite máximo, y el \"Objeto especial\" ya no se reiniciará."
-  },
-  Lottery_143762_Name = {
-    Text = "Texto temporal"
-  },
-  Lottery_143763_Name = {
-    Text = "Texto temporal"
-  },
   Lottery_147104_Name = {
     Text = "Texto temporal"
   },
@@ -130,8 +112,24 @@ local Text_Lottery = readonly({
   Lottery_147106_Name = {
     Text = "Texto temporal"
   },
+  Lottery_151581_Name = {
+    Text = "Hasta que la muerte nos separe"
+  },
+  Lottery_151582_DrawBtnText = {Text = "Preparar"},
+  Lottery_151582_DrawTitle = {
+    Text = "Caldero de pociones"
+  },
+  Lottery_151582_Name = {
+    Text = "Enfrentamiento mortal"
+  },
+  Lottery_151582_RuleContent = {
+    Text = "<Title:Introducción>\n1. Cada intercambio consumirá Ficha de sapo funesto / Ficha de sapo pálido / Ficha de la dama sapo × 750, y se obtendrán aleatoriamente cinco recompensas de objetos del \"Crisol de pociones\".\n2. Las recompensas de objetos de cada \"Crisol de pociones\" se dividen en dos tipos: \"Objeto especial\" y \"Objeto normal\". Al reiniciar, se puede restablecer la cantidad restante de recompensas de \"Objeto especial\" al límite. Las reglas específicas son:\n(1) Primeros 2 reinicios: cuando no queden \"Objeto especial\", el Gardián del secreto puede elegir reiniciar; tras el reinicio, la cantidad restante de \"Objeto especial\" y \"Objeto normal\" se restablecerá al límite. También puede elegir seguir intercambiando; cuando tampoco queden \"Objeto normal\", será necesario reiniciar para poder continuar intercambiando.\n(2) A partir del 3.er reinicio: solo se puede reiniciar cuando no queden \"Objeto normal\"; el reinicio restablecerá la cantidad restante de \"Objeto normal\" al límite, y los \"Objeto especial\" ya no se reiniciarán."
+  },
+  Lottery_151583_Name = {
+    Text = "La apuesta del mártir"
+  },
   Lottery_44279_DrawBtnText = {
-    Text = "Intercambio de artículos"
+    Text = "Intercambiar productos"
   },
   Lottery_44279_DrawTitle = {
     Text = "Lugar de venta benéfica de la iglesia"
@@ -140,7 +138,7 @@ local Text_Lottery = readonly({
     Text = "La tienda de la Sra. Grey"
   },
   Lottery_44279_RuleContent = {
-    Text = "<Title:Introducción>\n· ¡Bienvenido a todos los Guardianes a la \"Venta Benéfica de la Iglesia\"! Aquí, puedes usar \"Cupones de Caridad\" para intercambiar por bienes en las tiendas. ¡El limitado SR Rueda del Destino \"Hombre en el Espejo\", Núcleo Puro, Semilla Pura y otros artículos te esperan para el intercambio!\n\n<Title:Tienda>\n1. La Venta Benéfica de la Iglesia cuenta con tres tiendas con los siguientes horarios de apertura:\n· Tienda \"La Pequeña Tienda de la Sra. Gray\": Abre inicialmente.\n· Tienda \"La Caridad Mágica de John\": Abre el cuarto día del evento.\n· Tienda \"Las Ofertas de Smith\": Abre el séptimo día del evento.\n2. Diferentes tiendas ofrecen diferentes artículos, y los Guardianes pueden elegir artículos según sus necesidades para el intercambio.\n3. Cada tienda contiene artículos especiales y ordinarios. Cada intercambio consumirá 600 \"Cupones de Caridad\", otorgando al azar cinco artículos de la tienda.\n\n<Title:Reabastecimiento>\n1. Cuando se hayan intercambiado todos los artículos especiales en una tienda, el Guardián puede solicitar al establecimiento que se reabastezca o elegir continuar intercambiando. Cuando se hayan intercambiado todos los artículos en la tienda, el Guardián deberá elegir reabastecerse antes de continuar con el intercambio.\n2. Para los primeros dos reabastecimientos en cada tienda, las cantidades restantes de todos los artículos se repondrán al límite máximo. A partir del tercer reabastecimiento, los artículos especiales ya no serán reabastecidos, solo se reabastecerán los artículos ordinarios. Después del reabastecimiento, las cantidades restantes de los artículos no intercambiados previamente no se conservarán. ¡Por lo tanto, los Guardianes deben considerar cuidadosamente antes de elegir reabastecerse!\n"
+    Text = "<Title:Introducción>\n¡Bienvenidos, guardianes, al \"mercado solidario de la iglesia\"! Aquí, pueden usar \"vales de solidaridad\" para intercambiar productos en la tienda, ¡productos limitados de SR rueda del destino \"hombre en el espejo\", núcleo de luz radiante y núcleo puro, entre otros, los esperan! \n\n<Title: Tienda>\n1, El mercado solidario de la iglesia cuenta con tres tiendas, cuyo horario de apertura es el siguiente:\n· Tienda \"La tienda de la señora Gray\": se abre inicialmente.\n· Tienda \"La maravillosa subasta de John\": se abre el cuarto día del evento.\n· Tienda \"La subasta de Smith\": se abre el séptimo día del evento.\n2, Los artículos en las diferentes tiendas varían, y los guardianes pueden elegir productos para intercambiar según sus necesidades.\n3, Cada tienda contiene artículos especiales y comunes, cada vez que se intercambia se consumirán 600 \"vales de solidaridad\", y se obtendrán cinco artículos aleatorios de la tienda.\n\n<Title: Reabastecimiento>\n1, Cuando se hayan intercambiado todos los artículos especiales en la tienda, el guardián puede solicitar reabastecimiento, o puede optar por seguir intercambiando. Una vez que se hayan intercambiado todos los productos en la tienda, el guardián deberá elegir reabastecimiento antes de continuar intercambiando.\n2, Para las primeras 2 veces de reabastecimiento en cada tienda, se restablecerá la cantidad restante de todos los artículos en la tienda al límite; a partir del tercer reabastecimiento, los artículos especiales no se volverán a reabastecer, solo se reabastecerán los artículos comunes. Después de reabastecer, la cantidad restante de los productos que no se intercambiaron previamente no será preservada, los guardianes deben pensar cuidadosamente antes de elegir el reabastecimiento.~\n\n"
   },
   Lottery_44280_Name = {
     Text = "Venta especial de Smith"
@@ -161,22 +159,22 @@ local Text_Lottery = readonly({
     Text = "<Title:Introducción>\n1. Cada \"Dueño del intercambio de semillas\" consumirá 750 \"Semillas de abundancia\" y otorgará aleatoriamente cinco recompensas de objetos en \"Proliferación del Deseo\".\n2. Las recompensas de objetos en \"Proliferación del Deseo\" se dividen en dos tipos: \"Objeto especial\" y \"Objeto normal\". Al reiniciar, se podrá restablecer la cantidad restante de recompensas especiales al máximo. Las reglas específicas son las siguientes:\n(1) Durante los primeros 4 reinicios: cuando no haya más \"Objeto especial\" disponibles, el Guardián podrá elegir reiniciar, lo que restablecerá al máximo tanto la cantidad restante de \"Objeto especial\" como de \"Objeto normal\"; también podrá optar por continuar intercambiando, y cuando tampoco haya más \"Objeto normal\" disponibles, será necesario reiniciar para poder seguir intercambiando.\n(2) A partir del quinto reinicio: solo será posible reiniciar cuando no haya más \"Objeto normal\" disponibles. Al reiniciar, se restablecerá al máximo la cantidad restante de \"Objeto normal\", pero los \"Objeto especial\" ya no se restablecerán."
   },
   Lottery_52046_Name = {
-    Text = "Altar de almas"
+    Text = "Altar de alma"
   },
   Lottery_52047_Name = {
     Text = "Altar de sangre"
   },
   Lottery_52048_DrawBtnText = {
-    Text = "Ofrecer Sacrificio"
+    Text = "Ofrecer sacrificio"
   },
   Lottery_52048_DrawTitle = {
     Text = "Respuesta del Abismo"
   },
   Lottery_52048_Name = {
-    Text = "Altar de lágrimas"
+    Text = "Altar de erin"
   },
   Lottery_52048_RuleContent = {
-    Text = "<Title:Introducción>\n1. \"Respuesta del Abismo\" tiene tres altares con los siguientes horarios de apertura:\n· \"Altar de Erin\": 17 de junio, 9:00 AM ~ 8 de julio, 9:00 AM.\n· \"Altar de Sangre\": 19 de junio, 9:00 AM ~ 8 de julio, 9:00 AM.\n· \"Altar de Alma\": 21 de junio, 9:00 AM ~ 8 de julio, 9:00 AM.\n2. Cada ofrenda consume 500 \"Lágrimas Sacrificiales\"/\"Sangre Sacrificial\"/\"Médula Sacrificial\", otorgando cinco recompensas de ítems aleatorios del altar.\n3. Las recompensas de ítems de cada altar se dividen en \"Regalos del Reino de Dios\" y \"Recompensas Mundanas\". Durante los reinicios, la cantidad restante de recompensas de ítems especificados puede ser reiniciada al límite máximo de acuerdo con las siguientes reglas:\n(1) Para los primeros dos reinicios: Cuando los \"Regalos del Reino de Dios\" no tienen cantidad restante, el Guardián puede optar por reiniciar. Después de reiniciar, tanto los \"Regalos del Reino de Dios\" como las \"Recompensas Mundanas\" tendrán sus cantidades restantes reiniciadas al límite máximo. Alternativamente, el Guardián puede continuar ofreciendo, pero cuando las \"Recompensas Mundanas\" también no tengan cantidad restante, se requiere un reinicio para continuar ofreciendo.\n(2) A partir del tercer reinicio: El reinicio solo es posible cuando las \"Recompensas Mundanas\" no tienen cantidad restante. El reinicio restablecerá la cantidad restante de \"Recompensas Mundanas\" al límite máximo, mientras que los \"Regalos del Reino de Dios\" no se reiniciarán más."
+    Text = "<Title:Introducción>\n1,\"La respuesta del abismo\" cuenta con tres altares, cuyo horario de apertura es el siguiente:\n· \"Altar de erin\": del 17 de junio a las 9:00 hasta el 8 de julio a las 9:00.\n· \"Altar de sangre\": del 19 de junio a las 9:00 hasta el 8 de julio a las 9:00.\n· \"Altar de alma\": del 21 de junio a las 9:00 hasta el 8 de julio a las 9:00.\n2, Cada vez que se ofrende un sacrificio se consumirá 500 \"lágrimas sacrificiales\"/\"sangre sacrificial\"/\"médula sacrificial\", y se obtendrán cinco recompensas aleatorias del altar.\n3, Las recompensas de cada altar se dividen en \"regalos del reino de dios\" y \"recompensas comunes\", al reiniciar se puede restablecer la cantidad restante de los artículos designados al límite, las reglas son las siguientes:\n(1) Para los 2 primeros reinicios: cuando no haya más regalos del reino de dios, el guardián puede elegir reiniciar, lo que restablecerá tanto los regalos del reino como las recompensas comunes a su cantidad máxima; también puede optar por seguir ofrendando, cuando no haya más recompensas comunes, deberá reiniciar para continuar con las ofrendas.\n(2) A partir del tercer reinicio: solo se puede reiniciar cuando no haya más recompensas comunes, el reinicio restablecerá la cantidad restante de las recompensas comunes a su límite y no se volverán a reiniciar los regalos del reino"
   },
   Lottery_55169_DrawBtnText = {
     Text = "Intercambio de poesía"
@@ -191,7 +189,7 @@ local Text_Lottery = readonly({
     Text = "<Title:Introducción>\n1,\"La casa de flores de Colette\" tiene tres jardines de flores, con los siguientes horarios de apertura:\n·\"Jardín de iris\": abre el 10 de agosto a las 9:00.\n·\"Jardín de campanillas\": abre el 12 de agosto a las 9:00.\n·\"Jardín de rosas\": abre el 14 de agosto a las 9:00.\n2,Cada intercambio consumirá 750 \"poesía melancólica\"/\"Poema de Lamento\"/\"Poema alegre\", obteniendo aleatoriamente cinco recompensas de objetos del jardín.\n3,Las recompensas de objetos de cada jardín se dividen en \"Objeto especial\" y \"Objeto normal\". Al reiniciar, se puede restablecer la cantidad restante de recompensas de Objeto especial al límite máximo. Las reglas específicas son:\n(1)Primeros 2 reinicios: Cuando el \"Objeto especial\" no tenga cantidad restante, el Guardián puede elegir reiniciar; tras el reinicio, la cantidad restante de \"Objeto especial\" y \"Objeto normal\" se restablecerá al límite máximo. También puede elegir continuar intercambiando; cuando el \"Objeto normal\" tampoco tenga cantidad restante, será necesario reiniciar para continuar intercambiando.\n(2)A partir del 3.er reinicio: Solo se puede reiniciar cuando el \"Objeto normal\" no tenga cantidad restante. El reinicio restablecerá la cantidad restante de \"Objeto normal\" al límite máximo, y el \"Objeto especial\" ya no se reiniciará.\n4,Después de las 9:00 del 14 de septiembre (GMT+8), los \"Poemas\" restantes no intercambiados serán recuperados a razón de Rosa Dorada*40 por unidad. Por favor, el Guardián preste atención a revisar su correo."
   },
   Lottery_55170_Name = {
-    Text = "Parterre de Kikyo"
+    Text = "Jardín de campanillas"
   },
   Lottery_55171_Name = {
     Text = "Jardín de rosas"
@@ -203,7 +201,7 @@ local Text_Lottery = readonly({
     Text = "La venta mágica de Big John"
   },
   Lottery_58141_DrawBtnText = {
-    Text = "Intercambio de artículos"
+    Text = "Intercambiar productos"
   },
   Lottery_58141_DrawTitle = {
     Text = "Lugar de venta benéfica de la iglesia"
@@ -215,37 +213,37 @@ local Text_Lottery = readonly({
     Text = "<Title:Breve introducción>\n1. En \"Venta benéfica del santuario\" hay tres tiendas en total, los horarios de apertura son los siguientes:\n· \"La tienda de la Sra. Grey\": se abre el 24 de marzo a las 9:00.\n· \"Venta benéfica mágica del gran John\": se abre el 27 de marzo a las 9:00.\n· \"Venta benéfica de Smith\": se abre el 30 de marzo a las 9:00.\n2. Cada intercambio consumirá 750 \"cupones de venta\", y se obtendrá aleatoriamente cinco recompensas de artículos de la tienda.\n3. Los artículos de recompensa de cada tienda se dividen en dos tipos: \"objetos especiales\" y \"objetos comunes\". Al reiniciar se puede restaurar la cantidad restante de objetos especiales al máximo. Las reglas específicas son las siguientes:\n(1) Durante los primeros 2 reinicios: cuando ya no haya \"objetos especiales\" restantes, el Guardián podrá elegir reiniciar, lo que restaurará tanto los \"objetos especiales\" como los \"objetos comunes\" a su cantidad máxima inicial; también podrá elegir continuar intercambiando, y cuando ya no queden \"objetos comunes\", será necesario reiniciar para poder seguir intercambiando.\n(2) A partir del tercer reinicio: solo se podrá reiniciar cuando ya no haya \"objetos comunes\" restantes. Al reiniciar se restaurará la cantidad restante de \"objetos comunes\" a su máximo, pero ya no se restaurarán los \"objetos especiales\"."
   },
   Lottery_58889_DrawBtnText = {
-    Text = "Ofrecer Sacrificio"
+    Text = "Ofrecer sacrificio"
   },
   Lottery_58889_DrawTitle = {
     Text = "Respuesta del Abismo"
   },
   Lottery_58889_Name = {
-    Text = "Altar de lágrimas"
+    Text = "Altar de erin"
   },
   Lottery_58889_RuleContent = {
     Text = "<Title:Descripción>\n1.\"Respuesta del abismo\"tiene tres altares en total, con los siguientes horarios de apertura:\n·\"Altar de Lágrimas Cristalinas\": se abre el 28 de julio a las 9:00.\n·\"Altar de sangre de simio\": se abre el 30 de julio a las 9:00.\n·\"Altar de la médula espiritual\": se abre el 1 de agosto a las 9:00.\n2. Cada ofrenda consumirá 1000 \"lágrimas sacrificiales\"/\"sangre sacrificial\"/\"médula sacrificial\", y se obtendrá aleatoriamente una de las cinco recompensas de objetos del altar.\n3. Las recompensas de objetos de cada altar se dividen en dos tipos: \"objeto especial\" y \"objeto común\". Al reiniciar, se puede restablecer la cantidad restante de recompensas de objetos específicos al límite máximo. Las reglas específicas son las siguientes:\n(1) Primeros 3 reinicios: cuando no haya más cantidad restante de \"objeto especial\", el guardián podrá elegir reiniciar, lo que restablecerá la cantidad restante de \"objeto especial\" y \"objeto común\" al límite máximo; también puede optar por continuar realizando ofrendas. Cuando tampoco haya cantidad restante de \"objeto común\", será necesario reiniciar para poder continuar realizando ofrendas.\n(2) A partir del cuarto reinicio: solo se podrá reiniciar cuando no haya cantidad restante de \"objeto común\". El reinicio restablecerá la cantidad restante de \"objeto común\" al límite máximo, pero \"objeto especial\" ya no se restablecerá.\n"
   },
   Lottery_58890_Name = {
-    Text = "Altar de almas"
+    Text = "Altar de alma"
   },
   Lottery_58891_Name = {
     Text = "Altar de sangre"
   },
   Lottery_62136_DrawBtnText = {
-    Text = "Intercambio de brotes"
+    Text = "Intercambio de capullos"
   },
   Lottery_62136_DrawTitle = {
     Text = "Boca gigante de la montaña"
   },
   Lottery_62136_Name = {
-    Text = "Ambición insaciable"
+    Text = "Ambición devoradora"
   },
   Lottery_62136_RuleContent = {
     Text = "<Title:Introducción>\n1,\"Boca gigante de la montaña\" tiene tres tiendas de intercambio, con los siguientes horarios de apertura:\n·\"Ambición devoradora\": abre el 13 de julio a las 9:00.\n·\"Espíritu de venganza\": abre el 15 de julio a las 9:00.\n·\"Esperanza de resurrección\": abre el 17 de julio a las 9:00.\n2,Cada intercambio consumirá 750 \"Brote helado\"/\"Brote de flor plateada con escarcha\"/\"Brote de sol\", obteniendo aleatoriamente cinco recompensas de objetos de la tienda de intercambio.\n3,Las recompensas de objetos de cada tienda de intercambio se dividen en \"Objeto especial\" y \"Objeto normal\". Al reiniciar, se puede restablecer la cantidad restante de recompensas de Objeto especial al límite máximo. Las reglas específicas son:\n(1)Primeros 2 reinicios: Cuando el \"Objeto especial\" no tenga cantidad restante, el Guardián puede elegir reiniciar; tras el reinicio, la cantidad restante de \"Objeto especial\" y \"Objeto normal\" se restablecerá al límite máximo. También puede elegir continuar intercambiando; cuando el \"Objeto normal\" tampoco tenga cantidad restante, será necesario reiniciar para continuar intercambiando.\n(2)A partir del 3.er reinicio: Solo se puede reiniciar cuando el \"Objeto normal\" no tenga cantidad restante. El reinicio restablecerá la cantidad restante de \"Objeto normal\" al límite máximo, y el \"Objeto especial\" ya no se reiniciará.\n4,Después de las 9:00 del 17 de agosto (GMT+8), los \"Brotes\" restantes no intercambiados serán recuperados a razón de Rosa Dorada*40 por unidad. Por favor, el Guardián preste atención a revisar su correo."
   },
   Lottery_62137_Name = {
-    Text = "Furia de venganza"
+    Text = "Espíritu de venganza"
   },
   Lottery_62138_Name = {
     Text = "Esperanza de resurrección"
@@ -290,7 +288,7 @@ local Text_Lottery = readonly({
     Text = "Consultorio de Neurología"
   },
   Lottery_79567_RuleContent = {
-    Text = "<Title:Introducción>\n1. Cada vez que se \"envíe el informe\" se consumirán 1000 \"informes de diagnóstico\" y se obtendrá aleatoriamente una de las cinco recompensas de objetos de la \"sala de tratamiento neurológico\".\n2. Las recompensas de objetos de la \"sala de tratamiento neurológico\" se dividen en dos tipos: \"objetos especiales\" y \"objetos comunes\". Al reiniciar, se puede restablecer la cantidad restante de objetos especiales hasta el límite máximo. Las reglas específicas son las siguientes:\n(1) Primeros 5 reinicios: Cuando ya no haya cantidad restante de \"objetos especiales\", el guardián del secreto podrá elegir reiniciar, lo que restablecerá la cantidad restante de \"objetos especiales\" y \"objetos comunes\" al límite máximo; también podrá elegir continuar intercambiando, pero cuando ya no haya cantidad restante de \"objetos comunes\", será necesario realizar un reinicio para poder seguir intercambiando.\n(2) A partir del sexto reinicio: Solo será posible reiniciar cuando ya no haya cantidad restante de \"objetos comunes\". Al reiniciar, se restablecerá la cantidad restante de \"objetos comunes\" al límite máximo, pero ya no se restablecerán los \"objetos especiales\"."
+    Text = "<Title:Introducción>\n1. Cada \"Enviar informe\" consume 1000 \"Informes de diagnóstico\" para obtener al azar cinco recompensas de objetos de la \"Sala de tratamiento neuronal\".\n2. Las recompensas de la \"Sala de tratamiento neuronal\" se clasifican en \"Objeto especial\" y \"Objeto normal\". Reiniciar repone las existencias de los objetos especiales a su máximo. Las reglas específicas son las siguientes:\n(1) Primeros 5 reinicios: una vez agotado \"Objeto especial\", el Gardian del secreto puede reiniciar para reponer por completo tanto \"Objeto especial\" como \"Objeto normal\"; el Gardian del secreto también puede continuar canjeando hasta que \"Objeto normal\" también se agote, y luego reiniciar para seguir canjeando.\n(2)A partir del 6.º reinicio: el Gardian del secreto solo puede reiniciar después de que se agote \"Objeto normal\". Reiniciar solo repone \"Objeto normal\"; \"Objeto especial\" ya no se repondrá."
   },
   Lottery_81263_DrawBtnText = {
     Text = "Bandera de entrega"
@@ -335,19 +333,19 @@ local Text_Lottery = readonly({
     Text = "Estudio de locura"
   },
   Lottery_97424_Name = {
-    Text = "Texto temporal"
+    Text = "Sueño Profundo de Nacimiento Divino"
   },
   Lottery_97425_Name = {
-    Text = "Texto temporal"
+    Text = "Pesadilla sin esperanza"
   },
   Lottery_97426_DrawBtnText = {
-    Text = "Texto temporal"
+    Text = "Ofrecer incienso"
   },
   Lottery_97426_DrawTitle = {
-    Text = "Texto temporal"
+    Text = "Cámara de la Madre divina"
   },
   Lottery_97426_Name = {
-    Text = "Texto temporal"
+    Text = "Sueño Dulce de Caminos Diferentes"
   },
   Lottery_97426_RuleContent = {
     Text = "<Title:Descripción>\n1. Cada intercambio consumirá 750 \"Texto temporal\"/\"Texto temporal\"/\"Texto temporal\" y otorgará aleatoriamente cinco recompensas de objetos del tesoro.\n2. Las recompensas de objetos de cada tesoro se dividen en dos tipos: \"objeto especial\" y \"objeto común\". Al reiniciar, se puede restablecer la cantidad restante de recompensas de objetos especificados al máximo. Las reglas específicas son las siguientes:\n(1) Los primeros 2 reinicios: cuando ya no haya cantidad restante de \"objeto especial\", el guardián podrá elegir reiniciar, lo que restablecerá la cantidad restante de \"objeto especial\" y \"objeto común\" al máximo; también podrá elegir continuar intercambiando, y cuando ya no haya cantidad restante de \"objeto común\", será necesario reiniciar para continuar intercambiando.\n(2) A partir del tercer reinicio: solo se podrá reiniciar cuando ya no haya cantidad restante de \"objeto común\", el reinicio restablecerá la cantidad restante de \"objeto común\" al máximo, pero el \"objeto especial\" ya no se reiniciará."

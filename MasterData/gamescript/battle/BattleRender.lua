@@ -18,6 +18,7 @@ function BattleRender:ctor(battleData)
   self.battlePhase = bc.BattlePhase.None
   self.battleTid = self.battleData.battleTid
   self.lives = self.battleData and self.battleData.lives or 0
+  self.freeRewindLeftTimes = self.battleData and self.battleData.freeRewindLeftTimes or 0
   self.isEntranceAnimEnd = false
   bg.ResetTextFloat()
   if 1.0 ~= bg.debugTimeScale then
@@ -91,28 +92,23 @@ end
 
 function BattleRender:CreateRoleMgr()
   if bg.isPVE then
-    do return end
-    return PvERoleMgrClient
+    return PvERoleMgrClient()
   end
-  do return end
-  return PvPRoleMgrClient
+  return PvPRoleMgrClient()
 end
 
 function BattleRender:CreateCardMgr()
   if bg.isPVE then
-    do return end
-    return BattleCardMgrClient
+    return BattleCardMgrClient()
   end
-  do return end
-  return PvPBattleCardMgrClient
+  return PvPBattleCardMgrClient()
 end
 
 function BattleRender:CreateCmdTargetMgr()
   if bg.isPVE then
     return nil
   end
-  do return end
-  return PvPCmdTargetMgrClient
+  return PvPCmdTargetMgrClient()
 end
 
 function BattleRender:Tick(deltaTime)
@@ -250,8 +246,7 @@ end
 function BattleRender:SendCommand(msgId, msgData)
   local returnObj = {}
   EventMgr.Instance.BattleSendCommand:Dispatch(msgId, msgData, returnObj)
-  do return table.unpack end
-  return table.unpack, returnObj, msgId, msgData, returnObj
+  return table.unpack(returnObj)
 end
 
 function BattleRender:OnReceiveCommand(msgId, msgData)
@@ -288,12 +283,12 @@ function BattleRender:rd_InitBattle(msgData)
   DataCenter.barrierData.InBattle = true
   self.battlePhase = bc.BattlePhase.Ready
   self.lives = msgData.lives or self.lives
+  self.freeRewindLeftTimes = msgData.freeRewindLeftTimes or self.freeRewindLeftTimes
   bg.battleScene:OnStartBattle()
 end
 
 function BattleRender:rd_RecoverBattle(msgData)
-  print("BattleRender:rd_RecoverBattle", table.tostring(msgData))
-  if bg.isReplay then
+  if bg.isReplay and not msgData.isReplaySeek then
     return
   end
   if not bg.isPVP then
@@ -320,6 +315,7 @@ function BattleRender:rd_RecoverBattle(msgData)
   DataCenter.barrierData.InBattle = true
   self.battlePhase = bc.BattlePhase.Battle
   self.lives = msgData.lives or self.lives
+  self.freeRewindLeftTimes = msgData.freeRewindLeftTimes or self.freeRewindLeftTimes
   for _, stateData in ipairs(msgData.stateDataList) do
     if stateData.stateType == bc.StateType.Card then
       self.stateMgr:OnAddCardState(stateData)
@@ -333,28 +329,31 @@ function BattleRender:rd_RecoverBattle(msgData)
 end
 
 function BattleRender:ApplyRecoverBattleCamera(msgData)
-  if bg.isReplay or bg.isPVP or not bg.battleScene then
+  local isReplaySeek = msgData and msgData.isReplaySeek
+  if not (not bg.isReplay or isReplaySeek) or bg.isPVP or not bg.battleScene then
     return
   end
   if msgData and bg.battleData and not BattleCameraDataUtils.IsSameBattle(msgData, bg.battleData) then
     return
   end
-  local sceneHelper = bg.battleScene.battleSceneMgr and bg.battleScene.battleSceneMgr.unityBattleScene
   local appliedSavedCamera = false
-  if sceneHelper then
-    appliedSavedCamera = BattleCameraDataUtils.TryApplySavedCamera(sceneHelper)
+  if not isReplaySeek then
+    local sceneHelper = bg.battleScene.battleSceneMgr and bg.battleScene.battleSceneMgr.unityBattleScene
+    if sceneHelper then
+      appliedSavedCamera = BattleCameraDataUtils.TryApplySavedCamera(sceneHelper)
+    end
   end
-  self:TempRecoverBattleBgm(appliedSavedCamera)
+  self:TempRecoverBattleBgm(appliedSavedCamera, isReplaySeek)
   if not appliedSavedCamera then
     BattleCameraDataUtils.RefreshStatusUIPosition()
   end
 end
 
-function BattleRender:TempRecoverBattleBgm(skipCamera)
+function BattleRender:TempRecoverBattleBgm(skipCamera, isReplaySeek)
   if not bg.battleDataCenter then
     return
   end
-  if bg.isReplay then
+  if bg.isReplay and not isReplaySeek then
     return
   end
   local state2sound = {
@@ -373,7 +372,8 @@ function BattleRender:TempRecoverBattleBgm(skipCamera)
     },
     {
       DT.GetConstant("Set_State_D_LV3"),
-      "Set_State_D_LV3"
+      "Set_State_D_LV3",
+      "StageBoss6_2"
     },
     {
       DT.GetConstant("Set_State_D_LV4"),
@@ -423,6 +423,8 @@ function BattleRender:ResetBattleData(msgData)
   bg.SendBattleEvent(rc.BattleEvent.DealResetBattleData)
   bg.battleDataCenter:InitData(msgData, true)
   self:PrintBattleInitData(msgData)
+  self.roleMgr:InitAllRole(msgData)
+  bg.battleScene:CreateAllRoleStatusUI()
   if msgData.camp then
     bg.battleDataCenter:SetRealCamp(msgData.camp)
   end
@@ -441,6 +443,7 @@ function BattleRender:ResetBattleData(msgData)
   self.relicMgr:InitAllRelics(msgData.relicDataList)
   self.battlePhase = bc.BattlePhase.Battle
   self.lives = msgData.lives or self.lives
+  self.freeRewindLeftTimes = msgData.freeRewindLeftTimes or self.freeRewindLeftTimes
   self.isEntranceAnimEnd = true
   for _, stateData in ipairs(msgData.stateDataList) do
     if stateData.stateType == bc.StateType.Card then
@@ -632,13 +635,11 @@ function BattleRender:PopPerformQueue(tag)
 end
 
 function BattleRender:IsHaveAvailAwakerSkill()
-  do return self.roleMgr.IsHaveAvailAwakerSkill end
-  return self.roleMgr.IsHaveAvailAwakerSkill, self.roleMgr
+  return self.roleMgr:IsHaveAvailAwakerSkill()
 end
 
 function BattleRender:HaveAvailKeeperSkill()
-  do return self.roleMgr.HaveAvailKeeperSkill end
-  return self.roleMgr.HaveAvailKeeperSkill, self.roleMgr
+  return self.roleMgr:HaveAvailKeeperSkill()
 end
 
 function BattleRender:IsInSelectCard()
@@ -673,17 +674,20 @@ function BattleRender:_HasUsingHandCard()
 end
 
 BattleRender.BattleActionShortCutBlockUrls = {
-  Urls.BattleCardPanel,
+  Urls.WorldStageBattleCardView,
   Urls.PvPSelectCreationPanel,
   Urls.DeckCardSelectPanel,
   Urls.BattleCardDropSelectView,
   Urls.KeeperSkillSelectPanel,
   Urls.DbgAwakerSelectionPanel,
   Urls.SkillCastSelectPanel,
-  Urls.PVPTrainCardSelectPanel
+  Urls.PVPTrainCardSelectView
 }
 
 function BattleRender:IsBattleActionShortCutBlocked()
+  if self.battleFinished then
+    return true
+  end
   if self:IsInTargetSelect() then
     return true
   end

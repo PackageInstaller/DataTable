@@ -15,29 +15,24 @@ local function createDBGTeamCareerItemModelViews(data)
     if isPvp then
       local pvpTips = AwakerDataUtils.ResolveSchoolCondText(schoolCfg.PVPSchoolBattleTips)
       if pvpTips then
-        do return LT.Text end
-        return LT.Text, pvpTips, nil
+        return LT.Text(pvpTips)
       end
-      do return LT.Text end
-      return LT.Text, schoolCfg.PVPSchoolBattleTips, nil
+      return LT.Text(schoolCfg.PVPSchoolBattleTips)
     end
     local tips = AwakerDataUtils.GetSchoolTipsByField(data.schoolId, "Tips")
     if tips then
       return tips
     end
-    do return AwakerDataUtils.ParseSchoolDescByArgs, (LT.Text(schoolCfg.Tips)) end
-    return AwakerDataUtils.ParseSchoolDescByArgs, LT.Text(schoolCfg.Tips), schoolCfg.StatePara
+    return AwakerDataUtils.ParseSchoolDescByArgs(LT.Text(schoolCfg.Tips), schoolCfg.StatePara)
   end
   
   function views:GetSchoolContent()
     local schoolCfg = DT.SchoolConfig[data.schoolId]
-    do return LT.Text end
-    return LT.Text, schoolCfg.SchoolTips
+    return LT.Text(schoolCfg.SchoolTips)
   end
   
   function views:GetSchoolTitle()
-    do return LT.Text end
-    return LT.Text, DT.SchoolConfig[data.schoolId].SchoolTipsName, data.schoolId
+    return LT.Text(DT.SchoolConfig[data.schoolId].SchoolTipsName)
   end
   
   return views

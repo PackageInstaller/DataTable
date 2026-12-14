@@ -41,8 +41,7 @@ local set_player_info_cb
 local TAG = EM.MODULE.EJOYSDK_BASE_MODULE .. "gangplank"
 
 function M.player_info()
-  do return end
-  return GDP.PLAYER_INFO.clone, nil
+  return GDP.PLAYER_INFO.clone()
 end
 
 function M.async_player_info(cb)
@@ -89,8 +88,7 @@ function M.gangplank_url(api, ver)
   if string.sub(api, 1, 1) ~= "/" then
     api = "/" .. api
   end
-  do return gangplank_url_base, api, ver end
-  return gangplank_url_base, api, ver, url_base
+  return gangplank_url_base(api, ver, url_base)
 end
 
 local function gangplank_logined_url_base(api, ver, url_base)
@@ -106,8 +104,7 @@ end
 
 function M.gangplank_logined_url(api, ver)
   local url_base = E.CONFIG.get_config("gangplank")
-  do return gangplank_logined_url_base, api, ver end
-  return gangplank_logined_url_base, api, ver, url_base
+  return gangplank_logined_url_base(api, ver, url_base)
 end
 
 local APIS = {
@@ -141,12 +138,10 @@ local GangplankUrl = {
     local ver = rawget(self, "ver")
     local apis = rawget(self, "apis") or APIS
     assert(apis[key], "api not found: " .. key)
-    do return M.gangplank_url, "/" .. key end
-    return M.gangplank_url, "/" .. key, ver, key
+    return M.gangplank_url("/" .. key, ver)
   end,
   new = function(self, ver, apis)
-    do return setmetatable, {ver = ver, apis = apis} end
-    return setmetatable, {ver = ver, apis = apis}, self
+    return setmetatable({ver = ver, apis = apis}, self)
   end
 }
 local url_tbl_v2 = GangplankUrl:new("2")
@@ -786,8 +781,7 @@ local function login_callback_builder(server, region, outsource, info, cb)
         local interval_time = body.interval_time
         call_queue_listener("start", queue, body)
         update_current_queue_ticket(nil, body.ticket)
-        do return queue_loop, body.ticket, queue, secret, cb, nil end
-        return queue_loop, body.ticket, queue, secret, cb, nil, interval_time
+        return queue_loop(body.ticket, queue, secret, cb, nil, interval_time)
       elseif 406 == status or 462 == status or 407 == status then
         LAST_VENDOR_AUTH:set("")
         VENDOR_LOGIN:delete()
@@ -1078,8 +1072,7 @@ function M.can_show_user_center()
   local user_info = M.user_info()
   if user_info and user_info.token and string.len(user_info.token) > 0 or usercenter_userinfo and usercenter_userinfo.token and string.len(usercenter_userinfo.token) > 0 then
     local vendor_ret = CM.get_vendor(nil, EV.ABILITY.ACCOUNT)
-    do return CM.can_show_user_center end
-    return CM.can_show_user_center, vendor_ret.vendor_name
+    return CM.can_show_user_center(vendor_ret.vendor_name)
   else
     E.LOG.error(TAG, "not login yet, can_show_user_center return false")
     return false
@@ -1195,8 +1188,7 @@ local function do_login_with_token(server, token, cbid, login_opts)
       local interval_time = body.interval_time
       call_queue_listener("start", queue, body)
       update_current_queue_ticket(cbid, body.ticket)
-      do return queue_loop, body.ticket, queue, secret, login_listener, cbid end
-      return queue_loop, body.ticket, queue, secret, login_listener, cbid, interval_time
+      return queue_loop(body.ticket, queue, secret, login_listener, cbid, interval_time)
     elseif 10421 == status then
       E.LOG.debug(TAG, "do_login_with_token activat-code required")
       local popup_info = {
@@ -1861,13 +1853,11 @@ function M.get_product_list_simple(cb)
     end
   end
   
-  do return M.get_product_list_v2 end
-  return M.get_product_list_v2, cb_wrapper
+  return M.get_product_list_v2(cb_wrapper)
 end
 
 function M.get_product_list_v2(cb)
-  do return M.get_product_list, nil end
-  return M.get_product_list, nil, cb
+  return M.get_product_list(nil, cb)
 end
 
 function M.get_product_list(channel, cb)
@@ -1934,8 +1924,7 @@ function M.get_ejoy_token()
     stack = E.HTTP.encode_uri(debug.traceback())
   }
   ESTAT.stat_action("gangplank_function_get_ejoy_token", "", true, stat_params)
-  do return EJOY_TOKEN.get end
-  return EJOY_TOKEN.get, EJOY_TOKEN, "", true, stat_params
+  return EJOY_TOKEN:get()
 end
 
 function M.get_vendor_auth_info()
@@ -1943,8 +1932,7 @@ function M.get_vendor_auth_info()
     stack = E.HTTP.encode_uri(debug.traceback())
   }
   ESTAT.stat_action("gangplank_function_get_vendor_auth_info", "", true, stat_params)
-  do return VENDOR_LOGIN.get end
-  return VENDOR_LOGIN.get, VENDOR_LOGIN, "", true, stat_params
+  return VENDOR_LOGIN:get()
 end
 
 function M.offline()
@@ -1959,21 +1947,18 @@ M.bind = bind
 M.query = query
 
 function M.user_info()
-  do return end
-  return GDP.USER_INFO.clone, nil
+  return GDP.USER_INFO.clone()
 end
 
 function M.ejoy_token()
-  do return GDP.USER_INFO.get end
-  return GDP.USER_INFO.get, "token"
+  return GDP.USER_INFO.get("token")
 end
 
 function M.user_info_value(key)
   if not key then
     return nil
   end
-  do return GDP.USER_INFO.get end
-  return GDP.USER_INFO.get, key
+  return GDP.USER_INFO.get(key)
 end
 
 function M.async_user_info(cb)
@@ -2100,8 +2085,7 @@ local function pay_listener_modify(listener)
 end
 
 function M.get_global_cdn_config()
-  do return end
-  return EGC.get_global_cdn_config, nil
+  return EGC.get_global_cdn_config()
 end
 
 local function get_cutout_info_from_cc()

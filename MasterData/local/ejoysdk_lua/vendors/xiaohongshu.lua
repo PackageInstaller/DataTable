@@ -32,16 +32,14 @@ local function can_open_xhs()
     E.LOG.debug(TAG, "is_share_support:" .. tostring(is_support))
     return is_support
   elseif E.Sysinfo.os() == "ios" then
-    do return E.Sysinfo.can_open_url end
-    return E.Sysinfo.can_open_url, "xhsdiscover://", E.LOG.debug, TAG, "is_share_support:" .. tostring(is_support), tostring(is_support), is_support
+    return E.Sysinfo.can_open_url("xhsdiscover://")
   else
     return false
   end
 end
 
 function M.is_share_support()
-  do return end
-  return can_open_xhs, nil
+  return can_open_xhs()
 end
 
 function M.share(param, _chunk_data, cb)

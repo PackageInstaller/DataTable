@@ -40,8 +40,7 @@ local function new(host, port)
   sock:listen()
   sock:setblocking(false)
   self.v_sock = sock
-  do return setmetatable, self end
-  return setmetatable, self, mt
+  return setmetatable(self, mt)
 end
 
 function mt:register_handle(type, func)
@@ -52,8 +51,7 @@ end
 local function on_handle(self, type, ...)
   local func = self.v_handle[type]
   if func then
-    do return func, ... end
-    return func, ...
+    return func(...)
   end
 end
 
@@ -74,11 +72,9 @@ end
 function session_mt:__tostring()
   local csock = self.v_csock
   if csock then
-    do return csock.getsockname end
-    return csock.getsockname, csock
+    return csock:getsockname()
   else
-    do return tostring end
-    return tostring, csock
+    return tostring(csock)
   end
 end
 

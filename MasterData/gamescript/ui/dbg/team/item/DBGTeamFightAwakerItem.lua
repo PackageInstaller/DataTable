@@ -49,11 +49,9 @@ function DBGTeamFightAwakerItem:OnBind(binder)
       return
     end
     if awakerData and awakerData.curSkin and awakerData.curSkin ~= cd.DefaultSkinTid then
-      do return AwakerSkinUtils.GetSkinResNum end
-      return AwakerSkinUtils.GetSkinResNum, awakerData.curSkin, nil, nil
+      return AwakerSkinUtils.GetSkinResNum(awakerData.curSkin)
     end
-    do return AwakerDataUtils.GetAwakerResNum, math.abs(awakerData.tid, awakerData.isFakeAwaker) end
-    return AwakerDataUtils.GetAwakerResNum, math.abs(awakerData.tid, awakerData.isFakeAwaker)
+    return AwakerDataUtils.GetAwakerResNum(math.abs(awakerData.tid, awakerData.isFakeAwaker))
   end)
   binder:BindToVisible(self.ui.Image_Add, function()
     local isEmpty = self:IsEmpty()
@@ -62,11 +60,9 @@ function DBGTeamFightAwakerItem:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Add, function()
     if self.model:IsForceAssistStage() and self.model:IsAssistSlot(self.slot) then
-      do return LT.Text end
-      return LT.Text, "Formation_Role_ForceAssist_Recommend", self.slot
+      return LT.Text("Formation_Role_ForceAssist_Recommend")
     end
-    do return LT.Text end
-    return LT.Text, "Formation_Role_Recommend_String", self.slot
+    return LT.Text("Formation_Role_Recommend_String")
   end)
   binder:BindToVisible(self.ui.Group_Ban, function()
     local tid = self:GetAwakerTid()
@@ -95,8 +91,7 @@ function DBGTeamFightAwakerItem:OnBind(binder)
     self:OpenDBGTeamBuildAwakerPanel()
   end)
   binder:BindToVisible(self.ui.Image_Disable, function()
-    do return self.model.IsBanPos, self.model end
-    return self.model.IsBanPos, self.model, self.slot
+    return self.model:IsBanPos(self.slot)
   end)
   self:BindAssistAwaker()
   self:BindAwakerTag()
@@ -150,22 +145,19 @@ function DBGTeamFightAwakerItem:BindAwakerTag()
     return self:GetAwakerTag() ~= nil
   end)
   self.binder:BindToText(self.ui.Text_Default, function()
-    do return self.GetAwakerTag end
-    return self.GetAwakerTag, self
+    return self:GetAwakerTag()
   end)
   self.binder:BindToVisible(self.ui.Image_Preselection, function()
     return self:GetPreChooseTag() ~= nil
   end)
   self.binder:BindToText(self.ui.Text_Preselection, function()
-    do return self.GetPreChooseTag end
-    return self.GetPreChooseTag, self
+    return self:GetPreChooseTag()
   end)
   self.binder:BindToRaw(function(_, presetTag)
     self.binder:SetActive(self.ui.Image_Preset, nil ~= presetTag)
     self.binder:SetText(self.ui.Text_Preset, presetTag)
   end, function()
-    do return self.GetPresetTag end
-    return self.GetPresetTag, self
+    return self:GetPresetTag()
   end)
   self.binder:BindToRaw(function(_, tag, preTag)
     self.binder:SetActive(self.ui.Image_Default, nil ~= tag)
@@ -176,8 +168,7 @@ function DBGTeamFightAwakerItem:BindAwakerTag()
       self.ui.Image_Help.transform.anchoredPosition = CS.UnityEngine.Vector2(61, 355)
     end
   end, function()
-    do return self.GetAwakerTag end
-    return self.GetAwakerTag, self
+    return self:GetAwakerTag()
   end)
 end
 
@@ -190,8 +181,7 @@ function DBGTeamFightAwakerItem:_BindAwakerFavor(binder)
     if not awakerData or not awakerData.tid then
       return false
     end
-    do return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerData.tid end
-    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerData.tid, awakerData
+    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerData.tid, awakerData, self:_IsShowingAssistAwaker())
   end)
 end
 
@@ -207,8 +197,7 @@ function DBGTeamFightAwakerItem:GetAwakerTid()
       return assistAwaker.tid
     end
   end
-  do return self.model.GetTeamAwakerTidBySlot, self.model end
-  return self.model.GetTeamAwakerTidBySlot, self.model, self.slot
+  return self.model:GetTeamAwakerTidBySlot(self.slot)
 end
 
 function DBGTeamFightAwakerItem:GetAwakerAbsTid()
@@ -261,8 +250,7 @@ end
 
 function DBGTeamFightAwakerItem:GetAwakerTag()
   if self.model:IsSlotLevelAjusted(self.slot) or self.model:IsAwakerSkillLevelAjusted(self.slot) or self.model:IsSlotTalentAjusted(self.slot) then
-    do return LT.Text end
-    return LT.Text, "DeepSeaInvasionDefensiveActiviityTips9", self.slot
+    return LT.Text("DeepSeaInvasionDefensiveActiviityTips9")
   end
 end
 
@@ -270,16 +258,14 @@ function DBGTeamFightAwakerItem:GetPresetTag()
   if self.model.stageGroupType == CommonDefine.StageGroupType.DailyChallenge then
     local strongAwakerTidList = DailyChallengeDataUtils.GetStrongAwakers()
     if strongAwakerTidList and table.contains(strongAwakerTidList, self:GetAwakerTid()) then
-      do return LT.Text end
-      return LT.Text, "DailyChallengeAttrBonus", self:GetAwakerTid()
+      return LT.Text("DailyChallengeAttrBonus")
     end
   end
   local specialSlotCfg = TeamAssignDataUtils.GetSpecialSlotCfg(self.model.stageId, self.slot) or {}
   if tonumber(specialSlotCfg.AwakerIndex) then
     local IsOwnedAwaker = specialSlotCfg.IsOwnedAwaker
     if nil == IsOwnedAwaker or IsOwnedAwaker == cd.TeamAssignAwaker.UseConfigData then
-      do return LT.Text end
-      return LT.Text, "SystemPreset", self:GetAwakerTid()
+      return LT.Text("SystemPreset")
     end
   end
   local awakerData = self.model:GetAwakerDataBySlot(self.slot) or {}
@@ -296,12 +282,10 @@ function DBGTeamFightAwakerItem:GetPreChooseTag()
   local awakerData = self:GetAwakerData() or {}
   if awakerData.isFakeAwaker then
     if specialSlotCfg.IsOwnedAwaker == cd.TeamAssignAwaker.SwitchSameAwaker then
-      do return LT.Text end
-      return LT.Text, "SpecialTeamPreset"
+      return LT.Text("SpecialTeamPreset")
     end
     if specialSlotCfg.IsOwnedAwaker == cd.TeamAssignAwaker.Trail then
-      do return LT.Text end
-      return LT.Text, "SpecialTeamTryOut"
+      return LT.Text("SpecialTeamTryOut")
     end
   end
 end
@@ -310,8 +294,7 @@ function DBGTeamFightAwakerItem:_OnBindAwakerBaseInfo(binder)
   binder:BindToText(self.ui.Text_Name_2, System.fn(self, self._GetAwakerShowName))
   binder:BindToText(self.ui.Text_C_Lv_Dissolution, function()
     if self.model:IsSlotLevelAjusted(self.slot) then
-      do return string.color, "Lv." end
-      return string.color, "Lv.", "#5ef2ff"
+      return string.color("Lv.", "#5ef2ff")
     end
     return "Lv."
   end)
@@ -372,8 +355,7 @@ function DBGTeamFightAwakerItem:_OnBindAwakerTalentInfo(binder)
     if self.slot == CommonDefine.TeamAssign.MaxBattleNum and assistAwakerData then
       return assistAwakerData.talents
     end
-    do return self.model.GetAwakerTalents, self.model end
-    return self.model.GetAwakerTalents, self.model, awakerData.tid
+    return self.model:GetAwakerTalents(awakerData.tid)
   end)
   binder:BindEvent(EventMgr.Instance.OnAwakerUpgradeTalent, System.fn(self, self._RefreshAwakerTalent))
 end
@@ -414,8 +396,7 @@ function DBGTeamFightAwakerItem:_BindDBGTeamFightWeaponItem(binder)
         return weaponUid
       end,
       awakerTidFunc = function()
-        do return self.GetAwakerAbsTid end
-        return self.GetAwakerAbsTid, self
+        return self:GetAwakerAbsTid()
       end,
       weaponSlot = weaponSlot,
       teamSlot = self.slot,
@@ -497,8 +478,7 @@ function DBGTeamFightAwakerItem:_GetBoundTrinketDisplayData(pos)
     if 0 == boundUid then
       return nil
     end
-    do return self._GetAssistItemDataByUid, self end
-    return self._GetAssistItemDataByUid, self, boundUid
+    return self:_GetAssistItemDataByUid(boundUid)
   end
   if not self:_CanUseBoundTrinketFallback() then
     return nil
@@ -511,16 +491,14 @@ function DBGTeamFightAwakerItem:_GetBoundTrinketDisplayData(pos)
   if 0 == boundUid then
     return nil
   end
-  do return ItemDataUtils.GetItemByUid end
-  return ItemDataUtils.GetItemByUid, boundUid, boundUid
+  return ItemDataUtils.GetItemByUid(boundUid)
 end
 
 function DBGTeamFightAwakerItem:_HasOverriddenBoundTrinket()
   self:_GetLiveAwakerData()
   if self:_IsShowingAssistAwaker() then
     local assistAwaker = self.model:GetAssistAwaker()
-    do return AwakerTrinketDataUtils.HasBoundTrinketOverriddenByBoundTable, AwakerTrinketDataUtils.GetSnapshotBoundTrinkets(assistAwaker), self:_GetAssistAwakerTrinketData(), self.model:GetAssistItem() end
-    return AwakerTrinketDataUtils.HasBoundTrinketOverriddenByBoundTable, AwakerTrinketDataUtils.GetSnapshotBoundTrinkets(assistAwaker), self:_GetAssistAwakerTrinketData(), self.model:GetAssistItem()
+    return AwakerTrinketDataUtils.HasBoundTrinketOverriddenByBoundTable(AwakerTrinketDataUtils.GetSnapshotBoundTrinkets(assistAwaker), self:_GetAssistAwakerTrinketData(), self.model:GetAssistItem())
   end
   local awakerTid = self:GetAwakerAbsTid()
   local trinketUids = self.model:GetTeamTrinketGroupBySlot(self.slot)
@@ -530,16 +508,14 @@ function DBGTeamFightAwakerItem:_HasOverriddenBoundTrinket()
   if not awakerTid or 0 == awakerTid then
     return false
   end
-  do return AwakerTrinketDataUtils.HasBoundTrinketOverridden, awakerTid end
-  return AwakerTrinketDataUtils.HasBoundTrinketOverridden, awakerTid, trinketUids, self.model:GetAssistItem()
+  return AwakerTrinketDataUtils.HasBoundTrinketOverridden(awakerTid, trinketUids)
 end
 
 function DBGTeamFightAwakerItem:_HasEffectiveBoundTrinket()
   self:_GetLiveAwakerData()
   if self:_IsShowingAssistAwaker() then
     local assistAwaker = self.model:GetAssistAwaker()
-    do return AwakerTrinketDataUtils.IsBoundTrinketEffectiveByBoundTable, AwakerTrinketDataUtils.GetSnapshotBoundTrinkets(assistAwaker), self:_GetAssistAwakerTrinketData(), self.model:GetAssistItem() end
-    return AwakerTrinketDataUtils.IsBoundTrinketEffectiveByBoundTable, AwakerTrinketDataUtils.GetSnapshotBoundTrinkets(assistAwaker), self:_GetAssistAwakerTrinketData(), self.model:GetAssistItem()
+    return AwakerTrinketDataUtils.IsBoundTrinketEffectiveByBoundTable(AwakerTrinketDataUtils.GetSnapshotBoundTrinkets(assistAwaker), self:_GetAssistAwakerTrinketData(), self.model:GetAssistItem())
   end
   local awakerTid = self:GetAwakerAbsTid()
   local trinketUids = self.model:GetTeamTrinketGroupBySlot(self.slot)
@@ -549,18 +525,15 @@ function DBGTeamFightAwakerItem:_HasEffectiveBoundTrinket()
   if not awakerTid or 0 == awakerTid then
     return false
   end
-  do return AwakerTrinketDataUtils.IsBoundTrinketEffective, awakerTid end
-  return AwakerTrinketDataUtils.IsBoundTrinketEffective, awakerTid, trinketUids, self.model:GetAssistItem()
+  return AwakerTrinketDataUtils.IsBoundTrinketEffective(awakerTid, trinketUids)
 end
 
 function DBGTeamFightAwakerItem:_BindBoundTrinketTag()
   self.binder:BindToVisible(self.ui[BOUND_TRINKET_TAG_NODE_NAME], function()
-    do return self._HasEffectiveBoundTrinket end
-    return self._HasEffectiveBoundTrinket, self
+    return self:_HasEffectiveBoundTrinket()
   end)
   self.binder:BindToVisible(self.ui[HAS_BIND_TRINKET_TAG_NODE_NAME], function()
-    do return self._HasOverriddenBoundTrinket end
-    return self._HasOverriddenBoundTrinket, self
+    return self:_HasOverriddenBoundTrinket()
   end)
 end
 
@@ -745,9 +718,9 @@ function DBGTeamFightAwakerItem:_CheckTrinketNotEffect()
   local awakerDataList = {}
   for idx, awakerTid in ipairs(self.model.teamAwakerTids) do
     if idx == self.model.MaxBattleNum and self.model:GetAssistUid() ~= nil then
-      table.insert(awakerDataList, self.model:GetAssistAwaker())
+      awakerDataList[idx] = self.model:GetAssistAwaker()
     else
-      table.insert(awakerDataList, AwakerDataUtils.GetAwakerData(awakerTid))
+      awakerDataList[idx] = AwakerDataUtils.GetAwakerData(awakerTid) or {tid = awakerTid}
     end
   end
   local invalidMap = AwakerTrinketDataUtils.GetInvalidTrinketSuitInfos(awakerDataList, trinketDatas)
@@ -839,8 +812,7 @@ function DBGTeamFightAwakerItem:_GetAwakerSkillLevelDisplay()
     return nil
   end
   local useStageAdjust = not self.model:IsPresetFakeAwakerData(awakerData)
-  do return self.model.GetAwakerSkillLevelDisplay, self.model, awakerData end
-  return self.model.GetAwakerSkillLevelDisplay, self.model, awakerData, useStageAdjust
+  return self.model:GetAwakerSkillLevelDisplay(awakerData, useStageAdjust)
 end
 
 function DBGTeamFightAwakerItem:_GetAwakerMadSkillLevelStr()
@@ -869,8 +841,7 @@ function DBGTeamFightAwakerItem:_GetAwakerShowLevelStr()
   end
   if self.model:IsSlotLevelAjusted(self.slot) then
     local level = self.model:GetAwakerShowLevelBySlot(self.slot)
-    do return string.color, level end
-    return string.color, level, "#5ef2ff"
+    return string.color(level, "#5ef2ff")
   end
   return self.model.teamType ~= CommonDefine.TeamType.Daily and awakerData.level or 1
 end

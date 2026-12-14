@@ -42,8 +42,7 @@ local function GetTextByKeyFromCsv(key)
   if not langDataTable then
     return nil, true
   end
-  do return langDataTable.GetText, langDataTable end
-  return langDataTable.GetText, langDataTable, key
+  return langDataTable:GetText(key)
 end
 
 local function GetTextByKey(key, langCode)
@@ -52,8 +51,7 @@ local function GetTextByKey(key, langCode)
   end
   local currLang = langCode or DataCenter.gameData.CurrTextLanguage
   if isUseLangCsv and "JP" == currLang and LangDataTableMgr and LangDataTableMgr.Instance.IsValid then
-    do return GetTextByKeyFromCsv end
-    return GetTextByKeyFromCsv, key, nil, nil, nil, nil, nil, nil
+    return GetTextByKeyFromCsv(key)
   end
   if "CN" == currLang then
     return nil, true
@@ -111,16 +109,14 @@ function LangTable.Text(configStr, _, langCode)
   end
   local key, content = LangTable.ParseTextCfg(configStr)
   if not langCode and (not key or IsOriginLang()) then
-    do return ReturnLangText, content end
-    return ReturnLangText, content, key, nil, nil, nil, nil
+    return ReturnLangText(content, key)
   end
   local text, noTranlate = GetTextByKey(key, langCode)
   if noTranlate and ApplicationUtils.IsEditor() and StrUtils.IsContainChinese(content) then
     Logger.Error("检测到未翻译文本:" .. content)
   end
   if text then
-    do return ReturnLangText, text end
-    return ReturnLangText, text, key, nil, nil
+    return ReturnLangText(text, key)
   end
   local currLang = langCode or DataCenter.gameData.CurrTextLanguage
   if isUseLangCsv and "JP" == currLang and LangDataTableMgr and LangDataTableMgr.Instance.IsValid then
@@ -129,8 +125,7 @@ function LangTable.Text(configStr, _, langCode)
       return ReturnLangText(cxt_lang, key), key
     end
   end
-  do return ReturnLangText, content end
-  return ReturnLangText, content, key, key
+  return ReturnLangText(content, key)
 end
 
 function LangTable.Textf(configStr, ...)
@@ -308,6 +303,74 @@ function LangTable.ShowOrigText()
   LangTable.RecordTextGo = LangTable._RecordTextGo
 end
 
+function LangTable.GetRecordedLangKey(data)
+  if not data or not data.text then
+    return
+  end
+  local idAndTimeList = TextIdAndTimeMap[data.text]
+  if not idAndTimeList or #idAndTimeList <= 0 then
+    return
+  end
+  if 1 == #idAndTimeList then
+    return idAndTimeList[1].key
+  end
+  local textTime = data.time
+  local bestKey
+  local bestDelta = math.huge
+  for _, v in ipairs(idAndTimeList) do
+    local delta = math.abs(textTime - v.time)
+    if bestDelta > delta then
+      bestDelta = delta
+      bestKey = v.key
+    end
+  end
+  return bestKey or idAndTimeList[1].key
+end
+
+function LangTable.BuildRefreshConfigStr(key, fallbackText)
+  if not key or "" == key then
+    return
+  end
+  fallbackText = fallbackText or ""
+  if DT.LanguageConfig[key] and DT.LanguageConfig[key].CN then
+    return DT.LanguageConfig[key].CN
+  end
+  local langCfgId = string.match(key, "^LanguageConfig_(.+)_CN$")
+  if langCfgId and DT.LanguageConfig[langCfgId] and DT.LanguageConfig[langCfgId].CN then
+    return DT.LanguageConfig[langCfgId].CN
+  end
+  if DT.PanelText and DT.PanelText[key] and DT.PanelText[key].Content then
+    return DT.PanelText[key].Content
+  end
+  if string.contains(key, "|") then
+    return key
+  end
+  return key .. "|" .. fallbackText
+end
+
+function LangTable.RefreshRecordedTextsForCurrLang()
+  if not ApplicationUtils.is_editor_mode() and not ApplicationUtils.IsWindows() then
+    return
+  end
+  if not LangTable._binder then
+    LangTable._binder = Binder.new()
+  end
+  
+  function LangTable.RecordTextGo()
+  end
+  
+  for textGo, data in pairs(TextGameObjAndTimeMap) do
+    if not IsNil(textGo) then
+      local key = LangTable.GetRecordedLangKey(data)
+      local configStr = LangTable.BuildRefreshConfigStr(key, data.text)
+      if configStr then
+        LangTable._binder:SetText(textGo, configStr, table.unpack(data.params or {}))
+      end
+    end
+  end
+  LangTable.RecordTextGo = LangTable._RecordTextGo
+end
+
 function LangTable.TextEn(key)
   if not DT.LanguageConfig[key] then
     return key
@@ -326,8 +389,7 @@ function LangTable.ReplaceUnicodeSpace(content)
   end
   local startIndex, endIndex = string.find(content, "<.->", 1)
   if not startIndex or not endIndex then
-    do return string.gsub, content, " " end
-    return string.gsub, content, " ", " ", nil, nil, nil, nil
+    return string.gsub(content, " ", " ")
   end
   local beginIndex = 1
   local stringList = {}
@@ -388,8 +450,7 @@ function LangTable.ReplaceSpecialChineseChar(content)
   if not func then
     return content
   end
-  do return func end
-  return func, content
+  return func(content)
 end
 
 function LangTable.IsEndofWithChinesePeriod()

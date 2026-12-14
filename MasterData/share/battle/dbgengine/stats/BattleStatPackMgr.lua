@@ -114,20 +114,17 @@ function BattleStatPackMgr:LogBattleStatPackHierarchy()
     if 1 == awakerTid then
       local player = battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
       if player then
-        do return player.GetBattleLogName end
-        return player.GetBattleLogName, player, nil, nil
+        return player:GetBattleLogName()
       end
       return "玩家"
     end
     local awaker = battleEngine.roleMgr:GetAwakerByTid(awakerTid, bc.BattleCamp.Camp1)
     if awaker then
-      do return awaker.GetBattleLogName end
-      return awaker.GetBattleLogName, awaker, bc.BattleCamp.Camp1, nil
+      return awaker:GetBattleLogName()
     end
     local cfg = battleEngine.battleDT.AwakerConfig and battleEngine.battleDT.AwakerConfig[awakerTid]
     if cfg and cfg.CnID then
-      do return tostring end
-      return tostring, cfg.CnID, nil
+      return tostring(cfg.CnID)
     end
     return "唤醒体tid=" .. tostring(awakerTid)
   end

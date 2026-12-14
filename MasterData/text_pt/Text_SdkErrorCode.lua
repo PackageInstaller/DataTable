@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_SdkErrorCode = readonly({
   SdkErrorCode_67975_Content = {
-    Text = "Erro de leitura/gravação do arquivo. Por favor, tente reiniciar o jogo ou reparar o cliente."
+    Text = "Exceção na leitura/escrita de arquivos, por favor, tente reiniciar o jogo ou repare o cliente"
   },
   SdkErrorCode_67988_Content = {
     Text = "Conexão de rede anormal, por favor, tente reiniciar o jogo ou verificar a rede"
@@ -33,7 +33,7 @@ local Text_SdkErrorCode = readonly({
     Text = "Exceção no download do arquivo, verifique o espaço disponível no dispositivo"
   },
   SdkErrorCode_68023_Content = {
-    Text = "Conexão de rede ruim. Verifique sua rede e tente novamente."
+    Text = "Conexão de rede instável, por favor verifique a conexão e tente novamente"
   },
   SdkErrorCode_68024_Content = {
     Text = "Sem conexão com a rede, por favor, verifique a conexão e tente novamente"
@@ -42,16 +42,16 @@ local Text_SdkErrorCode = readonly({
     Text = "Sem conexão com a rede, por favor, verifique a conexão e tente novamente"
   },
   SdkErrorCode_68033_Content = {
-    Text = "Erro de leitura/gravação do arquivo. Por favor, tente reiniciar o jogo."
+    Text = "Exceção na leitura/escrita do arquivo, por favor, tente reiniciar o jogo"
   },
   SdkErrorCode_68035_Content = {
-    Text = "Erro de leitura/gravação do arquivo. Por favor, tente reiniciar o jogo."
+    Text = "Exceção na leitura/escrita do arquivo, por favor, tente reiniciar o jogo"
   },
   SdkErrorCode_68037_Content = {
-    Text = "Se o jogo chamar a interface de aquisição múltiplas vezes em um curto período, há uma certa probabilidade de obter um dos ejoy_tokens inválidos (os 16 tokens se sobreporão). Tentar entrar no servidor do jogo com tal token resultará em um erro 401."
+    Text = "O jogo chama várias vezes a interface \"acquire\" em um curto período de tempo, e com certa probabilidade pode obter um dos tokens ejoy_token inválidos (entre 16 tokens que se sobrescrevem), o que resulta em um erro 401 ao usá-lo para logar no servidor do jogo."
   },
   SdkErrorCode_68058_Content = {
-    Text = "Erro de leitura/gravação do arquivo. Por favor, tente reiniciar o jogo ou verificar as permissões do aplicativo."
+    Text = "Exceção na leitura/escrita de arquivos, por favor, tente reiniciar o jogo ou verifique as permissões do aplicativo"
   },
   SdkErrorCode_68060_Content = {
     Text = "Conexão de rede anormal, por favor, tente reiniciar o jogo ou verificar a rede"
@@ -90,10 +90,10 @@ local Text_SdkErrorCode = readonly({
     Text = "Conexão de rede anormal, por favor, tente reiniciar o jogo ou verificar a rede"
   },
   SdkErrorCode_68073_Content = {
-    Text = "Erro de leitura/gravação do arquivo. Por favor, tente reiniciar o jogo."
+    Text = "Exceção na leitura/escrita do arquivo, por favor, tente reiniciar o jogo"
   },
   SdkErrorCode_68077_Content = {
-    Text = "Erro de leitura de cache. Por favor, tente reiniciar o jogo."
+    Text = "Exceção na leitura do cache. Por favor, tente reiniciar o jogo."
   },
   SdkErrorCode_68078_Content = {
     Text = "Conexão de rede anormal, por favor, tente reiniciar o jogo ou verificar a rede"
@@ -132,10 +132,10 @@ local Text_SdkErrorCode = readonly({
     Text = "Conexão de rede anormal, por favor, tente reiniciar o jogo ou verificar a rede"
   },
   SdkErrorCode_68119_Content = {
-    Text = "Erro de leitura/gravação do arquivo. Por favor, tente reiniciar o jogo."
+    Text = "Exceção na leitura/escrita do arquivo, por favor, tente reiniciar o jogo"
   },
   SdkErrorCode_68120_Content = {
-    Text = "Erro de leitura/gravação do arquivo. Por favor, tente reiniciar o jogo."
+    Text = "Exceção na leitura/escrita do arquivo, por favor, tente reiniciar o jogo"
   },
   SdkErrorCode_68121_Content = {
     Text = "Conexão de rede anormal, por favor, tente reiniciar o jogo ou verificar a rede"
@@ -147,25 +147,25 @@ local Text_SdkErrorCode = readonly({
     Text = "Conexão de rede anormal, por favor, tente reiniciar o jogo ou verificar a rede"
   },
   SdkErrorCode_68158_Content = {
-    Text = "Rede ocupada. Por favor, tente novamente mais tarde."
+    Text = "Rede ocupada. Tente novamente mais tarde."
   },
   SdkErrorCode_68159_Content = {
     Text = "Exceção no download do arquivo, verifique o espaço disponível no dispositivo"
   },
   SdkErrorCode_68170_Content = {
-    Text = "Rede ocupada. Por favor, tente novamente mais tarde."
+    Text = "Rede ocupada. Tente novamente mais tarde."
   },
   SdkErrorCode_68173_Content = {
-    Text = "Rede ocupada. Por favor, tente novamente mais tarde."
+    Text = "Rede ocupada. Tente novamente mais tarde."
   },
   SdkErrorCode_68174_Content = {
-    Text = "Rede ocupada. Por favor, tente novamente mais tarde."
+    Text = "Rede ocupada. Tente novamente mais tarde."
   },
   SdkErrorCode_68175_Content = {
-    Text = "Rede ocupada. Por favor, tente novamente mais tarde."
+    Text = "Rede ocupada. Tente novamente mais tarde."
   },
   SdkErrorCode_68176_Content = {
-    Text = "Sem conexão de rede. Por favor, verifique sua rede."
+    Text = "Sem conexão com a rede, por favor, verifique sua conexão"
   },
   SdkErrorCode_68189_Content = {
     Text = "Conexão de rede anormal, por favor, tente reiniciar o jogo ou verificar a rede"
@@ -180,43 +180,43 @@ local Text_SdkErrorCode = readonly({
     Text = "Conexão interrompida, por favor, verifique a rede"
   },
   SdkErrorCode_68202_Content = {
-    Text = "Erro de rede. Verifique sua rede."
+    Text = "Erro de rede, por favor, verifique a conexão"
   },
   SdkErrorCode_68205_Content = {
     Text = "Conexão interrompida, por favor, verifique a rede"
   },
   SdkErrorCode_68207_Content = {
-    Text = "Conexão de rede interrompida. Verifique sua rede."
+    Text = "Conexão de rede interrompida, por favor, verifique a conexão"
   },
   SdkErrorCode_68210_Content = {
-    Text = "Erro de rede. Verifique sua rede."
+    Text = "Erro de rede, por favor, verifique a conexão"
   },
   SdkErrorCode_68235_Content = {
-    Text = "Conexão de rede ruim. Verifique sua rede e tente novamente."
+    Text = "Conexão de rede instável, por favor verifique a conexão e tente novamente"
   },
   SdkErrorCode_68236_Content = {
     Text = "Sem conexão com a rede, por favor, verifique a conexão e tente novamente"
   },
   SdkErrorCode_68241_Content = {
-    Text = "Conexão de rede ruim. Verifique sua rede e tente novamente."
+    Text = "Conexão de rede instável, por favor verifique a conexão e tente novamente"
   },
   SdkErrorCode_68245_Content = {
     Text = "Erro de conexão de rede. Verifique sua rede e tente novamente."
   },
   SdkErrorCode_68246_Content = {
-    Text = "Conexão de rede ruim. Verifique sua rede e tente novamente."
+    Text = "Conexão de rede instável, por favor verifique a conexão e tente novamente"
   },
   SdkErrorCode_68248_Content = {
-    Text = "Rede ocupada. Por favor, tente novamente mais tarde."
+    Text = "Rede ocupada. Tente novamente mais tarde."
   },
   SdkErrorCode_68250_Content = {
     Text = "Exceção no download do arquivo, verifique o espaço disponível no dispositivo"
   },
   SdkErrorCode_68252_Content = {
-    Text = "Erro ao baixar o arquivo. Por favor, reinicie o jogo ou repare o cliente."
+    Text = "Exceção no download do arquivo, reinicie o jogo ou repare o cliente"
   },
   SdkErrorCode_68261_Content = {
-    Text = "Erro de leitura/gravação do arquivo. Por favor, tente reiniciar o jogo."
+    Text = "Exceção na leitura/escrita do arquivo, por favor, tente reiniciar o jogo"
   },
   SdkErrorCode_68268_Content = {
     Text = "Conexão de rede instável, por favor verifique a conexão ou reinicie o jogo e tente novamente"
@@ -225,7 +225,7 @@ local Text_SdkErrorCode = readonly({
     Text = "Conexão de rede instável, por favor verifique a conexão ou reinicie o jogo e tente novamente"
   },
   SdkErrorCode_68278_Content = {
-    Text = "Erro de leitura/gravação do arquivo. Por favor, tente reiniciar o jogo ou reparar o cliente."
+    Text = "Exceção na leitura/escrita de arquivos, por favor, tente reiniciar o jogo ou repare o cliente"
   }
 })
 return Text_SdkErrorCode

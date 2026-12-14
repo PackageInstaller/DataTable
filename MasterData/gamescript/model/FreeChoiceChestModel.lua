@@ -65,8 +65,7 @@ local function createState(chestItemTid)
   if state.isAwakerChest then
     state.itemInfos = createItemInfos(dropId, function(dropItemCfg)
       local awakerTid = dropItemCfg.SpParam[1]
-      do return AwakerDataUtils.HasOwnedAwaker end
-      return AwakerDataUtils.HasOwnedAwaker, awakerTid
+      return AwakerDataUtils.HasOwnedAwaker(awakerTid)
     end, createAwakerInfo)
     table.sort(state.itemInfos, function(a, b)
       if not a.alreadyOwned and b.alreadyOwned then
@@ -85,8 +84,7 @@ local function createState(chestItemTid)
     end)
   elseif state.isWeaponChest then
     state.itemInfos = createItemInfos(dropId, function(dropItemCfg)
-      do return ItemDataUtils.GetItemByTid end
-      return ItemDataUtils.GetItemByTid, dropItemCfg.ID
+      return ItemDataUtils.GetItemByTid(dropItemCfg.ID)
     end, createWeaponInfo)
     table.sort(state.itemInfos, function(a, b)
       if not a.alreadyOwned and b.alreadyOwned then

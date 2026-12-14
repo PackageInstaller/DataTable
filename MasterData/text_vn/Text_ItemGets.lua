@@ -380,9 +380,6 @@ local Text_ItemGets = readonly({
   ItemGets_146380_Desc = {
     Text = "Chương Sao Bình thường 6-6"
   },
-  ItemGets_146982_Desc = {
-    Text = "Hoàn thành duy thức tiềm hành - Văn bản tạm thời"
-  },
   ItemGets_147550_Desc = {
     Text = "Hoàn thành duy thức tiềm hành - Văn bản tạm thời"
   },
@@ -391,6 +388,69 @@ local Text_ItemGets = readonly({
   },
   ItemGets_147803_Desc = {
     Text = "Phân giải \"Mảnh vỡ hồi tưởng linh hồn\""
+  },
+  ItemGets_148891_Desc = {
+    Text = "Vượt ải Tiềm Du Ý Thức - Năm Ngày Năm Đêm"
+  },
+  ItemGets_151451_Desc = {
+    Text = "Chương Sao Bình thường 7-2"
+  },
+  ItemGets_151452_Desc = {
+    Text = "Chương Sao Bình thường 7-6"
+  },
+  ItemGets_151453_Desc = {
+    Text = "Chương Sao Bình thường 7-12"
+  },
+  ItemGets_151454_Desc = {
+    Text = "Chương Sao Bình thường 7-13"
+  },
+  ItemGets_151455_Desc = {
+    Text = "Chương Sao Bình thường 7-7"
+  },
+  ItemGets_151456_Desc = {
+    Text = "Chương Sao Bình thường 7-9"
+  },
+  ItemGets_151457_Desc = {
+    Text = "Chương Sao Bình thường 7-17"
+  },
+  ItemGets_151458_Desc = {
+    Text = "Lần đầu vượt ải chính tuyến-Chương Sao Chương 7"
+  },
+  ItemGets_151459_Desc = {
+    Text = "Chương Sao Bình thường 7-5"
+  },
+  ItemGets_151460_Desc = {
+    Text = "Chương Sao Bình thường 7-14"
+  },
+  ItemGets_151461_Desc = {
+    Text = "Chương Sao Bình thường 7-16"
+  },
+  ItemGets_151462_Desc = {
+    Text = "Chương Sao Bình thường 7-10"
+  },
+  ItemGets_151463_Desc = {
+    Text = "Chương Sao Bình thường 7-8"
+  },
+  ItemGets_151464_Desc = {
+    Text = "Chương Sao Bình thường 7-3"
+  },
+  ItemGets_151465_Desc = {
+    Text = "Chương Sao Bình thường 7-15"
+  },
+  ItemGets_151466_Desc = {
+    Text = "Chương Sao Bình thường 7-4"
+  },
+  ItemGets_151467_Desc = {
+    Text = "Chương Sao Bình thường 7-11"
+  },
+  ItemGets_151468_Desc = {
+    Text = "Chương Sao Bình thường 7-1"
+  },
+  ItemGets_151853_Desc = {
+    Text = "Hoàn thành Lặn sâu Ý thức - Nhật Ký của Công Chúa"
+  },
+  ItemGets_154062_Desc = {
+    Text = "Liên kết tài khoản Discord"
   },
   ItemGets_17853_Desc = {
     Text = "Tìm kiếm phiếu vàng"

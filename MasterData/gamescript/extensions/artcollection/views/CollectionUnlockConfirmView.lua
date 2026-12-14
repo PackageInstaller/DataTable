@@ -83,8 +83,7 @@ function CollectionUnlockConfirmView:_RefreshConfirmTipsInfo()
 end
 
 function CollectionUnlockConfirmView:_GetCostInfo()
-  do return table.unpack end
-  return table.unpack, self.costItems or {}
+  return table.unpack(self.costItems or {})
 end
 
 function CollectionUnlockConfirmView:_CheckCurrencyEnough()

@@ -28,8 +28,7 @@ function ActivityWeaponOptionalComp:OnBind(binder)
     self.ui.Text_ReceiveCount:SetActive(num > 0)
     binder:SetText(self.ui.Text_ReceiveCount, num)
   end, function()
-    do return self._GetCanReceiveNum end
-    return self._GetCanReceiveNum, self
+    return self:_GetCanReceiveNum()
   end)
   binder:BindZ1Button(self.ui.Btn_Invite, System.fn(self, self._OnClickInvite), function()
     local num = self:_GetCanReceiveNum()
@@ -40,18 +39,15 @@ function ActivityWeaponOptionalComp:OnBind(binder)
   end, function()
     local num = self:_GetCanReceiveNum()
     if self:_IsWeaponReceived(self.selectItemTid) or 0 == num then
-      do return LT.Text end
-      return LT.Text, "TextAlreadyReceived", self.selectItemTid
+      return LT.Text("TextAlreadyReceived")
     end
-    do return LT.Text end
-    return LT.Text, "InviteWeapon", self.selectItemTid
+    return LT.Text("InviteWeapon")
   end)
   binder:BindToRaw(function(_, num)
     self.ui.Btn_Invite:SetActive(num > 0)
     self.ui.Group_Received:SetActive(num <= 0)
   end, function()
-    do return self._GetCanReceiveNum end
-    return self._GetCanReceiveNum, self
+    return self:_GetCanReceiveNum()
   end)
   binder:BindButtonClick(self.ui.UI_Summon_Btn_Jump, function()
     ItemDataUtils.ShowItemDetailTips(binder, self.ui.UI_Summon_Btn_Jump, nil, self.selectItemTid)
@@ -132,8 +128,7 @@ function ActivityWeaponOptionalComp:_IsWeaponReceived(weaponItemTid)
   if not (self.activityData and self.activityData.base) or not self.activityData.selectedReward then
     return true
   end
-  do return table.contains, self.activityData.selectedReward end
-  return table.contains, self.activityData.selectedReward, weaponItemTid
+  return table.contains(self.activityData.selectedReward, weaponItemTid)
 end
 
 function ActivityWeaponOptionalComp:_GetCanReceiveNum()

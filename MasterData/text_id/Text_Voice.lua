@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Voice = readonly({
   Voice_100335_AwakerVoiceContent = {
-    Text = "Penjaga, kapan aku bisa mengunjungi kuburan di akademi? Jiwa-jiwa agung yang terbaring di sana pasti bisa memberiku inspirasi yang luar biasa! Jangan khawatir, aku berjanji tidak akan lagi menggali mayat-mayat itu untuk melihatnya dari dekat..."
+    Text = "Penjaga, bolehkah aku tahu kapan aku bisa mengunjungi pemakaman akademi? Jiwa-jiwa agung yang terkubur di sana pasti bisa memberiku inspirasi yang luar biasa! Tenang saja, aku berjanji tidak akan menggali mayat-mayat itu lagi untuk dilihat dari dekat..."
   },
   Voice_100335_AwakerVoiceTitle = {
     Text = "Bicara Santai: Tentang Model"
@@ -3036,7 +3036,7 @@ Pokoknya, sebagai hadiah karena sudah mengucapkan kata-kata tulus, bolehkah Cara
     Text = "Mencerahkan level 7 untuk membuka"
   },
   Voice_149684_AwakerVoiceContent = {
-    Text = "Terima kasih atas persembahan para umat! Ibu Peri yang penuh pengertian ini akan memahatkan patung emas murni untukmu di dalam kuil. Aduh, demi patung ini bisa menampilkan postur tubuhmu yang dingin nan indah itu, masih perlu mencari bahan yang lebih baik lagi~"
+    Text = "Terima kasih atas persembahan para pengikut setia! Ibu Baptis yang penuh pengertian akan membuatkan patung emas murni untukmu juga di dalam kuil. Aduh, demi patung ini dapat menampilkan perawakanmu yang dingin dan anggun, masih harus mencari lebih banyak lagi nih~"
   },
   Voice_149684_AwakerVoiceTitle = {
     Text = "Mencerahkan·Membangun"
@@ -3197,6 +3197,559 @@ Pokoknya, sebagai hadiah karena sudah mengucapkan kata-kata tulus, bolehkah Cara
   Voice_150104_UnlockDesc = {
     Text = "Setelah mendapatkan Pembangun \"Ogier\", akan terbuka."
   },
+  Voice_150442_AwakerVoiceContent = {
+    Text = "Biar aku yang melindungi."
+  },
+  Voice_150442_AwakerVoiceTitle = {
+    Text = "Pertahanan·Dua"
+  },
+  Voice_150443_AwakerVoiceContent = {
+    Text = "Sangat mirip dengan kekuatan yang melilit tubuhku, bahkan jauh lebih jahat. Apakah ini sosok yang Anda hadapi?"
+  },
+  Voice_150443_AwakerVoiceTitle = {
+    Text = "Obrolan Santai · Tentang Krisis"
+  },
+  Voice_150444_AwakerVoiceContent = {
+    Text = "Aku sangat paham, kehancuran yang telah terjadi tak akan pernah bisa dipulihkan. Penebusan dosa yang konon ada itu tak lebih dari sekadar menghibur diri sendiri, tetapi meski begitu… Tunggu, jangan usap kepalaku, Tuanku."
+  },
+  Voice_150444_AwakerVoiceTitle = {
+    Text = "Affiniti·Empat"
+  },
+  Voice_150444_UnlockDesc = {
+    Text = "Affiniti level 8 tercapai untuk membuka"
+  },
+  Voice_150445_AwakerVoiceContent = {
+    Text = "Sesuatu yang tak berbentuk dapat menjelma menjadi segalanya."
+  },
+  Voice_150445_AwakerVoiceTitle = {Text = "Rouse"},
+  Voice_150446_AwakerVoiceContent = {
+    Text = "Kemenangan yang sudah sewajarnya."
+  },
+  Voice_150446_AwakerVoiceTitle = {
+    Text = "Penyelidikan berhasil"
+  },
+  Voice_150448_AwakerVoiceContent = {
+    Text = "Hanya sebatas ini."
+  },
+  Voice_150448_AwakerVoiceTitle = {
+    Text = "Serangan·Satu"
+  },
+  Voice_150449_AwakerVoiceContent = {
+    Text = "Aku gagal… melindungi mereka… lagi…"
+  },
+  Voice_150449_AwakerVoiceTitle = {
+    Text = "Penyelidikan dihentikan"
+  },
+  Voice_150450_AwakerVoiceContent = {
+    Text = "Dia masih berbisik di telingaku, mendesakku untuk mengarahkan ujung tombak kepada orang-orang tak bersalah… Tak apa, berkat kepercayaan Anda, aku yakin bisa bertahan melawannya."
+  },
+  Voice_150450_AwakerVoiceTitle = {
+    Text = "Mencerahkan·Membangun"
+  },
+  Voice_150450_UnlockDesc = {
+    Text = "Mencerahkan level mencapai 11 untuk membuka"
+  },
+  Voice_150451_AwakerVoiceContent = {
+    Text = "Kekuatan tanpa wujud itu bergolak… lebih sulit dikendalikan daripada yang kubayangkan."
+  },
+  Voice_150451_AwakerVoiceTitle = {
+    Text = "Mencerahkan·Melihat Jauh"
+  },
+  Voice_150451_UnlockDesc = {
+    Text = "Mencerahkan level 1 untuk membuka"
+  },
+  Voice_150452_AwakerVoiceContent = {
+    Text = "Tetaplah di belakangku."
+  },
+  Voice_150452_AwakerVoiceTitle = {
+    Text = "Penyelidikan dimulai"
+  },
+  Voice_150453_AwakerVoiceContent = {
+    Text = "Aku membenci orang yang lemah dan tak berguna, yang tak teguh pendirian, yang menyakiti orang tak bersalah…… Ya, dulu akulah orang seperti itu. Aku sangat membenci diriku yang telah melakukan begitu banyak kejahatan."
+  },
+  Voice_150453_AwakerVoiceTitle = {
+    Text = "Ngobrol Santai · Hal yang Dibenci"
+  },
+  Voice_150454_AwakerVoiceContent = {
+    Text = "Jangan harap bisa mendekat."
+  },
+  Voice_150454_AwakerVoiceTitle = {
+    Text = "Skill · Satu · Arus Bawah Satu"
+  },
+  Voice_150455_AwakerVoiceContent = {
+    Text = "Jangan sentuh aku! …Tidak, maaf. Aku hanya khawatir akan melukaimu."
+  },
+  Voice_150455_AwakerVoiceTitle = {
+    Text = "Ngobrol Santai·Sentuh"
+  },
+  Voice_150456_AwakerVoiceContent = {
+    Text = "Aku tahu, hanya mereka yang berkeyakinan teguh yang mampu mengendalikan kekuatan mengerikan ini, dan di lubuk kesadaranku, aku telah bertarung sengit melawan-Nya cukup lama."
+  },
+  Voice_150456_AwakerVoiceTitle = {
+    Text = "Mencerahkan·Pemikiran Mendalam"
+  },
+  Voice_150456_UnlockDesc = {
+    Text = "Mencerahkan level 3 terbuka"
+  },
+  Voice_150457_AwakerVoiceContent = {
+    Text = "Meskipun kemampuannya lemah, dia selalu memendam harapan yang naif, tetapi dia begitu murni dan bersih. Kupikir, itulah sosok yang seharusnya menjadi seorang \"ksatria\", dan aku sudah tidak punya kesempatan lagi untuk menjadi orang seperti itu."
+  },
+  Voice_150457_AwakerVoiceTitle = {
+    Text = "Obrolan: Tentang Ogier"
+  },
+  Voice_150457_UnlockDesc = {
+    Text = "Setelah mendapatkan Pembangun \"Ogier\", akan terbuka."
+  },
+  Voice_150458_AwakerVoiceContent = {
+    Text = "Lenyap… tanpa wujud!"
+  },
+  Voice_150458_AwakerVoiceTitle = {
+    Text = "Keterampilan·Dua"
+  },
+  Voice_150459_AwakerVoiceContent = {Text = "Musnahlah."},
+  Voice_150459_AwakerVoiceTitle = {
+    Text = "Pukulan·Satu"
+  },
+  Voice_150460_AwakerVoiceContent = {
+    Text = "Kegelisahan-Nya tampaknya jauh berkurang. Apa mungkin… karena kehadiran Anda?"
+  },
+  Voice_150460_AwakerVoiceTitle = {
+    Text = "Mencerahkan·Pemahaman"
+  },
+  Voice_150460_UnlockDesc = {
+    Text = "Mencerahkan level 7 untuk membuka"
+  },
+  Voice_150461_AwakerVoiceContent = {
+    Text = "Apakah ada perintah? Jika tidak ada apa-apa, aku akan pergi berpatroli sendiri."
+  },
+  Voice_150461_AwakerVoiceTitle = {
+    Text = "Affiniti·Satu"
+  },
+  Voice_150461_UnlockDesc = {
+    Text = "Affiniti level 2 tercapai untuk membuka"
+  },
+  Voice_150462_AwakerVoiceContent = {
+    Text = "Asap dapur saat senja, padang rumput sehabis hujan, wajah-wajah bahagia orang-orang…… Semuanya melambangkan kedamaian, dan itulah yang kucintai. Aku akan mengorbankan segalanya demi melindunginya."
+  },
+  Voice_150462_AwakerVoiceTitle = {
+    Text = "Ngobrol Santai · Hal yang Disukai"
+  },
+  Voice_150463_AwakerVoiceContent = {
+    Text = "Aku bisa merasakan kekuatan di dalam tubuhku menjadi lebih dahsyat dari sebelumnya, tetapi aku tak lagi mendengar suara yang menyiksaku itu. Pasti karena Anda selalu berada di sisiku dan terus menyemangatiku, sehingga tekadku mampu melawannya.\n…Terima kasih, Tuanku."
+  },
+  Voice_150463_AwakerVoiceTitle = {
+    Text = "Mencerahkan·Mekar"
+  },
+  Voice_150463_UnlockDesc = {
+    Text = "Mencerahkan level 15 untuk membuka"
+  },
+  Voice_150464_AwakerVoiceContent = {
+    Text = "Anda penasaran dengan lumpur hitam di tubuhku?\nDia adalah sumber kekuatanku sekaligus awal dari keputusasaan. Meski berisik, bentuknya bebas dan cukup praktis dalam pertempuran. Aku biasa mengubahnya menjadi tombak dan perisai, karena dahulu ada seseorang yang dengan saksama mengajariku menggunakan kedua senjata itu… Apa? Anda ingin menyentuhnya? Tidak boleh, itu berbahaya."
+  },
+  Voice_150464_AwakerVoiceTitle = {
+    Text = "Affiniti·Dua"
+  },
+  Voice_150464_UnlockDesc = {
+    Text = "Affiniti level 4 tercapai untuk membuka"
+  },
+  Voice_150465_AwakerVoiceContent = {
+    Text = "Mythag…… seperti negeri yang indah dan damai. Dulu aku juga pernah memiliki rumah seperti itu, tapi kini bahkan catatannya pun sudah tak tersisa."
+  },
+  Voice_150465_AwakerVoiceTitle = {
+    Text = "Obrolan Santai·Tentang Mythag"
+  },
+  Voice_150466_AwakerVoiceContent = {
+    Text = "Jika tidak keberatan, bisakah Anda menceritakan beberapa pengalaman Anda sebagai Penjaga? Tidak, aku bukan ingin sekadar mendengarkan cerita, melainkan berharap bisa belajar darinya. Bagaimanapun juga, dalam hal \"melindungi\", Anda adalah seniorku yang tak terbantahkan."
+  },
+  Voice_150466_AwakerVoiceTitle = {
+    Text = "Affiniti·Tiga"
+  },
+  Voice_150466_UnlockDesc = {
+    Text = "Affiniti level 6 tercapai untuk membuka"
+  },
+  Voice_150467_AwakerVoiceContent = {
+    Text = "Aku tidak pernah berharap masih bisa melindungi siapa pun, apalagi berangan-angan suatu hari nanti bisa menebus dosaku, tetapi Anda telah memberiku kemungkinan itu. Bisa dibilang, bagi \"Ogier\", Anda adalah makna dari keberadaanku yang sekarang."
+  },
+  Voice_150467_AwakerVoiceTitle = {
+    Text = "Ngobrol Santai · Tentang Penjaga"
+  },
+  Voice_150468_AwakerVoiceContent = {
+    Text = "Diam! …Maaf, seiring meningkatnya kekuatanku, iblis itu pun semakin aktif."
+  },
+  Voice_150468_AwakerVoiceTitle = {
+    Text = "Mendapatkan Peningkatan·Dua"
+  },
+  Voice_150469_AwakerVoiceContent = {
+    Text = "Wahai lumpur, berdirilah tegak di sini dalam wujud benteng pertahanan!"
+  },
+  Voice_150469_AwakerVoiceTitle = {
+    Text = "Muliakan Ekstrem"
+  },
+  Voice_150470_AwakerVoiceContent = {
+    Text = "Tidak apa-apa."
+  },
+  Voice_150470_AwakerVoiceTitle = {
+    Text = "Serangan·Dua"
+  },
+  Voice_150471_AwakerVoiceContent = {
+    Text = "Kehormatan, keadilan, kesetiaan… segala hal yang layak disebut kebajikan, semuanya mati di tanganku sendiri. Yang Anda panggil ke sini bukanlah kesatria berhati terang, melainkan pendosa tak berguna. Meski begitu, aku akan berusaha sekuat tenaga melindungi Anda dengan tubuh yang tersisa ini. Silakan beri perintah—jika Anda masih memercayaiku."
+  },
+  Voice_150471_AwakerVoiceTitle = {Text = "Awaken"},
+  Voice_150472_AwakerVoiceContent = {Text = "Hmph……"},
+  Voice_150472_AwakerVoiceTitle = {
+    Text = "Pertahanan·Satu"
+  },
+  Voice_150473_AwakerVoiceContent = {
+    Text = "Anda sungguh ingin menaikkan pangkatku? …Baiklah, terima kasih."
+  },
+  Voice_150473_AwakerVoiceTitle = {
+    Text = "Mendapatkan Peningkatan · Satu"
+  },
+  Voice_150474_AwakerVoiceContent = {
+    Text = "Melahap… menghancurkan… Cih, jangan harap kau bisa menggangguku! Kali ini, aku tak akan membiarkanmu berhasil."
+  },
+  Voice_150474_AwakerVoiceTitle = {
+    Text = "Mencerahkan·Pandangan"
+  },
+  Voice_150474_UnlockDesc = {
+    Text = "Mencerahkan level 2 untuk membuka"
+  },
+  Voice_150475_AwakerVoiceContent = {
+    Text = "Sejujurnya, Tuanku, melihat Anda berjuang sekuat tenaga melawan bencana dan melindungi dunia, aku merasa sedikit iri. Andai aku juga bisa menjadi kekuatan bagi Anda… Begitu, Anda mengizinkannya.\nKalau begitu… sebelum perjalanan Anda mencapai akhirnya, izinkan aku tetap berada di sisi Anda. Sebagai kesatria yang hanya mengabdi kepada Anda, aku bersedia mengerahkan sisa hidupku untuk menyingkirkan segala rintangan di hadapan Anda."
+  },
+  Voice_150475_AwakerVoiceTitle = {
+    Text = "Affiniti·Lima"
+  },
+  Voice_150475_UnlockDesc = {
+    Text = "Affiniti level 10 tercapai untuk membuka"
+  },
+  Voice_150477_AwakerVoiceContent = {
+    Text = "Dengan raga ini, kutempa benteng yang kokoh."
+  },
+  Voice_150477_AwakerVoiceTitle = {Text = "Exalt"},
+  Voice_150478_AwakerVoiceContent = {Text = "Ha!"},
+  Voice_150478_AwakerVoiceTitle = {
+    Text = "Pukulan·Dua"
+  },
+  Voice_150479_AwakerVoiceContent = {
+    Text = "Dengan kekuatan ini, aku bisa melindungi lebih banyak orang…"
+  },
+  Voice_150479_AwakerVoiceTitle = {
+    Text = "Meningkatkan · Tiga"
+  },
+  Voice_152209_AwakerVoiceContent = {Text = "Tembuslah!"},
+  Voice_152209_AwakerVoiceTitle = {
+    Text = "Skill · Satu · Arus Bawah Tiga"
+  },
+  Voice_152211_AwakerVoiceContent = {
+    Text = "Dengan raga ini, kutempa benteng yang kokoh."
+  },
+  Voice_152211_AwakerVoiceTitle = {
+    Text = "Muliakan·Dua"
+  },
+  Voice_152212_AwakerVoiceContent = {Text = "Hmph!"},
+  Voice_152212_AwakerVoiceTitle = {
+    Text = "Skill · Satu · Arus Bawah Dua"
+  },
+  Voice_152214_AwakerVoiceContent = {
+    Text = "Lenyap… tanpa wujud!"
+  },
+  Voice_152214_AwakerVoiceTitle = {
+    Text = "Keterampilan·Dua"
+  },
+  Voice_152216_AwakerVoiceContent = {
+    Text = "Wahai lumpur, berdirilah tegak di sini dalam wujud benteng pertahanan!"
+  },
+  Voice_152216_AwakerVoiceTitle = {
+    Text = "Aliemus Muliakan·Dua"
+  },
+  Voice_152465_AwakerVoiceContent = {
+    Text = "Kekuatan Nona Helot: Catena tampaknya berasal dari kebenciannya yang mendalam. Namun menurutku, begitu api kebencian tersulut, ia akan terus menyebar dan menelan segalanya, hingga akhirnya hanya membuat orang kehilangan lebih banyak hal."
+  },
+  Voice_152465_AwakerVoiceTitle = {
+    Text = "Obrolan: Tentang Helot: Catena"
+  },
+  Voice_152465_UnlockDesc = {
+    Text = "Setelah mendapatkan Pembangun \"Helot-catena\", akan dibuka."
+  },
+  Voice_152466_AwakerVoiceContent = {
+    Text = "Bahkan jika semua hal yang pernah kuhargai akan musnah, aku akan tetap melindungi orang lain hingga akhir. Setidaknya, aku tidak ingin mati sambil membawa penyesalan lagi."
+  },
+  Voice_152466_AwakerVoiceTitle = {
+    Text = "Obrolan: Tentang Hal yang Berharga"
+  },
+  Voice_154125_AwakerVoiceContent = {
+    Text = [[
+Secara teori, seseorang tidak mungkin sekaligus menjadi sahabat, leluhur, majikan, dan topimu, tapi ternyata kau berhasil melakukannya.
+Ah, apa sebutan "Majikan" terlalu berlebihan? Tapi sepertinya akhir-akhir ini sangat populer di buku cerita bergambar, lho? Kau adalah majikan seorang Peri Penyihir. Pergilah dan ceritakan itu ke mana-mana. Tak perlu berterima kasih padaku.]]
+  },
+  Voice_154125_AwakerVoiceTitle = {
+    Text = "Ngobrol Santai · Tentang Penjaga"
+  },
+  Voice_154126_AwakerVoiceContent = {
+    Text = "Pesimis? Tentu saja tidak. Aku sangat tertarik pada ilmu pengetahuan, dan juga pada hal-hal yang tak diketahui. Semua orang yang gegabah dan tak tahu diri, aku bersedia menyampaikan pengetahuan paling mengerikan di dunia ini kepada mereka."
+  },
+  Voice_154126_AwakerVoiceTitle = {
+    Text = "Mencerahkan·Pemikiran Mendalam"
+  },
+  Voice_154126_UnlockDesc = {
+    Text = "Mencerahkan level 3 terbuka"
+  },
+  Voice_154127_AwakerVoiceContent = {
+    Text = [[
+Permainan yang bisa dimainkan di kamar tanpa perlu bergerak, buku, camilan. Tentu saja, kau pasti bisa menebak apa yang paling kusukai.
+Kalau Miryam sungguh menghormati dewanya dan bersedia menjadikan tidur sebagai keyakinan utama, aku akan sungguh-sungguh mempertimbangkan untuk bergabung dengan Lemuria.
+Aku tidak bercanda!]]
+  },
+  Voice_154127_AwakerVoiceTitle = {
+    Text = "Ngobrol Santai · Hal yang Disukai"
+  },
+  Voice_154128_AwakerVoiceContent = {Text = "Hmm!"},
+  Voice_154128_AwakerVoiceTitle = {
+    Text = "Serangan·Satu"
+  },
+  Voice_154129_AwakerVoiceContent = {
+    Text = "Tidur… hanya tidur yang bermakna. Tidurlah, tidur nyenyak tanpa mimpi begitu manis. Mimpi memang menyimpan bahaya, tetapi dibandingkan bahaya yang tak terukur di antara bintang-bintang, bahaya dalam mimpi begitu tak berarti—asal kau tidak membiarkan Mereka menemukanmu."
+  },
+  Voice_154129_AwakerVoiceTitle = {
+    Text = "Mencerahkan·Pandangan"
+  },
+  Voice_154129_UnlockDesc = {
+    Text = "Mencerahkan level 2 untuk membuka"
+  },
+  Voice_154130_AwakerVoiceContent = {
+    Text = "Sebenarnya kenapa, sih? Apa sebenarnya isi kepala manusia biasa, Penjaga? Mereka benar-benar menyebalkan, ya? Selalu bertindak semaunya sendiri, selalu melakukan berbagai hal yang tak perlu atas nama cinta. Benar-benar tak bisa dimengerti! Apa Mereka tak bisa muncul hanya saat butuh teman bermain, lalu pergi begitu saja setelahnya?"
+  },
+  Voice_154130_AwakerVoiceTitle = {
+    Text = "Affiniti·Tiga"
+  },
+  Voice_154130_UnlockDesc = {
+    Text = "Affiniti level 6 tercapai untuk membuka"
+  },
+  Voice_154132_AwakerVoiceContent = {
+    Text = "Kau bisa memahamiku, kan? Berkat kekuatan yang kauberikan kepadaku, aku mengerti makhluk macam apa dirimu. Aku paham betapa berbeda posisimu dari jati dirimu sejak lahir. Kita sama."
+  },
+  Voice_154132_AwakerVoiceTitle = {
+    Text = "Mencerahkan·Membangun"
+  },
+  Voice_154132_UnlockDesc = {
+    Text = "Mencerahkan level mencapai 11 untuk membuka"
+  },
+  Voice_154133_AwakerVoiceContent = {Text = "Minggir."},
+  Voice_154133_AwakerVoiceTitle = {
+    Text = "Pukulan·Satu"
+  },
+  Voice_154134_AwakerVoiceContent = {
+    Text = "Rasakan amarah sang penyihir!"
+  },
+  Voice_154134_AwakerVoiceTitle = {
+    Text = "Keterampilan Khusus·Pertama"
+  },
+  Voice_154135_AwakerVoiceContent = {
+    Text = "Apa yang kau inginkan sebagai gantinya? Aku bisa meracikkan @2 untukmu, merebus @2, bahkan…… Uhuhu, ketahuan.\nAku mempelajarinya dari novel baru! Bukankah mengucapkan kalimat seperti ini terasa seru?"
+  },
+  Voice_154135_AwakerVoiceTitle = {
+    Text = "Meningkatkan · Tiga"
+  },
+  Voice_154136_AwakerVoiceContent = {
+    Text = "Lemah sekali kau."
+  },
+  Voice_154136_AwakerVoiceTitle = {
+    Text = "Pertahanan·Satu"
+  },
+  Voice_154138_AwakerVoiceContent = {
+    Text = "Haa~ah, kalau tidak ada urusan lain, aku tidur dulu."
+  },
+  Voice_154138_AwakerVoiceTitle = {
+    Text = "Penyelidikan berhasil"
+  },
+  Voice_154139_AwakerVoiceContent = {
+    Text = "Jangan harap bisa menyentuh rakyat sang putri!"
+  },
+  Voice_154139_AwakerVoiceTitle = {Text = "Exalt"},
+  Voice_154140_AwakerVoiceContent = {
+    Text = "Sudah, sudah. Meski tanpa semua hadiah ini, aku tetap akan membantu saat dibutuhkan."
+  },
+  Voice_154140_AwakerVoiceTitle = {
+    Text = "Mendapatkan Peningkatan·Dua"
+  },
+  Voice_154141_AwakerVoiceContent = {Text = "Sampah."},
+  Voice_154141_AwakerVoiceTitle = {
+    Text = "Pertahanan·Dua"
+  },
+  Voice_154142_AwakerVoiceContent = {
+    Text = "Aku bisa memberitahumu banyak hal…… Kau tentu tak ingin kalah banyak tahu dari sebuah topi, kan?"
+  },
+  Voice_154142_AwakerVoiceTitle = {
+    Text = "Mendapatkan Peningkatan · Satu"
+  },
+  Voice_154143_AwakerVoiceContent = {
+    Text = "Menyebalkan sekali! Akan kuubah kalian semua jadi kodok!"
+  },
+  Voice_154143_AwakerVoiceTitle = {
+    Text = "Penyelidikan dihentikan"
+  },
+  Voice_154144_AwakerVoiceContent = {
+    Text = [[
+Ya, aku memang sangat beruntung. Pada akhirnya, ayah dan ibu berhasil memenuhi keinginan mereka: melindungi kerajaan dan kehormatan hingga saat terakhir. Para rakyat, terutama anak-anak, semuanya selamat. Jadi aku tak pernah menyesal. Jika harus mengulanginya, aku akan membuat pilihan yang sama.
+Uhm, mungkin kecuali bagian yang mengharuskanku mengunyah beberapa kali lagi beladonna untuk meredakan sakit sebelum airnya mendidih.]]
+  },
+  Voice_154144_AwakerVoiceTitle = {
+    Text = "Affiniti·Dua"
+  },
+  Voice_154144_UnlockDesc = {
+    Text = "Affiniti level 4 tercapai untuk membuka"
+  },
+  Voice_154145_AwakerVoiceContent = {
+    Text = "Gubble, racuni mereka!"
+  },
+  Voice_154145_AwakerVoiceTitle = {
+    Text = "Keterampilan·Satu"
+  },
+  Voice_154146_AwakerVoiceContent = {
+    Text = [[
+Pernah dengar sebuah pemikiran? Segala sesuatu di dunia ini berasal dari sebuah telur yang melampaui waktu, ruang, dan segala konsep makna fisik. Ia berputar dan berulang tanpa akhir; segala sesuatu bisa hadir pada saat yang sama, tetapi selalu tetap satu-satunya.
+Aku adalah dirimu, Gubble adalah dirimu, kamu adalah aku. Kita semua bisa menjadi sebuah topi bernama Gubble.]]
+  },
+  Voice_154146_AwakerVoiceTitle = {
+    Text = "Obrolan Santai: Tentang Gubble"
+  },
+  Voice_154147_AwakerVoiceContent = {
+    Text = "Ibumu tidak pernah mengajarimu untuk tidak macam-macam dengan penyihir?"
+  },
+  Voice_154147_AwakerVoiceTitle = {
+    Text = "Penyelidikan dimulai"
+  },
+  Voice_154148_AwakerVoiceContent = {Text = "Ya!"},
+  Voice_154148_AwakerVoiceTitle = {
+    Text = "Serangan·Dua"
+  },
+  Voice_154149_AwakerVoiceContent = {
+    Text = "Sudahlah, sudahlah. Jangan menatapku seperti itu. Baiklah, kuakui aku cuma sok keras. Kau mengerti, kan? Bagaimanapun, kita begitu mirip. Kita, makhluk yang pada hakikatnya bukan manusia, dipermainkan oleh manusia-manusia bodoh nan menggemaskan itu, sampai-sampai mati-matian memikirkan nasib mereka."
+  },
+  Voice_154149_AwakerVoiceTitle = {
+    Text = "Affiniti·Empat"
+  },
+  Voice_154149_UnlockDesc = {
+    Text = "Affiniti level 8 tercapai untuk membuka"
+  },
+  Voice_154150_AwakerVoiceContent = {
+    Text = "Terkutuklah kau jatuh ke langit berbintang tanpa jalan pulang!"
+  },
+  Voice_154150_AwakerVoiceTitle = {
+    Text = "Muliakan Ekstrem"
+  },
+  Voice_154151_AwakerVoiceContent = {
+    Text = "Meskipun aku memanfaatkannya untuk melindungi rakyat yang tersisa, negaraku juga hancur karenanya. Sayang sekali. Bahkan pengetahuan yang Dia berikan kepadaku pun tak punya cara untuk mencegah bencana semacam ini."
+  },
+  Voice_154151_AwakerVoiceTitle = {
+    Text = "Obrolan Santai · Tentang Krisis"
+  },
+  Voice_154152_AwakerVoiceContent = {
+    Text = [[
+Pernahkah kau membayangkan, mungkinkah ketidaktahuan adalah selubung menawan dan perlu yang menutupi kengerian besar dari kenyataan?
+Namun, hanya mereka yang berinisiatif menyingkapnya yang bisa merebut sedikit kesempatan berharga untuk hidup bagi makhluk-makhluk yang menggemaskan sekaligus bodoh itu, saat kekejaman akhirnya tiba.]]
+  },
+  Voice_154152_AwakerVoiceTitle = {
+    Text = "Mencerahkan·Pemahaman"
+  },
+  Voice_154152_UnlockDesc = {
+    Text = "Mencerahkan level 7 untuk membuka"
+  },
+  Voice_154153_AwakerVoiceContent = {
+    Text = "\"Satu umpatan keras\".\nSungguh… payah sekali.\nSungguh luar biasa.\nBegitulah, Penjaga. Mari kita mengerahkan segenap pikiran, mari kita pusing memikirkan semuanya. Gunakan kekuatanku sepuasnya, manfaatkan seluruh pengetahuan yang kuketahui. Di tengah segala hal yang tak berarti, mari kita korbankan segalanya demi hal-hal yang bermakna."
+  },
+  Voice_154153_AwakerVoiceTitle = {
+    Text = "Affiniti·Lima"
+  },
+  Voice_154153_UnlockDesc = {
+    Text = "Affiniti level 10 tercapai untuk membuka"
+  },
+  Voice_154154_AwakerVoiceContent = {
+    Text = "Di sini tak ada kerajaan, rakyat, ataupun putri. Wuhu! Belum lagi, ada komunikasi Perak yang luar biasa dan layanan antar yang sangat praktis. Aku juga tak perlu lagi selalu menjaga senyum delapan gigiku setiap kali keluar, agar tak usah mendengar para menteri tua itu menghela napas dan mengomel panjang lebar!"
+  },
+  Voice_154154_AwakerVoiceTitle = {
+    Text = "Obrolan Santai·Tentang Mythag"
+  },
+  Voice_154155_AwakerVoiceContent = {
+    Text = "Mampus kau."
+  },
+  Voice_154155_AwakerVoiceTitle = {
+    Text = "Pukulan·Dua"
+  },
+  Voice_154156_AwakerVoiceContent = {
+    Text = "Melawan hanya membuang-buang waktu."
+  },
+  Voice_154156_AwakerVoiceTitle = {
+    Text = "Keterampilan·Dua"
+  },
+  Voice_154157_AwakerVoiceContent = {
+    Text = "Bintang-bintang penuh dengan rahasia. Mereka begitu luas, begitu mengerikan, sampai-sampai kesibukan pribadi dan upaya menjelajahi dunia ini terasa begitu tak berarti."
+  },
+  Voice_154157_AwakerVoiceTitle = {
+    Text = "Mencerahkan·Melihat Jauh"
+  },
+  Voice_154157_UnlockDesc = {
+    Text = "Mencerahkan level 1 untuk membuka"
+  },
+  Voice_154158_AwakerVoiceContent = {
+    Text = [[
+Jangan khawatir. Kini, saat kau berdiri di antara hal yang tak diketahui dan kenyataan yang kau cintai, melawan kekuatan yang tak tertandingi, kau tidak akan sendirian.
+Seorang penyihir perkasa, seorang penyihir kecil, seorang putri yang memahami arti cinta melalui manusia biasa, akan selalu menemanimu.]]
+  },
+  Voice_154158_AwakerVoiceTitle = {
+    Text = "Mencerahkan·Mekar"
+  },
+  Voice_154158_UnlockDesc = {
+    Text = "Mencerahkan level 15 untuk membuka"
+  },
+  Voice_154159_AwakerVoiceContent = {
+    Text = "Kalau kau membangunkanku lagi saat aku hampir tertidur, sungguh, akan kusuruh topiku menggigitmu. Aku tidak bercanda."
+  },
+  Voice_154159_AwakerVoiceTitle = {
+    Text = "Ngobrol Santai·Sentuh"
+  },
+  Voice_154160_AwakerVoiceContent = {
+    Text = "Eh? Sudah waktunya bangun? Uu~ haa—ah, masih ngantuk……"
+  },
+  Voice_154160_AwakerVoiceTitle = {Text = "Awaken"},
+  Voice_154161_AwakerVoiceContent = {
+    Text = "Tahukah kau, dalam ingatan paling awalku, sebenarnya aku tak bisa merasakan takut, atau sedih, bahagia, marah… tak merasakan apa pun.\nDi lubuk hatiku, tak ada apa-apa. Segala sesuatu hanya membuatku merasa terganggu. Aku hanya ingin menyendiri, memperoleh lebih banyak pengetahuan, dan berpikir dalam waktu lama.\nMungkin aku makhluk asing yang mengenakan kulit manusia, tetapi anehnya, makhluk asing sepertiku begitu beruntung. Ayah, ibu, adik-adikku—mereka tak peduli ke dalam sumur sedalam apa cinta mereka dilemparkan… dan kenyataannya, sumur itu benar-benar terisi penuh."
+  },
+  Voice_154161_AwakerVoiceTitle = {
+    Text = "Affiniti·Satu"
+  },
+  Voice_154161_UnlockDesc = {
+    Text = "Affiniti level 2 tercapai untuk membuka"
+  },
+  Voice_154162_AwakerVoiceContent = {
+    Text = "Sampah seperti kalian sudah waktunya menyingkir."
+  },
+  Voice_154162_AwakerVoiceTitle = {Text = "Rouse"},
+  Voice_154163_AwakerVoiceContent = {
+    Text = "Tidak, aku sama sekali tak mau ikut salon atau pesta teh. Terlalu banyak acara mengerikan semacam itu di tempat ini. Aku sangat curiga mereka bersikeras menempatkanku di kursi Tamu hanya karena gelar putri, seolah-olah aku boneka koleksi yang dipajang."
+  },
+  Voice_154163_AwakerVoiceTitle = {
+    Text = "Ngobrol Santai · Hal yang Dibenci"
+  },
+  Voice_154175_AwakerVoiceContent = {
+    Text = "Bagus sekali ada Awakener yang juga suka tidur, terbangun lebih awal darimu, dan punya lebih banyak waktu untuk mencoba berbagai hal. Kau tak akan menyangka betapa banyak saran tidur supermantap yang dia berikan kepadaku."
+  },
+  Voice_154175_AwakerVoiceTitle = {
+    Text = "Obrolan: Tentang Tulu"
+  },
+  Voice_154175_UnlockDesc = {
+    Text = "Setelah mendapatkan Pembangun \"Tulu\", akan terbuka."
+  },
+  Voice_154176_AwakerVoiceContent = {
+    Text = "Aku benar-benar harus mencari kesempatan untuk meminta maaf kepadanya. Saat itu aku tak menyangka ramuan itu bereaksi begitu lambat. Tadinya kukira setidaknya dia bisa selamat, mungkin bahkan bisa menyelamatkan beberapa orang lagi… Bagaimanapun, hatinya begitu membara dan baik."
+  },
+  Voice_154176_AwakerVoiceTitle = {
+    Text = "Obrolan: Tentang Ogier: Oathbound"
+  },
+  Voice_154176_UnlockDesc = {
+    Text = "Terbuka setelah mendapatkan Awakener \"Ogier: Oathbound\""
+  },
   Voice_22276_AwakerVoiceContent = {
     Text = "Ayo cepat selesaikan, jangan berlama-lama di jalanan."
   },
@@ -3351,7 +3904,9 @@ Ini adalah penyesalan terbesarku, dan juga rasa bersalah yang abadi.]]
     Text = "Ngobrol Santai·Tentang Hidup Pertama"
   },
   Voice_45160_AwakerVoiceContent = {
-    Text = "Banyak orang di dalam Gereja percaya bahwa \"api putih\" yang disebutkan dalam 《Kitab Suci》 mengacu pada cahaya bulan: utusan pucat akan muncul dari cahaya bulan dan memimpin kita keluar dari penderitaan. \nNamun, aku tahu bahwa api sejati adalah jiwa yang menyala-nyala di dalam hati kita."
+    Text = [[
+Banyak orang di dalam Gereja percaya bahwa "api putih" yang disebutkan dalam "Kitab Suci" mengacu pada cahaya bulan: utusan pucat akan muncul dari cahaya bulan dan memimpin kita keluar dari penderitaan. 
+Namun, aku tahu bahwa api sejati adalah jiwa yang menyala-nyala di dalam hati kita.]]
   },
   Voice_45160_AwakerVoiceTitle = {
     Text = "Ngobrol Santai·Tentang \"Api Pucat\""
@@ -3457,7 +4012,7 @@ Tentu saja, kepadamu, aku sepenuhnya percaya.]]
     Text = "Penyelidikan berhasil"
   },
   Voice_4924_AwakerVoiceContent = {
-    Text = "Merasakan sumber yang tidak suci... semakin dekat dengan inti diriku... Aaaaaah, biarkan aku merobek dunia ini!"
+    Text = "Aku merasakan sumber kenajisan… selangkah lebih dekat dengan wujud asliku… Ahhh, biar kuhancurkan dunia ini!"
   },
   Voice_4924_AwakerVoiceTitle = {
     Text = "Mencerahkan·Membangun"
@@ -3466,7 +4021,7 @@ Tentu saja, kepadamu, aku sepenuhnya percaya.]]
     Text = "Mencerahkan level mencapai 11 untuk membuka"
   },
   Voice_4925_AwakerVoiceContent = {
-    Text = "Kami... sudah siap. Berikan perintah Anda, Penjaga."
+    Text = "Kami… sudah siap. Silakan berikan perintah, Penjaga."
   },
   Voice_4925_AwakerVoiceTitle = {
     Text = "Mencerahkan·Mekar"
@@ -3475,7 +4030,7 @@ Tentu saja, kepadamu, aku sepenuhnya percaya.]]
     Text = "Mencerahkan level 15 untuk membuka"
   },
   Voice_4926_AwakerVoiceContent = {
-    Text = "Tuan, Anda benar-benar orang yang baik hati. Sayangnya, saya tidak memiliki apa pun untuk membalas kebaikan Anda, saya hanyalah seseorang yang tidak berguna..."
+    Text = "Tuan, Anda sungguh orang yang baik hati. Sayang sekali aku tidak punya apa pun untuk membalas kebaikan Anda. Aku cuma orang yang tidak berguna..."
   },
   Voice_4926_AwakerVoiceTitle = {
     Text = "Mencerahkan·Pemikiran Mendalam"
@@ -3484,7 +4039,7 @@ Tentu saja, kepadamu, aku sepenuhnya percaya.]]
     Text = "Mencerahkan level 3 terbuka"
   },
   Voice_4927_AwakerVoiceContent = {
-    Text = "......Jika melangkah lebih jauh, akankah aku bisa sepenuhnya terpisah dari \"mereka\"?"
+    Text = "...Kalau maju selangkah lagi, apa aku bisa benar-benar berpisah dari \"mereka\"?"
   },
   Voice_4927_AwakerVoiceTitle = {
     Text = "Mencerahkan·Pemahaman"
@@ -3493,7 +4048,7 @@ Tentu saja, kepadamu, aku sepenuhnya percaya.]]
     Text = "Mencerahkan level 7 untuk membuka"
   },
   Voice_4928_AwakerVoiceContent = {
-    Text = "Eh, aku masih hidup... Apakah Anda benar-benar tidak akan mencuri organ-organ saya atau menangkap saya untuk dijadikan eksperimen?"
+    Text = "Eh, aku masih hidup... Anda benar-benar tidak akan mencuri organ tubuhku dan membawaku untuk dijadikan bahan eksperimen?"
   },
   Voice_4928_AwakerVoiceTitle = {
     Text = "Mencerahkan·Pandangan"
@@ -3678,7 +4233,7 @@ Tingkat bahaya rata-rata untuk misi penyelidikan adalah 7, rata-rata konsumsi me
     Text = "Keterampilan·Dua·Manik"
   },
   Voice_4959_AwakerVoiceContent = {
-    Text = "Maaf...... Aku tidak ingin seperti ini……"
+    Text = "Maaf... aku tidak ingin begini..."
   },
   Voice_4959_AwakerVoiceTitle = {
     Text = "Keterampilan·Dua·Depresi"
@@ -3886,7 +4441,7 @@ Tingkat bahaya rata-rata untuk misi penyelidikan adalah 7, rata-rata konsumsi me
     Text = "Keterampilan·Dua"
   },
   Voice_4990_AwakerVoiceContent = {
-    Text = "Hmm...... lebih kuat, sedikit lebih kuat. Ya, seperti itu......"
+    Text = "Hmm… lebih kuat, lebih kuat lagi. Ya, seperti itu…"
   },
   Voice_4990_AwakerVoiceTitle = {
     Text = "Ngobrol Santai·Sentuh"
@@ -4383,7 +4938,7 @@ Rasa sakit? Tidak, aku tidak pernah memikirkan masalah seperti itu.]]
     Text = "Affiniti level 2 tercapai untuk membuka"
   },
   Voice_5065_AwakerVoiceContent = {
-    Text = "Menarik... Apakah kamu tidak takut bahwa setelah mendapatkan kekuatan, aku akan merobekmu menjadi fragmen dan memberi makan ikan denganmu?"
+    Text = "Menarik... Apa kau tidak takut setelah memperoleh kekuatan, aku akan mencabik-cabikmu dan memberikannya kepada ikan?"
   },
   Voice_5065_AwakerVoiceTitle = {
     Text = "Mendapatkan Peningkatan · Satu"
@@ -4427,7 +4982,7 @@ Rasa sakit? Tidak, aku tidak pernah memikirkan masalah seperti itu.]]
   },
   Voice_5072_AwakerVoiceTitle = {Text = "Awaken"},
   Voice_5073_AwakerVoiceContent = {
-    Text = "Sentuh saja... ini semua adalah bekas luka yang ditinggalkan dari Arena, medali kehormatan seorang pria!"
+    Text = "Sentuh saja sesukamu... Ini semua bekas luka yang kudapat di arena gladiator dulu, medali seorang Pria!"
   },
   Voice_5073_AwakerVoiceTitle = {
     Text = "Ngobrol Santai·Sentuh"
@@ -4733,7 +5288,7 @@ Rasa sakit? Tidak, aku tidak pernah memikirkan masalah seperti itu.]]
     Text = "Serangan·Dua"
   },
   Voice_5098_AwakerVoiceContent = {
-    Text = "Penguasa yang tertidur berbisik di telingaku, reruntuhan laut dalam terus membentuk di depanku... Apakah pemandangan yang berulang kali muncul dalam mimpiku akhirnya menjadi kenyataan?"
+    Text = "Sang penguasa yang tertidur meracau di telinga saya, reruntuhan di laut dalam terus tersusun ulang di depan mata… Pemandangan yang berkali-kali muncul dalam mimpi saya akhirnya menjadi nyata?"
   },
   Voice_5098_AwakerVoiceTitle = {
     Text = "Mencerahkan·Mekar"
@@ -4797,7 +5352,7 @@ Rasa sakit? Tidak, aku tidak pernah memikirkan masalah seperti itu.]]
     Text = "Mendapatkan Peningkatan·Dua"
   },
   Voice_5107_AwakerVoiceContent = {
-    Text = "Tidak sakit, tapi... tetap sangat berterima kasih."
+    Text = "Tidak sakit ataupun gatal, tapi… tetap terima kasih banyak."
   },
   Voice_5107_AwakerVoiceTitle = {
     Text = "Meningkatkan · Tiga"
@@ -4948,7 +5503,7 @@ Rasa sakit? Tidak, aku tidak pernah memikirkan masalah seperti itu.]]
   },
   Voice_5135_AwakerVoiceTitle = {Text = "Awaken"},
   Voice_5137_AwakerVoiceContent = {
-    Text = "Itu adalah... cairan hitam kental yang mengalir deras di dalam pembuluh darah, kekuatan ultimat yang menenggelamkan semua erangan! \"Aku\"dilahirkan dari sini, untuk kehancuran! Hahaha!"
+    Text = "Itu adalah… lendir hitam pekat yang mengalir deras di pembuluh darah, kekuatan pamungkas yang melenyapkan segala rintihan! \"Saya\" lahir dari sini, terlahir untuk menghancurkan! Hahahaha!"
   },
   Voice_5137_AwakerVoiceTitle = {
     Text = "Ngobrol Santai·Tentang Pelarutan"
@@ -5150,13 +5705,13 @@ Rasa sakit? Tidak, aku tidak pernah memikirkan masalah seperti itu.]]
   },
   Voice_5171_AwakerVoiceTitle = {Text = "Awaken"},
   Voice_5172_AwakerVoiceContent = {
-    Text = "Saya suka makan gurita panggang, gurita rebus, gurita goreng... beberapa orang mengira saya dengan sengaja menista Dewa, maaf, karena gurita itu sangat lezat, hahahaha!"
+    Text = "Aku suka makan gurita panggang, gurita rebus, gurita goreng... Beberapa orang mengira aku sengaja menistakan dewa, maaf saja, gurita memang sangat lezat, hahaha!"
   },
   Voice_5172_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Hal yang Disukai"
   },
   Voice_5173_AwakerVoiceContent = {
-    Text = "Cacing. Bintang-bintang. Aku adalah...... Uvhash! Bunuh...... biarkan aku membunuh!"
+    Text = "Cacing. Bintang-bintang. Aku adalah... Uvhash! Bunuh... biarkan aku membunuh!"
   },
   Voice_5173_AwakerVoiceTitle = {
     Text = "Mencerahkan·Mekar"
@@ -5165,7 +5720,7 @@ Rasa sakit? Tidak, aku tidak pernah memikirkan masalah seperti itu.]]
     Text = "Mencerahkan level 15 untuk membuka"
   },
   Voice_5174_AwakerVoiceContent = {
-    Text = "Tubuh berwarna merah tua, tentakel yang berdenyut, mulut yang terus membuka dan menutup... Bagus, bagus! Aku sudah tidak sabar untuk merobek tenggorokan seseorang!"
+    Text = "Tubuh merah tua, tentakel yang berdenyut, organ mulut yang terus membuka dan menutup... Bagus, bagus! Aku sudah tak sabar ingin merobek tenggorokan seseorang!"
   },
   Voice_5174_AwakerVoiceTitle = {
     Text = "Mencerahkan·Membangun"
@@ -5174,7 +5729,7 @@ Rasa sakit? Tidak, aku tidak pernah memikirkan masalah seperti itu.]]
     Text = "Mencerahkan level mencapai 11 untuk membuka"
   },
   Voice_5175_AwakerVoiceContent = {
-    Text = "Hahahaha, inilah sensasi yang kumaksud! Berikan aku lebih banyak lagi... dua kali lipat, tidak, sepuluh kali lipat dosisnya!"
+    Text = "Hahahahaha, nah, begini baru terasa! Tambah lagi... dosis dua kali lipat, tidak, sepuluh kali lipat!"
   },
   Voice_5175_AwakerVoiceTitle = {
     Text = "Mencerahkan·Pemahaman"
@@ -5187,7 +5742,7 @@ Rasa sakit? Tidak, aku tidak pernah memikirkan masalah seperti itu.]]
   },
   Voice_5176_AwakerVoiceTitle = {Text = "Rouse"},
   Voice_5177_AwakerVoiceContent = {
-    Text = "Perasaan ajaib ini... tidak buruk. Lebih baik daripada belladonna dari Penyihir Levant."
+    Text = "Perasaan yang ajaib ini… lumayan juga. Lebih baik daripada belladonna milik penyihir Levant."
   },
   Voice_5177_AwakerVoiceTitle = {
     Text = "Mencerahkan·Pandangan"
@@ -5214,7 +5769,7 @@ Rasa sakit? Tidak, aku tidak pernah memikirkan masalah seperti itu.]]
     Text = "Affiniti level 4 tercapai untuk membuka"
   },
   Voice_5180_AwakerVoiceContent = {
-    Text = "Saya melihat di matamu... kilauan cahaya, itu adalah api ambisi dan keinginan. Makhluk fana, kenali dirimu sendiri! Kita adalah sesama!"
+    Text = "Dari matamu... kulihat cahaya yang berkilauan, api ambisi dan hasrat. Wahai manusia fana, kenalilah dirimu sendiri! Kita ini sama!"
   },
   Voice_5180_AwakerVoiceTitle = {
     Text = "Affiniti·Tiga"
@@ -5397,7 +5952,7 @@ Lily mengerti, Lily akan segera menyembunyikannya.]]
     Text = "Affiniti level 10 tercapai untuk membuka"
   },
   Voice_5205_AwakerVoiceContent = {
-    Text = "Ah! Terima kasih atas perhatian Tuan, Karen hanyalah seorang pelayan rendah hati..."
+    Text = "Ah! Terima kasih atas kepercayaan Tuan. Karen hanyalah seorang Pelayan Wanita yang rendah hati…"
   },
   Voice_5205_AwakerVoiceTitle = {
     Text = "Mencerahkan·Melihat Jauh"
@@ -5631,7 +6186,7 @@ Lily mengerti, Lily akan segera menyembunyikannya.]]
     Text = "Keterampilan·Dua"
   },
   Voice_5244_AwakerVoiceContent = {
-    Text = "Sensasi mandi di bawah sinar matahari... ternyata begitu lembut, hingga membuat seseorang ingin menangis."
+    Text = "Rasanya bermandikan cahaya matahari… ternyata selembut ini, sampai membuatku ingin menangis."
   },
   Voice_5244_AwakerVoiceTitle = {
     Text = "Mencerahkan·Membangun"
@@ -5640,7 +6195,7 @@ Lily mengerti, Lily akan segera menyembunyikannya.]]
     Text = "Mencerahkan level mencapai 11 untuk membuka"
   },
   Voice_5245_AwakerVoiceContent = {
-    Text = "Sebagai ungkapan rasa terima kasih... saya akan membangun sebuah Altar rahasia untuk Anda di kedalaman penderitaan saya."
+    Text = "Sebagai ungkapan terima kasih… aku akan membangun altar tersembunyi untukmu di lubuk penderitaanku."
   },
   Voice_5245_AwakerVoiceTitle = {
     Text = "Mencerahkan·Mekar"
@@ -5649,7 +6204,7 @@ Lily mengerti, Lily akan segera menyembunyikannya.]]
     Text = "Mencerahkan level 15 untuk membuka"
   },
   Voice_5246_AwakerVoiceContent = {
-    Text = "Caro kakak dan Tubuhku semakin menyatu dengan erat..."
+    Text = "Daging dan darah Kakak semakin menyatu erat dengan tubuhku…"
   },
   Voice_5246_AwakerVoiceTitle = {
     Text = "Mencerahkan·Pemikiran Mendalam"
@@ -5824,7 +6379,7 @@ Lily mengerti, Lily akan segera menyembunyikannya.]]
     Text = "Setelah mendapatkan Pembangun \"Erica\", akan terbuka."
   },
   Voice_5272_AwakerVoiceContent = {
-    Text = "Lengan, lengan yang menjengkelkan! Mereka selalu menarik rambutku. Aku bahkan tidak bisa mengendalikan tanganku sendiri, aku benar-benar orang yang tak berguna... mungkin lebih baik..."
+    Text = "Lengan, lengan yang menyebalkan! Mereka selalu menarik-narik rambutku. Aku bahkan tak bisa mengendalikan tanganku sendiri. Sungguh tak berguna diriku… Mungkin…"
   },
   Voice_5272_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Tentang Diri Sendiri"
@@ -5905,7 +6460,7 @@ Lily mengerti, Lily akan segera menyembunyikannya.]]
     Text = "Mencerahkan level 2 untuk membuka"
   },
   Voice_5283_AwakerVoiceContent = {
-    Text = "Ini adalah musik yang sama tuanya dengan danau, milik \"kita\". Tuan, ayo menari bersama! Sebelum suara Karen diambil oleh \"Dia\"..."
+    Text = "Ini adalah musik milik \"kami\", setua danau ini. Tuan, ayo menari bersama! Selagi suara Karen belum direnggut oleh \"Dia\"…"
   },
   Voice_5283_AwakerVoiceTitle = {
     Text = "Mencerahkan·Membangun"
@@ -5914,7 +6469,7 @@ Lily mengerti, Lily akan segera menyembunyikannya.]]
     Text = "Mencerahkan level mencapai 11 untuk membuka"
   },
   Voice_5284_AwakerVoiceContent = {
-    Text = "Tuan! Suara Karen... menghilang... tolong..."
+    Text = "Tuan! Suara Karen… menghilang… Tolong…"
   },
   Voice_5284_AwakerVoiceTitle = {
     Text = "Mencerahkan·Mekar"
@@ -5923,7 +6478,7 @@ Lily mengerti, Lily akan segera menyembunyikannya.]]
     Text = "Mencerahkan level 15 untuk membuka"
   },
   Voice_5285_AwakerVoiceContent = {
-    Text = "Penglihatan Karen meningkat...... Tuan, apakah kamu lupa menyisir rambut lagi!"
+    Text = "Penglihatan Karen membaik… Tuan, apa Anda lupa menyisir rambut lagi?"
   },
   Voice_5285_AwakerVoiceTitle = {
     Text = "Mencerahkan·Pemikiran Mendalam"
@@ -6423,7 +6978,7 @@ Lily mengerti, Lily akan segera menyembunyikannya.]]
     Text = "Mencerahkan level mencapai 11 untuk membuka"
   },
   Voice_5362_AwakerVoiceContent = {
-    Text = "Tenang saja, kami semua sangat berguna. Saya bisa menjahit dan membersihkan, yang lainnya ahli dalam pertempuran, dan ada juga yang lainnya..."
+    Text = "Tenang saja, kami semua sangat berguna. Aku bisa menjahit dan bersih-bersih, aku yang lain pandai bertarung, dan aku yang lainnya lagi…"
   },
   Voice_5362_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Tentang Penjaga"
@@ -6598,7 +7153,7 @@ Lily mengerti, Lily akan segera menyembunyikannya.]]
     Text = "Muliakan·Dua"
   },
   Voice_5392_AwakerVoiceContent = {
-    Text = "Uvhash... Dia agak seperti kakak laki-lakiku, selalu mengingatkanku pada hari-hari yang suram, dingin, dan tanpa tidur."
+    Text = "Uvhash… Dia agak mirip kakakku, selalu membuatku teringat pada hari-hari kelam, dingin, dan penuh insomnia itu."
   },
   Voice_5392_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Tentang Uvhash"
@@ -6912,7 +7467,7 @@ Lily mengerti, Lily akan segera menyembunyikannya.]]
     Text = "Meningkatkan · Tiga"
   },
   Voice_5441_AwakerVoiceContent = {
-    Text = "Aduh! Kotoran dan kekacauan ini tersebar di mana-mana... Tidak ada tempat untuk meletakkan kakiku. Kalau begitu, persembahkanlah punggungmu yang lembut, wahai manusia."
+    Text = "Ih! Kotoran dan kekacauan berserakan di mana-mana… Tak ada tempat untuk kakiku berpijak. Kalau begitu, persembahkan punggungmu yang empuk, wahai manusia fana."
   },
   Voice_5441_AwakerVoiceTitle = {Text = "Awaken"},
   Voice_5442_AwakerVoiceContent = {
@@ -7007,7 +7562,7 @@ Lily mengerti, Lily akan segera menyembunyikannya.]]
     Text = "Ngobrol Santai · Tentang Komponen"
   },
   Voice_5454_AwakerVoiceContent = {
-    Text = "Inspirasi, terus menerus"
+    Text = "Inspirasi, terus mengalir tanpa henti…"
   },
   Voice_5454_AwakerVoiceTitle = {
     Text = "Meningkatkan · Tiga"
@@ -7593,7 +8148,7 @@ Sudah bersembunyi? Saya akan menusukkan pedang sekarang~ Oh ya, tidak ada jebaka
     Text = "Penyelidikan dihentikan"
   },
   Voice_5517_AwakerVoiceContent = {
-    Text = "Ya! Sekarang jam berapa! Maafkan saya, Tuan... Karen tidak seharusnya lengah saat bekerja! Tapi saya benar-benar sangat mengantuk..."
+    Text = "Ah! Sekarang jam berapa! Maaf, Tuan… Karen tak seharusnya melamun saat bekerja! Tapi Karen benar-benar mengantuk…"
   },
   Voice_5517_AwakerVoiceTitle = {
     Text = "Ngobrol Santai·Sentuh"
@@ -7850,7 +8405,7 @@ Tuan adalah seorang ibu yang baik.]]
     Text = "Mencerahkan level 1 untuk membuka"
   },
   Voice_5555_AwakerVoiceContent = {
-    Text = "Darah dari orang yang akan mati adalah cairan yang licin. Cukup dengan satu goresan ringan di leher, darah mengalir melalui celah antara gigi, berubah menjadi beberapa aliran hangat yang perlahan memasuki perutku... hehe, sungguh lezat."
+    Text = "Darah orang yang menjelang ajal adalah cairan yang licin. Cukup sayat lehernya sedikit saja, darah akan mengalir di sela-sela gigi menjadi beberapa aliran tipis yang hangat, lalu perlahan membanjiri perutku… Hehe, lezat."
   },
   Voice_5555_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Tentang Darah"
@@ -8406,7 +8961,7 @@ Mungkin yang membuatku terbangun adalah beberapa keinginan kecil dan sederhana..
     Text = "Ngobrol Santai·Tentang Penjaga 1"
   },
   Voice_56319_AwakerVoiceContent = {
-    Text = "Betapa indahnya mekarnya bunga, betapa menyedihkan ketika bunga itu layu. Namun, tidak peduli berapa kali aku merasa sedih, aku selalu tak bisa menahan diri untuk berhenti dan berduka atas bunga-bunga itu. Jika aku mengabaikannya karena takut akan penderitaan, betapa sedihnya bunga-bunga itu akan merasa..."
+    Text = "Sebagus apa pun bunga yang bermekaran, layunya bunga sama menyedihkannya. Namun betapa sering pun aku merasa sedih, aku tak pernah bisa menahan diri untuk berhenti dan berduka demi bunga-bunga itu. Jika aku menutup mata karena takut akan rasa sakit, alangkah sedihnya bunga-bunga itu..."
   },
   Voice_56319_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Tentang Penderitaan"
@@ -8873,7 +9428,7 @@ Sudah tidak bisa makan lagi... perut kenyang.
     Text = "Pertahanan·Satu"
   },
   Voice_5687_AwakerVoiceContent = {
-    Text = "Hal yang dibenci...? Tidak ada. Apakah Anda akan membenci sebutir debu atau selembar daun?"
+    Text = "Hal-hal yang saya benci…? Tidak ada. Apa Anda akan membenci sebutir debu atau sehelai daun?"
   },
   Voice_5687_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Hal yang Dibenci"
@@ -9063,7 +9618,7 @@ Sudah tidak bisa makan lagi... perut kenyang.
   Voice_5715_AwakerVoiceTitle = {
     Text = "Pertahanan·Satu"
   },
-  Voice_5716_AwakerVoiceContent = {Text = "Ugh......"},
+  Voice_5716_AwakerVoiceContent = {Text = "Uuu……"},
   Voice_5716_AwakerVoiceTitle = {
     Text = "Pertahanan·Satu"
   },
@@ -9288,7 +9843,7 @@ Sudah tidak bisa makan lagi... perut kenyang.
     Text = "Mencerahkan level 2 untuk membuka"
   },
   Voice_5755_AwakerVoiceContent = {
-    Text = "Kamu adalah pelayan kesayanganku. Aku tahu, kalian menyebut ini sebagai teman, sahabat, kawan... tidak masalah, terserah apa yang membuatmu senang."
+    Text = "Kau adalah pelayanku tercinta. Aku tahu, kalian menyebutnya teman, rekan, kawan seperjuangan… tak apa, terserah apa yang membuatmu senang."
   },
   Voice_5755_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Tentang Penjaga"
@@ -9354,7 +9909,7 @@ Sudah tidak bisa makan lagi... perut kenyang.
     Text = "Ngobrol Santai · Hal yang Dibenci"
   },
   Voice_5764_AwakerVoiceContent = {
-    Text = "Hmm? Kenapa semua orang diam? Karen benci suasana yang sunyi, aku akan menceritakan sebuah cerita kepada kalian. Dahulu kala, ada sebuah gunung..."
+    Text = "Hm? Kenapa semua orang diam saja? Karen tidak suka suasana sunyi. Biar kuceritakan sebuah kisah. Dahulu kala, ada sebuah gunung…"
   },
   Voice_5764_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Hal yang Dibenci"
@@ -10039,7 +10594,7 @@ Ah, ah... Maaf, aku tidak menyangka ada orang yang tidak mengerti kalkulus... Bi
     Text = "Ngobrol Santai · Hal yang Disukai"
   },
   Voice_5842_AwakerVoiceContent = {
-    Text = "Rasanya diusir dari rumah dan mengembara di laut... sekali saja sudah cukup."
+    Text = "Diusir dan diasingkan ke laut... cukup sekali saja mengalaminya."
   },
   Voice_5842_AwakerVoiceTitle = {
     Text = "Penyelidikan dihentikan"
@@ -10974,7 +11529,7 @@ Namun, jangan lupa, kepala itu sudah menjadi milik pribadi saya, kan?]]
     Text = "Keterampilan·Satu"
   },
   Voice_5991_AwakerVoiceContent = {
-    Text = "Pandia...... apakah dia menyebut ini sebagai pelatihan? Haha...... izinkan aku tertawa sebentar. Manusia pada akhirnya masih terlalu lembut hatinya, apa pun yang mereka lakukan terlihat seperti bermain rumah-rumahan."
+    Text = "Pandia… dia menyebut ini juga sebagai pelatihan? Haha… izinkan aku tertawa sebentar. Manusia memang terlalu berhati lembut, apa pun yang mereka lakukan tampak seperti permainan anak-anak."
   },
   Voice_5991_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Tentang Pandia"
@@ -11017,7 +11572,7 @@ Jangan lupa! Jika kamu salah mengingat nama kami, bersiap-siaplah untuk aku puku
     Text = "Serangan·Satu"
   },
   Voice_5998_AwakerVoiceContent = {
-    Text = "Hanya butuh sedikit batu, dua pahat ukir, dan tiga tangkai bunga iris yang tumbuh menghadap matahari... aku bisa menciptakan segalanya untukmu."
+    Text = "Saya hanya membutuhkan sedikit batu, dua buah pahat, dan tiga kuntum iris yang tumbuh menghadap matahari… Saya bisa menciptakan apa pun untuk Anda."
   },
   Voice_5998_AwakerVoiceTitle = {
     Text = "Mencerahkan·Pemikiran Mendalam"
@@ -11156,7 +11711,7 @@ Jangan lupa! Jika kamu salah mengingat nama kami, bersiap-siaplah untuk aku puku
     Text = "Penyelidikan dihentikan"
   },
   Voice_6022_AwakerVoiceContent = {
-    Text = "Gemetarlah karena otot ini...... ia selalu siap untuk memenggal kepalamu."
+    Text = "Gemetarlah melihat otot-otot ini... mereka selalu siap untuk menebas kepalamu."
   },
   Voice_6022_AwakerVoiceTitle = {
     Text = "Ngobrol Santai·Sentuh"
@@ -11229,7 +11784,7 @@ Karena tulang Yu ditemukan di dasar laut, diyakini bahwa Yu menyukai air, dan me
     Text = "Pukulan·Satu"
   },
   Voice_6033_AwakerVoiceContent = {
-    Text = "Benar-benar menakjubkan... Sebuah kalimat santai dari Anda berhasil memecahkan kesulitan kreatif yang menghantui saya selama berbulan-bulan."
+    Text = "Sungguh menakjubkan… Sepatah kata yang Anda ucapkan tanpa pikir panjang memecahkan masalah kreatif yang telah mengganggu saya selama berbulan-bulan."
   },
   Voice_6033_AwakerVoiceTitle = {
     Text = "Mencerahkan·Melihat Jauh"
@@ -12140,7 +12695,7 @@ Di universitas masih ada anak semanis ini ya~ Aku baru saja bertanya padanya, "M
     Text = "Mencerahkan level 1 untuk membuka"
   },
   Voice_6124_AwakerVoiceContent = {
-    Text = "Hmm......tekanan cukup, teknik pijatnya bagus~"
+    Text = "Hmm… tekanannya pas, teknik pijatnya bagus~"
   },
   Voice_6124_AwakerVoiceTitle = {
     Text = "Ngobrol Santai·Sentuh"
@@ -12194,9 +12749,7 @@ Di universitas masih ada anak semanis ini ya~ Aku baru saja bertanya padanya, "M
     Text = "Affiniti level 10 tercapai untuk membuka"
   },
   Voice_6132_AwakerVoiceContent = {
-    Text = [[
-Dulu, saya bekerja setiap hari hingga tengah malam, menenun, mencuci, membersihkan, menjadi pengasuh, bahkan penyapu jalan... saya melakukan apa saja asalkan bisa mendapatkan uang. Pada waktu itu, hidup hanya berarti bertahan hidup.
-Sekarang, kami memiliki makanan segar, tempat tidur yang hangat, dan orang baik hati seperti Anda... sungguh hal yang tak pernah terbayangkan.]]
+    Text = "Dulu aku bekerja sampai tengah malam setiap hari, menenun, mencuci, bersih-bersih, mengasuh anak, bahkan menjadi petugas kebersihan… Apa saja kulakukan, asal bisa menghasilkan uang. Saat itu, hidup hanyalah sekadar bertahan hidup.\nSekarang, kami punya makanan segar, tempat tidur yang hangat, dan tuan yang baik hati seperti Anda… Rasanya bahkan tak berani kubayangkan."
   },
   Voice_6132_AwakerVoiceTitle = {
     Text = "Affiniti·Empat"
@@ -12225,7 +12778,7 @@ Siapa aku? Tentu saja "24", hahahaha!]]
     Text = "Affiniti level 4 tercapai untuk membuka"
   },
   Voice_6135_AwakerVoiceContent = {
-    Text = "Saya sekarang merasa sangat baik. Apa? Anda mengatakan bahwa pikiran saya telah direbut oleh sesuatu yang lain? Hu, hu... omong kosong... uh..."
+    Text = "Sekarang aku merasa sangat baik. Apa, Anda bilang pikiranku sudah direnggut oleh sesuatu yang lain? Omong kosong… Uh…"
   },
   Voice_6135_AwakerVoiceTitle = {
     Text = "Affiniti·Satu"
@@ -12489,7 +13042,7 @@ Lagipula, aku masih kecil, kamu tidak akan menyulitkan seorang anak kan~]]
     Text = "Serangan·Satu"
   },
   Voice_6174_AwakerVoiceContent = {
-    Text = "Hmm! Suhu Anda masih sedikit terlalu tinggi untuk Sanga. Namun... itu hangat dan membara. Saya sangat menyukainya."
+    Text = "Ugh! Suhu tubuh Anda agak terlalu tinggi bagi karang. Tapi… terasa hangat sekaligus membara. Saya menyukainya."
   },
   Voice_6174_AwakerVoiceTitle = {
     Text = "Ngobrol Santai·Sentuh"
@@ -12642,7 +13195,7 @@ Lagipula, aku masih kecil, kamu tidak akan menyulitkan seorang anak kan~]]
     Text = "Ngobrol Santai · Tentang Penjaga"
   },
   Voice_6200_AwakerVoiceContent = {
-    Text = "Saya sangat bersemangat sekarang... Jika tidak ingin mati, lebih baik menjauh dari saya."
+    Text = "Aku sedang sangat bersemangat… Kalau tidak ingin mati, sebaiknya menjauhlah dariku."
   },
   Voice_6200_AwakerVoiceTitle = {
     Text = "Mendapatkan Peningkatan·Dua"
@@ -12702,7 +13255,7 @@ Lagipula, aku masih kecil, kamu tidak akan menyulitkan seorang anak kan~]]
     Text = "Ngobrol Santai·Sentuh"
   },
   Voice_6209_AwakerVoiceContent = {
-    Text = "Suatu hari nanti, aku akan kembali ke medan perang sebagai pemimpin yang memimpin di garis depan."
+    Text = "Suatu hari nanti, aku akan kembali ke medan perang sebagai pemimpin yang memimpin serangan."
   },
   Voice_6209_AwakerVoiceTitle = {
     Text = "Mencerahkan·Pemahaman"
@@ -12786,7 +13339,7 @@ Lagipula, aku masih kecil, kamu tidak akan menyulitkan seorang anak kan~]]
     Text = "Mencerahkan level mencapai 11 untuk membuka"
   },
   Voice_6220_AwakerVoiceContent = {
-    Text = "Aku melihat... Dia memanjat dari kegelapan di bawah sumur, tak terhitung banyaknya mata muncul dari telur daging itu. Mereka menatapku, memanggilku... Dewa Labirin."
+    Text = "Kulihat... Dia merangkak naik dari kegelapan di bawah sumur, mata yang tak terhitung jumlahnya bermunculan dari telur daging. Mereka menatapku dan memanggilku... Dewa Labirin."
   },
   Voice_6220_AwakerVoiceTitle = {
     Text = "Mencerahkan·Mekar"
@@ -12924,7 +13477,7 @@ Lagipula, aku masih kecil, kamu tidak akan menyulitkan seorang anak kan~]]
     Text = "Keterampilan·Satu"
   },
   Voice_6242_AwakerVoiceContent = {
-    Text = "Senyuman dan etika adalah lapisan pelindung yang membantu saya menjaga jarak dengan orang lain, menghindari gangguan yang membosankan. Adapun sisi asli saya... saya tidak keberatan untuk menampilkannya kepada Anda."
+    Text = "Senyum dan tata krama adalah lapisan zirah yang membantu saya menjaga jarak dari orang lain, menjauh dari segala keributan yang membosankan. Adapun diri saya yang sebenarnya… saya tak keberatan menunjukkannya kepada Anda."
   },
   Voice_6242_AwakerVoiceTitle = {
     Text = "Affiniti·Empat"
@@ -12933,7 +13486,7 @@ Lagipula, aku masih kecil, kamu tidak akan menyulitkan seorang anak kan~]]
     Text = "Affiniti level 8 tercapai untuk membuka"
   },
   Voice_6243_AwakerVoiceContent = {
-    Text = "Pikiran menumpuk menjadi kalsium karbonat putih, kemudian terkikis menjadi terumbu karang yang indah. Mereka menyatu dengan diriku, di dalamnya berdetak denyut nadiku... Apakah Anda bersedia mendengarkannya?"
+    Text = "Pikiran menumpuk menjadi endapan kapur putih, lalu terkikis hingga menjadi karang yang indah. Semuanya menjadi satu dengan saya, dan denyut nadi saya berdegup di dalamnya… Maukah Anda mendengarkannya?"
   },
   Voice_6243_AwakerVoiceTitle = {
     Text = "Affiniti·Lima"
@@ -13116,7 +13669,7 @@ Lagipula, aku masih kecil, kamu tidak akan menyulitkan seorang anak kan~]]
     Text = "Penyelidikan berhasil"
   },
   Voice_6274_AwakerVoiceContent = {
-    Text = "Katanya ada pencuri dari kawasan kumuh yang datang, dan dia membawa seekor tikus gemuk? Hohoho... Lihat aku yang akan menegakkan keadilan untuk Tuan, menghilangkan bencana ini!"
+    Text = "Katanya ada pencuri dari kawasan kumuh yang datang, dan dia membawa seekor tikus gendut? Hehehehe… Akan kubela keadilan dan menyingkirkan malapetaka ini demi Tuan!"
   },
   Voice_6274_AwakerVoiceTitle = {
     Text = "Ngobrol Santai·Tentang Jenkin"
@@ -13451,7 +14004,7 @@ Kamu bilang kamu bukan pendatang baru? Tidak, aku bisa melihat dari matamu, ada 
     Text = "Keterampilan·Dua"
   },
   Voice_6329_AwakerVoiceContent = {
-    Text = "Pernah mencoba menyuntikkan D-lendir langsung ke tubuh? Lendir hitam itu seperti ular kobra, melilit jantungmu sepanjang jalan, lalu... bang! Tubuhmu akan meledak menjadi segumpal cairan hangat. Menjijikkan, tapi sangat efektif."
+    Text = "Pernah mencoba menuangkan Lumpur Hitam langsung ke dalam tubuh? Lendir hitam itu seperti ular berbisa, melilit hingga ke jantungmu, lalu... duar! Tubuhmu akan meledak menjadi segumpal bubur hangat. Menjijikkan, tapi sangat ampuh."
   },
   Voice_6329_AwakerVoiceTitle = {
     Text = "Ngobrol Santai·Tentang Pelarutan"
@@ -13484,7 +14037,7 @@ Kamu bilang kamu bukan pendatang baru? Tidak, aku bisa melihat dari matamu, ada 
     Text = "Penyelidikan dimulai"
   },
   Voice_6334_AwakerVoiceContent = {
-    Text = "Lingkaran hitam di bawah matamu semakin jelas...... Kenapa harus begitu lelah? Kamu perlu belajar menikmati waktu luang seperti aku."
+    Text = "Lingkaran hitammu makin parah… Untuk apa bekerja begitu keras? Kau harus belajar menikmati waktu luang, sepertiku."
   },
   Voice_6334_AwakerVoiceTitle = {
     Text = "Mencerahkan·Pandangan"
@@ -13502,7 +14055,7 @@ Kamu bilang kamu bukan pendatang baru? Tidak, aku bisa melihat dari matamu, ada 
     Text = "Mencerahkan level 1 untuk membuka"
   },
   Voice_6336_AwakerVoiceContent = {
-    Text = "Bagus... Mulai mendekati bentuk aslinya."
+    Text = "Bagus… kau mulai kembali ke wujud aslimu."
   },
   Voice_6336_AwakerVoiceTitle = {
     Text = "Mencerahkan·Membangun"
@@ -13511,7 +14064,7 @@ Kamu bilang kamu bukan pendatang baru? Tidak, aku bisa melihat dari matamu, ada 
     Text = "Mencerahkan level mencapai 11 untuk membuka"
   },
   Voice_6337_AwakerVoiceContent = {
-    Text = "Ini adalah kekuatan yang cukup untuk menyaingi \"Korupsi Hijau\"... kamu telah menyentuh sesuatu yang seharusnya tidak disentuh. Adapun aku, aku tidak akan pernah membiarkanmu pergi lagi."
+    Text = "Ini adalah kekuatan yang mampu menandingi \"Korupsi Hijau\"… Kau telah menyentuh sesuatu yang seharusnya tak kau sentuh. Aku tak akan pernah membiarkanmu pergi lagi."
   },
   Voice_6337_AwakerVoiceTitle = {
     Text = "Mencerahkan·Mekar"
@@ -13520,7 +14073,7 @@ Kamu bilang kamu bukan pendatang baru? Tidak, aku bisa melihat dari matamu, ada 
     Text = "Mencerahkan level 15 untuk membuka"
   },
   Voice_6338_AwakerVoiceContent = {
-    Text = "Shh... Cahaya pagi di lembah sungai, pasti ini pertama kalinya kamu melihatnya, kan? Ini adalah hadiah atas kesetiaanmu."
+    Text = "Ssst… Kau pasti baru pertama kali melihat cahaya fajar di lembah sungai, bukan? Ini hadiah atas kesetiaanmu."
   },
   Voice_6338_AwakerVoiceTitle = {
     Text = "Mencerahkan·Pemikiran Mendalam"
@@ -14190,9 +14743,7 @@ Laut memiliki bahasanya sendiri.
     Text = "Affiniti level 6 tercapai untuk membuka"
   },
   Voice_6438_AwakerVoiceContent = {
-    Text = [[
-Aku akan memberitahumu sebuah rahasia... sebenarnya aku benci darah. Aku benci warnanya, aku benci rasanya. Tapi aku tidak bisa hidup tanpanya. 
-... Aku menelan darah itu ke dalam kerongkonganku, lalu memuntahkannya semua... Aku membenci diriku sendiri.]]
+    Text = "Aku akan memberitahumu sebuah rahasia… Sebenarnya aku membenci darah. Aku membenci warnanya, membenci rasanya. Tapi aku tak bisa hidup tanpanya.\n…Aku menelan darah itu ke kerongkonganku, lalu memuntahkannya kembali… Aku membenci diriku sendiri."
   },
   Voice_6438_AwakerVoiceTitle = {
     Text = "Affiniti·Dua"
@@ -14278,7 +14829,7 @@ Aku akan memberitahumu sebuah rahasia... sebenarnya aku benci darah. Aku benci w
     Text = "Keterampilan·Satu·Gelisah"
   },
   Voice_6451_AwakerVoiceContent = {
-    Text = "Jangan seperti ini......"
+    Text = "Jangan begitu..."
   },
   Voice_6451_AwakerVoiceTitle = {
     Text = "Keterampilan·Satu·Depresi"
@@ -14437,7 +14988,7 @@ Aku akan memberitahumu sebuah rahasia... sebenarnya aku benci darah. Aku benci w
     Text = "Ngobrol Santai · Hal yang Disukai"
   },
   Voice_6470_AwakerVoiceContent = {
-    Text = "Pickman dan saya sedang berkolaborasi dalam beberapa karya seni instalasi yang menarik, membahas bagaimana merekonstruksi abstraksi ekspresionisme melalui dekonstruksi primitivisme visual... Eh, kenapa Aurita pingsan?"
+    Text = "Pickman dan saya sedang bekerja sama membuat beberapa seni instalasi yang menarik, membahas cara merekonstruksi ekspresionisme abstrak dengan mendekonstruksi primitivisme visual… Eh, kenapa Aurita pingsan?"
   },
   Voice_6470_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Tentang Aurita"
@@ -14770,7 +15321,7 @@ Ah, "24", begitu mereka memanggilku... Tidak! Jangan keluar! Kau tidak boleh, se
     Text = "Penyelidikan berhasil"
   },
   Voice_6525_AwakerVoiceContent = {
-    Text = "Saya suka berkelana tanpa tujuan. Berkelana tanpa arah yang jelas. Rawa-rawa, pemakaman, ruang perawatan, kastil yang ditinggalkan... Di tempat-tempat seperti itu, saya selalu menemukan kejutan tak terduga."
+    Text = "Saya suka berjalan-jalan. Berjalan-jalan tanpa tujuan. Rawa, pemakaman, bangsal rumah sakit, kastel terbengkalai… Di tempat-tempat seperti ini, saya selalu menemukan kejutan yang menyenangkan."
   },
   Voice_6525_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Hal yang Disukai"
@@ -14818,7 +15369,7 @@ Ah, "24", begitu mereka memanggilku... Tidak! Jangan keluar! Kau tidak boleh, se
     Text = "Mencerahkan level 1 untuk membuka"
   },
   Voice_6532_AwakerVoiceContent = {
-    Text = "Bagus sekali... kamu memiliki mata yang tajam untuk mengenali orang."
+    Text = "Bagus... kau punya mata yang tajam untuk menilai orang."
   },
   Voice_6532_AwakerVoiceTitle = {
     Text = "Mencerahkan·Melihat Jauh"
@@ -14827,7 +15378,7 @@ Ah, "24", begitu mereka memanggilku... Tidak! Jangan keluar! Kau tidak boleh, se
     Text = "Mencerahkan level 1 untuk membuka"
   },
   Voice_6533_AwakerVoiceContent = {
-    Text = "Rumah Karen sangat indah! Kota batu yang terletak di tengah danau.\nSetiap bulan purnama, kami akan menari tanpa suara di dalam api, melakukan ritual…...\nJujur, saat Karen baru datang ke universitas, setiap malam dia merindukan rumah dan diam-diam menangis di bawah selimut. Tapi sekarang, Karen telah memiliki rumah baru, keluarga baru, semuanya menjadi lebih baik!"
+    Text = "Kampung halaman Karen sangat indah! Kota batu yang terletak di tengah danau.\nSetiap kali bulan cembung, kami menari tanpa suara dan mengadakan ritual di tengah kobaran api…\nSejujurnya, saat pertama kali datang ke universitas, Karen sangat merindukan rumah setiap malam sampai menangis diam-diam di balik selimut. Tapi sekarang, Karen punya rumah baru dan keluarga baru. Semuanya jadi lebih baik!"
   },
   Voice_6533_AwakerVoiceTitle = {
     Text = "Affiniti·Lima"
@@ -15108,7 +15659,7 @@ Ah, "24", begitu mereka memanggilku... Tidak! Jangan keluar! Kau tidak boleh, se
     Text = "Ngobrol Santai · Tentang Universitas Mythag"
   },
   Voice_6576_AwakerVoiceContent = {
-    Text = "Ini terasa sangat aneh... Apakah aku akan mati? Tidak, tolong selamatkan aku! Jangan!!!"
+    Text = "Rasanya aneh sekali... Apa aku akan segera mati? Tidak, tolong aku! Jangan!!!"
   },
   Voice_6576_AwakerVoiceTitle = {
     Text = "Mencerahkan·Melihat Jauh"
@@ -15266,7 +15817,7 @@ Itu sudah tidak mungkin lagi. Mata ini telah ditelan oleh kebencian. Selain memb
     Text = "Pertahanan·Manik"
   },
   Voice_6603_AwakerVoiceContent = {
-    Text = "Siapa Leigh? Oh, wanita yang meminta saya untuk memukulnya. Haha, cukup menarik... tampaknya di sini tidak terlalu membosankan juga."
+    Text = "Siapa Leigh? Oh, wanita yang memohon agar kuhajar. Haha, menarik juga... ternyata tempat ini tidak begitu membosankan."
   },
   Voice_6603_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Tentang Leigh"
@@ -15727,7 +16278,7 @@ Tak disangka, setelah meninggalkan lautan dan datang ke akademi, barulah aku mer
     Text = "Ngobrol Santai·Tentang Pelarutan"
   },
   Voice_6680_AwakerVoiceContent = {
-    Text = "Setelah bersembunyi selama ribuan tahun, saat ini akhirnya tiba... Aku adalah satu-satunya penguasa Perishite!"
+    Text = "Penantian selama seribu tahun dalam persembunyian, akhirnya saat ini tiba... Akulah satu-satunya penguasa Orang Filistin!"
   },
   Voice_6680_AwakerVoiceTitle = {
     Text = "Mencerahkan·Mekar"
@@ -15736,7 +16287,7 @@ Tak disangka, setelah meninggalkan lautan dan datang ke akademi, barulah aku mer
     Text = "Mencerahkan level 15 untuk membuka"
   },
   Voice_6681_AwakerVoiceContent = {
-    Text = "Baru saja lewat, apakah itu hibrida dari Aequor? Hmm... lihatlah tulang punggungnya yang tegak ini, malam ini aku akan melihat dia dalam posisi berlutut di tanah."
+    Text = "Yang baru saja lewat itu makhluk campuran dari laut dalam? Hmm… lihatlah punggungnya yang tegap itu. Malam ini, aku ingin melihatnya merangkak dan berlutut."
   },
   Voice_6681_AwakerVoiceTitle = {
     Text = "Ngobrol Santai · Tentang Caecus"
@@ -17826,7 +18377,7 @@ Kekacauan yang tidak teratur ini membentuk api seperti daging, pada suara tembak
     Text = "Mencerahkan level mencapai 11 untuk membuka"
   },
   Voice_95399_AwakerVoiceContent = {
-    Text = "Ayo Penjaga, duduklah, saat ini terasa sangat canggung.\nTahukah kamu, ketika pertama kali melihatmu, saya tidak pernah berpikir bahwa suatu hari saya bisa melepas cangkang yang disebut kejam dan dingin ini di hadapanmu. Terasa konyol, bukan? Sang penguasa yang terkenal kejam, namun ingin memiliki seseorang untuk mencurahkan isi hati.\nBuatlah janji, jika pada hari itu kamu tidak tahan lagi…… panggil saja namaku di dalam hatimu, Aku akan membawamu bersamaku, menuju kerajaan-ku. Meskipun ini hanya akan menunda kedatangan segalanya, setidaknya di momen terakhir, kamu bisa beristirahat dengan baik di pelukanku."
+    Text = "Ayo, Penjaga, duduklah lebih dekat. Sekarang kita terasa terlalu berjarak.\nTahukah kau, saat pertama kali bertemu denganmu, tak pernah terpikir olehku bahwa suatu hari aku bisa menanggalkan cangkang yang disebut kekejaman dan sikap dingin ini di hadapanmu. Agak lucu, bukan? Tuan Ledaka yang tersohor karena kebengisannya ternyata mendambakan keluarga yang bisa menjadi tempat mencurahkan isi hati.\nBerjanjilah padaku, jika suatu hari kau tak sanggup lagi… panggillah namaku dalam hati. Aku akan membawamu bersamaku ke kerajaanku. Meski ini hanya bisa menunda datangnya segala sesuatu, setidaknya di saat-saat terakhir, kau bisa beristirahat dengan tenang dalam pelukanku."
   },
   Voice_95399_AwakerVoiceTitle = {
     Text = "Affiniti·Lima"

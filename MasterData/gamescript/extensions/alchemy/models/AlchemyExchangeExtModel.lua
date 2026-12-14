@@ -244,8 +244,7 @@ function AlchemyExchangeExtModel:CheckItemExchangeEnough(exchangeData)
   if not exchangeData then
     return false
   end
-  do return self.CheckCanExchangeItem, self end
-  return self.CheckCanExchangeItem, self, exchangeData
+  return self:CheckCanExchangeItem(exchangeData)
 end
 
 function AlchemyExchangeExtModel:ParseCostItemGroup()

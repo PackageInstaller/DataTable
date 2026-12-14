@@ -961,7 +961,7 @@ Quindi, frantuma quel cuore vecchio e opaco!]]
     Text = "Seguendo la traccia: Follia"
   },
   Stage_125228_Name = {
-    Text = "Prova di Xu"
+    Text = "Livello di prova di Xu"
   },
   Stage_125229_Desc = {
     Text = "Crack—slurp—gorgoglio—mmph—\nStaremo insieme per sempre, staremo insieme per sempre.\nStaremo insieme per semPREPERsemprePERSEMpre-semPRE SEMPRE@4"
@@ -1713,7 +1713,7 @@ Il cibo ha ascoltato molti segreti, ma ovviamente non parla mai.]]
   Stage_130127_Desc = {
     Text = "La memoria è come un seme—contiene ogni cosa, eppure non rivela nulla.\nFinché l'acqua non la fa mettere radici e germogliare, finché la terra non la abbraccia, permettendole di trarre forza dalla realtà."
   },
-  Stage_130127_Name = {Text = "\"Memorie\""},
+  Stage_130127_Name = {Text = "\"Ricordi\""},
   Stage_130128_Desc = {
     Text = "Dipingi il soffitto del colore che ami, dipingi le pareti del colore che ami.\nRiempi il frigorifero con il cibo che ami, alleva l'animale domestico che amiamo entrambi.\nQuesta è la nostra casa, solo tua e mia."
   },
@@ -1937,9 +1937,6 @@ Anche se consumato dal Caro.]]
   },
   Stage_130163_Name = {
     Text = "Neurotrauma: VI"
-  },
-  Stage_130372_Name = {
-    Text = "Prova di Tsathoggua"
   },
   Stage_130373_Name = {
     Text = "Prova di Shaye"
@@ -2330,11 +2327,11 @@ Anche se consumato dal Caro.]]
   Stage_140300_Desc = {
     Text = "La memoria è come un seme—contiene ogni cosa, eppure non rivela nulla.\nFinché l'acqua non la fa mettere radici e germogliare, finché la terra non la abbraccia, permettendole di trarre forza dalla realtà."
   },
-  Stage_140300_Name = {Text = "\"Memorie\""},
+  Stage_140300_Name = {Text = "\"Ricordi\""},
   Stage_140301_Desc = {
     Text = "La memoria è come un seme—contiene ogni cosa, eppure non rivela nulla.\nFinché l'acqua non la fa mettere radici e germogliare, finché la terra non la abbraccia, permettendole di trarre forza dalla realtà."
   },
-  Stage_140301_Name = {Text = "\"Memorie\""},
+  Stage_140301_Name = {Text = "\"Ricordi\""},
   Stage_141032_Desc = {
     Text = "Combattimento simulato"
   },
@@ -2870,9 +2867,7 @@ Esiste proprio qui.]]
   },
   Stage_141749_Name = {Text = "Piuma: IV"},
   Stage_141750_Desc = {
-    Text = [[
-Oh, tu sei il piccolo frammento di un dio, il salvatore di Kadath, la speranza in ogni distruzione, la nuova vita in ogni vicolo cieco, e l'unico e inimitabile Custode di Mythag. 
-Stringi forte la chiave che ti ha portato fin qui, e il tuo cuore trabocca di determinazione. Ora... come andava quella frase...? Che la chiave d'argento ci guidi!]]
+    Text = "Oh, sei il minuscolo frammento di una divinità, il salvatore di Kadath, la speranza dentro ogni distruzione, la nuova vita in ogni vicolo cieco e l'unico e solo Custode di Mythag. \nStringi forte la chiave che ti ha portato fin qui e il tuo cuore trabocca di risolutezza. Ora... com'era quella frase...? Che la chiave d'argento possa guidarci!"
   },
   Stage_141750_Name = {
     Text = "Chiave: III"
@@ -2926,9 +2921,7 @@ Stringi forte la chiave che ti ha portato fin qui, e il tuo cuore trabocca di de
   },
   Stage_141760_Name = {Text = "Occhio: VI"},
   Stage_141761_Desc = {
-    Text = [[
-Oh, tu sei il piccolo frammento di un dio, il salvatore di Kadath, la speranza in ogni distruzione, la nuova vita in ogni vicolo cieco, e l'unico e inimitabile Custode di Mythag. 
-Stringi forte la chiave che ti ha portato fin qui, e il tuo cuore trabocca di determinazione. Ora... come andava quella frase...? Che la chiave d'argento ci guidi!]]
+    Text = "Oh, sei il minuscolo frammento di una divinità, il salvatore di Kadath, la speranza dentro ogni distruzione, la nuova vita in ogni vicolo cieco e l'unico e solo Custode di Mythag. \nStringi forte la chiave che ti ha portato fin qui e il tuo cuore trabocca di risolutezza. Ora... com'era quella frase...? Che la chiave d'argento possa guidarci!"
   },
   Stage_141761_Name = {Text = "Chiave: V"},
   Stage_141762_Desc = {
@@ -2962,9 +2955,7 @@ Stringi forte la chiave che ti ha portato fin qui, e il tuo cuore trabocca di de
     Text = "Sguardo dello Specchio: Parte II"
   },
   Stage_141768_Desc = {
-    Text = [[
-Oh, tu sei il piccolo frammento di un dio, il salvatore di Kadath, la speranza in ogni distruzione, la nuova vita in ogni vicolo cieco, e l'unico e inimitabile Custode di Mythag. 
-Stringi forte la chiave che ti ha portato fin qui, e il tuo cuore trabocca di determinazione. Ora... come andava quella frase...? Che la chiave d'argento ci guidi!]]
+    Text = "Oh, sei il minuscolo frammento di una divinità, il salvatore di Kadath, la speranza dentro ogni distruzione, la nuova vita in ogni vicolo cieco e l'unico e solo Custode di Mythag. \nStringi forte la chiave che ti ha portato fin qui e il tuo cuore trabocca di risolutezza. Ora... com'era quella frase...? Che la chiave d'argento possa guidarci!"
   },
   Stage_141768_Name = {Text = "Chiave: I"},
   Stage_141769_Desc = {
@@ -2988,9 +2979,7 @@ Stringi forte la chiave che ti ha portato fin qui, e il tuo cuore trabocca di de
   },
   Stage_141773_Name = {Text = "Filo: I"},
   Stage_141774_Desc = {
-    Text = [[
-Oh, tu sei il piccolo frammento di un dio, il salvatore di Kadath, la speranza in ogni distruzione, la nuova vita in ogni vicolo cieco, e l'unico e inimitabile Custode di Mythag. 
-Stringi forte la chiave che ti ha portato fin qui, e il tuo cuore trabocca di determinazione. Ora... come andava quella frase...? Che la chiave d'argento ci guidi!]]
+    Text = "Oh, sei il minuscolo frammento di una divinità, il salvatore di Kadath, la speranza dentro ogni distruzione, la nuova vita in ogni vicolo cieco e l'unico e solo Custode di Mythag. \nStringi forte la chiave che ti ha portato fin qui e il tuo cuore trabocca di risolutezza. Ora... com'era quella frase...? Che la chiave d'argento possa guidarci!"
   },
   Stage_141774_Name = {Text = "Chiave: VI"},
   Stage_141775_Desc = {
@@ -3010,9 +2999,7 @@ Stringi forte la chiave che ti ha portato fin qui, e il tuo cuore trabocca di de
     Text = "Corona: III"
   },
   Stage_141778_Desc = {
-    Text = [[
-Oh, tu sei il piccolo frammento di un dio, il salvatore di Kadath, la speranza in ogni distruzione, la nuova vita in ogni vicolo cieco, e l'unico e inimitabile Custode di Mythag. 
-Stringi forte la chiave che ti ha portato fin qui, e il tuo cuore trabocca di determinazione. Ora... come andava quella frase...? Che la chiave d'argento ci guidi!]]
+    Text = "Oh, sei il minuscolo frammento di una divinità, il salvatore di Kadath, la speranza dentro ogni distruzione, la nuova vita in ogni vicolo cieco e l'unico e solo Custode di Mythag. \nStringi forte la chiave che ti ha portato fin qui e il tuo cuore trabocca di risolutezza. Ora... com'era quella frase...? Che la chiave d'argento possa guidarci!"
   },
   Stage_141778_Name = {
     Text = "Chiave: Follia"
@@ -3046,15 +3033,11 @@ Stringi forte la chiave che ti ha portato fin qui, e il tuo cuore trabocca di de
   },
   Stage_141784_Name = {Text = "Piuma: II"},
   Stage_141785_Desc = {
-    Text = [[
-Oh, tu sei il piccolo frammento di un dio, il salvatore di Kadath, la speranza in ogni distruzione, la nuova vita in ogni vicolo cieco, e l'unico e inimitabile Custode di Mythag. 
-Stringi forte la chiave che ti ha portato fin qui, e il tuo cuore trabocca di determinazione. Ora... come andava quella frase...? Che la chiave d'argento ci guidi!]]
+    Text = "Oh, sei il minuscolo frammento di una divinità, il salvatore di Kadath, la speranza dentro ogni distruzione, la nuova vita in ogni vicolo cieco e l'unico e solo Custode di Mythag. \nStringi forte la chiave che ti ha portato fin qui e il tuo cuore trabocca di risolutezza. Ora... com'era quella frase...? Che la chiave d'argento possa guidarci!"
   },
   Stage_141785_Name = {Text = "Chiave: IV"},
   Stage_141786_Desc = {
-    Text = [[
-Oh, tu sei il piccolo frammento di un dio, il salvatore di Kadath, la speranza in ogni distruzione, la nuova vita in ogni vicolo cieco, e l'unico e inimitabile Custode di Mythag. 
-Stringi forte la chiave che ti ha portato fin qui, e il tuo cuore trabocca di determinazione. Ora... come andava quella frase...? Che la chiave d'argento ci guidi!]]
+    Text = "Oh, sei il minuscolo frammento di una divinità, il salvatore di Kadath, la speranza dentro ogni distruzione, la nuova vita in ogni vicolo cieco e l'unico e solo Custode di Mythag. \nStringi forte la chiave che ti ha portato fin qui e il tuo cuore trabocca di risolutezza. Ora... com'era quella frase...? Che la chiave d'argento possa guidarci!"
   },
   Stage_141786_Name = {Text = "Chiave: II"},
   Stage_141787_Desc = {
@@ -3753,7 +3736,9 @@ Alcune Piume non nascono per volare.]]
   Stage_146241_Desc = {
     Text = "Non addentrarsi docilmente in quella Buona Notte."
   },
-  Stage_146241_Name = {Text = "Buonanotte"},
+  Stage_146241_Name = {
+    Text = "Buona Notte"
+  },
   Stage_146242_Desc = {
     Text = "Il compagno di viaggio è anche Il Precursore, Lei ha raggiunto la linea della neve prima di voi.\nAffrontatelo: fin dall'Inizio, era un'esistenza da cui non si poteva fuggire."
   },
@@ -3789,7 +3774,9 @@ Alcune Piume non nascono per volare.]]
   Stage_146247_Desc = {
     Text = "Non addentrarsi docilmente in quella Buona Notte."
   },
-  Stage_146247_Name = {Text = "Buonanotte"},
+  Stage_146247_Name = {
+    Text = "Buona Notte"
+  },
   Stage_146248_Desc = {
     Text = "Tutti i commensali sono seduti, e la Divinità addormentata emette finalmente una risata.\nVoi non siete mai stati gli Ospiti invitati al banchetto."
   },
@@ -3839,430 +3826,6 @@ I desideri non sono mai stati un dono gratuito.]]
   },
   Stage_146355_Name = {
     Text = "Il Lungo Sogno"
-  },
-  Stage_146724_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146724_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146725_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146725_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146726_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146726_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146727_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146727_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146728_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146728_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146729_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146729_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146730_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146730_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146731_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146731_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146732_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146732_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146733_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146733_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146734_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146734_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146735_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146735_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146736_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146736_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146737_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146737_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146738_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146738_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146739_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146739_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146740_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146740_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146741_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146741_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146742_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146742_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146743_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146743_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146744_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146744_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146745_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146745_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146746_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146746_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146747_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146747_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146748_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146748_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146749_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146749_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146750_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146750_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146751_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146751_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146752_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146752_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146753_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146753_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146754_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146754_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146755_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146755_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146756_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146756_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146757_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146757_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146758_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146758_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146759_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146759_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146760_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146760_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146761_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146761_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146762_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146762_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146763_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146763_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146764_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146764_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146765_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146765_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146766_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146766_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146767_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146767_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146768_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146768_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146769_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146769_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146770_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146770_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146771_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146771_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146772_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146772_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146773_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146773_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146774_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146774_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146775_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146775_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146776_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146776_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146777_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146777_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146778_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146778_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146779_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146779_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146780_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146780_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146781_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146781_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146782_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146782_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146783_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146783_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146784_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146784_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146785_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146785_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146786_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146786_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Stage_146928_Desc = {
-    Text = "Una principessa in pericolo salvata da un cavaliere: questa è una storia tradizionale nota a tutti."
-  },
-  Stage_146928_Name = {
-    Text = "Principessa"
-  },
-  Stage_146929_Desc = {
-    Text = [[
-Il drago si risveglia, l'odio si riaccende. Il respiro della bestia erutta dalle rocce, il veleno della guerra arde furiosamente, ancora non spento.
-La terra tuona fragorosamente.]]
-  },
-  Stage_146929_Name = {
-    Text = "Tana del Drago"
-  },
-  Stage_146930_Desc = {
-    Text = "Il cavaliere si incamminò su strade sconosciute, attraversò pianure desolate e colline, con solo la sua ombra al seguito.\nForse era già morto, eppure senza testimoni, anche questo fu dimenticato.\nIl mondo era così silenzioso."
-  },
-  Stage_146930_Name = {Text = "Tumulo"},
-  Stage_146931_Desc = {
-    Text = "Quaranta giorni e quaranta notti di pioggia cadono sulla terra: non possiamo andare avanti, eppure continueremo."
-  },
-  Stage_146931_Name = {
-    Text = "Isola della Mela"
-  },
-  Stage_146932_Desc = {
-    Text = [[
-Il drago si risveglia, l'odio si riaccende. Il respiro della bestia erutta dalle rocce, il veleno della guerra arde furiosamente, ancora non spento.
-La terra tuona fragorosamente.]]
-  },
-  Stage_146932_Name = {
-    Text = "Tana del Drago"
-  },
-  Stage_146933_Desc = {
-    Text = "Sono le radici e i fiori del giardino del paradiso, la corona di ogni desiderio del mondo, un'abbondanza inesauribile.\nBevi il vino nel calice, e vedrai ciò che desideri più ardentemente."
-  },
-  Stage_146933_Name = {
-    Text = "Calice Sacro"
-  },
-  Stage_146934_Desc = {
-    Text = [[
-Il drago si risveglia, l'odio si riaccende. Il respiro della bestia erutta dalle rocce, il veleno della guerra arde furiosamente, ancora non spento.
-La terra tuona fragorosamente.]]
-  },
-  Stage_146934_Name = {
-    Text = "Tana del Drago"
   },
   Stage_147302_Desc = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
@@ -4618,8 +4181,2422 @@ La terra tuona fragorosamente.]]
   Stage_148358_Name = {
     Text = "Ferrovia Celeste Frenetica: Difficile"
   },
+  Stage_148700_Desc = {
+    Text = "La terra si estende sconfinata; il viaggio non conosce fine.\nÈ l'unico conforto sapere di non percorrere questa desolazione da soli."
+  },
+  Stage_148700_Name = {
+    Text = "Margine delle terre desolate: VI"
+  },
+  Stage_148701_Desc = {
+    Text = "La terra si estende sconfinata; il viaggio non conosce fine.\nÈ l'unico conforto sapere di non percorrere questa desolazione da soli."
+  },
+  Stage_148701_Name = {
+    Text = "Margine delle terre desolate: IV"
+  },
+  Stage_148702_Desc = {
+    Text = "In quale angolo oscuro hai abbandonato i desideri e le promesse della tua infanzia?\nUn arrivo tardivo ha ancora un significato—almeno per il cuore che batte dentro."
+  },
+  Stage_148702_Name = {
+    Text = "La promessa non mantenuta: VI"
+  },
+  Stage_148703_Desc = {
+    Text = "Carne in decomposizione sulla terra desolata, resti lasciati agli avvoltoi... di chi era l'amore, un tempo, e di chi il figlio?\nChiude gli occhi, scacciando quei pensieri.\nSono domande a cui è stata data risposta da tempo, domande prive di significato."
+  },
+  Stage_148703_Name = {
+    Text = "Ossa della Guerra: I"
+  },
+  Stage_148704_Desc = {
+    Text = "Il più delle volte non è il destino a trovarti—sei tu a scegliere il tuo destino."
+  },
+  Stage_148704_Name = {
+    Text = "Il Seggio Periglioso: Follia"
+  },
+  Stage_148705_Desc = {
+    Text = "Il più delle volte non è il destino a trovarti—sei tu a scegliere il tuo destino."
+  },
+  Stage_148705_Name = {
+    Text = "Il Seggio Periglioso: III"
+  },
+  Stage_148706_Desc = {
+    Text = [[
+Il drago si risveglia, l'odio si riaccende. Il respiro della bestia erutta dalle rocce, il veleno della guerra arde furiosamente, ancora non spento.
+La terra tuona fragorosamente.]]
+  },
+  Stage_148706_Name = {
+    Text = "Tana del Drago"
+  },
+  Stage_148707_Desc = {
+    Text = "La terra si estende sconfinata; il viaggio non conosce fine.\nÈ l'unico conforto sapere di non percorrere questa desolazione da soli."
+  },
+  Stage_148707_Name = {
+    Text = "Margine delle terre desolate: II"
+  },
+  Stage_148708_Desc = {
+    Text = "Superando indicibili avversità, l'eroe è giunto infine davanti alla torre. Eppure, mentre il corno risuona, non sa se ad attenderlo ci sia il trionfo o la rovina."
+  },
+  Stage_148708_Name = {
+    Text = "La Torre Oscura: V"
+  },
+  Stage_148709_Desc = {
+    Text = "In quale angolo oscuro hai abbandonato i desideri e le promesse della tua infanzia?\nUn arrivo tardivo ha ancora un significato—almeno per il cuore che batte dentro."
+  },
+  Stage_148709_Name = {
+    Text = "La promessa non mantenuta: II"
+  },
+  Stage_148710_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_148710_Name = {
+    Text = "Lo splendore finale: I"
+  },
+  Stage_148711_Desc = {
+    Text = "Sempre presente, mai traditore, è il tuo più vero amico e nemico.\nDalla culla alla tomba, non riuscirai mai a liberartene.\nÈ la tua stessa ombra."
+  },
+  Stage_148711_Name = {
+    Text = "Richiamo dell'ombra: VI"
+  },
+  Stage_148712_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_148712_Name = {
+    Text = "Il Cavaliere informe: VI"
+  },
+  Stage_148713_Desc = {
+    Text = "La terra si estende sconfinata; il viaggio non conosce fine.\nÈ l'unico conforto sapere di non percorrere questa desolazione da soli."
+  },
+  Stage_148713_Name = {
+    Text = "Margine delle terre desolate: III"
+  },
+  Stage_148714_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_148714_Name = {
+    Text = "Il Cavaliere informe: V"
+  },
+  Stage_148716_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_148716_Name = {
+    Text = "Lo splendore finale: III"
+  },
+  Stage_148717_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_148717_Name = {
+    Text = "Lo splendore finale: IV"
+  },
+  Stage_148718_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_148718_Name = {
+    Text = "Il cavaliere informe: I"
+  },
+  Stage_148719_Desc = {
+    Text = "Il cavaliere si incamminò su strade sconosciute, attraversò pianure desolate e colline, con solo la sua ombra al seguito.\nForse era già morto, eppure senza testimoni, anche questo fu dimenticato.\nIl mondo era così silenzioso."
+  },
+  Stage_148719_Name = {Text = "Tumulo"},
+  Stage_148720_Desc = {
+    Text = "In quale angolo oscuro hai abbandonato i desideri e le promesse della tua infanzia?\nUn arrivo tardivo ha ancora un significato—almeno per il cuore che batte dentro."
+  },
+  Stage_148720_Name = {
+    Text = "La promessa non mantenuta: V"
+  },
+  Stage_148721_Desc = {
+    Text = "Carne in decomposizione sulla terra desolata, resti lasciati agli avvoltoi... di chi era l'amore, un tempo, e di chi il figlio?\nChiude gli occhi, scacciando quei pensieri.\nSono domande a cui è stata data risposta da tempo, domande prive di significato."
+  },
+  Stage_148721_Name = {
+    Text = "Ossa della Guerra: VI"
+  },
+  Stage_148722_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_148722_Name = {
+    Text = "Il cavaliere informe: III"
+  },
+  Stage_148724_Desc = {
+    Text = "Scegli la tua fede come preferisci—dio o demone.\nEppure, solo quando le ombre prendono il sopravvento, molti comprendono:\nGli angeli si limitano a guardare dall'alto, mentre i diavoli camminano al tuo fianco."
+  },
+  Stage_148724_Name = {
+    Text = "Pellegrinaggio del Rancore: III"
+  },
+  Stage_148725_Desc = {
+    Text = "Carne in decomposizione sulla terra desolata, resti lasciati agli avvoltoi... di chi era l'amore, un tempo, e di chi il figlio?\nChiude gli occhi, scacciando quei pensieri.\nSono domande a cui è stata data risposta da tempo, domande prive di significato."
+  },
+  Stage_148725_Name = {
+    Text = "Ossa della guerra: Follia"
+  },
+  Stage_148726_Desc = {
+    Text = "Scegli la tua fede come preferisci—dio o demone.\nEppure, solo quando le ombre prendono il sopravvento, molti comprendono:\nGli angeli si limitano a guardare dall'alto, mentre i diavoli camminano al tuo fianco."
+  },
+  Stage_148726_Name = {
+    Text = "Pellegrinaggio del Rancore: VI"
+  },
+  Stage_148727_Desc = {
+    Text = "Sempre presente, mai traditore, è il tuo più vero amico e nemico.\nDalla culla alla tomba, non riuscirai mai a liberartene.\nÈ la tua stessa ombra."
+  },
+  Stage_148727_Name = {
+    Text = "Richiamo dell'ombra: IV"
+  },
+  Stage_148728_Desc = {
+    Text = "Sempre presente, mai traditore, è il tuo più vero amico e nemico.\nDalla culla alla tomba, non riuscirai mai a liberartene.\nÈ la tua stessa ombra."
+  },
+  Stage_148728_Name = {
+    Text = "Richiamo dell'ombra: Follia"
+  },
+  Stage_148729_Desc = {
+    Text = "In quale angolo oscuro hai abbandonato i desideri e le promesse della tua infanzia?\nUn arrivo tardivo ha ancora un significato—almeno per il cuore che batte dentro."
+  },
+  Stage_148729_Name = {
+    Text = "La promessa non mantenuta: I"
+  },
+  Stage_148730_Desc = {
+    Text = "Superando indicibili avversità, l'eroe è giunto infine davanti alla torre. Eppure, mentre il corno risuona, non sa se ad attenderlo ci sia il trionfo o la rovina."
+  },
+  Stage_148730_Name = {
+    Text = "La Torre Oscura: I"
+  },
+  Stage_148731_Desc = {
+    Text = "Superando indicibili avversità, l'eroe è giunto infine davanti alla torre. Eppure, mentre il corno risuona, non sa se ad attenderlo ci sia il trionfo o la rovina."
+  },
+  Stage_148731_Name = {
+    Text = "La Torre Oscura: III"
+  },
   Stage_148732_Name = {
     Text = "Rompitore di Giuramenti·Stadio della Prova di Ogier"
+  },
+  Stage_148733_Desc = {
+    Text = "Scegli la tua fede come preferisci—dio o demone.\nEppure, solo quando le ombre prendono il sopravvento, molti comprendono:\nGli angeli si limitano a guardare dall'alto, mentre i diavoli camminano al tuo fianco."
+  },
+  Stage_148733_Name = {
+    Text = "Pellegrinaggio del Rancore: II"
+  },
+  Stage_148734_Desc = {
+    Text = "Superando indicibili avversità, l'eroe è giunto infine davanti alla torre. Eppure, mentre il corno risuona, non sa se ad attenderlo ci sia il trionfo o la rovina."
+  },
+  Stage_148734_Name = {
+    Text = "La Torre Oscura: Follia"
+  },
+  Stage_148735_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_148735_Name = {
+    Text = "Lo splendore finale: V"
+  },
+  Stage_148736_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_148736_Name = {
+    Text = "Il cavaliere informe: IV"
+  },
+  Stage_148737_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_148737_Name = {
+    Text = "Il Cavaliere informe: Follia"
+  },
+  Stage_148738_Desc = {
+    Text = "Superando indicibili avversità, l'eroe è giunto infine davanti alla torre. Eppure, mentre il corno risuona, non sa se ad attenderlo ci sia il trionfo o la rovina."
+  },
+  Stage_148738_Name = {
+    Text = "La Torre Oscura: IV"
+  },
+  Stage_148739_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_148739_Name = {
+    Text = "Il cavaliere informe: II"
+  },
+  Stage_148740_Desc = {
+    Text = "Quaranta giorni e quaranta notti di pioggia cadono sulla terra: non possiamo andare avanti, eppure continueremo."
+  },
+  Stage_148740_Name = {Text = "La Ricerca"},
+  Stage_148741_Desc = {
+    Text = [[
+Il drago si risveglia, l'odio si riaccende. Il respiro della bestia erutta dalle rocce, il veleno della guerra arde furiosamente, ancora non spento.
+La terra tuona fragorosamente.]]
+  },
+  Stage_148741_Name = {
+    Text = "Tana del Drago"
+  },
+  Stage_148742_Desc = {
+    Text = "Superando indicibili avversità, l'eroe è giunto infine davanti alla torre. Eppure, mentre il corno risuona, non sa se ad attenderlo ci sia il trionfo o la rovina."
+  },
+  Stage_148742_Name = {
+    Text = "La Torre Oscura: VI"
+  },
+  Stage_148743_Desc = {
+    Text = "In quale angolo oscuro hai abbandonato i desideri e le promesse della tua infanzia?\nUn arrivo tardivo ha ancora un significato—almeno per il cuore che batte dentro."
+  },
+  Stage_148743_Name = {
+    Text = "La promessa non mantenuta: III"
+  },
+  Stage_148744_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_148744_Name = {
+    Text = "Lo splendore finale: Follia"
+  },
+  Stage_148745_Desc = {
+    Text = "In quale angolo oscuro hai abbandonato i desideri e le promesse della tua infanzia?\nUn arrivo tardivo ha ancora un significato—almeno per il cuore che batte dentro."
+  },
+  Stage_148745_Name = {
+    Text = "La promessa non mantenuta: IV"
+  },
+  Stage_148746_Desc = {
+    Text = "Scegli la tua fede come preferisci—dio o demone.\nEppure, solo quando le ombre prendono il sopravvento, molti comprendono:\nGli angeli si limitano a guardare dall'alto, mentre i diavoli camminano al tuo fianco."
+  },
+  Stage_148746_Name = {
+    Text = "Pellegrinaggio del Rancore: Follia"
+  },
+  Stage_148747_Desc = {
+    Text = "In quale angolo oscuro hai abbandonato i desideri e le promesse della tua infanzia?\nUn arrivo tardivo ha ancora un significato—almeno per il cuore che batte dentro."
+  },
+  Stage_148747_Name = {
+    Text = "La promessa non mantenuta: Follia"
+  },
+  Stage_148748_Desc = {
+    Text = "Sempre presente, mai traditore, è il tuo più vero amico e nemico.\nDalla culla alla tomba, non riuscirai mai a liberartene.\nÈ la tua stessa ombra."
+  },
+  Stage_148748_Name = {
+    Text = "Richiamo dell'ombra: II"
+  },
+  Stage_148749_Desc = {
+    Text = "Il più delle volte non è il destino a trovarti—sei tu a scegliere il tuo destino."
+  },
+  Stage_148749_Name = {
+    Text = "Il Seggio Periglioso: I"
+  },
+  Stage_148750_Desc = {
+    Text = "Sempre presente, mai traditore, è il tuo più vero amico e nemico.\nDalla culla alla tomba, non riuscirai mai a liberartene.\nÈ la tua stessa ombra."
+  },
+  Stage_148750_Name = {
+    Text = "Richiamo dell'ombra: III"
+  },
+  Stage_148751_Desc = {
+    Text = "Il più delle volte non è il destino a trovarti—sei tu a scegliere il tuo destino."
+  },
+  Stage_148751_Name = {
+    Text = "Il Seggio Periglioso: V"
+  },
+  Stage_148752_Desc = {
+    Text = "Sono le radici e i fiori del giardino del paradiso, la corona di ogni desiderio del mondo, un'abbondanza inesauribile.\nBevi il vino nel calice, e vedrai ciò che desideri più ardentemente."
+  },
+  Stage_148752_Name = {
+    Text = "Calice Sacro"
+  },
+  Stage_148753_Desc = {
+    Text = "Carne in decomposizione sulla terra desolata, resti lasciati agli avvoltoi... di chi era l'amore, un tempo, e di chi il figlio?\nChiude gli occhi, scacciando quei pensieri.\nSono domande a cui è stata data risposta da tempo, domande prive di significato."
+  },
+  Stage_148753_Name = {
+    Text = "Ossa della Guerra: II"
+  },
+  Stage_148754_Desc = {
+    Text = "Sempre presente, mai traditore, è il tuo più vero amico e nemico.\nDalla culla alla tomba, non riuscirai mai a liberartene.\nÈ la tua stessa ombra."
+  },
+  Stage_148754_Name = {
+    Text = "Richiamo dell'ombra: I"
+  },
+  Stage_148755_Desc = {
+    Text = "Sempre presente, mai traditore, è il tuo più vero amico e nemico.\nDalla culla alla tomba, non riuscirai mai a liberartene.\nÈ la tua stessa ombra."
+  },
+  Stage_148755_Name = {
+    Text = "Richiamo dell'ombra: V"
+  },
+  Stage_148756_Desc = {
+    Text = "Carne in decomposizione sulla terra desolata, resti lasciati agli avvoltoi... di chi era l'amore, un tempo, e di chi il figlio?\nChiude gli occhi, scacciando quei pensieri.\nSono domande a cui è stata data risposta da tempo, domande prive di significato."
+  },
+  Stage_148756_Name = {
+    Text = "Ossa della Guerra: V"
+  },
+  Stage_148757_Desc = {
+    Text = "La terra si estende sconfinata; il viaggio non conosce fine.\nÈ l'unico conforto sapere di non percorrere questa desolazione da soli."
+  },
+  Stage_148757_Name = {
+    Text = "Margine delle terre desolate: Follia"
+  },
+  Stage_148758_Desc = {
+    Text = "Superando indicibili avversità, l'eroe è giunto infine davanti alla torre. Eppure, mentre il corno risuona, non sa se ad attenderlo ci sia il trionfo o la rovina."
+  },
+  Stage_148758_Name = {
+    Text = "La Torre Oscura: II"
+  },
+  Stage_148759_Desc = {
+    Text = "Carne in decomposizione sulla terra desolata, resti lasciati agli avvoltoi... di chi era l'amore, un tempo, e di chi il figlio?\nChiude gli occhi, scacciando quei pensieri.\nSono domande a cui è stata data risposta da tempo, domande prive di significato."
+  },
+  Stage_148759_Name = {
+    Text = "Ossa della Guerra: IV"
+  },
+  Stage_148760_Desc = {
+    Text = "Il più delle volte non è il destino a trovarti—sei tu a scegliere il tuo destino."
+  },
+  Stage_148760_Name = {
+    Text = "Il Seggio Periglioso: II"
+  },
+  Stage_148761_Desc = {
+    Text = "Scegli la tua fede come preferisci—dio o demone.\nEppure, solo quando le ombre prendono il sopravvento, molti comprendono:\nGli angeli si limitano a guardare dall'alto, mentre i diavoli camminano al tuo fianco."
+  },
+  Stage_148761_Name = {
+    Text = "Pellegrinaggio del Rancore: IV"
+  },
+  Stage_148762_Desc = {
+    Text = "Il più delle volte non è il destino a trovarti—sei tu a scegliere il tuo destino."
+  },
+  Stage_148762_Name = {
+    Text = "Il Seggio Periglioso: IV"
+  },
+  Stage_148763_Desc = {
+    Text = "La terra si estende sconfinata; il viaggio non conosce fine.\nÈ l'unico conforto sapere di non percorrere questa desolazione da soli."
+  },
+  Stage_148763_Name = {
+    Text = "Margine delle terre desolate: V"
+  },
+  Stage_148764_Desc = {
+    Text = "Il più delle volte non è il destino a trovarti—sei tu a scegliere il tuo destino."
+  },
+  Stage_148764_Name = {
+    Text = "Il Seggio Periglioso: VI"
+  },
+  Stage_148765_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_148765_Name = {
+    Text = "Lo splendore finale: II"
+  },
+  Stage_148766_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_148766_Name = {
+    Text = "Lo splendore finale: VI"
+  },
+  Stage_148767_Desc = {
+    Text = [[
+Il drago si risveglia, l'odio si riaccende. Il respiro della bestia erutta dalle rocce, il veleno della guerra arde furiosamente, ancora non spento.
+La terra tuona fragorosamente.]]
+  },
+  Stage_148767_Name = {
+    Text = "Tana del Drago"
+  },
+  Stage_148768_Desc = {
+    Text = "Scegli la tua fede come preferisci—dio o demone.\nEppure, solo quando le ombre prendono il sopravvento, molti comprendono:\nGli angeli si limitano a guardare dall'alto, mentre i diavoli camminano al tuo fianco."
+  },
+  Stage_148768_Name = {
+    Text = "Pellegrinaggio del Rancore: V"
+  },
+  Stage_148769_Desc = {
+    Text = "Una principessa in pericolo salvata da un cavaliere: questa è una storia tradizionale nota a tutti."
+  },
+  Stage_148769_Name = {
+    Text = "Principessa"
+  },
+  Stage_148770_Desc = {
+    Text = "Scegli la tua fede come preferisci—dio o demone.\nEppure, solo quando le ombre prendono il sopravvento, molti comprendono:\nGli angeli si limitano a guardare dall'alto, mentre i diavoli camminano al tuo fianco."
+  },
+  Stage_148770_Name = {
+    Text = "Pellegrinaggio del Rancore: I"
+  },
+  Stage_148771_Desc = {
+    Text = "Carne in decomposizione sulla terra desolata, resti lasciati agli avvoltoi... di chi era l'amore, un tempo, e di chi il figlio?\nChiude gli occhi, scacciando quei pensieri.\nSono domande a cui è stata data risposta da tempo, domande prive di significato."
+  },
+  Stage_148771_Name = {
+    Text = "Ossa della Guerra: III"
+  },
+  Stage_148772_Desc = {
+    Text = "La terra si estende sconfinata; il viaggio non conosce fine.\nÈ l'unico conforto sapere di non percorrere questa desolazione da soli."
+  },
+  Stage_148772_Name = {
+    Text = "Margine delle terre desolate: I"
+  },
+  Stage_150901_Desc = {
+    Text = "Combattimento simulato"
+  },
+  Stage_150901_Name = {
+    Text = "Test Battaglia Simulata"
+  },
+  Stage_150977_Desc = {
+    Text = "Riservato ai test interni"
+  },
+  Stage_150977_Name = {
+    Text = "Ambiente di test·Audio casuale"
+  },
+  Stage_151420_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151420_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151421_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151421_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151422_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151422_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151423_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151423_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151424_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151424_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151425_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151425_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151426_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151426_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151427_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151427_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151428_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151428_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151429_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151429_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151430_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151430_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151431_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151431_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151432_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151432_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151433_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151433_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151434_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151434_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151435_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151435_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151436_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151436_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151437_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151437_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151438_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151438_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151439_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151439_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151440_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151440_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151441_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151441_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151442_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151442_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151443_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151443_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151444_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151444_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151445_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151445_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151446_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151446_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_151778_Desc = {
+    Text = "Alzatevi, lupi mannari: la luna cremisi è alta nel cielo. Aprite gli occhi e accertatevi che ci siate tutti. Leccate il sangue dai vostri artigli e trasformate questa foresta pacifica nel vostro mattatoio. Fino all'alba, ne sarete gli incontrastati padroni."
+  },
+  Stage_151778_Name = {
+    Text = "Gli Assassini: Follia"
+  },
+  Stage_151779_Desc = {
+    Text = "Piano, piano: non lasciare che quelle creature pericolose fiutino il tuo odore. Il Veggente è l'ancora di salvezza degli innocenti; solo tu puoi stanare gli assassini tra noi."
+  },
+  Stage_151779_Name = {
+    Text = "La Veggente: III"
+  },
+  Stage_151780_Desc = {
+    Text = "È calata la notte, giocatori.\nProprio come nella vita reale, non puoi scegliere il ruolo che ti tocca."
+  },
+  Stage_151780_Name = {
+    Text = "Cala la notte, chiudi gli occhi: IV"
+  },
+  Stage_151781_Desc = {
+    Text = "Oh, dolce cavaliere con lo scudo. Un cavaliere divorato dalle tenebre. Un cavaliere che può proteggere una sola persona. \nRiuscirai a individuare la tua adorata principessa strega tra le ombre della notte?"
+  },
+  Stage_151781_Name = {
+    Text = "Il Cavaliere: V"
+  },
+  Stage_151782_Desc = {
+    Text = "Oh, dolce cavaliere con lo scudo. Un cavaliere divorato dalle tenebre. Un cavaliere che può proteggere una sola persona. \nRiuscirai a individuare la tua adorata principessa strega tra le ombre della notte?"
+  },
+  Stage_151782_Name = {
+    Text = "Il Cavaliere: III"
+  },
+  Stage_151783_Desc = {
+    Text = "Strega, apri gli occhi. Hai un veleno e un antidoto, ma la lama di un assassino pende sopra di te, e l'antidoto non può salvarti la vita. Questo è il tuo veleno: ne basta una goccia per morire. Lo verserai nei fiumi e nei torrenti?"
+  },
+  Stage_151783_Name = {
+    Text = "La Strega: I"
+  },
+  Stage_151784_Desc = {
+    Text = "Alzatevi, lupi mannari: la luna cremisi è alta nel cielo. Aprite gli occhi e accertatevi che ci siate tutti. Leccate il sangue dai vostri artigli e trasformate questa foresta pacifica nel vostro mattatoio. Fino all'alba, ne sarete gli incontrastati padroni."
+  },
+  Stage_151784_Name = {
+    Text = "Gli Assassini: I"
+  },
+  Stage_151785_Desc = {
+    Text = "È calata la notte, giocatori.\nProprio come nella vita reale, non puoi scegliere il ruolo che ti tocca."
+  },
+  Stage_151785_Name = {
+    Text = "Cala la notte, chiudi gli occhi: V"
+  },
+  Stage_151786_Desc = {
+    Text = "Piano, piano: non lasciare che quelle creature pericolose fiutino il tuo odore. Il Veggente è l'ancora di salvezza degli innocenti; solo tu puoi stanare gli assassini tra noi."
+  },
+  Stage_151786_Name = {
+    Text = "La Veggente: V"
+  },
+  Stage_151787_Desc = {
+    Text = "Potresti non rivederli mai più.\nCiò che rende la lettera così preziosa è il tempo che passa lentamente mentre aspetti una risposta."
+  },
+  Stage_151787_Name = {
+    Text = "Una lettera"
+  },
+  Stage_151788_Desc = {
+    Text = "In questa crudele foresta, dove i forti divorano i deboli, l'unica consolazione è l'ultimo colpo che puoi sparare mentre cadi."
+  },
+  Stage_151788_Name = {
+    Text = "Il Cacciatore: I"
+  },
+  Stage_151789_Desc = {
+    Text = "Strega, apri gli occhi. Hai un veleno e un antidoto, ma la lama di un assassino pende sopra di te, e l'antidoto non può salvarti la vita. Questo è il tuo veleno: ne basta una goccia per morire. Lo verserai nei fiumi e nei torrenti?"
+  },
+  Stage_151789_Name = {
+    Text = "La Strega: Follia"
+  },
+  Stage_151790_Desc = {
+    Text = "Care anime dipartite, prendiamoci per mano. In questa nuova alba, torneremo tutti al fiume del nulla e passeremo al ciclo successivo."
+  },
+  Stage_151790_Name = {
+    Text = "L'alba è giunta: III"
+  },
+  Stage_151791_Desc = {
+    Text = "Alzatevi, lupi mannari: la luna cremisi è alta nel cielo. Aprite gli occhi e accertatevi che ci siate tutti. Leccate il sangue dai vostri artigli e trasformate questa foresta pacifica nel vostro mattatoio. Fino all'alba, ne sarete gli incontrastati padroni."
+  },
+  Stage_151791_Name = {
+    Text = "Gli Assassini: IV"
+  },
+  Stage_151792_Desc = {
+    Text = "Piano, piano: non lasciare che quelle creature pericolose fiutino il tuo odore. Il Veggente è l'ancora di salvezza degli innocenti; solo tu puoi stanare gli assassini tra noi."
+  },
+  Stage_151792_Name = {
+    Text = "La Veggente: IV"
+  },
+  Stage_151793_Desc = {
+    Text = "In questa crudele foresta, dove i forti divorano i deboli, l'unica consolazione è l'ultimo colpo che puoi sparare mentre cadi."
+  },
+  Stage_151793_Name = {
+    Text = "Il Cacciatore: Follia"
+  },
+  Stage_151794_Desc = {
+    Text = "È calata la notte, giocatori.\nProprio come nella vita reale, non puoi scegliere il ruolo che ti tocca."
+  },
+  Stage_151794_Name = {
+    Text = "Cala la notte, chiudi gli occhi: I"
+  },
+  Stage_151795_Desc = {
+    Text = "Piano, piano: non lasciare che quelle creature pericolose fiutino il tuo odore. Il Veggente è l'ancora di salvezza degli innocenti; solo tu puoi stanare gli assassini tra noi."
+  },
+  Stage_151795_Name = {
+    Text = "La Veggente: II"
+  },
+  Stage_151796_Desc = {
+    Text = "In questa crudele foresta, dove i forti divorano i deboli, l'unica consolazione è l'ultimo colpo che puoi sparare mentre cadi."
+  },
+  Stage_151796_Name = {
+    Text = "Il Cacciatore: VI"
+  },
+  Stage_151797_Desc = {
+    Text = "Fissi il cappello, e il cappello ricambia il tuo sguardo.\nDice: \"Gubble gubble?\"\nNon pronunciò mai più una parola."
+  },
+  Stage_151797_Name = {Text = "Gubble"},
+  Stage_151798_Desc = {
+    Text = "Strega, apri gli occhi. Hai un veleno e un antidoto, ma la lama di un assassino pende sopra di te, e l'antidoto non può salvarti la vita. Questo è il tuo veleno: ne basta una goccia per morire. Lo verserai nei fiumi e nei torrenti?"
+  },
+  Stage_151798_Name = {
+    Text = "La Strega: IV"
+  },
+  Stage_151799_Desc = {
+    Text = "Spesso si sente come un taglio pregiato di carne, marinato nell'amore.\nÈ stata una sua scelta? O no? Aveva un'altra scelta?\nNessuno conosce la risposta, nemmeno il Veggente più erudito del mondo."
+  },
+  Stage_151799_Name = {
+    Text = "Ad Aequidan"
+  },
+  Stage_151800_Desc = {
+    Text = "Oh, dolce cavaliere con lo scudo. Un cavaliere divorato dalle tenebre. Un cavaliere che può proteggere una sola persona. \nRiuscirai a individuare la tua adorata principessa strega tra le ombre della notte?"
+  },
+  Stage_151800_Name = {
+    Text = "Il Cavaliere: Follia"
+  },
+  Stage_151801_Desc = {
+    Text = "In questa crudele foresta, dove i forti divorano i deboli, l'unica consolazione è l'ultimo colpo che puoi sparare mentre cadi."
+  },
+  Stage_151801_Name = {
+    Text = "Il Cacciatore: IV"
+  },
+  Stage_151802_Desc = {
+    Text = "Care anime dipartite, prendiamoci per mano. In questa nuova alba, torneremo tutti al fiume del nulla e passeremo al ciclo successivo."
+  },
+  Stage_151802_Name = {
+    Text = "L'alba è giunta: Follia"
+  },
+  Stage_151803_Desc = {
+    Text = "Care anime dipartite, prendiamoci per mano. In questa nuova alba, torneremo tutti al fiume del nulla e passeremo al ciclo successivo."
+  },
+  Stage_151803_Name = {
+    Text = "L'alba è giunta: IV"
+  },
+  Stage_151804_Desc = {
+    Text = "È calata la notte, giocatori.\nProprio come nella vita reale, non puoi scegliere il ruolo che ti tocca."
+  },
+  Stage_151804_Name = {
+    Text = "Cala la notte, chiudi gli occhi: III"
+  },
+  Stage_151805_Desc = {
+    Text = "È calata la notte, giocatori.\nProprio come nella vita reale, non puoi scegliere il ruolo che ti tocca."
+  },
+  Stage_151805_Name = {
+    Text = "Cala la notte, chiudi gli occhi: VI"
+  },
+  Stage_151806_Name = {
+    Text = "Stadio di prova di Vivian"
+  },
+  Stage_151807_Desc = {
+    Text = "Alzatevi, lupi mannari: la luna cremisi è alta nel cielo. Aprite gli occhi e accertatevi che ci siate tutti. Leccate il sangue dai vostri artigli e trasformate questa foresta pacifica nel vostro mattatoio. Fino all'alba, ne sarete gli incontrastati padroni."
+  },
+  Stage_151807_Name = {
+    Text = "Gli Assassini: VI"
+  },
+  Stage_151808_Desc = {
+    Text = "Oh, dolce cavaliere con lo scudo. Un cavaliere divorato dalle tenebre. Un cavaliere che può proteggere una sola persona. \nRiuscirai a individuare la tua adorata principessa strega tra le ombre della notte?"
+  },
+  Stage_151808_Name = {
+    Text = "Il Cavaliere: II"
+  },
+  Stage_151809_Desc = {
+    Text = "Care anime dipartite, prendiamoci per mano. In questa nuova alba, torneremo tutti al fiume del nulla e passeremo al ciclo successivo."
+  },
+  Stage_151809_Name = {
+    Text = "L'alba è giunta: V"
+  },
+  Stage_151810_Desc = {
+    Text = "Strega, apri gli occhi. Hai un veleno e un antidoto, ma la lama di un assassino pende sopra di te, e l'antidoto non può salvarti la vita. Questo è il tuo veleno: ne basta una goccia per morire. Lo verserai nei fiumi e nei torrenti?"
+  },
+  Stage_151810_Name = {
+    Text = "La Strega: VI"
+  },
+  Stage_151811_Desc = {
+    Text = "È calata la notte, giocatori.\nProprio come nella vita reale, non puoi scegliere il ruolo che ti tocca."
+  },
+  Stage_151811_Name = {
+    Text = "Cala la notte, chiudi gli occhi: Follia"
+  },
+  Stage_151812_Desc = {
+    Text = "Quel che è fatto è fatto.\nOra ciò che conta di più è dormire bene stanotte."
+  },
+  Stage_151812_Name = {Text = "Sopore"},
+  Stage_151813_Desc = {
+    Text = "È calata la notte, giocatori.\nProprio come nella vita reale, non puoi scegliere il ruolo che ti tocca."
+  },
+  Stage_151813_Name = {
+    Text = "Cala la notte, chiudi gli occhi: II"
+  },
+  Stage_151814_Desc = {
+    Text = "Alzatevi, lupi mannari: la luna cremisi è alta nel cielo. Aprite gli occhi e accertatevi che ci siate tutti. Leccate il sangue dai vostri artigli e trasformate questa foresta pacifica nel vostro mattatoio. Fino all'alba, ne sarete gli incontrastati padroni."
+  },
+  Stage_151814_Name = {
+    Text = "Gli Assassini: II"
+  },
+  Stage_151815_Desc = {
+    Text = "Care anime dipartite, prendiamoci per mano. In questa nuova alba, torneremo tutti al fiume del nulla e passeremo al ciclo successivo."
+  },
+  Stage_151815_Name = {
+    Text = "L'alba è giunta: VI"
+  },
+  Stage_151816_Desc = {
+    Text = "In questa crudele foresta, dove i forti divorano i deboli, l'unica consolazione è l'ultimo colpo che puoi sparare mentre cadi."
+  },
+  Stage_151816_Name = {
+    Text = "Il Cacciatore: V"
+  },
+  Stage_151817_Desc = {
+    Text = "Alzatevi, lupi mannari: la luna cremisi è alta nel cielo. Aprite gli occhi e accertatevi che ci siate tutti. Leccate il sangue dai vostri artigli e trasformate questa foresta pacifica nel vostro mattatoio. Fino all'alba, ne sarete gli incontrastati padroni."
+  },
+  Stage_151817_Name = {
+    Text = "Gli Assassini: III"
+  },
+  Stage_151818_Desc = {
+    Text = "Oh, dolce cavaliere con lo scudo. Un cavaliere divorato dalle tenebre. Un cavaliere che può proteggere una sola persona. \nRiuscirai a individuare la tua adorata principessa strega tra le ombre della notte?"
+  },
+  Stage_151818_Name = {
+    Text = "Il Cavaliere: IV"
+  },
+  Stage_151819_Desc = {
+    Text = "Piano, piano: non lasciare che quelle creature pericolose fiutino il tuo odore. Il Veggente è l'ancora di salvezza degli innocenti; solo tu puoi stanare gli assassini tra noi."
+  },
+  Stage_151819_Name = {
+    Text = "Il Veggente: Follia"
+  },
+  Stage_151820_Desc = {
+    Text = "In questa crudele foresta, dove i forti divorano i deboli, l'unica consolazione è l'ultimo colpo che puoi sparare mentre cadi."
+  },
+  Stage_151820_Name = {
+    Text = "Il Cacciatore: III"
+  },
+  Stage_151821_Desc = {
+    Text = "Care anime dipartite, prendiamoci per mano. In questa nuova alba, torneremo tutti al fiume del nulla e passeremo al ciclo successivo."
+  },
+  Stage_151821_Name = {
+    Text = "L'alba è giunta: II"
+  },
+  Stage_151822_Desc = {
+    Text = "Oh, dolce cavaliere con lo scudo. Un cavaliere divorato dalle tenebre. Un cavaliere che può proteggere una sola persona. \nRiuscirai a individuare la tua adorata principessa strega tra le ombre della notte?"
+  },
+  Stage_151822_Name = {
+    Text = "Il Cavaliere: VI"
+  },
+  Stage_151823_Desc = {
+    Text = "Oh, dolce cavaliere con lo scudo. Un cavaliere divorato dalle tenebre. Un cavaliere che può proteggere una sola persona. \nRiuscirai a individuare la tua adorata principessa strega tra le ombre della notte?"
+  },
+  Stage_151823_Name = {
+    Text = "Il Cavaliere: I"
+  },
+  Stage_151824_Desc = {
+    Text = "Strega, apri gli occhi. Hai un veleno e un antidoto, ma la lama di un assassino pende sopra di te, e l'antidoto non può salvarti la vita. Questo è il tuo veleno: ne basta una goccia per morire. Lo verserai nei fiumi e nei torrenti?"
+  },
+  Stage_151824_Name = {
+    Text = "La Strega: III"
+  },
+  Stage_151825_Desc = {
+    Text = "Care anime dipartite, prendiamoci per mano. In questa nuova alba, torneremo tutti al fiume del nulla e passeremo al ciclo successivo."
+  },
+  Stage_151825_Name = {
+    Text = "L'alba è giunta: I"
+  },
+  Stage_151826_Desc = {
+    Text = "Piano, piano: non lasciare che quelle creature pericolose fiutino il tuo odore. Il Veggente è l'ancora di salvezza degli innocenti; solo tu puoi stanare gli assassini tra noi."
+  },
+  Stage_151826_Name = {
+    Text = "La Veggente: I"
+  },
+  Stage_151828_Desc = {
+    Text = "Strega, apri gli occhi. Hai un veleno e un antidoto, ma la lama di un assassino pende sopra di te, e l'antidoto non può salvarti la vita. Questo è il tuo veleno: ne basta una goccia per morire. Lo verserai nei fiumi e nei torrenti?"
+  },
+  Stage_151828_Name = {
+    Text = "La Strega: II"
+  },
+  Stage_151829_Desc = {
+    Text = "In questa crudele foresta, dove i forti divorano i deboli, l'unica consolazione è l'ultimo colpo che puoi sparare mentre cadi."
+  },
+  Stage_151829_Name = {
+    Text = "Il Cacciatore: II"
+  },
+  Stage_151830_Desc = {
+    Text = "Siamo sempre alla ricerca di un modo sicuro per vincere, senza mai fermarci a pensare che potrebbe essere proprio il motivo per cui perdiamo."
+  },
+  Stage_151830_Name = {
+    Text = "Sette Templi"
+  },
+  Stage_151831_Desc = {
+    Text = "Alzatevi, lupi mannari: la luna cremisi è alta nel cielo. Aprite gli occhi e accertatevi che ci siate tutti. Leccate il sangue dai vostri artigli e trasformate questa foresta pacifica nel vostro mattatoio. Fino all'alba, ne sarete gli incontrastati padroni."
+  },
+  Stage_151831_Name = {
+    Text = "Gli Assassini: V"
+  },
+  Stage_151832_Desc = {
+    Text = "Strega, apri gli occhi. Hai un veleno e un antidoto, ma la lama di un assassino pende sopra di te, e l'antidoto non può salvarti la vita. Questo è il tuo veleno: ne basta una goccia per morire. Lo verserai nei fiumi e nei torrenti?"
+  },
+  Stage_151832_Name = {
+    Text = "La Strega: V"
+  },
+  Stage_151833_Desc = {
+    Text = "Piano, piano: non lasciare che quelle creature pericolose fiutino il tuo odore. Il Veggente è l'ancora di salvezza degli innocenti; solo tu puoi stanare gli assassini tra noi."
+  },
+  Stage_151833_Name = {
+    Text = "Il Veggente: VI"
+  },
+  Stage_152428_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_152428_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_152429_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_152429_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_152430_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_152430_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_152431_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_152431_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_152432_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_152432_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_152720_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_152720_Name = {
+    Text = "Lo splendore finale: IV"
+  },
+  Stage_152721_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_152721_Name = {
+    Text = "Lo splendore finale: VI"
+  },
+  Stage_152722_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_152722_Name = {
+    Text = "Il Cavaliere informe: Follia"
+  },
+  Stage_152723_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_152723_Name = {
+    Text = "Lo splendore finale: Follia"
+  },
+  Stage_152724_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_152724_Name = {
+    Text = "Il Cavaliere informe: VI"
+  },
+  Stage_152725_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_152725_Name = {
+    Text = "Il cavaliere informe: II"
+  },
+  Stage_152726_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_152726_Name = {
+    Text = "Lo splendore finale: V"
+  },
+  Stage_152727_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_152727_Name = {
+    Text = "Il cavaliere informe: IV"
+  },
+  Stage_152728_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_152728_Name = {
+    Text = "Lo splendore finale: II"
+  },
+  Stage_152729_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_152729_Name = {
+    Text = "Il Cavaliere informe: V"
+  },
+  Stage_152730_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_152730_Name = {
+    Text = "Lo splendore finale: I"
+  },
+  Stage_152731_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_152731_Name = {
+    Text = "Il cavaliere informe: I"
+  },
+  Stage_152732_Desc = {
+    Text = [[
+Solo alla fine della vita si scorge la vera luce.
+Nel profondo di quell'illusione accecante, si intravede il bambino che si era un tempo.]]
+  },
+  Stage_152732_Name = {
+    Text = "Lo splendore finale: III"
+  },
+  Stage_152733_Desc = {
+    Text = "Un cavaliere non è che uno spettro; sono la lealtà, il valore e la virtù a dargli forma.\nAlla fine della storia, quando cade l'ultimo regno della cavalleria, l'antico titolo svanisce dal mondo.\nForse, un cavaliere senza macchia era privo di forma fin dal principio..."
+  },
+  Stage_152733_Name = {
+    Text = "Il cavaliere informe: III"
+  },
+  Stage_153176_Name = {Text = "Zona 2: @4"},
+  Stage_153177_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153177_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153178_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153178_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153179_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153179_Name = {Text = "Zona 5: @4"},
+  Stage_153180_Name = {Text = "Zona 1: @4"},
+  Stage_153181_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153181_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153182_Name = {Text = "Zona 3: @4"},
+  Stage_153183_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153183_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153184_Name = {Text = "Zona 4: @4"},
+  Stage_153185_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153185_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153369_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153369_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153370_Name = {Text = "Zona 4: @4"},
+  Stage_153371_Name = {Text = "Zona 2: @4"},
+  Stage_153372_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153372_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153373_Name = {Text = "Zona 1: @4"},
+  Stage_153374_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153374_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153375_Name = {Text = "Zona 2: @4"},
+  Stage_153376_Name = {Text = "Zona 2: @4"},
+  Stage_153377_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153377_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153378_Name = {Text = "Zona 3: @4"},
+  Stage_153379_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153379_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153380_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153380_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153381_Name = {Text = "Zona 2: @4"},
+  Stage_153382_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153382_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153383_Name = {Text = "Zona 1: @4"},
+  Stage_153384_Name = {Text = "Zona 4: @4"},
+  Stage_153385_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153385_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153386_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153386_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153387_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153387_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153388_Name = {Text = "Zona 3: @4"},
+  Stage_153389_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153389_Name = {Text = "Zona 5: @4"},
+  Stage_153390_Name = {Text = "Zona 2: @4"},
+  Stage_153391_Name = {Text = "Zona 2: @4"},
+  Stage_153392_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153392_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153393_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153393_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153394_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153394_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153395_Name = {Text = "Zona 3: @4"},
+  Stage_153396_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153396_Name = {Text = "Zona 5: @4"},
+  Stage_153397_Name = {Text = "Zona 3: @4"},
+  Stage_153398_Name = {Text = "Zona 1: @4"},
+  Stage_153399_Name = {Text = "Zona 4: @4"},
+  Stage_153400_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153400_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153401_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153401_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153402_Name = {Text = "Zona 4: @4"},
+  Stage_153403_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153403_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153404_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153404_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153405_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153405_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153406_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153406_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153407_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153407_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153408_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153408_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153409_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153409_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153410_Name = {Text = "Zona 4: @4"},
+  Stage_153411_Name = {Text = "Zona 4: @4"},
+  Stage_153412_Name = {Text = "Zona 1: @4"},
+  Stage_153413_Name = {Text = "Zona 4: @4"},
+  Stage_153414_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153414_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153415_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153415_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153416_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153416_Name = {Text = "Zona 5: @4"},
+  Stage_153417_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153417_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153418_Name = {Text = "Zona 3: @4"},
+  Stage_153419_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153419_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153420_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153420_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153421_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153421_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153422_Name = {Text = "Zona 2: @4"},
+  Stage_153423_Name = {Text = "Zona 2: @4"},
+  Stage_153424_Name = {Text = "Zona 1: @4"},
+  Stage_153425_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153425_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153426_Name = {Text = "Zona 2: @4"},
+  Stage_153427_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153427_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153428_Name = {Text = "Zona 3: @4"},
+  Stage_153429_Name = {Text = "Zona 3: @4"},
+  Stage_153430_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153430_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153431_Name = {Text = "Zona 2: @4"},
+  Stage_153432_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153432_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153433_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153433_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153434_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153434_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153435_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153435_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153436_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153436_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153437_Name = {Text = "Zona 1: @4"},
+  Stage_153438_Name = {Text = "Zona 2: @4"},
+  Stage_153439_Name = {Text = "Zona 4: @4"},
+  Stage_153440_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153440_Name = {Text = "Zona 5: @4"},
+  Stage_153441_Name = {Text = "Zona 3: @4"},
+  Stage_153442_Name = {Text = "Zona 1: @4"},
+  Stage_153443_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153443_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153444_Name = {Text = "Zona 3: @4"},
+  Stage_153445_Name = {Text = "Zona 4: @4"},
+  Stage_153446_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153446_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153447_Name = {Text = "Zona 3: @4"},
+  Stage_153448_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153448_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153449_Name = {Text = "Zona 1: @4"},
+  Stage_153450_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153450_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153451_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153451_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153452_Name = {Text = "Zona 4: @4"},
+  Stage_153453_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153453_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153454_Name = {Text = "Zona 4: @4"},
+  Stage_153455_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153455_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153456_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153456_Name = {Text = "Zona 5: @4"},
+  Stage_153457_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153457_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153458_Name = {Text = "Zona 1: @4"},
+  Stage_153459_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153459_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153460_Name = {Text = "Zona 1: @4"},
+  Stage_153461_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153461_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153462_Name = {Text = "Zona 3: @4"},
+  Stage_153463_Name = {Text = "Zona 1: @4"},
+  Stage_153464_Name = {Text = "Zona 1: @4"},
+  Stage_153465_Name = {Text = "Zona 2: @4"},
+  Stage_153466_Name = {Text = "Zona 1: @4"},
+  Stage_153467_Name = {Text = "Zona 4: @4"},
+  Stage_153468_Name = {Text = "Zona 4: @4"},
+  Stage_153469_Name = {Text = "Zona 4: @4"},
+  Stage_153470_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153470_Name = {Text = "Zona 5: @4"},
+  Stage_153471_Name = {Text = "Zona 2: @4"},
+  Stage_153472_Name = {Text = "Zona 4: @4"},
+  Stage_153473_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153473_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153474_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153474_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153475_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153475_Name = {Text = "Zona 5: @4"},
+  Stage_153476_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153476_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153477_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153477_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153478_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153478_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153479_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153479_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153480_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153480_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153481_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153481_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153482_Name = {Text = "Zona 3: @4"},
+  Stage_153483_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153483_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153484_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153484_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153485_Name = {Text = "Zona 3: @4"},
+  Stage_153486_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153486_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153487_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153487_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153488_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153488_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153489_Name = {Text = "Zona 2: @4"},
+  Stage_153490_Name = {Text = "Zona 1: @4"},
+  Stage_153491_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153491_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153492_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153492_Name = {Text = "Zona 5: @4"},
+  Stage_153493_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153493_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153494_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153494_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153495_Name = {Text = "Zona 1: @4"},
+  Stage_153496_Name = {Text = "Zona 1: @4"},
+  Stage_153497_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153497_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153498_Name = {Text = "Zona 1: @4"},
+  Stage_153499_Name = {Text = "Zona 4: @4"},
+  Stage_153500_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153500_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153501_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153501_Name = {Text = "Zona 5: @4"},
+  Stage_153502_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153502_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153503_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153503_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153504_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153504_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153505_Name = {Text = "Zona 3: @4"},
+  Stage_153506_Name = {Text = "Zona 2: @4"},
+  Stage_153507_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153507_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153508_Name = {Text = "Zona 3: @4"},
+  Stage_153509_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153509_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153510_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153510_Name = {Text = "Zona 5: @4"},
+  Stage_153511_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153511_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153512_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153512_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153513_Name = {Text = "Zona 4: @4"},
+  Stage_153514_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153514_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153515_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153515_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153516_Name = {Text = "Zona 4: @4"},
+  Stage_153517_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153517_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153518_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153518_Name = {Text = "Zona 5: @4"},
+  Stage_153519_Name = {Text = "Zona 2: @4"},
+  Stage_153520_Name = {Text = "Zona 3: @4"},
+  Stage_153521_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153521_Name = {Text = "Zona 5: @4"},
+  Stage_153522_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153522_Name = {Text = "Zona 5: @4"},
+  Stage_153523_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153523_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153524_Name = {Text = "Zona 4: @4"},
+  Stage_153525_Name = {Text = "Zona 2: @4"},
+  Stage_153526_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153526_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153527_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153527_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153528_Name = {Text = "Zona 2: @4"},
+  Stage_153529_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153529_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153530_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153530_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153531_Name = {Text = "Zona 4: @4"},
+  Stage_153532_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153532_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153533_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153533_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153534_Name = {Text = "Zona 1: @4"},
+  Stage_153535_Name = {Text = "Zona 4: @4"},
+  Stage_153536_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153536_Name = {Text = "Zona 5: @4"},
+  Stage_153537_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153537_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153538_Name = {Text = "Zona 2: @4"},
+  Stage_153539_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153539_Name = {Text = "Zona 5: @4"},
+  Stage_153540_Name = {Text = "Zona 1: @4"},
+  Stage_153541_Name = {Text = "Zona 1: @4"},
+  Stage_153542_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153542_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153543_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153543_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153544_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153544_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153545_Name = {Text = "Zona 1: @4"},
+  Stage_153546_Name = {Text = "Zona 2: @4"},
+  Stage_153547_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153547_Name = {Text = "Zona 5: @4"},
+  Stage_153548_Name = {Text = "Zona 4: @4"},
+  Stage_153549_Name = {Text = "Zona 3: @4"},
+  Stage_153550_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153550_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153551_Name = {Text = "Zona 2: @4"},
+  Stage_153552_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153552_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153553_Name = {Text = "Zona 2: @4"},
+  Stage_153554_Name = {Text = "Zona 4: @4"},
+  Stage_153555_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153555_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153556_Name = {Text = "Zona 4: @4"},
+  Stage_153557_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153557_Name = {Text = "Zona 5: @4"},
+  Stage_153558_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153558_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153559_Name = {Text = "Zona 2: @4"},
+  Stage_153560_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153560_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153561_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153561_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153562_Name = {Text = "Zona 2: @4"},
+  Stage_153563_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153563_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153564_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153564_Name = {Text = "Zona 5: @4"},
+  Stage_153565_Name = {Text = "Zona 1: @4"},
+  Stage_153566_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153566_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153567_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153567_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153568_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153568_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153569_Name = {Text = "Zona 4: @4"},
+  Stage_153570_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153570_Name = {Text = "Zona 5: @4"},
+  Stage_153571_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153571_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153572_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153572_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153573_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153573_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153574_Name = {Text = "Zona 2: @4"},
+  Stage_153575_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153575_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153576_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153576_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153577_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153577_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153578_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153578_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153579_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153579_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153580_Name = {Text = "Zona 4: @4"},
+  Stage_153581_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153581_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153582_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153582_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153583_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153583_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153584_Name = {Text = "Zona 1: @4"},
+  Stage_153585_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153585_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153586_Name = {Text = "Zona 3: @4"},
+  Stage_153587_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153587_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153588_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153588_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153589_Name = {Text = "Zona 1: @4"},
+  Stage_153590_Name = {Text = "Zona 1: @4"},
+  Stage_153591_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153591_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153592_Name = {Text = "Zona 3: @4"},
+  Stage_153593_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153593_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153594_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153594_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153595_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153595_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153596_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153596_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153597_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153597_Name = {Text = "Zona 5: @4"},
+  Stage_153598_Name = {Text = "Zona 3: @4"},
+  Stage_153599_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153599_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153600_Name = {Text = "Zona 2: @4"},
+  Stage_153601_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153601_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153602_Name = {Text = "Zona 3: @4"},
+  Stage_153603_Name = {Text = "Zona 3: @4"},
+  Stage_153604_Name = {Text = "Zona 1: @4"},
+  Stage_153605_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153605_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153606_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153606_Name = {Text = "Zona 5: @4"},
+  Stage_153607_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153607_Name = {Text = "Zona 5: @4"},
+  Stage_153608_Name = {Text = "Zona 4: @4"},
+  Stage_153609_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153609_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153610_Name = {Text = "Zona 3: @4"},
+  Stage_153611_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153611_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153612_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153612_Name = {Text = "Zona 5: @4"},
+  Stage_153613_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153613_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153614_Name = {Text = "Zona 2: @4"},
+  Stage_153615_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153615_Name = {Text = "Zona 5: @4"},
+  Stage_153616_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153616_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153617_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153617_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153618_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153618_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153619_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153619_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153620_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153620_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153621_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153621_Name = {Text = "Zona 5: @4"},
+  Stage_153622_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153622_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153623_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153623_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153624_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153624_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153625_Name = {Text = "Zona 1: @4"},
+  Stage_153626_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153626_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153627_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153627_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153628_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153628_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153629_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153629_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153630_Name = {Text = "Zona 3: @4"},
+  Stage_153631_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153631_Name = {Text = "Zona 5: @4"},
+  Stage_153632_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153632_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153633_Name = {Text = "Zona 4: @4"},
+  Stage_153634_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153634_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153635_Name = {Text = "Zona 3: @4"},
+  Stage_153636_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153636_Name = {
+    Text = "Zona 5: Livello di minaccia SSS"
+  },
+  Stage_153637_Name = {Text = "Zona 3: @4"},
+  Stage_153638_Name = {Text = "Zona 2: @4"},
+  Stage_153639_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153639_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153640_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153640_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153641_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153641_Name = {
+    Text = "Zona 3: Livello di minaccia SSS"
+  },
+  Stage_153642_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153642_Name = {Text = "Zona 5: @4"},
+  Stage_153643_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153643_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153644_Name = {Text = "Zona 3: @4"},
+  Stage_153645_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153645_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153646_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153646_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153647_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153647_Name = {
+    Text = "Zona 1: Livello di minaccia SSS"
+  },
+  Stage_153648_Name = {Text = "Zona 3: @4"},
+  Stage_153649_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153649_Name = {Text = "Zona 5: @4"},
+  Stage_153650_Name = {Text = "Zona 1: @4"},
+  Stage_153651_Name = {Text = "Zona 2: @4"},
+  Stage_153652_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153652_Name = {
+    Text = "Zona 4: Livello di minaccia SSS"
+  },
+  Stage_153653_Name = {Text = "Zona 3: @4"},
+  Stage_153654_Name = {Text = "Zona 1: @4"},
+  Stage_153655_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153655_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153656_Desc = {
+    Text = "Le pietre di confine tra il mondo dei mortali e l'abisso continuano a sgretolarsi. La Marea Nera divora ben più della semplice carne. Le sue correnti impetuose intrappolano la gnosi degli intrusi, trascinandoli nell'oblio eterno."
+  },
+  Stage_153656_Name = {
+    Text = "Zona 2: Livello di minaccia SSS"
+  },
+  Stage_153657_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153657_Name = {Text = "Zona 5: @4"},
+  Stage_153658_Name = {Text = "Zona 4: @4"},
+  Stage_153768_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153768_Name = {
+    Text = "Bestia in Gabbia: II"
+  },
+  Stage_153769_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153769_Name = {
+    Text = "Bestia in Gabbia: III"
+  },
+  Stage_153770_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153770_Name = {
+    Text = "Sala del Massacro: VI"
+  },
+  Stage_153771_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153771_Name = {
+    Text = "L'Offerta: I"
+  },
+  Stage_153772_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153772_Name = {
+    Text = "Bestia in Gabbia: Follia"
+  },
+  Stage_153773_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153773_Name = {
+    Text = "Corona del Desiderio: III"
+  },
+  Stage_153774_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153774_Name = {
+    Text = "L'Offerta: Follia"
+  },
+  Stage_153775_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153775_Name = {
+    Text = "Lo Specchio Vuoto: I"
+  },
+  Stage_153776_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153776_Name = {
+    Text = "Lo Specchio Vuoto: VI"
+  },
+  Stage_153777_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153777_Name = {
+    Text = "Lo Specchio Vuoto: Follia"
+  },
+  Stage_153778_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153778_Name = {
+    Text = "Sala del Massacro: III"
+  },
+  Stage_153779_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153779_Name = {
+    Text = "Corona del Desiderio: I"
+  },
+  Stage_153780_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153780_Name = {
+    Text = "L'Offerta: II"
+  },
+  Stage_153781_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153781_Name = {
+    Text = "L'Offerta: VI"
+  },
+  Stage_153782_Name = {
+    Text = "Tulu: Re Divino - Prova"
+  },
+  Stage_153783_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153783_Name = {
+    Text = "Sala del Massacro: II"
+  },
+  Stage_153784_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153784_Name = {
+    Text = "Corona del Desiderio: II"
+  },
+  Stage_153785_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153785_Name = {
+    Text = "Bestia in Gabbia: IV"
+  },
+  Stage_153786_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153786_Name = {
+    Text = "Corona del Desiderio: Follia"
+  },
+  Stage_153787_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153787_Name = {
+    Text = "Corona del Desiderio: VI"
+  },
+  Stage_153788_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153788_Name = {
+    Text = "Sala del Massacro: I"
+  },
+  Stage_153790_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153790_Name = {
+    Text = "Corona del Desiderio: V"
+  },
+  Stage_153791_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153791_Name = {
+    Text = "Sala del Massacro: Follia"
+  },
+  Stage_153792_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153792_Name = {
+    Text = "L'Offerta: V"
+  },
+  Stage_153793_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153793_Name = {
+    Text = "Bestia in Gabbia: I"
+  },
+  Stage_153794_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153794_Name = {
+    Text = "Lo Specchio Vuoto: V"
+  },
+  Stage_153795_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153795_Name = {
+    Text = "L'Offerta: III"
+  },
+  Stage_153796_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153796_Name = {
+    Text = "Sala del Massacro: IV"
+  },
+  Stage_153797_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153797_Name = {
+    Text = "Lo Specchio Vuoto: III"
+  },
+  Stage_153798_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153798_Name = {
+    Text = "Lo Specchio Vuoto: IV"
+  },
+  Stage_153799_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153799_Name = {
+    Text = "Bestia in Gabbia: V"
+  },
+  Stage_153800_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153800_Name = {
+    Text = "Bestia in Gabbia: VI"
+  },
+  Stage_153801_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153801_Name = {
+    Text = "Sala del Massacro: V"
+  },
+  Stage_153802_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153802_Name = {
+    Text = "Lo Specchio Vuoto: II"
+  },
+  Stage_153803_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153803_Name = {
+    Text = "Corona del Desiderio: IV"
+  },
+  Stage_153804_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Stage_153804_Name = {
+    Text = "L'Offerta: IV"
   },
   Stage_20089_Desc = {
     Text = "Ha mantenuto la sua promessa, e ora potete finalmente tornare a casa insieme."
@@ -4636,9 +6613,7 @@ La terra tuona fragorosamente.]]
   Stage_20091_Desc = {
     Text = "La risposta giace nel cuore del mare."
   },
-  Stage_20091_Name = {
-    Text = "Mare di Mezzo"
-  },
+  Stage_20091_Name = {Text = "Midsea"},
   Stage_20092_Desc = {
     Text = "Ernst Claudel fu un tempo il signore di Besançon.\nAncor oggi, la famiglia conserva un prestigio considerevole nella regione."
   },
@@ -4661,7 +6636,7 @@ La terra tuona fragorosamente.]]
     Text = "Il re è imprigionato sul suo trono maestoso.\nIl mondo muta e ruota, eppure il suo Pianto resta immutabile."
   },
   Stage_20428_Name = {
-    Text = "Il Suo Regno"
+    Text = "Il suo regno"
   },
   Stage_20429_Desc = {
     Text = [[
@@ -4675,7 +6650,7 @@ Ignara, insensibile, ripetendo all'infinito...]]
     Text = "Cosa si cela alla fine del labirinto? La luce del giorno, l'Oscurità, o il vuoto sconfinato?\nDeve trovare la risposta da sola."
   },
   Stage_20430_Name = {
-    Text = "Fine del Labirinto"
+    Text = "La fine del labirinto"
   },
   Stage_20431_Desc = {
     Text = [[
@@ -4683,7 +6658,7 @@ Progenie, ancora progenie, un torrente incessante di progenie...
 Sono il suo unico amore.]]
   },
   Stage_20431_Name = {
-    Text = "Mente-Alveare"
+    Text = "Mente Alveare"
   },
   Stage_20432_Desc = {
     Text = "Non aprire mai una porta che non ti spetta aprire."
@@ -4719,7 +6694,7 @@ Progenie, ancora progenie, un torrente incessante di progenie...
 Sono il suo unico amore.]]
   },
   Stage_20437_Name = {
-    Text = "Mente-Alveare"
+    Text = "Mente Alveare"
   },
   Stage_20438_Desc = {
     Text = "I sogni non sono sempre dolci, così come nessuna melodia risuona in eterno."
@@ -4743,7 +6718,7 @@ Sono il suo unico amore.]]
     Text = "Un altro sogno, un altro frammento del passato — questa volta, contempli Erica in un corpo di carne e sangue."
   },
   Stage_20441_Name = {
-    Text = "Inizia il Test"
+    Text = "Inizio Test"
   },
   Stage_20442_Desc = {
     Text = "Il mondo dopo l'esplosione è divorato dall'Oscurità. Vaghi attraverso il Reame dello Spirito, incerto su ciò che attende te ed Erica."
@@ -4769,7 +6744,7 @@ Progenie, ancora progenie, un torrente incessante di progenie...
 Sono il suo unico amore.]]
   },
   Stage_20445_Name = {
-    Text = "Mente-Alveare"
+    Text = "Mente Alveare"
   },
   Stage_20697_Desc = {
     Text = "In ogni istante, qualcuno muore; così come in ogni istante, qualcuno nasce.\nSolo le ombre sono diverse. Divorate dal tempo, sono legate a questa terra di sofferenza.\nSenza fine, né vive né morte."
@@ -4815,7 +6790,7 @@ Quando le ombre si dissolvono nella notte e le gocce si fondono con la pioggia,
 l'ora della caccia si avvicina...]]
   },
   Stage_20703_Name = {
-    Text = "Squarcio di Tempesta"
+    Text = "Stormbreach"
   },
   Stage_20704_Desc = {
     Text = [[
@@ -4849,7 +6824,7 @@ Quando le ombre si dissolvono nella notte e le gocce si fondono con la pioggia,
 l'ora della caccia si avvicina...]]
   },
   Stage_20708_Name = {
-    Text = "Squarcio di Tempesta"
+    Text = "Stormbreach"
   },
   Stage_20709_Desc = {
     Text = "Siamo un assemblaggio di insetti, ossa e lacrime.\nStanotte ci raduniamo qui per un solo scopo — contemplare il fiume che scorre di innumerevoli arcobaleni."
@@ -4867,7 +6842,7 @@ l'ora della caccia si avvicina...]]
     Text = "A rigor di termini, questa non è una tragedia.\nLa parola \"tragedia\" non trova posto nel lessico di un guerriero."
   },
   Stage_20711_Name = {
-    Text = "Sipario della Tragedia"
+    Text = "Il sipario della tragedia"
   },
   Stage_20712_Desc = {
     Text = "Il Salon è l'evento d'arte preminente della Cité.\nQui, gli oscuri bramano il successo, e i celebri bramano l'eternità."
@@ -4879,19 +6854,19 @@ l'ora della caccia si avvicina...]]
     Text = "Cosa si cela alla fine del labirinto? La luce del giorno, l'Oscurità, o il vuoto sconfinato?\nDeve trovare la risposta da sola."
   },
   Stage_20713_Name = {
-    Text = "Fine del Labirinto"
+    Text = "La fine del labirinto"
   },
   Stage_20714_Desc = {
     Text = "A rigor di termini, questa non è una tragedia.\nLa parola \"tragedia\" non trova posto nel lessico di un guerriero."
   },
   Stage_20714_Name = {
-    Text = "Sipario della Tragedia"
+    Text = "Il sipario della tragedia"
   },
   Stage_20715_Desc = {
     Text = "Cosa si cela alla fine del labirinto? La luce del giorno, l'Oscurità, o il vuoto sconfinato?\nDeve trovare la risposta da sola."
   },
   Stage_20715_Name = {
-    Text = "Fine del Labirinto"
+    Text = "La fine del labirinto"
   },
   Stage_20716_Desc = {
     Text = "Il Salon è l'evento d'arte preminente della Cité.\nQui, gli oscuri bramano il successo, e i celebri bramano l'eternità."
@@ -5661,19 +7636,19 @@ Prima che la luna piena ascenda, ogni cosa si ridesta alla vita.]]
     Text = "Alcuni nascono per l'avventura; altri si ammantano sotto le spoglie del romanticismo.\nAlla fine, ognuno è il regista della propria Storia."
   },
   Stage_23624_Name = {
-    Text = "Andy: Potenza di Johnson"
+    Text = "Andy: La Possanza di Johnson"
   },
   Stage_23625_Desc = {
     Text = "Tutti celano una Storia. Non tutti desiderano raccontarla."
   },
   Stage_23625_Name = {
-    Text = "Cercatore di Storie"
+    Text = "Cercastorie"
   },
   Stage_23626_Desc = {
     Text = "Il baratto è la più naturale delle transazioni."
   },
   Stage_23626_Name = {
-    Text = "Generosità del Mercante"
+    Text = "Dono del Mercante"
   },
   Stage_23627_Desc = {
     Text = "La persona più rimpianta porta con sé il desiderio più bramato in cerca di espressione."
@@ -5703,19 +7678,19 @@ Prima che la luna piena ascenda, ogni cosa si ridesta alla vita.]]
     Text = "Il baratto è la più naturale delle transazioni."
   },
   Stage_23631_Name = {
-    Text = "Generosità del Mercante"
+    Text = "Dono del Mercante"
   },
   Stage_23632_Desc = {
     Text = "Tutti celano una Storia. Non tutti desiderano raccontarla."
   },
   Stage_23632_Name = {
-    Text = "Cercatore di Storie"
+    Text = "Cercastorie"
   },
   Stage_23633_Desc = {
     Text = "Alcuni nascono per l'avventura; altri si ammantano sotto le spoglie del romanticismo.\nAlla fine, ognuno è il regista della propria Storia."
   },
   Stage_23633_Name = {
-    Text = "Andy: Potenza di Johnson"
+    Text = "Andy: La Possanza di Johnson"
   },
   Stage_23634_Desc = {
     Text = "La visuale più grandiosa custodisce il più caro dei desideri."
@@ -5745,19 +7720,19 @@ Prima che la luna piena ascenda, ogni cosa si ridesta alla vita.]]
     Text = "Alcuni nascono per l'avventura; altri si ammantano sotto le spoglie del romanticismo.\nAlla fine, ognuno è il regista della propria Storia."
   },
   Stage_23638_Name = {
-    Text = "Andy: Potenza di Johnson"
+    Text = "Andy: La Possanza di Johnson"
   },
   Stage_23639_Desc = {
     Text = "Il baratto è la più naturale delle transazioni."
   },
   Stage_23639_Name = {
-    Text = "Generosità del Mercante"
+    Text = "Dono del Mercante"
   },
   Stage_23640_Desc = {
     Text = "Tutti celano una Storia. Non tutti desiderano raccontarla."
   },
   Stage_23640_Name = {
-    Text = "Cercatore di Storie"
+    Text = "Cercastorie"
   },
   Stage_23641_Desc = {
     Text = "I fiori più pregiati danno vita alle poesie più belle."
@@ -5911,7 +7886,7 @@ Prima che la luna piena ascenda, ogni cosa si ridesta alla vita.]]
     Text = "All'alba della storia, assisti a una morte magnifica.\nÈ l'inizio, ma è ben lungi dall'essere la fine."
   },
   Stage_24427_Name = {
-    Text = "Canzone del Bere"
+    Text = "Canzone da osteria"
   },
   Stage_24428_Desc = {
     Text = "Il nome della ragazza è Sorel; è l'orgoglio del villaggio.\nObbediente e immacolata, vestita di bianco, si muove a piccoli passi come una vera signora.\nEppure, a differenza di quelle signore, lei non sogna mai."
@@ -5926,7 +7901,7 @@ Prima che la luna piena ascenda, ogni cosa si ridesta alla vita.]]
     Text = "Sotto la Sua meticolosa coltivazione, il cancro dell'ambizione infine si propagò come rose in fiore."
   },
   Stage_24430_Name = {
-    Text = "Festa cremisi e oro"
+    Text = "Festa Cremisi"
   },
   Stage_24431_Desc = {
     Text = "Slurp. Slurp.\nCi contorciamo nelle ombre, mormoriamo tra noi.\nCorpi carnosi trascinano sinuose traiettorie di lacrime sotto il chiaro di luna — salate, per giunta."
@@ -5936,7 +7911,7 @@ Prima che la luna piena ascenda, ogni cosa si ridesta alla vita.]]
     Text = "Focaccine, macaron e cioccolata fumante...\nIl desiderio dell'ancella è semplice: mangiare un po' meglio. E poi un po' meglio ancora."
   },
   Stage_24432_Name = {
-    Text = "Desiderio dell'ancella"
+    Text = "Il desiderio della cameriera"
   },
   Stage_24433_Desc = {
     Text = "Attenti, attenti.\nLa signora che tutti ammirate non è una vera signora.\nMa a chi importa?"
@@ -5950,13 +7925,13 @@ La rosa china il suo esile capo al rintocco della campana; l'avvoltoio si perde 
 Nessuno canta. Nessuno parla. Il mondo si prosciuga di colore con la sua morte.]]
   },
   Stage_24434_Name = {
-    Text = "Rosafunebre"
+    Text = "Funerale di rose"
   },
   Stage_24435_Desc = {
     Text = "Lei prosciuga le sorgenti fino all'ultima goccia, strangolando uccelli innocenti.\nPorta venti dorati che spazzano i campi come meteore.\nDà alle fiamme il mondo col desiderio, poi lo riduce in ceneri."
   },
   Stage_24435_Name = {
-    Text = "Dama delle Camelie"
+    Text = "Dama della Camelia"
   },
   Stage_24439_Desc = {
     Text = "Attenti, attenti.\nLa signora che tutti ammirate non è una vera signora.\nMa a chi importa?"
@@ -5968,13 +7943,13 @@ Nessuno canta. Nessuno parla. Il mondo si prosciuga di colore con la sua morte.]
     Text = "Focaccine, macaron e cioccolata fumante...\nIl desiderio dell'ancella è semplice: mangiare un po' meglio. E poi un po' meglio ancora."
   },
   Stage_24440_Name = {
-    Text = "Desiderio dell'ancella"
+    Text = "Il desiderio della cameriera"
   },
   Stage_24441_Desc = {
     Text = "All'alba della storia, assisti a una morte magnifica.\nÈ l'inizio, ma è ben lungi dall'essere la fine."
   },
   Stage_24441_Name = {
-    Text = "Canzone del Bere"
+    Text = "Canzone da osteria"
   },
   Stage_24442_Desc = {
     Text = "La logica è come il whiskey: troppa perde il suo beneficio."
@@ -5996,7 +7971,7 @@ Nessuno canta. Nessuno parla. Il mondo si prosciuga di colore con la sua morte.]
     Text = "Sotto la Sua meticolosa coltivazione, il cancro dell'ambizione infine si propagò come rose in fiore."
   },
   Stage_24445_Name = {
-    Text = "Festa cremisi e oro"
+    Text = "Festa Cremisi"
   },
   Stage_24446_Desc = {
     Text = "Il nome della ragazza è Sorel; è l'orgoglio del villaggio.\nObbediente e immacolata, vestita di bianco, si muove a piccoli passi come una vera signora.\nEppure, a differenza di quelle signore, lei non sogna mai."
@@ -6020,13 +7995,13 @@ Nessuno canta. Nessuno parla. Il mondo si prosciuga di colore con la sua morte.]
     Text = "All'alba della storia, assisti a una morte magnifica.\nÈ l'inizio, ma è ben lungi dall'essere la fine."
   },
   Stage_24450_Name = {
-    Text = "Canzone del Bere"
+    Text = "Canzone da osteria"
   },
   Stage_24451_Desc = {
     Text = "Focaccine, macaron e cioccolata fumante...\nIl desiderio dell'ancella è semplice: mangiare un po' meglio. E poi un po' meglio ancora."
   },
   Stage_24451_Name = {
-    Text = "Desiderio dell'ancella"
+    Text = "Il desiderio della cameriera"
   },
   Stage_24452_Desc = {
     Text = "Attenti, attenti.\nLa signora che tutti ammirate non è una vera signora.\nMa a chi importa?"
@@ -6038,7 +8013,7 @@ Nessuno canta. Nessuno parla. Il mondo si prosciuga di colore con la sua morte.]
     Text = "Sotto la Sua meticolosa coltivazione, il cancro dell'ambizione infine si propagò come rose in fiore."
   },
   Stage_24453_Name = {
-    Text = "Festa cremisi e oro"
+    Text = "Festa Cremisi"
   },
   Stage_24454_Desc = {
     Text = "Slurp. Slurp.\nCi contorciamo nelle ombre, mormoriamo tra noi.\nCorpi carnosi trascinano sinuose traiettorie di lacrime sotto il chiaro di luna — salate, per giunta."
@@ -6070,7 +8045,7 @@ Nessuno canta. Nessuno parla. Il mondo si prosciuga di colore con la sua morte.]
     Text = "La ragazza un tempo familiare è diventata un'estranea. Questa figura fredda e distante — può davvero essere la Ramona che conoscevi?"
   },
   Stage_24530_Name = {
-    Text = "Tutto per tutto"
+    Text = "Tutto per Tutto"
   },
   Stage_24531_Desc = {
     Text = "Un giorno ordinario inizia con un sogno straordinario."
@@ -6082,13 +8057,13 @@ Nessuno canta. Nessuno parla. Il mondo si prosciuga di colore con la sua morte.]
     Text = "La ragazza un tempo familiare è diventata un'estranea. Questa figura fredda e distante — può davvero essere la Ramona che conoscevi?"
   },
   Stage_24532_Name = {
-    Text = "Tutto per tutto"
+    Text = "Tutto per Tutto"
   },
   Stage_24533_Desc = {
     Text = "La ragazza un tempo familiare è diventata un'estranea. Questa figura fredda e distante — può davvero essere la Ramona che conoscevi?"
   },
   Stage_24533_Name = {
-    Text = "Tutto per tutto"
+    Text = "Tutto per Tutto"
   },
   Stage_34716_Desc = {
     Text = "Un colpo di scena improvviso, una svolta inattesa, un mutamento nella storia — il Custode non può fare a meno di sentire che questo, a volte, descrive sé stesso."
@@ -6341,19 +8316,19 @@ Nessuno canta. Nessuno parla. Il mondo si prosciuga di colore con la sua morte.]
     Text = "Poiché sei amico di Aurita, vuole presentarti tutti i suoi amici."
   },
   Stage_35571_Name = {
-    Text = "Compendio degli amici"
+    Text = "Compendio degli Amici"
   },
   Stage_35572_Desc = {
     Text = "Poiché sei amico di Aurita, vuole presentarti tutti i suoi amici."
   },
   Stage_35572_Name = {
-    Text = "Compendio degli amici"
+    Text = "Compendio degli Amici"
   },
   Stage_35573_Desc = {
     Text = "Poiché sei amico di Aurita, vuole presentarti tutti i suoi amici."
   },
   Stage_35573_Name = {
-    Text = "Compendio degli amici"
+    Text = "Compendio degli Amici"
   },
   Stage_35574_Desc = {
     Text = "Ad Aurita piaci, e desidera che tu diventi un amico con cui condividere le sue giornate ordinarie."
@@ -6721,7 +8696,7 @@ I suoi inverni appaiono sereni e raffinati, eppure sotto le belle nubi radiose, 
     Text = "Crogiolarsi nella lussuria, arrendersi al desiderio...\n—E poi?\nAffrontare fiamme eterne come monito per tutti.\n—Oh."
   },
   Stage_36614_Name = {
-    Text = "Notte di Morte, Idromele e Canto"
+    Text = "Notte di Morte, Idromele e Canti"
   },
   Stage_36615_Desc = {
     Text = "Quattro matrimoni e quattro funerali: l'unica nota a piè di pagina della \"vita sentimentale\" di Wanda nel mondo mortale."
@@ -6733,7 +8708,7 @@ I suoi inverni appaiono sereni e raffinati, eppure sotto le belle nubi radiose, 
     Text = "Crogiolarsi nella lussuria, arrendersi al desiderio...\n—E poi?\nAffrontare fiamme eterne come monito per tutti.\n—Oh."
   },
   Stage_36616_Name = {
-    Text = "Notte di Morte, Idromele e Canto"
+    Text = "Notte di Morte, Idromele e Canti"
   },
   Stage_36617_Desc = {
     Text = "Quattro matrimoni e quattro funerali: l'unica nota a piè di pagina della \"vita sentimentale\" di Wanda nel mondo mortale."
@@ -6751,7 +8726,7 @@ I suoi inverni appaiono sereni e raffinati, eppure sotto le belle nubi radiose, 
     Text = "Crogiolarsi nella lussuria, arrendersi al desiderio...\n—E poi?\nAffrontare fiamme eterne come monito per tutti.\n—Oh."
   },
   Stage_36619_Name = {
-    Text = "Notte di Morte, Idromele e Canto"
+    Text = "Notte di Morte, Idromele e Canti"
   },
   Stage_36620_Desc = {
     Text = [[
@@ -7964,12 +9939,12 @@ Buone feste. Buone feste. Buone feste.]]
   Stage_48040_Desc = {
     Text = "Antiche Spoglie, celate tra le rovine della civiltà."
   },
-  Stage_48040_Name = {Text = "Resti"},
+  Stage_48040_Name = {Text = "Scheletro"},
   Stage_48041_Desc = {
     Text = "La tempesta ruggisce come una bestia primordiale."
   },
   Stage_48041_Name = {
-    Text = "Muro della Tempesta"
+    Text = "Muro di tempesta"
   },
   Stage_48042_Desc = {
     Text = "La magia non è che inganno.\nChiudi gli occhi per spezzarla."
@@ -8004,7 +9979,7 @@ Buone feste. Buone feste. Buone feste.]]
   Stage_48048_Desc = {
     Text = "Antiche Spoglie, celate tra le rovine della civiltà."
   },
-  Stage_48048_Name = {Text = "Resti"},
+  Stage_48048_Name = {Text = "Scheletro"},
   Stage_48049_Desc = {
     Text = "Presta molta attenzione alle ombre sull'altro lato della scacchiera.\nIl vero avversario non è mai all'interno del gioco."
   },
@@ -8017,7 +9992,7 @@ Buone feste. Buone feste. Buone feste.]]
     Text = "La tempesta ruggisce come una bestia primordiale."
   },
   Stage_48051_Name = {
-    Text = "Muro della Tempesta"
+    Text = "Muro di tempesta"
   },
   Stage_48053_Desc = {
     Text = "Chi dice che al tavolo da gioco non esista un vincitore eterno?"
@@ -8074,7 +10049,7 @@ Buone feste. Buone feste. Buone feste.]]
   Stage_48064_Desc = {
     Text = "Antiche Spoglie, celate tra le rovine della civiltà."
   },
-  Stage_48064_Name = {Text = "Resti"},
+  Stage_48064_Name = {Text = "Scheletro"},
   Stage_48065_Desc = {
     Text = "Il fuoco è il calore ardente di un albero millenario.\nI semi sono la speranza duratura tramandata attraverso innumerevoli generazioni."
   },
@@ -8091,7 +10066,9 @@ Buone feste. Buone feste. Buone feste.]]
 L'Albero Madre risorge: le sue radici bevono a fondo il fluire del Fiume sacro.
 Incorona di luce i caduti e richiama il loro sangue a quello di Aram.]]
   },
-  Stage_48067_Name = {Text = "Ritorno"},
+  Stage_48067_Name = {
+    Text = "Il Ritornante"
+  },
   Stage_48068_Desc = {
     Text = "Il fuoco è il calore ardente di un albero millenario.\nI semi sono la speranza duratura tramandata attraverso innumerevoli generazioni."
   },
@@ -8108,7 +10085,9 @@ Incorona di luce i caduti e richiama il loro sangue a quello di Aram.]]
 L'Albero Madre risorge: le sue radici bevono a fondo il fluire del Fiume sacro.
 Incorona di luce i caduti e richiama il loro sangue a quello di Aram.]]
   },
-  Stage_48070_Name = {Text = "Ritorno"},
+  Stage_48070_Name = {
+    Text = "Il Ritornante"
+  },
   Stage_48071_Desc = {
     Text = "Che sogno unconscionabilmente lungo è stato.\nE tu, mia unica regina — devi essere in attesa alla sua fine, vero?"
   },
@@ -8121,7 +10100,7 @@ Incorona di luce i caduti e richiama il loro sangue a quello di Aram.]]
     Text = "La tempesta ruggisce come una bestia primordiale."
   },
   Stage_48073_Name = {
-    Text = "Muro della Tempesta"
+    Text = "Muro di tempesta"
   },
   Stage_48074_Desc = {
     Text = "Il destino è una tela fittamente intrecciata — tutti i fili convergono alla fine, con la morte come annotazione."
@@ -8340,31 +10319,31 @@ Incorona di luce i caduti e richiama il loro sangue a quello di Aram.]]
     Text = "Radici Nascenti: Deliri Parte V"
   },
   Stage_49326_Desc = {
-    Text = "La germinazione è un'esplorazione esitante e ignara.\nTeneri germogli verdi spezzano il suolo duro in Silenzio, per affrontare qualunque prova li attenda."
+    Text = "Germogliare è un'esplorazione esitante e ignara.\nTeneri germogli verdi fendono in silenzio il duro terreno, per affrontare qualsiasi prova li attenda."
   },
   Stage_49326_Name = {
     Text = "Speranza Germogliante: Deliri: Parte I"
   },
   Stage_49327_Desc = {
-    Text = "La germinazione è un'esplorazione esitante e ignara.\nTeneri germogli verdi spezzano il suolo duro in Silenzio, per affrontare qualunque prova li attenda."
+    Text = "Germogliare è un'esplorazione esitante e ignara.\nTeneri germogli verdi fendono in silenzio il duro terreno, per affrontare qualsiasi prova li attenda."
   },
   Stage_49327_Name = {
     Text = "Speranza Germogliante: Deliri Parte II"
   },
   Stage_49328_Desc = {
-    Text = "La germinazione è un'esplorazione esitante e ignara.\nTeneri germogli verdi spezzano il suolo duro in Silenzio, per affrontare qualunque prova li attenda."
+    Text = "Germogliare è un'esplorazione esitante e ignara.\nTeneri germogli verdi fendono in silenzio il duro terreno, per affrontare qualsiasi prova li attenda."
   },
   Stage_49328_Name = {
     Text = "Speranza Germogliante: Deliri Parte III"
   },
   Stage_49329_Desc = {
-    Text = "La germinazione è un'esplorazione esitante e ignara.\nTeneri germogli verdi spezzano il suolo duro in Silenzio, per affrontare qualunque prova li attenda."
+    Text = "Germogliare è un'esplorazione esitante e ignara.\nTeneri germogli verdi fendono in silenzio il duro terreno, per affrontare qualsiasi prova li attenda."
   },
   Stage_49329_Name = {
     Text = "Speranza Germogliante: Deliri Parte IV"
   },
   Stage_49330_Desc = {
-    Text = "La germinazione è un'esplorazione esitante e ignara.\nTeneri germogli verdi spezzano il suolo duro in Silenzio, per affrontare qualunque prova li attenda."
+    Text = "Germogliare è un'esplorazione esitante e ignara.\nTeneri germogli verdi fendono in silenzio il duro terreno, per affrontare qualsiasi prova li attenda."
   },
   Stage_49330_Name = {
     Text = "Speranza Germogliante: Deliri Parte V"
@@ -12152,19 +14131,19 @@ Solo l'inchiostro residuo del Poeta, e la campana a morto che rintocca per il gi
   },
   Stage_55401_Name = {Text = "Salmo 1843"},
   Stage_55551_Desc = {
-    Text = "Questa montagna innevata è viva; ululati riecheggiano tra i suoi passi — sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci vuoti e cavi finalmente si incontrano."
+    Text = "Questa montagna innevata è viva; gli ululati riverberano tra i suoi valichi—sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci cavi e vuoti finalmente si incontrano."
   },
   Stage_55551_Name = {
     Text = "Vista della Montagna: Parte III"
   },
   Stage_55552_Desc = {
-    Text = "Questa montagna innevata è viva; ululati riecheggiano tra i suoi passi — sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci vuoti e cavi finalmente si incontrano."
+    Text = "Questa montagna innevata è viva; gli ululati riverberano tra i suoi valichi—sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci cavi e vuoti finalmente si incontrano."
   },
   Stage_55552_Name = {
     Text = "Vista della Montagna: Parte II"
   },
   Stage_55553_Desc = {
-    Text = "Questa montagna innevata è viva; ululati riecheggiano tra i suoi passi — sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci vuoti e cavi finalmente si incontrano."
+    Text = "Questa montagna innevata è viva; gli ululati riverberano tra i suoi valichi—sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci cavi e vuoti finalmente si incontrano."
   },
   Stage_55553_Name = {
     Text = "Vista della Montagna: Parte I"
@@ -12176,7 +14155,7 @@ Solo l'inchiostro residuo del Poeta, e la campana a morto che rintocca per il gi
     Text = "Terra Spezzata: Parte V"
   },
   Stage_55555_Desc = {
-    Text = "Questa montagna innevata è viva; ululati riecheggiano tra i suoi passi — sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci vuoti e cavi finalmente si incontrano."
+    Text = "Questa montagna innevata è viva; gli ululati riverberano tra i suoi valichi—sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci cavi e vuoti finalmente si incontrano."
   },
   Stage_55555_Name = {
     Text = "Vista della Montagna: Follia"
@@ -12185,19 +14164,19 @@ Solo l'inchiostro residuo del Poeta, e la campana a morto che rintocca per il gi
     Text = "Proliferazione"
   },
   Stage_55556_Desc = {
-    Text = "Questa montagna innevata è viva; ululati riecheggiano tra i suoi passi — sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci vuoti e cavi finalmente si incontrano."
+    Text = "Questa montagna innevata è viva; gli ululati riverberano tra i suoi valichi—sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci cavi e vuoti finalmente si incontrano."
   },
   Stage_55556_Name = {
     Text = "Vista della Montagna: Parte VI"
   },
   Stage_55557_Desc = {
-    Text = "Questa montagna innevata è viva; ululati riecheggiano tra i suoi passi — sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci vuoti e cavi finalmente si incontrano."
+    Text = "Questa montagna innevata è viva; gli ululati riverberano tra i suoi valichi—sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci cavi e vuoti finalmente si incontrano."
   },
   Stage_55557_Name = {
     Text = "Vista della Montagna: Parte V"
   },
   Stage_55558_Desc = {
-    Text = "Questa montagna innevata è viva; ululati riecheggiano tra i suoi passi — sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci vuoti e cavi finalmente si incontrano."
+    Text = "Questa montagna innevata è viva; gli ululati riverberano tra i suoi valichi—sta chiamando sua figlia.\nVieni, vieni presto.\nÈ la figlia che va dalla madre, o la madre che va dalla figlia?\nSulla vetta, due stomaci cavi e vuoti finalmente si incontrano."
   },
   Stage_55558_Name = {
     Text = "Vista della Montagna: Parte IV"
@@ -14956,7 +16935,7 @@ Rispondi al dolce Richiamo di tua Madre, e fa' Ritorno al quieto Abbraccio del d
     Text = "\"Guarderò mentre percorri irremovibile questo cammino verso la rovina... Piangerò per te al tuo funerale.\""
   },
   Stage_58976_Name = {
-    Text = "Sentiero della Continuazione"
+    Text = "Mezzi di Sopravvivenza"
   },
   Stage_58977_Desc = {
     Text = "\"Apprezzo molte scene a teatro. Ma la mia preferita è l'istante in cui scagliano la porcellana più squisita giù dalla soffitta.\""
@@ -15059,7 +17038,7 @@ Esercitati. Attendi il tuo applauso attraverso un esercizio senza fine.]]
     Text = "\"Guarderò mentre percorri irremovibile questo cammino verso la rovina... Piangerò per te al tuo funerale.\""
   },
   Stage_59052_Name = {
-    Text = "Sentiero della Continuazione"
+    Text = "Mezzi di Sopravvivenza"
   },
   Stage_59053_Desc = {
     Text = [[
@@ -15136,7 +17115,7 @@ Il piacere che pregusta risiede altrove.]]
     Text = "\"Guarderò mentre percorri irremovibile questo cammino verso la rovina... Piangerò per te al tuo funerale.\""
   },
   Stage_59064_Name = {
-    Text = "Sentiero della Continuazione"
+    Text = "Mezzi di Sopravvivenza"
   },
   Stage_59065_Desc = {
     Text = [[
@@ -16818,13 +18797,13 @@ Si trasformano, sostenendo boccioli, frutti e semi futuri]]
     Text = "Proliferazione"
   },
   Stage_70106_Desc = {
-    Text = "La germinazione è un'esplorazione esitante e ignara.\nTeneri germogli verdi spezzano il suolo duro in Silenzio, per affrontare qualunque prova li attenda."
+    Text = "Germogliare è un'esplorazione esitante e ignara.\nTeneri germogli verdi fendono in silenzio il duro terreno, per affrontare qualsiasi prova li attenda."
   },
   Stage_70106_Name = {
     Text = "Speranza Germogliante: Deliri Parte VI"
   },
   Stage_70107_Desc = {
-    Text = "La germinazione è un'esplorazione esitante e ignara.\nTeneri germogli verdi spezzano il suolo duro in Silenzio, per affrontare qualunque prova li attenda."
+    Text = "Germogliare è un'esplorazione esitante e ignara.\nTeneri germogli verdi fendono in silenzio il duro terreno, per affrontare qualsiasi prova li attenda."
   },
   Stage_70107_Name = {
     Text = "Speranza Germogliante: Deliri: Follia"
@@ -17141,7 +19120,7 @@ Occhi che non oso incontrare nei sogni,
 entro il fantastico Reame della morte.]]
   },
   Stage_70930_Name = {
-    Text = "L'uomo vuoto"
+    Text = "Il Senz'anima"
   },
   Stage_70931_Desc = {
     Text = "L'Umanità decreta che possa esistere una sola verità.\nCiò che contemplate è il vero volto del mondo."
@@ -17409,7 +19388,7 @@ Occhi che non oso incontrare nei sogni,
 entro il fantastico Reame della morte.]]
   },
   Stage_72063_Name = {
-    Text = "L'uomo vuoto"
+    Text = "Il Senz'anima"
   },
   Stage_72064_Desc = {
     Text = "L'Umanità decreta che possa esistere una sola verità.\nCiò che contemplate è il vero volto del mondo."
@@ -19651,7 +21630,7 @@ Sono al contempo illusione e ogni cosa.]]
     Text = "Ombra dall'Oltre III"
   },
   Stage_7649_Desc = {
-    Text = "Londinium è di fama rinomata per la sua splendente civiltà industriale e la nebbia plumbea che avvolge la città.\nLa nebbia è onnipresente — per i passanti, poco più di un incidentale, insignificante fastidio."
+    Text = "Londinium è rinomata per la sua splendente civiltà industriale e la plumbea nebbia che avvolge la città.\nLa nebbia è onnipresente—per i passanti, poco più di un inconveniente fortuito e privo di significato."
   },
   Stage_7649_Name = {
     Text = "Città della grande nebbia II"
@@ -19726,7 +21705,7 @@ Sono al contempo illusione e ogni cosa.]]
     Text = "Nel vento e nella sabbia, il guerriero carica verso il sole senza esitazione."
   },
   Stage_7661_Name = {
-    Text = "Spedizione solare"
+    Text = "Spedizione Solare"
   },
   Stage_7662_Desc = {
     Text = [[
@@ -19740,7 +21719,7 @@ Le fiamme sacrificali si sono levate. Assaporate quest'ultima pace prima della m
     Text = "A rigor di termini, questa non è una tragedia.\nLa parola \"tragedia\" non trova posto nel lessico di un guerriero."
   },
   Stage_7663_Name = {
-    Text = "Sipario della Tragedia"
+    Text = "Il sipario della tragedia"
   },
   Stage_7664_Desc = {
     Text = "Naviga verso terra — verso un barlume di speranza."
@@ -21580,7 +23559,7 @@ I diari vengono sempre scoperti durante le Indagini.]]
     Text = "Inseguendo la luce seducente nell'Oscurità senza fine della notte, come una falena attratta dalla fiamma; volando verso le fiamme del destino, incuranti di tutto il resto."
   },
   Stage_7720_Name = {
-    Text = "Falena Cacciatrice di Fiamme"
+    Text = "Falena della Pira"
   },
   Stage_7721_Desc = {
     Text = "La notte è erosa da correnti sotterranee, e le stelle ammutoliscono. La Luna della Crisi, gravida di svolte e tempeste, riflette in silenzio un futuro ignoto."
@@ -21760,7 +23739,7 @@ Sono al contempo illusione e ogni cosa.]]
     Text = "Il vuoto è la nostra origine. Il vuoto è la nostra fine."
   },
   Stage_7750_Name = {
-    Text = "Sussurri dell'immortale"
+    Text = "Sussurri dell'Immortale"
   },
   Stage_7751_Desc = {
     Text = "Esatto, piccola. Piangi quanto vuoi, e incornicia il tuo dolore come un capolavoro."
@@ -21928,7 +23907,7 @@ Sono al contempo illusione e ogni cosa.]]
     Text = "Nel vento e nella sabbia, il guerriero carica verso il sole senza esitazione."
   },
   Stage_7779_Name = {
-    Text = "Spedizione solare"
+    Text = "Spedizione Solare"
   },
   Stage_7780_Desc = {
     Text = "Qui giace sepolta un'università, frantumata e sfregiata, svuotata di ogni forza\nUn tempo, offrì coraggiosamente un tenue barlume di speranza per la sopravvivenza dell'umanità\nQuanto al suo destino — lo potete vedere dinanzi a voi, ora."
@@ -22184,7 +24163,7 @@ Sotto la spessa, implacabile crosta di ghiaccio, il debole pulsare della vita gi
     Text = "La realtà semina i germi della rovina, mentre il destino guida l'incontro."
   },
   Stage_7815_Name = {
-    Text = "Seme del Destino"
+    Text = "Seme del Fato"
   },
   Stage_7816_Desc = {
     Text = "Apostolo dei mari."
@@ -22212,7 +24191,7 @@ Sotto la spessa, implacabile crosta di ghiaccio, il debole pulsare della vita gi
     Text = "Il porto di notte, i semplici Residenti e la loro calorosa ospitalità."
   },
   Stage_7820_Name = {
-    Text = "Imboscata da ogni lato"
+    Text = "Imboscata da Ogni Lato"
   },
   Stage_7821_Desc = {
     Text = "Il \"Cancello\" sta per aprirsi, rivelando uno scorcio della verità.\nNon è né bianco né nero — la verità è cromatica eppure torbida."
@@ -22453,7 +24432,7 @@ Sono al contempo illusione e ogni cosa.]]
     Text = "Residuo abissale I"
   },
   Stage_7864_Desc = {
-    Text = "Londinium è di fama rinomata per la sua splendente civiltà industriale e la nebbia plumbea che avvolge la città.\nLa nebbia è onnipresente — per i passanti, poco più di un incidentale, insignificante fastidio."
+    Text = "Londinium è rinomata per la sua splendente civiltà industriale e la plumbea nebbia che avvolge la città.\nLa nebbia è onnipresente—per i passanti, poco più di un inconveniente fortuito e privo di significato."
   },
   Stage_7864_Name = {
     Text = "Città della grande nebbia I"
@@ -22498,10 +24477,7 @@ Sono al contempo illusione e ogni cosa.]]
     Text = "La realtà semina i germi della rovina, mentre il destino guida l'incontro."
   },
   Stage_7872_Name = {
-    Text = "Seme del Destino"
-  },
-  Stage_78738_Name = {
-    Text = "Prova di Tulu: Re Divino"
+    Text = "Seme del Fato"
   },
   Stage_7873_Desc = {
     Text = "Si torcono e si fondono nell'oscurità, poi vengono custoditi con cura dentro gli idoli.\nQuesto è un ricongiungimento premeditato."
@@ -22538,7 +24514,7 @@ Sono al contempo illusione e ogni cosa.]]
     Text = "Il porto di notte, i semplici Residenti e la loro calorosa ospitalità."
   },
   Stage_7878_Name = {
-    Text = "Imboscata da ogni lato"
+    Text = "Imboscata da Ogni Lato"
   },
   Stage_7879_Desc = {
     Text = "Idoli di origine ignota vagano e fremono nell'oscurità.\nSi muovono seguendo ritmi ancestrali, attratti dal suono di un flauto lontano."
@@ -22878,7 +24854,7 @@ Sotto la spessa, implacabile crosta di ghiaccio, il debole pulsare della vita gi
     Text = "Il vuoto è la nostra origine. Il vuoto è la nostra fine."
   },
   Stage_7934_Name = {
-    Text = "Sussurri dell'immortale"
+    Text = "Sussurri dell'Immortale"
   },
   Stage_7935_Desc = {
     Text = "Idoli di origine ignota vagano e fremono nell'oscurità.\nSi muovono seguendo ritmi ancestrali, attratti dal suono di un flauto lontano."
@@ -23323,7 +25299,7 @@ I diari vengono sempre scoperti durante le Indagini.]]
     Text = "Inseguendo la luce seducente nell'Oscurità senza fine della notte, come una falena attratta dalla fiamma; volando verso le fiamme del destino, incuranti di tutto il resto."
   },
   Stage_7974_Name = {
-    Text = "Falena Cacciatrice di Fiamme"
+    Text = "Falena della Pira"
   },
   Stage_7975_Desc = {
     Text = "Amicizie che hanno sopportato il passaggio degli anni hanno generato nuova speranza."
@@ -23339,7 +25315,7 @@ I diari vengono sempre scoperti durante le Indagini.]]
     Text = "Nel vento e nella sabbia, il guerriero carica verso il sole senza esitazione."
   },
   Stage_7977_Name = {
-    Text = "Spedizione solare"
+    Text = "Spedizione Solare"
   },
   Stage_7978_Desc = {
     Text = "Si contorce, trasuda... La massa protoplasmatica scivola attraverso le fessure delle sue catene.\nQuesto è il prezzo che ella paga per la \"libertà.\""
@@ -23384,7 +25360,7 @@ Corri, corri! Gli ha tagliato la coda con una mannaia.]]
   },
   Stage_7984_Name = {Text = "Stanza"},
   Stage_7985_Desc = {
-    Text = "Londinium è di fama rinomata per la sua splendente civiltà industriale e la nebbia plumbea che avvolge la città.\nLa nebbia è onnipresente — per i passanti, poco più di un incidentale, insignificante fastidio."
+    Text = "Londinium è rinomata per la sua splendente civiltà industriale e la plumbea nebbia che avvolge la città.\nLa nebbia è onnipresente—per i passanti, poco più di un inconveniente fortuito e privo di significato."
   },
   Stage_7985_Name = {
     Text = "Città della grande nebbia III"
@@ -23572,7 +25548,7 @@ Corri, corri! Gli ha tagliato la coda con una mannaia.]]
     Text = "Inseguendo la luce seducente nell'Oscurità senza fine della notte, come una falena attratta dalla fiamma; volando verso le fiamme del destino, incuranti di tutto il resto."
   },
   Stage_8018_Name = {
-    Text = "Falena Cacciatrice di Fiamme"
+    Text = "Falena della Pira"
   },
   Stage_8019_Desc = {
     Text = "Il \"Cancello\" è stato aperto. L'illusione volge al termine.\nSilenzio... Non guardare. Non ascoltare."
@@ -23676,15 +25652,15 @@ Ma ci rincontreremo.]]
     Text = "Voglio danzare nelle Memorie perdute, dimenticando coloro che mi amano e coloro che amo; danzando eternamente con me stessa, fino alla fine dei tempi."
   },
   Stage_80253_Name = {
-    Text = "Memoria perduta"
+    Text = "Memoria Perduta"
   },
   Stage_80254_Desc = {
     Text = [[
 Corri, corri, piccolo Cucciolo, sbrigati a fuggire.
-Usa il tuo panico e la tua impotenza per inscenare una commedia per noi.]]
+Intrattienici col tuo panico e la tua miserabile disperazione.]]
   },
   Stage_80254_Name = {
-    Text = "Inseguimento"
+    Text = "L'Inseguimento"
   },
   Stage_80255_Desc = {
     Text = [[
@@ -23732,7 +25708,7 @@ In ogni istante, in ogni momento, ti osservo e basta.]]
     Text = "Voglio danzare nelle Memorie perdute, dimenticando coloro che mi amano e coloro che amo; danzando eternamente con me stessa, fino alla fine dei tempi."
   },
   Stage_80261_Name = {
-    Text = "Memoria perduta"
+    Text = "Memoria Perduta"
   },
   Stage_80262_Desc = {
     Text = [[
@@ -23740,7 +25716,7 @@ Corri, corri, piccolo Cucciolo, sbrigati a fuggire.
 Intrattienici col tuo panico e la tua miserabile disperazione.]]
   },
   Stage_80262_Name = {
-    Text = "Inseguimento"
+    Text = "L'Inseguimento"
   },
   Stage_80263_Desc = {
     Text = "I ricordi sono inaffidabili; mentre li cerco, cominciano a deteriorarsi e svanire. Cosa si può fare per immortalare la tua presenza? \nSe i ricordi non sono solidi, che vengano incisi nell'essenza della vita."
@@ -24000,7 +25976,7 @@ Quando le ombre si dissolvono nella notte e le gocce si fondono con la pioggia,
 l'ora della caccia si avvicina...]]
   },
   Stage_8060_Name = {
-    Text = "Squarcio di Tempesta"
+    Text = "Stormbreach"
   },
   Stage_8062_Desc = {
     Text = "Siamo un assemblaggio di insetti, ossa e lacrime.\nStanotte ci raduniamo qui per un solo scopo — contemplare il fiume che scorre di innumerevoli arcobaleni."
@@ -24936,7 +26912,7 @@ Credici, gli investigatori non torneranno a mani vuote questa volta.]]
     Text = "Il porto di notte, i semplici Residenti e la loro calorosa ospitalità."
   },
   Stage_8152_Name = {
-    Text = "Imboscata da ogni lato"
+    Text = "Imboscata da Ogni Lato"
   },
   Stage_8153_Desc = {
     Text = "Un inizio banale: un Custode solitario e amnesiaco.\nLa differenza è che questa volta, {Male=si risveglia,Female=si risveglia} sul mare solitario."
@@ -24985,7 +26961,7 @@ Credici, gli investigatori non torneranno a mani vuote questa volta.]]
     Text = "Viaggio Ultra: Fessura V"
   },
   Stage_8161_Desc = {
-    Text = "Londinium è di fama rinomata per la sua splendente civiltà industriale e la nebbia plumbea che avvolge la città.\nLa nebbia è onnipresente — per i passanti, poco più di un incidentale, insignificante fastidio."
+    Text = "Londinium è rinomata per la sua splendente civiltà industriale e la plumbea nebbia che avvolge la città.\nLa nebbia è onnipresente—per i passanti, poco più di un inconveniente fortuito e privo di significato."
   },
   Stage_8161_Name = {
     Text = "Città della grande nebbia IV"
@@ -25000,7 +26976,7 @@ Credici, gli investigatori non torneranno a mani vuote questa volta.]]
     Text = "Il vuoto è la nostra origine. Il vuoto è la nostra fine."
   },
   Stage_8163_Name = {
-    Text = "Sussurri dell'immortale"
+    Text = "Sussurri dell'Immortale"
   },
   Stage_8164_Desc = {
     Text = "Sotto il desolato ponte ferroviario, un Mostro enorme e rigonfio emette strani ringhi. Per raggiungere il Sanatorio di Rye, bisogna prima attraversare questo luogo."
@@ -25080,7 +27056,7 @@ Sotto la spessa, implacabile crosta di ghiaccio, il debole pulsare della vita gi
     Text = "Attraverso quella statuetta d'avorio, il Suo sguardo discende sul mondo mortale.\nDa questo istante, sia voi che io siamo sommersi nella Sua volontà."
   },
   Stage_81758_Name = {
-    Text = "Sguardo dell'Icona Celeste"
+    Text = "Testimone Celeste"
   },
   Stage_81759_Desc = {
     Text = [[
@@ -25094,7 +27070,7 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "La realtà semina i germi della rovina, mentre il destino guida l'incontro."
   },
   Stage_8175_Name = {
-    Text = "Seme del Destino"
+    Text = "Seme del Fato"
   },
   Stage_81760_Desc = {
     Text = "Il varco tra illusione e realtà, il rituale è iniziato.\nGioite, gridate, la vostra gioia e il vostro dolore trascenderanno le dimensioni, divenendo l'inno dell'avvento del Reame Divino."
@@ -25169,10 +27145,10 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta I"
   },
   Stage_81787_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81787_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_81788_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -25181,10 +27157,10 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta I"
   },
   Stage_81789_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81789_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_8178_Desc = {
     Text = "Gli esseri umani plasmano il mondo con la propria volontà, e dal mondo vengono a loro volta plasmati."
@@ -25229,28 +27205,28 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta I"
   },
   Stage_81796_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81796_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_81797_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81797_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_81798_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81798_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_81799_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81799_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_8179_Desc = {
     Text = "Il Suo dominio è il guscio del cosmo, e i Suoi desideri non conoscono confini."
@@ -25259,10 +27235,10 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "Tana dei Vermi IV"
   },
   Stage_81800_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81800_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_81801_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -25360,11 +27336,41 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
   Stage_81815_Name = {
     Text = "Zona D-Effetto: Ondata 4: Allerta I"
   },
+  Stage_81816_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81816_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_81817_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81817_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_81818_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81818_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_81819_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81819_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
   Stage_8181_Desc = {
     Text = "\"È l'Uno. È il Tutto. È la speranza che apre il portale della Verità.\"\nInnumerevoli chiavi formarono un cerchio. Cadono dai cieli, portando all'umanità una speranza gravosa.\nE tombe gravose."
   },
   Stage_8181_Name = {
     Text = "Immersione Fantasmatica III"
+  },
+  Stage_81820_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81820_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
   },
   Stage_81821_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -25373,31 +27379,31 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta III"
   },
   Stage_81822_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_81822_Name = {
     Text = "Zona D-Effect: Ondata 5: Normale"
   },
   Stage_81823_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_81823_Name = {
     Text = "Zona D-Effect: Ondata 4: Normale"
   },
   Stage_81824_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_81824_Name = {
     Text = "Zona D-Effect: Ondata 3: Normale"
   },
   Stage_81825_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_81825_Name = {
     Text = "Zona D-Effect: Ondata 2: Normale"
   },
   Stage_81826_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_81826_Name = {
     Text = "Zona D-Effect: Ondata 1: Normale"
@@ -25445,28 +27451,28 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta IV"
   },
   Stage_81833_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81833_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_81834_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81834_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_81835_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81835_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_81836_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81836_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_81837_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -25475,16 +27481,16 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta III"
   },
   Stage_81838_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81838_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_81839_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81839_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_8183_Desc = {
     Text = "Il \"Cancello\" sta per aprirsi, rivelando uno scorcio della verità.\nNon è né bianco né nero — la verità è cromatica eppure torbida."
@@ -25526,7 +27532,7 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_81845_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_81846_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -25565,34 +27571,34 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta III"
   },
   Stage_81851_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81851_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_81852_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81852_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_81853_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81853_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_81854_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81854_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_81855_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81855_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_81856_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -25646,7 +27652,7 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_81863_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_81864_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -25666,6 +27672,12 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
   Stage_81866_Name = {
     Text = "Zona D-Effetto: Ondata 3: Allerta I"
   },
+  Stage_81867_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81867_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
   Stage_81868_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
@@ -25676,7 +27688,7 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81869_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_8186_Desc = {
     Text = "Il \"Cancello\" è stato aperto. L'illusione volge al termine.\nSilenzio... Non guardare. Non ascoltare."
@@ -25688,49 +27700,61 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81870_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_81871_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81871_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_81872_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81872_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_81873_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81873_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
+  },
+  Stage_81874_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81874_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_81875_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81875_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
   },
   Stage_81876_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81876_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_81877_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81877_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_81878_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81878_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_81879_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81879_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_8187_Desc = {
     Text = "Non vedere il male, non udire il male, non proferire il male."
@@ -25739,10 +27763,10 @@ Rispondete a questo Richiamo Dal Nulla. Sua progenie. Suo burattino.]]
     Text = "Etichetta Inespressa"
   },
   Stage_81880_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81880_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_81881_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -25813,34 +27837,58 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta III"
   },
   Stage_81891_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81891_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_81892_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81892_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_81893_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81893_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_81894_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81894_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_81895_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81895_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
+  },
+  Stage_81896_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81896_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_81897_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81897_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_81898_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81898_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_81899_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81899_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
   },
   Stage_8189_Desc = {
     Text = "La \"Mano\" solleva il sipario della notte, giungendo silenziosamente in questo mondo."
@@ -25848,59 +27896,65 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_8189_Name = {
     Text = "Immersione Fantasmatica I"
   },
+  Stage_81900_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81900_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
   Stage_81901_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81901_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_81902_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81902_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_81903_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81903_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_81904_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81904_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_81905_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81905_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_81906_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81906_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_81907_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81907_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_81908_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81908_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_81909_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81909_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_8190_Desc = {
     Text = "La \"Mano\" solleva il sipario della notte, giungendo silenziosamente in questo mondo."
@@ -25909,10 +27963,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Immersione Fantasmatica II"
   },
   Stage_81910_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81910_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_81911_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -26022,41 +28076,71 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_81927_Name = {
     Text = "Zona D-Effetto: Ondata 2: Allerta I"
   },
+  Stage_81928_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81928_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_81929_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81929_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
   Stage_8192_Desc = {
     Text = "La \"Mano\" solleva il sipario della notte, giungendo silenziosamente in questo mondo."
   },
   Stage_8192_Name = {
     Text = "Immersione Fantasmatica IV"
   },
+  Stage_81930_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81930_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_81931_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81931_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_81932_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81932_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
   Stage_81933_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81933_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_81934_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81934_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_81935_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81935_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_81936_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81936_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_81937_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81937_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_81938_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -26077,19 +28161,19 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Immersione Fantasmatica IV"
   },
   Stage_81940_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81940_Name = {
     Text = "Zona D-Effect: Ondata 2: Difficile"
   },
   Stage_81941_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81941_Name = {
     Text = "Zona D-Effect: Ondata 3: Difficile"
   },
   Stage_81942_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81942_Name = {
     Text = "Zona D-Effect: Ondata 1: Difficile"
@@ -26101,7 +28185,7 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta V"
   },
   Stage_81944_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_81944_Name = {
     Text = "Zona D-Effect: Ondata 4: Difficile"
@@ -26118,6 +28202,24 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_81946_Name = {
     Text = "Zona D-Effetto: Ondata 5: Allerta V"
   },
+  Stage_81947_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81947_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_81948_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81948_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_81949_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81949_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
   Stage_8194_Desc = {
     Text = "La \"Mano\" solleva il sipario della notte, giungendo silenziosamente in questo mondo."
   },
@@ -26129,6 +28231,12 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   },
   Stage_81950_Name = {
     Text = "Zona D-Effetto: Ondata 1: Allerta V"
+  },
+  Stage_81951_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81951_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
   },
   Stage_81952_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -26142,11 +28250,41 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_81953_Name = {
     Text = "Zona D-Effetto: Ondata 2: Allerta V"
   },
+  Stage_81954_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81954_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_81955_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81955_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_81956_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81956_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_81957_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81957_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_81958_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_81958_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
   Stage_81959_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81959_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_8195_Desc = {
     Text = "La \"Mano\" solleva il sipario della notte, giungendo silenziosamente in questo mondo."
@@ -26155,58 +28293,58 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Immersione Fantasmatica VII"
   },
   Stage_81960_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81960_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_81961_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81961_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_81962_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81962_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_81963_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81963_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_81964_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_81964_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_81965_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_81965_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_81966_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_81966_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_81967_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_81967_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_81968_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_81968_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_81969_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -26245,34 +28383,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta I"
   },
   Stage_81974_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81974_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_81975_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81975_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_81976_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81976_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_81977_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81977_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_81978_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_81978_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_81979_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -26407,10 +28545,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta IV"
   },
   Stage_81999_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_81999_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_8199_Desc = {
     Text = "Erano un amalgama inconsapevole di pianto, distorsione e ingenuità,\ntravestiti da fanciulli gioiosi, adulti e animali domestici.\nNon avendo mai assaporato la felicità, divennero i peggiori attori di tutti."
@@ -26419,64 +28557,64 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Segreti Scolpiti IV"
   },
   Stage_82000_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82000_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
-  },
-  Stage_82001_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82001_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
-  },
-  Stage_82002_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82002_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
-  },
-  Stage_82003_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82003_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
-  },
-  Stage_82004_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82004_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
-  },
-  Stage_82005_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82005_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
-  },
-  Stage_82006_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82006_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
-  },
-  Stage_82007_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82007_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
-  },
-  Stage_82008_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82008_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
-  },
-  Stage_82009_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
+  Stage_82000_Name = {
+    Text = "Zona 3: Livello di minaccia A"
+  },
+  Stage_82001_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+  },
+  Stage_82001_Name = {
+    Text = "Zona 2: Livello di minaccia A"
+  },
+  Stage_82002_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+  },
+  Stage_82002_Name = {
+    Text = "Zona 5: Livello di minaccia A"
+  },
+  Stage_82003_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+  },
+  Stage_82003_Name = {
+    Text = "Zona 4: Livello di minaccia A"
+  },
+  Stage_82004_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+  },
+  Stage_82004_Name = {
+    Text = "Zona 4: Livello di minaccia A"
+  },
+  Stage_82005_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+  },
+  Stage_82005_Name = {
+    Text = "Zona 5: Livello di minaccia A"
+  },
+  Stage_82006_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+  },
+  Stage_82006_Name = {
+    Text = "Zona 1: Livello di minaccia A"
+  },
+  Stage_82007_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+  },
+  Stage_82007_Name = {
+    Text = "Zona 2: Livello di minaccia A"
+  },
+  Stage_82008_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+  },
+  Stage_82008_Name = {
+    Text = "Zona 3: Livello di minaccia A"
+  },
+  Stage_82009_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
   Stage_82009_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_8200_Desc = {
     Text = "Qui giace sepolta un'università, frantumata e sfregiata, svuotata di ogni forza\nUn tempo, offrì coraggiosamente un tenue barlume di speranza per la sopravvivenza dell'umanità\nQuanto al suo destino — lo potete vedere dinanzi a voi, ora."
@@ -26485,64 +28623,64 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Immersione Fantasmatica III"
   },
   Stage_82010_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82010_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82011_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82011_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82012_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82012_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82013_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82013_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82014_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82014_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82015_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82015_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82016_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82016_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82017_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82017_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82018_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82018_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82019_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82019_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_8201_Desc = {
     Text = "Qui giace sepolta un'università, frantumata e sfregiata, svuotata di ogni forza\nUn tempo, offrì coraggiosamente un tenue barlume di speranza per la sopravvivenza dell'umanità\nQuanto al suo destino — lo potete vedere dinanzi a voi, ora."
@@ -26551,46 +28689,46 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Immersione Fantasmatica II"
   },
   Stage_82020_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82020_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82021_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82021_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82022_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82022_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82023_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82023_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82024_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82024_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82025_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82025_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82026_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82026_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82027_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -26641,22 +28779,22 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta I"
   },
   Stage_82034_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82034_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82035_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82035_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82036_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82036_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82037_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -26692,7 +28830,7 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82041_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82042_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -26755,58 +28893,58 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta IV"
   },
   Stage_82051_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82051_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82052_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82052_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82053_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82053_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82054_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82054_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82055_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82055_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82056_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82056_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82057_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82057_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82058_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82058_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82059_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82059_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_8205_Desc = {
     Text = "Qui giace sepolta un'università, frantumata e sfregiata, svuotata di ogni forza\nUn tempo, offrì coraggiosamente un tenue barlume di speranza per la sopravvivenza dell'umanità\nQuanto al suo destino — lo potete vedere dinanzi a voi, ora."
@@ -26815,37 +28953,37 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Immersione Fantasmatica VI"
   },
   Stage_82060_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82060_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82061_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82061_Name = {
     Text = "Zona D-Effect: Ondata 5: Incubo"
   },
   Stage_82062_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82062_Name = {
     Text = "Zona D-Effect: Ondata 4: Incubo"
   },
   Stage_82063_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82063_Name = {
     Text = "Zona D-Effect: Ondata 1: Incubo"
   },
   Stage_82064_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82064_Name = {
     Text = "Zona D-Effect: Ondata 3: Incubo"
   },
   Stage_82065_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82065_Name = {
     Text = "Zona D-Effect: Ondata 2: Incubo"
@@ -26923,22 +29061,22 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta V"
   },
   Stage_82077_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82077_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82078_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82078_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82079_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82079_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_8207_Desc = {
     Text = "Qui giace sepolta un'università, frantumata e sfregiata, svuotata di ogni forza\nUn tempo, offrì coraggiosamente un tenue barlume di speranza per la sopravvivenza dell'umanità\nQuanto al suo destino — lo potete vedere dinanzi a voi, ora."
@@ -26965,46 +29103,46 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta II"
   },
   Stage_82083_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82083_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82084_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82084_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82085_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82085_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82086_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82086_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82087_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82087_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82088_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82088_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82089_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82089_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_8208_Desc = {
     Text = "Si torcono e si fondono nell'oscurità, poi vengono custoditi con cura dentro gli idoli.\nQuesto è un ricongiungimento premeditato."
@@ -27042,71 +29180,131 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_82094_Name = {
     Text = "Zona D-Effetto: Ondata 5: Allerta III"
   },
+  Stage_82095_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82095_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_82096_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82096_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_82097_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82097_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_82098_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82098_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_82099_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82099_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
   Stage_82100_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82100_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82101_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82101_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82102_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82102_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82103_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82103_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82104_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82104_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82105_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82105_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82106_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82106_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82107_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82107_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82108_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82108_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82109_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82109_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82110_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82110_Name = {
     Text = "Zona D-Effetto: Ondata 2: Allerta V"
+  },
+  Stage_82111_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82111_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_82112_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82112_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_82113_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82113_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_82114_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82114_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_82115_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82115_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
   },
   Stage_82116_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -27139,34 +29337,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta I"
   },
   Stage_82121_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82121_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82122_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82122_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82123_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82123_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82124_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82124_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82125_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82125_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82126_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -27235,28 +29433,28 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta V"
   },
   Stage_82136_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82136_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82137_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82137_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82138_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82138_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82139_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82139_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_8213_Desc = {
     Text = "Il \"Cancello\" è stato aperto. L'illusione volge al termine.\nSilenzio... Non guardare. Non ascoltare."
@@ -27265,58 +29463,64 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Viaggio Ultra: Intervallo di Rotazione IV"
   },
   Stage_82140_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82140_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82141_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82141_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82142_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82142_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82143_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82143_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82144_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82144_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82145_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82145_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82146_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82146_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82147_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82147_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
+  },
+  Stage_82148_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82148_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
   },
   Stage_82149_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82149_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_8214_Desc = {
     Text = "Il \"Cancello\" è stato aperto. L'illusione volge al termine.\nSilenzio... Non guardare. Non ascoltare."
@@ -27324,11 +29528,29 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_8214_Name = {
     Text = "Viaggio Ultra: Intervallo di Rotazione IV"
   },
+  Stage_82150_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82150_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_82151_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82151_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_82152_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82152_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
   Stage_82153_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82153_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82154_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -27360,11 +29582,41 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_82158_Name = {
     Text = "Zona D-Effetto: Ondata 5: Allerta V"
   },
+  Stage_82159_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82159_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
   Stage_8215_Desc = {
     Text = "Il \"Cancello\" è stato aperto. L'illusione volge al termine.\nSilenzio... Non guardare. Non ascoltare."
   },
   Stage_8215_Name = {
     Text = "Viaggio Ultra: Intervallo di Rotazione III"
+  },
+  Stage_82160_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82160_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_82161_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82161_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_82162_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82162_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_82163_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82163_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
   },
   Stage_82164_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -27463,10 +29715,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta III"
   },
   Stage_82179_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82179_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_8217_Desc = {
     Text = "Il \"Cancello\" è stato aperto. L'illusione volge al termine.\nSilenzio... Non guardare. Non ascoltare."
@@ -27475,55 +29727,55 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Viaggio Ultra: Intervallo di Rotazione III"
   },
   Stage_82180_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82180_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82181_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82181_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82182_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82182_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82183_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82183_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82184_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82184_Name = {
     Text = "Zona D-Effect: Ondata 1: Follia"
   },
   Stage_82185_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82185_Name = {
     Text = "Zona D-Effect: Ondata 2: Follia"
   },
   Stage_82186_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82186_Name = {
     Text = "Zona D-Effect: Ondata 3: Follia"
   },
   Stage_82187_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82187_Name = {
     Text = "Zona D-Effect: Ondata 4: Follia"
   },
   Stage_82188_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82188_Name = {
     Text = "Zona D-Effect: Ondata 5: Follia"
@@ -27636,6 +29888,36 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_82206_Name = {
     Text = "Zona D-Effetto: Ondata 5: Allerta IV"
   },
+  Stage_82207_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82207_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_82208_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82208_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_82209_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82209_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_82210_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82210_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_82211_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82211_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
   Stage_82212_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
@@ -27667,40 +29949,40 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta III"
   },
   Stage_82217_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82217_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
-  },
-  Stage_82218_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82218_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
-  },
-  Stage_82219_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82219_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
-  },
-  Stage_82220_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82220_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
-  },
-  Stage_82221_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
-  },
-  Stage_82221_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
-  },
-  Stage_82222_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
+  Stage_82217_Name = {
+    Text = "Zona 1: Livello di minaccia A"
+  },
+  Stage_82218_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+  },
+  Stage_82218_Name = {
+    Text = "Zona 2: Livello di minaccia A"
+  },
+  Stage_82219_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+  },
+  Stage_82219_Name = {
+    Text = "Zona 3: Livello di minaccia A"
+  },
+  Stage_82220_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+  },
+  Stage_82220_Name = {
+    Text = "Zona 4: Livello di minaccia A"
+  },
+  Stage_82221_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+  },
+  Stage_82221_Name = {
+    Text = "Zona 5: Livello di minaccia A"
+  },
+  Stage_82222_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
   Stage_82222_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82223_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -27733,88 +30015,88 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta II"
   },
   Stage_82228_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82228_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82229_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82229_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82230_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82230_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82231_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82231_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82232_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82232_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82233_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82233_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82234_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82234_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82235_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82235_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82236_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82236_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82237_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82237_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82238_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82238_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82239_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82239_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82240_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82240_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82241_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82241_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82242_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -27910,61 +30192,61 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82257_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82258_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82258_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82259_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82259_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82260_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82260_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82261_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82261_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82262_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82262_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82263_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82263_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82264_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82264_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82265_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82265_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82266_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82266_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82267_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -27997,46 +30279,46 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta IV"
   },
   Stage_82272_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82272_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82273_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82273_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82274_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82274_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82275_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82275_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82276_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82276_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82277_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82277_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82278_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82278_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82279_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -28045,22 +30327,22 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta IV"
   },
   Stage_82280_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82280_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82281_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82281_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82282_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82282_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82283_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -28105,10 +30387,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta IV"
   },
   Stage_82290_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82290_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82291_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -28135,10 +30417,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta V"
   },
   Stage_82295_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82295_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82296_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -28182,35 +30464,65 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_82302_Name = {
     Text = "Zona D-Effetto: Ondata 1: Allerta II"
   },
+  Stage_82303_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82303_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_82304_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82304_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_82305_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82305_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_82306_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82306_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_82307_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82307_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
   Stage_82308_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82308_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82309_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82309_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82310_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82310_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82311_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82311_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82312_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82312_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82313_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -28254,6 +30566,12 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_82324_Name = {
     Text = "Zona D-Effetto: Ondata 1: Allerta III"
   },
+  Stage_82325_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82325_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
   Stage_82326_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
@@ -28285,70 +30603,70 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta V"
   },
   Stage_82331_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82331_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82332_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82332_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82333_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82333_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82334_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82334_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82335_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82335_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82336_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82336_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82337_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82337_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82338_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82338_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82339_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82339_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82340_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82340_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82341_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82341_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82342_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -28380,65 +30698,95 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_82346_Name = {
     Text = "Zona D-Effetto: Ondata 5: Allerta V"
   },
+  Stage_82347_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82347_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_82348_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82348_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_82349_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82349_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_82350_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82350_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_82351_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82351_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
   Stage_82352_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82352_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82353_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82353_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82354_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82354_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82355_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82355_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82356_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82356_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82357_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82357_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82358_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82358_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82359_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82359_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82360_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82360_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82361_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82361_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82362_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -28506,11 +30854,23 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_82372_Name = {
     Text = "Zona D-Effetto: Ondata 2: Allerta III"
   },
+  Stage_82373_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82373_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
   Stage_82374_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82374_Name = {
     Text = "Zona D-Effetto: Ondata 1: Allerta III"
+  },
+  Stage_82375_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82375_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
   },
   Stage_82376_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -28584,23 +30944,53 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_82387_Name = {
     Text = "Zona D-Effetto: Ondata 4: Allerta II"
   },
+  Stage_82388_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82388_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_82389_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82389_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_82390_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82390_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_82391_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82391_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_82392_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82392_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
   Stage_82393_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82393_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82394_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82394_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82395_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82395_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82396_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -28609,16 +30999,16 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta II"
   },
   Stage_82397_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82397_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82398_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82398_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82399_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -28672,31 +31062,31 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82407_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82408_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82408_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82409_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82409_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82410_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82410_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82411_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82411_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82412_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -28777,16 +31167,16 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta I"
   },
   Stage_82425_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82425_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82426_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82426_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82427_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -28819,52 +31209,52 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta I"
   },
   Stage_82432_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82432_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82433_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82433_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82434_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82434_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82435_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82435_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82436_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82436_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82437_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82437_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82438_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82438_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82439_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82439_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82440_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -28933,34 +31323,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta IV"
   },
   Stage_82451_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82451_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82452_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82452_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82453_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82453_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82454_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82454_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82455_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82455_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82456_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -28993,52 +31383,52 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta I"
   },
   Stage_82461_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82461_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82462_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82462_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82463_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82463_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82464_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82464_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82465_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82465_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82466_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82466_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82467_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82467_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82468_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82468_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82469_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -29074,61 +31464,61 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82474_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82475_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82475_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82476_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82476_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82477_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82477_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82478_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82478_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82479_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82479_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82480_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82480_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82481_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82481_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82482_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82482_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82483_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82483_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82484_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -29191,34 +31581,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta II"
   },
   Stage_82494_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82494_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82495_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82495_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82496_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82496_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82497_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82497_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82498_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82498_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82499_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -29260,55 +31650,61 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82505_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82506_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82506_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82507_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82507_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82508_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82508_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82509_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82509_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82510_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82510_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82511_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82511_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82512_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82512_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82513_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82513_Name = {
     Text = "Zona D-Effetto: Ondata 4: Allerta I"
+  },
+  Stage_82514_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82514_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
   },
   Stage_82515_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -29321,6 +31717,36 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   },
   Stage_82516_Name = {
     Text = "Zona D-Effetto: Ondata 3: Allerta I"
+  },
+  Stage_82517_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82517_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_82518_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82518_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_82519_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82519_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_82520_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82520_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_82521_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82521_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
   },
   Stage_82522_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -29407,34 +31833,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta IV"
   },
   Stage_82536_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82536_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82537_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82537_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82538_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82538_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82539_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82539_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82540_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82540_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82541_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -29442,41 +31868,59 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_82541_Name = {
     Text = "Zona D-Effetto: Ondata 5: Allerta II"
   },
+  Stage_82542_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82542_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
   Stage_82543_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82543_Name = {
     Text = "Zona D-Effetto: Ondata 1: Allerta II"
   },
-  Stage_82546_Desc = {
+  Stage_82544_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82544_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_82545_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82545_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_82546_Desc = {
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82546_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82547_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82547_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82548_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82548_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82549_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82549_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82550_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82550_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82551_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -29557,64 +32001,94 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta III"
   },
   Stage_82564_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82564_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82565_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82565_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82566_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82566_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82567_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82567_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82568_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82568_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82569_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82569_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82570_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82570_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82571_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82571_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82572_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82572_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82573_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82573_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
+  },
+  Stage_82574_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82574_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_82575_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82575_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_82576_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82576_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_82577_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82577_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_82578_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82578_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
   },
   Stage_82579_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -29626,37 +32100,37 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82580_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82581_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82581_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82582_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82582_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82583_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82583_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82584_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82584_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82585_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82585_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82586_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -29665,22 +32139,22 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta III"
   },
   Stage_82587_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82587_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82588_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82588_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82589_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82589_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82590_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -29764,31 +32238,31 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82603_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82604_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82604_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82605_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82605_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82606_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82606_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82607_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82607_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82608_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -29821,22 +32295,22 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta V"
   },
   Stage_82613_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82613_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82614_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82614_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82615_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82615_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82616_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -29845,10 +32319,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta I"
   },
   Stage_82617_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82617_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82618_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -29857,16 +32331,16 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta I"
   },
   Stage_82619_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82619_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82620_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82620_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82621_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -29899,10 +32373,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta II"
   },
   Stage_82626_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82626_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82627_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -29935,16 +32409,16 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta V"
   },
   Stage_82632_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82632_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82633_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82633_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82634_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -29953,40 +32427,40 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta III"
   },
   Stage_82635_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82635_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82636_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82636_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82637_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82637_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82638_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82638_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82639_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82639_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82640_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82640_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82641_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -29995,220 +32469,220 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta IV"
   },
   Stage_82642_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82642_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82643_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82643_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82644_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82644_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82645_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82645_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82646_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82646_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82647_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82647_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82648_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82648_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82649_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82649_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82650_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82650_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82651_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82651_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82652_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82652_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82653_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82653_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82654_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82654_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82655_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82655_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82656_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82656_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82657_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82657_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82658_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82658_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82659_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82659_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82660_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82660_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82661_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82661_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82662_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82662_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82663_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82663_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82664_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82664_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82665_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82665_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82666_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82666_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82667_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82667_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82668_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82668_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82669_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82669_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82670_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82670_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82671_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82671_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82672_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82672_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82673_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82673_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82674_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82674_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82675_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82675_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82676_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82676_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82677_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82677_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82678_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -30331,34 +32805,64 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta IV"
   },
   Stage_82698_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82698_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82699_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82699_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82700_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82700_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82701_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82701_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82702_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82702_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
+  },
+  Stage_82703_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82703_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_82704_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82704_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_82705_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82705_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_82706_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82706_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_82707_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_82707_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
   },
   Stage_82708_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -30390,11 +32894,35 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_82712_Name = {
     Text = "Zona D-Effetto: Ondata 2: Allerta IV"
   },
+  Stage_82713_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82713_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_82714_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82714_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
   Stage_82715_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82715_Name = {
     Text = "Zona D-Effetto: Ondata 5: Allerta I"
+  },
+  Stage_82716_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82716_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_82717_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82717_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
   },
   Stage_82718_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -30403,16 +32931,28 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta I"
   },
   Stage_82719_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82719_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
+  },
+  Stage_82720_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82720_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
   },
   Stage_82721_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82721_Name = {
     Text = "Zona D-Effetto: Ondata 4: Allerta II"
+  },
+  Stage_82722_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82722_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
   },
   Stage_82723_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -30426,107 +32966,137 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_82724_Name = {
     Text = "Zona D-Effetto: Ondata 2: Allerta II"
   },
+  Stage_82725_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82725_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_82726_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82726_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_82727_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82727_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_82728_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82728_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_82729_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82729_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
   Stage_82730_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82730_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82731_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82731_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82732_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82732_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82733_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82733_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82734_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82734_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82735_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82735_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82736_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82736_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82737_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82737_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82738_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82738_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82739_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82739_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82740_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82740_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82741_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82741_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82742_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82742_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82743_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82743_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82744_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82744_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82745_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82745_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82746_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82746_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82747_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -30568,31 +33138,31 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82753_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82754_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82754_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82755_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82755_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82756_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82756_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82757_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82757_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82758_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -30667,64 +33237,82 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta III"
   },
   Stage_82770_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82770_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82771_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82771_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82772_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82772_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82773_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82773_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82774_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82774_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82775_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82775_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82776_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82776_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
+  },
+  Stage_82777_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82777_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_82778_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82778_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
   },
   Stage_82779_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82779_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
+  },
+  Stage_82780_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82780_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
   },
   Stage_82781_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82781_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82782_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82782_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82783_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -30745,7 +33333,7 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta V"
   },
   Stage_82786_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82786_Name = {
     Text = "Zona D-Effect: Ondata 5: Difficile"
@@ -30781,34 +33369,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta III"
   },
   Stage_82792_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82792_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82793_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82793_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82794_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82794_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82795_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82795_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82796_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82796_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82797_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -30835,10 +33423,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta V"
   },
   Stage_82801_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82801_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82802_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -30853,10 +33441,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta IV"
   },
   Stage_82804_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82804_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82805_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -30907,64 +33495,64 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effect: Ondata 3: Normale"
   },
   Stage_82813_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82813_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82814_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82814_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82815_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82815_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82816_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82816_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82817_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82817_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82818_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82818_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82819_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82819_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82820_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82820_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82821_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82821_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82822_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82822_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82823_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -30997,10 +33585,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta IV"
   },
   Stage_82828_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82828_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82829_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -31126,25 +33714,25 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82849_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82850_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82850_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82851_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82851_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82852_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
   },
   Stage_82852_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82853_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -31164,107 +33752,113 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
   Stage_82855_Name = {
     Text = "Zona D-Effetto: Ondata 4: Allerta V"
   },
+  Stage_82856_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82856_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
   Stage_82857_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82857_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82858_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82858_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82859_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82859_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82860_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82860_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82861_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82861_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82862_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82862_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82863_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82863_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82864_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82864_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_82865_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82865_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_82866_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82866_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_82867_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82867_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_82868_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_82868_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_82869_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82869_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82870_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82870_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82871_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82871_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82872_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82872_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82873_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82873_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82874_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -31297,46 +33891,76 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta II"
   },
   Stage_82879_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82879_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82880_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82880_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82881_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82881_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82882_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82882_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82883_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82883_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
+  },
+  Stage_82884_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82884_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_82885_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82885_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_82886_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82886_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_82887_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82887_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_82888_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82888_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
   },
   Stage_82889_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82889_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82890_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82890_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82891_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -31345,10 +33969,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta IV"
   },
   Stage_82892_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82892_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82893_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -31450,13 +34074,13 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82909_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82910_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82910_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82911_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -31492,13 +34116,13 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82916_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82917_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82917_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82918_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -31537,10 +34161,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta IV"
   },
   Stage_82924_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82924_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82925_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -31579,22 +34203,22 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta IV"
   },
   Stage_82931_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82931_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_82932_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82932_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82933_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82933_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82934_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -31603,16 +34227,16 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta IV"
   },
   Stage_82935_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82935_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82936_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82936_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_82937_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -31681,94 +34305,94 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta I"
   },
   Stage_82948_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82948_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82949_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82949_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82950_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82950_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82951_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82951_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82952_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82952_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82953_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82953_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82954_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82954_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82955_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82955_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82956_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82956_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82957_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82957_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82958_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82958_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82959_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82959_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82960_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82960_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_82961_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82961_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82962_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82962_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82963_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -31789,34 +34413,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta V"
   },
   Stage_82966_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82966_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_82967_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82967_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_82968_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82968_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_82969_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82969_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_82970_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_82970_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_82971_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -31867,58 +34491,70 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta I"
   },
   Stage_82979_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82979_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_82980_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82980_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_82981_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82981_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_82982_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82982_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_82983_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82983_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_82984_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_82984_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_82985_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82985_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
+  },
+  Stage_82986_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82986_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
   },
   Stage_82987_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82987_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_82988_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_82988_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
+  },
+  Stage_82989_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_82989_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
   },
   Stage_82990_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -32041,34 +34677,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta III"
   },
   Stage_83010_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83010_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_83011_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83011_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_83012_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83012_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_83013_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83013_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_83014_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83014_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_83015_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -32101,34 +34737,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta V"
   },
   Stage_83020_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83020_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_83021_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83021_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_83022_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83022_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_83023_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83023_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_83024_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83024_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_83025_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -32140,97 +34776,127 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83026_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_83027_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83027_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_83028_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83028_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_83029_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83029_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_83030_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83030_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_83031_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83031_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_83032_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83032_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_83033_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83033_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_83034_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83034_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_83035_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83035_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_83036_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83036_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
+  },
+  Stage_83037_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83037_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_83038_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83038_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_83039_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83039_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_83040_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83040_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_83041_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83041_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
   },
   Stage_83042_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83042_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_83043_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83043_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_83044_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83044_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_83045_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83045_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_83046_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83046_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_83047_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -32263,34 +34929,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta V"
   },
   Stage_83052_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83052_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_83053_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83053_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_83054_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83054_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_83055_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83055_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_83056_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83056_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_83057_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -32323,34 +34989,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta II"
   },
   Stage_83062_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83062_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_83063_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83063_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_83064_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83064_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_83065_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83065_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_83066_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83066_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_83067_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -32383,34 +35049,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta V"
   },
   Stage_83072_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83072_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_83073_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83073_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_83074_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83074_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_83075_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83075_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_83076_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83076_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_83077_Desc = {
     Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
@@ -32461,34 +35127,64 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 2: Allerta V"
   },
   Stage_83085_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83085_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_83086_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83086_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_83087_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83087_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_83088_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83088_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_83089_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83089_Name = {
     Text = "Zona D-Effetto: Ondata 5: Allerta V"
+  },
+  Stage_83090_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83090_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_83091_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83091_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_83092_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83092_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_83093_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83093_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_83094_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83094_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
   },
   Stage_83095_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -32530,61 +35226,61 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83101_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_83102_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83102_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_83103_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83103_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_83104_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83104_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_83105_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83105_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_83106_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83106_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_83107_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83107_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_83108_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83108_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_83109_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83109_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
   },
   Stage_83110_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83110_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_83111_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
@@ -32617,106 +35313,166 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta V"
   },
   Stage_83116_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83116_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
+  },
+  Stage_83117_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83117_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_83118_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83118_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
   },
   Stage_83119_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83119_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
+  },
+  Stage_83120_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83120_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_83121_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83121_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_83122_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83122_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
   },
   Stage_83123_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83123_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_83124_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83124_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_83125_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83125_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_83126_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83126_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_83127_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83127_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_83128_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83128_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_83129_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83129_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_83130_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83130_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_83131_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83131_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_83132_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83132_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_83133_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83133_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_83134_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83134_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_83135_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83135_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_83136_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83136_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_83137_Desc = {
     Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83137_Name = {
     Text = "Zona D-Effetto: Ondata 5: Allerta V"
+  },
+  Stage_83138_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_83138_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_83139_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_83139_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_83140_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_83140_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_83141_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_83141_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_83142_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_83142_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
   },
   Stage_83143_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -32749,34 +35505,64 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta IV"
   },
   Stage_83148_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83148_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_83149_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83149_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_83150_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83150_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_83151_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83151_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_83152_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83152_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
+  },
+  Stage_83153_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83153_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_83154_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83154_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_83155_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83155_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_83156_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83156_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_83157_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83157_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
   },
   Stage_83158_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -32809,10 +35595,10 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta III"
   },
   Stage_83163_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83163_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_83164_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -32851,34 +35637,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta V"
   },
   Stage_83170_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83170_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_83171_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83171_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_83172_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83172_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_83173_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83173_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_83174_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83174_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_83175_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -32917,64 +35703,64 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 1: Allerta I"
   },
   Stage_83186_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83186_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_83187_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83187_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
   },
   Stage_83188_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83188_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_83189_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83189_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_83190_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83190_Name = {
-    Text = "Zona D-Effect: Ondata 1: Normale"
+    Text = "Zona 1: Livello di minaccia C"
   },
   Stage_83191_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83191_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_83192_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83192_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_83193_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83193_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_83194_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83194_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_83195_Desc = {
-    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
   },
   Stage_83195_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_83196_Desc = {
     Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
@@ -33007,10 +35793,40 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 5: Allerta V"
   },
   Stage_83201_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83201_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
+  },
+  Stage_83202_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_83202_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_83203_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_83203_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_83204_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_83204_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_83205_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_83205_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_83206_Desc = {
+    Text = "Dall'abisso emerge l'oscurità; gli intrusi si contorcono in un terrore che attanaglia il cuore, prima di essere divorati dalle tenebre."
+  },
+  Stage_83206_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
   },
   Stage_83207_Desc = {
     Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
@@ -33049,34 +35865,34 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 4: Allerta IV"
   },
   Stage_83213_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83213_Name = {
-    Text = "Zona D-Effect: Ondata 1: Difficile"
+    Text = "Zona 1: Livello di minaccia B"
   },
   Stage_83214_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83214_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_83215_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83215_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_83216_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83216_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_83217_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83217_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_83218_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
@@ -33139,112 +35955,172 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Zona D-Effetto: Ondata 3: Allerta II"
   },
   Stage_83228_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83228_Name = {
-    Text = "Zona D-Effect: Ondata 2: Incubo"
+    Text = "Zona 2: Livello di minaccia A"
   },
   Stage_83229_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83229_Name = {
-    Text = "Zona D-Effect: Ondata 3: Incubo"
+    Text = "Zona 3: Livello di minaccia A"
   },
   Stage_83230_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83230_Name = {
-    Text = "Zona D-Effect: Ondata 1: Incubo"
+    Text = "Zona 1: Livello di minaccia A"
   },
   Stage_83231_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83231_Name = {
-    Text = "Zona D-Effect: Ondata 4: Incubo"
+    Text = "Zona 4: Livello di minaccia A"
   },
   Stage_83232_Desc = {
-    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+    Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83232_Name = {
-    Text = "Zona D-Effect: Ondata 5: Incubo"
+    Text = "Zona 5: Livello di minaccia A"
+  },
+  Stage_83233_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83233_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_83234_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83234_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
+  },
+  Stage_83235_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83235_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_83236_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83236_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_83237_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83237_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
   },
   Stage_83238_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83238_Name = {
-    Text = "Zona D-Effect: Ondata 5: Follia"
+    Text = "Zona 5: Livello di minaccia S"
   },
   Stage_83239_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83239_Name = {
-    Text = "Zona D-Effect: Ondata 4: Follia"
+    Text = "Zona 4: Livello di minaccia S"
   },
   Stage_83240_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83240_Name = {
-    Text = "Zona D-Effect: Ondata 1: Follia"
+    Text = "Zona 1: Livello di minaccia S"
   },
   Stage_83241_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83241_Name = {
-    Text = "Zona D-Effect: Ondata 3: Follia"
+    Text = "Zona 3: Livello di minaccia S"
   },
   Stage_83242_Desc = {
     Text = "Quel disastro invisibile risorge, inghiottendo passato e presente di questo mondo materiale nelle profondità dell'abisso."
   },
   Stage_83242_Name = {
-    Text = "Zona D-Effect: Ondata 2: Follia"
+    Text = "Zona 2: Livello di minaccia S"
   },
   Stage_83243_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83243_Name = {
-    Text = "Zona D-Effect: Ondata 3: Normale"
+    Text = "Zona 3: Livello di minaccia C"
   },
   Stage_83244_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83244_Name = {
-    Text = "Zona D-Effect: Ondata 2: Normale"
+    Text = "Zona 2: Livello di minaccia C"
   },
   Stage_83245_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83245_Name = {
-    Text = "Zona D-Effect: Ondata 2: Difficile"
+    Text = "Zona 2: Livello di minaccia B"
   },
   Stage_83246_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83246_Name = {
-    Text = "Zona D-Effect: Ondata 3: Difficile"
+    Text = "Zona 3: Livello di minaccia B"
   },
   Stage_83247_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83247_Name = {
-    Text = "Zona D-Effect: Ondata 4: Difficile"
+    Text = "Zona 4: Livello di minaccia B"
   },
   Stage_83248_Desc = {
-    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
   },
   Stage_83248_Name = {
-    Text = "Zona D-Effect: Ondata 5: Difficile"
+    Text = "Zona 5: Livello di minaccia B"
   },
   Stage_83249_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83249_Name = {
-    Text = "Zona D-Effect: Ondata 5: Normale"
+    Text = "Zona 5: Livello di minaccia C"
   },
   Stage_83250_Desc = {
-    Text = "La Marea nera si riversa oltre la linea di guardia; anche la più lieve increspatura preannuncia una minaccia letale, capace di divorare gli incauti."
+    Text = "Il vortice della Marea nera ribolle; presagi funesti pervadono il Dominio mentre l'oscurità profonda si tramuta in una gabbia per i viandanti."
   },
   Stage_83250_Name = {
-    Text = "Zona D-Effect: Ondata 4: Normale"
+    Text = "Zona 4: Livello di minaccia C"
+  },
+  Stage_83251_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83251_Name = {
+    Text = "Zona 3: Livello di minaccia SS"
+  },
+  Stage_83252_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83252_Name = {
+    Text = "Zona 2: Livello di minaccia SS"
+  },
+  Stage_83253_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83253_Name = {
+    Text = "Zona 1: Livello di minaccia SS"
+  },
+  Stage_83254_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83254_Name = {
+    Text = "Zona 5: Livello di minaccia SS"
+  },
+  Stage_83255_Desc = {
+    Text = "L'antica Calamità ora si desta — oltrepassando il confine verso il mondo presente, incendia il mare sconfinato di corruzione."
+  },
+  Stage_83255_Name = {
+    Text = "Zona 4: Livello di minaccia SS"
   },
   Stage_88880_Desc = {
     Text = "Stringo il fuoco che un tempo hai acceso.\nUn tempo mi hai guidato, io sarò i tuoi occhi, conducendoti a rivedere la luce.\nIl sentiero che hai percorso, io avanzerò per te, tutte le recinzioni arrugginite crolleranno dinanzi a questo fuoco."
@@ -33271,11 +36147,7 @@ nella fitta nebbia che avvolge l'Ospizio dei Poveri.]]
     Text = "Sogni di Ieri: Parte VI"
   },
   Stage_88884_Desc = {
-    Text = [[
-Ha sempre avuto due ombre; ora ne ha persa una.
-Cammina solo sotto il cielo notturno silenzioso, cantando la canzone che compose nella sua infanzia.
-Uccelli, uccelli, dove siete...
-Ombre, ombre, tornate presto a casa...]]
+    Text = "Ha sempre avuto due ombre. Ora una di esse è perduta.\nCammina solo sotto il cielo notturno silenzioso, cantando la filastrocca che composero insieme nell'infanzia.\nUccelli, uccelli, dove siete...\nOmbra, ombra, torna a casa..."
   },
   Stage_88884_Name = {
     Text = "Viaggio della Solitudine: Parte V"
@@ -33347,11 +36219,7 @@ Ombre, ombre, tornate presto a casa...]]
     Text = "Il Folle: Parte IV"
   },
   Stage_88896_Desc = {
-    Text = [[
-Ha sempre avuto due ombre; ora ne ha persa una.
-Cammina solo sotto il cielo notturno silenzioso, cantando la canzone che compose nella sua infanzia.
-Uccelli, uccelli, dove siete...
-Ombre, ombre, tornate presto a casa...]]
+    Text = "Ha sempre avuto due ombre. Ora una di esse è perduta.\nCammina solo sotto il cielo notturno silenzioso, cantando la filastrocca che composero insieme nell'infanzia.\nUccelli, uccelli, dove siete...\nOmbra, ombra, torna a casa..."
   },
   Stage_88896_Name = {
     Text = "Viaggio della Solitudine: Parte II"
@@ -33411,11 +36279,7 @@ Ombre, ombre, tornate presto a casa...]]
     Text = "Catene Infrante: Follia"
   },
   Stage_88906_Desc = {
-    Text = [[
-Ha sempre avuto due ombre; ora ne ha persa una.
-Cammina solo sotto il cielo notturno silenzioso, cantando la canzone che compose nella sua infanzia.
-Uccelli, uccelli, dove siete...
-Ombre, ombre, tornate presto a casa...]]
+    Text = "Ha sempre avuto due ombre. Ora una di esse è perduta.\nCammina solo sotto il cielo notturno silenzioso, cantando la filastrocca che composero insieme nell'infanzia.\nUccelli, uccelli, dove siete...\nOmbra, ombra, torna a casa..."
   },
   Stage_88906_Name = {
     Text = "Viaggio della Solitudine: Parte VI"
@@ -33481,11 +36345,7 @@ Ombre, ombre, tornate presto a casa...]]
     Text = "Libertà e morte: Parte I"
   },
   Stage_88917_Desc = {
-    Text = [[
-Ha sempre avuto due ombre; ora ne ha persa una.
-Cammina solo sotto il cielo notturno silenzioso, cantando la canzone che compose nella sua infanzia.
-Uccelli, uccelli, dove siete...
-Ombre, ombre, tornate presto a casa...]]
+    Text = "Ha sempre avuto due ombre. Ora una di esse è perduta.\nCammina solo sotto il cielo notturno silenzioso, cantando la filastrocca che composero insieme nell'infanzia.\nUccelli, uccelli, dove siete...\nOmbra, ombra, torna a casa..."
   },
   Stage_88917_Name = {
     Text = "Viaggio della Solitudine: Parte IV"
@@ -33509,21 +36369,13 @@ Ombre, ombre, tornate presto a casa...]]
     Text = "Sabbia Infinita: Parte II"
   },
   Stage_88921_Desc = {
-    Text = [[
-Ha sempre avuto due ombre; ora ne ha persa una.
-Cammina solo sotto il cielo notturno silenzioso, cantando la canzone che compose nella sua infanzia.
-Uccelli, uccelli, dove siete...
-Ombre, ombre, tornate presto a casa...]]
+    Text = "Ha sempre avuto due ombre. Ora una di esse è perduta.\nCammina solo sotto il cielo notturno silenzioso, cantando la filastrocca che composero insieme nell'infanzia.\nUccelli, uccelli, dove siete...\nOmbra, ombra, torna a casa..."
   },
   Stage_88921_Name = {
     Text = "Viaggio della Solitudine: Follia"
   },
   Stage_88922_Desc = {
-    Text = [[
-Ha sempre avuto due ombre; ora ne ha persa una.
-Cammina solo sotto il cielo notturno silenzioso, cantando la canzone che compose nella sua infanzia.
-Uccelli, uccelli, dove siete...
-Ombre, ombre, tornate presto a casa...]]
+    Text = "Ha sempre avuto due ombre. Ora una di esse è perduta.\nCammina solo sotto il cielo notturno silenzioso, cantando la filastrocca che composero insieme nell'infanzia.\nUccelli, uccelli, dove siete...\nOmbra, ombra, torna a casa..."
   },
   Stage_88922_Name = {
     Text = "Viaggio della Solitudine: Parte III"
@@ -33571,11 +36423,7 @@ Ombre, ombre, tornate presto a casa...]]
     Text = "Libertà e morte: Parte II"
   },
   Stage_88930_Desc = {
-    Text = [[
-Ha sempre avuto due ombre; ora ne ha persa una.
-Cammina solo sotto il cielo notturno silenzioso, cantando la canzone che compose nella sua infanzia.
-Uccelli, uccelli, dove siete...
-Ombre, ombre, tornate presto a casa...]]
+    Text = "Ha sempre avuto due ombre. Ora una di esse è perduta.\nCammina solo sotto il cielo notturno silenzioso, cantando la filastrocca che composero insieme nell'infanzia.\nUccelli, uccelli, dove siete...\nOmbra, ombra, torna a casa..."
   },
   Stage_88930_Name = {
     Text = "Viaggio della Solitudine: Parte I"
@@ -34339,7 +37187,7 @@ Miliardi di luci danzano nel sole di mezzanotte, il loro canto si intreccia con 
     Text = "Inno delle Ceneri: V"
   },
   Stage_95706_Desc = {
-    Text = "Quelle anime dolenti e splendide, gravate da innumerevoli memorie, sono proprio ciò che rende ogni ingrediente unico.\nLascia che ogni strato combatta e si scontri sulla tua lingua, finché infine non ti fondi in uno.\n—L'istante che ogni defunto ha atteso per tutta la vita... è l'attimo in cui viene divorato."
+    Text = "Quelle anime dolenti e bellissime, gravate da innumerevoli ricordi, sono proprio ciò che rende unico ogni ingrediente.\nLascia che ogni strato lotti e si scontri sulla tua lingua, finché alla fine non vi fonderete in una cosa sola.\n—Il momento che ogni defunto ha atteso per tutta la vita... è l'istante in cui viene divorato."
   },
   Stage_95706_Name = {
     Text = "Banchetto del Reliquiario: VI"
@@ -34378,7 +37226,7 @@ Su questa scacchiera, le spezie sono i pezzi del cuoco.]]
     Text = "Profumeria d'Humus: III"
   },
   Stage_95711_Desc = {
-    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco è il loro contrario.\nMa i sapori più duraturi e squisiti al mondo nascono dal fuoco stesso.\nNon è forse una perfetta ironia?"
+    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco ne è l'antonimo.\nMa i sapori più duraturi e squisiti del mondo nascono proprio dal fuoco.\nNon è forse una perfetta ironia?"
   },
   Stage_95711_Name = {
     Text = "Tormento di Fiamma Spettrale: I"
@@ -34390,7 +37238,7 @@ Su questa scacchiera, le spezie sono i pezzi del cuoco.]]
     Text = "Separazione del Midollo: I"
   },
   Stage_95713_Desc = {
-    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco è il loro contrario.\nMa i sapori più duraturi e squisiti al mondo nascono dal fuoco stesso.\nNon è forse una perfetta ironia?"
+    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco ne è l'antonimo.\nMa i sapori più duraturi e squisiti del mondo nascono proprio dal fuoco.\nNon è forse una perfetta ironia?"
   },
   Stage_95713_Name = {
     Text = "Tormento di Fiamma Spettrale: II"
@@ -34441,13 +37289,13 @@ Per questo, ha guadagnato l'onore di essere la portata principale di questo Banc
     Text = "Separazione del Midollo: V"
   },
   Stage_95720_Desc = {
-    Text = "Quelle anime dolenti e splendide, gravate da innumerevoli memorie, sono proprio ciò che rende ogni ingrediente unico.\nLascia che ogni strato combatta e si scontri sulla tua lingua, finché infine non ti fondi in uno.\n—L'istante che ogni defunto ha atteso per tutta la vita... è l'attimo in cui viene divorato."
+    Text = "Quelle anime dolenti e bellissime, gravate da innumerevoli ricordi, sono proprio ciò che rende unico ogni ingrediente.\nLascia che ogni strato lotti e si scontri sulla tua lingua, finché alla fine non vi fonderete in una cosa sola.\n—Il momento che ogni defunto ha atteso per tutta la vita... è l'istante in cui viene divorato."
   },
   Stage_95720_Name = {
     Text = "Banchetto del Reliquiario: I"
   },
   Stage_95721_Desc = {
-    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco è il loro contrario.\nMa i sapori più duraturi e squisiti al mondo nascono dal fuoco stesso.\nNon è forse una perfetta ironia?"
+    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco ne è l'antonimo.\nMa i sapori più duraturi e squisiti del mondo nascono proprio dal fuoco.\nNon è forse una perfetta ironia?"
   },
   Stage_95721_Name = {
     Text = "Tormento di Fiamma Spettrale: VI"
@@ -34465,13 +37313,13 @@ Per questo, ha guadagnato l'onore di essere la portata principale di questo Banc
     Text = "Separazione del Midollo: II"
   },
   Stage_95724_Desc = {
-    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco è il loro contrario.\nMa i sapori più duraturi e squisiti al mondo nascono dal fuoco stesso.\nNon è forse una perfetta ironia?"
+    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco ne è l'antonimo.\nMa i sapori più duraturi e squisiti del mondo nascono proprio dal fuoco.\nNon è forse una perfetta ironia?"
   },
   Stage_95724_Name = {
     Text = "Tormento di Fiamma Spettrale: V"
   },
   Stage_95725_Desc = {
-    Text = "Quelle anime dolenti e splendide, gravate da innumerevoli memorie, sono proprio ciò che rende ogni ingrediente unico.\nLascia che ogni strato combatta e si scontri sulla tua lingua, finché infine non ti fondi in uno.\n—L'istante che ogni defunto ha atteso per tutta la vita... è l'attimo in cui viene divorato."
+    Text = "Quelle anime dolenti e bellissime, gravate da innumerevoli ricordi, sono proprio ciò che rende unico ogni ingrediente.\nLascia che ogni strato lotti e si scontri sulla tua lingua, finché alla fine non vi fonderete in una cosa sola.\n—Il momento che ogni defunto ha atteso per tutta la vita... è l'istante in cui viene divorato."
   },
   Stage_95725_Name = {
     Text = "Banchetto del Reliquiario: V"
@@ -34504,7 +37352,7 @@ Su questa scacchiera, le spezie sono i pezzi del cuoco.]]
     Text = "Profumeria d'Humus: II"
   },
   Stage_95730_Desc = {
-    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco è il loro contrario.\nMa i sapori più duraturi e squisiti al mondo nascono dal fuoco stesso.\nNon è forse una perfetta ironia?"
+    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco ne è l'antonimo.\nMa i sapori più duraturi e squisiti del mondo nascono proprio dal fuoco.\nNon è forse una perfetta ironia?"
   },
   Stage_95730_Name = {
     Text = "Tormento di Fiamma Spettrale: III"
@@ -34525,13 +37373,13 @@ Su questa scacchiera, le spezie sono i pezzi del cuoco.]]
     Text = "Separazione del Midollo: Follia"
   },
   Stage_95733_Desc = {
-    Text = "Quelle anime dolenti e splendide, gravate da innumerevoli memorie, sono proprio ciò che rende ogni ingrediente unico.\nLascia che ogni strato combatta e si scontri sulla tua lingua, finché infine non ti fondi in uno.\n—L'istante che ogni defunto ha atteso per tutta la vita... è l'attimo in cui viene divorato."
+    Text = "Quelle anime dolenti e bellissime, gravate da innumerevoli ricordi, sono proprio ciò che rende unico ogni ingrediente.\nLascia che ogni strato lotti e si scontri sulla tua lingua, finché alla fine non vi fonderete in una cosa sola.\n—Il momento che ogni defunto ha atteso per tutta la vita... è l'istante in cui viene divorato."
   },
   Stage_95733_Name = {
     Text = "Banchetto del Reliquiario: IV"
   },
   Stage_95734_Desc = {
-    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco è il loro contrario.\nMa i sapori più duraturi e squisiti al mondo nascono dal fuoco stesso.\nNon è forse una perfetta ironia?"
+    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco ne è l'antonimo.\nMa i sapori più duraturi e squisiti del mondo nascono proprio dal fuoco.\nNon è forse una perfetta ironia?"
   },
   Stage_95734_Name = {
     Text = "Tormento di Fiamma Spettrale: IV"
@@ -34546,7 +37394,7 @@ Per questo, ha guadagnato l'onore di essere la portata principale di questo Banc
     Text = "Rito della Bara Sommersa: Follia"
   },
   Stage_95736_Desc = {
-    Text = "Quelle anime dolenti e splendide, gravate da innumerevoli memorie, sono proprio ciò che rende ogni ingrediente unico.\nLascia che ogni strato combatta e si scontri sulla tua lingua, finché infine non ti fondi in uno.\n—L'istante che ogni defunto ha atteso per tutta la vita... è l'attimo in cui viene divorato."
+    Text = "Quelle anime dolenti e bellissime, gravate da innumerevoli ricordi, sono proprio ciò che rende unico ogni ingrediente.\nLascia che ogni strato lotti e si scontri sulla tua lingua, finché alla fine non vi fonderete in una cosa sola.\n—Il momento che ogni defunto ha atteso per tutta la vita... è l'istante in cui viene divorato."
   },
   Stage_95736_Name = {
     Text = "Banchetto del Reliquiario: II"
@@ -34561,7 +37409,7 @@ Su questa scacchiera, le spezie sono i pezzi del cuoco.]]
     Text = "Profumeria d'Humus: I"
   },
   Stage_95738_Desc = {
-    Text = "Quelle anime dolenti e splendide, gravate da innumerevoli memorie, sono proprio ciò che rende ogni ingrediente unico.\nLascia che ogni strato combatta e si scontri sulla tua lingua, finché infine non ti fondi in uno.\n—L'istante che ogni defunto ha atteso per tutta la vita... è l'attimo in cui viene divorato."
+    Text = "Quelle anime dolenti e bellissime, gravate da innumerevoli ricordi, sono proprio ciò che rende unico ogni ingrediente.\nLascia che ogni strato lotti e si scontri sulla tua lingua, finché alla fine non vi fonderete in una cosa sola.\n—Il momento che ogni defunto ha atteso per tutta la vita... è l'istante in cui viene divorato."
   },
   Stage_95738_Name = {
     Text = "Banchetto del Reliquiario: Follia"
@@ -34573,13 +37421,13 @@ Su questa scacchiera, le spezie sono i pezzi del cuoco.]]
     Text = "Separazione del Midollo: III"
   },
   Stage_95740_Desc = {
-    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco è il loro contrario.\nMa i sapori più duraturi e squisiti al mondo nascono dal fuoco stesso.\nNon è forse una perfetta ironia?"
+    Text = "Lodiamo il gusto e l'eternità, eppure il fuoco ne è l'antonimo.\nMa i sapori più duraturi e squisiti del mondo nascono proprio dal fuoco.\nNon è forse una perfetta ironia?"
   },
   Stage_95740_Name = {
     Text = "Tormento di Fiamma Spettrale: Follia"
   },
   Stage_95741_Desc = {
-    Text = "Quelle anime dolenti e splendide, gravate da innumerevoli memorie, sono proprio ciò che rende ogni ingrediente unico.\nLascia che ogni strato combatta e si scontri sulla tua lingua, finché infine non ti fondi in uno.\n—L'istante che ogni defunto ha atteso per tutta la vita... è l'attimo in cui viene divorato."
+    Text = "Quelle anime dolenti e bellissime, gravate da innumerevoli ricordi, sono proprio ciò che rende unico ogni ingrediente.\nLascia che ogni strato lotti e si scontri sulla tua lingua, finché alla fine non vi fonderete in una cosa sola.\n—Il momento che ogni defunto ha atteso per tutta la vita... è l'istante in cui viene divorato."
   },
   Stage_95741_Name = {
     Text = "Banchetto del Reliquiario: III"
@@ -34811,7 +37659,7 @@ Pickman ride di cuore, invitandoti a unirti a questa danza estatica.]]
   },
   Stage_97089_Desc = {
     Text = [[
-I danzatori frenetici ruotano attorno all'idolo illusorio, senza che nessuno si curi dei resti della fede, solo il vortice di Gioia che si stringe incontrollabilmente.
+Le danzatrici in preda alla frenesia ruotano attorno all'idolo illusorio, senza che nessuno si curi dei frammenti residui della fede, solo il vortice della Gioia si stringe in modo incontrollabile.
 In questo istante, ogni vergogna ed esitazione si dissolvono nel nulla nel turbine fervente, mentre tutti gli esseri danzano selvaggiamente per il fantasma.
 Pickman ride di cuore, invitandoti a unirti a questa danza estatica.]]
   },
@@ -34886,7 +37734,7 @@ Pickman ride di cuore, invitandoti a unirti a questa danza estatica.]]
   },
   Stage_97100_Desc = {
     Text = [[
-I danzatori frenetici ruotano attorno all'idolo illusorio, senza che nessuno si curi dei resti della fede, solo il vortice di Gioia che si stringe incontrollabilmente.
+Le danzatrici in preda alla frenesia ruotano attorno all'idolo illusorio, senza che nessuno si curi dei frammenti residui della fede, solo il vortice della Gioia si stringe in modo incontrollabile.
 In questo istante, ogni vergogna ed esitazione si dissolvono nel nulla nel turbine fervente, mentre tutti gli esseri danzano selvaggiamente per il fantasma.
 Pickman ride di cuore, invitandoti a unirti a questa danza estatica.]]
   },

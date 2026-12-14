@@ -56,32 +56,28 @@ end
 function M.get_third_open_id()
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.get_third_open_id then
-    do return end
-    return vendor.get_third_open_id
+    return vendor.get_third_open_id()
   end
 end
 
 function M.get_third_ad_params()
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.get_third_ad_params then
-    do return end
-    return vendor.get_third_ad_params
+    return vendor.get_third_ad_params()
   end
 end
 
 function M.get_device_system()
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.Sysinfo and vendor.Sysinfo.get_device_system then
-    do return end
-    return vendor.Sysinfo.get_device_system
+    return vendor.Sysinfo.get_device_system()
   end
 end
 
 function M.get_system_info(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.get_system_info then
-    do return vendor.get_system_info, params end
-    return vendor.get_system_info, params, cb, nil
+    return vendor.get_system_info(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -91,8 +87,7 @@ end
 function M.get_launch_options(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.get_launch_options then
-    do return vendor.get_launch_options, params end
-    return vendor.get_launch_options, params, cb, nil
+    return vendor.get_launch_options(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -102,16 +97,14 @@ end
 function M.get_cache_launch_option()
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.get_cache_launch_option then
-    do return end
-    return vendor.get_cache_launch_option
+    return vendor.get_cache_launch_option()
   end
 end
 
 function M.get_archive_result(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.get_archive_result then
-    do return vendor.get_archive_result, params end
-    return vendor.get_archive_result, params, cb, nil
+    return vendor.get_archive_result(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -121,8 +114,7 @@ end
 function M.navigate_to_scene(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.navigate_to_scene then
-    do return vendor.navigate_to_scene, params end
-    return vendor.navigate_to_scene, params, cb, nil
+    return vendor.navigate_to_scene(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -132,8 +124,7 @@ end
 function M.check_scene(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.check_scene then
-    do return vendor.check_scene, params end
-    return vendor.check_scene, params, cb, nil
+    return vendor.check_scene(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -143,8 +134,7 @@ end
 function M.add_shortcut(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.add_shortcut then
-    do return vendor.add_shortcut, params end
-    return vendor.add_shortcut, params, cb, nil
+    return vendor.add_shortcut(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -154,8 +144,7 @@ end
 function M.check_shortcut(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.check_shortcut then
-    do return vendor.check_shortcut, params end
-    return vendor.check_shortcut, params, cb, nil
+    return vendor.check_shortcut(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -165,8 +154,7 @@ end
 function M.report_scene(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.report_scene then
-    do return vendor.report_scene, params end
-    return vendor.report_scene, params, cb, nil
+    return vendor.report_scene(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -176,8 +164,7 @@ end
 function M.share_app_message(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.share_app_message then
-    do return vendor.share_app_message, params end
-    return vendor.share_app_message, params, cb, nil
+    return vendor.share_app_message(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -187,8 +174,7 @@ end
 function M.get_setting(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.get_setting then
-    do return vendor.get_setting, params end
-    return vendor.get_setting, params, cb, nil
+    return vendor.get_setting(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -198,8 +184,7 @@ end
 function M.open_setting(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.open_setting then
-    do return vendor.open_setting, params end
-    return vendor.open_setting, params, cb, nil
+    return vendor.open_setting(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -209,8 +194,7 @@ end
 function M.set_clipboard_data(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.set_clipboard_data then
-    do return vendor.set_clipboard_data, params end
-    return vendor.set_clipboard_data, params, cb, nil
+    return vendor.set_clipboard_data(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -220,8 +204,7 @@ end
 function M.get_clipboard_data(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.get_clipboard_data then
-    do return vendor.get_clipboard_data, params end
-    return vendor.get_clipboard_data, params, cb, nil
+    return vendor.get_clipboard_data(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -231,8 +214,7 @@ end
 function M.show_keyboard(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.show_keyboard then
-    do return vendor.show_keyboard, params end
-    return vendor.show_keyboard, params, cb, nil
+    return vendor.show_keyboard(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -242,8 +224,7 @@ end
 function M.hide_keyboard(params, cb)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.hide_keyboard then
-    do return vendor.hide_keyboard, params end
-    return vendor.hide_keyboard, params, cb, nil
+    return vendor.hide_keyboard(params, cb)
   end
   if cb then
     cb(false, CONSTANTS.CLOUD_GAME_ERROR_CODES.NOT_SUPPORT, "api not supported")
@@ -253,8 +234,7 @@ end
 function M.set_listeners(_listeners)
   local vendor = M.get_cloudgame_vendor()
   if vendor and vendor.set_listeners then
-    do return vendor.set_listeners end
-    return vendor.set_listeners, _listeners
+    return vendor.set_listeners(_listeners)
   end
 end
 

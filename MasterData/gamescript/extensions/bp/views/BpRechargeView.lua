@@ -128,8 +128,7 @@ function BpRechargeView:_InitWeaponGroupView()
     end
     return #BpRechargeModel.Instance.weaponList
   end, function(view, index)
-    do return self._WeaponItemCellAtIndex, self, view end
-    return self._WeaponItemCellAtIndex, self, view, index
+    return self:_WeaponItemCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -164,8 +163,7 @@ function BpRechargeView:_InitAdvanceRewardView()
     end
     return #BpRechargeModel.Instance.chargeAdvanceRewards
   end, function(view, index)
-    do return self._AdvanceRewardCellAtIndex, self, view end
-    return self._AdvanceRewardCellAtIndex, self, view, index
+    return self:_AdvanceRewardCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -175,8 +173,7 @@ function BpRechargeView:_InitAdvanceRewardView()
     end
     return #BpRechargeModel.Instance.chargeAdvanceRewards
   end, function(view, index)
-    do return self._AdvanceRewardCellAtIndex, self, view end
-    return self._AdvanceRewardCellAtIndex, self, view, index
+    return self:_AdvanceRewardCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -198,8 +195,7 @@ function BpRechargeView:_InitDLCRewardView()
     end
     return #BpRechargeModel.Instance.chargeDLCRewards
   end, function(view, index)
-    do return self._AdvanceDLCCellAtIndex, self, view end
-    return self._AdvanceDLCCellAtIndex, self, view, index
+    return self:_AdvanceDLCCellAtIndex(view, index)
   end, function()
     return width, height
   end)

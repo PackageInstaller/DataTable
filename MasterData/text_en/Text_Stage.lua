@@ -171,7 +171,9 @@ At the point where the Ouroboros bites its tail, does another "self" truly face 
   },
   Stage_118150_Name = {Text = "Time Loop"},
   Stage_118151_Desc = {
-    Text = "People always forget the words they blurt out in dreams, even if they contain precious truths."
+    Text = [[
+This vessel is named "Paradise," the eternal, solitary maritime stronghold of the Order of the Seafarers.
+It is her soul's sanctuary, an idyllic utopia within reach.]]
   },
   Stage_118151_Name = {
     Text = "The Paradise Cruise"
@@ -284,7 +286,9 @@ A melody of death and slaughter is about to play.]]
     Text = "Madness Finale"
   },
   Stage_120972_Desc = {
-    Text = "You hear the song of the stars in this infinite universe. But the vacuum carries no sound; your shout and their howling are utterly silent."
+    Text = [[
+You heard the song of the stars in this infinite universe.
+But the vacuum could not carry sound, so whether it was your shout or their howling, it was utterly silent.]]
   },
   Stage_120972_Name = {
     Text = "Silent Rhythm"
@@ -300,7 +304,9 @@ A melody of death and slaughter is about to play.]]
   },
   Stage_120974_Name = {Text = "Waiting"},
   Stage_120975_Desc = {
-    Text = "In the formless chaos, you clutch the Silver Key—your sole weapon and companion in this chaotic world."
+    Text = [[
+In the formless Chaos, you clutched the Silver Key.
+That is your only weapon and companion in this chaotic world.]]
   },
   Stage_120975_Name = {
     Text = "Nullified Prelude"
@@ -356,13 +362,17 @@ It has done so for thousands of years.]]
   },
   Stage_120983_Name = {Text = "Our Wish"},
   Stage_120984_Desc = {
-    Text = "In the formless chaos, you clutch the Silver Key—your sole weapon and companion in this chaotic world."
+    Text = [[
+In the formless Chaos, you clutched the Silver Key.
+That is your only weapon and companion in this chaotic world.]]
   },
   Stage_120984_Name = {
     Text = "Nullified Prelude"
   },
   Stage_120985_Desc = {
-    Text = "The stars are not alone, and neither are you. The many forms guarding you are your own stars."
+    Text = [[
+The stars are not alone, and neither are you.
+The many souls guarding you are your "stars".]]
   },
   Stage_120985_Name = {
     Text = "Inverted Harmony"
@@ -376,7 +386,9 @@ It has done so for thousands of years.]]
     Text = "Eternal Slumber"
   },
   Stage_120987_Desc = {
-    Text = "The stars are not alone, and neither are you. The many forms guarding you are your own stars."
+    Text = [[
+The stars are not alone, and neither are you.
+The many souls guarding you are your "stars".]]
   },
   Stage_120987_Name = {
     Text = "Inverted Harmony"
@@ -1183,7 +1195,7 @@ Heehee... don't fret; it's not too late. Look, my dear. As long as the sun sets,
     Text = "Seen but unseeable, sought but never found. \nWith trembling limbs and falling tears... oh, little <Italic:Nānnān>, how docile you've become."
   },
   Stage_125249_Name = {
-    Text = "Sudden Appariton"
+    Text = "Sudden Apparition"
   },
   Stage_125250_Desc = {
     Text = [[
@@ -1404,7 +1416,7 @@ That lightless wasteland is where you truly belong.]]
     Text = "A meticulously rehearsed new play—free to watch, forbidden to leave."
   },
   Stage_125654_Name = {
-    Text = "The Player Within"
+    Text = "The Actor Within"
   },
   Stage_125655_Desc = {
     Text = "Laugh and sing! My friend! On the stage of fate, pleasure is the only protagonist."
@@ -2149,9 +2161,6 @@ For your safety, please stay alert.]]
   Stage_130163_Name = {
     Text = "Neurotrauma: VI"
   },
-  Stage_130372_Name = {
-    Text = "Tsathoggua Trial"
-  },
   Stage_130373_Name = {Text = "Saya Trial"},
   Stage_130784_Desc = {
     Text = "Friend, friend! Hehe, new friend! Here, meat!"
@@ -2373,7 +2382,7 @@ The long cold and loneliness are over.
 What lies ahead is a much, much better tomorrow.]]
   },
   Stage_130819_Name = {
-    Text = "Good. Best. Bestest!"
+    Text = "Good. Better. Bestest!"
   },
   Stage_130820_Desc = {
     Text = "Catch fish, eat, fruit, eat, find shiny shells, hide them, sleep!"
@@ -2414,7 +2423,7 @@ Splash~ Splash~
 ]]
   },
   Stage_130825_Name = {
-    Text = "Splish~ Splash~"
+    Text = "Splish~Splash~"
   },
   Stage_130826_Desc = {
     Text = "Vortice, go! Friends, go! Coalsie, go!!"
@@ -2531,7 +2540,7 @@ They weave for eternity. They have never escaped.]]
     Text = "Biggest Cat"
   },
   Stage_139580_Desc = {
-    Text = "But there are still so many cats left. Let’s go... one last time?"
+    Text = "But there are still so many cats left. Let's go... one last time?"
   },
   Stage_139580_Name = {
     Text = "One More Go"
@@ -4246,431 +4255,6 @@ At the end of the dream, all shall scatter as ashes, into the eternal.]]
   Stage_146355_Name = {
     Text = "The Long Dream"
   },
-  Stage_146724_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146724_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146725_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146725_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146726_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146726_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146727_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146727_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146728_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146728_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146729_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146729_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146730_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146730_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146731_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146731_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146732_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146732_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146733_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146733_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146734_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146734_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146735_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146735_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146736_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146736_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146737_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146737_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146738_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146738_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146739_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146739_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146740_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146740_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146741_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146741_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146742_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146742_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146743_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146743_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146744_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146744_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146745_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146745_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146746_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146746_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146747_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146747_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146748_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146748_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146749_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146749_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146750_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146750_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146751_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146751_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146752_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146752_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146753_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146753_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146754_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146754_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146755_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146755_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146756_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146756_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146757_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146757_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146758_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146758_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146759_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146759_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146760_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146760_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146761_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146761_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146762_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146762_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146763_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146763_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146764_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146764_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146765_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146765_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146766_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146766_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146767_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146767_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146768_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146768_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146769_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146769_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146770_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146770_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146771_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146771_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146772_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146772_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146773_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146773_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146774_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146774_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146775_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146775_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146776_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146776_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146777_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146777_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146778_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146778_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146779_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146779_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146780_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146780_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146781_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146781_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146782_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146782_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146783_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146783_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146784_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146784_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146785_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146785_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146786_Desc = {
-    Text = "Suggested Translation"
-  },
-  Stage_146786_Name = {
-    Text = "Suggested Translation"
-  },
-  Stage_146928_Desc = {
-    Text = "A princess in distress rescued by a knight — this is a well-known traditional tale."
-  },
-  Stage_146928_Name = {Text = "Princess"},
-  Stage_146929_Desc = {
-    Text = [[
-The dragon awakens, and hatred is stirred once more. The beast's breath surges forth from the rocks, the venom of war burns fiercely, unextinguished to this day.
-The earth thunders with a mighty roar.]]
-  },
-  Stage_146929_Name = {
-    Text = "Dragon's Lair"
-  },
-  Stage_146930_Desc = {
-    Text = [[
-The knight set forth upon an unfamiliar road, passing through barren fields and hills, with only his shadow for company.
-Perhaps he had long since died, yet with no one to bear witness, even that was forgotten.
-The world is so utterly silent.]]
-  },
-  Stage_146930_Name = {Text = "Tomb"},
-  Stage_146931_Desc = {
-    Text = "Forty days and forty nights of rain fell upon the land. We cannot go on. We will go on."
-  },
-  Stage_146931_Name = {
-    Text = "Apple Island"
-  },
-  Stage_146932_Desc = {
-    Text = [[
-The dragon awakens, and hatred is stirred once more. The beast's breath surges forth from the rocks, the venom of war burns fiercely, unextinguished to this day.
-The earth thunders with a mighty roar.]]
-  },
-  Stage_146932_Name = {
-    Text = "Dragon's Lair"
-  },
-  Stage_146933_Desc = {
-    Text = [[
-That is the root and flower of the heavenly garden, the crown of all wishes in this world, an inexhaustible abundance.
-Drink the wine in your cup, and you shall see what you desire most.]]
-  },
-  Stage_146933_Name = {Text = "Holy Grail"},
-  Stage_146934_Desc = {
-    Text = [[
-The dragon awakens, and hatred is stirred once more. The beast's breath surges forth from the rocks, the venom of war burns fiercely, unextinguished to this day.
-The earth thunders with a mighty roar.]]
-  },
-  Stage_146934_Name = {
-    Text = "Dragon's Lair"
-  },
   Stage_147302_Desc = {
     Text = "Suggested Translation"
   },
@@ -5025,8 +4609,2477 @@ The earth thunders with a mighty roar.]]
   Stage_148358_Name = {
     Text = "Hectic Skybound Rail: Hard"
   },
+  Stage_148700_Desc = {
+    Text = [[
+The earth stretches boundless; the journey knows no end.
+It is the sole solace that you are not treading this desolation alone.]]
+  },
+  Stage_148700_Name = {
+    Text = "Edge of the Wastes: VI"
+  },
+  Stage_148701_Desc = {
+    Text = [[
+The earth stretches boundless; the journey knows no end.
+It is the sole solace that you are not treading this desolation alone.]]
+  },
+  Stage_148701_Name = {
+    Text = "Edge of the Wastes: IV"
+  },
+  Stage_148702_Desc = {
+    Text = "In which dark corner did you abandon the wishes and promises of your childhood?\nA belated arrival still holds meaning—at least, to the heart that beats within."
+  },
+  Stage_148702_Name = {
+    Text = "The Unkept Promise: VI"
+  },
+  Stage_148703_Desc = {
+    Text = [[
+Rotting flesh on the wasteland, remains left to the vultures... whose beloved was this once, and whose child?
+He closes his eyes, forcing the thoughts away.
+They are questions long since answered, questions devoid of meaning.]]
+  },
+  Stage_148703_Name = {
+    Text = "Bones of War: I"
+  },
+  Stage_148704_Desc = {
+    Text = "More often than not, it is not fate that finds you—it is you who choose your fate."
+  },
+  Stage_148704_Name = {
+    Text = "The Perilous Seat: Madness"
+  },
+  Stage_148705_Desc = {
+    Text = "More often than not, it is not fate that finds you—it is you who choose your fate."
+  },
+  Stage_148705_Name = {
+    Text = "The Perilous Seat: III"
+  },
+  Stage_148706_Desc = {
+    Text = [[
+When the dragon awoke, strife stirred with him. From there first issued the breath of the beast
+ out of the stone, burning battle-venom.
+
+The earth thundered.]]
+  },
+  Stage_148706_Name = {
+    Text = "The Dragon's Lair"
+  },
+  Stage_148707_Desc = {
+    Text = [[
+The earth stretches boundless; the journey knows no end.
+It is the sole solace that you are not treading this desolation alone.]]
+  },
+  Stage_148707_Name = {
+    Text = "Edge of the Wastes: II"
+  },
+  Stage_148708_Desc = {
+    Text = "Through untold hardship, the hero has come at last before the tower. Yet as the horn sounds, he knows not whether triumph or ruin awaits."
+  },
+  Stage_148708_Name = {
+    Text = "The Dark Tower: V"
+  },
+  Stage_148709_Desc = {
+    Text = "In which dark corner did you abandon the wishes and promises of your childhood?\nA belated arrival still holds meaning—at least, to the heart that beats within."
+  },
+  Stage_148709_Name = {
+    Text = "The Unkept Promise: II"
+  },
+  Stage_148710_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_148710_Name = {
+    Text = "The Final Radiance: I"
+  },
+  Stage_148711_Desc = {
+    Text = [[
+Ever present, never betraying, it is your truest friend and foe.
+From the cradle to the grave, never shall you cast it off.
+It is your own shadow.]]
+  },
+  Stage_148711_Name = {
+    Text = "Lure of the Shadow: VI"
+  },
+  Stage_148712_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_148712_Name = {
+    Text = "The Formless Knight: VI"
+  },
+  Stage_148713_Desc = {
+    Text = [[
+The earth stretches boundless; the journey knows no end.
+It is the sole solace that you are not treading this desolation alone.]]
+  },
+  Stage_148713_Name = {
+    Text = "Edge of the Wastes: III"
+  },
+  Stage_148714_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_148714_Name = {
+    Text = "The Formless Knight: V"
+  },
+  Stage_148716_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_148716_Name = {
+    Text = "The Final Radiance: III"
+  },
+  Stage_148717_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_148717_Name = {
+    Text = "The Final Radiance: IV"
+  },
+  Stage_148718_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_148718_Name = {
+    Text = "The Formless Knight: I"
+  },
+  Stage_148719_Desc = {
+    Text = [[
+The knight wanders a strange path through barren wastes and jagged hills, with only his shadow for company.
+Perhaps he is long dead; with none to bear witness, with none to remember.
+The world remains utterly silent.]]
+  },
+  Stage_148719_Name = {Text = "The Grave"},
+  Stage_148720_Desc = {
+    Text = "In which dark corner did you abandon the wishes and promises of your childhood?\nA belated arrival still holds meaning—at least, to the heart that beats within."
+  },
+  Stage_148720_Name = {
+    Text = "The Unkept Promise: V"
+  },
+  Stage_148721_Desc = {
+    Text = [[
+Rotting flesh on the wasteland, remains left to the vultures... whose beloved was this once, and whose child?
+He closes his eyes, forcing the thoughts away.
+They are questions long since answered, questions devoid of meaning.]]
+  },
+  Stage_148721_Name = {
+    Text = "Bones of War: VI"
+  },
+  Stage_148722_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_148722_Name = {
+    Text = "The Formless Knight: III"
+  },
+  Stage_148724_Desc = {
+    Text = "Choose your faith as you will—god or demon.\nYet only when the shadows take hold do many realize:\nAngels merely watch from above, while devils walk by your side."
+  },
+  Stage_148724_Name = {
+    Text = "Pilgrimage of Rancor: III"
+  },
+  Stage_148725_Desc = {
+    Text = [[
+Rotting flesh on the wasteland, remains left to the vultures... whose beloved was this once, and whose child?
+He closes his eyes, forcing the thoughts away.
+They are questions long since answered, questions devoid of meaning.]]
+  },
+  Stage_148725_Name = {
+    Text = "Bones of War: Madness"
+  },
+  Stage_148726_Desc = {
+    Text = "Choose your faith as you will—god or demon.\nYet only when the shadows take hold do many realize:\nAngels merely watch from above, while devils walk by your side."
+  },
+  Stage_148726_Name = {
+    Text = "Pilgrimage of Rancor: VI"
+  },
+  Stage_148727_Desc = {
+    Text = [[
+Ever present, never betraying, it is your truest friend and foe.
+From the cradle to the grave, never shall you cast it off.
+It is your own shadow.]]
+  },
+  Stage_148727_Name = {
+    Text = "Lure of the Shadow: IV"
+  },
+  Stage_148728_Desc = {
+    Text = [[
+Ever present, never betraying, it is your truest friend and foe.
+From the cradle to the grave, never shall you cast it off.
+It is your own shadow.]]
+  },
+  Stage_148728_Name = {
+    Text = "Lure of the Shadow: Madness"
+  },
+  Stage_148729_Desc = {
+    Text = "In which dark corner did you abandon the wishes and promises of your childhood?\nA belated arrival still holds meaning—at least, to the heart that beats within."
+  },
+  Stage_148729_Name = {
+    Text = "The Unkept Promise: I"
+  },
+  Stage_148730_Desc = {
+    Text = "Through untold hardship, the hero has come at last before the tower. Yet as the horn sounds, he knows not whether triumph or ruin awaits."
+  },
+  Stage_148730_Name = {
+    Text = "The Dark Tower: I"
+  },
+  Stage_148731_Desc = {
+    Text = "Through untold hardship, the hero has come at last before the tower. Yet as the horn sounds, he knows not whether triumph or ruin awaits."
+  },
+  Stage_148731_Name = {
+    Text = "The Dark Tower: III"
+  },
   Stage_148732_Name = {
-    Text = "Oath Breaker·Ogier Trial Stage"
+    Text = "Ogier: Oathbound Trial Stage"
+  },
+  Stage_148733_Desc = {
+    Text = "Choose your faith as you will—god or demon.\nYet only when the shadows take hold do many realize:\nAngels merely watch from above, while devils walk by your side."
+  },
+  Stage_148733_Name = {
+    Text = "Pilgrimage of Rancor: II"
+  },
+  Stage_148734_Desc = {
+    Text = "Through untold hardship, the hero has come at last before the tower. Yet as the horn sounds, he knows not whether triumph or ruin awaits."
+  },
+  Stage_148734_Name = {
+    Text = "The Dark Tower: Madness"
+  },
+  Stage_148735_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_148735_Name = {
+    Text = "The Final Radiance: V"
+  },
+  Stage_148736_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_148736_Name = {
+    Text = "The Formless Knight: IV"
+  },
+  Stage_148737_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_148737_Name = {
+    Text = "The Formless Knight: Madness"
+  },
+  Stage_148738_Desc = {
+    Text = "Through untold hardship, the hero has come at last before the tower. Yet as the horn sounds, he knows not whether triumph or ruin awaits."
+  },
+  Stage_148738_Name = {
+    Text = "The Dark Tower: IV"
+  },
+  Stage_148739_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_148739_Name = {
+    Text = "The Formless Knight: II"
+  },
+  Stage_148740_Desc = {
+    Text = "And the rain was on the earth forty days and forty nights. We cannot go on; we will go on."
+  },
+  Stage_148740_Name = {Text = "The Quest"},
+  Stage_148741_Desc = {
+    Text = [[
+When the dragon awoke, strife stirred with him. From there first issued the breath of the beast
+ out of the stone, burning battle-venom.
+
+The earth thundered.]]
+  },
+  Stage_148741_Name = {
+    Text = "The Dragon's Lair"
+  },
+  Stage_148742_Desc = {
+    Text = "Through untold hardship, the hero has come at last before the tower. Yet as the horn sounds, he knows not whether triumph or ruin awaits."
+  },
+  Stage_148742_Name = {
+    Text = "The Dark Tower: VI"
+  },
+  Stage_148743_Desc = {
+    Text = "In which dark corner did you abandon the wishes and promises of your childhood?\nA belated arrival still holds meaning—at least, to the heart that beats within."
+  },
+  Stage_148743_Name = {
+    Text = "The Unkept Promise: III"
+  },
+  Stage_148744_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_148744_Name = {
+    Text = "The Final Radiance: Madness"
+  },
+  Stage_148745_Desc = {
+    Text = "In which dark corner did you abandon the wishes and promises of your childhood?\nA belated arrival still holds meaning—at least, to the heart that beats within."
+  },
+  Stage_148745_Name = {
+    Text = "The Unkept Promise: IV"
+  },
+  Stage_148746_Desc = {
+    Text = "Choose your faith as you will—god or demon.\nYet only when the shadows take hold do many realize:\nAngels merely watch from above, while devils walk by your side."
+  },
+  Stage_148746_Name = {
+    Text = "Pilgrimage of Rancor: Madness"
+  },
+  Stage_148747_Desc = {
+    Text = "In which dark corner did you abandon the wishes and promises of your childhood?\nA belated arrival still holds meaning—at least, to the heart that beats within."
+  },
+  Stage_148747_Name = {
+    Text = "The Unkept Promise: Madness"
+  },
+  Stage_148748_Desc = {
+    Text = [[
+Ever present, never betraying, it is your truest friend and foe.
+From the cradle to the grave, never shall you cast it off.
+It is your own shadow.]]
+  },
+  Stage_148748_Name = {
+    Text = "Lure of the Shadow: II"
+  },
+  Stage_148749_Desc = {
+    Text = "More often than not, it is not fate that finds you—it is you who choose your fate."
+  },
+  Stage_148749_Name = {
+    Text = "The Perilous Seat: I"
+  },
+  Stage_148750_Desc = {
+    Text = [[
+Ever present, never betraying, it is your truest friend and foe.
+From the cradle to the grave, never shall you cast it off.
+It is your own shadow.]]
+  },
+  Stage_148750_Name = {
+    Text = "Lure of the Shadow: III"
+  },
+  Stage_148751_Desc = {
+    Text = "More often than not, it is not fate that finds you—it is you who choose your fate."
+  },
+  Stage_148751_Name = {
+    Text = "The Perilous Seat: V"
+  },
+  Stage_148752_Desc = {
+    Text = [[
+Root and blossom of Paradise garden, the crown of all earthly wishes, fair fulness that ne'er shall fail!
+Drink deep from the grail, and you shall behold your heart's deepest desire.]]
+  },
+  Stage_148752_Name = {
+    Text = "The Holy Grail"
+  },
+  Stage_148753_Desc = {
+    Text = [[
+Rotting flesh on the wasteland, remains left to the vultures... whose beloved was this once, and whose child?
+He closes his eyes, forcing the thoughts away.
+They are questions long since answered, questions devoid of meaning.]]
+  },
+  Stage_148753_Name = {
+    Text = "Bones of War: II"
+  },
+  Stage_148754_Desc = {
+    Text = [[
+Ever present, never betraying, it is your truest friend and foe.
+From the cradle to the grave, never shall you cast it off.
+It is your own shadow.]]
+  },
+  Stage_148754_Name = {
+    Text = "Lure of the Shadow: I"
+  },
+  Stage_148755_Desc = {
+    Text = [[
+Ever present, never betraying, it is your truest friend and foe.
+From the cradle to the grave, never shall you cast it off.
+It is your own shadow.]]
+  },
+  Stage_148755_Name = {
+    Text = "Lure of the Shadow: V"
+  },
+  Stage_148756_Desc = {
+    Text = [[
+Rotting flesh on the wasteland, remains left to the vultures... whose beloved was this once, and whose child?
+He closes his eyes, forcing the thoughts away.
+They are questions long since answered, questions devoid of meaning.]]
+  },
+  Stage_148756_Name = {
+    Text = "Bones of War: V"
+  },
+  Stage_148757_Desc = {
+    Text = [[
+The earth stretches boundless; the journey knows no end.
+It is the sole solace that you are not treading this desolation alone.]]
+  },
+  Stage_148757_Name = {
+    Text = "Edge of the Wastes: Madness"
+  },
+  Stage_148758_Desc = {
+    Text = "Through untold hardship, the hero has come at last before the tower. Yet as the horn sounds, he knows not whether triumph or ruin awaits."
+  },
+  Stage_148758_Name = {
+    Text = "The Dark Tower: II"
+  },
+  Stage_148759_Desc = {
+    Text = [[
+Rotting flesh on the wasteland, remains left to the vultures... whose beloved was this once, and whose child?
+He closes his eyes, forcing the thoughts away.
+They are questions long since answered, questions devoid of meaning.]]
+  },
+  Stage_148759_Name = {
+    Text = "Bones of War: IV"
+  },
+  Stage_148760_Desc = {
+    Text = "More often than not, it is not fate that finds you—it is you who choose your fate."
+  },
+  Stage_148760_Name = {
+    Text = "The Perilous Seat: II"
+  },
+  Stage_148761_Desc = {
+    Text = "Choose your faith as you will—god or demon.\nYet only when the shadows take hold do many realize:\nAngels merely watch from above, while devils walk by your side."
+  },
+  Stage_148761_Name = {
+    Text = "Pilgrimage of Rancor: IV"
+  },
+  Stage_148762_Desc = {
+    Text = "More often than not, it is not fate that finds you—it is you who choose your fate."
+  },
+  Stage_148762_Name = {
+    Text = "The Perilous Seat: IV"
+  },
+  Stage_148763_Desc = {
+    Text = [[
+The earth stretches boundless; the journey knows no end.
+It is the sole solace that you are not treading this desolation alone.]]
+  },
+  Stage_148763_Name = {
+    Text = "Edge of the Wastes: V"
+  },
+  Stage_148764_Desc = {
+    Text = "More often than not, it is not fate that finds you—it is you who choose your fate."
+  },
+  Stage_148764_Name = {
+    Text = "The Perilous Seat: VI"
+  },
+  Stage_148765_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_148765_Name = {
+    Text = "The Final Radiance: II"
+  },
+  Stage_148766_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_148766_Name = {
+    Text = "The Final Radiance: VI"
+  },
+  Stage_148767_Desc = {
+    Text = [[
+When the dragon awoke, strife stirred with him. From there first issued the breath of the beast
+ out of the stone, burning battle-venom.
+
+The earth thundered.]]
+  },
+  Stage_148767_Name = {
+    Text = "The Dragon's Lair"
+  },
+  Stage_148768_Desc = {
+    Text = "Choose your faith as you will—god or demon.\nYet only when the shadows take hold do many realize:\nAngels merely watch from above, while devils walk by your side."
+  },
+  Stage_148768_Name = {
+    Text = "Pilgrimage of Rancor: V"
+  },
+  Stage_148769_Desc = {
+    Text = "A princess in distress rescued by a knight—a familiar tale told by every hearth."
+  },
+  Stage_148769_Name = {
+    Text = "The Princess"
+  },
+  Stage_148770_Desc = {
+    Text = "Choose your faith as you will—god or demon.\nYet only when the shadows take hold do many realize:\nAngels merely watch from above, while devils walk by your side."
+  },
+  Stage_148770_Name = {
+    Text = "Pilgrimage of Rancor: I"
+  },
+  Stage_148771_Desc = {
+    Text = [[
+Rotting flesh on the wasteland, remains left to the vultures... whose beloved was this once, and whose child?
+He closes his eyes, forcing the thoughts away.
+They are questions long since answered, questions devoid of meaning.]]
+  },
+  Stage_148771_Name = {
+    Text = "Bones of War: III"
+  },
+  Stage_148772_Desc = {
+    Text = [[
+The earth stretches boundless; the journey knows no end.
+It is the sole solace that you are not treading this desolation alone.]]
+  },
+  Stage_148772_Name = {
+    Text = "Edge of the Wastes: I"
+  },
+  Stage_150901_Desc = {
+    Text = "Simulated Combat"
+  },
+  Stage_150901_Name = {
+    Text = "Simulation Battle Test"
+  },
+  Stage_150977_Desc = {
+    Text = "Internal testing only"
+  },
+  Stage_150977_Name = {
+    Text = "Test Environment·Random Audio"
+  },
+  Stage_151420_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151420_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151421_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151421_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151422_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151422_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151423_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151423_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151424_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151424_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151425_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151425_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151426_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151426_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151427_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151427_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151428_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151428_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151429_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151429_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151430_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151430_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151431_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151431_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151432_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151432_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151433_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151433_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151434_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151434_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151435_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151435_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151436_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151436_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151437_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151437_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151438_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151438_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151439_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151439_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151440_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151440_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151441_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151441_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151442_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151442_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151443_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151443_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151444_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151444_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151445_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151445_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151446_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_151446_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_151778_Desc = {
+    Text = "Rise, werewolves—the crimson moon hangs high. Open your eyes and confirm each other's presence. Lick the blood from your claws, and turn this peaceful forest into your slaughterhouse. Until dawn, you are its undisputed masters."
+  },
+  Stage_151778_Name = {
+    Text = "The Killers: Madness"
+  },
+  Stage_151779_Desc = {
+    Text = "Quietly now, quietly—don't let those dangerous creatures catch your scent. The Seer is the lifeline of the innocent; only you can sniff out the killers among us."
+  },
+  Stage_151779_Name = {
+    Text = "The Seer: III"
+  },
+  Stage_151780_Desc = {
+    Text = [[
+Night has fallen, players.
+Just like in real life, you never get to choose the role you play.]]
+  },
+  Stage_151780_Name = {
+    Text = "Night Falls, Eyes Closed: IV"
+  },
+  Stage_151781_Desc = {
+    Text = [[
+Oh, you sweet, shield-bearing knight. A knight consumed by darkness. A knight who can protect only one. 
+Can you pick out your dearest witch princess amid the midnight shadows?]]
+  },
+  Stage_151781_Name = {
+    Text = "The Knight: V"
+  },
+  Stage_151782_Desc = {
+    Text = [[
+Oh, you sweet, shield-bearing knight. A knight consumed by darkness. A knight who can protect only one. 
+Can you pick out your dearest witch princess amid the midnight shadows?]]
+  },
+  Stage_151782_Name = {
+    Text = "The Knight: III"
+  },
+  Stage_151783_Desc = {
+    Text = "Witch, open your eyes. You hold one poison and one antidote—but a killer's blade hangs over you, and the antidote cannot save your own life. This is your poison: a single drop is death. Will you pour it into the rivers and streams?"
+  },
+  Stage_151783_Name = {
+    Text = "The Witch: I"
+  },
+  Stage_151784_Desc = {
+    Text = "Rise, werewolves—the crimson moon hangs high. Open your eyes and confirm each other's presence. Lick the blood from your claws, and turn this peaceful forest into your slaughterhouse. Until dawn, you are its undisputed masters."
+  },
+  Stage_151784_Name = {
+    Text = "The Killers: I"
+  },
+  Stage_151785_Desc = {
+    Text = [[
+Night has fallen, players.
+Just like in real life, you never get to choose the role you play.]]
+  },
+  Stage_151785_Name = {
+    Text = "Night Falls, Eyes Closed: V"
+  },
+  Stage_151786_Desc = {
+    Text = "Quietly now, quietly—don't let those dangerous creatures catch your scent. The Seer is the lifeline of the innocent; only you can sniff out the killers among us."
+  },
+  Stage_151786_Name = {
+    Text = "The Seer: V"
+  },
+  Stage_151787_Desc = {
+    Text = [[
+You may never see them again.
+What makes the letter so precious is the time that slowly passes while you wait for a reply.]]
+  },
+  Stage_151787_Name = {Text = "A Letter"},
+  Stage_151788_Desc = {
+    Text = "In this cruel forest where the strong devour the weak, your only solace is the final shot you get to fire as you fall."
+  },
+  Stage_151788_Name = {
+    Text = "The Hunter: I"
+  },
+  Stage_151789_Desc = {
+    Text = "Witch, open your eyes. You hold one poison and one antidote—but a killer's blade hangs over you, and the antidote cannot save your own life. This is your poison: a single drop is death. Will you pour it into the rivers and streams?"
+  },
+  Stage_151789_Name = {
+    Text = "The Witch: Madness"
+  },
+  Stage_151790_Desc = {
+    Text = "Dear departed souls, let us join hands. In this new dawn, we shall all return to the river of nothingness, and step into the next cycle."
+  },
+  Stage_151790_Name = {
+    Text = "Dawn Has Come: III"
+  },
+  Stage_151791_Desc = {
+    Text = "Rise, werewolves—the crimson moon hangs high. Open your eyes and confirm each other's presence. Lick the blood from your claws, and turn this peaceful forest into your slaughterhouse. Until dawn, you are its undisputed masters."
+  },
+  Stage_151791_Name = {
+    Text = "The Killers: IV"
+  },
+  Stage_151792_Desc = {
+    Text = "Quietly now, quietly—don't let those dangerous creatures catch your scent. The Seer is the lifeline of the innocent; only you can sniff out the killers among us."
+  },
+  Stage_151792_Name = {
+    Text = "The Seer: IV"
+  },
+  Stage_151793_Desc = {
+    Text = "In this cruel forest where the strong devour the weak, your only solace is the final shot you get to fire as you fall."
+  },
+  Stage_151793_Name = {
+    Text = "The Hunter: Madness"
+  },
+  Stage_151794_Desc = {
+    Text = [[
+Night has fallen, players.
+Just like in real life, you never get to choose the role you play.]]
+  },
+  Stage_151794_Name = {
+    Text = "Night Falls, Eyes Closed: I"
+  },
+  Stage_151795_Desc = {
+    Text = "Quietly now, quietly—don't let those dangerous creatures catch your scent. The Seer is the lifeline of the innocent; only you can sniff out the killers among us."
+  },
+  Stage_151795_Name = {
+    Text = "The Seer: II"
+  },
+  Stage_151796_Desc = {
+    Text = "In this cruel forest where the strong devour the weak, your only solace is the final shot you get to fire as you fall."
+  },
+  Stage_151796_Name = {
+    Text = "The Hunter: VI"
+  },
+  Stage_151797_Desc = {
+    Text = [[
+You gaze into the hat, and the hat gazes back at you.
+It says: "Gubble gubble?"
+It never spoke another word.]]
+  },
+  Stage_151797_Name = {Text = "Gubble"},
+  Stage_151798_Desc = {
+    Text = "Witch, open your eyes. You hold one poison and one antidote—but a killer's blade hangs over you, and the antidote cannot save your own life. This is your poison: a single drop is death. Will you pour it into the rivers and streams?"
+  },
+  Stage_151798_Name = {
+    Text = "The Witch: IV"
+  },
+  Stage_151799_Desc = {
+    Text = [[
+She often feels like a choice cut of meat, marinated in love.
+Was it her choice? Was it not? Did she have any other choice?
+No one knows the answer, not even the most learned Seer in the world.]]
+  },
+  Stage_151799_Name = {
+    Text = "In Aequidan"
+  },
+  Stage_151800_Desc = {
+    Text = [[
+Oh, you sweet, shield-bearing knight. A knight consumed by darkness. A knight who can protect only one. 
+Can you pick out your dearest witch princess amid the midnight shadows?]]
+  },
+  Stage_151800_Name = {
+    Text = "The Knight: Madness"
+  },
+  Stage_151801_Desc = {
+    Text = "In this cruel forest where the strong devour the weak, your only solace is the final shot you get to fire as you fall."
+  },
+  Stage_151801_Name = {
+    Text = "The Hunter: IV"
+  },
+  Stage_151802_Desc = {
+    Text = "Dear departed souls, let us join hands. In this new dawn, we shall all return to the river of nothingness, and step into the next cycle."
+  },
+  Stage_151802_Name = {
+    Text = "Dawn Has Come: Madness"
+  },
+  Stage_151803_Desc = {
+    Text = "Dear departed souls, let us join hands. In this new dawn, we shall all return to the river of nothingness, and step into the next cycle."
+  },
+  Stage_151803_Name = {
+    Text = "Dawn Has Come: IV"
+  },
+  Stage_151804_Desc = {
+    Text = [[
+Night has fallen, players.
+Just like in real life, you never get to choose the role you play.]]
+  },
+  Stage_151804_Name = {
+    Text = "Night Falls, Eyes Closed: III"
+  },
+  Stage_151805_Desc = {
+    Text = [[
+Night has fallen, players.
+Just like in real life, you never get to choose the role you play.]]
+  },
+  Stage_151805_Name = {
+    Text = "Night Falls, Eyes Closed: VI"
+  },
+  Stage_151806_Name = {
+    Text = "Vivian Trial Stage"
+  },
+  Stage_151807_Desc = {
+    Text = "Rise, werewolves—the crimson moon hangs high. Open your eyes and confirm each other's presence. Lick the blood from your claws, and turn this peaceful forest into your slaughterhouse. Until dawn, you are its undisputed masters."
+  },
+  Stage_151807_Name = {
+    Text = "The Killers: VI"
+  },
+  Stage_151808_Desc = {
+    Text = [[
+Oh, you sweet, shield-bearing knight. A knight consumed by darkness. A knight who can protect only one. 
+Can you pick out your dearest witch princess amid the midnight shadows?]]
+  },
+  Stage_151808_Name = {
+    Text = "The Knight: II"
+  },
+  Stage_151809_Desc = {
+    Text = "Dear departed souls, let us join hands. In this new dawn, we shall all return to the river of nothingness, and step into the next cycle."
+  },
+  Stage_151809_Name = {
+    Text = "Dawn Has Come: V"
+  },
+  Stage_151810_Desc = {
+    Text = "Witch, open your eyes. You hold one poison and one antidote—but a killer's blade hangs over you, and the antidote cannot save your own life. This is your poison: a single drop is death. Will you pour it into the rivers and streams?"
+  },
+  Stage_151810_Name = {
+    Text = "The Witch: VI"
+  },
+  Stage_151811_Desc = {
+    Text = [[
+Night has fallen, players.
+Just like in real life, you never get to choose the role you play.]]
+  },
+  Stage_151811_Name = {
+    Text = "Night Falls, Eyes Closed: Madness"
+  },
+  Stage_151812_Desc = {
+    Text = [[
+What's done is done.
+What matters most now is getting a good night's sleep.]]
+  },
+  Stage_151812_Name = {Text = "Good Night"},
+  Stage_151813_Desc = {
+    Text = [[
+Night has fallen, players.
+Just like in real life, you never get to choose the role you play.]]
+  },
+  Stage_151813_Name = {
+    Text = "Night Falls, Eyes Closed: II"
+  },
+  Stage_151814_Desc = {
+    Text = "Rise, werewolves—the crimson moon hangs high. Open your eyes and confirm each other's presence. Lick the blood from your claws, and turn this peaceful forest into your slaughterhouse. Until dawn, you are its undisputed masters."
+  },
+  Stage_151814_Name = {
+    Text = "The Killers: II"
+  },
+  Stage_151815_Desc = {
+    Text = "Dear departed souls, let us join hands. In this new dawn, we shall all return to the river of nothingness, and step into the next cycle."
+  },
+  Stage_151815_Name = {
+    Text = "Dawn Has Come: VI"
+  },
+  Stage_151816_Desc = {
+    Text = "In this cruel forest where the strong devour the weak, your only solace is the final shot you get to fire as you fall."
+  },
+  Stage_151816_Name = {
+    Text = "The Hunter: V"
+  },
+  Stage_151817_Desc = {
+    Text = "Rise, werewolves—the crimson moon hangs high. Open your eyes and confirm each other's presence. Lick the blood from your claws, and turn this peaceful forest into your slaughterhouse. Until dawn, you are its undisputed masters."
+  },
+  Stage_151817_Name = {
+    Text = "The Killers: III"
+  },
+  Stage_151818_Desc = {
+    Text = [[
+Oh, you sweet, shield-bearing knight. A knight consumed by darkness. A knight who can protect only one. 
+Can you pick out your dearest witch princess amid the midnight shadows?]]
+  },
+  Stage_151818_Name = {
+    Text = "The Knight: IV"
+  },
+  Stage_151819_Desc = {
+    Text = "Quietly now, quietly—don't let those dangerous creatures catch your scent. The Seer is the lifeline of the innocent; only you can sniff out the killers among us."
+  },
+  Stage_151819_Name = {
+    Text = "The Seer: Madness"
+  },
+  Stage_151820_Desc = {
+    Text = "In this cruel forest where the strong devour the weak, your only solace is the final shot you get to fire as you fall."
+  },
+  Stage_151820_Name = {
+    Text = "The Hunter: III"
+  },
+  Stage_151821_Desc = {
+    Text = "Dear departed souls, let us join hands. In this new dawn, we shall all return to the river of nothingness, and step into the next cycle."
+  },
+  Stage_151821_Name = {
+    Text = "Dawn Has Come: II"
+  },
+  Stage_151822_Desc = {
+    Text = [[
+Oh, you sweet, shield-bearing knight. A knight consumed by darkness. A knight who can protect only one. 
+Can you pick out your dearest witch princess amid the midnight shadows?]]
+  },
+  Stage_151822_Name = {
+    Text = "The Knight: VI"
+  },
+  Stage_151823_Desc = {
+    Text = [[
+Oh, you sweet, shield-bearing knight. A knight consumed by darkness. A knight who can protect only one. 
+Can you pick out your dearest witch princess amid the midnight shadows?]]
+  },
+  Stage_151823_Name = {
+    Text = "The Knight: I"
+  },
+  Stage_151824_Desc = {
+    Text = "Witch, open your eyes. You hold one poison and one antidote—but a killer's blade hangs over you, and the antidote cannot save your own life. This is your poison: a single drop is death. Will you pour it into the rivers and streams?"
+  },
+  Stage_151824_Name = {
+    Text = "The Witch: III"
+  },
+  Stage_151825_Desc = {
+    Text = "Dear departed souls, let us join hands. In this new dawn, we shall all return to the river of nothingness, and step into the next cycle."
+  },
+  Stage_151825_Name = {
+    Text = "Dawn Has Come: I"
+  },
+  Stage_151826_Desc = {
+    Text = "Quietly now, quietly—don't let those dangerous creatures catch your scent. The Seer is the lifeline of the innocent; only you can sniff out the killers among us."
+  },
+  Stage_151826_Name = {
+    Text = "The Seer: I"
+  },
+  Stage_151828_Desc = {
+    Text = "Witch, open your eyes. You hold one poison and one antidote—but a killer's blade hangs over you, and the antidote cannot save your own life. This is your poison: a single drop is death. Will you pour it into the rivers and streams?"
+  },
+  Stage_151828_Name = {
+    Text = "The Witch: II"
+  },
+  Stage_151829_Desc = {
+    Text = "In this cruel forest where the strong devour the weak, your only solace is the final shot you get to fire as you fall."
+  },
+  Stage_151829_Name = {
+    Text = "The Hunter: II"
+  },
+  Stage_151830_Desc = {
+    Text = "We are always searching for a sure way to win, never stopping to think it might be the very reason we lose."
+  },
+  Stage_151830_Name = {
+    Text = "Seven Temples"
+  },
+  Stage_151831_Desc = {
+    Text = "Rise, werewolves—the crimson moon hangs high. Open your eyes and confirm each other's presence. Lick the blood from your claws, and turn this peaceful forest into your slaughterhouse. Until dawn, you are its undisputed masters."
+  },
+  Stage_151831_Name = {
+    Text = "The Killers: V"
+  },
+  Stage_151832_Desc = {
+    Text = "Witch, open your eyes. You hold one poison and one antidote—but a killer's blade hangs over you, and the antidote cannot save your own life. This is your poison: a single drop is death. Will you pour it into the rivers and streams?"
+  },
+  Stage_151832_Name = {
+    Text = "The Witch: V"
+  },
+  Stage_151833_Desc = {
+    Text = "Quietly now, quietly—don't let those dangerous creatures catch your scent. The Seer is the lifeline of the innocent; only you can sniff out the killers among us."
+  },
+  Stage_151833_Name = {
+    Text = "The Seer: VI"
+  },
+  Stage_152428_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_152428_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_152429_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_152429_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_152430_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_152430_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_152431_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_152431_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_152432_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_152432_Name = {
+    Text = "Suggested Translation"
+  },
+  Stage_152720_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_152720_Name = {
+    Text = "The Final Radiance: IV"
+  },
+  Stage_152721_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_152721_Name = {
+    Text = "The Final Radiance: VI"
+  },
+  Stage_152722_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_152722_Name = {
+    Text = "The Formless Knight: Madness"
+  },
+  Stage_152723_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_152723_Name = {
+    Text = "The Final Radiance: Madness"
+  },
+  Stage_152724_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_152724_Name = {
+    Text = "The Formless Knight: VI"
+  },
+  Stage_152725_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_152725_Name = {
+    Text = "The Formless Knight: II"
+  },
+  Stage_152726_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_152726_Name = {
+    Text = "The Final Radiance: V"
+  },
+  Stage_152727_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_152727_Name = {
+    Text = "The Formless Knight: IV"
+  },
+  Stage_152728_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_152728_Name = {
+    Text = "The Final Radiance: II"
+  },
+  Stage_152729_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_152729_Name = {
+    Text = "The Formless Knight: V"
+  },
+  Stage_152730_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_152730_Name = {
+    Text = "The Final Radiance: I"
+  },
+  Stage_152731_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_152731_Name = {
+    Text = "The Formless Knight: I"
+  },
+  Stage_152732_Desc = {
+    Text = [[
+Only at life's very end does one behold the true light.
+Deep within that blinding illusion, they glimpse the child they once were.]]
+  },
+  Stage_152732_Name = {
+    Text = "The Final Radiance: III"
+  },
+  Stage_152733_Desc = {
+    Text = [[
+A knight is but a phantom; it is loyalty, valor, and virtue that grant it form.
+At story's end, as the final realm of chivalry falls, the ancient title fades from the world.
+Perhaps, an unblemished knight was formless from the very first...]]
+  },
+  Stage_152733_Name = {
+    Text = "The Formless Knight: III"
+  },
+  Stage_153176_Name = {Text = "Zone 2: @4"},
+  Stage_153177_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153177_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153178_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153178_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153179_Name = {Text = "Zone 5: @4"},
+  Stage_153180_Name = {Text = "Zone 1: @4"},
+  Stage_153181_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153181_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153182_Name = {Text = "Zone 3: @4"},
+  Stage_153183_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153183_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153184_Name = {Text = "Zone 4: @4"},
+  Stage_153185_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153185_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153369_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153369_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153370_Name = {Text = "Zone 4: @4"},
+  Stage_153371_Name = {Text = "Zone 2: @4"},
+  Stage_153372_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153372_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153373_Name = {Text = "Zone 1: @4"},
+  Stage_153374_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153374_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153375_Name = {Text = "Zone 2: @4"},
+  Stage_153376_Name = {Text = "Zone 2: @4"},
+  Stage_153377_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153377_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153378_Name = {Text = "Zone 3: @4"},
+  Stage_153379_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153379_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153380_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153380_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153381_Name = {Text = "Zone 2: @4"},
+  Stage_153382_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153382_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153383_Name = {Text = "Zone 1: @4"},
+  Stage_153384_Name = {Text = "Zone 4: @4"},
+  Stage_153385_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153385_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153386_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153386_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153387_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153387_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153388_Name = {Text = "Zone 3: @4"},
+  Stage_153389_Name = {Text = "Zone 5: @4"},
+  Stage_153390_Name = {Text = "Zone 2: @4"},
+  Stage_153391_Name = {Text = "Zone 2: @4"},
+  Stage_153392_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153392_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153393_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153393_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153394_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153394_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153395_Name = {Text = "Zone 3: @4"},
+  Stage_153396_Name = {Text = "Zone 5: @4"},
+  Stage_153397_Name = {Text = "Zone 3: @4"},
+  Stage_153398_Name = {Text = "Zone 1: @4"},
+  Stage_153399_Name = {Text = "Zone 4: @4"},
+  Stage_153400_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153400_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153401_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153401_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153402_Name = {Text = "Zone 4: @4"},
+  Stage_153403_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153403_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153404_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153404_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153405_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153405_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153406_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153406_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153407_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153407_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153408_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153408_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153409_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153409_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153410_Name = {Text = "Zone 4: @4"},
+  Stage_153411_Name = {Text = "Zone 4: @4"},
+  Stage_153412_Name = {Text = "Zone 1: @4"},
+  Stage_153413_Name = {Text = "Zone 4: @4"},
+  Stage_153414_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153414_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153415_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153415_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153416_Name = {Text = "Zone 5: @4"},
+  Stage_153417_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153417_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153418_Name = {Text = "Zone 3: @4"},
+  Stage_153419_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153419_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153420_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153420_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153421_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153421_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153422_Name = {Text = "Zone 2: @4"},
+  Stage_153423_Name = {Text = "Zone 2: @4"},
+  Stage_153424_Name = {Text = "Zone 1: @4"},
+  Stage_153425_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153425_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153426_Name = {Text = "Zone 2: @4"},
+  Stage_153427_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153427_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153428_Name = {Text = "Zone 3: @4"},
+  Stage_153429_Name = {Text = "Zone 3: @4"},
+  Stage_153430_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153430_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153431_Name = {Text = "Zone 2: @4"},
+  Stage_153432_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153432_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153433_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153433_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153434_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153434_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153435_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153435_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153436_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153436_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153437_Name = {Text = "Zone 1: @4"},
+  Stage_153438_Name = {Text = "Zone 2: @4"},
+  Stage_153439_Name = {Text = "Zone 4: @4"},
+  Stage_153440_Name = {Text = "Zone 5: @4"},
+  Stage_153441_Name = {Text = "Zone 3: @4"},
+  Stage_153442_Name = {Text = "Zone 1: @4"},
+  Stage_153443_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153443_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153444_Name = {Text = "Zone 3: @4"},
+  Stage_153445_Name = {Text = "Zone 4: @4"},
+  Stage_153446_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153446_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153447_Name = {Text = "Zone 3: @4"},
+  Stage_153448_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153448_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153449_Name = {Text = "Zone 1: @4"},
+  Stage_153450_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153450_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153451_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153451_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153452_Name = {Text = "Zone 4: @4"},
+  Stage_153453_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153453_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153454_Name = {Text = "Zone 4: @4"},
+  Stage_153455_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153455_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153456_Name = {Text = "Zone 5: @4"},
+  Stage_153457_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153457_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153458_Name = {Text = "Zone 1: @4"},
+  Stage_153459_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153459_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153460_Name = {Text = "Zone 1: @4"},
+  Stage_153461_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153461_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153462_Name = {Text = "Zone 3: @4"},
+  Stage_153463_Name = {Text = "Zone 1: @4"},
+  Stage_153464_Name = {Text = "Zone 1: @4"},
+  Stage_153465_Name = {Text = "Zone 2: @4"},
+  Stage_153466_Name = {Text = "Zone 1: @4"},
+  Stage_153467_Name = {Text = "Zone 4: @4"},
+  Stage_153468_Name = {Text = "Zone 4: @4"},
+  Stage_153469_Name = {Text = "Zone 4: @4"},
+  Stage_153470_Name = {Text = "Zone 5: @4"},
+  Stage_153471_Name = {Text = "Zone 2: @4"},
+  Stage_153472_Name = {Text = "Zone 4: @4"},
+  Stage_153473_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153473_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153474_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153474_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153475_Name = {Text = "Zone 5: @4"},
+  Stage_153476_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153476_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153477_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153477_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153478_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153478_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153479_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153479_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153480_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153480_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153481_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153481_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153482_Name = {Text = "Zone 3: @4"},
+  Stage_153483_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153483_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153484_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153484_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153485_Name = {Text = "Zone 3: @4"},
+  Stage_153486_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153486_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153487_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153487_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153488_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153488_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153489_Name = {Text = "Zone 2: @4"},
+  Stage_153490_Name = {Text = "Zone 1: @4"},
+  Stage_153491_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153491_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153492_Name = {Text = "Zone 5: @4"},
+  Stage_153493_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153493_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153494_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153494_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153495_Name = {Text = "Zone 1: @4"},
+  Stage_153496_Name = {Text = "Zone 1: @4"},
+  Stage_153497_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153497_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153498_Name = {Text = "Zone 1: @4"},
+  Stage_153499_Name = {Text = "Zone 4: @4"},
+  Stage_153500_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153500_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153501_Name = {Text = "Zone 5: @4"},
+  Stage_153502_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153502_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153503_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153503_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153504_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153504_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153505_Name = {Text = "Zone 3: @4"},
+  Stage_153506_Name = {Text = "Zone 2: @4"},
+  Stage_153507_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153507_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153508_Name = {Text = "Zone 3: @4"},
+  Stage_153509_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153509_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153510_Name = {Text = "Zone 5: @4"},
+  Stage_153511_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153511_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153512_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153512_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153513_Name = {Text = "Zone 4: @4"},
+  Stage_153514_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153514_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153515_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153515_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153516_Name = {Text = "Zone 4: @4"},
+  Stage_153517_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153517_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153518_Name = {Text = "Zone 5: @4"},
+  Stage_153519_Name = {Text = "Zone 2: @4"},
+  Stage_153520_Name = {Text = "Zone 3: @4"},
+  Stage_153521_Name = {Text = "Zone 5: @4"},
+  Stage_153522_Name = {Text = "Zone 5: @4"},
+  Stage_153523_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153523_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153524_Name = {Text = "Zone 4: @4"},
+  Stage_153525_Name = {Text = "Zone 2: @4"},
+  Stage_153526_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153526_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153527_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153527_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153528_Name = {Text = "Zone 2: @4"},
+  Stage_153529_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153529_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153530_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153530_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153531_Name = {Text = "Zone 4: @4"},
+  Stage_153532_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153532_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153533_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153533_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153534_Name = {Text = "Zone 1: @4"},
+  Stage_153535_Name = {Text = "Zone 4: @4"},
+  Stage_153536_Name = {Text = "Zone 5: @4"},
+  Stage_153537_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153537_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153538_Name = {Text = "Zone 2: @4"},
+  Stage_153539_Name = {Text = "Zone 5: @4"},
+  Stage_153540_Name = {Text = "Zone 1: @4"},
+  Stage_153541_Name = {Text = "Zone 1: @4"},
+  Stage_153542_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153542_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153543_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153543_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153544_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153544_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153545_Name = {Text = "Zone 1: @4"},
+  Stage_153546_Name = {Text = "Zone 2: @4"},
+  Stage_153547_Name = {Text = "Zone 5: @4"},
+  Stage_153548_Name = {Text = "Zone 4: @4"},
+  Stage_153549_Name = {Text = "Zone 3: @4"},
+  Stage_153550_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153550_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153551_Name = {Text = "Zone 2: @4"},
+  Stage_153552_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153552_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153553_Name = {Text = "Zone 2: @4"},
+  Stage_153554_Name = {Text = "Zone 4: @4"},
+  Stage_153555_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153555_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153556_Name = {Text = "Zone 4: @4"},
+  Stage_153557_Name = {Text = "Zone 5: @4"},
+  Stage_153558_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153558_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153559_Name = {Text = "Zone 2: @4"},
+  Stage_153560_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153560_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153561_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153561_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153562_Name = {Text = "Zone 2: @4"},
+  Stage_153563_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153563_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153564_Name = {Text = "Zone 5: @4"},
+  Stage_153565_Name = {Text = "Zone 1: @4"},
+  Stage_153566_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153566_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153567_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153567_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153568_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153568_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153569_Name = {Text = "Zone 4: @4"},
+  Stage_153570_Name = {Text = "Zone 5: @4"},
+  Stage_153571_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153571_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153572_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153572_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153573_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153573_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153574_Name = {Text = "Zone 2: @4"},
+  Stage_153575_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153575_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153576_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153576_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153577_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153577_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153578_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153578_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153579_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153579_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153580_Name = {Text = "Zone 4: @4"},
+  Stage_153581_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153581_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153582_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153582_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153583_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153583_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153584_Name = {Text = "Zone 1: @4"},
+  Stage_153585_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153585_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153586_Name = {Text = "Zone 3: @4"},
+  Stage_153587_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153587_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153588_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153588_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153589_Name = {Text = "Zone 1: @4"},
+  Stage_153590_Name = {Text = "Zone 1: @4"},
+  Stage_153591_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153591_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153592_Name = {Text = "Zone 3: @4"},
+  Stage_153593_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153593_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153594_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153594_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153595_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153595_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153596_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153596_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153597_Name = {Text = "Zone 5: @4"},
+  Stage_153598_Name = {Text = "Zone 3: @4"},
+  Stage_153599_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153599_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153600_Name = {Text = "Zone 2: @4"},
+  Stage_153601_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153601_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153602_Name = {Text = "Zone 3: @4"},
+  Stage_153603_Name = {Text = "Zone 3: @4"},
+  Stage_153604_Name = {Text = "Zone 1: @4"},
+  Stage_153605_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153605_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153606_Name = {Text = "Zone 5: @4"},
+  Stage_153607_Name = {Text = "Zone 5: @4"},
+  Stage_153608_Name = {Text = "Zone 4: @4"},
+  Stage_153609_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153609_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153610_Name = {Text = "Zone 3: @4"},
+  Stage_153611_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153611_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153612_Name = {Text = "Zone 5: @4"},
+  Stage_153613_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153613_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153614_Name = {Text = "Zone 2: @4"},
+  Stage_153615_Name = {Text = "Zone 5: @4"},
+  Stage_153616_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153616_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153617_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153617_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153618_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153618_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153619_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153619_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153620_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153620_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153621_Name = {Text = "Zone 5: @4"},
+  Stage_153622_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153622_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153623_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153623_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153624_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153624_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153625_Name = {Text = "Zone 1: @4"},
+  Stage_153626_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153626_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153627_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153627_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153628_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153628_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153629_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153629_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153630_Name = {Text = "Zone 3: @4"},
+  Stage_153631_Name = {Text = "Zone 5: @4"},
+  Stage_153632_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153632_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153633_Name = {Text = "Zone 4: @4"},
+  Stage_153634_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153634_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153635_Name = {Text = "Zone 3: @4"},
+  Stage_153636_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153636_Name = {
+    Text = "Zone 5: Threat Level SSS"
+  },
+  Stage_153637_Name = {Text = "Zone 3: @4"},
+  Stage_153638_Name = {Text = "Zone 2: @4"},
+  Stage_153639_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153639_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153640_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153640_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153641_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153641_Name = {
+    Text = "Zone 3: Threat Level SSS"
+  },
+  Stage_153642_Name = {Text = "Zone 5: @4"},
+  Stage_153643_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153643_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153644_Name = {Text = "Zone 3: @4"},
+  Stage_153645_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153645_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153646_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153646_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153647_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153647_Name = {
+    Text = "Zone 1: Threat Level SSS"
+  },
+  Stage_153648_Name = {Text = "Zone 3: @4"},
+  Stage_153649_Name = {Text = "Zone 5: @4"},
+  Stage_153650_Name = {Text = "Zone 1: @4"},
+  Stage_153651_Name = {Text = "Zone 2: @4"},
+  Stage_153652_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153652_Name = {
+    Text = "Zone 4: Threat Level SSS"
+  },
+  Stage_153653_Name = {Text = "Zone 3: @4"},
+  Stage_153654_Name = {Text = "Zone 1: @4"},
+  Stage_153655_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153655_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153656_Desc = {
+    Text = "The boundary stones between the mortal world and the abyss continue to crumble. The Black Tide devours far more than mere flesh. Its surging currents ensnare the gnosis of the intruders, sweeping them into eternal oblivion."
+  },
+  Stage_153656_Name = {
+    Text = "Zone 2: Threat Level SSS"
+  },
+  Stage_153657_Name = {Text = "Zone 5: @4"},
+  Stage_153658_Name = {Text = "Zone 4: @4"},
+  Stage_153768_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153768_Name = {
+    Text = "Caged Beast: II"
+  },
+  Stage_153769_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153769_Name = {
+    Text = "Caged Beast: III"
+  },
+  Stage_153770_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153770_Name = {
+    Text = "Hall of Slaughter: VI"
+  },
+  Stage_153771_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153771_Name = {
+    Text = "The Offering: I"
+  },
+  Stage_153772_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153772_Name = {
+    Text = "Caged Beast: Madness"
+  },
+  Stage_153773_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153773_Name = {
+    Text = "Crown of Desire: III"
+  },
+  Stage_153774_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153774_Name = {
+    Text = "The Offering: Madness"
+  },
+  Stage_153775_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153775_Name = {
+    Text = "The Empty Mirror: I"
+  },
+  Stage_153776_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153776_Name = {
+    Text = "The Empty Mirror: VI"
+  },
+  Stage_153777_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153777_Name = {
+    Text = "The Empty Mirror: Madness"
+  },
+  Stage_153778_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153778_Name = {
+    Text = "Hall of Slaughter: III"
+  },
+  Stage_153779_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153779_Name = {
+    Text = "Crown of Desire: I"
+  },
+  Stage_153780_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153780_Name = {
+    Text = "The Offering: II"
+  },
+  Stage_153781_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153781_Name = {
+    Text = "The Offering: VI"
+  },
+  Stage_153782_Name = {
+    Text = "Tulu: Godking Trial"
+  },
+  Stage_153783_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153783_Name = {
+    Text = "Hall of Slaughter: II"
+  },
+  Stage_153784_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153784_Name = {
+    Text = "Crown of Desire: II"
+  },
+  Stage_153785_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153785_Name = {
+    Text = "Caged Beast: IV"
+  },
+  Stage_153786_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153786_Name = {
+    Text = "Crown of Desire: Madness"
+  },
+  Stage_153787_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153787_Name = {
+    Text = "Crown of Desire: VI"
+  },
+  Stage_153788_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153788_Name = {
+    Text = "Hall of Slaughter: I"
+  },
+  Stage_153790_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153790_Name = {
+    Text = "Crown of Desire: V"
+  },
+  Stage_153791_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153791_Name = {
+    Text = "Hall of Slaughter: Madness"
+  },
+  Stage_153792_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153792_Name = {
+    Text = "The Offering: V"
+  },
+  Stage_153793_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153793_Name = {
+    Text = "Caged Beast: I"
+  },
+  Stage_153794_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153794_Name = {
+    Text = "The Empty Mirror: V"
+  },
+  Stage_153795_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153795_Name = {
+    Text = "The Offering: III"
+  },
+  Stage_153796_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153796_Name = {
+    Text = "Hall of Slaughter: IV"
+  },
+  Stage_153797_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153797_Name = {
+    Text = "The Empty Mirror: III"
+  },
+  Stage_153798_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153798_Name = {
+    Text = "The Empty Mirror: IV"
+  },
+  Stage_153799_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153799_Name = {
+    Text = "Caged Beast: V"
+  },
+  Stage_153800_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153800_Name = {
+    Text = "Caged Beast: VI"
+  },
+  Stage_153801_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153801_Name = {
+    Text = "Hall of Slaughter: V"
+  },
+  Stage_153802_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153802_Name = {
+    Text = "The Empty Mirror: II"
+  },
+  Stage_153803_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153803_Name = {
+    Text = "Crown of Desire: IV"
+  },
+  Stage_153804_Desc = {
+    Text = "Suggested Translation"
+  },
+  Stage_153804_Name = {
+    Text = "The Offering: IV"
   },
   Stage_20089_Desc = {
     Text = "She kept her promise, and now you can finally go home together."
@@ -5057,7 +7110,7 @@ The earth thunders with a mighty roar.]]
     Text = "Resplendent End"
   },
   Stage_20427_Desc = {
-    Text = "Dreams are not always sweet, just as no melody plays forever."
+    Text = "Dreams are not sweet forever, just as beautiful melodies do not play forever."
   },
   Stage_20427_Name = {
     Text = "Final Curtain"
@@ -5097,7 +7150,7 @@ They are her only beloved.]]
   },
   Stage_20432_Name = {Text = "Gate"},
   Stage_20433_Desc = {
-    Text = "Dreams are not always sweet, just as no melody plays forever."
+    Text = "Dreams are not sweet forever, just as beautiful melodies do not play forever."
   },
   Stage_20433_Name = {
     Text = "Final Curtain"
@@ -5111,12 +7164,14 @@ They are her only beloved.]]
   Stage_20435_Desc = {
     Text = "He has done all that could be done. Now, let time compose a new melody."
   },
-  Stage_20435_Name = {Text = "New Ballad"},
+  Stage_20435_Name = {
+    Text = "A New Ballad"
+  },
   Stage_20436_Desc = {
     Text = "A memory worth cherishing, or a dream impossible to forget?"
   },
   Stage_20436_Name = {
-    Text = "Threads of Past"
+    Text = "Threads of the Past"
   },
   Stage_20437_Desc = {
     Text = [[
@@ -5125,16 +7180,16 @@ They are her only beloved.]]
   },
   Stage_20437_Name = {Text = "Hive-Mind"},
   Stage_20438_Desc = {
-    Text = "Dreams are not always sweet, just as no melody plays forever."
+    Text = "Dreams are not sweet forever, just as beautiful melodies do not play forever."
   },
   Stage_20438_Name = {
     Text = "Final Curtain"
   },
   Stage_20439_Desc = {
-    Text = "This is a secret between you—seared into your souls, carried through eternity."
+    Text = "This is a secret between the two of you, etched into your souls and carried through eternity."
   },
   Stage_20439_Name = {
-    Text = "Dream or Ideal"
+    Text = "Dream, or Ideal"
   },
   Stage_20440_Desc = {
     Text = "The world after the explosion is consumed by darkness. You drift through the spirit realm, uncertain of what awaits you and Erica."
@@ -6565,7 +8620,7 @@ Everyone chosen by fate believes themselves to be the exception.
 Fate laughs at probability.]]
   },
   Stage_24424_Name = {
-    Text = "Prisoner of Fate"
+    Text = "Fate's Prisoner"
   },
   Stage_24425_Desc = {
     Text = [[
@@ -6640,10 +8695,7 @@ She sets the world ablaze with desire, then reduces it to ashes.]]
     Text = "La Traviata"
   },
   Stage_24439_Desc = {
-    Text = [[
-Beware, beware. 
-The lady you all admire is no true lady. 
-But who cares?]]
+    Text = "Beware, beware.\nThe lady you all admire is no true lady.\nAnd yet—who cares?"
   },
   Stage_24439_Name = {
     Text = "Lady's Guide"
@@ -6651,21 +8703,19 @@ But who cares?]]
   Stage_24440_Desc = {
     Text = [[
 Scones, macarons, and steaming cocoa...
-The maid's wish is simple: to eat a little better. And then a little better still.]]
+The maid's wish is simple: to eat well. And then a little better still.]]
   },
   Stage_24440_Name = {
-    Text = "Maid's Wish"
+    Text = "The Maid's Wish"
   },
   Stage_24441_Desc = {
     Text = [[
-At the story's dawn, you witness a magnificent death.
-It is the beginning, but far from the end.]]
+At the story's dawn, you shall witness a magnificent death.
+It is the beginning, yet far from the end.]]
   },
-  Stage_24441_Name = {
-    Text = "Drinking Song"
-  },
+  Stage_24441_Name = {Text = "Brindisi"},
   Stage_24442_Desc = {
-    Text = "Logic is like whiskey: too much of it loses its benefit."
+    Text = "Logic is much like whiskey: take too much, and you lose all its benefit."
   },
   Stage_24442_Name = {
     Text = "Masked Harmony"
@@ -6673,17 +8723,17 @@ It is the beginning, but far from the end.]]
   Stage_24443_Desc = {
     Text = [[
 Everyone chosen by fate believes themselves to be the exception.
-Fate mocks probability.]]
+Fate laughs at probability.]]
   },
   Stage_24443_Name = {
     Text = "Fate's Prisoner"
   },
   Stage_24444_Desc = {
-    Text = "Slurp. Slurp.\nWe writhe in the shadows, we murmur amongst ourselves.\nFleshy bodies drag winding trails of tears beneath the moonlight—salty ones, at that."
+    Text = "Slurp. Slurp.\nWe writhe in the dark, we whisper among ourselves.\nOur bloated bodies drag winding trails of tears beneath the moonlight—salty ones, oh yes."
   },
   Stage_24444_Name = {Text = "Egg"},
   Stage_24445_Desc = {
-    Text = "Under His meticulous cultivation, the cancer of ambition at last spread like blooming roses."
+    Text = "Under His tender cultivation, the cancer called power-lust at last spread like blooming roses."
   },
   Stage_24445_Name = {
     Text = "Crimson Revel"
@@ -6691,72 +8741,67 @@ Fate mocks probability.]]
   Stage_24446_Desc = {
     Text = [[
 The girl's name is Sorel; she's the pride of the village.
-Obedient and pristine, clothed in white, she moves in small steps like a true lady.
+Obedient and neat, clothed in white, she walks in dainty steps like a true lady.
 Yet unlike those ladies, she never dreams.]]
   },
   Stage_24447_Desc = {
-    Text = "Once again, you are taken captive by sympathy, plunging headlong into her soul."
+    Text = "Once again, you fall captive to your own pity, plunging headlong into her soul."
   },
   Stage_24447_Name = {
-    Text = "Fallen Verdict"
+    Text = "Trial of the Fall"
   },
   Stage_24448_Desc = {
-    Text = "Once again, you are taken captive by sympathy, plunging headlong into her soul."
+    Text = "Once again, you fall captive to your own pity, plunging headlong into her soul."
   },
   Stage_24448_Name = {
-    Text = "Fallen Verdict"
+    Text = "Trial of the Fall"
   },
   Stage_24449_Desc = {
     Text = [[
 The girl's name is Sorel; she's the pride of the village.
-Obedient and pristine, clothed in white, she moves in small steps like a true lady.
+Obedient and neat, clothed in white, she walks in dainty steps like a true lady.
 Yet unlike those ladies, she never dreams.]]
   },
   Stage_24450_Desc = {
     Text = [[
-At the story's dawn, you witness a magnificent death.
-It is the beginning, but far from the end.]]
+At the story's dawn, you shall witness a magnificent death.
+It is the beginning, yet far from the end.]]
   },
-  Stage_24450_Name = {
-    Text = "Drinking Song"
-  },
+  Stage_24450_Name = {Text = "Brindisi"},
   Stage_24451_Desc = {
     Text = [[
 Scones, macarons, and steaming cocoa...
-The maid's wish is simple: to eat a little better. And then a little better still.]]
+The maid's wish is simple: to eat well. And then a little better still.]]
   },
   Stage_24451_Name = {
-    Text = "Maid's Wish"
+    Text = "The Maid's Wish"
   },
   Stage_24452_Desc = {
-    Text = [[
-Beware, beware. 
-The lady you all admire is no true lady. 
-But who cares?]]
+    Text = "Beware, beware.\nThe lady you all admire is no true lady.\nAnd yet—who cares?"
   },
   Stage_24452_Name = {
     Text = "Lady's Guide"
   },
   Stage_24453_Desc = {
-    Text = "Under His meticulous cultivation, the cancer of ambition at last spread like blooming roses."
+    Text = "Under His tender cultivation, the cancer called power-lust at last spread like blooming roses."
   },
   Stage_24453_Name = {
     Text = "Crimson Revel"
   },
   Stage_24454_Desc = {
-    Text = "Slurp. Slurp.\nWe writhe in the shadows, we murmur amongst ourselves.\nFleshy bodies drag winding trails of tears beneath the moonlight—salty ones, at that."
+    Text = "Slurp. Slurp.\nWe writhe in the dark, we whisper among ourselves.\nOur bloated bodies drag winding trails of tears beneath the moonlight—salty ones, oh yes."
   },
   Stage_24454_Name = {Text = "Egg"},
   Stage_24455_Desc = {
     Text = [[
 Everyone chosen by fate believes themselves to be the exception.
-Fate mocks probability.]]
+Fate laughs at probability.]]
   },
   Stage_24455_Name = {
     Text = "Fate's Prisoner"
   },
   Stage_24456_Desc = {
-    Text = "Logic is like whiskey: too much of it loses its benefit."
+    Text = "Logic is much like whiskey: take too much, and you lose all its benefit."
   },
   Stage_24456_Name = {
     Text = "Masked Harmony"
@@ -6774,21 +8819,21 @@ Fate mocks probability.]]
   Stage_24530_Desc = {
     Text = "The once-familiar girl has become a stranger. This cold, distant figure—can she truly be the Ramona you knew?"
   },
-  Stage_24530_Name = {Text = "All In"},
+  Stage_24530_Name = {Text = "All-In"},
   Stage_24531_Desc = {
     Text = "An ordinary day begins with an extraordinary dream."
   },
   Stage_24531_Name = {
-    Text = "Rainlike Tears"
+    Text = "Tears of Rain"
   },
   Stage_24532_Desc = {
     Text = "The once-familiar girl has become a stranger. This cold, distant figure—can she truly be the Ramona you knew?"
   },
-  Stage_24532_Name = {Text = "All In"},
+  Stage_24532_Name = {Text = "All-In"},
   Stage_24533_Desc = {
     Text = "The once-familiar girl has become a stranger. This cold, distant figure—can she truly be the Ramona you knew?"
   },
-  Stage_24533_Name = {Text = "All In"},
+  Stage_24533_Name = {Text = "All-In"},
   Stage_34716_Desc = {
     Text = "A sudden twist, an unexpected turn, a shift in the story—the Keeper cannot help but feel that this, at times, describes themselves."
   },
@@ -7046,29 +9091,31 @@ On this theory, Aurita had the following to say: Aurita doesn't want to be scold
     Text = "Because you're Aurita's friend, she wants to introduce you to all of her friends."
   },
   Stage_35571_Name = {
-    Text = "Friend Compendium"
+    Text = "My Friends!"
   },
   Stage_35572_Desc = {
     Text = "Because you're Aurita's friend, she wants to introduce you to all of her friends."
   },
   Stage_35572_Name = {
-    Text = "Friend Compendium"
+    Text = "My Friends!"
   },
   Stage_35573_Desc = {
     Text = "Because you're Aurita's friend, she wants to introduce you to all of her friends."
   },
   Stage_35573_Name = {
-    Text = "Friend Compendium"
+    Text = "My Friends!"
   },
   Stage_35574_Desc = {
     Text = "Aurita likes you and wishes you to become a friend who can share in her ordinary days."
   },
-  Stage_35574_Name = {Text = "Silent Day"},
+  Stage_35574_Name = {
+    Text = "A Silent Day"
+  },
   Stage_35575_Desc = {
     Text = "With everyone by her side, Aurita has no fear of falling asleep."
   },
   Stage_35575_Name = {
-    Text = "Aquatic Palace"
+    Text = "The Underwater Palace"
   },
   Stage_35843_Name = {
     Text = "Lady of the Depths Trial"
@@ -7418,7 +9465,7 @@ Its winters appear serene and refined, yet beneath the beautiful radiant clouds,
     Text = "Wallowing in lust, surrendering to desire...\n—And then?\nFace eternal flames as a warning to all.\n—Oh."
   },
   Stage_36614_Name = {
-    Text = "Night of Death & Song"
+    Text = "Night of Death, Mead & Songs"
   },
   Stage_36615_Desc = {
     Text = "Four marriages and four funerals—the sole footnote of Wanda's \"emotional life\" in the mortal world."
@@ -7430,7 +9477,7 @@ Its winters appear serene and refined, yet beneath the beautiful radiant clouds,
     Text = "Wallowing in lust, surrendering to desire...\n—And then?\nFace eternal flames as a warning to all.\n—Oh."
   },
   Stage_36616_Name = {
-    Text = "Night of Death & Song"
+    Text = "Night of Death, Mead & Songs"
   },
   Stage_36617_Desc = {
     Text = "Four marriages and four funerals—the sole footnote of Wanda's \"emotional life\" in the mortal world."
@@ -7448,7 +9495,7 @@ Its winters appear serene and refined, yet beneath the beautiful radiant clouds,
     Text = "Wallowing in lust, surrendering to desire...\n—And then?\nFace eternal flames as a warning to all.\n—Oh."
   },
   Stage_36619_Name = {
-    Text = "Night of Death & Song"
+    Text = "Night of Death, Mead & Songs"
   },
   Stage_36620_Desc = {
     Text = [[
@@ -7456,7 +9503,7 @@ The queen sits upon her lofty throne.
 She is accompanied by endless treasures, boundless wealth, and a trace of sunken cosmic ruins.]]
   },
   Stage_36620_Name = {
-    Text = "Outcast Queen"
+    Text = "The Outcast Queen"
   },
   Stage_36621_Desc = {
     Text = [[
@@ -7468,37 +9515,37 @@ After the Cataclysm, the capital became a prison of night and solitude.]]
     Text = "Queen of Thorns Trial"
   },
   Stage_38756_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_38756_Name = {
     Text = "Fleeting Memory: Remembrance Part VI"
   },
   Stage_38757_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_38757_Name = {
     Text = "Fleeting Memory: Remembrance Part VII"
   },
   Stage_38758_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_38758_Name = {
     Text = "Fleeting Memory: Remembrance Part IV"
   },
   Stage_38759_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_38759_Name = {
     Text = "Fleeting Memory: Remembrance Part V"
   },
   Stage_38760_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_38760_Name = {
     Text = "Fleeting Memory: Remembrance Part II"
   },
   Stage_38761_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_38761_Name = {
     Text = "Fleeting Memory: Remembrance Part III"
@@ -7522,7 +9569,7 @@ After the Cataclysm, the capital became a prison of night and solitude.]]
     Text = "Mirage: Remembrance Part II"
   },
   Stage_38765_Desc = {
-    Text = "Isarawu vanished, as though it had never existed.\nAll streets and people were illusions—born from her dreams, taking form day by day, and then:\n\"Bang—\"\nShe never opened her eyes to see Isarawu, just as she never opened her eyes to see herself."
+    Text = "Isarawu vanished, as if it had never existed.\nAll the streets and people were illusions. They were born from her dreams, taking shape day by day, and then:\n\"Bang—\"\nThe dream ended. She never opened her eyes to see Isarawu, just as she never opened her eyes to see herself."
   },
   Stage_38765_Name = {
     Text = "Mirage: Remembrance: Part I"
@@ -7696,37 +9743,37 @@ Endlessly repeating, like the labyrinth that imprisoned the Minotaur.]]
     Text = "Freesia's Bloom: Remembrance Part V"
   },
   Stage_38785_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_38785_Name = {
     Text = "Golden City: Remembrance Part VII"
   },
   Stage_38786_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_38786_Name = {
     Text = "Golden City: Remembrance Part VI"
   },
   Stage_38787_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_38787_Name = {
     Text = "Golden City: Remembrance Part V"
   },
   Stage_38788_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_38788_Name = {
     Text = "Golden City: Remembrance Part IV"
   },
   Stage_38789_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_38789_Name = {
     Text = "Golden City: Remembrance Part III"
   },
   Stage_38790_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_38790_Name = {
     Text = "Golden City: Remembrance Part II"
@@ -7748,7 +9795,7 @@ Only her tears were cold, sticking to her face and soaking her hair.]]
     Text = "Deep Well: Remembrance Part V"
   },
   Stage_38793_Desc = {
-    Text = "The Queen and her immortal city—Isarawu.\nTwins beloved of the cosmos, gently bound by the umbilical cord of fate.\nSome say the wise Queen led her people to Isarawu, as the <Italic:Book of Revelation> depicts.\nOthers say the riverbed of Isarawu surged without cease, until it brought forth the Queen herself."
+    Text = "The Queen and her immortal city—Isarawu.\nTwins favored by the cosmos, your fates are gently entwined by the umbilical cord of destiny.\nSome say the wise Queen led her people to Isarawu, as depicted in the Book of Revelation.\nOthers claim that the riverbed of Isarawu flows endlessly, until it gave birth to the Queen."
   },
   Stage_38793_Name = {
     Text = "The Revelation: Remembrance: Part I"
@@ -8267,7 +10314,7 @@ Panic over illness left them consumed by resentment.
     Text = "Merciful Father, please forgive me. Allow me to make amends and atone for my sins."
   },
   Stage_44551_Name = {
-    Text = "Our Failing"
+    Text = "Our Mistake"
   },
   Stage_44552_Desc = {
     Text = [[
@@ -8303,34 +10350,34 @@ Tomorrow is a new day.]]
     Text = "Stop, rest, you have toiled enough. Lie down, sleep, no one has the heart to reproach you."
   },
   Stage_44557_Name = {
-    Text = "Surrender to Languor"
+    Text = "Languourous Surrender"
   },
   Stage_44558_Desc = {
     Text = "You trudge back along the path you came, only to encounter ravenous fangs."
   },
   Stage_44558_Name = {
-    Text = "Hunger Sated"
+    Text = "A Sated Hunger"
   },
   Stage_44559_Desc = {
     Text = "When you look into the mirror, is it a phantom you see, or your true desire?"
   },
   Stage_44559_Name = {
-    Text = "Purge the Sin"
+    Text = "Purifying Evil"
   },
   Stage_44560_Desc = {
     Text = "Merciful Father, please forgive me. Allow me to make amends and atone for my sins."
   },
   Stage_44560_Name = {
-    Text = "Our Failing"
+    Text = "Our Mistake"
   },
   Stage_44561_Desc = {
     Text = "Merciful Father, please forgive me. Allow me to make amends and atone for my sins."
   },
   Stage_44561_Name = {
-    Text = "Our Failing"
+    Text = "Our Mistake"
   },
   Stage_44715_Name = {
-    Text = "Benevolent Bishop Trial"
+    Text = "Bishop of Balms Trial"
   },
   Stage_45411_Name = {
     Text = "Farewell Kiss"
@@ -8558,7 +10605,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_46548_Name = {
-    Text = "Mirror's Gaze: Emerge Part VI"
+    Text = "Mirror: Emerge Part VI"
   },
   Stage_46549_Desc = {
     Text = [[
@@ -8582,7 +10629,7 @@ Yes, all the prisoners, judges, and priests here have the same face.]]
   },
   Stage_46551_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -8597,7 +10644,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_46552_Name = {
-    Text = "Mirror's Gaze: Emerge: Part I"
+    Text = "Mirror: Emerge: Part I"
   },
   Stage_46553_Desc = {
     Text = [[
@@ -8607,7 +10654,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_46553_Name = {
-    Text = "Mirror's Gaze: Emerge Part III"
+    Text = "Mirror: Emerge Part III"
   },
   Stage_46554_Desc = {
     Text = [[
@@ -8617,7 +10664,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_46554_Name = {
-    Text = "Mirror's Gaze: Emerge Part II"
+    Text = "Mirror: Emerge Part II"
   },
   Stage_46555_Desc = {
     Text = [[
@@ -8627,7 +10674,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_46555_Name = {
-    Text = "Mirror's Gaze: Emerge Part V"
+    Text = "Mirror: Emerge Part V"
   },
   Stage_46556_Desc = {
     Text = [[
@@ -8637,7 +10684,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_46556_Name = {
-    Text = "Mirror's Gaze: Emerge Part IV"
+    Text = "Mirror: Emerge Part IV"
   },
   Stage_46557_Desc = {
     Text = [[
@@ -8647,11 +10694,11 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_46557_Name = {
-    Text = "Mirror's Gaze: Emerge Part VII"
+    Text = "Mirror: Emerge Part VII"
   },
   Stage_46558_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -8660,7 +10707,7 @@ A disease known as Dissolution infected everyone, leaving her as the sole except
   },
   Stage_46559_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -8669,7 +10716,7 @@ A disease known as Dissolution infected everyone, leaving her as the sole except
   },
   Stage_46560_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -8678,7 +10725,7 @@ A disease known as Dissolution infected everyone, leaving her as the sole except
   },
   Stage_46561_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -8717,7 +10764,7 @@ Yes, all the prisoners, judges, and priests here have the same face.]]
   },
   Stage_46565_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -8736,7 +10783,7 @@ Yes, all the prisoners, judges, and priests here have the same face.]]
   },
   Stage_46567_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -8931,14 +10978,14 @@ The true opponent is never within the game.]]
   Stage_48040_Desc = {
     Text = "Ancient remains, concealed within the ruins of civilization."
   },
-  Stage_48040_Name = {Text = "Skeleton"},
+  Stage_48040_Name = {Text = "Remains"},
   Stage_48041_Desc = {
     Text = "The storm roars like a primordial beast."
   },
-  Stage_48041_Name = {Text = "Storm wall"},
+  Stage_48041_Name = {Text = "Storm Wall"},
   Stage_48042_Desc = {
     Text = [[
-Magic is merel deception.
+Magic is merely deception.
 Close your eyes to break it.]]
   },
   Stage_48042_Name = {Text = "Magic"},
@@ -8971,7 +11018,7 @@ Generations of Aram people have lived here.]]
   Stage_48048_Desc = {
     Text = "Ancient remains, concealed within the ruins of civilization."
   },
-  Stage_48048_Name = {Text = "Skeleton"},
+  Stage_48048_Name = {Text = "Remains"},
   Stage_48049_Desc = {
     Text = [[
 Pay close attention to the shadows on the other side of the board.
@@ -8980,7 +11027,7 @@ The true opponent is never within the game.]]
   Stage_48049_Name = {Text = "Rival"},
   Stage_48050_Desc = {
     Text = [[
-Magic is merel deception.
+Magic is merely deception.
 Close your eyes to break it.]]
   },
   Stage_48050_Name = {Text = "Magic"},
@@ -9058,14 +11105,12 @@ Seeds are the enduring hope passed down through countless generations.]]
   },
   Stage_48066_Name = {Text = "Wager"},
   Stage_48067_Desc = {
-    Text = [[
-The Mother Tree rises anew: her roots drink deep the Holy River's flow.
-She crowns the fallen in light, and calls their blood back to Aram's own.]]
+    Text = "The Mother Tree revives the Holy River, crowning the departed. Her bloodline will return to Aram."
   },
   Stage_48067_Name = {Text = "Return"},
   Stage_48068_Desc = {
     Text = [[
-Fire is the blazing heat of the millennium-old tree.
+Fire is the blazing heat of a millennium-old tree.
 Seeds are the enduring hope passed down through countless generations.]]
   },
   Stage_48068_Name = {Text = "Ember"},
@@ -9075,9 +11120,7 @@ Seeds are the enduring hope passed down through countless generations.]]
   },
   Stage_48069_Name = {Text = "Epilogue"},
   Stage_48070_Desc = {
-    Text = [[
-The Mother Tree rises anew: her roots drink deep the Holy River's flow.
-She crowns the fallen in light, and calls their blood back to Aram's own.]]
+    Text = "The Mother Tree revives the Holy River, crowning the departed. Her bloodline will return to Aram."
   },
   Stage_48070_Name = {Text = "Return"},
   Stage_48071_Desc = {
@@ -9106,7 +11149,7 @@ The true opponent is never within the game.]]
   Stage_48075_Name = {Text = "Rival"},
   Stage_48076_Desc = {
     Text = [[
-Magic is merel deception.
+Magic is merely deception.
 Close your eyes to break it.]]
   },
   Stage_48076_Name = {Text = "Magic"},
@@ -10351,7 +12394,7 @@ Between them lies the vast span of time, and a dream from which she has never aw
     Text = "Hope—is Lemuria's most precious poison.\nThey sing wildly and drink it deep; they savor its bitterness as though it were honey."
   },
   Stage_51763_Name = {
-    Text = "The Priestess' Ritual"
+    Text = "The Priestess's Ritual"
   },
   Stage_51764_Desc = {
     Text = "Stars, fate, gods... Before Them, fairness means nothing."
@@ -10568,7 +12611,7 @@ She waits, in that distant the Divine Realm, to be reunited with all that she ha
   },
   Stage_52022_Desc = {
     Text = [[
-Lemuria perished. The gods never cared about this land.
+Lemuria perished. Our Lord never cared about this land.
 The Divine Realm never existed.]]
   },
   Stage_52022_Name = {
@@ -10612,7 +12655,7 @@ The Divine Realm never existed.]]
   },
   Stage_52029_Desc = {
     Text = [[
-Lemuria perished. The gods never cared about this land.
+Lemuria perished. Our Lord never cared about this land.
 The Divine Realm never existed.]]
   },
   Stage_52029_Name = {
@@ -10628,7 +12671,7 @@ She waits, in that distant the Divine Realm, to be reunited with all that she ha
   },
   Stage_52031_Desc = {
     Text = [[
-Lemuria perished. The gods never cared about this land.
+Lemuria perished. Our Lord never cared about this land.
 The Divine Realm never existed.]]
   },
   Stage_52031_Name = {
@@ -10636,7 +12679,7 @@ The Divine Realm never existed.]]
   },
   Stage_52032_Desc = {
     Text = [[
-Lemuria perished. The gods never cared about this land.
+Lemuria perished. Our Lord never cared about this land.
 The Divine Realm never existed.]]
   },
   Stage_52032_Name = {
@@ -10644,7 +12687,7 @@ The Divine Realm never existed.]]
   },
   Stage_52033_Desc = {
     Text = [[
-Lemuria perished. The gods never cared about this land.
+Lemuria perished. Our Lord never cared about this land.
 The Divine Realm never existed.]]
   },
   Stage_52033_Name = {
@@ -10652,7 +12695,7 @@ The Divine Realm never existed.]]
   },
   Stage_52034_Desc = {
     Text = [[
-Lemuria perished. The gods never cared about this land.
+Lemuria perished. Our Lord never cared about this land.
 The Divine Realm never existed.]]
   },
   Stage_52034_Name = {
@@ -13371,7 +15414,7 @@ Oh, poor roses.]]
     Text = "The Garden is a puzzle, and Spring its last piece."
   },
   Stage_55392_Name = {
-    Text = "Lingering Scent"
+    Text = "Lingering Fragrance"
   },
   Stage_55393_Desc = {
     Text = "\"Let me trade you the first rose for your first poem.\""
@@ -13383,25 +15426,25 @@ No mourning. No wind.
 Only the poet's residual ink, and the death knell tolling for the garden.]]
   },
   Stage_55394_Name = {
-    Text = "Garden Dirge"
+    Text = "Garden Elegy"
   },
   Stage_55395_Desc = {
     Text = "The statue is the king's rhetoric; silence is the statue's."
   },
   Stage_55395_Name = {
-    Text = "Statuary Rhetoric"
+    Text = "Statue Rhetoric"
   },
   Stage_55396_Desc = {
     Text = "They gaze at each other across the garden.\nWithin it lie countless paths—every one that is hers, a divergence from every one that is the other's."
   },
   Stage_55396_Name = {
-    Text = "Garden of Forked Paths"
+    Text = "Garden of Forking Paths"
   },
   Stage_55397_Desc = {
     Text = "Bid farewell to bones in the first funeral, and to time in the second."
   },
   Stage_55397_Name = {
-    Text = "Belated Funeral"
+    Text = "A Belated Funeral"
   },
   Stage_55398_Desc = {
     Text = [[
@@ -13413,7 +15456,7 @@ Or so classical aesthetic theory would have it.]]
     Text = "The blossoms of Cité extend their invitation, beckoning you to join them in this dream."
   },
   Stage_55399_Name = {
-    Text = "City of Blossoms"
+    Text = "City of Flowers"
   },
   Stage_55400_Desc = {
     Text = "What people call home is nothing more than a long-standing lie."
@@ -13424,26 +15467,26 @@ Or so classical aesthetic theory would have it.]]
   },
   Stage_55401_Name = {Text = "Psalm 1843"},
   Stage_55551_Desc = {
-    Text = "This snow mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
+    Text = "This snowy mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
   },
   Stage_55551_Name = {
     Text = "Mountain's Sight: Part III"
   },
   Stage_55552_Desc = {
-    Text = "This snow mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
+    Text = "This snowy mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
   },
   Stage_55552_Name = {
     Text = "Mountain's Sight: Part II"
   },
   Stage_55553_Desc = {
-    Text = "This snow mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
+    Text = "This snowy mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
   },
   Stage_55553_Name = {
     Text = "Mountain's Sight: Part I"
   },
   Stage_55554_Desc = {
     Text = [[
-The permafrost of the snow mountain is dry and dim, extinguishing all life within it.
+The permafrost of the snowy mountain is dry and dim, extinguishing all life within it.
 Yet the will of life is never so easily broken.
 When the snow melts at last, cold drops seep into the soil.
 An indomitable seed sprouts at the summit.]]
@@ -13452,26 +15495,26 @@ An indomitable seed sprouts at the summit.]]
     Text = "Ground Broken: Part V"
   },
   Stage_55555_Desc = {
-    Text = "This snow mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
+    Text = "This snowy mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
   },
   Stage_55555_Name = {
     Text = "Mountain's Sight: Madness"
   },
   Stage_55555_StageInitStateText = {Text = "Breeding"},
   Stage_55556_Desc = {
-    Text = "This snow mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
+    Text = "This snowy mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
   },
   Stage_55556_Name = {
     Text = "Mountain's Sight: Part VI"
   },
   Stage_55557_Desc = {
-    Text = "This snow mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
+    Text = "This snowy mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
   },
   Stage_55557_Name = {
     Text = "Mountain's Sight: Part V"
   },
   Stage_55558_Desc = {
-    Text = "This snow mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
+    Text = "This snowy mountain is alive; howls reverberate through its passes—it is calling for its daughter.\nCome, come quickly.\nIs it the daughter who goes to the mother, or the mother who goes to the daughter?\nAt the summit, two hollow, empty stomachs finally meet."
   },
   Stage_55558_Name = {
     Text = "Mountain's Sight: Part IV"
@@ -13489,7 +15532,7 @@ The beasts let out a low growl, their eyes burning red.]]
   },
   Stage_55560_Desc = {
     Text = [[
-The permafrost of the snow mountain is dry and dim, extinguishing all life within it.
+The permafrost of the snowy mountain is dry and dim, extinguishing all life within it.
 Yet the will of life is never so easily broken.
 When the snow melts at last, cold drops seep into the soil.
 An indomitable seed sprouts at the summit.]]
@@ -13611,7 +15654,7 @@ She is both a first-time visitor and one returning home.]]
   },
   Stage_55576_Desc = {
     Text = [[
-The permafrost of the snow mountain is dry and dim, extinguishing all life within it.
+The permafrost of the snowy mountain is dry and dim, extinguishing all life within it.
 Yet the will of life is never so easily broken.
 When the snow melts at last, cold drops seep into the soil.
 An indomitable seed sprouts at the summit.]]
@@ -13654,7 +15697,7 @@ The beasts let out a low growl, their eyes burning red.]]
   },
   Stage_55580_Desc = {
     Text = [[
-The permafrost of the snow mountain is dry and dim, extinguishing all life within it.
+The permafrost of the snowy mountain is dry and dim, extinguishing all life within it.
 Yet the will of life is never so easily broken.
 When the snow melts at last, cold drops seep into the soil.
 An indomitable seed sprouts at the summit.]]
@@ -13686,7 +15729,7 @@ The beasts let out a low growl, their eyes burning red.]]
   },
   Stage_55583_Desc = {
     Text = [[
-The permafrost of the snow mountain is dry and dim, extinguishing all life within it.
+The permafrost of the snowy mountain is dry and dim, extinguishing all life within it.
 Yet the will of life is never so easily broken.
 When the snow melts at last, cold drops seep into the soil.
 An indomitable seed sprouts at the summit.]]
@@ -13696,7 +15739,7 @@ An indomitable seed sprouts at the summit.]]
   },
   Stage_55584_Desc = {
     Text = [[
-The permafrost of the snow mountain is dry and dim, extinguishing all life within it.
+The permafrost of the snowy mountain is dry and dim, extinguishing all life within it.
 Yet the will of life is never so easily broken.
 When the snow melts at last, cold drops seep into the soil.
 An indomitable seed sprouts at the summit.]]
@@ -13707,7 +15750,7 @@ An indomitable seed sprouts at the summit.]]
   Stage_55584_StageInitStateText = {Text = "Breeding"},
   Stage_55585_Desc = {
     Text = [[
-The permafrost of the snow mountain is dry and dim, extinguishing all life within it.
+The permafrost of the snowy mountain is dry and dim, extinguishing all life within it.
 Yet the will of life is never so easily broken.
 When the snow melts at last, cold drops seep into the soil.
 An indomitable seed sprouts at the summit.]]
@@ -15622,7 +17665,7 @@ Yes, all the prisoners, judges, and priests here have the same face.]]
   },
   Stage_58358_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -15631,7 +17674,7 @@ A disease known as Dissolution infected everyone, leaving her as the sole except
   },
   Stage_58359_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -15640,7 +17683,7 @@ A disease known as Dissolution infected everyone, leaving her as the sole except
   },
   Stage_58360_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -15649,7 +17692,7 @@ A disease known as Dissolution infected everyone, leaving her as the sole except
   },
   Stage_58361_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -15658,7 +17701,7 @@ A disease known as Dissolution infected everyone, leaving her as the sole except
   },
   Stage_58362_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -15667,7 +17710,7 @@ A disease known as Dissolution infected everyone, leaving her as the sole except
   },
   Stage_58363_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -15676,7 +17719,7 @@ A disease known as Dissolution infected everyone, leaving her as the sole except
   },
   Stage_58364_Desc = {
     Text = [[
-On December 2, AF 315, she was declared intangible.
+On December 2, A.F. 315, she was declared intangible.
 She screamed, but no one responded; she stole bread, yet was neither caught nor imprisoned.
 A disease known as Dissolution infected everyone, leaving her as the sole exception.]]
   },
@@ -15835,44 +17878,44 @@ Endlessly repeating, like the labyrinth that imprisoned the Minotaur.]]
   },
   Stage_58385_StageInitStateText = {Text = "Finale"},
   Stage_58386_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_58386_Name = {
     Text = "Fleeting Memory: Part V"
   },
   Stage_58387_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_58387_Name = {
     Text = "Fleeting Memory: Part IV"
   },
   Stage_58388_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_58388_Name = {
     Text = "Fleeting Memory: Madness"
   },
   Stage_58388_StageInitStateText = {Text = "Finale"},
   Stage_58389_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_58389_Name = {
     Text = "Fleeting Memory: Part VI"
   },
   Stage_58390_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_58390_Name = {
     Text = "Fleeting Memory: Part I"
   },
   Stage_58391_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_58391_Name = {
     Text = "Fleeting Memory: Part III"
   },
   Stage_58392_Desc = {
-    Text = "She closes her eyes and floats aimlessly in the void of the universe. \nA year, a hundred years... Finally, one day, she tells herself: \"It's alright. Let me define truth and falsehood.\"\nThe queen and her immortal city—Isarawu, thus remain suspended amidst the vast galaxy of the universe. \nShe shares Isarawu's story with me so that it may be eternally remembered."
+    Text = "She closed her eyes and drifted without purpose through the void of the cosmos.\nA year, a hundred years—until one day she told herself: \"It is alright. Let me be the one to define truth and falsehood.\"\nThe Queen and her immortal city—Isarawu—remained suspended amid the vast stars of the universe.\nShe told me the story of Isarawu, so that it might be remembered forever."
   },
   Stage_58392_Name = {
     Text = "Fleeting Memory: Part II"
@@ -15949,25 +17992,25 @@ Only her tears were cold, sticking to her face and soaking her hair.]]
     Text = "Deep Well: Part I"
   },
   Stage_58400_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_58400_Name = {
     Text = "Golden City: Part IV"
   },
   Stage_58401_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_58401_Name = {
     Text = "Golden City: Part V"
   },
   Stage_58402_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_58402_Name = {
     Text = "Golden City: Part VI"
   },
   Stage_58403_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_58403_Name = {
     Text = "Golden City: Madness"
@@ -15984,19 +18027,19 @@ She drew a deep breath and leapt from the terrace.]]
     Text = "Hidden Truth: Part VI"
   },
   Stage_58405_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_58405_Name = {
     Text = "Golden City: Part I"
   },
   Stage_58406_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_58406_Name = {
     Text = "Golden City: Part II"
   },
   Stage_58407_Desc = {
-    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible, its desires boundless.\nLike a sponge, it absorbs the endless flow of gold and swells.\nThis is my capital, the queen said. She is proud of it"
+    Text = "The Golden City—Isarawu.\nIts wealth is inexhaustible; its desires, boundless.\nLike a sponge, it drinks in the endless tide of gold and swells.\nThis is my capital, the Queen said. She was proud of it."
   },
   Stage_58407_Name = {
     Text = "Golden City: Part III"
@@ -16009,7 +18052,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_58408_Name = {
-    Text = "Mirror's Gaze: Part V"
+    Text = "Mirror: Part V"
   },
   Stage_58409_Desc = {
     Text = [[
@@ -16019,7 +18062,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_58409_Name = {
-    Text = "Mirror's Gaze: Part IV"
+    Text = "Mirror: Part IV"
   },
   Stage_58410_Desc = {
     Text = [[
@@ -16029,7 +18072,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_58410_Name = {
-    Text = "Mirror's Gaze: Madness"
+    Text = "Mirror: Madness"
   },
   Stage_58410_StageInitStateText = {Text = "Origin"},
   Stage_58411_Desc = {
@@ -16040,7 +18083,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_58411_Name = {
-    Text = "Mirror's Gaze: Part VI"
+    Text = "Mirror: Part VI"
   },
   Stage_58412_Desc = {
     Text = [[
@@ -16050,7 +18093,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_58412_Name = {
-    Text = "Mirror's Gaze: Part I"
+    Text = "Mirror: Part I"
   },
   Stage_58413_Desc = {
     Text = [[
@@ -16060,7 +18103,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_58413_Name = {
-    Text = "Mirror's Gaze: Part III"
+    Text = "Mirror: Part III"
   },
   Stage_58414_Desc = {
     Text = [[
@@ -16070,7 +18113,7 @@ Somewhere in the void, a voice intones:
 This is retribution. In life you had but one shell; in death, you are confronted with countless.]]
   },
   Stage_58414_Name = {
-    Text = "Mirror's Gaze: Part II"
+    Text = "Mirror: Part II"
   },
   Stage_58415_Desc = {
     Text = [[
@@ -16622,7 +18665,7 @@ Answer your mother's gentle summons, and return to the tranquil embrace of fate.
     Text = "\"I'll watch as you steadfastly tread this path to ruin... I'll mourn you at your funeral.\""
   },
   Stage_58976_Name = {
-    Text = "Path of Preservation"
+    Text = "Path of Continuation"
   },
   Stage_58977_Desc = {
     Text = "\"I cherish many scenes in the theater. But my favorite is the moment they hurl the most exquisite porcelain from the attic.\""
@@ -16649,9 +18692,7 @@ Amid the silent gazes of the audience, the conductor ascends to his stage.]]
 His frail body was submerged in the boiling earth.
 In that illusory dimension, he confronted the Black Pool alone.]]
   },
-  Stage_58980_Name = {
-    Text = "Broken Shell"
-  },
+  Stage_58980_Name = {Text = "Remains"},
   Stage_58981_Desc = {
     Text = [[
 A wrong note, a missing cue... any slip could doom the entire performance.
@@ -16671,7 +18712,7 @@ Lighthearted dance music, joyful banter, and a dull, monotonous work.
 Yes, take a rest during the third movement. It's safe, calm, and uneventful.]]
   },
   Stage_58983_Name = {
-    Text = "Movement III"
+    Text = "The Third Movement"
   },
   Stage_58984_Desc = {
     Text = [[
@@ -16900,7 +18941,7 @@ Face your primordial despair. Face your primordial fear.
 Stand beside each other unseen, and then conquer It.]]
   },
   Stage_59502_Name = {
-    Text = "Decisive: Primal Shade"
+    Text = "Final Battle: Primordial Shades"
   },
   Stage_59503_Desc = {
     Text = "To remember is your vow; to forget is your ritual."
@@ -16960,13 +19001,13 @@ It is the Supreme Will, the Creator of the universe, and the Ender of all things
 Wail before It. For your frail courage, for Its boundless Authorities.]]
   },
   Stage_66016_Name = {
-    Text = "Workhouse: Gaze of Sorrow"
+    Text = "Workhouse: Vision of Lament"
   },
   Stage_66016_StageInitStateText = {Text = "Origin"},
   Stage_66017_Desc = {
     Text = [[
-He is the Supreme Will, the Creator of the universe, and the Ender of all things.
-Wail before Him. For your frail courage, for His boundless authority.]]
+It is the Supreme Will, the Creator of the universe, and the Ender of all things.
+Wail before It. For your frail courage, for Its boundless Authorities.]]
   },
   Stage_66017_Name = {
     Text = "Workhouse: Vision of Lament"
@@ -16974,8 +19015,8 @@ Wail before Him. For your frail courage, for His boundless authority.]]
   Stage_66017_StageInitStateText = {Text = "Origin"},
   Stage_66018_Desc = {
     Text = [[
-He is the Supreme Will, the Creator of the universe, and the Ender of all things.
-Wail before Him. For your frail courage, for His boundless authority.]]
+It is the Supreme Will, the Creator of the universe, and the Ender of all things.
+Wail before It. For your frail courage, for Its boundless Authorities.]]
   },
   Stage_66018_Name = {
     Text = "Workhouse: Vision of Lament"
@@ -17053,8 +19094,8 @@ Rationality has never existed; only madness is your destiny.]]
   Stage_67898_Desc = {
     Text = [[
 Sing, sing of our great Creator!
-When He dreams, the living prosper.
-When He opens His eyes, all things turn to dust.]]
+When It dreams, the living prosper.
+When It opens Its eyes, all things turn to dust.]]
   },
   Stage_67898_Name = {
     Text = "Bridgeport: Vision of Heresy"
@@ -17078,7 +19119,7 @@ Through pain, you may glimpse the majesty of the Creator.]]
   Stage_67901_Desc = {
     Text = [[
 Do not worry, for fear is the most primal instinct of living beings. 
-God never troubles even a single ant. He blesses you with awakening.]]
+The Divine never troubles even a single ant. It blesses you with awakening.]]
   },
   Stage_67901_Name = {
     Text = "Wax Museum: Vision of Fear"
@@ -17090,7 +19131,7 @@ When It dreams, the living prosper.
 When It opens Its eyes, all things turn to dust.]]
   },
   Stage_67902_Name = {
-    Text = "Bridgeport: Gaze of Heresy"
+    Text = "Bridgeport: Vision of Heresy"
   },
   Stage_67902_StageInitStateText = {Text = "Origin"},
   Stage_67903_Desc = {
@@ -17108,14 +19149,14 @@ Feel the pain; feel the most primal gift of the Supreme Will.
 Through pain, you may glimpse the majesty of the Creator.]]
   },
   Stage_67904_Name = {
-    Text = "Rye: Gaze of Scathe"
+    Text = "Rye: Vision of Chills"
   },
   Stage_67904_StageInitStateText = {Text = "Origin"},
   Stage_67905_Desc = {
     Text = [[
 Sing, sing of our great Creator!
-When He dreams, the living prosper.
-When He opens His eyes, all things turn to dust.]]
+When It dreams, the living prosper.
+When It opens Its eyes, all things turn to dust.]]
   },
   Stage_67905_Name = {
     Text = "Bridgeport: Vision of Heresy"
@@ -17154,13 +19195,13 @@ There is no need to struggle. There is no need to resist. Why attempt to compreh
 Under the gaze of the Supreme Will, let us embrace the end of the dream.]]
   },
   Stage_67909_Name = {
-    Text = "Sanatorium: Gaze of Deceit"
+    Text = "Sanatorium: Vision of Enigma"
   },
   Stage_67909_StageInitStateText = {Text = "Origin"},
   Stage_67910_Desc = {
     Text = [[
 Do not worry, for fear is the most primal instinct of living beings. 
-God never troubles even a single ant. He blesses you with awakening.]]
+The Divine never troubles even a single ant. It blesses you with awakening.]]
   },
   Stage_67910_Name = {
     Text = "Wax Museum: Vision of Fear"
@@ -17172,14 +19213,14 @@ Upon the torrent of blind folly, the tower of order collapses.
 Rationality has never existed; only madness is your destiny.]]
   },
   Stage_67911_Name = {
-    Text = "Sona-Nyl: Gaze of Madness"
+    Text = "Sona-Nyl: Vision of Madness"
   },
   Stage_67911_StageInitStateText = {Text = "Origin"},
   Stage_67912_Desc = {
     Text = "That magnificent civilization, those joys and sorrows of the human world, the countless people around you who have come and went—have never existed. The dissolution of dreams shall ultimately arrive.\nForget, Keeper. Oblivion is the grandest of sufferings.\nOblivion is the remedy of supreme bliss."
   },
   Stage_67912_Name = {
-    Text = "Remouahe: Gaze of Birth"
+    Text = "Remouahe: Vision of Birth"
   },
   Stage_67912_StageInitStateText = {Text = "Origin"},
   Stage_67913_Desc = {
@@ -18881,7 +20922,9 @@ It's not the hunger in the stomach; the emptiness originates from the brain.]]
 Eyes, I dare not meet in dreams
 Within the fantastical realm of death.]]
   },
-  Stage_70930_Name = {Text = "Hollow One"},
+  Stage_70930_Name = {
+    Text = "The Hollow One"
+  },
   Stage_70931_Desc = {
     Text = [[
 Humanity decrees that there can only be a single truth.
@@ -19145,7 +21188,9 @@ She has always been the most dedicated performers.]]
 Eyes, I dare not meet in dreams
 Within the fantastical realm of death.]]
   },
-  Stage_72063_Name = {Text = "Hollow One"},
+  Stage_72063_Name = {
+    Text = "The Hollow One"
+  },
   Stage_72064_Desc = {
     Text = [[
 Humanity decrees that there can only be a single truth.
@@ -24012,7 +26057,9 @@ Diaries are always discovered during investigations.]]
   Stage_7720_Desc = {
     Text = "Chasing the alluring light within the endless darkness of night, like a moth drawn to a flame; soaring toward the flames of destiny, heedless of all else."
   },
-  Stage_7720_Name = {Text = "Pyre Moth"},
+  Stage_7720_Name = {
+    Text = "Flame-Chasing Moth"
+  },
   Stage_7721_Desc = {
     Text = "The night is eroded by undercurrents, and the stars fall silent. The crisis moon, fraught with twists and storms, quietly reflects an unknown future."
   },
@@ -24242,7 +26289,7 @@ Silent villagers, ever-watchful eyes... Beware, nothing here is as it should be.
     Text = "The void is our origin. The void is our end."
   },
   Stage_7750_Name = {
-    Text = "Whispers of the Immortal"
+    Text = "Immortal's Whisper"
   },
   Stage_7751_Desc = {
     Text = "That's right, baby. Cry all you want, and frame your pain like a masterpiece."
@@ -24757,7 +26804,7 @@ And heavy graves.]]
     Text = "Reality sows the seeds of ruin, while destiny guides the encounter."
   },
   Stage_7815_Name = {
-    Text = "Fate's Seed"
+    Text = "Seed of Fate"
   },
   Stage_7816_Desc = {
     Text = "Apostle of the Seas."
@@ -24774,7 +26821,7 @@ And heavy graves.]]
   },
   Stage_7818_Name = {Text = "No Escape"},
   Stage_7819_Desc = {
-    Text = "Traversing across the many seas—besides enemies, perhaps there may also be a glimmer of hope."
+    Text = "That which traverses the many seas includes not only enemies, but also, perhaps, a glimmer of hope."
   },
   Stage_7819_Name = {
     Text = "The Indulgent"
@@ -24782,9 +26829,7 @@ And heavy graves.]]
   Stage_7820_Desc = {
     Text = "The port at night, the simple residents, and their warm hospitality."
   },
-  Stage_7820_Name = {
-    Text = "Ambushed From All Sides"
-  },
+  Stage_7820_Name = {Text = "The Ambush"},
   Stage_7821_Desc = {
     Text = "The \"Gate\" is about to open, revealing a glimpse of the truth.\nIt's neither black nor white—truth is chromatic yet murky."
   },
@@ -25080,10 +27125,7 @@ like an eternal embrace, we rest in tranquil peace.]]
     Text = "Reality sows the seeds of ruin, while destiny guides the encounter."
   },
   Stage_7872_Name = {
-    Text = "Fate's Seed"
-  },
-  Stage_78738_Name = {
-    Text = "Tulu: Godking Trial"
+    Text = "Seed of Fate"
   },
   Stage_7873_Desc = {
     Text = [[
@@ -25104,7 +27146,7 @@ This is a premeditated reunion.]]
   },
   Stage_7875_Name = {Text = "Apostle"},
   Stage_7876_Desc = {
-    Text = "Traversing across the many seas—besides enemies, perhaps there may also be a glimmer of hope."
+    Text = "That which traverses the many seas includes not only enemies, but also, perhaps, a glimmer of hope."
   },
   Stage_7876_Name = {
     Text = "The Indulgent"
@@ -25124,9 +27166,7 @@ Having never tasted happiness, they became the worst actors of all.]]
   Stage_7878_Desc = {
     Text = "The port at night, the simple residents, and their warm hospitality."
   },
-  Stage_7878_Name = {
-    Text = "Ambushed From All Sides"
-  },
+  Stage_7878_Name = {Text = "The Ambush"},
   Stage_7879_Desc = {
     Text = [[
 Idols of unknown origin wander and shudder in the darkness.
@@ -25510,7 +27550,7 @@ It sleeps as deeply as its master.]]
     Text = "The void is our origin. The void is our end."
   },
   Stage_7934_Name = {
-    Text = "Whispers of the Immortal"
+    Text = "Immortal's Whisper"
   },
   Stage_7935_Desc = {
     Text = [[
@@ -26058,12 +28098,14 @@ Diaries are always discovered during investigations.]]
   Stage_7974_Desc = {
     Text = "Chasing the alluring light within the endless darkness of night, like a moth drawn to a flame; soaring toward the flames of destiny, heedless of all else."
   },
-  Stage_7974_Name = {Text = "Pyre Moth"},
+  Stage_7974_Name = {
+    Text = "Flame-Chasing Moth"
+  },
   Stage_7975_Desc = {
     Text = "Friendships that endured the passage of years have borne new hope."
   },
   Stage_7975_Name = {
-    Text = "Old Bonds, New"
+    Text = "Old Friends, New Friends"
   },
   Stage_7976_Desc = {
     Text = "You may tremble and struggle in the stormy winds of fate, but you will never truly drift away."
@@ -26146,7 +28188,7 @@ like an eternal embrace, we rest in tranquil peace.]]
     Text = "Three Rules"
   },
   Stage_7989_Desc = {
-    Text = "A seaside town in North Yorkshire—Scarborough.\nFeaturing towering cliffs and golden bays, it is an elegant and charming holiday destination."
+    Text = "A seaside town in North Yorkshire—Scarborough. Featuring towering cliffs and golden bays, it is an elegant and charming holiday destination."
   },
   Stage_7989_Name = {
     Text = "Scarborough Summer"
@@ -26319,7 +28361,9 @@ It leads you from one darkness into another.]]
   Stage_8018_Desc = {
     Text = "Chasing the alluring light within the endless darkness of night, like a moth drawn to a flame; soaring toward the flames of destiny, heedless of all else."
   },
-  Stage_8018_Name = {Text = "Pyre Moth"},
+  Stage_8018_Name = {
+    Text = "Flame-Chasing Moth"
+  },
   Stage_8019_Desc = {
     Text = [[
 The "Gate" has been opened. The illusion nears its end.
@@ -26457,9 +28501,7 @@ At every moment, at all times, just watching you.]]
     Text = "Gaze of the Other"
   },
   Stage_80256_Desc = {
-    Text = [[
-Memories are unreliable; for as I rummage through them, they begin to deteriorate and fade. What can be done to immortalize your presence? 
-If memories are not solid, let them be etched in life's essence.]]
+    Text = "Memory is unreliable—it deteriorates and fades as I rummage through it. What means exist to fix your image in permanence?\nIf memory cannot hold, let it be carved into life itself."
   },
   Stage_80256_Name = {
     Text = "Similar Silhouettes"
@@ -26537,7 +28579,7 @@ When the whole world is ablaze, I am willing to turn my life into a single teard
     Text = "Hello, Burning World"
   },
   Stage_80267_Desc = {
-    Text = "The hero is lonely; no human can truly reach him, and no dragon can truly understand him.\nWhether he is to slay the dragon, or to become the dragon—that is the question."
+    Text = "The hero is lonely; no human can truly reach him, and no dragon can truly understand him.\nTo slay the dragon, or to become the dragon—that is the question."
   },
   Stage_80267_Name = {
     Text = "Lone Champion"
@@ -26671,9 +28713,7 @@ They are both illusion and everything.]]
     Text = "Yesterday Again"
   },
   Stage_8042_Desc = {
-    Text = [[
-Under the desolate railway bridge, a massive, bloated monster emits strange growls.
-To reach the Rye Sanatorium, you must first cross here.]]
+    Text = "Under the desolate railway bridge, a massive, bloated monster emits strange growls. To reach the Rye Sanatorium, you must first cross here."
   },
   Stage_8042_Name = {
     Text = "The Current Will Guide You"
@@ -27160,10 +29200,7 @@ No hatred, no fear, no mercy.]]
     Text = "Aequor Legacy: Rotation Gap I"
   },
   Stage_8110_Desc = {
-    Text = [[
-Following rumors of the hellhound "Cerberus," Mythag investigators arrive at
-the outskirts of a small town called Rye near Londinium,
-looking to uncover the mystery behind the disappearances...]]
+    Text = "Following rumors of the hellhound \"Cerberus,\" Mythag investigators arrive at the outskirts of a small town called Rye near Londinium, looking to uncover the mystery behind the disappearances..."
   },
   Stage_8110_Name = {
     Text = "Think Before You Act"
@@ -27281,10 +29318,7 @@ On the empty expanse of the sea, the stars are always the most reliable light.]]
     Text = "Semaphores: Part VI"
   },
   Stage_8118_Desc = {
-    Text = [[
-Interactions with the Lady Daffodil are always transactional.
-Lady Daffodil appears and proposes a deal,
-but will the mysterious attacker accept this transaction?]]
+    Text = "Interactions with the Lady Daffodil are always transactional. Lady Daffodil appears and proposes a deal, but will the mysterious attacker accept this transaction?"
   },
   Stage_8118_Name = {Text = "Fair Trade"},
   Stage_81190_Desc = {
@@ -27393,7 +29427,7 @@ This manual records the observations and hard-won experience of those who came b
     Text = "Young navigator, you will eventually be taken into the arms of the brine, transformed into a guiding phosphorescent flame."
   },
   Stage_81204_Name = {
-    Text = "Navigator's Lament"
+    Text = "Elegy of the Coxwain"
   },
   Stage_81205_Desc = {
     Text = "Before the darkness falls, there is no light—only a darkness less dark than before.\nFor there will always be someone who raises a torch."
@@ -27967,7 +30001,7 @@ It leads you from one darkness into another.]]
     Text = "The void is our origin. The void is our end."
   },
   Stage_8163_Name = {
-    Text = "Whispers of the Immortal"
+    Text = "Immortal's Whisper"
   },
   Stage_8164_Desc = {
     Text = "Under the desolate railway bridge, a massive, bloated monster emits strange growls. To reach the Rye Sanatorium, you must first cross here."
@@ -28084,7 +30118,7 @@ Answer this summons from the void. His offspring. His puppet.]]
     Text = "Reality sows the seeds of ruin, while destiny guides the encounter."
   },
   Stage_8175_Name = {
-    Text = "Fate's Seed"
+    Text = "Seed of Fate"
   },
   Stage_81760_Desc = {
     Text = [[
@@ -28165,10 +30199,10 @@ You drag your split body, extend your Tentacles, and let out a horrifying and de
     Text = "D-Effect Zone: Wave 4: Alert I"
   },
   Stage_81787_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81787_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_81788_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -28177,10 +30211,10 @@ You drag your split body, extend your Tentacles, and let out a horrifying and de
     Text = "D-Effect Zone: Wave 2: Alert I"
   },
   Stage_81789_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81789_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_8178_Desc = {
     Text = "Humans reshape the world by their will, and are reshaped by it in turn."
@@ -28223,28 +30257,28 @@ You drag your split body, extend your Tentacles, and let out a horrifying and de
     Text = "D-Effect Zone: Wave 1: Alert I"
   },
   Stage_81796_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81796_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_81797_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81797_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_81798_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81798_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_81799_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81799_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_8179_Desc = {
     Text = "His dominion is the shell of the cosmos, and His desires know no bounds."
@@ -28253,10 +30287,10 @@ You drag your split body, extend your Tentacles, and let out a horrifying and de
     Text = "Worm's Den IV"
   },
   Stage_81800_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81800_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_81801_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -28356,6 +30390,30 @@ They move to ancient rhythms, drawn by the sound of a distant flute.]]
   Stage_81815_Name = {
     Text = "D-Effect Zone: Wave 4: Alert I"
   },
+  Stage_81816_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81816_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_81817_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81817_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_81818_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81818_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_81819_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81819_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
   Stage_8181_Desc = {
     Text = [[
 "It is the One. It is the All. It is the hope which opens the gate of Truth."
@@ -28365,6 +30423,12 @@ And heavy graves.]]
   Stage_8181_Name = {
     Text = "Phantasmal Dive III"
   },
+  Stage_81820_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81820_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
   Stage_81821_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
@@ -28372,31 +30436,31 @@ And heavy graves.]]
     Text = "D-Effect Zone: Wave 2: Alert III"
   },
   Stage_81822_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_81822_Name = {
     Text = "D-Effect Zone: Wave 5: Normal"
   },
   Stage_81823_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_81823_Name = {
     Text = "D-Effect Zone: Wave 4: Normal"
   },
   Stage_81824_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_81824_Name = {
     Text = "D-Effect Zone: Wave 3: Normal"
   },
   Stage_81825_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_81825_Name = {
     Text = "D-Effect Zone: Wave 2: Normal"
   },
   Stage_81826_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_81826_Name = {
     Text = "D-Effect Zone: Wave 1: Normal"
@@ -28444,28 +30508,28 @@ And heavy graves.]]
     Text = "D-Effect Zone: Wave 5: Alert IV"
   },
   Stage_81833_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81833_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_81834_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81834_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_81835_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81835_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_81836_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81836_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_81837_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -28474,16 +30538,16 @@ And heavy graves.]]
     Text = "D-Effect Zone: Wave 4: Alert III"
   },
   Stage_81838_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81838_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_81839_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81839_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_8183_Desc = {
     Text = "The \"Gate\" is about to open, revealing a glimpse of the truth.\nIt's neither black nor white—truth is chromatic yet murky."
@@ -28525,7 +30589,7 @@ And heavy graves.]]
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_81845_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_81846_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -28564,34 +30628,34 @@ And heavy graves.]]
     Text = "D-Effect Zone: Wave 1: Alert III"
   },
   Stage_81851_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81851_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_81852_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81852_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_81853_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81853_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_81854_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81854_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_81855_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81855_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_81856_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -28647,7 +30711,7 @@ Thus is the promise the Little Detective made to the Even Littler Detective.]]
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_81863_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_81864_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -28667,6 +30731,12 @@ Thus is the promise the Little Detective made to the Even Littler Detective.]]
   Stage_81866_Name = {
     Text = "D-Effect Zone: Wave 3: Alert I"
   },
+  Stage_81867_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81867_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
   Stage_81868_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
@@ -28677,7 +30747,7 @@ Thus is the promise the Little Detective made to the Even Littler Detective.]]
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81869_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_8186_Desc = {
     Text = [[
@@ -28691,49 +30761,61 @@ Hush... Do not look. Do not listen.]]
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81870_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_81871_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81871_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_81872_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81872_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_81873_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81873_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
+  },
+  Stage_81874_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81874_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_81875_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81875_Name = {
+    Text = "Zone 3: Threat Level SS"
   },
   Stage_81876_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81876_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_81877_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81877_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_81878_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81878_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_81879_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81879_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_8187_Desc = {
     Text = "See no evil, hear no evil, speak no evil."
@@ -28742,10 +30824,10 @@ Hush... Do not look. Do not listen.]]
     Text = "Unspoken Etiquette"
   },
   Stage_81880_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81880_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_81881_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -28807,7 +30889,7 @@ Scalpels, disappearances, and death await those who wander
 within the dense mist shrouding the Workhouse.]]
   },
   Stage_8188_Name = {
-    Text = "Who Killed Cock Robin"
+    Text = "Who killed Cock Robin"
   },
   Stage_81890_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -28816,34 +30898,58 @@ within the dense mist shrouding the Workhouse.]]
     Text = "D-Effect Zone: Wave 2: Alert III"
   },
   Stage_81891_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81891_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_81892_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81892_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_81893_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81893_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_81894_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81894_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_81895_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81895_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
+  },
+  Stage_81896_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81896_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_81897_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81897_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_81898_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81898_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_81899_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81899_Name = {
+    Text = "Zone 2: Threat Level SS"
   },
   Stage_8189_Desc = {
     Text = "The \"Hand\" lifts the curtain of night, quietly arriving into this world."
@@ -28851,59 +30957,65 @@ within the dense mist shrouding the Workhouse.]]
   Stage_8189_Name = {
     Text = "Phantasmal Dive I"
   },
+  Stage_81900_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81900_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
   Stage_81901_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81901_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_81902_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81902_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_81903_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81903_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_81904_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81904_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_81905_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81905_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_81906_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81906_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_81907_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81907_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_81908_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81908_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_81909_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81909_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_8190_Desc = {
     Text = "The \"Hand\" lifts the curtain of night, quietly arriving into this world."
@@ -28912,10 +31024,10 @@ within the dense mist shrouding the Workhouse.]]
     Text = "Phantasmal Dive II"
   },
   Stage_81910_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81910_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_81911_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -29025,41 +31137,71 @@ within the dense mist shrouding the Workhouse.]]
   Stage_81927_Name = {
     Text = "D-Effect Zone: Wave 2: Alert I"
   },
+  Stage_81928_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81928_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_81929_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81929_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
   Stage_8192_Desc = {
     Text = "The \"Hand\" lifts the curtain of night, quietly arriving into this world."
   },
   Stage_8192_Name = {
     Text = "Phantasmal Dive IV"
   },
+  Stage_81930_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81930_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_81931_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81931_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_81932_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81932_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
   Stage_81933_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81933_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_81934_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81934_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_81935_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81935_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_81936_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81936_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_81937_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81937_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_81938_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -29080,19 +31222,19 @@ within the dense mist shrouding the Workhouse.]]
     Text = "Phantasmal Dive IV"
   },
   Stage_81940_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81940_Name = {
     Text = "D-Effect Zone: Wave 2: Hard"
   },
   Stage_81941_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81941_Name = {
     Text = "D-Effect Zone: Wave 3: Hard"
   },
   Stage_81942_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81942_Name = {
     Text = "D-Effect Zone: Wave 1: Hard"
@@ -29104,7 +31246,7 @@ within the dense mist shrouding the Workhouse.]]
     Text = "D-Effect Zone: Wave 1: Alert V"
   },
   Stage_81944_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_81944_Name = {
     Text = "D-Effect Zone: Wave 4: Hard"
@@ -29121,6 +31263,24 @@ within the dense mist shrouding the Workhouse.]]
   Stage_81946_Name = {
     Text = "D-Effect Zone: Wave 5: Alert V"
   },
+  Stage_81947_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81947_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_81948_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81948_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_81949_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81949_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
   Stage_8194_Desc = {
     Text = "The \"Hand\" lifts the curtain of night, quietly arriving into this world."
   },
@@ -29132,6 +31292,12 @@ within the dense mist shrouding the Workhouse.]]
   },
   Stage_81950_Name = {
     Text = "D-Effect Zone: Wave 1: Alert V"
+  },
+  Stage_81951_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81951_Name = {
+    Text = "Zone 5: Threat Level SS"
   },
   Stage_81952_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -29145,11 +31311,41 @@ within the dense mist shrouding the Workhouse.]]
   Stage_81953_Name = {
     Text = "D-Effect Zone: Wave 2: Alert V"
   },
+  Stage_81954_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81954_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_81955_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81955_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_81956_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81956_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_81957_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81957_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_81958_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_81958_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
   Stage_81959_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81959_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_8195_Desc = {
     Text = "The \"Hand\" lifts the curtain of night, quietly arriving into this world."
@@ -29158,58 +31354,58 @@ within the dense mist shrouding the Workhouse.]]
     Text = "Phantasmal Dive VII"
   },
   Stage_81960_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81960_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_81961_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81961_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_81962_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81962_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_81963_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81963_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_81964_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_81964_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_81965_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_81965_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_81966_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_81966_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_81967_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_81967_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_81968_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_81968_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_81969_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -29248,34 +31444,34 @@ within the dense mist shrouding the Workhouse.]]
     Text = "D-Effect Zone: Wave 5: Alert I"
   },
   Stage_81974_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81974_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_81975_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81975_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_81976_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81976_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_81977_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81977_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_81978_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_81978_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_81979_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -29410,10 +31606,10 @@ within the dense mist shrouding the Workhouse.]]
     Text = "D-Effect Zone: Wave 5: Alert IV"
   },
   Stage_81999_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_81999_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_8199_Desc = {
     Text = [[
@@ -29425,64 +31621,64 @@ Having never tasted happiness, they became the worst actors of all.]]
     Text = "Sculpted Secrets IV"
   },
   Stage_82000_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82000_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
-  },
-  Stage_82001_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82001_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
-  },
-  Stage_82002_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82002_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
-  },
-  Stage_82003_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82003_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
-  },
-  Stage_82004_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82004_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
-  },
-  Stage_82005_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82005_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
-  },
-  Stage_82006_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82006_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
-  },
-  Stage_82007_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82007_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
-  },
-  Stage_82008_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82008_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
-  },
-  Stage_82009_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
+  Stage_82000_Name = {
+    Text = "Zone 3: Threat Level A"
+  },
+  Stage_82001_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+  },
+  Stage_82001_Name = {
+    Text = "Zone 2: Threat Level A"
+  },
+  Stage_82002_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+  },
+  Stage_82002_Name = {
+    Text = "Zone 5: Threat Level A"
+  },
+  Stage_82003_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+  },
+  Stage_82003_Name = {
+    Text = "Zone 4: Threat Level A"
+  },
+  Stage_82004_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+  },
+  Stage_82004_Name = {
+    Text = "Zone 4: Threat Level A"
+  },
+  Stage_82005_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+  },
+  Stage_82005_Name = {
+    Text = "Zone 5: Threat Level A"
+  },
+  Stage_82006_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+  },
+  Stage_82006_Name = {
+    Text = "Zone 1: Threat Level A"
+  },
+  Stage_82007_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+  },
+  Stage_82007_Name = {
+    Text = "Zone 2: Threat Level A"
+  },
+  Stage_82008_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+  },
+  Stage_82008_Name = {
+    Text = "Zone 3: Threat Level A"
+  },
+  Stage_82009_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
   Stage_82009_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_8200_Desc = {
     Text = "Here lies buried a university, shattered and scarred, drained of all strength\nOnce, it courageously offered a faint glimmer of hope for the survival of humanity\nAs for its fate—you can see it before you now."
@@ -29491,64 +31687,64 @@ Having never tasted happiness, they became the worst actors of all.]]
     Text = "Phantasmal Dive III"
   },
   Stage_82010_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82010_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82011_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82011_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82012_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82012_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82013_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82013_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82014_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82014_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82015_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82015_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82016_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82016_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82017_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82017_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82018_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82018_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82019_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82019_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_8201_Desc = {
     Text = "Here lies buried a university, shattered and scarred, drained of all strength\nOnce, it courageously offered a faint glimmer of hope for the survival of humanity\nAs for its fate—you can see it before you now."
@@ -29557,46 +31753,46 @@ Having never tasted happiness, they became the worst actors of all.]]
     Text = "Phantasmal Dive II"
   },
   Stage_82020_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82020_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82021_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82021_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82022_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82022_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82023_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82023_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82024_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82024_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82025_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82025_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82026_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82026_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82027_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -29647,22 +31843,22 @@ Having never tasted happiness, they became the worst actors of all.]]
     Text = "D-Effect Zone: Wave 2: Alert I"
   },
   Stage_82034_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82034_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82035_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82035_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82036_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82036_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82037_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -29700,7 +31896,7 @@ They move to ancient rhythms, drawn by the sound of a distant flute.]]
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82041_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82042_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -29763,58 +31959,58 @@ They move to ancient rhythms, drawn by the sound of a distant flute.]]
     Text = "D-Effect Zone: Wave 1: Alert IV"
   },
   Stage_82051_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82051_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82052_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82052_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82053_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82053_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82054_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82054_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82055_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82055_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82056_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82056_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82057_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82057_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82058_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82058_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82059_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82059_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_8205_Desc = {
     Text = "Here lies buried a university, shattered and scarred, drained of all strength\nOnce, it courageously offered a faint glimmer of hope for the survival of humanity\nAs for its fate—you can see it before you now."
@@ -29823,37 +32019,37 @@ They move to ancient rhythms, drawn by the sound of a distant flute.]]
     Text = "Phantasmal Dive VI"
   },
   Stage_82060_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82060_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82061_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82061_Name = {
     Text = "D-Effect Zone: Wave 5: Nightmare"
   },
   Stage_82062_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82062_Name = {
     Text = "D-Effect Zone: Wave 4: Nightmare"
   },
   Stage_82063_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82063_Name = {
     Text = "D-Effect Zone: Wave 1: Nightmare"
   },
   Stage_82064_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82064_Name = {
     Text = "D-Effect Zone: Wave 3: Nightmare"
   },
   Stage_82065_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82065_Name = {
     Text = "D-Effect Zone: Wave 2: Nightmare"
@@ -29931,22 +32127,22 @@ They move to ancient rhythms, drawn by the sound of a distant flute.]]
     Text = "D-Effect Zone: Wave 3: Alert V"
   },
   Stage_82077_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82077_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82078_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82078_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82079_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82079_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_8207_Desc = {
     Text = "Here lies buried a university, shattered and scarred, drained of all strength\nOnce, it courageously offered a faint glimmer of hope for the survival of humanity\nAs for its fate—you can see it before you now."
@@ -29973,46 +32169,46 @@ They move to ancient rhythms, drawn by the sound of a distant flute.]]
     Text = "D-Effect Zone: Wave 5: Alert II"
   },
   Stage_82083_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82083_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82084_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82084_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82085_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82085_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82086_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82086_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82087_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82087_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82088_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82088_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82089_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82089_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_8208_Desc = {
     Text = [[
@@ -30052,71 +32248,131 @@ This is a premeditated reunion.]]
   Stage_82094_Name = {
     Text = "D-Effect Zone: Wave 5: Alert III"
   },
+  Stage_82095_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82095_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_82096_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82096_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_82097_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82097_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_82098_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82098_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_82099_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82099_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
   Stage_82100_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82100_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82101_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82101_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82102_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82102_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82103_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82103_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82104_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82104_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82105_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82105_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82106_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82106_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82107_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82107_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82108_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82108_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82109_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82109_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82110_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82110_Name = {
     Text = "D-Effect Zone: Wave 2: Alert V"
+  },
+  Stage_82111_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82111_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_82112_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82112_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_82113_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82113_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_82114_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82114_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_82115_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82115_Name = {
+    Text = "Zone 4: Threat Level SS"
   },
   Stage_82116_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -30149,34 +32405,34 @@ This is a premeditated reunion.]]
     Text = "D-Effect Zone: Wave 3: Alert I"
   },
   Stage_82121_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82121_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82122_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82122_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82123_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82123_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82124_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82124_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82125_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82125_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82126_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -30247,28 +32503,28 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert V"
   },
   Stage_82136_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82136_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82137_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82137_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82138_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82138_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82139_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82139_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_8213_Desc = {
     Text = [[
@@ -30279,58 +32535,64 @@ Hush... Do not look. Do not listen.]]
     Text = "Ultra Journey: Rotation Gap IV"
   },
   Stage_82140_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82140_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82141_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82141_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82142_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82142_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82143_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82143_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82144_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82144_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82145_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82145_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82146_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82146_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82147_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82147_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
+  },
+  Stage_82148_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82148_Name = {
+    Text = "Zone 5: Threat Level SS"
   },
   Stage_82149_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82149_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_8214_Desc = {
     Text = [[
@@ -30340,11 +32602,29 @@ Hush... Do not look. Do not listen.]]
   Stage_8214_Name = {
     Text = "Ultra Journey: Rotation Gap IV"
   },
+  Stage_82150_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82150_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_82151_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82151_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_82152_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82152_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
   Stage_82153_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82153_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82154_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -30376,6 +32656,12 @@ Hush... Do not look. Do not listen.]]
   Stage_82158_Name = {
     Text = "D-Effect Zone: Wave 5: Alert V"
   },
+  Stage_82159_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82159_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
   Stage_8215_Desc = {
     Text = [[
 The "Gate" has been opened. The illusion nears its end.
@@ -30383,6 +32669,30 @@ Hush... Do not look. Do not listen.]]
   },
   Stage_8215_Name = {
     Text = "Ultra Journey: Rotation Gap III"
+  },
+  Stage_82160_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82160_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_82161_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82161_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_82162_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82162_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_82163_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82163_Name = {
+    Text = "Zone 4: Threat Level SS"
   },
   Stage_82164_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -30483,10 +32793,10 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 3: Alert III"
   },
   Stage_82179_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82179_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_8217_Desc = {
     Text = [[
@@ -30497,55 +32807,55 @@ Hush... Do not look. Do not listen.]]
     Text = "Ultra Journey: Rotation Gap III"
   },
   Stage_82180_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82180_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82181_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82181_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82182_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82182_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82183_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82183_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82184_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82184_Name = {
     Text = "D-Effect Zone: Wave 1: Madness"
   },
   Stage_82185_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82185_Name = {
     Text = "D-Effect Zone: Wave 2: Madness"
   },
   Stage_82186_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82186_Name = {
     Text = "D-Effect Zone: Wave 3: Madness"
   },
   Stage_82187_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82187_Name = {
     Text = "D-Effect Zone: Wave 4: Madness"
   },
   Stage_82188_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82188_Name = {
     Text = "D-Effect Zone: Wave 5: Madness"
@@ -30658,6 +32968,36 @@ Hush... Do not look. Do not listen.]]
   Stage_82206_Name = {
     Text = "D-Effect Zone: Wave 5: Alert IV"
   },
+  Stage_82207_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82207_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_82208_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82208_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_82209_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82209_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_82210_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82210_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_82211_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82211_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
   Stage_82212_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
@@ -30689,40 +33029,40 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert III"
   },
   Stage_82217_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82217_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
-  },
-  Stage_82218_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82218_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
-  },
-  Stage_82219_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82219_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
-  },
-  Stage_82220_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82220_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
-  },
-  Stage_82221_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
-  },
-  Stage_82221_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
-  },
-  Stage_82222_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
+  Stage_82217_Name = {
+    Text = "Zone 1: Threat Level A"
+  },
+  Stage_82218_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+  },
+  Stage_82218_Name = {
+    Text = "Zone 2: Threat Level A"
+  },
+  Stage_82219_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+  },
+  Stage_82219_Name = {
+    Text = "Zone 3: Threat Level A"
+  },
+  Stage_82220_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+  },
+  Stage_82220_Name = {
+    Text = "Zone 4: Threat Level A"
+  },
+  Stage_82221_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+  },
+  Stage_82221_Name = {
+    Text = "Zone 5: Threat Level A"
+  },
+  Stage_82222_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
   Stage_82222_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82223_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -30755,88 +33095,88 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 2: Alert II"
   },
   Stage_82228_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82228_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82229_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82229_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82230_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82230_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82231_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82231_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82232_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82232_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82233_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82233_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82234_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82234_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82235_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82235_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82236_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82236_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82237_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82237_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82238_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82238_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82239_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82239_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82240_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82240_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82241_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82241_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82242_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -30932,61 +33272,61 @@ Hush... Do not look. Do not listen.]]
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82257_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82258_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82258_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82259_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82259_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82260_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82260_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82261_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82261_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82262_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82262_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82263_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82263_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82264_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82264_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82265_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82265_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82266_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82266_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82267_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -31019,46 +33359,46 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 5: Alert IV"
   },
   Stage_82272_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82272_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82273_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82273_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82274_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82274_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82275_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82275_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82276_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82276_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82277_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82277_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82278_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82278_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82279_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -31067,22 +33407,22 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert IV"
   },
   Stage_82280_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82280_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82281_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82281_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82282_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82282_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82283_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -31127,10 +33467,10 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 2: Alert IV"
   },
   Stage_82290_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82290_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82291_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -31157,10 +33497,10 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 1: Alert V"
   },
   Stage_82295_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82295_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82296_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -31204,35 +33544,65 @@ Hush... Do not look. Do not listen.]]
   Stage_82302_Name = {
     Text = "D-Effect Zone: Wave 1: Alert II"
   },
+  Stage_82303_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82303_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_82304_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82304_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_82305_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82305_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_82306_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82306_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_82307_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82307_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
   Stage_82308_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82308_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82309_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82309_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82310_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82310_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82311_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82311_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82312_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82312_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82313_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -31276,6 +33646,12 @@ Hush... Do not look. Do not listen.]]
   Stage_82324_Name = {
     Text = "D-Effect Zone: Wave 1: Alert III"
   },
+  Stage_82325_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82325_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
   Stage_82326_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
@@ -31307,70 +33683,70 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 2: Alert V"
   },
   Stage_82331_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82331_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82332_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82332_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82333_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82333_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82334_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82334_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82335_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82335_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82336_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82336_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82337_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82337_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82338_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82338_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82339_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82339_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82340_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82340_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82341_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82341_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82342_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -31402,65 +33778,95 @@ Hush... Do not look. Do not listen.]]
   Stage_82346_Name = {
     Text = "D-Effect Zone: Wave 5: Alert V"
   },
+  Stage_82347_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82347_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_82348_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82348_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_82349_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82349_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_82350_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82350_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_82351_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82351_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
   Stage_82352_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82352_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82353_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82353_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82354_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82354_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82355_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82355_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82356_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82356_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82357_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82357_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82358_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82358_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82359_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82359_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82360_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82360_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82361_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82361_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82362_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -31528,11 +33934,23 @@ Hush... Do not look. Do not listen.]]
   Stage_82372_Name = {
     Text = "D-Effect Zone: Wave 2: Alert III"
   },
+  Stage_82373_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82373_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
   Stage_82374_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82374_Name = {
     Text = "D-Effect Zone: Wave 1: Alert III"
+  },
+  Stage_82375_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82375_Name = {
+    Text = "Zone 1: Threat Level SS"
   },
   Stage_82376_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -31606,23 +34024,53 @@ Hush... Do not look. Do not listen.]]
   Stage_82387_Name = {
     Text = "D-Effect Zone: Wave 4: Alert II"
   },
+  Stage_82388_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82388_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_82389_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82389_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_82390_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82390_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_82391_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82391_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_82392_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82392_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
   Stage_82393_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82393_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82394_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82394_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82395_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82395_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82396_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -31631,16 +34079,16 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 2: Alert II"
   },
   Stage_82397_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82397_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82398_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82398_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82399_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -31694,31 +34142,31 @@ Hush... Do not look. Do not listen.]]
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82407_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82408_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82408_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82409_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82409_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82410_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82410_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82411_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82411_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82412_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -31799,16 +34247,16 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 3: Alert I"
   },
   Stage_82425_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82425_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82426_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82426_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82427_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -31841,52 +34289,52 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 5: Alert I"
   },
   Stage_82432_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82432_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82433_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82433_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82434_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82434_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82435_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82435_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82436_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82436_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82437_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82437_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82438_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82438_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82439_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82439_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82440_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -31955,34 +34403,34 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 1: Alert IV"
   },
   Stage_82451_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82451_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82452_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82452_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82453_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82453_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82454_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82454_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82455_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82455_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82456_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -32015,52 +34463,52 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert I"
   },
   Stage_82461_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82461_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82462_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82462_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82463_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82463_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82464_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82464_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82465_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82465_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82466_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82466_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82467_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82467_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82468_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82468_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82469_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -32096,61 +34544,61 @@ Hush... Do not look. Do not listen.]]
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82474_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82475_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82475_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82476_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82476_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82477_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82477_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82478_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82478_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82479_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82479_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82480_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82480_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82481_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82481_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82482_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82482_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82483_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82483_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82484_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -32213,34 +34661,34 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 2: Alert II"
   },
   Stage_82494_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82494_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82495_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82495_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82496_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82496_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82497_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82497_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82498_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82498_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82499_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -32282,55 +34730,61 @@ Hush... Do not look. Do not listen.]]
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82505_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82506_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82506_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82507_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82507_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82508_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82508_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82509_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82509_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82510_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82510_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82511_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82511_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82512_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82512_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82513_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82513_Name = {
     Text = "D-Effect Zone: Wave 4: Alert I"
+  },
+  Stage_82514_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82514_Name = {
+    Text = "Zone 2: Threat Level SS"
   },
   Stage_82515_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -32343,6 +34797,36 @@ Hush... Do not look. Do not listen.]]
   },
   Stage_82516_Name = {
     Text = "D-Effect Zone: Wave 3: Alert I"
+  },
+  Stage_82517_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82517_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_82518_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82518_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_82519_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82519_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_82520_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82520_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_82521_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82521_Name = {
+    Text = "Zone 4: Threat Level SS"
   },
   Stage_82522_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -32429,34 +34913,34 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 3: Alert IV"
   },
   Stage_82536_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82536_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82537_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82537_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82538_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82538_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82539_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82539_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82540_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82540_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82541_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -32464,41 +34948,59 @@ Hush... Do not look. Do not listen.]]
   Stage_82541_Name = {
     Text = "D-Effect Zone: Wave 5: Alert II"
   },
+  Stage_82542_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82542_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
   Stage_82543_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82543_Name = {
     Text = "D-Effect Zone: Wave 1: Alert II"
   },
-  Stage_82546_Desc = {
+  Stage_82544_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82544_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_82545_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82545_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_82546_Desc = {
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82546_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82547_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82547_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82548_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82548_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82549_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82549_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82550_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82550_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82551_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -32579,64 +35081,94 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert III"
   },
   Stage_82564_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82564_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82565_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82565_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82566_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82566_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82567_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82567_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82568_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82568_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82569_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82569_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82570_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82570_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82571_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82571_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82572_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82572_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82573_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82573_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
+  },
+  Stage_82574_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82574_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_82575_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82575_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_82576_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82576_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_82577_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82577_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_82578_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82578_Name = {
+    Text = "Zone 1: Threat Level SS"
   },
   Stage_82579_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -32648,37 +35180,37 @@ Hush... Do not look. Do not listen.]]
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82580_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82581_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82581_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82582_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82582_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82583_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82583_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82584_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82584_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82585_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82585_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82586_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -32687,22 +35219,22 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 5: Alert III"
   },
   Stage_82587_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82587_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82588_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82588_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82589_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82589_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82590_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -32786,31 +35318,31 @@ Hush... Do not look. Do not listen.]]
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82603_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82604_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82604_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82605_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82605_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82606_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82606_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82607_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82607_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82608_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -32843,22 +35375,22 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 5: Alert V"
   },
   Stage_82613_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82613_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82614_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82614_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82615_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82615_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82616_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -32867,10 +35399,10 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 5: Alert I"
   },
   Stage_82617_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82617_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82618_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -32879,16 +35411,16 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 3: Alert I"
   },
   Stage_82619_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82619_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82620_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82620_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82621_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -32921,10 +35453,10 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert II"
   },
   Stage_82626_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82626_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82627_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -32957,16 +35489,16 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 1: Alert V"
   },
   Stage_82632_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82632_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82633_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82633_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82634_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -32975,40 +35507,40 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 1: Alert III"
   },
   Stage_82635_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82635_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82636_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82636_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82637_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82637_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82638_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82638_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82639_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82639_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82640_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82640_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82641_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -33017,220 +35549,220 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert IV"
   },
   Stage_82642_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82642_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82643_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82643_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82644_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82644_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82645_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82645_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82646_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82646_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82647_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82647_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82648_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82648_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82649_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82649_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82650_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82650_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82651_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82651_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82652_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82652_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82653_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82653_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82654_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82654_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82655_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82655_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82656_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82656_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82657_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82657_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82658_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82658_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82659_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82659_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82660_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82660_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82661_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82661_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82662_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82662_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82663_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82663_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82664_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82664_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82665_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82665_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82666_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82666_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82667_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82667_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82668_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82668_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82669_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82669_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82670_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82670_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82671_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82671_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82672_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82672_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82673_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82673_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82674_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82674_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82675_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82675_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82676_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82676_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82677_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82677_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82678_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -33353,34 +35885,64 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert IV"
   },
   Stage_82698_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82698_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82699_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82699_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82700_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82700_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82701_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82701_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82702_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82702_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
+  },
+  Stage_82703_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82703_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_82704_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82704_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_82705_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82705_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_82706_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82706_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_82707_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_82707_Name = {
+    Text = "Zone 5: Threat Level SS"
   },
   Stage_82708_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -33412,11 +35974,35 @@ Hush... Do not look. Do not listen.]]
   Stage_82712_Name = {
     Text = "D-Effect Zone: Wave 2: Alert IV"
   },
+  Stage_82713_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82713_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_82714_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82714_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
   Stage_82715_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82715_Name = {
     Text = "D-Effect Zone: Wave 5: Alert I"
+  },
+  Stage_82716_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82716_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_82717_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82717_Name = {
+    Text = "Zone 4: Threat Level SS"
   },
   Stage_82718_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -33425,16 +36011,28 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 1: Alert I"
   },
   Stage_82719_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82719_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
+  },
+  Stage_82720_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82720_Name = {
+    Text = "Zone 5: Threat Level SS"
   },
   Stage_82721_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82721_Name = {
     Text = "D-Effect Zone: Wave 4: Alert II"
+  },
+  Stage_82722_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82722_Name = {
+    Text = "Zone 1: Threat Level SS"
   },
   Stage_82723_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -33448,107 +36046,137 @@ Hush... Do not look. Do not listen.]]
   Stage_82724_Name = {
     Text = "D-Effect Zone: Wave 2: Alert II"
   },
+  Stage_82725_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82725_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_82726_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82726_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_82727_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82727_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_82728_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82728_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_82729_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82729_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
   Stage_82730_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82730_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82731_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82731_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82732_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82732_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82733_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82733_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82734_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82734_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82735_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82735_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82736_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82736_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82737_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82737_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82738_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82738_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82739_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82739_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82740_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82740_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82741_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82741_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82742_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82742_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82743_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82743_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82744_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82744_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82745_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82745_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82746_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82746_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82747_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -33590,31 +36218,31 @@ Hush... Do not look. Do not listen.]]
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82753_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82754_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82754_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82755_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82755_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82756_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82756_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82757_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82757_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82758_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -33689,64 +36317,82 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 1: Alert III"
   },
   Stage_82770_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82770_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82771_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82771_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82772_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82772_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82773_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82773_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82774_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82774_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82775_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82775_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82776_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82776_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
+  },
+  Stage_82777_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82777_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_82778_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82778_Name = {
+    Text = "Zone 5: Threat Level SS"
   },
   Stage_82779_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82779_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
+  },
+  Stage_82780_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82780_Name = {
+    Text = "Zone 3: Threat Level SS"
   },
   Stage_82781_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82781_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82782_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82782_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82783_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -33767,7 +36413,7 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 3: Alert V"
   },
   Stage_82786_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82786_Name = {
     Text = "D-Effect Zone: Wave 5: Hard"
@@ -33803,34 +36449,34 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 5: Alert III"
   },
   Stage_82792_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82792_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82793_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82793_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82794_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82794_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82795_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82795_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82796_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82796_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82797_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -33857,10 +36503,10 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert V"
   },
   Stage_82801_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82801_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82802_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -33875,10 +36521,10 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 5: Alert IV"
   },
   Stage_82804_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82804_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82805_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -33929,64 +36575,64 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 3: Normal"
   },
   Stage_82813_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82813_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82814_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82814_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82815_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82815_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82816_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82816_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82817_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82817_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82818_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82818_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82819_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82819_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82820_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82820_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82821_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82821_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82822_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82822_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82823_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -34019,10 +36665,10 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 3: Alert IV"
   },
   Stage_82828_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82828_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82829_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -34148,25 +36794,25 @@ Hush... Do not look. Do not listen.]]
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82849_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82850_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82850_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82851_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82851_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82852_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
   },
   Stage_82852_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82853_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -34186,107 +36832,113 @@ Hush... Do not look. Do not listen.]]
   Stage_82855_Name = {
     Text = "D-Effect Zone: Wave 4: Alert V"
   },
+  Stage_82856_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82856_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
   Stage_82857_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82857_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82858_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82858_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82859_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82859_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82860_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82860_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82861_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82861_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82862_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82862_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82863_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82863_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82864_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82864_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_82865_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82865_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_82866_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82866_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_82867_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82867_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_82868_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_82868_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_82869_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82869_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82870_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82870_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82871_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82871_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82872_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82872_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82873_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82873_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82874_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -34319,46 +36971,76 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert II"
   },
   Stage_82879_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82879_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82880_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82880_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82881_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82881_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82882_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82882_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82883_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82883_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
+  },
+  Stage_82884_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82884_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_82885_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82885_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_82886_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82886_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_82887_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82887_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_82888_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82888_Name = {
+    Text = "Zone 1: Threat Level SS"
   },
   Stage_82889_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82889_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82890_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82890_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82891_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -34367,10 +37049,10 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 1: Alert IV"
   },
   Stage_82892_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82892_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82893_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -34472,13 +37154,13 @@ Hush... Do not look. Do not listen.]]
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82909_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82910_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82910_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82911_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -34514,13 +37196,13 @@ Hush... Do not look. Do not listen.]]
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82916_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82917_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82917_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82918_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -34559,10 +37241,10 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert IV"
   },
   Stage_82924_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82924_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82925_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -34601,22 +37283,22 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 3: Alert IV"
   },
   Stage_82931_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82931_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_82932_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82932_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82933_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82933_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82934_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -34625,16 +37307,16 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 2: Alert IV"
   },
   Stage_82935_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82935_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82936_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82936_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_82937_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -34703,94 +37385,94 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 2: Alert I"
   },
   Stage_82948_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82948_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82949_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82949_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82950_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82950_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82951_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82951_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82952_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82952_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82953_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82953_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82954_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82954_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82955_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82955_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82956_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82956_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82957_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82957_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82958_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82958_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82959_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82959_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82960_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82960_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_82961_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82961_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82962_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82962_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82963_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -34811,34 +37493,34 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 3: Alert V"
   },
   Stage_82966_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82966_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_82967_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82967_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_82968_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82968_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_82969_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82969_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_82970_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_82970_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_82971_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -34889,58 +37571,70 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 1: Alert I"
   },
   Stage_82979_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82979_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_82980_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82980_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_82981_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82981_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_82982_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82982_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_82983_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82983_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_82984_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_82984_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_82985_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82985_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
+  },
+  Stage_82986_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82986_Name = {
+    Text = "Zone 2: Threat Level SS"
   },
   Stage_82987_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82987_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_82988_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_82988_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
+  },
+  Stage_82989_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_82989_Name = {
+    Text = "Zone 1: Threat Level SS"
   },
   Stage_82990_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -35063,34 +37757,34 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 2: Alert III"
   },
   Stage_83010_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83010_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_83011_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83011_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_83012_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83012_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_83013_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83013_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_83014_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83014_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_83015_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -35123,34 +37817,34 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert V"
   },
   Stage_83020_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83020_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_83021_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83021_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_83022_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83022_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_83023_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83023_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_83024_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83024_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_83025_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -35162,97 +37856,127 @@ Hush... Do not look. Do not listen.]]
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83026_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_83027_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83027_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_83028_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83028_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_83029_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83029_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_83030_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83030_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_83031_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83031_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_83032_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83032_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_83033_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83033_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_83034_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83034_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_83035_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83035_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_83036_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83036_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
+  },
+  Stage_83037_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83037_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_83038_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83038_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_83039_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83039_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_83040_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83040_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_83041_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83041_Name = {
+    Text = "Zone 5: Threat Level SS"
   },
   Stage_83042_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83042_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_83043_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83043_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_83044_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83044_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_83045_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83045_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_83046_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83046_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_83047_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -35285,34 +38009,34 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 3: Alert V"
   },
   Stage_83052_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83052_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_83053_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83053_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_83054_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83054_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_83055_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83055_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_83056_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83056_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_83057_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -35345,34 +38069,34 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 1: Alert II"
   },
   Stage_83062_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83062_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_83063_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83063_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_83064_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83064_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_83065_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83065_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_83066_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83066_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_83067_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -35405,34 +38129,34 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 3: Alert V"
   },
   Stage_83072_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83072_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_83073_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83073_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_83074_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83074_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_83075_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83075_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_83076_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83076_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_83077_Desc = {
     Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
@@ -35483,34 +38207,64 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 2: Alert V"
   },
   Stage_83085_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83085_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_83086_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83086_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_83087_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83087_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_83088_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83088_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_83089_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83089_Name = {
     Text = "D-Effect Zone: Wave 5: Alert V"
+  },
+  Stage_83090_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83090_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_83091_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83091_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_83092_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83092_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_83093_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83093_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_83094_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83094_Name = {
+    Text = "Zone 1: Threat Level SS"
   },
   Stage_83095_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -35552,61 +38306,61 @@ Hush... Do not look. Do not listen.]]
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83101_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_83102_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83102_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_83103_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83103_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_83104_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83104_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_83105_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83105_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_83106_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83106_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_83107_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83107_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_83108_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83108_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_83109_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83109_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
   },
   Stage_83110_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83110_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_83111_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
@@ -35639,106 +38393,166 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 1: Alert V"
   },
   Stage_83116_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83116_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
+  },
+  Stage_83117_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83117_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_83118_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83118_Name = {
+    Text = "Zone 4: Threat Level SS"
   },
   Stage_83119_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83119_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
+  },
+  Stage_83120_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83120_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_83121_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83121_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_83122_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83122_Name = {
+    Text = "Zone 2: Threat Level SS"
   },
   Stage_83123_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83123_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_83124_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83124_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_83125_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83125_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_83126_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83126_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_83127_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83127_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_83128_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83128_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_83129_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83129_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_83130_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83130_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_83131_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83131_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_83132_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83132_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_83133_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83133_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_83134_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83134_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_83135_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83135_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_83136_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83136_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_83137_Desc = {
     Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83137_Name = {
     Text = "D-Effect Zone: Wave 5: Alert V"
+  },
+  Stage_83138_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_83138_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_83139_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_83139_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_83140_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_83140_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_83141_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_83141_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_83142_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_83142_Name = {
+    Text = "Zone 5: Threat Level SS"
   },
   Stage_83143_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -35771,34 +38585,64 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 1: Alert IV"
   },
   Stage_83148_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83148_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_83149_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83149_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_83150_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83150_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_83151_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83151_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_83152_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83152_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
+  },
+  Stage_83153_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83153_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_83154_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83154_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_83155_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83155_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_83156_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83156_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_83157_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83157_Name = {
+    Text = "Zone 2: Threat Level SS"
   },
   Stage_83158_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -35831,10 +38675,10 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert III"
   },
   Stage_83163_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83163_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_83164_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -35873,34 +38717,34 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 5: Alert V"
   },
   Stage_83170_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83170_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_83171_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83171_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_83172_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83172_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_83173_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83173_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_83174_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83174_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_83175_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -35939,64 +38783,64 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 1: Alert I"
   },
   Stage_83186_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83186_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_83187_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83187_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
   },
   Stage_83188_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83188_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_83189_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83189_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_83190_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83190_Name = {
-    Text = "D-Effect Zone: Wave 1: Normal"
+    Text = "Zone 1: Threat Level C"
   },
   Stage_83191_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83191_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_83192_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83192_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_83193_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83193_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_83194_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83194_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_83195_Desc = {
-    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
   },
   Stage_83195_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_83196_Desc = {
     Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
@@ -36029,10 +38873,40 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 5: Alert V"
   },
   Stage_83201_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83201_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
+  },
+  Stage_83202_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_83202_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_83203_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_83203_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_83204_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_83204_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_83205_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_83205_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_83206_Desc = {
+    Text = "From out of the abyss emerges darkness; intruders writhe amidst heart-seizing terror before being devoured by the darkness."
+  },
+  Stage_83206_Name = {
+    Text = "Zone 4: Threat Level SS"
   },
   Stage_83207_Desc = {
     Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
@@ -36071,34 +38945,34 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 4: Alert IV"
   },
   Stage_83213_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83213_Name = {
-    Text = "D-Effect Zone: Wave 1: Hard"
+    Text = "Zone 1: Threat Level B"
   },
   Stage_83214_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83214_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_83215_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83215_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_83216_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83216_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_83217_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83217_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_83218_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
@@ -36161,112 +39035,172 @@ Hush... Do not look. Do not listen.]]
     Text = "D-Effect Zone: Wave 3: Alert II"
   },
   Stage_83228_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83228_Name = {
-    Text = "D-Effect Zone: Wave 2: Nightmare"
+    Text = "Zone 2: Threat Level A"
   },
   Stage_83229_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83229_Name = {
-    Text = "D-Effect Zone: Wave 3: Nightmare"
+    Text = "Zone 3: Threat Level A"
   },
   Stage_83230_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83230_Name = {
-    Text = "D-Effect Zone: Wave 1: Nightmare"
+    Text = "Zone 1: Threat Level A"
   },
   Stage_83231_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83231_Name = {
-    Text = "D-Effect Zone: Wave 4: Nightmare"
+    Text = "Zone 4: Threat Level A"
   },
   Stage_83232_Desc = {
-    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+    Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83232_Name = {
-    Text = "D-Effect Zone: Wave 5: Nightmare"
+    Text = "Zone 5: Threat Level A"
+  },
+  Stage_83233_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83233_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_83234_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83234_Name = {
+    Text = "Zone 4: Threat Level SS"
+  },
+  Stage_83235_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83235_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_83236_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83236_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_83237_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83237_Name = {
+    Text = "Zone 1: Threat Level SS"
   },
   Stage_83238_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83238_Name = {
-    Text = "D-Effect Zone: Wave 5: Madness"
+    Text = "Zone 5: Threat Level S"
   },
   Stage_83239_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83239_Name = {
-    Text = "D-Effect Zone: Wave 4: Madness"
+    Text = "Zone 4: Threat Level S"
   },
   Stage_83240_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83240_Name = {
-    Text = "D-Effect Zone: Wave 1: Madness"
+    Text = "Zone 1: Threat Level S"
   },
   Stage_83241_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83241_Name = {
-    Text = "D-Effect Zone: Wave 3: Madness"
+    Text = "Zone 3: Threat Level S"
   },
   Stage_83242_Desc = {
     Text = "That unseen disaster revives, swallowing the past and present of this material world into the depths of the abyss."
   },
   Stage_83242_Name = {
-    Text = "D-Effect Zone: Wave 2: Madness"
+    Text = "Zone 2: Threat Level S"
   },
   Stage_83243_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83243_Name = {
-    Text = "D-Effect Zone: Wave 3: Normal"
+    Text = "Zone 3: Threat Level C"
   },
   Stage_83244_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83244_Name = {
-    Text = "D-Effect Zone: Wave 2: Normal"
+    Text = "Zone 2: Threat Level C"
   },
   Stage_83245_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83245_Name = {
-    Text = "D-Effect Zone: Wave 2: Hard"
+    Text = "Zone 2: Threat Level B"
   },
   Stage_83246_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83246_Name = {
-    Text = "D-Effect Zone: Wave 3: Hard"
+    Text = "Zone 3: Threat Level B"
   },
   Stage_83247_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83247_Name = {
-    Text = "D-Effect Zone: Wave 4: Hard"
+    Text = "Zone 4: Threat Level B"
   },
   Stage_83248_Desc = {
-    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
   },
   Stage_83248_Name = {
-    Text = "D-Effect Zone: Wave 5: Hard"
+    Text = "Zone 5: Threat Level B"
   },
   Stage_83249_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83249_Name = {
-    Text = "D-Effect Zone: Wave 5: Normal"
+    Text = "Zone 5: Threat Level C"
   },
   Stage_83250_Desc = {
-    Text = "The Black Tide surges past the warning line; even the slightest ripples signal a perilous threat capable of devouring the careless."
+    Text = "The vortex of the Black Tide churns; perilous omens abound within the Domain as the profound darkness transforms into a cage for the wayfarers."
   },
   Stage_83250_Name = {
-    Text = "D-Effect Zone: Wave 4: Normal"
+    Text = "Zone 4: Threat Level C"
+  },
+  Stage_83251_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83251_Name = {
+    Text = "Zone 3: Threat Level SS"
+  },
+  Stage_83252_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83252_Name = {
+    Text = "Zone 2: Threat Level SS"
+  },
+  Stage_83253_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83253_Name = {
+    Text = "Zone 1: Threat Level SS"
+  },
+  Stage_83254_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83254_Name = {
+    Text = "Zone 5: Threat Level SS"
+  },
+  Stage_83255_Desc = {
+    Text = "The ancient Calamity now awakens—crossing through the boundary into the present world, it sets ablaze the boundless sea of corruption."
+  },
+  Stage_83255_Name = {
+    Text = "Zone 4: Threat Level SS"
   },
   Stage_88880_Desc = {
     Text = [[
@@ -36414,9 +39348,7 @@ At that time you pointed to the book, like deep stars spread over blue velvet cl
     Text = "Dreams of Yesterday: Madness"
   },
   Stage_88899_Desc = {
-    Text = [[
-He was born foolish and dull, constrained by simple life, blind and stubborn.
-But who says the foolish cannot forge a new path? All imprisonment is merely an unhatched storm; even if he knows nothing, he will still bravely fly toward the unknown sky with his wings.]]
+    Text = "He was born simple and dull, constrained by a mundane life, blind and stubborn. But who says the simple-minded cannot forge a new path? Every prison is merely a storm waiting to hatch—even knowing nothing, he will still spread his wings and fly bravely toward the unknown sky."
   },
   Stage_88899_Name = {
     Text = "The Fool: Part I"
@@ -36434,7 +39366,7 @@ The path you walked, I will move forward for you, all the rusted fences will col
     Text = "He deftly sheds his shackles and runs without stopping toward the outside of the cage. He knows every turn, every hidden sentry—he has spent far too long preparing for this. After all, it is not his first escape."
   },
   Stage_88901_Name = {
-    Text = "Young Runaways"
+    Text = "Young Runaways"
   },
   Stage_88902_Desc = {
     Text = [[
@@ -36449,7 +39381,7 @@ If freedom must be purchased with death, he will offer his life without a moment
     Text = "A bird can be caged. A free heart cannot."
   },
   Stage_88903_Name = {
-    Text = "Heart of a Fledgling"
+    Text = "Heart of a Fledgling"
   },
   Stage_88904_Desc = {
     Text = [[
@@ -36616,7 +39548,7 @@ Shadow, shadow, come back home...]]
     Text = "The desert is composed of scorching heat, aridity, wind and grit, endless dunes, agile reptiles, cacti—and a beauty with skin like honey."
   },
   Stage_88924_Name = {
-    Text = "Sand and Honey"
+    Text = "Sand and Honey"
   },
   Stage_88925_Desc = {
     Text = [[
@@ -36688,7 +39620,7 @@ The path you walked, I will move forward for you, all the rusted fences will col
     Text = "That single tear, slowly falling, crystalline like pure ice flowers."
   },
   Stage_89731_Name = {
-    Text = "A Drop of Tear"
+    Text = "A Drop of Tear"
   },
   Stage_89732_Desc = {
     Text = "Run, Hide, Track, Tug—the Hunter has raised the dark barrel of the gun."
@@ -36829,7 +39761,7 @@ A memory of a commoner: the story of an ordinary family, a negligible footnote.
 To the King of Necrovia, they should not, and will not, be any different.]]
   },
   Stage_90686_Name = {
-    Text = "Inconsequencial Footnote"
+    Text = "Inconsequential Footnote"
   },
   Stage_90687_Desc = {
     Text = [[
@@ -37179,7 +40111,7 @@ It was true then, and it is true now.]]
   Stage_94837_Desc = {
     Text = "If I could freeze this joy, I would make that memory last forever."
   },
-  Stage_94837_Name = {Text = "One Photo"},
+  Stage_94837_Name = {Text = "A Photo"},
   Stage_94841_Desc = {
     Text = [[
 Seaside. The go-to place for vacations!
@@ -38791,7 +41723,7 @@ Ah, beauty is everything that is fleeting and fragmented.]]
   Stage_97809_Desc = {
     Text = "If I could freeze this joy, I would make that memory last forever."
   },
-  Stage_97809_Name = {Text = "One Photo"},
+  Stage_97809_Name = {Text = "A Photo"},
   Stage_97810_Desc = {
     Text = [[
 The words of beauty often arise from pain.
@@ -39108,7 +42040,7 @@ Because you are the only Keeper.]]
     Text = "Those fallen petals are like a vivid red fire."
   },
   Stage_97908_Name = {
-    Text = "The Petal Falls"
+    Text = "When the Petals Fall"
   },
   Stage_97909_Desc = {
     Text = "If fate had not been cruel, would they have lived as their ideal forms originally intended."

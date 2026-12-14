@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Eco Avançado>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "Jogue para fazer todos os inimigos perderem [Arg1] pontos de <PowerIconKeywords:Força> temporária"
+    Text = "Ao disparar, inflige [Arg1] de <ExhaustionIconKeywords:Redução de força> Temp. a todos os inimigos."
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:Esgotamento>"
@@ -153,7 +153,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Fraqueza>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "Jogue para fazer todos os inimigos perderem [Arg1] pontos de <PowerIconKeywords:Força> temporária"
+    Text = "Ao disparar, inflige [Arg1] de <ExhaustionIconKeywords:Redução de força> Temp. a todos os inimigos."
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:Esgotamento Avançado>"
@@ -243,37 +243,37 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Gestação>"
   },
   EnchantConfig_59530_Desc = {
-    Text = "Jogue e então descarte todas as outras cartas, exceto por este despertador, ganhando 5 cartas aleatórias que não são despertadores; isso só tem efeito uma vez por batalha."
+    Text = "Após jogar, descarte todas as cartas na mão que não sejam deste Corpo Desperto. Ganhe 5 Cartas que não sejam de comando. Tem efeito uma vez por batalha."
   },
   EnchantConfig_59530_Name = {
     Text = "<OrangeQuality:Alegria>"
   },
   EnchantConfig_59531_Desc = {
-    Text = "Jogue e então compre 2 cartas, o custo de suas aritméticas reduz o custo real para cartas de impressão; isso só tem efeito uma vez por batalha."
+    Text = "O consumo de poder da carta de oração aumenta em +1. Ao jogar, compre 3 cartas, reduzindo seu consumo de poder igual ao da carta de oração; nesta batalha, as orações não terão efeito"
   },
   EnchantConfig_59531_Name = {
     Text = "<OrangeQuality:Sabedoria>"
   },
   EnchantConfig_59532_Desc = {
-    Text = "Ao jogar, ganhe 3 cópias base <RetainIconKeywords:Retain> e <DepleteIconKeywords:Exhaust>, efetivo apenas uma vez por batalha."
+    Text = "Após jogar, ganhe 3 Cópias Base com <RetainIconKeywords:Preservar> e <DepleteIconKeywords:Exausto> anexados. Tem efeito uma vez por batalha."
   },
   EnchantConfig_59532_Name = {
     Text = "<OrangeQuality:Princípio da Reprodução>"
   },
   EnchantConfig_67415_Desc = {
-    Text = "Jogue e então descarte todas as outras cartas, exceto por este despertador, ganhando 5 cartas aleatórias que não são despertadores; isso só tem efeito uma vez por batalha."
+    Text = "Após jogar, descarte todas as cartas na mão que não sejam deste Corpo Desperto. Ganhe 5 Cartas que não sejam de comando. Tem efeito uma vez por batalha."
   },
   EnchantConfig_67415_Name = {
-    Text = "<RedQuality:Adv. Lex Volis>"
+    Text = "<RedQuality:Princípios do Prazer Avançado>"
   },
   EnchantConfig_67416_Desc = {
-    Text = "Jogue e então compre 4 cartas, o custo de suas aritméticas reduz o custo real para cartas de impressão; isso só tem efeito uma vez por batalha."
+    Text = "O consumo de poder da carta de oração aumenta em +1. Ao jogar, compre 5 cartas, reduzindo seu consumo de poder igual ao da carta de oração; nesta batalha, as orações não terão efeito"
   },
   EnchantConfig_67416_Name = {
-    Text = "<RedQuality:Adv. Lex Nous>"
+    Text = "<RedQuality:Princípio do Conhecimento Avançado>"
   },
   EnchantConfig_67417_Desc = {
-    Text = "Ao jogar, ganhe 3 custo aritmética -1 e adicione <RetainIconKeywords:Retain> e <DepleteIconKeywords:Exhaust> cópias base, efetivo apenas uma vez por batalha."
+    Text = "Ao Disparar, ganhe 3 Consumo de potência de cálculo –1 e anexe <RetainIconKeywords:Preservar> e <DepleteIconKeywords:Exausto> como cópias base, eficaz apenas uma vez por batalha."
   },
   EnchantConfig_67417_Name = {
     Text = "<RedQuality::Teoria da alta reprodução>"

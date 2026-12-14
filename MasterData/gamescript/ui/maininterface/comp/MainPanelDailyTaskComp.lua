@@ -68,15 +68,12 @@ end
 function MainPanelDailyTaskComp:_GetDailyTaskText()
   local info = self:_GetCurShowInfo()
   if not info then
-    do return LT.Text end
-    return LT.Text, "ActivityTaskTotalFinished"
+    return LT.Text("ActivityTaskTotalFinished")
   end
   if info.tid == DataCenter.taskData.dailyTaskTid then
-    do return LT.Text end
-    return LT.Text, "ActivityTaskDailyTitle"
+    return LT.Text("ActivityTaskDailyTitle")
   end
-  do return LT.Text end
-  return LT.Text, "ActivityTaskWeeklyTitle"
+  return LT.Text("ActivityTaskWeeklyTitle")
 end
 
 function MainPanelDailyTaskComp:_GetDailyTextProgress()
@@ -85,13 +82,11 @@ function MainPanelDailyTaskComp:_GetDailyTextProgress()
     return ""
   end
   if info.tid == DataCenter.taskData.dailyTaskTid then
-    do return string.format, "%d/%d", info.count, TaskDataUtils.GetTaskProgressLimit(info.tid) end
-    return string.format, "%d/%d", info.count, TaskDataUtils.GetTaskProgressLimit(info.tid)
+    return string.format("%d/%d", info.count, TaskDataUtils.GetTaskProgressLimit(info.tid))
   end
   if info.score then
     local weekWinNum = DailyChallengeController.Instance:GetWeekWinNum()
-    do return string.format, "%d/%d", (math.min(weekWinNum, info.score)) end
-    return string.format, "%d/%d", math.min(weekWinNum, info.score), info.score, info.score
+    return string.format("%d/%d", math.min(weekWinNum, info.score), info.score)
   end
 end
 

@@ -60,8 +60,7 @@ function M.async_call(type, params, chunk, cb, opts)
   end
   local CJSON = require("ejoysdk_lua.ejoysdk_cjson")
   local json_str = CJSON.encode(params)
-  do return _ejoysdk.async_call, M.JAVA_CALL_STATIC_CLASS, type, id, json_str end
-  return _ejoysdk.async_call, M.JAVA_CALL_STATIC_CLASS, type, id, json_str, chunk
+  return _ejoysdk.async_call(M.JAVA_CALL_STATIC_CLASS, type, id, json_str, chunk)
 end
 
 function M.async_call_lua_module()
@@ -95,8 +94,7 @@ function M.invoke(type, params, chunk)
   chunk = chunk or ""
   local CJSON = require("ejoysdk_lua.ejoysdk_cjson")
   local json_str = CJSON.encode(params)
-  do return _ejoysdk.invoke, M.JAVA_CALL_STATIC_CLASS, type, json_str end
-  return _ejoysdk.invoke, M.JAVA_CALL_STATIC_CLASS, type, json_str, chunk
+  return _ejoysdk.invoke(M.JAVA_CALL_STATIC_CLASS, type, json_str, chunk)
 end
 
 function M.register_async_cb(type, cb)
@@ -144,8 +142,7 @@ do
 end
 
 function _FileCompat.process_exists(path)
-  do return LUA_FILE.exists end
-  return LUA_FILE.exists, path
+  return LUA_FILE.exists(path)
 end
 
 function _FileCompat.process_remove(file_path)
@@ -177,8 +174,7 @@ function _FileCompat.process_batch_remove(list, cb)
 end
 
 function _FileCompat.process_rename(src_fullpath, dst_fullpath)
-  do return LUA_FILE.rename, src_fullpath end
-  return LUA_FILE.rename, src_fullpath, dst_fullpath
+  return LUA_FILE.rename(src_fullpath, dst_fullpath)
 end
 
 function _FileCompat.process_batch_rename(map, cb)
@@ -205,8 +201,7 @@ function _FileCompat.process_batch_copy(map, cb, opts)
 end
 
 function _FileCompat.process_md5(file_path)
-  do return LUA_FILE.md5 end
-  return LUA_FILE.md5, file_path
+  return LUA_FILE.md5(file_path)
 end
 
 function _FileCompat.process_batch_md5(file_list, cb)
@@ -253,8 +248,7 @@ function _FileCompat.writefile(filename, filedata, append, is_b64)
   end
   local path = string.format("%s/%s", tmp_path, filename)
   _ejoysdk.log("writefile path = " .. tostring(path))
-  do return _FileCompat.writefile_fullpath, path, filedata, append end
-  return _FileCompat.writefile_fullpath, path, filedata, append, is_b64
+  return _FileCompat.writefile_fullpath(path, filedata, append, is_b64)
 end
 
 function _FileCompat.writefile_fullpath(full_path, filedata, append, is_b64)
@@ -304,14 +298,12 @@ end
 
 function _FileCompat.readfile_fullpath(path)
   _ejoysdk.log("readfile fullpath = " .. tostring(path))
-  do return _ejoysdk.lread end
-  return _ejoysdk.lread, path, tostring(path), path
+  return _ejoysdk.lread(path)
 end
 
 function _FileCompat.readfile(filename, from_bundle)
   if from_bundle then
-    do return _ejoysdk.lread end
-    return _ejoysdk.lread, filename, nil, nil, nil, nil
+    return _ejoysdk.lread(filename)
   end
   local tmp_path = _FileCompat.get_ext_file_dir()
   if "" == tmp_path or nil == tmp_path then
@@ -320,15 +312,13 @@ function _FileCompat.readfile(filename, from_bundle)
   end
   local path = string.format("%s/%s", tmp_path, filename)
   _ejoysdk.log("readfile path = " .. tostring(path))
-  do return _ejoysdk.lread end
-  return _ejoysdk.lread, path, tostring(path), path
+  return _ejoysdk.lread(path)
 end
 
 _FileCompat.sep = "/"
 
 function _FileCompat.join(path)
-  do return table.concat, path end
-  return table.concat, path, _FileCompat.sep
+  return table.concat(path, _FileCompat.sep)
 end
 
 function _FileCompat.dirname(path)
@@ -593,13 +583,7 @@ function HTTP.submit_download_list(list, file_ext, opts, submit_cb, single_cb, s
     list_data = list
     _ejoysdk.log("submit_download_list use list cnt:" .. tostring(submit_cnt))
   end
-  do return M.async_call, "submit_download_list", {
-    list = list_data,
-    file = file_path,
-    file_ext = file_ext,
-    opts = opts
-  }, "" end
-  return M.async_call, "submit_download_list", {
+  return M.async_call("submit_download_list", {
     list = list_data,
     file = file_path,
     file_ext = file_ext,
@@ -613,7 +597,7 @@ function HTTP.submit_download_list(list, file_ext, opts, submit_cb, single_cb, s
     if submit_cb then
       submit_cb(resp.ret, code, msg)
     end
-  end
+  end)
 end
 
 function HTTP.update_download_priority(task_id_priority_map, cb)
@@ -825,21 +809,18 @@ M.WebView = WebView
 
 function WebView.open(url, injection, option, on_js_callback, on_close_callback)
   local EWB = require("ejoysdk_lua.ejoysdk_webview_manager")
-  do return EWB.add_webview, url, injection, option, on_js_callback end
-  return EWB.add_webview, url, injection, option, on_js_callback, on_close_callback
+  return EWB.add_webview(url, injection, option, on_js_callback, on_close_callback)
 end
 
 function WebView.close()
   local IVK_WEBVIEW_CLOSE = "WEBVIEW_CLOSE"
-  do return M.invoke end
-  return M.invoke, IVK_WEBVIEW_CLOSE
+  return M.invoke(IVK_WEBVIEW_CLOSE)
 end
 
 function WebView.remove_cache(url)
   require("ejoysdk_lua.ejoysdk_web").webview_remove_cache_callback(url)
   local IVK_WEBVIEW_REMOVE_CACHE = "WEBVIEW_REMOVE_CACHE"
-  do return M.invoke, IVK_WEBVIEW_REMOVE_CACHE end
-  return M.invoke, IVK_WEBVIEW_REMOVE_CACHE, {url = url}
+  return M.invoke(IVK_WEBVIEW_REMOVE_CACHE, {url = url})
 end
 
 function WebView.capture(callback)
@@ -849,18 +830,16 @@ end
 
 function WebView.callback_js(js_cb_id, message, ext)
   local IVK_WEBVIEW_CALLBACK_JS = "WEBVIEW_CALLBACK_JS"
-  do return M.invoke, IVK_WEBVIEW_CALLBACK_JS end
-  return M.invoke, IVK_WEBVIEW_CALLBACK_JS, {
+  return M.invoke(IVK_WEBVIEW_CALLBACK_JS, {
     cb_id = js_cb_id,
     message = message,
     ext = ext
-  }
+  })
 end
 
 function WebView.call_js(script, ext)
   local IVK_WEBVIEW_CALL_JS = "WEBVIEW_CALL_JS"
-  do return M.invoke, IVK_WEBVIEW_CALL_JS end
-  return M.invoke, IVK_WEBVIEW_CALL_JS, {script = script, ext = ext}
+  return M.invoke(IVK_WEBVIEW_CALL_JS, {script = script, ext = ext})
 end
 
 function WebView.is_opened()
@@ -890,29 +869,25 @@ end
 function WebView.show(params)
   params = params or {}
   local ACT_WEBVIEW_SHOW = "show"
-  do return M.invoke, IVK_WEBVIEW_OPERATOR end
-  return M.invoke, IVK_WEBVIEW_OPERATOR, {type = ACT_WEBVIEW_SHOW, data = params}
+  return M.invoke(IVK_WEBVIEW_OPERATOR, {type = ACT_WEBVIEW_SHOW, data = params})
 end
 
 function WebView.hide(params)
   params = params or {}
   local ACT_WEBVIEW_HIDE = "hide"
-  do return M.invoke, IVK_WEBVIEW_OPERATOR end
-  return M.invoke, IVK_WEBVIEW_OPERATOR, {type = ACT_WEBVIEW_HIDE, data = params}
+  return M.invoke(IVK_WEBVIEW_OPERATOR, {type = ACT_WEBVIEW_HIDE, data = params})
 end
 
 function WebView.remove_hide_cache(params)
   params = params or {}
   local ACT_WEBVIEW_REMOVE_HIDE_CACHE = "remove_hide_cache"
-  do return M.invoke, IVK_WEBVIEW_OPERATOR end
-  return M.invoke, IVK_WEBVIEW_OPERATOR, {type = ACT_WEBVIEW_REMOVE_HIDE_CACHE, data = params}
+  return M.invoke(IVK_WEBVIEW_OPERATOR, {type = ACT_WEBVIEW_REMOVE_HIDE_CACHE, data = params})
 end
 
 function WebView.prepare(_params)
   _params = _params or {}
   local ACT_WEBVIEW_PREPARE = "prepare"
-  do return M.invoke, IVK_WEBVIEW_OPERATOR end
-  return M.invoke, IVK_WEBVIEW_OPERATOR, {type = ACT_WEBVIEW_PREPARE, data = _params}
+  return M.invoke(IVK_WEBVIEW_OPERATOR, {type = ACT_WEBVIEW_PREPARE, data = _params})
 end
 
 function WebView.update_toolbar(toolbar_config)
@@ -991,10 +966,9 @@ function M.get_last_openurl_data()
   local last_openurl_data = M.sync_call(IVK_GET_LAST_OPENURL_DATA, {})
   if last_openurl_data and last_openurl_data.value and next(last_openurl_data.value) then
     local UTILS = require("ejoysdk_lua.ejoysdk_utils")
-    do return UTILS.deepcopy end
-    return UTILS.deepcopy, {
+    return UTILS.deepcopy({
       last_openurl_data.value
-    }, last_openurl_data.value
+    })
   else
     return {}
   end
@@ -1176,17 +1150,15 @@ M.Toast = Toast
 function Toast.show(message, option)
   option = option or {}
   local IVK_TOAST_OPEN = "TOAST_OPEN"
-  do return M.invoke, IVK_TOAST_OPEN end
-  return M.invoke, IVK_TOAST_OPEN, {message = message, option = option}
+  return M.invoke(IVK_TOAST_OPEN, {message = message, option = option})
 end
 
 function Toast.hide()
   local IVK_TOAST_OPEN = "TOAST_OPEN"
-  do return M.invoke, IVK_TOAST_OPEN end
-  return M.invoke, IVK_TOAST_OPEN, {
+  return M.invoke(IVK_TOAST_OPEN, {
     message = "",
     option = {}
-  }, {}
+  })
 end
 
 local Loading = {}
@@ -1199,19 +1171,16 @@ function Loading.show(option, cb)
     M.async_call(IVK_LOADING_SHOW, {option = option}, nil, cb)
     return
   end
-  do return M.invoke, IVK_LOADING_SHOW end
-  return M.invoke, IVK_LOADING_SHOW, {option = option}, nil, cb
+  return M.invoke(IVK_LOADING_SHOW, {option = option})
 end
 
 function Loading.dismiss()
   local IVK_LOADING_DISMISS = "LOADING_DISMISS"
-  do return M.invoke, IVK_LOADING_DISMISS end
-  return M.invoke, IVK_LOADING_DISMISS, {}
+  return M.invoke(IVK_LOADING_DISMISS, {})
 end
 
 function Loading.is_support_custom()
-  do return M.is_support_function end
-  return M.is_support_function, ECC.NATIVE_SUPPORT_FUNCTION_NAMES.CUSTOM_LOADING
+  return M.is_support_function(ECC.NATIVE_SUPPORT_FUNCTION_NAMES.CUSTOM_LOADING)
 end
 
 local device_static_info_list
@@ -1225,8 +1194,7 @@ local function get_device_info_list()
 end
 
 function M.get_device_info_list()
-  do return end
-  return get_device_info_list, nil
+  return get_device_info_list()
 end
 
 local Sysinfo = {}
@@ -1276,8 +1244,7 @@ function Sysinfo.get_device_system()
 end
 
 function Sysinfo.get_device_system_version()
-  do return end
-  return Sysinfo.os_version, nil
+  return Sysinfo.os_version()
 end
 
 function Sysinfo.get_device_type()
@@ -1677,8 +1644,7 @@ function Sysinfo.sysinfo_ios_app_on_mac()
 end
 
 function Sysinfo.idfa()
-  do return end
-  return M.Sysinfo.utdid, nil
+  return M.Sysinfo.utdid()
 end
 
 function Sysinfo.device_with_android_id()
@@ -1693,8 +1659,7 @@ end
 
 function Sysinfo.screen()
   local IVK_SYSINFO_SCREEN = "SYSINFO_SCREEN"
-  do return M.sync_call end
-  return M.sync_call, IVK_SYSINFO_SCREEN
+  return M.sync_call(IVK_SYSINFO_SCREEN)
 end
 
 function Sysinfo.cpu_usage(cb)
@@ -1714,14 +1679,12 @@ end
 
 function Sysinfo.cpu_monitor_enable()
   local IVK_SYSINFO_CPU_MONITOR_ENABLE = "SYSINFO_CPU_MONITOR_ENABLE"
-  do return M.sync_call end
-  return M.sync_call, IVK_SYSINFO_CPU_MONITOR_ENABLE
+  return M.sync_call(IVK_SYSINFO_CPU_MONITOR_ENABLE)
 end
 
 function Sysinfo.memory()
   local IVK_SYSINFO_MEMORY = "SYSINFO_MEMORY"
-  do return M.sync_call end
-  return M.sync_call, IVK_SYSINFO_MEMORY
+  return M.sync_call(IVK_SYSINFO_MEMORY)
 end
 
 function Sysinfo.memory_info()
@@ -1820,8 +1783,7 @@ end
 
 function Sysinfo.storage()
   local IVK_SYSINFO_STORAGE = "SYSINFO_STORAGE"
-  do return M.sync_call end
-  return M.sync_call, IVK_SYSINFO_STORAGE
+  return M.sync_call(IVK_SYSINFO_STORAGE)
 end
 
 function Sysinfo.async_storage(cb)
@@ -1830,8 +1792,7 @@ end
 
 function Sysinfo.get_storage_info()
   local IVK_GET_STORAGE_INFO = "GET_STORAGE_INFO"
-  do return M.sync_call end
-  return M.sync_call, IVK_GET_STORAGE_INFO
+  return M.sync_call(IVK_GET_STORAGE_INFO)
 end
 
 function Sysinfo.async_get_storage_info(cb)
@@ -1840,8 +1801,7 @@ end
 
 function Sysinfo.opengl()
   local IVK_SYSINFO_OPENGL = "SYSINFO_OPENGL"
-  do return M.sync_call end
-  return M.sync_call, IVK_SYSINFO_OPENGL
+  return M.sync_call(IVK_SYSINFO_OPENGL)
 end
 
 function Sysinfo.open_url(url)
@@ -1852,8 +1812,7 @@ function Sysinfo.open_url(url)
     ALIGAMES.common_call("launch_or_download_app", {scheme_url = url}, nil)
     return
   end
-  do return M.invoke, IVK_SYSINFO_OPEN_URL end
-  return M.invoke, IVK_SYSINFO_OPEN_URL, {url = url}, {scheme_url = url}, nil
+  return M.invoke(IVK_SYSINFO_OPEN_URL, {url = url})
 end
 
 function Sysinfo.can_open_url(url)
@@ -1870,8 +1829,7 @@ end
 
 function Sysinfo.battery()
   local IVK_SYSINFO_BATTERY = "SYSINFO_BATTERY"
-  do return M.sync_call, IVK_SYSINFO_BATTERY end
-  return M.sync_call, IVK_SYSINFO_BATTERY, {}
+  return M.sync_call(IVK_SYSINFO_BATTERY, {})
 end
 
 function Sysinfo.battery_v2(cb)
@@ -1891,20 +1849,17 @@ end
 
 function Sysinfo.launch_battery()
   local IVK_SYSINFO_LAUNCH_BATTERY = "SYSINFO_LAUNCH_BATTERY"
-  do return M.sync_call, IVK_SYSINFO_LAUNCH_BATTERY end
-  return M.sync_call, IVK_SYSINFO_LAUNCH_BATTERY, {}
+  return M.sync_call(IVK_SYSINFO_LAUNCH_BATTERY, {})
 end
 
 function Sysinfo.wifi()
   local IVK_SYSINFO_WIFI_INFO = "SYSINFO_WIFI_INFO"
-  do return M.sync_call, IVK_SYSINFO_WIFI_INFO end
-  return M.sync_call, IVK_SYSINFO_WIFI_INFO, {}
+  return M.sync_call(IVK_SYSINFO_WIFI_INFO, {})
 end
 
 function Sysinfo.mobile_info()
   local IVK_SYSINFO_MOBILE_INFO = "SYSINFO_MOBILE_INFO"
-  do return M.sync_call, IVK_SYSINFO_MOBILE_INFO end
-  return M.sync_call, IVK_SYSINFO_MOBILE_INFO, {}
+  return M.sync_call(IVK_SYSINFO_MOBILE_INFO, {})
 end
 
 function Sysinfo.mobile_info_async(cb)
@@ -2086,8 +2041,7 @@ end
 
 function Sysinfo.launch_time()
   local IVK_SYSINFO_LAUNCH_TIME = "SYSINFO_LAUNCH_TIME"
-  do return M.sync_call, IVK_SYSINFO_LAUNCH_TIME end
-  return M.sync_call, IVK_SYSINFO_LAUNCH_TIME, {}
+  return M.sync_call(IVK_SYSINFO_LAUNCH_TIME, {})
 end
 
 function Sysinfo.launch_time_async(_cb)
@@ -2120,8 +2074,7 @@ function Sysinfo.stop_listen_audio_mute()
 end
 
 function Sysinfo.is_audio_mute_listen_open()
-  do return M.sync_call end
-  return M.sync_call, "IS_AUDIO_MUTE_LISTEN_OPEN"
+  return M.sync_call("IS_AUDIO_MUTE_LISTEN_OPEN")
 end
 
 function Sysinfo.get_screen_refresh_rate(cb)
@@ -2608,8 +2561,7 @@ end
 
 function Permission.get_requested_permissions()
   local IVK_GET_REQUESTED_PERMISSIONS = "GET_REQUESTED_PERMISSIONS"
-  do return M.sync_call end
-  return M.sync_call, IVK_GET_REQUESTED_PERMISSIONS
+  return M.sync_call(IVK_GET_REQUESTED_PERMISSIONS)
 end
 
 function Permission.async_get_requested_permissions(cb)
@@ -2718,8 +2670,7 @@ end
 function M.kill_app()
   _ejoysdk.log("kill_app begin")
   local IVK_KILL_APP = "KILL_APP"
-  do return M.sync_call end
-  return M.sync_call, IVK_KILL_APP
+  return M.sync_call(IVK_KILL_APP)
 end
 
 _Private._is_support_tap_appreviews = nil
@@ -2803,8 +2754,7 @@ end
 
 function M.copy_clipboard(params)
   local CT_COPY_CLIPBOARD = "COPY_CLIPBOARD"
-  do return M.sync_call, CT_COPY_CLIPBOARD end
-  return M.sync_call, CT_COPY_CLIPBOARD, params
+  return M.sync_call(CT_COPY_CLIPBOARD, params)
 end
 
 local QRCode = {}
@@ -3028,16 +2978,14 @@ end
 
 function M.scroll_log_file(file_name)
   local IVK_SCROLL_LOG_FILE = "SCROLL_LOG_FILE"
-  do return M.sync_call, IVK_SCROLL_LOG_FILE end
-  return M.sync_call, IVK_SCROLL_LOG_FILE, {
+  return M.sync_call(IVK_SCROLL_LOG_FILE, {
     file_name = file_name or ""
-  }, file_name or ""
+  })
 end
 
 function M.flush_log()
   local IVK_FLUSH_LOG = "FLUSH_LOG"
-  do return M.sync_call end
-  return M.sync_call, IVK_FLUSH_LOG
+  return M.sync_call(IVK_FLUSH_LOG)
 end
 
 function M.is_log_file_support()
@@ -3066,13 +3014,11 @@ end
 
 function M.get_ej_debugable()
   local IVK_IS_EJOYSDK_DEBUGABLE = "IS_EJOYSDK_DEBUGABLE"
-  do return M.sync_call, IVK_IS_EJOYSDK_DEBUGABLE end
-  return M.sync_call, IVK_IS_EJOYSDK_DEBUGABLE, {}
+  return M.sync_call(IVK_IS_EJOYSDK_DEBUGABLE, {})
 end
 
 function M.get_ej_detail_debuggable()
-  do return M.File.process_exists end
-  return M.File.process_exists, "/sdcard/ejoysdk_dl.debug"
+  return M.File.process_exists("/sdcard/ejoysdk_dl.debug")
 end
 
 function M.switch_to_game()

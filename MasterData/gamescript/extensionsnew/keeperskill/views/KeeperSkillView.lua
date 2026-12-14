@@ -67,8 +67,7 @@ function KeeperSkillView:_OnInitSelectToggle()
       end
     end)
     self:AddViewComponentOnce(toggleUI.Com_RedDot, UICompRedDot, CommonDefine.RedDotType.TextNew, nil, function()
-      do return RedPointDataUtils.GetSchoolKeeperRedPoint end
-      return RedPointDataUtils.GetSchoolKeeperRedPoint, toggleId
+      return RedPointDataUtils.GetSchoolKeeperRedPoint(toggleId)
     end)
   end
 end
@@ -101,8 +100,7 @@ function KeeperSkillView:_OnInitSkillTableView()
     end
     return #self._skillList
   end, function(view, index)
-    do return self._KeeperSkillCellAtIndex, self, view end
-    return self._KeeperSkillCellAtIndex, self, view, index
+    return self:_KeeperSkillCellAtIndex(view, index)
   end)
   self._keeperSkillView:ReloadData()
   
@@ -225,28 +223,23 @@ end
 function KeeperSkillView:_GetButtonText()
   local selectedSkillId = self._model:GetSelectedSkillId()
   if selectedSkillId == self._usedSkillItemId then
-    do return LT.Text end
-    return LT.Text, "UIKeeperSkillUsed"
+    return LT.Text("UIKeeperSkillUsed")
   else
-    do return LT.Text end
-    return LT.Text, "UIKeeperSkillChoose"
+    return LT.Text("UIKeeperSkillChoose")
   end
 end
 
 function KeeperSkillView:_GetClassifyName()
   local selectedSchool = self._model:GetSelectedSchool()
   if not KeeperSkillDefine.ToggleList[selectedSchool] or not KeeperSkillDefine.ToggleList[selectedSchool].classify then
-    do return LT.Text end
-    return LT.Text, "UIKeeperSkillChooseAll", nil
+    return LT.Text("UIKeeperSkillChooseAll")
   else
-    do return LT.Text end
-    return LT.Text, DT.CommonID[KeeperSkillDefine.ToggleList[selectedSchool].classify].Desc, KeeperSkillDefine.ToggleList[selectedSchool].classify
+    return LT.Text(DT.CommonID[KeeperSkillDefine.ToggleList[selectedSchool].classify].Desc)
   end
 end
 
 function KeeperSkillView:_GetIsUnlocked(skillId)
-  do return KeeperSkillUtils.IsUnlocked end
-  return KeeperSkillUtils.IsUnlocked, skillId
+  return KeeperSkillUtils.IsUnlocked(skillId)
 end
 
 return KeeperSkillView

@@ -60,8 +60,7 @@ function InvitationPlayerView:RefreshTaskTableView()
 end
 
 function InvitationPlayerView:IsShowOneKey()
-  do return InvitationCodeModel.Instance.IsHaveReward end
-  return InvitationCodeModel.Instance.IsHaveReward, InvitationCodeModel.Instance
+  return InvitationCodeModel.Instance:IsHaveReward()
 end
 
 function InvitationPlayerView:OnBtnHelp()

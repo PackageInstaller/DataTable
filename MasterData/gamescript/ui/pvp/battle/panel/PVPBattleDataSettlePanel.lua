@@ -39,8 +39,7 @@ function PVPBattleDataSettlePanel:OnBind(binder)
   binder:BindZ1Button(self.ui.UI_Common_Btn_Level1, System.fn(self, self._OnClickConfirmFunc), function()
     return Z1ButtonState.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalConfirmButton"
+    return LT.Text("UniversalConfirmButton")
   end)
   self:_BindCopyBattleRecord(binder)
 end
@@ -106,8 +105,7 @@ function PVPBattleDataSettlePanel:_OnBindMoreGameBtn()
   end
   self.ui.UI_Common_Btn_Level2:SetActive(true)
   self.binder:BindZ1Button(self.ui.UI_Common_Btn_Level2, System.fn(self, self._OnClickOneMoreGame), System.fn(self, self._GetMoreGameBtnState), function()
-    do return LT.Text end
-    return LT.Text, "PvPMoreGame"
+    return LT.Text("PvPMoreGame")
   end)
 end
 
@@ -177,8 +175,7 @@ end
 function PVPBattleDataSettlePanel:_OnBindPlayerSettleData()
   local binder, model = self.binder, self.model
   binder:BindToText(self.ui.Text_Name_1, function()
-    do return LT.Text end
-    return LT.Text, model.playerInfo.name
+    return LT.Text(model.playerInfo.name)
   end)
   binder:BindComponent((CommonHeadItem(self.ui.Own_Head, {
     headIcon = ItemDataUtils.GetAvatarIcon(model.playerInfo.icon),
@@ -202,8 +199,7 @@ end
 function PVPBattleDataSettlePanel:_OnBindEnermySettleData()
   local binder, model = self.binder, self.model
   binder:BindToText(self.ui.Text_Name_2, function()
-    do return LT.Text end
-    return LT.Text, model.enermyInfo.name
+    return LT.Text(model.enermyInfo.name)
   end)
   binder:BindComponent((CommonHeadItem(self.ui.Enemy_Head, {
     headIcon = ItemDataUtils.GetAvatarIcon(model.enermyInfo.icon),
@@ -245,44 +241,34 @@ function PVPBattleDataSettlePanel:_OnBindAwakerUnitCompGroup(parentNode, unitSet
     end
     return img
   end, function()
-    do return PvpCollectCfgUtils.GetCollectionName end
-    return PvpCollectCfgUtils.GetCollectionName, unitSettleData.tid1
+    return PvpCollectCfgUtils.GetCollectionName(unitSettleData.tid1)
   end, DT.PVPCollect[unitSettleData.tid1].Type, function()
-    do return PVPCollectionDataUtils.GetPositionColorFrameImage end
-    return PVPCollectionDataUtils.GetPositionColorFrameImage, unitSettleData.tid1
+    return PVPCollectionDataUtils.GetPositionColorFrameImage(unitSettleData.tid1)
   end)
   self:_OnBindNewUnitComp(parentNode, function()
     local skillId = PVPCollectionDataUtils.GetCollectWeaponSkillId(unitSettleData.tid2)
     return skillId and DT.Skill[skillId].Icon or nil
   end, function()
-    do return PvpCollectCfgUtils.GetCollectionName end
-    return PvpCollectCfgUtils.GetCollectionName, unitSettleData.tid2
+    return PvpCollectCfgUtils.GetCollectionName(unitSettleData.tid2)
   end, DT.PVPCollect[unitSettleData.tid2].Type, function()
-    do return PVPCollectionDataUtils.GetCollectionNameFrameImage end
-    return PVPCollectionDataUtils.GetCollectionNameFrameImage, unitSettleData.tid2
+    return PVPCollectionDataUtils.GetCollectionNameFrameImage(unitSettleData.tid2)
   end)
 end
 
 function PVPBattleDataSettlePanel:_OnBindKeeperUnitCompGroup(parentNode, unitSettleData)
   self:_OnBindNewUnitComp(parentNode, function()
-    do return PVPCollectionDataUtils.GetCollectionPotrait end
-    return PVPCollectionDataUtils.GetCollectionPotrait, unitSettleData.tid1
+    return PVPCollectionDataUtils.GetCollectionPotrait(unitSettleData.tid1)
   end, function()
-    do return PvpCollectCfgUtils.GetCollectionName end
-    return PvpCollectCfgUtils.GetCollectionName, unitSettleData.tid1
+    return PvpCollectCfgUtils.GetCollectionName(unitSettleData.tid1)
   end, DT.PVPCollect[unitSettleData.tid1].Type, function()
-    do return PVPCollectionDataUtils.GetCollectionNameFrameImage end
-    return PVPCollectionDataUtils.GetCollectionNameFrameImage, unitSettleData.tid1
+    return PVPCollectionDataUtils.GetCollectionNameFrameImage(unitSettleData.tid1)
   end)
   self:_OnBindNewUnitComp(parentNode, function()
-    do return PVPCollectionDataUtils.GetCollectionPotrait end
-    return PVPCollectionDataUtils.GetCollectionPotrait, unitSettleData.tid2
+    return PVPCollectionDataUtils.GetCollectionPotrait(unitSettleData.tid2)
   end, function()
-    do return PvpCollectCfgUtils.GetCollectionName end
-    return PvpCollectCfgUtils.GetCollectionName, unitSettleData.tid2
+    return PvpCollectCfgUtils.GetCollectionName(unitSettleData.tid2)
   end, DT.PVPCollect[unitSettleData.tid2].Type, function()
-    do return PVPCollectionDataUtils.GetCollectionNameFrameImage end
-    return PVPCollectionDataUtils.GetCollectionNameFrameImage, unitSettleData.tid2
+    return PVPCollectionDataUtils.GetCollectionNameFrameImage(unitSettleData.tid2)
   end)
 end
 

@@ -8,8 +8,7 @@ function ActivityPermanantRewardComp:ctor(uiNode, activityTid)
   self._activityTid = activityTid
   self._activityType2RewardInfoList = {
     [ActivityDefine.ActivityType.RailWayActivity] = function()
-      do return RailWayModel.Instance.GetNotReceiveRewardInfoList end
-      return RailWayModel.Instance.GetNotReceiveRewardInfoList, RailWayModel.Instance
+      return RailWayModel.Instance:GetNotReceiveRewardInfoList()
     end
   }
   self._rewardInfoList = {}
@@ -126,12 +125,10 @@ function ActivityPermanantRewardComp:_CreateSeasonTaskRewardTableView()
         itemTid = reward.tid,
         itemCount = reward.num,
         isGotFunc = function()
-          do return TaskDataUtils.TaskFinshAndGetedAward end
-          return TaskDataUtils.TaskFinshAndGetedAward, seasonTaskTid
+          return TaskDataUtils.TaskFinshAndGetedAward(seasonTaskTid)
         end,
         isShowRing = function()
-          do return TaskDataUtils.IsTaskCanReward end
-          return TaskDataUtils.IsTaskCanReward, seasonTaskTid
+          return TaskDataUtils.IsTaskCanReward(seasonTaskTid)
         end
       }
       if taskState == TaskState.Receive then

@@ -20,8 +20,7 @@ function OuterStateCompute:GetBuffName()
     return ""
   end
   local str = LT.Text(self.configData.Name)
-  do return self.GetStateFormula, self end
-  return self.GetStateFormula, self, str
+  return self:GetStateFormula(str)
 end
 
 function OuterStateCompute:GetDesc()
@@ -33,13 +32,11 @@ function OuterStateCompute:GetDesc()
     return ""
   end
   str = self:ReplaceStateTextArgs(str)
-  do return self.GetStateFormula, self end
-  return self.GetStateFormula, self, str
+  return self:GetStateFormula(str)
 end
 
 function OuterStateCompute:ReplaceStateTextArgs(str)
-  do return StateDataUtils.ReplaceStatusApplierText, str end
-  return StateDataUtils.ReplaceStatusApplierText, str, self.state
+  return StateDataUtils.ReplaceStatusApplierText(str, self.state)
 end
 
 function OuterStateCompute:GetCmdParser()
@@ -106,8 +103,7 @@ function OuterStateCompute:ShowJudgement()
     return true
   end
   local cmdParser = self:GetCmdParser()
-  do return cmdParser.GetValueByCmd, cmdParser end
-  return cmdParser.GetValueByCmd, cmdParser, self.configData.ShowJudgement
+  return cmdParser:GetValueByCmd(self.configData.ShowJudgement)
 end
 
 return OuterStateCompute

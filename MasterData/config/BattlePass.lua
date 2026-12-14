@@ -2294,7 +2294,8 @@ local BattlePass = readonly({
       1,
       127047,
       1
-    }
+    },
+    PeriodFreeRevertWeapon = {9570}
   },
   [127086] = {
     ID = 127086,
@@ -2323,12 +2324,39 @@ local BattlePass = readonly({
     BPExpPerLv = 800,
     OpenDate = 1789952400,
     CloseDate = 1792371600,
-    BPSeniorRewardTotal = {9803, 10},
+    BPSeniorRewardTotal = {
+      9803,
+      10,
+      144522,
+      1,
+      130542,
+      1,
+      133404,
+      1,
+      150810,
+      1,
+      150820,
+      1,
+      150825,
+      1
+    },
     BPSeniorExtraRewardList = {
       9607,
       8000,
       9803,
-      10
+      10,
+      144522,
+      1,
+      130542,
+      1,
+      133404,
+      1,
+      150810,
+      1,
+      150820,
+      1,
+      150825,
+      1
     }
   },
   [127084] = {
@@ -2358,12 +2386,39 @@ local BattlePass = readonly({
     BPExpPerLv = 800,
     OpenDate = 1792371600,
     CloseDate = 1794790800,
-    BPSeniorRewardTotal = {9803, 10},
+    BPSeniorRewardTotal = {
+      9803,
+      10,
+      127028,
+      1,
+      132452,
+      1,
+      152853,
+      1,
+      150815,
+      1,
+      150819,
+      1,
+      150811,
+      1
+    },
     BPSeniorExtraRewardList = {
       9607,
       8000,
       9803,
-      10
+      10,
+      127028,
+      1,
+      132452,
+      1,
+      152853,
+      1,
+      150815,
+      1,
+      150819,
+      1,
+      150811,
+      1
     }
   },
   [127081] = {
@@ -2393,12 +2448,39 @@ local BattlePass = readonly({
     BPExpPerLv = 800,
     OpenDate = 1794790800,
     CloseDate = 1796000400,
-    BPSeniorRewardTotal = {9803, 10},
+    BPSeniorRewardTotal = {
+      9803,
+      10,
+      152864,
+      1,
+      152852,
+      1,
+      130546,
+      1,
+      150822,
+      1,
+      150813,
+      1,
+      150818,
+      1
+    },
     BPSeniorExtraRewardList = {
       9607,
       8000,
       9803,
-      10
+      10,
+      152864,
+      1,
+      152852,
+      1,
+      130546,
+      1,
+      150822,
+      1,
+      150813,
+      1,
+      150818,
+      1
     },
     IFDoubleEx = 1,
     IFRecycleBPLimitItem = 1
@@ -2430,12 +2512,39 @@ local BattlePass = readonly({
     BPExpPerLv = 800,
     OpenDate = 1796000400,
     CloseDate = 1798419600,
-    BPSeniorRewardTotal = {9803, 10},
+    BPSeniorRewardTotal = {
+      9803,
+      10,
+      127030,
+      1,
+      152857,
+      1,
+      152856,
+      1,
+      150827,
+      1,
+      150823,
+      1,
+      150826,
+      1
+    },
     BPSeniorExtraRewardList = {
       9607,
       8000,
       9803,
-      10
+      10,
+      127030,
+      1,
+      152857,
+      1,
+      152856,
+      1,
+      150827,
+      1,
+      150823,
+      1,
+      150826,
+      1
     }
   },
   [140707] = {
@@ -2534,7 +2643,7 @@ local BattlePass = readonly({
     },
     BPExpPerLv = 800,
     OpenDate = 1803258000,
-    CloseDate = 1804467600,
+    CloseDate = 1805072400,
     BPSeniorRewardTotal = {9803, 10},
     BPSeniorExtraRewardList = {
       9607,
@@ -2570,8 +2679,8 @@ local BattlePass = readonly({
       35808
     },
     BPExpPerLv = 800,
-    OpenDate = 1804467600,
-    CloseDate = 1806886800,
+    OpenDate = 1805072400,
+    CloseDate = 1807491600,
     BPSeniorRewardTotal = {9803, 10},
     BPSeniorExtraRewardList = {
       9607,
@@ -2605,8 +2714,8 @@ local BattlePass = readonly({
       35808
     },
     BPExpPerLv = 800,
-    OpenDate = 1806886800,
-    CloseDate = 1809306000,
+    OpenDate = 1807491600,
+    CloseDate = 1809910800,
     BPSeniorRewardTotal = {9803, 10},
     BPSeniorExtraRewardList = {
       9607,
@@ -2640,15 +2749,16 @@ local BattlePass = readonly({
       35808
     },
     BPExpPerLv = 800,
-    OpenDate = 1809306000,
-    CloseDate = 1811725200,
+    OpenDate = 1809910800,
+    CloseDate = 1811120400,
     BPSeniorRewardTotal = {9803, 10},
     BPSeniorExtraRewardList = {
       9607,
       8000,
       9803,
       10
-    }
+    },
+    IFDoubleEx = 1
   },
   [140699] = {
     ID = 140699,
@@ -2675,22 +2785,21 @@ local BattlePass = readonly({
       35808
     },
     BPExpPerLv = 800,
-    OpenDate = 1811725200,
-    CloseDate = 1814144400,
+    OpenDate = 1811120400,
+    CloseDate = 1813539600,
     BPSeniorRewardTotal = {9803, 10},
     BPSeniorExtraRewardList = {
       9607,
       8000,
       9803,
       10
-    },
-    IFRecycleBPLimitItem = 1
+    }
   },
   [140691] = {
     ID = 140691,
     CnID = "通行证@第49期",
     BaseSortID = 49,
-    Name = "BattlePass_140691_Name|V3.1",
+    Name = "BattlePass_140691_Name|V3.0",
     DailyTasks = {
       133943,
       133944,
@@ -2711,8 +2820,8 @@ local BattlePass = readonly({
       35808
     },
     BPExpPerLv = 800,
-    OpenDate = 1814144400,
-    CloseDate = 1816563600,
+    OpenDate = 1813539600,
+    CloseDate = 1815958800,
     BPSeniorRewardTotal = {9803, 10},
     BPSeniorExtraRewardList = {
       9607,
@@ -2725,7 +2834,7 @@ local BattlePass = readonly({
     ID = 140705,
     CnID = "通行证@第50期",
     BaseSortID = 50,
-    Name = "BattlePass_140705_Name|V3.1",
+    Name = "BattlePass_140705_Name|V3.0",
     DailyTasks = {
       133943,
       133944,
@@ -2746,15 +2855,17 @@ local BattlePass = readonly({
       35808
     },
     BPExpPerLv = 800,
-    OpenDate = 1816563600,
-    CloseDate = 1818982800,
+    OpenDate = 1815958800,
+    CloseDate = 1817168400,
     BPSeniorRewardTotal = {9803, 10},
     BPSeniorExtraRewardList = {
       9607,
       8000,
       9803,
       10
-    }
+    },
+    IFDoubleEx = 1,
+    IFRecycleBPLimitItem = 1
   },
   [140708] = {
     ID = 140708,
@@ -2781,22 +2892,21 @@ local BattlePass = readonly({
       35808
     },
     BPExpPerLv = 800,
-    OpenDate = 1818982800,
-    CloseDate = 1821402000,
+    OpenDate = 1817773200,
+    CloseDate = 1820192400,
     BPSeniorRewardTotal = {9803, 10},
     BPSeniorExtraRewardList = {
       9607,
       8000,
       9803,
       10
-    },
-    IFRecycleBPLimitItem = 1
+    }
   },
   [140702] = {
     ID = 140702,
     CnID = "通行证@第52期",
     BaseSortID = 52,
-    Name = "BattlePass_140702_Name|V3.2",
+    Name = "BattlePass_140702_Name|V3.1",
     DailyTasks = {
       133943,
       133944,
@@ -2817,8 +2927,8 @@ local BattlePass = readonly({
       35808
     },
     BPExpPerLv = 800,
-    OpenDate = 1821402000,
-    CloseDate = 1823821200,
+    OpenDate = 1820192400,
+    CloseDate = 1822611600,
     BPSeniorRewardTotal = {9803, 10},
     BPSeniorExtraRewardList = {
       9607,
@@ -2831,7 +2941,7 @@ local BattlePass = readonly({
     ID = 140711,
     CnID = "通行证@第53期",
     BaseSortID = 53,
-    Name = "BattlePass_140711_Name|V3.2",
+    Name = "BattlePass_140711_Name|V3.1",
     DailyTasks = {
       133943,
       133944,
@@ -2852,8 +2962,8 @@ local BattlePass = readonly({
       35808
     },
     BPExpPerLv = 800,
-    OpenDate = 1823821200,
-    CloseDate = 1826240400,
+    OpenDate = 1822611600,
+    CloseDate = 1825030800,
     BPSeniorRewardTotal = {9803, 10},
     BPSeniorExtraRewardList = {
       9607,
@@ -2866,7 +2976,7 @@ local BattlePass = readonly({
     ID = 140693,
     CnID = "通行证@第54期",
     BaseSortID = 54,
-    Name = "BattlePass_140693_Name|V3.2",
+    Name = "BattlePass_140693_Name|V3.1",
     DailyTasks = {
       133943,
       133944,
@@ -2887,8 +2997,8 @@ local BattlePass = readonly({
       35808
     },
     BPExpPerLv = 800,
-    OpenDate = 1826240400,
-    CloseDate = 1828659600,
+    OpenDate = 1825030800,
+    CloseDate = 1827450000,
     BPSeniorRewardTotal = {9803, 10},
     BPSeniorExtraRewardList = {
       9607,
@@ -2896,6 +3006,7 @@ local BattlePass = readonly({
       9803,
       10
     },
+    IFDoubleEx = 1,
     IFRecycleBPLimitItem = 1
   }
 })

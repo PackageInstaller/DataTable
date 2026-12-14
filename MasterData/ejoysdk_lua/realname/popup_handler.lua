@@ -180,8 +180,7 @@ function M.append_sdk_query_params(url, need_cas, params)
       combinded_params[k] = v
     end
   end
-  do return UTILS.STR.append_query_params, url end
-  return UTILS.STR.append_query_params, url, combinded_params, pairs(realname_ex)
+  return UTILS.STR.append_query_params(url, combinded_params)
 end
 
 return M

@@ -17,8 +17,7 @@ function ActivityTabListItem:OnBind(binder)
   binder:BindToRaw(function()
     self:SetTabFacade()
   end, function()
-    do return self._OnSelect end
-    return self._OnSelect, self
+    return self:_OnSelect()
   end)
   binder:BindZ1Button(self.ui.uiNode, System.fn(self, self._OnClick), nil, nil, System.fn(self, self._ShowRedDotValue), System.fn(self, self._OnSelect))
   local comp = AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_Name, 0, 0, 0, nil, true)
@@ -41,8 +40,7 @@ function ActivityTabListItem:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Mark, function()
     if self.activityTid == 119694 then
-      do return LT.Text end
-      return LT.Text, "ActivityMarkTwoYears"
+      return LT.Text("ActivityMarkTwoYears")
     end
     return ActivityDataUtils.GetActivityMarkTitle(self.activityTid) or ""
   end)
@@ -50,21 +48,17 @@ end
 
 function ActivityTabListItem:_GetName()
   if self.model:IsTrialActivityTid(self.activityTid) then
-    do return LT.Text end
-    return LT.Text, "AwakerTrialActivityTitle", self.activityTid
+    return LT.Text("AwakerTrialActivityTitle")
   else
-    do return ActivityDataUtils.GetActivityName end
-    return ActivityDataUtils.GetActivityName, self.activityTid, self.activityTid
+    return ActivityDataUtils.GetActivityName(self.activityTid)
   end
 end
 
 function ActivityTabListItem:_GetImage()
   if self.model:IsTrialActivityTid(self.activityTid) then
-    do return ActivityDataUtils.GetTabImage end
-    return ActivityDataUtils.GetTabImage, self.model.selectedTrialTid or self.activityTid, self.activityTid
+    return ActivityDataUtils.GetTabImage(self.model.selectedTrialTid or self.activityTid)
   else
-    do return ActivityDataUtils.GetTabImage end
-    return ActivityDataUtils.GetTabImage, self.activityTid, self.activityTid
+    return ActivityDataUtils.GetTabImage(self.activityTid)
   end
 end
 
@@ -109,8 +103,7 @@ end
 
 function ActivityTabListItem:_OnSelect()
   if self.selectFunc then
-    do return end
-    return self.selectFunc
+    return self.selectFunc()
   end
   return false
 end

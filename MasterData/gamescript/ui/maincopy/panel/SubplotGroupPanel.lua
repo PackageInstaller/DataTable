@@ -188,16 +188,14 @@ function SubplotGroupPanel:_IsHardDifficult()
   if not self.model then
     return false
   end
-  do return self.model.IsHardGroup, self.model end
-  return self.model.IsHardGroup, self.model, self.model.curGroupTid
+  return self.model:IsHardGroup(self.model.curGroupTid)
 end
 
 function SubplotGroupPanel:_IsCrazyDifficult()
   if not self.model then
     return false
   end
-  do return self.model.IsCrazyGroup, self.model end
-  return self.model.IsCrazyGroup, self.model, self.model.curGroupTid
+  return self.model:IsCrazyGroup(self.model.curGroupTid)
 end
 
 function SubplotGroupPanel:_SetStageGroupTidByToggle(isOn, groupType)
@@ -271,16 +269,14 @@ function SubplotGroupPanel:_GetBackgroundImage()
   if not self.model or not self.model.curGroupTid then
     return
   end
-  do return self.model.GetStageGroupBgImage, self.model end
-  return self.model.GetStageGroupBgImage, self.model, self.model.curGroupTid
+  return self.model:GetStageGroupBgImage(self.model.curGroupTid)
 end
 
 function SubplotGroupPanel:_GetCurrStageGroupTotalStar()
   if not self.model then
     return 0
   end
-  do return self.model.GetCurrStageGroupTotalStar end
-  return self.model.GetCurrStageGroupTotalStar, self.model
+  return self.model:GetCurrStageGroupTotalStar()
 end
 
 function SubplotGroupPanel:_GetCurrStageGroupStar()
@@ -294,24 +290,21 @@ function SubplotGroupPanel:_GetGroupName()
   if not self.model then
     return
   end
-  do return self.model.GetStageGroupName, self.model end
-  return self.model.GetStageGroupName, self.model, self.model.curGroupTid
+  return self.model:GetStageGroupName(self.model.curGroupTid)
 end
 
 function SubplotGroupPanel:_GetStageGroupDesc()
   if not self.model then
     return
   end
-  do return self.model.GetStageGroupDesc, self.model end
-  return self.model.GetStageGroupDesc, self.model, self.model.curGroupTid
+  return self.model:GetStageGroupDesc(self.model.curGroupTid)
 end
 
 function SubplotGroupPanel:_HasStarPrize()
   if not self.model then
     return false
   end
-  do return self.model.HasStarPrize, self.model end
-  return self.model.HasStarPrize, self.model, self.model.curGroupTid
+  return self.model:HasStarPrize(self.model.curGroupTid)
 end
 
 function SubplotGroupPanel:_ToggleRedFunc(hardIndex)
@@ -323,8 +316,7 @@ function SubplotGroupPanel:_ToggleRedFunc(hardIndex)
   if not groupTid then
     return
   end
-  do return SubplotRedUtils.GetRedByGroupTid end
-  return SubplotRedUtils.GetRedByGroupTid, groupTid
+  return SubplotRedUtils.GetRedByGroupTid(groupTid)
 end
 
 function SubplotGroupPanel:_RedFunc()
@@ -388,19 +380,16 @@ function SubplotGroupPanel:_BindAchievementGroup(binder)
   
   local function curProgressTextFunc()
     local curProgress, _ = MainCopyDataUtils.GetAchievementProgress(self.model.curGroupTid)
-    do return LT.Text end
-    return LT.Text, curProgress
+    return LT.Text(curProgress)
   end
   
   local function limitProgressTextFunc()
     local _, limitProgress = MainCopyDataUtils.GetAchievementProgress(self.model.curGroupTid)
-    do return LT.Text end
-    return LT.Text, limitProgress
+    return LT.Text(limitProgress)
   end
   
   local function nameTextFunc()
-    do return LT.Text end
-    return LT.Text, "CopyAchievementBtnGroupName"
+    return LT.Text("CopyAchievementBtnGroupName")
   end
   
   local function clickFunc()
@@ -408,8 +397,7 @@ function SubplotGroupPanel:_BindAchievementGroup(binder)
   end
   
   local function redFunc()
-    do return RedPointDataUtils.IsShowStageGroupAchievementReward end
-    return RedPointDataUtils.IsShowStageGroupAchievementReward, self.model.curGroupTid
+    return RedPointDataUtils.IsShowStageGroupAchievementReward(self.model.curGroupTid)
   end
   
   local itemData = {

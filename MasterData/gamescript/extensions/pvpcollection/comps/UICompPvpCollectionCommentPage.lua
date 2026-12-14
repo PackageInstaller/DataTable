@@ -1,9 +1,11 @@
 local TextMeshProUGUI = CS.TMPro.TextMeshProUGUI
+local COMMENT_REQUEST_INTERVAL = 1
 local UICompPvpCollectionCommentPage, Super = NewViewComponent("UICompPvpCollectionCommentPage")
 
 function UICompPvpCollectionCommentPage:ctor(uiNode, view)
   Super.ctor(self, uiNode, view)
   self.ui = UI_Pvp_Panel_Collection_CommentResource(uiNode)
+  self._isCurrentTab = false
   self:_InitViewData()
 end
 
@@ -24,6 +26,7 @@ function UICompPvpCollectionCommentPage:OnBuildComponent()
 end
 
 function UICompPvpCollectionCommentPage:OnEnterComponent()
+  self._isCurrentTab = true
   self.binder:UpdateLocalizedTextAndResouce(self.ui.UI_Pvp_Item_Collection_Comment)
   self:LoadAllLangFont(self.ui.Text_Comment)
   self._commentTmpComp = self.ui.Text_Comment:GetComponent(typeof(TextMeshProUGUI))
@@ -44,6 +47,16 @@ function UICompPvpCollectionCommentPage:_RequsetCommentData()
     end
     self:_UpdateCommentInfoList()
     self:_RefreshView()
+  end, function()
+    self._isRequesting = false
+    self._commentPage = math.max(1, self._commentPage - 1)
+    if self.ui.Text_C_NoTask then
+      self:SetText(self.ui.Text_C_NoTask, "")
+    end
+    if self.ui.Text_Time then
+      self.ui.Text_Time:SetActive(true)
+    end
+    self:_RefreshView()
   end)
 end
 
@@ -63,7 +76,8 @@ function UICompPvpCollectionCommentPage:_BindEvent()
 end
 
 function UICompPvpCollectionCommentPage:_OnPvpCollectionPageChanged(page)
-  if page == CommonDefine.PVPCollectionDetailTab.Comment then
+  self._isCurrentTab = page == CommonDefine.PVPCollectionDetailTab.Comment
+  if self._isCurrentTab then
     self:_InitViewData()
     self:_CheckAndShowFirstLoadTip()
     self:_RequsetCommentData()
@@ -81,6 +95,9 @@ function UICompPvpCollectionCommentPage:_OnClickMask()
 end
 
 function UICompPvpCollectionCommentPage:_OnPvpCollectionSelect()
+  if not self._isCurrentTab then
+    return
+  end
   self:_InitViewData()
   self:_CheckAndShowFirstLoadTip()
   self:_RequsetCommentData()
@@ -171,6 +188,7 @@ end
 
 function UICompPvpCollectionCommentPage:_InitViewData()
   self._isRequesting = false
+  self._lastRequestTime = 0
   self._commentSortMode = CommentDefine.CommentSortMode.Recommend
   self._commentPage = 1
   self._commentPageSize = 10
@@ -187,6 +205,11 @@ function UICompPvpCollectionCommentPage:_NextPage()
   if self._isRequesting then
     return
   end
+  local now = TimerManager.totalTime
+  if now - self._lastRequestTime < COMMENT_REQUEST_INTERVAL then
+    return
+  end
+  self._lastRequestTime = now
   self._commentPage = self._commentPage + 1
   self:_RequsetCommentData()
 end
@@ -194,8 +217,7 @@ end
 function UICompPvpCollectionCommentPage:_GetMyCommentMO()
   local targetCommentId = self:_GetTargetCommentId()
   local playerUid = PlayerDataUtils.GetPlayerUid()
-  do return CommentModel.Instance.GetCommentMO, CommentModel.Instance, targetCommentId end
-  return CommentModel.Instance.GetCommentMO, CommentModel.Instance, targetCommentId, playerUid
+  return CommentModel.Instance:GetCommentMO(targetCommentId, playerUid)
 end
 
 function UICompPvpCollectionCommentPage:_UpdateCommentInfoList()
@@ -216,8 +238,7 @@ function UICompPvpCollectionCommentPage:_SetCommentSortMode(mode)
 end
 
 function UICompPvpCollectionCommentPage:_GetTargetCommentId()
-  do return PvpCollectionModel.Instance.GetSelectCollectionTid end
-  return PvpCollectionModel.Instance.GetSelectCollectionTid, PvpCollectionModel.Instance
+  return PvpCollectionModel.Instance:GetSelectCollectionTid()
 end
 
 function UICompPvpCollectionCommentPage:_RefreshView()

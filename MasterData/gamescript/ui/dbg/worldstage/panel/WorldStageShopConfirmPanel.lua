@@ -32,8 +32,7 @@ function WorldStageShopConfirmPanel:OnBind(binder)
     return self.config.StoryDesc or ""
   end)
   binder:BindToText(self.ui.Text_Introduce, function()
-    do return self.GetItemDesc end
-    return self.GetItemDesc, self
+    return self:GetItemDesc()
   end, nil, nil, {
     lockParentNode = self.ui.KeyWordTips_Node
   })
@@ -56,14 +55,12 @@ function WorldStageShopConfirmPanel:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Sure, System.fn(self, self.OnConfirmClick), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "StoreBuyConfirm"
+    return LT.Text("StoreBuyConfirm")
   end, nil, nil, nil)
   binder:BindZ1Button(self.ui.Btn_Cancel, System.fn(self, self.Close), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "StoreBuyCancel"
+    return LT.Text("StoreBuyCancel")
   end, nil, nil, nil)
   if self.relic.value.uid then
     local price = math.modf(ShopDataUtils.GetShopItem(self.relic.value.uid).price)

@@ -66,8 +66,7 @@ function PvpDefine.GetPVPModeName(matchType, pvpType)
   if not key then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, key
+  return LT.Text(key)
 end
 
 return PvpDefine

@@ -218,13 +218,13 @@ Seekor kupu-kupu mengeluarkan isak tangis, namun suara itu tertutup oleh kepakan
     Text = "Jiwa Menari Bagai Kupu-kupu"
   },
   Event_118423_ChoiceDesc1 = {
-    Text = "[Potong talinya]terinfeksi「(Skill.Arg1)」, mendapatkan Relik terkutuk「(RelicConfig.Arg2)」"
+    Text = "[Potong talinya]terinfeksi\"(Skill.Arg1)\", mendapatkan Relik terkutuk\"(RelicConfig.Arg2)\""
   },
   Event_118423_ChoiceDesc2 = {
-    Text = "[Lepaskan ikatannya]terinfeksi dua kali「(Skill.Arg1)」, mendapatkan Relik perak「(RelicConfig.Arg2)」serta「(RelicConfig.Arg3)」"
+    Text = "[Lepaskan ikatannya]terinfeksi dua kali\"(Skill.Arg1)\", mendapatkan Relik perak\"(RelicConfig.Arg2)\"serta\"(RelicConfig.Arg3)\""
   },
   Event_118423_ChoiceDesc3 = {
-    Text = "[Bantu dia bebas]mendapatkan Relik perak「(RelicConfig.Arg1)」"
+    Text = "[Bantu dia bebas]mendapatkan Relik perak\"(RelicConfig.Arg1)\""
   },
   Event_118423_Desc = {
     Text = [[
@@ -442,7 +442,7 @@ Merasakan tali hasrat yang semakin mengencang, bahkan mengiris daging, suara itu
     Text = "Hasrat yang Membelenggu"
   },
   Event_118438_ChoiceDesc1 = {
-    Text = "[Mendengarkan Nyanyian]Mendapatkan 25 Segil Hitam, terinfeksi「(Skill.Arg2)」，lanjut memilih"
+    Text = "[Mendengarkan Nyanyian]Mendapatkan 25 Segil Hitam, terinfeksi\"(Skill.Arg2)\"，lanjut memilih"
   },
   Event_118438_ChoiceDesc2 = {
     Text = "[Meninggalkan begitu saja] Pergi"
@@ -578,7 +578,7 @@ Dan sebelum hari itu tiba, ia mengukir cap dewa pada tubuhmu, memastikan kepemil
   },
   Event_118449_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_118449_Desc = {
-    Text = "\"@2的@3...\"\nPengetahuan yang luar biasa banyak mengalir masuk ke otakmu bersama melodi yang menghujat.\nNamun tubuh manusia membatasimu, membuatmu tak mampu memahami ilmu dari alam semesta.\nSungguh penyesalan yang menyedihkan."
+    Text = "\"@3 @2……\"\nPengetahuan yang luar biasa banyak mengalir masuk ke otakmu bersama melodi yang menghujat.\nNamun tubuh manusia membatasimu, membuatmu tak mampu memahami ilmu dari alam semesta.\nSungguh penyesalan yang menyedihkan."
   },
   Event_118449_Name = {
     Text = "Suara Terlarang"
@@ -666,7 +666,7 @@ Tidak ada yang bisa sepenuhnya berempati dengan kehidupan lain.]]
     Text = "Ratapan yang Tak Terasa"
   },
   Event_118458_ChoiceDesc1 = {
-    Text = "[Mendengarkan Nyanyian]mendapatkan 35 Segil hitam, terinfeksi「(Skill.Arg2)」, terus memilih"
+    Text = "[Mendengarkan Nyanyian]mendapatkan 35 Segil hitam, terinfeksi\"(Skill.Arg2)\", terus memilih"
   },
   Event_118458_ChoiceDesc2 = {
     Text = "[Meninggalkan begitu saja] Pergi"
@@ -717,7 +717,7 @@ Satu-satunya pilihanmu hanyalah terus melangkah maju.]]
   },
   Event_118461_Name = {Text = "Mercu Jiwa"},
   Event_118462_ChoiceDesc1 = {
-    Text = "[Mendengarkan Nyanyian]mendapatkan 40 Segil hitam, terinfeksi「(Skill.Arg2)」, terus memilih"
+    Text = "[Mendengarkan Nyanyian]mendapatkan 40 Segil hitam, terinfeksi\"(Skill.Arg2)\", terus memilih"
   },
   Event_118462_ChoiceDesc2 = {
     Text = "[Membiarkan Begitu Saja]mendapatkan 25 Segil hitam, pergi"
@@ -802,7 +802,7 @@ Yang terakhir hanya menatapmu dalam diam, berharap kamu mengambil nyawanya, seba
     Text = "Persembahan Terbaik"
   },
   Event_118468_ChoiceDesc1 = {
-    Text = "[Mendengarkan Nyanyian]mendapatkan 30 Segil hitam, terinfeksi「(Skill.Arg2)」, terus memilih"
+    Text = "[Mendengarkan Nyanyian]mendapatkan 30 Segil hitam, terinfeksi\"(Skill.Arg2)\", terus memilih"
   },
   Event_118468_ChoiceDesc2 = {
     Text = "[Meninggalkan begitu saja] Pergi"
@@ -1036,7 +1036,7 @@ Kamu menggelengkan kepala, tersadar kembali, dan sekali lagi menggenggam erat Ku
     Text = "Akhir dari Naskah"
   },
   Event_125703_ChoiceDesc1 = {
-    Text = "[Mendengarkan Nyanyian]mendapatkan 35 Segil hitam, terinfeksi「(Skill.Arg2)」, terus memilih"
+    Text = "[Mendengarkan Nyanyian]mendapatkan 35 Segil hitam, terinfeksi\"(Skill.Arg2)\", terus memilih"
   },
   Event_125703_ChoiceDesc2 = {
     Text = "[Meninggalkan begitu saja] Pergi"
@@ -1256,7 +1256,7 @@ Anda tidak berani membaca tulisan di atas sembarangan, hanya mengamati dengan se
     Text = "Tarian Bertiga"
   },
   Event_125722_ChoiceDesc1 = {
-    Text = "[Mendengarkan Nyanyian]Mendapatkan 25 Segil Hitam, terinfeksi「(Skill.Arg2)」，lanjut memilih"
+    Text = "[Mendengarkan Nyanyian]Mendapatkan 25 Segil Hitam, terinfeksi\"(Skill.Arg2)\"，lanjut memilih"
   },
   Event_125722_ChoiceDesc2 = {
     Text = "[Meninggalkan begitu saja] Pergi"
@@ -1468,7 +1468,7 @@ Suara wanita itu menjadi sendu dan jauh. Kau tidak yakin, apakah ia ingin berbic
     Text = "Sangkar Takdir"
   },
   Event_125743_ChoiceDesc1 = {
-    Text = "[Mendengarkan Nyanyian]mendapatkan 30 Segil hitam, terinfeksi「(Skill.Arg2)」, terus memilih"
+    Text = "[Mendengarkan Nyanyian]mendapatkan 30 Segil hitam, terinfeksi\"(Skill.Arg2)\", terus memilih"
   },
   Event_125743_ChoiceDesc2 = {
     Text = "[Meninggalkan begitu saja] Pergi"
@@ -1761,7 +1761,7 @@ Kamu masih punya hal yang lebih penting untuk dilakukan.]]
     Text = "Mekar dalam Kepudaran"
   },
   Event_125771_ChoiceDesc1 = {
-    Text = "[Mendengarkan Nyanyian]mendapatkan 40 Segil hitam, terinfeksi「(Skill.Arg2)」, terus memilih"
+    Text = "[Mendengarkan Nyanyian]mendapatkan 40 Segil hitam, terinfeksi\"(Skill.Arg2)\", terus memilih"
   },
   Event_125771_ChoiceDesc2 = {
     Text = "[Membiarkan Begitu Saja]mendapatkan 25 Segil hitam, pergi"
@@ -2030,9 +2030,9 @@ Ngengat jatuh ke dalam jaring laba-laba, dan kau pun telah melangkah ke atas pan
   Event_125869_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_125869_Desc = {
     Text = [[
-"Sekarang, kau sudah memilikinya."
+"Sekarang, kamu sudah memilikinya."
 Kucing hitam itu menggesekkan tubuhnya ke betismu, lalu segera menghilang.
-Di tempat mereka menghilang, sebuah hadiah menunggumu.]]
+Di tempatnya menghilang, sebuah hadiah sedang menantimu.]]
   },
   Event_125869_Name = {
     Text = "Hadiah Pertemuan Pertama"
@@ -2040,9 +2040,9 @@ Di tempat mereka menghilang, sebuah hadiah menunggumu.]]
   Event_125870_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_125870_Desc = {
     Text = [[
-"Sekarang, kau sudah memilikinya."
+"Sekarang, kamu sudah memilikinya."
 Kucing hitam itu menggesekkan tubuhnya ke betismu, lalu segera menghilang.
-Di tempat mereka menghilang, sebuah hadiah menunggumu.]]
+Di tempatnya menghilang, sebuah hadiah sedang menantimu.]]
   },
   Event_125870_Name = {
     Text = "Hadiah Pertemuan Pertama"
@@ -3124,7 +3124,10 @@ Tubuhnya terhubung dengan celah dinding, mengungkapkan ilusi yang aneh.]]
     Text = "[Buang Itu]Mendapatkan 50 Segil Hitam"
   },
   Event_129272_Desc = {
-    Text = "Selembar kertas yang menguning jatuh dari jubah Penerang cahaya kuil. \n Di atas kertas itu tertulis rapat teks aneh, beberapa terlihat seperti simbol piktograf, beberapa anehnya mengarah ke atas, dan beberapa huruf bahkan saling tumpang tindih, hanya sedikit kata yang dapat dibaca dengan susah payah. \n Judulnya adalah 《@2 Kelahiran Anak Suci》"
+    Text = [[
+Selembar kertas yang menguning jatuh dari jubah Penerang cahaya kuil. 
+ Di atas kertas itu tertulis rapat teks aneh, beberapa terlihat seperti simbol piktograf, beberapa anehnya mengarah ke atas, dan beberapa huruf bahkan saling tumpang tindih, hanya sedikit kata yang dapat dibaca dengan susah payah. 
+ Judulnya adalah "@2 Kelahiran Anak Suci"]]
   },
   Event_129272_Name = {
     Text = "Kode Rahasia·Bawah"
@@ -3633,8 +3636,8 @@ Kamu mencoba mengundi sekali, tidak ada yang terjadi. Tapi di balik kartu tertul
   Event_142118_ChoiceDesc2 = {Text = "[Keluar]"},
   Event_142118_Desc = {
     Text = [[
-Pedagang menerima barang yang kamu berikan, membolak-baliknya di bawah cahaya bulan, matanya hampir melotot keluar. Kamu menunggu cukup lama, baru kemudian ia menyeringai, mengeluarkan kotak besi berkarat dari dalam tasnya. "Ayo buka dan lihat, ini adalah blind box yang paling populer saat ini."
-Kamu membukanya, namun menemukan di dalamnya hanya ada sedikit Cap Hitam yang mengecewakan. Pedagang menggosok-gosokkan tangannya, dengan penuh penyesalan di matanya menyatakan bahwa kamu bisa mencoba sekali lagi.]]
+Pedagang itu mengambil barang yang kamu ulurkan, membolak-balikkannya di bawah sinar bulan hingga matanya nyaris melotot keluar. Setelah kamu menunggu lama, barulah dia menyeringai lebar, mengeluarkan sebuah kotak besi berkarat dari tasnya. "Ayo buka dan lihatlah, ini blind box paling populer saat ini."
+Kamu membukanya, tetapi ternyata di dalamnya hanya ada sedikit bekas hitam yang mengecewakan. Pedagang itu menggosok-gosokkan tangannya, memohon maaf dengan tatapan penuh penyesalan sembari mengatakan bahwa kamu boleh mencobanya sekali lagi.]]
   },
   Event_142118_Name = {
     Text = "Pedagang Compang-camping"
@@ -3642,8 +3645,8 @@ Kamu membukanya, namun menemukan di dalamnya hanya ada sedikit Cap Hitam yang me
   Event_142119_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_142119_Desc = {
     Text = [[
-Pedagang menerima barang yang kamu berikan, membolak-baliknya di bawah cahaya bulan, matanya hampir melotot keluar. Kamu menunggu cukup lama, baru kemudian ia menyeringai, mengeluarkan kotak besi berkarat dari dalam tasnya. "Ayo buka dan lihat, ini adalah blind box yang paling populer saat ini."
-Kamu membukanya, di dalamnya terdapat sesuatu.]]
+Pedagang itu mengambil barang yang kamu ulurkan, membolak-balikkannya di bawah sinar bulan hingga matanya nyaris melotot keluar. Setelah kamu menunggu lama, barulah dia menyeringai lebar, mengeluarkan sebuah kotak besi berkarat dari tasnya. "Ayo buka dan lihatlah, ini blind box paling populer saat ini."
+Kamu membukanya, dan di dalamnya terbaring sesuatu.]]
   },
   Event_142119_Name = {
     Text = "Pedagang Compang-camping"
@@ -4008,7 +4011,7 @@ Masih ada keselarasan berharga di antara kalian, jangan rusak itu.]]
     Text = "Tenggelam dengan Lembut"
   },
   Event_146267_ChoiceDesc1 = {
-    Text = "[Peroleh] Relik perak [(RelicConfig.Arg1)]"
+    Text = "[Peroleh] Relik \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
   },
   Event_146267_Desc = {
     Text = [[
@@ -4465,7 +4468,7 @@ William mengalihkan pandangannya darimu.
     Text = "Refleks Pavlov"
   },
   Event_146312_ChoiceDesc1 = {
-    Text = "[Pergi] Infeksi [(Skill.Arg1)], dapatkan 50 Segil Hitam"
+    Text = "[Peroleh] Relik \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
   },
   Event_146312_Desc = {
     Text = [[
@@ -4727,10 +4730,10 @@ Gigi taring putih pucat menusuk pelipismu, satu per satu gambar dicabut hingga k
   Event_146335_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_146335_Desc = {
     Text = [[
-Ia membungkuk ke arahmu, ujung hidungnya hampir menyentuh dahinya, ia tenggelam dalam kenikmatan yang mendalam, seolah mencium sepotong gula madu.
-Emosi-emosi yang bergolak gelisah itu dijilati hingga bersih.
-Ia mundur dengan dengkuran puas, sorot mata yang menggoda berkilat di kedalaman matanya.
-Ada bagian yang kosong di dadamu, namun anehnya... terasa jauh lebih ringan.]]
+Ia membungkuk ke arahmu, ujung hidungnya nyaris menyentuh dahimu. Ekspresinya tampak mabuk kepayang, seolah sedang mencium aroma madu.
+Emosi-emosi yang bergejolak gelisah itu dijilat hingga bersih tak tersisa.
+Ia mendengung puas lalu mundur, kilau memikat bergejolak di matanya.
+Dadamu terasa hampa sejenak, namun anehnya... terasa jauh lebih lega.]]
   },
   Event_146335_Name = {
     Text = "Pemangsa Rakus"
@@ -4783,11 +4786,11 @@ Di dalam rongga matanya yang kosong, ada sesuatu yang berkilauan.]]
   Event_146340_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_146340_Desc = {
     Text = [[
-Tidak bisa menghindar lagi.
-Kamu menggigit gigi, lalu melesat secepat mungkin, berharap bisa meloloskan diri dari pengawas itu dengan kecepatan.
-Burung gagak itu mengeluarkan suara aneh, mengepakkan sayapnya, dan dengan mudah mengikuti di atas kalian, bahkan dengan santai berputar-putar sekali.
+Tak bisa menghindarinya.
+Kau mengertakkan gigi, lalu melesat pergi, berharap bisa mengelabui si pengawas dengan kecepatanmu.
+Burung gagak itu menguak, mengepakkan sayap, lalu mengikuti kalian dari atas dengan mudah, bahkan sempat berputar-putar dengan santai.
 Keputusasaan yang dingin meresap ke dalam tubuh melalui tatapannya.
-Kalian tidak akan bisa kabur.]]
+Kalian tak akan bisa kabur.]]
   },
   Event_146340_Name = {
     Text = "Mimpi Lama II"
@@ -4805,7 +4808,7 @@ Kalian tidak akan bisa kabur.]]
     Text = "Keadilan yang Absurd"
   },
   Event_146342_ChoiceDesc1 = {
-    Text = "[Pergi] Infeksi [(Skill.Arg1)], dapatkan 50 Segil Hitam"
+    Text = "[Peroleh] Relik \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
   },
   Event_146342_Desc = {
     Text = [[
@@ -4838,6 +4841,1522 @@ Wilayah bersalju ini telah lama direndam oleh kematian, udara dipenuhi bau busuk
   },
   Event_148532_Name = {
     Text = "Fatamorgana Atas"
+  },
+  Event_151112_ChoiceDesc1 = {
+    Text = "[Terima]Dapatkan Artefak Perak pilih 1 dari 3"
+  },
+  Event_151112_ChoiceDesc2 = {
+    Text = "[Melarikan Diri]Dapatkan Artefak Perak\"(RelicConfig.Arg1)\"\"(RelicConfig.Arg2)\", terinfeksi dua kali\"(Skill.Arg3)\""
+  },
+  Event_151112_Desc = {
+    Text = "Tak, tak, tak, tak… Hak sepatu berbenturan dengan papan kayu, menghasilkan bunyi renyah yang menyenangkan.\nDua boneka berseragam pelajar sedang menari di atas panggung. Tiba-tiba, mereka menghentikan langkah tarian mereka dan berbalik mengulurkan tangan ke arahmu."
+  },
+  Event_151112_Name = {
+    Text = "Tarian Bertiga"
+  },
+  Event_151113_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151113_Desc = {
+    Text = [[
+Saat pena diangkat, kertas surat itu terbakar di dalam Domain, abu berjatuhan perlahan ke tangan.
+Ketika sadar kembali, ada sesuatu yang lenyap bersama dengan kertas surat itu.]]
+  },
+  Event_151113_Name = {
+    Text = "Pengakuan sepihak"
+  },
+  Event_151114_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151114_Desc = {
+    Text = "Kekuatan kasar tidak bisa memecahkan takdir, tapi mungkin kebijaksanaan bisa?\nKau mengamati jaring ini dengan saksama, mencoba mengintip jejak takdir darinya…"
+  },
+  Event_151114_Name = {
+    Text = "Jaring Pengikat Takdir"
+  },
+  Event_151115_ChoiceDesc1 = {
+    Text = "[Gunung Takut Kelaparan]"
+  },
+  Event_151115_ChoiceDesc2 = {
+    Text = "[Gunung Takut Kehilangan]"
+  },
+  Event_151115_ChoiceDesc3 = {
+    Text = "[Gunung Takut Kematian]"
+  },
+  Event_151115_Desc = {
+    Text = [[
+Kamu berjalan di tubuh sang gunung.
+Gemetaran gunung itu mengungkap rahasianya.
+Keserakahan gunung, menentukan ketakutan gunung.]]
+  },
+  Event_151115_Name = {
+    Text = "Rahasia Gunung"
+  },
+  Event_151116_ChoiceDesc1 = {
+    Text = "[Memberi makan tikus] Mendapatkan Relik perak [(RelicConfig.Arg1)], pilih untuk menginfeksi gejala sebanyak 1 kali."
+  },
+  Event_151116_ChoiceDesc2 = {
+    Text = "[Mengusir tikus] Pilih 1 dari 3 Kartu perintah untuk mendapatkan Terpesona:\"(EnchantConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151116_ChoiceDesc3 = {
+    Text = "[Mengabaikan tikus] Mendapatkan 25 Segil Hitam"
+  },
+  Event_151116_Desc = {
+    Text = [[
+Segala sesuatu di kapal ini berada dalam siklus reinkarnasi.
+Makhluk-makhluk kecil menjijikkan yang dipenuhi bulu kotor yang mencari nafkah di kapal ini tentu saja juga tidak bisa menghindari takdir semacam itu.
+Dalam siklus reinkarnasi yang berulang-ulang, mereka memakan segala yang bisa mereka lihat, namun tetap tidak bisa terpuaskan.
+ "La... par sekali..."
+Kawanan tikus mengeluarkan pekikan melengking yang menyakitkan dan tidak wajar.
+Siklus reinkarnasi yang berulang membuat mereka kelaparan tak tertahankan, mereka harus makan sesuatu.
+Segera, sekarang juga!]]
+  },
+  Event_151116_Name = {
+    Text = "Gerombolan Tikus yang Kelaparan"
+  },
+  Event_151117_ChoiceDesc1 = {
+    Text = "[Memeluk Rasa Sakit] Mendapatkan Relik Perak \"(RelicConfig.Arg1)\", Terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151117_ChoiceDesc2 = {
+    Text = "[Menolak Rasa Sakit] mendapatkan Relik emas \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\" dan \"(Skill.Arg3)\""
+  },
+  Event_151117_ChoiceDesc3 = {
+    Text = "[Mengabaikan Rasa Sakit] Mendapatkan 25 Segil Hitam"
+  },
+  Event_151117_Desc = {
+    Text = "Rasa sakit seperti batu keras, berakar dalam di dalam pikiran. Penderitaan yang semakin menyebar ibarat sulur, melilit setiap inci saraf, membengkokkan kesadaranmu."
+  },
+  Event_151117_Name = {
+    Text = "Rasa sakit fisik"
+  },
+  Event_151118_ChoiceDesc1 = {
+    Text = "[Penerima: ∞]terinfeksi[(Skill.Arg1)]"
+  },
+  Event_151118_ChoiceDesc2 = {
+    Text = "[Penerima: Diri Sendiri]menghapus 1 kartu"
+  },
+  Event_151118_ChoiceDesc3 = {
+    Text = "[Penerima: Guru]mendapatkan 25 Segil hitam"
+  },
+  Event_151118_Desc = {
+    Text = [[
+Ia memberikan seorang pengembara Domain sebuah kesempatan: sebuah kesempatan untuk terhubung dengan yang tidak dikenal. 
+Beberapa lembar kertas yang hancur, sebuah mesin tik yang mengeluarkan tinta, dan seorang penerima yang tidak dikenal serta satu arah. 
+Kehendak mungkin dapat menentukan ke mana pesanmu dapat disampaikan...]]
+  },
+  Event_151118_Name = {
+    Text = "Pengakuan sepihak"
+  },
+  Event_151119_ChoiceDesc1 = {
+    Text = "[Keluar] mendapatkan Relik perak \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151119_Desc = {
+    Text = [[
+"Licik... namun jawaban yang tepat."
+Pemilik suara tertarik dengan jawaban itu, sebuah benda perak muncul dari permukaan air. 
+"Ingatlah, segala sesuatu memiliki konsekuensi."]]
+  },
+  Event_151119_Name = {
+    Text = "Suara di Luar Dunia"
+  },
+  Event_151120_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151120_Desc = {
+    Text = "Mengembang, menyusut, siap meledak saat disentuh."
+  },
+  Event_151120_Name = {
+    Text = "Suara Bintang dan Bulan"
+  },
+  Event_151121_ChoiceDesc1 = {
+    Text = "[Menuju Spiral] Memandang ke ujung spiral"
+  },
+  Event_151121_ChoiceDesc2 = {
+    Text = "[Meninggalkan pertarungan] Mendapatkan 25 Segil Hitam"
+  },
+  Event_151121_Desc = {
+    Text = [[
+Di luar jendela kapal, permukaan laut sudah tidak terlihat lagi. 
+ Kaca memantulkan wajah pucatmu, dan di dalam murid matamu, "dirimu" juga menatap jendela kapal. 
+ Realitas dan Domain saling tumpang tindih, berbaur, akhirnya terdistorsi menjadi spiral ganda yang rumit.]]
+  },
+  Event_151121_Name = {
+    Text = "Jurang Spiral"
+  },
+  Event_151122_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151122_Desc = {
+    Text = [[
+Kamu terus mengelus tangan-tangan yang gelisah ini, berusaha menenangkannya. 
+ Tak lama kemudian, duniamu pun menjadi benar-benar tenang. 
+ Cinta selalu mendapat balasannya.]]
+  },
+  Event_151122_Name = {
+    Text = "Bekas Rawan Gelap"
+  },
+  Event_151123_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151123_Desc = {
+    Text = [[
+"Membosankan."Suara wanita itu menguap dengan malas.
+"Bawa kekuatanmu dan pergilah bertarung di klub."]]
+  },
+  Event_151123_Name = {
+    Text = "Gembok Takdir"
+  },
+  Event_151124_ChoiceDesc1 = {
+    Text = "[Keluar] Mendapatkan 25 Segil Hitam, terinfeksi [(Skill.Arg1)]"
+  },
+  Event_151124_Desc = {
+    Text = [[
+"Apakah kalian manusia tidak punya jawaban lain?"
+Pemilik suara mengeluarkan geraman tak sabar, membuat seluruh ruang bergetar. 
+"Rakus dan bodoh... inilah alasan aku muak dengan kalian."]]
+  },
+  Event_151124_Name = {
+    Text = "Suara di Luar Dunia"
+  },
+  Event_151125_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151125_Desc = {
+    Text = [[
+Kamu tenggelam dalam cairan kental. 
+Meskipun kamu berusaha keras untuk melepaskan diri, kamu hanya semakin terjerumus. 
+Kamu tidak bisa melarikan diri dari rawa ini sendirian.]]
+  },
+  Event_151125_Name = {
+    Text = "Tenggelam ke jurang"
+  },
+  Event_151126_ChoiceDesc1 = {
+    Text = "[Mengabaikan Jarum] memperoleh Relik emas \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151126_ChoiceDesc2 = {
+    Text = "[Tahan pointer] Mendapatkan Relik emas \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151126_ChoiceDesc3 = {
+    Text = "[Pergi] mendapatkan 50 Segil Hitam"
+  },
+  Event_151126_Desc = {
+    Text = "Kacha, kacha, ka——\nJarum takdir bergerak sedikit demi sedikit, suara mekanisme yang dingin terus bergeser menuju arah yang sangat tidak ingin kamu lihat."
+  },
+  Event_151126_Name = {
+    Text = "Di luar ujung jarum"
+  },
+  Event_151127_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151127_Desc = {
+    Text = "Kamu memperhatikan sebuah tangan yang berbeda dari yang lain. Tangan itu lembut, putih, dan sepanjang waktu menunjukkan ketenangan. \n Yang lebih penting—kamu mengenalinya, itu adalah tanganmu sendiri. \n Kamu dengan lembut menggenggamnya. \n Tangan itu juga menggenggam tanganmu. Kamu merasakan dingin yang menusuk dan kekosongan, kemudian rawa itu pun menghilang."
+  },
+  Event_151127_Name = {
+    Text = "Bekas Rawan Gelap"
+  },
+  Event_151128_ChoiceDesc1 = {
+    Text = "[Berdiskusi dengannya]Hapus 1 kartu perintah, dapatkan Arg1 Cap Hitam"
+  },
+  Event_151128_ChoiceDesc2 = {
+    Text = "[Diam Membisu]"
+  },
+  Event_151128_Desc = {
+    Text = "\"Akhir yang heroik memang begitu nyata, tapi kenyataan kita sudah begitu menyedihkan, bahkan dalam cerita pun, kita tak bisa memberinya tempat berlabuh yang indah…\"\nSang penulis naskah memejamkan mata, termenung. Dia tidak puas dengan akhir cerita ini."
+  },
+  Event_151128_Name = {
+    Text = "Akhir dari Naskah"
+  },
+  Event_151129_ChoiceDesc1 = {
+    Text = "[Peroleh] Relik \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151129_Desc = {
+    Text = [[
+Mesin dibongkar, kebenaran terungkap. 
+ Kehidupan yang penuh gejolak lenyap tanpa jejak, meninggalkan rasa puas karena kebenaran akhirnya terungkap.]]
+  },
+  Event_151129_Name = {
+    Text = "Ramalan Kartu"
+  },
+  Event_151130_ChoiceDesc1 = {
+    Text = "[Menghayal di Perapian]menghapus 1 kartu"
+  },
+  Event_151130_ChoiceDesc2 = {
+    Text = "[Mencoba Mengartikan]Dapatkan\"(RelicConfig.Arg1)\"，terinfeksi\"(Skill.Arg2)\""
+  },
+  Event_151130_Desc = {
+    Text = [[
+Kesadaranmu melayang di dalam kabut hitam yang tak berujung, menjelajahi citra mental dari banyak yang hidup dan yang mati. 
+ Dalam mimpi, mesin ketik yang ajaib mengeluarkan sepotong larik yang asing. Ini adalah kisah siapa lagi? 
+ Ia terukir di atas kertas yang tidak dikenal asal-usulnya, tulisan yang terdistorsi seolah ditulis oleh seorang pemabuk yang tersadar. 
+ Kamu didorong oleh dorongan tak terkatakan dalam mimpi, mengambil kertas itu, tinta melompat di antara cahaya api.]]
+  },
+  Event_151130_Name = {
+    Text = "Revelasi Mimpi"
+  },
+  Event_151131_ChoiceDesc1 = {
+    Text = "[Mendapatkan tatapan balik] Relik emas \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151131_ChoiceDesc2 = {
+    Text = "[Tear the Curtain] Pilih 1 dari 3 Kartu perintah untuk mendapatkan Orison: [(EnchantConfig.Arg1)]"
+  },
+  Event_151131_Desc = {
+    Text = [[
+Tirai terbuka, menampakkan banyak mata raksasa yang terdistorsi. 
+ Monster besar yang bersembunyi di balik pupil mata tersebut memperlihatkan rasa haus yang luar biasa dan mulai bergerak dengan gelisah.]]
+  },
+  Event_151131_Name = {Text = "Mata Ajaib"},
+  Event_151132_ChoiceDesc1 = {
+    Text = "[Kekuatan Pelindung]Dapatkan Relic Perak[(RelicConfig.Arg1)]"
+  },
+  Event_151132_ChoiceDesc2 = {
+    Text = "[Kebebasan untuk Melarikan Diri]1 kartu acak mendapatkan Terpesona:[(EnchantConfig.Arg1)]"
+  },
+  Event_151132_ChoiceDesc3 = {
+    Text = "[Menolak Menjawab]Dapatkan 50 Tinta Hitam"
+  },
+  Event_151132_Desc = {
+    Text = [[
+Alkohol dari Midnight Masquerade merayap ke kepalamu, membelenggumu bagai rantai. Mengikuti rantai yang dingin itu, suara seorang wanita muda bergema di benakmu.
+"Katakan padaku, Sayang. Takdir seperti apa yang sebenarnya kau inginkan?"]]
+  },
+  Event_151132_Name = {
+    Text = "Gembok Takdir"
+  },
+  Event_151133_ChoiceDesc1 = {
+    Text = "[Mencari Jalan Lain] Pilih 1 dari 3 Kartu perintah untuk mendapatkan Orison: [(EnchantConfig.Arg1)]"
+  },
+  Event_151133_ChoiceDesc2 = {
+    Text = "[Biarkan Dia Ada]Acak 3 kartu perintah untuk mendapatkan orison:\"(EnchantConfig.Arg1)\", terinfeksi\"(Skill.Arg2)\""
+  },
+  Event_151133_Desc = {
+    Text = "\"Menggerakkan jiwa, kamu perlu membimbing orang mati menuju akhir.\"\nBersamaan dengan kata-kata Dullesain, kamu seakan menyadari.\nBukan pengetahuan, dan bukan memori—melainkan sesuatu yang lebih mirip dengan beban, masuk dari kelopak mata kamu dan mengalir deras ke dalam otakmu.\nEmosimu tampaknya tidak lagi milik saat ini, ia mundur, memperlihatkan celah di alam semesta yang terabaikan.\nSemua yang bisa kamu rasakan, terhenti di sana, seperti telah sampai di ujung jalan."
+  },
+  Event_151133_Name = {Text = "Akhir Jiwa"},
+  Event_151134_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151134_Desc = {
+    Text = "Anehnya, meskipun itu adalah kata-kata yang belum pernah dipelajari, sepertinya kamu memahami maknanya.\nBaris puisi dipenuhi dengan kerinduan untuk orang yang dicintai, kerinduan ini melampaui hidup dan mati, dapat disampaikan dalam mimpimu.\nKamu samar-samar mengenali tulisan di akhir puisi—\nitu adalah 'Selene'."
+  },
+  Event_151134_Name = {
+    Text = "Revelasi Mimpi"
+  },
+  Event_151135_ChoiceDesc1 = {
+    Text = "[Memandang Cahaya] Pilih 1 dari 3 Kartu Perintah untuk mendapatkan Orison: \"(EnchantConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151135_ChoiceDesc2 = {
+    Text = "[Menyentuh dada] Pilih 1 Pembangun untuk dibangunkan, infeksi [(Skill.Arg1)]"
+  },
+  Event_151135_ChoiceDesc3 = {
+    Text = "[Lanjutkan Berlari] Dapatkan 25 Segil Hitam"
+  },
+  Event_151135_Desc = {
+    Text = [[
+Kamu merasa bingung, hanya bisa berlari dengan sekuat tenaga, tanpa waktu untuk berpikir banyak. 
+ Tiba-tiba, kamu merasakan dada kosong. 
+ Kamu menunduk untuk melihat, dan di tempat jantungmu seharusnya ada cahaya berbentuk kunci. 
+ Cahaya itu semakin terang, perlahan menyebar ke seluruh tubuhmu. 
+ Kamu melihat dirimu berubah menjadi sebuah bintang. 
+ Kamu tiba-tiba mengerti, mungkin inilah misi yang telah kamu cari selama ini.]]
+  },
+  Event_151135_Name = {
+    Text = "Melihat secara diam-diam"
+  },
+  Event_151136_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151136_Desc = {
+    Text = [[
+"Penjaga, jika tidak bisa bertahan lagi, jangan tanggung penderitaan sendirian."
+Kamu tidak akan menghindari rasa sakit, itu adalah bagian dari hidup yang seperti bayangan semu.
+Kamu tidak akan lari dari bayangan malam, karena kamu tidak takut dilahap oleh kegelapan di dalamnya.]]
+  },
+  Event_151136_Name = {
+    Text = "Rasa sakit fisik"
+  },
+  Event_151137_ChoiceDesc1 = {
+    Text = "[Peroleh] Relik \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151137_Desc = {
+    Text = [[
+"Kembalikan padaku, kembalikan padaku, itu adalah kekuatanku!"
+Gunung itu menangis, gunung itu meraung.
+Gunung tidak sanggup menanggungnya, segala yang pernah dimilikinya telah dirampas habis.]]
+  },
+  Event_151137_Name = {
+    Text = "Rahasia Gunung"
+  },
+  Event_151138_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151138_Desc = {
+    Text = [[
+"Pengecut."Suara wanita itu tidak menyembunyikan ejekan dalam tawanya.
+"Pergilah, sejauh mungkin."]]
+  },
+  Event_151138_Name = {
+    Text = "Gembok Takdir"
+  },
+  Event_151139_ChoiceDesc1 = {
+    Text = "[Mendongak] Pilih 1 dari 3 Kartu perintah untuk mendapatkan Orison: \"(EnchantConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151139_ChoiceDesc2 = {
+    Text = "[Pergi] Mendapatkan 25 Segil hitam"
+  },
+  Event_151139_Desc = {
+    Text = "Suara bising sesaat menghilang. Kerumunan di jalanan terdiam, mendongak menatap langit."
+  },
+  Event_151139_Name = {
+    Text = "Memandang ke Atas"
+  },
+  Event_151140_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151140_Desc = {
+    Text = [[
+Rasa ingin tahu mendorongmu untuk mengarahkan pandangan ke Kolam Bayangan. 
+ Gambar-gambar itu terendam dalam cairan merah tua, dan orang berdosa yang tubuhnya dipenuhi noda hitam pekat ternyata memiliki wajah yang sama dengan dirimu.]]
+  },
+  Event_151140_Name = {Text = "Lupakan"},
+  Event_151141_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151141_Desc = {
+    Text = [[
+Mungkin apa yang dikatakannya benar, itulah dirimu, pikiran paling tersembunyi dan paling kotor di lubuk hatimu.
+Setiap orang itu egois, kau tidak pernah semulia yang orang lain pikirkan.
+Kau merasakan penderitaan yang hina itu. Kau tahu yang telah berlalu sudah berlalu, dan penebusanmu ada di depan.]]
+  },
+  Event_151141_Name = {
+    Text = "Penderitaan Menjalar"
+  },
+  Event_151142_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151142_Desc = {
+    Text = "Bertemu, berpisah, dan berlalu begitu saja."
+  },
+  Event_151142_Name = {
+    Text = "Suara Bintang dan Bulan"
+  },
+  Event_151143_ChoiceDesc1 = {
+    Text = "[Mendengarkan Bulan] Terinfeksi [(Skill.Arg1)]"
+  },
+  Event_151143_ChoiceDesc2 = {
+    Text = "[Mendengarkan Bintang Kerdil] Terinfeksi [(Skill.Arg1)]"
+  },
+  Event_151143_ChoiceDesc3 = {
+    Text = "[Mendengarkan Meteor] Kehilangan 25 Segil Hitam"
+  },
+  Event_151143_Desc = {
+    Text = "Penuh semangat, terang, dan tak pernah pudar."
+  },
+  Event_151143_Name = {
+    Text = "Suara Bintang dan Bulan"
+  },
+  Event_151144_ChoiceDesc1 = {
+    Text = "[Melanjutkan Jatuh] Terinfeksi [(Skill.Arg1)], apakah akan terus jatuh?"
+  },
+  Event_151144_ChoiceDesc2 = {
+    Text = "[Meninggalkan pertarungan] Mendapatkan 25 Segil Hitam"
+  },
+  Event_151144_Desc = {
+    Text = [[
+"Kamu" mengundangmu. 
+Di kedalaman spiral,"kamu" dari masa lalu dan masa depan memberikanmu "hadiah" dari Dimensi yang berbeda.]]
+  },
+  Event_151144_Name = {
+    Text = "Jurang Spiral"
+  },
+  Event_151145_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151145_Desc = {
+    Text = [[
+Kamu membungkus kesadaranmu sendiri, sehingga mengisolasi dari godaan yang tidak diketahui.
+Kamu tersesat di ujung jiwa, hanya melihat dirimu sendiri.
+Memang, sebagai orang hidup, kamu tidak bisa memiliki kemampuan zombie.]]
+  },
+  Event_151145_Name = {Text = "Akhir Jiwa"},
+  Event_151146_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151146_Desc = {
+    Text = "Kertas surat itu menghilang dalam sekejap di Domain, dan kau mendengar kepedulian yang lembut namun penuh kelemahan. \n\"Dalam situasi seperti ini masih bisa memikirkanku, sungguh suatu kehormatan bagiku sebagai seorang guru. \nNamun, terakhir kali aku melangkah di Domain sudah terlalu lama, terlalu lama... Sekarang, aku hanya bisa membantu sejauh ini…\""
+  },
+  Event_151146_Name = {
+    Text = "Pengakuan sepihak"
+  },
+  Event_151147_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151147_Desc = {
+    Text = [[
+"Sangat disayangkan, kehati-hatianmu membuatmu kehilangan satu-satunya kesempatan untuk mengetahui kebenaran."
+Ia menghela napas, hancur tanpa suara.]]
+  },
+  Event_151147_Name = {
+    Text = "Memori Dalam"
+  },
+  Event_151148_ChoiceDesc1 = {
+    Text = "[Adalah Cermin Ritual Memphis]"
+  },
+  Event_151148_ChoiceDesc2 = {
+    Text = "[Kompas Arah]"
+  },
+  Event_151148_ChoiceDesc3 = {
+    Text = "[Saya tidak menjatuhkan apa pun]"
+  },
+  Event_151148_Desc = {
+    Text = [[
+"Pionir yang melintasi dimensi."
+
+Terdengar suara tua di telinga, seolah berasal dari zaman prasejarah, seolah menembus ribuan abad. 
+
+Dalam ketegangan luar biasa, kamu mendengar suara itu mengajukan pertanyaan yang terdengar agak familiar. 
+
+"Yang kamu jatuhkan, benda bulat ini, yang bisa membuatmu menggambar kartu di awal giliran, apa itu?"]]
+  },
+  Event_151148_Name = {
+    Text = "Suara di Luar Dunia"
+  },
+  Event_151149_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151149_Desc = {
+    Text = [[
+Kau memandangi tatapan-tatapan itu, lalu melambaikan tangan menyapa mereka.
+Segera, kau akan menghadiahkan klimaks cerita ini kepada mereka.]]
+  },
+  Event_151149_Name = {Text = "Penonton"},
+  Event_151150_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151150_Desc = {
+    Text = [[
+Kau berbalik, mencoba melupakan mata-mata di belakangmu. Tapi kau menyadari tubuhmu tampaknya sulit dikendalikan seperti biasa.
+Kau tahu, tatapan-tatapan itu, kau tidak akan pernah bisa melarikan diri darinya.]]
+  },
+  Event_151150_Name = {Text = "Penonton"},
+  Event_151151_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151151_Desc = {
+    Text = "Tirai cahaya perak melintas di depan mata, embusan angin yang berat membawa pergi semua suara."
+  },
+  Event_151151_Name = {
+    Text = "Pikiran Tanpa Dasar"
+  },
+  Event_151152_ChoiceDesc1 = {
+    Text = "[Potong talinya]terinfeksi\"(Skill.Arg1)\", mendapatkan Relik terkutuk\"(RelicConfig.Arg2)\""
+  },
+  Event_151152_ChoiceDesc2 = {
+    Text = "[Lepaskan ikatannya]terinfeksi dua kali\"(Skill.Arg1)\", mendapatkan Relik perak\"(RelicConfig.Arg2)\"serta\"(RelicConfig.Arg3)\""
+  },
+  Event_151152_ChoiceDesc3 = {
+    Text = "[Bantu dia bebas]mendapatkan Relik perak\"(RelicConfig.Arg1)\""
+  },
+  Event_151152_Desc = {
+    Text = [[
+"Ada yang bilang, hasrat tanpa batas adalah kekuatan pendorong yang membuat orang maju."
+ "Tapi ketika hasrat ini begitu kuat hingga tak bisa diabaikan, tak bisa diputus, aku hanya merasa hasrat dari dalam diriku sendiri ini telah berubah menjadi sangkar yang memenjarakanku."
+Dari kegelapan terdengar suara yang lemah tak bertenaga, kau tak bisa melihat wajah mereka, hanya sepasang tangan yang terikat.
+ "Hasrat-hasrat ini memakan ketakutan, kepengecut, harapan, dan penderitaanku, lalu sebaliknya memperkuat hasratku."
+Suara lemah tak bertenaga itu mengeluarkan permohonan terakhir.
+ "Aku rela menyerahkan segalanya! Orang baik, selamatkanlah aku... atau berikanlah aku kebebasan..."]]
+  },
+  Event_151152_Name = {
+    Text = "Hasrat yang Membelenggu"
+  },
+  Event_151153_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151153_Desc = {
+    Text = [[
+Kertas surat itu lenyap dalam sekejap di Domain, dan kamu mendengar sebuah desahan dingin. 
+"Kalau saja kamu bisa semangat mencari bantuan seperti ini saat ujianmu tidak lulus."]]
+  },
+  Event_151153_Name = {
+    Text = "Pengakuan sepihak"
+  },
+  Event_151154_ChoiceDesc1 = {
+    Text = "[Pergi Dengan Kesedihan]menggandakan kartu, jika menggandakan kartu gejala, mendapatkan 75 Segil hitam"
+  },
+  Event_151154_ChoiceDesc2 = {
+    Text = "[Pergi dengan Marah] Pilih 1 dari 3 Kartu perintah untuk mendapatkan Orison: [(EnchantConfig.Arg1)]"
+  },
+  Event_151154_Desc = {
+    Text = "Cairan memancar keluar dari murid, dingin dan deras membawa sebagian jiwa."
+  },
+  Event_151154_Name = {
+    Text = "Air Mata Pantai Hantu"
+  },
+  Event_151155_ChoiceDesc1 = {
+    Text = "[Penerima: Departemen Akademik]mendapatkan Relik perak[(RelicConfig.Arg1)]"
+  },
+  Event_151155_ChoiceDesc2 = {
+    Text = "[Penerima: Rekan]mendapatkan Relik perak[(RelicConfig.Arg1)]"
+  },
+  Event_151155_Desc = {
+    Text = "Saat kamu menuliskan nama penerima, kertas surat itu mengeluarkan asap tebal. Tangan tak terlihat melintasi kehampaan, dengan keras merebut kertas surat dari tanganmu—\n diiringi suara seperti mengunyah, tubuhmu tiba-tiba terasa berat. \n Namun, artefak di tanganmu memberitahumu bahwa perjalanan ini juga tidak sepenuhnya tanpa hasil."
+  },
+  Event_151155_Name = {
+    Text = "Pengakuan sepihak"
+  },
+  Event_151156_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151156_Desc = {
+    Text = [[
+Pada saat musuh melancarkan serangan, kamu segera melakukan balasan. 
+ Kamu dengan bijak mengenali wajah asli mereka, yang sebenarnya adalah sekumpulan binatang buas yang memperlihatkan taring. 
+ Kamu beruntung meraih kemenangan. 
+ Sekarang, berusaha melarikan diri, jangan sampai tertangkap oleh mereka.]]
+  },
+  Event_151156_Name = {
+    Text = "Tenggelam ke jurang"
+  },
+  Event_151157_ChoiceDesc1 = {
+    Text = "[Peroleh] Relik \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151157_Desc = {
+    Text = [[
+"Lapar, lapar."
+Gunung itu menangis, gunung itu meraung.
+Gunung tidak sanggup menanggungnya, perutnya kosong melompong.]]
+  },
+  Event_151157_Name = {
+    Text = "Rahasia Gunung"
+  },
+  Event_151158_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151158_Desc = {
+    Text = [[
+Kau berusaha mendekat dan mendengarkannya dengan saksama.
+Kupu-kupu itu mengepakkan sayapnya dan meninggalkan telapak tanganmu.
+Kau tidak mendengar apa pun.]]
+  },
+  Event_151158_Name = {
+    Text = "Istirahat Sang Kupu-kupu"
+  },
+  Event_151159_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151159_Desc = {
+    Text = [[
+Sofisme tidak akan pernah bisa mengganggumu. Kau tahu dengan jelas jalan seperti apa yang sedang kau tempuh, dan ke mana tujuan akhirmu.
+Duri-duri di dalam tubuhmu menghilang. Kau melangkah di jalan, seperti biasa.]]
+  },
+  Event_151159_Name = {
+    Text = "Penderitaan Menjalar"
+  },
+  Event_151160_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151160_Desc = {
+    Text = "Kau berpose, berdiri di depan kamera. Tegap, penasaran, sepenuh hati, bagaikan seorang penonton sejati.\nGluk—\nKamera menekan tombol rana, cairan hitam pekat meledak dari badan kamera, menyembur ke seluruh panggung.\nDi tengah bangkai kamera itu, film di dalamnya kosong tanpa gambar apa pun."
+  },
+  Event_151160_Name = {
+    Text = "Foto dari Kursi Penonton"
+  },
+  Event_151161_ChoiceDesc1 = {
+    Text = "[Hapus] Hapus satu Kartu Perintah, dapatkan Relik: [(RelicConfig.Arg1)]"
+  },
+  Event_151161_ChoiceDesc2 = {
+    Text = "[Usap] Hapus satu kartu serangan/pertahanan, dapatkan Orison: [(EnchantConfig.Arg1)]"
+  },
+  Event_151161_ChoiceDesc3 = {
+    Text = "[Muak] Mendapatkan 25 Segil hitam"
+  },
+  Event_151161_Desc = {
+    Text = [[
+"Apakah kamu menyukai tubuhku yang tersisa? Jika bisa, bisakah kamu membantu menyusun kembali tubuhku?"
+Patung gips dengan hanya setengah tubuh menggerakkan bibirnya, suara lembut seperti kain tipis jatuh di telinga, mengalir dari bibir dan giginya yang seharusnya keras dan dingin.]]
+  },
+  Event_151161_Name = {
+    Text = "Menyusun Sisa-sisa Tubuh"
+  },
+  Event_151162_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151162_Desc = {
+    Text = "Kamu membaca kertas yang sudah usang dan rusak, kalimat-kalimat yang terpecah mengalir dari mulutmu, \"Leluhur\", \"Anak Suci\", \"Kematian Abadi\", \"Memori Panjang\" dan kata-kata lainnya membanjiri pikiranmu, merangsang sarafmu yang sudah menjadi sensitif dan rapuh karena mimpi buruk."
+  },
+  Event_151162_Name = {
+    Text = "Kode Rahasia·Atas"
+  },
+  Event_151163_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151163_Desc = {
+    Text = [[
+Udara di dalam alveolus perlahan lenyap, kamu mencoba bernapas di dalam air.
+Betapa bodoh tindakannya, namun kamu berhasil.
+Alveolusmu terisi kembali, kamu bisa bernapas dengan lega.
+Namun apa sebenarnya yang terus-menerus kamu hirup itu?]]
+  },
+  Event_151163_Name = {
+    Text = "Tenggelam ke jurang"
+  },
+  Event_151164_ChoiceDesc1 = {
+    Text = "[Menghindari Pandangan] Bangun 1 Pembangun secara acak"
+  },
+  Event_151164_ChoiceDesc2 = {
+    Text = "[Tatapan Langsung] Pilih 1 Pembangun untuk dibangunkan dan kurangi konsumsi aritmetika kartu bangun sebesar 2 poin. Infeksi [(Skill.Arg1)]"
+  },
+  Event_151164_ChoiceDesc3 = {
+    Text = "[Pergi] mendapatkan 50 Segil Hitam"
+  },
+  Event_151164_Desc = {
+    Text = [[
+Saat kau melangkah ke atas panggung, kau mendengar bisikan-bisikan. Kau menoleh ke belakang, sepuluh ribu pasang mata penonton melayang di sekeliling panggung, menatapmu.
+Ayo! kata mereka. Drama yang menakjubkan, apakah akan berhenti di sini?
+Menarilah! kata mereka. Bawakan klimaks dari tarian ini untuk kami!]]
+  },
+  Event_151164_Name = {Text = "Penonton"},
+  Event_151165_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151165_Desc = {
+    Text = "Manik mata pucat pada tubuh yang cacat itu perlahan berputar, menatap sosokmu yang berbalik pergi, menyunggingkan senyuman suram."
+  },
+  Event_151165_Name = {
+    Text = "Menyusun Sisa-sisa Tubuh"
+  },
+  Event_151166_ChoiceDesc1 = {
+    Text = "[Ambil Foto] Hapus hingga 3 Kartu gejala"
+  },
+  Event_151166_ChoiceDesc2 = {
+    Text = "[Mengamati itu] dapat memperoleh 25 Segil Hitam"
+  },
+  Event_151166_Desc = {
+    Text = [[
+"Jadi, kamu mencatat semuanya dengan jujur."
+"Ya, kebenaran ada di dalam film itu."
+Suara percakapan tiba-tiba terhenti, tak terhitung pasang mata tak terlihat serentak menunjuk padamu, seolah menunggu putusan akhirmu.]]
+  },
+  Event_151166_Name = {Text = "Lupakan"},
+  Event_151167_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151167_Desc = {
+    Text = [[
+Sebuah ingatan yang melampaui pemahaman disuntikkan ke dalam otakmu, menghancurkan rasionalitasmu langsung.
+Dalam gambar yang seolah dipercepat, satu-satunya adegan yang kamu ingat adalah: kuil segitiga
+Itu adalah karya besar @2 ras serangga untuk kebodohan yang hebat @4.]]
+  },
+  Event_151167_Name = {
+    Text = "Memori Dalam"
+  },
+  Event_151168_ChoiceDesc1 = {
+    Text = "[Baca] Pilih 1 dari 3 Kartu perintah untuk mendapatkan Orison: [(EnchantConfig.Arg1)]"
+  },
+  Event_151168_ChoiceDesc2 = {
+    Text = "[Ke tangan] Terinfeksi \"(Skill.Arg1)\", mendapatkan Relik: \"(RelicConfig.Arg2)\""
+  },
+  Event_151168_Desc = {
+    Text = [[
+Selembar kertas yang menguning jatuh dari jubah Penerang cahaya kuil. 
+ Di atas kertas itu tertulis rapat teks aneh dengan bentuk yang unik, beberapa terlihat seperti simbol piktograf, beberapa anehnya mengarah ke atas, dan beberapa huruf bahkan saling tumpang tindih, hanya sedikit kata yang dapat dibaca dengan susah payah.]]
+  },
+  Event_151168_Name = {
+    Text = "Kode Rahasia·Atas"
+  },
+  Event_151169_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151169_Desc = {
+    Text = [[
+Itu adalah telegram yang ditujukan ke Jurang Neraka.
+"Jangan terburu-buru, anak-anakku. Gerbang penjara akan segera terbuka, kebebasan kalian akan segera tiba."]]
+  },
+  Event_151169_Name = {
+    Text = "Telegram Dimensi"
+  },
+  Event_151170_ChoiceDesc1 = {
+    Text = "[Melanjutkan Jatuh] Terinfeksi [(Skill.Arg1)], apakah akan terus jatuh?"
+  },
+  Event_151170_ChoiceDesc2 = {
+    Text = "[Meninggalkan pertarungan] Mendapatkan 25 Segil Hitam"
+  },
+  Event_151170_Desc = {
+    Text = [[
+"Kamu"mengundangmu. 
+Di kedalaman spiral, "kamu"dari masa lalu dan masa depan memberikanmu "hadiah"dari Dimensi yang berbeda.]]
+  },
+  Event_151170_Name = {
+    Text = "Jurang Spiral"
+  },
+  Event_151171_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151171_Desc = {
+    Text = "\"Begitu rupanya, aku mengerti, Kakak…\"\n\"Sang penulis naskah tak pernah bisa mengubah akhir cerita karakternya. Takdir yang tragis itu sudah ditentukan sejak awal, bahkan kau pun tak pernah bisa mengubahnya…\"\nIsak tangis yang menyedihkan itu menghilang. Mesin tik sang penulis naskah berubah menjadi kupu-kupu, berterbangan ke dalam Teater Takdir yang kosong, tak terlihat lagi jejaknya."
+  },
+  Event_151171_Name = {
+    Text = "Akhir dari Naskah"
+  },
+  Event_151172_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151172_Desc = {
+    Text = [[
+Kamu dengan fokus penuh merobek tirai itu. 
+Mata raksasa di bawah tanganmu berubah menjadi sepotong kain yang hancur dan kehilangan kesan tiga dimensi.]]
+  },
+  Event_151172_Name = {Text = "Mata Ajaib"},
+  Event_151173_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151173_Desc = {
+    Text = "\"Bagaimana seseorang yang tidak mempertanyakan takdir bisa mengharapkan jawaban dari takdir?\""
+  },
+  Event_151173_Name = {
+    Text = "Gembok Takdir"
+  },
+  Event_151174_ChoiceDesc1 = {
+    Text = "[Abaikan itu] Dapatkan 1 dari 3 Orison"
+  },
+  Event_151174_ChoiceDesc2 = {
+    Text = "[Menyentuhnya] 1 Kartu perintah acak mendapatkan Orison: \"(EnchantConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151174_Desc = {
+    Text = [[
+Sesuatu yang aneh mirip spora menarik perhatianmu.
+Ia seperti ubur-ubur tipis yang terbuat dari daging, dan seperti serat saraf yang menyimpan sinyal di dalam otak.
+"Datang dan sentuh saya." Ia menggoda tanpa suara, "Saya akan, menunjukkan kepada Anda sebuah kenangan yang kejam."]]
+  },
+  Event_151174_Name = {
+    Text = "Memori Dalam"
+  },
+  Event_151175_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151175_Desc = {
+    Text = [[
+Kamu menatap kedua tanganmu, seluruh tubuhmu, hatimu dipenuhi dengan harapan dan tekad. 
+Jika semua ini adalah takdir, kamu sudah siap menghadapi segalanya. 
+Di saat terakhir, jika ada pintu menuju surga atau neraka, maka biarlah kamu yang membuka pintu itu untuk dunia.]]
+  },
+  Event_151175_Name = {
+    Text = "Melihat secara diam-diam"
+  },
+  Event_151176_ChoiceDesc1 = {
+    Text = "[Mengamati dengan tenang] Cobalah bertahan hidup"
+  },
+  Event_151176_ChoiceDesc2 = {
+    Text = "[Mengayunkan senjata] Cobalah untuk menembus pengepungan"
+  },
+  Event_151176_ChoiceDesc3 = {
+    Text = "[Menggenggam satu tangan] Mendapatkan 25 Segil Hitam"
+  },
+  Event_151176_Desc = {
+    Text = "Tanah di bawah kakimu tiba-tiba muncul sebuah rawa hitam, tak terhitung tangan muncul dari dalamnya. \n Mereka memiliki berbagai macam warna kulit, bahan, dan tekstur, biru merak, bersisik, bermata, seolah berasal dari berbagai dimensi dan ruang, berusaha menarik korban malang berikutnya ke dalam keluarga besar mereka. \n Kamu memutuskan——"
+  },
+  Event_151176_Name = {
+    Text = "Bekas Rawan Gelap"
+  },
+  Event_151177_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151177_Desc = {
+    Text = "Segalanya berjalan seperti biasa, kehancuran datang tepat pada waktunya. Di antara sisa-sisa yang belum habis terbakar, tersembunyi barang berharga, tenggelam dalam bayangan namun tetap berkilauan."
+  },
+  Event_151177_Name = {
+    Text = "Di luar ujung jarum"
+  },
+  Event_151178_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151178_Desc = {
+    Text = [[
+Aktor tak dikenal, langkah tarian yang berbahaya. Benar, melarikan diri selalu yang paling aman.
+Kamu berbalik dan berlari, menyibak tirai teater, lalu, kamu berdiri di atas panggung. Boneka-boneka itu meraih tanganmu dan menari dengan riang.
+Panggung takdir, tidak pernah ada pilihan.]]
+  },
+  Event_151178_Name = {
+    Text = "Tarian Bertiga"
+  },
+  Event_151179_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151179_Desc = {
+    Text = [[
+Mesin dibongkar, kebenaran terungkap. 
+ Kehidupan yang penuh gejolak lenyap tanpa jejak, meninggalkan rasa puas karena kebenaran akhirnya terungkap.]]
+  },
+  Event_151179_Name = {Text = "Slot Relic"},
+  Event_151180_ChoiceDesc1 = {
+    Text = "[Ambil Foto]Pilih 1 dari 3 kartu perintah untuk mendapatkan Terpesona: [(EnchantConfig.Arg1)]"
+  },
+  Event_151180_Desc = {
+    Text = [[
+Menghadap lensa, kau merasa sedikit gugup. Mungkin pose ini akan lebih bagus? Atau yang itu?
+Kau masih ragu-ragu, tapi kau bisa melihat kamera itu sudah sangat tidak sabar.]]
+  },
+  Event_151180_Name = {
+    Text = "Foto dari Kursi Penonton"
+  },
+  Event_151181_ChoiceDesc1 = {
+    Text = "[Melawan Pikiran Jahat] Mendapatkan Relik Perak \"(RelicConfig.Arg1)\", Terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151181_ChoiceDesc2 = {
+    Text = "[Memeluk Pikiran Jahat] mendapatkan Relik perak \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151181_ChoiceDesc3 = {
+    Text = "[Wake Up and Leave] Mendapatkan 25 Segil Hitam"
+  },
+  Event_151181_Desc = {
+    Text = [[
+Pikiran jahat menjadi pedang, seakan-akan gigi yang tajam. 
+ Mereka menggigit akal sehat yang semakin melemah di dalam Domain, melahap sisa-sisa kehendak, sama seperti perbuatan jahat yang dilakukan oleh realitas terhadapmu...]]
+  },
+  Event_151181_Name = {
+    Text = "Pikiran Tanpa Dasar"
+  },
+  Event_151182_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151182_Desc = {
+    Text = [[
+Membengkokkan, merayap, merangkak... kamu mencoba segala cara untuk melepaskan diri dari lengan-lengan yang menjengkelkan ini. 
+Akhirnya, kamu berhasil melarikan diri, namun dengan harga satu set seragam sekolah baru, dua tulang rusuk, dan ratusan helai rambut.]]
+  },
+  Event_151182_Name = {
+    Text = "Bekas Rawan Gelap"
+  },
+  Event_151183_ChoiceDesc1 = {
+    Text = "[Meronta]Ambil secara acak 3 kartu perintah dari dek, pilih 1 kartu untuk dihapus, dapatkan 75 Tinta Hitam"
+  },
+  Event_151183_ChoiceDesc2 = {
+    Text = "[Berpikir]Ambil secara acak 3 kartu perintah dari dek, pilih 1 kartu untuk memasukkan salinan aslinya ke dek, dapatkan 25 Tinta Hitam"
+  },
+  Event_151183_ChoiceDesc3 = {
+    Text = "[Beristirahat]Dapatkan 50 Tinta Hitam"
+  },
+  Event_151183_Desc = {
+    Text = [[
+Perasaan yang familiar menyergapmu, bedanya, sensasi lengket itu, insting tak berdaya untuk melawan, kali ini jauh lebih kuat, jauh lebih mematikan dari sebelumnya.
+Ngengat jatuh ke dalam jaring laba-laba, dan kau pun telah melangkah ke atas panggung.]]
+  },
+  Event_151183_Name = {
+    Text = "Jaring Pengikat Takdir"
+  },
+  Event_151184_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151184_Desc = {
+    Text = [[
+Kamu sangat panik dan memekikkan suara melengkung yang menusuk telinga. 
+Tampaknya suaramu membuat tangan yang semula gelisah ragu-ragu selama sesaat. 
+Kamu langsung memanfaatkan kesempatan ini untuk melarikan diri.]]
+  },
+  Event_151184_Name = {
+    Text = "Bekas Rawan Gelap"
+  },
+  Event_151185_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151185_Desc = {
+    Text = [[
+Kau membiarkan jiwa pergi jauh.
+Di tepi 'diri', kau seolah mendengar bisikan para arwah.
+Tetapi ketika kau mendengarkannya dengan seksama, semuanya menghilang.]]
+  },
+  Event_151185_Name = {Text = "Akhir Jiwa"},
+  Event_151186_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151186_Desc = {
+    Text = "Kamu memperhatikan sebuah tangan yang berbeda dari yang lain. Tangan itu lembut, putih, dan sepanjang waktu menunjukkan ketenangan. \n Yang lebih penting—kamu mengenalinya, itu adalah tanganmu sendiri. \n Kamu segera mengambil keputusan dan memutuskannya dengan keras. \n Di telinga terdengar banyak jeritan tajam, rawa akhirnya menghilang."
+  },
+  Event_151186_Name = {
+    Text = "Bekas Rawan Gelap"
+  },
+  Event_151187_ChoiceDesc1 = {
+    Text = "[Rasakan]Pilih 1 Artefak untuk diubah menjadi Artefak Emas[(RelicConfig.Arg1)]"
+  },
+  Event_151187_ChoiceDesc2 = {
+    Text = "[Gaze] Mendapatkan Relik perak \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151187_ChoiceDesc3 = {
+    Text = "[Mengabaikan] Mendapatkan 25 Segil Hitam"
+  },
+  Event_151187_Desc = {
+    Text = "Di jalanan Kassalim, cahaya menyilaukan dari sebuah toko kristal menarik perhatianmu. Kamu mendatangi toko itu dan mengambil sebuah kristal berbentuk inti perak."
+  },
+  Event_151187_Name = {
+    Text = "Rahasia Kristal"
+  },
+  Event_151188_ChoiceDesc1 = {
+    Text = "[Mengusir] 1 Kartu perintah acak mendapatkan Orison: \"(EnchantConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151188_ChoiceDesc2 = {
+    Text = "[Dengarkan]Pilih 1 dari 3 kartu perintah untuk mendapat Terpesona:[(EnchantConfig.Arg1)]"
+  },
+  Event_151188_ChoiceDesc3 = {
+    Text = "[Pergi] Mendapatkan 25 Segil hitam"
+  },
+  Event_151188_Desc = {
+    Text = [[
+Seekor kupu-kupu mendarat lembut di tanganmu. Corak indahnya bagaikan bola mata, menatapmu dalam diam.
+Mungkin, ia ingin memberitahumu sesuatu?]]
+  },
+  Event_151188_Name = {
+    Text = "Istirahat Sang Kupu-kupu"
+  },
+  Event_151189_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151189_Desc = {
+    Text = [[
+"Jangan mendongak. Pergi dari sini."
+Kamu mendengar suara takdir. Kamu sangat ingin memandang langit, tapi kamu tahu, dia benar.]]
+  },
+  Event_151189_Name = {
+    Text = "Memandang ke Atas"
+  },
+  Event_151190_ChoiceDesc1 = {
+    Text = "[Peroleh] Relik \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151190_Desc = {
+    Text = [[
+Rasa ingin tahu mendorongmu untuk mengarahkan pandangan ke Kolam Bayangan. 
+ Gambar-gambar itu terendam dalam cairan merah tua, dan orang berdosa yang tubuhnya dipenuhi noda hitam pekat ternyata memiliki wajah yang sama dengan dirimu.]]
+  },
+  Event_151190_Name = {
+    Text = "Ramalan Kartu"
+  },
+  Event_151191_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151191_Desc = {
+    Text = "Kau tidak akan pernah menerima takdir. Kau tidak akan pernah menerima pemenjaraan.\nKau meronta sekuat tenaga, dan setelah mengorbankan salah satu anggota tubuh ngengat, kau akhirnya berhasil melarikan diri…"
+  },
+  Event_151191_Name = {
+    Text = "Jaring Pengikat Takdir"
+  },
+  Event_151192_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151192_Desc = {
+    Text = [[
+"Kau pikir aku tidak pernah mencoba memotongnya? Tidak, saat kau melawan hasrat, mereka hanya menjadi semakin kuat!"
+Merasakan tali hasrat yang semakin mengencang, bahkan mengiris daging, suara itu mengeluarkan teriakan putus asa.
+ "Aku tidak akan pernah bisa lepas dari mereka... selamanya!"]]
+  },
+  Event_151192_Name = {
+    Text = "Hasrat yang Membelenggu"
+  },
+  Event_151193_ChoiceDesc1 = {
+    Text = "[Mendengarkan Matahari] mendapatkan Relik perak [(RelicConfig.Arg1)]"
+  },
+  Event_151193_ChoiceDesc2 = {
+    Text = "[Pergi] Mendapatkan 25 Segil hitam"
+  },
+  Event_151193_Desc = {
+    Text = [[
+Dalam jalinan antara kenyataan dan ilusi, benda langit berputar selamanya mengikuti orbit yang telah ditentukan. 
+ Ribuan kali berselisih, memainkan satu demi satu lagu yang aneh dan lancar...]]
+  },
+  Event_151193_Name = {
+    Text = "Suara Bintang dan Bulan"
+  },
+  Event_151194_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151194_Desc = {
+    Text = "Bukti material yang penting sebaiknya disimpan dengan serius dan diserahkan kepada departemen sejarah untuk penelitian serta analisis."
+  },
+  Event_151194_Name = {
+    Text = "Kode Rahasia·Atas"
+  },
+  Event_151195_ChoiceDesc1 = {
+    Text = "[Melanjutkan jatuh] Mendapatkan Relik perak [(RelicConfig.Arg1)], apakah akan melanjutkan jatuh?"
+  },
+  Event_151195_ChoiceDesc2 = {
+    Text = "[Meninggalkan pertarungan] Mendapatkan 25 Segil Hitam"
+  },
+  Event_151195_Desc = {
+    Text = [[
+"Kamu"mengundangmu. 
+Di kedalaman spiral, "kamu"dari masa lalu dan masa depan memberikanmu "hadiah"dari Dimensi yang berbeda.]]
+  },
+  Event_151195_Name = {
+    Text = "Jurang Spiral"
+  },
+  Event_151196_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151196_Desc = {
+    Text = "Berubah-ubah, dingin menyayat, seakan dekat namun sulit dijangkau."
+  },
+  Event_151196_Name = {
+    Text = "Suara Bintang dan Bulan"
+  },
+  Event_151197_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151197_Desc = {
+    Text = "Kamu tidak akan mudah tertipu, lalu dengan tegas berbalik badan dan meninggalkan tempat ini."
+  },
+  Event_151197_Name = {
+    Text = "Garis Retak Bergerak"
+  },
+  Event_151198_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151198_Desc = {
+    Text = "Kamu menghentikan jarum, potongan perak berkilau mengiris telapak tangan yang lembut, kehancuran belum tiba, tetapi bayangan di kakimu ditelan oleh kegelapan malam yang pekat seperti tinta."
+  },
+  Event_151198_Name = {
+    Text = "Di luar ujung jarum"
+  },
+  Event_151199_ChoiceDesc1 = {
+    Text = "[Meninggalkan]"
+  },
+  Event_151199_Desc = {
+    Text = [[
+Ini hanyalah Domain.
+Apa yang ingin kau lindungi, dan apa yang ingin kau hindari, adalah realitas yang unik.]]
+  },
+  Event_151199_Name = {
+    Text = "Jurang Spiral"
+  },
+  Event_151200_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151200_Desc = {
+    Text = [[
+Lidah api melilit noda tinta, meninggalkan jejak darah yang berceceran. 
+ Saat itu, kamu terjatuh di tepi mimpi dan kenyataan. Kamu melihat dirimu berubah menjadi seorang perempuan kecil, menggenggam tangan Doresain dan berdansa bersamanya. 
+ Ketika kamu terbangun dan melihat Doresain lagi, kesedihan yang berat melanda otakmu.]]
+  },
+  Event_151200_Name = {
+    Text = "Revelasi Mimpi"
+  },
+  Event_151201_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151201_Desc = {
+    Text = [[
+Rasa ingin tahu mendorongmu untuk mengarahkan pandangan ke Kolam Bayangan. 
+ Gambar-gambar itu terendam dalam cairan merah tua, dan orang berdosa yang tubuhnya dipenuhi noda hitam pekat ternyata memiliki wajah yang sama dengan dirimu.]]
+  },
+  Event_151201_Name = {Text = "Gadai"},
+  Event_151202_ChoiceDesc1 = {
+    Text = "[Satu per satu dihancurkan] 1 Relik perak acak ditingkatkan menjadi Relik emas [(RelicConfig.Arg1)]"
+  },
+  Event_151202_ChoiceDesc2 = {
+    Text = "[Mengelilingi dua orang] memperoleh Relik perak \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151202_ChoiceDesc3 = {
+    Text = "[Menguping Percakapan] Mendapatkan 25 Segil Hitam"
+  },
+  Event_151202_Desc = {
+    Text = [[
+Dua orang Aram berjaga di pintu gerbang pabrik. 
+Salah satunya dengan santai berkeliling, mencoba mengajak yang lain berbicara. 
+"Ada yang bilang, Nyonya Juliette sedang menghitung jumlah tim yang berusaha menembus Dinding Badai lagi."
+"Aku benar-benar tidak boleh terpilih."]]
+  },
+  Event_151202_Name = {
+    Text = "Pengawal Gerbang yang Santai"
+  },
+  Event_151202_Tips1 = {
+    Text = "Belum memiliki Relik perak"
+  },
+  Event_151203_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151203_Desc = {
+    Text = [[
+Mesin dibongkar, kebenaran terungkap. 
+ Kehidupan yang penuh gejolak lenyap tanpa jejak, meninggalkan rasa puas karena kebenaran akhirnya terungkap.]]
+  },
+  Event_151203_Name = {Text = "Lupakan"},
+  Event_151204_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151204_Desc = {
+    Text = "Ujung jarimu menyentuh patung itu, tetapi terkadang ada lekukan yang secara tak terduga terasa lembut. Kamu selalu mengira itu hanya ilusi."
+  },
+  Event_151204_Name = {
+    Text = "Menyusun Sisa-sisa Tubuh"
+  },
+  Event_151205_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151205_Desc = {
+    Text = [[
+Kamu mengumpulkan keberanian untuk menatap balik. 
+Mata raksasa di tirai tiba-tiba menyeringai dengan gerakan yang mengerikan, keteguhanmu mengalami guncangan dan akhirnya runtuh.]]
+  },
+  Event_151205_Name = {Text = "Mata Ajaib"},
+  Event_151206_ChoiceDesc1 = {
+    Text = "[Memotong satu tangan] Pilih 1 dari 3 Kartu perintah untuk mendapatkan Orison: [(EnchantConfig.Arg1)]"
+  },
+  Event_151206_ChoiceDesc2 = {
+    Text = "[Tenangkan mereka] Pilih 1 dari 3 Kartu Perintah untuk mendapatkan Orison: [(EnchantConfig.Arg1)]"
+  },
+  Event_151206_Desc = {
+    Text = [[
+Kamu mengayunkan bilah tajam di tanganmu, memotong mereka satu per satu. 
+ Berbagai macam cipratan darah mengenai tubuhmu, wajahmu, dan rambutmu, namun kamu tidak menyadarinya. 
+ Ribuan tangan bersamaan mengeluarkan jeritan kesakitan, rawa itu menghilang. 
+ Hingga satu minggu kemudian, kamu tidak lagi mendengar tangisan itu dalam mimpi burukmu.]]
+  },
+  Event_151206_Name = {
+    Text = "Bekas Rawan Gelap"
+  },
+  Event_151207_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151207_Desc = {
+    Text = [[
+Kamu tidak punya waktu untuk merenung, kamu hanya ingin segera menyelamatkan semua yang runtuh ini. 
+Jika kamu berubah menjadi bintang, biarkan dirimu menjadi meteor. 
+Asalkan bisa menerangi langit malam, meskipun pada akhirnya akan jatuh.]]
+  },
+  Event_151207_Name = {
+    Text = "Melihat secara diam-diam"
+  },
+  Event_151208_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151208_Desc = {
+    Text = [[
+Meskipun unggul dalam jumlah, keberanian tikus-tikus kotor itu bahkan lebih kecil dari tubuh mereka.
+Mereka terintimidasi oleh sikapmu yang tegas, dan bubar kocar-kacir.]]
+  },
+  Event_151208_Name = {
+    Text = "Gerombolan Tikus yang Kelaparan"
+  },
+  Event_151209_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151209_Desc = {
+    Text = "Kamu tahu bahwa kamu harus terus maju, meskipun tersandung, meskipun jatuh."
+  },
+  Event_151209_Name = {
+    Text = "Rasa sakit fisik"
+  },
+  Event_151210_ChoiceDesc1 = {
+    Text = "[Apakah akan terus jatuh] 1 Kartu perintah acak mendapatkan Orison: [(EnchantConfig.Arg1)], apakah akan terus jatuh?"
+  },
+  Event_151210_ChoiceDesc2 = {
+    Text = "[Meninggalkan pertarungan] Mendapatkan 25 Segil Hitam"
+  },
+  Event_151210_Desc = {
+    Text = [[
+"Kamu" mengundangmu. 
+Di kedalaman spiral,"kamu" dari masa lalu dan masa depan memberikanmu "hadiah" dari Dimensi yang berbeda.]]
+  },
+  Event_151210_Name = {
+    Text = "Jurang Spiral"
+  },
+  Event_151211_ChoiceDesc1 = {
+    Text = "[Ambil Foto] Batas Relik -1, dapatkan Relik emas \"(RelicConfig.Arg1)\""
+  },
+  Event_151211_ChoiceDesc2 = {
+    Text = "[Amati] Batas Relik -2, dapatkan Relik emas \"(RelicConfig.Arg1)\", dapatkan Relik perak \"(RelicConfig.Arg2)\""
+  },
+  Event_151211_Desc = {
+    Text = [[
+"Jadi, kamu mencatat semuanya dengan jujur."
+"Ya, kebenaran ada di dalam film itu."
+Suara percakapan tiba-tiba terhenti, tak terhitung pasang mata tak terlihat serentak menunjuk padamu, seolah menunggu putusan akhirmu.]]
+  },
+  Event_151211_Name = {Text = "Gadai"},
+  Event_151212_ChoiceDesc1 = {
+    Text = "[Keluar] Infeksi [(Skill.Arg1)]"
+  },
+  Event_151212_ChoiceDesc2 = {
+    Text = "[Keluar] Infeksi [(Skill.Arg1)]"
+  },
+  Event_151212_ChoiceDesc3 = {
+    Text = "[Keluar] Infeksi [(Skill.Arg1)]"
+  },
+  Event_151212_Desc = {
+    Text = [[
+"Tidak! Kami tidak mau ini! Kami mau sesuatu yang lebih... lezat."
+ "Dan itu adalah... daging dan darahmu!"
+Gerombolan tikus mengeluarkan jeritan nyaring, bergegas ke arahmu.
+Tampaknya kebaikan hati yang berlebihan, terkadang justru mendatangkan masalah.]]
+  },
+  Event_151212_Name = {
+    Text = "Gerombolan Tikus yang Kelaparan"
+  },
+  Event_151213_ChoiceDesc1 = {
+    Text = "[Tahan Rasa Sakit]Tingkatkan HP maksimal sebesar Arg1 poin"
+  },
+  Event_151213_ChoiceDesc2 = {
+    Text = "[Membantah Rasa Sakit] 1 Kartu perintah acak mendapatkan Orison: \"(EnchantConfig.Arg1)\", terinfeksi 1 \"(Skill.Arg2)\""
+  },
+  Event_151213_Desc = {
+    Text = "\"Kau tidak pernah peduli dengan kematian Liz. Kau tidak pernah peduli dengan siapa pun.\"\n\"Yang kau pedulikan hanyalah dirimu sendiri… Semua orang di sekitarmu hanyalah alat bagimu menuju kebebasan dan ketenangan.\"\n\"Bukankah begitu… Penjaga Rahasia?\"\nBisikan sang pembawa acara bergema di telingamu. Jantungmu terasa diremas, menyusut, rasa sakit yang hebat menjalar ke seluruh tubuhmu seiring kata-katanya…"
+  },
+  Event_151213_Name = {
+    Text = "Penderitaan Menjalar"
+  },
+  Event_151214_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151214_Desc = {
+    Text = [[
+Kalian terbagi menjadi dua tim, kamu dan Ramona dari kiri, Ryker dari kanan, menyerang dari kedua sisi.
+Kamu mengangkat tangan sebagai isyarat, Ramona dan Ryker langsung bertindak, dua Penjaga Aran jatuh tanpa suara.]]
+  },
+  Event_151214_Name = {
+    Text = "Pengawal Gerbang yang Santai"
+  },
+  Event_151215_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151215_Desc = {
+    Text = "Segala perlawanan dan pengintipan terhadap takdir adalah sia-sia. Kau menutup mata dengan tenang, membiarkan takdir membawamu ke tempat yang seharusnya kau tuju."
+  },
+  Event_151215_Name = {
+    Text = "Jaring Pengikat Takdir"
+  },
+  Event_151216_ChoiceDesc1 = {
+    Text = "[Ambil Foto]Pilih 1 dari 3 kartu perintah untuk mendapatkan Terpesona: [(EnchantConfig.Arg1)]"
+  },
+  Event_151216_ChoiceDesc2 = {
+    Text = "[Ganti Lagi]Terinfeksi [(Skill.Arg1)], ganti Terpesona yang didapat di opsi 1, masih bisa digunakan satu kali"
+  },
+  Event_151216_Desc = {
+    Text = "Menghadap lensa, kau merasa sedikit gugup. Mungkin pose ini akan lebih bagus? Atau yang itu?"
+  },
+  Event_151216_Name = {
+    Text = "Foto dari Kursi Penonton"
+  },
+  Event_151217_ChoiceDesc1 = {
+    Text = "[Abaikan]Hapus 1 kartu perintah, dapatkan 25 Tinta Hitam"
+  },
+  Event_151217_ChoiceDesc2 = {
+    Text = "[Baca]Salin satu kartu dari tumpukan kartu, terinfeksi[(Skill.Arg1)]"
+  },
+  Event_151217_Desc = {
+    Text = "Tak tak tak, tak tak tak…\nSudut bar kosong tanpa siapa pun, mesin telegram berbunyi nyaring, bagaikan sebuah melodi piano yang indah."
+  },
+  Event_151217_Name = {
+    Text = "Telegram Dimensi"
+  },
+  Event_151218_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151218_Desc = {
+    Text = [[
+Menghadapi usiran darimu, kupu-kupu itu tak bergeming.
+Ia dengan gigih mengejar telapak tanganmu, dan baru memilih pergi saat kau mengayunkan lenganmu untuk terakhir kalinya.
+Kau sedikit menyesal. Mungkin, seharusnya kau mendengarkan apa yang ingin dikatakannya?]]
+  },
+  Event_151218_Name = {
+    Text = "Istirahat Sang Kupu-kupu"
+  },
+  Event_151219_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151219_Desc = {
+    Text = [[
+"Kamu tidak bisa melarikan diri, tidak ada yang bisa menahan kejahatan dari dalam."
+Pikiran jahat merobek saraf, mencoba menarikmu ke dalam Jurang. Namun, rasa sakit hanya membuat kesadaranmu terasa lebih jernih daripada sebelumnya.
+Pikiran jahat tidak akan memiliki dirimu, kamu hanya akan menjadi dirimu sendiri.]]
+  },
+  Event_151219_Name = {
+    Text = "Pikiran Tanpa Dasar"
+  },
+  Event_151220_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151220_Desc = {
+    Text = [[
+"Kenapa tidak?"
+Selama kamu merangkul gagasan-gagasan menakutkan itu, semua masalah akan teratasi, dan paradoks yang disebut "etika" tidak akan ada lagi di dunia.]]
+  },
+  Event_151220_Name = {
+    Text = "Pikiran Tanpa Dasar"
+  },
+  Event_151221_ChoiceDesc1 = {
+    Text = "[Mengabaikan Sepenuhnya] Terinfeksi [(Skill.Arg1)]"
+  },
+  Event_151221_ChoiceDesc2 = {
+    Text = "[Berbalik dan pergi] Bangun 1 Pembangun secara acak"
+  },
+  Event_151221_Desc = {
+    Text = [[
+Takdir yang kejam merayap di bawah kaki pejalan, jalanan berkilau seperti cermin, di belakang terdengar suara retakan yang lembut. 
+ Siapa yang sebenarnya menginjak takdir di bawah kaki? Apakah itu ilusi, perangkap, atau hanya sekadar deliran, kebohongan... 
+ Di depanmu, muncul retakan yang merayap perlahan. 
+ <Italic:Seolah-olah itu akan tenggelam dalam Gnosis yang Bangun.>]]
+  },
+  Event_151221_Name = {
+    Text = "Garis Retak Bergerak"
+  },
+  Event_151222_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151222_Desc = {
+    Text = [[
+Saat kau menyentuh tali hasrat itu, rasa perih muncul dari kedalaman jiwamu.
+Ketakutan, kelemahan, harapan, dan penderitaanmu semuanya meluap dari dalam tubuhmu, berubah menjadi tali berlumuran darah yang mengikat kedua tanganmu.
+Saat itu, kau mendengar sorak penuh niat jahat dari suara itu.
+ "Orang baik, kau akan mendapat imbalan... tentu saja, juga kutukan."]]
+  },
+  Event_151222_Name = {
+    Text = "Hasrat yang Membelenggu"
+  },
+  Event_151223_ChoiceDesc1 = {
+    Text = "[Berdiskusi dengannya]Hapus 1 kartu perintah, dapatkan Arg1 Cap Hitam"
+  },
+  Event_151223_ChoiceDesc2 = {
+    Text = "[Diam Membisu]"
+  },
+  Event_151223_Desc = {
+    Text = "\"Ini benar-benar drama yang menyedihkan… Gadis malang itu, apakah dia ditinggalkan oleh orang yang dicintainya, Kakak?\"\nDalam suara yang familiar itu, kau tak mendengar kegilaan maupun kebencian. Suara itu jernih, sendu, bagaikan aliran sungai kecil yang lembut di hutan.\n\"Sang penyanyi itu, sehelai daun kering yang melayang tak berdaya, hanya bisa pasrah didera takdir… Betapa kasihannya…\"\n\"Menurutmu, jika aku adalah sang penulis naskah… akhir seperti apa yang harus kutulis untuknya?\""
+  },
+  Event_151223_Name = {
+    Text = "Akhir dari Naskah"
+  },
+  Event_151224_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151224_Desc = {
+    Text = "Kamu mendekat dan menatapnya dengan saksama.\nSeberkas cahaya redup berkedip di matamu, ia ingin memberitahumu sesuatu…"
+  },
+  Event_151224_Name = {
+    Text = "Rahasia Kristal"
+  },
+  Event_151225_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151225_Desc = {
+    Text = [[
+Di bawah isyaratmu, Ryker melemparkan dadu dan membuat penjaga Arlan yang terdiam pingsan, lalu diam-diam mendekati yang lainnya yang masih terus berbicara tanpa henti. 
+"Hei, teman, kalau Juliette yang katamu itu penipu, apa yang akan kamu lakukan?"
+"Aku juga tidak tahu harus berbuat apa."
+Ryker menyeringai senang, si penjaga gemetar hebat, dan tepat saat dia hendak berteriak, Ryker menutup mulut dan hidungnya.]]
+  },
+  Event_151225_Name = {
+    Text = "Pengawal Gerbang yang Santai"
+  },
+  Event_151226_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151226_Desc = {
+    Text = "Rasa penasaranmu tersulut. Kamu bergabung dengan kerumunan dan mendongak seperti mereka.\nTidak ada apa-apa di sana, tapi entah mengapa, kamu tidak mau mengalihkan pandanganmu. Kamu ingin terus menatap, terus menatap…"
+  },
+  Event_151226_Name = {
+    Text = "Memandang ke Atas"
+  },
+  Event_151227_ChoiceDesc1 = {
+    Text = "[Ambil Foto]Pilih 1 dari 3 kartu perintah untuk mendapatkan Terpesona: [(EnchantConfig.Arg1)]"
+  },
+  Event_151227_ChoiceDesc2 = {
+    Text = "[Ganti Pose]Terinfeksi [(Skill.Arg1)], ganti Terpesona yang didapat di opsi 1, bisa digunakan dua kali"
+  },
+  Event_151227_Desc = {
+    Text = "Sebuah kamera berdiri sendirian di atas panggung, lensa hitamnya menatapmu, bagaikan mata majemuk misterius ciptaan dewa mekanis.\n\"Teater ini sudah lama tak punya penonton… Selamat datang! Selamat datang! Ayo berfoto! Gratis sepenuhnya!\"\nKamera itu berteriak dengan penuh semangat. Di panggung yang tak dipedulikan siapa pun ini, dialah satu-satunya pemeran utama."
+  },
+  Event_151227_Name = {
+    Text = "Foto dari Kursi Penonton"
+  },
+  Event_151228_ChoiceDesc1 = {
+    Text = "[Ambil Foto] Pilih 1 Relik emas untuk digantikan dengan Relik perak acak dan Batas Relik +2"
+  },
+  Event_151228_ChoiceDesc2 = {
+    Text = "[Mengamati itu] dapat memperoleh 25 Segil Hitam"
+  },
+  Event_151228_Desc = {
+    Text = [[
+"Jadi, kamu mencatat semuanya dengan jujur."
+"Ya, kebenaran ada di dalam film itu."
+Suara percakapan tiba-tiba terhenti, tak terhitung pasang mata tak terlihat serentak menunjuk padamu, seolah menunggu putusan akhirmu.]]
+  },
+  Event_151228_Name = {Text = "Slot Relic"},
+  Event_151229_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151229_Desc = {
+    Text = "Sebagian kemarahan sedang mendidih, namun air mata terus mengalir tanpa henti menuju dunia lampau yang tak dikenal."
+  },
+  Event_151229_Name = {
+    Text = "Air Mata Pantai Hantu"
+  },
+  Event_151230_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151230_Desc = {
+    Text = [[
+"Hei, saudara, jika Juliette yang terhormat itu adalah penipu, apa yang akan kau lakukan?"
+"Jangan bicara sembarangan, sejak Juliette tiba, segalanya telah diatur dengan baik. Jika dia penipu, kenapa dia membantu orang Aram begitu banyak?"
+Di tengah percakapan mereka, Ryker diam-diam memilih tempat untuk bersembunyi, dua dadu melesat keluar dengan suara berdebum, menjatuhkan keduanya ke tanah.]]
+  },
+  Event_151230_Name = {
+    Text = "Pengawal Gerbang yang Santai"
+  },
+  Event_151231_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151231_Desc = {
+    Text = "Aktor tak dikenal, langkah tarian yang berbahaya… Apa bedanya? Tidak ada yang lebih buruk dari takdir itu sendiri.\nKamu mengulurkan tangan dan melangkah ke atas panggung. Boneka-boneka itu meraih tanganmu dan menari dengan riang.\nKamu mendengar tepuk tangan."
+  },
+  Event_151231_Name = {
+    Text = "Tarian Bertiga"
+  },
+  Event_151232_ChoiceDesc1 = {
+    Text = "[Perlahan bergerak] Pilih 1 dari 3 Kartu Perintah untuk mendapatkan Orison: [(EnchantConfig.Arg1)]"
+  },
+  Event_151232_ChoiceDesc2 = {
+    Text = "[Membungkuk dan Berbaring Datar] Pilih 1 dari 3 Kartu Perintah untuk mendapatkan Orison: [(EnchantConfig.Arg1)]"
+  },
+  Event_151232_Desc = {
+    Text = [[
+"Ketika menghadapi rawa, jangan pernah berjuang."
+Kamu mengingat aturan bertahan hidup ini dengan baik, tetap diam seperti Patung di Pulau Paskah. 
+Lima menit, sepuluh menit, satu jam... lumpur hitam akhirnya kehilangan kesabaran dan menghilang dari bawah kakimu.]]
+  },
+  Event_151232_Name = {
+    Text = "Bekas Rawan Gelap"
+  },
+  Event_151233_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151233_Desc = {
+    Text = "Kamu menundukkan kepala, memilah-milah serpihan gips, merangkai kembali potongan-potongannya. Sebagian dari tubuhnya perlahan-lahan terbentuk kembali di bawah tanganmu."
+  },
+  Event_151233_Name = {
+    Text = "Menyusun Sisa-sisa Tubuh"
+  },
+  Event_151234_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151234_Desc = {
+    Text = "Kamu memaksa dirimu untuk fokus pada krisis di depan mata, dengan tegas mengabaikan rasa sakit itu."
+  },
+  Event_151234_Name = {
+    Text = "Rasa sakit fisik"
+  },
+  Event_151235_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151235_Desc = {
+    Text = "Sebagian kesedihan perlahan menguap, namun air mata masih terus mengalir menuju masa lalu yang aneh."
+  },
+  Event_151235_Name = {
+    Text = "Air Mata Pantai Hantu"
+  },
+  Event_151236_ChoiceDesc1 = {
+    Text = "[Keluar] Jumlah Pembangun yang terbangun kurang dari 3, dapatkan Relik perak [(RelicConfig.Arg1)]"
+  },
+  Event_151236_ChoiceDesc2 = {
+    Text = "[Pergi] Saat jumlah Awakener yang telah Awaken minimal 3, dapatkan Relik emas \"(RelicConfig.Arg1)\""
+  },
+  Event_151236_Desc = {
+    Text = [[
+Kamu tidak mempedulikan jejak ini dan melangkah maju. 
+<Italic:"Gnosis yang Bangun"begitu berat>, jejak itu semakin membesar dan semakin berkelok mengikuti langkahmu, seolah-olah bisa menjulurkan tangan dari celah itu dan menarikmu ke dalam.]]
+  },
+  Event_151236_Name = {
+    Text = "Garis Retak Bergerak"
+  },
+  Event_151237_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151237_Desc = {
+    Text = [[
+Ujung jarimu menyentuh Kunci perak yang sudah familiar, itu adalah inti dari semua cahaya.
+Ini adalah esensi Hidupmu, ini adalah manifestasi takdirmu.
+Kenangan masa lalu berkedip di depan mata.
+Pilihanmu sudah terikat erat dengan pilihan dunia ini.
+Takdirmu sudah terhubung dengan banyak orang.]]
+  },
+  Event_151237_Name = {
+    Text = "Melihat secara diam-diam"
+  },
+  Event_151238_ChoiceDesc1 = {
+    Text = "[Pergi] Mendapatkan 25 Segil hitam"
+  },
+  Event_151238_Desc = {
+    Text = "Ketidakpedulianmu membuat pemilik suara merasa cukup menyesal. Permukaan air bergelombang malas-malasan, membentuk beberapa riak, tanpa ada gelombang lagi."
+  },
+  Event_151238_Name = {
+    Text = "Suara di Luar Dunia"
+  },
+  Event_151239_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151239_Desc = {
+    Text = [[
+Suara dan tulisan itu menyerbu pikiranmu bagaikan gerombolan lebah. Kau menahan napas dan berkonsentrasi, menyingkirkan pikiran-pikiran tak berguna itu dari benakmu.
+Mengabaikan jauh lebih sulit daripada membaca, tapi kau berhasil melakukannya.]]
+  },
+  Event_151239_Name = {
+    Text = "Telegram Dimensi"
+  },
+  Event_151240_ChoiceDesc1 = {
+    Text = "[Mendapatkan] Relik perak \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151240_ChoiceDesc2 = {
+    Text = "[Counter] mendapatkan Relik emas \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\", \"(Skill.Arg3)\""
+  },
+  Event_151240_ChoiceDesc3 = {
+    Text = "[Meronta] Mendapatkan 25 Segil hitam"
+  },
+  Event_151240_Desc = {
+    Text = [[
+Derap langkah kaki yang intens terdengar, sekelompok Agen dari Komite menghalangi jalur Anda. 
+"Mohon kerja sama dalam Penyelidikan kami." 
+Suara dingin itu menyiratkan niat jahat. 
+Pluk, permukaan air yang tenang pecah, mereka melemparkan Anda ke dalam kolam dalam.]]
+  },
+  Event_151240_Name = {
+    Text = "Tenggelam ke jurang"
+  },
+  Event_151241_ChoiceDesc1 = {
+    Text = "[Peroleh] Relik \"(RelicConfig.Arg1)\", terinfeksi \"(Skill.Arg2)\""
+  },
+  Event_151241_Desc = {
+    Text = [[
+"Aku belum boleh mati!"
+Gunung itu menangis, gunung itu meraung.
+Gunung tidak sanggup menanggungnya, keserakahannya telah merampas kemungkinan hari esok.]]
+  },
+  Event_151241_Name = {
+    Text = "Rahasia Gunung"
+  },
+  Event_151242_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151242_Desc = {
+    Text = [[
+Dengan gerakan yang cepat dan tegas, kedua tangan itu terkulai tak berdaya.
+Namun kau tidak melewatkan helaan napas terakhirnya.
+Dia akhirnya benar-benar terbebas dari hasrat tanpa akhir dalam dirinya.]]
+  },
+  Event_151242_Name = {
+    Text = "Hasrat yang Membelenggu"
+  },
+  Event_151243_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151243_Desc = {
+    Text = "Kamu memejamkan mata dan merasakannya dengan saksama.\nSeberkas cahaya redup berkedip dalam kesadaranmu, ia ingin memberitahumu sesuatu…"
+  },
+  Event_151243_Name = {
+    Text = "Rahasia Kristal"
+  },
+  Event_151244_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151244_Desc = {
+    Text = [[
+Rasa ingin tahu mendorongmu untuk mengarahkan pandangan ke Kolam Bayangan. 
+ Gambar-gambar itu terendam dalam cairan merah tua, dan orang berdosa yang tubuhnya dipenuhi noda hitam pekat ternyata memiliki wajah yang sama dengan dirimu.]]
+  },
+  Event_151244_Name = {Text = "Slot Relic"},
+  Event_151245_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151245_Desc = {
+    Text = [[
+Saat kertas surat lenyap di dalam alam rahasia, kamu mendengar seruan panik.
+"Penjaga, jika ada rasa tidak nyaman, tolong beri tahu aku.
+Sebagai rekan, aku akan membantumu sekuat tenaga."]]
+  },
+  Event_151245_Name = {
+    Text = "Pengakuan sepihak"
+  },
+  Event_151246_ChoiceDesc1 = {
+    Text = "[Berdiskusi dengannya]Hapus 1 kartu perintah, dapatkan Arg1 Cap Hitam"
+  },
+  Event_151246_ChoiceDesc2 = {
+    Text = "[Diam Membisu]"
+  },
+  Event_151246_Desc = {
+    Text = "\"Akhir yang bahagia memang indah, tapi kebahagiaan palsu itu tak akan pernah menyentuh hati penonton…\"\nSang penulis naskah memejamkan mata, termenung. Dia tidak puas dengan akhir cerita ini."
+  },
+  Event_151246_Name = {
+    Text = "Akhir dari Naskah"
+  },
+  Event_151247_ChoiceDesc1 = {
+    Text = "[Ambil Foto]"
+  },
+  Event_151247_ChoiceDesc2 = {Text = "[Amati]"},
+  Event_151247_Desc = {
+    Text = [[
+"Jadi, kamu mencatat semuanya dengan jujur."
+"Ya, kebenaran ada di dalam film itu."
+Suara percakapan tiba-tiba terhenti, tak terhitung pasang mata tak terlihat serentak menunjuk padamu, seolah menunggu putusan akhirmu.]]
+  },
+  Event_151247_Name = {
+    Text = "Ramalan Kartu"
+  },
+  Event_151248_ChoiceDesc1 = {Text = "[Keluar]"},
+  Event_151248_Desc = {
+    Text = [[
+Mesin dibongkar, kebenaran terungkap. 
+ Kehidupan yang penuh gejolak lenyap tanpa jejak, meninggalkan rasa puas karena kebenaran akhirnya terungkap.]]
+  },
+  Event_151248_Name = {Text = "Gadai"},
+  Event_151499_ChoiceDesc1 = {
+    Text = "[Terima Berkah] Setelah pertarungan dimulai, hasilkan 1 \"Buah Segala Perubahan\" acak dan masukkan ke dalam dek."
+  },
+  Event_151499_Desc = {
+    Text = "Deskripsi peristiwa teks sementara"
+  },
+  Event_151499_Name = {
+    Text = "Teks sementara"
   },
   Event_20778_ChoiceDesc1 = {
     Text = "[Berikan padanya] Semua Pembangun memulihkan Arg1 Aliemus"
@@ -5114,7 +6633,7 @@ Selama kamu merangkul gagasan-gagasan menakutkan itu, semua masalah akan teratas
   },
   Event_22187_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_22187_Desc = {
-    Text = "Kilatan cahaya perak melintas di depan mata, angin yang berat membawa serta semua suara."
+    Text = "Tirai cahaya perak melintas di depan mata, embusan angin yang berat membawa pergi semua suara."
   },
   Event_22187_Name = {
     Text = "Pikiran Tanpa Dasar"
@@ -5200,9 +6719,9 @@ Ketika sadar kembali, ada sesuatu yang lenyap bersama dengan kertas surat itu.]]
   Event_22295_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_22295_Desc = {
     Text = [[
-Kertas surat menghilang di Domain pada saat itu, kamu mendengar teriakan cemas yang mendesak. 
-"Penjaga, jika ada sesuatu yang tidak nyaman, tolong pastikan untuk memberitahuku. 
-Sebagai rekan, aku akan membantumu sepenuhnya tanpa ragu."]]
+Saat kertas surat lenyap di dalam alam rahasia, kamu mendengar seruan panik.
+"Penjaga, jika ada rasa tidak nyaman, tolong beri tahu aku.
+Sebagai rekan, aku akan membantumu sekuat tenaga."]]
   },
   Event_22295_Name = {
     Text = "Pengakuan sepihak"
@@ -5616,7 +7135,7 @@ Apakah itu buah yang dihasilkan oleh jiwa misteriusmu? Apakah segala yang kamu a
   },
   Event_35908_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_35908_Desc = {
-    Text = "Seiring dengan konsentrasi kesadaran dan ketenangan batin, ilusi yang kacau mulai perlahan-lahan larut, akhirnya surut seperti air pasang. \nPada akhirnya, kebisingan di dalam otak juga menghilang tanpa jejak — hanya saja, berapa banyak yang akan kamu lewatkan? Tidak ada yang tahu."
+    Text = "Seiring terkonsentrasinya kesadaran dan tenangnya batin, ilusi yang kacau mulai perlahan larut, hingga akhirnya surut bagai air pasang.\nPada akhirnya, kebisingan di dalam kepala pun lenyap tanpa bekas—hanya saja, berapa banyak yang akan kamu lewatkan? Tak ada yang tahu."
   },
   Event_35908_Name = {
     Text = "Peringatan Masa Depan"
@@ -6905,10 +8424,10 @@ Bagaimana, mau mencoba?"]]
   },
   Event_47464_Desc = {
     Text = [[
-Dia berkeliaran di pantai lautan kesadaran.
-Rok ombak menjilati kakinya, mengantarkan memori yang tersebar ke tepian.
-Beberapa bersinar, beberapa redup, dan beberapa bahkan berbau seperti musim hujan Londinium.
-Kamu memilih untuk mengambil memori mana? Dia berkeliaran di pantai lautan kesadaran.]]
+Dia berkeliaran di tepi pantai lautan kesadaran.
+Deburan ombak menjilat kedua kakinya, menghantarkan serpihan ingatan yang terserak ke tepi pantai.
+Ada yang berkilau, ada yang redup, dan ada pula yang beraroma seperti musim hujan di Londinium.
+Ingatan mana yang kamu pilih untuk dipungut?]]
   },
   Event_47464_Name = {
     Text = "\"Fusi Utama\""
@@ -8546,7 +10065,7 @@ Maju, atau mundur?]]
     Text = "Upacara Masuk Sekolah"
   },
   Event_59527_ChoiceDesc1 = {
-    Text = "Pilih sebuah Kartu untuk memahami Orison \"Prinsip Pengetahuan\".\"Prinsip Pengetahuan\": Setelah dimainkan, tarik 2 kartu, konsumsi daya komputasi mereka berkurang sebesar daya komputasi aktual kartu Orison, hanya berlaku 1 kali per pertempuran."
+    Text = "Pilih sebuah Kartu untuk memahami prinsip Orison."
   },
   Event_59527_Desc = {
     Text = [[
@@ -9451,10 +10970,10 @@ Kamu terus berpikir dalam keheningan kehancuran.]]
   Event_59635_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_59635_Desc = {
     Text = [[
-Udara dalam alveoli perlahan menghilang, kamu mencoba bernapas di bawah air. 
- Betapa bodohnya tindakan itu, namun kamu berhasil. 
- Alveolimu kembali terisi, dan kamu bisa bernapas lega. 
- Namun, apa sebenarnya yang terus-menerus kamu hirup?]]
+Udara di dalam alveolus perlahan lenyap, kamu mencoba bernapas di dalam air.
+Betapa bodoh tindakannya, namun kamu berhasil.
+Alveolusmu terisi kembali, kamu bisa bernapas dengan lega.
+Namun apa sebenarnya yang terus-menerus kamu hirup itu?]]
   },
   Event_59635_Name = {
     Text = "Tenggelam ke jurang"
@@ -11226,7 +12745,7 @@ Kunci perak itu memancarkan cahaya redup bak napas, membimbingmu masuk ke lorong
     Text = "Jalan satu arah"
   },
   Event_6927_ChoiceDesc1 = {
-    Text = "[Terinfeksi\"(Skill.Arg1)\"，mendapatkan Relik:（\"(RelicConfig.Arg2)\"]"
+    Text = "[Terinfeksi \"(Skill.Arg1)\", dapatkan Relic: \"(RelicConfig.Arg2)\"]"
   },
   Event_6927_ChoiceDesc2 = {
     Text = "[Pilih 1 dari 3 kartu perintah untuk mendapatkan Orison:\"(EnchantConfig.Arg1)\"]"
@@ -11764,7 +13283,7 @@ Relik suci yang hilang, warisan berharga dengan nilai tak terkira, instrumen unt
   },
   Event_6980_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_6980_Desc = {
-    Text = "\"Kamu adalah『Ibu』Lily, namun hanya memanfaatkannya sebagai alat untuk penelitian dan pertempuran,\"kamu menjawab,\"Anak kecil mungkin akan menuruti ibunya, tapi kamu tidak layak menjadi『Ibu』Lily.\""
+    Text = "\"Kamu adalah'Ibu'Lily, namun hanya memanfaatkannya sebagai alat untuk penelitian dan pertempuran,\"kamu menjawab,\"Anak kecil mungkin akan menuruti ibunya, tapi kamu tidak layak menjadi'Ibu'Lily.\""
   },
   Event_6980_Name = {Text = "Pilihannya"},
   Event_69813_ChoiceDesc1 = {Text = "[Keluar]"},
@@ -12723,11 +14242,7 @@ Melodi yang lembut, puitis, gembira, dan sedih... bergema di ruang Domain, sulit
     Text = "[Mereka sedang mencari suatu item] Salin satu kartu dari dek, infeksi [(Skill.Arg1)]"
   },
   Event_7065_Desc = {
-    Text = [[
-Mengapa Penerang Cahaya Kuil tiba-tiba muncul di Kota Kecil Lai? Terlalu banyak misteri di sini. 
-Anjing neraka Cerberus, Direktur Rumah Sakit Jiwa Lai Francis, Para Pematung, Gereja Penerang Kuil... 
-Pasti ada suatu sumber yang mengumpulkan mereka di kota kecil yang tidak terlalu ramai ini. 
-Mesin tik tiba-tiba memuntahkan tinta secara otomatis, seolah-olah mengajakmu untuk memasukkan sesuatu.]]
+    Text = "Mengapa Penerang cahaya kuil tiba-tiba muncul di Kota Kecil Lai? Ada terlalu banyak misteri di sini.\nAnjing neraka Cerberus, Fransiskus sang direktur Rumah Sakit Jiwa Lai, Asosiasi Pematung, Gereja Lentera…\nPasti ada suatu muara yang mengumpulkan mereka di kota kecil yang sepi penduduk ini.\nMesin tik tiba-tiba memuntahkan tinta dengan sendirinya, seolah menuntunmu untuk mengetikkan sesuatu."
   },
   Event_7065_Name = {
     Text = "Metode Input Misteri"
@@ -13246,7 +14761,7 @@ Kamu memutuskan untuk menebak sebuah angka.]]
     Text = "[Masukkan kembali ke laci] Dapatkan 25 Segil Hitam"
   },
   Event_7112_Desc = {
-    Text = "Di laci kedua di sebelah kanan meja kerja, tergeletak sebatang Perak yang sudah jadi. Saat disentuh dengan lembut, kamu mendengar raungan badai, bercampur dengan suara gesekan butiran salju yang hancur, bercampur dengan suara seruling yang meratap..."
+    Text = "Di laci kedua di sebelah kanan meja kerja, tergeletak sebutir Perak yang telah terbentuk sempurna secara sendirian. Saat menyentuhnya dengan lembut, kamu mendengar deru badai, bercampur dengan suara gesekan butiran salju yang hancur, bercampur dengan suara seruling yang merintih…"
   },
   Event_7112_Name = {
     Text = "Perak Kesepian"
@@ -13496,7 +15011,7 @@ Saat tubuhnya menyentuh sisi kapal, ingatan yang bukan miliknya mengalir ke dala
   },
   Event_7134_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_7134_Desc = {
-    Text = "Tubuh yang cacat itu perlahan memutar pupil matanya yang pucat, menatap bayanganmu saat kamu menjauh, dan memperlihatkan senyuman yang suram."
+    Text = "Manik mata pucat pada tubuh yang cacat itu perlahan berputar, menatap sosokmu yang berbalik pergi, menyunggingkan senyuman suram."
   },
   Event_7134_Name = {
     Text = "Menyusun Sisa-sisa Tubuh"
@@ -13597,7 +15112,7 @@ Kamu masih memiliki tujuan yang lebih besar untuk dicapai.]]
     Text = "[Keluar] Dapatkan 1 dari 3 pilihan Relik perak, terinfeksi [(Skill.Arg1)]"
   },
   Event_7144_Desc = {
-    Text = "Wajah gadis itu tenang seperti cahaya bulan malam ini. Dia tidak menjawabmu, namun ia mengangkat kompas di tangannya tinggi-tinggi — dia gemetar, seolah mengangkat kompas kecil itu telah menghabiskan seluruh hidupnya."
+    Text = "Wajah gadis itu setenang cahaya bulan malam ini. Dia tidak menjawabmu, melainkan mengangkat tinggi-tinggi kompas di tangannya—dia gemetar, seolah mengangkat kompas kecil itu telah menghabiskan seluruh sisa hidupnya."
   },
   Event_7144_Name = {
     Text = "Gadis berbaju putih"
@@ -14521,7 +16036,10 @@ Ya, itu hanyalah kematian mendadak seekor tikus kecil, pembusukan sebuah jantung
     Text = "[Buang Itu]Mendapatkan 50 Segil Hitam"
   },
   Event_7228_Desc = {
-    Text = "Selembar kertas yang menguning jatuh dari jubah Penerang cahaya kuil. \n Di atas kertas itu tertulis rapat teks aneh, beberapa terlihat seperti simbol piktograf, beberapa anehnya mengarah ke atas, dan beberapa huruf bahkan saling tumpang tindih, hanya sedikit kata yang dapat dibaca dengan susah payah. \n Judulnya adalah 《@2 Kelahiran Anak Suci》"
+    Text = [[
+Selembar kertas yang menguning jatuh dari jubah Penerang cahaya kuil. 
+ Di atas kertas itu tertulis rapat teks aneh, beberapa terlihat seperti simbol piktograf, beberapa anehnya mengarah ke atas, dan beberapa huruf bahkan saling tumpang tindih, hanya sedikit kata yang dapat dibaca dengan susah payah. 
+ Judulnya adalah "@2 Kelahiran Anak Suci"]]
   },
   Event_7228_Name = {
     Text = "Kode Rahasia·Bawah"
@@ -16415,7 +17933,7 @@ Inti perak telah menghabiskan Gnosis terakhirnya, jiwa yang tidak dikenal tidak 
   },
   Event_7408_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_7408_Desc = {
-    Text = "『Aku tidak terlalu mengenal anak itu, tapi aku punya dugaan tentang Francis. Aku merasa bahwa emosi yang menguasainya dan memberinya kekuatan untuk 'melihat' adalah penyesalan yang mendalam. Aku tidak tahu pilihan apa yang akan dia buat karena penyesalan ini...』"
+    Text = "'Aku tidak terlalu mengenal anak itu, tapi aku punya dugaan tentang Francis. Aku merasa bahwa emosi yang menguasainya dan memberinya kekuatan untuk 'melihat' adalah penyesalan yang mendalam. Aku tidak tahu pilihan apa yang akan dia buat karena penyesalan ini...'"
   },
   Event_7408_Name = {
     Text = "Waktu Petunjuk"
@@ -17802,7 +19320,7 @@ Kamu terus mengelus tangan-tangan yang gelisah ini, berusaha menenangkannya.
     Text = "Bekas Rawan Gelap"
   },
   Event_7486_ChoiceDesc1 = {
-    Text = "[Melawan] Tertular \"(Skill.Arg1)\", memperoleh Relik perak \"(RelicConfig.Arg2)\""
+    Text = "[Berjuang] Terinfeksi \"(Skill.Arg1)\", dapatkan Relik perak \"(RelicConfig.Arg2)\""
   },
   Event_7486_ChoiceDesc2 = {
     Text = "[Abandon] Infeksi \"(Skill.Arg1)\", dapatkan Relik perak \"(RelicConfig.Arg2)\""
@@ -18547,7 +20065,7 @@ Seekor gagak berdiri di lampu gantung.
     Text = "[Keluar] Jumlah Pembangun yang terbangun kurang dari 3, dapatkan Relik perak [(RelicConfig.Arg1)]"
   },
   Event_7549_ChoiceDesc2 = {
-    Text = "[Keluar] Jumlah Pembangun yang telah Bangun minimal 3, dapatkan Relik emas [(RelicConfig.Arg1)]"
+    Text = "[Pergi] Saat jumlah Awakener yang telah Awaken minimal 3, dapatkan Relik emas \"(RelicConfig.Arg1)\""
   },
   Event_7549_Desc = {
     Text = [[
@@ -18690,7 +20208,10 @@ Ratapan monster bergema di dalam pikiranmu, di antara cairan hitam yang tak berb
     Text = "[Pernah mendengar]"
   },
   Event_7563_Desc = {
-    Text = "『Teman sekelas, bolehkah aku meminta sedikit waktumu? \n Aku berharap bisa mengganggu kalian beberapa menit untuk memperkenalkan legenda pedesaan setempat. \n Apakah kalian pernah mendengar tentang makhluk yang disebut 'Kerberos'?』"
+    Text = [[
+'Teman sekelas, bolehkah aku meminta sedikit waktumu? 
+ Aku berharap bisa mengganggu kalian beberapa menit untuk memperkenalkan legenda pedesaan setempat. 
+ Apakah kalian pernah mendengar tentang makhluk yang disebut 'Kerberos'?']]
   },
   Event_7563_Name = {
     Text = "Teman Perjalanan Aneh I"
@@ -19054,11 +20575,7 @@ Dia sepertinya sedang menunggu kamu untuk menyapanya, bahkan jika hanya untuk me
     Text = "[Mengejeknya] Infeksi \"(Skill.Arg1)\", orison acak lainnya"
   },
   Event_7600_Desc = {
-    Text = [[
-Jenkin berkata: Johnny! Kamu memang sangat berbeda dari sebelumnya... dalam segala hal. 
- Kamu berkata: Kamu benar-benar otak yang rajin dan penuh ambisi. 
- Otak itu tampak sangat senang setelah bergerak-gerak beberapa kali. 
- Otak itu berkata: Ayo! Karena kalian begitu menghargai pencapaianku saat ini, aku akan memberikan semua yang aku pelajari seumur hidupku...]]
+    Text = "Jenkin berkata: Johnny! Kau benar-benar... sangat berbeda dari sebelumnya, dari segi mana pun.\nKamu berkata: Kau benar-benar otak yang rajin dan berambisi.\nOtak itu menggeliat canggung beberapa kali, jelas terlihat sangat gembira.\nOtak itu berkata: Ayo! Karena kalian begitu mengakui pencapaianku saat ini, maka aku akan mengajarkan semua yang kupelajari seumur hidupku kepada kalian…"
   },
   Event_7600_Name = {
     Text = "Otak filsafat"
@@ -19994,7 +21511,7 @@ Obsesi-obsesi berkumpul mendekat kepadamu, meminta penebusan.
   },
   Event_80638_ChoiceDesc1 = {Text = "[Keluar]"},
   Event_80638_Desc = {
-    Text = "\"……\"\n\"…………\"\n\"………………\"\nBayangan tiba-tiba bergetar, menyatu ke dalam tubuhmu.\n\"Teman, maju lah, untuk melindungi hal yang paling berharga bagimu.\"\n\"Meskipun kami telah tiada, kami tetap ingin bermimpi untukmu dan mengirimkan berkat terakhir kami.\""
+    Text = "\"…\"\n\"……\"\n\"………\"\nBayangan hitam itu tiba-tiba bergetar, melebur ke dalam tubuhmu.\n\"Sahabat, majulah, demi melindungi hal yang paling berharga bagimu.\"\n\"Meskipun kami telah tiada, kami tetap bersedia memberikan berkat terakhir demi impianmu.\""
   },
   Event_80638_Name = {
     Text = "Orang Kosong"
@@ -20645,7 +22162,7 @@ Saat kamu merasa bersyukur, masih ada rasa penyesalan yang tersisa.]]
     Text = "Menikmati hidangan lezat"
   },
   Event_91509_ChoiceDesc1 = {
-    Text = "[Menyala]terinfeksi\"(Skill.Arg1)\"，mendapatkan Relik perak\"(RelicConfig.Arg2)\""
+    Text = "[Nyalakan] Terinfeksi \"(Skill.Arg1)\", dapatkan Relik perak \"(RelicConfig.Arg2)\""
   },
   Event_91509_ChoiceDesc2 = {
     Text = "[Menunggu]terinfeksi\"(Skill.Arg1)\"，mendapatkan Relik perak\"(RelicConfig.Arg2)\""

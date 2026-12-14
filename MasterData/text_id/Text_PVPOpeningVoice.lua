@@ -51,7 +51,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Terlalu memuji, toko kecil ini hanya melakukan perdagangan yang adil, jika terlalu banyak tamu yang hanya melihat dan tidak membeli, aku juga akan pusing."
   },
   PVPOpeningVoice_100016_AwakerVoiceContent = {
-    Text = "Apa kau budak yang tidak mengerti ketakutan? Bagus, sangat menyenangkan untuk dilatih."
+    Text = "Budak yang tidak mengenal rasa takut? Bagus, menjinakkannya akan sangat menarik."
   },
   PVPOpeningVoice_100017_AwakerVoiceContent = {
     Text = "Sungguh membosankan keyakinan di mana dewa meminta pengikutnya untuk melepaskan semua keinginan."
@@ -334,7 +334,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Sedang mencari solusi sistem pertempuran."
   },
   PVPOpeningVoice_100111_AwakerVoiceContent = {
-    Text = "Tidak apa-apa <aigis>， kamu sama seperti <jenkin>， panggil aku kakak saja."
+    Text = "Tidak apa-apa aigis， kamu sama seperti jenkin， panggil aku kakak saja."
   },
   PVPOpeningVoice_100112_AwakerVoiceContent = {
     Text = "Apakah yang kau butuhkan adalah api berwarna hijau kebiruan ini?"
@@ -421,7 +421,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Menjadi... abu..."
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "Kapal Nautilus, melaju penuh ke depan!"
+    Text = "Kapal Ilusi, maju dengan kecepatan penuh!"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
     Text = "Satu kesalahan hanya perlu hukuman, dua kesalahan adalah kebodohan, aku membenci pelayan yang bodoh."
@@ -585,7 +585,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Waktu muncul saya terbatas, jangan tantang kesabaran saya."
   },
   PVPOpeningVoice_100196_AwakerVoiceContent = {
-    Text = "Tak disangka <doll> guru berubah seperti ini， nasib memang tidak menentu…"
+    Text = "Tak disangka doll guru berubah seperti ini， nasib memang tidak menentu…"
   },
   PVPOpeningVoice_100197_AwakerVoiceContent = {
     Text = "Kekalahan adalah hal biasa dalam perang..."
@@ -1142,6 +1142,72 @@ local Text_PVPOpeningVoice = readonly({
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "Siapa ya kue kecil yang mudah untuk digigit itu…?"
   },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "Teks Sementara disiapkan untuk Raja Dewa Tulu"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_154173_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
+  PVPOpeningVoice_154174_AwakerVoiceContent = {
+    Text = "Teks sementara"
+  },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "Sepertinya saya menginjak cabang saat diam-diam..."
   },
@@ -1395,7 +1461,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Saya tidak sabar untuk mengoleskan darahmu di rantai saya..."
   },
   PVPOpeningVoice_99823_AwakerVoiceContent = {
-    Text = "Tak disangka， di <Lemuria> masih ada warga yang tersisa di luar…"
+    Text = "Tak disangka， di Lemuria masih ada warga yang tersisa di luar…"
   },
   PVPOpeningVoice_99824_AwakerVoiceContent = {
     Text = "Karen bukanlah objek yang bisa diperintah sembarangan! Harus membayar, Nona."
@@ -1656,7 +1722,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Hmm... sepertinya agak rumit, tidak apa-apa, mari berdiskusi dengan yang lainnya."
   },
   PVPOpeningVoice_99910_AwakerVoiceContent = {
-    Text = "Tidak apa-apa <aigis>， ini adalah pelatihan yang normal， silakan bertarung dengan tenang!"
+    Text = "Tidak apa-apa aigis， ini adalah pelatihan yang normal， silakan bertarung dengan tenang!"
   },
   PVPOpeningVoice_99911_AwakerVoiceContent = {
     Text = "Shh, jangan berbicara, tenanglah dan ikuti pendulumku."
@@ -1707,7 +1773,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Saksikan pemandangan yang nyata ini—"
   },
   PVPOpeningVoice_99927_AwakerVoiceContent = {
-    Text = "Silakan dengarkan puisi malamingale ini tentang mawar!"
+    Text = "Dengarkanlah puisi cinta burung bulbul ini untuk sang mawar!"
   },
   PVPOpeningVoice_99928_AwakerVoiceContent = {
     Text = "Mengerti, Pelatih Alva!"

@@ -29,12 +29,10 @@ function WorldStageRelicListView:_BindMaxRelicNumChange()
       self:RefreshRelicList()
       EventMgr.Instance.OnExtendedRelicNum:Dispatch(isExtended)
     end, function()
-      do return self.IsExtendedRelicNum end
-      return self.IsExtendedRelicNum, self
+      return self:IsExtendedRelicNum()
     end)
   end, function()
-    do return self.GetMaxRelicNum end
-    return self.GetMaxRelicNum, self
+    return self:GetMaxRelicNum()
   end)
 end
 
@@ -63,12 +61,10 @@ function WorldStageRelicListView:GetMaxRelicNum()
   if bg.battleRender then
     local playerData = bg.battleDataCenter:GetPlayerRoleDataModel()
     if playerData then
-      do return playerData.GetProperty, playerData end
-      return playerData.GetProperty, playerData, "relic_num_limit"
+      return playerData:GetProperty("relic_num_limit")
     end
   end
-  do return CopyAwakerDataUtils.GetAwakerAttrs, 0 end
-  return CopyAwakerDataUtils.GetAwakerAttrs, 0, "relic_num_limit", "relic_num_limit"
+  return CopyAwakerDataUtils.GetAwakerAttrs(0, "relic_num_limit")
 end
 
 function WorldStageRelicListView:IsExtendedRelicNum()
@@ -105,8 +101,7 @@ function WorldStageRelicListView:GetBattleRelicList()
 end
 
 function WorldStageRelicListView:GetStageRelicList()
-  do return RelicDataUtils.SortRelics, RelicDataUtils.GetAllRelicDatas() end
-  return RelicDataUtils.SortRelics, RelicDataUtils.GetAllRelicDatas()
+  return RelicDataUtils.SortRelics(RelicDataUtils.GetAllRelicDatas())
 end
 
 function WorldStageRelicListView:IsCanGetMaxRelicNum()

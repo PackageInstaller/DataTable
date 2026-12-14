@@ -199,8 +199,7 @@ end
 function UpdateManager.IsGroupDownload(group)
   local groupFiles = "DownloadGroup_" .. group
   local path = DownloadHelper.GetDownloadPathDefault() .. "/" .. groupFiles
-  do return CS.Framework.AssetLoadUtil.IsFileExist end
-  return CS.Framework.AssetLoadUtil.IsFileExist, path
+  return CS.Framework.AssetLoadUtil.IsFileExist(path)
 end
 
 function UpdateManager.SetGroupDownload(group)
@@ -526,8 +525,7 @@ function UpdateManager:HasAllGroupsReceiveResUpdateConfirmed()
 end
 
 function UpdateManager:GetPatchDownloadVersion()
-  do return self._updateGroups[1].GetPatchDownloadVersion end
-  return self._updateGroups[1].GetPatchDownloadVersion, self._updateGroups[1]
+  return self._updateGroups[1]:GetPatchDownloadVersion()
 end
 
 function UpdateManager:HasPatchDownload()
@@ -668,8 +666,7 @@ function UpdateManager:GetProgrssValue()
   for i = 1, #self._updateGroups do
     pbVal = pbVal + self._updateGroups[i]:GetProgress()
   end
-  do return math.floor end
-  return math.floor, pbVal * 100, 1, nil, self._updateGroups[i]:GetProgress(), self._updateGroups[i]
+  return math.floor(pbVal * 100)
 end
 
 function UpdateManager:_UpdateProgrssValue()

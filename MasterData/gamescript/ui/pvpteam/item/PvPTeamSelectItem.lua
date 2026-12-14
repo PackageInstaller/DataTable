@@ -31,8 +31,7 @@ function PvPTeamSelectItem:OnBind(binder)
   binder:BindToImage(typeToImageUIMap[self.itemTypeFunc()], self.mainIconFunc)
   binder:BindToImage(self.ui.Image_Name_Frame, function()
     if self.nameFrameIconFunc then
-      do return end
-      return self.nameFrameIconFunc, nil
+      return self.nameFrameIconFunc()
     end
   end)
   binder:BindToVisible(self.ui.Image_Name_Frame, function()

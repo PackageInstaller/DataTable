@@ -43,12 +43,10 @@ local function GetTitleStr(data)
     local low = data.UpperLimit
     local high = data.LowerLimit
     if low == high then
-      do return string.format, (LT.Text("RPGJJC_Str_Ranking")) end
-      return string.format, LT.Text("RPGJJC_Str_Ranking"), low, nil
+      return string.format(LT.Text("RPGJJC_Str_Ranking"), low)
     else
       local str = string.format("%d~%d", low, high)
-      do return string.format, (LT.Text("RPGJJC_Str_Ranking")) end
-      return string.format, LT.Text("RPGJJC_Str_Ranking"), str
+      return string.format(LT.Text("RPGJJC_Str_Ranking"), str)
     end
   end
 end

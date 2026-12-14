@@ -139,7 +139,7 @@ local Text_AwakerPotency = readonly({
     Text = "Ayo bersenang-senang"
   },
   AwakerPotency_13060_PotencyDesc = {
-    Text = "Efek pemulihan dasar\"Timbal balik\" untuk hidup dan pemulihan hidup dari membuang kartu meningkat sebesar 20%, setiap kali 1 kartu dibuang, pemulihan hidup tambahan terjadi bersamaan dengan mendapatkan perisai yang setara."
+    Text = "Efek HP Recovery dasar dan HP Recovery buang kartu dari \"Timbal balik\" meningkat 20%. Setiap kali membuang 1 kartu, memperoleh HP Recovery tambahan, serta memperoleh Perisai dalam jumlah yang sama."
   },
   AwakerPotency_13060_PotencyName = {
     Text = "Menghindari Kematian"
@@ -190,7 +190,7 @@ local Text_AwakerPotency = readonly({
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_13074_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Membuat 1 Tentakel menyerang 5 kali, mendapatkan 25% Kerusakan sebagai Counter."
+    Text = "Pemuliaan berlebihan: Membuat 1 Tentakel menyerang 5 kali, mendapatkan 25% Kerusakan sebagai Counter."
   },
   AwakerPotency_13074_PotencyName = {
     Text = "Kemauan kuat"
@@ -593,7 +593,7 @@ local Text_AwakerPotency = readonly({
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_13161_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>:\"Helot-catena\" Crit. DMG +35%. Batas kartu sementara +2. Tempatkan 1 kartu \"Pelepasan Kebencian\" dan \"Rantai Darah\" ke tangan, dan kurangi konsumsi Aritmetika mereka sebesar 1."
+    Text = "Pemuliaan berlebihan:\"Helot-catena\" Crit. DMG +35%. Batas kartu sementara +2. Tempatkan 1 kartu \"Pelepasan Kebencian\" dan \"Rantai Darah\" ke tangan, dan kurangi konsumsi Aritmetika mereka sebesar 1."
   },
   AwakerPotency_13161_PotencyName = {
     Text = "Rancor Terikat"
@@ -1295,7 +1295,7 @@ local Text_AwakerPotency = readonly({
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_13271_PotencyDesc = {
-    Text = "Membuat 3 kartu perintah Sorel berikutnya berlaku 2 kali. Setiap kerusakan dari ledakan Gila Qi ini akan memulihkan hidup sebesar [Arg1]% dari Konstitusi pada akhir giliran."
+    Text = "Membuat 3 Kartu perintah Sorel berikutnya berlaku 2 kali. Setiap kali Exalt ini menghasilkan 1 kali kerusakan, memperoleh HP Recovery setara dengan [Arg1]% CON di akhir giliran."
   },
   AwakerPotency_13271_PotencyName = {
     Text = "Keinginan Bunga Mawar Tak Terbatas"
@@ -1386,7 +1386,7 @@ local Text_AwakerPotency = readonly({
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_13295_PotencyDesc = {
-    Text = "Masukkan <DerivativeCardKeywords_43:「Masakan Ajaib」> ke dalam tumpukan Menggambar dan Tumpukan kartu buang masing-masing 1 kartu."
+    Text = "Masukkan <DerivativeCardKeywords_43:\"Masakan Ajaib\"> ke dalam tumpukan Menggambar dan Tumpukan kartu buang masing-masing 1 kartu."
   },
   AwakerPotency_13295_PotencyName = {
     Text = "Makanan yang melimpah"
@@ -1702,7 +1702,7 @@ local Text_AwakerPotency = readonly({
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_13373_PotencyDesc = {
-    Text = "\"Jumlah menggambar kartu『Keadilan Tanpa Akhir』+1.\""
+    Text = "\"Jumlah menggambar kartu'Keadilan Tanpa Akhir'+1.\""
   },
   AwakerPotency_13373_PotencyName = {
     Text = "Perang abadi, tak kenal lelah"
@@ -2067,7 +2067,7 @@ local Text_AwakerPotency = readonly({
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_13471_PotencyDesc = {
-    Text = "Efek peningkatan Perisai saat ini sebesar 50% berubah menjadi mengabaikan batas maksimum Perisai, tingkat Counter yang dipicu meningkat menjadi 500%."
+    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Efek peningkatan persentase Perisai dapat mengabaikan batas maksimum Perisai, Pengali Pemicu Serangan Balik meningkat menjadi 500%."
   },
   AwakerPotency_13471_PotencyName = {
     Text = "Mesin dinyalakan!"
@@ -2154,7 +2154,7 @@ local Text_AwakerPotency = readonly({
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_13495_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Tingkatkan semua kartu di hand \"Nyala Api Hijau\" dan \"Flamme Hijau Terkotori\" menjadi \"Nyala Hijau Kematian\". Selama 3 putaran, pada awal setiap putaran, efek ini akan diulang 1 kali."
+    Text = "Pemuliaan berlebihan: Tingkatkan semua kartu di hand \"Nyala Api Hijau\" dan \"Flamme Hijau Terkotori\" menjadi \"Nyala Hijau Kematian\". Selama 3 putaran, pada awal setiap putaran, efek ini akan diulang 1 kali."
   },
   AwakerPotency_13495_PotencyName = {
     Text = "Tanda Kematian Tiba"
@@ -2382,7 +2382,7 @@ local Text_AwakerPotency = readonly({
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_13555_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>：Di akhir giliran, perintahkan semua tentakel untuk menyerang semua musuh 2 kali."
+    Text = "Pemuliaan berlebihan：Di akhir giliran, perintahkan semua tentakel untuk menyerang semua musuh 2 kali."
   },
   AwakerPotency_13555_PotencyName = {
     Text = "Hari yang Dijanjikan"
@@ -3002,7 +3002,7 @@ local Text_AwakerPotency = readonly({
     Text = "Bimbingan leluhur"
   },
   AwakerPotency_13726_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Mendapatkan 3 lapis Negentropy tanpa batas, membuat konsumsi Aritmetika kartu replika yang diperoleh menjadi 0."
+    Text = "Pemuliaan berlebihan: Mendapatkan 3 lapis Negentropy tanpa batas, membuat konsumsi Aritmetika kartu replika yang diperoleh menjadi 0."
   },
   AwakerPotency_13726_PotencyName = {
     Text = "Meraih masa lalu"
@@ -3210,18 +3210,16 @@ local Text_AwakerPotency = readonly({
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_148465_PotencyDesc = {
-    Text = [[
-Perkalian Perisai dan kekuatan yang diberikan oleh "Hati Ksatria yang Tak Gugur" meningkat 20%, setiap tumpukan "Arus Gelap" meningkatkan Crit. DMG Ogier Bersumpah Hitam sebesar 10%.
-Setiap 1% Crit. Rate yang dimiliki Awakener Ogier Bersumpah Hitam sendiri, Roda takdir, dan Covenant, perkalian Perisai dan kekuatan yang diberikan oleh "Hati Ksatria yang Tak Gugur" meningkat tambahan 0,6%, dan setiap tumpukan "Arus Gelap" meningkatkan Crit. DMG Ogier Bersumpah Hitam tambahan 0,3%.]]
+    Text = "Perisai dan pengganda Kekuatan yang dihasilkan oleh \"Hati Ksatria yang Belum Gugur\" meningkat 10%, setiap lapis \"Arus Bawah\" meningkatkan Crit. DMG Pengemban Sumpah·Ogier sebesar 10%.\nUntuk setiap 1% Crit. Rate yang dimiliki oleh Awakener Pengemban Sumpah·Ogier sendiri, Roda takdir, dan Covenant, Perisai dan pengganda Kekuatan yang dihasilkan oleh \"Hati Ksatria yang Belum Gugur\" meningkat 0.3% tambahan, dan setiap lapis \"Arus Bawah\" meningkatkan Crit. DMG Pengemban Sumpah·Ogier sebesar 0.3% tambahan."
   },
   AwakerPotency_148465_PotencyName = {
-    Text = "Berdiri untuk Membela"
+    Text = "Berdiri Bertahan"
   },
   AwakerPotency_148466_PotencyDesc = {
-    Text = "Rouse \"Hidup Berdampingan dengan Rawa Hitam\" mendapat Memperkuat, Kerusakan Dasar \"Ujung Senapan Bernoda Dosa\" meningkat 100%, menikmati bonus kekuatan tambahan sebesar 200%, efek Peningkatan Perisai dari \"Pertahanan\" berubah menjadi 100%."
+    Text = "Rouse \"Raga Sebagai Benteng\" diperkuat. Kerusakan Dasar \"Tombak Bernoda Dosa\" meningkat 200% dan memperoleh bonus Kekuatan tambahan sebesar 400%. Efek peningkatan Perisai Dasar dari \"Pertahanan\" Ogier: Oathbound menjadi 100%."
   },
   AwakerPotency_148466_PotencyName = {
-    Text = "Sumpah, Seperti Sediakala"
+    Text = "Sumpah itu, Diucapkan Kembali"
   },
   AwakerPotency_148467_PotencyName = {
     Text = "Pengembangan Kepribadian"
@@ -3233,13 +3231,13 @@ Setiap 1% Crit. Rate yang dimiliki Awakener Ogier Bersumpah Hitam sendiri, Roda 
     Text = "Kekuatan yang diperoleh menjadi 3 kali lipat."
   },
   AwakerPotency_148469_PotencyName = {
-    Text = "Jadikan Aku Tembok"
+    Text = "Sumpah untuk Hari Esok"
   },
   AwakerPotency_148470_PotencyDesc = {
-    Text = "Setiap tumpukan \"Arus Gelap\" mengubah efek peningkatan Final DMG Kartu perintah menjadi 50%, efek peningkatan Perisai dan kekuatan yang diberikan oleh \"Hati Ksatria yang Tak Gugur\" setiap mengonsumsi 1 tumpukan \"Arus Gelap\" berubah menjadi 50%."
+    Text = "Efek peningkatan Final DMG Kartu perintah dari setiap lapis \"Arus Bawah\" menjadi 50%, dan efek peningkatan Perisai Dasar serta Kekuatan yang dihasilkan oleh \"Hati Ksatria yang Belum Gugur\" untuk setiap konsumsi 1 lapis \"Arus Bawah\" menjadi 50%."
   },
   AwakerPotency_148470_PotencyName = {
-    Text = "Gugur demi Kebenaran"
+    Text = "Gugur Demi Perjuangan"
   },
   AwakerPotency_148471_PotencyName = {
     Text = "Pengembangan Kepribadian"
@@ -3251,10 +3249,127 @@ Setiap 1% Crit. Rate yang dimiliki Awakener Ogier Bersumpah Hitam sendiri, Roda 
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_148474_PotencyDesc = {
-    Text = "\"Pukulan\" Berlaku tambahan 1 kali."
+    Text = "\"Pukulan\" Berlaku tambahan 1 kali. <TurnUniqueKeywords:Khusus Giliran Ini>: saat play \"Pukulan\", Draw 1 \"Tombak Bernoda Dosa\"."
   },
   AwakerPotency_148474_PotencyName = {
-    Text = "Terukir untuk Cahaya Kecil"
+    Text = "Membawa Percikan Cahaya"
+  },
+  AwakerPotency_152482_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_152483_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_152484_PotencyDesc = {
+    Text = "Pengganda Permanent STR dari \"Yang Tertidur Di Padang Rumput\" meningkat sebesar 50%. Semua bahan Ramuan memberikan efek \"Semua musuh menerima Kerusakan Aktif atau Kerusakan tentakel meningkat sebesar 10% pada giliran ini\"."
+  },
+  AwakerPotency_152484_PotencyName = {
+    Text = "Perjanjian Kuil"
+  },
+  AwakerPotency_152485_PotencyDesc = {
+    Text = "Rouse \"Gulungan Perkamen\" mendapat peningkatan, dan biaya Arithmetica untuk Skill Vivian berkurang sebesar 1."
+  },
+  AwakerPotency_152485_PotencyName = {
+    Text = "Ramuan Sekali Seumur Hidup"
+  },
+  AwakerPotency_152486_PotencyDesc = {
+    Text = "HP recovery menjadi 3 kali lipat."
+  },
+  AwakerPotency_152486_PotencyName = {
+    Text = "Kegelapan Yang Terpuaskan"
+  },
+  AwakerPotency_152487_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_152488_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_152489_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_152490_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_152491_PotencyDesc = {
+    Text = "\"Sup Yang Terhujan Dari Atas\" meningkatkan bonus Kekuatan sebesar +100%. Setiap 1% Crit. Rate pada Awakener Vivian itu sendiri, Roda takdir, dan Covenant menambah bonus Kekuatan sebesar +5%. \"Apapun Yang Ada di Tangan\" memberikan Crit. Rate Sementara +10% pada Awakener yang dipilih. Setiap 1% Crit. Rate pada Awakener Vivian itu sendiri, Roda takdir, dan Covenant menambahkan +0.3% Crit. Rate Sementara pada Awakener tersebut. Efek ini diperkuat oleh \"Amarah Mendidih\"."
+  },
+  AwakerPotency_152491_PotencyName = {
+    Text = "Pewaris Takhta"
+  },
+  AwakerPotency_152492_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_152493_PotencyDesc = {
+    Text = "Khusus Giliran Ini: Setelah Vivian memainkan \"Pukulan\" atau \"Pertahanan\", ambil 1 \"Keterampilan\" miliknya, dengan memprioritaskan \"Keterampilan\" yang belum ada di tangan."
+  },
+  AwakerPotency_152493_PotencyName = {
+    Text = "Dewa Katak Yang Ternodai"
+  },
+  AwakerPotency_152494_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_152495_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_152496_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_153812_PotencyDesc = {
+    Text = "Kerusakan, Perisai, dan HP recovery yang ditimbulkan Tulu: Sovereign meningkat sementara sebesar 35%. Sebagai gantinya, Temuan 3 kartu skill dari 10 kartu skill Realm saat ini, dan segera dapatkan 3 Arithmetica."
+  },
+  AwakerPotency_153812_PotencyName = {
+    Text = "Cahaya Miliaran yang Tak Terbatas"
+  },
+  AwakerPotency_153813_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_153814_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_153815_PotencyDesc = {
+    Text = "\"Serangan Dasar\" dan \"Pertahanan Dasar\" memberikan Tulu: Sovereign 3% Crit. Rate dan Crit. DMG, hingga maksimal 30%. Saat pertama kali memicu Ketahanan selama eksplorasi, tempatkan satu \"Eko Masa Lalu\" ke tangan."
+  },
+  AwakerPotency_153815_PotencyName = {
+    Text = "Kehadiran yang tidak ada"
+  },
+  AwakerPotency_153816_PotencyDesc = {
+    Text = "Crit. Rate \"Peredaran Orbit Bintang\" dan \"Serangan Dasar\" +10% , setiap 1 poin Tingkat Recharge Aliemus yang dimiliki Tulu: Sovereign Awakener itu sendiri, Roda takdir, dan Covenant, akan meningkatkan Crit. Rate \"Peredaran Orbit Bintang\" dan \"Serangan Dasar\" tambahan sebesar 0.75%."
+  },
+  AwakerPotency_153816_PotencyName = {
+    Text = "Kekuasaan Dewa Raja"
+  },
+  AwakerPotency_153817_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_153818_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_153819_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_153820_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_153821_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_153822_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_153823_PotencyDesc = {
+    Text = "\"Kartu ditemukan oleh Semua Menjadi Satu\"memperoleh persiapan 1."
+  },
+  AwakerPotency_153823_PotencyName = {
+    Text = "Mengetahui segalanya dan berkuasa penuh"
+  },
+  AwakerPotency_153824_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_153825_PotencyName = {
+    Text = "Pengembangan Kepribadian"
+  },
+  AwakerPotency_153826_PotencyName = {
+    Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_21727_PotencyDesc = {
     Text = "\"Tujuh seni dan kebajikan\" meningkatkan perisai dan kekuatan sementara sebesar 20%. Jika dalam keadaan rapuh,\"Tujuh seni dan kebajikan\" memberikan tambahan perisai sebesar 33%."
@@ -3317,7 +3432,7 @@ Setiap 1% Crit. Rate yang dimiliki Awakener Ogier Bersumpah Hitam sendiri, Roda 
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_54169_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Setiap kali memberikan kerusakan, akan memberikan 1 Efek Negatif Ajaib secara acak kepada target, tambahan pilih 1 Kartu perintah yang tidak memiliki \"Melodi\", tidak habis, dan tidak turunan untuk menambahkan \"Rondino\"."
+    Text = "Pemuliaan berlebihan: Setiap kali memberikan kerusakan, akan memberikan 1 Efek Negatif Ajaib secara acak kepada target, tambahan pilih 1 Kartu perintah yang tidak memiliki \"Melodi\", tidak habis, dan tidak turunan untuk menambahkan \"Rondino\"."
   },
   AwakerPotency_54169_PotencyName = {
     Text = "Sonata Akhir"
@@ -3377,7 +3492,7 @@ Setiap 1% Crit. Rate yang dimiliki Awakener Ogier Bersumpah Hitam sendiri, Roda 
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_54184_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Kerusakan, perisai, dan pemulihan hidup dari Tawil meningkat sementara sebesar 35%, jumlah kartu keterampilan yang ditemukan berubah dari 5 menjadi 10 dan langsung mendapatkan 3 Aritmetika."
+    Text = "Pemuliaan berlebihan: Kerusakan, perisai, dan pemulihan hidup dari Tawil meningkat sementara sebesar 35%, jumlah kartu keterampilan yang ditemukan berubah dari 5 menjadi 10 dan langsung mendapatkan 3 Aritmetika."
   },
   AwakerPotency_54184_PotencyName = {
     Text = "Cahaya Miliaran yang Tak Terbatas"
@@ -3532,7 +3647,7 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
     Text = "Pemujaan Rahasia"
   },
   AwakerPotency_78998_PotencyDesc = {
-    Text = "Temuan 2 kelompok \"Berkah\" dengan \"Hadiah\" berbeda, setiap kelompok berisi 2 lembar, pilih 1 kelompok untuk dimasukkan ke tangan. Membuat semua musuh secara permanen menurunkan kekuatan sebesar 9% dari DEF."
+    Text = "Temuan 2 kelompok \"Berkat\" dengan \"Hadiah\" berbeda yang memiliki \"Bayaran\", masing-masing kelompok berisi 2 kartu, pilih 1 kelompok untuk dimasukkan ke tangan. Secara permanen menurunkan Kekuatan semua musuh sebesar 9% DEF."
   },
   AwakerPotency_78998_PotencyName = {
     Text = "Dongeng Indah Luar Biasa"
@@ -3548,12 +3663,6 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
   },
   AwakerPotency_79001_PotencyName = {
     Text = "Pengembangan Kepribadian"
-  },
-  AwakerPotency_79002_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Kerusakan, perisai, dan pemulihan hidup yang diberikan oleh Tuan Genesis yang sedang tidur sementara meningkat sebesar 35%. Diubah menjadi menemukan 3 kartu keterampilan dari 10 kartu keterampilan alam saat ini dan langsung memperoleh 3 aritmetika."
-  },
-  AwakerPotency_79002_PotencyName = {
-    Text = "Cahaya Miliaran yang Tak Terbatas"
   },
   AwakerPotency_79003_PotencyName = {
     Text = "Pengembangan Kepribadian"
@@ -3576,9 +3685,6 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
   AwakerPotency_79009_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
-  AwakerPotency_79010_PotencyName = {
-    Text = "Pengembangan Kepribadian"
-  },
   AwakerPotency_79011_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
@@ -3591,15 +3697,6 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
   AwakerPotency_79013_PotencyName = {
     Text = "Mengetuk Pintu Pikiran"
   },
-  AwakerPotency_79014_PotencyName = {
-    Text = "Pengembangan Kepribadian"
-  },
-  AwakerPotency_79016_PotencyDesc = {
-    Text = "\"Memahami hukum segala sesuatu\"Konsumsi Aritmetika Kartu Perintah berubah -1. \"Sayap melintasi urutan waktu\"secara tambahan menempatkan satu \"Inspirasi\"ke tangan."
-  },
-  AwakerPotency_79016_PotencyName = {
-    Text = "Kebijaksanaan tak terbatas"
-  },
   AwakerPotency_79017_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
@@ -3607,9 +3704,6 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_79020_PotencyName = {
-    Text = "Pengembangan Kepribadian"
-  },
-  AwakerPotency_79021_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_79024_PotencyDesc = {
@@ -3651,9 +3745,6 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
   AwakerPotency_79031_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
-  AwakerPotency_79033_PotencyName = {
-    Text = "Pengembangan Kepribadian"
-  },
   AwakerPotency_79034_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
@@ -3676,7 +3767,7 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_79042_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Kerusakan yang diberikan oleh Burung Hantu, Perisai, dan pemulihan Hidup sementara meningkat sebesar 35%. Diubah menjadi menemukan 3 dari 10 Kartu Keterampilan Alam saat ini dan segera mendapatkan 3 Aritmetika."
+    Text = "Pemuliaan berlebihan: Kerusakan yang diberikan oleh Burung Hantu, Perisai, dan pemulihan Hidup sementara meningkat sebesar 35%. Diubah menjadi menemukan 3 dari 10 Kartu Keterampilan Alam saat ini dan segera mendapatkan 3 Aritmetika."
   },
   AwakerPotency_79042_PotencyName = {
     Text = "Cahaya Miliaran yang Tak Terbatas"
@@ -3710,15 +3801,6 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
   },
   AwakerPotency_79050_PotencyName = {
     Text = "Pengembangan Kepribadian"
-  },
-  AwakerPotency_79051_PotencyName = {
-    Text = "Pengembangan Kepribadian"
-  },
-  AwakerPotency_79052_PotencyDesc = {
-    Text = "\"Kartu ditemukan oleh Semua Menjadi Satu\"memperoleh persiapan 1."
-  },
-  AwakerPotency_79052_PotencyName = {
-    Text = "Mengetahui segalanya dan berkuasa penuh"
   },
   AwakerPotency_79053_PotencyDesc = {
     Text = "Setiap kali Caraboo play \"Pukulan\" atau \"Pertahanan\" ke-7, dapatkan 1 tumpukan \"Persembahan\" dan Temuan 2 \"Berkah\" dengan \"Bayaran\" berbeda, pilih 1 untuk dimasukkan ke tangan."
@@ -3796,7 +3878,7 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
     Text = "Moirae FInale"
   },
   AwakerPotency_79072_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Kerusakan, perisai, dan pemulihan hidup Lantigos sementara meningkat 35%. Diubah menjadi menemukan 3 kartu keterampilan dari 10 kartu keterampilan alam saat ini, dan segera mendapatkan 3 aritmetika."
+    Text = "Pemuliaan berlebihan: Kerusakan, perisai, dan pemulihan hidup Lantigos sementara meningkat 35%. Diubah menjadi menemukan 3 kartu keterampilan dari 10 kartu keterampilan alam saat ini, dan segera mendapatkan 3 aritmetika."
   },
   AwakerPotency_79072_PotencyName = {
     Text = "Cahaya Miliaran yang Tak Terbatas"
@@ -3811,12 +3893,6 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_79076_PotencyName = {
-    Text = "Pengembangan Kepribadian"
-  },
-  AwakerPotency_79077_PotencyName = {
-    Text = "Pengembangan Kepribadian"
-  },
-  AwakerPotency_79078_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_79079_PotencyName = {
@@ -3870,20 +3946,14 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
   AwakerPotency_79093_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
-  AwakerPotency_79096_PotencyName = {
-    Text = "Pengembangan Kepribadian"
-  },
   AwakerPotency_79097_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_79098_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
-  AwakerPotency_79099_PotencyName = {
-    Text = "Pengembangan Kepribadian"
-  },
   AwakerPotency_79100_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Kerusakan, perisai, dan pemulihan hidup sementara dari burung Shantak meningkat 35%. Diubah menjadi menemukan 3 kartu keterampilan dari 10 kartu keterampilan alam saat ini dan segera mendapatkan 3 aritmetika."
+    Text = "Pemuliaan berlebihan: Kerusakan, perisai, dan pemulihan hidup sementara dari burung Shantak meningkat 35%. Diubah menjadi menemukan 3 kartu keterampilan dari 10 kartu keterampilan alam saat ini dan segera mendapatkan 3 aritmetika."
   },
   AwakerPotency_79100_PotencyName = {
     Text = "Cahaya Miliaran yang Tak Terbatas"
@@ -3927,9 +3997,6 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
   AwakerPotency_79120_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
-  AwakerPotency_79121_PotencyName = {
-    Text = "Pengembangan Kepribadian"
-  },
   AwakerPotency_79122_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
@@ -3943,7 +4010,7 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_79125_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Kerusakan, perisai, dan pemulihan hidup yang diberikan oleh Firaun Hitam sementara meningkat sebesar 35%. Diubah menjadi menemukan 3 kartu keterampilan dari 10 kartu keterampilan alam saat ini dan langsung mendapatkan 3 aritmetika."
+    Text = "Pemuliaan berlebihan: Kerusakan, perisai, dan pemulihan hidup yang diberikan oleh Firaun Hitam sementara meningkat sebesar 35%. Diubah menjadi menemukan 3 kartu keterampilan dari 10 kartu keterampilan alam saat ini dan langsung mendapatkan 3 aritmetika."
   },
   AwakerPotency_79125_PotencyName = {
     Text = "Cahaya Miliaran yang Tak Terbatas"
@@ -3960,12 +4027,6 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
   AwakerPotency_79129_PotencyName = {
     Text = "Pengembangan Kepribadian"
   },
-  AwakerPotency_79131_PotencyDesc = {
-    Text = "\"Serangan Dasar\"dan \"Pertahanan Dasar\"memberikan Genesis 3% Tingkat Kritis dan Kerusakan Kritis, hingga maksimal 30%. Saat Ketahanan terpicu untuk pertama kalinya selama eksplorasi, satu kartu \"Gema Masa Lalu\"akan dimasukkan ke tangan."
-  },
-  AwakerPotency_79131_PotencyName = {
-    Text = "Kehadiran yang tidak ada"
-  },
   AwakerPotency_79132_PotencyDesc = {
     Text = "Pemulihan Kehidupan mendapatkan tambahan 200％ Energi-s kunci perak Clementine. Setiap kali 1 lapisan \"Empati\" dihapus, kerusakan dasar yang diberikan oleh Clementine meningkat sebesar 3％. Setelah setiap pertempuran berakhir, kerusakan dasar yang diberikan oleh Clementine meningkat sebesar 25％."
   },
@@ -3977,9 +4038,6 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
   },
   AwakerPotency_79133_PotencyName = {
     Text = "Anda akan sembuh"
-  },
-  AwakerPotency_79134_PotencyName = {
-    Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_79135_PotencyName = {
     Text = "Pengembangan Kepribadian"
@@ -4003,7 +4061,7 @@ Setiap kali memainkan kartu "Bulu Hitam", biaya aritmetika "Penjelajahan Malam A
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_79141_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Kerusakan, perisai, dan pemulihan hidup yang diberikan oleh Yagmoth sementara meningkat sebesar 35%. Diubah menjadi menemukan 3 dari 10 kartu keterampilan alam saat ini dan langsung mendapatkan 3 aritmetika."
+    Text = "Pemuliaan berlebihan: Kerusakan, perisai, dan pemulihan hidup yang diberikan oleh Yagmoth sementara meningkat sebesar 35%. Diubah menjadi menemukan 3 dari 10 kartu keterampilan alam saat ini dan langsung mendapatkan 3 aritmetika."
   },
   AwakerPotency_79141_PotencyName = {
     Text = "Cahaya Miliaran yang Tak Terbatas"
@@ -4239,7 +4297,7 @@ Setiap memainkan 1 kartu "Hati Suci", konsumsi algoritma "Penghakiman Tanpa Noda
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_79220_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan Berlebihan>: Dalam mode latihan, kerusakan, perisai, dan pemulihan hidup yang diberikan oleh kucing sekolah teman meningkat sementara sebesar 35%. Diubah menjadi menemukan 3 dari 10 kartu keterampilan alam saat ini dan langsung mendapatkan 3 poin aritmetika."
+    Text = "Pemuliaan Berlebihan: Dalam mode latihan, kerusakan, perisai, dan pemulihan hidup yang diberikan oleh kucing sekolah teman meningkat sementara sebesar 35%. Diubah menjadi menemukan 3 dari 10 kartu keterampilan alam saat ini dan langsung mendapatkan 3 poin aritmetika."
   },
   AwakerPotency_79220_PotencyName = {
     Text = "Cahaya Miliaran yang Tak Terbatas"
@@ -4275,7 +4333,7 @@ Setiap memainkan 1 kartu "Hati Suci", konsumsi algoritma "Penghakiman Tanpa Noda
     Text = "Pengembangan Kepribadian"
   },
   AwakerPotency_79228_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Pemuliaan berlebihan>: Kerusakan, perisai, dan pemulihan HP yang diberikan oleh kucing sekolah musuh dalam mode latihan meningkat sementara sebesar 35%. Diubah menjadi menemukan 3 dari 10 kartu keterampilan alam saat ini dan langsung mendapatkan 3 Arithmetica."
+    Text = "Pemuliaan berlebihan: Kerusakan, perisai, dan pemulihan HP yang diberikan oleh kucing sekolah musuh dalam mode latihan meningkat sementara sebesar 35%. Diubah menjadi menemukan 3 dari 10 kartu keterampilan alam saat ini dan langsung mendapatkan 3 Arithmetica."
   },
   AwakerPotency_79228_PotencyName = {
     Text = "Cahaya Miliaran yang Tak Terbatas"

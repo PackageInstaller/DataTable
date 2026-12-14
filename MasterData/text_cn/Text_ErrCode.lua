@@ -71,6 +71,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_BATTLE_CREATE_FAILED_Desc = {
     Text = "战斗创建失败"
   },
+  ErrCode_ERR_BATTLE_FINISH_Desc = {
+    Text = "战斗已结束"
+  },
   ErrCode_ERR_BP_BUYLEVEL_NOT_ENOUGH_Desc = {
     Text = "购买通行证等级需要的货币不足"
   },
@@ -141,7 +144,7 @@ local Text_ErrCode = readonly({
     Text = "未找到副本挑战的剧情线任务"
   },
   ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc = {
-    Text = "幻梦深潜关卡数据更新中，请稍后重试。"
+    Text = "幻梦深潜关卡数据更新中，请稍候重试。"
   },
   ErrCode_ERR_CHALLENGE_TASK_FINISH_Desc = {
     Text = "挑战任务已完成,无法再次领取奖励"
@@ -336,7 +339,7 @@ local Text_ErrCode = readonly({
     Text = "升级/建设建筑条件不足"
   },
   ErrCode_ERR_FACTORY_UPGRADE_ITEMS_Desc = {
-    Text = "升级/建设所需要的的道具不足"
+    Text = "升级/建设所需要的道具不足"
   },
   ErrCode_ERR_GAIN_BATTLE_PRIZE_Desc = {
     Text = "当前节点没有奖励可领取"
@@ -394,6 +397,9 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_IN_COPIES_Desc = {
     Text = "副本状态错误，请重新登录"
+  },
+  ErrCode_ERR_IN_PVP_WATCH_Desc = {
+    Text = "您已在观战中"
   },
   ErrCode_ERR_ITEM_BAG_FULL_Desc = {
     Text = "背包已满"
@@ -504,6 +510,12 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_NOT_HAVE_ITEM_Desc = {
     Text = "您没有此道具"
   },
+  ErrCode_ERR_NOT_IN_PVP_Desc = {
+    Text = "对方已退出PVP"
+  },
+  ErrCode_ERR_NOT_IN_PVP_WATCH_Desc = {
+    Text = "您已不在观战中"
+  },
   ErrCode_ERR_NOT_MOVE_Desc = {
     Text = "不可移动"
   },
@@ -514,7 +526,7 @@ local Text_ErrCode = readonly({
     Text = "奖励未满足条件,无法领取"
   },
   ErrCode_ERR_NO_AWAKER_DETAIL_Desc = {
-    Text = "个人资料更新中，请稍后再查看。"
+    Text = "个人资料更新中，请稍候再查看。"
   },
   ErrCode_ERR_NO_FRIEND_GAME_Desc = {
     Text = "当前没有进行中的友谊赛"
@@ -848,6 +860,15 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_VERSION_TOO_OLD_Desc = {
     Text = "版本号不符，请更新最新客户端；如已更新请静待校园维护完成"
+  },
+  ErrCode_ERR_WATCH_FULL_Desc = {
+    Text = "对方观战人数已满"
+  },
+  ErrCode_ERR_WATCH_HIDE_Desc = {
+    Text = "对方已关闭观战"
+  },
+  ErrCode_ERR_WATCH_KICKED_Desc = {
+    Text = "您已被移出本局观战，不可再次加入"
   },
   ErrCode_FAILED_Desc = {Text = "失败"},
   ErrCode_IS_CREATE_ROLE_Desc = {

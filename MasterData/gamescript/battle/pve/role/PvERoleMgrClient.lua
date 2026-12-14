@@ -33,6 +33,7 @@ function PvERoleMgrClient:InitAllRole(msgData)
   self:InitRoleDataList(roleDataList)
   bg.battleRender.ultiSkillMgr:InitAllUltiSkills(roleDataList)
   self:InitAllMonster(msgData.monsterDataList)
+  bg.battleScene:UpdateAwakerPositionShift()
 end
 
 function PvERoleMgrClient:InitRoleDataList(roleDataList)
@@ -41,10 +42,10 @@ function PvERoleMgrClient:InitRoleDataList(roleDataList)
     Logger.Error("No SpawnPoints for player ")
     return
   end
+  roleDataList = roleDataList or {}
   for _, roleData in ipairs(roleDataList) do
     bg.battleScene:CreaterRole(roleData, playerSpawnPoints)
   end
-  bg.battleScene:UpdateAwakerPositionShift()
 end
 
 function PvERoleMgrClient:InitAllMonster(monsterDataList)
@@ -53,10 +54,13 @@ function PvERoleMgrClient:InitAllMonster(monsterDataList)
     Logger.Error("No SpawnPoints for monster")
     return
   end
+  monsterDataList = monsterDataList or {}
   for _, monsterData in ipairs(monsterDataList) do
     local monsterDataModel = bg.battleDataCenter:GetRoleDataModel(monsterData.uid)
-    if monsterDataModel:GetHp() > 0 then
+    if monsterDataModel and monsterDataModel:GetHp() > 0 then
       bg.battleScene:CreaterRole(monsterData, monsterSpawnPoints)
+    elseif monsterDataModel then
+      bg.battleScene:RemoveRole(monsterData.uid)
     end
   end
 end

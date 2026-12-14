@@ -24,8 +24,7 @@ local gpb_pubkey, gpb_notify_cb
 local gpb_inited = false
 
 local function notify_order_url()
-  do return EG.gangplank_url end
-  return EG.gangplank_url, "/notify/google"
+  return EG.gangplank_url("/notify/google")
 end
 
 function M.init(pubkey, cb)

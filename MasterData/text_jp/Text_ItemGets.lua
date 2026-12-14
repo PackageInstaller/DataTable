@@ -380,9 +380,6 @@ local Text_ItemGets = readonly({
   ItemGets_146380_Desc = {
     Text = "スターダストの章普通6-6"
   },
-  ItemGets_146982_Desc = {
-    Text = "意識潜行–仮テキストをクリア"
-  },
   ItemGets_147550_Desc = {
     Text = "意識潜行–仮テキストをクリア"
   },
@@ -391,6 +388,69 @@ local Text_ItemGets = readonly({
   },
   ItemGets_147803_Desc = {
     Text = "「ソウルリセットの破片」を分解"
+  },
+  ItemGets_148891_Desc = {
+    Text = "意識潜行-五日間の物語をクリア"
+  },
+  ItemGets_151451_Desc = {
+    Text = "スターダストの章普通7–2"
+  },
+  ItemGets_151452_Desc = {
+    Text = "スターダストの章普通7–6"
+  },
+  ItemGets_151453_Desc = {
+    Text = "スターダストの章普通7–12"
+  },
+  ItemGets_151454_Desc = {
+    Text = "スターダストの章普通7–13"
+  },
+  ItemGets_151455_Desc = {
+    Text = "スターダストの章普通7–7"
+  },
+  ItemGets_151456_Desc = {
+    Text = "スターダストの章普通7–9"
+  },
+  ItemGets_151457_Desc = {
+    Text = "スターダストの章普通7–17"
+  },
+  ItemGets_151458_Desc = {
+    Text = "メインストーリー初見クリア–スターダストの章第7章"
+  },
+  ItemGets_151459_Desc = {
+    Text = "スターダストの章普通7–5"
+  },
+  ItemGets_151460_Desc = {
+    Text = "スターダストの章普通7–14"
+  },
+  ItemGets_151461_Desc = {
+    Text = "スターダストの章普通7–16"
+  },
+  ItemGets_151462_Desc = {
+    Text = "スターダストの章普通7–10"
+  },
+  ItemGets_151463_Desc = {
+    Text = "スターダストの章普通7–8"
+  },
+  ItemGets_151464_Desc = {
+    Text = "スターダストの章普通7–3"
+  },
+  ItemGets_151465_Desc = {
+    Text = "スターダストの章普通7–15"
+  },
+  ItemGets_151466_Desc = {
+    Text = "スターダストの章普通7–4"
+  },
+  ItemGets_151467_Desc = {
+    Text = "スターダストの章普通7–11"
+  },
+  ItemGets_151468_Desc = {
+    Text = "スターダストの章普通7–1"
+  },
+  ItemGets_151853_Desc = {
+    Text = "意識潜遊 – 王女の日記をクリア"
+  },
+  ItemGets_154062_Desc = {
+    Text = "Discordアカウント連携"
   },
   ItemGets_17853_Desc = {
     Text = "金券捜索"

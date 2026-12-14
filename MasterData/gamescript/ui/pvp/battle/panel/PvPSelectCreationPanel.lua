@@ -21,8 +21,7 @@ function PvPSelectCreationPanel:OnBind(binder)
       return CommonDefine.BtnType.Unclickable
     end
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalConfirmButton"
+    return LT.Text("UniversalConfirmButton")
   end, nil, nil, nil)
   self:RefreshRelicTableView()
 end

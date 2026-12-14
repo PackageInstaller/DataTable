@@ -41,8 +41,7 @@ function recorder:record(action_type, details)
 end
 
 function recorder:get_actions()
-  do return self.action_queue.get_all_elements end
-  return self.action_queue.get_all_elements, self.action_queue
+  return self.action_queue:get_all_elements()
 end
 
 function recorder:clear_actions()
@@ -67,8 +66,7 @@ function M.trigger_report()
 end
 
 function M.init(capacity)
-  do return recorder.new end
-  return recorder.new, capacity
+  return recorder.new(capacity)
 end
 
 return M

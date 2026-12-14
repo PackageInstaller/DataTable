@@ -10,6 +10,7 @@ function UICompAwakerAttrItem:ctor(uiNode, view, data)
   self.specialShowText = data.specialShowText
   self.showAttr = data.showAttr
   self.useOriginDemical = data.useOriginDemical
+  self.showRecAttr = data.showRecAttr
   self.getAttrValue = data.getAttrValue
   if data.level then
     self.level = data.level
@@ -18,8 +19,7 @@ end
 
 function UICompAwakerAttrItem:_GetAttrValue()
   if self.getAttrValue then
-    do return end
-    return self.getAttrValue
+    return self.getAttrValue()
   else
     return self.clientAttr and self.clientAttr.count or 0
   end
@@ -39,8 +39,7 @@ function UICompAwakerAttrItem:_GetAttrName()
   if not tid or 0 == tid then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, DT.ActorAttrType[tid].Text
+  return LT.Text(DT.ActorAttrType[tid].Text)
 end
 
 function UICompAwakerAttrItem:_GetAttrCount()
@@ -110,8 +109,7 @@ end
 
 function UICompAwakerAttrItem:_GetAttrLevel()
   local attrData = self.clientAttr
-  do return AwakerTrinketDataUtils.GetTrinketSubAttrLevel end
-  return AwakerTrinketDataUtils.GetTrinketSubAttrLevel, attrData
+  return AwakerTrinketDataUtils.GetTrinketSubAttrLevel(attrData)
 end
 
 function UICompAwakerAttrItem:OnEnterComponent()
@@ -122,6 +120,9 @@ function UICompAwakerAttrItem:OnEnterComponent()
     self:SetText(self.ui.Text_Prop_Level, self.level or self:_GetAttrLevel())
   end
   self:SetImage(self.ui.Image_Icon, self:_GetAttrIcon())
+  if self.ui.Image_Rec_Attr then
+    self.ui.Image_Rec_Attr:SetActive(self.showRecAttr == true)
+  end
   if self.ui.Group_Icon then
     self.ui.Group_Icon:SetActive(self:_GroupTipVisibleFunc())
   end

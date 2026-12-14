@@ -26,8 +26,7 @@ function ResourceCache:InitRecordLang()
 end
 
 function ResourceCache:GetDataTable(cache)
-  do return DTSpier.new, self end
-  return DTSpier.new, self, cache
+  return DTSpier.new(self, cache)
 end
 
 function ResourceCache:GetLine(fileName, key)

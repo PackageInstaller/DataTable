@@ -71,6 +71,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_BATTLE_CREATE_FAILED_Desc = {
     Text = "การสร้างการต่อสู้ล้มเหลว"
   },
+  ErrCode_ERR_BATTLE_FINISH_Desc = {
+    Text = "การต่อสู้สิ้นสุดแล้ว"
+  },
   ErrCode_ERR_BP_BUYLEVEL_NOT_ENOUGH_Desc = {
     Text = "เงินไม่เพียงพอสำหรับการซื้อระดับตั๋ว"
   },
@@ -141,7 +144,7 @@ local Text_ErrCode = readonly({
     Text = "ยังไม่พบภารกิจเนื้อเรื่องของดันเจี้ยน"
   },
   ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc = {
-    Text = "กำลังอัปเดตข้อมูลระดับความฝันลึก กรุณาลองอีกครั้งในภายหลัง."
+    Text = "ข้อมูลด่านความฝันลึกซึ้งกำลังอัปเดต โปรดลองใหม่อีกครั้งในภายหลัง."
   },
   ErrCode_ERR_CHALLENGE_TASK_FINISH_Desc = {
     Text = "ภารกิจท้าทายได้เสร็จสิ้นแล้ว ไม่สามารถรับรางวัลอีกครั้งได้"
@@ -395,6 +398,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_IN_COPIES_Desc = {
     Text = "สถานะอินสแตนซ์ผิดพลาด กรุณาเข้าสู่ระบบใหม่"
   },
+  ErrCode_ERR_IN_PVP_WATCH_Desc = {
+    Text = "คุณกำลังรับชมอยู่แล้ว"
+  },
   ErrCode_ERR_ITEM_BAG_FULL_Desc = {
     Text = "กระเป๋าเต็มแล้ว"
   },
@@ -506,6 +512,12 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_NOT_HAVE_ITEM_Desc = {
     Text = "คุณไม่มีไอเทม"
   },
+  ErrCode_ERR_NOT_IN_PVP_Desc = {
+    Text = "อีกฝ่ายออกจาก PVP แล้ว"
+  },
+  ErrCode_ERR_NOT_IN_PVP_WATCH_Desc = {
+    Text = "คุณไม่ได้อยู่ระหว่างรับชมแล้ว"
+  },
   ErrCode_ERR_NOT_MOVE_Desc = {
     Text = "ไม่สามารถเคลื่อนย้ายได้"
   },
@@ -516,7 +528,7 @@ local Text_ErrCode = readonly({
     Text = "รางวัลไม่พร้อม ไม่สามารถรับได้"
   },
   ErrCode_ERR_NO_AWAKER_DETAIL_Desc = {
-    Text = "กำลังอัปเดตข้อมูลส่วนตัว กรุณารอสักครู่."
+    Text = "ข้อมูลส่วนตัวกำลังอัปเดต โปรดตรวจสอบอีกครั้งในภายหลัง."
   },
   ErrCode_ERR_NO_FRIEND_GAME_Desc = {
     Text = "ปัจจุบันไม่มีการแข่งขันมิตรภาพในขณะนี้"
@@ -850,6 +862,15 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_VERSION_TOO_OLD_Desc = {
     Text = "หมายเลขเวอร์ชันไม่ตรงกัน กรุณาอัปเดตไคลเอนต์เวอร์ชันล่าสุด หากอัปเดตแล้วกรุณารอจนกว่าการบำรุงรักษาในโรงเรียนจะเสร็จสิ้น"
+  },
+  ErrCode_ERR_WATCH_FULL_Desc = {
+    Text = "จำนวนผู้รับชมของอีกฝ่ายเต็มแล้ว"
+  },
+  ErrCode_ERR_WATCH_HIDE_Desc = {
+    Text = "อีกฝ่ายปิดการรับชมแล้ว"
+  },
+  ErrCode_ERR_WATCH_KICKED_Desc = {
+    Text = "คุณถูกนำออกจากการรับชมแมตช์นี้แล้ว และไม่สามารถเข้าร่วมอีกครั้งได้"
   },
   ErrCode_FAILED_Desc = {
     Text = "ล้มเหลว"

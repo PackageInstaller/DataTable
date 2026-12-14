@@ -87,8 +87,7 @@ function BEAddStateParent:__CalcStateLayer(layer, stateId, target)
   layer = self:ApplyTargetStateLayerPer(layer, stateId, target, DT)
   layer = self:__CalcDirectCmdStateLayer(layer, stateId, target)
   layer = self:FixStateLayerByStateId(stateId, layer)
-  do return math.ceil end
-  return math.ceil, layer, stateId, layer, target, DT
+  return math.ceil(layer)
 end
 
 function BEAddStateParent:ApplyTargetStateLayerPer(layer, stateId, target, DT)
@@ -206,8 +205,7 @@ function BEAddStateParent:GetCardForStateLayerPer()
       return triggerState.owner
     end
   end
-  do return self.battleEngine.GetCurCard end
-  return self.battleEngine.GetCurCard, self.battleEngine, triggerState.owner, BattleCardServer
+  return self.battleEngine:GetCurCard()
 end
 
 function BEAddStateParent:ApplyCardStateLayerPer(layer, stateId)
@@ -335,13 +333,15 @@ function BEAddStateParent:__CalcDirectCmdStateLayer(layer, stateId, target)
       end
     end
   end
-  if self.effectConfig.noDirectCmd or isStateTriggerAdd then
+  if self.effectConfig.noDirectCmd then
     return layer
   end
-  layer = self:ApplyUltiFixedStateLayerPer(layer, stateId)
-  layer = self:ApplyCmdCardFixedStateLayerPer(layer, stateId)
-  layer = self:ApplyCardFixedStateLayerPer(layer, stateId)
-  local caster = cmdServer:GetCaster()
+  if not isStateTriggerAdd then
+    layer = self:ApplyUltiFixedStateLayerPer(layer, stateId)
+    layer = self:ApplyCmdCardFixedStateLayerPer(layer, stateId)
+    layer = self:ApplyCardFixedStateLayerPer(layer, stateId)
+  end
+  local caster = cmdServer and cmdServer:GetCaster()
   if caster then
     for _, propertyName in pairs(bc.DirectCmdStateLayerPer) do
       local apiCfg = DT.BattleApi[propertyName]
@@ -360,8 +360,14 @@ function BEAddStateParent:__CalcDirectCmdStateLayer(layer, stateId, target)
 end
 
 function BEAddStateParent:AddState(target, stateId, layer, stateParams, minLayer)
-  local skillLevel = self.cmdServer:GetSkillLevel()
-  local targetRoleUid = target.uid
+  self:__AddStateInternal(target, stateId, layer, stateParams, minLayer, true)
+end
+
+function BEAddStateParent:AddSetValueState(target, stateId, layer, stateParams)
+  self:__AddStateInternal(target, stateId, layer, stateParams, nil, false)
+end
+
+function BEAddStateParent:__AddStateInternal(target, stateId, layer, stateParams, minLayer, needCalcLayer)
   local immue = self:CheckImmue(target, stateId)
   if immue then
     local cfg = self.battleEngine.battleDT.State[stateId]
@@ -369,7 +375,11 @@ function BEAddStateParent:AddState(target, stateId, layer, stateParams, minLayer
     return
   end
   minLayer = minLayer or 0
-  layer = self:__CalcStateLayer(layer, stateId, target)
+  if needCalcLayer then
+    layer = self:__CalcStateLayer(layer, stateId, target)
+  else
+    layer = math.ceil(tonumber(layer) or 1)
+  end
   local newLayer = math.max(minLayer, layer)
   if target.CalcStateLayerLimit then
     newLayer = target:CalcStateLayerLimit(stateId, layer)
@@ -389,6 +399,8 @@ function BEAddStateParent:AddState(target, stateId, layer, stateParams, minLayer
       return
     end
   end
+  local skillLevel = self.cmdServer:GetSkillLevel()
+  local castRoleUid = self.effectConfig.castRoleUid or self.cmdServer.castRoleUid
   local stateCfg = self.battleEngine.battleDT.State[stateId]
   local source = self.effectConfig.source
   if (not source or not source[1]) and target:is(BattleCardServer) and BattleUtilServer.IsForceExistState(stateCfg) then
@@ -398,9 +410,9 @@ function BEAddStateParent:AddState(target, stateId, layer, stateParams, minLayer
   local createArgs = {
     stateId = stateId,
     layer = newLayer,
-    castRoleUid = self.cmdServer.castRoleUid,
+    castRoleUid = castRoleUid,
     targetUid = target.uid,
-    targetRoleUid = targetRoleUid,
+    targetRoleUid = target.uid,
     targetCardUid = target:is(BattleCardServer) and target.uid,
     stateParams = stateParams,
     source = source,

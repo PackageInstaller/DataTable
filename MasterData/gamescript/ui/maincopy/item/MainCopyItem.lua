@@ -68,19 +68,16 @@ function MainCopyItem:OnBind(binder)
     return not self:IsUnlock()
   end)
   binder:BindToVisible(self.ui.Text_Stroy, function()
-    do return self.IsUnlock end
-    return self.IsUnlock, self
+    return self:IsUnlock()
   end)
   binder:BindToVisible(self.ui.Text_Name, function()
-    do return self.IsUnlock end
-    return self.IsUnlock, self
+    return self:IsUnlock()
   end)
   binder:BindToVisible(self.ui.Image_NameUnknown, function()
     return not self:IsUnlock()
   end)
   binder:BindToVisible(self.ui.Group_InfoIcon, function()
-    do return self.IsUnlock end
-    return self.IsUnlock, self
+    return self:IsUnlock()
   end)
   binder:BindToText(self.ui.Text_Num01, function()
     local cfg = DT.StageGroup[self.stageGroupId.value]
@@ -102,8 +99,7 @@ function MainCopyItem:OnBind(binder)
     if not MainCopyDataUtils.IsStageGroupUnlock(self.stageGroupId.value) then
       return false
     end
-    do return RedPointDataUtils.IsShowStageGroupRedPoint end
-    return RedPointDataUtils.IsShowStageGroupRedPoint, self.stageGroupId.value
+    return RedPointDataUtils.IsShowStageGroupRedPoint(self.stageGroupId.value)
   end))
   binder:BindEvent(EventMgr.Instance.MainCopyStageGroupSelectPlaySmall2Big, function()
   end)
@@ -228,8 +224,7 @@ function MainCopyItem:OnBindStageGroupInfo(binder, _)
 end
 
 function MainCopyItem:IsUnlock()
-  do return MainCopyDataUtils.IsStageGroupUnlock end
-  return MainCopyDataUtils.IsStageGroupUnlock, self.stageGroupId.value
+  return MainCopyDataUtils.IsStageGroupUnlock(self.stageGroupId.value)
 end
 
 return MainCopyItem

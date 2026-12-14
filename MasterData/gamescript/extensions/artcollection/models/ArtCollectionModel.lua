@@ -77,8 +77,7 @@ function ArtCollectionModel:GetCollectDatas()
 end
 
 function ArtCollectionModel:GetSubCollectDatasByFeature(featureId, key)
-  do return ArtCollectionController.Instance.GetSubCollectDatasByFeature, ArtCollectionController.Instance, featureId end
-  return ArtCollectionController.Instance.GetSubCollectDatasByFeature, ArtCollectionController.Instance, featureId, key or 0
+  return ArtCollectionController.Instance:GetSubCollectDatasByFeature(featureId, key or 0)
 end
 
 function ArtCollectionModel:GetSubCollectDatas(collectType)
@@ -255,8 +254,7 @@ end
 
 function ArtCollectionModel:GetAllOstData()
   local ostFeature = CommonDefine.FeatureId.CollectionOST
-  do return self.GetSubCollectDatasByFeature, self end
-  return self.GetSubCollectDatasByFeature, self, ostFeature
+  return self:GetSubCollectDatasByFeature(ostFeature)
 end
 
 function ArtCollectionModel:GetTotalOstProgress()

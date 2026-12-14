@@ -5,12 +5,8 @@ local Text_ShopType = readonly({
   ShopType_119962_ShopName = {
     Text = "교환 상점"
   },
-  ShopType_122260_ShopName = {
-    Text = "배양실타래"
-  },
-  ShopType_122261_ShopName = {
-    Text = "재료실타래"
-  },
+  ShopType_122260_ShopName = {Text = "배양실"},
+  ShopType_122261_ShopName = {Text = "재료실"},
   ShopType_122262_ShopName = {Text = "꿈의 방"},
   ShopType_134248_ShopName = {
     Text = "한정 패키지"
@@ -25,8 +21,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "투기장 제단"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "떠돌이 상인의 배낭"
+  },
+  ShopType_152467_ShopName = {
     Text = "임시 텍스트"
+  },
+  ShopType_153909_ShopName = {
+    Text = "투기장 제단"
   },
   ShopType_18651_ShopName = {
     Text = "융주 교환"
@@ -153,7 +155,7 @@ local Text_ShopType = readonly({
     Text = "작전 캠프"
   },
   ShopType_95256_ShopName = {
-    Text = "의뢰 밀실타래"
+    Text = "의뢰 밀실"
   },
   ShopType_95257_ShopName = {
     Text = "수집품 금고"

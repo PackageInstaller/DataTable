@@ -25,26 +25,22 @@ function MapAndBattleSettingGroup:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Survey_Evaluation, System.fn(self, self.OnBtnStageThreeStar), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "MainLines_ThreeStarConditionTips"
+    return LT.Text("MainLines_ThreeStarConditionTips")
   end)
   binder:BindZ1Button(self.ui.Btn_Achievement_Reward, System.fn(self, self.OnBtnAchievementReward), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "AchievementRewards"
+    return LT.Text("AchievementRewards")
   end)
   binder:BindZ1Button(self.ui.Btn_Tutorial, System.fn(self, self.OnBtnTutorial), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "TutorialTitle"
+    return LT.Text("TutorialTitle")
   end)
   binder:BindZ1Button(self.ui.Btn_ReStart_Battle, System.fn(self, self.OnRestartBattle), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "FightAgain"
+    return LT.Text("FightAgain")
   end)
   binder:BindToVisible(self.ui.Btn_ReStart_Battle, function()
     if bg.isReplay then
@@ -55,14 +51,12 @@ function MapAndBattleSettingGroup:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Exit_Survey, System.fn(self, self.OnExitSurvey), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "ExitInvestigation"
+    return LT.Text("ExitInvestigation")
   end)
   binder:BindZ1Button(self.ui.Btn_Setting, System.fn(self, self.OnBtnSetting), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "setUp"
+    return LT.Text("setUp")
   end)
   self.ui.Btn_Setting:SetActive(not bg.isReplay)
   self:_OnBindDailyRuleBtn()
@@ -154,12 +148,12 @@ function MapAndBattleSettingGroup:OnBtnStageThreeStar()
   end
   local stageData = MainCopyDataUtils.GetStageData(self.stageId)
   if stageData then
-    UIManager.Instance:Reopen(Urls.StageStarDetailPanel, {
+    UIManager.Instance:Reopen(Urls.WorldStageStarDetailView, {
       stageTid = self.stageId,
       star = stageData.star
     })
   else
-    UIManager.Instance:Reopen(Urls.StageStarDetailPanel, {
+    UIManager.Instance:Reopen(Urls.WorldStageStarDetailView, {
       stageTid = self.stageId,
       star = 0
     })
@@ -173,7 +167,7 @@ function MapAndBattleSettingGroup:OnBtnAchievementReward()
   end
   local cfg = DT.Stage[self.stageId]
   if cfg.LevelAchieve then
-    UIManager.Instance:Reopen(Urls.MainCopyAchievePanel, cfg.LevelAchieve, self.stageId, true)
+    UIManager.Instance:Reopen(Urls.CopyAchieveView, cfg.LevelAchieve, self.stageId, true)
     self.settingVisible.value = false
   end
 end
@@ -199,8 +193,7 @@ function MapAndBattleSettingGroup:_OnBindDailyRuleBtn()
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "DailyChallengeRules"
+    return LT.Text("DailyChallengeRules")
   end)
   binder:BindToVisible(self.ui.Btn_Daily_Rule, function()
     if bg.isReplay then
@@ -247,8 +240,7 @@ function MapAndBattleSettingGroup:_OnBindSaveAndExitBtn()
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "RailWaySaveAndExit"
+    return LT.Text("RailWaySaveAndExit")
   end)
   binder:BindToVisible(self.ui.Btn_SaveAndExit, function()
     if bg.isReplay then

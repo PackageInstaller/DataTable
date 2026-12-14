@@ -64,13 +64,11 @@ function CommonIconItem:OnBind(binder)
   end)
   binder:BindToImage(self.ui.Image_Quality, function()
     local config = DT.Item[self.tid.value]
-    do return ItemDataUtils.GetCommonItemBottomQualityFrame, config end
-    return ItemDataUtils.GetCommonItemBottomQualityFrame, config, self.ui.Image_Bg_Black
+    return ItemDataUtils.GetCommonItemBottomQualityFrame(config, self.ui.Image_Bg_Black)
   end)
   binder:BindToVisible(self.ui.Group_Get, function()
     if self.showReceivedFunc then
-      do return end
-      return self.showReceivedFunc, nil
+      return self.showReceivedFunc()
     end
   end)
   binder:SetActive(self.ui.Group_Refine_Level, false)
@@ -79,8 +77,7 @@ function CommonIconItem:OnBind(binder)
       return false
     end
     if self.weaponStarShowFunc then
-      do return end
-      return self.weaponStarShowFunc, nil, nil
+      return self.weaponStarShowFunc()
     end
     local itemType = self.model:GetItemType(self.tid.value)
     return itemType == ItemType.Weapon
@@ -105,13 +102,11 @@ function CommonIconItem:OnBind(binder)
     if itemType ~= ItemType.Weapon then
       return 0
     end
-    do return self.model.GetWeaponRefineLevelByUid, self.model end
-    return self.model.GetWeaponRefineLevelByUid, self.model, self.uid.value
+    return self.model:GetWeaponRefineLevelByUid(self.uid.value)
   end)
   binder:BindToText(self.ui.Text_Article_Number, function()
     if self.showName then
-      do return ItemDataUtils.GetItemName end
-      return ItemDataUtils.GetItemName, self.tid.value, nil, nil, nil
+      return ItemDataUtils.GetItemName(self.tid.value)
     end
     if self.num.value then
       return self.num.value
@@ -124,8 +119,7 @@ function CommonIconItem:OnBind(binder)
       if level < 0 then
         level = 0
       end
-      do return string.format, "+%s" end
-      return string.format, "+%s", level
+      return string.format("+%s", level)
     else
       local num = self.model:GetItemNumByTid(self.tid.value)
       if self.articleNumberShowFunc then
@@ -177,8 +171,7 @@ function CommonIconItem:OnBind(binder)
         awaker = temp
       end
     end
-    do return self.model.GetAwakerCircleHeadIcon, self.model end
-    return self.model.GetAwakerCircleHeadIcon, self.model, awaker
+    return self.model:GetAwakerCircleHeadIcon(awaker)
   end)
   binder:BindToVisible(self.ui.Image_Michi, function()
     if not self.uid.value or 0 == self.uid.value then
@@ -236,8 +229,7 @@ function CommonIconItem:OnBind(binder)
     if not self.selectNumFunc then
       return ""
     end
-    do return end
-    return self.selectNumFunc, nil
+    return self.selectNumFunc()
   end)
   binder:BindToVisible(self.ui.Text_Article_Count, function()
     local hasChosen = self.selectedFunc and self.selectedFunc()
@@ -259,16 +251,14 @@ function CommonIconItem:OnBind(binder)
   end)
   binder:BindComponent(RedDotComponent(self.ui.Group_Sub_RedDot, RedDotType.Dot, nil, function()
     if self.redFunc then
-      do return end
-      return self.redFunc, nil, nil
+      return self.redFunc()
     end
     if self.ShowRedDot == false then
       return false
     end
     local isNew = self.model:IsItemNew(self.uid.value)
     if isNew then
-      do return RedPointDataUtils.ShowRedPointState end
-      return RedPointDataUtils.ShowRedPointState, {isNew = 1}
+      return RedPointDataUtils.ShowRedPointState({isNew = 1})
     end
     return false
   end))
@@ -282,16 +272,14 @@ end
 function CommonIconItem:BindExpiredTimeImg(binder)
   binder:BindToVisible(self.ui.Image_Time, function()
     if self.showExpiredFunc then
-      do return end
-      return self.showExpiredFunc, nil
+      return self.showExpiredFunc()
     else
       return false
     end
   end)
   binder:BindToVisible(self.ui.Group_Expired, function()
     if self.showExpiredFunc then
-      do return end
-      return self.showExpiredFunc, nil
+      return self.showExpiredFunc()
     else
       return false
     end

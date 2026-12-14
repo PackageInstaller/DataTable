@@ -1,4 +1,5 @@
 local Vector3 = CS.UnityEngine.Vector3
+local Vector2 = CS.UnityEngine.Vector2
 local Texture2D = typeof(CS.UnityEngine.Texture2D)
 local AwakerPortraitComp, Super = System.NewComponent("AwakerPortraitComp")
 local ScreenSpaceMaskable = CS.ScreenSpaceMaskable
@@ -24,6 +25,7 @@ function AwakerPortraitComp:ctor(container, awakerTid, portraitNo, isTestFace, p
   self.inputScreenSpaceMask = extParams and extParams.inputScreenSpaceMask
   self.prefabPath = extParams and extParams.prefabPath
   self.allowFaceChange = extParams and extParams.allowFaceChange
+  self.rtSizeOverride = extParams and extParams.rtSizeOverride
 end
 
 function AwakerPortraitComp:OnBind(binder)
@@ -120,20 +122,25 @@ function AwakerPortraitComp:OnBind(binder)
       local animController = self.awakerImg.gameObject:GetComponentInParent(typeof(UIAnimationController))
       animController:PlayState("UI_Portrait_Summon_Awaker_Open")
     end
-    if self.animationMode and self:IsPhonePlatform() then
-      local posTable = DynamicPortraitCheckFlag.Pos[self.awakerTid.value] or DynamicPortraitCheckFlag.Pos[0]
-      local cameraPos = posTable.cameraPos
-      local targetImgPos = posTable.targetImgPos
-      local targetImgScale = posTable.targetImgScale
-      local orthographicSize = posTable.orthographicSize
-      local skinCfg = AwakerSkinUtils.GetSkinCfgBySkinRes(portraitNo)
-      if skinCfg and skinCfg.DynamicPara then
-        cameraPos = Vector3(skinCfg.DynamicPara[1], skinCfg.DynamicPara[2], skinCfg.DynamicPara[3])
-        orthographicSize = skinCfg.DynamicPara[4]
+    if self.animationMode then
+      if self.rtSizeOverride and self.awakerImg then
+        self.awakerImg.sizeDelta = Vector2(self.rtSizeOverride[1], self.rtSizeOverride[2])
       end
-      self.LuaBakeRenderTexture = AddLuaCompOnce(self.RT, LuaBakeRenderTexture)
-      self.LuaBakeRenderTexture:SetTarget(awakerImgTf)
-      self.LuaBakeRenderTexture:SetTargetImageInfo(targetImgPos, targetImgScale, cameraPos, orthographicSize)
+      if self:IsPhonePlatform() then
+        local posTable = DynamicPortraitCheckFlag.Pos[self.awakerTid.value] or DynamicPortraitCheckFlag.Pos[0]
+        local cameraPos = posTable.cameraPos
+        local targetImgPos = posTable.targetImgPos
+        local targetImgScale = posTable.targetImgScale
+        local orthographicSize = posTable.orthographicSize
+        local skinCfg = AwakerSkinUtils.GetSkinCfgBySkinRes(portraitNo)
+        if skinCfg and skinCfg.DynamicPara then
+          cameraPos = Vector3(skinCfg.DynamicPara[1], skinCfg.DynamicPara[2], skinCfg.DynamicPara[3])
+          orthographicSize = skinCfg.DynamicPara[4]
+        end
+        self.LuaBakeRenderTexture = AddLuaCompOnce(self.RT, LuaBakeRenderTexture)
+        self.LuaBakeRenderTexture:SetTarget(awakerImgTf)
+        self.LuaBakeRenderTexture:SetTargetImageInfo(targetImgPos, targetImgScale, cameraPos, orthographicSize)
+      end
     end
     if self.ForceScaleFunc and self.animationMode then
       self.ForceScaleFunc()

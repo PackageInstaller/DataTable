@@ -421,7 +421,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Burned... to ashes..."
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "The Nautilus, full speed ahead!"
+    Text = "Phantom, full speed ahead!"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
     Text = "One mistake deserves punishment, two mistakes is proof of foolishness. I hate foolish servants."
@@ -799,7 +799,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "I will purify the corruption festering in your soul."
   },
   PVPOpeningVoice_120281_AwakerVoiceContent = {
-    Text = "Hmph, disrespectful one."
+    Text = "Hmph. Insolent crudes."
   },
   PVPOpeningVoice_120282_AwakerVoiceContent = {
     Text = "What is this? Do you plan to you present me with the supreme scroll of a God's Divine Birth?"
@@ -1143,6 +1143,72 @@ local Text_PVPOpeningVoice = readonly({
   },
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "Now, which one of you looks like an easy little snack...?"
+  },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "Temporary text reserved for God King Tulu"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_154173_AwakerVoiceContent = {
+    Text = "Suggested Translation"
+  },
+  PVPOpeningVoice_154174_AwakerVoiceContent = {
+    Text = "Suggested Translation"
   },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "I may have stepped on a branch while in stealth..."

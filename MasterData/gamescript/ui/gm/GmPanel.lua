@@ -378,8 +378,7 @@ function GmPanel:UpdateTopBtnData()
 end
 
 function GmPanel:GetRecentUseGm()
-  do return MobileFileDataManager.Instance.GetCommFileValue, MobileFileDataManager.Instance, CommonDefine.LocalSaveKeyCommon.RecentGm end
-  return MobileFileDataManager.Instance.GetCommFileValue, MobileFileDataManager.Instance, CommonDefine.LocalSaveKeyCommon.RecentGm, nil
+  return MobileFileDataManager.Instance:GetCommFileValue(CommonDefine.LocalSaveKeyCommon.RecentGm, nil)
 end
 
 function GmPanel:InitGmBtnList(mainType, subType)
@@ -439,8 +438,7 @@ function GmPanel:OnUnbind()
 end
 
 function GmPanel:CreateGmCommondBtn(gmConfig)
-  do return self.binder.BindNewComponent, self.binder, self.ui.Content, require(Urls.GmCommandItem), GmcommandItemResource, gmConfig end
-  return self.binder.BindNewComponent, self.binder, self.ui.Content, require(Urls.GmCommandItem), GmcommandItemResource, gmConfig, self
+  return self.binder:BindNewComponent(self.ui.Content, require(Urls.GmCommandItem), GmcommandItemResource, gmConfig, self)
 end
 
 function GmPanel:OnClickBtnExit()

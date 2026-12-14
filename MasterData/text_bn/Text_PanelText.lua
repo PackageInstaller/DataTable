@@ -328,7 +328,7 @@ local Text_PanelText = readonly({
     Text = "সব নির্বাচন করুন"
   },
   PanelText_UI_Alchemy_Popup_Resolve_Text_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Alchemy_Popup_Resolve_Text_None_Tips_Content = {
     Text = "বাম দিক থেকে ভাঙার জন্য আইটেম নির্বাচন করুন।"
@@ -357,6 +357,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Button_Addition_Text_C_Tips_Content = {
     Text = "বোনাস"
   },
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {
+    Text = "নির্বাচন করুন"
+  },
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Using_Content = {
+    Text = "সজ্জিত"
+  },
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {
     Text = "বৈশিষ্ট্যাবলী"
   },
@@ -367,7 +373,7 @@ local Text_PanelText = readonly({
     Text = "দলবিন্যাস"
   },
   PanelText_UI_Awaker_Item_Info_Text_C_Grade_Content = {
-    Text = "রক্ষক অভিজ্ঞতা"
+    Text = "স্তর"
   },
   PanelText_UI_Awaker_Item_Info_Text_C_High_Content = {
     Text = "বর্তমান"
@@ -410,7 +416,7 @@ local Text_PanelText = readonly({
     Text = "আত্মজাগরণ পূর্ণ হয়েছে"
   },
   PanelText_UI_Awaker_Item_List_3_Text_C_Got_Content = {
-    Text = "জাগরণ"
+    Text = "জাগ্রত"
   },
   PanelText_UI_Awaker_Item_List_Text_C_Already_Content = {
     Text = "ইতিমধ্যেই মালিকানাধীন"
@@ -497,7 +503,7 @@ local Text_PanelText = readonly({
     Text = "বর্তমান"
   },
   PanelText_UI_Awaker_Item_Potency_Detail_Text_C_Lower_Content = {
-    Text = "পরের স্তর"
+    Text = "পরবর্তী"
   },
   PanelText_UI_Awaker_Item_Potency_Detail_Text_C_Lv_Content = {
     Text = "স্তর"
@@ -601,14 +607,17 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {
     Text = "বৈশিষ্ট্যাবলী"
   },
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "কার্ডের চেহারা"
+  },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
-    Text = "সর্বোচ্চ স্তরে পৌঁছেছে"
+    Text = "স্তর পূর্ণ"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_High_Content = {
     Text = "বর্তমান"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Insufficient_Content = {
-    Text = "জাগ্রতের এডিফাই স্তর অপর্যাপ্ত"
+    Text = "স্তর অপর্যাপ্ত"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Lv_1_Content = {
     Text = "স্তর"
@@ -629,10 +638,10 @@ local Text_PanelText = readonly({
     Text = "বর্তমান"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Name_3_Content = {
-    Text = "পরের স্তর"
+    Text = "পরবর্তী"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Name_4_Content = {
-    Text = "পরের স্তর"
+    Text = "পরবর্তী"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Normal_Content = {
     Text = "সর্বোচ্চ স্তর"
@@ -647,7 +656,7 @@ local Text_PanelText = readonly({
     Text = "একটি গল্প..."
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Text_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Attribute_Content = {
     Text = "বৈশিষ্ট্যাবলী"
@@ -665,16 +674,16 @@ local Text_PanelText = readonly({
     Text = "বর্তমান"
   },
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Name_3_Content = {
-    Text = "পরের স্তর"
+    Text = "পরবর্তী"
   },
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Name_4_Content = {
-    Text = "পরের স্তর"
+    Text = "পরবর্তী"
   },
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Tale_Content = {
     Text = "একটি গল্প..."
   },
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Text_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Item_Story_Text_1_Content = {
     Text = "প্রবেশ"
@@ -704,7 +713,7 @@ local Text_PanelText = readonly({
     Text = "উপকরণ"
   },
   PanelText_UI_Awaker_Item_Topped_Detail_Text_C_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Item_Topped_Detail_Text_C_New_Content = {
     Text = "নতুন দক্ষতা সক্রিয় করা যাবে"
@@ -731,10 +740,13 @@ local Text_PanelText = readonly({
     Text = "উন্নয়ন অর্জন"
   },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_2_Content = {
-    Text = "লিপ্যন্তরণ"
+    Text = "ট্রান্সক্রাইব"
   },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {
     Text = "উন্নয়ন অর্জন"
+  },
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "প্রস্তাবিত বৈশিষ্ট্য"
   },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "কভেন্যান্টের বিস্তারিত"
@@ -763,6 +775,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Select_Content = {
     Text = "দৈনিক"
   },
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "অডিও ডাউনলোড"
+  },
   PanelText_UI_Awaker_Item_Voice_Text_C_Information_Content = {
     Text = "তথ্য"
   },
@@ -773,7 +788,7 @@ local Text_PanelText = readonly({
     Text = "ট্র্যাফেজ"
   },
   PanelText_UI_Awaker_Item_Weapon_Refine_Text_C_Coin_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Blackpool_Content = {
     Text = "পূর্বরূপে প্রত্যাবর্তন"
@@ -818,7 +833,7 @@ local Text_PanelText = readonly({
     Text = "পরবর্তী"
   },
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Next_Content = {
     Text = "<Blue:পরবর্তী পর্যায়ের প্রভাব>"
@@ -863,10 +878,10 @@ local Text_PanelText = readonly({
     Text = "দ্রুত প্রবেশ"
   },
   PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Need_1_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Refine_Content = {
     Text = "অ্যাসেনশন"
@@ -887,7 +902,7 @@ local Text_PanelText = readonly({
     Text = "একটি গল্প..."
   },
   PanelText_UI_Awaker_PanelStory_Main_Text_C_Title_Content = {
-    Text = "প্রাথমিক তথ্য"
+    Text = "সাধারণ তথ্য"
   },
   PanelText_UI_Awaker_Panel_Main_Text_C_Ordinary_1_Content = {
     Text = "সাধারণ রূপ"
@@ -971,7 +986,7 @@ local Text_PanelText = readonly({
     Text = "অন্যান্য স্থান দেখুন"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "অন্য জাগরণকারী দ্বারা সজ্জিত বা দল গঠন/পরিকল্পনা/সহায়তা যুদ্ধে বিদ্যমান কভেন্যান্ট স্বয়ংক্রিয়ভাবে খুলে নেওয়া হয়েছে"
+    Text = "দল গঠন, কভেন্যান্ট পরিকল্পনা বা সহায়তা যুদ্ধে সজ্জিত কভেন্যান্টগুলো সংযোজনের পর স্বয়ংক্রিয়ভাবে খুলে যাবে।"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "নিচের কভেন্যান্টটি সংযোজন নিশ্চিত করবেন?"
@@ -979,8 +994,11 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "সংযুক্তি নিশ্চিতকরণ"
   },
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "কার্ডের চেহারা"
+  },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Cancel_Name_Content = {
     Text = "বাতিল"
@@ -995,7 +1013,7 @@ local Text_PanelText = readonly({
     Text = "ইঙ্গিত"
   },
   PanelText_UI_Awaker_Popup_Expired_Tip_Text_C_Expired_Content = {
-    Text = "নিম্নলিখিত আইটেমগুলোর মেয়াদ শেষ হয়েছে এবং আর ব্যবহার করা যাবে না।"
+    Text = "নিম্নলিখিত সামগ্রীগুলি আর সংগ্রহযোগ্য নয়।"
   },
   PanelText_UI_Awaker_Popup_Expired_Tip_Text_C_Title_Content = {
     Text = "সামগ্রীর মেয়াদ উত্তীর্ণ"
@@ -1013,13 +1031,13 @@ local Text_PanelText = readonly({
     Text = "স্তর বৃদ্ধি"
   },
   PanelText_UI_Awaker_Popup_Levelup_Tip_Text_C_Xuyao_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Popup_MyTeam_List_Text_C_William_Content = {
     Text = "উন্নয়নের উপাদান অনুপস্থিত"
   },
   PanelText_UI_Awaker_Popup_Potential_Text_C_Coin_Count_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Popup_Potential_Text_C_Material_Content = {
     Text = "উপকরণ"
@@ -1043,7 +1061,7 @@ local Text_PanelText = readonly({
     Text = "দক্ষতা উন্নয়ন অর্জন"
   },
   PanelText_UI_Awaker_Popup_Skillup_Tip_Text_C_Xuyao_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Popup_Talent_Main_Text_C_Condition_Content = {
     Text = "উন্মুক্তকরণের শর্তাবলী"
@@ -1055,7 +1073,7 @@ local Text_PanelText = readonly({
     Text = "বর্তমান"
   },
   PanelText_UI_Awaker_Popup_Talent_Main_Text_C_Lower_Content = {
-    Text = "পরের স্তর"
+    Text = "পরবর্তী"
   },
   PanelText_UI_Awaker_Popup_Talent_Main_Text_C_Lv_Content = {
     Text = "স্তর"
@@ -1151,7 +1169,7 @@ local Text_PanelText = readonly({
     Text = "উপকরণ"
   },
   PanelText_UI_Awaker_Popup_Topped_Tip_Text_C_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Popup_Topped_Tip_Text_C_Reward_Content = {
     Text = "পুরস্কার"
@@ -1199,7 +1217,7 @@ local Text_PanelText = readonly({
     Text = "নতুন উপ-গুণাবলি"
   },
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Name_1_Content = {
-    Text = "লিপ্যন্তরণ"
+    Text = "ট্রান্সক্রাইব"
   },
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Name_2_Content = {
     Text = "প্রতিস্থাপন করুন"
@@ -1211,7 +1229,7 @@ local Text_PanelText = readonly({
     Text = "অ্যানিমেশন এড়িয়ে যান"
   },
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Text_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_illustrate_Content = {
     Text = "অনুলিপিকরণের নির্দেশাবলী"
@@ -1220,10 +1238,10 @@ local Text_PanelText = readonly({
     Text = "SSR এবং তার নিচের উপকরণ"
   },
   PanelText_UI_Awaker_Popup_Trinket_Intensify_Detail_Text_C_Shortcut_Content = {
-    Text = "দ্রুত প্রবেশ"
+    Text = "দ্রুত সংযোজন"
   },
   PanelText_UI_Awaker_Popup_Trinket_Intensify_Detail_Text_C_Upper_Limit_Content = {
-    Text = "সর্বোচ্চ স্তরে পৌঁছেছে"
+    Text = "স্তর পূর্ণ"
   },
   PanelText_UI_Awaker_Popup_Trinket_Intensify_List_Text_C_None_Content = {
     Text = "কোনো অসজ্জিত নিয়তিচক্র নেই"
@@ -1295,10 +1313,10 @@ local Text_PanelText = readonly({
     Text = "দ্রুত প্রবেশ"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Fast_High_Content = {
-    Text = "স্তর +১"
+    Text = "স্তর +1"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Fast_Normal_Content = {
-    Text = "স্তর +১"
+    Text = "স্তর +1"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_MaxLevel_Content = {
     Text = "উন্নত করুন"
@@ -1313,7 +1331,7 @@ local Text_PanelText = readonly({
     Text = "উন্নয়ন অর্জন"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Title_Content = {
-    Text = "রক্ষক অভিজ্ঞতা"
+    Text = "স্তর"
   },
   PanelText_UI_Awaker_Popup_UnBindTrinket_Text_C_AutoSelect_Content = {
     Text = "স্বয়ংক্রিয় নির্বাচন"
@@ -1423,7 +1441,7 @@ local Text_PanelText = readonly({
     Text = "সংগ্রহ করুন"
   },
   PanelText_UI_Bag_Panel_AppearancePreview_Text_C_Emoji_Content = {
-    Text = "অভিব্যক্তি"
+    Text = "ইমোট"
   },
   PanelText_UI_Bag_Panel_AppearancePreview_Text_C_Head_Content = {
     Text = "অবতার"
@@ -1477,7 +1495,7 @@ local Text_PanelText = readonly({
     Text = "সংগ্রহ করুন"
   },
   PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_Emoji_Content = {
-    Text = "অভিব্যক্তি"
+    Text = "ইমোট"
   },
   PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_Head_Content = {
     Text = "অবতার"
@@ -1539,6 +1557,15 @@ local Text_PanelText = readonly({
   PanelText_UI_Battle_Panel_Dbg_Text_C_insufficient_Content = {
     Text = "স্থান অপর্যাপ্ত"
   },
+  PanelText_UI_Battle_Panel_Star_Text_C_Auto_Content = {
+    Text = "স্বয়ংক্রিয়"
+  },
+  PanelText_UI_Battle_Panel_Star_Text_C_Auto_Dis_Content = {
+    Text = "স্বয়ংক্রিয়"
+  },
+  PanelText_UI_Battle_Panel_Star_Text_C_Auto_Nor_Content = {
+    Text = "স্বয়ংক্রিয়"
+  },
   PanelText_UI_Battle_Popup_Anger_Overrun_Text_C_CD_Content = {
     Text = "পুনঃপ্রস্তুতির অপেক্ষায়..."
   },
@@ -1585,7 +1612,7 @@ local Text_PanelText = readonly({
     Text = "ব্যর্থতা"
   },
   PanelText_UI_Battle_Popup_Fail_Text_C_Victory_Content = {
-    Text = "যুদ্ধে পরাজয়"
+    Text = "আপনার পরাজয়..."
   },
   PanelText_UI_Battle_Popup_Furnace_Text_C_Name_1_Content = {
     Text = "বাতিল"
@@ -1747,7 +1774,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Battle_Tip_CounterAwaker_Text_C_Title_Content = {
     Text = "শত্রুর বৈশিষ্ট্যসমূহ"
   },
-  PanelText_UI_Card_Panel_Discard_Text_C_Title_Content = {Text = "হাত"},
+  PanelText_UI_Card_Panel_Discard_Text_C_Title_Content = {
+    Text = "হাতের কার্ডের ডেক"
+  },
   PanelText_UI_Chaper_Popup_Award_Optimized_Text_C_OneKey_Content = {
     Text = "সব সংগ্রহ করুন"
   },
@@ -1771,6 +1800,30 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Screening_Content = {
     Text = "আজ আর কোনো অনুস্মারক নয়"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {
+    Text = "কঠিন"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content = {
+    Text = "সাধারণ"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {
+    Text = "সব সংগ্রহ করুন"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "পর্যায় সাফল্য"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {
+    Text = "কঠিন"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content = {
+    Text = "সাধারণ"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {
+    Text = "সব সংগ্রহ করুন"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "সঞ্চিত পুরস্কার"
   },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Bright_Content = {
     Text = "প্রার্থনাগাথা"
@@ -1847,8 +1900,14 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
     Text = "পুরস্কারের প্রিভিউ"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {
+    Text = "কঠিন"
+  },
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {
     Text = "রেকর্ড"
+  },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content = {
+    Text = "সাধারণ"
   },
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {
     Text = "সব সংগ্রহ করুন"
@@ -1874,7 +1933,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Remember_Content = {
     Text = "কাহিনি"
   },
-  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "সহজ"},
+  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {
+    Text = "সাধারণ"
+  },
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {
     Text = "অর্জিত হয়নি"
   },
@@ -1885,7 +1946,7 @@ local Text_PanelText = readonly({
     Text = "অপেক্ষায় থাকুন"
   },
   PanelText_UI_Chapter_Item_Chapter_Big_Text_C_Tips_Content = {
-    Text = "সম্পন্ন"
+    Text = "অগ্রগতি"
   },
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Expect1_Content = {
     Text = "এখনও লক করা"
@@ -1897,7 +1958,10 @@ local Text_PanelText = readonly({
     Text = "অপেক্ষায় থাকুন"
   },
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
-    Text = "সম্পন্ন"
+    Text = "সাধারণ অগ্রগতি"
+  },
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {
+    Text = "কঠিন অগ্রগতি"
   },
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Chaoter_Content = {
     Text = "স্বপ্নলোকের দৃশ্য"
@@ -2017,7 +2081,7 @@ local Text_PanelText = readonly({
     Text = "অর্জনসমূহ"
   },
   PanelText_UI_Chapter_Popup_Chapter_Text_C_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Chapter_Popup_Monster_Details_Text_C_Title_Content = {
     Text = "শত্রুর বিবরণ"
@@ -2026,7 +2090,7 @@ local Text_PanelText = readonly({
     Text = "প্রভাব"
   },
   PanelText_UI_Chapter_Popup_Vibes_List_Text_C_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Chapter_Popup_Vibes_List_Text_C_Story_Content = {
     Text = "একটি গল্প..."
@@ -2083,10 +2147,10 @@ local Text_PanelText = readonly({
     Text = "উন্মুক্ত নয়"
   },
   PanelText_UI_Chapter_Vindicate_View_Text_C_Name_Content = {
-    Text = "গল্প মোডে প্রবেশ করুন"
+    Text = "কাহিনি আরম্ভ করুন"
   },
   PanelText_UI_Chapter_Vindicate_View_Text_C_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Chapter_Vindicate_View_Text_C_NoTask_Content = {
     Text = "প্রজনন উন্মাদনা এখনও মুক্ত হয়নি"
@@ -2140,7 +2204,7 @@ local Text_PanelText = readonly({
     Text = "গোপন গ্রন্থাগার"
   },
   PanelText_UI_Collection_Item_Music_Toggle_Text_C_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Collection_Item_Music_Toggle_Text_C_UnLock_Content = {
     Text = "মুক্ত করুন"
@@ -2181,7 +2245,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Collection_Panel_Main_Text_C_Event_Content = {
     Text = "ইভেন্ট"
   },
-  PanelText_UI_Collection_Panel_Main_Text_C_Image_Content = {Text = "ছবি"},
+  PanelText_UI_Collection_Panel_Main_Text_C_Image_Content = {
+    Text = "মিডিয়া"
+  },
   PanelText_UI_Collection_Panel_Main_Text_C_Music_Content = {
     Text = "ফোনোগ্রাফ"
   },
@@ -2189,7 +2255,7 @@ local Text_PanelText = readonly({
     Text = "অগ্রগতি"
   },
   PanelText_UI_Collection_Panel_Main_Text_C_Role_Content = {
-    Text = "চরিত্র"
+    Text = "চরিত্রসমূহ"
   },
   PanelText_UI_Collection_Panel_Main_Text_C_Title_Content = {
     Text = "গোপন গ্রন্থাগার"
@@ -2297,7 +2363,7 @@ local Text_PanelText = readonly({
     Text = "প্রতিভা সক্রিয় করুন"
   },
   PanelText_UI_Common_Group_Coin_Text_C_Text_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Common_Item_Btn_Back_1_Text_C_Name_Content = {
     Text = "প্রস্থান"
@@ -2331,7 +2397,7 @@ local Text_PanelText = readonly({
     Text = "ক্রমবিন্যাস"
   },
   PanelText_UI_Common_Item_WuPin_Type1_Text_C_Dispatch_Content = {
-    Text = "অ্যাসাইনমেন্ট"
+    Text = "কর্তব্যরত..."
   },
   PanelText_UI_Common_Item_WuPin_Type1_Text_C_Expired_Content = {
     Text = "মেয়াদোত্তীর্ণ"
@@ -2346,7 +2412,7 @@ local Text_PanelText = readonly({
     Text = "সীমা পৌঁছে গেছে"
   },
   PanelText_UI_Common_Item_WuPin_Type1_Text_C_Using_Content = {
-    Text = "ব্যবহৃত হচ্ছে"
+    Text = "সজ্জিত"
   },
   PanelText_UI_Common_Item_WuPin_Type2_Text_C_Full_Content = {
     Text = "সম্পূর্ণ আরোহিত"
@@ -2383,6 +2449,18 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "আইটেম ব্যবহার নিশ্চিতকরণ"
+  },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Cancel_Content = {
+    Text = "প্রস্থান"
+  },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {
+    Text = "নিশ্চিত করুন"
+  },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "রিসোর্স ডাউনলোড"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "রিসোর্স ডাউনলোড"
   },
   PanelText_UI_Common_Popup_Tip_01_Text_C_Screening_Content = {
     Text = "আজ আর প্রদর্শন করবেন না"
@@ -2436,7 +2514,7 @@ local Text_PanelText = readonly({
     Text = "উপকরণ"
   },
   PanelText_UI_Common_Popup_Tips_Confirm_L_Text_C_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Common_Popup_Tips_Confirm_L_Text_C_Reward_Content = {
     Text = "পুরস্কার"
@@ -2445,17 +2523,24 @@ local Text_PanelText = readonly({
     Text = "পূর্বরূপ"
   },
   PanelText_UI_Common_Popup_Tips_Confirm_S_Text_C_Day_Content = {Text = "দিন"},
-  PanelText_UI_Common_Popup_Tips_Confirm_S_Text_C_Month_Content = {
-    Text = "চন্দ্র"
-  },
+  PanelText_UI_Common_Popup_Tips_Confirm_S_Text_C_Month_Content = {Text = "/"},
   PanelText_UI_Common_Popup_Tips_Confirm_S_Text_Title_En_Content = {
     Text = "বিজ্ঞপ্তি"
   },
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
     Text = "আরও পুরস্কার দেখতে উপরে ও নিচে সোয়াইপ করুন"
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "সক্ষমতার পরিচিতি"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {
+    Text = "জাগরণ"
+  },
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {
     Text = "মূল্যায়নে এগিয়ে যান"
+  },
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "অ্যাকাউন্ট লিঙ্ক করুন"
   },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "বিশেষ কৃতজ্ঞতা"
@@ -2597,7 +2682,7 @@ local Text_PanelText = readonly({
     Text = "অনুসন্ধানের পুরস্কার"
   },
   PanelText_UI_Dungeons_Item_Common_Element_Text_C_Award_Content = {
-    Text = "পুরস্কার +১০০%"
+    Text = "পুরস্কার +100%"
   },
   PanelText_UI_Dungeons_Item_Common_Tier2_Text_C_Current_Content = {
     Text = "সম্পন্ন"
@@ -2670,7 +2755,7 @@ local Text_PanelText = readonly({
     Text = "তদন্ত শিরোনাম"
   },
   PanelText_UI_Dungeons_Panel_Daily_Challenge_New_Text_Diving_Record_Content = {
-    Text = "গভীর ডুবের রেকর্ড"
+    Text = "রেকর্ডসমূহ"
   },
   PanelText_UI_Dungeons_Panel_Daily_Challenge_New_Text_Main_Title_Content = {
     Text = "মায়াবী অবগাহন"
@@ -2685,7 +2770,7 @@ local Text_PanelText = readonly({
     Text = "সাপ্তাহিক পারফরম্যান্স"
   },
   PanelText_UI_Dungeons_Panel_Daily_Challenge_Text_C_Reward2_Content = {
-    Text = "গভীর ডুবের রেকর্ড"
+    Text = "রেকর্ডসমূহ"
   },
   PanelText_UI_Dungeons_Panel_Daily_Challenge_Text_C_Store_Content = {
     Text = "বিনিময় কেন্দ্রের মালিক"
@@ -2720,9 +2805,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_Daily_Text_C_Award_Content = {
     Text = "ক্লিয়ার পুরস্কার"
   },
-  PanelText_UI_Dungeons_Panel_Daily_Text_C_Highest_Content = {
-    Text = "সর্বোচ্চ রেকর্ড"
-  },
+  PanelText_UI_Dungeons_Panel_Daily_Text_C_Highest_Content = {Text = "মোট"},
   PanelText_UI_Dungeons_Panel_Daily_Text_C_Record_Content = {
     Text = "আজকের অর্জনসমূহ"
   },
@@ -2736,7 +2819,7 @@ local Text_PanelText = readonly({
     Text = "বিনিময় কেন্দ্রের মালিক"
   },
   PanelText_UI_Dungeons_Panel_Daily_Text_C_Title_Content = {
-    Text = "র‍্যাঙ্কিং উপাধি"
+    Text = "তদন্ত শিরোনাম"
   },
   PanelText_UI_Dungeons_Panel_Material_Text_Award_Content = {
     Text = "অনুসন্ধানের পুরস্কার"
@@ -2863,7 +2946,7 @@ local Text_PanelText = readonly({
     Text = "সম্পূর্ণতার পুরস্কার"
   },
   PanelText_UI_Dungeons_Panel_Try_Text_C_Emoji_Content = {
-    Text = "অভিব্যক্তি"
+    Text = "ইমোট"
   },
   PanelText_UI_Dungeons_Panel_Try_Text_C_Introduce_Content = {
     Text = "সক্ষমতার পরিচিতি"
@@ -2884,7 +2967,7 @@ local Text_PanelText = readonly({
     Text = "অসম্পন্ন"
   },
   PanelText_UI_Dungeons_Panel_Try_Text_C_Wake_Content = {
-    Text = "জাগরণের দিকে যাত্রা করুন"
+    Text = "জাগরণ"
   },
   PanelText_UI_Dungeons_Panel_WeekBOSS_Optimized_Text_C_ActivityAchievement_Content = {
     Text = "অর্জনসমূহ"
@@ -2901,6 +2984,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "অনুসন্ধানের পুরস্কার"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {
+    Text = "অনুসরণ র‍্যাঙ্কিং"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {
+    Text = "অনুসরণ র‍্যাঙ্কিং"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Info_Content = {
     Text = "রক্ষক সংক্রান্ত তথ্য"
   },
@@ -2915,6 +3004,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {
     Text = "পুনরায় চালাও"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "লিডারবোর্ড"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "লিডারবোর্ড"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {
     Text = "প্রশিক্ষণ পয়েন্ট"
@@ -2964,6 +3059,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {
     Text = "র‌্যাঙ্ক পরিসর"
   },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {
+    Text = "অনুসরণ র‍্যাঙ্কিং"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {
+    Text = "অনুসরণ র‍্যাঙ্কিং"
+  },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "বর্তমান পুরস্কারসমূহ"
   },
@@ -2974,23 +3075,19 @@ local Text_PanelText = readonly({
     Text = "ফিল্টার"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Grade_Content = {
-    Text = "র‍্যাঙ্কিং উপাধি"
+    Text = "তদন্ত শিরোনাম"
   },
   ["PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Haven't_Content"] = {
     Text = "কোনো পুরস্কার সংগ্রহযোগ্য নয়"
   },
-  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Highest_Content = {
-    Text = "সর্বোচ্চ রেকর্ড"
-  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Highest_Content = {Text = "মোট"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_1_Content = {
     Text = "রক্ষক সংক্রান্ত তথ্য"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_2_Content = {
-    Text = "র‍্যাঙ্কিং উপাধি"
+    Text = "তদন্ত শিরোনাম"
   },
-  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_3_Content = {
-    Text = "সর্বোচ্চ রেকর্ড"
-  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_3_Content = {Text = "মোট"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_4_Content = {
     Text = "র‍্যাঙ্ক"
   },
@@ -3045,14 +3142,20 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {
     Text = "র‌্যাঙ্ক পরিসর"
   },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {
+    Text = "অনুসরণ র‍্যাঙ্কিং"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {
+    Text = "অনুসরণ র‍্যাঙ্কিং"
+  },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
-    Text = "র‍্যাঙ্কিং উপাধি"
+    Text = "তদন্ত শিরোনাম"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Exp_Content = {
     Text = "সর্বোচ্চ পয়েন্ট"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Grade_Content = {
-    Text = "র‍্যাঙ্কিং উপাধি"
+    Text = "তদন্ত শিরোনাম"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Info_Content = {
     Text = "রক্ষক সংক্রান্ত তথ্য"
@@ -3162,6 +3265,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "মোট নক্ষত্রপুঞ্জ"
   },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "মোট অর্জিত তারা:"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {
+    Text = "অর্জিত হয়নি"
+  },
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {
     Text = "অর্জিত হয়নি"
   },
@@ -3191,7 +3300,7 @@ local Text_PanelText = readonly({
     Text = "অনুসন্ধানের পুরস্কার"
   },
   PanelText_UI_Dungeous_Panel_BossSel1_Text_C_Boundaries_Tips_Content = {
-    Text = "সুপারিশকৃত রিয়েল্ম"
+    Text = "প্রস্তাবিত রিয়েল্ম"
   },
   PanelText_UI_Dungeous_Panel_BossSel1_Text_C_Creation_Content = {
     Text = "স্টেজ রেলিক"
@@ -3200,7 +3309,7 @@ local Text_PanelText = readonly({
     Text = "পুনর্মঞ্চায়ন"
   },
   PanelText_UI_Dungeous_Panel_BossSel1_Text_C_Recommend_Content = {
-    Text = "সুপারিশকৃত রিয়েল্ম"
+    Text = "প্রস্তাবিত রিয়েল্ম"
   },
   PanelText_UI_Dungeous_Panel_BossSel1_Text_C_School_1_Content = {
     Text = "কেওস"
@@ -3224,7 +3333,7 @@ local Text_PanelText = readonly({
     Text = "শত্রুর বিবরণ"
   },
   PanelText_UI_Dungeous_Panel_BossSel_Text_C_Boundaries_Tips_Content = {
-    Text = "সুপারিশকৃত রিয়েল্ম"
+    Text = "প্রস্তাবিত রিয়েল্ম"
   },
   PanelText_UI_Dungeous_Panel_BossSel_Text_C_Reward_Content = {
     Text = "ক্লিয়ার পুরস্কার"
@@ -3239,7 +3348,7 @@ local Text_PanelText = readonly({
     Text = "বস প্রিভিউ"
   },
   PanelText_UI_Dungeous_Panel_Difficulty_Optimized_Text_C_Boundaries_Tips_Content = {
-    Text = "সুপারিশকৃত রিয়েল্ম"
+    Text = "প্রস্তাবিত রিয়েল্ম"
   },
   PanelText_UI_Dungeous_Panel_Difficulty_Optimized_Text_C_Creation_Content = {
     Text = "স্টেজ রেলিক"
@@ -3329,7 +3438,7 @@ local Text_PanelText = readonly({
     Text = "পুনঃস্থাপন"
   },
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_None_Content = {
-    Text = "কোন লাইনআপ সংগ্রহযোগ্য নয়"
+    Text = "কোনো লাইনআপ সংগ্রহযোগ্য নয়"
   },
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_Replay_Content = {
     Text = "রেকর্ড"
@@ -3401,7 +3510,7 @@ local Text_PanelText = readonly({
     Text = "শত্রুর বিবরণ"
   },
   PanelText_UI_Dungeous_Panel_Realms_New_Text_C_Boundaries_Tips_Content = {
-    Text = "সুপারিশকৃত রিয়েল্ম"
+    Text = "প্রস্তাবিত রিয়েল্ম"
   },
   PanelText_UI_Dungeous_Panel_Realms_New_Text_C_Cost_Tips_Content = {
     Text = "প্রয়োজনীয়তা:"
@@ -3428,7 +3537,7 @@ local Text_PanelText = readonly({
     Text = "শত্রুর বিবরণ"
   },
   PanelText_UI_Dungeous_Panel_Realms_Text_C_Boundaries_Tips_Content = {
-    Text = "সুপারিশকৃত রিয়েল্ম"
+    Text = "প্রস্তাবিত রিয়েল্ম"
   },
   PanelText_UI_Dungeous_Panel_Realms_Text_C_Cost_Tips_Content = {
     Text = "দলের প্রয়োজনীয়তা"
@@ -3455,7 +3564,7 @@ local Text_PanelText = readonly({
     Text = "অনুসন্ধানের পুরস্কার"
   },
   PanelText_UI_Dungeous_Panel_SecEntrance_Text_C_Boundaries_Tips_Content = {
-    Text = "সুপারিশকৃত রিয়েল্ম"
+    Text = "প্রস্তাবিত রিয়েল্ম"
   },
   PanelText_UI_Dungeous_Panel_SecEntrance_Text_C_Cw_Content = {
     Text = "আল্ট্রা"
@@ -3464,7 +3573,7 @@ local Text_PanelText = readonly({
     Text = "কেওস"
   },
   PanelText_UI_Dungeous_Panel_SecEntrance_Text_C_Recommend_Content = {
-    Text = "সুপারিশকৃত রিয়েল্ম"
+    Text = "প্রস্তাবিত রিয়েল্ম"
   },
   PanelText_UI_Dungeous_Panel_SecEntrance_Text_C_Sh_Content = {
     Text = "অ্যাকুওর"
@@ -3518,7 +3627,7 @@ local Text_PanelText = readonly({
     Text = "পুনর্মঞ্চায়নের সংখ্যা"
   },
   PanelText_UI_Dungeous_Popup_Swept_Tip2_Text_C_Text_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Dungeous_Popup_Swept_Tip2_Text_C_Tips_Content = {
     Text = "তিন-নক্ষত্রপুঞ্জ তদন্ত রেটিং অর্জন করলে আনলক হবে।"
@@ -3545,7 +3654,7 @@ local Text_PanelText = readonly({
     Text = "কোনো রেকর্ড উপলব্ধ নেই"
   },
   PanelText_UI_Dungeous_Popup_Team_Tip_Text_C_Prohibit_Content = {
-    Text = "এই স্তরে পসি নিষ্ক্রিয়"
+    Text = "এই স্টেজের জন্য পসি নিষ্ক্রিয়"
   },
   PanelText_UI_Dungeous_Popup_Team_Tip_Text_C_Skill_Content = {
     Text = "রক্ষক দক্ষতা"
@@ -3557,10 +3666,10 @@ local Text_PanelText = readonly({
     Text = "সব সংগ্রহ করুন"
   },
   PanelText_UI_Dungeous_Popup_Tips_Text_C_Activity2_Content = {
-    Text = "প্রথম ক্লিয়ার পুরস্কার"
+    Text = "প্রথম ক্লিয়ার"
   },
   PanelText_UI_Dungeous_Popup_Tips_Text_C_Activity_Content = {
-    Text = "প্রথম ক্লিয়ার পুরস্কার"
+    Text = "প্রথম ক্লিয়ার"
   },
   PanelText_UI_Dungeous_Popup_Tips_Text_C_Game2_Content = {
     Text = "সঞ্চিত পুরস্কার"
@@ -3572,7 +3681,7 @@ local Text_PanelText = readonly({
     Text = "প্রত্যাহ্বান পুনরায় সেট করুন"
   },
   PanelText_UI_Dungeous_Weekly_Difficulty_Text_C_Boundaries_Tips_Content = {
-    Text = "সুপারিশকৃত রিয়েল্ম"
+    Text = "প্রস্তাবিত রিয়েল্ম"
   },
   PanelText_UI_Dungeous_Weekly_Difficulty_Text_C_Creation_Content = {
     Text = "স্টেজ রেলিক"
@@ -3629,10 +3738,10 @@ local Text_PanelText = readonly({
     Text = "সংরক্ষণ গতি:"
   },
   PanelText_UI_Event_Activity_Castor_Text_None_Content = {
-    Text = "কোনো সামগ্রী নেই"
+    Text = "কোনো আইটেম নেই"
   },
   PanelText_UI_Event_Activity_DonationBox_Text_C_Finish_Content = {
-    Text = "ইভেন্টটি সমাপ্ত হয়েছে।"
+    Text = "ইভেন্ট শেষ হয়েছে"
   },
   PanelText_UI_Event_Activity_DonationBox_Text_C_Full_Content = {
     Text = "সামগ্রীর ধারণক্ষমতা সীমায় পৌঁছেছে"
@@ -3650,7 +3759,7 @@ local Text_PanelText = readonly({
     Text = "অর্জনের গতি:"
   },
   PanelText_UI_Event_Activity_Horla_Text_C_Finish_Content = {
-    Text = "ইভেন্টটি সমাপ্ত হয়েছে।"
+    Text = "ইভেন্ট শেষ হয়েছে"
   },
   PanelText_UI_Event_Activity_Horla_Text_C_Full_Content = {
     Text = "ভাণ্ডারের সীমায় পৌঁছে গেছে।"
@@ -3680,7 +3789,7 @@ local Text_PanelText = readonly({
     Text = "সংরক্ষণ গতি:"
   },
   PanelText_UI_Event_Activity_KathiguRa_Text_None_Content = {
-    Text = "কোনো সামগ্রী নেই"
+    Text = "কোনো আইটেম নেই"
   },
   PanelText_UI_Event_Activity_Main_Text_C_Label_Content = {
     Text = "মিসেস গ্রে-র দোকান"
@@ -3713,7 +3822,7 @@ local Text_PanelText = readonly({
     Text = "অর্জনের গতি"
   },
   PanelText_UI_Event_Activity_Miriam_Text_None_Content = {
-    Text = "কোনো সামগ্রী নেই"
+    Text = "কোনো আইটেম নেই"
   },
   PanelText_UI_Event_Activity_OriMurphy_Text_C_Finish_Content = {
     Text = "ইভেন্ট শেষ হয়েছে, অর্জন বন্ধ হয়েছে।"
@@ -3731,10 +3840,10 @@ local Text_PanelText = readonly({
     Text = "সংরক্ষণ গতি:"
   },
   PanelText_UI_Event_Activity_OriMurphy_Text_None_Content = {
-    Text = "কোনো সামগ্রী নেই"
+    Text = "কোনো আইটেম নেই"
   },
   PanelText_UI_Event_Activity_Pollux_Text_None_Content = {
-    Text = "কোনো সামগ্রী নেই"
+    Text = "কোনো আইটেম নেই"
   },
   PanelText_UI_Event_Activity_RewardList_Text_C_Reward_Content = {
     Text = "জনহিতৈষী বিক্রয় তালিকা"
@@ -3818,7 +3927,7 @@ local Text_PanelText = readonly({
     Text = "সংগ্রহ করুন"
   },
   PanelText_UI_Event_Activity_TwentyFour_Text_None_Content = {
-    Text = "কোনো সামগ্রী নেই"
+    Text = "কোনো আইটেম নেই"
   },
   PanelText_UI_Event_Activity_XiaomaoGift_Text_C_Receive_Content = {
     Text = "অবশিষ্ট জাগরণ:"
@@ -3851,7 +3960,7 @@ local Text_PanelText = readonly({
     Text = "গির্জা এলাকা"
   },
   PanelText_UI_Event_Panel_Activity_TwentyFour_Text_C_Introduction_Content = {
-    Text = "শ্‌শ্‌... গভীর শ্বাস নাও, তোমার শুঁড়গুলো শিথিল করো। এখন তুমি “২৪”-এর চেতনার গভীরে নিমজ্জন হবে, অনুসন্ধান করবে গোপন স্মৃতিচারণ..."
+    Text = "শ্‌শ্‌... গভীর শ্বাস নাও, তোমার শুঁড়গুলো শিথিল করো। এখন তুমি 「24」-এর চেতনার গভীরে নিমজ্জন হবে, অনুসন্ধান করবে গোপন স্মৃতিচারণ..."
   },
   PanelText_UI_Event_Panel_Activity_TwentyFour_Text_C_Resonance_Content = {
     Text = "অনুরণন"
@@ -3917,7 +4026,7 @@ local Text_PanelText = readonly({
     Text = "রচিত রহস্য"
   },
   PanelText_UI_Event_Panel_Challenge_Text_Career_Content = {
-    Text = "প্রয়োজনীয়তা: রিয়েল্ম ১"
+    Text = "প্রয়োজনীয়তা: রিয়েল্ম 1"
   },
   PanelText_UI_Event_RewardGroup_Text_C_Reset_Content = {
     Text = "অবশিষ্ট রিসেট:"
@@ -3953,25 +4062,25 @@ local Text_PanelText = readonly({
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Castor_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_Clementine_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Clementine_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_Daffodil_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Daffodil_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_Doresain_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Doresain_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_GiftBag_Text_C_Free_Content = {
     Text = "বিনামূল্যে"
@@ -3989,31 +4098,31 @@ local Text_PanelText = readonly({
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Hamline_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_KathiguRa_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_KathiguRa_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_Lake_City_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Lake_City_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_Miriam_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Miriam_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_Murphy_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Murphy_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_OceanBoss_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
@@ -4022,7 +4131,7 @@ local Text_PanelText = readonly({
     Text = "নিহত!"
   },
   PanelText_UI_Events_Item_OceanBoss_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_OceanBoss_Text_C_Progress_Content = {
     Text = "চ্যালেঞ্জযোগ্য"
@@ -4037,25 +4146,25 @@ local Text_PanelText = readonly({
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_OriDoll_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_OriMurphy_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_OriMurphy_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_Pickman_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Pickman_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_Pollux_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Pollux_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_PreOrderGift_Text_C_Lock_Content = {
     Text = "ক্রয় করে গ্রহণ করুন"
@@ -4082,13 +4191,13 @@ local Text_PanelText = readonly({
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Rome_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_Ryker_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Ryker_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_SignDiamond_Text_C_Receive_Content = {
     Text = "সংগৃহীত"
@@ -4097,13 +4206,13 @@ local Text_PanelText = readonly({
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Sorel_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_StElmosFire_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_StElmosFire_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_Stage_Text_C_Undone_Content = {
     Text = "অসম্পন্ন"
@@ -4112,13 +4221,13 @@ local Text_PanelText = readonly({
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Summer1_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_Summer2_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Summer2_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_Summer2_Text_C_NormalTip_Content = {
     Text = "নরমাল কঠিনতা এখনো ক্লিয়ার হয়নি"
@@ -4133,7 +4242,7 @@ local Text_PanelText = readonly({
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Tawil_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_TeamSchool_Text_C_Career_Content = {
     Text = "দলের প্রয়োজনীয়তা"
@@ -4148,7 +4257,7 @@ local Text_PanelText = readonly({
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Tulu_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_TwentyFour_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
@@ -4160,7 +4269,7 @@ local Text_PanelText = readonly({
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_Item_Wanda_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_WorldBoss_Text_C_Fall_Content = {
     Text = "ড্রপস প্রিভিউ"
@@ -4169,7 +4278,7 @@ local Text_PanelText = readonly({
     Text = "নির্মূলিত!"
   },
   PanelText_UI_Events_Item_WorldBoss_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Item_WorldBoss_Text_C_Progress_Content = {
     Text = "অবশিষ্ট ক্লোনের সংখ্যা"
@@ -4193,7 +4302,7 @@ local Text_PanelText = readonly({
     Text = "ড্রপস প্রিভিউ"
   },
   PanelText_UI_Events_OriHelot_Text_C_LockTips_Content = {
-    Text = "স্টেজ আনলক বিজ্ঞপ্তি"
+    Text = "কীভাবে আনলক করবেন"
   },
   PanelText_UI_Events_Panel_2ndAnnivWorldBoss_Text_C_Challenge_Content = {
     Text = "তারকা রিকুইয়েম"
@@ -4328,7 +4437,7 @@ local Text_PanelText = readonly({
     Text = "সীমিত সময়ের পুরস্কার"
   },
   PanelText_UI_Events_Panel_Branch_Text_C_Limit_Content = {
-    Text = "তদন্তের পুরস্কার"
+    Text = "জরিপ পুরস্কার"
   },
   PanelText_UI_Events_Panel_Branch_Text_C_Over_Content = {
     Text = "সব পুরস্কার সংগ্রহ করা হয়েছে"
@@ -4603,6 +4712,36 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "ইভেন্টের বিবরণ"
   },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = "লোকে বলে, কেবল সবচেয়ে পবিত্র ব্যক্তিই খুঁজে পেতে পারে সেই কিংবদন্তির স্বর্ণপাত্র।\nতাই জাদুকর নিজেকে রাতের আঁধারে আড়াল করে ছায়ার ভেতর থেকে ফিসফিসিয়ে উঠল।\nভেড়ার পালের মাঝে ঝাঁপিয়ে পড়ে সংহার করো, ফুঁড়ে দাও বায়ুকল-দৈত্যের চোখ। যাও, এগিয়ে যাও।\nএটি এক অনিশ্চিত পরিণতির যাত্রা, যার শুরু সমস্ত হতাশা ও অর্থহীনতা থেকে। রক্ত, আগুন আর আর্তনাদ পেছন থেকে ছড়িয়ে পড়ছে বহুদূর পর্যন্ত।"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {
+    Text = "অনুরণন"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "পবিত্র গ্রেইল সন্ধানের যাত্রা"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "সীমিত সময়ের ইভেন্ট"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "পবিত্র গ্রেইল সন্ধানের যাত্রা"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "বিনামূল্যে আনলক ইভেন্ট"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "মানসের গভীর অবগাহন"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "অর্জনসমূহ"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "ভ্রাম্যমাণ বণিকের ব্যাকপ্যাক"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "যদি গৌরব আর না ফেরে"
+  },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = "তার বর্শার ডগায় বাজে গর্জনের ধ্বনি।\nদীর্ঘ স্বপ্নে নিমজ্জন, ধ্বংস-এর শেষ অধ্যায় অবধি।"
   },
@@ -4781,7 +4920,7 @@ local Text_PanelText = readonly({
     Text = "গেমপ্লের নিয়মাবলী"
   },
   PanelText_UI_Events_Panel_Lily_StageGroup_Text_C_Introduction_Content = {
-    Text = "ডলের অর্পিত কাজগুলো কখনোই সহজ নয়।\nযদিও সে বারবার সকলে-কে মনে করিয়ে দেয় “মজা করো”, প্রথমবার একদল অ্যাওয়েকেনারকে নিয়ে বেরোতে গিয়ে রক্ষকই বা কীভাবে অস্থির না হয়?\nতবু মনে রেখো, “মজা করো”, ঠিক আছে।"
+    Text = "ডলের অর্পিত কাজগুলো কখনোই সহজ নয়।\nযদিও সে বারবার সকলে-কে মনে করিয়ে দেয় 「মজা করো」, প্রথমবার একদল অ্যাওয়েকেনারকে নিয়ে বেরোতে গিয়ে রক্ষকই বা কীভাবে অস্থির না হয়?\nতবু মনে রেখো, 「মজা করো」, ঠিক আছে।"
   },
   PanelText_UI_Events_Panel_Lily_StageGroup_Text_C_Resonance_Content = {
     Text = "অনুরণন"
@@ -4811,7 +4950,7 @@ local Text_PanelText = readonly({
     Text = "অর্জনসমূহ"
   },
   PanelText_UI_Events_Panel_Lily_Text_C_Shop_Content = {
-    Text = "গূঢ় কোডেক্সের এম্পোরিয়াম"
+    Text = "গুপ্ত পাণ্ডুলিপি বিপণি"
   },
   PanelText_UI_Events_Panel_Lily_Text_C_Topic_Content = {
     Text = "গল্পের জাদু·রিরান"
@@ -4853,7 +4992,7 @@ local Text_PanelText = readonly({
     Text = "রচিত রহস্য"
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Desc_Content = {
-    Text = "ডলের অর্পিত কাজগুলো কখনোই সহজ নয়।\nযদিও সে বারবার সকলে-কে মনে করিয়ে দেয় “মজা করো”, প্রথমবার একদল অ্যাওয়েকেনারকে নিয়ে বেরোতে গিয়ে রক্ষকই বা কীভাবে অস্থির না হয়?\nতবু মনে রেখো, “মজা করো”, ঠিক আছে।"
+    Text = "ডলের অর্পিত কাজগুলো কখনোই সহজ নয়।\nযদিও সে বারবার সকলে-কে মনে করিয়ে দেয় 「মজা করো」, প্রথমবার একদল অ্যাওয়েকেনারকে নিয়ে বেরোতে গিয়ে রক্ষকই বা কীভাবে অস্থির না হয়?\nতবু মনে রেখো, 「মজা করো」, ঠিক আছে।"
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Own_Content = {
     Text = "বর্তমানে অধিকৃত"
@@ -4871,7 +5010,7 @@ local Text_PanelText = readonly({
     Text = "অর্জনসমূহ"
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Shop_Content = {
-    Text = "গূঢ় কোডেক্সের এম্পোরিয়াম"
+    Text = "গুপ্ত পাণ্ডুলিপি বিপণি"
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Topic_Content = {
     Text = "গল্প বলার জাদু"
@@ -4892,7 +5031,7 @@ local Text_PanelText = readonly({
     Text = "ইভেন্টের বিবরণ"
   },
   PanelText_UI_Events_Panel_Main_Text_Title_Content = {
-    Text = "ইভেন্ট"
+    Text = "পুরস্কার"
   },
   PanelText_UI_Events_Panel_Miriam_StageGroup_Text_C_Introduction_Content = {
     Text = "এই দুরূহ ও পবিত্র পথটি গ্রহণ করো। সবকিছুর শেষে, শেষের দ্বার তোমার জন্য উন্মুক্ত হবে।"
@@ -4961,7 +5100,7 @@ local Text_PanelText = readonly({
     Text = "বিনামূল্যে আনলক ইভেন্ট"
   },
   PanelText_UI_Events_Panel_Mosk_Text_C_Record_Content = {
-    Text = "আসক্তি"
+    Text = "তীর আর নয়"
   },
   PanelText_UI_Events_Panel_Mosk_Text_C_Reward_Content = {
     Text = "অর্জনসমূহ"
@@ -5219,7 +5358,7 @@ local Text_PanelText = readonly({
     Text = "বিনামূল্যে আনলক ইভেন্ট"
   },
   PanelText_UI_Events_Panel_PVPReRound_Text_C_Record_Content = {
-    Text = "আমার পালা"
+    Text = "আমার পালা!"
   },
   PanelText_UI_Events_Panel_PVPReRound_Text_C_Resonance_Content = {
     Text = "অনুরণন: পর্বতমালা গ্রাস"
@@ -5393,7 +5532,7 @@ local Text_PanelText = readonly({
     Text = "সব সংগ্রহ করুন"
   },
   PanelText_UI_Events_Panel_Reward_Text_Title_Content = {
-    Text = "অনুসন্ধানের পুরস্কার"
+    Text = "পুরস্কার"
   },
   PanelText_UI_Events_Panel_Rome_StageGroup_Text_C_Introduction_Content = {
     Text = "আমরা মাংসাশী, নেকড়ের বংশধর। যে মাংসের জন্য আমাদের ক্ষুধা—ঘন, রক্তিম, টপটপ করে ঝরে পড়া—অবশেষে আমাদের দাঁত আর জিহ্বার কাছে পৌঁছবেই, যেমন সব কিছুরই নিয়তি।"
@@ -5549,7 +5688,7 @@ local Text_PanelText = readonly({
     Text = "গোলাপের কাছে পত্র"
   },
   PanelText_UI_Events_Panel_Spur_Text_C_Limit_Content = {
-    Text = "তদন্তের পুরস্কার"
+    Text = "জরিপ পুরস্কার"
   },
   PanelText_UI_Events_Panel_Spur_Text_C_Over_Content = {
     Text = "সমস্ত পুরস্কারের শর্ত অর্জিত হয়েছে।"
@@ -5816,7 +5955,7 @@ local Text_PanelText = readonly({
     Text = "অসম্পন্ন"
   },
   PanelText_UI_Events_Panel_Try_Text_C_Summon_Content = {
-    Text = "জাগরণের দিকে যাত্রা করুন"
+    Text = "জাগরণ"
   },
   PanelText_UI_Events_Panel_Tulu_StageGroup_Text_C_Introduction_Content = {
     Text = "প্রার্থনা, উৎসর্গ, উৎসর্গ—মানবতার দীপ্তির এই গভীরতা তাঁর চোখে কেবল এক কর্কশ প্রহসন।\nতবু এই প্রহসন মাঝে মাঝে চিহ্ন রেখে যায়, দেবতা-রাজার দৃষ্টিতে… অথবা তাঁর হৃদয়ে।"
@@ -5916,6 +6055,36 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "বহুস্তরীয় নিরাময়·পুনরাবৃত্তি"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = "বসুন, প্রিয় বন্ধুরা, রক্তচন্দ্র ডাকছে।\nএক নীরব হত্যাযজ্ঞ, এক নিঃশব্দ মৃত্যুর আহ্বান।"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {
+    Text = "অনুরণন"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {
+    Text = "খুনের রহস্যের রাত"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "সীমিত সময়ের ইভেন্ট"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {
+    Text = "খুনের রহস্যের রাত"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "বিনামূল্যে আনলক ইভেন্ট"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "মানসের গভীর অবগাহন"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "অর্জনসমূহ"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {
+    Text = "মায়াবী ঔষধের কড়াই"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "আজ রাতে কেউ বেঁচে থাকবে না"
   },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = "ইসারাউ, হ্রদের মধ্যে নগরী, কথিত আছে সেটিই ওয়ান্ডার শ্বেত পাখির দেশ।\nএইবার তুমি অতিক্রম করবে স্বপ্নলোকের দ্বার, পৌঁছে যাবে প্রাচীন মিনারে, যেখানে ঘড়ি-জিহ্বার ভিড়..."
@@ -6026,7 +6195,7 @@ local Text_PanelText = readonly({
     Text = "প্রাথমিক সম্ভাবনা"
   },
   PanelText_UI_Events_Popup_ClotherLotteryRate_Text_C_Item_Content = {
-    Text = "পুরস্কারের আইটেম"
+    Text = "পুরস্কার"
   },
   PanelText_UI_Events_Popup_ClotherLotteryRate_Text_C_Rate_Content = {
     Text = "সম্ভাবনা"
@@ -6101,7 +6270,7 @@ local Text_PanelText = readonly({
     Text = "বিড়াল সমুদ্র রৌপ্য"
   },
   PanelText_UI_Events_Stage_Tip_Text_C_Title_Content = {
-    Text = "তদন্তের পুরস্কার"
+    Text = "জরিপ পুরস্কার"
   },
   PanelText_UI_Events_TeamSchool_StageGroup_Text_C_Introduction_Content = {
     Text = "কালো, কালো জোয়ার অবিরাম উচ্ছ্বাস তোলে।\nউন্মত্ত বিড়ালগুলো আপনাকে ঘিরে ধরেছে, অসংখ্য মাত্রা থেকে ছুটে আসছে আপনার দিকে।"
@@ -6117,6 +6286,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
     Text = "জাগরণকারীর বর্ণনা"
+  },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {
+    Text = "অবশিষ্ট"
   },
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "উপকরণ পূর্ণ হয়েছে"
@@ -6148,20 +6320,59 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Choose_Content = {
     Text = "জাগ্রত সত্তা নির্বাচন করতে ক্লিক করুন"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content = {
+    Text = "সাধারণ উপকরণ"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {
     Text = "বিস্তারিত"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "প্রতিস্থাপন করা যাবে না"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {
     Text = "প্রতিভা"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "উপকরণ পূর্ণ হয়েছে"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "স্তর উন্নয়নের উপকরণ"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {
-    Text = "রক্ষক অভিজ্ঞতা"
+    Text = "স্তর"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content = {
+    Text = "উন্নয়ন সামগ্রী"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_More_Content = {
     Text = "আরও উন্নতি"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "এখনও কোনো সুপারিশ নেই"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
     Text = "একজন জাগ্রত সত্তা নির্বাচন করুন"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "দেখার জন্য অন্য জাগরণকারী বেছে নেওয়া যায়"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "দেখার জন্য অন্য জাগরণকারী বেছে নেওয়া যায়"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "প্রস্তাবিত দল গঠন"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "প্রস্তাবিত মিস্টিক"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {
+    Text = "প্রস্তাবিত নিয়তিচক্র"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {
+    Text = "প্রশিক্ষণের সারসংক্ষেপ"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content = {
+    Text = "দক্ষতা উপকরণ"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Skill_Content = {
     Text = "দক্ষতা"
@@ -6171,6 +6382,15 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Time_Content = {
     Text = "অন্যান্য স্থান দেখুন"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "গোপন চুক্তি সংযোজন"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "প্রস্তাবিত মিস্টিক"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {
+    Text = "প্রস্তাবিত নিয়তিচক্র"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {
     Text = "অগ্রসর হোন"
@@ -6232,8 +6452,33 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
     Text = "ফেজ চেস - রোটেশন মোড"
   },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content = {Text = "সব"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {
+    Text = "সীমিত সময়"
+  },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {
+    Text = "স্থায়ী"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "দৈনিক প্রশিক্ষণ"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {
+    Text = "সব সংগ্রহ করুন"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "সাপ্তাহিক প্রশিক্ষণ"
+  },
   PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {
     Text = "অগ্রসর হোন"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {
+    Text = "সংরক্ষণাগারে সম্পন্ন হিসেবে নথিভুক্ত"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "অসম্পূর্ণ বিষয়বস্তুর অবশিষ্ট পুরস্কার"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {
+    Text = "তদন্ত"
   },
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {
     Text = "অগ্রসর হোন"
@@ -6517,7 +6762,7 @@ local Text_PanelText = readonly({
     Text = "ডরমিটরি"
   },
   PanelText_UI_Main_Helicopter_Tips_Text_Name_1_Content = {
-    Text = "আমন্ত্রণ"
+    Text = "অতিথি আমন্ত্রণ"
   },
   PanelText_UI_Main_Helicopter_Tips_Text_Name_2_Content = {
     Text = "বাতিল"
@@ -6541,7 +6786,7 @@ local Text_PanelText = readonly({
     Text = "গেমটিকে রেটিং দিন"
   },
   PanelText_UI_Main_Panel_1_Text_C_Activity_Content = {
-    Text = "ইভেন্ট"
+    Text = "পুরস্কার"
   },
   PanelText_UI_Main_Panel_1_Text_C_Awaker_Content = {
     Text = "জাগরণকারী"
@@ -6586,7 +6831,7 @@ local Text_PanelText = readonly({
     Text = "গোপনীয়তার যাত্রাপঞ্জি"
   },
   PanelText_UI_Main_Panel_1_Text_C_Lesson_Content = {
-    Text = "কারিকুলাম"
+    Text = "সেমিস্টার কোর্সওয়ার্ক"
   },
   PanelText_UI_Main_Panel_1_Text_C_Main_Content = {
     Text = "তদন্ত"
@@ -6717,6 +6962,9 @@ local Text_PanelText = readonly({
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
     Text = "জাগরণকারীর অবস্থান বদলাতে ক্লিক করুন"
   },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "দর্শন থেকে বেরিয়ে যান"
+  },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_My_Content = {
     Text = "প্রস্তুত!"
   },
@@ -6726,6 +6974,9 @@ local Text_PanelText = readonly({
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {
     Text = "নির্বাচন করুন"
   },
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "দর্শন থেকে বেরিয়ে যান"
+  },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "\"অনুগ্রহ করে পুরস্কার নির্বাচন করুন\""
   },
@@ -6733,7 +6984,7 @@ local Text_PanelText = readonly({
     Text = "স্তর বৃদ্ধি"
   },
   PanelText_UI_Passport_Exchange_Text_C_Cost_Tips_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Passport_Exchange_Text_C_Title_Content = {
     Text = "বিষয়ের স্তর উন্নয়ন অর্জন"
@@ -6745,7 +6996,7 @@ local Text_PanelText = readonly({
     Text = "এই পর্যায়ের অবশিষ্ট সময়"
   },
   PanelText_UI_Passport_Instructions_Text_C_Title_Content = {
-    Text = "কারিকুলাম"
+    Text = "সেমিস্টার কোর্সওয়ার্ক"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Additional_Content = {
     Text = "এখনই সংগ্রহ করুন"
@@ -6773,7 +7024,7 @@ local Text_PanelText = readonly({
     Text = "বেসিক অ্যাক্টিভিটি\nতিনগুণ পুরস্কার"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
-    Text = "যুদ্ধ টার্ন\nপ্রত্যাবর্তন"
+    Text = "যুদ্ধের পূর্বাবস্থায় ফেরা\nযতবার খুশি"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = "ফেজ চেস\nসব কার্ড খেলুন"
@@ -6852,10 +7103,10 @@ local Text_PanelText = readonly({
     Text = "নিয়মাবলী"
   },
   PanelText_UI_Passport_Panel_Main_New_Text_C_Title_Content = {
-    Text = "কারিকুলাম"
+    Text = "সেমিস্টার কোর্সওয়ার্ক"
   },
   PanelText_UI_Passport_Panel_Main_Text_C_Experience_Content = {
-    Text = "কোয়েস্ট অভিজ্ঞতা"
+    Text = "বিষয় অভিজ্ঞতা"
   },
   PanelText_UI_Passport_Panel_Main_Text_C_Full_Content = {
     Text = "স্তর পূর্ণ"
@@ -6873,7 +7124,7 @@ local Text_PanelText = readonly({
     Text = "সাপ্তাহিক অভিজ্ঞতা সীমা"
   },
   PanelText_UI_Passport_Panel_Main_Text_C_Title_Content = {
-    Text = "কারিকুলাম"
+    Text = "সেমিস্টার কোর্সওয়ার্ক"
   },
   PanelText_UI_Passport_Popup_Player_LevelUp_Text_C_Title_Content = {
     Text = "টপিক স্তর বৃদ্ধি"
@@ -6894,7 +7145,7 @@ local Text_PanelText = readonly({
     Text = "কারিকুলাম অনার"
   },
   PanelText_UI_Passport_Reward_Item_New_Text_C_Experience_Content = {
-    Text = "কোয়েস্ট অভিজ্ঞতা"
+    Text = "বিষয় অভিজ্ঞতা"
   },
   PanelText_UI_Passport_Reward_Item_New_Text_C_Full_Content = {
     Text = "স্তর পূর্ণ"
@@ -6909,7 +7160,7 @@ local Text_PanelText = readonly({
     Text = "সব সংগ্রহ করুন"
   },
   PanelText_UI_Passport_Reward_Item_New_Text_C_Online_Content = {
-    Text = "এই সপ্তাহের সীমা"
+    Text = "সাপ্তাহিক সীমা"
   },
   PanelText_UI_Passport_Reward_Item_New_Text_C_Ordinary_Title_Content = {
     Text = "বেসিক বিষয়"
@@ -6927,7 +7178,7 @@ local Text_PanelText = readonly({
     Text = "এখনই সংগ্রহ করুন"
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Experience_Content = {
-    Text = "কোয়েস্ট অভিজ্ঞতা"
+    Text = "বিষয় অভিজ্ঞতা"
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Full_Content = {
     Text = "স্তর পূর্ণ"
@@ -6939,7 +7190,7 @@ local Text_PanelText = readonly({
     Text = "সব সংগ্রহ করুন"
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Online_Content = {
-    Text = "এই সপ্তাহের সীমা"
+    Text = "সাপ্তাহিক সীমা"
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Ordinary_Title_Content = {
     Text = "বেসিক বিষয়"
@@ -6969,16 +7220,16 @@ local Text_PanelText = readonly({
     Text = "দ্বিগুণ EXP"
   },
   PanelText_UI_Passport_Task_Choose_Text_C_Tab_Special_Content = {
-    Text = "ইভেন্ট"
+    Text = "পুরস্কার"
   },
   PanelText_UI_Passport_Task_Description_Text_C_Name_Content = {
     Text = "সংগ্রহ করুন"
   },
   PanelText_UI_Passport_Task_Description_Text_C_Tab_Special_Content = {
-    Text = "ইভেন্ট"
+    Text = "পুরস্কার"
   },
   PanelText_UI_Passport_Task_Item_Text_C_Experience_Content = {
-    Text = "কোয়েস্ট অভিজ্ঞতা"
+    Text = "বিষয় অভিজ্ঞতা"
   },
   PanelText_UI_Passport_Task_Item_Text_C_Full_Content = {
     Text = "স্তর পূর্ণ"
@@ -6990,7 +7241,7 @@ local Text_PanelText = readonly({
     Text = "সব সংগ্রহ করুন"
   },
   PanelText_UI_Passport_Task_Item_Text_C_Online_Content = {
-    Text = "এই সপ্তাহের সীমা"
+    Text = "সাপ্তাহিক সীমা"
   },
   PanelText_UI_Passport_Task_Item_Text_C_Time_Content = {
     Text = "এই পর্যায়ের অবশিষ্ট সময়"
@@ -7068,6 +7319,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {
     Text = "বিজয়"
+  },
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {
+    Text = "যুদ্ধ দেখা"
   },
   PanelText_UI_Pvp_Panel_Battle_Text_High_Content = {
     Text = "আত্মসমর্পণ"
@@ -7172,6 +7426,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
     Text = "নির্দিষ্ট উপায়ে সংগ্রহ করা যেতে পারে।"
   },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "দর্শকদের অনুমতি দিন"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {
     Text = "পুরস্কার"
   },
@@ -7185,7 +7442,7 @@ local Text_PanelText = readonly({
     Text = "বন্ধ করুন"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Collection_Content = {
-    Text = "সংগ্রহ করুন"
+    Text = "সংগ্রহ"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_DraftPick_Content = {
     Text = "ড্রাফট পিক লেভেল"
@@ -7240,6 +7497,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {
     Text = "নিয়মাবলী"
+  },
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {
+    Text = "সহপাঠীদের খেলা দেখুন"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Speed_Content = {
     Text = "সুনির্দিষ্ট মিল"
@@ -7349,7 +7609,7 @@ local Text_PanelText = readonly({
     Text = "পুনঃস্থাপন"
   },
   PanelText_UI_Pvp_Panel_Train_Text_C_SelectRelic_Content = {
-    Text = "একটি রেলিক বেছে নিন"
+    Text = "রেলিক নির্বাচন করুন"
   },
   PanelText_UI_Pvp_Panel_Train_Text_C_Weapons_Content = {
     Text = "চক্র"
@@ -7387,6 +7647,42 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "ধারাবাহিক বিজয়ের বোনাস"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "সামগ্রিক প্রবণতা"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {
+    Text = "তথ্য"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {
+    Text = "কোনো রেকর্ড উপলব্ধ নেই"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "প্রি-বিল্ট প্রবণতা"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content = {
+    Text = "র‍্যাঙ্ক"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "চক্র নির্বাচনের প্রবণতা"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {
+    Text = "নিয়মাবলী"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "* দ্বারা বোঝায়, গত 4 সপ্তাহের মধ্যে অন্তত এক সপ্তাহে এই চরিত্রটির নমুনার সংখ্যা কম ছিল। তথ্য অস্থিতিশীল হতে পারে, তাই সতর্কতার সঙ্গে বিবেচনা করুন।"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "বর্তমান ব্যবহারের হার"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "ঐতিহাসিক ব্যবহারের হার"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "বর্তমান জয়ের হার"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "ঐতিহাসিক জয়ের হার"
   },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {
     Text = "আত্মজাগরণ"
@@ -7428,7 +7724,7 @@ local Text_PanelText = readonly({
     Text = "ব্যর্থতা"
   },
   PanelText_UI_Pvp_Popup_Fail_Text_C_Victory_Content = {
-    Text = "যুদ্ধে পরাজয়"
+    Text = "আপনার পরাজয়..."
   },
   PanelText_UI_Pvp_Popup_Fail_Text_Reward_1_Content = {
     Text = "যুদ্ধশৈলীর পুরস্কার"
@@ -7515,7 +7811,7 @@ local Text_PanelText = readonly({
     Text = "নিশ্চিত করুন"
   },
   PanelText_UI_Pvp_Popup_SelectCreation_Text_C_Title_Content = {
-    Text = "১টি রেলিক বেছে নাও"
+    Text = "1টি রেলিক বেছে নাও"
   },
   PanelText_UI_Pvp_Popup_Settle_Text_C_Close_Content = {
     Text = "চালিয়ে যেতে যেকোনো স্থানে ক্লিক করুন"
@@ -7525,6 +7821,21 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {
     Text = "বিজয়!"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {
+    Text = "যুদ্ধ দেখা"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {
+    Text = "কোনো তথ্য পাওয়া যায়নি"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content = {
+    Text = "অন্যান্য স্থান দেখুন"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content = {
+    Text = "রিফ্রেশ"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {
+    Text = "ট্র্যাফেজ"
   },
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "সর্বোচ্চ পয়েন্ট"
@@ -7547,6 +7858,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {
     Text = "পুরস্কার"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {
+    Text = "অনুসরণ র‍্যাঙ্কিং"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {
+    Text = "অনুসরণ র‍্যাঙ্কিং"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {
     Text = "পুরস্কার"
   },
@@ -7563,13 +7880,10 @@ local Text_PanelText = readonly({
     Text = "র‍্যাঙ্ক"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content = {
-    Text = "এই সিজনে একটি ম্যাচ জিতলে সিজন শেষে নিষ্পত্তি পুরস্কার পাওয়া যাবে।"
+    Text = "এই মরসুমে একটি ম্যাচ জিতলেই মরসুম শেষে পুরস্কার পাওয়া যাবে"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {
     Text = "কোনো রেকর্ড উপলব্ধ নেই"
-  },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "এই সিজনে একটি ম্যাচে অংশ নিলেই 「সিজন র‍্যাঙ্কিং」-এ প্রবেশ করা যাবে।"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {
     Text = "সর্বনির্বাচন মোড"
@@ -7588,6 +7902,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "ট্র্যাফেজ উপাধি"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "এই মরসুমে একটি ম্যাচে অংশ নিলেই 「মরসুমের র‍্যাঙ্কিং」-এ স্থান পাবে"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_Time_Content = {
     Text = "অন্যান্য স্থান দেখুন"
@@ -7650,6 +7967,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "দ্রুত লাইনআপ"
   },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {
+    Text = "সবাইকে বের করে দিন"
+  },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {
     Text = "অনুলিপি"
   },
@@ -7670,6 +7990,15 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "মন্তব্যের বিবরণ"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content = {
+    Text = "বাতিল"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {
+    Text = "নিশ্চিত করুন"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {
+    Text = "রাউন্ড নির্বাচন"
   },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {
     Text = "বোনাস"
@@ -7700,20 +8029,20 @@ local Text_PanelText = readonly({
     Text = "অপর্যাপ্ত মুদ্রা"
   },
   PanelText_UI_Recharge_Exchange_Tips_Text_C_Title_Content = {
-    Text = "বিনিময় নিশ্চিত করুন"
+    Text = "নিশ্চিত করুন"
   },
   PanelText_UI_Recharge_Exchange_Tips_Text_C_illustrate_Content = {
     Text = "গেমপ্লের নিয়মাবলী"
   },
   PanelText_UI_Recharge_Instructions_Text_C_Title_Content = {
-    Text = "কারিকুলাম"
+    Text = "সেমিস্টার কোর্সওয়ার্ক"
   },
   PanelText_UI_Recharge_Instructions_Text_Name_Content = {
     Text = "অগ্রসর হোন"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Cost_Tips_Content = {Text = "মোট"},
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "আপনি অবাঞ্ছিত আইটেমগুলি অনির্বাচন করতে পারেন।"
+    Text = "কেনার জন্য প্রয়োজনীয় সামগ্রী বেছে নিতে পারবেন"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "ক্রয় নিশ্চিতকরণ"
@@ -7749,7 +8078,7 @@ local Text_PanelText = readonly({
     Text = "প্রদর্শিত মূল্য কেবলমাত্র রেফারেন্সের জন্য। প্রকৃত অর্থপ্রদান প্রযোজ্য মুদ্রায়, বর্তমান বিনিময় হারে সম্পন্ন হবে।"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Bigitle_Content = {
-    Text = "চন্দ্রপর্ব প্রহর"
+    Text = "চন্দ্রকলা প্রহর"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Buttom_Tips_Content = {
     Text = "দ্বিগুণ পরিমাণ সিলভার পান। একবারের অফার।"
@@ -7773,7 +8102,7 @@ local Text_PanelText = readonly({
     Text = "এই আইটেমটি একাধিকবার কেনা যাবে।"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_OnekeyPurchase_Content = {
     Text = "সব কিনুন"
@@ -7782,7 +8111,7 @@ local Text_PanelText = readonly({
     Text = "সাপোর্টে যোগাযোগ করুন"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "মোট 300 + 3000 সিলভার!"
+    Text = "*সর্বমোট পাওয়া যাবে 「সিলভার」×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "আজ সংগৃহীত"
@@ -7791,10 +8120,10 @@ local Text_PanelText = readonly({
     Text = "(30 দিন)"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Bigitle_Content = {
-    Text = "চন্দ্রপর্ব প্রহর"
+    Text = "চন্দ্রকলা প্রহর"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Bigtitle_Content = {
-    Text = "চন্দ্রপর্ব প্রহর"
+    Text = "চন্দ্রকলা প্রহর"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Buttom_Tips_Content = {
     Text = "প্রতিটি স্তরের প্রথম ক্রয়ে আপনার টপ-আপ পরিমাণের সমপরিমাণ বোনাস সিলভার পান। (প্রতি স্তরে একবারের অফার)"
@@ -7836,7 +8165,7 @@ local Text_PanelText = readonly({
     Text = "এই আইটেমটি একাধিকবার কেনা যাবে।"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_OnekeyPurchase_Content = {
     Text = "সব কিনুন"
@@ -7857,7 +8186,7 @@ local Text_PanelText = readonly({
     Text = "গেমপ্লের নিয়মাবলী"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Stamina_Need_Content = {
-    Text = "প্রয়োজনীয়তা"
+    Text = "প্রয়োজন"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Stamina_Tips_Content = {
     Text = "প্রতিদিন মেইলে সরবরাহ করা হবে (30 দিন)"
@@ -7866,7 +8195,7 @@ local Text_PanelText = readonly({
     Text = "খাপের মধ্যে সরবরাহ"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "*300 + মোট 6000 সিলভার!"
+    Text = "*সর্বমোট পাওয়া যাবে 「সিলভার」×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {
     Text = "মিথাগ দোকান"
@@ -7875,7 +8204,7 @@ local Text_PanelText = readonly({
     Text = "আজ সংগৃহীত"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Toggle_Normal_Month_Content = {
-    Text = "চন্দ্রপর্ব প্রহর"
+    Text = "চন্দ্রকলা প্রহর"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Toggle_Normal_Recharge_Content = {
     Text = "রিচার্জ"
@@ -7884,7 +8213,7 @@ local Text_PanelText = readonly({
     Text = "র‍্যাডিক্স ফেনা"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Toggle_Select_Month_Content = {
-    Text = "চন্দ্রপর্ব প্রহর"
+    Text = "চন্দ্রকলা প্রহর"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Toggle_Select_Recharge_Content = {
     Text = "রিচার্জ"
@@ -7905,7 +8234,7 @@ local Text_PanelText = readonly({
     Text = "*300 + মোট 6000 সিলভার!"
   },
   PanelText_UI_Recharge_Panel_Main_Text_Toggle_Normal_Month_Content = {
-    Text = "চন্দ্রপর্ব প্রহর"
+    Text = "চন্দ্রকলা প্রহর"
   },
   PanelText_UI_Recharge_Panel_Main_Text_Toggle_Normal_Recharge_Content = {
     Text = "রিচার্জ"
@@ -7914,7 +8243,7 @@ local Text_PanelText = readonly({
     Text = "র‍্যাডিক্স ফেনা"
   },
   PanelText_UI_Recharge_Panel_Main_Text_Toggle_Select_Month_Content = {
-    Text = "চন্দ্রপর্ব প্রহর"
+    Text = "চন্দ্রকলা প্রহর"
   },
   PanelText_UI_Recharge_Panel_Main_Text_Toggle_Select_Recharge_Content = {
     Text = "রিচার্জ"
@@ -8029,7 +8358,7 @@ local Text_PanelText = readonly({
     Text = "অ্যাওয়েকেনার মোতায়েন করুন"
   },
   PanelText_UI_Research_Popup_Recall2_Text_C_Reward_Content = {
-    Text = "অনুসন্ধানের পুরস্কার"
+    Text = "পুরস্কার"
   },
   PanelText_UI_Research_Popup_Recall2_Text_C_Title_Content = {
     Text = "অ্যাসাইনমেন্ট রিপোর্ট"
@@ -8038,7 +8367,7 @@ local Text_PanelText = readonly({
     Text = "বন্ধ করুন"
   },
   PanelText_UI_Research_Popup_Recall_Text_C_Award_Content = {
-    Text = "অনুসন্ধানের পুরস্কার"
+    Text = "পুরস্কার"
   },
   PanelText_UI_Research_Popup_Recall_Text_C_Dispatch_Content = {
     Text = "বর্তমান মোট স্তর"
@@ -8144,7 +8473,7 @@ local Text_PanelText = readonly({
     Text = "অনুসারী"
   },
   PanelText_UI_Social_Item_Data_Left_Text_C_Highest_Content = {
-    Text = "সর্বোচ্চ রেকর্ড"
+    Text = "স্কোর"
   },
   PanelText_UI_Social_Item_Data_Left_Text_C_Indestructible_Content = {
     Text = "আলোকহীন জগত: আবর্তন ব্যবধান"
@@ -8159,13 +8488,13 @@ local Text_PanelText = readonly({
     Text = "এই রক্ষক তাদের অগ্রগতি গোপন রেখেছেন।"
   },
   PanelText_UI_Social_Item_Data_Left_Text_C_Register_Content = {
-    Text = "লগইন দিনের সংখ্যা"
+    Text = "সক্রিয় দিন"
   },
   PanelText_UI_Social_Item_Data_Left_Text_C_Society_Content = {
     Text = "গিল্ড"
   },
   PanelText_UI_Social_Item_Data_Left_Text_C_Survey_Content = {
-    Text = "তদন্তের অবস্থা"
+    Text = "তদন্তের অগ্রগতি"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Placeholder_Content = {
     Text = "আপনার পরিচিতি সম্পাদনা করুন..."
@@ -8213,7 +8542,7 @@ local Text_PanelText = readonly({
     Text = "কঠিন"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Highest_Content = {
-    Text = "সর্বোচ্চ রেকর্ড"
+    Text = "স্কোর"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Indestructible_Content = {
     Text = "আলোকহীন জগত: আবর্তন ব্যবধান"
@@ -8237,18 +8566,16 @@ local Text_PanelText = readonly({
     Text = "এই রক্ষক তাদের অগ্রগতি গোপন রেখেছেন।"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Register_Content = {
-    Text = "লগইন দিনের সংখ্যা"
+    Text = "সক্রিয় দিন"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Society_Content = {
     Text = "গিল্ড"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Survey_Content = {
-    Text = "তদন্তের অবস্থা"
+    Text = "তদন্তের অগ্রগতি"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Total_1_Content = {Text = "মোট"},
-  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Total_2_Content = {
-    Text = "সর্বোচ্চ রেকর্ড"
-  },
+  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Total_2_Content = {Text = "মোট"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_NickNamePre_Content = {Text = "নোট:"},
   PanelText_UI_Social_Item_Data_Right_Text_C_Help_Content = {
     Text = "সহায়তা জাগরণকারী"
@@ -8395,7 +8722,7 @@ local Text_PanelText = readonly({
     Text = "এই রক্ষক তাদের অগ্রগতি গোপন রেখেছেন।"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Register_Content = {
-    Text = "লগইন দিনের সংখ্যা"
+    Text = "সক্রিয় দিন"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Society_Content = {
     Text = "গিল্ড"
@@ -8404,7 +8731,7 @@ local Text_PanelText = readonly({
     Text = "সিলভার জ্ঞানের জন্ম দেয়।"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Survey_Content = {
-    Text = "তদন্তের অবস্থা"
+    Text = "তদন্তের অগ্রগতি"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Team_Content = {
     Text = "জাগরণকারী প্রদর্শন"
@@ -8464,7 +8791,7 @@ local Text_PanelText = readonly({
     Text = "কোনো সহায়তা সংগ্রহযোগ্য নয়। অনুগ্রহ করে আপনার ফিল্টার সেটিং পুনর্নির্ধারণ করুন।"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content = {
-    Text = "আপনি পারস্পরিকদের জাগরণকারীদের ধার নিতে পারেন।"
+    Text = "আপনার সাথে পরস্পরকে অনুসরণকারী রক্ষকদের সহায়তা যুদ্ধ জাগরণকারীকে যুদ্ধে ব্যবহার করা যাবে"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Title_Content = {
     Text = "সহায়তা নির্বাচন করুন"
@@ -8563,9 +8890,7 @@ local Text_PanelText = readonly({
     Text = "ইতিমধ্যেই মালিকানাধীন"
   },
   PanelText_UI_Social_Popup_Birthday_Text_C_Day_Content = {Text = "দিন"},
-  PanelText_UI_Social_Popup_Birthday_Text_C_Month_Content = {
-    Text = "চন্দ্র"
-  },
+  PanelText_UI_Social_Popup_Birthday_Text_C_Month_Content = {Text = "/"},
   PanelText_UI_Social_Popup_Birthday_Text_C_Title_Content = {
     Text = "জন্মদিনের তথ্য পরিবর্তন"
   },
@@ -8612,7 +8937,7 @@ local Text_PanelText = readonly({
     Text = "মোড নির্বাচন করুন"
   },
   PanelText_UI_Social_Popup_Match_Text_C_Waiting_Content = {
-    Text = "প্রতীক্ষা"
+    Text = "প্রতীক্ষা..."
   },
   PanelText_UI_Social_Popup_Match_Text_Name_Content = {
     Text = "বাতিল"
@@ -8633,10 +8958,10 @@ local Text_PanelText = readonly({
     Text = "অবতার"
   },
   PanelText_UI_Social_Popup_PlayerHead_Text_C_Using_Content = {
-    Text = "ব্যবহৃত হচ্ছে"
+    Text = "সজ্জিত"
   },
   PanelText_UI_Social_Popup_Situation_Tips_Text_C_AffixInfo_Content = {
-    Text = "তদন্তের অবস্থা"
+    Text = "তদন্তের অগ্রগতি"
   },
   PanelText_UI_Social_Popup_SwitchGender_Text_C_Cost_Content = {
     Text = "ক্ষয়"
@@ -8657,7 +8982,7 @@ local Text_PanelText = readonly({
     Text = "সবাইকে অনুসরণ করুন"
   },
   PanelText_UI_Social_Popup_WatchList_Text_Tip_Content = {
-    Text = "সর্বশেষ ১০০ জন অনুসারী দেখুন"
+    Text = "সর্বশেষ 100 জন অনুসারী দেখুন"
   },
   PanelText_UI_Social_Tips_InviteBubble_Text_Name_Content = {
     Text = "প্রীতি ম্যাচ"
@@ -8942,7 +9267,7 @@ local Text_PanelText = readonly({
     Text = "নিশ্চিত করুন"
   },
   PanelText_UI_Summon_Popup_Total_Show_Text_Name_Content = {
-    Text = "জাগরণ"
+    Text = "পুনর্জাগরণ"
   },
   PanelText_UI_Summon_Popup_Total_Show_Text_ReSummon_Content = {
     Text = "5 বার জাগরণ"
@@ -9038,7 +9363,7 @@ local Text_PanelText = readonly({
     Text = "আরও বেশি অর্জনের জন্য আপনার রক্ষকের স্তর বাড়ান"
   },
   PanelText_UI_Task_Popup_Challenge_Item1_Text_C_Level1_Content = {
-    Text = "রক্ষক অভিজ্ঞতা"
+    Text = "স্তর"
   },
   PanelText_UI_Task_Popup_Challenge_Item1_Text_C_Undone1_Content = {
     Text = "অসম্পন্ন"
@@ -9050,7 +9375,7 @@ local Text_PanelText = readonly({
     Text = "আরও বেশি অর্জনের জন্য আপনার রক্ষকের স্তর বাড়ান"
   },
   PanelText_UI_Task_Popup_Challenge_Item_Text_C_Level_Content = {
-    Text = "রক্ষক অভিজ্ঞতা"
+    Text = "স্তর"
   },
   PanelText_UI_Task_Popup_Challenge_Item_Text_Name_Content = {
     Text = "সংগ্রহ করুন"
@@ -9108,7 +9433,7 @@ local Text_PanelText = readonly({
     Text = "সুপারিশকৃত"
   },
   PanelText_UI_Team_Item_Secret_Contract_Text_C_Hint_Content = {
-    Text = "*একজন অ্যাওয়েকেনার কেবল একটি SSR নিয়তিচক্র পরিধান করতে পারে।"
+    Text = "*প্রতিটি জাগরণকারী কেবল একটি SSR নিয়তিচক্র পরিধান করতে পারে।"
   },
   PanelText_UI_Team_Item_Secret_Contract_Text_C_Recommend_Content = {
     Text = "সুপারিশকৃত"
@@ -9235,7 +9560,7 @@ local Text_PanelText = readonly({
     Text = "স্তর"
   },
   PanelText_UI_Team_Panel_Main_Text_C_Name_1_Content = {
-    Text = "মুক্তি"
+    Text = "অপসারণ"
   },
   PanelText_UI_Team_Panel_Main_Text_C_Name_2_Content = {
     Text = "সহায়তা"
@@ -9244,7 +9569,7 @@ local Text_PanelText = readonly({
     Text = "নিষ্ক্রিয়"
   },
   PanelText_UI_Team_Panel_Main_Text_C_Prohibit_Content = {
-    Text = "এই স্তরে পসি নিষ্ক্রিয়"
+    Text = "এই স্টেজের জন্য পসি নিষ্ক্রিয়"
   },
   PanelText_UI_Team_Panel_Main_Text_C_Skill_Content = {Text = "পসি"},
   PanelText_UI_Team_Panel_Main_Text_C_Tips2_Content = {
@@ -9284,7 +9609,7 @@ local Text_PanelText = readonly({
     Text = "সুপারিশকৃত"
   },
   PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Hint_Content = {
-    Text = "*একজন অ্যাওয়েকেনার কেবল একটি SSR নিয়তিচক্র পরিধান করতে পারে।"
+    Text = "*প্রতিটি জাগরণকারী কেবল একটি SSR নিয়তিচক্র পরিধান করতে পারে।"
   },
   PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Name_2_Content = {
     Text = "অসজ্জিত করুন"
@@ -9338,7 +9663,7 @@ local Text_PanelText = readonly({
     Text = "প্রথমবার সম্পন্ন করলে প্রাপ্ত হবে:"
   },
   PanelText_UI_Vindicate_Popup_Reward_Text_Title_Content = {
-    Text = "প্রথম ক্লিয়ার পুরস্কার"
+    Text = "প্রথম ক্লিয়ার"
   },
   PanelText_UI_Vx_Battle_Chaowei_Butter_Text_C_ExtraTurn_Content = {
     Text = "অতিরিক্ত পালা"

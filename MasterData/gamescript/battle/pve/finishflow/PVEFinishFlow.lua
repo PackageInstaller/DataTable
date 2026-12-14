@@ -58,7 +58,7 @@ function PVEFinishFlow:Win(battleFinishData)
   end
   if not bg.isReplay then
     finishQueue:Insert("PlayStory", function()
-      local storyId = bg.battleScene.battleCfg.VictoryDialogueId
+      local storyId = BattleManager.Instance:GetVictoryStoryId()
       self:_ReportSettleStep("Win.PlayStory", "storyId=" .. tostring(storyId))
       if storyId then
         AvgStoryManager.Instance:StartStoryById(storyId, nil, function()

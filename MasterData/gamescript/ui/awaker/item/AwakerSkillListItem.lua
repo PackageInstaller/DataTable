@@ -26,8 +26,7 @@ function AwakerSkillListItem:OnBind(binder)
   binder:BindToText(self.ui.Text_Skill_Level, function()
     if not self.skill.isBreakthroughSkill and not self.skill.isSpecialSkill then
       local slotLevel = self.model:GetSkillLevel(self.skill.slot, CommonDefine.AwakerSkillMode.DBG)
-      do return string.format, "Lv.%s" end
-      return string.format, "Lv.%s", slotLevel
+      return string.format("Lv.%s", slotLevel)
     else
       return ""
     end
@@ -69,11 +68,10 @@ function AwakerSkillListItem:OnBind(binder)
       return false
     end
     if not self.skill.isSpecialSkill then
-      do return RedPointDataUtils.GetRedPointState, RedType.AwakerSkill end
-      return RedPointDataUtils.GetRedPointState, RedType.AwakerSkill, {
+      return RedPointDataUtils.GetRedPointState(RedType.AwakerSkill, {
         awakerTid,
         self.skill.slot
-      }, awakerTid, self.skill.slot
+      })
     else
       return false
     end

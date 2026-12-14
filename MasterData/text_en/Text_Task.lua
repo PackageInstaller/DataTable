@@ -91,7 +91,7 @@ local Text_Task = readonly({
   },
   Task_10153_Name = {Text = "Target"},
   Task_10154_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10154_Name = {
     Text = "Perfect Pass"
@@ -285,7 +285,7 @@ local Text_Task = readonly({
     Text = "On Hidden Birth III"
   },
   Task_10187_Desc = {
-    Text = "Complete Investigation Event Chapter 3 \"Beware of Hounds\""
+    Text = "Clear Main Story Chapter 3 \"Beware of Hounds\""
   },
   Task_10187_Name = {
     Text = "Starborne Sprout"
@@ -307,13 +307,13 @@ local Text_Task = readonly({
   },
   Task_10190_Name = {Text = "Refreshing"},
   Task_10191_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10191_Name = {
     Text = "Perfect Pass"
   },
   Task_10192_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10192_Name = {
     Text = "Perfect Pass"
@@ -622,7 +622,7 @@ local Text_Task = readonly({
     Text = "Deck Building"
   },
   Task_10254_Desc = {
-    Text = "Complete with a maximum of 2 Symptom cards"
+    Text = "Complete with a maximum of 2 Symptom Cards"
   },
   Task_10254_Name = {
     Text = "Deck Building"
@@ -931,7 +931,7 @@ Not all that glitters is gold, but it is certainly valuable.
 Legend has it that Mythag was founded by a secluded group of alchemists whose ambitions went far beyond mere transmutation.]]
   },
   Task_10320_Name = {
-    Text = "Research: Alchemy Log"
+    Text = "Research: Formulae Codex"
   },
   Task_10321_Desc = {
     Text = "Clear within 33 steps"
@@ -954,7 +954,7 @@ Strictly speaking, Awakeners are also a form of Silver Chip Technology.
 You must do your best to ensure they don't fall behind.]]
   },
   Task_10323_Name = {
-    Text = "Research: Elixir Craft"
+    Text = "Research: Brewscript"
   },
   Task_10324_Desc = {
     Text = "Defeat the deformed monster in the director's office"
@@ -1026,13 +1026,13 @@ You must do your best to ensure they don't fall behind.]]
   },
   Task_10336_Name = {Text = "Target"},
   Task_10337_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10337_Name = {
     Text = "Perfect Pass"
   },
   Task_10338_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10338_Name = {
     Text = "Perfect Pass"
@@ -1044,43 +1044,43 @@ You must do your best to ensure they don't fall behind.]]
     Text = "Win the Final Battle within 7 turns"
   },
   Task_10340_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10340_Name = {
     Text = "Perfect Pass"
   },
   Task_10341_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10341_Name = {
     Text = "Perfect Pass"
   },
   Task_10342_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10342_Name = {
     Text = "Perfect Pass"
   },
   Task_10343_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10343_Name = {
     Text = "Perfect Pass"
   },
   Task_10344_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10344_Name = {
     Text = "Perfect Pass"
   },
   Task_10345_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10345_Name = {
     Text = "Perfect Pass"
   },
   Task_10346_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10346_Name = {
     Text = "Perfect Pass"
@@ -1401,7 +1401,7 @@ You must do your best to ensure they don't fall behind.]]
   },
   Task_10419_Name = {Text = "Target"},
   Task_10420_Desc = {
-    Text = "Complete the investigation event \"In Silence\"on hard difficulty"
+    Text = "Clear Main Story \"In Silence\": Hard"
   },
   Task_10420_Name = {
     Text = "Mama, I Feel No Pain: Hard"
@@ -1701,7 +1701,7 @@ You must do your best to ensure they don't fall behind.]]
     Text = "Stage Clear"
   },
   Task_10472_Desc = {
-    Text = "Clear Main Story Chapter 2 \"Waxen Legacy\""
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   Task_10473_CompleteCondDesc = {
     Text = "Total Level>={s1}"
@@ -1751,7 +1751,7 @@ Ignorant, lightless, nameless.]]
     Text = "Win the Final Battle within 10 turns"
   },
   Task_10479_Name = {
-    Text = "Win the Final Battle within 10 turns."
+    Text = "Win the Final Battle within 10 turns"
   },
   Task_10480_Desc = {
     Text = "Clear the stage"
@@ -1766,7 +1766,7 @@ Ignorant, lightless, nameless.]]
     Text = "Quick Resolution"
   },
   Task_10482_Desc = {
-    Text = "Clear Main Story Chapter 4 \"Where Silence Reigns\""
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\""
   },
   Task_10483_Desc = {
     Text = "Clear the stage"
@@ -1927,7 +1927,7 @@ Ignorant, lightless, nameless.]]
   },
   Task_10513_Name = {Text = "Eye-Opener"},
   Task_10514_Desc = {
-    Text = "The number of Type X Cards is less than or equal to 3 when clearing the level"
+    Text = "When the number of Type X cards is less than or equal to 3 upon clearing"
   },
   Task_10514_Name = {
     Text = "Frontier of Immune"
@@ -1973,7 +1973,7 @@ Ignorant, lightless, nameless.]]
   },
   Task_10523_Name = {Text = "Task 2"},
   Task_10524_Desc = {
-    Text = "Clear Main Story: Hard 1-8"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\": Hard"
   },
   Task_10524_Name = {Text = "Task 3"},
   Task_10525_Desc = {
@@ -2063,16 +2063,16 @@ Pick up your brush; art needs no preparation.]]
   },
   Task_10539_Name = {Text = "Phase II"},
   Task_10540_Desc = {
-    Text = "Clear Main Story Chapter 1 \"East District's Enigma\": Hard"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\": Hard"
   },
   Task_10544_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10544_Name = {
     Text = "Perfect Pass"
   },
   Task_10545_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10545_Name = {
     Text = "Perfect Pass"
@@ -2084,13 +2084,13 @@ Pick up your brush; art needs no preparation.]]
     Text = "Hello, Keeper"
   },
   Task_10547_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10547_Name = {
     Text = "Perfect Pass"
   },
   Task_10548_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10548_Name = {
     Text = "Perfect Pass"
@@ -2099,7 +2099,7 @@ Pick up your brush; art needs no preparation.]]
     Text = "Clear Chaos Domain: Fissure I"
   },
   Task_10550_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10550_Name = {
     Text = "Perfect Pass"
@@ -2133,7 +2133,7 @@ Pick up your brush; art needs no preparation.]]
     Text = "Strategic Planning"
   },
   Task_10557_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10557_Name = {
     Text = "Perfect Pass"
@@ -2279,7 +2279,7 @@ The world is no longer his concern.]]
     Text = "Win the Final Battle within 15 turns"
   },
   Task_10595_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10595_Name = {
     Text = "Perfect Pass"
@@ -2313,7 +2313,7 @@ The world is no longer his concern.]]
     Text = "Log in to the game"
   },
   Task_10601_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10601_Name = {
     Text = "Perfect Pass"
@@ -2365,7 +2365,7 @@ The world is no longer his concern.]]
     Text = "Calm and Elegant"
   },
   Task_10610_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10610_Name = {
     Text = "Perfect Pass"
@@ -2425,7 +2425,7 @@ The world is no longer his concern.]]
     Text = "Ruins of Ultra III"
   },
   Task_10622_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10622_Name = {
     Text = "Perfect Pass"
@@ -2437,7 +2437,7 @@ The world is no longer his concern.]]
     Text = "Ruins of Ultra"
   },
   Task_10624_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10624_Name = {
     Text = "Perfect Pass"
@@ -2473,7 +2473,7 @@ The world is no longer his concern.]]
     Text = "Ruins of Aequor V"
   },
   Task_10630_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10630_Name = {
     Text = "Perfect Pass"
@@ -2483,19 +2483,19 @@ The world is no longer his concern.]]
   },
   Task_10631_Name = {Text = "Hunt Time"},
   Task_10632_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10632_Name = {
     Text = "Perfect Pass"
   },
   Task_10633_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10633_Name = {
     Text = "Perfect Pass"
   },
   Task_10634_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10634_Name = {
     Text = "Perfect Pass"
@@ -2507,19 +2507,19 @@ The world is no longer his concern.]]
     Text = "Power of Relics"
   },
   Task_10636_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10636_Name = {
     Text = "Perfect Pass"
   },
   Task_10637_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10637_Name = {
     Text = "Perfect Pass"
   },
   Task_10638_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10638_Name = {
     Text = "Perfect Pass"
@@ -2529,31 +2529,31 @@ The world is no longer his concern.]]
   },
   Task_10639_Name = {Text = "Phase IV"},
   Task_10640_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10640_Name = {
     Text = "Perfect Pass"
   },
   Task_10641_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10641_Name = {
     Text = "Perfect Pass"
   },
   Task_10642_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10642_Name = {
     Text = "Perfect Pass"
   },
   Task_10643_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10643_Name = {
     Text = "Perfect Pass"
   },
   Task_10644_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10644_Name = {
     Text = "Perfect Pass"
@@ -2601,16 +2601,16 @@ The world is no longer his concern.]]
     Text = "Stage Clear"
   },
   Task_10652_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_10652_Desc2 = {
-    Text = "Complete Investigation Event \"Waxen Legacy\""
+    Text = "Clear Main Story \"Waxen Legacy\""
   },
   Task_10652_Name2 = {
     Text = "Riddles in the Wax"
   },
   Task_10653_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"East District's Enigma\""
+    Text = "Resonate 3 times in Main Story \"East District's Enigma\""
   },
   Task_10653_Name = {
     Text = "Echo of Gratitude"
@@ -2676,10 +2676,10 @@ The world is no longer his concern.]]
     Text = "Skill Material Book (Inactive)"
   },
   Task_10669_Desc = {
-    Text = "Complete Main Story Investigation 10 times"
+    Text = "Clear Faded Legacy stages 10 times"
   },
   Task_10669_Name = {
-    Text = "Main Story Book (Inactive)"
+    Text = "Main Line Stage (Not Enabled)"
   },
   Task_10670_Desc = {
     Text = "Clear Caro Fissure I"
@@ -2709,7 +2709,9 @@ The world is no longer his concern.]]
   Task_10675_Desc = {
     Text = "Complete the Weekly Trial"
   },
-  Task_10675_Name = {Text = "Trials"},
+  Task_10675_Name = {
+    Text = "Weekly Trial"
+  },
   Task_10676_Desc = {
     Text = "Use Support 3 times"
   },
@@ -2767,10 +2769,10 @@ Just as you cannot understand most things happening in this world.]]
     Text = "Chaos Mastery II"
   },
   Task_10684_Desc = {
-    Text = "Resonate 8 times in Investigation Event \"@1@2\""
+    Text = "Resonate 8 times in Main Story \"@1@2\""
   },
   Task_10684_Desc2 = {
-    Text = "Resonate 8 times in the investigation event \"Beware of Hounds\"."
+    Text = "Resonate 8 times in Main Story \"Beware of Hounds\"."
   },
   Task_10684_Name2 = {
     Text = "Echo of Forbearance III"
@@ -2832,19 +2834,19 @@ Just as you cannot understand most things happening in this world.]]
   },
   Task_10694_Name = {Text = "Target"},
   Task_10695_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10695_Name = {
     Text = "Perfect Pass"
   },
   Task_10696_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10696_Name = {
     Text = "Perfect Pass"
   },
   Task_10698_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10698_Name = {
     Text = "Perfect Pass"
@@ -2932,19 +2934,19 @@ Just as you cannot understand most things happening in this world.]]
     Text = "Excessive Defense"
   },
   Task_10727_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10727_Name = {
     Text = "Perfect Pass"
   },
   Task_10728_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10728_Name = {
     Text = "Perfect Pass"
   },
   Task_10729_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10729_Name = {
     Text = "Perfect Pass"
@@ -2987,7 +2989,7 @@ You must do your best to ensure they don't fall behind.]]
     Text = "Research: Brewscript"
   },
   Task_10737_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10737_Name = {
     Text = "Perfect Pass"
@@ -2999,13 +3001,13 @@ You must do your best to ensure they don't fall behind.]]
     Text = "Quick Resolution"
   },
   Task_10739_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10739_Name = {
     Text = "Perfect Pass"
   },
   Task_10740_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10740_Name = {
     Text = "Perfect Pass"
@@ -3081,46 +3083,46 @@ You must do your best to ensure they don't fall behind.]]
     Text = "Quick Resolution"
   },
   Task_10753_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"@1@2\""
+    Text = "Resonate 3 times in Main Story \"@1@2\""
   },
   Task_10753_Desc2 = {
-    Text = "Resonate 3 times in the investigation event \"Waxen Legacy\""
+    Text = "Resonate 3 times in Main Story \"Waxen Legacy\""
   },
   Task_10753_Name2 = {
     Text = "Echo of Convulsion"
   },
   Task_10754_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"@1@2\""
+    Text = "Resonate 6 times in Main Story \"@1@2\""
   },
   Task_10754_Desc2 = {
-    Text = "Resonate 6 times in the investigation event \"Waxen Legacy\""
+    Text = "Resonate 6 times in Main Story \"Waxen Legacy\""
   },
   Task_10754_Name2 = {
     Text = "Echo of Convulsion II"
   },
   Task_10755_Desc = {
-    Text = "Resonate 8 times in Investigation Event \"@1@2\""
+    Text = "Resonate 8 times in Main Story \"@1@2\""
   },
   Task_10755_Desc2 = {
-    Text = "Resonate 8 times in the investigation event \"Waxen Legacy\""
+    Text = "Resonate 8 times in Main Story \"Waxen Legacy\""
   },
   Task_10755_Name2 = {
     Text = "Echo of Convulsion III"
   },
   Task_10756_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"@1@2\""
+    Text = "Resonate 3 times in Main Story \"@1@2\""
   },
   Task_10756_Desc2 = {
-    Text = "Resonate 3 times in the investigation event \"Beware of Hounds\""
+    Text = "Resonate 3 times in Main Story \"Beware of Hounds\""
   },
   Task_10756_Name2 = {
     Text = "Echo of Forbearance"
   },
   Task_10757_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"@1@2\""
+    Text = "Resonate 6 times in Main Story \"@1@2\""
   },
   Task_10757_Desc2 = {
-    Text = "Resonate 6 times in the investigation event \"Beware of Hounds\""
+    Text = "Resonate 6 times in Main Story \"Beware of Hounds\""
   },
   Task_10757_Name2 = {
     Text = "Echo of Forbearance II"
@@ -3132,37 +3134,37 @@ You must do your best to ensure they don't fall behind.]]
     Text = "Quick Resolution"
   },
   Task_10759_Desc = {
-    Text = "Resonate 10 times in Investigation Event \"@1@2\""
+    Text = "Resonate 10 times in Main Story \"@1@2\""
   },
   Task_10759_Desc2 = {
-    Text = "Resonate 10 times in the investigation event \"Beware of Hounds\""
+    Text = "Resonate 10 times in Main Story \"Beware of Hounds\""
   },
   Task_10759_Name2 = {
     Text = "Echo of Forbearance IV"
   },
   Task_10760_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"@1@2\""
+    Text = "Resonate 3 times in Main Story \"@1@2\""
   },
   Task_10760_Desc2 = {
-    Text = "Resonate 3 times in the investigation event \"In Silence\""
+    Text = "Resonate 3 times in Main Story \"In Silence\""
   },
   Task_10760_Name2 = {
     Text = "Echo of Agony"
   },
   Task_10761_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"@1@2\""
+    Text = "Resonate 6 times in Main Story \"@1@2\""
   },
   Task_10761_Desc2 = {
-    Text = "Resonate 6 times in the investigation event \"In Silence\""
+    Text = "Resonate 6 times in Main Story \"In Silence\""
   },
   Task_10761_Name2 = {
     Text = "Echo of Agony II"
   },
   Task_10762_Desc = {
-    Text = "Resonate 8 times in Investigation Event \"@1@2\""
+    Text = "Resonate 8 times in Main Story \"@1@2\""
   },
   Task_10762_Desc2 = {
-    Text = "Resonate 8 times in the investigation event \"In Silence\""
+    Text = "Resonate 8 times in Main Story \"In Silence\""
   },
   Task_10762_Name2 = {
     Text = "Echo of Agony III"
@@ -3240,73 +3242,73 @@ You must do your best to ensure they don't fall behind.]]
     Text = "Regional D-Effect Zone"
   },
   Task_10775_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10775_Name = {
     Text = "Perfect Pass"
   },
   Task_10776_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10776_Name = {
     Text = "Perfect Pass"
   },
   Task_10777_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10777_Name = {
     Text = "Perfect Pass"
   },
   Task_10778_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10778_Name = {
     Text = "Perfect Pass"
   },
   Task_10779_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10779_Name = {
     Text = "Perfect Pass"
   },
   Task_10780_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10780_Name = {
     Text = "Perfect Pass"
   },
   Task_10781_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10781_Name = {
     Text = "Perfect Pass"
   },
   Task_10782_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10782_Name = {
     Text = "Perfect Pass"
   },
   Task_10783_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10783_Name = {
     Text = "Perfect Pass"
   },
   Task_10784_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10784_Name = {
     Text = "Perfect Pass"
   },
   Task_10785_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10785_Name = {
     Text = "Perfect Pass"
   },
   Task_10786_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10786_Name = {
     Text = "Perfect Pass"
@@ -3323,49 +3325,49 @@ Legend has it that Mythag was founded by a secluded group of alchemists whose am
     Text = "Research: Formulae Codex"
   },
   Task_10789_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10789_Name = {
     Text = "Perfect Pass"
   },
   Task_10790_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10790_Name = {
     Text = "Perfect Pass"
   },
   Task_10791_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10791_Name = {
     Text = "Perfect Pass"
   },
   Task_10792_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10792_Name = {
     Text = "Perfect Pass"
   },
   Task_10793_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10793_Name = {
     Text = "Perfect Pass"
   },
   Task_10794_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10794_Name = {
     Text = "Perfect Pass"
   },
   Task_10795_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10795_Name = {
     Text = "Perfect Pass"
   },
   Task_10796_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10796_Name = {
     Text = "Perfect Pass"
@@ -3479,43 +3481,43 @@ Legend has it that Mythag was founded by a secluded group of alchemists whose am
     Text = "Genius Pharmacologist"
   },
   Task_10818_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10818_Name = {
     Text = "Perfect Pass"
   },
   Task_10819_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10819_Name = {
     Text = "Perfect Pass"
   },
   Task_10820_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10820_Name = {
     Text = "Perfect Pass"
   },
   Task_10821_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10821_Name = {
     Text = "Perfect Pass"
   },
   Task_10822_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10822_Name = {
     Text = "Perfect Pass"
   },
   Task_10823_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10823_Name = {
     Text = "Perfect Pass"
   },
   Task_10824_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10824_Name = {
     Text = "Perfect Pass"
@@ -3533,7 +3535,7 @@ Legend has it that Mythag was founded by a secluded group of alchemists whose am
     Text = "Stage Clear"
   },
   Task_10827_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10827_Name = {
     Text = "Perfect Pass"
@@ -3545,13 +3547,13 @@ Legend has it that Mythag was founded by a secluded group of alchemists whose am
     Text = "Quick Resolution"
   },
   Task_10830_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10830_Name = {
     Text = "Perfect Pass"
   },
   Task_10831_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10831_Name = {
     Text = "Perfect Pass"
@@ -3599,7 +3601,7 @@ Legend has it that Mythag was founded by a secluded group of alchemists whose am
     Text = "Clear within 43 turns"
   },
   Task_10842_Desc = {
-    Text = "Complete Investigation Event \"Beware of Hounds\" on hard difficulty"
+    Text = "Clear Main Story \"Beware of Hounds\": Hard"
   },
   Task_10842_Name = {
     Text = "The Sculptor"
@@ -3623,7 +3625,7 @@ Legend has it that Mythag was founded by a secluded group of alchemists whose am
     Text = "Strategic Planning"
   },
   Task_10852_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10852_Name = {
     Text = "Perfect Pass"
@@ -3783,7 +3785,7 @@ Legend has it that Mythag was founded by a secluded group of alchemists whose am
     Text = "Lord of Ultra V"
   },
   Task_10880_Desc = {
-    Text = "Clear Main Story: Hard 2-11"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\": Hard"
   },
   Task_10880_Name = {Text = "Task 3"},
   Task_10881_Desc = {
@@ -3933,7 +3935,7 @@ Legend has it that Mythag was founded by a secluded group of alchemists whose am
     Text = "Precise Strike"
   },
   Task_10908_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10908_Name = {
     Text = "Perfect Pass"
@@ -3945,13 +3947,13 @@ Legend has it that Mythag was founded by a secluded group of alchemists whose am
     Text = "Keeper Trial II"
   },
   Task_10910_Desc = {
-    Text = "Resonate 8 times in Investigation Event \"East District's Enigma\""
+    Text = "Resonate 8 times in Main Story \"East District's Enigma\""
   },
   Task_10910_Name = {
     Text = "Echo of Gratitude III"
   },
   Task_10911_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"East District's Enigma\""
+    Text = "Resonate 6 times in Main Story \"East District's Enigma\""
   },
   Task_10911_Name = {
     Text = "Echo of Gratitude II"
@@ -3977,7 +3979,7 @@ Legend has it that Mythag was founded by a secluded group of alchemists whose am
     Text = "Perfect Partners VI"
   },
   Task_10916_Desc = {
-    Text = "Complete Investigation Event \"East District's Enigma\""
+    Text = "Clear Main Story \"East District's Enigma\""
   },
   Task_10916_Name = {
     Text = "Golden Foil"
@@ -3989,10 +3991,10 @@ Legend has it that Mythag was founded by a secluded group of alchemists whose am
     Text = "Perfect Partners VIII"
   },
   Task_10918_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_10918_Desc2 = {
-    Text = "Complete Investigation Event \"Beware of Hounds\""
+    Text = "Clear Main Story \"Beware of Hounds\""
   },
   Task_10918_Name2 = {
     Text = "The Eye Beyond Dimensions"
@@ -4076,7 +4078,7 @@ Legend has it that Mythag was founded by a secluded group of alchemists whose am
     Text = "Black Summoning IV"
   },
   Task_10933_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10933_Name = {
     Text = "Perfect Pass"
@@ -4096,7 +4098,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Unlock at Keeper Level 25"
   },
   Task_10935_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10935_Name = {
     Text = "Perfect Pass"
@@ -4150,7 +4152,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "HP Left <size=20><color=#747474>1 pt per 1% HP, max 100</color></size>"
   },
   Task_10953_Desc = {
-    Text = "Clear Main Story Chapter 2 \"Waxen Legacy\": Hard"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\": Hard"
   },
   Task_10954_Desc = {
     Text = "Calm the angry children"
@@ -4244,7 +4246,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Precise Strike"
   },
   Task_10974_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10974_Name = {
     Text = "Perfect Pass"
@@ -4261,10 +4263,10 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Mission: Imaging Therapy"
   },
   Task_10975_UnlockCondDesc = {
-    Text = "Unlocks upon clearing Main Story 1-13"
+    Text = "Unlock upon clearing Main Story 1-13"
   },
   Task_10976_Desc = {
-    Text = "Clear Main Story: Hard 4-12"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\": Hard"
   },
   Task_10976_Name = {Text = "Task 3"},
   Task_10977_Desc = {
@@ -4280,19 +4282,19 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Win the Final Battle within 5 turns"
   },
   Task_10982_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10982_Name = {
     Text = "Perfect Pass"
   },
   Task_10983_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10983_Name = {
     Text = "Perfect Pass"
   },
   Task_10984_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10984_Name = {
     Text = "Perfect Pass"
@@ -4304,13 +4306,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Ruins of Caro III"
   },
   Task_10986_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10986_Name = {
     Text = "Perfect Pass"
   },
   Task_10987_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_10987_Name = {
     Text = "Perfect Pass"
@@ -4388,22 +4390,22 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Ruins of Aequor IV"
   },
   Task_11006_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11006_Name = {
     Text = "Perfect Pass"
   },
   Task_11007_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_11007_Desc2 = {
-    Text = "Complete the investigation event \"In Silence\""
+    Text = "Clear Main Story \"In Silence\""
   },
   Task_11007_Name2 = {
     Text = "Mama, I Feel No Pain"
   },
   Task_11008_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11008_Name = {
     Text = "Perfect Pass"
@@ -4433,7 +4435,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_11013_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11013_Name = {
     Text = "Perfect Pass"
@@ -4523,10 +4525,10 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Card Master"
   },
   Task_11029_Desc = {
-    Text = "Resonate 10 times in Investigation Event \"@1@2\""
+    Text = "Resonate 10 times in Main Story \"@1@2\""
   },
   Task_11029_Desc2 = {
-    Text = "Resonate 10 times in the investigation event \"In Silence\""
+    Text = "Resonate 10 times in Main Story \"In Silence\""
   },
   Task_11029_Name2 = {
     Text = "Echo of Agony IV"
@@ -4550,7 +4552,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Serendipity"
   },
   Task_11033_Desc = {
-    Text = "Complete Investigation Event \"Waxen Legacy\"on Hard"
+    Text = "Clear Main Story \"Waxen Legacy\"on Hard"
   },
   Task_11033_Name = {
     Text = "Riddles in the Wax: Hard"
@@ -4566,7 +4568,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Unbreakable"
   },
   Task_11036_Desc = {
-    Text = "Complete Investigation Event \"East District's Enigma\" on hard difficulty"
+    Text = "Clear Main Story \"East District's Enigma\": Hard"
   },
   Task_11036_Name = {
     Text = "East District Mist: Hard"
@@ -4588,31 +4590,31 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_11042_Name = {Text = "Target"},
   Task_11043_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11043_Name = {
     Text = "Perfect Pass"
   },
   Task_11044_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11044_Name = {
     Text = "Perfect Pass"
   },
   Task_11045_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11045_Name = {
     Text = "Perfect Pass"
   },
   Task_11046_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11046_Name = {
     Text = "Perfect Pass"
   },
   Task_11047_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11047_Name = {
     Text = "Perfect Pass"
@@ -4706,7 +4708,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_11069_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11069_Name = {
     Text = "Perfect Pass"
@@ -4822,7 +4824,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_11088_Name = {Text = "My Turn!"},
   Task_11089_Desc = {
-    Text = "Play 6 Symptom cards in one turn and win"
+    Text = "Play 6 Symptom Cards in one turn and win"
   },
   Task_11089_Name = {
     Text = "Critical patient"
@@ -4844,7 +4846,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_11092_Name = {Text = "Target"},
   Task_11094_Desc = {
-    Text = "Complete Investigation Event \"Beware of Hounds\": Hard"
+    Text = "Clear Main Story \"Beware of Hounds\": Hard"
   },
   Task_11094_Name = {
     Text = "The Eye Beyond Dimensions: Hard"
@@ -4888,13 +4890,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_11102_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11102_Name = {
     Text = "Perfect Pass"
   },
   Task_11103_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11103_Name = {
     Text = "Perfect Pass"
@@ -4918,7 +4920,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Lord of Caro III"
   },
   Task_11107_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11107_Name = {
     Text = "Perfect Pass"
@@ -4966,7 +4968,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Daily Challenges"
   },
   Task_11117_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11117_Name = {
     Text = "Perfect Pass"
@@ -5032,7 +5034,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_11129_Name = {Text = "Target"},
   Task_11130_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11130_Name = {
     Text = "Perfect Pass"
@@ -5148,10 +5150,10 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_11155_Name = {Text = "Refreshing"},
   Task_11156_Desc = {
-    Text = "Clear Main Story Chapter 1 \"East District's Enigma\""
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\""
   },
   Task_11157_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_11157_Name = {
     Text = "Perfect Pass"
@@ -5554,7 +5556,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Ruins of Pohnpei"
   },
   Task_118913_Desc = {
-    Text = "Shadow Beyond"
+    Text = "Shadows Beyond"
   },
   Task_118915_Desc = {
     Text = "Tides of the Black Pool"
@@ -5695,7 +5697,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   Task_120441_Desc = {
-    Text = "Clear Main Story Chapter 7"
+    Text = "Clear Faded Legacy Chapter 7"
   },
   Task_120500_UnlockCondDesc = {
     Text = "Please claim the previous gift pack."
@@ -5704,19 +5706,19 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Please claim the previous gift pack."
   },
   Task_120502_Desc = {
-    Text = "\"Resonance 2 times in Investigation Event \"@1@2\".\""
+    Text = "Resonate 2 times in Main Story \"@1@2\""
   },
   Task_120502_Desc2 = {
-    Text = "Resonate 2 times in the event investigation \"Paradise\""
+    Text = "Resonate 2 times in Main Story \"Paradise\""
   },
   Task_120502_Name2 = {
     Text = "Echo of Delusion"
   },
   Task_120503_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_120503_Desc2 = {
-    Text = "Complete the investigation event \"Paradise\""
+    Text = "Clear Main Story \"Paradise\""
   },
   Task_120503_Name2 = {
     Text = "Paradise Lost"
@@ -5725,16 +5727,16 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Clear Astral Reign Chapter 4-6"
   },
   Task_120505_Desc = {
-    Text = "Complete the investigation event \"Paradise\" on hard difficulty"
+    Text = "Clear Main Story \"Paradise\": Hard"
   },
   Task_120505_Name = {
     Text = "Paradise Lost: Hard"
   },
   Task_120506_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"@1@2\""
+    Text = "Resonate 6 times in Main Story \"@1@2\""
   },
   Task_120506_Desc2 = {
-    Text = "Resonate 6 times in the event investigation \"Paradise\""
+    Text = "Resonate 6 times in Main Story \"Paradise\""
   },
   Task_120506_Name2 = {
     Text = "Echo of Delusion III"
@@ -5776,10 +5778,10 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Clear Astral Reign Chapter 4 \"Paradise.\""
   },
   Task_120520_Desc = {
-    Text = "Resonate 7 times in Investigation Event \"@1@2\""
+    Text = "Resonate 7 times in Main Story \"@1@2\""
   },
   Task_120520_Desc2 = {
-    Text = "Resonate 7 times in the event investigation \"Paradise\""
+    Text = "Resonate 7 times in Main Story \"Paradise\""
   },
   Task_120520_Name2 = {
     Text = "Echo of Delusion IV"
@@ -5791,10 +5793,10 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Please claim the previous gift pack."
   },
   Task_120523_Desc = {
-    Text = "\"Resonance 4 times in Investigation Event \"@1@2\".\""
+    Text = "Resonate 4 times in Main Story \"@1@2\""
   },
   Task_120523_Desc2 = {
-    Text = "Resonate 4 times in the event investigation \"Paradise\""
+    Text = "Resonate 4 times in Main Story \"Paradise\""
   },
   Task_120523_Name2 = {
     Text = "Echo of Delusion II"
@@ -6319,55 +6321,55 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Clear 1 \"Phantasmal Dive\" using Caro and Ultra Awakeners"
   },
   Task_121834_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_121834_Name = {
     Text = "Perfect Clear"
   },
   Task_121835_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_121835_Name = {
     Text = "Perfect Clear"
   },
   Task_121836_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_121836_Name = {
     Text = "Perfect Clear"
   },
   Task_121837_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_121837_Name = {
     Text = "Perfect Clear"
   },
   Task_121838_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_121838_Name = {
     Text = "Perfect Clear"
   },
   Task_121839_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_121839_Name = {
     Text = "Perfect Clear"
   },
   Task_121840_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_121840_Name = {
     Text = "Perfect Clear"
   },
   Task_121841_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_121841_Name = {
     Text = "Perfect Clear"
   },
   Task_121842_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_121842_Name = {
     Text = "Perfect Clear"
@@ -6379,7 +6381,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Paradise Lost: Hidden"
   },
   Task_121844_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_121844_Name = {
     Text = "Perfect Clear"
@@ -6665,7 +6667,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_123491_Name = {Text = "1 Win"},
   Task_123726_Name = {
-    Text = "Re-clear Mouchette's Multiverse Link Stage 6 on Normal Mode"
+    Text = "Reclear Mouchette's Multiverse Link Normal 6"
   },
   Task_123878_Desc = {
     Text = "With Chaos Awakeners, win twice in \"Beastly Ambition\""
@@ -6735,7 +6737,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "With Caro Awakeners, win once in \"Obsidian Matriarch\""
   },
   Task_125392_Desc = {
-    Text = "Clear Psyche Deepdive: \"Whispers Behind the Fan\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   Task_125392_Name = {
     Text = "Rock-a-bye, Baby"
@@ -6932,61 +6934,61 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_125695_Name = {Text = "Target"},
   Task_125845_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_125845_Name = {
     Text = "Perfect Pass"
   },
   Task_125846_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_125846_Name = {
     Text = "Perfect Pass"
   },
   Task_125847_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_125847_Name = {
     Text = "Perfect Pass"
   },
   Task_125848_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_125848_Name = {
     Text = "Perfect Pass"
   },
   Task_125849_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_125849_Name = {
     Text = "Perfect Pass"
   },
   Task_125850_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_125850_Name = {
     Text = "Perfect Pass"
   },
   Task_125851_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_125851_Name = {
     Text = "Perfect Pass"
   },
   Task_125852_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_125852_Name = {
     Text = "Perfect Clear"
   },
   Task_125853_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_125853_Name = {
     Text = "Perfect Pass"
   },
   Task_125854_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_125854_Name = {
     Text = "Perfect Pass"
@@ -7359,7 +7361,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Phase 2: Defeat \"Divine Fetus\" on any difficulty"
   },
   Task_129895_Desc = {
-    Text = "Complete the Special Ops \"Spring Festival Express\""
+    Text = "Clear Special Ops \"Spring Festival Express\""
   },
   Task_129895_Name = {
     Text = "New Year's Eve"
@@ -7466,15 +7468,6 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   Task_130213_Desc = {
     Text = "With Chaos Awakeners, win twice in \"Inverted Rebirth\""
   },
-  Task_130412_Desc = {
-    Text = "Enlighten 2 upon obtaining Genesis: Ogier"
-  },
-  Task_130412_Name = {
-    Text = "Enlighten 2 upon obtaining Genesis: Ogier"
-  },
-  Task_130412_UnlockCondDesc = {
-    Text = "Event@Awakener Genesis Ogier Enlighten Bundle 2 Event"
-  },
   Task_130413_UnlockCondDesc = {
     Text = "Please claim the previous gift pack."
   },
@@ -7496,58 +7489,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   Task_130416_UnlockCondDesc = {
     Text = "Event@Awakener Saya Enlighten Bundle 2 Event"
   },
-  Task_130417_Desc = {
-    Text = "Enlighten 2 upon obtaining Satogua"
-  },
-  Task_130417_Name = {
-    Text = "Enlighten 2 upon obtaining Satogua"
-  },
-  Task_130417_UnlockCondDesc = {
-    Text = "Event@Awakener Tsathoggua Enlighten Bundle 2 Event"
-  },
-  Task_130418_Desc = {
-    Text = "Enlighten 6 upon obtaining Satogua"
-  },
-  Task_130418_Name = {
-    Text = "Enlighten 6 upon obtaining Satogua"
-  },
-  Task_130418_UnlockCondDesc = {
-    Text = "Event@Awakener Tsathoggua Enlighten Bundle 2 Event"
-  },
-  Task_130420_UnlockCondDesc = {
-    Text = "Please claim the previous gift pack."
-  },
-  Task_130421_UnlockCondDesc = {
-    Text = "Please claim the previous gift pack."
-  },
   Task_130424_UnlockCondDesc = {
-    Text = "Please claim the previous gift pack."
-  },
-  Task_130425_UnlockCondDesc = {
-    Text = "Please claim the previous gift pack."
-  },
-  Task_130427_Desc = {
-    Text = "Enlighten 6 upon obtaining Oberon: Fauxborn"
-  },
-  Task_130427_Name = {
-    Text = "Enlighten 6 upon obtaining Oberon: Fauxborn"
-  },
-  Task_130427_UnlockCondDesc = {
-    Text = "Event@Awakener Genesis Ogier Enlighten Bundle 2 Event"
-  },
-  Task_130429_UnlockCondDesc = {
-    Text = "Please claim the previous gift pack."
-  },
-  Task_130440_UnlockCondDesc = {
-    Text = "Please claim the previous gift pack."
-  },
-  Task_130441_UnlockCondDesc = {
-    Text = "Please claim the previous gift pack."
-  },
-  Task_130442_UnlockCondDesc = {
-    Text = "Please claim the previous gift pack."
-  },
-  Task_130446_UnlockCondDesc = {
     Text = "Please claim the previous gift pack."
   },
   Task_130447_UnlockCondDesc = {
@@ -7555,12 +7497,6 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_130448_UnlockCondDesc = {
     Text = "Please claim the previous gift pack."
-  },
-  Task_130459_Desc = {
-    Text = "Oberon: Fauxborn's Affinity reaches Level 10"
-  },
-  Task_130460_Desc = {
-    Text = "Tsathoggua's Affinity reaches Level 10"
   },
   Task_130461_Desc = {
     Text = "Saya's Affinity reaches Level 10"
@@ -8362,7 +8298,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_132457_Name = {Text = "1 Win"},
   Task_132689_Desc = {
-    Text = "Log in via PC"
+    Text = "Log in from PC"
   },
   Task_132690_Desc = {
     Text = "Extract Silver Prime once via Mobile"
@@ -8371,7 +8307,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Extract Silver Prime once via PC"
   },
   Task_132692_Desc = {
-    Text = "Log in via Mobile"
+    Text = "Log in from Mobile"
   },
   Task_132874_Desc = {
     Text = "Defeat a Phase 3 Boss"
@@ -8452,7 +8388,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Reach 100 Pts in D-Zone"
   },
   Task_133297_Desc = {
-    Text = "Clear Dreamscape \"Culinary Domination\""
+    Text = "Clear Dreamscape \"Culinary Dominion\""
   },
   Task_133297_Name = {
     Text = "Rejoice! Rage! Weep!"
@@ -8494,7 +8430,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Complete 15 Assignments"
   },
   Task_133314_Desc = {
-    Text = "Complete any Season Quest in \"Taboo Quests\""
+    Text = "Complete any Seasonal Mission"
   },
   Task_133315_Desc = {
     Text = "Use Support 3 times"
@@ -8558,58 +8494,58 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Spendthrift"
   },
   Task_134074_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_134074_Desc2 = {
-    Text = "Complete Main Story \"Fated Theater\""
+    Text = "Clear Main Story \"Fated Theater\""
   },
   Task_134074_Name2 = {
     Text = "The Destined Lead"
   },
   Task_134075_Desc = {
-    Text = "Complete Main Story \"Fated Theater\" on Hard Mode"
+    Text = "Clear Main Story \"Fated Theater\": Hard"
   },
   Task_134075_Name = {
-    Text = "The Destined Lead · Hard"
+    Text = "The Destined Lead: Hard"
   },
   Task_134095_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"@1@2\""
+    Text = "Resonate 3 times in Main Story \"@1@2\""
   },
   Task_134095_Desc2 = {
-    Text = "Resonate 3 times in the Main Story \"Fated Theater\""
+    Text = "Resonate 3 times in Main Story \"Fated Theater\""
   },
   Task_134095_Name2 = {
     Text = "Echo of Submission"
   },
   Task_134096_Desc = {
-    Text = "Resonate 10 times in Investigation Event \"@1@2\""
+    Text = "Resonate 10 times in Main Story \"@1@2\""
   },
   Task_134096_Desc2 = {
-    Text = "Resonate 10 times in the Main Story \"Fated Theater\""
+    Text = "Resonate 10 times in Main Story \"Fated Theater\""
   },
   Task_134096_Name2 = {
     Text = "Echo of Submission IV"
   },
   Task_134097_Desc = {
-    Text = "Resonate 9 times in Investigation Event \"@1@2\""
+    Text = "Resonate 9 times in Main Story \"@1@2\""
   },
   Task_134097_Desc2 = {
-    Text = "Resonate 9 times in the Main Story \"Fated Theater\""
+    Text = "Resonate 9 times in Main Story \"Fated Theater\""
   },
   Task_134097_Name2 = {
     Text = "Echo of Submission III"
   },
   Task_134098_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"@1@2\""
+    Text = "Resonate 6 times in Main Story \"@1@2\""
   },
   Task_134098_Desc2 = {
-    Text = "Resonate 6 times in the Main Story \"Fated Theater\""
+    Text = "Resonate 6 times in Main Story \"Fated Theater\""
   },
   Task_134098_Name2 = {
     Text = "Echo of Submission II"
   },
   Task_134099_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_134099_Name = {
     Text = "Perfect Pass"
@@ -8629,14 +8565,8 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   Task_134125_Desc = {
     Text = "Saya reaches Psyche Surge 12"
   },
-  Task_134126_Desc = {
-    Text = "Tsathoggua reaches Psyche Surge 12"
-  },
   Task_134127_Desc = {
     Text = "Thais reaches Psyche Surge 12"
-  },
-  Task_134128_Desc = {
-    Text = "Tulu: Sovereign reaches Psyche Surge 12"
   },
   Task_134129_Desc = {
     Text = "Helot reaches Psyche Surge 12"
@@ -8825,10 +8755,10 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Log in to the game"
   },
   Task_137649_Desc = {
-    Text = "Play 150 cards this season"
+    Text = "Play 150 cards this Season"
   },
   Task_137650_Desc = {
-    Text = "Play 150 cards this season"
+    Text = "Play 150 cards this Season"
   },
   Task_138583_Desc = {
     Text = "Awaken 30 times"
@@ -9047,7 +8977,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Log in for 1 Day"
   },
   Task_140466_Desc = {
-    Text = "Refined Vitality Ion reaches 1,000"
+    Text = "Refined Active Ion reaches 1,000"
   },
   Task_140467_Desc = {
     Text = "Complete all tasks above"
@@ -9344,13 +9274,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Bind your phone number or email address in \"User Center - Account Details.\""
   },
   Task_143320_Desc = {
-    Text = "Complete the Psyche Deepdive \"Ebwynnos Evermore\" on Hard difficulty"
+    Text = "Clear Psyche Deepdive \"Ebwynnos Evermore\": Hard"
   },
   Task_143320_Name = {
-    Text = "A Cool Summer Night · Hard"
+    Text = "A Cool Summer Night: Hard"
   },
   Task_143321_Desc = {
-    Text = "Complete the Psyche Deepdive \"Ebwynnos Evermore\""
+    Text = "Clear Psyche Deepdive \"Ebwynnos Evermore\""
   },
   Task_143321_Name = {
     Text = "A Cool Summer Night"
@@ -9380,112 +9310,85 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Abyss Summon<size=20><color=#747474>When fielding 1/2/3/4 Enhanced Awakeners, gain 250 / 500 / 750 / 1000 points </color></size>"
   },
   Task_144312_Desc = {
-    Text = "Clear the Psyche Deepdive \"Temporary Text\""
+    Text = "Clear the consciousness wandering \"Temporary Text\""
   },
   Task_144313_Desc = {
-    Text = "Inverted Rebirth: Clear"
+    Text = "Quest for the Grail: Clear"
   },
   Task_144314_Desc = {
-    Text = "Clear \"Neurotrauma\" on Madness Difficulty"
-  },
-  Task_144315_Desc = {
-    Text = "With Aequor Awakeners, win once in \"Inverted Rebirth\""
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_144316_Desc = {
-    Text = "Clear \"Nightcap\" on Madness Difficulty"
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_144317_Desc = {
-    Text = "Clear \"Nightcap\" on any difficulty"
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144318_Desc = {
-    Text = "Inverted Rebirth: Realm"
+    Text = "Quest for the Grail: Realm"
   },
   Task_144319_Desc = {
-    Text = "Clear \"The Hospital\" on any difficulty"
-  },
-  Task_144320_Desc = {
-    Text = "With Aequor Awakeners, win twice in \"Inverted Rebirth\""
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144321_Desc = {
-    Text = "Clear \"Dining Table\" on any difficulty"
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144322_Desc = {
-    Text = "Clear \"Dining Table\" on Madness Difficulty"
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_144323_Desc = {
-    Text = "Clear \"Our Home\" on any difficulty"
-  },
-  Task_144324_Desc = {
-    Text = "With Ultra Awakeners, win once in \"Inverted Rebirth\""
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144325_Desc = {
-    Text = "Clear \"The Well\" on any difficulty"
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144326_Desc = {
-    Text = "Clear \"Our Home\" on any difficulty"
-  },
-  Task_144327_Desc = {
-    Text = "With Chaos Awakeners, win twice in \"Inverted Rebirth\""
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144328_Desc = {
-    Text = "Clear \"The Hospital\" on any difficulty"
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144329_Desc = {
-    Text = "Clear \"The Well\" on any difficulty"
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144330_Desc = {
-    Text = "Clear \"At School\" on any difficulty"
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144331_Desc = {
-    Text = "Clear \"Neurotrauma\" on any difficulty"
-  },
-  Task_144332_Desc = {
-    Text = "Complete all achievements of \"Inverted Rebirth: Clear\""
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144333_Desc = {
-    Text = "Clear \"Dining Table\" on any difficulty"
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144334_Desc = {
-    Text = "Clear \"At School\" on Madness Difficulty"
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_144335_Desc = {
-    Text = "Clear \"Our Home\" on Madness Difficulty"
-  },
-  Task_144336_Desc = {
-    Text = "With Caro Awakeners, win once in \"Inverted Rebirth\""
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_144337_Desc = {
-    Text = "Clear \"Neurotrauma\" on any difficulty"
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144338_Desc = {
-    Text = "Clear \"At School\" on any difficulty"
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144339_Desc = {
-    Text = "Clear \"Nightcap\" on any difficulty"
-  },
-  Task_144340_Desc = {
-    Text = "With Caro Awakeners, win twice in \"Inverted Rebirth\""
-  },
-  Task_144341_Desc = {
-    Text = "With Chaos Awakeners, win once in \"Inverted Rebirth\""
-  },
-  Task_144342_Desc = {
-    Text = "With Ultra Awakeners, win twice in \"Inverted Rebirth\""
+    Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_144343_Desc = {
-    Text = "Inverted Rebirth: Madness"
+    Text = "Quest for the Grail: Madness"
   },
   Task_144344_Desc = {
-    Text = "Clear \"The Well\" on Madness Difficulty"
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_144345_Desc = {
-    Text = "Clear \"The Hospital\" on Madness Difficulty"
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_144360_Desc = {
     Text = "Play 300 cards"
   },
   Task_144361_Desc = {
-    Text = "Complete any Season Quest in \"Taboo Quests\""
+    Text = "Complete any Seasonal Mission"
   },
   Task_144362_Desc = {
     Text = "Reach 100 Pts in D-Zone"
@@ -9494,7 +9397,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Complete 15 Assignments"
   },
   Task_144364_Desc = {
-    Text = "\"Refined Vitality Ion\" reaches 1000"
+    Text = "Refined Active Ion reaches 1,000"
   },
   Task_144365_Desc = {
     Text = "Awaken 30 times"
@@ -9506,7 +9409,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Log in for 1 day"
   },
   Task_144368_Desc = {
-    Text = "Complete any Season Quest in \"Taboo Quests\""
+    Text = "Complete any Seasonal Mission"
   },
   Task_144369_Desc = {
     Text = "Complete 15 Assignments"
@@ -9515,7 +9418,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Play 300 cards"
   },
   Task_144371_Desc = {
-    Text = "\"Refined Vitality Ion\" reaches 1000"
+    Text = "Refined Active Ion reaches 1,000"
   },
   Task_144372_Desc = {
     Text = "Awaken 30 times"
@@ -9650,13 +9553,10 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Clear \"Hall of Slaughter\" on any difficulty"
   },
   Task_145479_Desc = {
-    Text = "Complete Psyche Deepdive \"Till the Cetus Falls\""
+    Text = "Clear Psyche Deepdive \"Till the Cetus Falls\""
   },
   Task_145479_Name = {
     Text = "I Am the Storm"
-  },
-  Task_145576_Desc = {
-    Text = "Temporary Text · Limited-Time Exclusive"
   },
   Task_145578_Desc = {
     Text = "Myriad Wishcraft: Limited Exclusive"
@@ -9671,7 +9571,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Please claim the previous gift pack."
   },
   Task_146545_Desc = {
-    Text = "Clear Astral Reign Chapter 6 6-9"
+    Text = "Clear Astral Reign Chapter 6-9"
   },
   Task_146546_Desc = {
     Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\": Hard"
@@ -9686,7 +9586,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Please claim the previous gift pack."
   },
   Task_146550_Desc = {
-    Text = "Clear Astral Reign Chapter 6 6-9"
+    Text = "Clear Astral Reign Chapter 6-9"
   },
   Task_146552_UnlockCondDesc = {
     Text = "Please claim the previous gift pack."
@@ -9701,10 +9601,10 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Please claim the previous gift pack."
   },
   Task_146556_Desc = {
-    Text = "Clear Astral Reign Chapter 6 6-5 Hard difficulty"
+    Text = "Clear Astral Reign Chapter 6-5: Hard"
   },
   Task_146557_Desc = {
-    Text = "Clear Astral Reign Chapter 6 6-5 Hard difficulty"
+    Text = "Clear Astral Reign Chapter 6-5: Hard"
   },
   Task_146558_UnlockCondDesc = {
     Text = "Please claim the previous gift pack."
@@ -9715,149 +9615,29 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   Task_146560_Desc = {
     Text = "Clear Astral Reign Chapter 6 \"When the Mountain Feasts\""
   },
-  Task_146801_Desc = {
-    Text = "Using Deep sea realm Awakener win once in \"Temporary Text\""
-  },
-  Task_146802_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146803_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
-  },
-  Task_146804_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146805_Desc = {
-    Text = "Use any Caro Awakener win twice in \"Temporary Text\""
-  },
-  Task_146806_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146807_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146808_Desc = {
-    Text = "Clear the Psyche Deepdive \"Five-Day Tales\""
-  },
-  Task_146809_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146810_Desc = {
-    Text = "Using Deep sea realm Awakener win twice in \"Temporary Text\""
-  },
-  Task_146811_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146812_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146813_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146814_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146815_Desc = {
-    Text = "Use any Chaos Awakener win once in \"Temporary Text\""
-  },
-  Task_146816_Desc = {
-    Text = "Use any Ultra Awakener win once in \"Temporary Text\""
-  },
-  Task_146817_Desc = {
-    Text = "Temporary Text: Clear"
-  },
-  Task_146818_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146819_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146820_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146821_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
-  },
-  Task_146822_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
-  },
-  Task_146823_Desc = {
-    Text = "Temporary Text: Realm"
-  },
-  Task_146824_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
-  },
-  Task_146825_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
-  },
-  Task_146826_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146827_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146828_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
-  },
-  Task_146829_Desc = {
-    Text = "Use any Chaos Awakener win twice in \"Temporary Text\""
-  },
-  Task_146830_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
-  },
-  Task_146831_Desc = {
-    Text = "Use any Ultra Awakener win twice in \"Temporary Text\""
-  },
-  Task_146832_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146833_Desc = {
-    Text = "Use any Caro Awakener win once in \"Temporary Text\""
-  },
-  Task_146834_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146835_Desc = {
-    Text = "Temporary Text: Madness"
-  },
-  Task_146836_Desc = {
-    Text = "Complete all achievements of \"Temporary Text: Clear\""
-  },
-  Task_146837_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
-  },
-  Task_146838_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
-  },
-  Task_146839_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
-  Task_146840_Desc = {
-    Text = "Complete \"Temporary Text\" at any difficulty"
-  },
   Task_147442_Desc = {
-    Text = "Use any Caro Awakener win twice in \"Temporary Text\""
+    Text = "Win twice with any Caro Awakener in \"Temporary Text\""
   },
   Task_147443_Desc = {
     Text = "Tinct: Vespera's Affinity reaches Level 10"
   },
   Task_147444_Desc = {
-    Text = "Using Deep sea realm Awakener win once in \"Temporary Text\""
+    Text = "Win once with any Aequor Awakener in \"Temporary Text\""
   },
   Task_147450_Desc = {
-    Text = "Clear the Psyche Deepdive \"Temporary Text\""
+    Text = "Clear the consciousness wandering \"Temporary Text\""
   },
   Task_147451_Desc = {
-    Text = "Use any Ultra Awakener win once in \"Temporary Text\""
+    Text = "Win once with any Ultra Awakener in \"Temporary Text\""
   },
   Task_147452_Desc = {
-    Text = "Use any Chaos Awakener win once in \"Temporary Text\""
+    Text = "Win once with any Chaos Awakener in \"Temporary Text\""
   },
   Task_147453_Desc = {
-    Text = "Using Deep sea realm Awakener win twice in \"Temporary Text\""
+    Text = "Win twice with any Aequor Awakener in \"Temporary Text\""
   },
   Task_147454_Desc = {
-    Text = "Use any Caro Awakener win once in \"Temporary Text\""
+    Text = "Win once with any Caro Awakener in \"Temporary Text\""
   },
   Task_147456_UnlockCondDesc = {
     Text = "Please claim the previous gift pack."
@@ -9874,12 +9654,6 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   Task_147461_UnlockCondDesc = {
     Text = "Please claim the previous gift pack."
   },
-  Task_147464_Desc = {
-    Text = "Complete the wandering \"Temporary Text\""
-  },
-  Task_147464_Name = {
-    Text = "Suggested Translation"
-  },
   Task_147465_Desc = {
     Text = "Enlighten 6 upon obtaining Tinct: Vespera"
   },
@@ -9890,28 +9664,22 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Activity@Awakener Tinct: Vespera Enlighten Gift Pack 2 Activity"
   },
   Task_147471_Desc = {
-    Text = "Tinct: Vespera reaches Persona Deepen 12"
+    Text = "Tinct: Vespera reaches Psyche Surge 12"
   },
   Task_147472_UnlockCondDesc = {
     Text = "Please claim the previous gift pack."
   },
   Task_147474_Desc = {
-    Text = "Use any Chaos Awakener win twice in \"Temporary Text\""
+    Text = "Win twice with any Chaos Awakener in \"Temporary Text\""
   },
   Task_147475_UnlockCondDesc = {
     Text = "Please claim the previous gift pack."
   },
   Task_147476_Desc = {
-    Text = "Complete all achievements of \"Temporary Text: Clear\""
-  },
-  Task_147478_Desc = {
-    Text = "Complete Psyche Deepdive \"Temporary Text\" on Hard difficulty"
-  },
-  Task_147478_Name = {
-    Text = "Temporary Text·Hard"
+    Text = "Complete all achievements of \"Temporary Text · Clear\""
   },
   Task_147483_Desc = {
-    Text = "Use any Ultra Awakener win twice in \"Temporary Text\""
+    Text = "Win twice with any Ultra Awakener in \"Temporary Text\""
   },
   Task_147552_Desc = {
     Text = "Complete \"Temporary Text\" at any difficulty"
@@ -9926,7 +9694,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_147556_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_147557_Desc = {
     Text = "Complete \"Temporary Text\" at any difficulty"
@@ -9938,13 +9706,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_147560_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_147561_Desc = {
     Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_147562_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_147563_Desc = {
     Text = "Temporary Text: Madness"
@@ -9959,13 +9727,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_147567_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_147568_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_147569_Desc = {
-    Text = "Temporary Text: Realm"
+    Text = "Temporary Text·Realm"
   },
   Task_147570_Desc = {
     Text = "Complete \"Temporary Text\" at any difficulty"
@@ -9974,10 +9742,10 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_147572_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_147573_Desc = {
-    Text = "Complete the \"Temporary Text\" on Madness Difficulty"
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
   },
   Task_147574_Desc = {
     Text = "Temporary Text: Clear"
@@ -9986,124 +9754,80 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Complete \"Temporary Text\" at any difficulty"
   },
   Task_147676_Desc = {
-    Text = "Player reaches Level 2"
+    Text = "Raise Keeper Level for the first time"
   },
   Task_147676_Name = {
-    Text = "(To be packaged)"
+    Text = "The First Lesson"
   },
   Task_147677_Desc = {
-    Text = "Own 1 Awakener at Level 10"
+    Text = "Raise Awakener Level for the first time"
   },
   Task_147677_Name = {
-    Text = "(To be packaged)"
+    Text = "Spirits Take Shape"
   },
   Task_147678_Desc = {
-    Text = "Complete Investigation Event \"Enrollment Day\""
+    Text = "Clear Main Story \"Enrollment Day\""
   },
   Task_147678_Name = {
-    Text = "(To be packaged)"
+    Text = "Long Night Ahead"
   },
   Task_147679_Desc = {
-    Text = "Own 5 Awakeners"
+    Text = "Awaken for the first time"
   },
   Task_147679_Name = {
-    Text = "(To be packaged)"
+    Text = "From the Beyond"
   },
-  Task_147894_Desc = {
-    Text = "Suggested Translation"
-  },
-  Task_147894_Name = {Text = "Target"},
   Task_147895_Desc = {
-    Text = "Complete Main Story \"When the Mountain Feasts\" on Hard Mode"
+    Text = "Clear Main Story \"When the Mountain Feasts\": Hard"
   },
   Task_147895_Name = {
     Text = "Repose at 8,840 Meters: Hard"
   },
-  Task_147896_Desc = {
-    Text = "Suggested Translation"
-  },
-  Task_147896_Name = {Text = "Target"},
-  Task_147897_Desc = {
-    Text = "Suggested Translation"
-  },
-  Task_147897_Name = {Text = "Target"},
-  Task_147898_Desc = {
-    Text = "Suggested Translation"
-  },
-  Task_147898_Name = {Text = "Target"},
-  Task_147899_Desc = {
-    Text = "Suggested Translation"
-  },
-  Task_147899_Name = {Text = "Target"},
-  Task_147900_Desc = {
-    Text = "Suggested Translation"
-  },
-  Task_147900_Name = {Text = "Target"},
-  Task_147901_Desc = {
-    Text = "Suggested Translation"
-  },
-  Task_147901_Name = {Text = "Target"},
   Task_147902_Desc = {
-    Text = "Resonate 9 times in Investigation Event \"@1@2\""
+    Text = "Resonate 9 times in Main Story \"@1@2\""
   },
   Task_147902_Desc2 = {
-    Text = "Resonate 9 times in the Main Story \"When the Mountain Feasts\""
+    Text = "Resonate 9 times in Main Story \"When the Mountain Feasts\""
   },
   Task_147902_Name2 = {
     Text = "Sevenfold Rite of the Guileless IV"
   },
-  Task_147903_Desc = {
-    Text = "Suggested Translation"
-  },
-  Task_147903_Name = {Text = "Target"},
-  Task_147904_Desc = {
-    Text = "Suggested Translation"
-  },
-  Task_147904_Name = {Text = "Target"},
   Task_147905_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"@1@2\""
+    Text = "Resonate 3 times in Main Story \"@1@2\""
   },
   Task_147905_Desc2 = {
-    Text = "Resonate 3 times in the Main Story \"When the Mountain Feasts\""
+    Text = "Resonate 3 times in Main Story \"When the Mountain Feasts\""
   },
   Task_147905_Name2 = {
     Text = "Sevenfold Rite of the Guileless"
   },
   Task_147906_Desc = {
-    Text = "Resonate 7 times in Investigation Event \"@1@2\""
+    Text = "Resonate 7 times in Main Story \"@1@2\""
   },
   Task_147906_Desc2 = {
-    Text = "Resonate 7 times in the Main Story \"When the Mountain Feasts\""
+    Text = "Resonate 7 times in Main Story \"When the Mountain Feasts\""
   },
   Task_147906_Name2 = {
     Text = "Sevenfold Rite of the Guileless III"
   },
   Task_147907_Desc = {
-    Text = "Resonate 5 times in Investigation Event \"@1@2\""
+    Text = "Resonate 5 times in Main Story \"@1@2\""
   },
   Task_147907_Desc2 = {
-    Text = "Resonate 5 times in the Main Story \"When the Mountain Feasts\""
+    Text = "Resonate 5 times in Main Story \"When the Mountain Feasts\""
   },
   Task_147907_Name2 = {
     Text = "Sevenfold Rite of the Guileless II"
   },
   Task_147908_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_147908_Desc2 = {
-    Text = "Complete Main Story \"When the Mountain Feasts\""
+    Text = "Clear Main Story \"When the Mountain Feasts\""
   },
   Task_147908_Name2 = {
     Text = "Repose at 8,840 Meters"
   },
-  Task_147909_Desc = {
-    Text = "Suggested Translation"
-  },
-  Task_147909_Name = {Text = "Target"},
-  Task_147910_Desc = {
-    Text = "Suggested Translation"
-  },
-  Task_147910_Name = {Text = "Target"},
   Task_148121_Desc = {
     Text = "Complete 15 Assignments"
   },
@@ -10120,10 +9844,10 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Log in for 1 day"
   },
   Task_148126_Desc = {
-    Text = "Complete any Season Quest in \"Taboo Quests\""
+    Text = "Complete any Seasonal Mission"
   },
   Task_148127_Desc = {
-    Text = "Complete any Season Quest in \"Taboo Quests\""
+    Text = "Complete any Seasonal Mission"
   },
   Task_148128_Desc = {
     Text = "Reach 100 Pts in D-Zone"
@@ -10138,7 +9862,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Use Support 3 times"
   },
   Task_148132_Desc = {
-    Text = "\"Refined Vitality Ion\" reaches 1000"
+    Text = "Refined Active Ion reaches 1,000"
   },
   Task_148133_Desc = {
     Text = "Use Support 3 times"
@@ -10147,32 +9871,782 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Play 300 cards"
   },
   Task_148135_Desc = {
-    Text = "\"Refined Vitality Ion\" reaches 1000"
+    Text = "Refined Active Ion reaches 1,000"
   },
   Task_148136_Desc = {
     Text = "Play 300 cards"
   },
-  Task_148489_Desc = {
-    Text = "Complete the Psyche Deepdive \"Five-Day Tales\""
+  Task_148901_Desc = {
+    Text = "With Ultra Awakeners, win once in \"Quest for the Grail\""
   },
-  Task_148489_Name = {
-    Text = "Triumph of the Displaced"
+  Task_148903_Desc = {
+    Text = "Clear \"The Final Radiance\" on Madness Difficulty"
   },
-  Task_148490_Desc = {
-    Text = "Complete the Psyche Deepdive \"Five-Day Tales\" on Hard difficulty"
+  Task_148904_Desc = {
+    Text = "Clear \"The Formless Knight\" on any difficulty"
   },
-  Task_148490_Name = {
-    Text = "Triumph of the Displaced · Hard"
+  Task_148905_Desc = {
+    Text = "Clear \"Edge of the Wastes\" on any difficulty"
   },
-  Task_149335_Desc = {
-    Text = "Slay the Dragon"
+  Task_148906_Desc = {
+    Text = "With Caro Awakeners, win once in \"Quest for the Grail\""
   },
-  Task_149335_Name = {Text = "Target"},
+  Task_148907_Desc = {
+    Text = "Clear \"The Unkept Promise\" on Madness Difficulty"
+  },
+  Task_148908_Desc = {
+    Text = "Clear \"The Formless Knight\" on Madness Difficulty"
+  },
+  Task_148909_Desc = {
+    Text = "Clear \"Lure of the Shadow\" on any difficulty"
+  },
+  Task_148910_Desc = {
+    Text = "Clear \"Edge of the Wastes\" on Madness Difficulty"
+  },
+  Task_148911_Desc = {
+    Text = "Clear \"Bones of War\" on any difficulty"
+  },
+  Task_148912_Desc = {
+    Text = "Clear \"The Perilous Seat\" on any difficulty"
+  },
+  Task_148913_Desc = {
+    Text = "Clear \"Bones of War\" on Madness Difficulty"
+  },
+  Task_148914_UnlockCondDesc = {
+    Text = "Please claim the previous gift pack."
+  },
+  Task_148915_Desc = {
+    Text = "Clear \"The Dark Tower\" on Madness Difficulty"
+  },
+  Task_148916_Desc = {
+    Text = "Ogier: Oathbound's Affinity reaches Level 10"
+  },
+  Task_148917_Desc = {
+    Text = "Clear \"The Dark Tower\" on any difficulty"
+  },
+  Task_148918_Desc = {
+    Text = "Clear \"Pilgrimage of Rancor\" on Madness Difficulty"
+  },
+  Task_148919_Desc = {
+    Text = "With Aequor Awakeners, win twice in \"Quest for the Grail\""
+  },
+  Task_148920_Desc = {
+    Text = "Clear \"Pilgrimage of Rancor\" on any difficulty"
+  },
+  Task_148921_Desc = {
+    Text = "Clear \"Edge of the Wastes\" on any difficulty"
+  },
+  Task_148922_Desc = {
+    Text = "Clear \"The Unkept Promise\" on any difficulty"
+  },
+  Task_148923_Desc = {
+    Text = "Quest for the Grail: Madness"
+  },
+  Task_148924_Desc = {
+    Text = "Obtain Ogier: Oathbound at Enlighten 2"
+  },
+  Task_148924_Name = {
+    Text = "Obtain Ogier: Oathbound at Enlighten 2"
+  },
+  Task_148924_UnlockCondDesc = {
+    Text = "Event@Awakener Ogier: Oathbound Enlighten Pack 2 Event"
+  },
+  Task_148926_Desc = {
+    Text = "Clear \"Lure of the Shadow\" on any difficulty"
+  },
+  Task_148927_Desc = {
+    Text = "Clear all tasks in \"Quest for the Grail: Clear\""
+  },
+  Task_148928_Desc = {
+    Text = "Quest for the Grail: Clear"
+  },
+  Task_148929_Desc = {
+    Text = "Clear \"Bones of War\" on any difficulty"
+  },
+  Task_148930_Desc = {
+    Text = "With Ultra Awakeners, win twice in \"Quest for the Grail\""
+  },
+  Task_148931_Desc = {
+    Text = "Clear \"The Perilous Seat\" on Madness Difficulty"
+  },
+  Task_148933_Desc = {
+    Text = "With Aequor Awakeners, win once in \"Quest for the Grail\""
+  },
+  Task_148934_Desc = {
+    Text = "Clear \"The Final Radiance\" on any difficulty"
+  },
+  Task_148935_Desc = {
+    Text = "Clear \"The Unkept Promise\" on any difficulty"
+  },
+  Task_148936_Desc = {
+    Text = "Clear \"The Final Radiance\" on any difficulty"
+  },
+  Task_148937_Desc = {
+    Text = "Clear \"The Perilous Seat\" on any difficulty"
+  },
+  Task_148938_Desc = {
+    Text = "With Chaos Awakeners, win once in \"Quest for the Grail\""
+  },
+  Task_148939_Desc = {
+    Text = "With Caro Awakeners, win twice in \"Quest for the Grail\""
+  },
+  Task_148940_UnlockCondDesc = {
+    Text = "Please claim the previous gift pack."
+  },
+  Task_148941_Desc = {
+    Text = "Clear \"Lure of the Shadow\" on Madness Difficulty"
+  },
+  Task_148942_Desc = {
+    Text = "Clear Psyche Deepdive \"The Pentameron\""
+  },
+  Task_148943_Desc = {
+    Text = "Quest for the Grail: Realm"
+  },
+  Task_148944_Desc = {
+    Text = "Clear \"The Dark Tower\" on any difficulty"
+  },
+  Task_148945_UnlockCondDesc = {
+    Text = "Please claim the previous gift pack."
+  },
+  Task_148946_Desc = {
+    Text = "Clear \"Pilgrimage of Rancor\" on any difficulty"
+  },
+  Task_148947_Desc = {
+    Text = "Obtain Ogier: Oathbound at Enlighten 6"
+  },
+  Task_148947_Name = {
+    Text = "Obtain Ogier: Oathbound at Enlighten 6"
+  },
+  Task_148947_UnlockCondDesc = {
+    Text = "Event@Awakener Ogier: Oathbound Enlighten Pack 2 Event"
+  },
+  Task_148948_Desc = {
+    Text = "With Chaos Awakeners, win twice in \"Quest for the Grail\""
+  },
+  Task_148949_UnlockCondDesc = {
+    Text = "Please claim the previous gift pack."
+  },
+  Task_148950_Desc = {
+    Text = "Clear \"The Formless Knight\" on any difficulty"
+  },
   Task_149989_Desc = {
     Text = "Clear Astral Reign 6-1"
   },
   Task_149990_Desc = {
-    Text = "Reach Personality Deepen 12 with Genesis Ogier"
+    Text = "Ogier: Oathbound reaches Psyche Surge 12"
+  },
+  Task_150430_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_150430_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_150431_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_150431_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_150432_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_150432_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_150433_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_150433_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_150434_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_150434_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_150435_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_150435_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_150436_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_150436_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_150437_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_150437_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_150438_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_150438_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_150439_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_150439_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_150525_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_150526_Desc = {
+    Text = "Clear with HP no lower than 60%"
+  },
+  Task_150612_Desc = {
+    Text = "Defeat the \"Worm of the Mountain\" within 15 turns while all of its treasures are broken."
+  },
+  Task_150612_Name = {
+    Text = "Seven-Star Alignment: Hidden"
+  },
+  Task_150931_Name = {
+    Text = "Reclear Ogier: Oathbound Subquest Normal 5"
+  },
+  Task_151264_Desc = {
+    Text = "Awaken 30 times"
+  },
+  Task_151265_Desc = {
+    Text = "Log in for 1 day"
+  },
+  Task_151266_Desc = {
+    Text = "Play 300 cards"
+  },
+  Task_151267_Desc = {
+    Text = "Awaken 30 times"
+  },
+  Task_151268_Desc = {
+    Text = "Use Support 3 times"
+  },
+  Task_151269_Desc = {
+    Text = "Complete 15 Assignments"
+  },
+  Task_151270_Desc = {
+    Text = "Reach 100 Pts in D-Zone"
+  },
+  Task_151271_Desc = {
+    Text = "Reach 100 Pts in D-Zone"
+  },
+  Task_151272_Desc = {
+    Text = "Use Support 3 times"
+  },
+  Task_151273_Desc = {
+    Text = "Complete any Seasonal Mission"
+  },
+  Task_151274_Desc = {
+    Text = "Refined Active Ion reaches 1,000"
+  },
+  Task_151275_Desc = {
+    Text = "Complete 15 Assignments"
+  },
+  Task_151276_Desc = {
+    Text = "Log in for 1 day"
+  },
+  Task_151277_Desc = {
+    Text = "Refined Active Ion reaches 1,000"
+  },
+  Task_151278_Desc = {
+    Text = "Complete any Seasonal Mission"
+  },
+  Task_151279_Desc = {
+    Text = "Play 300 cards"
+  },
+  Task_151306_Desc = {
+    Text = "Sneaky Witch O' Clock: Limited Exclusive"
+  },
+  Task_151307_Desc = {
+    Text = "Sneaky Witch O' Clock VII"
+  },
+  Task_151308_Desc = {
+    Text = "Sneaky Witch O' Clock II"
+  },
+  Task_151309_Desc = {
+    Text = "Sneaky Witch O' Clock III"
+  },
+  Task_151311_Desc = {
+    Text = "Sneaky Witch O' Clock I"
+  },
+  Task_151313_Desc = {
+    Text = "Sneaky Witch O' Clock VI"
+  },
+  Task_151315_Desc = {
+    Text = "Sneaky Witch O' Clock V"
+  },
+  Task_151318_Desc = {
+    Text = "Sneaky Witch O' Clock IV"
+  },
+  Task_151321_Desc = {
+    Text = "Sneaky Witch O' Clock: Free"
+  },
+  Task_151358_Desc = {
+    Text = "Win the Final Battle within 10 turns"
+  },
+  Task_151469_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_151469_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_151470_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_151470_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_151471_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_151471_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_151472_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_151472_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_151473_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_151473_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_151474_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_151474_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_151475_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_151475_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_151476_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_151476_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_151477_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_151477_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_151478_Desc = {
+    Text = "Clear without using Emergency Gnosis"
+  },
+  Task_151478_Name = {
+    Text = "Perfect Pass"
+  },
+  Task_151857_Desc = {
+    Text = "Clear \"Dawn Has Come\" on any difficulty"
+  },
+  Task_151858_Desc = {
+    Text = "Clear \"The Killers\" on any difficulty"
+  },
+  Task_151859_Desc = {
+    Text = "Clear all tasks in \"Murder Mystery Night\""
+  },
+  Task_151860_Desc = {
+    Text = "Clear \"The Seer\" on any difficulty"
+  },
+  Task_151861_Desc = {
+    Text = "Clear \"The Knight\" on any difficulty"
+  },
+  Task_151862_Desc = {
+    Text = "Murder Mystery Night: Clear"
+  },
+  Task_151863_Desc = {
+    Text = "With Caro Awakeners, win 1 times in \"Murder Mystery Night\""
+  },
+  Task_151864_Desc = {
+    Text = "Obtain Vivian at Enlighten 6"
+  },
+  Task_151864_Name = {
+    Text = "Obtain Vivian at Enlighten 6"
+  },
+  Task_151864_UnlockCondDesc = {
+    Text = "Event@Awakener Vivian Enlighten Pack 2 Event"
+  },
+  Task_151865_Desc = {
+    Text = "With Ultra Awakeners, win 1 times in \"Murder Mystery Night\""
+  },
+  Task_151866_Desc = {
+    Text = "Clear \"The Witch\" on any difficulty"
+  },
+  Task_151867_Desc = {
+    Text = "Clear \"The Seer\" on any difficulty"
+  },
+  Task_151868_Desc = {
+    Text = "Clear \"Dawn Has Come\" on Madness Difficulty"
+  },
+  Task_151869_Desc = {
+    Text = "Clear \"The Knight\" on Madness Difficulty"
+  },
+  Task_151870_Desc = {
+    Text = "Clear \"The Witch\" on Madness Difficulty"
+  },
+  Task_151872_Desc = {
+    Text = "With Caro Awakeners, win 2 times in \"Murder Mystery Night\""
+  },
+  Task_151874_Desc = {
+    Text = "Murder Mystery Night: Realm"
+  },
+  Task_151875_Desc = {
+    Text = "Clear Psyche Deepdive \"The Diaries of a Princess\""
+  },
+  Task_151876_Desc = {
+    Text = "With Chaos Awakeners, win 1 times in \"Murder Mystery Night\""
+  },
+  Task_151877_Desc = {
+    Text = "Clear \"The Hunter\" on any difficulty"
+  },
+  Task_151878_Desc = {
+    Text = "Clear \"Night Falls, Eyes Closed\" on Madness Difficulty"
+  },
+  Task_151879_Desc = {
+    Text = "Clear \"The Hunter\" on any difficulty"
+  },
+  Task_151880_Desc = {
+    Text = "Clear \"The Seer\" on Madness Difficulty"
+  },
+  Task_151881_Desc = {
+    Text = "Obtain Vivian at Enlighten 2"
+  },
+  Task_151881_Name = {
+    Text = "Obtain Vivian at Enlighten 2"
+  },
+  Task_151881_UnlockCondDesc = {
+    Text = "Event@Awakener Vivian Enlighten Pack 2 Event"
+  },
+  Task_151882_Desc = {
+    Text = "With Aequor Awakeners, win 2 times in \"Murder Mystery Night\""
+  },
+  Task_151883_UnlockCondDesc = {
+    Text = "Please claim the previous gift pack."
+  },
+  Task_151884_UnlockCondDesc = {
+    Text = "Please claim the previous gift pack."
+  },
+  Task_151885_Desc = {
+    Text = "Clear \"The Killers\" on Madness Difficulty"
+  },
+  Task_151886_Desc = {
+    Text = "Clear \"Night Falls, Eyes Closed\" on any difficulty"
+  },
+  Task_151887_Desc = {
+    Text = "Clear \"Night Falls, Eyes Closed\" on any difficulty"
+  },
+  Task_151889_UnlockCondDesc = {
+    Text = "Please claim the previous gift pack."
+  },
+  Task_151890_Desc = {
+    Text = "Clear \"The Knight\" on any difficulty"
+  },
+  Task_151891_Desc = {
+    Text = "With Chaos Awakeners, win 2 times in \"Murder Mystery Night\""
+  },
+  Task_151892_Desc = {
+    Text = "With Ultra Awakeners, win 2 times in \"Murder Mystery Night\""
+  },
+  Task_151893_Desc = {
+    Text = "Clear \"The Killers\" on any difficulty"
+  },
+  Task_151894_Desc = {
+    Text = "Clear \"Dawn Has Come\" on any difficulty"
+  },
+  Task_151895_Desc = {
+    Text = "Clear \"The Hunter\" on Madness Difficulty"
+  },
+  Task_151896_Desc = {
+    Text = "With Aequor Awakeners, win 1 times in \"Murder Mystery Night\""
+  },
+  Task_151897_Desc = {
+    Text = "Murder Mystery Night: Madness"
+  },
+  Task_151898_Desc = {
+    Text = "Clear \"The Witch\" on any difficulty"
+  },
+  Task_151899_UnlockCondDesc = {
+    Text = "Please claim the previous gift pack."
+  },
+  Task_151900_Desc = {
+    Text = "Vivian's Affinity reaches Level 10"
+  },
+  Task_151901_Desc = {
+    Text = "Vivian reaches Psyche Surge 12"
+  },
+  Task_152047_Desc = {
+    Text = "Slay the Dragon"
+  },
+  Task_152047_Name = {Text = "Target"},
+  Task_152048_Desc = {
+    Text = "Clear Psyche Deepdive \"The Pentameron\""
+  },
+  Task_152048_Name = {
+    Text = "The Exile's Return"
+  },
+  Task_152049_Desc = {
+    Text = "Clear Psyche Deepdive \"The Pentameron\": Hard"
+  },
+  Task_152049_Name = {
+    Text = "The Exile's Return: Hard"
+  },
+  Task_152382_Desc = {
+    Text = "Temporary Text · Free"
+  },
+  Task_152383_Desc = {
+    Text = "Temporary Text III"
+  },
+  Task_152384_Desc = {
+    Text = "Temporary Text VII"
+  },
+  Task_152385_Desc = {
+    Text = "Temporary Text II"
+  },
+  Task_152386_Desc = {
+    Text = "Temporary Text I"
+  },
+  Task_152387_Desc = {
+    Text = "Temporary Text V"
+  },
+  Task_152388_Desc = {
+    Text = "Temporary Text VI"
+  },
+  Task_152389_Desc = {
+    Text = "Temporary Text · Limited-Time Exclusive"
+  },
+  Task_152390_Desc = {
+    Text = "Temporary Text IV"
+  },
+  Task_152741_Desc = {
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
+  },
+  Task_152742_Desc = {
+    Text = "Win once with any Caro Awakener in \"Temporary Text\""
+  },
+  Task_152743_Desc = {
+    Text = "Win twice with any Aequor Awakener in \"Temporary Text\""
+  },
+  Task_152744_Desc = {
+    Text = "Win twice with any Caro Awakener in \"Temporary Text\""
+  },
+  Task_152745_Desc = {
+    Text = "Win once with any Ultra Awakener in \"Temporary Text\""
+  },
+  Task_152746_Desc = {
+    Text = "Win twice with any Chaos Awakener in \"Temporary Text\""
+  },
+  Task_152747_Desc = {
+    Text = "Win once with any Chaos Awakener in \"Temporary Text\""
+  },
+  Task_152748_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_152749_Desc = {
+    Text = "Complete all achievements of \"Temporary Text · Clear\""
+  },
+  Task_152750_Desc = {
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
+  },
+  Task_152751_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_152752_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_152753_Desc = {
+    Text = "Win twice with any Ultra Awakener in \"Temporary Text\""
+  },
+  Task_152754_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_152755_Desc = {
+    Text = "Win once with any Aequor Awakener in \"Temporary Text\""
+  },
+  Task_152910_Desc = {
+    Text = "Link your Discord account in \"Alumni - Community\""
+  },
+  Task_152954_Desc = {
+    Text = "Log in for 1 day"
+  },
+  Task_152955_Desc = {
+    Text = "Complete any Seasonal Mission"
+  },
+  Task_152956_Desc = {
+    Text = "Refined Active Ion reaches 1,000"
+  },
+  Task_152957_Desc = {
+    Text = "Complete 15 Assignments"
+  },
+  Task_152958_Desc = {
+    Text = "Complete any Seasonal Mission"
+  },
+  Task_152959_Desc = {
+    Text = "Awaken 30 times"
+  },
+  Task_152960_Desc = {
+    Text = "Reach 100 Pts in D-Zone"
+  },
+  Task_152961_Desc = {
+    Text = "Log in for 1 day"
+  },
+  Task_152962_Desc = {
+    Text = "Play 300 cards"
+  },
+  Task_152963_Desc = {
+    Text = "Awaken 30 times"
+  },
+  Task_152964_Desc = {
+    Text = "Play 300 cards"
+  },
+  Task_152965_Desc = {
+    Text = "Use Support 3 times"
+  },
+  Task_152966_Desc = {
+    Text = "Refined Active Ion reaches 1,000"
+  },
+  Task_152967_Desc = {
+    Text = "Use Support 3 times"
+  },
+  Task_152968_Desc = {
+    Text = "Reach 100 Pts in D-Zone"
+  },
+  Task_152969_Desc = {
+    Text = "Complete 15 Assignments"
+  },
+  Task_153844_Desc = {
+    Text = "Enlighten 2 upon obtaining Tulu: Godking"
+  },
+  Task_153844_Name = {
+    Text = "Enlighten 2 upon obtaining Tulu: Godking"
+  },
+  Task_153844_UnlockCondDesc = {
+    Text = "Event@Awakener Tulu: Godking Enlighten Bundle 2 Event"
+  },
+  Task_153845_UnlockCondDesc = {
+    Text = "Please claim the previous gift pack."
+  },
+  Task_153846_UnlockCondDesc = {
+    Text = "Please claim the previous gift pack."
+  },
+  Task_153847_Desc = {
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
+  },
+  Task_153848_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_153849_Desc = {
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
+  },
+  Task_153850_UnlockCondDesc = {
+    Text = "Please claim the previous gift pack."
+  },
+  Task_153851_Desc = {
+    Text = "Win twice with any Aequor Awakener in \"Temporary Text\""
+  },
+  Task_153852_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_153853_Desc = {
+    Text = "Win once with any Caro Awakener in \"Temporary Text\""
+  },
+  Task_153854_Desc = {
+    Text = "Win twice with any Chaos Awakener in \"Temporary Text\""
+  },
+  Task_153855_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_153856_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_153857_Desc = {
+    Text = "Tulu: Godking reaches Psyche Surge 12"
+  },
+  Task_153858_Desc = {
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
+  },
+  Task_153859_Desc = {
+    Text = "Win once with any Chaos Awakener in \"Temporary Text\""
+  },
+  Task_153860_Desc = {
+    Text = "Win once with any Aequor Awakener in \"Temporary Text\""
+  },
+  Task_153861_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_153862_Desc = {
+    Text = "Win twice with any Caro Awakener in \"Temporary Text\""
+  },
+  Task_153863_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_153864_Desc = {
+    Text = "Complete all achievements of \"Temporary Text · Clear\""
+  },
+  Task_153865_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_153866_Desc = {
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
+  },
+  Task_153867_Desc = {
+    Text = "Tulu: Godking's Affinity reaches Level 10"
+  },
+  Task_153868_Desc = {
+    Text = "Temporary Text: Madness"
+  },
+  Task_153869_Desc = {
+    Text = "Temporary Text·Realm"
+  },
+  Task_153870_Desc = {
+    Text = "Enlighten 6 upon obtaining Tulu: Godking"
+  },
+  Task_153870_Name = {
+    Text = "Enlighten 6 upon obtaining Tulu: Godking"
+  },
+  Task_153870_UnlockCondDesc = {
+    Text = "Event@Awakener Tulu: Godking Enlighten Bundle 2 Event"
+  },
+  Task_153871_Desc = {
+    Text = "Win once with any Ultra Awakener in \"Temporary Text\""
+  },
+  Task_153872_Desc = {
+    Text = "Win twice with any Ultra Awakener in \"Temporary Text\""
+  },
+  Task_153873_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_153874_Desc = {
+    Text = "Temporary Text: Clear"
+  },
+  Task_153875_Desc = {
+    Text = "Complete the \"Temporary Text\" on Madness difficulty"
+  },
+  Task_153877_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_153878_Desc = {
+    Text = "Complete \"Temporary Text\" at any difficulty"
+  },
+  Task_153880_UnlockCondDesc = {
+    Text = "Please claim the previous gift pack."
+  },
+  Task_153964_Desc = {
+    Text = "Clear Psyche Deepdive \"Princess Diary\""
+  },
+  Task_153964_Name = {
+    Text = "The Worst Hat in the World"
   },
   Task_19734_Desc = {
     Text = "Clear Ultra Journey Fissure VI"
@@ -10247,13 +10721,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_20991_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_20991_Name = {
     Text = "Perfect Pass"
   },
   Task_20992_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_20992_Name = {
     Text = "Perfect Pass"
@@ -10265,13 +10739,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Deadly Magic"
   },
   Task_20994_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_20994_Name = {
     Text = "Perfect Pass"
   },
   Task_20995_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_20995_Name = {
     Text = "Perfect Pass"
@@ -10293,7 +10767,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_20998_Name = {Text = "Draw!"},
   Task_20999_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_20999_Name = {
     Text = "Perfect Pass"
@@ -10305,7 +10779,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21001_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21001_Name = {
     Text = "Perfect Pass"
@@ -10383,7 +10857,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_21014_Name = {Text = "Ironclad"},
   Task_21015_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21015_Name = {
     Text = "Perfect Pass"
@@ -10395,7 +10869,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Elegant and Precise"
   },
   Task_21017_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21017_Name = {
     Text = "Perfect Pass"
@@ -10413,7 +10887,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Elegant and Precise"
   },
   Task_21020_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21020_Name = {
     Text = "Perfect Pass"
@@ -10425,7 +10899,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21022_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21022_Name = {
     Text = "Perfect Pass"
@@ -10437,7 +10911,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Power Saver"
   },
   Task_21024_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21024_Name = {
     Text = "Perfect Pass"
@@ -10449,7 +10923,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Deadly Magic"
   },
   Task_21026_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21026_Name = {
     Text = "Perfect Pass"
@@ -10471,7 +10945,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_21029_Name = {Text = "My Turn!"},
   Task_21030_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21030_Name = {
     Text = "Perfect Pass"
@@ -10483,13 +10957,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Full Strike"
   },
   Task_21033_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21033_Name = {
     Text = "Perfect Pass"
   },
   Task_21034_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21034_Name = {
     Text = "Perfect Pass"
@@ -10501,7 +10975,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21036_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21036_Name = {
     Text = "Perfect Pass"
@@ -10567,7 +11041,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Deadly Magic"
   },
   Task_21048_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21048_Name = {
     Text = "Perfect Pass"
@@ -10591,7 +11065,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Secret Stash"
   },
   Task_21052_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21052_Name = {
     Text = "Perfect Pass"
@@ -10651,7 +11125,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21063_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21063_Name = {
     Text = "Perfect Pass"
@@ -10713,7 +11187,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Power Saver"
   },
   Task_21074_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21074_Name = {
     Text = "Perfect Pass"
@@ -10733,19 +11207,19 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_21077_Name = {Text = "My Turn!"},
   Task_21078_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21078_Name = {
     Text = "Perfect Pass"
   },
   Task_21079_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21079_Name = {
     Text = "Perfect Pass"
   },
   Task_21080_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21080_Name = {
     Text = "Perfect Pass"
@@ -10769,13 +11243,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21084_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21084_Name = {
     Text = "Perfect Pass"
   },
   Task_21085_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21085_Name = {
     Text = "Perfect Pass"
@@ -10799,7 +11273,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21089_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21089_Name = {
     Text = "Perfect Pass"
@@ -10903,7 +11377,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_21106_Name = {Text = "Draw!"},
   Task_21107_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21107_Name = {
     Text = "Perfect Pass"
@@ -10933,7 +11407,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Root And Stem"
   },
   Task_21113_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21113_Name = {
     Text = "Perfect Pass"
@@ -10957,7 +11431,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Elegant and Precise"
   },
   Task_21117_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21117_Name = {
     Text = "Perfect Pass"
@@ -10999,13 +11473,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21124_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21124_Name = {
     Text = "Perfect Pass"
   },
   Task_21125_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21125_Name = {
     Text = "Perfect Pass"
@@ -11023,7 +11497,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21128_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21128_Name = {
     Text = "Perfect Pass"
@@ -11035,7 +11509,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Power Saver"
   },
   Task_21130_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21130_Name = {
     Text = "Perfect Pass"
@@ -11057,7 +11531,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_21133_Name = {Text = "Draw!"},
   Task_21134_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21134_Name = {
     Text = "Perfect Pass"
@@ -11203,7 +11677,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_21160_Name = {Text = "Draw!"},
   Task_21161_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21161_Name = {
     Text = "Perfect Pass"
@@ -11229,7 +11703,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_21165_Name = {Text = "My Turn!"},
   Task_21166_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21166_Name = {
     Text = "Perfect Pass"
@@ -11297,19 +11771,19 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Power Saver"
   },
   Task_21179_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21179_Name = {
     Text = "Perfect Pass"
   },
   Task_21180_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21180_Name = {
     Text = "Perfect Pass"
   },
   Task_21181_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21181_Name = {
     Text = "Perfect Pass"
@@ -11427,19 +11901,19 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Power Saver"
   },
   Task_21201_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21201_Name = {
     Text = "Perfect Pass"
   },
   Task_21202_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21202_Name = {
     Text = "Perfect Pass"
   },
   Task_21203_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21203_Name = {
     Text = "Perfect Pass"
@@ -11483,7 +11957,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_21210_Name = {Text = "My Turn!"},
   Task_21211_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21211_Name = {
     Text = "Perfect Pass"
@@ -11549,13 +12023,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Secret Stash"
   },
   Task_21223_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21223_Name = {
     Text = "Perfect Pass"
   },
   Task_21224_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21224_Name = {
     Text = "Perfect Pass"
@@ -11577,7 +12051,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_21227_Name = {Text = "Soul Mark"},
   Task_21228_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21228_Name = {
     Text = "Perfect Pass"
@@ -11607,13 +12081,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "The Unkindled"
   },
   Task_21233_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21233_Name = {
     Text = "Perfect Pass"
   },
   Task_21234_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21234_Name = {
     Text = "Perfect Pass"
@@ -11635,7 +12109,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21238_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21238_Name = {
     Text = "Perfect Pass"
@@ -11647,13 +12121,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Deadly Magic"
   },
   Task_21240_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21240_Name = {
     Text = "Perfect Pass"
   },
   Task_21241_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21241_Name = {
     Text = "Perfect Pass"
@@ -11765,13 +12239,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_21259_Name = {Text = "My Turn!"},
   Task_21260_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21260_Name = {
     Text = "Perfect Pass"
   },
   Task_21261_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21261_Name = {
     Text = "Perfect Pass"
@@ -11781,7 +12255,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_21262_Name = {Text = "Soul Mark"},
   Task_21263_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21263_Name = {
     Text = "Perfect Pass"
@@ -11799,13 +12273,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21266_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21266_Name = {
     Text = "Perfect Pass"
   },
   Task_21267_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21267_Name = {
     Text = "Perfect Pass"
@@ -11817,7 +12291,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Infinite Embrace"
   },
   Task_21269_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21269_Name = {
     Text = "Perfect Pass"
@@ -11847,7 +12321,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21274_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21274_Name = {
     Text = "Perfect Pass"
@@ -11859,7 +12333,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21276_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21276_Name = {
     Text = "Perfect Pass"
@@ -11871,13 +12345,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Quick Resolution"
   },
   Task_21278_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21278_Name = {
     Text = "Perfect Pass"
   },
   Task_21279_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21279_Name = {
     Text = "Perfect Pass"
@@ -11895,67 +12369,67 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Power Saver"
   },
   Task_21282_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21282_Name = {
     Text = "Perfect Pass"
   },
   Task_21283_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21283_Name = {
     Text = "Perfect Pass"
   },
   Task_21284_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21284_Name = {
     Text = "Perfect Pass"
   },
   Task_21285_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21285_Name = {
     Text = "Perfect Pass"
   },
   Task_21286_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21286_Name = {
     Text = "Perfect Pass"
   },
   Task_21287_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21287_Name = {
     Text = "Perfect Pass"
   },
   Task_21288_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21288_Name = {
     Text = "Perfect Pass"
   },
   Task_21289_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21289_Name = {
     Text = "Perfect Pass"
   },
   Task_21290_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21290_Name = {
     Text = "Perfect Pass"
   },
   Task_21291_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21291_Name = {
     Text = "Perfect Pass"
   },
   Task_21292_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21292_Name = {
     Text = "Perfect Pass"
@@ -12003,7 +12477,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_21300_Name = {Text = "Squeak"},
   Task_21301_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_21301_Name = {
     Text = "Perfect Pass"
@@ -12054,7 +12528,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Reach Keeper Level 40"
   },
   Task_21915_Desc = {
-    Text = "Clear Main Story Chapter 1"
+    Text = "Clear Faded Legacy Chapter 1"
   },
   Task_21916_Desc = {
     Text = "Reach Keeper Level 30"
@@ -12155,52 +12629,52 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Warped Vision III"
   },
   Task_22387_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_22387_Desc2 = {
-    Text = "Complete Investigation Event \"Eye of the Storm\""
+    Text = "Clear Main Story \"Eye of the Storm\""
   },
   Task_22387_Name2 = {
     Text = "The Lost Triangle"
   },
   Task_22388_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"@1@2\""
+    Text = "Resonate 3 times in Main Story \"@1@2\""
   },
   Task_22388_Desc2 = {
-    Text = "In the investigation event \"Eye of the Storm,\" resonate 3 times"
+    Text = "Resonate 3 times in Main Story \"Eye of the Storm\""
   },
   Task_22388_Name2 = {
     Text = "Echo of Despair"
   },
   Task_22389_Desc = {
-    Text = "Complete Investigation Event \"Eye of the Storm\"Hard Difficulty"
+    Text = "Clear Main Story \"Eye of the Storm\": Hard"
   },
   Task_22389_Name = {
     Text = "The Lost Triangle: Hard"
   },
   Task_22390_Desc = {
-    Text = "Resonate 7 times in Investigation Event \"@1@2\""
+    Text = "Resonate 7 times in Main Story \"@1@2\""
   },
   Task_22390_Desc2 = {
-    Text = "In the investigation event \"Eye of the Storm,\" resonate 7 times"
+    Text = "Resonate 7 times in Main Story \"Eye of the Storm\""
   },
   Task_22390_Name2 = {
     Text = "Echo of Despair III"
   },
   Task_22391_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"@1@2\""
+    Text = "Resonate 6 times in Main Story \"@1@2\""
   },
   Task_22391_Desc2 = {
-    Text = "In the investigation event \"Eye of the Storm,\" achieve resonance 6 times"
+    Text = "Resonate 6 times in Main Story \"Eye of the Storm\""
   },
   Task_22391_Name2 = {
     Text = "Echo of Despair II"
   },
   Task_22392_Desc = {
-    Text = "Resonate 10 times in Investigation Event \"@1@2\""
+    Text = "Resonate 10 times in Main Story \"@1@2\""
   },
   Task_22392_Desc2 = {
-    Text = "Resonate 10 times in the investigation event \"Eye of the Storm\""
+    Text = "Resonate 10 times in Main Story \"Eye of the Storm\""
   },
   Task_22392_Name2 = {
     Text = "Echo of Despair IV"
@@ -12385,37 +12859,37 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "So Many Relics <size=20><color=#747474>Get 8 Relics</color></size>"
   },
   Task_23885_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_23886_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_23887_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_23888_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_23889_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_23890_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_23891_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_23892_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_23893_Desc = {
-    Text = "Clear Psyche Deepdive \"Pale Descendant\" on Normal Mode"
+    Text = "Clear Psyche Deepdive \"Pale Descendant\": Normal"
   },
   Task_23893_Name = {
     Text = "Clear Reward"
   },
   Task_23894_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_23895_Desc = {
     Text = "Complete the Special Ops \"Phantom of the Rainy Town\" on Normal Mode"
@@ -12424,7 +12898,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Clear Reward"
   },
   Task_23896_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_24139_Desc = {
     Text = "Carry at least 5 Relics upon clearing"
@@ -12771,37 +13245,37 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Clear Reward"
   },
   Task_25014_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_25015_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_25016_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_25017_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_25018_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_25019_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_25020_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_25021_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_25022_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_25023_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_25024_Desc = {
-    Text = "Clear Psyche Deepdive \"One Step Away\" on Normal Mode"
+    Text = "Clear Psyche Deepdive \"One Step Away\": Normal"
   },
   Task_25024_Name = {
     Text = "Clear Reward"
@@ -12828,28 +13302,28 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Special Ops"
   },
   Task_34737_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_34740_Desc = {
     Text = "Plotted Mystery: Aequor"
   },
   Task_34741_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_34742_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_34743_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_34744_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_34745_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_34746_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_34748_Desc = {
     Text = "Plotted Mystery: Caro"
@@ -12896,53 +13370,51 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   Task_35262_Desc = {
     Text = "Complete all Realm tasks in \"Plotted Mystery\""
   },
-  Task_35263_Desc = {
-    Text = "Final Chapter"
-  },
+  Task_35263_Desc = {Text = "Finale"},
   Task_35808_Desc = {
     Text = "Consume 5 million Rose Scrip"
   },
   Task_35808_Name = {
-    Text = "Spend Money Like Water"
+    Text = "Spendthrift"
   },
   Task_36141_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"@1@2\""
+    Text = "Resonate 6 times in Main Story \"@1@2\""
   },
   Task_36141_Desc2 = {
-    Text = "Resonate 6 times in the investigation event \"Twisted Stars\""
+    Text = "Resonate 6 times in Main Story \"Twisted Stars\""
   },
   Task_36141_Name2 = {
     Text = "Echo of Desire II"
   },
   Task_36142_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_36142_Desc2 = {
-    Text = "Complete the Investigation Event \"Twisted Stars\""
+    Text = "Clear Main Story \"Twisted Stars\""
   },
   Task_36142_Name2 = {
     Text = "Denying the Call"
   },
   Task_36143_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"@1@2\""
+    Text = "Resonate 3 times in Main Story \"@1@2\""
   },
   Task_36143_Desc2 = {
-    Text = "Resonate 3 times in the investigation event \"Twisted Stars\""
+    Text = "Resonate 3 times in Main Story \"Twisted Stars\""
   },
   Task_36143_Name2 = {
     Text = "Echo of Desire"
   },
   Task_36144_Desc = {
-    Text = "Complete the Investigation Event \"Twisted Stars\" on hard difficulty"
+    Text = "Clear Main Story \"Twisted Stars\": Hard"
   },
   Task_36144_Name = {
     Text = "Denying the Call: Hard"
   },
   Task_36145_Desc = {
-    Text = "Resonate 8 times in Investigation Event \"@1@2\""
+    Text = "Resonate 8 times in Main Story \"@1@2\""
   },
   Task_36145_Desc2 = {
-    Text = "Resonate 8 times in the investigation event \"Twisted Stars\""
+    Text = "Resonate 8 times in Main Story \"Twisted Stars\""
   },
   Task_36145_Name2 = {
     Text = "Echo of Desire III"
@@ -12976,7 +13448,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_36161_Name = {Text = "Target"},
   Task_36162_Desc = {
-    Text = "Repel enemies"
+    Text = "Defeat enemies"
   },
   Task_36162_Name = {Text = "Target"},
   Task_36163_Desc = {
@@ -13025,13 +13497,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_36624_Name = {Text = "Target"},
   Task_36842_Desc = {
-    Text = "Clear Psyche Deepdive \"Eadem Omnia\" on Normal Mode"
+    Text = "Clear Psyche Deepdive \"Eadem Omnia\": Normal"
   },
   Task_36842_Name = {
     Text = "Clear Reward"
   },
   Task_36864_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_36872_Desc = {
     Text = "-30% score per Emergency Gnosis"
@@ -13133,13 +13605,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "With Caro Awakeners, win 3 times in \"City in the Lake\""
   },
   Task_38838_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_38839_Desc = {
     Text = "City in the Lake: Ultra"
   },
   Task_38840_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_39279_Desc = {
     Text = "-20% pts per Emergency Gnosis (Times used: {s1})"
@@ -13224,16 +13696,16 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_41334_Name = {Text = "Target"},
   Task_41367_Desc = {
-    Text = "Clear Main Story Chapter 3"
+    Text = "Clear Faded Legacy Chapter 3"
   },
   Task_41368_Desc = {
-    Text = "Clear Main Story Chapter 5"
+    Text = "Clear Faded Legacy Chapter 5"
   },
   Task_41369_Desc = {
-    Text = "Clear Main Story Chapter 4"
+    Text = "Clear Faded Legacy Chapter 4"
   },
   Task_41370_Desc = {
-    Text = "Clear Main Story Chapter 2"
+    Text = "Clear Faded Legacy Chapter 2"
   },
   Task_41371_Desc = {
     Text = "Reach 325 Training Points"
@@ -13276,28 +13748,28 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
   },
   Task_43514_Name = {Text = "Target"},
   Task_43561_Desc = {
-    Text = "Clear Main Story Chapter 6 \"Twisted Stars\""
+    Text = "Clear Faded Legacy Chapter 6 \"Twisted Stars\""
   },
   Task_43562_Desc = {
-    Text = "Clear Main Story Chapter 5 \"Eye of the Storm\""
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\""
   },
   Task_43563_Desc = {
-    Text = "Clear Main Story Chapter 3 \"Beware of Hounds\""
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\""
   },
   Task_43564_Desc = {
-    Text = "Clear Main Story Chapter 6 \"Twisted Stars\": Hard"
+    Text = "Clear Faded Legacy Chapter 6 \"Twisted Stars\": Hard"
   },
   Task_43565_Desc = {
-    Text = "Clear Main Story Chapter 4 \"Where Silence Reigns\": Hard"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\": Hard"
   },
   Task_43566_Desc = {
-    Text = "Clear Main Story Chapter 3 \"Beware of Hounds\": Hard"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\": Hard"
   },
   Task_43567_Desc = {
-    Text = "Clear Main Story Chapter 5 \"Eye of the Storm\": Hard"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\": Hard"
   },
   Task_43568_Desc = {
-    Text = "Clear Main Story Chapter 4 \"Where Silence Reigns\""
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\""
   },
   Task_43822_Desc = {
     Text = "Own 1 Lv. 80 Awakener"
@@ -13348,7 +13820,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Poison of Reality I"
   },
   Task_43832_Desc = {
-    Text = "Clear Psyche Deepdive \"The Knight's Wish\""
+    Text = "Clear Psyche Deepdive \"A Knight's Wish\""
   },
   Task_43832_Name = {
     Text = "1001 Nights"
@@ -13360,37 +13832,37 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Nothing New Under the Moon"
   },
   Task_43834_Desc = {
-    Text = "Complete the special record \"Ode to the Rose\" on hard difficulty"
+    Text = "Complete Special Ops: \"Tribute to the Rose\": Hard"
   },
   Task_43834_Name = {
     Text = "Red Roses Never Stay Silent: Hard"
   },
   Task_43835_Desc = {
-    Text = "Complete the special record \"Magic of Stories\"on hard difficulty"
+    Text = "Complete Special Ops: \"The Magic of Stories\": Hard"
   },
   Task_43835_Name = {
     Text = "Simple Childhood: Hard"
   },
   Task_43836_Desc = {
-    Text = "Complete the special record \"Magic of Stories\""
+    Text = "Clear Special Ops: \"The Magic of Stories\""
   },
   Task_43836_Name = {
     Text = "An Ordinary Childhood"
   },
   Task_43837_Desc = {
-    Text = "Complete the special record \"Rain Town's Shadow\"on hard difficulty"
+    Text = "Complete Special Ops: \"Phantom of the Rainy Town\": Hard"
   },
   Task_43837_Name = {
     Text = "The Witch of the Ages: Hard"
   },
   Task_43838_Desc = {
-    Text = "Complete the special record \"Shadow of Rain Town\""
+    Text = "Clear Special Ops: \"Phantom of the Rainy Town\""
   },
   Task_43838_Name = {
     Text = "Witch of an Era"
   },
   Task_43839_Desc = {
-    Text = "Complete the special record \"Tribute to the Rose\""
+    Text = "Clear Special Ops: \"Tribute to the Rose\""
   },
   Task_43839_Name = {
     Text = "Red Roses Never Fall Silent"
@@ -13408,7 +13880,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Worldly Possessions"
   },
   Task_43844_Desc = {
-    Text = "Wheel of Destiny stacked 700 times"
+    Text = "Ascend Wheels of Destiny 700 times"
   },
   Task_43844_Name = {
     Text = "Quantum Entangled Future I"
@@ -13486,37 +13958,37 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "My Precious Wings"
   },
   Task_43873_Desc = {
-    Text = "Wheel of Destiny stacked 600 times"
+    Text = "Ascend Wheels of Destiny 600 times"
   },
   Task_43873_Name = {
     Text = "Intertwined Fates VI"
   },
   Task_43874_Desc = {
-    Text = "Wheel of Destiny stacked 500 times"
+    Text = "Ascend Wheels of Destiny 500 times"
   },
   Task_43874_Name = {
     Text = "Intertwined Fates V"
   },
   Task_43875_Desc = {
-    Text = "Wheel of Destiny stacked 400 times"
+    Text = "Ascend Wheels of Destiny 400 times"
   },
   Task_43875_Name = {
     Text = "Intertwined Fates IV"
   },
   Task_43876_Desc = {
-    Text = "Wheel of Destiny stacked 300 times"
+    Text = "Ascend Wheels of Destiny 300 times"
   },
   Task_43876_Name = {
     Text = "Intertwined Fates III"
   },
   Task_43877_Desc = {
-    Text = "Wheel of Destiny stacked 200 times"
+    Text = "Ascend Wheels of Destiny 200 times"
   },
   Task_43877_Name = {
     Text = "Intertwined Fates II"
   },
   Task_43878_Desc = {
-    Text = "Wheel of Destiny stacked 100 times"
+    Text = "Ascend Wheels of Destiny 100 times"
   },
   Task_43878_Name = {
     Text = "Intertwined Fates I"
@@ -13564,7 +14036,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "The Invisible City"
   },
   Task_43887_Desc = {
-    Text = "Clear Psyche Deepdive \"The Knight's Wish\" Hard"
+    Text = "Clear Psyche Deepdive \"A Knight's Wish\": Hard"
   },
   Task_43887_Name = {
     Text = "One Thousand and One Nights: Hard"
@@ -14021,24 +14493,24 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Sacrosanct Path: Flourish"
   },
   Task_44264_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_44567_Desc = {Text = "Stop Sofia"},
   Task_44567_Name = {Text = "Target"},
   Task_45665_Desc = {
-    Text = "Clear Psyche Deepdive \"The Fall of A Giant\" on Normal Mode"
+    Text = "Clear Psyche Deepdive \"The Fall of A Giant\": Normal"
   },
   Task_45665_Name = {
     Text = "Clear Reward"
   },
   Task_45666_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_46575_Desc = {
     Text = "With Ultra Awakeners, clear \"Fading Recall\" on any difficulty"
   },
   Task_46576_Desc = {
-    Text = "Clear \"Mirror's Gaze\" on any difficulty"
+    Text = "Clear \"Mirror\" on any difficulty"
   },
   Task_46577_Desc = {
     Text = "With Caro Awakeners, clear \"Crawler's Psyche\" on any difficulty"
@@ -14062,7 +14534,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "With Chaos Awakeners, clear \"Memory's Curve\" on any difficulty"
   },
   Task_46584_Desc = {
-    Text = "With Chaos Awakeners, clear \"Mirror's Gaze\" on any difficulty"
+    Text = "With Chaos Awakeners, clear \"Mirror\" on any difficulty"
   },
   Task_46585_Desc = {
     Text = "With Chaos Awakeners, clear \"Amygdala's Call\" on any difficulty"
@@ -14074,7 +14546,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "With Chaos Awakeners, clear \"Fading Recall\" on any difficulty"
   },
   Task_46588_Desc = {
-    Text = "With Aequor Awakeners, clear \"Mirror's Gaze\" on any difficulty"
+    Text = "With Aequor Awakeners, clear \"Mirror\" on any difficulty"
   },
   Task_46589_Desc = {
     Text = "With Aequor Awakeners, clear \"Memory's Curve\" on any difficulty"
@@ -14104,13 +14576,13 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "With Ultra Awakeners, clear \"Memory's Curve\" on any difficulty"
   },
   Task_46598_Desc = {
-    Text = "With Ultra Awakeners, clear \"Mirror's Gaze\" on any difficulty"
+    Text = "With Ultra Awakeners, clear \"Mirror\" on any difficulty"
   },
   Task_46599_Desc = {
     Text = "With Caro Awakeners, clear \"Memory's Curve\" on any difficulty"
   },
   Task_46600_Desc = {
-    Text = "With Caro Awakeners, clear \"Mirror's Gaze\" on any difficulty"
+    Text = "With Caro Awakeners, clear \"Mirror\" on any difficulty"
   },
   Task_46601_Desc = {
     Text = "With Caro Awakeners, clear \"Amygdala's Call\" on any difficulty"
@@ -14128,7 +14600,7 @@ Like the ceaseless flow of time, it marks the beginning of the end.]]
     Text = "Memory Code: Ultra"
   },
   Task_46624_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_46798_Desc = {
     Text = "Highest Record"
@@ -14833,7 +15305,7 @@ Beware of those contour lines.]]
     Text = "Quick Resolution"
   },
   Task_49804_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_49804_Name = {
     Text = "Perfect Pass"
@@ -14851,61 +15323,61 @@ Beware of those contour lines.]]
     Text = "The Unkindled"
   },
   Task_49807_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_49807_Name = {
     Text = "Perfect Pass"
   },
   Task_49808_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_49808_Name = {
     Text = "Perfect Pass"
   },
   Task_49809_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_49809_Name = {
     Text = "Perfect Pass"
   },
   Task_49810_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_49810_Name = {
     Text = "Perfect Pass"
   },
   Task_49811_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_49811_Name = {
     Text = "Perfect Pass"
   },
   Task_49812_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_49812_Name = {
     Text = "Perfect Pass"
   },
   Task_49813_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_49813_Name = {
     Text = "Perfect Pass"
   },
   Task_49814_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_49814_Name = {
     Text = "Perfect Pass"
   },
   Task_49815_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_49815_Name = {
     Text = "Perfect Pass"
   },
   Task_49816_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_49816_Name = {
     Text = "Perfect Pass"
@@ -14953,7 +15425,7 @@ Beware of those contour lines.]]
     Text = "Quick Resolution"
   },
   Task_49824_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_49824_Name = {
     Text = "Perfect Pass"
@@ -15010,19 +15482,19 @@ Beware of those contour lines.]]
     Text = "Ramona: Timeworn's Affinity reaches Level 10"
   },
   Task_50033_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"@1@2\""
+    Text = "Resonate 6 times in Main Story \"@1@2\""
   },
   Task_50033_Desc2 = {
-    Text = "Resonate 6 times in the investigation event \"River of Desire\""
+    Text = "Resonate 6 times in Main Story \"River of Desire\""
   },
   Task_50033_Name2 = {
     Text = "Echo of Delusion II"
   },
   Task_50034_Desc = {
-    Text = "Resonate 9 times in Investigation Event \"@1@2\""
+    Text = "Resonate 9 times in Main Story \"@1@2\""
   },
   Task_50034_Desc2 = {
-    Text = "Resonate 9 times in the investigation event \"River of Desire\""
+    Text = "Resonate 9 times in Main Story \"River of Desire\""
   },
   Task_50034_Name2 = {
     Text = "Echo of Delusion III"
@@ -15037,34 +15509,34 @@ Beware of those contour lines.]]
     Text = "Hidden Whisper VII"
   },
   Task_50036_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"@1@2\""
+    Text = "Resonate 3 times in Main Story \"@1@2\""
   },
   Task_50036_Desc2 = {
-    Text = "Resonate 3 times in the investigation event \"River of Desire\""
+    Text = "Resonate 3 times in Main Story \"River of Desire\""
   },
   Task_50036_Name2 = {
     Text = "Echo of Delusion"
   },
   Task_50037_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_50037_Desc2 = {
-    Text = "Complete Investigation Event \"River of Desire\""
+    Text = "Clear Main Story \"River of Desire\""
   },
   Task_50037_Name2 = {
     Text = "When the Sacred Tree Burns"
   },
   Task_50038_Desc = {
-    Text = "Complete the investigation event \"Desire River\"on hard difficulty"
+    Text = "Clear Main Story \"Desire River\": Hard"
   },
   Task_50038_Name = {
     Text = "When the Sacred Tree Burns: Hard"
   },
   Task_50039_Desc = {
-    Text = "Resonate 11 times in Investigation Event \"@1@2\""
+    Text = "Resonate 11 times in Main Story \"@1@2\""
   },
   Task_50039_Desc2 = {
-    Text = "Resonate 11 times in the investigation event \"River of Desire\""
+    Text = "Resonate 11 times in Main Story \"River of Desire\""
   },
   Task_50039_Name2 = {
     Text = "Echo of Delusion IV"
@@ -15139,37 +15611,37 @@ Beware of those contour lines.]]
     Text = "Clear Special Ops \"The Magic of Stories\""
   },
   Task_51141_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_51141_Name = {
     Text = "[Discarded]"
   },
   Task_51142_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_51142_Name = {
     Text = "[Discarded]"
   },
   Task_51143_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_51143_Name = {
     Text = "[Discarded]"
   },
   Task_51144_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_51144_Name = {
     Text = "[Discarded]"
   },
   Task_51145_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_51145_Name = {
     Text = "[Discarded]"
   },
   Task_51146_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_51146_Name = {
     Text = "[Discarded]"
@@ -15247,7 +15719,7 @@ Beware of those contour lines.]]
     Text = "Complete all tasks in \"Abyss Sacrifice: Clear\" and \"The Abyss Responds\""
   },
   Task_53694_Desc = {
-    Text = "Earn 1,000 Refined Active Ion"
+    Text = "Refined Active Ion reaches 1,000"
   },
   Task_53695_Desc = {
     Text = "Complete 20 Assignments"
@@ -15579,7 +16051,7 @@ Beware of those contour lines.]]
     Text = "Garden of Recollections: Realm"
   },
   Task_55179_Desc = {
-    Text = "Colette's Flower Shop"
+    Text = "Colette's Flower House"
   },
   Task_55180_Desc = {
     Text = "With Chaos Awakeners, win twice in \"Garden of Recollections\""
@@ -15653,7 +16125,7 @@ Beware of those contour lines.]]
   },
   Task_55852_Name = {Text = "Task 2"},
   Task_55853_Desc = {
-    Text = "Complete Main Story Chapter 7: Normal"
+    Text = "Clear Faded Legacy Chapter 7: Normal"
   },
   Task_55853_Name = {Text = "Task 3"},
   Task_55854_Desc = {
@@ -15681,7 +16153,7 @@ Beware of those contour lines.]]
   },
   Task_55859_Name = {Text = "Task 2"},
   Task_55860_Desc = {
-    Text = "Complete Main Story Chapter 6: Normal"
+    Text = "Clear Faded Legacy Chapter 6: Normal"
   },
   Task_55860_Name = {Text = "Task 3"},
   Task_55861_Desc = {
@@ -15715,25 +16187,25 @@ Beware of those contour lines.]]
     Text = "Peerless Ferocity"
   },
   Task_56005_Desc = {
-    Text = "Complete the special record \"Tranquil Fission\" in Hard difficulty"
+    Text = "Complete Special Ops: \"Serene Fission\": Hard"
   },
   Task_56005_Name = {
     Text = "Return to the River's Source: Hard"
   },
   Task_56006_Desc = {
-    Text = "Complete the special record \"Color of Blood\"on hard difficulty"
+    Text = "Complete Special Ops: \"The Color of Blood\": Hard"
   },
   Task_56006_Name = {
     Text = "Mercy Eternal: Hard"
   },
   Task_56007_Desc = {
-    Text = "Complete the special record \"Tranquil Fission\""
+    Text = "Clear Special Ops: \"Serene Fission\""
   },
   Task_56007_Name = {
     Text = "Return to the River's Source"
   },
   Task_56008_Desc = {
-    Text = "Complete the special record \"Color of Blood\""
+    Text = "Clear Special Ops: \"The Color of Blood\""
   },
   Task_56008_Name = {
     Text = "Mercy Eternal"
@@ -15763,7 +16235,7 @@ Beware of those contour lines.]]
     Text = "Transcendent Power V"
   },
   Task_56107_Desc = {
-    Text = "Clear Dreamscape \"Beyond the Skies: Upper\""
+    Text = "Clear Dreamscape: \"Beyond the Skies: Part I\""
   },
   Task_56107_Name = {
     Text = "The Descent"
@@ -15937,13 +16409,13 @@ Beware of those contour lines.]]
     Text = "Demon Client"
   },
   Task_56156_Desc = {
-    Text = "Wheel of Destiny stacked 800 times"
+    Text = "Ascend Wheels of Destiny 800 times"
   },
   Task_56156_Name = {
     Text = "Quantum Entangled Future II"
   },
   Task_56157_Desc = {
-    Text = "Wheel of Destiny stacked 900 times"
+    Text = "Ascend Wheels of Destiny 900 times"
   },
   Task_56157_Name = {
     Text = "Quantum Entangled Future III"
@@ -15973,13 +16445,13 @@ Beware of those contour lines.]]
     Text = "Arms Mastery I"
   },
   Task_56180_Desc = {
-    Text = "Wheel of Destiny stacked 1,100 times"
+    Text = "Ascend Wheels of Destiny 1,100 times"
   },
   Task_56180_Name = {
     Text = "Quantum Entangled Future V"
   },
   Task_56181_Desc = {
-    Text = "Wheel of Destiny stacked 1,200 times"
+    Text = "Ascend Wheels of Destiny 1,200 times"
   },
   Task_56181_Name = {
     Text = "Quantum Entangled Future VI"
@@ -16027,7 +16499,7 @@ Beware of those contour lines.]]
     Text = "Apprentice of Fate I"
   },
   Task_56191_Desc = {
-    Text = "Wheel of Destiny stacked 1,000 times"
+    Text = "Ascend Wheels of Destiny 1,000 times"
   },
   Task_56191_Name = {
     Text = "Quantum Entangled Future IV"
@@ -16353,7 +16825,7 @@ Beware of those contour lines.]]
     Text = "Purchase 100 times in \"Locksmith's Special Sale\""
   },
   Task_58138_Desc = {
-    Text = "Complete the Investigation Event \"{s1}\""
+    Text = "Clear Main Story \"{s1}\""
   },
   Task_58500_Desc = {
     Text = "Roaring Machines: Clear"
@@ -16541,7 +17013,7 @@ Beware of those contour lines.]]
     Text = "Quick Resolution"
   },
   Task_59001_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59001_Name = {
     Text = "Perfect Pass"
@@ -16559,7 +17031,7 @@ Beware of those contour lines.]]
     Text = "Power Saver"
   },
   Task_59004_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59004_Name = {
     Text = "Perfect Pass"
@@ -16571,7 +17043,7 @@ Beware of those contour lines.]]
     Text = "Secret Stash"
   },
   Task_59006_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59006_Name = {
     Text = "Perfect Pass"
@@ -16583,7 +17055,7 @@ Beware of those contour lines.]]
     Text = "Secret Stash"
   },
   Task_59008_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59008_Name = {
     Text = "Perfect Pass"
@@ -16665,55 +17137,55 @@ Beware of those contour lines.]]
   },
   Task_59023_Name = {Text = "Draw!"},
   Task_59024_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59024_Name = {
     Text = "Perfect Pass"
   },
   Task_59025_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59025_Name = {
     Text = "Perfect Pass"
   },
   Task_59026_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59026_Name = {
     Text = "Perfect Pass"
   },
   Task_59027_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59027_Name = {
     Text = "Perfect Pass"
   },
   Task_59028_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59028_Name = {
     Text = "Perfect Pass"
   },
   Task_59029_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59029_Name = {
     Text = "Perfect Pass"
   },
   Task_59030_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59030_Name = {
     Text = "Perfect Pass"
   },
   Task_59031_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59031_Name = {
     Text = "Perfect Pass"
   },
   Task_59032_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_59032_Name = {
     Text = "Perfect Pass"
@@ -16835,7 +17307,7 @@ Beware of those contour lines.]]
     Text = "Unlock after clearing 8-10"
   },
   Task_60443_Desc = {
-    Text = "Clear Main Story Chapter 4 \"Where Silence Reigns\""
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\""
   },
   Task_60444_Desc = {
     Text = "Reach 150 Training Points"
@@ -16850,43 +17322,43 @@ Beware of those contour lines.]]
     Text = "Reach 100 Training Points"
   },
   Task_60448_Desc = {
-    Text = "Clear Main Story Chapter 4 \"Where Silence Reigns\": Hard"
+    Text = "Clear Faded Legacy Chapter 4 \"Where Silence Reigns\": Hard"
   },
   Task_60449_Desc = {
     Text = "Reach 300 Training Points"
   },
   Task_60450_Desc = {
-    Text = "Clear Main Story Chapter 2 \"Waxen Legacy\""
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\""
   },
   Task_60451_Desc = {
-    Text = "Clear Main Story Chapter 5 \"Eye of the Storm\": Hard"
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\": Hard"
   },
   Task_60452_Desc = {
     Text = "Reach 225 Training Points"
   },
   Task_60453_Desc = {
-    Text = "Clear Main Story Chapter 1 \"East District's Enigma\""
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\""
   },
   Task_60454_Desc = {
-    Text = "Clear Main Story Chapter 6 \"Twisted Stars\": Hard"
+    Text = "Clear Faded Legacy Chapter 6 \"Twisted Stars\": Hard"
   },
   Task_60455_Desc = {
-    Text = "Clear Main Story Chapter 2 \"Waxen Legacy\": Hard"
+    Text = "Clear Faded Legacy Chapter 2 \"Waxen Legacy\": Hard"
   },
   Task_60456_Desc = {
-    Text = "Clear Main Story Chapter 5 \"Eye of the Storm\""
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\""
   },
   Task_60457_Desc = {
-    Text = "Clear Main Story Chapter 3 \"Beware of Hounds\": Hard"
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\": Hard"
   },
   Task_60458_Desc = {
-    Text = "Clear Main Story Chapter 1 \"East District's Enigma\": Hard"
+    Text = "Clear Faded Legacy Chapter 1 \"East District's Enigma\": Hard"
   },
   Task_60459_Desc = {
-    Text = "Clear Main Story Chapter 3 \"Beware of Hounds\""
+    Text = "Clear Faded Legacy Chapter 3 \"Beware of Hounds\""
   },
   Task_60460_Desc = {
-    Text = "Clear Main Story Chapter 6 \"Twisted Stars\""
+    Text = "Clear Faded Legacy Chapter 6 \"Twisted Stars\""
   },
   Task_60461_Desc = {
     Text = "Reach 350 Training Points"
@@ -17405,28 +17877,28 @@ Beware of those contour lines.]]
     Text = "Obtain Murphy"
   },
   Task_61157_Desc = {
-    Text = "Clear Main Story Chapter 8 \"Last Symphony\": Hard"
+    Text = "Clear Faded Legacy Chapter 8 \"Last Symphony\": Hard"
   },
   Task_61158_Desc = {
-    Text = "Clear Main Story Chapter 7 \"Desire's Flow\""
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   Task_61159_Desc = {
-    Text = "Clear Main Story Chapter 7 \"Desire's Flow\": Hard"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\": Hard"
   },
   Task_61160_Desc = {
-    Text = "Clear Main Story Chapter 8 \"Last Symphony\": Hard"
+    Text = "Clear Faded Legacy Chapter 8 \"Last Symphony\": Hard"
   },
   Task_61161_Desc = {
-    Text = "Clear Main Story Chapter 8 \"Last Symphony\""
+    Text = "Clear Faded Legacy Chapter 8 \"Last Symphony\""
   },
   Task_61162_Desc = {
-    Text = "Clear Main Story Chapter 7 \"Desire's Flow\": Hard"
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\": Hard"
   },
   Task_61163_Desc = {
-    Text = "Clear Main Story Chapter 7 \"Desire's Flow\""
+    Text = "Clear Faded Legacy Chapter 7 \"Desire's Flow\""
   },
   Task_61164_Desc = {
-    Text = "Clear Main Story Chapter 8 \"Last Symphony\""
+    Text = "Clear Faded Legacy Chapter 8 \"Last Symphony\""
   },
   Task_61186_Desc = {
     Text = "Clear \"Fleeting Memory\" on any difficulty"
@@ -18353,7 +18825,7 @@ Beware of those contour lines.]]
     Text = "Helot: Catena's Affinity reaches Level 10"
   },
   Task_62209_Desc = {
-    Text = "Escape from the Snow Mountain"
+    Text = "Escape from the snowy mountain"
   },
   Task_62209_Name = {Text = "Target"},
   Task_62231_Desc = {
@@ -18459,7 +18931,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Tinct"
   },
   Task_62242_Name = {
-    Text = "Enlighten 6 upon gaining Tinct"
+    Text = "Enlighten 6 upon obtaining Tinct"
   },
   Task_62242_UnlockCondDesc = {
     Text = "Event @ Awakener Tinct Enlighten Pack 2 Event"
@@ -18594,7 +19066,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining \"24\""
   },
   Task_62257_Name = {
-    Text = "Enlighten 6 upon gaining \"24\""
+    Text = "Enlighten 6 upon obtaining \"24\""
   },
   Task_62257_UnlockCondDesc = {
     Text = "Event @ Awakener \"24\" Enlighten Gift Pack 2 Event"
@@ -18612,7 +19084,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining \"24\""
   },
   Task_62259_Name = {
-    Text = "Enlighten 2 upon gaining \"24\""
+    Text = "Enlighten 2 upon obtaining \"24\""
   },
   Task_62259_UnlockCondDesc = {
     Text = "Event @ Awakener \"24\" Enlighten Gift Pack 1 Event"
@@ -18963,7 +19435,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Genesis Helot"
   },
   Task_62298_Name = {
-    Text = "When gaining Genesis Helot, Enlighten 2"
+    Text = "Enlighten 2 upon obtaining Genesis Helot"
   },
   Task_62298_UnlockCondDesc = {
     Text = "Event @ Awakener Genesis Helot Enlighten Pack 1 Event"
@@ -18972,7 +19444,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Genesis Helot"
   },
   Task_62299_Name = {
-    Text = "When gaining Genesis Helot, Enlighten 6"
+    Text = "Enlighten 6 upon obtaining Genesis Helot"
   },
   Task_62299_UnlockCondDesc = {
     Text = "Event @ Awakener Genesis Helot Enlighten Pack 2 Event"
@@ -18987,46 +19459,46 @@ Beware of those contour lines.]]
     Text = "Event @ Awakener Casiah Enlightenment Pack 2 Event"
   },
   Task_62320_Desc = {
-    Text = "Complete the special record \"Returner of Elworth\"on hard difficulty"
+    Text = "Complete Special Ops: \"Elworth's Returnee\": Hard"
   },
   Task_62320_Name = {
     Text = "Life, Breaking Through the Mountain: Hard"
   },
   Task_62321_Desc = {
-    Text = "Complete Main Story \"Last Symphony\" on hard difficulty"
+    Text = "Clear Main Story \"Last Symphony\": Hard"
   },
   Task_62321_Name = {
     Text = "Battle for Remembrance: Hard"
   },
   Task_62322_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_62322_Desc2 = {
-    Text = "Complete Main Story \"Last Symphony\""
+    Text = "Clear Main Story \"Last Symphony\""
   },
   Task_62322_Name2 = {
     Text = "Battle for Remembrance"
   },
   Task_62323_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"@1@2\""
+    Text = "Resonate 3 times in Main Story \"@1@2\""
   },
   Task_62323_Desc2 = {
-    Text = "Resonate 3 times in the Main Story \"Last Symphony\""
+    Text = "Resonate 3 times in Main Story \"Last Symphony\""
   },
   Task_62323_Name2 = {
     Text = "Echo of Resilience"
   },
   Task_62324_Desc = {
-    Text = "Complete the special record \"Happy Hunting!\""
+    Text = "Clear Special Ops: \"Happy Hunting!\""
   },
   Task_62324_Name = {
     Text = "Fate's Cruel Jest"
   },
   Task_62325_Desc = {
-    Text = "Resonate 9 times in Investigation Event \"@1@2\""
+    Text = "Resonate 9 times in Main Story \"@1@2\""
   },
   Task_62325_Desc2 = {
-    Text = "Resonate 9 times in the Main Story \"Last Symphony\""
+    Text = "Resonate 9 times in Main Story \"Last Symphony\""
   },
   Task_62325_Name2 = {
     Text = "Echo of Resilience III"
@@ -19041,43 +19513,43 @@ Beware of those contour lines.]]
     Text = "Hidden Whisper VIII"
   },
   Task_62327_Desc = {
-    Text = "Complete the special record \"Returner of Elworth\""
+    Text = "Clear Special Ops: \"Elworth's Returnee\""
   },
   Task_62327_Name = {
     Text = "Life Breaks Through the Mountain"
   },
   Task_62328_Desc = {
-    Text = "Complete the special record \"Happy Hunting!\"in Hard difficulty"
+    Text = "Complete Special Ops: \"Happy Hunting!\": Hard"
   },
   Task_62328_Name = {
     Text = "Fate's Cruel Jest: Hard"
   },
   Task_62329_Desc = {
-    Text = "Complete the special record \"Rose's Habitat\""
+    Text = "Clear Special Ops: \"Rose's Abode\""
   },
   Task_62329_Name = {
     Text = "Scent of Flowers and Poetry"
   },
   Task_62330_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"@1@2\""
+    Text = "Resonate 6 times in Main Story \"@1@2\""
   },
   Task_62330_Desc2 = {
-    Text = "Resonate 6 times in the Main Story \"Last Symphony\""
+    Text = "Resonate 6 times in Main Story \"Last Symphony\""
   },
   Task_62330_Name2 = {
     Text = "Echo of Resilience II"
   },
   Task_62331_Desc = {
-    Text = "Resonate 13 times in Investigation Event \"@1@2\""
+    Text = "Resonate 13 times in Main Story \"@1@2\""
   },
   Task_62331_Desc2 = {
-    Text = "Resonate 13 times in the Main Story \"Last Symphony\""
+    Text = "Resonate 13 times in Main Story \"Last Symphony\""
   },
   Task_62331_Name2 = {
     Text = "Echo of Resilience IV"
   },
   Task_62332_Desc = {
-    Text = "Complete the special record \"Rose's Habitat\"on hard difficulty"
+    Text = "Complete Special Ops: \"Rose's Abode\": Hard"
   },
   Task_62332_Name = {
     Text = "Scent of Flowers and Poetry: Hard"
@@ -19128,7 +19600,7 @@ Beware of those contour lines.]]
     Text = "With Caro Awakeners, win once in \"Memory Code\""
   },
   Task_65723_Desc = {
-    Text = "Clear \"Mirror's Gaze\" on any difficulty"
+    Text = "Clear \"Mirror\" on any difficulty"
   },
   Task_65724_Desc = {
     Text = "With Ultra Awakeners, win once in \"Memory Code\""
@@ -19155,7 +19627,7 @@ Beware of those contour lines.]]
     Text = "Clear \"Amygdala's Call\" on any difficulty"
   },
   Task_65732_Desc = {
-    Text = "Clear \"Mirror's Gaze\" on any difficulty"
+    Text = "Clear \"Mirror\" on any difficulty"
   },
   Task_65733_Desc = {
     Text = "Clear \"Memory's Curve\" on any difficulty"
@@ -19173,7 +19645,7 @@ Beware of those contour lines.]]
     Text = "Clear \"Fading Recall\" on any difficulty"
   },
   Task_65738_Desc = {
-    Text = "Clear \"Mirror's Gaze\" on Madness Difficulty"
+    Text = "Clear \"Mirror\" on Madness Difficulty"
   },
   Task_65739_Desc = {
     Text = "Memory Code: Madness"
@@ -19329,7 +19801,7 @@ Beware of those contour lines.]]
     Text = "Kill All BOSS"
   },
   Task_66580_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_66580_Name = {
     Text = "Perfect Pass"
@@ -19521,25 +19993,25 @@ Beware of those contour lines.]]
     Text = "Hidden Whisper IX"
   },
   Task_67114_Desc = {
-    Text = "Complete the Main Story \"A Long Dream's End\" on hard difficulty"
+    Text = "Clear Main Story \"A Long Dream's End\": Hard"
   },
   Task_67114_Name = {
     Text = "Watch Until Death: Hard"
   },
   Task_67115_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_67115_Desc2 = {
-    Text = "Complete the Main Story \"A Long Dream's End\""
+    Text = "Clear Main Story \"A Long Dream's End\""
   },
   Task_67115_Name2 = {
     Text = "Watch Until Death"
   },
   Task_67116_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"@1@2\""
+    Text = "Resonate 3 times in Main Story \"@1@2\""
   },
   Task_67116_Desc2 = {
-    Text = "Resonate 3 times in the Main Story \"A Long Dream's End\""
+    Text = "Resonate 3 times in Main Story \"A Long Dream's End\""
   },
   Task_67116_Name2 = {
     Text = "Echo of Extremity"
@@ -19573,13 +20045,13 @@ Beware of those contour lines.]]
     Text = "Submit... to the eternal truth of chaos..."
   },
   Task_67828_Desc = {
-    Text = "Its folly surpasses your resistance"
+    Text = "Its folly surpasses your resistance."
   },
   Task_67828_Name = {
     Text = "Its folly surpasses your resistance."
   },
   Task_67829_Desc = {
-    Text = "Its majesty forbids a direct gaze"
+    Text = "Its majesty forbids a direct gaze."
   },
   Task_67829_Name = {
     Text = "Its majesty forbids a direct gaze."
@@ -20582,133 +21054,133 @@ Beware of those contour lines.]]
     Text = "Magic Acorn reaches"
   },
   Task_72245_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72386_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72386_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72387_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72387_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72389_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72389_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72390_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72390_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72391_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72391_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72392_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72392_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72393_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72393_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72394_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72394_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72395_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72395_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72396_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72396_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72416_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72416_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72420_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72420_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72540_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72540_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72541_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72541_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72542_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72542_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72545_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72545_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72546_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72546_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72547_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72547_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72548_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72548_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72549_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72549_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72632_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72632_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72652_Desc = {
     Text = "Magic Acorn reaches"
@@ -20768,115 +21240,115 @@ Beware of those contour lines.]]
     Text = "Magic Acorn reaches"
   },
   Task_72700_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72701_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72701_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72703_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72703_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72704_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72704_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72705_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72705_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72706_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72706_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72707_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72707_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72709_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72709_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72773_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72773_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72790_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72790_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72798_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72798_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72799_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72799_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72800_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72800_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72801_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72801_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72802_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72802_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72803_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72803_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72805_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72805_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72806_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72806_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72807_Desc = {
     Text = "Magic Acorn reaches"
   },
   Task_72807_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_72957_Desc = {
     Text = "Use \"Grace Through Pain\" to win 3 times"
@@ -21768,7 +22240,7 @@ Beware of those contour lines.]]
     Text = "Magic Acorn reaches"
   },
   Task_73589_UnlockCondDesc = {
-    Text = "Unlocked after completing \"Reversal Turn: The Moment of Reversing the Omniverse,\" would you like to proceed to \"Reversal Turn\"?"
+    Text = "Unlocked after completing \"My Turn! Collab Event,\" would you like to proceed?"
   },
   Task_73590_Desc = {
     Text = "Magic Acorn reaches"
@@ -21822,7 +22294,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Genesis Doll"
   },
   Task_73672_Name = {
-    Text = "Obtain Genesis Doll Enlighten 2"
+    Text = "Enlighten 2 upon obtaining Genesis Doll"
   },
   Task_73672_UnlockCondDesc = {
     Text = "Event @Awakener Genesis Doll Enlightenment Gift Pack 1 Event"
@@ -21843,7 +22315,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Genesis Doll"
   },
   Task_73679_Name = {
-    Text = "Obtain Genesis Doll Enlighten 6"
+    Text = "Enlighten 6 upon obtaining Genesis Doll"
   },
   Task_73679_UnlockCondDesc = {
     Text = "Event @Awakener Genesis Doll Enlightenment Gift Pack 2 Event"
@@ -21928,52 +22400,52 @@ Beware of those contour lines.]]
     Text = "Eternal Sovereignty"
   },
   Task_74223_Desc = {
-    Text = "Complete the Main Story \"Return to the Big Smoke\" on hard mode"
+    Text = "Clear Main Story \"Return to the Big Smoke\": Hard"
   },
   Task_74223_Name = {
     Text = "Resist the Gray Night: Hard"
   },
   Task_74224_Desc = {
-    Text = "Resonate 10 times in Investigation Event \"@1@2\""
+    Text = "Resonate 10 times in Main Story \"@1@2\""
   },
   Task_74224_Desc2 = {
-    Text = "Resonated 10 times in the Main Story \"Return to the Big Smoke\"."
+    Text = "Resonate10 times in Main Story \"Return to the Big Smoke\"."
   },
   Task_74224_Name2 = {
     Text = "Echo of Void IV"
   },
   Task_74225_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_74225_Desc2 = {
-    Text = "Complete the Main Story \"Return to the Big Smoke\""
+    Text = "Clear Main Story \"Return to the Big Smoke\""
   },
   Task_74225_Name2 = {
     Text = "Resist the Gray Night"
   },
   Task_74226_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"@1@2\""
+    Text = "Resonate 3 times in Main Story \"@1@2\""
   },
   Task_74226_Desc2 = {
-    Text = "Resonated 3 times in the Main Story \"Return to the Big Smoke\"."
+    Text = "Resonate3 times in Main Story \"Return to the Big Smoke\"."
   },
   Task_74226_Name2 = {
     Text = "Echo of Void"
   },
   Task_74227_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"@1@2\""
+    Text = "Resonate 6 times in Main Story \"@1@2\""
   },
   Task_74227_Desc2 = {
-    Text = "Resonated 6 times in the Main Story \"Return to the Big Smoke\"."
+    Text = "Resonate6 times in Main Story \"Return to the Big Smoke\"."
   },
   Task_74227_Name2 = {
     Text = "Echo of Void II"
   },
   Task_74228_Desc = {
-    Text = "Resonate 8 times in Investigation Event \"@1@2\""
+    Text = "Resonate 8 times in Main Story \"@1@2\""
   },
   Task_74228_Desc2 = {
-    Text = "Resonated 8 times in the Main Story \"Return to the Big Smoke\"."
+    Text = "Resonate8 times in Main Story \"Return to the Big Smoke\"."
   },
   Task_74228_Name2 = {
     Text = "Echo of Void III"
@@ -21987,7 +22459,7 @@ Beware of those contour lines.]]
     Text = "Dance of the Emerald Flames"
   },
   Task_74296_Desc = {
-    Text = "Complete Psyche Submersion \"Passion to Dust\" on hard difficulty"
+    Text = "Clear Psyche Deepdive \"Passion to Dust\": Hard"
   },
   Task_74296_Name = {
     Text = "Dance of the Emerald Flames: Hard"
@@ -23229,19 +23701,19 @@ Beware of those contour lines.]]
     Text = "Clear Astral Reign Chapter 1-5: Hard"
   },
   Task_76238_Desc = {
-    Text = "Clear Main Story Finale \"A Long Dream's End\""
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\""
   },
   Task_76239_Desc = {
     Text = "Clear Astral Reign Chapter 1-6"
   },
   Task_76240_Desc = {
-    Text = "Clear Main Story Finale 9-3: Hard"
+    Text = "Clear Faded Legacy Finale 9-3: Hard"
   },
   Task_76241_Desc = {
-    Text = "Clear Main Story Finale \"A Long Dream's End\": Hard"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\": Hard"
   },
   Task_76242_Desc = {
-    Text = "Clear Main Story Finale \"A Long Dream's End\""
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\""
   },
   Task_76243_Desc = {
     Text = "Clear Astral Reign Chapter 1 \"Return to the Big Smoke\" Hard"
@@ -23250,7 +23722,7 @@ Beware of those contour lines.]]
     Text = "Clear Astral Reign Chapter 1 \"Return to the Big Smoke\" Hard"
   },
   Task_76245_Desc = {
-    Text = "Clear Main Story Finale 9-4"
+    Text = "Clear Faded Legacy Finale 9-4"
   },
   Task_76246_Desc = {
     Text = "Clear Astral Reign Chapter 1-6"
@@ -23262,13 +23734,13 @@ Beware of those contour lines.]]
     Text = "Clear Astral Reign Chapter 1-5: Hard"
   },
   Task_76249_Desc = {
-    Text = "Clear Main Story Finale \"A Long Dream's End\": Hard"
+    Text = "Clear Faded Legacy Finale \"A Long Dream's End\": Hard"
   },
   Task_76250_Desc = {
-    Text = "Clear Main Story Finale 9-3: Hard"
+    Text = "Clear Faded Legacy Finale 9-3: Hard"
   },
   Task_76251_Desc = {
-    Text = "Clear Main Story Finale 9-4"
+    Text = "Clear Faded Legacy Finale 9-4"
   },
   Task_76252_Desc = {
     Text = "Clear Astral Reign Chapter 1 \"Return to the Big Smoke\""
@@ -23971,7 +24443,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Shattak Bird"
   },
   Task_78368_Name = {
-    Text = "Enlighten 6 when acquiring Shattak Bird"
+    Text = "Enlighten 6 upon obtaining Shattak Bird"
   },
   Task_78368_UnlockCondDesc = {
     Text = "Event @Awakener Chatarak Bird Enlighten Gift Pack 2 Event"
@@ -23980,7 +24452,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Kathigu-Ra"
   },
   Task_78369_Name = {
-    Text = "Received Enlightenment 6 for Kathigu-Ra"
+    Text = "Enlighten 6 upon obtaining Kathigu-Ra"
   },
   Task_78369_UnlockCondDesc = {
     Text = "Event @Awakener Kathigu-Ra Enlighten Gift Pack 2 Event"
@@ -23989,7 +24461,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Shattak Bird"
   },
   Task_78370_Name = {
-    Text = "Enlighten 2 when acquiring Shattak Bird"
+    Text = "Enlighten 2 upon obtaining Shattak Bird"
   },
   Task_78370_UnlockCondDesc = {
     Text = "Event @Awakener Chatarak Bird Enlighten Gift Pack 2 Event"
@@ -23998,7 +24470,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Kathigu-Ra"
   },
   Task_78371_Name = {
-    Text = "Received Enlightenment 2 for Kathigu-Ra"
+    Text = "Enlighten 2 upon obtaining Kathigu-Ra"
   },
   Task_78371_UnlockCondDesc = {
     Text = "Event @Awakener Kathigu-Ra Enlighten Gift Pack 2 Event"
@@ -24007,7 +24479,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Pollux"
   },
   Task_78372_Name = {
-    Text = "Enlighten 2 when acquiring Pollux"
+    Text = "Enlighten 2 upon obtaining Pollux"
   },
   Task_78372_UnlockCondDesc = {
     Text = "Event @Awakener Polyclus Enlighten Gift Pack 2 Event"
@@ -24016,7 +24488,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Pollux"
   },
   Task_78373_Name = {
-    Text = "Enlighten 6 when acquiring Pollux"
+    Text = "Enlighten 6 upon obtaining Pollux"
   },
   Task_78373_UnlockCondDesc = {
     Text = "Event @Awakener Polyclus Enlighten Gift Pack 2 Event"
@@ -24034,7 +24506,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Arachne"
   },
   Task_78382_Name = {
-    Text = "Obtained Arachne at Enlighten 6"
+    Text = "Enlighten 6 upon obtaining Arachne"
   },
   Task_78382_UnlockCondDesc = {
     Text = "Event @Awakener Arachne Enlighten Gift Pack 2 Event"
@@ -24043,7 +24515,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Arachne"
   },
   Task_78383_Name = {
-    Text = "Obtained Arachne at Enlighten 2"
+    Text = "Enlighten 2 upon obtaining Arachne"
   },
   Task_78383_UnlockCondDesc = {
     Text = "Event @Awakener Arachne Enlighten Gift Pack 2 Event"
@@ -24082,7 +24554,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Pikema"
   },
   Task_78402_Name = {
-    Text = "Obtained Enlighten 6 when acquiring Pikema"
+    Text = "Enlighten 6 upon obtaining Pikema"
   },
   Task_78402_UnlockCondDesc = {
     Text = "Event @Awakener Pikeman Enlighten Gift Pack 2 Event"
@@ -24091,7 +24563,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Pikema"
   },
   Task_78403_Name = {
-    Text = "Obtained Enlighten 2 when acquiring Pikema"
+    Text = "Enlighten 2 upon obtaining Pikema"
   },
   Task_78403_UnlockCondDesc = {
     Text = "Event @Awakener Pikeman Enlighten Gift Pack 2 Event"
@@ -24100,7 +24572,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Castor"
   },
   Task_78404_Name = {
-    Text = "Received Enlightenment 2 for Castor"
+    Text = "Enlighten 2 upon obtaining Castor"
   },
   Task_78404_UnlockCondDesc = {
     Text = "Event @Awakener Castor Enlighten Gift Pack 2 Event"
@@ -24109,7 +24581,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Castor"
   },
   Task_78405_Name = {
-    Text = "Received Enlightenment 6 for Castor"
+    Text = "Enlighten 6 upon obtaining Castor"
   },
   Task_78405_UnlockCondDesc = {
     Text = "Event @Awakener Castor Enlighten Gift Pack 2 Event"
@@ -24151,7 +24623,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Calab"
   },
   Task_78431_Name = {
-    Text = "Received Enlightenment 2 for Calab"
+    Text = "Enlighten 2 upon obtaining Calab"
   },
   Task_78431_UnlockCondDesc = {
     Text = "Event @Awakener Kalab Enlighten Gift Pack 2 Event"
@@ -24160,7 +24632,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Caraboo"
   },
   Task_78432_Name = {
-    Text = "Received Enlightenment 6 for Calab"
+    Text = "Enlighten 6 upon obtaining Caraboo"
   },
   Task_78432_UnlockCondDesc = {
     Text = "Event @Awakener Kalab Enlighten Gift Pack 2 Event"
@@ -24175,7 +24647,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Avagomont"
   },
   Task_78437_Name = {
-    Text = "Received Enlightenment 2 for Avagomont"
+    Text = "Enlighten 2 upon obtaining Avagomont"
   },
   Task_78437_UnlockCondDesc = {
     Text = "Event @ Awakener Avragon Enlightenment Gift Pack 2 Event"
@@ -24184,7 +24656,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Clementine"
   },
   Task_78438_Name = {
-    Text = "Received Enlightenment 2 for Clementine"
+    Text = "Enlighten 2 upon obtaining Clementine"
   },
   Task_78438_UnlockCondDesc = {
     Text = "Event @Awakener Clementine Enlighten Gift Pack 2 Event"
@@ -24196,7 +24668,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Clementine"
   },
   Task_78441_Name = {
-    Text = "Received Enlightenment 6 for Clementine"
+    Text = "Enlighten 6 upon obtaining Clementine"
   },
   Task_78441_UnlockCondDesc = {
     Text = "Event @Awakener Clementine Enlighten Gift Pack 2 Event"
@@ -24217,7 +24689,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Black Pharaoh"
   },
   Task_78451_Name = {
-    Text = "Obtained Black Pharaoh at Enlighten 2"
+    Text = "Enlighten 2 upon obtaining Black Pharaoh"
   },
   Task_78451_UnlockCondDesc = {
     Text = "Event @Awakener Black Pharaoh Enlighten Gift Pack 2 Event"
@@ -24244,7 +24716,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Black Pharaoh"
   },
   Task_78470_Name = {
-    Text = "Obtained Black Pharaoh at Enlighten 6"
+    Text = "Enlighten 6 upon obtaining Black Pharaoh"
   },
   Task_78470_UnlockCondDesc = {
     Text = "Event @Awakener Black Pharaoh Enlighten Gift Pack 2 Event"
@@ -24253,7 +24725,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Lantigos"
   },
   Task_78476_Name = {
-    Text = "Received Enlightenment 6 for Lantigos"
+    Text = "Enlighten 6 upon obtaining Lantigos"
   },
   Task_78476_UnlockCondDesc = {
     Text = "Event @Awakener Lantigos Enlighten Gift Pack 2 Event"
@@ -24262,7 +24734,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Lantigos"
   },
   Task_78477_Name = {
-    Text = "Received Enlightenment 2 for Lantigos"
+    Text = "Enlighten 2 upon obtaining Lantigos"
   },
   Task_78477_UnlockCondDesc = {
     Text = "Event @Awakener Lantigos Enlighten Gift Pack 2 Event"
@@ -24280,7 +24752,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Vulture"
   },
   Task_78485_Name = {
-    Text = "Obtained Enlighten 2 when acquiring Vulture"
+    Text = "Enlighten 2 upon obtaining Vulture"
   },
   Task_78485_UnlockCondDesc = {
     Text = "Event @Awakener Vulture Enlighten Gift Pack 2 Event"
@@ -24289,7 +24761,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Vulture"
   },
   Task_78486_Name = {
-    Text = "Obtained Enlighten 6 when acquiring Vulture"
+    Text = "Enlighten 6 upon obtaining Vulture"
   },
   Task_78486_UnlockCondDesc = {
     Text = "Event @Awakener Vulture Enlighten Gift Pack 2 Event"
@@ -24298,7 +24770,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Avagomont"
   },
   Task_78487_Name = {
-    Text = "Received Enlightenment 6 for Avagomont"
+    Text = "Enlighten 6 upon obtaining Avagomont"
   },
   Task_78487_UnlockCondDesc = {
     Text = "Event @ Awakener Avragon Enlightenment Gift Pack 2 Event"
@@ -24319,7 +24791,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Corposant"
   },
   Task_78495_Name = {
-    Text = "Received Enlightenment 6 for Corposant"
+    Text = "Enlighten 6 upon obtaining Corposant"
   },
   Task_78495_UnlockCondDesc = {
     Text = "Event @Awakener Coper Sanga Enlighten Gift Pack 2 Event"
@@ -24334,7 +24806,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Corposant"
   },
   Task_78499_Name = {
-    Text = "Received Enlightenment 2 for Corposant"
+    Text = "Enlighten 2 upon obtaining Corposant"
   },
   Task_78499_UnlockCondDesc = {
     Text = "Event @Awakener Coper Sanga Enlighten Gift Pack 2 Event"
@@ -24355,7 +24827,7 @@ Beware of those contour lines.]]
     Text = "Win the Final Battle within 13 turns"
   },
   Task_78599_Name = {
-    Text = "Win the Final Battle within 13 turns."
+    Text = "Win the Final Battle within 13 turns"
   },
   Task_78600_Desc = {
     Text = "Win the Final Battle within 14 turns"
@@ -24399,39 +24871,6 @@ Beware of those contour lines.]]
   Task_78730_Desc = {
     Text = "Songs of the Insectoids IV"
   },
-  Task_78740_Desc = {
-    Text = "Enlighten 6 upon obtaining Genesis Sleep Master"
-  },
-  Task_78740_Name = {
-    Text = "Enlighten 6 when acquiring Genesis Sleep Master"
-  },
-  Task_78740_UnlockCondDesc = {
-    Text = "Event @Awakener Genesis Slumber Lord Enlighten Gift Pack 2 Event"
-  },
-  Task_78741_Desc = {
-    Text = "Tulu: Godking's Affinity reaches Level 10"
-  },
-  Task_78742_UnlockCondDesc = {
-    Text = "Please claim the previous gift pack."
-  },
-  Task_78743_UnlockCondDesc = {
-    Text = "Please claim the previous gift pack."
-  },
-  Task_78745_UnlockCondDesc = {
-    Text = "Please claim the previous gift pack."
-  },
-  Task_78746_UnlockCondDesc = {
-    Text = "Please claim the previous gift pack."
-  },
-  Task_78748_Desc = {
-    Text = "Enlighten 2 upon obtaining Genesis Sleep Master"
-  },
-  Task_78748_Name = {
-    Text = "Enlighten 2 when acquiring Genesis Sleep Master"
-  },
-  Task_78748_UnlockCondDesc = {
-    Text = "Event @Awakener Genesis Slumber Lord Enlighten Gift Pack 2 Event"
-  },
   Task_78763_UnlockCondDesc = {
     Text = "Please claim the previous gift pack."
   },
@@ -24439,7 +24878,7 @@ Beware of those contour lines.]]
     Text = "Please claim the previous gift pack."
   },
   Task_78766_Desc = {
-    Text = "Enlighten 2 upon obtaining Murphy: Fauxborn"
+    Text = "Enlighten 2 when acquiring Genesis Deep Sea Lady"
   },
   Task_78766_Name = {
     Text = "Enlighten 2 when acquiring Genesis Deep Sea Lady"
@@ -24448,7 +24887,7 @@ Beware of those contour lines.]]
     Text = "Event @Awakener Genesis Deep Sea Lady Enlighten Gift Pack 2 Event"
   },
   Task_78767_Desc = {
-    Text = "Enlighten 6 upon obtaining Murphy: Fauxborn"
+    Text = "Enlighten 6 when acquiring Genesis Deep Sea Lady"
   },
   Task_78767_Name = {
     Text = "Enlighten 6 when acquiring Genesis Deep Sea Lady"
@@ -24466,67 +24905,67 @@ Beware of those contour lines.]]
     Text = "Please claim the previous gift pack."
   },
   Task_79259_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_79259_Name = {
     Text = "Clear without using Emergency Gnosis"
   },
   Task_79283_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_79283_Name = {
     Text = "Perfect Pass"
   },
   Task_79284_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_79284_Name = {
     Text = "Perfect Pass"
   },
   Task_79285_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_79285_Name = {
     Text = "Perfect Pass"
   },
   Task_79286_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_79286_Name = {
     Text = "Perfect Pass"
   },
   Task_79287_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_79287_Name = {
     Text = "Perfect Pass"
   },
   Task_79288_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_79288_Name = {
     Text = "Perfect Pass"
   },
   Task_79289_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_79289_Name = {
     Text = "Perfect Pass"
   },
   Task_79290_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_79290_Name = {
     Text = "Perfect Pass"
   },
   Task_79291_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_79291_Name = {
     Text = "Perfect Pass"
   },
   Task_79292_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_79292_Name = {
     Text = "Perfect Pass"
@@ -24883,73 +25322,73 @@ Beware of those contour lines.]]
   },
   Task_80220_Name = {Text = "Target"},
   Task_80221_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_80221_Name = {
     Text = "Perfect Pass"
   },
   Task_80222_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_80222_Name = {
     Text = "Perfect Pass"
   },
   Task_80223_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_80223_Name = {
     Text = "Perfect Pass"
   },
   Task_80224_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_80224_Name = {
     Text = "Perfect Pass"
   },
   Task_80225_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_80225_Name = {
     Text = "Perfect Pass"
   },
   Task_80226_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_80226_Name = {
     Text = "Perfect Pass"
   },
   Task_80227_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_80227_Name = {
     Text = "Perfect Pass"
   },
   Task_80228_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_80228_Name = {
     Text = "Perfect Pass"
   },
   Task_80229_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_80229_Name = {
     Text = "Perfect Pass"
   },
   Task_80230_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_80230_Name = {
     Text = "Perfect Pass"
   },
   Task_80231_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_80231_Name = {
     Text = "Perfect Pass"
   },
   Task_80232_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_80232_Name = {
     Text = "Perfect Pass"
@@ -24995,16 +25434,16 @@ Beware of those contour lines.]]
     Text = "Clear Astral Reign Chapter 2-6: Hard"
   },
   Task_80288_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_80288_Desc2 = {
-    Text = "Complete Main Story \"Metamorphosis\""
+    Text = "Clear Main Story \"Metamorphosis\""
   },
   Task_80288_Name2 = {
     Text = "Listening to the Cosmic Hum"
   },
   Task_80289_Desc = {
-    Text = "Complete Main Story \"Metamorphosis\": Hard"
+    Text = "Clear Main Story \"Metamorphosis\": Hard"
   },
   Task_80289_Name = {
     Text = "Listening to the Cosmic Hum: Hard"
@@ -25025,28 +25464,28 @@ Beware of those contour lines.]]
     Text = "Clear Astral Reign Chapter 2-6: Hard"
   },
   Task_80295_Desc = {
-    Text = "Resonate 9 times in Investigation Event \"@1@2\""
+    Text = "Resonate 9 times in Main Story \"@1@2\""
   },
   Task_80295_Desc2 = {
-    Text = "Resonate 9 times in the Main Story \"Metamorphosis\""
+    Text = "Resonate 9 times in Main Story \"Metamorphosis\""
   },
   Task_80295_Name2 = {
     Text = "Echo of Metamorphosis III"
   },
   Task_80296_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"@1@2\""
+    Text = "Resonate 6 times in Main Story \"@1@2\""
   },
   Task_80296_Desc2 = {
-    Text = "Resonate 6 times in the Main Story \"Metamorphosis\""
+    Text = "Resonate 6 times in Main Story \"Metamorphosis\""
   },
   Task_80296_Name2 = {
     Text = "Echo of Metamorphosis II"
   },
   Task_80297_Desc = {
-    Text = "Resonate 3 times in Investigation Event \"@1@2\""
+    Text = "Resonate 3 times in Main Story \"@1@2\""
   },
   Task_80297_Desc2 = {
-    Text = "Resonate 3 times in the Main Story \"Metamorphosis\""
+    Text = "Resonate 3 times in Main Story \"Metamorphosis\""
   },
   Task_80297_Name2 = {
     Text = "Echo of Metamorphosis"
@@ -25055,10 +25494,10 @@ Beware of those contour lines.]]
     Text = "Clear Astral Reign Chapter 2-9"
   },
   Task_80299_Desc = {
-    Text = "Resonate 11 times in Investigation Event \"@1@2\""
+    Text = "Resonate 11 times in Main Story \"@1@2\""
   },
   Task_80299_Desc2 = {
-    Text = "Resonate 11 times in the Main Story \"Metamorphosis\""
+    Text = "Resonate 11 times in Main Story \"Metamorphosis\""
   },
   Task_80299_Name2 = {
     Text = "Echo of Metamorphosis IV"
@@ -25359,7 +25798,7 @@ Beware of those contour lines.]]
     Text = "Defeat the BOSS 5N times"
   },
   Task_84111_Name = {
-    Text = "Pass the Normal Level 4 of the Corposant side quest again"
+    Text = "Reclear Corposant's Subquest Normal 4 again"
   },
   Task_84143_Desc = {
     Text = "Log in for 2 days"
@@ -25495,7 +25934,7 @@ Beware of those contour lines.]]
     Text = "Clear \"Candlebearer\" on any difficulty"
   },
   Task_88952_Desc = {
-    Text = "Clear \"Shattered Shackles\" Madness difficulty"
+    Text = "Clear \"Shattered Shackles\" on Madness Difficulty"
   },
   Task_88953_Desc = {
     Text = "Clear \"Shattered Shackles\" on any difficulty"
@@ -25504,7 +25943,7 @@ Beware of those contour lines.]]
     Text = "With Ultra Awakeners, win once in \"Skybound Spirit\""
   },
   Task_88955_Desc = {
-    Text = "Clear \"Freedom and Death\" Madness difficulty"
+    Text = "Clear \"Freedom and Death\" on Madness Difficulty"
   },
   Task_88956_Desc = {
     Text = "Clear \"Solitude Journey\" on any difficulty"
@@ -25519,7 +25958,7 @@ Beware of those contour lines.]]
     Text = "Clear \"Freedom and Death\" on any difficulty"
   },
   Task_88960_Desc = {
-    Text = "Clear any difficulty of \"Endless Sand\""
+    Text = "Clear \"Endless Sand\" on any difficulty."
   },
   Task_88961_Desc = {
     Text = "Complete all achievements in \"Skybound Spirit: Clear\""
@@ -25528,16 +25967,16 @@ Beware of those contour lines.]]
     Text = "Clear \"Candlebearer\" on any difficulty"
   },
   Task_88963_Desc = {
-    Text = "Clear \"Endless Sand\" Madness difficulty"
+    Text = "Clear \"Endless Sand\" on Madness Difficulty"
   },
   Task_88964_Desc = {
-    Text = "Clear \"The Fool\" Madness difficulty"
+    Text = "Clear \"The Fool\" on Madness Difficulty"
   },
   Task_88965_Desc = {
-    Text = "Clear \"Dreams of Yesterday\" Madness difficulty"
+    Text = "Clear \"Dreams of Yesterday\" on Madness Difficulty"
   },
   Task_88966_Desc = {
-    Text = "Clear \"Solitude Journey\" Madness difficulty"
+    Text = "Clear \"Solitude Journey\" on Madness Difficulty"
   },
   Task_88967_Desc = {
     Text = "With Caro Awakeners, win twice in \"Skybound Spirit\""
@@ -25555,7 +25994,7 @@ Beware of those contour lines.]]
     Text = "Skybound Spirit: Clear"
   },
   Task_88972_Desc = {
-    Text = "Clear any difficulty of \"Endless Sand\""
+    Text = "Clear \"Endless Sand\" on any difficulty."
   },
   Task_88973_Desc = {
     Text = "With Caro Awakeners, win once in \"Skybound Spirit\""
@@ -25564,7 +26003,7 @@ Beware of those contour lines.]]
     Text = "Clear \"Fool\" on any difficulty"
   },
   Task_88975_Desc = {
-    Text = "Clear \"Candlebearer\" Madness difficulty"
+    Text = "Clear \"Candlebearer\" on Madness Difficulty"
   },
   Task_88976_Desc = {
     Text = "With Ultra Awakeners, win twice in \"Skybound Spirit\""
@@ -25669,14 +26108,8 @@ Beware of those contour lines.]]
   Task_90867_Desc = {
     Text = "Myriad Wishcraft I"
   },
-  Task_90868_Desc = {
-    Text = "Temporary Text: Free"
-  },
   Task_90869_Desc = {
     Text = "Ossuary Antiphon VII"
-  },
-  Task_90870_Desc = {
-    Text = "Temporary Text IV"
   },
   Task_90871_Desc = {
     Text = "Conjugated Fates III"
@@ -25689,9 +26122,6 @@ Beware of those contour lines.]]
   },
   Task_90874_Desc = {
     Text = "Abyss Gestation VI"
-  },
-  Task_90875_Desc = {
-    Text = "Temporary Text I"
   },
   Task_90876_Desc = {
     Text = "Abyss Gestation: Free"
@@ -25714,17 +26144,8 @@ Beware of those contour lines.]]
   Task_90882_Desc = {
     Text = "Conjugated Fates II"
   },
-  Task_90883_Desc = {
-    Text = "Temporary Text V"
-  },
   Task_90884_Desc = {
     Text = "Ossuary Antiphon V"
-  },
-  Task_90885_Desc = {
-    Text = "Temporary Text VI"
-  },
-  Task_90886_Desc = {
-    Text = "Temporary Text VII"
   },
   Task_90887_Desc = {
     Text = "Conjugated Fates VI"
@@ -25746,9 +26167,6 @@ Beware of those contour lines.]]
   },
   Task_90893_Desc = {
     Text = "Abyss Gestation II"
-  },
-  Task_90894_Desc = {
-    Text = "Temporary Text III"
   },
   Task_90895_Desc = {
     Text = "Conjugated Fates VII"
@@ -25779,9 +26197,6 @@ Beware of those contour lines.]]
   },
   Task_90904_Desc = {
     Text = "Myriad Wishcraft VII"
-  },
-  Task_90905_Desc = {
-    Text = "Temporary Text II"
   },
   Task_91028_Desc = {
     Text = "Clear \"Champion's Wreath\" on Madness Difficulty"
@@ -25820,7 +26235,7 @@ Beware of those contour lines.]]
     Text = "With Ultra Awakeners, win twice in \"Divine Predation\""
   },
   Task_91040_Desc = {
-    Text = "Clear Dreamscape \"Culinary Domination\""
+    Text = "Clear Dreamscape \"Culinary Dominion\""
   },
   Task_91041_Desc = {
     Text = "Clear \"Champion's Wreath\" on any difficulty"
@@ -25896,31 +26311,31 @@ Beware of those contour lines.]]
   },
   Task_91335_Name = {Text = "Target"},
   Task_91336_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_91336_Name = {
     Text = "Perfect Pass"
   },
   Task_91337_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_91337_Name = {
     Text = "Perfect Pass"
   },
   Task_91338_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_91338_Name = {
     Text = "Perfect Pass"
   },
   Task_91339_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_91339_Name = {
     Text = "Perfect Pass"
   },
   Task_91340_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_91340_Name = {
     Text = "Perfect Pass"
@@ -25938,7 +26353,7 @@ Beware of those contour lines.]]
   },
   Task_91343_Name = {Text = "Target"},
   Task_91344_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_91344_Name = {
     Text = "Perfect Pass"
@@ -25948,19 +26363,19 @@ Beware of those contour lines.]]
   },
   Task_91345_Name = {Text = "Target"},
   Task_91346_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_91346_Name = {
     Text = "Perfect Pass"
   },
   Task_91347_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_91347_Name = {
     Text = "Perfect Pass"
   },
   Task_91348_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_91348_Name = {
     Text = "Perfect Pass"
@@ -25970,7 +26385,7 @@ Beware of those contour lines.]]
   },
   Task_91349_Name = {Text = "Target"},
   Task_91350_Desc = {
-    Text = "Complete without triggering Emergency Gnosis"
+    Text = "Clear without using Emergency Gnosis"
   },
   Task_91350_Name = {
     Text = "Perfect Pass"
@@ -25986,10 +26401,10 @@ Beware of those contour lines.]]
     Text = "Clear Astral Reign Chapter 3-5"
   },
   Task_91359_Desc = {
-    Text = "Complete the investigation event \"@1@2\""
+    Text = "Clear Main Story \"@1@2\""
   },
   Task_91359_Desc2 = {
-    Text = "Complete Investigation: \"Ossuary Gala\""
+    Text = "Clear Main Story \"Ossuary Gala\""
   },
   Task_91359_Name2 = {
     Text = "Feast of Bone and Spirit"
@@ -26001,10 +26416,10 @@ Beware of those contour lines.]]
     Text = "Clear Astral Reign Chapter 3 Stage 3-5: Hard"
   },
   Task_91362_Desc = {
-    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\" on hard difficulty"
+    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\": Hard"
   },
   Task_91363_Desc = {
-    Text = "Complete investigation event \"Satiation\" on hard difficulty"
+    Text = "Clear Main Story \"Satiation\": Hard"
   },
   Task_91363_Name = {
     Text = "Feast of Bone and Spirit: Hard"
@@ -26037,13 +26452,13 @@ Beware of those contour lines.]]
     Text = "Please claim the previous gift pack."
   },
   Task_91379_Desc = {
-    Text = "Clear Astral Reign Chapter 3 Stage 2-5: Hard"
+    Text = "Clear Astral Reign Chapter 3 Stage 3-5: Hard"
   },
   Task_91380_Desc = {
-    Text = "Clear Astral Reign Chapter 3 Stage 2-5"
+    Text = "Clear Astral Reign Chapter 3-5"
   },
   Task_91381_Desc = {
-    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\" on hard difficulty"
+    Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\": Hard"
   },
   Task_91382_Desc = {
     Text = "Clear Astral Reign Chapter 3: \"Ossuary Gala\""
@@ -26400,7 +26815,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 2 upon obtaining Doresain"
   },
   Task_95836_Name = {
-    Text = "Activate Enlighten 2 when obtaining Doresain"
+    Text = "Enlighten 2 upon obtaining Doresain"
   },
   Task_95836_UnlockCondDesc = {
     Text = "Event @Awaker Dulethain Enlighten Gift Package 2 Event"
@@ -26448,7 +26863,7 @@ Beware of those contour lines.]]
     Text = "Enlighten 6 upon obtaining Doresain"
   },
   Task_95850_Name = {
-    Text = "Activate Enlighten 6 when obtaining Doresain"
+    Text = "Enlighten 6 upon obtaining Doresain"
   },
   Task_95850_UnlockCondDesc = {
     Text = "Event @Awaker Dulethain Enlighten Gift Package 2 Event"
@@ -26566,7 +26981,7 @@ Beware of those contour lines.]]
     Text = "Clear \"Taurus Mad Dance\" on any difficulty"
   },
   Task_96843_Desc = {
-    Text = "Clear \"Wraith of the Line\" on any Difficulty"
+    Text = "Clear \"Wraith of the Line\" on any difficulty"
   },
   Task_96844_Desc = {
     Text = "Clear \"Carnival Freeze\" on Madness Difficulty"
@@ -26578,13 +26993,13 @@ Beware of those contour lines.]]
     Text = "With Ultra Awakeners, win twice in \"Bizzare Sketch\""
   },
   Task_96847_Desc = {
-    Text = "Clear \"Inspiration Invasion\" on any Difficulty"
+    Text = "Clear \"Inspiration Invasion\" on any difficulty"
   },
   Task_96848_Desc = {
     Text = "Clear \"Blood Spread\" on Madness Difficulty"
   },
   Task_96849_Desc = {
-    Text = "Clear \"Blood Spread\" on any Difficulty"
+    Text = "Clear \"Blood Spread\" on any difficulty"
   },
   Task_96850_Desc = {
     Text = "Clear \"Taurus Mad Dance\" on any difficulty"
@@ -26602,7 +27017,7 @@ Beware of those contour lines.]]
     Text = "Clear \"Wraith of the Line\" on any difficulty"
   },
   Task_96855_Desc = {
-    Text = "Clear \"Carnival Freeze\" on any Difficulty"
+    Text = "Clear \"Carnival Freeze\" on any difficulty"
   },
   Task_96856_Desc = {
     Text = "Bizarre Sketch: Realm"
@@ -26617,7 +27032,7 @@ Beware of those contour lines.]]
     Text = "With Caro Awakeners, win once in \"Bizzare Sketch\""
   },
   Task_96860_Desc = {
-    Text = "Clear \"Revolution in Hell\" on any Difficulty"
+    Text = "Clear \"Revolution in Hell\" on any difficulty"
   },
   Task_96861_Desc = {
     Text = "With Chaos Awakeners, win once in \"Bizzare Sketch\""
@@ -26635,7 +27050,7 @@ Beware of those contour lines.]]
     Text = "Clear \"Inspiration Invasion\" on Madness Difficulty"
   },
   Task_96866_Desc = {
-    Text = "Clear \"Nightmare Pile\" on any Difficulty"
+    Text = "Clear \"Nightmare Pile\" on any difficulty"
   },
   Task_96867_Desc = {
     Text = "Bizarre Sketch: Madness"
@@ -26707,37 +27122,37 @@ Beware of those contour lines.]]
     Text = "Complete Daily Quest 3 times"
   },
   Task_97309_Desc = {
-    Text = "Resonate 6 times in Investigation Event \"@1@2\""
+    Text = "Resonate 6 times in Main Story \"@1@2\""
   },
   Task_97309_Desc2 = {
-    Text = "Resonate 6 times in the Investigation Event \"Glutting\""
+    Text = "Resonate 6 times in Main Story \"Glutting\""
   },
   Task_97309_Name2 = {
     Text = "Echo of Gluttony III"
   },
   Task_97310_Desc = {
-    Text = "Resonate 9 times in Investigation Event \"@1@2\""
+    Text = "Resonate 9 times in Main Story \"@1@2\""
   },
   Task_97310_Desc2 = {
-    Text = "\"Resonance 9 times in the investigation event \"Feast\".\""
+    Text = "Resonate 9 times in Main Story \"Feast\""
   },
   Task_97310_Name2 = {
     Text = "Echo of Gluttony IV"
   },
   Task_97311_Desc = {
-    Text = "\"Resonance 2 times in Investigation Event \"@1@2\".\""
+    Text = "Resonate 2 times in Main Story \"@1@2\""
   },
   Task_97311_Desc2 = {
-    Text = "\"Resonance 2 times in the investigation event \"Feast\".\""
+    Text = "Resonate 2 times in Main Story \"Feast\""
   },
   Task_97311_Name2 = {
     Text = "Echo of Gluttony"
   },
   Task_97312_Desc = {
-    Text = "\"Resonance 4 times in Investigation Event \"@1@2\".\""
+    Text = "Resonate 4 times in Main Story \"@1@2\""
   },
   Task_97312_Desc2 = {
-    Text = "\"Resonance 4 times in the investigation event \"Feast\".\""
+    Text = "Resonate 4 times in Main Story \"Feast\""
   },
   Task_97312_Name2 = {
     Text = "Echo of Gluttony II"

@@ -55,5 +55,4 @@ end
 local function onSetup(_, _)
 end
 
-do return Vue.model("ReplenishEnergyModel", modelState):views(modelView):actions(modelAction).setup, (Vue.model("ReplenishEnergyModel", modelState):views(modelView):actions(modelAction)) end
-return Vue.model("ReplenishEnergyModel", modelState):views(modelView):actions(modelAction).setup, Vue.model("ReplenishEnergyModel", modelState):views(modelView):actions(modelAction), onSetup
+return Vue.model("ReplenishEnergyModel", modelState):views(modelView):actions(modelAction):setup(onSetup)

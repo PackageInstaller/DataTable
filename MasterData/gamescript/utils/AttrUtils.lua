@@ -18,11 +18,9 @@ end
 
 function AttrUtils.GetAttrShowVal(val)
   if 0 == val % 1 then
-    do return string.format, "%d" end
-    return string.format, "%d", val
+    return string.format("%d", val)
   else
-    do return tostring end
-    return tostring, val, val
+    return tostring(val)
   end
 end
 
@@ -31,8 +29,7 @@ function AttrUtils.GetAwakerFinalAttr(attrVal, increase)
     return attrVal
   end
   local result = attrVal * (1 + increase)
-  do return math.ceil end
-  return math.ceil, result
+  return math.ceil(result)
 end
 
 function AttrUtils.GetAwakerPhysique(attrVal, increase, breakRate)
@@ -40,8 +37,7 @@ function AttrUtils.GetAwakerPhysique(attrVal, increase, breakRate)
     return attrVal
   end
   local result = attrVal * (1 + increase) * breakRate
-  do return math.ceil end
-  return math.ceil, result
+  return math.ceil(result)
 end
 
 function AttrUtils.GetAttrConfig(tid)
@@ -64,8 +60,7 @@ function AttrUtils.GetAttrDesc(tid)
   if not config then
     return
   end
-  do return LT.Text end
-  return LT.Text, config.AttributeDesc
+  return LT.Text(config.AttributeDesc)
 end
 
 function AttrUtils.CalAttrDesc(awaker, attrDesc, attrKey, attrTid, addValue)
@@ -75,8 +70,7 @@ function AttrUtils.CalAttrDesc(awaker, attrDesc, attrKey, attrTid, addValue)
     local parserEnv = {awaker = awaker}
     local cmdParser = BattleCmdParserClient(parserEnv)
     local value = cmdParser:GetValueByCmd("Formula_" .. battleApiKey)
-    do return LT.Textf, attrDesc end
-    return LT.Textf, attrDesc, value, nil, nil
+    return LT.Textf(attrDesc, value)
   end
   local attrVal = awaker.attrs[attrKey] or 0
   attrKey = string.gsub(attrKey, AttrUtils.IncreaseKey, "")
@@ -95,8 +89,7 @@ function AttrUtils.PhysiqueToMaxHp(awaker, physique)
   local AwakerDataUtils = require("Data.AwakerDataUtils")
   local currBreakthroughStar, _ = AwakerDataUtils.GetBreakAndPotencyLevel(awaker)
   local hpMultipliers = DT.Constant.HpMultiplier.Data
-  do return math.ceil end
-  return math.ceil, physique * (hpMultipliers[currBreakthroughStar + 1] or 1)
+  return math.ceil(physique * (hpMultipliers[currBreakthroughStar + 1] or 1))
 end
 
 function AttrUtils.GetAwakersAccountLvBattleCurve(targetAwakerTidList, awakerLevelDict, playerLevel)
@@ -123,8 +116,7 @@ function AttrUtils.GetAwakersAccountLvBattleCurve(targetAwakerTidList, awakerLev
   end
   local averageLevel = math.ceil(totalLevel / 4)
   if playerLevel <= averageLevel then
-    do return math.ceil end
-    return math.ceil, (averageLevel + playerLevel) / 2, pairs(awakerTidList)
+    return math.ceil((averageLevel + playerLevel) / 2)
   else
     return playerLevel
   end

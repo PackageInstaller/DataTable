@@ -364,8 +364,7 @@ function M.get_channel_voice_info(channel_id)
 end
 
 function M.get_history_channel_voice_infos()
-  do return utils.deepcopy end
-  return utils.deepcopy, channel_voice_date_map
+  return utils.deepcopy(channel_voice_date_map)
 end
 
 function M.report(channel_id, report_type_id, report_desc, player_id, extend_data, cb)
@@ -480,14 +479,12 @@ local function inner_renew_token_with_params(renew_channel_id)
 end
 
 function M.get_joined_channels()
-  do return utils.deepcopy, M._get_joined_channels_inner() end
-  return utils.deepcopy, M._get_joined_channels_inner()
+  return utils.deepcopy(M._get_joined_channels_inner())
 end
 
 function M._get_joined_channels_inner()
   if voice_vendor and voice_vendor.get_joined_channels then
-    do return end
-    return voice_vendor.get_joined_channels, nil
+    return voice_vendor.get_joined_channels()
   else
     return {
       channels = {}
@@ -671,8 +668,7 @@ end
 
 function M.is_support_token_join()
   if voice_vendor then
-    do return end
-    return voice_vendor.is_support_token_join, nil
+    return voice_vendor.is_support_token_join()
   end
   return false
 end
@@ -798,8 +794,7 @@ end
 
 function M.set_client_role(_role)
   if voice_vendor then
-    do return voice_vendor.set_client_role end
-    return voice_vendor.set_client_role, _role
+    return voice_vendor.set_client_role(_role)
   end
 end
 
@@ -1049,8 +1044,7 @@ end
 
 function M.get_mute_remote_config_by_user()
   if mute_remote_cache_by_user then
-    do return utils.deepcopy end
-    return utils.deepcopy, mute_remote_cache_by_user
+    return utils.deepcopy(mute_remote_cache_by_user)
   else
     return {}
   end
@@ -1295,40 +1289,35 @@ end
 
 function M.get_count(type)
   if voice_vendor then
-    do return voice_vendor.get_count end
-    return voice_vendor.get_count, type
+    return voice_vendor.get_count(type)
   end
   return 0
 end
 
 function M.get_application_volume(type)
   if voice_vendor then
-    do return voice_vendor.get_application_volume end
-    return voice_vendor.get_application_volume, type
+    return voice_vendor.get_application_volume(type)
   end
   return 0
 end
 
 function M.is_application_mute(type)
   if voice_vendor then
-    do return voice_vendor.is_application_mute end
-    return voice_vendor.is_application_mute, type
+    return voice_vendor.is_application_mute(type)
   end
   return false
 end
 
 function M.enumerate_playback_devices()
   if voice_vendor then
-    do return end
-    return voice_vendor.enumerate_playback_devices, nil
+    return voice_vendor.enumerate_playback_devices()
   end
   return {}
 end
 
 function M.enumerate_recording_devices()
   if voice_vendor then
-    do return end
-    return voice_vendor.enumerate_recording_devices, nil
+    return voice_vendor.enumerate_recording_devices()
   end
   return {}
 end
@@ -1359,16 +1348,14 @@ end
 
 function M.get_default_device(type)
   if voice_vendor then
-    do return voice_vendor.get_default_device end
-    return voice_vendor.get_default_device, type
+    return voice_vendor.get_default_device(type)
   end
   return {}
 end
 
 function M.get_device(type, index)
   if voice_vendor then
-    do return voice_vendor.get_device, type end
-    return voice_vendor.get_device, type, index
+    return voice_vendor.get_device(type, index)
   end
   return {}
 end
@@ -1405,16 +1392,14 @@ end
 
 function M.get_playback_device()
   if voice_vendor then
-    do return end
-    return voice_vendor.get_playback_device, nil
+    return voice_vendor.get_playback_device()
   end
   return ""
 end
 
 function M.get_playback_device_info()
   if voice_vendor then
-    do return end
-    return voice_vendor.get_playback_device_info, nil
+    return voice_vendor.get_playback_device_info()
   end
   return {}
 end
@@ -1427,16 +1412,14 @@ end
 
 function M.get_recording_device()
   if voice_vendor then
-    do return end
-    return voice_vendor.get_recording_device, nil
+    return voice_vendor.get_recording_device()
   end
   return ""
 end
 
 function M.get_recording_device_info()
   if voice_vendor then
-    do return end
-    return voice_vendor.get_recording_device_info, nil
+    return voice_vendor.get_recording_device_info()
   end
   return {}
 end
@@ -1485,36 +1468,31 @@ end
 
 function M.is_start_echo_test_process()
   if voice_vendor then
-    do return end
-    return voice_vendor.is_start_echo_test_process, nil
+    return voice_vendor.is_start_echo_test_process()
   end
 end
 
 function M.is_start_lastmile_probe_test_process()
   if voice_vendor then
-    do return end
-    return voice_vendor.is_start_lastmile_probe_test_process, nil
+    return voice_vendor.is_start_lastmile_probe_test_process()
   end
 end
 
 function M.is_start_playback_device_test_process()
   if voice_vendor then
-    do return end
-    return voice_vendor.is_start_playback_device_test_process, nil
+    return voice_vendor.is_start_playback_device_test_process()
   end
 end
 
 function M.is_start_recording_device_test_process()
   if voice_vendor then
-    do return end
-    return voice_vendor.is_start_recording_device_test_process, nil
+    return voice_vendor.is_start_recording_device_test_process()
   end
 end
 
 function M.is_start_audio_device_loopback_test_process()
   if voice_vendor then
-    do return end
-    return voice_vendor.is_start_audio_device_loopback_test_process, "is_start_audio_device_loopback_test_process"
+    return voice_vendor.is_start_audio_device_loopback_test_process()
   end
 end
 

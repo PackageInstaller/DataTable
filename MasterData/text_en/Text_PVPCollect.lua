@@ -12,7 +12,7 @@ local Text_PVPCollect = readonly({
     Text = "From the Mist Realm"
   },
   PVPCollect_121139_UnknownName = {
-    Text = "Reunion Wish"
+    Text = "Reunion's Wish"
   },
   PVPCollect_124898_UnknownName = {
     Text = "Orbis Fatum"
@@ -29,7 +29,9 @@ local Text_PVPCollect = readonly({
   PVPCollect_132237_UnknownName = {
     Text = "For the New World"
   },
-  PVPCollect_141356_UnknownName = {Text = "Hollow one"},
+  PVPCollect_141356_UnknownName = {
+    Text = "The Hollow One"
+  },
   PVPCollect_145480_UnknownName = {
     Text = "Cetus-Devouring Storm"
   },
@@ -39,8 +41,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "Suggested Translation"
   },
-  PVPCollect_149734_UnknownName = {
-    Text = "Permanent New Chapter"
+  PVPCollect_152050_UnknownName = {
+    Text = "Pages Ever New"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "Nightborn Evil"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "Suggested Translation"
   },
   PVPCollect_18229_UnknownName = {
     Text = "Funus Aeternum"
@@ -144,7 +152,7 @@ local Text_PVPCollect = readonly({
     Text = "Undying Thunder"
   },
   PVPCollect_89432_UnknownName = {
-    Text = "Derison of Destiny"
+    Text = "Derision of Destiny"
   },
   PVPCollect_94570_UnknownName = {
     Text = "Voracious Resolve"
@@ -156,7 +164,7 @@ local Text_PVPCollect = readonly({
     Text = "Beachside Memento"
   },
   PVPCollect_98256_UnknownName = {
-    Text = "The Unfading Sun"
+    Text = "Undying Sun"
   },
   PVPCollect_99103_UnknownName = {Text = "Void Hues"},
   PVPCollect_99738_UnknownName = {

@@ -14,16 +14,20 @@ SettingExtension = {
   login = {
     models = {
       "LoginCharacterCreateModel",
-      "LoginServerSelectModel"
+      "LoginServerSelectModel",
+      "LoginAccountListModel"
     },
     controllers = {
       "LoginCharacterCreateController",
-      "LoginServerSelectController"
+      "LoginServerSelectController",
+      "LoginAccountListController"
     },
     views = {
       "LoginSetGenderView",
       "LoginSetNameView",
-      "LoginServerSelectView"
+      "LoginServerSelectView",
+      "LoginAccountListView",
+      "LoginAccountNoteInputView"
     }
   },
   mail = {
@@ -204,7 +208,7 @@ SettingExtension = {
       "AwakerPopupExchangeTipView"
     }
   },
-  copy = {
+  Copy = {
     models = {
       "CopyExtModel",
       "CopyMainModel",
@@ -212,11 +216,13 @@ SettingExtension = {
       "CopySettleModel",
       "CopyVindicateModel",
       "CopyStageDetailModel",
-      "CopyStoryGuideModel"
+      "CopyStoryGuideModel",
+      "CopyChapterModel"
     },
     controllers = {
       "CopyController",
-      "CopyStageDetailController"
+      "CopyStageDetailController",
+      "CopyChapterController"
     },
     views = {
       "CopyMainView",
@@ -232,7 +238,12 @@ SettingExtension = {
       "CopyRelicStrengthView",
       "SubplotAvgReviewView",
       "CopySpecialBranchView",
-      "CopyStoryGuideView"
+      "CopyStoryGuideView",
+      "CopyAchieveView",
+      "CopyStarView",
+      "CopyProgressRewardView",
+      "CopyRelicGroupView",
+      "CopyChapterView"
     }
   },
   copyReview = {
@@ -268,23 +279,6 @@ SettingExtension = {
     },
     views = {
       "DonationBoxView"
-    }
-  },
-  shop = {
-    models = {
-      "ShopExtModel",
-      "DiamondShopModel",
-      "ShopOneKeyPurchaseModel"
-    },
-    controllers = {
-      "ShopController"
-    },
-    views = {
-      "ShopViewBase",
-      "ActivityShopView",
-      "MainShopView",
-      "DiamondShopView",
-      "ShopOneKeyPurchaseView"
     }
   },
   alchemy = {
@@ -325,7 +319,8 @@ SettingExtension = {
     },
     views = {
       "AwakerPaintingView",
-      "AwakerSelectShowingView"
+      "AwakerSelectShowingView",
+      "AwakerCardAppearanceView"
     }
   },
   social = {
@@ -339,6 +334,13 @@ SettingExtension = {
       "SocialRankView",
       "SocialAwakerChooseView"
     }
+  },
+  MainInterface = {
+    models = {},
+    controllers = {
+      "RenameController"
+    },
+    views = {"RenameView"}
   },
   dungeons = {
     models = {
@@ -473,7 +475,8 @@ SettingExtension = {
       "PvpController"
     },
     views = {
-      "PvpDraftView"
+      "PvpDraftView",
+      "PVPTrainCardSelectView"
     }
   },
   seasonRotation = {
@@ -488,13 +491,72 @@ SettingExtension = {
   },
   pvpCollection = {
     models = {
-      "PvpCollectionModel"
+      "PvpCollectionModel",
+      "PvpCollectionListModel"
     },
     controllers = {
       "PvpCollectionController"
     },
     views = {
-      "PvpCollectionMainView"
+      "PvpCollectionMainView",
+      "PvpCollectionListView"
+    }
+  },
+  pvpFriend = {
+    models = {
+      "PvpFriendModel"
+    },
+    controllers = {
+      "PvpFriendController"
+    },
+    views = {
+      "PvpFriendMatchListView",
+      "PvpFriendMatchPopTipView",
+      "PvpFriendMatchWaitView",
+      "PvpFriendMatchWaitFormationView"
+    }
+  },
+  pvpLobby = {
+    models = {
+      "PvpLobbyModel"
+    },
+    controllers = {
+      "PvpLobbyController"
+    },
+    views = {
+      "PvpLobbyMainView",
+      "PvpLobbyMatchingView",
+      "PvpLobbyMatchRstView",
+      "PvpLobbyFightRecordView",
+      "PvpLobbyRankView",
+      "PvpLobbyReplayWaitView"
+    }
+  },
+  pvpSettle = {
+    models = {},
+    controllers = {},
+    views = {
+      "PvpSettleVictoryView",
+      "PvpSettleDefeatView",
+      "PvpSettleDataView",
+      "PvpSettleRankView"
+    }
+  },
+  pvpTeam = {
+    models = {
+      "PvpTeamModel"
+    },
+    controllers = {
+      "PvpTeamController"
+    },
+    views = {
+      "PvpTeamBuildMainView",
+      "PvpTeamBuildMainOnlyEditView",
+      "PvpFriendGameTeamView",
+      "PvpPasswordTeamView",
+      "PvpTeamRenameView",
+      "PvpTeamSingleBuildView",
+      "PvpTeamMultiBuildView"
     }
   },
   battle = {
@@ -629,7 +691,7 @@ SettingExtension = {
   },
   summon = {
     models = {
-      "SummonModel",
+      "SummonPanelModel",
       "SummonCategorySelectModel"
     },
     controllers = {
@@ -637,7 +699,19 @@ SettingExtension = {
       "SummonCategorySelectController"
     },
     views = {
-      "SummonPriorityNotEnoughView"
+      "SummonPriorityNotEnoughView",
+      "SummonView",
+      "SummonResultView",
+      "SummonedAwakerView",
+      "SummonSkinResultView",
+      "SummonNewItemView",
+      "SummonOptionalLimitView",
+      "SummonSelectAwakerView",
+      "SummonUpAwakerWeaponView",
+      "SummonSkinResultNextView",
+      "SummonCareerSelectView",
+      "SummonIntroView",
+      "SummonSelectLimitView"
     }
   },
   alertConfirm = {
@@ -699,6 +773,18 @@ SettingExtension = {
       "ReplenishEnergyView"
     }
   },
+  resonance = {
+    models = {
+      "ResonanceModel"
+    },
+    controllers = {
+      "ResonanceController"
+    },
+    views = {
+      "ResonanceMainView",
+      "ResonanceResetConfirmView"
+    }
+  },
   itemBuy = {
     views = {
       "ItemBuyView"
@@ -726,6 +812,7 @@ SettingExtension = {
     views = {
       "ItemUseView",
       "EnergyItemUseView",
+      "EnergyItemPayView",
       "AwakerLevelUpItemUseView"
     }
   },
@@ -844,8 +931,90 @@ SettingExtension = {
     views = {
       "KeeperSkillView",
       "KeeperSkillObtainView",
-      "BattlePopupKeeperSkillTip",
-      "WorldStageMainPanel"
+      "BattlePopupKeeperSkillTip"
+    }
+  },
+  Pvp = {
+    controllers = {
+      "PvpReplayRoundController"
+    },
+    views = {
+      "PvpBattleFailTip",
+      "PvpBattleWinTip",
+      "PvpReplayRoundView"
+    }
+  },
+  WorldStage = {
+    models = {
+      "WorldStageMainModel"
+    },
+    controllers = {
+      "WorldStageMainController"
+    },
+    views = {
+      "WorldStageMainView",
+      "WorldStageStarDetailView",
+      "WorldStageBattleSettleTip",
+      "WorldStageGetAwardTip",
+      "WorldStageEnterView",
+      "WorldStageOpeningAnim",
+      "WorldStageRelicShowView",
+      "WorldStageShopConfirmView",
+      "WorldStageBattleRewardView",
+      "WorldStageEventView",
+      "WorldStageCardFlyView",
+      "WorldStageNewShopView",
+      "WorldStageBattleCardView",
+      "WorldStageDescView",
+      "WorldStageDailyChallengeDescView",
+      "WorldStageCardViewEx",
+      "WorldStageShopCardView",
+      "WorldStageEventOptionView",
+      "WorldStageRelicThreeSelectView",
+      "WorldStageCardSelectView",
+      "WorldStageRelicSelectView",
+      "WorldStageSelectSingleCardView",
+      "WorldStageCopyAwakerSelectionView"
+    }
+  },
+  DiamondShop = {
+    models = {
+      "DiamondShopModel"
+    },
+    views = {
+      "DiamondShopView",
+      "DiamondDonateFundView"
+    }
+  },
+  ChargeShop = {
+    models = {
+      "ChargeModel"
+    },
+    controllers = {
+      "ChargeController"
+    },
+    views = {
+      "ChargeView",
+      "ChargeVoucherCostConfirmView"
+    }
+  },
+  MainShop = {
+    models = {
+      "ShopExtModel",
+      "MainShopModel"
+    },
+    controllers = {
+      "MainShopController"
+    },
+    views = {
+      "MainShopView",
+      "ActivityShopView",
+      "MainShopOneKeyPurchaseView",
+      "MainShopSingleBuyConfirmView",
+      "MainShopGiftBagBuyConfirmView",
+      "MainShopLimitView",
+      "MainShopEnergyMonthCardTips",
+      "MainShopMonthCardRewardView"
     }
   }
 }

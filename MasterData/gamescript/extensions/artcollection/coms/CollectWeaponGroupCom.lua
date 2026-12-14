@@ -28,7 +28,7 @@ end
 
 function CollectWeaponGroupCom:_UpdateShowCollectionTidList()
   local showCollectionTidList = ArtCollectionModel.Instance:GetWeaponCollectionTidList()
-  table.sort(showCollectionTidList, CollectionHallSortUtils.SortWeaponBySchool)
+  table.sort(showCollectionTidList, CollectionHallSortUtils.CommonSort)
   self._showCollectionTidList = showCollectionTidList
 end
 
@@ -75,8 +75,7 @@ function CollectWeaponGroupCom:_FillWeaponCell(cellGO, index)
     if not isUnlock then
       return false
     end
-    do return RedPointDataUtils.IsShowCollectionItem end
-    return RedPointDataUtils.IsShowCollectionItem, collectTid
+    return RedPointDataUtils.IsShowCollectionItem(collectTid)
   end)
   self:AddButtonClickListener(cellUI.uiNode, function()
     if not isUnlock then

@@ -165,22 +165,19 @@ end
 function ItemUsePanel:BindText()
   local binder = self.binder
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, "Event_ItemUseTitle"
+    return LT.Text("Event_ItemUseTitle")
   end)
   binder:BindToText(self.ui.Text_Item_Name, function()
     local cfg = ItemDataUtils.GetItemConfig(tonumber(self.itemId))
     return cfg.Name or ""
   end)
   binder:BindToText(self.ui.Text_Have, function()
-    local num = ItemDataUtils.GetItemNum(self.itemId)
+    local num = UICurrencyUtils.FormatTradeNum(ItemDataUtils.GetItemNum(self.itemId))
     local minUseCount = ItemDataUtils.GetMinUseCount(self.itemId)
     if minUseCount > 1 then
-      do return LT.Textf, "Event_ItemOwnCnt" end
-      return LT.Textf, "Event_ItemOwnCnt", num .. "/" .. minUseCount, "/", minUseCount
+      return LT.Textf("Event_ItemOwnCnt", num .. "/" .. minUseCount)
     end
-    do return LT.Textf, "Event_ItemOwnCnt" end
-    return LT.Textf, "Event_ItemOwnCnt", num, "/", minUseCount
+    return LT.Textf("Event_ItemOwnCnt", num)
   end)
   binder:BindToText(self.ui.Text_Describe, function()
     local cfg = ItemDataUtils.GetItemConfig(tonumber(self.itemId))
@@ -194,16 +191,13 @@ function ItemUsePanel:BindText()
     return "Event_ItemUseCnt"
   end)
   binder:BindToText(self.ui.Text_Min, function()
-    do return LT.Text end
-    return LT.Text, MINBUYCOUNT
+    return LT.Text(MINBUYCOUNT)
   end)
   binder:BindToText(self.ui.Text_Max, function()
-    do return LT.Text end
-    return LT.Text, self.maxUseCount
+    return LT.Text(self.maxUseCount)
   end)
   binder:BindToText(self.ui.Text_Quantity, function()
-    do return LT.Text end
-    return LT.Text, self.addNum.value
+    return LT.Text(self.addNum.value)
   end)
   self.ui.Text_Item_Num:SetActive(false)
   self.ui.Text_Price:SetActive(false)
@@ -254,8 +248,7 @@ function ItemUsePanel:OnConfirmClick()
       
       local addValue = energyItemNum * self.addNum.value
       if addValue > 0 then
-        do return GetEnergyCheckUtils.EnergyIsOverMax end
-        return GetEnergyCheckUtils.EnergyIsOverMax, addValue
+        return GetEnergyCheckUtils.EnergyIsOverMax(addValue)
       else
         return false
       end

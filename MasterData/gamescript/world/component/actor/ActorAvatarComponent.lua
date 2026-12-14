@@ -41,13 +41,11 @@ function ActorAvatarComponent:GetGameObject()
 end
 
 function ActorAvatarComponent:FindGameObject(name)
-  do return UIRootMgr.FindChild, self.gameObject.transform end
-  return UIRootMgr.FindChild, self.gameObject.transform, name
+  return UIRootMgr.FindChild(self.gameObject.transform, name)
 end
 
 function ActorAvatarComponent:GetBoneNode(boneName)
-  do return UIRootMgr.FindChild, self.gameObject.transform end
-  return UIRootMgr.FindChild, self.gameObject.transform, boneName
+  return UIRootMgr.FindChild(self.gameObject.transform, boneName)
 end
 
 function ActorAvatarComponent:SetAvatarRot(x, y, z)

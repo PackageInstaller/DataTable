@@ -386,7 +386,7 @@ end
 function RankBaseMO:GetPlayersNum()
   local rankType = self.type
   local seasonTid = self.seasonTid
-  return RankModel.Instance:GetRankLengthData(rankType, seasonTid) or 0
+  return RankModel.Instance:GetRankParticipantCnt(rankType, seasonTid)
 end
 
 function RankBaseMO:GetTitleAndIcon()

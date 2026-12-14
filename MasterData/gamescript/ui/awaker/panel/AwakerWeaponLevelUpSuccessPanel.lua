@@ -16,8 +16,7 @@ function AwakerWeaponLevelUpSuccessPanel:OnBind(binder)
     binder:SetText(self.ui.Text_Level_After, "Lv." .. levelChange.after)
     self.ui.Image_Level_V_Arrow:SetActive(levelChange.after > levelChange.before)
   end, function()
-    do return self.model.GetEnhanceLevelPreview end
-    return self.model.GetEnhanceLevelPreview, self.model
+    return self.model:GetEnhanceLevelPreview()
   end)
   binder:BindComponent(WeaponAttrComp(self.ui.UI_Awaker_Item_Weapon_Attribute, self.model, true))
   binder:BindButtonClick(self.ui.Btn_Mask, function()

@@ -149,15 +149,13 @@ function STR.get_root_host_from_host(origin_host)
       local second_last = parts[#parts - 1]
       if second_level_suffix[second_last] then
         if #parts >= 3 then
-          do return table.concat, parts, ".", #parts - 2 end
-          return table.concat, parts, ".", #parts - 2, #parts
+          return table.concat(parts, ".", #parts - 2, #parts)
         else
           return host
         end
       end
     end
-    do return table.concat, parts, ".", #parts - 1 end
-    return table.concat, parts, ".", #parts - 1, #parts, #parts
+    return table.concat(parts, ".", #parts - 1, #parts)
   end
   
   local host = origin_host

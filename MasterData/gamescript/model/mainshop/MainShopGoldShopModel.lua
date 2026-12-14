@@ -9,8 +9,7 @@ local function createState()
   end
   
   function state.refreshTimes()
-    do return end
-    return MainShopDataUtils.GetGoldShopRefreshRemainTimes, nil
+    return MainShopDataUtils.GetGoldShopRefreshRemainTimes()
   end
   
   function state.refreshPrice()

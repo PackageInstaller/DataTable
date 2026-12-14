@@ -40,15 +40,6 @@ local Text_AwakerConfig = readonly({
     Text = "Kawamura Midori"
   },
   AwakerConfig_130226_Weight = {Text = "?"},
-  AwakerConfig_130384_Age = {Text = "?"},
-  AwakerConfig_130384_Gender = {Text = "Wanita"},
-  AwakerConfig_130384_Gi = {Text = "?"},
-  AwakerConfig_130384_Height = {Text = "?"},
-  AwakerConfig_130384_Name = {Text = "Tsathoggua"},
-  AwakerConfig_130384_Painter = {Text = "Bara bara"},
-  AwakerConfig_130384_Title = {Text = "Tsathoggua"},
-  AwakerConfig_130384_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_130384_Weight = {Text = "?"},
   AwakerConfig_130901_Age = {Text = "13 Juli"},
   AwakerConfig_130901_AwakerIntroduction = {
     Text = "·Gadis ceria yang merindukan persahabatan, dapat terinspirasi dari Exalt rekan dan melepaskan serangan untuk berkolaborasi dengan rekan dalam mengejar musuh. \n·Meriam besar yang mengerikan yang tidak sebanding dengan tubuhnya yang ramping, dengan rakus menelan energi, pusaran yang dihasilkan saat belenggu terlepas akan segera meratakan segalanya di sekitarnya. \n·Pada tingkat ini, akan membawa Mosk dan Ramona, Ogier dengan tingkat 50, tingkat keterampilan 5, dan Mencerahkan 3, mendapatkan 200 poin kerusakan tentakel di awal pertempuran, menarik 3 kartu di awal giliran, mendapatkan 3 poin Arithmetica, dan Awakener lainnya mendapatkan 50 poin Aliemus."
@@ -184,7 +175,7 @@ local Text_AwakerConfig = readonly({
     Text = "Lotan: Cetarchon"
   },
   AwakerConfig_145363_VoiceActor = {
-    Text = "Miyako Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_147397_Age = {Text = "7 Maret"},
   AwakerConfig_147397_Characteristic = {
@@ -207,6 +198,66 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_147397_VoiceActor = {
     Text = "Okamoto Mika"
   },
+  AwakerConfig_148578_Age = {Text = "5 Mei"},
+  AwakerConfig_148578_AwakerIntroduction = {
+    Text = "·Dahulu ia seorang kesatria yang tewas dengan dendam membara. Kini, lumpur hitam yang tak terkendali masih bergolak di dalam tubuhnya. Ia bertarung demi sesuatu yang baru ditemukan dan layak dilindungi.\n·Seiring Gejolak Tersembunyi terus terkumpul, Kerusakan yang dihasilkan semakin besar, tetapi beban yang ditanggungnya sendiri juga semakin berat. Pada saat genting, ia akan mengubah seluruh Gejolak Tersembunyi menjadi kekuatan pelindung.\n·Dalam level ini, Ogier: Oathbound akan bertarung dengan Tingkat 50, Tingkat skill 5, dan Mencerahkan 3. Pada awal giliran, ambil 3 kartu dan dapatkan 3 Arithmetica. Semua Awakener mendapatkan 20 Aliemus."
+  },
+  AwakerConfig_148578_Gender = {Text = "Pria"},
+  AwakerConfig_148578_Introduction = {
+    Text = "Jangan dengarkan Bisikan yang penuh godaan itu, Dia akan menuntunmu langsung jatuh ke neraka. Jalan telah bercabang di depan mata, menuju pembantaian atau Pembela, jawabannya ada di dalam hatimu."
+  },
+  AwakerConfig_148578_Name = {
+    Text = "Ogier: Oathbound"
+  },
+  AwakerConfig_148578_Painter = {Text = "Bara bara"},
+  AwakerConfig_148578_SummonSlogan = {
+    Text = "Sang ksatria kembali mengangkat perisai dan tombak ke arah bayangan yang tak terkalahkan, ia akan meraih kejayaan untuk dirinya sendiri, atau menjemput kematian."
+  },
+  AwakerConfig_148578_Title = {
+    Text = "Ogier: Oathbound"
+  },
+  AwakerConfig_148578_VoiceActor = {Text = "Otowa Rina"},
+  AwakerConfig_151844_Age = {
+    Text = "22 Februari"
+  },
+  AwakerConfig_151844_AwakerIntroduction = {
+    Text = "·Penyihir yang malas namun berpengetahuan luas, mampu meracik ramuan dengan berbagai khasiat untuk membantu sekutu atau mengganggu musuh, tetapi setiap tindakannya membuatnya tertidur sejenak.\n·Jika orang yang dihargainya terancam atau disakiti, dia yang biasanya acuh tak acuh akan memancarkan Kekuatan yang membuat merinding. Tak ada musuh yang bisa menanggung amarahnya tanpa terluka.\n·Dalam stage ini, Vivian dan Lotan akan dibawa bertarung dengan Tingkat 50, skill tingkat 5, dan Mencerahkan 3. Saat pertempuran dimulai, akan mendapatkan 300 Kekuatan, menarik 2 kartu tambahan setiap ronde, dan mendapatkan 2 Arithmetica."
+  },
+  AwakerConfig_151844_Gender = {Text = "Wanita"},
+  AwakerConfig_151844_Introduction = {
+    Text = "Jangan ganggu tidur sang penyihir, atau dia akan melampiaskan amarahnya yang tak tertahankan padamu."
+  },
+  AwakerConfig_151844_Name = {Text = "Vivian"},
+  AwakerConfig_151844_Painter = {Text = "Bara bara"},
+  AwakerConfig_151844_SummonSlogan = {
+    Text = "Bencana besar yang tak menyisakan seorang pun akan segera datang? Baiklah, baiklah, biarkan dia tidur sedikit lebih lama…"
+  },
+  AwakerConfig_151844_Title = {Text = "Vivian"},
+  AwakerConfig_151844_VoiceActor = {
+    Text = "Yuduki Kazuka"
+  },
+  AwakerConfig_151844_Weight = {
+    Text = "Kau punya sopan santun?"
+  },
+  AwakerConfig_153811_Age = {Text = "?"},
+  AwakerConfig_153811_Gender = {Text = "Pria"},
+  AwakerConfig_153811_Gi = {Text = "?"},
+  AwakerConfig_153811_Height = {Text = "?"},
+  AwakerConfig_153811_Introduction = {
+    Text = "Teks sementara"
+  },
+  AwakerConfig_153811_Name = {
+    Text = "Tulu: Sovereign"
+  },
+  AwakerConfig_153811_Painter = {Text = "Bara bara"},
+  AwakerConfig_153811_SummonSlogan = {
+    Text = "Teks sementara"
+  },
+  AwakerConfig_153811_Title = {
+    Text = "Tulu: Sovereign"
+  },
+  AwakerConfig_153811_VoiceActor = {Text = "Maruna"},
+  AwakerConfig_153811_Weight = {Text = "?"},
   AwakerConfig_15560_Age = {Text = "28 Oktober"},
   AwakerConfig_15560_AwakerIntroduction = {
     Text = "·Melalui Rouse dan Kartu perintah, dapat dengan cepat menumpuk <RetaliateIconKeywords:Counter>, semakin tinggi kerusakan yang ditimbulkan, semakin banyak <RetaliateIconKeywords:Counter> yang didapat. \n·Semakin tinggi <RetaliateIconKeywords:Counter> saat ini, semakin tinggi kerusakan kelompok yang ditimbulkan oleh Exalt, jika hanya ada 1 musuh, Exalt juga dapat menyebabkan 1 kerusakan tambahan. \n·Dalam level ini, akan membawa Pandia tingkat 50, tingkat keterampilan 5, dan Mencerahkan 3 ke dalam pertempuran, musuh di putaran pertama akan mendapatkan Memperkuat."
@@ -228,7 +279,9 @@ local Text_AwakerConfig = readonly({
     Text = "Jangan mudah percaya pada manisnya penampilan, di balik semangat yang berapi-api mungkin tersembunyi iblis jahat."
   },
   AwakerConfig_15560_Title = {Text = "Pandia"},
-  AwakerConfig_15560_VoiceActor = {Text = "Jeruk Yuki"},
+  AwakerConfig_15560_VoiceActor = {
+    Text = "Tachibana Yuki"
+  },
   AwakerConfig_15562_Age = {Text = "31 Januari"},
   AwakerConfig_15562_AwakerIntroduction = {
     Text = "· Pada akhir giliran, jika ‘Api Hijau’ ada di tangan atau ruang superdimensi, maka akan naik level menjadi <DerivativeCardKeywords_19:‘Api Hijau yang Terkorup’>, setelah naik level dapat menyebabkan kerusakan yang lebih tinggi dan <IntoxicationIconKeywords:Racun>.\n· Dalam menghadapi kerusakan multi-lapis, dengan ‘Cahaya yang menggoda’ dapat memperoleh beberapa ‘Api Hijau’.\n· Kegilaan meledak dapat membebaskan semua kartu Liz di tangan tanpa konsumsi aritmetika, mengumpulkan banyak ‘Api Hijau’ akan dapat menyebabkan kerusakan ledakan yang sangat tinggi.\n· Dalam bab ini, akan ada Liz pada level 50, level keterampilan 5, Mencerahkan 3, setiap putaran akan mendapatkan 7 poin <PowerIconKeywords:Kekuatan>, 15 poin Kegilaan, dan setelah dimulainya putaran superdimensi akan mendapatkan 100 poin Kegilaan. Musuh di putaran pertama akan mendapatkan penguatan."
@@ -250,9 +303,7 @@ local Text_AwakerConfig = readonly({
     Text = "Ujung kaki yang berputar menanggung mimpi-mimpinya, hasratnya, serta api hijau muda yang menyala dari kebencian dan keputusasaan setelah segalanya hancur."
   },
   AwakerConfig_15562_Title = {Text = "Liz"},
-  AwakerConfig_15562_VoiceActor = {
-    Text = "Qingchi Yuhua"
-  },
+  AwakerConfig_15562_VoiceActor = {Text = "Aoike Yuka"},
   AwakerConfig_15562_Weight = {Text = "?"},
   AwakerConfig_15563_Age = {Text = "20 Agustus"},
   AwakerConfig_15563_AwakerIntroduction = {
@@ -273,7 +324,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15563_Title = {Text = "Tulu"},
   AwakerConfig_15563_VoiceActor = {
-    Text = "Miyako Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15564_Age = {Text = "20 Mei"},
   AwakerConfig_15564_AwakerIntroduction = {
@@ -295,7 +346,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15564_Title = {Text = "Goliath"},
   AwakerConfig_15564_VoiceActor = {
-    Text = "Shigetsugu Kinoshita"
+    Text = "Kinoshita Akitsugu"
   },
   AwakerConfig_15564_Weight = {Text = "?"},
   AwakerConfig_15565_Age = {Text = "29 Juli"},
@@ -344,7 +395,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15566_Title = {Text = "Celeste"},
   AwakerConfig_15566_VoiceActor = {
-    Text = "Fujiwara Momoko"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15566_Weight = {Text = "?"},
   AwakerConfig_15567_Age = {
@@ -415,7 +466,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15569_Title = {Text = "Lotan"},
   AwakerConfig_15569_VoiceActor = {
-    Text = "Miyako Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15570_Age = {Text = "11 Januari"},
   AwakerConfig_15570_Characteristic = {
@@ -435,7 +486,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15570_Title = {Text = "Doll"},
   AwakerConfig_15570_VoiceActor = {
-    Text = "Yutani Kayo"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15571_Age = {Text = "9-Sep"},
   AwakerConfig_15571_AwakerIntroduction = {
@@ -460,7 +511,9 @@ local Text_AwakerConfig = readonly({
     Text = "Baik sapu maupun senjata, dia bisa menggunakannya dengan sangat anggun."
   },
   AwakerConfig_15571_Title = {Text = "Karen"},
-  AwakerConfig_15571_VoiceActor = {Text = "Nikou Yuki"},
+  AwakerConfig_15571_VoiceActor = {
+    Text = "Ninomiya Yukino"
+  },
   AwakerConfig_15572_Age = {Text = "1-Apr"},
   AwakerConfig_15572_AwakerIntroduction = {
     Text = "·Aliemus Muliakan dapat menyebabkan ker damage area dan menggambar kartu, semakin banyak Kartu perintah, status, atau Kartu gejala yang digambar, semakin banyak jumlah kerusakan yang dihasilkan.\n·\"Hilang！\"dapat mengocok kembali tangan, sekaligus membuang status atau Kartu gejala dan mendapatkan Aliemus.\n·\"Menggambar dari jarak jauh\"mengambil kartu dari ruang Ultra untuk mendapatkan ker damage besar dan sumber daya Aritmetika.\n·Dalam level ini, akan menyertakan Casiah tingkat 50, keterampilan tingkat 5, dan Mencerahkan 3, musuh bos pada serangan pertama akan mendapatkan penguatan."
@@ -484,9 +537,7 @@ local Text_AwakerConfig = readonly({
     Text = "Mengubah barang berwujud menjadi sesuatu bukanlah sulap. Penampilannya dapat mencuri jiwa."
   },
   AwakerConfig_15572_Title = {Text = "Casiah"},
-  AwakerConfig_15572_VoiceActor = {
-    Text = "Rin Shichirou"
-  },
+  AwakerConfig_15572_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15573_Age = {Text = "8 Juni"},
   AwakerConfig_15573_Characteristic = {
     Text = "Kerusakan Berulang    Menembus Pertahanan"
@@ -505,7 +556,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15573_Title = {Text = "Aurita"},
   AwakerConfig_15573_VoiceActor = {
-    Text = "Yukari Tamura"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15574_Age = {Text = "7 Maret"},
   AwakerConfig_15574_AwakerIntroduction = {
@@ -555,7 +606,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15575_Title = {Text = "Faros"},
   AwakerConfig_15575_VoiceActor = {
-    Text = "Fujiwara Momoko"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15575_Weight = {Text = "?"},
   AwakerConfig_15576_Age = {
@@ -579,11 +630,11 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15576_Title = {Text = "Murphy"},
   AwakerConfig_15576_VoiceActor = {
-    Text = "Daichi Nasi"
+    Text = "Ouchi Akane"
   },
   AwakerConfig_15577_Age = {Text = "7 Maret"},
   AwakerConfig_15577_AwakerIntroduction = {
-    Text = "·Exalt dapat memberikan Ketahanan yang permanen kepada pihak kita.\n·Setelah Ketahanan terpicu, kemampuan Pertahanan dan Balas akan mendapatkan peningkatan.\n·Rouse dan Kartu perintah dapat memberikan banyak Counter dan memperlemah <PowerIconKeywords:Kekuatan> musuh, memiliki keuntungan saat menghadapi banyak musuh dan kerusakan berulang.\n·Dalam tahap ini, akan membawa Faint dengan tingkat 50, tingkat keterampilan 5, dan Mencerahkan 3, mendapatkan 30 <EmbryoFusionIconKeywords:Fusi Embrio> dan 10 poin Aliemus setiap putaran, musuh akan mendapatkan peningkatan selama dua putaran pertama."
+    Text = "·Exalt dapat memberikan Ketahanan permanen kepada pihak kita.\n·Setelah memicu Ketahanan, kemampuan Pertahanan dan kemampuan Balas akan meningkat.\n·Rouse dan Kartu perintah dapat memperoleh banyak Counter dan melemahkan <PowerIconKeywords:Kekuatan> musuh, memberikan keunggulan saat menghadapi banyak musuh dan beberapa kali kerusakan.\n·Dalam stage ini, Faint Tingkat 50, Tingkat Keterampilan 5, Mencerahkan 3 akan dibawa bertempur, memperoleh 30 <EmbryoFusionIconKeywords:Embryo Fusion> dan 10 poin Aliemus setiap giliran, dan musuh akan memperoleh Memperkuat pada dua giliran pertama."
   },
   AwakerConfig_15577_Characteristic = {
     Text = "Ketahanan    Merebut Kekuatan"
@@ -635,9 +686,7 @@ local Text_AwakerConfig = readonly({
     Text = "Bahkan kegelapan dalam memori pun akan menarik kutukan mengerikan itu."
   },
   AwakerConfig_15579_Title = {Text = "Winkle"},
-  AwakerConfig_15579_VoiceActor = {
-    Text = "Rin Shichirou"
-  },
+  AwakerConfig_15579_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15580_Age = {Text = "7 Desember"},
   AwakerConfig_15580_AwakerIntroduction = {
     Text = "·Dengan menggunakan kartu perintah untuk dengan cepat menumpuk <IntoxicationIconKeywords:Racun> pada musuh, gunakan Muliakan untuk memicu efek <IntoxicationIconKeywords:Racun> pada musuh dan menyebabkan banyak Kerusakan.\n·Kerusakan dan Racun yang diberikan oleh \"Pasang malam\"akan meningkat seiring dengan penggunaan kartu gejala.\n·Racun yang diberikan oleh Muliakan akan meningkat seiring dengan jumlah pemakaian.\n·Dalam level ini, Nymphaea dengan level 50, keterampilan level 5, dan mencerahkan level 3 akan digunakan dalam pertempuran, mendapatkan 3 kartu gejala di awal pertempuran."
@@ -659,9 +708,7 @@ local Text_AwakerConfig = readonly({
     Text = "Bunga teratai yang belum mekar kembali ke pelukan lautan."
   },
   AwakerConfig_15580_Title = {Text = "Nymphaea"},
-  AwakerConfig_15580_VoiceActor = {
-    Text = "Shinji Shinkai"
-  },
+  AwakerConfig_15580_VoiceActor = {Text = "Shoji Ayu"},
   AwakerConfig_15581_Age = {Text = "15 Juni"},
   AwakerConfig_15581_AwakerIntroduction = {
     Text = "·Memiliki kemampuan perlindungan yang kuat, semakin rendah hidup semakin kuat proteksinya.\n·Semakin sakit, semakin gila, memiliki kekuatan untuk membunuh dalam situasi kritis.\nDi level ini, akan membawa Lily dengan level 50, skill level 5, dan Mencerahkan 3."
@@ -681,9 +728,7 @@ local Text_AwakerConfig = readonly({
     Text = "\"Ibu, di mana?\""
   },
   AwakerConfig_15581_Title = {Text = "Lily"},
-  AwakerConfig_15581_VoiceActor = {
-    Text = "Shenghui Li Hua"
-  },
+  AwakerConfig_15581_VoiceActor = {Text = "Mori Erika"},
   AwakerConfig_15582_Age = {Text = "2 Juli"},
   AwakerConfig_15582_AwakerIntroduction = {
     Text = "·Kartu perintah memiliki efek unik <O07CardKeyWord:Upacara>, yang akan mengubah <O07CardKeyWord2:\"Sakramen\"> untuk memperkuat kartu perintah.\n·Menggunakan Muliakan tidak hanya akan mendapatkan lebih banyak <O07CardKeyWord2:\"Sakramen\">, tetapi juga akan mendapatkan efek berbeda berdasarkan bentuk tentakel yang berbeda.\n·Tiga Gnosis Membangkitkan dikeluarkan secara bertahap, kemampuan masing-masing berbeda, dan akhirnya dapat terus mendapatkan kartu peningkatan kuat \"Ilusi Ranah Dewa\".\n·Di level ini, akan membawa Miryam dan Aurita dengan level 50, skill level 5, dan Mencerahkan 3, batas kartu di tangan +2, Miryam awalnya memiliki 35 kegilaan, setiap round mendapatkan 20 poin kegilaan."
@@ -702,7 +747,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15582_Title = {Text = "Miryam"},
   AwakerConfig_15582_VoiceActor = {
-    Text = "Kitamura Tsubasa"
+    Text = "Kitazaki Hitomi"
   },
   AwakerConfig_15583_Age = {
     Text = "14 Februari"
@@ -726,10 +771,12 @@ local Text_AwakerConfig = readonly({
     Text = "Hati-hati, kesedihannya jauh lebih rumit daripada duri mawar."
   },
   AwakerConfig_15583_Title = {Text = "Horla"},
-  AwakerConfig_15583_VoiceActor = {Text = "Jeruk Yuki"},
+  AwakerConfig_15583_VoiceActor = {
+    Text = "Tachibana Yuki"
+  },
   AwakerConfig_15584_Age = {Text = "9 Februari"},
   AwakerConfig_15584_AwakerIntroduction = {
-    Text = "\n·Semakin rendah HP, semakin kuat kerusakan dan pemulihan. \n·Kumpulkan embrio sebelumnya, gunakan Exalt dari Devour yang tak terbatas untuk memberikan kerusakan besar sekaligus. \n·Di level ini, akan membawa Sorel dengan tingkat 50, tingkat keterampilan 5, dan Mencerahkan 3, dengan HP awal sebesar 40%."
+    Text = "\n·Semakin rendah HP, semakin kuat kerusakan dan pemulihan. \n·Kumpulkan embrio sebelumnya, gunakan Exalt dari <DevouredIconKeywords:Devour> yang tak terbatas untuk memberikan kerusakan besar sekaligus. \n·Di level ini, akan membawa Sorel dengan tingkat 50, tingkat keterampilan 5, dan Mencerahkan 3, dengan HP awal sebesar 40%."
   },
   AwakerConfig_15584_Characteristic = {
     Text = "Kerusakan berulang    Pemulihan hidup"
@@ -745,7 +792,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15584_Title = {Text = "Sorel"},
   AwakerConfig_15584_VoiceActor = {
-    Text = "Yukari Tamura"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15585_Age = {Text = "5 Mei"},
   AwakerConfig_15585_Characteristic = {
@@ -764,7 +811,7 @@ local Text_AwakerConfig = readonly({
     Text = "\"Aku tidak akan membiarkan siapa pun terluka lagi.\""
   },
   AwakerConfig_15585_Title = {Text = "Ogier"},
-  AwakerConfig_15585_VoiceActor = {Text = "Otoha Rizo"},
+  AwakerConfig_15585_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15586_Age = {Text = "2-Nov"},
   AwakerConfig_15586_AwakerIntroduction = {
     Text = "·Memiliki kemampuan <RetaliateIconKeywords:Counter> yang kuat dan efek unik untuk memicu Lompatan tambahan\n·Mainkan Kartu untuk mengumpulkan \"Mimpi Pemimpin\", konsumsi \"Mimpi Pemimpin\" secara fleksibel untuk Memperkuat kemampuan diri sendiri\n·Tumpuk <RetaliateIconKeywords:Counter>, melemahkan musuh, dan manfaatkan <RetaliateIconKeywords:Counter> untuk meningkatkan Kerusakan\n·Dalam level ini, akan membawa \"Wanda\" dengan level 50, Keterampilan level 5, Mencerahkan 3 untuk bertarung."
@@ -829,7 +876,9 @@ local Text_AwakerConfig = readonly({
     Text = "Medan perang merenggut anggota tubuhnya, namun jiwanya takkan pernah bisa dihapuskan."
   },
   AwakerConfig_15588_Title = {Text = "Alva"},
-  AwakerConfig_15588_VoiceActor = {Text = "Nikou Yuki"},
+  AwakerConfig_15588_VoiceActor = {
+    Text = "Ninomiya Yukino"
+  },
   AwakerConfig_15589_Age = {
     Text = "22 Desember"
   },
@@ -920,7 +969,7 @@ local Text_AwakerConfig = readonly({
     Text = "Selain lembut dan indah, tajam serta bersifat serangan juga merupakan bagian dari seni."
   },
   AwakerConfig_15592_Title = {Text = "Sanga"},
-  AwakerConfig_15592_VoiceActor = {Text = "Otoha Rizo"},
+  AwakerConfig_15592_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15593_Age = {Text = "1 Januari"},
   AwakerConfig_15593_AwakerIntroduction = {
     Text = "Mengumpulkan kawanan tikus mengonsumsi aritmetika untuk menghasilkan <DerivativeCardKeywords_12:\"Kawanan tikus\">, semakin banyak aritmetika yang dikonsumsi, semakin tinggi jumlah serangannya, dapat menyerang dengan kerusakan yang sangat tinggi dengan menumpuk aritmetika.\n·Setiap kali memainkan\"Cokelat, serang!\", itu akan meningkatkan kerusakan dari\"Cokelat, serang!\" dan <DerivativeCardKeywords_12:\"Kawanan tikus\">.\n·Aliemus dan Membangkitkan Gnosis dapat meningkatkan tingkat kritis dan kerusakan kritis Jenkin, lebih lanjut memperkuat kemampuan serangannya.\n·Di level ini, Jenkin yang memiliki level 50, level kemampuan 5, dan bangun 3, akan bergabung dalam pertarungan, setiap ronde akan mendapatkan 1 <DerivativeCardKeywords_4:\"Inspirasi\">, musuh mendapatkan peningkatan di ronde pertama."
@@ -1029,7 +1078,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15597_Title = {Text = "Leigh"},
   AwakerConfig_15597_VoiceActor = {
-    Text = "Koshino Honoka"
+    Text = "Kosaka Honoka"
   },
   AwakerConfig_15598_Age = {Text = "4-Apr"},
   AwakerConfig_15598_AwakerIntroduction = {
@@ -1049,7 +1098,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15598_Title = {Text = "Uvhash"},
   AwakerConfig_15598_VoiceActor = {
-    Text = "Morita Eion"
+    Text = "Morita Kaito"
   },
   AwakerConfig_15599_Age = {Text = "30 Mei"},
   AwakerConfig_15599_AwakerIntroduction = {
@@ -1072,7 +1121,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15599_Title = {Text = "Salvador"},
   AwakerConfig_15599_VoiceActor = {
-    Text = "Nan Da Dian"
+    Text = "Kusunoki Taiten"
   },
   AwakerConfig_15600_Age = {Text = "15-Apr"},
   AwakerConfig_15600_AwakerIntroduction = {
@@ -1096,7 +1145,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15600_Title = {Text = "Agrippa"},
   AwakerConfig_15600_VoiceActor = {
-    Text = "Ishikawa Asuna"
+    Text = "Ishikawa Anna"
   },
   AwakerConfig_15601_Age = {Text = "19 Juli"},
   AwakerConfig_15601_AwakerIntroduction = {
@@ -1148,7 +1197,7 @@ local Text_AwakerConfig = readonly({
     Text = "Doll: Inferno"
   },
   AwakerConfig_15602_VoiceActor = {
-    Text = "Yutani Kayo"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15603_Age = {Text = "29-Sep"},
   AwakerConfig_15603_Characteristic = {
@@ -1170,9 +1219,7 @@ local Text_AwakerConfig = readonly({
     Text = "Dia adalah database terbesar di Mythag, dan merupakan mesin pencari paling serbaguna."
   },
   AwakerConfig_15603_Title = {Text = "Erica"},
-  AwakerConfig_15603_VoiceActor = {
-    Text = "Miura Shouji"
-  },
+  AwakerConfig_15603_VoiceActor = {Text = "Miura Saki"},
   AwakerConfig_15604_Age = {Text = "6 Juni"},
   AwakerConfig_15604_AwakerIntroduction = {
     Text = "·Aliemus Muliakan dan keterampilan memiliki sifat acak, semakin baik keberuntungan, semakin tinggi hasil yang diperoleh.\n·Membangkitkan Gnosis dapat memperoleh atau memilih untuk meningkatkan \"Warisan Kekacauan\".\n·Dalam level ini, akan menyertakan Ryker dan Lotan tingkat 50, keterampilan tingkat 5, dan Mencerahkan 3, awalnya Ryker memiliki bonus 25% Tingkat kritis, semua Relik \"Warisan Kekacauan\" dan satu set tambahan Kartu, musuh akan mendapatkan penguatan sementara pada putaran pertama."
@@ -1193,7 +1240,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15604_Title = {Text = "Ryker"},
   AwakerConfig_15604_VoiceActor = {
-    Text = "Kō Nakayū-sei"
+    Text = "Takanaka Yusei"
   },
   AwakerConfig_54116_Age = {
     Text = "31 Desember"
@@ -1244,7 +1291,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_54117_Title = {Text = "Hameln"},
   AwakerConfig_54117_VoiceActor = {
-    Text = "Noriomi Kazuhiko"
+    Text = "Nomiya Kazunori"
   },
   AwakerConfig_77911_Age = {Text = "?"},
   AwakerConfig_77911_Gender = {Text = "Wanita"},
@@ -1279,9 +1326,7 @@ local Text_AwakerConfig = readonly({
     Text = "Dia adalah matahari yang tidak pernah terbenam, Dia akan membawa kematian yang setara."
   },
   AwakerConfig_77913_Title = {Text = "Katyugula"},
-  AwakerConfig_77913_VoiceActor = {
-    Text = "Bulu Burung Terbaik"
-  },
+  AwakerConfig_77913_VoiceActor = {Text = "Toba Yuko"},
   AwakerConfig_77914_Age = {Text = "?"},
   AwakerConfig_77914_Gender = {Text = "Wanita"},
   AwakerConfig_77914_Gi = {Text = "?"},
@@ -1309,7 +1354,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77917_Title = {Text = "Pollux"},
   AwakerConfig_77917_VoiceActor = {
-    Text = "Mitsuki Arisawa"
+    Text = "Aizawa Mitsuaki"
   },
   AwakerConfig_77918_Age = {Text = "24 Mei"},
   AwakerConfig_77918_AwakerIntroduction = {
@@ -1326,7 +1371,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77918_Title = {Text = "Arachne"},
   AwakerConfig_77918_VoiceActor = {
-    Text = "Oonishi Saori"
+    Text = "Onishi Saori"
   },
   AwakerConfig_77921_Age = {Text = "27 April"},
   AwakerConfig_77921_AwakerIntroduction = {
@@ -1385,7 +1430,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77923_Title = {Text = "Castor"},
   AwakerConfig_77923_VoiceActor = {
-    Text = "Katou Shin'ya"
+    Text = "Kato Shinya"
   },
   AwakerConfig_77923_Weight = {Text = "205 pon"},
   AwakerConfig_77924_Age = {Text = "?"},
@@ -1471,19 +1516,6 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77928_Title = {Text = "Afrgomon"},
   AwakerConfig_77928_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77928_Weight = {Text = "?"},
-  AwakerConfig_78754_Age = {Text = "?"},
-  AwakerConfig_78754_Gender = {Text = "Wanita"},
-  AwakerConfig_78754_Gi = {Text = "?"},
-  AwakerConfig_78754_Height = {Text = "?"},
-  AwakerConfig_78754_Name = {
-    Text = "Pemilik Tidur Genesis"
-  },
-  AwakerConfig_78754_Painter = {Text = "Bara bara"},
-  AwakerConfig_78754_Title = {
-    Text = "Pemilik Tidur Genesis"
-  },
-  AwakerConfig_78754_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_78754_Weight = {Text = "?"},
   AwakerConfig_78840_Age = {Text = "?"},
   AwakerConfig_78840_Characteristic = {
     Text = "Mencari Kartu    Kerusakan Berulang"
@@ -1540,22 +1572,6 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_94450_VoiceActor = {
     Text = "Hasegawa Ikumi"
   },
-  AwakerConfig_94451_Age = {Text = "5 Mei"},
-  AwakerConfig_94451_AwakerIntroduction = {
-    Text = "·Dulunya seorang ksatria yang mati penuh dendam, kini di dalam tubuhnya masih bergolak lumpur hitam yang tak terkendali, berjuang demi sesuatu yang baru ditemukan dan layak untuk dilindungi.\n·Seiring \"Arus Gelap\" terus menumpuk, kerusakan yang ditimbulkan semakin besar, namun beban yang ditanggung diri sendiri pun semakin berat; pada momen kritis, semua \"Arus Gelap\" akan diubah menjadi kekuatan Pembela.\n·Dalam stage kali ini, akan membawa Ogier·Sumpah Kelam dengan Tingkat 50, tingkat skill 5, Mencerahkan 3 untuk bertarung. Saat giliran dimulai, tarik 3 kartu, dapatkan 3 poin Arithmetica, semua Awakener mendapatkan 20 Aliemus."
-  },
-  AwakerConfig_94451_Gender = {Text = "Pria"},
-  AwakerConfig_94451_Introduction = {
-    Text = "Seorang ksatria yang pernah kehilangan segalanya, ketika semua dosa telah dipikul, ia kembali mengucapkan sumpah Pembela."
-  },
-  AwakerConfig_94451_Name = {
-    Text = "Sumpah Palsu·Ogier"
-  },
-  AwakerConfig_94451_Painter = {Text = "Bara bara"},
-  AwakerConfig_94451_Title = {
-    Text = "Genesis·Ogier"
-  },
-  AwakerConfig_94451_VoiceActor = {Text = "Maruna"},
   AwakerConfig_95786_Age = {Text = "20-Nov"},
   AwakerConfig_95786_AwakerIntroduction = {
     Text = "·Pemakan yang anggun, memberikan pembebasan kematian yang ditakdirkan kepada jiwa-jiwa yang berjuang dalam penderitaan. \n·Nikmati sisa-sisa jenazah dengan sepenuh hati, nutrisi makanan akan berubah menjadi kehidupan yang melimpah dan energi yang tak terbatas! \n·Di level ini, akan membawa Doresain dengan tingkat 50, tingkat keterampilan 5, dan Mencerahkan 3, dalam pertarungan ini kerusakan yang ditimbulkan oleh Doresain pasti akan kritikal."
@@ -1576,6 +1592,8 @@ local Text_AwakerConfig = readonly({
     Text = "Dia telah mendengar panggilanmu. Dia akan mengundangmu untuk menikmati pesta jiwa itu bersama."
   },
   AwakerConfig_95786_Title = {Text = "Doresain"},
-  AwakerConfig_95786_VoiceActor = {Text = "Zian Wuren"}
+  AwakerConfig_95786_VoiceActor = {
+    Text = "Koyasu Takehito"
+  }
 })
 return Text_AwakerConfig

@@ -72,8 +72,7 @@ end
 
 function M.is_support_face_verify()
   local EC = require("ejoysdk_lua.ejoysdk_config")
-  do return EC.has_vendor_config end
-  return EC.has_vendor_config, VENDOR_NAME
+  return EC.has_vendor_config(VENDOR_NAME)
 end
 
 function M.start_face_verify(cb)

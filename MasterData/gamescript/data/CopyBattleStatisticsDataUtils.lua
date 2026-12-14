@@ -357,8 +357,7 @@ function CopyBattleStatisticsDataUtils.ResolvePlayerDisplayName(row)
   if uid and uid ~= PlayerDataUtils.GetPlayerUid() then
     return ""
   end
-  do return end
-  return PlayerDataUtils.GetName
+  return PlayerDataUtils.GetName()
 end
 
 function CopyBattleStatisticsDataUtils.ResolvePlayerDisplayLevel(row)
@@ -370,8 +369,7 @@ function CopyBattleStatisticsDataUtils.ResolvePlayerDisplayLevel(row)
   if uid and uid ~= PlayerDataUtils.GetPlayerUid() then
     return 0
   end
-  do return end
-  return PlayerDataUtils.GetLevel
+  return PlayerDataUtils.GetLevel()
 end
 
 function CopyBattleStatisticsDataUtils.ResolvePlayerDisplayGender(row)
@@ -381,8 +379,7 @@ function CopyBattleStatisticsDataUtils.ResolvePlayerDisplayGender(row)
   end
   local uid = tonumber(row and row.playerUid)
   if uid and uid == PlayerDataUtils.GetPlayerUid() then
-    do return end
-    return PlayerDataUtils.GetGender
+    return PlayerDataUtils.GetGender()
   end
   return nil
 end
@@ -398,8 +395,7 @@ function CopyBattleStatisticsDataUtils.IsPlayerStatisticRow(row)
 end
 
 function CopyBattleStatisticsDataUtils.ResolvePlayerBattleHeadRes(row)
-  do return GenderDataUtils.GetBattleMainHeadRes, CopyBattleStatisticsDataUtils.ResolvePlayerDisplayGender(row) end
-  return GenderDataUtils.GetBattleMainHeadRes, CopyBattleStatisticsDataUtils.ResolvePlayerDisplayGender(row)
+  return GenderDataUtils.GetBattleMainHeadRes(CopyBattleStatisticsDataUtils.ResolvePlayerDisplayGender(row))
 end
 
 function CopyBattleStatisticsDataUtils.IsAssistStatisticRow(row)
@@ -409,8 +405,7 @@ function CopyBattleStatisticsDataUtils.IsAssistStatisticRow(row)
   if row.isAssist == true then
     return true
   end
-  do return AwakerPayloadIsAssist end
-  return AwakerPayloadIsAssist, row.awakerData
+  return AwakerPayloadIsAssist(row.awakerData)
 end
 
 local function BuildPlayerSnapshot(recordStageData)
@@ -551,10 +546,7 @@ local function BuildRawOwnerSkillRowsByScope(viewData, ownerId, battleIndex, rou
   ForEachRoundByScope(viewData, battleIndex, roundIndex, function(_, roundRow)
     MergeSkillAgg(mergedAgg, roundRow.skillAgg)
   end)
-  do return BuildSkillRowsFromAggRows, mergedAgg[ownerId] end
-  return BuildSkillRowsFromAggRows, mergedAgg[ownerId], ownerId, roundIndex, function(_, roundRow)
-    MergeSkillAgg(mergedAgg, roundRow.skillAgg)
-  end
+  return BuildSkillRowsFromAggRows(mergedAgg[ownerId], ownerId)
 end
 
 local function IsUtilSkillStatisticRow(row)
@@ -612,8 +604,7 @@ function CopyBattleStatisticsDataUtils.ResolveSkillRowDisplayLabel(row)
     end
   end
   if row.skillLtKey and "" ~= row.skillLtKey then
-    do return LT.Text end
-    return LT.Text, row.skillLtKey, tonumber(row.ownerAwakerTid)
+    return LT.Text(row.skillLtKey)
   end
   local configId = tonumber(row.defaultOrder)
   local rawStr = tostring(row.skillNameRaw or "")
@@ -628,12 +619,10 @@ function CopyBattleStatisticsDataUtils.ResolveSkillRowDisplayLabel(row)
   if isStateRow and configId and configId > 0 then
     local nameKey = StateCfgUtils and StateCfgUtils.GetCfgField("Name", configId)
     if nameKey and "" ~= nameKey then
-      do return LT.Text end
-      return LT.Text, nameKey, tostring(row.statisticType or "")
+      return LT.Text(nameKey)
     end
     local cnId = StateCfgUtils and StateCfgUtils.GetCfgField("CnID", configId) or configId
-    do return string.format, "undefine:%s" end
-    return string.format, "undefine:%s", cnId
+    return string.format("undefine:%s", cnId)
   end
   if "skill" == typ and configId and configId > 0 and SkillCfgUtils then
     local skillName = SkillCfgUtils.GetCfgField("Name", configId)
@@ -811,8 +800,7 @@ function CopyBattleStatisticsDataUtils.BuildOwnerSkillRowsByScope(viewData, owne
     end
     copied[#copied + 1] = one
   end
-  do return MergeSkillRowsByDisplayName end
-  return MergeSkillRowsByDisplayName, copied, ipairs(rawRows)
+  return MergeSkillRowsByDisplayName(copied)
 end
 
 function CopyBattleStatisticsDataUtils.BuildRoundRowsByScope(viewData, battleIndex, roundIndex)
@@ -939,16 +927,14 @@ function CopyBattleStatisticsDataUtils.BarPercentCeil(value, vmax)
   if not (value and vmax) or value <= 0 or vmax <= 0 then
     return 0
   end
-  do return math.min, 100, math.ceil(value / vmax * 100) end
-  return math.min, 100, math.ceil(value / vmax * 100)
+  return math.min(100, math.ceil(value / vmax * 100))
 end
 
 function CopyBattleStatisticsDataUtils.FormatSharePercent(value, total)
   if not (value and not (value <= 0) and total) or total <= 0 then
     return "0%"
   end
-  do return string.format, "%d%%", math.ceil(value / total * 100) end
-  return string.format, "%d%%", math.ceil(value / total * 100)
+  return string.format("%d%%", math.ceil(value / total * 100))
 end
 
 return CopyBattleStatisticsDataUtils

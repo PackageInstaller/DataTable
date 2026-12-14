@@ -54,16 +54,14 @@ local function apply_inject_methods()
     M._cloud_cutout = E.Sysinfo.cutout
     
     function E.Sysinfo.cutout()
-      do return end
-      return M.Sysinfo.cutout, nil
+      return M.Sysinfo.cutout()
     end
   end
   if E.Sysinfo and not M._cloud_get_device_system then
     M._cloud_get_device_system = E.Sysinfo.get_device_system
     
     function E.Sysinfo.get_device_system()
-      do return end
-      return M.Sysinfo.get_device_system, nil
+      return M.Sysinfo.get_device_system()
     end
   end
   if EG and not M._cloud_can_show_user_center then

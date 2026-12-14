@@ -10,8 +10,7 @@ end
 
 function RelicMainSceneItemComponent:OnBind(binder)
   binder:BindToText(self.ui.Text_Story, function()
-    do return RelicDataUtils.GetRelicDesc end
-    return RelicDataUtils.GetRelicDesc, self.tid.value
+    return RelicDataUtils.GetRelicDesc(self.tid.value)
   end)
   binder:BindToVisible(self.ui.Group_New, function()
     return false

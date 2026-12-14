@@ -90,8 +90,7 @@ function QR_LOGIN.logout()
 end
 
 function QR_LOGIN.merge_info(info, pinfo)
-  do return QR_LOGIN.merge_helper, info end
-  return QR_LOGIN.merge_helper, info, pinfo
+  return QR_LOGIN.merge_helper(info, pinfo)
 end
 
 function QR_LOGIN.simple_token()

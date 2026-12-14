@@ -346,8 +346,7 @@ function M:clean(cb)
 end
 
 function M:get_task_info()
-  do return UTILS.deepcopy end
-  return UTILS.deepcopy, self._data.res_update_infos
+  return UTILS.deepcopy(self._data.res_update_infos)
 end
 
 return M

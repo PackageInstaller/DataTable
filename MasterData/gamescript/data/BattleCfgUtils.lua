@@ -23,7 +23,17 @@ function BattleCfgUtils.GetSkipPlot(battleTid)
   if "" == skipPlot or 0 == skipPlot then
     return false
   end
-  return 1 == skipPlot
+  if 1 == skipPlot then
+    return true
+  end
+  if StageCfgUtils.IsSkipPlotRelatedClearType(skipPlot) then
+    local stageId = WorldStageManager.Instance and WorldStageManager.Instance:GetCurStageId()
+    if stageId then
+      return StageCfgUtils.ShouldSkipPlotByRelatedClear(stageId)
+    end
+    return false
+  end
+  return false
 end
 
 function BattleCfgUtils.GetIsMustPlayPlot(battleTid)

@@ -356,21 +356,17 @@ end
 function TrinketEquipedView:_GetTrinkets()
   local curChoosenType = AwakerTrinketExtModel.Instance:GetCurTrinketChoosenType()
   if curChoosenType == TrinketChoosenType.SingleTrinket then
-    do return AwakerTrinketExtModel.Instance.GetCurAwakerTrinketsDisplayMap end
-    return AwakerTrinketExtModel.Instance.GetCurAwakerTrinketsDisplayMap, AwakerTrinketExtModel.Instance
+    return AwakerTrinketExtModel.Instance:GetCurAwakerTrinketsDisplayMap()
   end
-  do return AwakerTrinketExtModel.Instance.GetCurShowTrinkets end
-  return AwakerTrinketExtModel.Instance.GetCurShowTrinkets, AwakerTrinketExtModel.Instance
+  return AwakerTrinketExtModel.Instance:GetCurShowTrinkets()
 end
 
 function TrinketEquipedView:_GetComparedTrinkets()
-  do return AwakerTrinketExtModel.Instance.GetCurAwakerTrinketsDisplayMap end
-  return AwakerTrinketExtModel.Instance.GetCurAwakerTrinketsDisplayMap, AwakerTrinketExtModel.Instance
+  return AwakerTrinketExtModel.Instance:GetCurAwakerTrinketsDisplayMap()
 end
 
 function TrinketEquipedView:_GetCurPartType()
-  do return AwakerTrinketExtModel.Instance.GetCurPartType end
-  return AwakerTrinketExtModel.Instance.GetCurPartType, AwakerTrinketExtModel.Instance
+  return AwakerTrinketExtModel.Instance:GetCurPartType()
 end
 
 function TrinketEquipedView:OnClickTrinketPartType(partType)
@@ -393,8 +389,7 @@ function TrinketEquipedView:_IsChoosenTrinketBoundOnly()
 end
 
 function TrinketEquipedView:_GetCurChoosenTrinketUid()
-  do return AwakerTrinketExtModel.Instance.GetCurChoosenTrinketUid end
-  return AwakerTrinketExtModel.Instance.GetCurChoosenTrinketUid, AwakerTrinketExtModel.Instance
+  return AwakerTrinketExtModel.Instance:GetCurChoosenTrinketUid()
 end
 
 function TrinketEquipedView:RegisterCloseCb(func)
@@ -412,6 +407,7 @@ function TrinketEquipedView:OnExitView()
     end
     self.closeCb(trinketsRst)
   end
+  AwakerTrinketExtModel.Instance:ClearAwakerSession()
   Super.OnExitView(self)
 end
 

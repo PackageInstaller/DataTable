@@ -27,7 +27,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Giới vực tinh thông +12"
   },
   TrinketSuitEffect_18337_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Đội duy nhất>:Khi bắt đầu trận chiến, nhận được lực lượng tương đương với 12% sức tấn công của người trang bị. Nếu giới vực hiện tại là Hải Vực, hiệu ứng sẽ thay đổi thành \"Mỗi khi bắt đầu lượt, có(50+0.25*Sự thông thạo giới vực của đội)% xác suất nhận được 1 lớp Râu chạm tập hợp, nếu vượt quá 100% có thể nhận được nhiều lớp, xác suất sẽ gấp đôi trong trận chiến Lãnh đạo."
+    Text = "<TeamUnique: Đội duy nhất>: Khi bắt đầu chiến đấu, Người trang bị nhận Sức mạnh tương đương 12% Tấn công của bản thân. Nếu Cõi hiện tại là \"Hải Vực\", hiệu ứng đổi thành khi bắt đầu mỗi hiệp, có (50 + Sự thông thạo giới vực của đội × 0.25)% xác suất nhận 1 tầng Râu chạm tập hợp, khi vượt quá 100% có thể nhận nhiều tầng, xác suất tăng gấp đôi trong Trận chiến Lãnh đạo."
   },
   TrinketSuitEffect_18338_Name = {
     Text = "Thỏ bị nguyền rủa"

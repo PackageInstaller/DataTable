@@ -10,7 +10,7 @@ local Text_State = readonly({
     Text = "Début du tour"
   },
   State_100293_Desc = {
-    Text = "La folie infligée par tous les éveillés est réduite de 50 %. À la fin du tour, gagnez 1 niveau de « <DarkEgo:ombre de soi> » : au début du tour, tous les éveillés gagnent 3 points de folie."
+    Text = "La folie infligée par tous les éveillés est réduite de 50 %. À la fin du tour, gagnez 1 niveau de « ombre de soi » : au début du tour, tous les éveillés gagnent 3 points de folie."
   },
   State_100293_Name = {
     Text = "Ombre de la personnalité"
@@ -31,16 +31,16 @@ local Text_State = readonly({
     Text = "Barrière mentale"
   },
   State_100298_Desc = {
-    Text = "Au début du tour, perdez 10% de votre vie actuelle et obtenez [DescArg1] points de force."
+    Text = "Au début du tour, perdez 10% de votre vie actuelle et obtenez [DescArg1] points de <PowerIconKeywords:force>."
   },
   State_100298_Name = {
     Text = "Effondrement de la barrière"
   },
   State_100299_Desc = {
-    Text = "Compte d'Exaltation"
+    Text = "Compteur d'exaltation"
   },
   State_100299_Name = {
-    Text = "Compte d'Exaltation"
+    Text = "Compteur d'exaltation"
   },
   State_100302_Name = {
     Text = "Écoute de l'Exalter"
@@ -283,7 +283,7 @@ local Text_State = readonly({
     Text = "Flamme divine"
   },
   State_117777_Desc = {
-    Text = "Équipe Unique : Les dégâts de base et les dégâts critiques infligés par les cartes du porteur augmentent de <WeaponEffect_Num:[StateArg1]%. Au début du tour et après que le porteur ait libéré l'exaltation, il obtient 1 couche de feu intérieur. Lorsque le porteur joue une carte d'instruction ce tour-ci, il consomme 1 couche de « feu intérieur », augmentant ses dégâts finaux et son bouclier de <WeaponEffect_Num:[StateArg2]%. Pendant un tour ultra, cela se transforme en « flamme divine » et l'effet est doublé."
+    Text = "Équipe Unique : Les dégâts de base et les dégâts critiques infligés par les cartes du porteur augmentent de <WeaponEffect_Num:[StateArg1]%>. Au début du tour et après que le porteur ait libéré l'exaltation, il obtient 1 couche de feu intérieur. Lorsque le porteur joue une carte d'instruction ce tour-ci, il consomme 1 couche de « feu intérieur », augmentant ses dégâts finaux et son bouclier de <WeaponEffect_Num:[StateArg2]%>. Pendant un tour ultra, cela se transforme en « flamme divine » et l'effet est doublé."
   },
   State_117777_WeaponDesc = {
     Text = "Le dommage de base et les dégâts critiques causés par la carte du porteur augmentent de <WeaponEffect_Num:[StateArg1]%>. Au début du tour et après que le porteur a déclenché l'exaltation, il obtient 1 couche de feu intérieur. Lorsque le porteur joue une carte d'instruction ce tour-ci, il consomme 1 couche de « feu intérieur », augmentant ainsi ses dégâts finaux et son bouclier de <WeaponEffect_Num:[StateArg2]%>. Pendant le tour ultra, cela se transforme en « flamme divine » et l'effet est doublé."
@@ -316,22 +316,22 @@ local Text_State = readonly({
     Text = "Chaque fois que l'exaltation est libérée, augmente de 1 couche « Appel », chaque couche « Appel » accorde [DescArg1] points de force, avec un maximum de 5 couches."
   },
   State_117869_Name = {
-    Text = "Prêtresse des marins"
+    Text = "Grand Prêtre des Profondeurs"
   },
   State_117870_Desc = {
-    Text = "Après la mort, le tueur restaure 20% des pv perdus."
+    Text = "Lorsque cette unité est éliminée, le tueur récupère 20 % des Points de vie perdus."
   },
   State_117870_Name = {
     Text = "sashimi délicieux"
   },
   State_117875_Desc = {
-    Text = "S'il y a des places vacantes dans la rangée arrière, après l'action, perds 1 couche et invoque 1 \"Sushi Délicieux\" \"Fry\""
+    Text = "S'il y a des emplacements libres à l'arrière, perdez 1 charge après l'action et invoquez 1 « Jeune poisson » avec l'état « Sashimi »."
   },
   State_117875_Name = {
-    Text = "Contrat : essaim"
+    Text = "Contrat : Frénésie de poissons"
   },
   State_117876_Desc = {
-    Text = "Les effets de <WeaknessIconKeywords:faiblesse>, <FragileIconKeywords:fragile>, et <HeavyInjuryKeywords:blighten> augmentent à 50%."
+    Text = "Augmentation des effets de <WeaknessIconKeywords:Faiblesse>, de <FragileIconKeywords:Fragile> et de <HeavyInjuryKeywords:Corruption> à 50 %."
   },
   State_117876_Name = {
     Text = "Faiblesse&Fragile&Aggravation des Blessures"
@@ -343,7 +343,7 @@ local Text_State = readonly({
     Text = "Déclenchement supplémentaire du banc de poissons sautant"
   },
   State_117883_Desc = {
-    Text = "À 5 couches, scelle immédiatement tous les éveilleurs et change l'intention en : « Gloire de Lémuria ! + »."
+    Text = "À 5 charges, applique immédiatement 1 charge de <Exalt_Seal:Sceau d'Exaltation> à tous les Éveilleurs et change l'intention en : « Gloire de Lémuria ! + »."
   },
   State_117883_Name = {Text = "Appel"},
   State_117885_Desc = {
@@ -353,31 +353,31 @@ local Text_State = readonly({
     Text = "Œil pour œil"
   },
   State_117889_Desc = {
-    Text = "En entrant, vos hp maximum augmentent de 10% et accordent aux autres alliés un déclenchement supplémentaire de [DescArg1] <PowerIconKeywords:strength> pour le <FishLeapWords:Power of Cohort> dans cette bataille."
+    Text = "À l'entrée sur le champ de bataille, augmentez vos PV Max de 10 % et accordez [DescArg1] de <PowerIconKeywords:Force> aux autres alliés, provoquant un déclenchement supplémentaire de l'effet d'augmentation de PV et d'acquisition de Force de <FishLeapWords:Pouvoir de la séquence de groupe> dans ce combat."
   },
   State_117889_Name = {
-    Text = "Pouvoir de l'essaim"
+    Text = "Pouvoir de la séquence de groupe"
   },
   State_118112_Desc = {
     Text = "Les dégâts uniques subis sont limités à [DescArg1] points, supprimés si la vie est inférieure à 50 %."
   },
   State_118112_Name = {
-    Text = "Seuil de Douleur I"
+    Text = "Seuil de douleur I"
   },
   State_118113_Desc = {
     Text = "Après avoir subi des dégâts directs et perdu des points de vie, obtenez un bouclier équivalent à 15 % de la vie perdue et une <AlertIconKeywords:précaution temporaire> de 5 % de la vie perdue."
   },
   State_118113_Name = {
-    Text = "Caractéristiques de corps souple I"
+    Text = "Constitution molle I"
   },
   State_118114_Desc = {
     Text = "Après avoir subi des dégâts directs et perdu des points de vie, obtenez un bouclier équivalent à 35 % de la vie perdue et une <AlertIconKeywords:précaution temporaire> de 10 % de la vie perdue."
   },
   State_118114_Name = {
-    Text = "Caractéristiques de corps souple III"
+    Text = "Constitution molle III"
   },
   State_118115_Desc = {
-    Text = "S'il y a des places vacantes dans la rangée avant, après l'action, perds 1 couche et invoque 1 \"Division des Profondeurs\""
+    Text = "S'il y a des emplacements libres en première ligne, perdez 1 charge après l'action et invoquez 1 « Excrescence abyssale »."
   },
   State_118115_Name = {
     Text = "Contrat de coopération : Excrescence abyssale"
@@ -386,13 +386,13 @@ local Text_State = readonly({
     Text = "Les dégâts uniques subis sont limités à [DescArg1] points, supprimés lorsque la vie est inférieure à 50 %."
   },
   State_118116_Name = {
-    Text = "Seuil de Douleur II"
+    Text = "Seuil de douleur II"
   },
   State_118117_Desc = {
     Text = "Les dégâts uniques subis sont limités à [DescArg1] points, supprimés lorsque la vie est inférieure à 50 %."
   },
   State_118117_Name = {
-    Text = "Seuil de Douleur III"
+    Text = "Seuil de douleur III"
   },
   State_118118_Desc = {
     Text = "Obtenez 1 Tentacule avec des <TentacleInjurieIconKeywords:Dégâts des tentacules> égaux à [TentaclePower:DescArg1] et une Limite des tentacules de 5. À la fin du tour, obtenez 1 Tentacule. Les effets de réduction de Force subis sont réduits de 50 %."
@@ -404,7 +404,7 @@ local Text_State = readonly({
     Text = "Après avoir subi des dégâts directs et perdu des points de vie, obtenez un bouclier équivalent à 25 % de la vie perdue et une <AlertIconKeywords:précaution temporaire> de 5 % de la vie perdue."
   },
   State_118119_Name = {
-    Text = "Caractéristiques de corps souple II"
+    Text = "Constitution molle II"
   },
   State_118319_Desc = {
     Text = "Les dégâts uniques subis sont limités à [DescArg1] points, supprimés si la vie est inférieure à 50 %."
@@ -428,7 +428,7 @@ local Text_State = readonly({
     Text = "Marque d'apparition du banc de poissons sautant"
   },
   State_118324_Desc = {
-    Text = "Chaque fois que des dégâts sont infligés, une tentacule temporaire est générée."
+    Text = "Pour chaque Dommage infligé, générez 1 Tentacule Temporaire."
   },
   State_118324_Name = {
     Text = "Grâce divine"
@@ -517,10 +517,10 @@ local Text_State = readonly({
   },
   State_118938_Name = {Text = "Créature"},
   State_118943_Desc = {
-    Text = "Les dégâts reçus pendant son propre tour sont doublés. Lors de la perte de vie, perdre un nombre égal de couches. Lorsque le nombre de couches est 0, réduire définitivement le nombre de tentacules de 1 et réinitialiser les couches, avec un minimum de 1 tentacule."
+    Text = "Les dommages subis pendant votre tour sont doublés. Lorsque vous perdez des PV, perdez un nombre équivalent de charges. À 0 charges, réduisez définitivement le nombre de tentacules de 1 et réinitialisez les charges, avec un minimum de 1 tentacule."
   },
   State_118943_Name = {
-    Text = "Sacrifice de la Deipara"
+    Text = "Sacrifice de la Mère divine"
   },
   State_118973_Name = {
     Text = "Gestion de la rébellion contenue"
@@ -563,7 +563,7 @@ local Text_State = readonly({
     Text = "<PVPWeaponKeywords:roue du destin> : Les dégâts de toutes les « attaques » alliées augmentent de [StateArg1] %."
   },
   State_119061_Name = {
-    Text = "Lumière de l'intellect"
+    Text = "Lumière de la raison"
   },
   State_119063_Desc = {
     Text = "À 5 couches, l'intention change pour devenir : « Gloire de Lémuria ! »."
@@ -579,10 +579,10 @@ local Text_State = readonly({
     Text = "S'il y a des emplacements libres en première ligne, perdez 1 couche après l'action et invoquez aléatoirement 1 « Éveilleur de Lémuria »."
   },
   State_119076_Name = {
-    Text = "Contrat : Lémurie"
+    Text = "Contrat d'entraide : Lémuria"
   },
   State_119077_Desc = {
-    Text = "«Appel» atteint 5 couches, scelle immédiatement tous les éveilleurs."
+    Text = "Lorsque «Appel» atteint 5 charges, inflige immédiatement 1 charge de <Exalt_Seal:Sceau d'Exaltation> à tous les Éveilleurs."
   },
   State_119077_Name = {
     Text = "Miriame Éveil!"
@@ -627,15 +627,17 @@ local Text_State = readonly({
     Text = "Force de reproduction - Temps de recharge"
   },
   State_119104_Desc = {
-    Text = "Au début du round, gagnez [DescArg1] couches de \"Life Contract.\""
+    Text = "Au début du tour, obtenez [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de « Contrat du Destin »."
   },
   State_119104_Name = {
     Text = "Rituel de la Mer"
   },
   State_119105_Desc = {
-    Text = "Après la mort, perdez tous les \"contrats de vie\". Restaurez 1% des pv max pour chaque couche et augmentez les dégâts de tentacule de 1%."
+    Text = "Perdez toutes les couches de « Contrat du Destin » à la mort. Chaque couche restaure 1 % de PV Max et augmente les Dégâts des tentacules de 1 %."
   },
-  State_119105_Name = {Text = "Pacte"},
+  State_119105_Name = {
+    Text = "Contrat du Destin"
+  },
   State_119106_Name = {
     Text = "Surveillance de l'intention du monstre Délire Murphy"
   },
@@ -643,7 +645,7 @@ local Text_State = readonly({
     Text = "Gestion de l'Ordre du Royaume Divin"
   },
   State_119108_Desc = {
-    Text = "Lorsque vous perdez des hp, pour chaque 1 couche, gagnez 1 % des hp perdus en <SacrificeKeyWord:sacrifice>."
+    Text = "Lors de la perte de PV, chaque couche inflige un <SacrificeKeyWord:Sacrifice> de 1 % des Points de vie perdus."
   },
   State_119108_Name = {
     Text = "Rituel de descente"
@@ -682,9 +684,6 @@ local Text_State = readonly({
     Text = "Calme et serein"
   },
   State_119366_Desc = {
-    Text = "Défaussez pour le faire revenir en main"
-  },
-  State_119366_Name = {
     Text = "Défaussez pour le faire revenir en main"
   },
   State_119367_Name = {
@@ -738,7 +737,7 @@ local Text_State = readonly({
     Text = "Tous les éveilleurs bénéficient d'une réduction de 50 % de l'effet de force."
   },
   State_119741_Name = {
-    Text = "Malédiction : déclin"
+    Text = "Malédiction de la statue : Lamentation de la déchéance"
   },
   State_119742_Desc = {
     Text = "Au début de chaque tour, répondez à 15 % de la vie perdue."
@@ -750,7 +749,7 @@ local Text_State = readonly({
     Text = "La régénération de PV de tous les éveillés est réduite de 50 %."
   },
   State_119743_Name = {
-    Text = "Malédiction : mort"
+    Text = "Malédiction de l'icône : Haine de destruction"
   },
   State_119744_Desc = {
     Text = "«Malédiction de l'icône : Haine de destruction» devient inactif pendant 1 tour."
@@ -795,10 +794,10 @@ local Text_State = readonly({
     Text = "Compteur de la marée des abysses obscurs"
   },
   State_119754_Desc = {
-    Text = "La folie infligée par tous les éveillés est réduite de 50 %. À la fin du tour, gagnez 1 niveau de « <DarkEgo:ombre de soi> » : au début du tour, tous les éveillés gagnent 3 points de folie."
+    Text = "La folie infligée par tous les éveillés est réduite de 50 %. À la fin du tour, gagnez 1 niveau de « ombre de soi » : au début du tour, tous les éveillés gagnent 3 points de folie."
   },
   State_119754_Name = {
-    Text = "Malédiction : folie"
+    Text = "Malédiction de l'icône : Soupir de folie"
   },
   State_119755_Name = {
     Text = "Compteur de morts"
@@ -828,7 +827,7 @@ local Text_State = readonly({
     Text = "Au début du tour, récupérez [Layer] points de vie."
   },
   State_119789_Name = {
-    Text = "Fleurir de boue"
+    Text = "Fleur de vase"
   },
   State_119837_Desc = {
     Text = "La prochaine carte d'instruction jouée par Ramona ce tour-ci prendra effet 2 fois."
@@ -864,7 +863,7 @@ local Text_State = readonly({
     Text = "Dégâts Directs et Dégâts des tentacules infligés –35%. Cet état est dissipé lorsque vos PV actuels dépassent 50%."
   },
   State_119960_Name = {
-    Text = "<PurpleKeyWord:pourriture>"
+    Text = "<RedKeyWord:pourriture>"
   },
   State_120215_Desc = {
     Text = "Au début du tour du Gardien, appliquez 1 charge de <SlowIconKeywords:Stagnation> aux cartes en main équivalentes au nombre de charges de <Abyssallock:Rêve enchaîné>. Chaque fois que « Rideau du paradis » est brisé par des Dégâts Directs, réduisez d'1 charge et scellez complètement l'Éveilleur attaquant pendant 1 tour."
@@ -902,7 +901,9 @@ local Text_State = readonly({
   State_120320_Desc = {
     Text = "Chaque couche augmente de 20 % le « Rituel de descente » appliqué par la « Princesse Illusoire » lors de la prochaine utilisation, pouvant être empilée jusqu'à 5 couches. Une fois 5 couches atteintes, le nombre de dommages infligés par la prochaine attaque de la « Princesse Illusoire » est doublé."
   },
-  State_120320_Name = {Text = "Pacte"},
+  State_120320_Name = {
+    Text = "Contrat du Destin"
+  },
   State_120321_Desc = {
     Text = "Chaque charge inflige des charges de «Sacrifice» égales à 1% des Dégâts Directs ou Dégâts des tentacules reçus. Maximum 75 charges. Retiré en fin de tour."
   },
@@ -910,7 +911,7 @@ local Text_State = readonly({
     Text = "<DwmofeiKeywords:Rituel de descente>"
   },
   State_120322_Desc = {
-    Text = "Équipe Unique : Limite Max de la Main +2, ne peut pas être cumulée avec d'autres limites de main fournies par la Roue du Destin. La régénération de Fragment de clé du porteur, les Dégâts Finaux infligés par l'Exaltation, et le Bouclier amélioré augmentent de <WeaponEffect_Num:[StateArg1]%. Lorsque le porteur change en posture « Océan Calme », il gagne <WeaponEffect_Num:[StateArg2]> points de Fureur, avec un temps de recharge de 3 tours. Lors du changement en posture « Vagues Déchaînées », <WeaponEffect_Num:[StateArg3]> couches de <DwmofeiKeywords:Rituel de descente> sont appliquées à tous les ennemis, avec un temps de recharge de 3 tours."
+    Text = "Équipe Unique : Limite Max de la Main +2, ne peut pas être cumulée avec d'autres limites de main fournies par la Roue du Destin. La régénération de Fragment de clé du porteur, les Dégâts Finaux infligés par l'Exaltation, et le Bouclier amélioré augmentent de <WeaponEffect_Num:[StateArg1]%>. Lorsque le porteur change en posture « Océan Calme », il gagne <WeaponEffect_Num:[StateArg2]> points de Fureur, avec un temps de recharge de 3 tours. Lors du changement en posture « Vagues Déchaînées », <WeaponEffect_Num:[StateArg3]> couches de <DwmofeiKeywords:Rituel de descente> sont appliquées à tous les ennemis, avec un temps de recharge de 3 tours."
   },
   State_120322_WeaponDesc = {
     Text = "Limite Max de la Main +2, ne peut pas être cumulé avec la limite de main fournie par d'autres Roues du Destin. Le Porteur gagne une Régénération de Fragment de clé, les Dégâts Finaux causés par Exaltation et l'amélioration du Bouclier de <WeaponEffect_Num:[StateArg1] %>. Lors du passage à la posture « Océan Calme », le Porteur gagne <WeaponEffect_Num:[StateArg2]> points de Fureur, avec un temps de recharge de 3 tours. Lors du passage à la posture « Vagues Déchaînées », applique <WeaponEffect_Num:[StateArg3]> couches de <DwmofeiKeywords:Rituel de descente> à tous les ennemis, avec un temps de recharge de 3 tours."
@@ -1039,13 +1040,13 @@ local Text_State = readonly({
   State_121151_Name = {
     Text = "<SeastriderCurse:La Malédiction du Marcheur des Mers>"
   },
-  State_121210_Name = {
+  State_121210_Desc = {
     Text = "Accorde à tous les ennemis un effet négatif <PVPWonderfulEffectKeywords:effet merveilleux>, actif 2 fois"
   },
-  State_121211_Name = {
+  State_121211_Desc = {
     Text = "Piochez 2 cartes, obtenez 2 points d'arthmetica"
   },
-  State_121212_Name = {
+  State_121212_Desc = {
     Text = "Accorde à tous les alliés un effet positif <PVPWonderfulEffectKeywords:merveilleux effet>, actif 2 fois"
   },
   State_121213_Desc = {
@@ -1055,7 +1056,7 @@ local Text_State = readonly({
     Text = "Immunité à tous les dégâts."
   },
   State_121231_Desc = {
-    Text = "Chaque couche augmente la prochaine application \"Princesse Abyssale\" du \"Rituel de Sacrifice\" de 20%, s'accumulant jusqu'à 5 couches, et lorsqu'elles sont empilées à 5 couches, le prochain compte de dégâts de \"Princesse Abyssale\" est doublé."
+    Text = "Chaque couche augmente de 20 % la «Rituel de descente» appliqué par la «Princesse Illusoire» la prochaine fois, pouvant se cumuler jusqu'à 5 couches. Une fois 5 couches atteintes, le nombre de dégâts infligés par la «Princesse Illusoire» sera doublé lors de la prochaine application."
   },
   State_121231_Name = {
     Text = "<MingqiKeywords:Contrat du Destin>"
@@ -1063,17 +1064,17 @@ local Text_State = readonly({
   State_121365_Desc = {
     Text = "Subir [Layer] % de dégâts de tentacules supplémentaires."
   },
-  State_121377_Name = {
+  State_121377_Desc = {
     Text = "<RetainIconKeywords:Garder> : Au début de chaque tour, gagnez 500 points de s-énergie"
   },
-  State_121378_Name = {
+  State_121378_Desc = {
     Text = "<RetainIconKeywords:Garder>: Tous les éveillés voient leurs effets de régénération de vie et de bouclier augmenter de 40 %"
   },
-  State_121380_Name = {
+  State_121380_Desc = {
     Text = "<RetainIconKeywords:Garder> : La folie infligée par tous les éveillés augmente de 50 %"
   },
-  State_121719_Name = {
-    Text = "<RippleKeywords:Réplica> : Piochez 1 carte, obtenez [DescArg1] points de force temporaire."
+  State_121719_Desc = {
+    Text = "<RippleKeywords:Réplica> : Piochez 1 carte, obtenez [DescArg1] points de <PowerIconKeywords:force> temporaire."
   },
   State_121734_Desc = {
     Text = "Chaque fois qu'une carte de commandement est jouée, défaussez une carte du réveilleur ayant la consommation d'arithmétique la plus faible."
@@ -1100,7 +1101,7 @@ local Text_State = readonly({
     Text = "Courant Glacé"
   },
   State_121738_Desc = {
-    Text = "L'effet <PowerIconKeywords:force> appliqué par les éveillés est réduit de 75 %. À chaque fois que vous perdez des points de vie, vous obtenez <Block:[Block:DescArg1]> points de bouclier et 1 couche de renforcement temporaire."
+    Text = "L'effet force appliqué par les éveillés est réduit de 75 %. À chaque fois que vous perdez des points de vie, vous obtenez [DescArg1] points de bouclier et 1 couche de renforcement temporaire."
   },
   State_121738_Name = {
     Text = "Flux de la Croyance Maléfique"
@@ -1118,15 +1119,15 @@ local Text_State = readonly({
     Text = "Courant Étrange"
   },
   State_121797_Desc = {
-    Text = "Réduit tous les Dommages infligés, les soins et les effets de Bouclier de 10%, maximum 2 couches, ne peut pas être dissipé. Tous les effets d'Ivresse sur la cible sont retirés à la mort du dernier applicateur d'Ivresse."
+    Text = "Réduit tous les Dommages infligés, les soins et les effets de Bouclier de 10%, maximum 2 couches, ne peut pas être dissipé. Tous les effets d'Ivresse sur la cible sont retirés à la mort de <StatusApplier:>."
   },
   State_121797_Name = {
-    Text = "<PVPLostSoulKeyWords:Enchanté>"
+    Text = "<PVPLostSoulKeyWords:Ivresse>"
   },
   State_121798_Desc = {
     Text = "Les Dommages infligés, les soins et les effets de Bouclier sont réduits de [DescArg1]%, impossible à dissiper. Maximum 2 charges.\nRetiré après avoir éliminé <StatusApplier:>."
   },
-  State_121798_Name = {Text = "Spellbound"},
+  State_121798_Name = {Text = "Ivresse"},
   State_121799_Name = {
     Text = "Carte de soutien de Lémurie, chapitre quatre"
   },
@@ -1136,7 +1137,7 @@ local Text_State = readonly({
   State_121850_Name = {
     Text = "Goliath: Soutien"
   },
-  State_121863_Name = {
+  State_121863_Desc = {
     Text = "<RippleKeywords:Réplica> : Piochez 2 cartes"
   },
   State_121878_Name = {
@@ -1161,13 +1162,13 @@ local Text_State = readonly({
     Text = "Moment du compte à rebours"
   },
   State_122442_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>: Équipez pour gagner un <Block:[Block:StateArg1]> Bouclier et <Energy:[Energy:StateArg1]> Aliemus. À la fin du tour, cette Roue du Destin se déséquipe automatiquement, augmentant l'Aliemus et le Bouclier gagnés lors de la prochaine équipe de « Boîte de l'Enfance » de [StateArg2]."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : À l'équipement, gagnez <Block:[Block:StateArg1]> bouclier et <Energy:[Energy:StateArg1]> de Fureur. À la fin du tour, cette roue se déséquipe automatiquement et augmente la Fureur et le bouclier obtenus lors de la prochaine équipée « Enfance dans la boîte » de [StateArg2]."
   },
   State_122442_Name = {
     Text = "Enfance dans la boîte"
   },
   State_122443_Desc = {
-    Text = "Au début du tour, le nombre de piles - 1. Une fois les piles épuisées, dissipez les debuffs de vous-même et gagnez 100 Aliemus, puis récupérez 3 piles de Compte à rebours. Changer la Roue du Destin supprimera l'état de Compte à rebours."
+    Text = "Au début du tour, charges - 1. Lorsque les charges sont épuisées, dissipez vos états négatifs et gagnez 100 de fureur, puis regagnez 3 charges du moment du compte à rebours. Changer de roue du destin fera perdre l'état du compte à rebours."
   },
   State_122443_Name = {
     Text = "<PVPFlowerKeywords:Moment du compte à rebours>"
@@ -1193,7 +1194,7 @@ local Text_State = readonly({
   State_122654_Name = {
     Text = "Chaque fois qu'un tour commence et qu'une action se termine, il essaiera de réinitialiser la pile de cartes du joueur si elle est vide, sinon elle ne sera pas réinitialisée."
   },
-  State_122706_Name = {
+  State_122706_Desc = {
     Text = "<CardKeyWord:Souhait de retrouvailles>"
   },
   State_122707_Desc = {
@@ -1229,41 +1230,41 @@ local Text_State = readonly({
     Text = "<PVPWaterPowerKeyWords:Vortex>"
   },
   State_123294_Desc = {
-    Text = "Ce tour, [DescArg1] cartes ont été tirées par \"Frappe\"."
+    Text = "Ce tour, [DescArg1] cartes ont été tirées par «Attaque»."
   },
-  State_123294_Name = {Text = "Slaughter"},
+  State_123294_Name = {Text = "Massacre"},
   State_123507_Desc = {
-    Text = "Équipe Unique : Au début de l'exploration, ajoutez 1 \"Moment de Compte à Rebours : 5\" au deck : Après avoir joué, piochez 1 carte et mélangez le prochain \"Moment de Compte à Rebours\" dans la pile de défausse. \"<DestructionKeywords:Détruire>\". \"Moment de Compte à Rebours : 0\" : Piochez 3 cartes, gagnez 3 Arithmétique, et avez une chance de <WeaponEffect_Num:[StateArg1]%> de mélanger \"Moment de Compte à Rebours : 5\" dans la pile de défausse. Conservez. \"<DestructionKeywords:Détruire>\"."
+    Text = "Équipe Unique : Après le début de l'exploration, ajoutez 1 carte « Moment du compte à rebours : 5 » à la bibliothèque : après avoir joué, tirez 1 carte et mélangez la prochaine carte « Moment du compte à rebours » dans la pile de défausse. « <DestructionKeywords:Détruire> ». « Moment du compte à rebours : 0 » : tirez 3 cartes, gagnez 3 points d'arithmetica, et avez une probabilité de <WeaponEffect_Num:[StateArg1]%> de mélanger « Moment du compte à rebours : 5 » dans la pile de défausse. Garder. « <DestructionKeywords:Détruire> »."
   },
   State_123507_WeaponDesc = {
-    Text = "Au début de l'exploration, ajoutez 1 \"Compte à rebours : 5\" au deck : Après avoir joué, piochez 1 carte et mélangez le prochain \"Compte à rebours\" dans la pile de défausse. \"<DestructionKeywords:Détruire>\". \"Compte à rebours : 0\" : Piochez 3 cartes, gagnez 3 Arithmetica, et avez une chance de <WeaponEffect_Num:[StateArg1]%> de mélanger \"Compte à rebours : 5\" dans la pile de défausse. Conserver. \"<DestructionKeywords:Détruire>\"."
+    Text = "Au début de l'exploration, ajoutez 1 carte « Moment du compte à rebours : 5 » à la bibliothèque : après avoir joué, piochez 1 carte et mélangez la prochaine carte « Moment du compte à rebours » dans la pile de défausse. « <DestructionKeywords:Détruire> ». « Moment du compte à rebours : 0 » : piochez 3 cartes, obtenez 3 points d'arithmétique, et avez <WeaponEffect_Num:[StateArg1]%> de probabilité de mélanger « Moment du compte à rebours : 5 » dans la pile de défausse. Garder. « <DestructionKeywords:Détruire> »."
   },
   State_123520_Desc = {
-    Text = "Équipe unique : Après la première libération de Posse chaque tour, il y a <WeaponEffect_Num:[StateArg1]>% de chances de piocher 1 \"Frappe\" du porteur."
+    Text = "Équipe Unique : Après avoir libéré le Décret Clé pour la première fois à chaque tour, il y a <WeaponEffect_Num:[StateArg1]>% de probabilité de piocher 1 carte « Attaque » du Porteur."
   },
   State_123520_WeaponDesc = {
-    Text = "Après la première libération de Posse chaque tour, il y a une chance de <WeaponEffect_Num:[StateArg1]>% de piocher 1 \"Frappe\" du porteur."
+    Text = "Après avoir libéré le Décret Clé pour la première fois à chaque tour, il y a <WeaponEffect_Num:[StateArg1]>% de probabilité de tirer 1 carte «Attaque» du Porteur."
   },
   State_123521_Desc = {
-    Text = "Équipe unique : Les dégâts de base de l'Exalt et de la Poursuite du porteur +<WeaponEffect_Num:[StateArg1]%>. Après avoir joué \"Frappe\" de tout Éveilleur ce tour-ci, les dégâts de \"Frappe\" du porteur augmentent temporairement de <WeaponEffect_Num:[StateArg2]%> de l'ATK du porteur. Cet effet peut se déclencher jusqu'à 8 fois par tour."
+    Text = "Équipe Unique : Exaltation du Porteur et augmentation des Dommages de base de Poursuite <WeaponEffect_Num:[StateArg1]%>. Après avoir joué n'importe quel Réveiller « Attaque » ce tour, les Dommages « Attaque » du Porteur augmentent temporairement de <WeaponEffect_Num:[StateArg2]%> de l'Attaque du Porteur, avec un maximum de 8 activations par tour."
   },
   State_123521_WeaponDesc = {
-    Text = "Les dégâts de base de l'Exalt et de la Poursuite du porteur +<WeaponEffect_Num:[StateArg1] %>. Après avoir joué \"Frappe\" de tout Éveilleur ce tour-ci, les dégâts de \"Frappe\" du porteur augmentent temporairement de <WeaponEffect_Num:[DescArg2]>. Cet effet peut se déclencher jusqu'à 8 fois par tour."
+    Text = "Le porteur de fureur et de dégâts de base de poursuite augmentés <WeaponEffect_Num:[StateArg1]%>. Après avoir joué n'importe quel « attaque » d'un éveilleur ce tour, les dégâts de « attaque » du porteur augmentent temporairement <WeaponEffect_Num:[DescArg2]>, avec un maximum de 8 activations par tour."
   },
   State_123810_Desc = {
-    Text = "Remplacer l'intention actuelle de l'ennemi par « Incapable d'agir »."
+    Text = "Remplacez l'intention actuelle de l'ennemi par «impossible d'agir»."
   },
   State_123810_Name = {
-    Text = "<HunmiKeywords:Évanoui>"
+    Text = "<HunmiKeywords:Inconscient>"
   },
   State_123812_Desc = {
-    Text = "À la fin du tour, la consommation d'énergie est réduite."
+    Text = "À la fin du tour, le coût d'Arithmetica diminue."
   },
   State_123812_Name = {
     Text = "<PrepareKeywords:Prépare>"
   },
   State_123994_Desc = {
-    Text = "Impossible d'effectuer des actions."
+    Text = "Impossible d'effectuer toute action."
   },
   State_123994_Name = {
     Text = "Sommeil raffiné"
@@ -1272,55 +1273,55 @@ local Text_State = readonly({
     Text = "Au début du prochain tour, obtenez [Layer] arithmetica."
   },
   State_124010_Name = {
-    Text = "Arithmetica de retard"
+    Text = "Latence Arithmetica"
   },
   State_124024_Desc = {
-    Text = "Ce tour, [Layer] cartes \"Frappe\" ont été jouées, déclenchant \"Rencontre dramatique\" [DescArg1] fois."
+    Text = "Ce tour, [Layer] attaques ont été jouées, déclenchant [DescArg1] fois une «Rencontre dramatique»."
   },
   State_124024_Name = {
     Text = "Rencontre dramatique"
   },
   State_124034_Desc = {
-    Text = "Les dégâts de \"frappe\" de tous les Éveilleurs sont augmentés de [StateArg1] pendant [Layer] tours."
+    Text = "Tous les éveillés voient leurs dégâts d'« attaque » augmenter de [StateArg1], pendant [Layer] tours."
   },
   State_124034_Name = {
     Text = "Tornade Éclatante☆"
   },
   State_124037_Desc = {
-    Text = "Nombre de dégâts de Mouchette +1, les dégâts de « frapper » de tous les Éveilleurs augmentent de [StateArg1], pendant [Layer] tours."
+    Text = "Mouchette Dégâts augmentés +1, tous les Éveilleurs « Attaque » Dégâts augmentés [StateArg1], pendant [Layer] tours."
   },
   State_124037_Name = {
     Text = "Tornade Éclatante☆"
   },
   State_124107_Desc = {
-    Text = "À la mort du « Germe des Étoiles », devenez immunisé contre tous les dégâts et réveillez-vous, doublant ainsi votre vie maximale et gagnant une vie maximale équivalente aux PV restants. Après le réveil, dissipez tous les états négatifs."
+    Text = "«Germe Stellaire» après la mort, immunisé contre tous les dommages et s'éveille, le PV Max est doublé et obtient un PV Max équivalent à la vie restante. Après l'éveil, dissipe tous les états négatifs."
   },
   State_124107_Name = {
     Text = "Non Réveillé"
   },
   State_124108_Name = {
-    Text = "Compteur des voix d'au-delà"
+    Text = "Compteur de Voix hors du monde"
   },
   State_124109_Desc = {
-    Text = "Vous obtenez un bonus supplémentaire de 5 % de <PowerIconKeywords:force> grâce à <RetaliateIconKeywords:Contre>. Après avoir perdu [DescArg1] PV en un seul tour, échangez de place avec le \"Chanteur\""
+    Text = "Le <RetaliateIconKeywords:contre-attaque> que vous obtenez bénéficie d'un bonus supplémentaire de 5 % de <PowerIconKeywords:force>. Après avoir perdu [DescArg1] PV en un seul tour, échangez de place avec la « La Chanteuse »"
   },
   State_124109_Name = {
     Text = "Cradle Secondaire"
   },
   State_124111_Desc = {
-    Text = "L'effet de récupération de vie de la résistance à la mort est augmenté à 25 %. Pour chaque carte de commande jouée par l'ennemi, <TouquKeywords:Voler> temporairement [DescArg1] <PowerIconKeywords:FOR>."
+    Text = "Résistance à la mort Régénération de PV augmentée de 25 %. Pour chaque carte d'instruction jouée par l'ennemi, temporaire<TouquKeywords:voler> [DescArg1] points<PowerIconKeywords:Force>."
   },
   State_124111_Name = {
     Text = "Éclat Stellaire Sans Limites"
   },
   State_124112_Desc = {
-    Text = "À la mort du « Chanteur », devenez immunisé contre tous les dégâts et réveillez-vous, doublant la vie maximale et gagnant une vie maximale équivalente à la vie restante."
+    Text = "À la mort de « La Chanteuse », devenez immunisé contre tous les dommages et réveillez-vous, doublant votre PV Max et gagnant un PV Max équivalent à votre Vie restante."
   },
   State_124112_Name = {
     Text = "Non Réveillé"
   },
   State_124113_Desc = {
-    Text = "L'adversaire ne défaussera pas sa main à la fin de son tour. À la fin du tour, appliquez 2 charges de <FragileIconKeywords:fragilité>, <WeaknessIconKeywords:faiblesse>, <HeavyInjuryKeywords:blessure grave>, et <VulnerabilityIconKeywords:vulnérable> dans cet ordre."
+    Text = "Le tour de l'adversaire ne se termine pas par la défausse de cartes. À la fin du tour, appliquez successivement 2 couches d'<FragileIconKeywords:Fragile>, <WeaknessIconKeywords:Faiblesse>, <HeavyInjuryKeywords:Corruption>, <VulnerabilityIconKeywords:Vulnérable>."
   },
   State_124113_Name = {
     Text = "Voix hors du monde"
@@ -1332,19 +1333,19 @@ local Text_State = readonly({
     Text = "Voyageur planétaire"
   },
   State_124121_Name = {
-    Text = "Nombre de voyageurs planétaires"
+    Text = "Nombre de Voyageur planétaire"
   },
   State_124122_Name = {
-    Text = "Joueur Voyageur Planétaire Écouteur"
+    Text = "Écoute des joueurs Voyageur planétaire"
   },
   State_124190_Desc = {
-    Text = "Vous gagnez un bonus supplémentaire de 5 % de <PowerIconKeywords:Force> de <RetaliateIconKeywords:Contre>."
+    Text = "La <RetaliateIconKeywords:contre-attaque> obtenue bénéficie d'un bonus supplémentaire de 5 % de <PowerIconKeywords:Force>."
   },
   State_124190_Name = {
     Text = "Cradle Secondaire"
   },
   State_124193_Name = {
-    Text = "La récupération de santé de la résistance à la mort est augmentée à 25%."
+    Text = "Résistance à la mort Régénération de PV augmentée à 25%."
   },
   State_124198_Desc = {
     Text = "Les effets de <FragileIconKeywords:Fragile>, <HeavyInjuryKeywords:Corruption> et <WeaknessIconKeywords:Symptôme : Affaiblir> infligés sont augmentés à 50%."
@@ -1380,7 +1381,7 @@ local Text_State = readonly({
     Text = "Visualisation des valeurs intermédiaires du processus d'exécution."
   },
   State_124282_Name = {
-    Text = "Imprimer la valeur 7"
+    Text = "Imprimer valeur 7"
   },
   State_124283_Desc = {
     Text = "Visualisation des valeurs intermédiaires du processus d'exécution."
@@ -1392,7 +1393,7 @@ local Text_State = readonly({
     Text = "Visualisation des valeurs intermédiaires du processus d'exécution."
   },
   State_124284_Name = {
-    Text = "Imprimer la valeur 9"
+    Text = "Valeur d'impression 9"
   },
   State_124285_Desc = {
     Text = "Visualisation des valeurs intermédiaires du processus d'exécution."
@@ -1410,7 +1411,7 @@ local Text_State = readonly({
     Text = "Visualisation des valeurs intermédiaires du processus d'exécution."
   },
   State_124287_Name = {
-    Text = "Imprimer la valeur 3"
+    Text = "Imprimer valeur 3"
   },
   State_124736_Desc = {
     Text = "Vérifiez si le paramètre 3 de l'interface BEAttachPostAction filtre correctement ou déclenche le déclencheur correspondant."
@@ -1425,7 +1426,7 @@ local Text_State = readonly({
     Text = "Test d'auditeur 2"
   },
   State_124748_Desc = {
-    Text = "Lorsque l'ennemi joue des cartes <BurningKeywords:Brûlure>, accordez-vous 1 pile de <MonsterExFlameKeywords:Combustion>, mais réduisez temporairement [DescArg1] <PowerIconKeywords:FOR>."
+    Text = "Lorsque l'ennemi joue une carte<BurningKeywords:Brûler>, il acquiert 1 couche <MonsterExFlameKeywords:Flamme explosive>, mais diminue temporairement [DescArg1] <ExhaustionIconKeywords:Force>."
   },
   State_124748_Name = {
     Text = "Flamme inextinguible"
@@ -1434,19 +1435,19 @@ local Text_State = readonly({
     Text = "Vérifiez si le paramètre 3 de l'interface BEAttachPostAction filtre correctement ou déclenche le déclencheur correspondant."
   },
   State_124752_Name = {
-    Text = "Test d'auditeur 3"
+    Text = "Test d'écoute 3"
   },
   State_124753_Desc = {
     Text = "Vérifiez si le paramètre 3 de l'interface BEAttachPostAction filtre correctement ou déclenche le déclencheur correspondant."
   },
   State_124753_Name = {
-    Text = "Test d'auditeur 4"
+    Text = "Test d'écoute 4"
   },
   State_124754_Desc = {
     Text = "Vérifiez si le paramètre 3 de l'interface BEAttachPostAction filtre correctement ou déclenche le déclencheur correspondant."
   },
   State_124754_Name = {
-    Text = "Test d'auditeur 5"
+    Text = "Test d'écoute 5"
   },
   State_124765_Desc = {
     Text = "Taux critique augmenté de [Layer] %"
@@ -1473,7 +1474,7 @@ local Text_State = readonly({
     Text = "Vérifiez si le paramètre 3 de l'interface BEAttachPostAction filtre correctement ou déclenche le déclencheur correspondant."
   },
   State_124811_Name = {
-    Text = "Test d'auditeur 8"
+    Text = "Test d'écoute 8"
   },
   State_124812_Desc = {
     Text = "Vérifiez si le paramètre 3 de l'interface BEAttachPostAction filtre correctement ou déclenche le déclencheur correspondant."
@@ -1485,22 +1486,22 @@ local Text_State = readonly({
     Text = "Vérifiez si le paramètre 3 de l'interface BEAttachPostAction filtre correctement ou déclenche le déclencheur correspondant."
   },
   State_124813_Name = {
-    Text = "Test d'auditeur 6"
+    Text = "Test d'écoute 6"
   },
   State_124826_Desc = {
     Text = "Vérifiez si le paramètre 3 de l'interface BEAttachPostAction filtre correctement ou déclenche le déclencheur correspondant."
   },
   State_124826_Name = {
-    Text = "Test d'auditeur 9"
+    Text = "Test d'écoute 9"
   },
   State_124843_Desc = {
     Text = "Vérifiez l'écouteur de BSTAfterAttachPostAction et de BSTAfterDoActiveDamage.AttachPostAction"
   },
   State_124843_Name = {
-    Text = "Test d'auditeur 9"
+    Text = "Test d'écoute 9"
   },
   State_124886_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Après que le porteur joue une carte de compétence, piochez [StateArg1] cartes, en priorisant les cartes des autres Éveilleurs. L'effet ne peut s'activer qu'une fois par tour."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : jouer la carte de compétence du porteur, puis piocher [StateArg1] cartes, en priorisant les cartes d'autres Éveilleurs, avec un maximum d'activation de 1 fois par tour."
   },
   State_124886_Name = {
     Text = "Roue du destin"
@@ -1508,21 +1509,21 @@ local Text_State = readonly({
   State_124887_Desc = {
     Text = "Le nombre de dommages de «Filage» de cet Éveilleur augmente de [Layer]."
   },
-  State_124887_Name = {Text = "Textile"},
+  State_124887_Name = {Text = "Filage"},
   State_124888_Desc = {
-    Text = "Se transforme en une «Compétence» ennemie aléatoire avec un coût -1 après avoir été jouée."
+    Text = "Se transforme en une « Compétence » ennemie aléatoire avec un coût de -2 chaque fois qu'une carte est jouée."
   },
   State_124888_Name = {
-    Text = "<CardKeyWord:Prophétie>"
+    Text = "<CardKeyWord:Prédiction>"
   },
   State_124890_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>: Après « Exaltation », faites en sorte que la prochaine « compétence » jouée [StateArg1] s'active 2 fois."
+    Text = "<PVPWeaponKeywords:Roue du Destin> :«Exaltation» Après que cela ait été joué, les « compétences» lancées par soi-même [StateArg1] sont activées 2 fois."
   },
   State_124890_Name = {
     Text = "Tissage Perpétuel"
   },
-  State_124892_Name = {
-    Text = "<CardKeyWord:Prophétie>"
+  State_124892_Desc = {
+    Text = "<CardKeyWord:Prédiction>"
   },
   State_124916_Desc = {
     Text = "À la fin du tour, retire toutes les charges et inflige [DescArg1] dégâts passifs. Ne peut pas être dissipé."
@@ -1567,13 +1568,13 @@ local Text_State = readonly({
     Text = "<PVPWeaponKeywords:Roue du Destin> : Après une « Explosion de Folie », applique [StateArg1] stack(s) de <PVPLostSoulKeyWords:Ivresse> à l'ennemi avec <HPAndShieldMax:la vie et le bouclier les plus élevés>."
   },
   State_125472_Name = {
-    Text = "Attrait de magnolia"
+    Text = "Appât de magnolia"
   },
   State_125486_Desc = {
     Text = "<PVPWeaponKeywords:Roue du Destin> : Après que les autres alliés déclenchent « Exaltation », réduisez le Coût d'Arithmetica de toutes les « Compétences » du Porteur dans la Main de [StateArg1]."
   },
   State_125486_Name = {
-    Text = "Vains Regrets"
+    Text = "Froncer les sourcils en vain"
   },
   State_125925_Desc = {
     Text = "Cet éveilleur n'est pas encore éveillé... Il s'éveillera lorsqu'il sera sur le point d'être abattu, restaurera sa vie et commencera à se battre sous sa véritable forme"
@@ -1582,34 +1583,34 @@ local Text_State = readonly({
     Text = "Non Réveillé"
   },
   State_125926_Name = {
-    Text = "État@Monstre Tawil Intention de changement Écouteur de joueur"
+    Text = "État@Monstre Tawil Changement Intention Écouteur de joueur"
   },
   State_125927_Desc = {
-    Text = "Après avoir joué [DescArg1] cartes de commandement, changez l'intention en « Six Ailes »."
+    Text = "Après avoir joué [DescArg1] cartes d'instruction, changez l'intention en «Six ailes déployées»."
   },
   State_125927_Name = {
     Text = "Ailes naissantes"
   },
   State_125928_Desc = {
-    Text = "Après avoir joué une carte de commandement, scellez l'Exalt de l'éveillé correspondant et toutes les cartes de commandement pendant 2 tours."
+    Text = "Après avoir joué une carte d'instruction, scelle l'Exaltation de l'Éveilleur correspondant et toutes les cartes pendant 2 tours."
   },
   State_125928_Name = {
     Text = "Ailes traversant le temps"
   },
   State_125929_Desc = {
-    Text = "Après avoir subi [DescArg1] de dégâts en un seul tour, gagnez 70 couches de <ReinforceColour:Forteresse> temporaire et 1 couche de <ResentChainsKeywords:Chaînes de ressentiment>."
+    Text = "Après avoir subi [DescArg1] points de dommages en un seul tour, obtenez 70 couches temporaires <ReinforceColour:Forteresse> et 1 couche de <ResentChainsKeywords:Chaîne de Rancœur>."
   },
   State_125929_Name = {
     Text = "Existence inexistante"
   },
   State_125933_Desc = {
-    Text = "Après avoir joué [DescArg1] cartes de commandement, changez l'intention en « Quatre ailes »."
+    Text = "Après avoir joué [DescArg1] cartes d'instruction, changez l'intention en «Ailes naissantes»."
   },
   State_125933_Name = {
     Text = "Ailes déployées pour la première fois"
   },
   State_125934_Desc = {
-    Text = "Lorsque vous consommez de l'arithmetica, le fragment de clé obtenu est réduit de 50 %. Après que la tour a infligé des dommages non bloqués, ajoutez 1 carte « <DerivativeCardKeywords_131:Vrai·Paradoxe de la Roue de la Réincarnation> » à votre main."
+    Text = "Lors de la consommation d›Arithmetica, les Fragments de clé gagnés –50%. Après que Tawil inflige des Dommages non bloqués, placer 1 «<DerivativeCardKeywords_131:Vrai·Paradoxe de la Roue de la Réincarnation>» en main."
   },
   State_125934_Name = {
     Text = "Traverser la porte de la clé d'argent"
@@ -1619,7 +1620,7 @@ local Text_State = readonly({
     Text = "Lorsque vous le piochez, vous êtes affaibli pendant 1 tour. Après usage, affaiblissez tous les ennemis pendant 1 tour. Ne peut pas être vendu"
   },
   State_125937_Desc = {
-    Text = "Après avoir joué une carte de commandement, scellez l'Exalt de l'éveillé correspondant et toutes les cartes de commandement pendant 2 tours."
+    Text = "Après avoir joué une carte d'instruction, scelle l'Exaltation de l'Éveilleur correspondant et toutes les cartes pendant 2 tours."
   },
   State_125937_Name = {
     Text = "Ailes traversant le temps"
@@ -1631,40 +1632,40 @@ local Text_State = readonly({
     Text = "Traverser la porte de la clé d'argent"
   },
   State_126010_Desc = {
-    Text = "Équipe unique : Le poison fixe et les effets de poison déclenchés par le porteur augmentent de <WeaponEffect_Num:[StateArg1]%>, et le <EmbryoFusionIconKeywords:Fusion d'embryon> automatiquement restauré dans le Royaume de Caro est augmenté de <WeaponEffect_Num:[StateArg2]%.> La première fois que le porteur déclenche « Résonance » chaque tour, les autres Éveilleurs gagnent <WeaponEffect_Num:[StateArg3]> Aliemus."
+    Text = "Équipe unique : Les poisons fixes infligés par le porteur et les effets de poison déclenchés augmentent de <WeaponEffect_Num:[StateArg1]%>, la <EmbryoFusionIconKeywords:Fusion d’Embryon> régénérée automatiquement dans le royaume de la chair augmente de <WeaponEffect_Num:[StateArg2]%>. Le porteur obtient <WeaponEffect_Num:[StateArg3]> points de fureur lors de la première activation de « Résonance » chaque tour."
   },
   State_126010_WeaponDesc = {
     Text = "Le porteur augmente le poison fixe et déclenche l'effet de poison de <WeaponEffect_Num:[StateArg1]%>, la récupération automatique de <EmbryoFusionIconKeywords:Fusion d'embryon> dans le royaume de Chair augmente de <WeaponEffect_Num:[StateArg2]%>. Lors de la première activation de « Résonance » chaque tour, les autres éveillés obtiennent <WeaponEffect_Num:[StateArg3]> points de fureur."
   },
   State_126463_Name = {
-    Text = "État@Monstre Liz Écouteur de dégâts de feu de piégeage de papillon"
+    Text = "État@monstreLizFeu d'attraction des papillonsécouté blessé"
   },
   State_126464_Desc = {
-    Text = "Maximum de 10 couches, chaque couche augmente les dégâts infligés par Liz de [DescArg1] points."
+    Text = "Limite de 10 niveaux, chaque niveau augmente les dégâts infligés par Liz de [DescArg1] points."
   },
   State_126464_Name = {
-    Text = "<GreenWord:Étincelle Verdoyante>"
+    Text = "<GreenWord:Étincelle vert émeraude>"
   },
   State_126465_Name = {
     Text = "Surveillance de l'intention du monstre Liz"
   },
   State_126466_Desc = {
-    Text = "Votre adversaire ne défaussera pas de cartes à la fin de son tour. Lors du passage à l'intention Flammes Vertes, si vous avez au moins 6 couches de <MonsterLizVerdantSpark:Braise Émeraude>, consommez 6 couches pour améliorer l'intention en « Flammes Mortelles » infligeant <Damage:[Damage:DescArg1]> dégâts [AttackTimes:DescArg2] fois ; si vous avez au moins 3 couches, consommez 3 couches pour améliorer l'intention en « Flammes Corrompues » infligeant <Damage:[Damage:DescArg3]> dégâts [AttackTimes:DescArg4] fois."
+    Text = "L'adversaire ne défausse pas de cartes à la fin de son tour. Lorsque l'intention change en Flamme verte, si vous avez au moins 6 couches de <MonsterLizVerdantSpark:Étincelle émeraude>, dépensez 6 couches pour améliorer l'intention en « Flamme verte de destruction » infligeant <Damage:[Damage:DescArg1]> points de dommages [AttackTimes:DescArg2] fois ; si vous avez au moins 3 couches, dépensez 3 couches pour améliorer l'intention en « Flamme verte corrompue » infligeant <Damage:[Damage:DescArg3]> points de dommages [AttackTimes:DescArg4] fois."
   },
   State_126466_Name = {
     Text = "Flamme verte immortelle"
   },
   State_126467_Desc = {
-    Text = "Cet Éveilleur n'est toujours pas Réveillé... Il se Réveillera lorsqu'il sera sur le point d'être vaincu, restaurera des PV et se battra avec toute sa puissance, accordant la capacité d'éliminer les états négatifs pour « Danse vers la Destruction »"
+    Text = "Cette personne Éveilleur n'est pas encore éveillée... Lorsqu'elle est sur le point d'être vaincue, elle s'éveillera, régénérera ses PV et commencera à se battre sous sa véritable forme, tout en conférant à la Danse de la mort annoncée la capacité de lever les états négatifs."
   },
   State_126467_Name = {
     Text = "Non Réveillé"
   },
   State_126468_Name = {
-    Text = "État@Monstre Liz Reflet Émeraude Gestion"
+    Text = "État@monstre Liz Image Émeraude gestion"
   },
   State_126469_Desc = {
-    Text = "Pour chaque [DescArg1] PV perdus, gagnez [DescArg2] pile(s) de <MonsterLizVerdantSpark:Éclat d'Émeraude>."
+    Text = "Chaque fois que vous perdez [DescArg1] points de PV, gagnez [DescArg2] couches<MonsterLizVerdantSpark:Étincelle verte>."
   },
   State_126469_Name = {
     Text = "Image Émeraude"
@@ -1673,28 +1674,28 @@ local Text_State = readonly({
     Text = "État@monstreLizAvertissement compteur"
   },
   State_126479_Desc = {
-    Text = "Maximum de 10 charges, augmente les dégâts infligés par Liz."
+    Text = "Limite de 10 niveaux, augmentant les dégâts infligés par Liz."
   },
   State_126479_Name = {
-    Text = "<GreenWord:Étincelle Verdoyante>"
+    Text = "<GreenWord:Étincelle vert émeraude>"
   },
   State_126540_Desc = {
-    Text = "Lorsque Xu déclenche \"Résonance\" [Layer] fois, l'effet de \"Résonance\" est doublé."
+    Text = "Lorsque Xu déclenche «Résonance» [Layer] fois, l'effet de «Résonance» est doublé."
   },
   State_126540_Name = {
-    Text = "Vœu de la Brume Liée"
+    Text = "Vœu sous la brume nocturne"
   },
   State_126568_Desc = {
-    Text = "Chaque fois qu'un Éveilleur inflige des dégâts actifs, commandez 1 tentacule pour attaquer la cible, infligeant [Layer]% de dégâts de tentacule."
+    Text = "L'Éveilleur inflige des Dégâts Directs à chaque fois, ordonnant 1 Attaque de Tentacule sur la cible causant [Layer]% Dégâts des tentacules."
   },
   State_126568_Name = {
-    Text = "Vagues enragées"
+    Text = "Océan déchaîné"
   },
   State_126569_Desc = {
     Text = "Chaque fois qu'un Éveilleur inflige des Dégâts Directs, il ordonne 1 Attaque de Tentacule contre la cible, infligeant 50％ de Dégâts des tentacules."
   },
   State_126569_Name = {
-    Text = "Vagues enragées"
+    Text = "Océan déchaîné"
   },
   State_126643_Desc = {
     Text = "Cet état MaxLayer=1. Source Éveilleur : [DescArg1]"
@@ -1709,10 +1710,10 @@ local Text_State = readonly({
     Text = "Dépasser le nombre maximum de charges"
   },
   State_126645_Desc = {
-    Text = "Les dégâts de base de Ramona augmentent de [DescArg1] %"
+    Text = "Dommage de base infligé par Ramona augmenté de [DescArg1] %"
   },
   State_126645_Name = {
-    Text = "Sublimation sublime"
+    Text = "Le raffinement de l'Apex"
   },
   State_126651_Desc = {
     Text = "L'écoute après la poursuite de lâcher a été satisfaite [Layer] fois."
@@ -1734,7 +1735,7 @@ local Text_State = readonly({
     Text = "Lorsque l'écouteur de nomination est déclenché, imprimez le compteur une fois."
   },
   State_126654_Name = {
-    Text = "Écouteur nommé"
+    Text = "Écoute nominative"
   },
   State_126655_Desc = {
     Text = "Après avoir obtenu, demandez au Gardien d'ajouter une action postérieure, jouez la compétence @compétence du protagoniste@Voix dans l'esprit."
@@ -1743,19 +1744,19 @@ local Text_State = readonly({
     Text = "Donner l'ordre au Gardien de poursuivre"
   },
   State_126677_Desc = {
-    Text = "Ce tour, le prochain [Layer] « Lame de défi » a un effet de 2 fois."
+    Text = "Ce tour, [Layer] « Lame Rebelle » a effet 2 fois."
   },
   State_126677_Name = {
-    Text = "Léviathan primitif"
+    Text = "Chant des baleines anciennes"
   },
   State_126678_WeaponDesc = {
     Text = "Tous les dégâts du saut de baleine +1"
   },
   State_126714_Desc = {
-    Text = "La prochaine [Layer] « Défense » d'Aigis prend effet 3 fois."
+    Text = "Les [Layer] prochaines « Défense » d'Aigis ont un effet de 3 fois."
   },
   State_126714_Name = {
-    Text = "Larme cristallisée"
+    Text = "Larmes figées"
   },
   State_126714_WeaponDesc = {
     Text = "Tous les dégâts du saut de baleine +1"
@@ -1764,38 +1765,38 @@ local Text_State = readonly({
     Text = "Tous les dégâts du saut de baleine +1"
   },
   State_126776_Desc = {
-    Text = "Pour chaque couche, le poison fixe subi augmente de 5 %, les dégâts infligés diminuent de [DescArg1] %, jusqu'à [DescArg2] couches."
+    Text = "Chaque niveau de poison fixe supporté augmente de 5 %, réduisant les dommages de [DescArg1] %, jusqu'à un maximum de [DescArg2] niveaux."
   },
   State_126776_Name = {
-    Text = "<WitherKeywords:Envoûté>"
+    Text = "<WitherKeywords:Ivresse>"
   },
   State_126783_Name = {
     Text = "Temporairement abandonné"
   },
   State_126784_Desc = {
-    Text = "Augmente le poison fixe reçu de [DescArg1] %, réduit les dégâts infligés de [DescArg2] %, jusqu'à [DescArg3] couches."
+    Text = "Augmente le poison fixe subi de [DescArg1]%, réduit les dommages de [DescArg2]%, maximum [DescArg3] couches."
   },
-  State_126784_Name = {Text = "Spellbound"},
+  State_126784_Name = {Text = "Ivresse"},
   State_126785_Desc = {
-    Text = "Si d'autres éveilleurs ont accumulé X cartes de commandement jouées, déclenchez les effets suivants après avoir joué. Réinitialisez votre compte de résonance après avoir joué vos propres cartes de commandement ou à la fin de votre tour."
+    Text = "Si d'autres Éveilleurs ont accumulé X cartes d'instruction jouées, jouer déclenche les effets suivants. Réinitialisez le compteur de résonance après avoir joué sa propre carte d'instruction ou à la fin du tour."
   },
   State_126785_Name = {
-    Text = "<ResonanceKeywords:Résonance X>"
+    Text = "<ResonanceKeywords:RésonanceX>"
   },
   State_126789_Desc = {
-    Text = "Inflige 2 couches de <WitherKeywords:Envoûtement> à tous les ennemis."
+    Text = "Inflige 2 couches de <WitherKeywords:Ivresse> à tous les ennemis."
   },
   State_126789_Name = {
-    Text = "<WitherKeywords1:Fiancer>"
+    Text = "<WitherKeywords1:Promesse>"
   },
   State_126790_Desc = {
-    Text = "Retirez tous les <WitherKeywords:Ivresse> de l'ennemi, chaque couche retirée inflige [DescArg1] % des PV Max de la cible en Dégâts Fixes et déclenche un Poison de 40 %."
+    Text = "Retirez tous les <WitherKeywords:Ivresse> de l'ennemi, chaque couche retirée inflige [DescArg1] % des PV Max de la cible en <FixedDamage:Dégâts Fixes> et déclenche un Poison de 40 %."
   },
   State_126790_Name = {
-    Text = "<WitherKeywords2:Envoûter>"
+    Text = "<WitherKeywords2:Vol d'âme>"
   },
   State_126803_Desc = {
-    Text = "Les prochaines cartes de commandement [DescArg1] jouées seront envoyées 3 tours dans le futur."
+    Text = "Les prochaines [DescArg1] cartes d'instruction jouées seront envoyées 3 tours dans le futur."
   },
   State_126803_Name = {
     Text = "Roue du destin"
@@ -1804,7 +1805,7 @@ local Text_State = readonly({
     Text = "État@DestinUltraIdentifiantPur"
   },
   State_126895_Desc = {
-    Text = "Les Dégâts Finaux, le gain fixe de <PowerIconKeywords:Force> & <TentacleInjurieIconKeywords:Dégâts des tentacules>, le <IntoxicationIconKeywords:Poison> & la <RetaliateIconKeywords:Contre-attaque> fixes de cette carte +[DescArg1]% chacun ; le Bouclier Fixe Final, la Régénération de PV Fixe et la <ExhaustionIconKeywords:Force réduite> de cette carte +[DescArg2]% chacun. Les cartes avec «phare de singularité» ne peuvent pas déclencher la «Navette dimensionnelle»."
+    Text = "Les Dégâts Finaux, le gain fixe de Force & Dégâts des tentacules, le Poison & la Contre-attaque fixes de cette carte +[DescArg1]% chacun ; le Bouclier Fixe Final, la Régénération de PV Fixe et la Force réduite de cette carte +[DescArg2]% chacun. Les cartes avec «phare de singularité» ne peuvent pas déclencher la «Navette dimensionnelle»."
   },
   State_126895_Name = {
     Text = "<SingularityKeywords:phare de singularité [DescArg2]>"
@@ -1822,37 +1823,37 @@ local Text_State = readonly({
     Text = "État@Espace Hyperspatial Quasar Marque"
   },
   State_126927_Desc = {
-    Text = "Équipe unique : Les effets de poison fixe et de poison du porteur sont augmentés de <WeaponEffect_Num:[StateArg1]%.> Le porteur gagne <WeaponEffect_Num:[StateArg2]> d'Aliemus la première fois qu'il déclenche \"Résonance\" chaque tour."
+    Text = "Équipe unique : Les poisons fixes et les effets de poison infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg1]%>. Le porteur obtient <WeaponEffect_Num:[StateArg2]> points de fureur lors de la première activation de « résonance » chaque tour."
   },
   State_126927_WeaponDesc = {
-    Text = "Les déclencheurs de poison fixe et d'effet de poison du porteur augmentent de <WeaponEffect_Num:[StateArg1]%.> Le porteur gagne <WeaponEffect_Num:[StateArg2]> Aliemus la première fois qu'il déclenche \"Résonance\" à chaque tour."
+    Text = "Le porteur augmente le poison fixe et déclenche l'effet de poison de <WeaponEffect_Num:[StateArg1] %>. Lors de la première activation de « Résonance » chaque tour, le porteur obtient <WeaponEffect_Num:[StateArg2]> points de fureur."
   },
   State_126990_Name = {
     Text = "<IntoxicationColour:Empoisonnement>"
   },
   State_127108_Desc = {
-    Text = "Inflige 5 couches de <WitherKeywords:Envoûté> à tous les ennemis."
+    Text = "Applique 5 couches à tous les ennemis <WitherKeywords:Ivresse>."
   },
   State_127108_Name = {
-    Text = "<WitherKeywords3:Fiancer>"
+    Text = "<WitherKeywords3:Promesse>"
   },
   State_127109_Desc = {
-    Text = "Retirez tous les <WitherKeywords:Ivresse> des ennemis, chaque retrait d'une couche accumule 20 % de la Constitution de la Forge Écarlate, inflige [DescArg1] % des PV Max de la cible en Dégâts Fixes et déclenche un Poison de 40 %."
+    Text = "Retirez tous les <WitherKeywords:Ivresse> des ennemis, chaque retrait d'une couche accumule 20 % de la Constitution de la Forge Écarlate, inflige [DescArg1] % des PV Max de la cible en <FixedDamage:Dégâts Fixes> et déclenche un Poison de 40 %."
   },
   State_127109_Name = {
-    Text = "<WitherKeywords4:Envoûter>"
+    Text = "<WitherKeywords4:Vol d'âme>"
   },
   State_127176_Desc = {
-    Text = "Pour chaque couche, le poison fixe subi augmente de 5 %, les dégâts infligés diminuent de [DescArg1] %, jusqu'à [DescArg2] couches."
+    Text = "Chaque niveau de poison fixe supporté augmente de 5 %, réduisant les dommages de [DescArg1] %, jusqu'à un maximum de [DescArg2] niveaux."
   },
   State_127176_Name = {
-    Text = "<WitherKeywords0:Envoûté>"
+    Text = "<WitherKeywords0:Ivresse>"
   },
   State_127264_Desc = {
-    Text = "Lors de la jouabilité de cette carte, le « Percepteur » gagne 1 pile de <MonsterTimeBeacon:Boucle>. Si cette carte est défaussée, le « Percepteur » perd 1 pile de <MonsterTimeBeacon:Boucle>."
+    Text = "En jouant cette carte, «L'Observatrice» gagne 1 couche <MonsterTimeBeacon:Boucle>. Si cette carte est défaussée, «L'Observatrice» perd 1 couche <MonsterTimeBeacon:Boucle>."
   },
   State_127264_Name = {
-    Text = "<MonsterSightUnbound:Vision Délivrée>"
+    Text = "<MonsterSightUnbound:Œil de Transcendance>"
   },
   State_127266_Desc = {
     Text = "Cet éveilleur n'est pas encore éveillé... Il s'éveillera lorsqu'il sera sur le point d'être abattu, restaurera sa vie et commencera à se battre sous sa véritable forme"
@@ -1861,37 +1862,37 @@ local Text_State = readonly({
     Text = "Non Réveillé"
   },
   State_127267_Desc = {
-    Text = "À la fin du tour, gagnez 1 pile de <MonsterTimeBeacon:Boucle>."
+    Text = "Après la fin du tour, gagnez 1 couche <MonsterTimeBeacon:Boucle>."
   },
   State_127267_Name = {
     Text = "Inversion de l'entropie"
   },
   State_127271_Desc = {
-    Text = "Après avoir libéré Posse, gagnez 1 couche de <MonsterTimeBeacon:Loop>."
+    Text = "Après avoir lâché le Décret Clé, vous obtenez 1 couche de <MonsterTimeBeacon:Boucle>."
   },
   State_127271_Name = {
     Text = "Prisonnier de Mobiüs"
   },
   State_127272_Desc = {
-    Text = "Maximum de 3 couches. Lorsque le « Percepteur » libère une Intention avec 3 couches de <MonsterTimeBeacon:Loop>, déclenchez l'effet <MonsterTimeBeacon:Loop>, effacez le <MonsterTimeBeacon:Loop> et retirez les états négatifs."
+    Text = "Limite de 3 couches. Lorsque « L'Observatrice » libère son intention avec 3 couches de <MonsterTimeBeacon:Boucle>, déclenche l'effet <MonsterTimeBeacon:Boucle>, vide <MonsterTimeBeacon:Boucle> et supprime les états négatifs."
   },
   State_127272_Name = {
     Text = "<WhiteWord:Boucle>"
   },
   State_127275_Desc = {
-    Text = "Pour chaque couche, le poison fixe subi augmente de 5 %, les dégâts infligés diminuent de [DescArg1] %, jusqu'à [DescArg2] couches."
+    Text = "Chaque niveau de poison fixe supporté augmente de 5 %, réduisant les dommages de [DescArg1] %, jusqu'à un maximum de [DescArg2] niveaux."
   },
   State_127275_Name = {
-    Text = "<WitherKeywords:Envoûté>"
+    Text = "<WitherKeywords:Ivresse>"
   },
   State_127276_Desc = {
-    Text = "Lors de la jouabilité de cette carte, le « Percepteur » gagne 1 pile de <MonsterTimeBeacon:Boucle>. Si cette carte est défaussée, le « Percepteur » perd 1 pile de <MonsterTimeBeacon:Boucle>."
+    Text = "En jouant cette carte, «L'Observatrice» gagne 1 couche <MonsterTimeBeacon:Boucle>. Si cette carte est défaussée, «L'Observatrice» perd 1 couche <MonsterTimeBeacon:Boucle>."
   },
   State_127276_Name = {
-    Text = "<MonsterSightUnbound:Vision Délivrée>"
+    Text = "<MonsterSightUnbound:Œil de Transcendance>"
   },
   State_127312_Desc = {
-    Text = "Lorsque la montée psychique de l'éveillé atteint +12, l'« Axiome Absolu » est activé, conférant des effets uniques."
+    Text = "Lorsque la personnalité de l'Éveilleur atteint +12, la « Règle finale » sera activée, permettant d'obtenir certains effets uniques."
   },
   State_127312_Name = {
     Text = "<UltraPotencyKeywords:Règle finale>"
@@ -1993,7 +1994,7 @@ local Text_State = readonly({
     Text = "Déclenchement du Cycle Noir"
   },
   State_128251_Desc = {
-    Text = "Après que l'ennemi joue une carte non-Carte d'instruction, gagnez [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de <Chapter5_Monster_Fervor1:Ferveur>, et échangez de place avec l'allié de la rangée arrière après épuisement des «Cendres anciennes»."
+    Text = "Après que l'ennemi joue une carte non-Carte d'instruction, gagnez [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de <Chapter5_Monster_Fervor2:Ferveur>, et échangez de place avec l'allié de la rangée arrière après épuisement des «Cendres anciennes»."
   },
   State_128251_Name = {
     Text = "Roue de l'Abîme"
@@ -2061,7 +2062,7 @@ local Text_State = readonly({
     Text = "Synchronisation des mille visages"
   },
   State_129625_Desc = {
-    Text = "L'intention sera choisie au hasard parmi quatre types, mais ne se répétera pas. Changez immédiatement d'intention après avoir libéré un Exalt. Gagnez 1 pile de <Chapter5_Monster_Fervor3:Fervor> après avoir joué une carte de commandement. Gagnez 1 pile de \"Fusion de distorsion\" chaque fois que l'intention est changée."
+    Text = "L'intention sera choisie au hasard parmi quatre types, mais ne se répétera pas. Changez d'intention immédiatement après avoir libéré une Exaltation. Gagnez 1 charge de <Chapter5_Monster_Fervor3:Ferveur> après avoir joué une Carte d'instruction. Gagnez 1 charge de «Destin effiloché» chaque fois que l'intention est changée."
   },
   State_129625_Name = {
     Text = "Harmonisation des mille visages"
@@ -2070,7 +2071,7 @@ local Text_State = readonly({
     Text = "Gagnez 1 charge chaque fois que l'intention est changée. Lorsque vous avez 10 charges de «Destin effiloché», l'intention devient l'immuable «Émergence frénétique», qui inflige des Dommages massifs et applique des affaiblissements."
   },
   State_129643_Name = {
-    Text = "Destin tordu"
+    Text = "Destin effiloché"
   },
   State_129644_Name = {
     Text = "Intentions de verrouillage fusion distordue"
@@ -2158,13 +2159,10 @@ local Text_State = readonly({
   State_130387_Name = {
     Text = "Les funérailles du destin"
   },
-  State_130388_Name = {
+  State_130388_Desc = {
     Text = "<RetainIconKeywords:Garder> : Gagnez [DescArg1] points de s-énergie"
   },
   State_130389_Desc = {
-    Text = "Après avoir joué, conférez à tous les éveillés [DescArg1] points de fureur"
-  },
-  State_130389_Name = {
     Text = "Après avoir joué, conférez à tous les éveillés [DescArg1] points de fureur"
   },
   State_130390_Desc = {
@@ -2222,7 +2220,7 @@ local Text_State = readonly({
     Text = "Jardin d'Éden lointain"
   },
   State_131047_Desc = {
-    Text = "Ce tour, les prochaines [Layer] utilisations de Posse auront un effet double."
+    Text = "Ce tour, la prochaine utilisation de Clé [Layer] fois s'activera 2 fois"
   },
   State_131047_Name = {
     Text = "Double Clé"
@@ -2234,7 +2232,7 @@ local Text_State = readonly({
     Text = "Fou emprisonné"
   },
   State_131055_Desc = {
-    Text = "Piochez -1 carte chaque tour. La régénération de bouclier et de santé de tous les éveilleurs est augmentée de 20 %."
+    Text = "Nombre de cartes piochées par tour -1. Tous les Éveilleurs infligent un Bouclier et augmentent la Régénération de PV de 20%."
   },
   State_131055_Name = {
     Text = "Coiffer les cheveux"
@@ -2255,19 +2253,19 @@ local Text_State = readonly({
     Text = "Marque de mise à niveau de la compétence ultime de Mosk"
   },
   State_131061_Desc = {
-    Text = "Limite d'énergie de clé en argent et consommation de jeton de clé Énergie en clé en argent +350. Le premier jeton de clé prend effet 2 fois à chaque tour."
+    Text = "Limite d'énergie de Fragment de clé et consommation de Décret Clé d'énergie de Fragment de clé +350. Le premier Décret Clé actif par tour prend effet 2 fois."
   },
   State_131061_Name = {
     Text = "Donner des friandises"
   },
   State_131064_Desc = {
-    Text = "Gagnez 1 pouvoir après avoir libéré l'exaltation, et chaque éveillé peut seulement le déclencher une fois par tour."
+    Text = "Après avoir libéré la Fureur, gagnez 1 Arithmetica, chaque Éveilleur ne peut déclencher qu'une seule fois par tour."
   },
   State_131064_Name = {
     Text = "Frotter la joue"
   },
   State_131069_Desc = {
-    Text = "Génération de bouclier et régénération de PV de tous les Éveilleurs +20 %."
+    Text = "Tous les éveillés voient leurs effets de bouclier et de régénération de vie augmenter de 20 %."
   },
   State_131069_Name = {
     Text = "Coiffer les cheveux"
@@ -2279,7 +2277,7 @@ local Text_State = readonly({
     Text = "Au début du combat, gagnez [DescArg1] points de fureur. Les dégâts finaux de l'exaltation du porteur augmentent de [DescArg2] %. En passant à la posture « Vagues Déchaînées », gagnez [DescArg3] points de maîtrise temporaire du domaine, avec un temps de recharge de 3 tours (temps restant actuel [DescArg4] tours)."
   },
   State_131078_Desc = {
-    Text = "La première activation de Posse chaque tour a un effet de 2 fois."
+    Text = "Chaque fois qu'un Décret Clé prend effet, cela se produit 2 fois."
   },
   State_131078_Name = {
     Text = "Donner des friandises"
@@ -2413,7 +2411,7 @@ local Text_State = readonly({
     Text = "État@ReproductionChairSangSymbole de Pureté"
   },
   State_131824_Name = {
-    Text = "État@Monstre Tawil Intention de changement Écouteur de joueur"
+    Text = "État@Monstre Tawil Changement Intention Écouteur de joueur"
   },
   State_131846_Desc = {
     Text = "À la mort, invoque un «Groupe d'Araignées abyssales» ou un «Groupe d'Araignées froides» aléatoire, réduisant son «Effet de groupe» de 1 stack."
@@ -2486,7 +2484,7 @@ local Text_State = readonly({
   State_132669_Name = {
     Text = "Hyperdimension fatidique α"
   },
-  State_132840_Name = {
+  State_132840_Desc = {
     Text = "Le bonus d›effet de personnalité de la Carte d›instruction de «24» est doublé. Après que «24» déclenche une Exaltation, l›effet de personnalité doublé expire ce tour"
   },
   State_132891_Desc = {
@@ -2535,7 +2533,7 @@ local Text_State = readonly({
     Text = "<CutKeywords:Verdict Final>"
   },
   State_133395_Desc = {
-    Text = "Les [Layer] prochaine(s) Carte(s) d'instruction jouée(s) déclencheront « Navette Dimensionnelle »."
+    Text = "Les prochains [Layer] <plural value=\"[Layer]\" singular=\"Carte d'instruction\" plural=\"Cartes d'instruction\"> joués déclencheront « Navette dimensionnelle »."
   },
   State_133395_Name = {
     Text = "Navette Dimensionnelle"
@@ -2547,13 +2545,13 @@ local Text_State = readonly({
     Text = "Propagation d'attributs de carte"
   },
   State_133774_Desc = {
-    Text = "Chaque charge augmente les Dégâts Finaux de cette carte, le gain fixe de <PowerIconKeywords:Force> & <TentacleInjurieIconKeywords:Dégâts des tentacules>, le <IntoxicationIconKeywords:Poison> & la <RetaliateIconKeywords:Contre-attaque> fixes de 2%, ainsi que son Bouclier Fixe Final, la Régénération de PV Fixe et la <ExhaustionIconKeywords:Force réduite> de 1%. Cette carte ne peut pas déclencher la <SingularityKeywords3:Navette dimensionnelle>."
+    Text = "Chaque charge augmente les Dégâts Finaux de cette carte, le gain fixe de Force & Dégâts des tentacules, le Poison & la Contre-attaque fixes de 2%, ainsi que son Bouclier Fixe Final, la Régénération de PV Fixe et la Force réduite de 1%. Cette carte ne peut pas déclencher la Navette dimensionnelle."
   },
   State_133774_Name = {
     Text = "<SingularityKeywords1:phare de singularité>"
   },
   State_133775_Desc = {
-    Text = "Chaque charge augmente les Dégâts Finaux de cette carte, le gain fixe de <PowerIconKeywords:Force> & <TentacleInjurieIconKeywords:Dégâts des tentacules>, le <IntoxicationIconKeywords:Poison> & la <RetaliateIconKeywords:Contre-attaque> fixes de 2%, ainsi que son Bouclier Fixe Final, la Régénération de PV Fixe et la <ExhaustionIconKeywords:Force réduite> de 1%"
+    Text = "Chaque charge augmente les Dégâts Finaux de cette carte, le gain fixe de Force & Dégâts des tentacules, le Poison & la Contre-attaque fixes de 2%, ainsi que son Bouclier Fixe Final, la Régénération de PV Fixe et la Force réduite de 1%"
   },
   State_133775_Name = {
     Text = "<SingularityKeywords2:Prisme de Singularité>"
@@ -2565,19 +2563,13 @@ local Text_State = readonly({
     Text = "Après le début de l'exploration, mélangez 1 « Message printanier » dans le deck : Coût d'Arithmetica 1, gagnez <WeaponEffect_Num:[StateArg1]> Fragment de clé, se transforme définitivement en « Fleurs de Cerisier » après avoir été joué : Coût d'Arithmetica 1, gagnez <WeaponEffect_Num:[StateArg2]> Fragment de clé, après l'avoir joué se transforme définitivement en « Hanafubuki » : Coût d'Arithmetica 1, gagnez <WeaponEffect_Num:[StateArg3]> Fragment de clé, se transforme définitivement en « Ichigo Ichie » après avoir été joué : Coût d'Arithmetica 1, choisissez 1 parmi 3 Décret Clé déverrouillés aléatoires à déclencher immédiatement 2 fois, se transforme définitivement en « Message printanier » après avoir été joué. Toutes ces Cartes ont « Garder »."
   },
   State_133994_Desc = {
-    Text = "Les Dégâts Finaux, le gain fixe de <PowerIconKeywords:Force> & <TentacleInjurieIconKeywords:Dégâts des tentacules>, le <IntoxicationIconKeywords:Poison> & la <RetaliateIconKeywords:Contre-attaque> fixes de tous les Éveilleurs +[DescArg1]% chacun ; le Bouclier Fixe Final, la Régénération de PV Fixe et la <ExhaustionIconKeywords:Force réduite> de cette carte +[DescArg2]% chacun"
+    Text = "Les Dégâts Finaux, le gain fixe de Force & Dégâts des tentacules, le Poison & la Contre-attaque fixes de tous les Éveilleurs +[DescArg1]% chacun ; le Bouclier Fixe Final, la Régénération de PV Fixe et la Force réduite de cette carte +[DescArg2]% chacun"
   },
   State_133994_Name = {
     Text = "Prisme de Singularité"
   },
-  State_133998_Desc = {
-    Text = "Les Dommages, Boucliers et changements de Force causés par cette Carte sont augmentés de [DescArg2]%, les effets finaux des Dégâts des tentacules, de la récupération de PV, du Poison fixe et de la Contre-attaque fixe sont augmentés de [DescArg1]%. Retiré à la fin du tour ou après avoir été joué."
-  },
-  State_133998_Name = {
-    Text = "<TempPowerKeywords1:Renforcement Temporaire [DescArg1]>"
-  },
   State_133999_Desc = {
-    Text = "Chaque charge augmente les Dégâts Finaux de cette carte, le gain fixe de <PowerIconKeywords:Force> & <TentacleInjurieIconKeywords:Dégâts des tentacules>, le <IntoxicationIconKeywords:Poison> & la <RetaliateIconKeywords:Contre-attaque> fixes de 2%, ainsi que son Bouclier Fixe Final, la Régénération de PV Fixe et la <ExhaustionIconKeywords:Force réduite> de 1%. Se dissipe lorsqu'elle est jouée ou en fin de tour."
+    Text = "Chaque charge augmente les Dégâts Finaux de cette carte, le gain fixe de Force & Dégâts des tentacules, le Poison & la Contre-attaque fixes de 2%, ainsi que son Bouclier Fixe Final, la Régénération de PV Fixe et la Force réduite de 1%. Se dissipe lorsqu'elle est jouée ou en fin de tour."
   },
   State_133999_Name = {
     Text = "<TempPowerKeywords:Renforcement Temporaire>"
@@ -2677,13 +2669,13 @@ local Text_State = readonly({
     Text = "Bouclier du personnage généré par le Porteur +<WeaponEffect_Num:[StateArg1]%>, et lorsque le Porteur utilise « Chasser », Amplification Temporaire +<WeaponEffect_Num:[StateArg2]%>, jusqu'à 5 fois par tour."
   },
   State_134384_Desc = {
-    Text = "Les [Layer] prochaine(s) Carte(s) d'instruction jouée(s) déclencheront « Navette Dimensionnelle »."
+    Text = "Les prochains [Layer] <plural value=\"[Layer]\" singular=\"Carte d'instruction\" plural=\"Cartes d'instruction\"> joués déclencheront « Navette dimensionnelle »."
   },
   State_134384_Name = {
     Text = "Navette Dimensionnelle"
   },
   State_134389_Desc = {
-    Text = "Les Dégâts Finaux, le gain fixe de <PowerIconKeywords:Force> & <TentacleInjurieIconKeywords:Dégâts des tentacules>, le <IntoxicationIconKeywords:Poison> & la <RetaliateIconKeywords:Contre-attaque> fixes de cette carte +[DescArg1]% chacun ; le Bouclier Fixe Final, la Régénération de PV Fixe et la <ExhaustionIconKeywords:Force réduite> de cette carte +[DescArg2]% chacun. Les cartes avec «phare de singularité» ne peuvent pas déclencher la «Navette dimensionnelle»."
+    Text = "Les Dégâts Finaux, le gain fixe de Force & Dégâts des tentacules, le Poison & la Contre-attaque fixes de cette carte +[DescArg1]% chacun ; le Bouclier Fixe Final, la Régénération de PV Fixe et la Force réduite de cette carte +[DescArg2]% chacun. Les cartes avec «phare de singularité» ne peuvent pas déclencher la «Navette dimensionnelle»."
   },
   State_134389_Name = {
     Text = "<SingularityKeywords:phare de singularité [DescArg2]>"
@@ -2694,17 +2686,17 @@ local Text_State = readonly({
   State_134391_Name = {
     Text = "<SingularityKeywords3:Navette Dimensionnelle>"
   },
-  State_135232_Name = {
-    Text = "<SingularityKeywords:Téléportation Singulière> : Pour le reste de ce tour, chaque fois qu'un autre Corps éveillé joue une Carte d'instruction, consomme 1 <SilkKeywords:Tisserande> pour déclencher la Chasse : <DerivativeCardKeywords_137:« Fils Infinis »>"
+  State_135232_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:Téléportation Singulière> : Pour le reste de ce tour, chaque fois qu'un autre Corps éveillé joue une Carte d'instruction, consomme 1 <SilkKeywords:Tisserande> pour déclencher la Chasse : <DerivativeCardKeywords_144:« Fils Infinis »>>"
   },
-  State_135233_Name = {
-    Text = "<SingularityKeywords:Téléportation Singulière> : Pour le reste de ce tour, chaque fois qu'un autre Corps éveillé joue une Carte d'instruction, consomme 1 <SilkKeywords:Tisserande> pour déclencher la Chasse : <DerivativeCardKeywords_137:« Fils Infinis »>"
+  State_135233_Desc = {
+    Text = "<SingularityKeywords:Téléportation Singulière> : Pour le reste de ce tour, chaque fois qu'un autre Corps éveillé joue une Carte d'instruction, consomme 1 <SilkKeywords:Tisserande> pour déclencher la Chasse : <DerivativeCardKeywords_144:« Fils Infinis »>"
   },
-  State_135919_Name = {
-    Text = "<SingularityKeywords:Téléportation Singulière> : Pour le reste de ce tour, chaque fois qu'un autre Corps éveillé joue une Carte d'instruction, consomme 1 <SilkKeywords:Tisserande> pour déclencher la Chasse : <DerivativeCardKeywords_137:« Fils Infinis »>"
+  State_135919_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:Téléportation Singulière> : Pour le reste de ce tour, chaque fois qu'un autre Corps éveillé joue une Carte d'instruction, consomme 1 <SilkKeywords:Tisserande> pour déclencher la Chasse : <DerivativeCardKeywords_144:« Fils Infinis »>>"
   },
-  State_135920_Name = {
-    Text = "<SingularityKeywords:Téléportation Singulière> : Pour le reste de ce tour, chaque fois qu'un autre Corps éveillé joue une Carte d'instruction, consomme 1 <SilkKeywords:Tisserande> pour déclencher la Chasse : <DerivativeCardKeywords_137:« Fils Infinis »>"
+  State_135920_Desc = {
+    Text = "<SingularityKeywords:Téléportation Singulière> : Pour le reste de ce tour, chaque fois qu'un autre Corps éveillé joue une Carte d'instruction, consomme 1 <SilkKeywords:Tisserande> pour déclencher la Chasse : <DerivativeCardKeywords_144:« Fils Infinis »>"
   },
   State_135921_Desc = {
     Text = "Les dégâts de l'éveil augmentent de 25 %"
@@ -2731,10 +2723,10 @@ local Text_State = readonly({
     Text = "<KaiHuajishu:Gynécée>"
   },
   State_139688_Desc = {
-    Text = "Équipe Unique : Limite d'Arithmetica +1, les effets du même type ne peuvent pas se cumuler.\nPour chaque tranche de 10 Base Aliemus que possède le Porteur, il inflige +<WeaponEffect_Num:[StateArg1]%> de charges de <Corrosion:Corrosion> et provoque +<WeaponEffect_Num:[Float:StateArg2]％> de Fusion d'Embryon."
+    Text = "Équipe Unique : Limite d'Arithmetica +1, les effets du même type ne peuvent pas s'accumuler.\nPour chaque tranche de 10 Base Aliemus que possède le Porteur, il inflige +<WeaponEffect_Num:[StateArg1]%> de charges de <Corrosion:Corrosion> et provoque +<WeaponEffect_Num:[Float:StateArg2]%> de <EmbryoFusionIconKeywords:Fusion d'Embryon>."
   },
   State_139688_WeaponDesc = {
-    Text = "Limite d'Arithmetica +1, les effets du même type ne peuvent pas se cumuler.\nPour chaque tranche de 10 Base Aliemus que possède le Porteur, il inflige +<WeaponEffect_Num:[StateArg1]%> de charges fixes de <Corrosion:Corrosion> et provoque +<WeaponEffect_Num:[Float:StateArg2]%> de Fusion d'Embryon."
+    Text = "Limite d'Arithmetica +1, les effets du même type ne peuvent pas s'accumuler.\nPour chaque tranche de 10 Base Aliemus que possède le Porteur, il inflige +<WeaponEffect_Num:[StateArg1]%> de charges de <Corrosion:Corrosion> fixes et provoque +<WeaponEffect_Num:[Float:StateArg2]%> de <EmbryoFusionIconKeywords:Fusion d'Embryon>."
   },
   State_139689_Desc = {
     Text = "Équipe Unique : Après avoir utilisé «Forge Écarlate», le Porteur gagne une Fureur égale à <WeaponEffect_Num:[StateArg1]%> de la Base Aliemus. Temps de recharge de 3 tours."
@@ -2743,7 +2735,7 @@ local Text_State = readonly({
     Text = "Après avoir utilisé « Forge Écarlate », le Porteur gagne <WeaponEffect_Num:[StateArg1]%> de l'Aliemus de base en tant qu'Aliemus, avec un temps de recharge de 3 tours."
   },
   State_139977_Desc = {
-    Text = "Ce tour, si vous jouez « Attaque », « Attaque » inflige +[DescArg1]% de Dommages Perçants ; sinon, gagnez +[Layer] Barrière en fin de tour."
+    Text = "Ce tour-ci, si vous jouez « Attaque », « Attaque » inflige aussi 50 % de Dégâts à l'unité derrière ; sinon, gagnez +[Layer] Barrière à la fin du tour."
   },
   State_139977_Name = {
     Text = "Bête stellaire"
@@ -2762,7 +2754,7 @@ local Text_State = readonly({
     Text = "Pour chaque couche possédée, la prochaine Exaltation de ce Corps éveillé ce tour augmente de 1% l'Effet final des Dommages, du Bouclier fixe, de la récupération fixe de PV, de la Force fixe, de la Force réduite, des Dégâts des tentacules augmentés, du Poison fixe et de la Contre-attaque fixe."
   },
   State_140135_Name = {
-    Text = "<BreedingKeywords2:Fiesta de propagation>"
+    Text = "<BreedingKeywords1:Fiesta de propagation>"
   },
   State_140186_WeaponDesc = {
     Text = "Tous les dégâts du saut de baleine +1"
@@ -2950,7 +2942,7 @@ local Text_State = readonly({
   State_140873_Name = {
     Text = "<AdaptKeywords:Adaptation>"
   },
-  State_140877_Name = {
+  State_140877_Desc = {
     Text = "Effet supplémentaire [DescArg1] fois"
   },
   State_141468_Desc = {
@@ -3046,7 +3038,7 @@ local Text_State = readonly({
   },
   State_142065_Name = {Text = "Ferveur"},
   State_142066_Desc = {
-    Text = "Les effets de <WeaknessIconKeywords:faiblesse>, <FragileIconKeywords:fragile>, et <HeavyInjuryKeywords:blighten> augmentent à 50%."
+    Text = "Augmentation des effets de <WeaknessIconKeywords:Faiblesse>, de <FragileIconKeywords:Fragile> et de <HeavyInjuryKeywords:Corruption> à 50 %."
   },
   State_142066_Name = {
     Text = "Clairvoyance essentielle"
@@ -3088,7 +3080,7 @@ local Text_State = readonly({
     Text = "Marqueur du Doublement des six ailes"
   },
   State_142166_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_142213_Name = {
     Text = "Réduire la puissance de calcul maximale"
@@ -3154,18 +3146,6 @@ local Text_State = readonly({
   State_142954_Name = {
     Text = "Limite d’Arithmetica"
   },
-  State_143002_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Non configurée"
-  },
-  State_143002_Name = {
-    Text = "Sathogua SR (Texte temporaire)"
-  },
-  State_143004_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Non configurée"
-  },
-  State_143004_Name = {
-    Text = "Arme exclusive de Sartogoa (texte temporaire)"
-  },
   State_143005_Desc = {
     Text = "<PVPWeaponKeywords:Roue du Destin> : Non configurée"
   },
@@ -3214,12 +3194,6 @@ local Text_State = readonly({
   State_143012_Name = {
     Text = "Shatakoise SR (Texte temporaire)"
   },
-  State_143013_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Non configurée"
-  },
-  State_143013_Name = {
-    Text = "Origine Ogier SR (Texte temporaire)"
-  },
   State_143014_Desc = {
     Text = "<PVPWeaponKeywords:Roue du Destin> : Avant l'«Exaltation», perd 25% des PV actuels ; après l'«Exaltation», inflige [StateArg1] Dommages à tous les ennemis et Drain une quantité équivalente de PV."
   },
@@ -3238,23 +3212,11 @@ local Text_State = readonly({
   State_143017_Name = {
     Text = "Arme exclusive de Lantigos (texte temporaire)"
   },
-  State_143018_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Non configurée"
-  },
-  State_143018_Name = {
-    Text = "Turu la Source SR (Texte temporaire)"
-  },
   State_143019_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Après «Exaltation», inflige [StateArg1] couche(s) de <PVPBless:Bénédiction> à tous les ennemis."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Après « Exaltation », inflige [StateArg1] charges de <PVPBless:Bénédiction> à tous les ennemis."
   },
   State_143019_Name = {
     Text = "La Douce Vérité"
-  },
-  State_143020_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Non configurée"
-  },
-  State_143020_Name = {
-    Text = "Arme exclusive Origine Ogier (texte temporaire)"
   },
   State_143022_Desc = {
     Text = "<PVPWeaponKeywords:Roue du Destin> : Non configurée"
@@ -3275,13 +3237,13 @@ local Text_State = readonly({
     Text = "Épiphanie de Causalité"
   },
   State_143331_Desc = {
-    Text = "Avant la fin du prochain tour, absorbe la moitié des Dommages pour <StatusApplier:>. Cet État est Équipe Unique, et est retiré si l'un ou l'autre des deux liés meurt. Ne peut pas être dissipé."
+    Text = "Absorbe la moitié des DÉG pour <StatusApplier:> avant la fin du prochain tour. Cet état est Équipe Unique. Retiré lorsque cette unité ou <StatusApplier:> meurt. Ne peut pas être dissipé."
   },
   State_143331_Name = {
     Text = "Prise en charge des Dommages"
   },
   State_143333_Desc = {
-    Text = "Avant le début du prochain tour, <StatusApplier:> absorbe la moitié des Dommages à sa place. Cet État est Équipe Unique, et est retiré si l'un ou l'autre des deux liés meurt. Ne peut pas être dissipé."
+    Text = "<StatusApplier:> absorbe la moitié des DÉG pour cette unité avant le début du prochain tour. Cet état est Équipe Unique. Retiré lorsque cette unité ou <StatusApplier:> meurt. Ne peut pas être dissipé."
   },
   State_143333_Name = {
     Text = "Dommages Transférés"
@@ -3296,7 +3258,7 @@ local Text_State = readonly({
     Text = "Lorsque vous jouez un «Thrall-Décharné», consomme 1 couche pour lui faire Prendre effet 1 fois supplémentaire, jusqu'à un maximum de 9 couches. Non supprimé à la fin du combat."
   },
   State_143340_Name = {
-    Text = "<BattueKeywords:Chasse en cercle>"
+    Text = "<BattueKeywords1:Chasse en cercle>"
   },
   State_143386_Desc = {
     Text = "Absorbe la moitié des Dommages pour <StatusApplier:>. Ne peut pas être dissipé."
@@ -3310,11 +3272,11 @@ local Text_State = readonly({
   State_143387_Name = {
     Text = "Dommages Transférés"
   },
-  State_143406_Name = {
+  State_143406_Desc = {
     Text = "Cette Carte prend effet [DescArg1] fois supplémentaire(s)"
   },
   State_143408_Desc = {
-    Text = "Lorsqu'attaqué par un ennemi, se convertit en Aliemus de l'attaquant."
+    Text = "Lorsqu'attaqué par une entité éveillée ennemie, se convertit en [Layer] Frénésie de l'attaquant."
   },
   State_143408_Name = {
     Text = "La Boussole errante"
@@ -3481,7 +3443,7 @@ local Text_State = readonly({
     Text = "<WormGrowth:Repas>"
   },
   State_145229_Desc = {
-    Text = "Vous faites partie de la Bénédiction~ ! Peut être consommé par l'Exaltation de Caraboo pour un bonus, jusqu'à 5 charges. Persiste entre les combats."
+    Text = "<Italic:Tu fais partie de la Bénédiction~!> Peut être consommé par l'Exaltation de Caraboo pour un buff, jusqu'à 5 charges. Persiste entre les combats."
   },
   State_145229_Name = {
     Text = "<SacrificialMark:Sacrifice>"
@@ -3610,7 +3572,7 @@ local Text_State = readonly({
     Text = "Obtient [StateArg1] points d'Arithmetica après 2 tours, [Layer] fois."
   },
   State_145646_Name = {
-    Text = "Arithmetica de retard"
+    Text = "Latence Arithmetica"
   },
   State_145647_Desc = {
     Text = "Obtient [StateArg1] points de <PowerIconKeywords:Force> après 2 tours, [Layer] fois."
@@ -3657,9 +3619,6 @@ local Text_State = readonly({
   State_145693_WeaponDesc = {
     Text = "Les cartes ne vont pas dans la pile de défausse pendant la phase de défausse, elles restent en main"
   },
-  State_145694_Name = {
-    Text = "Empathie avec le Marais Noir"
-  },
   State_145698_Desc = {
     Text = "Attaque prioritaire sur la cible en <StatusApplier:> Verrouillage, lors de la sélection d'une cible unique, seules les cibles verrouillées peuvent être choisies, ignorant la Provocation et la dissimulation."
   },
@@ -3676,13 +3635,13 @@ local Text_State = readonly({
     Text = "Chaque charge augmente les PV Max de 10% de la Constitution de Caraboo (maximum 50 charges). Au maximum de charges, les charges excédentaires soignent plutôt 3× cette valeur de PV. Jusqu'à 10 charges de «Satiété» peuvent être obtenues par combat hors Boss. La «Satiété» persiste entre les combats."
   },
   State_145709_Name = {
-    Text = "<WormGrowth:Repas>"
+    Text = "<WormGrowth1:Repas>"
   },
   State_145710_Desc = {
-    Text = "Vous faites partie de la Bénédiction~ ! Peut être consommé par l'Exaltation de Caraboo pour un bonus, jusqu'à 5 charges. Persiste entre les combats."
+    Text = "<Italic:Tu fais partie de la Bénédiction~!> Peut être consommé par l'Exaltation de Caraboo pour un buff, jusqu'à 5 charges. Persiste entre les combats."
   },
   State_145710_Name = {
-    Text = "<SacrificialMark:Sacrifice>"
+    Text = "<SacrificialMark1:Sacrifice>"
   },
   State_145901_Desc = {
     Text = [=[
@@ -3696,7 +3655,7 @@ Notre camp
     Text = "Variation des PV après Réinitialisation"
   },
   State_146041_Desc = {
-    Text = "Ce Corps éveillé se sent détaché du tumulte du monde.\n·Impossible d'effectuer toute Action avant la fin du tour, réduit les Dommages de 99%, si la cible n'a pas de Résistance, elle en obtient une.\n·Impossible d'effectuer toute Action avant la fin du tour, réduit les Dommages de 99%, si la cible n'a pas de Résistance, elle en obtient une.\n·À la fin de l'Effet, inflige <Damage:[Layer]> Dommages passifs à tous les alliés.\n·Si la cible possède déjà une Résistance lors de l'application, la Duperie prend fin immédiatement et les Dommages infligés à la cible sont doublés."
+    Text = "Cet Éveilleur se sent détaché du monde des mortels.\nNe peut effectuer aucune action avant la fin du tour, réduit les DGT de 99 % et, si la cible n'a pas de Résistance, confère Résistance à la cible.\n·Quand l'effet prend fin, inflige <Damage:[Layer]> DGT Purs à toutes les cibles alliées.\n·Si la cible possède déjà Résistance lors de l'application, Duperie prend fin immédiatement et les DGT infligés à la cible sont doublés."
   },
   State_146041_Name = {Text = "Embrouille"},
   State_146043_Desc = {
@@ -3768,12 +3727,10 @@ Notre camp
   State_146155_Desc = {
     Text = "Ce Corps éveillé se sent bien.\n·Les [Layer] prochaines «Compétences» seront transformées en «Bénédiction ?», la transformation consomme un nombre équivalent de charges."
   },
-  State_146155_Name = {
-    Text = "Bénédiction"
-  },
+  State_146155_Name = {Text = "Bénir"},
   State_146155_WeaponDesc = {Text = "Non"},
   State_146202_Desc = {
-    Text = "Donne à ce Corps éveillé la sensation de s'être détaché du tumulte du monde.\nImpossible d'effectuer toute Action avant la fin du tour, réduit les Dommages de 99%. Si la cible ne possède pas de Résistance, elle en obtient une.\n·À la fin de l'Effet, inflige des Dommages passifs équivalents au nombre de charges à tous les alliés.\n·Si la cible possède déjà une Résistance au moment de l'application, la Duperie prend fin immédiatement et les Dommages infligés à la cible sont doublés."
+    Text = "Permet à l'Éveilleur de se détacher du bruit du monde.\nNe peut effectuer aucune action avant la fin du tour, réduit les DGT subis de 99 %. Si la cible n'a pas de Résistance, la cible obtient Résistance.\n·Quand l'effet prend fin, inflige des DGT Purs équivalents au nombre de charges à toutes les unités alliées.\n·Si la cible possède déjà Résistance lors de l'application, Duperie prend fin immédiatement et les DGT infligés à la cible sont doublés."
   },
   State_146202_Name = {
     Text = "<CardKeyWord:Baratin>"
@@ -3919,7 +3876,7 @@ Notre camp
     Text = "L'effet de <DerivativeCardKeywords_152:«Don des Fées»> de la prochaine <Blessing:Grâce> jouée est augmenté de 50%"
   },
   State_147737_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : À l'équipement, gagne [StateArg1] <MaxHPKeywords:PV Max>. Au début du tour, inflige <Damage:[Damage:StateArg2]> dégâts de <PVPBleedingKeywords:Saignement> à tous les ennemis,"
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Obtient [StateArg1] <MaxHPKeywords:PV Max> à l'équipement. Au début du tour, inflige <Damage:[Damage:StateArg2]> DGT de <PVPBleedingKeywords:Saignement> à tous les ennemis,"
   },
   State_147737_Name = {
     Text = "Des ténèbres aux ténèbres"
@@ -3955,7 +3912,7 @@ Notre camp
     Text = "État@Activité Caraboo ajoute limite temporaire de Fragment de clé_Chaos ordinaire"
   },
   State_147797_Desc = {
-    Text = "Peut gagner ou perdre de la Fureur, de la <PowerIconKeywords:Force>, des PV, des Fragments de clé et de l'Arithmetica ainsi que piocher des cartes."
+    Text = "Peut faire gagner ou perdre de la Fureur, des PV, des Fragments de clé, de l'Arithmetica et des pioches, mais peut également conférer de la <PowerIconKeywords:Force> ou réduire la <ExhaustionIconKeywords:Force>."
   },
   State_147797_Name = {
     Text = "Pistoles de Marie"
@@ -3966,22 +3923,22 @@ Notre camp
   State_147800_Name = {
     Text = "Pistoles de Marie"
   },
-  State_147869_Name = {
+  State_147869_Desc = {
     Text = "Piochez [Layer] cartes"
   },
-  State_147870_Name = {
+  State_147870_Desc = {
     Text = "Inflige [Layer] tours de faiblesse à tous les ennemis"
   },
-  State_147871_Name = {
+  State_147871_Desc = {
     Text = "Obtenir [Energy:DescArg1] points de folie"
   },
-  State_147872_Name = {
+  State_147872_Desc = {
     Text = "Infligez [Layer] tours de vulnérabilité aux ennemis"
   },
-  State_147873_Name = {
+  State_147873_Desc = {
     Text = "Obtenez [Layer] arithmetica"
   },
-  State_147874_Name = {
+  State_147874_Desc = {
     Text = "Obtenir [Block:DescArg1] bouclier"
   },
   State_147962_Desc = {
@@ -4009,7 +3966,7 @@ Notre camp
     Text = "Nouvelle Alliance divine"
   },
   State_147971_Desc = {
-    Text = "Cet Éveilleur n'a pas encore été Réveillé... Lorsqu'il est sur le point d'être vaincu, ses PV sont restaurés et il gagne 1 charge de <InvincibleUntilRoused:Blindage Impénétrable>. Après le Réveil, le <InvincibleUntilRoused:Blindage Impénétrable> est retiré et il commence le combat sous sa véritable forme."
+    Text = "Cet Éveilleur n'est pas encore Éveillé... Il récupère des PV et gagne 1 stack de <InvincibleUntilRoused:Solidification du Noyau d'Argent> lorsqu'il est sur le point d'être vaincu ; une fois Éveillé, il perd le stack de <InvincibleUntilRoused:Solidification du Noyau d'Argent> et combat à pleine puissance."
   },
   State_147971_Name = {
     Text = "Non Réveillé"
@@ -4037,25 +3994,13 @@ Notre camp
     Text = "Rédemption de la douleur"
   },
   State_148020_Desc = {
-    Text = "Immunité à tous les dégâts et ne peut pas perdre de PV, retiré après l'Éveil."
+    Text = "Immunité à tous les dégâts et ne peut pas perdre de PV, supprimé après l'Éveil."
   },
   State_148020_Name = {
     Text = "Solidification du Noyau d'Argent"
   },
   State_148021_Name = {
     Text = "État@Identifiant de suppression d'immunité avant résurrection et éveil commun aux monstres"
-  },
-  State_148073_Name = {
-    Text = "Pioche 1 carte"
-  },
-  State_148074_Desc = {
-    Text = "Les cartes ne vont pas dans la pile de défausse pendant la phase de défausse, elles restent en main"
-  },
-  State_148074_Name = {
-    Text = "<RetainIconKeywords:Conservation>"
-  },
-  State_148074_WeaponDesc = {
-    Text = "Les cartes ne vont pas dans la pile de défausse pendant la phase de défausse, elles restent en main"
   },
   State_148076_Name = {
     Text = "Écoute de jeu de cartes du Chemin de purification"
@@ -4091,7 +4036,7 @@ Notre camp
     Text = "Chaînes de restriction"
   },
   State_148387_Desc = {
-    Text = "Cet Éveilleur n'a pas encore été Réveillé... Lorsqu'il est sur le point d'être vaincu, ses PV sont restaurés et il gagne 1 charge de <InvincibleUntilRoused:Blindage Impénétrable>. Après le Réveil, le <InvincibleUntilRoused:Blindage Impénétrable> est retiré et il commence le combat sous sa véritable forme."
+    Text = "Cet Éveilleur n'est pas encore Éveillé... Il récupère des PV et gagne 1 stack de <InvincibleUntilRoused:Solidification du Noyau d'Argent> lorsqu'il est sur le point d'être vaincu ; une fois Éveillé, il perd le stack de <InvincibleUntilRoused:Solidification du Noyau d'Argent> et combat à pleine puissance."
   },
   State_148387_Name = {
     Text = "Non Réveillé"
@@ -4164,7 +4109,7 @@ Notre camp
     Text = "Après le début de l'exploration, ajoute 1 carte <Backupbody[StateArg3]:«Synchronisation des Âmes»> au deck. «Synchronisation des Âmes» : Coût d'Arithmetica 0, après avoir joué cette carte, gagne 1 point d'Arithmetica. <RetainIconKeywords:Garder> : Accumule dans cette carte une quantité fixe de récupération de PV égale à <WeaponEffect_Num:[StateArg1]%> de la Constitution du Porteur et <WeaponEffect_Num:[StateArg2]> points fixes de Fureur. Si cette carte n'est pas détruite, permet d'être immunisé une fois à la mort et libère toute la récupération de PV et la Fureur accumulées, puis <DestructionKeywords:Détruire> cette carte."
   },
   State_148513_Desc = {
-    Text = "L'adversaire ne défaussera pas sa main à la fin de son tour. À la fin du tour, appliquez 2 charges de <FragileIconKeywords:fragilité>, <WeaknessIconKeywords:faiblesse>, <HeavyInjuryKeywords:blessure grave>, et <VulnerabilityIconKeywords:vulnérable> dans cet ordre."
+    Text = "Le tour de l'adversaire ne se termine pas par la défausse de cartes. À la fin du tour, appliquez successivement 2 couches d'<FragileIconKeywords:Fragile>, <WeaknessIconKeywords:Faiblesse>, <HeavyInjuryKeywords:Corruption>, <VulnerabilityIconKeywords:Vulnérable>."
   },
   State_148513_Name = {
     Text = "Voix hors du monde"
@@ -4175,19 +4120,13 @@ Notre camp
   State_148520_Name = {
     Text = "Rancœur enchaînée"
   },
-  State_148522_Desc = {
-    Text = "Équipe Unique : Le Bouclier et la puissance de l'«Exaltation» du Porteur augmentent de <WeaponEffect_Num:[StateArg1]%>."
-  },
-  State_148524_Desc = {
-    Text = "Équipe Unique : Le Bouclier et la puissance de l'«Exaltation» du Porteur augmentent de <WeaponEffect_Num:[StateArg1]%>. Le Bonus de Bouclier de la «Défense» du Porteur augmente de <WeaponEffect_Num:[StateArg2]%>. Après que le Porteur joue «Défense», gagne une puissance égale à <WeaponEffect_Num:[StateArg3]%> de l'Attaque du Porteur."
-  },
   State_148540_Desc = {
     Text = "Latence[Layer] : Le Coût d'Arithmetica des [StateArg1] Cartes d'instruction à l'Arithmetica la plus élevée de <AwakerName:[DescArg1]> est réduit de [StateArg2]."
   },
   State_148540_Name = {
     Text = "Miroir de Prescience – Latence[Layer]"
   },
-  State_148541_Name = {
+  State_148541_Desc = {
     Text = "Retirer l'effet «Stase» de la carte en main de l'Éveilleur sélectionné"
   },
   State_148544_Desc = {
@@ -4208,7 +4147,7 @@ Notre camp
   State_148548_Name = {
     Text = "Absorbé dans la Réflexion"
   },
-  State_148549_Name = {
+  State_148549_Desc = {
     Text = "Déclenche tous les effets «Prépare» en main"
   },
   State_148553_Desc = {
@@ -4247,11 +4186,11 @@ Notre camp
   State_148561_Name = {
     Text = "<ExclamationPointColour:Souhait Tordu>"
   },
-  State_148562_Name = {
+  State_148562_Desc = {
     Text = "L'Éveilleur sélectionné obtient 10 points de Fureur"
   },
   State_148563_Desc = {
-    Text = "Latence[Layer] : Le Bouclier et la récupération de PV obtenus lors de la prochaine Exaltation de <AwakerName:[DescArg1]> sont augmentés de [StateArg1]%."
+    Text = "Délai[Layer] ：Le bouclier final et la récupération de PV obtenus par <AwakerName:[DescArg1]> lors de sa prochaine Exaltation augmentent de [StateArg1]％."
   },
   State_148563_Name = {
     Text = "Plume de Justice – Latence[Layer]"
@@ -4263,7 +4202,7 @@ Notre camp
     Text = "Fil du Destin"
   },
   State_148569_Desc = {
-    Text = "Le Bouclier et la récupération de PV obtenus lors de la prochaine Exaltation de <AwakerName:[DescArg1]> sont augmentés de [Layer]%."
+    Text = "Le bouclier final et la récupération de PV obtenus par <AwakerName:[DescArg1]> lors de sa prochaine Exaltation augmentent de [Layer]％."
   },
   State_148569_Name = {
     Text = "Plume de Justice"
@@ -4280,8 +4219,32 @@ Notre camp
   State_148574_Name = {
     Text = "Fil du Destin - Latence[Layer]"
   },
-  State_148575_Name = {
+  State_148575_Desc = {
     Text = "L'Éveilleur sélectionné obtient 20 points de Fureur"
+  },
+  State_148975_Desc = {
+    Text = "Les cartes ne vont pas dans la pile de défausse pendant la phase de défausse, elles restent en main"
+  },
+  State_148975_Name = {
+    Text = "<RetainIconKeywords:Conservation>"
+  },
+  State_148975_WeaponDesc = {
+    Text = "Les cartes ne vont pas dans la pile de défausse pendant la phase de défausse, elles restent en main"
+  },
+  State_148978_Desc = {
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Non configurée"
+  },
+  State_148978_Name = {
+    Text = "Parjure · Ogier SR (texte temporaire)"
+  },
+  State_148980_Desc = {
+    Text = "Pioche 1 carte"
+  },
+  State_148985_Desc = {
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Non configurée"
+  },
+  State_148985_Name = {
+    Text = "Arme exclusive de Parjure · Ogier (texte temporaire)"
   },
   State_149089_Name = {
     Text = "État@Identifiant Fureur dévorée du Chien-Lanterne"
@@ -4291,10 +4254,10 @@ Notre camp
   },
   State_149092_Name = {Text = "Dévorer"},
   State_149094_Desc = {
-    Text = "Équipe Unique : Le Bouclier de base généré par l'Exaltation du Porteur +<WeaponEffect_Num:[StateArg1]%>. Après que le Porteur joue une Carte d'instruction infligeant le Symptôme : Affaiblir, le Bouclier de base généré par la prochaine Carte d'instruction d'équipement +<WeaknessIconKeywords:[StateArg1]%>. Ne peut pas se cumuler. Lors de l'utilisation de « Forge Écarlate », piochez la carte de compétence du Porteur avec le Coût d'Arithmetica le plus élevé, Fusion d'Embryon +<WeaponEffect_Num:[StateArg1]%>, temps de recharge de 3 tours.<EmbryoFusionIconKeywords:><WeaponEffect_Num:>"
+    Text = "Équipe Unique : Le Bouclier de base généré par l'Exaltation du Porteur +<WeaponEffect_Num:[StateArg1]%>. Après que le Porteur joue une Carte d'instruction qui inflige <WeaknessIconKeywords:Symptôme : Affaiblir>, le Bouclier de base généré par la prochaine Carte d'instruction d'équipement +<WeaponEffect_Num:[StateArg1]%>. Ne peut pas s'accumuler. Lors de l'utilisation de « Forge Écarlate », pioche la carte de compétence du Porteur avec le Coût d'Arithmetica le plus élevé, <EmbryoFusionIconKeywords:Fusion d'Embryon> +<WeaponEffect_Num:[StateArg1]%>, temps de recharge de 3 tours."
   },
   State_149094_WeaponDesc = {
-    Text = "Le Bouclier de base d'Exaltation du Porteur +<WeaponEffect_Num:[StateArg1]%>. Après que le Porteur joue une Carte d'instruction qui inflige <WeaknessIconKeywords:Symptôme : Affaiblir>, le Bouclier de base de sa Carte d'instruction +<WeaponEffect_Num:[StateArg1]%>. Lors de l'utilisation de « Forge Écarlate », piochez la Carte de compétence du Porteur avec le Coût d'Arithmetica le plus élevé, <EmbryoFusionIconKeywords:Fusion d'Embryon> +<WeaponEffect_Num: [StateArg1]>, temps de recharge de 3 tours."
+    Text = "Le Bouclier de base d'Exaltation du Porteur +<WeaponEffect_Num:[StateArg1]%>. Après que le Porteur joue une Carte d'instruction qui inflige <WeaknessIconKeywords:Symptôme : Affaiblir>, le Bouclier de base de sa Carte d'instruction +<WeaponEffect_Num:[StateArg1]%>. Lors de l'utilisation de « Forge Écarlate », pioche la Carte de compétence du Porteur avec le Coût d'Arithmetica le plus élevé, <EmbryoFusionIconKeywords:Fusion d'Embryon> +<WeaponEffect_Num: [StateArg1]>, temps de recharge de 3 tours."
   },
   State_149122_Desc = {
     Text = "À la mort, invoque immédiatement 1 «Chien-Lanterne» aléatoire dont l'«Effet de groupe» est réduit de 1 charge."
@@ -4359,13 +4322,13 @@ Notre camp
     Text = "PV Max réduits de [Layer], réduits de moitié à la fin du combat."
   },
   State_149167_Name = {
-    Text = "<BoneHitKeywords:Scathe>"
+    Text = "<BlueKeyWord:Scathe>"
   },
   State_149169_Desc = {
     Text = "Chaque charge augmente les PV Max de 10% de la Constitution de Caraboo (maximum 50 charges). Au maximum de charges, les charges excédentaires soignent plutôt 3× cette valeur de PV. Jusqu'à 10 charges de «Satiété» peuvent être obtenues par combat hors Boss. La «Satiété» persiste entre les combats."
   },
   State_149169_Name = {
-    Text = "<WormGrowth:Repas>"
+    Text = "<WormGrowth2:Repas>"
   },
   State_149172_Desc = {
     Text = "Équipe Unique : Après que le Porteur joue une Carte d'instruction qui inflige <WeaknessIconKeywords:Symptôme : Affaiblir>, le Bouclier de base généré par la prochaine Carte d'instruction d'équipement +<WeaponEffect_Num:[StateArg1]%>. Ne peut pas se cumuler."
@@ -4506,7 +4469,7 @@ Notre camp
     Text = "Dégâts d'Exaltation reçus +50%"
   },
   State_149265_Desc = {
-    Text = "Après la mort, invoque immédiatement un «Wendigo» aléatoire et réduit son «Effet de groupe» de 1 couche."
+    Text = "À la mort, invoquer immédiatement « Le Marcheur des Neiges » ou « L'Enchaîné des Flammes », en réduisant son « Effet de groupe » de 1 charge."
   },
   State_149265_Name = {
     Text = "Effet de groupe"
@@ -4524,7 +4487,7 @@ Notre camp
     Text = "Linceul d'Ombre"
   },
   State_149270_Desc = {
-    Text = "Après la mort, invoque immédiatement un «Wendigo» aléatoire et réduit son «Effet de groupe» de 1 couche."
+    Text = "À la mort, invoquer immédiatement « Le Marcheur des Neiges » ou « L'Enchaîné des Flammes », en réduisant son « Effet de groupe » de 1 charge."
   },
   State_149270_Name = {
     Text = "Effet de groupe"
@@ -4533,7 +4496,7 @@ Notre camp
     Text = "État@Enregistrement des charges de Stagnation du Prieur-Lanterne"
   },
   State_149391_Desc = {
-    Text = "Cet Éveilleur n'a pas encore été Réveillé... Lorsqu'il est sur le point d'être vaincu, ses PV sont restaurés et il gagne 1 charge de <InvincibleUntilRoused:Blindage Impénétrable>. Après le Réveil, le <InvincibleUntilRoused:Blindage Impénétrable> est retiré et il commence le combat sous sa véritable forme."
+    Text = "Cet Éveilleur n'est pas encore Éveillé... Il récupère des PV et gagne 1 stack de <InvincibleUntilRoused:Solidification du Noyau d'Argent> lorsqu'il est sur le point d'être vaincu ; une fois Éveillé, il perd le stack de <InvincibleUntilRoused:Solidification du Noyau d'Argent> et combat à pleine puissance."
   },
   State_149391_Name = {
     Text = "Non Réveillé"
@@ -4595,13 +4558,13 @@ Notre camp
   },
   State_149576_Name = {Text = "Repas"},
   State_149618_Desc = {
-    Text = "Après 2 tours, déclenche les effets suivants :\nGagne [DescArg1] points d'Arithmetica. \nGagne [DescArg2] points de Force. \nGagne [DescArg3] points de Fragment de clé. \nGagne [DescArg5] points de Fureur. \nPiocher [DescArg6] carte(s).\nGagne [DescArg7] points d'Amplification de Dégâts temporaire.\nRéduit temporairement la Force de tous les ennemis de [DescArg4] points."
+    Text = "Déclenche les effets suivants après 2 tours :\nGagner [DescArg1] Arithmetica.\nGagner [DescArg2] FOR.\nGagner [DescArg3] Fragment de clé.\nGagner [DescArg5] Fureur Fixe.\nPiocher [DescArg6] <plural value=\"[DescArg6]\" singular=\"carte\" plural=\"cartes\">.\nGagner [DescArg7] Amplification de Dégâts Temporaire.\nRéduire temporairement la FOR de tous les ennemis de [DescArg4]."
   },
   State_149618_Name = {
     Text = "Occasion Manquée 2"
   },
   State_149619_Desc = {
-    Text = "Après 1 tour, déclenche les effets suivants :\nGagne [DescArg1] points d'Arithmetica. \nGagne [DescArg2] points de Force. \nGagne [DescArg3] points de Fragment de clé. \nGagne [DescArg5] points de Fureur. \nPiocher [DescArg6] carte(s).\nGagne [DescArg7] points d'Amplification de Dégâts temporaire.\nRéduit temporairement la Force de tous les ennemis de [DescArg4] points."
+    Text = "Déclenche les effets suivants après 1 tour :\nGagner [DescArg1] Arithmetica.\nGagner [DescArg2] FOR.\nGagner [DescArg3] Fragment de clé.\nGagner [DescArg5] Fureur Fixe.\nPiocher [DescArg6] <plural value=\"[DescArg6]\" singular=\"carte\" plural=\"cartes\">.\nGagner [DescArg7] Amplification de Dégâts Temporaire.\nRéduire temporairement la FOR de tous les ennemis de [DescArg4]."
   },
   State_149619_Name = {
     Text = "Occasion Manquée 1"
@@ -4682,7 +4645,7 @@ Notre camp
     Text = "Tromperie mielleuse"
   },
   State_149744_Desc = {
-    Text = "La prochaine Bénédiction jouée ne déclenchera pas d'effet négatif"
+    Text = "Les [Layer] prochaines «Bénédictions» de Caraboo ne déclencheront pas les effets de «Prix»."
   },
   State_149744_Name = {
     Text = "Immunité aux Débuffs"
@@ -4705,35 +4668,17 @@ Notre camp
   State_149782_Name = {
     Text = "Fruit Protéiforme"
   },
-  State_149787_Desc = {
-    Text = "Pour chaque charge, les Dégâts Finaux des Cartes d'instruction de Serment Brisé·Ogier augmentent de [DescArg2]%, le nombre de cartes piochées au début du tour diminue de 1, les Dégâts Critiques augmentent de [DescArg3]%, limite de [DescArg1] charges, non effacé à la fin du combat."
-  },
-  State_149787_Name = {
-    Text = "<KuangNu:courant sombre>"
-  },
-  State_149788_Desc = {
-    Text = "En jouant la «Compétence» de Brise-Serment·Ogier, consomme 1 charge pour Piocher 1 carte «Défense», qui gagne Garder avant la prochaine utilisation. Maximum [DescArg1] charges. Non effacé à la fin du combat."
-  },
-  State_149788_Name = {
-    Text = "<ShuZui:Culpabilité>"
-  },
   State_149789_Desc = {
     Text = "Pour chaque charge, les Dégâts Finaux des Cartes d'instruction de Serment Brisé·Ogier augmentent de 33%, le nombre de cartes piochées au début du tour diminue de 1, limite de [DescArg1] charges, non effacé à la fin du combat."
   },
   State_149789_Name = {
-    Text = "<KuangNu:courant sombre>"
-  },
-  State_149790_Desc = {
-    Text = "Pour chaque charge, les Dégâts Finaux des Cartes d'instruction de Serment Brisé·Ogier augmentent de [DescArg2]%, le nombre de cartes piochées au début du tour diminue de 1, limite de [DescArg1] charges, non effacé à la fin du combat."
-  },
-  State_149790_Name = {
-    Text = "<KuangNu:courant sombre>"
+    Text = "<AnYong:Ressac>"
   },
   State_149791_Desc = {
-    Text = "En jouant la «Compétence» de Brise-Serment·Ogier, consomme 1 charge pour Piocher 1 carte «Défense», qui gagne Garder avant la prochaine utilisation. Maximum [DescArg1] charges. Non effacé à la fin du combat."
+    Text = "Lorsqu'une « Compétence » d'Ogier : Assermenté est jouée, consomme 1 charge pour piocher 1 de ses cartes de Défense. La carte piochée gagne Garder jusqu'à ce qu'elle soit jouée. Max [DescArg1] charges. « Culpabilité » persiste entre les combats."
   },
   State_149791_Name = {
-    Text = "<ShuZui:Culpabilité>"
+    Text = "<ZiZui:Culpabilité>"
   },
   State_149814_Desc = {
     Text = "Amplification de Dégâts Temp. +[Layer]."
@@ -4751,49 +4696,73 @@ Notre camp
   State_149892_Name = {
     Text = "vérité douce et agréable"
   },
+  State_149913_Desc = {
+    Text = "Avant la fin du tour, renvoie les États <WeaknessIconKeywords:Symptôme : Affaiblir> et <VulnerabilityIconKeywords:Vulnérable> à l'ennemi. [Gravement endommagé, ne peut pas prendre effet]"
+  },
   State_149913_Name = {
-    Text = "État@Effet Trésor Ver Macrophage_Tinct Endommagé"
+    Text = "Miroir de Prescience (Brisé)"
+  },
+  State_149914_Desc = {
+    Text = "Possède 0 couche de Bouclier de Brume, retire 0 point de Fragment de clé à l'ennemi à la fin du tour. [Complètement détruite, sans effet, irréparable]"
   },
   State_149914_Name = {
-    Text = "État@Effet Trésor Ver Macrophage_William Blessé"
+    Text = "Clé de Goétie (Brisée)"
+  },
+  State_149915_Desc = {
+    Text = "Possède 50 couches de Bouclier de Brume, retire 350 points de Fragment de clé à l'ennemi à la fin du tour. [Détruit définitivement après avoir libéré «Reforger : Clé d'Argent»]"
   },
   State_149915_Name = {
-    Text = "État@Effet Trésor Ver Macrophage_William"
+    Text = "Clé de Goétie"
+  },
+  State_149916_Desc = {
+    Text = "Au début du tour, obtient un <CardKeyWord:Bouclier de Givre> équivalant à 0% des PV Max. [Gravement endommagée, sans effet]"
   },
   State_149916_Name = {
-    Text = "État@Effet Trésor Ver Macrophage_Castor Blessé"
+    Text = "Plume de Justice (Brisée)"
+  },
+  State_149917_Desc = {
+    Text = "Les dégâts infligés appliquent 0% de <BleedingIconKeywords:Saignement>. [Gravement endommagé, sans effet]"
   },
   State_149917_Name = {
-    Text = "État@Effet Trésor Ver Macrophage_Chaîne de sang Helot Endommagé"
+    Text = "Œil de Ruine (Brisé)"
   },
-  State_149918_Name = {
-    Text = "État@Test Début de Tour Ver Macrophage"
+  State_149919_Desc = {
+    Text = "Avant la fin du tour, transfère les États <WeaknessIconKeywords:Faiblesse> et <VulnerabilityIconKeywords:Vulnérable> à l'ennemi. [Détruit après avoir complètement bloqué 1 tour d'attaque ennemie]"
   },
   State_149919_Name = {
-    Text = "État@Effet Trésor Ver Macrophage_Tinct"
+    Text = "Miroir de Prescience"
+  },
+  State_149920_Desc = {
+    Text = "Inflige [DescArg1] charges de <MonsterCutKeywords:Verdict final> à chaque tour. [Détruit et dissipe la Cicatrice abyssale lorsque vous obtenez une Cicatrice abyssale]"
   },
   State_149920_Name = {
-    Text = "État@Effet Trésor Ver Macrophage_Arachne"
+    Text = "Fil du Destin"
+  },
+  State_149921_Desc = {
+    Text = "Inflige [DescArg1] charges de <MonsterCutKeywords:Verdict final> à chaque tour. [Gravement endommagé, ne peut pas prendre effet]"
   },
   State_149921_Name = {
-    Text = "État@Effet Trésor Ver Macrophage_Arachne Endommagé"
+    Text = "Fil du Destin (Brisé)"
+  },
+  State_149922_Desc = {
+    Text = "Au début du tour, obtient un <CardKeyWord:Bouclier de Givre> équivalant à 3% des PV Max ([DescArg2]). [Détruit après avoir Brisé le <CardKeyWord:Bouclier de Givre> 2 fois, il en reste [DescArg1]]"
   },
   State_149922_Name = {
-    Text = "État@Effet Trésor Ver Macrophage_Castor"
+    Text = "Plume de Justice"
+  },
+  State_149923_Desc = {
+    Text = "Les dégâts infligés appliquent 35% de <BleedingIconKeywords:Saignement>. [Détruit après avoir déclenché 5 Exaltations, il en reste [DescArg1]]"
   },
   State_149923_Name = {
-    Text = "État@Effet Trésor Ver Macrophage_Chaîne de sang Helot"
+    Text = "Œil de Ruine"
   },
   State_149930_Desc = {
     Text = "Pour chaque charge, les Dégâts Finaux des Cartes d'instruction de Brise-Serment·Ogier sont augmentés de 50%. Au début du tour, nombre de Pioches –1. Maximum [DescArg1] charges. Non effacé à la fin du combat."
   },
   State_149930_Name = {
-    Text = "<KuangNu2:courant sombre>"
+    Text = "<AnYong2:Ressac>"
   },
   State_149931_Desc = {
-    Text = "Il existe 7 types d'effets, notamment : gagner de la STR, accumuler de la Répondre de Forge Écarlate, tous les Éveilleurs gagnent de la Fureur, bonus de Fusion d'Embryon, piocher des cartes, gagner des Fragments de clé, et bonus d'Amplification de Dégâts Temporaire."
-  },
-  State_149931_Name = {
     Text = "<Blessing:Bénédiction>"
   },
   State_149933_Name = {
@@ -4808,8 +4777,909 @@ Notre camp
   State_149939_Name = {
     Text = "Chaînes de restriction"
   },
+  State_150110_Desc = {
+    Text = "Lors de l'infliction de dégâts non bloqués, convertit 5% en <IntoxicationIconKeywords:Poison> et augmente ses propres PV Max de 1%. Chaque fois que des PV sont perdus, ne perd que jusqu'à 5% ([DescArg1]) des PV Max à la fois."
+  },
+  State_150110_Name = {
+    Text = "Fruit de la Tentation"
+  },
+  State_150116_Desc = {
+    Text = "Se dissipe au début du tour. Lorsque 10 charges sont atteintes, agit immédiatement après avoir joué la prochaine carte et passe à l'intention suivante."
+  },
+  State_150116_Name = {Text = "Ferveur"},
+  State_150118_Desc = {
+    Text = "Commence avec 10 charges de Ferveur Temporaire. Pour chaque instance de Dégâts Directs reçus, gagne 1 charge de Ferveur Temporaire."
+  },
+  State_150118_Name = {
+    Text = "Frénésie Agonisante"
+  },
+  State_150121_Desc = {
+    Text = "Commence avec 10 charges de Ferveur Temporaire. Pour chaque instance de Dégâts Directs reçus, gagne 1 charge de Ferveur Temporaire."
+  },
+  State_150121_Name = {
+    Text = "Frénésie Agonisante"
+  },
+  State_150413_Desc = {
+    Text = "Se dissipe au début du tour. Lorsque 10 charges sont atteintes, agit immédiatement après avoir joué la prochaine carte et passe à l'intention suivante."
+  },
+  State_150413_Name = {Text = "Ferveur"},
+  State_150441_Desc = {
+    Text = "Impossible d'agir, retire 1 couche à la fin du tour."
+  },
+  State_150441_Name = {
+    Text = "Suffocation Totale"
+  },
+  State_150483_Name = {
+    Text = "Éveilleur aux DGT les Plus Élevés"
+  },
+  State_150484_Name = {
+    Text = "Éveilleur aux DGT les Plus Élevés"
+  },
+  State_150488_Desc = {
+    Text = "Affichage de test"
+  },
+  State_150488_Name = {
+    Text = "État@Compteur d'objets actuel du Ver Macrophage"
+  },
+  State_150510_Desc = {
+    Text = "<RetainIconKeywordsColour:Rassembler [Layer]>"
+  },
+  State_150512_Desc = {
+    Text = "<RetainIconKeywordsColour:Rassembler [Layer]>"
+  },
+  State_150534_Desc = {
+    Text = "Gagne des Cendres anciennes égales à 1% des PV Max à chaque tour, mais l'ennemi gagne <BoneHitKeywords:Scathe> égal à 15% des PV Max à chaque tour."
+  },
+  State_150534_Name = {Text = "Disperser"},
+  State_150541_Name = {
+    Text = "Alignement des Sept Étoiles"
+  },
+  State_150543_Desc = {
+    Text = "Impossible d'agir, retire 1 couche à la fin du tour."
+  },
+  State_150543_Name = {
+    Text = "Suffocation Totale"
+  },
+  State_150544_Desc = {
+    Text = "Si vous avez 2 cartes de même nom en main, fusionnez et améliorez les cartes de même nom."
+  },
+  State_150544_Name = {
+    Text = "Rassembler 2"
+  },
+  State_150620_Name = {
+    Text = "Miroir de Prescience"
+  },
+  State_150634_Desc = {
+    Text = "Impossible d'agir, Restant [DescArg1] tour(s)."
+  },
+  State_150634_Name = {
+    Text = "Suffocation Totale"
+  },
+  State_150861_Desc = {
+    Text = "<FeverTips:Après avoir été jouée, l'ennemi agit immédiatement>"
+  },
+  State_151359_Name = {
+    Text = "<IntoxicationColour:Empoisonnement>"
+  },
+  State_151504_Desc = {
+    Text = "Test. Attribut de joueur, optionnel.\nModifie l'attribut <BlueKeyWord:test_gcrbf_target_flg>.\n0 = Ne pas calculer la cible, 1 = Ennemi de première ligne, 2 = Ennemi de seconde ligne, 3 = Ennemi aléatoire."
+  },
+  State_151504_Name = {
+    Text = "Test · Identifiant de cible"
+  },
+  State_151505_Desc = {
+    Text = "Test. Attribut de joueur, optionnel.\nModifie l'attribut <BlueKeyWord:test_gcrbf_caster_flg>.\n0 = Lanceur par défaut, 1/2/3/4 = Position de l'Éveilleur, 5 = Joueur."
+  },
+  State_151505_Name = {
+    Text = "Test · Lanceur"
+  },
+  State_151506_Desc = {
+    Text = "Test. Attribut de joueur, obligatoire.\nModifie l'attribut <BlueKeyWord:test_gcrbf_fm_flg>.\n1 = Dégâts, 2 = Soin, 3 = Bouclier, 4 = Fureur, 5 = Poison, 6 = Force, 7 = Dégâts de contact, 8 = Contre-attaque, 9 = Jugement, 10 = Drainer, 11 = Corrosion."
+  },
+  State_151506_Name = {
+    Text = "Test · Identifiant de type"
+  },
+  State_151523_Desc = {
+    Text = "Chaque fois que des dégâts sont infligés ce tour-ci, inflige 1 fois [DescArg1]% de la <PowerIconKeywords:Force Temporaire> en <FixedDamage:DGT Purs> à la cible."
+  },
+  State_151523_Name = {
+    Text = "Ralliement de Lémuria"
+  },
+  State_151539_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips1: Aura de Nekropolis>"
+  },
+  State_151540_Desc = {
+    Text = "La première Carte d'instruction de chaque tour coûte [Layer] d'Arithmetica en moins."
+  },
+  State_151540_Name = {
+    Text = "<School_4:Aura du Théâtre du Destin>"
+  },
+  State_151541_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips1: Aura de Nekropolis>, <Unit7Resonance_Tips2: Aura de Lémuria>"
+  },
+  State_151542_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips3: Aura du Théâtre du Destin>"
+  },
+  State_151543_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips1: Aura de Nekropolis>, <Unit7Resonance_Tips3: Aura du Théâtre du Destin>"
+  },
+  State_151544_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips1: Aura de Nekropolis>, <Unit7Resonance_Tips2: Aura de Lémuria>, <Unit7Resonance_Tips3: Aura du Théâtre du Destin>"
+  },
+  State_151545_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips2: Aura de Lémuria>, <Unit7Resonance_Tips3: Aura du Théâtre du Destin>"
+  },
+  State_151546_WeaponDesc = {
+    Text = "Changez le coût en arithmetica de la carte avant de la jouer"
+  },
+  State_151547_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips2: Aura de Lémuria>"
+  },
+  State_151550_Desc = {
+    Text = "La première Carte d'instruction de chaque tour coûte [DescArg1] Arithmetica de moins. Consommé après avoir rallié une faction."
+  },
+  State_151550_Name = {
+    Text = "<Unit7Resonance_Tips3:Aura du Théâtre du Destin>"
+  },
+  State_151551_Desc = {
+    Text = "À la fin du tour, inflige des dégâts équivalents à [DescArg1]% des PV Max de l'ennemi ayant le plus de PV, consommé après avoir rallié des factions."
+  },
+  State_151551_Name = {
+    Text = "<Unit7Resonance_Tips2:Aura de Lémuria>"
+  },
+  State_151552_Desc = {
+    Text = "À la fin du tour, tous les Éveilleurs obtiennent [DescArg1] points de Fureur, consommé après avoir rallié des factions."
+  },
+  State_151552_Name = {
+    Text = "<Unit7Resonance_Tips1: Aura de Nekropolis>"
+  },
+  State_151569_Desc = {
+    Text = "Test. Valeur de retour de l'interface Calculer le résultat selon la formule."
+  },
+  State_151569_Name = {
+    Text = "Test · Résultat de formule"
+  },
+  State_151909_Desc = {
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Non configurée"
+  },
+  State_151909_Name = {
+    Text = "L’énigme du voyant"
+  },
+  State_151910_Desc = {
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Non configurée"
+  },
+  State_151910_Name = {
+    Text = "Elle et le trou de son arbre"
+  },
+  State_151922_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips4: Aura du Roi-Dieu>"
+  },
+  State_151923_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips1: Aura de Nekropolis>, <Unit7Resonance_Tips4: Aura du Roi-Dieu>"
+  },
+  State_151924_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips2: Aura de Lémuria>, <Unit7Resonance_Tips4: Aura du Roi-Dieu>"
+  },
+  State_151925_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips1: Aura de Nekropolis>, <Unit7Resonance_Tips2: Aura de Lémuria>, <Unit7Resonance_Tips4: Aura du Roi-Dieu>"
+  },
+  State_151926_Desc = {
+    Text = "À la fin du tour, toutes les Cartes d'instruction avec Prépare dans votre main coûtent [DescArg1] Arithmetica de moins. Consommé après avoir rallié une faction."
+  },
+  State_151926_Name = {
+    Text = "<Unit7Resonance_Tips4:Aura du Roi Divin>"
+  },
+  State_151927_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips3: Aura du Théâtre du Destin>, <Unit7Resonance_Tips4: Aura du Roi-Dieu>"
+  },
+  State_151929_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips2: Aura de Lémuria>, <Unit7Resonance_Tips3: Aura du Théâtre du Destin>, <Unit7Resonance_Tips4: Aura du Roi-Dieu>"
+  },
+  State_151930_Desc = {
+    Text = "La prochaine Exaltation de n'importe quel Éveilleur est considérée comme une Sur-Exaltation. Si c'en est déjà une, restaure plutôt 100 % de Base Aliemus. Après sa libération, pioche toutes les Cartes d'instruction de cet Éveilleur et fixe leur Coût d'Arithmetica à 0."
+  },
+  State_151930_Name = {
+    Text = "Preuve du Roi Divin"
+  },
+  State_151931_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips1: Aura de Nekropolis>, <Unit7Resonance_Tips2: Aura de Lémuria>, <Unit7Resonance_Tips3: Aura du Théâtre du Destin>, <Unit7Resonance_Tips4: Aura du Roi-Dieu>"
+  },
+  State_151932_Desc = {
+    Text = "<RetainIconKeywords:Garder> : <Unit7Resonance_Tips1: Aura de Nekropolis>, <Unit7Resonance_Tips3: Aura du Théâtre du Destin>, <Unit7Resonance_Tips4: Aura du Roi-Dieu>"
+  },
+  State_151948_Desc = {
+    Text = "Effet supplémentaire [DescArg1] fois"
+  },
+  State_151950_Desc = {
+    Text = "A obtenu [Layer] fois de la Fureur via des « Compétences » ce tour."
+  },
+  State_151950_Name = {Text = "Murmure"},
+  State_151995_Desc = {
+    Text = "Après avoir lancé le prochain Décret Clé, répond 10% de PV Max."
+  },
+  State_151995_Name = {
+    Text = "Soutien de Clementine"
+  },
+  State_152002_Desc = {
+    Text = "Chaque charge fait compter ses « Cartes d'instruction » comme ayant [DescArg2] [DescArg2] <plural value=\"[DescArg2]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 cumuls.\nLorsque 5/10/15/20/25 charges au total ont été obtenues au cours de cette exploration, génère 1 <Chongzubiaoben:« Taxidermie d'insecte »> et l'ajoute définitivement au deck. (Total obtenu : [DescArg3])"
+  },
+  State_152002_Name = {
+    Text = "Dossiers diagnostiques"
+  },
+  State_152003_Desc = {
+    Text = "Ce tour-ci, chaque fois que le Porteur subit des Dégâts actifs ou des Dégâts des tentacules, il gagne 1 charge de « Dossiers diagnostiques » au début du prochain tour. Chaque charge fait compter ses « Cartes d'instruction » comme ayant [DescArg1] [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 charges. Cet effet est supprimé à la fin du tour."
+  },
+  State_152003_Name = {Text = "Diagnostic"},
+  State_152004_Desc = {
+    Text = "Chaque charge fait compter ses « Cartes d'instruction » comme ayant [DescArg2] [DescArg2] <plural value=\"[DescArg2]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 cumuls.\nLorsque 5/10/15/20/25 charges au total ont été obtenues au cours de cette exploration, génère 1 <Chongzubiaoben:« Taxidermie d'insecte »> et l'ajoute définitivement au deck. (Total obtenu : [DescArg3])"
+  },
+  State_152004_Name = {
+    Text = "Dossiers diagnostiques"
+  },
+  State_152006_Desc = {
+    Text = "Ce tour-ci, chaque fois que le Porteur subit des Dégâts actifs ou des Dégâts des tentacules, il gagne 1 charge de « Dossiers diagnostiques » au début du prochain tour. Chaque charge fait compter ses « Cartes d'instruction » comme ayant [DescArg1] [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 charges. Cet effet est supprimé à la fin du tour."
+  },
+  State_152006_Name = {Text = "Diagnostic"},
+  State_152007_Desc = {
+    Text = "Ce tour-ci, chaque fois que le Porteur subit des Dégâts actifs ou des Dégâts des tentacules, il gagne 1 charge de « Dossiers diagnostiques » au début du prochain tour. Chaque charge fait compter ses « Cartes d'instruction » comme ayant [DescArg1] [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 charges. Cet effet est supprimé à la fin du tour."
+  },
+  State_152007_Name = {Text = "Diagnostic"},
+  State_152008_Desc = {
+    Text = "Chaque charge fait compter ses « Cartes d'instruction » comme ayant [DescArg2] [DescArg2] <plural value=\"[DescArg2]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 cumuls.\nLorsque 5/10/15/20/25 charges au total ont été obtenues au cours de cette exploration, génère 1 <Chongzubiaoben:« Taxidermie d'insecte »> et l'ajoute définitivement au deck. (Total obtenu : [DescArg3])"
+  },
+  State_152008_Name = {
+    Text = "Dossiers diagnostiques"
+  },
+  State_152009_Desc = {
+    Text = "Chaque charge fait compter ses « Cartes d'instruction » comme ayant [DescArg2] [DescArg2] <plural value=\"[DescArg2]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 cumuls.\nLorsque 5/10/15/20/25 charges au total ont été obtenues au cours de cette exploration, génère 1 <Chongzubiaoben:« Taxidermie d'insecte »> et l'ajoute définitivement au deck. (Total obtenu : [DescArg3])"
+  },
+  State_152009_Name = {
+    Text = "Dossiers diagnostiques"
+  },
+  State_152010_Desc = {
+    Text = "Ce tour-ci, chaque fois que le Porteur subit des Dégâts actifs ou des Dégâts des tentacules, il gagne 1 charge de « Dossiers diagnostiques » au début du prochain tour. Chaque charge fait compter ses « Cartes d'instruction » comme ayant [DescArg1] [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 charges. Cet effet est supprimé à la fin du tour."
+  },
+  State_152010_Name = {Text = "Diagnostic"},
+  State_152011_Desc = {
+    Text = "Ce tour-ci, chaque fois que le Porteur subit des Dégâts actifs ou des Dégâts des tentacules, il gagne 1 charge de « Dossiers diagnostiques » au début du prochain tour. Chaque charge fait compter ses « Cartes d'instruction » comme ayant [DescArg1] [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 charges. Cet effet est supprimé à la fin du tour."
+  },
+  State_152011_Name = {Text = "Diagnostic"},
+  State_152012_Desc = {
+    Text = "Ce tour-ci, chaque fois que le Porteur subit des Dégâts actifs ou des Dégâts des tentacules, il gagne 1 charge de « Dossiers diagnostiques » au début du prochain tour. Chaque charge fait compter ses « Cartes d'instruction » comme ayant [DescArg1] [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 charges. Cet effet est supprimé à la fin du tour."
+  },
+  State_152012_Name = {Text = "Diagnostic"},
+  State_152013_Desc = {
+    Text = "Chaque charge fait compter les « Cartes d'instruction » du détenteur comme ayant [DescArg2] <plural value=\"[DescArg2]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 charges.\nLorsque le total de charges obtenues durant cette exploration atteint 5/10/15/20/25, génère 1 <Chongzubiaoben:« Taxidermie d'insecte »> et l'ajoute définitivement au deck."
+  },
+  State_152013_Name = {
+    Text = "Dossiers diagnostiques"
+  },
+  State_152014_Desc = {
+    Text = "Ce tour-ci, chaque fois que le Porteur subit des Dégâts actifs ou des Dégâts des tentacules, il gagne 1 charge de « Dossiers diagnostiques » au début du prochain tour. Chaque charge fait compter ses « Cartes d'instruction » comme ayant [DescArg1] [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 charges. Cet effet est supprimé à la fin du tour."
+  },
+  State_152014_Name = {Text = "Diagnostic"},
+  State_152015_Desc = {
+    Text = "Ce tour-ci, chaque fois que le Porteur subit des Dégâts actifs ou des Dégâts des tentacules, il gagne 1 charge de « Dossiers diagnostiques » au début du prochain tour. Chaque charge fait compter ses « Cartes d'instruction » comme ayant [DescArg1] [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 charges. Cet effet est supprimé à la fin du tour."
+  },
+  State_152015_Name = {Text = "Diagnostic"},
+  State_152016_Desc = {
+    Text = "Chaque charge fait compter les « Cartes d'instruction » du détenteur comme ayant [DescArg2] <plural value=\"[DescArg2]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 charges.\nLorsque le total de charges obtenues durant cette exploration atteint 5/10/15/20/25, génère 1 <Chongzubiaoben:« Taxidermie d'insecte »> et l'ajoute définitivement au deck."
+  },
+  State_152016_Name = {
+    Text = "Dossiers diagnostiques"
+  },
+  State_152017_Desc = {
+    Text = "Chaque charge fait compter les « Cartes d'instruction » du détenteur comme ayant [DescArg2] <plural value=\"[DescArg2]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 charges.\nLorsque le total de charges obtenues durant cette exploration atteint 5/10/15/20/25, génère 1 <Chongzubiaoben:« Taxidermie d'insecte »> et l'ajoute définitivement au deck."
+  },
+  State_152017_Name = {
+    Text = "Dossiers diagnostiques"
+  },
+  State_152018_Desc = {
+    Text = "Chaque charge fait compter les « Cartes d'instruction » du détenteur comme ayant [DescArg2] <plural value=\"[DescArg2]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>, jusqu'à 5 charges.\nLorsque le total de charges obtenues durant cette exploration atteint 5/10/15/20/25, génère 1 <Chongzubiaoben:« Taxidermie d'insecte »> et l'ajoute définitivement au deck."
+  },
+  State_152018_Name = {
+    Text = "Dossiers diagnostiques"
+  },
+  State_152061_Desc = {
+    Text = "Force générée par tous les Éveilleurs +[DescArg1] %."
+  },
+  State_152061_Name = {Text = "Sprint"},
+  State_152062_Desc = {
+    Text = "Équipe Unique : L'« Exaltation » du Porteur génère +<WeaponEffect_Num:[StateArg1]%> de Bouclier de base et de la Force fixe."
+  },
+  State_152064_Desc = {
+    Text = "Pour chaque charge, les Dégâts Finaux des Cartes d'instruction de Serment Brisé·Ogier augmentent de [DescArg2]%, le nombre de cartes piochées au début du tour diminue de 1, les Dégâts Critiques augmentent de [DescArg3]%, limite de [DescArg1] charges, non effacé à la fin du combat."
+  },
+  State_152064_Name = {
+    Text = "<AnYong1:Ressac>"
+  },
+  State_152067_Desc = {
+    Text = "Bouclier de « Défense » +64 %, et gagne de la Force Temporaire à hauteur de 32 % de la Force Permanente actuelle."
+  },
+  State_152067_Name = {
+    Text = "Charge vers la gloire"
+  },
+  State_152068_Desc = {
+    Text = "Lorsqu'une « Compétence » d'Ogier : Assermenté est jouée, consomme 1 charge pour piocher 1 de ses cartes de Défense. La carte piochée gagne Garder jusqu'à ce qu'elle soit jouée. Max [DescArg1] charges. « Culpabilité » persiste entre les combats."
+  },
+  State_152068_Name = {
+    Text = "<ZiZui1:Culpabilité>"
+  },
+  State_152071_Desc = {
+    Text = "Équipe Unique : L'« Exaltation » du Porteur génère +<WeaponEffect_Num:[StateArg1]%> de Bouclier de base et de la Force fixe. La « Défense » du Porteur génère +<WeaponEffect_Num:[StateArg2]%> de Bouclier de base. Après que le Porteur a joué « Défense », gagnez une Force égale à <WeaponEffect_Num:[StateArg3]%> de l'Attaque du Porteur."
+  },
+  State_152072_Desc = {
+    Text = "Pour chaque charge, les Dégâts Finaux des Cartes d'instruction de Serment Brisé·Ogier augmentent de [DescArg2]%, le nombre de cartes piochées au début du tour diminue de 1, limite de [DescArg1] charges, non effacé à la fin du combat."
+  },
+  State_152072_Name = {
+    Text = "<AnYong1:Ressac>"
+  },
+  State_152073_Desc = {
+    Text = "Génération de Bouclier et Régénération de PV de tous les Éveilleurs –[DescArg1] %. Au début du tour, tous les Éveilleurs gagnent [DescArg2] points de Fureur."
+  },
+  State_152073_Name = {
+    Text = "Charge téméraire"
+  },
+  State_152087_Desc = {
+    Text = "Cartes ajoutées : [DescArg1]. <DerivativeCardKeywords_165:« Potion »> gagne un effet : les effets des Recettes : Frappe basique, Défense basique et Compétence sont augmentés de [DescArg2]%."
+  },
+  State_152087_Name = {
+    Text = "Formule : Bonus"
+  },
+  State_152088_Desc = {
+    Text = "Cartes ajoutées : [DescArg2]. <DerivativeCardKeywords_165:« Potion »> gagne un effet : gagnez [Power:DescArg1] de <PowerIconKeywords:Force>."
+  },
+  State_152088_Name = {
+    Text = "Formule : Frappe basique"
+  },
+  State_152089_Desc = {
+    Text = "Cartes ajoutées : [DescArg1]. Brasser du vide ne donne rien d'utile."
+  },
+  State_152089_Name = {
+    Text = "Formule : Symptôme"
+  },
+  State_152090_Desc = {
+    Text = "Cartes ajoutées : [DescArg1]. <DerivativeCardKeywords_165:« Potion »> gagne un effet : ajoutez [DescArg1] « <DerivativeCardKeywords_115:Inspiration avancée> » à votre main."
+  },
+  State_152090_Name = {
+    Text = "Formule : Compétence"
+  },
+  State_152091_Desc = {
+    Text = "Cartes ajoutées : [DescArg1]. Brasser du vide ne donne rien d'utile."
+  },
+  State_152091_Name = {
+    Text = "Formule : État"
+  },
+  State_152092_Desc = {
+    Text = "Cartes ajoutées : [DescArg2]. <DerivativeCardKeywords_165:« Potion »> gagne un effet : gagnez <Block:[Block:DescArg1]> de Bouclier."
+  },
+  State_152092_Name = {
+    Text = "Formule : Défense de base"
+  },
+  State_152101_Desc = {
+    Text = "Ce tour-ci, les « Cartes d'instruction » comptent comme ayant [Layer] <plural value=\"[Layer]\" singular=\"charge\" plural=\"charges\"> de <PowerKeywords:Renforcement>."
+  },
+  State_152101_Name = {
+    Text = "La clinique d’Imago"
+  },
+  State_152115_Desc = {
+    Text = "Cet effet ne peut se déclencher qu'une fois par tour."
+  },
+  State_152115_Name = {
+    Text = "<TurnUniqueKeywords:Unique par tour>"
+  },
+  State_152118_Desc = {
+    Text = "Test.\nLa valeur de l'attribut test_expect_new_cost du joueur détermine à combien l'Arithmetica actuelle sera modifiée après avoir joué cette carte. Soumis aux règles de limite maximale. Doit être vérifié avec <BlueKeyWord:État@Test_Définir l'Arithmetica actuelle_Écoute>."
+  },
+  State_152118_Name = {
+    Text = "Test · Instructions d'opération"
+  },
+  State_152119_Desc = {
+    Text = "Test.\nÉcoute de <BlueKeyWord:Après consommation d'Arithmetica> déclenchée [Layer] fois."
+  },
+  State_152119_Name = {
+    Text = "Test · Instructions d'opération 2"
+  },
+  State_152120_Desc = {
+    Text = "Test.\nÉcoute les événements <BlueKeyWord:Après obtention d'Arithmetica> et <BlueKeyWord:Après consommation d'Arithmetica>."
+  },
+  State_152120_Name = {
+    Text = "Test · Écoute d'Arithmetica"
+  },
+  State_152121_Desc = {
+    Text = "Test.\nL'événement <BlueKeyWord:Après obtention d'Arithmetica> a été déclenché [Layer] fois."
+  },
+  State_152121_Name = {
+    Text = "Test · Instructions d'opération 1"
+  },
+  State_152165_Desc = {
+    Text = "L'effet final des dégâts, de l'augmentation fixe de Force et dégâts de tentacules, du Poison fixe et de la Contre-attaque fixe infligés par cette carte augmente de [DescArg2] %, et l'effet final du Bouclier fixe, de la récupération de PV fixe et de la Force réduite infligés augmente de [DescArg1] %. Retiré à la fin du tour ou après avoir été jouée."
+  },
+  State_152165_Name = {
+    Text = "<TempPowerKeywords1:Renforcement Temporaire [DescArg1]>"
+  },
+  State_152219_Desc = {
+    Text = "Cartes ajoutées : [DescArg1]. <DerivativeCardKeywords_165:« Potion »> gagne un effet : ajoutez à votre main les cartes d'Éveil placées dans le <DerivativeCardKeywords_164:« Chaudron »> et fixez leur Coût d'Arithmetica à 0."
+  },
+  State_152219_Name = {
+    Text = "Formule : Éveiller"
+  },
+  State_152225_Desc = {
+    Text = "Test.\nAprès l'application de cet état et au début du tour, <BlueKeyWord:Définir l'Arithmetica actuelle> fixera l'Arithmetica à 7 points."
+  },
+  State_152225_Name = {
+    Text = "Test · Définir l'Arithmetica"
+  },
+  State_152240_Desc = {
+    Text = "Les [Layer] prochaines « Attaques » prennent effet 1 fois de plus."
+  },
+  State_152240_Name = {
+    Text = "Renaissance de la Marée noire"
+  },
+  State_152241_Desc = {
+    Text = "Au début de l'exploration, génère 1 carte <FallNight[StateArg2]:«Plonger dans la Nuit»> dans le deck. <SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152241_Name = {
+    Text = "Des ténèbres aux ténèbres"
+  },
+  State_152241_WeaponDesc = {
+    Text = "Après le début de l'exploration, génère 1 <FallNight[StateArg2]:« Chute dans la nuit »> dans le deck. <SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152251_Desc = {
+    Text = "Chaque charge augmente la Force générée par tous les Éveilleurs de 4 %. Max 8 charges."
+  },
+  State_152251_Name = {Text = "Sprint"},
+  State_152252_Desc = {
+    Text = "Chaque charge réduit la génération de Bouclier et la Régénération de PV de tous les Éveilleurs de 4 % et confère 4 points de Fureur à tous les Éveilleurs au début du tour. Max 16 charges."
+  },
+  State_152252_Name = {
+    Text = "Charge téméraire"
+  },
+  State_152316_Desc = {
+    Text = "Ajoute 3 cartes Frappe basique. <DerivativeCardKeywords_165:« Potion »> gagne l'effet : remplit votre main avec des cartes Frappe basique aléatoires des Éveilleurs déployés avec <DepleteIconKeywords:Épuisement> ; elles se déclenchent 1 fois de plus lorsqu'elles sont jouées."
+  },
+  State_152316_Name = {
+    Text = "<Red:Renforcement>"
+  },
+  State_152317_Desc = {
+    Text = "Ajouter 3 Défenses basiques. <DerivativeCardKeywords_165:\"Potion\"> bénéficie de l'effet suivant : remplissez votre main de cartes « Défense basique » aléatoires des Éveilleurs déployés avec <DepleteIconKeywords:Épuisement> ; elles se déclenchent une fois de plus lorsqu'elles sont jouées."
+  },
+  State_152317_Name = {
+    Text = "<Red:Renforcement>"
+  },
+  State_152318_Desc = {
+    Text = "Ajouter 3 « Compétence. <DerivativeCardKeywords_165:\"Potion\"> bénéficie de l'effet suivant : remplissez votre main de cartes « Compétence » aléatoires des Éveilleurs déployés avec <DepleteIconKeywords:Épuisement> ; elles se déclenchent une fois de plus lorsqu'elles sont jouées."
+  },
+  State_152318_Name = {
+    Text = "<Red:Renforcement>"
+  },
+  State_152325_Desc = {
+    Text = "Ajouter 3 « Cartes d'instruction » de différents Éveilleurs, dont au moins deux parmi « Frappe basique », « Défense basique » et « Compétence ». <DerivativeCardKeywords_165:\"Potion\"> bénéficie de l'effet suivant : la prochaine Exaltation des Éveilleurs dont les cartes ont été ajoutées est considérée comme une Sur-Exaltation. Si c'est déjà une Sur-Exaltation, restaurez plutôt 100 % de Base Aliemus."
+  },
+  State_152325_Name = {
+    Text = "<Purple:Garde impériale>"
+  },
+  State_152326_Desc = {
+    Text = "Ajouter « Frappe basique », « Défense basique » et « Compétence » du même Éveilleur. <DerivativeCardKeywords_165:\"Potion\"> bénéficie de l'effet suivant : cet Éveilleur gagne <Yellow:[DescArg1]> points fixes de Fureur au début de chaque tour."
+  },
+  State_152326_Name = {
+    Text = "<Yellow:Ferveur>"
+  },
+  State_152327_Desc = {
+    Text = "Ajoutez 3 Cartes d'instruction identiques non dérivées. <DerivativeCardKeywords_165:« Potion »> gagne un effet : les Dégâts Finaux sont augmentés de [DescArg1]%. Le Bouclier et la Régénération de PV générés sont augmentés de [DescArg1]%."
+  },
+  State_152327_Name = {
+    Text = "<WhiteQuality:Soupe de sorcière>"
+  },
+  State_152328_Desc = {
+    Text = "<AwakerName:[DescArg1]> gagne <Yellow:[Layer]> points fixes de Fureur au début de chaque tour."
+  },
+  State_152328_Name = {
+    Text = "<Yellow:Ferveur>"
+  },
+  State_152330_Desc = {
+    Text = "Impossible de jouer"
+  },
+  State_152330_Name = {
+    Text = "Impossible à jouer"
+  },
+  State_152330_WeaponDesc = {
+    Text = "Les cartes ne peuvent pas être jouées"
+  },
+  State_152342_Desc = {
+    Text = "Magnitude : [DescArg1]. Les charges indiquent la couleur de l'étoile (Rouge 1/Bleu 2/Vert 3)."
+  },
+  State_152342_Name = {
+    Text = "Constellation 2"
+  },
+  State_152343_Desc = {
+    Text = "Magnitude : [DescArg1]. Les charges indiquent la couleur de l'étoile (Rouge 1/Bleu 2/Vert 3)."
+  },
+  State_152343_Name = {
+    Text = "Constellation 3"
+  },
+  State_152344_Desc = {
+    Text = "Magnitude : [DescArg1]. Les charges indiquent la couleur de l'étoile (Rouge 1/Bleu 2/Vert 3)."
+  },
+  State_152344_Name = {
+    Text = "Constellation 1"
+  },
+  State_152347_Desc = {
+    Text = "Obtient [Power:DescArg1] point de <PowerIconKeywords:Force>"
+  },
+  State_152359_Desc = {
+    Text = "Un vide insignifiant, sans effet particulier"
+  },
+  State_152360_Desc = {
+    Text = "Gagnez <Block:[Block:DescArg1]> de Bouclier"
+  },
+  State_152361_Desc = {
+    Text = "Ajoutez à votre main les cartes d'Éveil placées dans le <DerivativeCardKeywords_164:« Chaudron »> et fixez leur Coût d'Arithmetica à 0"
+  },
+  State_152362_Desc = {
+    Text = "Ajoute [DescArg1] <DerivativeCardKeywords_115:« Inspiration avancée »> dans la main"
+  },
+  State_152363_Desc = {
+    Text = "Un vide insignifiant, sans effet particulier"
+  },
+  State_152364_Desc = {
+    Text = "Un vide insignifiant, sans effet particulier"
+  },
+  State_152377_Desc = {
+    Text = "Lorsqu'elle est jouée, génère 1 <DerivativeCardKeywords_164:« Chaudron »> et l'ajoute à votre main."
+  },
+  State_152542_Desc = {
+    Text = "Lorsqu’un Sommeil raffiné devrait se déclencher, consommez 1 charge pour empêcher Vivian de s’endormir. Le gain de FOR, la Corrosion et le gain de Fureur obtenus grâce à cette action sont augmentés de [DescArg1]%. Toutes les charges sont retirées à la fin du tour."
+  },
+  State_152542_Name = {
+    Text = "<WrathKeywords1:Colère brûlante>"
+  },
+  State_152833_Desc = {
+    Text = "Avant de mourir, octroie à tous les alliés [DescArg1] FOR par charge de Confinement. Change d’intention pour « Auto-destruction » après 6 tours."
+  },
+  State_152833_Name = {
+    Text = "malédiction"
+  },
+  State_152834_Desc = {
+    Text = "Cette Carte d’instruction a été confinée par le Dissolvant de réceptacle et sera rendue à sa mort."
+  },
+  State_152834_Name = {Text = "Confinée"},
+  State_152835_Desc = {
+    Text = "La carte a été falsifiée ! Subissez [Layer] dégâts lorsqu'elle est jouée. Réduit les charges de <CardKeyWord:Sabotage> de moitié."
+  },
+  State_152835_Name = {
+    Text = "<CardKeyWord:Destruction secrète>"
+  },
+  State_152836_Desc = {
+    Text = "Contient [DescArg1] <plural value=\"[DescArg1]\" singular=\"Carte d'instruction\" plural=\"Cartes d'instruction\">. Les Cartes d'instruction contenues sont restituées avant la mort de cette unité, et elles renforcent « Enchantement » et « malédiction »."
+  },
+  State_152836_Name = {
+    Text = "Confinement"
+  },
+  State_152858_Desc = {
+    Text = "Enregistre le nombre de cartes confinées. Les Cartes d’instruction confinées sont rendues avant la mort de cette unité et renforcent « Enchantement » et « malédiction »."
+  },
+  State_152858_Name = {
+    Text = "Confinement"
+  },
+  State_152890_Desc = {
+    Text = "Chaque charge réduit de 20 % les Dégâts Finaux, la Régénération de PV et le Bouclier infligés par soi-même, jusqu’à un maximum de 5 charges. +1 charge à la fin du tour, -1 charge lorsqu’une Carte d’instruction est jouée. À 5 charges, retire Entrelacé et 50 % de Fureur, et augmente Base Aliemus de 50."
+  },
+  State_152890_Name = {
+    Text = "<BoneHitKeywords:Entrelacé>"
+  },
+  State_152892_Desc = {
+    Text = "Lorsqu’un Éveilleur joue une carte, consomme 1 charge pour lui infliger 2 charges d’Entrelacé."
+  },
+  State_152892_Name = {
+    Text = "Vrille visqueuse"
+  },
+  State_152894_Desc = {
+    Text = "Gagne 1 charge de Tentacule collant à la fin du tour."
+  },
+  State_152894_Name = {
+    Text = "Verrou spirituel"
+  },
+  State_152895_Desc = {
+    Text = "Base Aliemus +50."
+  },
+  State_152895_Name = {Text = "Éclos"},
+  State_152896_Desc = {
+    Text = "Chaque charge réduit de 20 % les Dégâts Finaux, la Régénération de PV et le Bouclier infligés par l’Éveilleur, jusqu’à un maximum de 5 charges. +1 charge à la fin du tour, -1 charge lorsqu’une Carte d’instruction est jouée. À 5 charges, retire Entrelacé et 50 % de Fureur, et augmente Base Aliemus de 50."
+  },
+  State_152896_Name = {
+    Text = "<BoneHitKeywords:Entrelacé>"
+  },
+  State_152897_Desc = {
+    Text = "Obtient 1 couche de <WrathKeywords1:Colère brûlante>.\nSelon le matériau investi, obtient différents effets :\n«Creekwort» : Pioche 2 cartes.\n«Beadlily» : Obtient 2 points d'Arithmetica.\n«Baie Hurlement» : Tous les Éveilleurs obtiennent 10 points de Fureur fixes.\nLes matériaux sélectionnés sont retirés de la réserve de matériaux, qui se réinitialise une fois tous les matériaux sélectionnés."
+  },
+  State_152897_Name = {
+    Text = "<MatterKeywords:Matériau>"
+  },
+  State_152898_Desc = {
+    Text = "Lorsqu’un Sommeil raffiné devrait se déclencher, consommez 1 charge pour empêcher Vivian de s’endormir. Le gain de FOR, la Corrosion et le gain de Fureur obtenus grâce à cette action sont augmentés de [DescArg1]%. Toutes les charges sont retirées à la fin du tour."
+  },
+  State_152898_Name = {
+    Text = "<WrathKeywords:Colère brûlante>"
+  },
+  State_152904_Desc = {
+    Text = "« Attaque » prend effet 1 fois supplémentaire. <TurnUniqueKeywords:Unique par tour> : lorsque vous jouez « Attaque », piochez 1 « Lance souillée de péchés »."
+  },
+  State_152904_Name = {
+    Text = "Rappelé par la Lueur"
+  },
+  State_152906_Desc = {
+    Text = "À la fin du tour, PV Max +0,5 % pour chaque Éveilleur « Entrelacé »."
+  },
+  State_152906_Name = {
+    Text = "Propagation de la pourriture onirique"
+  },
+  State_152946_Desc = {
+    Text = "Dégâts Directs subis -[Layer]%. Après avoir subi des Dégâts Directs ou des Dégâts des tentacules, « Hôte symbiotique » subit <FixedDamage:DGT Purs> égaux à [DescArg1]% des Dégâts. À sa mort, « Hôte symbiotique » gagne [DescArg2] <plural value=\"[DescArg2]\" singular=\"charge\" plural=\"charges\"> de <ReinforcePVEKeywords:Forteresse temporaire>"
+  },
+  State_152946_Name = {Text = "Empathie"},
+  State_152948_Desc = {
+    Text = "Au début du combat, octroie « Empathie » aux autres alliés. Dégâts Directs et Dégâts des tentacules subis −[Layer] %, mais les autres unités « Empathie » subissent des <FixedDamage:DGT Purs> équivalant à [DescArg1] % des dégâts. Tant que d’autres alliés « Empathie » sont sur le terrain, les dégâts infligés par soi-même augmentent de 20 %."
+  },
+  State_152948_Name = {
+    Text = "Hôte symbiotique"
+  },
+  State_152976_Name = {
+    Text = "Nombre de symbiotes"
+  },
+  State_152980_Desc = {
+    Text = "Un vide insignifiant, sans effet particulier"
+  },
+  State_153000_Desc = {
+    Text = "Au début du combat, octroie « Empathie » aux autres alliés. Dégâts Directs et Dégâts des tentacules subis −[Layer] %, mais les autres unités « Empathie » subissent des <FixedDamage:DGT Purs> équivalant à [DescArg1] % des dégâts. Tant que d’autres alliés « Empathie » sont sur le terrain, les dégâts infligés par soi-même augmentent de 30 %."
+  },
+  State_153000_Name = {
+    Text = "Hôte symbiotique"
+  },
+  State_153022_Desc = {
+    Text = "S’il y a des places libres devant, perd 1 charge après l’action et invoque 1 « Dissolveur de flore »."
+  },
+  State_153022_Name = {
+    Text = "Pacte mutuel : Dissolveur de flore"
+  },
+  State_153068_Desc = {
+    Text = "Astérismes en orbite : [DescArg1]"
+  },
+  State_153068_Name = {Text = "Orbite"},
+  State_153069_Desc = {
+    Text = "Séquence : [DescArg1] (Mixte 1/Ordoncée 2/Uniforme 3)"
+  },
+  State_153069_Name = {Text = "Séquence"},
+  State_153075_WeaponDesc = {
+    Text = "Après le début du combat, cette carte est fixée dans la main"
+  },
+  State_153126_Desc = {
+    Text = [[
+<AwakerName:[DescArg1]> : [DescArg2] charges.
+<AwakerName:[DescArg3]> : [DescArg4] charges.
+<AwakerName:[DescArg5]> : [DescArg6] charges.
+<AwakerName:[DescArg7]> : [DescArg8] charges.
+]]
+  },
+  State_153126_Name = {Text = "Entrelacé"},
+  State_153131_Desc = {
+    Text = "Dégâts Finaux, Régénération de PV et Bouclier infligés par soi-même -[DescArg1] %."
+  },
+  State_153131_Name = {
+    Text = "<BlueKeyWord:Entrelacé [Layer]>"
+  },
+  State_153169_Desc = {
+    Text = "Les Dégâts Finaux de tous les Éveilleurs sont augmentés de [DescArg1]%, et le Bouclier et la Régénération de PV générés sont augmentés de [DescArg1]%."
+  },
+  State_153169_Name = {
+    Text = "<WhiteQuality:Soupe de sorcière>"
+  },
+  State_153175_Desc = {
+    Text = "À la fin du tour, si les charges de cet État sont supérieures ou égales aux PV de la cible, retire tous les <MonsterCutKeywords:Verdict final> et tue instantanément la cible."
+  },
+  State_153175_Name = {
+    Text = "<PurpleKeyWord:Verdict final>"
+  },
+  State_153200_Desc = {
+    Text = "Tous les dégâts subis +50 %."
+  },
+  State_153200_Name = {
+    Text = "Temporairement désactivé"
+  },
+  State_153201_Desc = {
+    Text = "Tant que d'autres alliés existent, gagne 50 charges de <ReinforcePVEKeywords:Forteresse> et applique [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de <MonsterCutKeywords:Verdict final> à l'ennemi à la fin de chaque tour.\nSi aucun autre allié n'existe et que toutes les charges de <MutualAid4:Pacte mutuel : Serviteur des Abysses> sont effacées, détruis définitivement <RetainIconKeywordsColour:Cocon du Destin>."
+  },
+  State_153201_Name = {
+    Text = "Théâtre du Destin"
+  },
+  State_153202_Desc = {
+    Text = "Au début de chaque tour, <AshesPastKeyWord:Cendres anciennes> +[DescArg1]. Une fois les <AshesPastKeyWord:Cendres anciennes> entièrement retirées, réduit le <MonsterCutKeywords:Verdict final> de l’ennemi d’un montant équivalant à 20 % de ses PV Max."
+  },
+  State_153202_Name = {
+    Text = "Cendres du destin"
+  },
+  State_153204_Name = {
+    Text = "État@Surveillance de la mort des ennemis mineurs de l’Éveilleur Nefréa"
+  },
+  State_153205_Desc = {
+    Text = "S’il y a des places libres devant, perd 1 charge après l’action et invoque 1 « Araignée abyssale » ou 1 « Araignée froide »."
+  },
+  State_153205_Name = {
+    Text = "Pacte mutuel : Serviteur des Abysses"
+  },
+  State_153208_Desc = {
+    Text = "Cette unité ne perdra pas plus de [DescArg1] % de ses PV Max à la fois."
+  },
+  State_153208_Name = {
+    Text = "Cocon du destin"
+  },
+  State_153220_Name = {
+    Text = "État@Marqueur des ennemis mineurs de l’Éveilleur Nefréa"
+  },
+  State_153696_Desc = {
+    Text = "Les dégâts actifs et les dégâts des tentacules subis ce tour-ci sont augmentés de [DescArg1]%."
+  },
+  State_153696_Name = {
+    Text = "Pacte du temple"
+  },
+  State_153706_Desc = {
+    Text = "Pour chaque charge, les Dégâts infligés par cette carte, la Force fixe et le Boost de Dégâts des tentacules augmentent de 2 %, tout comme l'effet final du Poison fixe et de la Contre-attaque fixe ; l'effet final du Bouclier fixe, de la Régénération de PV fixe et de la Force réduite augmente de 1 %."
+  },
+  State_153706_Name = {
+    Text = "<PowerKeywords:Renforcement>"
+  },
+  State_153707_Desc = {
+    Text = "Équipe Unique: Après le début de l'exploration, génère 1 carte <Cuimian[StateArg2]:«La clinique d’Imago»> et la place dans la pioche.<Chongzubiaoben:>"
+  },
+  State_153707_Name = {
+    Text = "La clinique d’Imago"
+  },
+  State_153707_WeaponDesc = {
+    Text = "Après le début de l'exploration, génère 1 carte <Cuimian[StateArg2]:«La clinique d’Imago»> et la place dans la pioche.<Chongzubiaoben:>"
+  },
+  State_153708_Desc = {
+    Text = "À la fin du tour, si les charges de cet État sont supérieures ou égales aux PV de la cible, retire tous les <MonsterCutKeywords:Verdict final> et tue instantanément la cible."
+  },
+  State_153708_Name = {
+    Text = "<MonsterCutKeywords:Verdict final>"
+  },
+  State_153712_Desc = {
+    Text = "La prochaine Exaltation de <AwakerName:[DescArg1]>, <AwakerName:[DescArg2]> et <AwakerName:[DescArg3]> est considérée comme une Sur-Exaltation. Si c'est déjà une Sur-Exaltation, restaurez plutôt 100 % de Base Aliemus."
+  },
+  State_153712_Name = {
+    Text = "<Purple:Garde impériale>"
+  },
+  State_153927_Desc = {
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Non configurée"
+  },
+  State_153927_Name = {
+    Text = "Tulu : Dieu-RoiSR(texte temporaire)"
+  },
+  State_153930_Desc = {
+    Text = "Peut être consommée par Tulu : Dieu-Roi pour obtenir des bonus."
+  },
+  State_153930_Name = {
+    Text = "<BlueKeyWord:Inscription mémorielle>"
+  },
+  State_153991_Desc = {
+    Text = "Après la résolution de cet effet, l’Éveilleur s’endort et ne peut plus agir jusqu’à la fin du tour."
+  },
+  State_153991_Name = {
+    Text = "<CardKeyWord:Sommeil raffiné>"
+  },
+  State_153993_Desc = {
+    Text = "Après la résolution de cet effet, l’Éveilleur s’endort et ne peut plus agir jusqu’à la fin du tour."
+  },
+  State_153993_Name = {
+    Text = "<CardKeyWord:Sommeil raffiné>"
+  },
+  State_154016_Desc = {
+    Text = "Équipe Unique : Les effets de <Corrosion:Corrosion> fixes du porteur +<WeaponEffect_Num:[StateArg1]%>, et la Régénération de PV fixe provenant de l'Exaltation +<WeaponEffect_Num:[StateArg2]%>."
+  },
+  State_154016_WeaponDesc = {
+    Text = "Les effets de <Corrosion:Corrosion> fixes du porteur +<WeaponEffect_Num:[StateArg1]%>, et la Régénération de PV fixe provenant de l'Exaltation +<WeaponEffect_Num:[StateArg2]%>."
+  },
+  State_154017_Desc = {
+    Text = "Équipe Unique : Les effets de <Corrosion:Corrosion> fixes du porteur +<WeaponEffect_Num:[StateArg1]%>, et la Régénération de PV fixe provenant de l'Exaltation +<WeaponEffect_Num:[StateArg2]%>. Après que le porteur a déclenché l'Exaltation, il gagne une <WeaponEffect_Num:Force Temporaire> égale à [StateArg3]% de sa Force Permanente actuelle. Recharge de 3 tours."
+  },
+  State_154017_WeaponDesc = {
+    Text = "Les effets de <Corrosion:Corrosion> fixes du porteur +<WeaponEffect_Num:[StateArg1]%>, et la Régénération de PV fixe provenant de l'Exaltation +<WeaponEffect_Num:[StateArg2]%>. Après que le porteur a déclenché l'Exaltation, il gagne une <WeaponEffect_Num:Force Temporaire> égale à [StateArg3]% de sa Force Permanente actuelle. Recharge de 3 tours."
+  },
+  State_154024_Desc = {
+    Text = "Unique par tour : après que Vivian a joué une « Attaque » ou une « Défense » basique, piochez 1 de ses compétences, en privilégiant une compétence qui n’est pas déjà en main."
+  },
+  State_154024_Name = {
+    Text = "Dieu-crapaud impur"
+  },
+  State_154040_Desc = {
+    Text = "Incapable de libérer l'exaltation, enlève 1 couche à la fin du tour"
+  },
+  State_154040_Name = {
+    Text = "<Seal1:Sceau de Fureur>"
+  },
+  State_154061_Desc = {
+    Text = "Couleur de l’étoile : [DescArg1] (Mixte 1/Tricolore 2/Monochrome 3)"
+  },
+  State_154061_Name = {
+    Text = "Couleur de l'étoile"
+  },
+  State_154072_Desc = {
+    Text = "Retirez la carte du deck pour ce combat."
+  },
+  State_154072_Name = {
+    Text = "<DepleteIconKeywords2:Épuisement>"
+  },
+  State_154072_WeaponDesc = {
+    Text = "Après avoir joué, la carte ne sera pas mise dans la défausse et ne pourra pas être utilisée à nouveau dans ce combat"
+  },
+  State_154082_Desc = {
+    Text = "Ce tour-ci, les Cartes d'instruction appliquent 100 % de <CutKeywords:Verdict final> lorsqu'elles infligent des dégâts. Pour chaque Carte d'instruction jouée, réduisez de 2 % les dégâts infligés par les ennemis actifs et les tentacules ce tour-ci."
+  },
+  State_154082_Name = {
+    Text = "Ralliement du Théâtre du Destin"
+  },
+  State_154083_Desc = {
+    Text = "Dégâts des ennemis actifs et des tentacules infligés : -[DescArg1] %."
+  },
+  State_154083_Name = {
+    Text = "Ralliement du Théâtre du Destin"
+  },
+  State_154087_Desc = {
+    Text = "Latence [Layer] : déclenche une nouvelle fois l'effet du Théâtre du Destin."
+  },
+  State_154087_Name = {
+    Text = "Théâtre du Destin - Latence [Layer]"
+  },
+  State_154097_Desc = {
+    Text = "La prochaine Exaltation de n'importe quel Éveilleur est considérée comme une Sur-Exaltation. Si c'en est déjà une, restaure plutôt 100 % de Base Aliemus. Après sa libération, pioche toutes les Cartes d'instruction de cet Éveilleur et fixe leur Coût d'Arithmetica à 0."
+  },
+  State_154097_Name = {
+    Text = "Preuve du Roi Divin"
+  },
+  State_154098_Desc = {
+    Text = "Après avoir choisi une faction à rallier, ajoutez 1 « Lueur de la clé d'argent » à votre main."
+  },
+  State_154099_Desc = {
+    Text = "Lorsqu'il est consommé, confère [DescArg1] points de Fureur à tous les Éveilleurs."
+  },
+  State_154104_Desc = {
+    Text = "Chaque concoction augmente le compte à rebours du « Chaudron » de 3. \nChaque « Chaudron » peut être utilisé pour concocter jusqu’à [DescArg1] fois ([DescArg2]/[DescArg1]). \nSi vous n’avez pas de Chaudron en main : générez 1 Chaudron et sélectionnez un type de potion à préparer.\nSi vous avez déjà un Chaudron en main : à la place, tous les effets de la potion sont augmentés de 100 %, et vous gagnez +1 charge de « Colère bouillonnante »."
+  },
+  State_154104_Name = {
+    Text = "<LianyaoKeywords:Concocter>"
+  },
+  State_154114_Desc = {
+    Text = "Test. Considérer que l’avènement du Royaume Divin a déjà été déclenché."
+  },
+  State_154114_Name = {
+    Text = "Test : indicateur 1 de l’avènement du Royaume Divin"
+  },
+  State_154115_Desc = {
+    Text = "Test. Déclencher l’avènement du Royaume Divin après avoir détecté la mort du joueur."
+  },
+  State_154115_Name = {
+    Text = "Test : gestion de l’avènement du Royaume Divin"
+  },
+  State_154116_Desc = {
+    Text = "Test. Initialisation du mécanisme de l’avènement du Royaume Divin."
+  },
+  State_154116_Name = {
+    Text = "Test : initialisation de l’avènement du Royaume Divin"
+  },
+  State_154124_Desc = {
+    Text = "Test. Considérer que l’avènement du Royaume Divin a déjà pris fin."
+  },
+  State_154124_Name = {
+    Text = "Test : indicateur 2 de l’avènement du Royaume Divin"
+  },
+  State_154164_Desc = {
+    Text = "Obtient 1 couche de <WrathKeywords1:Colère brûlante>, et tous les ennemis subissent ce tour un Boost de DGT de 10 % sur les Dégâts actifs ou Dégâts des tentacules.\nSelon le matériau investi, obtient différents effets :\n«Creekwort» : Pioche 2 cartes.\n«Beadlily» : Obtient 2 points d'Arithmetica.\n«Baie Hurlement» : Tous les Éveilleurs obtiennent 10 points de Fureur fixes.\nLes matériaux sélectionnés sont retirés de la réserve de matériaux, qui se réinitialise une fois tous les matériaux sélectionnés."
+  },
+  State_154164_Name = {
+    Text = "<MatterKeywords:Matériau>"
+  },
   State_19507_Desc = {
-    Text = "Avant le début du prochain tour, les dégâts de l'attaque active et le nombre de couches de saignement augmentent de 25%, ce qui est annulé lorsqu'il est appliqué avec un renforcement."
+    Text = "Les Dégâts Directs et les charges de Saignement subis augmentent de 25 % jusqu'au début du prochain tour, compensés par les charges de Forteresse."
   },
   State_19507_Name = {
     Text = "<PVPVulnerabilityIconColour:vulnérable>"
@@ -4821,7 +5691,7 @@ Notre camp
     Text = "<PVPVoidKeyColour:Vide>"
   },
   State_19509_Desc = {
-    Text = "Changer temporairement la carte Arithmetica. __ \"Pour usage de développement seulement\""
+    Text = "Changer temporairement la puissance de calcul de la carte"
   },
   State_19509_Name = {
     Text = "Changement permanent de la puissance de calcul des cartes"
@@ -4833,29 +5703,29 @@ Notre camp
     Text = "La mort déclenche le remplacement des cartes en main par des Songes"
   },
   State_19513_Name = {
-    Text = "Appliquer deathmatch __ \"Pour le développement uniquement\""
+    Text = "appliquer le duel à mort"
   },
   State_19516_Name = {
-    Text = "Changer temporairement la carte Arithmetica __ \"Pour usage de développement seulement\""
+    Text = "Changer temporairement la puissance de calcul de la carte"
   },
   State_19517_Desc = {
     Text = "Chaque fois que vous perdez 2% de PV, gagnez 1 point de fureur"
   },
   State_19517_Name = {
-    Text = "Subir des dégâts accorde à la Folie __ \"Pour usage de développement seulement\""
+    Text = "Obtenir Fureur en recevant Dommages"
   },
   State_19519_Desc = {
-    Text = "Après avoir utilisé « Frappe », consommez toutes les couches ; chaque couche augmente les dégâts causés par cette « Frappe » de 50 %, empilable jusqu'à 5 couches. (Actuellement augmenté de [DescArg1] %)"
+    Text = "Après avoir utilisé « Attaque », consommez toutes les charges. Chaque charge augmente les dégâts de cette « Attaque » de 50 %, empilable jusqu'à 5 charges. (Actuellement +[DescArg1] %)"
   },
   State_19519_Name = {Text = "Charge"},
   State_19521_Desc = {
-    Text = "Chaque couche augmente de 1 point tous les dégâts infligés dans ce combat, ne peut pas être dissipée."
+    Text = "Chaque charge augmente tous les dégâts causés dans ce combat de 1 point, ne peut pas être dissipé."
   },
   State_19521_Name = {
     Text = "<PowerColourKeywords:Puissance>"
   },
   State_19522_Name = {
-    Text = "Changer temporairement la carte Arithmetica __ \"Pour usage de développement seulement\""
+    Text = "Changer temporairement la puissance de calcul de la carte"
   },
   State_19523_Name = {
     Text = "Changement permanent de la puissance de calcul des cartes"
@@ -4867,10 +5737,10 @@ Notre camp
     Text = "Contre-attaque"
   },
   State_19525_Desc = {
-    Text = "Retirer le bouclier du Réveilleur avant le début du tour__ \"Pour usage de développement uniquement\""
+    Text = "Retirez le bouclier de l'éveilleur avant le début du tour"
   },
   State_19525_Name = {
-    Text = "Retirer le bouclier du personnage avant le début du tour__ \"Pour usage de développement uniquement\""
+    Text = "Retirez le bouclier du personnage avant le début du tour"
   },
   State_19527_Desc = {
     Text = "Chaque charge augmente le coût d'Arithmetica des «compétences» de +1 ce tour, jusqu'à 3 charges maximum. Après avoir joué une compétence, si le nombre de charges est supérieur à 1, les charges diminuent de 1."
@@ -4885,13 +5755,13 @@ Notre camp
     Text = "<SilverKeyColour:Clé d'argent>"
   },
   State_19529_Desc = {
-    Text = "Chaque fois que vous jouez une autre carte, réduisez le Coût d'Arithmetica de cette carte de 1 pour le prochain jeu ; après avoir joué cette carte, retournez-la dans votre main et augmentez son Coût d'Arithmetica de 1, puis défaussez-la en fin de tour."
+    Text = "Peut être jouée [Layer] fois ; chaque fois que vous jouez une autre carte, le coût en arithmetica de cette carte lors de sa prochaine utilisation est réduit de 1."
   },
   State_19529_Name = {
-    Text = "<CardKeyWord:Illusion>"
+    Text = "<CardKeyWord:Fantasme [Layer]>"
   },
   State_19530_Desc = {
-    Text = ": Les adversaires priorisent l'attaque de cette unité. Lorsque les ennemis utilisent des capacités à cible unique, ils ne peuvent sélectionner que l'Éveilleur provoquant.\nLors de l'obtention de la provocation, retirez votre propre invisibilité et la provocation des autres alliés, tout en dissipant l'invisibilité ennemie."
+    Text = "Les adversaires doivent cibler cette unité en priorité pour les attaques et les compétences à cible unique.\nÀ l'activation : Soi-même : Supprime la furtivité actuelle. Alliés : Supprime leur Provocation. Ennemis : Dissipe toute furtivité ennemie."
   },
   State_19530_Name = {
     Text = "<TauntColour:Provocation>"
@@ -4907,22 +5777,22 @@ Notre camp
     Text = "<WeaknessColour:Faiblesse>"
   },
   State_19534_Desc = {
-    Text = "Avant le début du prochain tour, les dégâts de l'attaque active et le nombre de couches de saignement augmentent de [DescArg1]%, ce qui est annulé lorsqu'il est appliqué avec un renforcement."
+    Text = "Les Dégâts Directs et les charges de Saignement subis augmentent de [DescArg1] % jusqu'au début du prochain tour, compensés par les charges de Forteresse."
   },
   State_19534_Name = {
     Text = "Vulnérable"
   },
   State_19535_Desc = {
-    Text = ": Les adversaires priorisent l'attaque de cette unité. Lorsque les ennemis utilisent des capacités à cible unique, ils ne peuvent sélectionner que l'Éveilleur provoquant.\nLors de l'obtention de la provocation, retirez votre propre invisibilité et la provocation des autres alliés, tout en dissipant l'invisibilité ennemie."
+    Text = "Les adversaires doivent cibler cette unité en priorité pour les attaques et les compétences à cible unique.\nÀ l'activation : Soi-même : Supprime la furtivité actuelle. Alliés : Supprime leur Provocation. Ennemis : Dissipe toute furtivité ennemie."
   },
   State_19535_Name = {
     Text = "Provocation"
   },
   State_19536_Desc = {
-    Text = "Gagnez 10 Folie à la fin du tour __ \"Usage développement uniquement\""
+    Text = "À la fin du tour, gagnez 10 points de fureur"
   },
   State_19536_Name = {
-    Text = "Gagnez un déclencheur de Folie à la fin du tour __ \"Usage développement uniquement\""
+    Text = "Déclencheur de Fureur à la fin du tour"
   },
   State_19537_Desc = {
     Text = "Dégâts augmentés de [DescArg1]% jusqu'à la fin du tour, annule la faiblesse"
@@ -4946,7 +5816,7 @@ Notre camp
     Text = "Inconscient"
   },
   State_19544_Desc = {
-    Text = "Après avoir utilisé « Frappe », consommez toutes les couches ; chaque couche consommée augmente les dégâts causés par cette « Frappe » de 50 %, empilable jusqu'à 5 couches."
+    Text = "Après avoir utilisé « Attaque », consommez toutes les charges. Chaque charge consommée augmente les Dommages de cette « Attaque » de 50 %, pouvant être empilée jusqu'à 5 charges."
   },
   State_19544_Name = {
     Text = "<EnergyStorageColour:charge>"
@@ -4975,10 +5845,10 @@ Notre camp
   },
   State_19552_Name = {Text = "Bouclier"},
   State_19553_Desc = {
-    Text = "Gagnez un contre-attaque après la phase de tirage __ \"Pour développement uniquement\""
+    Text = "Obtenez une contre-attaque après la phase de pioche"
   },
   State_19553_Name = {
-    Text = "Déclencheur différé __ \"Pour usage de développement uniquement\""
+    Text = "Contre-attaque déclencheur"
   },
   State_19554_Name = {Text = "État vide"},
   State_19555_Desc = {
@@ -4986,24 +5856,21 @@ Notre camp
   },
   State_19555_Name = {Text = "Stagnation"},
   State_19556_Desc = {
-    Text = "À la fin du tour, le coût en arithmetica de cette carte est réduit de -[Layer]."
-  },
-  State_19556_Name = {
-    Text = "<PrepareKeywords:Préparation [Layer]>"
+    Text = "<PrepareKeywords:Prépare [Layer] >"
   },
   State_19557_Desc = {
     Text = "Les dégâts des attaques actives subies avant le début du prochain tour diminuent de [DescArg1] %, compensés avec la vulnérabilité lorsqu'ils sont appliqués"
   },
   State_19557_Name = {Text = "Forteresse"},
   State_19558_Name = {
-    Text = "Bibliothèque de cartes de Résurrection ajouter le déclencheur de carte__ \"Pour usage de développement uniquement\""
+    Text = "Déclencheur d'ajout de cartes au deck de Renaissance"
   },
   State_19560_Desc = {
     Text = "Avant la fin du tour, il n'est pas possible d'utiliser l'exaltation"
   },
   State_19560_Name = {Text = "Scellé"},
-  State_19561_Name = {
-    Text = "Peut être utilisé 3 fois."
+  State_19561_Desc = {
+    Text = ", peut être utilisé 3 fois"
   },
   State_19990_Desc = {
     Text = "Au début du prochain tour, obtenez [Layer] folie"
@@ -5078,7 +5945,7 @@ Notre camp
     Text = "Après le début du combat, deux cartes de folie chargées sont insérées dans la pioche"
   },
   State_20024_Desc = {
-    Text = "Chaque fois que vous libérez l'exaltation, obtenez une <Contamination toxique> capable d'appliquer [Arg1] points de poison. À la fin du tour, si vous avez 3 <Contamination toxique> en main, vous pouvez les combiner pour créer une <Toxicité active> déclenchant le poison."
+    Text = "Obtenez 1 « Contamination toxique » pouvant infliger [Arg1] Poison lors de l'utilisation d'Exaltation. À la fin du tour, pour chaque tranche de 3 cartes « Contamination toxique » en main, synthétisez 1 « Toxicité active » qui déclenche Poison."
   },
   State_20024_Name = {
     Text = "État@Création altérée: Langue étrangère"
@@ -5099,7 +5966,7 @@ Notre camp
     Text = "État@pendule chronique érosion"
   },
   State_20029_Desc = {
-    Text = "Chaque fois que vous libérez l'exaltation, obtenez une contamination toxique capable d'appliquer [Arg1] points de poison. À la fin du tour, pour chaque 3 contaminations toxiques en main, vous pouvez synthétiser une toxicité active déclenchant le poison."
+    Text = "Obtenez 1 « Contamination toxique » pouvant infliger [Arg1] Poison lors de l'utilisation d'Exaltation. À la fin du tour, pour chaque tranche de 3 cartes « Contamination toxique » en main, synthétisez 1 « Toxicité active » qui déclenche Poison."
   },
   State_20029_Name = {
     Text = "État@Création altérée: Langue étrangère"
@@ -5160,7 +6027,7 @@ Notre camp
   },
   State_20600_Name = {Text = "Épiphanie"},
   State_20601_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>: \"Frappe\" dégâts augmentés de [StateArg1]%. Lorsqu'il est attaqué, gagne [StateArg2] couches de <EnergyStorageKeywords:Charge>."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : « Attaque » Dommages +[StateArg1] %. Gagnez [StateArg2] <plural value=\"[StateArg2]\" singular=\"charge\" plural=\"charges\"> de <EnergyStorageKeywords:Charge> à chaque attaque reçue."
   },
   State_20601_Name = {
     Text = "Gourmandise"
@@ -5182,7 +6049,7 @@ Notre camp
   },
   State_20604_Name = {Text = "Succion"},
   State_20605_Desc = {
-    Text = "<PVPWeaponKeywords:wheel of destiny>: Lorsqu'équipé, <ComaKeywords:fainted> lui-même. Avant \"élever\", dissipez tous les états négatifs des alliés."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : En s'équipant, <ComaKeywords:Inconscient> sur soi–même. Dissipe tous les états négatifs des alliés avant « Exaltation »."
   },
   State_20605_Name = {
     Text = "Béquille de Lord"
@@ -5198,7 +6065,7 @@ Notre camp
     Text = "Incision Profonde"
   },
   State_20608_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Gagnez <Energy:[Energy:StateArg1]> de Fureur en utilisant une « compétence » et à la fin du tour."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Après une «Compétence», obtient <Energy:[Energy:StateArg1]> points de Fureur, jusqu'à 5 fois par tour (actuellement [DescArg1] fois)."
   },
   State_20608_Name = {Text = "Murmure"},
   State_20609_Desc = {
@@ -5214,7 +6081,7 @@ Notre camp
     Text = "Bête Stellaire"
   },
   State_20611_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: \"Skill\", et à la fin du tour, restaure <Heal:[Heal:StateArg1]> vie à l'allié avec le plus de vie perdue."
+    Text = "<PVPWeaponKeywords:Cycle of Fate>:«Compétence»et à la fin du tour, soigne l'allié ayant perdu le plus de PV <Heal:[Heal:StateArg1]> PV"
   },
   State_20611_Name = {Text = "Espoir"},
   State_20612_Desc = {
@@ -5236,13 +6103,13 @@ Notre camp
     Text = "Fusion du Cœur"
   },
   State_20615_Desc = {
-    Text = "<PVPWeaponKeywords:roue du destin> : « frappe » inflige également [StateArg1] de dégâts, <PVPMethysisKeywords:empoisonnement>."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : La première « Attaque » chaque tour inflige [StateArg1] Dommages supplémentaires et applique un <PVPMethysisKeywords:Poison> égal à ces dégâts supplémentaires."
   },
   State_20615_Name = {
     Text = "Malédiction liante"
   },
   State_20616_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Obtenez <Energy:[Energy:StateArg1]> Aliemus à la fin du tour."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : À la fin du tour, gagne <Energy:[Energy:StateArg1]> Aliemus."
   },
   State_20616_Name = {
     Text = "Printemps à Acushnet"
@@ -5252,7 +6119,7 @@ Notre camp
   },
   State_20617_Name = {Text = "Exil"},
   State_20618_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>: Avant « Exaltation », faites défausser aux deux parties toutes leurs cartes en main et piochez le même nombre de cartes défaussées +1."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Avant « Exaltation », les deux joueurs défaussent toutes leurs cartes en main puis piochent un nombre de cartes égal au nombre défaussé +1."
   },
   State_20618_Name = {
     Text = "Joyeux Spectacle de Magie"
@@ -5298,7 +6165,7 @@ Notre camp
     Text = "Fable du Glouton"
   },
   State_20626_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>:\"Frappe\" dégâts augmentés de [StateArg1]%, et s'accorde <ReinforceKeywords:Fortifier>."
+    Text = "<ReinforceKeywords:Roue du Destin> : les Dommages de « Attaque » augmentent de [StateArg1]%, et <PVPWeaponKeywords:Forteresse> sur soi-même."
   },
   State_20626_Name = {
     Text = "Volonté Inébranlable"
@@ -5316,7 +6183,7 @@ Notre camp
     Text = "Devoir accompli"
   },
   State_20629_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>: Les dégâts, soins et effets de bouclier causés par « Exaltation » sont augmentés de [StateArg1] %."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Les effets de Dommages, Répondre et Bouclier du personnage d'« Exaltation » augmentent de [StateArg1] %."
   },
   State_20629_Name = {
     Text = "Au nom de la Rose"
@@ -5352,7 +6219,7 @@ Notre camp
     Text = "Crépuscule"
   },
   State_20635_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Accorde <StrengthenKeywords:Renforcer> à tous les alliés avant \"Exalter\"."
+    Text = "<PVPWeaponKeywords:roue du destin>:«exalter»avant que tous les alliés bénéficient de <StrengthenKeywords:renforcer>．"
   },
   State_20635_Name = {
     Text = "La puissance dévouée"
@@ -5362,7 +6229,7 @@ Notre camp
   },
   State_20636_Name = {Text = "Maturité"},
   State_20637_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: À la fin du tour, mélangez [StateArg1] copies de <PVPDerivativeCardKeywords_11:\"Échange Inégal\"> dans la pile de pioche."
+    Text = "<PVPWeaponKeywords:roue du destin>:À la fin du tour, mélangez [StateArg1] cartes <PVPDerivativeCardKeywords_11:«échange inégal»> dans la pioche"
   },
   State_20637_Name = {
     Text = "Information Mère de Vie"
@@ -5374,7 +6241,7 @@ Notre camp
     Text = "Cadeau Empoisonné"
   },
   State_20640_Desc = {
-    Text = "<PVPWeaponKeywords:roue du destin> : En s'équipant et au début du tour, infligez des <Damage:[Damage:StateArg1]> <PVPBleedingKeywords:saignement> à tous les ennemis, pour chaque carte en main de la cible, le <PVPBleedingKeywords:saignement> augmente de +[StateArg2]"
+    Text = "<PVPWeaponKeywords:Roue du Destin> : À l'équipement et au début du tour, inflige <Damage:[Damage:StateArg1]> DGT de <PVPBleedingKeywords:Saigner> à tous les ennemis. Pour chaque carte dans la main de la cible, augmente les DGT de <PVPBleedingKeywords:Saigner> de +[StateArg2]."
   },
   State_20640_Name = {
     Text = "Festin Sanglant"
@@ -5386,7 +6253,7 @@ Notre camp
     Text = "Analyse de la Mort"
   },
   State_20642_Desc = {
-    Text = "<PVPHoldingKeywords:En main>: Après avoir joué une carte, cette carte devient un autre \"Roulette du Destin\" aléatoire et réduit son coût arithmétique de -1."
+    Text = "<PVPHoldingKeywords:En Main> : chaque fois que vous jouez une carte, celle-ci se transforme en une « Roue du Destin » aléatoire avec un Coût d'Arithmetica réduit de –1."
   },
   State_20642_Name = {Text = "Âme née"},
   State_20643_Desc = {
@@ -5423,13 +6290,13 @@ Notre camp
     Text = "Festin Silencieux"
   },
   State_20649_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>: Après « Exaltation », renvoyez la dernière « compétence » jouée lors du tour précédent dans votre main ; son coût en arithmétique -1. Si ce type d'effet est déclenché plusieurs fois, il remonte plus loin."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : « Exaltation » place la dernière « compétence » jouée au tour précédent dans votre Main ; son Coût d'Arithmetica –1. Si ce type d'Effet se déclenche plusieurs fois, il est appliqué rétroactivement."
   },
   State_20649_Name = {
     Text = "Remonter le Temps"
   },
   State_20650_Desc = {
-    Text = "<PVPWeaponKeywords:wheel of destiny>: Lorsqu'équipé, <ComaKeywords:fainted> lui-même. Avant \"élever\", dissipez tous les états positifs des ennemis."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : En s'équipant, inflige <ComaKeywords:Inconscient> à soi-même. Dissipe tous les états positifs des ennemis avant « Exaltation »."
   },
   State_20650_Name = {Text = "Delirium"},
   State_20651_Desc = {
@@ -5439,7 +6306,7 @@ Notre camp
     Text = "Gourmandise"
   },
   State_20652_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>:\"Exalter\" inflige [StateArg1] dégâts à tous les ennemis, <DisarmKeywords:Paralysie>."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Après « Exaltation », inflige [StateArg1] Dommages à tous les ennemis, <DisarmKeywords:Paralysie>."
   },
   State_20652_Name = {Text = "Châtiment"},
   State_20653_Desc = {
@@ -5455,7 +6322,7 @@ Notre camp
     Text = "Ordre de la Reine"
   },
   State_20655_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>: \"Frappe\" dégâts augmentés de [StateArg1]%, \"Frappe\" peut cibler n'importe quel ennemi."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : « Attaque » Dommages +[StateArg1] %, « Attaque » peut choisir une cible."
   },
   State_20655_Name = {Text = "Faveur"},
   State_20656_Desc = {
@@ -5481,7 +6348,7 @@ Notre camp
   },
   State_20659_Name = {Text = "Vitalité"},
   State_20660_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>: Après \"exalter\", tous les alliés gagnent un bouclier <Block:[Block:StateArg1]>."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Après « Exaltation », tous les alliés gagnent <Block:[Block:StateArg1]> Bouclier du personnage."
   },
   State_20660_Name = {
     Text = "Barrière du cœur"
@@ -5505,7 +6372,7 @@ Notre camp
     Text = "Chaînes Brisées"
   },
   State_20664_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>:\"Compétence\" s'accorde <ReinforceKeywords:Fortifier>."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : « compétence » applique <ReinforceKeywords:Forteresse> sur soi-même."
   },
   State_20664_Name = {
     Text = "Serment du Chevalier"
@@ -5535,13 +6402,13 @@ Notre camp
     Text = "Décès de Mme Coral"
   },
   State_20669_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Lorsqu'équipé et au début de votre tour, s'il n'y a pas de <PVPProtectiveKeywords:barrière>, gagnez [StateArg1] couches de <PVPProtectiveKeywords:barrière> ; sinon, réduisez le coût en arithmétique de 1 « compétence » en main ayant le coût en arithmétique le plus élevé de 1."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Équipé et au début du tour, si vous n'avez pas de <PVPProtectiveKeywords:Barrière>, obtenez [StateArg1] charges de <PVPProtectiveKeywords:Barrière> ; sinon, le coût de la carte « compétence » la plus chère en main –1."
   },
   State_20669_Name = {
     Text = "Tables de la Loi"
   },
   State_20670_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: \"Frappe\" inflige <PVPSeriousInjuryKeywords:Blessure Sérieuse>, augmentant les dégâts de [StateArg1]%, mais provoquant au lanceur de perdre la moitié des dégâts infligés en tant que vie."
+    Text = "<PVPWeaponKeywords:Cycle of Fate>:«Coup» inflige <PVPSeriousInjuryKeywords:blessure grave>, dégâts augmentés de [StateArg1] %, mais perd la moitié des PV des dégâts infligés"
   },
   State_20670_Name = {
     Text = "Triste Nageoire"
@@ -5568,19 +6435,19 @@ Notre camp
     Text = "État@PeurDuGéant"
   },
   State_20723_Desc = {
-    Text = "Les dégâts de la carte de frappe augmentent de [Layer]. __ \"Pour le développement uniquement\""
+    Text = "Dommages de « Attaque » augmentés de [Layer]"
   },
   State_20723_Name = {
-    Text = "Augmentation de dégâts fixe pour la carte de frappe __ \"Pour développement uniquement\""
+    Text = "Augmentation des Dégâts Fixes des cartes d'Attaque"
   },
   State_20724_Desc = {
-    Text = "Les dégâts de la carte de frappe sont réduits de [Layer]. __ \"Pour le développement uniquement\""
+    Text = "Dommages de « Attaque » réduits de [Layer]"
   },
   State_20724_Name = {
-    Text = "Réduction de dégâts fixe pour la carte de frappe __ \"Pour développement uniquement\""
+    Text = "Réduction des Dégâts Fixes des cartes d'Attaque"
   },
   State_20749_Desc = {
-    Text = "Compte de suivi générique. __ \"Pour développement uniquement\""
+    Text = "Compteur de rétroaction général."
   },
   State_20758_Desc = {
     Text = "Au début du prochain tour, piochez [Layer] cartes"
@@ -5589,13 +6456,13 @@ Notre camp
     Text = "Tirage différé"
   },
   State_20766_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_20802_Desc = {
     Text = "Cette carte ne peut pas être jouée"
   },
   State_20802_Name = {
-    Text = "Ne peut pas être joué __ \"Pour développement uniquement\""
+    Text = "Impossible à jouer"
   },
   State_20803_Desc = {
     Text = "Cette carte réduit son coût d'Arithmetica de -1. Après avoir joué d'autres cartes, celle-ci se transforme en une autre carte de Roue du Destin aléatoire."
@@ -5625,7 +6492,7 @@ Notre camp
     Text = "Octroi de Carte"
   },
   State_20981_Desc = {
-    Text = "\"Le Scarlet\" s'est réveillé, augmentant significativement les dégâts infligés."
+    Text = "«Carmine» est éveillé, les dégâts infligés augmenteront considérablement"
   },
   State_20981_Name = {
     Text = "You You Ha Xi Éveil!"
@@ -5662,7 +6529,7 @@ Notre camp
   },
   State_21307_Name = {Text = "Combo"},
   State_21342_Desc = {
-    Text = "Au début du prochain tour, obtenez [Couche] de soins"
+    Text = "Au début du prochain tour, obtenez [Layer] de soins"
   },
   State_21342_Name = {
     Text = "Soins différés"
@@ -5692,7 +6559,7 @@ Notre camp
     Text = "Purification différée"
   },
   State_21488_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_21492_Desc = {
     Text = "Les dégâts augmentent de 50% en cas de coup critique"
@@ -5738,13 +6605,13 @@ Notre camp
     Text = "Les restes du voyageur"
   },
   State_21671_Name = {
-    Text = "Inflige des dégâts de zone __ \"Pour le Développement Seulement\""
+    Text = "Inflige des dégâts de zone"
   },
-  State_21688_Name = {
-    Text = "Peut être utilisé 1 fois."
+  State_21688_Desc = {
+    Text = ", peut être utilisé 1 fois"
   },
-  State_21689_Name = {
-    Text = "Peut être utilisé 2 fois."
+  State_21689_Desc = {
+    Text = ", peut être utilisé 2 fois"
   },
   State_21720_Desc = {
     Text = "Applique le même effet à l'éveillé derrière la cible. Si aucune entité éveillée ne se trouve derrière la cible, l'effet s'applique uniquement à la cible."
@@ -5778,7 +6645,7 @@ Notre camp
     Text = "<CardKeyWord:Chassé>"
   },
   State_21754_Desc = {
-    Text = "Lors de la mort, annulez tous les STR Temporaires de \"Chasseur de Crâne Déchaîné\" et divisez par deux les couches de son \"Marque de Chasse\"."
+    Text = "Après la mort, dissipe toute la force temporaire du «Chasseur enragé» et réduit de moitié ses niveaux de «Marque de chasse»"
   },
   State_21754_Name = {
     Text = "Bref répit"
@@ -5811,7 +6678,7 @@ Notre camp
     Text = "Appel d'ouverture"
   },
   State_21905_Desc = {
-    Text = "\"L'Attaque\" gagne 2 Arithmetica et défausse 1 carte aléatoire ; \"La Défense\" tire 2 cartes et perd 1 Arithmetica."
+    Text = "«L'attaque» obtient 2 points de calcul, défaussez 1 carte au hasard; «La défense» pioche 2 cartes, perd 1 point de calcul"
   },
   State_21928_Name = {
     Text = "Avertissement"
@@ -5861,7 +6728,7 @@ Notre camp
     Text = "Joueurs en duel mortel"
   },
   State_22239_Name = {
-    Text = "Appliquer deathmatch joueur __ \"Pour le développement uniquement\""
+    Text = "Activer le duel mortel entre joueurs"
   },
   State_22249_Desc = {
     Text = "Au début du prochain tour, piochez [Layer] cartes en moins"
@@ -5873,7 +6740,7 @@ Notre camp
     Text = "Cette « Attaque » ne peut pas être jouée"
   },
   State_22300_Name = {
-    Text = "La carte de frappe est désactivée et ne peut pas être jouée __ \"Pour développement uniquement\""
+    Text = "Désarmement empêche de jouer les cartes d'Attaque"
   },
   State_22303_Desc = {
     Text = "Chaque fois que vous subissez des dégâts, ajoutez une couche « ralentissement » aléatoire à une carte de votre main ; après avoir brisé le bouclier, supprimez l'état « bouclier de givre »"
@@ -5944,7 +6811,7 @@ Notre camp
     Text = "Non Réveillé"
   },
   State_23406_Desc = {
-    Text = "\"Le Demeurant de l'Abysse\" gagne [StateArg1] couches de Comptoir à la fin de chaque tour."
+    Text = "«Abysseur» obtient [StateArg1] couche de contre-attaque à la fin de chaque tour"
   },
   State_23406_Name = {
     Text = "Éveil de Kékes !"
@@ -5976,10 +6843,10 @@ Notre camp
   State_23520_Name = {
     Text = "Intention 2c"
   },
-  State_23521_Name = {
+  State_23521_Desc = {
     Text = "Lors de la défausse, consommez, déduisez [StateArg1] Aliemus de tous les Corps éveillés, et mélangez 5 cartes « Symptôme » dans la Pioche"
   },
-  State_23522_Name = {
+  State_23522_Desc = {
     Text = "Défaussez pour consommer, retirez [StateArg1] Aliemus de tous les Corps éveillés"
   },
   State_23524_Name = {
@@ -6082,7 +6949,7 @@ Notre camp
     Text = "Non Réveillé"
   },
   State_23771_Desc = {
-    Text = "\"Le Magicien\" s'est éveillé. Méfiez-vous des leurres créés par son \"Fantasme\". Pour chaque carte jouée par l'adversaire après l'éveil, Casiah gagne 1 couche de \"Fantasme\"."
+    Text = "«Magicien»est déjà réveillée, attention à elle qui utilise « Fantasme » pour créer des clones. Une fois éveillée, pour chaque carte jouée par l'adversaire, Casiah gagne 1 couche de « Fantasme »"
   },
   State_23771_Name = {
     Text = "Cassia Éveil!"
@@ -6101,7 +6968,7 @@ Notre camp
     Text = "État @réveilleur Casiah @objets à distance @piger réduit"
   },
   State_23788_Desc = {
-    Text = "Au début du tour 3, ajoutez 1 carte \"Échos du Passé—Défaussez toutes les cartes, réinitialisez la Vie et le Bouclier actuels à l'état de la fin du tour précédent. Conservez, Épuisez.\" à votre main."
+    Text = "Au début du 3e tour, ajoutez 1 carte «Écho du passé—Défaussez toutes les cartes en main, la vie et le bouclier actuels reviennent à l'état de la fin du tour précédent. Conservez, consommez.» à votre main"
   },
   State_23791_Name = {
     Text = "Message d'ouverture"
@@ -6121,7 +6988,7 @@ Notre camp
   },
   State_23828_Name = {Text = "triomphal"},
   State_23871_Desc = {
-    Text = "Augmenter les hp max n'augmente pas simultanément les hp actuels ; diminuer les hp max supprimera les hp actuels excédentaires, avec un maximum de hp de 1, sans réinitialisation après la mort."
+    Text = "L'augmentation des PV Max ne restaure pas les PV actuels. La diminution des PV Max supprime les PV actuels excédentaires. Vos PV Max ajustés ont un minimum de 1 et ne se réinitialisent pas à la mort."
   },
   State_23871_Name = {
     Text = "<MaxHPColour: Santé max>"
@@ -6145,7 +7012,7 @@ Notre camp
     Text = "Fête lointaine de l'accessoire"
   },
   State_2395_WeaponDesc = {
-    Text = "\"La Défense\" augmente le bouclier de 30 %. Si le personnage équipé a plus de 15 % de chute de sigil noir, \"La Défense\" accorde un bouclier supplémentaire de 30 %."
+    Text = "«Défense» contribue à une augmentation de 30% du bouclier. Si le sigil noir de l'équipement tombe en dessous de 15%, «Défense» augmente le bouclier de 30% supplémentaires"
   },
   State_2396_Desc = {
     Text = "Dégâts critiques augmentés de 20%. Les dégâts infligés aux ennemis avec bouclier sont toujours critiques"
@@ -6197,7 +7064,7 @@ Notre camp
     Text = "Changer temporairement la puissance de calcul de la carte"
   },
   State_2406_Desc = {
-    Text = "Lorsque tu épuises tes 1 dernier point de puissance arithmétique, tu obtiens 2 points de puissance. Peut être déclenché 2 fois par tour au maximum"
+    Text = "Lorsque vous dépensez le dernier point d'Arithmetica, gagnez 2 Arithmetica. Déclenchable 2 fois par tour au maximum."
   },
   State_2407_Name = {
     Text = "Valeur observée"
@@ -6206,13 +7073,13 @@ Notre camp
     Text = "Sifflet de matelot"
   },
   State_2409_Desc = {
-    Text = "Ce tour, chaque carte [Attaque] jouée réduit la consommation d'Arithmetica de 1."
+    Text = "Ce tour, chaque carte de [frappe] jouée réduit la consommation de calcul de 1"
   },
   State_2409_Name = {
     Text = "Lame Rebelle"
   },
   State_2409_WeaponDesc = {
-    Text = "Ce tour, chaque carte [Attaque] jouée réduit la consommation d'Arithmetica de 1."
+    Text = "Ce tour, chaque carte de [frappe] jouée réduit la consommation de calcul de 1"
   },
   State_2410_Desc = {
     Text = "Incapable d'agir pendant 1 tour. Les ennemis pétrifiés ne peuvent pas être à nouveau soumis à l'effet de pétrification"
@@ -6241,29 +7108,6 @@ Notre camp
   State_2412_WeaponDesc = {
     Text = "Dégâts doublés au prochain tour"
   },
-  State_2413_Desc = {
-    Text = "La folie obtenue par les coups et la défense réduite de [Layer] %"
-  },
-  State_2413_Name = {Text = "Vide"},
-  State_2413_WeaponDesc = {
-    Text = "La folie obtenue par les coups et la défense [StateArg1] %"
-  },
-  State_2415_Desc = {
-    Text = "Si tu as subi des dégâts au tour précédent, gagne 1 tour d'immunité au début du tour"
-  },
-  State_2415_Name = {Text = "Adaptation"},
-  State_2415_WeaponDesc = {
-    Text = "Si tu as subi des dégâts au tour précédent, gagne 1 tour d'immunité au début du tour"
-  },
-  State_2416_Desc = {
-    Text = "Les monstres qu'il invoque ont des PV et des dégâts doublés"
-  },
-  State_2416_Name = {
-    Text = "\"Monde de sculptures de cire\""
-  },
-  State_2416_WeaponDesc = {
-    Text = "Les monstres qu'il invoque ont des PV et des dégâts doublés"
-  },
   State_24174_Desc = {
     Text = "Cette entité éveillée ne peut plus voir sa vie descendre en dessous de 1 à cause des dégâts"
   },
@@ -6283,13 +7127,13 @@ Notre camp
     Text = "Miroir blanc des créations"
   },
   State_2420_Desc = {
-    Text = "Ce tour, chaque carte [Défense] jouée réduit la consommation d'Arithmetica de 1."
+    Text = "Ce tour, chaque carte de [défense] jouée réduit la consommation de calcul de 1"
   },
   State_2420_Name = {
     Text = "Cœur acéré"
   },
   State_2420_WeaponDesc = {
-    Text = "Ce tour, chaque carte [Défense] jouée réduit la consommation d'Arithmetica de 1."
+    Text = "Ce tour, chaque carte de [défense] jouée réduit la consommation de calcul de 1"
   },
   State_24210_Desc = {
     Text = "Ce tour-ci, les tentacules du Roi-Dieu attaquent tous les ennemis"
@@ -6303,7 +7147,7 @@ Notre camp
   State_24211_Name = {
     Text = "Pays divin : Membre de poignet"
   },
-  State_24213_Name = {
+  State_24213_Desc = {
     Text = "Si cette carte se trouve dans la main, gagnez 150 points de s-énergie à la fin du tour"
   },
   State_24214_Desc = {
@@ -6318,10 +7162,10 @@ Notre camp
   State_24215_Name = {
     Text = "Pays divin : Membre de poignet"
   },
-  State_24217_Name = {
+  State_24217_Desc = {
     Text = "Éliminer les états de <VulnerabilityIconKeywords:vulnérable>, <WeaknessIconKeywords:faiblesse>, et <FragileIconKeywords:fragile>"
   },
-  State_24220_Name = {
+  State_24220_Desc = {
     Text = "Obtenir [DescArg1] points de bouclier"
   },
   State_24222_Desc = {
@@ -6349,7 +7193,7 @@ Notre camp
     Text = "Pays divin : Membre de poignet"
   },
   State_24227_Desc = {
-    Text = "·À la fin du tour, inflige [DescArg2] points de dégâts aux ennemis de la première ligne, si un ennemi est tué, augmente les dégâts de [DescArg3], max 5 fois (actuellement [DescArg5] fois).\n·Après que le Gardien utilise un Décret Clé, les attaques de ce tour ciblent tous les ennemis, et en combat de chef, les dégâts causés par « Pays divin : Membre de poignet » augmentent également de [DescArg4]."
+    Text = "\nÀ la fin du tour, inflige [DescArg2] DGT aux ennemis du premier rang. Si un ennemi est tué, les DGT +[DescArg3], jusqu'à 5 fois (actuellement [DescArg5] <plural value=\"[DescArg5]\" singular=\"fois\" plural=\"fois\">).\nAprès que le Gardien du secret a utilisé le Décret Clé, la cible de l'attaque pour ce tour devient tous les ennemis. S'il s'agit d'un Combat de Chef, les DGT infligés par « Pays divin : Membre de poignet » augmentent également de [DescArg4]."
   },
   State_24227_Name = {
     Text = "Pays divin : Membre de poignet"
@@ -6408,17 +7252,8 @@ Notre camp
   State_2429_WeaponDesc = {
     Text = "Tous les dégâts infligés sont réduits de [Layer] %"
   },
-  State_2430_Desc = {
-    Text = "Au début du combat, tous les alliés gagnent 3 couches de [Wax Armor]. À la fin du tour, cela inflige [Arg1] couches de Saignement à notre équipe."
-  },
-  State_2430_Name = {
-    Text = "« Monsieur Cire »"
-  },
-  State_2430_WeaponDesc = {
-    Text = "Au début du combat, tous les alliés gagnent 3 couches de [Wax Armor]. À la fin du tour, cela inflige [Arg1] couches de Saignement à notre équipe."
-  },
   State_2431_Desc = {
-    Text = "Équipe unique : Le bouclier et la régénération de vie infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg1]%> de sa Constitution. Les contre-attaques infligées par le porteur augmentent de <WeaponEffect_Num:[StateArg3]%. En jouant « Défense », le porteur obtient également une contre-attaque équivalente à <WeaponEffect_Num:[StateArg4]%> de sa Défense. Après le début du combat, gagne une Force équivalente à <WeaponEffect_Num:[StateArg2]%> de sa Constitution. Si le royaume actuel est « Aequor », des Dégâts des tentacules équivalents sont également obtenus."
+    Text = "Équipe unique : Le bouclier et la régénération de vie infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg1]%> de sa Constitution. Les <RetaliateIconKeywords:contre-attaques> infligées par le porteur augmentent de <WeaponEffect_Num:[StateArg3]%>. En jouant « Défense », le porteur obtient également une contre-attaque équivalente à <WeaponEffect_Num:[StateArg4]%> de sa Défense. Après le début du combat, gagne une <PowerIconKeywords:Force> équivalente à <WeaponEffect_Num:[StateArg2]%> de sa Constitution. Si le royaume actuel est « Aequor », des Dégâts des tentacules équivalents sont également obtenus."
   },
   State_2431_WeaponDesc = {
     Text = "Le bouclier et les soins de l'équipé augmentent de <WeaponEffect_Num:[DescArg1]> points, la contre-attaque de l'équipé augmente de <WeaponEffect_Num:[StateArg3] %>, et en jouant « Défense », gagne également <WeaponEffect_Num:[Counterattack:DescArg3]> niveaux de <RetaliateIconKeywords:contre-attaque>. Au début du combat, obtenez <WeaponEffect_Num:[Power:DescArg2]> points de <PowerIconKeywords:force>. Si le royaume actuel est « Aequor », obtenez également des dégâts de tentacule équivalents."
@@ -6469,26 +7304,26 @@ Notre camp
   State_2438_WeaponDesc = {
     Text = "État@Création: Compteur de la machine à différence argentée"
   },
-  State_2440_Name = {
+  State_2440_Desc = {
     Text = "Pioche 1 carte"
   },
-  State_2441_Name = {
+  State_2441_Desc = {
     Text = "Gagnez 1 point d'arthmetica"
   },
-  State_2442_Name = {
+  State_2442_Desc = {
     Text = "Applique 1 couche <VulnerabilityIconKeywords:vulnérable> à tous les ennemis"
   },
-  State_2443_Name = {
+  State_2443_Desc = {
     Text = "Inflige 1 couche de <WeaknessIconKeywords:Faiblesse> à tous les ennemis"
   },
-  State_2444_Name = {
+  State_2444_Desc = {
     Text = "Obtenez <Energy:[DescArg1]> points de folie"
   },
-  State_2445_Name = {
+  State_2445_Desc = {
     Text = "Les autres éveillés gagnent <Energy:[DescArg1]> points de folie"
   },
-  State_2446_Name = {
-    Text = "Ajoutez 1 <DerivativeCardKeywords_4:\"Inspiration\"> à votre pile de pioche."
+  State_2446_Desc = {
+    Text = "Ajoutez 1 carte <DerivativeCardKeywords_4:«inspiration»> à la pile de tirages"
   },
   State_2447_Desc = {
     Text = "Équipe Unique : Le taux critique et les dégâts critiques des cartes d'instruction du porteur, ainsi que le bouclier, la régénération de PV, la fureur et la force qu'elles infligent, augmentent de <WeaponEffect_Num:[StateArg1] %>. Si le royaume actuel est « Ultra », après avoir lâché « Annihilation », obtenez <WeaponEffect_Num:[StateArg2]> points de fragment de clé. Après être entré dans le Tour Ultra, le prochain décret clé libéré ce tour-ci sera effectué 2 fois."
@@ -6502,21 +7337,8 @@ Notre camp
   State_2448_Name = {
     Text = "<CardKeyWord:Conserver>"
   },
-  State_2449_Desc = {
-    Text = "Après avoir subi des dégâts réels, gagnez un bouclier de [Layer]"
-  },
-  State_2449_Name = {Text = "tampon"},
-  State_2449_WeaponDesc = {
-    Text = "Après avoir subi des dégâts réels, gagnez un bouclier de [Layer]"
-  },
   State_2450_Desc = {
-    Text = "\"Frappe\" garantit un coup critique. Les dégâts critiques sont augmentés de 50%."
-  },
-  State_2451_Desc = {
-    Text = "À la fin du tour, les autres alliés gagnent [Layer] points de force"
-  },
-  State_2451_Name = {
-    Text = "« Feu de l'Aube »"
+    Text = "«'Coup' est toujours critique. Les dégâts critiques augmentent de 50%.»"
   },
   State_2452_Desc = {
     Text = "Après avoir joué, gagnez [StateArg1] points de force"
@@ -6566,7 +7388,7 @@ Notre camp
   State_2456_Name = {
     Text = "État@danseur de flamme bleue illuminer 15"
   },
-  State_2457_Name = {
+  State_2457_Desc = {
     Text = "Pioche 1 carte"
   },
   State_24584_Name = {
@@ -6588,7 +7410,7 @@ Notre camp
   },
   State_24596_Name = {Text = "ténèbres"},
   State_2460_Desc = {
-    Text = "Équipe unique : Les dégâts de base infligés par l'équipementeur, ainsi que <IntoxicationIconKeywords:poison> et <RetaliateIconKeywords:contre-attaque> augmentent de <WeaponEffect_Num:[StateArg1]%>, et le taux critique et les dégâts critiques augmentent de <WeaponEffect_Num:[StateArg2]%"
+    Text = "Équipe unique : Les dégâts de base infligés par l'équipementeur, ainsi que <IntoxicationIconKeywords:poison> et <RetaliateIconKeywords:contre-attaque> augmentent de <WeaponEffect_Num:[StateArg1]%>, et le taux critique et les dégâts critiques augmentent de <WeaponEffect_Num:[StateArg2]%>"
   },
   State_2460_WeaponDesc = {
     Text = "L'attaquant augmente les dégâts de base causés de <WeaponEffect_Num:[StateArg1]%>, le <IntoxicationIconKeywords:poison> et le <RetaliateIconKeywords:comptoir> augmentent de <WeaponEffect_Num:[StateArg2]%>"
@@ -6616,7 +7438,7 @@ Notre camp
     Text = "Puissance de calcul de carte augmentée"
   },
   State_24654_Desc = {
-    Text = "Après que Daffodil ait tué un ennemi de quelque manière que ce soit, le taux de coup critique de l'équipe augmente définitivement de 5 % pour ce niveau, s'empilant jusqu'à 5 fois. (Actuellement empilé [DescArg1] fois)"
+    Text = "Daffodil augmente de manière permanente le Taux Critique de l'équipe de 5 % chaque fois qu'elle élimine un ennemi, avec un maximum de 5 empilements lors de cette exploration. (Empilement actuel : [DescArg1])"
   },
   State_24654_Name = {
     Text = "Brouillard avide"
@@ -6625,7 +7447,7 @@ Notre camp
     Text = "Jusqu'au début du prochain tour, pour chaque instance de dégâts reçus, la Tentacule contre-attaque l'attaquant une fois. Dommage temporaire des tentacules +[Layer]."
   },
   State_2466_Name = {
-    Text = "[Discarded] Sang de l'hérésie"
+    Text = "Sang hérétique"
   },
   State_24678_Name = {
     Text = "État@clone de N@changement d'état murmure2"
@@ -6691,20 +7513,13 @@ Notre camp
     Text = "Lors de la collecte, perdre de manière permanente [Arg1] points de vigilance, les dégâts d'attaque infligés profitent d'un bonus de pouvoir multiplié par 1"
   },
   State_24719_Desc = {
-    Text = "\"@2\"est apparu dans sa forme libérée, avec une Vie triplée."
+    Text = "«@2» est apparue sous sa forme libérée, sa vie est triplée"
   },
   State_24719_Name = {
     Text = "Résurrection du destin"
   },
   State_24719_WeaponDesc = {
     Text = "Au début du prochain tour, obtenez un bouclier équivalent à la vie perdue au tour précédent"
-  },
-  State_2471_Desc = {
-    Text = "Au début du tour, notre équipe perd 1 alerte"
-  },
-  State_2471_Name = {Text = "Corrosion"},
-  State_2471_WeaponDesc = {
-    Text = "Au début du tour, notre équipe perd 1 alerte"
   },
   State_24720_Desc = {
     Text = "La puissance de l'entité inconnue reste enfouie sous la piscine noire, sur le point d'être vaincue, elle va ressusciter complètement et commencer à combattre sous la forme d'une libération"
@@ -6755,7 +7570,7 @@ Notre camp
     Text = "Augmente l'attaque de [Layer]%"
   },
   State_2475_Desc = {
-    Text = "Équipe unique : Les dégâts actifs infligés par le porteur sont augmentés de <WeaponEffect_Num:[StateArg3]%.> Après avoir joué ou défaussé 1 carte de commandement du porteur, infligez <WeaponEffect_Num:[StateArg1]%> de l'ATK du porteur en tant que <IntoxicationIconKeywords:Poison> à un ennemi aléatoire. Après la fin du tour ultra, il y a une chance de <WeaponEffect_Num:[StateArg2]%> de déclencher 100% de poison pour tous les ennemis."
+    Text = "Équipe Unique : Les Dégâts Directs infligés par le porteur augmentent d'un montant équivalent à l'Attaque du porteur ×<WeaponEffect_Num:[StateArg3]%>. Après avoir joué ou défaussé 1 Carte d'instruction du porteur, infligez des Dommages équivalents à l'Attaque du porteur ×<WeaponEffect_Num:[StateArg1]%> en <IntoxicationIconKeywords:Poison> à un ennemi aléatoire une fois. À la fin du Tour Ultra, il y a <WeaponEffect_Num:[StateArg2]%> de chances de déclencher 100% de Poison sur tous les ennemis."
   },
   State_2475_WeaponDesc = {
     Text = "Les Dégâts Directs du porteur +<WeaponEffect_Num:[DescArg2]> points. Après avoir joué ou défaussé 1 Carte d'instruction du porteur, infligez <WeaponEffect_Num:[DescArg1]> charges de <IntoxicationIconKeywords:Poison> à un ennemi aléatoire. À la fin du Tour Ultra, il y a <WeaponEffect_Num:[StateArg2]>% de chances de déclencher [DescArg3]% de Poison sur tous les ennemis."
@@ -6797,11 +7612,11 @@ Notre camp
     Text = "État@PrologueRéinitialisationDeck0_2_3_1"
   },
   State_2482_Desc = {
-    Text = "Vie < 50 %, convoque un \"Triangle de corrosion\" avec la même vie"
+    Text = "PV inférieurs à 50 % : invoque 1 Triangle de fusion avec des PV équivalents"
   },
   State_2482_Name = {Text = "Invocation"},
   State_2482_WeaponDesc = {
-    Text = "Vie < 50 %, convoque un \"Triangle de corrosion\" avec la même vie"
+    Text = "PV inférieurs à 50 % : invoque 1 Triangle de fusion avec des PV équivalents"
   },
   State_2486_Desc = {
     Text = "Au début du tour, pour chaque ennemi, gagne 1 arithmetica. Lorsque tu tues un ennemi par des dégâts actifs, inflige des dégâts de saignement égaux aux dégâts excédentaires à d'autres ennem"
@@ -6813,7 +7628,7 @@ Notre camp
     Text = "Clone Illusoire"
   },
   State_2488_Desc = {
-    Text = "Lorsque vous jouez une carte de buff, une carte de symptôme ou une carte d'état, l'éveillé avec le moins d'Aliemus gagne 10 Aliemus."
+    Text = "Chaque fois que vous jouez une carte de Buff, une Carte de symptômes, ou une Carte d'état, le Corps éveillé avec le moins d'Aliemus gagne 10 Aliemus."
   },
   State_2489_Desc = {
     Text = "Augmente le taux critique de 10 %. Après le premier coup critique de chaque tour, le taux critique augmente de 20 %, et après avoir infligé le 3ème coup critique de chaque tour, les dégâts critiques augmentent de 50 %"
@@ -6827,15 +7642,6 @@ Notre camp
   },
   State_2491_Name = {
     Text = "Durcissement temporaire"
-  },
-  State_2492_Desc = {
-    Text = "Immunisé aux premiers dégâts actifs chaque tour"
-  },
-  State_2492_Name = {
-    Text = "Déterminé"
-  },
-  State_2492_WeaponDesc = {
-    Text = "Immunisé aux premiers dégâts actifs chaque tour"
   },
   State_2493_Desc = {
     Text = "Réduisez les dégâts actifs de [Layer] points"
@@ -6870,7 +7676,7 @@ Notre camp
   },
   State_2496_Name = {Text = "Sang Béni"},
   State_24976_Desc = {
-    Text = "\"La Demoiselle Croissant\" s'est réveillée. Prenez garde aux dommages causés par ses plats spéciaux !"
+    Text = "«La Servante de la Lune Concave» s'est déjà éveillée, fais attention aux dangers des plats spécialement conçus !"
   },
   State_24976_Name = {
     Text = "Galen Éveil!"
@@ -6902,16 +7708,12 @@ Notre camp
   State_2499_Name = {
     Text = "Malédiction de stagnation"
   },
-  State_2500_Desc = {
-    Text = "Chaque fois que vous infligez des dégâts réels, ajoutez poison"
-  },
-  State_2500_Name = {Text = "Toxine"},
   State_2501_Desc = {
-    Text = "Équipe Unique : La limite de vie de l'équipe augmente de 10%. Les soins et le bouclier infligés par l'équipé augmentent de <WeaponEffect_Num:[StateArg3]%. Après avoir joué l'« Attaque » de l'équipé, restaurez <WeaponEffect_Num:[StateArg1]%> de la vie perdue. Après avoir joué la « Défense » de l'équipé, obtenez un bouclier égal à <WeaponEffect_Num:[StateArg2]%> de la vie actuelle. Cet effet peut se déclencher jusqu'à 1 fois par tour pour chaque action."
+    Text = "Équipe Unique : La limite de vie de l'équipe augmente de 10%. Les soins et le bouclier infligés par l'équipé augmentent de <WeaponEffect_Num:[StateArg3]%>. Après avoir joué l'« Attaque » de l'équipé, restaurez <WeaponEffect_Num:[StateArg1]%> de la vie perdue. Après avoir joué la « Défense » de l'équipé, obtenez un bouclier égal à <WeaponEffect_Num:[StateArg2]%> de la vie actuelle. Cet effet peut se déclencher jusqu'à 1 fois par tour pour chaque action."
   },
   State_2501_Name = {Text = "Âme née"},
   State_2501_WeaponDesc = {
-    Text = "La limite de vie de l'équipe augmente de 10%. Les soins et le bouclier infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg3]%. Après avoir joué l'« Attaque » du porteur, récupérez [StateArg1]% (<WeaponEffect_Num:[Heal:DescArg1]>) de vie perdue. Après avoir joué la « Défense » du porteur, obtenez un bouclier de [StateArg1]% (<WeaponEffect_Num:[Block:DescArg2]>) de la vie actuelle. Cet effet peut se déclencher au maximum 1 fois par tour."
+    Text = "La limite de vie de l'équipe augmente de 10%. Les soins et le bouclier infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg3]%>. Après avoir joué l'« Attaque » du porteur, récupérez [StateArg1]% (<WeaponEffect_Num:[Heal:DescArg1]>) de vie perdue. Après avoir joué la « Défense » du porteur, obtenez un bouclier de [StateArg1]% (<WeaponEffect_Num:[Block:DescArg2]>) de la vie actuelle. Cet effet peut se déclencher au maximum 1 fois par tour."
   },
   State_2502_Desc = {
     Text = "Tous les Dégâts Directs et Dégâts des tentacules infligés -50%."
@@ -6926,10 +7728,10 @@ Notre camp
     Text = "Équipe Unique : Les dégâts de base infligés par les cartes du porteur augmentent de <WeaponEffect_Num:[StateArg1]%>. Au début du tour, il y a <WeaponEffect_Num:[StateArg2]%> de chances de générer une carte aléatoire du porteur dans la main, avec une consommation supplémentaire. Si le royaume actuel est «Chair», l'utilisation de «Embryon» sur le porteur augmente le taux critique des dégâts causés par la prochaine carte d'attaque du porteur de <WeaponEffect_Num:+[StateArg3]%> ce tour."
   },
   State_2503_WeaponDesc = {
-    Text = "Les dégâts de base infligés par les cartes du porteur augmentent de <WeaponEffect_Num:[StateArg1]%. Au début du tour, il y a <WeaponEffect_Num:[StateArg2]%> de chance de générer une carte aléatoire du porteur dans la main, avec une consommation supplémentaire. Si le royaume actuel est «Chair», lorsque le porteur utilise «Embryon», cela augmente le taux critique de la prochaine carte d'attaque infligée par le porteur ce tour de <WeaponEffect_Num:+[StateArg3]%>."
+    Text = "Les dégâts de base infligés par les cartes du porteur augmentent de <WeaponEffect_Num:[StateArg1]%>. Au début du tour, il y a <WeaponEffect_Num:[StateArg2]%> de chance de générer une carte aléatoire du porteur dans la main, avec une consommation supplémentaire. Si le royaume actuel est «Chair», lorsque le porteur utilise «Embryon», cela augmente le taux critique de la prochaine carte d'attaque infligée par le porteur ce tour de <WeaponEffect_Num:+[StateArg3]%>."
   },
   State_2504_Desc = {
-    Text = "\"L'Attaque\" gagne 2 Arithmetica et défausse 1 carte aléatoire ; \"La Défense\" tire 2 cartes et perd 1 Arithmetica."
+    Text = "«L'attaque» obtient 2 points de calcul, défaussez 1 carte au hasard; «La défense» pioche 2 cartes, perd 1 point de calcul"
   },
   State_25056_Desc = {
     Text = "Chaque fois que vous consommez de l'arithmetica, donniez à Karen [Layer] points de pouvoir temporaire"
@@ -7136,13 +7938,13 @@ Notre camp
     Text = "Lorsque la lame illusoire applique un bouclier, elle obtient [StateArg2] points d'alerte temporaire"
   },
   State_2537_Name = {
-    Text = "Perspicacité du champ de bataille"
+    Text = "Connaissance du champ de bataille"
   },
   State_2537_WeaponDesc = {
     Text = "Lorsque la lame illusoire applique un bouclier, elle obtient [StateArg2] points d'alerte temporaire"
   },
   State_2538_Desc = {
-    Text = "Après avoir joué, obtenez [StateArg1] <RetaliateIconKeywords:Contre-attaque>, puis infligez des dégâts réels à tous les ennemis égaux à [StateArg2]% de votre <RetaliateIconKeywords:Contre-attaque>"
+    Text = "Après avoir joué, obtenez [StateArg1] Contre-attaque, puis infligez des <FixedDamage:dégâts réels> à tous les ennemis égaux à [StateArg2]% de votre Contre-attaque"
   },
   State_2538_Name = {
     Text = "<Rune_9_High:haut pique>"
@@ -7231,7 +8033,7 @@ Notre camp
     Text = "Réduisez les dégâts infligés par les attaques et les tentacules"
   },
   State_2549_Name = {
-    Text = "<ExhaustionIconKeywords: force réduite>"
+    Text = "<ExhaustionIconKeywords: Force réduite>"
   },
   State_2549_WeaponDesc = {
     Text = "Chaque niveau d'épuisement réduit les dégâts et dégâts de tentacule de 1 point"
@@ -7339,21 +8141,6 @@ Notre camp
   State_2565_WeaponDesc = {
     Text = "Lorsque l'équipementeur cause des dégâts, il obtient 20 points de s-énergie, si des dégâts critiques sont infligés, il obtient plutôt 50 points de s-énergie, déclenche maximum 3 fois par tour"
   },
-  State_2566_Desc = {
-    Text = "Après avoir reçu 3 attaques en un tour, gagne 1 stack de Folie Temporaire."
-  },
-  State_2566_Name = {
-    Text = "« Douleur douce »"
-  },
-  State_2567_Desc = {
-    Text = "A subi [Layer] Dommages ; après avoir atteint 3 fois, «Douce Malveillance» gagne 1 stack de folie pour ce tour."
-  },
-  State_2567_Name = {
-    Text = "Nombre de « Douleur Douce »"
-  },
-  State_2567_WeaponDesc = {
-    Text = "A subi [Layer] fois des dégâts, après 3 fois, \"Démon Doux\" obtient 1 niveau de folie pour ce tour"
-  },
   State_2569_Desc = {
     Text = "L'effet de bonus de recommandation de domaine est augmenté de 50 %, et votre maîtrise des domaines est augmentée de 100 au début du niveau"
   },
@@ -7376,19 +8163,10 @@ Notre camp
     Text = "Pour chaque réveilleur professionnel de type [chaos] dans l'équipe, la santé max (incomplète), la défense et l'attaque de toute l'équipe augmentent de 50%"
   },
   State_2572_Desc = {
-    Text = "Après avoir joué, <EmbryoFusionIconKeywords:Fusion d'Embryon> +[StateArg1]."
+    Text = "Après avoir joué, Fusion d'Embryon +[StateArg1]."
   },
   State_2572_Name = {
     Text = "<Rune_12:Sanguinaire>"
-  },
-  State_2573_Desc = {
-    Text = "Gagnez 5 couches de [Fuse]. Diminue de 1 lors de la joue d'une carte. Lorsque cela atteint 0, autodétruisez-vous, infligeant des dégâts d'Attaque * 2,5."
-  },
-  State_2573_Name = {
-    Text = "Grenade explosive"
-  },
-  State_2573_WeaponDesc = {
-    Text = "Gagnez 5 couches de [Fuse]. Diminue de 1 lors de la joue d'une carte. Lorsque cela atteint 0, autodétruisez-vous, infligeant des dégâts d'Attaque * 2,5."
   },
   State_2574_Desc = {
     Text = "Dégâts critiques +50 %. Si aucune attaque n'a été effectuée lors d'un tour, un coup critique est garanti au tour suivant."
@@ -7409,7 +8187,7 @@ Notre camp
     Text = "Augmente le nombre d'instances de Dégâts Directs infligés de [Layer] ce tour."
   },
   State_2579_Name = {
-    Text = "Folie Temporaire"
+    Text = "<MadnessColour:Folie Temporaire>"
   },
   State_2580_Desc = {
     Text = "Chaque fois qu'une carte de la sorcière chasseresse entre ou sort de l'espace ultra, gagnez 1 point d'arithmetica"
@@ -7430,13 +8208,13 @@ Notre camp
     Text = "État@Folie du canon laser prototype"
   },
   State_2583_Desc = {
-    Text = "Chaque fois que vous subissez des dégâts actifs, augmentez d'un niveau le compteur de votre équipe"
+    Text = "Ajoute une charge à l'équipe chaque fois que des Dégâts Directs sont subis"
   },
   State_2583_Name = {
     Text = "État @venger géante dégât de décapitation compte"
   },
   State_2583_WeaponDesc = {
-    Text = "Chaque fois que vous subissez des dégâts actifs, augmentez d'un niveau le compteur de votre équipe"
+    Text = "Ajoute une charge à l'équipe chaque fois que des Dégâts Directs sont subis"
   },
   State_2584_Desc = {
     Text = "Chaque fois que le deck est réinitialisé, obtenir [Arg1] force"
@@ -7449,15 +8227,6 @@ Notre camp
   },
   State_2586_WeaponDesc = {
     Text = "Tous les boucliers obtenus sont réduits de 25%"
-  },
-  State_2587_Desc = {
-    Text = "Les blessures doublent les dégâts. Chaque fois que des dégâts réels sont infligés, on obtient [Layer] points de bouclier"
-  },
-  State_2587_Name = {
-    Text = "« Dent de l'Avaleur Céleste »"
-  },
-  State_2587_WeaponDesc = {
-    Text = "Les blessures doublent les dégâts. Chaque fois que des dégâts réels sont infligés, on obtient [Layer] points de bouclier"
   },
   State_2588_Desc = {
     Text = "Subissez [Layer] <FixedDamage:DGT Purs> et retirez cet état à la fin du tour. Lors de la restauration de PV, retirez un nombre de charges de Saignement égal au double des PV restaurés."
@@ -7492,15 +8261,6 @@ Notre camp
   State_2593_Name = {
     Text = "État@Chant du sang et du sable écarlate"
   },
-  State_2594_Desc = {
-    Text = "Obtenez un bouclier après avoir infligé des dégâts réels"
-  },
-  State_2594_Name = {
-    Text = "« Dent de l'Avaleur Céleste »"
-  },
-  State_2594_WeaponDesc = {
-    Text = "Obtenez un bouclier après avoir infligé des dégâts réels"
-  },
   State_2595_Desc = {
     Text = "Chaque fois qu'un dommage est infligé, obtenez [StateArg2] points de force temporaire"
   },
@@ -7522,13 +8282,6 @@ Notre camp
   State_2600_Name = {
     Text = "Pendule Temporel « Analyse »"
   },
-  State_2601_Desc = {
-    Text = "Les tours paires, les dégâts subis sont réduits de 50 %, les dégâts infligés augmentent de 33 %"
-  },
-  State_2601_Name = {Text = "Capricieux"},
-  State_2601_WeaponDesc = {
-    Text = "Les tours paires, les dégâts subis sont réduits de 50 %, les dégâts infligés augmentent de 33 %"
-  },
   State_2602_Desc = {
     Text = "Tu es ciblé ! Après activation, le Fanatique Éternel gagne [StateArg1] points de force temporaire, retire la marque de plongée de cette commande"
   },
@@ -7539,7 +8292,7 @@ Notre camp
     Text = "Après avoir joué la carte, l'élite du plongeur obtient [StateArg1] points de force temporaire"
   },
   State_2603_Desc = {
-    Text = "Si \"Embryon\" est dans ta main, épuise tous les \"Embryons\". Chaque \"Embryon\" déclenche l'effet suivant une fois."
+    Text = "Si vous avez une «Embryon» en main, consommez-les toutes, chaque «Embryon» déclenche l'effet suivant une fois"
   },
   State_2603_Name = {
     Text = "<UnlimitedDevouredIconKeywords:Dévoration infinie>"
@@ -7651,7 +8404,7 @@ Notre camp
   State_2626_Desc = {
     Text = "Limite de tentacules -1. À la fin du tour, tous les tentacules attaquent une fois de plus"
   },
-  State_2627_Name = {
+  State_2627_Desc = {
     Text = "Obtenez [StateArg1] points d'énergie de clé"
   },
   State_2627_WeaponDesc = {
@@ -7825,12 +8578,6 @@ Notre camp
     Text = "Fuyez dès le début du prochain tour！！！！"
   },
   State_2656_Name = {Text = "Fuir"},
-  State_2660_Desc = {
-    Text = "Au début du combat, obtenez du pouvoir, mais les dégâts reçus augmentent de 5 à chaque fois"
-  },
-  State_2660_Name = {
-    Text = "Dos à l'eau"
-  },
   State_2661_Desc = {
     Text = "Au début du combat, tous les ennemis perdent [Arg1] points de pouvoir"
   },
@@ -7885,13 +8632,6 @@ Notre camp
   State_2671_Name = {
     Text = "Non Réveillé"
   },
-  State_2672_Desc = {
-    Text = "Au début de chaque tour, appliquez des couches de \"Contrainte\" à votre équipe"
-  },
-  State_2672_Name = {Text = "Contrainte"},
-  State_2672_WeaponDesc = {
-    Text = "Au début de chaque tour, appliquez des couches de \"Contrainte\" à votre équipe"
-  },
   State_2674_Desc = {
     Text = "Le taux critique augmente de [Layer] % pendant ce tour"
   },
@@ -7903,15 +8643,6 @@ Notre camp
   },
   State_2676_WeaponDesc = {
     Text = "Après avoir libéré la clé, le porteur obtient 15 % de taux critique temporaire. Si le porteur a des dégâts critiques supérieurs à 80 %, il obtient 15 % supplémentaires de taux critique temporaire"
-  },
-  State_2677_Desc = {
-    Text = "Les 3 premiers dégâts actifs/tentacules reçus chaque tour sont réduits de 75 %"
-  },
-  State_2677_Name = {
-    Text = "« Corps Indestructible »"
-  },
-  State_2677_WeaponDesc = {
-    Text = "Les 3 premiers dégâts actifs/tentacules reçus chaque tour sont réduits de 75 %"
   },
   State_2679_Name = {
     Text = "État@Chapitre 3_Résonance 7_Marque"
@@ -7939,10 +8670,10 @@ Notre camp
   },
   State_2683_Name = {Text = "Piocher"},
   State_2684_Desc = {
-    Text = "Équipe unique : La « frappe » du porteur a <WeaponEffect_Num:[StateArg1]%> de chances d'obtenir 1 arithmética et de déclencher 10 % de <IntoxicationIconKeywords:Poison> pour tous les ennemis. Si le royaume actuel est « aequor », cet effet fait qu'un tentacule attaque une fois lorsqu'il est déclenché. Cet effet ne peut se déclencher qu'une fois par tour."
+    Text = "Équipe Unique : L'« Attaque » du Porteur a <WeaponEffect_Num:[StateArg1]%> de chance d'obtenir 1 Arithmetica et de déclencher 10 % de <IntoxicationIconKeywords:Poison> sur tous les ennemis ; si le Royaume actuel est « Aequor », ce déclenchement fait qu'un Tentacule attaque une fois. Cet effet ne peut se produire qu'une fois par tour."
   },
   State_2684_WeaponDesc = {
-    Text = "La « Frappe » du porteur a une chance de <WeaponEffect_Num:[StateArg1]%> d'obtenir 1 arithmétique et de déclencher [DescArg1]% de <IntoxicationIconKeywords:Poison> pour tous les ennemis. Si le royaume actuel est « Aequor », cet effet fait qu'un tentacule attaque une fois lorsqu'il est déclenché. Cet effet peut se déclencher un maximum de 1 fois par tour."
+    Text = "L'« Attaque » du Porteur a <WeaponEffect_Num:[StateArg1]%> de chance d'obtenir 1 Arithmetica et de provoquer [DescArg1]% de <IntoxicationIconKeywords:Poison> sur tous les ennemis. Si le Royaume actuel est « Aequor », ce déclenchement fait qu'un Tentacule attaque une fois. Cet effet peut se déclencher jusqu'à 1 fois par tour."
   },
   State_2685_Desc = {
     Text = "Immunisez-vous contre les états de faiblesse, fragilité et vulnérabilité, retirez 1 couche à la fin du tour"
@@ -8022,10 +8753,10 @@ Notre camp
   State_2696_WeaponDesc = {
     Text = "État@PrologueFolie0_1_2Actif"
   },
-  State_2698_Name = {
+  State_2698_Desc = {
     Text = "Gagnez +1 de puissance de calcul au début du prochain tour"
   },
-  State_2699_Name = {
+  State_2699_Desc = {
     Text = "Au début du prochain tour, +2 de puissance de calcul"
   },
   State_2701_Desc = {
@@ -8125,18 +8856,11 @@ Notre camp
   State_2718_WeaponDesc = {
     Text = "À la fin du tour, le porteur obtient <WeaponEffect_Num:[StateArg1]> points de folie, obtenant l'énergie clé en argent équivalente à la recharge du porteur"
   },
-  State_2720_Desc = {
-    Text = "Réduisez de 10 la folie de l'éveillé avec le plus de folie après avoir infligé des dégâts réels"
-  },
-  State_2720_Name = {Text = "Vide"},
-  State_2720_WeaponDesc = {
-    Text = "Réduisez de 10 la folie de l'éveillé avec le plus de folie après avoir infligé des dégâts réels"
-  },
   State_2721_Name = {
     Text = "État @niveau 2_9 bataille 5 bulle 1"
   },
   State_2722_Desc = {
-    Text = "Après avoir joué, mélangez [StateArg1] \"Inspiration\" dans la pile de pioche. \"Inspiration\" : Gagnez 1 Arithmetica, piochez 1 carte, retenez, épuiser."
+    Text = "Après avoir joué, mélangez [StateArg1] cartes «inspiration» dans la pile de pioche. « Inspiration » : Gagnez 1 arithmétique, pigez 1 carte, conservez, épuiser"
   },
   State_2722_Name = {
     Text = "<Rune_17_High:Inspiration avancée>"
@@ -8156,13 +8880,6 @@ Notre camp
   },
   State_2726_Name = {
     Text = "<Rune_10_High:Toxine avancée>"
-  },
-  State_2727_Desc = {
-    Text = "À l'agonie, restaure 1 vie et retire cet état"
-  },
-  State_2727_Name = {Text = "Racine"},
-  State_2727_WeaponDesc = {
-    Text = "À l'agonie, restaure 1 vie et retire cet état"
   },
   State_2728_Desc = {
     Text = "Au début du tour, gagnez 1 couche de <ParcloseIconKeywords:barrière> par allié"
@@ -8195,7 +8912,7 @@ Notre camp
   State_2732_WeaponDesc = {
     Text = "État@PrologueFolieInitialisation0_2_3"
   },
-  State_2734_Name = {
+  State_2734_Desc = {
     Text = "Pioche +1 carte au début du prochain tour"
   },
   State_2735_Desc = {
@@ -8402,22 +9119,19 @@ Notre camp
     Text = "Même en dehors du tour dimensionnel, un effet de saut peut être déclenché une fois par tour. Capacité dimensionnelle augmentée de 2"
   },
   State_2785_Desc = {
-    Text = "Équipe unique : Après que le porteur ait joué une carte, il obtient 1 point de fureur. Au début du combat, gagnez une Force équivalente à <WeaponEffect_Num:[StateArg1]%> de l'Attaque du porteur. Si le royaume actuel est « Aequor », obtenez en plus <WeaponEffect_Num:[StateArg2]%> de Dégâts des tentacules. Au début de chaque tour suivant, gagnez une Force équivalente à <WeaponEffect_Num:[StateArg3]%> de l'Attaque du porteur. Si le royaume actuel est « Aequor », obtenez en plus <WeaponEffect_Num:[StateArg4]%> de Dégâts des tentacules."
+    Text = "Équipe unique : Après que le porteur ait joué une carte, il obtient 1 point de fureur. Au début du combat, gagnez une <PowerIconKeywords:Force> équivalente à <WeaponEffect_Num:[StateArg1]%> de l'Attaque du porteur. Si le royaume actuel est « Aequor », obtenez en plus <WeaponEffect_Num:[StateArg2]%> de <CardKeyWord:Dégâts des tentacules>. Au début de chaque tour suivant, gagnez une <PowerIconKeywords:Force> équivalente à <WeaponEffect_Num:[StateArg3]%> de l'Attaque du porteur. Si le royaume actuel est « Aequor », obtenez en plus <WeaponEffect_Num:[StateArg4]%> de <CardKeyWord:Dégâts des tentacules>."
   },
   State_2785_WeaponDesc = {
     Text = "Après avoir joué une carte, le porteur obtient 1 point de fureur. Au début du combat, obtenez <WeaponEffect_Num:[Power:DescArg1]> points de <PowerIconKeywords:Force>. Si le royaume actuel est « Aequor », obtenez en plus <WeaponEffect_Num:[DescArg2]> points de <CardKeyWord:Dégâts des tentacules>. Ensuite, au début de chaque tour, obtenez <WeaponEffect_Num:[Power:DescArg3]> points de <PowerIconKeywords:Force>. Si le royaume actuel est « Aequor », obtenez en plus <WeaponEffect_Num:[DescArg4]> points de <CardKeyWord:Dégâts des tentacules>."
   },
-  State_2786_Name = {
-    Text = "Compteur des galets ensanglantés des créations"
-  },
   State_2787_Desc = {
-    Text = "Restaurez la vie, mélangez 1 [Illusion Termination] dans la pile de défausse. Permanent, détruisez."
+    Text = "Récupérer la vie, transférer 1 carte [Illusion finale] dans la pile de défausse. Permanent, détruire"
   },
   State_2787_Name = {
     Text = "<CardKeyWord:Recherche de la vérité>"
   },
   State_2787_WeaponDesc = {
-    Text = "Restaurez la vie, mélangez 1 [Illusion Termination] dans la pile de défausse. Permanent, détruisez."
+    Text = "Récupérer la vie, transférer 1 carte [Illusion finale] dans la pile de défausse. Permanent, détruire"
   },
   State_2788_Desc = {
     Text = "Au début du tour, piochez [StateArg1] cartes"
@@ -8445,15 +9159,6 @@ Notre camp
   },
   State_2790_WeaponDesc = {
     Text = "À la fin du tour, peut conserver [StateArg1] cartes en main"
-  },
-  State_2792_Desc = {
-    Text = "Au début de la bataille, tous les alliés gagnent 3 couches de [Armure de Cire]. Au début du tour, mélangez une [Convulsion] dans la pile de tirage de notre équipe."
-  },
-  State_2792_Name = {
-    Text = "«Dame de Cire»"
-  },
-  State_2792_WeaponDesc = {
-    Text = "Au début de la bataille, tous les alliés gagnent 3 couches de [Armure de Cire]. Au début du tour, mélangez une [Convulsion] dans la pile de tirage de notre équipe."
   },
   State_2793_Desc = {
     Text = "État@Œil de pierre: Agonie"
@@ -8514,12 +9219,6 @@ Notre camp
   },
   State_2804_Name = {
     Text = "État@Dégâts critiques du canon laser prototype"
-  },
-  State_2805_Desc = {
-    Text = "À la fin du tour, les autres alliés gagnent de la force"
-  },
-  State_2805_Name = {
-    Text = "« Feu de l'Aube »"
   },
   State_2807_Desc = {
     Text = "Au début du tour, ajouter 1 \"parapluie\" ayant obtenu [Arg1] d'alerte durant ce tour à la main, après avoir joué 6 cartes, augmenter la garde de toutes les \"parapluie\" dans votre main de [Arg2]"
@@ -8592,10 +9291,10 @@ Notre camp
     Text = "Immunité temporaire à la vulnérabilité"
   },
   State_2823_Desc = {
-    Text = "Équipe Unique : au début du combat, applique 2 couches de <VulnerabilityIconKeywords:Vulnérable> aux ennemis en première ligne. Au début du tour, les ennemis en état Vulnérable perdent une <PowerIconKeywords:Force> temporaire équivalente à <WeaponEffect_Num:[StateArg1]%> de l'ATQ du Porteur. Si le Royaume actuel est «Caro», après que le Porteur déclenche «Exaltation», Fusion d'Embryon +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Équipe Unique : Au début du combat, applique 2 charges de <VulnerabilityIconKeywords:Vulnérable> aux ennemis du premier rang. Au début de chaque tour, les ennemis en état Vulnérable perdent une <PowerIconKeywords:STR> Temporaire égale à <WeaponEffect_Num:[StateArg1]%> de l'Attaque du Porteur. Si le Royaume actuel est « Caro », après que le Porteur déclenche « Exaltation », <EmbryoFusionIconKeywords:Fusion d'Embryon> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2823_WeaponDesc = {
-    Text = "Au début du combat, applique 2 couches de <VulnerabilityIconKeywords:Vulnérable> aux ennemis en première ligne. Au début du tour, les ennemis en état Vulnérable perdent <WeaponEffect_Num:[Power:DescArg1]> points de <PowerIconKeywords:Force> temporaire. Si le Royaume actuel est «Caro», après que le Porteur déclenche «Exaltation», Fusion d'Embryon +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Au début du combat, applique 2 charges de <VulnerabilityIconKeywords:Vulnérable> aux ennemis du premier rang. Au début du tour, les ennemis en état Vulnérable perdent <WeaponEffect_Num:[Power:DescArg1]> <PowerIconKeywords:STR> Temporaire. Si le Royaume actuel est « Caro », après que le Porteur déclenche « Exaltation », <EmbryoFusionIconKeywords:Fusion d'Embryon> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2825_Desc = {
     Text = "Limite de slot de carte monstre Hyperdimension"
@@ -8617,12 +9316,6 @@ Notre camp
   },
   State_2827_Name = {
     Text = "<CardKeyWord:Amélioration>"
-  },
-  State_2829_Desc = {
-    Text = "Gagnez [Layer] points de force après avoir infligé des dégâts réels"
-  },
-  State_2829_Name = {
-    Text = "« Personnalité chaotique »"
   },
   State_2830_Desc = {
     Text = "Pour chaque réveilleur professionnel de type [deep sea] dans l'équipe, la santé max (incomplète), la défense et l'attaque de toute l'équipe augmentent de 50%"
@@ -8664,7 +9357,7 @@ Notre camp
     Text = "Après la fin du tour, subir [Layer] points de dégâts et retirer cet état; chaque guérison peut réduire de moitié le nombre de couches"
   },
   State_2842_Desc = {
-    Text = "Après avoir joué, obtenez [StateArg1] <RetaliateIconKeywords:Contre-attaque>, puis infligez des dégâts réels à tous les ennemis égaux à [StateArg2]% de votre <RetaliateIconKeywords:Contre-attaque>"
+    Text = "Après avoir joué, obtenez [StateArg1] Contre-attaque, puis infligez des <FixedDamage:dégâts réels> à tous les ennemis égaux à [StateArg2]% de votre Contre-attaque"
   },
   State_2842_Name = {
     Text = "<Rune_9:pique>"
@@ -8708,13 +9401,6 @@ Notre camp
   State_2853_Desc = {
     Text = "Compteur du fauteuil de repos éternel de la création"
   },
-  State_2854_Desc = {
-    Text = "Après la mort, ne fournit pas de folie à l'entité éveillée"
-  },
-  State_2854_Name = {Text = "égoïste"},
-  State_2854_WeaponDesc = {
-    Text = "Après la mort, ne fournit pas de folie à l'entité éveillée"
-  },
   State_2855_Desc = {
     Text = "Les dégâts des cartes de frappe augmentent de [StateArg1] %, pendant [Layer] tours."
   },
@@ -8751,7 +9437,7 @@ Notre camp
   State_2860_WeaponDesc = {
     Text = "Lorsque vous le piochez, réduisez votre santé max de 10 %. Après usage, faites en sorte que tous les réveilleurs augmentent leurs dégâts critiques de 100 % ce tour-ci. Ne peut pas être vendu"
   },
-  State_2861_Name = {
+  State_2861_Desc = {
     Text = "(Restant : [Layer])"
   },
   State_2862_Desc = {
@@ -8770,7 +9456,7 @@ Notre camp
     Text = "Niveau d'évolution"
   },
   State_2864_Desc = {
-    Text = "\"24\" s'est Réveillée. Utilise le dernier \"Sauvez-moi\" pour trouver ta chance !"
+    Text = "«24» est déjà réveillé, utilisez le dernier « Sauvez-moi » pour trouver une occasion !"
   },
   State_2864_Name = {
     Text = "« 24 » Éveil !"
@@ -8779,26 +9465,26 @@ Notre camp
     Text = "Au début du prochain tour, obtenez un bouclier équivalent à la vie perdue au tour précédent"
   },
   State_2866_Desc = {
-    Text = "Équipe Unique : Main Limite +2. À la fin du tour, gagnez des Fragments de clé égaux à <WeaponEffect_Num:[StateArg1]%> de Régénération de Fragment de clé du Porteur. Après que chaque Décret Clé est Lâché, tous les Corps éveillés gagnent <WeaponEffect_Num:[StateArg2]> Aliemus. Si le Royaume actuel est «Chair», déclenchez également la Fusion d'Embryon <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Équipe Unique : Limite Max de la Main +2. En fin de tour, gagne des Fragments de clé égaux à <WeaponEffect_Num:[StateArg1]%> de la Régénération de Fragment de clé du Porteur. Après chaque déclenchement d'un Décret Clé, tous les Éveilleurs gagnent <WeaponEffect_Num:[StateArg2]> Fureur. Si le Royaume actuel est « Caro », déclenche également <EmbryoFusionIconKeywords:Fusion d'Embryon> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_2866_WeaponDesc = {
-    Text = "Limite Max de la Main +2. À la fin du tour, gagnez <WeaponEffect_Num:[DescArg1]> points de Fragment de clé. Après chaque Décret Clé libéré, tous les Corps éveillés gagnent <WeaponEffect_Num:[StateArg2]> points d'Aliemus. Si le Royaume actuel est «Caro», la Fusion d'Embryon augmente également de <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Limite Max de la Main +2, et gagne <WeaponEffect_Num:[DescArg1]> Fragment de clé à la fin de votre tour. Chaque fois qu'un Décret Clé est déclenché, tous les Éveilleurs gagnent <WeaponEffect_Num:[StateArg2]> Fureur. Si le Royaume actuel est « Caro », déclenche également <EmbryoFusionIconKeywords:Fusion d'Embryon> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_2868_Desc = {
     Text = "À la fin du tour, chaque carte non jouée dans la main donne 2 points de folie à tous les éveillés"
   },
   State_2871_Desc = {
-    Text = "Vie < 50 %([StateArg1]), convoque un \"Triangle de corrosion\" avec la même vie"
+    Text = "Invoque 1 Triangle de fusion avec des PV équivalents lorsque les PV sont inférieurs à 50 % ([StateArg1])"
   },
   State_2871_Name = {Text = "Invocation"},
   State_2871_WeaponDesc = {
-    Text = "Vie < 50 %([StateArg1]), convoque un \"Triangle de corrosion\" avec la même vie"
+    Text = "Invoque 1 Triangle de fusion avec des PV équivalents lorsque les PV sont inférieurs à 50 % ([StateArg1])"
   },
   State_2874_Desc = {
     Text = "L'éveillé est observé par le Chasseur de Crânes, utiliser ses cartes permet de piocher 2 cartes supplémentaires"
   },
   State_2875_Desc = {
-    Text = "Après avoir joué, <EmbryoFusionIconKeywords:Fusion d'Embryon> +[StateArg1]."
+    Text = "Après avoir joué, Fusion d'Embryon +[StateArg1]."
   },
   State_2875_Name = {
     Text = "<Rune_12_High:Sanguinaire avancé>"
@@ -8814,13 +9500,6 @@ Notre camp
   },
   State_2877_Name = {
     Text = "Privilège de bienvenue"
-  },
-  State_2878_Desc = {
-    Text = "Nombre de coups +1, mais les dégâts sont réduits de 25%"
-  },
-  State_2878_Name = {Text = "Frénésie"},
-  State_2878_WeaponDesc = {
-    Text = "Nombre de coups +1, mais les dégâts sont réduits de 25%"
   },
   State_2879_Name = {Text = "Slime Doux"},
   State_2879_WeaponDesc = {
@@ -8841,20 +9520,20 @@ Notre camp
   State_2883_WeaponDesc = {
     Text = "Après que le Porteur inflige des Dégâts Directs, il y a <WeaponEffect_Num:[StateArg1]%> de chances de Piocher 1 de ses Cartes d'instruction et de réduire son Coût d'Arithmetica de 1. Cet effet ne s'active qu'une fois par tour."
   },
-  State_2884_Name = {
+  State_2884_Desc = {
     Text = "Les dégâts infligés sont des <PunctureDamagewords:dommages perforants>. Réduisez de 1 la consommation de pouvoir de la carte ayant le plus de pouvoir en main"
   },
   State_2885_Name = {
     Text = "État@Pioche+2DébutTour"
   },
   State_2887_Desc = {
-    Text = "Unique dans l'équipe : Après que l'équipier libère l'exalter, les dégâts critiques de ce tour augmentent de <WeaponEffect_Num:[StateArg1]%, et toutes les cartes de l'équipier en main ont une probabilité de <WeaponEffect_Num:[StateArg2]%> de réduire la consommation d'arithmetica de 1 ce tour"
+    Text = "Unique dans l'équipe : Après que l'équipier libère l'exalter, les dégâts critiques de ce tour augmentent de <WeaponEffect_Num:[StateArg1]%>, et toutes les cartes de l'équipier en main ont une probabilité de <WeaponEffect_Num:[StateArg2]%> de réduire la consommation d'arithmetica de 1 ce tour"
   },
   State_2887_WeaponDesc = {
     Text = "Après que l'attaquant libère l'exalte, ses dégâts critiques pour ce tour augmentent de <WeaponEffect_Num:[StateArg1]%>, toutes les cartes de l'attaquant en main ont une probabilité de <WeaponEffect_Num:[StateArg2]%> de réduire la consommation d'arithmetica de 1 point pour ce tour"
   },
   State_2888_Desc = {
-    Text = "S'il y a un \"Embryon\" dans ta main, détruis 1 pour déclencher les effets suivants."
+    Text = "Si vous avez une «Embryon» en main, en consommez une pour déclencher l'effet suivant"
   },
   State_2888_Name = {
     Text = "<DevouredIconKeywords:Dévoré>"
@@ -8862,17 +9541,8 @@ Notre camp
   State_2888_WeaponDesc = {
     Text = "Consomme l'embryon dans la main pour déclencher un puissant effet de dévoration"
   },
-  State_2889_Name = {
+  State_2889_Desc = {
     Text = "Choisissez un éveillé pour gagner <Energy:[DescArg1]> points de folie"
-  },
-  State_2890_Desc = {
-    Text = "Au début de la bataille, infligez une couche de faiblesse à notre équipe"
-  },
-  State_2890_Name = {
-    Text = "Pénétration d'armure"
-  },
-  State_2890_WeaponDesc = {
-    Text = "Au début de la bataille, infligez une couche de faiblesse à notre équipe"
   },
   State_2891_Name = {
     Text = "Augmentation de Répondre d'Ouverture de Fureur"
@@ -8940,12 +9610,6 @@ Notre camp
   State_2905_WeaponDesc = {
     Text = "Le bouclier causé par l'exaltation du porteur augmente de <WeaponEffect_Num:[StateArg2] %>. Après que le porteur a libéré l'exaltation, il obtient [Power:DescArg1] points de <PowerIconKeywords:force> temporaires. Si notre équipe est dans un état de <FragileIconKeywords:Fragile>, l'effet est doublé."
   },
-  State_2906_Desc = {
-    Text = "Réduisez temporairement la force de l'équipe de [Layer] points après avoir infligé des dégâts réels"
-  },
-  State_2906_Name = {
-    Text = "Paralysie électrique"
-  },
   State_2909_Desc = {
     Text = "Possède [Layer] points de délires. Si les délires atteignent 5 ou plus, l'intention devient « festin des morts tordus », et cette quantité de délires diminue ensuite"
   },
@@ -8956,7 +9620,7 @@ Notre camp
     Text = "Possède [Layer] points de délires. Si les délires atteignent 5 ou plus, l'intention devient « festin des morts tordus », et cette quantité de délires diminue ensuite"
   },
   State_2910_Desc = {
-    Text = "Unique à l'équipe : Au début de l'exploration, ajoutez une carte « Perspicacité » et une carte « Attaque » de l'équipé au deck. Les dégâts de base de « Attaque » de l'équipé augmentent de <WeaponEffect_Num:[StateArg1]%. Après avoir joué, il y a <WeaponEffect_Num:[StateArg2]% de chances de piocher 1 carte. Cet effet peut se déclencher jusqu'à 1 fois par tour. Si le royaume actuel est « Ultra » et pendant le tour Ultra, « Attaque » met 1 carte « Perspicacité » dans la main, cet effet peut se déclencher au maximum 1 fois par tour."
+    Text = "Unique à l'équipe : Au début de l'exploration, ajoutez une carte « Perspicacité » et une carte « Attaque » de l'équipé au deck. Les dégâts de base de « Attaque » de l'équipé augmentent de <WeaponEffect_Num:[StateArg1]%>. Après avoir joué, il y a <WeaponEffect_Num:[StateArg2]%> de chances de piocher 1 carte. Cet effet peut se déclencher jusqu'à 1 fois par tour. Si le royaume actuel est « Ultra » et pendant le tour Ultra, « Attaque » met 1 carte « Perspicacité » dans la main, cet effet peut se déclencher au maximum 1 fois par tour."
   },
   State_2910_WeaponDesc = {
     Text = "Au début de l'exploration, ajoutez une carte « Perspicacité » et une carte « Attaque » de l'équipé au deck. Les dégâts de base de « Attaque » de l'équipé augmentent de <WeaponEffect_Num:[StateArg1]%>, et après avoir joué, il y a <WeaponEffect_Num:[StateArg2]%> de chance de piocher 1 carte. Cet effet peut se déclencher jusqu'à 1 fois par tour. Si le royaume actuel est « Ultra » et que c'est un Tour Ultra, « Attaque » place 1 carte « Perspicacité » dans la main, cet effet peut se déclencher jusqu'à 1 fois par tour."
@@ -8988,34 +9652,18 @@ Notre camp
   State_2913_WeaponDesc = {
     Text = "Au début de la bataille, vous devenez fragile pendant 3 tours"
   },
-  State_2914_Desc = {
-    Text = "Lorsque la vie est inférieure à 50%, l'intention change pour invoquer un [Triangle de Dissolution] avec une vie égale."
-  },
-  State_2914_Name = {Text = "Fission"},
-  State_2914_WeaponDesc = {
-    Text = "Lorsque la vie est inférieure à 50%, l'intention change pour invoquer un [Triangle de Dissolution] avec une vie égale."
-  },
   State_2915_Desc = {
-    Text = "Augmentez le nombre d'instances de dégât de \"Chaîne de Ressentiment\" de +[Layer]."
+    Text = "Augmente le nombre de fois de dégâts de «chaîne de ressentiment» de +[Layer]"
   },
   State_2915_Name = {Text = "Haine"},
   State_2915_WeaponDesc = {
-    Text = "Augmentez le nombre d'instances de dégât de \"Chaîne de Ressentiment\" de +[Layer]."
+    Text = "Augmente le nombre de fois de dégâts de «chaîne de ressentiment» de +[Layer]"
   },
   State_2917_Desc = {
     Text = "À la fin du tour, pour chaque carte restante dans la main, obtenir 1 point d'arsenal au début du prochain tour"
   },
   State_2917_Name = {
     Text = "État@CléD'ArgentDesRêves:Calcul"
-  },
-  State_2918_Desc = {
-    Text = "Les dégâts reçus sont réduits de 99 %. Après avoir reçu des dégâts actifs, suppression d'une couche, régénération à 3 couches au début du tour"
-  },
-  State_2918_Name = {
-    Text = "« Corps Indestructible »"
-  },
-  State_2918_WeaponDesc = {
-    Text = "Les dégâts reçus sont réduits de 99 %. Après avoir reçu des dégâts actifs, suppression d'une couche, régénération à 3 couches au début du tour"
   },
   State_2919_Desc = {
     Text = "État@Avance de l'image d'émeraude"
@@ -9051,10 +9699,10 @@ Notre camp
     Text = "État@Changement de délire de malédiction"
   },
   State_2929_Desc = {
-    Text = "Équipe Unique : Chaque fois que le Porteur inflige des Dommages, il a <WeaponEffect_Num:[StateArg3]%> de chance de gagner 2% de Dommages Critiques Temporaires. Après que le Porteur libère une Exaltation, il inflige 3 fois des Dégâts Directs équivalant à <WeaponEffect_Num:[StateArg1]%> de son ATQ à des ennemis aléatoires. Si le Royaume actuel est «Caro», chaque Embryon Dévoré par le Porteur augmente la Fusion d'Embryon de +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Équipe Unique : Pour chaque instance de dégâts infligés par le Porteur, il y a <WeaponEffect_Num:[StateArg3]%> de chance que le Porteur gagne 2% de Dommages critiques temporaires. Après que le Porteur déclenche l'Exaltation, il inflige des Dégâts Directs 3 fois à un ennemi aléatoire égaux à <WeaponEffect_Num:[StateArg1]%> de l'Attaque du Porteur. Si le Royaume actuel est « Caro », pour chaque embryon dévoré, <EmbryoFusionIconKeywords:Fusion d'Embryon> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2929_WeaponDesc = {
-    Text = "Chaque fois que le Porteur inflige des Dommages, il a <WeaponEffect_Num:[StateArg3]%> de chance de gagner 2% de Dommages critiques temporaires. Après que le Porteur libère une Exaltation, il inflige 3 fois [DescArg1] points de Dégâts Directs à des ennemis aléatoires. Si le Royaume actuel est «Caro», chaque Embryon Dévoré par le Porteur augmente la Fusion d'Embryon de +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Pour chaque instance de dégâts infligés par le Porteur, il y a <WeaponEffect_Num:[StateArg3]%> de chance que le Porteur gagne 2% de Dommages critiques temporaires. Après que le Porteur déclenche l'Exaltation, il inflige [DescArg1] Dégâts Directs 3 fois à un ennemi aléatoire. Si le Royaume actuel est « Caro », pour chaque embryon dévoré, <EmbryoFusionIconKeywords:Fusion d'Embryon> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2930_Name = {
     Text = "État@George@gain de force à la mort"
@@ -9107,15 +9755,6 @@ Notre camp
   State_2942_Name = {
     Text = "Soin de combat"
   },
-  State_2946_Desc = {
-    Text = "Un enchaînement fou procure un bouclier extrêmement élevé"
-  },
-  State_2946_Name = {
-    Text = "« Forteresse immobile »"
-  },
-  State_2946_WeaponDesc = {
-    Text = "Un enchaînement fou procure un bouclier extrêmement élevé"
-  },
   State_2947_Name = {
     Text = "Dissolution 2"
   },
@@ -9163,13 +9802,6 @@ Notre camp
   },
   State_2956_WeaponDesc = {
     Text = "Chaque fois que 1 point de dégâts est subi, tous les réveilleurs obtiennent [StateArg1] points de folie"
-  },
-  State_2957_Desc = {
-    Text = "Après la mort, invoquez un [Triangle de Dissolution] avec 1/3 de votre valeur de vie en place"
-  },
-  State_2957_Name = {Text = "Fusion"},
-  State_2957_WeaponDesc = {
-    Text = "Après la mort, invoquez un [Triangle de Dissolution] avec 1/3 de votre valeur de vie en place"
   },
   State_2960_Desc = {
     Text = "Après les tours pairs, lorsque votre calcul est à 0, obtenez 2 calculs"
@@ -9262,13 +9894,13 @@ Notre camp
     Text = "Après avoir subi 1 point de dégâts, réduisez 1 couche. Lorsque le nombre de couches atteint 0, passez en mode défense"
   },
   State_2979_Desc = {
-    Text = "Équipe Unique : Le poison et le bouclier infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg3]%>. Le taux critique et les dégâts critiques de l'« Attaque » du porteur augmentent de <WeaponEffect_Num:[StateArg1]%, et il reçoit un bouclier équivalent à <WeaponEffect_Num:[StateArg2]%> de ses PV max. L'effet du bouclier ne peut se produire qu'une fois par tour."
+    Text = "Équipe Unique : Le poison et le bouclier infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg3]%>. Le taux critique et les dégâts critiques de l'« Attaque » du porteur augmentent de <WeaponEffect_Num:[StateArg1]%>, et il reçoit un bouclier équivalent à <WeaponEffect_Num:[StateArg2]%> de ses PV max. L'effet du bouclier ne peut se produire qu'une fois par tour."
   },
   State_2979_Name = {
     Text = "Au Travers de la Douleur"
   },
   State_2979_WeaponDesc = {
-    Text = "Le poison et le bouclier infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg3]%. Le taux critique et les dégâts critiques de l'« Attaque » du porteur augmentent de <WeaponEffect_Num:[StateArg1]%, et il obtient un bouclier équivalent à [StateArg2]% de la vie maximale ([DescArg1]), l'effet du bouclier ne peut se produire qu'une fois par tour."
+    Text = "Le poison et le bouclier infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg3]%>. Le taux critique et les dégâts critiques de l'« Attaque » du porteur augmentent de <WeaponEffect_Num:[StateArg1]%>, et il obtient un bouclier équivalent à [StateArg2]% de la vie maximale ([DescArg1]), l'effet du bouclier ne peut se produire qu'une fois par tour."
   },
   State_2983_Desc = {
     Text = "Si la carte est toujours dans la main au moment de la phase de défausse, elle sera épuisée et n'apparaîtra plus dans cette bataille"
@@ -9413,20 +10045,11 @@ Notre camp
   State_3015_WeaponDesc = {
     Text = "État@Armure de cire: Équipe"
   },
-  State_3016_Desc = {
-    Text = "Les points de vie des monstres invoqués sont doublés"
-  },
-  State_3016_Name = {
-    Text = "« Regret éternel »"
-  },
-  State_3016_WeaponDesc = {
-    Text = "Les points de vie des monstres invoqués sont doublés"
-  },
   State_3017_Name = {
     Text = "État@Délire de malédiction"
   },
   State_3018_Desc = {
-    Text = "\"Chien Dimensionnel\" enlève 1 couche pour chaque vie perdue ; lorsque les couches atteignent 0, gagnez un bouclier [StateArg1] et regagnez des barrières dimensionnelles [StateArg2]."
+    Text = "«Chien Dimensionnel de Tissu» retire 1 couche à chaque perte de 1 point de vie. Lorsque le nombre de couches est de 0, obtient un [StateArg1] bouclier et récupère [StateArg2] couches de barrière dimensionnelle"
   },
   State_3018_Name = {
     Text = "Barrière dimensionnelle"
@@ -9439,13 +10062,6 @@ Notre camp
   },
   State_3019_WeaponDesc = {
     Text = "Chaque consommation de 10 sigils noirs restaure 1% de vie"
-  },
-  State_3020_Desc = {
-    Text = "Si tu as subi des dégâts au tour précédent, gagne 1 tour d'immunité au début du tour"
-  },
-  State_3020_Name = {Text = "Adaptation"},
-  State_3020_WeaponDesc = {
-    Text = "Si tu as subi des dégâts au tour précédent, gagne 1 tour d'immunité au début du tour"
   },
   State_3021_Desc = {
     Text = "Au début du tour, gagner 1 arithmetica"
@@ -9525,27 +10141,11 @@ Notre camp
   State_30369_Name = {
     Text = "Limite Max de la Main"
   },
-  State_3036_Desc = {
-    Text = "Effets de fragilité et de faiblesse augmentés de 33 % à 50 %"
-  },
-  State_3036_Name = {
-    Text = "\"Ondes de Silence\""
-  },
-  State_3036_WeaponDesc = {
-    Text = "Effets de fragilité et de faiblesse augmentés de 33 % à 50 %"
-  },
   State_3038_Desc = {
     Text = "Unique à l'équipe : Après avoir utilisé une clé, l'équipé gagne <WeaponEffect_Num:[StateArg1]> de folie"
   },
   State_3038_WeaponDesc = {
     Text = "Après avoir libéré le Sceau, l'équipé gagne <WeaponEffect_Num:[StateArg1]> folie"
-  },
-  State_3040_Desc = {
-    Text = "Au début de chaque tour, appliquez [Layer] couches de \"Contrainte\" à votre équipe"
-  },
-  State_3040_Name = {Text = "Contrainte"},
-  State_3040_WeaponDesc = {
-    Text = "Au début de chaque tour, appliquez [Layer] couches de \"Contrainte\" à votre équipe"
   },
   State_3041_Desc = {
     Text = "Conservé en permanence dans le deck"
@@ -9555,13 +10155,6 @@ Notre camp
   },
   State_3042_Desc = {
     Text = "Chaque fois que vous infligez des dégâts, obtenez [Arg1] force temporaire pour ce tour, jusqu'à 3 fois. L'effet est doublé lorsque les couches sont pleines"
-  },
-  State_3043_Desc = {
-    Text = "Les tours paires, les dégâts subis sont réduits de 50 %, les dégâts infligés augmentent de 33 %"
-  },
-  State_3043_Name = {Text = "Capricieux"},
-  State_3043_WeaponDesc = {
-    Text = "Les tours paires, les dégâts subis sont réduits de 50 %, les dégâts infligés augmentent de 33 %"
   },
   State_3045_Desc = {
     Text = "Après avoir libéré l'exaltation de la folie, le réveilleur correspondant obtient 20 de folie"
@@ -9594,33 +10187,8 @@ Notre camp
   State_3049_WeaponDesc = {
     Text = "Augmente le nombre de dégâts de la prochaine attaque de George de 1"
   },
-  State_3050_Desc = {
-    Text = "Au début de la bataille, mélangez une [Convulsion] dans votre pile de pioche."
-  },
-  State_3050_Name = {Text = "Peur"},
-  State_3050_WeaponDesc = {
-    Text = "Au début de la bataille, mélangez une [Convulsion] dans votre pile de pioche."
-  },
-  State_3051_Desc = {
-    Text = "Lorsqu'une blessure non bloquée est infligée, placez une carte « cri » dans la pile de pioche"
-  },
-  State_3051_Name = {
-    Text = "Désir ardent des gouttes de cire"
-  },
-  State_3051_WeaponDesc = {
-    Text = "Lors de la causation de dégâts réels, mélanger une carte «crié» dans la pile de tirage"
-  },
   State_3054_Name = {
     Text = "État@Choc de malédiction"
-  },
-  State_3055_Desc = {
-    Text = "Au début de la bataille, infligez une couche de faiblesse à notre équipe"
-  },
-  State_3055_Name = {
-    Text = "Pénétration"
-  },
-  State_3055_WeaponDesc = {
-    Text = "Au début de la bataille, infligez une couche de faiblesse à notre équipe"
   },
   State_3056_Desc = {
     Text = "À la fin du tour, retirer 1 couche de faiblesse et vulnérabilité"
@@ -9642,17 +10210,6 @@ Notre camp
   },
   State_3060_WeaponDesc = {
     Text = "Au début du prochain tour, piochez [Layer] cartes"
-  },
-  State_3063_Desc = {
-    Text = "Chaque fois que vous infligez des dégâts réels, ajoutez [Layer] poison"
-  },
-  State_3063_Name = {Text = "Toxine"},
-  State_3064_Desc = {
-    Text = "Recevez des dégâts égaux au nombre de couches avant de jouer une carte. Se dissipe à la fin du tour"
-  },
-  State_3064_Name = {Text = "Contrainte"},
-  State_3064_WeaponDesc = {
-    Text = "Recevez des dégâts égaux au nombre de couches avant de jouer une carte. Se dissipe à la fin du tour"
   },
   State_3065_Name = {
     Text = "État@Création: Offrande passée 2"
@@ -9676,7 +10233,7 @@ Notre camp
     Text = "Unique à l'équipe : Les « frappes » de l'équipé font perdre à l'ennemi cible une <PowerIconKeywords:force> temporaire égale à <WeaponEffect_Num:[StateArg1]%> de l'attaque de l'équipé. Cet effet peut se déclencher jusqu'à 3 fois par tour"
   },
   State_3070_WeaponDesc = {
-    Text = "L'attaque de l'équipé réduit temporairement la <WeaponEffect_Num:[Power:DescArg1]> de <PowerIconKeywords:force> de l'ennemi ciblé. Effet max 3 fois par tour"
+    Text = "L'attaque de l'équipé réduit temporairement la <WeaponEffect_Num:[Power:DescArg1]> de <ExhaustionIconKeywords:force> de l'ennemi ciblé. Effet max 3 fois par tour"
   },
   State_3071_Desc = {
     Text = "Unique à l'équipe : Après avoir joué \"Défense\" de l'équipé, gagne une <PowerIconKeywords:Force> temporaire égale à <WeaponEffect_Num:[StateArg1]%> de l'attaque de l'équipé"
@@ -9739,7 +10296,7 @@ Notre camp
     Text = "<Rune_13_High:Distorsion avancée>"
   },
   State_3084_WeaponDesc = {
-    Text = "Après avoir joué, consomme, mais ajoute [StateArg1] copies temporaires dans l'espace dimensionnel"
+    Text = "Lorsqu'elle est jouée, ajoute [StateArg1] <plural value=\"[StateArg1]\" singular=\"copie\" plural=\"copies\"> de celle-ci aux emplacements temporaires d'Espace Hyperspatial."
   },
   State_3087_Desc = {
     Text = "Dégâts des cartes de coup augmentés de [Layer] %"
@@ -9759,7 +10316,7 @@ Notre camp
   State_3088_WeaponDesc = {
     Text = "Les dégâts actifs reçus augmentent de [Layer]. Chaque coup élargit la plaie corrodée, régénération au début du tour"
   },
-  State_3092_Name = {
+  State_3092_Desc = {
     Text = "Si c'est un combat de chefs, tous les réveilleurs gagnent 30 aliemus et lèvent l'état scellé"
   },
   State_3093_Name = {
@@ -9820,18 +10377,6 @@ Notre camp
   State_3108_WeaponDesc = {
     Text = "Après le début des tours pairs, obtenez 1 point de calcul"
   },
-  State_3109_Name = {
-    Text = "État@chapitre 4 résonance@réduction de calcul -1"
-  },
-  State_3109_WeaponDesc = {
-    Text = "“Le don innocent” réduit le coût de capacité de 1"
-  },
-  State_3110_Name = {
-    Text = "État@chapitre 4 résonance@réduction de calcul -1"
-  },
-  State_3110_WeaponDesc = {
-    Text = "“Le don innocent” réduit le coût de capacité de 1"
-  },
   State_3111_Desc = {
     Text = "Au début du prochain tour, convertissez le bouclier restant en 2x vie"
   },
@@ -9848,13 +10393,13 @@ Notre camp
     Text = "Le poison causé par le porteur augmente de <WeaponEffect_Num:[StateArg3] %>. Après que le porteur ait libéré l'exaltation, il récupère <WeaponEffect_Num:[Heal:DescArg1]> points de PV, et pour chaque point d'arithmetica restant, il récupère en plus <WeaponEffect_Num:[Heal:DescArg2]> points de PV."
   },
   State_3113_Desc = {
-    Text = "État@PrologueFolie0_1_4"
+    Text = "État@PrologueFolie0_1_4__「仅开发用」"
   },
   State_3113_Name = {
-    Text = "État@PrologueFolie0_1_4"
+    Text = "État@PrologueFolie0_1_4__「仅开发用」"
   },
   State_3113_WeaponDesc = {
-    Text = "État@PrologueFolie0_1_4"
+    Text = "État@PrologueFolie0_1_4__「仅开发用」"
   },
   State_3114_Desc = {
     Text = "État@PrologueFolie0_1_2"
@@ -9884,7 +10429,7 @@ Notre camp
     Text = "Les dégâts de base de l'équipement « coup » et « exalter » augmentent <WeaponEffect_Num:[StateArg1]%>. Après avoir joué « coup », le porteur obtient 5% de taux critique temporaire, maximum 3 fois par tour, atteignant 15% de dégâts critiques temporaires après 3 fois"
   },
   State_3118_Desc = {
-    Text = "Au début du tour, restaurez [Layer]% des points de vie perdus."
+    Text = "Au début du tour, régénérez [Layer]% des Points de vie perdus."
   },
   State_3118_Name = {
     Text = "Protection de la Voile du Pilote"
@@ -9893,7 +10438,7 @@ Notre camp
     Text = "[défense] obtient [Arg1] niveaux de comptoir"
   },
   State_3121_Desc = {
-    Text = "Si l'intention de l'ennemi n'est pas d'attaquer, infligez des dégâts actifs ou de tentacule, et ajoutez un saignement égal à la moitié des niveaux de dégâts infligés"
+    Text = "Si l'intention de l'ennemi n'est pas d'attaquer, infliger des Dégâts Directs ou des Dégâts des tentacules inflige Saignement équivalent à la moitié des dégâts infligés."
   },
   State_3123_Desc = {
     Text = "Équipe Unique : La <RetaliateIconKeywords:Contre-attaque> du Porteur augmente de <WeaponEffect_Num:[StateArg3]%>. Chaque fois qu'il subit une attaque, il reçoit une <PowerIconKeywords:Force> Temporaire équivalente à <WeaponEffect_Num:[StateArg1]%> de l'Attaque du Porteur. Après que le Porteur a utilisé l'Exaltation, il gagne une <RetaliateIconKeywords:Contre-attaque> équivalente à <WeaponEffect_Num:[StateArg2]%> de l'Attaque du Porteur."
@@ -9954,12 +10499,8 @@ Notre camp
   State_3140_Desc = {
     Text = "Au début du combat, placez « fantasme » dans l'espace ultra, jusqu'à ce que votre espace ultra atteigne 4 cartes"
   },
-  State_3143_Desc = {
-    Text = "L'équipe perd [Layer] points de force temporaire après avoir infligé des dégâts réels"
-  },
-  State_3143_Name = {Text = "Paralysie"},
-  State_3144_Name = {
-    Text = "Les couches de \"poison\" et de \"saignement\" de notre équipe sont réduites de moitié"
+  State_3144_Desc = {
+    Text = "Charges de Poison & Saignement sur votre équipe –50 %"
   },
   State_3145_Desc = {
     Text = "Pendant [Layer] tours, les cartes ne peuvent pas être utilisées"
@@ -9985,12 +10526,6 @@ Notre camp
   State_3149_WeaponDesc = {
     Text = "Augmentation de tous les dégâts subis de 50 %"
   },
-  State_3150_Desc = {
-    Text = "Après avoir reçu 3 attaques en un tour, gagne 1 stack de Folie Temporaire."
-  },
-  State_3150_Name = {
-    Text = "« Douleur douce »"
-  },
   State_3151_Desc = {
     Text = "Après ramassage, gagnez définitivement [Arg1] points de force"
   },
@@ -10002,16 +10537,6 @@ Notre camp
   },
   State_3153_Name = {
     Text = "État@Restauration de délire de malédiction"
-  },
-  State_3154_Name = {
-    Text = "Taux Critique"
-  },
-  State_3155_Desc = {
-    Text = "Récupère 10 % de la vie perdue chaque tour"
-  },
-  State_3155_Name = {Text = "Médecine"},
-  State_3155_WeaponDesc = {
-    Text = "Récupère 10 % de la vie perdue chaque tour"
   },
   State_3156_Desc = {
     Text = "Les premiers dégâts reçus chaque tour sont multipliés par 5"
@@ -10041,7 +10566,7 @@ Notre camp
   State_3165_Name = {
     Text = "Réveilleur des errants 3"
   },
-  State_3166_Name = {
+  State_3166_Desc = {
     Text = "Ce combat a été déclenché"
   },
   State_3168_Desc = {
@@ -10064,12 +10589,6 @@ Notre camp
   },
   State_3171_Name = {
     Text = "État @niveau 2_1 bataille 3 bulle 1"
-  },
-  State_3172_Desc = {
-    Text = "Chaque fois que vous infligez des dégâts, obtenez [StateArg1] points de force temporaire, jusqu'à [StateArg2] fois. L'effet est doublé lorsque les couches sont pleines"
-  },
-  State_3172_Name = {
-    Text = "Galets ensanglantés des créations"
   },
   State_3174_Desc = {
     Text = "Limite de vie réduite de 30%"
@@ -10099,11 +10618,11 @@ Notre camp
     Text = "Réinitialisation du deck du prologue 0_1_1_1"
   },
   State_3177_Desc = {
-    Text = "Lorsque \"Alerte\" atteint 3 couches, reculez et invoquez une \"Sculpture de cire leurre\". Les couches se réinitialisent au début du tour."
+    Text = "«Vigilance» Atteint 3 couches, recule et invoque un «Double de cire». Les couches sont réinitialisées au début du tour"
   },
   State_3177_Name = {Text = "Vigilance"},
   State_3177_WeaponDesc = {
-    Text = "Lorsque \"Alerte\" atteint 3 couches, reculez et invoquez une \"Sculpture de cire leurre\". Les couches se réinitialisent au début du tour."
+    Text = "«Vigilance» Atteint 3 couches, recule et invoque un «Double de cire». Les couches sont réinitialisées au début du tour"
   },
   State_3178_Desc = {
     Text = "Augmente la consommation de charge de la carte"
@@ -10128,9 +10647,6 @@ Notre camp
   },
   State_3180_Name = {
     Text = "État @clé en argent de rêve : soin critique"
-  },
-  State_3181_Name = {
-    Text = "Taux Critique"
   },
   State_3183_Desc = {
     Text = "Ce tour, dégâts critiques augmentés de [Layer] %"
@@ -10170,7 +10686,7 @@ Notre camp
     Text = "Après avoir joué, obtenez [StateArg1] points d'arithmétique"
   },
   State_3197_Desc = {
-    Text = "\"Frappe\" restaure [Arg1] Vie et réduit de moitié vos piles de Saignement et de Poison."
+    Text = "«'Coup' restaure [Arg1] points de vie et réduit de moitié les couches de saignement et d'empoisonnement.»"
   },
   State_3197_Name = {
     Text = "Clamp hémostatique"
@@ -10266,7 +10782,7 @@ Notre camp
     Text = "Après avoir libéré l'exaltation, tirez 1 carte. Si vos points de vie sont inférieurs à 25%, tirez 1 carte supplémentaire"
   },
   State_3223_Desc = {
-    Text = "Effet de faiblesse augmenté de 10 %. Ajoute 1 couche de faiblesse à tous les ennemis tous les 3 tours"
+    Text = "Effet de Symptôme : Affaiblir augmenté de 10 %. Ajoute 1 charge de Symptôme : Affaiblir à tous les ennemis tous les 3 tours."
   },
   State_3224_Name = {
     Text = "Créature d'enregistrement des arcanes d'arithmetica"
@@ -10322,18 +10838,6 @@ Notre camp
   State_3232_WeaponDesc = {
     Text = "État@MonstreDéclencheurSlotDimensionnel"
   },
-  State_3234_Desc = {
-    Text = "Au début de la bataille, obtenez 3 pouvoirs, mais les dégâts reçus augmentent de 5 à chaque fois"
-  },
-  State_3234_Name = {
-    Text = "Dos à l'eau"
-  },
-  State_3235_Desc = {
-    Text = "Au début du combat, obtenez [Layer] points de pouvoir, mais les dégâts reçus augmentent de 5 à chaque fois"
-  },
-  State_3235_Name = {
-    Text = "Dos à l'eau"
-  },
   State_3236_Desc = {
     Text = "Après avoir joué, les autres éveillés gagnent [StateArg1] folie"
   },
@@ -10361,8 +10865,8 @@ Notre camp
   State_3239_WeaponDesc = {
     Text = "Augmente l'attaque de [Layer] points"
   },
-  State_3242_Name = {
-    Text = "Ajoutez 2 cartes <DerivativeCardKeywords_4:\"Inspiration\"> à la pile de pioche."
+  State_3242_Desc = {
+    Text = "Ajoutez 2 cartes <DerivativeCardKeywords_4:«inspiration»> à la pile de tirages"
   },
   State_3243_Desc = {
     Text = "Puissance de calcul de carte augmentée"
@@ -10372,22 +10876,6 @@ Notre camp
   },
   State_3243_WeaponDesc = {
     Text = "Puissance de calcul de carte augmentée"
-  },
-  State_3244_Desc = {
-    Text = "Les points de vie des monstres invoqués sont doublés"
-  },
-  State_3244_Name = {
-    Text = "« Regret éternel »"
-  },
-  State_3244_WeaponDesc = {
-    Text = "Les points de vie des monstres invoqués sont doublés"
-  },
-  State_3245_Desc = {
-    Text = "Au début du combat, le taux critique de notre équipe diminue de 30 %, le dégâts critiques augmentent de 30 %"
-  },
-  State_3245_Name = {Text = "Inhibition"},
-  State_3245_WeaponDesc = {
-    Text = "Au début du combat, le taux critique de notre équipe diminue de 30 %, le dégâts critiques augmentent de 30 %"
   },
   State_3246_Desc = {
     Text = "Au début de la bataille, la vie des ennemis normaux augmente de 30 %, et après une victoire, fournissez 25 au sigil noir supplémentaires"
@@ -10399,20 +10887,13 @@ Notre camp
     Text = "Au début de la bataille, la vie des ennemis normaux augmente de 30 %, et après une victoire, fournissez 25 au sigil noir supplémentaires"
   },
   State_3247_Desc = {
-    Text = "[Exalt] Réduisez le coût d'Arithmetica de toutes les cartes de 1."
+    Text = "[Explosion de la Folie]Réduit de 1 le coût en arithmetica de toutes les cartes en main"
   },
   State_3247_Name = {
     Text = "Lumière de la civilisation métamorphosée"
   },
   State_3247_WeaponDesc = {
-    Text = "[Exalt] Réduisez le coût d'Arithmetica de toutes les cartes de 1."
-  },
-  State_3249_Desc = {
-    Text = "Les autres alliés gagnent 1 stack de Folie, qui est retiré à la mort de cette unité."
-  },
-  State_3249_Name = {Text = "Agitation"},
-  State_3249_WeaponDesc = {
-    Text = "Les autres alliés gagnent 1 niveau de folie, se dissipe à votre mort"
+    Text = "[Explosion de la Folie]Réduit de 1 le coût en arithmetica de toutes les cartes en main"
   },
   State_3250_Desc = {
     Text = "Reste dans le deck après la bataille, mais sera définitivement retirée après avoir été jouée ou consommée."
@@ -10468,15 +10949,6 @@ Notre camp
   State_3260_WeaponDesc = {
     Text = "Lorsque l'espace hyperdimensionnel atteint sa limite, gagnez un tour hyperdimensionnel supplémentaire, ajoutez toutes les cartes de l'espace hyperdimensionnel à votre main"
   },
-  State_3261_Desc = {
-    Text = "Les monstres qu'il invoque infligent des dégâts doublés"
-  },
-  State_3261_Name = {
-    Text = "\"Légion de Sculptures de Cire\""
-  },
-  State_3261_WeaponDesc = {
-    Text = "Les monstres qu'il invoque infligent des dégâts doublés"
-  },
   State_3262_Desc = {
     Text = "État@Revêtement de cire: Équipe"
   },
@@ -10490,7 +10962,7 @@ Notre camp
     Text = "État@Nautilus: Riposte"
   },
   State_3264_Name = {Text = "Garanti"},
-  State_3265_Name = {
+  State_3265_Desc = {
     Text = "Descarte et supprimez-le"
   },
   State_3266_Desc = {
@@ -10498,15 +10970,6 @@ Notre camp
   },
   State_3266_Name = {
     Text = "État@ville des rêves morts renforcer saut"
-  },
-  State_3267_Desc = {
-    Text = "Au début de la bataille, gagnez 5 couches de [Armure de cire]."
-  },
-  State_3267_Name = {
-    Text = "« Monsieur Cire »"
-  },
-  State_3267_WeaponDesc = {
-    Text = "Au début de la bataille, gagnez 5 couches de [Armure de cire]."
   },
   State_3268_Desc = {
     Text = "Au début du tour, tire 1 carte. Chaque fois que tu tires 1 carte, modifie aléatoirement sa consommation de puissance de calcul (0-4)"
@@ -10543,13 +11006,13 @@ Notre camp
     Text = "En jouant une carte de l'équipement, gagnez <WeaponEffect_Num:[Block:DescArg1]> bouclier, chaque tentacule augmente le bouclier de <WeaponEffect_Num:[DescArg2]>. Effet activé une fois par tour"
   },
   State_3274_Desc = {
-    Text = "Chaque fois que vous subissez des dégâts actifs, augmentez d'un niveau le compteur de votre équipe"
+    Text = "Ajoute une charge à l'équipe chaque fois que des Dégâts Directs sont subis"
   },
   State_3274_Name = {
     Text = "État @venger géante dégât de décapitation compte de notre équipe"
   },
   State_3274_WeaponDesc = {
-    Text = "Chaque fois que vous subissez des dégâts actifs, augmentez d'un niveau le compteur de votre équipe"
+    Text = "Ajoute une charge à l'équipe chaque fois que des Dégâts Directs sont subis"
   },
   State_3277_Desc = {
     Text = "Après avoir joué, l'éveillé gagne [StateArg1] folie"
@@ -10603,13 +11066,9 @@ Notre camp
     Text = "Après avoir subi 1 point de dégâts, réduisez 1 couche. Lorsque le nombre de couches atteint 0, passez en mode défense"
   },
   State_3290_Desc = {
-    Text = "La créature autrefois connue sous le nom de \"Miryam\" est tombée dans une paranoïa extrême et le désespoir. Brisez ses dernières illusions pour mettre fin à des milliers d'années de folie."
+    Text = "La créature autrefois connue sous le nom de «Miryam» est tombée dans une extrême paranoïa et désespoir, brisant son ultime obsession et mettant fin à des milliers d'années de folie"
   },
   State_3290_Name = {Text = "Obsession"},
-  State_3291_Desc = {
-    Text = "L'équipe perd 3 points de force temporaire après avoir infligé des dégâts réels"
-  },
-  State_3291_Name = {Text = "Paralysie"},
   State_3292_Desc = {
     Text = "Lors de la libération de l'exaltation, lorsqu'un ennemi est sur le point d'infliger des dégâts, appliquez-lui [Arg1] couches d'empoisonnement"
   },
@@ -10668,12 +11127,12 @@ Notre camp
     Text = "Le réveilleur correspondant qui joue la dernière carte de commandement de chaque tour obtient 15 points de folie à la fin du tour, et si vous possédez en même temps la « Statue Maternelle », faites également gagner 5 points de folie aux autres réveilleurs"
   },
   State_3305_Desc = {
-    Text = "Après avoir joué, mélangez [StateArg1] \"Inspiration\" dans la pile de pioche. \"Inspiration\" : Gagnez 1 Arithmetica, piochez 1 carte, retenez, épuiser."
+    Text = "Après avoir joué, mélangez [StateArg1] cartes «inspiration» dans la pile de pioche. « Inspiration » : Gagnez 1 arithmétique, pigez 1 carte, conservez, épuiser"
   },
   State_3305_Name = {
     Text = "<Rune_17:Inspiration>"
   },
-  State_3307_Name = {
+  State_3307_Desc = {
     Text = "(Restant : [Layer])"
   },
   State_3308_Desc = {
@@ -10747,15 +11206,6 @@ Notre camp
   },
   State_3325_Desc = {
     Text = "Chaque fois que la bibliothèque est réinitialisée, ajoutez 2 cartes « Trident » qui ont obtenu [Arg1] points de pouvoir dans ce tour et 1 carte « Parapluie » qui a obtenu [Arg2] points d'alerte dans ce tour à votre main"
-  },
-  State_3326_Desc = {
-    Text = "Immunisé aux premiers dégâts actifs chaque tour"
-  },
-  State_3326_Name = {
-    Text = "Déterminé"
-  },
-  State_3326_WeaponDesc = {
-    Text = "Immunisé aux premiers dégâts actifs chaque tour"
   },
   State_3327_Desc = {
     Text = ": PV avant la mort du monstre"
@@ -10902,7 +11352,7 @@ Notre camp
     Text = "Tour terminé : Empoisonnement par Étranglement"
   },
   State_3357_Desc = {
-    Text = "Après le début du prochain tour, les dégâts des tentacules +[Couche]"
+    Text = "Après le début du prochain tour, les dégâts des tentacules +[Layer]"
   },
   State_3357_Name = {
     Text = "Dégâts de tentacule retardés"
@@ -11026,30 +11476,14 @@ Notre camp
   State_3379_WeaponDesc = {
     Text = "Vie < 50 %, le Briseur de chaînes devient enragé"
   },
-  State_3380_Desc = {
-    Text = "Au début de la bataille, mélangez une [Confusion] dans votre pile de pioche."
-  },
-  State_3380_Name = {Text = "Hypnotiser"},
-  State_3380_WeaponDesc = {
-    Text = "Au début de la bataille, mélangez une [Confusion] dans votre pile de pioche."
-  },
   State_3381_Name = {
     Text = "Initialisation de la classe hyperdimensionnelle"
   },
   State_3382_Desc = {
-    Text = "Gagnez une quête. Complétez la quête pour recevoir des récompenses. [Event Placeholder]"
+    Text = "Obtenir une quête. Terminer la quête pour obtenir une récompense. [Événement de quête en attente]"
   },
   State_3383_Name = {
     Text = "Initialisation de la classe hyperdimensionnelle"
-  },
-  State_3385_Desc = {
-    Text = "Les dégâts actifs et de tentacule subis sont réduits de 33 %"
-  },
-  State_3385_Name = {
-    Text = "Bouclier Miroir"
-  },
-  State_3385_WeaponDesc = {
-    Text = "Les dégâts actifs et de tentacule subis sont réduits de 33 %"
   },
   State_3386_Desc = {
     Text = "Augmentation des dégâts, bouclier et guérison de l'équipementeur de [StateArg1]%. (temporaire)"
@@ -11076,13 +11510,13 @@ Notre camp
     Text = "Au début du combat, affaiblissez et rendez vulnérables tous les ennemis pendant 1 tour"
   },
   State_3392_Desc = {
-    Text = "Gagnez [Arg1] Force lorsque ramassé. Chaque fois qu'un \"Embryon\" est fusionné, gagnez [Arg2] Force ce tour-ci."
+    Text = "Après ramassage, gagnez [Arg1] force. Chaque fois qu'un «embryon» est fusionné, gagnez [Arg2] points de force pour ce tour"
   },
   State_3393_Desc = {
     Text = "Au début du tour, fusion d'embryon +30%. Tous vos effets de dévoration deviennent des dévotions infinies"
   },
-  State_3394_Name = {
-    Text = "Ajoutez 1 <DerivativeCardKeywords_4:\"Inspiration\"> à la pile de pioche"
+  State_3394_Desc = {
+    Text = "Ajoutez 1 carte <DerivativeCardKeywords_4:«inspiration»> à la pile de tirages"
   },
   State_3395_Desc = {
     Text = "Équipe Unique : Les dégâts de base de l'« Attaque » du porteur augmentent de 25%, et le bouclier de base de la « Défense » augmente de 25%. Lorsque vous jouez l'« Attaque » du porteur, obtenez une <PowerIconKeywords:Force> temporaire équivalente à <WeaponEffect_Num:[StateArg1]%> de l'Attaque du porteur, et lorsque vous jouez la « Défense » du porteur, obtenez une <AlertIconKeywords:Alerte> temporaire équivalente à <WeaponEffect_Num:[StateArg2]%> de la Défense du porteur. Si le royaume actuel est « Ultra », obtenez une <PowerIconKeywords:Force> temporaire et une <AlertIconKeywords:Alerte> temporaire lors de l'entrée dans le tour Ultra."
@@ -11103,7 +11537,7 @@ Notre camp
     Text = "<Rune_7:Écho>"
   },
   State_3402_Desc = {
-    Text = "\"Le Pic en Fer\" de Lusen augmente les dégâts de frappe lourde de [Layer]%."
+    Text = "«Pioche en fer» augmente les dégâts d'impact de [Layer] %"
   },
   State_3402_Name = {
     Text = "Dégâts augmentés pour attaque lourde"
@@ -11117,25 +11551,25 @@ Notre camp
   State_3403_Name = {
     Text = "Non Réveillé"
   },
-  State_3405_Name = {
-    Text = "Tous les ennemis voient leur <PowerIconKeywords:force> temporairement réduite de [Power:StateArg1] points, et les boucliers et <PowerIconKeywords:force> obtenus en 1 tour sont réduits de 50 %"
+  State_3405_Desc = {
+    Text = "Tous les ennemis perdent temporairement [Exhaustion:StateArg1] <ExhaustionIconKeywords:Force>, et leur Bouclier et leur Génération de <ExhaustionIconKeywords:Force> diminuent de 50 % pendant 1 tour"
   },
-  State_3406_Name = {
-    Text = "Obtenez [StateArg1] points de <PowerIconKeywords:force>"
+  State_3406_Desc = {
+    Text = "Obtenez [Power:StateArg1] <PowerIconKeywords:FOR>"
   },
-  State_3407_Name = {
+  State_3407_Desc = {
     Text = "Choisissez une carte de la pile de tirage à ajouter à votre main et réduisez sa consommation de puissance de -1"
   },
-  State_3408_Name = {
+  State_3408_Desc = {
     Text = "Gagnez <Posse:[DescArg1]> points de s-énergie. Dans ce combat, les dégâts de base de « décapitation » et de « mille mirages » augmentent de 10 %"
   },
-  State_3409_Name = {
+  State_3409_Desc = {
     Text = "Choisissez un éveillé pour gagner <Energy:[DescArg1]> points de folie"
   },
-  State_3410_Name = {
+  State_3410_Desc = {
     Text = "Cette carte augmente le taux critique et les dégâts critiques de 50%, inflige des dégâts perçants"
   },
-  State_3411_Name = {
+  State_3411_Desc = {
     Text = "Immunité <FragileIconKeywords:fragile>、<WeaknessIconKeywords:faiblesse>、<VulnerabilityIconKeywords:vulnérable> 1 tour. Gagne <Block:[Block:StateArg1]> points de bouclier"
   },
   State_3412_Desc = {
@@ -11157,10 +11591,10 @@ Notre camp
     Text = "Lors de la collecte, choisir 1 des 3 oraisons corrompues. Les oraisons corrompues sont plus puissantes que les oraisons normales, mais coûtent une carte lorsqu'elles sont jouées"
   },
   State_3416_Desc = {
-    Text = "Équipe Unique : au début du combat, obtient une Contre-attaque équivalente à <WeaponEffect_Num:[StateArg1]%> de la Défense du Porteur. Après avoir déclenché <DeathResistanceIconKeywords: Résistance à la mort>, obtient jusqu'à 2 couches de «berceau» au total : le Bouclier et la récupération de PV infligés par tous les alliés augmentent de <WeaponEffect_Num:[StateArg2]%>, retire 1 couche à la fin du tour. Si le Royaume actuel est «Caro», après avoir déclenché <DeathResistanceIconKeywords: Résistance à la mort>, Fusion d'Embryon <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Équipe Unique : Au début de la bataille, gagne une Contre-attaque égale à <WeaponEffect_Num:[StateArg1]%> de la Défense du Porteur. Après avoir déclenché la <DeathResistanceIconKeywords:Résistance à la mort>, gagne jusqu'à 2 charges de « berceau » au total : le Bouclier obtenu et les PV récupérés par tous les alliés +<WeaponEffect_Num:[StateArg2]%>, retire 1 charge à la fin du tour. Si le Royaume actuel est « Caro », après avoir déclenché la <DeathResistanceIconKeywords:Résistance à la mort>, <EmbryoFusionIconKeywords:Fusion d'Embryon> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_3416_WeaponDesc = {
-    Text = "Au début du combat, obtient <WeaponEffect_Num:[Counterattack:DescArg1]> couches de Contre-attaque. Après avoir déclenché <DeathResistanceIconKeywords: Résistance à la mort>, obtient jusqu'à 2 couches de «berceau» au total : le Bouclier et la récupération de PV infligés par tous les alliés augmentent de <WeaponEffect_Num:[StateArg2]%>, retire 1 couche à la fin du tour. Si le Royaume actuel est «Caro», après avoir déclenché <DeathResistanceIconKeywords: Résistance à la mort>, Fusion d'Embryon <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Après le début de la bataille, gagne <WeaponEffect_Num:[Counterattack:DescArg1]> charge(s) de Contre-attaque. Après avoir déclenché la <DeathResistanceIconKeywords:Résistance à la mort>, gagne jusqu'à 2 charge(s) de « berceau » au total : le bonus de Régénération de PV et le Bouclier accordés par tous les alliés augmentent de <WeaponEffect_Num:[StateArg2]%>, retire 1 charge à la fin du tour. Si le Royaume actuel est « Caro », après avoir déclenché la <DeathResistanceIconKeywords:Résistance à la mort>, <EmbryoFusionIconKeywords:Fusion d'Embryon> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_3418_Desc = {
     Text = "Après la fin du tour, perd la force temporaire"
@@ -11170,13 +11604,6 @@ Notre camp
   },
   State_3419_Desc = {
     Text = "Lors de la collecte, afficher 3 cartes avec des oraisons avancées ou maudites, choisir une pour lui conférer l'oraison correspondante"
-  },
-  State_3420_Desc = {
-    Text = "Chaque action inflige des saignements, la guérison peut réduire de moitié le nombre de couches de saignement"
-  },
-  State_3420_Name = {Text = "Sang"},
-  State_3420_WeaponDesc = {
-    Text = "Chaque action inflige des saignements, la guérison peut réduire de moitié le nombre de couches de saignement"
   },
   State_3421_Desc = {
     Text = "Au début du tour, ajouter 1 \"trident\" ayant obtenu [Arg1] de pouvoir durant ce tour à la main. Après avoir exalter, augmenter le pouvoir de toutes les \"trident\" dans la main de [Arg2]"
@@ -11204,15 +11631,6 @@ Notre camp
   },
   State_3425_WeaponDesc = {
     Text = "Lorsque la vie est inférieure à 50%([StateArg1]), l'intention se transforme en « impasse survivante » : enlève la fragilité, la faiblesse et l'état de poison, inflige 99 niveaux de fragilité et de faiblesse à notre équipe"
-  },
-  State_3429_Desc = {
-    Text = "Chaque action ajoute des saignements, la guérison peut supprimer l'effet de saignement"
-  },
-  State_3429_Name = {
-    Text = "Blessure grave"
-  },
-  State_3429_WeaponDesc = {
-    Text = "Chaque action ajoute des saignements, la guérison peut supprimer l'effet de saignement"
   },
   State_3430_Desc = {
     Text = "Après avoir libéré l'exaltation, gagnez [Arg1] points de contre-attaque. Si cela déclenche pour la 6ème fois dans cette bataille, doublez votre contre-attaque"
@@ -11287,24 +11705,6 @@ Notre camp
   State_3445_WeaponDesc = {
     Text = "Augmente la défense de [Layer]%"
   },
-  State_3446_Desc = {
-    Text = "Gagnez 5 couches de [Fuse]. Diminue de 1 lors de la joue d'une carte. Lorsque cela atteint 0, autodétruisez-vous, infligeant des dégâts d'Attaque * 2,5."
-  },
-  State_3446_Name = {
-    Text = "Grenade explosive"
-  },
-  State_3446_WeaponDesc = {
-    Text = "Gagnez 5 couches de [Fuse]. Diminue de 1 lors de la joue d'une carte. Lorsque cela atteint 0, autodétruisez-vous, infligeant des dégâts d'Attaque * 2,5."
-  },
-  State_3447_Desc = {
-    Text = "Gagnez 5 couches de [Fuse]. Diminue de 1 lors de la joue d'une carte. Lorsque cela atteint 0, autodétruisez-vous, infligeant des dégâts d'Attaque * 2,5."
-  },
-  State_3447_Name = {
-    Text = "Grenade explosive"
-  },
-  State_3447_WeaponDesc = {
-    Text = "Gagnez 5 couches de [Fuse]. Diminue de 1 lors de la joue d'une carte. Lorsque cela atteint 0, autodétruisez-vous, infligeant des dégâts d'Attaque * 2,5."
-  },
   State_3448_Desc = {
     Text = "Après chaque tour, activez tous les tentacules"
   },
@@ -11331,15 +11731,6 @@ Notre camp
   },
   State_3450_WeaponDesc = {
     Text = "Dégâts reçus -99%. Après avoir reçu des dégâts, perd 1 charge."
-  },
-  State_3451_Desc = {
-    Text = "À la mort, tous les éveillés gagnent 10 folie"
-  },
-  State_3451_Name = {
-    Text = "Écailles d'argent moribondes"
-  },
-  State_3451_WeaponDesc = {
-    Text = "À la mort, tous les éveillés gagnent 10 folie"
   },
   State_3452_Desc = {
     Text = "À chaque carte jouée, subit [StateArg1] dégâts et retire 1 couche. Si encore présent à la fin du tour, fait éclore une \"Créature Marine\", augmentant de 10% par couche de vie"
@@ -11519,21 +11910,6 @@ Notre camp
   State_3482_Desc = {
     Text = "L'effet de vulnérabilité infligé augmente de 25 %. Ajoutez 1 couche de vulnérabilité à tous les ennemis tous les 3 tours"
   },
-  State_3483_Desc = {
-    Text = "Chaque action ajoute des saignements, la guérison peut supprimer l'effet de saignement"
-  },
-  State_3483_Name = {
-    Text = "Blessure grave"
-  },
-  State_3483_WeaponDesc = {
-    Text = "Chaque action ajoute des saignements, la guérison peut supprimer l'effet de saignement"
-  },
-  State_3484_Desc = {
-    Text = "Gagnez de la force après avoir infligé des dégâts réels"
-  },
-  State_3484_Name = {
-    Text = "« Personnalité chaotique »"
-  },
   State_3485_Desc = {
     Text = "État@RituelDeLaLanterneActif"
   },
@@ -11563,21 +11939,6 @@ Notre camp
   },
   State_3490_Name = {
     Text = "Être parasité à nouveau"
-  },
-  State_3492_Desc = {
-    Text = "Chaque tour pair réduit la force de notre équipe de [Layer]"
-  },
-  State_3492_Name = {
-    Text = "Désamorcer"
-  },
-  State_3495_Desc = {
-    Text = "Chaque action ajoute [Layer] saignement"
-  },
-  State_3495_Name = {
-    Text = "Blessure grave"
-  },
-  State_3495_WeaponDesc = {
-    Text = "Chaque action ajoute [Layer] de saignement, la guérison peut supprimer l'effet de saignement"
   },
   State_34964_Desc = {
     Text = "Après le début du tour, obtenez 10 % de <PainWord:endurance> basé sur votre santé maximale."
@@ -11646,7 +12007,7 @@ Notre camp
     Text = "État@Chance de l'épée longue prototype"
   },
   State_35120_Desc = {
-    Text = "Pour chaque instance de Dégâts Directs reçus, appliquez [StateArg1] <plural value=\"[Poison:StateArg1]\" singular=\"charge\" plural=\"charges\"> de Poison à l'attaquant, pendant [Layer] <plural value=\"[Layer]\" singular=\"tour\" plural=\"tours\">."
+    Text = "Pour chaque instance de Dégâts Directs reçus, appliquez [StateArg1] <plural value=\"[StateArg1]\" singular=\"charge\" plural=\"charges\"> de Poison à l'attaquant, pendant [Layer] <plural value=\"[Layer]\" singular=\"tour\" plural=\"tours\">."
   },
   State_35120_Name = {
     Text = "Fleur immortelle sur la boue"
@@ -11712,7 +12073,7 @@ Notre camp
     Text = "Après avoir joué, affaiblissez tous les ennemis pour [StateArg1] tours"
   },
   State_3523_Name = {
-    Text = "<Rune_2_High:Faiblesse avancée>"
+    Text = "<Rune_1_High:Faiblesse avancée>"
   },
   State_3524_Desc = {
     Text = "Augmentation des dégâts subis de [Layer] points"
@@ -11723,17 +12084,8 @@ Notre camp
   State_3524_WeaponDesc = {
     Text = "Augmentation des dégâts subis de [Layer] points"
   },
-  State_3525_Desc = {
-    Text = "Chaque fois que mon équipe joue une carte, applique 2 piles de [Bind]."
-  },
-  State_3525_Name = {
-    Text = "« Région Est - Offre Spéciale »"
-  },
-  State_3525_WeaponDesc = {
-    Text = "Chaque fois que mon équipe joue une carte, applique 2 piles de [Bind]."
-  },
   State_35264_Desc = {
-    Text = "Ce tour, \"Le Magicien\" gagne 1 couche de Fantasme pour chaque carte jouée."
+    Text = "Ce tour, après avoir joué une carte, le «sorcier» gagne 1 couche de fantasme"
   },
   State_35264_Name = {
     Text = "Enregistrement de Déplacement d'Ombre"
@@ -11790,22 +12142,22 @@ Notre camp
     Text = "Augmenter la consommation d'arithmetica de la carte de [Layer] points. Cet effet négatif sera supprimé à la fin du tour ou après avoir joué la carte."
   },
   State_3535_Name = {
-    Text = "<SlowColour:Lent temporaire>"
+    Text = "<SlowColour:Ralentissement temporaire [Layer]>"
   },
   State_3535_WeaponDesc = {
     Text = "Augmenter la consommation d'arithmetica de la carte de [Layer] points"
   },
-  State_3536_Name = {
+  State_3536_Desc = {
     Text = "Utilisable 3 fois en combat de boss"
   },
   State_3537_Desc = {
-    Text = "Obtenez un sceau lors de l'obtention de \"l'offrande naïve\""
+    Text = "Obtenez une Oraison après avoir obtenu « Cadeau innocent »."
   },
   State_3537_Name = {
     Text = "État@Chapitre 1_Résonance 4"
   },
   State_3537_WeaponDesc = {
-    Text = "Obtenez un sceau lors de l'obtention de \"l'offrande naïve\""
+    Text = "Obtenez une Oraison après avoir obtenu « Cadeau innocent »."
   },
   State_3538_Desc = {
     Text = "Utiliser \"Retour naïf\" pour augmenter la récupération de folie"
@@ -11849,24 +12201,6 @@ Notre camp
   },
   State_3545_WeaponDesc = {
     Text = "Pour chaque carte jouée, gagnez [StateArg1]% de résistance à la mort. En gagnant une résistance à la mort, récupérez [StateArg2] points de vie"
-  },
-  State_3546_Desc = {
-    Text = "Chaque fois que mon équipe joue une carte, applique [Layer] piles de [Bind]."
-  },
-  State_3546_Name = {
-    Text = "« Région Est - Offre Spéciale »"
-  },
-  State_3546_WeaponDesc = {
-    Text = "Chaque fois que mon équipe joue une carte, applique [Layer] piles de [Bind]."
-  },
-  State_3547_Desc = {
-    Text = "Chaque fois que mon équipe joue une carte, applique [Layer] piles de [Bind]."
-  },
-  State_3547_Name = {
-    Text = "« Région Est - Offre Spéciale »"
-  },
-  State_3547_WeaponDesc = {
-    Text = "Chaque fois que mon équipe joue une carte, applique [Layer] piles de [Bind]."
   },
   State_3548_Desc = {
     Text = "Lorsque vous le piochez, vous êtes affaibli pendant 1 tour. Après usage, affaiblissez tous les ennemis pendant 1 tour. Ne peut pas être vendu"
@@ -11937,12 +12271,6 @@ Notre camp
   },
   State_3561_Name = {
     Text = "État@CléD'ArgentDesRêves:CompteurTranchementFou"
-  },
-  State_3562_Desc = {
-    Text = "Après la mort, la force des autres alliés augmente de [Layer]"
-  },
-  State_3562_Name = {
-    Text = "Mort-vivant"
   },
   State_35635_Name = {
     Text = "État @réveilleur Casiah objets à distance autorisés à activer"
@@ -12017,18 +12345,11 @@ Notre camp
   State_3568_WeaponDesc = {
     Text = "Lorsque Ramona inflige des dégâts, elle obtient [StateArg1] points de calcul"
   },
-  State_3570_Name = {
+  State_3570_Desc = {
     Text = "Pioche +2 cartes au début du prochain tour"
   },
   State_3571_Name = {
     Text = "Immunité temporaire à la faiblesse"
-  },
-  State_3572_Desc = {
-    Text = "Les monstres qu'il invoque infligent des dégâts doublés"
-  },
-  State_3572_Name = {Text = "Commandant"},
-  State_3572_WeaponDesc = {
-    Text = "Les monstres qu'il invoque infligent des dégâts doublés"
   },
   State_3573_Desc = {
     Text = "Les premiers dégâts reçus chaque tour sont multipliés par 5"
@@ -12040,16 +12361,16 @@ Notre camp
   State_3574_Desc = {
     Text = "Après avoir joué deux cartes du même éveillé, cet éveillé gagne 10 points de folie"
   },
-  State_35768_Name = {
+  State_35768_Desc = {
     Text = "Gagnez 300 points de s'énergie"
   },
-  State_35769_Name = {
+  State_35769_Desc = {
     Text = "Gagnez 1 point d'arthmetica"
   },
-  State_35770_Name = {
+  State_35770_Desc = {
     Text = "Dissipe <IntoxicationIconKeywords:empoisonnement>, scellé, <SlowIconKeywords:lenteur>"
   },
-  State_35771_Name = {
+  State_35771_Desc = {
     Text = "Obtenez des boucliers égaux à [DescArg1]% (<Block:[DescArg2]>) de votre santé max"
   },
   State_35772_Name = {
@@ -12160,9 +12481,6 @@ Notre camp
   State_3593_WeaponDesc = {
     Text = "Les dégâts de <IntoxicationIconKeywords:poison> infligés par l'équipé augmentent de <WeaponEffect_Num:[StateArg1]%>. \"Attaque\" inflige <WeaponEffect_Num:[Poison:DescArg1]> couches de <IntoxicationIconKeywords:poison> à l'ennemi ciblé. Cet effet peut se produire jusqu'à 3 fois par tour"
   },
-  State_3596_Name = {
-    Text = "Cœur d'argent résiduel"
-  },
   State_35970_Desc = {
     Text = "Après la mort, appliquez 1 tour de <VulnerabilityIconKeywords:vulnérable> aux joueurs"
   },
@@ -12175,12 +12493,6 @@ Notre camp
   State_35971_Name = {
     Text = "Coquille d'œuf"
   },
-  State_3597_Name = {
-    Text = "Cœur d'argent résiduel"
-  },
-  State_3598_Name = {
-    Text = "Cœur d'argent résiduel"
-  },
   State_3599_Desc = {
     Text = "En jouant une carte ayant un coût en arithmetica réel de 4 ou plus, le coût en arithmetica des autres cartes en main est réduit de 1"
   },
@@ -12188,9 +12500,6 @@ Notre camp
     Text = "Après la mort, génère un \"Enfant du Rêve\" à l'endroit"
   },
   State_36006_Name = {Text = "Tank"},
-  State_3600_Name = {
-    Text = "Cœur d'argent résiduel"
-  },
   State_36013_Desc = {
     Text = "Cet état est également considéré comme un <SacrificeKeyWord:sacrifice>, au début du prochain tour, gagnez [Layer] couches de l'état <SacrificeKeyWord:sacrifice>"
   },
@@ -12218,7 +12527,7 @@ Notre camp
     Text = "Après la mort, s'il y a d'autres alliés, génère un \"Enfant du Rêve\""
   },
   State_36024_Name = {Text = "Tank"},
-  State_3603_Name = {
+  State_3603_Desc = {
     Text = "Utilisable 2 fois en combat de boss, retourne en main après la première utilisation"
   },
   State_3604_Desc = {
@@ -12239,7 +12548,7 @@ Notre camp
   State_3607_WeaponDesc = {
     Text = "Lorsqu'un réveil de gnose est activé, le réveilleur obtient une augmentation spéciale de capacité pour cette bataille. Les réveils de gnose répétés ne s'accumulent pas en effet"
   },
-  State_3608_Name = {
+  State_3608_Desc = {
     Text = "Tous les alliés gagnent [StateArg1] points de folie"
   },
   State_36092_Desc = {
@@ -12258,11 +12567,11 @@ Notre camp
   State_36094_Name = {
     Text = "Hôte de la Conscience Spirituelle"
   },
-  State_3609_Name = {
+  State_3609_Desc = {
     Text = "Dans une bataille de chef, une carte peut être utilisée 2 fois et après la première utilisation, revient à la main, la carte piochée ce tour coûte moins 1 en calcul"
   },
   State_36111_Desc = {
-    Text = "Lors de la mort, ajoutez 1 \"Prolifération de Coral\" à la main du joueur."
+    Text = "Après la mort, ajoute une carte «Excroissance de corail» à la main du joueur"
   },
   State_36111_Name = {
     Text = "Corail parasite"
@@ -12291,8 +12600,8 @@ Notre camp
   State_3612_WeaponDesc = {
     Text = "État@PrologueMonstrePassif13"
   },
-  State_36136_Name = {
-    Text = "Tant qu'elle est en main, subit [StateArg1] <FixedDamage:DGT Purs> pour chaque autre carte jouée."
+  State_36136_Desc = {
+    Text = "Tant que cette carte est en main, subissez [StateArg1] <FixedDamage:DGT Purs> pour chaque autre carte jouée"
   },
   State_3613_Desc = {
     Text = "État@PrologueMonstrePassif10"
@@ -12313,7 +12622,7 @@ Notre camp
     Text = "État@PrologueMonstrePassif11"
   },
   State_36152_Desc = {
-    Text = "À la fin du tour, subit des dégâts équivalents aux couches, puis retire 50 % des couches de <SacrificeKeyWord:sacrifice>. Le <SacrificeKeyWord:sacrifice> est transféré au combat suivant."
+    Text = "À la fin du tour, subit des dégâts équivalents aux couches, puis retire 50 % des couches de <SacrificeKeyWord:sacrifice>. Le sacrifice est transféré au combat suivant."
   },
   State_36152_Name = {
     Text = "<SacrificeKeyWord:Sacrifice>"
@@ -12336,10 +12645,10 @@ Notre camp
   State_3616_WeaponDesc = {
     Text = "État@PrologueMonstrePassif14"
   },
-  State_36173_Name = {
+  State_36173_Desc = {
     Text = "Utilisable [DescArg1] fois en combat de boss"
   },
-  State_36174_Name = {
+  State_36174_Desc = {
     Text = "(Il reste [Layer] fois)"
   },
   State_3617_Desc = {
@@ -12351,15 +12660,8 @@ Notre camp
   State_3617_WeaponDesc = {
     Text = "État@PrologueMonstrePassif15"
   },
-  State_36182_Name = {
+  State_36182_Desc = {
     Text = "Obtenez des boucliers égaux à [DescArg1]% (<Block:[DescArg2]>) de votre santé max et récupérez la même quantité de vie. Les boucliers augmentent avec la santé perdue"
-  },
-  State_3618_Desc = {
-    Text = "En recevant des dégâts réels, gagnez un bouclier"
-  },
-  State_3618_Name = {Text = "tampon"},
-  State_3618_WeaponDesc = {
-    Text = "En recevant des dégâts réels, gagnez un bouclier"
   },
   State_36196_Desc = {
     Text = "Les dégâts de \"frappe\" de Lotan augmentent de 30 %"
@@ -12389,7 +12691,7 @@ Notre camp
     Text = "Pour chaque carte jouée par le Croyant Primordial, piochez [StateArg1] cartes"
   },
   State_3622_Desc = {
-    Text = "Améliore les effets de compétence de \"Chasseur de Crâne Enragé\" et \"Le Décédé\", gagnant [StateArg1] STR Temporaire au début de chaque tour, et augmentant de [StateArg1] points pour chaque couche de \"Marque de Chasse\"."
+    Text = "Renforcer les compétences de«chasseur déchaîné»et«mort vivant», à chaque début de tour obtenir [StateArg1] points de force temporaire, chaque couche de«marque de chasse»augmente de [StateArg1] points"
   },
   State_3622_Name = {
     Text = "Marque de chasse"
@@ -12416,20 +12718,20 @@ Notre camp
   State_3628_Name = {
     Text = "État@DéfenseBriséeAprèsJeu"
   },
-  State_3629_Name = {
+  State_3629_Desc = {
     Text = "Pioche 2 cartes"
   },
-  State_3630_Name = {
+  State_3630_Desc = {
     Text = "Applique 2 couches <VulnerabilityIconKeywords:vulnérable> à tous les ennemis"
   },
   State_36315_Desc = {
     Text = "À la fin du tour, gagne [Layer] points de force"
   },
   State_36315_Name = {Text = "Bénie"},
-  State_3631_Name = {
+  State_3631_Desc = {
     Text = "Gagnez 2 points d'arthmetica"
   },
-  State_3632_Name = {
+  State_3632_Desc = {
     Text = "Obtenez <Energy:[DescArg1]> points de folie"
   },
   State_36332_Desc = {
@@ -12444,7 +12746,7 @@ Notre camp
   State_36334_Name = {
     Text = "Appel des Visages Cachés"
   },
-  State_3633_Name = {
+  State_3633_Desc = {
     Text = "Inflige 2 couches de <WeaknessIconKeywords:Faiblesse> à tous les ennemis"
   },
   State_36346_Desc = {
@@ -12453,10 +12755,10 @@ Notre camp
   State_36346_Name = {
     Text = "Graine de Naissance"
   },
-  State_3634_Name = {
-    Text = "Ajoutez 2 cartes <DerivativeCardKeywords_4:\"Inspiration\"> à votre pile de pioche."
+  State_3634_Desc = {
+    Text = "Ajoutez 2 cartes <DerivativeCardKeywords_4:«inspiration»> à la pile de tirages"
   },
-  State_3635_Name = {
+  State_3635_Desc = {
     Text = "Les autres éveillés gagnent <Energy:[DescArg1]> points de folie"
   },
   State_36360_Desc = {
@@ -12517,7 +12819,7 @@ Notre camp
     Text = "Chrono du défunt"
   },
   State_3646_Desc = {
-    Text = "HP ne peut pas descendre en dessous de 1. En cas de dommages fatals, l'intention change en Impasse Survivante. [Impasse Survivante] : Restituer 100 % des HP Max, doubler la Force, et Améliorer les compétences suivantes."
+    Text = "La vie ne peut pas descendre en dessous de 1. Lorsque des dégâts fatals sont subis, l'intention sera remplacée par impasse survivante. [impasse survivante]: Restaure 100% de la vie maximale, double la puissance, renforce les compétences ultérieures"
   },
   State_3646_Name = {
     Text = "Survivre dans l'adversité"
@@ -12616,11 +12918,11 @@ Notre camp
     Text = "La Descente Finale de Lémuria"
   },
   State_36636_Desc = {
-    Text = "Lorsque vous atteignez 5 couches, libérez \"La Gloire de Lémurie !\", causant des dégâts massifs et invoquant les proches."
+    Text = "À 5 couches, libère «Gloire de Lemuria!», infligeant de lourds dégâts et appelant les familiers"
   },
   State_36636_Name = {Text = "Naissance"},
   State_36637_Desc = {
-    Text = "Lorsque vous atteignez 5 couches, libérez \"Pour Lémurie !\", causant des dégâts massifs et invoquant les proches."
+    Text = "À 5 couches, libère «Pour Lemuria!», infligeant de lourds dégâts et appelant les familiers"
   },
   State_36637_Name = {Text = "Naissance"},
   State_3663_Desc = {
@@ -12658,7 +12960,7 @@ Notre camp
     Text = "Équipe unique : Les <RetaliateIconKeywords: Contre-attaque> infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg4]%>. Après avoir joué une carte, le porteur reçoit une <RetaliateIconKeywords: Contre-attaque> équivalente à <WeaponEffect_Num:[StateArg1]%> de sa défense, jusqu'à 2 fois par tour. Si elle entre dans l'Espace Hyperspatial, le porteur obtient également <WeaponEffect_Num:[StateArg2]> points de Fureur. Après avoir libéré l'Exaltation, tous les ennemis perdent une Force Temporaire équivalente à <WeaponEffect_Num:[StateArg3]%> de la défense du porteur."
   },
   State_3667_WeaponDesc = {
-    Text = "Le <RetaliateIconKeywords:Contre-attaque> causé par le porteur augmente de <WeaponEffect_Num:[StateArg4] %>. Après avoir joué une carte, le porteur obtient <WeaponEffect_Num:[Counterattack:DescArg1]> points de <RetaliateIconKeywords:Contre-attaque>, pouvant se déclencher jusqu'à 2 fois par tour. Si elle entre dans l'Espace Hyperspatial, le porteur obtient également <WeaponEffect_Num:[StateArg2]> points de Fureur. Après avoir libéré l'exaltation, tous les ennemis voient temporairement leur <PowerIconKeywords:Force> réduite de <WeaponEffect_Num:[Power:DescArg2]> points."
+    Text = "Le <RetaliateIconKeywords:Contre-attaque> causé par le porteur augmente de <WeaponEffect_Num:[StateArg4] %>. Après avoir joué une carte, le porteur obtient <WeaponEffect_Num:[Counterattack:DescArg1]> points de <RetaliateIconKeywords:Contre-attaque>, pouvant se déclencher jusqu'à 2 fois par tour. Si elle entre dans l'Espace Hyperspatial, le porteur obtient également <WeaponEffect_Num:[StateArg2]> points de Fureur. Après avoir libéré l'exaltation, tous les ennemis voient temporairement leur Force réduite de <WeaponEffect_Num:[Power:DescArg2]> points."
   },
   State_3668_Desc = {
     Text = "État@MarqueurGardienJardinAltéré"
@@ -12687,16 +12989,7 @@ Notre camp
   State_3673_Name = {
     Text = "Cendres brûlantes de l'étoile noire de la création"
   },
-  State_3674_Desc = {
-    Text = "À la fin du tour, réduisez de 10 la folie de tous les éveillés"
-  },
-  State_3674_Name = {
-    Text = "Anéantissement"
-  },
-  State_3674_WeaponDesc = {
-    Text = "À la fin du tour, réduisez de 10 la folie de tous les éveillés"
-  },
-  State_3675_Name = {
+  State_3675_Desc = {
     Text = "Tire le nombre de cartes défaussées + 1 carte"
   },
   State_3676_Desc = {
@@ -12737,22 +13030,13 @@ Notre camp
     Text = "Chaque fois qu'un dommage est infligé, appliquez [Arg1] couches de poison à la cible. Si le nombre d'activations dans ce combat atteint 25, déclenchez immédiatement le poison sur tous les ennemis"
   },
   State_3681_Desc = {
-    Text = "Lorsqu'il inflige des dégâts non bloqués, applique [DescArg1] charges de <BrokenCard:Sabotage> sur 2 «Cartes d'instruction» aléatoires."
+    Text = "En infligeant des DGT non bloqués, laisse [DescArg1] charges de <BrokenCard:Sabotage> sur 2 « Cartes d'instruction » aléatoires."
   },
   State_3681_Name = {
     Text = "Jenkins Éveil!"
   },
   State_3681_WeaponDesc = {
     Text = "Au début du prochain tour, obtenez un bouclier équivalent à la vie perdue au tour précédent"
-  },
-  State_3682_Desc = {
-    Text = "Pour chaque 10% de vie perdue, tous les réveilleurs gagnent 10 de folie, et la mort augmente les dégâts de tentacule"
-  },
-  State_3682_Name = {
-    Text = "Cœur d'argent profondément enfoui"
-  },
-  State_3682_WeaponDesc = {
-    Text = "Pour chaque 10% de vie perdue, tous les réveilleurs gagnent 10 de folie, et la mort augmente les dégâts de tentacule"
   },
   State_3683_Desc = {
     Text = "Équipe unique : Les soins causés par les cartes d'instruction du porteur augmentent de <WeaponEffect_Num:[StateArg2] %>. Avant que le porteur ne libère « Exaltation », les autres éveilleurs reçoivent <WeaponEffect_Num:[StateArg1]> points de Fureur. Si notre équipe est dans un état de <VulnerabilityIconKeywords: Vulnérable>, l'effet est doublé."
@@ -12768,13 +13052,6 @@ Notre camp
   },
   State_3684_WeaponDesc = {
     Text = "Après avoir subi 1 point de dégâts, réduisez 1 couche. Lorsque le nombre de couches atteint 0, passez en mode défense"
-  },
-  State_3685_Desc = {
-    Text = "Lorsque vous le piochez, perdez 1 point d’arithmetica et piochez 1 carte"
-  },
-  State_3685_Name = {Text = "Confusion"},
-  State_3685_WeaponDesc = {
-    Text = "Lorsque vous le piochez, perdez 1 point d’arithmetica et piochez 1 carte"
   },
   State_3686_Desc = {
     Text = "Lorsque vous le piochez, perdez 1 point d’arithmetica et piochez 1 carte"
@@ -12833,9 +13110,6 @@ Notre camp
   State_3698_Name = {
     Text = "<Rune_13:Distorsion>"
   },
-  State_3699_Name = {
-    Text = "Cœur d'argent résiduel"
-  },
   State_3700_Desc = {
     Text = "Augmente l'attaque de [Layer]%"
   },
@@ -12887,13 +13161,6 @@ Notre camp
   State_3709_WeaponDesc = {
     Text = "À la fin du tour impair, chaque point d'arithmétique restante vous permet de piocher 1 carte au début du prochain tour"
   },
-  State_3711_Desc = {
-    Text = "Chaque action cause [Layer] saignement"
-  },
-  State_3711_Name = {Text = "Sang"},
-  State_3711_WeaponDesc = {
-    Text = "Chaque action inflige [Layer] de saignement, la guérison peut réduire de moitié le nombre de couches de saignement"
-  },
   State_3712_Desc = {
     Text = "Après avoir joué une carte, consommez-la, la carte de commandement inflige 3 fois les dégâts et la protection, pendant 1 tour"
   },
@@ -12933,15 +13200,6 @@ Notre camp
   },
   State_3721_WeaponDesc = {
     Text = "Après avoir joué, la carte ne sera pas mise dans la défausse et ne pourra pas être utilisée à nouveau dans ce combat"
-  },
-  State_3722_Desc = {
-    Text = "Chaque fois que des dégâts sont causés, augmente temporairement les dégâts de tentacule [StateArg1], empilable jusqu'à 5 fois. Lorsqu'il est au maximum, générez un tentacule"
-  },
-  State_3722_Name = {
-    Text = "Sceptre du prêtre des créations"
-  },
-  State_3722_WeaponDesc = {
-    Text = "Chaque fois que des dégâts sont causés, augmente temporairement les dégâts de tentacule [StateArg1], empilable jusqu'à 5 fois. Lorsqu'il est au maximum, générez un tentacule"
   },
   State_3723_Name = {
     Text = "Miroir noir de la création"
@@ -12985,8 +13243,8 @@ Notre camp
   State_3733_Desc = {
     Text = "À la fin du tour impair, l'arithmétique restante se transforme en pioche supplémentaire pour le tour suivant ; à la fin du tour pair, les cartes restantes se transforment en arithmétique supplémentaire pour le tour suivant"
   },
-  State_3735_Name = {
-    Text = "Les couches de \"poison\" de notre équipe sont réduites de moitié"
+  State_3735_Desc = {
+    Text = "Charges de Poison sur votre équipe –50 %"
   },
   State_3738_Desc = {
     Text = "À la fin du tour, fusion d'embryon +15%, si un embryon est en main, récupère [Arg1] PV"
@@ -13004,7 +13262,7 @@ Notre camp
     Text = "État@Compteur de critiques du démon sucré"
   },
   State_3741_Desc = {
-    Text = "Au début du tour 3, ajoutez 1 carte \"Échos du Passé—Défaussez toutes les cartes, réinitialisez la Vie et le Bouclier actuels à l'état de la fin du tour précédent. Conservez, Épuisez.\" à votre main."
+    Text = "Au début du 3e tour, ajoutez 1 carte «Écho du passé—Défaussez toutes les cartes en main, la vie et le bouclier actuels reviennent à l'état de la fin du tour précédent. Conservez, consommez.» à votre main"
   },
   State_3742_Desc = {
     Text = "Après avoir joué, affaiblissez tous les ennemis pour [StateArg1] tours"
@@ -13021,19 +13279,19 @@ Notre camp
   State_3744_Name = {
     Text = "Compteur du miroir rituel de Memphis des créations"
   },
-  State_3747_Name = {
+  State_3747_Desc = {
     Text = "Choisissez une carte de la pile de tirage à ajouter à votre main"
   },
-  State_3748_Name = {
+  State_3748_Desc = {
     Text = "Le taux critique des dégâts infligés augmente de [DescArg1] % et les dégâts critiques augmentent de [DescArg2] %"
   },
-  State_3750_Name = {
+  State_3750_Desc = {
     Text = "Taux critique temporaire +[DescArg1]%. Dans ce combat, les dégâts de base de \"décapitation\" et \"mille mirages\" augmentent de 5%"
   },
-  State_3751_Name = {
-    Text = "Obtenez [StateArg1] points de <PowerIconKeywords:force>"
+  State_3751_Desc = {
+    Text = "Obtenez [Power:StateArg1] <PowerIconKeywords:FOR>"
   },
-  State_3752_Name = {
+  State_3752_Desc = {
     Text = "Gagnez <Posse:[DescArg1]> points de s-énergie. Gagnez <Block:[Block:StateArg1]> points de bouclier"
   },
   State_3753_Desc = {
@@ -13134,7 +13392,7 @@ Notre camp
     Text = "Subir des dégâts au début du tour"
   },
   State_3774_Desc = {
-    Text = "Chaque fois que vous libérez l'exaltation, obtenez une <Contamination toxique> pouvant infliger [Arg1] points de poison. À la fin du tour, si vous avez 3 <Contamination toxique> en main, vous pouvez les combiner pour créer une <Toxicité active> qui déclenche le poison."
+    Text = "Obtenez 1 « Contamination toxique » pouvant infliger [Arg1] Poison lors de l'utilisation d'Exaltation. À la fin du tour, pour chaque tranche de 3 cartes « Contamination toxique » en main, synthétisez 1 « Toxicité active » qui déclenche Poison."
   },
   State_3776_Desc = {
     Text = "Chaque fois que vous subissez des dégâts actifs, accumulez une couche de « vigilance ». Lorsque la vigilance atteint 3 couches, reculez"
@@ -13166,15 +13424,6 @@ Notre camp
   State_3779_WeaponDesc = {
     Text = "Limite de tentacules -2. À la fin du tour, tous les tentacules attaquent une fois de plus"
   },
-  State_3781_Desc = {
-    Text = "Au début du tour, appliquez la \"Malédiction de Stase\" aux 2 cartes du dessus du deck"
-  },
-  State_3781_Name = {
-    Text = "« Œil maudit des abysses »"
-  },
-  State_3781_WeaponDesc = {
-    Text = "Au début du tour, appliquez la \"Malédiction de Stase\" aux 2 cartes du dessus du deck"
-  },
   State_3782_Desc = {
     Text = "Unique à l'équipe : Au début de l'exploration, ajoute une carte \"Défense\" de l'équipé au deck. Le bouclier de \"Défense\" de l'équipé augmente de <WeaponEffect_Num:[StateArg1]%>"
   },
@@ -13191,7 +13440,7 @@ Notre camp
     Text = "L'unique de l'équipe : Les dégâts de base des cartes de commandement de l'équipement augmentent de <WeaponEffect_Num:[StateArg1]%>, le bouclier et la vie récupérée augmentent de <WeaponEffect_Num:[StateArg2]%>"
   },
   State_3784_WeaponDesc = {
-    Text = "Les dégâts de base de la carte de commande de l'équipement augmentent de <WeaponEffect_Num:[StateArg1]%>, et les boucliers et les soins augmentent de <WeaponEffect_Num:[StateArg2]%"
+    Text = "Les dégâts de base de la carte de commande de l'équipement augmentent de <WeaponEffect_Num:[StateArg1]%>, et les boucliers et les soins augmentent de <WeaponEffect_Num:[StateArg2]%>"
   },
   State_3786_Desc = {
     Text = "Tu es ciblé ! Après activation, tous les monstres gagnent [StateArg1] points de force temporaire, retire la marque de plongée de cette commande"
@@ -13249,15 +13498,6 @@ Notre camp
   },
   State_3794_Name = {
     Text = "État@Dégâts critiques de l'épée longue prototype"
-  },
-  State_3796_Desc = {
-    Text = "Pour chaque 20% de vie perdue, tous les réveilleurs gagnent 10 de folie, et la mort augmente les dégâts de tentacule"
-  },
-  State_3796_Name = {
-    Text = "Particules d'argent précipitées"
-  },
-  State_3796_WeaponDesc = {
-    Text = "Pour chaque 20% de vie perdue, tous les réveilleurs gagnent 10 de folie, et la mort augmente les dégâts de tentacule"
   },
   State_3797_Desc = {
     Text = "Chaque fois que vous subissez des dégâts, obtenez [StateArg1] points de pouvoir temporaire qui sont retirés au début du tour"
@@ -13335,12 +13575,6 @@ Notre camp
   State_3808_WeaponDesc = {
     Text = "État@Changement de vie actuelle générique"
   },
-  State_3810_Desc = {
-    Text = "Après la mort, la force des autres alliés augmente"
-  },
-  State_3810_Name = {
-    Text = "Mort-vivant"
-  },
   State_3811_Desc = {
     Text = "État@PrologueRéinitialisationDeck0_1_4_1"
   },
@@ -13354,7 +13588,7 @@ Notre camp
     Text = "Immunité à la faiblesse"
   },
   State_3815_Desc = {
-    Text = "À la fin du tour, tous les réveilleurs perdent [Layer] points d'aleimus."
+    Text = "À la fin du tour, tous les Corps éveillés perdent [Layer] Aliemus."
   },
   State_3815_Name = {
     Text = "<EnergyColour:Vide>"
@@ -13411,7 +13645,7 @@ Notre camp
   State_3827_WeaponDesc = {
     Text = "La régénération de vie de l'équipement augmente de <WeaponEffect_Num:[StateArg1] %>. Après avoir libéré l'exaltation, au début du tour suivant, régénérez <WeaponEffect_Num:[DescArg1] %> de vie perdue"
   },
-  State_3830_Name = {
+  State_3830_Desc = {
     Text = "Prend effet 1 fois supplémentaire"
   },
   State_3831_Name = {
@@ -13435,10 +13669,10 @@ Notre camp
   State_3836_Desc = {Text = "Test 123"},
   State_3836_Name = {Text = "Test 123"},
   State_3837_Desc = {
-    Text = "Équipe Unique : La Fureur générée par le Porteur +<WeaponEffect_Num:[StateArg1]%>, et le <IntoxicationIconKeywords:Poison> infligé par le Porteur +<WeaponEffect_Num:[StateArg2]%>.\nAprès que le Porteur inflige des Dégâts Directs, tous les Éveilleurs gagnent des Dommages critiques temporaires égaux à <WeaponEffect_Num:[StateArg3]%> des Dégâts Critiques de base du Porteur.\nSi le Royaume inclut Aequor, la Limite des tentacules +1 et un Tentacule apparaît au début du combat."
+    Text = "Équipe Unique : La Fureur générée par le Porteur +<WeaponEffect_Num:[StateArg1]%>, et le Poison infligé par le Porteur +<WeaponEffect_Num:[StateArg2]%>.\nAprès que le Porteur inflige des Dégâts Directs, tous les Éveilleurs gagnent des Dommages critiques temporaires égaux à <WeaponEffect_Num:[StateArg3]%> des Dégâts Critiques de base du Porteur.\nSi le Royaume inclut Aequor, la Limite des tentacules +1 et un Tentacule apparaît au début du combat."
   },
   State_3837_WeaponDesc = {
-    Text = "La Fureur générée par le Porteur +<WeaponEffect_Num:[StateArg1]%>, et le <IntoxicationIconKeywords:Poison> infligé par le Porteur +<WeaponEffect_Num:[StateArg2]%>.\nAprès que le Porteur inflige des Dégâts Directs, les Dommages critiques temporaires de tous les Éveilleurs +<WeaponEffect_Num:[DescArg1]%>.\nSi le Royaume inclut Aequor, la Limite des tentacules +1 et un Tentacule apparaît au début du combat."
+    Text = "La Fureur générée par le Porteur +<WeaponEffect_Num:[StateArg1]%>, et le Poison infligé par le Porteur +<WeaponEffect_Num:[StateArg2]%>.\nAprès que le Porteur inflige des Dégâts Directs, les Dommages critiques temporaires de tous les Éveilleurs +<WeaponEffect_Num:[DescArg1]%>.\nSi le Royaume inclut Aequor, la Limite des tentacules +1 et un Tentacule apparaît au début du combat."
   },
   State_3839_Desc = {
     Text = "Au début de la bataille, pour chaque carte de symptôme dans la pioche, gagnez [Arg1] points de pouvoir. Toutes vos cartes de symptôme obtiennent l'illusion"
@@ -13453,15 +13687,6 @@ Notre camp
   State_3842_Name = {Text = "Faiblesse"},
   State_3842_WeaponDesc = {
     Text = "Tous les dégâts infligés sont réduits de [DescArg1] %"
-  },
-  State_3843_Desc = {
-    Text = "Chaque action ajoute [Layer] saignement"
-  },
-  State_3843_Name = {
-    Text = "Blessure grave"
-  },
-  State_3843_WeaponDesc = {
-    Text = "Chaque action ajoute [Layer] de saignement, la guérison peut supprimer l'effet de saignement"
   },
   State_3844_Desc = {
     Text = "Tous les dégâts du saut de baleine +1"
@@ -13605,12 +13830,6 @@ Notre camp
   State_3874_Name = {
     Text = "État@Restauration des cartes du carillon"
   },
-  State_3876_Desc = {
-    Text = "Chaque tour pair réduit la force de notre équipe"
-  },
-  State_3876_Name = {
-    Text = "« Trou du Rêve de Mort »"
-  },
   State_3878_Desc = {
     Text = "Pour chaque 2 points de vie perdus, gagne [Layer] points de bouclier au début du prochain tour"
   },
@@ -13665,7 +13884,7 @@ Notre camp
   State_3888_WeaponDesc = {
     Text = "Les explosions de folie de tous les réveilleurs ne peuvent pas être utilisées"
   },
-  State_3890_Name = {
+  State_3890_Desc = {
     Text = "Pioche + [DescArg1] carte(s) de la défausse"
   },
   State_3893_Desc = {
@@ -13699,9 +13918,6 @@ Notre camp
   State_3900_Name = {
     Text = "Les cartes sont scellées, ne peuvent pas être jouées, et sont déverrouillées lorsqu'elles sont défaussées"
   },
-  State_3901_Name = {
-    Text = "Compteur du sceptre du prêtre des créations"
-  },
   State_3902_Desc = {
     Text = "Ce tour, dégâts actifs réduits de [Layer]"
   },
@@ -13726,12 +13942,6 @@ Notre camp
   State_3905_WeaponDesc = {
     Text = "Chaque fois que des Dégâts Directs sont subis, inflige [Layer] <FixedDamage:DGT Purs> à l'attaquant."
   },
-  State_3906_Name = {
-    Text = "Cœur d'argent résiduel"
-  },
-  State_3907_Name = {
-    Text = "Cœur d'argent résiduel"
-  },
   State_3908_Desc = {
     Text = "Quand le cerveau dans un bocal applique une récupération, tirez [Arg2] cartes"
   },
@@ -13741,32 +13951,14 @@ Notre camp
   State_3908_WeaponDesc = {
     Text = "Quand le cerveau dans un bocal applique une récupération, tirez [Arg2] cartes"
   },
-  State_3909_Name = {
-    Text = "Cœur d'argent résiduel"
-  },
-  State_3910_Name = {
-    Text = "Cœur d'argent résiduel"
-  },
-  State_3911_Name = {
-    Text = "Cœur d'argent résiduel"
-  },
-  State_3912_Name = {
-    Text = "Cœur d'argent résiduel"
-  },
   State_3913_Desc = {
-    Text = "Équipe unique : La génération de boucliers du porteur +<WeaponEffect_Num:[StateArg1]%>. Au début du tour, conservez <WeaponEffect_Num:[StateArg2]%> du bouclier restant, jusqu'à <WeaponEffect_Num:[StateArg3]%> de la vie maximale."
+    Text = "Équipe Unique : La génération de Bouclier du personnage du porteur +<WeaponEffect_Num:[StateArg1]%>. Au début du tour, conservez <WeaponEffect_Num:[StateArg2]%> du Bouclier restant, jusqu'à <WeaponEffect_Num:[StateArg3]%> des PV Max."
   },
   State_3913_WeaponDesc = {
-    Text = "La génération de boucliers du porteur +<WeaponEffect_Num:[StateArg1]%>. Au début du tour, conservez <WeaponEffect_Num:[StateArg2]%> du bouclier restant, jusqu'à <WeaponEffect_Num:[StateArg3]%> des PV max."
+    Text = "La génération de Bouclier du personnage du porteur +<WeaponEffect_Num:[StateArg1]%>. Au début du tour, conservez <WeaponEffect_Num:[StateArg2]%> du Bouclier restant, jusqu'à <WeaponEffect_Num:[StateArg3]%> des PV Max."
   },
   State_3914_Desc = {
     Text = "Après avoir libéré la deuxième exultation par tour, tous les réveilleurs obtiennent 10 points de folie. Après avoir libéré la troisième exultation par tour, la recharge de folie de tous les réveilleurs est réinitialisée, et ils obtiennent 10 points de folie"
-  },
-  State_3915_Name = {
-    Text = "Cœur d'argent résiduel"
-  },
-  State_3916_Name = {
-    Text = "Cœur d'argent résiduel"
   },
   State_3917_Desc = {
     Text = "Force temporaire au prochain tour"
@@ -13801,7 +13993,7 @@ Notre camp
     Text = "État@chapitre 4 résonance@début du tour de notre équipe calcul 2"
   },
   State_3926_Desc = {
-    Text = "\"Le 'Festin des Morts Tordus' augmente les dégâts de [Layer].\""
+    Text = "«Festin des cadavres tordus» augmente les dégâts de [Layer]"
   },
   State_3926_Name = {Text = "Distorsion"},
   State_3926_WeaponDesc = {
@@ -13920,7 +14112,7 @@ Notre camp
     Text = "Épée brisée et coulée"
   },
   State_40484_Desc = {
-    Text = "Lorsque l'effet de saut est activé par une compétence de Wanda, si 5 niveaux sont présents, consommez les 5 niveaux et obtenez un effet supplémentaire. La limite maximale de <DreamGuide:rêve-guide> est de 10 niveaux et sera transférée au combat suivant."
+    Text = "Lorsque l'effet de saut est activé par une compétence de Wanda, si 5 niveaux sont présents, consommez les 5 niveaux et obtenez un effet supplémentaire. La limite maximale de rêve-guide est de 10 niveaux et sera transférée au combat suivant."
   },
   State_40484_Name = {
     Text = "<PurpleKeyWord:Guide de Rêve>"
@@ -13938,7 +14130,7 @@ Notre camp
     Text = "Équipe unique : le bouclier et le comptoir causés par l'équipement augmentent de <WeaponEffect_Num:[StateArg1]%>. Chaque fois que l'équipement subit une attaque, il y a <WeaponEffect_Num:[StateArg2]%> de chances que tous les réveilleurs reçoivent 1 point d'aliemus."
   },
   State_41342_Name = {
-    Text = "Modifier l'effet __ \"Pour usage de développement uniquement\""
+    Text = "Effet de transformation"
   },
   State_41344_Name = {
     Text = "Effet de transformation"
@@ -13967,11 +14159,11 @@ Notre camp
   State_44484_Name = {
     Text = "Peut être utilisé 3 fois dans les combats de Chef"
   },
-  State_44485_Name = {
+  State_44485_Desc = {
     Text = "(Restant : [Layer])"
   },
   State_44491_Name = {
-    Text = "Désactiver Effet __ \"Pour usage de développement uniquement\""
+    Text = "Désactiver les effets"
   },
   State_44562_Name = {
     Text = "Désactiver les effets"
@@ -13992,7 +14184,7 @@ Notre camp
     Text = "Taux critique d'attaque"
   },
   State_44667_Desc = {
-    Text = "\"Frappe\" gagne [DescArg1] Arithmetica. Si la posture actuelle est \"Surge\", aucun Arithmetica n'est gagné, mais 1 Tentacule est ordonné d'attaquer [DescArg2] fois."
+    Text = "«Frapper» obtient [DescArg1] points d'arithmetica. Si la posture actuelle est «Tsunami», elle n'obtient plus d'arithmetica, mais fait 1 tentacule attaquer [DescArg2] fois"
   },
   State_44667_Name = {
     Text = "La tyrannie du géant"
@@ -14125,10 +14317,10 @@ Notre camp
   },
   State_45018_Name = {Text = "Paralysie"},
   State_45025_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_45029_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_45032_Desc = {
     Text = "À la fin du prochain tour, subissez [Layer] dégâts"
@@ -14160,7 +14352,7 @@ Notre camp
     Text = "Compteur de Festin Silencieux__«Dev Only»"
   },
   State_45069_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_45072_Name = {
     Text = "Compteur de sanctification"
@@ -14191,7 +14383,7 @@ Notre camp
     Text = "<PurpleKeyWord:Cécité>"
   },
   State_45166_Desc = {
-    Text = "La roue du destin équipée avant la fin du tour devient invalide."
+    Text = "Roue du Destin désactivée jusqu'à la fin du tour."
   },
   State_45166_Name = {Text = "Entrelacé"},
   State_45206_Desc = {
@@ -14208,19 +14400,19 @@ Notre camp
     Text = "Magie de l'Argentique"
   },
   State_45329_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : « Frappe » peut choisir sa cible, « frappe » avant de repousser tous les états positifs dissipables de la cible vers l'entité éveillée située derrière elle."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : « Frappe » peut choisir sa cible, « frappe » avant de <PVPRepelKeywords:repousser> tous les états positifs dissipables de la cible vers l'entité éveillée située derrière elle."
   },
   State_45329_Name = {
     Text = "L'Appel du Fond Marin"
   },
   State_45331_Desc = {
-    Text = "<PVPWeaponKeywords:Roues du Destin>: Lors de l'équipement et après un \"Coup\", les \"Compétences\" non dérivées du porteur en main se transformeront successivement en leurs autres \"Compétences\" [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : En s'équipant et avant « Attaque », les « compétences » non dérivées de la main du Porteur se transforment séquentiellement en leurs autres « compétences » [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_45331_Name = {
     Text = "Fleurs et Poèmes du Passé"
   },
   State_45332_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Chaque fois que le porteur subit des DGT Actifs, les autres alliés gagnent <Energy:[Energy:StateArg1]> Aliemus."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Chaque fois que le Porteur subit des Dégâts Directs, les autres alliés gagnent <Energy:[Energy:StateArg1]> Aliemus."
   },
   State_45332_Name = {
     Text = "Le regard d'Isarau"
@@ -14232,7 +14424,7 @@ Notre camp
     Text = "Baiser Ardent d'Adieu"
   },
   State_45334_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: \"Skill\" change le prochain \"Attack\" dans ce tour pour toucher des cibles aléatoires et attaque en plus [StateArg1] cibles aléatoires."
+    Text = "<PVPWeaponKeywords:Cycle of Fate>:«Compétence»rend le prochain «Coup» de ce tour aléatoire et attaque en plus [StateArg1] cibles aléatoires"
   },
   State_45334_Name = {
     Text = "L'homme dans le miroir"
@@ -14253,10 +14445,10 @@ Notre camp
     Text = "Cette carte ne peut pas être jouée"
   },
   State_45354_Name = {
-    Text = "Ne peut pas être joué __ \"Pour développement uniquement\""
+    Text = "Impossible à jouer"
   },
   State_45356_Desc = {
-    Text = "À la fin du tour, se transforme en la dernière carte « compétence » jouée, réduisant son coût en arithmétique de 2. Après l'avoir jouée, « Entité de Brume Grise » est mélangée dans le deck."
+    Text = "À la fin du tour, se transformer en la dernière carte « Compétence » jouée avec un Coût d'Arithmetica -2. Après l'avoir jouée, « Véritable apparence de la Brume Grise » est mélangée dans le deck."
   },
   State_45356_Name = {
     Text = "<CardKeyWord:Véritable forme de la brume grise>"
@@ -14274,7 +14466,7 @@ Notre camp
     Text = "Force réduite"
   },
   State_45387_Desc = {
-    Text = "Tous les dégâts infligés augmentent de +[Layer] dans ce combat et ne peuvent pas être dissipés. [DescArg1] couches de FORCE temporaire seront supprimées à la fin du tour."
+    Text = "Tous les Dommages infligés dans ce combat augmentent de [Layer] points, ne peuvent pas être dissipés. [DescArg1] <plural value=\"[DescArg1]\" singular=\"charge\" plural=\"charges\"> de Force Temporaire seront supprimées à la fin du tour."
   },
   State_45387_Name = {Text = "Force"},
   State_45397_Desc = {
@@ -14314,13 +14506,13 @@ Notre camp
   },
   State_45716_Name = {Text = "usurpation"},
   State_45717_Desc = {
-    Text = "Augmentez les dégâts de base de \"Might de la Grande Épée\" et \"Dégâts de Décapitation\" de 25% dans cette bataille. Goliath gagne <Energy:[Energy:StateArg2]> points d'Aliemus."
+    Text = "Augmente les dégâts de base de «force de la grande épée» et «dégâts de décapitation» de 25%. Goliath obtient <Energy:[Energy:StateArg2]> points de folie"
   },
   State_45717_Name = {
     Text = "hibernation"
   },
   State_45718_Desc = {
-    Text = "Augmentez les dégâts de base de \"Puissance de la Grande Épée\" et de \"Dégâts de Décapitation\" de 25 % dans cette bataille."
+    Text = "Augmente les dégâts de base de «force de la grande épée» et «dégâts de décapitation» de 25% pour ce combat"
   },
   State_45718_Name = {
     Text = "hibernation"
@@ -14351,13 +14543,13 @@ Notre camp
     Text = "<CardKeyWord:Imitation stellaire>"
   },
   State_46139_Desc = {
-    Text = "Chaque fois qu'il est attaqué activement, gagne [Layer] couches de charge et inflige [Layer] couches de stagnation à l'attaquant."
+    Text = "Gagne [Layer] <plural value=\"[Layer]\" singular=\"charge\" plural=\"charges\"> de Charge et inflige [Layer] <plural value=\"[Layer]\" singular=\"charge\" plural=\"charges\"> de Stagnation à l'attaquant lorsque vous subissez des Dégâts Directs."
   },
   State_46139_Name = {
     Text = "Gravité anormale"
   },
   State_46155_Desc = {
-    Text = "Après sa propre \"Compétence\", gagnez [StateArg1] couches de charge et réduisez le nombre de couches de 1. À la fin du tour, consommez toutes les couches, restaurant [StateArg2] points de vie pour chaque couche."
+    Text = "Après sa « compétence », gagne [StateArg1] Charge et perd 1 charge de cet état. À la fin du tour, consomme toutes les charges, restaurant [StateArg2] PV par charge."
   },
   State_46155_Name = {
     Text = "Sang aberrant"
@@ -14366,10 +14558,10 @@ Notre camp
     Text = "Compteur de Clairvoyance__«Dev Only»"
   },
   State_46255_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_46256_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_46322_Desc = {
     Text = "Au début du tour, gagnez 30 Fusion d'Embryon."
@@ -14427,13 +14619,13 @@ Notre camp
     Text = "Féinter Démo"
   },
   State_46427_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_46428_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_46429_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_46441_Desc = {
     Text = "Immunité à tous les dégâts, retirée au début du tour"
@@ -14442,10 +14634,10 @@ Notre camp
     Text = "Immunité aux dégâts"
   },
   State_46442_Name = {
-    Text = "Les cartes sont interdites de modifier les types de cibles d'attaque __ \"Pour usage de développement uniquement\""
+    Text = "La carte interdit de modifier le type de cible"
   },
   State_46500_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_46505_Desc = {
     Text = "Durant ce tour, chaque fois que vous subissez des Dégâts Directs, obtenez [Layer] Aliemus."
@@ -14466,10 +14658,10 @@ Notre camp
     Text = "Superposition des mille visages"
   },
   State_46512_Desc = {
-    Text = "Avant la fin du tour, cet éveilleur subit des dégâts de [Layer] après avoir joué une carte."
+    Text = "Avant la fin du tour, ce Corps éveillé subit [Layer] Dommages pour chaque carte jouée."
   },
   State_46512_Name = {
-    Text = "Verrouillage de Carte"
+    Text = "Blocage d'action"
   },
   State_46513_Desc = {
     Text = "Amplifie le prochain poème, lui octroie un effet supplémentaire, ne peut pas être dissipé."
@@ -14502,92 +14694,92 @@ Notre camp
   State_47096_Name = {
     Text = "Précipité d'essence"
   },
-  State_47189_Name = {
+  State_47189_Desc = {
     Text = "Basculer vers la Personnalité maniaque. Caro·Dépressif : <EmbryoFusionIconKeywords:Fusion d'Embryon> +[Blood:StateArg5], accumule [StateArg6] points de récupération de Forge Écarlate"
   },
-  State_47192_Name = {
+  State_47192_Desc = {
     Text = "Personnalité dépressive : fait également obtenir aux autres Corps éveillés [DescArg1] fois la Fureur. Personnalité maniaque : obtient [DescArg2] fois la Fureur supplémentaire"
   },
-  State_47199_Name = {
+  State_47199_Desc = {
     Text = "Passer à la Personnalité dépressive. Chair·Maniaque : Les Dommages bénéficient d'un bonus de [DescArg1]x <PowerIconKeywords:force> et infligent <BleedingIconKeywords:Saignement> de 200 % des Dommages infligés sur la cible. Obtient [StateArg7] <PowerIconKeywords:force>"
   },
-  State_47204_Name = {
+  State_47204_Desc = {
     Text = "Changer pour une personnalité maniaque. Chaos·dépression : Obtient <Posse:[StateArg1]> points de s-énergie, le prochain posse s'applique 2 fois"
   },
-  State_47206_Name = {
+  State_47206_Desc = {
     Text = "Changer pour une personnalité maniaque. Fond marin·dépression : <WeaknessIconKeywords:faiblesse> et <VulnerabilityIconKeywords:vulnérable> sur la cible pendant 2 tours, génère 1 tentacule, <TentacleInjurieIconKeywords:dégâts de tentacule> + [TentaclePower:StateArg3]"
   },
-  State_47209_Name = {
+  State_47209_Desc = {
     Text = "Passer à la Personnalité dépressive. Ultra : Symptôme : Folie : Obtenir 15 % des dégâts infligés sous forme de <RetaliateIconKeywords:Contre-attaque>, puis infliger un montant équivalent de <FixedDamage:DGT Purs> aux autres ennemis. Pour chaque carte «Clairvoyance» jouée ce tour, augmenter ces dégâts de [StateArg9] pour le reste du tour, jusqu'à [StateArg10]"
   },
-  State_47211_Name = {
+  State_47211_Desc = {
     Text = "Personnalité dépressive : réduit le Coût d'Arithmetica de [DescArg1] Carte(s) ayant le coût d'Arithmetica le plus élevé dans la Main de 1 point, et obtient <RetainIconKeywords:Garder> Temporaire. Personnalité maniaque : inflige [DescArg2] fois des Dommages supplémentaires"
   },
-  State_47212_Name = {
+  State_47212_Desc = {
     Text = ": Permet à \"24\" de basculer entre les personnalités dépressive et maniaque, déclenchant des effets supplémentaires selon le domaine et la personnalité actuels"
   },
-  State_47216_Name = {
+  State_47216_Desc = {
     Text = "Changer pour une personnalité dépressive. Aequor·manie : Ce dégât bénéficie d'un bonus de [StateArg4]% <TentacleInjurieIconKeywords:dégâts de tentacule> et inflige 30% de dégâts d'<IntoxicationIconKeywords:poison> à tous les ennemis"
   },
-  State_47217_Name = {
+  State_47217_Desc = {
     Text = "Passer à la personnalité dépressive. Chaos·Maniaque : Inflige 3 fois des dégâts, augmentant tous les dégâts de \"24\" de [StateArg2] points"
   },
-  State_47218_Name = {
-    Text = "Passez à la Persona Maniac. Ultra·Dépression : Ajoutez 2 \"Inspiration\" à votre main, réduisez temporairement les points de [Power:StateArg8] de la cible de <PowerIconKeywords:Power>"
+  State_47218_Desc = {
+    Text = "Passer à la personnalité maniaque. Dimension·Dépressive : Ajoute 2 cartes «Inspiration» à la main, réduit temporairement la <ExhaustionIconKeywords:force> de la cible de [Power:StateArg8] points"
   },
-  State_47222_Name = {
+  State_47222_Desc = {
     Text = "Personnalité dépressive : réduit le Coût d'Arithmetica de [DescArg1] Carte(s) ayant le coût d'Arithmetica le plus élevé dans la Main de 1 point, et obtient <RetainIconKeywords:Garder> Temporaire. <AwakerCard_24Lost:Personnalité maniaque : inflige [DescArg2] fois des Dommages supplémentaires>"
   },
-  State_47224_Name = {
+  State_47224_Desc = {
     Text = "Personnalité dépressive : fait également obtenir aux autres Corps éveillés [DescArg1] fois la Fureur. <AwakerCard_24Lost:Personnalité maniaque : obtient [DescArg2] fois la Fureur supplémentaire>"
   },
-  State_47228_Name = {
+  State_47228_Desc = {
     Text = "<AwakerCard_24Lost:Personnalité dépressive : fait également obtenir aux autres Corps éveillés [DescArg1] fois la Fureur.>Personnalité maniaque : obtient [DescArg2] fois la Fureur supplémentaire"
   },
-  State_47229_Name = {
+  State_47229_Desc = {
     Text = "<AwakerCard_24Lost:Personnalité dépressive : réduit le Coût d'Arithmetica de [DescArg1] Carte(s) ayant le coût d'Arithmetica le plus élevé dans la Main de 1 point, et obtient <RetainIconKeywords:Garder> Temporaire. >Personnalité maniaque : inflige [DescArg2] fois des Dommages supplémentaires"
   },
   State_47451_Name = {
     Text = "Effet de la Roue du Destin désactivé par le Décret Clé de Ryker"
   },
-  State_47485_Name = {
+  State_47485_Desc = {
     Text = "Personnalité dépressive : réduit le Coût d'Arithmetica de [DescArg1] Carte(s) ayant le coût d'Arithmetica le plus élevé dans la Main de 2 points, et obtient <RetainIconKeywords:Garder> Temporaire. Personnalité maniaque : inflige [DescArg2] fois des Dommages supplémentaires"
   },
-  State_47486_Name = {
+  State_47486_Desc = {
     Text = "Personnalité dépressive : réduit le Coût d'Arithmetica de [DescArg1] Carte(s) ayant le coût d'Arithmetica le plus élevé dans la Main de 2 points, et obtient <RetainIconKeywords:Garder> Temporaire. <AwakerCard_24Lost:Personnalité maniaque : inflige [DescArg2] fois des Dommages supplémentaires>"
   },
-  State_47488_Name = {
+  State_47488_Desc = {
     Text = "Personnalité dépressive : obtient <Energy: [DescArg1]> points de Fureur supplémentaires. Personnalité maniaque : obtient [DescArg2] Bouclier(s) supplémentaire(s)"
   },
-  State_47489_Name = {
+  State_47489_Desc = {
     Text = "<AwakerCard_24Lost:Personnalité dépressive : réduit le Coût d'Arithmetica de [DescArg1] Carte(s) ayant le coût d'Arithmetica le plus élevé dans la Main de 2 points, et obtient <RetainIconKeywords:Garder> Temporaire. >Personnalité maniaque : inflige [DescArg2] fois des Dommages supplémentaires"
   },
-  State_47492_Name = {
+  State_47492_Desc = {
     Text = "Personnalité dépressive : obtient <Energy: [DescArg1]> points de Fureur supplémentaires. <AwakerCard_24Lost:Personnalité maniaque : inflige [DescArg2] fois des Dommages supplémentaires>"
   },
-  State_47493_Name = {
+  State_47493_Desc = {
     Text = "Personnalité dépressive : obtient <Energy: [DescArg1]> points de Fureur supplémentaires. Personnalité maniaque : inflige [DescArg2] fois des Dommages supplémentaires"
   },
-  State_47494_Name = {
+  State_47494_Desc = {
     Text = "Personnalité dépressive : fait également obtenir aux autres Corps éveillés [DescArg1] fois la Fureur, applique <WeaknessIconKeywords:Faiblesse> à tous les ennemis pendant [DescArg3] tours. Personnalité maniaque : obtient [DescArg2] fois la Fureur supplémentaire, applique <VulnerabilityIconKeywords:Vulnérable> à tous les ennemis pendant [DescArg3] tours"
   },
-  State_47495_Name = {
+  State_47495_Desc = {
     Text = "Personnalité dépressive : fait également obtenir aux autres Corps éveillés [DescArg1] fois la Fureur, applique <WeaknessIconKeywords:Faiblesse> à tous les ennemis pendant [DescArg3] tours. <AwakerCard_24Lost:Personnalité maniaque : obtient [DescArg2] fois la Fureur supplémentaire, applique Vulnérable à tous les ennemis pendant [DescArg3] tours>"
   },
-  State_47496_Name = {
+  State_47496_Desc = {
     Text = "<AwakerCard_24Lost:Personnalité dépressive : fait également obtenir aux autres Corps éveillés [DescArg1] fois la Fureur, applique Faiblesse à tous les ennemis pendant [DescArg3] tours.>Personnalité maniaque : obtient [DescArg2] fois la Fureur supplémentaire, applique <VulnerabilityIconKeywords:Vulnérable> à tous les ennemis pendant [DescArg3] tours"
   },
-  State_47498_Name = {
+  State_47498_Desc = {
     Text = "<AwakerCard_24Lost:Personnalité dépressive : obtient [DescArg1] points de Fureur supplémentaires.>Personnalité maniaque : inflige [DescArg2] fois des Dommages supplémentaires"
   },
-  State_47499_Name = {
+  State_47499_Desc = {
     Text = "<AwakerCard_24Lost:Personnalité dépressive : obtenir [DescArg1] points d'Aliemus supplémentaires.>Personnalité maniaque : obtenir [DescArg2] Bouclier(s) supplémentaire(s)"
   },
-  State_47500_Name = {
+  State_47500_Desc = {
     Text = "Personnalité dépressive : obtient <Energy: [DescArg1] > points de Fureur supplémentaires. <AwakerCard_24Lost:Personnalité maniaque : obtient [DescArg2] Bouclier(s) supplémentaire(s)>"
   },
   State_47517_Desc = {
-    Text = "<PVPWeaponKeywords:wheel of destiny>: À la fin du tour, défaussez [StateArg1] cartes d'autres éveilleurs. Si la défausse est réussie, piochez [StateArg2] cartes."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : À la fin du tour, défaussez [StateArg1] cartes des autres Corps éveillés ; en cas de succès, piochez [StateArg2] cartes."
   },
   State_47517_Name = {
     Text = "Détermination du Cabillaud Argenté"
@@ -14596,13 +14788,13 @@ Notre camp
     Text = "Compteur de Volonté de la Morue Argentée__«Dev Only»"
   },
   State_47528_Desc = {
-    Text = "Ce tour, « Attaque » inflige +[DescArg1]% de Dommages. <PVPPenetrateKeywords:Perçant>."
+    Text = "Ce tour, si vous jouez « Attaque », « Attaque » inflige aussi 50 % des dégâts à l'unité derrière."
   },
   State_47528_Name = {
     Text = "Résidus de la Bête Céleste"
   },
   State_47530_Desc = {
-    Text = "Considéré comme le \"Compétence\" joué en dernier ce tour."
+    Text = "Considéré comme la dernière «compétence» utilisée ce tour"
   },
   State_47530_Name = {
     Text = "<CardKeyWord:Simulation>"
@@ -14632,7 +14824,7 @@ Notre camp
     Text = "<WeaknessColour:Paralysie>"
   },
   State_47827_Desc = {
-    Text = "Chaque couche réduit de 1 point tous les dégâts infligés dans ce combat, ne peut pas être dissipée."
+    Text = "Chaque charge réduit tous les dégâts causés dans ce combat de 1 point, ne peut pas être dissipé."
   },
   State_47827_Name = {
     Text = "<WeaknessColour: Réduction du pouvoir>"
@@ -14703,19 +14895,19 @@ Notre camp
   State_47873_Name = {
     Text = "<PVPVulnerabilityIconColour:Saignement>"
   },
-  State_47887_Name = {
+  State_47887_Desc = {
     Text = "Différents effets sont obtenus selon le domaine de l'équipe actuelle"
   },
-  State_47888_Name = {
+  State_47888_Desc = {
     Text = "Caro : chaque point d'Arithmetica dépensé par «24» octroie <EmbryoFusionIconKeywords:Fusion d'Embryon> +[Blood:DescArg1] et [StateArg3] points de <PowerIconKeywords:Force>, l'Exaltation de «24» bénéficie d'un bonus de Force supplémentaire de 300%"
   },
-  State_47889_Name = {
-    Text = "Aequor : Les dégâts «24» bénéficient d'un bonus de [StateArg2]% <TentacleInjurieIconKeywords:dégâts de tentacule> et infligent un <IntoxicationIconKeywords:poison> équivalent à 10% des dégâts infligés. L'exaltation de «24» peut déclencher [StateArg6]% de <IntoxicationIconKeywords:poison> sur les ennemis."
+  State_47889_Desc = {
+    Text = "Aequor : Les dégâts infligés par «24» bénéficient d'un bonus de [StateArg2]% <TentacleInjurieIconKeywords:dégâts des tentacules> et infligent un <IntoxicationIconKeywords:Poison> égal à 10% des dégâts infligés. L'exaltation de «24» peut déclencher [StateArg6]% de <IntoxicationIconKeywords:Poison> sur les ennemis"
   },
-  State_47892_Name = {
+  State_47892_Desc = {
     Text = "Chaos : Taux Critique et Dégâts Critiques de «24» +[StateArg4]%. Chaque utilisation d'un Décret Clé augmente les Dégâts Finaux d'Exaltation de «24» de [StateArg1]%"
   },
-  State_47894_Name = {
+  State_47894_Desc = {
     Text = "Les dégâts causés par « 24 » de l'ultra bénéficient d'un bonus de dégâts de [StateArg5]% <RetaliateIconKeywords: contre-attaque>, à la fin du tour, 1 « inspiration » est mélangée dans la pile de défausse et la main est augmentée de +2"
   },
   State_48009_Desc = {
@@ -14751,16 +14943,16 @@ Notre camp
   State_48013_Name = {
     Text = "<CardKeyWord: Oraison : Ensemble avancé>"
   },
-  State_48019_Name = {
+  State_48019_Desc = {
     Text = "<CardKeyWord:Simulation>"
   },
-  State_48020_Name = {
+  State_48020_Desc = {
     Text = "<CardKeyWord: Naissance d'une âme>"
   },
-  State_48021_Name = {
+  State_48021_Desc = {
     Text = "<CardKeyWord:Véritable forme de la brume grise>"
   },
-  State_48078_Name = {
+  State_48078_Desc = {
     Text = "<CardKeyWord:Imitation stellaire>"
   },
   State_48099_Desc = {
@@ -14789,25 +14981,25 @@ Notre camp
   },
   State_48108_Name = {Text = "Pirouette"},
   State_48110_Desc = {
-    Text = "\"Compétence\" provoque la prochaine \"Frappe\" de ce tour pour cibler un ennemi aléatoire et attaquer [StateArg1] encore plus d'ennemis aléatoires."
+    Text = "«Compétence» rend la prochaine « Frappe » de ce tour aléatoire et attaque [StateArg1] cibles aléatoires supplémentaires"
   },
   State_48110_Name = {
     Text = "L'homme dans le miroir"
   },
   State_48140_Desc = {
-    Text = "Au début de l'exploration, «24» entre dans l'état de Personnalité dépressive. \n<School_1:Chaos·Dépressive> : Obtient <Posse:[StateArg1]> Fragment de clé, le prochain Décret Clé s'applique 2 fois. \n<School_1:Chaos·Maniaque> : Inflige 3 dommages, augmentant tous les dommages infligés par «24» de [StateArg2]. \n<School_2:Aequor·Dépressive> : Inflige <WeaknessIconKeywords:Symptôme : Affaiblir> et <VulnerabilityIconKeywords:Vulnérable> à la cible pendant 2 tours, génère 1 Tentacule avec <TentacleInjurieIconKeywords:Dégâts des tentacules> +[StateArg3]. \n<School_2:Aequor·Maniaque> : Ce dégât bénéficie d'un bonus de [StateArg4]% <TentacleInjurieIconKeywords:Dégâts des tentacules> et inflige <IntoxicationIconKeywords:Poison> à tous les ennemis pour 30% des dégâts. \n<School_3:Caro·Dépressive> : <EmbryoFusionIconKeywords:Fusion d'Embryon> +[Blood:StateArg5], accumulant [StateArg6] points de récupération de Forge Écarlate. \n<School_3:Caro·Maniaque> : Les dégâts bénéficient d'un bonus de 6× <PowerIconKeywords:STR> et infligent <BleedingIconKeywords:Saignement> de 200% des dégâts sur la cible, gagnant [StateArg7] <PowerIconKeywords:STR>. \n<School_4:Ultra·Dépressive> : Ajoute 2 cartes «Clairvoyance» à la main, réduit temporairement la <PowerIconKeywords:STR> de la cible de [StateArg8]. \n<School_4:Ultra·Maniaque> : Obtient une <RetaliateIconKeywords:Contre-attaque> égale à 15% des dégâts infligés, puis inflige le même montant de <RealDamage:Dégâts Fixes> aux autres ennemis. Pour chaque carte «Clairvoyance» jouée ce tour-ci, augmente ce dégât de [StateArg9], jusqu'à un maximum de [StateArg10]."
+    Text = "Au début de l'exploration, «24» entre dans l'état de personnalité dépressive. \n<School_1:Chaos·Dépressive> : Obtient <Posse:[StateArg1]> points de fragment de clé, le prochain décret clé s'applique 2 fois. \n<School_1:Chaos·Maniaque> : Inflige 3 dommages, augmentant tous les dommages infligés par «24» de [StateArg2] points. \n<School_2:Aequor·Dépressive> : <WeaknessIconKeywords:faiblesse> et <VulnerabilityIconKeywords:vulnérable> sur la cible pendant 2 tours, génère 1 tentacule, <TentacleInjurieIconKeywords:dégâts de tentacule> + [StateArg3]. \n<School_2:Aequor·Maniaque> : Ce dégât bénéficie d'un bonus de [StateArg4]% <TentacleInjurieIconKeywords:dégâts de tentacule> et inflige <IntoxicationIconKeywords:poison> à tous les ennemis pour 30% des dégâts. \n<School_3:Chair·Dépressive> : <EmbryoFusionIconKeywords:Fusion d’Embryon> + [Blood:StateArg5]%, accumulant [StateArg6] points de récupération de Forge Écarlate. \n<School_3:Chair·Maniaque> : Les dégâts bénéficient d'un bonus de 5x <PowerIconKeywords:force> et infligent <BleedingIconKeywords:Saignement> de 200%, gagnant [StateArg7] points de <PowerIconKeywords:force>. \n<School_4:Ultra·Dépressive> : Ajoute 2 cartes «Perspicacité» à la main, réduit temporairement la <ExhaustionIconKeywords:force> de la cible de [StateArg8] points. \n<School_4:Ultra·Maniaque> : Obtient 15% des dégâts infligés en <RetaliateIconKeywords:Contre-attaque>, puis inflige des dommages équivalents à d'autres ennemis <FixedDamage:Dégâts Fixes>. Pour chaque carte «Perspicacité» jouée ce tour-ci, augmente ce dégât de [StateArg9] points, jusqu'à un maximum de [StateArg10] points."
   },
   State_48140_Name = {
     Text = "Domaine et Effet de Personnalité"
   },
   State_48141_Desc = {
-    Text = "<School_1:Chaos> : Taux critique et dégâts critiques de «24» +[StateArg4]%. Chaque utilisation du Décret Clé augmente les Dégâts Finaux d'exaltation de «24» de [StateArg1]%.\n<School_2:Aequor> : Les dégâts infligés par «24» bénéficient d'un bonus de [StateArg2]% <TentacleInjurieIconKeywords:Dégâts des tentacules> et infligent un <IntoxicationIconKeywords:Poison> de 10%. L'exaltation de «24» peut déclencher un <IntoxicationIconKeywords:Poison> de 50% sur les ennemis.\n<School_3:Chair> : Pour chaque point d'Arithmetica consommé par «24», <EmbryoFusionIconKeywords:Fusion d'Embryon> +[Blood:5], «24» obtient [StateArg3] points de <PowerIconKeywords:Force>. Son Exaltation bénéficie d'un bonus de Force supplémentaire de 300%.\n<School_4:Ultra> : Les dégâts causés par «24» bénéficient d'un bonus de dégâts de [StateArg5]% <RetaliateIconKeywords:Contre-attaque>, à la fin du tour, 1 «Clairvoyance» est mélangée dans la pile de défausse et la main est augmentée de +2."
+    Text = "<School_1:Chaos> : Le taux de critique et les dégâts critiques de «24» augmentent de [StateArg4]%. Après chaque utilisation d’une clé, les dégâts finaux de l’exaltation de «24» augmentent de [StateArg1]%.\n<School_2:Aequor> : Les dégâts infligés par «24» bénéficient d’un bonus de [StateArg2]% aux <TentacleInjurieIconKeywords:dégâts de tentacule> et infligent un <IntoxicationIconKeywords:poison> équivalant à 10% des dégâts. L’exaltation de «24» peut déclencher un <IntoxicationIconKeywords:poison> infligeant 50% de dégâts aux ennemis.\n<School_3:Chair> : Pour chaque point de puissance de calcul consommé, «24» augmente de +[Blood:DescArg1] la <EmbryoFusionIconKeywords:Fusion d’Embryon> et obtient [StateArg3] points de <PowerIconKeywords:Force>. L’exaltation de «24» bénéficie en outre d’un bonus de 300% de Force.\n<School_4:Transdimensionnel> : Les dégâts infligés par «24» bénéficient d’un bonus de [StateArg5]% aux dégâts de <RetaliateIconKeywords:contre-attaque>. À la fin du tour, mélangez 1 « Inspiration » dans la défausse ; la limite de cartes en main augmente de 2."
   },
   State_48141_Name = {
     Text = "Effet de domaine"
   },
   State_48149_Name = {
-    Text = "Ne pas activer les effets spéciaux des cartes __ \"À l'usage des développeurs uniquement\""
+    Text = "Effet spécial de la carte non disponible"
   },
   State_48176_Desc = {
     Text = "Dans cette démonstration, obtenez 1 point d'arithmetica par tour, et « 24 » consomme 1 point d'arithmetica pour obtenir 30 points d'énergie clé en argent"
@@ -14834,7 +15026,7 @@ Notre camp
     Text = "Non Réveillé"
   },
   State_48607_Name = {
-    Text = "Coût Arithmetica de la carte générique réduit __ \"Pour développement uniquement\""
+    Text = "Diminution de l'Arithmetica Primordial des cartes génériques"
   },
   State_48822_Desc = {
     Text = "Au début du tour du royaume de chair et de sang, le fusionnement d'embryons gagné augmente de 50%"
@@ -14858,7 +15050,7 @@ Notre camp
     Text = "Volonté de combattre élevée"
   },
   State_49109_Desc = {
-    Text = "Les cartes obtiennent <RetainIconKeywords:conserver>, si elles sont en main à la fin du tour, obtenez 1 copie originale de cette carte de commandement avec <DepleteIconKeywords:consommation>."
+    Text = "Les cartes obtiennent conserver, si elles sont en main à la fin du tour, obtenez 1 copie originale de cette carte de commandement avec consommation."
   },
   State_49109_Name = {
     Text = "<Rune_20_High:Incubation>"
@@ -14881,7 +15073,7 @@ Notre camp
   State_49149_WeaponDesc = {
     Text = "Après avoir joué, retire définitivement"
   },
-  State_49207_Name = {
+  State_49207_Desc = {
     Text = "Obtenir 100 Énergie de clé"
   },
   State_49225_Desc = {
@@ -14891,7 +15083,7 @@ Notre camp
     Text = "<CardKeyWord:Tentacules>"
   },
   State_49226_Desc = {
-    Text = "À la fin du tour, chaque carte en main déclenche un effet de <IntoxicationIconKeywords:poison> de 3 % sur tous les ennemis et vous obtenez 3 points de folie."
+    Text = "À la fin du tour, chaque carte en main déclenche un effet de poison de 3 % sur tous les ennemis et vous obtenez 3 points de folie."
   },
   State_49226_Name = {
     Text = "Lumière vacillante"
@@ -14941,7 +15133,7 @@ Notre camp
     Text = "Équipe Unique : Après le début du combat, gagnez une Force équivalente à <WeaponEffect_Num:[StateArg1]%> de l'Attaque du porteur. Si le royaume actuel est « Aequor », augmentez également les Dégâts des tentacules du porteur de <WeaponEffect_Num:[StateArg2]%> de son Attaque."
   },
   State_49542_WeaponDesc = {
-    Text = "Après le début de la bataille, obtenez <WeaponEffect_Num:[Power:DescArg1]> points de <PowerIconKeywords:force>. Si le royaume actuel est « Fond marin », obtenez en plus <WeaponEffect_Num:[DescArg2]> points de dégâts de tentacule."
+    Text = "Après le début de la bataille, obtenez <WeaponEffect_Num:[Power:DescArg1]> points de force. Si le royaume actuel est « Fond marin », obtenez en plus <WeaponEffect_Num:[DescArg2]> points de dégâts de tentacule."
   },
   State_49546_Desc = {
     Text = "Toujours accompagné de 2 gardes d'élite. Ils meurent à sa mort"
@@ -14976,7 +15168,7 @@ Notre camp
     Text = "Non Réveillé"
   },
   State_49596_Desc = {
-    Text = "\"Lame de Rêve\" s'est éveillée. Elle gagnera plus de Boucliers et de Force."
+    Text = "«Lame du rêve» s'est éveillée, elle va obtenir plus de boucliers et de pouvoir"
   },
   State_49596_Name = {
     Text = "Elva Éveil!"
@@ -14985,7 +15177,7 @@ Notre camp
     Text = "Au début du prochain tour, obtenez un bouclier équivalent à la vie perdue au tour précédent"
   },
   State_49597_Name = {
-    Text = "Ce tour a déjà été étourdi __ \"Pour un usage de développement uniquement\""
+    Text = "Déjà paralysé ce tour"
   },
   State_49600_Desc = {
     Text = "Affaiblir tous les ennemis 2 tours"
@@ -15039,7 +15231,7 @@ Notre camp
     Text = "Sang bouillonnant"
   },
   State_49628_Desc = {
-    Text = "Lors de la mort, tous les \"Nubie\" gagnent [StateArg1] Force."
+    Text = "À la mort, tous les «Nubia» gagnent [StateArg1] points de force"
   },
   State_49628_Name = {
     Text = "Lien de sang"
@@ -15087,7 +15279,7 @@ Notre camp
     Text = "Chaque niveau de ralentissement augmente la consommation en arithmetica des cartes de 1 point"
   },
   State_49958_Desc = {
-    Text = "Lorsqu'il subit des Dégâts Directs ou des Dégâts des tentacules, scelle l'Exaltation et les Cartes d'instruction de l'Éveilleur attaquant pendant 1 tour, et retire 1 charge de <ResentChainsKeywords:Chaîne de Rancœur>."
+    Text = "Lors d'une attaque active ou de dégâts des tentacules, scelle l'Exaltation de l'Éveilleur attaquant et toutes les Cartes d'instruction pendant 1 tour, retire 1 charge de <ResentChainsKeywords:Chaîne de Rancœur>."
   },
   State_49958_Name = {
     Text = "<ResentChainsKeywords1:Chaîne de Rancœur>"
@@ -15123,7 +15315,7 @@ Notre camp
     Text = "Clé différée"
   },
   State_50333_Desc = {
-    Text = "À la fin du tour, tous les éveilleurs perdent aliemus."
+    Text = "À la fin du tour, tous les Corps éveillés perdent de l'Aliemus."
   },
   State_50333_Name = {
     Text = "<EmptinessKeywords:Vide>"
@@ -15221,7 +15413,7 @@ Notre camp
     Text = "Non Réveillé"
   },
   State_51696_Desc = {
-    Text = "\"L'Apôtre de la Mer\" s'est éveillé, avec une résistance plus forte à l'Exalter."
+    Text = "«Apôtre des Mers» a éveillé, elle a un meilleur contre pour l'exaltation de la folie"
   },
   State_51696_Name = {
     Text = "Miriame Éveil!"
@@ -15278,7 +15470,7 @@ Notre camp
     Text = "<PrepareKeypvewordscolour:préparer[Layer]>"
   },
   State_51820_Desc = {
-    Text = "\"Gestation\" acquiert un effet supplémentaire : à 5 empilements, invoquez instantanément 1 \"Enfant de l'Eau\", jusqu'à un maximum de 2 \"Enfants de l'Eau\"."
+    Text = "«Gestation» obtient un effet supplémentaire : invoque immédiatement un «Enfant de l'eau» à 5 couches, maximum 2 «Enfants de l'eau»"
   },
   State_51820_Name = {
     Text = "Miriame Éveil"
@@ -15296,13 +15488,13 @@ Notre camp
     Text = "<CardKeyWord:Rituel>"
   },
   State_52087_Desc = {
-    Text = "\"L'Oiseau de Béatitude Immortelle\" ne peut appliquer à nouveau l'état de renaissance après [Layer] tours"
+    Text = "«Oiseau immortel» ne peut appliquer l'état de résurrection qu'après [Layer] tours"
   },
   State_52087_Name = {
     Text = "Temps de recharge de la résurrection"
   },
   State_52116_Desc = {
-    Text = "Avant la fin du tour, cet éveilleur subit des dégâts de [Layer] après avoir utilisé exalt."
+    Text = "Avant la fin du tour, ce Corps éveillé subit [Layer] Dommages pour chaque utilisation d'Exaltation."
   },
   State_52116_Name = {
     Text = "Confinement"
@@ -15332,7 +15524,7 @@ Notre camp
     Text = "<CardKeyWord:Dévouement à l'apocalypse>"
   },
   State_53673_Desc = {
-    Text = "Le nombre maximum de divisions glandulaires est de 10"
+    Text = "Vous pouvez posséder jusqu'à 10 Divisions glandulaires."
   },
   State_53673_Name = {
     Text = "Limite de division glandulaire"
@@ -15362,7 +15554,7 @@ Notre camp
     Text = "Poème de rêverie: Colère"
   },
   State_53759_Desc = {
-    Text = "Tous les Réveillés augmentent l'effet de bouclier et de régénération de vie, et la diminution de <PowerIconKeywords:force> de [DescArg1]%. La régénération de \"Fleurs de l'éphémère\" augmente"
+    Text = "Tous les Réveillés augmentent l'effet de bouclier et de régénération de vie, et la diminution de <ExhaustionIconKeywords:force> de [DescArg1]%. La régénération de \"Fleurs de l'éphémère\" augmente"
   },
   State_53759_Name = {
     Text = "Poème de deuil · Deuil"
@@ -15440,16 +15632,16 @@ Notre camp
     Text = "Le nombre de Dégâts Directs d'Ogier +1, durant [Layer] <plural value=\"[Layer]\" singular=\"tour\" plural=\"tours\">."
   },
   State_54071_Name = {
-    Text = "Sept Arts, Huit Vertus"
+    Text = "Détermination au dévouement"
   },
   State_54121_Desc = {
-    Text = "Dans cette Bataille, les Dégâts de base infligés par la 'Bête du chaos' sont augmentés de [Layer]%."
+    Text = "Dans ce combat, les Dommages de base infligés par «Bête du Chaos» +[Layer] %."
   },
   State_54121_Name = {
     Text = "Bête du Chaos"
   },
   State_54138_Desc = {
-    Text = "La carte de commandement envoyée par Sorel a effet 2 fois"
+    Text = "Les [Layer] prochaines cartes de commandement jouées par Sorel prennent effet 2 fois"
   },
   State_54138_Name = {
     Text = "Danse de la soif du pouvoir"
@@ -15485,17 +15677,17 @@ Notre camp
     Text = "Un Million de Regards Aimants"
   },
   State_54704_Desc = {
-    Text = "\"La prochaine carte de commandement de '24' prend effet 3 fois.\""
+    Text = "«24» la prochaine carte de commandement sera activée 3 fois"
   },
   State_54704_Name = {
     Text = "Banquet de cadavres déformés"
   },
   State_54798_Desc = {
-    Text = "Les effets de bouclier, de guérison et de réduction de force de tous les éveilleurs sont augmentés de [StateArg1]%, et les effets de guérison des chapitres resplendissants sont augmentés."
+    Text = "Tous les Corps éveillés augmentent l'effet des boucliers générés, de la Régénération de PV, et l'effet de réduction de Force de [StateArg1]%. La Régénération de PV du Chapitre de Splendeur augmente."
   },
   State_54798_Name = {Text = "« Ai »"},
   State_54799_Desc = {
-    Text = "Les effets de contre-attaque, de poison et d'acquisition de force de tous les éveilleurs sont augmentés de [StateArg1]%. La force des chapitres resplendissants est augmentée."
+    Text = "La Force gagnée, les Contre-attaques gagnées, et le Poison infligé par tous les Corps éveillés augmentent de [StateArg1]%. La génération de Force du Chapitre de Splendeur augmente."
   },
   State_54799_Name = {Text = "Peur"},
   State_54800_Desc = {
@@ -15519,23 +15711,23 @@ Notre camp
   State_55113_Name = {
     Text = "Rencontre à nouveau de Fleur et Poème"
   },
-  State_55465_Name = {
+  State_55465_Desc = {
     Text = "Consomme [Layer] couches de métaphore \"Colère\", inflige [DescArg1] dégâts supplémentaires"
   },
-  State_55466_Name = {
+  State_55466_Desc = {
     Text = "Consomme [Layer] couches de métaphore \"Tristesse\", restaure <Heal:[Heal:DescArg1]> points de vie"
   },
-  State_55467_Name = {
+  State_55467_Desc = {
     Text = "Consomme [Layer] couches de métaphore \"Peur\", obtient [Power:DescArg1] points de <PowerIconKeywords:force> supplémentaires"
   },
-  State_55469_Name = {
+  State_55469_Desc = {
     Text = "Consomme [Layer] couches de métaphore \"Joie\", obtient <Energy:[Energy:DescArg1]> points de folie supplémentaires"
   },
   State_55470_Name = {
     Text = "Coup de cou"
   },
   State_55485_Desc = {
-    Text = "Les [Layer] prochaines cartes jouées par Casiah gagnent une Force égale à 10% de son Attaque."
+    Text = "Les [Layer] prochaines cartes jouées par Casiah gagnent [StateArg1] <PowerIconKeywords:Force>."
   },
   State_55485_Name = {
     Text = "S'amuser à en perdre haleine"
@@ -15552,16 +15744,16 @@ Notre camp
   State_55489_Name = {
     Text = "Transposition temporelle"
   },
-  State_55806_Name = {
+  State_55806_Desc = {
     Text = "<PoetryKeywords:Offrande divine> : Accorde à tous les ennemis un <PVPWonderfulEffectKeywords:Effet Étrange> négatif ou accorde à tous les alliés un <PVPWonderfulEffectKeywords:Effet Étrange> positif ou pioche 1 carte et obtient 1 Arithmetica. La dernière Offrande divine prend effet 2 fois"
   },
-  State_55807_Name = {
+  State_55807_Desc = {
     Text = "Piochez 1 carte, obtenez 1 arithmetica"
   },
-  State_55808_Name = {
-    Text = "<PoetryKeywords:offering>: Accordez à tous les alliés un <PVPWonderfulEffectKeywords:effet merveilleux> positif ou piochez 1 carte et gagnez 1 arithmétique. La dernière offrande prend effet 2 fois"
+  State_55808_Desc = {
+    Text = "<PoetryKeywords:Offrande divine> : Accorde à tous les alliés un <PVPWonderfulEffectKeywords:Effet Étrange> positif ou pioche 1 carte et obtient 1 Arithmetica. La dernière Offrande divine prend effet 2 fois"
   },
-  State_55809_Name = {
+  State_55809_Desc = {
     Text = "Donner à tous les ennemis un <PVPWonderfulEffectKeywords:effet merveilleux> négatif"
   },
   State_55811_Desc = {
@@ -15570,13 +15762,13 @@ Notre camp
   State_55811_Name = {
     Text = "<ComaColour:Choix>"
   },
-  State_55813_Name = {
-    Text = "<PoetryKeywords:offering>: Accordez à tous les ennemis un <PVPWonderfulEffectKeywords:effet merveilleux> négatif ou piochez 1 carte et gagnez 1 arithmétique. La dernière offrande prend effet 2 fois"
+  State_55813_Desc = {
+    Text = "<PoetryKeywords:Offrande divine> : Accorde à tous les ennemis un <PVPWonderfulEffectKeywords:Effet Étrange> négatif ou pioche 1 carte et obtient 1 Arithmetica. La dernière Offrande divine prend effet 2 fois"
   },
-  State_55814_Name = {
-    Text = "<PoetryKeywords:offering>: Accordez à tous les ennemis un <PVPWonderfulEffectKeywords:effet merveilleux> négatif ou accordez à tous les alliés un <PVPWonderfulEffectKeywords:effet merveilleux> positif. La dernière offrande prend effet 2 fois"
+  State_55814_Desc = {
+    Text = "<PoetryKeywords:Offrande divine> : Accorde à tous les ennemis un <PVPWonderfulEffectKeywords:Effet Étrange> négatif ou accorde à tous les alliés un <PVPWonderfulEffectKeywords:Effet Étrange> positif. La dernière Offrande divine prend effet 2 fois"
   },
-  State_55816_Name = {
+  State_55816_Desc = {
     Text = "Donner à tous les alliés un <PVPWonderfulEffectKeywords:effet merveilleux> positif"
   },
   State_55824_Desc = {
@@ -15624,7 +15816,7 @@ Notre camp
   },
   State_56030_Name = {Text = "Neige"},
   State_56031_Desc = {
-    Text = "Ce tour, chaque fois que des dégâts sont infligés, le taux critique temporaire +[Layer] %"
+    Text = "Pour chaque instance de Dégâts Directs ou de Dégâts des tentacules infligée ce tour, Taux de coup critique temporaire +[Layer]%."
   },
   State_56031_Name = {Text = "Papillon"},
   State_56034_Desc = {
@@ -15632,7 +15824,7 @@ Notre camp
   },
   State_56034_Name = {Text = "Métaphore"},
   State_56208_Desc = {
-    Text = "Chant de la Pluie : Récupère <Heal:[DescArg1]> PV.\nChant du vent : Gagne [DescArg2] <PowerIconKeywords:Force>.\nHymne aux Fleurs : Accorde <Energy:10> Aliemus à tous les Corps éveillés.\nChant Lunaire : Taux Critique +30% ce tour."
+    Text = "Chant de la pluie : récupère <Heal:[DescArg1]> points de vie.\nChant du vent : obtient [DescArg2] points de <PowerIconKeywords:puissance>.\nChant des fleurs : tous les réveillés obtiennent [DescArg3] points de folie.\nChant de la lune : augmente temporairement le taux de coups critiques de [DescArg4] %."
   },
   State_56208_Name = {
     Text = "Page de poème"
@@ -15728,7 +15920,7 @@ Notre camp
     Text = "Fleur et Poème"
   },
   State_56400_Desc = {
-    Text = "Après un « Coup », les « Compétences » de votre main se transformeront successivement en d'autres « Compétences » [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "Après « Attaque », change consécutivement les compétences de cet Éveilleur dans votre main en d'autres compétences : [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_56400_Name = {
     Text = "Fleurs et Poèmes du Passé"
@@ -15759,24 +15951,24 @@ Notre camp
     Text = "<PVPFlowerKeywords:Fleurs et poèmes du Passé>"
   },
   State_57324_Desc = {
-    Text = "Si ce Réveilleur déclenche \"Fleurs et Poèmes du Passé\", cette carte se transforme en <CardKeyWord:<SkillName1:>>."
+    Text = "Si cet éveillé déclenche «Fleurs et Poèmes du Passé», cette carte se transforme en <CardKeyWord:<SkillName1:>>"
   },
   State_57324_Name = {
     Text = "Fleurs et Poèmes du Passé"
   },
   State_57325_Desc = {
-    Text = "Si ce Réveilleur déclenche \"Fleurs et Poèmes du Passé\", cette carte se transforme en <CardKeyWord:<SkillName2:>>."
+    Text = "Si cet éveillé déclenche «Fleurs et Poèmes du Passé», cette carte se transforme en <CardKeyWord:<SkillName2:>>"
   },
   State_57325_Name = {
     Text = "Fleurs et Poèmes du Passé"
   },
   State_57326_Desc = {
-    Text = "Si ce Réveilleur déclenche \"Fleurs et Poèmes du Passé\", cette carte se transforme en <CardKeyWord:<SkillName3:>>."
+    Text = "Si cet éveillé déclenche «Fleurs et Poèmes du Passé», cette carte se transforme en <CardKeyWord:<SkillName3:>>"
   },
   State_57326_Name = {
     Text = "Fleurs et Poèmes du Passé"
   },
-  State_57335_Name = {
+  State_57335_Desc = {
     Text = "Les dégâts de cette carte bénéficient d'un bonus de force de [DescArg1] fois"
   },
   State_57356_Name = {
@@ -15785,11 +15977,11 @@ Notre camp
   State_57368_Name = {
     Text = "État@habitants des abîmes comptoir pont"
   },
-  State_57413_Name = {
+  State_57413_Desc = {
     Text = "Chaque point de bouclier augmente les dégâts de cette carte de [DescArg1] points"
   },
   State_57417_Desc = {
-    Text = "Chaque fois que la résistance à la mort est déclenchée, infligez des dégâts fixes de 100 % en contre-attaque ; dans ce combat, à chaque fois que la résistance à la mort est déclenchée, les dégâts fixes augmentent de 25 %"
+    Text = "Chaque fois que la résistance à la mort est déclenchée, infligez des <FixedDamage:dégâts purs> de 100 % en contre-attaque ; dans ce combat, à chaque fois que la résistance à la mort est déclenchée, les dégâts fixes augmentent de 25 %"
   },
   State_57417_Name = {
     Text = "Berceau de l'amour"
@@ -15798,7 +15990,7 @@ Notre camp
     Text = "Survivre dans l'adversité"
   },
   State_57587_Desc = {
-    Text = "Lorsque vous jouez \"Division des Glandes\", piochez 1 carte, avec [Layer] utilisations restantes."
+    Text = "Lors de la joue de «Division Glandulaire», tirez 1 carte, reste [Layer] fois"
   },
   State_57587_Name = {
     Text = "méduses réunies!"
@@ -15813,19 +16005,19 @@ Notre camp
     Text = "Don de la Blood Surge"
   },
   State_57751_Desc = {
-    Text = "Équipe unique : le bouclier causé par l'équipé augmente de <WeaponEffect_Num:[StateArg1]%. Après avoir libéré le décret clé, tous les Éveilleurs obtiennent <WeaponEffect_Num:[StateArg2]%> de taux critique temporaire et de dégâts critiques, mais un sacrifice équivalent à 3% de la vie maximale est ajouté. Si le royaume actuel est « Aequor », après avoir libéré le décret clé, les dégâts des tentacules augmentent également de <WeaponEffect_Num:[StateArg3]%> de l'Attaque du porteur."
+    Text = "Équipe unique : le bouclier causé par l'équipé augmente de <WeaponEffect_Num:[StateArg1]%>. Après avoir libéré le décret clé, tous les Éveilleurs obtiennent <WeaponEffect_Num:[StateArg2]%> de taux critique temporaire et de dégâts critiques, mais un sacrifice équivalent à 3% de la vie maximale est ajouté. Si le royaume actuel est « Aequor », après avoir libéré le décret clé, les dégâts des tentacules augmentent également de <WeaponEffect_Num:[StateArg3]%> de l'Attaque du porteur."
   },
   State_57751_WeaponDesc = {
     Text = "Le bouclier causé par le porteur augmente de <WeaponEffect_Num:[StateArg1] %>. Après avoir libéré le décret clé, tous les Éveilleurs obtiennent <WeaponEffect_Num:[StateArg2] %> de taux critique temporaire et de dégâts critiques, mais reçoivent [DescArg1] points de sacrifice. Si le royaume actuel est « Aequor », libérer le décret clé augmentera également les dégâts des tentacules de [DescArg2] points."
   },
   State_57753_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>: Obtenez [StateArg1] couches de <PVPSleepKeywords:Sieste de Qualité> lorsque équipé."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Équipé, obtient [StateArg1] <plural value=\"[StateArg1]\" singular=\"charge\" plural=\"charges\"> de <PVPSleepKeywords:Sommeil raffiné>."
   },
   State_57753_Name = {
     Text = "Sommeil sous le Glacier"
   },
   State_57766_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>: Après le premier « Exalt » à chaque tour, gagnez <StrongEffectKeywords:Amplification> temporaire +[StateArg1]."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Après la première « Exaltation » de chaque tour, obtenez Temporaire <StrongEffectKeywords:Amplification> +[StateArg1]."
   },
   State_57766_Name = {
     Text = "Bâton du berger"
@@ -15837,7 +16029,7 @@ Notre camp
     Text = "Présentation qui ne s'arrête jamais"
   },
   State_57768_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Les dégâts de « Compétence » augmentent de [StateArg1] %. Après « Exaltation », restaurez [StateArg2] % des PV perdus."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : « Compétence » Dommages +[StateArg1] %. Récupérez [StateArg2] % des Points de vie perdus après « Exaltation »."
   },
   State_57768_Name = {
     Text = "Jusqu'à la fusion de la montagne neigeuse"
@@ -15858,7 +16050,7 @@ Notre camp
     Text = "Lorsque ce marqueur est présent, cela indique que la Roue du Destin est en cours de changement. Certaines logiques nécessiteront la reconnaissance de ce marqueur."
   },
   State_57817_Desc = {
-    Text = "Ne peut pas agir. À la fin du tour, les piles - 1. Une fois les piles épuisées, <StrongEffectKeywords:Amplification> +5. Ne peut pas être dissipé. Changer la Roue du Destin supprimera l'état Nap de qualité."
+    Text = "Incapable d'agir, charges –1 à la fin du tour. Après épuisement des charges, <StrongEffectKeywords:Amplification> +5, ne peut pas être dissipé. Changer la Roue du Destin fait perdre l'état de Sommeil raffiné."
   },
   State_57817_Name = {
     Text = "Sommeil raffiné"
@@ -15873,7 +16065,7 @@ Notre camp
     Text = "État@Dame des profondeurs: Thé et gâteau"
   },
   State_57864_Name = {
-    Text = "Bonus de puissance rafraîchissant __ \"Pour usage de développement uniquement\""
+    Text = "Bonus de Force Rafraîchie"
   },
   State_57942_Desc = {
     Text = "Fusion actuelle [Layer]%. À 100%, l'ennemi passe de force à la phase suivante avec des compétences plus puissantes"
@@ -15905,7 +16097,7 @@ Notre camp
     Text = "Protection de la mère divine"
   },
   State_57976_Desc = {
-    Text = "«Fils des Ténèbres» effectue une Fusion forcée, infligeant des dégâts fixes égaux à 3 fois ses PV actuels à «Début de l'oubli»."
+    Text = "«Fils des Ténèbres» effectue une Fusion forcée, infligeant des <FixedDamage:dégâts fixes> égaux à 3 fois ses PV actuels à «Début de l'oubli»."
   },
   State_57976_Name = {Text = "Sacrifice"},
   State_58051_Desc = {
@@ -15942,7 +16134,7 @@ Notre camp
     Text = "Équipe unique : Le taux critique du porteur augmente de <WeaponEffect_Num:[StateArg1]%>. Après avoir éliminé un ennemi, le porteur obtient <WeaponEffect_Num:[StateArg2]> marques noires, pouvant se déclencher jusqu'à 3 fois pendant l'exploration. Après avoir déclenché 3 fois, le taux critique du porteur augmente de manière permanente de <WeaponEffect_Num:[StateArg3]%> pour cette exploration."
   },
   State_58259_WeaponDesc = {
-    Text = "Le taux de critique du porteur augmente de <WeaponEffect_Num:[StateArg1]%>. Après que le porteur tue un ennemi, gagnez <WeaponEffect_Num:[DescArg2]> points de Sceau Noir, déclenchant au maximum 3 fois durant l'exploration ([DescArg1]/3). Après avoir déclenché 3 fois, le taux de critique du porteur augmentera définitivement de <WeaponEffect_Num:[StateArg3]%> durant cette exploration."
+    Text = "Le Taux Critique du porteur +<WeaponEffect_Num:[StateArg1]%>. Le porteur obtient <WeaponEffect_Num:[DescArg2]> Marques noires après avoir éliminé un ennemi, jusqu'à 3 fois par exploration ([DescArg1]/3). Après 3 déclenchements, le porteur gagne de manière permanente <WeaponEffect_Num:[StateArg3]%> de Taux Critique pour l'exploration en cours."
   },
   State_58297_Desc = {
     Text = "Ryker obtient [DescArg3] marques noires lorsqu'il élimine un ennemi, avec un maximum de 5 fois par exploration. ([DescArg1]/5)\n Après avoir gagné 50/125/250 marques noires en combat, la limite de création augmente de 1, à la fin du combat, choisissez un « L'héritage du Chaos » à ajouter à la liste des reliques. (Marques noires obtenues : [DescArg2])"
@@ -15977,13 +16169,13 @@ Notre camp
   State_58947_Desc = {
     Text = "Le taux critique augmente de [Layer]% dans ce niveau"
   },
-  State_59078_Name = {
+  State_59078_Desc = {
     Text = ", peut être utilisé 1 fois"
   },
-  State_59079_Name = {
+  State_59079_Desc = {
     Text = ", peut être utilisé 2 fois"
   },
-  State_59080_Name = {
+  State_59080_Desc = {
     Text = ", peut être utilisé 3 fois"
   },
   State_59117_Desc = {
@@ -16007,9 +16199,7 @@ Notre camp
   State_59169_Desc = {
     Text = "Le Coût d'Arithmetica de base de cette carte ne peut pas dépasser la Limite d'Arithmetica."
   },
-  State_59169_Name = {
-    Text = "Équilibre__ \"Utilisation développement uniquement\""
-  },
+  State_59169_Name = {Text = "Équilibre"},
   State_59173_Name = {
     Text = "Lorsque ce marqueur est présent, cela signifie qu'une attaque multiple est en cours et qu'une nouvelle attaque multiple ne sera pas déclenchée."
   },
@@ -16043,29 +16233,29 @@ Notre camp
   State_59439_Name = {
     Text = "Si vous avez un certain état, les dégâts reçus sont doublés"
   },
-  State_59519_Name = {
+  State_59519_Desc = {
     Text = "Choisissez une carte de la pile de tirage ou de la pile de défausse pour l'ajouter à votre main, réduisez sa consommation de puissance à 0"
   },
   State_59520_Desc = {
-    Text = "Après avoir joué, piochez 2 cartes et réduisez leur coût en Arithmetica par le coût réel en Arithmetica de la carte d'Oraison, n'ayant d'effet qu'une seule fois par bataille."
+    Text = "Coût en arithmetica de la carte d'impression +1. Après avoir joué, piochez 3 cartes, réduisez leur coût en arithmetica à celui de la carte d'impression, les impressions échouent dans ce combat"
   },
   State_59520_Name = {
     Text = "<WhiteQuality:Logique de la connaissance>"
   },
-  State_59521_Name = {
+  State_59521_Desc = {
     Text = "Perdre 10% de la vie actuelle ([DescArg1])"
   },
   State_59522_Desc = {
-    Text = "Jouez-le puis défaussez toutes les autres cartes sauf cet éveilleur, en gagnant 5 cartes aléatoires non-éveilleuses ; cela ne prend effet qu'une seule fois par bataille."
+    Text = "Après utilisation, défaussez toutes les cartes en main qui n'appartiennent pas à cet Éveilleur. Gagnez 5 cartes aléatoires non-Éveilleur. Prend effet une fois par combat."
   },
   State_59522_Name = {
     Text = "<WhiteQuality:Logique du plaisir>"
   },
-  State_59525_Name = {
+  State_59525_Desc = {
     Text = "Les réveilleurs correspondant aux cartes de commandement obtiennent 50 points d’aliemus"
   },
   State_59526_Desc = {
-    Text = "En jouant, gagnez 3 <RetainIconKeywords:Retain> supplémentaires et <DepleteIconKeywords:Exhaust> copie de base, efficace une seule fois par bataille."
+    Text = "Après avoir joué, gagnez 3 copies de base avec <RetainIconKeywords:Garder> et <DepleteIconKeywords:Consommer> attachés. Prend effet une fois par combat."
   },
   State_59526_Name = {
     Text = "<WhiteQuality:Logique de la reproduction>"
@@ -16073,7 +16263,7 @@ Notre camp
   State_59534_Name = {
     Text = "Lorsque ce marqueur est présent, cela signifie que cette carte interdit de déclencher le fantasme."
   },
-  State_59560_Name = {
+  State_59560_Desc = {
     Text = "Choisissez une carte ayant reçu les trois oraisons de qualité pour l'ajouter à votre main"
   },
   State_59671_Desc = {
@@ -16089,15 +16279,15 @@ Notre camp
     Text = "Lors de la collecte, perdre toutes les autres reliques et obtenir aléatoirement 2 reliques en or"
   },
   State_59878_Desc = {
-    Text = "À la fin du tour, réduisez de 1 charge supplémentaire le « Chaos » et gagnez [StateArg1] <PowerIconKeywords:FOR>. Les clones de « N » invoqués par la suite ont leurs PV augmentés de 200%, et leur mort ne réduit plus les charges de « Chaos » ni n'octroie de <PowerIconKeywords:FOR>."
+    Text = "À la fin du tour, réduisez de 1 niveau supplémentaire le \"Chaos\" et gagnez [StateArg1] <PowerIconKeywords:force>. Les clones de \"N\" invoqués par la suite ont 200% de vie en plus et ne réduisent plus les niveaux de \"Chaos\" ni ne gagnent de <PowerIconKeywords:force> à leur mort"
   },
   State_59878_Name = {
     Text = "Chaos arrive"
   },
-  State_59991_Name = {
+  State_59991_Desc = {
     Text = ", Cette carte peut consommer jusqu'à 5 niveaux <EnergyStorageKeywords:charge>"
   },
-  State_59993_Name = {
+  State_59993_Desc = {
     Text = "Récupérez 10% de la vie perdue ([DescArg1])"
   },
   State_60000_Desc = {
@@ -16112,7 +16302,7 @@ Notre camp
   State_60028_Name = {
     Text = "Délire de la cage"
   },
-  State_60044_Name = {
+  State_60044_Desc = {
     Text = "Consommé après [Layer] utilisations"
   },
   State_60083_Desc = {
@@ -16168,7 +16358,7 @@ Notre camp
     Text = "Tous les dégâts infligés sont réduits de [DescArg1] %"
   },
   State_60106_Desc = {
-    Text = "Au début du tour, modifiez aléatoirement le coût d'Arithmetica d'une carte en main à 3, et restaurez-le à la fin du tour."
+    Text = "Au début du tour, le Coût d'Arithmetica d'une carte aléatoire en main passe à 3 et se réinitialise à la fin du tour."
   },
   State_60106_Name = {
     Text = "Délire de la cage"
@@ -16272,7 +16462,7 @@ Notre camp
   State_60265_Name = {
     Text = "<BleedingColour: Hémolyse>"
   },
-  State_60279_Name = {
+  State_60279_Desc = {
     Text = "Cette carte sera consommée à la fin du tour"
   },
   State_60284_Desc = {
@@ -16285,7 +16475,7 @@ Notre camp
     Text = "Tous les dégâts infligés sont réduits de [DescArg1] %"
   },
   State_60297_Desc = {
-    Text = "\"@2\"Apparaît dans une forme libérée, la vie devient 3 fois l'original. À chaque tour, il questionne le Gardien, ajoutant une carte \"Réponse Tawil\" à la main."
+    Text = "«@2 apparaît sous le signe de la libération, la vie devient trois fois sa taille d'origine. À chaque tour, il pose des questions au gardien et place une carte » Répondre à Tawil « dans sa main.»"
   },
   State_60297_Name = {
     Text = "Vérité ou mensonge"
@@ -16309,11 +16499,11 @@ Notre camp
     Text = "Ce tour, après avoir libéré l'exaltation, récupérez 5 % de vie perdue ([DescArg1])"
   },
   State_60315_Name = {Text = "Requiem"},
-  State_60336_Name = {
+  State_60336_Desc = {
     Text = "Après avoir joué, gagnez 1 point d'arithmétique et piochez 1 carte, mais cette carte sera épuisée"
   },
-  State_60339_Name = {
-    Text = "Jouer cette carte accorde 1 Arithmetica et pioche 1 Carte, mais cette Carte sera Épuisée"
+  State_60339_Desc = {
+    Text = "Après avoir été joué pendant ce tour, obtient 1 point de calcul et pioche 1 carte, mais cette carte sera épuisée"
   },
   State_60367_Desc = {
     Text = "Au début du tour du joueur, choisis aléatoirement une carte en main dont le coût de calcul change à 3 pendant ce tour. Après la mort, cet effet cesse et réduit le coût de calcul de toutes les cartes du tueur de 1 pour ce tour"
@@ -16409,7 +16599,7 @@ Notre camp
     Text = "Désir de vivre"
   },
   State_60491_Desc = {
-    Text = "La folie infligée par tous les éveillés est réduite de 50 %. À la fin du tour, gagnez 1 niveau de « <DarkEgo:ombre de soi> » : au début du tour, tous les éveillés gagnent 3 points de folie."
+    Text = "La folie infligée par tous les éveillés est réduite de 50 %. À la fin du tour, gagnez 1 niveau de « ombre de soi » : au début du tour, tous les éveillés gagnent 3 points de folie."
   },
   State_60491_Name = {
     Text = "Cérémonie de l'Arbre Mère"
@@ -16466,14 +16656,14 @@ Notre camp
   State_60543_Name = {
     Text = "Feu de la mèche"
   },
-  State_60554_Name = {
-    Text = "<HuihuanbKeywords:Écho musical>"
+  State_60554_Desc = {
+    Text = "<HuihuanbKeywords:Rondino>"
   },
-  State_60558_Name = {
-    Text = "<HuihuanbKeywords:Écho musical>"
+  State_60558_Desc = {
+    Text = "<HuihuanbKeywords:Rondino>"
   },
   State_60562_Desc = {
-    Text = "Après avoir joué, prenez effet deux fois, changeant en \"Mélodie du Momentum\""
+    Text = "À la jouant, l'effet s'applique une fois de plus et devient <HuihuanaKeywords:Rondino>."
   },
   State_60562_Name = {
     Text = "<HuihuanaKeywords:Écho musical>"
@@ -16488,12 +16678,12 @@ Notre camp
     Text = "Après avoir joué, Hameln gagne 3 points de aliemus"
   },
   State_60567_Name = {
-    Text = "<XushiAKeywords:Musique accumulée>"
+    Text = "<XushiBKeywords:Musique accumulée>"
   },
-  State_60568_Name = {
-    Text = "<XushiAKeywords:Musique accumulée>"
+  State_60568_Desc = {
+    Text = "<XushiAKeywords:Melodie Chargée>"
   },
-  State_60569_Name = {
+  State_60569_Desc = {
     Text = "<XushiBKeywords:Musique accumulée>"
   },
   State_60570_Desc = {
@@ -16502,7 +16692,7 @@ Notre camp
   State_60570_Name = {
     Text = "<XushiBKeywords:Musique accumulée>"
   },
-  State_60571_Name = {
+  State_60571_Desc = {
     Text = "<HuihuanaKeywords:Écho musical>"
   },
   State_60576_Desc = {
@@ -16528,7 +16718,7 @@ Notre camp
     Text = "Après la fin du tour, le porteur obtient 5 points de folie. Après que le porteur ait lancé une exaltation, le taux critique, les dégâts critiques, le bouclier et la guérison de la prochaine carte de commande jouée ce tour-ci par le porteur augmente de <WeaponEffect_Num:[StateArg1] %>"
   },
   State_60898_Desc = {
-    Text = "Lorsqu'il subit des Dégâts Directs ou des Dégâts des tentacules, scelle l'Exaltation et les Cartes d'instruction de l'Éveilleur attaquant pendant 1 tour, et retire 1 charge de <ResentChainsKeywords:Chaîne de Rancœur>."
+    Text = "Lors d'une attaque active ou de dégâts des tentacules, scelle l'Exaltation de l'Éveilleur attaquant et toutes les Cartes d'instruction pendant 1 tour, retire 1 charge de <ResentChainsKeywords:Chaîne de Rancœur>."
   },
   State_60898_Name = {
     Text = "<ResentChainsKeywords1:Chaîne de Rancœur>"
@@ -16546,7 +16736,7 @@ Notre camp
     Text = "Autel de la Lanterne Sacrée"
   },
   State_60953_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: \"Exaltation de Folie\" inflige [StateArg1] couches de <PVPSlowKeywords:Ralenti> à tous les cibles ennemies avant de lancer."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Avant « Exaltation », infligez [StateArg1] charges de <PVPSlowKeywords:Stagnation> à toutes les cibles ennemies."
   },
   State_60953_Name = {
     Text = "Requiem Éternel"
@@ -16589,7 +16779,7 @@ Notre camp
     Text = "Quatrième mouvement"
   },
   State_61085_Desc = {
-    Text = "Consommation d'arethmetica - 2, prend effet deux fois après utilisation, modifie en « son de puissance accumulée »"
+    Text = "Coût d'Arithmetica -2. Lorsqu'elle est jouée, prend effet +1 fois, devient <HuihuanbKeywords:Rondino>."
   },
   State_61085_Name = {
     Text = "<HuihuanbKeywords:Écho musical>"
@@ -16684,10 +16874,10 @@ Notre camp
     Text = "Les dégâts de base infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg1] %>. Au début du combat, le porteur obtient 25 couches de « Neige ». Après avoir joué une carte, le porteur gagne 2 points de Fureur et enlève 1 couche. Après que « Neige » ait été complètement enlevée, le porteur obtient <WeaponEffect_Num:[StateArg2]%> de Taux Critique (actuellement [DescArg1] couches de neige restantes)."
   },
   State_65362_Desc = {
-    Text = "Après avoir accumulé [StateArg1] fois de dommages actifs (avec encore [Layer]), gèle aléatoirement 1 carte de commande dans votre main"
+    Text = "Après avoir subi [StateArg1] <plural value=\"[StateArg1]\" singular=\"instance\" plural=\"instances\"> de Dégâts Directs (restant : [Layer]), gèle aléatoirement 1 Carte d'instruction en main."
   },
   State_65362_Name = {Text = "Gel Retour"},
-  State_65463_Name = {
+  State_65463_Desc = {
     Text = "Gagnez 5 points du sigil noir"
   },
   State_65490_Desc = {
@@ -16723,21 +16913,21 @@ Notre camp
   State_65559_Name = {
     Text = "Éclats anciens"
   },
-  State_65564_Name = {
+  State_65564_Desc = {
     Text = "\n<D05EX_Relic: Le doute des membres de l'équipe d'expédition envers Hilote s'intensifie, vous devez faire un choix avant que les ennemis n'approchent et apaiser l'équipe agitée>"
   },
-  State_65565_Name = {
+  State_65565_Desc = {
     Text = [[
 
 <D05EX_Relic:Ignorer les doutes des membres et continuer>]]
   },
-  State_65566_Name = {
+  State_65566_Desc = {
     Text = "\n<D05EX_Relic:Expliquer la situation aux membres de l'expédition>"
   },
-  State_65567_Name = {
+  State_65567_Desc = {
     Text = "\n<D05EX_Relic: Contraindre Hilote pour protéger davantage les membres de l'équipe>"
   },
-  State_65568_Name = {
+  State_65568_Desc = {
     Text = "\n<D05EX_Relic: Contraindre Hilote et utiliser le pouvoir du réveilleur pour protéger tous les membres de l'équipe>"
   },
   State_65585_Desc = {
@@ -16753,7 +16943,7 @@ Notre camp
     Text = "Verrou de l'Antiquité à nos Jours"
   },
   State_66306_Desc = {
-    Text = "Lorsqu'il subit des Dégâts Directs ou des Dégâts des tentacules, scelle l'Exaltation et les Cartes d'instruction de l'Éveilleur attaquant pendant 1 tour, et retire 1 charge de <ResentChainsKeywords:Chaîne de Rancœur>."
+    Text = "Lors d'une attaque active ou de dégâts des tentacules, scelle l'Exaltation de l'Éveilleur attaquant et toutes les Cartes d'instruction pendant 1 tour, retire 1 charge de <ResentChainsKeywords:Chaîne de Rancœur>."
   },
   State_66306_Name = {
     Text = "<ResentChainsKeywords1:Chaîne de Rancœur>"
@@ -16862,7 +17052,7 @@ Notre camp
     Text = "Visage brisé"
   },
   State_66554_Desc = {
-    Text = "Lorsque ramassé, placez 1 <DerivativeCardKeywords_1:\"Écho Éthéré\"> dans votre main."
+    Text = "En ramassant, mettez 1 carte <DerivativeCardKeywords_1:«Écho des ombres»> dans votre main"
   },
   State_66554_Name = {
     Text = "Équipement de communication"
@@ -16896,13 +17086,13 @@ Notre camp
     Text = "La beauté perdue"
   },
   State_66560_Desc = {
-    Text = "\"Attaque\" gagne 2 Arithmetica et défausse 1 carte aléatoire ; \"Défense\" pioche 2 cartes et perd 1 Arithmetica. Peut être déclenché jusqu'à 3 fois par tour."
+    Text = "«L'attaque» obtient 2 points de calcul, défaussez 1 carte au hasard; «La défense» pioche 2 cartes, perd 1 point de calcul. Peut être déclenché un maximum de 3 fois par tour"
   },
   State_66560_Name = {
     Text = "Disque de joie"
   },
   State_66561_Desc = {
-    Text = "Tous les 3 tours, ajoute 1 niveau de <VulnerabilityIconKeywords:Vulnérabilité> à tous les ennemis. Infliger des dégâts à un ennemi <VulnerabilityIconKeywords:Vulnérable> lui fait perdre [DescArg1] points de <PowerIconKeywords:Force> temporaire, jusqu'à 3 fois par tour."
+    Text = "Tous les 3 tours, ajoute 1 niveau de <VulnerabilityIconKeywords:Vulnérabilité> à tous les ennemis. Infliger des dégâts à un ennemi <VulnerabilityIconKeywords:Vulnérable> lui fait perdre [DescArg1] points de <ExhaustionIconKeywords:Force> temporaire, jusqu'à 3 fois par tour."
   },
   State_66561_Name = {
     Text = "Le Sacrifice du Printemps"
@@ -16938,13 +17128,13 @@ Notre camp
     Text = "Perle de sirène"
   },
   State_66703_Desc = {
-    Text = "Équipe unique : La capacité de charge de la Clé Argent augmente de 100%. Taille de main maximale +2, ne peut pas s'accumuler avec d'autres limites de cartes de la Roue du Destin. La régénération de clé du porteur augmente de <WeaponEffect_Num:[StateArg1]%>. Après avoir joué une carte, le taux de critique, les dmg de critique, le bouclier, aliemus et les effets de gain STR de la carte commande du porteur augmentent de <WeaponEffect_Num:[StateArg2]%>, empilable jusqu'à 5 couches."
+    Text = "Équipe Unique : La limite d'accumulation de Fragment de clé augmente de 100%. Limite Max de la Main +2, ne peut pas être cumulée avec d'autres limites de main fournies par la Roue du Destin. La Régénération de Fragment de clé du porteur augmente de <WeaponEffect_Num:[StateArg1]%>. Après que le porteur ait joué une carte, pendant ce tour, le Taux Critique, les Dégâts Critiques, la génération de Bouclier, la génération de Fureur et la génération de Force des Cartes d'instruction du porteur +<WeaponEffect_Num:[StateArg2]%>, cumulable jusqu'à 5 fois."
   },
   State_66703_WeaponDesc = {
     Text = "La limite d'accumulation de s-énergie augmente de 100 %. Limite Max de la Main +2, ne peut pas être cumulée avec d'autres limites de main fournies par la Roue du Destin. La Régénération de Fragment de clé du porteur augmente de <WeaponEffect_Num:[DescArg2]>. Après avoir joué une carte, le taux critique et les dégâts critiques des cartes d'instruction du porteur, ainsi que les boucliers, la fureur et la force générés, augmentent de <WeaponEffect_Num:[StateArg2]%>, jusqu'à un maximum de 5 accumulations (actuellement [DescArg1] couches)."
   },
   State_66722_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Lorsqu'équipé et au début du tour, s'il n'y a pas de <PVPProtectiveKeywords:barrière>, obtenez [StateArg1] couches de <PVPProtectiveKeywords:barrière> ; sinon, obtenez <StrengthenKeywords:renforcement>."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Équipé et au début du tour, si vous n'avez pas de <PVPProtectiveKeywords:Barrière>, obtenez [StateArg1] charges de <PVPProtectiveKeywords:Barrière> ; sinon, gagnez <StrengthenKeywords:Renforcement>."
   },
   State_66722_Name = {
     Text = "Roue Invisible"
@@ -17026,7 +17216,7 @@ Notre camp
     Text = "Peste des âmes"
   },
   State_67240_Desc = {
-    Text = "\"Le Sage\" gagne 25 couches de <ReinforcePVEKeywords:Renforcé> temporaire et [Power:StateArg1] points de <PowerIconKeywords:Pouvoir> temporaire, supprimant cet état."
+    Text = "«Savant» reçoit 25 niveaux temporaires <ReinforcePVEKeywords:renforcé> et [Power:StateArg1] points temporaires <PowerIconKeywords:pouvoir>, l'état est retiré"
   },
   State_67240_Name = {
     Text = "<TuiyanColour: Déduction>"
@@ -17044,7 +17234,7 @@ Notre camp
     Text = "Non Réveillé"
   },
   State_67243_Desc = {
-    Text = "À la fin du tour, invoquez un clone « cerveau dans un bocal ». Lorsque le clone « cerveau dans un bocal » déclenche « séparation de l'essence », il vole en plus 5% de votre force."
+    Text = "À la fin du tour, invoquer un « Cerveau dans un bocal clone ». Lorsque le « Cerveau dans un bocal » clone déclenche « Séparation d'essence », il vole en supplément 5 % de votre Force."
   },
   State_67243_Name = {
     Text = "âme et chair@1 point"
@@ -17126,22 +17316,22 @@ Notre camp
     Text = "Affronte des milliers d'Origines"
   },
   State_67418_Desc = {
-    Text = "Jouez-le puis défaussez toutes les autres cartes sauf cet éveilleur, en gagnant 5 cartes aléatoires non-éveilleuses ; cela ne prend effet qu'une seule fois par bataille."
+    Text = "Après utilisation, défaussez toutes les cartes en main qui n'appartiennent pas à cet Éveilleur. Gagnez 5 cartes aléatoires non-Éveilleur. Prend effet une fois par combat."
   },
   State_67418_Name = {
     Text = "<WhiteQuality:haute théorie du plaisir>"
   },
   State_67419_Desc = {
-    Text = "Après avoir joué, obtenez 3 copies de base avec <RetainIconKeywords:retain> et <DepleteIconKeywords:exhaust> et réduisez leur coût en Arithmetica de 1, n'ayant d'effet qu'une seule fois par bataille."
+    Text = "Après utilisation, gagnez 3 copies de base avec <RetainIconKeywords:Garder> et <DepleteIconKeywords:Consommer> attachés, avec un Coût d'Arithmetica –1. Prend effet une fois par combat."
   },
   State_67419_Name = {
     Text = "<WhiteQuality:haute théorie de la reproduction>"
   },
   State_67420_Desc = {
-    Text = "Après avoir joué, piochez 4 cartes et réduisez leur coût en Arithmetica par le coût réel en Arithmetica de la carte d'Oraison, n'ayant d'effet qu'une seule fois par bataille."
+    Text = "Coût en arithmetica de la carte d'impression +1. Après avoir joué, piochez 5 cartes, réduisez leur coût en arithmetica à celui de la carte d'impression, les impressions échouent dans ce combat"
   },
   State_67420_Name = {
-    Text = "<WhiteQuality:Adv. Lex Nous>"
+    Text = "<WhiteQuality:Principe de la Connaissance Avancée>"
   },
   State_67598_Desc = {
     Text = "Après avoir libéré l'exaltation, placez une carte aléatoire correspondante au réveilleur dans votre main, cette carte obtient <DepleteIconKeywords:épuiser> et <NothingnessIconKeywords:illusion>. À la fin de la bataille, récupérez [DescArg1] points de vie"
@@ -17234,19 +17424,19 @@ Notre camp
     Text = "Béni par l'empreinte de la conscience β"
   },
   State_67620_Desc = {
-    Text = "Après avoir joué la 3e carte à chaque tour, placez 1 <DerivativeCardKeywords_4:\"Inspiration\"> dans la pile de défausse. Après avoir joué la 6e carte à chaque tour, placez 1 <DerivativeCardKeywords_4:\"Inspiration\"> de la pile de défausse dans votre main."
+    Text = "Après avoir joué la 3ème carte de chaque tour, mettez 1 carte <DerivativeCardKeywords_4:«inspiration»> dans la pile de défausse. Après avoir joué la 6ème carte, prenez 1 carte <DerivativeCardKeywords_4:«inspiration»> de la pile de défausse dans votre main"
   },
   State_67620_Name = {
     Text = "Lumière de la civilisation"
   },
   State_67621_Desc = {
-    Text = "Après avoir libéré l'exaltation, gagnez [DescArg1] points temporaires de pouvoir et volez [DescArg1] points temporaires de <PowerIconKeywords:pouvoir> à tous les ennemis, si un seul ennemi, volez [DescArg2] points supplémentaires de pouvoir temporaire"
+    Text = "Après avoir libéré l'Exaltation, gagnez [DescArg1] points temporaires de Force et volez [DescArg1] points temporaires de <PowerIconKeywords:Force> à tous les ennemis, si un seul ennemi, volez [DescArg2] points supplémentaires de <PowerIconKeywords:Force> temporaire."
   },
   State_67621_Name = {
     Text = "Béni par l'oiseau du rituel de malheur"
   },
   State_67622_Desc = {
-    Text = "Lorsque tu épuises tes 1 dernier point de puissance arithmétique, tu obtiens 2 points de puissance. Peut être déclenché 2 fois par tour au maximum"
+    Text = "Lorsque vous dépensez le dernier point d'Arithmetica, gagnez 2 Arithmetica. Déclenchable 2 fois par tour au maximum."
   },
   State_67622_Name = {
     Text = "Differenciateur Argent-Blanc"
@@ -17286,7 +17476,7 @@ Notre camp
     Text = "Balance Déséquilibrée"
   },
   State_67635_Desc = {
-    Text = "Quand ramassé, tous les Réveilleurs gagnent 50 points d'Aliemus, et mélangez 2 <DerivativeCardKeywords_1:\"Écho Éthéré\"> dans la pile de pioche."
+    Text = "En ramassant, tous les réveilleurs obtiennent 50 points d’aliemus, mettez 2 cartes <DerivativeCardKeywords_1:«Écho des ombres»> dans la pile de tirage"
   },
   State_67635_Name = {
     Text = "Équipement de communication +β"
@@ -17358,7 +17548,7 @@ Notre camp
     Text = "Gambit Clochette"
   },
   State_67650_Desc = {
-    Text = "\"Attaque\" et \"Défense\" gagnent 50 Keyflare supplémentaires. Chaque fois que vous jouez une carte avec un coût d'Arithmetica de 2 ou plus, piochez une carte avec un coût d'Arithmetica de 1 et réduisez son coût à 0, jusqu'à 3 fois par tour."
+    Text = "«L'attaque» et «la défense» reçoivent 50 points d'énergie en argent supplémentaires. Chaque fois que vous jouez une carte avec un coût de calcul de 2 ou plus, piochez une carte avec un coût de calcul de 1 et réduisez son coût à 0, max 3 fois par tour"
   },
   State_67650_Name = {
     Text = "Pendule temporel·Jumeaux"
@@ -17375,7 +17565,7 @@ Notre camp
   State_67653_Name = {
     Text = "Sang des Oubliés"
   },
-  State_67654_Name = {
+  State_67654_Desc = {
     Text = "Effet supplémentaire [DescArg1] fois"
   },
   State_67656_Desc = {
@@ -17499,7 +17689,7 @@ Notre camp
   State_67704_Name = {
     Text = "Voile du Dieu Sans Nom"
   },
-  State_67796_Name = {
+  State_67796_Desc = {
     Text = "<TongxiaoKeywords: compréhension de tous les principes> : Après utilisation, restauration, obtenez <Energy:[StateArg1]> points de folie"
   },
   State_67841_WeaponDesc = {
@@ -17533,7 +17723,7 @@ Notre camp
     Text = "Courant Étrange"
   },
   State_68622_Desc = {
-    Text = "L'effet <PowerIconKeywords:force> appliqué par les éveillés est réduit de 75 %. À chaque fois que vous perdez des points de vie, vous obtenez <Block:[Block:DescArg1]> points de bouclier et 1 couche de renforcement temporaire."
+    Text = "L'effet force appliqué par les éveillés est réduit de 75 %. À chaque fois que vous perdez des points de vie, vous obtenez [DescArg1] points de bouclier et 1 couche de renforcement temporaire."
   },
   State_68622_Name = {
     Text = "Flux de la Croyance Maléfique"
@@ -17662,17 +17852,17 @@ Notre camp
   },
   State_70322_Name = {Text = "Fin"},
   State_70330_Desc = {
-    Text = "Gagne 1 tour d'état « Excitation » : l'Amplification de Dégâts de l'équipe est augmentée de [Arg2]%."
+    Text = "Gagne 1 tour d'état « Excitation » : l'Amplification de Dégâts de l'équipe est augmentée de [StateArg2]%."
   },
   State_70330_Name = {Text = "Excitation"},
   State_70346_Desc = {
-    Text = "Inflige [StateArg1] tours de <WeaknessIconKeywords:faiblesse> à tous les ennemis et réduit leur <PowerIconKeywords:force> de [Exhaustion:StateArg3] points pendant ce tour."
+    Text = "Inflige [StateArg1] tours de <WeaknessIconKeywords:faiblesse> à tous les ennemis et réduit leur <ExhaustionIconKeywords:force> de [Exhaustion:StateArg3] points pendant ce tour."
   },
   State_70346_Name = {
     Text = "malédiction"
   },
   State_70347_Desc = {
-    Text = "Fait que tous les ennemis subissent une réduction de [Exhaustion:StateArg3] points de <PowerIconKeywords:force> pendant ce tour."
+    Text = "Fait que tous les ennemis subissent une réduction de [Exhaustion:StateArg3] points de <ExhaustionIconKeywords:force> pendant ce tour."
   },
   State_70347_Name = {
     Text = "malédiction"
@@ -17752,7 +17942,7 @@ Notre camp
     Text = "« Frappe » inflige 10 %/20 % des dégâts sous forme de poison, jusqu'à 320/640 points par tour."
   },
   State_70620_Desc = {
-    Text = "Lorsque vous subissez une attaque ennemie, infligez-lui des Dégâts Fixes égaux à 25 %/50 % des PV Max de votre équipe, ces dégâts bénéficient d'un bonus de Contre-attaque de 100 %/200 %, avec un maximum de 1 déclenchement par ennemi et par tour."
+    Text = "Lorsque vous subissez une attaque ennemie, infligez-lui des <FixedDamage:Dégâts Fixes> égaux à 25 %/50 % des PV Max de votre équipe, ces dégâts bénéficient d'un bonus de Contre-attaque de 100 %/200 %, avec un maximum de 1 déclenchement par ennemi et par tour."
   },
   State_70620_Name = {
     Text = "Couteau sacrificiel perdu"
@@ -17917,7 +18107,7 @@ Notre camp
     Text = "Équipe unique : Au début du combat, l'équipement reçoit une quantité de folie équivalente à <WeaponEffect_Num:[StateArg1]%> de sa régénération de folie. Après avoir libéré l'exaltation pour la première fois dans le combat, cet effet se répète une fois."
   },
   State_70832_WeaponDesc = {
-    Text = "Au début de la bataille, le porteur gagne Exalt égal à <WeaponEffect_Num:[StateArg1]%> de la recharge d'Aliemus du porteur (<WeaponEffect_Num:[DescArg1]>). Après que le porteur libère Exalt pour la première fois dans chaque bataille, cet effet se répète une fois."
+    Text = "Au début du combat, le Porteur obtient un Aliemus égal à <WeaponEffect_Num:[StateArg1]%> de la Recharge de rage du Porteur (<WeaponEffect_Num:[DescArg1]>). Après la première Exaltation du Porteur dans chaque combat, cet effet est répété une fois."
   },
   State_70835_Desc = {
     Text = "Équipe Unique : La Fureur, le Poison et la récupération de PV causés par le Porteur augmentent de <WeaponEffect_Num:[StateArg1] %>. Après que le Porteur ait libéré l'Exaltation, il obtient une quantité de Fureur équivalente à la Consommation de Fureur de cette fois <WeaponEffect_Num:[StateArg2] %>."
@@ -18001,7 +18191,7 @@ Notre camp
     Text = "Au début du tour, Liz gagne 15 points de folie. Les cartes défaussées par « Danse vers la destruction » prennent effet une fois supplémentaire. Temps de recharge : 3 tours."
   },
   State_71178_Desc = {
-    Text = "Au début du tour, Ramona obtient 15 points de folie. Chaque fois qu'une carte de commandement de Ramona est jouée en 3e position, cette carte a un effet supplémentaire."
+    Text = "Au début du tour, Ramona gagne 15 Fureur. Toutes les 3 Cartes d'instruction jouées par Ramona, confère un effet supplémentaire 1 fois."
   },
   State_71179_Desc = {
     Text = "Au début du tour, Uvhash gagne 15 points d'aliemus. La consommation d'aliemus d'Uvhash est réduite de 10 points, et chaque exaltation libérée réduit en plus 5 points, pouvant libérer 2 exaltations par tour."
@@ -18022,7 +18212,7 @@ Notre camp
     Text = "Au début du tour, le céleste obtient 15 points d'aliemus. Avant la fin du tour, pour chaque carte de commandement de Celeste présente dans la main, un tentacule attaque l'ennemi et restaure 8 points de vie."
   },
   State_71188_Desc = {
-    Text = "Au début du tour, Murphy obtient 15 points de folie. L'« attaque » et la « défense » de Murphy peuvent convertir 25 % du <SacrificeKeyWord:sacrifice> en dégâts de tentacule temporaires, mais cet effet ne peut se déclencher qu'une seule fois par tour."
+    Text = "Au début du tour, Murphy obtient 15 points de folie. L'« attaque » et la « défense » de Murphy peuvent convertir 25 % du sacrifice en dégâts de tentacule temporaires, mais cet effet ne peut se déclencher qu'une seule fois par tour."
   },
   State_71189_Desc = {
     Text = "Au début du tour, Nymphaea obtient 15 points de fureur. Après avoir joué l'« Attaque » de Nymphaea, augmentez de 20 % le poison infligé par Nymphaea dans ce combat. Après avoir joué la « Défense » de Nymphaea, déclenchez un poison de 50 % sur tous les ennemis. Chaque effet ne peut se déclencher qu'une seule fois par tour."
@@ -18031,7 +18221,7 @@ Notre camp
     Text = "Au début du tour, Ogier gagne 15 points d'aliemus. Après avoir joué pour la première fois « Lance perforante » ou « Frappe » d'Ogier durant le tour, les boucliers et le pouvoir d'Ogier augmentent de 50 % durant ce tour."
   },
   State_71191_Desc = {
-    Text = "Au début du tour, Ryker gagne 15 aliemus. Le résultat du premier lancer de dé de chaque tour est toujours 6."
+    Text = "Au début du tour, Ryker obtient 15 points de Fureur. La première fois de chaque tour, le résultat du dé est toujours 6."
   },
   State_71192_Desc = {
     Text = "Au début du tour, Ramona circulaire obtient 15 points de folie. Lorsque « Boucle » est déclenchée pour la première fois chaque tour, obtenez 500 points de s-énergie et 1 couche de « négentropie »."
@@ -18061,7 +18251,7 @@ Notre camp
     Text = "Au début du tour, Eryca obtient 15 points de folie. Lorsque Eryca joue 3 cartes de commandement en un seul tour, elle obtient 1 carte « Inspiration » et augmente de 1 fois le bonus de puissance et de vigilance de « Explosion électromagnétique » pour cette bataille."
   },
   State_71277_Desc = {
-    Text = "Au début du tour, Casiah reçoit 15 points de folie. Pour chaque carte piochée, Casiah gagne 1 point de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent 32 points de <PowerIconKeywords:puissance>."
+    Text = "Au début du tour, Casiah gagne 15 points de Fureur. Piocher 1 carte confère 1 point de Fureur à Casiah. Lorsque Casiah déclenche Exaltation, tous les ennemis perdent 32 de Force."
   },
   State_71278_Desc = {
     Text = "Au début du tour, Wenkel obtient 15 points de folie. Chaque fois qu'un autre réveilleur libère une exaltation de la folie, Wenkel reçoit 5 points de folie supplémentaires et la consommation en arithmétique de « Reconstruction mentale » en main est réduite de 1."
@@ -18070,17 +18260,20 @@ Notre camp
     Text = "L'Amplification de Dégâts de l'équipe augmente de [StateArg1]%, durant [Layer] <plural value=\"[Layer]\" singular=\"tour\" plural=\"tours\">."
   },
   State_71279_Name = {Text = "Excitation"},
-  State_71503_Name = {
+  State_71503_Desc = {
     Text = "« Forme terminale » : piochez 3 cartes supplémentaires, obtenez 3 points d'arithmétique, appliquez un effet d'<IntoxicationIconKeywords:empoisonnement> de [DescArg1] % à tous les ennemis, la limite de folie de « Doll en fusion » augmente de 50 points, avec un maximum de 3 augmentations."
   },
   State_71581_Name = {
     Text = "Aptitude Forge de l'Âme"
   },
   State_71589_Name = {
-    Text = "Déclenchez l'attaque d'1 tentacule contre l'ennemi et récupérez 8."
+    Text = "Ordonne à 1 Tentacule d'attaquer et récupère 8 PV."
+  },
+  State_71605_Desc = {
+    Text = "Obtenez [StateArg1] points de bouclier"
   },
   State_71605_Name = {
-    Text = "Obtenez [StateArg1] points de bouclier"
+    Text = "<OrangeQuality:Image dimensionnelle · Shan>"
   },
   State_71650_Desc = {
     Text = "Après la mort, revivez et invoquez un nombre variable de clones, mais après la résurrection, vous ne bénéficiez d'aucun renforcement ni d'immunité. Cet effet peut être activé [Layer] fois."
@@ -18195,19 +18388,19 @@ Notre camp
   State_72137_Name = {
     Text = "Puissance de calcul maximale"
   },
-  State_72206_Name = {
+  State_72206_Desc = {
     Text = "Progression de la recherche « [DescArg1]/15 »"
   },
-  State_72208_Name = {
+  State_72208_Desc = {
     Text = "Progression de la recherche « [DescArg1]/2 »"
   },
-  State_72212_Name = {
+  State_72212_Desc = {
     Text = "Progression de la recherche « [DescArg1]/10 »"
   },
-  State_72213_Name = {
+  State_72213_Desc = {
     Text = "Progression de la recherche « [DescArg1]/30 »"
   },
-  State_72220_Name = {
+  State_72220_Desc = {
     Text = "Progression de la recherche « [DescArg1]/5 »"
   },
   State_73518_Desc = {
@@ -18229,7 +18422,7 @@ Notre camp
     Text = "Sens de la ruche"
   },
   State_73535_Desc = {
-    Text = "Durant votre tour, les dégâts subis sont réduits de 75 %. Lorsque la <PowerIconKeywords:force> est réduite, seules 50 % des couches de force sont diminuées."
+    Text = "Durant votre tour, les dégâts subis sont réduits de 75 %. Lorsque la force est réduite, seules 50 % des couches de force sont diminuées."
   },
   State_73535_Name = {
     Text = "Auto-protection"
@@ -18274,28 +18467,31 @@ Notre camp
     Text = "Après avoir utilisé l'exaltation, les boucliers et les soins de l'équipement doublent pour ce tour"
   },
   State_74012_Desc = {
-    Text = "Inflige à tous les ennemis des <RealDamage:dégâts fixes> équivalents à [StateArg1] % de leur PV Max (minimum : [DescArg1]). Après utilisation, la compétence spécifique de « Fusion · Dor » devient « Fin »."
+    Text = "Inflige à tous les ennemis des <FixedDamage:dégâts fixes> équivalents à [StateArg1] % de leur PV Max (minimum : [DescArg1]). Après utilisation, la compétence spécifique de « Fusion · Dor » devient « Fin »."
   },
   State_74012_Name = {
     Text = "Fin du Néant"
   },
   State_74013_Desc = {
-    Text = "Inflige à tous les ennemis des <RealDamage:dégâts fixes> équivalents à [StateArg1] % de leur PV Max, ce dégât ne peut pas être inférieur à 500 % de vos PV Max. Après utilisation, la compétence spécifique de « Fusion · Dor » devient « Fin »."
+    Text = "Inflige à tous les ennemis des <FixedDamage:dégâts fixes> équivalents à [StateArg1] % de leur PV Max, ce dégât ne peut pas être inférieur à 500 % de vos PV Max. Après utilisation, la compétence spécifique de « Fusion · Dor » devient « Fin »."
   },
   State_74013_Name = {
     Text = "Fin du Néant"
   },
   State_74014_Desc = {
-    Text = "Inflige à tous les ennemis des <RealDamage:dégâts fixes> équivalents à [StateArg1] % de leur PV Max (ce dégât ne peut pas être inférieur à 500 % de vos PV Max), restaure 30 % des points de vie perdus. Après utilisation, la compétence spécifique de « Fusion · Dor » devient « Fin »."
+    Text = "Inflige à tous les ennemis des <FixedDamage:dégâts fixes> équivalents à [StateArg1] % de leur PV Max (ce dégât ne peut pas être inférieur à 500 % de vos PV Max), restaure 30 % des points de vie perdus. Après utilisation, la compétence spécifique de « Fusion · Dor » devient « Fin »."
   },
   State_74014_Name = {
     Text = "Fin du Néant"
   },
   State_74015_Desc = {
-    Text = "Inflige à tous les ennemis des <RealDamage:dégâts fixes> équivalents à [StateArg1] % de leur PV Max (minimum : [DescArg1]), restaure <Heal:[Heal:DescArg2]> points de vie. Après utilisation, la compétence spécifique de « Fusion · Dor » devient « Fin »."
+    Text = "Inflige à tous les ennemis des <FixedDamage:dégâts fixes> équivalents à [StateArg1] % de leur PV Max (minimum : [DescArg1]), restaure <Heal:[Heal:DescArg2]> points de vie. Après utilisation, la compétence spécifique de « Fusion · Dor » devient « Fin »."
   },
   State_74015_Name = {
     Text = "Fin du Néant"
+  },
+  State_74016_Name = {
+    Text = "(Obsolète)"
   },
   State_74019_Desc = {
     Text = "Tous les éveillés voient leurs dégâts de base, poison et comptoir augmenter de [Layer] %."
@@ -18309,11 +18505,11 @@ Notre camp
   State_74142_Name = {
     Text = "Aptitude Forge de l'Âme"
   },
-  State_74219_Name = {
+  State_74219_Desc = {
     Text = "Après avoir joué, le renvoie en main"
   },
   State_74273_Desc = {
-    Text = "Lorsque Helot-catena inflige des dégâts actifs, ajoute [StateArg1]% de saignement, pendant [Layer] tours."
+    Text = "Lorsque Helot : Enchaînée inflige des Dégâts Directs, applique [StateArg1] % de Saigner pendant [Layer] <plural value=\"[Layer]\" singular=\"tour\" plural=\"tours\">."
   },
   State_74273_Name = {
     Text = "Chaînes de restriction"
@@ -18336,25 +18532,25 @@ Notre camp
   State_74791_Name = {
     Text = "Harmonisation de l'énergie clé"
   },
-  State_74809_Name = {
+  State_74809_Desc = {
     Text = "« Forme terminale » : piochez 3 cartes supplémentaires, obtenez 3 points d'arithmétique, appliquez un effet d'<IntoxicationIconKeywords:empoisonnement> de [DescArg1] % à tous les ennemis, la limite de folie de « Doll en fusion » augmente de 50 points, avec un maximum de 3 augmentations."
   },
-  State_74826_Name = {
-    Text = "Inflige aléatoirement [DescArg1] <FixedDamage:DGT Purs> [DescArg2] <plural value=\"[DescArg2]\" singular=\"fois\" plural=\"fois\"> (bénéficie d'un bonus de <PowerIconKeywords:STR> ×1)"
+  State_74826_Desc = {
+    Text = "Inflige aléatoirement [DescArg1] <FixedDamage:DGT Purs> [DescArg2] <plural value=\"[DescArg2]\" singular=\"fois\" plural=\"fois\"> (bénéficie d'un bonus de STR ×1)"
   },
-  State_74827_Name = {
+  State_74827_Desc = {
     Text = "Ce tour, les coups critiques et les dégâts critiques de tous les éveillés augmentent de [DescArg1] %"
   },
-  State_74828_Name = {
+  State_74828_Desc = {
     Text = "Inflige [DescArg1] points de poison à tous les ennemis"
   },
-  State_74829_Name = {
+  State_74829_Desc = {
     Text = "Inflige des <FixedDamage:DGT Purs> à tous les ennemis égaux à [DescArg1]% de leurs PV manquants"
   },
-  State_74830_Name = {
+  State_74830_Desc = {
     Text = "Obtenir [DescArg1] points de puissance"
   },
-  State_74831_Name = {
+  State_74831_Desc = {
     Text = "Tous les éveillés gagnent [DescArg1] points de folie"
   },
   State_74847_Desc = {
@@ -18363,38 +18559,38 @@ Notre camp
   State_74847_WeaponDesc = {
     Text = "Les dégâts de base de la première carte de commandement utilisée par l'équipement chaque tour augmentent de <WeaponEffect_Num:[StateArg1]%>. Si celle-ci entre dans l'espace dimensionnel, l'équipement obtient <WeaponEffect_Num:[StateArg2]> points de folie."
   },
-  State_74879_Name = {
+  State_74879_Desc = {
     Text = "Gagnez [DescArg1] points d'arithmétique"
   },
-  State_74881_Name = {
+  State_74881_Desc = {
     Text = "Choisissez un éveillé pour gagner [DescArg1] points de folie"
   },
-  State_74882_Name = {
+  State_74882_Desc = {
     Text = "Obtenir [DescArg1] points de Maîtrise de Royaume"
   },
-  State_74883_Name = {
+  State_74883_Desc = {
     Text = "La prochaine carte de commandement jouée [DescArg1] donnera [DescArg2] points d'énergie supplémentaires"
   },
-  State_74884_Name = {
+  State_74884_Desc = {
     Text = "Ce tour, le poison, le contre et le saignement augmentent de [DescArg1] %"
   },
-  State_74885_Name = {
+  State_74885_Desc = {
     Text = "Tous les éveillés gagnent [DescArg1] points de folie"
   },
-  State_74887_Name = {
+  State_74887_Desc = {
     Text = "Obtenir [DescArg1] points de bouclier"
   },
-  State_74888_Name = {
+  State_74888_Desc = {
     Text = "Obtenir [DescArg1] points de résistance à la mort"
   },
-  State_74889_Name = {
+  State_74889_Desc = {
     Text = "Obtenir [DescArg1] niveaux de réplique"
   },
-  State_74890_Name = {
+  State_74890_Desc = {
     Text = "vole [DescArg1] points de force temporaire à tous les ennemis"
   },
-  State_74891_Name = {
-    Text = "Inflige aléatoirement [DescArg1] <FixedDamage:DGT Purs> [DescArg2] <plural value=\"[DescArg2]\" singular=\"fois\" plural=\"fois\"> (bénéficie d'un bonus de <PowerIconKeywords:STR> ×1)"
+  State_74891_Desc = {
+    Text = "Inflige aléatoirement [DescArg1] <FixedDamage:DGT Purs> [DescArg2] <plural value=\"[DescArg2]\" singular=\"fois\" plural=\"fois\"> (bénéficie d'un bonus de STR ×1)"
   },
   State_74910_Desc = {
     Text = "Équipe Unique : Si le Porteur est l'Éveilleur «Ramona», le Taux de synchronisation gagné à la fin du niveau +<WeaponEffect_Num:[StateArg1]%>."
@@ -18415,7 +18611,7 @@ Notre camp
     Text = "Chapeau de sorcière à large bord"
   },
   State_74948_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin>: Après \"Exalter\", fait perdre à l'ennemi avec le plus d'exaltation [StateArg1] points d'exaltation et gagne <PVPEmptinessKeywords:Vide>."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : Après « Exaltation », l'ennemi avec le plus d'Aliemus perd [StateArg1] Aliemus et reçoit <PVPEmptinessKeywords:Vide>."
   },
   State_74948_Name = {
     Text = "Pendule d'Hypnose"
@@ -18505,7 +18701,7 @@ Notre camp
     Text = "Champ de vision +1 en exploration, obtenez <WeaponEffect_Num:[StateArg1]> points de marque noire une fois que la carte est entièrement révélée. Au début du combat de chef, appliquez <WeaknessIconKeywords:faiblesse> et <VulnerabilityIconKeywords:vulnérable> à tous les ennemis pour 1 tour. Dans le chapitre des Étoiles, l'effet devient « augmenter de 100 % la probabilité d'apparition de la relique d'image dimensionnelle de l'équipement »."
   },
   State_76290_Desc = {
-    Text = "Équipe unique : à la fin d'un combat normal, vous pouvez choisir de lâcher l'oraison, augmentant la limite de vie de <WeaponEffect_Num:[StateArg1]%. Cet effet peut se produire au maximum 2 fois. Dans le chapitre des Étoiles, l'effet devient « augmenter de 100 % la probabilité d'apparition de la relique d'image dimensionnelle de l'équipement »."
+    Text = "Équipe unique : à la fin d'un combat normal, vous pouvez choisir de lâcher l'oraison, augmentant la limite de vie de <WeaponEffect_Num:[StateArg1]%>. Cet effet peut se produire au maximum 2 fois. Dans le chapitre des Étoiles, l'effet devient « augmenter de 100 % la probabilité d'apparition de la relique d'image dimensionnelle de l'équipement »."
   },
   State_76290_WeaponDesc = {
     Text = "À la fin d'un combat normal, vous pouvez choisir de lâcher une oraison, augmentant la limite de vie de <WeaponEffect_Num:[DescArg1]>. Cet effet peut être activé jusqu'à 2 fois. Dans le chapitre des Étoiles, l'effet devient « augmenter de 100 % la probabilité d'apparition de la relique d'image dimensionnelle de l'équipement »."
@@ -18565,7 +18761,7 @@ Notre camp
   State_76435_Name = {
     Text = "Lentille prismatique"
   },
-  State_76528_Name = {
+  State_76528_Desc = {
     Text = "Cette carte est considérée comme « Attaque »."
   },
   State_76529_Desc = {
@@ -18646,7 +18842,7 @@ Notre camp
     Text = "Au début du tour, le niveau de Fusion d'Embryon augmente de [Arg1]. Votre Embryon sera défaussé à la fin du tour."
   },
   State_78713_Desc = {
-    Text = "Au début du tour, obtenez [Arg1] points de <RetaliateIconKeywords:comptoir>. Après avoir libéré [Arg2] fois l'exaltation en un tour, retirez [Arg3]% de comptoir permanent et recevez [Arg4]% du montant retiré en comptoir temporaire, temps de recharge de [Arg5] tours."
+    Text = "Au début du tour, obtenez [Arg1] points de comptoir. Après avoir libéré [Arg2] fois l'exaltation en un tour, retirez [Arg3]% de comptoir permanent et recevez [Arg4]% du montant retiré en comptoir temporaire, temps de recharge de [Arg5] tours."
   },
   State_78781_Desc = {
     Text = "Réduction temporaire de la force de la cible, obtention d'une force temporaire équivalente."
@@ -18679,7 +18875,7 @@ Notre camp
     Text = "Unique à l'équipe : La recharge de la clé en argent du porteur augmente de <WeaponEffect_Num:[StateArg1]%>. Après le début du premier combat, applique 1 niveau de faiblesse et de vulnérabilité à tous les ennemis."
   },
   State_80174_WeaponDesc = {
-    Text = "La recharge de la clé en argent du porteur augmente de <WeaponEffect_Num:[DescArg1]>. Après le début du premier combat, appliquez 1 couche de <WeaknessIconKeywords:faiblesse> et de <VulnerabilityIconKeywords:vulnérabilité> à tous les ennemis."
+    Text = "La recharge de la clé en argent du porteur augmente de <WeaponEffect_Num:[DescArg1]>. Après le début du premier combat, appliquez 1 couche de faiblesse et de vulnérabilité à tous les ennemis."
   },
   State_80207_Desc = {
     Text = "Si cette carte déclenche une « Navette dimensionnelle » après avoir été jouée, déclencher l'effet suivant. Coût d'Arithmetica –1 lorsqu'elle est retirée de l'Espace Hyperspatial."
@@ -18747,7 +18943,7 @@ Notre camp
     Text = "Empathie du Nid : Héritage"
   },
   State_80778_Desc = {
-    Text = "Après la mort, les autres alliés gagnent 1 stack de «Folie Temporaire»."
+    Text = "Après la mort, les autres alliés gagnent 1 stack de <MadnessIconKeywords:«Folie Temporaire»>."
   },
   State_80778_Name = {
     Text = "Hive Empathie: Fusion"
@@ -18759,7 +18955,7 @@ Notre camp
     Text = "Taux de coup critique réduit"
   },
   State_80783_Desc = {
-    Text = "À la fin du tour, gagnez 1 accumulation de « Folie »."
+    Text = "À la fin du tour, gagnez 1 accumulation de <MadnessIconKeywords:«Folie»>."
   },
   State_80783_Name = {
     Text = "Lien de parenté"
@@ -18771,13 +18967,13 @@ Notre camp
     Text = "Empathie du Nid : Fission"
   },
   State_80785_Desc = {
-    Text = "La Force réduite n'a que 50% d'effet sur cet ennemi. Chaque fois que vous déclenchez une Exaltation, gagnez 1 stack de «Folie Temporaire»."
+    Text = "La Force réduite n'a que 50% d'effet sur cet ennemi. Chaque fois que vous déclenchez une Exaltation, gagnez 1 stack de <MadnessIconKeywords:«Folie Temporaire»>."
   },
   State_80785_Name = {
     Text = "Empathie du Nid : Dimension Étrange"
   },
   State_80788_Desc = {
-    Text = "La Force réduite n'a que 25% d'effet sur cet ennemi. Chaque fois que vous déclenchez une Exaltation, gagnez 1 stack de «Folie Temporaire»."
+    Text = "La Force réduite n'a que 25% d'effet sur cet ennemi. Chaque fois que vous déclenchez une Exaltation, gagnez 1 stack de <MadnessIconKeywords:«Folie Temporaire»>."
   },
   State_80788_Name = {
     Text = "Empathie du Nid : Dimension Étrange"
@@ -18789,22 +18985,16 @@ Notre camp
     Text = "hibernation"
   },
   State_80790_Desc = {
-    Text = "Après la transformation, chaque couche de pouvoir éthéré cosmique se perfectionnera..."
+    Text = "Après la métamorphose, chaque charge d'Énergie cosmique le rendra parfait..."
   },
   State_80790_Name = {
     Text = "Énergie cosmique"
   },
   State_80792_Desc = {
-    Text = "Chaque fois que vous déclenchez une Exaltation, gagnez 1 stack de «Folie Temporaire»."
+    Text = "Chaque fois que vous déclenchez une Exaltation, gagnez 1 stack de <MadnessIconKeywords:«Folie Temporaire»>."
   },
   State_80792_Name = {
     Text = "Empathie du Nid : Dimension Étrange"
-  },
-  State_80794_Desc = {
-    Text = "Les cartes ne peuvent pas être jouées et restent en main à la fin du tour."
-  },
-  State_80794_Name = {
-    Text = "<Boundkeywords:Atterrir>"
   },
   State_80807_Desc = {
     Text = "Au début du cinquième tour ou lorsqu'il est sur le point de mourir, retire tous les autres ennemis et change l'intention en « Métamorphose »."
@@ -18825,7 +19015,7 @@ Notre camp
     Text = "Cendres anciennes"
   },
   State_80827_Desc = {
-    Text = "Chaque fois que 15 cartes sont jouées au total, remplace l'intention actuelle par « Frappe traumatisante » (il reste [Layer] cartes)."
+    Text = "Toutes les 15 cartes jouées, remplace l'intention actuelle par « Coup Traumatique » (actuellement restant : [Layer] <plural value=\"[Layer]\" singular=\"carte\" plural=\"cartes\">.)"
   },
   State_80827_Name = {
     Text = "Châtiment de la colère"
@@ -18927,7 +19117,7 @@ Notre camp
     Text = "Chaque niveau de ralentissement augmente la consommation en arithmetica des cartes de 1 point"
   },
   State_83587_Desc = {
-    Text = "Peut améliorer l'effet lors de la sélection de \"Prendre le Large\", limite 10 couches."
+    Text = "Permet d'améliorer l'effet choisi lors de «Partir sur la vague», avec une limite maximale de 10 niveaux."
   },
   State_83587_Name = {
     Text = "« Hisser les voiles »"
@@ -19050,7 +19240,7 @@ Notre camp
   State_84140_Name = {
     Text = "Océan bruyant"
   },
-  State_84184_Name = {
+  State_84184_Desc = {
     Text = "Cette compétence bénéficie d'un bonus de puissance supplémentaire de [Layer] %"
   },
   State_84255_Desc = {
@@ -19135,13 +19325,13 @@ Notre camp
     Text = "« Cœur Inébranlable »"
   },
   State_89447_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Limite Max de la Main +[StateArg2]. Gagnez [StateArg1] Arithmetica après « Exaltation »."
+    Text = "<PVPWeaponKeywords:Roulette de la Destinée> : Limite de la main + [StateArg3]. Après « Explosion de folie », le coût en calcul des « compétences » en main dont le coût en calcul de base est de [StateArg1] est réduit de [StateArg2]."
   },
   State_89447_Name = {
     Text = "Liberté Insupportable"
   },
   State_89448_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : À la fin du tour, l'allié ayant le moins de PV et de bouclier gagnera [StateArg1] <PVPDerivativeCardKeywords_16:\"Plume d'Onyx\">."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : À la fin du tour, l'allié avec les PV et le Bouclier du personnage les plus bas gagnera [StateArg1] <PVPDerivativeCardKeywords_16:« Plume Noire »>."
   },
   State_89448_Name = {
     Text = "Plume Solitaire"
@@ -19180,7 +19370,7 @@ Notre camp
     Text = "« Théâtre en flammes »"
   },
   State_89572_Desc = {
-    Text = "Au début du tour, appliquez <BurningKeywords:Brûlure> à [DescArg1] cartes aléatoires du deck adverse et obtenez [DescArg2] points de <PowerIconKeywords:force> temporaire. Tous les 2 tours, le nombre de cartes brûlées augmente de 1 et la force temporaire obtenue augmente de [DescArg3] points."
+    Text = "Au début du tour, appliquez <BurningKeywords:Brûlure> à [DescArg1] cartes aléatoires du deck adverse et obtenez [DescArg2] points de force temporaire. Tous les 2 tours, le nombre de cartes brûlées augmente de 1 et la force temporaire obtenue augmente de [DescArg3] points."
   },
   State_89572_Name = {
     Text = "« Théâtre en flammes »"
@@ -19229,7 +19419,7 @@ Notre camp
     Text = "Plume Noire"
   },
   State_90218_Desc = {
-    Text = "Équipe Unique : Limite Max de la Main +2, les effets similaires ne peuvent pas s'accumuler. Le bouclier et les Dommages de base infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg1]%, après être entré dans un Tour Ultra, il obtient <WeaponEffect_Num:[StateArg2]> points de Fureur. Après avoir libéré « Annihilation », tous les Éveilleurs reçoivent des Dégâts Critiques temporaires de +<WeaponEffect_Num:[StateArg3]%, avec un temps de recharge de 3 tours."
+    Text = "Équipe Unique : Limite Max de la Main +2, les effets similaires ne peuvent pas s'accumuler. Le bouclier et les Dommages de base infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg1]%>, après être entré dans un Tour Ultra, il obtient <WeaponEffect_Num:[StateArg2]> points de Fureur. Après avoir libéré « Annihilation », tous les Éveilleurs reçoivent des Dégâts Critiques temporaires de +<WeaponEffect_Num:[StateArg3]%>, avec un temps de recharge de 3 tours."
   },
   State_90218_WeaponDesc = {
     Text = "Limite Max de la Main +2, les effets similaires ne peuvent pas se cumuler. Le bouclier et les dégâts de base causés par le porteur augmentent de <WeaponEffect_Num:[StateArg1]%>, après être entré dans un Tour Ultra, il obtient <WeaponEffect_Num:[StateArg2]> points de folie. Après avoir libéré « Annihilation », tous les Éveilleurs reçoivent des Dommages critiques temporaires +<WeaponEffect_Num:[StateArg3] %>, avec un temps de recharge de 3 tours."
@@ -19249,26 +19439,26 @@ Notre camp
   State_90294_Name = {
     Text = "<Corrosion:Corrosion>"
   },
-  State_90591_Name = {
+  State_90591_Desc = {
     Text = "Placez [Layer] cartes « Inspiration » dans votre main"
   },
-  State_90594_Name = {
+  State_90594_Desc = {
     Text = "et [Layer] points d'alerte temporaire"
   },
-  State_90599_Name = {
+  State_90599_Desc = {
     Text = "Confère à tous les éveillés [Layer] points de folie"
   },
-  State_90600_Name = {
+  State_90600_Desc = {
     Text = "Gagnez [Layer] points de s-énergie"
   },
-  State_90601_Name = {
+  State_90601_Desc = {
     Text = "(Il reste [DescArg1] fois <harmonyKeyWord:« harmonisation »>)"
   },
-  State_90603_Name = {
+  State_90603_Desc = {
     Text = "Obtenir [Layer] points de force temporaire"
   },
-  State_90604_Name = {
-    Text = "Restaurez [Layer] PV, augmente avec les PV perdus"
+  State_90604_Desc = {
+    Text = "Récupérez [Layer] PV, augmentés proportionnellement aux Points de vie perdus."
   },
   State_90696_Desc = {
     Text = "Découvrez 1 « épice » avant de jouer, placez-la dans le mélange et déclenchez son effet. En combat de boss, le nombre de mélanges augmente de 1."
@@ -19282,7 +19472,7 @@ Notre camp
   State_91106_Name = {Text = "Ferveur"},
   State_91165_Name = {Text = "Oeuf Pâle"},
   State_91235_Desc = {
-    Text = "En perdant des PV, réduit un nombre égal de charges. Lorsque Blessure atteint 0, tous les Éveilleurs gagnent 10 Fureur et les charges de Blessure sont réinitialisées."
+    Text = "Lors d'une perte de PV, réduit d'un nombre équivalent de charges. Lorsque Blessure atteint 0, tous les Éveilleurs gagnent 10 points de Fureur et les charges de Blessure sont réinitialisées."
   },
   State_91235_Name = {Text = "Blessure"},
   State_91236_Name = {
@@ -19295,10 +19485,10 @@ Notre camp
     Text = "Délices Macabres"
   },
   State_91521_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : À la fin du tour, mélangez [StateArg1] <PVPDerivativeCardKeywords_17:\"Inspiration\"> dans votre main."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : À la fin du tour, mélangez [StateArg1] <PVPDerivativeCardKeywords_17:« Clairvoyance »> dans la Main."
   },
   State_91521_Name = {
-    Text = "Formation spéciale"
+    Text = "Entraînement de partenaire"
   },
   State_91522_Desc = {
     Text = "<PVPWeaponKeywords:Roue du Destin> : En s'équipant et à la fin du tour, le Porteur inflige <Damage:[Damage:StateArg1]> Dommages à l'ennemi de dernière ligne."
@@ -19307,7 +19497,7 @@ Notre camp
     Text = "Premier jour de l'année scolaire"
   },
   State_91676_Desc = {
-    Text = "Voir la logique de grève générale pour des effets spécifiques. __ \"Pour usage de développement uniquement\""
+    Text = "Pour les effets spécifiques, voir la logique d'Attaque générale."
   },
   State_91706_Desc = {
     Text = "Au début du prochain tour, obtenez une quantité d'arithmetica équivalente aux couches."
@@ -19332,7 +19522,7 @@ Notre camp
     Text = "Anseing de Vol"
   },
   State_91797_Desc = {
-    Text = "Après que cette carte a été jouée et défaussée, appliquez une quantité égale de couches de bouclier aux ennemis de la première ligne."
+    Text = "Cette carte, une fois jouée et défaussée, applique autant de charges de Bouclier aux ennemis de première ligne."
   },
   State_91797_Name = {
     Text = "<PVPredKeyword:Douleur cachée>"
@@ -19341,7 +19531,7 @@ Notre camp
     Text = "Cette carte, une fois jouée, applique un bouclier de [Layer] à l'ennemi de première ligne."
   },
   State_91799_Name = {
-    Text = "<PVPredKeyword:Angoisse voilée [Layer]>"
+    Text = "<PVPredKeyword:Douleur Enfouie [Layer] >"
   },
   State_91809_Desc = {
     Text = "La consommation d'arithmetica de cette carte diminue de [Layer]."
@@ -19419,7 +19609,7 @@ Notre camp
     Text = "Festin des fonds marins"
   },
   State_94730_Desc = {
-    Text = "Inflige des dégâts actifs qui ne sont pas bloqués, applique [Layer] points de <IntoxicationIconKeywords:poison>."
+    Text = "Lorsqu'un dégât non bloqué est infligé, [Layer] points de <IntoxicationIconKeywords:Poison> sont appliqués par charge présente."
   },
   State_94730_Name = {
     Text = "Lame empoisonnée"
@@ -19486,7 +19676,7 @@ Notre camp
     Text = "Ce tour, probabilité de subir un coup critique réduite de [Layer] %."
   },
   State_95035_Desc = {
-    Text = "Lors de la gestion des dégâts actifs non bloqués, appliquez 1 point de <IntoxicationIconKeywords: poison> pour chaque couche."
+    Text = "Lorsqu'un dégât non bloqué est infligé, 1 point de <IntoxicationIconKeywords:Poison> est appliqué par charge présente."
   },
   State_95035_Name = {
     Text = "<Duren: Lame empoisonnée>"
@@ -19507,7 +19697,7 @@ Notre camp
     Text = "Suce-goule attendre"
   },
   State_95937_Desc = {
-    Text = "<PVPWeaponKeywords:Roue du Destin> : Après « Exaltation », piochez [StateArg1] <plural value=\"[StateArg1]\" singular=\"carte\" plural=\"cartes\">, priorisez vos propres cartes « compétence », et réduisez leur Coût d'Arithmetica de [StateArg2]."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : après « Exaltation », piochez [StateArg1] <plural value=\"[StateArg1]\" singular=\"carte\" plural=\"cartes\"> en donnant la priorité à vos propres cartes de « Compétence », et réduisez leur Coût d'Arithmetica de [StateArg2]."
   },
   State_95937_Name = {
     Text = "Délices Macabres"
@@ -19523,10 +19713,10 @@ Notre camp
     Text = "Interférence positive"
   },
   State_95944_Desc = {
-    Text = "Équipe Unique : Les dégâts de base infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg1]%>, et pour chaque élimination, le taux critique du porteur augmente de 2% pendant cette exploration et les dégâts de base de l'exaltation augmentent de <WeaponEffect_Num:[StateArg2]%, cumulable jusqu'à 10 fois. Si le royaume actuel est «Chair», utiliser directement un «Embryon» sur le porteur octroie <WeaponEffect_Num:[StateArg4]> points de folie supplémentaires, avec un temps de recharge de 3 tours."
+    Text = "Équipe Unique : Les dégâts de base infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg1]%>, et pour chaque élimination, le taux critique du porteur augmente de 2% pendant cette exploration et les dégâts de base de l'exaltation augmentent de <WeaponEffect_Num:[StateArg2]%>, cumulable jusqu'à 10 fois. Si le royaume actuel est «Chair», utiliser directement un «Embryon» sur le porteur octroie <WeaponEffect_Num:[StateArg4]> points de folie supplémentaires, avec un temps de recharge de 3 tours."
   },
   State_95944_WeaponDesc = {
-    Text = "Les dégâts de base infligés par l'équipé augmentent de <WeaponEffect_Num:[StateArg1]%>, chaque élimination augmente le taux critique de l'équipé de 2% pour cette exploration et les dégâts de base de l'exaltation augmentent de <WeaponEffect_Num:[StateArg2]%, cumulable jusqu'à 10 fois. Si le royaume actuel est «Chair», l'utilisation directe d'un «embryon» sur l'équipé octroie <WeaponEffect_Num:[StateArg4]> points de fureur, avec un temps de recharge de 3 tours."
+    Text = "Les dégâts de base infligés par l'équipé augmentent de <WeaponEffect_Num:[StateArg1]%>, chaque élimination augmente le taux critique de l'équipé de 2% pour cette exploration et les dégâts de base de l'exaltation augmentent de <WeaponEffect_Num:[StateArg2]%>, cumulable jusqu'à 10 fois. Si le royaume actuel est «Chair», l'utilisation directe d'un «embryon» sur l'équipé octroie <WeaponEffect_Num:[StateArg4]> points de fureur, avec un temps de recharge de 3 tours."
   },
   State_95948_Name = {Text = "Suce-goule"},
   State_95949_Desc = {
@@ -19549,16 +19739,16 @@ Notre camp
   },
   State_95960_Name = {Text = "Débris"},
   State_95962_Name = {
-    Text = "Total de kills __ \"À utiliser uniquement pour le développement\""
+    Text = "Nombre d'éliminations"
   },
   State_95964_Desc = {
-    Text = "Équipe Unique : Les dégâts de base infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg1]%. Si le royaume actuel est « Chair », lorsque le porteur élimine un ennemi, il accumule dans la Forge Écarlate <WeaponEffect_Num:[StateArg2]%> de son attaque."
+    Text = "Équipe Unique : Les dégâts de base infligés par le porteur augmentent de <WeaponEffect_Num:[StateArg1]%>. Si le royaume actuel est « Chair », lorsque le porteur élimine un ennemi, il accumule dans la Forge Écarlate <WeaponEffect_Num:[StateArg2]%> de son attaque."
   },
   State_95964_WeaponDesc = {
     Text = "Les dégâts de base infligés par l'équipement augmentent de <WeaponEffect_Num:[StateArg1]%>. Si le domaine actuel est « Chair », lorsque l'équipement tue un ennemi, accumulez <WeaponEffect_Num:[DescArg1]> points de la fournaise cramoisie."
   },
   State_95966_Desc = {
-    Text = "Au début du prochain tour, piochez [Layer] cartes de l'éveillé correspondant."
+    Text = "Au début du tour, piochez [Layer] <plural value=\"[Layer]\" singular=\"carte\" plural=\"cartes\"> de cet Éveilleur."
   },
   State_95966_Name = {
     Text = "Salutation cruelle"
@@ -19638,7 +19828,7 @@ Notre camp
   State_96416_Name = {
     Text = "Résistance Critique"
   },
-  State_96603_Name = {
+  State_96603_Desc = {
     Text = "Si aucune carte n'est jouée ce tour, déclenchez une fois l'effet « Harmonisation » au début du prochain tour"
   },
   State_96610_Name = {
@@ -19648,37 +19838,37 @@ Notre camp
     Text = "Surveillance de la vague déferlante"
   },
   State_96650_Desc = {
-    Text = "Chaque couche augmente le taux critique de tous les Réveilleurs de [DescArg1]%."
+    Text = "Chaque charge augmente le Taux Critique de tous les Corps éveillés de [DescArg1] %."
   },
   State_96650_Name = {
-    Text = "<ExclamationPointColour:Flamme Sombre Profonde>"
+    Text = "<ExclamationPointColour:Flamme Obscure>"
   },
   State_96719_Desc = {
-    Text = "Quand une carte <BurningKeywords:Brûlant> est jouée ce tour-ci, épuisez 1 couche de <Heat:Flamme Sombre> pour la rendre efficace 2 fois, et effacez <Heat:Flamme Sombre> à la fin du tour."
+    Text = "Lorsque vous jouez une carte avec <BurningKeywords:Brûler> pendant ce tour, vous ne gagnez plus de Flamme Obscure. À la place, consommez 1 charge de <Heat:Flamme Obscure> pour qu'elle prenne effet deux fois. Videz toutes les <Heat:Flamme Obscure> à la fin du tour."
   },
   State_96719_Name = {
     Text = "Flamme infinie"
   },
   State_96731_Desc = {
-    Text = "Quand une carte <BurningKeywords:Brûlant> est jouée ce tour-ci, épuisez 1 couche de <Heat:Flamme Sombre> pour la rendre efficace 2 fois, et effacez <Heat:Flamme Sombre> à la fin du tour."
+    Text = "Lorsque vous jouez une carte avec <BurningKeywords:Brûler> pendant ce tour, vous ne gagnez plus de Flamme Obscure. À la place, consommez 1 charge de <Heat:Flamme Obscure> pour qu'elle prenne effet deux fois. Videz toutes les <Heat:Flamme Obscure> à la fin du tour."
   },
   State_96731_Name = {
-    Text = "<Overload:Inflammation Infinie>"
+    Text = "<Overload:Flamme infinie>"
   },
   State_96732_Desc = {
-    Text = "Chaque couche augmente le taux critique de tous les Réveilleurs de [DescArg1]%."
+    Text = "Chaque charge augmente le Taux Critique de tous les Corps éveillés de [DescArg1] %."
   },
   State_96732_Name = {
-    Text = "<Heat:Flamme Sombre Profonde>"
+    Text = "<Heat:Flamme Obscure>"
   },
   State_96740_Desc = {
-    Text = "Les dégâts des attaques actives et le nombre de couches de saignement augmentent de 50%, et les dégâts sont retirés au début de chaque ronde."
+    Text = "Les Dégâts Directs et les charges de Saignement subis augmentent de +50 %. Suppression lors de dégâts subis ou au début du tour."
   },
   State_96740_Name = {
     Text = "<CardKeyWord:Faille>"
   },
   State_96741_Desc = {
-    Text = "Si l'Arithmetica restante est supérieure à [StateArg1] après avoir joué, consomme en plus [StateArg1] Arithmetica pour déclencher des effets ultérieurs. __ \"Pour le Développement Seulement\""
+    Text = "Après avoir joué, si l'Arithmetica restante est supérieure à [StateArg1], consommez [StateArg1] points d'Arithmetica supplémentaires pour déclencher les effets suivants."
   },
   State_96741_Name = {
     Text = "<CardKeyWord:Surcharge arithmétique>"
@@ -19693,7 +19883,7 @@ Notre camp
     Text = "<CardKeyWord:Surcharge arithmétique>"
   },
   State_96744_Desc = {
-    Text = "Les dégâts des attaques actives et le nombre de couches de saignement augmentent de 50%, et les dégâts sont retirés au début de chaque ronde."
+    Text = "Les Dégâts Directs et les charges de Saignement subis augmentent de +50 %. Suppression lors de dégâts subis ou au début du tour."
   },
   State_96744_Name = {Text = "Faille"},
   State_96774_Desc = {
@@ -19703,7 +19893,7 @@ Notre camp
     Text = "Esprit vengeur des fonds marins"
   },
   State_96780_Desc = {
-    Text = "La carte conserve son utilité, mais lorsqu'elle est jouée ou défaussée, elle va enlever la pollution et invoquer 1 \"Aequor Spawn\", jusqu'à 2. S'il n'y a pas de place pour invoquer, elle accordera immédiatement au marionnettiste de putréfaction [DescArg1] force et [DescArg2] hp."
+    Text = "La carte obtient la rétention, mais après avoir été jouée ou défaussée, elle enlève la pollution et invoque 1 « Excrescence abyssale, » jusqu'à 2 au maximum. Si aucun emplacement n'est disponible pour l'invocation, la Marionnette de la Vague Putride gagne immédiatement [DescArg1] points de Force et [DescArg2] points de PV."
   },
   State_96780_Name = {
     Text = "<Kuangluan:Marin enragé>"
@@ -19737,7 +19927,7 @@ Notre camp
     Text = "Réorganiser la notation"
   },
   State_97114_Desc = {
-    Text = "<PVPWeaponKeywords:roue du destin> : « frappe » gagne [StateArg1] Arithmétique, dégâts de « compétence » +[StateArg2] %."
+    Text = "<PVPWeaponKeywords:Roue du Destin> : « Attaque » gagne [StateArg1] Arithmetica, « compétence » Dommages +[StateArg2] %."
   },
   State_97114_Name = {
     Text = "Soleil Imminent"
@@ -19746,7 +19936,7 @@ Notre camp
     Text = "Coup de la Marionnette chimérique"
   },
   State_97119_Desc = {
-    Text = "La carte conserve son utilité, mais lorsqu'elle est jouée ou défaussée, elle va enlever la pollution et invoquer 1 \"Aequor Spawn\", jusqu'à 2. S'il n'y a pas de place pour invoquer, elle accordera immédiatement au marionnettiste de putréfaction [DescArg1] force et [DescArg2] hp."
+    Text = "La carte obtient la rétention, mais après avoir été jouée ou défaussée, elle enlève la pollution et invoque 1 « Excrescence abyssale, » jusqu'à 2 au maximum. Si aucun emplacement n'est disponible pour l'invocation, la Marionnette de la Vague Putride gagne immédiatement [DescArg1] points de Force et [DescArg2] points de PV."
   },
   State_97119_Name = {
     Text = "<Kuangluan:Marin enragé>"
@@ -19789,22 +19979,22 @@ Notre camp
     Text = "Lorsque vous le piochez, vous êtes affaibli pendant 1 tour. Après usage, affaiblissez tous les ennemis pendant 1 tour. Ne peut pas être vendu"
   },
   State_97219_Desc = {
-    Text = "Les <plural value=\"[Layer]\" singular=\"prochaine carte que\" plural=\"prochaines cartes que\"> Wanda joue prennent effet 1 fois supplémentaire."
+    Text = "Les [Layer] <plural value=\"[Layer]\" singular=\"prochaine carte que\" plural=\"prochaines cartes que\"> Wanda joue prennent effet 1 fois supplémentaire."
   },
   State_97219_Name = {
     Text = "Reine des Épines"
   },
   State_97251_Desc = {
-    Text = ": Ne peut pas être priorisé ou sélectionné comme cible unique. Les adversaires ne peuvent pas choisir le Réveiller en Furtivité lors de la sélection de cibles uniques.\nLorsqu'il obtient la Furtivité, il enlève son propre Taunt et la Furtivité des autres alliés. S'il n'y a pas d'autres alliés ou si un ennemi obtient un Taunt, enlève la Furtivité."
+    Text = "Ne peut pas être ciblé ou priorisé par les attaques ennemies ou les compétences à cible unique.\nSuppression automatique : Si l'unité obtient Provocation ; S'il ne reste aucun allié ; Si un ennemi obtient Provocation.\nÀ l'activation : Supprime la furtivité actuelle et toute Provocation des alliés."
   },
   State_97251_Name = {
     Text = "Infiltration"
   },
   State_97252_Desc = {
-    Text = ": Ne peut pas être priorisé ou sélectionné comme cible unique. Les adversaires ne peuvent pas choisir le Réveiller en Furtivité lors de la sélection de cibles uniques.\nLorsqu'il obtient la Furtivité, il enlève son propre Taunt et la Furtivité des autres alliés. S'il n'y a pas d'autres alliés ou si un ennemi obtient un Taunt, enlève la Furtivité."
+    Text = "Ne peut pas être ciblé ou priorisé par les attaques ennemies ou les compétences à cible unique.\nSuppression automatique : Si l'unité obtient Provocation ; S'il ne reste aucun allié ; Si un ennemi obtient Provocation.\nÀ l'activation : Supprime la furtivité actuelle et toute Provocation des alliés."
   },
   State_97252_Name = {
-    Text = "<PVPSneakKeywords:Infiltration>"
+    Text = "<PVPSneakKeywords:Furtivité>"
   },
   State_97339_Name = {
     Text = "Couve Missaga de la victoire"
@@ -19886,7 +20076,7 @@ Notre camp
     Text = "<BurningColor:Flamme explosive>"
   },
   State_98147_Desc = {
-    Text = "Lorsque l'ennemi joue des cartes <BurningKeywords:Brûlure>, accordez-vous 1 pile de <MonsterExFlameKeywords:Combustion>, mais réduisez temporairement [DescArg1] <PowerIconKeywords:FOR>."
+    Text = "Lorsque l'ennemi joue une carte<BurningKeywords:Brûler>, il acquiert 1 couche <MonsterExFlameKeywords:Flamme explosive>, mais diminue temporairement [DescArg1] <ExhaustionIconKeywords:Force>."
   },
   State_98147_Name = {
     Text = "État @monstre Katigora @écoute combustion"
@@ -19901,7 +20091,7 @@ Notre camp
     Text = "Équipe unique : Les dégâts de base infligés par l'équipé augmentent de <WeaponEffect_Num:[StateArg1]%>, et la puissance générée augmente de <WeaponEffect_Num:[StateArg2]%>. Après avoir joué une carte de commandement de l'équipé, obtenez une puissance temporaire égale à <WeaponEffect_Num:[StateArg3]%> de l'attaque de l'équipé. Cet effet peut se déclencher jusqu'à 5 fois par tour."
   },
   State_98302_WeaponDesc = {
-    Text = "Les dégâts de base infligés par l'équipement augmentent de <WeaponEffect_Num:[StateArg1]%>, et la puissance générée augmente de <WeaponEffect_Num:[StateArg2]%>. Après avoir joué une carte de commande de l'équipement, obtenez <WeaponEffect_Num:[Power:DescArg1]> points de <PowerIconKeywords:force> temporaire, déclenchable jusqu'à 5 fois par tour (déclenché [DescArg2]/5 fois actuellement)."
+    Text = "Les dégâts de base infligés par l'équipement augmentent de <WeaponEffect_Num:[StateArg1]%>, et la puissance générée augmente de <WeaponEffect_Num:[StateArg2]%>. Après avoir joué une carte de commande de l'équipement, obtenez <WeaponEffect_Num:[Power:DescArg1]> points de force temporaire, déclenchable jusqu'à 5 fois par tour (déclenché [DescArg2]/5 fois actuellement)."
   },
   State_98323_Desc = {
     Text = "La carte reviendra dans la main après avoir été défaussée"
@@ -19978,13 +20168,13 @@ Notre camp
   State_98444_WeaponDesc = {
     Text = "Les dégâts de base causés par l'équipementeur augmentent de <WeaponEffect_Num:[StateArg1]%>. Après avoir joué 5 cartes de commande de l'équipement, l'équipementeur obtient <WeaponEffect_Num:[StateArg2]%> de taux critique. Cet effet ne peut être déclenché qu'une seule fois par tour (vous avez déjà joué [DescArg1]/5 cartes pour l'instant)."
   },
-  State_98466_Name = {
-    Text = "<HuoyanKeywords1:Flamme vive1>"
+  State_98466_Desc = {
+    Text = "<HuoyanKeywords1:Flamme vive>"
   },
-  State_98468_Name = {
-    Text = "<HuoyanKeywords3:Flamme vive 3>"
+  State_98468_Desc = {
+    Text = "<HuoyanKeywords3:Flamme vive III>"
   },
-  State_98470_Name = {
+  State_98470_Desc = {
     Text = "<HuoyanKeywords2:Flamme vive 2>"
   },
   State_98474_Desc = {
@@ -20109,7 +20299,7 @@ Notre camp
     Text = "Tous les réveilleurs obtiennent [Arg1] points de s-énergie lorsqu'ils utilisent une « carte de commandement » pour la première fois chaque tour."
   },
   State_98582_Desc = {
-    Text = "Après avoir relâché \"exalt\" 5 fois, les prochaines [Arg1] cartes de commande non-dérivatives prennent effet 1 fois supplémentaire."
+    Text = "Après avoir libéré 5 fois « Exaltation », les prochaines [Arg1] cartes d'instruction non dérivées prendront effet 1 fois supplémentaire."
   },
   State_98583_Desc = {
     Text = "Tous les réveilleurs obtiennent [Arg1] points de s-énergie lorsqu'ils utilisent une « carte de commande » pour la première fois chaque tour."
@@ -20133,7 +20323,7 @@ Notre camp
     Text = "La première fois que vous utilisez une « clé » à chaque tour, appliquez [Arg1] couches de poison à tous les ennemis et obtenez [Arg2] couches de contre-attaque."
   },
   State_98596_Desc = {
-    Text = "La première fois que vous utilisez une « clé » à chaque tour, vous récupérez [Arg1]% de l'énergie en s-argent dépensée."
+    Text = "Le premier « Décret Clé » de chaque tour rembourse [Arg1] % des Fragments de clé consommés."
   },
   State_98597_Desc = {
     Text = "Utilisez l'Éveil de la clé d'argent puis récupérez [Arg1] vie, obtenez [Arg2] points de s-énergie."
@@ -20178,10 +20368,10 @@ Notre camp
     Text = "Au début de la bataille, obtenez [Arg1]% d'amplification des dégâts. Chaque fois que vous jouez une carte de commandement d'un réveilleur différent, obtenez en plus 15/30 % d'amplification des dégâts temporaires."
   },
   State_98614_Desc = {
-    Text = "Après avoir relâché \"exalt\" 5 fois, les prochaines [Arg1] cartes de commande non-dérivatives prennent effet 1 fois supplémentaire."
+    Text = "Après avoir libéré 5 fois « Exaltation », les prochaines [Arg1] cartes d'instruction non dérivées prendront effet 1 fois supplémentaire."
   },
   State_98615_Desc = {
-    Text = "La première fois que vous utilisez une « clé » à chaque tour, récupérez [Arg1]% de l'énergie en clé en argent dépensée."
+    Text = "Le premier « Décret Clé » de chaque tour rembourse [Arg1] % des Fragments de clé consommés."
   },
   State_98616_Desc = {
     Text = "Tous les éveillés voient leurs effets de régénération de vie et de bouclier augmenter de [Arg1] %."
@@ -20221,6 +20411,12 @@ Notre camp
   },
   State_98632_Desc = {
     Text = "Au début de la bataille, obtenez [Arg1] % d'amplification des dégâts. Lors du premier contre-attaque du tour, gagnez 1/2 point d'arithmétique."
+  },
+  State_98685_Desc = {
+    Text = "Les cartes ne vont pas dans la pile de défausse pendant la phase de défausse, elles restent en main"
+  },
+  State_98685_Name = {
+    Text = "<RetainIconKeywords:Conservation>"
   },
   State_98686_Desc = {
     Text = "La prochaine [Layer] carte de commandement non dérivée prendra effet une fois supplémentaire."
@@ -20302,7 +20498,7 @@ Notre camp
     Text = "Après avoir libéré la clé, le taux critique de l'équipement est temporairement augmenté de <WeaponEffect_Num:[StateArg1]%>."
   },
   State_99134_Desc = {
-    Text = "Les teintures utilisées par le « peintre » pour peindre renforcent les effets des compétences. Après avoir joué une carte « <ColorInkKeywords:encre colorée> » ou « <ErosionColorInkKeywords:encre de dissolution> », elle obtient 1 couche, avec un maximum de 10 couches."
+    Text = "Les teintures utilisées par le « peintre » pour peindre renforcent les effets des compétences. Après avoir joué une carte « encre colorée » ou « encre de dissolution », elle obtient 1 couche, avec un maximum de 10 couches."
   },
   State_99134_Name = {
     Text = "Teinture du monde illusoire"
@@ -20336,11 +20532,11 @@ Notre camp
   },
   State_99294_Name = {Text = "« Joie »"},
   State_99295_Desc = {
-    Text = "L'Aliemus généré par tous les Réveilleurs augmente de [StateArg1]%, et les Cartes Arithmetica et de Commandement peuvent être reportées au tour suivant. L'Aliemus du Splendid Chapter augmente également."
+    Text = "Les aliemus causés par tous les réveilleurs augmentent de [StateArg1]%, et à la fin du tour, les points d'arthmetica et les cartes de commande peuvent être conservés pour le tour suivant. L'aliemus du chapitre brillant augmente"
   },
   State_99295_Name = {Text = "« Joie »"},
   State_99336_Desc = {
-    Text = "La « peinture » utilisée par le « dessinateur » pour peindre, qui peut renforcer l'effet des compétences. Après avoir joué une carte « <ColorInkKeywords:encre colorée> » ou « <ErosionColorInkKeywords:encre de dissolution> », elle obtient 1 couche, avec un maximum de 10 couches."
+    Text = "La « peinture » utilisée par le « dessinateur » pour peindre, qui peut renforcer l'effet des compétences. Après avoir joué une carte « encre colorée » ou « encre de dissolution », elle obtient 1 couche, avec un maximum de 10 couches."
   },
   State_99336_Name = {
     Text = "<DecayDye:Teinture du monde illusoire>"

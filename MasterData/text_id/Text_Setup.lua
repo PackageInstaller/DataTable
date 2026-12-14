@@ -14,11 +14,29 @@ local Text_Setup = readonly({
   Setup_134015_SetupTitle = {
     Text = "Ubah animasi latar belakang layar login"
   },
-  Setup_148459_SetupDesc = {
-    Text = "Saat Affiniti mencapai level 20, Awakener ini akan menampilkan tampilan kartu khusus dalam pertempuran \"Investigasi\" atau \"Traphase\"."
+  Setup_150843_SetupTitle = {
+    Text = "Penunjuk Mouse Default"
   },
-  Setup_148459_SetupTitle = {
-    Text = "Efek \"<Italic:Scintilla>\""
+  Setup_152418_SetupTitle = {
+    Text = "Belum menantang \"Efek-d regional terlarang\""
+  },
+  Setup_152419_SetupTitle = {
+    Text = "Pembaruan aktivitas \"Hadiah Akademi\""
+  },
+  Setup_152420_SetupTitle = {
+    Text = "Misi Musim \"Traphase-Mode Pra-Grupp\" belum selesai"
+  },
+  Setup_152421_SetupTitle = {
+    Text = "Misi Musim \"Terjunan gaib\" belum selesai"
+  },
+  Setup_152422_SetupTitle = {
+    Text = "\"Kereta Kesukacitaan yang Melaju Kencang\" Misi Musim belum selesai"
+  },
+  Setup_152423_SetupTitle = {
+    Text = "Misi Musim \"Traphase-Mode Pilihan Roda\" belum selesai"
+  },
+  Setup_152424_SetupTitle = {
+    Text = "Toko Penukaran disegarkan setiap bulan"
   },
   Setup_18433_SetupTitle = {
     Text = "Teks permainan"

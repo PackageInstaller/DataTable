@@ -10,13 +10,11 @@ local function createState()
   end
   
   function state.endTime()
-    do return end
-    return TimeCfgUtils.Get_Future_DailyRefresh_TimeStamp, nil
+    return TimeCfgUtils.Get_Future_DailyRefresh_TimeStamp()
   end
   
   function state.taskInfo()
-    do return TaskDataUtils.GetTaskData end
-    return TaskDataUtils.GetTaskData, TaskData.dailyTaskTid
+    return TaskDataUtils.GetTaskData(TaskData.dailyTaskTid)
   end
   
   function state.currValue()
@@ -24,8 +22,7 @@ local function createState()
   end
   
   function state.maxValue()
-    do return TaskDataUtils.GetTaskProgressLimit end
-    return TaskDataUtils.GetTaskProgressLimit, TaskData.dailyTaskTid
+    return TaskDataUtils.GetTaskProgressLimit(TaskData.dailyTaskTid)
   end
   
   function state.taskState()

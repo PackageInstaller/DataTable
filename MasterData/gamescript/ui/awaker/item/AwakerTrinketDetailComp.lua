@@ -43,8 +43,7 @@ function AwakerTrinketDetailComp:BindConstrast(binder)
     if self.trinketModel.compareMode then
       showKey = "TrinketStow"
     end
-    do return LT.Text end
-    return LT.Text, showKey
+    return LT.Text(showKey)
   end)
   binder:BindToRaw(function(childBinder, _, _)
     childBinder:BindTimer(0.1, 0, nil, function()
@@ -99,8 +98,7 @@ function AwakerTrinketDetailComp:BindIntensity(binder)
     end
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "RoleDetailsEquipDetails_Btn_LevelUp"
+    return LT.Text("RoleDetailsEquipDetails_Btn_LevelUp")
   end)
   binder:BindToVisible(self.ui.Btn_Intensify, function()
     local list = self.trinketModel.trinketShowList

@@ -16,6 +16,7 @@ function PopupQueManager:ctor()
   self._stuckLastReason = nil
   self._stuckCount = 0
   self._stuckNextPrintAt = 1
+  self._loadingBlockFirstTime = nil
 end
 
 function PopupQueManager:Awake(binder)
@@ -120,6 +121,7 @@ function PopupQueManager:Update()
 end
 
 local PopupStuckResetSec = 10
+local AsyncLoadingBlockTimeoutSec = 10
 
 function PopupQueManager:CheckPopupQueStuck()
   local busy, reason = self:GetBusyAndReason()
@@ -161,10 +163,27 @@ function PopupQueManager:CheckPopupQueStuck()
 end
 
 function PopupQueManager:GetBusyAndReason()
+  local loadingBlockUrl
   for _, url in ipairs(self.stopUrls) do
     if UIManager.Instance:GetWindow(url) then
       return true, "panelOpened:" .. url
     end
+    if UIAsyncLoadMgr.Instance:IsLoading(url) then
+      loadingBlockUrl = url
+    end
+  end
+  if loadingBlockUrl then
+    if not self._loadingBlockFirstTime then
+      self._loadingBlockFirstTime = os.time()
+    end
+    if os.time() - self._loadingBlockFirstTime >= AsyncLoadingBlockTimeoutSec then
+      Logger.Error("PopupQueManager: async panel loading stuck, release block:", loadingBlockUrl)
+      self._loadingBlockFirstTime = nil
+    else
+      return true, "panelLoading:" .. loadingBlockUrl
+    end
+  else
+    self._loadingBlockFirstTime = nil
   end
   if NewbieGuideManager.Instance:IsBusy() then
     return true, NewbieGuideManager.Instance:GetBusyReason()

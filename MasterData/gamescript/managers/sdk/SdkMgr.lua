@@ -5,8 +5,8 @@ local Version = require("Share.Version.version")
 local JSON = require("ejoysdk_lua.ejoysdk_json")
 local SdkMgr, Super = System.NewClass("SdkMgr", Manager, IUpdater)
 local publishRegion2GameLangMap = {
-  CN = "zh-Hans",
-  TW = "zh-Hant",
+  CN = "zh-hans",
+  TW = "zh-hant",
   EN = "en",
   KR = "ko"
 }
@@ -34,8 +34,7 @@ end
 
 local function IsOverSeaEnv()
   local EnvStr = Utils.GetGamePlatform()
-  do return table.contains, (ApplicationUtils.get_oversea_platform_code()) end
-  return table.contains, ApplicationUtils.get_oversea_platform_code(), EnvStr
+  return table.contains(ApplicationUtils.get_oversea_platform_code(), EnvStr)
 end
 
 function SdkMgr:ctor()
@@ -275,8 +274,7 @@ end
 function SdkMgr:IsXiao7()
   local pkg_info = E.get_pkg_info()
   local pkgName = pkg_info.pkg_name or ""
-  do return string.contains, pkgName end
-  return string.contains, pkgName, "com.qookkagames.z1.x7sy"
+  return string.contains(pkgName, "com.qookkagames.z1.x7sy")
 end
 
 function SdkMgr:IsKrPackage()
@@ -468,6 +466,8 @@ function SdkMgr:GetEnvInfo()
   local curLang = DataCenter.gameData.CurrTextLanguage
   if curLang and publishRegion2GameLangMap[curLang] then
     envInfo.game_lang = publishRegion2GameLangMap[curLang]
+  else
+    envInfo.game_lang = publishRegion2GameLangMap[CommonDefine.Lang.EN]
   end
   local clientVersion = envInfo and envInfo.clientVersion or "nil"
   Logger.Debug("svnAppVersion:%s, envInfo.clientVersion:%s", svnAppVersion, clientVersion)
@@ -477,8 +477,7 @@ function SdkMgr:GetEnvInfo()
 end
 
 function SdkMgr:GetPkgInfo()
-  do return end
-  return E.get_pkg_info
+  return E.get_pkg_info()
 end
 
 function SdkMgr:IsSimulator()
@@ -634,8 +633,7 @@ function SdkMgr:InitShare()
 end
 
 function SdkMgr:GetShare()
-  do return self._rootEntity.GetComponent, self._rootEntity end
-  return self._rootEntity.GetComponent, self._rootEntity, ShareComp
+  return self._rootEntity:GetComponent(ShareComp)
 end
 
 function SdkMgr:InitPushMsg()
@@ -686,8 +684,7 @@ function SdkMgr:CanRating()
     Logger.Info("没有启用SDK,接口无效")
     return
   end
-  do return end
-  return E.support_app_reviews, "没有启用SDK,接口无效"
+  return E.support_app_reviews()
 end
 
 function SdkMgr.GetCustomerService()
@@ -762,8 +759,7 @@ end
 function SdkMgr:GetOfficialWebsite()
   local pkg_info = E.get_pkg_info()
   local pkgName = pkg_info.pkg_name or ""
-  do return require("Share.Version.version").GetOfficialWebsite end
-  return require("Share.Version.version").GetOfficialWebsite, pkgName
+  return require("Share.Version.version").GetOfficialWebsite(pkgName)
 end
 
 function SdkMgr:OpenUserCenter()
@@ -791,8 +787,7 @@ function SdkMgr.GetPtid()
   if not ptid or "" == ptid then
     return nil
   end
-  do return tonumber end
-  return tonumber, ptid
+  return tonumber(ptid)
 end
 
 function SdkMgr:ReqProductList()
@@ -821,7 +816,7 @@ function SdkMgr:OpenChargePanel()
   if ZoneFeatureUtils.IsJPCBTTestThenAlert() then
     return
   end
-  UIManager.Instance:Reopen(Urls.ChargeMainPanel)
+  ChargeController.Instance:OpenChargeView()
 end
 
 function SdkMgr:Pay(productId, chargeTid, cb, onlyOnce)
@@ -878,7 +873,7 @@ function SdkMgr:Pay(productId, chargeTid, cb, onlyOnce)
           end, nil, chargeTid)
         end
       }
-      UIManager.Instance:Reopen(Urls.ChargeVoucherCostConfirmPanel, data)
+      ChargeController.Instance:OpenChargeVoucherCostConfirmView(data)
       return
     end
   end
@@ -1419,16 +1414,14 @@ function SdkMgr.GetNotchInfo()
     Logger.Info("没有启用SDK,接口无效")
     return nil
   end
-  do return end
-  return E.Sysinfo.cutout, "没有启用SDK,接口无效"
+  return E.Sysinfo.cutout()
 end
 
 function SdkMgr.MD5Sumhexa(str)
   if not SdkMgr.Instance:IsSdkLogin() then
     return ""
   end
-  do return MD5.sumhexa end
-  return MD5.sumhexa, str
+  return MD5.sumhexa(str)
 end
 
 function SdkMgr:SetGameLangByLangCode(langCode)
@@ -1442,8 +1435,7 @@ end
 
 function SdkMgr:GetPackageName()
   Logger.Info("SdkMgr:GetPackageName()", E.Sysinfo.package_name())
-  do return end
-  return E.Sysinfo.package_name, "SdkMgr:GetPackageName()", E.Sysinfo.package_name()
+  return E.Sysinfo.package_name()
 end
 
 function SdkMgr:OpenUserinfo(cb)
@@ -1473,13 +1465,29 @@ function SdkMgr:OpenBindPhoneOrEmail(cb)
   end)
 end
 
+local DISCORD_BIND_URL = "https://r.qookkagames.com/p/r/6ab1f2dd0176931719a72690/index"
+local DISCORD_BIND_URL_ENV = "?env=daily"
+
+function SdkMgr:OpenDiscordBind()
+  local EWeb = require("ejoysdk_lua.ejoysdk_web")
+  EWeb.open_webview(DISCORD_BIND_URL .. DISCORD_BIND_URL_ENV, {
+    ".qookkagames.com"
+  }, nil, nil, function(_value)
+    local ok, jsonStr = pcall(JSON.encode, _value.args or {})
+    Logger.Info("========== Discord 绑定页收到JS消息 ==========\n", ok and jsonStr or tostring(_value.args), [[
+
+cbid:]], tostring(_value.cbid))
+  end, function()
+    Logger.Info("========== Discord 绑定页关闭 ==========")
+  end)
+end
+
 function SdkMgr:CheckIsGWPackage()
   local packageName = self:GetPackageName()
   if not packageName or type(packageName) ~= "string" then
     return false
   end
-  do return string.find, packageName end
-  return string.find, packageName, "gw"
+  return string.find(packageName, "gw")
 end
 
 function SdkMgr:GetCodeContent(code)
@@ -1502,15 +1510,13 @@ function SdkMgr:GetCodeContent(code)
     end
   end
   if noOsTypeCfg and noOsTypeCfg.Content then
-    do return string.format, "%s(%s)", (LT.Text(noOsTypeCfg.Content)) end
-    return string.format, "%s(%s)", LT.Text(noOsTypeCfg.Content), code, nil, nil, cfg.OSType, string.format("%s(%s)", LT.Text(cfg.Content), code)
+    return string.format("%s(%s)", LT.Text(noOsTypeCfg.Content), code)
   end
   local tipsId = 10566
   local tipsCfg = DT.TipsType[tipsId]
   if tipsCfg and tipsCfg.Content then
     local content = DT.TipsType[tipsId].Content
-    do return LT.Textf, content end
-    return LT.Textf, content, code, cfg.OSType, string.format("%s(%s)", LT.Text(cfg.Content), code)
+    return LT.Textf(content, code)
   end
 end
 

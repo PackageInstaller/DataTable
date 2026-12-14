@@ -233,8 +233,7 @@ function UICompCopyBattleStatisticTeamHeader:_ShouldShowAssistTag(row)
   if not (row and row.awakerData) or not row.awakerData.tid then
     return false
   end
-  do return CopyBattleStatisticsDataUtils.IsAssistStatisticRow end
-  return CopyBattleStatisticsDataUtils.IsAssistStatisticRow, row
+  return CopyBattleStatisticsDataUtils.IsAssistStatisticRow(row)
 end
 
 function UICompCopyBattleStatisticTeamHeader:_RefreshAwakerContent(ui, row)

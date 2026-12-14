@@ -129,8 +129,7 @@ function AlchemyExchangeView:_OnInitExchangeListView()
     end
     return #self.model.exchangeItemList
   end, function(view, index)
-    do return self._ExchangeItemCellAtIndex, self, view end
-    return self._ExchangeItemCellAtIndex, self, view, index
+    return self:_ExchangeItemCellAtIndex(view, index)
   end)
   self.exchangeListView:ReloadData()
 end

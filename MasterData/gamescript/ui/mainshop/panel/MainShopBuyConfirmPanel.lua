@@ -36,8 +36,7 @@ end
 function MainShopBuyConfirmPanel:BindText()
   local binder = self.binder
   binder:BindToText(self.ui.Text_Cur_Coin, function()
-    do return ItemDataUtils.GetItemNum end
-    return ItemDataUtils.GetItemNum, self.viewData.itemId
+    return ItemDataUtils.GetItemNum(self.viewData.itemId)
   end)
   local cost = 0
   for _, v in ipairs(self.viewData.shopItemData) do

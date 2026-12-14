@@ -2,6 +2,34 @@ __reload_all = true
 local System = require("System.System")
 local readonly = System.readonly
 local Text_ClientPush = readonly({
+  ClientPush_152408_Body = {
+    Text = "Custode, mancano solo 24 ore prima che la \"Zona D-Effect\" di questa stagione venga bloccata. Assicurati di tenerla d'occhio."
+  },
+  ClientPush_152408_Title = {Text = "DA: Ramona"},
+  ClientPush_152409_Body = {
+    Text = "Custode, \"Immersione Fantasmatica\" di questa stagione finisce tra 24 ore. Resta concentrato e completa le missioni rimanenti."
+  },
+  ClientPush_152409_Title = {Text = "DA: Ramona"},
+  ClientPush_152410_Body = {
+    Text = "Custode, la stagione Traphase finisce tra 24 ore. La tua missione Scelta Libera è ancora incompleta: assicurati di aver coperto tutti i fronti."
+  },
+  ClientPush_152410_Title = {Text = "DA: Ramona"},
+  ClientPush_152411_Body = {
+    Text = "Custode, sono arrivati nuovi doni da Mythag. Recati da \"Doni di Mythag\" per riscattarli."
+  },
+  ClientPush_152411_Title = {Text = "DA: Ramona"},
+  ClientPush_152412_Body = {
+    Text = "Custode, \"Rotaia Celeste Frenetica\" raggiunge la sua ultima stazione tra 24 ore. Ci sono ancora Missioni Stagionali non completate sul tabellone."
+  },
+  ClientPush_152412_Title = {Text = "DA: Ramona"},
+  ClientPush_152413_Body = {
+    Text = "Custode, lo Store di Mythag è stato rifornito. Hmm... Se ti serve qualcosa, puoi andare a fare scorta adesso."
+  },
+  ClientPush_152413_Title = {Text = "DA: Ramona"},
+  ClientPush_152414_Body = {
+    Text = "Custode, la stagione Traphase finisce tra 24 ore. La tua missione Scelta del Draft è ancora incompleta: assicurati di aver coperto tutti i fronti."
+  },
+  ClientPush_152414_Title = {Text = "DA: Ramona"},
   ClientPush_18731_Body = {
     Text = "La Menofina è stata reintegrata. Prosegui il tuo viaggio d'indagine."
   },

@@ -92,8 +92,7 @@ function AssistFilterListView:_InitTableview()
   self.tableView = self:CreateTableview(self.ui.ScrollView_Awaker_List, function()
     return wholeList and #wholeList or 0
   end, function(view, index)
-    do return self._ItemCellAtIndex, self, view end
-    return self._ItemCellAtIndex, self, view, wholeList[index]
+    return self:_ItemCellAtIndex(view, wholeList[index])
   end, function()
     return w, h
   end)

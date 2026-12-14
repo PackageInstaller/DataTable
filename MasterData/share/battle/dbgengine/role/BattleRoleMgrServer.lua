@@ -77,8 +77,7 @@ function BattleRoleMgr:GetMonsterClassMaxHp(monsterClass)
 end
 
 function BattleRoleMgr:GetRoleByUid(roleUid)
-  do return self.battleEngine.GetObj, self.battleEngine end
-  return self.battleEngine.GetObj, self.battleEngine, roleUid
+  return self.battleEngine:GetObj(roleUid)
 end
 
 function BattleRoleMgr:GetPlayer(camp)
@@ -241,8 +240,7 @@ function BattleRoleMgr:GetAliveEnemyListByRoleUid(roleUid)
     return {}
   end
   local enemyCamp = bc.BattleCamp:GetEnemyCamp(role.camp)
-  do return self.GetAliveRoleListByCamp, self end
-  return self.GetAliveRoleListByCamp, self, enemyCamp
+  return self:GetAliveRoleListByCamp(enemyCamp)
 end
 
 function BattleRoleMgr:GetMonsterByPos(pos)
@@ -434,8 +432,7 @@ function BattleRoleMgr:SetCurCaster(castRoleUid)
 end
 
 function BattleRoleMgr:GetCurCaster()
-  do return self.battleEngine.GetObj, self.battleEngine end
-  return self.battleEngine.GetObj, self.battleEngine, self.curCasterRoleUid
+  return self.battleEngine:GetObj(self.curCasterRoleUid)
 end
 
 function BattleRoleMgr:AfterAction(actionType)
@@ -587,16 +584,14 @@ function BattleRoleMgr:GetTauntRole(camp)
   local DT = self.battleEngine.battleDT
   local tauntStateId = DT.BattleApi.PVPTauntState.Data
   local roleUid, _ = self:GetUniqueState(camp, tauntStateId)
-  do return self.battleEngine.GetObj, self.battleEngine end
-  return self.battleEngine.GetObj, self.battleEngine, roleUid
+  return self.battleEngine:GetObj(roleUid)
 end
 
 function BattleRoleMgr:GetSneakRole(camp)
   local DT = self.battleEngine.battleDT
   local sneakStateId = DT.BattleApi.PVPSneakState.Data
   local roleUid, _ = self:GetUniqueState(camp, sneakStateId)
-  do return self.battleEngine.GetObj, self.battleEngine end
-  return self.battleEngine.GetObj, self.battleEngine, roleUid
+  return self.battleEngine:GetObj(roleUid)
 end
 
 function BattleRoleMgr:GetLockerUidToLockedUid()
@@ -738,13 +733,11 @@ function BattleRoleMgr:GetPVPRoleByPos(pos, camp, aliveTag, posTag)
   end
   if posTag == bc.TargetPosDir.Forward then
     pos = pos - 1
-    do return self.GetPVPRoleByPos, self, pos, camp, aliveTag end
-    return self.GetPVPRoleByPos, self, pos, camp, aliveTag, posTag, self:Judgement_Alive(role, aliveTag), self:Judgement_Camp(role, camp), self:Judgement_Pos(role, pos), self, role, pos
+    return self:GetPVPRoleByPos(pos, camp, aliveTag, posTag)
   end
   if posTag == bc.TargetPosDir.Backward then
     pos = pos + 1
-    do return self.GetPVPRoleByPos, self, pos, camp, aliveTag end
-    return self.GetPVPRoleByPos, self, pos, camp, aliveTag, posTag, self:Judgement_Alive(role, aliveTag), self:Judgement_Camp(role, camp), self:Judgement_Pos(role, pos), self, role, pos
+    return self:GetPVPRoleByPos(pos, camp, aliveTag, posTag)
   end
 end
 

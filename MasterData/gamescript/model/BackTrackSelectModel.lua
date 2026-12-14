@@ -43,23 +43,18 @@ local function modelState(itemId)
             if qualitySortA == qualitySortB then
               local aSortId = AwakerDataUtils.GetAwakerSortId(a.tid)
               local bSortId = AwakerDataUtils.GetAwakerSortId(b.tid)
-              do return AwakerDataUtils.Compare, aSortId, bSortId end
-              return AwakerDataUtils.Compare, aSortId, bSortId, CommonDefine.SortOrder.Ascend
+              return AwakerDataUtils.Compare(aSortId, bSortId, CommonDefine.SortOrder.Ascend)
             else
-              do return AwakerDataUtils.Compare, qualitySortA, qualitySortB end
-              return AwakerDataUtils.Compare, qualitySortA, qualitySortB, defaultOrder, bSortId, CommonDefine.SortOrder.Ascend
+              return AwakerDataUtils.Compare(qualitySortA, qualitySortB, defaultOrder)
             end
           else
-            do return AwakerDataUtils.Compare, levelSortA, levelSortB end
-            return AwakerDataUtils.Compare, levelSortA, levelSortB, defaultOrder, qualitySortA, qualitySortB, defaultOrder, bSortId, CommonDefine.SortOrder.Ascend
+            return AwakerDataUtils.Compare(levelSortA, levelSortB, defaultOrder)
           end
         else
-          do return AwakerDataUtils.Compare, potencySortA, potencySortB end
-          return AwakerDataUtils.Compare, potencySortA, potencySortB, defaultOrder, levelSortB, defaultOrder, qualitySortA, qualitySortB, defaultOrder, bSortId, CommonDefine.SortOrder.Ascend
+          return AwakerDataUtils.Compare(potencySortA, potencySortB, defaultOrder)
         end
       else
-        do return AwakerDataUtils.Compare, schoolSortA, schoolSortB end
-        return AwakerDataUtils.Compare, schoolSortA, schoolSortB, CommonDefine.SortOrder.Ascend, potencySortB, defaultOrder, levelSortB, defaultOrder, qualitySortA, qualitySortB, defaultOrder, bSortId, CommonDefine.SortOrder.Ascend
+        return AwakerDataUtils.Compare(schoolSortA, schoolSortB, CommonDefine.SortOrder.Ascend)
       end
     end)
     return list
@@ -87,8 +82,7 @@ local function modelState(itemId)
     end
     local defaultOrder = CommonDefine.SortOrder.Descend
     table.sort(list, function(a, b)
-      do return AwakerTrinketDataUtils.SortByLevel, a, b end
-      return AwakerTrinketDataUtils.SortByLevel, a, b, defaultOrder
+      return AwakerTrinketDataUtils.SortByLevel(a, b, defaultOrder)
     end)
     return list
   end
@@ -117,11 +111,9 @@ local function modelView(data)
   
   function view:GetChooseTid()
     if data.curTab == CommonDefine.BackTrackType.NormalAwaker or data.curTab == CommonDefine.BackTrackType.UniqueAwaker then
-      do return self.GetCurAwakerId end
-      return self.GetCurAwakerId, self
+      return self:GetCurAwakerId()
     else
-      do return self.GetCurWeaponUid end
-      return self.GetCurWeaponUid, self
+      return self:GetCurWeaponUid()
     end
   end
   
@@ -153,5 +145,4 @@ end
 local function onSetup(_, _)
 end
 
-do return Vue.model("BackTrackSelectModel", modelState):views(modelView):actions(modelAction).setup, (Vue.model("BackTrackSelectModel", modelState):views(modelView):actions(modelAction)) end
-return Vue.model("BackTrackSelectModel", modelState):views(modelView):actions(modelAction).setup, Vue.model("BackTrackSelectModel", modelState):views(modelView):actions(modelAction), onSetup
+return Vue.model("BackTrackSelectModel", modelState):views(modelView):actions(modelAction):setup(onSetup)

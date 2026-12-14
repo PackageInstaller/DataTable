@@ -47,8 +47,7 @@ local function child_has_badge(root, direct_child)
       end
     end
   elseif root.ref_tree_info then
-    do return child_has_badge end
-    return child_has_badge, root.ref_tree_info, ipairs((root or {}).children or {})
+    return child_has_badge(root.ref_tree_info)
   end
   return false
 end

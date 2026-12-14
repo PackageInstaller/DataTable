@@ -14,8 +14,7 @@ function AwakerBreakthroughMaterial:OnBind(binder)
   end)
   binder:BindToImage(self.ui.Icon_Article, function()
     if -1 ~= self.itemInfo.id then
-      do return ItemDataUtils.GetItemIcon end
-      return ItemDataUtils.GetItemIcon, self.itemInfo.id
+      return ItemDataUtils.GetItemIcon(self.itemInfo.id)
     else
       return ""
     end
@@ -23,8 +22,7 @@ function AwakerBreakthroughMaterial:OnBind(binder)
   binder:BindToImage(self.ui.Image_Quality, function()
     if -1 ~= self.itemInfo.id then
       local config = DT.Item[self.itemInfo.id]
-      do return ItemDataUtils.GetCommonItemBottomQualityFrame, config end
-      return ItemDataUtils.GetCommonItemBottomQualityFrame, config, self.ui.Image_Bg_Black
+      return ItemDataUtils.GetCommonItemBottomQualityFrame(config, self.ui.Image_Bg_Black)
     else
       return ""
     end
@@ -38,8 +36,7 @@ function AwakerBreakthroughMaterial:OnBind(binder)
       if currCount < requiredCount then
         currCount = string.format("<Color4:%d>", currCount)
       end
-      do return string.format, "%s/%s", currCount end
-      return string.format, "%s/%s", currCount, requiredCount
+      return string.format("%s/%s", currCount, requiredCount)
     end
   end)
   binder:BindLongPressButton(self.ui.Btn_Click, function()

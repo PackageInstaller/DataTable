@@ -3,10 +3,10 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_LanguageConfig = readonly({
   LanguageConfig_24Resonance1_1_CN = {
-    Text = "Randomly grant Oração to 2 Command Cards: \"(EnchantConfig.Arg1)\""
+    Text = "Receba aleatoriamente 2 cartas de comando com a gravação:\"(EnchantConfig.Arg1)\""
   },
   LanguageConfig_24Resonance1_2_CN = {
-    Text = "Randomly grant Oração to 4 command cards: \"(EnchantConfig.Arg1)\""
+    Text = "Receba aleatoriamente 4 cartas de comando com a gravação:\"(EnchantConfig.Arg1)\""
   },
   LanguageConfig_24Resonance1_3_CN = {
     Text = "Obtém 3 relíquias de prata aleatórias"
@@ -81,7 +81,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_AbyssChallengeTipsTitle_CN = {Text = "Regras"},
   LanguageConfig_AbyssChallengeTipsV2_CN = {
-    Text = "<Title:Zona Proibida de Catástrofe de Fusão>\n\nA Zona Proibida de Catástrofe de Fusão é um sistema de jogabilidade de alta dificuldade. Os Guardiões do segredo precisam montar com flexibilidade múltiplas formações de desafio para ganhar o máximo de Pontos de Treinamento possível e obter mais recompensas.\n\n<Title:Regras Básicas>\n\nA Zona Proibida de Catástrofe de Fusão é dividida em 5 ondas, cada uma contendo estágios de diferentes níveis de dificuldade.\nApós Concluir um estágio, você pode obter o número correspondente de Pontos de Treinamento, que podem ser visualizados na tela de detalhes do estágio.\nQuando os Pontos de Treinamento atingirem os requisitos especificados, além de reivindicar Sacrifício a Deus de Prata e Oferta preta, você também poderá obter os materiais raros Núcleo Espiritual Original e Essência do Núcleo Espiritual Original! Estes são misteriosos núcleos produzidos pelo Black Pool nas profundezas do Misaq, capazes de elevar o limite de nível de um Corpo Desperto até o nível 90!\nA Zona Proibida de Catástrofe de Fusão atualiza periodicamente o conteúdo dos estágios e as recompensas — geralmente a cada 14 dias. Após o término do período atual, quaisquer desafios em andamento do período anterior serão imediatamente encerrados, e as recompensas não reivindicadas não poderão mais ser obtidas. Guardiões do segredo, lembrem-se de completar e reivindicar as recompensas a tempo~\n\n<Title:Regras Especiais>\n\nA Zona Proibida de Catástrofe de Fusão possui suas próprias regras de restrição exclusivas: o mesmo Corpo Desperto e Ordem de chave, ou Rodas do destino com o mesmo nome, não podem ser utilizados mais de uma vez. Os Guardiões do segredo podem escolher com flexibilidade sua formação para cada desafio com base nas Criações iniciais, inimigos e nível recomendado.\nApós completar um desafio, se um Guardião do segredo encontrar uma combinação melhor, pode usar a função Redefinir para redefinir a formação do desafio para o estágio correspondente. Após redefinir, os Corpos Despertos, Ordens de chave e Rodas do destino podem ser utilizados novamente, mas os Pontos de Treinamento obtidos ao Concluir aquele estágio também serão deduzidos (isso não afeta o status das recompensas).\nVocê pode usar o Suporte 1 vez na Zona Proibida de Catástrofe de Fusão. O Corpo Desperto de Suporte e a Roda do destino não estão sujeitos às regras de restrição. Ao redefinir uma formação de desafio que inclui um Corpo Desperto de Suporte, 1 uso de Suporte também será devolvido.\nDurante um desafio, você pode usar um Corpo de Gnosis de Emergência para auxiliar na conclusão. Cada uso consome 3 Corpos de Gnosis de Emergência. Os desafios concluídos após o uso serão marcados especialmente, e as recompensas de Pontos de Treinamento ainda podem ser reivindicadas normalmente, mas não contarão para o ranking.\n\n<Title:Desafio Extra>\n\nApós Concluir qualquer estágio, você pode desbloquear o Desafio Extra daquele estágio e enfrentar um teste de maior dificuldade.\nOs Desafios Extras requerem uma formação de desafio montada separadamente e também estão sujeitos às regras de restrição: o mesmo Corpo Desperto e Ordem de chave, ou Rodas do destino com o mesmo nome, não podem ser utilizados mais de uma vez. Os usos de Suporte são compartilhados com os desafios normais (1 uso no total em todos os modos).\nConcluir um Desafio Extra concede 5 Pontos de Treinamento, que contam para o total de Pontos de Treinamento do período atual, ajudando você a reivindicar mais recompensas e melhorar sua posição no ranking.\nVocê pode usar a função Redefinir para redefinir separadamente a formação do Desafio Extra ou a formação do desafio normal.\nSe você redefinir a formação do desafio normal após Concluir o Desafio Extra, a formação do Desafio Extra se tornará a nova formação do desafio normal, o progresso do Desafio Extra será zerado e os Pontos de Treinamento do Desafio Extra serão deduzidos.\n\n<Title:Ranking>\n\nAgora você pode visualizar o ranking de Pontos de Treinamento do período atual e dos períodos anteriores, bem como as informações de conclusão de outros Guardiões do segredo na Zona Proibida de Catástrofe de Fusão, fornecendo informações de referência para os Guardiões do segredo.\nO ranking exibe os Pontos de Treinamento e as informações de conclusão no momento em que os maiores Pontos de Treinamento do período atual foram alcançados. As redefinições não afetarão o ranking nem a exibição das informações da formação de conclusão.\nObserve que os Pontos de Treinamento obtidos ao Concluir desafios usando um Corpo de Gnosis de Emergência serão marcados especialmente e não contarão para o ranking."
+    Text = "<Title:Zona Proibida de Catástrofe de Fusão>\n\nA Zona Proibida de Catástrofe de Fusão é um sistema de jogo de alta dificuldade. Os Guardiões do segredo precisam montar com flexibilidade várias escalações de desafio para obter o máximo possível de Pontos de Treinamento e conseguir mais recompensas.\n\n<Title:Regras Minimalistas>\n\nA Zona Proibida de Catástrofe de Fusão é dividida em 5 ondas, cada uma contendo fases de níveis de dificuldade variados.\nApós concluir uma fase, você pode obter a quantidade correspondente de Pontos de Treinamento, que pode ser visualizada na tela de detalhes da fase.\nQuando os Pontos de Treinamento atingirem os requisitos especificados, além de resgatar Núcleo de prata e Oferta preta, você também poderá obter os materiais raros Fragmento de núcleo espiritual, Núcleo Espiritual Original e Fragmento de núcleo espiritual essencial! Estas são Gnosis misteriosas produzidas a partir da Black Pool nas profundezas de Misaq, capazes de aumentar o limite de nível de um Corpo Desperto até o nível 90!\nA Zona Proibida de Catástrofe de Fusão atualiza periodicamente o conteúdo das fases e as recompensas—geralmente uma vez a cada 14 dias. Após o término do período atual, quaisquer desafios em andamento do período anterior serão imediatamente concluídos, e as recompensas não resgatadas não poderão mais ser obtidas. Guardiões do segredo, lembrem-se de concluir e resgatar as recompensas a tempo~\n\n<Title:Regras Especiais>\n\nA Zona Proibida de Catástrofe de Fusão tem suas próprias regras de restrição únicas: o mesmo Corpo Desperto e Ordem de chave, ou Rodas do destino com o mesmo nome, não podem ser escalados mais de uma vez. Os Guardiões do segredo podem escolher sua escalação para cada desafio com flexibilidade com base nas Criações iniciais, nos inimigos e no nível recomendado.\nApós concluir um desafio, se um Guardião do segredo encontrar uma combinação melhor, ele poderá usar a função Redefinir para redefinir a escalação de desafio da fase correspondente. Após a redefinição, Corpos Despertos, Ordens de chave e Rodas do destino podem ser escalados novamente, mas os Pontos de Treinamento obtidos ao concluir essa fase também serão deduzidos (isso não afeta o status das recompensas).\nVocê pode usar Suporte 1 vez na Zona Proibida de Catástrofe de Fusão. O Corpo Desperto e a Roda do destino de Suporte não estão sujeitos às regras de restrição. Ao redefinir uma escalação de desafio que inclua um Corpo Desperto de Suporte, 1 uso de Suporte também será devolvido.\nDurante um desafio, você pode usar um Corpo de Gnosis de Emergência para ajudar na conclusão. Cada uso consome 3 Corpos de Gnosis de Emergência. Desafios concluídos após o uso de um serão marcados de forma especial, e as recompensas de Pontos de Treinamento ainda poderão ser resgatadas normalmente, mas não contarão para a tabela de classificação.\n\n<Title:Desafio Extra>\n\nApós concluir qualquer fase, você poderá desbloquear o Desafio Extra dessa fase e enfrentar um teste de dificuldade mais alta.\nOs Desafios Extras exigem uma escalação de desafio montada separadamente e também estão sujeitos às regras de restrição: o mesmo Corpo Desperto e Ordem de chave, ou Rodas do destino com o mesmo nome, não podem ser escalados mais de uma vez. Os usos de Suporte são compartilhados com os desafios normais (1 uso no total em todos os modos).\nConcluir um Desafio Extra concede 5 Pontos de Treinamento, que contam para o total de Pontos de Treinamento do período atual, ajudando você a resgatar mais recompensas e a melhorar sua posição na tabela de classificação.\nVocê pode usar a função Redefinir para redefinir separadamente a escalação do Desafio Extra ou a escalação do desafio normal.\nSe você redefinir a escalação do desafio normal após concluir o Desafio Extra, a escalação do Desafio Extra se tornará a nova escalação do desafio normal, o progresso do Desafio Extra será redefinido e os Pontos de Treinamento do Desafio Extra serão deduzidos.\n\n<Title:Tabela de Classificação>\n\nAgora você pode visualizar a tabela de classificação de Pontos de Treinamento dos períodos atual e anterior, bem como as informações de conclusão de outros Guardiões do segredo na Zona Proibida de Catástrofe de Fusão, fornecendo informações de referência para os Guardiões do segredo.\nA tabela de classificação exibe os Pontos de Treinamento e as informações de conclusão no momento em que a maior pontuação de Pontos de Treinamento do período atual foi alcançada. A função Redefinir não afetará a classificação nem a exibição das informações da escalação de conclusão.\nObserve que os Pontos de Treinamento obtidos ao concluir desafios usando um Corpo de Gnosis de Emergência serão marcados de forma especial e não contarão para a tabela de classificação."
   },
   LanguageConfig_AbyssChallengeTips_CN = {
     Text = "<Title:\"Zona Proibida de Catástrofe de Fusão\">\n·A Zona Proibida de Catástrofe de Fusão é um sistema de jogabilidade de alta dificuldade. Os Guardiões do segredo precisam montar com flexibilidade múltiplas formações de desafio para ganhar o máximo de Pontos de Treinamento possível e obter mais recompensas.\n\n<Title:\"Regras Básicas da Zona\">\n·A Zona Proibida de Catástrofe de Fusão é dividida em 5 ondas, cada uma contendo fases de diferentes níveis de dificuldade.\n·Após concluir uma fase, você pode obter o número correspondente de Pontos de Treinamento, que podem ser visualizados na tela de detalhes da fase.\n·Quando os Pontos de Treinamento atingirem os requisitos especificados, além de reivindicar \"Núcleo de prata\" e \"Oferta preta\", você também pode obter os materiais raros \"Núcleo Espiritual Original\" e \"Essência do Núcleo Espiritual Original\"! Estes são misteriosos núcleos produzidos pelo Black Pool nas profundezas do Misaq, capazes de elevar o limite de nível de um Corpo Desperto até o nível 90!\n·A \"Zona Proibida de Catástrofe de Fusão\" atualiza periodicamente o conteúdo das fases e as recompensas — geralmente uma vez a cada 14 dias. Após o término do período atual, as recompensas não reivindicadas não poderão mais ser obtidas. Guardiões do segredo, lembrem-se de concluir e reivindicar as recompensas a tempo~\n\n<Title:\"Regras Especiais da Zona\">\n·A Zona Proibida de Catástrofe de Fusão possui suas próprias regras de restrição exclusivas: o mesmo Corpo Desperto e Ordem de chave, ou Rodas do destino com o mesmo nome, não podem ser colocados em campo mais de uma vez. Os Guardiões do segredo podem escolher com flexibilidade sua formação para cada desafio com base nas Criações iniciais, inimigos e nível recomendado.\n·Após concluir um desafio, se um Guardião do segredo encontrar uma combinação melhor, ele pode usar a função \"Redefinir\" para redefinir a formação do desafio para a fase correspondente. Após redefinir, Corpos Despertos, Ordens de chave e Rodas do destino podem ser colocados em campo novamente, mas os Pontos de Treinamento obtidos ao concluir aquela fase também serão deduzidos (isso não afeta o status das recompensas).\n·Você pode usar o Suporte 1 vez na \"Zona Proibida de Catástrofe de Fusão\". O Corpo Desperto de Suporte e a Roda do destino não estão sujeitos às regras de restrição. Ao redefinir uma formação de desafio que inclui um Corpo Desperto de Suporte, 1 uso de Suporte também será devolvido.\n\n<Title:\"Desafio Extra\">\n·Após concluir qualquer fase, você pode desbloquear o \"Desafio Extra\" dessa fase e enfrentar um teste de maior dificuldade.\n·Os Desafios Extras requerem uma formação de desafio montada separadamente e também estão sujeitos às regras de restrição: o mesmo Corpo Desperto e Ordem de chave, ou Rodas do destino com o mesmo nome, não podem ser colocados em campo mais de uma vez. Os usos de Suporte são compartilhados com os desafios normais (1 uso no total em todos os modos).\n·Concluir um Desafio Extra concede 5 Pontos de Treinamento, que contam para o total de Pontos de Treinamento do período atual, ajudando você a reivindicar mais recompensas e melhorar sua classificação no placar.\n·Você pode usar a função \"Redefinir\" para redefinir separadamente a formação do Desafio Extra ou a formação do desafio normal.\n·Se você redefinir a formação do desafio normal após concluir o Desafio Extra, a formação do Desafio Extra se tornará a nova formação do desafio normal, o progresso do Desafio Extra será apagado e os Pontos de Treinamento do Desafio Extra serão deduzidos.\n\n<Title:\"Placar\">\n·Agora você pode visualizar o placar de Pontos de Treinamento do período atual e dos anteriores, bem como as informações de conclusão de outros Guardiões do segredo na Zona Proibida de Catástrofe de Fusão, fornecendo informações de referência para os Guardiões do segredo.\n·O placar exibe os Pontos de Treinamento e as informações de conclusão no momento em que os maiores Pontos de Treinamento do período atual foram alcançados. As redefinições não afetarão as classificações nem a exibição das informações da formação de conclusão."
@@ -127,7 +127,7 @@ local Text_LanguageConfig = readonly({
     Text = "Aniversário de um ano"
   },
   LanguageConfig_ActivityMarkMouchetteCrossover_CN = {
-    Text = "Collaboration"
+    Text = "Interação"
   },
   LanguageConfig_ActivityMarkOneAndAHalfYears_CN = {
     Text = "1,5º aniversário"
@@ -217,7 +217,7 @@ local Text_LanguageConfig = readonly({
     Text = "O pacto atual está bloqueado"
   },
   LanguageConfig_AlchemyDecomposeTrinketRuleContent_CN = {
-    Text = "1. O Guardião pode realizar a decomposição do Mystik aqui. Após a decomposição, não será possível reverter, por favor, escolha com cautela. \n2. Se a Roda do Destino escolhida para decomposição incluir um Mystik já fortalecido, será necessário que o Guardião complete um questionário para prosseguir com a decomposição. \n3. O Mystik atualmente utilizado em qualquer \"formação\", \"plano de Mystik\" ou \"despertar de assistência\" não pode ser decomposto."
+    Text = "Você pode decompor um Mystik aqui; como a decomposição é irreversível, escolha com cuidado.\n2. Se o Mystik selecionado possuir Reforço, você deverá responder a um questionário para prosseguir com a decomposição.\n3. Mystiks atualmente em uso em uma \"Formação de Equipe\", \"Plano de Mystik\" ou equipados em um Corpo Desperto não podem ser decompostos."
   },
   LanguageConfig_AlchemyDecomposeWeaponConfirmTIps_CN = {
     Text = "Os materiais desta decomposição incluem <Blue: roda do destino SSR ou uma roda do destino já empilhada>, com alto valor de material. Para confirmar a decomposição, digite <Blue:resposta correta> no campo de entrada e clique em confirmar para decompor"
@@ -293,7 +293,7 @@ local Text_LanguageConfig = readonly({
     Text = "Para ajudá-lo a sentir o estilo de jogo único, a batalha automática está desativada nas Fases de teste. Aproveite a luta!"
   },
   LanguageConfig_AutocConversion_Title_CN = {
-    Text = "Escolha os materiais para substituir o Selos das Mil Faces"
+    Text = "Escolha o material de conversão automática"
   },
   LanguageConfig_AwakerAchievement_CN = {
     Text = "Conquistas/Conquistas dos Despertados"
@@ -302,7 +302,7 @@ local Text_LanguageConfig = readonly({
     Text = "Regras de apoio de batalha"
   },
   LanguageConfig_AwakerAssistRule_CN = {
-    Text = "·Ao participar de modos de jogo como Ruínas de Fusão, Registro Proibido, Mergulho Fantasmal e Existência Transcendental, é possível escolher usar 1 Corpo Desperto de um Guardião do Segredo que segue você mutuamente para ajudar na batalha. \n·O Corpo Desperto de apoio deve atender às limitações do domínio da formação atual; Corpos Despertos que não cumprem os requisitos não poderão participar, e o Guardião do Segredo pode retornar e ajustar a formação antes de entrar em batalha. \n·Algumas atividades podem ter regras especiais adicionais de apoio; consulte a \"Descrição da Atividade\" para mais detalhes."
+    Text = "Ao participar de modos de jogo como Ruínas de Fusão, Compilação do tabu, Mergulho Fantasmal e Existência Transcendental, você pode optar por usar 1 Corpo Desperto de Suporte de um Guardião do segredo que vocês se seguem mutuamente como unidade de assistência de combate.\nO Corpo Desperto assistente deve atender às restrições de domínio da formação atual; qualquer Corpo Desperto assistente que não atender às condições não poderá entrar em campo. Os Guardiões do segredo podem retornar e ajustar a formação antes de participar.\nAlguns eventos podem ter regras especiais adicionais de assistência de combate. Consulte a \"Descrição da Atividade\" do evento correspondente para obter detalhes."
   },
   LanguageConfig_AwakerChipChestPreviewTitle_CN = {
     Text = "Visualização do Fragmento do Despertado"
@@ -321,7 +321,7 @@ local Text_LanguageConfig = readonly({
     Text = "Confirmar o uso de Símbolo da Concórdia ×1 para realizar a Sincronia Somática?"
   },
   LanguageConfig_AwakerFavorBreakThroughSuccessSubTip_CN = {
-    Text = "Limite de Taxa de Sincronização elevado para Nv{s1}"
+    Text = "Limite de Taxa de Sincronização elevado para Nv{s1}/{s2}"
   },
   LanguageConfig_AwakerFavorBreakThroughSuccessTip_CN = {
     Text = "Sincronia Somática Concluída"
@@ -446,7 +446,7 @@ local Text_LanguageConfig = readonly({
     Text = "Característica"
   },
   LanguageConfig_AwakerTrialActivityTitle_CN = {
-    Text = "Julgamento da equipe"
+    Text = "Teste dos Despertos"
   },
   LanguageConfig_AwakerTrinketStrengthenBtnText_CN = {Text = "Reforço"},
   LanguageConfig_AwakerTypeName_CN = {
@@ -541,7 +541,7 @@ local Text_LanguageConfig = readonly({
     Text = "\n\n<Title:[Special Course]>\n·O período do curso desta edição é de {s1} a {s2} (GMT+8). Complete as missões para obter experiência dupla no curso e aumente rapidamente o nível do curso."
   },
   LanguageConfig_BPRuleTxt_CN = {
-    Text = "<Title:[Categoria do Tema]>\n·Em cada tema, os Cursos Básicos são desbloqueados por padrão, e o Guardião do Segredo também pode desbloquear Temas Avançados para obter recompensas mais generosas.\n·Normalmente, cada tema dura 28 dias. Às vezes, Misaq abrirá temas especiais de duração mais curta. Durante os temas especiais, toda a experiência de tema obtida será dobrada, ajudando o Guardião do Segredo a concluir o tema atual mais rapidamente!\n \n·Tema com duração de 28 dias:\n  ·Desbloquear \"Tema Avançado\" requer \"Líquido de origem\"×680 e concede imediatamente \"Núcleo de prata\"×680.\n  ·Desbloquear \"Tema Principal\" requer \"Líquido de origem\"×1280 e concede imediatamente \"Núcleo de prata\"×1460.\n  ·Melhorar \"Tema Avançado\" para \"Tema Principal\" requer \"Líquido de origem\"×780 e concede imediatamente \"Núcleo de prata\"×780.\n \n·Tema especial:\n  ·A \"Experiência de Tema\" obtida durante o tema é dobrada.\n  ·Desbloquear \"Tema Avançado\" requer \"Líquido de origem\"×680 e concede imediatamente \"Núcleo de prata\"×680.\n  ·Desbloquear \"Tema Principal\" requer \"Líquido de origem\"×980 e concede imediatamente \"Núcleo de prata\"×1070.\n  ·Melhorar \"Tema Avançado\" para \"Tema Principal\" requer \"Líquido de origem\"×390 e concede imediatamente \"Núcleo de prata\"×390.\n\n<Title:[Privilégios do Tema Principal]>\n·Após desbloquear o \"Tema Principal\", você poderá obter privilégios durante a duração do tema atual.\n·O \"Ponto de partida real\", \"Núcleo Imaculado\", \"Experiência\" e \"Núcleo de prata\" obtidos nas recompensas acumuladas de \"Íon Ativo Básico\" no \"Treinamento diário\" são aumentados para 3 vezes. Após adquirir o \"Tema Principal\", a parte adicional das recompensas acumuladas de \"Íon Ativo Básico\" já recebidas neste tema será compensada.\n·É possível usar \"Inversão Temporal\" em batalha para retornar a turnos anteriores.\n·É possível desbloquear temporariamente todas as Cartas na \"Fase de Duelo\".\n\n<Title:[Nível do Tema]>\n·O Guardião do Segredo pode obter experiência do tema completando o Treinamento Diário e o Treinamento Semanal do Manual, aumentando o nível do tema e recebendo recompensas generosas.\n·O \"Treinamento diário\" será atualizado às 9 horas, e o \"Treinamento Semanal\" será atualizado toda segunda-feira às 9 horas (GMT+8).\n·Após atingir o nível 50, a cada 1 nível adicional, o Guardião receberá 1 recompensa extra."
+    Text = "<Title:[Categorias de temas]>\nOs Cursos básicos são desbloqueados por padrão em cada edição. Os Guardiões do segredo também podem desbloquear Temas avançados para obter uma variedade maior de recompensas.\nAs edições padrão duram 28 dias. Ocasionalmente, Misaq abre Temas especiais de duração mais curta; durante esses eventos, a Experiência de tema é dobrada para ajudar os Guardiões do segredo a concluir o tema mais rapidamente!\n<Blue:Temas padrão (28 dias):>\nDesbloquear \"Tema avançado\" requer Líquido de Origem de Núcleo de Prata ×680 (você recebe imediatamente Núcleo de prata ×680).\nDesbloquear \"Tema principal\" requer Líquido de Origem de Núcleo de Prata ×1280 (você recebe imediatamente Núcleo de prata ×1460).\nAprimorar de \"Avançado\" para \"Coleção\" requer Líquido de Origem de Núcleo de Prata ×780 (você recebe imediatamente Núcleo de prata ×780).\n<Blue:Temas especiais:>\nA Experiência de tema obtida durante o período é dobrada.\nDesbloquear \"Tema avançado\" requer Líquido de Origem de Núcleo de Prata ×680 (você recebe imediatamente Núcleo de prata ×680).\nDesbloquear \"Tema principal\" requer Líquido de Origem de Núcleo de Prata ×980 (você recebe imediatamente Núcleo de prata ×1070).\nAprimorar de \"Avançado\" para \"Coleção\" requer Líquido de Origem de Núcleo de Prata ×390 (você recebe imediatamente Núcleo de prata ×390).\n<Title:[Benefícios do Tema principal]>\nDesbloquear \"Tema principal\" concede benefícios específicos durante a edição atual:\nDurante esta Temporada do Registro de temas, as recompensas de Íon Ativo Básico (Pontos de partida reais, Núcleos Imaculados, Núcleos de prata e Experiência) são triplicadas. (Se você concluiu o Treinamento diário antes de comprar o Tema principal, as recompensas bônus de 3× serão concedidas retroativamente.)\nVocê pode usar \"Inversão Temporal\" em batalhas para voltar a turnos anteriores um número ilimitado de vezes.\nVocê desbloqueia temporariamente todas as cartas da \"Fase de Duelo\".\n<Title:[Níveis dos temas]>\nOs Guardiões do segredo ganham Experiência de tema ao concluir tarefas do tema, aumentando seu Nível do tema e resgatando recompensas.\nO Treinamento diário é atualizado às 09:00, e o Treinamento Semanal é atualizado toda segunda-feira às 09:00 (GMT+8).\nApós alcançar o Nível 50, você receberá uma recompensa extra a cada aumento de Nível subsequente."
   },
   LanguageConfig_BPSingleChooseTitle_CN = {
     Text = "Escolha a recompensa"
@@ -557,14 +557,20 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BPTaskTab_CN = {Text = "Missão"},
   LanguageConfig_BPTimeFormat_CN = {
-    Text = "Restante para este período: {s1}"
+    Text = "Tempo restante desta edição: {s1}"
   },
   LanguageConfig_BackTrack_CN = {Text = "Retroceder"},
   LanguageConfig_BacktrackAwaker_Rules_CN = {
     Text = "<Title:[Rastreamento de criação]>\nEsta operação irá redefinir todos os níveis, ascensão, habilidades e estado de Aprofundamento Gnóstico do Corpo Desperto. Todos os materiais e cupons consumidos serão totalmente devolvidos.\nTodos os materiais de ascensão do domínio consumidos pelo Corpo Desperto serão devolvidos em quantidades e raridades equivalentes a \"Caixa de Ascensão Inicial\", \"Caixa de Ascensão Intermediária\" e \"Caixa de Ascensão Avançada\". Você pode escolher qualquer material de ascensão do domínio em quantidades e raridades equivalentes.\nTodos os materiais de habilidades do domínio consumidos pelo Corpo Desperto serão devolvidos em quantidades e raridades equivalentes a \"Suprimento de Habilidades Básicas\", \"Fornecimento de Habilidades Intermediárias\" e \"Suprimento de Habilidades Avançadas\". Você pode escolher qualquer material de habilidades do domínio em quantidades e raridades equivalentes.\nTodos os \"Doce da sorte\", \"Argila de estátua de cera\", \"Trinco preto\", \"Cristal de Dimensão\" e \"Coração Piadoso\" consumidos pelo Corpo Desperto serão devolvidos na quantidade de 30 vezes como \"Cristal de Mimese\".\n<Title:[Recuperação de Inspiração]>\nEsta operação irá redefinir o estado de Despertar Espiritual do Corpo Desperto e resetar o limite máximo de nível obtido através do Despertar Espiritual. Todos os materiais consumidos serão totalmente devolvidos.\nTodos os Fragmentos de Despertar Espiritual consumidos ou não utilizados do Corpo Desperto serão devolvidos como diferentes itens, dependendo da fonte de obtenção.\nOs que foram obtidos através do \"Horizonte de Protótipo\" serão devolvidos como \"Horizonte de Protótipo\".\nOs convertidos a partir de Corpos Despertos de Despertar Limitado serão devolvidos como \"Núcleo de Retorno da Alma\".\n\"Doll\", \"Ogier\" e \"Lotan\" retornarão \"Medalha de investigação\" *2500.\n\"Ramona\" e \"Desgastada: Ramona\" retornarão \"Fragmento: Ramona\".\nAigis, Aurita e Erica retornarão Perola de Erosão *8000.\nOs que foram obtidos de outras maneiras retornarão como Parque Prototípico.\n\n<Title:[Retorne ao ponto de partida]>\nAlém de todos os efeitos de \"Rastreamento de criação\", esta operação também irá redefinir o próprio Corpo Desperto, retornando ao estado de não desbloqueado.\nAs Rodas do Destino e Mystiks equipados pelo Corpo Desperto serão removidos, e seu avatar se tornará indisponível. Se estiver em uso, mudará para o avatar padrão.\nO estado de recebimento de recompensas por ascensão do Corpo Desperto, a Taxa de Sincronização e o estado de recebimento de recompensas de Taxa de Sincronização serão mantidos e herdados ao obter o Corpo Desperto novamente.\nO próprio Corpo Desperto será devolvido como diferentes itens, dependendo da fonte. Corpos Despertos de Despertar Limitado obtidos através de Despertar Limitado serão devolvidos como \"Núcleo de Retorno da Alma\"; os obtidos de outras maneiras serão devolvidos como \"Parque Prototípico\".\n<Title:[Descrição do item]>\n\"Caixa de Ascensão Inicial\": ao usar, pode escolher entre Fragmento Puro Branco, Instinto Temperado, Cópia de memória ou Modelo de cognição.\n\"Caixa de Ascensão Intermediária\": ao usar, pode escolher entre Documento Puro, Temperar a razão, Instância emocional ou Modelo espiritual.\n\"Caixa de Ascensão Avançada\": ao usar, pode escolher entre Capítulo Secreto Puro Branco, Temperar a mente, Cópia de consciência ou Modelo de Gnosis.\n\"Suprimento de Habilidades Básicas\": ao usar, pode escolher entre Borboleta cristalina descolorida, Lili do Mar de Caule Baixo, Pupas desidratadas ou Mineral fraturado.\n\"Fornecimento de Habilidades Intermediárias\": ao usar, pode escolher entre Borboleta Cristalina Reluzente, Crinoide de Caule Alto, Coco de verme nativo ou Fragmento de meteorito.\n\"Suprimento de Habilidades Avançadas\": ao usar, pode escolher entre Cristal do Caos, Lírio de Yuin-ta, Aglomerado de Esporos ou Estrela de Yucatán.\n\"Horizonte de Protótipo\": ao usar, pode escolher um fragmento de Corpo Desperto de um personagem SSR desbloqueado.\n\"Parque Prototípico\": ao usar, pode escolher um Corpo Desperto do \"Estudo de domínio\".\n\"Núcleo de Retorno da Alma\": ao usar, pode escolher um Corpo Desperto do \"Estudo de domínio\", eventos de personagens passados ou eventos de personagens atuais."
   },
   LanguageConfig_BacktrackCannotSkipTips_CN = {
-    Text = "Em investigação, incapaz de saltar."
+    Text = "Investigando, não é possível redirecionar."
+  },
+  LanguageConfig_BacktrackDailyFreeTimesTips_CN = {
+    Text = "Tentativas gratuitas diárias {s1}/{s2}"
+  },
+  LanguageConfig_BacktrackMoreTimesBtn_CN = {
+    Text = "Mais tentativas"
   },
   LanguageConfig_BacktrackRedirectHint_CN = {
     Text = "Ir para desbloquear"
@@ -588,7 +594,7 @@ local Text_LanguageConfig = readonly({
     Text = "Despertador especial não pode realizar \"Piscina Negra - Devolução\""
   },
   LanguageConfig_BacktrackWeapon_Rules_CN = {
-    Text = "<Title:[Rebobinar Camada]>\n·Esta operação irá redefinir todos os estados de camada da Roda do Destino, e todos os materiais consumidos serão totalmente reembolsados.\n·Camadas ativadas através do \"Mestre do Loop\" serão reembolsadas como \"Mestre do Loop\"; camadas ativadas a partir de despertas limitadas serão reembolsadas como \"Núcleo de Retorno do Destino\"; e camadas ativadas por outros meios serão reembolsadas como \"Livro de Rotação.\"\n<Title:[Reembolso da Poça Negra]>\n·Esta operação, além de todos os efeitos de \"Rebobinar Criação\", também irá redefinir a própria Roda do Destino.\n·A Roda do Destino limitada obtida a partir de despertas limitadas será reembolsada como \"Núcleo de Retorno do Destino\"; aquelas obtidas por outros meios serão reembolsadas como \"Livro de Rotação.\"\n<Title:[Descrição do Item]>\n·Os seguintes itens podem ser usados na interface de inventário.\n·\"Mestre do Loop\": Pode ser usado como material de aprimoramento para qualquer Roda do Destino SSR.\n·\"Livro de Rotação\": Quando usado, você pode escolher um entre as Rodas do Destino SSR \"Projeção de Rotação\".\n·\"Núcleo de Retorno do Destino\": Quando usado, você pode escolher um entre a \"Projeção de Rotação\", eventos anteriores da Roda do Destino, e eventos atuais da Roda do Destino."
+    Text = "<Title:[Retorno de sobreposição]>\n· Esta operação irá reiniciar todos os estados de sobreposição da roda do destino, os materiais consumidos serão retornados na totalidade.\n· As sobreposições ativadas através do \"mestre do ciclo\" retornarão ao \"núcleo de retorno\"; as sobreposições ativadas por despertars de tempo limitado retornarão ao \"núcleo de retorno do destino\"; as sobreposições ativadas por outros meios retornarão ao \"livro da rotação\".\n<Title:[Devolução da piscina negra]>\n· Esta operação, além de reiniciar todos os efeitos do \"retorno de desenvolvimento\", também reiniciará a roda do destino em si.\n· A roda do destino obtida através de despertars de tempo limitado retornará ao \"núcleo de retorno do destino\"; aquela obtida por outros meios retornará ao \"livro da rotação\".\n<Title:[Descrição dos itens]>\n· Os seguintes itens podem ser usados na interface de inventário.\n·\"mestre do ciclo\": pode ser usado como material de sobreposição para qualquer roda do destino SSR.\n·\"livro da rotação\": ao usar, você pode escolher 1 roda do destino SSR da \"fase de rotação\".\n·\"núcleo de retorno do destino\": ao usar, você pode escolher 1 roda do destino SSR da \"fase de rotação\", despertars de eventos passados e despertars de eventos atuais"
   },
   LanguageConfig_BagCapacity_CN = {
     Text = "Quantidade {s1} / {s2}"
@@ -792,7 +798,7 @@ local Text_LanguageConfig = readonly({
     Text = "Fusão de embriões"
   },
   LanguageConfig_Battle_Tips_BloodTips_CN = {
-    Text = "No início de cada turno, <CardKeyWord:Fusão de embriões> +20 (aumenta conforme a perda de vida, no máximo 40); ao atingir o limite, coloque 1 <CardKeyWord:「embrião」> na mão.\nA「Fúria Explosiva」do domínio de Carne e sangue consumirá <CardKeyWord:「embrião」> para ativar o efeito <CardKeyWord:Devorar>."
+    Text = "No início de cada turno, <CardKeyWord:Fusão de embriões> +20 (aumenta conforme a perda de vida, no máximo 40); ao atingir o limite, coloque 1 <CardKeyWord:\"embrião\"> na mão.\nA\"Fúria Explosiva\"do domínio de Carne e sangue consumirá <CardKeyWord:\"embrião\"> para ativar o efeito <CardKeyWord:Devorar>."
   },
   LanguageConfig_Battle_Tips_BoutCount_CN = {
     Text = "Total de turnos em todas as batalhas."
@@ -804,7 +810,7 @@ local Text_LanguageConfig = readonly({
     Text = "Espaço Hiperdimensional"
   },
   LanguageConfig_Battle_Tips_DimensionTips_CN = {
-    Text = "A primeira carta de comando jogada em cada turno ativará \"Singularidade Warp\" e será temporariamente copiada no <CardKeyWord:Domínio Ultra> e ativará seu efeito de Salto.\nQuando o Domínio Ultra atingir o limite, você ganha 1 Turno Ultra extra. Neste turno, não se compram cartas, mas todas as cartas do Domínio Ultra são adicionadas à mão. O Turno Ultra pode ativar todos os efeitos de Salto."
+    Text = "A primeira carta de comando jogada em cada turno ativará \"Singularidade Warp\" e será temporariamente copiada no <CardKeyWord:Domínio Ultra e ativará seu efeito de Salto.\nQuando o Domínio Ultra atingir o limite, você ganha 1 Turno Ultra extra. Neste turno, não se compram cartas, mas todas as cartas do Domínio Ultra são adicionadas à mão. O Turno Ultra pode ativar todos os efeitos de Salto.>"
   },
   LanguageConfig_Battle_Tips_EffectEnd_CN = {
     Text = "{s1} efeito terminado"
@@ -872,7 +878,7 @@ local Text_LanguageConfig = readonly({
     Text = "Selecione uma pesquisa não iniciada."
   },
   LanguageConfig_BenyuanDuoerHuodong2_CN = {
-    Text = "Escolha 3 cartas de Comando para conceder a Oração \"Conjunto\"."
+    Text = "Escolha 3 cartas de comando e atribua o selo \"conjunto\"."
   },
   LanguageConfig_BigMeal_CN = {
     Text = "Banquete luxuoso!"
@@ -975,6 +981,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_BonusRuleContent_DoresainActivity_CN = {
     Text = "1. O Guardião que possui um Corpo Desperto ou Roda do destino específico (não é necessário estar em campo) pode fazer com que o \"Banquete de Devorar Almas\" receba um aumento adicional nas recompensas de \"Ossos Podres da Mão\", com os seguintes bônus: \n· Corpo Desperto \"Doresain\": Despertar Espiritual 0/1/2/3 e acima, bônus de 20%/30%/40%/50%.\n· Roda do destino SSR \"Beijo do Repouso\": Posição sobreposta 0/1/2/3 e acima, bônus de 20%/30%/40%/50%.\n· Roda do destino SR \"Iguaria Macabra\": Posição sobreposta 0/1/2/3 e acima, bônus de 20%/30%/40%/50%.\n2. Os \"bônus de evento\" de diferentes Corpos Despertos ou Rodas do destino são calculados de forma acumulativa."
   },
+  LanguageConfig_BonusRuleContent_GenesisOgierActivity_CN = {
+    Text = "1. Guardiões do segredo que possuem Corpos Despertos ou Rodas do destino específicos (não é necessário mobilizá-los) podem receber bônus de drop adicionais de \"Medalha dos Antigos\" nas recompensas de missão de fase de \"Busca pelo Graal\". Os bônus específicos são os seguintes:\nCorpo Desperto \"Ogier: Conjurado\": Despertar Espiritual 0/1/2/3 ou superior, bônus de 20%/30%/40%/50%.\nRoda do destino SSR \"Sempre ao Sol\": Posição sobreposta 0/1/2/3 ou superior, bônus de 20%/30%/40%/50%.\nRoda do destino SR \"Sombreado pelo Passado\": Posição sobreposta 0/1/2/3 ou superior, bônus de 20%/30%/40%/50%.\n2. Os \"Bônus de Evento\" de diferentes Corpos Despertos ou Rodas do destino são calculados cumulativamente."
+  },
   LanguageConfig_BonusRuleContent_GenesisTinctActivity_CN = {
     Text = "1. Guardiões do segredo que possuem Corpos Despertos ou Rodas do destino específicos (implantação não necessária) obtêm bônus de drop adicionais para \"Suggested Translation\" nas recompensas de missão da fase \"Suggested Translation\" (incluindo Reproduzir). Os bônus específicos são os seguintes:\nCorpo Desperto \"Lotan: Cetarcon\": Despertar Espiritual 0/1/2/3 ou acima, bônus de 20%/30%/40%/50%.\nRoda do destino SSR \"Suggested Translation\": Posição sobreposta 0/1/2/3 ou acima, bônus de 20%/30%/40%/50%.\nRoda do destino SR \"Suggested Translation\": Posição sobreposta 0/1/2/3 ou acima, bônus de 20%/30%/40%/50%.\n2. Os \"Bônus de Evento\" de diferentes Corpos Despertos ou Rodas do destino são calculados de forma cumulativa."
   },
@@ -1000,7 +1009,7 @@ local Text_LanguageConfig = readonly({
     Text = "1. O Guardião que possuir um Corpo Desperto ou Roda do Destino específico (não é necessário estar em campo) pode fazer com que as recompensas da missão da fase \"Mosk e o Mar\" que incluem \"Concha Número 1\", \"Concha Número 2\" e \"Concha Número 3\" recebam um bônus de queda adicional, conforme detalhado abaixo: \n· Corpo Desperto \"Mosk\": Despertar Espiritual 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%. \n· Roda do Destino SSR \"Éden Distante\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%. \n· Roda do Destino SR \"Loucura Aprisionada\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%. \n2. Os \"bônus de evento\" de diferentes Corpos Despertos ou Rodas do Destino são calculados de forma acumulativa."
   },
   LanguageConfig_BonusRuleContent_MouchetteActivity_CN = {
-    Text = "1. Os Guardiões com Despertadores ou Rodas do Destino específicos (não é necessário que estejam em campo) podem ganhar bônus adicionais de queda para \"Casca Nebulosa\", \"Sonho Nebuloso\" e \"Essência Nebulosa\" nas recompensas da tarefa da fase \"Lapse\". Os bônus específicos são os seguintes: \n· Despertador \"Mouchette\": Iluminar 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%. \n· Roda do Destino SSR \"Rampagem do Juízo\": Ascensão 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%. \n· Roda do Destino SR \"Luz da Intelecto\": Ascensão 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%. \n2. Os \"Bônus de Evento\" de diferentes Despertadores ou Rodas do Destino são calculados de maneira aditiva."
+    Text = "1. O Guardião que possui um Corpo Desperto ou Roda do Destino específica (não é necessário estar em campo) pode fazer com que as recompensas da missão da fase \"Eu perdido\", incluindo \"Visão da Névoa\", \"Sonho da Névoa\" e \"Fonte da Névoa\", recebam um bônus adicional de queda, conforme detalhado a seguir: \n· Corpo Desperto \"Mouchette\": Despertar Espiritual 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%. \n· Roda do Destino SSR \"Carnificina até o fim do mundo\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%. \n· Roda do Destino SR \"Lanterna da razão\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%. \n2. Os \"bônus de evento\" de diferentes Corpos Despertos ou Rodas do Destino são calculados de forma acumulativa."
   },
   LanguageConfig_BonusRuleContent_MurphyActivity_CN = {
     Text = "1. O guardião que possui um Corpo Desperto ou Roda do Destino específico (não é necessário estar em equipe) pode obter um bônus adicional nas recompensas da missão da fase \"Útero Escuro\", incluindo os \"Embriões Ignorantes\", \"Embriões sem desejo\" e \"Embriões Insaciáveis\" (incluindo reprodução), com os seguintes bônus: \n· Corpo Desperto \"Murphy\": Despertar 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n· Roda do Destino SSR \"Nascimento Encoberto\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n· Roda do Destino SR \"Dormir Sob a Geleira\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n2. Os \"bônus de embrião\" de diferentes Corpos Despertos ou Rodas do Destino são calculados de forma acumulativa."
@@ -1012,7 +1021,7 @@ local Text_LanguageConfig = readonly({
     Text = "1. O Guardião do Segredo que possui um Corpo Desperto ou Roda do Destino específicos (não é necessário estar em batalha) pode fazer com que os itens \"Botões de Frio\", \"Botões de Gelo Prateado\" e \"Botões de Sol\" na recompensa da missão do nível \"Ambição da Besta\" recebam um bônus de queda adicional (incluindo reprodução), com os seguintes bônus: \n· Corpo Desperto \"Cadeia de Sangue·Helot\": Despertar 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n· Roda do Destino SSR \"Afogando-se em Carmesim\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n· Roda do Destino SR \"Até a fusão da montanha de neve\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n2. O \"bônus de botão\" de diferentes Corpos Despertos ou Rodas do Destino será calculado de forma acumulativa."
   },
   LanguageConfig_BonusRuleContent_OriginMurphyActivity_CN = {
-    Text = "1. O Guardião possui despertador específico ou roda do destino (não é necessário ser implantado) que pode fornecer bônus de queda adicionais para \"Incenso Suavizante\", \"Incenso Repelente de Pesadelos\" e \"Incenso Apanhador de Sonhos\" nas recompensas de tarefa da fase \"Criação Sete Dias\". Os bônus específicos são os seguintes:\n· Despertador \"Murphy: Nascente Falsa\": Iluminar 0/1/2/3 e acima, bônus 20%/30%/40%/50%.\n· Roda do Destino SSR \"Sono nas Trevas\": Ascensão 0/1/2/3 e acima, bônus 20%/30%/40%/50%.\n· Roda do Destino SR \"Toxina do Anel Azul\": Ascensão 0/1/2/3 e acima, bônus 20%/30%/40%/50%.\n2. O \"Bônus de Atividade\" de diferentes despertadores ou rodas do destino é calculado de forma acumulativa."
+    Text = "1. O Guardião que possui um Corpo Desperto ou Roda do Destino específico (não é necessário estar em campo) pode fazer com que a \"Aromaterapia Calmante\", o \"Aroma de Pesadelo\" e a \"Aromaterapia dos Caçadores de Sonhos\" nas recompensas da missão da Fase \"Sete dias de criação\" recebam um bônus adicional de queda, conforme detalhado abaixo: \nCorpo Desperto \"Senhora das Profundezas da Origem\": Despertar Espiritual 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%. \nRoda do Destino SSR \"Descanso na Escuridão\": Nível de empilhamento 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%. \nRoda do Destino SR \"Toxina do Anel Azul\": Nível de empilhamento 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%. \n2. Os \"bônus de evento\" de diferentes Corpos Despertos ou Rodas do Destino são calculados de forma acumulativa."
   },
   LanguageConfig_BonusRuleContent_PickmanActivity_CN = {
     Text = "1. O Guardião do Segredo que possui um Corpo Desperto ou Roda do Destino específica (não é necessário estar em campo) pode fazer com que as recompensas da missão do nível \"Rolagem de Outro Mundo\", como \"Tingimento da Realidade\", \"Tingimento do Sonho\" e \"Tingimento da Loucura\", obtenham um bônus adicional de queda, conforme detalhado abaixo: \n· Corpo Desperto \"Pickman\": Despertar 0/1/2/3 e acima, bônus de 20%/30%/40%/50%. \n· Roda do Destino SSR \"Paradoxo do Realismo\": Posição sobreposta 0/1/2/3 e acima, bônus de 20%/30%/40%/50%. \n· Roda do Destino SR \"Pincel Desejado\": Posição sobreposta 0/1/2/3 e acima, bônus de 20%/30%/40%/50%. \n2. Os \"bônus de evento\" de diferentes Corpos Despertos ou Rodas do Destino são calculados de forma acumulativa."
@@ -1039,7 +1048,7 @@ local Text_LanguageConfig = readonly({
     Text = "1. O Guardião do Segredo que possui um Corpo Desperto ou Roda do Destino específico (não é necessário estar em campo) pode fazer com que a \"Perdido nas Profundezas\" receba um bônus adicional na recompensa da missão \"Bandeira de Sinal\" (incluindo Reproduzir), com os seguintes bônus: \n· Corpo Desperto \"Corposant\": Despertar Espiritual 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n· Roda do Destino SSR \"Navegador Flamenjante\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n· Roda do Destino SR \"Navegador no Mar\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n2. Os \"bônus de evento\" de diferentes Corpos Despertos ou Rodas do Destino são contabilizados de forma acumulativa."
   },
   LanguageConfig_BonusRuleContent_Summer2Activity_CN = {
-    Text = "1. O Guardião desbloqueia \"Arquivos Premium\" nas \"Crônicas de Feriado\", ganhando um adicional de 100% de queda de \"Conchas Especiais do Litoral\" (incluindo reencenação) nas recompensas da tarefa do nível \"Novos Assuntos Sob o Sol\".\n2. Notavelmente, as recompensas do desafio pela primeira conclusão da dificuldade da Loucura não serão afetadas pelos \"bônus de atividade.\""
+    Text = "1. Desbloqueie o \"Arquivo Avançado\" no \"Diário de Férias\" para obter um adicional de 100% na queda de \"Conchas de produtos locais da praia\" nas recompensas das missões da fase \"Novas Descobertas ao Sol\" (incluindo Recriar).\n2. Especialmente, a recompensa do desafio de primeira conclusão na dificuldade de loucura não será afetada pelo \"bônus do evento\"."
   },
   LanguageConfig_BonusRuleContent_TaisuiActivity_CN = {
     Text = "1. Guardiões que possuem determinados Corpos Despertos ou Rodas do destino (não é necessário implantá-los) podem obter bônus de drops adicionais para \"Texto de Espaço Reservado\" nas recompensas de missão de Fase de \"Texto de Espaço Reservado\". Os bônus específicos são os seguintes:\n·Corpo Desperto \"Taisui\": Despertar Espiritual 0/1/2/3 ou acima, bônus de 20%/30%/40%/50%.\n·Roda do destino SSR \"Texto de Espaço Reservado\": Nível de empilhamento 0/1/2/3 ou acima, bônus de 20%/30%/40%/50%.\n·Roda do destino SR \"Texto de Espaço Reservado\": Nível de empilhamento 0/1/2/3 ou acima, bônus de 20%/30%/40%/50%.\n2. O \"Bônus de Evento\" de diferentes Corpos Despertos ou Rodas do destino é calculado de forma cumulativa."
@@ -1053,11 +1062,17 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_BonusRuleContent_TuluActivity_CN = {
     Text = "1. O Guardião que possui um Corpo Desperto ou uma Roda do Destino específica (não é necessário estar em campo) pode fazer com que os itens \"Pensamentos cansados\", \"Pensamentos melancólicos\" e \"Pensamentos alegres\" nas recompensas da missão do nível \"Olhar do Mar Profundo\" recebam um bônus de queda adicional (incluindo reprodução), com os seguintes bônus: \n· Corpo Desperto \"Tulu\": Despertar Espiritual 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n· Roda do Destino SSR \"Hino do Soberano\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n· Roda do Destino SR \"Trono de Pedra Azul\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n2. O \"bônus de pensamentos\" de diferentes Corpos Despertos ou Rodas do Destino é calculado de forma acumulativa."
   },
+  LanguageConfig_BonusRuleContent_TuluGodkingActivity_CN = {
+    Text = "1, Os Guardiões do segredo que possuírem determinados Corpos Despertos ou Rodas do destino (não é necessário colocá-los em campo) podem conceder um bônus adicional de drop a \"texto temporário\" entre as recompensas das missões da Fase \"texto temporário\", conforme abaixo:\n·Corpo Desperto \"Tulu: Soberano\": Despertar Espiritual 0/1/2/3 ou mais: bônus de 20%/30%/40%/50%.\n·Roda do destino SSR \"texto temporário\": Posição sobreposta 0/1/2/3 ou mais: bônus de 20%/30%/40%/50%.\n·Roda do destino SR \"texto temporário\": Posição sobreposta 0/1/2/3 ou mais: bônus de 20%/30%/40%/50%.\n2, Os \"bônus de evento\" de diferentes Corpos Despertos ou Rodas do destino são cumulativos."
+  },
+  LanguageConfig_BonusRuleContent_VivianActivity_CN = {
+    Text = "1、Guardião do segredo que possua um Corpo Desperto específico ou uma Roda do destino específica (não é necessário que estejam em campo) pode fazer com que as \"Ficha do Sapo Terrível\", \"Ficha do Sapo Pálido\" e \"Ficha da Bela Sapa\" recebidas como recompensa da fase \"Noite de Mistério e Assassinato\" ganhem bônus de drop adicionais, com os bônus específicos a seguir:\n·Corpo Desperto \"Vivian\": Despertar Espiritual 0/1/2/3 ou superior, bônus de 20%/30%/40%/50%.\n·Roda do destino SSR \"O Enigma da Vidente\": Posição sobreposta 0/1/2/3 ou superior, bônus de 20%/30%/40%/50%.\n·Roda do destino SR \"Ela e o Buraco na Árvore Dela\": Posição sobreposta 0/1/2/3 ou superior, bônus de 20%/30%/40%/50%.\n2、Os \"bônus de atividade\" de diferentes Corpos Despertos ou Rodas do destino são acumulados."
+  },
   LanguageConfig_BonusRuleContent_WandaActivity_CN = {
     Text = "1. O Guardião que possui um Corpo Desperto ou Roda do Destino específico (não é necessário estar em combate) pode fazer com que as recompensas das missões da fase \"Festa Ardente\", como \"Tíbias Primitivas\", \"Amonites de Folha Redonda\" e \"Ruínas Espirais\", recebam um bônus adicional de queda (incluindo reprodução), com os seguintes bônus: \n· Corpo Desperto \"Wanda\": Despertar Espiritual 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n· Roda do Destino SSR \"Decreto da Rainha\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n· Roda do Destino SR \"O olhar de Isarau\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50% \n2. Os \"Bônus de Curiosidade\" de diferentes Corpos Despertos ou Rodas do Destino são somados."
   },
   LanguageConfig_BonusRuleContent_XuActivity_CN = {
-    Text = "1. Os Guardiões com Despertadores ou Rodas do Destino específicos (não é necessário que estejam em combate) podem ganhar bônus de queda extras para \"Doce de Xarope de Pêra\" nas recompensas da missão \"Matriarca Obsidiana\", com bônus específicos conforme segue: \n· Despertador \"Xu\": Iluminar 0/1/2/3 e acima, bônus de 20%/30%/40%/50%. \n· Roda do Destino SSR \"Lamentações Vãs\": Ascensão 0/1/2/3 e acima, bônus de 20%/30%/40%/50%. \n· Roda do Destino SR \"Atrativo da Magnólia\": Ascensão 0/1/2/3 e acima, bônus de 20%/30%/40%/50%. \n2. Os \"bônus de evento\" de diferentes Despertadores ou Rodas do Destino são calculados de forma cumulativa."
+    Text = "1. O Guardião que possui um Corpo Desperto ou Roda do Destino específico (não é necessário estar em batalha) pode fazer com que o \"Doce de Pêra\" nas recompensas da missão da fase \"Senhora Misteriosa Sem Forma\" receba um bônus extra de queda, com os seguintes bônus: \n· Corpo Desperto \"Xu\": Despertar 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%.\n· Roda do Destino SSR \"Franzir a testa em vão\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%.\n· Roda do Destino SR \"Isca de Magnolia\": Posição sobreposta 0/1/2/3 ou mais, bônus de 20%/30%/40%/50%.\n2. Os \"bônus de evento\" de diferentes Corpos Despertos ou Rodas do Destino são calculados de forma acumulativa."
   },
   LanguageConfig_BonusRuleTitle_Activity_CN = {
     Text = "Descrição do bônus"
@@ -1309,6 +1324,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_Card_Select_Discard_Tips2_CN = {
     Text = "Escolha 2 cartas para descartar"
   },
+  LanguageConfig_Card_Select_Exhaust_CN = {
+    Text = "Escolha uma carta para colocar no Caldeirão como ingrediente."
+  },
   LanguageConfig_Card_Select_Get_Tips1_CN = {
     Text = "Escolha 1 carta para adicionar à mão"
   },
@@ -1338,6 +1356,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Card_Select_Get_Tips3_CN = {
     Text = "Escolha 3 cartas para adicionar à mão"
+  },
+  LanguageConfig_Card_Select_Get_TipsMingWen_CN = {
+    Text = "Escolha 1 \"Glifo\" para adicionar à sua mão, conceda-lhe \"Preservar\" e defina seu custo como 0."
   },
   LanguageConfig_Card_Select_Get_Tips_Caroboo_CN = {
     Text = "Tente adivinhar, hm?"
@@ -1385,19 +1406,22 @@ local Text_LanguageConfig = readonly({
     Text = "Escolha 1 carta para adicionar à sua mão, enquanto as outras cartas vão para a pilha de descarte"
   },
   LanguageConfig_Card_Select_Get_Tipslaxiang_CN = {
-    Text = "Escolha 1 carta da mão e faça seu consumo de potência de cálculo se tornar 0,"
+    Text = "Escolha 1 carta da mão e faça seu Consumo de potência de cálculo se tornar 0."
   },
   LanguageConfig_Card_Select_Get_Tipslengcai_CN = {
     Text = "Escolha 1 relíquia impressionante"
   },
+  LanguageConfig_Card_Select_Get_Tipslianyao_CN = {
+    Text = "Selecione 1 tipo de ingrediente e coloque no \"Caldeirão de Poções\"."
+  },
   LanguageConfig_Card_Select_Get_Tipspikeman1_CN = {
-    Text = "Escolha 1 cartão para adicionar à sua mão e conceda-lhe \"Exausto\" e \"Retensão\"."
+    Text = "Escolha 1 carta para adicionar à sua mão e conceda a ela \"consumo\" e \"retenção\"."
   },
   LanguageConfig_Card_Select_Get_Tipspikeman2_CN = {
     Text = "Escolha e obtenha 1 Criação pintada por Pickman, que será removida no início da próxima rodada."
   },
   LanguageConfig_Card_Select_Get_Tipstiaojiu1_CN = {
-    Text = "Escolha 1 tempero, e ele será adicionado permanentemente ao \"Especial da Noite do Espírito\" nesta batalha."
+    Text = "Escolha 1 tempero e o coloque permanentemente em \"Receita Especial da Noite dos Espíritos\" nesta batalha."
   },
   LanguageConfig_Card_Select_Get_Tipsxiaomao_CN = {
     Text = "Escolha 1 Despertado e coloque seu cartão de apoio na sua mão."
@@ -1409,13 +1433,16 @@ local Text_LanguageConfig = readonly({
     Text = "Escolha 1 efeito de Recordação e libere."
   },
   LanguageConfig_Card_Select_Get_Unit4BossBuff_CN = {
-    Text = "Escolha ganhar 1 \"Bênção da Imagem Sagrada\""
+    Text = "Escolha 1 Bênção"
   },
   LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN = {
-    Text = "Escolha 1 \"Bênção da Imagem Sagrada\" e transforme-a em \"maldição\""
+    Text = "Escolha 1 Bênção e transforme-a em uma maldição"
+  },
+  LanguageConfig_Card_Select_Get_Unit7Resonance_CN = {
+    Text = "Consuma Gravação para selecionar e reunir uma facção."
   },
   LanguageConfig_Card_Select_Get_tawil_CN = {
-    Text = "Escolha 3 cartas de comando para esgotar"
+    Text = "Escolha 3 cartas de comando para descartar"
   },
   LanguageConfig_Card_Select_Puppet_Tips_CN = {
     Text = "Escolha 1 carta e a force a ser disparada."
@@ -1457,7 +1484,7 @@ local Text_LanguageConfig = readonly({
     Text = "Escolha 1 \"Memória\" e ative seu efeito"
   },
   LanguageConfig_Card_Select_Tips1_xu_CN = {
-    Text = "Escolha \"Prometer\" ou \"Encantar\"."
+    Text = "Escolha entre \"Promessa\" ou \"Roubo de Alma\"."
   },
   LanguageConfig_Card_Select_Tips_2ndAnniversaryBOSS_CN = {
     Text = "Escolha até 3 cartas para conceder \"Réplica\""
@@ -1670,13 +1697,13 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Coleção de CG de Cena"
   },
   LanguageConfig_CollectionHall_Progress_StoryLineCG_CN = {
-    Text = "Coleção de CG da História"
+    Text = "Coleção de CG do enredo"
   },
   LanguageConfig_CollectionHall_Progress_Trinket_CN = {
-    Text = "Coleção de Pactos"
+    Text = "Coleção de Mystik"
   },
   LanguageConfig_CollectionHall_Progress_Weapon_CN = {
-    Text = "Coleção da Roda do Destino"
+    Text = "Coleta de Roda do destino"
   },
   LanguageConfig_CollectionHall_Progress_WorldView_CN = {
     Text = "Coleta do Mundo Aluvião"
@@ -1686,7 +1713,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Desbloquear"
   },
   LanguageConfig_CollectionUnlockItem_CN = {
-    Text = "Desbloquear esta animação de fundo requer <Blue:\"{s1}\"×{s2}>.\nApós o desbloqueio, pode ser definido como fundo do dormitório."
+    Text = "Para desbloquear esta animação de fundo, é necessário <Blue:\"{s1}\"*{s2}>.\nApós o desbloqueio, você poderá defini-la como fundo do dormitório."
   },
   LanguageConfig_Collection_Reward_Desc_CN = {
     Text = "Quantidade acumulada coletada atingida"
@@ -1722,7 +1749,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
   LanguageConfig_CommonReceive_CN = {Text = "Receber"},
   LanguageConfig_CommonTabAll_CN = {Text = "Tudo"},
   LanguageConfig_CommonTipsOwnedText_CN = {
-    Text = "Possui: {s1}"
+    Text = "Já Possui: {s1}"
   },
   LanguageConfig_Common_Button_Confirm_CN = {Text = "Confirmar"},
   LanguageConfig_CommonlyAssistCount_CN = {
@@ -1735,7 +1762,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Junte-se às nossas comunidades oficiais abaixo!"
   },
   LanguageConfig_CompilingShaders_CN = {
-    Text = "Compilando Shader"
+    Text = "Compilando o shader"
   },
   LanguageConfig_ComposeButtonText_CN = {Text = "Síntese"},
   LanguageConfig_ComposeTimes_CN = {
@@ -1751,10 +1778,10 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Substituição de configuração"
   },
   LanguageConfig_ConductPasswordBattle1_CN = {
-    Text = "Combatendo a senha - modo pré-grupo..."
+    Text = "Batalha de Valor de Fase: Pré-formação"
   },
   LanguageConfig_ConductPasswordBattle2_CN = {
-    Text = "Combatendo a senha - modo de seleção de rodada..."
+    Text = "Batalha de Valor de Fase: Modo de seleção da roda"
   },
   LanguageConfig_ConfessionEventRulesDesc_CN = {
     Text = "<Title:Instruções de regras>\n1. Após completar Trama 7-3: Normal, o \"Frenesi de Reprodução\" será desbloqueado!\n2. Influenciados por forças misteriosas, os Corpos Despertos entraram em estado de \"Frenesi de Reprodução\"... Cuidado, Guardiões do segredo!\n3. Quando a Taxa de Sincronização do Corpo Desperto atingir o Nível 10, é possível desbloquear o \"Evento de Frenesi de Reprodução\" desse Corpo Desperto, consumindo \"Ponto de partida real\"*3 para desbloquear. Após a conclusão, você poderá obter \"Núcleo Imaculado\"*1!"
@@ -1795,7 +1822,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Copiar formação"
   },
   LanguageConfig_CopyPassword_CN = {
-    Text = "Copie <color=#5EF2FF>valor da fase</color>"
+    Text = "Copiar <color=#5EF2FF>Valor de Fase</color>"
   },
   LanguageConfig_CopyRecording_CN = {
     Text = "Copiar gravação"
@@ -1838,7 +1865,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Domínio recomendado:"
   },
   LanguageConfig_CosmeticsRandChestRateText_CN = {
-    Text = "<Title: Explicação de Probabilidades>\n1. Após cada uso, há:\n  – 10% de chance: \"Vale do Formless One\" (avatar e expressão de combate exclusivos)\n  – 90% de chance: Avatares/expressões limitados das edições anteriores dos Tema principal e da temporada de Duelo de Fases\n\n2. Todos os itens exclusivos compartilham 10% de probabilidade. Consulte a lista de \"Avatares e Expressões de Combate Exclusivos\" abaixo.\n\n3. Cronograma de disponibilidade:\n  – Itens de Tema principal: Adicionados à lista de quedas ～1 ano após o término do Registro de temas\n  – Itens de temporada de Duelo de Fases: Adicionados imediatamente após o término da temporada\n\n4. Itens limitados de edições anteriores compartilham 90% de probabilidade:\n  – Inclui \"Convite do Incorpóreo\"\n  – Quando não há outros itens limitados de edições anteriores, o \"Convite do Incorpóreo\" ocupa os 90% integralmente\n\n5. Conversão de duplicatas:\n  – Itens já obtidos → 1 \"Convite do Incorpóreo\"\n  – Coletando Convites suficientes, você poderá escolher qualquer item não obtido do \"Voucher do Intangível\"\n\n<Title: Lista de Avatares e Expressões de Combate Exclusivos>\n1. Avatares Exclusivos:\n  – Por nome da Chave de Prata: [Alva, Goliath, Uvhash, Casiah, Czort, Dexter, Sylvia, William]\n\n2. Expressões de Combate Exclusivas:\n  – Misaq Louco: [Yū Hashi: Quero, Marrom: Não sei, Shiro: Mata! Mata! Mata]\n  – Misaq Fácil: [Sylvia: Tomar chá, Czort: Noite Adentro, Ogier: Saudação, Lotan: Irmãos, Ramona: Facepalm, Dor: Bateria baixa]\n  – Comunicação de fase: Guardião–Eu?\n  – Sabedoria Missaga: [Goliath: Forte, Reia: Lágrimas, Nodira: Eh?, Jenkin: Pensando, Agrippa: Observar em segredo, Caecus: Rancoroso]\n  – Mini Misaq: Jenkin: Lamber a língua"
+    Text = "<Title:Explicação de Probabilidades>\n1. Após cada uso, há:\n  – 10% de chance: \"Vale do Formless One\" (avatar e expressão de combate exclusivos)\n  – 90% de chance: Avatares/expressões limitados das edições anteriores dos Tema principal e da temporada de Duelo de Fases\n\n2. Todos os itens exclusivos compartilham 10% de probabilidade. Consulte a lista de \"Avatares e Expressões de Combate Exclusivos\" abaixo.\n\n3. Cronograma de disponibilidade:\n  – Itens de Tema principal: Adicionados à lista de quedas ～1 ano após o término do Registro de temas\n  – Itens de temporada de Duelo de Fases: Adicionados imediatamente após o término da temporada\n\n4. Itens limitados de edições anteriores compartilham 90% de probabilidade:\n  – Inclui \"Convite do Incorpóreo\"\n  – Quando não há outros itens limitados de edições anteriores, o \"Convite do Incorpóreo\" ocupa os 90% integralmente\n\n5. Conversão de duplicatas:\n  – Itens já obtidos → 1 \"Convite do Incorpóreo\"\n  – Coletando Convites suficientes, você poderá escolher qualquer item não obtido do \"Voucher do Intangível\"\n\n<Title:Lista de Avatares e Expressões de Combate Exclusivos>\n1. Avatares Exclusivos:\n  – Por nome da Chave de Prata: [Alva, Goliath, Uvhash, Casiah, Czort, Dexter, Sylvia, William]\n\n2. Expressões de Combate Exclusivas:\n  – Misaq Louco: [Yū Hashi: Quero, Marrom: Não sei, Shiro: Mata! Mata! Mata]\n  – Misaq Fácil: [Sylvia: Tomar chá, Czort: Noite Adentro, Ogier: Saudação, Lotan: Irmãos, Ramona: Facepalm, Dor: Bateria baixa]\n  – Comunicação de fase: Guardião–Eu?\n  – Sabedoria Missaga: [Goliath: Forte, Reia: Lágrimas, Nodira: Eh?, Jenkin: Pensando, Agrippa: Observar em segredo, Caecus: Rancoroso]\n  – Mini Misaq: Jenkin: Lamber a língua"
   },
   LanguageConfig_CosmeticsRandChestRateTitle_CN = {
     Text = "Explicação de probabilidade"
@@ -1864,6 +1891,11 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
   LanguageConfig_CurrencyNotEnoughTitle_CN = {
     Text = "Suprimento de primordial de prata insuficiente"
   },
+  LanguageConfig_CurrencyUnitB_CN = {Text = "bi"},
+  LanguageConfig_CurrencyUnitK_CN = {Text = "mil"},
+  LanguageConfig_CurrencyUnitM_CN = {Text = "mi"},
+  LanguageConfig_CurrencyUnitWan_CN = {Text = "10 mil"},
+  LanguageConfig_CurrencyUnitYi_CN = {Text = "100 mi"},
   LanguageConfig_CurrentLevelFavorability_1_CN = {
     Text = "（Atual: {s1}）"
   },
@@ -1892,7 +1924,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "{s1}/{s2} cartas"
   },
   LanguageConfig_DFDESideDia10_CN = {
-    Text = "Como você escolheria um \"pequeno presente\"?"
+    Text = "Um \"pequeno presente\", como você escolheria?"
   },
   LanguageConfig_DFDESideDia11_CN = {
     Text = "Recusar o presente de uma dama traz má sorte"
@@ -2000,10 +2032,10 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "({s1}) \"{s2}\": {s3}"
   },
   LanguageConfig_DailyChallengeInstructionsV2_CN = {
-    Text = "<Title:[Mergulho Fantasmal]>\nAs Criações iniciais e as Criações de Fase são atualizadas toda Segunda-feira às 9:00 (GMT+8).\nCada desafio entra aleatoriamente em um cenário único.\n<Title:[Experiência de Mergulho Profundo]>\nQuando o \"Nível do Guardião\" está alinhado com o nível recomendado da Fase, completar o desafio cumpre as Conquistas de Mergulho Profundo e concede \"Experiência de Mergulho Profundo\".\n\"Jornada Desafiadora\": Ganhe Experiência base de Mergulho Profundo quando o \"Nível Recomendado\" da dificuldade do desafio exceder o \"Nível do Guardião\" - 40.\n\"Jornada da Transcendência\": Ganhe Experiência base adicional de Mergulho Profundo quando o \"Nível Recomendado\" da dificuldade do desafio exceder o \"Nível do Guardião\" - 20.\n<Title:[Nível de Mergulho Profundo]>\nAo acumular Experiência de Mergulho Profundo suficiente, o Nível de Mergulho Profundo aumenta. Cada aumento de nível concede recompensas abundantes.\n<Title:[Atualização de Temporada]>\nA temporada normalmente é reiniciada a cada 28 dias.\nAs pontuações da Operação de investigação são calculadas ao término. Cada temporada registra a maior pontuação de investigação para o ranking. Tentativas repetidas podem melhorar as pontuações. Pontuações idênticas resultam em empate no ranking.\nAo fim da temporada, os rankings são finalizados e as recompensas entregues por correio. Acesse as recompensas do ranking em \"Placar\" — \"Recompensas\".\nCada temporada apresenta Missões Sazonais. Completá-las concede recompensas abundantes. As missões são reiniciadas ao fim da temporada.\n<Title: [Reforço Sazonal de Corpo Desperto]>\nCada temporada, dois Corpos Despertos aleatórios por Domínio entram em frenesi durante o Mergulho Fantasmal, aumentando Constituição, ATQ e Defesa em 50%.\n<Title: [Pontuação da Operação de investigação]>\nAs pontuações da Operação de investigação combinam a pontuação base de dificuldade da Fase com os itens de pontuação concluídos. Dificuldades maiores geram pontuações base mais altas.\nItens de pontuação:\n1. \"ampulheta de tempo\": A contagem inicial de rodadas é 50, com 20 pontos adicionais para cada rodada restante.\n2. \"Invocação do Abismo\": Quando 1 / 2 / 3 / 4 Corpos Despertos reforçados são implantados, ganhe 250 / 500 / 750 / 1000 pontos.\n3. \"Resgate Oportuno\": Cada vez que 1 Corpo de Gnosis de Emergência é usado, a pontuação da investigação -20%, com múltiplos acionamentos multiplicando a redução.\n4. \"Pioneiro Fantasmal\": Ganhe 500 pontos na primeira vez que Disparar em cada dia."
+    Text = "<Title:[Mergulho Fantasmal]>\nAs Criações iniciais e as Criações de Fase são atualizadas toda segunda-feira às 9:00 (GMT+8).\nCada desafio entra aleatoriamente em um cenário único.\n<Title:[EXP de Mergulho Profundo]>\nQuando o \"Nível do Guardião do segredo\" se alinha ao nível recomendado da Fase, concluir o desafio cumpre as Conquistas de Mergulho Profundo e concede \"EXP de Mergulho Profundo\".\n\"Jornada Desafiadora\": ganhe EXP de Mergulho Profundo básico quando o \"Nível Recomendado\" da dificuldade do desafio exceder \"Nível do Guardião do segredo\" - 40.\n\"Jornada da Transcendência\": obtenha EXP de Mergulho Profundo básico adicional quando o \"Nível Recomendado\" da dificuldade do desafio exceder \"Nível do Guardião do segredo\" - 20.\n<Title:[Nível de Mergulho Profundo]>\nAo alcançar EXP de Mergulho Profundo suficiente, o Nível de Mergulho Profundo aumenta. Cada aumento de nível concede recompensas abundantes.\n<Title:[Atualização de Temporada]>\nA temporada normalmente é redefinida a cada 28 dias.\nAs pontuações da Operação de investigação são calculadas após a conclusão. Cada temporada registra a pontuação mais alta de Operação de investigação para as classificações. Tentativas repetidas podem melhorar as pontuações. Pontuações idênticas resultam em empates na classificação.\nNo fim da temporada, as classificações são finalizadas e as recompensas entregues pelo correio. Acesse as recompensas de classificação em \"Classificação\" — \"Recompensas\".\nCada temporada apresenta Missões da Temporada. Concluí-las concede recompensas abundantes. As missões são redefinidas no fim da temporada.\n<Title:[Reforço Sazonal de Corpo Desperto]>\nA cada temporada, dois Corpos Despertos aleatórios por Domínio entram em frenesi durante o Mergulho Fantasmal, aumentando a Constituição, Força de ataque e Defesa em 50%.\n<Title:[Pontuação da Operação de investigação]>\nAs pontuações da Operação de investigação combinam a pontuação de dificuldade base da Fase com os itens de pontuação concluídos. Dificuldades mais altas rendem pontuações base maiores.\nItens de pontuação:\n1. \"Ampulheta de tempo\": a contagem inicial de rodadas é 50, com 20 pontos adicionais para cada rodada restante.\n2. \"Invocação do Abismo\": quando 1 / 2 / 3 / 4 Corpos Despertos com Reforço forem mobilizados, ganhe 250 / 500 / 750 / 1000 pontos.\n3. \"Resgate na Ilusão\": cada vez que 1 Corpo de Gnosis de Emergência é usado, a pontuação da Operação de investigação é reduzida em 20%, com múltiplos acionamentos multiplicando a redução.\n4. \"Pioneiro Fantasmal\": ganhe 500 pontos ao Disparar pela primeira vez a cada dia."
   },
   LanguageConfig_DailyChallengeInstructions_CN = {
-    Text = "<Title:Mergulho Fantasmal>\nAs criações iniciais e as criações de nível mudam toda Segunda-feira às 9:00 (GMT+8).\nCada desafio entra aleatoriamente em um cenário de desafio diferente.\n\n<Title:Experiência de Mergulho>\nOs Guardiões ganham \"Experiência de Mergulho\" ao concluir conquistas de Mergulho quando seu \"Nível de Guardião\" está próximo do nível recomendado do estágio.\n : \"Jornada de Desafio\": Obtém Experiência de Mergulho básica quando o nível recomendado é maior que [Nível de Guardião - 40].\n : \"Jornada de Transcendência\": Obtém uma porção adicional de Experiência de Mergulho básica quando o nível recomendado é maior que [Nível de Guardião - 20].\n\n<Title:Nível de Mergulho>\nConforme a Experiência de Mergulho atinge certos marcos, seu Nível de Mergulho aumenta, concedendo recompensas abundantes a cada nível.\n\n<Title:Redefinição de Temporada>\nEm circunstâncias normais, as temporadas são redefinidas a cada 28 dias.\nAs Operações de investigação concedem uma pontuação. A maior pontuação de cada temporada é registrada para o ranking da temporada. Você pode repetir as investigações para melhorar sua pontuação. Pontuações empatadas resultam na mesma classificação.\nOs rankings de temporada são encerrados ao final de cada temporada, e as recompensas de ranking são enviadas por correio. Veja as recompensas em \"Placar\" - \"Recompensas de Ranking\".\nCada temporada apresenta missões sazonais. Complete-as para ganhar recompensas abundantes. As missões sazonais são redefinidas ao final da temporada.\n\n<Title:Corpos Despertos Reforçados da Temporada>\nA cada temporada, dois Corpos Despertos aleatórios de cada Domínio tornam-se \"Maníacos\" no Mergulho Fantasmal, aumentando sua Constituição, Força de ataque e Defesa em 50%.\n\n<Title:Pontuação de Investigação>\nAs pontuações são calculadas com base na pontuação de dificuldade base do estágio e nos itens de pontuação concluídos. Dificuldades maiores oferecem pontuações base mais altas.\nItens de pontuação:\n1. \"Ampulheta de tempo\": Começa em 50 turnos; ganhe 20 pontos para cada turno restante.\n2. \"Chamado do Abismo Espiral\": Ganhe 250 / 500 / 750 / 1000 pontos ao implantar 1/2/3/4 Corpos Despertos Reforçados.\n3. \"Resgate Fantasmal\": Cada uso do Corpo de Gnosis de Emergência reduz a pontuação de investigação em 20% (multiplicativo).\n4. \"Pioneiro do Sonho\": Ganhe 500 pontos no primeiro Disparo do dia."
+    Text = "<Title:Mergulho Fantasmal>\nAs Criações iniciais e as Criações de Fase mudam toda segunda-feira às 9:00 (GMT+8).\nCada desafio entra aleatoriamente em um cenário de desafio diferente.\n\n<Title:EXP de Mergulho>\nOs Guardiões do segredo ganham \"EXP de Mergulho\" ao concluir conquistas de Mergulho quando o seu \"Nível do Guardião do segredo\" estiver próximo do nível recomendado da fase.\n\"Jornada Desafiadora\": obtenha EXP de Mergulho básico quando o nível recomendado for superior a [Nível do Guardião do segredo - 40].\n\"Jornada da Transcendência\": obtenha uma porção adicional de EXP de Mergulho básico quando o nível recomendado for superior a [Nível do Guardião do segredo - 20].\n\n<Title:Nível de Mergulho>\nConforme o EXP de Mergulho atinge certos marcos, o seu Nível de Mergulho aumenta, concedendo recompensas abundantes a cada nível.\n\n<Title:Redefinição da Temporada>\nEm circunstâncias normais, as temporadas são redefinidas a cada 28 dias.\nAs Operações de investigação concedem uma pontuação. A pontuação mais alta de cada temporada é registrada para a classificação da temporada. Você pode repetir investigações para melhorar sua pontuação. Pontuações idênticas resultam na mesma classificação.\nAs classificações da temporada são liquidadas no final de cada temporada, e as recompensas de classificação são enviadas pelo correio. Veja as recompensas em \"Classificação\" - \"Recompensas de classificação\".\nCada temporada conta com missões sazonais. Conclua-as para ganhar recompensas abundantes. As missões sazonais são redefinidas no final da temporada.\n\n<Title:Corpos Despertos com Reforço Sazonal>\nA cada temporada, dois Corpos Despertos aleatórios de cada Domínio tornam-se \"Maníacos\" no Mergulho Fantasmal, aumentando sua Constituição, Força de ataque e Defesa em 50%.\n\n<Title:Pontuação da Operação de investigação>\nAs pontuações são calculadas com base na pontuação de dificuldade base da fase e nos itens de pontuação concluídos. Dificuldades mais altas oferecem pontuações base mais altas.\nItens de pontuação:\n1. \"Ampulheta de tempo\": começa em 50 turnos; ganhe 20 pontos para cada turno restante.\n2. \"Chamado do Abismo\": ganhe 250 / 500 pontos ao mobilizar 1/2 Corpos Despertos com Reforço.\n3. \"Resgate Fantasmal\": cada uso do Corpo de Gnosis de Emergência reduz a pontuação da Operação de investigação em 20% (multiplicativo).\n4. \"Pioneiro dos Sonhos\": ganhe 500 pontos ao Disparar pela primeira vez no dia."
   },
   LanguageConfig_DailyChallengeLevel_CN = {
     Text = "{s1} nível"
@@ -2034,7 +2066,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Ultra Mar Profundo"
   },
   LanguageConfig_DailyChallengeRankingRuleDesc_CN = {
-    Text = "1. O intervalo de classificação para os títulos de investigação mudará dinamicamente com base no número total de participantes. As proporções são as seguintes:\n· Fantasma Lenda: Top 0,2%\n· Fantasma Governante: 0,2%~1%\n· Mestre em Mergulho Profundo: 1%~5%\n· Erudito em Mergulho Profundo: 5%~15%\n· Aprediz dos Sonhos: 15%~35%\n· Novato em Submersão: 35%~75%\n· Paciente de Insônia: Após 75%\n2. Em caso de empate com outros Guardiões, as classificações serão ordenadas com base no tempo de conclusão do desafio, mas as recompensas de classificação serão com base na classificação mais alta para essa pontuação."
+    Text = "1. A faixa de classificação dos títulos de Mergulho Fantasmal se ajusta dinamicamente com base no número total de participantes:\nLenda do Sonho Fantasmal: Top 0.2%\nMestre dos sonhos: 0.2% a 1%\nMestre da Imersão Profunda: 1% a 5%\nEstudioso da Imersão Profunda: 5% a 15%\nAprendiz de sonhos: 15% a 35%\nNovato em mergulho: 35% a 75%\nPaciente insone: Abaixo de 75%.\nEm caso de empate de pontuação entre Guardiões, a classificação será determinada pelo tempo de desafio, mas a recompensa concedida será baseada na classificação mais alta alcançada com essa pontuação."
   },
   LanguageConfig_DailyChallengeRankingRuleTitle_CN = {
     Text = "Regras de Ranking"
@@ -2064,7 +2096,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Dificuldade do desafio alcançada"
   },
   LanguageConfig_DailyChallengeRightWeeklyTitle_CN = {
-    Text = "Registros de Mergulho Profundo Esta Semana"
+    Text = "Registro da Submersão Profunda Esta Semana"
   },
   LanguageConfig_DailyChallengeRules_CN = {
     Text = "Regras da Submersão"
@@ -2079,7 +2111,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Faltam {s1}<Star> para a próxima recompensa"
   },
   LanguageConfig_DailyChallengeTips_CN = {
-    Text = "Interlúdio: todos os níveis de despertadores e habilidades são ajustados para nível 1, a força das relíquias é equivalente à força quando o nível de investigação do guardião é 1"
+    Text = "Treinamento do Interlúdio: os níveis e níveis de habilidade de todos os Corpos Despertos são definidos como 1. A força das Criações corresponde ao Nível do Guardião do segredo no nível 1."
   },
   LanguageConfig_DailyChallengeTodayRelicGetConfirmButton_CN = {Text = "Confirmar"},
   LanguageConfig_DailyChallengeTodayRelicGetTitle_CN = {
@@ -2102,10 +2134,10 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "(Atual:{s1})"
   },
   LanguageConfig_DailyChallengexSettlementBasicScoreTips_CN = {
-    Text = "Pontuação básica baseada na dificuldade do nível desafiado obtido"
+    Text = "Pontuação Base obtida pela Dificuldade da Fase"
   },
   LanguageConfig_DailyChallengexSettlementBasicScoreTitle_CN = {
-    Text = "Pontuação base"
+    Text = "Pontuação Base"
   },
   LanguageConfig_DailyCopyChallengeBtnText_CN = {Text = "Desafio"},
   LanguageConfig_DailyCopyRules_CN = {
@@ -2155,7 +2187,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Estatísticas de dados"
   },
   LanguageConfig_DataTransmissionTips_CN = {
-    Text = "Transferindo dados, por favor, aguarde"
+    Text = "Transferência de dados em andamento. Aguarde."
   },
   LanguageConfig_DateFormat_CN = {
     Text = "{s1}～{s2}"
@@ -2274,7 +2306,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Desmontar roda do destino"
   },
   LanguageConfig_DeepSeaInvasionDefensiveActiviityTips10_CN = {
-    Text = "Nível Ajustado"
+    Text = "Nível corrigido"
   },
   LanguageConfig_DeepSeaInvasionDefensiveActiviityTips11_CN = {
     Text = "Nível corrigido obtido"
@@ -2368,7 +2400,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Dispersar{s1}"
   },
   LanguageConfig_DissolutionJewelShopRules_CN = {
-    Text = "1. O guardião pode trocar bens consumindo uma certa quantidade de \"d-jóia\".\n2. Quando o nível de investigação do guardião aumenta, a loja de troca de d-jóia será atualizada de acordo e desbloqueará novo conteúdo.\n3. Os bens na loja de troca de d-jóia atualizarão o estoque automaticamente após um certo tempo.\n4. O guardião pode obter \"d-jóia\" através da \"Missão de Treinamento Regular: Prova Semanal\"."
+    Text = "1. O Guardião pode trocar uma certa quantidade de \"Perola de Erosão\" por produtos.\n2. Quando o nível do Guardião aumenta, a loja de Troca de Pérola será atualizada e novos conteúdos serão desbloqueados.\n3. Os produtos na loja de Troca de Pérola serão automaticamente atualizados a cada certo período.\n4. O Guardião pode obter \"Perola de Erosão\" através de \"Tarefa de Treinamento Regular: Desafio Semanal\"."
   },
   LanguageConfig_Dot_CN = {Text = "."},
   LanguageConfig_DoubleExperience_01_CN = {
@@ -2376,7 +2408,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
   },
   LanguageConfig_DoubleExperience_02_CN = {Text = "Extra"},
   LanguageConfig_DoubleExperience_03_CN = {
-    Text = "Experiência de Tópico Duplo"
+    Text = "Experiência dupla da Tarefa"
   },
   LanguageConfig_DoubleKill_CN = {
     Text = "Duplo abate!"
@@ -2405,9 +2437,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
   LanguageConfig_DrawEmptyStr_CN = {
     Text = "Todas as recompensas obtidas"
   },
-  LanguageConfig_DrawOneStr_CN = {
-    Text = "<Draw:1 vez>"
-  },
+  LanguageConfig_DrawOneStr_CN = {Text = "1 vez"},
   LanguageConfig_DressingWord_CN = {Text = "Vestindo"},
   LanguageConfig_DropItemTypeName_CN = {
     Text = "Caixa de Presente"
@@ -2427,7 +2457,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
   },
   LanguageConfig_EnchantGroup_1_CN = {Text = "Gravura"},
   LanguageConfig_EnchantGroup_2_CN = {
-    Text = "Orison especial"
+    Text = "Oração Especial"
   },
   LanguageConfig_EnchantStoreTitle_CN = {
     Text = "Gravura de trilha fundida"
@@ -2518,10 +2548,10 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Esta semana, {s1} ficará maníaco ao agir no Mergulho Fantasmal, com aumento de 50% na constituição, força de ataque e defesa."
   },
   LanguageConfig_EnterPassword_CN = {
-    Text = "Digite <color=#5EF2FF>valor da fase</color>"
+    Text = "Inserir <color=#5EF2FF>Valor de Fase</color>"
   },
   LanguageConfig_Event_ItemOwnCnt_CN = {
-    Text = "Quantidade: {s1}"
+    Text = "Já Possui: {s1}"
   },
   LanguageConfig_Event_ItemUseCancel_CN = {Text = "Cancelar"},
   LanguageConfig_Event_ItemUseCnt_CN = {
@@ -2636,7 +2666,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
   },
   LanguageConfig_ExtraSSRWeaponRuleTitle_CN = {Text = "Regras"},
   LanguageConfig_ExtraSSRWeaponUnlockTips_CN = {
-    Text = "\"Causa e Efeito Transcendental\" foram ativados!"
+    Text = "\"Causalidade Extrema\"ativada!"
   },
   LanguageConfig_FailureConfirm_CN = {Text = "Pare aqui"},
   LanguageConfig_FailureHint_CN = {
@@ -2715,7 +2745,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "\"Tawil: Porta dos Mil Fenômenos\""
   },
   LanguageConfig_FinalBoss_Tips1_CN = {
-    Text = "Até o deus onisciente possui algo que não pode resistir. Usar a Ordem de chave fará com que Sua intenção mude — ajustar a estratégia pode ser mais eficaz para superá-Lo!"
+    Text = "Mesmo uma divindade onisciente tem fraquezas. Usar uma Ordem de chave fará com que ela mude de intenção, então adaptar sua estratégia pode ajudar você a superá-la com mais eficácia."
   },
   LanguageConfig_FinalBoss_Tips2_CN = {
     Text = "Disparar muitas Cartas de comando fará com que Ele acelere suas Ações — prepare-se com antecedência!"
@@ -2853,7 +2883,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Convite para partida amistosa{s1}<size=24>pessoas</size>"
   },
   LanguageConfig_FriendGameInviteTipsDraft_CN = {
-    Text = "Convidando você para participar do modo de seleção de rodada..."
+    Text = "Convite para participar do Modo de seleção da roda..."
   },
   LanguageConfig_FriendGameInviteTipsNormal_CN = {
     Text = "Convite para participar do confronto pré-definido…"
@@ -2888,6 +2918,12 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Função incompleta"
   },
   LanguageConfig_GMNetText_CN = {Text = "{s1} ms"},
+  LanguageConfig_GMNowVersionShowDirty_CN = {
+    Text = "(Não é a mais recente)"
+  },
+  LanguageConfig_GMNowVersionShow_CN = {
+    Text = "Versão {s1}: <color=#75ecff>{s2}</color>({s3})"
+  },
   LanguageConfig_GMUserIdText_CN = {Text = "UID: {s1}"},
   LanguageConfig_GMVersionText_CN = {Text = "Ver: {s1}"},
   LanguageConfig_GamePassportTip_CN = {
@@ -2950,7 +2986,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Cumpra qualquer uma das Condições:"
   },
   LanguageConfig_GuideNote_CrazyOmen_CN = {
-    Text = "Condições de Obter melhoria de Sinais Loucos"
+    Text = "Sinais Loucos\nUm tipo de Talento de Corpo Desperto. O Corpo Desperto começa cada Exploração com mais Fúria.\n\nComo subir de nível:"
   },
   LanguageConfig_GuideNote_ExplorationProgress_CN = {
     Text = "Progresso Atual"
@@ -2965,14 +3001,44 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Itens Ainda Necessários"
   },
   LanguageConfig_GuideNote_MoreImprovement_CN = {Text = "Mais"},
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_Abyss_CN = {
+    Text = "Alta utilização na Zona Proibida de Catástrofe de Fusão"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_CN = {
+    Text = "Formação sugerida"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_DailyChallenge_CN = {
+    Text = "Alta utilização no Mergulho Fantasmal"
+  },
   LanguageConfig_GuideNote_RecommendMystic_CN = {
     Text = "Mystik Recom."
+  },
+  LanguageConfig_GuideNote_Recommend_Attributes_CN = {
+    Text = "Atributos recomendados:"
+  },
+  LanguageConfig_GuideNote_ResExploration_MainCopy_CN = {
+    Text = "Investigação"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Achieve_CN = {Text = "Conquistas"},
+  LanguageConfig_GuideNote_ResExploration_Tag_First_CN = {
+    Text = "Primeira Conclusão"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Hide_CN = {Text = "Esconder"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Perfect_CN = {
+    Text = "Três estrelas"
+  },
+  LanguageConfig_GuideNote_ResSummary_Achievement_CN = {
+    Text = "Recompensa de conquista"
+  },
+  LanguageConfig_GuideNote_ResSummary_Infinity_CN = {Text = "Ilimitado"},
+  LanguageConfig_GuideNote_ResSummary_Shop_CN = {
+    Text = "Troca na loja"
   },
   LanguageConfig_GuideNote_ResetTime_CN = {
     Text = "Hora de Retroceder"
   },
   LanguageConfig_GuideNote_Rules_Description3_CN = {
-    Text = "<Title:Guia de Crescimento>\nSelecione um Corpo Desperto para ver os materiais necessários e Mystiks recomendados. Os custos de materiais são calculados com base no que você possui atualmente e no seu limite alcançável."
+    Text = "<Title:Reforço de Mistério>\nSelecione um Corpo Desperto para ver os materiais necessários e as Formações de equipe e Mystiks recomendados. Os custos de materiais são calculados com base no que você tem atualmente e no limite que pode alcançar."
   },
   LanguageConfig_GuideNote_Rules_Title1_CN = {
     Text = "Exercícios Diários"
@@ -2997,7 +3063,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Notas do domínio"
   },
   LanguageConfig_GuideNote_Title2_CN = {
-    Text = "Exercícios Diários"
+    Text = "Tarefas periódicas"
   },
   LanguageConfig_GuideNote_Title3_CN = {
     Text = "Treinamento Semanal"
@@ -3034,7 +3100,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Imunidade à redução de Poder de cálculo"
   },
   LanguageConfig_InGameDownloadChecking_CN = {
-    Text = "Validando os recursos, por favor aguarde…{s1}%"
+    Text = "Validando os recursos, por favor aguarde...{s1}%"
   },
   LanguageConfig_InGameDownloadReady_CN = {
     Text = "Preparando para baixar os recursos"
@@ -3052,7 +3118,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Baixando {s1}"
   },
   LanguageConfig_InGameDownloadingTips_CN = {
-    Text = "Desativar estratégias de economia de energia ou o modo de bateria baixa permite downloads em segundo plano, e habilitar as permissões de notificação fornecerá atualizações sobre o status do download"
+    Text = "Desativar a estratégia de economia de energia ou o modo de baixo consumo de bateria permite suportar downloads em segundo plano. Ativar as permissões de notificação pode fornecer atualizações sobre o status do download"
   },
   LanguageConfig_InGameDownloadingTitle_CN = {
     Text = "Download de Recursos"
@@ -3248,7 +3314,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Aumento do limite de nível"
   },
   LanguageConfig_LevelSuppression_Description_Detail_CN = {
-    Text = "·O nível recomendado serve como referência para a dificuldade da investigação. Se o nível médio da equipe ou do investigador for inferior ao recomendado, a investigação pode ser mais desafiadora"
+    Text = "O nível recomendado indica a dificuldade da Operação de investigação. Se o nível médio da equipe ou o seu Nível do Guardião do segredo estiver abaixo dessa recomendação, espere desafios significativos."
   },
   LanguageConfig_LevelSuppression_Description_Title_CN = {
     Text = "Nível recomendado"
@@ -3445,13 +3511,13 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Você já viu como é o meu sonho? Aquela cena não limpa e imunda até o extremo..."
   },
   LanguageConfig_LotteryPhoneticDialogue39_CN = {
-    Text = "Possesões materiais são tão redundantes. Se você tiver algum desejo, sinta-se à vontade para falar diretamente comigo..."
+    Text = "Objetos externos são tão redundantes, se você tiver algum desejo, não hesite em falar diretamente comigo..."
   },
   LanguageConfig_LotteryPhoneticDialogue3_CN = {
     Text = "Você, jovem, encontrou um tesouro. Tudo na minha loja são relíquias antigas!"
   },
   LanguageConfig_LotteryPhoneticDialogue40_CN = {
-    Text = "Se você se encontrar nas antigas ruínas do Extremo Oriente, lembre-se de nunca oferecer sacrifícios de forma imprudente—demônios e raposas selvagens? Ha... eles mal valem a pena mencionar."
+    Text = "Se você estiver nas ruínas antigas do Extremo Oriente, lembre-se de nunca fazer oferendas aleatórias — demônios e raposas? Haha... Eles não valem a pena."
   },
   LanguageConfig_LotteryPhoneticDialogue41_CN = {
     Text = "Pequena bola de carvão, o melhor!"
@@ -3520,22 +3586,22 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Tão perto, só um pouquinho mais! Mais uma tentativa, hm?"
   },
   LanguageConfig_LotteryPhoneticDialogue61_CN = {
-    Text = "Texto temporário"
+    Text = "Hehe... Acha que pode pôr as mãos na poção suprema? Você, um fracote? Pode sonhar!"
   },
   LanguageConfig_LotteryPhoneticDialogue62_CN = {
-    Text = "Texto temporário"
+    Text = "O quê?! Você acabou de roubar minha poção? Impossível! Pare de correr!!"
   },
   LanguageConfig_LotteryPhoneticDialogue63_CN = {
-    Text = "Texto temporário"
+    Text = "Tudo bem. Mesmo que nos desviemos do caminho, no fim chegaremos à lendária Ilha das Maçãs."
   },
   LanguageConfig_LotteryPhoneticDialogue64_CN = {
-    Text = "Texto temporário"
+    Text = "Eu sabia que você conseguiria!"
   },
   LanguageConfig_LotteryPhoneticDialogue65_CN = {
-    Text = "Texto temporário"
+    Text = "Bocejo— ainda sem sorte? Anda logo, preciso tirar uma soneca."
   },
   LanguageConfig_LotteryPhoneticDialogue66_CN = {
-    Text = "Texto temporário"
+    Text = "Aham, claro. Pegue o que quiser."
   },
   LanguageConfig_LotteryPhoneticDialogue6_CN = {
     Text = "Oh, que boa sorte. Diferente do John ao lado, minhas coisas são focadas em resultados práticos. Espero que isso te ajude"
@@ -3576,10 +3642,10 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Hora da Fortuna - Sorte excelente: 5!"
   },
   LanguageConfig_MLYMResonance1_1_CN = {
-    Text = "[Sacrifício de Itens Queridos] Perda aleatória de 1 carta de \"Família Quente\", \"Amigos Sinceros\" ou \"Vida Estável\"."
+    Text = "[Sacrifício de algo precioso]Perda aleatória de 1 carta entre \"Família calorosa\", \"Amigos sinceros\" ou \"Vida estável\""
   },
   LanguageConfig_MLYMResonance1_2_CN = {
-    Text = "[Sacrifício de Itens Queridos] Escolha perder 1 carta de \"Família Quente\", \"Amigos Sinceros\" ou \"Vida Estável\", e adicione 1 \"Fantasma do Reino de Deus\"."
+    Text = "[sacrifício de bens preciosos] Escolha perder 1 carta entre \"família calorosa\",\"amigos sinceros\" ou \"vida estável\" e adicione 1 carta de \"reino de Deus fantasma\""
   },
   LanguageConfig_Mail_BackpackFull_Message_CN = {
     Text = "Prezado Guardião do Segredo, a recompensa que você ganhou em {s1} não foi recebida devido ao inventário cheio. Estamos enviando-a por correio. Por favor, limpe seu inventário"
@@ -3769,11 +3835,9 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
   LanguageConfig_MapNodeKeyDescription_CN = {
     Text = "Um conjunto de chaves enferrujadas, capaz de ajudar o guardião a abrir a porta enferrujada"
   },
-  LanguageConfig_MatchSuccessful_CN = {
-    Text = "Prepare-se para a Batalha"
-  },
+  LanguageConfig_MatchSuccessful_CN = {Text = "Pronto"},
   LanguageConfig_MatchingPasswordBattle_CN = {
-    Text = "Batalha de senha correspondente..."
+    Text = "Por favor, aguarde..."
   },
   LanguageConfig_MaxHp_CN = {
     Text = "Vida máxima"
@@ -3801,7 +3865,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Não é... minha... culpa..."
   },
   LanguageConfig_MonsterMeatReaction2_CN = {
-    Text = "Nãoﾉ éｲ...驫minha8ﾃ...Pculpaｬ..."
+    Text = "Nãoﾉ éｲ...§minha8ﾃ...Pculpaｬ..."
   },
   LanguageConfig_MonsterMeatReaction3_CN = {
     Text = "Só quero... sobreviver..."
@@ -3810,13 +3874,13 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Só... quero... continuar vivendo..."
   },
   LanguageConfig_MonsterMeatTips1_CN = {
-    Text = "Aﾑ Carneｗ pareceｦ serJ capazﾒ deｩ reconhecerﾇ齉 Corposｯ Despertosｯ7ﾘ CartasL牌ﾝ,masQ emﾏ excesso,r oｮ reconhecimentoﾌ irád corroerﾙ sua3 consciênciaｪﾔ龥Gｽﾈ..."
+    Text = "Aﾑ Carneｗ pareceｦ serJ capazﾒ deｩ reconhecerﾇæ Corposｯ Despertosｯ7ﾘ CarLtasﾝ,masQ emﾏ excesso,r oｮ reconhecimentoﾌ irád corroerﾙ sua3 consciênciaｪﾔ†Gｽﾈ..."
   },
   LanguageConfig_MonsterMeatTips2_CN = {
     Text = "A Carne parece ser capaz de reconhecer Cartas de Corpo Desperto, mas o reconhecimento em excesso irá corroer sua consciência..."
   },
   LanguageConfig_MonsterMeat_Bubble1_CN = {
-    Text = "Podeﾐ ser4Pｾ......comidaqｪ齉ﾙ...Kt......nの東鬱ｿ7coisaｪ"
+    Text = "Podeﾐ ser4Pｾ......comidaqｪæﾙ...Kt......nのþðｿ7coisaｪ"
   },
   LanguageConfig_MonsterMeat_Bubble2_CN = {
     Text = "Coisa... que pode... ser comida"
@@ -3973,7 +4037,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Selar... a Porta do Mundo!"
   },
   LanguageConfig_Monster_B0004_1_CN = {
-    Text = "\"Cão Dimensional\" está de olho em você... Cuidado com as fendas dimensionais e coloque cartas para se proteger!"
+    Text = "\"Cão dimensional\" está de olho em você... fique atento às fissuras dimensionais, coloque cartas para se proteger!"
   },
   LanguageConfig_Monster_B0004_2_CN = {
     Text = "Rasgar... a realidade!"
@@ -3982,25 +4046,25 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "\"Maldito... pessoa desrespeitosa...\""
   },
   LanguageConfig_Monster_B0005_2_CN = {
-    Text = "\"Mestre do Sono, ouça meu chamado...\""
+    Text = "\"Senhor do Sono, ouça meu chamado...\""
   },
   LanguageConfig_Monster_B0005_3_CN = {
-    Text = "\"Eternidade @1, aguardando @1 para entrar no sonho...\""
+    Text = "\"Eterno@1, espera@1 para sonhar...\""
   },
   LanguageConfig_Monster_B0005_4_CN = {
-    Text = "\"O Caos vai se dissipar, e as estrelas... voltarão para suas posições.\""
+    Text = "\"O caos se dissipará, as estrelas... retornarão\""
   },
   LanguageConfig_Monster_B0005_5_CN = {
-    Text = "\"Senhor, permita-me julgar os desrespeitosos...!\""
+    Text = "\"Senhor, permita-me julgar os irreverentes...!\""
   },
   LanguageConfig_Monster_B0005_6_CN = {
-    Text = "\"Não... Não! Por que você me impede...!\""
+    Text = "\"Não... Não! Por que interromper...!\""
   },
   LanguageConfig_Monster_B0005_7_CN = {
-    Text = "\"Blasfemo... Enfrente a punição suprema!\""
+    Text = "\"Profanador... punição máxima!\""
   },
   LanguageConfig_Monster_B0005_CN = {
-    Text = "\"Sacrílego... Em nome do procurador, eu trarei punição divina!\""
+    Text = "\"Blasfemo... Em nome do Executor, trarei a punição divina!\""
   },
   LanguageConfig_Monster_B0005_Tips_1_CN = {
     Text = "A estranha que antes se chamava \"Miryam\" está orando pela atenção dos deuses"
@@ -4015,16 +4079,16 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Ele é a fonte, ele é a abundância, ele gera inúmeros descendentes"
   },
   LanguageConfig_Monster_B0008_Name1_CN = {
-    Text = "\"Estátuas Gêmeas\""
+    Text = "\"Estátua dos Gêmeos\""
   },
   LanguageConfig_Monster_B0008_Name2_CN = {
-    Text = "\"Filho da Escuridão\""
+    Text = "\"Filho das Sombras\""
   },
   LanguageConfig_Monster_B0008_Name3_CN = {
-    Text = "\"O Começo do Esquecimento\""
+    Text = "\"O Início do Esquecimento\""
   },
   LanguageConfig_Monster_B0008_Name4_CN = {
-    Text = "\"Verdade Final do Esquecimento\""
+    Text = "\"Esquecimento Final\""
   },
   LanguageConfig_Monster_B0008_SideDia10_CN = {
     Text = "Desculpe... Guardião... Só posso aguentar até aqui"
@@ -4039,7 +4103,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Juliette usou o poder da porta, a fusão da estátua está aumentando a cada turno!"
   },
   LanguageConfig_Monster_B0008_SideDia3_CN = {
-    Text = "\"O poder do 'Esquecimento' afeta a dimensão espiritual, tornando a música incapaz de ser transmitida...\""
+    Text = "\"O poder do esquecimento\" afetou a dimensão espiritual, melodias não poderão mais ser transmitidas"
   },
   LanguageConfig_Monster_B0008_SideDia4_CN = {
     Text = "Cuidado com a fusão dos gêmeos! Se atingir 100%, a consciência de Ramona pode ser muito afetada"
@@ -4060,7 +4124,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Corrosão... destruição... esquecimento... purificação!"
   },
   LanguageConfig_Monster_B0009_Name1_CN = {
-    Text = "\"Tohu Va Vohu, o Caos Eterno\""
+    Text = "\"Thuwabopo, caos antigo\""
   },
   LanguageConfig_Monster_B0009_SideDia1_CN = {Text = "*&...*&%&"},
   LanguageConfig_Monster_B0009_SideDia2_CN = {
@@ -4231,13 +4295,13 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "······???"
   },
   LanguageConfig_Monster_C0502_1_CN = {
-    Text = "\"Renascimento, nascimento, renascimento, nascimento...\""
+    Text = "\"Retorno, nascimento, retorno, nascimento...\""
   },
   LanguageConfig_Monster_C0502_2_CN = {
     Text = "O inimigo implantou \"criaturas do mar\" em seu corpo! Jogar cartas causará dano e fará com que ele enfraqueça!"
   },
   LanguageConfig_Monster_C0502_CN = {
-    Text = "\"Eu... vi você...\""
+    Text = "\"Eu... te vi...\""
   },
   LanguageConfig_Monster_C0503BOSS_Tips_1_CN = {
     Text = "Quanto mais cartas na mão, mais fraco o ataque do inimigo. Guarde mais cartas para enfraquecer o ataque!"
@@ -4255,7 +4319,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Cuidado! Liberar a exaltação da loucura fará com que os inimigos obtenham o estado de \"Gestação\", aumentando o poder dos inimigos; ao chegar a 5 camadas, liberará habilidades poderosas!"
   },
   LanguageConfig_Monster_C06_Tips_1_CN = {
-    Text = "\"O Paciente Dividido\" está prestes a enlouquecer! Use rapidamente o \"Sino Sereno\" para reduzir seu Aliemus!"
+    Text = "\"Paciente com Transtorno Dissociativo\" está prestes a enlouquecer, use o \"Sino da Tranquilidade\" para reduzir sua loucura!\""
   },
   LanguageConfig_Monster_C06_Tips_2_CN = {
     Text = "Todos não podem escapar da morte... Destrua!"
@@ -4270,10 +4334,10 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "O inimigo está se preparando para liberar \"Lâmina da Mente\"! Quebre o escudo para reduzir o dano!"
   },
   LanguageConfig_Monster_C702BOSS_SideDia1_CN = {
-    Text = "\"Rio Santo Núbia\" está prestes a lançar um poderoso ataque! Derrote os outros inimigos para enfraquecê-lo!"
+    Text = "\"Rio Sagrado Núbia\" está prestes a realizar um ataque poderoso! Derrote outros inimigos para enfraquecê-lo!"
   },
   LanguageConfig_Monster_C702_SideDia1_CN = {
-    Text = "\"Serket\" está prestes a lançar um ataque poderoso! Derrote os outros inimigos para enfraquecê-la!"
+    Text = "\"Serqet\" está prestes a realizar um ataque poderoso! Derrote outros inimigos para enfraquecê-la!"
   },
   LanguageConfig_Monster_C702_SideDia2_CN = {
     Text = "Parece que o inimigo está prestes a se esconder nas sombras para se proteger"
@@ -4312,7 +4376,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "O seu desejo, o nosso desejo... eu certamente vou persistir até o fim."
   },
   LanguageConfig_Monster_Castor_03_CN = {
-    Text = "O inimigo está prestes a liberar todas as Plumas de Ônix acumuladas, cuidado para se proteger!"
+    Text = "O inimigo está prestes a liberar todas as Plumas Negras de uma vez..."
   },
   LanguageConfig_Monster_Chapter8_01_CN = {
     Text = "Recuperação será afetada, cuidado com as lâminas inimigas!"
@@ -4360,7 +4424,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "A Lanterna nos concederá uma evolução gloriosa!"
   },
   LanguageConfig_Monster_Chapter8_16_CN = {
-    Text = "\"N\" se moveu atrás do doppelganger... Encontre o momento certo para atacar!"
+    Text = "\"N\" se moveu para trás de sua cópia... Encontre a oportunidade certa para derrotá-lo!"
   },
   LanguageConfig_Monster_Chapter8_17_CN = {
     Text = "O inimigo obteve um reforço excessivo... Aproveite a oportunidade com o pavio manchado de sangue para acabar com o oponente!"
@@ -4405,19 +4469,19 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "O inimigo está cercado pela \"Barreira Dimensional\" e ganhará um grande escudo quando sua vida diminuir"
   },
   LanguageConfig_Monster_Decay_Tips_CN = {
-    Text = "Recuperar hp excedente a 50% hp máximo para remover estado de decadência—"
+    Text = "Recuperar vida acima de 50% para remover o estado de Podridão—"
   },
   LanguageConfig_Monster_DeepSeaAcolyte_Tips_CN = {
     Text = "O \"Juramento de Sangue\" do inimigo aumentará significativamente o tentáculo temporário! Causa dano para quebrar seu \"Juramento de Sangue\"!"
   },
   LanguageConfig_Monster_Doresain_01_CN = {
-    Text = "Não me perturbe enquanto estou jantando."
+    Text = "Por favor, não me incomode enquanto janto..."
   },
   LanguageConfig_Monster_Doresain_02_CN = {
-    Text = "Transforme-se na minha comida."
+    Text = "Sim, deixe-me banquetear-me com você..."
   },
   LanguageConfig_Monster_Doresain_03_CN = {
-    Text = "Você terá que pagar o preço por suas ações."
+    Text = "Você pagará por suas ações..."
   },
   LanguageConfig_Monster_Doresain_04_CN = {
     Text = "Cuidado, quanto mais esqueletos o inimigo consumir, mais forte será o efeito de aumento de poder desta vez!"
@@ -4504,16 +4568,16 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Fora de controle... perigo... fique longe de mim..."
   },
   LanguageConfig_Monster_Faint_Tips1_CN = {
-    Text = "Fainte está absorvendo nutrientes... Tente causar dano para interrompê-la!"
+    Text = "Faint está absorvendo nutrientes... Tente causar dano para interrompê-la!"
   },
   LanguageConfig_Monster_Faint_Tips2_CN = {
-    Text = "Toda vez que uma carta de comando for jogada, ela absorverá poder. Proceed com cautela!"
+    Text = "Toda vez que uma carta de comando for jogada, ela absorverá força; aja com cautela!"
   },
   LanguageConfig_Monster_Faros_bubble_tips_01_CN = {
     Text = "Cuidado! Defender-se do dano de tentáculo virá com efeito de envenenamento!"
   },
   LanguageConfig_Monster_FishLeap_Bubble_CN = {
-    Text = "Salto da escola!!"
+    Text = "Cardumes saltando!!"
   },
   LanguageConfig_Monster_Ghoul_01_CN = {
     Text = "Cidade dos Ossos, proteja minha alma..."
@@ -4558,7 +4622,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Escolher qualquer uma não adianta, não adianta!"
   },
   LanguageConfig_Monster_KathiguRa_01_CN = {
-    Text = "Após o inimigo despertar, ele descartará todas as cartas restantes na mão e concederá <BurningKeywords:queima>, aja com cautela!"
+    Text = "Após o Despertar, o inimigo descartará todas as suas cartas e aplicará <BurningKeywords:Queimadura> nelas!"
   },
   LanguageConfig_Monster_KathiguRa_02_CN = {
     Text = "Na bilhões de raios de luz, queime!"
@@ -4585,19 +4649,19 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "O inimigo está se preparando para liberar \"Despertar da Consciência\" para virar o jogo! Imune a todos os danos agora"
   },
   LanguageConfig_Monster_Liz_Bubble1_CN = {
-    Text = "Purifique-se nas Chamas Verdes!"
+    Text = "Purifique-se nas chamas verdes!"
   },
   LanguageConfig_Monster_Liz_Bubble2_CN = {
-    Text = "Aprecie com reverência, a Dança para a Destruição..."
+    Text = "Aprecie com reverência, a Dança da Morte..."
   },
   LanguageConfig_Monster_Liz_Tips1_CN = {
     Text = "Após sofrer dano, o inimigo se fortalecerá; por favor, aja com cautela!"
   },
   LanguageConfig_Monster_Liz_Tips2_CN = {
-    Text = "O inimigo está prestes a liberar Dança para a Destruição. Descarte todas as cartas e jogue cartas o máximo possível!"
+    Text = "O inimigo vai liberar a Dança da morte, descarte todas as cartas e dispare cartas o máximo possível!"
   },
   LanguageConfig_Monster_Liz_Tips3_CN = {
-    Text = "O inimigo alimentará as Chamas Verdes após perder HP, controlando o ritmo!"
+    Text = "Após perder vida, o inimigo alimentará a Chama Verde, controlando o ritmo!"
   },
   LanguageConfig_Monster_MLYM_Tips_CN = {
     Text = "Cuidado! Liberar a Fúria Explosiva fará com que os inimigos obtenham o estado de \"Chamar\", aumentando a Força dos inimigos; ao chegar a 5 camadas, liberará habilidades poderosas!"
@@ -4609,7 +4673,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Se não bloquear completamente o dano, você receberá uma \"ferida\" extra"
   },
   LanguageConfig_Monster_Mofei_Tips_CN = {
-    Text = "O dano causado a ele nesta rodada será definitivamente um golpe crítico; aproveite a oportunidade!"
+    Text = "O dano causado neste turno será sempre Golpe Crítico—aproveite a oportunidade!"
   },
   LanguageConfig_Monster_Mouchette_Bubble1_CN = {
     Text = "Brilho☆Redemoinho——!!"
@@ -4621,16 +4685,16 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Clang☆Clang! É hora do abate—agora é minha vez~"
   },
   LanguageConfig_Monster_Mouchette_Tips1_CN = {
-    Text = "Note que cada vez que o ataque de \"Selado 'Amanhecer'\" é bloqueado, ela fica mais forte!"
+    Text = "Atenção, cada vez que o ataque de \"Fera Assustadora na Névoa\" é bloqueado, ela se torna mais forte!"
   },
   LanguageConfig_Monster_Mouchette_Tips2_CN = {
-    Text = "Cuidado! Cada vez que o ataque de \"Selado 'Amanhecer'\" causa dano, ela fica mais fervorosa!"
+    Text = "Cuidado, cada vez que o ataque de \"Fera Assustadora na Névoa\" causa dano, ela se torna mais fervorosa!"
   },
   LanguageConfig_Monster_Neurotoxin_Bubble_CN = {
-    Text = "Atue segundo a vontade da \"Deusa Mãe\"!"
+    Text = "Aja pela vontade da \"Mãe Divina\"!"
   },
   LanguageConfig_Monster_Neurotoxin_Tips_CN = {
-    Text = "O inimigo está prestes a causar dano perfurante, cuidado!"
+    Text = "O inimigo vai causar dano de perfuração, cuidado!"
   },
   LanguageConfig_Monster_NewUnit4_EndBoss_Bubble1_CN = {
     Text = "Cair no ciclo… desfrutar do paraíso eternamente…"
@@ -4659,6 +4723,75 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
   LanguageConfig_Monster_NewUnit5_EndBoss_Tips2_CN = {
     Text = "Jogar cartas de comando entrará na Fissura Dimensional e concederá à carta de mesmo nome \"Fragmento do Destino\". Acumule Fragmentos do Destino e deixe Aracne corrigir este destino distorcido!"
   },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken1_CN = {
+    Text = "Chave de Goetia gravemente danificada!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken2_CN = {
+    Text = "Pena da Justiça gravemente danificada!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken3_CN = {
+    Text = "Olho da Ruína gravemente danificado!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken4_CN = {
+    Text = "Fio do Destino gravemente danificado!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken5_CN = {
+    Text = "Espelho da Previsão gravemente danificado!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble1_CN = {
+    Text = "Ofereçam orações, ofereçam juramentos… vocês serão engolidos pela correnteza!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble2_CN = {
+    Text = "Os tesouros… são todos meus… meu poder!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble3_CN = {
+    Text = "Deixe-me mastigar você bem devagar!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble4_CN = {
+    Text = "Reflita dentro do meu ventre!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble5_CN = {
+    Text = "Minha Carne, meus tesouros, meu poder!! Devolvam, devolvam tudo!!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt1_CN = {
+    Text = "Chave de Goetia danificada!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt2_CN = {
+    Text = "Pena da Justiça danificada!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt3_CN = {
+    Text = "Olho da Ruína danificado!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt4_CN = {
+    Text = "Fio do Destino danificado!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt5_CN = {
+    Text = "Espelho da Previsão danificado!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Name_CN = {
+    Text = "Lu@1·Shako@3"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips1_CN = {
+    Text = "O inimigo lançou um Ataque surpresa veloz! Bloqueie o dano do inimigo para impedi-lo de acumular Reserva!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips2_CN = {
+    Text = "O inimigo se apoderou da força de um tesouro poderoso! Destrua o tesouro para estabilizar a situação!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips3_CN = {
+    Text = "O Efeito do \"Fruto da Tentação\" foi removido, mas um calafrio de Calafrio está se espalhando… Encerre esta batalha o mais rápido possível!"
+  },
+  LanguageConfig_Monster_NewUnit6_N_Bless_CN = {
+    Text = "A Bênção do \"Êxtase\" é bem diferente da de uma fada trapaceira."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble1_CN = {
+    Text = "Ninguém pode escapar do veredito do destino — nem mesmo o próprio destino."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble2_CN = {
+    Text = "Venham, crianças, tomem os fios — que esta grandiosa tragédia comece!"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Tips1_CN = {
+    Text = "Cuidado! Dano não bloqueado aplicará Veredito Final!"
+  },
   LanguageConfig_Monster_O01_SideDia1_CN = {Text = "Zzz"},
   LanguageConfig_Monster_O01_SideDia2_CN = {
     Text = "*&...%￥...@...&...zzzzZZZZ..."
@@ -4679,7 +4812,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Sacrifique-se, oferta do reino de Deus!"
   },
   LanguageConfig_Monster_Ocean_Tips_CN = {
-    Text = "No início de cada rodada, todos os tentáculos realizarão 1 ataque."
+    Text = "No início de cada turno, todos os tentáculos realizam 1 ataque."
   },
   LanguageConfig_Monster_Ocean_Title_CN = {Text = "tentáculo"},
   LanguageConfig_Monster_Pickman_bubble_01_CN = {
@@ -4761,7 +4894,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "O ritual de sangue da forma transcendente será fortalecido a cada turno!"
   },
   LanguageConfig_Monster_S0303_1_CN = {
-    Text = "\"Ouça a Revelação\" fortalece todos os inimigos!"
+    Text = "\"Ouvir a Revelação\" fortaleceu todos os inimigos!"
   },
   LanguageConfig_Monster_S0303_2_CN = {
     Text = "\"Delírio da Teimosia\" fortaleceu todos os inimigos!"
@@ -4806,16 +4939,16 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Em estado de \"Oração\", aumenta muito o número de ataques, reduza causando dano"
   },
   LanguageConfig_Monster_Tinct_Bubble1_CN = {
-    Text = "Eu vou perder você de novo, irmã...?"
+    Text = "Eu vou perder você de novo, irmã..."
   },
   LanguageConfig_Monster_Tinct_Bubble2_CN = {
-    Text = "Se a canção ressoar por todo o universo, você pode ouvi-la, irmã...?"
+    Text = "Se a canção ressoar por todo o universo, você pode ouvi-la, irmã..."
   },
   LanguageConfig_Monster_Tinct_Tips1_CN = {
-    Text = "O Fantasma de Tinket irá infligir \"Estagnação\"... jogue as cartas retidas na sua mão o máximo possível!"
+    Text = "A ilusão de Tinct irá causar \"Desaceleração\"... dispare as cartas preservadas na sua mão o máximo possível!"
   },
   LanguageConfig_Monster_Tinct_Tips2_CN = {
-    Text = "As cartas na mão não serão mais descartadas automaticamente, então certifique-se de lidar com as cartas de Estagnação de maneira oportuna!"
+    Text = "As cartas na mão não serão mais descartadas automaticamente, então certifique-se de lidar com as cartas de desaceleração de maneira oportuna!"
   },
   LanguageConfig_Monster_TwistedFate1_CN = {
     Text = "Destrua @2! Devore @3!!!"
@@ -4857,22 +4990,22 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
   LanguageConfig_Monster_tawil_Bubble1_CN = {Text = "2…"},
   LanguageConfig_Monster_tawil_Bubble2_CN = {Text = "1…"},
   LanguageConfig_Monster_tawil_Bubble3_CN = {
-    Text = "O que você usará como a chave para bater na Porta Final?"
+    Text = "O que você usará como chave para bater na Porta Final?"
   },
   LanguageConfig_Monster_tawil_Bubble4_CN = {
-    Text = "Eu sei. Eu testemunho. Eu... chego aqui."
+    Text = "Eu sei. Testemunho. Eu... cheguei aqui."
   },
   LanguageConfig_Monster_tawil_Bubble5_CN = {
-    Text = "A Porta Final se abrirá... a \"resposta\" final está prestes a ser revelada."
+    Text = "A Porta do Extremo se abrirá... a \"resposta\" final está prestes a se revelar."
   },
   LanguageConfig_Monster_tawil_Bubble6_CN = {
-    Text = "Todas as coisas começam de um. Todas as coisas retornam a um."
+    Text = "Todas as coisas começam do um. Todas as coisas retornam ao um."
   },
   LanguageConfig_Monster_tawil_Tips1_CN = {
-    Text = "Cada vez que uma Carta de Comando é usada, ela fortalecerá os ataques do inimigo; por favor, aja com cautela!"
+    Text = "Cada vez que uma carta de comando é utilizada, o ataque do inimigo será reforçado; aja com cautela!"
   },
   LanguageConfig_Monster_tawil_Tips2_CN = {
-    Text = "Tente bloquear o dano do inimigo o máximo possível para evitar ser afetado pelo \"Paradoxo do Tempo\"!"
+    Text = "Tente bloquear o dano do inimigo o máximo possível para evitar ser afetado pelo \"Paradoxo do Ciclo\"!"
   },
   LanguageConfig_Monster_xiluo0_CN = {
     Text = "Ouça a fúria dos vingadores!"
@@ -4899,14 +5032,14 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "A avaliação desta fase será reduzida para {s1} estrelas"
   },
   LanguageConfig_MultiSelectBox_BuyConfirmText_CN = {
-    Text = "Você tem certeza de que deseja comprar os seguintes itens?"
+    Text = "Você confirma a compra dos seguintes itens?"
   },
-  LanguageConfig_MultiSelectBox_FixItemTitle_CN = {Text = "Item fixo"},
+  LanguageConfig_MultiSelectBox_FixItemTitle_CN = {Text = "Item Fixo"},
   LanguageConfig_MultiSelectBox_SelectItemText_CN = {
-    Text = "Por favor, selecione o conteúdo da embalagem de presente"
+    Text = "Selecione o conteúdo do pacote"
   },
   LanguageConfig_MultiSelectBox_SelectItemTitle_CN = {
-    Text = "Item Selecionado"
+    Text = "Escolha de itens"
   },
   LanguageConfig_MustBattle_CN = {
     Text = "Obrigatório no campo"
@@ -5105,6 +5238,12 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
   LanguageConfig_PVPSettleAccelerateField_CN = {
     Text = "Aceleração de Experiência do Guardião"
   },
+  LanguageConfig_PVPSpectateAttentionBtnUnClickableStateTips_CN = {
+    Text = "Você já está seguindo este jogador."
+  },
+  LanguageConfig_PVPSpectateGoodBtnUnClickableStateTips_CN = {
+    Text = "Você já curtiu este jogador."
+  },
   LanguageConfig_PVPTargetErrorTips_CN = {
     Text = "Alvo da habilidade incorreto, selecione novamente o alvo"
   },
@@ -5121,13 +5260,13 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Gato da Escola Misaq"
   },
   LanguageConfig_PVPTraning_ResetCooldown_CN = {
-    Text = "Função de reset em resfriamento, tente novamente mais tarde"
+    Text = "A função de Redefinir está em tempo de recarga. Tente novamente mais tarde."
   },
   LanguageConfig_PVPWinningStreak_CN = {
     Text = "Vitória Contínua"
   },
   LanguageConfig_PVP_Opponent_Exited_CN = {
-    Text = "Oponente saiu do jogo"
+    Text = "Adversário saiu"
   },
   LanguageConfig_PVPandDailyChallengeExpTips_CN = {
     Text = "Através do \"Mergulho Fantasmal\" e \"Traphase\" é possível obter experiência do guardião, podendo obter no máximo {s1} pontos por dia, já foram obtidos {s2} pontos hoje"
@@ -5154,19 +5293,19 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Desbloqueie e receba <color=#5EF2FF><size=32>1460</size></color> Prata e Nível do Curso +<color=#5EF2FF><size=32>10</size></color>"
   },
   LanguageConfig_PasswordBattle1_CN = {
-    Text = "Selecionar tudo"
+    Text = "Modo de Pré-equipe"
   },
   LanguageConfig_PasswordBattle2_CN = {
-    Text = "Escolha do draft"
+    Text = "Modo de seleção de roda"
   },
   LanguageConfig_PasswordBattlePasswordPrompt_CN = {
-    Text = "Por favor, insira uma senha de 6 dígitos."
+    Text = "Insira a senha de 6 dígitos."
   },
   LanguageConfig_PasswordBattleQueueButton_CN = {
     Text = "Aguardando na fila"
   },
   LanguageConfig_PasswordBattleRuleTips_CN = {
-    Text = "·Batalha de senha: Depois de criar uma batalha, você pode convidar para o grupo nas redes sociais ou aplicativos de mensagens postando <color=#5EF2FF>valor da fase</color>, outros guardiões podem entrar na sua batalha digitando <color=#5EF2FF>valor da fase</color>, como você só pode iniciar uma batalha com uma pessoa de cada vez, as vagas são por ordem de chegada, e após iniciar a batalha com sucesso, outros guardiões convidados serão rejeitados.\n·Rejeitar batalha: Se você encontrar um criador de guardião com quem não deseja batalhar, também pode recusar a batalha, rejeitar muitos irá acionar um aviso de bloqueio, que você pode usar para impedir que eles se juntem à sua batalha até que o bloqueio seja removido."
+    Text = "Batalha com Senha: Após criar uma batalha, você pode convidar outras pessoas pelas redes sociais ou aplicativos de mensagens compartilhando a <color=#5EF2FF>Senha</color>.\nOutros Guardiões do segredo podem entrar na sua batalha inserindo a mesma <color=#5EF2FF>Senha</color>.\nComo você só pode iniciar uma batalha com uma pessoa por vez, as vagas são por ordem de chegada. Assim que a batalha começar com sucesso, todos os outros Guardiões do segredo convidados serão recusados.\n\nRejeitar Batalha: Caso encontre um Guardião do segredo com quem não queira batalhar, você pode recusar o confronto.\nRejeitar muitas batalhas acionará um aviso de bloqueio, impedindo que esse Guardião do segredo entre em suas batalhas futuras até que o bloqueio seja removido."
   },
   LanguageConfig_PasswordBattle_CN = {
     Text = "Combate de senha"
@@ -5186,7 +5325,7 @@ Membros aumentam o <BuffTipDamage:dano> da Defesa Sagrada.]]
     Text = "Um misterioso selo desejoso do rastro de dissolução, que pode ser usado para trocar por itens equivalentes"
   },
   LanguageConfig_PickCosmeticsAllEmojiGot_CN = {
-    Text = "Você adquiriu todas as emoções de batalha na lista"
+    Text = "Você adquiriu todas as expressões de combate na lista"
   },
   LanguageConfig_PickCosmeticsAllPlayerAvatarsGot_CN = {
     Text = "Você adquiriu todos os avatares na lista"
@@ -5406,7 +5545,7 @@ no quarto de @2, quando o som de {s2} queimando
     Text = "Desenvolvimento da personalidade"
   },
   LanguageConfig_PotencyUnlockFormat_CN = {
-    Text = "Psyche Surge{s1} Desbloqueado"
+    Text = "Desenvolvimento da personalidade{s1} desbloqueado"
   },
   LanguageConfig_Potency_LevelUp_Success_CN = {
     Text = "Iluminação bem-sucedida"
@@ -5422,6 +5561,9 @@ no quarto de @2, quando o som de {s2} queimando
   },
   LanguageConfig_PreOrderNotPurchasedTobeClaimed_CN = {
     Text = "Receba imediatamente após a compra"
+  },
+  LanguageConfig_PreOrderPurchaseCountdownTips_CN = {
+    Text = "Indisponível para compra após {s1}"
   },
   LanguageConfig_PreOrderPurchasedTips_CN = {
     Text = "Compra concluída\nReceba todas as recompensas no prazo"
@@ -5539,7 +5681,7 @@ Fase de Duelo-{25} Replay de Batalha
   },
   LanguageConfig_PvPReplayCode_Copy_CN = {Text = "Copiado"},
   LanguageConfig_PvPReplayCode_ErrorPaste_CN = {
-    Text = "Conteúdo inválido ou expirado"
+    Text = "Conteúdo inserido inválido ou expirado"
   },
   LanguageConfig_PvPReplayModeDisp1_CN = {
     Text = "Modo de pré-configuração"
@@ -5563,10 +5705,10 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Nenhum registro de traphase disponível"
   },
   LanguageConfig_PvPReplay_CheckBot_CN = {
-    Text = "Incapaz de ver detalhes do oponente simulado"
+    Text = "Não é possível ver os detalhes do oponente simulado"
   },
   LanguageConfig_PvPTeamBuildChallengeNotFullTips_CN = {
-    Text = "Você precisa preencher a escala antes de poder combinar"
+    Text = "Necessário preencher a formação para iniciar o emparelhamento"
   },
   LanguageConfig_PvPTeamBuildPanelSaveBtnText_CN = {
     Text = "Entrar em batalha"
@@ -5597,7 +5739,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Publicar Comentários"
   },
   LanguageConfig_PvpCollectCommentEditLabel_CN = {
-    Text = "Entrada máxima de {s1} caracteres"
+    Text = "Máximo de {s1} caracteres"
   },
   LanguageConfig_PvpCollectCommentEditTimeOutTips_CN = {
     Text = "Comentários com mais de 30 dias não podem ser editados"
@@ -5606,7 +5748,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Não pode curtir seus próprios comentários"
   },
   LanguageConfig_PvpCollectCommentPublishTime_CN = {
-    Text = "Lançado em {s1}"
+    Text = "Publicado em {s1}"
   },
   LanguageConfig_PvpCollectCommentSortModePublishTime_CN = {
     Text = "Mais recente"
@@ -5663,14 +5805,23 @@ Fase de Duelo-{25} Replay de Batalha
   },
   LanguageConfig_PvpMatchCanceling_CN = {Text = "Cancelando"},
   LanguageConfig_PvpMatchEmptyPvpTypeTips_CN = {
-    Text = "Por favor, selecione pelo menos um modo antes de combinar"
+    Text = "Por favor, selecione pelo menos um primeiro"
   },
   LanguageConfig_PvpOnlyKeeperSkillClickTips_CN = {
     Text = "Esta Chave é exclusiva do modo \"Traphase\" e ainda não está disponível para investigações."
   },
+  LanguageConfig_PvpRecoverHideBtnText_CN = {Text = "Recuperar"},
   LanguageConfig_PvpRuleTipsCreationTitle_CN = {
     Text = "[Criação do Modo Estudo]"
   },
+  LanguageConfig_PvpSpectateExitBtn_CN = {
+    Text = "Sair do modo espectador"
+  },
+  LanguageConfig_PvpSpectateWaitTip_CN = {
+    Text = "Entrando no modo espectador..."
+  },
+  LanguageConfig_PvpSpectateWaitTitle_CN = {Text = "Assistir"},
+  LanguageConfig_PvpSpectateWatchingTip_CN = {Text = "Assistindo"},
   LanguageConfig_PvpTaskViewTitle_CN = {
     Text = "Recorde de Xadrez"
   },
@@ -5680,13 +5831,13 @@ Fase de Duelo-{25} Replay de Batalha
   LanguageConfig_PvpVoiceName_OperationStop_CN = {Text = "pensar"},
   LanguageConfig_PvpVoiceName_PlayerEnter_CN = {Text = "Abertura"},
   LanguageConfig_PvpVoiceName_ReletedAwakerInEnemies_CN = {
-    Text = "Chat·Sobre{s1}"
+    Text = "Conversa· um dos {s1}"
   },
   LanguageConfig_PvpVoiceName_SkillReady_CN = {
     Text = "Golpe mortal"
   },
   LanguageConfig_QuantityHeld_CN = {
-    Text = "Quantidade em posse: {s1}"
+    Text = "Já Possui: {s1}"
   },
   LanguageConfig_QuestionnaireEmailSender_CN = {
     Text = "Departamento de Assuntos da Universidade de Mythag"
@@ -5850,7 +6001,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Perder sincronização"
   },
   LanguageConfig_ReRoundNoReward_CN = {
-    Text = "Não há missões disponíveis no momento, vá participar de \"Traphase\""
+    Text = "Atualmente não há missões disponíveis para coletar, vá participar da \"traphase\""
   },
   LanguageConfig_ReRoundRewardTitle_CN = {
     Text = "Turno Ímpar"
@@ -5861,9 +6012,7 @@ Fase de Duelo-{25} Replay de Batalha
   LanguageConfig_ReachLimitForCompose_CN = {
     Text = "Limite atingido, não é possível sintetizar"
   },
-  LanguageConfig_ReadAllStr_CN = {
-    Text = "<Tudo>lido</Tudo>"
-  },
+  LanguageConfig_ReadAllStr_CN = {Text = "Tudolido"},
   LanguageConfig_RecClass_Description_Detail_CN = {
     Text = "·Se o domínio da equipe ativar qualquer domínio recomendado, todos os Despertados em batalha terão aumento fixo em constituição, ataque e defesa"
   },
@@ -5928,7 +6077,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Você atingiu o limite de uso deste tipo de código"
   },
   LanguageConfig_RedemptionTips_10607_CN = {
-    Text = "Sistema ocupado, tente novamente"
+    Text = "Sistema ocupado. Tente novamente mais tarde."
   },
   LanguageConfig_RedemptionTips_10608_CN = {
     Text = "O número ou nome do personagem está errado. Tente novamente"
@@ -5946,13 +6095,13 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Você não atende aos requisitos para resgatar este código"
   },
   LanguageConfig_RedemptionTips_200_CN = {
-    Text = "Troca bem-sucedida! Verifique sua caixa de correio em breve"
+    Text = "Redenção bem-sucedida! Verifique sua caixa de correio em breve."
   },
   LanguageConfig_RedemptionTips_419_CN = {
     Text = "Código de troca inexistente"
   },
   LanguageConfig_RedemptionTips_429_CN = {
-    Text = "Você está operando muito frequentemente, tente novamente mais tarde"
+    Text = "Ação muito frequente. Tente novamente mais tarde."
   },
   LanguageConfig_RedemptionTips_430_CN = {
     Text = "Recompensa de código de troca indisponível"
@@ -6087,7 +6236,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Função de mudança de gênero disponível após {s1}"
   },
   LanguageConfig_RepairTipsContent_CN = {
-    Text = "A função de reparo excluirá todos os recursos baixados do jogo e fará o download novamente após a confirmação.\nRecomenda-se usar essa função apenas se o jogo não funcionar corretamente ou travar.\nConfirmar exclusão dos recursos?"
+    Text = "Isso excluirá todos os recursos baixados do jogo e os baixará novamente após a confirmação.\nEsta função é recomendada apenas quando o jogo apresentar problemas como travamentos ou falhas ao iniciar corretamente.\nConfirmar a exclusão de recursos?"
   },
   LanguageConfig_RepairTipsTitle_CN = {
     Text = "Reparando recursos"
@@ -6117,10 +6266,19 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Após o uso, ganha <Blue:{s1}> Lingfétide"
   },
   LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN = {
-    Text = "Gaste <Blue:{s1}> Prata, ganhe <Blue:{s2}> Lingfétide. Número de aquisições restantes hoje: <Blue:{s3}>"
+    Text = "Consuma <Blue:{s1}> Núcleos de prata e ganhe <Blue:{s2}> Lingfétide."
   },
   LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN = {
-    Text = "Quanto mais repostas diárias, mais Prata é requerida"
+    Text = "Tentativas restantes hoje: <Blue:{s3}>"
+  },
+  LanguageConfig_ReplenishEnergy_PayCountLimit_CN = {
+    Text = "Número máximo de compras atingido hoje"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewCountTip_CN = {
+    Text = "Contagem de Dono da Exchange"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewTitle_CN = {
+    Text = "Dono da Exchange rápida"
   },
   LanguageConfig_ReplenishEnergy_Supplement_CN = {
     Text = "Método de reabastecimento"
@@ -6157,7 +6315,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Partículas de ressonância"
   },
   LanguageConfig_ResonanceRelateToEvent_CN = {
-    Text = "Afetado pelo efeito [Ressonância]"
+    Text = "Sob efeito de [Ressonância]"
   },
   LanguageConfig_ResonanceResetCostConfirm_CN = {
     Text = "Deseja gastar <color=%s>%d</color>%s para redefinir os pontos de ressonância do nível atual?"
@@ -6194,7 +6352,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "No evento \"Caminho da Loucura\", designa um Corpo Desperto, causando a divisão de espírito, perdendo as quatro cartas de comando iniciais. Somente então o caminho avançado aparecerá, permitindo que você ganhe uma Criação de Ouro entre 3 opções. \n Você pode recuperar as cartas de comando perdidas uma a uma nos quatro eventos de \"Fragmento de Espírito\" subsequentes, e as cartas de comando recuperadas terão diretamente a gravura única <EnsembleKeywords:\"ensemble\">."
   },
   LanguageConfig_Resonance_Group_Desc_2_CN = {
-    Text = "No nó [Estátua de Cera Inacabada], escolha 1 carta e reduza seu custo de Aritmética em 1."
+    Text = "No ponto [escultura de cera inacabada], você pode escolher 1 carta, reduzindo o custo de aritmética em 1"
   },
   LanguageConfig_Resonance_Group_Desc_3_CN = {
     Text = "No ponto [pústula estranha], você pode adicionar uma carta [Coração de Deformidade] ao seu baralho, com custo de 0, ao jogá-la descarte todas as cartas da mão e compre cartas igual ao número de descartes + 1, consumindo"
@@ -6209,7 +6367,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "No \"mastro branco puro\", adicione um \"véu utópico\" ao baralho. Custo de 1 de aritmética, veja 3 chaves diferentes das que você possui e escolha 1 para liberar imediatamente, sem ativar os cooldowns de chaves. Na batalha contra chefes, pode ser usado 1 vez a mais. Custo"
   },
   LanguageConfig_Resonance_Group_Desc_7_CN = {
-    Text = "Perto do início da exploração, encontre um evento especial de Ressonância—[Mãe Nutriente]. Escolha um Cartão de Comando para receber a especial Oração [Nutriente], mas também ganhe 3 Cartões de Sintoma aleatórios.\nOração [Nutriente]: O Cartão ganha Retenção. Se estiver na mão no final do turno, ganhe uma cópia original que também tenha Retenção e Exausto."
+    Text = "Próximo ao ponto de partida da exploração, você encontrará um evento de ressonância especial ——[mãe nutridora], escolha uma carta de comando para receber uma marca[nutrição] especial, mas você também receberá 3 cartas de sintoma aleatórias.\nMarca[nutrição] :permite que a carta mantenha, no final do turno, se estiver na mão, ganha uma cópia original adicional e a retenção consumida"
   },
   LanguageConfig_Resonance_Group_Desc_8_CN = {
     Text = "Próximo ao ponto de partida da exploração, você encontrará um evento de ressonância especial ——[Cerimônia de Admissão], adicione[Luz tênue da noite polar] à pilha de cartas.\n[Luz tênue da noite polar] : Escolha 1 carta de comando do Mazo de robo ou do Monte de descarte para colocar na mão, tornando seu Consumo de potência de cálculo 0. Consome após 1 uso."
@@ -6233,7 +6391,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "A preencher."
   },
   LanguageConfig_Resonance_Group_Desc_SEWD_CN = {
-    Text = "O evento \"Desejo\" concede uma Relíquia do Pecado aleatória ou Relíquia de Ouro; o evento \"Arrependimento\" purifica uma Relíquia do Pecado em uma Relíquia Abençoada; o evento \"Redenção\" permite que você exclua uma carta de sintoma para uma recompensa."
+    Text = "\"O evento 'Desejo' ganha um artefato de culpa aleatório ou um artefato de ouro; o evento 'Confissão' purifica um artefato de culpa em um artefato abençoado; o evento 'Redenção' pode excluir cartas de sintoma para ganhar recompensas.\""
   },
   LanguageConfig_Resonance_Group_Desc_Wangda_CN = {
     Text = "No evento de ressonância \"Designe a Ordem Oculta\", a opção \"Obter Financiamento\" pode proporcionar 25 selos negros e uma relíquia de prata aleatória"
@@ -6245,16 +6403,19 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Na seção do evento \"Transformação da Vida\", escolha um despertado para transformá-lo em \"Inseto\".\nA recarga de loucura e a recarga de chave de prata dos \"Insetos\" aumentam em 50%, o custo de aritmética de todas as cartas de comando diminui em 1, mas elas serão consumidas após serem jogadas."
   },
   LanguageConfig_Resonance_Group_Desc_x3_CN = {
-    Text = "No evento \"Cerimônia Pré-Lanche\", coloque 1 \"Especial da Noite dos Espíritos\" no baralho.\n\"Especial da Noite dos Espíritos\": custo de Aritmética 1, aumenta temporariamente a taxa crítica e o dano crítico de todos os Despertadores em 10%. Após jogar \"Especial da Noite dos Espíritos\", coloque 1 tipo de material nele, permitindo que ganhe um efeito específico permanentemente nesta batalha!"
+    Text = "No evento \"Ritual pré-festivo\", coloque 1 carta \"Coquetel Especial da Noite dos Espíritos\" no baralho.\n\"Coquetel Especial da Noite dos Espíritos\": Consumo de potência de cálculo 1, a taxa de crítico e o dano crítico de todos os corpos despertos aumentam temporariamente em 10%. Após disparar \"Coquetel Especial da Noite dos Espíritos\", coloque 1 tipo de material dentro dela, fazendo com que obtenha permanentemente efeitos específicos nesta batalha"
   },
   LanguageConfig_Resonance_Group_Desc_x4_CN = {
-    Text = "No evento \"Ilusão do Murphy\", coloque 3 \"Reflexões do Ciclo\" no baralho.\nAo jogar \"Reflexões do Ciclo\", descubra um \"Efeito de Lembrança\" para desencadeá-lo, consome. Depois do impacto: Todos os despertadores ganham 5 pontos de aliemus."
+    Text = "No evento \"O Fantasma de Murphy\", coloque 3 \"Reflexos Cíclicos\" no baralho.\nAo disparar \"Reflexo Cíclico\", descubra um \"Efeito de Recordações\" para liberá-lo, Exaurir. Réplica: Todos os Corpos Despertos ganham 5 de Fúria."
   },
   LanguageConfig_Resonance_Group_Desc_x5_CN = {
     Text = "Texto temporário, descrição da função de ressonância do Capítulo 5 das Estrelas."
   },
   LanguageConfig_Resonance_Group_Desc_x6_CN = {
     Text = "Texto de Espaço Reservado, descrição da função de Resonância do capítulo seis das estrelas."
+  },
+  LanguageConfig_Resonance_Group_Desc_x7_CN = {
+    Text = "Texto temporário, descrição da função de ressonância do Capítulo Estelar 7."
   },
   LanguageConfig_Resonance_Group_Name_1_CN = {
     Text = "Canção infantil"
@@ -6401,7 +6562,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Escolha 1 cartão para incorporar uma impressão"
   },
   LanguageConfig_SDKLogining_CN = {
-    Text = "Fazendo login no \"Centro do Usuário\", por favor, aguarde."
+    Text = "Entrando na Central do Usuário..."
   },
   LanguageConfig_SEWDResonance1_1_CN = {
     Text = "Obtenha criação de culpa aleatória"
@@ -6438,7 +6599,7 @@ Fase de Duelo-{25} Replay de Batalha
   },
   LanguageConfig_School_Activate_CN = {Text = "Ativado"},
   LanguageConfig_School_Blood_Content_String_CN = {
-    Text = "No início de cada turno, <CardKeyWord:Fusão de embriões> +20 (aumenta conforme a perda de vida, no máximo 40). Ao atingir o limite, coloque 1 <CardKeyWord:「embrião」> na mão.\nA「Fúria Explosiva」do domínio de Carne e sangue consumirá <CardKeyWord:「embrião」> para ativar o efeito <CardKeyWord:Devorar>. Após o primeiro Devorar de cada turno, ganhará Escudo igual a 2% da Vida máxima e Força temporária igual a 1% da Vida máxima. (Aumenta conforme a perda de vida, máximo 2x)"
+    Text = "No início de cada turno, <CardKeyWord:Fusão de embriões> +20 (aumenta conforme a perda de vida, no máximo 40). Ao atingir o limite, coloque 1 <CardKeyWord:\"embrião\"> na mão.\nA\"Fúria Explosiva\"do domínio de Carne e sangue consumirá <CardKeyWord:\"embrião\"> para ativar o efeito <CardKeyWord:Devorar>. Após o primeiro Devorar de cada turno, ganhará Escudo igual a 2% da Vida máxima e Força temporária igual a 1% da Vida máxima. (Aumenta conforme a perda de vida, máximo 2x)"
   },
   LanguageConfig_School_Blood_Title_String_CN = {
     Text = "Sacrifício Escarlate"
@@ -6586,13 +6747,13 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Conexão interrompida"
   },
   LanguageConfig_Server_Warn_10_CN = {
-    Text = "Nenhum domínio correspondente encontrado"
+    Text = "Domínio não encontrado"
   },
   LanguageConfig_Server_Warn_11_CN = {
     Text = "Evento do domínio secreto concluído"
   },
   LanguageConfig_Server_Warn_12_CN = {
-    Text = "Erro na configuração do tipo de evento do domínio secreto"
+    Text = "Tipo de configuração de evento de Domínio incorreto"
   },
   LanguageConfig_Server_Warn_13_CN = {
     Text = "Evento do domínio secreto inexistente"
@@ -6713,9 +6874,7 @@ Fase de Duelo-{25} Replay de Batalha
   LanguageConfig_ShopConfirmExchange_CN = {
     Text = "Confirmar troca"
   },
-  LanguageConfig_ShopEnchantGiftText_CN = {
-    Text = "Um presente"
-  },
+  LanguageConfig_ShopEnchantGiftText_CN = {Text = "Presente"},
   LanguageConfig_ShopExchangeQuantity_CN = {
     Text = "Quantidade de Troca"
   },
@@ -6752,6 +6911,9 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Altar da Arena"
   },
   LanguageConfig_ShopName_ActivityShop20_CN = {
+    Text = "Mochila do Mascate"
+  },
+  LanguageConfig_ShopName_ActivityShop21_CN = {
     Text = "Texto temporário"
   },
   LanguageConfig_ShopName_ActivityShop2_CN = {
@@ -6827,7 +6989,7 @@ Fase de Duelo-{25} Replay de Batalha
   },
   LanguageConfig_Shop_GiftBag_Exchange_CN = {Text = "Trocar"},
   LanguageConfig_Shop_Now_Num_Goods_Str_CN = {
-    Text = "Quantidade: {s1}"
+    Text = "Já Possui: {s1}"
   },
   LanguageConfig_Shop_Refresh_Cost_Text_CN = {
     Text = "Gaste {s1} o sigilo negro"
@@ -6874,13 +7036,16 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Aprimoramento de Habilidade bem-sucedido"
   },
   LanguageConfig_SkinTurntableActivityDesc1_CN = {
-    Text = "Puxe <color=#e3c96e>{s1}</color> novamente para ter a chance de obter um traje fantasma de 4 estrelas"
+    Text = "A Roupa pode ser obtida em mais <color=#e3c96e>{s1}</color> extrações"
   },
   LanguageConfig_SkinTurntableActivityDesc2_CN = {
-    Text = "Este sorteio tem uma <color=#e3c96e>{s1}%</color> de chance de obter uma vestimenta de sonho de 4 estrelas"
+    Text = "<color=#e3c96e>{s1}%</color> de chance de obter a Roupa 4 Estrelas"
   },
   LanguageConfig_SkinTurntableActivityDesc3_CN = {
     Text = "Continue comprando para obter os prêmios restantes"
+  },
+  LanguageConfig_SkinTurntableActivityOwnedTip_CN = {
+    Text = "\"Roubo de doces\" já obtido. Cópias duplicadas serão convertidas em ×1 \"Núcleo de Retorno da Alma\"."
   },
   LanguageConfig_SmallPotencyDesc_CN = {
     Text = "Iluminação Secundária (Desativado)"
@@ -6977,7 +7142,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Visita recente"
   },
   LanguageConfig_SocialSystemLeaveNoteName_CN = {
-    Text = "Atribua uma observação a [{s1}]. Deixar de seguir apagará a observação."
+    Text = "Adicionar nome para [{s1}], cancelar o acompanhamento irá remover o nome"
   },
   LanguageConfig_SocialSystemLikeEmptyStatusDesc_CN = {
     Text = "Curta mais Guardiões interessantes"
@@ -7111,6 +7276,12 @@ Fase de Duelo-{25} Replay de Batalha
   },
   LanguageConfig_SocializeOnLineState_Manual_CN = {
     Text = "Consultando o Progresso Acadêmico..."
+  },
+  LanguageConfig_SocializeOnLineState_PVPDraft_CN = {
+    Text = "Fase de Duelo — Partida (Modo de seleção da roda)..."
+  },
+  LanguageConfig_SocializeOnLineState_PVPPreBuilt_CN = {
+    Text = "Fase de Duelo — Partida (Pré-formação)..."
   },
   LanguageConfig_SocializeOnLineState_PVP_CN = {
     Text = "Participando da traphase"
@@ -7266,6 +7437,10 @@ Fase de Duelo-{25} Replay de Batalha
   LanguageConfig_StageInitialStateTitle_CN = {
     Text = "Efeito negativo"
   },
+  LanguageConfig_StageMadnessDifficultTipsContent_CN = {
+    Text = "O caminho à frente está cheio de perigos, com seres além da capacidade humana.\nPrepare-se bem e tome decisões cautelosas.\nHomenagem aos que desafiam a escuridão e o desconhecido.\nQue a Chave de Prata guie o caminho"
+  },
+  LanguageConfig_StageMadnessDifficultTipsTitle_CN = {Text = "Aviso"},
   LanguageConfig_StageOpenCountdownText_CN = {
     Text = "Abre após {s1}"
   },
@@ -7451,7 +7626,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "Como ficar mais forte"
   },
   LanguageConfig_StrongerWay_CN = {
-    Text = "· Desbloquear \"Operação de Investigação\" 1-2: Normal para acessar \"Ruínas da Dissolução\", que concede uma grande quantidade de materiais de desenvolvimento do Despertador. \n · Desbloquear \"Operação de Investigação\" 3-10: Normal para acessar \"Existência Transcendente\", que fornece uma quantidade substancial de materiais para atualização de habilidades do Despertador. \n · Desbloquear \"Nível de Investigação\" 15 para acessar \"Segundo Ciclo de Vida\", permitindo a equipagem de um segundo Ciclo para aumentar o poder de combate. \n · Desbloquear \"Nível de Investigação\" 25 para acessar \"Pacto Proibido\", que fornece um grande número de Pactos para aprimorar as habilidades do Despertador."
+    Text = "·Concluir Capítulo 1-2 Normal desbloqueado: \"Ruínas de Fusão\", pode-se obter materiais para o desenvolvimento do Corpo Desperto.\n·Concluir Capítulo 3-10 Normal desbloqueado: \"Existência Transcendental\", pode-se obter materiais para a melhoria da habilidade do Corpo Desperto.\n·Alcançar Nível 15 do Guardião desbloqueado: Segunda Roda do Destino.\n·Alcançar Nível 25 do Guardião desbloqueado: \"Compilação do tabu\", pode-se obter Mystik, aumentando a capacidade do Corpo Desperto."
   },
   LanguageConfig_SubPlotAvgPreviewItemName_CN = {
     Text = "Resumo do episódio{s1}"
@@ -7460,7 +7635,7 @@ Fase de Duelo-{25} Replay de Batalha
     Text = "\n<GrayState:(Disponível em {s1} dias {s2} horas)>"
   },
   LanguageConfig_SubplotFreeTips_CN = {
-    Text = "Durante o evento, <WeaponEffect_Num:\"Acesso Livre Limitado\"> conteúdo da investigação"
+    Text = "Durante o evento <WeaponEffect_Num:\"Acesso livre limitado\"> conteúdo da investigação"
   },
   LanguageConfig_SubplotJumpButton_CN = {
     Text = "Investigação"
@@ -7497,7 +7672,7 @@ Tempo restante:
     Text = "Selecionado<space=0.2em><color=#e1e1e1>{s1}/{s2}</color>"
   },
   LanguageConfig_SummonProbabilityUpDescFormat_CN = {
-    Text = "<SummonOrange:\"{s1}\"> Probabilidade de aquisição aumentada!"
+    Text = "<SummonOrange:\"{s1}\"> Aumenta a chance de obter!"
   },
   LanguageConfig_SummonRepetitiveAwaker_CN = {
     Text = "Corpo desperto repetido, convertido"
@@ -7515,7 +7690,7 @@ Tempo restante:
     Text = "Iniciar seleção"
   },
   LanguageConfig_SummonSelectAwakePanelDesc_CN = {
-    Text = "1. Mandato de Chronos: O Guardião pode selecionar 1 Despertar a partir da lista de Despertadores selecionáveis neste Evento de Despertar como o alvo para o despertar direcionado.\n2. Roda do Destino Recomendada: Após selecionar o Despertador, a Roda do Destino recomendada para esse Despertador será automaticamente selecionada!\n3. Probabilidade de Despertar AUMENTADA:\n· Cada vez que um SSR é obtido através do despertar, há uma chance de 33,33% de que seja o SSR Despertador selecionado ou a Roda do Destino recomendada para este período, e o Despertador e a Roda recomendada compartilharão a probabilidade AUMENTADA.\n· Se o SSR obtido neste despertar não for o SSR Despertador selecionado ou a Roda do Destino para este período, o próximo SSR obtido através do despertar será definitivamente o SSR Despertador selecionado ou a Roda do Destino para este período.\n· Se o mesmo item AUMENTADO for obtido através do despertar duas vezes seguidas, o próximo AUMENTADO obtido através do despertar será definitivamente outro item AUMENTADO para este período.\n4. Uma vez que o Despertador e sua Roda do Destino recomendada são selecionados, não podem ser alterados para o despertar direcionado neste período."
+    Text = "1. Mandato Cronológico:\nSelecione 1 Corpo Desperto da lista de Corpos Despertos disponíveis na atividade de Despertar do Mandato Cronológico desta edição.\n2. Roda do destino recomendada:\nApós selecionar o Corpo Desperto, a roda do destino recomendada para esse Corpo Desperto será automaticamente selecionada.\n3. Probabilidade de Despertar UP:\nCada vez que um SSR é obtido através do Despertar, há 33,33% de chance de ser o Corpo Desperto SSR selecionado ou a roda do destino recomendada escolhida nesta edição (probabilidade dividida igualmente).\nSe o SSR obtido não for o Corpo Desperto ou a roda do destino escolhidos, o próximo SSR será necessariamente um deles.\nSe o mesmo item UP (Corpo Desperto ou Roda) for obtido duas vezes consecutivas, o próximo UP será necessariamente o outro item.\n4. Trava de cabeça de seleção:\nUma vez que o Corpo Desperto e a Roda sejam selecionados, não será possível alterá-los nesta edição."
   },
   LanguageConfig_SummonSelectAwakerBtnUnClickTips_CN = {
     Text = "Selecione primeiro um Despertado"
@@ -7597,7 +7772,7 @@ Tempo restante:
     Text = "Após a seleção, não pode ser alterado neste período"
   },
   LanguageConfig_SummonType_17FinishSelect_CN = {
-    Text = "Confirmar Seleção"
+    Text = "Concluir seleção"
   },
   LanguageConfig_SummonType_17SelectPanelDesc_CN = {
     Text = "1. Despertar de Autosseleção Múltipla: Os Guardiões do segredo podem selecionar 5 Corpos Despertos da lista de Corpos Despertos disponíveis no evento de Despertar de Autosseleção Múltipla deste período. Os Corpos Despertos selecionados e suas Rodas do destino recomendadas servirão como a lista SSR para esta Atividade de Despertar.\n2. Cada vez que um SSR for obtido através do Despertar, há 100% de probabilidade de ser um dos Corpos Despertos selecionados ou suas Rodas do destino recomendadas para este período.\n3. Uma vez que os alvos de Taxa Aumentada sejam selecionados, os objetos de Despertar alvo não podem ser alterados neste período."
@@ -7640,7 +7815,7 @@ Tempo restante:
     Text = "Histórico de despertar"
   },
   LanguageConfig_Summon_LongDesc_Text1_CN = {
-    Text = "O seguinte conteúdo tem um [Probabilidade AUMENTADA!!!]"
+    Text = "Os seguintes conteúdos têm [probabilidade aumentada!!!]"
   },
   LanguageConfig_Summon_LongDesc_Text2_CN = {
     Text = "Os seguintes SSR representam 50% da taxa de todos os itens SSR."
@@ -7745,6 +7920,7 @@ Atividade de despertar]]
   LanguageConfig_TDJZMainDia1_CN = {
     Text = "A noite eterna está chegando, a luz será redimida"
   },
+  LanguageConfig_TagRemaining_CN = {Text = "Restante"},
   LanguageConfig_TalentActivationConditionPrompt_CN = {
     Text = "Condições de ativação necessárias"
   },
@@ -7906,7 +8082,7 @@ Atividade de despertar]]
     Text = "{s1} horas {s2} minutos"
   },
   LanguageConfig_Task_Dispatch_LeftTime_CN = {
-    Text = "Restante [Para Ser Deletado]"
+    Text = "Restante [a ser excluído]"
   },
   LanguageConfig_Task_Dispatch_Level_Tips_CN = {
     Text = "Nível de tarefas {s1}"
@@ -8026,10 +8202,10 @@ Atividade de despertar]]
     Text = "Sem Corpo Desperto"
   },
   LanguageConfig_TentacleModeSwitch1_CN = {
-    Text = "\"Surge\" é a posição atual do Tentáculo e não pode ser selecionada novamente."
+    Text = "\"Maré Alta\"é a postura atual dos tentáculos, não pode ser escolhida novamente"
   },
   LanguageConfig_TentacleModeSwitch2_CN = {
-    Text = "A quantidade atual de tentáculos permanentes é insuficiente, não é possível mudar para a postura \"Maré Furiosa\""
+    Text = "Número insuficiente de tentáculos permanentes, não pode mudar para a postura \"Torrente de Raiva\""
   },
   LanguageConfig_TentacleModeSwitch3_CN = {
     Text = "\"Mar Calmo\" em cooldown. {s1} turnos restantes"
@@ -8056,7 +8232,7 @@ Atividade de despertar]]
     Text = "Dano de tentáculo +{s1}"
   },
   LanguageConfig_TextActOpenTime_CN = {
-    Text = "\"s1\" estará disponível após {s2}."
+    Text = "\"s1\"será aberto após {s2}"
   },
   LanguageConfig_TextAlreadyReceivedAwaker_CN = {
     Text = "Despertado: {s1}"
@@ -8259,7 +8435,7 @@ Cada despertador tem uma capacidade poderosa que pode ser desbloqueada nas lojas
   },
   LanguageConfig_TrinketEquipped_CN = {Text = "Equipado"},
   LanguageConfig_TrinketFilterMainAttrTitle_CN = {
-    Text = "Atributo Principal: (Atributo principal depende da posição)"
+    Text = "Atributo Principal"
   },
   LanguageConfig_TrinketFilterPartTitle_CN = {Text = "Posição"},
   LanguageConfig_TrinketFilterSubAttrTitle_CN = {
@@ -8497,13 +8673,13 @@ Cada despertador tem uma capacidade poderosa que pode ser desbloqueada nas lojas
   },
   LanguageConfig_UltraPotencyCommingsoon_CN = {Text = "Aguarde"},
   LanguageConfig_UltraPotencyDesc_CN = {
-    Text = "Quando a Onda Psíquica do Despertador atinge +12, o \"Axioma Absoluto\" é ativado, concedendo efeitos únicos."
+    Text = "Quando o Desenvolvimento da personalidade do Corpo Desperto atinge +12, o \"Axioma Final\" é ativado, concedendo alguns efeitos únicos."
   },
   LanguageConfig_UltraPotencyKeywords_CN = {
-    Text = "<UltraPotencyKeywords:Regra Final>"
+    Text = "<UltraPotencyKeywords:A regra final>"
   },
   LanguageConfig_UltraPotencyLockedName_CN = {
-    Text = "Regra Final"
+    Text = "A regra final"
   },
   LanguageConfig_UnGotStr_CN = {
     Text = "Não obtido"
@@ -8552,10 +8728,10 @@ Cada despertador tem uma capacidade poderosa que pode ser desbloqueada nas lojas
     Text = "Na fila para entrar no campus, por favor, aguarde"
   },
   LanguageConfig_WaitngTimeout2_CN = {
-    Text = "Tempo de espera esgotado..."
+    Text = "Tempo de correspondência excedido..."
   },
   LanguageConfig_WaitngTimeout_CN = {
-    Text = "Tempo de espera esgotado..."
+    Text = "Tempo de correspondência excedido..."
   },
   LanguageConfig_WakeFromSleep_CN = {
     Text = "Estou chegando!"
@@ -8699,7 +8875,7 @@ Cada despertador tem uma capacidade poderosa que pode ser desbloqueada nas lojas
     Text = "Estrelas de desafio atingidas"
   },
   LanguageConfig_WeeklyBossInstructions_CN = {
-    Text = "\n<Title:Contagem de Recompensas>\n·A contagem de recompensas é reiniciada toda segunda-feira às 9 AM (GMT+8). Completar qualquer nível de \"Dominínio Arcano\" consumirá 1 contagem de recompensa para receber a recompensa da tarefa. \n·Contagens de recompensa não utilizadas não serão acumuladas para a próxima semana.\n\n<Title:Reencenar>\n·Desbloquear recordações após completar pela primeira vez o desafio do nível \"Dominínio Arcano\" consumirá 1 contagem de recompensa e concederá diretamente a recompensa da tarefa.\n·Se um nível de alta dificuldade for limpo com três estrelas, o progresso dos níveis de dificuldade mais baixos será automaticamente marcado como completado com três estrelas."
+    Text = "\n<Title:Número de Recompensas>\nO número de recompensas é redefinido toda segunda-feira às 9h (GMT+8). Ao completar qualquer nível de \"Existência Transcendental\", você consumirá 1 vez do número de recompensas para ganhar a recompensa da missão.\nAs recompensas não utilizadas não serão transferidas para a próxima semana.\n\n<Title:Recriar>\nRecriar será desbloqueado após completar pela primeira vez o desafio do nível de \"Existência Transcendental\". Recriar consumirá 1 vez do número de recompensas e você receberá diretamente a recompensa da missão.\nSe você completar um nível de dificuldade mais alta com três estrelas, o progresso dos níveis de dificuldade mais baixos será automaticamente marcado como três estrelas."
   },
   LanguageConfig_WeeklyBossRemainTimes_CN = {
     Text = "Esta semana \"Existência Transcendental\" tentativas restantes:<color={s1}>{s2}</color>/{s3}"
@@ -8746,7 +8922,7 @@ Cada despertador tem uma capacidade poderosa que pode ser desbloqueada nas lojas
   },
   LanguageConfig_WorldstageShopRelicStrengthTitle_CN = {Text = "Ritual"},
   LanguageConfig_WorldstageShopRelicStrength_CN = {
-    Text = "Gaste sigilo negro para aumentar uma relíquia de prata para ouro, cada aumento custa mais sigilo negro."
+    Text = "Melhore Criações de prata para Douradas com Marcas Negras. O custo aumenta após cada melhoria."
   },
   LanguageConfig_XLMainDia1_CN = {
     Text = "Hum, só vocês"
@@ -8785,13 +8961,13 @@ Cada despertador tem uma capacidade poderosa que pode ser desbloqueada nas lojas
     Text = "O número de personagens que você pode criar atingiu o limite"
   },
   LanguageConfig_risk_error_msg_maliciousAction_CN = {
-    Text = "Detectada violação. Por favor, contate [Serviço ao Cliente] para apelar."
+    Text = "Comportamento irregular detectado. Entre em contato com o suporte ao cliente através da [entrada de suporte]"
   },
   LanguageConfig_risk_error_msg_maliciousEnv_CN = {
-    Text = "Problema no dispositivo ou rede, tente novamente mais tarde"
+    Text = "Problema de dispositivo ou rede detectado. Tente novamente mais tarde."
   },
   LanguageConfig_risk_error_msg_requestLimit_CN = {
-    Text = "Sistema ocupado, tente novamente."
+    Text = "O sistema está ocupado. Tente novamente mais tarde."
   },
   LanguageConfig_setUp_CN = {
     Text = "Configurações"

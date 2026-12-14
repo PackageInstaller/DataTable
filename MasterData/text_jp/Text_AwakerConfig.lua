@@ -13,10 +13,10 @@ local Text_AwakerConfig = readonly({
     Text = "戦慄するほどの美しさを見つめよ。彼女は貴方を「愛」している、彼の方は永遠に、永遠に貴方に「寄り添う」だろう。"
   },
   AwakerConfig_125346_VoiceActor = {
-    Text = "田中理恵"
+    Text = "田中 理恵"
   },
   AwakerConfig_130226_AwakerIntroduction = {
-    Text = "・すべてが血肉に侵蝕され、日常が歪み乱れるとき、嘶く雑音の中で、タンポポはこの荒野に舞い降りた。\n・手を伸ばして、彼女の手を取って。愛は表象を突き破り、あなたとあなたの愛する人を、再び繋ぎ止める。\n・「沙耶の歌」は味方一人を選んで大量のカードをコピーし山札に加えます。<DevouredIconKeywords:捕食>の発動や「生体擬態」が生成した「羽種」の消費によりコピーしたカードを強化でき、「血脂爛漫」はこれらのカードを素早く手札に引き込み、敵に大量の「侵蝕」を付与します。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発3の沙耶とロータンが出撃します。戦闘開始時、沙耶は200点の狂気、4層の「羽種」、500点の力を獲得します。ターン開始時、「胚胎」1枚を手札に加え、カードを3枚引き、行動力を3点獲得し、すべての覚醒体は50の狂気を獲得します。"
+    Text = "・すべてが血肉に侵蝕され、日常が歪み乱れるとき、嘶く雑音の中で、タンポポはこの荒野に舞い降りた。\n・手を伸ばして、彼女の手を取って。愛は表象を突き破り、あなたとあなたの愛する人を、再び繋ぎ止める。\n・「沙耶の歌」は味方一人を選んで大量のカードをコピーし山札に加えます。捕食の発動や「生体擬態」が生成した「羽種」の消費によりコピーしたカードを強化でき、「血脂爛漫」はこれらのカードを素早く手札に引き込み、敵に大量の「侵蝕」を付与します。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発3の沙耶とロータンが出撃します。戦闘開始時、沙耶は200点の狂気、4層の「羽種」、500点の力を獲得します。ターン開始時、「胚胎」1枚を手札に加え、カードを3枚引き、行動力を3点獲得し、すべての覚醒体は50の狂気を獲得します。"
   },
   AwakerConfig_130226_Gender = {Text = "女性"},
   AwakerConfig_130226_Introduction = {
@@ -25,13 +25,8 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_130226_SummonSlogan = {
     Text = "すべてのタンポポが風に散ったとき、愛の名のもとに、わたしたちはまた巡り会う。"
   },
-  AwakerConfig_130226_VoiceActor = {Text = "川村緑"},
-  AwakerConfig_130384_Gender = {Text = "女性"},
-  AwakerConfig_130384_Name = {
-    Text = "ツァトゥグア"
-  },
-  AwakerConfig_130384_Title = {
-    Text = "ツァトゥグア"
+  AwakerConfig_130226_VoiceActor = {
+    Text = "川村 みどり"
   },
   AwakerConfig_130901_AwakerIntroduction = {
     Text = "·友情を求める明るい少女は、仲間の狂気解放から鼓舞を受け、攻撃を放って仲間と協力して敵を追撃します。\n·彼女の細い体に似合わない恐ろしい大砲は、渇望するようにエネルギーを捕食し、拘束が解除された時に発生する渦流は周囲のすべてを瞬時に平らにします。\n·今回のステージでは、レベル50、スキルレベル5、霊知啓発3のモスクとラモンナ、オジールが出撃し、バトル開始時に200ポイントの触腕ダメージを獲得し、ターン開始時に3枚のカードを引き、3ポイントの行動力を獲得します。モスク以外の覚醒体は50ポイントの狂気を獲得します。"
@@ -46,7 +41,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_130901_Title = {Text = "モス"},
   AwakerConfig_130901_VoiceActor = {
-    Text = "松元菜々海"
+    Text = "松元 菜々海"
   },
   AwakerConfig_130901_Weight = {
     Text = "身体構成が特殊なため、計測不能"
@@ -61,6 +56,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132340_Title = {
     Text = "禁忌実験体"
   },
+  AwakerConfig_132340_VoiceActor = {Text = "まるな"},
   AwakerConfig_132374_Gender = {Text = "男性"},
   AwakerConfig_132374_Introduction = {
     Text = "奇妙な使命を持つ電子幽霊。その真の姿を目にした者はごくわずか。"
@@ -71,6 +67,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132374_Title = {
     Text = "禁忌実験体"
   },
+  AwakerConfig_132374_VoiceActor = {Text = "まるな"},
   AwakerConfig_132375_Gender = {Text = "男性"},
   AwakerConfig_132375_Introduction = {
     Text = "奇妙な使命を持つ電子幽霊。その真の姿を目にした者はごくわずか。"
@@ -81,6 +78,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132375_Title = {
     Text = "禁忌実験体"
   },
+  AwakerConfig_132375_VoiceActor = {Text = "まるな"},
   AwakerConfig_132376_Gender = {Text = "男性"},
   AwakerConfig_132376_Introduction = {
     Text = "奇妙な使命を持つ電子幽霊。その真の姿を目にした者はごくわずか。"
@@ -91,6 +89,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132376_Title = {
     Text = "禁忌実験体"
   },
+  AwakerConfig_132376_VoiceActor = {Text = "まるな"},
   AwakerConfig_141302_AwakerIntroduction = {
     Text = "·失われざる地の統御者にして領主、その眼に映るものは全て、永遠に従う民へと変わる。\n·哨笛が鳴り響けば、巣から溢れ出す「囚魘」は彼の使い勝手の良い狩猟道具。力を奪い尽くされた敵は、取り囲まれながら深淵へと落ちていき、かくして永遠の国に新たな一員が加わる。\n·本ステージでは、レベル50、スキルレベル5、霊知啓発3のポントスを出撃させ、戦闘開始時に触腕ダメージ100を獲得し、ポントスは狂気75・「包囲狩猟」3層を獲得する。ターン開始時、カードを3枚引き、全ての覚醒体が狂気20を獲得する。"
   },
@@ -108,7 +107,7 @@ local Text_AwakerConfig = readonly({
     Text = "ポントス"
   },
   AwakerConfig_141302_VoiceActor = {
-    Text = "諏訪部順一"
+    Text = "諏訪部 順一"
   },
   AwakerConfig_141302_Weight = {
     Text = "測定不能"
@@ -116,6 +115,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_143941_Gender = {Text = "女性"},
   AwakerConfig_143941_Name = {Text = "太歳"},
   AwakerConfig_143941_Title = {Text = "太歳"},
+  AwakerConfig_143941_VoiceActor = {Text = "まるな"},
   AwakerConfig_145363_AwakerIntroduction = {
     Text = "·戦いのために生まれた戦士であり、強大な敵であるほど彼女の興奮をかき立てる。合璧沉鲸の巨剣を持ち、彼女は全てを捕食し、全てを征服する。\n·今回のステージでは、レベル50、スキルレベル5、霊知啓発3の蝕滅・ロータンとラモンナ、オジールを連れて出撃する。\n·この戦闘中、守秘者の最大ライフが2倍になる。ターン開始時に「啓示」を1枚手札に加え、全ての覚醒体が20点の狂気を獲得する。"
   },
@@ -134,7 +134,7 @@ local Text_AwakerConfig = readonly({
     Text = "蝕滅・ロータン"
   },
   AwakerConfig_145363_VoiceActor = {
-    Text = "宮園美海"
+    Text = "宮園 美海"
   },
   AwakerConfig_147397_Characteristic = {
     Text = "カード強化 力量奪取"
@@ -148,9 +148,64 @@ local Text_AwakerConfig = readonly({
     Text = "暮星・ティンクト"
   },
   AwakerConfig_147397_VoiceActor = {
-    Text = "岡本美歌"
+    Text = "岡本 美歌"
   },
   AwakerConfig_147397_Weight = {Text = "50kg"},
+  AwakerConfig_148578_AwakerIntroduction = {
+    Text = "·かつて無念の死を遂げた騎士。今も体内には制御不能な黒い泥が渦巻いており、新たに見出した守るべきもののために戦う。\n·「暗流」が蓄積するにつれてダメージは増大するが、自身が受ける負荷も重くなっていく。決定的な瞬間には「暗流」をすべて守りの力へと変える。\n·本ステージでは、レベル50、スキルレベル5、啓霊3の負誓・オジールを編成して出撃し、ターン開始時にカードを3枚引き、算力を3獲得、すべての啓醒体が狂気を20獲得する。"
+  },
+  AwakerConfig_148578_Gender = {Text = "男性"},
+  AwakerConfig_148578_Introduction = {
+    Text = "あの誘惑に満ちたささやきに耳を貸してはならない。それはあなたを地獄へと引きずり下ろすだろう。道はすでに目の前で分かたれている。殺戮へ進むか、それともガーディアンとなるか、答えはあなたの心の中にある。"
+  },
+  AwakerConfig_148578_Name = {
+    Text = "負誓・オジール"
+  },
+  AwakerConfig_148578_SummonSlogan = {
+    Text = "騎士は再び、打ち倒せぬ影へと盾と槍を構えた。彼は己のために栄光を勝ち取るか、あるいは死を迎える。"
+  },
+  AwakerConfig_148578_Title = {
+    Text = "負誓・オジール"
+  },
+  AwakerConfig_148578_VoiceActor = {
+    Text = "音羽 里奏"
+  },
+  AwakerConfig_151844_AwakerIntroduction = {
+    Text = "·普段はのんびりしているが博識な魔女。様々な効果を持つ薬を調合し、味方を支援したり敵を妨害したりできるが、行動するたびに短い間眠りに落ちてしまう。\n·大切な人が脅かされ傷つけられると、普段の無関心さから一変し、身の毛もよだつような力を爆発させる。どんな敵も彼女の怒りを受けて無事では済まない。\n·本ステージでは、レベル50、スキルレベル5、霊知啓発3のヴィヴィアンとロータンを連れて出撃し、戦闘開始時に力を300獲得、毎ターン追加で2枚ドローし、行動力を2獲得する。"
+  },
+  AwakerConfig_151844_Gender = {Text = "女性"},
+  AwakerConfig_151844_Introduction = {
+    Text = "女巫の眠りを絶対に邪魔しないでください。彼女は抑えきれないほどの怒りを浴びせてきます。"
+  },
+  AwakerConfig_151844_Name = {
+    Text = "ヴィヴィアン"
+  },
+  AwakerConfig_151844_SummonSlogan = {
+    Text = "生存者なしの大災厄が来るって？まあ、いいか、いいか。とりあえず彼女にもう一眠りさせて……"
+  },
+  AwakerConfig_151844_Title = {
+    Text = "ヴィヴィアン"
+  },
+  AwakerConfig_151844_VoiceActor = {
+    Text = "優月 和香"
+  },
+  AwakerConfig_151844_Weight = {
+    Text = "礼儀正しいですか？"
+  },
+  AwakerConfig_153811_Gender = {Text = "男性"},
+  AwakerConfig_153811_Introduction = {
+    Text = "一時的なテキスト"
+  },
+  AwakerConfig_153811_Name = {
+    Text = "神王・トゥルー"
+  },
+  AwakerConfig_153811_SummonSlogan = {
+    Text = "一時的なテキスト"
+  },
+  AwakerConfig_153811_Title = {
+    Text = "神王・トゥルー"
+  },
+  AwakerConfig_153811_VoiceActor = {Text = "まるな"},
   AwakerConfig_15560_AwakerIntroduction = {
     Text = "・霊知覚醒と指令カードを通じて素早く<RetaliateIconKeywords:反撃>を蓄積でき、与えるダメージが高いほど、獲得する<RetaliateIconKeywords:反撃>も多くなる。\n・現在の<RetaliateIconKeywords:反撃>が高いほど、狂気解放が与える範囲ダメージが高くなる。敵が1体のみの場合、狂気解放はさらに追加で1回ダメージを与える。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したパンディアが出撃し、敵は最初のターンに強化を獲得する。"
   },
@@ -171,7 +226,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15560_Title = {
     Text = "パンディア"
   },
-  AwakerConfig_15560_VoiceActor = {Text = "橘ゆき"},
+  AwakerConfig_15560_VoiceActor = {Text = "橘 ゆき"},
   AwakerConfig_15560_Weight = {Text = "39kg"},
   AwakerConfig_15562_AwakerIntroduction = {
     Text = "・ターン終了時、「緑炎」が手札または超次元空間にある場合、<DerivativeCardKeywords_19:「腐敗した緑炎」>にアップグレードされる。アップグレード後は、より高いダメージと<IntoxicationIconKeywords:毒>を与えることができる。\n・多段ダメージに直面した際、「誘蛾の炎」で複数の「緑炎」を獲得できる。\n・狂気解放は手札にあるすべてのリッツのカードを行動力消費なしで発動できる。大量の「緑炎」を蓄積すると、超高火力の爆発ダメージを与えることが可能になる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したリッツが出撃し、毎ターン7点の<PowerIconKeywords:力>と15狂気を獲得、超次元ターン開始後にさらに100狂気を獲得する。敵は最初の1ターンの間、強化される。"
@@ -190,7 +245,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15562_Title = {Text = "リッツ"},
   AwakerConfig_15562_VoiceActor = {
-    Text = "青池優花"
+    Text = "青池 優花"
   },
   AwakerConfig_15563_AwakerIntroduction = {
     Text = "・カードと狂気解放を使用して、触腕に爆発的な成長をもたらす。\n・触腕発動の能力を利用して、敵に大ダメージを与える。\n・本ステージでは追加の行動力と狂気を獲得できる。"
@@ -213,7 +268,7 @@ local Text_AwakerConfig = readonly({
     Text = "トゥルー"
   },
   AwakerConfig_15563_VoiceActor = {
-    Text = "宮園美海"
+    Text = "宮園 美海"
   },
   AwakerConfig_15563_Weight = {Text = "32kg"},
   AwakerConfig_15564_AwakerIntroduction = {
@@ -235,6 +290,9 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15564_Title = {
     Text = "ゴリアテ"
+  },
+  AwakerConfig_15564_VoiceActor = {
+    Text = "木下 章嗣"
   },
   AwakerConfig_15565_AwakerIntroduction = {
     Text = "・強力な防護と<RetaliateIconKeywords:反撃>を蓄積する能力を持ち、霊知覚醒後、その能力はさらに一段階向上する。\n・現在のシールドが高いほど、狂気解放で獲得するシールドが多くなる。現在の<RetaliateIconKeywords:反撃>が高いほど、狂気解放が与える範囲ダメージが高くなる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したナウティラとドールが出撃し、毎ターン10狂気を獲得、敵は最初のターンに強化を獲得する。"
@@ -277,6 +335,9 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15566_Title = {
     Text = "シレスト"
   },
+  AwakerConfig_15566_VoiceActor = {
+    Text = "藤崎 桃子"
+  },
   AwakerConfig_15567_AwakerIntroduction = {
     Text = "・鎖を自在に操って敵を攻撃し、ダメージを与えると同時に大量の<BleedingIconKeywords:出血>を付与する。\n・事前に手札を蓄え、タイミングを見計らって狂気解放を発動し強力なバフを獲得、<DevouredIconKeywords:吞噬>効果と組み合わせて自身のすべてのカードの行動力消費を減少させる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動した血ノ鎖・ヘロットが出撃し、初期ライフは40%、ターン終了時に50狂気と100胚胎融合度を獲得する。"
   },
@@ -311,7 +372,7 @@ local Text_AwakerConfig = readonly({
     Text = "環行・ラモンナ"
   },
   AwakerConfig_15568_VoiceActor = {
-    Text = "山本亜衣"
+    Text = "山本 亜衣"
   },
   AwakerConfig_15568_Weight = {Text = "46kg"},
   AwakerConfig_15569_Characteristic = {
@@ -332,7 +393,7 @@ local Text_AwakerConfig = readonly({
     Text = "ロータン"
   },
   AwakerConfig_15569_VoiceActor = {
-    Text = "宮園美海"
+    Text = "宮園 美海"
   },
   AwakerConfig_15569_Weight = {Text = "25t"},
   AwakerConfig_15570_Characteristic = {
@@ -349,7 +410,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15570_Title = {Text = "ドール"},
   AwakerConfig_15570_VoiceActor = {
-    Text = "魚谷佳代"
+    Text = "魚谷 佳代"
   },
   AwakerConfig_15570_Weight = {Text = "40kg"},
   AwakerConfig_15571_AwakerIntroduction = {
@@ -369,7 +430,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15571_Title = {Text = "カレン"},
   AwakerConfig_15571_VoiceActor = {
-    Text = "二ノ宮雪乃"
+    Text = "二ノ宮 雪乃"
   },
   AwakerConfig_15571_Weight = {Text = "45kg"},
   AwakerConfig_15572_AwakerIntroduction = {
@@ -392,7 +453,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15572_Title = {
     Text = "カーシア"
   },
-  AwakerConfig_15572_VoiceActor = {Text = "七緒凛"},
+  AwakerConfig_15572_VoiceActor = {Text = "七緒 凜"},
   AwakerConfig_15572_Weight = {Text = "45kg"},
   AwakerConfig_15573_Characteristic = {
     Text = "複数ダメージ    防御貫通"
@@ -412,7 +473,7 @@ local Text_AwakerConfig = readonly({
     Text = "オレッタ"
   },
   AwakerConfig_15573_VoiceActor = {
-    Text = "田村ゆかり"
+    Text = "田村 ゆかり"
   },
   AwakerConfig_15573_Weight = {Text = "20kg"},
   AwakerConfig_15574_AwakerIntroduction = {
@@ -436,7 +497,7 @@ local Text_AwakerConfig = readonly({
     Text = "ティンクト"
   },
   AwakerConfig_15574_VoiceActor = {
-    Text = "岡本美歌"
+    Text = "岡本 美歌"
   },
   AwakerConfig_15574_Weight = {Text = "50kg"},
   AwakerConfig_15575_AwakerIntroduction = {
@@ -459,6 +520,9 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15575_Title = {
     Text = "ファロス"
   },
+  AwakerConfig_15575_VoiceActor = {
+    Text = "藤崎 桃子"
+  },
   AwakerConfig_15576_AwakerIntroduction = {
     Text = "・独自の防護能力を持ち、敵のダメージを<SacrificeKeyWord:献上>に変換する。\n・カードを使用すると触腕上限を無視した触腕数を獲得できる。\n・柔軟に<SacrificeKeyWord:献上>を前借りして防御に変換することで、より強力な短期戦力を得られる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動した「マーフィー」が出撃する。"
   },
@@ -468,7 +532,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15576_Gender = {Text = "女性"},
   AwakerConfig_15576_Height = {Text = "144cm"},
   AwakerConfig_15576_Introduction = {
-    Text = "<SummonBlue:『星辰の正位置』獲得報酬UP>\n「献上」を伴いつつ高ダメージを耐え、触腕の総攻撃を指揮する。"
+    Text = "『星辰の正位置』獲得報酬UP\n「献上」を伴いつつ高ダメージを耐え、触腕の総攻撃を指揮する。"
   },
   AwakerConfig_15576_Name = {
     Text = "マーフィー"
@@ -482,7 +546,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15576_VoiceActor = {Text = "大内 茜"},
   AwakerConfig_15576_Weight = {Text = "42kg"},
   AwakerConfig_15577_AwakerIntroduction = {
-    Text = "・狂気解放は味方に永続的な死亡抵抗を提供できる。\n・死亡抵抗発動後、防御能力と回復能力が増加する。\n・霊知覚醒と指令カードにより大量の反撃を獲得し、敵の<PowerIconKeywords:力量>を削弱でき、複数の敵や複数ダメージに対して有利になる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したファイントが出撃し、毎ターン30の<EmbryoFusionIconKeywords:胚胎融合>と10狂気を獲得する。敵は最初の2ターンの間、強化される。"
+    Text = "·狂気解放は味方に永続のデスレジスタンスを付与できる。\n·デスレジスタンス発動後、防御能力と回復能力が上昇する。\n·霊知啓発と指令カードで大量のカウンターを獲得しつつ敵の<PowerIconKeywords:力>を弱体化でき、複数の敵や連続攻撃に対して有利に立ち回れる。\n·本ステージでは、レベル50、スキルレベル5、霊知啓発3のファイントを編成して出撃し、毎ターン<EmbryoFusionIconKeywords:胎児融合>を30、狂気を10獲得する。敵は最初の2ターンの間強化される。"
   },
   AwakerConfig_15577_Characteristic = {
     Text = "死亡抵抗 力を奪う"
@@ -516,6 +580,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15578_Title = {
     Text = "ジェンキン"
   },
+  AwakerConfig_15578_VoiceActor = {Text = "まるな"},
   AwakerConfig_15578_Weight = {Text = "30kg"},
   AwakerConfig_15579_AwakerIntroduction = {
     Text = "・強力な防護と狂気を提供する能力を持つ。\n・狂気解放は、他の覚醒体1体により多くの狂気を獲得させ、より多くの狂気解放を発動させることができ、1ターンで連続して狂気解放を発動することも可能。\n・霊知覚醒により、シールド付与時に反撃を獲得でき、多段攻撃の敵に対しても反撃能力を持つ。\n本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したウインクルとロータンが出撃し、試遊戦闘中にバフを獲得、敵は最初の1ターンの間、強化される。"
@@ -537,7 +602,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15579_Title = {
     Text = "ウインクル"
   },
-  AwakerConfig_15579_VoiceActor = {Text = "七緒凛"},
+  AwakerConfig_15579_VoiceActor = {Text = "七緒 凜"},
   AwakerConfig_15579_Weight = {Text = "56kg"},
   AwakerConfig_15580_AwakerIntroduction = {
     Text = "・指令カードを通じて敵に素早く<IntoxicationIconKeywords:毒>を蓄積させ、狂気解放を使用して敵の<IntoxicationIconKeywords:毒>効果を誘発し、大ダメージを与える。\n・「夜潮洶湧」が与えるダメージと毒は症状カードを出すたびに成長する。\n・狂気解放が付与する毒は使用回数に応じて増加する。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したニムフィーアが出撃し、戦闘開始時に症状カードを3枚獲得する。"
@@ -560,7 +625,7 @@ local Text_AwakerConfig = readonly({
     Text = "ニムフィーア"
   },
   AwakerConfig_15580_VoiceActor = {
-    Text = "東海林亜祐"
+    Text = "東海林 亜祐"
   },
   AwakerConfig_15580_Weight = {Text = "41kg"},
   AwakerConfig_15581_AwakerIntroduction = {
@@ -580,7 +645,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15581_Title = {Text = "リリー"},
   AwakerConfig_15581_VoiceActor = {
-    Text = "盛恵里花"
+    Text = "盛 恵里花"
   },
   AwakerConfig_15581_Weight = {Text = "154kg"},
   AwakerConfig_15582_AwakerIntroduction = {
@@ -604,7 +669,7 @@ local Text_AwakerConfig = readonly({
     Text = "ミリアム"
   },
   AwakerConfig_15582_VoiceActor = {
-    Text = "北崎ひとみ"
+    Text = "北﨑 ひとみ"
   },
   AwakerConfig_15582_Weight = {Text = "50kg"},
   AwakerConfig_15583_AwakerIntroduction = {
@@ -623,7 +688,7 @@ local Text_AwakerConfig = readonly({
     Text = "気をつけて、彼女の悲しみは薔薇の棘よりも痛い。"
   },
   AwakerConfig_15583_Title = {Text = "オルラ"},
-  AwakerConfig_15583_VoiceActor = {Text = "橘ゆき"},
+  AwakerConfig_15583_VoiceActor = {Text = "橘 ゆき"},
   AwakerConfig_15583_Weight = {Text = "40kg"},
   AwakerConfig_15584_AwakerIntroduction = {
     Text = "\n・ライフが低いほど、ダメージと回復が強くなる。\n・事前に胚胎を蓄え、無限<DevouredIconKeywords:吞噬>の狂気解放で一度に大量のダメージを与える。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したソレールが出撃し、初期ライフは40%。"
@@ -646,7 +711,7 @@ local Text_AwakerConfig = readonly({
     Text = "ソレール"
   },
   AwakerConfig_15584_VoiceActor = {
-    Text = "田村ゆかり"
+    Text = "田村 ゆかり"
   },
   AwakerConfig_15584_Weight = {Text = "59kg"},
   AwakerConfig_15585_Characteristic = {
@@ -668,6 +733,9 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15585_Title = {
     Text = "オジール"
   },
+  AwakerConfig_15585_VoiceActor = {
+    Text = "音羽 里奏"
+  },
   AwakerConfig_15585_Weight = {Text = "30kg"},
   AwakerConfig_15586_AwakerIntroduction = {
     Text = "・強力な<RetaliateIconKeywords:反撃>能力と、追加で躍遷をトリガーする独特な効果を持つ。\n・カードを使用して「夢引き」を蓄積し、柔軟に「夢引き」を消費して自身の能力を強化する。\n・<RetaliateIconKeywords:反撃>を積み重ね、敵を弱体化し、<RetaliateIconKeywords:反撃>でダメージを増加させる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したワンダが出撃する。"
@@ -678,13 +746,16 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15586_Gender = {Text = "女性"},
   AwakerConfig_15586_Height = {Text = "170cm"},
   AwakerConfig_15586_Introduction = {
-    Text = "<SummonPurple:『燃える饗宴』獲得報酬UP>\n体に棘をまとい大量の反撃を重ねて侵入者を貫き、棘を振るってダメージを与える。"
+    Text = "『燃える饗宴』獲得報酬UP\n体に棘をまとい大量の反撃を重ねて侵入者を貫き、棘を振るってダメージを与える。"
   },
   AwakerConfig_15586_Name = {Text = "ワンダ"},
   AwakerConfig_15586_SummonSlogan = {
     Text = "盲目の奴隷は厳かに誓い、高貴な律令を唱えた。彼女に近づき、従い……そして永遠に愛する。"
   },
   AwakerConfig_15586_Title = {Text = "ワンダ"},
+  AwakerConfig_15586_VoiceActor = {
+    Text = "本多 真梨子"
+  },
   AwakerConfig_15586_Weight = {Text = "55kg"},
   AwakerConfig_15587_AwakerIntroduction = {
     Text = "・狂気解放は、このターン中に「攻撃」が与えるダメージを大幅に増加させることができる。\n・手札の「攻撃」が多いほど、「破鎖の一撃」のダメージはより高くなり、獲得する<PowerIconKeywords:力量>ボーナスもより高くなる。狂気解放と組み合わせることで、一度に大ダメージを与えることができる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したヘロットが出撃し、戦闘開始時に「攻撃」を3枚獲得し、毎ターン30の<EmbryoFusionIconKeywords:胚胎融合>、10狂気、6点の<PowerIconKeywords:力量>を獲得する。敵は最初の1ターンの間、強化される。"
@@ -722,7 +793,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15588_Title = {Text = "アルバ"},
   AwakerConfig_15588_VoiceActor = {
-    Text = "二ノ宮雪乃"
+    Text = "二ノ宮 雪乃"
   },
   AwakerConfig_15588_Weight = {Text = "65kg"},
   AwakerConfig_15589_AwakerIntroduction = {
@@ -744,6 +815,9 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15589_Title = {
     Text = "偽誕・マーフィー"
+  },
+  AwakerConfig_15589_VoiceActor = {
+    Text = "能登 麻美子"
   },
   AwakerConfig_15589_Weight = {Text = "42kg"},
   AwakerConfig_15590_AwakerIntroduction = {
@@ -767,7 +841,7 @@ local Text_AwakerConfig = readonly({
     Text = "ダフォダイル"
   },
   AwakerConfig_15590_VoiceActor = {
-    Text = "小清水亜美"
+    Text = "小清水 亜美"
   },
   AwakerConfig_15590_Weight = {Text = "60kg"},
   AwakerConfig_15591_Characteristic = {
@@ -786,6 +860,9 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15591_Title = {
     Text = "アイギス"
+  },
+  AwakerConfig_15591_VoiceActor = {
+    Text = "山本 彩乃"
   },
   AwakerConfig_15591_Weight = {Text = "32kg"},
   AwakerConfig_15592_AwakerIntroduction = {
@@ -808,6 +885,9 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15592_Title = {
     Text = "サンガー"
   },
+  AwakerConfig_15592_VoiceActor = {
+    Text = "音羽 里奏"
+  },
   AwakerConfig_15592_Weight = {Text = "80kg"},
   AwakerConfig_15593_AwakerIntroduction = {
     Text = "・「鼠たちの集結」は行動力を消費して<DerivativeCardKeywords_12:「鼠たちの突撃」>を生成する。消費する行動力が多いほど、ダメージ回数はより高くなる。行動力を蓄積することで、一度に超高ダメージを出すことができる。\n・「ブラウン出撃！」を使用するたび、「ブラウン出撃！」と<DerivativeCardKeywords_12:「鼠たちの突撃」>のダメージが上昇する。\n・狂気解放と霊知覚醒は、ジェンキンのクリティカル率とクリティカルダメージを上昇させ、その火力をさらに強化することができる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したジェンキンが出撃し、毎ターン<DerivativeCardKeywords_4:「啓示」>を1枚獲得、敵は最初のターンに強化される。"
@@ -829,6 +909,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15593_Title = {
     Text = "ジェンキン"
   },
+  AwakerConfig_15593_VoiceActor = {Text = "まるな"},
   AwakerConfig_15593_Weight = {Text = "30kg"},
   AwakerConfig_15594_AwakerIntroduction = {
     Text = "・強力なライフ回復と<RetaliateIconKeywords:反撃>を蓄積する能力を持ち、多段ダメージの敵に対して優れたパフォーマンスを発揮する。\n・狂気解放と「逆鱗の護り」は、より多くの<RetaliateIconKeywords:反撃>ダメージを与えることができる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したカエクスが出撃し、毎ターン10狂気を獲得し、敵は最初の1ターンの間、強化される。"
@@ -850,6 +931,9 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15594_Title = {
     Text = "カエクス"
   },
+  AwakerConfig_15594_VoiceActor = {
+    Text = "星乃 圭吾"
+  },
   AwakerConfig_15594_Weight = {Text = "52kg"},
   AwakerConfig_15595_Characteristic = {
     Text = "カード検索    複数ダメージ"
@@ -869,7 +953,7 @@ local Text_AwakerConfig = readonly({
     Text = "ラモンナ"
   },
   AwakerConfig_15595_VoiceActor = {
-    Text = "山本亜衣"
+    Text = "山本 亜衣"
   },
   AwakerConfig_15595_Weight = {Text = "46kg"},
   AwakerConfig_15596_AwakerIntroduction = {
@@ -889,7 +973,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15596_Title = {Text = "タイス"},
   AwakerConfig_15596_VoiceActor = {
-    Text = "山本亜衣"
+    Text = "山本 亜衣"
   },
   AwakerConfig_15596_Weight = {Text = "68kg"},
   AwakerConfig_15597_AwakerIntroduction = {
@@ -909,7 +993,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15597_Title = {Text = "レーア"},
   AwakerConfig_15597_VoiceActor = {
-    Text = "小坂ほのか"
+    Text = "小坂 ほのか"
   },
   AwakerConfig_15597_Weight = {Text = "41kg"},
   AwakerConfig_15598_AwakerIntroduction = {
@@ -933,7 +1017,7 @@ local Text_AwakerConfig = readonly({
     Text = "ユウハシュ"
   },
   AwakerConfig_15598_VoiceActor = {
-    Text = "森田絵音"
+    Text = "森田 絵音"
   },
   AwakerConfig_15598_Weight = {Text = "86kg"},
   AwakerConfig_15599_AwakerIntroduction = {
@@ -956,6 +1040,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15599_Title = {
     Text = "サルバドル"
   },
+  AwakerConfig_15599_VoiceActor = {Text = "楠 大典"},
   AwakerConfig_15599_Weight = {Text = "75kg"},
   AwakerConfig_15600_AwakerIntroduction = {
     Text = "・強力な防護と<IntoxicationIconKeywords:中毒>を付与する能力を持ち、捕食を発動すると永続的な攻防成長を獲得できる。\n・「不耐の施し」は現在の<EmbryoFusionIconKeywords:胚胎融合>を倍増させる能力を持つ。\n・捕食発動時、「蒼白の旋回」は捨て札から手札に戻り、1ターンに複数回使用できる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したアグリッパが出撃し、毎ターン30の<EmbryoFusionIconKeywords:胚胎融合>、10狂気を獲得する。"
@@ -977,6 +1062,9 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15600_Title = {
     Text = "アグリッパ"
   },
+  AwakerConfig_15600_VoiceActor = {
+    Text = "石川 明日菜"
+  },
   AwakerConfig_15600_Weight = {Text = "41kg"},
   AwakerConfig_15601_AwakerIntroduction = {
     Text = "・抑鬱人格と躁狂人格2つのモードを持ち、初期は抑鬱人格。狂気解放の発動でモードが切り替わり、カード効果が変わる。\n・狂気解放と霊知覚醒は、界域ごとに独自の効果を持つ。さらに、狂気解放は抑鬱と躁狂のモードごとに異なる効果を発動する。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発3の「24」とそれぞれの界域の仲間が出撃する。"
@@ -996,7 +1084,7 @@ local Text_AwakerConfig = readonly({
     Text = "伊藤さつき"
   },
   AwakerConfig_15602_AwakerIntroduction = {
-    Text = "・普段は信頼できる支援能力を提供する研究者で、大量の狂気を提供しつつ味方を強化したり敵を弱体化させたりできる。\n・ボス戦では破壊のエンジンを徐々に駆動し、「終末」を蓄積して「虚無終結」を放ち大量のダメージを与え、戦闘終了まで攻撃的になる。\n・今回のステージでは、レベル50、スキルレベル5、霊知啓発3の溶壊・ドールとニムフィーアを連れて出撃し、ターン開始時に溶壊・ドールが追加で50狂気と1層の「終末」を獲得。"
+    Text = "・通常時は頼れる支援能力を持つ研究者で、大量の狂気を付与しつつ、味方を強化したり敵を弱体化させたりできる。\n・ボス戦では破壊の機関を徐々に駆動し、「終末」を蓄積した後に「虚無終結」で大ダメージを与え、戦闘終了まで攻撃特化の性能に変化する。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動した溶壊・ドールとニムフィーアが出撃する。ターン開始時に溶壊・ドールは追加で50狂気と1点の「終末」を獲得。"
   },
   AwakerConfig_15602_Characteristic = {
     Text = "ライフ回復 高ダメージ"
@@ -1016,7 +1104,7 @@ local Text_AwakerConfig = readonly({
     Text = "溶壊・ドール"
   },
   AwakerConfig_15602_VoiceActor = {
-    Text = "魚谷佳代"
+    Text = "魚谷 佳代"
   },
   AwakerConfig_15602_Weight = {Text = "41kg"},
   AwakerConfig_15603_Characteristic = {
@@ -1032,6 +1120,9 @@ local Text_AwakerConfig = readonly({
     Text = "彼女はミサゴの最大のデータベースで、万能の検索機だった。"
   },
   AwakerConfig_15603_Title = {Text = "エリカ"},
+  AwakerConfig_15603_VoiceActor = {
+    Text = "三浦 小季"
+  },
   AwakerConfig_15603_Weight = {Text = "83kg"},
   AwakerConfig_15604_AwakerIntroduction = {
     Text = "・狂気解放とスキルにはランダム性があり、運が良いほど収益が高くなる。\n・霊知覚醒で「混沌の遺贈」を獲得または選択してアップグレードできる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したライカーとロータンが出撃し、初期にライカーは25％のクリティカル率ボーナス、すべての「混沌の遺贈」造物と追加のカードセットを所持。敵は最初のターンで一時的な強化を獲得。"
@@ -1073,7 +1164,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_54116_Title = {Text = "タヴィ"},
   AwakerConfig_54116_VoiceActor = {
-    Text = "山本亜衣"
+    Text = "山本 亜衣"
   },
   AwakerConfig_54117_AwakerIntroduction = {
     Text = "・優雅かつ柔軟に音符を操り、カードの行動力消費を低減させるだけでなく、追加で複数回効果を発動させることもできる。\n・魂を震わせる音波攻撃は敵に連綿たる貫通ダメージを与え、その戦意を削ぎ、敵の防御を瓦解させる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発3のハムリンが出撃し、毎ターン追加で35狂気を獲得する。"
@@ -1093,7 +1184,7 @@ local Text_AwakerConfig = readonly({
     Text = "ハムリン"
   },
   AwakerConfig_54117_VoiceActor = {
-    Text = "野宮一範"
+    Text = "野宮 一範"
   },
   AwakerConfig_54117_Weight = {Text = "55kg"},
   AwakerConfig_77911_Gender = {Text = "女性"},
@@ -1103,6 +1194,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77911_Title = {
     Text = "ハゲワシ"
   },
+  AwakerConfig_77911_VoiceActor = {Text = "まるな"},
   AwakerConfig_77913_AwakerIntroduction = {
     Text = "・すべてを焼き尽くす爆炎の主は、舞い上がる炎は阻もうとするすべての敵を包み込む。\n・残留する炎は爆炎として蓄積され、抑えきれないエネルギーの閃光が閾値に達したとき、轟然と爆発する！\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したキャティグラが出撃し、毎ターン追加で5点の行動力と30狂気、50点の力を獲得する。"
   },
@@ -1111,16 +1203,16 @@ local Text_AwakerConfig = readonly({
     Text = "熾烈な炎で万物を焼き尽くす烈陽、より多くの演算力を消費することでカードの効果を大幅に強化する。"
   },
   AwakerConfig_77913_Name = {
-    Text = "ケティグラ"
+    Text = "キャティグラ"
   },
   AwakerConfig_77913_SummonSlogan = {
     Text = "彼女は決して沈まぬ太陽であり、等しく死をもたらす。"
   },
   AwakerConfig_77913_Title = {
-    Text = "ケティグラ"
+    Text = "キャティグラ"
   },
   AwakerConfig_77913_VoiceActor = {
-    Text = "鳥羽優好"
+    Text = "鳥羽 優好"
   },
   AwakerConfig_77914_Gender = {Text = "女性"},
   AwakerConfig_77914_Name = {
@@ -1129,6 +1221,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77914_Title = {
     Text = "ランティゴス"
   },
+  AwakerConfig_77914_VoiceActor = {Text = "まるな"},
   AwakerConfig_77917_AwakerIntroduction = {
     Text = "・敬虔で尊き提灯の御子は、清らかな聖心で常に光を追い求める。\n・聖なる光の力を用いてカード効果を周期的に強化し、御子の権能によってあらゆる漆黒の罪を裁く。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したポリュクスが出撃し、毎ターン50狂気と「啓示」を1枚獲得する。"
   },
@@ -1145,6 +1238,9 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77917_Title = {
     Text = "ポリュクス"
+  },
+  AwakerConfig_77917_VoiceActor = {
+    Text = "逢沢 光明"
   },
   AwakerConfig_77918_AwakerIntroduction = {
     Text = "·運命に縛られた織り手。織り続けることで彼女はより強くなるが、より大きな代償も背負うことになる。\n·織りなすことで「運命」という名の網を張り巡らせ、味方を守りプリズムの力を付与する。蓄積された「裁断」は重要な局面で一気に引き絞られ、穢れを切り除く。\n·本ステージでは、レベル50、スキルレベル5、啓霊3のアラクネとニンフィアが出撃する。\n·本バトル中、すべての覚醒体が付与する毒が200％上昇。ターン開始時、すべての覚醒体は狂気を30獲得し、「織命」を1層獲得し、演算力を3ポイント獲得してカードを3枚引く。"
@@ -1164,7 +1260,7 @@ local Text_AwakerConfig = readonly({
     Text = "アラクネ"
   },
   AwakerConfig_77918_VoiceActor = {
-    Text = "大西沙織"
+    Text = "大西 沙織"
   },
   AwakerConfig_77921_AwakerIntroduction = {
     Text = "·「妖精の名付け親」と自称する小柄な少女で、他者が深く秘めた願いを見透かすことができるため、多くの信徒から篤い供物を受けている。\n·「祝福」と引き換えに信徒の供物を受け取ることを常とし、供物が十分に積み重なると、それをすべて享受して自らの力の糧とする。恩恵を与えることと奪い取ることは、彼女にとって表裏一体である。\n·本ステージでは、レベル 50、スキルレベル5、霊知啓発3のカラブを編成して出撃し、戦闘開始時に 300 の力を獲得する。ターン開始時、「胎児」を 1 枚手札に加え、すべての覚醒体が 20 の狂気を獲得する。"
@@ -1179,7 +1275,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77921_Title = {Text = "カラブ"},
   AwakerConfig_77921_VoiceActor = {
-    Text = "釘宮理恵"
+    Text = "釘宮 理恵"
   },
   AwakerConfig_77922_AwakerIntroduction = {
     Text = "・不屈の乙女、死を恐れぬ彼女は、死の脅威に直面したときに無限の潜在能力を発揮する。\n・船の操舵者、夜空に輝く冷光は、大量の触腕を生成すると同時に手札を再構築でき、「余波」効果と合わせて勝利への航路を指し示す。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したコーパサントが出撃し、毎ターン追加で2枚のカードを引き、触腕を1本獲得する。"
@@ -1187,17 +1283,18 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77922_Gender = {Text = "女性"},
   AwakerConfig_77922_Height = {Text = "175cm"},
   AwakerConfig_77922_Introduction = {
-    Text = "夜空の冷たい光、大量の触腕を生成すると同時に手札を再構築し、「余波」効果と組み合わせてより大きなポテンシャルを発揮する。"
+    Text = "夜空に輝く冷光、大量の触腕を生成すると同時に手札を再構築し、「余波」効果と組み合わせてより大きな潜在能力を発揮する。"
   },
   AwakerConfig_77922_Name = {
     Text = "コーパサント"
   },
   AwakerConfig_77922_SummonSlogan = {
-    Text = "彼女の責任、彼女の義務、彼女の命は船に結びついており、他には何もない。"
+    Text = "彼女の責任も義務も命も船に縛られる。他には、何もない。"
   },
   AwakerConfig_77922_Title = {
     Text = "コーパサント"
   },
+  AwakerConfig_77922_VoiceActor = {Text = "まるな"},
   AwakerConfig_77923_AwakerIntroduction = {
     Text = "・孤高なる不屈の鳥は、翼で狂風を巻き起こして味方を守る。\n・落ちる黒い羽は致命的な「侵蝕」を付与し、敵がそのターンにダメージを受けると、さらに大量のライフを失う。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したカストルとジェンキンが出撃し、戦闘開始時に100狂気を獲得、毎ターン3の狂気を獲得する。"
   },
@@ -1214,6 +1311,9 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77923_Title = {
     Text = "カストル"
   },
+  AwakerConfig_77923_VoiceActor = {
+    Text = "加藤 慎也"
+  },
   AwakerConfig_77924_Gender = {Text = "女性"},
   AwakerConfig_77924_Name = {
     Text = "シャタク鳥"
@@ -1221,8 +1321,9 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77924_Title = {
     Text = "シャタク鳥"
   },
+  AwakerConfig_77924_VoiceActor = {Text = "まるな"},
   AwakerConfig_77925_AwakerIntroduction = {
-    Text = "・穏やかで優雅な心理医師は、患者とのコミュニケーションを通じて、徐々に相手の感情を感知し、「共感」を蓄積する。狂気解放を発動後、「共感」を消費して精神状態を操り、恐怖を与えて敵の戦意を崩すか、トラウマを植え付けて瞬時に心の防御を破壊できる。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したクレメンタインが出撃し、キーチャージが50増加、毎ターン20狂気を獲得する。"
+    Text = "・穏やかで優雅な精神科医。患者との対話を通じて相手の感情を徐々に感知し、「共感」を蓄積する。狂気解放後は「共感」を消費して相手の精神状態を操り、恐怖を付与して敵の戦意を崩し、あるいはトラウマを移植して心の防壁を瞬時に打ち砕く\n・本ステージでは、レベル50、スキルレベル5、霊知啓発3のクレメンタインが出撃し、キーチャージが50増加、毎ターン20狂気を獲得する。"
   },
   AwakerConfig_77925_Gender = {Text = "女性"},
   AwakerConfig_77925_Height = {Text = "167cm"},
@@ -1233,7 +1334,7 @@ local Text_AwakerConfig = readonly({
     Text = "クレメンタイン"
   },
   AwakerConfig_77925_SummonSlogan = {
-    Text = "彼女は心理カウンセリングのリズムを掌握し、救済も破壊も、すべては彼女の一念のうちにある。"
+    Text = "心理カウンセリングの流れは彼女が握る。\n救済も破滅も彼女の一念。"
   },
   AwakerConfig_77925_Title = {
     Text = "クレメンタイン"
@@ -1263,6 +1364,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77927_Title = {
     Text = "ファラオ"
   },
+  AwakerConfig_77927_VoiceActor = {Text = "まるな"},
   AwakerConfig_77928_Gender = {Text = "女性"},
   AwakerConfig_77928_Name = {
     Text = "アヤヴァゴモン"
@@ -1270,13 +1372,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77928_Title = {
     Text = "アヤヴァゴモン"
   },
-  AwakerConfig_78754_Gender = {Text = "女性"},
-  AwakerConfig_78754_Name = {
-    Text = "真貌・眠れる主"
-  },
-  AwakerConfig_78754_Title = {
-    Text = "真貌・眠れる主"
-  },
+  AwakerConfig_77928_VoiceActor = {Text = "まるな"},
   AwakerConfig_78840_Characteristic = {
     Text = "カード検索    複数ダメージ"
   },
@@ -1288,7 +1384,7 @@ local Text_AwakerConfig = readonly({
     Text = "ミサゴ校猫"
   },
   AwakerConfig_78840_VoiceActor = {
-    Text = "山本亜衣"
+    Text = "山本 亜衣"
   },
   AwakerConfig_78841_Characteristic = {
     Text = "カード検索    複数ダメージ"
@@ -1301,10 +1397,10 @@ local Text_AwakerConfig = readonly({
     Text = "ミサゴ校猫"
   },
   AwakerConfig_78841_VoiceActor = {
-    Text = "山本亜衣"
+    Text = "山本 亜衣"
   },
   AwakerConfig_94450_AwakerIntroduction = {
-    Text = "·戦斧を手にした活発な少女。戦闘では狂熱的な戦士と化し、逆境の中でより強い戦闘力を爆発させる。\n·仲間との共闘時にモシャの戦意は大いに刺激され、攻勢は打撃を重ねるほどに鋭さを増していく。\n·今回のステージでは、レベル50、スキルレベル5、啓霊3のモシャで出撃。ターン開始時に狂気を50獲得、カードを3枚引き、演算力を3ポイント獲得。"
+    Text = "・巨大な斧を携えた快活な少女。しかし、ひとたび戦場に立てば、戦闘狂へと変貌し、敵に絶え間ない校正を繰り出す。\n・仲間との連携により、ムシェットの戦意が書き立てられ、攻撃を重ねるほどに攻勢は鋭さを増していく。\n・本ステージでは、レベル50、スキルレベル5、霊知啓発3のムシェットで出撃する。ターン開始時に50狂気を獲得し、カードを3枚引き、行動力を3点獲得する。"
   },
   AwakerConfig_94450_Gender = {Text = "女性"},
   AwakerConfig_94450_Gi = {Text = "不安定"},
@@ -1324,25 +1420,9 @@ local Text_AwakerConfig = readonly({
     Text = "ムシェット"
   },
   AwakerConfig_94450_VoiceActor = {
-    Text = "長谷川育美"
+    Text = "長谷川 育美"
   },
   AwakerConfig_94450_Weight = {Text = "45kg"},
-  AwakerConfig_94451_AwakerIntroduction = {
-    Text = "·かつては無念のうちに死んだ騎士であり、今もその体内には制御できない黒い澱みが渦巻いている。新たに見出した、守るべきものののために戦う。\n·「暗涌」が積み重なるにつれてダメージはより大きくなるが、自身が受ける負担も増していく；肝心な場面では「暗涌」をすべてガーディアンの力へと変える。\n·本ステージでは、レベル 50、スキルレベル5、霊知啓発3の負誓·オジールを編成して出撃し、ターン開始時にカードを 3 枚引き、行動力を 3 獲得し、すべての覚醒体が 20 の狂気を獲得する。"
-  },
-  AwakerConfig_94451_Gender = {Text = "男性"},
-  AwakerConfig_94451_Introduction = {
-    Text = "かつてすべてを失った騎士は、あらゆる罪を背負ったとき、再び守護の誓いを立てた。"
-  },
-  AwakerConfig_94451_Name = {
-    Text = "負誓·オジール"
-  },
-  AwakerConfig_94451_Painter = {
-    Text = "ばらばら"
-  },
-  AwakerConfig_94451_Title = {
-    Text = "本源・オージル"
-  },
   AwakerConfig_95786_AwakerIntroduction = {
     Text = "・優雅な美食家は、苦しむ魂に運命づけられた死の解放をもたらす。\n・亡者の残骸を存分に味わえ。食材の養分は、あなたの壮大なライフと無限のエネルギーへと変わる！\n・本ステージでは、レベル50、スキルレベル5、霊知啓発を3まで起動したドゥルセインが出撃し、この戦闘中ドゥルセインが与えるダメージは必ずクリティカルになる。"
   },
@@ -1361,6 +1441,9 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_95786_Title = {
     Text = "ドゥルセイン"
+  },
+  AwakerConfig_95786_VoiceActor = {
+    Text = "子安 武人"
   },
   AwakerConfig_95786_Weight = {Text = "62kg"}
 })

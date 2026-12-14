@@ -12,22 +12,19 @@ end
 function TutorialMainPanelScrollItem:OnBind(binder)
   binder:BindToText(self.ui.Text_Name, function()
     if self.showTextFunc then
-      do return end
-      return self.showTextFunc, nil
+      return self.showTextFunc()
     end
     return ""
   end)
   binder:BindToVisible(self.ui.Group_Sel, function()
     if self.selectBgFunc then
-      do return end
-      return self.selectBgFunc, nil
+      return self.selectBgFunc()
     end
     return false
   end)
   binder:BindComponent(RedDotComponent(self.ui.Com_RedDot, CommonDefine.RedDotType.Dot, nil, function()
     if self.redFunc then
-      do return end
-      return self.redFunc, nil
+      return self.redFunc()
     end
     return false
   end))

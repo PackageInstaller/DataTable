@@ -9,7 +9,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Daño crítico +7.2%"
   },
   TrinketSuitEffect_18335_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Team unique>: Al inicio del turno, si los hp totales de los enemigos están por encima del 75%, la tasa de crítico temporal del portador y el daño crítico +35%."
+    Text = "<TeamUnique: Equipo Único>: Al comienzo del turno, si la vida total del enemigo es mayor al 75%, la Tasa de Crítico Temporal y el Daño Crítico del portador aumentan un 35%."
   },
   TrinketSuitEffect_18336_Name = {
     Text = "Poema circular (Incompleto)"
@@ -27,7 +27,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Maestría en dominios +12"
   },
   TrinketSuitEffect_18337_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Team unique>: Al inicio de la batalla, gana fuerza equivalente al 12% del ataque del portador. Si el reino actual es Aequor, el efecto cambia para tener un (50+0.25*maestría del reino del equipo)% de probabilidad de ganar 1 capa de recolección de tentáculos al inicio de cada turno; si se supera el 100%, se pueden ganar múltiples capas, y la probabilidad se duplica en las batallas contra jefes."
+    Text = "<TeamUnique:Equipo Único>: Al inicio de la batalla, el Portador obtiene FUE equivalente al 12% de su propio ATQ. Si el Reino actual es Aequor, en su lugar obtiene el siguiente efecto: \"Al inicio de cada turno, hay un (50 + 0.25 × Maestría del Reino del equipo)% de probabilidad de obtener 1 acumulación de Asamblea de tentáculos. Si esta probabilidad supera el 100%, se pueden obtener múltiples acumulaciones. Esta probabilidad se duplica en Líder Batalla.\""
   },
   TrinketSuitEffect_18338_Name = {
     Text = "Conejo maldito"
@@ -52,7 +52,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Caída de el sigilo negro +3.6%"
   },
   TrinketSuitEffect_18340_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Equipo único>. Al inicio de la exploración, deduce hasta un 100% de resistencia a la muerte. Por cada 1% de resistencia a la muerte deducida, aumenta el daño de la locura del portador en un 0.15%."
+    Text = "<TeamUnique: Equipo Único>. Al inicio de la exploración, se reduce hasta un 100% la Resistencia a la muerte. Por cada 1% reducido, aumenta un 0.15% la Alienación del portador."
   },
   TrinketSuitEffect_18341_Name = {
     Text = "Latido Escarlata"
@@ -106,7 +106,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Nivel de recarga de locura +2.4"
   },
   TrinketSuitEffect_18346_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Equipo único>: Al inicio de la exploración, el portador gana 35 aliemus. Después de que el portador use exaltación, gana 2 aliemus al final de cada turno en esta batalla, acumulándose hasta un máximo de 3 veces."
+    Text = "<TeamUnique:Equipo Único>: Al comenzar la exploración, obtiene 35 puntos de Aliemus. Después de usar Exaltar en esta batalla, al final del turno obtiene 2 puntos de Aliemus. Este efecto puede acumularse hasta 3 veces."
   },
   TrinketSuitEffect_18347_Name = {
     Text = "Drenaje de Vitalidad"
@@ -124,16 +124,16 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Fuerte daño +4.8%"
   },
   TrinketSuitEffect_18348_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Equipo único>. Al final de la batalla, gana -8 sigilos negros; al inicio de la batalla, mezcla una copia base de las cartas de defensa de no ataque del portador en la pila de robos, como máximo 1 de cada una."
+    Text = "<TeamUnique:Equipo Único>: Pierde 8 Marcas negras al final de la batalla. Al inicio de la batalla, se añade una copia original de cada una de las Tarjetas de comando innatas del portador (excepto golpear y Defensa) al Mazo de robo."
   },
   TrinketSuitEffect_18349_Name = {
     Text = "Slime Dulce"
   },
   TrinketSuitEffect_18349_SuitEffectDesc_1 = {
-    Text = "Resistencia a la Muerte +25.2%"
+    Text = "Resistencia a la muerte +25.2%"
   },
   TrinketSuitEffect_18349_SuitEffectDesc_2 = {
-    Text = "Equipo Único. Si se desata \"Aniquilación\" y se cambia la Postura de tentáculo en 1 turno, el Escudo del personaje, Cicatrización y Daño Final del portador +25% en este turno, con un enfriamiento de 3 turnos."
+    Text = "<TeamUnique:Equipo Único>. Si se desata \"Aniquilación\" y se cambia la Postura de tentáculo en 1 turno, el Escudo del personaje, Cicatrización y Daño Final del portador +25% en este turno, con un enfriamiento de 3 turnos."
   },
   TrinketSuitEffect_18350_Name = {
     Text = "Gato del teatro (incompleto)"
@@ -151,7 +151,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Nivel de recarga de locura +2.4"
   },
   TrinketSuitEffect_18351_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Equipo único>. Aumenta el límite de energía de la llave de plata y el costo de la llave de fogata en +200; aumenta la tasa de crit. del portador, daño crit., escudo y recuperación de hp en un 30%."
+    Text = "<TeamUnique: Equipo Único>. Límite de Keyflare y consumo de Keyflare de Posse +200. Probabilidad de Crítico, Daño Crítico, Escudo del personaje y Recuperación de PV de Exaltar +30%."
   },
   TrinketSuitEffect_18352_Name = {
     Text = "Géminis Distorsionados·Blanco"
@@ -187,7 +187,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Nivel de recarga de llave de plata +7.2"
   },
   TrinketSuitEffect_18355_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Equipo único>: Después de desatar un grupo, recupera hp equivalente al 12% de la constitución del portador, con efectos que aumentan proporcionalmente a la hp perdida, hasta un aumento máximo del 24% de la constitución del portador."
+    Text = "<TeamUnique: Equipo Único>: Tras usar Posse, recupera PV equivalentes al 12% del CON del portador, el efecto aumenta con el porcentaje de Puntos de vida perdidos, hasta un máximo del 24% del CON del portador."
   },
   TrinketSuitEffect_18356_Name = {
     Text = "Lobo de las estepas"
@@ -220,10 +220,10 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Crisálida de la joven"
   },
   TrinketSuitEffect_18359_SuitEffectDesc_1 = {
-    Text = "Tasa de Crítico +7.2%"
+    Text = "Probabilidad de Crítico +7.2%"
   },
   TrinketSuitEffect_18359_SuitEffectDesc_2 = {
-    Text = "Equipo Único. Después de que el portador consuma un Embrión por primera vez en cada turno, por cada Tentáculo que posea, obtiene un 8% de Daño crítico temporal, hasta un máximo del 80%."
+    Text = "<TeamUnique:Equipo Único>. Después de que el portador consuma un Embrión por primera vez en cada turno, por cada Tentáculo que posea, obtiene un 8% de Daño crítico temporal, hasta un máximo del 80%."
   },
   TrinketSuitEffect_18360_Name = {
     Text = "Susurros del Lugar de Entierro"

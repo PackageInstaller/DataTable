@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_SdkErrorCode = readonly({
   SdkErrorCode_67975_Content = {
-    Text = "Erreur de lecture/écriture de fichier. Veuillez essayer de redémarrer le jeu ou de réparer le client."
+    Text = "Exception de lecture/écriture du fichier, veuillez essayer de redémarrer le jeu ou réparer le client"
   },
   SdkErrorCode_67988_Content = {
     Text = "Connexion réseau anormale, veuillez essayer de redémarrer le jeu ou vérifier le réseau"
@@ -33,7 +33,7 @@ local Text_SdkErrorCode = readonly({
     Text = "Erreur lors du téléchargement du fichier, veuillez vérifier l'espace de stockage disponible sur votre appareil"
   },
   SdkErrorCode_68023_Content = {
-    Text = "Mauvaise connexion réseau. Veuillez vérifier votre réseau et essayer à nouveau."
+    Text = "Réseau instable, veuillez vérifier la connexion et réessayer"
   },
   SdkErrorCode_68024_Content = {
     Text = "Aucune connexion réseau, veuillez vérifier votre connexion et réessayer"
@@ -42,16 +42,16 @@ local Text_SdkErrorCode = readonly({
     Text = "Aucune connexion réseau, veuillez vérifier votre connexion et réessayer"
   },
   SdkErrorCode_68033_Content = {
-    Text = "Erreur de lecture/écriture de fichier. Veuillez essayer de redémarrer le jeu."
+    Text = "Erreur d'écriture/lecture du fichier, veuillez redémarrer le jeu"
   },
   SdkErrorCode_68035_Content = {
-    Text = "Erreur de lecture/écriture de fichier. Veuillez essayer de redémarrer le jeu."
+    Text = "Erreur d'écriture/lecture du fichier, veuillez redémarrer le jeu"
   },
   SdkErrorCode_68037_Content = {
-    Text = "Si le jeu appelle l'interface d'acquisition plusieurs fois dans un court laps de temps, il y a une certaine probabilité d'obtenir l'un des ejoy_tokens invalides (les 16 jetons s'écraseront les uns sur les autres). Essayer de se connecter au serveur de jeu avec un tel jeton entraînera une erreur 401."
+    Text = "En cas d'appels multiples à l'interface acquire en peu de temps, il se peut qu'avec une certaine probabilité, un jeton ejoy_token invalide soit obtenu (parmi 16 jetons se réécrivant mutuellement). L'utilisation de ce jeton pour se connecter au serveur de jeu entraînera une erreur 401."
   },
   SdkErrorCode_68058_Content = {
-    Text = "Erreur de lecture/écriture de fichier. Veuillez essayer de redémarrer le jeu ou de vérifier les autorisations de l'application."
+    Text = "Erreur de lecture/écriture du fichier, veuillez essayer de redémarrer le jeu ou vérifier les autorisations de l'application"
   },
   SdkErrorCode_68060_Content = {
     Text = "Connexion réseau anormale, veuillez essayer de redémarrer le jeu ou vérifier le réseau"
@@ -90,10 +90,10 @@ local Text_SdkErrorCode = readonly({
     Text = "Connexion réseau anormale, veuillez essayer de redémarrer le jeu ou vérifier le réseau"
   },
   SdkErrorCode_68073_Content = {
-    Text = "Erreur de lecture/écriture de fichier. Veuillez essayer de redémarrer le jeu."
+    Text = "Erreur d'écriture/lecture du fichier, veuillez redémarrer le jeu"
   },
   SdkErrorCode_68077_Content = {
-    Text = "Erreur de lecture du cache. Veuillez redémarrer le jeu."
+    Text = "Erreur de lecture du cache, veuillez essayer de redémarrer le jeu"
   },
   SdkErrorCode_68078_Content = {
     Text = "Connexion réseau anormale, veuillez essayer de redémarrer le jeu ou vérifier le réseau"
@@ -132,10 +132,10 @@ local Text_SdkErrorCode = readonly({
     Text = "Connexion réseau anormale, veuillez essayer de redémarrer le jeu ou vérifier le réseau"
   },
   SdkErrorCode_68119_Content = {
-    Text = "Erreur de lecture/écriture de fichier. Veuillez essayer de redémarrer le jeu."
+    Text = "Erreur d'écriture/lecture du fichier, veuillez redémarrer le jeu"
   },
   SdkErrorCode_68120_Content = {
-    Text = "Erreur de lecture/écriture de fichier. Veuillez essayer de redémarrer le jeu."
+    Text = "Erreur d'écriture/lecture du fichier, veuillez redémarrer le jeu"
   },
   SdkErrorCode_68121_Content = {
     Text = "Connexion réseau anormale, veuillez essayer de redémarrer le jeu ou vérifier le réseau"
@@ -147,25 +147,25 @@ local Text_SdkErrorCode = readonly({
     Text = "Connexion réseau anormale, veuillez essayer de redémarrer le jeu ou vérifier le réseau"
   },
   SdkErrorCode_68158_Content = {
-    Text = "Réseau occupé. Veuillez réessayer plus tard."
+    Text = "Réseau occupé, veuillez réessayer plus tard."
   },
   SdkErrorCode_68159_Content = {
     Text = "Erreur lors du téléchargement du fichier, veuillez vérifier l'espace de stockage disponible sur votre appareil"
   },
   SdkErrorCode_68170_Content = {
-    Text = "Réseau occupé. Veuillez réessayer plus tard."
+    Text = "Réseau occupé, veuillez réessayer plus tard."
   },
   SdkErrorCode_68173_Content = {
-    Text = "Réseau occupé. Veuillez réessayer plus tard."
+    Text = "Réseau occupé, veuillez réessayer plus tard."
   },
   SdkErrorCode_68174_Content = {
-    Text = "Réseau occupé. Veuillez réessayer plus tard."
+    Text = "Réseau occupé, veuillez réessayer plus tard."
   },
   SdkErrorCode_68175_Content = {
-    Text = "Réseau occupé. Veuillez réessayer plus tard."
+    Text = "Réseau occupé, veuillez réessayer plus tard."
   },
   SdkErrorCode_68176_Content = {
-    Text = "Pas de connexion réseau. Veuillez vérifier votre réseau."
+    Text = "Aucune connexion réseau, veuillez vérifier votre connexion"
   },
   SdkErrorCode_68189_Content = {
     Text = "Connexion réseau anormale, veuillez essayer de redémarrer le jeu ou vérifier le réseau"
@@ -180,43 +180,43 @@ local Text_SdkErrorCode = readonly({
     Text = "Connexion interrompue, veuillez vérifier votre connexion réseau"
   },
   SdkErrorCode_68202_Content = {
-    Text = "Erreur de réseau. Veuillez vérifier votre réseau."
+    Text = "Réseau instable, veuillez vérifier le réseau"
   },
   SdkErrorCode_68205_Content = {
     Text = "Connexion interrompue, veuillez vérifier votre connexion réseau"
   },
   SdkErrorCode_68207_Content = {
-    Text = "Connexion réseau interrompue. Veuillez vérifier votre réseau."
+    Text = "La connexion réseau a été interrompue, veuillez vérifier votre connexion"
   },
   SdkErrorCode_68210_Content = {
-    Text = "Erreur de réseau. Veuillez vérifier votre réseau."
+    Text = "Réseau instable, veuillez vérifier le réseau"
   },
   SdkErrorCode_68235_Content = {
-    Text = "Mauvaise connexion réseau. Veuillez vérifier votre réseau et essayer à nouveau."
+    Text = "Réseau instable, veuillez vérifier la connexion et réessayer"
   },
   SdkErrorCode_68236_Content = {
     Text = "Aucune connexion réseau, veuillez vérifier votre connexion et réessayer"
   },
   SdkErrorCode_68241_Content = {
-    Text = "Mauvaise connexion réseau. Veuillez vérifier votre réseau et essayer à nouveau."
+    Text = "Réseau instable, veuillez vérifier la connexion et réessayer"
   },
   SdkErrorCode_68245_Content = {
     Text = "Erreur de connexion réseau. Veuillez vérifier votre réseau et réessayer."
   },
   SdkErrorCode_68246_Content = {
-    Text = "Mauvaise connexion réseau. Veuillez vérifier votre réseau et essayer à nouveau."
+    Text = "Réseau instable, veuillez vérifier la connexion et réessayer"
   },
   SdkErrorCode_68248_Content = {
-    Text = "Réseau occupé. Veuillez réessayer plus tard."
+    Text = "Réseau occupé, veuillez réessayer plus tard."
   },
   SdkErrorCode_68250_Content = {
     Text = "Erreur lors du téléchargement du fichier, veuillez vérifier l'espace de stockage disponible sur votre appareil"
   },
   SdkErrorCode_68252_Content = {
-    Text = "Erreur de téléchargement du fichier. Veuillez redémarrer le jeu ou réparer le client."
+    Text = "Erreur de téléchargement du fichier, veuillez redémarrer le jeu ou réparer le client"
   },
   SdkErrorCode_68261_Content = {
-    Text = "Erreur de lecture/écriture de fichier. Veuillez essayer de redémarrer le jeu."
+    Text = "Erreur d'écriture/lecture du fichier, veuillez redémarrer le jeu"
   },
   SdkErrorCode_68268_Content = {
     Text = "Réseau instable, veuillez vérifier la connexion réseau ou redémarrer le jeu et réessayer"
@@ -225,7 +225,7 @@ local Text_SdkErrorCode = readonly({
     Text = "Réseau instable, veuillez vérifier la connexion réseau ou redémarrer le jeu et réessayer"
   },
   SdkErrorCode_68278_Content = {
-    Text = "Erreur de lecture/écriture de fichier. Veuillez essayer de redémarrer le jeu ou de réparer le client."
+    Text = "Exception de lecture/écriture du fichier, veuillez essayer de redémarrer le jeu ou réparer le client"
   }
 })
 return Text_SdkErrorCode

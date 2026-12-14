@@ -37,12 +37,10 @@ end
 
 function BattleDimensionSkillUsePanel:BindRoleInfo()
   self.binder:BindToImage(self.ui.Icon_Awaker, function()
-    do return GenderDataUtils.GetMainHeadRes, bg.battleDataCenter:GetPlayerGender() end
-    return GenderDataUtils.GetMainHeadRes, bg.battleDataCenter:GetPlayerGender()
+    return GenderDataUtils.GetMainHeadRes(bg.battleDataCenter:GetPlayerGender())
   end)
   self.binder:BindToText(self.ui.Text_Role, function()
-    do return bg.battleDataCenter.GetPlayerName end
-    return bg.battleDataCenter.GetPlayerName, bg.battleDataCenter
+    return bg.battleDataCenter:GetPlayerName()
   end)
 end
 
@@ -51,10 +49,9 @@ function BattleDimensionSkillUsePanel:BindSkillInfo()
     local skillCfg = bg.DT.Skill[self.keeperSkillId]
     if skillCfg then
       local desc = skillCfg.tempBattleDesc or skillCfg.Desc
-      do return BattleSkillUtils.GetMatchTQ, desc end
-      return BattleSkillUtils.GetMatchTQ, desc, {
+      return BattleSkillUtils.GetMatchTQ(desc, {
         skillId = self.keeperSkillId
-      }, self.keeperSkillId
+      })
     end
   end, nil, nil, nil)
   self.binder:BindToRaw(function(_, v, _)

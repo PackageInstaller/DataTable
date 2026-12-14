@@ -661,13 +661,11 @@ local Text_AvgRole = readonly({
   AvgRole_1243_RoleName = {
     Text = "Prajurit-prajurit"
   },
-  AvgRole_1244_RoleName = {
-    Text = "Helot: Catena"
-  },
+  AvgRole_1244_RoleName = {Text = "\"Helot\""},
   AvgRole_1244_Sign = {
     Text = "Jangan menggangguku"
   },
-  AvgRole_1245_RoleName = {Text = "Ramona"},
+  AvgRole_1245_RoleName = {Text = "\"Ramona\""},
   AvgRole_1245_Sign = {
     Text = "Menunggu untuk bertemu denganmu."
   },
@@ -2318,7 +2316,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_2068_RoleName = {Text = "Pollux"},
   AvgRole_2069_RoleName = {Text = "Pollux"},
-  AvgRole_2100_RoleName = {Text = "Murphy"},
+  AvgRole_2100_RoleName = {Text = "\"Murphy\""},
   AvgRole_2100_Sign = {
     Text = "Bagaimana membeli semua barang edisi terbatas?"
   },
@@ -2423,6 +2421,9 @@ local Text_AvgRole = readonly({
   },
   AvgRole_2212_RoleName = {
     Text = "<Yellow:¿¿¿???>"
+  },
+  AvgRole_2213_RoleName = {
+    Text = "<Yellow:\"%player%\">"
   },
   AvgRole_2214_RoleName = {Text = "???"},
   AvgRole_2215_RoleName = {Text = "Penganut A"},
@@ -2837,52 +2838,55 @@ local Text_AvgRole = readonly({
     Text = "Suara dari Dasar Danau"
   },
   AvgRole_2419_RoleName = {Text = "Castor"},
-  AvgRole_2420_RoleName = {Text = "Ogier"},
-  AvgRole_2421_RoleName = {Text = "???"},
-  AvgRole_2422_RoleName = {
-    Text = "Pendeta yang Munafik"
+  AvgRole_2420_RoleName = {Text = "\"Ogier\""},
+  AvgRole_2420_Sign = {
+    Text = "Jika ada tugas, silakan hubungi langsung."
   },
+  AvgRole_2421_RoleName = {Text = "\"Ogier\""},
+  AvgRole_2421_Tittle = {Text = "Ksatriamu"},
+  AvgRole_2422_RoleName = {Text = "???"},
+  AvgRole_2422_Tittle = {Text = "Ksatriamu"},
   AvgRole_2423_RoleName = {
-    Text = "Warga Desa yang Bodoh"
+    Text = "Pendeta yang Munafik"
   },
   AvgRole_2424_RoleName = {
     Text = "Warga Desa yang Bodoh"
   },
   AvgRole_2425_RoleName = {
-    Text = "Biarawati yang Baik Hati"
+    Text = "Warga Desa yang Bodoh"
   },
   AvgRole_2426_RoleName = {
-    Text = "Tuan Tanah yang Gila"
+    Text = "Warga Desa yang Bodoh"
   },
   AvgRole_2427_RoleName = {
-    Text = "Penjaga yang Berpatroli"
+    Text = "Biarawati yang Baik Hati"
   },
   AvgRole_2428_RoleName = {
-    Text = "Penjaga Makam"
+    Text = "Tuan Tanah yang Gila"
   },
   AvgRole_2429_RoleName = {
-    Text = "Penjaga yang Sekarat"
+    Text = "Penjaga yang Berpatroli"
   },
   AvgRole_2430_RoleName = {
-    Text = "Tuan Tanah yang Sakit Parah"
+    Text = "Penjaga Makam"
   },
   AvgRole_2431_RoleName = {
-    Text = "Gadis yang Polos"
+    Text = "Penjaga yang Sekarat"
   },
   AvgRole_2432_RoleName = {
-    Text = "Tukang Cukur Bedah yang Pendiam"
+    Text = "Tuan Tanah yang Sakit Parah"
   },
   AvgRole_2433_RoleName = {
-    Text = "Warga Desa yang Panik"
+    Text = "Gadis yang Polos"
   },
   AvgRole_2434_RoleName = {
-    Text = "Warga Desa yang Ketakutan"
+    Text = "Tukang Cukur Bedah yang Pendiam"
   },
   AvgRole_2435_RoleName = {
-    Text = "Sumpah Palsu·Ogier"
+    Text = "Warga Desa yang Panik"
   },
   AvgRole_2436_RoleName = {
-    Text = "Warga Desa yang Bodoh"
+    Text = "Warga Desa yang Ketakutan"
   },
   AvgRole_2437_RoleName = {
     Text = "Pandai Besi yang Ketakutan"
@@ -2890,6 +2894,68 @@ local Text_AvgRole = readonly({
   AvgRole_2438_RoleName = {Text = "monster"},
   AvgRole_2439_RoleName = {Text = "monster"},
   AvgRole_2440_RoleName = {Text = "monster"},
+  AvgRole_2441_RoleName = {
+    Text = "Suara Malas"
+  },
+  AvgRole_2442_RoleName = {
+    Text = "Suara Ketus"
+  },
+  AvgRole_2442_Tittle = {Text = "Peramal"},
+  AvgRole_2443_RoleName = {
+    Text = "Anggota Komite"
+  },
+  AvgRole_2444_RoleName = {
+    Text = "Adipati Agung @1"
+  },
+  AvgRole_2445_RoleName = {
+    Text = "Anak Penakut"
+  },
+  AvgRole_2446_RoleName = {
+    Text = "Pria Murung"
+  },
+  AvgRole_2447_RoleName = {
+    Text = "Wanita Marah"
+  },
+  AvgRole_2448_RoleName = {
+    Text = "Orang-Orang yang Berbisik"
+  },
+  AvgRole_2449_RoleName = {Text = "Zver"},
+  AvgRole_2450_RoleName = {Text = "Samu"},
+  AvgRole_2451_RoleName = {
+    Text = "Zver dan Samu"
+  },
+  AvgRole_2452_RoleName = {
+    Text = "Para Dayang"
+  },
+  AvgRole_2453_RoleName = {Text = "???"},
+  AvgRole_2454_RoleName = {Text = "???"},
+  AvgRole_2455_RoleName = {Text = "???"},
+  AvgRole_2456_RoleName = {Text = "???"},
+  AvgRole_2457_RoleName = {
+    Text = "Suara Lembut Wanita"
+  },
+  AvgRole_2458_RoleName = {
+    Text = "Adipati Wanita @2"
+  },
+  AvgRole_2459_RoleName = {Text = "???"},
+  AvgRole_2460_RoleName = {Text = "Pengintai"},
+  AvgRole_2461_RoleName = {Text = "Perwira"},
+  AvgRole_2462_RoleName = {Text = "Gulu Gulu"},
+  AvgRole_2462_Tittle = {
+    Text = "Topi Hidup Biasa"
+  },
+  AvgRole_2463_Tittle = {Text = "Peramal"},
+  AvgRole_2464_RoleName = {Text = "Vivian"},
+  AvgRole_2465_RoleName = {Text = "Vivian"},
+  AvgRole_2466_RoleName = {Text = "???"},
+  AvgRole_2466_Sign = {Text = "Ksatriamu"},
+  AvgRole_2467_RoleName = {
+    Text = "Nenek yang Cemas"
+  },
+  AvgRole_2468_RoleName = {Text = "Vivian"},
+  AvgRole_2468_Sign = {
+    Text = "Sedang tidur, jangan diganggu."
+  },
   AvgRole_7777001_RoleName = {Text = "Murphy"},
   AvgRole_8001_RoleName = {Text = "???"},
   AvgRole_8002_RoleName = {Text = "Ignatius"}

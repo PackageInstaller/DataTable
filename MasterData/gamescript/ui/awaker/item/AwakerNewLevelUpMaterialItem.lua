@@ -17,15 +17,13 @@ function AwakerNewLevelUpMaterialItem:OnBind(binder)
   end)
   binder:BindToImage(self.ui.Image_Quality, function()
     local config = self:GetItemCfg()
-    do return ItemDataUtils.GetCommonItemBottomQualityFrame, config end
-    return ItemDataUtils.GetCommonItemBottomQualityFrame, config, self.ui.Image_Bg_Black
+    return ItemDataUtils.GetCommonItemBottomQualityFrame(config, self.ui.Image_Bg_Black)
   end)
   binder:BindToText(self.ui.Text_Article_Number, function()
     local tSlotData = self.model:GetSlotData(self.slotIndex)
     local itemId = tSlotData.itemId
     local ownCnt = ItemDataUtils.GetItemNum(itemId)
-    do return LT.Text, string.format("%s/%s", tSlotData.useCnt, ownCnt) end
-    return LT.Text, string.format("%s/%s", tSlotData.useCnt, ownCnt)
+    return LT.Text(string.format("%s/%s", tSlotData.useCnt, ownCnt))
   end)
   binder:BindLongPressButton(self.ui.Btn_Sub_Subtract, function()
   end, System.fn(self, self.SubButtonClick), tonumber(DT.GetConstant("ItemAddPressTime")))

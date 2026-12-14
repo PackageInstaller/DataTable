@@ -33,8 +33,7 @@ local function index_log(t, k)
       local args = pack_fn(...)
       
       local function action()
-        do return f, logger, unpack_fn(args, 1, args.n) end
-        return f, logger, unpack_fn(args, 1, args.n)
+        return f(logger, unpack_fn(args, 1, args.n))
       end
       
       local ok, result = xpcall(action, ErrUtils.handle_err)
@@ -79,33 +78,27 @@ function Log.config(...)
 end
 
 function Log.set_bucket(bucket)
-  do return logger.set_bucket end
-  return logger.set_bucket, bucket
+  return logger.set_bucket(bucket)
 end
 
 function Log.get_bucket()
-  do return end
-  return logger.get_bucket, nil
+  return logger.get_bucket()
 end
 
 function Log.set_module(module_name)
-  do return logger.set_module, logger end
-  return logger.set_module, logger, module_name
+  return logger:set_module(module_name)
 end
 
 function Log.set_log_level(log_level)
-  do return logger.set_log_level, logger end
-  return logger.set_log_level, logger, log_level
+  return logger:set_log_level(log_level)
 end
 
 function Log.disable_dedup()
-  do return logger.disable_dedup end
-  return logger.disable_dedup, logger
+  return logger:disable_dedup()
 end
 
 function Log.set_deduper(deduper)
-  do return logger.set_deduper, logger end
-  return logger.set_deduper, logger, deduper
+  return logger:set_deduper(deduper)
 end
 
 local function handle_config_update(key, value)

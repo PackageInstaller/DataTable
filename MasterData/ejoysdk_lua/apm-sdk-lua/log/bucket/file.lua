@@ -73,16 +73,13 @@ local function substitute(s)
     M = sformat("%02d", tt.min),
     S = sformat("%02d", tt.sec)
   }
-  do return s.gsub, s, "$(.)" end
-  return s.gsub, s, "$(.)", function(v)
-    do return assert, env[v] end
-    return assert, env[v], "invalid file flag: $" .. v, v
-  end
+  return s:gsub("$(.)", function(v)
+    return assert(env[v], "invalid file flag: $" .. v)
+  end)
 end
 
 local function get_filename(path, suffix, count)
-  do return sformat, "%s.%s.%s", path, (substitute(suffix)) end
-  return sformat, "%s.%s.%s", path, substitute(suffix), count
+  return sformat("%s.%s.%s", path, substitute(suffix), count)
 end
 
 function file_mt:split()
@@ -135,8 +132,7 @@ function file_mt:close()
 end
 
 function file_mt:__tostring()
-  do return sformat, "file+%s" end
-  return sformat, "file+%s", self.path
+  return sformat("file+%s", self.path)
 end
 
 local function parse_level(input)
@@ -170,19 +166,16 @@ local function new_split_mgr(params)
   if params.split == "line" then
     mgr.maxline = params.maxline
     mgr.linecount = 0
-    do return setmetatable, mgr end
-    return setmetatable, mgr, line_mt
+    return setmetatable(mgr, line_mt)
   end
   if params.split == "hour" then
     mgr.last_hour = math.floor(Time.now() / 3600)
-    do return setmetatable, mgr end
-    return setmetatable, mgr, hour_mt
+    return setmetatable(mgr, hour_mt)
   end
   if params.split == "size" then
     mgr.maxsize = parse_bytes(params.maxsize)
     mgr.size = 0
-    do return setmetatable, mgr end
-    return setmetatable, mgr, size_mt
+    return setmetatable(mgr, size_mt)
   end
 end
 

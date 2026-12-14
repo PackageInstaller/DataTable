@@ -32,18 +32,15 @@ function ItemUseSelectPanel:OnBind(binder)
     end
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "BPChooseConfirmBtn"
+    return LT.Text("BPChooseConfirmBtn")
   end)
   binder:BindZ1Button(self.ui.Btn_Cancel, System.fn(self, self.OnClickCancel), function()
     return CommonDefine.BtnType.High
   end, function()
     if self.isPreview then
-      do return LT.Text end
-      return LT.Text, "PreviewClose"
+      return LT.Text("PreviewClose")
     else
-      do return LT.Text end
-      return LT.Text, "UniversalCancelButton"
+      return LT.Text("UniversalCancelButton")
     end
   end)
   binder:BindToRaw(function(cBinder)

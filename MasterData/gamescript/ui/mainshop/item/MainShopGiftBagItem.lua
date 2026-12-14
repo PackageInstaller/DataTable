@@ -43,8 +43,7 @@ function MainShopGiftBagItem:PriceBind()
     return self.viewData
   end)
   binder:BindToText(self.ui.Text_Name, function()
-    do return ItemDataUtils.GetItemName end
-    return ItemDataUtils.GetItemName, itemData.itemList[1]
+    return ItemDataUtils.GetItemName(itemData.itemList[1])
   end)
   local shopCfgId = self.viewData.shopItemData.tid
   local shopItemCfg = DT.Shop[shopCfgId]
@@ -56,8 +55,7 @@ function MainShopGiftBagItem:PriceBind()
       if 0 ~= shopItemCfg.PricingModel then
         left = 1
       end
-      do return LT.Textf, "Shop_Buy_Str_BuyLimit", (math.max(left, 0)) end
-      return LT.Textf, "Shop_Buy_Str_BuyLimit", math.max(left, 0), 0, 0
+      return LT.Textf("Shop_Buy_Str_BuyLimit", math.max(left, 0), 0)
     end)
   else
     self.ui.Text_Remainder:SetActive(false)
@@ -173,8 +171,7 @@ function MainShopGiftBagItem:GetRefreshTimeText()
   local itemData = self.viewData.shopItemData
   local curTime = TimeUtils.GetServerTime()
   if itemData.refreshTime and curTime < itemData.refreshTime then
-    do return MainShopDataUtils.GetNextFreshTime end
-    return MainShopDataUtils.GetNextFreshTime, itemData.refreshTime
+    return MainShopDataUtils.GetNextFreshTime(itemData.refreshTime)
   end
 end
 
@@ -185,8 +182,7 @@ function MainShopGiftBagItem:GetOffSaleTimeText()
   local offSaleTime = goodsConfig.OffSaleDate
   offSaleTime = itemData.expireTs and itemData.expireTs or offSaleTime
   if offSaleTime and curTime < offSaleTime then
-    do return MainShopDataUtils.GetDeadline end
-    return MainShopDataUtils.GetDeadline, offSaleTime
+    return MainShopDataUtils.GetDeadline(offSaleTime)
   end
 end
 
@@ -195,8 +191,7 @@ function MainShopGiftBagItem:GetSpecialSaleTimeText()
   local specialSaleEndTime = shopItemCfg.SpecialSalesEndTime
   local now = TimeUtils.GetServerTime()
   if specialSaleEndTime and specialSaleEndTime > now then
-    do return MainShopDataUtils.GetSpecialSaleTimeText end
-    return MainShopDataUtils.GetSpecialSaleTimeText, specialSaleEndTime
+    return MainShopDataUtils.GetSpecialSaleTimeText(specialSaleEndTime)
   end
 end
 
@@ -208,14 +203,12 @@ function MainShopGiftBagItem:ConditionUnLockBind()
       self.binder:SetText(self.ui.Text_Lock_Desc, str)
     end
   end, function()
-    do return self.IsLock end
-    return self.IsLock, self
+    return self:IsLock()
   end)
 end
 
 function MainShopGiftBagItem:IsLock()
-  do return MainShopDataUtils.GetShopItemLockedReason end
-  return MainShopDataUtils.GetShopItemLockedReason, self.viewData.shopItemData.tid
+  return MainShopDataUtils.GetShopItemLockedReason(self.viewData.shopItemData.tid)
 end
 
 function MainShopGiftBagItem:_OnBindShopItemIcon()
@@ -292,14 +285,12 @@ end
 
 function MainShopGiftBagItem:GetNormalCostIcon()
   local tid, _ = self:GetNormalCostAndNum()
-  do return ItemDataUtils.GetIcon end
-  return ItemDataUtils.GetIcon, tid
+  return ItemDataUtils.GetIcon(tid)
 end
 
 function MainShopGiftBagItem:GetSpecialCostIcon()
   local tid, _ = self:GetSpecialSaleCostAndNum()
-  do return ItemDataUtils.GetIcon end
-  return ItemDataUtils.GetIcon, tid
+  return ItemDataUtils.GetIcon(tid)
 end
 
 function MainShopGiftBagItem:GetShopItemConfig()
@@ -307,13 +298,11 @@ function MainShopGiftBagItem:GetShopItemConfig()
 end
 
 function MainShopGiftBagItem:GetSingleSellItemTid()
-  do return ShopCfgUtils.GetShopSellingItemTid end
-  return ShopCfgUtils.GetShopSellingItemTid, self.viewData.shopItemData.tid
+  return ShopCfgUtils.GetShopSellingItemTid(self.viewData.shopItemData.tid)
 end
 
 function MainShopGiftBagItem:IsOnlySellSkin()
-  do return ShopCfgUtils.IsClothShopType end
-  return ShopCfgUtils.IsClothShopType, self.viewData.shopItemData.tid
+  return ShopCfgUtils.IsClothShopType(self.viewData.shopItemData.tid)
 end
 
 function MainShopGiftBagItem:IsOwnedSellSkin()
@@ -321,8 +310,7 @@ function MainShopGiftBagItem:IsOwnedSellSkin()
     return false
   end
   local singleSellItemTid = self:GetSingleSellItemTid()
-  do return AwakerSkinUtils.IsOwnSkin end
-  return AwakerSkinUtils.IsOwnSkin, singleSellItemTid
+  return AwakerSkinUtils.IsOwnSkin(singleSellItemTid)
 end
 
 function MainShopGiftBagItem:OnFixedUpdate()
@@ -359,11 +347,9 @@ function MainShopGiftBagItem:OnBindRedComp()
     local shopTid = self.viewData.shopItemData.tid
     local goodsConfig = DT.Shop[shopTid]
     if goodsConfig.UnlockCondType == CommonDefine.ShopUnlockType.StageFirstClear then
-      do return RedPointDataUtils.IsStageFirstClearGoodFirstOpen end
-      return RedPointDataUtils.IsStageFirstClearGoodFirstOpen, shopTid
+      return RedPointDataUtils.IsStageFirstClearGoodFirstOpen(shopTid)
     elseif goodsConfig.OnSaleDate then
-      do return RedPointDataUtils.IsLimitGoodFirstOpen end
-      return RedPointDataUtils.IsLimitGoodFirstOpen, shopTid
+      return RedPointDataUtils.IsLimitGoodFirstOpen(shopTid)
     end
     if MainShopDataUtils.IsFreeShopItem(self.viewData.shopItemData) then
       return RedPointDataUtils.RedAttrType.Red

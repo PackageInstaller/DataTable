@@ -98,8 +98,7 @@ function CollectWeaponDetailCom:_OnPaintingHorizontal(withAnim)
   end
   if withAnim then
     DOTween.To(function()
-      do return self._GetRotation end
-      return self._GetRotation, self
+      return self:_GetRotation()
     end, function(newV)
       CS.Framework.TransformUtil.SetRotation(self.weaponRootTf, 0, 0, newV)
     end, 0, OrientaionChangedDuration, self)

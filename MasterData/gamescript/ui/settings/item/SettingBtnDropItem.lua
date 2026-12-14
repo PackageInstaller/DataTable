@@ -13,8 +13,7 @@ function SettingBtnDropItem:OnBind(binder)
   self.binder = binder
   self:InitBaseUIElement()
   binder:BindToText(self.ui.Text_Drop_Tips, function()
-    do return LT.Text end
-    return LT.Text, model.curDropData
+    return LT.Text(model.curDropData)
   end)
   binder:BindToZ1Toggle(self.ui.Group_Drop, nil, function(isOn)
     if isOn then

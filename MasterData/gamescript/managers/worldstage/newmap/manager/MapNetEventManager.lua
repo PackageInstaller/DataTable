@@ -87,8 +87,7 @@ function MapNetEventManager:GetNetMsgComp()
 end
 
 function MapNetEventManager:GetStageData()
-  do return MapModel.Instance.GetStageData end
-  return MapModel.Instance.GetStageData, MapModel.Instance
+  return MapModel.Instance:GetStageData()
 end
 
 function MapNetEventManager:DealProto(protoName, protoData)
@@ -160,8 +159,7 @@ function MapNetEventManager.ShowRelicTitle(groupType)
     return ""
   end
   if type(ret) == "string" then
-    do return LT.Text end
-    return LT.Text, "GetRelic"
+    return LT.Text("GetRelic")
   end
 end
 
@@ -338,6 +336,7 @@ function MapNetEventManager:OnSyncWorldAchivementData(svrData)
       stageData.achivement[task.tid].count = task.count
     end
   end
+  EventMgr.Instance.OnProtoMsgResponse:Dispatch("OnSyncWorldAchivementData")
 end
 
 function MapNetEventManager:OnSyncWorldTaskData(svrData)
@@ -350,6 +349,7 @@ function MapNetEventManager:OnSyncWorldTaskData(svrData)
       stageData.ChallengeScore.taskList[tid].count = task.count
     end
   end
+  EventMgr.Instance.OnProtoMsgResponse:Dispatch("OnSyncWorldTaskData")
 end
 
 function MapNetEventManager:OnDestructionGear(data)
@@ -489,6 +489,9 @@ function MapNetEventManager:OnSyncRailWayWorld(data)
   for k, v in pairs(data) do
     stageData.railWayData[k] = v
   end
+  if WorldStageMainModel.Instance then
+    WorldStageMainModel.Instance:NotifyRailWayWorldChanged()
+  end
 end
 
 function MapNetEventManager:OnSyncCard(data)
@@ -503,12 +506,11 @@ function MapNetEventManager:OnSyncCard(data)
 end
 
 function MapNetEventManager:OpenCardFlyPanel(cardUid, cardTid)
-  local stagePanel = UIManager.Instance:GetWindow(Urls.WorldStageMainPanel)
-  if not stagePanel then
+  local worldPos = WorldStageMainController.Instance:GetCardBagWorldPos()
+  if not worldPos then
     return
   end
-  local worldPos = stagePanel:GetCardBagWorldPos()
-  UIManager.Instance:InsertCopyUIReopenQueue(Urls.WorldStageCardFlyPanel, {cardTid}, {cardUid}, worldPos)
+  UIManager.Instance:InsertCopyUIReopenQueue(Urls.WorldStageCardFlyView, {cardTid}, {cardUid}, worldPos)
 end
 
 function MapNetEventManager:OnAddCard(cardUid, cardTid)
@@ -530,10 +532,10 @@ function MapNetEventManager:ShowRelicReward(relicTid)
     itemType = CommonDefine.WorldStageShopItemType.Relic
   }
   if SceneMgr.Instance:IsInCopies() then
-    UIManager.Instance:InsertCopyUIReopenQueue(Urls.WorldStageRelicShowPanel, relicData)
+    UIManager.Instance:InsertCopyUIReopenQueue(Urls.WorldStageRelicShowView, relicData)
   else
     self.binder:BindTimer(0.2, 0, nil, function()
-      UIManager.Instance:InsertCopyUIReopenQueue(Urls.WorldStageRelicShowPanel, relicData)
+      UIManager.Instance:InsertCopyUIReopenQueue(Urls.WorldStageRelicShowView, relicData)
     end)
   end
 end
@@ -542,7 +544,7 @@ function MapNetEventManager:OnSyncRelic(data)
   if not data then
     return
   end
-  local worldEventPanel = UIManager.Instance:GetWindow(Urls.WorldStageEventPanel)
+  local worldEventPanel = UIManager.Instance:GetWindow(Urls.WorldStageEventView)
   if not worldEventPanel then
     return
   end
@@ -550,19 +552,6 @@ function MapNetEventManager:OnSyncRelic(data)
     local relicData = value.relicData
     if not relicData then
     elseif relicData.tid == DT.GetConstant("RelicKey") then
-      do
-        local stageData = WorldStageManager.Instance:GetCurStageData()
-        if not stageData then
-        else
-          if not stageData.specialItemBag then
-            stageData.specialItemBag = {}
-          end
-          table.insert(stageData.specialItemBag, {
-            tid = relicData.tid,
-            uid = relicData.uid
-          })
-        end
-      end
     elseif value.type == "add" then
       self:ShowRelicReward(relicData.tid)
     end
@@ -593,7 +582,7 @@ function MapNetEventManager:OnChaosRelic(data)
     relics = relics,
     titleStr = LT.Textf("ChaosSchool_RelicTips")
   }
-  UIManager.Instance:InsertCopyUIShowQueue(Urls.WorldStageRelicThreeSelectPanel, userData)
+  UIManager.Instance:InsertCopyUIShowQueue(Urls.WorldStageRelicThreeSelectView, userData)
 end
 
 function MapNetEventManager:OnSyncGearInfo(gearInfo)
@@ -691,13 +680,21 @@ function MapNetEventManager:OnReviveChoose(data)
         }
         BattleBackTrackUtils.OpenRebirthChargeView(viewData)
       else
+        local isAbyss = AbyssDataUtils.IsAbyssStageTid(stageData.stageId)
         local tipsId = 20079
-        if self.isIntro then
+        if isAbyss then
+          tipsId = "AbyssChallengeRevivalTips"
+        elseif self.isIntro then
           tipsId = 20080
         end
         local cfg = DT.TipsType[tipsId]
-        local maxNum = DT.Constant.RevivalItemNumLimit.Data[1]
-        local detail = LT.Textf(cfg.Desc, data.respawnedNum, maxNum)
+        local detail
+        if isAbyss then
+          detail = LT.Textf(cfg.Desc, AbyssDataUtils.GetStageRespawnCostByStageTid(stageData.stageId))
+        else
+          local maxNum = DT.Constant.RevivalItemNumLimit.Data[1]
+          detail = LT.Textf(cfg.Desc, data.respawnedNum, maxNum)
+        end
         Alert.Show(tipsId, function()
           ProtoManager.Instance.WorldRequest:OnRevive(false)
         end, function()

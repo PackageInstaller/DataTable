@@ -29,8 +29,7 @@ function _GetComponentInParent(go, type)
   end
   local parentGo = go.transform.parent
   if parentGo then
-    do return _GetComponentInParent, parentGo end
-    return _GetComponentInParent, parentGo, type
+    return _GetComponentInParent(parentGo, type)
   end
   return nil
 end
@@ -355,8 +354,7 @@ function AutoAdaptionText:IsDisbaleAutoScroll()
   if self._forceAutoScroll then
     return false
   end
-  do return end
-  return Utils.IsLangChinese
+  return Utils.IsLangChinese()
 end
 
 function AutoAdaptionText:_IsNeedAutoScroll()
@@ -599,19 +597,9 @@ function AutoAdaptionText:_CalTextWidthFromCharInfo()
   if not textInfo or 0 == textInfo.characterCount then
     return self.tmpTextComp.preferredWidth
   end
-  local maxAdvance = 0
-  local hasVisible = false
-  for i = 0, textInfo.characterCount - 1 do
-    local charInfo = textInfo.characterInfo[i]
-    if charInfo.isVisible then
-      hasVisible = true
-      if maxAdvance < charInfo.xAdvance then
-        maxAdvance = charInfo.xAdvance
-      end
-    end
-  end
-  if hasVisible then
-    return maxAdvance
+  local rendered = self.tmpTextComp:GetRenderedValues(true)
+  if rendered and rendered.x > 0 then
+    return rendered.x
   end
   return self.tmpTextComp.preferredWidth
 end

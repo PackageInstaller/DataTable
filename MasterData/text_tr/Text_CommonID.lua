@@ -102,6 +102,9 @@ local Text_CommonID = readonly({
     Text = "Dolandırıcılık"
   },
   CommonID_Card_Imagery_Desc = {Text = "İmgeleme"},
+  CommonID_Card_Inscription_Desc = {
+    Text = "Glif Kartı"
+  },
   CommonID_Card_KeeperSkill_Desc = {
     Text = "Çete Kartı"
   },
@@ -110,6 +113,9 @@ local Text_CommonID = readonly({
   },
   CommonID_Card_Skill_Desc = {
     Text = "Beceri Kartı"
+  },
+  CommonID_Card_StarSign_Desc = {
+    Text = "Asterizm Kartı"
   },
   CommonID_Card_State_Desc = {
     Text = "Durum Kartı"
@@ -142,7 +148,7 @@ local Text_CommonID = readonly({
   CommonID_Click_Desc = {
     Text = "Atlamak için Tıkla"
   },
-  CommonID_Close_Desc = {Text = "Kapat"},
+  CommonID_Close_Desc = {Text = "Kapalı"},
   CommonID_ComingSoon_Desc = {
     Text = "Takipte kalın"
   },
@@ -188,7 +194,9 @@ local Text_CommonID = readonly({
   CommonID_EmojiType_10_Desc = {
     Text = "Küçük Mythag"
   },
-  CommonID_EmojiType_11_Desc = {Text = "Sıram"},
+  CommonID_EmojiType_11_Desc = {
+    Text = "Sıra Bende!"
+  },
   CommonID_EmojiType_12_Desc = {
     Text = "Mythag Günlüğü"
   },
@@ -426,6 +434,7 @@ local Text_CommonID = readonly({
   CommonID_MessagePush_Desc = {
     Text = "Bildirim Gönderimi"
   },
+  CommonID_Message_Desc = {Text = "Mesaj"},
   CommonID_Middle_Desc = {Text = "Orta"},
   CommonID_Modify_Desc = {
     Text = "Değiştirmek için tıklayın"
@@ -442,11 +451,11 @@ local Text_CommonID = readonly({
   CommonID_MultiplierXP_Desc = {
     Text = "Çoklu DEN Artışı"
   },
-  CommonID_Mute_Desc = {Text = "Sessizlik"},
+  CommonID_Mute_Desc = {Text = "Sessize Al"},
   CommonID_NotAwakerMonster_Desc = {
     Text = "Uyanmamış Reis"
   },
-  CommonID_Open_Desc = {Text = "Aç"},
+  CommonID_Open_Desc = {Text = "Açık"},
   CommonID_OperationImpossible_Desc = {
     Text = "Oyuncu çeşitli sebeplerle (yetersiz Arithmetica, oyuncu turunda olmama, Mühürlenmiş, Taşlaşmış olma vb.) eylem gerçekleştiremez (kart oynama, Yüceltme)."
   },
@@ -524,6 +533,9 @@ local Text_CommonID = readonly({
   },
   CommonID_StageDropAdd_Desc = {
     Text = "Artırılmış Zindan Çıktısı"
+  },
+  CommonID_StageGroupAllClear_Desc = {
+    Text = "Görev Tamamlama Koşulu: Bir bölümün belirtilen aralığındaki sahneleri temizle; hiçbir sahne belirtilmemişse, tüm sahne grubu temizlenmelidir\nParametre 1: Sahne Grubu ID'si\nParametre 2: Sahne.Sıra"
   },
   CommonID_Switch_Desc = {Text = "Değiştir"},
   CommonID_System_Desc = {Text = "Sistem"},

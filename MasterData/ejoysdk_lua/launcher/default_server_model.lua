@@ -629,8 +629,7 @@ function M.get_default_login_server(params, on_result, on_update)
 end
 
 function M.get_select_server()
-  do return static_temp_select_cache.get_select_server end
-  return static_temp_select_cache.get_select_server, static_temp_select_cache
+  return static_temp_select_cache:get_select_server()
 end
 
 function M.Test_get_cache()

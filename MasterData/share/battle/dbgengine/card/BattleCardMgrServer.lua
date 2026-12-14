@@ -233,8 +233,7 @@ end
 
 function BattleCardMgrServer:GetHistoryCard(value, historyType)
   if historyType == bc.HistoryType.Origin then
-    do return self.battleEngine.GetObj, self.battleEngine end
-    return self.battleEngine.GetObj, self.battleEngine, value, nil, nil, nil, nil, nil
+    return self.battleEngine:GetObj(value)
   end
   if historyType == bc.HistoryType.Copy then
     local owner = self.battleEngine:GetObj(value[4])
@@ -817,8 +816,7 @@ function BattleCardMgrServer:AddNewCard(cardInfos, deck, addConfig)
 end
 
 function BattleCardMgrServer:GetMaxHandDeckNum()
-  do return self.GetMaxDeckNum, self end
-  return self.GetMaxDeckNum, self, bc.CardDeck.HandDeck
+  return self:GetMaxDeckNum(bc.CardDeck.HandDeck)
 end
 
 function BattleCardMgrServer:GetMaxDeckNum(cardDeck, owner)
@@ -865,8 +863,7 @@ function BattleCardMgrServer:CreateCardByID(tid, level, deck, camp)
     level = level,
     camp = camp
   }
-  do return self.CreateCardByInfo, self end
-  return self.CreateCardByInfo, self, cardData
+  return self:CreateCardByInfo(cardData)
 end
 
 function BattleCardMgrServer:CreateCardByInfo(cardInfo)

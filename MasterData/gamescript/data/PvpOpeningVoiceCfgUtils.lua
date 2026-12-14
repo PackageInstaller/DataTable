@@ -16,8 +16,7 @@ function PvpOpeningVoiceCfgUtils.GetCfgField(field, cfgTid)
 end
 
 function PvpOpeningVoiceCfgUtils.GetVoiceBelongAwaker(tid)
-  do return PvpOpeningVoiceCfgUtils.GetCfgField, "AwakerID" end
-  return PvpOpeningVoiceCfgUtils.GetCfgField, "AwakerID", tid
+  return PvpOpeningVoiceCfgUtils.GetCfgField("AwakerID", tid)
 end
 
 function PvpOpeningVoiceCfgUtils.GetVoiceTriggerCondition(tid)
@@ -34,11 +33,9 @@ function PvpOpeningVoiceCfgUtils.GetVoiceName(tid)
   if triggerCondition == PvpVoiceDefine.TriggerCondition.ReletedAwakerInEnemies then
     local awakerTid = PvpOpeningVoiceCfgUtils.GetCfgField("ReletedAwaker", tid)
     local awakerName = LT.Text(AwakerCfgUtils.GetCfgField("Name", awakerTid))
-    do return LT.Textf, langKey end
-    return LT.Textf, langKey, awakerName
+    return LT.Textf(langKey, awakerName)
   end
-  do return LT.Text end
-  return LT.Text, langKey, LT.Textf, langKey, awakerName
+  return LT.Text(langKey)
 end
 
 function PvpOpeningVoiceCfgUtils.GetAwakerPvpVoiceTidList(awakerTid)

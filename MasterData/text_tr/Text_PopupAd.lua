@@ -327,7 +327,7 @@ local Text_PopupAd = readonly({
     Text = "\"Gümüş Anahtar Adına\" Süreli Etkinlik"
   },
   PopupAd_120456_DescriptionText = {
-    Text = "Her Koruyucu, başarıyla tamamladığı her meydan okuma için 100 adet “Gümüş” ve diğer nadir malzemeler kazanabilir!\nEtkinlik sahnesinin bir zaman sınırı yoktur, ancak tüm “Yıldız Kadim Görüşü” tamamen imha edildikten bir hafta sonra etkinlik kendiliğinden sona erecektir. Koruyucular, fırsatı kaçırmayın!"
+    Text = "Her Koruyucu, başarıyla tamamladığı her meydan okuma için 100 adet \"Gümüş\" ve diğer nadir malzemeler kazanabilir!\nEtkinlik sahnesinin bir zaman sınırı yoktur, ancak tüm \"Yıldız Kadim Görüşü\" tamamen imha edildikten bir hafta sonra etkinlik kendiliğinden sona erecektir. Koruyucular, fırsatı kaçırmayın!"
   },
   PopupAd_120456_SubTitleText = {
     Text = "Etkinlik Özeti"
@@ -609,7 +609,7 @@ local Text_PopupAd = readonly({
     Text = "Etkinlik Özeti"
   },
   PopupAd_122835_TitleText = {
-    Text = "Yeni Ücretsiz Uyandırma Kostümü Alınabilir"
+    Text = "\"Kıyafet Siparişi\" Yeni İçerik Alınabilir"
   },
   PopupAd_123102_SubTitleText = {
     Text = "Oynanış Özellikleri"
@@ -667,15 +667,6 @@ local Text_PopupAd = readonly({
   },
   PopupAd_124056_TitleText = {
     Text = "Üçlü Yeşil Denge Süreli Uyanış"
-  },
-  PopupAd_124057_DescriptionText = {
-    Text = "Etkinliğe katılarak şunları elde edebilirsin:\nSınırlı SR Kader Çarkı \"Derin Denizin Çağrısı\", sınırlı avatar \"Gümüş Anahtar Adına: Miryam\" ve \"Gümüş\", \"Saf Çekirdek\", \"Lümen Çekirdeği\" gibi ödüller!"
-  },
-  PopupAd_124057_SubTitleText = {
-    Text = "Etkinlik Özeti"
-  },
-  PopupAd_124057_TitleText = {
-    Text = "\"Uçurum Kurbanı·Tekrar\" Süreli Etkinlik"
   },
   PopupAd_124058_SubTitleText = {
     Text = "Oynanış Özellikleri"
@@ -825,7 +816,7 @@ local Text_PopupAd = readonly({
     Text = "Etkinlik Özeti"
   },
   PopupAd_129804_TitleText = {
-    Text = "Yeni Etkinlikler Açıldı"
+    Text = "Yeni Etkinlik"
   },
   PopupAd_129807_DescriptionText = {
     Text = "Etkinlik süresince, toplam 7 gün giriş yaparak her gün ücretsiz \"Gümüş\" ×888 al!\nAyrıca her gün \"Saf Çekirdek\", \"Lümen Çekirdeği\", \"Özel İksir Tedariki\", \"Anı Tüy Kalemi\", \"Yıldız Düş Kıvılcımı\", \"Bin Yüz Mührü\" ve \"Taklit Kristali\" alabilirsin!"
@@ -843,7 +834,7 @@ local Text_PopupAd = readonly({
     Text = "\"Terk Edilmiş Ada\" Sınırlı Süreli Uyanış"
   },
   PopupAd_131002_DescriptionText = {
-    Text = "Katılarak şunları al:\nÖzel SR Kader Çarkı “Hapsedilmiş Delilik”, Özel Avatar “Gümüş Anahtar Adına: Vortice”. Ve “Gümüş”, “Saf Çekirdek”, “Lümen Çekirdeği” gibi ödüller"
+    Text = "Katılarak şunları al:\nÖzel SR Kader Çarkı \"Hapsedilmiş Delilik\", Özel Avatar \"Gümüş Anahtar Adına: Vortice\". Ve \"Gümüş\", \"Saf Çekirdek\", \"Lümen Çekirdeği\" gibi ödüller"
   },
   PopupAd_131002_SubTitleText = {
     Text = "Etkinlik Özeti"
@@ -858,7 +849,7 @@ local Text_PopupAd = readonly({
     Text = "\"Keder Girdabı\" Sınırlı Süreli Uyanış"
   },
   PopupAd_131092_DescriptionText = {
-    Text = "Katılarak şunları al:\nÖzel SR Kader Çarkı “Isarawu'nun Bakışı”, Özel Avatar “Gümüş Anahtar Adına: Wanda”. Ve “Gümüş”, “Saf Çekirdek”, “Lümen Çekirdeği” gibi ödüller"
+    Text = "Katılarak şunları al:\nÖzel SR Kader Çarkı \"Isarawu’nun Bakışı\", Özel Avatar \"Gümüş Anahtar Adına: Wanda\". Ve \"Gümüş\", \"Saf Çekirdek\", \"Lümen Çekirdeği\" gibi ödüller."
   },
   PopupAd_131092_SubTitleText = {
     Text = "Etkinlik Özeti"
@@ -930,10 +921,10 @@ local Text_PopupAd = readonly({
     Text = "Etkinlik Özeti"
   },
   PopupAd_132935_TitleText = {
-    Text = "Yeni Ücretsiz Uyandırma Kostümü Alınabilir"
+    Text = "\"Kıyafet Siparişi\" Yeni İçerik Alınabilir"
   },
   PopupAd_133274_DescriptionText = {
-    Text = "Katılım \"Saf Çekirdek,\" \"Ruhani Çekirdek,\" \"Eterik Parça,\" \"Mimetik Kristal\" ve daha fazlasını kazandırır.\n\"Mutfak Hakimiyeti\" Düş Diyarı etkinlik süresince ücretsiz olarak açılır. Tamamlayarak \"Yırtıcı Kararlılık\" Müfrezesini elde edin."
+    Text = "Katılmak \"Saf Çekirdek\", \"Ruhani Çekirdek\", \"Eterik Parça\", \"Mimetik Kristal\" ve daha fazlasını kazandırır.\nEtkinlik süresince \"Mutfak Hâkimiyeti\" Düş Diyarı ücretsiz olarak açılır. \"Yırtıcı Kararlılık\" Müfrezesini elde etmek için temizleyin."
   },
   PopupAd_133274_SubTitleText = {
     Text = "Etkinlik Özeti"
@@ -966,7 +957,7 @@ local Text_PopupAd = readonly({
     Text = "Etkinlik Özeti"
   },
   PopupAd_81454_TitleText = {
-    Text = "Yeni Etkinlikler Açıldı"
+    Text = "Yeni Etkinlik"
   },
   PopupAd_81455_DescriptionText = {
     Text = "Güçlü Bin Serap düşlerini dilediğince şekillendirebilen ve onları Ultra Uzay’a yerleştirebilen bir cadı."
@@ -1002,7 +993,7 @@ local Text_PopupAd = readonly({
     Text = "Etkinlik Özeti"
   },
   PopupAd_81458_TitleText = {
-    Text = "Yeni Etkinlikler Açıldı"
+    Text = "Yeni Etkinlik"
   },
   PopupAd_84350_DescriptionText = {
     Text = "Hoş Geldin tekrar, sevgili Koruyucu, Mythag’a.\nSen yokken, işleri yürütmek için elimizden geleni yaptık—yine de bazı keşif görevlerine hiç dokunulmadı. Onlar başkasına emanet edilemezdi.\nOnları özenle arşivledik, dönüşünü bekleyerek.\nBir gün geri geleceğini biliyorduk."
@@ -1011,7 +1002,7 @@ local Text_PopupAd = readonly({
     Text = "Etkinlik Özeti"
   },
   PopupAd_84350_TitleText = {
-    Text = "Yeni Etkinlikler Açıldı"
+    Text = "Yeni Etkinlik"
   },
   PopupAd_84351_DescriptionText = {
     Text = "Hoş Geldin tekrar, sevgili Koruyucu, Mythag’a.\nSen yokken, işleri yürütmek için elimizden geleni yaptık—yine de bazı keşif görevlerine hiç dokunulmadı. Onlar başkasına emanet edilemezdi.\nOnları özenle arşivledik, dönüşünü bekleyerek.\nBir gün geri geleceğini biliyorduk."
@@ -1020,7 +1011,7 @@ local Text_PopupAd = readonly({
     Text = "Etkinlik Özeti"
   },
   PopupAd_84351_TitleText = {
-    Text = "Yeni Etkinlikler Açıldı"
+    Text = "Yeni Etkinlik"
   },
   PopupAd_89992_DescriptionText = {
     Text = "26 Mayıs 9:00 - 9 Haziran 9:00 tarihleri arasında, \"Dükkan: Düş Giysisi Siparişi\" bölümünde Sade Kostüm Kuponu (Aşama 1) kullanarak yukarıdaki düş giysilerini alabilirsiniz. Etkinlik sona erdiğinde özgün fiyat geri dönecektir.\n1,5. yıl dönümüyle ilgili etkinliklere katılarak en fazla beş adet Sade Kostüm Kuponu (Aşama 1) kazanabilirsiniz!"
@@ -1065,7 +1056,7 @@ local Text_PopupAd = readonly({
     Text = "Etkinlik Özeti"
   },
   PopupAd_91772_TitleText = {
-    Text = "Yeni Ücretsiz Uyandırma Kostümü Alınabilir"
+    Text = "\"Kıyafet Siparişi\" Yeni İçerik Alınabilir"
   },
   PopupAd_94535_DescriptionText = {
     Text = "Tüm Koruyucular ücretsiz olarak 100 Gümüş alabilir!\n\nTüm ödülleri almak için \"Kemik Ağıtı: Süreli Kayıtlar\"ı satın alın: 20.000 Gümüşe kadar, 30 Lümen Çekirdeği, Zaman Döngüsü Kopyası, Prototip Ufuk ve daha fazlası.\n14 Temmuz 9:00 (GMT+8) öncesinde satın alarak Özel Avatar: \"Ebedi Gecenin Açlık Bakışı\" ve \"Adsız Olan'ın Daveti\" ×10 alın!\nAlınabilir olduğu son tarih: 11 Ağustos 9:00 (GMT+8).\n\"Kemik Ağıtı: Süreli Kayıtlar\" 11 Ağustos 9:00 (UTF+8) sonrasında sona erecektir."
@@ -1095,16 +1086,16 @@ local Text_PopupAd = readonly({
     Text = "Kemik Ağıtı: Süreli Kayıtlar"
   },
   PopupAd_96001_DescriptionText = {
-    Text = "Etkinlik süresince, toplam 7 gün giriş yaparak \"Lümen Çekirdeği\"*10 al, ve 7. günde ayrıca Sınırlı Avatar \"Voleybol ‘Şampiyon’\" elde edebilirsin.\nEtkinlik süresince, Düş Diyarı \"Varolmayan Diyarda Görüşürüz\"ücretsiz olarak açılabilir. Tamamlandığında, yeni Çete \"Yaz Ortası Hatırası\" nı alacaksın."
+    Text = "Etkinlik süresince toplam 7 gün giriş yaparak \"Işıltılı Çekirdek\" *10 alabilir ve 7. günde ek olarak Sınırlı Avatar \"Voleybol 'Şampiyon'\" elde edebilirsiniz.\nEtkinlik süresince \"Varolmayan Ülkede Görüşürüz\" Düş Diyarı ücretsiz olarak açılabilir. Tamamlandığında yeni \"Sahil Hatırası\" Müfrezesini alırsınız."
   },
   PopupAd_96001_SubTitleText = {
     Text = "Etkinlik Özeti"
   },
   PopupAd_96001_TitleText = {
-    Text = "Yeni Etkinlikler Açıldı"
+    Text = "Yeni Etkinlik"
   },
   PopupAd_96046_DescriptionText = {
-    Text = "Elde edilen SSR, “Unutuş Destanı!” içinden sınırlı bir Uyandırıcı ya da sınırlı bir Kader Çarkı olmayı garanti eder.\nSon iki ardışık uyanışta elde edilen SSR sınırlı bir Uyandırıcı değilse, bir sonraki uyanışta alınacak SSR kesinlikle sınırlı bir Uyandırıcı olacaktır!"
+    Text = "Elde edilen SSR'ın \"Solmuş Miras!\"tan sınırlı bir Uyandırıcı veya sınırlı bir Kader Çarkı olması garantilidir.\nSon iki ardışık uyandırmadan elde edilen SSR sınırlı bir Uyandırıcı değilse sonraki uyandırmanın SSR'ı kesinlikle sınırlı bir Uyandırıcı olacaktır!"
   },
   PopupAd_96046_SubTitleText = {
     Text = "Uyanış Genel Bakış"
@@ -1224,13 +1215,13 @@ local Text_PopupAd = readonly({
     Text = "Üçlü Yeşil Denge Süreli Uyanış"
   },
   PopupAd_97969_DescriptionText = {
-    Text = "Katılarak şunları al:\n\"Saf Çekirdek\", \"Lümen Çekirdeği\", \"Eter Taşı Kırıntısı\", \"Taklit Kristali\" ve diğer ödüller!\nEtkinlik süresince \"Görüşürüz, Varolmayan Diyar\" adlı Düş Diyarı ücretsiz olarak açılacak. Tamamladığında, yepyeni bir Çete \"Bir Anlık Güzel Düş\" elde edeceksin."
+    Text = "Katılarak şunları talep edin:\n\"Saf Çekirdek\", \"Işıltılı Çekirdek\", \"Eterik Parça\", \"Mimetik Kristal\" ve diğer ödüller!\nEtkinlik süresince \"Hoşça Kal, Varolmayan Ülke\" Düş Diyarı ücretsiz olarak açılacaktır. Tamamlandığında yepyeni \"Geçici Bir Rüya\" Müfrezesini alacaksınız."
   },
   PopupAd_97969_SubTitleText = {
     Text = "Etkinlik Özeti"
   },
   PopupAd_97969_TitleText = {
-    Text = "Yeni Etkinlikler Açıldı"
+    Text = "Yeni Etkinlik"
   },
   PopupAd_97982_DescriptionText = {
     Text = "Tüm arşiv görevlerini tamamlayarak ücretsiz olarak \"Saf Çekirdek\" *10 ve \"Gümüş\" *800 ödülü al.\n\"Gelişmiş Seyahat Kayıtları\"nı satın aldıktan sonra tüm arşiv görevlerini tamamlayarak, ek olarak \"Ramona: Eskimiş Zamanlar\"dan yeni kıyafet \"Rüya Tatili\", \"Lümen Çekirdeği\" *30 ve \"Gnosis Parçası\" *25 ödülünü al.\n\"Rüya Tatili\"nin satışı süreyle sınırlıdır ve son tarihten sonra satın alınamaz. Lütfen 20 Ekim saat 09:00’dan önce satın aldığından emin ol."

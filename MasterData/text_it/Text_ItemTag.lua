@@ -18,7 +18,7 @@ local Text_ItemTag = readonly({
     Text = "Materiale di potenziamento Patto"
   },
   ItemTag_18661_Name = {
-    Text = "Esperienza missione"
+    Text = "EXP Argomento"
   },
   ItemTag_18662_Name = {
     Text = "Materiale di attivazione Risonanza"
@@ -107,9 +107,7 @@ local Text_ItemTag = readonly({
   ItemTag_34758_Name = {
     Text = "Valuta Evento"
   },
-  ItemTag_46796_Name = {
-    Text = "Espressione"
-  },
+  ItemTag_46796_Name = {Text = "Emote"},
   ItemTag_49407_Name = {
     Text = "Doppio a tempo limitato"
   },

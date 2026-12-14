@@ -83,7 +83,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_AbyssChallengeTipsTitle_CN = {Text = "Quy tắc"},
   LanguageConfig_AbyssChallengeTipsV2_CN = {
-    Text = "<Title:\"Vùng cấm hòa hợp với thiên tai\">\n·Vùng cấm hòa hợp với thiên tai là một hệ thống gameplay có độ khó cao. Người giữ bí mật cần linh hoạt phối hợp nhiều đội thách đấu, cố gắng thu thập càng nhiều Điểm huấn luyện càng tốt để nhận được nhiều phần thưởng hơn.\n\n<Title:\"Quy tắc cơ bản của Vùng cấm\">\n·Vùng cấm hòa hợp với thiên tai gồm 5 đợt, mỗi đợt chứa các Màn chơi có Cấp độ khó khác nhau.\n·Sau khi Hoàn thành Màn chơi, có thể nhận được số lượng Điểm huấn luyện tương ứng, chi tiết có thể xem trong giao diện thông tin Màn chơi.\n·Khi Điểm huấn luyện đạt yêu cầu chỉ định, ngoài việc nhận \"bạc tâm\" và \"đóng góp đen\", còn có thể nhận được vật tư quý hiếm \"Nguyên thủy linh hạch\" \"Tinh túy nguyên thủy linh hạch\"! Đây là linh hạch bí ẩn được sản xuất từ Hắc Trì dưới lòng đất của Misaque, có thể giúp Thể thức tỉnh nâng giới hạn cấp độ, tối đa lên đến cấp 90!\n·\"Vùng cấm hòa hợp với thiên tai\" sẽ cập nhật nội dung Màn chơi và phần thưởng theo chu kỳ, thông thường cập nhật mỗi 14 ngày một lần. Sau khi kỳ hiện tại kết thúc, các thách đấu đang diễn dở từ kỳ trước sẽ lập tức kết thúc, phần thưởng chưa nhận sẽ không thể lấy được nữa, người giữ bí mật nhớ hoàn thành và nhận thưởng kịp thời nhé~\n\n<Title:\"Quy tắc đặc biệt của Vùng cấm\">\n·Trong Vùng cấm hòa hợp với thiên tai có luật hạn chế riêng: cùng một Thể thức tỉnh và Mật lệnh, vòng mệnh cùng tên không thể xuất trận lặp lại, người giữ bí mật có thể dựa vào Di vật ban đầu, quái vật và cấp độ đề xuất để linh hoạt chọn đội thách đấu lần này.\n·Sau khi hoàn thành thách đấu, nếu người giữ bí mật phát hiện có phương án phối hợp tốt hơn, có thể dùng chức năng \"Đặt lại\" để đặt lại đội thách đấu của Màn chơi tương ứng, sau khi đặt lại Thể thức tỉnh, Mật lệnh và vòng mệnh đều có thể xuất trận lại, nhưng Điểm huấn luyện nhận được từ Màn chơi đó cũng sẽ bị trừ (không ảnh hưởng đến Trạng thái phần thưởng).\n·Trong \"Vùng cấm hòa hợp với thiên tai\" có thể sử dụng 1 lần Trợ Chiến, Thể thức tỉnh và vòng mệnh Trợ Chiến sẽ không bị ảnh hưởng bởi luật hạn chế; khi đặt lại đội thách đấu có Thể thức tỉnh Trợ Chiến, cũng sẽ hoàn trả 1 lượt Trợ Chiến.\n·Trong quá trình thách đấu có thể sử dụng \"Thân thể Linh tri thức khẩn cấp\" để hỗ trợ Hoàn thành, mỗi lần sử dụng cần tiêu tốn 3 \"Thân thể Linh tri thức khẩn cấp\". Sau khi sử dụng, thách đấu và Điểm huấn luyện hoàn thành sẽ được đánh dấu đặc biệt, có thể nhận phần thưởng Điểm huấn luyện bình thường, nhưng không được tính vào bảng xếp hạng.\n\n<Title:\"Thách đấu bổ sung\">\n·Sau khi Hoàn thành bất kỳ Màn chơi nào, có thể mở khóa \"Thách đấu bổ sung\" của Màn chơi đó, đón nhận thử thách ở độ khó cao hơn.\n·Thách đấu bổ sung cần lập biên đội riêng, và cũng chịu ảnh hưởng của luật hạn chế: cùng một Thể thức tỉnh và Mật lệnh, vòng mệnh cùng tên không thể xuất trận lặp lại, lượt Trợ Chiến dùng chung với thách đấu thông thường (toàn bộ gameplay chỉ có 1 lần).\n·Hoàn thành thách đấu bổ sung có thể nhận được 5 điểm Điểm huấn luyện, được tính vào tổng Điểm huấn luyện kỳ này, hỗ trợ nhận thêm phần thưởng và nâng hạng bảng xếp hạng.\n·Có thể dùng chức năng \"Đặt lại\" để đặt lại riêng đội thách đấu bổ sung hoặc đội thách đấu thông thường.\n·Nếu đặt lại đội thách đấu thông thường sau khi đã Hoàn thành thách đấu bổ sung, đội thách đấu bổ sung sẽ chuyển thành đội thách đấu thông thường mới, tiến độ thách đấu bổ sung bị xóa, và Điểm huấn luyện từ lần Hoàn thành bổ sung sẽ bị trừ.\n\n<Title:\"Bảng xếp hạng\">\n·Hiện có thể xem bảng xếp hạng Điểm huấn luyện kỳ này và kỳ trước, cũng như thông tin Hoàn thành của các người giữ bí mật khác trong Vùng cấm hòa hợp với thiên tai, cung cấp thông tin tham khảo cho người giữ bí mật.\n·Bảng xếp hạng sẽ hiển thị Điểm huấn luyện và thông tin Hoàn thành khi đạt Điểm huấn luyện cao nhất kỳ này, việc đặt lại sẽ không ảnh hưởng đến thứ hạng, cũng không ảnh hưởng đến việc hiển thị thông tin biên đội Hoàn thành.\n·Xin lưu ý, Điểm huấn luyện nhận được từ việc Hoàn thành thách đấu bằng \"Thân thể Linh tri thức khẩn cấp\" sẽ được đánh dấu đặc biệt và không được tính vào bảng xếp hạng."
+    Text = "<Title:\"Vùng cấm hòa hợp với thiên tai\">\n·Vùng cấm hòa hợp với thiên tai là một hệ thống lối chơi có độ khó tương đối cao. người giữ bí mật cần linh hoạt phối hợp nhiều đội khiêu chiến, cố gắng thu thập càng nhiều Điểm huấn luyện càng tốt, từ đó nhận được nhiều phần thưởng hơn.\n\n<Title:\"Quy tắc cơ bản của vùng cấm\">\n·Vùng cấm hòa hợp với thiên tai được chia thành 5 đợt, mỗi đợt bao gồm các Màn chơi có Cấp độ khó khác nhau.\n·Sau khi Hoàn thành Màn chơi, có thể nhận được số lượng Điểm huấn luyện tương ứng, cụ thể có thể xem trong giao diện chi tiết Màn chơi.\n·Khi Điểm huấn luyện đạt yêu cầu chỉ định, ngoài việc có thể nhận \"bạc tâm\" và \"đóng góp đen\", còn có thể nhận vật tư quý hiếm \"hạt linh hạch\", \"Nguyên thủy linh hạch\", \"Phân mảnh linh hạch tinh túy\"! Nó là linh hạch thần bí sản sinh từ Hắc Trì dưới lòng đất Misaque, có thể giúp Thể thức tỉnh tăng giới hạn Cấp độ, tối đa tăng lên Cấp độ 90!\n·\"Vùng cấm hòa hợp với thiên tai\" sẽ định kỳ cập nhật nội dung Màn chơi và phần thưởng, thông thường là 14 ngày cập nhật một lần. Sau khi thời gian kỳ này kết thúc, khiêu chiến vẫn đang tiến hành của kỳ trước sẽ lập tức kết thúc, phần thưởng chưa nhận sẽ không thể nhận nữa, người giữ bí mật nhớ kịp thời Hoàn thành và nhận nhé~\n\n<Title:\"Quy tắc đặc biệt của vùng cấm\">\n·Trong Vùng cấm hòa hợp với thiên tai có quy tắc hạn chế độc đáo: Cùng một Thể thức tỉnh và Mật lệnh, vòng mệnh trùng tên không thể ra trận lặp lại, người giữ bí mật có thể căn cứ vào Di vật ban đầu, quái vật và Cấp độ đề xuất để linh hoạt lựa chọn đội hình khiêu chiến lần này.\n·Sau khi hoàn thành khiêu chiến, nếu người giữ bí mật phát hiện có phương án phối hợp tốt hơn, có thể sử dụng tính năng \"Đặt lại\" để đặt lại đội khiêu chiến của Màn chơi tương ứng. Sau khi đặt lại, Thể thức tỉnh, Mật lệnh và vòng mệnh đều có thể ra trận lại, nhưng Điểm huấn luyện nhận được khi qua Màn chơi đó cũng sẽ bị khấu trừ (không ảnh hưởng đến Trạng thái phần thưởng).\n·Trong \"Vùng cấm hòa hợp với thiên tai\" có thể sử dụng 1 lần Trợ Chiến, Thể thức tỉnh và vòng mệnh Trợ Chiến sẽ không bị ảnh hưởng bởi quy tắc hạn chế; khi đặt lại đội khiêu chiến có Thể thức tỉnh Trợ Chiến, cũng sẽ hoàn trả 1 lượt Trợ Chiến.\n·Trong quá trình khiêu chiến có thể sử dụng \"Thân thể Linh tri thức khẩn cấp\" để hỗ trợ Hoàn thành, mỗi lần sử dụng cần tiêu hao 3 \"Thân thể Linh tri thức khẩn cấp\". Khiêu chiến hoàn thành và Điểm huấn luyện sau khi sử dụng sẽ được đánh dấu đặc biệt, có thể nhận phần thưởng huấn luyện như bình thường, nhưng không tính vào bảng xếp hạng.\n\n<Title:\"Khiêu chiến thêm\">\n·Sau khi Hoàn thành bất kỳ Màn chơi nào, có thể mở khóa \"Khiêu chiến thêm\" của Màn chơi đó, đón nhận thử thách với độ khó cao hơn.\n·Khiêu chiến thêm cần lập biên đội khiêu chiến riêng biệt, và cũng chịu ảnh hưởng của quy tắc hạn chế: Cùng một Thể thức tỉnh và Mật lệnh, vòng mệnh trùng tên không thể ra trận lặp lại, số lượt Trợ Chiến dùng chung với khiêu chiến thường (toàn bộ lối chơi có tổng cộng 1 lần).\n·Hoàn thành khiêu chiến thêm có thể nhận 5 Điểm huấn luyện, tính vào tổng Điểm huấn luyện kỳ này, giúp nhận thêm nhiều phần thưởng, nâng cao thứ hạng trên bảng xếp hạng.\n·Có thể sử dụng tính năng \"Đặt lại\" để đặt lại riêng đội khiêu chiến thêm hoặc đội khiêu chiến thường.\n·Nếu sau khi Hoàn thành khiêu chiến thêm mà đặt lại đội khiêu chiến thường, đội khiêu chiến thêm sẽ chuyển thành đội khiêu chiến thường mới, tiến độ khiêu chiến thêm bị xóa rỗng, và khấu trừ Điểm huấn luyện Hoàn thành khiêu chiến thêm.\n\n<Title:\"Bảng xếp hạng\">\n·Hiện tại có thể xem bảng xếp hạng Điểm huấn luyện kỳ này và kỳ trước, cũng như thông tin Hoàn thành của những người giữ bí mật khác trong Vùng cấm hòa hợp với thiên tai, cung cấp thông tin tham khảo cho người giữ bí mật.\n·Bảng xếp hạng sẽ hiển thị Điểm huấn luyện và thông tin Hoàn thành khi đạt Điểm huấn luyện cao nhất kỳ này, việc đặt lại sẽ không ảnh hưởng đến thứ hạng, cũng không ảnh hưởng đến hiển thị thông tin biên đội Hoàn thành.\n·Xin lưu ý, Điểm huấn luyện nhận được khi sử dụng \"Thân thể Linh tri thức khẩn cấp\" để Hoàn thành khiêu chiến sẽ được đánh dấu đặc biệt và sẽ không được tính vào bảng xếp hạng."
   },
   LanguageConfig_AbyssChallengeTips_CN = {
     Text = "<Title:\"Vùng cấm hòa hợp với thiên tai\">\n·Vùng cấm hòa hợp với thiên tai là một hệ thống gameplay có độ khó cao. Người giữ bí mật cần linh hoạt phối hợp nhiều đội thách đấu, cố gắng thu thập càng nhiều Điểm huấn luyện càng tốt để nhận được nhiều phần thưởng hơn.\n\n<Title:\"Quy tắc cơ bản của vùng cấm\">\n·Vùng cấm hòa hợp với thiên tai được chia thành 5 đợt, mỗi đợt bao gồm các màn chơi có cấp độ khó khác nhau.\n·Sau khi hoàn thành màn chơi, có thể nhận được số lượng Điểm huấn luyện tương ứng, chi tiết có thể xem trong giao diện thông tin màn chơi.\n·Khi Điểm huấn luyện đạt đến yêu cầu chỉ định, ngoài việc có thể nhận \"bạc tâm\" và \"đóng góp đen\", còn có thể nhận được vật tư quý hiếm \"Nguyên thủy linh hạch\" \"Tinh túy nguyên thủy linh hạch\"! Đây là linh hạch bí ẩn được sản xuất từ Hắc Trì dưới lòng đất của Misaque, có thể giúp Thể thức tỉnh nâng cao giới hạn cấp độ, tối đa lên đến cấp 90!\n·\"Vùng cấm hòa hợp với thiên tai\" sẽ cập nhật nội dung màn chơi và phần thưởng theo chu kỳ, thông thường cứ 14 ngày cập nhật một lần. Sau khi thời gian kỳ hiện tại kết thúc, phần thưởng chưa nhận sẽ không thể lấy được, người giữ bí mật nhớ hoàn thành và nhận thưởng kịp thời nhé~\n\n<Title:\"Quy tắc đặc biệt của vùng cấm\">\n·Trong vùng cấm hòa hợp với thiên tai có quy tắc giới hạn độc đáo: cùng một Thể thức tỉnh và Mật lệnh, vòng mệnh cùng tên không thể xuất trận lặp lại, người giữ bí mật có thể dựa vào Di vật ban đầu, quái vật và cấp độ đề xuất để linh hoạt lựa chọn đội thách đấu lần này.\n·Sau khi hoàn thành thách đấu, nếu người giữ bí mật phát hiện có phương án phối hợp tốt hơn, có thể sử dụng chức năng \"Đặt lại\" để đặt lại đội thách đấu của màn chơi tương ứng, sau khi đặt lại Thể thức tỉnh, Mật lệnh và vòng mệnh đều có thể xuất trận lại, nhưng Điểm huấn luyện nhận được qua màn chơi đó cũng sẽ bị trừ (không ảnh hưởng đến trạng thái phần thưởng).\n·Trong \"Vùng cấm hòa hợp với thiên tai\" có thể sử dụng 1 lần Trợ Chiến, Thể thức tỉnh và vòng mệnh Trợ Chiến sẽ không bị ảnh hưởng bởi quy tắc giới hạn; khi đặt lại đội thách đấu có Thể thức tỉnh Trợ Chiến, cũng sẽ hoàn trả 1 lần Trợ Chiến.\n\n<Title:\"Thách đấu bổ sung\">\n·Sau khi hoàn thành bất kỳ màn chơi nào, có thể mở khóa \"Thách đấu bổ sung\" của màn chơi đó, đón nhận thử thách với độ khó cao hơn.\n·Thách đấu bổ sung cần lập đội thách đấu riêng, và cũng chịu ảnh hưởng của quy tắc giới hạn: cùng một Thể thức tỉnh và Mật lệnh, vòng mệnh cùng tên không thể xuất trận lặp lại, số lần Trợ Chiến dùng chung với thách đấu thông thường (toàn bộ gameplay chung 1 lần).\n·Hoàn thành thách đấu bổ sung có thể nhận được 5 điểm Điểm huấn luyện, tính vào tổng Điểm huấn luyện kỳ này, hỗ trợ nhận thêm phần thưởng và nâng cao thứ hạng bảng xếp hạng.\n·Có thể sử dụng chức năng \"Đặt lại\" để đặt lại riêng đội thách đấu bổ sung hoặc đội thách đấu thông thường.\n·Nếu sau khi hoàn thành bổ sung mà đặt lại đội thách đấu thông thường, đội thách đấu bổ sung sẽ chuyển thành đội thách đấu thông thường mới, tiến độ thách đấu bổ sung bị xóa và Điểm huấn luyện hoàn thành bổ sung sẽ bị trừ.\n\n<Title:\"Bảng xếp hạng\">\n·Hiện có thể xem bảng xếp hạng Điểm huấn luyện kỳ này và kỳ trước, cũng như thông tin hoàn thành của các người giữ bí mật khác trong vùng cấm hòa hợp với thiên tai, cung cấp thông tin tham khảo cho người giữ bí mật.\n·Bảng xếp hạng sẽ hiển thị Điểm huấn luyện và thông tin hoàn thành khi đạt Điểm huấn luyện cao nhất kỳ này, việc đặt lại sẽ không ảnh hưởng đến thứ hạng, cũng không ảnh hưởng đến việc hiển thị thông tin biên đội hoàn thành."
@@ -223,7 +223,7 @@ local Text_LanguageConfig = readonly({
     Text = "Hiện tại bí ẩn đã bị khóa"
   },
   LanguageConfig_AlchemyDecomposeTrinketRuleContent_CN = {
-    Text = "1, Người giữ gìn có thể thực hiện phân rã giao ước tại đây, sau khi phân rã sẽ không thể phục hồi, xin hãy lựa chọn cẩn thận.\n2, Nếu giao ước trong bánh xe định mệnh được chọn để phân rã có bao gồm giao ước đã được tăng cường, người giữ gìn phải hoàn thành việc trả lời câu hỏi trước khi có thể phân rã.\n3, Giao ước đang sử dụng trong bất kỳ \"Đội hình\" hoặc \"Kế hoạch giao ước\" hoặc \"Người đánh thức trợ chiến\" không thể phân rã."
+    Text = "1. người giữ bí mật có thể tiến hành Phân Giải Mật Khế tại đây, sau khi phân giải sẽ không thể phục hồi, người giữ bí mật hãy lựa chọn cẩn thận.\n2. Nếu vòng mệnh được chọn để phân giải lần này chứa vòng mệnh đã tăng cường, khi phân giải người giữ bí mật cần hoàn thành trả lời câu hỏi mới có thể phân giải.\n3. Giao ước đang dùng trong bất kỳ \"biên đội\" hoặc \"Phương án Giao ước\" hoặc \"Thể thức tỉnh Trợ Chiến\" nào hiện tại đều không thể phân giải."
   },
   LanguageConfig_AlchemyDecomposeWeaponConfirmTIps_CN = {
     Text = "Lần phân giải vật tư này bao gồm <Blue:vòng mệnh cấp SSR hoặc vòng mệnh đã chồng>, giá trị vật tư tương đối cao, để xác nhận phân giải, vui lòng nhập vào ô nhập <Blue:đáp án chính xác>, sau khi nhấp vào xác nhận sẽ tiến hành phân giải."
@@ -310,7 +310,7 @@ local Text_LanguageConfig = readonly({
     Text = "Quy tắc hỗ trợ"
   },
   LanguageConfig_AwakerAssistRule_CN = {
-    Text = "·Khi tham gia các chế độ như Rỗng rỗng, Cấm kỵ soạn lục, Giấc mơ thám hiểm, Siêu nghiệm tồn tại, bạn có thể chọn sử dụng 1 thân thể được đánh thức mà Người Giữ Gìn đã theo dõi để tham chiến. \n·Thân thể được đánh thức hỗ trợ cần đáp ứng giới hạn giới vực của biên đội hiện tại. Nếu không phù hợp, thân thể được đánh thức hỗ trợ sẽ không thể ra trận. Người giữ bí mật có thể trở về điều chỉnh biên đội, sau đó tiếp tục tham gia. \n·Một số hoạt động có thể có quy tắc hỗ trợ đặc biệt bổ sung. Vui lòng xem \"Lời giải thích hoạt động\" của hoạt động đó để hiểu rõ hơn."
+    Text = "·Khi tham gia các lối chơi như Phế tích Dung Thực, Bản ghi cấm, Giấc mơ thám hiểm, Sự tồn tại siêu việt, v.v., có thể chọn sử dụng 1 Thể thức tỉnh Trợ Chiến của người giữ bí mật đã theo dõi lẫn nhau để ra trận.\n·Thể thức tỉnh Trợ Chiến cần thỏa mãn hạn chế Cõi của biên đội hiện tại, Thể thức tỉnh Trợ Chiến không phù hợp điều kiện sẽ không thể ra trận, người giữ bí mật có thể quay về điều chỉnh biên đội rồi mới ra trận.\n·Một số sự kiện có thể có quy tắc Trợ Chiến đặc biệt bổ sung, vui lòng xem \"Giải thích sự kiện\" của sự kiện đó để tìm hiểu chi tiết."
   },
   LanguageConfig_AwakerChipChestPreviewTitle_CN = {
     Text = "Mảnh vỡ của thân thể được đánh thức - Xem trước"
@@ -576,7 +576,7 @@ local Text_LanguageConfig = readonly({
     Text = "\n\n<Title:【Đề tài đặc biệt】>\n·Chu kỳ đề tài kỳ này là {s1} - {s2} (GMT+8), hoàn thành nhiệm vụ để nhận gấp đôi kinh nghiệm đề tài, hỗ trợ nâng cao cấp độ đề tài nhanh chóng."
   },
   LanguageConfig_BPRuleTxt_CN = {
-    Text = "<Title:[Loại đề tài]>\n·Trong mỗi kỳ đề tài, Bài học cơ bản tự động được mở khóa để nhận, Người Giữ Gìn còn có thể mở khóa Chủ đề nâng cao để nhận phần thưởng phong phú hơn.\n·Thông thường mỗi kỳ đề tài kéo dài 28 ngày, đôi khi Misaque sẽ mở các đề tài đặc biệt có thời gian ngắn hơn, trong thời gian đề tài đặc biệt, tất cả kinh nghiệm đề tài nhận được sẽ được nhân đôi, giúp Người Giữ Gìn hoàn thành đề tài kỳ này nhanh hơn!\n \n·Đề tài kéo dài 28 ngày:\n  ·Mở khóa \"Chủ đề nâng cao\" cần \"nguồn lỏng\"×680, có thể ngay lập tức nhận \"bạc tâm\"×680.\n  ·Mở khóa \"Chủ đề chính\" cần \"nguồn lỏng\"×1280, có thể ngay lập tức nhận \"bạc tâm\"×1460.\n  ·Nâng cấp \"Nâng cao\" lên \"Chủ đề chính\" cần \"nguồn lỏng\"×780, có thể ngay lập tức nhận \"bạc tâm\"×780.\n \n·Đề tài đặc biệt:\n  ·\"Kinh nghiệm đề tài\" nhận được trong thời gian đề tài được nhân đôi.\n  ·Mở khóa \"Chủ đề nâng cao\" cần \"nguồn lỏng\"×680, có thể ngay lập tức nhận \"bạc tâm\"×680.\n  ·Mở khóa \"Chủ đề chính\" cần \"nguồn lỏng\"×980, có thể ngay lập tức nhận \"bạc tâm\"×1070.\n  ·Nâng cấp \"Nâng cao\" lên \"Chủ đề chính\" cần \"nguồn lỏng\"×390, có thể ngay lập tức nhận \"bạc tâm\"×390.\n\n<Title:[Đặc quyền Chủ đề chính]>\n·Sau khi mở khóa \"Chủ đề chính\", có thể nhận đặc quyền trong suốt thời gian kỳ đề tài này.\n·\"Điểm khởi đầu thực tế\", \"Hạt Nhân Sạch Will\", \"Kinh nghiệm\", \"bạc tâm\" nhận được trong phần thưởng tích lũy \"Ion Hoạt Tính Cơ Bản\" của \"Thử thách hàng ngày\" được tăng lên 3 lần. Sau khi mua \"Chủ đề chính\" sẽ bổ sung phần bội suất thêm của phần thưởng tích lũy \"Ion Hoạt Tính Cơ Bản\" đã nhận trong kỳ này.\n·Có thể sử dụng \"Đảo chiều thời gian\" trong chiến đấu để quay lại các lượt đã trải qua.\n·Có thể mở khóa tất cả thẻ bài trong \"đối đầu pha\" trong thời gian giới hạn.\n\n<Title:[Cấp độ đề tài]>\n·Người giữ bí mật có thể nhận kinh nghiệm đề tài bằng cách hoàn thành Thử thách hàng ngày và Thử thách tuần thường trong Phòng Học Mật Cảnh, nâng cao cấp độ đề tài để nhận phần thưởng phong phú.\n·\"Thử thách hàng ngày\" sẽ được Làm mới vào lúc 9 giờ, \"Thử thách tuần thường\" sẽ được Làm mới vào thứ Hai hàng tuần lúc 9 giờ (GMT+8).\n·Sau khi đạt Cấp độ 50, mỗi khi nâng 1 cấp, có thể nhận 1 phần thưởng bổ sung."
+    Text = "<Title:[Loại chủ đề]>\n·Trong mỗi kỳ chủ đề, Bài học cơ bản được mở khóa mặc định. Người giữ bí mật còn có thể mở khóa Chủ đề nâng cao để nhận phần thưởng hậu hĩnh hơn.\n·Thông thường mỗi kỳ chủ đề kéo dài 28 ngày, đôi khi Misaque sẽ mở các chủ đề đặc biệt có thời gian ngắn hơn. Trong thời gian chủ đề đặc biệt, Kinh nghiệm chủ đề nhận được sẽ được nhân đôi, giúp người giữ bí mật hoàn thành chủ đề kỳ này nhanh hơn!\n \n·Chủ đề kéo dài 28 ngày:\n  ·Mở khóa \"Chủ đề nâng cao\" cần nguồn lỏng ×680, có thể nhận ngay bạc tâm ×680.\n  ·Mở khóa \"Chủ đề chính\" cần nguồn lỏng ×1280, có thể nhận ngay bạc tâm ×1460.\n  ·Nâng cấp \"Chủ đề nâng cao\" thành \"Chủ đề chính\" cần nguồn lỏng ×780, có thể nhận ngay bạc tâm ×780.\n \n·Chủ đề đặc biệt:\n  ·Kinh nghiệm chủ đề nhận được trong thời gian chủ đề được nhân đôi.\n  ·Mở khóa \"Chủ đề nâng cao\" cần nguồn lỏng ×680, có thể nhận ngay bạc tâm ×680.\n  ·Mở khóa \"Chủ đề chính\" cần nguồn lỏng ×980, có thể nhận ngay bạc tâm ×1070.\n  ·Nâng cấp \"Chủ đề nâng cao\" thành \"Chủ đề chính\" cần nguồn lỏng ×390, có thể nhận ngay bạc tâm ×390.\n\n<Title:[Đặc quyền Chủ đề chính]>\n·Sau khi mở khóa \"Chủ đề chính\", có thể nhận đặc quyền trong thời gian chủ đề kỳ này.\n·Phần thưởng tích lũy Ion Hoạt Tính Cơ Bản trong Thử thách hàng ngày nhận được các \"điểm khởi đầu thực tế\", \"Hạt Nhân Sạch Will\", \"Kinh nghiệm\", \"bạc tâm\" sẽ được nâng lên 3 lần. Sau khi mua \"Chủ đề chính\", sẽ bù thêm phần nhân thêm của phần thưởng tích lũy Ion Hoạt Tính Cơ Bản đã nhận trong kỳ này.\n·Có thể sử dụng \"Đảo chiều thời gian\" không giới hạn trong chiến đấu để quay lại các lượt đã trải qua.\n·Có thể mở khóa tất cả lá bài trong \"đối đầu pha\" trong thời gian có hạn.\n\n<Title:[Cấp độ chủ đề]>\n·Người giữ bí mật có thể hoàn thành Thử thách hàng ngày và Thử thách tuần thường tại Phòng Học Mật Cảnh để nhận Kinh nghiệm chủ đề, nâng cao cấp độ chủ đề và nhận phần thưởng hậu hĩnh.\n·\"Thử thách hàng ngày\" sẽ làm mới lúc 9 giờ, \"Thử thách tuần thường\" sẽ làm mới lúc 9 giờ (GMT+8) mỗi thứ Hai hàng tuần.\n·Khi cấp độ chủ đề đạt 50, cứ mỗi lần tăng 1 cấp sẽ nhận được 1 phần thưởng bổ sung."
   },
   LanguageConfig_BPSingleChooseTitle_CN = {
     Text = "Vui lòng chọn phần thưởng"
@@ -603,6 +603,12 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_BacktrackCannotSkipTips_CN = {
     Text = "Đang trong quá trình điều tra, không thể chuyển hướng."
   },
+  LanguageConfig_BacktrackDailyFreeTimesTips_CN = {
+    Text = "Số lần miễn phí hằng ngày {s1}/{s2}"
+  },
+  LanguageConfig_BacktrackMoreTimesBtn_CN = {
+    Text = "Thêm lần"
+  },
   LanguageConfig_BacktrackRedirectHint_CN = {
     Text = "Đi mở khóa"
   },
@@ -619,7 +625,7 @@ local Text_LanguageConfig = readonly({
     Text = "Người đánh thức đặc biệt chỉ có thể thực hiện \"hồi tưởng phát triển\""
   },
   LanguageConfig_BacktrackTips2_CN = {
-    Text = "「Sau khi tiến hành “hồi tưởng tiến hóa” hoặc “khai ngộ hồi tưởng”, không thể thực hiện “trả lại vũng đen”」"
+    Text = "\"Sau khi tiến hành “hồi tưởng tiến hóa” hoặc “khai ngộ hồi tưởng”, không thể thực hiện “trả lại vũng đen”\""
   },
   LanguageConfig_BacktrackTips3_CN = {
     Text = "Người đánh thức đặc biệt không thể thực hiện \"trở về vũng đen\""
@@ -833,13 +839,13 @@ local Text_LanguageConfig = readonly({
     Text = "Dung hợp Phôi thai"
   },
   LanguageConfig_Battle_Tips_BloodTips_CN = {
-    Text = "·Vào đầu lượt <CardKeyWord:Dung hợp Phôi thai> +20 (tăng theo mức mất sinh lực, tối đa 40), khi đạt giới hạn sẽ đặt 1 lá <CardKeyWord:「Phôi thai」> vào tay.\n·Bùng nổ điên cuồng trong cõi thịt máu sẽ tiêu thụ <CardKeyWord:「Phôi thai」> để kích hoạt hiệu ứng <CardKeyWord:Thôn Thực>."
+    Text = "·Vào đầu lượt <CardKeyWord:Dung hợp Phôi thai> +20 (tăng theo mức mất sinh lực, tối đa 40), khi đạt giới hạn sẽ đặt 1 lá <CardKeyWord:\"Phôi thai\"> vào tay.\n·Bùng nổ điên cuồng trong cõi thịt máu sẽ tiêu thụ <CardKeyWord:\"Phôi thai\"> để kích hoạt hiệu ứng <CardKeyWord:Thôn Thực>."
   },
   LanguageConfig_Battle_Tips_BoutCount_CN = {
     Text = "Số lượt tổng cộng của tất cả các cuộc chiến đấu."
   },
   LanguageConfig_Battle_Tips_DeathResist_CN = {
-    Text = "Khi bị thương tổn chí mạng trong chiến đấu, có xác suất giữ lại 1 điểm sức sống. Sau khi kích hoạt, ở lượt tiếp theo nhận 2 điểm tính toán và rút 2 lá bài, kháng cự tử vong của đội giảm một nửa, kháng cự tử vong nhận được sau đó cũng giảm một nửa, kéo dài đến khi kết thúc cuộc điều tra. \n Nếu có ít nhất 1 thể thức tỉnh cõi hỗn mang, kháng cự tử vong ban đầu +100%."
+    Text = "Khi bị thương tổn chí mạng trong chiến đấu, có xác suất giữ lại 1 điểm sức sống. Sau khi kích hoạt, ở lượt tiếp theo nhận 2 điểm tính toán và rút 2 lá bài, <CardKeyWord:kháng cự tử vong> của đội giảm một nửa, kháng cự tử vong nhận được sau đó cũng giảm một nửa, kéo dài đến khi kết thúc cuộc điều tra. \n Nếu có ít nhất 1 thể thức tỉnh cõi hỗn mang, kháng cự tử vong ban đầu +100%."
   },
   LanguageConfig_Battle_Tips_DimensionName_CN = {
     Text = "Khoảng không gian siêu việt"
@@ -1015,10 +1021,13 @@ local Text_LanguageConfig = readonly({
     Text = "1, Người giữ gìn sở hữu người đánh thức hoặc bánh xe định mệnh cụ thể (không yêu cầu trên trận) có thể khiến \"Nhiệm vụ báo cáo chẩn đoán\" trong nhiệm vụ cấp độ \"Điều trị nỗi sợ\" nhận được tăng thêm phần thưởng rơi (bao gồm cả tái xuất), cụ thể như sau:\n· Người đánh thức \"Clementine\": Khai ngộ 0/1/2/3 trở lên, tăng 20%/30%/40%/50%\n· Bánh xe định mệnh SSR \"Nỗi đau bị lãng quên\": Tăng cấp 0/1/2/3 trở lên, tăng 20%/30%/40%/50%\n· Bánh xe định mệnh SR \"Con quay thôi miên\": Tăng cấp 0/1/2/3 trở lên, tăng 20%/30%/40%/50%\n2, \"Tăng cường hoạt động\" của các người đánh thức hoặc bánh xe định mệnh khác nhau sẽ được tính toán theo cách cộng dồn."
   },
   LanguageConfig_BonusRuleContent_DaffodilActivity_CN = {
-    Text = "1, Người giữ bí mật có thể sử dụng thân thể được đánh thức hoặc vòng mệnh cụ thể(không yêu cầu ra trận) để tăng tỷ lệ rơi thêm của các phần thưởng nhiệm vụ trong ải 「Cửa hàng Ma nữ」 như 「Đầu sọ Thú hoang nhợt nhạt」, 「Đầu sọc Thú hoang u tối」, 「Đầu sọ Thú hoang đỏ thẫm」(bao gồm cả khi tái hiện), cụ thể như sau: \n· Thân thể được đánh thức 「Đào Đen Đá」: Khởi linh 0/1/2/3 trở lên, tăng 20%/30%/40%/50%. \n· SSR vòng mệnh 「Bảo vật quý giá nhất」: Gấp vị trí 0/1/2/3 trở lên, tăng 20%/30%/40%/50%. \n· SR vòng mệnh 「Mũ rộng vành của Ma nữ」: Gấp vị trí 0/1/2/3 trở lên, tăng 20%/30%/40%/50%. \n2, Tỷ lệ tăng từ các thân thể được đánh thức hoặc vòng mệnh khác nhau sẽ được tính cộng dồn."
+    Text = "1, Người giữ bí mật có thể sử dụng thân thể được đánh thức hoặc vòng mệnh cụ thể(không yêu cầu ra trận) để tăng tỷ lệ rơi thêm của các phần thưởng nhiệm vụ trong ải \"Cửa hàng Ma nữ\" như \"Đầu sọ Thú hoang nhợt nhạt\", \"Đầu sọc Thú hoang u tối\", \"Đầu sọ Thú hoang đỏ thẫm\"(bao gồm cả khi tái hiện), cụ thể như sau: \n· Thân thể được đánh thức \"Đào Đen Đá\": Khởi linh 0/1/2/3 trở lên, tăng 20%/30%/40%/50%. \n· SSR vòng mệnh \"Bảo vật quý giá nhất\": Gấp vị trí 0/1/2/3 trở lên, tăng 20%/30%/40%/50%. \n· SR vòng mệnh \"Mũ rộng vành của Ma nữ\": Gấp vị trí 0/1/2/3 trở lên, tăng 20%/30%/40%/50%. \n2, Tỷ lệ tăng từ các thân thể được đánh thức hoặc vòng mệnh khác nhau sẽ được tính cộng dồn."
   },
   LanguageConfig_BonusRuleContent_DoresainActivity_CN = {
     Text = "1, Người giữ gìn sở hữu cụ thể người đánh thức hoặc bánh xe định mệnh(không cần xuất trận) có thể làm cho phần thưởng nhiệm vụ trong cấp độ\"Tiệc đường ngọc\" không bị mất \"Xương tay thối rữa\" nhận thêm rơi ra, cụ thể như sau:\n· Người đánh thức \"Dulesain\": Khai ngộ 0/1/2/3 trở lên, tăng 20%/30%/40%/50%.\n· Bánh xe định mệnh SSR \"Nụ hôn an nghỉ\": Liên kết 0/1/2/3 trở lên, tăng 20%/30%/40%/50%.\n· Bánh xe định mệnh SR \"Nguyên liệu cao quý\": Liên kết 0/1/2/3 trở lên, tăng 20%/30%/40%/50%.\n2, Các \"tăng cường hoạt động\" của người đánh thức hoặc bánh xe định mệnh khác nhau sẽ được tính theo cách cộng dồn."
+  },
+  LanguageConfig_BonusRuleContent_GenesisOgierActivity_CN = {
+    Text = "1、Người Giữ Bí Mật sở hữu Thể Thức Tỉnh hoặc Vòng Mệnh chỉ định (không yêu cầu ra trận) có thể nhận thêm tăng thưởng rơi \"Huy Hiệu Cựu Nhật\" trong phần thưởng nhiệm vụ ải \"Hành Trình Tìm Kiếm Chén Thánh\", chi tiết tăng thưởng như sau:\n·Thể Thức Tỉnh \"Ogier: Tử Thệ\": Khai Linh 0/1/2/3 trở lên, tăng 20%/30%/40%/50%.\n·Vòng Mệnh SSR \"Kỵ Sĩ Hướng Dương\": Điệp Vị 0/1/2/3 trở lên, tăng 20%/30%/40%/50%.\n·Vòng Mệnh SR \"Quá Khứ Ám Ảnh\": Điệp Vị 0/1/2/3 trở lên, tăng 20%/30%/40%/50%.\n2、\"Tăng Thưởng Sự Kiện\" từ các Thể Thức Tỉnh hoặc Vòng Mệnh khác nhau sẽ được tính theo phương thức cộng dồn."
   },
   LanguageConfig_BonusRuleContent_GenesisTinctActivity_CN = {
     Text = "1、Người giữ bí mật sở hữu Thể thức tỉnh hoặc vòng mệnh cụ thể (không yêu cầu xuất trận) có thể giúp \"Văn bản tạm thời\", \"Văn bản tạm thời\", \"Văn bản tạm thời\" trong phần thưởng nhiệm vụ màn chơi \"Văn bản tạm thời\" nhận được thêm tỷ lệ rơi đồ bổ sung, chi tiết như sau:\n·Thể thức tỉnh \"Mộ Tinh·Tincture\": khởi linh 0/1/2/3 trở lên, tăng cường 20%/30%/40%/50%.\n·SSR vòng mệnh \"Văn bản tạm thời\": Vị trí chồng 0/1/2/3 trở lên, tăng cường 20%/30%/40%/50%.\n·SR vòng mệnh \"Văn bản tạm thời\": Vị trí chồng 0/1/2/3 trở lên, tăng cường 20%/30%/40%/50%.\n2、\"Tăng cường hoạt động\" của các Thể thức tỉnh hoặc vòng mệnh khác nhau được tính theo cách cộng dồn."
@@ -1069,7 +1078,7 @@ local Text_LanguageConfig = readonly({
     Text = "1, Người giữ bí mật sở hữu Thể thức tỉnh hoặc vòng mệnh cụ thể (không yêu cầu ra trận) có thể giúp \"Mồi\" Tươi\", \"Mồi\" Khổng Lồ\", \"Mồi\" Cổ Xưa\" trong phần thưởng nhiệm vụ màn chơi \"Săn Mồi Từ Trên Cao\" nhận được thêm tỷ lệ rơi đồ bổ sung, chi tiết như sau:\n·Thể thức tỉnh \"Pontos\": khởi linh 0/1/2/3 trở lên, tăng 20%/30%/40%/50%.\n·SSR vòng mệnh \"Lồng tù sống\": Vị trí chồng 0/1/2/3 trở lên, tăng 20%/30%/40%/50%.\n·SR vòng mệnh \"La bàn chỉ đường lạc lối\": Vị trí chồng 0/1/2/3 trở lên, tăng 20%/30%/40%/50%.\n2, \"Tăng thưởng hoạt động\" của các Thể thức tỉnh hoặc vòng mệnh khác nhau được tính theo cách cộng dồn."
   },
   LanguageConfig_BonusRuleContent_RykerActivity_CN = {
-    Text = "1, Người giữ bí mật có thể sử dụng thân thể được đánh thức hoặc vòng mệnh cụ thể(không yêu cầu ra trận) để tăng tỷ lệ rớt thêm của phần thưởng nhiệm vụ trong 「Truyện đêm trăng」(bao gồm cả tái hiện), cụ thể như sau: \n· Thân thể được đánh thức 「Lắc」: Khởi linh 0/1/2/3 trở lên, tăng 20%/30%/40%/50% \n· SSR vòng mệnh 「Thời gian may mắn」: Gấp vị 0/1/2/3 trở lên, tăng 20%/30%/40%/50% \n· SR vòng mệnh 「Cược bánh xe số phận」: Gấp vị 0/1/2/3 trở lên, tăng 20%/30%/40%/50% \n2, Tỷ lệ tăng thêm của các thân thể được đánh thức hoặc vòng mệnh khác nhau được tính theo cách cộng dồn."
+    Text = "1, Người giữ bí mật có thể sử dụng thân thể được đánh thức hoặc vòng mệnh cụ thể(không yêu cầu ra trận) để tăng tỷ lệ rớt thêm của phần thưởng nhiệm vụ trong \"Truyện đêm trăng\"(bao gồm cả tái hiện), cụ thể như sau: \n· Thân thể được đánh thức \"Lắc\": Khởi linh 0/1/2/3 trở lên, tăng 20%/30%/40%/50% \n· SSR vòng mệnh \"Thời gian may mắn\": Gấp vị 0/1/2/3 trở lên, tăng 20%/30%/40%/50% \n· SR vòng mệnh \"Cược bánh xe số phận\": Gấp vị 0/1/2/3 trở lên, tăng 20%/30%/40%/50% \n2, Tỷ lệ tăng thêm của các thân thể được đánh thức hoặc vòng mệnh khác nhau được tính theo cách cộng dồn."
   },
   LanguageConfig_BonusRuleContent_SalvadorActivity_CN = {
     Text = "1, Người giữ bí mật sở hữu thể thức tỉnh hoặc vòng mệnh cụ thể(không yêu cầu ra trận) có thể khiến phần thưởng nhiệm vụ trong cấp độ \"Đường đền thánh\" của \"Phiếu bán hàng từ thiện\" nhận được thêm tỷ lệ rơi vật phẩm(bao gồm tái hiện), cụ thể như sau: \n· Thể thức tỉnh \"Salvador\": Khởi linh 0/1/2/3 trở lên, cộng thêm 20%/30%/40%/50%\n· Vòng mệnh SSR \"Bảng đá Thánh ngôn\": Vị trí chồng 0/1/2/3 trở lên, cộng thêm 20%/30%/40%/50%\n· Vòng mệnh SR \"Người trong gương\": Vị trí chồng 0/1/2/3 trở lên, cộng thêm 20%/30%/40%/50%\n2, Các \"tăng cường phiếu bán hàng từ thiện\" của các thể thức tỉnh hoặc vòng mệnh khác nhau sẽ được tính theo cách cộng dồn."
@@ -1097,6 +1106,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BonusRuleContent_TuluActivity_CN = {
     Text = "1, Người giữ bí mật sở hữu thân thể được đánh thức hoặc vòng mệnh cụ thể(không yêu cầu ra trận) có thể giúp tăng thêm tỷ lệ rơi của phần thưởng nhiệm vụ trong ải \"Đôi mắt biển sâu\", bao gồm \"Tư duy mỏi mệt\", \"Tư duy buồn bã\", \"Tư duy vui vẻ\"(bao gồm cả tái hiện), chi tiết như sau: \n·Thân thể được đánh thức \"Tulô\": Khởi linh từ cấp 0 đến 3 trở lên, tăng 20%-50% \n·Vòng mệnh SSR \"Bài ca của Thần Vương\": Số tầng từ 0 đến 3 trở lên, tăng 20%-50% \n·Vòng mệnh SR \"Ngai vàng đá xanh\": Số tầng từ 0 đến 3 trở lên, tăng 20%-50% \n2, Hiệu ứng tăng thêm của \"Tư duy\" từ các thân thể được đánh thức hoặc vòng mệnh khác nhau sẽ được cộng dồn."
+  },
+  LanguageConfig_BonusRuleContent_TuluGodkingActivity_CN = {
+    Text = "1、Người giữ bí mật sở hữu Thể thức tỉnh hoặc vòng mệnh nhất định (không yêu cầu đưa ra trận) có thể khiến \"Văn bản tạm thời\" trong phần thưởng nhiệm vụ màn chơi \"Văn bản tạm thời\" nhận thêm tỷ lệ rơi, cụ thể như sau:\n·Thể thức tỉnh \"Thần Vương·Tulô\": khởi linh 0/1/2/3 trở lên, gia tăng 20%/30%/40%/50%.\n·SSR vòng mệnh \"Văn bản tạm thời\": Vị trí chồng 0/1/2/3 trở lên, gia tăng 20%/30%/40%/50%.\n·SR vòng mệnh \"Văn bản tạm thời\": Vị trí chồng 0/1/2/3 trở lên, gia tăng 20%/30%/40%/50%.\n2、Các \"Gia tăng hoạt động\" của những Thể thức tỉnh hoặc vòng mệnh khác nhau được cộng dồn khi tính toán."
+  },
+  LanguageConfig_BonusRuleContent_VivianActivity_CN = {
+    Text = "1、Người giữ bí mật sở hữu Thể thức tỉnh hoặc vòng mệnh nhất định (không yêu cầu đưa ra trận) có thể khiến \"Dấu Ấn Cóc Đen\", \"Dấu Ấn Cóc Trắng\", \"Dấu Ấn Cóc Xinh Đẹp\" trong phần thưởng nhiệm vụ màn chơi \"Đêm Của Sát Nhân\" nhận thêm tỷ lệ rơi, cụ thể như sau:\n·Thể thức tỉnh \"Vivian\": khởi linh 0/1/2/3 trở lên, gia tăng 20%/30%/40%/50%.\n·SSR vòng mệnh \"Câu Đố Của Tiên Tri\": Vị trí chồng 0/1/2/3 trở lên, gia tăng 20%/30%/40%/50%.\n·SR vòng mệnh \"Công Chúa Và Hốc Cây\": Vị trí chồng 0/1/2/3 trở lên, gia tăng 20%/30%/40%/50%.\n2、Các \"Gia tăng hoạt động\" của những Thể thức tỉnh hoặc vòng mệnh khác nhau được cộng dồn khi tính toán."
   },
   LanguageConfig_BonusRuleContent_WandaActivity_CN = {
     Text = "1, Người giữ bí mật sở hữu thân thể được đánh thức cụ thể hoặc vòng mệnh(không yêu cầu tham chiến) có thể làm tăng tỷ lệ rơi của \"Xương cẳng nguyên sinh\", \"Ammonit lá tròn\" và \"Di tích xoắn ốc\" trong phần thưởng nhiệm vụ \"Tiệc hội cháy rực\"(bao gồm tái hiện), cụ thể như sau: \n· Thân thể được đánh thức \"Vanda\": Khởi linh 0/1/2/3 trở lên, tăng 20%/30%/40%/50%. \n· SSR Vòng mệnh \"Luật lệ của nữ hoàng\": Độ chồng 0/1/2/3 trở lên, tăng 20%/30%/40%/50%. \n· SR Vòng mệnh \"Ánh mắt của Isarau\": Độ chồng 0/1/2/3 trở lên, tăng 20%/30%/40%/50%. \n2, Tỷ lệ tăng \"Kỳ trân\" từ các thân thể được đánh thức hoặc vòng mệnh khác nhau được tính theo cách cộng dồn."
@@ -1356,6 +1371,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_Card_Select_Discard_Tips2_CN = {
     Text = "Bỏ 2 lá bài"
   },
+  LanguageConfig_Card_Select_Exhaust_CN = {
+    Text = "Vui lòng chọn lá bài làm nguyên liệu để cho vào Vạc Chế Phép"
+  },
   LanguageConfig_Card_Select_Get_Tips1_CN = {
     Text = "Chọn 1 lá bài và thêm vào tay"
   },
@@ -1385,6 +1403,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Card_Select_Get_Tips3_CN = {
     Text = "Chọn 3 lá bài thêm vào bộ bài của bạn"
+  },
+  LanguageConfig_Card_Select_Get_TipsMingWen_CN = {
+    Text = "Chọn 1 \"Quy Tắc Minh Văn\" đưa vào Tay, gán \"Giữ lại\" cho lá đó, khiến tiêu hao của nó trở thành 0."
   },
   LanguageConfig_Card_Select_Get_Tips_Caroboo_CN = {
     Text = "Đồng xu vàng hay sô cô la? Đã đến lúc thử thách thị lực của bạn~"
@@ -1432,10 +1453,13 @@ local Text_LanguageConfig = readonly({
     Text = "Chọn 1 thẻ bài đưa vào tay, các thẻ bài còn lại bỏ vào rác bài."
   },
   LanguageConfig_Card_Select_Get_Tipslaxiang_CN = {
-    Text = "Chọn 1 thẻ, khiến nó tiêu hao tính toán trở thành 0,"
+    Text = "Chọn 1 lá trong Tay, khiến Giá trị Điểm tính toán của lá đó trở thành 0."
   },
   LanguageConfig_Card_Select_Get_Tipslengcai_CN = {
     Text = "Chọn 1 sáng tạo kinh ngạc."
+  },
+  LanguageConfig_Card_Select_Get_Tipslianyao_CN = {
+    Text = "Chọn 1 nguyên liệu đặt vào \"Vạc Chế Phép\"."
   },
   LanguageConfig_Card_Select_Get_Tipspikeman1_CN = {
     Text = "Chọn 1 thẻ bài đưa vào tay, và gán cho nó \"tiêu thụ\" và \"bảo lưu\"."
@@ -1456,10 +1480,13 @@ local Text_LanguageConfig = readonly({
     Text = "Chọn 1 hiệu ứng hồi tưởng và giải phóng."
   },
   LanguageConfig_Card_Select_Get_Unit4BossBuff_CN = {
-    Text = "Chọn để nhận 1 \"Thánh tượng ban phước\""
+    Text = "Chọn nhận 1 \"Phép Màu Thánh Tượng\""
   },
   LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN = {
-    Text = "Chọn 1 \"Thánh tượng ban phước\", lật ngược nó thành \"Lời nguyền\""
+    Text = "Chọn 1 \"Phép Màu Thánh Tượng\", đảo ngược thành \"lời nguyền\""
+  },
+  LanguageConfig_Card_Select_Get_Unit7Resonance_CN = {
+    Text = "Tiêu hao Khắc Ấn, chọn chiêu mộ một thế lực."
   },
   LanguageConfig_Card_Select_Get_tawil_CN = {
     Text = "Chọn 3 thẻ lệnh để tiêu hao"
@@ -1731,7 +1758,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_CollectionUnlockItemTitle_CN = {Text = "Mở khóa"},
   LanguageConfig_CollectionUnlockItem_CN = {
-    Text = "Giải khóa nền hoạt hình này cần <Blue:「{s1}」×{s2}>.\nSau khi giải khóa, có thể đặt làm nền ký túc xá."
+    Text = "Giải khóa nền hoạt hình này cần <Blue:\"{s1}\"×{s2}>.\nSau khi giải khóa, có thể đặt làm nền ký túc xá."
   },
   LanguageConfig_Collection_Reward_Desc_CN = {
     Text = "Số lượng thu thập tích lũy đạt tới"
@@ -1769,7 +1796,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_CommonReceive_CN = {Text = "Lấy"},
   LanguageConfig_CommonTabAll_CN = {Text = "Tất cả"},
   LanguageConfig_CommonTipsOwnedText_CN = {
-    Text = "Hiện có:{s1}"
+    Text = "Đã sở hữu: {s1}"
   },
   LanguageConfig_Common_Button_Confirm_CN = {
     Text = "Xác nhận"
@@ -1906,7 +1933,7 @@ local Text_LanguageConfig = readonly({
     Text = "Nhiều bài học…"
   },
   LanguageConfig_CurUenergyValue_CN = {
-    Text = "Giá trị điên cuồng hiện tại { s1 }"
+    Text = "Giá trị điên cuồng hiện tại {s1}"
   },
   LanguageConfig_CurrRefineLevelEffect_CN = {
     Text = "Hiệu ứng hiện tại"
@@ -1916,6 +1943,13 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_CurrencyNotEnoughTitle_CN = {
     Text = "Chất lỏng không đủ"
+  },
+  LanguageConfig_CurrencyUnitB_CN = {Text = "Tỷ"},
+  LanguageConfig_CurrencyUnitK_CN = {Text = "N"},
+  LanguageConfig_CurrencyUnitM_CN = {Text = "Tr"},
+  LanguageConfig_CurrencyUnitWan_CN = {Text = "Vạn"},
+  LanguageConfig_CurrencyUnitYi_CN = {
+    Text = "Trăm triệu"
   },
   LanguageConfig_CurrentLevelFavorability_1_CN = {
     Text = "（Hiện tại:{s1}）"
@@ -2063,10 +2097,10 @@ local Text_LanguageConfig = readonly({
     Text = "({s1}) \"{s2}\": {s3}"
   },
   LanguageConfig_DailyChallengeInstructionsV2_CN = {
-    Text = "<Title:[Giấc mơ thám hiểm]>\n·Di vật ban đầu, di vật màn chơi sẽ thay đổi vào lúc 9 giờ sáng Thứ Hai hàng tuần (GMT+8).\n·Mỗi lần thử thách sẽ ngẫu nhiên vào một cảnh thử thách.\n<Title:[Kinh nghiệm Lặn sâu]>\n·Nếu \"Cấp độ Người Giữ Gìn\" gần với cấp độ đề xuất của màn chơi, thì chiến thắng thử thách sẽ hoàn thành thành tựu lặn sâu và nhận được \"Kinh nghiệm lặn sâu\".\n   ·\"Hành Trình Thử Thách\": Khi \"Cấp độ đề xuất\" của độ khó thử thách cao hơn \"Cấp độ Người Giữ Gìn\" - 40 cấp, có thể nhận được kinh nghiệm lặn sâu cơ bản.\n   ·\"Hành Trình Vượt Giới\": Khi \"Cấp độ đề xuất\" của độ khó thử thách cao hơn \"Cấp độ Người Giữ Gìn\" - 20 cấp, có thể nhận thêm một phần kinh nghiệm lặn sâu cơ bản.\n<Title:[Cấp độ Lặn sâu]>\n·Khi kinh nghiệm lặn sâu đạt đến một giá trị nhất định, cấp độ lặn sâu tăng lên. Mỗi lần lên cấp đều có thể nhận được phần thưởng phong phú.\n<Title:[Cập nhật Mùa Giải]>\n·Thông thường, mùa giải đặt lại sau mỗi 28 ngày.\n·Khi kết thúc điều tra sẽ nhận được điểm điều tra, mỗi mùa giải sẽ ghi lại điểm điều tra cao nhất trong mùa để xếp hạng, có thể điều tra lại để nâng cao điểm. Khi điểm điều tra bằng với Người Giữ Gìn khác, sẽ được xem là cùng thứ hạng.\n·Khi kết thúc mùa giải sẽ tính toán xếp hạng mùa giải và gửi phần thưởng xếp hạng qua thư. Người giữ bí mật có thể xem phần thưởng xếp hạng bằng cách nhấp vào \"Bảng xếp hạng\" - \"Phần thưởng xếp hạng\".\n·Mỗi mùa giải đều có Nhiệm Vụ Mùa Giải, hoàn thành Nhiệm Vụ Mùa Giải có thể nhận được phần thưởng phong phú. Nhiệm Vụ Mùa Giải sẽ đặt lại khi kết thúc mùa giải.\n<Title:[Tăng cường Thể thức tỉnh mỗi mùa giải]>\n·Mỗi mùa giải, mỗi Cõi sẽ có hai Thể thức tỉnh ngẫu nhiên trở nên điên cuồng trong Hành động Giấc mơ thám hiểm của mùa giải này, do đó Thể chất, Tấn công, Phòng thủ của chúng tăng 50%.\n<Title:[Điểm Điều Tra]>\n·Khi kết thúc điều tra sẽ tính toán dựa trên điểm cơ bản độ khó của màn chơi hiện tại và các hạng mục điểm đã hoàn thành, độ khó càng cao thì điểm cơ bản độ khó càng cao.\n·Phía Dưới là các hạng mục điểm cụ thể.\n1. \"Đồng hồ cát thời gian\": Lượt ban đầu là 50, mỗi 1 lượt Còn Lại sẽ nhận thêm 20 điểm.\n2. \"Tiếng Gọi Vực Thẳm\": Khi xuất trận với 1 / 2 / 3 / 4 Thể thức tỉnh được tăng cường, nhận được 250 / 500 / 750 / 1000 điểm.\n3. \"Giải Cứu Ảo Cảnh\": Mỗi lần sử dụng 1 Thân thể Linh tri thức khẩn cấp, điểm điều tra giảm 20%, kích hoạt nhiều lần thì nhân nhiều lần.\n4. \"Tiên Phong Khai Mộng\": Lần đầu chơi trong ngày nhận được 500 điểm."
+    Text = "<Title:[Giấc mơ thám hiểm]>\n·Di vật ban đầu, Di vật Màn chơi sẽ thay đổi vào 9:00 thứ Hai hàng tuần (GMT+8).\n·Mỗi lần khiêu chiến đều sẽ ngẫu nhiên vào một hoạt cảnh khiêu chiến.\n<Title:[Kinh nghiệm Lặn sâu]>\n·Nếu \"Cấp độ người giữ bí mật\" tương đương với Cấp độ đề xuất của Màn chơi, thì khiêu chiến thắng là có thể hoàn thành thành tựu Lặn sâu, nhận \"Kinh nghiệm Lặn sâu\".\n   ·\"Hành Trình Thử Thách\": Khi \"Cấp độ đề xuất\" của độ khó khiêu chiến cao hơn \"Cấp độ người giữ bí mật\" - 40 Cấp độ, có thể nhận Kinh nghiệm Lặn sâu cơ bản.\n   ·\"Hành Trình Vượt Giới\": Khi \"Cấp độ đề xuất\" của độ khó khiêu chiến cao hơn \"Cấp độ người giữ bí mật\" - 20 Cấp độ, có thể nhận thêm một phần Kinh nghiệm Lặn sâu cơ bản.\n<Title:[Cấp độ Lặn sâu]>\n·Khi Kinh nghiệm Lặn sâu đạt giá trị nhất định, Cấp độ Lặn sâu sẽ tăng. Mỗi khi tăng một cấp đều có thể nhận phần thưởng phong phú.\n<Title:[Làm Mới Mùa Giải]>\n·Thông thường, mùa giải được đặt lại mỗi 28 ngày.\n·Sau khi kết thúc điều tra sẽ nhận điểm đánh giá điều tra, mỗi mùa giải sẽ ghi lại điểm đánh giá điều tra cao nhất của mùa giải này để xếp hạng trong mùa giải, có thể lặp lại điều tra để nâng cao điểm. Khi điểm đánh giá điều tra bằng với người giữ bí mật khác, sẽ được coi là cùng thứ hạng.\n·Khi mùa giải kết thúc sẽ kết toán xếp hạng mùa giải này, và gửi phần thưởng xếp hạng mùa giải này qua thư. người giữ bí mật có thể nhấn vào \"Bảng Xếp Hạng\" - \"Phần Thưởng Xếp Hạng\" để xem phần thưởng xếp hạng.\n·Mỗi mùa giải đều có Nhiệm Vụ Mùa Giải, hoàn thành Nhiệm Vụ Mùa Giải là có thể nhận phần thưởng phong phú. Nhiệm Vụ Mùa Giải sẽ đặt lại khi mùa giải kết thúc.\n<Title:[Thể thức tỉnh tăng cường Mỗi Mùa Giải]>\n·Mỗi mùa giải, mỗi Cõi sẽ có 2 Thể thức tỉnh ngẫu nhiên trở nên cuồng bạo trong hành động Giấc mơ thám hiểm của mùa giải này, do đó Thể chất, Tấn công, Phòng thủ của họ tăng 50%.\n<Title:[Điểm Đánh Giá Điều Tra]>\n·Khi kết thúc điều tra sẽ dùng điểm cơ bản độ khó của Màn chơi hiện tại cùng các hạng mục đánh giá hoàn thành để kết toán, khi khiêu chiến độ khó càng cao thì điểm cơ bản độ khó càng cao.\n·Dưới đây là các hạng mục đánh giá cụ thể.\n1, \"Đồng hồ cát thời gian\": Hiệp ban đầu là 50, mỗi hiệp còn lại nhận thêm 20 điểm.\n2, \"Tiếng Gọi Vực Thẳm\": Sử dụng 1 / 2 / 3 / 4 Thể thức tỉnh tăng cường ra trận, nhận 250 / 500 / 750 / 1000 điểm.\n3, \"Cứu hộ trong ảo ảnh\": Mỗi lần sử dụng 1 Thân thể Linh tri thức khẩn cấp, điểm đánh giá điều tra giảm 20% , kích hoạt nhiều lần sẽ nhân lũy kế.\n4, \"Tiên Phong Khai Mộng\": Lần chơi đầu tiên mỗi ngày nhận 500 điểm."
   },
   LanguageConfig_DailyChallengeInstructions_CN = {
-    Text = "<Title:【Giấc mơ thám hiểm】>\n·Các di vật khởi đầu, di vật màn chơi sẽ thay đổi vào lúc 9 giờ sáng(GMT+8) vào Thứ Hai hàng tuần.\n·Mỗi lần thách thức sẽ ngẫu nhiên vào một cảnh thách thức.\n<Title:【Kinh nghiệm Lặn sâu】>\n·Nếu \"Cấp độ Người Giữ Gìn\" gần với cấp độ đề xuất của màn chơi, thì chiến thắng thách thức có thể hoàn thành thành tựu lặn sâu, nhận được \"Kinh nghiệm Lặn sâu\".\n   ·\"Hành trình thách thức\": Khi \"Cấp độ đề xuất\" của độ khó thách thức cao hơn \"Cấp độ Người Giữ Gìn\"- 40 cấp, có thể nhận được kinh nghiệm lặn sâu cơ bản.\n   ·\"Hành trình vượt qua\": Khi \"Cấp độ đề xuất\" của độ khó thách thức cao hơn \"Cấp độ Người Giữ Gìn\"- 20 cấp, có thể nhận thêm một phần kinh nghiệm lặn sâu cơ bản.\n<Title:【Cấp độ Lặn sâu】>\n·Khi kinh nghiệm lặn sâu đạt đến một giá trị nhất định, cấp độ lặn sâu tăng lên. Mỗi lần lên cấp đều có thể nhận được phần thưởng phong phú.\n<Title:【Cập nhật mùa giải】>\n·Trong trường hợp thông thường, mùa giải sẽ đặt lại sau mỗi 28 ngày.\n·Kết thúc điều tra sẽ nhận được điểm điều tra, mỗi mùa giải sẽ ghi lại điểm điều tra cao nhất trong mùa để làm bảng xếp hạng mùa giải, có thể điều tra lại để nâng cao điểm số. Khi điểm điều tra của Người Giữ Gìn khác giống nhau, sẽ coi là cùng một thứ hạng.\n·Khi kết thúc mùa giải sẽ tính toán xếp hạng mùa giải và gửi phần thưởng xếp hạng mùa giải qua thư. Người giữ bí mật có thể xem phần thưởng xếp hạng bằng cách nhấp vào \"Bảng xếp hạng\"-\"Phần thưởng xếp hạng\".\n·Mỗi mùa giải đều có Nhiệm Vụ Mùa Giải, hoàn thành Nhiệm Vụ Mùa Giải có thể nhận được phần thưởng phong phú. Nhiệm Vụ Mùa Giải sẽ được đặt lại khi kết thúc mùa giải.\n<Title:【Tăng cường Thể thức tỉnh mỗi mùa giải】>\n·Mỗi Cõi trong mỗi mùa giải sẽ có hai Thể thức tỉnh ngẫu nhiên trở nên cuồng loạn trong hành động Giấc mơ thám hiểm của mùa giải này, do đó Thể chất, Tấn công, Phòng thủ của chúng tăng 50%.\n<Title:【Điểm điều tra】>\n·Kết thúc điều tra sẽ dùng điểm cơ bản theo độ khó của màn chơi hiện tại cộng với các mục điểm đã hoàn thành để tính toán, độ khó càng cao thì điểm cơ bản càng cao.\n·Bên Dưới là các mục điểm cụ thể.\n1,\"Đồng hồ cát thời gian\": Số vòng khởi đầu là 50, mỗi vòng Còn Lại sẽ nhận thêm 20 điểm.\n2,\"Gọi vực thẳm\": Khi sử dụng 1/2 Thể thức tỉnh tăng cường ra trận, nhận được 250 / 500 điểm.\n3,\"Cứu hộ trong ảo ảnh\": Mỗi lần sử dụng 1 lần Thân thể Linh tri thức khẩn cấp, điểm điều tra giảm 20%, nhiều lần kích hoạt sẽ nhân nhiều lần.\n4,\"Người tiên phong mở mộng\": Lần đầu chơi trong ngày nhận được 500 điểm."
+    Text = "<Title:[Giấc mơ thám hiểm]>\n·Di vật ban đầu, Di vật Màn chơi sẽ thay đổi vào 9:00 thứ Hai hàng tuần (GMT+8).\n·Mỗi lần khiêu chiến đều sẽ ngẫu nhiên vào một hoạt cảnh khiêu chiến.\n<Title:[Kinh nghiệm Lặn sâu]>\n·Nếu \"Cấp độ người giữ bí mật\" tương đương với Cấp độ đề xuất của Màn chơi, thì khiêu chiến thắng là có thể hoàn thành thành tựu Lặn sâu, nhận \"Kinh nghiệm Lặn sâu\".\n   ·\"Hành Trình Thử Thách\": Khi \"Cấp độ đề xuất\" của độ khó khiêu chiến cao hơn \"Cấp độ người giữ bí mật\" - 40 Cấp độ, có thể nhận Kinh nghiệm Lặn sâu cơ bản.\n   ·\"Hành Trình Vượt Giới\": Khi \"Cấp độ đề xuất\" của độ khó khiêu chiến cao hơn \"Cấp độ người giữ bí mật\" - 20 Cấp độ, có thể nhận thêm một phần Kinh nghiệm Lặn sâu cơ bản.\n<Title:[Cấp độ Lặn sâu]>\n·Khi Kinh nghiệm Lặn sâu đạt giá trị nhất định, Cấp độ Lặn sâu sẽ tăng. Mỗi khi tăng một cấp đều có thể nhận phần thưởng phong phú.\n<Title:[Làm Mới Mùa Giải]>\n·Thông thường, mùa giải được đặt lại mỗi 28 ngày.\n·Sau khi kết thúc điều tra sẽ nhận điểm đánh giá điều tra, mỗi mùa giải sẽ ghi lại điểm đánh giá điều tra cao nhất của mùa giải này để xếp hạng trong mùa giải, có thể lặp lại điều tra để nâng cao điểm. Khi điểm đánh giá điều tra bằng với người giữ bí mật khác, sẽ được coi là cùng thứ hạng.\n·Khi mùa giải kết thúc sẽ kết toán xếp hạng mùa giải này, và gửi phần thưởng xếp hạng mùa giải này qua thư. người giữ bí mật có thể nhấn vào \"Bảng Xếp Hạng\" - \"Phần Thưởng Xếp Hạng\" để xem phần thưởng xếp hạng.\n·Mỗi mùa giải đều có Nhiệm Vụ Mùa Giải, hoàn thành Nhiệm Vụ Mùa Giải là có thể nhận phần thưởng phong phú. Nhiệm Vụ Mùa Giải sẽ đặt lại khi mùa giải kết thúc.\n<Title:[Thể thức tỉnh tăng cường Mỗi Mùa Giải]>\n·Mỗi mùa giải, mỗi Cõi sẽ có 2 Thể thức tỉnh ngẫu nhiên trở nên cuồng bạo trong hành động Giấc mơ thám hiểm của mùa giải này, do đó Thể chất, Tấn công, Phòng thủ của họ tăng 50%.\n<Title:[Điểm Đánh Giá Điều Tra]>\n·Khi kết thúc điều tra sẽ dùng điểm cơ bản độ khó của Màn chơi hiện tại cùng các hạng mục đánh giá hoàn thành để kết toán, khi khiêu chiến độ khó càng cao thì điểm cơ bản độ khó càng cao.\n·Dưới đây là các hạng mục đánh giá cụ thể.\n1, \"Đồng hồ cát thời gian\": Hiệp ban đầu là 50, mỗi hiệp còn lại nhận thêm 20 điểm.\n2, \"Tiếng Gọi Vực Thẳm\": Sử dụng 1/2 Thể thức tỉnh tăng cường ra trận, nhận 250 / 500 điểm.\n3, \"Cứu hộ trong ảo ảnh\": Mỗi lần sử dụng 1 Thân thể Linh tri thức khẩn cấp, điểm đánh giá điều tra giảm 20% , kích hoạt nhiều lần sẽ nhân lũy kế.\n4, \"Tiên Phong Khai Mộng\": Lần chơi đầu tiên mỗi ngày nhận 500 điểm."
   },
   LanguageConfig_DailyChallengeLevel_CN = {Text = "{s1} cấp"},
   LanguageConfig_DailyChallengeLimitedDoubleLessTip_CN = {
@@ -2142,7 +2176,7 @@ local Text_LanguageConfig = readonly({
     Text = "Còn thiếu {s1}<Star> để nhận phần thưởng giai đoạn tiếp theo"
   },
   LanguageConfig_DailyChallengeTips_CN = {
-    Text = "Màn diễn tập: Tất cả các cấp độ thân thể được đánh thức và cấp độ kỹ năng được đặt lại về cấp 1. Sức mạnh của vật phẩm sáng tạo tương đương với cường độ khi cấp độ điều tra của Người Giữ Gìn là cấp 1."
+    Text = "Diễn Tập Màn Giữa: Cấp độ toàn bộ Thể thức tỉnh, Cấp độ kỹ năng điều chỉnh thành Cấp độ 1, cường độ Di vật nhất quán với cường độ khi Cấp độ điều tra của người giữ bí mật là 1."
   },
   LanguageConfig_DailyChallengeTodayRelicGetConfirmButton_CN = {
     Text = "Xác nhận"
@@ -2226,7 +2260,7 @@ local Text_LanguageConfig = readonly({
     Text = "Thống kê"
   },
   LanguageConfig_DataTransmissionTips_CN = {
-    Text = "Dữ liệu đang được chuyển vui lòng chờ đợi"
+    Text = "Đang truyền dữ liệu, vui lòng đợi"
   },
   LanguageConfig_DateFormat_CN = {
     Text = ": {s1}～{s2}"
@@ -2406,7 +2440,7 @@ local Text_LanguageConfig = readonly({
     Text = "Mỗi giọt dịch nguồn bạn hiến tặng đều vô cùng quý báu, chúng sẽ được đưa vào nghiên cứu dung hòa và xây dựng khuôn viên trường học, trở thành một phần của Misaghe, cùng mọi người bước tới một tương lai không bị lãng quên.\nNguyện Chìa khóa Bạc dẫn lối chúng ta."
   },
   LanguageConfig_DiamondDonateTipContent_CN = {
-    Text = "<Title:Quy tắc quyên góp>\n·Tất cả nguồn lỏng tiêu thụ qua「quyên góp nguồn lỏng」sẽ được tính vào tổng giá trị quyên góp. \n·Ngoài ra, nguồn lỏng được quyên góp trực tiếp khi không đủ bạc tâm trong「hoán tỉnh」cũng sẽ được tính vào. \n<Title:Quy tắc thưởng>\n·Mỗi giọt nguồn lỏng quyên góp tương ứng nhận được 1 điểm đóng góp. \n·Mỗi khi điểm đóng góp đạt 2500 sẽ nhận được 1 phần thưởng đặc biệt. \n·Mỗi 20 phần thưởng là một chu kỳ. \n·Tổng số phần thưởng trong mỗi chu kỳ bao gồm:「Tinh túy nguyên thủy linh hạch」×1,「Nguyên thủy linh hạch」×3,「Đá hiền triết」×6,「Bút lông kỷ niệm」×800,「Phiếu quà của Vô Hình」×100,「Chấn ấn nghìn mặt」×5000,「Vé hoa hồng vàng」×50000000."
+    Text = "<Title:Quy tắc quyên góp>\n·Tất cả nguồn lỏng tiêu thụ qua\"quyên góp nguồn lỏng\"sẽ được tính vào tổng giá trị quyên góp. \n·Ngoài ra, nguồn lỏng được quyên góp trực tiếp khi không đủ bạc tâm trong\"hoán tỉnh\"cũng sẽ được tính vào. \n<Title:Quy tắc thưởng>\n·Mỗi giọt nguồn lỏng quyên góp tương ứng nhận được 1 điểm đóng góp. \n·Mỗi khi điểm đóng góp đạt 2500 sẽ nhận được 1 phần thưởng đặc biệt. \n·Mỗi 20 phần thưởng là một chu kỳ. \n·Tổng số phần thưởng trong mỗi chu kỳ bao gồm:\"Tinh túy nguyên thủy linh hạch\"×1,\"Nguyên thủy linh hạch\"×3,\"Đá hiền triết\"×6,\"Bút lông kỷ niệm\"×800,\"Phiếu quà của Vô Hình\"×100,\"Chấn ấn nghìn mặt\"×5000,\"Vé hoa hồng vàng\"×50000000."
   },
   LanguageConfig_DiamondDonateTipTitle_CN = {Text = "Quy tắc"},
   LanguageConfig_DiamondShop_Str_Title_CN = {
@@ -2562,7 +2596,7 @@ local Text_LanguageConfig = readonly({
     Text = "Thời gian còn lại {s1} lớn hơn {s2} ngày, không thể mua"
   },
   LanguageConfig_EnergyMonthCardRuleContent_CN = {
-    Text = "【Giới thiệu về Bổ sung trong bao dao】\nMỗi lần mua Bổ sung trong bao dao, bạn sẽ ngay lập tức nhận được「Lõi bạc」× 680 và thời gian hiệu lực bổ sung trong vòng 30 ngày.\nTrong thời gian hiệu lực bổ sung, mỗi ngày bạn có thể nhận「Linh phìpeptide」× 300 và「Bút lông kỷ niệm」× 30 từ hộp thư, sẽ được đặt lại vào lúc 9 giờ sáng【GMT+8】.\n \n【Lưu ý】\nKhi thời gian hiệu lực bổ sung còn lại ≤ 180 ngày, việc gia hạn sẽ kéo dài tổng thời gian hiệu lực.\nKhi thời gian hiệu lực bổ sung còn lại ＞ 180 ngày, không thể thực hiện mua lại.\nNếu do lý do đặc biệt dẫn đến việc mua lại nhiều lần, tổng thời gian hiệu lực sẽ không được cộng dồn và sẽ hoàn trả trực tiếp「Lõi bạc」× 680.\nNgười chơi trong thời gian hiệu lực bổ sung nếu không nhận「Linh phìpeptide」và「Bút lông kỷ niệm」sẽ không được hoàn trả."
+    Text = "【Giới thiệu về Bổ sung trong bao dao】\nMỗi lần mua Bổ sung trong bao dao, bạn sẽ ngay lập tức nhận được\"Lõi bạc\"× 680 và thời gian hiệu lực bổ sung trong vòng 30 ngày.\nTrong thời gian hiệu lực bổ sung, mỗi ngày bạn có thể nhận\"Linh phìpeptide\"× 300 và\"Bút lông kỷ niệm\"× 30 từ hộp thư, sẽ được đặt lại vào lúc 9 giờ sáng【GMT+8】.\n \n【Lưu ý】\nKhi thời gian hiệu lực bổ sung còn lại ≤ 180 ngày, việc gia hạn sẽ kéo dài tổng thời gian hiệu lực.\nKhi thời gian hiệu lực bổ sung còn lại ＞ 180 ngày, không thể thực hiện mua lại.\nNếu do lý do đặc biệt dẫn đến việc mua lại nhiều lần, tổng thời gian hiệu lực sẽ không được cộng dồn và sẽ hoàn trả trực tiếp\"Lõi bạc\"× 680.\nNgười chơi trong thời gian hiệu lực bổ sung nếu không nhận\"Linh phìpeptide\"và\"Bút lông kỷ niệm\"sẽ không được hoàn trả."
   },
   LanguageConfig_EnergyMonthCardRuleTitle_CN = {
     Text = "Hướng dẫn tiếp tế trong vỏ bao"
@@ -2596,7 +2630,7 @@ local Text_LanguageConfig = readonly({
     Text = "Nhập <color=#5EF2FF>giá trị pha</color>"
   },
   LanguageConfig_Event_ItemOwnCnt_CN = {
-    Text = "Số lượng đang giữ:{s1}"
+    Text = "Đã sở hữu: {s1}"
   },
   LanguageConfig_Event_ItemUseCancel_CN = {Text = "Hủy"},
   LanguageConfig_Event_ItemUseCnt_CN = {
@@ -2804,7 +2838,7 @@ local Text_LanguageConfig = readonly({
     Text = "\"Tà Vy: Cánh cửa Vạn Tượng\""
   },
   LanguageConfig_FinalBoss_Tips1_CN = {
-    Text = "Ngay cả thần minh toàn tri cũng có điều không thể kháng cự. Sử dụng Mật lệnh sẽ khiến ý đồ của Ngài thay đổi, điều chỉnh chiến lược có thể công phá hiệu quả hơn!"
+    Text = "Thần linh toàn tri cũng có điều không thể chống cự. Sử dụng Mật lệnh sẽ khiến ý đồ của Ngài thay đổi, điều chỉnh chiến lược có thể chinh phục hiệu quả hơn!"
   },
   LanguageConfig_FinalBoss_Tips2_CN = {
     Text = "Chơi nhiều thẻ lệnh sẽ khiến Ngài tăng tốc Hành động, hãy chuẩn bị phòng thủ trước!"
@@ -2977,6 +3011,12 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_FunctionNotComplete_CN = {
     Text = "Chức năng chưa hoàn thành"
   },
+  LanguageConfig_GMNowVersionShowDirty_CN = {
+    Text = "(Không phải mới nhất)"
+  },
+  LanguageConfig_GMNowVersionShow_CN = {
+    Text = "Phiên bản {s1}: <color=#75ecff>{s2}</color> ({s3})"
+  },
   LanguageConfig_GMUserIdText_CN = {Text = "UID: {s1}"},
   LanguageConfig_GMVersionText_CN = {Text = "Ver: {s1}"},
   LanguageConfig_GamePassportTip_CN = {
@@ -2986,10 +3026,10 @@ local Text_LanguageConfig = readonly({
     Text = "Thủ Mật Kỷ Hành"
   },
   LanguageConfig_GenderChangeConfirmContent_CN = {
-    Text = "Chuyển giới tính của Người Giữ Gìn thành <Blue:「{s1}」>, trải nghiệm cốt truyện trò chơi."
+    Text = "Chuyển giới tính của Người Giữ Gìn thành <Blue:\"{s1}\">, trải nghiệm cốt truyện trò chơi."
   },
   LanguageConfig_GenderChangeConfirmFreeTips_CN = {
-    Text = "Lần sửa đổi này miễn phí, lần sửa đổi sau sẽ tiêu thụ <Blue:「{s1}」× {s2}>."
+    Text = "Lần sửa đổi này miễn phí, lần sửa đổi sau sẽ tiêu thụ <Blue:\"{s1}\"× {s2}>."
   },
   LanguageConfig_GenderChangeConfirmTitle_CN = {
     Text = "Đổi giới tính"
@@ -3037,7 +3077,7 @@ local Text_LanguageConfig = readonly({
     Text = "Đáp ứng điều kiện thăng cấp (chọn một trong các điều kiện)"
   },
   LanguageConfig_GuideNote_CrazyOmen_CN = {
-    Text = "Điều kiện nâng cấp Điềm Báo Cuồng Loạn"
+    Text = "[Điềm báo điên loạn]\nMột trong những Tài năng của Thể thức tỉnh. Sau khi tăng cấp, Thể thức tỉnh sẽ nhận thêm Điên cuồng ban đầu khi bắt đầu mỗi cuộc điều tra\nĐiều kiện nâng cấp:"
   },
   LanguageConfig_GuideNote_ExplorationProgress_CN = {
     Text = "Tiến độ thu thập hiện tại"
@@ -3051,14 +3091,46 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_GuideNote_MoreImprovement_CN = {
     Text = "Nâng cấp thêm"
   },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_Abyss_CN = {
+    Text = "Được sử dụng nhiều trong Vùng cấm hòa hợp với thiên tai"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_CN = {
+    Text = "Biên đội tham khảo"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_DailyChallenge_CN = {
+    Text = "Được sử dụng nhiều trong Giấc mơ thám hiểm"
+  },
   LanguageConfig_GuideNote_RecommendMystic_CN = {
     Text = "Mật Khế đề xuất"
+  },
+  LanguageConfig_GuideNote_Recommend_Attributes_CN = {
+    Text = "Thuộc tính đề xuất:"
+  },
+  LanguageConfig_GuideNote_ResExploration_MainCopy_CN = {
+    Text = "Điều tra"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Achieve_CN = {
+    Text = "Thành tựu"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_First_CN = {
+    Text = "Lần đầu hoàn thành"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Hide_CN = {Text = "Ẩn"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Perfect_CN = {
+    Text = "Ba ngôi sao"
+  },
+  LanguageConfig_GuideNote_ResSummary_Achievement_CN = {
+    Text = "Phần thưởng thành tựu"
+  },
+  LanguageConfig_GuideNote_ResSummary_Infinity_CN = {Text = "Vô hạn"},
+  LanguageConfig_GuideNote_ResSummary_Shop_CN = {
+    Text = "Cửa hàng đổi vật phẩm"
   },
   LanguageConfig_GuideNote_ResetTime_CN = {
     Text = "Thời gian đặt lại"
   },
   LanguageConfig_GuideNote_Rules_Description3_CN = {
-    Text = "<Title:Cường hóa Mật Nghi>\n·Chọn một Thể Thức Tỉnh, có thể xem các vật liệu cần thiết cũng như Mật Khế được đề xuất trang bị. Vật liệu cần thiết được tính toán dựa trên vật liệu hiện có và giới hạn có thể đạt được hiện tại."
+    Text = "<Title:Tăng cường nghi thức>\n·Chọn một Thể thức tỉnh để xem nguyên liệu cần thiết, biên đội đề xuất cũng như vòng mệnh và Giao ước được đề xuất trang bị. Nguyên liệu cần thiết được tính dựa trên nguyên liệu hiện có và giới hạn có thể đạt được hiện tại."
   },
   LanguageConfig_GuideNote_Rules_Title1_CN = {
     Text = "Thử Luyện Hàng Ngày"
@@ -3085,7 +3157,7 @@ local Text_LanguageConfig = readonly({
     Text = "Lớp Học Mật Cảnh"
   },
   LanguageConfig_GuideNote_Title2_CN = {
-    Text = "Thử Luyện Hàng Ngày"
+    Text = "Nhiệm vụ huấn luyện thử"
   },
   LanguageConfig_GuideNote_Title3_CN = {
     Text = "Thử Luyện Hàng Tuần"
@@ -3155,7 +3227,7 @@ local Text_LanguageConfig = readonly({
     Text = "Thành tựu / Khám phá thành tựu"
   },
   LanguageConfig_InvestigationBadgeShopRules_CN = {
-    Text = "1, Người giữ gìn có thể thông qua việc tiêu tốn một lượng nhất định của「Huy hiệu điều tra」để đổi lấy hàng hóa.\n2, Khi cấp độ điều tra của Người giữ gìn nâng cao, cửa hàng đổi điều tra sẽ nâng cấp và mở khóa nội dung mới.\n3, Hàng hóa trong cửa hàng đổi điều tra sẽ tự động làm mới kho hàng sau một khoảng thời gian nhất định.\n4, Người giữ gìn có thể đạt được Huy hiệu điều tra bằng cách có được cấp độ sao ba trong sự kiện điều tra tuyến chính hoặc thông qua「Hiệu ứng d-khu vực」."
+    Text = "1, Người giữ gìn có thể thông qua việc tiêu tốn một lượng nhất định của\"Huy hiệu điều tra\"để đổi lấy hàng hóa.\n2, Khi cấp độ điều tra của Người giữ gìn nâng cao, cửa hàng đổi điều tra sẽ nâng cấp và mở khóa nội dung mới.\n3, Hàng hóa trong cửa hàng đổi điều tra sẽ tự động làm mới kho hàng sau một khoảng thời gian nhất định.\n4, Người giữ gìn có thể đạt được Huy hiệu điều tra bằng cách có được cấp độ sao ba trong sự kiện điều tra tuyến chính hoặc thông qua\"Hiệu ứng d-khu vực\"."
   },
   LanguageConfig_Investigation_Failed_CN = {
     Text = "Kết thúc điều tra"
@@ -3352,7 +3424,7 @@ local Text_LanguageConfig = readonly({
     Text = "Cấp độ tối đa được tăng lên"
   },
   LanguageConfig_LevelSuppression_Description_Detail_CN = {
-    Text = "·Cấp độ khuyến nghị chủ yếu cung cấp tiêu chuẩn tham khảo cho độ khó điều tra lần này của Người Giữ Gìn. Nếu cấp độ trung bình của đội hoặc cấp độ điều tra của Người Giữ Gìn thấp hơn cấp độ khuyến nghị, cuộc điều tra sẽ có thể gặp nhiều thách thức."
+    Text = "·Cấp độ đề xuất chủ yếu cung cấp tiêu chuẩn tham khảo về độ khó điều tra lần này cho người giữ bí mật, nếu Cấp độ trung bình của đội hoặc Cấp độ điều tra của người giữ bí mật thấp hơn Cấp độ đề xuất, khi tiến hành điều tra có thể sẽ gặp phải thử thách khá lớn."
   },
   LanguageConfig_LevelSuppression_Description_Title_CN = {
     Text = "Cấp độ khuyến nghị"
@@ -3630,22 +3702,22 @@ local Text_LanguageConfig = readonly({
     Text = "Còn thiếu một chút, chỉ thiếu một chút thôi, thử lại một lần nữa nào~"
   },
   LanguageConfig_LotteryPhoneticDialogue61_CN = {
-    Text = "Văn bản tạm thời"
+    Text = "Khặc khặc khặc khặc, chỉ bằng kẻ yếu như ngươi, cũng dám mơ tưởng đến Thuốc vạn năng sao?"
   },
   LanguageConfig_LotteryPhoneticDialogue62_CN = {
-    Text = "Văn bản tạm thời"
+    Text = "Cái gì?! Thuốc bị cướp mất rồi sao? Không thể nào! Quay lại đây!"
   },
   LanguageConfig_LotteryPhoneticDialogue63_CN = {
-    Text = "Văn bản tạm thời"
+    Text = "Không sao cả, dù nhất thời lạc vào ngã rẽ, Đảo Táo đã định sẵn kia, rồi có ngày nhất định sẽ đến được."
   },
   LanguageConfig_LotteryPhoneticDialogue64_CN = {
-    Text = "Văn bản tạm thời"
+    Text = "Ta biết ngươi làm được mà."
   },
   LanguageConfig_LotteryPhoneticDialogue65_CN = {
-    Text = "Văn bản tạm thời"
+    Text = "Haa—vẫn chưa rút trúng sao? Nhanh lên chút đi, ta phải đi nghỉ đây."
   },
   LanguageConfig_LotteryPhoneticDialogue66_CN = {
-    Text = "Văn bản tạm thời"
+    Text = "Ừm ừm, biết rồi. Thứ ngươi muốn, ta đều cho ngươi."
   },
   LanguageConfig_LotteryPhoneticDialogue6_CN = {
     Text = "Ồ, may mắn thật đấy. Không giống như John lớn bên cạnh, đồ của tôi đều chú trọng đến hiệu ứng. Hy vọng nó sẽ hữu ích cho bạn."
@@ -3663,10 +3735,10 @@ local Text_LanguageConfig = readonly({
     Text = "Số dư:{s1}/{s2}"
   },
   LanguageConfig_LotteryResetBtnText_CN = {
-    Text = "Đặt lại {s1}/{s2 }"
+    Text = "Đặt lại {s1}/{s2}"
   },
   LanguageConfig_LotteryRuleContent_CN = {
-    Text = "1,「Căn nhà hoa của Colette」có ba khu vườn hoa, thời gian mở cửa như sau:\n·「Vườn diên vĩ」: Mở cửa vào lúc 9 giờ ngày 15 tháng 7. \n·「Vườn hoa chuông」: Mở cửa vào lúc 9 giờ ngày 17 tháng 7. \n·「Vườn hồng」: Mở cửa vào lúc 9 giờ ngày 19 tháng 7. \n2, Mỗi lần đổi chỗ sẽ tiêu thụ 1000 「Bài thơ buồn bã」/「Bài thơ tiếc nuối」/「Bài thơ vui vẻ」, ngẫu nhiên nhận được năm phần thưởng từ khu vườn hoa. \n3, Phần thưởng từ mỗi khu vườn hoa được chia thành hai loại là 「Vật phẩm đặc biệt」 và 「Vật phẩm thông thường」, khi reset có thể làm cho số lượng còn lại của 「Vật phẩm đặc biệt」 trở về mức tối đa, cụ thể như sau:\n(1)Lần reset đầu tiên và lần thứ hai: Khi 「Vật phẩm đặc biệt」 không còn số lượng, Người Giữ Gìn có thể chọn reset, sau khi reset sẽ làm cho số lượng còn lại của cả 「Vật phẩm đặc biệt」 và 「Vật phẩm thông thường」 trở về mức tối đa; hoặc cũng có thể chọn tiếp tục trao đổi, khi 「Vật phẩm thông thường」 cũng không còn số lượng, phải tiến hành reset mới có thể tiếp tục trao đổi. \n(2)Từ lần reset thứ ba trở đi: Khi 「Vật phẩm thông thường」 không còn số lượng, mới có thể tiến hành reset, reset sẽ làm cho số lượng còn lại của 「Vật phẩm thông thường」 trở về mức tối đa, 「Vật phẩm đặc biệt」 không còn reset. \n4, Sau 9:00 ngày 5 tháng 8(GMT+8), số lượng 「Bài thơ」 chưa trao đổi sẽ được thu hồi theo tỷ lệ 200 đổi lấy 「Quyền vàng hồng *5000」, xin Người Giữ Gìn chú ý kiểm tra email."
+    Text = "1,\"Căn nhà hoa của Colette\"có ba khu vườn hoa, thời gian mở cửa như sau:\n·\"Vườn diên vĩ\": Mở cửa vào lúc 9 giờ ngày 15 tháng 7. \n·\"Vườn hoa chuông\": Mở cửa vào lúc 9 giờ ngày 17 tháng 7. \n·\"Vườn hồng\": Mở cửa vào lúc 9 giờ ngày 19 tháng 7. \n2, Mỗi lần đổi chỗ sẽ tiêu thụ 1000 \"Bài thơ buồn bã\"/\"Bài thơ tiếc nuối\"/\"Bài thơ vui vẻ\", ngẫu nhiên nhận được năm phần thưởng từ khu vườn hoa. \n3, Phần thưởng từ mỗi khu vườn hoa được chia thành hai loại là \"Vật phẩm đặc biệt\" và \"Vật phẩm thông thường\", khi reset có thể làm cho số lượng còn lại của \"Vật phẩm đặc biệt\" trở về mức tối đa, cụ thể như sau:\n(1)Lần reset đầu tiên và lần thứ hai: Khi \"Vật phẩm đặc biệt\" không còn số lượng, Người Giữ Gìn có thể chọn reset, sau khi reset sẽ làm cho số lượng còn lại của cả \"Vật phẩm đặc biệt\" và \"Vật phẩm thông thường\" trở về mức tối đa; hoặc cũng có thể chọn tiếp tục trao đổi, khi \"Vật phẩm thông thường\" cũng không còn số lượng, phải tiến hành reset mới có thể tiếp tục trao đổi. \n(2)Từ lần reset thứ ba trở đi: Khi \"Vật phẩm thông thường\" không còn số lượng, mới có thể tiến hành reset, reset sẽ làm cho số lượng còn lại của \"Vật phẩm thông thường\" trở về mức tối đa, \"Vật phẩm đặc biệt\" không còn reset. \n4, Sau 9:00 ngày 5 tháng 8(GMT+8), số lượng \"Bài thơ\" chưa trao đổi sẽ được thu hồi theo tỷ lệ 200 đổi lấy \"Quyền vàng hồng *5000\", xin Người Giữ Gìn chú ý kiểm tra email."
   },
   LanguageConfig_LotteryRuleTitle_CN = {Text = "Quy tắc"},
   LanguageConfig_LuckyBagRedDotText_CN = {Text = "Gợi ý"},
@@ -3686,7 +3758,7 @@ local Text_LanguageConfig = readonly({
     Text = "Thời gian may mắn - May mắn tuyệt vời: 5!"
   },
   LanguageConfig_MLYMResonance1_1_CN = {
-    Text = "【Hy sinh vật quý giá】Ngẫu nhiên mất đi 1 trong các lá bài 「một gia đình ấm áp」, 「những người bạn chân thành」 hoặc 「cuộc sống ổn định」."
+    Text = "【Hy sinh vật quý giá】Ngẫu nhiên mất đi 1 trong các lá bài \"một gia đình ấm áp\", \"những người bạn chân thành\" hoặc \"cuộc sống ổn định\"."
   },
   LanguageConfig_MLYMResonance1_2_CN = {
     Text = "[Hiến tế vật trân quý] Chọn mất 1 lá bài trong số \"Gia đình ấm áp\", \"Bạn bè chân thành\" hoặc \"Cuộc sống ổn định\", và thêm 1 lá bài \"Hình bóng Thần quốc\"."
@@ -3921,22 +3993,22 @@ local Text_LanguageConfig = readonly({
     Text = "Không phải... lỗi... của tôi..."
   },
   LanguageConfig_MonsterMeatReaction2_CN = {
-    Text = "Không ﾉphải ｲ...驫tôi 8không ﾃ...P lỗi ｬ..."
+    Text = "Không ﾉphải ｲ...§tôi 8không ﾃ...P lỗi ｬ..."
   },
   LanguageConfig_MonsterMeatReaction3_CN = {
     Text = "Chỉ muốn... sống tiếp..."
   },
   LanguageConfig_MonsterMeatReaction4_CN = {
-    Text = "Chỉ ﾗmuốn ｸ...ﾎ麤sống ﾑtiếp w đi ｦ..."
+    Text = "Chỉ ﾗmuốn ｸ...ﾎ¿sống ﾑtiếp w đi ｦ..."
   },
   LanguageConfig_MonsterMeatTips1_CN = {
-    Text = "Khối ﾑthịt w có ｦvẻ J có ﾒthể nhận ｩbiết ﾇ齉Thể ｯthức tỉnh 7thẻ ﾘbài L,ﾝ nhưng Q nhận ｱbiết ﾏquá r mức ｮ sẽ ﾌXói ﾙmòn 3ý ｪthức ﾔ龥của G nó ｽ...ﾈ..."
+    Text = "Khối ﾑthịt w có ｦvẻ J có ﾒthể nhận ｩbiết ﾇæThể ｯthức tỉnh 7thẻ ﾘbài L,ﾝ nhưng Q nhận ｱbiết ﾏquá r mức ｮ sẽ ﾌXói ﾙmòn 3ý ｪthức ﾔ†của G nó ｽ...ﾈ..."
   },
   LanguageConfig_MonsterMeatTips2_CN = {
     Text = "Khối thịt có vẻ có thể nhận biết thẻ bài Thể thức tỉnh, nhưng nhận biết quá mức sẽ Xói mòn ý thức của nó…"
   },
   LanguageConfig_MonsterMeat_Bubble1_CN = {
-    Text = "Có ﾐthể 4Pｾ......喰qｪ齉ﾙăn Kt......nの東鬱ｿ7mất ｪ"
+    Text = "Cóｾ thể......ănqｪæﾙ đKt......nượcのþðｿ7 đóｪ"
   },
   LanguageConfig_MonsterMeat_Bubble2_CN = {
     Text = "Có thể… ăn mất… được"
@@ -4294,7 +4366,7 @@ local Text_LanguageConfig = readonly({
     Text = "Lá chắn vô hiệu trong lượt này. Hãy cố hết sức để sống sót!"
   },
   LanguageConfig_Monster_B05EX_tips_03_CN = {
-    Text = "Trong trạng thái \"Bóng xích thèm máu\", 「Kẻ Truy Hồn」Miễn dịch mọi sát thương và mất Sinh lực, hãy chú ý ứng phó!"
+    Text = "Trong trạng thái \"Bóng xích thèm máu\", \"Kẻ Truy Hồn\"Miễn dịch mọi sát thương và mất Sinh lực, hãy chú ý ứng phó!"
   },
   LanguageConfig_Monster_B05_Tips1_CN = {
     Text = "Hãy nếm thử sự tuyệt vọng và giận dữ của tôi!"
@@ -4770,6 +4842,75 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_Monster_NewUnit5_EndBoss_Tips2_CN = {
     Text = "Đánh ra thẻ lệnh sẽ bước vào khe nứt chiều không gian, và trao cho thẻ cùng tên \"Mảnh Vỡ Số Phận\". Tích lũy Mảnh Vỡ Số Phận, để Arachne chỉnh sửa lại số phận méo mó này!"
   },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken1_CN = {
+    Text = "Chìa Khóa Ác Quỷ bị hư hại nghiêm trọng!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken2_CN = {
+    Text = "Lông Vũ Công Lý bị hư hại nghiêm trọng!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken3_CN = {
+    Text = "Mắt Tất Diệt bị hư hại nghiêm trọng!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken4_CN = {
+    Text = "Sợi Chỉ Số Mệnh bị hư hại nghiêm trọng!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken5_CN = {
+    Text = "Gương Tiên Tri bị hư hại nghiêm trọng!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble1_CN = {
+    Text = "Dâng lên lễ bái, dâng lên lời thề… Các ngươi sẽ chôn vùi trong dòng lũ!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble2_CN = {
+    Text = "Bảo vật… tất cả là của ta… sức mạnh của ta!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble3_CN = {
+    Text = "Để ta nhai ngươi thật kỹ!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble4_CN = {
+    Text = "Hãy suy nghĩ lại trong bụng ta đi!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble5_CN = {
+    Text = "Huyết Nhục của ta, báu vật của ta, sức mạnh của ta!! Trả lại cho ta, trả lại tất cả cho ta!!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt1_CN = {
+    Text = "Chìa Khóa Ác Quỷ bị tổn thương!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt2_CN = {
+    Text = "Lông Vũ Công Lý bị tổn thương!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt3_CN = {
+    Text = "Mắt Tất Diệt bị tổn thương!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt4_CN = {
+    Text = "Sợi Chỉ Số Mệnh bị tổn thương!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt5_CN = {
+    Text = "Gương Tiên Tri bị tổn thương!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Name_CN = {
+    Text = "Ru@1·Shako@3"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips1_CN = {
+    Text = "Kẻ địch tung ra đòn Phục kích cực nhanh! Hãy chặn sát thương của kẻ địch để ngăn chúng Tiết kiệm sức mạnh!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips2_CN = {
+    Text = "Kẻ địch đã chiếm đoạt sức mạnh của báu vật cường đại! Hãy phá hủy báu vật để ổn định tình thế!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips3_CN = {
+    Text = "hiệu ứng của \"Quả Cám Dỗ\" đã bị loại bỏ, nhưng cái lạnh Scathe vẫn đang lan tràn… Hãy Kết thúc trận chiến này càng sớm càng tốt!"
+  },
+  LanguageConfig_Monster_NewUnit6_N_Bless_CN = {
+    Text = "Phước Lành của \"Hoan Lạc\", khác hẳn với của nàng tiên lừa đảo."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble1_CN = {
+    Text = "Không ai thoát khỏi phán quyết của số phận—ngay cả số phận cũng không ngoại lệ."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble2_CN = {
+    Text = "Nào, các con, hãy nắm lấy Sợi Chỉ—để vở bi kịch hoành tráng này mở màn!"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Tips1_CN = {
+    Text = "Cẩn thận! Sát thương không thể đỡ sẽ kèm theo Phán Quyết Mệnh Vận!"
+  },
   LanguageConfig_Monster_O01_SideDia3_CN = {
     Text = "Ai đã làm phiền giấc ngủ của tôi……!"
   },
@@ -4808,10 +4949,10 @@ local Text_LanguageConfig = readonly({
     Text = "Kẻ đầy mình tội lỗi, hãy Thú tội trước Người mang đèn!"
   },
   LanguageConfig_Monster_Pollux_bubble_tips_01_CN = {
-    Text = "「Thánh Tử·Bạch Dạ」sắp tung ra \"Văn bản tạm thời\"! Chơi thẻ lệnh sẽ khiến hắn càng thêm Cuồng nhiệt, hãy hành động thận trọng!"
+    Text = "\"Thánh Tử·Bạch Dạ\"sắp tung ra \"Con trai Thánh · Đêm Trắng\"! Chơi thẻ lệnh sẽ khiến hắn càng thêm Cuồng nhiệt, hãy hành động thận trọng!"
   },
   LanguageConfig_Monster_Pollux_bubble_tips_02_CN = {
-    Text = "「Thánh Tử·Bạch Dạ」 sẽ gánh chịu \"Dấu ấn tội lỗi\" phát sinh từ mỗi hành động, và hiệu ứng xóa bỏ của \"Gánh Tội\" giảm đi một nửa."
+    Text = "\"Thánh Tử·Bạch Dạ\" sẽ gánh chịu \"Dấu ấn tội lỗi\" phát sinh từ mỗi hành động, và hiệu ứng xóa bỏ của \"Gánh Tội\" giảm đi một nửa."
   },
   LanguageConfig_Monster_Pollux_bubble_tips_03_CN = {
     Text = "Đau đớn đang đợi được giải thoát… \"Thánh Tâm\" có lẽ có thể trở thành lối thoát của nó."
@@ -4991,7 +5132,7 @@ local Text_LanguageConfig = readonly({
     Text = "Còn {s1} ngày"
   },
   LanguageConfig_MonthCardRuleText_CN = {
-    Text = "<Title:【Giới thiệu quan sát pha Mặt Trăng】>\n·Mỗi lần mua quan sát pha Mặt Trăng, có thể nhận ngay「Bạc Tâm」× 300 và giấy phép quan sát pha Mặt Trăng trong 30 ngày.\n·Trong thời gian hiệu lực của quan sát pha Mặt Trăng, đăng nhập hàng ngày có thể nhận「Bạc Tâm」× 200. (Cập nhật hàng ngày lúc 9 giờ【GMT+8】)\n\n\n<Title:【Lưu ý】>\n·Nếu thời gian hiệu lực còn lại của quan sát pha Mặt Trăng ≤150 ngày, có thể gia hạn thời gian hiệu lực.\n·Người giữ bí mật trong thời gian hiệu lực của quan sát pha Mặt Trăng nếu không đăng nhập mà không nhận「Bạc Tâm」sẽ không được hoàn lại."
+    Text = "<Title:【Giới thiệu quan sát pha Mặt Trăng】>\n·Mỗi lần mua quan sát pha Mặt Trăng, có thể nhận ngay\"Bạc Tâm\"× 300 và giấy phép quan sát pha Mặt Trăng trong 30 ngày.\n·Trong thời gian hiệu lực của quan sát pha Mặt Trăng, đăng nhập hàng ngày có thể nhận\"Bạc Tâm\"× 200. (Cập nhật hàng ngày lúc 9 giờ【GMT+8】)\n\n\n<Title:【Lưu ý】>\n·Nếu thời gian hiệu lực còn lại của quan sát pha Mặt Trăng ≤150 ngày, có thể gia hạn thời gian hiệu lực.\n·Người giữ bí mật trong thời gian hiệu lực của quan sát pha Mặt Trăng nếu không đăng nhập mà không nhận\"Bạc Tâm\"sẽ không được hoàn lại."
   },
   LanguageConfig_MoppingUp_lock_Warn_CN = {
     Text = "Điều tra cấp 2 mở khóa điều tra nhanh"
@@ -5184,7 +5325,7 @@ local Text_LanguageConfig = readonly({
     Text = "Đã like đối thủ rồi"
   },
   LanguageConfig_PVPInstructions_CN = {
-    Text = "<Title:【Đấu Trường Pha】>\n· Chế độ Đấu Trường Pha là một lối chơi tặng kèm của 《Đêm Quên Lãng》, trong mỗi mùa giải, mỗi lá bài và lối chơi tổng thể trong game đều có thể được thay đổi đáng kể để đem lại một môi trường chơi cân đối và thú vị hơn. Do đó, hãy cẩn trọng khi đầu tư tài nguyên để mở khóa nội dung của Đấu Trường Pha.\n<Title:【Ghép cặp liên quan】>\n· Đấu Trường Pha là một trò chơi đối kháng hai người, cần sử dụng chức năng ghép cặp để chờ đợi một khoảng thời gian tìm đối thủ, chức năng ghép cặp sẽ ưu tiên tìm đối thủ ngang tài ngang sức để đối kháng với bạn.\n·Ghép cặp đồng bộ: Người Giữ Bí Mật có thể chọn đồng thời「Chế độ Dự tổ」và「Chế độ Luân chọn」để ghép cặp đa chế độ, có thể rút ngắn hiệu quả thời gian chờ ghép cặp đối thủ.\n·Ghép cặp chính xác: Bật cài đặt sẽ tìm đối thủ cân sức hơn, nhưng sẽ kéo dài thời gian chờ ghép cặp. Tắt cài đặt sẽ rút ngắn thời gian chờ ghép cặp, nhưng đối thủ sẽ không cân sức bằng.\n·Đối thủ mô phỏng: Bật cài đặt sẽ cho phép phân bổ đối thủ mô phỏng tùy tình huống khi ghép cặp, giúp rút ngắn thời gian chờ. Tắt cài đặt sẽ chỉ cho phép ghép cặp với đối thủ thật, sẽ kéo dài thời gian chờ.\n<Title:【Xếp hạng điểm số】>\n·Quy tắc điểm số: Điểm số ban đầu là 0 điểm, Người Giữ Bí Mật có thể nhận được điểm số thông qua ghép cặp và chiến đấu.\n·Thay đổi điểm số: Khi điểm số của hai bên tương đương, bên thắng sẽ nhận được 5% tổng điểm số, bên thua sẽ mất đi điểm tương ứng.\n·Bảo vệ người mới: Khi điểm số thấp hơn 1500, Người Giữ Bí Mật sẽ nhận được nhiều điểm hơn khi thắng và mất ít điểm hơn khi thua.\n·Thách thức đối thủ mạnh: Khi thắng đối thủ mạnh, điểm số nhận được sẽ nhiều hơn, trong khi thua đối thủ mạnh sẽ mất ít điểm hơn. Ngược lại, khi thắng đối thủ yếu sẽ nhận được ít điểm hơn.\n·Điểm số độc lập:「Chế độ Dự tổ」và「Chế độ Luân chọn」mỗi chế độ có điểm số độc lập, nhưng cả hai đều sử dụng quy tắc tính điểm nêu trên.\n<Title:【Cập nhật mùa giải】>\n·Tái thiết lập mùa giải: Trong tình huống bình thường, mùa giải sẽ được tái thiết lập sau mỗi 28 ngày. Sau khi tái thiết lập, phần điểm vượt quá 3000 của tất cả mọi người sẽ bị giảm một nửa.\n·Xếp hạng mùa giải:「Chế độ Dự tổ」và「Chế độ Luân chọn」mỗi chế độ có mùa giải và xếp hạng mùa giải độc lập, phần thưởng xếp hạng mùa giải sẽ được kết toán khi mỗi mùa giải kết thúc.\n·Điều kiện xếp hạng: Tham gia một trận trong mùa giải hiện tại sẽ được vào xếp hạng mùa giải của chế độ tương ứng, và lấy điểm cao nhất lịch sử trong mùa giải làm căn cứ xếp hạng. Thắng một trận trong mùa giải hiện tại sẽ được kết toán phần thưởng theo xếp hạng mùa giải hiện tại khi mùa giải kết thúc.\n·Nhiệm vụ mùa giải:「Chế độ Dự tổ」và「Chế độ Luân chọn」đều có nhiệm vụ mùa giải, hoàn thành nhiệm vụ mùa giải có thể nhận được phần thưởng phong phú. Nhiệm vụ mùa giải sẽ được đặt lại khi mỗi mùa giải cập nhật.\n<Title:【Chế độ Dự tổ】>\n·「Chế độ Dự tổ」là chế độ cơ bản của Đấu Trường Pha, sử dụng đội hình đã chuẩn bị trước để đối kháng với đối thủ, trước khi ghép cặp cần chọn đội hình của mình để đối kháng với đối thủ có đội hình chưa biết.\n<Title:【Chế độ Luân chọn】>\n·「Chế độ Luân chọn」là chế độ nâng cao của Đấu Trường Pha, không cần tổ đội trước mà có thể ghép cặp, trước khi bắt đầu chiến đấu hai bên cần lần lượt chọn từ một pool có thức tỉnh thể, vòng mệnh, chìa khóa lệnh để xây dựng đội hình của mình và sau đó đối chiến.\n· Mỗi trận đấu hệ thống sẽ ngẫu nhiên chọn một tạo vật có hiệu lực trong trận đấu."
+    Text = "<Title:【Đấu Trường Pha】>\n· Chế độ Đấu Trường Pha là một lối chơi tặng kèm của \"Đêm Quên Lãng\", trong mỗi mùa giải, mỗi lá bài và lối chơi tổng thể trong game đều có thể được thay đổi đáng kể để đem lại một môi trường chơi cân đối và thú vị hơn. Do đó, hãy cẩn trọng khi đầu tư tài nguyên để mở khóa nội dung của Đấu Trường Pha.\n<Title:【Ghép cặp liên quan】>\n· Đấu Trường Pha là một trò chơi đối kháng hai người, cần sử dụng chức năng ghép cặp để chờ đợi một khoảng thời gian tìm đối thủ, chức năng ghép cặp sẽ ưu tiên tìm đối thủ ngang tài ngang sức để đối kháng với bạn.\n·Ghép cặp đồng bộ: Người Giữ Bí Mật có thể chọn đồng thời\"Chế độ Dự tổ\"và\"Chế độ Luân chọn\"để ghép cặp đa chế độ, có thể rút ngắn hiệu quả thời gian chờ ghép cặp đối thủ.\n·Ghép cặp chính xác: Bật cài đặt sẽ tìm đối thủ cân sức hơn, nhưng sẽ kéo dài thời gian chờ ghép cặp. Tắt cài đặt sẽ rút ngắn thời gian chờ ghép cặp, nhưng đối thủ sẽ không cân sức bằng.\n·Đối thủ mô phỏng: Bật cài đặt sẽ cho phép phân bổ đối thủ mô phỏng tùy tình huống khi ghép cặp, giúp rút ngắn thời gian chờ. Tắt cài đặt sẽ chỉ cho phép ghép cặp với đối thủ thật, sẽ kéo dài thời gian chờ.\n<Title:【Xếp hạng điểm số】>\n·Quy tắc điểm số: Điểm số ban đầu là 0 điểm, Người Giữ Bí Mật có thể nhận được điểm số thông qua ghép cặp và chiến đấu.\n·Thay đổi điểm số: Khi điểm số của hai bên tương đương, bên thắng sẽ nhận được 5% tổng điểm số, bên thua sẽ mất đi điểm tương ứng.\n·Bảo vệ người mới: Khi điểm số thấp hơn 1500, Người Giữ Bí Mật sẽ nhận được nhiều điểm hơn khi thắng và mất ít điểm hơn khi thua.\n·Thách thức đối thủ mạnh: Khi thắng đối thủ mạnh, điểm số nhận được sẽ nhiều hơn, trong khi thua đối thủ mạnh sẽ mất ít điểm hơn. Ngược lại, khi thắng đối thủ yếu sẽ nhận được ít điểm hơn.\n·Điểm số độc lập:\"Chế độ Dự tổ\"và\"Chế độ Luân chọn\"mỗi chế độ có điểm số độc lập, nhưng cả hai đều sử dụng quy tắc tính điểm nêu trên.\n<Title:【Cập nhật mùa giải】>\n·Tái thiết lập mùa giải: Trong tình huống bình thường, mùa giải sẽ được tái thiết lập sau mỗi 28 ngày. Sau khi tái thiết lập, phần điểm vượt quá 3000 của tất cả mọi người sẽ bị giảm một nửa.\n·Xếp hạng mùa giải:\"Chế độ Dự tổ\"và\"Chế độ Luân chọn\"mỗi chế độ có mùa giải và xếp hạng mùa giải độc lập, phần thưởng xếp hạng mùa giải sẽ được kết toán khi mỗi mùa giải kết thúc.\n·Điều kiện xếp hạng: Tham gia một trận trong mùa giải hiện tại sẽ được vào xếp hạng mùa giải của chế độ tương ứng, và lấy điểm cao nhất lịch sử trong mùa giải làm căn cứ xếp hạng. Thắng một trận trong mùa giải hiện tại sẽ được kết toán phần thưởng theo xếp hạng mùa giải hiện tại khi mùa giải kết thúc.\n·Nhiệm vụ mùa giải:\"Chế độ Dự tổ\"và\"Chế độ Luân chọn\"đều có nhiệm vụ mùa giải, hoàn thành nhiệm vụ mùa giải có thể nhận được phần thưởng phong phú. Nhiệm vụ mùa giải sẽ được đặt lại khi mỗi mùa giải cập nhật.\n<Title:【Chế độ Dự tổ】>\n·\"Chế độ Dự tổ\"là chế độ cơ bản của Đấu Trường Pha, sử dụng đội hình đã chuẩn bị trước để đối kháng với đối thủ, trước khi ghép cặp cần chọn đội hình của mình để đối kháng với đối thủ có đội hình chưa biết.\n<Title:【Chế độ Luân chọn】>\n·\"Chế độ Luân chọn\"là chế độ nâng cao của Đấu Trường Pha, không cần tổ đội trước mà có thể ghép cặp, trước khi bắt đầu chiến đấu hai bên cần lần lượt chọn từ một pool có thức tỉnh thể, vòng mệnh, chìa khóa lệnh để xây dựng đội hình của mình và sau đó đối chiến.\n· Mỗi trận đấu hệ thống sẽ ngẫu nhiên chọn một tạo vật có hiệu lực trong trận đấu."
   },
   LanguageConfig_PVPMatchDefeat_CN = {
     Text = "Thất bại"
@@ -5211,7 +5352,7 @@ local Text_LanguageConfig = readonly({
     Text = "{s1} giờ trước"
   },
   LanguageConfig_PVPRecordTime_Minute_CN = {
-    Text = "{s1 }phút trước"
+    Text = "{s1}phút trước"
   },
   LanguageConfig_PVPSeasonBonus_CN = {
     Text = "Mùa giải buff"
@@ -5221,6 +5362,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_PVPSettleAccelerateField_CN = {
     Text = "Kinh nghiệm của Người Giữ Gìn tăng tốc"
+  },
+  LanguageConfig_PVPSpectateAttentionBtnUnClickableStateTips_CN = {
+    Text = "Đã theo dõi tuyển thủ rồi"
+  },
+  LanguageConfig_PVPSpectateGoodBtnUnClickableStateTips_CN = {
+    Text = "Đã thích tuyển thủ rồi"
   },
   LanguageConfig_PVPTargetErrorTips_CN = {
     Text = "Kỹ năng mục tiêu sai, xin hãy chọn lại mục tiêu"
@@ -5238,7 +5385,7 @@ local Text_LanguageConfig = readonly({
     Text = "Mèo Mythag"
   },
   LanguageConfig_PVPTraning_ResetCooldown_CN = {
-    Text = "Đang chờ hồi lại. Xin hãy thử lại sau."
+    Text = "Tính năng đặt lại đang hồi chiêu, vui lòng thử lại sau."
   },
   LanguageConfig_PVPWinningStreak_CN = {
     Text = "Chuỗi chiến thắng"
@@ -5247,7 +5394,7 @@ local Text_LanguageConfig = readonly({
     Text = "Đối thủ đã rời khỏi"
   },
   LanguageConfig_PVPandDailyChallengeExpTips_CN = {
-    Text = "Qua \"Giấc mơ thám hiểm\" và \"đối đầu pha\", bạn có thể nhận được kinh nghiệm của Người Giữ Gìn. Mỗi ngày, bạn có thể nhận tối đa {s1} điểm thông qua con đường này, hôm nay đã nhận được {s2} điểm."
+    Text = "Nhận được thông qua \"Thám Hiểm Huyễn Cảnh\" và \"Đối Kháng\". Mỗi ngày, bạn có thể nhận tối đa {s1} EXP thông qua cách này, hôm nay đã nhận được {s2} EXP."
   },
   LanguageConfig_PassportAdvancedPurchased_Txt_CN = {
     Text = "Đã mua chủ đề cấp cao"
@@ -5283,7 +5430,7 @@ local Text_LanguageConfig = readonly({
     Text = "Trong hàng đợi"
   },
   LanguageConfig_PasswordBattleRuleTips_CN = {
-    Text = "·Đối chiến mật mã: Sau khi tạo đối chiến, bạn có thể đăng <color=#5EF2FF>giá trị pha</color> trên mạng xã hội hoặc phần mềm nhắn tin để mời nhóm người tham gia, những Người Giữ Gìn khác có thể nhập <color=#5EF2FF>giá trị pha</color> để tham gia đối chiến của bạn. Vì chỉ có thể đối chiến với một người cùng lúc, nên suất đối chiến theo nguyên tắc ai đến trước được trước, sau khi đối chiến bắt đầu thành công, những Người Giữ Gìn khác được mời sẽ bị từ chối.\n·Từ chối đối chiến: Nếu gặp Người Giữ Gìn mà bạn không muốn đối chiến, người tạo cũng có thể từ chối đối chiến với họ. Từ chối quá nhiều sẽ xuất hiện gợi ý chặn, bạn có thể thực hiện thao tác chặn để ngăn họ tham gia đối chiến của bạn cho đến khi bỏ chặn."
+    Text = "·Đối chiến mật mã: Sau khi tạo đối chiến, có thể đăng <color=#5EF2FF>Giá Trị Pha</color> lên mạng xã hội hoặc ứng dụng liên lạc để mời mọi người, người giữ bí mật khác có thể nhập <color=#5EF2FF>Giá Trị Pha</color> để tham gia đối chiến của bạn. Do cùng lúc chỉ có thể bắt đầu đối chiến với một người, nên suất đối chiến ai đến trước được trước, sau khi bắt đầu đối chiến thành công thì người giữ bí mật khác nhận lời mời sẽ bị từ chối.\n·Từ chối đối chiến: Nếu gặp người giữ bí mật không muốn đối chiến cùng, người tạo cũng có thể từ chối đối chiến với họ, từ chối quá nhiều lần sẽ xuất hiện gợi ý chặn, có thể thông qua thao tác chặn để ngăn họ tham gia đối chiến của bạn cho đến khi hủy chặn."
   },
   LanguageConfig_PasswordBattle_CN = {
     Text = "Đối chiến mật mã"
@@ -5782,8 +5929,21 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_PvpOnlyKeeperSkillClickTips_CN = {
     Text = "Khóa này dành riêng cho \"Bẫy\", hiện không thể sử dụng trong điều tra"
   },
+  LanguageConfig_PvpRecoverHideBtnText_CN = {
+    Text = "Khôi phục"
+  },
   LanguageConfig_PvpRuleTipsCreationTitle_CN = {
     Text = "[Tạo vật luân chọn]"
+  },
+  LanguageConfig_PvpSpectateExitBtn_CN = {
+    Text = "Thoát xem trận"
+  },
+  LanguageConfig_PvpSpectateWaitTip_CN = {
+    Text = "Đang vào chế độ xem trận…"
+  },
+  LanguageConfig_PvpSpectateWaitTitle_CN = {Text = "Xem trận"},
+  LanguageConfig_PvpSpectateWatchingTip_CN = {
+    Text = "Đang xem trận"
   },
   LanguageConfig_PvpTaskViewTitle_CN = {
     Text = "Lịch sử ván cờ"
@@ -5804,7 +5964,7 @@ local Text_LanguageConfig = readonly({
     Text = "chiêu thức sát thủ"
   },
   LanguageConfig_QuantityHeld_CN = {
-    Text = "Số lượng đang giữ: {s1}"
+    Text = "Đã sở hữu: {s1}"
   },
   LanguageConfig_QuestionnaireEmailSender_CN = {
     Text = "Phòng Quản lý Đại học Misag"
@@ -6048,7 +6208,7 @@ local Text_LanguageConfig = readonly({
     Text = "Bạn đã đạt đến giới hạn số lần sử dụng mã đổi thưởng cùng loại."
   },
   LanguageConfig_RedemptionTips_10607_CN = {
-    Text = "Hệ thống đang bận, vui lòng thử lại sau."
+    Text = "Hệ thống bận, vui lòng thử lại sau."
   },
   LanguageConfig_RedemptionTips_10608_CN = {
     Text = "Bạn đã nhập sai số hiệu hoặc tên nhân vật, làm ơn thử lại."
@@ -6066,13 +6226,13 @@ local Text_LanguageConfig = readonly({
     Text = "Bạn không đáp ứng điều kiện nhận phần thưởng của mã đổi này."
   },
   LanguageConfig_RedemptionTips_200_CN = {
-    Text = "Đổi thành công! Vui lòng kiểm tra hòm thư sau."
+    Text = "Đổi thành công! Vui lòng vào hộp thư để kiểm tra và nhận sau."
   },
   LanguageConfig_RedemptionTips_419_CN = {
     Text = "Mã đổi quà không tồn tại."
   },
   LanguageConfig_RedemptionTips_429_CN = {
-    Text = "Thao tác của bạn quá mức, vui lòng thử lại sau."
+    Text = "Thao tác của bạn quá thường xuyên, vui lòng thử lại sau."
   },
   LanguageConfig_RedemptionTips_430_CN = {
     Text = "Mã thưởng không thể sử dụng."
@@ -6239,7 +6399,7 @@ local Text_LanguageConfig = readonly({
     Text = "Chức năng thay đổi giới tính {s1} đã sẵn sàng"
   },
   LanguageConfig_RepairTipsContent_CN = {
-    Text = "Chức năng sửa chữa sẽ xóa tất cả tài nguyên trò chơi đã tải xuống, sau khi chọn xác nhận sẽ tải lại. \nĐề nghị chỉ sử dụng chức năng này khi trò chơi không thể hoạt động bình thường, gặp sự cố thoát ứng dụng, v.v. \nXác nhận có xóa tài nguyên không?"
+    Text = "Tính năng sửa chữa sẽ xóa toàn bộ tài nguyên trò chơi đã tải về, sau khi nhấn xác nhận sẽ tải lại.\nKhuyến nghị chỉ sử dụng tính năng này khi trò chơi không thể diễn ra bình thường, văng game, v.v.\nXác nhận xóa tài nguyên?"
   },
   LanguageConfig_RepairTipsTitle_CN = {
     Text = "Khôi phục tài nguyên"
@@ -6270,13 +6430,22 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_ReplenishEnergy_Comfirm2_CN = {Text = "Đổi"},
   LanguageConfig_ReplenishEnergy_ExchangeDesc1_CN = {
-    Text = "Sau khi sử dụng, nhận được <Blue:「Linh phìpeptide」× {s1}>"
+    Text = "Sau khi sử dụng, nhận được <Blue:\"Linh phìpeptide\"× {s1}>"
   },
   LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN = {
-    Text = "Tiêu thụ <Blue:「Lõi bạc」× {s1}>, nhận được <Blue:「Linh phìpeptide」× {s2}>, số lần còn lại có thể nhận hôm nay: <Blue:{s3}>"
+    Text = "Tiêu hao <Blue:\"bạc tâm\" × {s1}>, nhận được \"Menophin\" × <Blue:{s2}>"
   },
   LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN = {
-    Text = "Càng bổ sung nhiều lần trong một ngày, số lượng \"Lõi bạc\" cần thiết càng nhiều"
+    Text = "Số lần nhận còn lại hôm nay: <Blue:{s1}>"
+  },
+  LanguageConfig_ReplenishEnergy_PayCountLimit_CN = {
+    Text = "Số lần mua hôm nay đã đạt đến giới hạn"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewCountTip_CN = {
+    Text = "Số lần đổi"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewTitle_CN = {
+    Text = "Đổi nhanh"
   },
   LanguageConfig_ReplenishEnergy_Supplement_CN = {
     Text = "Phương thức bổ sung"
@@ -6351,7 +6520,7 @@ local Text_LanguageConfig = readonly({
     Text = "Tại nút [Quà tặng thiện ý], có thể thêm 1 lá [Quà đáp lại ngây thơ] vào bộ bài —— tiêu thụ 1 sức tính toán, trao 30 điên cuồng cho thân thể được đánh thức có số điên cuồng thấp nhất, tiêu thụ."
   },
   LanguageConfig_Resonance_Group_Desc_24_CN = {
-    Text = "Trong sự kiện 「Đường Điên Rồ」, chỉ định một thân thể được đánh thức để gây ra rối loạn phân ly, mất bốn thẻ lệnh ban đầu, sau đó, con đường phía trước mới xuất hiện và mang lại cho bạn một vật tạo vàng 3 chọn 1. \nBạn có thể lần lượt lấy lại các thẻ lệnh đã mất trong bốn sự kiện 「Phân Mảnh Tinh Thần」 tiếp theo, các thẻ lệnh lấy lại sẽ trực tiếp sở hữu khắcăng độc đáo <EnsembleKeywords:「Hợp Tấu」>."
+    Text = "Trong sự kiện \"Đường Điên Rồ\", chỉ định một thân thể được đánh thức để gây ra rối loạn phân ly, mất bốn thẻ lệnh ban đầu, sau đó, con đường phía trước mới xuất hiện và mang lại cho bạn một vật tạo vàng 3 chọn 1. \nBạn có thể lần lượt lấy lại các thẻ lệnh đã mất trong bốn sự kiện \"Phân Mảnh Tinh Thần\" tiếp theo, các thẻ lệnh lấy lại sẽ trực tiếp sở hữu khắcăng độc đáo <EnsembleKeywords:\"Hợp Tấu\">."
   },
   LanguageConfig_Resonance_Group_Desc_2_CN = {
     Text = "Tại nút [Bình Tượng Nến Chưa Xong], bạn có thể chọn 1 thẻ bài. Tiêu thụ sức tính toán của thẻ sẽ giảm 1."
@@ -6387,7 +6556,7 @@ local Text_LanguageConfig = readonly({
     Text = "Tại sự kiện cộng hưởng \"Sự hoang mang của nhà sản xuất\", lựa chọn \"Nhờ đối tác giúp đỡ\" có thể nhận được 1 trong 3 đá khắc cao cấp."
   },
   LanguageConfig_Resonance_Group_Desc_MLYM_CN = {
-    Text = "Khám phá bắt đầu bằng cách thêm 3 thẻ tăng cường vào bộ bài: <DerivativeCardKeywords_57:「gia đình ấm áp」>, <DerivativeCardKeywords_58:「bạn bè chân thành」>, <DerivativeCardKeywords_59:「cuộc sống ổn định」>.\n「gia đình ấm áp」: nhận 2 điểm sức tính toán.\n「bạn bè chân thành」: gây 1 lớp yếu đuối, tăng sát thương lên tất cả kẻ địch.\n「cuộc sống ổn định」: rút 2 lá bài."
+    Text = "Khám phá bắt đầu bằng cách thêm 3 thẻ tăng cường vào bộ bài: <DerivativeCardKeywords_57:\"gia đình ấm áp\">, <DerivativeCardKeywords_58:\"bạn bè chân thành\">, <DerivativeCardKeywords_59:\"cuộc sống ổn định\">.\n\"gia đình ấm áp\": nhận 2 điểm sức tính toán.\n\"bạn bè chân thành\": gây 1 lớp yếu đuối, tăng sát thương lên tất cả kẻ địch.\n\"cuộc sống ổn định\": rút 2 lá bài."
   },
   LanguageConfig_Resonance_Group_Desc_Railway_CN = {
     Text = "Chờ điền vào."
@@ -6415,6 +6584,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Resonance_Group_Desc_x6_CN = {
     Text = "Văn Bản Tạm Thời, mô tả chức năng cảm ứng chương sáu Tinh Thần."
+  },
+  LanguageConfig_Resonance_Group_Desc_x7_CN = {
+    Text = "Văn bản tạm thời, mô tả tính năng cộng hưởng Tinh Thần Chương 7."
   },
   LanguageConfig_Resonance_Group_Name_1_CN = {
     Text = "Điệu ca trẻ thơ"
@@ -6575,7 +6747,7 @@ local Text_LanguageConfig = readonly({
     Text = "Chọn 1 thẻ bài để khắc lên"
   },
   LanguageConfig_SDKLogining_CN = {
-    Text = "\"Trung tâm cá nhân\"Đang đăng nhập, vui lòng chờ một chút."
+    Text = "Đang đăng nhập \"Trung Tâm Người Dùng\", vui lòng đợi."
   },
   LanguageConfig_SEWDResonance1_1_CN = {
     Text = "Nhận được vật phẩm tội lỗi ngẫu nhiên"
@@ -6612,7 +6784,7 @@ local Text_LanguageConfig = readonly({
     Text = "Đã kích hoạt"
   },
   LanguageConfig_School_Blood_Content_String_CN = {
-    Text = "·Vào đầu lượt, <CardKeyWord:Dung hợp Phôi thai> +20 (tăng theo sự mất sinh lực, tối đa 40), khi đạt giới hạn sẽ đặt 1 lá <CardKeyWord:「Phôi thai」> vào tay.\n·「Bùng nổ điên cuồng」trong cõi thịt máu sẽ tiêu thụ <CardKeyWord:「Phôi thai」> để kích hoạt hiệu ứng <CardKeyWord:Thôn Thực>, sau lần Thôn Thực đầu tiên mỗi lượt sẽ nhận được 2% lá chắn của sinh lực tối đa và 1% sức mạnh tạm thời. (tăng theo sự mất sinh lực, tối đa gấp 2 lần)"
+    Text = "·Vào đầu lượt, <CardKeyWord:Dung hợp Phôi thai> +20 (tăng theo sự mất sinh lực, tối đa 40), khi đạt giới hạn sẽ đặt 1 lá <CardKeyWord:\"Phôi thai\"> vào tay.\n·\"Bùng nổ điên cuồng\"trong cõi thịt máu sẽ tiêu thụ <CardKeyWord:\"Phôi thai\"> để kích hoạt hiệu ứng <CardKeyWord:Thôn Thực>, sau lần Thôn Thực đầu tiên mỗi lượt sẽ nhận được 2% lá chắn của sinh lực tối đa và 1% sức mạnh tạm thời. (tăng theo sự mất sinh lực, tối đa gấp 2 lần)"
   },
   LanguageConfig_School_Blood_Title_String_CN = {
     Text = "Sự hi sinh màu đỏ thẫm"
@@ -6762,13 +6934,13 @@ local Text_LanguageConfig = readonly({
     Text = "Mất kết nối"
   },
   LanguageConfig_Server_Warn_10_CN = {
-    Text = "Không tìm thấy mật cảnh tương ứng"
+    Text = "Không tìm thấy thâm cảnh tương ứng"
   },
   LanguageConfig_Server_Warn_11_CN = {
     Text = "Sự kiện Thâm Cảnh đã hoàn tất"
   },
   LanguageConfig_Server_Warn_12_CN = {
-    Text = "Loại cấu hình sự kiện thâm cảnh bị sai"
+    Text = "Điền sai loại cấu hình sự kiện thâm cảnh"
   },
   LanguageConfig_Server_Warn_13_CN = {
     Text = "Sự kiện thâm cảnh không có"
@@ -6932,6 +7104,9 @@ local Text_LanguageConfig = readonly({
     Text = "Bàn Tế Lễ Đấu Trường"
   },
   LanguageConfig_ShopName_ActivityShop20_CN = {
+    Text = "Túi Của Thương Nhân Du Hành"
+  },
+  LanguageConfig_ShopName_ActivityShop21_CN = {
     Text = "Văn bản tạm thời"
   },
   LanguageConfig_ShopName_ActivityShop2_CN = {
@@ -7013,7 +7188,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Shop_GiftBag_Exchange_CN = {Text = "Đổi"},
   LanguageConfig_Shop_Now_Num_Goods_Str_CN = {
-    Text = "Số lượng đang giữ:{s1}"
+    Text = "Đã sở hữu: {s1}"
   },
   LanguageConfig_Shop_Refresh_Cost_Text_CN = {
     Text = "Tiêu thụ {s1} dấu đen"
@@ -7073,6 +7248,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_SkinTurntableActivityDesc3_CN = {
     Text = "Tiếp tục rút để nhận phần thưởng còn lại"
+  },
+  LanguageConfig_SkinTurntableActivityOwnedTip_CN = {
+    Text = "Đã sở hữu \"Vụ cướp kẹo\", nhận thêm lần nữa sẽ chuyển thành \"Lõi Trở Lại Linh Hồn\" ×1"
   },
   LanguageConfig_SmallPotencyDesc_CN = {
     Text = "Khai ngộ thứ yếu (đã bị hủy)"
@@ -7330,6 +7508,12 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_SocializeOnLineState_Manual_CN = {
     Text = "Đang xem hồ sơ học tịch..."
   },
+  LanguageConfig_SocializeOnLineState_PVPDraft_CN = {
+    Text = "Đang trong đối đầu pha, Chế độ lựa chọn vòng…"
+  },
+  LanguageConfig_SocializeOnLineState_PVPPreBuilt_CN = {
+    Text = "Đang trong đối đầu pha, Chế độ chuẩn bị…"
+  },
   LanguageConfig_SocializeOnLineState_PVP_CN = {
     Text = "Đang đối đầu pha…"
   },
@@ -7485,6 +7669,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_StageInitialStateTitle_CN = {
     Text = "Hiệu ứng giảm ích"
+  },
+  LanguageConfig_StageMadnessDifficultTipsContent_CN = {
+    Text = "Con đường phía trước đầy rẫy nguy hiểm, ẩn chứa những điều mà nhân loại khó mà đối phó\nChuẩn bị đầy đủ, cẩn thận đưa ra mỗi sự lựa chọn\nXin gửi lời tri ân đến những người dám đối mặt với bóng tối và sự không biết\nNguyện chìa khóa bạc soi sáng con đường phía trước"
+  },
+  LanguageConfig_StageMadnessDifficultTipsTitle_CN = {
+    Text = "Cảnh giác"
   },
   LanguageConfig_StageOpenCountdownText_CN = {
     Text = "Sau khi {s1} mở"
@@ -7694,7 +7884,7 @@ local Text_LanguageConfig = readonly({
     Text = "\n<GrayState:({s1} ngày {s2} giờ sau sẽ mở)>"
   },
   LanguageConfig_SubplotFreeTips_CN = {
-    Text = "Trong thời gian sự kiện, <WeaponEffect_Num:「miễn phí mở khóa giới hạn thời gian」>, điều tra nội dung"
+    Text = "Trong thời gian sự kiện, <WeaponEffect_Num:\"miễn phí mở khóa giới hạn thời gian\">, điều tra nội dung"
   },
   LanguageConfig_SubplotJumpButton_CN = {
     Text = "Điều tra"
@@ -7733,7 +7923,7 @@ local Text_LanguageConfig = readonly({
     Text = "Đã chọn<space=0.2em><color=#e1e1e1>{s1}/{s2}</color>"
   },
   LanguageConfig_SummonProbabilityUpDescFormat_CN = {
-    Text = "<SummonOrange:「{s1}」>Xác suất triệu hồi tăng lên!"
+    Text = "<SummonOrange:\"{s1}\">Xác suất triệu hồi tăng lên!"
   },
   LanguageConfig_SummonRepetitiveAwaker_CN = {
     Text = "Thân thể được đánh thức đã lặp lại và chuyển đổi"
@@ -7962,7 +8152,7 @@ local Text_LanguageConfig = readonly({
     Text = "{s1} trời"
   },
   LanguageConfig_Summon_Times_Left_CN = {
-    Text = "{s1 } lần sau biến mất"
+    Text = "{s1} lần sau biến mất"
   },
   LanguageConfig_SuperUltlSkillName_CN = {Text = "Siêu Nộ"},
   LanguageConfig_SweepRuleTxt_CN = {
@@ -7989,6 +8179,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_TDJZMainDia1_CN = {
     Text = "Đêm trường sắp đến, ánh sáng sẽ soi sáng"
   },
+  LanguageConfig_TagRemaining_CN = {Text = "Còn lại"},
   LanguageConfig_TalentActivationConditionPrompt_CN = {
     Text = "Cần đáp ứng yêu cầu kích hoạt"
   },
@@ -8195,7 +8386,7 @@ local Text_LanguageConfig = readonly({
     Text = "Không đủ đội để phái đi"
   },
   LanguageConfig_Task_GoldShop_Rules_CN = {
-    Text = "<Title:【Quy tắc đổi phiếu vàng】>\n·Cửa hàng đổi phiếu vàng sẽ được đặt lại vào lúc 9 giờ mỗi ngày【GMT+8】.\n·Người giữ bí mật có thể tiêu thụ một số lượng「Phiếu vàng hoa hồng」nhất định để làm mới kho hàng đổi phiếu vàng.\n·Mỗi lần đặt lại có thể làm mới tối đa 5 lần, số lượng「Phiếu vàng hoa hồng」tiêu thụ sẽ tăng dần.\n·Khi cấp độ điều tra của Người Giữ Gìn được nâng cao, hàng hóa đổi phiếu vàng sẽ được nâng cấp và mở khóa nội dung mới."
+    Text = "<Title:【Quy tắc đổi phiếu vàng】>\n·Cửa hàng đổi phiếu vàng sẽ được đặt lại vào lúc 9 giờ mỗi ngày【GMT+8】.\n·Người giữ bí mật có thể tiêu thụ một số lượng\"Phiếu vàng hoa hồng\"nhất định để làm mới kho hàng đổi phiếu vàng.\n·Mỗi lần đặt lại có thể làm mới tối đa 5 lần, số lượng\"Phiếu vàng hoa hồng\"tiêu thụ sẽ tăng dần.\n·Khi cấp độ điều tra của Người Giữ Gìn được nâng cao, hàng hóa đổi phiếu vàng sẽ được nâng cấp và mở khóa nội dung mới."
   },
   LanguageConfig_Task_Module_Btn_CN = {
     Text = "Lối vào nhiệm vụ"
@@ -8523,7 +8714,7 @@ local Text_LanguageConfig = readonly({
     Text = "Đã trang bị"
   },
   LanguageConfig_TrinketFilterMainAttrTitle_CN = {
-    Text = "Thuộc tính chính: (thuộc tính chính chịu ảnh hưởng của vị trí)"
+    Text = "Thuộc tính chính"
   },
   LanguageConfig_TrinketFilterPartTitle_CN = {Text = "Vị trí"},
   LanguageConfig_TrinketFilterSubAttrTitle_CN = {
@@ -9027,7 +9218,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_WorldstageShopRelicStrengthTitle_CN = {Text = "Lễ tế"},
   LanguageConfig_WorldstageShopRelicStrength_CN = {
-    Text = "Chi tiêu dấu đen để tăng cường bạc sáng tạo thành vàng, mỗi lần tăng cường sẽ nâng cao chi phí dấu đen."
+    Text = "Tiêu hao dấu đen để tăng cường bạc tạo vật thành Vàng, dấu đen tiêu hao mỗi lần tăng cường đều sẽ tăng lên."
   },
   LanguageConfig_XLMainDia1_CN = {
     Text = "Hừm, chỉ bằng các người thôi"
@@ -9067,10 +9258,10 @@ local Text_LanguageConfig = readonly({
     Text = "Phát hiện hành vi vi phạm, vui lòng liên hệ với dịch vụ khách hàng thông qua [liên hệ CSKH] để khiếu nại."
   },
   LanguageConfig_risk_error_msg_maliciousEnv_CN = {
-    Text = "Thiết bị hoặc kết nối mạng bất thường, vui lòng thử lại sau."
+    Text = "Môi trường thiết bị hoặc mạng bất thường, vui lòng thử lại sau."
   },
   LanguageConfig_risk_error_msg_requestLimit_CN = {
-    Text = "Hệ thống đang bận, vui lòng thử lại sau."
+    Text = "Hệ thống bận, vui lòng thử lại sau."
   },
   LanguageConfig_setUp_CN = {
     Text = "Cài đặt"
@@ -9126,7 +9317,7 @@ local Text_LanguageConfig = readonly({
     Text = "Vòng 3 có thể chọn 2 người để Ghi"
   },
   LanguageConfig_test_api_a4_CN = {
-    Text = "Vòng 4 lọc ra những người có {状态@空状态}\nbắt buộc chọn 4 người để Ghi"
+    Text = "Vòng 4 lọc ra những người có {Trạng thái@Trạng thái trống}\nbắt buộc chọn 4 người để Ghi"
   },
   LanguageConfig_yixiang10_1_CN = {Text = "bó hoa"},
   LanguageConfig_yixiang10_2_CN = {Text = "bó hoa"},

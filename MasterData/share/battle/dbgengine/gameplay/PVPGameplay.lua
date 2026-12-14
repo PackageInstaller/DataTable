@@ -419,12 +419,10 @@ function PVPGameplay:CalcInitProperty(awakerConfig, propertyName)
     return
   end
   if propertyName == BP.hp then
-    do return math.ceil end
-    return math.ceil, awakerConfig.PVPHP
+    return math.ceil(awakerConfig.PVPHP)
   end
   if awakerConfig[propertyName] then
-    do return math.ceil end
-    return math.ceil, awakerConfig[propertyName]
+    return math.ceil(awakerConfig[propertyName])
   end
 end
 

@@ -67,8 +67,7 @@ function AwakerWeaponComp:OnBind(binder)
   self.enhanceComp = binder:BindComponent(WeaponEnhanceComp(self.ui.UI_Awaker_Item_Weapon_Strengthen, self.mainWeaponDetailModel, self.weaponRefineModel, enhanceMtrlSlotsModel))
   CommonDefine.enhanceComp = self.enhanceComp
   binder:BindToText(self.ui.Text_Equipped, function()
-    do return LT.Text end
-    return LT.Text, "TrinketEquipped"
+    return LT.Text("TrinketEquipped")
   end)
   self.uiAnimController = self.ui.uiNode:GetComponent(typeof(UIAnimationController))
   binder:BindToRaw(function(_, playRefineAnim)
@@ -79,8 +78,7 @@ function AwakerWeaponComp:OnBind(binder)
       self.weaponRefineModel:SetPlayRefineAnim(false)
     end)
   end, function()
-    do return self.weaponRefineModel.IsPlayRefineAnim end
-    return self.weaponRefineModel.IsPlayRefineAnim, self.weaponRefineModel
+    return self.weaponRefineModel:IsPlayRefineAnim()
   end)
   binder:SetText(self.ui.Text_Unequip_Hint, LT.Text("WeaponUnequip_2"))
   binder:BindToVisible(self.ui.Text_Unequip_Hint, function()
@@ -120,8 +118,7 @@ function AwakerWeaponComp:OnBind(binder)
     end
     rightWeaponDetailModel:SetWeapon(rightWeapon)
   end, function()
-    do return model.GetRightWeaponUid end
-    return model.GetRightWeaponUid, model
+    return model:GetRightWeaponUid()
   end)
   binder:BindToRaw(function(childBinder, tid)
     if 0 == tid then
@@ -155,15 +152,13 @@ function AwakerWeaponComp:OnBind(binder)
   end)
   binder:BindToImage(self.ui.Image_Avatar, function()
     local awakerTid = self.awakerModel.selectAwakerId
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, awakerTid
+    return AwakerDataUtils.GetLittleIcon(awakerTid)
   end)
   binder:BindToRaw(function(_, equiped)
     self.ui.Image_Equipped:SetActive(equiped)
     self.ui.Btn_Contrast:SetActive(not equiped)
   end, function()
-    do return model.IsRightWeaponEquiped end
-    return model.IsRightWeaponEquiped, model
+    return model:IsRightWeaponEquiped()
   end)
   binder:BindToVisible(self.ui.RootEquippedContrast, function()
     local tid = model.weapon.tid
@@ -324,16 +319,13 @@ function AwakerWeaponComp:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_2_Normal, function()
     local sortOrder = model.sortOrder
-    do return model.GetSortOrderName, model end
-    return model.GetSortOrderName, model, sortOrder
+    return model:GetSortOrderName(sortOrder)
   end)
   binder:BindToText(self.ui.Text_1_Select, function()
-    do return model.GetWeaponSortTypeName, model end
-    return model.GetWeaponSortTypeName, model, model.sortType
+    return model:GetWeaponSortTypeName(model.sortType)
   end)
   binder:BindToText(self.ui.Text_1_Normal, function()
-    do return model.GetWeaponSortTypeName, model end
-    return model.GetWeaponSortTypeName, model, model.sortType
+    return model:GetWeaponSortTypeName(model.sortType)
   end)
   binder:BindToCircularListView(self.ui.ScrollView_Sort_List, function()
     return model.sortTypeList
@@ -417,8 +409,7 @@ function AwakerWeaponComp:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "Refine"
+    return LT.Text("Refine")
   end)
   binder:BindZ1Button(self.ui.Btn_Enhance_2, function()
     local selectedWeapon = model:GetSelectedChangeWeapon()
@@ -431,8 +422,7 @@ function AwakerWeaponComp:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "Refine"
+    return LT.Text("Refine")
   end)
   
   local function redPointFunc()
@@ -447,14 +437,12 @@ function AwakerWeaponComp:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Change, changeFunc, function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "RoleDetailsEquipDetails_Btn_Change"
+    return LT.Text("RoleDetailsEquipDetails_Btn_Change")
   end)
   binder:BindZ1Button(self.ui.Btn_Change_2, changeFunc, function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "RoleDetailsEquipDetails_Btn_Change"
+    return LT.Text("RoleDetailsEquipDetails_Btn_Change")
   end, redPointFunc, nil, nil)
   binder:BindZ1Button(self.ui.Btn_TakeOff_All_Equip, function()
     Alert.Show(20092, nil, function()
@@ -472,8 +460,7 @@ function AwakerWeaponComp:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Weapon_Suggest_Btn"
+    return LT.Text("Weapon_Suggest_Btn")
   end, function()
     local awakerTid = self.awakerModel.selectAwakerId
     if RedPointDataUtils.HasAwakerWeaponRed(awakerTid) then
@@ -483,8 +470,7 @@ function AwakerWeaponComp:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Equip_2, changeFunc, function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "RoleDetailsEquipDetails_Btn_PutOn"
+    return LT.Text("RoleDetailsEquipDetails_Btn_PutOn")
   end)
   binder:BindZ1Button(self.ui.Btn_Unequip, function()
     model:ReqUnequipWeapon(function()
@@ -493,8 +479,7 @@ function AwakerWeaponComp:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "RoleDetailsEquipDetails_Btn_Remove"
+    return LT.Text("RoleDetailsEquipDetails_Btn_Remove")
   end)
   binder:BindZ1Button(self.ui.Btn_Unequip_2, function()
     model:ReqUnequipWeapon(function()
@@ -503,19 +488,16 @@ function AwakerWeaponComp:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "RoleDetailsEquipDetails_Btn_Remove"
+    return LT.Text("RoleDetailsEquipDetails_Btn_Remove")
   end)
   binder:BindToVisible(self.ui.Btn_Contrast, function()
-    do return model.IsContrastVisible end
-    return model.IsContrastVisible, model
+    return model:IsContrastVisible()
   end)
   binder:BindButtonClick(self.ui.Btn_Contrast, function()
     model:ToggleContrast()
   end)
   binder:BindToText(self.ui.Text_Contrast, function()
-    do return model.GetContrastText end
-    return model.GetContrastText, model
+    return model:GetContrastText()
   end)
   binder:BindButtonClick(self.ui.Btn_Hide_Contrast, function()
     model:ToggleContrast()
@@ -553,8 +535,7 @@ function AwakerWeaponComp:OnBind(binder)
       self.ui.Btn_Unequip_2:SetActive(false)
     end
   end, function()
-    do return model.GetButtonState end
-    return model.GetButtonState, model
+    return model:GetButtonState()
   end)
   binder:BindEvent(EventMgr.Instance.OnAwakerPageClosed, System.fn(self, self._OnAwakerPageClosed))
 end
@@ -584,8 +565,7 @@ function AwakerWeaponComp:_GetCurrWeapon(model)
   if self.awakerModel.page == CommonDefine.AwakerPage.Weapon then
     return model.weapon
   elseif self.awakerModel.page == CommonDefine.AwakerPage.WeaponChange or self.awakerModel.page == CommonDefine.AwakerPage.WeaponRefine then
-    do return model.GetSelectedChangeWeapon end
-    return model.GetSelectedChangeWeapon, model
+    return model:GetSelectedChangeWeapon()
   end
 end
 

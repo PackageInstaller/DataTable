@@ -378,8 +378,7 @@ function M.get_announcement_data(template_id, is_sync_server, cb)
 end
 
 function M.get_all_announcement_data()
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, ann_data_map
+  return UTIL.deepcopy(ann_data_map)
 end
 
 function M.consume(template_id, ann_id, cb)

@@ -3,10 +3,10 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_RelicConfig = readonly({
   RelicConfig_100300_BattleDesc = {
-    Text = "Nach Beginn des Kampfes erhältst du 3 Schichten “<MindWall:Geistige Wand>“ und 1 Schicht “<TrueConfess:Geständnis>“. Nach 3 Auslösungen von “<MindWall:Geistige Wand>“ erhältst du 1 Schicht “<BarrierCrash:Barrierenzerfall>“. Nach dem Auslösen des Wahnsinns wird “<TrueConfess:Geständnis>“ in “<ShadowSelf:Schattenpersönlichkeit>“ geändert."
+    Text = "Nach Beginn des Kampfes erhältst du 1 Schicht «<MindWall:Geistige Wand>». Nach 3 Runden wird sie in «<BarrierCrash:Barrierenzerfall>» umgewandelt."
   },
   RelicConfig_100300_Desc = {
-    Text = "Nach Beginn des Kampfes erhältst du 3 Schichten “<MindWall:Geistige Wand>“ und 1 Schicht “<TrueConfess:Geständnis>“. Nach 3 Auslösungen von “<MindWall:Geistige Wand>“ erhältst du 1 Schicht “<BarrierCrash:Barrierenzerfall>“. Nach der Freisetzung des Wahnsinns wird “<TrueConfess:Geständnis>“ in “<ShadowSelf:Persönlichkeitsschatten>“ geändert."
+    Text = "Nach Beginn des Kampfes erhältst du 1 Schicht «<MindWall:Geistige Wand>». Nach 3 Runden wird sie in «<BarrierCrash:Barrierenzerfall>» umgewandelt."
   },
   RelicConfig_100300_Name = {
     Text = "Seelenanalyse"
@@ -99,10 +99,10 @@ local Text_RelicConfig = readonly({
     Text = "Der Tag der Verwandlung ist dein Todestag"
   },
   RelicConfig_100407_BattleDesc = {
-    Text = "Jedes Mal, wenn du Schaden verursachst, erhältst du [Arg1] vorübergehende <PowerIconKeywords:Stärke>, maximal 15-mal pro Runde auslösbar."
+    Text = "Erhalte jedes Mal, wenn Aktiver Schaden verursacht wird, vorübergehend [Arg1] <PowerIconKeywords:Stärke>, bis zu 15-mal pro Zug."
   },
   RelicConfig_100407_Desc = {
-    Text = "Jedes Mal, wenn du Schaden verursachst, erhältst du [Arg1] vorübergehende <PowerIconKeywords:Stärke>, maximal 15-mal pro Runde auslösbar."
+    Text = "Erhalte jedes Mal, wenn Aktiver Schaden verursacht wird, vorübergehend [Arg1] <PowerIconKeywords:Stärke>, bis zu 15-mal pro Zug."
   },
   RelicConfig_100407_Name = {
     Text = "<WhiteQuality:Nachgeahmter Filigraner Achat>"
@@ -135,10 +135,10 @@ local Text_RelicConfig = readonly({
     Text = "Geboren aus reinem Bösen, auch wenn es nicht sein Wille war"
   },
   RelicConfig_100410_BattleDesc = {
-    Text = "Jedes Mal, wenn du Schaden verursachst, erhältst du [Arg1] vorübergehende <PowerIconKeywords:Stärke>, maximal 15-mal pro Runde auslösbar."
+    Text = "Erhalte jedes Mal, wenn Aktiver Schaden verursacht wird, vorübergehend [Arg1] <PowerIconKeywords:Stärke>, bis zu 15-mal pro Zug."
   },
   RelicConfig_100410_Desc = {
-    Text = "Jedes Mal, wenn du Schaden verursachst, erhältst du [Arg1] temporäre <PowerIconKeywords:Stärke>, maximal 15-mal pro Runde auslösbar."
+    Text = "Erhalte jedes Mal, wenn Aktiver Schaden verursacht wird, vorübergehend [Arg1] <PowerIconKeywords:Stärke>, bis zu 15-mal pro Zug."
   },
   RelicConfig_100410_Name = {
     Text = "<OrangeQuality:Nachgeahmter Filigraner Achat+>"
@@ -291,10 +291,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:“Der Rückweg aus reinem Silber· Wahnsinn“>"
   },
   RelicConfig_121691_BattleDesc = {
-    Text = "Der Gesamtschaden der Verherrlichung aller Erwecker erhöht sich um 100%. Jedes Mal, wenn ein Erwecker die Verherrlichung einsetzt, erhält man Keyflare in Höhe von 500% des Basis-Aliemus des betreffenden Erweckten Körpers, und das Basis-Aliemus aller Erwecker wird um 20 gesenkt, maximal 5 Mal."
+    Text = "Gesamtschaden durch Verherrlichung aller Erwecker +100 %. Erhalte jedes Mal, wenn Verherrlichung ausgelöst wird, Keyflare in Höhe von 500 % des Basis-Aliemus des Erweckers und verringere den Basis-Aliemus aller Erwecker um 20, bis zu 5-mal."
   },
   RelicConfig_121691_Desc = {
-    Text = "Der Gesamtschaden der Verherrlichung aller Erwecker erhöht sich um 100%. Jedes Mal, wenn ein Erwecker die Verherrlichung einsetzt, erhält man Keyflare in Höhe von 500% des Basis-Aliemus des betreffenden Erweckten Körpers, und das Basis-Aliemus aller Erwecker wird um 20 gesenkt, maximal 5 Mal."
+    Text = "Gesamtschaden durch Verherrlichung aller Erwecker +100 %. Erhalte jedes Mal, wenn Verherrlichung ausgelöst wird, Keyflare in Höhe von 500 % des Basis-Aliemus des Erweckers und verringere den Basis-Aliemus aller Erwecker um 20, bis zu 5-mal."
   },
   RelicConfig_121691_Name = {
     Text = "<OrangeQuality:“Der Rückweg aus reinem Silber· Angst“>"
@@ -318,10 +318,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:“Der Rückweg aus reinem Silber· Scathe“>"
   },
   RelicConfig_121694_BattleDesc = {
-    Text = "Alle Erwecker erhalten in jeder Runde beim ersten Spielen einer „Befehlskarte“ 25 Punkte Aliemus und legen eine Karte <DerivativeCardKeywords_4:„Einblick“> auf die Hand. Nach dem Auslösen von „Verherrlichung“ 4 Mal wird der <Seal:Versiegelt>-Zustand aller Erwecker aufgehoben und alle Erwecker erhalten 50 Punkte Aliemus."
+    Text = "Zu Rundenbeginn erhalten alle Erwecker 25 Aliemus und ziehen einen <DerivativeCardKeywords_4:Einblick> auf ihre Hand. Nachdem „Verherrlichung“ 4-mal entfesselt wurde, wird der Status <Seal:Versiegelt> von allen Erweckern entfernt und sie erhalten 50 Aliemus."
   },
   RelicConfig_121694_Desc = {
-    Text = "Alle Erwecker erhalten bei der ersten “Befehlskarte“ pro Runde 25 Punkte Aliemus und legen eine <DerivativeCardKeywords_4:Einblick> auf die Hand. Nach dem Auslösen von “Verherrlichung“ 4 Mal wird der <Seal:Versiegelt>-Zustand aller Erwecker aufgehoben und alle Erwecker erhalten 50 Punkte Aliemus."
+    Text = "Zu Rundenbeginn erhalten alle Erwecker 25 Aliemus und ziehen einen <DerivativeCardKeywords_4:Einblick> auf ihre Hand. Nachdem „Verherrlichung“ 4-mal entfesselt wurde, wird der Status <Seal:Versiegelt> von allen Erweckern entfernt und sie erhalten 50 Aliemus."
   },
   RelicConfig_121694_Name = {
     Text = "<OrangeQuality:“Der Rückweg aus reinem Silber· Täuschung“>"
@@ -336,10 +336,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:“Der Rückweg aus reinem Silber· Klagelied“>"
   },
   RelicConfig_122625_BattleDesc = {
-    Text = "Zu Beginn des Kampfes lege [Arg1] \"<PVPDerivativeCardKeywords_25:Silvias roter Tee>\" auf die Hand."
+    Text = "Zu Beginn des Kampfes lege [Arg1] Karten „<PVPDerivativeCardKeywords_25:Silvias Rottee>\" auf die Hand."
   },
   RelicConfig_122625_Desc = {
-    Text = "Zu Beginn des Kampfes lege [Arg1] \"<PVPDerivativeCardKeywords_25:Silvias roter Tee>\" auf die Hand."
+    Text = "Zu Beginn des Kampfes lege [Arg1] Karten „<PVPDerivativeCardKeywords_25:Silvias Rottee>\" auf die Hand."
   },
   RelicConfig_122625_Name = {
     Text = "<OrangeQuality:Ceylon schwarzer Tee>"
@@ -372,10 +372,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Albtraummanifestation>"
   },
   RelicConfig_122629_BattleDesc = {
-    Text = "Im Ziehstapel gibt es doppelt so viele Erwecker-Karten. Nach dem Spielen einer Karte, wenn die Handkartenanzahl in dieser Runde zum ersten Mal kleiner als [Arg1] ist, ziehe [Arg2] Karten."
+    Text = "Die Anzahl der Erweckerkarten im Ziehstapel wird verdoppelt. Wenn die Anzahl der Karten nach dem Ausspielen einer Karte in diesem Zug zum ersten Mal unter [Arg1] fällt, ziehe [Arg2]<plural value=\"[Arg2]\" singular=\"Karte\" plural=\"Karten\">."
   },
   RelicConfig_122629_Desc = {
-    Text = "Im Ziehstapel wird es doppelt so viele Erwecker-Karten geben. Nach dem Spielen einer Karte, wenn die Anzahl der Handkarten in dieser Runde zum ersten Mal kleiner als [Arg1] ist, ziehe [Arg2] Karten."
+    Text = "Die Anzahl der Erweckerkarten im Ziehstapel wird verdoppelt. Wenn die Anzahl der Karten nach dem Ausspielen einer Karte in diesem Zug zum ersten Mal unter [Arg1] fällt, ziehe [Arg2]<plural value=\"[Arg2]\" singular=\"Karte\" plural=\"Karten\">."
   },
   RelicConfig_122629_Name = {
     Text = "<OrangeQuality:Fröhliche Schallplatte>"
@@ -390,16 +390,16 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Verlorenes Opfermesser>"
   },
   RelicConfig_122768_BattleDesc = {
-    Text = "Zu Beginn der Runde ziehe [Arg1] „Schlag“-Karten mit Arithmetica-Kosten -1. Nach der Freisetzung von Exalt erzeuge [Arg2] „Schlag“-Karten des entsprechenden Erweckers mit <DepleteIconKeywords:Erschöpfen>, <PrepareKeypvewords:Vorbereiten 1> und <RetainIconKeywords:Behalten>. \n Für jeden [Arg3] „Schlag“, der innerhalb von 1 Runde gespielt wird, erhalte [Arg4] temporäre <PowerIconKeywords:Stärke>; nach dem Spielen von [Arg5] „Schlag“-Karten ziehe [Arg6] Karten und erhalte [Arg7] Arithmetica; nach dem Spielen von [Arg8] „Schlag“-Karten erhalten alle Erwecker [Arg9] Aliemus."
+    Text = "Zu Beginn der Runde ziehe [Arg1] „Schlag\"-Karten mit Arithmetica-Kosten -1. Nach der Freigabe von Aelius generiere [Arg2] „Schlag\"-Karten des entsprechenden Erweckers mit <DepleteIconKeywords:Verbrauch>, <PrepareKeypvewords:Vorbereiten1> und <RetainIconKeywords:Behalten>. \n Für jeden ausgespielten [Arg3] „Schlag\" in einer Runde erhältst du [Arg4] Punkte vorübergehende <PowerIconKeywords:Stärke>; nach dem Ausspielen von [Arg5] „Schlag\"-Karten ziehe [Arg6] Karten und erhalte [Arg7] Punkte Arithmetica; nach dem Ausspielen von [Arg8] „Schlag\"-Karten erhalten alle Erwecker [Arg9] Punkte Aelius."
   },
   RelicConfig_122768_Desc = {
-    Text = "Zu Beginn der Runde ziehe [Arg1] „Schlag“-Karten mit Arithmetica-Kosten -1. Nach der Freisetzung von Exalt erzeuge [Arg2] „Schlag“-Karten des entsprechenden Erweckers mit <DepleteIconKeywords:Erschöpfen>, <PrepareKeypvewords:Vorbereiten 1> und <RetainIconKeywords:Behalten>. \n Für jeden [Arg3] „Schlag“, der innerhalb von 1 Runde gespielt wird, erhalte [Arg4] temporäre <PowerIconKeywords:Stärke>; nach dem Spielen von [Arg5] „Schlag“-Karten ziehe [Arg6] Karten und erhalte [Arg7] Arithmetica; nach dem Spielen von [Arg8] „Schlag“-Karten erhalten alle Erwecker [Arg9] Aliemus."
+    Text = "Zu Beginn der Runde ziehe [Arg1] „Schlag\"-Karten mit Arithmetica-Kosten -1. Nach der Freigabe von Aelius generiere [Arg2] „Schlag\"-Karten des entsprechenden Erweckers mit <DepleteIconKeywords:Verbrauch>, <PrepareKeypvewords:Vorbereiten1> und <RetainIconKeywords:Behalten>. \n Für jeden ausgespielten [Arg3] „Schlag\" in einer Runde erhältst du [Arg4] Punkte vorübergehende <PowerIconKeywords:Stärke>; nach dem Ausspielen von [Arg5] „Schlag\"-Karten ziehe [Arg6] Karten und erhalte [Arg7] Punkte Arithmetica; nach dem Ausspielen von [Arg8] „Schlag\"-Karten erhalten alle Erwecker [Arg9] Punkte Aelius."
   },
   RelicConfig_122768_Name = {
     Text = "Echo der anderen Welt"
   },
   RelicConfig_122768_StoryDesc = {
-    Text = "Echos, die im Nebel einer anderen Welt vermischen, führen zu Verzerrung, Wahnsinn und unbestreitbarer Realität."
+    Text = "Echos, die im Nebel einer anderen Welt vermischt sind, führen zu Verzerrung, Wahnsinn und unbestreitbarer Realität."
   },
   RelicConfig_123724_BattleDesc = {
     Text = "Zu Rundenbeginn erhält Mouchette [Arg1] Punkte Aliemus und erzeugt 1 vorübergehenden „Schlag \" mit Arithmetica-Kosten von 0. Jedes Mal, wenn „Dramatische Begegnung\" ausgelöst wird, erhöht sich der Effekt der grundlegenden Schadens- und Schlag-Schadenserhöhung von „Glänzender☆Wirbelsturm \" in diesem Kampf um [Arg2] %."
@@ -408,7 +408,7 @@ local Text_RelicConfig = readonly({
     Text = "Zu Rundenbeginn erhält Mouchette [Arg1] Punkte Aliemus und erzeugt 1 vorübergehenden „Schlag \" mit Arithmetica-Kosten von 0. Jedes Mal, wenn „Dramatische Begegnung\" ausgelöst wird, erhöht sich der Effekt der grundlegenden Schadens- und Schlag-Schadenserhöhung von „Glänzender☆Wirbelsturm \" in diesem Kampf um [Arg2] %."
   },
   RelicConfig_123724_Name = {
-    Text = "<OrangeQuality:Dimensionale Abbildung: Moxia>"
+    Text = "<OrangeQuality:Dimensionsbild·Mouchette>"
   },
   RelicConfig_125488_BattleDesc = {
     Text = "Alle Erwecker erhalten beim ersten Spielen einer Befehlskarte in jeder Runde [Arg1] Punkte Aliemus. Wenn in einer Runde insgesamt 4 Befehlskarten gespielt werden, die verschiedenen Erweckern zugeordnet sind, wird allen Gegnern [Arg2]% der maximalen Lebenspunkte unserer Seite als <IntoxicationIconKeywords:Gift> zugefügt."
@@ -417,22 +417,22 @@ local Text_RelicConfig = readonly({
     Text = "Alle Erwecker erhalten beim ersten Spielen einer Befehlskarte pro Runde [Arg1] Punkte Aliemus. Nachdem in einer Runde 4 Befehlskarten gespielt wurden, die verschiedenen Erweckern zugeordnet sind, wird allen Feinden [Arg2]% unserer maximalen Lebenspunkte <IntoxicationIconKeywords:Gift> zugefügt."
   },
   RelicConfig_125488_Name = {
-    Text = "Die Eitelkeit der Konkubinen"
+    Text = "Die Haltung der Tante"
   },
   RelicConfig_125489_BattleDesc = {
-    Text = "Zu Rundenbeginn erhält Xu [Arg1] Aliemus und fügt allen Feinden 1 Stapel von <WitherKeywords:Verzaubert> hinzu. Die erste Befehlskarte, die Xu in jeder Runde spielt, löst immer den „Resonanz“-Effekt aus."
+    Text = "Zu Beginn der Runde erhält Xu [Arg1] Aliemus und fügt allen Feinden 1 Schicht <WitherKeywords:Betrunkenheit> zu. Die erste Befehlskarte, die Xu in jeder Runde spielt, löst garantiert den „Resonanz\"-Effekt aus."
   },
   RelicConfig_125489_Desc = {
-    Text = "Zu Rundenbeginn erhält Xu [Arg1] Aliemus und fügt allen Feinden 1 Stapel von <WitherKeywords:Verzaubert> hinzu. Die erste Befehlskarte, die Xu in jeder Runde spielt, löst immer den „Resonanz“-Effekt aus."
+    Text = "Zu Beginn der Runde erhält Xu [Arg1] Aliemus und fügt allen Feinden 1 Schicht <WitherKeywords:Betrunkenheit> zu. Die erste Befehlskarte, die Xu in jeder Runde spielt, löst garantiert den „Resonanz\"-Effekt aus."
   },
   RelicConfig_125489_Name = {
-    Text = "<OrangeQuality:Dimensionale Abbildung: Xu>"
+    Text = "<OrangeQuality:Dimensionsbild · Xu>"
   },
   RelicConfig_126673_BattleDesc = {
-    Text = "Maximale Handgröße +3. Zeichne die ersten 3 nicht abgeleiteten Befehlskarten auf, die in jeder Runde gespielt werden, und zu Beginn der Runde 3 Runden später, reduziere ihre Arithmetica-Kosten um 1 und füge Kopien mit <DepleteIconKeywords:Ermüden> deiner Hand hinzu."
+    Text = "Maximale Handgröße +3. Zeichne die ersten 3 nicht abgeleiteten Befehlskarten auf, die in jeder Runde gespielt werden, und zu Beginn der Runde 3 Runden später, reduziere ihre Arithmetica-Kosten um 1 und füge Kopien mit <DepleteIconKeywords:Verbrauch> deiner Hand hinzu."
   },
   RelicConfig_126673_Desc = {
-    Text = "Maximale Handgröße +3. Zeichne die ersten 3 nicht abgeleiteten Befehlskarten auf, die in jeder Runde gespielt werden, und zu Beginn der Runde 3 Runden später, reduziere ihre Arithmetica-Kosten um 1 und füge Kopien mit <DepleteIconKeywords:Ermüden> deiner Hand hinzu."
+    Text = "Maximale Handgröße +3. Zeichne die ersten 3 nicht abgeleiteten Befehlskarten auf, die in jeder Runde gespielt werden, und zu Beginn der Runde 3 Runden später, reduziere ihre Arithmetica-Kosten um 1 und füge Kopien mit <DepleteIconKeywords:Verbrauch> deiner Hand hinzu."
   },
   RelicConfig_126673_Name = {
     Text = "Vorherbestimmtes Rad"
@@ -540,10 +540,10 @@ local Text_RelicConfig = readonly({
     Text = "Wachsbildner: Der Helfer des Arztes, der Gast des Bestattungsunternehmers, der Ernährer der Grabkäfer"
   },
   RelicConfig_13742_BattleDesc = {
-    Text = "Kritischer Schaden +50%. Jeder dritte ANG ist garantiert kritisch"
+    Text = "Krit. Schaden +50 %. Jeder dritte aktive Schaden oder Tentakelschaden ist garantiert ein Kritischer Treffer."
   },
   RelicConfig_13742_Desc = {
-    Text = "Kritischer Schaden +50%. Jeder dritte ANG ist garantiert kritisch"
+    Text = "Krit. Schaden +50 %. Jeder dritte aktive Schaden oder Tentakelschaden ist garantiert ein Kritischer Treffer."
   },
   RelicConfig_13742_Name = {
     Text = "<OrangeQuality:Chrono-Pendel“Meditation“>"
@@ -633,7 +633,7 @@ local Text_RelicConfig = readonly({
     Text = "Kritische Rate erhöht um 25%, der erste verursachte Schaden pro Runde wird verdoppelt"
   },
   RelicConfig_13751_Desc = {
-    Text = "Kritische Rate erhöht um 25%, der erste verursachte Schaden pro Runde wird verdoppelt"
+    Text = "Krit. Rate +25 %; verdoppelt den ersten aktiven Schaden oder Tentakelschaden, der in jedem Zug verursacht wird."
   },
   RelicConfig_13751_Name = {
     Text = "<OrangeQuality:Chrono-Pendel“Vertiefung“>"
@@ -663,10 +663,10 @@ local Text_RelicConfig = readonly({
     Text = "Ergänze den Inhalt des Artefakts"
   },
   RelicConfig_13754_BattleDesc = {
-    Text = "Der fünfte Schaden, den du verursachst, ist immer ein kritischer Treffer"
+    Text = "Jeder 5. aktive Schaden oder Tentakelschaden erzielt garantiert einen Kritischen Treffer."
   },
   RelicConfig_13754_Desc = {
-    Text = "Der fünfte Schaden, den du verursachst, ist immer ein kritischer Treffer"
+    Text = "Jeder 5. aktive Schaden oder Tentakelschaden erzielt garantiert einen Kritischen Treffer."
   },
   RelicConfig_13754_Name = {
     Text = "<WhiteQuality:Sehhilfe>"
@@ -1344,7 +1344,7 @@ local Text_RelicConfig = readonly({
     Text = "Zu Beginn des Kampfes erhält jeder Feind [Arg1] Punkte<RetaliateIconKeywords:Theke>. Jedes Mal, wenn Schaden verursacht wird, erhält der Erwecker mit dem niedrigsten Wahnsinn 6 Punkte Aelius"
   },
   RelicConfig_13816_Desc = {
-    Text = "Zu Beginn des Kampfes erhält jeder Feind [Arg1] Punkte<RetaliateIconKeywords:Theke>. Jedes Mal, wenn Schaden verursacht wird, erhält der Erwecker mit dem niedrigsten Wahnsinn 6 Punkte Aelius"
+    Text = "Zu Kampfbeginn erhalten alle Feinde [Arg1] <RetaliateIconKeywords:Gegenangriff>. Wann immer Schaden verursacht wird, erhält der Erwecker mit dem niedrigsten Aliemus 6 Aliemus."
   },
   RelicConfig_13816_Name = {
     Text = "<RedQuality:☆Heulende Glocke☆>"
@@ -1458,10 +1458,10 @@ local Text_RelicConfig = readonly({
     Text = "Umgekehrte Wurzel"
   },
   RelicConfig_13826_BattleDesc = {
-    Text = "Wenn du eine Buffkarte, Symptomkarte oder Zustandkarte spielst, erhält der Erwecker mit dem niedrigsten Aliemus 10 Aliemus."
+    Text = "Jedes Mal, wenn du eine Buff-Karte, Symptomkarte oder Statuskarte spielst, erhält der Erweckte mit dem wenigsten Aliemus 10 Aliemus."
   },
   RelicConfig_13826_Desc = {
-    Text = "Wenn du eine Buffkarte, Symptomkarte oder Zustandkarte spielst, erhält der Erwecker mit dem niedrigsten Aliemus 10 Aliemus."
+    Text = "Jedes Mal, wenn du eine Buff-Karte, Symptomkarte oder Statuskarte spielst, erhält der Erweckte mit dem wenigsten Aliemus 10 Aliemus."
   },
   RelicConfig_13826_Name = {
     Text = "<WhiteQuality:Briefmarkenalbum>"
@@ -1539,10 +1539,10 @@ local Text_RelicConfig = readonly({
     Text = "“Oh, die Taschenuhr ist stehen geblieben.“"
   },
   RelicConfig_13833_BattleDesc = {
-    Text = "Für jeden verursachten Schaden fügst du dem Ziel [Arg1] Schichten <IntoxicationIconKeywords:Gift> hinzu. Wenn die Auslösungen in diesem Kampf 25 erreichen, wird sofort <IntoxicationIconKeywords:Gift> auf alle Gegner aktiviert"
+    Text = "Fügt dem Ziel für jede Instanz von verursachtem aktivem Schaden oder Tentakelschaden [Arg1] <plural value=\"[Arg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <IntoxicationIconKeywords:Gift> zu. Wenn die Anzahl der Auslösungen in diesem Kampf 25 erreicht, wird bei allen Gegnern sofort <IntoxicationIconKeywords:Gift> ausgelöst."
   },
   RelicConfig_13833_Desc = {
-    Text = "Für jeden verursachten Schaden fügst du dem Ziel [Arg1] Schichten <IntoxicationIconKeywords:Gift> hinzu. Wenn die Auslösungen in diesem Kampf 25 erreichen, wird sofort <IntoxicationIconKeywords:Gift> auf alle Gegner aktiviert"
+    Text = "Fügt dem Ziel für jede Instanz von verursachtem aktivem Schaden oder Tentakelschaden [Arg1] <plural value=\"[Arg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <IntoxicationIconKeywords:Gift> zu. Wenn die Anzahl der Auslösungen in diesem Kampf 25 erreicht, wird bei allen Gegnern sofort <IntoxicationIconKeywords:Gift> ausgelöst."
   },
   RelicConfig_13833_Name = {
     Text = "<OrangeQuality:☆Staubige Nähmaschine☆>"
@@ -1623,10 +1623,10 @@ local Text_RelicConfig = readonly({
     Text = "“Keine Angst, das ist nur Magie.“"
   },
   RelicConfig_13840_BattleDesc = {
-    Text = "Alle 3 Runden erhalten alle Feinde 1 Schicht <WeaknessIconKeywords:Schwäche>. Schaden an <WeaknessIconKeywords:schwachen> Feinden erhöht deine temporäre <PowerIconKeywords:Kraft> um [Arg1], maximal 3 Mal pro Runde"
+    Text = "Verleiht allen Feinden alle 3 Züge 1 Stapelung <WeaknessIconKeywords:Schwäche>. Nachdem einem Feind mit <WeaknessIconKeywords:Schwäche> Schaden zugefügt wurde, erhältst du [Arg1] vorübergehende <PowerIconKeywords:STR> (maximal 3 Auslösungen pro Zug)."
   },
   RelicConfig_13840_Desc = {
-    Text = "Alle 3 Runden erhalten alle Feinde 1 Schicht <WeaknessIconKeywords:Symptom: Schwäche>. Nach Schaden an einem Feind mit <WeaknessIconKeywords:Symptom: Schwäche> erhalte [Arg1] Temporäre <PowerIconKeywords:Kraft>, maximal 3 Mal pro Runde"
+    Text = "Verleiht allen Feinden alle 3 Züge 1 Stapelung <WeaknessIconKeywords:Schwäche>. Nachdem einem Feind mit <WeaknessIconKeywords:Schwäche> Schaden zugefügt wurde, erhältst du [Arg1] vorübergehende <PowerIconKeywords:STR> (maximal 3 Auslösungen pro Zug)."
   },
   RelicConfig_13840_Name = {
     Text = "<WhiteQuality:Bösewicht>"
@@ -1671,10 +1671,10 @@ local Text_RelicConfig = readonly({
     Text = "Das letzte Werk eines wahnsinnigen Künstlers, angeblich sieht man darin sein erschrecktes Gesicht"
   },
   RelicConfig_13845_BattleDesc = {
-    Text = "Wenn die letzte 1 Arithmetica aufgebraucht wird, gewinne 2 Arithmetica. Dies kann pro Runde maximal 2 Mal ausgelöst werden"
+    Text = "Wenn die letzte 1 Arithmetica aufgebraucht ist, erhältst du 2 Arithmetica. Löst bis zu zweimal pro Zug aus."
   },
   RelicConfig_13845_Desc = {
-    Text = "Wenn die letzte 1 Arithmetica aufgebraucht wird, gewinne 2 Arithmetica. Dies kann pro Runde maximal 2 Mal ausgelöst werden"
+    Text = "Wenn die letzte 1 Arithmetica aufgebraucht ist, erhältst du 2 Arithmetica. Löst bis zu zweimal pro Zug aus."
   },
   RelicConfig_13845_Name = {
     Text = "<OrangeQuality:☆Silberne Differenzmaschine☆>"
@@ -1716,10 +1716,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Chrono-Pendel“Unrein“>"
   },
   RelicConfig_13849_BattleDesc = {
-    Text = "Pro Runde nach dem 3. Schaden [Arg1] Punkte Schild erhalten. Nach dem 6. Schaden [Arg2] Punkte <PowerIconKeywords:Kraft> erhalten"
+    Text = "Nachdem in jedem Zug zum 3. Mal Schaden verursacht wurde, erhältst du [Arg1] Schild. Nachdem in jedem Zug zum 6. Mal Schaden verursacht wurde, erhältst du [Arg2] <PowerIconKeywords:STR>."
   },
   RelicConfig_13849_Desc = {
-    Text = "Pro Runde nach dem 3. Schaden [Arg1] Punkte Schild erhalten. Nach dem 6. Schaden [Arg2] Punkte <PowerIconKeywords:Kraft> erhalten"
+    Text = "Nachdem in jedem Zug zum 3. Mal Schaden verursacht wurde, erhältst du [Arg1] Schild. Nachdem in jedem Zug zum 6. Mal Schaden verursacht wurde, erhältst du [Arg2] <PowerIconKeywords:STR>."
   },
   RelicConfig_13849_Name = {
     Text = "<WhiteQuality:Notausgang>"
@@ -1752,10 +1752,10 @@ local Text_RelicConfig = readonly({
     Text = "Genieße es, aber iss es nicht"
   },
   RelicConfig_13853_BattleDesc = {
-    Text = "Jedes Mal, wenn Schaden verursacht wird, erhalte [Arg1] Temporären <RetaliateIconKeywords:Konter>, bis zu 5 Mal pro Runde. Beim 5. Auslöser lege eine <DerivativeCardKeywords_4:„Einblick\"> in den Ziehstapel"
+    Text = "Wann immer aktiver Schaden oder Tentakelschaden verursacht wird, erhältst du [Arg1] vorübergehenden <RetaliateIconKeywords:Gegenangriff> (bis zu 5-mal pro Zug auslösbar). Wenn es zum 5. Mal ausgelöst wird, wird 1 <DerivativeCardKeywords_4:„Einblick“> in den Ziehstapel gelegt."
   },
   RelicConfig_13853_Desc = {
-    Text = "Jedes Mal, wenn Schaden verursacht wird, erhalte [Arg1] Temporären <RetaliateIconKeywords:Konter>, bis zu 5 Mal pro Runde. Beim 5. Auslöser lege eine <DerivativeCardKeywords_4:„Einblick\"> in den Ziehstapel"
+    Text = "Wann immer aktiver Schaden oder Tentakelschaden verursacht wird, erhältst du [Arg1] vorübergehenden <RetaliateIconKeywords:Gegenangriff> (bis zu 5-mal pro Zug auslösbar). Wenn es zum 5. Mal ausgelöst wird, wird 1 <DerivativeCardKeywords_4:„Einblick“> in den Ziehstapel gelegt."
   },
   RelicConfig_13853_Name = {
     Text = "<WhiteQuality:Verlorenes Opfermesser>"
@@ -1860,10 +1860,10 @@ local Text_RelicConfig = readonly({
     Text = "Lach aus vollem Herzen!"
   },
   RelicConfig_13862_BattleDesc = {
-    Text = "Nach dem Aufheben verliert man dauerhaft [Arg1] <PowerIconKeywords:Kraft>. Bei jedem verursachten Schaden werden [Arg2] Lebenspunkte wiederhergestellt, maximal 6 Mal pro Runde"
+    Text = "Nach dem Aufheben verliert man dauerhaft [Arg1] <ExhaustionIconKeywords:Kraft>. Bei jedem verursachten Schaden werden [Arg2] Lebenspunkte wiederhergestellt, maximal 6 Mal pro Runde"
   },
   RelicConfig_13862_Desc = {
-    Text = "Nach dem Aufheben verliert man dauerhaft [Arg1] <PowerIconKeywords:Kraft>. Bei jedem verursachten Schaden werden [Arg2] Lebenspunkte wiederhergestellt, maximal 6 Mal pro Runde"
+    Text = "Nach dem Aufheben verliert man dauerhaft [Arg1] <ExhaustionIconKeywords:Kraft>. Bei jedem verursachten Schaden werden [Arg2] Lebenspunkte wiederhergestellt, maximal 6 Mal pro Runde"
   },
   RelicConfig_13862_Name = {
     Text = "<RedQuality:Kuss der Neunaugen>"
@@ -1908,10 +1908,10 @@ local Text_RelicConfig = readonly({
     Text = "Die Geige des berühmten Violinisten Erik Eckstein.\nHeute kann sie nicht mehr gespielt werden"
   },
   RelicConfig_13866_BattleDesc = {
-    Text = "Alle 3 Runden erhalten alle Feinde 1 Schicht <VulnerabilityIconKeywords:Verwundbarkeit>. Schaden an <VulnerabilityIconKeywords:verwundbaren> Feinden reduziert ihre temporäre <PowerIconKeywords:Kraft> um [Arg1], maximal 3 Mal pro Runde"
+    Text = "Verleiht allen Feinden alle 3 Züge 1 Stapelung <VulnerabilityIconKeywords:Verwundbar>. Nachdem einem Feind mit <VulnerabilityIconKeywords:Verwundbar> Schaden zugefügt wurde, wird dessen vorübergehende <ExhaustionIconKeywords:STR> um [Arg1] verringert (maximal 3 Auslösungen pro Zug)."
   },
   RelicConfig_13866_Desc = {
-    Text = "Alle 3 Runden erhalten alle Feinde 1 Schicht <VulnerabilityIconKeywords:Verwundbarkeit>. Schaden an <VulnerabilityIconKeywords:verwundbaren> Feinden reduziert ihre temporäre <PowerIconKeywords:Kraft> um [Arg1], maximal 3 Mal pro Runde"
+    Text = "Verleiht allen Feinden alle 3 Züge 1 Stapelung <VulnerabilityIconKeywords:Verwundbar>. Nachdem einem Feind mit <VulnerabilityIconKeywords:Verwundbar> Schaden zugefügt wurde, wird dessen vorübergehende <ExhaustionIconKeywords:STR> um [Arg1] verringert (maximal 3 Auslösungen pro Zug)."
   },
   RelicConfig_13866_Name = {
     Text = "<WhiteQuality:Frühlingsopfer>"
@@ -2451,10 +2451,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Chrono-Pendel“Tauchen“>"
   },
   RelicConfig_13917_BattleDesc = {
-    Text = "Wenn die Absicht des Feindes ANG ist, verringert sich seine <PowerIconKeywords:Macht> vorübergehend um [Arg1] Punkte nach erlittenem Schaden, andernfalls fügt es gleichwertigen <BleedingIconKeywords:Bluten> in Höhe von 25% des Schadens hinzu und kann pro Runde maximal 6 Mal ausgelöst werden"
+    Text = "Wenn die Absicht des Feindes ANG ist, verringert sich seine <ExhaustionIconKeywords:Macht> vorübergehend um [Arg1] Punkte nach erlittenem Schaden, andernfalls fügt es gleichwertigen <BleedingIconKeywords:Bluten> in Höhe von 25% des Schadens hinzu und kann pro Runde maximal 6 Mal ausgelöst werden"
   },
   RelicConfig_13917_Desc = {
-    Text = "Wenn die Absicht des Feindes ANG ist, verringert sich seine <PowerIconKeywords:Macht> vorübergehend um [Arg1] Punkte nach erlittenem Schaden, andernfalls fügt es gleichwertigen <BleedingIconKeywords:Bluten> in Höhe von 25% des Schadens hinzu und kann pro Runde maximal 6 Mal ausgelöst werden"
+    Text = "Wenn die Absicht des Feindes ANG ist, verringert sich seine <ExhaustionIconKeywords:Macht> vorübergehend um [Arg1] Punkte nach erlittenem Schaden, andernfalls fügt es gleichwertigen <BleedingIconKeywords:Bluten> in Höhe von 25% des Schadens hinzu und kann pro Runde maximal 6 Mal ausgelöst werden"
   },
   RelicConfig_13917_Name = {
     Text = "<WhiteQuality:Alienherz>"
@@ -2463,10 +2463,10 @@ local Text_RelicConfig = readonly({
     Text = "Zwei eng verbundene „Herzen“"
   },
   RelicConfig_13918_BattleDesc = {
-    Text = "Jedes Mal, wenn du Schaden verursachst, erhältst du [Arg1] Punkte temporäre <PowerIconKeywords:Stärke>, maximal 3 Mal stapelbar. Bei voller Stapelung wird der Effekt verdoppelt."
+    Text = "Jedes Mal, wenn aktiver Schaden oder Tentakelschaden verursacht wird, erhältst du [Arg1] vorübergehende <PowerIconKeywords:STR>, bis zu 3-mal. Bei maximalen Stapelungen verdoppelt sich der Effekt."
   },
   RelicConfig_13918_Desc = {
-    Text = "Jedes Mal, wenn du Schaden verursachst, erhältst du [Arg1] Punkte temporäre <PowerIconKeywords:Stärke>, maximal 3 Mal stapelbar. Bei voller Stapelung wird der Effekt verdoppelt."
+    Text = "Jedes Mal, wenn aktiver Schaden oder Tentakelschaden verursacht wird, erhältst du [Arg1] vorübergehende <PowerIconKeywords:STR>, bis zu 3-mal. Bei maximalen Stapelungen verdoppelt sich der Effekt."
   },
   RelicConfig_13918_Name = {
     Text = "<WhiteQuality:Bandachat>"
@@ -2490,7 +2490,7 @@ local Text_RelicConfig = readonly({
     Text = "Schwächeeffekt um 5 % erhöht. Beim Anwenden von <WeaknessIconKeywords:Schwäche> vorübergehend [Arg1] <PowerIconKeywords:Kraft> stehlen"
   },
   RelicConfig_13920_Desc = {
-    Text = "Schwächeeffekt um 5% erhöht. Beim Anwenden von <WeaknessIconKeywords:Symptom: Schwäche> vorübergehend [Arg1] <PowerIconKeywords:Kraft> vom Ziel stehlen"
+    Text = "Schwächeeffekt um 5 % erhöht. Beim Anwenden von <WeaknessIconKeywords:Schwäche> vorübergehend [Arg1] <PowerIconKeywords:Kraft> stehlen"
   },
   RelicConfig_13920_Name = {
     Text = "<WhiteQuality:Verblasstes Foto>"
@@ -2523,10 +2523,10 @@ local Text_RelicConfig = readonly({
     Text = "Schmilzt allmählich"
   },
   RelicConfig_13923_BattleDesc = {
-    Text = "Für jeden verursachten Schaden erhältst du [Arg1] Schild. Zu Beginn jeder Runde erhältst du für je 3 verbleibende Schilde 1 temporäre <PowerIconKeywords:Kraft> und Tentakelschaden"
+    Text = "Erhalte für jede Instanz von verursachtem aktivem Schaden oder Tentakelschaden [Arg1] Schild. Erhalte zu Zugbeginn für jeweils 3 verbleibende Schilde 1 vorübergehende <PowerIconKeywords:STR> und Tentakelschaden."
   },
   RelicConfig_13923_Desc = {
-    Text = "Für jeden verursachten Schaden erhältst du [Arg1] Schild. Zu Beginn jeder Runde erhältst du für je 3 verbleibende Schilde 1 temporäre <PowerIconKeywords:Kraft> und Tentakelschaden"
+    Text = "Erhalte für jede Instanz von verursachtem aktivem Schaden oder Tentakelschaden [Arg1] Schild. Erhalte zu Zugbeginn für jeweils 3 verbleibende Schilde 1 vorübergehende <PowerIconKeywords:STR> und Tentakelschaden."
   },
   RelicConfig_13923_Name = {
     Text = "<OrangeQuality:Chrono-Pendel“Geheimnis“>"
@@ -2880,10 +2880,10 @@ local Text_RelicConfig = readonly({
     Text = "Süß und kostbar... oder doch nicht?"
   },
   RelicConfig_148525_BattleDesc = {
-    Text = "Zu Beginn des Zuges erhält Eidgebundener · Ogier [Arg1] Aliemus, und „Dunkler Surge“ reduziert die Anzahl der Züge nicht mehr."
+    Text = "Zu Zugbeginn erhält Ogier: Eidgebunden [Arg1] Aliemus. „Unterströmung“ verringert das Kartenziehen nicht mehr. Die maximalen Stapelungen von „Unterströmung“ und „Schuld“ werden auf 5 erhöht."
   },
   RelicConfig_148525_Desc = {
-    Text = "Zu Beginn des Zuges erhält Eidgebundener · Ogier [Arg1] Aliemus, und „Dunkler Surge“ reduziert die Anzahl der Züge nicht mehr."
+    Text = "Zu Zugbeginn erhält Ogier: Eidgebunden [Arg1] Aliemus. „Unterströmung“ verringert das Kartenziehen nicht mehr. Die maximalen Stapelungen von „Unterströmung“ und „Schuld“ werden auf 5 erhöht."
   },
   RelicConfig_148525_Name = {
     Text = "<OrangeQuality:Dimensionsbild·Negativeid·Ogier>"
@@ -2900,11 +2900,65 @@ local Text_RelicConfig = readonly({
   RelicConfig_149665_StoryDesc = {
     Text = "Es bringt nicht die Kälte.\nEs erinnert die Erde nur daran, dass der Winter nie gegangen ist."
   },
+  RelicConfig_150663_BattleDesc = {
+    Text = "Zu Beginn der Erkundung: Schöpfungslimit+1, und die aktuelle Umgebung wird als „Eisfelder“ behandelt."
+  },
+  RelicConfig_150663_Desc = {
+    Text = "Zu Beginn der Erkundung: Schöpfungslimit+1, und die aktuelle Umgebung wird als „Eisfelder“ behandelt."
+  },
+  RelicConfig_150663_Name = {
+    Text = "<OrangeQuality:Kristallkugel>"
+  },
+  RelicConfig_150663_StoryDesc = {
+    Text = "Es bringt nicht die Kälte.\nEs erinnert die Erde nur daran, dass der Winter nie gegangen ist."
+  },
+  RelicConfig_151981_BattleDesc = {
+    Text = "Maximale Handgröße +1. Zu Kampfbeginn füge deiner Hand 1 <DerivativeCardKeywords_164:„Kessel“> hinzu. Zu Beginn deines Zuges kannst du, falls du einen <DerivativeCardKeywords_164:„Kessel“> auf der Hand hast, 1 Karte aus deiner Hand erschöpfen und in den <DerivativeCardKeywords_164:„Kessel“> legen. Sobald die Braubedingungen erfüllt sind, verwandelt sich der <DerivativeCardKeywords_164:„Kessel“> in einen <DerivativeCardKeywords_165:„Trank“>."
+  },
+  RelicConfig_151981_Desc = {
+    Text = "Maximale Handgröße +1. Zu Kampfbeginn füge deiner Hand 1 <DerivativeCardKeywords_164:„Kessel“> hinzu. Zu Beginn deines Zuges kannst du, falls du einen <DerivativeCardKeywords_164:„Kessel“> auf der Hand hast, 1 Karte aus deiner Hand erschöpfen und in den <DerivativeCardKeywords_164:„Kessel“> legen. Sobald die Braubedingungen erfüllt sind, verwandelt sich der <DerivativeCardKeywords_164:„Kessel“> in einen <DerivativeCardKeywords_165:„Trank“>."
+  },
+  RelicConfig_151981_Name = {
+    Text = "Polizeimarke"
+  },
+  RelicConfig_151981_StoryDesc = {
+    Text = "Es wird wohl noch viele Jahrhunderte dauern, bis jemand herausfindet, warum eine Geschichte, die in einem mitternächtlichen Wald unter einem Blutmond spielt – mit Hexen und Sehern –, überhaupt noch einen Sheriff wählen muss."
+  },
+  RelicConfig_152074_BattleDesc = {
+    Text = "Zu Beginn des Zugs und nach dem Auslösen von Verherrlichung: Erhalte 1 Stapelung „<Genesis_Ogier_Tips_1:Sprint>“. Wandle nach jeweils 2 ausgelösten Possen „<Genesis_Ogier_Tips_1:Sprint>“ in „<Genesis_Ogier_Tips_2:Ungestümer Vorstoß>“ um. Wenn „<Genesis_Ogier_Tips_2:Ungestümer Vorstoß>“ zum ersten Mal 16 Stapelungen erreicht, entferne „<Genesis_Ogier_Tips_2:Ungestümer Vorstoß>“ und erhalte „<Genesis_Ogier_Tips_3:Ruhmreicher Ansturm>“."
+  },
+  RelicConfig_152074_Desc = {
+    Text = "Zu Beginn des Zugs und nach dem Auslösen von Verherrlichung: Erhalte 1 Stapelung „<Genesis_Ogier_Tips_1:Sprint>“. Wandle nach jeweils 2 ausgelösten Possen „<Genesis_Ogier_Tips_1:Sprint>“ in „<Genesis_Ogier_Tips_2:Ungestümer Vorstoß>“ um. Wenn „<Genesis_Ogier_Tips_2:Ungestümer Vorstoß>“ zum ersten Mal 16 Stapelungen erreicht, entferne „<Genesis_Ogier_Tips_2:Ungestümer Vorstoß>“ und erhalte „<Genesis_Ogier_Tips_3:Ruhmreicher Ansturm>“."
+  },
+  RelicConfig_152074_Name = {
+    Text = "Zeremonieller Sporn"
+  },
+  RelicConfig_152074_StoryDesc = {
+    Text = "Ein Symbol des Rittertums, vergoldet und vom König verliehen. Doch als einfacher Knappe erhielt er lediglich ein Paar silberne Sporen. Was das vergoldete Versprechen angeht ... diese Hoffnung wurde schon vor langer Zeit zerschlagen."
+  },
+  RelicConfig_152481_BattleDesc = {
+    Text = "Zu Beginn des Zuges erhält Vivian [Arg1] Aliemus. Das <LianyaoKeywords:Brauen>-Limit wird von 3 auf 5 erhöht. Zu Kampfbeginn einmal <LianyaoKeywords:brauen> und den Countdown des <DerivativeCardKeywords_166:Kessels> um 3 reduzieren."
+  },
+  RelicConfig_152481_Desc = {
+    Text = "Zu Beginn des Zuges erhält Vivian [Arg1] Aliemus. Das <LianyaoKeywords:Brauen>-Limit wird von 3 auf 5 erhöht. Zu Kampfbeginn einmal <LianyaoKeywords:brauen> und den Countdown des <DerivativeCardKeywords_166:Kessels> um 3 reduzieren."
+  },
+  RelicConfig_152481_Name = {
+    Text = "<OrangeQuality:Dimensionsbild: Vivian>"
+  },
+  RelicConfig_153931_BattleDesc = {
+    Text = "Zu Rundenbeginn erhält Murphy [Arg1] Wahnsinn. Murphys „Schlag“ und „VERT“ können [Arg2]% des „Opfers“ in temporären Tentakelschaden umwandeln, jedoch maximal einmal pro Runde wirksam."
+  },
+  RelicConfig_153931_Desc = {
+    Text = "Zu Rundenbeginn erhält Murphy [Arg1] Wahnsinn. Murphys „Schlag“ und „VERT“ können [Arg2]% des „Opfers“ in temporären Tentakelschaden umwandeln, jedoch maximal einmal pro Runde wirksam."
+  },
+  RelicConfig_153931_Name = {
+    Text = "<OrangeQuality:Dimensionales Echo · Murphy>"
+  },
   RelicConfig_20164_BattleDesc = {
-    Text = "Für jeden verursachten Schaden erhältst du [Arg1] Punkte temporäre <PowerIconKeywords:Macht>, maximal 5 Schichten. Bei maximalen Schichten erhältst du [Arg1] Punkte <PowerIconKeywords:Macht>"
+    Text = "Erhalte für jede Instanz von verursachtem aktivem Schaden oder Tentakelschaden [Arg1] vorübergehende <PowerIconKeywords:STR>, bis zu 5 Stapelungen. Wenn das Stapellimit erreicht ist, erhalte [Arg1] <PowerIconKeywords:STR>."
   },
   RelicConfig_20164_Desc = {
-    Text = "Für jeden verursachten Schaden erhältst du [Arg1] Punkte temporäre <PowerIconKeywords:Macht>, maximal 5 Schichten. Bei maximalen Schichten erhältst du [Arg1] Punkte <PowerIconKeywords:Macht>"
+    Text = "Erhalte für jede Instanz von verursachtem aktivem Schaden oder Tentakelschaden [Arg1] vorübergehende <PowerIconKeywords:STR>, bis zu 5 Stapelungen. Wenn das Stapellimit erreicht ist, erhalte [Arg1] <PowerIconKeywords:STR>."
   },
   RelicConfig_20164_Name = {
     Text = "<OrangeQuality:Chrono-Pendel“Wachlos“>"
@@ -3042,7 +3096,7 @@ local Text_RelicConfig = readonly({
     Text = "Nach dem Aufheben verdoppelt sich der Widerstand gegen den Tod. Nach erlittenem Schaden wird dem Ziel zusätzlich 50% des Schadens als <BleedingIconKeywords:Bluten> auferlegt. Jedes Mal, wenn der Widerstand gegen den Tod ausgelöst wird, wird bei allen Gegnern sofort 1 Mal Bluten ausgelöst"
   },
   RelicConfig_20177_Desc = {
-    Text = "Nach dem Aufheben verdoppelt sich der Widerstand gegen den Tod. Nach erlittenem Schaden wird dem Ziel zusätzlich 50% des Schadens als <BleedingIconKeywords:Bluten> auferlegt. Jedes Mal, wenn der Widerstand gegen den Tod ausgelöst wird, wird bei allen Gegnern sofort 1 Mal Bluten ausgelöst"
+    Text = "Das Aufheben dieses Gegenstands nach dem Tod verdoppelt den Todwiderstand. Fügt nach dem Verursachen von aktivem Schaden oder Tentakelschaden <BleedingIconKeywords:Bluten> in Höhe von 50 % des verursachten Schadens zu. Jedes Mal, wenn Todwiderstand ausgelöst wird, lösen alle Gegner sofort 1 Instanz von Bluten aus."
   },
   RelicConfig_20177_Name = {
     Text = "<OrangeQuality:Chrono-Pendel“Auferstehung“>"
@@ -3081,10 +3135,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Chrono-Pendel“Rückschlag“>"
   },
   RelicConfig_23689_BattleDesc = {
-    Text = "Nach dem Aufnehmen erhalten alle Erwecker 30 Punkte Wahnsinn. Bei jeder Auslösung der Verherrlichung erhöht sich die Zählung um 1 Punkt. Nach dem Freisetzen des Schlüsselbefehls erhältst du [Arg1] Punkte temporäre Vorsicht, [Arg2] Punkte temporäre <PowerIconKeywords:Stärke> und alle Erwecker erhalten 6 Punkte Wahnsinn. Alle Zählungen werden verbraucht, und jeder Punkt Zählung hat 1 zusätzliche Wirkung."
+    Text = "Das Aufheben gewährt allen Erweckern 30 Aliemus. Jedes Auslösen von Verherrlichung erhöht den Zähler um 1 Punkt. Erhalte nach dem Auslösen der Posse [Arg1] Temporäre Vorsicht, [Arg2] vorübergehende <PowerIconKeywords:STÄ>, und alle Erwecker erhalten 6 Aliemus, wobei der gesamte Zähler verbraucht wird und jeder Zählerpunkt 1 zusätzliches Mal wirkt."
   },
   RelicConfig_23689_Desc = {
-    Text = "Nach dem Aufnehmen erhalten alle Erwecker 30 Punkte Wahnsinn. Bei jeder Freisetzung der Verherrlichung erhöht sich die Zählung um 1 Punkt. Nach dem Freigeben des Schlüsselbefehls erhältst du [Arg1] Punkte temporäre Wachsamkeit, [Arg2] Punkte temporäre <PowerIconKeywords:Stärke> und alle Erwecker erhalten 6 Punkte Wahnsinn. Alle Zählungen werden verbraucht, wobei jede Zählung 1 zusätzliche Wirkung hat."
+    Text = "Das Aufheben gewährt allen Erweckern 30 Aliemus. Jedes Auslösen von Verherrlichung erhöht den Zähler um 1 Punkt. Erhalte nach dem Auslösen der Posse [Arg1] Temporäre Vorsicht, [Arg2] vorübergehende <PowerIconKeywords:STÄ>, und alle Erwecker erhalten 6 Aliemus, wobei der gesamte Zähler verbraucht wird und jeder Zählerpunkt 1 zusätzliches Mal wirkt."
   },
   RelicConfig_23689_Name = {
     Text = "<OrangeQuality:Chrono-Pendel“Aufladung“>"
@@ -3099,19 +3153,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Chrono-Pendel“Riss“>"
   },
   RelicConfig_23691_BattleDesc = {
-    Text = "Für je 5 verursachte Schäden erhältst du [Arg1] Leben. Für jeden verlorenen Lebenspunkt +[Arg2] Tentakelschaden, bei Verlust von mehr als [Arg3] Punkten, aktiviere alle Tentakel 1 Mal"
+    Text = "For every 5 instances of Active or Tentacle DMG dealt, restore [Arg1] HP. For each instance of HP loss, Tentacle DMG +[Arg2]. If more than 10% Max HP is lost, command all Tentacles to attack once."
   },
   RelicConfig_23691_Desc = {
-    Text = "Für jeden 5. verursachten Schaden regenerierst du [Arg1] Lebenspunkte. Für jeden Verlust von Lebenspunkten erhöht sich der Tentakelschaden um +[Arg2], und wenn du mehr als 10% deiner maximalen Gesundheit verlierst, aktivierst du alle Tentakel einmal"
+    Text = "For every 5 instances of Active or Tentacle DMG dealt, restore [Arg1] HP. For each instance of HP loss, Tentacle DMG +[Arg2]. If more than 10% Max HP is lost, command all Tentacles to attack once."
   },
   RelicConfig_23691_Name = {
     Text = "<OrangeQuality:Chrono-Pendel“Flut“>"
   },
   RelicConfig_35135_BattleDesc = {
-    Text = "Für jeden verursachten Schaden erhältst du [Arg1] Punkte temporäre <PowerIconKeywords:Stärke> und [Arg2] Punkte temporären Tentakelschaden, maximal 12 Mal pro Runde auslösbar. Wenn in einer Runde 4 Mal Schaden verursacht wurde, füge allen Feinden 1 Schicht Verwundbar hinzu und erhalte [Arg3] Punkte Schild. Wenn 8 Mal Schaden verursacht wurde, füge allen Feinden 1 Schicht Schwäche hinzu und regeneriere [Arg3] Punkte LP."
+    Text = "Erhalte für jede Instanz von verursachtem aktivem Schaden oder Tentakelschaden [Arg1] vorübergehende <PowerIconKeywords:STÄ> und [Arg2] Temporären Tentakelschaden, bis zu 12 Auslösungen pro Zug. Werden in einem einzelnen Zug 4 Instanzen von Schaden verursacht, belege alle Gegner mit 1 Stapelung Verwundbar und erhalte [Arg3] Schild. Werden im selben Zug 8 Instanzen von Schaden verursacht, belege alle Gegner mit 1 Stapelung Symptom: Schwäche und stelle [Arg3] LP wieder her."
   },
   RelicConfig_35135_Desc = {
-    Text = "Für jeden verursachten Schaden erhältst du [Arg1] Punkte temporäre <PowerIconKeywords:Stärke> und [Arg2] Punkte temporären Tentakelschaden, maximal 12 Mal pro Runde auslösbar. Wenn in einer Runde 4 Mal Schaden verursacht wurde, füge allen Feinden 1 Schicht Verwundbarkeit hinzu und erhalte [Arg3] Punkte Schild. Wenn 8 Mal Schaden verursacht wurde, füge allen Feinden 1 Schicht Schwäche hinzu und regeneriere [Arg3] Punkte LP."
+    Text = "Erhalte für jede Instanz von verursachtem aktivem Schaden oder Tentakelschaden [Arg1] vorübergehende <PowerIconKeywords:STÄ> und [Arg2] Temporären Tentakelschaden, bis zu 12 Auslösungen pro Zug. Werden in einem einzelnen Zug 4 Instanzen von Schaden verursacht, belege alle Gegner mit 1 Stapelung Verwundbar und erhalte [Arg3] Schild. Werden im selben Zug 8 Instanzen von Schaden verursacht, belege alle Gegner mit 1 Stapelung Symptom: Schwäche und stelle [Arg3] LP wieder her."
   },
   RelicConfig_35135_Name = {
     Text = "<OrangeQuality:Chrono-Pendel“Verliebt“>"
@@ -3144,10 +3198,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Chrono-Pendel“Ausbreitung“>"
   },
   RelicConfig_35139_BattleDesc = {
-    Text = "Beim Aufnehmen erhöht sich der Schadensbonus der Gruppe um 30 %. Jeder vierte verursachte Schaden ist garantiert ein kritischer Treffer, und der kritische Schaden erhöht sich um 50 %, falls dieser Schaden einen Kill verursacht hat, erhalte 5 Punkte schwarze Siegel"
+    Text = "Erhöht beim Aufheben die Schadenamplifikation des Teams um 30 %. Jede 4. Instanz von verursachtem aktivem Schaden oder Tentakelschaden ist ein Kritischer Treffer und Krit. Schaden +50 %. Führt der Treffer zu einem Killschlag, erhalte 5 Schwarze Male."
   },
   RelicConfig_35139_Desc = {
-    Text = "Beim Aufnehmen erhöht sich der Schadensbonus der Gruppe um 30 %. Jeder vierte verursachte Schaden ist garantiert ein kritischer Treffer, und der kritische Schaden erhöht sich um 50 %, falls dieser Schaden einen Kill verursacht hat, erhalte 5 Punkte schwarze Siegel"
+    Text = "Erhöht beim Aufheben die Schadenamplifikation des Teams um 30 %. Jede 4. Instanz von verursachtem aktivem Schaden oder Tentakelschaden ist ein Kritischer Treffer und Krit. Schaden +50 %. Führt der Treffer zu einem Killschlag, erhalte 5 Schwarze Male."
   },
   RelicConfig_35139_Name = {
     Text = "<OrangeQuality:Chrono-Pendel“Ende“>"
@@ -3171,10 +3225,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Chrono-Pendel“Schlaflos“>"
   },
   RelicConfig_39302_BattleDesc = {
-    Text = "Für jeden 4. verursachten Schaden wird 1 Karte <DerivativeCardKeywords_4:„Inspiration“> in den Ziehstapel gemischt, maximal 3 Mal pro Runde. Nach Auslösung von Exaltieren spielst du alle Karten <DerivativeCardKeywords_4:„Inspiration“> aus deinem Deck aus und verbrauchst sie"
+    Text = "Mischt alle 4 Treffer 1 <DerivativeCardKeywords_4:„Einblick“> in den Ziehstapel, bis zu 3-mal pro Zug. Spiele und erschöpfe nach einer Verherrlichung alle <DerivativeCardKeywords_4:„Einblick“> im Ziehstapel."
   },
   RelicConfig_39302_Desc = {
-    Text = "Für jeden 4. verursachten Schaden wird 1 Karte <DerivativeCardKeywords_4:„Inspiration“> in den Ziehstapel gemischt, maximal 3 Mal pro Runde. Nach Auslösung von Exaltieren spielst du alle Karten <DerivativeCardKeywords_4:„Inspiration“> aus deinem Deck aus und verbrauchst sie"
+    Text = "Mischt alle 4 Treffer 1 <DerivativeCardKeywords_4:„Einblick“> in den Ziehstapel, bis zu 3-mal pro Zug. Spiele und erschöpfe nach einer Verherrlichung alle <DerivativeCardKeywords_4:„Einblick“> im Ziehstapel."
   },
   RelicConfig_39302_Name = {
     Text = "<OrangeQuality:Chrono-Pendel“Traumverlust“>"
@@ -3285,10 +3339,10 @@ local Text_RelicConfig = readonly({
     Text = "Der Gierige sieht andere als Objekte und genießt ihr Leid"
   },
   RelicConfig_44608_BattleDesc = {
-    Text = "Nach dem Aufheben verliert man dauerhaft [Arg1] <PowerIconKeywords:Kraft>. Bei jedem verursachten Schaden werden [Arg2] Lebenspunkte wiederhergestellt, maximal 6 Mal pro Runde"
+    Text = "Nach dem Aufheben verliert man dauerhaft [Arg1] <ExhaustionIconKeywords:Kraft>. Bei jedem verursachten Schaden werden [Arg2] Lebenspunkte wiederhergestellt, maximal 6 Mal pro Runde"
   },
   RelicConfig_44608_Desc = {
-    Text = "Nach dem Aufheben verliert man dauerhaft [Arg1] <PowerIconKeywords:Kraft>. Bei jedem verursachten Schaden werden [Arg2] Lebenspunkte wiederhergestellt, maximal 6 Mal pro Runde"
+    Text = "Nach dem Aufheben verliert man dauerhaft [Arg1] <ExhaustionIconKeywords:Kraft>. Bei jedem verursachten Schaden werden [Arg2] Lebenspunkte wiederhergestellt, maximal 6 Mal pro Runde"
   },
   RelicConfig_44608_Name = {
     Text = "<RedQuality:Sünde·Kuss der Neunaugen>"
@@ -3405,10 +3459,10 @@ local Text_RelicConfig = readonly({
     Text = "Alle Wünsche wurden aufgegeben"
   },
   RelicConfig_44664_BattleDesc = {
-    Text = "Nach dem Aufheben erhält man dauerhaft [Arg1] <PowerIconKeywords:Kraft>. Bei jedem verursachten Schaden werden [Arg2] Lebenspunkte wiederhergestellt, maximal 6 Mal pro Runde"
+    Text = "Erhalte nach dem Aufheben dauerhaft [Arg1] <PowerIconKeywords:STÄ>. Wann immer aktiver Schaden oder Tentakelschaden verursacht wird, heile [Arg2] LP, mit maximal 6 Auslösungen pro Zug."
   },
   RelicConfig_44664_Desc = {
-    Text = "Nach dem Aufheben erhält man dauerhaft [Arg1] <PowerIconKeywords:Kraft>. Bei jedem verursachten Schaden werden [Arg2] Lebenspunkte wiederhergestellt, maximal 6 Mal pro Runde"
+    Text = "Erhalte nach dem Aufheben dauerhaft [Arg1] <PowerIconKeywords:STÄ>. Wann immer aktiver Schaden oder Tentakelschaden verursacht wird, heile [Arg2] LP, mit maximal 6 Auslösungen pro Zug."
   },
   RelicConfig_44664_Name = {
     Text = "<OrangeQuality:Gesegnet: Kuss der Neunaugen>"
@@ -3468,10 +3522,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Chrono-Pendel“Gleichgewicht“>"
   },
   RelicConfig_50489_BattleDesc = {
-    Text = "Kritische Rate und kritischer Schaden erhöhen sich um 100%. Für jeden verursachten Schaden sinken die kritischen Treffer und der kritische Schaden aller Erwecker um 10%, maximal 50%. Für jeden verursachten Schaden wird das verursachte Gift und der Gegenangriff in dieser Runde um 10% erhöht, maximal 50%."
+    Text = "Krit. Rate und Krit. Schaden +100 %. Für jede in diesem Zug verursachte Instanz von aktivem Schaden oder Tentakelschaden: Krit. Rate und Krit. Schaden aller Erwecker -10 % und verursachter Gift- und Gegenangriffsschaden +10 %, bis zu 5 Stapelungen."
   },
   RelicConfig_50489_Desc = {
-    Text = "Kritische Rate und kritischer Schaden erhöhen sich um 100%. Für jede verursachte Schaden/ Tentakelschaden in dieser Runde: Alle Erwecker haben einen kritischen Treffs- und kritischen Schaden von 10% weniger, maximal 50%. Verursachtes Gift und Gegenangriff werden um 10% erhöht, maximal 50%"
+    Text = "Krit. Rate und Krit. Schaden +100 %. Für jede in diesem Zug verursachte Instanz von aktivem Schaden oder Tentakelschaden: Krit. Rate und Krit. Schaden aller Erwecker -10 % und verursachter Gift- und Gegenangriffsschaden +10 %, bis zu 5 Stapelungen."
   },
   RelicConfig_50489_Name = {
     Text = "<OrangeQuality:Chrono-Pendel“Verschiebung“>"
@@ -3486,7 +3540,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Chrono-Pendel“Ableitung“>"
   },
   RelicConfig_51687_BattleDesc = {
-    Text = "Nicht “Schlag“ oder “VERT“, wenn die Befehlskarte gespielt wird und diese Karte keine abgeleitete Karte ist, erhält der entsprechende Erwecker 15 Punkte Aliemus, maximal 5 Mal pro Runde. Beim ersten Auslösen in jeder Runde wird die gespielte Karte auch zurück zur Hand genommen."
+    Text = "Wenn eine Befehlskarte gespielt wird, die nicht „Schlag\" oder „VERT\" ist, und diese Karte keine abgeleitete Karte ist, erhält der entsprechende Erwecker 15 Punkte Aliemus, maximal 5 Mal pro Runde. Beim ersten Auslösen in jeder Runde wird die gespielte Karte auch zurück zur Hand genommen."
   },
   RelicConfig_51687_Desc = {
     Text = "Wenn eine Befehlskarte gespielt wird, die nicht „Schlag\" oder „VERT\" ist, und diese Karte keine abgeleitete Karte ist, erhält der entsprechende Erwecker 15 Punkte Aliemus, maximal 5 Mal pro Runde. Beim ersten Auslösen in jeder Runde wird die gespielte Karte auch zurück zur Hand genommen."
@@ -3893,7 +3947,7 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "Zu Beginn [Arg1] Expeditionsteilnehmer. Zu Beginn des Kampfes werden 5 Karten <DerivativeCardKeywords_73:Verdacht> in das Deck gemischt"
   },
   RelicConfig_65376_Desc = {
-    Text = "Zu Beginn [Arg1] Forschungsteam-Mitglieder. Zu Beginn des Kampfes werden 5 <DerivativeCardKeywords_73:Verdacht> in das Deck gemischt."
+    Text = "Zu Beginn [Arg1] Expeditionsteilnehmer. Zu Beginn des Kampfes werden 5 Karten <DerivativeCardKeywords_73:Verdacht> in das Deck gemischt"
   },
   RelicConfig_65376_Name = {
     Text = "<OrangeQuality:Expeditionsteam>"
@@ -4295,10 +4349,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "<OrangeQuality:Macht des Gotteskönigs>"
   },
   RelicConfig_70084_BattleDesc = {
-    Text = "Zu Beginn des Kampfes werden alle <ExaltIconKeywords:Gnosis> der Erwecker in den Ziehstapel gemischt."
+    Text = "Zu Beginn des Kampfes werden alle Gnosis der Erwecker in den Ziehstapel gemischt."
   },
   RelicConfig_70084_Desc = {
-    Text = "Zu Beginn des Kampfes werden alle <ExaltIconKeywords:Gnosis> der Erwecker in den Ziehstapel gemischt."
+    Text = "Zu Beginn des Kampfes werden alle Gnosis der Erwecker in den Ziehstapel gemischt."
   },
   RelicConfig_70084_Name = {
     Text = "<OrangeQuality:Wecken>"
@@ -4364,10 +4418,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "Eine selbstgemachte Wundsalbe, bitte nicht ohne ärztlichen Rat verwenden"
   },
   RelicConfig_70705_BattleDesc = {
-    Text = "“Schlag“ fügt Gift hinzu, das [Arg1]% des Schadens entspricht, maximal [Arg2] Punkte pro Runde."
+    Text = "“Schlag“ fügt <IntoxicationIconKeywords:Gift> hinzu, das [Arg1]% des Schadens entspricht, maximal [Arg2] Punkte pro Runde."
   },
   RelicConfig_70705_Desc = {
-    Text = "“Schlag“ fügt Gift hinzu, das [Arg1]% des Schadens entspricht, maximal [Arg2] Punkte pro Runde."
+    Text = "“Schlag“ fügt <IntoxicationIconKeywords:Gift> hinzu, das [Arg1]% des Schadens entspricht, maximal [Arg2] Punkte pro Runde."
   },
   RelicConfig_70705_Name = {
     Text = "<OrangeQuality:Fremde Zunge+>"
@@ -4616,10 +4670,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "Es ist süß und vollmundig, mit einem Hauch von Rosenduft"
   },
   RelicConfig_70728_BattleDesc = {
-    Text = "Verwende die Stille-See-Haltung, um allen Feinden [Arg1] temporäre <PowerIconKeywords:Kraft> abzunehmen, 3 Runden Abkühlung."
+    Text = "Verwende die Stille-See-Haltung, um allen Feinden [Arg1] temporäre <ExhaustionIconKeywords:Kraft> abzunehmen, 3 Runden Abkühlung."
   },
   RelicConfig_70728_Desc = {
-    Text = "Verwende die Stille-See-Haltung, um allen Feinden [Arg1] temporäre <PowerIconKeywords:Kraft> abzunehmen, 3 Runden Abkühlung."
+    Text = "Verwende die Stille-See-Haltung, um allen Feinden [Arg1] temporäre <ExhaustionIconKeywords:Kraft> abzunehmen, 3 Runden Abkühlung."
   },
   RelicConfig_70728_Name = {
     Text = "<OrangeQuality:Unbekanntes Glied+>"
@@ -4640,10 +4694,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "Rotes Blut sickert durch"
   },
   RelicConfig_70731_BattleDesc = {
-    Text = "Wenn von einem Gegner angegriffen, füge ihm [Arg1] Festgesetzten Schaden zu. Dieser SCH profitiert von einem [Arg2]% <RetaliateIconKeywords:Gegenangriff>-Bonus. Jeder Gegner kann diesen Effekt bis zu 1 Mal pro Zug auslösen."
+    Text = "Wenn von einem Gegner angegriffen, füge ihm [Arg1] <FixedDamage:Festgesetzten Schaden> zu. Dieser SCH profitiert von einem [Arg2]% <RetaliateIconKeywords:Gegenangriff>-Bonus. Jeder Gegner kann diesen Effekt bis zu 1 Mal pro Zug auslösen."
   },
   RelicConfig_70731_Desc = {
-    Text = "Wenn von einem Gegner angegriffen, füge Festgesetzten Schaden in Höhe von [Arg3]% der Max LP des Teams zu. Dieser SCH profitiert von einem [Arg2]% <RetaliateIconKeywords:Gegenangriff>-Bonus. Jeder Gegner kann diesen Effekt bis zu 1 Mal pro Zug auslösen."
+    Text = "Wenn von einem Gegner angegriffen, füge <FixedDamage:Festgesetzten Schaden> in Höhe von [Arg3]% der Max LP des Teams zu. Dieser SCH profitiert von einem [Arg2]% <RetaliateIconKeywords:Gegenangriff>-Bonus. Jeder Gegner kann diesen Effekt bis zu 1 Mal pro Zug auslösen."
   },
   RelicConfig_70731_Name = {
     Text = "<OrangeQuality:Vergessenes Ritualmesser+>"
@@ -4700,10 +4754,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "Ende des Schicksals"
   },
   RelicConfig_70736_BattleDesc = {
-    Text = "Verwende die Stille-See-Haltung, um allen Feinden [Arg1] temporäre <PowerIconKeywords:Kraft> abzunehmen, 3 Runden Abkühlung."
+    Text = "Verwende die Stille-See-Haltung, um allen Feinden [Arg1] temporäre <ExhaustionIconKeywords:Kraft> abzunehmen, 3 Runden Abkühlung."
   },
   RelicConfig_70736_Desc = {
-    Text = "Verwende die Stille-See-Haltung, um allen Feinden [Arg1] temporäre <PowerIconKeywords:Kraft> abzunehmen, 3 Runden Abkühlung."
+    Text = "Verwende die Stille-See-Haltung, um allen Feinden [Arg1] temporäre <ExhaustionIconKeywords:Kraft> abzunehmen, 3 Runden Abkühlung."
   },
   RelicConfig_70736_Name = {
     Text = "<WhiteQuality:Unbekanntes Glied>"
@@ -4928,10 +4982,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "Eins, zwei, drei, vier, fünf"
   },
   RelicConfig_70755_BattleDesc = {
-    Text = "Jedes Mal, wenn du Schaden verursachst, erhältst du [Arg1] temporäre <PowerIconKeywords:Stärke>, maximal 15 Mal pro Runde auslösbar."
+    Text = "Erhalte [Arg1] vorübergehende <PowerIconKeywords:STÄ>, wann immer aktiver Schaden verursacht wird, bis zu 15-mal pro Zug."
   },
   RelicConfig_70755_Desc = {
-    Text = "Jedes Mal, wenn du Schaden verursachst, erhältst du [Arg1] temporäre <PowerIconKeywords:Stärke>, maximal 15 Mal pro Runde auslösbar."
+    Text = "Erhalte [Arg1] vorübergehende <PowerIconKeywords:STÄ>, wann immer aktiver Schaden verursacht wird, bis zu 15-mal pro Zug."
   },
   RelicConfig_70755_Name = {
     Text = "<OrangeQuality:Bandachat+>"
@@ -5036,10 +5090,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "Eine dicke und solide Sperre, ohne Schlüssel schwer zu öffnen.\nNatürlich ist das für einen Meisterdieb kein Problem"
   },
   RelicConfig_70764_BattleDesc = {
-    Text = "Wenn von einem Gegner angegriffen, füge ihm [Arg1] Festgesetzten Schaden zu. Dieser SCH profitiert von einem [Arg2]% <RetaliateIconKeywords:Gegenangriff>-Bonus. Jeder Gegner kann diesen Effekt bis zu 1 Mal pro Zug auslösen."
+    Text = "Wenn von einem Gegner angegriffen, füge ihm [Arg1] <FixedDamage:Festgesetzten Schaden> zu. Dieser SCH profitiert von einem [Arg2]% <RetaliateIconKeywords:Gegenangriff>-Bonus. Jeder Gegner kann diesen Effekt bis zu 1 Mal pro Zug auslösen."
   },
   RelicConfig_70764_Desc = {
-    Text = "Wenn von einem Gegner angegriffen, füge Festgesetzten Schaden in Höhe von [Arg3]% der Max LP des Teams zu. Dieser SCH profitiert von einem [Arg2]% <RetaliateIconKeywords:Gegenangriff>-Bonus. Jeder Gegner kann diesen Effekt bis zu 1 Mal pro Zug auslösen."
+    Text = "Wenn von einem Gegner angegriffen, füge <FixedDamage:Festgesetzten Schaden> in Höhe von [Arg3]% der Max LP des Teams zu. Dieser SCH profitiert von einem [Arg2]% <RetaliateIconKeywords:Gegenangriff>-Bonus. Jeder Gegner kann diesen Effekt bis zu 1 Mal pro Zug auslösen."
   },
   RelicConfig_70764_Name = {
     Text = "<WhiteQuality:Verlorenes Opfermesser>"
@@ -5048,10 +5102,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "Ein gekrümmtes Opfermesser, häufig in Ritualen verwendet"
   },
   RelicConfig_70765_BattleDesc = {
-    Text = "Jedes Mal, wenn du Schaden verursachst, erhältst du [Arg1] temporäre <PowerIconKeywords:Stärke>, maximal 15 Mal pro Runde auslösbar."
+    Text = "Erhalte [Arg1] vorübergehende <PowerIconKeywords:STÄ>, wann immer aktiver Schaden verursacht wird, bis zu 15-mal pro Zug."
   },
   RelicConfig_70765_Desc = {
-    Text = "Jedes Mal, wenn du Schaden verursachst, erhältst du [Arg1] temporäre <PowerIconKeywords:Stärke>, maximal 15 Mal pro Runde auslösbar."
+    Text = "Erhalte [Arg1] vorübergehende <PowerIconKeywords:STÄ>, wann immer aktiver Schaden verursacht wird, bis zu 15-mal pro Zug."
   },
   RelicConfig_70765_Name = {
     Text = "<WhiteQuality:Bandachat>"
@@ -5144,10 +5198,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "Ein ledernes Portemonnaie, das das Wappen der Mythag Universität trägt.\nJetzt ist es völlig leer, es ist nichts darin"
   },
   RelicConfig_70774_BattleDesc = {
-    Text = "In jeder Runde erhöht sich der verursachte Schaden bei den ersten fünf Schadensangriffen um [Arg1]%."
+    Text = "Erhöht die ersten fünf in jedem Zug verursachten Instanzen von aktivem Schaden oder Tentakelschaden um [Arg1] %."
   },
   RelicConfig_70774_Desc = {
-    Text = "In jeder Runde erhöht sich der verursachte Schaden bei den ersten fünf Schadensangriffen um [Arg1]%."
+    Text = "Erhöht die ersten fünf in jedem Zug verursachten Instanzen von aktivem Schaden oder Tentakelschaden um [Arg1] %."
   },
   RelicConfig_70774_Name = {
     Text = "<WhiteQuality:Sehhilfe>"
@@ -5204,10 +5258,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "Eine selbstgemachte Wundsalbe, bitte nicht ohne ärztlichen Rat verwenden"
   },
   RelicConfig_70780_BattleDesc = {
-    Text = "“Schlag“ fügt Gift hinzu, das [Arg1]% des Schadens entspricht, maximal [Arg2] Punkte pro Runde."
+    Text = "“Schlag“ fügt <IntoxicationIconKeywords:Gift> hinzu, das [Arg1]% des Schadens entspricht, maximal [Arg2] Punkte pro Runde."
   },
   RelicConfig_70780_Desc = {
-    Text = "“Schlag“ fügt Gift hinzu, das [Arg1]% des Schadens entspricht, maximal [Arg2] Punkte pro Runde."
+    Text = "“Schlag“ fügt <IntoxicationIconKeywords:Gift> hinzu, das [Arg1]% des Schadens entspricht, maximal [Arg2] Punkte pro Runde."
   },
   RelicConfig_70780_Name = {
     Text = "<WhiteQuality:Fremde Zunge>"
@@ -5240,10 +5294,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "Der Anatom sieht in seinem Leben keine schönen Frauen, nur einen Sack voller Knochen, entzündete Nerven durch Krankheiten, Muskeln und Gewebe"
   },
   RelicConfig_70783_BattleDesc = {
-    Text = "In jeder Runde erhöht sich der verursachte Schaden bei den ersten fünf Schadensangriffen um [Arg1]%."
+    Text = "Erhöht die ersten fünf in jedem Zug verursachten Instanzen von aktivem Schaden oder Tentakelschaden um [Arg1] %."
   },
   RelicConfig_70783_Desc = {
-    Text = "In jeder Runde erhöht sich der verursachte Schaden bei den ersten fünf Schadensangriffen um [Arg1]%."
+    Text = "Erhöht die ersten fünf in jedem Zug verursachten Instanzen von aktivem Schaden oder Tentakelschaden um [Arg1] %."
   },
   RelicConfig_70783_Name = {
     Text = "<OrangeQuality:Sehkorrektur+>"
@@ -5717,10 +5771,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "<OrangeQuality:Dimensionales Abbild – Feint>"
   },
   RelicConfig_71254_BattleDesc = {
-    Text = "Zu Rundenbeginn erhält Tawil [Arg1] Aliemus. Wenn in einer Runde [Arg2] von Tawils Befehlskarten gespielt werden, füge 1 <DerivativeCardKeywords_67:\"Silberner Schlüssel: Morgen\"> zur Hand hinzu. Abklingzeit: [Arg3] Runden."
+    Text = "Zu Beginn jeder Runde erhält Tawil [Arg1] Aliemus. Wenn innerhalb einer Runde [Arg2] Befehlskarten von Tawil gespielt wurden, erhält sie 1 <DerivativeCardKeywords_67:«Silberschlüssel-Morgendämmerung»> in ihre Hand. Abklingzeit: [Arg3] Runden."
   },
   RelicConfig_71254_Desc = {
-    Text = "Zu Rundenbeginn erhält Tawil [Arg1] Aliemus. Wenn in einer Runde [Arg2] von Tawils Befehlskarten gespielt werden, füge 1 <DerivativeCardKeywords_67:\"Silberner Schlüssel: Morgen\"> zur Hand hinzu. Abklingzeit: [Arg3] Runden."
+    Text = "Zu Beginn jeder Runde erhält Tawil [Arg1] Aliemus. Wenn innerhalb einer Runde [Arg2] Befehlskarten von Tawil gespielt wurden, erhält sie 1 <DerivativeCardKeywords_67:«Silberschlüssel-Morgendämmerung»> in ihre Hand. Abklingzeit: [Arg3] Runden."
   },
   RelicConfig_71254_Name = {
     Text = "<OrangeQuality:Dimensionales Abbild · Tawei>"
@@ -5771,10 +5825,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "<OrangeQuality:Dimensionenbild Aijisi>"
   },
   RelicConfig_71260_BattleDesc = {
-    Text = "Zu Beginn der Runde erhält Thais [Arg1] Aliemus. Nachdem [Arg2] Befehlskarten in einer Runde gespielt wurden, erhält Thais 1 „Heiliges Kind“ und [Arg3] Temporäre Stärke, mit einer Abklingzeit von [Arg4] Runden."
+    Text = "Zu Beginn der Runde erhält Thais [Arg1] Aliemus. Nachdem Thais innerhalb von 1 Runde [Arg2] Befehlskarten gespielt hat, erhält sie eine „Nachkomme der Reinheit\" und [Arg3] Temporäre STR, mit [Arg4] Runden Abklingzeit."
   },
   RelicConfig_71260_Desc = {
-    Text = "Zu Beginn der Runde erhält Thais [Arg1] Aliemus. Nachdem [Arg2] Befehlskarten in einer Runde gespielt wurden, erhält Thais 1 „Heiliges Kind“ und [Arg3] Temporäre Stärke, mit einer Abklingzeit von [Arg4] Runden."
+    Text = "Zu Beginn der Runde erhält Thais [Arg1] Aliemus. Nachdem Thais innerhalb von 1 Runde [Arg2] Befehlskarten gespielt hat, erhält sie eine „Nachkomme der Reinheit\" und [Arg3] Temporäre STR, mit [Arg4] Runden Abklingzeit."
   },
   RelicConfig_71260_Name = {
     Text = "<OrangeQuality:Dimensionales Abbild · Pikeman>"
@@ -5789,19 +5843,19 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "<OrangeQuality:Dimensionsnachbild·Faros>"
   },
   RelicConfig_71262_BattleDesc = {
-    Text = "Zu Rundenbeginn erhält Pandia [Arg1] Aelius. Nachdem Pandia Aelius ausgelöst hat, erhält sie dauerhaften <RetaliateIconKeywords:Gegenangriff> in Höhe von [Arg2] % des temporären <RetaliateIconKeywords:Gegenangriff>."
+    Text = "Zu Rundenbeginn erhält Pandia [Arg1] Aelius. Nachdem Pandia Aelius ausgelöst hat, erhält sie dauerhaften Gegenangriff in Höhe von [Arg2] % des temporären Gegenangriff."
   },
   RelicConfig_71262_Desc = {
-    Text = "Zu Rundenbeginn erhält Pandia [Arg1] Aelius. Nachdem Pandia Aelius ausgelöst hat, erhält sie dauerhaften <RetaliateIconKeywords:Gegenangriff> in Höhe von [Arg2] % des temporären <RetaliateIconKeywords:Gegenangriff>."
+    Text = "Zu Rundenbeginn erhält Pandia [Arg1] Aelius. Nachdem Pandia Aelius ausgelöst hat, erhält sie dauerhaften Gegenangriff in Höhe von [Arg2] % des temporären Gegenangriff."
   },
   RelicConfig_71262_Name = {
     Text = "<OrangeQuality:Dimensionschaft - Pandia>"
   },
   RelicConfig_71263_BattleDesc = {
-    Text = "Zu Beginn der Runde erhält Lily [Arg1] Aliemus. Lilys Erdulden-Limit erhöht sich um 100%. Wenn sie \"Blume auf Schleim\" oder \"Schutzschlag\" freisetzt, regeneriert sie 8% des Lebens aus den \"Erdulden\"-Stapel."
+    Text = "Zu Beginn der Runde erhält Lily [Arg1] Aliemus. Lilys Ausdauer-Maximum erhöht sich um 100 %. Beim Freigeben von „Unsterbliche Blume im Schleim\" oder „Angreifen zu schützen\" werden 8 % der Stapelungen der „Ausdauer\" als LP geheilt."
   },
   RelicConfig_71263_Desc = {
-    Text = "Zu Beginn der Runde erhält Lily [Arg1] Aliemus. Lilys Erdulden-Limit erhöht sich um 100%. Wenn sie \"Blume auf Schleim\" oder \"Schutzschlag\" freisetzt, regeneriert sie 8% des Lebens aus den \"Erdulden\"-Stapel."
+    Text = "Zu Beginn der Runde erhält Lily [Arg1] Aliemus. Lilys Ausdauer-Maximum erhöht sich um 100 %. Beim Freigeben von „Unsterbliche Blume im Schleim\" oder „Angreifen zu schützen\" werden 8 % der Stapelungen der „Ausdauer\" als LP geheilt."
   },
   RelicConfig_71263_Name = {
     Text = "<OrangeQuality:Dimensionales Abbild · Lili>"
@@ -6134,10 +6188,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "<OrangeQuality:Dimensionales Hologramm - Agrippa>"
   },
   RelicConfig_84113_BattleDesc = {
-    Text = "Zu Rundenbeginn erhält Caraboo [Arg1] Aliemus. Caraboos „Segen“-Karten bieten beim <FaxianKeywords:Entdecken> 1 zusätzliche Option. Caraboos Verherrlichung verursacht Korrosions-Stapelungen in Höhe des zugefügten Schadens."
+    Text = "Zu Rundenbeginn erhält Caraboo [Arg1] Aliemus. Caraboos <DerivativeCardKeywords_152:Segen>-Karten bieten beim <FaxianKeywords:Entdecken> eine zusätzliche Option. Für jeden durch Verherrlichung verursachten Schadenstreffer werden nach Abschluss der Verherrlichung <Corrosion:Korrosion>-Stapelungen in Höhe des verursachten Schadens zugefügt."
   },
   RelicConfig_84113_Desc = {
-    Text = "Zu Rundenbeginn erhält Caraboo [Arg1] Aliemus. Caraboos „Segen“-Karten bieten beim <FaxianKeywords:Entdecken> 1 zusätzliche Option. Caraboos Verherrlichung verursacht Korrosions-Stapelungen in Höhe des zugefügten Schadens."
+    Text = "Zu Rundenbeginn erhält Caraboo [Arg1] Aliemus. Caraboos <DerivativeCardKeywords_152:Segen>-Karten bieten beim <FaxianKeywords:Entdecken> eine zusätzliche Option. Für jeden durch Verherrlichung verursachten Schadenstreffer werden nach Abschluss der Verherrlichung <Corrosion:Korrosion>-Stapelungen in Höhe des verursachten Schadens zugefügt."
   },
   RelicConfig_84113_Name = {
     Text = "<OrangeQuality:Dimensionsbild: Caraboo>"
@@ -6161,10 +6215,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "<OrangeQuality:Dimensionales Abbild: Erika>"
   },
   RelicConfig_84117_BattleDesc = {
-    Text = "Zu Beginn der Runde erhält Murphy: fauxborn [Arg1] Wahnsinn. \"Spiral Waltz\" aktiviert 3 Mal bei jeder 3. Freisetzung."
+    Text = "Zu Beginn der Runde erhält Murphy: Wahngeboren [Arg1] Aliemus. „Schraubendreher\" wird bei jeder 3. Freigabe 3-mal wirksam."
   },
   RelicConfig_84117_Desc = {
-    Text = "Zu Beginn der Runde erhält Murphy: fauxborn [Arg1] Wahnsinn. \"Spiral Waltz\" aktiviert 3 Mal bei jeder 3. Freisetzung."
+    Text = "Zu Beginn der Runde erhält Murphy: Wahngeboren [Arg1] Aliemus. „Schraubendreher\" wird bei jeder 3. Freigabe 3-mal wirksam."
   },
   RelicConfig_84117_Name = {
     Text = "<OrangeQuality:Dimensionales Bild · Schimmer>"
@@ -6177,15 +6231,6 @@ Dirigiert Noten, Seelen, Schicksale]]
   },
   RelicConfig_84118_Name = {
     Text = "<OrangeQuality:Dimensionales Abbild – Cassia>"
-  },
-  RelicConfig_84119_BattleDesc = {
-    Text = "Zu Rundenbeginn erhält Murphy [Arg1] Wahnsinn. Murphys „Schlag“ und „VERT“ können [Arg2]% des „Opfers“ in temporären Tentakelschaden umwandeln, jedoch maximal einmal pro Runde wirksam."
-  },
-  RelicConfig_84119_Desc = {
-    Text = "Zu Rundenbeginn erhält Murphy [Arg1] Wahnsinn. Murphys „Schlag“ und „VERT“ können [Arg2]% des „Opfers“ in temporären Tentakelschaden umwandeln, jedoch maximal einmal pro Runde wirksam."
-  },
-  RelicConfig_84119_Name = {
-    Text = "<OrangeQuality:Dimensionales Echo · Murphy>"
   },
   RelicConfig_84121_BattleDesc = {
     Text = "Arachne erhält zu Rundenbeginn [Arg1] Aliemus. „Schlag\" und „Verteidigung\" lösen sofort Verfolgung: „Endlose Fäden\" einmal aus, wobei jede maximal einmal pro Runde wirkt."
@@ -6206,10 +6251,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "<OrangeQuality:Dimensionales Abbild · Tulu>"
   },
   RelicConfig_84123_BattleDesc = {
-    Text = "Zu Beginn der Runde erhält Pollux [Arg1] aliemus. Zu Beginn des Kampfes erhalte 1 \"Heiliges Herz\", das \"Heilige Herz\" macht alle Gegner beim 3. Spielverbrauch verwundbar und verursacht 2-mal Schaden."
+    Text = "Zu Beginn der Runde erhält Pollux [Arg1] Aliemus. Zu Beginn des Kampfes wird 1 „Heiliges Herz\" erhalten. Wenn „Heiliges Herz\" beim 3. Spielen verbraucht wird, werden alle Feinde Verwundbar und es wird 2-mal Schaden verursacht."
   },
   RelicConfig_84123_Desc = {
-    Text = "Zu Beginn der Runde erhält Pollux [Arg1] aliemus. Zu Beginn des Kampfes erhalte 1 \"Heiliges Herz\", das \"Heilige Herz\" macht alle Gegner beim 3. Spielverbrauch verwundbar und verursacht 2-mal Schaden."
+    Text = "Zu Beginn der Runde erhält Pollux [Arg1] Aliemus. Zu Beginn des Kampfes wird 1 „Heiliges Herz\" erhalten. Wenn „Heiliges Herz\" beim 3. Spielen verbraucht wird, werden alle Feinde Verwundbar und es wird 2-mal Schaden verursacht."
   },
   RelicConfig_84123_Name = {
     Text = "<OrangeQuality:Dimensionsabbildung · Horla>"
@@ -6272,10 +6317,10 @@ Dirigiert Noten, Seelen, Schicksale]]
     Text = "Superstring-Verrottungsblut-Trank"
   },
   RelicConfig_89646_BattleDesc = {
-    Text = "Erhalte zu Rundenbeginn 250 Schlüsselstrahlen.\nNachdem du Schlüsselstrahlen geweckt hast, lege 1 <DerivativeCardKeywords_129:\"Silberner Schlüssel: Glanz\"> auf die Hand.\nEntdecke zu Rundenbeginn 1 Unterstützungs-Karte für Erwecker."
+    Text = "Am Beginn jeder Runde 250 Keyflare erhalten.\nNach dem Keyflare-Erwecken 1 <DerivativeCardKeywords_129:„Silberschlüssel-Glanz\"> auf die Hand nehmen.\nAm Beginn jeder Runde 1 Kampfunterstützungs-Karte eines Erweckten Körpers entdecken."
   },
   RelicConfig_89646_Desc = {
-    Text = "Erhalte zu Rundenbeginn 250 Schlüsselstrahlen.\nNachdem du Schlüsselstrahlen geweckt hast, lege 1 <DerivativeCardKeywords_129:\"Silberner Schlüssel: Glanz\"> auf die Hand.\nEntdecke zu Rundenbeginn 1 Unterstützungs-Karte für Erwecker."
+    Text = "Am Beginn jeder Runde 250 Keyflare erhalten.\nNach dem Keyflare-Erwecken 1 <DerivativeCardKeywords_129:„Silberschlüssel-Glanz\"> auf die Hand nehmen.\nAm Beginn jeder Runde 1 Kampfunterstützungs-Karte eines Erweckten Körpers entdecken."
   },
   RelicConfig_89646_Name = {
     Text = "Integral entwickelter Trank"
@@ -6311,19 +6356,19 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
  Vorsicht, sie kommen gleich.]]
   },
   RelicConfig_94695_BattleDesc = {
-    Text = "Wenn ein Erwecker getötet wird, erhält jeder andere Verbündete [Arg1] Amplifikation. Dieser Effekt kann nur einmal pro Erwecker ausgelöst werden."
+    Text = "Wenn ein Erwecker getötet wird, erhält jeder andere Verbündete [Arg1] <StrongEffectKeywords:Amplifikation>. Dieser Effekt kann nur einmal pro Erwecker ausgelöst werden."
   },
   RelicConfig_94695_Desc = {
-    Text = "Wenn ein Erwecker getötet wird, erhöht er die Amplifikation für andere Verbündete um [Arg1]. Dieser Effekt kann nur einmal pro Erwecker ausgelöst werden."
+    Text = "Wenn ein Erwecker getötet wird, erhöht er die <StrongEffectKeywords:Amplifikation> für andere Verbündete um [Arg1]. Dieser Effekt kann nur einmal pro Erwecker ausgelöst werden."
   },
   RelicConfig_94695_Name = {
     Text = "<OrangeQuality:Asche des brennenden Schwarzen Sterns>"
   },
   RelicConfig_94696_BattleDesc = {
-    Text = "Nachdem der Kampf begonnen hat, lege [Arg1] <PVPDerivativeCardKeywords_21:Knochenerschütternde Umarmung> in die Hand."
+    Text = "Nach Kampfbeginn lege [Arg1] <PVPDerivativeCardKeywords_21:Knochenerschütternde Umarmung> auf die Hand."
   },
   RelicConfig_94696_Desc = {
-    Text = "Nachdem der Kampf begonnen hat, lege [Arg1] <PVPDerivativeCardKeywords_21:Knochenerschütternde Umarmung> in die Hand."
+    Text = "Nach Kampfbeginn lege [Arg1] <PVPDerivativeCardKeywords_21:Knochenerschütternde Umarmung> auf die Hand."
   },
   RelicConfig_94696_Name = {
     Text = "<OrangeQuality:Aktivinjektor>"
@@ -6338,10 +6383,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "<OrangeQuality:Verführerische Windglocke>"
   },
   RelicConfig_94698_BattleDesc = {
-    Text = "Nachdem der Kampf beginnt, lege [Arg1] <PVPDerivativeCardKeywords_22:Letzter Schlag, bester Schlag> und <PVPDerivativeCardKeywords_23:Stimmen in deinem Kopf> in den Nachziehstapel."
+    Text = "Nach Beginn des Kampfes lege [Arg1] <PVPDerivativeCardKeywords_22:Schlag zuletzt, schlag am besten> und <PVPDerivativeCardKeywords_23:Stimmen in deinem Kopf> in den Ziehstapel."
   },
   RelicConfig_94698_Desc = {
-    Text = "Nachdem der Kampf beginnt, lege [Arg1] <PVPDerivativeCardKeywords_22:Letzter Schlag, bester Schlag> und <PVPDerivativeCardKeywords_23:Stimmen in deinem Kopf> in den Nachziehstapel."
+    Text = "Nach Beginn des Kampfes lege [Arg1] <PVPDerivativeCardKeywords_22:Schlag zuletzt, schlag am besten> und <PVPDerivativeCardKeywords_23:Stimmen in deinem Kopf> in den Ziehstapel."
   },
   RelicConfig_94698_Name = {
     Text = "<OrangeQuality:Alfonsos Artefakt>"
@@ -6368,10 +6413,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "<OrangeQuality:Dimensionales Echo - Durasain>"
   },
   RelicConfig_96652_BattleDesc = {
-    Text = "<Heat:Hitze> kleiner als 3, wenn du 3 nicht brennende Befehlskarten spielst, erhält eine Befehlskarte in deiner Hand <BurningKeywords:brennen>. Wenn eine Karte mit <BurningKeywords:brennen> gespielt wird, sammle 1 Stufe <Heat:Hitze>, andernfalls wird sie verbraucht und du ziehst 1 Karte. Wenn <Heat:Hitze> 3 Stufen erreicht, erhältst du 3 Punkte Arithmetica, ziehe 3 Karten, alle Befehlskarten in deiner Hand erhalten <BurningKeywords:brennen> und gehen sofort in den Zustand <Overload:Überhitzung> über."
+    Text = "Zu Beginn des Zuges: Verleihe 1 Befehlskarte auf deiner Hand „<BurningKeywords2:Brennen>\" und erhalte 1 Stapel „<Heat:Schwarze Flamme>\". Nachdem „<Heat:Schwarze Flamme>\" 3 Stapel erreicht hat, füge deiner Hand 1 „<Overload:Endlose Explosionsflamme>\" hinzu."
   },
   RelicConfig_96652_Desc = {
-    Text = "<Heat:Hitze> kleiner als 3: Jedes Mal, wenn du 3 nicht brennende Befehlskarten spielst, erhält eine Befehlskarte in deiner Hand <BurningKeywords:brennen>. Wenn eine Karte mit <BurningKeywords:brennen> ausgespielt wird, sammle 1 Stufe <Heat:Hitze>, andernfalls wird sie verbraucht und du ziehst 1 Karte. Wenn <Heat:Hitze> 3 Stufen erreicht, erhältst du 3 Punkte Arithmetica, ziehst 3 Karten und alle Befehlskarten in deiner Hand erhalten <BurningKeywords:brennen> und gehen sofort in den Zustand <Overload:endlose Explosion>."
+    Text = "Zu Beginn des Zuges erhält 1 Befehlskarte auf der Hand „<BurningKeywords2:Brennen>“ und sammelt 1 Schicht „<Heat:Schwarze Flamme>“. Sobald „<Heat:Schwarze Flamme>“ 3 Schichten erreicht, wird eine „<Overload:Endlose Explosionsflamme>“ auf die Hand gelegt."
   },
   RelicConfig_96652_Name = {
     Text = "Schwarze Flamme"
@@ -6428,10 +6473,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Heute werden wir die Angst und den Schmerz vergessen und nur das Fest genießen."
   },
   RelicConfig_98274_BattleDesc = {
-    Text = "Handkartenlimit +1, am Kampfbeginn erhältst du «<DerivativeCardKeywords_116:Farbpalette>». \nZu Beginn deiner Runde erhältst du 1 «<PrimaryColor:Primärfarbe>», und zufällig erhalten 2 Befehlskarten «<ColorInkKeywords:Farbtinte>». Wenn du eine Karte mit «<ColorInkKeywords:Farbtinte>» ausspielst, erhältst du nacheinander 1 «<PrimaryColor:Primärfarbe>». \nDie ausgespielten «<PrimaryColor:Primärfarben>» werden auf der «<DerivativeCardKeywords_116:Farbpalette>» aufgezeichnet. Wenn sich auf der «<PrimaryColor:Farbpalette>» 2 verschiedene «<DerivativeCardKeywords_116:Primärfarben>» befinden, erhältst du einen dauerhaften Bonuseffekt. \nBefinden sich auf der «<PrimaryColor:Farbpalette>» 3 verschiedene «<DerivativeCardKeywords_116:Primärfarben>», verlieren alle Feinde sofort 5 % ihrer maximalen Lebenspunkte, und die «<DerivativeCardKeywords_116:Farbpalette>» wird geleert."
+    Text = "Handkartenlimit +1, am Kampfbeginn erhältst du «<DerivativeCardKeywords_116:Farbpalette>». \nZu Beginn deiner Runde erhältst du 1 «<PrimaryColor:Primärfarbe>», und zufällig erhalten 2 Befehlskarten «<ColorInkKeywords:Farbtinte>». Wenn du eine Karte mit «<ColorInkKeywords:Farbtinte>» ausspielst, erhältst du nacheinander 1 «<PrimaryColor:Primärfarbe>». \nDie ausgespielten «<PrimaryColor:Primärfarben>» werden auf der «<DerivativeCardKeywords_116:Farbpalette>» aufgezeichnet. Wenn sich auf der «<DerivativeCardKeywords_116:Farbpalette>» 2 verschiedene «<PrimaryColor:Primärfarben>» befinden, erhältst du einen dauerhaften Bonuseffekt. \nBefinden sich auf der Farbpalette 3 verschiedene «<PrimaryColor:Primärfarben>», verlieren alle Feinde sofort 5 % ihrer maximalen Lebenspunkte, und die «<DerivativeCardKeywords_116:Farbpalette>» wird geleert."
   },
   RelicConfig_98274_Desc = {
-    Text = "Handkartenlimit +1, am Kampfbeginn erhältst du «<DerivativeCardKeywords_116:Farbpalette>». \nZu Beginn deiner Runde erhältst du 1 «<PrimaryColor:Primärfarbe>», und zufällig erhalten 2 Befehlskarten «<ColorInkKeywords:Farbtinte>». Wenn du eine Karte mit «<ColorInkKeywords:Farbtinte>» ausspielst, erhältst du nacheinander 1 «<PrimaryColor:Primärfarbe>». \nDie ausgespielten «<PrimaryColor:Primärfarben>» werden auf der «<DerivativeCardKeywords_116:Farbpalette>» aufgezeichnet. Wenn sich auf der «<PrimaryColor:Farbpalette>» 2 verschiedene «<DerivativeCardKeywords_116:Primärfarben>» befinden, erhältst du einen dauerhaften Bonuseffekt. \nBefinden sich auf der «<PrimaryColor:Farbpalette>» 3 verschiedene «<DerivativeCardKeywords_116:Primärfarben>», verlieren alle Feinde sofort 5 % ihrer maximalen Lebenspunkte, und die «<DerivativeCardKeywords_116:Farbpalette>» wird geleert."
+    Text = "Handkartenlimit +1, am Kampfbeginn erhältst du «<DerivativeCardKeywords_116:Farbpalette>». \nZu Beginn deiner Runde erhältst du 1 «<PrimaryColor:Primärfarbe>», und zufällig erhalten 2 Befehlskarten «<ColorInkKeywords:Farbtinte>». Wenn du eine Karte mit «<ColorInkKeywords:Farbtinte>» ausspielst, erhältst du nacheinander 1 «<PrimaryColor:Primärfarbe>». \nDie ausgespielten «<PrimaryColor:Primärfarben>» werden auf der «<DerivativeCardKeywords_116:Farbpalette>» aufgezeichnet. Wenn sich auf der «<DerivativeCardKeywords_116:Farbpalette>» 2 verschiedene «<PrimaryColor:Primärfarben>» befinden, erhältst du einen dauerhaften Bonuseffekt. \nBefinden sich auf der Farbpalette 3 verschiedene «<PrimaryColor:Primärfarben>», verlieren alle Feinde sofort 5 % ihrer maximalen Lebenspunkte, und die «<DerivativeCardKeywords_116:Farbpalette>» wird geleert."
   },
   RelicConfig_98274_Name = {
     Text = "Fremdartige Farbpalette"
@@ -6479,7 +6524,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Kampfbeginn entsteht [Arg1] Schichten Schwäche und Verwundbarkeit an allen Feinden. Dieser Effekt wird auch nach „Vernichtung“ ausgelöst, hat jedoch eine Abklingzeit von 3 Runden."
   },
   RelicConfig_98370_Desc = {
-    Text = "Beim Kampfbeginn erhalten alle Feinde [Arg1] Schichten Schwäche und Verwundbarkeit. Dieser Effekt wird auch nach „Vernichtung“ ausgelöst, hat jedoch eine Abkühlzeit von 3 Runden."
+    Text = "Beim Kampfbeginn erhalten alle Feinde [Arg1] Schichten <WeaknessIconKeywords:Schwäche> und <VulnerabilityIconKeywords:Verwundbar>keit. Dieser Effekt wird auch nach „Vernichtung“ ausgelöst, hat jedoch eine Abkühlzeit von 3 Runden."
   },
   RelicConfig_98370_Name = {
     Text = "<WhiteQuality:Raumverzerrer>"
@@ -6500,10 +6545,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Symbolisiert keine Gerechtigkeit mehr"
   },
   RelicConfig_98372_BattleDesc = {
-    Text = "Am Ende der Runde, wenn der Schlüsselstrahl voll ist, verbrauche [Arg1] Schlüsselstrahlen, um eine <DerivativeCardKeywords_129:\"Silberner Schlüssel: Glanz\"> in deine Hand zu legen."
+    Text = "Wenn am Ende der Runde die s-Energie voll ist, [Arg1] Punkte s-Energie verbrauchen, um eine Karte <DerivativeCardKeywords_129:\"Silberschlüssel-Glanz\"> in die Hand zu legen."
   },
   RelicConfig_98372_Desc = {
-    Text = "Am Ende der Runde, wenn der Schlüsselstrahl voll ist, verbrauche [Arg1] Schlüsselstrahlen, um eine <DerivativeCardKeywords_129:\"Silberner Schlüssel: Glanz\"> in deine Hand zu legen."
+    Text = "Wenn am Ende der Runde die s-Energie voll ist, [Arg1] Punkte s-Energie verbrauchen, um eine Karte <DerivativeCardKeywords_129:\"Silberschlüssel-Glanz\"> in die Hand zu legen."
   },
   RelicConfig_98372_Name = {
     Text = "<WhiteQuality:Im Abendlicht>"
@@ -6527,7 +6572,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim ersten “Schlüsselbefehl“ jeder Runde allen Feinden [Arg1] Schichten Gift hinzufügen und [Arg2] Schichten Gegenschlag gewähren."
   },
   RelicConfig_98374_Desc = {
-    Text = "Nach dem ersten “Schlüsselbefehl“ jeder Runde allen Feinden [Arg1] Schichten Gift hinzufügen und [Arg2] Schichten Gegenschlag erhalten."
+    Text = "Nach dem ersten “Schlüsselbefehl“ jeder Runde allen Feinden [Arg1] Schichten <IntoxicationIconKeywords:Gift> hinzufügen und [Arg2] Schichten <RetaliateIconKeywords:Gegenschlag> erhalten."
   },
   RelicConfig_98374_Name = {
     Text = "<OrangeQuality:Wunschlampe des Propheten+>"
@@ -6536,10 +6581,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Erfülle deinen Wunsch"
   },
   RelicConfig_98375_BattleDesc = {
-    Text = "Am Ende der Runde, wenn der Schlüsselstrahl voll ist, verbrauche [Arg1] Schlüsselstrahlen, um eine <DerivativeCardKeywords_67:\"Silberner Schlüssel: Morgen\"> in deine Hand zu legen."
+    Text = "Wenn am Ende der Runde die s-Energie voll ist, verbrauche [Arg1] Punkte s-Energie, um eine Karte „<DerivativeCardKeywords_67:Silberschlüssel> Dämmerung\" in die Hand zu legen."
   },
   RelicConfig_98375_Desc = {
-    Text = "Am Ende der Runde, wenn der Schlüsselstrahl voll ist, verbrauche [Arg1] Schlüsselstrahlen, um eine <DerivativeCardKeywords_67:\"Silberner Schlüssel: Morgen\"> in deine Hand zu legen."
+    Text = "Wenn am Ende der Runde die s-Energie voll ist, verbrauche [Arg1] Punkte s-Energie, um eine Karte „<DerivativeCardKeywords_67:Silberschlüssel> Dämmerung\" in die Hand zu legen."
   },
   RelicConfig_98375_Name = {
     Text = "<OrangeQuality:Im Abendlicht+>"
@@ -6575,7 +6620,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Nach erlittenem Schaden [Arg2] Gegenangriff erhalten, maximal 3-mal pro Runde auslösbar."
   },
   RelicConfig_98378_Desc = {
-    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Nach erlittenem Schaden [Arg2] Gegenangriff erhalten, maximal 3-mal pro Runde auslösbar."
+    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Nach erlittenem Schaden [Arg2] <RetaliateIconKeywords:Gegenangriff> erhalten, maximal 3-mal pro Runde auslösbar."
   },
   RelicConfig_98378_Name = {
     Text = "<OrangeQuality:Notausgang+>"
@@ -6620,10 +6665,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Blühen im lichtlosen Land"
   },
   RelicConfig_98382_BattleDesc = {
-    Text = "Nachdem die Schlacht begonnen hat, erhalten Sie [Arg1] <ProficientInRealmsIconKeywords:realm mastery>. Zu Beginn der ungeraden Züge ziehen Sie [Arg2] Karten, zu Beginn der geraden Züge erhalten Sie [Arg2] Punkte Arithmetika."
+    Text = "Nach Kampfbeginn wird [Arg1] <ProficientInRealmsIconKeywords:Reichsbeherrschung> erhalten. Zu Beginn ungerader Runden werden [Arg2] Karten gezogen, zu Beginn gerader Runden werden [Arg2] Arithmetica erhalten."
   },
   RelicConfig_98382_Desc = {
-    Text = "Nachdem die Schlacht begonnen hat, erhalten Sie [Arg1] <ProficientInRealmsIconKeywords:realm mastery>. Zu Beginn der ungeraden Züge ziehen Sie [Arg2] Karten, zu Beginn der geraden Züge erhalten Sie [Arg2] Punkte Arithmetika."
+    Text = "Nach Kampfbeginn wird [Arg1] <ProficientInRealmsIconKeywords:Reichsbeherrschung> erhalten. Zu Beginn ungerader Runden werden [Arg2] Karten gezogen, zu Beginn gerader Runden werden [Arg2] Arithmetica erhalten."
   },
   RelicConfig_98382_Name = {
     Text = "<OrangeQuality:Sonnen-Mond-Rad+>"
@@ -6659,7 +6704,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim ersten “Schlüsselbefehl“ jeder Runde allen Feinden [Arg1] Schichten Gift zuweisen und [Arg2] Schichten Gegenschlag erhalten."
   },
   RelicConfig_98385_Desc = {
-    Text = "Nach dem ersten “Schlüsselbefehl“ jeder Runde fügen Sie allen Feinden [Arg1] Schichten Gift hinzu und erhalten [Arg2] Schichten Gegenschlag."
+    Text = "Nach dem ersten “Schlüsselbefehl“ jeder Runde fügen Sie allen Feinden [Arg1] Schichten <IntoxicationIconKeywords:Gift> hinzu und erhalten [Arg2] Schichten <RetaliateIconKeywords:Gegenschlag>."
   },
   RelicConfig_98385_Name = {
     Text = "<WhiteQuality:Propheten-Wunschlampe>"
@@ -6668,10 +6713,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Erfülle deinen Wunsch"
   },
   RelicConfig_98386_BattleDesc = {
-    Text = "Zu Beginn des Zugs, wenn das Leben unter 50% liegt, wird der Schaden vorübergehend um [Arg1]% erhöht. Wenn das Leben unter 25% liegt, ziehe zusätzliche [Arg2] Karten und gewinne [Arg2] Arithmetica."
+    Text = "Zu Beginn der Runde erhöht sich die temporäre Schadensintensität um +[Arg1]%, wenn das Leben unter 50 % liegt. Liegt das Leben unter 25 %, ziehe zusätzlich [Arg2] Karten und erhalte [Arg2] Arithmetica."
   },
   RelicConfig_98386_Desc = {
-    Text = "Zu Beginn des Zugs, wenn das Leben unter 50% liegt, wird der Schaden vorübergehend um [Arg1]% erhöht. Wenn das Leben unter 25% liegt, ziehe zusätzliche [Arg2] Karten und gewinne [Arg2] Arithmetica."
+    Text = "Zu Beginn der Runde erhöht sich die temporäre Schadensintensität um +[Arg1]%, wenn das Leben unter 50 % liegt. Liegt das Leben unter 25 %, ziehe zusätzlich [Arg2] Karten und erhalte [Arg2] Arithmetica."
   },
   RelicConfig_98386_Name = {
     Text = "<WhiteQuality:Doktor Tasche>"
@@ -6683,7 +6728,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Kampfbeginn [Arg1] Schichten Schwäche und Verwundbarkeit an allen Feinden verursachen. Dieser Effekt wird auch nach „Vernichtung“ ausgelöst, hat jedoch eine Abklingzeit von 3 Runden."
   },
   RelicConfig_98387_Desc = {
-    Text = "Beim Kampfbeginn erhalten alle Feinde [Arg1] Schichten Schwäche und Verwundbarkeit. Dieser Effekt wird auch nach „Vernichtung“ ausgelöst, hat jedoch eine Abkühlzeit von 3 Runden."
+    Text = "Beim Kampfbeginn erhalten alle Feinde [Arg1] Schichten <WeaknessIconKeywords:Schwäche> und <VulnerabilityIconKeywords:Verwundbar>keit. Dieser Effekt wird auch nach „Vernichtung“ ausgelöst, hat jedoch eine Abkühlzeit von 3 Runden."
   },
   RelicConfig_98387_Name = {
     Text = "<OrangeQuality:Raumkrümmungsinstrument+>"
@@ -6704,10 +6749,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Einst geopferte Gegenstände"
   },
   RelicConfig_98389_BattleDesc = {
-    Text = "Nachdem die Schlacht begonnen hat, erhalten Sie [Arg1] <ProficientInRealmsIconKeywords:realm mastery>. Zu Beginn der ungeraden Züge ziehen Sie [Arg2] Karten, zu Beginn der geraden Züge erhalten Sie [Arg2] Punkte Arithmetika."
+    Text = "Nach Kampfbeginn wird [Arg1] <ProficientInRealmsIconKeywords:Reichsbeherrschung> erhalten. Zu Beginn ungerader Runden werden [Arg2] Karten gezogen, zu Beginn gerader Runden werden [Arg2] Arithmetica erhalten."
   },
   RelicConfig_98389_Desc = {
-    Text = "Nachdem die Schlacht begonnen hat, erhalten Sie [Arg1] <ProficientInRealmsIconKeywords:realm mastery>. Zu Beginn der ungeraden Züge ziehen Sie [Arg2] Karten, zu Beginn der geraden Züge erhalten Sie [Arg2] Punkte Arithmetika."
+    Text = "Nach Kampfbeginn wird [Arg1] <ProficientInRealmsIconKeywords:Reichsbeherrschung> erhalten. Zu Beginn ungerader Runden werden [Arg2] Karten gezogen, zu Beginn gerader Runden werden [Arg2] Arithmetica erhalten."
   },
   RelicConfig_98389_Name = {
     Text = "<WhiteQuality:Sonnen- und Mondrad>"
@@ -6719,7 +6764,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Ziehen oder Verwerfen einer Karte erhält man [Arg1] temporäre Stärke. Maximal 15-mal pro Runde auslösbar."
   },
   RelicConfig_98390_Desc = {
-    Text = "Beim Ziehen oder Verwerfen einer Karte erhält man [Arg1] temporäre Stärke. Maximal 15 Mal pro Runde auslösbar."
+    Text = "Beim Ziehen oder Verwerfen einer Karte erhält man [Arg1] temporäre <PowerIconKeywords:Stärke>. Maximal 15 Mal pro Runde auslösbar."
   },
   RelicConfig_98390_Name = {
     Text = "<WhiteQuality:Stille Ouvertüre>"
@@ -6752,10 +6797,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Unbekannte Droge.\nEs heißt, der berühmte Geiger Erik bevorzugt sie"
   },
   RelicConfig_98393_BattleDesc = {
-    Text = "Alle Erwachten erhalten bei ihrer ersten Befehlskarte pro Runde [Arg1] Punkte s-Energie."
+    Text = "Alle Erwecker erzeugen in jedem Zug mit ihrer ersten „Befehlskarte“ [Arg1] Keyflare."
   },
   RelicConfig_98393_Desc = {
-    Text = "Alle Erwachten erhalten pro Runde bei ihrer ersten Befehlskarte [Arg1] Punkte s-Energie."
+    Text = "Alle Erwecker erzeugen in jedem Zug mit ihrer ersten „Befehlskarte“ [Arg1] Keyflare."
   },
   RelicConfig_98393_Name = {
     Text = "<WhiteQuality:Wortgewandt>"
@@ -6764,10 +6809,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Nicht nur Händler sind redegewandt, auch Gläubige"
   },
   RelicConfig_98394_BattleDesc = {
-    Text = "Beim ersten “Schlüsselbefehl“ jeder Runde werden [Arg1]% der verbrauchten Silberschlüsselenergie zurückerstattet."
+    Text = "Die erste „Posse“ in jedem Zug erstattet [Arg1] % des verbrauchten Keyflares zurück."
   },
   RelicConfig_98394_Desc = {
-    Text = "Beim ersten “Bande“ jeder Runde werden [Arg1]% der verbrauchten s-Energie zurückerstattet."
+    Text = "Die erste „Posse“ in jedem Zug erstattet [Arg1] % des verbrauchten Keyflares zurück."
   },
   RelicConfig_98394_Name = {
     Text = "<WhiteQuality:Glückshasenpfote>"
@@ -6779,7 +6824,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Nach jedem aktiven Schaden [Arg2] Gift auf alle Gegner auslösen, maximal 5-mal pro Runde."
   },
   RelicConfig_98395_Desc = {
-    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Nach jedem aktiven Schaden [Arg2] Schichten Gift auf alle Gegner anwenden, maximal 5-mal pro Runde auslösbar."
+    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Nach jedem aktiven Schaden [Arg2] Schichten <IntoxicationIconKeywords:Gift> auf alle Gegner anwenden, maximal 5-mal pro Runde auslösbar."
   },
   RelicConfig_98395_Name = {
     Text = "<OrangeQuality:Priesterstab+>"
@@ -6812,10 +6857,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Eine der bösartigsten Erfindungen der Menschheit"
   },
   RelicConfig_98398_BattleDesc = {
-    Text = "Zu Beginn des Kampfes verlieren alle Feinde temporär [Arg1] Kraft. Das Verwenden des „Purpurnen Ofens“ löst diesen Effekt ebenfalls aus, hat jedoch eine Abkühlzeit von 3 Runden."
+    Text = "Zu Beginn des Kampfes verlieren alle Feinde temporär [Arg1] <ExhaustionIconKeywords:Kraft>. Das Verwenden des „Purpurnen Ofens“ löst diesen Effekt ebenfalls aus, hat jedoch eine Abkühlzeit von 3 Runden."
   },
   RelicConfig_98398_Desc = {
-    Text = "Zu Beginn des Kampfes verlieren alle Feinde [Arg1] temporäre Kraft. Das Verwenden des „Purpurnen Ofens“ löst diesen Effekt ebenfalls aus, hat jedoch eine Abklingzeit von 3 Runden."
+    Text = "Zu Beginn des Kampfes verlieren alle Feinde [Arg1] temporäre <ExhaustionIconKeywords:Kraft>. Das Verwenden des „Purpurnen Ofens“ löst diesen Effekt ebenfalls aus, hat jedoch eine Abklingzeit von 3 Runden."
   },
   RelicConfig_98398_Name = {
     Text = "<OrangeQuality:Meisterdieb+>"
@@ -6839,7 +6884,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Ziehen oder Verwerfen einer Karte erhält man [Arg1] temporäre Stärke. Maximal 15-mal pro Runde auslösbar."
   },
   RelicConfig_98400_Desc = {
-    Text = "Beim Ziehen oder Ablegen einer Karte erhält man [Arg1] temporäre Stärke. Maximal 15-mal pro Runde auslösbar."
+    Text = "Beim Ziehen oder Ablegen einer Karte erhält man [Arg1] temporäre <PowerIconKeywords:Stärke>. Maximal 15-mal pro Runde auslösbar."
   },
   RelicConfig_98400_Name = {
     Text = "<OrangeQuality:Stille Ouvertüre+>"
@@ -6851,7 +6896,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Wenn man zum ersten Mal in der Runde einen Gegenschlag erhält, [Arg2] Arithmetica erhalten."
   },
   RelicConfig_98401_Desc = {
-    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Wenn ein Gegenschlag zum ersten Mal in der Runde erfolgt, [Arg2] Arithmetica erhalten."
+    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Wenn ein <RetaliateIconKeywords:Gegenschlag> zum ersten Mal in der Runde erfolgt, [Arg2] Arithmetica erhalten."
   },
   RelicConfig_98401_Name = {
     Text = "<OrangeQuality:Putney Morning Post+>"
@@ -6875,7 +6920,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Kampfbeginn erhältst du [Arg1] Kraft. Für jede gespielte Karte mit „Kosten“ erhältst du [Arg2] temporäre Kraft, maximal 10 Mal pro Runde auslösbar."
   },
   RelicConfig_98403_Desc = {
-    Text = "Beim Kampfbeginn erhält man [Arg1] Stärke. Für jede ausgespielte Karte mit „Kosten“ erhält man [Arg2] temporäre Stärke, maximal 10-mal pro Runde auslösbar."
+    Text = "Beim Kampfbeginn erhält man [Arg1] <PowerIconKeywords:Stärke>. Für jede ausgespielte Karte mit „Kosten“ erhält man [Arg2] temporäre <PowerIconKeywords:Stärke>, maximal 10-mal pro Runde auslösbar."
   },
   RelicConfig_98403_Name = {
     Text = "<OrangeQuality:Kleines Musikdöschen+>"
@@ -6896,10 +6941,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Bewahre die flüchtige Schönheit für immer"
   },
   RelicConfig_98405_BattleDesc = {
-    Text = "Alle Erwachten erhalten bei ihrer ersten Befehlskarte in jeder Runde [Arg1] Punkte s-Energie."
+    Text = "Alle Erwecker erzeugen in jedem Zug mit ihrer ersten „Befehlskarte“ [Arg1] Keyflare."
   },
   RelicConfig_98405_Desc = {
-    Text = "Alle Erwachten erhalten bei ihrer ersten Befehlskarte in jeder Runde [Arg1] Punkte s-Energie."
+    Text = "Alle Erwecker erzeugen in jedem Zug mit ihrer ersten „Befehlskarte“ [Arg1] Keyflare."
   },
   RelicConfig_98405_Name = {
     Text = "<OrangeQuality:Wortgewandt+>"
@@ -6920,10 +6965,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Der Tischler fertigte für seine Frau eine lebensechte Puppe an, die ihren Sohn ersetzen und in ihrem Bauch schlafen würde"
   },
   RelicConfig_98407_BattleDesc = {
-    Text = "Beim ersten “Schlüsselbefehl“ jeder Runde werden [Arg1]% der verbrauchten s-Energie zurückerstattet."
+    Text = "Die erste „Posse“ in jedem Zug erstattet [Arg1] % des verbrauchten Keyflares zurück."
   },
   RelicConfig_98407_Desc = {
-    Text = "Beim ersten “Bande“ jeder Runde werden [Arg1]% der verbrauchten Silberschlüsselenergie zurückgegeben."
+    Text = "Die erste „Posse“ in jedem Zug erstattet [Arg1] % des verbrauchten Keyflares zurück."
   },
   RelicConfig_98407_Name = {
     Text = "<OrangeQuality:Glückshasenpfote+>"
@@ -6944,10 +6989,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Genieße es, aber iss es nicht"
   },
   RelicConfig_98409_BattleDesc = {
-    Text = "Zu Beginn des Kampfes verlieren alle Feinde temporär [Arg1] Kraft. Das Verwenden des „Purpurnen Ofens“ löst diesen Effekt ebenfalls aus, hat jedoch eine Abkühlzeit von 3 Runden."
+    Text = "Zu Beginn des Kampfes verlieren alle Feinde temporär [Arg1] <ExhaustionIconKeywords:Kraft>. Das Verwenden des „Purpurnen Ofens“ löst diesen Effekt ebenfalls aus, hat jedoch eine Abkühlzeit von 3 Runden."
   },
   RelicConfig_98409_Desc = {
-    Text = "Zu Beginn des Kampfes verlieren alle Feinde temporär [Arg1] Kraft. Das Verwenden des „Purpurnen Ofens“ löst diesen Effekt ebenfalls aus, hat jedoch eine Abklingzeit von 3 Runden."
+    Text = "Zu Beginn des Kampfes verlieren alle Feinde temporär [Arg1] <ExhaustionIconKeywords:Kraft>. Das Verwenden des „Purpurnen Ofens“ löst diesen Effekt ebenfalls aus, hat jedoch eine Abklingzeit von 3 Runden."
   },
   RelicConfig_98409_Name = {
     Text = "<WhiteQuality:Meisterdieb>"
@@ -6995,7 +7040,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Nach erlittenem Schaden [Arg2] Gegenangriff erhalten, maximal 3-mal pro Runde auslösbar."
   },
   RelicConfig_98413_Desc = {
-    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Nach erlittenem Schaden [Arg2] Gegenangriff erhalten, maximal 3-mal pro Runde auslösbar."
+    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Nach erlittenem Schaden [Arg2] <RetaliateIconKeywords:Gegenangriff> erhalten, maximal 3-mal pro Runde auslösbar."
   },
   RelicConfig_98413_Name = {
     Text = "<WhiteQuality:Notausgang>"
@@ -7031,7 +7076,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Erhält man in der Runde zum ersten Mal einen Gegenschlag, erhält man [Arg2] Arithmetica."
   },
   RelicConfig_98416_Desc = {
-    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Wenn man innerhalb einer Runde zum ersten Mal einen Gegenschlag erhält, [Arg2] Arithmetica erhalten."
+    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Wenn man innerhalb einer Runde zum ersten Mal einen <RetaliateIconKeywords:Gegenschlag> erhält, [Arg2] Arithmetica erhalten."
   },
   RelicConfig_98416_Name = {
     Text = "<WhiteQuality:Putney Morgenzeitung>"
@@ -7055,7 +7100,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Sobald Gift zum ersten Mal in der Runde angewendet wird, [Arg2] Karten ziehen."
   },
   RelicConfig_98418_Desc = {
-    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Wenn zum ersten Mal in der Runde Gift angewendet wird, [Arg2] Karten ziehen."
+    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Wenn zum ersten Mal in der Runde <IntoxicationIconKeywords:Gift> angewendet wird, [Arg2] Karten ziehen."
   },
   RelicConfig_98418_Name = {
     Text = "<OrangeQuality:Papyrus Rhind+>"
@@ -7115,7 +7160,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Nach jedem aktiven Schaden [Arg2] Schichten Gift auf alle Gegner auslösen, maximal 5-mal pro Runde auslösbar."
   },
   RelicConfig_98423_Desc = {
-    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Nach jedem aktiven Schaden [Arg2] Schichten Gift auf alle Gegner anwenden, maximal 5-mal pro Runde auslösbar."
+    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Nach jedem aktiven Schaden [Arg2] Schichten <IntoxicationIconKeywords:Gift> auf alle Gegner anwenden, maximal 5-mal pro Runde auslösbar."
   },
   RelicConfig_98423_Name = {
     Text = "<WhiteQuality:Priesterstab>"
@@ -7127,7 +7172,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Sobald in der Runde zum ersten Mal Gift angewendet wurde, [Arg2] Karten ziehen."
   },
   RelicConfig_98424_Desc = {
-    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Sobald Gift zum ersten Mal in der Runde angewendet wird, [Arg2] Karten ziehen."
+    Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Sobald <IntoxicationIconKeywords:Gift> zum ersten Mal in der Runde angewendet wird, [Arg2] Karten ziehen."
   },
   RelicConfig_98424_Name = {
     Text = "<WhiteQuality:Reindes Papyrus>"
@@ -7139,7 +7184,7 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Beim Kampfbeginn erhält man [Arg1] Kraft. Für jede ausgespielte Karte mit „Kosten“ erhält man [Arg2] temporäre Kraft, maximal 10 Mal pro Runde auslösbar."
   },
   RelicConfig_98425_Desc = {
-    Text = "Beim Kampfbeginn erhältst du [Arg1] Kraft. Für jede ausgespielte Karte mit „Kosten“ erhältst du [Arg2] temporäre Kraft, maximal 10 Mal pro Runde auslösbar."
+    Text = "Beim Kampfbeginn erhältst du [Arg1] <PowerIconKeywords:Kraft>. Für jede ausgespielte Karte mit „Kosten“ erhältst du [Arg2] temporäre <PowerIconKeywords:Kraft>, maximal 10 Mal pro Runde auslösbar."
   },
   RelicConfig_98425_Name = {
     Text = "<WhiteQuality:Spieluhr>"
@@ -7160,10 +7205,10 @@ Anstacheln zur Geburt des Sohnes des Erblassens.
     Text = "Diese kleine gelbe Schnecke stammt aus edlem Hause, mit perfektem, makellosem Hintergrund"
   },
   RelicConfig_98427_BattleDesc = {
-    Text = "Zu Beginn des Zugs, wenn das Leben unter 50% liegt, wird der Schaden vorübergehend um [Arg1]% erhöht. Wenn das Leben unter 25% liegt, ziehe zusätzliche [Arg2] Karten und gewinne [Arg2] Arithmetica."
+    Text = "Zu Beginn der Runde erhöht sich die temporäre Schadensintensität um +[Arg1]%, wenn das Leben unter 50 % liegt. Liegt das Leben unter 25 %, ziehe zusätzlich [Arg2] Karten und erhalte [Arg2] Arithmetica."
   },
   RelicConfig_98427_Desc = {
-    Text = "Zu Beginn des Zugs, wenn das Leben unter 50% liegt, wird der Schaden vorübergehend um [Arg1]% erhöht. Wenn das Leben unter 25% liegt, ziehe zusätzliche [Arg2] Karten und gewinne [Arg2] Arithmetica."
+    Text = "Zu Beginn der Runde erhöht sich die temporäre Schadensintensität um +[Arg1]%, wenn das Leben unter 50 % liegt. Liegt das Leben unter 25 %, ziehe zusätzlich [Arg2] Karten und erhalte [Arg2] Arithmetica."
   },
   RelicConfig_98427_Name = {
     Text = "<OrangeQuality:Arztkoffer+>"

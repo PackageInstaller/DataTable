@@ -152,7 +152,7 @@ function UICompAbyssGroupListItem:_RefreshBasicUI()
   local title = ""
   if self.isDataValid then
     local stageGroupName = CopyDataUtils.GetStageGroupName(self.data.stageGroupTid)
-    title = LT.Text("AbyssChallengeTitle") .. " · " .. stageGroupName
+    title = stageGroupName
   end
   self:SetText(self.ui.Text_Title, title)
   StrUtils.SetPreferedWidthFontSize(self.ui.Text_Title, nil, 420)

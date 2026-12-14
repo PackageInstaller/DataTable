@@ -78,8 +78,7 @@ local function hotfixServiceRpc(rpcModel, name, func, ...)
     service[prePatchKey] = service[key]
   end
   service[key] = function(...)
-    do return func, rpcModel.Instance, ... end
-    return func, rpcModel.Instance, ...
+    return func(rpcModel.Instance, ...)
   end
   local params = table.pack(...)
   ltask.fork(function()

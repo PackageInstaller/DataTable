@@ -42,8 +42,7 @@ function ActivityPVPReRoundAchieve:BindOneKeyGet(binder)
       return CommonDefine.Z1ButtonState.Unclickable
     end
   end, function()
-    do return LT.Text end
-    return LT.Text, "DispatchReceiveAll"
+    return LT.Text("DispatchReceiveAll")
   end)
 end
 
@@ -101,8 +100,7 @@ function ActivityPVPReRoundAchieve:BindTaskList()
   self.binder:BindToRaw(function()
     self:TriggerRefresh()
   end, function()
-    do return ActivityDataUtils.GetActivityData end
-    return ActivityDataUtils.GetActivityData, self.activityTid
+    return ActivityDataUtils.GetActivityData(self.activityTid)
   end)
 end
 
@@ -211,8 +209,7 @@ function ActivityPVPReRoundAchieve:BindTabView()
     cBinder:SetText(ui.Text_Title, LT.Text(taskCfg.Desc))
     cBinder:BindToText(ui.Text_Progress, function()
       local completeCount, totalCount = self:GetParentTaskProgress(parentTaskId)
-      do return string.format, "%s/%s", completeCount end
-      return string.format, "%s/%s", completeCount, totalCount
+      return string.format("%s/%s", completeCount, totalCount)
     end)
     cBinder:BindZ1Button(ui.uiNode, function()
       self.selectedTaskId.value = parentTaskId
@@ -224,8 +221,7 @@ function ActivityPVPReRoundAchieve:BindTabView()
     cBinder:BindToRaw(function(ccBinder)
       ccBinder:BindComponent(NewRedCom(ui.Group_RedDot)):BindTaskList(self.taskListMap[parentTaskId])
     end, function()
-      do return ActivityDataUtils.GetActivityData end
-      return ActivityDataUtils.GetActivityData, self.activityTid
+      return ActivityDataUtils.GetActivityData(self.activityTid)
     end)
     cBinder:BindToTextColor(ui.Text_Title, function()
       if self.selectedTaskId.value == parentTaskId then

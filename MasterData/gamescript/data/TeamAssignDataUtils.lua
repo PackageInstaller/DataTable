@@ -11,8 +11,7 @@ local tempTable = {
 
 function TeamAssignDataUtils.GetAwakerDataMap(teamMode, stageCfg)
   if teamMode == eStageTeamMode.Normal or teamMode == eStageTeamMode.Special then
-    do return end
-    return AwakerDataUtils.GetOwnedAwakerMap
+    return AwakerDataUtils.GetOwnedAwakerMap()
   end
 end
 
@@ -88,8 +87,7 @@ function TeamAssignDataUtils.GetBattleAwakerTids(teamMode, stageCfg)
     local cachedTeamData = WorldStageManager.Instance:GetTeamData(stageGroupId)
     return cachedTeamData
   elseif teamMode == eStageTeamMode.Special then
-    do return TeamAssignDataUtils.GetSpecialModeBattleAwakerIds end
-    return TeamAssignDataUtils.GetSpecialModeBattleAwakerIds, stageCfg, WorldStageManager.Instance, stageGroupId
+    return TeamAssignDataUtils.GetSpecialModeBattleAwakerIds(stageCfg)
   end
 end
 
@@ -135,8 +133,7 @@ end
 function TeamAssignDataUtils.GetSpecialTeamForbids(specialTeamIndex)
   local specialTeamCfg = specialTeamIndex and DT.SpecialTeamAssign[specialTeamIndex] or {}
   local firstRow = specialTeamCfg and specialTeamCfg.data_list and specialTeamCfg.data_list[1]
-  do return table.clone end
-  return table.clone, firstRow and firstRow.BanAwakerList or {}
+  return table.clone(firstRow and firstRow.BanAwakerList or {})
 end
 
 function TeamAssignDataUtils.GetTeamBuildPanelDataByPreviewAwakersData(previewAwakersData, callFunc)
@@ -194,15 +191,13 @@ function TeamAssignDataUtils.GetSlotCanInputAwakers(stageId, slotIndex, ownedAwa
   local list = {}
   local slotCfg = TeamAssignDataUtils.GetSpecialSlotCfg(stageId, slotIndex)
   if not table.next(slotCfg) then
-    do return table.values end
-    return table.values, ownedAwakerMap, nil, nil
+    return table.values(ownedAwakerMap)
   end
   if slotCfg.AwakerIndex == cd.TeamAssign.ePosState.BanBattlePos then
     return {}
   end
   if slotCfg.AwakerIndex == cd.TeamAssign.ePosState.FreeBattlePos then
-    do return table.values end
-    return table.values, ownedAwakerMap, nil, nil
+    return table.values(ownedAwakerMap)
   end
   local tid = tonumber(slotCfg.AwakerIndex)
   if slotCfg.IsOwnedAwaker == cd.TeamAssignAwaker.SwitchSameAwaker then
@@ -222,11 +217,9 @@ function TeamAssignDataUtils.GetSlotCanInputAwakers(stageId, slotIndex, ownedAwa
     return list
   end
   if not slotCfg.IsOwnedAwaker or slotCfg.IsOwnedAwaker == cd.TeamAssignAwaker.UseConfigData then
-    do return table.values end
-    return table.values, ownedAwakerMap, fakeAwakerDatas[tid]
+    return table.values(ownedAwakerMap)
   end
-  do return table.values end
-  return table.values, ownedAwakerMap, fakeAwakerDatas[tid]
+  return table.values(ownedAwakerMap)
 end
 
 function TeamAssignDataUtils.GetQuickBuildAwakers(stageId, ownedAwakerMap, fakeAwakerDatas)
@@ -237,8 +230,7 @@ function TeamAssignDataUtils.GetQuickBuildAwakers(stageId, ownedAwakerMap, fakeA
       map[data.tid] = data
     end
   end
-  do return table.values end
-  return table.values, map, 1, nil, TeamAssignDataUtils.GetSlotCanInputAwakers(stageId, i, ownedAwakerMap, fakeAwakerDatas), ipairs(list)
+  return table.values(map)
 end
 
 function TeamAssignDataUtils.GetStageSpecialTeamId(stageId)

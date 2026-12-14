@@ -33,14 +33,12 @@ function EnergyRestorePanel:BindButtonState()
   binder:BindZ1Button(self.ui.Btn_Confirm, System.fn(self, self.OnClickComfirm), function()
     return self:CanRestore() and CommonDefine.BtnType.High or CommonDefine.BtnType.Disabled
   end, function()
-    do return LT.Text end
-    return LT.Text, "Ticket_Revert_Btn_Sure"
+    return LT.Text("Ticket_Revert_Btn_Sure")
   end)
   binder:BindZ1Button(self.ui.Btn_Cancel, System.fn(self, self.Close), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Ticket_Revert_Btn_Return"
+    return LT.Text("Ticket_Revert_Btn_Return")
   end)
 end
 

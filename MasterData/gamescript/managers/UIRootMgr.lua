@@ -76,8 +76,7 @@ function UIRootMgr.GetSceneRoot()
 end
 
 function UIRootMgr.Find(name)
-  do return CS.UnityEngine.GameObject.Find end
-  return CS.UnityEngine.GameObject.Find, name
+  return CS.UnityEngine.GameObject.Find(name)
 end
 
 function UIRootMgr.GetScreenWidth()

@@ -19,39 +19,34 @@ end
 function CommonAwakerListItem:OnBind(binder)
   binder:BindButtonClick(self.ui.Btn_Click, System.fn(self, self.OnClick))
   binder:BindToImage(self.ui.Image_Goods, function()
-    do return self.GetImage end
-    return self.GetImage, self
+    return self:GetImage()
   end)
   binder:BindToVisible(self.ui.Image_Goods, function()
     return not self.awakerData
   end)
   binder:BindToImage(self.ui.Image_Awaker, function()
-    do return self.GetImage end
-    return self.GetImage, self
+    return self:GetImage()
   end)
   binder:BindToVisible(self.ui.Image_Awaker, function()
     return self.awakerData
   end)
   binder:BindToImage(self.ui.Image_D_Quality_Color, function()
     if self.awakerData then
-      do return AwakerDataUtils.GetAwakerQualityColor end
-      return AwakerDataUtils.GetAwakerQualityColor, self.awakerData.tid, nil
+      return AwakerDataUtils.GetAwakerQualityColor(self.awakerData.tid)
     end
     local itemCfg = DT.Item[self.itemTid]
     return DT.ItemQuality[itemCfg.Quality].ItemQualityColor
   end)
   binder:BindToText(self.ui.Text_Level, function()
     if self.showTextFunc then
-      do return end
-      return self.showTextFunc, nil, nil
+      return self.showTextFunc()
     end
     local showText = AwakerDataUtils.GetSortTypeTagContent(CommonDefine.AwakerSortType.Level, self.awakerData)
     return showText
   end)
   binder:BindToText(self.ui.Text_Quantity, function()
     if self.showNumFunc then
-      do return end
-      return self.showNumFunc, nil
+      return self.showNumFunc()
     end
     return ""
   end)
@@ -72,37 +67,31 @@ function CommonAwakerListItem:OnBind(binder)
   end)
   binder:BindToVisible(self.ui.Image_Full, function()
     if self.fullAwakenFunc then
-      do return end
-      return self.fullAwakenFunc, nil
+      return self.fullAwakenFunc()
     end
     return false
   end)
   binder:BindToVisible(self.ui.Image_wrong, function()
     if self.wrongBgFunc then
-      do return end
-      return self.wrongBgFunc, nil
+      return self.wrongBgFunc()
     end
     return false
   end)
   binder:BindToText(self.ui.Text_Wrong, function()
     if self.getWrongTextFunc then
-      do return end
-      return self.getWrongTextFunc, nil
+      return self.getWrongTextFunc()
     end
-    do return LT.Text end
-    return LT.Text, "Task_Dispatch_AwakerState"
+    return LT.Text("Task_Dispatch_AwakerState")
   end)
   binder:BindToVisible(self.ui.Image_Select, function()
     if self.selectFunc then
-      do return end
-      return self.selectFunc, nil
+      return self.selectFunc()
     end
     return false
   end)
   binder:BindToVisible(self.ui.Image_Select_Bg, function()
     if self.selectBgFunc then
-      do return end
-      return self.selectBgFunc, nil
+      return self.selectBgFunc()
     end
     return false
   end)
@@ -125,8 +114,7 @@ function CommonAwakerListItem:_BindPotencyShow(binder)
   end)
   binder:BindToVisible(self.ui.UI_Common_Item_Potency, function()
     if self.showPotencyInfoFunc then
-      do return end
-      return self.showPotencyInfoFunc, nil
+      return self.showPotencyInfoFunc()
     end
     return false
   end)
@@ -134,8 +122,7 @@ end
 
 function CommonAwakerListItem:GetImage()
   if self.awakerData then
-    do return AwakerDataUtils.GetAwakerBust end
-    return AwakerDataUtils.GetAwakerBust, self.awakerData.tid
+    return AwakerDataUtils.GetAwakerBust(self.awakerData.tid)
   end
   return DT.Item[self.itemTid].Icon
 end

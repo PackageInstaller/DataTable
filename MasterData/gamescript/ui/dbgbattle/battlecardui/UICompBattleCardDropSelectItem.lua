@@ -31,6 +31,10 @@ function UICompBattleCardDropSelectItem:Refresh(packIndex, packData, isSelected)
   if self.ui.Text_Name then
     local packName = skillCfg and LT.Text(skillCfg.Name) or ""
     self:SetText(self.ui.Text_Name, packName)
+    local comp = AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_Name, 0, 0, 0, nil, true, true)
+    if comp and self.onClickCallback then
+      comp:SetBtn(self.gameObject)
+    end
   end
   if self.ui.Image_Icon then
     local icon = skillCfg and skillCfg.Icon or ""
@@ -75,6 +79,10 @@ function UICompBattleCardDropSelectItem:_RefreshCards(packData)
     end
     if cardItem.ui.Text_Name then
       cardItem:SetText(cardItem.ui.Text_Name, cardName)
+      local comp = AutoAdaptionText.StartAutoAdaptionText(cardItem.ui.Text_Name, 0, 0, 0, nil, true, true)
+      if comp and self.onClickCallback then
+        comp:SetBtn(self.gameObject)
+      end
     end
     if cardItem.ui.Text_Expenses then
       cardItem:SetText(cardItem.ui.Text_Expenses, tostring(cardCost))
@@ -107,6 +115,10 @@ function UICompBattleCardDropSelectItem:_RefreshKeeperSkill(packData)
     local skillName = skillCfg and LT.Text(skillCfg.Name) or ""
     if itemComp.ui.Text_Name then
       itemComp:SetText(itemComp.ui.Text_Name, skillName)
+      local comp = AutoAdaptionText.StartAutoAdaptionText(itemComp.ui.Text_Name, 0, 0, 0, nil, true, true)
+      if comp and self.onClickCallback then
+        comp:SetBtn(self.gameObject)
+      end
     end
     if itemComp.ui.Text_Expenses then
       itemComp:SetText(itemComp.ui.Text_Expenses, "")

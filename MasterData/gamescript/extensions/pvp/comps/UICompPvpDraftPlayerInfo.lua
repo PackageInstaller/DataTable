@@ -16,8 +16,6 @@ function UICompPvpDraftPlayerInfo:OnEnterComponent()
 end
 
 function UICompPvpDraftPlayerInfo:OnExitComponent()
-  self:_ClearAwakerPortrait()
-  self:_ClearCardItem()
   Super.OnExitComponent(self)
 end
 
@@ -36,8 +34,7 @@ function UICompPvpDraftPlayerInfo:OnDraftDataUpdate()
 end
 
 function UICompPvpDraftPlayerInfo:_GetPlayerData()
-  do return PvpDraftModel.Instance.GetMyPlayerData end
-  return PvpDraftModel.Instance.GetMyPlayerData, PvpDraftModel.Instance
+  return PvpDraftModel.Instance:GetMyPlayerData()
 end
 
 function UICompPvpDraftPlayerInfo:_GetShowCollectionTid()
@@ -88,10 +85,8 @@ function UICompPvpDraftPlayerInfo:_RefreshCollectionInfo()
     return
   end
   if collectionType == CommonDefine.PVPCollectionType.Awaker then
-    self:_ClearCardItem()
     self:_RefreshSelectAwakerInfo()
   else
-    self:_ClearAwakerPortrait()
     self:_RefreshSelectCardInfo()
   end
 end
@@ -112,18 +107,8 @@ function UICompPvpDraftPlayerInfo:_RefreshSelectAwakerInfo()
   self:_RefreshSelectAwakerSkill()
 end
 
-function UICompPvpDraftPlayerInfo:_ClearAwakerPortrait()
-  if self._awakerPortraitComp and self._awakerPortraitComp.binder then
-    self._awakerPortraitComp.binder:teardown()
-    self._awakerPortraitComp = nil
-  end
-end
-
-function UICompPvpDraftPlayerInfo:_ClearCardItem()
-  if self.cardItem and self.cardItem.binder then
-    self.cardItem.binder:teardown()
-    self.cardItem = nil
-  end
+function UICompPvpDraftPlayerInfo:_GetAwakerPortraitExtParams()
+  return {animationMode = true}
 end
 
 function UICompPvpDraftPlayerInfo:_RefreshSelectAwakerPortrait(awakerTid)
@@ -133,7 +118,7 @@ function UICompPvpDraftPlayerInfo:_RefreshSelectAwakerPortrait(awakerTid)
     resNum = AwakerSkinUtils.GetSkinResNum(dressedSkinTid)
   end
   if not self._awakerPortraitComp then
-    self._awakerPortraitComp = self.binder:BindComponent(AwakerPortraitComp(self.ui.Container_Awaker_Half, awakerTid, resNum, nil, nil, {animationMode = true}))
+    self._awakerPortraitComp = self.binder:BindComponent(AwakerPortraitComp(self.ui.Container_Awaker_Half, awakerTid, resNum, nil, nil, self:_GetAwakerPortraitExtParams()))
   else
     self._awakerPortraitComp:ChangeAwakerWithResNum(awakerTid, resNum)
   end

@@ -46,8 +46,7 @@ function UIKeeperSkillPanel:OnBind(binder)
     return self.selectedSkillId.value
   end)
   binder:BindToImage(self.ui.Image_Crystal, function()
-    do return KeeperSkillUtils.GetDisplayImage end
-    return KeeperSkillUtils.GetDisplayImage, self.selectedSkillId.value
+    return KeeperSkillUtils.GetDisplayImage(self.selectedSkillId.value)
   end)
   binder:BindZ1Button(self.ui.UI_Common_Btn_Use, function()
     self:OnComfirm()
@@ -59,11 +58,9 @@ function UIKeeperSkillPanel:OnBind(binder)
     end
   end, function()
     if self.selectedSkillId.value == self.usedSkillItemId then
-      do return LT.Text end
-      return LT.Text, "UIKeeperSkillUsed"
+      return LT.Text("UIKeeperSkillUsed")
     else
-      do return LT.Text end
-      return LT.Text, "UIKeeperSkillChoose"
+      return LT.Text("UIKeeperSkillChoose")
     end
   end)
   for toggleId, toggleData in pairs(KeeperSkillDefine.ToggleList) do
@@ -75,8 +72,7 @@ function UIKeeperSkillPanel:OnBind(binder)
       return toggleId == self.selectedSchool
     end)
     self.binder:BindComponent(RedDotComponent(UI_Common_Item_Toggle_2Resource(self.ui[toggleData.uiNode]).Com_RedDot, CommonDefine.RedDotType.TextNew, nil, function()
-      do return RedPointDataUtils.GetSchoolKeeperRedPoint end
-      return RedPointDataUtils.GetSchoolKeeperRedPoint, toggleId
+      return RedPointDataUtils.GetSchoolKeeperRedPoint(toggleId)
     end))
   end
   self:_SetSchool(self.selectedSchool)
@@ -99,11 +95,9 @@ end
 
 function UIKeeperSkillPanel:_GetClassifyName()
   if not KeeperSkillDefine.ToggleList[self.selectedSchool] or not KeeperSkillDefine.ToggleList[self.selectedSchool].classify then
-    do return LT.Text end
-    return LT.Text, "UIKeeperSkillChooseAll", nil, nil
+    return LT.Text("UIKeeperSkillChooseAll")
   else
-    do return LT.Text end
-    return LT.Text, DT.CommonID[KeeperSkillDefine.ToggleList[self.selectedSchool].classify].Desc, KeeperSkillDefine.ToggleList[self.selectedSchool].classify, self.selectedSchool
+    return LT.Text(DT.CommonID[KeeperSkillDefine.ToggleList[self.selectedSchool].classify].Desc)
   end
 end
 
@@ -115,8 +109,7 @@ function UIKeeperSkillPanel:OnBindSkillTableView()
     end
     return #self.skillList
   end, function(view, index)
-    do return self.KeeperSkillCellAtIndex, self, view end
-    return self.KeeperSkillCellAtIndex, self, view, index
+    return self:KeeperSkillCellAtIndex(view, index)
   end)
   self.keeperSkillView:ReloadData()
   
@@ -198,8 +191,7 @@ function UIKeeperSkillPanel:OnComfirm()
 end
 
 function UIKeeperSkillPanel:GetIsUnlocked(skillId)
-  do return KeeperSkillUtils.IsUnlocked end
-  return KeeperSkillUtils.IsUnlocked, skillId
+  return KeeperSkillUtils.IsUnlocked(skillId)
 end
 
 function UIKeeperSkillPanel:OnUnbind()

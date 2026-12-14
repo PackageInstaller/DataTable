@@ -189,8 +189,7 @@ local function convertBytesTo(bytes, unit, decimals)
   local value = bytes / factors[unit]
   if decimals >= 0 then
     local format_str = "%." .. decimals .. "f"
-    do return tonumber, string.format(format_str, value) end
-    return tonumber, string.format(format_str, value)
+    return tonumber(string.format(format_str, value))
   else
     return value
   end

@@ -46,8 +46,7 @@ function BEGainBlock:DoEffect()
     self.paramLayerRate = layerRate
     self.paramLayerTypeConfig = layerType
   end
-  do return self.DoMultiEffect end
-  return self.DoMultiEffect, self, self.params[7], self.params[8], {layerRate}, layerRate
+  return self:DoMultiEffect()
 end
 
 function BEGainBlock:__DoMultiEffect()

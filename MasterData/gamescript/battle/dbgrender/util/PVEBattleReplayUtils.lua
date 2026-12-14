@@ -97,8 +97,7 @@ function PVEBattleReplayUtils._GetShareContentFromDetail(detailData)
 end
 
 function PVEBattleReplayUtils.GetReplayInfoFromCode(shareCode)
-  do return PVPBattleReplayUtils.GetReplayInfoFromCode end
-  return PVPBattleReplayUtils.GetReplayInfoFromCode, shareCode
+  return PVPBattleReplayUtils.GetReplayInfoFromCode(shareCode)
 end
 
 return PVEBattleReplayUtils

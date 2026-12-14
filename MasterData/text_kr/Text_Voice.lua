@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Voice = readonly({
   Voice_100335_AwakerVoiceContent = {
-    Text = "비밀 지키는 사람, 제가 언제 아카데미의 묘지를 참관할 수 있을까요? 그곳에 묻힌 위대한 영혼들은 분명 제가 비범한 영감을 받을 수 있게 해줄 것입니다! 걱정하지 마세요, 제가 다시는 그 시체들을 파내어 가까이 관찰하지 않을 것을 보장합니다……"
+    Text = "수호자님, 전 언제쯤 학원 묘지에 견학 갈 수 있을까요? 그곳에 묻힌 위대한 영혼들이라면 분명 제게 비범한 영감을 안겨줄 텐데 말이에요! 안심하세요, 시체를 파내서 가까이서 관찰하는 짓은 두 번 다시 안 하겠다고 약속할게요……"
   },
   Voice_100335_AwakerVoiceTitle = {
     Text = "잡담·모델에 대해"
@@ -67,7 +67,7 @@ local Text_Voice = readonly({
     Text = "잡담·산에 대해"
   },
   Voice_100345_UnlockDesc = {
-    Text = "깨어남체「산」획득 후 개방"
+    Text = "각성체「산」획득 후 개방"
   },
   Voice_100346_AwakerVoiceContent = {
     Text = "이 그림 보셨나요, 비밀 지키는 사람? 이것은 제가 당신을 위해 그린 초상화입니다. 당신이 시체를 먹는 모습은 얼마나 매력적인가요! 저는 모든 사람이 제 작품을 이해할 수 있는 것은 아닐지라도, 이 그림이 전하는 그 미친 아름다움은 당신이 분명히 느끼고 있을 것이라고 생각합니다, 그렇죠?! 저에게는 이게 충분히 만족스럽습니다, 완전히 충분합니다......"
@@ -97,7 +97,7 @@ local Text_Voice = readonly({
     Text = "이 그림 속에서, 새로운 탄생을 목격하라!"
   },
   Voice_100349_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_100350_AwakerVoiceContent = {
     Text = "이 생동감 넘치는 선들을 보세요!"
@@ -112,7 +112,7 @@ local Text_Voice = readonly({
   },
   Voice_100352_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_100353_AwakerVoiceContent = {
-    Text = "여기는 정말 나에게 영감을 주는 좋은 장소だ！ 나는 새로운 작품이 떠올랐다, 비밀 지키는 사람, 최근 내 화실타래에 방문할 수 있는 시간이 있나요? 와줘요 와줘요！"
+    Text = "여기는 정말 나에게 영감을 주는 좋은 장소다！ 나는 새로운 작품이 떠올랐다, 수호자, 최근 내 화실에 방문할 수 있는 시간이 있나요? 와줘요 와줘요！"
   },
   Voice_100353_AwakerVoiceTitle = {
     Text = "동조율·1"
@@ -221,7 +221,7 @@ local Text_Voice = readonly({
   Voice_100371_AwakerVoiceContent = {
     Text = "오오, 이 매끄러운 턱선, 빛나는 눈, 완벽한 비율! 그리고 별하늘처럼 광활한 정신... 난 화가 픽맨이야. 당신을 그리고 싶은데, 괜찮을까?"
   },
-  Voice_100371_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_100371_AwakerVoiceTitle = {Text = "각성"},
   Voice_100372_AwakerVoiceContent = {
     Text = "내가 믿는 예술 개념은 광기와 불안정함이다. 하멜린의 음악은 전혀 다르고, 마치 죽은 무덤 비석처럼 엄격하다. 하지만 왜인지, 나는 그 정갈한 음표 속에서 우주 깊은 곳의 강렬한 혼돈을 볼 수 있다……"
   },
@@ -229,7 +229,7 @@ local Text_Voice = readonly({
     Text = "잡담·하멜른에 대해"
   },
   Voice_100372_UnlockDesc = {
-    Text = "깨어남체「하멜른」획득 후 개방"
+    Text = "각성체「하멜른」획득 후 개방"
   },
   Voice_100373_AwakerVoiceContent = {
     Text = "봐요, 비밀 지키는 사람! 캔버스 위의 그 영원하고 미친 광경, 얼마나 감동적이고 절망적이냐는 것! 이 궁극의 광기와 고통 속에서 피어나는 것이야말로 예술입니다..."
@@ -258,183 +258,183 @@ local Text_Voice = readonly({
   Voice_100376_AwakerVoiceContent = {Text = "하!"},
   Voice_100376_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_116964_AwakerVoiceContent = {
-    Text = "악을 처벌하라!"
+    Text = "죄를 벌하리라!"
   },
   Voice_116964_AwakerVoiceTitle = {
     Text = "특수 스킬·1"
   },
   Voice_116965_AwakerVoiceContent = {
-    Text = "악을 처벌하라!"
+    Text = "죄를 벌하리라!"
   },
   Voice_116965_AwakerVoiceTitle = {
     Text = "특수 스킬·2"
   },
   Voice_117791_AwakerVoiceContent = {
-    Text = "나는 그녀가 물건을 훔치는 능력이 있다는 것을 인정하지만, 숙녀는 그런 비열한 수법을 쓸 필요는 없어. 내가 원하는 것은 모두가 「자발적으로」 나에게 주면 되는 거 아닌가?"
+    Text = "젠킨의 도둑질 솜씨는 확실히 일품이긴 해. 하지만, 숙녀인 내게 그런 비겁한 짓꺼리는 필요 없어! 내가 원하는 건 모두 「자진해서」 바쳐주는 거니까!"
   },
   Voice_117791_AwakerVoiceTitle = {
     Text = "잡담·젠킨에 대해"
   },
   Voice_117791_UnlockDesc = {
-    Text = "깨어남체「젠킨」획득 후 개방"
+    Text = "각성체 「젠킨」 획득 후 해제"
   },
   Voice_117792_AwakerVoiceContent = {
-    Text = "하하하, 내꺼, 내꺼, 미사그의 모든 사탕은 내꺼야! 더 이상 기다릴 거 없고, 나와 함께 가서 바로 런티니언의 모든 사탕 가게를 정복하자!"
+    Text = "우하하하하! 미사그의 사탕은, 마녀인 이 머피 님께서 전부 다 접수하도록 할게~ 뭘 그리 꾸물거리는 거야, 하인 주제에?! 지금 바로 론디니움 과자 가게를 정복하러 가자니까!"
   },
   Voice_117792_AwakerVoiceTitle = {
     Text = "계령·개화"
   },
   Voice_117792_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "계령 등급 15 달성 시 해제"
   },
   Voice_117793_AwakerVoiceContent = {
-    Text = "에에, 안 줄거야? 그럼, 진심으로 가지러 간다?"
+    Text = "엥, 안 준다고?! ……그럼, 진심으로 가지러 간다!"
   },
   Voice_117793_AwakerVoiceTitle = {
     Text = "초월 폭발·2"
   },
   Voice_117794_AwakerVoiceContent = {
-    Text = "저기, 이 사탕, 대체 어떻게 안쪽을 채운 걸까? 틈새나 바늘구멍 하나 찾을 수 없는데. 이런 과자를 발명한 사람을 미사그의 레스토랑에 스카우트해서, 매일 새로운 과자를 만들게 하면 어때?"
+    Text = "저기, 이 사탕 안의 필링은 도대체 어떤 방식으로 채워 넣은 걸까? 틈새나 바늘구멍조차 보이지 않는데 말이지. 이걸 발명한 사람을 미사그 레스토랑에 스카우트해서 매일 신작 디저트를 만들게 하면 좋을 거 같은데!"
   },
   Voice_117794_AwakerVoiceTitle = {Text = "승격·2"},
   Voice_117795_AwakerVoiceContent = {
-    Text = "너는 마녀의 화를 샀다!"
+    Text = "마녀를 화나게 했다 이거지?!"
   },
   Voice_117795_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_117796_AwakerVoiceContent = {
-    Text = "이전에는 사탕이 케이크보다 너무 단순하고 우아하지 않다고 생각했지만, 이제 보니, 나는 이 형형색색의 플라스틱 종이 속의 작은 것들을 과소평가했던 것 같아. 특히 케이크와 비교하면, 이 사탕의 유통 기한은 훨씬 길어, 필요한 만큼 쌓아두어도 상하지 않으니, 정말로 집을 가득 채우고 싶어!"
+    Text = "과거의 나는 사탕은 케이크에 비하면 싸구려인데다 우아함과는 거리가 멀다고 생각했었어. 그런데 사탕은 케이크와 달리 보관도 용이하고, 방에 한가득 비축해둘 수도 있잖아! 이 형형색색의 포장 안에 감춰진 가능성을…… 얕보고 있었던 거지! 그래! ……그거야! 벽부터 바닥, 천장까지 모두 사탕으로 싹 도배해 버리자!"
   },
   Voice_117796_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
   },
   Voice_117797_AwakerVoiceContent = {
-    Text = "너는 새로운 사탕을 찾았니? 나에게 보여줘… 뭐야, 이 반지 사탕은 너무 웃기게 생겼어, 어떻게 계란처럼 큰 다이아몬드 반지가 있어! 잠깐, 너가 나에게 반지를 준다는 건 무슨 뜻이야? 분명하게 말해줘!"
+    Text = "새로운 사탕을 찾아냈다고? 어디 한 번 볼까…… 이 사탕 반지는 뭐야! 달걀만 한 다이아라니. 웃다가 속 뒤집히겠네, 진짜…… 잠, 잠깐만! 나한테 이 반지를 선물로 주겠다고? ……정신 나갔어?! 제대로 해명하는 게 좋을 거야!"
   },
   Voice_117797_AwakerVoiceTitle = {
     Text = "동조율·4"
   },
   Voice_117797_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨 8 달성 시 해제"
   },
   Voice_117798_AwakerVoiceContent = {
-    Text = "마녀의 곁에는 종종 신비로운 검은 고양이가 따른다고 들었어, 캠퍼스의 그 길고양이를 선택하는 건 정말 숙녀의 체면에 안 맞으니, 결정을 했어, 너에게 고양이 귀 머리띠를 쓰게 해서 내 작은 검은 고양이가 되어줘."
+    Text = "듣자 하니 마녀 곁에 검은 고양이 사역마가 따라다닌다는 모양이던데. 하지만, 그 학교 길냥이를 데리고 다니자니, 숙녀로서의 내 체면이 완전 구겨질 게 뻔해…… 그럼… 결정! 너, 냥이 머리띠 써! 지금부터 널 내 사역마로 임명해 줄 테니까."
   },
   Voice_117798_AwakerVoiceTitle = {
     Text = "동조율·3"
   },
   Voice_117798_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 달성 시 해제"
   },
   Voice_117799_AwakerVoiceContent = {
-    Text = "저항해도 소용없어."
+    Text = "저항해 봤자 백해무익이라고!"
   },
   Voice_117799_AwakerVoiceTitle = {Text = "스킬·2"},
-  Voice_117800_AwakerVoiceContent = {
-    Text = "덜 덜 덜!"
-  },
+  Voice_117800_AwakerVoiceContent = {Text = "메롱~!"},
   Voice_117800_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_117801_AwakerVoiceContent = {
-    Text = "세상에 정말로 마녀가 있을까? 그들은 사람 그림자도 없는 숲에 혼자 살고, 누가 그들을 위해 요리하고, 빨래하고, 디저트를 준비해줄까? 오후 차라도 먹지 못한다면, 그런 삶은 무슨 의미가 있을까, 생각만 해도 견딜 수 없어."
+    Text = "……마녀라는 게 정말 있기는 한 걸까? 인적도 없는 숲에서 고독하게 살아가고 있다 뭐시기 거리던데. 그럼 식사나 빨래, 간식 준비는 누가 해줘?! 오후에 차 한 잔 즐길 수 없는 인생이라니…… 생각만 해도 닭살 돋아."
   },
   Voice_117801_AwakerVoiceTitle = {
     Text = "동조율·1"
   },
   Voice_117801_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2 달성 시 해제"
   },
   Voice_117802_AwakerVoiceContent = {
-    Text = "마녀가 왔다!"
+    Text = "마녀, 등장~!"
   },
   Voice_117802_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_117803_AwakerVoiceContent = {
-    Text = "너는 초콜릿이 더 있니? 좋다, 다 내게 줘. 왜 그래? 네 물건은 내 물건이다, 이건 정당한 것이 아니냐?"
+    Text = "어라, 초콜릿도 가지고 있잖아? 전부 내게 가져오도록! 뭐야, 불만으로 가득 찬 그 말투 꼬라지는. 네 건 모두 내 거나 마찬가지니까, 당연한 거 아니야?"
   },
   Voice_117803_AwakerVoiceTitle = {
     Text = "계령·응시"
   },
   Voice_117803_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "계령 등급 2 달성 시 해제"
   },
   Voice_117804_AwakerVoiceContent = {
-    Text = "너는 내가 가장 좋아하는 사탕이 뭐냐고? 생각해 볼게, 헤이즐넛 크런치의 여운이 진짜 향기롭고, 카라멜 초콜릿도 맛있으며, 크림이 들은 딸기 젤리, 포도 젤리의 식감도 흥미롭고, 긴 긴 라면처럼 늘어나는 맥주 설탕도 있다, 색깔은 꿀처럼 예쁘고… 안 되겠다, 고르는 게 불가능해, 각 사탕마다 다 저마다의 매력이 있으니, 어쨌든 퍼킨 바구니가 있으니까, 나는 전부 가져가면 될 거야!"
+    Text = "최애 사탕이 뭐냐고? 어디 보자…… 헤이즐넛 프랄린은 먹고 난 뒤에 남는 풍미가 예술이고, 캐러멜 초콜릿도 자꾸만 생각나. 그리고, 과일이 들어간 소프트 캔디는 식감이 재미있고, 미즈아메는 벌꿀처럼 아리따우면서, 또 휘휘 말아 놀 수 있는 게…… 아, 진짜! 다 최애인데 여기서 뭘 고르라고! 어차피 호박 바구니는 많으니까, 전~부 가져갈게!"
   },
   Voice_117804_AwakerVoiceTitle = {
     Text = "계령·통달"
   },
   Voice_117804_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "계령 등급 7 달성 시 해제"
   },
   Voice_117805_AwakerVoiceContent = {
-    Text = "내 인생 목표는 세상에 있는 모든 사탕을 먹어보는 것이야. 세상에 이렇게 많은 종류의 사탕이 기다리고 있는 생각만으로도 매일 아침 일어나는 것에 대한 힘이 생겨. 너는 케이크라고 말하니? 케이크도 내 또 다른 인생 목표야."
+    Text = "내 인생 목표는 세상의 모든 사탕을 전부 다 먹어 치우는 거야! 아직 파헤치지 못 한 수많은 사탕을 생각하면, 아침이 오는 게 두근대고 설레. 엥…… 케이크? 그건 사탕이랑 또 다르지."
   },
   Voice_117805_AwakerVoiceTitle = {
     Text = "계령·구축"
   },
   Voice_117805_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "계령 등급 11 달성 시 해제"
   },
   Voice_117806_AwakerVoiceContent = {
-    Text = "그를 아기처럼 보인다고 해도, 실타래상 나이는 이미 땅에 들어갈 나이인데, 사탕은커녕 어떤 살아있는 것이 좋아하는 것도 그에게는 흥미가 없다. 그러니 그에게 주려던 사탕은 전부 나에게 줘라, 나는 그것들을 가장 헛되게 하지 않을 사람이다."
+    Text = "그 사람, 겉보기엔 아이 같아 보여도 이미 무덤에 들어가도 이상하지 않은 나이라 그런가…… 사탕은 물론이고 인간이라면 기뻐할 만한 일에는 관심이 1도 없어 보여…… 그래서, 그 사람이 먹을 사탕의 몫까지 내가 전부 맡아줄게! 이러니저러니 해도, 사탕을 가장 맛있게 즐길 수 있는 사람은 나밖에 없으니까!"
   },
   Voice_117806_AwakerVoiceTitle = {
     Text = "잡담·툴루에 대해"
   },
   Voice_117806_UnlockDesc = {
-    Text = "깨어남체「툴루」획득 후 개방"
+    Text = "각성체 「툴루」 획득 후 해제"
   },
   Voice_117807_AwakerVoiceContent = {
-    Text = "만약 내가 마녀가 된다면, 반드시 호화로운 궁전에서 사는 마녀가 되고, 궁전은 시끌벅적해야 하고, 매일 나를 위해 각각 다른 케이크와 사탕을 만들 요리사를 열 명 구해다 줘야 해…… 당신이 말하는 그 공주라고? 어때, 나는 공주 마녀가 될 수 있어!"
+    Text = "만약 내가 마녀가 된다면, 무조건 화려한 궁전에서 살고 말 거야! 북적북적한 성 안에서 일류 셰프를 10명이나 모아 매일 다른 종류의 케이크와 사탕을 만들게 하고…… 뭐? 그건 마녀가 아니고 공주라고? 공주 마녀가 될 수도 있지, 뭘 그래!"
   },
   Voice_117807_AwakerVoiceTitle = {
     Text = "동조율·2"
   },
   Voice_117807_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨 4 달성 시 해제"
   },
   Voice_117808_AwakerVoiceContent = {
-    Text = "이봐, 빨리 여러 가지 치약을 더 준비해 줘, 없다고, 나는 그렇게 많은 사탕을 먹지 않았어, 나는 충치가 없어, 단지 밤에 자는 동안 조금 아플 뿐이야……"
+    Text = "어이! 서둘러서 맛있는 치약 좀 이것저것 준비해 봐! ……딱히, 사탕을 많이 먹었다던가 그런 건 아닌데…! 충치라니…… 뭔 소리를 하는 거야! 근데…… 밤에 잘 때, 아주, 아주 조그음…… 이가 시큰시큰하긴 해……"
   },
   Voice_117808_AwakerVoiceTitle = {
     Text = "잡담·사탕에 대해"
   },
   Voice_117809_AwakerVoiceContent = {
-    Text = "미사그 식당의 규칙이 자주 짜증날지라도, 그들이 만드는 디저트의 기술은 음... 그럭저럭 괜찮은 것 같아요."
+    Text = "미사그 레스토랑 규칙, 참 마음에 안 든다 말이야. 하지만, 셰프의 제과 실력은…… 아암…… 뭐, 합격이라고 할 수 있지."
   },
   Voice_117809_AwakerVoiceTitle = {
     Text = "잡담·미사그 대학에 대해"
   },
   Voice_117810_AwakerVoiceContent = {
-    Text = "이 세상에는 많은 어두운 곳, 끔찍한 곳이 존재합니다. 세계의 멸망을 걱정할 시간이라면 그 전에 사탕을 더 많이 먹는 것이 낫습니다."
+    Text = "이 세상은 어둡고 기분 나쁜 것들 투성이야. 세상의 종말을 걱정하는 것보다 사탕을 잔뜩 즐기는 편이 훨씬 더 가치 있다고."
   },
   Voice_117810_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
   },
-  Voice_117811_AwakerVoiceContent = {Text = "아파!"},
+  Voice_117811_AwakerVoiceContent = {
+    Text = "아파라…!"
+  },
   Voice_117811_AwakerVoiceTitle = {Text = "피격·3"},
   Voice_117812_AwakerVoiceContent = {
-    Text = "지금은 그 양털 카펫, 원양 블랙 펄 목걸이, 동양 실타래크 잠옷은 없어졌지만, 매일 설탕 가득한 방에서 깨어나면 손을 뻗으면 가득 찬 호박 바구니를 만질 수 있는 삶, 아마도 이것이 행복의 진정한 모습일 것입니다…… 요, 그렇게 자랑스럽게 웃지 마세요. 이 아가씨를 계속 섬겨야 하니 더 노력해야 해요!"
+    Text = "이제는 울 카펫도, 흑진주 목걸이도, 실크로 된 잠옷도 없지만…… 눈을 뜨면 사탕에 둘러싸여 있고, 호박 바구니는 언제나 가득 찬 이런 생활이야말로 행복이라는 거겠지…… 아니! 왜 자꾸 히죽히죽 웃고 난리야…… 너무 들뜨지는 말라고! 너 같은 건 앞으로도 계속, 계에속, 나의 하인일 뿐이니까!"
   },
   Voice_117812_AwakerVoiceTitle = {
     Text = "동조율·5"
   },
   Voice_117812_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨 10 달성 시 해제"
   },
   Voice_117813_AwakerVoiceContent = {
-    Text = "미사그도 무의미한 짓을 하네. 나의 사탕 사냥을 방해하다니. 결국 이렇게 내 입으로 들어오게 되어 있는데."
+    Text = "미사그도 참 별 짓을 다하네, 내 사탕 사냥을 방해하다니 말이야! 결국 이렇게 내 입으로 들어오게 되어 있는데…… 후훗!"
   },
   Voice_117813_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_117814_AwakerVoiceContent = {
-    Text = "무엇을 하려고? 내 사탕이 먹고 싶으신가? 흥흥, 그렇게 좋다면 관대하게 주도록 해, 자, 마녀님이라고 한 번 외쳐봐!"
+    Text = "뭐? 내 사탕이 먹고 싶다고? 흐음, 네 태도에 따라서 내가 은혜를 베풀어 줄지도 모르는 일이지? 자, 『마녀님』이라 불러봐!"
   },
   Voice_117814_AwakerVoiceTitle = {
     Text = "잡담·터치"
   },
   Voice_117815_AwakerVoiceContent = {
-    Text = "이걸 강도로 부를 수는 없습니다. 나는 단지 숙녀의 귀한 권리를 행사하는 것뿐이죠."
+    Text = "누가 강도라는 거야?! 흥, 이런 건 숙녀의 당연한 권리라고!"
   },
   Voice_117815_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_117816_AwakerVoiceContent = {
     Text = "정의의 사탕 마녀, 등장! 모든 길잃은 사탕들이여, 있어야 할 곳으로 돌아가라!"
@@ -443,107 +443,103 @@ local Text_Voice = readonly({
     Text = "조사 개시"
   },
   Voice_117817_AwakerVoiceContent = {
-    Text = "아이 참, 쪼잔하기는! 나중에 기억해두라고!"
+    Text = "아니! 아니!!! 이렇게 쪼잔하게 굴기야?! 나중에 기억해 두라고!!"
   },
   Voice_117817_AwakerVoiceTitle = {
     Text = "조사 중단"
   },
   Voice_117818_AwakerVoiceContent = {
-    Text = "왜 그 쥐가 당당하게 사탕을 훔쳐갈 수 있는데 나는 안 되는 거야? 당신들은 숙녀를 대상으로 하고 있어! 불경스러운 짓이야!"
+    Text = "저 찍찍이는 당당하게 사탕을 훔쳐 가고, 숙녀인 난 왜 안 되는 건데?! 이건 명백한 차별이야! 불미스러워!"
   },
   Voice_117818_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
   },
   Voice_117819_AwakerVoiceContent = {
-    Text = "에에, 안 줄거야? 그럼, 진심으로 가지러 간다?"
+    Text = "엥?! 안 줄 거야?! ……그럼, 진심으로 가지러 간다!"
   },
   Voice_117819_AwakerVoiceTitle = {
     Text = "초월 폭발"
   },
   Voice_117820_AwakerVoiceContent = {
-    Text = "사탕을 드릴게요!"
+    Text = "사탕을 선사해 줄게!"
   },
   Voice_117820_AwakerVoiceTitle = {Text = "타격·2"},
   Voice_117821_AwakerVoiceContent = {
-    Text = "저 식당의 웨이터들과 비교하면, 당신이 제일 이해심이 깊네요. 저를 위해 특별히 사탕을 준비해 주셔서 감사합니다. 더 열심히 해 주세요, 제 전용 하인님."
+    Text = "레스토랑 웨이터에 비하면, 확실히 네가 센스가 좋네. 날 위한 사탕을 준비해 두다니, 역시 내 하인이야!"
   },
   Voice_117821_AwakerVoiceTitle = {
     Text = "계령·관찰"
   },
   Voice_117821_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "계령 등급 1 달성 시 해제"
   },
-  Voice_117822_AwakerVoiceContent = {
-    Text = "덜 덜 덜!"
-  },
+  Voice_117822_AwakerVoiceContent = {Text = "메롱~!"},
   Voice_117822_AwakerVoiceTitle = {Text = "방어·2"},
-  Voice_117823_AwakerVoiceContent = {
-    Text = "과합니다!"
-  },
+  Voice_117823_AwakerVoiceContent = {Text = "너무해!"},
   Voice_117823_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_117824_AwakerVoiceContent = {
-    Text = "나를 뭐하려고 막고 있나요? 나의 충실타래한 하인으로서, 당신은 마땅히 나의 모든 사탕을 빼앗아…… 가져와야 하지 않나요?"
+    Text = "저리 좀 가! 네가 내 하인이라고? 그렇다면, 나 대신 사탕을 전부 빼앗아 가는 게…… 아니라 가져와야 하는 거 아니야?!"
   },
   Voice_117824_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
   },
   Voice_117825_AwakerVoiceContent = {
-    Text = "움직이지 마, 나는 사탕 마녀야! 얌전히 사탕을 넘기도록 해! 안 그러면... 어떻게 되도 모른다구!"
+    Text = "움직이지 마, 나는 사탕 마녀야! 자, 얌전히 사탕을 넘기도록 해! 안 그러면…… 어떻게 돼도 난 모르는 일이다?"
   },
-  Voice_117825_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_117825_AwakerVoiceTitle = {Text = "각성"},
   Voice_117826_AwakerVoiceContent = {
-    Text = "폭신폭신, 바삭바삭, 끈적끈적, 푸석푸석. 우유 맛, 과일 맛, 견과류 맛, 초콜릿 맛! ...아아, 내가 모르는 사탕이 이렇게 많다니! 결정했어, 매주 할로윈을 개최하는 거야! 안 된다는 말은 하면 안 돼!"
+    Text = "폭신폭신, 바삭바삭, 끈적끈적, 푸석푸석…… 우유 맛, 과일 맛, 견과류 맛, 초콜릿 맛까지! 아, 내가 모르는 사탕이 이리 많았다니! ……결정했어! 매주 『할로윈』을 개최하는 거야! 거절은 거절이야!"
   },
   Voice_117826_AwakerVoiceTitle = {Text = "승격·3"},
-  Voice_117827_AwakerVoiceContent = {Text = "으우우."},
+  Voice_117827_AwakerVoiceContent = {
+    Text = "(흐느끼는 소리)"
+  },
   Voice_117827_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_117828_AwakerVoiceContent = {
-    Text = "위대한 마녀는 반드시 승리한다구! 사탕의 신에게 축복받은 내가 모든 사탕을 지킬 거야! 아하하하하!"
+    Text = "위대한 마녀는 반드시 승리하는 법! 사탕의 신에게 축복받은 내가 모든 사탕을 지킬 거야! 아하하하하!"
   },
   Voice_117828_AwakerVoiceTitle = {
     Text = "조사 성공"
   },
   Voice_117829_AwakerVoiceContent = {
-    Text = "저항해도 소용없어."
+    Text = "저항해 봐야 소용없어!"
   },
   Voice_117829_AwakerVoiceTitle = {Text = "스킬·4"},
   Voice_117830_AwakerVoiceContent = {
-    Text = "모든 사탕은 내 것이 될 운명이라구!"
+    Text = "모든 사탕은 내 것이 될 운명이니까!"
   },
   Voice_117830_AwakerVoiceTitle = {
     Text = "광기 폭발·2"
   },
   Voice_117831_AwakerVoiceContent = {
-    Text = "그 아이는 너무 순 obedient해서 무섭기까지 했다. 네가 그녀에게 사탕을 달라고 하면, 그녀는 주고, 심지어 자신에게는 하나도 남기지 않았다. 그래서 사람들은 오히려 미안해하게 만든다... 헉헉, 나는 말했어, 그녀가 이렇게 알아차린다면, 자비로운 마녀는 당연히 그녀에게 몇 개를 보상으로 남겨줄 것이다."
+    Text = "그 애는 무서울 정도로 순한 거 같네. 사탕이 먹고 싶다고 했더니, 자기 몫까지 하나도 안 남기고 전부 주겠다고 하니 말이야…… 신, 신경 쓰는 거 아니야! 그 마음씨를 봐서, 자비로운 마녀로서 조금 나눠줬을 뿐이라고!"
   },
   Voice_117831_AwakerVoiceTitle = {
     Text = "잡담·릴리에 대해"
   },
   Voice_117831_UnlockDesc = {
-    Text = "깨어남체「릴리」획득 후 개방"
+    Text = "각성체 「릴리」 획득 후 해제"
   },
   Voice_117832_AwakerVoiceContent = {
-    Text = "너는 마녀의 화를 샀다!"
+    Text = "마녀를 화나게 하지 말라고!"
   },
   Voice_117832_AwakerVoiceTitle = {Text = "스킬·1"},
-  Voice_117833_AwakerVoiceContent = {
-    Text = "나는 화가 났다!"
-  },
+  Voice_117833_AwakerVoiceContent = {Text = "화났어!"},
   Voice_117833_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_117834_AwakerVoiceContent = {
-    Text = "모든 사탕은 내 것이 될 운명이라구!"
+    Text = "모든 사탕은 내 것이 될 운명이니까!"
   },
   Voice_117834_AwakerVoiceTitle = {
     Text = "광기 폭발"
   },
   Voice_117835_AwakerVoiceContent = {
-    Text = "너는 뭐라고, 이 솜사탕을 구워먹을 수 있다고? 헉, 뜨끈뜨끈하고 쫀득쫀득한 게 맛있을까? 한번 맛보게 해줄래? 좋아, 그러면 비록 어깨 힘을 잃으면서 맛보아야겠다, 네가 나를 속이기라도 한다면… 음?! 이 바삭바삭하고 부드러운 식감, 정말 맛있네!"
+    Text = "……솜, 솜사탕을 구워서 먹는다고?! 너무 뜨겁고 끈적거려서 별로일 거 같은데…? ……그렇게까지 말한다면야, 한 입만 먹어줄게. 거짓말이면 진짜 용서 안 할 거야… 엥?! 이 바삭하고 부드러운 식감은 대체 뭐야…… 완전 맛있잖아!"
   },
   Voice_117835_AwakerVoiceTitle = {
     Text = "계령·숙고"
   },
   Voice_117835_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "계령 등급 3 달성 시 해제"
   },
   Voice_122115_AwakerVoiceContent = {
     Text = "허망도, 도착도, 모두 정해진 운명대로!"
@@ -692,7 +688,7 @@ local Text_Voice = readonly({
   },
   Voice_123785_AwakerVoiceTitle = {Text = "승격·2"},
   Voice_123786_AwakerVoiceContent = {
-    Text = "실타래패네... 그럴 줄 알았어. 인생은 오르막도 있고 내리막도 있다지만, 솔직히 내리막이 훨씬 많잖아. 이제 슬슬 익숙해져야 하는데... 그래도, 그... 고마워. 나 때문에 여러 가지로 애써줘서."
+    Text = "실패네... 그럴 줄 알았어. 인생은 오르막도 있고 내리막도 있다지만, 솔직히 내리막이 훨씬 많잖아. 이제 슬슬 익숙해져야 하는데... 그래도, 그... 고마워. 나 때문에 여러 가지로 애써줘서."
   },
   Voice_123786_AwakerVoiceTitle = {
     Text = "계령·구축"
@@ -709,7 +705,7 @@ local Text_Voice = readonly({
   Voice_123788_AwakerVoiceContent = {
     Text = "안녕안녕~ 무셰트야. 조사단 소속의...아, 이젠 아니었지. 그럼, 다시 한 번――나는 무셰트야. 그냥 귀여운 여자아이랍니다~!"
   },
-  Voice_123788_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_123788_AwakerVoiceTitle = {Text = "각성"},
   Voice_123789_AwakerVoiceContent = {Text = "비켜!"},
   Voice_123789_AwakerVoiceTitle = {Text = "방어·2"},
   Voice_123790_AwakerVoiceContent = {
@@ -723,7 +719,7 @@ local Text_Voice = readonly({
   },
   Voice_123791_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_123792_AwakerVoiceContent = {
-    Text = "이세계 돌아다니는 거, 은근 중독된다니까! 강한 깨어남체에, 무서운 융식, 거기다 정체불명의 신까지! 평범한 사회에서 벗어난 해방감이 이런 건가? 진짜 최고야!"
+    Text = "이세계 돌아다니는 거, 은근 중독된다니까! 강한 각성체에, 무서운 융식, 거기다 정체불명의 신까지! 평범한 사회에서 벗어난 해방감이 이런 건가? 진짜 최고야!"
   },
   Voice_123792_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -739,7 +735,7 @@ local Text_Voice = readonly({
   },
   Voice_123794_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_123795_AwakerVoiceContent = {
-    Text = "뭐, 인생엔 실타래패 한두번 정도... 있어도 될 리가 없잖아~!! 너희들 전부, 목 씻고 기다리라고!!"
+    Text = "뭐, 인생엔 실패 한두번 정도... 있어도 될 리가 없잖아~!! 너희들 전부, 목 씻고 기다리라고!!"
   },
   Voice_123795_AwakerVoiceTitle = {
     Text = "조사 중단"
@@ -757,7 +753,7 @@ local Text_Voice = readonly({
     Text = "잡담·살바도르에 대해"
   },
   Voice_123797_UnlockDesc = {
-    Text = "깨어남체 「살바도르」 획득 후 개방"
+    Text = "각성체 「살바도르」 획득 후 개방"
   },
   Voice_123798_AwakerVoiceContent = {
     Text = "헤에, 꽤 하잖아."
@@ -767,10 +763,10 @@ local Text_Voice = readonly({
     Text = "후우, 이제야 본성을 드러낼 수 있겠네... 만족할 때까지, 자~안뜩 놀아줄게."
   },
   Voice_123799_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_123800_AwakerVoiceContent = {
-    Text = "저기, 아직 안 끝난 거야? 여기 실타래론티랑 안달루시아 츄러스도 나쁘진 않은데, 레이븐로그식 생선 조림이랑 갓 내린 헤이즐넛 카바 차가 너무 그립다니까."
+    Text = "저기, 아직 안 끝난 거야? 여기 실론티랑 안달루시아 츄러스도 나쁘진 않은데, 레이븐로그식 생선 조림이랑 갓 내린 헤이즐넛 카바 차가 너무 그립다니까."
   },
   Voice_123800_AwakerVoiceTitle = {
     Text = "계령·숙고"
@@ -783,7 +779,7 @@ local Text_Voice = readonly({
   },
   Voice_123801_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_123802_AwakerVoiceContent = {
-    Text = "사실타래 말이야, 당분간 이 세계에 남아 있는 것도 나쁘지 않을 것 같더라. 여기서 보고 들은 거 전부 다 기억해서, 저쪽 애들한테 이야기해줄 거야. 제목은 「무셰트의 이세계 모험기」! 어때? 완전 최고지?"
+    Text = "사실 말이야, 당분간 이 세계에 남아 있는 것도 나쁘지 않을 것 같더라. 여기서 보고 들은 거 전부 다 기억해서, 저쪽 애들한테 이야기해줄 거야. 제목은 「무셰트의 이세계 모험기」! 어때? 완전 최고지?"
   },
   Voice_123802_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -798,7 +794,7 @@ local Text_Voice = readonly({
     Text = "잡담·머피에 대해"
   },
   Voice_123803_UnlockDesc = {
-    Text = "깨어남체 「머피」 획득 후 개방"
+    Text = "각성체 「머피」 획득 후 개방"
   },
   Voice_123804_AwakerVoiceContent = {
     Text = "이 정도의 힘으로, 원래 세계로 돌아갈 수는 없겠지만... 뭐, 성장은 성장이니까."
@@ -811,7 +807,7 @@ local Text_Voice = readonly({
     Text = "잡담·카렌에 대해"
   },
   Voice_123805_UnlockDesc = {
-    Text = "깨어남체 「카렌」 획득 후 개방"
+    Text = "각성체 「카렌」 획득 후 개방"
   },
   Voice_123806_AwakerVoiceContent = {
     Text = "꺄하하! 역시 지루한 일상보다, 아드레날린 넘치는 이 순간이 나한테 더 잘 맞는다니까~!"
@@ -872,7 +868,7 @@ local Text_Voice = readonly({
   },
   Voice_126952_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_126953_AwakerVoiceContent = {
-    Text = "쾌락 속에서 태어난 그 공주는 금실타래로 수놓은 드레스를 걸치고 있었사옵니다. 상아 같은 피부와 은은히 퍼지는 달콤한 향기는 보는 이를 한순간에 사로잡았지요."
+    Text = "쾌락 속에서 태어난 그 공주는 금실로 수놓은 드레스를 걸치고 있었사옵니다. 상아 같은 피부와 은은히 퍼지는 달콤한 향기는 보는 이를 한순간에 사로잡았지요."
   },
   Voice_126953_AwakerVoiceTitle = {
     Text = "계령·관찰"
@@ -881,7 +877,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 1 도달 시 개방"
   },
   Voice_126954_AwakerVoiceContent = {
-    Text = "신자들이 같은 연극을 되풀이하는 놀이에, 그녀는 이내 싫증을 내고 말았사옵니다. 욕망에서 태어난 사랑, 사랑에서 태어난 욕망에 물들어, 상실타래과 배신에 괴로워하는 모습들... 그 어리석음과 눈물에, 그녀는 점차 질려버렸지요."
+    Text = "신자들이 같은 연극을 되풀이하는 놀이에, 그녀는 이내 싫증을 내고 말았사옵니다. 욕망에서 태어난 사랑, 사랑에서 태어난 욕망에 물들어, 상실과 배신에 괴로워하는 모습들... 그 어리석음과 눈물에, 그녀는 점차 질려버렸지요."
   },
   Voice_126954_AwakerVoiceTitle = {
     Text = "계령·숙고"
@@ -902,7 +898,7 @@ local Text_Voice = readonly({
     Text = "잡담·소렐에 대해"
   },
   Voice_126956_UnlockDesc = {
-    Text = "깨어남체 「소렐」 획득 후 개방"
+    Text = "각성체 「소렐」 획득 후 해금"
   },
   Voice_126958_AwakerVoiceContent = {
     Text = "사랑하고 계시지 않사옵니까? 그런데 어찌 둘러싸이면 두려워하시는지요? 싫어하신다 하셨지요? 그런데 어찌 잃으면 눈물을 흘리시는지요? \n어머, 소첩이 두려워지셨사옵니까? 목련의 향기가, 이해할 수 없을 만큼 달콤하게 변해버린 듯하옵니까?"
@@ -955,7 +951,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 6 도달 시 개방"
   },
   Voice_126967_AwakerVoiceContent = {
-    Text = "...이 이상 같은 짓을 되풀이하실타래 생각이라면, 소첩도 무슨 일을 저지를지 장담할 수 없사옵니다."
+    Text = "...이 이상 같은 짓을 되풀이하실 생각이라면, 소첩도 무슨 일을 저지를지 장담할 수 없사옵니다."
   },
   Voice_126967_AwakerVoiceTitle = {
     Text = "잡담·터치"
@@ -998,10 +994,10 @@ local Text_Voice = readonly({
     Text = "계령 등급 15 도달 시 개방"
   },
   Voice_126973_AwakerVoiceContent = {
-    Text = "후후… 이 모습을 똑바로 마주하실타래 수 있겠사옵니까?"
+    Text = "후후… 이 모습을 똑바로 마주하실 수 있겠사옵니까?"
   },
   Voice_126973_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_126975_AwakerVoiceContent = {
     Text = "입을 다무시지요."
@@ -1039,10 +1035,10 @@ local Text_Voice = readonly({
     Text = "잡담·릴리에 대해"
   },
   Voice_126981_UnlockDesc = {
-    Text = "깨어남체 「릴리」 획득 후 개방"
+    Text = "각성체 「릴리」 획득 후 해금"
   },
   Voice_126982_AwakerVoiceContent = {
-    Text = "상담실타래에서 일하게 해 달라 청했으나, 학원에서 거절당하고 말았사옵니다. 무엇이 문제였는지, 도무지 알 수가 없사옵니다!"
+    Text = "상담실에서 일하게 해 달라 청했으나, 학원에서 거절당하고 말았사옵니다. 무엇이 문제였는지, 도무지 알 수가 없사옵니다!"
   },
   Voice_126982_AwakerVoiceTitle = {
     Text = "일상·미사그에 대해"
@@ -1073,7 +1069,7 @@ local Text_Voice = readonly({
   Voice_126988_AwakerVoiceContent = {
     Text = "소첩은 꿈 없는 땅의 주인, 서라 하옵니다. 만일 당신께서 마음속으로 만나고 싶은 이가 있으시다면, 이 부채를 거두어 잠시 그 모습을 보여드리겠사옵니다."
   },
-  Voice_126988_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_126988_AwakerVoiceTitle = {Text = "각성"},
   Voice_127088_AwakerVoiceContent = {
     Text = "생물의 어린것이라는 것은 참으로 성가신 존재이옵니다. 보잘것없고, 약하고, 시끄럽기만 하면서도, 어느새 주변을 제 뜻대로 휘두르고 있지요. \n소첩은 떠들썩한 것은 좋아하오나, 이런 소란은 사양이옵니다. 절대로 소첩에게 가까이 두지 마시옵소서."
   },
@@ -1148,7 +1144,7 @@ local Text_Voice = readonly({
     Text = "잡담·돌에 대해"
   },
   Voice_129659_UnlockDesc = {
-    Text = "깨어남체「돌」획득 후 개방"
+    Text = "각성체 「돌」 획득 후 해금"
   },
   Voice_129660_AwakerVoiceContent = {Text = "해냈다!"},
   Voice_129660_AwakerVoiceTitle = {
@@ -1191,7 +1187,7 @@ local Text_Voice = readonly({
     Text = "헤헤, 모스! 놀 거야!"
   },
   Voice_129666_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_129667_AwakerVoiceContent = {
     Text = "큰 파도, 콰앙!"
@@ -1238,7 +1234,7 @@ local Text_Voice = readonly({
     Text = "잡담·골리아에 대해"
   },
   Voice_129676_UnlockDesc = {
-    Text = "깨어남체「골리아」획득 후 개방"
+    Text = "각성체 「골리아」 획득 후 해금"
   },
   Voice_129677_AwakerVoiceContent = {
     Text = "찾았다! 잔뜩! 반짝반짝!"
@@ -1346,7 +1342,7 @@ local Text_Voice = readonly({
     Text = "잡담·노틸라에 대해"
   },
   Voice_129693_UnlockDesc = {
-    Text = "깨어남체「노틸라」획득 후 개방"
+    Text = "각성체 「노틸라」 획득 후 해금"
   },
   Voice_129694_AwakerVoiceContent = {
     Text = "모스! 강해졌어!"
@@ -1355,7 +1351,7 @@ local Text_Voice = readonly({
   Voice_129695_AwakerVoiceContent = {
     Text = "나! 모스! 야호!"
   },
-  Voice_129695_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_129695_AwakerVoiceTitle = {Text = "각성"},
   Voice_130511_AwakerVoiceContent = {Text = "후—"},
   Voice_130511_AwakerVoiceTitle = {
     Text = "스킬·2·장전3"
@@ -1371,7 +1367,7 @@ local Text_Voice = readonly({
     Text = "잡담·위기에 대해"
   },
   Voice_133722_AwakerVoiceContent = {
-    Text = "세상 사람들의 운명은 모두 실타래에 이끌려 움직입니다…… 하지만 당신의 운명은 제가 읽어낼 수 없는 대본입니다. 기대하고 있습니다, 당신이 이 세계에 어떤 멋진 즉흥 연기를 선보일지를."
+    Text = "세상 사람들의 운명은 모두 실선에 이끌려 움직입니다…… 하지만 당신의 운명은 제가 읽어낼 수 없는 대본입니다. 기대하고 있습니다, 당신이 이 세계에 어떤 멋진 즉흥 연기를 선보일지를."
   },
   Voice_133722_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
@@ -1389,7 +1385,7 @@ local Text_Voice = readonly({
     Text = "계령·개화"
   },
   Voice_133725_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "기령등급이 15에 달성하면 해금됩니다"
   },
   Voice_133726_AwakerVoiceContent = {
     Text = "희극을 좋아하신다면,\"한여름 밤의 꿈\"이 좋은 선택입니다. 저는 특히 퍽의 교활한 헛소리를 좋아하는데, 요정들의 웃음 속에는 언제나 운명이 무심코 흘린 비밀이 숨겨져 있거든요."
@@ -1398,7 +1394,7 @@ local Text_Voice = readonly({
     Text = "계령·응시"
   },
   Voice_133726_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "기령 등급이 2를 달성하면 해금됩니다"
   },
   Voice_133727_AwakerVoiceContent = {
     Text = "이에 따르겠습니다."
@@ -1412,16 +1408,16 @@ local Text_Voice = readonly({
     Text = "운명의 비참한 죄수여, 너에게 정해진 판결을 받아들여라."
   },
   Voice_133729_AwakerVoiceTitle = {
-    Text = "초월 폭발·2"
+    Text = "초월 광기 폭발·이"
   },
   Voice_133730_AwakerVoiceContent = {
-    Text = "만상을 꿰뚫어 보는 관찰자일지라도, 자신의 각본 속에서는 서투른 배우에 불과하다. 운명의 그물을 쥐고 있으면서도 결국 실타래에 얽매이니, 이 정해진 처지 속에서 우리는 서로 다른 길을 걷고 있지만, 그 헛된 추구를 포기한 적은 없다. 어리석다 해도, 미망이라 해도, 나도 그러하고, 그녀 또한 그러하다."
+    Text = "만상을 꿰뚫어 보는 관찰자일지라도, 자신의 각본 속에서는 서투른 배우에 불과하다. 운명의 그물을 쥐고 있으면서도 결국 실선에 얽매이니, 이 정해진 처지 속에서 우리는 서로 다른 길을 걷고 있지만, 그 헛된 추구를 포기한 적은 없다. 어리석다 해도, 미망이라 해도, 나도 그러하고, 그녀 또한 그러하다."
   },
   Voice_133730_AwakerVoiceTitle = {
     Text = "한담: 타비에 대해"
   },
   Voice_133730_UnlockDesc = {
-    Text = "깨어남체 「타비」 획득 후 해제"
+    Text = "각성체 「타비」 획득 후 해제"
   },
   Voice_133731_AwakerVoiceContent = {
     Text = "뜻밖의 반전인가요?"
@@ -1434,25 +1430,25 @@ local Text_Voice = readonly({
     Text = "계령·구축"
   },
   Voice_133732_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "기령등급이 11에 도달하면 해금됩니다"
   },
   Voice_133733_AwakerVoiceContent = {
     Text = "이토록 천부적인 가창력, 하늘이 내린 목소리, 맑으면서도 뜨거운, 마치 운명의 목소리에서 비롯된 듯한……만약 내 극장에 초대할 수 있다면, 아무리 까다로운 관객이라도 감탄을 금치 못할 것이다."
   },
   Voice_133733_AwakerVoiceTitle = {
-    Text = "한담: 틴크트에 대하여"
+    Text = "잡담: 틴커트에 대해"
   },
   Voice_133733_UnlockDesc = {
-    Text = "깨어남체 「틴커트」 획득 후 해금"
+    Text = "각성체 「틴커트」 획득 후 해금"
   },
   Voice_133734_AwakerVoiceContent = {
-    Text = "당신과 나, 그 볼 수 없는 두 가닥의 운명의 실타래은 이미 단단히 얽혀 서로를 구분할 수 없게 되었고, 감옥과 길을 엮어냈습니다. 감옥의 끝도, 길의 종착점도 볼 수 없습니다. 이것이야말로 이 이야기에서 가장 매혹적인 부분입니다."
+    Text = "당신과 나, 그 볼 수 없는 두 가닥의 운명의 실선은 이미 단단히 얽혀 서로를 구분할 수 없게 되었고, 감옥과 길을 엮어냈습니다. 감옥의 끝도, 길의 종착점도 볼 수 없습니다. 이것이야말로 이 이야기에서 가장 매혹적인 부분입니다."
   },
   Voice_133734_AwakerVoiceTitle = {
     Text = "동조율·5"
   },
   Voice_133734_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨이 10에 도달하면 해금됩니다。"
   },
   Voice_133735_AwakerVoiceContent = {
     Text = "운명의 실타래이 이미 드리워졌다."
@@ -1465,7 +1461,7 @@ local Text_Voice = readonly({
     Text = "잡담·소렐에 대해"
   },
   Voice_133736_UnlockDesc = {
-    Text = "깨어남체 「소렐」을 획득한 후 해금"
+    Text = "각성체 「소렐」 획득 후 해금"
   },
   Voice_133737_AwakerVoiceContent = {
     Text = "저는 그의 연주를 들은 적이 있습니다. 그 아름다운 선율은 영혼을 뒤흔들었습니다…… 어쩌면, 그를 초대하여 제 새 작품에 운명의 교향곡 한 곡을 작곡해 달라고 해야 할까요?"
@@ -1474,7 +1470,7 @@ local Text_Voice = readonly({
     Text = "잡담·하멜른에 대해"
   },
   Voice_133737_UnlockDesc = {
-    Text = "「함린」 깨어남체 획득 후 해금"
+    Text = "각성체 「하멜른」 획득 후 해금"
   },
   Voice_133738_AwakerVoiceContent = {
     Text = "또 하나의 원만한 이야기가, 막을 내렸군요."
@@ -1487,22 +1483,22 @@ local Text_Voice = readonly({
   },
   Voice_133739_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_133740_AwakerVoiceContent = {
-    Text = "허락해 주신다면…… 당신과 저만을 위한 2인극을 엮어 보고 싶습니다. 관객도 필요 없고, 리허설도 필요 없습니다…… 다만 기대하고 있을 뿐입니다. 당신이 빛 아래 서실타래 때, 제가 볼 수 없는 그 실타래이 어떤 놀라운 약동을 보여줄지를."
+    Text = "허락해 주신다면…… 당신과 저만을 위한 2인극을 엮어 보고 싶습니다. 관객도 필요 없고, 리허설도 필요 없습니다…… 다만 기대하고 있을 뿐입니다. 당신이 빛 아래 서실 때, 제가 볼 수 없는 그 실선이 어떤 놀라운 약동을 보여줄지를."
   },
   Voice_133740_AwakerVoiceTitle = {
     Text = "동조율·4"
   },
   Voice_133740_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨이 8에 도달하면 해금됩니다"
   },
   Voice_133741_AwakerVoiceContent = {
-    Text = "불행한 무용수여, 저는 그녀의 춤사위를 목격했습니다. 그것은 파멸에 다가서는 아름다움이었으니, 매 회전마다 초록빛 불꽃을 피워 올려 운명의 실타래을 태워 없애려 했지만, 안타깝게도 결국 그 실타래에 의해 가장 처절하고 아름다운 광경으로 갈라지고 말 것입니다. 기회가 된다면, 그녀만을 위한 무용극을 한 편 써드리고 싶습니다."
+    Text = "불행한 무용수여, 저는 그녀의 춤사위를 목격했습니다. 그것은 파멸에 다가서는 아름다움이었으니, 매 회전마다 초록빛 불꽃을 피워 올려 운명의 실선을 태워 없애려 했지만, 안타깝게도 결국 그 실선에 의해 가장 처절하고 아름다운 광경으로 갈라지고 말 것입니다. 기회가 된다면, 그녀만을 위한 무용극을 한 편 써드리고 싶습니다."
   },
   Voice_133741_AwakerVoiceTitle = {
     Text = "한담: 리즈에 대하여"
   },
   Voice_133741_UnlockDesc = {
-    Text = "깨어남체 「리즈」를 획득함으로써 해금"
+    Text = "각성체 「리즈」 획득 후 해금"
   },
   Voice_133742_AwakerVoiceContent = {
     Text = "이곳에서 엮고, 이곳에서 가늠하고, 이곳에서 끊는다."
@@ -1525,10 +1521,10 @@ local Text_Voice = readonly({
     Text = "계령·관찰"
   },
   Voice_133745_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "기령 등급이 1에 도달할 때 해금됩니다"
   },
   Voice_133746_AwakerVoiceContent = {
-    Text = "저는 분명 이 날마다 반복되는 직조에 도취되어 있었습니다…… 반복되고 고요한 실타래의 움직임 속에서 수만 가지 이야기의 시작과 끝을 예견하고, 모든 운명의 막이 내리는 것을 곁에서 지켜보며, 마치 운명 너머에 초연히 서 있는 듯했습니다. 하지만 운명의 그물은 피할 수 없는 것이고, 단지 방관만 하는 것은 결국 적막할 뿐입니다. 그래서 저는 극장에 발을 들여, 역할을 연기하는 가운데, 제 손으로 자아냈으나 직접 겪어보지 못한 희비를 친히 맛보게 되었습니다."
+    Text = "저는 분명 이 날마다 반복되는 직조에 도취되어 있었습니다…… 반복되고 고요한 실선의 움직임 속에서 수만 가지 이야기의 시작과 끝을 예견하고, 모든 운명의 막이 내리는 것을 곁에서 지켜보며, 마치 운명 너머에 초연히 서 있는 듯했습니다. 하지만 운명의 그물은 피할 수 없는 것이고, 단지 방관만 하는 것은 결국 적막할 뿐입니다. 그래서 저는 극장에 발을 들여, 역할을 연기하는 가운데, 제 손으로 자아냈으나 직접 겪어보지 못한 희비를 친히 맛보게 되었습니다."
   },
   Voice_133746_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -1554,10 +1550,10 @@ local Text_Voice = readonly({
     Text = "동조율·3"
   },
   Voice_133751_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 해금"
   },
   Voice_133752_AwakerVoiceContent = {
-    Text = "이토록 집요하게 운명의 실타래을 튕기시다니…… 당신도 자신에게 속한 장을 엿보고 싶으신 건가요?"
+    Text = "이토록 집요하게 운명의 실선을 튕기시다니…… 당신도 자신에게 속한 장을 엿보고 싶으신 건가요?"
   },
   Voice_133752_AwakerVoiceTitle = {
     Text = "잡담·터치"
@@ -1573,7 +1569,7 @@ local Text_Voice = readonly({
     Text = "계령·숙고"
   },
   Voice_133754_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "기령 등급이 3에 도달하면 해금됩니다."
   },
   Voice_133755_AwakerVoiceContent = {
     Text = "정해지지 않은 결말에서도, 인과의 그물망은 벗어날 수 없는 법……"
@@ -1582,7 +1578,7 @@ local Text_Voice = readonly({
     Text = "조사 중단"
   },
   Voice_133756_AwakerVoiceContent = {
-    Text = "실타래 위에서, 저는 무지개처럼 끊임없이 흘러가는 빛의 색채를 엿보았습니다——그것은 끝없는 그물을 이어 붙이고, 무한한 세계를 펼쳐 놓으며, 무한한 가능성을 뻗어 나가게 하여, 마침내 세상에서 가장 찬란하고 아름다운 무늬를 짜냅니다. 신이든 범인이든, 영웅이든 악인이든, 모두 그 가느다란 한 올의 실타래에 조종당하며, 운명의 시선 아래 주저 없이 자신만의 결말을 향해 달려갑니다."
+    Text = "실선 위에서, 저는 무지개처럼 끊임없이 흘러가는 빛의 색채를 엿보았습니다——그것은 끝없는 그물을 이어 붙이고, 무한한 세계를 펼쳐 놓으며, 무한한 가능성을 뻗어 나가게 하여, 마침내 세상에서 가장 찬란하고 아름다운 무늬를 짜냅니다. 신이든 범인이든, 영웅이든 악인이든, 모두 그 가느다란 한 올의 실선에 조종당하며, 운명의 시선 아래 주저 없이 자신만의 결말을 향해 달려갑니다."
   },
   Voice_133756_AwakerVoiceTitle = {
     Text = "일상·미사그에 대해"
@@ -1594,16 +1590,16 @@ local Text_Voice = readonly({
     Text = "계령·통달"
   },
   Voice_133757_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "기령 등급 7에 도달하면 해금됩니다"
   },
   Voice_133758_AwakerVoiceContent = {
-    Text = "운명의 실타래은 언제나 어둠 속에서 이어져 있습니다…… 당신이 이 실타래을 건드렸고, 저 또한 흔들렸습니다."
+    Text = "운명의 실은 늘 어둠 속에서 이어져 있습니다…… 그 실을 건드렸다는 것은, 저를 건드렸다는 것과 같은 말이죠."
   },
   Voice_133758_AwakerVoiceTitle = {
     Text = "동조율·1"
   },
   Voice_133758_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2에서 해금"
   },
   Voice_133759_AwakerVoiceContent = {
     Text = "저는 언제나 판에 박힌 공연을 보고 싶지 않았습니다. 극장에 들어서는 의미는 본래 복제할 수 없는 현장을 직접 체험하는 데 있는 것인데, 만약 매 공연이 기계적인 반복에 불과하다면, 무대는 정교한 감옥이 되고, 관극 또한 이미 알고 있는 결말에 대한 권태로운 순례로 전락합니다. 그런 공연은 아무리 화려해도 영혼을 잃은 것입니다. 당신은 어떻게 생각하시나요?"
@@ -1612,30 +1608,30 @@ local Text_Voice = readonly({
     Text = "잡담·싫어하는 것"
   },
   Voice_133760_AwakerVoiceContent = {
-    Text = "운명의 실타래은 본래 제 손안에서 질서 있게 흘러가고 있었습니다…… 당신이 나타나기 전까지는. 당신의 등장이 그 궤적에 예상치 못한 파문을 일으켰습니다."
+    Text = "운명의 실은 본래 내 손바닥 안에서 질서 있게 흘렀건만… 당신의 등장이 그 궤적에 예상치 못한 파문을 일으켰군요."
   },
   Voice_133760_AwakerVoiceTitle = {
     Text = "동조율·2"
   },
   Voice_133760_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨이 4에 도달하면 해금됩니다"
   },
   Voice_133761_AwakerVoiceContent = {
     Text = "운명의 비참한 죄수여, 너에게 정해진 판결을 받아들여라."
   },
   Voice_133761_AwakerVoiceTitle = {
-    Text = "초월 폭발"
+    Text = "극한 광기 폭발"
   },
   Voice_133762_AwakerVoiceContent = {
-    Text = "나는 끝없는 실타래타래 사이에서 유일한 궤적을 짜고 있다."
+    Text = "나는 끝없는 실타래 사이에서 유일한 궤적을 짜고 있다."
   },
   Voice_133762_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_133763_AwakerVoiceContent = {
     Text = "운명의 무대 위에서, 중생은 각자의 인과 속에 등장을 기다리고, 온갖 희비가 톱니바퀴의 회전 사이에 조용히 이야기가 되어가죠……막이 올랐습니다, 수비인이여, 당신과 저 사이의 이야기가 이제부터 시작됩니다."
   },
-  Voice_133763_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_133763_AwakerVoiceTitle = {Text = "각성"},
   Voice_133764_AwakerVoiceContent = {
     Text = "분쟁이 다가왔습니다. 당신이 맡을 역할은, 그물을 찢는 영웅인가요, 아니면 운명에 순응하는 조연인가요?"
   },
@@ -1647,128 +1643,128 @@ local Text_Voice = readonly({
   },
   Voice_133765_AwakerVoiceTitle = {Text = "방어·2"},
   Voice_139865_AwakerVoiceContent = {
-    Text = "감사해요. 이 선물을 소중히 간직할게요."
+    Text = "고마워. 이 선물을 소중히 여길게."
   },
   Voice_139865_AwakerVoiceTitle = {Text = "승격·2"},
   Voice_139866_AwakerVoiceContent = {
-    Text = "깨어남체의 구조에 대해 많이 배워서, 이제 전문가라고 할 수 있어. 하지만 은심 속의 「영성」이라는 건, 아직 좀 잘 모르겠어……"
+    Text = "각성체의 구조에 대해 많이 배워서, 이제 전문가라고 할 수 있어. 하지만 은심 속의 「영성」이라는 건, 아직 좀 잘 모르겠어……"
   },
   Voice_139866_AwakerVoiceTitle = {
     Text = "계령·구축"
   },
   Voice_139866_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "기령등급이 11에 도달하면 해금됩니다"
   },
   Voice_139867_AwakerVoiceContent = {
-    Text = "이것이, 새로운 세계의 시작……"
+    Text = "이게 바로, 새로운 세계의 첫걸음……"
   },
   Voice_139867_AwakerVoiceTitle = {
     Text = "광기 폭발"
   },
   Voice_139868_AwakerVoiceContent = {
-    Text = "나는 그런 것도 할 수 있어. 다른 생물의 몸을 재구성한다든지, 조정한다든지……"
+    Text = "나는 그런 것도 할 수 있어. 다른 생물의 몸을 재조립한다던가, 조정한다던가……"
   },
   Voice_139868_AwakerVoiceTitle = {
     Text = "계령·관찰"
   },
   Voice_139868_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "기령 등급이 1에 도달할 때 해금됩니다"
   },
   Voice_139869_AwakerVoiceContent = {
-    Text = "어디를 어떻게 조정해야 하는지는 생물 종류마다 다 다르니까, 제대로 공부하지 않으면 안 돼."
+    Text = "어디를 어떻게 해야 좋을지에 대한 건, 그 생물이 어떻냐에 따라 다르기 때문에 제대로 공부하지 않으면 안 돼."
   },
   Voice_139869_AwakerVoiceTitle = {
     Text = "계령·응시"
   },
   Voice_139869_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "기령 등급이 2를 달성하면 해금됩니다"
   },
   Voice_139870_AwakerVoiceContent = {
-    Text = "무섭지 않아, 내 모습? 에잇, 좀 심심하네……"
+    Text = "내가 무섭지 않은 거야? 아, 아… 재미없네……"
   },
   Voice_139870_AwakerVoiceTitle = {
     Text = "잡담·터치"
   },
   Voice_139871_AwakerVoiceContent = {
-    Text = "누구도 우리를 방해하게 두지 않을 거야"
+    Text = "누구라도 우리를 방해하게 두지 않을 거야!"
   },
   Voice_139871_AwakerVoiceTitle = {Text = "스킬·1"},
   Voice_139872_AwakerVoiceContent = {
-    Text = "준비됐어요."
+    Text = "나는 언제라도 준비돼있어."
   },
   Voice_139872_AwakerVoiceTitle = {
     Text = "조사 개시"
   },
   Voice_139873_AwakerVoiceContent = {
-    Text = "생물은 정말 다양성이 넘치네. 더 알고 싶어!"
+    Text = "생물이라는 건 정말 다양성이 넘치는 거 같네. 더 많이 알아가고 싶어!"
   },
   Voice_139873_AwakerVoiceTitle = {
     Text = "조사 중단"
   },
   Voice_139875_AwakerVoiceContent = {
-    Text = "사야랑 같이 놀래?"
+    Text = "사야랑 같이 놀고 싶어?"
   },
   Voice_139875_AwakerVoiceTitle = {Text = "타격·2"},
-  Voice_139876_AwakerVoiceContent = {Text = "아!"},
+  Voice_139876_AwakerVoiceContent = {Text = "아윽!"},
   Voice_139876_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_139877_AwakerVoiceContent = {
-    Text = "이것이, 새로운 세계의 시작……"
+    Text = "이게 바로, 새로운 세계의 첫걸음……"
   },
   Voice_139877_AwakerVoiceTitle = {
     Text = "광기 폭발·2"
   },
   Voice_139878_AwakerVoiceContent = {
-    Text = "배불러요, 잘 먹었습니다!"
+    Text = "엄청 배불러, 잘 먹었어!"
   },
   Voice_139878_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_139880_AwakerVoiceContent = {
-    Text = "수밀인, 누군가를 사랑한 적 있어? 누군가를 그리워한 적 있어?"
+    Text = "저기, 수호자. 너는 지금까지 누군가를 사랑해본 적 있어? 누군가를 마음 속에 담아둔 적이 있었을까?"
   },
   Voice_139880_AwakerVoiceTitle = {
     Text = "동조율·4"
   },
   Voice_139880_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨이 8에 도달하면 해금됩니다"
   },
   Voice_139881_AwakerVoiceContent = {Text = "으잇!"},
   Voice_139881_AwakerVoiceTitle = {Text = "피격·3"},
   Voice_139882_AwakerVoiceContent = {
-    Text = "여기입니까?"
+    Text = "여기려나?"
   },
   Voice_139882_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_139883_AwakerVoiceContent = {
-    Text = "수고했어! 좋은 수확이 있었어?"
+    Text = "수고했어! 수확 괜찮은 게 있었어?"
   },
   Voice_139883_AwakerVoiceTitle = {
     Text = "조사 성공"
   },
   Voice_139884_AwakerVoiceContent = {
-    Text = "여러 가지 검증을 한 끝에, 대충 알게 됐어. 각 깨어남체가 가진 「영성」은 완전히 달라. 그리고 내 은심 속의 영성은 「사랑」인 것 같아."
+    Text = "여러 가지 검증을 한 끝에, 대충 알게 됐어. 각 각성체가 가진 「영성」은 완전히 달라. 그리고 내 은심 속의 영성은 「사랑」인 것 같아."
   },
   Voice_139884_AwakerVoiceTitle = {
     Text = "계령·개화"
   },
   Voice_139884_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "기령등급이 15에 달성하면 해금됩니다"
   },
   Voice_139885_AwakerVoiceContent = {
     Text = "어때, 깜짝 놀랐지?"
   },
   Voice_139885_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_139886_AwakerVoiceContent = {
-    Text = "이건 너에게 주는, 마지막 선물이야."
+    Text = "이게 바로, 내가 네게 주는 마지막 선물이야."
   },
   Voice_139886_AwakerVoiceTitle = {
-    Text = "초월 폭발"
+    Text = "극한 광기 폭발"
   },
   Voice_139887_AwakerVoiceContent = {
-    Text = "「이 별들 중 어딘가에서, 내 꽃이 피어나고 있어……」라고 말했대요.\n너도 비슷한 말을 한 적 있는 것 같은데."
+    Text = "「그저 평범한 이 별에서, 내 꽃이 피어나고 있어……」라고 하더라.\n너도 비슷한 말을 한 적 있었던 느낌이 드네."
   },
   Voice_139887_AwakerVoiceTitle = {
     Text = "동조율·2"
   },
   Voice_139887_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨이 4에 도달하면 해금됩니다"
   },
   Voice_139888_AwakerVoiceContent = {
     Text = "「은심」이라는 건, 아주 먼 곳의 의지와 연결되어 있는 것 같아. 정말 신기하네……"
@@ -1777,72 +1773,72 @@ local Text_Voice = readonly({
     Text = "계령·통달"
   },
   Voice_139888_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "기령 등급 7에 도달하면 해금됩니다"
   },
   Voice_139889_AwakerVoiceContent = {
-    Text = "이건 너에게 주는, 마지막 선물이야."
+    Text = "이게 바로, 내가 네게 주는 마지막 선물이야."
   },
   Voice_139889_AwakerVoiceTitle = {
-    Text = "초월 폭발·2"
+    Text = "초월 광기 폭발·이"
   },
-  Voice_139891_AwakerVoiceContent = {Text = "야!"},
+  Voice_139891_AwakerVoiceContent = {Text = "앗!"},
   Voice_139891_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_139892_AwakerVoiceContent = {
-    Text = "어린 왕자가 말했대요, 자기가 장미를 돌봐줬기 때문에 장미가 특별해진 거라고…… 너도 그렇게 생각해?"
+    Text = "어린 왕자는 장미가 멋지고 특별하게 자란 이유는 자신이 소중히 돌봐줬기 때문이라 하던데, 너도 그렇게 생각해?"
   },
   Voice_139892_AwakerVoiceTitle = {
     Text = "동조율·3"
   },
   Voice_139892_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 해금"
   },
   Voice_139893_AwakerVoiceContent = {
-    Text = "어제, 릴리의 책장에서\"어린 왕자\"라는 책을 발견했어. 빌려왔거든. 나랑 같이 읽을래?"
+    Text = "어제, 릴리의 책장에서 『어린 왕자』라고 돼있는 책을 발견했어. 엄청 재밌었거든. 읽어보고 싶어?"
   },
   Voice_139893_AwakerVoiceTitle = {
     Text = "동조율·1"
   },
   Voice_139893_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2에서 해금"
   },
   Voice_139895_AwakerVoiceContent = {
-    Text = "응, 은심의 구조도 연구해서, 깨어남체의 대략적인 윤곽을 점점 알게 됐어."
+    Text = "응, 은심의 구조도 연구해서, 각성체의 대략적인 윤곽을 점점 알게 됐어."
   },
   Voice_139895_AwakerVoiceTitle = {
     Text = "계령·숙고"
   },
   Voice_139895_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "기령 등급이 3에 도달하면 해금됩니다."
   },
   Voice_139896_AwakerVoiceContent = {Text = "야!"},
   Voice_139896_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_139897_AwakerVoiceContent = {Text = "읏쌰!"},
   Voice_139897_AwakerVoiceTitle = {Text = "스킬·1"},
   Voice_139899_AwakerVoiceContent = {
-    Text = "잘 부탁드립니다!"
+    Text = "잘 부탁해!"
   },
   Voice_139899_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_139900_AwakerVoiceContent = {
-    Text = "안녕하세요!……이렇게 말하면 맞나요?\n저는 사야예요. 음……잘 부탁드려요——"
+    Text = "안녕!…… 이거면 됐으려나?\n나는 사야. 음…… 잘 부탁해——"
   },
-  Voice_139900_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_139900_AwakerVoiceTitle = {Text = "각성"},
   Voice_139901_AwakerVoiceContent = {
-    Text = "민들레라는 꽃이 있는데, 씨앗을 바람에 실타래어 보낸대요. 보송보송한 씨앗이 바람에 실타래려서 고향에서 아주 멀리멀리 떠나가는 거야. 어쩌면 풀 한 포기 없는 사막에 떨어질 수도 있겠지. 그럴 때, 그 작디작은 씨앗은 무슨 생각을 할까……"
+    Text = "씨앗을 바람에 날려 보내는 민들레라고 불리는 꽃이 있대. 보송보송한 씨앗은 바람에 실려 고향에서 멀리멀리 떠나가며, 어쩔 때는 나무나 풀 하나조차 자라지 않은 사막에 떨어질지도 모르지. 그럴 때 홀로 남겨진 씨앗은 무슨 생각을 할까나……"
   },
   Voice_139901_AwakerVoiceTitle = {
     Text = "동조율·5"
   },
   Voice_139901_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨이 10에 도달하면 해금됩니다。"
   },
   Voice_139902_AwakerVoiceContent = {
-    Text = "몇 번을 해도 재미있어!"
+    Text = "몇 번을 해도 즐거워!"
   },
   Voice_139902_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_139903_AwakerVoiceContent = {
-    Text = "헤이——"
+    Text = "에잇——"
   },
   Voice_139903_AwakerVoiceTitle = {Text = "방어·2"},
   Voice_139906_AwakerVoiceContent = {
@@ -1850,65 +1846,65 @@ local Text_Voice = readonly({
   },
   Voice_139906_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_140533_AwakerVoiceContent = {
-    Text = "맛있는 음식 정말 좋아해! 사야한테 다정한 사람도 좋아해. 다정하게 대해주면 정말 기쁘거든——"
+    Text = "맛있는 음식을 정말 좋아해! 내게 상냥히 대해 주는 사람도 좋아. 상냥하게 대해 주면 정말 좋을 텐데——"
   },
   Voice_140533_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
   },
   Voice_140534_AwakerVoiceContent = {
-    Text = "저 사람이 나를 깨어남시킨 사람이야? 왠지 눈부시네…… 음~ 그럼, 네가 그녀의 언니를 찾아줬어?"
+    Text = "저 사람이 나를 각성시킨 사람이야? 왠지 눈부시네…… 음~ 그럼, 네가 그녀의 언니를 찾아줬어?"
   },
   Voice_140534_AwakerVoiceTitle = {
-    Text = "한담: 틴크트에 대하여"
+    Text = "잡담: 틴커트에 대해"
   },
   Voice_140534_UnlockDesc = {
-    Text = "깨어남체 「틴커트」 획득 후 해금"
+    Text = "각성체 「틴커트」 획득 후 해금"
   },
   Voice_140535_AwakerVoiceContent = {
-    Text = "사야가 수호자를 독차지하고 싶을 때마다 이상한 사람들이 잔뜩 몰려드는 곳이야. 역시 밀경에 있을 때가 더 좋아——"
+    Text = "수호자 가까이에 있으면 항상 이상한 사람들이 다가오는 거 같네. 밀경에 있을 때가 더 나을지도 모르겠어——"
   },
   Voice_140535_AwakerVoiceTitle = {
     Text = "일상·미사그에 대해"
   },
   Voice_140536_AwakerVoiceContent = {
-    Text = "그렇구나. 알겠어!"
+    Text = "그렇구나. 알았어!"
   },
   Voice_140536_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_140537_AwakerVoiceContent = {
-    Text = "수밀인, 링크, 깨어남체, 네가 알려준 관계잖아. 두 사람의 영혼이 연결되어 있는 게 느껴져…… 은빛 실타래? 같은 걸로, 음—— 아무래도 이것저것 다 너무 어려워……"
+    Text = "수밀인, 링크, 각성체, 네가 알려준 관계잖아. 두 사람의 영혼이 연결되어 있는 게 느껴져…… 은빛 실? 같은 걸로, 음—— 아무래도 이것저것 다 너무 어려워……"
   },
   Voice_140537_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
   },
   Voice_140538_AwakerVoiceContent = {
-    Text = "혈육으로 씨앗을 운반한다고? 음~ 그렇구나. 그녀의 양이 좀 궁금하네."
+    Text = "혈육으로 씨를 운반한다는 말이야? 흠, 그렇구나. 그 아이의 양, 조금 관심이 갈지도."
   },
   Voice_140538_AwakerVoiceTitle = {
     Text = "잡담·타이스에 대해"
   },
   Voice_140538_UnlockDesc = {
-    Text = "「테이스」 깨어남체를 획득하면 해금됩니다"
+    Text = "각성체 「타이스」 획득 후 해금"
   },
   Voice_140539_AwakerVoiceContent = {
-    Text = "이 세계를 위협하는 어떤 위기, 존재를 소멸시키는 어둠, 맞지? 알고 있어. 도르 교수한테 많이 들었거든."
+    Text = "어떤 종류의 위협은 이 세계의 존재를 위협할 만큼의 어둠을 가져올 가능성도 있어, 그렇지? 알고 있어. 돌 교수님께서 여러 정보를 들려주셨으니까."
   },
   Voice_140539_AwakerVoiceTitle = {
     Text = "잡담·위기에 대해"
   },
   Voice_140540_AwakerVoiceContent = {
-    Text = "거친 사람은 싫어. 불쾌한 기분이 들어……"
+    Text = "난폭하게 구는 사람은 싫어해. 불쾌한 기분이 들어……"
   },
   Voice_140540_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
   },
   Voice_140541_AwakerVoiceContent = {
-    Text = "그녀의 종족도 다른 종족을 약식해서 새로운 행성에서 번식할 기회를 얻는 것 같아. 음~ 그렇구나……"
+    Text = "우와, 저 아이의 종족은 다른 종족을 약탈함으로써 새 행성에서 번식할 기회를 얻고 있는 거구나. 음~ 그렇구나……"
   },
   Voice_140541_AwakerVoiceTitle = {
-    Text = "한담: 윈코르에 대해"
+    Text = "잡담: 윙클에 대해"
   },
   Voice_140541_UnlockDesc = {
-    Text = "깨어남체 「벤코르」를 획득하면 해금됩니다"
+    Text = "각성체 「윙클」 획득 후 해금"
   },
   Voice_141963_AwakerVoiceContent = {
     Text = "착한 아이구나."
@@ -1920,10 +1916,8 @@ local Text_Voice = readonly({
   Voice_141964_AwakerVoiceTitle = {
     Text = "특수 스킬·3"
   },
-  Voice_141965_AwakerVoiceContent = {Text = "음!"},
-  Voice_141965_AwakerVoiceTitle = {
-    Text = "피격·오"
-  },
+  Voice_141965_AwakerVoiceContent = {Text = "으윽!"},
+  Voice_141965_AwakerVoiceTitle = {Text = "피격·5"},
   Voice_143501_AwakerVoiceContent = {
     Text = "매우 유감이군. 하지만 마음이 바뀌거든 알려다오. 내가 어디에 있는지는 너도 알고 있지 않은가?"
   },
@@ -1931,9 +1925,11 @@ local Text_Voice = readonly({
     Text = "계령·개화"
   },
   Voice_143501_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "계령 등급 15 달성 시 해제"
   },
-  Voice_143502_AwakerVoiceContent = {Text = "제길..."},
+  Voice_143502_AwakerVoiceContent = {
+    Text = "제길……"
+  },
   Voice_143502_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_143503_AwakerVoiceContent = {
     Text = "피부, 근육, 신경, 뼈…… 전신이 재구축되어 간다. 되살아난 건강한 육체에 다시 활기가 넘쳐나는 것을 느껴라."
@@ -1942,10 +1938,10 @@ local Text_Voice = readonly({
     Text = "계령·응시"
   },
   Voice_143503_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "계령 등급 2 달성 시 해제"
   },
   Voice_143504_AwakerVoiceContent = {
-    Text = "바다 앞에, 부술 수 없는 적은 없다!"
+    Text = "바다 앞에, 못 부수는 적이란 없다!"
   },
   Voice_143504_AwakerVoiceTitle = {
     Text = "초월 폭발"
@@ -1953,7 +1949,7 @@ local Text_Voice = readonly({
   Voice_143505_AwakerVoiceContent = {
     Text = "잔치, 사냥, 은신?\n기도를 바쳐라, 가장 오래된 바다가 내 이름을 알려주리라.\n그래…… 내 이름은 심연의 주인, 폰토스다."
   },
-  Voice_143505_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_143505_AwakerVoiceTitle = {Text = "각성"},
   Voice_143506_AwakerVoiceContent = {
     Text = "후후, 에뷔노스에서 보낸 시간이 그리워졌나……\n에뷔노스는 이 몸속에 있다. 언제든지 돌아와도 좋다."
   },
@@ -1961,7 +1957,7 @@ local Text_Voice = readonly({
     Text = "잡담·터치"
   },
   Voice_143507_AwakerVoiceContent = {
-    Text = "어, 내가 그런 짓을 하지는 않지만, 혹시라도 언젠가 네 귀에 바다 물결 소리와 날개 짓는 소리가 들리더라도, 신경 쓰지 마라. 정상적인 현상이니까."
+    Text = "음. 내가 그런 짓을 하지는 않지만, 혹시라도 언젠가 네 귀에 바다 물결 소리와 날개 짓는 소리가 들리더라도, 신경 쓰지 마라. 정상적인 현상이니까."
   },
   Voice_143507_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_143508_AwakerVoiceContent = {
@@ -1972,18 +1968,18 @@ local Text_Voice = readonly({
     Text = "난 활기찬 젊은이들을 무척 좋아한다. 하지만 미사그는 즐기는 것에 대한 제약이 너무 심해서, 제대로 된 사냥터조차 없지.\n게다가 그 안에는, 감히 공공연히 돌아다니면서 교수라는 간판까지 내건 더러운 녀석도 있더군."
   },
   Voice_143509_AwakerVoiceTitle = {
-    Text = "일상·미사그에 대해"
+    Text = "잡담·미사그에 대해"
   },
   Voice_143510_AwakerVoiceContent = {Text = "으읏!"},
   Voice_143510_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_143511_AwakerVoiceContent = {
-    Text = "이만큼이나 해줬는데, 너는 '삼촌'이라는 한마디조차 불러주지 않겠다는 건가. 정말 골칫거리로군."
+    Text = "이만큼이나 해줬는데, 너는 '삼촌'이라는 말 한마디조차 불러주지 않겠다는 건가. 정말 골칫거리로군."
   },
   Voice_143511_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
   },
   Voice_143513_AwakerVoiceContent = {
-    Text = "서두를 필요 없다. 머지않아 바다 깊은 곳의 어둠이 너희를 집어삼킬 것이다."
+    Text = "서두를 필요 없다. 머지않아 심해의 어둠이 너희를 집어삼킬 테니까."
   },
   Voice_143513_AwakerVoiceTitle = {
     Text = "조사 중단"
@@ -1995,19 +1991,19 @@ local Text_Voice = readonly({
     Text = "특수 스킬·3"
   },
   Voice_143515_AwakerVoiceContent = {
-    Text = "나를 선택한 '그 존재'에 대해 말하자면…… 그저 자비롭고도 무섭다고 할 수 있지.\n어디로 떨어뜨릴지는 기분에 달렸지만, 위험에서 구해내는 것은 확실타래하다. 다만 그곳이 또 다른 위험한 장소일지라도, 지금의 '여행'에서 고려할 일은 아니야.\n참으로 흥미롭고, 예측 불가능하지 않은가. 나도 이 전통을 이어가려고 생각하고 있다."
+    Text = "나를 선택한 '그 존재'에 대해 말하자면…… 그저 자비롭고도 무섭다고 할 수 있지.\n어디로 떨어뜨릴지는 기분에 달렸지만, 위험에서 구해내는 것은 확실하다. 다만 그곳이 또 다른 위험한 장소일지라도, 지금의 '여행'에서 고려할 일은 아니야.\n참으로 흥미롭고, 예측 불가능하지 않나. 나도 이 전통을 이어가려고 생각하고 있단다."
   },
   Voice_143515_AwakerVoiceTitle = {
     Text = "동조율·4"
   },
   Voice_143515_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨 8 달성 시 해제"
   },
   Voice_143516_AwakerVoiceContent = {
     Text = "나와 에뷔노스는 특별한 관계에 있다. 오히려, 나 자신이 곧 에뷔노스이며, 에뷔노스는 내게 의존하고, 내 몸을 통해 존재한다고 해야 할까."
   },
   Voice_143516_AwakerVoiceTitle = {
-    Text = "잡담: 에포양스에 대하여"
+    Text = "잡담·에뷔노스에 대해"
   },
   Voice_143517_AwakerVoiceContent = {
     Text = "고개를 들어라, 그 목을 내밀어라."
@@ -2036,7 +2032,7 @@ local Text_Voice = readonly({
     Text = "계령·관찰"
   },
   Voice_143521_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "계령 등급 1 달성 시 해제"
   },
   Voice_143522_AwakerVoiceContent = {
     Text = "아아, 너의 전율이 나에게도 느껴진다. 하지만 그럴 필요는 전혀 없어, 나의 젊은 친구여. 평범함과 소멸에 대한 너의 두려움을 받아들여라. 그리고 나를 보아라. 너에게는 항상 또 다른 선택지가 있다는 것을 깨닫게 될 테니까."
@@ -2045,28 +2041,28 @@ local Text_Voice = readonly({
     Text = "계령·통달"
   },
   Voice_143522_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "계령 등급 7 달성 시 해제"
   },
   Voice_143523_AwakerVoiceContent = {
-    Text = "아아, 알고 있다. 그 재앙은 그가 직접 지시한 것이 아니라, 즐거움을 찾는 과정에서 발생한 우연에 불과하다는 것을. 하지만 그렇기에 더욱 그를 죽이고 싶어지는군.\n저 검은 안개 말이다. 부디 혼자 있는 일이 없도록 조심하는 게 좋을 거다. 그리고 내 손에 붙잡히지 않도록 기도하는 게 좋아."
+    Text = "아아, 알고 있다. 그 재앙은 그가 직접 지시한 것이 아니라, 즐거움을 찾는 과정에서 발생한 우연에 불과하다는 것을. 하지만, 그렇기에 더욱 그를 죽이고 싶어지는군.\n저 검은 안개 말이다. 부디 혼자 있는 일이 없도록 조심하는 게 좋을 거다. 그리고 내 손에 붙잡히지 않도록 기도하는 게 좋을 거야."
   },
   Voice_143523_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
   },
   Voice_143524_AwakerVoiceContent = {
-    Text = "그 미끌미끌한 피쉬맨들은 내 친구가 아니다. 오히려 적이다. 의외인가? 바다는 원래 그런 놈들의 것이 아니다."
+    Text = "그 미끌미끌한 피쉬맨들은 내 친구가 아니다. 오히려 적이지. 의외인가? 원래 바다는 그런 놈들의 것이 아니니까."
   },
   Voice_143524_AwakerVoiceTitle = {
     Text = "동조율·1"
   },
   Voice_143524_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2 달성 시 해제"
   },
   Voice_143525_AwakerVoiceContent = {
     Text = "영원히 이곳에 머물러라!"
   },
   Voice_143525_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_143526_AwakerVoiceContent = {
     Text = "각오는 됐나, 사냥감들아!"
@@ -2081,10 +2077,10 @@ local Text_Voice = readonly({
     Text = "계령·숙고"
   },
   Voice_143527_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "계령 등급 3 달성 시 해제"
   },
   Voice_143528_AwakerVoiceContent = {
-    Text = "나이트곤트, 방어하라!"
+    Text = "나이트건트, 방어하라!"
   },
   Voice_143528_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_143529_AwakerVoiceContent = {
@@ -2098,16 +2094,16 @@ local Text_Voice = readonly({
     Text = "동조율·2"
   },
   Voice_143530_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨 4 달성 시 해제"
   },
   Voice_143531_AwakerVoiceContent = {
-    Text = "오직 늙음만이 네가 홀로 맞서야 할 모험이자, 가장 친한 친구이자 가장 까다로운 적이다. 하지만 에뷔노스의 빛은 그것을 깨끗이 쓸어버려 주리라…… 너는 그런 하찮은 기억들에 묶여 있을 필요가 전혀 없단다."
+    Text = "오직 늙음만이 네가 홀로 맞서야 할 모험이자, 가장 친한 친구이자 가장 까다로운 적이다. 하지만 에뷔노스의 빛은 그것을 깨끗이 쓸어버려 주리라…… 그런 하찮은 기억들에 묶여 있을 필요가 전혀 없단다."
   },
   Voice_143531_AwakerVoiceTitle = {
     Text = "계령·구축"
   },
   Voice_143531_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "계령 등급 11 달성 시 해제"
   },
   Voice_143532_AwakerVoiceContent = {
     Text = "도망칠 수 있다는 환상은 버려라."
@@ -2146,7 +2142,7 @@ local Text_Voice = readonly({
     Text = "동조율·3"
   },
   Voice_143539_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 달성 시 해제"
   },
   Voice_143540_AwakerVoiceContent = {
     Text = "아하하하! 무슨 그런 얼굴을 하고 있나, 내 젊은 친구여.\n그건 이른바 '오래된 신'들이 지켜야 할 전통일 뿐이다. 너에 관해서는 어떤 대가나 조건도 필요하지 않는다, 나는 영원히 네 편이니까."
@@ -2155,25 +2151,25 @@ local Text_Voice = readonly({
     Text = "동조율·5"
   },
   Voice_143540_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨 10 달성 시 해제"
   },
   Voice_143554_AwakerVoiceContent = {
     Text = "흥! 외래 괴물 따위와 손잡는 조그마한 괴물 같으니라고.\n게다가 나와 그 녀석을 같은 제단에 모시다니! 이건 완전한 모욕이다!"
   },
   Voice_143554_AwakerVoiceTitle = {
-    Text = "잡담: 툴루에 대하여"
+    Text = "잡담·툴루에 대해"
   },
   Voice_143554_UnlockDesc = {
-    Text = "깨어남체 「툴루」를 획득하면 해금됩니다"
+    Text = "각성체 「툴루」 획득 후 해제"
   },
   Voice_143555_AwakerVoiceContent = {
     Text = "적의 적은 아군이다. 기회가 된다면, 숙적이 가장 좋아하는 장난감을 빼앗아버리는 거래쯤은 해줘도 상관없지."
   },
   Voice_143555_AwakerVoiceTitle = {
-    Text = "잡담: 라이커에 대하여"
+    Text = "잡담·라이커에 대해"
   },
   Voice_143555_UnlockDesc = {
-    Text = "깨어남체 「레이크」 획득 후 해금"
+    Text = "각성체 「라이커」 획득 후 해제"
   },
   Voice_146158_AwakerVoiceContent = {
     Text = "오호라? 나와 겨뤄보겠다는 건가? 나야 상관없다."
@@ -2195,7 +2191,7 @@ local Text_Voice = readonly({
     Text = "별하늘을 헤엄치는 고래가 모든 것을 집어삼킨다!"
   },
   Voice_146161_AwakerVoiceTitle = {
-    Text = "초월 폭발·2"
+    Text = "초월 광기 폭발·이"
   },
   Voice_146162_AwakerVoiceContent = {
     Text = "나와 겨룰 수 있음을 영광으로 여겨라!"
@@ -2226,12 +2222,12 @@ local Text_Voice = readonly({
     Text = "잡담: 융해·돌에 대하여"
   },
   Voice_146168_UnlockDesc = {
-    Text = "깨어남체 「융해·돌」 획득 후 해제"
+    Text = "각성체 「융해·돌」 획득 후 해제"
   },
   Voice_146169_AwakerVoiceContent = {
     Text = "네 녀석의 눈에는, 이 세계의 것이 아닌 의지가 깃들어 있다. 순수한 건 아니지만서도, 충분히 굳세지. 자, 증명해 보여라! 네 녀석은 어떤 힘과 야망을 가지고서 내 앞에 서있는 거냐!"
   },
-  Voice_146169_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_146169_AwakerVoiceTitle = {Text = "각성"},
   Voice_146170_AwakerVoiceContent = {Text = "하앗!"},
   Voice_146170_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_146171_AwakerVoiceContent = {
@@ -2245,7 +2241,7 @@ local Text_Voice = readonly({
     Text = "계령·숙고"
   },
   Voice_146172_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "기령 등급이 3에 도달하면 해금됩니다."
   },
   Voice_146173_AwakerVoiceContent = {
     Text = "나에게 도전하는 거냐? 그 용기는 가상하니, 내게 박살날 수 있는 영광을 내려주도록 하지. 「미사그의 수호자」를 향한 나의 예의랄까."
@@ -2254,7 +2250,7 @@ local Text_Voice = readonly({
     Text = "동조율·2"
   },
   Voice_146173_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨이 4에 도달하면 해금됩니다"
   },
   Voice_146174_AwakerVoiceContent = {
     Text = "약자와 겁쟁이, 자기만의 세계에 빠진 멍청이들로 넘쳐나는 거짓된 유토피아이지. 허나, 그런 건 아무래도 좋다. 나는 이곳에서 최고의 흥분을 선사하는 적을 만날 수 있었으니까 말이다. 그것만으로도 충분하다."
@@ -2263,13 +2259,13 @@ local Text_Voice = readonly({
     Text = "일상·미사그에 대해"
   },
   Voice_146175_AwakerVoiceContent = {
-    Text = "강한 힘을 지녔으면서도, 두려움과 죄책감, 피로에 사로잡혀 자신을 기나긴 꿈속에 가둬두고 있다니. 실타래로 아까운 일이다."
+    Text = "강한 힘을 지녔으면서도, 두려움과 죄책감, 피로에 사로잡혀 자신을 기나긴 꿈속에 가둬두고 있다니. 실로 아까운 일이다."
   },
   Voice_146175_AwakerVoiceTitle = {
-    Text = "잡담: 툴루에 대하여"
+    Text = "잡담·툴루에 대해"
   },
   Voice_146175_UnlockDesc = {
-    Text = "깨어남체 「툴루」를 획득하면 해금됩니다"
+    Text = "각성체 「툴루」를 획득하면 해금됩니다"
   },
   Voice_146176_AwakerVoiceContent = {
     Text = "별것 아니었군."
@@ -2284,13 +2280,13 @@ local Text_Voice = readonly({
     Text = "계령·관찰"
   },
   Voice_146177_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "기령 등급이 1에 도달할 때 해금됩니다"
   },
   Voice_146178_AwakerVoiceContent = {
     Text = "별하늘을 헤엄치는 고래가 모든 것을 집어삼킨다!"
   },
   Voice_146178_AwakerVoiceTitle = {
-    Text = "초월 폭발"
+    Text = "극한 광기 폭발"
   },
   Voice_146179_AwakerVoiceContent = {
     Text = "……통쾌하군."
@@ -2303,10 +2299,10 @@ local Text_Voice = readonly({
     Text = "동조율·3"
   },
   Voice_146180_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 해금"
   },
   Voice_146181_AwakerVoiceContent = {
-    Text = "용감한 자, 겁이 많은 자, 강한 자, 나약한 자…… 후, 아니. 상대가 어떤 인간이든 상관없다. 실타래력만 있는 라이벌인 거라면, 나는 최고의 기분을 느낄 수 있을 테니."
+    Text = "용감한 자, 겁이 많은 자, 강한 자, 나약한 자…… 후, 아니. 상대가 어떤 인간이든 상관없다. 실력만 있는 라이벌인 거라면, 나는 최고의 기분을 느낄 수 있을 테니."
   },
   Voice_146181_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -2321,7 +2317,7 @@ local Text_Voice = readonly({
     Text = "부패한 별의 잔해여, 깨어날 때가 왔다!"
   },
   Voice_146183_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_146184_AwakerVoiceContent = {
     Text = "후…… 몸이 끓어오르는 상대였다. 다음엔 봐주지 않겠다."
@@ -2330,13 +2326,13 @@ local Text_Voice = readonly({
     Text = "조사 중단"
   },
   Voice_146185_AwakerVoiceContent = {
-    Text = "내 뼈가 기쁨으로 가득차 떨리고 있다…… 네 녀석의 노력을, 이 눈으로 확실타래하게 보았다. 이것이 네 녀석이 내 곁에 설 자격이 있다는 걸 증명하는 거다, 수호자여."
+    Text = "내 뼈가 기쁨으로 가득차 떨리고 있다…… 네 녀석의 노력을, 이 눈으로 확실하게 보았다. 이것이 네 녀석이 내 곁에 설 자격이 있다는 걸 증명하는 거다, 수호자여."
   },
   Voice_146185_AwakerVoiceTitle = {
     Text = "계령·통달"
   },
   Voice_146185_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "기령 등급 7에 도달하면 해금됩니다"
   },
   Voice_146186_AwakerVoiceContent = {
     Text = "후…… 잘도 알아차렸구나, 수호자. 힘의 족쇄라는 건 부수기 위해 존재하는 거다!"
@@ -2345,7 +2341,7 @@ local Text_Voice = readonly({
     Text = "계령·응시"
   },
   Voice_146186_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "기령 등급이 2를 달성하면 해금됩니다"
   },
   Voice_146187_AwakerVoiceContent = {Text = "오호라?"},
   Voice_146187_AwakerVoiceTitle = {Text = "피격·2"},
@@ -2358,7 +2354,7 @@ local Text_Voice = readonly({
     Text = "계령·구축"
   },
   Voice_146189_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "기령등급이 11에 도달하면 해금됩니다"
   },
   Voice_146190_AwakerVoiceContent = {
     Text = "어쩌면 내가 네 녀석을 얕잡아 봤던 모양이다…… 그 성장 속도, 그리고 네 안에 잠든 힘은, 내 예상을 뛰어넘었다. 시간이 흘러가며 함께 쓰러져 간 수많은 생명을 봐 왔지만, 너는…… 뭔가가 남다르다. 알려다오. 네 안의 그 힘은, 대체 어디에서 온 거냐?"
@@ -2367,7 +2363,7 @@ local Text_Voice = readonly({
     Text = "동조율·4"
   },
   Voice_146190_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨이 8에 도달하면 해금됩니다"
   },
   Voice_146192_AwakerVoiceContent = {
     Text = "지옥이 입을 벌리고 기다리니!"
@@ -2382,7 +2378,7 @@ local Text_Voice = readonly({
     Text = "계령·개화"
   },
   Voice_146193_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "기령등급이 15에 달성하면 해금됩니다"
   },
   Voice_146194_AwakerVoiceContent = {
     Text = "주제넘긴."
@@ -2403,7 +2399,7 @@ local Text_Voice = readonly({
     Text = "동조율·1"
   },
   Voice_146197_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2에서 해금"
   },
   Voice_146198_AwakerVoiceContent = {
     Text = "진정한 힘은, 애초에 복수나 수호와는 무관한 것. 힘이란 단지 힘일 뿐, 또 다른 나는 이 이치를 「진정으로」 깨닫지 못했어. 그것이 바로 그녀가 충분히 강하지 못했던 근원이지."
@@ -2412,7 +2408,7 @@ local Text_Voice = readonly({
     Text = "잡담: 로탄에 대하여"
   },
   Voice_146198_UnlockDesc = {
-    Text = "「로탄」 깨어남체를 획득한 후 해금"
+    Text = "「로탄」 각성체를 획득한 후 해금"
   },
   Voice_146199_AwakerVoiceContent = {
     Text = "한 번만 말할 테니, 잘 담아 들어라.\n나, 로탄은. 네 녀석을 기다릴 가치가 있는 라이벌로서 인정하기로 했다.\n네 녀석이 정점에 다다를 때까지, 내가 네 녀석의 가장 믿음직스러운 검이 되어주지. 이 맹세는 충성심이나 감정과는 관계없다. 최고의 라이벌이 도중에 죽어버리면 곤란하니까. 그것뿐이다."
@@ -2421,7 +2417,7 @@ local Text_Voice = readonly({
     Text = "동조율·5"
   },
   Voice_146199_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨이 10에 도달하면 해금됩니다。"
   },
   Voice_146200_AwakerVoiceContent = {
     Text = "자, 나를 한번 죽여봐라. 아니면 죽여버려주지."
@@ -2451,7 +2447,7 @@ local Text_Voice = readonly({
     Text = "계령·관찰"
   },
   Voice_147493_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "기령 등급이 1에 도달할 때 해금됩니다"
   },
   Voice_147494_AwakerVoiceContent = {
     Text = "(한 곡의 거친 부드러운 노래)"
@@ -2470,7 +2466,7 @@ local Text_Voice = readonly({
     Text = "동조율·2"
   },
   Voice_147496_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨이 4에 도달하면 해금됩니다"
   },
   Voice_147497_AwakerVoiceContent = {
     Text = "나는 아직도 새로운 고향의 지도를 기억해요. 모두 색칠되어 있어 매우 아름답습니다. 이곳이 우리가 가야 할 곳입니다. 우리는 노래를 부르고 행복을 찾을 수 있습니다."
@@ -2484,7 +2480,7 @@ local Text_Voice = readonly({
     Text = "동조율·5"
   },
   Voice_147499_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨이 10에 도달하면 해금됩니다。"
   },
   Voice_147500_AwakerVoiceContent = {Text = "어……?"},
   Voice_147500_AwakerVoiceTitle = {Text = "피격·1"},
@@ -2505,7 +2501,7 @@ local Text_Voice = readonly({
     Text = "계령·구축"
   },
   Voice_147503_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "기령등급이 11에 도달하면 해금됩니다"
   },
   Voice_147504_AwakerVoiceContent = {Text = "떨어져."},
   Voice_147504_AwakerVoiceTitle = {Text = "타격·1"},
@@ -2513,7 +2509,7 @@ local Text_Voice = readonly({
     Text = "폐허와 죽음에 바치다."
   },
   Voice_147505_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_147506_AwakerVoiceContent = {
     Text = "나는 정신병자도 아니고, 슬픔을 느낀 적도 없습니다. 터무니없는 소문에 귀를 기울이지 마세요."
@@ -2536,7 +2532,7 @@ local Text_Voice = readonly({
     Text = "계령·통달"
   },
   Voice_147509_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "기령 등급 7에 도달하면 해금됩니다"
   },
   Voice_147510_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_147511_AwakerVoiceContent = {
@@ -2554,7 +2550,7 @@ local Text_Voice = readonly({
     Text = "계령·응시"
   },
   Voice_147513_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "기령 등급이 2를 달성하면 해금됩니다"
   },
   Voice_147514_AwakerVoiceTitle = {
     Text = "잡담·터치"
@@ -2566,12 +2562,12 @@ local Text_Voice = readonly({
     Text = "계령·숙고"
   },
   Voice_147515_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "기령 등급이 3에 도달하면 해금됩니다."
   },
   Voice_147516_AwakerVoiceContent = {
     Text = "어때요, 제 노래가 잘 들리나요?"
   },
-  Voice_147516_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_147516_AwakerVoiceTitle = {Text = "각성"},
   Voice_147517_AwakerVoiceContent = {
     Text = "자세요……"
   },
@@ -2602,7 +2598,7 @@ local Text_Voice = readonly({
     Text = "계령·개화"
   },
   Voice_147524_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "기령등급이 15에 달성하면 해금됩니다"
   },
   Voice_147525_AwakerVoiceContent = {
     Text = "무례하게 방해합니다… 나를 나무에서 내려줄 수 있을까요? 왜 올라갔는지 기억이 나지 않네요. 아마도 머리 위의 구름이 약간 그리움을 불러일으켰던 것 같아요…"
@@ -2629,7 +2625,7 @@ local Text_Voice = readonly({
     Text = "동조율·3"
   },
   Voice_147529_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 해금"
   },
   Voice_147530_AwakerVoiceContent = {
     Text = "라라라~ 뭐라고? 여기에 세계를 파괴하는 재앙이 있다니? 아…… 그럼 제 머리를 잘 정돈해야겠고, 누나를 찾아가야겠어……"
@@ -2647,7 +2643,7 @@ local Text_Voice = readonly({
     Text = "동조율·1"
   },
   Voice_147532_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2에서 해금"
   },
   Voice_147533_AwakerVoiceContent = {
     Text = "나가 깨어났을 때, 행성은 파괴되고 있었다. 나는 밤하늘에서 한 줄기씩 벗겨지는 것을 보았고, 세상은 거센 바람에 휩싸인 천이 되어 먼저 변형되고, 그 다음에는 찢어지고 부서졌다."
@@ -2656,7 +2652,7 @@ local Text_Voice = readonly({
     Text = "동조율·4"
   },
   Voice_147533_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨이 8에 도달하면 해금됩니다"
   },
   Voice_147534_AwakerVoiceContent = {
     Text = "이것은 제 서명 포스터로, 피크맨 선생님이 그려 주신 것입니다. 이걸 당신에게 드립니다."
@@ -2665,7 +2661,7 @@ local Text_Voice = readonly({
     Text = "잡담·파인트에 대해"
   },
   Voice_147534_UnlockDesc = {
-    Text = "깨어남체 「파인트」를 획득하면 해금됩니다."
+    Text = "각성체 「파인트」를 획득하면 해금됩니다."
   },
   Voice_149667_AwakerVoiceContent = {
     Text = "음~? 궁금해? 유감이지만, 이 요정 대모의 보물 창고는 외부인이 자유롭게 드나들 수 있는 그런 공간이 아니라구. 안에 뭐가 가득 차 있는지 알고 싶다면은…… 요정 교단에 들어올래?"
@@ -2674,13 +2670,13 @@ local Text_Voice = readonly({
     Text = "잡담·터치"
   },
   Voice_149668_AwakerVoiceContent = {
-    Text = "카라부의 말을 안 믿는 거야? 흑흑…… 역시 사람을 속이기란 어려운 건가…… 사실타래 나는 @1 공화국 보에몽 6세의 사생아야, 적군의 추적을 따돌리기 위해 요정인 척하고 있는 거라구…… 이런 중~요한 비밀을 알려줬는데, 이젠 믿을 수 있겠지? 그렇지?"
+    Text = "카라부의 말을 안 믿는 거야? 흑흑…… 역시 사람을 속이기란 어려운 건가…… 사실 나는 @1 공화국 보에몽 6세의 사생아야, 적군의 추적을 따돌리기 위해 요정인 척하고 있는 거라구…… 이런 중~요한 비밀을 알려줬는데, 이젠 믿을 수 있겠지? 그렇지?"
   },
   Voice_149668_AwakerVoiceTitle = {
     Text = "동조율·3"
   },
   Voice_149668_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 해금"
   },
   Voice_149669_AwakerVoiceContent = {
     Text = "아파라……~!"
@@ -2699,7 +2695,7 @@ local Text_Voice = readonly({
     Text = "계령·개화"
   },
   Voice_149671_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "기령등급이 15에 달성하면 해금됩니다"
   },
   Voice_149672_AwakerVoiceContent = {
     Text = "정말이지, 진짜 경건한 어린 양이라니까."
@@ -2720,7 +2716,7 @@ local Text_Voice = readonly({
     Text = "계령·숙고"
   },
   Voice_149676_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "기령 등급이 3에 도달하면 해금됩니다."
   },
   Voice_149677_AwakerVoiceContent = {
     Text = "수호자. 카라부의 진짜 속마음, 들을 준비됐어?\n내 출생 같은 그런 건 아무래도 좋아. 중요한 건, 수호자는 하늘이 내려준 가장 소중한 선물이니까. 나는 앞으로도 계~속 수호자의 곁에 있기로 결정했다구.\n이것도 내 과거를 더 캐지 못하게 하려는 수작 중 한 개라고 생각한 거야? 헤헤헤, 어떻게 생각해?\n어쨌든, 진심을 말해준 기념으로 사과 맛 젤리 하나 줄래?"
@@ -2729,12 +2725,12 @@ local Text_Voice = readonly({
     Text = "동조율·5"
   },
   Voice_149677_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨이 10에 도달하면 해금됩니다。"
   },
   Voice_149678_AwakerVoiceContent = {Text = "히히~"},
   Voice_149678_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_149680_AwakerVoiceContent = {
-    Text = "괜찮아. 다음에는 조~금만 더 날 지키는 데 집중하면, 실타래패하지 않을 테니까."
+    Text = "괜찮아. 다음에는 조~금만 더 날 지키는 데 집중하면, 실패하지 않을 테니까."
   },
   Voice_149680_AwakerVoiceTitle = {
     Text = "조사 중단"
@@ -2750,19 +2746,19 @@ local Text_Voice = readonly({
     Text = "계령·통달"
   },
   Voice_149683_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "기령 등급 7에 도달하면 해금됩니다"
   },
   Voice_149684_AwakerVoiceContent = {
-    Text = "신도 여러분, 공물 고마워! 마음씨 고운 이 요정님이 보답으로 신전에 네 동상을 세워줄게. 아아, 그 냉철하고 고귀한 모습을 재현하려면, 좀 더 많이 모아야겠지만~"
+    Text = "신도 여러분의 공양에 감사드립니다! 사려 깊은 대모님께서 신전 안에 당신의 순금 조각상도 세워주실 거예요. 어머나, 이 조각상이 당신의 냉철하고 아름다운 자태를 온전히 담아내려면, 조금 더 열심히 긁어모아야겠는걸요～"
   },
   Voice_149684_AwakerVoiceTitle = {
     Text = "계령·구축"
   },
   Voice_149684_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "기령등급이 11에 도달하면 해금됩니다"
   },
   Voice_149685_AwakerVoiceContent = {
-    Text = "너? ……넌 아직 깨달음을 얻지 못한 교단의 일원이려나. 이 요정님은 네가 세계의 진리를 깨닫는 날을 손꼽아 기다리고 있다구…… 그때가 오면 교주님께 몸도 마음도, 공물도 착실타래히 바치는 거다? 히히."
+    Text = "너? ……넌 아직 깨달음을 얻지 못한 교단의 일원이려나. 이 요정님은 네가 세계의 진리를 깨닫는 날을 손꼽아 기다리고 있다구…… 그때가 오면 교주님께 몸도 마음도, 공물도 착실히 바치는 거다? 히히."
   },
   Voice_149685_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
@@ -2774,7 +2770,7 @@ local Text_Voice = readonly({
     Text = "계령·응시"
   },
   Voice_149686_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "기령 등급이 2를 달성하면 해금됩니다"
   },
   Voice_149687_AwakerVoiceContent = {
     Text = "가장 싫어하는 거? 그야, 당연히 계약을 지키지 않는 마법사들이지. 몰래 알려주자면, 마법사들은 전부 엄청난 사기꾼들이야. 그 녀석들의 예언이나 저주를 믿다가는, 눈 깜짝할 새에 네 지갑이 텅 비게 되는 건 시간문제일걸! 그럼 어떻게 하면 막을 수 있냐고……? 네 모든 돈을 요정의 축복에 쓰이게 하면 돼!"
@@ -2785,7 +2781,7 @@ local Text_Voice = readonly({
   Voice_149688_AwakerVoiceContent = {
     Text = "반가워! 나는 저기 머나먼 곳에서 온 「순백의 요정」인데~ 쪼오금은 관심이 생기지? 이 요정의 축복에는 공물을 얼마나 바치냐에 따라 강도가 달라진다~? 히히~"
   },
-  Voice_149688_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_149688_AwakerVoiceTitle = {Text = "각성"},
   Voice_149689_AwakerVoiceContent = {
     Text = "이전의 예배 의식에서는 7번의 예배와 3번의 서약 절차 밖에도, 신도들이 요정님을 위해 새 신전을 지어주고, 풍성한 공물을 바쳐줬다구. 봐봐, 이게 그 목록이야!"
   },
@@ -2793,7 +2789,7 @@ local Text_Voice = readonly({
     Text = "계령·관찰"
   },
   Voice_149689_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "기령 등급이 1에 도달할 때 해금됩니다"
   },
   Voice_149690_AwakerVoiceContent = {
     Text = "자. 버리고 싶은 미련 같은 것들 전부, 이 깊은 눈 속에 묻어버리자……"
@@ -2808,7 +2804,7 @@ local Text_Voice = readonly({
     Text = "동조율·1"
   },
   Voice_149691_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2에서 해금"
   },
   Voice_149692_AwakerVoiceContent = {
     Text = "괜찮지 않아? 여기엔 귀여운 애들이 엄청 많고, 상상을 초월할 정도로 후한 생활 지원까지 있단 말이지? 이 정도면, 동방으로 갈 여비도 곧 다 모일 거 같아."
@@ -2820,16 +2816,16 @@ local Text_Voice = readonly({
     Text = "요정 대모를 찬양하는 걸 잊지 말라구? 히히 ♪"
   },
   Voice_149693_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_149694_AwakerVoiceContent = {
     Text = "정말 죄송합니다만, 요정의 영역이란 곳은 신성한 곳이랍니다. 그러니까, 이상한 늑대이신 너 님의 출입을 거절하겠습니다…… 어? 공기 중에 거짓말의 향기가 나는 거 같다고? 아니, 그냥 코가 망가진 거 아니야?"
   },
   Voice_149694_AwakerVoiceTitle = {
-    Text = "잡담: 라이커에 대하여"
+    Text = "잡담·라이커에 대해"
   },
   Voice_149694_UnlockDesc = {
-    Text = "웨이크업 바디 「레이크」 획득 후 해금"
+    Text = "각성체 「라이커」 획득 후 해금"
   },
   Voice_149695_AwakerVoiceContent = {
     Text = "엥? 내가 가짜 요정이라고 말하는 사람이 있었다고?…… 들켜버렸네, 헤헤. 그래도 그런 거에 연연하지 않을 거지?…… 그치?"
@@ -2850,13 +2846,13 @@ local Text_Voice = readonly({
     Text = "조사 성공"
   },
   Voice_149699_AwakerVoiceContent = {
-    Text = "엥, 아직도 포기 안 한 거야? 어쩔 수 없네~ 이 카라부가 직접 알려줄게. 사실타래 카라부는 동쪽의 엄청 높~은 설산을 다스리는 여신인 우모파티의 딸이야…… 응? 그 여신에게는 아들밖에 없지 않냐고?…… 음~ 그래도 그분에 대한 기록은 항상 어딘가 빠진 부분이 있기 마련이잖아."
+    Text = "엥, 아직도 포기 안 한 거야? 어쩔 수 없네~ 이 카라부가 직접 알려줄게. 사실 카라부는 동쪽의 엄청 높~은 설산을 다스리는 여신인 우모파티의 딸이야…… 응? 그 여신에게는 아들밖에 없지 않냐고?…… 음~ 그래도 그분에 대한 기록은 항상 어딘가 빠진 부분이 있기 마련이잖아."
   },
   Voice_149699_AwakerVoiceTitle = {
     Text = "동조율·2"
   },
   Voice_149699_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨이 4에 도달하면 해금됩니다"
   },
   Voice_149700_AwakerVoiceContent = {
     Text = "짜자~안! 요정의 빛망울을 네게 선사할게! 가보자!"
@@ -2871,7 +2867,7 @@ local Text_Voice = readonly({
     Text = "동조율·4"
   },
   Voice_149701_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨이 8에 도달하면 해금됩니다"
   },
   Voice_149702_AwakerVoiceContent = {
     Text = "카라부의 축복은 세상의 어떤 질병이라도 고칠 수 있어. 물론 이런 흑색 전염병도…… 진짜라니까! 하~지만, 충분한 신앙심을 가지고서, 나를 믿기만 한다면 말이지. 히히."
@@ -2889,7 +2885,7 @@ local Text_Voice = readonly({
     Text = "7번의 예배, 3번의 서약—— 그것들로 요정의 사함을 받도록 하여라!"
   },
   Voice_149705_AwakerVoiceTitle = {
-    Text = "초월 폭발"
+    Text = "극한 광기 폭발"
   },
   Voice_150079_AwakerVoiceContent = {Text = "느껴봐!"},
   Voice_150079_AwakerVoiceTitle = {Text = "타격·2"},
@@ -2900,7 +2896,517 @@ local Text_Voice = readonly({
     Text = "잡담: 오지에에 대하여"
   },
   Voice_150104_UnlockDesc = {
+    Text = "각성체 「오지에」 획득 후 해금"
+  },
+  Voice_150442_AwakerVoiceContent = {
+    Text = "제가 엄호하겠습니다."
+  },
+  Voice_150442_AwakerVoiceTitle = {Text = "방어·2"},
+  Voice_150443_AwakerVoiceContent = {
+    Text = "제 몸에 감긴 힘과 너무나 겹쳐 보이면서도…… 어쩌면, 그 힘보다 더 사악한 것이었습니다. 주군께서 맞서고 계신 것은 바로 그런 존재인 겁니까?"
+  },
+  Voice_150443_AwakerVoiceTitle = {
+    Text = "잡담·위기에 대해"
+  },
+  Voice_150444_AwakerVoiceContent = {
+    Text = "한 번 저지른 파괴는 결코 되돌릴 수 없고, 이른바 속죄라는 것도 결국 자기 위안에 불과하다는 것은 잘 알고 있습니다. 그래도 저는…… 저, 저기, 제 머리는 쓰다듬지 말아 주십시오, 주군……"
+  },
+  Voice_150444_AwakerVoiceTitle = {
+    Text = "동조율·4"
+  },
+  Voice_150444_UnlockDesc = {
+    Text = "동조율 레벨이 8에 도달하면 해금됩니다"
+  },
+  Voice_150445_AwakerVoiceContent = {
+    Text = "형체가 없는 것은, 곧 만물이 될 지니."
+  },
+  Voice_150445_AwakerVoiceTitle = {
+    Text = "영지 각성"
+  },
+  Voice_150446_AwakerVoiceContent = {
+    Text = "당연한 승리입니다."
+  },
+  Voice_150446_AwakerVoiceTitle = {
+    Text = "조사 성공"
+  },
+  Voice_150448_AwakerVoiceContent = {
+    Text = "이 정도밖에 안 되나?"
+  },
+  Voice_150448_AwakerVoiceTitle = {Text = "피격·1"},
+  Voice_150449_AwakerVoiceContent = {
+    Text = "또…… 지키지 못했어……"
+  },
+  Voice_150449_AwakerVoiceTitle = {
+    Text = "조사 중단"
+  },
+  Voice_150450_AwakerVoiceContent = {
+    Text = "그 녀석은 지금도 여전히 제 귀에 대고 속삭이며, 이 창끝을 죄 없는 자에게 겨누라고 재촉하고 있습니다…… 괜찮습니다. 주군의 믿음에 기대어, 반드시 버텨낼 수 있다고 믿습니다."
+  },
+  Voice_150450_AwakerVoiceTitle = {
+    Text = "계령·구축"
+  },
+  Voice_150450_UnlockDesc = {
+    Text = "기령등급이 11에 도달하면 해금됩니다"
+  },
+  Voice_150451_AwakerVoiceContent = {
+    Text = "보이지 않는 힘이 속에서 끓어오르고 있어…… 생각보다 훨씬 다루기 쉽지 않은 것 같습니다……"
+  },
+  Voice_150451_AwakerVoiceTitle = {
+    Text = "계령·관찰"
+  },
+  Voice_150451_UnlockDesc = {
+    Text = "기령 등급이 1에 도달할 때 해금됩니다"
+  },
+  Voice_150452_AwakerVoiceContent = {
+    Text = "제 뒤에 계십시오."
+  },
+  Voice_150452_AwakerVoiceTitle = {
+    Text = "조사 개시"
+  },
+  Voice_150453_AwakerVoiceContent = {
+    Text = "의지가 약해 빠지고, 무력하며, 죄 없는 자들을 해치는 자…… 네, 모두 과거의 제 모습입니다. 그렇게 많은 죄를 범한 제 자신을, 저는 마음 깊이 증오하고 있습니다."
+  },
+  Voice_150453_AwakerVoiceTitle = {
+    Text = "잡담·싫어하는 것"
+  },
+  Voice_150454_AwakerVoiceContent = {
+    Text = "접근하게 두진 않겠습니다."
+  },
+  Voice_150454_AwakerVoiceTitle = {
+    Text = "스킬·1·암류 1"
+  },
+  Voice_150455_AwakerVoiceContent = {
+    Text = "건들지 마! ……그게, 실례했습니다. 단지, 주군께 상처를 입히게 될까 걱정되는 마음에 그만…"
+  },
+  Voice_150455_AwakerVoiceTitle = {
+    Text = "잡담·터치"
+  },
+  Voice_150456_AwakerVoiceContent = {
+    Text = "알고 있습니다. 확고한 신념을 지닌 자만이 이 두려운 힘을 다룰 수 있다는 것을요. 그래서 의식의 깊은 곳에서, 그 녀석과 계속 싸우고 있는 겁니다."
+  },
+  Voice_150456_AwakerVoiceTitle = {
+    Text = "계령·숙고"
+  },
+  Voice_150456_UnlockDesc = {
+    Text = "기령 등급이 3에 도달하면 해금됩니다."
+  },
+  Voice_150457_AwakerVoiceContent = {
+    Text = "능력은 미약할지 몰라도, 오로지 순수한 희망을 끌어안아 깨끗하고 순백한 그야말로, 「기사」가 마땅히 지녀야 할 모습이라 생각합니다. 다만, 제게 그런 사람이 될 기회는 이제 모두 부서져 버리고 말았지만요."
+  },
+  Voice_150457_AwakerVoiceTitle = {
+    Text = "잡담: 오지에에 대하여"
+  },
+  Voice_150457_UnlockDesc = {
     Text = "웨이크업 바디 「오지르」 획득 후 해금"
+  },
+  Voice_150458_AwakerVoiceContent = {
+    Text = "무형으로…… 돌아가라!"
+  },
+  Voice_150458_AwakerVoiceTitle = {Text = "스킬·2"},
+  Voice_150459_AwakerVoiceContent = {
+    Text = "소멸해라."
+  },
+  Voice_150459_AwakerVoiceTitle = {Text = "타격·1"},
+  Voice_150460_AwakerVoiceContent = {
+    Text = "그 녀석의 날뜀이 많이 가라앉은 것 같습니다. 설마…… 주군께서 계신 덕분일까요?"
+  },
+  Voice_150460_AwakerVoiceTitle = {
+    Text = "계령·통달"
+  },
+  Voice_150460_UnlockDesc = {
+    Text = "기령 등급 7에 도달하면 해금됩니다"
+  },
+  Voice_150461_AwakerVoiceContent = {
+    Text = "제게 내릴 명령이라도 있으신 겁니까? 아무것도 아니신 거라면, 이만 순찰을 나가보겠습니다."
+  },
+  Voice_150461_AwakerVoiceTitle = {
+    Text = "동조율·1"
+  },
+  Voice_150461_UnlockDesc = {
+    Text = "동조율 레벨 2에서 해금"
+  },
+  Voice_150462_AwakerVoiceContent = {
+    Text = "황혼에 어우러지며 밥을 짓는 연기와 비가 그친 뒤의 잔디밭, 그리고 사람들의 행복한 미소까지…… 저는 이런 평화를 보여주는 요소들을 좋아합니다. 그것을 지킬 수만 있다면, 제가 가진 모든 걸 기꺼이 희생해 보이겠습니다."
+  },
+  Voice_150462_AwakerVoiceTitle = {
+    Text = "잡담·좋아하는 것"
+  },
+  Voice_150463_AwakerVoiceContent = {
+    Text = "몸 안의 힘이 전에 없이 강해진 것이 느껴집니다. 그런데도, 저를 괴롭히던 그 목소리는 더 이상 들리지 않습니다. 분명 당신께서 제 곁에서 계속 격려해 주신 덕분에, 제 의지가 그것에 맞설 만큼 강해진 것이겠죠.\n……감사합니다, 주군."
+  },
+  Voice_150463_AwakerVoiceTitle = {
+    Text = "계령·개화"
+  },
+  Voice_150463_UnlockDesc = {
+    Text = "기령등급이 15에 달성하면 해금됩니다"
+  },
+  Voice_150464_AwakerVoiceContent = {
+    Text = "제 몸에 붙은 검은 진흙이 신경 쓰이십니까?\n그것은 제 힘의 뿌리이자, 절망의 근원입니다. 시끄럽긴 하지만 형태가 자유로워서 전투에서는 꽤 쓸 만하죠. 저는 이것을 창과 방패로 바꿔 쓰는 버릇이 있습니다. 예전에 두 무기를 다루는 법을 세심하게 가르쳐 주신 분이 계셨거든요…… 네? 만져 보고 싶으시다고요? 안 됩니다. 위험하니까요."
+  },
+  Voice_150464_AwakerVoiceTitle = {
+    Text = "동조율·2"
+  },
+  Voice_150464_UnlockDesc = {
+    Text = "동조율 레벨이 4에 도달하면 해금됩니다"
+  },
+  Voice_150465_AwakerVoiceContent = {
+    Text = "미사그는…… 정말 아름답고 평화로운 곳 같습니다. 저도 한때는 그런 고향을 가지고 있었죠. 지금은 기록조차 남아 있지 않지만 말입니다."
+  },
+  Voice_150465_AwakerVoiceTitle = {
+    Text = "일상·미사그에 대해"
+  },
+  Voice_150466_AwakerVoiceContent = {
+    Text = "혹시 괜찮으시다면, 수호자로서의 경험을 조금 들려주실 수 있으신가요? 이야기를 듣고 싶다는 건 아니지만, 주군께 배우고 싶은 것이 있거든요. 어쨌든, 「수호」라는 여정 속에서, 당신은 틀림없는 저의 선배이시니까 말입니다."
+  },
+  Voice_150466_AwakerVoiceTitle = {
+    Text = "동조율·3"
+  },
+  Voice_150466_UnlockDesc = {
+    Text = "동조율 레벨 6 해금"
+  },
+  Voice_150467_AwakerVoiceContent = {
+    Text = "제게는 이제 누군가를 지킬 자격 따위 없을 거라 생각하고 있었습니다. 하물며, 죄를 갚을 수 있는 날이 과연 오긴 할까 하며 생각해 본 적도 없었죠. 그런데, 주군께서는 제게 그런 가능성을 안겨주셨습니다. 당신은 「오지에」에게 있어 삶을 이어가는 이유 그 자체라고 할 수 있습니다."
+  },
+  Voice_150467_AwakerVoiceTitle = {
+    Text = "잡담·수호자에 대해"
+  },
+  Voice_150468_AwakerVoiceContent = {
+    Text = "조용히 해! ……윽, 죄송합니다. 힘이 강해지면서, 그 악마도 점점 더 활발해진 것 같습니다."
+  },
+  Voice_150468_AwakerVoiceTitle = {Text = "승격·2"},
+  Voice_150469_AwakerVoiceContent = {
+    Text = "검은 진흙이여, 벽이 되어 가로막아라!"
+  },
+  Voice_150469_AwakerVoiceTitle = {
+    Text = "극한 광기 폭발"
+  },
+  Voice_150470_AwakerVoiceContent = {
+    Text = "괜찮습니다."
+  },
+  Voice_150470_AwakerVoiceTitle = {Text = "피격·2"},
+  Voice_150471_AwakerVoiceContent = {
+    Text = "명예, 정의, 충성…… 기사의 미덕이라 부를 만한 것들은 모두 제 손에 무너져 내렸습니다. 주군께서 소환하신 것은 빛을 품은 기사가 아니라, 무능한 죄인일 뿐입니다. 그렇다 해도, 이 망가진 몸으로라도 반드시 당신을 지켜드리겠습니다. 부디 명령을 내려 주십시오— 아직 저를 믿어 주신다면 말이죠."
+  },
+  Voice_150471_AwakerVoiceTitle = {Text = "각성"},
+  Voice_150472_AwakerVoiceContent = {Text = "흥……"},
+  Voice_150472_AwakerVoiceTitle = {Text = "방어·1"},
+  Voice_150473_AwakerVoiceContent = {
+    Text = "정말 저를 승격시켜 주시는 겁니까? ……알겠습니다. 감사합니다."
+  },
+  Voice_150473_AwakerVoiceTitle = {Text = "승격·1"},
+  Voice_150474_AwakerVoiceContent = {
+    Text = "삼켜라…… 멸망시켜라…… 윽, 방해하지 마! 이번에는 네 뜻대로 놔두지 않겠다!"
+  },
+  Voice_150474_AwakerVoiceTitle = {
+    Text = "계령·응시"
+  },
+  Voice_150474_UnlockDesc = {
+    Text = "기령 등급이 2를 달성하면 해금됩니다"
+  },
+  Voice_150475_AwakerVoiceContent = {
+    Text = "주군, 솔직히 말씀드리자면— 온 힘을 다해 재앙에 맞서고 세계를 지키려는 당신의 모습을 보며, 제 마음 한편에는 부러움이 일었습니다. 저도 당신께 힘이 될 수 있다면 좋겠다고…… 그래도 괜찮으시다는 겁니까? 그렇군요.\n그렇다면…… 주군의 여정이 끝에 다다를 때까지, 곁에 머물 수 있도록 허락해 주십시오. 당신만의 기사로서, 남은 생명을 모두 바쳐 당신 앞을 가로막는 모든 장애를 치워 보이겠습니다."
+  },
+  Voice_150475_AwakerVoiceTitle = {
+    Text = "동조율·5"
+  },
+  Voice_150475_UnlockDesc = {
+    Text = "동조율 레벨이 10에 도달하면 해금됩니다。"
+  },
+  Voice_150477_AwakerVoiceContent = {
+    Text = "이 몸을 바쳐, 견고한 성으로 쓰임 받겠다."
+  },
+  Voice_150477_AwakerVoiceTitle = {
+    Text = "광기 폭발"
+  },
+  Voice_150478_AwakerVoiceContent = {Text = "하앗!"},
+  Voice_150478_AwakerVoiceTitle = {Text = "타격·2"},
+  Voice_150479_AwakerVoiceContent = {
+    Text = "이 힘과 함께라면, 더 많은 사람을 지켜낼 수 있겠죠……"
+  },
+  Voice_150479_AwakerVoiceTitle = {Text = "승격·3"},
+  Voice_152209_AwakerVoiceContent = {
+    Text = "꿰뚫어라!"
+  },
+  Voice_152209_AwakerVoiceTitle = {
+    Text = "스킬·1·암류 3"
+  },
+  Voice_152211_AwakerVoiceContent = {
+    Text = "이 몸을 바쳐, 견고한 성으로 쓰임 받겠다."
+  },
+  Voice_152211_AwakerVoiceTitle = {
+    Text = "광기 폭발·2"
+  },
+  Voice_152212_AwakerVoiceContent = {Text = "흥!"},
+  Voice_152212_AwakerVoiceTitle = {
+    Text = "스킬·1·암류 2"
+  },
+  Voice_152214_AwakerVoiceContent = {
+    Text = "무형으로…… 돌아가라!"
+  },
+  Voice_152214_AwakerVoiceTitle = {Text = "스킬·2"},
+  Voice_152216_AwakerVoiceContent = {
+    Text = "검은 진흙이여, 벽이 되어 가로막아라!"
+  },
+  Voice_152216_AwakerVoiceTitle = {
+    Text = "초월 광기 폭발·이"
+  },
+  Voice_152465_AwakerVoiceContent = {
+    Text = "혈쇄·히로 씨의 힘은, 그녀의 강렬한 증오에서 비롯된 것 같습니다. 확실히 강렬한 힘인 것은 맞지만, 본래 증오라고 하는 감정은 한 번 불타오르면 끝없이 퍼져나가는 법이죠. 저는 언젠가 그것이 모든 걸 삼켜 버리고, 그녀에게서 결국 더 많은 것을 앗아가게 될 거라…… 생각합니다."
+  },
+  Voice_152465_AwakerVoiceTitle = {
+    Text = "잡담: 혈쇄·히로에 대해"
+  },
+  Voice_152465_UnlockDesc = {
+    Text = "각성체 「혈쇄·히로」 획득 후 해제"
+  },
+  Voice_152466_AwakerVoiceContent = {
+    Text = "만약 제가 소중히 여겼던 모든 것이 한 줌의 재가 돼버린다 할지라도, 저는 끝까지 다른 이를 지켜 나가겠습니다. 이제 다시는 후회를 끌어안은 채로 생을 마감할 수는 없으니까요."
+  },
+  Voice_152466_AwakerVoiceTitle = {
+    Text = "잡담: 소중한 것에 대해"
+  },
+  Voice_154125_AwakerVoiceContent = {
+    Text = "원래 한 사람이 너의 좋은 친구이면서, 너의 조상이고, 너의 주인이며, 너의 모자이기도 할 수는 없는 법인데, 너는 해내고 말았네.\n아, '주인'이라는 호칭은 너무 지나친가? 하지만 요즘 그림책에서는 아주 유행이더라? 너는 마녀 공주의 주인이잖아. 나가서 마음껏 떠들고 다녀. 고마워할 필요는 없어."
+  },
+  Voice_154125_AwakerVoiceTitle = {
+    Text = "잡담·수호자에 대해"
+  },
+  Voice_154126_AwakerVoiceContent = {
+    Text = "비관주의자라고오? 설마아~ 지식에도 미지의 것에도 아주 많은 관심이 있다구우. 무모하고 자기 처지도 모르는 애들에게 이 세상에서 가장 무서운 지식을 전해주고 싶어라~"
+  },
+  Voice_154126_AwakerVoiceTitle = {
+    Text = "계령·숙고"
+  },
+  Voice_154126_UnlockDesc = {
+    Text = "계령 등급 3 달성 시 해제"
+  },
+  Voice_154127_AwakerVoiceContent = {
+    Text = "방 안에서 할 수 있고, 내가 움직이지 않아도 되는 게임, 책, 간식이라면 좋아. 물론 내가 가장 좋아하는 것은 너도 짐작할 수 있겠지.\n만약 미리암이 진심으로 자신의 신을 존중해서, 잠자는 것을 가장 중요한 신앙으로 삼겠다고 한다면, 레무리아에 가입하는 것도 진지하게 고려해 볼게.\n농담 아니야!"
+  },
+  Voice_154127_AwakerVoiceTitle = {
+    Text = "잡담·좋아하는 것"
+  },
+  Voice_154128_AwakerVoiceContent = {Text = "으윽!"},
+  Voice_154128_AwakerVoiceTitle = {Text = "피격·1"},
+  Voice_154129_AwakerVoiceContent = {
+    Text = "잠자는 거어…… 이 세상에 의미 있는 건 잠자는 거뿐이야아. 자, 코 자자~ 꿈 없이 빠져드는 잠은 얼마나 달콤하게. 꿈에도 위험이 숨어 있기는 하지마안, 별 무리 사이 헤아릴 수 없는 위험들에 비하면 꿈속의 위험 정도는 아무것도 아니지이―― 그 녀석들에게 들키지만 않으면 말이야~"
+  },
+  Voice_154129_AwakerVoiceTitle = {
+    Text = "계령·응시"
+  },
+  Voice_154129_UnlockDesc = {
+    Text = "계령 등급 2 달성 시 해제"
+  },
+  Voice_154130_AwakerVoiceContent = {
+    Text = "도대체 왜 그런 걸까. 평범한 사람들의 뇌 속에는 도대체 뭐가 들어있는 걸까, 수호자? 다들 진짜 귀찮지 않아? 항상 제멋대로인데다, 사랑을 구실로 자꾸 필요도 없는 일들을 여기저기 함부로 해대니까. 진짜 이해 안 돼! 놀 친구가 필요할 때만 잠깐 나타났다가, 끝나면 바로 갈 길가는 식으로는 안 되는 거야?"
+  },
+  Voice_154130_AwakerVoiceTitle = {
+    Text = "동조율·3"
+  },
+  Voice_154130_UnlockDesc = {
+    Text = "동조율 6레벨 달성 시 해제"
+  },
+  Voice_154132_AwakerVoiceContent = {
+    Text = "네게는 들리겠지이? 네가 내게 준 힘 덕분에 네가 어떤 존재인지, 그리고 태어날 때부터 타고난 사람의 입장과는 전혀 다른 곳에 서 있다는 걸 알게 되었어. 그런 의미에서 우리는 동류야."
+  },
+  Voice_154132_AwakerVoiceTitle = {
+    Text = "계령·구축"
+  },
+  Voice_154132_UnlockDesc = {
+    Text = "계령 등급 11 달성 시 해제"
+  },
+  Voice_154133_AwakerVoiceContent = {Text = "꺼져."},
+  Voice_154133_AwakerVoiceTitle = {Text = "타격·1"},
+  Voice_154134_AwakerVoiceContent = {
+    Text = "마녀의 분노를 느껴보라고!"
+  },
+  Voice_154134_AwakerVoiceTitle = {
+    Text = "특수 스킬·1"
+  },
+  Voice_154135_AwakerVoiceContent = {
+    Text = "뭘로 교환해 줬음 좋겠어어~? @2을(를) 조제해 줘도 되고오, @을(를) 푹 끓여줘도 되는데. 그뿐 아니라…… 아앗, 들켜버렸네. 신작 소설로 배웠어어. 이런 대사가 귀에 쏙 박히면 왠지 설레지 않아?"
+  },
+  Voice_154135_AwakerVoiceTitle = {Text = "승격·3"},
+  Voice_154136_AwakerVoiceContent = {
+    Text = "너무 나약하잖아아."
+  },
+  Voice_154136_AwakerVoiceTitle = {Text = "방어·1"},
+  Voice_154138_AwakerVoiceContent = {
+    Text = "흐—— 아암~ 일 다 끝난 거면, 이제 잠 좀 잘게에."
+  },
+  Voice_154138_AwakerVoiceTitle = {
+    Text = "조사 성공"
+  },
+  Voice_154139_AwakerVoiceContent = {
+    Text = "이 공주님의 백성에게 감히 손을 대려고 하다니!"
+  },
+  Voice_154139_AwakerVoiceTitle = {
+    Text = "광기 폭발"
+  },
+  Voice_154140_AwakerVoiceContent = {
+    Text = "됐어, 됐어. 이런 거 이제 안 줘도 필요할 때는 도와줄 테니까아."
+  },
+  Voice_154140_AwakerVoiceTitle = {Text = "승격·2"},
+  Voice_154141_AwakerVoiceContent = {
+    Text = "쓰레기네에."
+  },
+  Voice_154141_AwakerVoiceTitle = {Text = "방어·2"},
+  Voice_154142_AwakerVoiceContent = {
+    Text = "네게 많은 지식을 알려줄게에…… 모자보다 머리에 든 게 없는 건 좀 억울하지 않아?"
+  },
+  Voice_154142_AwakerVoiceTitle = {Text = "승격·1"},
+  Voice_154143_AwakerVoiceContent = {
+    Text = "아, 진짜 시끄럽게 구네! 너희 전부 두꺼비로 바꿔 버린다?!"
+  },
+  Voice_154143_AwakerVoiceTitle = {
+    Text = "조사 중단"
+  },
+  Voice_154144_AwakerVoiceContent = {
+    Text = "으응, 난 정말 운이 좋았지이. 아빠와 엄마는 마지막 순간까지 왕국과 명예를 위해 나라를 지키겠다는 소망을 이루셨으니 말이야. 신민들, 특히 아이들은 살아남는 데 성공했어. 그래서 난 한 번도 후회한 적 없고, 다시 태어난다 하더라도 같은 선택을 할 거야.\n음~ 물이 끓기 전에 벨라도나를 몇 입 더 씹어 통증을 완화해 두는 걸 잊지 말아야 한다는 거…… 그 부분은 별개일 수도 있겠지만 말이야."
+  },
+  Voice_154144_AwakerVoiceTitle = {
+    Text = "동조율·2"
+  },
+  Voice_154144_UnlockDesc = {
+    Text = "동조율 4레벨 달성 시 해제"
+  },
+  Voice_154145_AwakerVoiceContent = {
+    Text = "꾸르륵, 저 녀석들 독살해 버려!"
+  },
+  Voice_154145_AwakerVoiceTitle = {Text = "스킬·1"},
+  Voice_154146_AwakerVoiceContent = {
+    Text = "이런 말 들어본 적 있어? 이 세상의 모든 것은 시간, 공간, 그리고 어떤 물리적 개념도 넘어선 하나의 알에서 비롯되었다고. 그것은 순환하고 반복하며, 모든 것이 동시에 존재할 수 있지만 언제나 유일하다고.\n나는 너이고, 꾸르륵은 너이며, 너는 나야. 우리 모두는 꾸르륵이라 불리는 모자가 될 수 있어."
+  },
+  Voice_154146_AwakerVoiceTitle = {
+    Text = "잡담: 꾸르륵에 관하여"
+  },
+  Voice_154147_AwakerVoiceContent = {
+    Text = "엄마가 마녀에게 장난을 치면 천벌받는다는 얘기 안 해줬어어?"
+  },
+  Voice_154147_AwakerVoiceTitle = {
+    Text = "조사 개시"
+  },
+  Voice_154148_AwakerVoiceContent = {Text = "얏!"},
+  Voice_154148_AwakerVoiceTitle = {Text = "피격·2"},
+  Voice_154149_AwakerVoiceContent = {
+    Text = "이제 그런 눈으로 쳐다보지 말라고. 알겠어어, 인정할 테니까. 그냥 강한 척 좀 했을 뿐이야. 너라면 이해해 줄 수 있지? 우리는 동류라고오. 인간이 아닌 존재인 우리가 어리석고도 사랑스러운 사람들에게 휘둘리면서 그들의 생사를 위해 온갖 수단을 다 쓰니까 말이야."
+  },
+  Voice_154149_AwakerVoiceTitle = {
+    Text = "동조율·4"
+  },
+  Voice_154149_UnlockDesc = {
+    Text = "동조율 8레벨 달성 시 해제"
+  },
+  Voice_154150_AwakerVoiceContent = {
+    Text = "끝없는 별빛 하늘로 떨어져 버려라!"
+  },
+  Voice_154150_AwakerVoiceTitle = {
+    Text = "초한 폭발"
+  },
+  Voice_154151_AwakerVoiceContent = {
+    Text = "그 힘으로 마지막 신하들을 지키기는 했지만, 그 힘 때문에 내 나라도 멸망했어. 안타깝게도 신이 내게 준 지식 속에도 이런 재앙을 없앨 방법은 없었지."
+  },
+  Voice_154151_AwakerVoiceTitle = {
+    Text = "잡담·위기에 대해"
+  },
+  Voice_154152_AwakerVoiceContent = {
+    Text = "생각해 본 적 있어어? 무지라는 건 거대한 공포와 현실 사이에 덧씌워진, 매혹적이면서도 필요한 베일일지도 모른다고 말이야.\n하지마안, 그걸 스스로 벗어버린 사람만이 잔인한 현실이 자신에게 찾아왔을 때 귀엽고 어리석은 존재들에게 소중한 생존의 기회를 조금이라도 더 줄 수가 있다구우."
+  },
+  Voice_154152_AwakerVoiceTitle = {
+    Text = "계령·통달"
+  },
+  Voice_154152_UnlockDesc = {
+    Text = "계령 등급 7 달성 시 해제"
+  },
+  Voice_154153_AwakerVoiceContent = {
+    Text = "「큰 소리로 상스러운 말 하나 외쳐봐」\n진짜…… 극혐이야.\n아님, 진짜 레알 최고야!\n이런 짧은 말로도 충분해, 수호자. 머리를 싸매면서 마음을 한 번 쏟아보라고오. 내 힘을 할 수 있는데까지 이용하고, 내가 아는 모든 지식을 이용해 봐아. 무의미한 일들만 한 가득 쏟아지는 가운데서도 의미 있는 일을 위해 우리의 모든 것을 바치자고."
+  },
+  Voice_154153_AwakerVoiceTitle = {
+    Text = "동조율·5"
+  },
+  Voice_154153_UnlockDesc = {
+    Text = "동조율 10레벨 달성 시 해제"
+  },
+  Voice_154154_AwakerVoiceContent = {
+    Text = "여기에는 왕국도, 신하도, 공주도 없어. 와아! 게다가 멋진 은심 통신이 있고, 편리하기 짝이 없는 배달도 있지. 외출할 때마다 이빨 여덟 개가 드러나는 미소를 잃지 않으려고 신경 쓸 필요도 없고, 늙은 대신들이 한숨을 쉬면서 잔소리하는 것도 듣지 않아도 되잖아!"
+  },
+  Voice_154154_AwakerVoiceTitle = {
+    Text = "일상·미사그에 대해"
+  },
+  Voice_154155_AwakerVoiceContent = {
+    Text = "저승으로 가버려어."
+  },
+  Voice_154155_AwakerVoiceTitle = {Text = "타격·2"},
+  Voice_154156_AwakerVoiceContent = {
+    Text = "아무리 발버둥 쳐도 시간 낭비야."
+  },
+  Voice_154156_AwakerVoiceTitle = {Text = "스킬·2"},
+  Voice_154157_AwakerVoiceContent = {
+    Text = "별무리에는 비밀이 한가득 있지이. 그것들은 너무나도 방대하고도 두려움을 주기도 해서, 개인의 활동이나 세계를 탐구하려는 시도 같은 것들이 지나치게 무의미하게 느껴지기도 해."
+  },
+  Voice_154157_AwakerVoiceTitle = {
+    Text = "계령·관찰"
+  },
+  Voice_154157_UnlockDesc = {
+    Text = "계령 등급 1 달성 시 해제"
+  },
+  Voice_154158_AwakerVoiceContent = {
+    Text = "걱정하지 말라고오. 네가 사랑하는 이 현실과 미지 사이에 서서 지고의 힘에 맞설 때, 넌 결코 혼자가 아니니까 말이지이.\n강력한 마녀도, 꼬꼬마 마녀도, 평범한 사람으로부터 사랑이 무엇인지 알게 된 공주님도, 모~두 언제나 네 곁을 지킬게."
+  },
+  Voice_154158_AwakerVoiceTitle = {
+    Text = "계령·개화"
+  },
+  Voice_154158_UnlockDesc = {
+    Text = "계령 등급 15 달성 시 해제"
+  },
+  Voice_154159_AwakerVoiceContent = {
+    Text = "한 번만 더 거의 잠든 나를 깨우면, 정말로 내 모자로 너를 물어뜯을 거야. 농담 아니야."
+  },
+  Voice_154159_AwakerVoiceTitle = {
+    Text = "잡담·터치"
+  },
+  Voice_154160_AwakerVoiceContent = {
+    Text = "어라아? 벌써 일어날 시간이야아? 으~ 하——암, 아직 너무 졸린데……"
+  },
+  Voice_154160_AwakerVoiceTitle = {Text = "각성"},
+  Voice_154161_AwakerVoiceContent = {
+    Text = "알고 있어어? 제일 오래된 기억 속에서 나는 두려움 따위는 전혀 느끼지 못했었어. 슬픔도, 기쁨도, 분노도…… 그 어떤 것도 말이야.\n이 마음 깊은 곳에는 그저 텅 빈 공간만 자리 잡고 있을 뿐이었지. 모든 게 귀찮게 느껴졌어. 혼자 시간을 보내면서 더 많은 지식을 깨닫고, 오~래 생각에 잠기고 싶었달까?\n그런 의미에서 나는 사람의 피부를 뒤집어쓴 인외의 존재일지도 몰라. 하지만 그런 이질적인 존재인 내가 운이 좋게도 행운을 손에 넣는데 성공했지. 아빠와 엄마, 동생과 여동생들 모두 사랑을 얼마나 깊은 우물에 던질지에 대해서는 전혀 신경 쓰지 않아…… 그리고 실제로도 그 우물은 가득 차 있기도 하고 말이야."
+  },
+  Voice_154161_AwakerVoiceTitle = {
+    Text = "동조율·1"
+  },
+  Voice_154161_UnlockDesc = {
+    Text = "동조율 2레벨 달성 시 해제"
+  },
+  Voice_154162_AwakerVoiceContent = {
+    Text = "잡것들은 이제 떠날 시가안~"
+  },
+  Voice_154162_AwakerVoiceTitle = {
+    Text = "영지 각성"
+  },
+  Voice_154163_AwakerVoiceContent = {
+    Text = "싫어, 나는 절대로 살롱이나 다과회 같은 데는 참석하지 않을 거야. 이 지방에는 이런 끔찍한 모임이 너무 많아. 게다가 나는 그녀들이 '공주'라는 이름 때문에, 수집품 인형처럼 나를 손님석에 앉히려고 고집하는 게 아닌지 심히 의심스러워."
+  },
+  Voice_154163_AwakerVoiceTitle = {
+    Text = "잡담·싫어하는 것"
+  },
+  Voice_154175_AwakerVoiceContent = {
+    Text = "나처럼 잠을 좋아하면서 너보다 먼저 깨어나 시도해 볼 시간이 더 많은 각성체가 있다는 건 정말 좋은 일이야. 그 친구가 나에게 얼마나 멋진 수면 조언을 해줬는지 너는 상상도 못 할 거야."
+  },
+  Voice_154175_AwakerVoiceTitle = {
+    Text = "잡담·툴루에 대해"
+  },
+  Voice_154175_UnlockDesc = {
+    Text = "각성체 「툴루」를 획득하면 해금됩니다"
+  },
+  Voice_154176_AwakerVoiceContent = {
+    Text = "그에게 언젠가 꼭 사과해야 해. 그때는 물약이 그렇게 천천히 효과를 낼 줄은 생각도 못 했어. 적어도 그가 살아남을 줄 알았고, 어쩌면 몇 명은 더 구할 수 있을 거라고 생각했거든……. 그에게는 그토록 뜨겁고 선한 마음이 있었으니까."
+  },
+  Voice_154176_AwakerVoiceTitle = {
+    Text = "한담: 서약·오지에에 관하여"
+  },
+  Voice_154176_UnlockDesc = {
+    Text = "각성체 「서약·오지에」 획득 후 해제"
   },
   Voice_22276_AwakerVoiceContent = {
     Text = "빨리 끝내고 돌아가야지."
@@ -2909,85 +3415,85 @@ local Text_Voice = readonly({
     Text = "조사 개시"
   },
   Voice_36679_AwakerVoiceContent = {
-    Text = "카이커스가 교회에 가입한 건 내가 잠들어 있었을 때라서, 안면이 거의 없어. 인간의 모습을 버리고 완전한 「도해자」가 되고 싶어서, 스스로 찾아왔다나... 흥, 힘에 집착하다니 바보 같네."
+    Text = "카이커스가 교회에 가입한 건 내가 잠들어 있었을 때라서, 안면이 거의 없어. 인간의 모습을 버리고 완전한 「도해자」가 되고 싶어서, 스스로 찾아왔다나…… 흥, 힘에 집착하다니 바보 같네."
   },
   Voice_36679_AwakerVoiceTitle = {
     Text = "잡담·카이커스에 대해"
   },
   Voice_36679_UnlockDesc = {
-    Text = "「조사 임무」제6장 완료 후 개방"
+    Text = "「조사 작전」 제6장 완료 후 해제"
   },
   Voice_36680_AwakerVoiceContent = {
-    Text = "골리아는 충실타래한 개가 아니야. 사슬이 풀리면 제일 먼저 도망칠 게 뻔해... 미리암은 왜 그를 아끼는 걸까? 전혀 모르겠어."
+    Text = "골리아는 충실한 개가 아니야. 사슬이 풀리면 제일 먼저 도망칠 게 뻔해…… 미리암은 왜 그를 아끼는 걸까? 전혀 모르겠어."
   },
   Voice_36680_AwakerVoiceTitle = {
     Text = "잡담·골리아에 대해"
   },
   Voice_36680_UnlockDesc = {
-    Text = "「조사 임무」제6장 완료 후 개방"
+    Text = "「조사 작전」 제6장 완료 후 해제"
   },
   Voice_36681_AwakerVoiceContent = {
-    Text = "도해자들이 태어날 때부터 그 모습이었던 건 아니야. 사람들 사이에 섞이기 위해, 인간과 다를 바 없는 모습으로 반생을 사는 거야. 그러니까 조심해. 네가 제일 좋아하는 케이크 가게의 점장도 도해자일지도 모른다고?"
+    Text = "도해자들이 태어날 때부터 그 모습이었던 건 아니야. 사람들 사이에 섞이기 위해, 인간과 다를 바 없는 모습으로 반생을 사는 거지. 그러니까 조심해. 네가 제일 좋아하는 케이크 가게의 점장도 도해자일지도 모른다고?"
   },
   Voice_36681_AwakerVoiceTitle = {
     Text = "잡담·도해자에 대해"
   },
   Voice_36681_UnlockDesc = {
-    Text = "「조사 임무」제6장 완료 후 개방"
+    Text = "「조사 작전」 제6장 완료 후 해제"
   },
   Voice_36682_AwakerVoiceContent = {
-    Text = "셀레스트의 이상한 뱃노래, 선장이 만들어준 베이컨과 생선 조림, 바닷바람 때문에 비린내가 나는 뻣뻣한 이불... 위험한 일도 많아서 긴장됐지만, 바다로 망명을 떠난 그 몇 달을……그들과 보낸 날들을, 평생 잊지 않을 거야."
+    Text = "셀레스트의 이상한 뱃노래, 선장이 만들어준 베이컨과 생선 조림, 바닷바람 때문에 비린내가 나는 뻣뻣한 이불…… 위험한 일도 많아서 긴장됐지만, 바다로 망명을 떠난 그 몇 달을…… 그들과 보낸 날들을, 평생 잊지 않을 거야."
   },
   Voice_36682_AwakerVoiceTitle = {
     Text = "잡담·「유령선」에 대해"
   },
   Voice_36682_UnlockDesc = {
-    Text = "「조사 임무」제6장 완료 후 개방"
+    Text = "「조사 작전」 제6장 완료 후 해제"
   },
   Voice_36683_AwakerVoiceContent = {
-    Text = "대학에 있는 모두가 바빠 보이지만, 여기에는 지금까지 느껴보지 못한 편안함이 있어. 같은 목표를 향해서 협력하는 느낌... 뭐, 나쁘지 않네."
+    Text = "대학에 있는 모두가 바빠 보이지만, 여기에는 지금까지 느껴보지 못한 편안함이 있어. 같은 목표를 향해서 협력하는 느낌…… 뭐, 나쁘지 않네."
   },
   Voice_36683_AwakerVoiceTitle = {
     Text = "잡담·미사그에 대해·2"
   },
   Voice_36683_UnlockDesc = {
-    Text = "「조사 임무」제6장 완료 후 개방"
+    Text = "「조사 작전」 제6장 완료 후 해제"
   },
   Voice_36684_AwakerVoiceContent = {
-    Text = "침대는 딱딱하고, 방은 춥고, 홍차에서는 풀맛이 나고... 여기가 싫은 이유는 차고 넘쳐. 그래도, 네가 있으니까, 나쁘지 않아... 가 아니라, 내가 특별히 참아주는 거야!"
+    Text = "침대는 딱딱하고, 방은 춥고, 홍차에서는 풀맛이 나고…… 여기가 싫은 이유는 차고 넘쳐. 그래도, 네가 있으니까, 나쁘지 않아… 가 아니라, 내가 특별히 참아주는 거야!"
   },
   Voice_36684_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해 3"
   },
   Voice_36684_UnlockDesc = {
-    Text = "「조사 임무」제6장 완료 후 개방"
+    Text = "「조사 작전」 제6장 완료 후 해제"
   },
   Voice_36685_AwakerVoiceContent = {
-    Text = "고, 고마워... 응? 갑자기 무슨 감사인사냐니, 당연하잖아?! 너에게, 바다 위에서 도움을 받았으니까... 잠깐, 왜 웃는 거야? 설마, 나를 놀리는 거야?"
+    Text = "고, 고마워…… 응? 갑자기 무슨 바람이 분 거냐니, 당연하잖아?! 네게, 바다 위에서 도움을 받았으니까… 잠깐, 왜 웃는 건데? 설마 날 놀릴 작정이야?!"
   },
   Voice_36685_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해 2"
   },
   Voice_36685_UnlockDesc = {
-    Text = "「조사 임무」제6장 완료 후 개방"
+    Text = "「조사 작전」 제6장 완료 후 해제"
   },
   Voice_36686_AwakerVoiceContent = {
-    Text = "나와 그 여자 사이에 가족의 정이 있다고 생각했어... 하지만 이런저런 일을 겪고 나니, 그저 내 착각이었다는 걸, 겨우 깨달았어.  그 여자를 어떻게 할지는, 너희들이 알아서 해. 더 이상 나에게 가까이 오지 못하게만 해줘."
+    Text = "나는 나와 그 여자 사이에 가족의 정이 있다고 생각했었어… 하지만 이런저런 일을 겪고 나니, 그저 내 착각이었다는걸 겨우 깨달았지. 그 여자를 어떻게 할지는, 너희들이 알아서 해. 더 이상 나에게 가까이 오지 못하게만 해줘."
   },
   Voice_36686_AwakerVoiceTitle = {
     Text = "잡담·미리암에 대해 2"
   },
   Voice_36686_UnlockDesc = {
-    Text = "「조사 임무」제6장 완료 후 개방"
+    Text = "「조사 작전」 제6장 완료 후 해제"
   },
   Voice_36687_AwakerVoiceContent = {
-    Text = "이런 거 이상해... 진짜 이상해. 심장은 더이상 뛰지 않는데, 몸은 아직 따뜻해... 있잖아, 내 손 좀 잡아줘. 기분 탓은 아닌지 확인해봐야겠어."
+    Text = "이런 거 이상해…… 진짜 이상해. 심장은 더 이상 뛰지 않는데, 몸은 아직 따뜻해… 있잖아, 내 손 좀 잡아줘. 기분 탓은 아닌지 확인해 봐야겠어."
   },
   Voice_36687_AwakerVoiceTitle = {
-    Text = "잡담·「깨어남체」에 대해"
+    Text = "잡담·「각성체」에 대해"
   },
   Voice_36687_UnlockDesc = {
-    Text = "「조사 임무」제6장 완료 후 개방"
+    Text = "「조사 작전」 제6장 완료 후 해제"
   },
   Voice_45153_AwakerVoiceContent = {
     Text = "나는 레이왕국에서 태어난 것은 아니지만, 대성당은 나의 두 번째 생명을 획득한 곳이다. 이렇게 보면, 이곳을 내 고향으로 여기는 것이 무엇이 잘못된 것인가?"
@@ -2996,16 +3502,16 @@ local Text_Voice = readonly({
     Text = "잡담·고향에 대해"
   },
   Voice_45154_AwakerVoiceContent = {
-    Text = "무형의 역병이 수년간 창궐한 후, 아버지 신은 마침내 제 기도를 들어주셨고, 저에게 고난에 대항할 수 있는 「축복」을 내려주셨습니다. 그것은 확실타래히 생명을 부여할 수 있지만, 대가가 필요합니다. \n저는 대행자로서, 그 축복을 받은 이들을 대신하여 짊어져야 합니다."
+    Text = "무형의 역병이 수년간 창궐한 후, 아버지 신은 마침내 제 기도를 들어주셨고, 저에게 고난에 대항할 수 있는 「축복」을 내려주셨습니다. 그것은 확실히 생명을 부여할 수 있지만, 대가가 필요합니다. \n저는 집행자로서, 그 축복을 받은 이들을 대신하여 짊어져야 합니다."
   },
   Voice_45154_AwakerVoiceTitle = {
     Text = "잡담·「축복」에 대해"
   },
   Voice_45155_AwakerVoiceContent = {
-    Text = "나에게 있어 깨어남체 상태는 아버지 신이 품에 안은 영혼에게 주신 은혜입니다. 이것은 두 번째 생명이며 과거의 후회를 만회할 기회이기도 합니다. \n나는 아버지 신의 일을 계속하며 대행자의 책임을 다하고 더 많은 고통을 덜어내겠습니다."
+    Text = "나에게 있어 각성체 상태는 아버지 신이 품에 안은 영혼에게 주신 은혜입니다. 이것은 두 번째 생명이며 과거의 후회를 만회할 기회이기도 합니다. \n나는 아버지 신의 일을 계속하며 대행자의 책임을 다하고 더 많은 고통을 덜어내겠습니다."
   },
   Voice_45155_AwakerVoiceTitle = {
-    Text = "잡담·「깨어남체」에 대해"
+    Text = "잡담·「각성체」에 대해"
   },
   Voice_45156_AwakerVoiceContent = {
     Text = "다시 한번 감사의 말씀을 드립니다, 수호자. 당신은 제 의견을 존중해 주셨고, 심사회에 비밀을 지켜주셨습니다. 만약 그들이 개입했다면, 저에게 성당 구역에서 계속 봉사할 수 있는 허락을 하지 않았을 것입니다."
@@ -3017,7 +3523,7 @@ local Text_Voice = readonly({
     Text = "특파 기록「피의 색」완료 후 개방"
   },
   Voice_45157_AwakerVoiceContent = {
-    Text = "그 아이는 진실타래하고, 견고하며, 착한 마음을 지니고 있으며, 매우 드문 밝은 영혼을 가지고 있다. 이런 사람을 마지막으로 본 것은 내 첫 인생에서였다."
+    Text = "그 아이는 진실하고, 견고하며, 착한 마음을 지니고 있으며, 매우 드문 밝은 영혼을 가지고 있다. 이런 사람을 마지막으로 본 것은 내 첫 인생에서였다."
   },
   Voice_45157_AwakerVoiceTitle = {
     Text = "잡담·오지에에 대해"
@@ -3044,7 +3550,7 @@ local Text_Voice = readonly({
     Text = "잡담·「창백한 불꽃」에 대해"
   },
   Voice_45161_AwakerVoiceContent = {
-    Text = "사실타래, 제 정체를 숨기라는 건 대주교님의 뜻이었어요. 자세한 이유는 말씀하지 않으셨고, 다만 이렇게 경고하셨죠: 지극히 순수한 곳에도 그림자가 존재할 수 있으니, 선을 행할 때도 조심해야 한다고요.\n물론, 당신은 완전히 신뢰하고 있어요."
+    Text = "사실, 제 정체를 숨기라는 건 대주교님의 뜻이었어요. 자세한 이유는 말씀하지 않으셨고, 다만 이렇게 경고하셨죠: 지극히 순수한 곳에도 그림자가 존재할 수 있으니, 선을 행할 때도 조심해야 한다고요.\n물론, 당신은 완전히 신뢰하고 있어요."
   },
   Voice_45161_AwakerVoiceTitle = {
     Text = "잡담·신분을 숨기는 것에 대해"
@@ -3059,16 +3565,16 @@ local Text_Voice = readonly({
     Text = "조사 성공"
   },
   Voice_4909_AwakerVoiceContent = {
-    Text = "쳇... 같은 아이인데, 왜 모두들 걔한테만 예의를 갖추는 거야? 나도 똑같이 대접해주라고!"
+    Text = "쳇… 같은 아이인데, 왜 모두들 걔한테만 예의를 갖추는 거야? 나도 똑같이 대접해주라고!"
   },
   Voice_4909_AwakerVoiceTitle = {
     Text = "잡담·툴루에 대해"
   },
   Voice_4909_UnlockDesc = {
-    Text = "깨어남체「툴루」획득 후 개방"
+    Text = "각성체 「툴루」 획득 후 해제"
   },
   Voice_4910_AwakerVoiceContent = {
-    Text = "있잖아, 다른 깨어남체들이 평소에 뭘 하는지 알아? 차, 착각하지 마, 친구를 만들고 싶다거나 그런 거 아니니까! 난 그냥……그래! 관찰하고 싶었을 뿐이야!"
+    Text = "있잖아. 다른 각성체들이 평소에 뭘 하는지 알아? 차, 착각하지 마! 친구를 만들고 싶다거나 그런 거 아니니까! 난 그냥…… 그래! 관찰하고 싶었을 뿐이야!"
   },
   Voice_4910_AwakerVoiceTitle = {
     Text = "잡담·일상에 대해"
@@ -3104,7 +3610,7 @@ local Text_Voice = readonly({
   },
   Voice_4917_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_4918_AwakerVoiceContent = {
-    Text = "자연은 나에게 최고의 존귀함을 선물로 주었다. 네가 이것이 내가 아니라고 생각하니?"
+    Text = "가장 소중한 것은, 내게 최고의 지위를 안겨 준 태아지. 나답지 않다라…… 음, 그런가?"
   },
   Voice_4918_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -3132,7 +3638,7 @@ local Text_Voice = readonly({
     Text = "조사 성공"
   },
   Voice_4924_AwakerVoiceContent = {
-    Text = "오염의 원천을 느꼈습니다......본체에 한 발짝 더 다가섰습니다......으아아, 이 세계를 찢어버리겠습니다!"
+    Text = "불결의 근원이 느껴져요… 본체에 한 걸음 더 가까워졌어요… 아아아, 이 세계를 갈기갈기 찢어 버리게 해 주세요!"
   },
   Voice_4924_AwakerVoiceTitle = {
     Text = "계령·구축"
@@ -3141,7 +3647,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 11 도달 시 개방"
   },
   Voice_4925_AwakerVoiceContent = {
-    Text = "우리는... 준비됐어요. 명령을 내려주세요, 수호자."
+    Text = "우리는… 준비됐어요. 명령을 내려 주세요, 수호자님."
   },
   Voice_4925_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -3150,7 +3656,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 15 도달 시 개방"
   },
   Voice_4926_AwakerVoiceContent = {
-    Text = "주인님, 정말 착하신 분이세요. 아쉽지만 제가 보답할 것이 없어요. 저는 아무것도 할 수 없는 놈이니까..."
+    Text = "나리, 정말 마음씨 좋으신 분이시군요. 아쉽게도 보답해 드릴 것이 없어요. 저는 아무 쓸모없는 사람이니까요…"
   },
   Voice_4926_AwakerVoiceTitle = {
     Text = "계령·숙고"
@@ -3159,7 +3665,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 3 도달 시 개방"
   },
   Voice_4927_AwakerVoiceContent = {
-    Text = "...한 걸음 더 나아가면, 「그녀들」과 완전히 분리될 수 있을까?"
+    Text = "……더 한 걸음 나아가면, 「그녀들」과 완전히 분리될 수 있는 건가요?"
   },
   Voice_4927_AwakerVoiceTitle = {
     Text = "계령·통달"
@@ -3168,7 +3674,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 7 도달 시 개방"
   },
   Voice_4928_AwakerVoiceContent = {
-    Text = "어, 아직 살아있네...당신, 정말로 내 장기를 훔쳐가거나 실타래험 대상으로 삼지 않을 거예요?"
+    Text = "어? 저 아직 살아 있네요… 당신은 정말로 제 장기를 훔치거나 저를 잡아다 실험하지 않을 거죠?"
   },
   Voice_4928_AwakerVoiceTitle = {
     Text = "계령·응시"
@@ -3183,7 +3689,7 @@ local Text_Voice = readonly({
     Text = "잡담·윙클에 대해"
   },
   Voice_4929_UnlockDesc = {
-    Text = "깨어남체「윙클」획득 후 개방"
+    Text = "각성체「윙클」획득 후 개방"
   },
   Voice_4930_AwakerVoiceContent = {
     Text = "아이기스는, 이 세상의 모든 게 다 좋아요. 빈민원에서 식사 전에 기도를 할 때나, 모두와 함께 수호자님이 임무에서 돌아오길 기다릴 때 편안하고 행복한 기분이 들어요... 하지만, 아이기스가 행복을 누릴 자격이 있을까요?"
@@ -3265,7 +3771,7 @@ local Text_Voice = readonly({
     Text = "광기 폭발"
   },
   Voice_4944_AwakerVoiceContent = {
-    Text = "이런 사소한 일은 앞으로 왕녀의 휴식을 방해하지 말아요."
+    Text = "이 정도 일 가지고, 공주의 휴식을 방해하지 말아 줄래?"
   },
   Voice_4944_AwakerVoiceTitle = {
     Text = "조사 성공"
@@ -3283,14 +3789,14 @@ local Text_Voice = readonly({
     Text = "잡담·과거에 대해"
   },
   Voice_4946_UnlockDesc = {
-    Text = "깨어남체「툴루」획득 후 개방"
+    Text = "각성체「툴루」획득 후 개방"
   },
   Voice_4947_AwakerVoiceContent = {
     Text = "나를 봐!"
   },
   Voice_4947_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_4948_AwakerVoiceContent = {
-    Text = "내가 누구인지 알고 있는 거야?"
+    Text = "내가 누구인지 알긴 하는 거야?"
   },
   Voice_4948_AwakerVoiceTitle = {Text = "스킬·4"},
   Voice_4949_AwakerVoiceContent = {
@@ -3300,7 +3806,7 @@ local Text_Voice = readonly({
     Text = "잡담·도해자에 대해"
   },
   Voice_4949_UnlockDesc = {
-    Text = "깨어남체「미리암」,「골리아」,「카이커스」,「산」,「파로스」중 하나 획득 시 개방"
+    Text = "각성체「미리암」,「골리아」,「카이커스」,「산」,「파로스」중 하나 획득 시 개방"
   },
   Voice_4950_AwakerVoiceContent = {
     Text = "나는 그 검은 느낌을 싫어해요. 마치 내면이 비어 있는 것 같고, 충족되지 않는 기분 때문에 온몸이 간지러운 것처럼 느껴져요…"
@@ -3325,7 +3831,7 @@ local Text_Voice = readonly({
     Text = "잡담·싫어하는 것"
   },
   Voice_4956_AwakerVoiceContent = {
-    Text = "사실타래……조용히 말하자면, 나는 지금의 오토바이에 상당히 만족하지 못하고 있어—나는 그것이 싫은 게 아니야! 다만, 나는 항상 그것이 뭔가 부족한 것 같다는 느낌을 받아……"
+    Text = "사실……조용히 말하자면, 나는 지금의 오토바이에 상당히 만족하지 못하고 있어—나는 그것이 싫은 게 아니야! 다만, 나는 항상 그것이 뭔가 부족한 것 같다는 느낌을 받아……"
   },
   Voice_4956_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
@@ -3339,7 +3845,7 @@ local Text_Voice = readonly({
     Text = "스킬·광란 2"
   },
   Voice_4959_AwakerVoiceContent = {
-    Text = "미안해......그런 거 하고 싶지 않았어……"
+    Text = "미안해요… 저는 이러고 싶지 않았어요…"
   },
   Voice_4959_AwakerVoiceTitle = {
     Text = "스킬·우울 2"
@@ -3367,13 +3873,13 @@ local Text_Voice = readonly({
     Text = "조사 개시"
   },
   Voice_4964_AwakerVoiceContent = {
-    Text = "도대체 어떤 무책임한 부모가 자기 딸 이름을 괴물 머리가 달린 방패에서 따온 거야? …어? 그 아이는 부모가 없다고? 음... 방금 한 말은 아이기스에게 비밀로 해야겠어."
+    Text = "도대체 어떤 무책임한 부모가 자기 딸 이름을 괴물 머리가 달린 방패에서 따온 거야? …어? 그 아이는 부모가 없다고? 음…… 방금 한 말은 아이기스에게 비밀로 해야겠어."
   },
   Voice_4964_AwakerVoiceTitle = {
     Text = "잡담·아이기스에 대해"
   },
   Voice_4964_UnlockDesc = {
-    Text = "깨어남체「아이기스」획득 후 개방"
+    Text = "각성체 「아이기스」 획득 후 해제"
   },
   Voice_4965_AwakerVoiceContent = {
     Text = "지루하다면, 미로에서 나랑 \"함께 있어줘\". 어차피 네가 가진 희망이 없는 인생과 끝없는 미로는 별 차이가 없으니까!"
@@ -3388,7 +3894,7 @@ local Text_Voice = readonly({
     Text = "잡담·돌에 대해"
   },
   Voice_4966_UnlockDesc = {
-    Text = "깨어남체「돌」획득 후 개방"
+    Text = "각성체「돌」획득 후 개방"
   },
   Voice_4967_AwakerVoiceContent = {
     Text = "이건 어때?"
@@ -3407,15 +3913,15 @@ local Text_Voice = readonly({
   Voice_4970_AwakerVoiceContent = {
     Text = "안녕하세요, 전 페브르에서 온 님피아라고 합니다. 자유롭게 호흡할 수 있는 몸을 주신 당신에게... 어떻게 은혜를 갚아야 할까요."
   },
-  Voice_4970_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_4970_AwakerVoiceTitle = {Text = "각성"},
   Voice_4971_AwakerVoiceContent = {
-    Text = "방금 또 들렸어. 나를 주인이라고 칭하는 놈들의 비명이—정말 아름다워."
+    Text = "또 들려온다, 나의 주인이라 자처하는 *끼들의 울부짖는 음성이…… 아—— 정말 최고의 유희야."
   },
   Voice_4971_AwakerVoiceTitle = {
     Text = "계령·통달"
   },
   Voice_4971_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "계령 등급 7 달성 시 해제"
   },
   Voice_4972_AwakerVoiceContent = {
     Text = "채소를 안 먹어도 될까요? 틴커트는 균형 잡힌 식사를 해야 한다고 했지만, 그 색깔들이 싫어요……"
@@ -3490,7 +3996,7 @@ local Text_Voice = readonly({
     Text = "잡담·틴커트에 대해"
   },
   Voice_4980_UnlockDesc = {
-    Text = "깨어남체「틴커트」획득 후 개방"
+    Text = "각성체「틴커트」획득 후 개방"
   },
   Voice_4981_AwakerVoiceContent = {
     Text = "이런 평범한 시련으로, 혈맥의 힘을 끌어낼 수 있는 거냐?"
@@ -3508,7 +4014,7 @@ local Text_Voice = readonly({
     Text = "공격은 최선의 방어다."
   },
   Voice_4984_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_4985_AwakerVoiceContent = {
     Text = "그 남자…… hey, 잠깐 기다려, 우리의 도박이 아직 끝나지 않았잖아?"
@@ -3517,13 +4023,13 @@ local Text_Voice = readonly({
     Text = "잡담·타인에 대해"
   },
   Voice_4986_AwakerVoiceContent = {
-    Text = "나는 학원의 기록 장치를 매우 좋아합니다. 만약 휴대용 버전을 개조할 수 있다면, 실타래시간으로 무엇을 잊었는지 알려주면 좋겠습니다…"
+    Text = "나는 학원의 기록 장치를 매우 좋아합니다. 만약 휴대용 버전을 개조할 수 있다면, 실시간으로 무엇을 잊었는지 알려주면 좋겠습니다…"
   },
   Voice_4986_AwakerVoiceTitle = {
     Text = "잡담·미사그 대학에 대해"
   },
   Voice_4987_AwakerVoiceContent = {
-    Text = "땅에 기어다니는 벌레들…… 아니, 벌레도 못 되고, 단지 빵 부스러기일 뿐이다. 그분의 강림을 위해 공양이 되어간다."
+    Text = "벌레들뿐. 아니…… 벌레라고 부르기도 아까워. 그저 신의 강림에 양분을 주는 빵 부스러기일 뿐이야."
   },
   Voice_4987_AwakerVoiceTitle = {
     Text = "잡담·미사그 대학에 대해"
@@ -3537,13 +4043,13 @@ local Text_Voice = readonly({
   },
   Voice_4989_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_4990_AwakerVoiceContent = {
-    Text = "음...... 힘을 주세요, 더 세게. 그래, 그렇게 해요......"
+    Text = "음……더 세게, 더 세게 눌러 줘. 맞아, 바로 그렇게……"
   },
   Voice_4990_AwakerVoiceTitle = {
     Text = "잡담·터치"
   },
   Voice_4991_AwakerVoiceContent = {
-    Text = "아직 완전히 깨어남하지도 않았는데, 여유로운 승리로군."
+    Text = "아직 완전히 각성하지도 않았는데, 여유로운 승리로군."
   },
   Voice_4991_AwakerVoiceTitle = {
     Text = "조사 성공"
@@ -3576,7 +4082,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 8 도달 시 개방"
   },
   Voice_4995_AwakerVoiceContent = {
-    Text = "하얀 베일을 쓴 깨어남체와 만난 적 있어? 그녀는 이 학교의 설립자 중 하나인데, 솔직히, 그다지 좋아하진 않아. 세계가 어떻게 되든 상관없다는 듯한, 그 텅 빈 눈. 보고 있으면 불편해져. 뭐? 나와 닮았다고? 그래, 너 눈이 꽤 나쁘구나, 같이 의무실타래에 가 줄까?"
+    Text = "하얀 베일을 쓴 각성체와 만난 적 있어? 그녀는 이 학교의 설립자 중 하나인데, 솔직히, 그다지 좋아하진 않아. 세계가 어떻게 되든 상관없다는 듯한, 그 텅 빈 눈. 보고 있으면 불편해져. 뭐? 나와 닮았다고? 그래, 너 눈이 꽤 나쁘구나, 같이 의무실에 가 줄까?"
   },
   Voice_4995_AwakerVoiceTitle = {
     Text = "동조율·3"
@@ -3594,7 +4100,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 4 도달 시 개방"
   },
   Voice_4997_AwakerVoiceContent = {
-    Text = "깨어남체 사무소 수속부터, 식당에서 언제 인도 요리가 나오는지까지, 학교에 관한 거라면 뭐든 물어봐. 폐가 되진 않냐고? 내가 그렇게 차가운 사람으로 보여?"
+    Text = "각성체 사무소 수속부터, 식당에서 언제 인도 요리가 나오는지까지, 학교에 관한 거라면 뭐든 물어봐. 폐가 되진 않냐고? 내가 그렇게 차가운 사람으로 보여?"
   },
   Voice_4997_AwakerVoiceTitle = {
     Text = "동조율·1"
@@ -3648,7 +4154,7 @@ local Text_Voice = readonly({
   Voice_5007_AwakerVoiceContent = {
     Text = "호위가 필요한가? 네가 정의를 추구하는 한, 나도 힘을 빌려주도록 하지."
   },
-  Voice_5007_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5007_AwakerVoiceTitle = {Text = "각성"},
   Voice_5008_AwakerVoiceContent = {
     Text = "타오르지 않도록..."
   },
@@ -3664,7 +4170,7 @@ local Text_Voice = readonly({
     Text = "잡담·터치"
   },
   Voice_5011_AwakerVoiceContent = {
-    Text = "내가 몸에 차고 있는 이 족쇄들을 보세요—— 그것들은 장식이 아니요, 상기시키는 것이죠. 배신당하고 짓밟힌 맛을 잊지 않게 하려는 것입니다."
+    Text = "이 몸에 달라붙어 있는 사슬을 똑똑히 보라고—— 이건 장식이 아니야, 경고지. 배신당한 분노와 짓밟힌 고통을 잊지 말라는 경고다."
   },
   Voice_5011_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
@@ -3712,14 +4218,14 @@ local Text_Voice = readonly({
     Text = "잡담·파로스에 대해"
   },
   Voice_5018_UnlockDesc = {
-    Text = "깨어남체「파로스」획득 후 개방"
+    Text = "각성체「파로스」획득 후 개방"
   },
   Voice_5019_AwakerVoiceContent = {
-    Text = "신입 수호자, 우선 내게 보여줄래? 내가 실타래험실타래을 나올 정도의 가치가, 너에게 있는지를."
+    Text = "신입 수호자, 우선 내게 보여줄래? 내가 실험실을 나올 정도의 가치가, 너에게 있는지를."
   },
-  Voice_5019_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5019_AwakerVoiceTitle = {Text = "각성"},
   Voice_5020_AwakerVoiceContent = {
-    Text = "너는 내 하인이야. 그리고 하인의 역할은 내가 원하는 게 있을 때마다 즉시 가져오는 거고. 알겠어? 뭐야, 하인 주제에, 보상을 달라는 거야? 그래, 주면 되잖아!"
+    Text = "너는 내 하인이야. 그리고 하인의 역할은 내가 원하는 게 있을 때마다 즉시 가져오는 거고. 알겠어? 뭐야; 하인 주제에, 보상을 바라네? 그래, 주면 되잖아!"
   },
   Voice_5020_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
@@ -3840,13 +4346,13 @@ local Text_Voice = readonly({
   Voice_5042_AwakerVoiceTitle = {Text = "피격·3"},
   Voice_5043_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_5044_AwakerVoiceContent = {
-    Text = "쥐의 실타래력을 보여주지!"
+    Text = "쥐의 실력을 보여주지!"
   },
   Voice_5044_AwakerVoiceTitle = {
     Text = "광기 폭발"
   },
   Voice_5045_AwakerVoiceContent = {
-    Text = "쥐의 실타래력을 보여주지!"
+    Text = "쥐의 실력을 보여주지!"
   },
   Voice_5045_AwakerVoiceTitle = {
     Text = "광기 폭발·2"
@@ -3934,7 +4440,7 @@ local Text_Voice = readonly({
   Voice_5060_AwakerVoiceContent = {Text = "으악!"},
   Voice_5060_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_5061_AwakerVoiceContent = {
-    Text = "이 다리의 상처 말인가? 네가 이것을 신경 쓸 줄은 몰랐다. 생전에 전투 중에 입은 상처다. \n염려하지 마라. 깨어남한 이후로는 더 이상 내 전투에 방해가 되지 않는다. \n통증? 아니, 그런 문제에 대해 생각해 본 적 없다."
+    Text = "이 다리의 상처 말인가? 네가 이것을 신경 쓸 줄은 몰랐다. 생전에 전투 중에 입은 상처다. \n염려하지 마라. 각성한 이후로는 더 이상 내 전투에 방해가 되지 않는다. \n통증? 아니, 그런 문제에 대해 생각해 본 적 없다."
   },
   Voice_5061_AwakerVoiceTitle = {
     Text = "동조율·2"
@@ -3952,7 +4458,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 6 도달 시 개방"
   },
   Voice_5063_AwakerVoiceContent = {
-    Text = "차회, 차회를 열어볼까! 실타래비아에게 많은 차와 과자를 받았어! 음, 흥겨운 포드워켄 춤으로 교환했어!"
+    Text = "차회, 차회를 열어볼까! 실비아에게 많은 차와 과자를 받았어! 음, 흥겨운 포드워켄 춤으로 교환했어!"
   },
   Voice_5063_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -3967,7 +4473,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 2 도달 시 개방"
   },
   Voice_5065_AwakerVoiceContent = {
-    Text = "재미있군... 힘을 손에 넣은 내가, 너를 갈기갈기 찢어버릴지도 모르는데, 무섭지 않은 거냐?"
+    Text = "재미있군... 힘을 손에 넣은 뒤 내가 너를 갈기갈기 찢어 물고기 먹이로 줘버릴지도 모르는데, 무섭지 않은 거냐?"
   },
   Voice_5065_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_5066_AwakerVoiceContent = {
@@ -4005,9 +4511,9 @@ local Text_Voice = readonly({
   Voice_5072_AwakerVoiceContent = {
     Text = "위험하니까, 이 이상 가까이 오지 마세요."
   },
-  Voice_5072_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5072_AwakerVoiceTitle = {Text = "각성"},
   Voice_5073_AwakerVoiceContent = {
-    Text = "마음대로 만져 보세요...... 이 모든 것은 그 해에 격투장에서 남긴 흉터, 남자의 훈장!"
+    Text = "마음대로 만져 봐……이건 당시 투기장에서 남긴 흉터들이야, 남자의 훈장이지!"
   },
   Voice_5073_AwakerVoiceTitle = {
     Text = "잡담·터치"
@@ -4019,7 +4525,7 @@ local Text_Voice = readonly({
   Voice_5075_AwakerVoiceContent = {Text = "아야야!"},
   Voice_5075_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_5076_AwakerVoiceContent = {
-    Text = "(통증을 느끼는 음성)"
+    Text = "(통증을 삼키는 소리)"
   },
   Voice_5076_AwakerVoiceTitle = {Text = "피격·3"},
   Voice_5077_AwakerVoiceContent = {
@@ -4162,7 +4668,7 @@ local Text_Voice = readonly({
     Text = "잡담·라이커에 대해"
   },
   Voice_50901_UnlockDesc = {
-    Text = "깨어남체「라이커」획득 후 개방"
+    Text = "각성체「라이커」획득 후 개방"
   },
   Voice_50902_AwakerVoiceContent = {
     Text = "나에게 가까이 다가와, 나를 안아주고, 나를 맛보세요… 나를 잊지 말아요."
@@ -4174,13 +4680,13 @@ local Text_Voice = readonly({
     Text = "「조사 임무」제7장 완료 후 개방"
   },
   Voice_50903_AwakerVoiceContent = {
-    Text = "그것은 지나치게 성실타래하고 조심스러운 아이였다. 물론 나는 그녀를 책망하지 않았다. 만약 그녀가 없었다면, 자유분방한 종족은 변화 속에서 파괴되었을 것이다."
+    Text = "그것은 지나치게 성실하고 조심스러운 아이였다. 물론 나는 그녀를 책망하지 않았다. 만약 그녀가 없었다면, 자유분방한 종족은 변화 속에서 파괴되었을 것이다."
   },
   Voice_50903_AwakerVoiceTitle = {
     Text = "잡담·엘바에 대해"
   },
   Voice_50903_UnlockDesc = {
-    Text = "깨어남체「엘바」획득 후 개방"
+    Text = "각성체「엘바」획득 후 개방"
   },
   Voice_50904_AwakerVoiceContent = {
     Text = "사막 속에서 태어나고 다시 사막으로 돌아갑니다. 이 짧은 여정에서 당신은 무언가를 남기고, 무언가를 심어야만 합니다."
@@ -4201,7 +4707,7 @@ local Text_Voice = readonly({
     Text = "잡담·젠킨에 대해"
   },
   Voice_50906_UnlockDesc = {
-    Text = "깨어남체「젠킨」획득 후 개방"
+    Text = "각성체「젠킨」획득 후 개방"
   },
   Voice_50907_AwakerVoiceContent = {
     Text = "그들은 나의 혈육과 피를 이어 받아 레무바시를 풍요롭게 하는 강물이 되었습니다… 이제부터는 오직 당신만이 나의 번식과 존속을 위해 노력해야 합니다…"
@@ -4219,7 +4725,7 @@ local Text_Voice = readonly({
     Text = "잡담·아그리파에 대해"
   },
   Voice_50908_UnlockDesc = {
-    Text = "깨어남체「아그리파」획득 후 개방"
+    Text = "각성체「아그리파」획득 후 개방"
   },
   Voice_50909_AwakerVoiceContent = {
     Text = "나무의 피를 흐르는 모든 생명체들은 내 아이들이며, 나무 씨앗을 삼킨 당신도 내 아이와 같습니다?"
@@ -4240,13 +4746,13 @@ local Text_Voice = readonly({
     Text = "계령 등급 2 도달 시 개방"
   },
   Voice_50910_AwakerVoiceContent = {
-    Text = "어라, 어쩔 수 없이 한 번 지고 말았네요…… 다행히도, 그녀가 선택한 당신은 나무의 젖을 마시고, 제 피와 생명을 새로운 세상으로 가져가실타래 거예요?"
+    Text = "어라, 어쩔 수 없이 한 번 지고 말았네요…… 다행히도, 그녀가 선택한 당신은 나무의 젖을 마시고, 제 피와 생명을 새로운 세상으로 가져가실 거예요?"
   },
   Voice_50910_AwakerVoiceTitle = {
     Text = "잡담·타비에 대해"
   },
   Voice_50910_UnlockDesc = {
-    Text = "깨어남체「라모나」획득 후 개방"
+    Text = "각성체「라모나」획득 후 개방"
   },
   Voice_50911_AwakerVoiceContent = {
     Text = "세 가지 주요 질체 중 하나인 그 녀석은 파악할 수 없는 몬스터예요. 그의 달콤한 말을 쉽게 믿지 마세요, 그럼 저는 마음이 아플 테니까……"
@@ -4261,7 +4767,7 @@ local Text_Voice = readonly({
     Text = "잡담·에리카에 대해"
   },
   Voice_50912_UnlockDesc = {
-    Text = "깨어남체「에리카」획득 후 개방"
+    Text = "각성체「에리카」획득 후 개방"
   },
   Voice_5091_AwakerVoiceContent = {
     Text = "배신의 대가를 치러라!"
@@ -4301,7 +4807,7 @@ local Text_Voice = readonly({
   Voice_5097_AwakerVoiceContent = {Text = "앗..."},
   Voice_5097_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_5098_AwakerVoiceContent = {
-    Text = "자는 군주가 내 귀에 속삭이고, 깊은 바다의 폐허가 내 눈앞에서 끊임없이 재구성되고 있다...수없이 꿈에 나왔던 장면이, 마침내 현실타래이 된 것인가?"
+    Text = "잠든 주재자가 내 귓가에서 잠꼬대를 하고, 심해의 폐허가 눈앞에서 끊임없이 재구성되고 있어……꿈속에 수없이 나타났던 광경이, 마침내 현실이 된 걸까?"
   },
   Voice_5098_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -4310,7 +4816,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 15 도달 시 개방"
   },
   Voice_5099_AwakerVoiceContent = {
-    Text = "천만에요. 제가 준비한 작업실타래에 대해. 여기서는 모든 것이 햇빛에 가득 차 있습니다. 모든 작품과 조각 도구가 금빛으로 빛나는 듯합니다. 아, 봄은 금빛이로군요."
+    Text = "작업실을 준비해주셔서 감사해요. 여기서는 모든 것이 햇빛에 가득 차 있습니다. 모든 작품과 조각 도구가 금빛으로 빛나는 듯합니다. 아, 봄은 금빛이로군요."
   },
   Voice_5099_AwakerVoiceTitle = {
     Text = "계령·구축"
@@ -4325,7 +4831,7 @@ local Text_Voice = readonly({
     Text = "잡담·머피에 대해"
   },
   Voice_5100_UnlockDesc = {
-    Text = "깨어남체「머피」획득 후 개방"
+    Text = "각성체「머피」획득 후 개방"
   },
   Voice_5101_AwakerVoiceContent = {
     Text = "붉은 부인은 제가 지금까지 모셨던 분들과는 완전히 다릅니다... 그분을 싫어하는 건 아니지만, 대하기 조금 어렵습니다..."
@@ -4334,7 +4840,7 @@ local Text_Voice = readonly({
     Text = "잡담·소렐에 대해"
   },
   Voice_5101_UnlockDesc = {
-    Text = "깨어남체「소렐」획득 후 개방"
+    Text = "각성체「소렐」획득 후 개방"
   },
   Voice_5102_AwakerVoiceContent = {
     Text = "발버둥쳐 봐."
@@ -4348,7 +4854,7 @@ local Text_Voice = readonly({
     Text = "사냥한다!"
   },
   Voice_5104_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5105_AwakerVoiceContent = {
     Text = "이렇게까지 하지 않아도 되는데……."
@@ -4359,11 +4865,11 @@ local Text_Voice = readonly({
   },
   Voice_5106_AwakerVoiceTitle = {Text = "승격·2"},
   Voice_5107_AwakerVoiceContent = {
-    Text = "아프지도 간지럽지도 않은데... 그래도 고마워."
+    Text = "아프지도 간지럽지도 않은데... 그래도 정말 고마워."
   },
   Voice_5107_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_5108_AwakerVoiceContent = {
-    Text = "아…… 당신이 저에게 말을 걸고 있나요? 죄송해요, 방금 전에 돛대에서 보았던 광경을 회상하고 있었습니다. 당신의 질문을 다시 한번 말씀해 주실타래 수 있나요?"
+    Text = "아…… 당신이 저에게 말을 걸고 있나요? 죄송해요, 방금 전에 돛대에서 보았던 광경을 회상하고 있었습니다. 당신의 질문을 다시 한번 말씀해 주실 수 있나요?"
   },
   Voice_5108_AwakerVoiceTitle = {
     Text = "잡담·과거에 대해"
@@ -4399,10 +4905,10 @@ local Text_Voice = readonly({
     Text = "잡담·융식에 대해"
   },
   Voice_5118_AwakerVoiceContent = {
-    Text = "본 실타래력을 낼 때가 온 것 같구나."
+    Text = "본 실력을 낼 때가 온 것 같구나."
   },
   Voice_5118_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5119_AwakerVoiceContent = {Text = "이쪽."},
   Voice_5119_AwakerVoiceTitle = {Text = "타격·1"},
@@ -4417,7 +4923,7 @@ local Text_Voice = readonly({
     Text = "잡담·머피에 대해"
   },
   Voice_5121_UnlockDesc = {
-    Text = "깨어남체「머피」획득 후 개방"
+    Text = "각성체「머피」획득 후 개방"
   },
   Voice_5122_AwakerVoiceContent = {
     Text = "으으... 이런 거, 상대하고 싶지 않은데..."
@@ -4429,7 +4935,7 @@ local Text_Voice = readonly({
     Text = "당신께 바치는 보답입니다."
   },
   Voice_5123_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5124_AwakerVoiceContent = {
     Text = "뼈까지 갉아먹는 듯한 작열... 힘이 넘치는 게 느껴져요."
@@ -4484,9 +4990,9 @@ local Text_Voice = readonly({
   Voice_5135_AwakerVoiceContent = {
     Text = "라~라라라~ ...불러주셔서 감사합니다. 노래를 바칠 일이 있다면, 미리 말씀해주세요."
   },
-  Voice_5135_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5135_AwakerVoiceTitle = {Text = "각성"},
   Voice_5137_AwakerVoiceContent = {
-    Text = "그것은... 혈관 속을 흐르는 검은색 점액, 모든 신음을 소멸시키는 최종적인 힘! 「나」는 여기서 탄생하여 파괴를 위해 존재한다! 하하하!"
+    Text = "그것은… 혈관 속에서 솟구치는 칠흑 같은 점액이자, 모든 신음을 소멸시키는 궁극의 힘이에요! 「나」는 바로 그곳에서 태어났어요. 파괴를 위해 태어난 존재지요! 하하하!"
   },
   Voice_5137_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
@@ -4494,7 +5000,7 @@ local Text_Voice = readonly({
   Voice_5138_AwakerVoiceContent = {
     Text = "여어! 무슨 일이야? 내기인가? ...하아, 평범한 사건이잖아. 미안하지만 난 빠질게, 운이 달아나버릴지도 몰라서 말이지..."
   },
-  Voice_5138_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5138_AwakerVoiceTitle = {Text = "각성"},
   Voice_5139_AwakerVoiceContent = {
     Text = "이론 수업은 지루해. 수업 중에는 항상, 맨 뒷 열에서 몰래 조사 파일을 읽고 있어. 이거, 돌한텐 비밀이야."
   },
@@ -4516,7 +5022,7 @@ local Text_Voice = readonly({
     Text = "잡담·유리에트에 대해"
   },
   Voice_5142_UnlockDesc = {
-    Text = "음성 미실타래장"
+    Text = "음성 미실장"
   },
   Voice_5143_AwakerVoiceContent = {Text = "천천히."},
   Voice_5143_AwakerVoiceTitle = {Text = "방어·1"},
@@ -4535,7 +5041,7 @@ local Text_Voice = readonly({
   Voice_5147_AwakerVoiceContent = {Text = "쳇!"},
   Voice_5147_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_5148_AwakerVoiceContent = {
-    Text = "당신이 저를 어둠에서 깨어남시킨 그날부터, 저는 확신했습니다. 당신이 모든 것을 융식이라는 절망에서 구원하여 무구의 정토로 인도하실타래 수 있다는 것을. 저는 이 날을 기다리고 있었습니다."
+    Text = "당신이 저를 어둠에서 각성시킨 그날부터, 저는 확신했습니다. 당신이 모든 것을 융식이라는 절망에서 구원하여 무구의 정토로 인도하실 수 있다는 것을. 저는 이 날을 기다리고 있었습니다."
   },
   Voice_5148_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해 1"
@@ -4549,7 +5055,7 @@ local Text_Voice = readonly({
   Voice_5150_AwakerVoiceContent = {
     Text = "목표물은 어디냐? 나를 깨운 답례로, 네 적을 죽여주지."
   },
-  Voice_5150_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5150_AwakerVoiceTitle = {Text = "각성"},
   Voice_5151_AwakerVoiceContent = {
     Text = "카시아의 모자는 기다리다 지쳤다고!"
   },
@@ -4595,31 +5101,31 @@ local Text_Voice = readonly({
     Text = "잡담·다포딜에 대해"
   },
   Voice_5159_UnlockDesc = {
-    Text = "깨어남체 「다포딜」획득 후 개방"
+    Text = "각성체 「다포딜」획득 후 개방"
   },
   Voice_5160_AwakerVoiceContent = {
-    Text = "너는 항상 그래왔나? 모든 사람에게 등을 맡기고 신뢰를 주는 거야? 너무 천진난만해?"
+    Text = "넌 항상 그렇게 해 온 건가? ……뒤를 남한테 막 맡기고 말이야. ……순진해, 너무 순진하잖아."
   },
   Voice_5160_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
   },
   Voice_5161_AwakerVoiceContent = {
-    Text = "증오는, 묶어둘 수는 있어도, 절대 사라지지 않아..."
+    Text = "증오는, 묶어둘 수는 있어도, 절대 사라지지 않아…"
   },
   Voice_5161_AwakerVoiceTitle = {
     Text = "조사 성공"
   },
   Voice_5162_AwakerVoiceContent = {
-    Text = "깨어남체? 으응... 그래그래! 아침 7시는 제일 머리가 깨어남하는 시간이야! 내일은 빨리 일어나서 바다로 조개를 주우러 가자!"
+    Text = "각성체? 으응... 그래그래! 아침 7시는 제일 머리가 각성하는 시간이야! 내일은 빨리 일어나서 바다로 조개를 주우러 가자!"
   },
   Voice_5162_AwakerVoiceTitle = {
-    Text = "잡담·깨어남체에 대해"
+    Text = "잡담·각성체에 대해"
   },
   Voice_5163_AwakerVoiceContent = {
     Text = "영생을 주노라!"
   },
   Voice_5163_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5164_AwakerVoiceContent = {Text = "하앗!"},
   Voice_5164_AwakerVoiceTitle = {Text = "스킬·1"},
@@ -4637,7 +5143,7 @@ local Text_Voice = readonly({
   Voice_5167_AwakerVoiceContent = {
     Text = "머무를 곳을 제공해 줘서 고마워. 하지만 내 무대를 기대하고 있는 거라면, 포기하도록 해. 나에게는 이제, 무대에 설 자격이 없어."
   },
-  Voice_5167_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5167_AwakerVoiceTitle = {Text = "각성"},
   Voice_5168_AwakerVoiceContent = {
     Text = "머무르게 해주셔서, 감사해요. 답례로 뭐든 해드릴테니 말만 해주세요. 차라도, 내드릴까요?"
   },
@@ -4668,15 +5174,15 @@ local Text_Voice = readonly({
   Voice_5171_AwakerVoiceContent = {
     Text = "아아, 생각났다, 생각났다고! 더러운 인간의 피 때문에... 나는 다시 태어나지 못했어! 어째서냐! 어째서 내 지느러미는 움직이지 않지?! 어째서...!"
   },
-  Voice_5171_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5171_AwakerVoiceTitle = {Text = "각성"},
   Voice_5172_AwakerVoiceContent = {
-    Text = "나는 구운 문어, 끓인 문어, 볶은 문어...\n어떤 사람들은 내가 고의로 신성 모독한다고 생각하지만, 죄송합니다, 문어가 정말 너무 맛있어서 그렇습니다, 하하하하!"
+    Text = "저는 구운 문어, 삶은 문어, 볶은 문어… 문어라면 뭐든지 좋아해요. 어떤 사람들은 제가 일부러 신성을 모독한다고 하더군요. 미안하지만, 문어가 정말 너무 맛있는걸요, 하하하하하!"
   },
   Voice_5172_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
   },
   Voice_5173_AwakerVoiceContent = {
-    Text = "지렁이. 별들. 나는...... 유우하시! 죽여...... 나를 죽게 해!"
+    Text = "벌레. 별무리. 나는……유우하시다! 죽여……나를 죽이게 해!"
   },
   Voice_5173_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -4685,7 +5191,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 15 도달 시 개방"
   },
   Voice_5174_AwakerVoiceContent = {
-    Text = "깊은 붉은색의 몸체, 맥동하는 촉수, 끊임없이 열리고 닫히는 구강... 좋아, 좋아! 나는 이미 누군가의 목을 찢어발기고 싶어서 견딜 수 없어!"
+    Text = "짙은 붉은빛의 몸뚱이, 꿈틀거리는 촉수, 쉼 없이 열렸다 닫히는 아가리……좋아, 아주 좋아! 당장이라도 누군가의 목구멍을 찢어발기고 싶어 견딜 수가 없군!"
   },
   Voice_5174_AwakerVoiceTitle = {
     Text = "계령·구축"
@@ -4694,7 +5200,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 11 도달 시 개방"
   },
   Voice_5175_AwakerVoiceContent = {
-    Text = "하하하하하, 바로 이런 느낌이야! 더 줘봐… 두 배, 아니, 열 배 분량!"
+    Text = "하하하하하, 바로 이 느낌이야! 더 줘……두 배, 아니, 열 배 분량으로!"
   },
   Voice_5175_AwakerVoiceTitle = {
     Text = "계령·통달"
@@ -4706,10 +5212,10 @@ local Text_Voice = readonly({
     Text = "끝까지 버텨볼게요."
   },
   Voice_5176_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5177_AwakerVoiceContent = {
-    Text = "이 신기한 느낌...... 나쁘지 않아. 리반트 마법사의 벨라도나보다는 낫네."
+    Text = "이 기묘한 느낌……나쁘지 않네. 레반트 마법사의 독미나리보다는 낫군."
   },
   Voice_5177_AwakerVoiceTitle = {
     Text = "계령·응시"
@@ -4736,7 +5242,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 4 도달 시 개방"
   },
   Voice_5180_AwakerVoiceContent = {
-    Text = "나는 당신의 두 눈에서......반짝임의 휘광을 보았습니다. 그것은 야심과 욕망의 불꽃입니다. 범인, 자신을 알라! 우리는 정말로 같은 종류의 사람들입니다!"
+    Text = "너의 두 눈에서……반짝이는 빛이 보여. 그것은 야망과 욕망의 불꽃이지. 필멸자여, 너 자신을 알라! 우리야말로 같은 부류의 인간이다!"
   },
   Voice_5180_AwakerVoiceTitle = {
     Text = "동조율·3"
@@ -4763,22 +5269,22 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 10 도달 시 개방"
   },
   Voice_5183_AwakerVoiceContent = {
-    Text = "전환률이 너무 낮네. 처음부터 공부할 필요가 있겠어. 내일 내 사무실타래로 오도록 해."
+    Text = "전환률이 너무 낮네. 처음부터 공부할 필요가 있겠어. 내일 내 사무실로 오도록 해."
   },
   Voice_5183_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_5184_AwakerVoiceContent = {
-    Text = "당신은 다른 돌을 만났나요? 「세계의 진실타래」이 이렇게 차갑고 이성적인 돌을 완전히 다른 사람으로 바꿔놓다니…… 결국 우리도 그런 모습이 될까요?"
+    Text = "당신은 다른 돌을 만났나요? 「세계의 진실」이 이렇게 차갑고 이성적인 돌을 완전히 다른 사람으로 바꿔놓다니…… 결국 우리도 그런 모습이 될까요?"
   },
   Voice_5184_AwakerVoiceTitle = {
     Text = "잡담·@2에 대해"
   },
   Voice_5184_UnlockDesc = {
-    Text = "깨어남체 @2 획득 후 개방"
+    Text = "각성체 @2 획득 후 개방"
   },
   Voice_5185_AwakerVoiceContent = {
-    Text = "주인... 명령이 필요해, 명령을 내려줘."
+    Text = "주인…… 명령이 필요해, 명령을 내려줘."
   },
-  Voice_5185_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5185_AwakerVoiceTitle = {Text = "각성"},
   Voice_5186_AwakerVoiceContent = {
     Text = "기체 성능이 상향되었습니다."
   },
@@ -4794,13 +5300,13 @@ local Text_Voice = readonly({
   },
   Voice_5191_AwakerVoiceTitle = {Text = "스킬·1"},
   Voice_5192_AwakerVoiceContent = {
-    Text = "죄송합니다, 저는 요람을 떠날 수 없어요… 이런 식으로 하면 모두의 시야를 가리게 될 테니까요, 그래서 저는 교실타래 맨 뒤에 있는 게 좋겠어요."
+    Text = "죄송합니다, 저는 요람을 떠날 수 없어요… 이런 식으로 하면 모두의 시야를 가리게 될 테니까요, 그래서 저는 교실 맨 뒤에 있는 게 좋겠어요."
   },
   Voice_5192_AwakerVoiceTitle = {
     Text = "잡담·미사그 대학에 대해"
   },
   Voice_5193_AwakerVoiceContent = {
-    Text = "뭐?! 콘스탄티노플 카펫도, 실타래론티도, 안달루시아의 츄러스도 못 샀다고!? 쳇... 그 여자는 늘 쉽게 구해서, 흔한 줄 알았는데..."
+    Text = "뭐?! 콘스탄티노폴리스 카펫도, 실론 홍차도, 안달루시아 츄러스도 못 샀다고?! 쳇… 그 여자는 늘 쉽게 구하길래, 흔한 줄 알았는데……"
   },
   Voice_5193_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -4857,13 +5363,13 @@ local Text_Voice = readonly({
     Text = "계령 등급 11 도달 시 개방"
   },
   Voice_5200_AwakerVoiceContent = {
-    Text = "음식을 함부로 다루는 것, 금지... 식당의 의자를 부수는 것, 금지... 알겠어. 다시는 안 할게요."
+    Text = "음식을 함부로 다루는 것, 금지… 식당의 의자를 부수는 것도, 금지…… 알겠어. 다시는 안 할게요."
   },
   Voice_5200_AwakerVoiceTitle = {
     Text = "동조율·2"
   },
   Voice_5200_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨 4 달성 시 해제"
   },
   Voice_5201_AwakerVoiceContent = {
     Text = "엄마라고 불러도 돼?"
@@ -4872,7 +5378,7 @@ local Text_Voice = readonly({
     Text = "동조율·3"
   },
   Voice_5201_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 달성 시 해제"
   },
   Voice_5202_AwakerVoiceContent = {
     Text = "주인, 명령은? 녀석들과 함께 걸어다니면, 모두가 무서워한다고? 알겠어, 감출게."
@@ -4881,10 +5387,10 @@ local Text_Voice = readonly({
     Text = "동조율·1"
   },
   Voice_5202_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2 달성 시 해제"
   },
   Voice_5203_AwakerVoiceContent = {
-    Text = "깨어남체가 된다는 건 이런 느낌이었구나."
+    Text = "각성체가 된다는 건 이런 느낌이었구나."
   },
   Voice_5203_AwakerVoiceTitle = {
     Text = "계령·관찰"
@@ -4893,16 +5399,16 @@ local Text_Voice = readonly({
     Text = "계령 등급 1 도달 시 개방"
   },
   Voice_5204_AwakerVoiceContent = {
-    Text = "엄마, 옆에서 자도 돼? 혼자 있으면, 무서운 끔을 꿔. 릴리의 손발이 떨어져 나가서, 엄청 아파..."
+    Text = "엄마, 옆에서 자도 돼? 혼자 있으면, 무서운 꿈을 꿔. 릴리의 손발이 떨어져 나가서, 엄청 아파……"
   },
   Voice_5204_AwakerVoiceTitle = {
     Text = "동조율·5"
   },
   Voice_5204_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨 10 달성 시 해제"
   },
   Voice_5205_AwakerVoiceContent = {
-    Text = "와앗! 카렌을 기대해주셔서, 정말 감사합니다! 카렌은 그저 볼품없는 시녀일 뿐인데..."
+    Text = "와앗! 카렌을 아껴주시다니, 정말 감사합니다! 카렌은 그저 미천한 시녀일 뿐인데..."
   },
   Voice_5205_AwakerVoiceTitle = {
     Text = "계령·관찰"
@@ -4968,9 +5474,9 @@ local Text_Voice = readonly({
     Text = "계령 등급 7 도달 시 개방"
   },
   Voice_5214_AwakerVoiceContent = {
-    Text = "아, 진짜! 시끄러워! 그 녀석 일로 날 귀찮게 하지 마! 후, 됐어... 맘대로 해. 어차피 한가하니까, 어울려줄게. 감사하라고!"
+    Text = "아, 진짜! 시끄러워! 그 녀석 일로 날 귀찮게 하지 마! 후, 됐어…… 맘대로 해. 어차피 한가하니까, 어울려줄게. 감사하라고!"
   },
-  Voice_5214_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5214_AwakerVoiceTitle = {Text = "각성"},
   Voice_5215_AwakerVoiceContent = {
     Text = "융식……그러한 더러운 검은 액체가 종종 그의 꿈을 침입하여 참기 힘들게 한다."
   },
@@ -4978,7 +5484,7 @@ local Text_Voice = readonly({
     Text = "잡담·융식에 대해"
   },
   Voice_5216_AwakerVoiceContent = {
-    Text = "권력은 양날의 검이고, 제가 어떻게 모르겠습니까…… 하지만 깨달아서 너무 늦었습니다, 너무 늦었습니다. 제가 손을 놓으면, 그들은 달려들어 저를 파편으로 찢어버릴 것입니다…… 만약 처음부터 당신처럼 명확했다면, 그렇게 비참한 방식으로 막을 내리지는 않았을 것입니다. 어, 어? 당신이 말하길, 앞으로 휴게실타래에서 살롱을 개최할 수 있다고요?! 이거 정말…… 당신을 직접 섬기는 것 외에 어떻게 보답할 수 있을까요……"
+    Text = "권력은 양날의 검이고, 제가 어떻게 모르겠습니까…… 하지만 깨달아서 너무 늦었습니다, 너무 늦었습니다. 제가 손을 놓으면, 그들은 달려들어 저를 파편으로 찢어버릴 것입니다…… 만약 처음부터 당신처럼 명확했다면, 그렇게 비참한 방식으로 막을 내리지는 않았을 것입니다. 어, 어? 당신이 말하길, 앞으로 휴게실에서 살롱을 개최할 수 있다고요?! 이거 정말…… 당신을 직접 섬기는 것 외에 어떻게 보답할 수 있을까요……"
   },
   Voice_5216_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -4987,7 +5493,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 10 도달 시 개방"
   },
   Voice_5217_AwakerVoiceContent = {
-    Text = "당신은 정말로 유염불진인 손님 같으시네요. 도대체 어떻게 모시면 당신이 손에 쥔 특권을 내어놓으실타래까요? 권력은 재앙을 초래할 뿐, 이렇게 명백한 이치를 당신이 모르지 않겠죠?"
+    Text = "당신은 정말로 유염불진인 손님 같으시네요. 도대체 어떻게 모시면 당신이 손에 쥔 특권을 내어놓으실까요? 권력은 재앙을 초래할 뿐, 이렇게 명백한 이치를 당신이 모르지 않겠죠?"
   },
   Voice_5217_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -5064,7 +5570,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 11 도달 시 개방"
   },
   Voice_5229_AwakerVoiceContent = {
-    Text = "아? 의식이 끝났는데, 왜 아직도 아가미가 자라지 않는 거야? 변화가 또 실타래패한 거야! 망할! 망할! 망할!"
+    Text = "아? 의식이 끝났는데, 왜 아직도 아가미가 자라지 않는 거야? 변화가 또 실패한 거야! 망할! 망할! 망할!"
   },
   Voice_5229_AwakerVoiceTitle = {
     Text = "계령·통달"
@@ -5088,7 +5594,7 @@ local Text_Voice = readonly({
   Voice_5232_AwakerVoiceContent = {
     Text = "예술가 산, 네게 이 팔을 바치기 위해 시테의 거리로부터 왔어. 넌 마치 다듬지 않은 다이아몬드 원석 같네."
   },
-  Voice_5232_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5232_AwakerVoiceTitle = {Text = "각성"},
   Voice_5238_AwakerVoiceContent = {
     Text = "못된 아이들, 여기 모여~"
   },
@@ -5111,7 +5617,7 @@ local Text_Voice = readonly({
     Text = "오레타도, 도움이 될 수 있을까?"
   },
   Voice_5241_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5242_AwakerVoiceContent = {
     Text = "호각을 불어라!"
@@ -5122,7 +5628,7 @@ local Text_Voice = readonly({
   },
   Voice_5243_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_5244_AwakerVoiceContent = {
-    Text = "양광 아래에서 목욕하는 느낌…… 이렇게 부드럽고, 눈물이 날 만큼 따뜻하다."
+    Text = "햇살 아래에 몸을 맡기는 느낌……이토록 부드럽다니, 눈물이 날 것 같아요."
   },
   Voice_5244_AwakerVoiceTitle = {
     Text = "계령·구축"
@@ -5131,7 +5637,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 11 도달 시 개방"
   },
   Voice_5245_AwakerVoiceContent = {
-    Text = "감사의 표시로......제 고통의 깊은 곳에서 비밀의 제단을 지어드리겠습니다."
+    Text = "감사의 뜻으로……나의 고통 가장 깊은 곳에, 당신을 위한 은밀한 제단을 쌓아 올릴게요."
   },
   Voice_5245_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -5140,7 +5646,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 15 도달 시 개방"
   },
   Voice_5246_AwakerVoiceContent = {
-    Text = "형의 혈육과 제 몸이 더욱 잘 어우러져 맞아떨어졌습니다......"
+    Text = "오빠의 살과 피, 그리고 나의 몸이 더욱 잘 맞물려 밀착되었어요……"
   },
   Voice_5246_AwakerVoiceTitle = {
     Text = "계령·숙고"
@@ -5167,7 +5673,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 2 도달 시 개방"
   },
   Voice_5249_AwakerVoiceContent = {
-    Text = "입학 전부터 너와 만나는 걸 기대해왔어. 실타래제로, 우리는 좋은 콤비라고 생각하지 않아?"
+    Text = "입학 전부터 너와 만나는 걸 기대해왔어. 실제로, 우리는 좋은 콤비라고 생각하지 않아?"
   },
   Voice_5249_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
@@ -5215,49 +5721,49 @@ local Text_Voice = readonly({
     Text = "조사 성공"
   },
   Voice_5259_AwakerVoiceContent = {
-    Text = "당신은 항상 웃음을 자아내는 그 신뢰를 품고 내 곁에 머물렀어……좋아, 어쩌면, 당신을 활용하는 것이 나쁜 일은 아닐지도. 하지만 기억해두세요: 나는 어떤 배반도 용납할 수 없으며, 특히 당신으로부터의 배반은 더욱 그렇다."
+    Text = "네 녀석은 언제까지나 그 괴상한 신뢰라는 걸 품고 내 곁에 있어 왔어…… 너만큼은 이용당하는 것도 썩 나쁘진 않아. ……다만 기억해 두는 게 좋을 거다. 난 배신을 결코 용납하지 않으니까. 설령 너라고 해도, 아니. 네 녀석이기 때문에 더더욱."
   },
   Voice_5259_AwakerVoiceTitle = {
     Text = "동조율·5"
   },
   Voice_5259_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨 10 달성 시 해제"
   },
   Voice_5260_AwakerVoiceContent = {
-    Text = "나는 그들의 시체를 나무말뚝에 못 박아 성벽에 걸지 않은 것을 후회할 뿐이다! 모든 나를 배반하고, 밟고, 모욕한 자들, 나는 단 한 사람도 용서하지 않을 것이다!"
+    Text = "그때 저 *끼들의 시체를 십자가에 묶어서 다 드러내 버리는 거였는데! 날 배신한 놈, 짓밟은 놈, 모욕한 놈까지. 누구도 놓치지 않겠다!"
   },
   Voice_5260_AwakerVoiceTitle = {
     Text = "동조율·4"
   },
   Voice_5260_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨 8 달성 시 해제"
   },
   Voice_5261_AwakerVoiceContent = {
-    Text = "틀림없습니다, 저도 그 사람들 앞에서 비굴하게 굴었던 적이 있습니다. 부인할 것이 없습니다. 그들은 제 무지를 이용했고, 저는 그들에게 대가를 치르게 했습니다."
+    Text = "그래, 나도 한때는 그놈들한테 꼬리를 흔든 시절이 있긴 했었지. 부정하지 않겠다. 그렇기 때문에, 내 무지를 이용한 놈들에게 그만한 대가를 치르게 한 거다."
   },
   Voice_5261_AwakerVoiceTitle = {
     Text = "동조율·3"
   },
   Voice_5261_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 달성 시 해제"
   },
   Voice_5262_AwakerVoiceContent = {
-    Text = "너는 멋진 말 몇 마디와 며칠간의 거짓된 특혜로 내가 스스로 다시 족쇄를 차고 네 마음대로 놀아나게 할 수 있다고 생각하느냐?"
+    Text = "조금 친절한 척했다 해서, 내가 그 말에 넘어가 족쇄를 채우고 기꺼이 네 녀석의 장난감 행세라도 한다고 생각한 건 아니겠지?"
   },
   Voice_5262_AwakerVoiceTitle = {
     Text = "동조율·2"
   },
   Voice_5262_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨 4 달성 시 해제"
   },
   Voice_5263_AwakerVoiceContent = {
-    Text = "모든 나를 지배하려고 하고 이용하려고 한 자들은 결국 내가 직접 음계로 보내버렸다—— 나는 너도 보내는 것에 거리낌이 없다."
+    Text = "날 도구라고 여기며 이용하는 놈들은 싹 다 이 손으로 저승까지 보내버렸는데—— 네 녀석도 이참에 저승에 보내줄까?"
   },
   Voice_5263_AwakerVoiceTitle = {
     Text = "동조율·1"
   },
   Voice_5263_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2 달성 시 해제"
   },
   Voice_5264_AwakerVoiceContent = {
     Text = "그... 죄송해요! 움직이지 말아주세요!"
@@ -5266,10 +5772,12 @@ local Text_Voice = readonly({
     Text = "광기 폭발·2"
   },
   Voice_5265_AwakerVoiceContent = {
-    Text = "만지지 마!"
+    Text = "건드리지 마!"
   },
   Voice_5265_AwakerVoiceTitle = {Text = "방어·1"},
-  Voice_5266_AwakerVoiceContent = {Text = "무례!"},
+  Voice_5266_AwakerVoiceContent = {
+    Text = "예의도 모르는 놈이!"
+  },
   Voice_5266_AwakerVoiceTitle = {Text = "방어·2"},
   Voice_5267_AwakerVoiceContent = {
     Text = "저항은 그만두고, 향락과 꿈의 잔치에 어서오라고."
@@ -5296,16 +5804,16 @@ local Text_Voice = readonly({
     Text = "잡담·터치"
   },
   Voice_5271_AwakerVoiceContent = {
-    Text = "우리가 대화하는 동안 또 고장나지 않았으면 좋겠네. 다음에도 폭발이 일어나면 그때야말로 실타래험실타래이 없어져 버릴 거야. 에리카는 귀여우면서도, 그런 점이 참 밉단 말이지."
+    Text = "우리가 대화하는 동안 또 고장나지 않았으면 좋겠네. 다음에도 폭발이 일어나면 그때야말로 실험실이 없어져 버릴 거야. 에리카는 귀여우면서도, 그런 점이 참 밉단 말이지."
   },
   Voice_5271_AwakerVoiceTitle = {
     Text = "잡담·에리카에 대해"
   },
   Voice_5271_UnlockDesc = {
-    Text = "깨어남체「에리카」획득 후 개방"
+    Text = "각성체「에리카」획득 후 개방"
   },
   Voice_5272_AwakerVoiceContent = {
-    Text = "팔, 성가신 팔! 그것들이 항상 제 머리카락을 잡아당겨요. 자신의 손조차 제어할 수 없으니, 저는 정말 무능력한 놈이에요...... 차라리......"
+    Text = "팔, 골치 아픈 팔! 툭하면 제 머리카락을 붙잡고 놓지 않아요. 자기 손조차 제어하지 못하다니, 저는 정말 쓸모없는 사람이에요… 차라리…"
   },
   Voice_5272_AwakerVoiceTitle = {
     Text = "잡담·자신에 대해"
@@ -5344,7 +5852,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 2 도달 시 개방"
   },
   Voice_5278_AwakerVoiceContent = {
-    Text = "나 스스로 하고 싶은 일?…… 죄송합니다, 당신이 무슨 말씀을 하시는지 이해할 수 없습니다…… 사실타래, 파인트도 이 문제에 대해 여러 번 물어본 적이 있지만, 나는 그저 그녀가 완전히 회복되길 바랄 뿐입니다……"
+    Text = "나 스스로 하고 싶은 일?…… 죄송합니다, 당신이 무슨 말씀을 하시는지 이해할 수 없습니다…… 사실, 파인트도 이 문제에 대해 여러 번 물어본 적이 있지만, 나는 그저 그녀가 완전히 회복되길 바랄 뿐입니다……"
   },
   Voice_5278_AwakerVoiceTitle = {
     Text = "동조율·2"
@@ -5368,13 +5876,13 @@ local Text_Voice = readonly({
     Text = "잡담·수호자에 대해"
   },
   Voice_5281_AwakerVoiceContent = {
-    Text = "장소 준비를 잊지 마세요. 당신이 예약한 장소가 엘워스의 것보다 작지 않겠죠?"
+    Text = "의식 장소는 잡아놨어? 설마 엘워스보다 더 작은 곳은 아니겠지?"
   },
   Voice_5281_AwakerVoiceTitle = {
     Text = "계령·관찰"
   },
   Voice_5281_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "계령 등급 1 달성 시 해제"
   },
   Voice_5282_AwakerVoiceContent = {
     Text = "좋았어! 갑자기 의욕이 솟구쳐요! 하루에 방 20개를 청소할 수 있을 것 같아요!"
@@ -5428,7 +5936,7 @@ local Text_Voice = readonly({
     Text = "잡담·과거에 대해"
   },
   Voice_5288_AwakerVoiceContent = {
-    Text = "교실타래 빌딩에서 나를 찾을 생각은 하지 마. 여기는 썩은 노학자의 냄새로 가득 차 있어서 하루도 견딜 수 없어."
+    Text = "교실 빌딩에서 나를 찾을 생각은 하지 마. 여기는 썩은 노학자의 냄새로 가득 차 있어서 하루도 견딜 수 없어."
   },
   Voice_5288_AwakerVoiceTitle = {
     Text = "잡담·미사그 대학에 대해"
@@ -5464,7 +5972,7 @@ local Text_Voice = readonly({
     Text = "잡담·완다에 대해"
   },
   Voice_5294_UnlockDesc = {
-    Text = "깨어남체「완다」획득 후 개방"
+    Text = "각성체「완다」획득 후 개방"
   },
   Voice_5295_AwakerVoiceContent = {
     Text = "이걸로 끝이라고 생각하지 마! 당한 굴욕은 하나도 빠짐없이 갚을 거니까!"
@@ -5479,7 +5987,7 @@ local Text_Voice = readonly({
     Text = "잡담·터치"
   },
   Voice_5297_AwakerVoiceContent = {
-    Text = "교실타래에서 브리지 치는 게 무엇이 문제인가요? 테이블도 있고, 사람도 있고, 제가 카드를 가져왔으니 이는 곧 \"시작\"을 의미합니다!"
+    Text = "교실에서 브리지 치는 게 무엇이 문제인가요? 테이블도 있고, 사람도 있고, 제가 카드를 가져왔으니 이는 곧 \"시작\"을 의미합니다!"
   },
   Voice_5297_AwakerVoiceTitle = {
     Text = "잡담·미사그 대학에 대해"
@@ -5527,15 +6035,15 @@ local Text_Voice = readonly({
     Text = "잡담·융식에 대해"
   },
   Voice_5312_AwakerVoiceContent = {
-    Text = "이것이 당신이 그분에게 바치는 공물입니까?"
+    Text = "이게 네가 신께 바칠 공물인가?"
   },
   Voice_5312_AwakerVoiceTitle = {Text = "승격·2"},
   Voice_5313_AwakerVoiceContent = {
-    Text = "그렇게 하면 미래를 바꿀 수 있다고 생각하나?"
+    Text = "이걸로 미래를 바꿀 수 있다 생각하는 건 아니겠지?"
   },
   Voice_5313_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_5314_AwakerVoiceContent = {
-    Text = "그분의 임신……내 배 안에서……"
+    Text = "신께서는…… 내 안에 깃들어 계셔."
   },
   Voice_5314_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_5315_AwakerVoiceContent = {
@@ -5551,40 +6059,40 @@ local Text_Voice = readonly({
   },
   Voice_5317_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_5318_AwakerVoiceContent = {
-    Text = "브라우니, 카라멜 푸딩, 자허토르테, 초콜릿 케익, 쿠키... 전부 준비해 둬!"
+    Text = "브라우니, 카라멜 푸딩, 자허토르테, 초콜릿 케잌, 쿠키…… 전부 준비해 둬!"
   },
   Voice_5318_AwakerVoiceTitle = {
     Text = "계령·응시"
   },
   Voice_5318_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "계령 등급 2 달성 시 해제"
   },
   Voice_5319_AwakerVoiceContent = {
-    Text = "있잖아, 잠깐 봐줘. 내 치마 어때? 주름이나 올 풀림 같은 거 없어? ...뭐? 무슨 불만이라도 있어?"
+    Text = "있잖아, 잠깐 봐줘. 내 치마 어때? 주름이나 올 풀림 같은 거 없으려나? ……뭐? 무슨 불만이라도 있어?"
   },
   Voice_5319_AwakerVoiceTitle = {
     Text = "계령·구축"
   },
   Voice_5319_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "계령 등급 11 달성 시 해제"
   },
   Voice_5320_AwakerVoiceContent = {
-    Text = "어서 와, 내 마지막 계령 의식에... 모든 건 내가 정성껏 준비했어. 뭐, 수호자도 아주 조금은 도움이 됐고..."
+    Text = "내 마지막 계령 의식에 온 걸 환영해. 모든 건 내가 정성껏 준비했어. 뭐, 수호자도 아주 조금은 도움이 됐고……"
   },
   Voice_5320_AwakerVoiceTitle = {
     Text = "계령·개화"
   },
   Voice_5320_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "계령 등급 15 달성 시 해제"
   },
   Voice_5321_AwakerVoiceContent = {
-    Text = "식탁보는 레이스가 있는 걸로, 화분에는 붉은색 접란을 심어서 준비해줘. 자, 빨리!"
+    Text = "식탁보는 레이스가 있는 걸로, 화분에는 붉은색 접란을 심어서 준비해 줘. 자, 빨리!"
   },
   Voice_5321_AwakerVoiceTitle = {
     Text = "계령·숙고"
   },
   Voice_5321_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "계령 등급 3 달성 시 해제"
   },
   Voice_5322_AwakerVoiceContent = {
     Text = "어서 가서 손님들을 데려와! 어째서 이런 간단한 일도 못하는 거야?"
@@ -5593,7 +6101,7 @@ local Text_Voice = readonly({
     Text = "계령·통달"
   },
   Voice_5322_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "계령 등급 7 달성 시 해제"
   },
   Voice_5323_AwakerVoiceContent = {
     Text = "도망칠 곳은 없다!"
@@ -5619,7 +6127,7 @@ local Text_Voice = readonly({
     Text = "잡담·완다에 대해"
   },
   Voice_5326_UnlockDesc = {
-    Text = "깨어남체「완다」획득 후 개방"
+    Text = "각성체「완다」획득 후 개방"
   },
   Voice_5327_AwakerVoiceContent = {
     Text = "무례하다!"
@@ -5636,13 +6144,13 @@ local Text_Voice = readonly({
   Voice_5330_AwakerVoiceContent = {Text = "부서져."},
   Voice_5330_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_5331_AwakerVoiceContent = {
-    Text = "현실타래의 장벽을 뚫어라!"
+    Text = "현실의 장벽을 뚫어라!"
   },
   Voice_5331_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5332_AwakerVoiceContent = {
-    Text = "최근에 바다를 건너는 계획이 있으신가요? 제 부탁을 들어주실타래 수 있다면, 저와 함께 가게 해주시겠습니까? 대양으로 가는 것만으로도 충분합니다……"
+    Text = "최근에 바다를 건너는 계획이 있으신가요? 제 부탁을 들어주실 수 있다면, 저와 함께 가게 해주시겠습니까? 대양으로 가는 것만으로도 충분합니다……"
   },
   Voice_5332_AwakerVoiceTitle = {
     Text = "동조율·2"
@@ -5651,7 +6159,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 4 도달 시 개방"
   },
   Voice_5333_AwakerVoiceContent = {
-    Text = "만약 당신이 여전히 저를 신뢰한다면, 제게 이 여행의 안내자가 되는 것을 허락해 주세요. 하지만, 이렇게 단순한 일조차도 저는 한번 실타래패한 적이 있습니다…"
+    Text = "만약 당신이 여전히 저를 신뢰한다면, 제게 이 여행의 안내자가 되는 것을 허락해 주세요. 하지만, 이렇게 단순한 일조차도 저는 한번 실패한 적이 있습니다…"
   },
   Voice_5333_AwakerVoiceTitle = {
     Text = "동조율·3"
@@ -5697,13 +6205,13 @@ local Text_Voice = readonly({
   },
   Voice_5340_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_5341_AwakerVoiceContent = {
-    Text = "대부분의 사람들을 호위하는 보호자는 별 차이가 없지만, 그 여자만은 예외입니다. 가능하다면 다른 항로를 배정해 주실타래 수 있나요."
+    Text = "대부분의 사람들을 호위하는 보호자는 별 차이가 없지만, 그 여자만은 예외입니다. 가능하다면 다른 항로를 배정해 주실 수 있나요."
   },
   Voice_5341_AwakerVoiceTitle = {
     Text = "잡담·미리암에 대해"
   },
   Voice_5341_UnlockDesc = {
-    Text = "깨어남체「미리암」획득 후 개방"
+    Text = "각성체「미리암」획득 후 개방"
   },
   Voice_5342_AwakerVoiceContent = {Text = "앗!"},
   Voice_5342_AwakerVoiceTitle = {Text = "피격·3"},
@@ -5712,7 +6220,7 @@ local Text_Voice = readonly({
   },
   Voice_5343_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_5344_AwakerVoiceContent = {
-    Text = "손을 치워줘요."
+    Text = "손 치워."
   },
   Voice_5344_AwakerVoiceTitle = {
     Text = "잡담·터치"
@@ -5725,10 +6233,10 @@ local Text_Voice = readonly({
   },
   Voice_5346_AwakerVoiceContent = {Text = "와!"},
   Voice_5346_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5347_AwakerVoiceContent = {
-    Text = "좋아? 나는 통증을 좋아해. 피부가 붉어지고 부어오르는 걸, 즐거움과 고통이 섞인 신음을 좋아해. 통증이야말로 가장 원시적이고 진실타래된 욕망일 거야."
+    Text = "좋아? 나는 통증을 좋아해. 피부가 붉어지고 부어오르는 걸, 즐거움과 고통이 섞인 신음을 좋아해. 통증이야말로 가장 원시적이고 진실된 욕망일 거야."
   },
   Voice_5347_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -5742,13 +6250,13 @@ local Text_Voice = readonly({
   },
   Voice_5349_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_5350_AwakerVoiceContent = {
-    Text = "그 누나, 계속 무서운 눈으로 릴리를 노려봐. 그런데, 어째선지 친근한 느낌이 들어. 엄마랑 비슷한 느낌."
+    Text = "그 언니, 계속 무서운 눈으로 릴리를 노려봐. 그런데, 어째선지 친근한 느낌이 들어. 엄마랑 비슷한 느낌."
   },
   Voice_5350_AwakerVoiceTitle = {
     Text = "잡담·히로에 대해"
   },
   Voice_5350_UnlockDesc = {
-    Text = "깨어남체 「히로」획득 후 개방"
+    Text = "각성체 「히로」 획득 후 해제"
   },
   Voice_5351_AwakerVoiceContent = {
     Text = "머리가 맑아졌어, 괜찮은 기분이네."
@@ -5760,7 +6268,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 2 도달 시 개방"
   },
   Voice_5352_AwakerVoiceContent = {
-    Text = "외근보다는, 실타래험실타래에서 일하는 편을 좋아해. 설마 실타래험 도구를 바다에서 건져올렸다거나 하고 생각했어?"
+    Text = "외근보다는, 실험실에서 일하는 편을 좋아해. 설마 실험 도구를 바다에서 건져올렸다거나 하고 생각했어?"
   },
   Voice_5352_AwakerVoiceTitle = {
     Text = "계령·통달"
@@ -5824,7 +6332,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 3 도달 시 개방"
   },
   Voice_5360_AwakerVoiceContent = {
-    Text = "깨어남체인 채 인간으로 돌아간다니... 아아, 들립니다... 신국에서 연주하는, 저를 위한 성스러운 노래가..."
+    Text = "각성체인 채 인간으로 돌아간다니... 아아, 들립니다... 신국에서 연주하는, 저를 위한 성스러운 노래가..."
   },
   Voice_5360_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -5842,7 +6350,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 11 도달 시 개방"
   },
   Voice_5362_AwakerVoiceContent = {
-    Text = "안심하세요, 우리 모두 매우 유용합니다. 저는 봉제와 청소를 할 수 있고, 다른 나는 전투를 잘 하며, 나머지 나는......"
+    Text = "걱정 마세요, 저희 중 몇몇은 아주 쓸모가 많아요. 저는 바느질과 청소를 할 수 있고, 다른 저는 전투에 능하고, 또 다른 저들도 있어요…"
   },
   Voice_5362_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
@@ -5957,7 +6465,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 6 도달 시 개방"
   },
   Voice_5382_AwakerVoiceContent = {
-    Text = "저기, 오레타는 실타래은 바다에서 왔어... 그러니까 오레타는 해저인이야! 오레타가 착하게 지내고, 야채를 많이 먹고, 친구를 많이 만들면 바다 친구들이 기뻐해줄 거야!"
+    Text = "저기, 오레타는 실은 바다에서 왔어... 그러니까 오레타는 해저인이야! 오레타가 착하게 지내고, 야채를 많이 먹고, 친구를 많이 만들면 바다 친구들이 기뻐해줄 거야!"
   },
   Voice_5382_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -5995,7 +6503,7 @@ local Text_Voice = readonly({
     Text = "광기 폭발"
   },
   Voice_5390_AwakerVoiceContent = {
-    Text = "인간, 거짓 신, 깨어남체, 융식... 이 세계의 모든 것이, 제가 영원의 왕국을 재건하기 위한 초석이 되겠지요."
+    Text = "인간, 거짓 신, 각성체, 융식... 이 세계의 모든 것이, 제가 영원의 왕국을 재건하기 위한 초석이 되겠지요."
   },
   Voice_5390_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
@@ -6007,13 +6515,13 @@ local Text_Voice = readonly({
     Text = "광기 폭발·2"
   },
   Voice_5392_AwakerVoiceContent = {
-    Text = "유우하시...... 그는 좀 내 형 같아서, 자주 그 어두운, 차가운 잠 못 이룬 날들을 떠올리게 해."
+    Text = "유우하시……그는 조금 우리 오빠를 닮았어요. 어둡고, 차갑고, 잠 못 들던 날들을 자꾸 떠올리게 하죠."
   },
   Voice_5392_AwakerVoiceTitle = {
     Text = "잡담·유우하시에 대해"
   },
   Voice_5392_UnlockDesc = {
-    Text = "깨어남체「유우하시」획득 후 개방"
+    Text = "각성체「유우하시」획득 후 개방"
   },
   Voice_5393_AwakerVoiceContent = {
     Text = "우리의 관계는 셜록 홈즈와 왓슨 같지 않나요? 최근에 유행하는 잡지에 관심을 갖고 계신가요?"
@@ -6046,7 +6554,7 @@ local Text_Voice = readonly({
   Voice_5399_AwakerVoiceContent = {
     Text = "이몸은 골리아다! 제대로 기억해 두라고. 이 이름은 인류의 하찮은 역사를 다시 쓸 거니까."
   },
-  Voice_5399_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5399_AwakerVoiceTitle = {Text = "각성"},
   Voice_5400_AwakerVoiceContent = {
     Text = "걱정할 필요 없어."
   },
@@ -6109,7 +6617,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 8 도달 시 개방"
   },
   Voice_5409_AwakerVoiceContent = {
-    Text = "내 시대에는 학교가 전사들을 훈련시키는 장소였고, 지금도 그렇군."
+    Text = "나 때는 말이야, 학교는 전사를 단련하는 곳이었다 이 말이야. 그런 의미에서, 지금도 예전이랑 별다른 거 같지는 않네."
   },
   Voice_5409_AwakerVoiceTitle = {
     Text = "잡담·미사그 대학에 대해"
@@ -6121,7 +6629,7 @@ local Text_Voice = readonly({
     Text = "잡담·24에 대해"
   },
   Voice_5410_UnlockDesc = {
-    Text = "깨어남체「24」획득 후 개방"
+    Text = "각성체「24」획득 후 개방"
   },
   Voice_5411_AwakerVoiceContent = {
     Text = "헤헷, 잘했지! 그럼 보수를 줘. 말해 두지만, 나한테 공짜로 널 도와 줄 의리는 없다고?"
@@ -6130,7 +6638,7 @@ local Text_Voice = readonly({
     Text = "조사 성공"
   },
   Voice_5412_AwakerVoiceContent = {
-    Text = "나는 서대에서 왔습니다. 거기에서는 모든 사람이 배우가 되고 싶어 하고, 아무도 관객으로만 머물고 싶어 하지 않습니다. 사실타래 우리는 모두 이 도시의 가련한 부록에 불과합니다."
+    Text = "나는 서대에서 왔습니다. 거기에서는 모든 사람이 배우가 되고 싶어 하고, 아무도 관객으로만 머물고 싶어 하지 않습니다. 사실 우리는 모두 이 도시의 가련한 부록에 불과합니다."
   },
   Voice_5412_AwakerVoiceTitle = {
     Text = "잡담·과거에 대해"
@@ -6147,17 +6655,17 @@ local Text_Voice = readonly({
   Voice_5414_AwakerVoiceTitle = {
     Text = "조사 중단"
   },
-  Voice_5415_AwakerVoiceContent = {
-    Text = "물러나세요!"
-  },
+  Voice_5415_AwakerVoiceContent = {Text = "물러서!"},
   Voice_5415_AwakerVoiceTitle = {Text = "타격·2"},
   Voice_5416_AwakerVoiceContent = {Text = "흥!"},
   Voice_5416_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_5417_AwakerVoiceContent = {
-    Text = "명령 실타래행!"
+    Text = "명령 실행!"
   },
   Voice_5417_AwakerVoiceTitle = {Text = "타격·1"},
-  Voice_5418_AwakerVoiceContent = {Text = "바보"},
+  Voice_5418_AwakerVoiceContent = {
+    Text = "저 바보가!"
+  },
   Voice_5418_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_5419_AwakerVoiceContent = {
     Text = "……아? 나를 부르는 거야? 오토바이 고치느라 못 들었어……말하자면, 착한 외인, 내 렌치를 보았나요?"
@@ -6178,7 +6686,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 6 도달 시 개방"
   },
   Voice_5421_AwakerVoiceContent = {
-    Text = "당신은 눈에 익숙해 보이는데, 이름을 기억해내지 못하겠네요…… 당신은 제 조수인가요? 그렇다면 일곱 개의 나사 모자를 가져다 주실타래 수 있나요?"
+    Text = "당신은 눈에 익숙해 보이는데, 이름을 기억해내지 못하겠네요…… 당신은 제 조수인가요? 그렇다면 일곱 개의 나사 모자를 가져다 주실 수 있나요?"
   },
   Voice_5421_AwakerVoiceTitle = {
     Text = "동조율·2"
@@ -6267,7 +6775,7 @@ local Text_Voice = readonly({
   },
   Voice_5436_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_5437_AwakerVoiceContent = {
-    Text = "저는 당신을 고발해야 합니다, 수호자. 당신이 저에게 너무 다정하게 대해 주셔서 불안합니다—— 저에게는 육체의 고통만이 진실타래하고 영원한 것이기 때문입니다."
+    Text = "저는 당신을 고발해야 합니다, 수호자. 당신이 저에게 너무 다정하게 대해 주셔서 불안합니다—— 저에게는 육체의 고통만이 진실하고 영원한 것이기 때문입니다."
   },
   Voice_5437_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
@@ -6287,12 +6795,12 @@ local Text_Voice = readonly({
   Voice_5441_AwakerVoiceContent = {
     Text = "쳇! 정말 지저분한 장소네. 내 아름다운 발이 더러워지잖아. 거기, 밟아줄 테니까 그 부드러운 등을 내놓고 있도록."
   },
-  Voice_5441_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5441_AwakerVoiceTitle = {Text = "각성"},
   Voice_5442_AwakerVoiceContent = {
     Text = "마침내... 찾았다!"
   },
   Voice_5442_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5443_AwakerVoiceContent = {
     Text = "브라운도 매끈매끈해졌어."
@@ -6346,7 +6854,7 @@ local Text_Voice = readonly({
     Text = "잡담·아그리파에 대해"
   },
   Voice_5448_UnlockDesc = {
-    Text = "깨어남체「아그리파」획득 후 개방"
+    Text = "각성체「아그리파」획득 후 개방"
   },
   Voice_5449_AwakerVoiceContent = {
     Text = "위험한 선원……아니, 단지 항해의 안전을 위해서……"
@@ -6355,7 +6863,7 @@ local Text_Voice = readonly({
     Text = "잡담·파로스에 대해"
   },
   Voice_5449_UnlockDesc = {
-    Text = "깨어남체「파로스」획득 후 개방"
+    Text = "각성체「파로스」획득 후 개방"
   },
   Voice_5450_AwakerVoiceContent = {
     Text = "오지 말아요!"
@@ -6366,7 +6874,7 @@ local Text_Voice = readonly({
   },
   Voice_5451_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_5452_AwakerVoiceContent = {
-    Text = "해치웠어... 어라? 이번에도 너무 과했나?"
+    Text = "해치웠어…… 어라? 이번에도 너무 과했나?"
   },
   Voice_5452_AwakerVoiceTitle = {
     Text = "조사 성공"
@@ -6378,7 +6886,7 @@ local Text_Voice = readonly({
     Text = "잡담·부품에 대해"
   },
   Voice_5454_AwakerVoiceContent = {
-    Text = "후후, 영감이 속속이 밀려들고 있어..."
+    Text = "영감이, 끝없이 솟아나고 있어……"
   },
   Voice_5454_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_5455_AwakerVoiceContent = {
@@ -6390,7 +6898,7 @@ local Text_Voice = readonly({
   },
   Voice_5456_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_5457_AwakerVoiceContent = {
-    Text = "나는 통제를 잃는 것을 싫어한다. 하지만, 당신의 존재로 인해 나는 약간의 미묘한 통제 상실타래이 색다른 즐거움을 가져올 수 있다는 것을 발견했다."
+    Text = "나는 통제를 잃는 것을 싫어한다. 하지만, 당신의 존재로 인해 나는 약간의 미묘한 통제 상실이 색다른 즐거움을 가져올 수 있다는 것을 발견했다."
   },
   Voice_5457_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
@@ -6537,13 +7045,13 @@ local Text_Voice = readonly({
     Text = "초월 폭발"
   },
   Voice_54623_AwakerVoiceContent = {
-    Text = "나는 속박을 풀어내는 자, Tokuli-Li!"
+    Text = "나는 속박을 풀어내는 자—— Tokuli-Li!"
   },
   Voice_54623_AwakerVoiceTitle = {
     Text = "초월 폭발"
   },
   Voice_54624_AwakerVoiceContent = {
-    Text = "나는 속박을 풀어내는 자, Tokuli-Li!"
+    Text = "나는 속박을 풀어내는 자—— Tokuli-Li!"
   },
   Voice_54624_AwakerVoiceTitle = {
     Text = "초월 폭발·2"
@@ -6602,12 +7110,12 @@ local Text_Voice = readonly({
   Voice_5464_AwakerVoiceContent = {Text = "흥."},
   Voice_5464_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_5465_AwakerVoiceContent = {
-    Text = "그런 것밖에 안 돼."
+    Text = "문제 없다."
   },
   Voice_5465_AwakerVoiceTitle = {Text = "피격·2"},
-  Voice_5466_AwakerVoiceContent = {Text = "아"},
+  Voice_5466_AwakerVoiceContent = {Text = "앗!"},
   Voice_5466_AwakerVoiceTitle = {Text = "피격·3"},
-  Voice_5467_AwakerVoiceContent = {Text = "아"},
+  Voice_5467_AwakerVoiceContent = {Text = "앗!"},
   Voice_5467_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_5468_AwakerVoiceContent = {
     Text = "만일 내가 좀 더 일찍 알았다면, 그때 그 사람들이 이 모든 것을 녹아내림시키는 저주로 인해 고통스러워했다는 것을, 나는…… 아니, 지금 알아도 늦지 않았다. 반드시 그것을 없애야겠다, 모든 고통을 없애버리겠다. 설령 다시 생명을 바쳐야 한다 해도."
@@ -6628,7 +7136,7 @@ local Text_Voice = readonly({
     Text = "잡담·수호자에 대해"
   },
   Voice_5471_AwakerVoiceContent = {
-    Text = "나에게 힘을 빌려준 그 불쌍한 여자는 지금도 융식에 고통받고 있어….뭐야, 그 눈은? 그녀가 있는 곳은 절대 안 알려줄거니까 포기해!"
+    Text = "나에게 힘을 빌려준 그 불쌍한 여자는 지금도 융식에 고통받고 있어…… 뭐야, 그 눈은? 그녀가 있는 곳은 절대 안 알려줄 거니까 포기해!"
   },
   Voice_5471_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
@@ -6654,49 +7162,49 @@ local Text_Voice = readonly({
   },
   Voice_5475_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_5476_AwakerVoiceContent = {
-    Text = "정성껏 그린 룬, 경건하게 조각한 신상, 수차례 정제된 금기 약제… 하나도 빠질 수 없다."
+    Text = "정성스레 그린 룬과 신앙심이 깃든 신상, 그리고 여러 차례 정제한 금기의 약까지…… 하나라도 빠져선 안 돼."
   },
   Voice_5476_AwakerVoiceTitle = {
     Text = "계령·응시"
   },
   Voice_5476_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "계령 등급 2 달성 시 해제"
   },
   Voice_5477_AwakerVoiceContent = {
-    Text = "왕좌는 깊은 바다에서 채굴한 고대의 청석으로 쌓아야 하며, 제단에는 희생의 피로 물들여야 합니다… 아직 준비하지 않았나?"
+    Text = "심해에서 캐낸 고대의 청석으로 왕좌를 만들고, 제단은 물론이고 제물의 신선한 피로 빈틈없이 칠해둬야…… 굼벵이마냥 뭘 그리 붕 떠 있는 거지? 시작해. 준비하기도 빠듯하다고."
   },
   Voice_5477_AwakerVoiceTitle = {
     Text = "계령·숙고"
   },
   Voice_5477_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "계령 등급 3 달성 시 해제"
   },
   Voice_5478_AwakerVoiceContent = {
-    Text = "그들을 모두 불러오세요. 그들은 당연히 떨며 무릎을 꿇고 그의 강림을 맞이해야 합니다."
+    Text = "저 녀석들 전부 불러와. 무릎 꿇고 몸을 떨며 신의 강림을 맞이하는 게…… 저 녀석들한테 어울리는 최후일 테니까."
   },
   Voice_5478_AwakerVoiceTitle = {
     Text = "계령·통달"
   },
   Voice_5478_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "계령 등급 7 달성 시 해제"
   },
   Voice_5479_AwakerVoiceContent = {
-    Text = "나는 그 깊은 바다 유적지로 가서, 그분이 태어난 바닷물에 목욕할 것입니다…"
+    Text = "나는 심해에 있는 유적지로 가서, 신이 잉태하신 곳의 바닷물로 몸을 닦아낼 거야……"
   },
   Voice_5479_AwakerVoiceTitle = {
     Text = "계령·구축"
   },
   Voice_5479_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "계령 등급 11 달성 시 해제"
   },
   Voice_5480_AwakerVoiceContent = {
-    Text = "환영합니다, 그분의 강생 의식에 참석하여 그분의 생일을 함께 증언하십시오……뭐라고? 당신은 그분의 소멸도 운명이라고 말합니까?……아니, 절대 불가능해……나는 이미 그렇게 많은 대가를 치렀어……"
+    Text = "강탄의 의식에 온 걸 환영해. 함께 신의 탄생을 목도하는 거야. ……잠깐, 무슨 말을 하는 거야? 신은 죽을 운명이라고……? 그럴, 그럴 리가 없어…! 그, 그만큼의 대가를 치렀는데……"
   },
   Voice_5480_AwakerVoiceTitle = {
     Text = "계령·개화"
   },
   Voice_5480_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "계령 등급 15 달성 시 해제"
   },
   Voice_5481_AwakerVoiceContent = {
     Text = "신의 계명을 따르십시오."
@@ -6746,13 +7254,13 @@ local Text_Voice = readonly({
   },
   Voice_5488_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_5492_AwakerVoiceContent = {
-    Text = "그의 강림은 이러한 검은 죽음이 가져오는 고통을 종료시킬 것입니다, 그렇지 않나요?"
+    Text = "신의 강림은 이 칠흑 같은 죽음이 꿰어내는 고난에 마침표를 찍을 거야. 그렇지?"
   },
   Voice_5492_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
   },
   Voice_5493_AwakerVoiceContent = {
-    Text = "좋은 아침입니다, 주군. 조사를 나가실타래 예정이라면, 호위로 동행하게 해주세요."
+    Text = "좋은 아침입니다, 주군. 조사를 나가실 예정이라면, 호위로 동행하게 해주세요."
   },
   Voice_5493_AwakerVoiceTitle = {
     Text = "동조율·1"
@@ -6787,7 +7295,7 @@ local Text_Voice = readonly({
   Voice_5498_AwakerVoiceContent = {
     Text = "라모나 덱스터, 라모나라고 불러줘. 앞으로 잘 부탁해, 수호자."
   },
-  Voice_5498_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5498_AwakerVoiceTitle = {Text = "각성"},
   Voice_5499_AwakerVoiceContent = {Text = "네."},
   Voice_5499_AwakerVoiceTitle = {Text = "타격·2"},
   Voice_5500_AwakerVoiceContent = {
@@ -6813,7 +7321,7 @@ local Text_Voice = readonly({
     Text = "잡담·좋아하는 것"
   },
   Voice_5504_AwakerVoiceContent = {
-    Text = "아이~ 당신에게 들키다니~\n괜찮아요, 깨어남체의 정신력이 그렇게 충만해서 적어도 365번 더 훔쳐야 그들이 무지무각한 인형이 될 거예요~ 못 하겠어요? 알겠어요, 다음엔 꼭 조심할게요! 음, 사람을 자를 때 조금씩 \"공포\"를 훔치는 건 괜찮겠죠?"
+    Text = "아이~ 당신에게 들키다니~\n괜찮아요, 각성체의 정신력이 그렇게 충만해서 적어도 365번 더 훔쳐야 그들이 무지무각한 인형이 될 거예요~ 못 하겠어요? 알겠어요, 다음엔 꼭 조심할게요! 음, 사람을 자를 때 조금씩 \"공포\"를 훔치는 건 괜찮겠죠?"
   },
   Voice_5504_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -6858,7 +7366,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 6 도달 시 개방"
   },
   Voice_5509_AwakerVoiceContent = {
-    Text = "이 학원은 낡아서 보기 흉하지만, 학장 선생님께서 사용하시는 휴식실타래만은 조금 나아 보입니다. 어떻게 생각하시나요?"
+    Text = "이 학원은 낡아서 보기 흉하지만, 학장 선생님께서 사용하시는 휴식실만은 조금 나아 보입니다. 어떻게 생각하시나요?"
   },
   Voice_5509_AwakerVoiceTitle = {
     Text = "계령·응시"
@@ -6893,7 +7401,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 15 도달 시 개방"
   },
   Voice_5514_AwakerVoiceContent = {
-    Text = "안락의자, 홍차, 마카롱…… 아침 이슬이 맺힌 신선한 장미로 내 접견실타래을 꾸며야 해요."
+    Text = "안락의자, 홍차, 마카롱…… 아침 이슬이 맺힌 신선한 장미로 내 접견실을 꾸며야 해요."
   },
   Voice_5514_AwakerVoiceTitle = {
     Text = "계령·숙고"
@@ -6917,28 +7425,28 @@ local Text_Voice = readonly({
     Text = "조사 중단"
   },
   Voice_5517_AwakerVoiceContent = {
-    Text = "앗! 지금 몇 시인가요? 죄송해요, 주인님... 깜빡 졸았어요..."
+    Text = "앗! 지금 몇 시예요? 죄송해요, 주인님... 카렌이 일하면서 딴청을 피우다니! 너무 졸려서 그만..."
   },
   Voice_5517_AwakerVoiceTitle = {
     Text = "잡담·터치"
   },
   Voice_5518_AwakerVoiceContent = {
-    Text = "이대로 죽음을 기다리는 것밖에 못하는 거야? 여기서 구해줄 사람은 없는 거야? …그런 생각을 계속 했지만, 사실타래 답은 예전부터 알고 있었어. 단지 인정할 용기가 없었을 뿐…. 네가 나타나지 않았다면, 끝까지 저항하지 못했을지도 몰라. 그, 그러니까 고마워...... 고, 고백 같은거 아니니까 착각하지 마!"
+    Text = "이대로 죽음을 기다리는 것밖에 못하는 거야? 여기서 구해줄 사람은 없는 거야? …그런 생각을 계속 했지만, 사실 답은 예전부터 알고 있었어. 단지 인정할 용기가 없었을 뿐…… 네가 나타나지 않았다면, 끝까지 저항하지 못했을지도 몰라. 그, 그러니까 고마워…… 고, 고백 같은거 아니니까 착각하지 마!"
   },
   Voice_5518_AwakerVoiceTitle = {
     Text = "동조율·5"
   },
   Voice_5518_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨 10 달성 시 해제"
   },
   Voice_5519_AwakerVoiceContent = {
-    Text = "난 그 녀석들의 허무한 꿈 속에서 살고 있었어. 내 인생을 선택할 권리조차 주어지지 않은 채, 뭔지 모를 예언 때문에 평범한 삶마저 누리지 못했어... 그런 삶으로 돌아가지 않기 위해서라면, 무엇이든지 할 거야."
+    Text = "난 그 녀석들의 허무한 꿈 속에서 살고 있었어. 내 인생을 선택할 권리조차 주어지지 않은 채, 뭔지 모를 예언 때문에 평범한 삶마저 누리지 못했어…… 그런 삶으로 돌아가지 않기 위해서라면, 무엇이든지 할 거야."
   },
   Voice_5519_AwakerVoiceTitle = {
     Text = "동조율·4"
   },
   Voice_5519_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨 8 달성 시 해제"
   },
   Voice_5520_AwakerVoiceContent = {
     Text = "\"낮게 숙인 수련이 주변에서 한숨을 내쉽고, \n자는 자작나무 사이에서 그녀가 가끔 깨어납니다; \n새 한 마리가 둥지에서 떨리며 소리를 내고, \n신비로운 노래가 금빛 별들에서 내려옵니다.\" \n아, 들으셨나요? 죄송합니다, 이건 제가 매우 좋아하는 문장이에요……함께 읽으시겠어요?"
@@ -6947,22 +7455,22 @@ local Text_Voice = readonly({
     Text = "잡담·독서에 대해"
   },
   Voice_5521_AwakerVoiceContent = {
-    Text = "숙녀의 방에 제멋대로 들어오지 마, 숙녀의 외양에도 참견하지 마. 알겠으면 내려가, 이제 쉴 거야."
+    Text = "숙녀의 방에 제멋대로 들어오지 마, 숙녀의 외양에도 참견하지 마. 알겠으면 내려가, 이제 쉴 거니까."
   },
   Voice_5521_AwakerVoiceTitle = {
     Text = "동조율·2"
   },
   Voice_5521_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨 4 달성 시 해제"
   },
   Voice_5522_AwakerVoiceContent = {
-    Text = "나를 상대로 잘난척하지 않는 게 좋을 거야. 주제를 알라고! 진정한 주인이 누구인지, 두 눈 똑바로 뜨고 잘~ 보라고."
+    Text = "나를 상대로 잘난 척하지 않는 게 좋을 거야. 주제를 알라고! 진정한 주인이 누구인지, 두 눈 똑바로 뜨고 잘~ 보라고."
   },
   Voice_5522_AwakerVoiceTitle = {
     Text = "동조율·1"
   },
   Voice_5522_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2 달성 시 해제"
   },
   Voice_5523_AwakerVoiceContent = {
     Text = "자, 상품을 진열하도록 할까요?"
@@ -7028,7 +7536,7 @@ local Text_Voice = readonly({
   Voice_5535_AwakerVoiceContent = {Text = "완벽해!"},
   Voice_5535_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_5536_AwakerVoiceContent = {
-    Text = "나는 수갑을 차일 수 있고, 너의 앞에서 머리카락을 잡혀 무릎을 꿇고, 너의 노예가 될 수 있다. 이 모든 것은 아무 문제 없어——그냥 나에게 사람을 죽이게 해줘, 조각가, 등불, 지나가는 천식 할머니…… 아무든지, 나는 그들의 목을 찢고, 그들의 피를 다 마실타래 것을 보장해."
+    Text = "나는 수갑을 차일 수 있고, 너의 앞에서 머리카락을 잡혀 무릎을 꿇고, 너의 노예가 될 수 있다. 이 모든 것은 아무 문제 없어——그냥 나에게 사람을 죽이게 해줘, 조각가, 등불, 지나가는 천식 할머니…… 아무든지, 나는 그들의 목을 찢고, 그들의 피를 다 마실 것을 보장해."
   },
   Voice_5536_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -7078,7 +7586,7 @@ local Text_Voice = readonly({
   Voice_5544_AwakerVoiceContent = {Text = "윽!"},
   Voice_5544_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_5545_AwakerVoiceContent = {
-    Text = "광역 아카이브에서 「융식」검색 중... 필요 없다, 알겠습니다. 융식에 대한 에리카의 의견을 알고 싶다, 알겠습니다. 깨어남체 개인 도메인에서 「대융식 병기」 검색 중... 검색 결과: 「0」."
+    Text = "광역 아카이브에서 「융식」검색 중... 필요 없다, 알겠습니다. 융식에 대한 에리카의 의견을 알고 싶다, 알겠습니다. 각성체 개인 도메인에서 「대융식 병기」 검색 중... 검색 결과: 「0」."
   },
   Voice_5545_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
@@ -7090,7 +7598,7 @@ local Text_Voice = readonly({
     Text = "잡담·머피에 대해"
   },
   Voice_5546_UnlockDesc = {
-    Text = "깨어남체「머피」획득 후 개방"
+    Text = "각성체「머피」획득 후 개방"
   },
   Voice_5547_AwakerVoiceContent = {
     Text = "조금 시끄럽네, 학생들인가? \n그들은 알바트로스와 닮았어, 그 새를 아나요? 끝없는 활력으로 여정이 영원히 끝나지 않을 것 같아……"
@@ -7121,7 +7629,7 @@ local Text_Voice = readonly({
     Text = "동조율·4"
   },
   Voice_5552_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨 8 달성 시 해제"
   },
   Voice_5553_AwakerVoiceContent = {
     Text = "주군을 지키지 못한 저에게, 부디 벌을..."
@@ -7136,10 +7644,10 @@ local Text_Voice = readonly({
     Text = "계령·관찰"
   },
   Voice_5554_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "계령 등급 1 달성 시 해제"
   },
   Voice_5555_AwakerVoiceContent = {
-    Text = "죽어가는 사람의 진한 피는 미끄러운 액체입니다. 목에 가볍게 한 번 긋기만 하면, 피가 이빨 사이를 따라 따뜻한 가는 줄기로 변해 내 배로 천천히 흘러 들어갑니다......ㅎㅎ, 맛있네요."
+    Text = "죽어 가는 자의 선혈은 미끌미끌한 액체예요. 목덜미를 살짝 그으면, 피는 이빨 사이로 흘러내려 따뜻한 가느다란 실이 되어, 천천히 제 배 속으로 흘러 들어오죠……후후, 맛있어."
   },
   Voice_5555_AwakerVoiceTitle = {
     Text = "잡담·피에 대해"
@@ -7187,7 +7695,7 @@ local Text_Voice = readonly({
     Text = "잡담·골리아에 대해"
   },
   Voice_5563_UnlockDesc = {
-    Text = "깨어남체「골리아」획득 후 개방"
+    Text = "각성체「골리아」획득 후 개방"
   },
   Voice_5564_AwakerVoiceContent = {
     Text = "너의 그, 세계를 위해서라면 목숨도 아깝지 않다는 표정을 보고 있으면, 온몸에 소름이 끼쳐."
@@ -7217,7 +7725,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 6 도달 시 개방"
   },
   Voice_5567_AwakerVoiceContent = {
-    Text = "세계의 진실타래, 세계의 시작, 세계의 끝, 모든 게 무의미해. 네가 진실타래로 향하는 길을 걷고자 한다면, 널 이끌어줄 수도 있어... 옛날처럼 말이지."
+    Text = "세계의 진실, 세계의 시작, 세계의 끝, 모든 게 무의미해. 네가 진실로 향하는 길을 걷고자 한다면, 널 이끌어줄 수도 있어... 옛날처럼 말이지."
   },
   Voice_5567_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -7278,7 +7786,7 @@ local Text_Voice = readonly({
     Text = "잡담·카렌에 대해"
   },
   Voice_5575_UnlockDesc = {
-    Text = "깨어남체「카렌」획득 후 개방"
+    Text = "각성체「카렌」획득 후 개방"
   },
   Voice_5576_AwakerVoiceContent = {
     Text = "틴커트는 제 쌍둥이 여동생으로, 저와 달리 항상 빛나고 있어……\n제가 그녀에게 부담을 주지 않았다면, 그녀는 더 아름다운 미래를 맞이했을 것이고, 그녀의 노래는 온 은하계에 울려 퍼졌을 것입니다……"
@@ -7338,13 +7846,13 @@ local Text_Voice = readonly({
     Text = "순종하라...!"
   },
   Voice_55825_AwakerVoiceTitle = {
-    Text = "영지 깨어남·2"
+    Text = "영지 각성·2"
   },
   Voice_55826_AwakerVoiceContent = {
     Text = "신의 나라에 재생을!"
   },
   Voice_55826_AwakerVoiceTitle = {
-    Text = "영지 깨어남·3"
+    Text = "영지 각성·3"
   },
   Voice_5582_AwakerVoiceContent = {
     Text = "당신께서 바라신다면, 다시 태양 아래를 걷겠습니다... 시테에 있던, 그 시절처럼..."
@@ -7386,7 +7894,7 @@ local Text_Voice = readonly({
     Text = "짐의 위광을, 똑똑히 보아라"
   },
   Voice_5588_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5589_AwakerVoiceContent = {
     Text = "새벽 4시의 대학 공기는 상쾌하고, 함께 운동해 주셔서 기쁩니다. 정말로, 조각은 힘든 일입니다."
@@ -7401,7 +7909,7 @@ local Text_Voice = readonly({
     Text = "계령·응시"
   },
   Voice_5590_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "계령 등급 2 달성 시 해제"
   },
   Voice_5591_AwakerVoiceContent = {
     Text = "나는 물건을 사서 돈을 안 지불하는 사람들을 싫어합니다. 가게를 오래 운영하다 보면 이런 상황을 겪게 되겠죠. 어쩔 수 없네요, 저도 직접 나서서 계산을 받아야겠습니다~"
@@ -7436,7 +7944,7 @@ local Text_Voice = readonly({
   },
   Voice_5597_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_5598_AwakerVoiceContent = {
-    Text = "공물로는 불합격이네... 그래도 뭐, 애써서 준비했으니까. 못 받아줄 정도는 아니야."
+    Text = "공물로는 불합격이네…… 그래도 뭐, 애써서 준비했으니까. 못 받아줄 정도는 아니야."
   },
   Voice_5598_AwakerVoiceTitle = {Text = "승격·2"},
   Voice_5599_AwakerVoiceContent = {
@@ -7448,13 +7956,13 @@ local Text_Voice = readonly({
   Voice_5601_AwakerVoiceContent = {Text = "가자!"},
   Voice_5601_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_5602_AwakerVoiceContent = {
-    Text = "은혜를 갚지 않는 몬스터, 암살자, 살인자, 당신이 인정할 가치가 있니? 괴인."
+    Text = "은혜를 저버린 괴물과 자객, 암살자까지 인정하려는 건가? 뇌가 어떻게 된 거 아니야?"
   },
   Voice_5602_AwakerVoiceTitle = {
     Text = "계령·구축"
   },
   Voice_5602_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "계령 등급 11 달성 시 해제"
   },
   Voice_5603_AwakerVoiceContent = {
     Text = "무론 얼마나 많은 쿠션이 쌓여 있어도, 청금석 옥좌는 깃털 침대와 비교할 수 없다. 이 점에서 볼 때, 너희들 여기에도 장점이 있군."
@@ -7473,7 +7981,7 @@ local Text_Voice = readonly({
     Text = "잡담·싫어하는 것"
   },
   Voice_5606_AwakerVoiceContent = {
-    Text = "만약 내가 당신이었다면, 모든 깨어남체를 장롱에 가두었을 거예요! 미친 개가 장롱에서 나온 후에는 항상 주인을 가장 먼저 물어죽입니다."
+    Text = "만약 내가 당신이었다면, 모든 각성체를 장롱에 가두었을 거예요! 미친 개가 장롱에서 나온 후에는 항상 주인을 가장 먼저 물어죽입니다."
   },
   Voice_5606_AwakerVoiceTitle = {
     Text = "동조율·3"
@@ -7509,7 +8017,7 @@ local Text_Voice = readonly({
     Text = "이건 주께서 내리신 축복입니다."
   },
   Voice_5610_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5611_AwakerVoiceContent = {
     Text = "가련한 눈빛을 거두세요. 나는 그런 걸 좋아하지도 않고 필요하지도 않아요. 그렇게 계속 나를 바라보면 참을 수 없어 당신을 무자비하게 고문할 거야…… 당신도 상황이 통제 불가능해지길 원하지 않을 테니까, 좀 더 순종적으로 굴고, 내 말을 잘 들어. 제대로 된 격투사가 되어 주겠지……"
@@ -7530,7 +8038,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 8 도달 시 개방"
   },
   Voice_5613_AwakerVoiceContent = {
-    Text = "각자의 재능을 가진 분들에 비해 닝피아는 어떤 공적도 세우지 않고, 어떤 가치도 창조하지 않은 평범한 인간에 불과합니다. \n저를 깨어남시킨 것은…… 아마도 작은, 초라한 소망들이었을 것입니다……"
+    Text = "각자의 재능을 가진 분들에 비해 닝피아는 어떤 공적도 세우지 않고, 어떤 가치도 창조하지 않은 평범한 인간에 불과합니다. \n저를 각성시킨 것은…… 아마도 작은, 초라한 소망들이었을 것입니다……"
   },
   Voice_5613_AwakerVoiceTitle = {
     Text = "잡담·미사그 대학에 대해"
@@ -7555,13 +8063,13 @@ local Text_Voice = readonly({
   },
   Voice_5616_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_5617_AwakerVoiceContent = {
-    Text = "다음에 또 실타래패하면, 관찰 처분을 내릴 거야."
+    Text = "다음에 또 실패하면, 관찰 처분을 내릴 거야."
   },
   Voice_5617_AwakerVoiceTitle = {
     Text = "조사 중단"
   },
   Voice_5618_AwakerVoiceContent = {
-    Text = "전투 외의 일은 재미없지만, 자신의 책무를 다하는 것은 당연하지 않겠느냐? 이 별에서도 해야 할 일은 확실타래히… 어이, 설마 내가 싸움밖에 못한다고 생각한 건 아니겠지?!"
+    Text = "전투 외의 일은 재미없지만, 자신의 책무를 다하는 것은 당연하지 않겠느냐? 이 별에서도 해야 할 일은 확실히… 어이, 설마 내가 싸움밖에 못한다고 생각한 건 아니겠지?!"
   },
   Voice_5618_AwakerVoiceTitle = {
     Text = "잡담·일에 대해"
@@ -7604,7 +8112,7 @@ local Text_Voice = readonly({
     Text = "흐르는 은하……"
   },
   Voice_5627_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5628_AwakerVoiceContent = {
     Text = "오레타는 갑자기 사라져버리는 친구가 싫어... 그래도그래도, 다시 돌아온다면 용서할 거야!"
@@ -7619,7 +8127,7 @@ local Text_Voice = readonly({
     Text = "잡담·미리암에 대해"
   },
   Voice_5629_UnlockDesc = {
-    Text = "깨어남체「미리암」획득 후 개방"
+    Text = "각성체「미리암」획득 후 개방"
   },
   Voice_5630_AwakerVoiceContent = {Text = "윽!"},
   Voice_5630_AwakerVoiceTitle = {
@@ -7632,7 +8140,7 @@ local Text_Voice = readonly({
     Text = "잡담·카시아에 대해"
   },
   Voice_56313_UnlockDesc = {
-    Text = "깨어남체「카시아」획득 후 개방"
+    Text = "각성체「카시아」획득 후 개방"
   },
   Voice_56314_AwakerVoiceContent = {
     Text = "시와, 불꽃과, 슬픔은 너무나 닮아있습니다. 모르는 사이에 삼켜지고... 깨닫게 되면, 그 세계에서 빠져나올 수 없게 되죠..."
@@ -7665,19 +8173,19 @@ local Text_Voice = readonly({
     Text = "잡담·수호자에 대해·1"
   },
   Voice_56319_AwakerVoiceContent = {
-    Text = "피어나는 꽃은 아름다우나, 흩날리기 전의 반짝임이라는 사실타래이, 슬퍼서 견딜 수 없습니다. 그래도 저는, 아무리 슬픈들 꽃을 위해 그곳에 있겠습니다. 슬픔을 두려워해 눈을 돌린다면, 꽃이 슬퍼할테니까요."
+    Text = "꽃의 만발이 아름다운 만큼, 꽃이 시드는 것은 서글픈 법이죠. 하지만 아무리 슬퍼도, 저는 늘 꽃들을 위해 멈춰 서서 애도하곤 해요. 고통이 두려워 외면해 버린다면, 이 꽃들이 얼마나 슬퍼하겠어요……"
   },
   Voice_56319_AwakerVoiceTitle = {
     Text = "잡담·고통에 대해"
   },
   Voice_5631_AwakerVoiceContent = {
-    Text = "에리카가 「자는」 동안 이 몸의 내부 구조를 연구하기 위해 벤코르는 밤에 그녀의 사무실타래에서 수면할 것을 요구했습니다. \n에리카가 수면 중에도 일부 의식을 유지한다는 것을 알려야 하나요?"
+    Text = "에리카가 「자는」 동안 이 몸의 내부 구조를 연구하기 위해 윙클는 밤에 그녀의 사무실에서 수면할 것을 요구했습니다. \n에리카가 수면 중에도 일부 의식을 유지한다는 것을 알려야 하나요?"
   },
   Voice_5631_AwakerVoiceTitle = {
     Text = "잡담·윙클에 대해"
   },
   Voice_5631_UnlockDesc = {
-    Text = "깨어남체「윙클」획득 후 개방"
+    Text = "각성체「윙클」획득 후 개방"
   },
   Voice_56320_AwakerVoiceContent = {
     Text = "붉은 여인, 소렐 씨는 아름답습니다. 강함과 자신감, 운명에 맞서는 우아한 미소, 붉은 장미처럼 늠름하고, 힘차면서 깨끗한 생명력이, 제게는 부러울 따름입니다..."
@@ -7686,16 +8194,16 @@ local Text_Voice = readonly({
     Text = "잡담·소렐에 대해"
   },
   Voice_56320_UnlockDesc = {
-    Text = "깨어남체「소렐」획득 후 개방"
+    Text = "각성체「소렐」획득 후 개방"
   },
   Voice_56321_AwakerVoiceContent = {
-    Text = "어제, 새로운 시를 썼습니다. 아직 누구에게도 보여주지 않아서... 그리 좋은 시가 아닐 지도 모르겠지만, 부디 읽어봐 주실타래 수 있나요...?"
+    Text = "어제, 새로운 시를 썼습니다. 아직 누구에게도 보여주지 않아서... 그리 좋은 시가 아닐 지도 모르겠지만, 부디 읽어봐 주실 수 있나요...?"
   },
   Voice_56321_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해·2"
   },
   Voice_56322_AwakerVoiceContent = {
-    Text = "학생들의 시인 모임에서 지도자가 되어 달라 부탁 받았습니다만... 받아들일 수 없었습니다. 저 같은 게 지도자가 되어도, 그들에게 우울과 실타래망을 안겨줄 뿐이니까..."
+    Text = "학생들의 시인 모임에서 지도자가 되어 달라 부탁 받았습니다만... 받아들일 수 없었습니다. 저 같은 게 지도자가 되어도, 그들에게 우울과 실망을 안겨줄 뿐이니까..."
   },
   Voice_56322_AwakerVoiceTitle = {
     Text = "잡담·미사그 대학에 대해"
@@ -7713,7 +8221,7 @@ local Text_Voice = readonly({
     Text = "잡담·님피아에 대해"
   },
   Voice_56324_UnlockDesc = {
-    Text = "깨어남체「님피아」획득 후 개방"
+    Text = "각성체「님피아」획득 후 개방"
   },
   Voice_56325_AwakerVoiceContent = {
     Text = "한참 전부터, 제 주변엔 「유령」의 기척이 있었습니다. 홀려버린 걸까요... 그 존재는 나날이 제가 가진 세상에 대한 기대를 잃게 만듭니다. 하지만, 혹시 정말로 유령이라고 한다면, 사라진 우유와 물은 어디로 간 걸까요..."
@@ -7740,7 +8248,7 @@ local Text_Voice = readonly({
     Text = "잡담·틴커트에 대해"
   },
   Voice_56328_UnlockDesc = {
-    Text = "깨어남체「틴커트」획득 후 개방"
+    Text = "각성체「틴커트」획득 후 개방"
   },
   Voice_56329_AwakerVoiceContent = {
     Text = "그녀의 춤은 너무나 아름다워서... 설령 그 몸에 둘러진 녹색 불꽃에 타오른다 한들, 무심코 닿고 싶어집니다..."
@@ -7749,7 +8257,7 @@ local Text_Voice = readonly({
     Text = "잡담·리즈에 대해"
   },
   Voice_56329_UnlockDesc = {
-    Text = "깨어남체「리즈」획득 후 개방"
+    Text = "각성체「리즈」획득 후 개방"
   },
   Voice_5632_AwakerVoiceContent = {
     Text = "원질을 흡수하는 대신, 이런 방식을 쓰는군요?"
@@ -7833,7 +8341,7 @@ local Text_Voice = readonly({
     Text = "초월 폭발·2"
   },
   Voice_5639_AwakerVoiceContent = {
-    Text = "적이야? 적이라면, 공격 명령을 내려주세요. \n검은 점액은 적... 그럼, 릴리도 적?"
+    Text = "적이야? 적이라면, 공격 명령을 내려주세요.\n검은 점액은 적…… 그럼, 릴리도 적?"
   },
   Voice_5639_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
@@ -7841,7 +8349,7 @@ local Text_Voice = readonly({
   Voice_5640_AwakerVoiceContent = {
     Text = "토르소 번호 EA307881, 모터 번호 MF311028, 오토마톤 에리카입니다. 잘 부탁드립니다."
   },
-  Voice_5640_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5640_AwakerVoiceTitle = {Text = "각성"},
   Voice_5641_AwakerVoiceContent = {
     Text = "적을 철저히 때려부술 때까지, 전력으로 싸우자고!"
   },
@@ -7851,15 +8359,15 @@ local Text_Voice = readonly({
   Voice_5642_AwakerVoiceContent = {
     Text = "안녕하세요, 저는... 어라? 혹시 내 이름을 알려줄 수 있을까?"
   },
-  Voice_5642_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5642_AwakerVoiceTitle = {Text = "각성"},
   Voice_5643_AwakerVoiceContent = {
-    Text = "학교에 도착한 후에야 나는 자신이 감염된 ‘융식’이라는 병을 이해하게 되었습니다. 그 전에 부모님은 항상 나에게 바다를 멀리하길 바랐는데, 이제 보니 이 감염이 내가 바다와 가까워진 행동과 혹시 확실타래하게 관련이 있는지도 모릅니다…"
+    Text = "학교에 도착한 후에야 나는 자신이 감염된 '융식'이라는 병을 이해하게 되었습니다. 그 전에 부모님은 항상 나에게 바다를 멀리하길 바랐는데, 이제 보니 이 감염이 내가 바다와 가까워진 행동과 혹시 확실하게 관련이 있는지도 모릅니다…"
   },
   Voice_5643_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
   },
   Voice_5644_AwakerVoiceContent = {
-    Text = "널 실타래망시키지는 않을게."
+    Text = "널 실망시키지는 않을게."
   },
   Voice_5644_AwakerVoiceTitle = {
     Text = "조사 개시"
@@ -7901,7 +8409,7 @@ local Text_Voice = readonly({
     Text = "잡담·소렐에 대해"
   },
   Voice_5654_UnlockDesc = {
-    Text = "깨어남체「소렐」획득 후 개방"
+    Text = "각성체「소렐」획득 후 개방"
   },
   Voice_5655_AwakerVoiceContent = {
     Text = "포로가 되어버리면 얼마나 심한 일을 당하게 될지... 후후..."
@@ -7916,7 +8424,7 @@ local Text_Voice = readonly({
   },
   Voice_5657_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_5658_AwakerVoiceContent = {
-    Text = "흐아암... 지루해. 있잖아, 쉴 때 마실타래 허브티는 준비했어?"
+    Text = "흐아암—— 지루해. 있잖아, 쉴 때 마실 허브티는 준비했어?"
   },
   Voice_5658_AwakerVoiceTitle = {
     Text = "조사 성공"
@@ -7928,7 +8436,7 @@ local Text_Voice = readonly({
     Text = "계령·통달"
   },
   Voice_5659_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "계령 등급 7 달성 시 해제"
   },
   Voice_5660_AwakerVoiceContent = {
     Text = "랄랄라~ 랄랄라~♪ 청소 정말 좋아, 깔끔하고 깨끗해지면, 기분이 좋아져~♪"
@@ -7953,7 +8461,7 @@ local Text_Voice = readonly({
   },
   Voice_5664_AwakerVoiceTitle = {Text = "피격·3"},
   Voice_5665_AwakerVoiceContent = {
-    Text = "분노가 타오르다!"
+    Text = "불타오르는 노여움이여!"
   },
   Voice_5665_AwakerVoiceTitle = {
     Text = "특수 스킬·1"
@@ -7968,7 +8476,7 @@ local Text_Voice = readonly({
     Text = "피에 녹아버려."
   },
   Voice_5667_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5668_AwakerVoiceContent = {
     Text = "좋은 도구가 있다면, 싸움에서 이미 절반은 이긴 거야!"
@@ -7987,7 +8495,7 @@ local Text_Voice = readonly({
   },
   Voice_5671_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_5672_AwakerVoiceContent = {
-    Text = "출근율을 유지하면서, 연구나 신인 육성도 해야 하는데... 아무래도 시간 압축 역전 실타래험을 진행할 필요가 있을 것 같네."
+    Text = "출근율을 유지하면서, 연구나 신인 육성도 해야 하는데... 아무래도 시간 압축 역전 실험을 진행할 필요가 있을 것 같네."
   },
   Voice_5672_AwakerVoiceTitle = {
     Text = "계령·숙고"
@@ -8009,16 +8517,16 @@ local Text_Voice = readonly({
     Text = "전투 끝까지!"
   },
   Voice_5675_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5676_AwakerVoiceContent = {
-    Text = "정말 용감하시네요. 이 촉수들을 보고도 광기에 흡수되는 것을 두려워하지 않나요?"
+    Text = "이 촉수들이 무섭지 않은 건가? 네 녀석을 삼키려 하고 있잖아. 뭐, 그 용기는 칭찬해 줄게."
   },
   Voice_5676_AwakerVoiceTitle = {
     Text = "동조율·2"
   },
   Voice_5676_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨 4 달성 시 해제"
   },
   Voice_5677_AwakerVoiceContent = {Text = "아야!"},
   Voice_5677_AwakerVoiceTitle = {Text = "피격·1"},
@@ -8044,16 +8552,16 @@ local Text_Voice = readonly({
     Text = "계령·숙고"
   },
   Voice_5681_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "계령 등급 3 달성 시 해제"
   },
   Voice_5682_AwakerVoiceContent = {
-    Text = "릴리 안에서, 무언가가 깨어나는 것 같아... 따뜻해서, 눈물이 날 것 같은, 그런 무언가가. 엄마, 같이 축하해 줘."
+    Text = "릴리 안에서, 무언가가 깨어나는 것 같아…… 따뜻해서, 눈물이 날 것 같은, 그런 무언가가……\n엄마, 같이 축하해 줘."
   },
   Voice_5682_AwakerVoiceTitle = {
     Text = "계령·개화"
   },
   Voice_5682_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "계령 등급 15 달성 시 해제"
   },
   Voice_5683_AwakerVoiceContent = {
     Text = "엄마랑 같이 있으면, 행복해."
@@ -8062,16 +8570,16 @@ local Text_Voice = readonly({
     Text = "계령·구축"
   },
   Voice_5683_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "계령 등급 11 달성 시 해제"
   },
   Voice_5684_AwakerVoiceContent = {
-    Text = "더는 못 먹겠어, 배가 빵빵해. 이 의식이 끝나면, 릴리는 더 강해질까?"
+    Text = "더는 못 먹겠어… 배가 빵빵해.\n이 의식이 끝나면, 릴리는 더 강해질까?"
   },
   Voice_5684_AwakerVoiceTitle = {
     Text = "계령·응시"
   },
   Voice_5684_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "계령 등급 2 달성 시 해제"
   },
   Voice_5685_AwakerVoiceContent = {
     Text = "나는 바다를 좋아해, 매우 아이러니하지 않을까? 내가 가진 모든 것이 이미 깊은 바다에 가라앉았으니까…"
@@ -8082,7 +8590,7 @@ local Text_Voice = readonly({
   Voice_5686_AwakerVoiceContent = {Text = "조심해!"},
   Voice_5686_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_5687_AwakerVoiceContent = {
-    Text = "싫어하는 것? 딱히 없어. 너는 먼지나 잎사귀를 싫어하니? 그런 것과 똑같아."
+    Text = "싫어하는 것? 딱히 없어. 너는 먼지 한 톨이나 나뭇잎 한 장을 싫어하니? 그런 것과 똑같아."
   },
   Voice_5687_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
@@ -8094,7 +8602,7 @@ local Text_Voice = readonly({
     Text = "잡담·카렌에 대해"
   },
   Voice_5688_UnlockDesc = {
-    Text = "깨어남체「카렌」획득 후 개방"
+    Text = "각성체「카렌」획득 후 개방"
   },
   Voice_5689_AwakerVoiceContent = {
     Text = "주군이 있기에 기사가 있습니다! 자, 뭐든지 말씀해주세요!"
@@ -8138,10 +8646,10 @@ local Text_Voice = readonly({
     Text = "잡담·윙클에 대해"
   },
   Voice_5698_UnlockDesc = {
-    Text = "깨어남체「윙클」획득 후 개방"
+    Text = "각성체「윙클」획득 후 개방"
   },
   Voice_5699_AwakerVoiceContent = {
-    Text = "저는 파괴의 강림을 기다리며, ‘저항’이라는 선택을 생각해 본 적이 없었습니다…… 당신은 저처럼 영혼이 얕은 저를 소멸에서 건너 데려가 주실타래 수 있을까요? 죽음에서 살아남은 세계에서도 여전히 저에게 구원을 베풀어 주시겠습니까……"
+    Text = "저는 파괴의 강림을 기다리며, '저항'이라는 선택을 생각해 본 적이 없었습니다…… 당신은 저처럼 영혼이 얕은 저를 소멸에서 건너 데려가 주실 수 있을까요? 죽음에서 살아남은 세계에서도 여전히 저에게 구원을 베풀어 주시겠습니까……"
   },
   Voice_5699_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -8150,7 +8658,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 10 도달 시 개방"
   },
   Voice_5700_AwakerVoiceContent = {
-    Text = "이미 당신의 사도로 깨어남했으니, 당신의 평안과 기쁨 외에는 아무것도 바라지 않습니다. 이것이 저의 원…으아……아…… 역시, 생존, 생존, 생존, 생존, 살아남아야……"
+    Text = "이미 당신의 사도로 각성했으니, 당신의 평안과 기쁨 외에는 아무것도 바라지 않습니다. 이것이 저의 원…으아……아…… 역시, 생존, 생존, 생존, 생존, 살아남아야……"
   },
   Voice_5700_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -8159,7 +8667,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 8 도달 시 개방"
   },
   Voice_5701_AwakerVoiceContent = {
-    Text = "내 사랑에 빠지지 않는 걸 시켜볼래? 당신이 나를 깨어남시킨 건, 내 품의 온기를 위해 그런 것이 아니었나?"
+    Text = "내 사랑에 빠지지 않는 걸 시켜볼래? 당신이 나를 각성시킨 건, 내 품의 온기를 위해 그런 것이 아니었나?"
   },
   Voice_5701_AwakerVoiceTitle = {
     Text = "동조율·1"
@@ -8202,7 +8710,7 @@ local Text_Voice = readonly({
     Text = "잡담·융식에 대해"
   },
   Voice_5708_AwakerVoiceContent = {
-    Text = "다시 출항하고 싶으신가요? 당신이 제 과거의 실타래수를 신경 쓰지 않는다면, 제가 그렇게 해보겠습니다."
+    Text = "다시 출항하고 싶으신가요? 당신이 제 과거의 실수를 신경 쓰지 않는다면, 제가 그렇게 해보겠습니다."
   },
   Voice_5708_AwakerVoiceTitle = {
     Text = "계령·관찰"
@@ -8244,12 +8752,12 @@ local Text_Voice = readonly({
     Text = "무서워~!"
   },
   Voice_5715_AwakerVoiceTitle = {Text = "방어·1"},
-  Voice_5716_AwakerVoiceContent = {Text = "윽..."},
+  Voice_5716_AwakerVoiceContent = {Text = "으윽..."},
   Voice_5716_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_5717_AwakerVoiceContent = {
     Text = "안녕하세요, 새로운 주인님! 오늘의 메뉴는 민달팽이 푸딩, 개구리 스튜, 그리고 녹염주입니다! 원하시는 걸로 드세요~"
   },
-  Voice_5717_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5717_AwakerVoiceTitle = {Text = "각성"},
   Voice_5718_AwakerVoiceContent = {
     Text = "그것이 본원의 형태로 회귀한 것인가……아니, 내가 상상했던 것과는 조금 다르다. 하지만, 나도 그런 모습이 될 수 있다면 좋겠어……"
   },
@@ -8257,7 +8765,7 @@ local Text_Voice = readonly({
     Text = "잡담·심해 혈통에 대해"
   },
   Voice_5718_UnlockDesc = {
-    Text = "깨어남체「툴루」,「머피」,「미리암」,「골리아」중 하나 획득 후 개방"
+    Text = "각성체「툴루」,「머피」,「미리암」,「골리아」중 하나 획득 후 개방"
   },
   Voice_5719_AwakerVoiceContent = {
     Text = "기회를 기다립니다."
@@ -8288,20 +8796,20 @@ local Text_Voice = readonly({
   },
   Voice_5726_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_5727_AwakerVoiceContent = {
-    Text = "그녀도 가련한 사람으로, 결국 운명에 짓밟히게 될 것입니다. 왜냐하면, 그분이 진정으로 강림하는 순간이 바로 내가 그녀에게 죽음을 선사할 때이기 때문입니다."
+    Text = "불쌍하다고 할 수 있지…… 그녀는 언젠가 운명에 휘말리게 될 텐데. 신께서 잉태하시는 새벽에, 내가 그녀에게 죽음을 선사할 테니 말이야……"
   },
   Voice_5727_AwakerVoiceTitle = {
     Text = "잡담·미리암에 대해"
   },
   Voice_5727_UnlockDesc = {
-    Text = "깨어남체 「미리암」을 획득하면 해금됩니다"
+    Text = "각성체 「미리암」 획득 후 해제"
   },
   Voice_5728_AwakerVoiceContent = {
-    Text = "피로 물들여라!"
+    Text = "신선한 피에 물들여 주마!"
   },
   Voice_5728_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_5729_AwakerVoiceContent = {
-    Text = "복수……!"
+    Text = "원한을 풀어버릴 테다……!"
   },
   Voice_5729_AwakerVoiceTitle = {Text = "스킬·4"},
   Voice_5730_AwakerVoiceContent = {Text = "아파..."},
@@ -8376,13 +8884,13 @@ local Text_Voice = readonly({
   Voice_5749_AwakerVoiceContent = {Text = "으우우."},
   Voice_5749_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_5750_AwakerVoiceContent = {
-    Text = "좋아하는 것? 펠로폰네소스 (Peloponnesus) 전쟁장에서 누군가가 나에게 이 질문을 했었어…… 이미 늦었지, 나는 이런 개인적인 취향을 버렸다."
+    Text = "좋아하는 거 말이냐? 펠로폰네소스 전장에 서 있을 때도 그런 질문 같은 걸 받아본 적이 없는데…… 이제야 와서 그런 걸 물어봐도 말이지, 난 이미 인간의 감각 따위는 버린 지 오래라고."
   },
   Voice_5750_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
   },
   Voice_5751_AwakerVoiceContent = {
-    Text = "쉿... 내가 강해졌다는 사실타래은, 「그녀들」에게 비밀로 해줘."
+    Text = "쉿... 내가 강해졌다는 사실은, 「그녀들」에게 비밀로 해줘."
   },
   Voice_5751_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_5752_AwakerVoiceContent = {
@@ -8403,7 +8911,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 2 도달 시 개방"
   },
   Voice_5755_AwakerVoiceContent = {
-    Text = "당신은 나의 사랑스러운 하인입니다. 나는 알고 있어요, 당신들은 이를 친구, 동료, 동지…라고 부르지만 상관없어요, 당신이 원하는 대로 해도 좋아요."
+    Text = "당신은 내가 아끼는 종복이야. 알고 있어, 너희는 이것을 친구, 동료, 동지라고 부르지… 괜찮아, 모든 건 네 마음대로 해."
   },
   Voice_5755_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
@@ -8448,7 +8956,7 @@ local Text_Voice = readonly({
     Text = "잡담·젠킨에 대해"
   },
   Voice_5760_UnlockDesc = {
-    Text = "깨어남체「젠킨」획득 후 개방"
+    Text = "각성체「젠킨」획득 후 개방"
   },
   Voice_5761_AwakerVoiceContent = {
     Text = "떠날 수 없어……"
@@ -8473,19 +8981,19 @@ local Text_Voice = readonly({
     Text = "잡담·싫어하는 것"
   },
   Voice_5765_AwakerVoiceContent = {
-    Text = "미래를 이 손으로 붙잡을 거야, Tokuli-Li!"
+    Text = "미래를 이 손으로 붙잡을 거야…… Tokuli-Li!"
   },
   Voice_5765_AwakerVoiceTitle = {
     Text = "광기 폭발"
   },
   Voice_5766_AwakerVoiceContent = {
-    Text = "미래를 이 손으로 붙잡을 거야, Tokuli-Li!"
+    Text = "미래를 이 손으로 붙잡을 거야…… Tokuli-Li!"
   },
   Voice_5766_AwakerVoiceTitle = {
     Text = "광기 폭발"
   },
   Voice_5767_AwakerVoiceContent = {
-    Text = "만일 당신이 그의 존재를 감지하기 위해 있다면, 나는 일시적으로 당신의 무례를 용서하겠습니다."
+    Text = "「신명」의 존재를 느끼고 싶었던 거라면, 지금 무례한 짓을 했던 건 용서해 주겠어."
   },
   Voice_5767_AwakerVoiceTitle = {
     Text = "잡담·터치"
@@ -8520,24 +9028,24 @@ local Text_Voice = readonly({
     Text = "떠나지 마!"
   },
   Voice_5774_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5775_AwakerVoiceContent = {Text = "라저ー."},
   Voice_5775_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_5776_AwakerVoiceContent = {
-    Text = "(통증을 느끼는 음성)"
+    Text = "(통증을 삼키는 소리)"
   },
   Voice_5776_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_5777_AwakerVoiceContent = {
-    Text = "(비웃음의 인내심)"
+    Text = "(하찮은 인내심)"
   },
   Voice_5777_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_5778_AwakerVoiceContent = {
-    Text = "(비웃음의 인내심)"
+    Text = "(하찮은 인내심)"
   },
   Voice_5778_AwakerVoiceTitle = {Text = "피격·3"},
   Voice_5779_AwakerVoiceContent = {
-    Text = "(비웃음의 인내심)"
+    Text = "(하찮은 인내심)"
   },
   Voice_5779_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_5780_AwakerVoiceContent = {
@@ -8579,16 +9087,16 @@ local Text_Voice = readonly({
     Text = "초월 폭발·2"
   },
   Voice_57823_AwakerVoiceContent = {
-    Text = "거짓된 사명, 정해진 미래, 끝까지 저항할 거야!"
+    Text = "거짓된 사명, 정해진 미래에…… 끝까지 저항할 거야!"
   },
   Voice_57823_AwakerVoiceTitle = {
-    Text = "초월 폭발"
+    Text = "초월 광기 폭발"
   },
   Voice_57824_AwakerVoiceContent = {
-    Text = "거짓된 사명, 정해진 미래, 끝까지 저항할 거야!"
+    Text = "거짓된 사명, 정해진 미래에…… 끝까지 저항할 거야!"
   },
   Voice_57824_AwakerVoiceTitle = {
-    Text = "초월 폭발·2"
+    Text = "초월 광기 폭발·2"
   },
   Voice_57825_AwakerVoiceContent = {
     Text = "살육의 연회를 즐겨보자고!"
@@ -8606,13 +9114,13 @@ local Text_Voice = readonly({
     Text = "깨달아라, 나의 절망과 분노를!"
   },
   Voice_57827_AwakerVoiceTitle = {
-    Text = "초월 폭발·2"
+    Text = "초월 광기 폭발·2"
   },
   Voice_57828_AwakerVoiceContent = {
     Text = "깨달아라, 나의 절망과 분노를!"
   },
   Voice_57828_AwakerVoiceTitle = {
-    Text = "초월 폭발"
+    Text = "초월 광기 폭발"
   },
   Voice_57829_AwakerVoiceContent = {
     Text = "나와 뒤섞여, 묘목이 되자꾸나."
@@ -8621,13 +9129,13 @@ local Text_Voice = readonly({
     Text = "초월 폭발·2"
   },
   Voice_5782_AwakerVoiceContent = {
-    Text = "저는 오레타에게 말하기가 좀 부끄러웠어요. 제가 그녀가 상상하는 것만큼 어리지 않다는 걸…… 제게 '여동생'이라고 부르지 말라고 설득해 주실타래 수 있을까요?"
+    Text = "저는 오레타에게 말하기가 좀 부끄러웠어요. 제가 그녀가 상상하는 것만큼 어리지 않다는 걸…… 제게 '여동생'이라고 부르지 말라고 설득해 주실 수 있을까요?"
   },
   Voice_5782_AwakerVoiceTitle = {
     Text = "잡담·오레타에 대해"
   },
   Voice_5782_UnlockDesc = {
-    Text = "깨어남체「오레타」획득 후 개방"
+    Text = "각성체「오레타」획득 후 개방"
   },
   Voice_57830_AwakerVoiceContent = {
     Text = "잃어버린 묘소, 르뤼에의 베일은 밝혀졌다."
@@ -8689,9 +9197,7 @@ local Text_Voice = readonly({
   Voice_57839_AwakerVoiceTitle = {
     Text = "초월 폭발"
   },
-  Voice_5783_AwakerVoiceContent = {
-    Text = "물러나세요!"
-  },
+  Voice_5783_AwakerVoiceContent = {Text = "퇴하라!"},
   Voice_5783_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_57840_AwakerVoiceContent = {
     Text = "다함께 가자!"
@@ -8733,13 +9239,13 @@ local Text_Voice = readonly({
     Text = "피의 사슬에 떨고, 피의 사슬에 사라져라!"
   },
   Voice_57846_AwakerVoiceTitle = {
-    Text = "초월 폭발"
+    Text = "초월 광기 폭발"
   },
   Voice_57847_AwakerVoiceContent = {
     Text = "피의 사슬에 떨고, 피의 사슬에 사라져라!"
   },
   Voice_57847_AwakerVoiceTitle = {
-    Text = "초월 폭발·2"
+    Text = "초월 광기 폭발·2"
   },
   Voice_57848_AwakerVoiceContent = {
     Text = "다함께 가자!"
@@ -8792,7 +9298,7 @@ local Text_Voice = readonly({
     Text = "잡담·@2에 대해"
   },
   Voice_5789_UnlockDesc = {
-    Text = "깨어남체「히로」또는「릴리」획득 후 개방"
+    Text = "각성체「히로」또는「릴리」획득 후 개방"
   },
   Voice_5790_AwakerVoiceContent = {
     Text = "숙제는 이미 끝냈지? 지금부터 론디니움시에 갈 건데, 같이 갈래? 응? 수학 숙제를 못 풀겠다고?! 설마 미적분을 이해 못 하는 사람이 있다니... 괜찮으면 도와줄까?"
@@ -8807,7 +9313,7 @@ local Text_Voice = readonly({
     Text = "잡담·다포딜에 대해"
   },
   Voice_5791_UnlockDesc = {
-    Text = "깨어남체 「다포딜」획득 후 개방"
+    Text = "각성체 「다포딜」획득 후 개방"
   },
   Voice_5792_AwakerVoiceContent = {Text = "꺄아!"},
   Voice_5792_AwakerVoiceTitle = {Text = "피격·1"},
@@ -8843,7 +9349,7 @@ local Text_Voice = readonly({
     Text = "잡담·터치"
   },
   Voice_5798_AwakerVoiceContent = {
-    Text = "동물이든, 인간이든, 깨어남체든 신념이 있는 녀석을 좋아해. 전투력이 높은 강자라면 더더욱 좋고."
+    Text = "동물이든, 인간이든, 각성체든 신념이 있는 녀석을 좋아해. 전투력이 높은 강자라면 더더욱 좋고."
   },
   Voice_5798_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -8867,7 +9373,7 @@ local Text_Voice = readonly({
     Text = "잡담·살바도르에 대해"
   },
   Voice_5802_UnlockDesc = {
-    Text = "깨어남체「살바도르」획득 후 개방"
+    Text = "각성체「살바도르」획득 후 개방"
   },
   Voice_5803_AwakerVoiceContent = {
     Text = "마음껏 싸울 수 있다면 만족한다. 설령 패배라고 해도 말이지."
@@ -8882,7 +9388,7 @@ local Text_Voice = readonly({
     Text = "잡담·좋아하는 것"
   },
   Voice_5805_AwakerVoiceContent = {
-    Text = "……나를 기억하게 하지 마…… 엘워스에 갇혀 있던 날들……"
+    Text = "엘워스에서 죄수로 보낸 나날들을…… 떠오르게 하지 말란 말이야……"
   },
   Voice_5805_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
@@ -8898,7 +9404,7 @@ local Text_Voice = readonly({
   Voice_5808_AwakerVoiceContent = {
     Text = "피비린내를 따라 왔는데... 신선한 혈액팩은 있어?"
   },
-  Voice_5808_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5808_AwakerVoiceTitle = {Text = "각성"},
   Voice_5809_AwakerVoiceContent = {
     Text = "음─ ...아그리파도 친구가 많이 있지만, 모두 무서워하는 거 같아. 혹시 아그리파는 친구의 밥을 뺏거나 하는 걸까?"
   },
@@ -8906,7 +9412,7 @@ local Text_Voice = readonly({
     Text = "잡담·아그리파에 대해"
   },
   Voice_5809_UnlockDesc = {
-    Text = "깨어남체「아그리파」획득 후 개방"
+    Text = "각성체「아그리파」획득 후 개방"
   },
   Voice_5810_AwakerVoiceContent = {
     Text = "제 삶에는 오직 춤뿐입니다. 다른 지식을 배우라고 해도 성장하기 어렵습니다. 하지만 모두가 착한 사람들이라, 허영이나 돈 때문에 저를 팔아넘기지 않을 거예요. 그걸 느낍니다."
@@ -8915,13 +9421,13 @@ local Text_Voice = readonly({
     Text = "잡담·미사그 대학에 대해"
   },
   Voice_5811_AwakerVoiceContent = {
-    Text = "겁쟁이, 나와 비슷한 강력한 힘을 가지고 있으면서도 이렇게 스스로를 억누르다니, 이건 자발적으로 목줄을 차는 것과 무엇이 다른가!"
+    Text = "저 애. 나랑 유사한 강한 힘을 손에 넣었으면서도, 일부러 억제한단 말이야? 그게 자신의 목에 쇠사슬을 채우는 거랑 뭔 차이가 있는데?"
   },
   Voice_5811_AwakerVoiceTitle = {
     Text = "잡담·릴리에 대해"
   },
   Voice_5811_UnlockDesc = {
-    Text = "깨어남체「릴리」획득 후 개방"
+    Text = "각성체 「릴리」 획득 후 해제"
   },
   Voice_5812_AwakerVoiceContent = {
     Text = "부족해... 힘을 더..."
@@ -8948,7 +9454,7 @@ local Text_Voice = readonly({
     Text = "잡담·셀레스트에 대해"
   },
   Voice_5816_UnlockDesc = {
-    Text = "깨어남체「셀레스트」획득 후 개방"
+    Text = "각성체「셀레스트」획득 후 개방"
   },
   Voice_5817_AwakerVoiceContent = {
     Text = "거인에게 이길 수 있는 놈따위, 이 세상에 없다고!"
@@ -9022,7 +9528,7 @@ local Text_Voice = readonly({
   Voice_5826_AwakerVoiceContent = {
     Text = "안녕, 오레타야~ 1, 2, 3... 와아, 새로운 아이가 늘었어~ 다들 오레타의 친구가 되고 싶은 거지? 엣? 반대? 오레타가 모두의 친구가 되는 거야? 후후, 그것도 재밌을 것 같네!"
   },
-  Voice_5826_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5826_AwakerVoiceTitle = {Text = "각성"},
   Voice_5827_AwakerVoiceContent = {
     Text = "너희들은 이 작은 장난감을 권총이라고 부르나? 그림자에 숨어 상대방을 기습하는 것밖에 못 하다니, 정말 약자의 무기구나."
   },
@@ -9048,7 +9554,7 @@ local Text_Voice = readonly({
     Text = "잡담·젠킨에 대해"
   },
   Voice_5831_UnlockDesc = {
-    Text = "깨어남체「젠킨」획득 후 개방"
+    Text = "각성체「젠킨」획득 후 개방"
   },
   Voice_5832_AwakerVoiceContent = {
     Text = "저와 주의 재회를 위해 협력해주신 것, 평생 잊지 않겠습니다..."
@@ -9058,7 +9564,7 @@ local Text_Voice = readonly({
     Text = "선율을 그리듯 깎아주겠어!"
   },
   Voice_5833_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5834_AwakerVoiceContent = {
     Text = "저의 소원, 인정해주시는 겁니까?"
@@ -9086,7 +9592,7 @@ local Text_Voice = readonly({
   Voice_5839_AwakerVoiceContent = {
     Text = "살고자 하는 의욕이 혈관을 돌아다니고, 외치며, 지구상의 온갖 곳에 피를 남기고 싶다는 충동에 사로잡히지... 아아, 소란을 피워서 미안해. 나는 타이스. 나를 불러냈다는 건, 벌써 나와 섞일 준비가 되었다는 거지?"
   },
-  Voice_5839_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5839_AwakerVoiceTitle = {Text = "각성"},
   Voice_5840_AwakerVoiceContent = {
     Text = "검은 액체의 괴로움을, 아이기스가 대신 맡아줄 수 있다면 좋았을텐데... 아이기스는... 이 세상에 어울릴 수 없는 존재니까요..."
   },
@@ -9129,13 +9635,13 @@ local Text_Voice = readonly({
     Text = "아파서, 기분 좋아!"
   },
   Voice_5848_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5849_AwakerVoiceContent = {
-    Text = "내 분노를 보시오!"
+    Text = "뼈저리게 한 번 느껴봐!"
   },
   Voice_5849_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5850_AwakerVoiceContent = {
     Text = "이 승리를 시로 읊어보도록 하죠."
@@ -9147,7 +9653,7 @@ local Text_Voice = readonly({
     Text = "커다래져라."
   },
   Voice_5851_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5852_AwakerVoiceContent = {Text = "받아라!"},
   Voice_5852_AwakerVoiceTitle = {Text = "방어·1"},
@@ -9199,24 +9705,24 @@ local Text_Voice = readonly({
     Text = "계령 등급 2 도달 시 개방"
   },
   Voice_5859_AwakerVoiceContent = {
-    Text = "무지한 놈, 왜 나를 깨어남시키려고 하는 거야?"
+    Text = "정말 공과 사를 모르는 녀석이네…… 왜 이렇게까지 끈질기게 부르고 난리야?"
   },
-  Voice_5859_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5859_AwakerVoiceTitle = {Text = "각성"},
   Voice_5860_AwakerVoiceContent = {
-    Text = "나는 신의 어머니가 될 것이다!"
+    Text = "신모로 변모한다!"
   },
   Voice_5860_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5861_AwakerVoiceContent = {
     Text = "큭큭, 이걸로 몇 번째 소환이지...? 어이 인간, \"식사\" 준비는 되어있겠지? 배가 고픈 나는, 뭘 저지를지 알 수 없다고?"
   },
-  Voice_5861_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5861_AwakerVoiceTitle = {Text = "각성"},
   Voice_5862_AwakerVoiceContent = {
     Text = "문 너머로!"
   },
   Voice_5862_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5863_AwakerVoiceContent = {
     Text = "어리석다."
@@ -9264,7 +9770,7 @@ local Text_Voice = readonly({
   Voice_5871_AwakerVoiceContent = {
     Text = "내 이름은 셀레스트. 당신이 바라는 한, 계속 이곳에 있을게."
   },
-  Voice_5871_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5871_AwakerVoiceTitle = {Text = "각성"},
   Voice_5872_AwakerVoiceContent = {
     Text = "이 역류를 맛보도록 해!"
   },
@@ -9294,7 +9800,7 @@ local Text_Voice = readonly({
     Text = "조사 개시"
   },
   Voice_5877_AwakerVoiceContent = {
-    Text = "모든 것을 침식하고 소멸시키는…… 정말 대단한 무기였다. 당시의 내가 그 사실타래을 알았다면…… 후."
+    Text = "만물을 삼키고, 모든 걸 무로 되돌린다라…… 정말 훌륭한 무기가 아닐 수 없네. 과거의 내가 그걸 알고 있었더라면, 이 세상은 지금쯤…… 후후."
   },
   Voice_5877_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
@@ -9345,18 +9851,18 @@ local Text_Voice = readonly({
     Text = "잡담·젠킨에 대해"
   },
   Voice_5889_UnlockDesc = {
-    Text = "깨어남체「젠킨」획득 후 개방"
+    Text = "각성체「젠킨」획득 후 개방"
   },
   Voice_5890_AwakerVoiceContent = {
-    Text = "예배당? 매우 감사하지만, 사실타래 저는 그렇게 옛날식이 아닙니다. 마음속에 언제나 자비로운 신의 가르침을 간직하고 그분의 뜻을 실타래천한다면, 제 영혼은 그분의 영광에서 멀어지지 않을 것입니다."
+    Text = "예배당? 매우 감사하지만, 사실 저는 그렇게 옛날식이 아닙니다. 마음속에 언제나 자비로운 신의 가르침을 간직하고 그분의 뜻을 실천한다면, 제 영혼은 그분의 영광에서 멀어지지 않을 것입니다."
   },
   Voice_5890_AwakerVoiceTitle = {
     Text = "잡담·성당에 대해"
   },
   Voice_5891_AwakerVoiceContent = {
-    Text = "오지에라고 합니다. 당신과 나눈 계약대로, 오늘부터 충실타래한 기사로써, 어떠한 적으로부터든지 당신을 지키겠습니다. 이 맹세, 평생 잊지 않을 겁니다."
+    Text = "오지에라고 합니다. 당신과 나눈 계약대로, 오늘부터 충실한 기사로써, 어떠한 적으로부터든지 당신을 지키겠습니다. 이 맹세, 평생 잊지 않을 겁니다."
   },
-  Voice_5891_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5891_AwakerVoiceTitle = {Text = "각성"},
   Voice_5892_AwakerVoiceContent = {
     Text = "겹눈을 가진 그 깡마른 여자, 스파르타의 버러지들 같은 냄새가 나."
   },
@@ -9364,7 +9870,7 @@ local Text_Voice = readonly({
     Text = "잡담·아그리파에 대해"
   },
   Voice_5892_UnlockDesc = {
-    Text = "깨어남체「아그리파」획득 후 개방"
+    Text = "각성체 「아그리파」 획득 후 해제"
   },
   Voice_5893_AwakerVoiceContent = {
     Text = "좋아하는 것? 물론 좋은 운. 매일 나갈 때마다 좋은 기운을 얻으려고 해요."
@@ -9479,7 +9985,7 @@ local Text_Voice = readonly({
     Text = "어둠에서 도망치겠어."
   },
   Voice_5913_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5914_AwakerVoiceContent = {
     Text = "모험이 이렇게 위험한 거였다니..."
@@ -9494,7 +10000,7 @@ local Text_Voice = readonly({
     Text = "잡담·아이기스에 대해"
   },
   Voice_5915_UnlockDesc = {
-    Text = "깨어남체「아이기스」획득 후 개방"
+    Text = "각성체「아이기스」획득 후 개방"
   },
   Voice_5916_AwakerVoiceContent = {Text = "으읏!"},
   Voice_5916_AwakerVoiceTitle = {Text = "타격·1"},
@@ -9513,7 +10019,7 @@ local Text_Voice = readonly({
     Text = "잡담·젠킨에 대해"
   },
   Voice_5919_UnlockDesc = {
-    Text = "깨어남체「젠킨」획득 후 개방"
+    Text = "각성체「젠킨」획득 후 개방"
   },
   Voice_5920_AwakerVoiceContent = {
     Text = "그 성부가 모든 인간을 구할 수는 없어. 한 명이나 두 명, 운 좋게 구할 수 있을 지는 몰라도, 모든 사람을 늪에서 끌어올리는 건 불가능해... 신앙이 무너졌을 때 그가 어떻게 될지, 정말 기대되네."
@@ -9522,7 +10028,7 @@ local Text_Voice = readonly({
     Text = "잡담·살바도르에 대해"
   },
   Voice_5920_UnlockDesc = {
-    Text = "깨어남체「살바도르」획득 후 개방"
+    Text = "각성체「살바도르」획득 후 개방"
   },
   Voice_5921_AwakerVoiceContent = {
     Text = "당신은 렌티니언의 하수도에서 필요한 모든 것을 찾을 수 있습니다: 연어, 비누, 반쯤 마신 위스키……\n뭐, 제가 왜 이렇게 잘 아냐고요? 저는 오라버니의 시체를 끌고 그 안에서 2.5km나 기어갔어요……"
@@ -9539,7 +10045,7 @@ local Text_Voice = readonly({
   },
   Voice_5923_AwakerVoiceTitle = {Text = "스킬·4"},
   Voice_5924_AwakerVoiceContent = {
-    Text = "전장 밖의 진실타래의 세계를 목격한 후, 한 시절 ‘영웅’의 가치를 의심했지만, 다행히도 당신을 만났습니다. 정직하고 용감하며 흠 없는 당신을 존경합니다. 나는 당신의 휘하에서 세계의 평화와 안정을 위해 전력을 다해 싸우겠습니다. 이번에는 반드시 나의 속죄를 완성하겠습니다."
+    Text = "전장 밖의 진실한 세계를 목격한 후, 한 시절 '영웅'의 가치를 의심했지만, 다행히도 당신을 만났습니다. 정직하고 용감하며 흠 없는 당신을 존경합니다. 나는 당신의 휘하에서 세계의 평화와 안정을 위해 전력을 다해 싸우겠습니다. 이번에는 반드시 나의 속죄를 완성하겠습니다."
   },
   Voice_5924_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -9555,7 +10061,7 @@ local Text_Voice = readonly({
     Text = "이것이 나의 힘이야."
   },
   Voice_5926_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5927_AwakerVoiceContent = {
     Text = "그 알고 있다는 듯한 표정이 싫어. 내가 미쳤다고, 불쌍하다고, 멋대로 생각하고 있겠지? 내가 보기에 너야말로 태양에 눈이 먼 이카루스처럼, 아주 불쌍해 보여."
@@ -9576,7 +10082,7 @@ local Text_Voice = readonly({
     Text = "잡담·행성 밖의 존재에 대해"
   },
   Voice_5929_UnlockDesc = {
-    Text = "깨어남체「윙클」,「틴커트」,「파인트」,「완다」중 하나 획득 후 개방"
+    Text = "각성체「윙클」,「틴커트」,「파인트」,「완다」중 하나 획득 후 개방"
   },
   Voice_5931_AwakerVoiceContent = {Text = "(음성)"},
   Voice_5931_AwakerVoiceTitle = {Text = "피격·3"},
@@ -9589,33 +10095,33 @@ local Text_Voice = readonly({
   Voice_5933_AwakerVoiceContent = {Text = "안돼..."},
   Voice_5933_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_5934_AwakerVoiceContent = {
-    Text = "몬스터가 되어도 상관없다. \n 내가 원하는 것은 처음부터 끝까지 복수의 힘뿐이다."
+    Text = "괴물이 되든 뭔 상관이야. 복수의 힘을 얻을 수 있다면 그걸로 충분한데."
   },
   Voice_5934_AwakerVoiceTitle = {
     Text = "계령·숙고"
   },
   Voice_5934_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "계령 등급 3 달성 시 해제"
   },
   Voice_5935_AwakerVoiceContent = {
-    Text = "상대방을 제거하는 것 외에 당신이 원하는 것이 또 있나요? 대가로 나는 당신의 소원을 이룰 것입니다…물론 능력 범위 안에서."
+    Text = "상대를 부수는 것 말고, 갖고 싶은 거 있나? 답례로 소망 하나를 들어주지…… 물론 내가 할 수 있는 것으로 말이야."
   },
   Voice_5935_AwakerVoiceTitle = {
     Text = "계령·통달"
   },
   Voice_5935_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "계령 등급 7 달성 시 해제"
   },
   Voice_5936_AwakerVoiceContent = {Text = "(음성)"},
   Voice_5936_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_5937_AwakerVoiceContent = {
-    Text = "파트너요?……고려해 보겠습니다. 제가 명확히 결정하기 전까지는 쉽게 죽지 마십시오."
+    Text = "동료? ……한 번 고려해 보지. 그전에 죽지나 마라."
   },
   Voice_5937_AwakerVoiceTitle = {
     Text = "계령·개화"
   },
   Voice_5937_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "계령 등급 15 달성 시 해제"
   },
   Voice_5938_AwakerVoiceContent = {
     Text = "융식은 이미 수백만 명의 삶에 영향을 끼치고 있어. 온 인류의 존망이 우리 손에 달려 있어."
@@ -9638,7 +10144,7 @@ local Text_Voice = readonly({
   Voice_5942_AwakerVoiceContent = {Text = "헤이!"},
   Voice_5942_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_5943_AwakerVoiceContent = {
-    Text = "나는 그분의 왕녀이자 그분의 어머니다. 너는 그분 앞에서 중요하지 않은 개미새끼에 불과하다."
+    Text = "나는 신의 딸이자 어머니이기도 해. 하지만 넌, 신에게 아무 상관도 없는 개미보다 못 한 존재에 불과하네."
   },
   Voice_5943_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
@@ -9650,13 +10156,13 @@ local Text_Voice = readonly({
     Text = "조사 성공"
   },
   Voice_5945_AwakerVoiceContent = {
-    Text = "나에게 가까이 오지 마. 당신은 왕녀의 놀이감이 되고 싶은가, 아니면 신의 탄생의 희생물이 되고 싶은가?"
+    Text = "나한테 다가오지 말라고. 왕녀의 장난감이 되려고 환장했어? 아니면 신께 바쳐질 제물이 되고 싶은 거야?"
   },
   Voice_5945_AwakerVoiceTitle = {
     Text = "동조율·1"
   },
   Voice_5945_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2 달성 시 해제"
   },
   Voice_59463_AwakerVoiceContent = {
     Text = "압도적인 승리를 보여주자고!"
@@ -9671,13 +10177,13 @@ local Text_Voice = readonly({
     Text = "초월 폭발"
   },
   Voice_5946_AwakerVoiceContent = {
-    Text = "나는 당신이 윤리의 질서를 뒤집는 빛나는 순간을 증언하는 사람으로 되는 것을 허락합니다."
+    Text = "네 녀석에게 입회인으로서 윤리가 뒤집히는 이 찬란한 순간을 목도하는 걸 허락해 줄게."
   },
   Voice_5946_AwakerVoiceTitle = {
     Text = "동조율·3"
   },
   Voice_5946_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 달성 시 해제"
   },
   Voice_5947_AwakerVoiceContent = {
     Text = "공동인가? 공중에서 물건 가져오기에도 종종 이런 공동이 생겨요! 카시아가 만든 공동은 이차원으로 연결되는데, 융식의 것도 그럴까요?"
@@ -9686,22 +10192,22 @@ local Text_Voice = readonly({
     Text = "잡담·융식에 대해"
   },
   Voice_5948_AwakerVoiceContent = {
-    Text = "수호자, 나는 신의 어머니의 권능으로 깊은 바다의 왕좌 곁에 당신을 위한 자리를 마련할 것이다. 당신은 파괴 후 재생성의 시대를 증언하게 될 것이다. 감사하라, 이것이 신의 어머니의 약속이다."
+    Text = "수호자. 신모의 권능으로 심해의 옥좌 옆에 네 자리를 하나 마련해 줄게. 그러면 넌 세상이 무너지고 다시 세워지는 모습을 지켜볼 수 있을 테니까. 어서 감격에 벅차라고. 이건 신모로서의 약속이니까."
   },
   Voice_5948_AwakerVoiceTitle = {
     Text = "동조율·5"
   },
   Voice_5948_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨 10 달성 시 해제"
   },
   Voice_5949_AwakerVoiceContent = {
-    Text = "네가 이렇게 공손한 태도를 보여주는 만큼, 내가 답변을 내려주마. 처음에는 물론 갈등도 있었다. 그러나 이제는 내가 깨달았다. 나의 사치스러운 삶이 모두 그분으로부터 비롯되었음을. 죽음은 끝이 아니며, 그분은 나를 다시 탄생시켜 이 비정상적인 순환을 통해 영원한 삶을 누리게 하신다……"
+    Text = "그 예의에 보답해, 네게 하나 답해줄게. 나도 물론 처음에는 반항했지. 하지만, 이 호화로운 생활은 신이 계시기에 가능한 일이란 걸 깨닫고 말았어. 죽음은 끝이 아니라 새로운 시작이라는걸. 그렇기에 신은 다시 나를 낳으셨고, 이런 미친 윤회는 계속 반복되어 가는 거야……"
   },
   Voice_5949_AwakerVoiceTitle = {
     Text = "동조율·4"
   },
   Voice_5949_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨 8 달성 시 해제"
   },
   Voice_5950_AwakerVoiceContent = {
     Text = "그 여자의 소원은 정말이지 꼴사나워. 소멸로부터 살아남을 수 있는 존재는 없어. 설령 그게 신이라 해도 말이야."
@@ -9710,10 +10216,10 @@ local Text_Voice = readonly({
     Text = "잡담·타이스에 대해"
   },
   Voice_5950_UnlockDesc = {
-    Text = "깨어남체「타이스」획득 후 개방"
+    Text = "각성체「타이스」획득 후 개방"
   },
   Voice_5951_AwakerVoiceContent = {
-    Text = "나는 통령이지만, 만능의 존재가 아니니 당연히 실타래수를 저지를 수 있다. 지금 그 여자가 모든 사람을 끌어들인 행동은 내 무심한 실타래수였다… 그래서, 나는 네가 나를 보필해야 한다. 언제든 나의 소환에 응할 수 있도록, 너는 내 침궁에 침상을 두는 것이 허용된다."
+    Text = "나는 통령이지만, 만능의 존재가 아니니 당연히 실수를 저지를 수 있다. 지금 그 여자가 모든 사람을 끌어들인 행동은 내 무심한 실수였다… 그래서, 나는 네가 나를 보필해야 한다. 언제든 나의 소환에 응할 수 있도록, 너는 내 침궁에 침상을 두는 것이 허용된다."
   },
   Voice_5951_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -9722,7 +10228,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 10 도달 시 개방"
   },
   Voice_5952_AwakerVoiceContent = {
-    Text = "너는 재앙에 직면하는 임무를 맡고 있는 거야, 네 나이에겐 정말 무거운 부담이겠구나…… 만약, 처음부터 자신의 미래를 바꿀 수 없다는 걸 알았다면, 그렇게 충실타래하게 임무를 수행했을까? 서두르지 말고, 내가 잠들 때 생각해보렴, 나는 너의 대답이 궁금해."
+    Text = "너는 재앙에 직면하는 임무를 맡고 있는 거야, 네 나이에겐 정말 무거운 부담이겠구나…… 만약, 처음부터 자신의 미래를 바꿀 수 없다는 걸 알았다면, 그렇게 충실하게 임무를 수행했을까? 서두르지 말고, 내가 잠들 때 생각해보렴, 나는 너의 대답이 궁금해."
   },
   Voice_5952_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -9731,7 +10237,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 8 도달 시 개방"
   },
   Voice_5953_AwakerVoiceContent = {
-    Text = "여기를 깨어남시킨 후로는 이미 상당한 시간이 흘렀는데, 네가 나에게서 얻고 싶은 것이 하나도 없나? 신의 계시, 절대적으로 이루어질 예언, 심지어는 가라앉은 대륙의 보물——정말로 알고 싶지 않은 거야?\n흠……기묘한 놈."
+    Text = "여기를 각성시킨 후로는 이미 상당한 시간이 흘렀는데, 네가 나에게서 얻고 싶은 것이 하나도 없나? 신의 계시, 절대적으로 이루어질 예언, 심지어는 가라앉은 대륙의 보물——정말로 알고 싶지 않은 거야?\n흠……기묘한 놈."
   },
   Voice_5953_AwakerVoiceTitle = {
     Text = "동조율·3"
@@ -9761,7 +10267,7 @@ local Text_Voice = readonly({
     Text = "신, 모두에게 공평하다."
   },
   Voice_5956_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5957_AwakerVoiceContent = {
     Text = "알아, 넌 특수한 관객이야. 널 파르르 하고 다른 차원으로 보낼 수는 없지, 안 그러면 큰 문제가 생길 거야. 응, 다른 사람에게 그런 적이 있어? 싫어, 묻지 말아요. 그건 제 비밀이에요!"
@@ -9788,11 +10294,11 @@ local Text_Voice = readonly({
   Voice_5961_AwakerVoiceContent = {Text = "허술해!"},
   Voice_5961_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_5962_AwakerVoiceContent = {
-    Text = "깊은 바다의 성가!"
+    Text = "심해의 성영!"
   },
   Voice_5962_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_5963_AwakerVoiceContent = {
-    Text = "나에게 주어진 것——"
+    Text = "나의 보물이여——"
   },
   Voice_5963_AwakerVoiceTitle = {
     Text = "스킬·1·정해"
@@ -9800,21 +10306,21 @@ local Text_Voice = readonly({
   Voice_5964_AwakerVoiceContent = {
     Text = "여전히 나를 「라모나」라고 생각해준다면, 앞으로도 그 이름으로 불러줘."
   },
-  Voice_5964_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5964_AwakerVoiceTitle = {Text = "각성"},
   Voice_5965_AwakerVoiceContent = {
-    Text = "어떻게, 너도 내 분노를 이용하고 싶은 거야?"
+    Text = "뭐야. 네 녀석도 내 분노를 이용할 생각인가?"
   },
   Voice_5965_AwakerVoiceTitle = {
     Text = "계령·관찰"
   },
   Voice_5965_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "계령 등급 1 달성 시 해제"
   },
   Voice_5966_AwakerVoiceContent = {
     Text = "이치를 밝혀내리."
   },
   Voice_5966_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_5967_AwakerVoiceContent = {
     Text = "손에 넣은 음식은 바로 먹는다! 이게 길거리에서 살아남는 요령이야."
@@ -9853,58 +10359,58 @@ local Text_Voice = readonly({
     Text = "잡담·윙클에 대해"
   },
   Voice_5976_UnlockDesc = {
-    Text = "깨어남체「윙클」획득 후 개방"
+    Text = "각성체「윙클」획득 후 개방"
   },
   Voice_5977_AwakerVoiceContent = {
-    Text = "뒤에서 접근하지 마세요, 목이 부러지고 싶지 않다면."
+    Text = "뒤에서 다가오는 건 하지 말아줬음 좋겠는데. 실수로 목이 부러지는 일은 없었으면 좋겠어서 말이지."
   },
   Voice_5977_AwakerVoiceTitle = {
     Text = "동조율·1"
   },
   Voice_5977_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2 달성 시 해제"
   },
   Voice_5978_AwakerVoiceContent = {
-    Text = "히익! 어째서 길고양이가 돌아다니게 내버려두는 거야!? 사람을 할퀴면 어쩌려고!"
+    Text = "히익—— 아니, 왜 길냥이가 이렇게 마음대로 돌아다니는 건데?! 사람을 할퀴면 어쩌려고!"
   },
   Voice_5978_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
   },
   Voice_5979_AwakerVoiceContent = {
-    Text = "내 눈빛이 불편하게 느껴졌나? 그렇다면 그게 맞아. 바로 그 잔인함 덕분에 연옥에서 살아남을 수 있었다."
+    Text = "내 눈이 표독하게 보인다고? 그걸로 만족해. 이런 난폭함이 지옥에서 살아남은 증거라고 할 수 있으니까."
   },
   Voice_5979_AwakerVoiceTitle = {
     Text = "동조율·3"
   },
   Voice_5979_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 달성 시 해제"
   },
   Voice_5980_AwakerVoiceContent = {
-    Text = "화려한 말은 그만두고, 당신이 나에게서 무엇을 얻고 싶은지 말해봐. 내 이성을 유지하기 위해 힘을 쏟는다면, 분명히 무언가를 수취하고 있겠지."
+    Text = "*소리는 이쯤 해두고. 뭘 원하는데? 나를 이렇게까지 달래려 애쓰는 데는 분명 뭔 목적이 있을 거 아니야?"
   },
   Voice_5980_AwakerVoiceTitle = {
     Text = "동조율·2"
   },
   Voice_5980_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨 4 달성 시 해제"
   },
   Voice_5981_AwakerVoiceContent = {
-    Text = "나의 복수 대상은 언제나 스파르타인이었지만, 이제 그 도시국가조차 존재하지 않아…… 그래도, 네 칼이 되는 것도 나쁘지 않겠어. 나는 겨우 너를 내 동료로 인정하지만, 배신하면 네 심장을 빼낼 거야."
+    Text = "나의 복수 상대는 스파르타인뿐이다. 하지만 그 도시의 존재는 희미해 진지 오래지…… 그래서 지금은 네 녀석의 칼날이 되어 주고 있는 거다. 일단은 동료로 인정은 하겠다만, 만약 배신하면 그 심장을 그대로 도려내 버릴 거니까."
   },
   Voice_5981_AwakerVoiceTitle = {
     Text = "동조율·5"
   },
   Voice_5981_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨 10 달성 시 해제"
   },
   Voice_5982_AwakerVoiceContent = {
-    Text = "나의 이 두 손은 피로 물들었다. 나의 연약한 동족들은 내 복수를 이해하지 못했고, 그들은 뒤에서 내 잔인함, 내 무지, 내 배은망덕을 수군거렸다… 복수는 언제나 단지 나 자신을 위한 것이었으며, 다른 누구와도 관련이 없었다."
+    Text = "이 손은 빨갛게 물들어 있다. 다만 그럼에도 불구하고 같은 혈통의 사람에게 인정받지는 못하고 있지. 나는 잔혹하고 냉정해서 은혜를 모르는 사람이라 불리고는 하더군…… 그래, 맞아. 복수는 언제나 나 자신을 위한 거지, 누구를 위해서 하는 게 아니니까."
   },
   Voice_5982_AwakerVoiceTitle = {
     Text = "동조율·4"
   },
   Voice_5982_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨 8 달성 시 해제"
   },
   Voice_5983_AwakerVoiceContent = {
     Text = "더 많은 강철을 사용해야 합니다."
@@ -9914,12 +10420,12 @@ local Text_Voice = readonly({
     Text = "더 많은 강철을 사용해야 합니다."
   },
   Voice_5984_AwakerVoiceTitle = {Text = "스킬·1"},
-  Voice_5985_AwakerVoiceContent = {Text = "죽어."},
+  Voice_5985_AwakerVoiceContent = {Text = "멸해라."},
   Voice_5985_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_5986_AwakerVoiceContent = {
     Text = "나는... 음, 윙클라고 불러줘. 다들 그렇게 부르니까. 응, 그거면 돼."
   },
-  Voice_5986_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5986_AwakerVoiceTitle = {Text = "각성"},
   Voice_5987_AwakerVoiceContent = {
     Text = "이 몸을 방패로, 주군을 지킨다!"
   },
@@ -9943,13 +10449,13 @@ local Text_Voice = readonly({
   },
   Voice_5990_AwakerVoiceTitle = {Text = "스킬·1"},
   Voice_5991_AwakerVoiceContent = {
-    Text = "판디아......그녀가 이것을 훈련이라고 부르다니? 하하......잠깐 웃고 가야겠어. 인간은 역시 너무 마음이 약해서, 무엇을 해도 마치 놀이처럼 보이네."
+    Text = "판디아… 그녀가 이걸 조교라고 부른다고? 하하… 잠시만 웃게 해줘. 인간은 역시 너무 마음이 여린 것 같아. 무엇을 해도 소꿉놀이처럼 보이니."
   },
   Voice_5991_AwakerVoiceTitle = {
     Text = "잡담·판디아에 대해"
   },
   Voice_5991_UnlockDesc = {
-    Text = "깨어남체「판디아」획득 후 개방"
+    Text = "각성체「판디아」획득 후 개방"
   },
   Voice_5992_AwakerVoiceContent = {
     Text = "다가오지 마!"
@@ -9958,7 +10464,7 @@ local Text_Voice = readonly({
   Voice_5993_AwakerVoiceContent = {
     Text = "다시 소개해달라고? 어쩔 수 없네. 나는 젠킨, 여기는 브라운이야. (찍!) 절대 잊지 마! 우리 이름을 틀리면 이 등불로 잔뜩 두들겨 팰 거니까! (찍!?)"
   },
-  Voice_5993_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_5993_AwakerVoiceTitle = {Text = "각성"},
   Voice_5994_AwakerVoiceContent = {
     Text = "돌아라, 돌아라!"
   },
@@ -9976,7 +10482,7 @@ local Text_Voice = readonly({
   Voice_5997_AwakerVoiceContent = {Text = "흥."},
   Voice_5997_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_5998_AwakerVoiceContent = {
-    Text = "한 점의 돌, 두 개의 조각도, 그리고 태양을 향한 붓꽃 세 송이... 당신이 원하는 모든 것을 창조할 수 있습니다."
+    Text = "필요한 건 약간의 석재, 조각칼 두 자루, 그리고 햇살을 향해 자란 붓꽃 세 송이뿐……그러면 무엇이든 만들어 드릴 수 있어요."
   },
   Voice_5998_AwakerVoiceTitle = {
     Text = "계령·숙고"
@@ -10007,13 +10513,13 @@ local Text_Voice = readonly({
   Voice_6005_AwakerVoiceContent = {Text = "(음성)"},
   Voice_6005_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_6006_AwakerVoiceContent = {
-    Text = "나는 그 소녀가 나와 비슷한 힘을 가지고 있다는 것을 느낄 수 있다. 그녀는 아직 그 힘의 강함을 완전히 이해하지 못하고 있다. 당신 때문에 적절히 그녀를 훈련시켜 주겠습니다."
+    Text = "저 여자애는 나와 비슷한 힘을 가지고 있다는 건 알겠어. 그렇지만 저 아이는 아직 그 힘의 위대함을 잘 몰라. 널 대신해, 여자애는 내가 돌볼 생각이다."
   },
   Voice_6006_AwakerVoiceTitle = {
     Text = "잡담·릴리에 대해"
   },
   Voice_6006_UnlockDesc = {
-    Text = "깨어남체「릴리」획득 후 개방"
+    Text = "각성체 「릴리」획득 후 해제"
   },
   Voice_6007_AwakerVoiceContent = {
     Text = "젠장, 아직도, 아직도 나를 바보 취급하는 거냐?!"
@@ -10039,7 +10545,7 @@ local Text_Voice = readonly({
     Text = "이 힘은 쓰고 싶지 않았는데."
   },
   Voice_6011_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6012_AwakerVoiceContent = {
     Text = "방심하지 마."
@@ -10062,16 +10568,16 @@ local Text_Voice = readonly({
     Text = "잡담·카시아에 대해"
   },
   Voice_6016_UnlockDesc = {
-    Text = "깨어남체「카시아」획득 후 개방"
+    Text = "각성체「카시아」획득 후 개방"
   },
   Voice_6017_AwakerVoiceContent = {
     Text = "스탠바이 OK!♪"
   },
   Voice_6017_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6018_AwakerVoiceContent = {
-    Text = "융식… 부인할 수 없지만, 이 세상에는 권력으로도 조작할 수 없는 것이 확실타래하게 존재한다."
+    Text = "융식… 부인할 수 없지만, 이 세상에는 권력으로도 조작할 수 없는 것이 확실하게 존재한다."
   },
   Voice_6018_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
@@ -10093,7 +10599,7 @@ local Text_Voice = readonly({
     Text = "조사 중단"
   },
   Voice_6022_AwakerVoiceContent = {
-    Text = "이 근육을 떨리게 하라...... 그것은 당신의 목을 베기 위해 항상 준비되어 있다......"
+    Text = "이 근육을 떨게 해 보아라……너의 머리를 베어 낼 그 순간을 늘 기다리고 있으니."
   },
   Voice_6022_AwakerVoiceTitle = {
     Text = "잡담·터치"
@@ -10117,7 +10623,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 15 도달 시 개방"
   },
   Voice_6026_AwakerVoiceContent = {
-    Text = "실타래비아 선생님이 말했어, 누가 뭘 줬다면 꼭 고맙다는 말을 하세요, 라고... 고마워고마워고마워!"
+    Text = "실비아 선생님이 말했어, 누가 뭘 줬다면 꼭 고맙다는 말을 하세요, 라고... 고마워고마워고마워!"
   },
   Voice_6026_AwakerVoiceTitle = {
     Text = "계령·구축"
@@ -10150,9 +10656,9 @@ local Text_Voice = readonly({
     Text = "잡담·싫어하는 것"
   },
   Voice_6030_AwakerVoiceContent = {
-    Text = "바다를 떠도는 작은 물방울이자, 주의 충실타래한 하인... 미리암입니다. 당신께 인사드립니다."
+    Text = "바다를 떠도는 작은 물방울이자, 주의 충실한 하인... 미리암입니다. 당신께 인사드립니다."
   },
-  Voice_6030_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6030_AwakerVoiceTitle = {Text = "각성"},
   Voice_6031_AwakerVoiceContent = {
     Text = "내 차례네."
   },
@@ -10160,7 +10666,7 @@ local Text_Voice = readonly({
   Voice_6032_AwakerVoiceContent = {Text = "이얏!"},
   Voice_6032_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_6033_AwakerVoiceContent = {
-    Text = "놀랐어. 네가 무심하게 던진 한 마디에, 몇 달째 지속되던 슬럼프가 사라졌어."
+    Text = "정말 놀라워... 네가 무심코 던진 한마디가, 몇 달 동안 나를 괴롭히던 창작의 난제를 풀어줬어."
   },
   Voice_6033_AwakerVoiceTitle = {
     Text = "계령·관찰"
@@ -10175,7 +10681,7 @@ local Text_Voice = readonly({
     Text = "잡담·머피에 대해"
   },
   Voice_6034_UnlockDesc = {
-    Text = "깨어남체「머피」획득 후 개방"
+    Text = "각성체「머피」획득 후 개방"
   },
   Voice_6035_AwakerVoiceContent = {
     Text = "심리 치유 대가? 그건 아이들이 지나치게 칭찬한 거야. 나는 그저 할 수 있는 대로 들어주고, 그들의 마음속 우울함을 풀어주는 것뿐이야—항상 그래왔듯이."
@@ -10294,7 +10800,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 8 도달 시 개방"
   },
   Voice_6050_AwakerVoiceContent = {
-    Text = "심사 대기 중인 레포트 13건, 수리 대기 중인 통신기 6대, 은핵 정제 실타래험 관찰 5건... 나를 방해할 정도로 한가하다면, 그 허술한 대뇌피질이라도 늘려보는 게 어때?"
+    Text = "심사 대기 중인 레포트 13건, 수리 대기 중인 통신기 6대, 은핵 정제 실험 관찰 5건... 나를 방해할 정도로 한가하다면, 그 허술한 대뇌피질이라도 늘려보는 게 어때?"
   },
   Voice_6050_AwakerVoiceTitle = {
     Text = "동조율·1"
@@ -10312,7 +10818,7 @@ local Text_Voice = readonly({
     Text = "잠금 해제."
   },
   Voice_6052_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6054_AwakerVoiceContent = {
     Text = "저는 정말 기쁩니다… 당신은 저를 이렇게 편애해 주시네요."
@@ -10363,7 +10869,7 @@ local Text_Voice = readonly({
   },
   Voice_6060_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_6061_AwakerVoiceContent = {
-    Text = "이만큼 했으니 이제 성과를 즐길 차례야? 조금 더 가까이 와봐, 실타래망시키지 않을게~"
+    Text = "이만큼 했으니 이제 성과를 즐길 차례야? 조금 더 가까이 와봐, 실망시키지 않을게~"
   },
   Voice_6061_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -10426,7 +10932,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 1 도달 시 개방"
   },
   Voice_6068_AwakerVoiceContent = {
-    Text = "여기서 멈출 수는 없어..."
+    Text = "여기서 멈출 수는 없어……"
   },
   Voice_6068_AwakerVoiceTitle = {
     Text = "조사 중단"
@@ -10460,7 +10966,7 @@ local Text_Voice = readonly({
   },
   Voice_6075_AwakerVoiceTitle = {Text = "스킬·4"},
   Voice_6076_AwakerVoiceContent = {
-    Text = "저는 항상 한 사람을 기다려왔습니다. 진실타래한 사랑, 고통, 그리고 욕망을 가르쳐줄 수 있는 사람을요. 당신은 저를 만족시킬 수 있나요? 저를 어둠의 감옥에서 구원해 주실타래 수 있나요?"
+    Text = "저는 항상 한 사람을 기다려왔습니다. 진실한 사랑, 고통, 그리고 욕망을 가르쳐줄 수 있는 사람을요. 당신은 저를 만족시킬 수 있나요? 저를 어둠의 감옥에서 구원해 주실 수 있나요?"
   },
   Voice_6076_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -10469,7 +10975,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 10 도달 시 개방"
   },
   Voice_6077_AwakerVoiceContent = {
-    Text = "당신은 진실타래을 알고 싶나요? 나는 감옥을 싫어하고, 어둠을 싫어해서 죽을 것 같아요. 주목받고 싶고, 불타오르고 싶어요…"
+    Text = "당신은 진실을 알고 싶나요? 나는 감옥을 싫어하고, 어둠을 싫어해서 죽을 것 같아요. 주목받고 싶고, 불타오르고 싶어요…"
   },
   Voice_6077_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -10515,7 +11021,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 4 도달 시 개방"
   },
   Voice_6083_AwakerVoiceContent = {
-    Text = "죄송합니다. 또 과거에 잠겨 있었습니다. 그렇게 슬픈 표정은 하지 말아주세요. 저기, 당신의 얘기를 들려주실타래 수 있을까요? 시를 쓰고 싶다는 충동을 느껴본 적은 있으신가요? 당신의 모험, 견문, 기쁨, 슬픔, 그것들이 시냇물이 되어, 마음에서부터 손가락으로 흐르고 있지 않으신가요?"
+    Text = "죄송합니다. 또 과거에 잠겨 있었습니다. 그렇게 슬픈 표정은 하지 말아주세요. 저기, 당신의 얘기를 들려주실 수 있을까요? 시를 쓰고 싶다는 충동을 느껴본 적은 있으신가요? 당신의 모험, 견문, 기쁨, 슬픔, 그것들이 시냇물이 되어, 마음에서부터 손가락으로 흐르고 있지 않으신가요?"
   },
   Voice_6083_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -10533,7 +11039,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 10 도달 시 개방"
   },
   Voice_6085_AwakerVoiceContent = {
-    Text = "시란, 누군가에게 읽히기 위해 만들어진다고 들은 적이 있습니다... 당신의 견해도, 들려주실타래 수 있을까요?"
+    Text = "시란, 누군가에게 읽히기 위해 만들어진다고 들은 적이 있습니다... 당신의 견해도, 들려주실 수 있을까요?"
   },
   Voice_6085_AwakerVoiceTitle = {
     Text = "동조율·1"
@@ -10574,7 +11080,7 @@ local Text_Voice = readonly({
     Text = "광기 폭발·2"
   },
   Voice_6094_AwakerVoiceContent = {
-    Text = "융식 현상 때문에 몸이 두 구나 찌그러졌어. 모든 것이 소멸되기 전까지 밝혀내야 할 게 산더미야. 쉴 틈이 없어… 너도 좀 도와줘. 일단 간단한 실타래험 재료 준비부터 부탁할게. 설마 심부름 하나 못할 정도로 바보는 아니겠지."
+    Text = "융식 현상 때문에 몸이 두 구나 찌그러졌어. 모든 것이 소멸되기 전까지 밝혀내야 할 게 산더미야. 쉴 틈이 없어… 너도 좀 도와줘. 일단 간단한 실험 재료 준비부터 부탁할게. 설마 심부름 하나 못할 정도로 바보는 아니겠지."
   },
   Voice_6094_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -10595,23 +11101,23 @@ local Text_Voice = readonly({
     Text = "잡담·미사그 대학에 대해"
   },
   Voice_6097_AwakerVoiceContent = {
-    Text = "배반은 사람을 몬스터로 만들며, 어느 쪽이든 마찬가지입니다. 그래서 나는 배반자를 증오합니다."
+    Text = "배신은 사람을 괴물로 만들고는 하지. 배신하는 쪽도, 배신 당하는 쪽도 말이야. 그래서 배신을 싫어하는 거다."
   },
   Voice_6097_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
   },
   Voice_60985_AwakerVoiceContent = {
-    Text = "하멜른입니다. 도움이 될 수 있다면, 무엇이든지."
+    Text = "하멜른이라 합니다. 도움이 될 수만 있다면, 무엇이든지."
   },
-  Voice_60985_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_60985_AwakerVoiceTitle = {Text = "각성"},
   Voice_60986_AwakerVoiceContent = {
-    Text = "예전에 저는 음악에 천부적인 재능을 가진 사람을 만난 적이 있습니다. 그가 쓴 협주곡과 교향곡은, 한 번 들으면 잊을 수 없는 것이었죠... 그는, 진정한 천재였습니다."
+    Text = "예전에 저는 음악을 근본적으로 이해하고 있는 사람을 한 명 만난 적이 있습니다. 그가 써내린 협주곡과 교향곡은 한 번 들으면 절대 잊을 수 없는 것이었죠……\n그는 진정한 이름의 천재였습니다."
   },
   Voice_60986_AwakerVoiceTitle = {
     Text = "잡담·친구에 대해"
   },
   Voice_60987_AwakerVoiceContent = {
-    Text = "전략에 시간을 할애하는 건 좋아하지 않습니다. 음악에 비해 예술적인 가치가 떨어지니까요. 하지만, 나아가야 할 길에 문제가 있다면... 지고한 음악을 위해, 저는 모든 모략을 구사하겠습니다."
+    Text = "전략에 시간을 낭비하고 싶지는 않습니다. 음악에 비해 예술적인 가치가 부족하니 말이죠. 하지만, 나아가는 길에 장애물이 존재한다면… 최고의 음악을 위하여, 저는 모든 전략에 힘을 쏟겠습니다."
   },
   Voice_60987_AwakerVoiceTitle = {
     Text = "잡담·전략에 대해"
@@ -10621,47 +11127,47 @@ local Text_Voice = readonly({
   },
   Voice_60988_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_60989_AwakerVoiceContent = {
-    Text = "또입니까... 이 선율은 대체 뭡니까? 지난번에 들은 후로 머릿속에 계속 맴돌아서... 소리가 멈추질 않습니다."
+    Text = "또입니까…… 이 선율은 도대체 뭐죠? 지난번에 들은 후로 머릿속에 계속 맴돌아…… 멈출 생각을 하지 않는군요."
   },
   Voice_60989_AwakerVoiceTitle = {
     Text = "계령·응시"
   },
   Voice_60989_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "계령 등급 2 달성 시 해제"
   },
   Voice_6098_AwakerVoiceContent = {Text = "크읏..."},
   Voice_6098_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_60990_AwakerVoiceContent = {
-    Text = "기술적인 측면에서 보면, 계책을 짜는 것도 오케스트라를 지휘하는 것과 마찬가지입니다. 인간의 감정, 욕망... 그것들은 오선보 위의 음표처럼, 명확하고 순종적으로 제 박자에 맞춰 춤을 춥니다. 음악을 갈고닦는다는 건, 그 모든 것을 이해하는 것과 마찬가지입니다."
+    Text = "기술적인 측면에서 보자면, 전략을 짠다는 것은 오케스트라를 지휘하는 것과 일맥상통한다 볼 수 있습니다. 인간의 감정과 욕망…… 그런 것들은 오선보 위의 음표처럼, 명확하고 순종적으로 제 박자에 맞춰 춤을 추니까요. 음악을 갈고닦는다는 건, 그 모든 것을 이해하는 것과 마찬가지라 할 수 있습니다."
   },
   Voice_60990_AwakerVoiceTitle = {
     Text = "잡담·공통성에 대해"
   },
   Voice_60991_AwakerVoiceContent = {
-    Text = "조금만... 완성까지 아주 조금만 남았는데! 완성하지 못하면, 이 곡을 들려주지 못한다면...!"
+    Text = "조금만 더…… 조금만 더하면 완성할 수 있는데! 완성하지 못한다면, 이 곡을 들려주지 못 한다면!"
   },
   Voice_60991_AwakerVoiceTitle = {
     Text = "계령·구축"
   },
   Voice_60991_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "계령 등급 11 달성 시 해제"
   },
-  Voice_60992_AwakerVoiceContent = {Text = "윽..."},
+  Voice_60992_AwakerVoiceContent = {Text = "윽…"},
   Voice_60992_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_60993_AwakerVoiceContent = {
-    Text = "불쾌하군."
+    Text = "무례하군."
   },
   Voice_60993_AwakerVoiceTitle = {Text = "피격·2"},
-  Voice_60994_AwakerVoiceContent = {Text = "윽..."},
+  Voice_60994_AwakerVoiceContent = {Text = "윽…"},
   Voice_60994_AwakerVoiceTitle = {Text = "피격·3"},
   Voice_60995_AwakerVoiceContent = {
-    Text = "음악은 언어를 초월하고, 문자를 초월하며, 모든 것을 초월합니다. 음악이 완벽하지 않다면, 저는 완벽이란 것을 모릅니다."
+    Text = "음악은 언어와 문자를 넘어 모든 것을 초월하죠. 음악이 완벽하지 않다면, 저는 완벽이라는 것이 무엇을 뜻하는지 잘 이해가 되지 않습니다."
   },
   Voice_60995_AwakerVoiceTitle = {
     Text = "동조율·1"
   },
   Voice_60995_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2 달성 시 해제"
   },
   Voice_60996_AwakerVoiceContent = {
     Text = "박자에 맞춰서."
@@ -10692,13 +11198,13 @@ local Text_Voice = readonly({
     Text = "잡담·작품에 대해"
   },
   Voice_61001_AwakerVoiceContent = {
-    Text = "관악기와 현악기가... 얽히고, 더해지고, 다시 교차한다. 아아, 생각났습니다. 이 곡은 제가 요절한 천재, 추락한 신성을 위해 쓴 레퀴엠입니다."
+    Text = "관악기와 현악기가…… 얽히고, 더해지고, 다시 교차한다. 아아, 생각났습니다. 이 곡은 제가 요절한 천재, 추락한 신성을 위해 쓴 레퀴엠이군요."
   },
   Voice_61001_AwakerVoiceTitle = {
     Text = "계령·통달"
   },
   Voice_61001_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "계령 등급 7 달성 시 해제"
   },
   Voice_61002_AwakerVoiceContent = {
     Text = "음? 저에게 새로운 악장을 보여주고 싶으신 겁니까?"
@@ -10710,7 +11216,7 @@ local Text_Voice = readonly({
     Text = "이 곡으로 영혼을 애도합시다."
   },
   Voice_61003_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_61004_AwakerVoiceContent = {
     Text = "저 녹색 무용수는 궁중 무용단 수석에 걸맞는 우아한 몸놀림을 갖추고 있습니다. 기회가 된다면 함께 공연해보고 싶군요."
@@ -10719,7 +11225,7 @@ local Text_Voice = readonly({
     Text = "잡담·리즈에 대해"
   },
   Voice_61004_UnlockDesc = {
-    Text = "깨어남체「리즈」획득 후 개방"
+    Text = "각성체 「리즈」획득 후 해제"
   },
   Voice_61005_AwakerVoiceContent = {Text = "Arioso."},
   Voice_61005_AwakerVoiceTitle = {Text = "스킬·2"},
@@ -10730,28 +11236,30 @@ local Text_Voice = readonly({
     Text = "잡담·싫어하는 것"
   },
   Voice_61007_AwakerVoiceContent = {
-    Text = "어디선가 아름다운 선율이... 이 근처에 리허설 중인 오케스트라가 있습니까?"
+    Text = "어디선가 아름다운 선율이…… 이 근방에 리허설 중인 오케스트라라도 있는 건가요?"
   },
   Voice_61007_AwakerVoiceTitle = {
     Text = "계령·관찰"
   },
   Voice_61007_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "계령 등급 1 달성 시 해제"
   },
   Voice_61008_AwakerVoiceContent = {Text = "Dal Segno."},
   Voice_61008_AwakerVoiceTitle = {Text = "방어·2"},
   Voice_61009_AwakerVoiceContent = {Text = "Da Capo."},
   Voice_61009_AwakerVoiceTitle = {Text = "방어·1"},
-  Voice_6100_AwakerVoiceContent = {Text = "죽어라!"},
+  Voice_6100_AwakerVoiceContent = {
+    Text = "죽음을 받아들여라!"
+  },
   Voice_6100_AwakerVoiceTitle = {Text = "스킬·1"},
   Voice_61010_AwakerVoiceContent = {
-    Text = "그래, 그래! 이것이야말로 최후의 미사! 음악 그 자체에게 바치는 레퀴엠!"
+    Text = "그래, 그래! 이것이야말로 최후의 미사! 음악 그 자체에게 바치는 레퀴엠이다!"
   },
   Voice_61010_AwakerVoiceTitle = {
     Text = "계령·개화"
   },
   Voice_61010_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "계령 등급 15 달성 시 해제"
   },
   Voice_61011_AwakerVoiceContent = {
     Text = "아, 수호자. 마침 잘 오셨습니다. 이 악장의 해석에 대한 당신의 의견을 묻고 싶습니다."
@@ -10765,13 +11273,13 @@ local Text_Voice = readonly({
   Voice_61012_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_61013_AwakerVoiceTitle = {Text = "스킬·4"},
   Voice_61014_AwakerVoiceContent = {
-    Text = "복잡하게 뒤엉킨 영혼의 비통한 선율... 확신했습니다. 저는 이걸, 어디선가 들어본 적이 있다고."
+    Text = "복잡하게 뒤엉킨 영혼의 비통한 선율…… 확신했습니다, 저는 이걸 어디선가 들어본 적이 있다고 말이죠."
   },
   Voice_61014_AwakerVoiceTitle = {
     Text = "계령·숙고"
   },
   Voice_61014_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "계령 등급 3 달성 시 해제"
   },
   Voice_61015_AwakerVoiceContent = {
     Text = "이성과 질서라는 사다리를 올라, 저는 마침내 하늘의 문을 열었습니다. 하지만 그 문 너머에는 이성도 질서도 존재하지 않았죠. 맞습니다, 진정한 음악이란, 그것들을 초월한 끝에 있는 것입니다."
@@ -10786,13 +11294,13 @@ local Text_Voice = readonly({
     Text = "조사 개시"
   },
   Voice_61017_AwakerVoiceContent = {
-    Text = "당신들의 오케스트라는 엉망진창입니다. 어쩔 수 없군요, 제가 계획을 세워드리죠. 안심하세요, 은상절 전까지 반드시 완벽한 프로그램을 만들어 드리겠습니다."
+    Text = "당신들의 오케스트라는 엉망진창입니다. 어쩔 수 없군요, 제가 계획을 세워드리죠. 안심하세요, 은상절 전까지 반드시 완벽한 연주회로 만들어 드리겠습니다."
   },
   Voice_61017_AwakerVoiceTitle = {
     Text = "잡담·미사그에 대해"
   },
   Voice_61018_AwakerVoiceContent = {
-    Text = "의식의 깊은 곳에서 태어난 곡... 이것을 처음 들은 날을, 지금도 잊을 수 없습니다. 현실타래 세계는 사라지고, 음표와 코드가 빚어낸 순수하고 숭고한 음악만이 저를 가득 채웠습니다."
+    Text = "의식의 깊은 곳에서 잉태한 곡…… 이것을 처음 들은 날이 여전히 머릿속에 지워지지 않습니다. 현실 세계는 사라지고, 음표와 코드가 빚어낸 순수하고 숭고한 음악만이 저를 가득 채워간 순간을 말이죠."
   },
   Voice_61018_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -10803,7 +11311,9 @@ local Text_Voice = readonly({
   Voice_61019_AwakerVoiceTitle = {
     Text = "조사 중단"
   },
-  Voice_6101_AwakerVoiceContent = {Text = "명령."},
+  Voice_6101_AwakerVoiceContent = {
+    Text = "명령이다."
+  },
   Voice_6101_AwakerVoiceTitle = {Text = "타격·2"},
   Voice_61020_AwakerVoiceContent = {
     Text = "보통 이런 권유는 거의 하지 않습니다만, 당신도 시도해보지 않으시겠습니까? 지휘봉을 휘둘러, 악곡에 새로운 생명을 불어넣는 일 말입니다."
@@ -10812,34 +11322,34 @@ local Text_Voice = readonly({
     Text = "동조율·5"
   },
   Voice_61020_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨 10 달성 시 해제"
   },
   Voice_61021_AwakerVoiceContent = {
-    Text = "저는 말보다 음악을 통해 마음을 전하고 싶습니다. 하지만, 당신과의 대화는…수없이 리허설을 거듭한 오케스트라와 같이, 매끄럽고 기분 좋게... 마음을 떨리게 합니다. 음악에 있어서도, 개인적으로도, 당신은 특별한 존재인 것 같습니다."
+    Text = "저는 말보다 음악을 통해 마음을 전하고 싶습니다. 하지만, 당신과의 대화는… 수없이 리허설을 거듭한 오케스트라와 같이, 매끄럽고 기분 좋게… 마음을 떨리게 합니다. 음악에 있어서도, 개인적으로도. 당신은 특별한 존재인 것 같습니다."
   },
   Voice_61021_AwakerVoiceTitle = {
     Text = "동조율·4"
   },
   Voice_61021_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨 8 달성 시 해제"
   },
   Voice_61022_AwakerVoiceContent = {
-    Text = "오케스트라에서는 각 악기마다 호흡을 맞추는 것이 중요합니다. 각각의 파트가 어떻게 들어가고 어떻게 빠지는지에 따라 곡의 인상이 크게 달라지죠. 깨어남체들의 전투가 콘서트라면, 당신의 지휘는 상당히 훌륭합니다."
+    Text = "오케스트라에서는 각 악기마다 호흡을 맞추는 것이 중요합니다. 각각의 파트가 어떻게 들어가고 어떻게 빠지는지에 따라 곡의 인상이 크게 달라지죠. 각성체들의 전투가 연주회라면, 당신의 지휘는 상당히 훌륭합니다."
   },
   Voice_61022_AwakerVoiceTitle = {
     Text = "동조율·3"
   },
   Voice_61022_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 달성 시 해제"
   },
   Voice_61023_AwakerVoiceContent = {
-    Text = "당신도 이 곡을 좋아하십니까? 단 4소절만으로 모티브를 드러내, 관악기가 선율을 밀어 올려, 진정한 주제로 이끈다... 이 혁신적인 구성은 후에 많은 사람들에게 영향을 주어, 수많은 명곡을... 실타래례, 그만 흥분했습니다."
+    Text = "당신도 이 곡을 좋아하십니까? 단 4소절만으로 모티브를 드러내, 관악기가 선율을 밀어 올려 진정한 주제로 이끈다… 이 혁신적인 구성은 후에 많은 사람들에게 영향을 주어, 수많은 명곡을… 실례했습니다, 그만 흥분하는 바람에."
   },
   Voice_61023_AwakerVoiceTitle = {
     Text = "동조율·2"
   },
   Voice_61023_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨 4 달성 시 해제"
   },
   Voice_61024_AwakerVoiceContent = {
     Text = "완벽한 연주였습니다."
@@ -10852,19 +11362,19 @@ local Text_Voice = readonly({
   Voice_61026_AwakerVoiceContent = {Text = "Accent."},
   Voice_61026_AwakerVoiceTitle = {Text = "타격·2"},
   Voice_61027_AwakerVoiceContent = {
-    Text = "누구나 자신만의 선율을 가슴에 품고 있습니다. 그것들은 이성과 육체에 갇혀, 오직 광기 속에서만 완전히 피어날 수 있습니다."
+    Text = "누구나 자신만의 선율을 가슴에 품고 있습니다. 그것들은 이성과 육체에 갇혀, 오직 광기 속에서만 완전히 피어날 수 있죠."
   },
   Voice_61027_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
   },
   Voice_61028_AwakerVoiceContent = {
-    Text = "음악이야말로 진정한 칭송을 받을 가치가 있습니다."
+    Text = "음악이야말로 마음 속에서 우러나는 찬사를 받을 자격이 있죠."
   },
   Voice_61028_AwakerVoiceTitle = {
     Text = "광기 폭발"
   },
   Voice_61029_AwakerVoiceContent = {
-    Text = "음악이야말로 진정한 칭송을 받을 가치가 있습니다."
+    Text = "음악이야말로 마음 속에서 우러나는 찬사를 받을 자격이 있죠."
   },
   Voice_61029_AwakerVoiceTitle = {
     Text = "광기 폭발·2"
@@ -10878,7 +11388,7 @@ local Text_Voice = readonly({
     Text = "초월 폭발"
   },
   Voice_6103_AwakerVoiceContent = {
-    Text = "비명을 지르며 용서를 빌어!"
+    Text = "울부짖어라!"
   },
   Voice_6103_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_61049_AwakerVoiceContent = {
@@ -10908,16 +11418,16 @@ local Text_Voice = readonly({
     Text = "잡담·오지에에 대해"
   },
   Voice_6109_UnlockDesc = {
-    Text = "깨어남체「오지에」획득 후 개방"
+    Text = "각성체「오지에」획득 후 개방"
   },
   Voice_6110_AwakerVoiceContent = {
-    Text = "왕녀에게 접근하지 마."
+    Text = "왕녀에게 손대지 마."
   },
   Voice_6110_AwakerVoiceTitle = {
     Text = "스킬·1·노도"
   },
   Voice_6111_AwakerVoiceContent = {
-    Text = "숙명을 수락하라."
+    Text = "이거야말로 운명이야!"
   },
   Voice_6111_AwakerVoiceTitle = {
     Text = "스킬·1·조수"
@@ -10990,7 +11500,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 1 도달 시 개방"
   },
   Voice_6124_AwakerVoiceContent = {
-    Text = "음... 힘이 꽤 좋은걸."
+    Text = "음… 힘 조절이 적당하고, 손놀림도 괜찮은걸~"
   },
   Voice_6124_AwakerVoiceTitle = {
     Text = "잡담·터치"
@@ -11014,7 +11524,7 @@ local Text_Voice = readonly({
     Text = "잡담·파인트에 대해"
   },
   Voice_6127_UnlockDesc = {
-    Text = "깨어남체「파인트」획득 후 개방"
+    Text = "각성체「파인트」획득 후 개방"
   },
   Voice_6128_AwakerVoiceContent = {
     Text = "국가 부흥의 밑거름이 되어주시죠."
@@ -11038,7 +11548,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 10 도달 시 개방"
   },
   Voice_6132_AwakerVoiceContent = {
-    Text = "나는 과거에 매일 밤까지 일했습니다. 직물 제작, 세탁, 청소, 보모, 심지어 청소부까지... 돈을 벌기 위해 뭐든지 했습니다. 그때는 살아가는 것이 전부였습니다. \n지금은 신선한 음식, 따뜻한 침대, 그리고 당신처럼 친절하신 분이 계셔서... 정말 상상도 못했습니다."
+    Text = "저는 예전에 매일 밤늦게까지 일했어요. 방직, 빨래, 청소, 보모, 심지어 청소부 일까지… 돈만 벌 수 있다면 뭐든지 했죠. 그때는 그저 살아남는 것이 전부였어요.\n지금은 신선한 음식도 있고, 따뜻한 잠자리도 있고, 그리고 당신처럼 마음씨 좋은 나리도 계시고요… 감히 꿈도 꾸지 못했던 일이에요."
   },
   Voice_6132_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -11065,7 +11575,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 4 도달 시 개방"
   },
   Voice_6135_AwakerVoiceContent = {
-    Text = "지금 기분이 정말 좋아요. 뭐, 제가 이미 다른 무언가에 마음을 빼앗겼다고? 헛... 헛소리......어..."
+    Text = "지금 기분이 아주 좋아요. 뭐라고요, 제 정신이 이미 다른 무언가에게 빼앗겼다고요? 터, 터무니없는 소리… 어…"
   },
   Voice_6135_AwakerVoiceTitle = {
     Text = "동조율·1"
@@ -11120,7 +11630,7 @@ local Text_Voice = readonly({
     Text = "잡담·신의 혈맥에 대해"
   },
   Voice_6145_UnlockDesc = {
-    Text = "깨어남체「아이기스」또는「머피」획득 후 개방"
+    Text = "각성체「아이기스」또는「머피」획득 후 개방"
   },
   Voice_6146_AwakerVoiceContent = {
     Text = "주인님의 은혜, 평생 잊지 않을 거에요!"
@@ -11153,19 +11663,19 @@ local Text_Voice = readonly({
     Text = "잡담·터치"
   },
   Voice_6152_AwakerVoiceContent = {
-    Text = "당신의 기도, 확실타래히 들었어."
+    Text = "당신의 기도, 확실히 들었어."
   },
   Voice_6152_AwakerVoiceTitle = {
     Text = "광기 폭발·2"
   },
   Voice_6153_AwakerVoiceContent = {
-    Text = "당신의 기도, 확실타래히 들었어."
+    Text = "당신의 기도, 확실히 들었어."
   },
   Voice_6153_AwakerVoiceTitle = {
     Text = "광기 폭발"
   },
   Voice_6154_AwakerVoiceContent = {
-    Text = "흥, 불경한 자구나."
+    Text = "흥, 네 처지를 제대로 알라고!"
   },
   Voice_6154_AwakerVoiceTitle = {
     Text = "조사 개시"
@@ -11281,7 +11791,7 @@ local Text_Voice = readonly({
   Voice_6173_AwakerVoiceContent = {Text = "으우우."},
   Voice_6173_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_6174_AwakerVoiceContent = {
-    Text = "음, 네 체온은 산호에게 조금 높네. 그래도, 따뜻하고 열기가 느껴져서 좋아."
+    Text = "음! 네 체온은 산호에게 조금 높네. 그래도…… 따뜻하고 뜨거워서, 좋아."
   },
   Voice_6174_AwakerVoiceTitle = {
     Text = "잡담·터치"
@@ -11302,7 +11812,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 8 도달 시 개방"
   },
   Voice_6177_AwakerVoiceContent = {
-    Text = "나는 과거에 이런 고민에 빠져본 적이 있습니다: 고통이 생명 자체보다 더 길다면? 그렇다면 고문받는 깨어남보다 평온한 영원한 잠이 더 행복할까요? 깨어남 이후에도 한동안 그 속에 빠져있었지만, 당신이 이 피난처를 가져다주실타래 때까지……"
+    Text = "나는 과거에 이런 고민에 빠져본 적이 있습니다: 고통이 생명 자체보다 더 길다면? 그렇다면 고문받는 각성보다 평온한 영원한 잠이 더 행복할까요? 각성 이후에도 한동안 그 속에 빠져있었지만, 당신이 이 피난처를 가져다주실 때까지……"
   },
   Voice_6177_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -11341,7 +11851,7 @@ local Text_Voice = readonly({
   Voice_6181_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_6182_AwakerVoiceContent = {Text = "아"},
   Voice_6182_AwakerVoiceTitle = {Text = "피격·3"},
-  Voice_6183_AwakerVoiceContent = {Text = "야!"},
+  Voice_6183_AwakerVoiceContent = {Text = "얍!"},
   Voice_6183_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_6184_AwakerVoiceContent = {Text = "아"},
   Voice_6184_AwakerVoiceTitle = {Text = "피격·4"},
@@ -11364,7 +11874,7 @@ local Text_Voice = readonly({
   Voice_6190_AwakerVoiceContent = {
     Text = "살롱을 방문한 손님께는, 최고의 대접을 해드리죠. ...하지만 입장료로, 상응하는 비밀을, 말해주셔야만 한답니다."
   },
-  Voice_6190_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6190_AwakerVoiceTitle = {Text = "각성"},
   Voice_6191_AwakerVoiceContent = {
     Text = "새로운 것들을 좋아합니다. 천년의 여행에서 저는 많은 흥미로운 혁신과 발명을 보았습니다. 예를 들어, 시의 형식, 영화의 화면 등이 있습니다. 인간은 정말 재미있는 생명체네요."
   },
@@ -11378,12 +11888,12 @@ local Text_Voice = readonly({
     Text = "잡담·다포딜에 대해"
   },
   Voice_6192_UnlockDesc = {
-    Text = "깨어남체 「다포딜」획득 후 개방"
+    Text = "각성체 「다포딜」 획득 후 해제"
   },
   Voice_6195_AwakerVoiceContent = {
     Text = "짐의 잠을 깨운 것은, 네놈인가?"
   },
-  Voice_6195_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6195_AwakerVoiceTitle = {Text = "각성"},
   Voice_6196_AwakerVoiceContent = {
     Text = "신성? 오직 어리석은 자만이 그런 허상에 목숨을 맡길 것이다. 신성에게 의존하기보다는 어떻게 강해질지 더 생각해 보세요."
   },
@@ -11391,13 +11901,13 @@ local Text_Voice = readonly({
     Text = "잡담·싫어하는 것"
   },
   Voice_6197_AwakerVoiceContent = {
-    Text = "어떤 격투사의 주인도, 불과 저열한 벌레일 뿐이다."
+    Text = "뭐가 검투사의 주인이라는 거냐. 저급한 애*끼만 못 한데?"
   },
   Voice_6197_AwakerVoiceTitle = {
     Text = "잡담·아그리파에 대해"
   },
   Voice_6197_UnlockDesc = {
-    Text = "깨어남체「아그리파」획득 후 개방"
+    Text = "각성체 「아그리파」 획득 후 해제"
   },
   Voice_6198_AwakerVoiceContent = {
     Text = "이긴다면, 자손 번영의 재료를 받아갈게."
@@ -11422,7 +11932,7 @@ local Text_Voice = readonly({
     Text = "잡담·머피에 대해"
   },
   Voice_6201_UnlockDesc = {
-    Text = "깨어남체「머피」획득 후 개방"
+    Text = "각성체「머피」획득 후 개방"
   },
   Voice_6202_AwakerVoiceContent = {
     Text = "승리의 영광을 당신께 바치겠습니다."
@@ -11449,7 +11959,7 @@ local Text_Voice = readonly({
     Text = "잡담·파인트에 대해"
   },
   Voice_6206_UnlockDesc = {
-    Text = "깨어남체「파인트」획득 후 개방"
+    Text = "각성체「파인트」획득 후 개방"
   },
   Voice_6207_AwakerVoiceContent = {
     Text = "틴커트는 은혜를 잊지 않고 갚는 것이 중요하다고 했습니다. 그래서, 나의 힘닿는 곳이라면 무엇이든 도와드릴 것입니다……"
@@ -11532,7 +12042,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 11 도달 시 개방"
   },
   Voice_6220_AwakerVoiceContent = {
-    Text = "나는 보았다… 그분이 우물 아래의 다크에서 기어올라오며, 수많은 눈이 육알에서 나타났다. 그것들은 나를 응시하며, 나를… 미로의 신이라고 불렀다."
+    Text = "저는 보았어요… 그것이 우물 아래의 어둠에서 기어 올라오는 것을. 살덩이 알 위로 무수한 눈동자가 떠오르고 있었어요. 그 눈들이 저를 바라보며… 미궁의 신이라고 부르더군요."
   },
   Voice_6220_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -11583,7 +12093,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 4 도달 시 개방"
   },
   Voice_6226_AwakerVoiceContent = {
-    Text = "응? 엄마, 안아줘... 음... 따뜻해..."
+    Text = "응? 엄마, 안아줘…… 음, 따뜻해……"
   },
   Voice_6226_AwakerVoiceTitle = {
     Text = "잡담·터치"
@@ -11601,13 +12111,13 @@ local Text_Voice = readonly({
   },
   Voice_6229_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_6230_AwakerVoiceContent = {
-    Text = "매번 배신자들이 무릎을 꿇고 울며 용서를 빌던 모습을 떠올릴 때마다 나는 한결 편안함을 느끼고, 마음속의 불꽃도 약간 사그라지는 것 같다."
+    Text = "그 배신자들이 무릎을 꿇으며 울고불고 애원하던 초라한 모습을 떠올리면 기분이 좀 나아지곤 해. 이 가슴에 깃든 분노의 불길도 그때만큼은 얌전해지지."
   },
   Voice_6230_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
   },
   Voice_6231_AwakerVoiceContent = {
-    Text = "선주가 저를 집에서 데려가 항해의 성녀라는 사명을 부여했다. 그때부터 제 생명의 의미는 더 이상 스스로 통제할 수 없게 되었다. 누군가 말하기로, 적어도 이 두 번째 깨어남체로서의 삶에서는 자신의 소원을 위해 살아야 한다고 했다… 나를 도와줄 수 있겠습니까? 나를 자기중심적으로 만들어 주고, 저의 소원을 찾아주세요."
+    Text = "선주가 저를 집에서 데려가 항해의 성녀라는 사명을 부여했다. 그때부터 제 생명의 의미는 더 이상 스스로 통제할 수 없게 되었다. 누군가 말하기로, 적어도 이 두 번째 각성체로서의 삶에서는 자신의 소원을 위해 살아야 한다고 했다… 나를 도와줄 수 있겠습니까? 나를 자기중심적으로 만들어 주고, 저의 소원을 찾아주세요."
   },
   Voice_6231_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -11618,7 +12128,7 @@ local Text_Voice = readonly({
   Voice_6232_AwakerVoiceContent = {
     Text = "아그리파야. 네게 볼일은 없어. 하지만 내 검투사가 되고 싶은 거라면, 이야기는 달라지지."
   },
-  Voice_6232_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6232_AwakerVoiceTitle = {Text = "각성"},
   Voice_6233_AwakerVoiceContent = {
     Text = "타비……우리가 상상한 것보다 훨씬 위험해. 내가 없을 때는 그녀를 매우 조심해야 해."
   },
@@ -11641,7 +12151,7 @@ local Text_Voice = readonly({
     Text = "자유롭게 반짝이세요!"
   },
   Voice_6237_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6238_AwakerVoiceContent = {
     Text = "내 모든 것을 걸고."
@@ -11660,7 +12170,7 @@ local Text_Voice = readonly({
   },
   Voice_6241_AwakerVoiceTitle = {Text = "스킬·1"},
   Voice_6242_AwakerVoiceContent = {
-    Text = "미소와 예의는 나와 다른 사람 사이에 거리를 유지하고 무미건조한 일상으로부터 멀어지게 도와주는 갑옷입니다. 제 진실타래한 모습......저는 당신께 보여드리는 것을 꺼리지 않아요."
+    Text = "미소와 예의는 일종의 갑옷이에요. 나와 다른 사람들 사이에 거리를 두고, 지루한 번거로움에서 나를 지켜 주죠. 그리고 나의 진짜 모습은……보여 드려도 괜찮아요."
   },
   Voice_6242_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -11669,7 +12179,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 8 도달 시 개방"
   },
   Voice_6243_AwakerVoiceContent = {
-    Text = "생각들이 하얀 석회질로 쌓이고, 아름다운 산호로 씻겨나갑니다. 그것들은 저와 하나가 되어, 제 맥박이 뛰고 있습니다...... 당신은 듣고 싶으신가요?"
+    Text = "생각들이 쌓여 하얀 석회질이 되고, 다시 씻겨 아름다운 산호가 되었어요. 그것들은 나와 하나로의 융합을 이루고, 그 안에서는 내 맥박이 뛰고 있죠……들어 보실래요?"
   },
   Voice_6243_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -11751,7 +12261,7 @@ local Text_Voice = readonly({
     Text = "잡담·미리암에 대해"
   },
   Voice_6259_UnlockDesc = {
-    Text = "깨어남체「미리암」획득 후 개방"
+    Text = "각성체 「미리암」 획득 후 해제"
   },
   Voice_6260_AwakerVoiceContent = {
     Text = "왜 강해지고 싶은가? 내 부족에서는 약자는 옷을 벗기고, 머리카락을 밀어버리며, 당신이 상상할 수 있는 가장 더러운 모욕을 받게 된다—약자가 되는 대가는 모든 사람이 감당할 수 있는 것이 아니다."
@@ -11766,7 +12276,7 @@ local Text_Voice = readonly({
     Text = "행운의 여신이여!"
   },
   Voice_6261_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6262_AwakerVoiceContent = {
     Text = "역시... 인간의 힘에는 한계가 있나 보네."
@@ -11796,7 +12306,7 @@ local Text_Voice = readonly({
     Text = "원하는 대로 날뛰어 봐!"
   },
   Voice_6265_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6266_AwakerVoiceContent = {Text = "꺄아!"},
   Voice_6266_AwakerVoiceTitle = {Text = "피격·3"},
@@ -11826,19 +12336,19 @@ local Text_Voice = readonly({
     Text = "조사 성공"
   },
   Voice_6274_AwakerVoiceContent = {
-    Text = "빈민가에서 온 도둑이 있는 것 같네요. 게다가 토실타래토실타래한 쥐까지 데리고 있다던데... 후후, 주인님을 위해 더러운 것들을 치워보도록 하죠!"
+    Text = "빈민가에서 온 도둑이 있다고 들었어요. 게다가 토실토실한 쥐까지 데리고 있다던데요? 호호호호... 하늘을 대신해 도를 행하여, 주인님을 위해 화근을 뿌리 뽑아 드릴게요!"
   },
   Voice_6274_AwakerVoiceTitle = {
     Text = "잡담·젠킨에 대해"
   },
   Voice_6274_UnlockDesc = {
-    Text = "깨어남체「젠킨」획득 후 개방"
+    Text = "각성체「젠킨」획득 후 개방"
   },
   Voice_6275_AwakerVoiceContent = {
     Text = "이봐요, 깊게 숨 쉬기—"
   },
   Voice_6275_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6276_AwakerVoiceContent = {
     Text = "재미있군. 너의 힘이 날이 갈 수록 성장하고 있어. 이대로 점점 강해진다면, 언젠가 그 녀석에게... 크흠... 내가 무슨 생각을... 너같은 약소한 생물에게 기대하다니."
@@ -11859,7 +12369,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 10 도달 시 개방"
   },
   Voice_6278_AwakerVoiceContent = {
-    Text = "흥... 라모나 녀석이, 왜 너를 파트너로 인정한 건지, 아직도 이해할 수가 없군. 확실타래히 너는 강하지만, 여전히 내 적수는 아니야."
+    Text = "흥... 라모나 녀석이, 왜 너를 파트너로 인정한 건지, 아직도 이해할 수가 없군. 확실히 너는 강하지만, 여전히 내 적수는 아니야."
   },
   Voice_6278_AwakerVoiceTitle = {
     Text = "동조율·2"
@@ -11941,9 +12451,9 @@ local Text_Voice = readonly({
     Text = "계령 등급 15 도달 시 개방"
   },
   Voice_6289_AwakerVoiceContent = {
-    Text = "...흥, 분수도 모르는 녀석. 이 나를 그렇게 간단히 묶어둘 수 있을 리가 없잖아?"
+    Text = "……흥, 분수도 모르는 녀석 같으니. 이 나를 그렇게 간단히 묶어둘 수 있을 리가 없잖아?"
   },
-  Voice_6289_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6289_AwakerVoiceTitle = {Text = "각성"},
   Voice_6290_AwakerVoiceContent = {
     Text = "제발…… 당신들은 제 여동생 젠킨을 보셨나요? 그녀는 쥐를 데리고 다니는, 조금 사나운 여자아이예요. 저는 그것을 착각하지 않았어요."
   },
@@ -11957,7 +12467,7 @@ local Text_Voice = readonly({
     Text = "지원해 주셔서 감사합니다."
   },
   Voice_6292_AwakerVoiceTitle = {Text = "승격·1"},
-  Voice_6293_AwakerVoiceContent = {Text = "라저ー."},
+  Voice_6293_AwakerVoiceContent = {Text = "라저—."},
   Voice_6293_AwakerVoiceTitle = {Text = "스킬·1"},
   Voice_6294_AwakerVoiceContent = {
     Text = "부디 즐겨주시길."
@@ -11970,7 +12480,7 @@ local Text_Voice = readonly({
   Voice_6296_AwakerVoiceContent = {
     Text = "신입 수호자인가? 전력을 다해봐. 내 상대가 될 자격이 있는지 보자고."
   },
-  Voice_6296_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6296_AwakerVoiceTitle = {Text = "각성"},
   Voice_6297_AwakerVoiceContent = {
     Text = "나는 평화주의자지만, 「그녀들」은 아닌 것 같아..."
   },
@@ -11994,13 +12504,13 @@ local Text_Voice = readonly({
   Voice_6301_AwakerVoiceContent = {
     Text = "준비는 됐으려나? 카시아의 마술쇼가 시작할거야! 집중해서 봐줘, 간다~! It's show time~!"
   },
-  Voice_6301_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6301_AwakerVoiceTitle = {Text = "각성"},
   Voice_6302_AwakerVoiceContent = {Text = "Tokuli-Li."},
   Voice_6302_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_6303_AwakerVoiceContent = {Text = "하!"},
   Voice_6303_AwakerVoiceTitle = {Text = "방어·2"},
   Voice_6304_AwakerVoiceContent = {
-    Text = "나는 실타래비아에게서 당신의 일정표를 받았는데, 이건 신입에게 너무 가혹합니다. 당신들이 올바른 일을 하고 있다는 것은 이해하지만, 신병에게 과중한 부담을 지우는 것은 팀에 불필요한 문제를 일으킬 수 있습니다. \n 당신이 신병이 아니라고 했나요? 아니, 나는 당신의 눈빛에서 많은 일을 아직 경험하지 못했다는 것을 알 수 있습니다."
+    Text = "나는 실비아에게서 당신의 일정표를 받았는데, 이건 신입에게 너무 가혹합니다. 당신들이 올바른 일을 하고 있다는 것은 이해하지만, 신병에게 과중한 부담을 지우는 것은 팀에 불필요한 문제를 일으킬 수 있습니다. \n 당신이 신병이 아니라고 했나요? 아니, 나는 당신의 눈빛에서 많은 일을 아직 경험하지 못했다는 것을 알 수 있습니다."
   },
   Voice_6304_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -12009,7 +12519,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 8 도달 시 개방"
   },
   Voice_6305_AwakerVoiceContent = {
-    Text = "직무를 다하지 못한 제 모습이 싫습니다. 앗, 위로받고 싶은 건 아니에요! 과거의 실타래수가 있었기에 지금 주군께 도움이 되고 있다, 그렇게 생각하고 있으니까요."
+    Text = "직무를 다하지 못한 제 모습이 싫습니다. 앗, 위로받고 싶은 건 아니에요! 과거의 실수가 있었기에 지금 주군께 도움이 되고 있다, 그렇게 생각하고 있으니까요."
   },
   Voice_6305_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
@@ -12021,7 +12531,7 @@ local Text_Voice = readonly({
     Text = "잡담·살바도르에 대해"
   },
   Voice_6306_UnlockDesc = {
-    Text = "깨어남체「살바도르」획득 후 개방"
+    Text = "각성체「살바도르」획득 후 개방"
   },
   Voice_6307_AwakerVoiceContent = {
     Text = "시간이 얼마 남지 않았어. 출격하자."
@@ -12030,19 +12540,19 @@ local Text_Voice = readonly({
     Text = "조사 개시"
   },
   Voice_6308_AwakerVoiceContent = {
-    Text = "쉽게 꺼지는 촛불, 검은 빵, 치마단의 실타래밥…… 특별한 이유는 없지만, 이런 것들이 싫은 건 당연하지 않은가?"
+    Text = "쉽게 꺼지는 촛불, 검은 빵, 치마단의 실밥…… 특별한 이유는 없지만, 이런 것들이 싫은 건 당연하지 않은가?"
   },
   Voice_6308_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
   },
   Voice_6309_AwakerVoiceContent = {
-    Text = "성녀인 이 몸 앞에, 무릎을 꿇어라!"
+    Text = "성녀인 이 몸 앞에, 무릎을 꿇거라!"
   },
   Voice_6309_AwakerVoiceTitle = {
     Text = "광기 폭발"
   },
   Voice_6310_AwakerVoiceContent = {
-    Text = "성녀인 이 몸 앞에, 무릎을 꿇어라!"
+    Text = "성녀인 이 몸 앞에, 무릎을 꿇거라!"
   },
   Voice_6310_AwakerVoiceTitle = {
     Text = "광기 폭발·2"
@@ -12120,13 +12630,13 @@ local Text_Voice = readonly({
   Voice_6327_AwakerVoiceContent = {
     Text = "당신과 저의 만남은, 모두 신의 뜻입니다. 재앙을 쫓는 창백한 불꽃이여... 고통받는 사람들을 구하기 위해서라면, 저는 기꺼이 당신의 힘이 되겠습니다."
   },
-  Voice_6327_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6327_AwakerVoiceTitle = {Text = "각성"},
   Voice_6328_AwakerVoiceContent = {
-    Text = "피 한방울 남기지 않고 짜내주겠어!"
+    Text = "피 한 방울 남기지 않고 모조리 짜내주마!"
   },
   Voice_6328_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_6329_AwakerVoiceContent = {
-    Text = "시도해 본 적이 있나? 융해진흙을 직접 몸에 주입해 보는 거 말이야. 검은색 점액은 독사처럼 당신의 심장으로 올라가고, 그 다음...빵! 당신의 몸은 따뜻한 액체로 터져버릴 거야. 역겹지만, 매우 효과적이다."
+    Text = "융식액을 몸에 직접 부어 본 적 있나요? 검은 점액이 살무사처럼 온몸을 휘감고 심장까지 파고들어요. 그러다… 펑! 당신의 몸은 따뜻한 액체 덩어리로 터져 버리죠. 역겹지만, 효과는 확실해요."
   },
   Voice_6329_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
@@ -12144,7 +12654,7 @@ local Text_Voice = readonly({
     Text = "잡담·노틸라에 대해"
   },
   Voice_6331_UnlockDesc = {
-    Text = "깨어남체「노틸라」획득 후 개방"
+    Text = "각성체「노틸라」획득 후 개방"
   },
   Voice_6332_AwakerVoiceContent = {
     Text = "우리 사이의 관계? 물어볼 필요 있니? 정확히 네가 상상하는 그런 관계야?"
@@ -12159,7 +12669,7 @@ local Text_Voice = readonly({
     Text = "조사 개시"
   },
   Voice_6334_AwakerVoiceContent = {
-    Text = "너의 눈 밑의 그림자가 또 진해졌어...... 그렇게 고생할 필요는 없는데. 너도 나처럼 여유를 즐길 줄 알아야 해."
+    Text = "또 다크서클이 짙어졌네요… 왜 그렇게 애를 쓰세요? 저처럼 여유로운 시간을 즐기는 법을 배워야 해요."
   },
   Voice_6334_AwakerVoiceTitle = {
     Text = "계령·응시"
@@ -12177,7 +12687,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 1 도달 시 개방"
   },
   Voice_6336_AwakerVoiceContent = {
-    Text = "좋다...... 원래 모습에 가까워지고 있다."
+    Text = "좋아요… 원래의 모습에 가까워지고 있어요."
   },
   Voice_6336_AwakerVoiceTitle = {
     Text = "계령·구축"
@@ -12186,7 +12696,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 11 도달 시 개방"
   },
   Voice_6337_AwakerVoiceContent = {
-    Text = "이것은 「녹색 부패」와 맞설 수 있는 힘입니다... 당신은 건드리지 말아야 할 것을 건드렸어. 나는 다시는 당신을 떠나게 하지 않을 거야."
+    Text = "이것은 「녹색 부패」에 맞설 수 있는 힘이에요… 당신은 건드려서는 안 될 것을 건드렸어요. 그리고 이제 저는 당신을 다시는 놓아주지 않을 거예요."
   },
   Voice_6337_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -12195,7 +12705,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 15 도달 시 개방"
   },
   Voice_6338_AwakerVoiceContent = {
-    Text = "쉿......새벽 강가의 아침 빛, 아마도 처음 보는 것이겠죠? 이것은 당신의 충성에 대한 보상입니다."
+    Text = "쉿… 새벽 계곡의 노을빛, 아마 처음 보시는 거죠? 이건 당신의 충성에 대한 보상이에요."
   },
   Voice_6338_AwakerVoiceTitle = {
     Text = "계령·숙고"
@@ -12230,7 +12740,7 @@ local Text_Voice = readonly({
   Voice_6342_AwakerVoiceContent = {
     Text = "처, 처음 뵙겠습니다. 아, 아이기스에요... 저, 저는 신경쓰지 말아주세요!"
   },
-  Voice_6342_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6342_AwakerVoiceTitle = {Text = "각성"},
   Voice_6343_AwakerVoiceContent = {
     Text = "아직 내가 「라몬나」라면, 우리는 여전히 파트너겠지?"
   },
@@ -12238,18 +12748,18 @@ local Text_Voice = readonly({
     Text = "잡담·수호자에 대해"
   },
   Voice_6344_AwakerVoiceContent = {
-    Text = "다크서클이 심한 그 아가씨가, 「영원히 햇빛 아래에서 사는」 방법을 제게 물어본 적이 있어요……확실타래히, 두 세계를 오가며 이동하면 되긴 하죠. 그런데 그녀는 어떻게 해도 차원 터널에 발을 들이려 하지 않더라고요……정말 난감해요."
+    Text = "다크서클이 심한 그 아가씨가, 「영원히 햇빛 아래에서 사는」 방법을 제게 물어본 적이 있어요……확실히, 두 세계를 오가며 이동하면 되긴 하죠. 그런데 그녀는 어떻게 해도 차원 터널에 발을 들이려 하지 않더라고요……정말 난감해요."
   },
   Voice_6344_AwakerVoiceTitle = {
     Text = "잡담·윙클에 대해"
   },
   Voice_6344_UnlockDesc = {
-    Text = "깨어남체「윙클」획득 후 개방"
+    Text = "각성체「윙클」획득 후 개방"
   },
   Voice_6345_AwakerVoiceContent = {
     Text = "판디아의 낙원에 어서와! 채찍으로 맞을 준비는 됐어?"
   },
-  Voice_6345_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6345_AwakerVoiceTitle = {Text = "각성"},
   Voice_6346_AwakerVoiceContent = {
     Text = "신께서 당신을 인정하신 이상, 저는 당신을 적으로 보지 않습니다."
   },
@@ -12263,7 +12773,7 @@ local Text_Voice = readonly({
     Text = "잡담·노틸라에 대해"
   },
   Voice_6347_UnlockDesc = {
-    Text = "깨어남체「노틸라」획득 후 개방"
+    Text = "각성체「노틸라」획득 후 개방"
   },
   Voice_6348_AwakerVoiceContent = {
     Text = "모험이란 건, 이야기에 쓰여있는 것처럼 재미있는 법이네! 그 이야기는... 무슨 제목이었더라?"
@@ -12359,7 +12869,7 @@ local Text_Voice = readonly({
     Text = "잡담·툴루에 대해"
   },
   Voice_6361_UnlockDesc = {
-    Text = "깨어남체「툴루」획득 후 개방"
+    Text = "각성체「툴루」획득 후 개방"
   },
   Voice_6362_AwakerVoiceContent = {
     Text = "역겹다！"
@@ -12368,7 +12878,7 @@ local Text_Voice = readonly({
   Voice_6363_AwakerVoiceContent = {Text = "짜증나!"},
   Voice_6363_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_6364_AwakerVoiceContent = {
-    Text = "같이 바다를 보러 가지 않으실타래래요? 페브르도 괜찮아요. 제가 안내를 해드릴게요.... 당신이 가고 싶은 곳이라면, 세상의 끝까지 함께할게요."
+    Text = "같이 바다를 보러 가지 않으실래요? 페브르도 괜찮아요. 제가 안내를 해드릴게요.... 당신이 가고 싶은 곳이라면, 세상의 끝까지 함께할게요."
   },
   Voice_6364_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -12413,13 +12923,13 @@ local Text_Voice = readonly({
     Text = "계령 등급 2 도달 시 개방"
   },
   Voice_6369_AwakerVoiceContent = {
-    Text = "그것이 그의 조각인가? 좋아 보인다, 왕의 위엄이 느껴진다."
+    Text = "그놈이 신의 파편이라고? 왕의 위엄이 있어서 나쁘지는 않아보이네."
   },
   Voice_6369_AwakerVoiceTitle = {
     Text = "잡담·툴루에 대해"
   },
   Voice_6369_UnlockDesc = {
-    Text = "깨어남체 「툴루」를 획득하면 해금됩니다"
+    Text = "각성체 「툴루」 획득 후 해제"
   },
   Voice_6370_AwakerVoiceContent = {
     Text = "이, 이 이상은 안돼... 바, 발견되고 말거야!"
@@ -12446,13 +12956,13 @@ local Text_Voice = readonly({
     Text = "잡담·좋아하는 것"
   },
   Voice_6375_AwakerVoiceContent = {
-    Text = "그는 유능한 전사이니, 저도 「동료」라고 인정하고 있습니다... 「동료」의 정의가 이상하다, 라니, 자세히 말씀해주실타래 수 있을까요."
+    Text = "그는 유능한 전사이니, 저도 「동료」라고 인정하고 있습니다... 「동료」의 정의가 이상하다, 라니, 자세히 말씀해주실 수 있을까요."
   },
   Voice_6375_AwakerVoiceTitle = {
     Text = "잡담·골리아에 대해"
   },
   Voice_6375_UnlockDesc = {
-    Text = "깨어남체「골리아」획득 후 개방"
+    Text = "각성체「골리아」획득 후 개방"
   },
   Voice_6378_AwakerVoiceContent = {
     Text = "유성아……"
@@ -12520,13 +13030,13 @@ local Text_Voice = readonly({
   Voice_6388_AwakerVoiceContent = {Text = "Boom—"},
   Voice_6388_AwakerVoiceTitle = {Text = "타격·2"},
   Voice_6389_AwakerVoiceContent = {
-    Text = "자기 자신을 속이지 마세요. 정신적인 족쇄 역시 족쇄이며, 공정하다고 할 수 없습니다."
+    Text = "자기 자신을 속이는 건 그만두는 게 좋을 거다. 마음을 사슬로 묶는 그 행동이 정의라 생각하는 건 아니겠지?"
   },
   Voice_6389_AwakerVoiceTitle = {
     Text = "잡담·미사그 대학에 대해"
   },
   Voice_6390_AwakerVoiceContent = {
-    Text = "이걸로 나도 깨어남체에 가까워졌을까? 수호자, 나를 제대로 지켜봐 줘."
+    Text = "이걸로 나도 각성체에 가까워졌을까? 수호자, 나를 제대로 지켜봐 줘."
   },
   Voice_6390_AwakerVoiceTitle = {
     Text = "계령·구축"
@@ -12571,31 +13081,31 @@ local Text_Voice = readonly({
     Text = "계령 등급 2 도달 시 개방"
   },
   Voice_6395_AwakerVoiceContent = {
-    Text = "나는 그들에게도 인생이 뒤집히고, 모든 것을 잃고, 수많은 사람들에게 밟히는 맛을 느끼게 할 것이다."
+    Text = "모든 것을 잃고, 이리저리 짓밟혀 나락으로 간 인생이 과연 어떤 것인지 똑똑히 맛보게 해주지."
   },
   Voice_6395_AwakerVoiceTitle = {
     Text = "계령·구축"
   },
   Voice_6395_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "계령 등급 11 달성 시 해제"
   },
   Voice_6396_AwakerVoiceContent = {
-    Text = "나의 수치, 내가 잃은 모든 것…… 나는 그들에게 대가를 치르게 만들겠다, 그들 모두에게."
+    Text = "내가 겪어온 굴욕과 잃은 모든 대가를…… 한 사람도 남김없이, 그들에게 치러주도록 하겠다."
   },
   Voice_6396_AwakerVoiceTitle = {
     Text = "계령·개화"
   },
   Voice_6396_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "계령 등급 15 달성 시 해제"
   },
   Voice_6397_AwakerVoiceContent = {
-    Text = "얼마나 달콤한 증오인가, 원수의 피로 곁들인다면, 그것은 세상에서 가장 맛있는 요리가 될 것이다."
+    Text = "이 얼마나 감미로운 증오인가. 원수가 내뿜는 피까지 더해진다면, 어떤 접시든 세상 최고의 미식으로 변모할 테지."
   },
   Voice_6397_AwakerVoiceTitle = {
     Text = "계령·숙고"
   },
   Voice_6397_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "계령 등급 3 달성 시 해제"
   },
   Voice_6398_AwakerVoiceContent = {
     Text = "앗! 뒤에서 오지 말아줘!"
@@ -12604,19 +13114,19 @@ local Text_Voice = readonly({
     Text = "잡담·터치"
   },
   Voice_6399_AwakerVoiceContent = {
-    Text = "뜨거운 불꽃이 내 가슴에서 타오르고…… 그렇다, 나는 결코 잊지 않았고, 잊을 수도 없다."
+    Text = "타오르는 불길이 가슴속에서 들끓고 있다…… 그래, 난 한 번도 잊은 적이 없었던 거야. ……잊을 수가 없지."
   },
   Voice_6399_AwakerVoiceTitle = {
     Text = "계령·응시"
   },
   Voice_6399_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "계령 등급 2 달성 시 해제"
   },
   Voice_6400_AwakerVoiceContent = {
     Text = "시의 마음을, 풀어주리."
   },
   Voice_6400_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6401_AwakerVoiceContent = {Text = "(경음)"},
   Voice_6401_AwakerVoiceTitle = {Text = "피격·1"},
@@ -12669,13 +13179,13 @@ local Text_Voice = readonly({
     Text = "복수의 파도는 멈추지 않는다!"
   },
   Voice_6413_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6414_AwakerVoiceContent = {
     Text = "피로 적셔라!"
   },
   Voice_6414_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6415_AwakerVoiceContent = {Text = "야!"},
   Voice_6415_AwakerVoiceTitle = {Text = "타격·1"},
@@ -12769,7 +13279,7 @@ local Text_Voice = readonly({
     Text = "전력을 다할게."
   },
   Voice_6435_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6436_AwakerVoiceContent = {
     Text = "오늘은 뭘 하고 놀 거야?"
@@ -12778,7 +13288,7 @@ local Text_Voice = readonly({
     Text = "조사 개시"
   },
   Voice_6437_AwakerVoiceContent = {
-    Text = "지하실타래에는 물이 많고, 부드럽고 차가운 느낌이에요. 그래서 제 몸은 항상 수증기로 둘러싸여 있어요…… 마치 하늘과 땅 사이에서 제가 유일한 육체인 것 같아요. 가끔은 정말 물에 녹아들고 싶어요. \n하지만 그렇게 되면 저는 더 이상 존재하지 않게 되고, 당신을 만나지도 못할 거예요."
+    Text = "지하실에는 물이 많고, 부드럽고 차가운 느낌이에요. 그래서 제 몸은 항상 수증기로 둘러싸여 있어요…… 마치 하늘과 땅 사이에서 제가 유일한 육체인 것 같아요. 가끔은 정말 물에 녹아들고 싶어요. \n하지만 그렇게 되면 저는 더 이상 존재하지 않게 되고, 당신을 만나지도 못할 거예요."
   },
   Voice_6437_AwakerVoiceTitle = {
     Text = "동조율·3"
@@ -12787,7 +13297,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 6 도달 시 개방"
   },
   Voice_6438_AwakerVoiceContent = {
-    Text = "비밀을 하나 알려드릴게요...... 사실타래 저는 피를 싫어합니다. 그 색깔도, 그 맛도 싫습니다. 하지만 저는 그것 없이는 살 수 없어요. \n...... 저는 피를 식도로 삼켰다가 다시 전부 토해냅니다...... 저는 저 자신을 혐오합니다."
+    Text = "비밀을 하나 알려 드릴게요……사실 저는 피를 싫어해요. 그 색깔도, 그 맛도 싫어요. 하지만 저는 피 없이는 살 수 없어요.\n……저는 선혈을 식도로 삼켰다가, 다시 전부 토해 내요……저 자신이 역겨워요."
   },
   Voice_6438_AwakerVoiceTitle = {
     Text = "동조율·2"
@@ -12805,7 +13315,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 2 도달 시 개방"
   },
   Voice_6440_AwakerVoiceContent = {
-    Text = "내 상상 속에서는 용감한 기사가 나를 어둠에서 끄집어내고 쇠사슬로 나를 묶습니다. 그는 나를 때리거나, 욕하거나, 나에게 무슨 일이든 할 수 있습니다—고통이 바로 내가 살아 있음을 증명합니다. \n당신은 제 기사가 되어주실타래 의향이 있으신가요?"
+    Text = "내 상상 속에서는 용감한 기사가 나를 어둠에서 끄집어내고 쇠사슬로 나를 묶습니다. 그는 나를 때리거나, 욕하거나, 나에게 무슨 일이든 할 수 있습니다—고통이 바로 내가 살아 있음을 증명합니다. \n당신은 제 기사가 되어주실 의향이 있으신가요?"
   },
   Voice_6440_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -12867,7 +13377,7 @@ local Text_Voice = readonly({
     Text = "스킬·광란 1"
   },
   Voice_6451_AwakerVoiceContent = {
-    Text = "이렇게 하지 마......"
+    Text = "그러지 마세요…"
   },
   Voice_6451_AwakerVoiceTitle = {
     Text = "스킬·우울 1"
@@ -12972,7 +13482,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 11 도달 시 개방"
   },
   Voice_6463_AwakerVoiceContent = {
-    Text = "이 지경이 되었으니 진짜 실타래력을 발휘해야겠죠? 사건 현장은 어디인가요? 모든 운을 태우더라도 기한 내에 용의자를 반드시 잡아오겠습니다！"
+    Text = "이 지경이 되었으니 진짜 실력을 발휘해야겠죠? 사건 현장은 어디인가요? 모든 운을 태우더라도 기한 내에 용의자를 반드시 잡아오겠습니다！"
   },
   Voice_6463_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -12981,7 +13491,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 15 도달 시 개방"
   },
   Voice_6464_AwakerVoiceContent = {
-    Text = "아이야, 너에게 이렇게 많은 도움을 받았으니, 몇 가지 비밀을 알려줘야겠어: 사실타래, 나는 아마 이 세상에서 가장 운이 없는 사람일 거야."
+    Text = "아이야, 너에게 이렇게 많은 도움을 받았으니, 몇 가지 비밀을 알려줘야겠어: 사실, 나는 아마 이 세상에서 가장 운이 없는 사람일 거야."
   },
   Voice_6464_AwakerVoiceTitle = {
     Text = "계령·숙고"
@@ -13022,22 +13532,22 @@ local Text_Voice = readonly({
     Text = "잡담·좋아하는 것"
   },
   Voice_6470_AwakerVoiceContent = {
-    Text = "픽맨과 함께 흥미로운 설치 미술을 작업하고 있어. 같이 예술의 탈구축과 추상, 표상주의에 대해 의논하면서... 어머, 오레타? 왜 쓰러져 있어?"
+    Text = "픽맨과 함께 흥미로운 설치 미술을 작업하고 있어. 시각적 원시주의를 해체하고, 추상적 표상주의를 재구성하는 방법을 탐구하는 중이야... 어머, 오레타? 왜 쓰러져 있어?"
   },
   Voice_6470_AwakerVoiceTitle = {
     Text = "잡담·오레타에 대해"
   },
   Voice_6470_UnlockDesc = {
-    Text = "깨어남체「오레타」획득 후 개방"
+    Text = "각성체「오레타」획득 후 개방"
   },
   Voice_6471_AwakerVoiceContent = {
-    Text = "웃어줬으면 해? 싱긋ー! 릴리, 웃고 있어?"
+    Text = "웃어줬으면 좋겠어? 싱긋—!\n릴리, 웃고 있어?"
   },
   Voice_6471_AwakerVoiceTitle = {
     Text = "잡담·미소에 대해"
   },
   Voice_6472_AwakerVoiceContent = {
-    Text = "정말 신선하네, 나는 평등한 우정을 얻게 되다니. \n하지만…… 널 지배할 권리를 조금 남겨두고 싶어, 우리 사이의 한 점 재미로 말이야. 오늘 밤 내 침실타래로 와봐, 인간들 사이의 감정에 대해 아직 배워야 할 것이 많거든……"
+    Text = "정말 신선하네, 나는 평등한 우정을 얻게 되다니. \n하지만…… 널 지배할 권리를 조금 남겨두고 싶어, 우리 사이의 한 점 재미로 말이야. 오늘 밤 내 침실로 와봐, 인간들 사이의 감정에 대해 아직 배워야 할 것이 많거든……"
   },
   Voice_6472_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -13184,7 +13694,7 @@ local Text_Voice = readonly({
     Text = "자유 의지 속으로!"
   },
   Voice_6496_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6497_AwakerVoiceContent = {
     Text = "싫어하는 것 말이냐... 역시, 어중간하게 포기하는 녀석이지. 그런 놈이 눈앞에 보인다면 때려죽여버릴지도 몰라."
@@ -13222,18 +13732,18 @@ local Text_Voice = readonly({
   Voice_6504_AwakerVoiceContent = {Text = "자!"},
   Voice_6504_AwakerVoiceTitle = {Text = "방어·2"},
   Voice_6505_AwakerVoiceContent = {
-    Text = "물론 알지, 그건 나의 다른 면이니까. 하지만 그녀가 왜 저항하는 거지? 선택받은 자가 되는 운명을 받아들이고. 원하는 것을 쉽게 얻을 수 있는데?"
+    Text = "이게 바로 다른 나라는 건 알고 있어. 그런데, 왜 저항하기를 선택한 거지? 택한 자의 운명을 받아들인다면, 바라는 모든 걸 손에 넣을 수 있을 텐데."
   },
   Voice_6505_AwakerVoiceTitle = {
     Text = "잡담·머피에 대해"
   },
   Voice_6505_UnlockDesc = {
-    Text = "깨어남체 「머피」 획득 후 개방"
+    Text = "각성체 「머피」 획득 후 해제"
   },
   Voice_6506_AwakerVoiceContent = {
     Text = "반가워요, 다포딜이라고 합니다. 어떤 손님과의 거래로, 당신께 협력하게 되었어요. 제가 뭘 하면 될지, 말씀해주시겠어요? 어머나... 그 주문은 조금 비싸답니다?"
   },
-  Voice_6506_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6506_AwakerVoiceTitle = {Text = "각성"},
   Voice_6507_AwakerVoiceContent = {
     Text = "*소리 없이* 뭐 하는 거야! 네 손을 자르겠다고!"
   },
@@ -13268,14 +13778,14 @@ local Text_Voice = readonly({
     Text = "재앙 강림!"
   },
   Voice_6514_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6515_AwakerVoiceContent = {Text = "주세요."},
   Voice_6515_AwakerVoiceTitle = {Text = "타격·2"},
   Voice_6516_AwakerVoiceContent = {
     Text = "...음, 이름은... 생각나지 않아. 아, 그래! 내 이름은 「24」, 그 사람들은 날 그렇게 불러... 안돼! 나오지 마! 지금은 안돼...!"
   },
-  Voice_6516_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6516_AwakerVoiceTitle = {Text = "각성"},
   Voice_6517_AwakerVoiceContent = {
     Text = "보입니다..."
   },
@@ -13303,7 +13813,7 @@ local Text_Voice = readonly({
     Text = "조사 중단"
   },
   Voice_6522_AwakerVoiceContent = {
-    Text = "매번 당신을 보면 당신이 나에게 가한 무형의 족쇄가 생각납니다. 당신이 살아있는 것만으로도 이미 제가 최대로 참는 것입니다."
+    Text = "네 녀석의 낯짝을 보고 있으면, 내게 걸린 눈에 보이지 않는 족쇄가 떠오른다. 널 살려 두는 게 내 최대한의 양보란 걸 알고는 있으라고."
   },
   Voice_6522_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
@@ -13321,7 +13831,7 @@ local Text_Voice = readonly({
     Text = "조사 성공"
   },
   Voice_6525_AwakerVoiceContent = {
-    Text = "목적지 없는 여행을 좋아해. 늪, 묘지, 병동, 폐허가 된 성... 그런 곳에 가면, 항상 예상치 못한 수확을 얻을 수 있거든."
+    Text = "나는 어슬렁거리는 걸 좋아해. 목적 없이 그냥 돌아다니는 거. 늪, 묘지, 병동, 폐허가 된 성... 그런 곳에서는, 언제나 뜻밖의 기쁨을 얻을 수 있거든."
   },
   Voice_6525_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -13357,19 +13867,19 @@ local Text_Voice = readonly({
     Text = "잡담·타이스에 대해"
   },
   Voice_6530_UnlockDesc = {
-    Text = "깨어남체「타이스」획득 후 개방"
+    Text = "각성체「타이스」획득 후 개방"
   },
   Voice_6531_AwakerVoiceContent = {
-    Text = "아... 고마워."
+    Text = "아… 고맙다."
   },
   Voice_6531_AwakerVoiceTitle = {
     Text = "계령·관찰"
   },
   Voice_6531_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "계령 등급 1 달성 시 해제"
   },
   Voice_6532_AwakerVoiceContent = {
-    Text = "너, 인재를 보는 눈이 있네."
+    Text = "좋아... 너, 사람을 알아보는 눈을 가졌구나."
   },
   Voice_6532_AwakerVoiceTitle = {
     Text = "계령·관찰"
@@ -13378,7 +13888,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 1 도달 시 개방"
   },
   Voice_6533_AwakerVoiceContent = {
-    Text = "카렌의 고향은, 호수 가운데에 있는 돌로 된 마을이에요. 정말 아름다운 곳이에요!\n 부푼 상현달이 뜰 때마다, 모두들 화염 속에서 조용히 춤추고, 제사를 지냈어요...\n사실타래 카렌이 처음 대학에 왔을 때는, 매일 밤 고향이 그리워져서 항상 울었어요. 하지만 지금은 새로운 집에서 새로운 가족들이 생겼으니, 정말 행복해요!"
+    Text = "카렌의 고향은, 호수 가운데에 있는 돌로 된 마을이에요. 정말 아름다운 곳이에요!\n 부푼 상현달이 뜰 때마다, 모두들 화염 속에서 조용히 춤추고, 제사를 지냈어요...\n사실 카렌이 처음 대학에 왔을 때는, 매일 밤 고향이 그리워서 이불 속에서 몰래 울곤 했어요. 하지만 지금은 새로운 집과 새로운 가족이 생겼으니, 모든 게 좋아졌어요!"
   },
   Voice_6533_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -13411,7 +13921,7 @@ local Text_Voice = readonly({
   Voice_6540_AwakerVoiceContent = {Text = "꺄악!"},
   Voice_6540_AwakerVoiceTitle = {Text = "피격·3"},
   Voice_6541_AwakerVoiceContent = {
-    Text = "라모나 양의 검술은 제 방식과 많이 다릅니다. 만약 주군께서, 제게 실타래력을 갈고닦을 기회를 주신다면... 무, 물론 제 실타래력을 기르기 위해서 말입니다!"
+    Text = "라모나 양의 검술은 제 방식과 많이 다릅니다. 만약 주군께서, 제게 실력을 갈고닦을 기회를 주신다면... 무, 물론 제 실력을 기르기 위해서 말입니다!"
   },
   Voice_6541_AwakerVoiceTitle = {
     Text = "동조율·2"
@@ -13435,7 +13945,7 @@ local Text_Voice = readonly({
     Text = "잡담·수호자에 대해"
   },
   Voice_6544_AwakerVoiceContent = {
-    Text = "제가 배운 \"기사의 일곱 가지 미덕\"에 관심이 있으십니까? 정말 기쁩니다! 아, 크흠... 실타래례했습니다. 음, 주군께서 괜찮으시다면, 기꺼이 상대해드리겠습니다!"
+    Text = "제가 배운 \"기사의 일곱 가지 미덕\"에 관심이 있으십니까? 정말 기쁩니다! 아, 크흠... 실례했습니다. 음, 주군께서 괜찮으시다면, 기꺼이 상대해드리겠습니다!"
   },
   Voice_6544_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -13444,7 +13954,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 8 도달 시 개방"
   },
   Voice_6545_AwakerVoiceContent = {
-    Text = "사실타래, 저는 기사라고 말할 자격이 없습니다. 끔찍한 역병으로부터도, 침입자로부터도 전의 주인을 지켜내지 못했습니다. 이렇게 보잘것없는 저를 신뢰해 주셔서....정말 영광입니다. 이번에야말로 기사의 이름에 부끄럽지 않도록, 이 목숨을 걸고 당신을 지키겠습니다."
+    Text = "사실, 저는 기사라고 말할 자격이 없습니다. 끔찍한 역병으로부터도, 침입자로부터도 전의 주인을 지켜내지 못했습니다. 이렇게 보잘것없는 저를 신뢰해 주셔서....정말 영광입니다. 이번에야말로 기사의 이름에 부끄럽지 않도록, 이 목숨을 걸고 당신을 지키겠습니다."
   },
   Voice_6545_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -13497,7 +14007,7 @@ local Text_Voice = readonly({
     Text = "잡담·아이들에 대해"
   },
   Voice_6555_UnlockDesc = {
-    Text = "깨어남체「아이기스」,「젠킨」,「릴리」,「머피」,「카렌」,「오지에」 중 하나 획득 후 개방"
+    Text = "각성체「아이기스」,「젠킨」,「릴리」,「머피」,「카렌」,「오지에」 중 하나 획득 후 개방"
   },
   Voice_6556_AwakerVoiceContent = {
     Text = "선물은 감사히 받을게요."
@@ -13579,26 +14089,26 @@ local Text_Voice = readonly({
     Text = "계령 등급 11 도달 시 개방"
   },
   Voice_6568_AwakerVoiceContent = {
-    Text = "이 힘으로 배신자를 단죄해주겠어."
+    Text = "이 힘으로 배신자를 단죄해 주겠어."
   },
   Voice_6568_AwakerVoiceTitle = {Text = "승격·2"},
   Voice_6569_AwakerVoiceContent = {
-    Text = "아아... 고마워."
+    Text = "아… 고맙다."
   },
   Voice_6569_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_6570_AwakerVoiceContent = {
     Text = "수호자라니, 바보같은 농담이네. 슬슬 그 말도 안 되는 꿈에서 깨는 게 어때?"
   },
-  Voice_6570_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6570_AwakerVoiceTitle = {Text = "각성"},
   Voice_6571_AwakerVoiceContent = {
-    Text = "복수의 피가 끓어오른다..."
+    Text = "복수의 피가 끓어오른다…"
   },
   Voice_6571_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_6572_AwakerVoiceContent = {
     Text = "일할 시간이다!"
   },
   Voice_6572_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6573_AwakerVoiceContent = {
     Text = "빠지면 안돼!"
@@ -13615,7 +14125,7 @@ local Text_Voice = readonly({
     Text = "잡담·미사그 대학에 대해"
   },
   Voice_6576_AwakerVoiceContent = {
-    Text = "이 느낌이 정말 이상해...... 내가 죽어가고 있는 걸까? 아니요, 구해주세요! 하지 말아요!!"
+    Text = "이 느낌 정말 이상해요… 저 곧 죽는 건가요? 아니, 살려 주세요! 싫어요!!!"
   },
   Voice_6576_AwakerVoiceTitle = {
     Text = "계령·관찰"
@@ -13630,7 +14140,7 @@ local Text_Voice = readonly({
     Text = "잡담·다포딜에 대해"
   },
   Voice_6579_UnlockDesc = {
-    Text = "깨어남체 「다포딜」획득 후 개방"
+    Text = "각성체 「다포딜」획득 후 개방"
   },
   Voice_6582_AwakerVoiceContent = {Text = "위험."},
   Voice_6582_AwakerVoiceTitle = {Text = "피격·3"},
@@ -13651,7 +14161,7 @@ local Text_Voice = readonly({
     Text = "잡담·미사그 대학에 대해"
   },
   Voice_6588_AwakerVoiceContent = {
-    Text = "...피망은, 맛없어."
+    Text = "… 피망은, 맛없어."
   },
   Voice_6588_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
@@ -13663,7 +14173,7 @@ local Text_Voice = readonly({
     Text = "잡담·수호자에 대해"
   },
   Voice_6590_AwakerVoiceContent = {
-    Text = "성실타래한 무용수도 죽었고, 예술을 모독한 자도 죽었다. 그들은 타르 냄새가 가득한 불길 속에서 죽음을 맞았다. 죽음은 끝이 아니라 시작이다. 왜냐하면 인간만이 죽음을 맞이할 수 있으며, 무용과 예술은 영원하기 때문이다."
+    Text = "성실한 무용수도 죽었고, 예술을 모독한 자도 죽었다. 그들은 타르 냄새가 가득한 불길 속에서 죽음을 맞았다. 죽음은 끝이 아니라 시작이다. 왜냐하면 인간만이 죽음을 맞이할 수 있으며, 무용과 예술은 영원하기 때문이다."
   },
   Voice_6590_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -13701,7 +14211,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 4 도달 시 개방"
   },
   Voice_6595_AwakerVoiceContent = {
-    Text = "나는 춤 실타래력이 뛰어난 궁정 무용가를 태워 죽인 것이 아니며, 발레 전당의 우아한 주인도 아니고, 고귀함과 아름다움을 이해하는 귀족도 아니었다. 오히려 몸을 파는 무능한 자들, 남을 배려하지 않는 아첨꾼들, 육욕에 빠진 더러운 속물들이었다... 당신은 나를 이해해 줄 거야, 그렇지?"
+    Text = "나는 춤 실력이 뛰어난 궁정 무용가를 태워 죽인 것이 아니며, 발레 전당의 우아한 주인도 아니고, 고귀함과 아름다움을 이해하는 귀족도 아니었다. 오히려 몸을 파는 무능한 자들, 남을 배려하지 않는 아첨꾼들, 육욕에 빠진 더러운 속물들이었다... 당신은 나를 이해해 줄 거야, 그렇지?"
   },
   Voice_6595_AwakerVoiceTitle = {
     Text = "동조율·3"
@@ -13710,13 +14220,13 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 6 도달 시 개방"
   },
   Voice_6596_AwakerVoiceContent = {
-    Text = "미끈미끈한 촉수를 기르는 녀석들도 싫고, 깊은 바다도 싫어... 잠깐, 다 이해한다는 듯한 얼굴 하지 마! 내가 부모를 무서워하는 아이라도 되는 줄 알아?"
+    Text = "미끈미끈한 촉수를 기르는 녀석들도 싫고, 심해도 다 싫어…… 잠깐, 다 이해한다는 듯한 얼굴 하지 마! 내가 부모를 무서워하는 아이라도 되는 줄 알아?"
   },
   Voice_6596_AwakerVoiceTitle = {
     Text = "동조율·3"
   },
   Voice_6596_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 달성 시 해제"
   },
   Voice_6597_AwakerVoiceContent = {
     Text = "배려심이 깊구나, 고마워."
@@ -13732,9 +14242,7 @@ local Text_Voice = readonly({
   Voice_6600_AwakerVoiceTitle = {
     Text = "조사 중단"
   },
-  Voice_6601_AwakerVoiceContent = {
-    Text = "하지 말아요..."
-  },
+  Voice_6601_AwakerVoiceContent = {Text = "안 돼..."},
   Voice_6601_AwakerVoiceTitle = {
     Text = "타격·우울"
   },
@@ -13743,13 +14251,13 @@ local Text_Voice = readonly({
     Text = "방어·광란"
   },
   Voice_6603_AwakerVoiceContent = {
-    Text = "레이아는 누구야? 오, 날 좀 때려달라고 한 여자. 하하, 재미있군... 여기가 그렇게 심심하지는 않겠어."
+    Text = "레아가 누구냐고? 아, 나더러 자기를 때려 달라고 부탁하던 여자 말이지. 하하, 재미있네……여기도 그렇게 지루하지만은 않군."
   },
   Voice_6603_AwakerVoiceTitle = {
     Text = "잡담·레아에 대해"
   },
   Voice_6603_UnlockDesc = {
-    Text = "깨어남체「레아」획득 후 개방"
+    Text = "각성체「레아」획득 후 개방"
   },
   Voice_6604_AwakerVoiceContent = {
     Text = "작은 언덕 위의 낙일은 종종 클리블랜드에서 보낸 시절을 떠올리게 해……클리블랜드, 나는 아직도 그 이름을 기억할 수 있다니, 이런 상처를 남긴 그곳……"
@@ -13793,13 +14301,13 @@ local Text_Voice = readonly({
     Text = "계령 등급 3 도달 시 개방"
   },
   Voice_6611_AwakerVoiceContent = {
-    Text = "어라, 우리 가게에서 판매한 상품은 환불이나 교환이 불가능해요? 깊은 바다로 잠수하려면 확실타래히 잠수함이 필요하겠죠?"
+    Text = "어라, 우리 가게에서 판매한 상품은 환불이나 교환이 불가능해요? 깊은 바다로 잠수하려면 확실히 잠수함이 필요하겠죠?"
   },
   Voice_6611_AwakerVoiceTitle = {
     Text = "잡담·카이커스에 대해"
   },
   Voice_6611_UnlockDesc = {
-    Text = "깨어남체「카이커스」획득 후 개방"
+    Text = "각성체「카이커스」획득 후 개방"
   },
   Voice_6612_AwakerVoiceContent = {
     Text = "최고의 무대! 미사그 대학의 사생과 교직원들은 내가 진정한 마법을 선보이고 있다는 것을 이해할 수 있어요! 이거 마술사의 지인이겠죠?"
@@ -13853,7 +14361,7 @@ local Text_Voice = readonly({
   },
   Voice_6619_AwakerVoiceTitle = {Text = "스킬·1"},
   Voice_6620_AwakerVoiceContent = {
-    Text = "그분이 탄생하면… 이런 굴욕을 더 이상 견디지 않아도 될 거야…"
+    Text = "신께서 잉태하기만 하신다면…… 더는… 이런 굴욕 따위……"
   },
   Voice_6620_AwakerVoiceTitle = {
     Text = "조사 중단"
@@ -13871,7 +14379,7 @@ local Text_Voice = readonly({
     Text = "잡담·터치"
   },
   Voice_6623_AwakerVoiceContent = {
-    Text = "용서 못해, 절대 용서 못해...!"
+    Text = "용서 못 해, 절대 용서 못 해……!"
   },
   Voice_6623_AwakerVoiceTitle = {
     Text = "조사 중단"
@@ -13889,7 +14397,7 @@ local Text_Voice = readonly({
     Text = "초월 폭발"
   },
   Voice_6626_AwakerVoiceContent = {
-    Text = "엄마, 좋아해!"
+    Text = "엄마, 좋아!"
   },
   Voice_6626_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -13899,7 +14407,7 @@ local Text_Voice = readonly({
   Voice_6628_AwakerVoiceContent = {Text = "조심해."},
   Voice_6628_AwakerVoiceTitle = {Text = "방어·2"},
   Voice_6629_AwakerVoiceContent = {
-    Text = "깨어남체는 호기심으로 식사를 할 수도 있지만, 식사가 꼭 필요한 건 아니야. 그러니 티타임 때마다 날 부르지 말아줘. 당분 섭취는 몸의 노화를 가속시킨다고."
+    Text = "각성체는 호기심으로 식사를 할 수도 있지만, 식사가 꼭 필요한 건 아니야. 그러니 티타임 때마다 날 부르지 말아줘. 당분 섭취는 몸의 노화를 가속시킨다고."
   },
   Voice_6629_AwakerVoiceTitle = {
     Text = "잡담·티타임에 대해"
@@ -13917,7 +14425,7 @@ local Text_Voice = readonly({
     Text = "계령·관찰"
   },
   Voice_6633_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "계령 등급 1 달성 시 해제"
   },
   Voice_6634_AwakerVoiceContent = {
     Text = "싫어하는 것, 말인가요? 음... 아이기스는, 무능한 제 자신이 싫어요... 하지만 제가 이렇게 얘기하면, 젠킨은 분명 화낼 거예요..."
@@ -13955,10 +14463,10 @@ local Text_Voice = readonly({
     Text = "잡담·로탄에 대해"
   },
   Voice_6639_UnlockDesc = {
-    Text = "깨어남체「로탄」획득 후 개방"
+    Text = "각성체「로탄」획득 후 개방"
   },
   Voice_6640_AwakerVoiceContent = {
-    Text = "주인님, 주인님! 오늘 카렌은, 해롤드 백화점에서 엄~청 예쁜 카메오 브로치를 봤어요! 저기, 주인님, 혹시 선물로 사주실타래 수 있나요? 평생의 소원이에요~"
+    Text = "주인님, 주인님! 오늘 카렌은, 해롤드 백화점에서 엄~청 예쁜 카메오 브로치를 봤어요! 저기, 주인님, 혹시 선물로 사주실 수 있나요? 평생의 소원이에요~"
   },
   Voice_6640_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -13970,7 +14478,7 @@ local Text_Voice = readonly({
     Text = "잡담·수호자에 대해"
   },
   Voice_6642_AwakerVoiceContent = {
-    Text = "엄마, 아파, 엄마..."
+    Text = "엄마, 아파, 엄마……"
   },
   Voice_6642_AwakerVoiceTitle = {
     Text = "조사 중단"
@@ -14027,7 +14535,7 @@ local Text_Voice = readonly({
     Text = "엄청 단단한 특제 재료!"
   },
   Voice_6650_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6651_AwakerVoiceContent = {
     Text = "이런 인간 성분이 섞인 껍질에 갇혀 있는 게 정말 역겹다. 겨우 과거에서 벗어났는데, 지금은 다시 생각해야 하다니…"
@@ -14081,7 +14589,7 @@ local Text_Voice = readonly({
   },
   Voice_6658_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_6659_AwakerVoiceContent = {
-    Text = "(통증을 느끼는 음성)"
+    Text = "(통증을 삼키는 소리)"
   },
   Voice_6659_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_6660_AwakerVoiceContent = {
@@ -14097,7 +14605,7 @@ local Text_Voice = readonly({
     Text = "이것은 나의 모임입니다."
   },
   Voice_6662_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6664_AwakerVoiceContent = {
     Text = "모두가 평등한 학교…… 너희들이 얼마나 무지한 희망을 품고 있는지 모릅니다. 네가 아무 잘못도 하지 않았더라도, 그들은 너를 발아래 두려고 할 것입니다. 나는 그 감정을 압니다."
@@ -14130,7 +14638,7 @@ local Text_Voice = readonly({
   Voice_6669_AwakerVoiceContent = {
     Text = "저는 시테 섬의 오를라입니다. 필명은 아무에게도 알려주지 않기로 약속했으니, 오를라라고 불러주세요."
   },
-  Voice_6669_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6669_AwakerVoiceTitle = {Text = "각성"},
   Voice_6670_AwakerVoiceContent = {
     Text = "나는 모든 부정의 행위를 거부하며, 그 중 가장 심각한 것은 배반이다. 군대에서 동료에게 등을 맡길 수 없거나, 감히 맡기지 못한다면 전체 부대는 모래알처럼 흩어질 것이다."
   },
@@ -14172,13 +14680,13 @@ local Text_Voice = readonly({
   },
   Voice_6678_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_6679_AwakerVoiceContent = {
-    Text = "사람은 배신의 마음을 가질 수 있지만, 도구는 그렇지 않습니다. 적절히 활용하기만 하면, 융식도 복수의 도구가 될 수 있습니다."
+    Text = "사람은 누구나 배신을 때리지만, 도구는 배신하지 않아. 방법을 어떻게 쓰냐에 따라 융식조차 복수의 도구가 될 수 있지."
   },
   Voice_6679_AwakerVoiceTitle = {
     Text = "잡담·융식에 대해"
   },
   Voice_6680_AwakerVoiceContent = {
-    Text = "잠복 천년의 기다림, 이 순간이 마침내 도래했다... 나야말로 페리시테인의 유일한 군주!"
+    Text = "천 년을 숨죽여 기다려 온 이 순간이 마침내 왔구나……나야말로 블레셋인의 유일한 주재자다!"
   },
   Voice_6680_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -14187,13 +14695,13 @@ local Text_Voice = readonly({
     Text = "계령 등급 15 도달 시 개방"
   },
   Voice_6681_AwakerVoiceContent = {
-    Text = "방금 지나간 것은 깊은 바다의 하이브리드인가? 음...... 이 똑바른 등을 보라. 오늘 밤에 그가 무릎을 꿇고 엎드리는 모습을 볼 것이다."
+    Text = "방금 지나간 건 심해의 혼혈인가? 음… 저 꼿꼿한 등줄기를 보렴. 오늘 밤 나는 그가 땅에 엎드려 무릎 꿇는 모습을 보게 되겠지."
   },
   Voice_6681_AwakerVoiceTitle = {
     Text = "잡담·카이커스에 대해"
   },
   Voice_6681_UnlockDesc = {
-    Text = "깨어남체「카이커스」획득 후 개방"
+    Text = "각성체「카이커스」획득 후 개방"
   },
   Voice_6682_AwakerVoiceContent = {
     Text = "힘은 점차 손에 돌아오고… 다음 단계, 나의 권한을 되찾는다!"
@@ -14245,13 +14753,13 @@ local Text_Voice = readonly({
     Text = "조사 성공"
   },
   Voice_6689_AwakerVoiceContent = {
-    Text = "나에게... 모든 걸 바쳐라!"
+    Text = "나에게…… 모든 걸 바쳐라!"
   },
   Voice_6689_AwakerVoiceTitle = {
     Text = "광기 폭발"
   },
   Voice_6690_AwakerVoiceContent = {
-    Text = "나에게... 모든 걸 바쳐라!"
+    Text = "나에게…… 모든 걸 바쳐라!"
   },
   Voice_6690_AwakerVoiceTitle = {
     Text = "광기 폭발"
@@ -14265,7 +14773,7 @@ local Text_Voice = readonly({
   Voice_6692_AwakerVoiceContent = {Text = "기회다!"},
   Voice_6692_AwakerVoiceTitle = {Text = "스킬·4"},
   Voice_6693_AwakerVoiceContent = {
-    Text = "여가 잠을 자는 동안, 넘쳐나는 꿈이 영의 끓음을 불러일으킬 것이다. 그러니, 여가 깊이 잠들 때에는 접근하지 말고, 더욱이 함부로 깨어남시키지 말아요."
+    Text = "여가 잠을 자는 동안, 넘쳐나는 꿈이 영의 끓음을 불러일으킬 것이다. 그러니, 여가 깊이 잠들 때에는 접근하지 말고, 더욱이 함부로 각성시키지 말아요."
   },
   Voice_6693_AwakerVoiceTitle = {
     Text = "잡담·잠에 대해"
@@ -14288,7 +14796,7 @@ local Text_Voice = readonly({
     Text = "잡담·머피에 대해"
   },
   Voice_6696_UnlockDesc = {
-    Text = "깨어남체「머피」획득 후 개방"
+    Text = "각성체「머피」획득 후 개방"
   },
   Voice_6697_AwakerVoiceContent = {Text = "야~"},
   Voice_6697_AwakerVoiceTitle = {Text = "타격·1"},
@@ -14315,7 +14823,7 @@ local Text_Voice = readonly({
   Voice_6701_AwakerVoiceContent = {
     Text = "안녕하세요, 제 이름은 파로스. 저를 부르셨다는 건, 항해 준비가 되어있다는 거겠죠."
   },
-  Voice_6701_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_6701_AwakerVoiceTitle = {Text = "각성"},
   Voice_6702_AwakerVoiceContent = {
     Text = "후, 힘들어~, 이제 놀아도 돼?"
   },
@@ -14329,7 +14837,7 @@ local Text_Voice = readonly({
     Text = "잡담·툴루에 대해"
   },
   Voice_6703_UnlockDesc = {
-    Text = "깨어남체「툴루」획득 후 개방"
+    Text = "각성체「툴루」획득 후 개방"
   },
   Voice_6705_AwakerVoiceContent = {
     Text = "짐의 꿈속에서 잠든 별들이여, 깨어나 신의 나라를 보여라!"
@@ -14362,10 +14870,10 @@ local Text_Voice = readonly({
     Text = "잡담·틴커트에 대해"
   },
   Voice_6710_UnlockDesc = {
-    Text = "깨어남체「틴커트」획득 후 개방"
+    Text = "각성체「틴커트」획득 후 개방"
   },
   Voice_6711_AwakerVoiceContent = {
-    Text = "미사그 대학은 좋은 곳이에요, 특히 매주 열리는 지하 카지노……\n어라, 당신이 모르셨나요? 아, 실타래수했나……"
+    Text = "미사그 대학은 좋은 곳이에요, 특히 매주 열리는 지하 카지노……\n어라, 당신이 모르셨나요? 아, 실수했나……"
   },
   Voice_6711_AwakerVoiceTitle = {
     Text = "잡담·미사그 대학에 대해"
@@ -14383,7 +14891,7 @@ local Text_Voice = readonly({
     Text = "잡담·인간에 대해"
   },
   Voice_6714_AwakerVoiceContent = {
-    Text = "당신을 평범한 인간이라 생각한 건, 어리석은 일이었습니다. 당신 같은 신앙심 없는 인간이, 어떻게 마을을 지켜냈는지 신기합니다. 이건 바다의 성모가 아닌, 미리암으로서 여쭤봅니다만, 답해주실타래 수 있을까요..."
+    Text = "당신을 평범한 인간이라 생각한 건, 어리석은 일이었습니다. 당신 같은 신앙심 없는 인간이, 어떻게 마을을 지켜냈는지 신기합니다. 이건 바다의 성모가 아닌, 미리암으로서 여쭤봅니다만, 답해주실 수 있을까요..."
   },
   Voice_6714_AwakerVoiceTitle = {
     Text = "동조율·4"
@@ -14392,7 +14900,7 @@ local Text_Voice = readonly({
     Text = "동조율 레벨 8 도달 시 개방"
   },
   Voice_6715_AwakerVoiceContent = {
-    Text = "특별한 당신이야말로, 어리석고 문제투성이인 세상이 싫증나시는 건 아닌지요? 저는 영원의 왕국이야말로, 당신께서 돌아가실타래 장소라고 믿고 있습니다. 당신은 신들의 나라를 걷고, 성령의 연못에서 헤엄치며, 비옥한 토양에 뿌리를 내리게 되겠지요. 신을 위해, 저와 함께 일어납시다. 그리고 당신과 저는 함께 왕좌의 옆에 서서, 신국의 재건을 함께 기뻐하는 겁니다..."
+    Text = "특별한 당신이야말로, 어리석고 문제투성이인 세상이 싫증나시는 건 아닌지요? 저는 영원의 왕국이야말로, 당신께서 돌아가실 장소라고 믿고 있습니다. 당신은 신들의 나라를 걷고, 성령의 연못에서 헤엄치며, 비옥한 토양에 뿌리를 내리게 되겠지요. 신을 위해, 저와 함께 일어납시다. 그리고 당신과 저는 함께 왕좌의 옆에 서서, 신국의 재건을 함께 기뻐하는 겁니다..."
   },
   Voice_6715_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -14441,7 +14949,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 1 도달 시 개방"
   },
   Voice_6721_AwakerVoiceContent = {
-    Text = "죽어라, 스파르타의 버러지들."
+    Text = "얼른 죽기나 하라고, 스파르타의 버러지들 같으니."
   },
   Voice_6721_AwakerVoiceTitle = {
     Text = "조사 개시"
@@ -14453,7 +14961,7 @@ local Text_Voice = readonly({
     Text = "잡담·돌에 대해"
   },
   Voice_6722_UnlockDesc = {
-    Text = "깨어남체「돌」획득 후 개방"
+    Text = "각성체「돌」획득 후 개방"
   },
   Voice_6723_AwakerVoiceContent = {
     Text = "...왜 그래? 소멸시켜주길 바라는 거야?"
@@ -14495,13 +15003,13 @@ local Text_Voice = readonly({
     Text = "잡담: 욕망의 질체에 대해"
   },
   Voice_67276_UnlockDesc = {
-    Text = "깨어남체「타이스」획득 후 개방"
+    Text = "각성체「타이스」획득 후 개방"
   },
   Voice_67277_AwakerVoiceContent = {
     Text = "은열쇠의 문을 지나, 신의 왕좌를 알현하라."
   },
   Voice_67277_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_67278_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_67279_AwakerVoiceContent = {
@@ -14551,7 +15059,7 @@ local Text_Voice = readonly({
     Text = "잡담·싫어하는 것"
   },
   Voice_67286_AwakerVoiceContent = {
-    Text = "나의 꿈을 보여주도록 하지. 그대 눈에 보이는 기묘한 혼돈은, 사람이 인식하는 현실타래보다도 세계의 본질에 가까운 것이다."
+    Text = "나의 꿈을 보여주도록 하지. 그대 눈에 보이는 기묘한 혼돈은, 사람이 인식하는 현실보다도 세계의 본질에 가까운 것이다."
   },
   Voice_67286_AwakerVoiceTitle = {
     Text = "동조율·2"
@@ -14660,7 +15168,7 @@ local Text_Voice = readonly({
     Text = "잡담·회귀·라모나에 대해"
   },
   Voice_67298_UnlockDesc = {
-    Text = "깨어남체「회귀·라모나」획득 후 개방"
+    Text = "각성체「회귀·라모나」획득 후 개방"
   },
   Voice_67299_AwakerVoiceContent = {Text = "알았다."},
   Voice_67299_AwakerVoiceTitle = {Text = "타격·2"},
@@ -14683,16 +15191,16 @@ local Text_Voice = readonly({
   Voice_67303_AwakerVoiceContent = {
     Text = "나와 직접 연결되는 것은, 그대의 정신을 상처입힐 것이다... 하지만, 그대가 바란다면, 나는 반드시 그 부름에 답하겠다."
   },
-  Voice_67303_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_67303_AwakerVoiceTitle = {Text = "각성"},
   Voice_67304_AwakerVoiceTitle = {Text = "피격·3"},
   Voice_67305_AwakerVoiceContent = {
-    Text = "그 아이는, 나의 의식의 파편이기에, 짊어지지 않아도 되는 많은 무게를 짊어지고 있다. 그 영혼이 여전히 맑다는 사실타래이, 최소한의 행운이라고 해야 하는가..."
+    Text = "그 아이는, 나의 의식의 파편이기에, 짊어지지 않아도 되는 많은 무게를 짊어지고 있다. 그 영혼이 여전히 맑다는 사실이, 최소한의 행운이라고 해야 하는가..."
   },
   Voice_67305_AwakerVoiceTitle = {
     Text = "잡담·라모나에 대해"
   },
   Voice_67305_UnlockDesc = {
-    Text = "깨어남체「라모나」획득 후 개방"
+    Text = "각성체「라모나」획득 후 개방"
   },
   Voice_67306_AwakerVoiceContent = {
     Text = "신의 꿈에 숨어들어, 우주의 비밀을 엿보도록 하라."
@@ -14764,13 +15272,13 @@ local Text_Voice = readonly({
     Text = "잡담·위기에 대해"
   },
   Voice_67317_AwakerVoiceContent = {
-    Text = "더 이상... 파헤칠 실타래마리조차..."
+    Text = "더 이상... 파헤칠 실마리조차..."
   },
   Voice_67317_AwakerVoiceTitle = {
     Text = "조사 중단"
   },
   Voice_67318_AwakerVoiceContent = {
-    Text = "나는 진실타래을 드러낼 것이다."
+    Text = "나는 진실을 드러낼 것이다."
   },
   Voice_67318_AwakerVoiceTitle = {
     Text = "조사 개시"
@@ -14785,7 +15293,7 @@ local Text_Voice = readonly({
     Text = "반드시 조국으로 돌아가겠어..."
   },
   Voice_6731_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_6732_AwakerVoiceContent = {
     Text = "천지만상, 인과응보!"
@@ -14865,7 +15373,7 @@ local Text_Voice = readonly({
     Text = "잡담·좋아하는 것"
   },
   Voice_6748_AwakerVoiceContent = {
-    Text = "살인의 혈연, 티폰의 사자, 증오의 날카로운 칼날… 그들은 나에게 이런 칭호를 붙여주었다. 물론, 그렇게 나쁜 것도 아니라고 생각한다."
+    Text = "학살의 혈쇄, 티시포네의 사자, 증오의 칼날까지…… 다 그 녀석들이 멋대로 내게 붙인 이름이야. 다만, 이 이름에 걸맞은 존재가 되어 드리는 것도 썩 나쁘진 않지."
   },
   Voice_6748_AwakerVoiceTitle = {
     Text = "잡담·자신에 대해"
@@ -14900,7 +15408,7 @@ local Text_Voice = readonly({
     Text = "잡담·유우하시에 대해"
   },
   Voice_6757_UnlockDesc = {
-    Text = "깨어남체「유우하시」획득 후 개방"
+    Text = "각성체「유우하시」획득 후 개방"
   },
   Voice_6758_AwakerVoiceContent = {
     Text = "어리석네!"
@@ -14967,13 +15475,13 @@ local Text_Voice = readonly({
   Voice_79298_AwakerVoiceContent = {Text = "에...?"},
   Voice_79298_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_80092_AwakerVoiceContent = {
-    Text = "수치료법, 전기경련요법, 구속요법... 이것들은 치료가 아니라 고문이라 생각합니다. 그래서 저는 무료진찰에서 제 나름의 방법으로 정신병원의 환자를 치료했습니다. 그 결과, 그들은 완쾌하여 진정한 자유를 얻었습니다."
+    Text = "수치료법과 전기경련요법, 그리고 구속요법까지……\n이런 것들은 치료라기보다는 고문에 가깝다고 생각합니다.\n그래서 저는 치료 자원봉사 동안,\n저만의 방식으로 정신병동 환자들을 치료해 왔죠.\n결과적으로 그들은 완전히 회복해 진정한 자유를 얻었어요."
   },
   Voice_80092_AwakerVoiceTitle = {
     Text = "동조율·3"
   },
   Voice_80092_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 달성 시 해제"
   },
   Voice_80093_AwakerVoiceContent = {
     Text = "불쌍한 화이트는 가까운 수용시설이 가득찼기에 가족들에 의해 돼지우리에서 길러지고 있었습니다. 제가 무료로 치료를 베풀어 겨우 자신이 가축이 아닌 인간임을 깨달았습니다. 그리고 화이트는 스스로의 손으로 인간으로서의 존엄을 되찾았습니다."
@@ -14982,7 +15490,7 @@ local Text_Voice = readonly({
     Text = "동조율·2"
   },
   Voice_80093_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨 4 달성 시 해제"
   },
   Voice_80094_AwakerVoiceContent = {
     Text = "방직공이든, 변호사이든, 남작이라 한들, 금전의 유무로 환자를 거부하지 않습니다. 저에겐 모두 똑같이 치료가 필요한 환자니까요."
@@ -14991,25 +15499,25 @@ local Text_Voice = readonly({
     Text = "동조율·1"
   },
   Voice_80094_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2 달성 시 해제"
   },
   Voice_80095_AwakerVoiceContent = {
-    Text = "저는 당신을 얕보고 있었던 거 같네요. 설마 당신의 존재가, 고통 그 자체였다니... 이제부터 심리 상담에 올 필요는 없습니다. 제가 당신 곁으로 가서, 이 눈으로 결말을 지켜보겠습니다."
+    Text = "제가 당신을 얕보고 있었던 거 같네요. 설마 당신의 존재가, 고통 그 자체일 줄이야…… 이제부터 심리 상담에 올 필요는 없습니다. 제가 당신 곁으로 가서, 이 눈으로 결말을 지켜보겠습니다."
   },
   Voice_80095_AwakerVoiceTitle = {
     Text = "동조율·5"
   },
   Voice_80095_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨 10 달성 시 해제"
   },
   Voice_80096_AwakerVoiceContent = {
-    Text = "지금까지 치료한 환자들로부터는 좋은 추억을 많이 받았습니다. 그럼 수호자 씨, 다음은 당신 차례에요. 저는 이미 당신이 마주할 결말을 정했습니다. 이 치료는 제 생애에서 가장 가치 있는, 반복해 음미할 수 있는 기억이 되겠죠."
+    Text = "지금까지 치료한 환자들로부터는 좋은 추억을 많이 받았습니다. 그럼 수호자 씨, 다음은 당신 차례에요. 저는 이미 당신이 마주할 결말을 정했습니다. 이 치료는 제 생애에서 가장 가치 있는, 반복해 음미할 수 있는 기억이 남겠죠."
   },
   Voice_80096_AwakerVoiceTitle = {
     Text = "동조율·4"
   },
   Voice_80096_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨 8 달성 시 해제"
   },
   Voice_81138_AwakerVoiceContent = {
     Text = "카운셀러의 도움을 거절하다니. 다음엔 최면술을 시험해보는 게 좋겠네요."
@@ -15018,7 +15526,7 @@ local Text_Voice = readonly({
     Text = "조사 중단"
   },
   Voice_81139_AwakerVoiceContent = {
-    Text = "머리 속에서 몇 번이고 반복되는 고통의 속삭임을, 어둠 속에서 홀로 듣는다. 이보다 즐겁게 시간을 쓰는 방법은 없어요."
+    Text = "머리 속에서 몇 번이고 반복되는 고통의 속삭임을, 어둠 속에서 홀로 듣는다. 이보다 즐겁게 시간을 쓰는 방법이 또 있을까요?"
   },
   Voice_81139_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -15030,29 +15538,29 @@ local Text_Voice = readonly({
     Text = "잡담·오레타에 대해"
   },
   Voice_81140_UnlockDesc = {
-    Text = "깨어남체「오레타」획득 후 개방"
+    Text = "각성체 「오레타」 획득 후 해제"
   },
   Voice_81141_AwakerVoiceContent = {
-    Text = "갑작스럽게 죄송해요. 당신의 정신이 조금 약해진 것 같아서, 상태를 보러 왔어요. 수호자, 저와 마음 속 깊은 곳으로 여행을 떠나지 않으실타래래요?"
+    Text = "갑작스럽게 죄송해요. 당신의 정신이 조금 약해진 것 같아서, 상태를 보러 왔어요. 수호자, 저와 마음 속 깊은 곳으로 여행을 떠나지 않으실래요?"
   },
-  Voice_81141_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_81141_AwakerVoiceTitle = {Text = "각성"},
   Voice_81143_AwakerVoiceContent = {
-    Text = "정신 의사의 치유 방법은 환자의 두개골을 드릴로 뚫는 것입니다 - 걱정 마세요, 그건 오래 전 이야기입니다. 지금은 환자의 마음을 측정하고 더 깊이 탐구할 다양한 방법이 있습니다."
+    Text = "정신과 의사가 환자를 치료하는 방법이 머리를 개복하여 두개골을 연다—— 고 하는 건 이제는 옛날이야기라 할 수 있죠. 이제는 환자의 정신 상태를 살펴보는 방법이 일반적이니까요."
   },
   Voice_81143_AwakerVoiceTitle = {
     Text = "계령·관찰"
   },
   Voice_81143_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "계령 등급 1 달성 시 해제"
   },
   Voice_81144_AwakerVoiceContent = {
-    Text = "서로를 잘 알고 싶다면, 마음을 열어야 합니다. 여기를 만져보신다면 제 순수한 마음이 해방될 거랍니다?"
+    Text = "서로를 잘 알고 싶다면, 마음을 열어야 해요. 여기를 만져보신다면, 제 순수한 마음을 알 수 있을지도 모르겠네요?"
   },
   Voice_81144_AwakerVoiceTitle = {
     Text = "잡담·터치"
   },
   Voice_81145_AwakerVoiceContent = {
-    Text = "제 감상을 기대하시는 거라면, 실타래망하실타래 지도 몰라요. 저는 이야기하는 것보다 듣는 게 특기라서요."
+    Text = "제 감상을 기대하시는 거라면, 실망하실 지도 몰라요. 저는 이야기하는 것보다 듣는 게 특기라서요."
   },
   Voice_81145_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_81146_AwakerVoiceContent = {
@@ -15060,80 +15568,80 @@ local Text_Voice = readonly({
   },
   Voice_81146_AwakerVoiceTitle = {Text = "승격·2"},
   Voice_81147_AwakerVoiceContent = {
-    Text = "저는 이 고통을 가슴에 새기고, 몇 번이고 음미할 거에요..."
+    Text = "저는 이 고통을 가슴에 새기고, 몇 번이고 음미해 나아갈 거예요……"
   },
   Voice_81147_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_81148_AwakerVoiceContent = {
-    Text = "그 분의 조각인 당신에겐 특별한 기운이 있습니다. 그 고통에 가득찬 기운 덕에 당신의 어떤 기억이든 맛있게 맛볼 수 있습니다."
+    Text = "그분의 파편인 당신에겐 특별한 기운이 잠들어 있어요. 그 고통에 가득 찬 기운 덕에 당신의 어떤 기억이든 맛있게 맛볼 수 있죠."
   },
   Voice_81148_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
   },
   Voice_81149_AwakerVoiceContent = {
-    Text = "두려운 기억들을 회상하고, 자신의 고통을 세세히 묘사하며, 정서 충격 치료의 본질은 고통을 정면으로 대면하고 그것을 이기는 것이죠. 자, 눈물을 닦고, 그 기억을 천천히, 세세하게 저에게 이야기해 주세요……"
+    Text = "당신이 얼마나 괴로워하고 두려워했는지, 제게 모두 털어놔봐요.\n내파요법의 핵심은 고통을 다시 바라보며 그걸 이겨내는 것에 있으니까요.\n자, 눈물을 닦고서, 그 추억을 찬찬히 되짚어봐요……"
   },
   Voice_81149_AwakerVoiceTitle = {
     Text = "계령·구축"
   },
   Voice_81149_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "계령 등급 11 달성 시 해제"
   },
   Voice_81150_AwakerVoiceContent = {
-    Text = "축하합니다, 당신은 이미 회복되었습니다—네, 환청과 환시 모두 정상적인 현상이며, 그것들은 당신이 회복되었다는 증거입니다."
+    Text = "축하드려요. 이제 마음에 짊어진 고통을 모두 극복해 내셨네요.\n환시나 환청이라고요? 그건 정상으로 돌아왔기 때문이죠.\n당신이 완쾌하셨다는 증거기도 해요."
   },
   Voice_81150_AwakerVoiceTitle = {
     Text = "계령·개화"
   },
   Voice_81150_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "계령 등급 15 달성 시 해제"
   },
   Voice_81151_AwakerVoiceContent = {
-    Text = "당신의 머릿속에는 분명 기괴한 모습들이 가득 차 있을 것 같습니다. 괜찮습니다, 이것들은 모두 정상입니다. 그것들을 그려보세요, 당신의 잠재의식과 본능이 모든 것을 드러내 줄 것입니다."
+    Text = "지금 머릿속에 기묘하면서 불가사의한 광경이 펼쳐지고 있죠?\n괜찮아요, 그건 정상적인 반응이니까요.\n이 종이에 지금 보이는 걸 자유롭게 그려 볼까요?\n당신의 잠재의식과 본능이 보이기 시작할 겁니다."
   },
   Voice_81151_AwakerVoiceTitle = {
     Text = "계령·숙고"
   },
   Voice_81151_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "계령 등급 3 달성 시 해제"
   },
   Voice_81152_AwakerVoiceContent = {
-    Text = "다음은 필립 피네르의 도덕 치료입니다. 당신은 가장 깊은 갈망과 두려움을 말해야 하며, 이는 마음의 족쇄를 풀고 잠든 인성을 회복하는 데 필요한 과정입니다."
+    Text = "다음은 필립 피넬의 도덕 요법을 시도해 봐요.\n이 요법에서는 마음 깊은 곳에 있는 욕구와 두려움을 말로 꺼내요.\n마음의 사슬을 풀고서, 잠들어 있는 인간성을 되찾는 데 필요한 과정인 거죠."
   },
   Voice_81152_AwakerVoiceTitle = {
     Text = "계령·통달"
   },
   Voice_81152_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "계령 등급 7 달성 시 해제"
   },
   Voice_81153_AwakerVoiceContent = {
-    Text = "수호자 씨, 간단한 테스트를 해주실타래 수 있을까요? 걱정 마세요. 단순한 로르샤흐 테스트에요. 수호자 씨의 누구도 모를 마음 속의 깊은 곳을 드러내고 당신의 비밀을 풀어내는, 유일한 깨어남체가 되고 싶어요."
+    Text = "수호자 씨, 간단한 테스트를 해주실 수 있을까요? 걱정 마세요. 단순한 로르샤흐 테스트니까요. 수호자 씨의 누구도 모를 마음 속의 깊은 곳을 드러내고 당신의 비밀을 풀어내는, 유일한 각성체가 되고 싶어요."
   },
   Voice_81153_AwakerVoiceTitle = {
     Text = "잡담·심리 분석에 대해"
   },
   Voice_81154_AwakerVoiceContent = {
-    Text = "먼저, 우리 한 곡의 음악을 들어보자. 들리니, 부드럽고 편안한 음악. 이제, 몸과 마음을 음악과 함께 진동하게 해, 영혼의 이완 상태에 들어가……"
+    Text = "우선 음악을 들어볼까요? 이런 잔잔한 곡은 어떠실까요.\n자, 몸과 마음을 선율에 맡기고서……\n천천히 느긋하게 휴식을 취해보는 거예요……"
   },
   Voice_81154_AwakerVoiceTitle = {
     Text = "계령·응시"
   },
   Voice_81154_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "계령 등급 2 달성 시 해제"
   },
   Voice_81155_AwakerVoiceContent = {
-    Text = "자, 이 진자를 잘 보세요."
+    Text = "자, 이 진자를 유심히 관찰해 보세요."
   },
   Voice_81155_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_81156_AwakerVoiceContent = {
-    Text = "쉿. 조용히 따르세요. 제가 결말로 이끌어드릴테니까요."
+    Text = "쉿—— 조용히 따라오세요. 제가 결말로 이끌어드릴 테니."
   },
   Voice_81156_AwakerVoiceTitle = {
     Text = "광기 폭발·2"
   },
   Voice_81157_AwakerVoiceContent = {
-    Text = "마비된 마음에는 아무 흥미도 없습니다. 영혼이 죽어있어선, 아무리 도발해도 아무 의미 없으니까요."
+    Text = "마비된 마음에는 어떤 흥미도 없어요. 영혼이 죽어있으면, 아무리 도발해도 아무 의미 없으니까요."
   },
   Voice_81157_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
@@ -15144,7 +15652,7 @@ local Text_Voice = readonly({
   },
   Voice_81159_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_81160_AwakerVoiceContent = {
-    Text = "부디 조용히."
+    Text = "부디, 조용히."
   },
   Voice_81160_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_81161_AwakerVoiceTitle = {Text = "피격·3"},
@@ -15157,19 +15665,19 @@ local Text_Voice = readonly({
   },
   Voice_81163_AwakerVoiceTitle = {Text = "타격·2"},
   Voice_81164_AwakerVoiceContent = {
-    Text = "아무 것도 숨기지 말고, 저를 믿으세요. 당신의 가장 큰 고통을 들려주세요..."
+    Text = "아무 것도 숨기지 말고, 저를 믿어 주세요. 당신의 가장 큰 고통을 들려주세요……"
   },
   Voice_81164_AwakerVoiceTitle = {
     Text = "초월 폭발"
   },
   Voice_81165_AwakerVoiceContent = {
-    Text = "최근 아이기스는 상당히 밝아졌네요. 하지만, 제 자그만한 환자 분이 필요로 하신다면 기쁘게 도와드리겠어요. 물론, 진정한 의미로."
+    Text = "최근 아이기스는 상당히 밝아졌네요. 하지만, 제 자그마한 환자분이 필요로 하신다면 기쁘게 도와드리겠어요. 물론, 진심으로 말이죠."
   },
   Voice_81165_AwakerVoiceTitle = {
     Text = "잡담·아이기스에 대해"
   },
   Voice_81165_UnlockDesc = {
-    Text = "깨어남체「아이기스」획득 후 개방"
+    Text = "각성체 「아이기스」 획득 후 해제"
   },
   Voice_81166_AwakerVoiceContent = {
     Text = "진정한 모습을 보여줘."
@@ -15180,7 +15688,7 @@ local Text_Voice = readonly({
   },
   Voice_81168_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_81169_AwakerVoiceContent = {
-    Text = "아무 것도 숨기지 말고, 저를 믿으세요. 당신의 가장 큰 고통을 들려주세요..."
+    Text = "아무 것도 숨기지 말고, 저를 믿어 주세요. 당신의 가장 큰 고통을 들려주세요……"
   },
   Voice_81169_AwakerVoiceTitle = {
     Text = "초월 폭발·2"
@@ -15192,45 +15700,45 @@ local Text_Voice = readonly({
     Text = "잡담·위기에 대해"
   },
   Voice_81171_AwakerVoiceContent = {
-    Text = "쉿. 조용히 따르세요. 제가 결말로 이끌어드릴테니까요."
+    Text = "쉿—— 조용히 따라오세요. 제가 결말로 이끌어드릴 테니."
   },
   Voice_81171_AwakerVoiceTitle = {
     Text = "광기 폭발"
   },
   Voice_81172_AwakerVoiceContent = {
-    Text = "여기에는 역사의 흔적이 가는 곳마다 있습니다. 역사란 기억, 돌아가신 많은 분들의 고통의 기억입니다."
+    Text = "여기에는 역사의 흔적이 가는 곳마다 존재하네요. 역사라는 건 기억—— 돌아가신 다른 많은 분들의 고통의 기억과 같아요."
   },
   Voice_81172_AwakerVoiceTitle = {
     Text = "잡담·미사그에 대해"
   },
   Voice_81173_AwakerVoiceContent = {
-    Text = "심호흡하세요."
+    Text = "심호흡하세요……"
   },
   Voice_81173_AwakerVoiceTitle = {Text = "방어·2"},
   Voice_81174_AwakerVoiceContent = {
-    Text = "고통, 절망, 죽음의 공포... 마치 식후의 디저트같은 기억이에요."
+    Text = "고통, 절망, 죽음의 공포…… 마치 식후 디저트같은 기억이네요."
   },
   Voice_81174_AwakerVoiceTitle = {
     Text = "조사 성공"
   },
   Voice_81175_AwakerVoiceContent = {
-    Text = "그렇게 긴장하지 마시길. 단순한 심리 상담이니까요."
+    Text = "그렇게 긴장하지는 마세요, 단순한 심리 상담이니까요."
   },
   Voice_81175_AwakerVoiceTitle = {
     Text = "조사 개시"
   },
   Voice_81176_AwakerVoiceContent = {
-    Text = "지시를 따르세요."
+    Text = "지시에 따라 주세요."
   },
   Voice_81176_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_84185_AwakerVoiceContent = {
-    Text = "의식에 예상치 못한 이상이 발생했습니다. 수호자님, 깃발로 팔을 치는 걸 용서해주십시오. 당신이 제정신을 유지할 수 있도록 하기 위함입니다."
+    Text = "의식에 예상치 못한 이상이 발생했습니다. 수호자 님, 깃발로 팔을 치는 걸 용서해주십시오. 당신이 제정신을 유지할 수 있도록 하기 위함입니다."
   },
   Voice_84185_AwakerVoiceTitle = {
     Text = "계령·통달"
   },
   Voice_84185_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "계령 등급 7 달성 시 해제"
   },
   Voice_84186_AwakerVoiceContent = {
     Text = "이곳에선 다양한 선박들의 모형이나 선진적인 항법장치를 접할 수 있습니다. 저에겐 굉장히 매력적인 장소군요. 그러나 가장 중요한 건 이 「배」가 인류사라는 올바른 항로 위에 있다는 것입니다."
@@ -15239,16 +15747,16 @@ local Text_Voice = readonly({
     Text = "잡담·미사그에 대해"
   },
   Voice_84187_AwakerVoiceContent = {
-    Text = "의식이 성공적으로 진행되었습니다. 당신의 협조에 감사드립니다. 다음 번에는 더 안전하고 원활하게 의식을 마칠 수 있도록 전용 신호를 만들겠습니다."
+    Text = "의식은 성공했습니다, 협조에 감사를 표합니다.\n다음에는 전용 깃발 신호를 만들어서 더 안전하게 의식을 진행해 봅시다."
   },
   Voice_84187_AwakerVoiceTitle = {
     Text = "계령·개화"
   },
   Voice_84187_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "계령 등급 15 달성 시 해제"
   },
   Voice_84188_AwakerVoiceContent = {
-    Text = "그것이 어째서 존재하는지는 모릅니다. 단지 확실타래한 건, 저는 반드시 항해를 성공시켜, 선원과 승객들을 무사히 귀환시켜야 한다는 것입니다."
+    Text = "그것이 어째서 존재하는지는 모릅니다. 단지 확실한 건, 저는 반드시 항해를 성공시켜, 선원과 승객들을 무사히 귀환시켜야 한다는 것입니다."
   },
   Voice_84188_AwakerVoiceTitle = {
     Text = "잡담·위기에 대해"
@@ -15274,14 +15782,14 @@ local Text_Voice = readonly({
     Text = "동조율·3"
   },
   Voice_84192_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 달성 시 해제"
   },
   Voice_84193_AwakerVoiceContent = {
     Text = "항복하라."
   },
   Voice_84193_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_84194_AwakerVoiceContent = {
-    Text = "\"좋다한다\"기보다는 \"귀의\"란 단어가 적절하겠지요. 그 말로 표현할 수 없는 신을 직시했을 때, 제 이성은 광기에 삼켜졌습니다. 두려운 존재였으나 저로선 저항할 수 없었습니다."
+    Text = "「좋다 한다」기보다는 「귀의」란 단어가 적절하겠지요. 그 말로 표현할 수 없는 신을 직시했을 때, 제 이성은 광기에 삼켜졌습니다. 두려운 존재였으나 저로선 저항할 수 없었습니다."
   },
   Voice_84194_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
@@ -15291,50 +15799,50 @@ local Text_Voice = readonly({
   },
   Voice_84195_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_84196_AwakerVoiceContent = {
-    Text = "질서가 없다면 이 세계엔 무엇이 남겠습니까? 그저 혼돈과 혼란이 만연할 뿐입니다."
+    Text = "질서가 무너진다면 이 세계에는 과연 무엇만이 남겠습니까? 그저 혼돈과 혼란이 만연해질 뿐이죠."
   },
   Voice_84196_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
   },
   Voice_84197_AwakerVoiceContent = {
-    Text = "다음 항해에선 항해사 외의 입장으로 승선을 희망합니다. 수호자님의 지휘 하에 몸을 맡기길 원한다는 의미입니다. 당신은 전폭적으로 신뢰할 수 있는 분이니까요."
+    Text = "다음 항해에선 항해사 외의 입장으로 승선을 희망합니다. 수호자 님의 지휘 하에 몸을 맡기길 원한다는 의미입니다. 당신은 전폭적으로 신뢰할 수 있는 분이니까요."
   },
   Voice_84197_AwakerVoiceTitle = {
     Text = "동조율·5"
   },
   Voice_84197_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨 10 달성 시 해제"
   },
   Voice_84198_AwakerVoiceContent = {
-    Text = "저는 그저 항해사로서의 책임을 다했을 뿐입니다. 특별히 칭찬해주실타래 만한 일은 아닙니다."
+    Text = "저는 그저 항해사로서의 책임을 다했을 뿐입니다. 특별히 칭찬해주실 만한 일은 아닙니다."
   },
   Voice_84198_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_84199_AwakerVoiceContent = {
-    Text = "등대 시스템은 항해의 부담을 크게 경감시켜줍니다. 특히 파로스의 빛은 밝아, 그녀와 함께 출항할 수 있는 것을 기쁘게 생각합니다."
+    Text = "등대 시스템은 항해의 부담을 크게 경감시켜줍니다. 특히 파로스의 빛은 밝아서, 그녀와 함께 출항할 수 있는 걸 기쁘게 생각합니다."
   },
   Voice_84199_AwakerVoiceTitle = {
     Text = "파로스에 대해"
   },
   Voice_84199_UnlockDesc = {
-    Text = "깨어남체「파로스」획득 후 개방"
+    Text = "각성체 「파로스」 획득 후 해제"
   },
   Voice_84200_AwakerVoiceContent = {
-    Text = "선원 제군, 나의 인도를 따르라."
+    Text = "선원 제군들, 나의 인도를 따르라."
   },
   Voice_84200_AwakerVoiceTitle = {
     Text = "초월 폭발"
   },
   Voice_84201_AwakerVoiceContent = {
-    Text = "정신 링크가 성공했다. 당신의 의식을 감지했다...... 이것은 내가 공허에서 항해를 시작하는 첫 번째 시도이다; 경로 이탈 문제 발생 시, 제발 제때 지적해 달라."
+    Text = "정신 링크 성공, 수호자 님의 의식 감지.\n허공에서의 항해는 처음이라, 항로를 벗어난 경우에는 바로 지적해 주십시오."
   },
   Voice_84201_AwakerVoiceTitle = {
     Text = "계령·구축"
   },
   Voice_84201_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "계령 등급 11 달성 시 해제"
   },
   Voice_84202_AwakerVoiceContent = {
-    Text = "권운을 확인, 기압계 하강 중. 선원 제군, 경계하세요! 곧 폭풍 해역에 진입합니다!"
+    Text = "권운을 확인, 기압계 하강 중. 선원 제군들이여, 경계하라! 곧 폭풍 해역에 진입한다!"
   },
   Voice_84202_AwakerVoiceTitle = {
     Text = "조사 개시"
@@ -15350,13 +15858,13 @@ local Text_Voice = readonly({
   },
   Voice_84204_AwakerVoiceTitle = {Text = "스킬·1"},
   Voice_84205_AwakerVoiceContent = {
-    Text = "이 어지러운 감각은 배멀미와 비슷합니다. 수호자님, 눈을 감고 제게 몸을 맡겨주십시오. 이걸로 조금 편해지셨는지요?"
+    Text = "이 어지러운 감각은 배멀미와 비슷합니다. 수호자 님, 눈을 감고 제게 몸을 맡겨주십시오. 이걸로 조금 편해지셨는지요?"
   },
   Voice_84205_AwakerVoiceTitle = {
     Text = "계령·숙고"
   },
   Voice_84205_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "계령 등급 3 달성 시 해제"
   },
   Voice_84206_AwakerVoiceContent = {
     Text = "돛을 접고, 파도를 상쇄하라. 항로를 수정한다."
@@ -15371,13 +15879,13 @@ local Text_Voice = readonly({
     Text = "조사 성공"
   },
   Voice_84208_AwakerVoiceContent = {
-    Text = "심층 링크 의식에는 위험이 동반합니다만 부디 안심해주시길. 제가 유도해 반드시 의식을 완수하겠습니다."
+    Text = "심층 링크 의식에는 위험이 동반합니다만, 부디 안심해 주십시오. 제가 유도해 반드시 의식을 완수하겠습니다."
   },
   Voice_84208_AwakerVoiceTitle = {
     Text = "계령·관찰"
   },
   Voice_84208_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "계령 등급 1 달성 시 해제"
   },
   Voice_84209_AwakerVoiceContent = {
     Text = "중심을 조정."
@@ -15388,16 +15896,16 @@ local Text_Voice = readonly({
   },
   Voice_84210_AwakerVoiceTitle = {Text = "피격·2"},
   Voice_84211_AwakerVoiceContent = {
-    Text = "반응은 느리나 고속으로 움직일 수 있는 증기선, 순발력은 있으나 출력에 한계가 있는 디젤선. 수호자님은 어느 쪽에 가까운 분이실타래까요?"
+    Text = "반응은 느리나 고속으로 움직일 수 있는 증기선, 순발력은 있으나 출력에 한계가 있는 디젤선. 수호자님은 어느 쪽에 가까운 분이실까요?"
   },
   Voice_84211_AwakerVoiceTitle = {
     Text = "동조율·2"
   },
   Voice_84211_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨 4 달성 시 해제"
   },
   Voice_84212_AwakerVoiceContent = {
-    Text = "저는 믿습니다. 노력은 반드시 보답받는 법이라고. 앞으로도 더욱 더 노력하겠습니다."
+    Text = "저는 믿습니다. 노력은 반드시 보답받는 법이라고 말이죠. 앞으로도 더욱 더 노력하겠습니다."
   },
   Voice_84212_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_84213_AwakerVoiceContent = {
@@ -15407,7 +15915,7 @@ local Text_Voice = readonly({
     Text = "동조율·4"
   },
   Voice_84213_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨 8 달성 시 해제"
   },
   Voice_84214_AwakerVoiceTitle = {Text = "피격·3"},
   Voice_84215_AwakerVoiceContent = {
@@ -15417,33 +15925,33 @@ local Text_Voice = readonly({
     Text = "동조율·1"
   },
   Voice_84215_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2 달성 시 해제"
   },
   Voice_84216_AwakerVoiceContent = {
-    Text = "선원 제군, 나의 인도를 따르라."
+    Text = "선원 제군들, 나의 인도를 따르라."
   },
   Voice_84216_AwakerVoiceTitle = {
     Text = "초월 폭발·2"
   },
   Voice_84217_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_84218_AwakerVoiceContent = {
-    Text = "항해사 코퍼산트가 보고드립니다! 깃발 준비는 빈틈없이 완료되었고, 컨디션도 완벽합니다. 수호자님! 출항 명령을 내려주십시오."
+    Text = "항해사 코퍼산트가 보고드립니다! 깃발 준비는 빈틈없이 완료되었고, 컨디션도 완벽합니다. 수호자 님! 출항 명령을 내려주십시오."
   },
-  Voice_84218_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_84218_AwakerVoiceTitle = {Text = "각성"},
   Voice_84219_AwakerVoiceContent = {
     Text = "배를 올바른 항로로 이끈다."
   },
   Voice_84219_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_84220_AwakerVoiceContent = {
-    Text = "모자가 비뚤어져 있었는지요? 죄송합니만 당신의 의도를 모르겠습니다. 명확한 지시를 부탁 드립니다."
+    Text = "모자가 비뚤어져 있었는지요? 죄송합니다만, 당신의 의도를 잘 모르겠습니다. 명확한 지시를 부탁 드립니다."
   },
   Voice_84220_AwakerVoiceTitle = {
     Text = "잡담·터치"
   },
   Voice_84221_AwakerVoiceContent = {
-    Text = "깃발은 항해사의 언어이면서 묘비입니다. 배가 침몰했을 때, 인양한 이는 깃발의 잔해에서 항해사가 남긴 최후의 한마디를 읽게 되겠지요."
+    Text = "깃발은 항해사의 언어이면서 묘비입니다. 배가 침몰했을 때, 인양한 이는 깃발의 잔해에서 항해사가 남긴 최후의 한 마디를 읽게 되겠지요."
   },
   Voice_84221_AwakerVoiceTitle = {
     Text = "잡담·깃발에 대해"
@@ -15463,13 +15971,13 @@ local Text_Voice = readonly({
   },
   Voice_84224_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_84225_AwakerVoiceContent = {
-    Text = "필요에 따라, 기관실타래과의 연계를 배운 항해사가 타수를 맡는 경우도 있습니다. 그러나, 배의 안전을 위해 이러한 일들은 전문가에게 맡기고 싶습니다."
+    Text = "필요에 따라, 기관실과의 연계를 배운 항해사가 타수를 맡는 경우도 있습니다. 그러나, 배의 안전을 위해 이러한 일들은 전문가에게 맡기고 싶습니다."
   },
   Voice_84225_AwakerVoiceTitle = {
     Text = "잡담·셀레스트에 대해"
   },
   Voice_84225_UnlockDesc = {
-    Text = "깨어남체「셀레스트」획득 후 개방"
+    Text = "각성체 「셀레스트」 획득 후 해제"
   },
   Voice_84226_AwakerVoiceContent = {
     Text = "무중력을 감지. 곧 배의 격한 흔들림 같은 진동이 옵니다. 제 움직임에 맞춰 몸의 중심을 고쳐잡아 주십시오. 그러면 균형을 유지할 수 있습니다."
@@ -15478,7 +15986,7 @@ local Text_Voice = readonly({
     Text = "계령·응시"
   },
   Voice_84226_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "계령 등급 2 달성 시 해제"
   },
   Voice_84406_AwakerVoiceContent = {
     Text = "해도의 어긋남을 바로잡는다."
@@ -15548,7 +16056,7 @@ local Text_Voice = readonly({
     Text = "잡담·다포딜에 대해"
   },
   Voice_90339_UnlockDesc = {
-    Text = "깨어남체 「다포딜」획득 후 개방"
+    Text = "각성체 「다포딜」획득 후 개방"
   },
   Voice_90340_AwakerVoiceContent = {
     Text = "저주받은 이 날개로도, 언젠가는 하늘을 날 수 있을까."
@@ -15579,7 +16087,7 @@ local Text_Voice = readonly({
     Text = "새는 결국 높은 하늘을 날게 된다."
   },
   Voice_90344_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_90345_AwakerVoiceContent = {
     Text = "요리를 잘하는 대가라니…… 음식을 만드는 지식이 정말 필수적이군요. 제가 식사에 대한 요구는 크지 않지만, 폴리쿠스는 정말 까다로워요. 언젠가 진지하게 가르쳐 달라고 요청해야겠네요…… 가시면 안 되나요? 왜요, 하지만 그 분이 만든 음식은 정말 맛있어 보이잖아요?"
@@ -15588,16 +16096,16 @@ local Text_Voice = readonly({
     Text = "잡담·도어세인에 대해"
   },
   Voice_90345_UnlockDesc = {
-    Text = "깨어남체「도어세인」획득 후 개방"
+    Text = "각성체「도어세인」획득 후 개방"
   },
   Voice_90346_AwakerVoiceContent = {
-    Text = "지금 생각해보면, 등불을 들었던 그 하인들은 사실타래 나와 폴리쿠스와 다를 바가 없었던 것 같아요. 우리 모두는 사슬의 굴레 속에서 살아가고 있었고, 그들은 언제나 순응하고 참았습니다. 하지만 그 초록 하인은 좀 다른 것 같아요. 그녀는…… 매우 활기차고, 일을 하는 것을 정말 좋아하는 듯해요. 아마 그녀는 가장 소중한 자유를 이미 가지고 있지 않을까요?"
+    Text = "지금 생각해보면, 등불을 들었던 그 하인들은 사실 나와 폴룩스와 다를 바가 없었던 것 같아요. 우리 모두는 사슬의 굴레 속에서 살아가고 있었고, 그들은 언제나 순응하고 참았습니다. 하지만 그 초록 하인은 좀 다른 것 같아요. 그녀는…… 매우 활기차고, 일을 하는 것을 정말 좋아하는 듯해요. 아마 그녀는 가장 소중한 자유를 이미 가지고 있지 않을까요?"
   },
   Voice_90346_AwakerVoiceTitle = {
     Text = "잡담·카렌에 대해"
   },
   Voice_90346_UnlockDesc = {
-    Text = "깨어남체「카렌」획득 후 개방"
+    Text = "각성체「카렌」획득 후 개방"
   },
   Voice_90347_AwakerVoiceContent = {
     Text = "이 몸은 결코 부서지지 않는다!"
@@ -15621,7 +16129,7 @@ local Text_Voice = readonly({
   Voice_90351_AwakerVoiceContent = {
     Text = "반가워, 난 카스토르라고 한다. ...더 해야 할 말이 있을까? 미안하군, 말주변이 없어서 말이지. 필요한 게 있다면 언제든 불러줘."
   },
-  Voice_90351_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_90351_AwakerVoiceTitle = {Text = "각성"},
   Voice_90352_AwakerVoiceContent = {
     Text = "그저 그렇다……"
   },
@@ -15653,7 +16161,7 @@ local Text_Voice = readonly({
   },
   Voice_90356_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_90357_AwakerVoiceContent = {
-    Text = "사실타래 내가 가장 부러워하는 것은 당신과 당신의 동료들이 그렇게 의심 없이 서로를 믿는 모습이다. 잊히고 배신당하는 느낌은... 너무 아프다."
+    Text = "사실 내가 가장 부러워하는 것은 당신과 당신의 동료들이 그렇게 의심 없이 서로를 믿는 모습이다. 잊히고 배신당하는 느낌은... 너무 아프다."
   },
   Voice_90357_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
@@ -15665,7 +16173,7 @@ local Text_Voice = readonly({
     Text = "잡담·젠킨에 대해"
   },
   Voice_90358_UnlockDesc = {
-    Text = "깨어남체「젠킨」획득 후 개방"
+    Text = "각성체「젠킨」획득 후 개방"
   },
   Voice_90359_AwakerVoiceContent = {
     Text = "나는 아직 견딜 수 있다……"
@@ -15687,7 +16195,7 @@ local Text_Voice = readonly({
     Text = "초월 폭발"
   },
   Voice_90362_AwakerVoiceContent = {
-    Text = "저에게 사람과 거래하는 지식을 가르쳐 주실타래 수 있나요? 어떻게 물품을 교환하고, 어떻게 얻게 된 통화를 관리하는지, 정말로 심오한 학문입니다. 자유는 시작일 뿐이에요, 독립적인 삶을 살기 위해서는 나와 폴리쿠스가 배워야 할 것이 많아요. 앞으로 많이 귀찮게 해드릴게요."
+    Text = "저에게 사람과 거래하는 지식을 가르쳐 주실 수 있나요? 어떻게 물품을 교환하고, 어떻게 얻게 된 통화를 관리하는지, 정말로 심오한 학문입니다. 자유는 시작일 뿐이에요, 독립적인 삶을 살기 위해서는 나와 폴룩스가 배워야 할 것이 많아요. 앞으로 많이 귀찮게 해드릴게요."
   },
   Voice_90362_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
@@ -15703,13 +16211,13 @@ local Text_Voice = readonly({
   },
   Voice_90364_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_90365_AwakerVoiceContent = {
-    Text = "폴리쿠스는…… 등불에게 많은 나쁜 생각을 주입당했지만, 그의 본심은 나쁘지 않아. 그는 단지 등불의 인정과 신도의 인정을 절실타래히 원했기에 그들의 요구를 지나치게 신경 쓰고 있었어. 그가 너무 자아에 집착하기보다는, 그는 그 '자아'를 잃는 것을 두려워했어."
+    Text = "폴룩스는…… 등불에게 많은 나쁜 생각을 주입당했지만, 그의 본심은 나쁘지 않아. 그는 단지 등불의 인정과 신도의 인정을 절실히 원했기에 그들의 요구를 지나치게 신경 쓰고 있었어. 그가 너무 자아에 집착하기보다는, 그는 그 '자아'를 잃는 것을 두려워했어."
   },
   Voice_90365_AwakerVoiceTitle = {
     Text = "잡담·폴룩스에 대해"
   },
   Voice_90365_UnlockDesc = {
-    Text = "깨어남체「폴룩스」획득 후 개방"
+    Text = "각성체「폴룩스」획득 후 개방"
   },
   Voice_90366_AwakerVoiceContent = {
     Text = "미안하지만, 나는 의도적으로 생각을 놓친 것은 아니다…… 네가 묻는 이 깃털이 무슨 것인지? 이것은…… 그가 가장 중요하게 생각하는 것이자, 나에게도 가장 중요한 것이다. 아름답지 않니?"
@@ -15731,7 +16239,7 @@ local Text_Voice = readonly({
   },
   Voice_90368_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_90369_AwakerVoiceContent = {
-    Text = "이 날개들이 드디어 가장 충실타래한 모습으로 자랐습니다. 그렇게 튼튼하고, 그렇게 강력하네요. 이제는 한 번에 당신과 폴룩스까지 데리고 갈 수 있습니다. 하늘로 날고 싶을 때, 저를 크게 불러 주세요."
+    Text = "이 날개들이 드디어 가장 충실한 모습으로 자랐습니다. 그렇게 튼튼하고, 그렇게 강력하네요. 이제는 한 번에 당신과 폴룩스까지 데리고 갈 수 있습니다. 하늘로 날고 싶을 때, 저를 크게 불러 주세요."
   },
   Voice_90369_AwakerVoiceTitle = {
     Text = "계령·개화"
@@ -15787,7 +16295,7 @@ local Text_Voice = readonly({
   Voice_90378_AwakerVoiceContent = {Text = "비켜!"},
   Voice_90378_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_95050_AwakerVoiceContent = {
-    Text = "신이시여... 불경한 자에게 신벌을..."
+    Text = "신이시여…… 불경한 자에게 벌을 내려주소서……"
   },
   Voice_95050_AwakerVoiceTitle = {
     Text = "조사 중단"
@@ -15799,17 +16307,17 @@ local Text_Voice = readonly({
     Text = "광기 폭발·2"
   },
   Voice_95052_AwakerVoiceContent = {
-    Text = "더럽고 불결한 것."
+    Text = "추악한 놈 같으니."
   },
   Voice_95052_AwakerVoiceTitle = {Text = "방어·1"},
   Voice_95053_AwakerVoiceContent = {
-    Text = "너무 열정적인 신자는 세상에서는 통제할 수 없는 미친 사람일 뿐일지도 모르지만, 그녀 또한 한때 길을 잃었던 적이 있다. 하지만 신을 위해 모든 것을 바칠 결심은 대부분의 보통 사람들은 도저히 갖출 수 없는 강인함이다. 나는 그녀에게...... 같은 처지에 있는 슬픔만이 있을 뿐이다."
+    Text = "지나친 광신도는 오히려 세상의 눈에는 이해하기 어려운 광인으로 되는 법이지. 그녀 또한 방황의 길을 걸어온 사람이다. 그러나 신을 위해 모든 걸 던지는 그 각오는 보통 사람이라면 결코 가질 수 없는 흔들림 없는 영혼이다. 나에게 있어 그녀는 단지 같은 병을 앓는 이들이 서로 불쌍히 여기는 그런 존재일 뿐이다."
   },
   Voice_95053_AwakerVoiceTitle = {
     Text = "잡담·미리암에 대해"
   },
   Voice_95053_UnlockDesc = {
-    Text = "깨어남체「미리암」획득 후 개방"
+    Text = "각성체 「미리암」 획득 후 해제"
   },
   Voice_95054_AwakerVoiceContent = {
     Text = "나는 인도와 심판을 가져오는 자. 백야의 광휘 아래, 그대들의 죄악을 몰아낼 것이다!"
@@ -15818,25 +16326,25 @@ local Text_Voice = readonly({
     Text = "조사 개시"
   },
   Voice_95055_AwakerVoiceContent = {
-    Text = "하…… 이렇게 오랜 시간이 지나도 그는 여전히 변하지 않았어. 어린 시절의 나는 언젠가 내가 형을 이렇게 다치게 하고, 빚을 지게 될 것이라고는 생각도 못했어. 그런 비극적인 운명이 우리 누구에게도 통제받지 않는다는 점을 깨닫지 못했지. 우리는 많은 이별을 겪었지만, 내가 이미 돌아왔으니 앞으로는 아무것도 우리를 갈라놓지 못할 거야, 죽음조차도."
+    Text = "후…… 이렇게나 세월이 흘렀는데도 형은 예전과 변한 것이 없군. 형을 이렇게나 상처 내고, 끝까지 몰아붙이지 못하는 빚을 지게 될 날이 올 줄은, 과거의 나 자신은 꿈에도 몰랐을 거야. 우리는 몇 번이나 갈라졌지만, 지금 여기에서 함께하고 있어. 더는 죽음조차 우리를 나눌 수 없을 거다."
   },
   Voice_95055_AwakerVoiceTitle = {
     Text = "잡담·카스토르에 대해"
   },
   Voice_95055_UnlockDesc = {
-    Text = "깨어남체「카스토르」획득 후 개방"
+    Text = "각성체 「카스토르」 획득 후 해제"
   },
   Voice_95056_AwakerVoiceContent = {
-    Text = "예전에는 내가 싫어했던 것이 많다. 예의가 없는 하인, 천시하는 하인, 신을 모독하는 이단자들… 그러나 지금은, 등불, 오직 등불일 뿐! 유리엣과 그녀의 교단들은 나와 내 형제에게 회복할 수 없는 아픔을 가져다주었다. 성자의 이름으로 맹세하노니, 나는 이 고통이 다른 사람의 삶에 나타나는 것을 막겠어!"
+    Text = "과거의 나는 많은 것을 미워했었지. 예의에 무지한 하인, 자기의 분수를 모르는 종, 그리고 신을 모독하는 이단자까지…… 그러나 지금의 내가 혐오하는 것은 단 하나뿐이다. 등불은 나와 형에게 결코 지울 수 없는 상처를 남겼다. 그러하여 나는, 다시는 우리의 고통을 누구에게도 겪게 하지 않겠다고 성자의 이름으로 맹세하노라."
   },
   Voice_95056_AwakerVoiceTitle = {
     Text = "잡담·싫어하는 것"
   },
   Voice_95057_AwakerVoiceContent = {
-    Text = "나는 그 빛나는 길을 따를 것입니다, 내 인생을 다할 때까지."
+    Text = "목숨이 다할 때까지, 빛의 길로 향하리."
   },
   Voice_95057_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_95058_AwakerVoiceContent = {
     Text = "등불지기의 빛으로, 긴 밤을 밝게 비추리라!"
@@ -15851,14 +16359,14 @@ local Text_Voice = readonly({
   Voice_95060_AwakerVoiceContent = {
     Text = "등불지기의 사도이자, 백야에서 태어난 자. 어둠을 몰아내는 성심의 성자, 폴룩스. 그대의 부름에 이 땅에 서겠다. 나의 어둠의 힘과 빛의 혼을, 당신에게 바치지."
   },
-  Voice_95060_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_95060_AwakerVoiceTitle = {Text = "각성"},
   Voice_95061_AwakerVoiceTitle = {Text = "피격·4"},
   Voice_95062_AwakerVoiceContent = {
-    Text = "당신의 죄악을 씻어내세요!"
+    Text = "그대의 죄를 씻어 정결히 하리!"
   },
   Voice_95062_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_95063_AwakerVoiceContent = {
-    Text = "예전 모든 이들이 나에게 이 심연 같은 검은색이 나의 신념이며, 신자들에게 내가 전할 축복이라고 말했습니다. 이제 이 어둠은 이미 나를 침식하고 하나가 되었습니다…… 하지만 이 죄악의 신체 속에서 뛰는 심장은 절대 침식될 수 없는 곳입니다. 안심하세요, 저는 이 검은색이 부여한 능력으로 진정한 복지를 세상에 가져오겠습니다!"
+    Text = "과거에 모든 사람이 내게 고백했었다. 이 심연과도 같은 검은 것이야말로 우리의 신앙을 증명하는 증표이며, 신자들에게 주는 축복이라 말이지. 그리고 지금, 어둠은 자기 몸을 갉아먹으며 하나로 변모하였다. 그러나 아무리 죄에 물든다 할지라도, 이 마음만은 결코 죄악에 물들게 하지 않겠다. 난 반드시 이 검은 힘으로 세상에 진정한 행복을 선포할 테니까."
   },
   Voice_95063_AwakerVoiceTitle = {
     Text = "잡담·위기에 대해"
@@ -15870,86 +16378,84 @@ local Text_Voice = readonly({
     Text = "조사 성공"
   },
   Voice_95065_AwakerVoiceContent = {
-    Text = "지나간 죄악은 이미 저질러졌고, 더 이상 그것을 회피해서는 안 된다. 나는 랜턴의 오류를 수정하고, 그 지옥길에 있는 사람들을 바른 길로 이끌어야 한다. 나의 죄악을 감당하게 해라. 그리고 나는 이 빛에 응답하고, 당신의 소환에 응답하여, 진정한 성자의 길을 걸어갈 것이다."
+    Text = "이미 저지른 죄에서 결코 도망칠 수 있는 방법이라는 건 존재하지 않는다. 나는 등불의 잘못을 바로잡아, 길 잃은 이들을 올바른 길로 다시 인도해 내가 대신 죄를 짊어지도록 하겠다. 그 후, 이 빛에 응답해 그대의 부름에 따라 진정한 성자의 길로 걸어가리."
   },
   Voice_95065_AwakerVoiceTitle = {
     Text = "계령·구축"
   },
   Voice_95065_UnlockDesc = {
-    Text = "계령 등급 11 도달 시 개방"
+    Text = "계령 등급 11 달성 시 해제"
   },
   Voice_95066_AwakerVoiceContent = {
-    Text = "얼마나 자비로운 마음입니까, 당신이 온 몸이 죄악으로 가득한 사람을 용서하려고 하다니, 나는 당신 영혼의 고결함을 느낄 수 있습니다. 그것은 불빛보다 더 밝은 빛입니다. 아마도 당신은 나의 길 잃은 마음을 인도할 수 있을 것입니다……"
+    Text = "정말 자비로운 마음씨를 가졌구나. 죄에 물든 나를 용서하다니. 당신에게 깃든 이 순수한 빛망울은 언젠가 등불보다 더 빛날 것이다. 아니면, 바로 그대가 내 방황하는 마음을 이끄는 길잡이일지도……"
   },
   Voice_95066_AwakerVoiceTitle = {
     Text = "동조율·1"
   },
   Voice_95066_UnlockDesc = {
-    Text = "동조율 레벨 2 도달 시 개방"
+    Text = "동조율 레벨 2 달성 시 해제"
   },
   Voice_95067_AwakerVoiceContent = {
-    Text = "유리엣의 주술에서 퍼져 나오는 어둠이 내 머릿속을 감싸고 있습니다... 하지만 지금, 그 어둠 속에서 한 줄기 빛이 나타났습니다! 그 미미한 빛은 나에게 무언가를 말하고 싶어 하지는 않나요?"
+    Text = "줄리엣의 저주에서 흩어진 어둠은 언제나 내 마음을 물들이고 떠나지를 않고 있지…… 그러나 지금은 그 심연에 빛이 들어서고 있다! 이 빛망울은 내게 무엇을 말해주려 하는 것일까?"
   },
   Voice_95067_AwakerVoiceTitle = {
     Text = "계령·응시"
   },
   Voice_95067_UnlockDesc = {
-    Text = "계령 등급 2 도달 시 개방"
+    Text = "계령 등급 2 달성 시 해제"
   },
   Voice_95068_AwakerVoiceContent = {
-    Text = "그녀가 한때 성녀였다는 이야기를 들었지만, 이렇게 거친 태도와 무례한 행동… 뭐라고? 그녀는 기도의 구절도 외우지 못한다고? 이렇게 불경한 모습은 정말 그녀의 신에게 창피할 일이야."
+    Text = "그녀도 한때 성녀였다 들었다. 다만, 이 무례한 행동 꼬락서니와 거친 언행은 도대체 무엇인가? 기도문 한 구절도 제대로 외우지 못한다고? 이런 제대로 된 신앙을 갖추지 못 한 모습은, 그 신조차 땀을 흘리며 있을 거다."
   },
   Voice_95068_AwakerVoiceTitle = {
     Text = "잡담·머피에 대해"
   },
   Voice_95068_UnlockDesc = {
-    Text = "깨어남체「머피」획득 후 개방"
+    Text = "각성체 「머피」 획득 후 해제"
   },
   Voice_95069_AwakerVoiceContent = {
-    Text = "안개를 헤치고 사람들을 이끌 수 있는 자가 진정한 순은으로 된 등불 지니자입니다. 유리엣이 말하는 무죄의 정토는 사실타래 신자들의 수많은 시체로 쌓여 만들어졌습니다. 성자로서 저는 새로운 복음을 모든 구원받을만한 신실타래한 이들에게 전할 것입니다."
+    Text = "혼란스러운 안개를 갈라, 사람들을 밝은 빛으로 인도하는 자가 참된 등명자라 할 수 있겠지. 줄리엣이 말한 고통 없는 정토란 신도들의 수많은 시체 위에 세워져 있었다. 성자는 난 이런 새로운 복음이야말로 모든 신자에게 전해야만 해."
   },
   Voice_95069_AwakerVoiceTitle = {
     Text = "잡담·미사그에 대해"
   },
   Voice_95070_AwakerVoiceContent = {
-    Text = "나를 이끌고, 빛을 주는 분이여, 한때 나는 허상의 의미에 가려져 있었습니다. 이제 당신의 인도 아래, 나는 내 진정한 사명을 되찾았습니다 — 어리석고 왜곡된 거짓 신자들을 올바르게 인도하여 세상에 영원히 사라지지 않는 빛을 가져오는 일. 나는 당신의 이타심을 압니다, 당신은 나의 경외와 공양을 필요로 하지 않습니다. 그러니 제발 제가 당신 곁에 있어 당신의 모든 성언과 성행을 기록하도록 허락해 주세요. 어둠 속에서 제 길을 안내하기 위해서요."
+    Text = "저를 인도하시고 빛을 주신 자여. 거짓된 가치를 털어낸 나는 이제야 진정한 사명을 발견하였다—— 어리석은 위선들을 바로잡아 세상에 영원한 빛을 가져오는 것이 나의 사명이라는 것을. 그대의 마음은 이타적이고 고귀해, 나의 예배와 찬송은 그대에게 필요가 없다. 그러하여 적어도 날 곁에 모셔 둘 수 있기를. 당신의 거룩한 말씀과 행동을 몸에 새기어, 어두운 밤 속 나의 앞 길에 증표가 될 것이니."
   },
   Voice_95070_AwakerVoiceTitle = {
     Text = "동조율·5"
   },
   Voice_95070_UnlockDesc = {
-    Text = "동조율 레벨 10 도달 시 개방"
+    Text = "동조율 레벨 10 달성 시 해제"
   },
   Voice_95071_AwakerVoiceContent = {
-    Text = "족쇄를 차고, 어둠 속에서, 그 빛을 향해 가고, 흔들림 없이 나아가…… 이게 당신이 나에게 하고 싶었던 이야기인가요?"
+    Text = "손을 모아 어둠 속에 몸을 던져, 그 빛을 향해 나아가 흔들림 없이 걸어가는 것…… 이거야말로 당신이 내게 전하고자 하는 말이 아니겠나?"
   },
   Voice_95071_AwakerVoiceTitle = {
     Text = "계령·통달"
   },
   Voice_95071_UnlockDesc = {
-    Text = "계령 등급 7 도달 시 개방"
+    Text = "계령 등급 7 달성 시 해제"
   },
   Voice_95072_AwakerVoiceContent = {
-    Text = "한 빛나는 시종이 손에 들고 있던 불꽃을 잃었다. 이 맹목적인 고통은 나를 마음이 조급하게 한다. 나는 진심으로 당신께 이 길 잃은 혼을 구해 주시기를 부탁드립니다. 손을 잡아주시고, 이 성스러운 마음에 다가가 주십시오. 저에게 빛으로 가는 안내를 주십시오......"
+    Text = "광명의 신자가 등불을 잃는 걸 보면, 그 눈먼 고통이 내 마음을 애태워 타오르게 한다. 그러하여 나는 그대에게 청하노라. 이 길 잃은 영혼을 구원하소서. 내 손을 잡아 성심에 닿도록 하여 주소서. 그리고 내게 빛으로 가는 길을 인도하여 주시옵소서……"
   },
   Voice_95072_AwakerVoiceTitle = {
     Text = "동조율·3"
   },
   Voice_95072_UnlockDesc = {
-    Text = "동조율 레벨 6 도달 시 개방"
+    Text = "동조율 레벨 6 달성 시 해제"
   },
   Voice_95073_AwakerVoiceContent = {
-    Text = "불행한 아이, 하지만 그녀는 이미 당신의 길을 따르기로 헌신했으니, 결국 구원을 받을 수 있을 것이다. 그러나 그녀의 그 원숭이 같은 친구는 왜 당신의 은총을 받았는가? 그 악랄한 아이는 심지어 내 기도의 도구를 훔쳤다! 그녀의 혼 안에는 반드시 대홍수 같은 죄악이 숨겨져 있다, 정말 불경한 것! 불경한 것!"
+    Text = "불쌍한 아이들이다. 그러나, 그대의 뜻을 따르는 이상 반드시 마지막엔 구원을 얻게 될 테지. 그러나, 그녀의 원숭이 같은 친구는 어떻게 그대의 자비를 얻게 되었지? 그 사악한 녀석은 내 기도의 보물을 훔쳐 갔다고! 그 영혼에는 홍수같이 차고 넘치는 죄가 잠들어 있을 것이 분명하다. 어떻게 이리 불경할 수가!"
   },
   Voice_95073_AwakerVoiceTitle = {
     Text = "잡담·아이기스와 젠킨에 대해"
   },
   Voice_95073_UnlockDesc = {
-    Text = "깨어남체「아이기스」와 「젠킨」획득 후 개방"
+    Text = "각성체 「아이기스」, 「젠킨」 획득 후 해제"
   },
-  Voice_95074_AwakerVoiceContent = {
-    Text = "신속히 떠나라."
-  },
+  Voice_95074_AwakerVoiceContent = {Text = "꺼져라."},
   Voice_95074_AwakerVoiceTitle = {Text = "방어·2"},
   Voice_95075_AwakerVoiceContent = {
     Text = "등불지기의 빛으로, 긴 밤을 밝게 비추리라!"
@@ -15958,22 +16464,22 @@ local Text_Voice = readonly({
     Text = "초월 폭발"
   },
   Voice_95076_AwakerVoiceContent = {
-    Text = "아…… 나는 보았습니다, 거대한 힘과 세계의 진실타래을…… 나의 과거 잘못된 길을 깨달았습니다, 당신이야말로 진정한 등불을 지닌 자입니다! 제발 제가 당신의 충성을 바치는 사도가 될 수 있게 해주세요, 이 등불을 위해 태어난 심장은 이제 당신을 위해 설레고 두근거릴 것입니다……"
+    Text = "아…… 나는 천지를 뒤흔드는 위대한 힘, 이 세계의 이치를 목도하였다. 그리고 깨닫게 되었다, 그대야말로 진정한 등명자라는 것을 말이지. 나는 오직 그대만의 충실한 사도이다. 등명자를 위해 태어난 이 심장은 이제부터 오직 그대를 위해서만 박동하며, 그대를 위해서만 이 심장을 바치리."
   },
   Voice_95076_AwakerVoiceTitle = {
     Text = "동조율·4"
   },
   Voice_95076_UnlockDesc = {
-    Text = "동조율 레벨 8 도달 시 개방"
+    Text = "동조율 레벨 8 달성 시 해제"
   },
   Voice_95077_AwakerVoiceContent = {
-    Text = "그 신부의 맹목적인 구원이란 정말로 타당하지 않은 어리석은 행동이며, 신의 복음은 자연히 신실타래한 의인에게만 주어져야 마땅합니다. 만약 신의 사도조차도 통찰력 있는 안목을 가지지 못한다면, 회개하지 않고 죄악으로 가득한 악당에게 보상을 주어 신의 순수한 왕국을 오염시키는 것은 신과 그런 의인들에게 대한 배신이 아닙니까?"
+    Text = "그 목사의 맹목적인 구제는 용서받을 수 없는 어리석은 행위임이 분명하다. 신명의 복음이란, 경건하고 굳건한 자에게만 내릴 수 있는 은혜인 것을. 만일 신명의 사도가 혜안을 잃고 자신의 많은 죄를 회개하지 않는 악한 죄의 인장에게 복음을 전한다면, 신명의 청결한 나라를 더럽히고 말 것이다. 그건 신에 대한 배신이 아니겠는가?"
   },
   Voice_95077_AwakerVoiceTitle = {
     Text = "잡담·살바도르에 대해"
   },
   Voice_95077_UnlockDesc = {
-    Text = "깨어남체「살바도르」획득 후 개방"
+    Text = "각성체 「살바도르」획득 후 해제"
   },
   Voice_95078_AwakerVoiceContent = {
     Text = "나의 심장은, 맑은 빛일지니!"
@@ -15981,58 +16487,60 @@ local Text_Voice = readonly({
   Voice_95078_AwakerVoiceTitle = {
     Text = "광기 폭발"
   },
-  Voice_95079_AwakerVoiceContent = {Text = "해!"},
+  Voice_95079_AwakerVoiceContent = {Text = "핫!"},
   Voice_95079_AwakerVoiceTitle = {Text = "타격·2"},
   Voice_95080_AwakerVoiceContent = {
-    Text = "어린 시절의 나는 한없이 감옥을 벗어나고 싶어 했습니다. 그때 나는 이곳이 오직 고통만을 줄 뿐이라 생각했습니다. 그러나 두 번의 삶을 경험한 지금, 나는 자유가 내가 바라는 유일한 것이 아님을 깨달았습니다. 구원을 받을 것이라는 소식을 들은 교인들의 순수한 얼굴과 희망, 감사의 모습이 바로 성자의 진정한 의미입니다."
+    Text = "과거의 나는 그저 우리에서 벗어나기만을 바랐다. 이런 고통만을 안겨 주는 곳에 미련은 존재하지 않으니 말이지. 그러나 두 번째 삶을 얻은 지금에서야 깨닫고 말았다. 자유가 나의 갈망한 것의 전부가 아니었다는 사실을. 구원을 얻은 신자들의 몸이 틀어질 듯 감사와 희망으로 가득 찬 눈빛. 바로 그 광경이야말로 성자에게 주어진 축복이라 할 수 있겠지."
   },
   Voice_95080_AwakerVoiceTitle = {
     Text = "잡담·좋아하는 것"
   },
   Voice_95081_AwakerVoiceContent = {
-    Text = "유리엣과 함께 했던 그 시간 동안, 나는 많은 잘못을 저질렀어, 이런 신뢰를 다시 받아서는 안 되는 것인데. 하지만 당신은 여전히 나를 선택했어… 편안하게 해줘, 나는 내 신념을 다시 찾겠어. 성자는 그의 신민들을 실타래망시키지 않을 것이고, 당신을 실타래망시키지 않을 거야."
+    Text = "내가 줄리엣을 따르던 무렵에는 많은 실수를 저질러왔다. 원래라면 당신의 신뢰를 받을 자격 따위 존재하지 않았지…… 그러나 당신은 날 선택했어. 나는 반드시 자신이 믿어야 할 빛을 다시 찾아낸 것이다. 백성을, 그리고 당신을 결코 배신하지 않으리. 실망시키지도 않으리."
   },
   Voice_95081_AwakerVoiceTitle = {
     Text = "계령·관찰"
   },
   Voice_95081_UnlockDesc = {
-    Text = "계령 등급 1 도달 시 개방"
+    Text = "계령 등급 1 달성 시 해제"
   },
   Voice_95082_AwakerVoiceContent = {
     Text = "당신에게 받은 은총, 감사하며 쓰도록 하지."
   },
   Voice_95082_AwakerVoiceTitle = {Text = "승격·1"},
   Voice_95083_AwakerVoiceContent = {
-    Text = "무례하다!"
+    Text = "이 무례한 자가!"
   },
   Voice_95083_AwakerVoiceTitle = {Text = "피격·2"},
-  Voice_95084_AwakerVoiceContent = {Text = "이놈의!"},
+  Voice_95084_AwakerVoiceContent = {
+    Text = "용서치 않겠다."
+  },
   Voice_95084_AwakerVoiceTitle = {Text = "피격·1"},
   Voice_95085_AwakerVoiceTitle = {Text = "피격·3"},
   Voice_95086_AwakerVoiceContent = {
-    Text = "내 이름으로!"
+    Text = "나의 이름으로!"
   },
   Voice_95086_AwakerVoiceTitle = {Text = "타격·1"},
   Voice_95087_AwakerVoiceContent = {
-    Text = "나는 보았다! 그 빛, 의식 깊은 곳에서 빛나는 빛이 점점 더 밝아지고 있다! 그것이 나를 부르고 있다……"
+    Text = "오오, 의식의 심연에서 반짝이는 그 빛이 유난히 더 찬란하게 빛나는군. 나를 각성하려는 것인가……"
   },
   Voice_95087_AwakerVoiceTitle = {
     Text = "계령·숙고"
   },
   Voice_95087_UnlockDesc = {
-    Text = "계령 등급 3 도달 시 개방"
+    Text = "계령 등급 3 달성 시 해제"
   },
   Voice_95088_AwakerVoiceContent = {
-    Text = "어린 시절, 카스토르와 나는 성자의 직위를 함께 맡았다. 그때 나는 그가 너무 둔하고 어리석어 미래의 방향을 내가 인도해야 한다고 생각했다. 이제 당신이 겪어온 길을 이해하면서, 나는 세상의 기초가 당신과 그처럼 정직하게 성실타래한 사람들에 의해 구축되고 개척된 것임을 깨닫게 되었다."
+    Text = "어린 시절의 나와 카스토르는 함께 성자의 자리에 앉아 있었다. 그때의 그는 둔하고 어리버리한 인간이었고, 내가 오히려 그를 이끌어야 할 존재로 여겼지. 그러나, 지금 당신이 걸어오신 길을 보고서는 깨달았다. 세상의 주춧돌은 바로 당신이나 카스토르처럼, 흔들림 없이 곧게 뻗은 이들에 의해 개척되어 왔다고 말이지."
   },
   Voice_95088_AwakerVoiceTitle = {
     Text = "동조율·2"
   },
   Voice_95088_UnlockDesc = {
-    Text = "동조율 레벨 4 도달 시 개방"
+    Text = "동조율 레벨 4 달성 시 해제"
   },
   Voice_95089_AwakerVoiceContent = {
-    Text = "내 빛나는 인도, 당신의 가르침을 받고 나서, 나는 완전히 올바른 길을 가고 있다고 생각한다. 이제 당신의 우둔한 신도에게는 하나의 혼란이 있습니다. 그 전설 속 무죄의 정토는, 정말 당신의 통제 아래에 있습니까? 그런 것은 없다? 당신의 뜻은……무죄의 정토가 인간 사이에 존재한다고, 의로운 사람의 순수한 마음 속에 존재한다고?"
+    Text = "나의 등불이시여, 그대의 인도로 나는 올바른 길을 걷기 시작했다. 그러나 어리석은 신자인 내가 당신께 한 가지 물어볼 것이 생겼다. 전승에 울려 퍼진 순수한 정토라는 것은 과연 당신의 곁에 존재하는 것일까? …… 뭐라? 그런 낙원은 애초에 존재하지 않았다고? 그렇군. 순수한 정토라는 건 세상에 있는 것이 아니라, 맑고 올곧은 마음속에 있다 말하는 건가."
   },
   Voice_95089_AwakerVoiceTitle = {
     Text = "잡담·수호자에 대해"
@@ -16042,22 +16550,22 @@ local Text_Voice = readonly({
   },
   Voice_95090_AwakerVoiceTitle = {Text = "승격·3"},
   Voice_95091_AwakerVoiceContent = {
-    Text = "당신…… 저에게 전하고 싶은 의도가 있으신가요? 당신의 사자는 언제든지 당신의 가르침을 듣기 위해 준비되어 있습니다."
+    Text = "나의 등불이시여, 이 육신에게 전할 말이 있나? 나는 그대의 사도로서, 언제든지 가르침에 귀 기울일 준비가 되어있다."
   },
   Voice_95091_AwakerVoiceTitle = {
     Text = "잡담·터치"
   },
   Voice_95092_AwakerVoiceContent = {
-    Text = "나를 비춰줘, 길 잃은 인도자여! 당신의 빛으로 나는 내가 봐야 할 모든 것을 이미 보았다…… 나는 이 저주받은 몸으로 모든 과거를 정화하고, 모든 미래가 이 빛 아래서 목욕할 수 있도록 하겠다!"
+    Text = "내게 비춰다오. 길 잃은 이들을 인도하시는 자여! 당신의 빛으로, 봐야 할 모든 걸 꿰뚫어…… 이 저주받은 육신으로, 지나간 모든 걸 정화시켜 다가올 모든 것을 이 빛 아래서 씻어내리라!"
   },
   Voice_95092_AwakerVoiceTitle = {
     Text = "계령·개화"
   },
   Voice_95092_UnlockDesc = {
-    Text = "계령 등급 15 도달 시 개방"
+    Text = "계령 등급 15 달성 시 해제"
   },
   Voice_95093_AwakerVoiceContent = {
-    Text = "빛을 읊조리라!"
+    Text = "빛을 찬양하라!"
   },
   Voice_95093_AwakerVoiceTitle = {Text = "스킬·1"},
   Voice_95391_AwakerVoiceContent = {
@@ -16119,7 +16627,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 11 도달 시 개방"
   },
   Voice_95399_AwakerVoiceContent = {
-    Text = "비밀 지키는 사람, 이리 오세요. 지금은 너무 생소하군요.  \n당신이 알아요? 처음 당신을 만났을 때, 언젠가 당신에게 잔인함과 차가움이라고 불리는 껍질을 벗을 수 있을 것이라고는 상상도 못 했습니다. 좀 웃기죠, 악명 높은 폭발의 주인이 하지만, 한 마음을 털어놓을 수 있는 가족을 갈망하고 있었습니다.  \n약속해 주세요, 만약 그 날 당신이 견딜 수 없게 된다면……마음속으로 나의 이름을 불러주세요, 그러면 나도 당신과 함께 나의 나라로 이끌겠습니다. 비록 이것이 모든 일이 오는 것을 지연시키는 방법이지만, 적어도 마지막 순간에는 당신이 내 품에서 편안히 쉴 수 있게 해줄 것입니다."
+    Text = "수호자, 좀 더 가까이 와서 앉아. 지금은 너무 서먹하잖아.\n너도 알고 있니? 처음 너를 만났을 때, 나는 언젠가 잔혹하고 냉혹하다는 이 껍데기를 너의 곁에서 벗어 던질 수 있으리라고는 생각도 못 했어. 우습지? 흉명이 자자한 불꽃의 주인이 진심을 털어놓을 수 있는 가족을 갈망하다니.\n약속해줘. 만약 언젠가 네가 버틸 수 없게 된다면… 마음속으로 내 이름을 불러. 나는 너를 데리고 나의 나라로 함께 가겠어. 이것이 모든 것의 도래를 늦출 뿐이라 해도, 적어도 마지막 순간만큼은 내 품 안에서 편히 쉬게 해줄게."
   },
   Voice_95399_AwakerVoiceTitle = {
     Text = "동조율·5"
@@ -16138,7 +16646,7 @@ local Text_Voice = readonly({
   },
   Voice_95402_AwakerVoiceTitle = {Text = "스킬·2"},
   Voice_95403_AwakerVoiceContent = {
-    Text = "성공적인 사냥이 끝난 후 항상 축하 연회가 필요해요, 함께 오세요, 제가 구운 낙타 고기와 방금 확보한 테킬라를 맛보세요. 잠깐, 작은 친구, 당신은 술을 마실타래 수 없겠군요…… 그럼 제가 특별히 만든 과일 주스를 드세요~"
+    Text = "성공적인 사냥이 끝난 후 항상 축하 연회가 필요해요, 함께 오세요, 제가 구운 낙타 고기와 방금 확보한 테킬라를 맛보세요. 잠깐, 작은 친구, 당신은 술을 마실 수 없겠군요…… 그럼 제가 특별히 만든 과일 주스를 드세요~"
   },
   Voice_95403_AwakerVoiceTitle = {
     Text = "동조율·2"
@@ -16172,7 +16680,7 @@ local Text_Voice = readonly({
     Text = "폭발하는 불꽃이여, 여기서 다시 타올라라!"
   },
   Voice_95410_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_95411_AwakerVoiceContent = {
     Text = "불꽃이 점점 커지고 있어. 꼬맹이, 성대한 불꽃놀이를 보고 싶지 않아?"
@@ -16282,7 +16790,7 @@ local Text_Voice = readonly({
   Voice_95430_AwakerVoiceContent = {
     Text = "여어, 꼬맹이. 뭔가 곤란한 일이라도 있어? 그럼, 이 카티구라가 나설 차례지. 성가신 일을 전부 \"쾅\" 하고, 날려버려 줄게."
   },
-  Voice_95430_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_95430_AwakerVoiceTitle = {Text = "각성"},
   Voice_95431_AwakerVoiceContent = {
     Text = "힘의 맛, 불행한 사람들을 써볼까?"
   },
@@ -16299,13 +16807,13 @@ local Text_Voice = readonly({
     Text = "초월 폭발"
   },
   Voice_95433_AwakerVoiceContent = {
-    Text = "전설의 아란 여왕, 위대한 욕망의 실타래체 티프레예소드, 내가 N를 추적할 때 그녀를 한 번 본 적이 있다. 그녀의 행동에 동의하지 않지만, 솔직히 말하자면, 만약 그것이 내가 모두를 「그」의 시선에서 살아남게 할 수 있는 유일한 방법이라면... 나도 같은 선택을 할 것이다. 그런 관점에서 보았을 때, 나와 그녀는 별로 다르지 않다."
+    Text = "전설의 아란 여왕, 위대한 욕망의 질체 티페레트·예소드, 내가 N를 추적할 때 그녀를 한 번 본 적이 있다. 그녀의 행동에 동의하지 않지만, 솔직히 말하자면, 만약 그것이 내가 모두를 「그」의 시선에서 살아남게 할 수 있는 유일한 방법이라면... 나도 같은 선택을 할 것이다. 그런 관점에서 보았을 때, 나와 그녀는 별로 다르지 않다."
   },
   Voice_95433_AwakerVoiceTitle = {
     Text = "잡담·타이스에 대해"
   },
   Voice_95433_UnlockDesc = {
-    Text = "깨어남체「타이스」획득 후 개방"
+    Text = "각성체「타이스」획득 후 개방"
   },
   Voice_95434_AwakerVoiceContent = {
     Text = "오, 제대로 총 손질이 되어있잖아."
@@ -16321,7 +16829,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 15 도달 시 개방"
   },
   Voice_96361_AwakerVoiceContent = {
-    Text = "여기 고딕 스타일의 종탑은 고전적인 분위기를 풍기고, 여기의 깨어남체는 내가 한 번도 경험하지 못한 맛이 있어, 죽은 자의 향기와 한줄기의 생명력 있는 냄새가 묘하게 어우러져, 정말……. 시도해 보고 싶은 마음이 듭니다."
+    Text = "여기 고딕 스타일의 종탑은 고전적인 분위기를 풍기고, 여기의 각성체는 내가 한 번도 경험하지 못한 맛이 있어, 죽은 자의 향기와 한줄기의 생명력 있는 냄새가 묘하게 어우러져, 정말……. 시도해 보고 싶은 마음이 듭니다."
   },
   Voice_96361_AwakerVoiceTitle = {
     Text = "잡담·미사그에 대해"
@@ -16336,7 +16844,7 @@ local Text_Voice = readonly({
     Text = "나는 이제 시작하기를 기다릴 수 없게 되었어."
   },
   Voice_96363_AwakerVoiceTitle = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   Voice_96364_AwakerVoiceContent = {
     Text = "마음을 움직였지, 그렇지? 자, 내 사랑하는 손님이여, 내 자리의 손님이 되어 이 성대한 잔치에 함께 오세요. 내가 너를 인도하여 모든 망자의 섬세한 여운을 함께 음미하게 하리라."
@@ -16369,7 +16877,7 @@ local Text_Voice = readonly({
     Text = "잡담·픽맨에 대해"
   },
   Voice_96367_UnlockDesc = {
-    Text = "깨어남체「픽맨」획득 후 개방"
+    Text = "각성체「픽맨」획득 후 개방"
   },
   Voice_96368_AwakerVoiceContent = {Text = "하!"},
   Voice_96368_AwakerVoiceTitle = {Text = "타격·1"},
@@ -16470,7 +16978,7 @@ local Text_Voice = readonly({
     Text = "잡담·레아에 대해"
   },
   Voice_96386_UnlockDesc = {
-    Text = "깨어남체「레아」획득 후 개방"
+    Text = "각성체「레아」획득 후 개방"
   },
   Voice_96387_AwakerVoiceContent = {
     Text = "당신은 아는가? 모든 생명이 사라질 때 긴 여운을 가진다. 그것들은 저음과 고음이 서로 다르며, 죽음이 강림하는 순간부터 하나하나 늘어나다가 점점 우주 사이로 사라지게 되며, 마치 어떤 한숨 같은 울림과 같다."
@@ -16532,7 +17040,7 @@ local Text_Voice = readonly({
     Text = "계령 등급 11 도달 시 개방"
   },
   Voice_96395_AwakerVoiceContent = {
-    Text = "당신의 열정적인 접대, 정말 감사드립니다. 후훗, 실타래로 영광이로군요."
+    Text = "당신의 열정적인 접대, 정말 감사드립니다. 후훗, 실로 영광이로군요."
   },
   Voice_96395_AwakerVoiceTitle = {Text = "승격·2"},
   Voice_96396_AwakerVoiceContent = {
@@ -16542,7 +17050,7 @@ local Text_Voice = readonly({
     Text = "조사 중단"
   },
   Voice_96397_AwakerVoiceContent = {
-    Text = "나는 물론 날이 갈수록 야만적이지 않은 괴물이 아니고, 죽음을 즐기는 과정이 엄숙하고 우아하다는 사실타래을 알아, 각 재료의 독특한 풍미를 존경하며 소통하고 이해해야 해."
+    Text = "나는 물론 날것을 먹는 야만적인 괴물이 아니고, 죽음을 즐기는 과정은 엄숙하고 우아해, 각 재료의 독특한 풍미를 존경하며 소통하고 이해해야 해."
   },
   Voice_96397_AwakerVoiceTitle = {
     Text = "계령·응시"
@@ -16568,7 +17076,7 @@ local Text_Voice = readonly({
   Voice_96400_AwakerVoiceContent = {
     Text = "아아, 이 가슴을 들뜨게 하는 매혹적인 향기. 당신을 제 성전에 초대할 날이 기다려지는군요."
   },
-  Voice_96400_AwakerVoiceTitle = {Text = "깨어남"},
+  Voice_96400_AwakerVoiceTitle = {Text = "각성"},
   Voice_96401_AwakerVoiceContent = {
     Text = "피 한 방울, 살 한 점까지, 모든 걸 제게 맡기도록 하세요!"
   },

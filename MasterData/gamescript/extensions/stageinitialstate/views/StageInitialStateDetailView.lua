@@ -107,8 +107,7 @@ function StageInitialStateDetailView:_GetStateDesc(stateId)
   local stateConfig = StateDataUtils.GetConfig(stateId)
   local stateName = LT.Text(stateConfig and stateConfig.Name or "")
   local stateDesc = LT.Text(stateConfig and stateConfig.Desc or "")
-  do return string.format, LT.Text("StageInitialStateContent"), stateName end
-  return string.format, LT.Text("StageInitialStateContent"), stateName, stateDesc
+  return string.format(LT.Text("StageInitialStateContent"), stateName, stateDesc)
 end
 
 function StageInitialStateDetailView:_ProcessDescCellAtIndex(cell, data)

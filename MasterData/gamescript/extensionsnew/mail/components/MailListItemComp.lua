@@ -1,3 +1,5 @@
+local TYPEOF_TMP_Text = typeof(CS.TMPro.TMP_Text)
+local CHAR_TRUNCATE_LANGS
 local MailListItemComp, Super = NewViewComponent("MailListItemComp")
 
 function MailListItemComp:ctor(uiNode, view, mailData, isSelected, clickCb)
@@ -17,7 +19,26 @@ function MailListItemComp:RegisterEvents()
 end
 
 function MailListItemComp:OnEnterComponent()
+  self:_SetupTitleOverflow()
   self:_RefreshAll()
+end
+
+function MailListItemComp:_SetupTitleOverflow()
+  if not CHAR_TRUNCATE_LANGS then
+    CHAR_TRUNCATE_LANGS = StrUtils.CHAR_TRUNCATE_LANGS
+  end
+  local langCode = DataCenter.gameData.CurrTextLanguage
+  if not CHAR_TRUNCATE_LANGS[langCode] then
+    return
+  end
+  local titleNode = self.ui.Text_Introduce
+  if not titleNode then
+    return
+  end
+  local textComp = titleNode:GetComponent(TYPEOF_TMP_Text)
+  if textComp then
+    textComp.overflowMode = CS.TMPro.TextOverflowModes.Ellipsis
+  end
 end
 
 function MailListItemComp:_RefreshAll()
@@ -26,16 +47,16 @@ function MailListItemComp:_RefreshAll()
   end
   local mailUid = self._mailData:GetMailUid()
   local model = MailModel.Instance
-  self:SetText(self.ui.Text_Introduce, model:GetMailTitle(mailUid))
-  self:SetText(self.ui.Text_Detail, model:GetPublisher(mailUid))
-  self:SetText(self.ui.Text_Date, model:GetLeftTime(mailUid))
+  self:SetText(self.ui.Text_Introduce, self._mailData:GetDisplayListTitle())
+  self:SetText(self.ui.Text_Detail, self._mailData:GetDisplaySender())
+  self:SetText(self.ui.Text_Date, self._mailData:GetLeftTimeText())
   local hasRead = model:IsMailRead(mailUid)
   local colorType = hasRead and CommonDefine.ColorType.Dark or CommonDefine.ColorType.Light
   self:SetTextColorType(self.ui.Text_Introduce, colorType)
   self:SetTextColorType(self.ui.Text_Detail, colorType)
   self:SetTextColorType(self.ui.Text_Date, colorType)
   local iconNode = self.ui.Image_Icon or self.ui.Prompt
-  local cfg = model:GetMailConfig(self._mailData:GetCfgTid())
+  local cfg = MailDataUtils.GetMailConfig(self._mailData:GetCfgTid())
   local promptImg
   if cfg and cfg.ListIcon then
     promptImg = cfg.ListIcon

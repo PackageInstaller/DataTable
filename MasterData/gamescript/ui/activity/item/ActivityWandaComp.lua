@@ -47,7 +47,7 @@ function ActivityWandaComp:BindShopItem()
   end
   self:BindCoin(showMoneyGroup)
   self.binder:BindZ1Button(self.ui.Btn_Shop, function()
-    ShopController.Instance:OpenActivityShopView(self.activityTid)
+    MainShopController.Instance:OpenActivityShopView(self.activityTid)
   end)
 end
 
@@ -73,8 +73,7 @@ function ActivityWandaComp:BindCoin(showMoneyGroup)
       local moneyItemCfg = showMoneyId and ItemDataUtils.GetItemConfig(showMoneyId)
       if moneyItemCfg and imageGo and numTextGo then
         self.binder:BindToText(numTextGo, function()
-          do return ItemDataUtils.GetItemNum end
-          return ItemDataUtils.GetItemNum, showMoneyId
+          return ItemDataUtils.GetItemNum(showMoneyId)
         end)
         self.binder:SetImageSync(imageGo, ItemDataUtils.GetIcon(showMoneyId))
       end

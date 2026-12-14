@@ -8,14 +8,7 @@ Catatan Pertandingan&{s1}#Level Preset&{s2}#
 Level Draft&{s3}#]]
   },
   PermResSummary_133964_Desc = {
-    Text = [[
-Bab Kelupaan  Normal&{s1}#Bab Kelupaan  Sulit &{s2}#
-Bab Bintang  Normal &{s3} #Bab Bintang  Sulit &{s4} #
-Catatan Ekspedisi  Normal &{s5} #Catatan Ekspedisi  Sulit &{s6} #
-Penyelaman Kesadaran  Normal &{s7} #Penyelaman Kesadaran  Sulit &{s8} #
-Dimensi Mimpi Asing  Normal &{s9} #Dimensi Mimpi Asing  Sulit &{s10} #
-Koneksi Multidimensi  Normal &{s11} #Koneksi Multidimensi  Sulit &{s12} #
-Kegilaan Proliferasi  Hadiah Penyelesaian &{s13} #]]
+    Text = "Bab Lupakan·Biasa&{s1}#Bab Lupakan·Keras &{s2}#\nBab Bintang·Biasa &{s3} #Bab Bintang·Keras &{s4} #\nRekam Jejak Satuan Tugas·Biasa &{s5} #Rekam Jejak Satuan Tugas·Keras &{s6} #\nYang berkelana·Biasa &{s7} #Yang berkelana·Keras &{s8} #\nLanskap mimpi·Biasa &{s9} #Lanskap mimpi·Keras &{s10} #\nTautan Multidimensi·Biasa &{s11} #Tautan Multidimensi·Keras &{s12} #\nFrenesi Pembiakan·Hadiah untuk menyelesaikan misi &{s13} #"
   },
   PermResSummary_133965_Desc = {
     Text = [[

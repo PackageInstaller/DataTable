@@ -26,6 +26,7 @@ function MainCGView:OnExitView()
     self._gcTimer = nil
   end
   Super.OnExitView(self)
+  ResGcMgr.Instance:UnloadUnusedAssets()
 end
 
 function MainCGView:_IsTouching()

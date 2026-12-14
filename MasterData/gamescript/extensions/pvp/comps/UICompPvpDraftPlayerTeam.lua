@@ -22,8 +22,7 @@ function UICompPvpDraftPlayerTeam:_UpdateViewData()
 end
 
 function UICompPvpDraftPlayerTeam:_GetPlayerData()
-  do return PvpDraftModel.Instance.GetMyPlayerData end
-  return PvpDraftModel.Instance.GetMyPlayerData, PvpDraftModel.Instance
+  return PvpDraftModel.Instance:GetMyPlayerData()
 end
 
 function UICompPvpDraftPlayerTeam:_RefreshView()

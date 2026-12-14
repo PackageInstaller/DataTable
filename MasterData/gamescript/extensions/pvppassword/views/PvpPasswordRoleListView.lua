@@ -135,11 +135,9 @@ end
 
 function PvpPasswordRoleListView:_GetPlayerStateDesc()
   if PvpPasswordModel.Instance:GetPvpType() == PvpDefine.PvpType.PreBuilt then
-    do return LT.Text end
-    return LT.Text, "MatchingPasswordBattle"
+    return LT.Text("MatchingPasswordBattle")
   else
-    do return LT.Text end
-    return LT.Text, "MatchingPasswordBattle"
+    return LT.Text("MatchingPasswordBattle")
   end
 end
 

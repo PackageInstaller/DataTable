@@ -390,8 +390,7 @@ M.UnRecoverKeyStore = KeyStore
 local SPRawKeyStore = {}
 
 function SPRawKeyStore.get(_sp_name, _key)
-  do return ExtKeyStore.get, _key end
-  return ExtKeyStore.get, _key, _sp_name
+  return ExtKeyStore.get(_key, _sp_name)
 end
 
 function SPRawKeyStore.set(_sp_name, _key, _value)
@@ -449,8 +448,7 @@ function WebView.open(url, injection, option, on_js_callback, on_close_callback)
   end
   if M.support_webview() and not use_os_browser then
     local EWB = require("ejoysdk_lua.ejoysdk_webview_manager")
-    do return EWB.add_webview, url, injection, option, on_js_callback end
-    return EWB.add_webview, url, injection, option, on_js_callback, on_close_callback, nil, nil, nil
+    return EWB.add_webview(url, injection, option, on_js_callback, on_close_callback)
   end
   injection = injection or {}
   if not injection[".ejoy.com"] then
@@ -467,21 +465,18 @@ function WebView.open(url, injection, option, on_js_callback, on_close_callback)
     optionString = msg
   end
   local injectionString = JSON.encode(injection)
-  do return _ejoysdk.webview_open, url, injectionString end
-  return _ejoysdk.webview_open, url, injectionString, optionString
+  return _ejoysdk.webview_open(url, injectionString, optionString)
 end
 
 function WebView.close()
-  do return end
-  return _ejoysdk.webview_close, nil
+  return _ejoysdk.webview_close()
 end
 
 function WebView.remove_cache(_url)
 end
 
 function WebView.is_opened()
-  do return end
-  return _ejoysdk.webview_is_opened, nil
+  return _ejoysdk.webview_is_opened()
 end
 
 function WebView.is_opened_async(cb)
@@ -500,22 +495,19 @@ end
 function WebView.show(params)
   params = params or {}
   local parmasString = JSON.encode({type = ACT_WEBVIEW_SHOW, data = params})
-  do return M.sync_call, SYNC_WEBVIEW_OPERATOR end
-  return M.sync_call, SYNC_WEBVIEW_OPERATOR, parmasString
+  return M.sync_call(SYNC_WEBVIEW_OPERATOR, parmasString)
 end
 
 function WebView.hide(params)
   params = params or {}
   local parmasString = JSON.encode({type = ACT_WEBVIEW_HIDE, data = params})
-  do return M.sync_call, SYNC_WEBVIEW_OPERATOR end
-  return M.sync_call, SYNC_WEBVIEW_OPERATOR, parmasString
+  return M.sync_call(SYNC_WEBVIEW_OPERATOR, parmasString)
 end
 
 function WebView.remove_hide_cache(params)
   params = params or {}
   local parmasString = JSON.encode({type = ACT_WEBVIEW_REMOVE_HIDE_CACHE, data = params})
-  do return M.sync_call, SYNC_WEBVIEW_OPERATOR end
-  return M.sync_call, SYNC_WEBVIEW_OPERATOR, parmasString
+  return M.sync_call(SYNC_WEBVIEW_OPERATOR, parmasString)
 end
 
 function WebView.prepare(_params)
@@ -599,8 +591,7 @@ function Sysinfo.idfa()
 end
 
 function Sysinfo.device_id()
-  do return end
-  return Sysinfo.idfa, nil
+  return Sysinfo.idfa()
 end
 
 function Sysinfo.package_name()
@@ -612,8 +603,7 @@ function Sysinfo.package_type()
 end
 
 function Sysinfo.app_name()
-  do return end
-  return Sysinfo.package_name, nil
+  return Sysinfo.package_name()
 end
 
 function Sysinfo.os_version()
@@ -627,8 +617,7 @@ function Sysinfo.install_time()
   if _ejoysdk.sysinfo_install_time then
     local install_time = tonumber(_ejoysdk.sysinfo_install_time())
     if install_time then
-      do return math.floor end
-      return math.floor, install_time
+      return math.floor(install_time)
     end
   end
   return -1
@@ -638,8 +627,7 @@ function Sysinfo.update_time()
   if _ejoysdk.sysinfo_update_time then
     local update_time = tonumber(_ejoysdk.sysinfo_update_time())
     if update_time then
-      do return math.floor end
-      return math.floor, update_time
+      return math.floor(update_time)
     end
   end
   return -1
@@ -662,8 +650,7 @@ function Sysinfo.network_type()
 end
 
 function Sysinfo.network_type_cache()
-  do return end
-  return M.Sysinfo.network_type, nil
+  return M.Sysinfo.network_type()
 end
 
 function Sysinfo.network_type_name()
@@ -714,18 +701,15 @@ function Sysinfo.screen()
 end
 
 function Sysinfo.si()
-  do return end
-  return Sysinfo.idfa, nil
+  return Sysinfo.idfa()
 end
 
 function Sysinfo.uuid()
-  do return end
-  return Sysinfo.idfa, nil
+  return Sysinfo.idfa()
 end
 
 function Sysinfo.utdid()
-  do return end
-  return Sysinfo.idfa, nil
+  return Sysinfo.idfa()
 end
 
 local computer_info = {model = nil, brand = nil}
@@ -837,8 +821,7 @@ end
 function Sysinfo.open_url(url)
   local option = {webview_type = "os_browser"}
   local option_str = JSON.encode(option)
-  do return _ejoysdk.sysinfo_open_url, url, "" end
-  return _ejoysdk.sysinfo_open_url, url, "", option_str
+  return _ejoysdk.sysinfo_open_url(url, "", option_str)
 end
 
 function Sysinfo.can_open_url(_url)
@@ -1276,8 +1259,7 @@ function Sysinfo.get_device_system()
 end
 
 function Sysinfo.get_device_system_version()
-  do return end
-  return Sysinfo.os_version, nil
+  return Sysinfo.os_version()
 end
 
 local function table_maxn(t)
@@ -1359,8 +1341,7 @@ function Modal.alert(title, message, _cb)
     message = tostring(message),
     buttons = {"确定"}
   }
-  do return Modal.open, title, option end
-  return Modal.open, title, option, _cb
+  return Modal.open(title, option, _cb)
 end
 
 function Modal.open(title, option, _cb)
@@ -1561,13 +1542,11 @@ function _FileCompat.writefile_fullpath(filename, filedata, append, is_b64)
 end
 
 function _FileCompat.readfile_fullpath(_filename)
-  do return _ejoysdk.lread end
-  return _ejoysdk.lread, _filename
+  return _ejoysdk.lread(_filename)
 end
 
 function _FileCompat.readfile(filename, _from_bundle)
-  do return _ejoysdk.lread end
-  return _ejoysdk.lread, filename
+  return _ejoysdk.lread(filename)
 end
 
 function _FileCompat.process_exists(path)
@@ -1657,8 +1636,7 @@ function _FileCompat.process_batch_copy(map, cb, opts)
   end
   
   local function _batch_op(src, dst, _override)
-    do return _do_copy, src, dst end
-    return _do_copy, src, dst, _override
+    return _do_copy(src, dst, _override)
   end
   
   LUA_FILE.batch_src_dst_operation(map, _batch_op, function(succ, code, msg, result_ext)
@@ -1718,8 +1696,7 @@ end
 _FileCompat.sep = "\\"
 
 function _FileCompat.join(path)
-  do return table.concat, path end
-  return table.concat, path, _FileCompat.sep
+  return table.concat(path, _FileCompat.sep)
 end
 
 function _FileCompat.dirname(path)
@@ -1729,8 +1706,7 @@ end
 
 function _FileCompat.process_rename(src_fullpath, dst_fullpath)
   if _ejoysdk.renamefile then
-    do return _ejoysdk.renamefile, src_fullpath end
-    return _ejoysdk.renamefile, src_fullpath, dst_fullpath, nil, nil, nil, nil, nil
+    return _ejoysdk.renamefile(src_fullpath, dst_fullpath)
   end
   local ret, code, msg = LUA_FILE.rename(src_fullpath, dst_fullpath)
   if not ret and _ejoysdk.utf8_to_acp then
@@ -2000,8 +1976,7 @@ function _FileBatch.process_batch_copy(map, cb, opts)
 end
 
 function _FileBatch.process_rename(src_fullpath, dst_fullpath)
-  do return _ejoysdk.renamefile, src_fullpath end
-  return _ejoysdk.renamefile, src_fullpath, dst_fullpath
+  return _ejoysdk.renamefile(src_fullpath, dst_fullpath)
 end
 
 function _FileBatch.process_batch_rename(map, cb, opts)
@@ -2134,19 +2109,7 @@ function HTTP.submit_download_list(list, file_ext, opts, submit_cb, single_cb, s
     list_data = list_str
     _ejoysdk.log("submit_download_list use list cnt:" .. tostring(submit_cnt))
   end
-  do return M.async_call, "submit_download_list", function(ret)
-    ret = ret or {}
-    M.log("process_batch_info >>")
-    M.log(ret)
-    if ret.succ then
-      if submit_cb then
-        submit_cb(true)
-      end
-    elseif submit_cb then
-      submit_cb(false, ret.code, ret.msg)
-    end
-  end end
-  return M.async_call, "submit_download_list", function(ret)
+  return M.async_call("submit_download_list", function(ret)
     ret = ret or {}
     M.log("process_batch_info >>")
     M.log(ret)
@@ -2162,9 +2125,7 @@ function HTTP.submit_download_list(list, file_ext, opts, submit_cb, single_cb, s
     file = file_path,
     file_ext = file_ext,
     opts = opts
-  }, function(...)
-    single_header_cb(item_task_id, ...)
-  end
+  })
 end
 
 function HTTP.update_download_priority(task_id_priority_map, cb)
@@ -2387,21 +2348,18 @@ function Media.get_record_dir()
   if not M.is_support_function(CONSTANTS.NATIVE_SUPPORT_FUNCTION_NAMES.MEDIA_RECORD) then
     return
   end
-  do return M.Path.join, (M.File.get_ext_file_dir()) end
-  return M.Path.join, M.File.get_ext_file_dir(), "records"
+  return M.Path.join(M.File.get_ext_file_dir(), "records")
 end
 
 function Media.is_support()
-  do return M.is_support_function end
-  return M.is_support_function, CONSTANTS.NATIVE_SUPPORT_FUNCTION_NAMES.MEDIA_RECORD
+  return M.is_support_function(CONSTANTS.NATIVE_SUPPORT_FUNCTION_NAMES.MEDIA_RECORD)
 end
 
 local Sdkinfo = {}
 M.Sdkinfo = Sdkinfo
 
 function Sdkinfo.getSDKVersionName(sdkName)
-  do return _ejoysdk.sdkinfo_get_version_name end
-  return _ejoysdk.sdkinfo_get_version_name, sdkName
+  return _ejoysdk.sdkinfo_get_version_name(sdkName)
 end
 
 function M.disable_embed_webview(disable)
@@ -2499,8 +2457,7 @@ end
 function M.copy_clipboard(_params)
   if _ejoysdk.copy_clipboard then
     local data_str = _ejoysdk.copy_clipboard(JSON.encode(_params))
-    do return JSON.decode end
-    return JSON.decode, data_str
+    return JSON.decode(data_str)
   end
   return {
     succ = false,
@@ -2562,8 +2519,7 @@ end
 
 _ejoysdk.register_cb("FOREIGN_NATIVE_CALL", function(...)
   local lua_adapter = require("ejoysdk_lua.ejoysdk_foreign_call")
-  do return lua_adapter.input, ... end
-  return lua_adapter.input, ...
+  return lua_adapter.input(...)
 end)
 _ejoysdk.register_cb("FOREIGN_JSON_DECODE", CJSON.decode)
 _ejoysdk.register_cb("FOREIGN_JSON_ENCODE", CJSON.encode)
@@ -2759,13 +2715,11 @@ function Sysinfo.set_audio_options(_category, _mode, _options, _fore_active)
 end
 
 function M.scroll_log_file(_file_name)
-  do return M.sync_call end
-  return M.sync_call, "scroll_log_file"
+  return M.sync_call("scroll_log_file")
 end
 
 function M.flush_log()
-  do return M.sync_call end
-  return M.sync_call, "flush_log"
+  return M.sync_call("flush_log")
 end
 
 function M.get_log_file_infos(_params, cb)
@@ -2844,13 +2798,11 @@ function M.scroll_jf_log()
 end
 
 function M.get_ej_debugable()
-  do return _FileCompat.process_exists end
-  return _FileCompat.process_exists, "C:/EjoySdkLogs"
+  return _FileCompat.process_exists("C:/EjoySdkLogs")
 end
 
 function M.get_ej_detail_debuggable()
-  do return _FileCompat.process_exists end
-  return _FileCompat.process_exists, "C:/ejoysdk_dl.debug"
+  return _FileCompat.process_exists("C:/ejoysdk_dl.debug")
 end
 
 function M.switch_to_game()

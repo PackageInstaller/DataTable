@@ -32,13 +32,11 @@ local function CreateGetSourceFunction(source, self)
   if "string" == sourceType then
     assert(self.parent)
     local parentSourceFunction = CreateGetSourceFunction(self.parent.source, self.parent)
-    do return createGetter, source end
-    return createGetter, source, parentSourceFunction
+    return createGetter(source, parentSourceFunction)
   elseif nil == source and self.parent ~= nil then
     return self.parent.source
   elseif "table" == sourceType then
-    do return reactive end
-    return reactive, source, source, parentSourceFunction
+    return reactive(source)
   else
     return source
   end
@@ -220,9 +218,7 @@ function Binder:createGetter(expOrFn)
   local getter
   if "function" == type(expOrFn) then
     function getter()
-      do return expOrFn end
-      
-      return expOrFn, self.source
+      return expOrFn(self.source)
     end
   else
     getter = createGetter(expOrFn, self.source)
@@ -251,8 +247,7 @@ function Binder:newFunction(fn, source, sync)
       invalidateJob(i)
       jobs[i] = nil
     end
-    do return end
-    return runner, pairs(jobs)
+    return runner()
   end
   
   local options = {}
@@ -350,12 +345,10 @@ function Binder:BindToRaw(onValueChange, bintTo, sync)
   
   local function onChange(_, ...)
     ownBinder:clearChildren()
-    do return onValueChange, ownBinder, ... end
-    return onValueChange, ownBinder, ...
+    return onValueChange(ownBinder, ...)
   end
   
-  do return self.SimpleBindToRaw, self, onChange, bintTo end
-  return self.SimpleBindToRaw, self, onChange, bintTo, sync
+  return self:SimpleBindToRaw(onChange, bintTo, sync)
 end
 
 function Binder:SimpleBindToRaw(onValueChange, bintTo, sync)
@@ -363,12 +356,10 @@ function Binder:SimpleBindToRaw(onValueChange, bintTo, sync)
     local onChange = onValueChange
     
     function onValueChange(binder, ...)
-      do return onChange, binder, ... end
-      return onChange, binder, ...
+      return onChange(binder, ...)
     end
   end
-  do return self.Watch, self, bintTo, onValueChange, true end
-  return self.Watch, self, bintTo, onValueChange, true, sync
+  return self:Watch(bintTo, onValueChange, true, sync)
 end
 
 Binder.BindToRawEx = Binder.BindToRaw
@@ -412,10 +403,7 @@ function Binder:BindCallback(onBind, onUnbind)
   self:onDestroy(function()
     onUnbind()
   end)
-  do return end
-  return onBind, self, function()
-    onUnbind()
-  end
+  return onBind()
 end
 
 function Binder:BindEvent(event, callback)
@@ -469,7 +457,7 @@ end
 
 function Binder:BindSet(expOrFn, fnUpdate, sync)
   local refs = {}
-  do return self.BindRawTable, self, expOrFn, function(valueBinder, value, old)
+  return self:BindRawTable(expOrFn, function(valueBinder, value, old)
     if old and refs[old] then
       refs[old] = refs[old] - 1
       if refs[old] <= 0 then
@@ -485,24 +473,7 @@ function Binder:BindSet(expOrFn, fnUpdate, sync)
         refs[value] = refs[value] + 1
       end
     end
-  end end
-  return self.BindRawTable, self, expOrFn, function(valueBinder, value, old)
-    if old and refs[old] then
-      refs[old] = refs[old] - 1
-      if refs[old] <= 0 then
-        refs[old] = nil
-        fnUpdate(valueBinder, nil, old)
-      end
-    end
-    if value then
-      if not refs[value] then
-        refs[value] = 1
-        fnUpdate(valueBinder, value, nil)
-      else
-        refs[value] = refs[value] + 1
-      end
-    end
-  end, sync
+  end, sync)
 end
 
 function Binder:BindRawTable(expOrFn, fnUpdate, sync, finishCall)
@@ -663,8 +634,7 @@ function Binder.apiNewBinder(source, name)
 end
 
 function Binder.apiNew(fn)
-  do return Binder.newFunction, target end
-  return Binder.newFunction, target, fn
+  return Binder.newFunction(target, fn)
 end
 
 function Binder:createModel(Model, ...)

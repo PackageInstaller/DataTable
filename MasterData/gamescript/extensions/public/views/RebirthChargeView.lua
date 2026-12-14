@@ -82,7 +82,7 @@ function RebirthChargeView:_RefreshCurrency()
     self.costItemTid,
     self.rebirthItemId
   }
-  self:AddViewComponentOnce(self.ui.UI_Common_Item_Coin_Group, UICompCommonCurrencyGroupItem, currencyList)
+  self:AddViewComponentOnce(self.ui.UI_Common_Item_Coin_Group, UICompCommonCurrencyGroupItem, currencyList, nil, nil, nil, "trade")
 end
 
 function RebirthChargeView:_RefreshCostItemInfo()

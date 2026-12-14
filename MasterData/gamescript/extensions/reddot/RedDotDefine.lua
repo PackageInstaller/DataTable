@@ -51,6 +51,7 @@ RedDotDefine.DynamicRedDotID = {
   ActivityWorldBossEntry = "ActivityWorldBossEntry",
   GuideNoteSidebarTab = "GuideNoteSidebarTab",
   GuideNoteMainEntry = "GuideNoteMainEntry",
+  GuideNoteSubTab = "GuideNoteSubTab",
   GuideNoteTierReward = "GuideNoteTierReward",
   RedDotConversionRemain = "RedDotConversionRemain",
   MainStageGroupSimpleRedDotEntry = "MainStageGroupSimpleRedDotEntry",
@@ -58,6 +59,7 @@ RedDotDefine.DynamicRedDotID = {
   MainStageGroupNorNightmareRedDotEntry = "MainStageGroupNorNightmareRedDotEntry",
   StageGroupRememberRedDotEntry = "StageGroupRememberRedDotEntry",
   StageGroupRedDot = "StageGroupRedDot",
+  ChapterStageNewRedDot = "ChapterStageNewRedDot",
   ResonanceRedDot = "ResonanceRedDot",
   ResonanceGroupRedDot = "ResonanceGroupRedDot",
   StageGroupStarsProgRedDot = "StageGroupStarsProgRedDot",
@@ -73,7 +75,11 @@ RedDotDefine.DynamicRedDotID = {
   TutorialMainTabRedDot = "TutorialMainTabRedDot",
   TutorialMainItemRedDot = "TutorialMainItemRedDot",
   TutorialMainNextPageRedDot = "TutorialMainNextPageRedDot",
-  MailItemUnread = "MailItemUnread"
+  MailItemUnread = "MailItemUnread",
+  SummonRealmsEntry = "SummonRealmsEntry",
+  SummonPoolListItem = "SummonPoolListItem",
+  SummonPoolGroupItemRed = "SummonPoolGroupItemRed",
+  PvpCareerLevelReward = "PvpCareerLevelReward"
 }
 RedDotDefine.ServerRedDotID = {
   StageNewRedDot = "new_stage_unlock"
@@ -132,5 +138,8 @@ RedDotDefine.RedDotConfigs = {
       redDotID = RedDotDefine.RedDotID.DailyCopyCareerLevel
     }
   }
+}
+RedDotDefine.ImmediateRefreshUrls = {
+  [Urls.ResonanceMainPanel] = true
 }
 return RedDotDefine

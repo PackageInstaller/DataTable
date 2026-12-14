@@ -82,8 +82,7 @@ function BattleCmdServer:GetSkillConfigTQList(colName)
   end
   local skillCfg = self.battleEngine.battleDT.Skill[self.skillConfigId]
   if bc.SkillFormatCondListField[colName] then
-    do return BattleUtilServer.GetTrueConditionByCmd, self end
-    return BattleUtilServer.GetTrueConditionByCmd, self, skillCfg[colName], nil, nil, nil, nil, nil
+    return BattleUtilServer.GetTrueConditionByCmd(self, skillCfg[colName])
   end
   local tqList = skillCfg[colName]
   local breakSkillLevel, potencyLevel = 0, 0
@@ -102,12 +101,10 @@ function BattleCmdServer:GetSkillConfigTQText(colName)
   local skillCfg = self.battleEngine.battleDT.Skill[self.skillConfigId]
   local condList = skillCfg["temp" .. colName]
   if condList then
-    do return BattleUtilServer.GetTrueConditionByCmd, self end
-    return BattleUtilServer.GetTrueConditionByCmd, self, condList, nil, nil, nil, nil, nil
+    return BattleUtilServer.GetTrueConditionByCmd(self, condList)
   end
   if skillCfg.IsPVP and bc.SkillCondListField[colName] then
-    do return BattleUtilServer.GetTrueConditionByCmd, self end
-    return BattleUtilServer.GetTrueConditionByCmd, self, skillCfg[colName], nil, nil, nil, nil, nil
+    return BattleUtilServer.GetTrueConditionByCmd(self, skillCfg[colName])
   end
   local tqText = skillCfg[colName]
   if tqText then
@@ -116,8 +113,7 @@ function BattleCmdServer:GetSkillConfigTQText(colName)
     if awaker:IsRoleType(bc.RoleType.Awaker) then
       breakSkillLevel, potencyLevel = awaker:GetBreakSkillAndPotencyLevel()
     end
-    do return BattleUtilServer.GetTQText, tqText, breakSkillLevel end
-    return BattleUtilServer.GetTQText, tqText, breakSkillLevel, potencyLevel
+    return BattleUtilServer.GetTQText(tqText, breakSkillLevel, potencyLevel)
   end
 end
 
@@ -224,18 +220,15 @@ function BattleCmdServer:GetSkillArgs()
 end
 
 function BattleCmdServer:GetValueByCmd(cmdStr)
-  do return self.cmdParser.GetValueByCmd, self.cmdParser end
-  return self.cmdParser.GetValueByCmd, self.cmdParser, cmdStr
+  return self.cmdParser:GetValueByCmd(cmdStr)
 end
 
 function BattleCmdServer:GetValueListByCmd(cmdStr)
-  do return self.cmdParser.GetValueListByCmd, self.cmdParser end
-  return self.cmdParser.GetValueListByCmd, self.cmdParser, cmdStr
+  return self.cmdParser:GetValueListByCmd(cmdStr)
 end
 
 function BattleCmdServer:GenerateTargetsExp(targetType, effectUid)
-  do return self.cmdParser.GenerateTargetsExp, self.cmdParser, targetType end
-  return self.cmdParser.GenerateTargetsExp, self.cmdParser, targetType, effectUid
+  return self.cmdParser:GenerateTargetsExp(targetType, effectUid)
 end
 
 function BattleCmdServer:SetUpperTargets(targets)
@@ -251,13 +244,11 @@ function BattleCmdServer:SetMemberValue(key, value)
 end
 
 function BattleCmdServer:GetMemberValue(key)
-  do return self.cmdParser.GetMemberValue, self.cmdParser end
-  return self.cmdParser.GetMemberValue, self.cmdParser, key
+  return self.cmdParser:GetMemberValue(key)
 end
 
 function BattleCmdServer:HasMemberValue(key)
-  do return self.cmdParser.HasMemberValue, self.cmdParser end
-  return self.cmdParser.HasMemberValue, self.cmdParser, key
+  return self.cmdParser:HasMemberValue(key)
 end
 
 function BattleCmdServer:CalcCrit(target)
@@ -363,8 +354,7 @@ function BattleCmdServer:GetSkillType()
     local card = self.battleEngine:GetObj(self.cardUid)
     return card and card:GetType()
   end
-  do return self.GetSkillConfigTQList, self end
-  return self.GetSkillConfigTQList, self, "Type"
+  return self:GetSkillConfigTQList("Type")
 end
 
 function BattleCmdServer:GetSkillTypeStr()
@@ -555,9 +545,11 @@ function BattleCmdServer:__GetShowDamage(value, paraPlusName, caster, formulaSub
     spellboundDmgPer5 = caster:GetProperty(BP.spellbound_dmg_per5) or spellboundDmgPer5
     if card and not table.contains(skillTypes, bc.SkillType.Card_Awake) then
       cardDamagePer2 = card:GetProperty(BP.card_damage_per2)
-      cardInsideDmgPer = caster:GetProperty(BP.i_damage_per_card)
-      cardOutsideDmgPer = caster:GetProperty(BP.o_damage_per_card)
-      awaker_CmdCard_dmg_per = card:CardTypeMatch(bc.CardTypeInstruction) and caster:GetProperty(BP.awaker_CmdCard_dmg_per) or awaker_CmdCard_dmg_per
+      if card:CardTypeMatch(bc.CardTypeInstruction) then
+        cardInsideDmgPer = caster:GetProperty(BP.i_damage_per_card)
+        cardOutsideDmgPer = caster:GetProperty(BP.o_damage_per_card)
+        awaker_CmdCard_dmg_per = caster:GetProperty(BP.awaker_CmdCard_dmg_per) or awaker_CmdCard_dmg_per
+      end
     end
     for _, skillType in ipairs(skillTypes) do
       skillTypeInsideDmgPer = skillTypeInsideDmgPer * (1 + caster:GetProperty(bc.SkillType2InsideDamagePer[skillType]) / 100)
@@ -741,13 +733,11 @@ function BattleCmdServer:GetRealDmg(baseDamage, target, defaultIsCrit, paraPlusN
   self.battleEngine:Debug("计算得到的卡面伤害为", cardDmg, isCrit)
   local realDmg = self:__GetFinalDamage(cardDmg, target, isCrit, formulaSubType)
   self.battleEngine:Debug("计算得到的打出伤害为", realDmg, isCrit)
-  do return math.ceil end
-  return math.ceil, realDmg, "计算得到的打出伤害为", realDmg, isCrit
+  return math.ceil(realDmg)
 end
 
 function BattleCmdServer:GetRealScarletBlood(baseBlood)
-  do return self.GetShowScarletBlood, self end
-  return self.GetShowScarletBlood, self, baseBlood
+  return self:GetShowScarletBlood(baseBlood)
 end
 
 function BattleCmdServer:__GetShowBlock(value, paraPlusName, caster, formulaSubType)
@@ -807,9 +797,9 @@ function BattleCmdServer:__GetShowBlock(value, paraPlusName, caster, formulaSubT
       skillTypeInsideBlockPer = skillTypeInsideBlockPer * (1 + caster:GetProperty(bc.SkillType2InsideBlockPer[skillType]) / 100)
       awaker_ulti_block_per = skillType == bc.SkillType.Ulti_Skill and caster:GetProperty(BP.awaker_ulti_block_per) or awaker_ulti_block_per
     end
-    if card and not table.contains(skillTypes, bc.SkillType.Card_Awake) then
+    if isInstructionCard then
       cardBlockPer = caster:GetProperty(BP.block_per_card)
-      awaker_CmdCard_block_per = isInstructionCard and caster:GetProperty(BP.awaker_CmdCard_block_per) or awaker_CmdCard_block_per
+      awaker_CmdCard_block_per = caster:GetProperty(BP.awaker_CmdCard_block_per) or awaker_CmdCard_block_per
     end
   end
   local card_block_per2_n2 = 0
@@ -947,18 +937,23 @@ function BattleCmdServer:__GetShowHeal(value, paraPlusName, caster, formulaSubTy
     spellboundHealPer5 = caster:GetProperty(BP.spellbound_heal_per5) or spellboundHealPer5
     for _, skillType in ipairs(skillTypes) do
       for _, healPer in ipairs(bc.SkillType2HealPer[skillType] or {}) do
-        skillTypeHealPer = skillTypeHealPer * (1 + caster:GetProperty(healPer) / 100)
+        local per = 0
+        if type(healPer) == "table" then
+          for _, propertyName in ipairs(healPer) do
+            per = per + (caster:GetProperty(propertyName) or 0)
+          end
+        else
+          per = caster:GetProperty(healPer) or 0
+        end
+        skillTypeHealPer = skillTypeHealPer * (1 + per / 100)
       end
       skillTypeInsideHealPer = skillTypeInsideHealPer * (1 + caster:GetProperty(bc.SkillType2InsideHealPer[skillType]) / 100)
       awaker_ulti_heal_per = skillType == bc.SkillType.Ulti_Skill and caster:GetProperty(BP.awaker_ulti_heal_per) or awaker_ulti_heal_per
     end
-    if card and skillTypes and not table.hasCross(skillTypes, {
-      bc.SkillType.Ulti_Skill,
-      bc.SkillType.Card_Awake
-    }) then
+    if card and card:CardTypeMatch(bc.CardTypeInstruction) then
       cardInsideHealPer = caster:GetProperty(BP.i_heal_per_card)
       cardOutsideHealPer = caster:GetProperty(BP.o_heal_per_card)
-      awaker_CmdCard_heal_per = card:CardTypeMatch(bc.CardTypeInstruction) and caster:GetProperty(BP.awaker_CmdCard_heal_per) or awaker_CmdCard_heal_per
+      awaker_CmdCard_heal_per = caster:GetProperty(BP.awaker_CmdCard_heal_per) or awaker_CmdCard_heal_per
     end
   end
   local card_heal_per2_n2 = 0
@@ -1085,8 +1080,7 @@ function BattleCmdServer:__GetShowUltiEnergy(value, paraPlusName, caster, formul
     skillArgsPlus = skillArgsPlus,
     dimension_fix_per = dimension_fix_per
   }
-  do return BattleUtilServer.ShowUltiEnergyFormula end
-  return BattleUtilServer.ShowUltiEnergyFormula, data, bc.SkillType.Card_Strike, nil, 0, 1 + skillper / 100, bc.SkillType2UltiPer[skillType]
+  return BattleUtilServer.ShowUltiEnergyFormula(data)
 end
 
 function BattleCmdServer:__GetFinalUltiEnergy(showValue, target, formulaSubType)
@@ -1283,8 +1277,7 @@ function BattleCmdServer:GetAnimFileName()
     return skillCfg.NotAwakerCardPerform[1]
   end
   local role = self.battleEngine:GetObj(self.castRoleUid)
-  do return role.GetSpineName end
-  return role.GetSpineName, role
+  return role:GetSpineName()
 end
 
 function BattleCmdServer:GetPerformSkillId()
@@ -1381,8 +1374,7 @@ function BattleCmdServer:GetSkillCastTime_Timeline(castEvent)
     return
   end
   local _, castAnimation = self:GetPerformInfo()
-  do return self.GetTimelineCastTime, self, animFile, castAnimation end
-  return self.GetTimelineCastTime, self, animFile, castAnimation, castEvent
+  return self:GetTimelineCastTime(animFile, castAnimation, castEvent)
 end
 
 function BattleCmdServer:GetTimelineCastTime(spineName, castAnim, castEvent)
@@ -1410,11 +1402,9 @@ function BattleCmdServer:GetSkillCastTime(castEvent)
     return
   end
   if performType == bc.SkillPerformType.Spine then
-    do return self.GetSkillCastTime_Spine, self end
-    return self.GetSkillCastTime_Spine, self, castEvent
+    return self:GetSkillCastTime_Spine(castEvent)
   elseif performType == bc.SkillPerformType.Timeline then
-    do return self.GetSkillCastTime_Timeline, self end
-    return self.GetSkillCastTime_Timeline, self, castEvent
+    return self:GetSkillCastTime_Timeline(castEvent)
   end
 end
 
@@ -1531,8 +1521,7 @@ function BattleCmdServer:GetCardUltiPer()
 end
 
 function BattleCmdServer:GetSkillLevel()
-  do return self.cmdParser.GetSkillLevel end
-  return self.cmdParser.GetSkillLevel, self.cmdParser
+  return self.cmdParser:GetSkillLevel()
 end
 
 function BattleCmdServer:SetIsDeleted(deleted)
@@ -1540,13 +1529,11 @@ function BattleCmdServer:SetIsDeleted(deleted)
 end
 
 function BattleCmdServer:GetCasterCamp()
-  do return self.cmdParser.GetCasterCamp end
-  return self.cmdParser.GetCasterCamp, self.cmdParser
+  return self.cmdParser:GetCasterCamp()
 end
 
 function BattleCmdServer:GetCaster()
-  do return self.battleEngine.GetObj, self.battleEngine end
-  return self.battleEngine.GetObj, self.battleEngine, self.castRoleUid
+  return self.battleEngine:GetObj(self.castRoleUid)
 end
 
 function BattleCmdServer:__GetAttackTimes(value)
@@ -1559,8 +1546,7 @@ function BattleCmdServer:__GetAttackTimes(value)
     damagetimes_plus = caster:GetProperty(BP.damagetimes_plus),
     damagetimes_per = caster:GetProperty(BP.damagetimes_per)
   }
-  do return BattleUtilServer.AttackTimesFormula end
-  return BattleUtilServer.AttackTimesFormula, data, BP.damagetimes_per
+  return BattleUtilServer.AttackTimesFormula(data)
 end
 
 function BattleCmdServer:__GetShowPoison(value)
@@ -1647,12 +1633,7 @@ function BattleCmdServer:__GetShowCorrosion(value)
       return v
     end
   })
-  do return BattleUtilServer.CorrosionFormula end
-  return BattleUtilServer.CorrosionFormula, env, function(t, key)
-    local v = caster:GetProperty(BP[key])
-    t[key] = v
-    return v
-  end
+  return BattleUtilServer.CorrosionFormula(env)
 end
 
 function BattleCmdServer:__GetShowCounterattack(value)
@@ -1770,12 +1751,7 @@ function BattleCmdServer:__GetShowCut(value)
       return v
     end
   })
-  do return BattleUtilServer.CutFormula end
-  return BattleUtilServer.CutFormula, env, function(t, key)
-    local v = caster:GetProperty(BP[key])
-    t[key] = v
-    return v
-  end, BP.awaker_ulti_fixed_state_layer_per_fatecut, "awaker_ulti_fixed_state_layer_per_fatecut"
+  return BattleUtilServer.CutFormula(env)
 end
 
 function BattleCmdServer:__GetShowExhaustion(value)
@@ -2028,6 +2004,80 @@ function BattleCmdServer:GetRealCorrosion(baseValue, target, paraPlusName, formu
   local showCorrosion = self:__GetShowCorrosion(baseValue)
   self.battleEngine:Debug("卡面侵蚀为", showCorrosion)
   return showCorrosion
+end
+
+function BattleCmdServer:CalcShowByFormulaType(formulaType, value)
+  if "UseDmgFormula" == formulaType then
+    return self:__GetShowDamage(value)
+  elseif "UseHealFormula" == formulaType then
+    return self:__GetShowHeal(value)
+  elseif "UseBlockFormula" == formulaType then
+    return self:__GetShowBlock(value)
+  elseif "UseUltiEneFormula" == formulaType then
+    return self:__GetShowUltiEnergy(value)
+  elseif "UsePoisonFormula" == formulaType then
+    return self:__GetShowPoison(value)
+  elseif "UseCounterattackFormula" == formulaType then
+    return self:__GetShowCounterattack(value)
+  elseif "UsePowerFormula" == formulaType then
+    return self:__GetShowPower(value)
+  elseif "UseTentacleFormula" == formulaType then
+    return self:__GetShowTentacle(value)
+  elseif "UseExhaustionFormula" == formulaType then
+    return self:__GetShowExhaustion(value)
+  elseif "UseFateCutFormula" == formulaType then
+    return self:__GetShowCut(value)
+  elseif "UseCorrosionFormula" == formulaType then
+    return self:__GetShowCorrosion(value)
+  end
+  self.battleEngine:Error("GetCalcResultByFormula 未知公式类型 " .. tostring(formulaType))
+  return 0
+end
+
+function BattleCmdServer:CalcRealByFormulaType(formulaType, value, target)
+  local formulaSubType = bc.FormulaSubType.All
+  if "UseDmgFormula" == formulaType then
+    return self:GetRealDmg(value, target, false, nil, formulaSubType)
+  elseif "UseHealFormula" == formulaType then
+    return self:GetRealHeal(value, target, nil, formulaSubType)
+  elseif "UseBlockFormula" == formulaType then
+    return self:GetRealBlock(value, target, nil, formulaSubType)
+  elseif "UseUltiEneFormula" == formulaType then
+    return self:GetRealUltiEnergy(value, target, formulaSubType)
+  elseif "UsePoisonFormula" == formulaType then
+    return self:GetRealPoison(value, target, nil, formulaSubType)
+  elseif "UseCounterattackFormula" == formulaType then
+    return self:GetRealCounterattack(value, target, nil, formulaSubType)
+  elseif "UsePowerFormula" == formulaType then
+    return self:GetRealPower(value, target, nil, formulaSubType)
+  elseif "UseTentacleFormula" == formulaType then
+    return self:GetRealTentaclePower(value, target, nil, formulaSubType)
+  elseif "UseExhaustionFormula" == formulaType then
+    return self:GetRealExhaustion(value, target, nil, formulaSubType)
+  elseif "UseFateCutFormula" == formulaType then
+    return self:GetRealFateCut(value, target, nil, formulaSubType)
+  elseif "UseCorrosionFormula" == formulaType then
+    return self:GetRealCorrosion(value, target, nil, formulaSubType)
+  end
+  self.battleEngine:Error("GetCalcResultByFormula 未知公式类型 " .. tostring(formulaType))
+  return 0
+end
+
+function BattleCmdServer:GetCalcResultByFormula(value, formulaType, caster, target)
+  value = value or 0
+  local originCastRoleUid = self.castRoleUid
+  if caster then
+    self.castRoleUid = caster.uid
+  end
+  local result
+  if target then
+    result = self:CalcRealByFormulaType(formulaType, value, target)
+  else
+    result = self:CalcShowByFormulaType(formulaType, value)
+  end
+  self.castRoleUid = originCastRoleUid
+  self.battleEngine:Debug("GetCalcResultByFormula", value, formulaType, caster and caster.uid, target and target.uid, result)
+  return result
 end
 
 function BattleCmdServer:GetTargetOnlyGenerate()

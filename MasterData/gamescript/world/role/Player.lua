@@ -35,14 +35,12 @@ end
 
 function Player:GetNevAgentEnabled()
   self:InitError()
-  do return self.avatarCp.GetNevAgentEnabled end
-  return self.avatarCp.GetNevAgentEnabled, self.avatarCp
+  return self.avatarCp:GetNevAgentEnabled()
 end
 
 function Player:GetPosition()
   self:InitError()
-  do return self.avatarCp.GetPosition end
-  return self.avatarCp.GetPosition, self.avatarCp
+  return self.avatarCp:GetPosition()
 end
 
 function Player:SetPosition(x, y, z)
@@ -52,21 +50,18 @@ end
 
 function Player:GetGameObject()
   self:InitError()
-  do return self.avatarCp.GetGameObject end
-  return self.avatarCp.GetGameObject, self.avatarCp
+  return self.avatarCp:GetGameObject()
 end
 
 function Player:GetSightRadius()
   if self.sightCp then
-    do return self.sightCp.GetSightRadius end
-    return self.sightCp.GetSightRadius, self.sightCp
+    return self.sightCp:GetSightRadius()
   end
 end
 
 function Player:GetHead()
   self:InitError()
-  do return self.avatarCp.FindGameObject, self.avatarCp end
-  return self.avatarCp.FindGameObject, self.avatarCp, "Head"
+  return self.avatarCp:FindGameObject("Head")
 end
 
 function Player:SetSightRadius(radius)

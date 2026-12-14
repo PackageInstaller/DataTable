@@ -109,14 +109,19 @@ function BattleAssistPanel:BindAssistBtn()
   self.binder:BindZ1Button(self.ui.Btn_On, function()
     local btnState, inFight, schoolBan = self:AssistBtnState()
     if btnState == CommonDefine.BtnType.High then
+      if self.model:IsAssistListExpired() then
+        ErrorMsg.ShowErrCodeTips({
+          code = ErrorMsg.ERR_EXPIRED_SUPPORTLIST
+        })
+        return
+      end
       self.model:SetAssistAwaker2Team()
       self:Close()
     elseif not inFight and schoolBan then
       Alert.Show(10752)
     end
   end, function()
-    do return self.AssistBtnState end
-    return self.AssistBtnState, self
+    return self:AssistBtnState()
   end)
 end
 
@@ -226,9 +231,10 @@ function BattleAssistPanel:_ReqRefreshAssistList()
     sortType = self.model.sortType,
     awakerMapFilter = awakerfilter
   }
-  self.funcMap = SocialDataUtils.QueryAllAssistAwaker(params, self.model.sortOrder, function(serverData, startIdx, endIdx)
+  self.funcMap = SocialDataUtils.QueryAllAssistAwaker(params, self.model.sortOrder, function(list, startIdx, endIdx, expireTime)
     self._isReqing.value = false
-    self.model:AddAssistList(serverData, startIdx, endIdx)
+    self.model:SetAssistExpireTime(expireTime)
+    self.model:AddAssistList(list, startIdx, endIdx)
     self:RefreshCall()
   end)
 end
@@ -288,8 +294,7 @@ function BattleAssistPanel:_UpdateBattleAssistItem(childBinder, go, index)
 end
 
 function BattleAssistPanel:_GetAssistList()
-  do return self.model.GetAssistList end
-  return self.model.GetAssistList, self.model
+  return self.model:GetAssistList()
 end
 
 function BattleAssistPanel:BindTab()

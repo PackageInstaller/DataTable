@@ -29,8 +29,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "Arena Sunağı"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "Seyyar Satıcının Çantası"
+  },
+  ShopType_152467_ShopName = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  ShopType_153909_ShopName = {
+    Text = "Arena Sunağı"
   },
   ShopType_18651_ShopName = {
     Text = "D-Mücevher"
@@ -46,7 +52,7 @@ local Text_ShopType = readonly({
     Text = "Özsu Çıkarımı"
   },
   ShopType_18656_ShopName = {
-    Text = "Seçili Hediye Kutusu"
+    Text = "Seçili Hediye Kutuları"
   },
   ShopType_18657_ShopName = {
     Text = "Müfredat Onur Kutusu"
@@ -60,10 +66,10 @@ local Text_ShopType = readonly({
   ShopType_20591_ShopName = {Text = "Işıksız"},
   ShopType_20592_ShopName = {Text = "Rozetler"},
   ShopType_34757_ShopName = {
-    Text = "Gizemli kodeks emporyumu"
+    Text = "Sihirli Senaryo Dükkânı"
   },
   ShopType_38813_ShopName = {
-    Text = "Wanda'nın Hazine Mahzeni"
+    Text = "Wanda'nın Hazine Sandığı"
   },
   ShopType_46615_ShopName = {
     Text = "Kişilik Analizi α"
@@ -75,7 +81,7 @@ local Text_ShopType = readonly({
     Text = "Kişilik Analizi β"
   },
   ShopType_51137_ShopName = {
-    Text = "Gizemli kodeks emporyumu"
+    Text = "Sihirli Senaryo Dükkânı"
   },
   ShopType_53731_ShopName = {
     Text = "Okula Dönüş Mağazası"

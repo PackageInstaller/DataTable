@@ -131,6 +131,11 @@ function RankWorldBossView:_RequestRankPage(rankType, rankPage)
     self:_RefreshView()
   end, nil, function()
     self._rankIsRequesting = false
+    if rankType == self._killRankType then
+      self._killRankPage = math.max(1, self._killRankPage - 1)
+    elseif rankType == self._assistRankType then
+      self._assistRankPage = math.max(1, self._assistRankPage - 1)
+    end
   end)
 end
 

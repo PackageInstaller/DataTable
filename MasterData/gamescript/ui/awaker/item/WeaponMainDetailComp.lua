@@ -26,8 +26,7 @@ function WeaponMainDetailComp:OnBind(binder)
     return model.weapon.tid
   end)
   binder:BindToText(self.ui.Text_Weapon_Name, function()
-    do return model.GetWeaponName end
-    return model.GetWeaponName, model
+    return model:GetWeaponName()
   end)
   binder:BindToRaw(function(_, attr)
     local uiIcon = self.ui.Image_Icon
@@ -35,8 +34,7 @@ function WeaponMainDetailComp:OnBind(binder)
     local uiValue = self.ui.Text_Secondary_Attr_Value
     self:_SetAttr(binder, uiIcon, uiName, uiValue, attr)
   end, function()
-    do return model.GetSecondaryAttr end
-    return model.GetSecondaryAttr, model
+    return model:GetSecondaryAttr()
   end)
   binder:BindToRaw(function(_, refineLevel)
     self.ui.RefineStage1_Star1:SetActive(refineLevel >= 1)
@@ -47,8 +45,7 @@ function WeaponMainDetailComp:OnBind(binder)
     self.ui.RefineStage2_Level:SetActive(refineLevel > refineStage1MaxLevel)
     binder:SetText(self.ui.RefineStage2_Level, refineLevel - refineStage1MaxLevel)
   end, function()
-    do return model.GetWeaponlevel end
-    return model.GetWeaponlevel, model
+    return model:GetWeaponlevel()
   end)
   binder:BindToRaw(function(cb, value)
     cb:BindTimer(0.01, 0, nil, function()
@@ -61,8 +58,7 @@ function WeaponMainDetailComp:OnBind(binder)
     self.ui.Text_Weapon_Desc_1:SetActive(true)
     binder:SetText(self.ui.Text_Weapon_Desc_1, value, nil, nil, true)
   end, function()
-    do return model.GetStateDesc end
-    return model.GetStateDesc, model
+    return model:GetStateDesc()
   end)
   binder:BindToRaw(function(_, value)
     if "" == value then
@@ -72,12 +68,10 @@ function WeaponMainDetailComp:OnBind(binder)
     self.ui.Text_Weapon_Desc_2:SetActive(true)
     binder:SetText(self.ui.Text_Weapon_Desc_2, value)
   end, function()
-    do return model.GetExclusiveDesc end
-    return model.GetExclusiveDesc, model
+    return model:GetExclusiveDesc()
   end)
   binder:BindToText(self.ui.Text_Weapon_Desc_Sec, function()
-    do return model.GetStory end
-    return model.GetStory, model
+    return model:GetStory()
   end)
   self:_OnBindForDisplayType(binder, model)
 end
@@ -114,35 +108,28 @@ end
 
 function WeaponMainDetailComp:_OnBindForPanelType_1(binder, model)
   binder:BindToVisible(self.ui.Text_Awaker_Name, function()
-    do return model.HasOwner end
-    return model.HasOwner, model
+    return model:HasOwner()
   end)
   binder:BindToText(self.ui.Text_Awaker_Name, function()
-    do return model.GetAwakerName end
-    return model.GetAwakerName, model
+    return model:GetAwakerName()
   end)
   binder:BindToImage(self.ui.Image_Awaker_Career_Icon, function()
-    do return model.GetSchoolIcon end
-    return model.GetSchoolIcon, model
+    return model:GetSchoolIcon()
   end)
   binder:BindToText(self.ui.Text_Career_Name, function()
-    do return model.GetAwakerQualityDesc end
-    return model.GetAwakerQualityDesc, model
+    return model:GetAwakerQualityDesc()
   end)
 end
 
 function WeaponMainDetailComp:_OnBindForPanelType_2(binder, model)
   binder:BindToVisible(self.ui.Group_Awaker_Equip, function()
-    do return model.HasOwner end
-    return model.HasOwner, model
+    return model:HasOwner()
   end)
   binder:BindToImage(self.ui.Icon_Awaker, function()
-    do return model.GetAwakerIcon end
-    return model.GetAwakerIcon, model
+    return model:GetAwakerIcon()
   end)
   binder:BindToText(self.ui.Text_Weapon_Equip, function()
-    do return LT.Textf, "TipsAwakerEquip", model:GetAwakerName() end
-    return LT.Textf, "TipsAwakerEquip", model:GetAwakerName()
+    return LT.Textf("TipsAwakerEquip", model:GetAwakerName())
   end)
 end
 

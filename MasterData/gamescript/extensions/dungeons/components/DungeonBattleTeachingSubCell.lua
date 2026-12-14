@@ -30,8 +30,7 @@ function DungeonBattleTeachingSubCell:_RefreshView()
   self:SetImage(self.ui.Image_D_Icon, stageCfg.StageNodeIcon)
   self:AddButtonClickListener(self.ui.Btn_Click, System.fn(self, self._OnClick))
   self.binder:BindComponent(RedDotComponent(self.ui.Com_RedDot, CommonDefine.RedDotType.TextNew, nil, function()
-    do return RedPointDataUtils.IsShowBattleTeachingItemRed end
-    return RedPointDataUtils.IsShowBattleTeachingItemRed, self.stageId
+    return RedPointDataUtils.IsShowBattleTeachingItemRed(self.stageId)
   end))
 end
 

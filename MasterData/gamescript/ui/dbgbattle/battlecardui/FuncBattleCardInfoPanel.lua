@@ -15,6 +15,8 @@ function FuncBattleCardInfoPanel:ctor(battleCardClient, battleTouchPos, extraPar
   self._keywordSide = nil
   self._cardInfoTransform = nil
   self.displayCardItem = nil
+  self._keywordRefreshToken = Vue.ref(0)
+  self._keywordRefreshTick = nil
   bg.SendBattleEvent(rc.BattleEvent.BattleUIOpen, self.__name)
 end
 
@@ -35,6 +37,7 @@ function FuncBattleCardInfoPanel:OnBind(binder)
     self:Close()
   end)
   self:_OnBindGroupKeyWord(binder)
+  self:_RegisterKeywordStateEvents()
   self:SavePosition()
   if self.battleTouchPos then
     self:UpdateBattleTouchPos(self.battleCard.value, self.battleTouchPos, true)
@@ -45,7 +48,8 @@ function FuncBattleCardInfoPanel:OnBind(binder)
 end
 
 function FuncBattleCardInfoPanel:_OnBindGroupKeyWord(binder)
-  binder:BindToRaw(function(childBinder, battleCard)
+  binder:BindToRaw(function(childBinder, watchValue)
+    local battleCard = watchValue and watchValue[1]
     if not battleCard or battleCard:IsConfuse() then
       self.ui.Group_Keyword:SetActive(false)
       return
@@ -56,7 +60,7 @@ function FuncBattleCardInfoPanel:_OnBindGroupKeyWord(binder)
     local awakerData = CardDataUtils.GetCardOwner(cardUid)
     self.ui.Group_Keyword:SetActive(true)
     childBinder:BindComponent(CommonKeyWordDescGroup(self.ui.Group_Keyword, {
-      self.battleCard.value:GetCardDescription()
+      battleCard:GetCardDescription()
     }, list, nil, {
       needAutoScroll = true,
       needDelayAdjustLayout = true,
@@ -65,8 +69,59 @@ function FuncBattleCardInfoPanel:_OnBindGroupKeyWord(binder)
       skillLevel = battleCard.level
     }))
   end, function()
-    return self.battleCard.value
+    return {
+      self.battleCard.value,
+      self._keywordRefreshToken.value
+    }
   end, true)
+end
+
+function FuncBattleCardInfoPanel:_BumpKeywordRefresh()
+  if not self._keywordRefreshToken then
+    return
+  end
+  self._keywordRefreshToken.value = self._keywordRefreshToken.value + 1
+end
+
+function FuncBattleCardInfoPanel:_RequestKeywordRefresh()
+  if self.IsRendering and not self:IsRendering() then
+    return
+  end
+  if self._keywordRefreshTick then
+    return
+  end
+  if not bg.battleRender then
+    self:_BumpKeywordRefresh()
+    return
+  end
+  self._keywordRefreshTick = bg.battleRender:PerformWithDelay(0.1, function()
+    self._keywordRefreshTick = nil
+    if self.IsRendering and not self:IsRendering() then
+      return
+    end
+    self:_BumpKeywordRefresh()
+  end, self)
+end
+
+function FuncBattleCardInfoPanel:_RegisterKeywordStateEvents()
+  if not bg.battleRender or not bg.battleRender.eventMgr then
+    return
+  end
+  local eventMgr = bg.battleRender.eventMgr
+  eventMgr:RegisterEvent(BattleRenderEvent.AddState, self._RequestKeywordRefresh, self)
+  eventMgr:RegisterEvent(BattleRenderEvent.DelState, self._RequestKeywordRefresh, self)
+  eventMgr:RegisterEvent(BattleRenderEvent.ChangeStateLayer, self._RequestKeywordRefresh, self)
+  eventMgr:RegisterEvent(BattleRenderEvent.UpdateStateArgs, self._RequestKeywordRefresh, self)
+end
+
+function FuncBattleCardInfoPanel:_UnregisterKeywordStateEvents()
+  if bg.battleRender then
+    if bg.battleRender.eventMgr then
+      bg.battleRender.eventMgr:UnregisterAllEventsByTarget(self)
+    end
+    bg.battleRender:UnperformWithAllDelaysByTarget(self)
+  end
+  self._keywordRefreshTick = nil
 end
 
 function FuncBattleCardInfoPanel:BindCardComponent()
@@ -136,6 +191,9 @@ function FuncBattleCardInfoPanel:UpdateBattleTouchPos(battleCardClient, cardPosi
   if isInit or isCardChanged then
     self:RefreshDisplayCardItem()
   end
+  if isInit and not isCardChanged then
+    self:_BumpKeywordRefresh()
+  end
   self.lastTouchPos = cardPosition
   local localPos = self.ui.uiNode.transform:InverseTransformPoint(cardPosition)
   local targetPosY = self:GetCardInfoTargetPosY()
@@ -201,6 +259,7 @@ function FuncBattleCardInfoPanel:ShowEffect()
 end
 
 function FuncBattleCardInfoPanel:OnUnbind()
+  self:_UnregisterKeywordStateEvents()
   Super.OnUnbind(self)
   self.displayCardItem = nil
   self:KillCardInfoTween()

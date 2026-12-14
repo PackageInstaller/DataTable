@@ -156,8 +156,7 @@ function MapArtEffectManager:PlayOnEnter(posX, posY, lv, role, startTime, interT
 end
 
 function MapArtEffectManager:IsOneLineMap()
-  do return self.parent.IsOneLineMap end
-  return self.parent.IsOneLineMap, self.parent
+  return self.parent:IsOneLineMap()
 end
 
 function MapArtEffectManager:PlayOpenMistAndGridAnim(oldPosX, oldPosY, newPosX, newPosY, callBack, lv, mistTime, sinkTime, upTime, interTime)

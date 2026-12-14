@@ -17,8 +17,7 @@ function EnchantDataUtils.GetEnchantName(tid)
   if not config then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, config.Name
+  return LT.Text(config.Name)
 end
 
 function EnchantDataUtils.GetEnchantIcon(tid)
@@ -89,8 +88,7 @@ function EnchantDataUtils.GetEnchantGroupName(group)
     return
   end
   local langKey = ENCHANT_GROUP_LANG_PREFIX .. group
-  do return LT.Text end
-  return LT.Text, langKey
+  return LT.Text(langKey)
 end
 
 function EnchantDataUtils.GetTypeName(tid)
@@ -99,8 +97,7 @@ function EnchantDataUtils.GetTypeName(tid)
     return ""
   end
   local langKey = config.Quality .. ENCHANT_TYPE_LANG_SUFFIX
-  do return LT.Text end
-  return LT.Text, langKey
+  return LT.Text(langKey)
 end
 
 return EnchantDataUtils

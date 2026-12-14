@@ -3,43 +3,69 @@ GuideNoteAwakerStrengthView.uiResCls = "UI/UI_GuideNote/UI_GuideNote_Prefab/UI_G
 local cd = CommonDefine
 local COLOR_WHITE = "FFFFFF"
 local COLOR_CYAN = "74F0FF"
+local AwakerStrengthTab = GuideNoteDefine.AwakerStrengthTab
 local EXCLUDE_TALENT_SAVE_KEY = "GuideNote_AwakerStrength_ExcludeTalent"
 local TOP_CURRENCY_LIST = {
   CommonDefine.CurrencyType.Energy
 }
 local BAG_REFRESH_DEBOUNCE_SEC = 0.15
 local CELL_TAG = {
-  TITLE = 1,
-  MATERIAL = 2,
-  TRINKET = 3
+  MATERIAL = 1,
+  TRINKET = 2,
+  WEAPON = 3,
+  REC_ATTR = 4
 }
 
-function GuideNoteAwakerStrengthView:ctor(strengthenType, trinketUid, trinketModel)
+function GuideNoteAwakerStrengthView:ctor()
   Super.ctor(self)
-  self.strengthenType = strengthenType
-  self.trinketUid = trinketUid or 0
-  self.trinketModel = trinketModel
   self._excludeTalent = nil
   self.selectedAwakerTid = GuideNoteModel.Instance:GetAwakerStrengthSelectedAwakerTid()
   self.awakerPortraitComp = nil
+  self._recWeaponIconComps = {}
+  self._trinketLightComps = {}
   self._acquireGroups = {}
   self._bagRefreshDebounceTimerId = nil
   self._lastMaterialAwakerTid = nil
+  self._curSubTab = AwakerStrengthTab.Rec
+  self._forceResetScroll = false
 end
 
 function GuideNoteAwakerStrengthView:OnBuildView()
-  if self.ui and self.ui.UI_Common_Item_Coin_Group then
-    self:AddViewComponentOnce(self.ui.UI_Common_Item_Coin_Group, UICompCommonCurrencyGroupItem, TOP_CURRENCY_LIST)
-  end
+  self:SetActive(self.ui.Group_MaterialInfo, true)
+  self:AddViewComponentOnce(self.ui.UI_Common_Item_Coin_Group, UICompCommonCurrencyGroupItem, TOP_CURRENCY_LIST)
   self._materialTableview = self:CreateTableview(self.ui.MaterialView, function()
     return #self._acquireGroups
   end, function(view, index)
-    do return self._MaterialCellAtIndex, self, view end
-    return self._MaterialCellAtIndex, self, view, index
+    return self:_MaterialCellAtIndex(view, index)
   end, function(view, index)
-    do return self._MaterialCellSizeForIndex, self, view end
-    return self._MaterialCellSizeForIndex, self, view, index
+    return self:_MaterialCellSizeForIndex(view, index)
   end)
+  self:_InitSubTabToggleState()
+  self:_BuildTrinketLightComps()
+end
+
+function GuideNoteAwakerStrengthView:_BuildTrinketLightComps()
+  for i = 1, CommonDefine.MaxEquipTrinketsNum do
+    local imageObj = self.ui["Image_Trinket_" .. i]
+    if imageObj then
+      self._trinketLightComps[i] = UICompTrinketIconMat(imageObj, {
+        binder = self.binder
+      })
+    end
+  end
+end
+
+function GuideNoteAwakerStrengthView:OnExitView()
+  for _, lightComp in ipairs(self._trinketLightComps or {}) do
+    lightComp:OnExitComponent()
+  end
+  self._trinketLightComps = {}
+  Super.OnExitView(self)
+end
+
+function GuideNoteAwakerStrengthView:_InitSubTabToggleState()
+  self._curSubTab = AwakerStrengthTab.Rec
+  self:SetZ1Toggle(self.ui.Toggle_Rec, true, true)
 end
 
 function GuideNoteAwakerStrengthView:_MaterialCellSizeForIndex(view, index)
@@ -51,16 +77,18 @@ end
 
 function GuideNoteAwakerStrengthView:_MaterialCellAtIndex(view, index)
   local group = self._acquireGroups[index]
-  local baseGo = group and group.baseGameObj or self.ui.UI_GuideNote_Item_Material
+  if not group then
+    return nil
+  end
+  local baseGo = group.baseGameObj or self.ui.UI_GuideNote_Item_Material
   local cell = self:DequeueCellByTag(view, group.tag, baseGo)
-  if cell and group then
-    if baseGo == self.ui.UI_GuideNote_Item_Title then
-      local titleComp = self:FindChildTextComponent(cell.gameObject, "Text_Title")
-      if titleComp then
-        self:SetText(titleComp.gameObject, group.title or "")
-      end
-    elseif baseGo == self.ui.UI_GuideNote_Item_Trinket then
+  if cell then
+    if group.tag == CELL_TAG.REC_ATTR then
+      self:AddViewComponentOnce(cell.gameObject, CompGuideNoteAwakerStrengthRecAttr, group)
+    elseif group.tag == CELL_TAG.TRINKET then
       self:AddViewComponentOnce(cell.gameObject, CompGuideNoteAwakerStrengthTrinket, group)
+    elseif group.tag == CELL_TAG.WEAPON then
+      self:AddViewComponentOnce(cell.gameObject, CompGuideNoteAwakerStrengthWeapon, group)
     else
       self:AddViewComponentOnce(cell.gameObject, CompGuideNoteAwakerStrengthMaterial, group)
     end
@@ -69,29 +97,58 @@ function GuideNoteAwakerStrengthView:_MaterialCellAtIndex(view, index)
 end
 
 function GuideNoteAwakerStrengthView:RegisterEvents()
-  if self.ui and self.ui.Btn_Add then
-    self:AddButtonClickListener(self.ui.Btn_Add, System.fn(self, self._OnClickAdd))
-  end
-  if self.ui and self.ui.Btn_Change then
-    self:AddButtonClickListener(self.ui.Btn_Change, System.fn(self, self._OnClickChange))
-  end
-  if self.ui and self.ui.Btn_Detail then
-    self:AddButtonClickListener(self.ui.Btn_Detail, System.fn(self, self._OnClickDetail))
-  end
-  if self.ui and self.ui.Btn_More then
-    self:AddButtonClickListener(self.ui.Btn_More, System.fn(self, self._OnClickMore))
-  end
-  if self.ui and self.ui.Toggle_Talent then
-    self:AddZ1ToggleValueChangedListener(self.ui.Toggle_Talent, System.fn(self, self._OnToggleTalentChanged))
-  end
+  self:AddButtonClickListener(self.ui.Btn_Add, System.fn(self, self._OnClickAdd))
+  self:AddButtonClickListener(self.ui.Btn_Change, System.fn(self, self._OnClickChange))
+  self:AddButtonClickListener(self.ui.Btn_Detail, System.fn(self, self._OnClickDetail))
+  self:AddButtonClickListener(self.ui.Btn_More, System.fn(self, self._OnClickMore))
+  self:AddZ1ToggleValueChangedListener(self.ui.Toggle_Talent, System.fn(self, self._OnToggleTalentChanged))
+  self:_RegisterSubTabToggles()
+  self:_RegisterRecPageEvents()
   if EventMgr and EventMgr.Instance and EventMgr.Instance.OnSyncWeekBossData then
     self:BindEvent(EventMgr.Instance.OnSyncWeekBossData, System.fn(self, self._OnStageDataChanged))
   end
 end
 
+function GuideNoteAwakerStrengthView:_RegisterSubTabToggles()
+  local toggleCfgs = {
+    {
+      node = self.ui.Toggle_Rec,
+      tab = AwakerStrengthTab.Rec
+    },
+    {
+      node = self.ui.Toggle_Material,
+      tab = AwakerStrengthTab.Material
+    },
+    {
+      node = self.ui.Toggle_Weapon,
+      tab = AwakerStrengthTab.Weapon
+    },
+    {
+      node = self.ui.Toggle_Trinket,
+      tab = AwakerStrengthTab.Trinket
+    }
+  }
+  for _, cfg in ipairs(toggleCfgs) do
+    local tab = cfg.tab
+    self:AddZ1ToggleValueChangedListener(cfg.node, function(isOn)
+      if true == isOn then
+        self:_SwitchSubTab(tab)
+      end
+    end)
+  end
+end
+
+function GuideNoteAwakerStrengthView:_RegisterRecPageEvents()
+  self:AddButtonClickListener(self.ui.Btn_TrinketRec, System.fn(self, self._OnClickTrinketRec))
+  self:AddButtonClickListener(self.ui.Btn_TrinketBind, System.fn(self, self._OnClickTrinketBind))
+  self:AddButtonClickListener(self.ui.Btn_Weapon_1, System.fn(self, self._OnClickWeaponRec))
+  self:AddButtonClickListener(self.ui.Btn_Weapon_2, System.fn(self, self._OnClickWeaponRec))
+end
+
 function GuideNoteAwakerStrengthView:RegisterNotifications()
   self:RegisterNotify(NotifyId.OnBagItemDataChanged, self._OnBagItemDataChanged, self)
   self:RegisterNotify(NotifyId.OnStageDataChanged, self._OnStageDataChanged, self)
+  self:RegisterNotify(NotifyId.OnTrinketBoundDataChanged, self._OnTrinketBoundDataChanged, self)
 end
 
 function GuideNoteAwakerStrengthView:OnEnterView()
@@ -108,6 +165,10 @@ function GuideNoteAwakerStrengthView:_OnBagItemDataChanged()
 end
 
 function GuideNoteAwakerStrengthView:_OnStageDataChanged()
+  self:_ScheduleDebouncedRefresh()
+end
+
+function GuideNoteAwakerStrengthView:_OnTrinketBoundDataChanged()
   self:_ScheduleDebouncedRefresh()
 end
 
@@ -202,8 +263,7 @@ function GuideNoteAwakerStrengthView:_BuildBreakthroughMoreImprovementPart(awake
       end
     end
   end
-  do return table.concat, parts end
-  return table.concat, parts, "", nil, targetTaskList[gi], true, ipairs(tasks)
+  return table.concat(parts, "")
 end
 
 function GuideNoteAwakerStrengthView:_FindFirstUnmetBreakthroughTaskList(awakerTid, cfg, curStar)
@@ -238,18 +298,15 @@ function GuideNoteAwakerStrengthView:_BuildSkillMoreImprovementPart()
     if true ~= unlocked then
       local tip = PlayerDataUtils.GetFeatureLogicUnlockTips(cd.FeatureId.AwakerSkillLevel, k)
       self:_AppendFormattedBullet(parts, seen, tip)
-      do return table.concat, parts end
-      return table.concat, parts, "", seen, tip, nil, nil
+      return table.concat(parts, "")
     end
     local needStar = AwakerDataUtils.GetSkillLevelUpBreakthroughNeed(k - 1)
     if needStar and curBreakLv < needStar then
       self:_AppendFormattedBullet(parts, seen, LT.Textf("AwakerSkillUpgradeTips", needStar))
-      do return table.concat, parts end
-      return table.concat, parts, "", seen, LT.Textf("AwakerSkillUpgradeTips", needStar)
+      return table.concat(parts, "")
     end
   end
-  do return table.concat, parts end
-  return table.concat, parts, "", nil, PlayerDataUtils.IsFeatureUnlock(cd.FeatureId.AwakerSkillLevel, k, true)
+  return table.concat(parts, "")
 end
 
 function GuideNoteAwakerStrengthView:_IsTaskDone(taskTid)
@@ -353,8 +410,7 @@ function GuideNoteAwakerStrengthView:_BuildCrazyOmenMoreImprovementPart(awakerTi
       self:_AppendFormattedBullet(parts, seen, LT.Textf("AwakerSkillUpgradeTips", lv))
     end
   end
-  do return table.concat, parts end
-  return table.concat, parts, "", ipairs(self:_CollectBreakthroughSkillUnlockStars(awakerTid))
+  return table.concat(parts, "")
 end
 
 function GuideNoteAwakerStrengthView:_RichSectionBlock(index, headerLangKey, bodyRich)
@@ -392,17 +448,13 @@ function GuideNoteAwakerStrengthView:_BuildMoreImprovementDescRich(awakerTid)
   if block3 and "" ~= block3 then
     blocks[#blocks + 1] = block3
   end
-  do return table.concat, blocks end
-  return table.concat, blocks, [[
+  return table.concat(blocks, [[
 
 
-]], crazyOmenPart
+]])
 end
 
 function GuideNoteAwakerStrengthView:_OnClickMore()
-  if not self.ui or not self.ui.Btn_More then
-    return
-  end
   local awakerTid = self:_GetSelectedAwakerTid()
   local title = LT.Text("GuideNote_MoreImprovement")
   local desc = self:_BuildMoreImprovementDescRich(awakerTid)
@@ -417,7 +469,6 @@ end
 
 function GuideNoteAwakerStrengthView:_OnToggleTalentChanged(isOn)
   self._excludeTalent = true ~= isOn
-  print(string.format("[GuideNoteAwakerStrengthDebug] _OnToggleTalentChanged isOn=%s excludeTalent=%s", tostring(isOn), tostring(self._excludeTalent)))
   if MobileFileDataManager and MobileFileDataManager.Instance then
     MobileFileDataManager.Instance:SetPlayerFileValue(EXCLUDE_TALENT_SAVE_KEY, self._excludeTalent, true)
   end
@@ -436,65 +487,274 @@ function GuideNoteAwakerStrengthView:_OnChooseAwakerConfirm(chosenAwakers)
   self:_Refresh()
 end
 
+function GuideNoteAwakerStrengthView:_SwitchSubTab(tab)
+  if self._curSubTab == tab then
+    return
+  end
+  self._curSubTab = tab
+  self._forceResetScroll = true
+  self:_Refresh()
+end
+
 function GuideNoteAwakerStrengthView:_Refresh()
   self:_EnsureExcludeTalentPersist()
   self:_RenderTalentToggle()
   local awakerTid = self:_GetSelectedAwakerTid()
   self:SetActive(self.ui.Group_AwakerNone, not AwakerDataUtils.HasOwnedAwaker(awakerTid))
-  local needResetMaterialScroll = self._lastMaterialAwakerTid ~= nil and self._lastMaterialAwakerTid ~= awakerTid
+  local needResetScroll = self._lastMaterialAwakerTid ~= nil and self._lastMaterialAwakerTid ~= awakerTid or self._forceResetScroll == true
+  self._forceResetScroll = false
   self._lastMaterialAwakerTid = awakerTid
   if 0 == awakerTid then
     self:_RenderNoAwakerState()
+    self:_RefreshSubTabContainers(false)
     table.clear(self._acquireGroups)
-    self:_ReloadMaterialTableview(needResetMaterialScroll)
+    self:_ReloadMaterialTableview(needResetScroll)
     return
   end
   local compareData = GuideNoteAwakerStrengthCompareModel.BuildCompareData(awakerTid)
-  if self._excludeTalent == true then
+  if true == self._excludeTalent then
     compareData.targetTalentText = compareData.curTalentText
   end
   self:_RenderAwakerCompare(awakerTid, compareData)
-  if self.ui and self.ui.Btn_More then
-    local moreDesc = self:_BuildMoreImprovementDescRich(awakerTid)
-    self:SetActive(self.ui.Btn_More, nil ~= moreDesc and "" ~= moreDesc)
+  local moreDesc = self:_BuildMoreImprovementDescRich(awakerTid)
+  self:SetActive(self.ui.Btn_More, nil ~= moreDesc and "" ~= moreDesc)
+  self:_RefreshSubTabContainers(true)
+  self:_RefreshCurrentSubTab(awakerTid, compareData, needResetScroll)
+end
+
+function GuideNoteAwakerStrengthView:_RefreshSubTabContainers(hasAwaker)
+  local isRec = self._curSubTab == AwakerStrengthTab.Rec
+  self:SetActive(self.ui.Group_RecInfo, true == hasAwaker and isRec)
+  self:SetActive(self.ui.Group_MaterialInfo, true == hasAwaker and not isRec)
+end
+
+function GuideNoteAwakerStrengthView:_RefreshCurrentSubTab(awakerTid, compareData, needResetScroll)
+  local tab = self._curSubTab
+  self:SetActive(self.ui.Group_Full, false)
+  if tab == AwakerStrengthTab.Rec then
+    self:_RefreshRecPage(awakerTid)
+    return
   end
   table.clear(self._acquireGroups)
-  table.insert(self._acquireGroups, {
-    tag = CELL_TAG.TITLE,
-    title = LT.Text("GuideNote_MaterialNeeded"),
-    baseGameObj = self.ui.UI_GuideNote_Item_Title
-  })
-  local includeLimitIncreaseNeed = self:_IsBreakthroughAnyConditionMet(awakerTid)
-  local needList = CompGuideNoteAwakerStrengthMaterial.BuildNeedList(awakerTid, compareData, self._excludeTalent == true, includeLimitIncreaseNeed)
-  local materialGroups = CompGuideNoteAwakerStrengthMaterial.BuildAcquireGroups(needList)
-  if materialGroups and #materialGroups > 0 then
-    for _, group in ipairs(materialGroups) do
-      group.tag = CELL_TAG.MATERIAL
-      group.baseGameObj = self.ui.UI_GuideNote_Item_Material
-      table.insert(self._acquireGroups, group)
-    end
-  else
-    table.insert(self._acquireGroups, {
-      tag = CELL_TAG.TITLE,
-      title = LT.Text("GuideNote_MaterialMet"),
-      baseGameObj = self.ui.UI_GuideNote_Item_Material
-    })
-  end
-  table.insert(self._acquireGroups, {
-    tag = CELL_TAG.TITLE,
-    title = LT.Text("GuideNote_RecommendMystic"),
-    baseGameObj = self.ui.UI_GuideNote_Item_Title
-  })
-  local trinketRecommendGroups = CompGuideNoteAwakerStrengthMaterial.BuildRecommendTrinketAcquireGroups(awakerTid)
-  if trinketRecommendGroups and #trinketRecommendGroups > 0 then
-    print(string.format("[GuideNoteAwakerStrengthDebug] trinketRecommendGroupsCount=%s", tostring(#trinketRecommendGroups)))
-    for _, group in ipairs(trinketRecommendGroups) do
-      group.baseGameObj = self.ui.UI_GuideNote_Item_Trinket
-      table.insert(self._acquireGroups, group)
-    end
+  if tab == AwakerStrengthTab.Material then
+    self:_BuildMaterialGroups(awakerTid, compareData)
+  elseif tab == AwakerStrengthTab.Weapon then
+    self:_BuildWeaponGroups(awakerTid)
+  elseif tab == AwakerStrengthTab.Trinket then
+    self:_BuildTrinketGroups(awakerTid)
   end
   self:_PrefetchAcquireStageData()
-  self:_ReloadMaterialTableview(needResetMaterialScroll)
+  self:_ReloadMaterialTableview(needResetScroll)
+end
+
+function GuideNoteAwakerStrengthView:_BuildMaterialGroups(awakerTid, compareData)
+  local includeLimitIncreaseNeed = self:_IsBreakthroughAnyConditionMet(awakerTid)
+  local needList = CompGuideNoteAwakerStrengthMaterial.BuildNeedList(awakerTid, compareData, self._excludeTalent == true, includeLimitIncreaseNeed)
+  local materialGroups = CompGuideNoteAwakerStrengthMaterial.BuildTypeGroups(needList)
+  self:SetActive(self.ui.Group_Full, #(materialGroups or {}) <= 0)
+  for _, group in ipairs(materialGroups or {}) do
+    group.tag = CELL_TAG.MATERIAL
+    group.baseGameObj = self.ui.UI_GuideNote_Item_Material
+    table.insert(self._acquireGroups, group)
+  end
+end
+
+function GuideNoteAwakerStrengthView:_BuildTrinketGroups(awakerTid)
+  if #AwakerTrinketDataUtils.GetRecommendAttrTidList(awakerTid) > 0 then
+    table.insert(self._acquireGroups, {
+      tag = CELL_TAG.REC_ATTR,
+      baseGameObj = self.ui.UI_GuideNote_Item_RecAttr,
+      awakerTid = awakerTid
+    })
+  end
+  local trinketRecommendGroups = CompGuideNoteAwakerStrengthMaterial.BuildRecommendTrinketAcquireGroups(awakerTid)
+  for _, group in ipairs(trinketRecommendGroups or {}) do
+    group.tag = CELL_TAG.TRINKET
+    group.baseGameObj = self.ui.UI_GuideNote_Item_Trinket
+    table.insert(self._acquireGroups, group)
+  end
+end
+
+function GuideNoteAwakerStrengthView:_BuildWeaponGroups(awakerTid)
+  local weaponGroups = {}
+  if CompGuideNoteAwakerStrengthWeapon and CompGuideNoteAwakerStrengthWeapon.BuildRecommendWeaponGroups then
+    weaponGroups = CompGuideNoteAwakerStrengthWeapon.BuildRecommendWeaponGroups(awakerTid) or {}
+  end
+  if #weaponGroups <= 0 then
+    weaponGroups = {
+      {
+        itemList = {},
+        isPlaceholder = true
+      }
+    }
+  end
+  for _, group in ipairs(weaponGroups) do
+    group.tag = CELL_TAG.WEAPON
+    group.baseGameObj = self.ui.UI_GuideNote_Item_Weapon
+    table.insert(self._acquireGroups, group)
+  end
+end
+
+function GuideNoteAwakerStrengthView:_RefreshRecPage(awakerTid)
+  self:_RefreshRecTrinketSuits(awakerTid)
+  self:_RefreshRecWeapons(awakerTid)
+  self:_RefreshRecTeam(awakerTid)
+  self:_RefreshTrinketBind(awakerTid)
+end
+
+function GuideNoteAwakerStrengthView:_RefreshRecTrinketSuits(awakerTid)
+  local suitIcons = self:_CollectRecommendSuitIcons(awakerTid)
+  local suitNodes = {
+    self.ui.Image_TrinketSuit_1,
+    self.ui.Image_TrinketSuit_2
+  }
+  for i, node in ipairs(suitNodes) do
+    local icon = suitIcons[i]
+    if node then
+      self:SetActive(node, nil ~= icon and "" ~= icon)
+      if icon and "" ~= icon then
+        self:SetImage(node, icon)
+      end
+    end
+  end
+end
+
+function GuideNoteAwakerStrengthView:_CollectRecommendSuitIcons(awakerTid)
+  local icons = {}
+  local awakerCfg = DT.AwakerConfig and DT.AwakerConfig[awakerTid] or nil
+  local suitTids = awakerCfg and awakerCfg.RecommendTrinket or nil
+  if type(suitTids) ~= "table" then
+    return icons
+  end
+  for _, suitTid in ipairs(suitTids) do
+    local suitCfg = DT.TrinketSuitEffect and DT.TrinketSuitEffect[suitTid] or nil
+    local icon = suitCfg and suitCfg.Icon or nil
+    if icon and "" ~= icon then
+      icons[#icons + 1] = icon
+    end
+  end
+  return icons
+end
+
+function GuideNoteAwakerStrengthView:_RefreshRecWeapons(awakerTid)
+  local displayItems = CompGuideNoteAwakerStrengthWeapon.BuildHomeRecWeaponItems(awakerTid)
+  local slots = {
+    {
+      image = self.ui.Image_Weapon_1,
+      btn = self.ui.Btn_Weapon_1
+    },
+    {
+      image = self.ui.Image_Weapon_2,
+      btn = self.ui.Btn_Weapon_2
+    }
+  }
+  for i, slot in ipairs(slots) do
+    local item = displayItems[i]
+    local hasItem = item and item.tid and 0 ~= item.tid
+    slot.image:SetActive(true == hasItem)
+    slot.btn:SetActive(true == hasItem)
+    if hasItem then
+      self:SetImage(slot.image, ItemDataUtils.GetSpIcon(item.tid))
+      self:SetImageColorRGBA(slot.image, 1, 1, 1, 1)
+    end
+  end
+end
+
+function GuideNoteAwakerStrengthView:_RefreshRecTeam(awakerTid)
+  local awakerCfg = DT.AwakerConfig and DT.AwakerConfig[awakerTid] or nil
+  local formation = awakerCfg and awakerCfg.RecommendFormation or nil
+  local cellList = {}
+  if type(formation) == "table" and #formation > 0 then
+    cellList[#cellList + 1] = {formation = formation}
+  end
+  local hasTeam = #cellList > 0
+  self:SetActive(self.ui.Group_RecTeam_Null, true ~= hasTeam)
+  self:SetActive(self.ui.UI_GuideNote_Item_RecTeam, true == hasTeam)
+  if not hasTeam then
+    local template = self.ui.UI_GuideNote_Item_RecTeam
+    local parentTransform = template.transform.parent
+    for i = 1, parentTransform.childCount do
+      local itemGo = parentTransform:GetChild(i - 1).gameObject
+      self:RemoveViewComponentOnce(itemGo, CompGuideNoteAwakerStrengthRecTeam)
+      itemGo:SetActive(false)
+    end
+    return
+  end
+  local template = self.ui.UI_GuideNote_Item_RecTeam
+  local parentTransform = template.transform.parent
+  local cnt = parentTransform.childCount
+  while cnt < #cellList do
+    CS.UnityEngine.GameObject.Instantiate(template, parentTransform)
+    cnt = cnt + 1
+  end
+  for i = 1, cnt do
+    local itemGo = parentTransform:GetChild(i - 1).gameObject
+    local hasCell = i <= #cellList
+    itemGo:SetActive(hasCell)
+    if hasCell then
+      self:AddViewComponentOnce(itemGo, CompGuideNoteAwakerStrengthRecTeam, cellList[i])
+    else
+      self:RemoveViewComponentOnce(itemGo, CompGuideNoteAwakerStrengthRecTeam)
+    end
+  end
+  CS.Framework.UIUtilTool.RefreshLayout(parentTransform.gameObject)
+end
+
+function GuideNoteAwakerStrengthView:_RefreshTrinketBind(awakerTid)
+  local boundTrinkets = AwakerDataUtils.GetBoundTrinketsFormAware(awakerTid)
+  local iconNodes = {
+    self.ui.Image_Trinket_1,
+    self.ui.Image_Trinket_2,
+    self.ui.Image_Trinket_3,
+    self.ui.Image_Trinket_4,
+    self.ui.Image_Trinket_5,
+    self.ui.Image_Trinket_6
+  }
+  for pos, node in ipairs(iconNodes) do
+    local boundUid = boundTrinkets[pos] or 0
+    local trinket = 0 ~= boundUid and ItemDataUtils.GetItemByUid(boundUid) or nil
+    self:SetActive(node, nil ~= trinket)
+    if trinket then
+      self:SetImage(node, ItemDataUtils.GetItemIcon(trinket.tid))
+    end
+    local lightComp = self._trinketLightComps[pos]
+    if lightComp then
+      lightComp:EnableLight(nil ~= trinket, pos)
+    end
+  end
+  local isGatherAll = TrinketModel.Instance:IsSuitGatherAll(boundTrinkets)
+  self:SetActive(self.ui.Image_Trinket_Finish, true == isGatherAll)
+  if true == isGatherAll then
+    local firstTrinket = ItemDataUtils.GetItemByUid(boundTrinkets[1])
+    self:SetImage(self.ui.Image_Trinket_Finish, AwakerTrinketDataUtils.GetSuitIcon(firstTrinket.suitId))
+  end
+end
+
+function GuideNoteAwakerStrengthView:_OnClickTrinketRec()
+  self:SetZ1Toggle(self.ui.Toggle_Trinket, true, true)
+  self:_SwitchSubTab(AwakerStrengthTab.Trinket)
+end
+
+function GuideNoteAwakerStrengthView:_OnClickWeaponRec()
+  self:SetZ1Toggle(self.ui.Toggle_Weapon, true, true)
+  self:_SwitchSubTab(AwakerStrengthTab.Weapon)
+end
+
+function GuideNoteAwakerStrengthView:_OnClickTrinketBind()
+  local _, unlocked = PlayerDataUtils.IsFeatureUnlock(cd.FeatureId.TrinketBind, 0)
+  if true ~= unlocked then
+    Alert.ShowStr(PlayerDataUtils.GetFeatureLogicUnlockTips(cd.FeatureId.TrinketBind, 0))
+    return
+  end
+  local awakerTid = self:_GetSelectedAwakerTid()
+  local awakerData = AwakerDataUtils.GetAwakerData(awakerTid)
+  if not awakerData then
+    return
+  end
+  UIManager.Instance:Reopen(Urls.AwakerBasePanel, {
+    jumpPage = cd.AwakerPage.TrinketBind,
+    selectAwakerId = awakerTid
+  })
 end
 
 function GuideNoteAwakerStrengthView:_PrefetchAcquireStageData()
@@ -537,25 +797,11 @@ function GuideNoteAwakerStrengthView:_EnsureExcludeTalentPersist()
 end
 
 function GuideNoteAwakerStrengthView:_GetSelectedAwakerTid()
-  if 0 ~= self.trinketUid then
-    local ownerTid = ItemDataUtils.GetItemOwner(self.trinketUid) or 0
-    if 0 ~= ownerTid then
-      if self.selectedAwakerTid ~= ownerTid then
-        self.selectedAwakerTid = ownerTid
-        if GuideNoteModel and GuideNoteModel.Instance and GuideNoteModel.Instance.SetAwakerStrengthSelectedAwakerTid then
-          GuideNoteModel.Instance:SetAwakerStrengthSelectedAwakerTid(ownerTid)
-        end
-      end
-      return ownerTid
-    end
-  end
   return self.selectedAwakerTid or 0
 end
 
 function GuideNoteAwakerStrengthView:_RenderTalentToggle()
-  if self.ui and self.ui.Toggle_Talent then
-    self:SetZ1Toggle(self.ui.Toggle_Talent, self._excludeTalent == false, true)
-  end
+  self:SetZ1Toggle(self.ui.Toggle_Talent, self._excludeTalent == false, true)
 end
 
 function GuideNoteAwakerStrengthView:_RenderNoAwakerState()
@@ -593,39 +839,15 @@ function GuideNoteAwakerStrengthView:_RefreshAwakerCareerIcon(awakerTid)
 end
 
 function GuideNoteAwakerStrengthView:_SetAwakerSelectedState(hasAwaker)
-  if self.ui and self.ui.Image_Frame then
-    self:SetActive(self.ui.Image_Frame, true == hasAwaker)
-  end
-  if self.ui and self.ui.AwakerBg then
-    self:SetActive(self.ui.AwakerBg, true == hasAwaker)
-  end
-  if self.ui and self.ui.Group_Null then
-    self:SetActive(self.ui.Group_Null, true ~= hasAwaker)
-  end
-  if self.ui and self.ui.Group_StrengthInfo then
-    self:SetActive(self.ui.Group_StrengthInfo, true == hasAwaker)
-  end
-  if self.ui and self.ui.MaterialView then
-    self:SetActive(self.ui.MaterialView, true == hasAwaker)
-  end
-  if self.ui and self.ui.Btn_Add then
-    self:SetActive(self.ui.Btn_Add, true ~= hasAwaker)
-  end
-  if self.ui and self.ui.Btn_Change then
-    self:SetActive(self.ui.Btn_Change, true == hasAwaker)
-  end
-  if self.ui and self.ui.Btn_Detail then
-    self:SetActive(self.ui.Btn_Detail, true == hasAwaker)
-  end
-  if self.ui and self.ui.Btn_More then
-    self:SetActive(self.ui.Btn_More, true == hasAwaker)
-  end
+  self:SetActive(self.ui.Group_Null, true ~= hasAwaker)
+  self:SetActive(self.ui.Group_StrengthInfo, true == hasAwaker)
+  self:SetActive(self.ui.Btn_Add, true ~= hasAwaker)
+  self:SetActive(self.ui.Btn_Change, true == hasAwaker)
+  self:SetActive(self.ui.Btn_Detail, true == hasAwaker)
+  self:SetActive(self.ui.Btn_More, true == hasAwaker)
 end
 
 function GuideNoteAwakerStrengthView:_RefreshAwakerPortrait(awakerTid)
-  if not self.ui or not self.ui.Group_Awaker_Portrait then
-    return
-  end
   if self.awakerPortraitComp and self.awakerPortraitComp.binder then
     self.awakerPortraitComp.binder:teardown()
     self.awakerPortraitComp = nil
@@ -685,8 +907,7 @@ function GuideNoteAwakerStrengthView:_BuildSlashSegmentColoredPreview(curText, p
   local previewParts = self:_SplitCompareSlashSegments(previewText)
   local n = math.max(#curParts, #previewParts)
   if n <= 0 then
-    do return self._WrapColorText, self, previewText end
-    return self._WrapColorText, self, previewText, false, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return self:_WrapColorText(previewText, false)
   end
   local chunks = {}
   for i = 1, n do
@@ -698,8 +919,7 @@ function GuideNoteAwakerStrengthView:_BuildSlashSegmentColoredPreview(curText, p
     local segChanged = tostring(curVal or "") ~= tostring(prevVal or "")
     chunks[#chunks + 1] = self:_WrapColorText(prevVal, segChanged)
   end
-  do return table.concat, chunks end
-  return table.concat, chunks, "/", nil, curParts[i], "", true, #chunks + 1, self:_WrapColorText(prevVal, segChanged), self, prevVal, segChanged
+  return table.concat(chunks, "/")
 end
 
 function GuideNoteAwakerStrengthView:_RenderSlashSegmentComparePair(curNode, previewNode, curValue, previewValue)
@@ -715,8 +935,7 @@ end
 
 function GuideNoteAwakerStrengthView:_WrapColorText(v, isChanged)
   local c = isChanged and COLOR_CYAN or COLOR_WHITE
-  do return string.format, "<color=#%s>%s</color>", c, tostring(v or 0) end
-  return string.format, "<color=#%s>%s</color>", c, tostring(v or 0)
+  return string.format("<color=#%s>%s</color>", c, tostring(v or 0))
 end
 
 function GuideNoteAwakerStrengthView:_SetCompareArrowVisible(previewNode, isVisible)

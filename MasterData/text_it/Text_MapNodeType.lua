@@ -41,6 +41,12 @@ local Text_MapNodeType = readonly({
   MapNodeType_149067_Name = {
     Text = "Miraggio Celeste"
   },
+  MapNodeType_151501_Desc = {
+    Text = "La Chiave d'Argento ti ha guidato fin qui. Entra in risonanza con ciò che esiste in questo luogo."
+  },
+  MapNodeType_151501_Name = {
+    Text = "Miraggio Celeste"
+  },
   MapNodeType_18391_Desc = {
     Text = "Pericolo o opportunità, la scelta è tua."
   },
@@ -62,7 +68,7 @@ local Text_MapNodeType = readonly({
   MapNodeType_18395_Desc = {
     Text = "Un incontro, una crisi o una memoria."
   },
-  MapNodeType_18395_Name = {Text = "Storia"},
+  MapNodeType_18395_Name = {Text = "Trama"},
   MapNodeType_18396_Desc = {
     Text = "In ultima istanza, il nemico più forte. Sconfiggilo per concludere questa Indagine."
   },
@@ -78,7 +84,9 @@ local Text_MapNodeType = readonly({
   MapNodeType_18398_Desc = {
     Text = "Attiva per ricevere aiuto dall'Università di Mythag, ripristinando i PV."
   },
-  MapNodeType_18398_Name = {Text = "Crocevia"},
+  MapNodeType_18398_Name = {
+    Text = "Punto di Contatto"
+  },
   MapNodeType_18399_Desc = {
     Text = "La Chiave d'Argento ti ha guidato fin qui. Entra in risonanza con ciò che esiste in questo luogo."
   },
@@ -131,7 +139,7 @@ local Text_MapNodeType = readonly({
     Text = "Un passaggio a senso unico instabile; una volta entrati, non c'è modo di tornare indietro dall'uscita."
   },
   MapNodeType_18408_Name = {
-    Text = "Passaggio a Senso Unico"
+    Text = "Sentiero a Senso Unico"
   },
   MapNodeType_18409_Desc = {
     Text = "Test Sfera di Cristallo"
@@ -158,7 +166,9 @@ local Text_MapNodeType = readonly({
   MapNodeType_18413_Desc = {
     Text = "Attiva per ottenere assistenza dall'Università di Mythag: Ripristina PV o Risveglia un Risvegliatore."
   },
-  MapNodeType_18413_Name = {Text = "Crocevia"},
+  MapNodeType_18413_Name = {
+    Text = "Punto di Contatto"
+  },
   MapNodeType_18414_Desc = {
     Text = "Entra nel Negozio D-Marchio, dove una presenza misteriosa prenderà i tuoi Sigilli Neri e offrirà potere in cambio."
   },
@@ -237,7 +247,7 @@ local Text_MapNodeType = readonly({
     Text = "La Chiave d'Argento ti ha guidato fin qui. Entra in risonanza con ciò che esiste in questo luogo."
   },
   MapNodeType_18429_Name = {
-    Text = "Un Dono di Gentilezza"
+    Text = "Un dono di gentilezza"
   },
   MapNodeType_18430_Desc = {
     Text = "Nodo negozio speciale di test. Se vedi questo messaggio, non ti trovi in un livello ufficiale."
@@ -263,19 +273,19 @@ local Text_MapNodeType = readonly({
     Text = "La Chiave d'Argento ti ha guidato fin qui. Entra in risonanza con ciò che esiste in questo luogo."
   },
   MapNodeType_35056_Name = {
-    Text = "Il Mito del Produttore"
+    Text = "Mito del Produttore"
   },
   MapNodeType_35889_Desc = {
     Text = "La Chiave d'Argento ti ha guidato fin qui. Entra in risonanza con ciò che esiste in questo luogo."
   },
   MapNodeType_35889_Name = {
-    Text = "Vele Pallide"
+    Text = "Vele Bianco Puro"
   },
   MapNodeType_37987_Desc = {
     Text = "La Chiave d'Argento ti ha guidato fin qui. Entra in risonanza con ciò che esiste in questo luogo."
   },
   MapNodeType_37987_Name = {
-    Text = "Codice dell'Emissario"
+    Text = "Ordine Segreto"
   },
   MapNodeType_38711_Desc = {
     Text = "Entra nel Negozio D-Marchio, dove una presenza misteriosa prenderà i tuoi Sigilli Neri e offrirà potere in cambio."
@@ -369,7 +379,7 @@ local Text_MapNodeType = readonly({
     Text = "Quest'area, priva di qualsiasi ostruzione, è completamente esposta alla sorveglianza del Comitato."
   },
   MapNodeType_57740_Name = {
-    Text = "Punto d'Osservazione"
+    Text = "Punto di Monitoraggio"
   },
   MapNodeType_57741_Desc = {
     Text = "Le guardie del Comitato sono negligenti; forse questo potrebbe essere un percorso utilizzabile?"
@@ -381,7 +391,7 @@ local Text_MapNodeType = readonly({
     Text = "Gli sgherri di Juliette sembrano non finire mai. Un'altra squadra di Agenti del Comitato vi sbarra la strada."
   },
   MapNodeType_57742_Name = {
-    Text = "Agente del Comitato"
+    Text = "Agenti del Comitato"
   },
   MapNodeType_59662_Desc = {
     Text = "La Chiave d'Argento ti ha guidato fin qui. Entra in risonanza con ciò che esiste in questo luogo."

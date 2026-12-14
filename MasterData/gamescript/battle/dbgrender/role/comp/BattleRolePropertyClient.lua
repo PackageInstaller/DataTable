@@ -56,28 +56,23 @@ function BattleRolePropertyClient:GetProperty(propertyName)
 end
 
 function BattleRolePropertyClient:GetHp()
-  do return self.GetProperty, self end
-  return self.GetProperty, self, PT.hp
+  return self:GetProperty(PT.hp)
 end
 
 function BattleRolePropertyClient:GetMaxHp()
-  do return self.GetProperty, self end
-  return self.GetProperty, self, PT.max_hp
+  return self:GetProperty(PT.max_hp)
 end
 
 function BattleRolePropertyClient:GetBlock()
-  do return self.GetProperty, self end
-  return self.GetProperty, self, PT.block
+  return self:GetProperty(PT.block)
 end
 
 function BattleRolePropertyClient:GetEnergy()
-  do return self.GetProperty, self end
-  return self.GetProperty, self, PT.energy
+  return self:GetProperty(PT.energy)
 end
 
 function BattleRolePropertyClient:GetBaseEnergy()
-  do return self.GetProperty, self end
-  return self.GetProperty, self, PT.max_energy
+  return self:GetProperty(PT.max_energy)
 end
 
 return BattleRolePropertyClient

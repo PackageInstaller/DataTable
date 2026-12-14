@@ -25,8 +25,7 @@ function GainTipsItem:OnBind(binder)
       Logger.Debug("config not found, configId  ========> " .. self.data.configId)
       return
     end
-    do return ItemDataUtils.GetSmallIcon end
-    return ItemDataUtils.GetSmallIcon, self.data.configId, self.data.configId
+    return ItemDataUtils.GetSmallIcon(self.data.configId)
   end)
   binder:BindToText(self.ui.Text_Desc, function()
     if 0 == self.data.configId then

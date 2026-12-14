@@ -15,12 +15,10 @@ end
 
 function MailView:OnBuildView()
   Super.OnBuildView(self)
-  UIUtils.ReplaceCircularListWithTable(self.ui.ScrollView_Mail, self.ui.UI_Btn_Mail)
-  UIUtils.ReplaceCircularListWithTable(self.ui.ScrollView_Goods, self.ui.UI_Common_Item_WuPin_Type2)
   self.uiAnimController = self.ui.uiNode:GetComponent(typeof(UIAnimationController))
   self.collectAnimController = self.ui.UI_Mail_Effect_Email01:GetComponent(typeof(UIAnimationController))
+  self:AddViewComponentOnce(self.ui.UI_Common_Btn_Back3, UICompBtnCloseItem, System.fn(self, self.Close))
   self:_InitTableviews()
-  self:_InitBackButtonGroup()
   self:_CheckTreasureRed()
   self:_InitRedDots()
 end
@@ -29,30 +27,20 @@ function MailView:_InitRedDots()
   self:AddRedPoint(self.ui.Com_RedDot_collection, RedDotDefine.RedDotID.TreasureMailEntry)
 end
 
-function MailView:_InitBackButtonGroup()
-  local groupBtnGo = self:FindChild(self.ui.UI_Common_Btn_Back3, "Group_Back/Group_Btn")
-  if not IsNil(groupBtnGo) then
-    local canvasGroup = groupBtnGo:GetComponent(typeof(CS.UnityEngine.CanvasGroup))
-    if not IsNil(canvasGroup) then
-      canvasGroup.alpha = 1
-    end
-  end
-end
-
 function MailView:_InitTableviews()
   self._mailTableview = self:CreateTableview(self.ui.ScrollView_Mail, function(_)
-    if self.model.needSort then
-      self.model:SortMailList()
-      self.model:SetNeedSort(false)
-    end
-    return #self.model.mailList
+    return #self.model:GetMailList()
   end, function(view, index)
-    local mailData = self.model.mailList[index]
+    local mailList = self.model:GetMailList()
+    local mailData = mailList[index]
     local cell = self:DequeueCell(view, self.ui.UI_Btn_Mail)
     local isSelected = mailData:GetMailUid() == self.model.selectMailUid
     self:AddViewComponentOnce(cell.gameObject, MailListItemComp, mailData, isSelected, function(uid)
       self:_OnClickMailItem(uid, index)
     end)
+    if index >= #mailList - 2 and self.model:CanMailLoadMore() then
+      MailController.Instance:ReqMailListMore()
+    end
     return cell
   end, function(_, index)
     local rt = self.ui.UI_Btn_Mail:GetComponent(typeof(CS.UnityEngine.RectTransform))
@@ -84,14 +72,12 @@ function MailView:_InitTableviews()
     if not IsNil(rt) then
       return rt.sizeDelta.x, rt.sizeDelta.y
     end
-    return 156, 198
+    return 156, 156
   end)
-  self:_SetupTableview(self.ui.ScrollView_Mail, self._mailTableview)
-  self:_SetupTableview(self.ui.ScrollView_Goods, self._goodsTableview)
   local rawMailTableview = self.ui.ScrollView_Mail:GetComponent(typeof(CS.UITableview))
   if not IsNil(rawMailTableview) then
     function rawMailTableview.tableCellWillRemove(_, idx)
-      local mail = self.model.mailList[idx + 1]
+      local mail = self.model:GetMailList()[idx + 1]
       
       if not mail then
         return false
@@ -102,40 +88,16 @@ function MailView:_InitTableviews()
   end
 end
 
-function MailView:_SetupTableview(scrollView, tableView)
-  if IsNil(tableView) then
-    return
-  end
-  local scrollRect = scrollView:GetComponent(typeof(CS.UnityEngine.UI.ScrollRect))
-  if IsNil(scrollRect) then
-    return
-  end
-  local content = scrollRect.content
-  if IsNil(content) then
-    return
-  end
-  local vlg = content:GetComponent(typeof(CS.UnityEngine.UI.VerticalLayoutGroup))
-  if not IsNil(vlg) then
-    vlg.enabled = false
-  end
-  local hlg = content:GetComponent(typeof(CS.UnityEngine.UI.HorizontalLayoutGroup))
-  if not IsNil(hlg) then
-    hlg.enabled = false
-  end
-end
-
 function MailView:RegisterNotifications()
   Super.RegisterNotifications(self)
   self:RegisterLocalNotify(NotifyId.OnChangeMailData, self._RefreshAll, self)
   self:RegisterLocalNotify(NotifyId.OnMailListLoaded, self._OnFirstReqMails, self)
+  self:RegisterLocalNotify(NotifyId.OnMailDeleteSuccess, self._OnMailDeleteSuccess, self)
+  self:RegisterLocalNotify(NotifyId.OnMailReadSuccess, self._OnMailReadSuccess, self)
 end
 
 function MailView:RegisterEvents()
   self:BindEvent(EventMgr.Instance.CommonRewardPanelClose, System.fn(self, self._OnRewardPanelClose))
-  local backBtnGo = self:FindChild(self.ui.UI_Common_Btn_Back3, "Group_Back/Btn_Click")
-  if not IsNil(backBtnGo) then
-    self:AddButtonClickListener(backBtnGo, System.fn(self, self.Close))
-  end
   self:AddButtonClickListener(self.ui.Btn_Mail, System.fn(self, self._OnClickMailIntro))
   self:AddButtonClickListener(self.ui.Btn_Collection, System.fn(self, self._OnClickOpenTreasureBox))
   self:AddButtonClickListener(self.ui.Btn_Litter, System.fn(self, self._OnClickDeleteMail))
@@ -163,24 +125,20 @@ function MailView:OnEnterView()
 end
 
 function MailView:OnExitView()
-  UIUtils.DestroyRuntimeTableComponent(self.ui.ScrollView_Mail)
-  UIUtils.DestroyRuntimeTableComponent(self.ui.ScrollView_Goods)
   Super.OnExitView(self)
-  self.model:ClearMailList()
   self.model:SetSelectMailUid()
   self.model:SetSelectMailIndex()
 end
 
 function MailView:_ReqMailData()
-  self.model:ReqTreasureMailList()
-  self.model:ReqMailList()
+  MailController.Instance:ReqMailData()
 end
 
 function MailView:_OnFirstReqMails()
   if not self.ui or not self.ui.ScrollView_Mail then
     return
   end
-  if #self.model.mailList > 0 then
+  if #self.model:GetMailList() > 0 then
     self:PlayTableViewFadeInAnim(self.ui.ScrollView_Mail)
   end
 end
@@ -194,21 +152,23 @@ function MailView:_RefreshAll()
   self:_RefreshMailList()
   self:_RefreshGoodsList()
   self:_RefreshContent()
+  CS.Framework.UIUtilTool.RefreshLayoutImmediate(self.ui.Group_Btn)
 end
 
 function MailView:_RefreshText()
-  self:SetText(self.ui.Text_Quantity, self.model:GetQuantityShow(self.model.mailList, "Mail_Number"))
+  self:SetText(self.ui.Text_Quantity, self.model:GetQuantityShow(self.model:GetMailList(), "Mail_Number"))
   local uid = self.model.selectMailUid
-  local title = uid and self.model:GetMailTitle(uid) or ""
-  local publisher = uid and self.model:GetPublisher(uid) or ""
-  local timeText = uid and self.model:GetTimeInfoText(uid) or ""
+  local mail = uid and self.model:GetMail(uid)
+  local title = mail and mail:GetDisplayTitle() or ""
+  local publisher = mail and mail:GetDisplaySender() or ""
+  local timeText = mail and mail:GetTimeInfoText() or ""
   self:SetText(self.ui.Text_Introduce, title)
   self:SetText(self.ui.Text_Info, publisher)
   self:SetText(self.ui.Text_TimeInfo, timeText)
 end
 
 function MailView:_RefreshVisible()
-  local hasMail = not self.model:IsEmpyMailBox(self.model.mailList)
+  local hasMail = not self.model:IsEmpyMailBox(self.model:GetMailList())
   local chosen = self.model:CheckChosenEmpty()
   self.ui.Select_Letter:SetActive(not chosen)
   self.ui.root:SetActive(hasMail)
@@ -248,7 +208,8 @@ function MailView:_RefreshGoodsList()
 end
 
 function MailView:_RefreshContent()
-  local content = self.model:ParseMailText(self.model.selectMailUid)
+  local mail = self.model:GetMail(self.model.selectMailUid)
+  local content = mail and mail:ParseDisplayText()
   self:_RenderContent(content)
 end
 
@@ -313,7 +274,7 @@ function MailView:_OnClickLink(linkText)
   if linkInfo.cfgName == "Survey" then
     local mail = self.model:GetMail(self.model.selectMailUid)
     if mail then
-      self.model:ReqShowSurvey(mail)
+      MailController.Instance:ReqShowSurvey(mail)
     end
     return
   end
@@ -362,12 +323,29 @@ function MailView:_OnClickOpenTreasureBox()
 end
 
 function MailView:_OnClickDeleteMail()
-  MailController.Instance:DeleteMail(nil, nil, System.fn(self, self._OnDeleteMailWithAnim))
+  MailController.Instance:DeleteMail()
+end
+
+function MailView:_OnMailDeleteSuccess(mail, index, isTreasure)
+  if isTreasure then
+    return
+  end
+  self:_OnDeleteMailWithAnim(mail, index)
+end
+
+function MailView:_OnMailReadSuccess(uid, index, isTreasure)
+  if isTreasure then
+    return
+  end
+  self.model:SetSelectMailUid(uid)
+  self.model:SetSelectMailIndex(index)
+  self:_OnChangeSelectMail()
+  self:_RefreshAll()
 end
 
 function MailView:_OnDeleteMailWithAnim(mail, index)
   local curIndex
-  for i, mo in ipairs(self.model.mailList) do
+  for i, mo in ipairs(self.model:GetMailList()) do
     if mo:GetMailUid() == mail:GetMailUid() then
       curIndex = i
       break
@@ -404,15 +382,7 @@ function MailView:_OnClickMailItem(uid, index)
   if uid == self.model.selectMailUid then
     return
   end
-  
-  local function callback()
-    self.model:SetSelectMailUid(uid)
-    self.model:SetSelectMailIndex(index)
-    self:_OnChangeSelectMail()
-    self:_RefreshAll()
-  end
-  
-  self.model:ReqReadMail(uid, callback)
+  MailController.Instance:ReqReadMail(uid, index, false)
 end
 
 function MailView:_OnChangeSelectMail()

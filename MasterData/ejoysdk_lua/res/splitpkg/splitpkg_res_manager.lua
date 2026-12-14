@@ -178,8 +178,7 @@ local function get_res_local_params(res_key)
 end
 
 local function escape_pattern(pattern)
-  do return string.gsub, pattern, "([%-%.%+%*%?%[%]%^%$%(%)%#%%])" end
-  return string.gsub, pattern, "([%-%.%+%*%?%[%]%^%$%(%)%#%%])", "%%%1"
+  return string.gsub(pattern, "([%-%.%+%*%?%[%]%^%$%(%)%#%%])", "%%%1")
 end
 
 local m_game_apply_dest_path, m_game_apply_dest_path_rela, m_game_apply_storage_type

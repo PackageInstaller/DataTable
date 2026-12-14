@@ -86,7 +86,7 @@ function SettingModel:GetToggleList()
   local allContentMap = self:GetAllContentMap()
   local publishRegion = CS.FrameWork.Z1Const.GetPublishRegion()
   for _, tab in ipairs(settingToggleGroup) do
-    if 0 == PlayerDataUtils.GetPlayerUid() and (tab == CommonDefine.SettingTab.System or tab == CommonDefine.SettingTab.Account) then
+    if 0 == PlayerDataUtils.GetPlayerUid() and (tab == CommonDefine.SettingTab.System or tab == CommonDefine.SettingTab.Account or tab == CommonDefine.SettingTab.Message) then
     elseif "JP" == publishRegion and tab == CommonDefine.SettingTab.Language then
     elseif allContentMap[tab] then
       table.insert(rst, tab)
@@ -171,8 +171,7 @@ end
 
 function SettingModel:GetContentList(tabType)
   local curContentGroupMap = self:GetAllContentMap()[tabType]
-  do return self.HandelContentList, self, tabType end
-  return self.HandelContentList, self, tabType, curContentGroupMap
+  return self:HandelContentList(tabType, curContentGroupMap)
 end
 
 function SettingModel:GetSettingCfg(tid)
@@ -201,8 +200,7 @@ function SettingModel:GetSliderInitVal(data)
   if data.rtpc then
     local cacheData = MobileFileDataManager.Instance:GetCommFileValue(CommonDefine.LocalSaveKeyCommon.AudioPrefix .. data.rtpc .. "_val")
     if cacheData then
-      do return tonumber end
-      return tonumber, cacheData, data.rtpc, "_val"
+      return tonumber(cacheData)
     end
     return 10
   end
@@ -235,8 +233,7 @@ function SettingModel:GetDropInitData(data)
     return nil
   end
   if data.setUpUid == cd.SettingUniqueName.LanguageWord then
-    do return SettingManager.Instance.GetLangNameByLangCode, SettingManager.Instance end
-    return SettingManager.Instance.GetLangNameByLangCode, SettingManager.Instance, dropValue
+    return SettingManager.Instance:GetLangNameByLangCode(dropValue)
   elseif DT.CommonID[dropValue] then
     return DT.CommonID[dropValue].Desc
   end

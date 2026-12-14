@@ -10,8 +10,7 @@ function CompFixedItemDetailTipsItem:_GetItemData()
   if not self.itemUid or 0 == self.itemUid then
     return nil
   end
-  do return ItemDataUtils.GetItemByUid end
-  return ItemDataUtils.GetItemByUid, self.itemUid
+  return ItemDataUtils.GetItemByUid(self.itemUid)
 end
 
 function CompFixedItemDetailTipsItem:OnEnterComponent()

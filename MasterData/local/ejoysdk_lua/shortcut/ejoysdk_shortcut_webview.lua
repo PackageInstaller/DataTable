@@ -616,12 +616,10 @@ function M.is_opened_biz(biz_type)
       local check_result = VCheck.compare_versions(sdk_version, "2.6.0")
       if tonumber(check_result) >= 0 then
         local ACT_WEBVIEW_IS_OPENED = "is_opened"
-        do return sc_webview.operator, sc_webview, ACT_WEBVIEW_IS_OPENED end
-        return sc_webview.operator, sc_webview, ACT_WEBVIEW_IS_OPENED, {webview_id = biz_type}
+        return sc_webview:operator(ACT_WEBVIEW_IS_OPENED, {webview_id = biz_type})
       end
     end
-    do return sc_webview.is_opened end
-    return sc_webview.is_opened, sc_webview, VCheck.compare_versions(sdk_version, "2.6.0"), "is_opened", sc_webview.operator, sc_webview, ACT_WEBVIEW_IS_OPENED, {webview_id = biz_type}
+    return sc_webview:is_opened()
   end
   return false
 end
@@ -631,14 +629,12 @@ function M.is_support_shortcut(biz_type)
   if sc_params and sc_params.disable_shortcut then
     return false
   end
-  do return end
-  return EVS.is_support_shortcut
+  return EVS.is_support_shortcut()
 end
 
 function M.get_from_source_data(biz_type)
   local last_from_source_data = last_from_source_data_map[biz_type] or {}
-  do return e_utils.deepcopy end
-  return e_utils.deepcopy, last_from_source_data
+  return e_utils.deepcopy(last_from_source_data)
 end
 
 function M.get_preload_config(biz_type)

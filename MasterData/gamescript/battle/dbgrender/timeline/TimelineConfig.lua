@@ -41,8 +41,7 @@ function TimelineConfig.CheckFinalDirection(path, direction)
 end
 
 function TimelineConfig.IsMonsterTimeline(path)
-  do return string.find, path end
-  return string.find, path, MonsterTimelineRoot
+  return string.find(path, MonsterTimelineRoot)
 end
 
 function TimelineConfig.GetTimelineData(config, isLogError)
@@ -59,8 +58,7 @@ function TimelineConfig.GetTimelineData(config, isLogError)
 end
 
 function TimelineConfig.GetAwakerDirection(awaker)
-  do return awaker.GetTimelineDir end
-  return awaker.GetTimelineDir, awaker
+  return awaker:GetTimelineDir()
 end
 
 return TimelineConfig

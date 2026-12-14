@@ -59,6 +59,9 @@ function LinearFsm:IsStateEntered(stateCls)
 end
 
 function LinearFsm:UpdateStageFsm()
+  if self._destroyed then
+    return
+  end
   local curFsm = self.stageFsmList[self.fsmStep]
   if curFsm and curFsm:IsEntered() then
     if not curFsm:CheckExit() then
@@ -86,6 +89,7 @@ function LinearFsm:UpdateStageFsm()
 end
 
 function LinearFsm:OnDestroy()
+  self._destroyed = true
   for _, fsm in ipairs(self.stageFsmList) do
     fsm:OnDestroy()
   end

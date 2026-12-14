@@ -38,6 +38,7 @@ function BattleRoleBloodUI:OnBind(binder)
     self.dimensionUI = binder:BindComponent(BattleDimensionUI(self.ui, self.battleRole))
   end, self)
   bg.battleRender.eventMgr:RegisterEvent(BattleRenderEvent.MonsterChangeName, self.OnMonsterChangeName, self)
+  bg.battleRender.eventMgr:RegisterEvent(BattleRenderEvent.MonsterChangeMiniIcon, self.OnMonsterChangeMiniIcon, self)
   self:OnBindBloodEnterAnim()
   if bg.battleDataCenter:IsMyCamp(self.roleData.camp) then
     self:OnBindBloodReviveEffect()
@@ -107,16 +108,13 @@ function BattleRoleBloodUI:BindThreat(binder)
     self:_ClearBeHitInfo()
     self:RefreshThreatData()
   end, function()
-    do return bg.battleDataCenter.GetRealCamp end
-    return bg.battleDataCenter.GetRealCamp, bg.battleDataCenter
+    return bg.battleDataCenter:GetRealCamp()
   end)
   binder:BindToText(self.ui.Text_Save, function()
-    do return LT.Text("Battle_Threat_Save").color, (LT.Text("Battle_Threat_Save")) end
-    return LT.Text("Battle_Threat_Save").color, LT.Text("Battle_Threat_Save"), "#" .. DT.GetConstant("ThreatVisualSaveColor"), DT.GetConstant("ThreatVisualSaveColor"), "ThreatVisualSaveColor"
+    return LT.Text("Battle_Threat_Save"):color("#" .. DT.GetConstant("ThreatVisualSaveColor"))
   end)
   binder:BindToText(self.ui.Text_Unknown, function()
-    do return LT.Text("Battle_Threat_Unknown").color, (LT.Text("Battle_Threat_Unknown")) end
-    return LT.Text("Battle_Threat_Unknown").color, LT.Text("Battle_Threat_Unknown"), "#" .. DT.GetConstant("ThreatVisualUnKnownColor"), DT.GetConstant("ThreatVisualUnKnownColor"), "ThreatVisualUnKnownColor"
+    return LT.Text("Battle_Threat_Unknown"):color("#" .. DT.GetConstant("ThreatVisualUnKnownColor"))
   end)
   binder:BindToRaw(function()
     if self:_IsMyTurn() then
@@ -214,13 +212,11 @@ function BattleRoleBloodUI:BindBossHpNum(binder)
           hpNumItem:ShowItem(hpNum)
         end
       end, function()
-        do return self.roleData.GetHpNum end
-        return self.roleData.GetHpNum, self.roleData
+        return self.roleData:GetHpNum()
       end)
     end
   end, function()
-    do return self.roleData.GetMonsterLifeNum end
-    return self.roleData.GetMonsterLifeNum, self.roleData
+    return self.roleData:GetMonsterLifeNum()
   end)
 end
 
@@ -293,11 +289,9 @@ function BattleRoleBloodUI:OnBindHp(binder)
     local hp = self.roleData:GetProperty(bc.RoleProperty.hp)
     local maxHp = self.roleData:GetProperty(bc.RoleProperty.max_hp)
     if self.roleData.camp == bc.BattleCamp.Camp2 then
-      do return bc.NumberToK end
-      return bc.NumberToK, hp, nil, nil, nil
+      return bc.NumberToK(hp)
     else
-      do return string.format, "%s/%s", bc.NumberToK(hp), bc.NumberToK(maxHp) end
-      return string.format, "%s/%s", bc.NumberToK(hp), bc.NumberToK(maxHp)
+      return string.format("%s/%s", bc.NumberToK(hp), bc.NumberToK(maxHp))
     end
   end)
 end
@@ -549,8 +543,7 @@ function BattleRoleBloodUI:OnBindBlock(binder)
       return
     end
   end, function()
-    do return self.roleData.GetProperty, self.roleData end
-    return self.roleData.GetProperty, self.roleData, bc.RoleProperty.block
+    return self.roleData:GetProperty(bc.RoleProperty.block)
   end)
 end
 
@@ -579,14 +572,22 @@ function BattleRoleBloodUI:OnBindCurseBlood(binder)
     cBinder:SetSliderCurValue(self.ui.Slider_BloodDisable, fillAmount)
   end, function()
     local hp = self.roleData:GetProperty(bc.RoleProperty.hp) or 0
-    local state = bg.battleDataCenter.stateData:GetRoleState(self.roleUid, DT.GetOriginalConstant("FateCutState"))
-    if not state then
-      return {0, hp}
+    local fateCutStateConfig = DT.GetOriginalConstant("FateCutState")
+    local stateLayer = 0
+    if type(fateCutStateConfig) == "table" then
+      for _, stateId in ipairs(fateCutStateConfig) do
+        local state = bg.battleDataCenter.stateData:GetRoleState(self.roleUid, stateId)
+        if state then
+          stateLayer = stateLayer + (state.layer or 0)
+        end
+      end
+    else
+      local state = bg.battleDataCenter.stateData:GetRoleState(self.roleUid, fateCutStateConfig)
+      if state then
+        stateLayer = state.layer or 0
+      end
     end
-    return {
-      state.layer or 0,
-      hp
-    }
+    return {stateLayer, hp}
   end)
 end
 
@@ -621,6 +622,15 @@ function BattleRoleBloodUI:OnMonsterChangeName(data)
   self.binder:SetText(self.ui.Text_Monster_Name, LT.Text(data.showName))
 end
 
+function BattleRoleBloodUI:OnMonsterChangeMiniIcon(data)
+  if data.uid ~= self.battleRole.uid then
+    return
+  end
+  if self.roleData and self.roleData.SetShowMiniIcon then
+    self.roleData:SetShowMiniIcon(data.miniIcon)
+  end
+end
+
 function BattleRoleBloodUI:OnBindUnSelect(binder)
   binder:BindToRaw(function(_, visible)
     local canvasGroup = self.ui.uiNode:GetComponent(CanvasGroup)
@@ -651,8 +661,7 @@ function BattleRoleBloodUI:OnBindScarletBlood(binder)
     end
     childBinder:BindNewComponent(self.ui.Content_Blood_Drop, UIBloodDrop, UI_Battle_Blood_DropResource, self.battleRole, self.roleData)
   end, function()
-    do return self.roleData.IsShowBloodDrop end
-    return self.roleData.IsShowBloodDrop, self.roleData
+    return self.roleData:IsShowBloodDrop()
   end, true)
 end
 

@@ -638,7 +638,7 @@ Ruota del destino SR esclusiva dell'evento "Luce dell'Intelletto", Avatar esclus
     Text = "Riepilogo Evento"
   },
   PopupAd_122835_TitleText = {
-    Text = "Nuova skin gratuita per Risveglio disponibile"
+    Text = "\"Ordine dell'Abito\" Nuovo Contenuto Disponibile"
   },
   PopupAd_123102_SubTitleText = {
     Text = "Caratteristiche di gioco"
@@ -691,24 +691,13 @@ Partecipa per ottenere:
     Text = "Riepilogo Evento"
   },
   PopupAd_123395_TitleText = {
-    Text = "Archivio Gelido d'Argento"
+    Text = "Archivi del Gelo d'Argento"
   },
   PopupAd_124056_SubTitleText = {
     Text = "Caratteristiche di gioco"
   },
   PopupAd_124056_TitleText = {
     Text = "Trino Verdeggiante Risveglio a tempo limitato"
-  },
-  PopupAd_124057_DescriptionText = {
-    Text = [[
-Partecipando all'evento puoi ottenere:
-Ruota del destino SR limitata "Chiamata del Mare Profondo", avatar limitato "In Nome della Chiave d'Argento: Miryam". E ricompense come "Argento", "Nucleo puro", "Nucleo di Lumen"!]]
-  },
-  PopupAd_124057_SubTitleText = {
-    Text = "Riepilogo Evento"
-  },
-  PopupAd_124057_TitleText = {
-    Text = "Evento a tempo limitato \"Sacrificio abissale: Replica\""
   },
   PopupAd_124058_SubTitleText = {
     Text = "Caratteristiche di gioco"
@@ -867,7 +856,7 @@ Gli Archivi Premium "Soliloqui di Panlong" sono disponibili per un tempo limitat
     Text = "Riepilogo Evento"
   },
   PopupAd_129804_TitleText = {
-    Text = "Nuovi Eventi Disponibili"
+    Text = "Nuovo Evento"
   },
   PopupAd_129807_DescriptionText = {
     Text = "Durante l'evento, accedi per un totale di 7 giorni per ricevere \"Argento\" ×888 gratis ogni giorno!\nInoltre, potrai ricevere ogni giorno \"Nucleo puro\", \"Nucleo di Lumen\", \"Scorta Speciale di Pozioni\", \"Penna della Rimembranza\", \"Scintilla di Sogno\", \"Sigillo dei mille volti\" e \"Cristallo Mimetico\"!"
@@ -903,7 +892,7 @@ Ruota del destino SR esclusiva "Follia Imprigionata", Avatar esclusivo "In Nome 
   },
   PopupAd_131092_DescriptionText = {
     Text = [[
-: Partecipa per ottenere:
+Partecipa per ottenere:
 Ruota del destino SR esclusiva "Lo Sguardo di Isarawu", Avatar esclusivo "In Nome della Chiave d'Argento: Wanda". E ricompense come "Argento", "Nucleo puro", "Nucleo di Lumen"]]
   },
   PopupAd_131092_SubTitleText = {
@@ -978,12 +967,10 @@ la Ruota del destino SR esclusiva dell'evento "Trono di Pietra Azzurra", l'avata
     Text = "Riepilogo Evento"
   },
   PopupAd_132935_TitleText = {
-    Text = "Nuova skin gratuita per Risveglio disponibile"
+    Text = "\"Ordine dell'Abito\" Nuovo Contenuto Disponibile"
   },
   PopupAd_133274_DescriptionText = {
-    Text = [[
-Partecipando si ottengono "Nucleo puro", "Nucleo etereo", "Frammento eterico", "Cristallo mimetico" e altro.
-Il Paesaggio Onirico "Dominio Culinario" viene sbloccato gratuitamente durante l'evento. Completalo per ottenere la Posse "Risolutezza Vorace".]]
+    Text = "La partecipazione conferisce \"Nucleo puro\", \"Nucleo Etereo\", \"Frammento Eterico\", \"Cristallo Mimetico\" e altro ancora.\nIl Paesaggio Onirico \"Dominio Culinario\" è sbloccato gratuitamente durante l'evento. Azzeralo per ottenere la Posse \"Risolutezza Vorace\"."
   },
   PopupAd_133274_SubTitleText = {
     Text = "Riepilogo Evento"
@@ -1019,7 +1006,7 @@ Avatar esclusivo dell'evento "In Nome della Chiave d'Argento: Tulu"]]
     Text = "Riepilogo Evento"
   },
   PopupAd_81454_TitleText = {
-    Text = "Nuovi Eventi Disponibili"
+    Text = "Nuovo Evento"
   },
   PopupAd_81455_DescriptionText = {
     Text = "Una strega capace di personalizzare potenti illusioni di Mille miraggi e collocarle nello Spazio Ultra."
@@ -1058,7 +1045,7 @@ Avatar esclusivo dell'evento "In Nome della Chiave d'Argento: Daffodil"]]
     Text = "Riepilogo Evento"
   },
   PopupAd_81458_TitleText = {
-    Text = "Nuovi Eventi Disponibili"
+    Text = "Nuovo Evento"
   },
   PopupAd_84350_DescriptionText = {
     Text = "Bentornato a Mythag, caro Custode.\nDurante la tua assenza, abbiamo fatto del nostro meglio per mandare avanti le cose — sebbene alcune missioni di spedizione siano rimaste in sospeso. Non potevano semplicemente essere affidate a nessun altro.\nLe abbiamo archiviate con cura, in attesa del tuo ritorno.\nSapevamo che un giorno saresti tornato."
@@ -1067,7 +1054,7 @@ Avatar esclusivo dell'evento "In Nome della Chiave d'Argento: Daffodil"]]
     Text = "Riepilogo Evento"
   },
   PopupAd_84350_TitleText = {
-    Text = "Nuovi Eventi Disponibili"
+    Text = "Nuovo Evento"
   },
   PopupAd_84351_DescriptionText = {
     Text = "Bentornato a Mythag, caro Custode.\nDurante la tua assenza, abbiamo fatto del nostro meglio per mandare avanti le cose — sebbene alcune missioni di spedizione siano rimaste in sospeso. Non potevano semplicemente essere affidate a nessun altro.\nLe abbiamo archiviate con cura, in attesa del tuo ritorno.\nSapevamo che un giorno saresti tornato."
@@ -1076,7 +1063,7 @@ Avatar esclusivo dell'evento "In Nome della Chiave d'Argento: Daffodil"]]
     Text = "Riepilogo Evento"
   },
   PopupAd_84351_TitleText = {
-    Text = "Nuovi Eventi Disponibili"
+    Text = "Nuovo Evento"
   },
   PopupAd_89992_DescriptionText = {
     Text = "Dal 26 maggio ore 9:00 al 9 giugno ore 9:00, puoi utilizzare il Voucher Skin Base (Fase 1) in \"Negozio: Ordina Abiti Illusione\" per riscattare gli abiti illusione sopra indicati. Il prezzo originale verrà ripristinato al termine dell'evento.\nPartecipando agli eventi legati al 1,5° anniversario puoi ottenere fino a cinque Voucher Skin Base (Fase 1)!"
@@ -1121,7 +1108,7 @@ Avatar esclusivo dell'evento "In Nome della Chiave d'Argento: Daffodil"]]
     Text = "Riepilogo Evento"
   },
   PopupAd_91772_TitleText = {
-    Text = "Nuova skin gratuita per Risveglio disponibile"
+    Text = "\"Ordine dell'Abito\" Nuovo Contenuto Disponibile"
   },
   PopupAd_94535_DescriptionText = {
     Text = "Tutti i Custodi possono ottenere 100 Silver gratuitamente!\n\nAcquista \"Antifona dell'Ossario: Archivi a tempo limitato\" per riscattare tutte le ricompense: fino a 20.000 Silver, 30 Nucleo di Lumen, Copia Timeloop, Orizzonte Prototipo e altro ancora.\nAcquista entro il 14 luglio alle 9:00 (GMT+8) per ottenere l'Avatar Esclusivo: \"Fame della Notte Eterna\" e \"Invito del Senza Nome\" ×10!\nDisponibile fino al: 11 ago alle 9:00 (GMT+8).\n\"Antifona dell'Ossario: Archivi a tempo limitato\" scadrà dopo l'11 agosto, 9:00 (UTF+8)."
@@ -1155,16 +1142,16 @@ Disponibile fino al: 18 ago, 9:00 (GMT+8).]]
     Text = "Antifona dell'Ossario: Archivi a tempo limitato"
   },
   PopupAd_96001_DescriptionText = {
-    Text = "Durante l'evento, accedi per un totale di 7 giorni per ottenere \"Nucleo di Lumen\" *10, e il 7° giorno potrai inoltre ricevere l'Avatar in edizione limitata \"Pallavolo 'Campione'\".\nDurante l'evento, il Paesaggio Onirico \"Arrivederci, Terra di Mai\" può essere sbloccato gratuitamente. Al completamento, riceverai il nuovo Gruppo \"Ricordo di Mezza Estate\"."
+    Text = "Durante l'evento, accedi per un totale di 7 giorni per riscattare \"Nucleo Luminoso\" *10 ed entro il 7° giorno potrai inoltre ottenere l'Avatar Limitato \"'Campione' di pallavolo\".\nDurante l'evento, il Paesaggio Onirico \"Ci Vediamo nell'Isola che Non C'è\" può essere sbloccato gratuitamente. Al completamento, riceverai la nuova Posse \"Ricordo sulla Spiaggia\"."
   },
   PopupAd_96001_SubTitleText = {
     Text = "Riepilogo Evento"
   },
   PopupAd_96001_TitleText = {
-    Text = "Nuovi Eventi Disponibili"
+    Text = "Nuovo Evento"
   },
   PopupAd_96046_DescriptionText = {
-    Text = "L'SSR ottenuto è garantito essere un Risvegliatore limitato o una Ruota del destino limitata dal \"Capitolo dell'Oblio!\"\nSe l'SSR ottenuto dalle ultime due risvegli consecutivi non è un Risvegliatore limitato, il prossimo risveglio garantirà sicuramente un Risvegliatore limitato!"
+    Text = "L'SSR ottenuto è garantito essere un Risvegliatore limitato o una Ruota del destino limitata di \"Eredità Sbiadita\"!\nSe l'SSR ottenuto dagli ultimi due risvegli consecutivi non è un Risvegliatore limitato, l'SSR del risveglio successivo sarà sicuramente un Risvegliatore limitato!"
   },
   PopupAd_96046_SubTitleText = {
     Text = "Panoramica del Risveglio"
@@ -1291,13 +1278,13 @@ Ruota del destino SR Limitata "Sole Incombente", Avatar Limitato "In Nome della 
     Text = "Trino Verdeggiante Risveglio a tempo limitato"
   },
   PopupAd_97969_DescriptionText = {
-    Text = "Partecipa per ottenere: \n\"Nucleo puro\", \"Nucleo di Lumen\", \"Frammento di Pietra Eterica\", \"Cristallo Mimetico\" e altre ricompense!\nDurante l'evento, il Paesaggio Onirico \"Arrivederci, Terra di Mai\" sarà sbloccato gratuitamente. Al completamento, riceverai un nuovo Gruppo \"Un Sogno Fugace\"."
+    Text = "Partecipa per riscattare:\n\"Nucleo puro\", \"Nucleo Luminoso\", \"Frammento Eterico\", \"Cristallo Mimetico\" e altre ricompense!\nDurante l'evento, il Paesaggio Onirico \"Addio, Isola che Non C'è\" sarà sbloccato gratuitamente. Al completamento, riceverai una nuovissima Posse \"Un Sogno Fugace\"."
   },
   PopupAd_97969_SubTitleText = {
     Text = "Riepilogo Evento"
   },
   PopupAd_97969_TitleText = {
-    Text = "Nuovi Eventi Disponibili"
+    Text = "Nuovo Evento"
   },
   PopupAd_97982_DescriptionText = {
     Text = "Completa tutte le missioni d'archivio per ricevere gratuitamente \"Nucleo puro\" ×10 e \"Silver\" ×800.\nDopo aver acquistato gli \"Archivi Premium\", completa tutte le missioni d'archivio per ricevere come ricompensa aggiuntiva il nuovo costume \"Vacanza Onirica\" di \"Ramona: Logora dal Tempo\", \"Nucleo di Lumen\" ×30 e \"Frammento di Gnosi\" ×25.\nL'acquisto di \"Vacanza Onirica\" è a tempo limitato e non sarà disponibile dopo la scadenza. Assicurati di acquistarlo entro il 20 ottobre alle 9:00."

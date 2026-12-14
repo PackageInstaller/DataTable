@@ -269,11 +269,9 @@ end
 
 local function get_cache_player(player_id, opts)
   if opts.use_cache == false then
-    do return player_cache.get_player_info_with_expire, player_id, 30 end
-    return player_cache.get_player_info_with_expire, player_id, 30, opts.scene
+    return player_cache.get_player_info_with_expire(player_id, 30, opts.scene)
   else
-    do return player_cache.get_player_info, player_id end
-    return player_cache.get_player_info, player_id, opts.scene, opts.scene
+    return player_cache.get_player_info(player_id, opts.scene)
   end
 end
 
@@ -431,13 +429,12 @@ function M.get_player_infos_friend_scene(player_ids, opts, cb)
   player_log.call_api(player_log_util.header(), TAG, "get_player_infos_friend_scene", player_log.LOG_LEVEL.LOW, {}, player_ids, opts, cb)
   opts = opts or {}
   opts.scene = player_scene.OFFICIAL_SCENE.FRIEND
-  do return M.get_player_infos, player_ids, opts end
-  return M.get_player_infos, player_ids, opts, function(...)
+  return M.get_player_infos(player_ids, opts, function(...)
     if cb then
       cb(...)
     end
     player_log.call_api_async_callback(player_log_util.header(), TAG, "get_player_infos_friend_scene", player_log.LOG_LEVEL.LOW, {}, cb, ...)
-  end, player_log.LOG_LEVEL.LOW, {}, player_ids, opts, cb
+  end)
 end
 
 function M.get_player_info(player_id, opts, cb)
@@ -480,13 +477,12 @@ function M.get_player_info_chat_scene(player_id, opts, cb)
   player_log.call_api(player_log_util.header(), TAG, "get_player_info_chat_scene", player_log.LOG_LEVEL.LOW, {}, player_id, opts, cb)
   opts = opts or {}
   opts.scene = player_scene.OFFICIAL_SCENE.CHAT
-  do return M.get_player_info, player_id, opts end
-  return M.get_player_info, player_id, opts, function(...)
+  return M.get_player_info(player_id, opts, function(...)
     if cb then
       cb(...)
     end
     player_log.call_api_async_callback(player_log_util.header(), TAG, "get_player_info_chat_scene", player_log.LOG_LEVEL.LOW, {}, cb, ...)
-  end, player_log.LOG_LEVEL.LOW, {}, player_id, opts, cb
+  end)
 end
 
 function M.get_player_info_bbs_scene(player_id, opts, cb)

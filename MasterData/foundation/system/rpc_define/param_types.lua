@@ -51,8 +51,7 @@ function number_mt.check_type(value)
 end
 
 function number_mt.value(v)
-  do return tonumber end
-  return tonumber, v
+  return tonumber(v)
 end
 
 function number_mt.default_value()
@@ -70,8 +69,7 @@ function string_mt.check_type(value)
 end
 
 function string_mt.value(v)
-  do return tostring end
-  return tostring, v
+  return tostring(v)
 end
 
 function string_mt.default_value()

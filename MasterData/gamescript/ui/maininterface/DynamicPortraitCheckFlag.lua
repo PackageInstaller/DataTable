@@ -59,11 +59,11 @@ DynamicPortraitCheckFlag.Pos = System.NewEnum({
     targetImgScale = Vector3(1.2, 1.2, 1.2),
     orthographicSize = 0.7
   },
-  [94451] = {
-    cameraPos = Vector3(1.6, 19.3, -50),
-    targetImgPos = Vector3(-1090, -1350, 0),
-    targetImgScale = Vector3(1.2, 1.2, 1.2),
-    orthographicSize = 0.7
+  [148578] = {
+    cameraPos = Vector3(1.5, 21, -50),
+    targetImgPos = Vector3(-1461, -1316, 0),
+    targetImgScale = Vector3(1.45, 1.45, 1.45),
+    orthographicSize = 1.1
   }
 })
 

@@ -53,8 +53,7 @@ function M.ChineseOnly(str)
 end
 
 function M.Utf8Len(str)
-  do return utf8.len end
-  return utf8.len, str
+  return utf8.len(str)
 end
 
 function M.LimitUtf8String(str, max)

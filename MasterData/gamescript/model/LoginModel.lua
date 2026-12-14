@@ -12,8 +12,7 @@ local function createLoginModelState(_)
       return
     end
     local serverData = state:GetCurrServerData()
-    do return LT.Text end
-    return LT.Text, serverData.name
+    return LT.Text(serverData.name)
   end
   
   state.serverList = {}
@@ -52,29 +51,25 @@ local function createLoginModelViews(data)
   end
   
   function views:GetCurrServerData()
-    do return self.GetServerInfoById, self end
-    return self.GetServerInfoById, self, data.serverId
+    return self:GetServerInfoById(data.serverId)
   end
   
   function views:GetServerName()
     if data.serverName == nil then
       return
     end
-    do return LT.Text end
-    return LT.Text, data.serverName
+    return LT.Text(data.serverName)
   end
   
   function views:GetServerNode()
     if data.serverNode == nil then
       return
     end
-    do return LT.Text end
-    return LT.Text, data.serverNode
+    return LT.Text(data.serverNode)
   end
   
   function views:GetLocalCacheAccount()
-    do return MobileFileDataManager.Instance.GetCommFileValue, MobileFileDataManager.Instance end
-    return MobileFileDataManager.Instance.GetCommFileValue, MobileFileDataManager.Instance, CommonDefine.LocalSaveKeyCommon.Account
+    return MobileFileDataManager.Instance:GetCommFileValue(CommonDefine.LocalSaveKeyCommon.Account)
   end
   
   return views

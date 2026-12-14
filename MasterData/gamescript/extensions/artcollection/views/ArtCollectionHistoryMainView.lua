@@ -56,8 +56,7 @@ end
 
 function ArtCollectionHistoryMainView:_RefreshCollectProgress()
   self:AddViewComponentOnce(self.ui.Image_Mail, CollectionRewardCom, self:_GetRewardType(), function()
-    do return ArtCollectionController.Instance.CollectCnt, ArtCollectionController.Instance, CommonDefine.FeatureId.CollectionStory end
-    return ArtCollectionController.Instance.CollectCnt, ArtCollectionController.Instance, CommonDefine.FeatureId.CollectionStory, CommonDefine.WorldStorySubFeature.History
+    return ArtCollectionController.Instance:CollectCnt(CommonDefine.FeatureId.CollectionStory, CommonDefine.WorldStorySubFeature.History)
   end)
 end
 

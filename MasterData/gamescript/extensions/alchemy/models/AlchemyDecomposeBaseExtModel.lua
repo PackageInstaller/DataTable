@@ -84,13 +84,11 @@ function AlchemyDecomposeBaseExtModel:GetDecompositeDataByUid(uid)
 end
 
 function AlchemyDecomposeBaseExtModel:IsItemLocked(uid)
-  do return ItemDataUtils.GetItemLocked end
-  return ItemDataUtils.GetItemLocked, uid
+  return ItemDataUtils.GetItemLocked(uid)
 end
 
 function AlchemyDecomposeBaseExtModel:IsTrinketUsing(uid)
-  do return AwakerTrinketExtModel.Instance.IsTrinketUsing, AwakerTrinketExtModel.Instance end
-  return AwakerTrinketExtModel.Instance.IsTrinketUsing, AwakerTrinketExtModel.Instance, uid
+  return AwakerTrinketExtModel.Instance:IsTrinketUsing(uid)
 end
 
 function AlchemyDecomposeBaseExtModel:SetIsSelectAll(boolVal)

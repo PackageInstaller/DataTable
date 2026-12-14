@@ -38,8 +38,7 @@ function ActivityPassportTaskListComp:_SetActivityIllustrate()
 end
 
 function ActivityPassportTaskListComp:_GetBgImage()
-  do return ActivityDataUtils.GetBgImage end
-  return ActivityDataUtils.GetBgImage, self.activityTid
+  return ActivityDataUtils.GetBgImage(self.activityTid)
 end
 
 function ActivityPassportTaskListComp:_BindWeapon()
@@ -127,8 +126,7 @@ function ActivityPassportTaskListComp:_JumpToRewardIdx()
 end
 
 function ActivityPassportTaskListComp:GetTaskList(activityTid)
-  do return ActivityDataUtils.GetGamePassportTaskList end
-  return ActivityDataUtils.GetGamePassportTaskList, activityTid
+  return ActivityDataUtils.GetGamePassportTaskList(activityTid)
 end
 
 function ActivityPassportTaskListComp:GetAllPlusRewards()
@@ -153,8 +151,7 @@ function ActivityPassportTaskListComp:GetAllPlusRewards()
     local cfg1 = a.itemCfg
     local cfg2 = b.itemCfg
     if not ItemDataUtils.IsSameQuality(cfg1, cfg2) then
-      do return ItemDataUtils.IsSeniorQuality, cfg1 end
-      return ItemDataUtils.IsSeniorQuality, cfg1, cfg2
+      return ItemDataUtils.IsSeniorQuality(cfg1, cfg2)
     end
     return cfg1.BaseSortID < cfg2.BaseSortID
   end)

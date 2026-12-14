@@ -144,8 +144,7 @@ function M.get_last_login_account_with_init_check()
   if 0 == utils.tablelength(account_histories) then
     account_histories = OFFICIAL_ACCOUNT_HISTORY:get() or {}
   end
-  do return end
-  return M.get_last_login_account, OFFICIAL_ACCOUNT_HISTORY
+  return M.get_last_login_account()
 end
 
 return M

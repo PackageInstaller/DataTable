@@ -286,7 +286,7 @@ local Text_TipsType = readonly({
     Text = "Gizli Diyar’da Keşif yapılmadı"
   },
   TipsType_10062_Desc = {
-    Text = "Rezonans verisi bulunamadı"
+    Text = "Keşfedilmiş Rezonans verisi yok"
   },
   TipsType_10063_Desc = {
     Text = "Rezonans en yüksek seviyeye ulaştı."
@@ -295,7 +295,7 @@ local Text_TipsType = readonly({
     Text = "Rezonans Seviyesi ile ilgili veri bulunamadı."
   },
   TipsType_10065_Desc = {
-    Text = "Sıfırlama denemesi kalmadı"
+    Text = "Sıfırlama hakkı kalmadı"
   },
   TipsType_10066_Desc = {
     Text = "Rezonans etkinleştirme koşulları karşılanmadı."
@@ -322,7 +322,7 @@ local Text_TipsType = readonly({
     Text = "Uyandırıcı Becerisi yok"
   },
   TipsType_10074_Desc = {
-    Text = "Uyandırıcı Becerileri henüz kilitlenmemiş"
+    Text = "Uyandırıcı Becerisi Kilitli"
   },
   TipsType_10075_Desc = {
     Text = "Uyanış için gereken \"Gümüş\" yetersiz."
@@ -409,7 +409,7 @@ local Text_TipsType = readonly({
     Text = "Bina zaten mevcut, tekrar inşa edilemez"
   },
   TipsType_10103_Desc = {
-    Text = "Yükseltme/inşa için yeterli eşya yok"
+    Text = "Yükseltme/İnşaat için gerekli eşyalar yetersiz"
   },
   TipsType_10104_Desc = {
     Text = "Konum zaten bir Uyandıran tarafından işgal edilmiş, girilemez"
@@ -499,10 +499,10 @@ local Text_TipsType = readonly({
     Text = "Düzeltme Tamamlandı"
   },
   TipsType_10133_Desc = {
-    Text = "GM, eşya adı [\"..arg1..\"] ile eşya ekledi; eşleşen hiçbir Eşya bulunamadı."
+    Text = "GM eşya ekleme işleminde [{s1}] eşya adına karşılık gelen eşya bulunamadı."
   },
   TipsType_10134_Desc = {
-    Text = "Etkinlik [\"..arg1..\"] mevcut değil."
+    Text = "[{s1}] olayı mevcut değil."
   },
   TipsType_10135_Desc = {
     Text = "Şu An: {s1} tuşuna bas"
@@ -532,7 +532,7 @@ local Text_TipsType = readonly({
     Text = "Bu üretim tarifi şu anda kilitli."
   },
   TipsType_10144_Desc = {
-    Text = "Yetersiz malzeme"
+    Text = "Yetersiz Malzeme"
   },
   TipsType_10145_Desc = {
     Text = "Üretim Başarılı"
@@ -736,7 +736,7 @@ local Text_TipsType = readonly({
     Text = "Şu anda \"{s1}\"e sahip değilsin"
   },
   TipsType_10212_Desc = {
-    Text = "Maksimum Seviyeye Ulaşıldı"
+    Text = "Seviye Maksimumda"
   },
   TipsType_10213_Desc = {
     Text = "Lütfen önce bir Malzeme seç"
@@ -910,7 +910,7 @@ local Text_TipsType = readonly({
   },
   TipsType_10271_Desc = {Text = "Onayla"},
   TipsType_10272_Desc = {
-    Text = "Sunucu henüz Alınabilir değil. Lütfen daha sonra tekrar dene."
+    Text = "Sunucu henüz kullanılabilir değil. Lütfen daha sonra tekrar dene."
   },
   TipsType_10273_Desc = {
     Text = "Başarılı"
@@ -1304,7 +1304,7 @@ local Text_TipsType = readonly({
     Text = "Bu Altın Kule Kilitli. Lütfen belirtilen soruşturma zindanını Tamamla."
   },
   TipsType_10409_Desc = {
-    Text = "Konuşlandırmak için bir Uyandırma seç"
+    Text = "Lütfen konuşlandırmak için bir Uyandıran seç."
   },
   TipsType_10410_Desc = {
     Text = "Uyandırıcılar görevleri tamamlamakla meşgul. Ödüllerini almak için sonra geri dön."
@@ -1647,7 +1647,7 @@ local Text_TipsType = readonly({
     Text = "Takımınızda aynı Diyar'dan zaten iki Uyandıran var, bu yüzden başka bir Diyar'ın Uyandıranı seçilemez."
   },
   TipsType_10525_Desc = {
-    Text = "Bir Uyandırıcı Seç"
+    Text = "Lütfen bir Uyandırıcı Seçin"
   },
   TipsType_10526_Desc = {
     Text = "Seçilebilecek en fazla Uyandırıcı sayısına ulaşıldı"
@@ -1746,7 +1746,7 @@ local Text_TipsType = readonly({
     Text = "Bu Kalıntıya zaten sahipsiniz, yeniden elde edemezsiniz."
   },
   TipsType_10558_Desc = {
-    Text = "Sistem panosundaki içerik alınarak <Positive:[Paste]> işlemi gerçekleştirilecek\nEmin misiniz?"
+    Text = "Sistem panosundan içerik alınmak ve <Positive:[Yapıştır]> işlemi gerçekleştirilmek üzere.\nEmin misin?"
   },
   TipsType_10558_LeftBtnDesc = {Text = "İptal"},
   TipsType_10558_RightBtnDesc = {Text = "Onayla"},
@@ -1778,7 +1778,7 @@ local Text_TipsType = readonly({
     Text = "Gümüş İletişim hatası, lütfen ağınızı kontrol edip tekrar deneyin({s1})."
   },
   TipsType_10566_Desc = {
-    Text = "Gümüş İletişim hatası, lütfen daha sonra tekrar deneyin({s1})."
+    Text = "Gümüş İletişim hatası, lütfen daha sonra tekrar dene({s1})."
   },
   TipsType_10567_Desc = {
     Text = "Sunucu bilgisi alınamadı! {s1}."
@@ -1799,7 +1799,7 @@ local Text_TipsType = readonly({
     Text = "Gerekli Rezonans Yükseltilmemiş"
   },
   TipsType_10573_Desc = {
-    Text = "Seviye Maksimumda"
+    Text = "Level Maxed"
   },
   TipsType_10574_Desc = {
     Text = "Yükseltildi"
@@ -2018,7 +2018,7 @@ local Text_TipsType = readonly({
     Text = "Mevcut aylık kartın bitmesine {s1} günden fazla kaldı, birikim yapılamaz."
   },
   TipsType_10635_Desc = {
-    Text = "“Gümüş Çekirdek Özü” yetersiz. Özsu Çıkarımı’na gitmek ister misiniz?"
+    Text = "\"Gümüş Çekirdek Özü\" yetersiz. Özsu Çıkarımı’na gitmek ister misiniz?"
   },
   TipsType_10635_LeftBtnDesc = {Text = "İptal"},
   TipsType_10635_RightBtnDesc = {Text = "Onayla"},
@@ -2029,7 +2029,7 @@ local Text_TipsType = readonly({
     Text = "Boşta Alınabilir Kader Çarkı Yok"
   },
   TipsType_10637_Desc = {
-    Text = "Boşta Ahit yok"
+    Text = "Boşta Alınabilir Ahit Yok"
   },
   TipsType_10638_Desc = {
     Text = "Alınabilir Ahit yuvası yok. Lütfen bir Ahit çıkarıp yeniden deneyin."
@@ -2145,7 +2145,7 @@ local Text_TipsType = readonly({
     Text = "Hız 2x’ye alındı."
   },
   TipsType_10722_Desc = {
-    Text = "Kampüs girişi tıkalı, lütfen daha sonra yeniden deneyin."
+    Text = "Kampüs girişinde yoğunluk var, lütfen daha sonra tekrar dene."
   },
   TipsType_10723_Desc = {
     Text = "Başarıyla kaydedildi."
@@ -2320,7 +2320,7 @@ local Text_TipsType = readonly({
     Text = "Bugün için Vekil tamamlandı. Yeniden oynatılamaz."
   },
   TipsType_10821_Desc = {
-    Text = "Şu anda alınabilir erzak yok, lütfen daha sonra tekrar kontrol et."
+    Text = "Şu anda mevcut erzak yok, lütfen daha sonra tekrar kontrol et."
   },
   TipsType_10822_Desc = {
     Text = "Etkinlik sona erdi."
@@ -2412,7 +2412,7 @@ local Text_TipsType = readonly({
     Text = "Kilidi Açıldı"
   },
   TipsType_10908_Desc = {
-    Text = "{s1} Aydınlanma Seviyesi en üst düzeye ulaştı. Sonraki kazançlar <TipsHighlightText:\"Rafine Gnosis Parçası\" × 2>, <TipsHighlightText:\"Gnosis Parçası\" × 6>, <TipsHighlightText:\"Kök Tortusu\" × 250>'e dönüştürülecek. Uyandırmayı onaylıyor musun?"
+    Text = "{s1} Aydınlanma Seviyesi en üst düzeye ulaştı. Sonraki kazançlar <TipsHighlightText:\"Rafine Gnosis Parçası\" × 2>, <TipsHighlightText:\"Kök Tortusu\" × 250>'e dönüştürülecek. Uyandırmayı onaylıyor musun?"
   },
   TipsType_10908_LeftBtnDesc = {Text = "İptal"},
   TipsType_10908_RightBtnDesc = {Text = "Onayla"},
@@ -2882,7 +2882,9 @@ local Text_TipsType = readonly({
   },
   TipsType_20061_LeftBtnDesc = {Text = "İptal"},
   TipsType_20061_RightBtnDesc = {Text = "Onayla"},
-  TipsType_20061_Title = {Text = "Uyanış"},
+  TipsType_20061_Title = {
+    Text = "Yeniden Uyanış"
+  },
   TipsType_20062_Desc = {
     Text = "Okunmuş tüm postalar silinsin mi?\nAlınmamış ekleri olan postalar silinmeyecek."
   },
@@ -3259,7 +3261,7 @@ local Text_TipsType = readonly({
     Text = "Satın Alma Onayı"
   },
   TipsType_20107_Desc = {
-    Text = "<Blue:{s1}> seçmek istediğinden emin misin?"
+    Text = "<Blue:{s1}> seçmek istediğinizden emin misiniz?"
   },
   TipsType_20107_LeftBtnDesc = {Text = "İptal"},
   TipsType_20107_RightBtnDesc = {Text = "Onayla"},
@@ -3614,7 +3616,7 @@ local Text_TipsType = readonly({
     Text = "Gelişim Sıfırlama"
   },
   TipsType_20163_Desc = {
-    Text = "Gelişim Sıfırlama yapılsın mı? \nAydınlanma sıfırlanacak ve {s1} için harcanan maliyetler iade edilecek. Sıfırlamayı onaylıyor musun?"
+    Text = "Gelişim Sıfırlama yapılsın mı? \nAydınlanma sıfırlanacak ve <WeaponEffect_Num:{s1}> için harcanan maliyetler iade edilecek. Sıfırlamayı onaylıyor musun?"
   },
   TipsType_20163_LeftBtnDesc = {Text = "İptal"},
   TipsType_20163_RightBtnDesc = {Text = "Onayla"},
@@ -3717,7 +3719,7 @@ local Text_TipsType = readonly({
   },
   TipsType_20187_LeftBtnDesc = {Text = "Onayla"},
   TipsType_20188_Desc = {
-    Text = "Depolama Neredeyse Dolu. \nVeri kaybını önlemek için en az {s1} gereklidir. Yine de devam edilsin mi?"
+    Text = "Depolama Neredeyse Dolu. \nVeri kaybını önlemek için en az {s1} gerekli. Yine de devam edilsin mi?"
   },
   TipsType_20188_LeftBtnDesc = {Text = "İptal"},
   TipsType_20188_RightBtnDesc = {Text = "Onayla"},
@@ -3747,7 +3749,7 @@ local Text_TipsType = readonly({
     Text = "\"\"İletişimci\"\" artık Alınabilir!"
   },
   TipsType_20195_Desc = {
-    Text = "\"Müfredat\" artık Alınabilir!"
+    Text = "\"Ders Kaydı\" artık kullanılabilir!"
   },
   TipsType_20196_Desc = {
     Text = "\"Işıksız Diyar\" artık Alınabilir!"
@@ -3853,7 +3855,7 @@ local Text_TipsType = readonly({
     Text = "{s1}sa {s2}dk sonra açılacak"
   },
   TipsType_20213_Desc = {
-    Text = "{s1}, Sınır Ötesi Nedensellik’i tetikledi. Geri sarma, bu Etkiyi geçersiz kılacak ve birimi kadronundan kaldıracak. \nGeri Sarma ile devam edilsin mi? (Bu işlem geri alınamaz)"
+    Text = "<WeaponEffect_Num:{s1}>, Sınır Ötesi Nedensellik’i tetikledi. Geri sarma, bu Etkiyi geçersiz kılacak ve birimi kadronundan kaldıracak. \nGeri Sarma ile devam edilsin mi <WeaponEffect_Num:{s1}>? (Bu işlem geri alınamaz)"
   },
   TipsType_20213_LeftBtnDesc = {Text = "İptal"},
   TipsType_20213_RightBtnDesc = {Text = "Onayla"},
@@ -3861,7 +3863,7 @@ local Text_TipsType = readonly({
     Text = "Sıfırlama Seçimini Onayla"
   },
   TipsType_20214_Desc = {
-    Text = "Yükseliş Geri Alınsın mı? \nTüm maliyetleri iade etmek için {s1} sıfırlansın. Sınır Ötesi Nedensellik devre dışı bırakılacak ve birim dizilimden kaldırılacak. Onaylıyor musun?"
+    Text = "Yükseliş Geri Alınsın mı <WeaponEffect_Num:{s1}>? \nTüm maliyetleri iade etmek için <WeaponEffect_Num:{s1}> sıfırlansın. Sınır Ötesi Nedensellik devre dışı bırakılacak ve birim dizilimden kaldırılacak. Onaylıyor musun?"
   },
   TipsType_20214_LeftBtnDesc = {Text = "İptal"},
   TipsType_20214_RightBtnDesc = {Text = "Onayla"},
@@ -3869,7 +3871,7 @@ local Text_TipsType = readonly({
     Text = "Yığın İz Sürme"
   },
   TipsType_20215_Desc = {
-    Text = "Yaratılış Dönüşü? \n{s1} sıfırlansın ve Kara Havuz’a geri gönderilsin. Tüm maliyetler iade edilecek ve birim dizilimden kaldırılacak. Onaylıyor musun?"
+    Text = "Yaratılış Dönüşü <WeaponEffect_Num:{s1}>? \n<WeaponEffect_Num:{s1}> sıfırlansın ve Kara Havuz’a geri gönderilsin. Tüm maliyetler iade edilecek ve birim dizilimden kaldırılacak. Onaylıyor musun?"
   },
   TipsType_20215_LeftBtnDesc = {Text = "İptal"},
   TipsType_20215_RightBtnDesc = {Text = "Onayla"},
@@ -3903,7 +3905,7 @@ local Text_TipsType = readonly({
   },
   TipsType_20221_LeftBtnDesc = {Text = "Onayla"},
   TipsType_20222_Desc = {
-    Text = "Depolama Neredeyse Dolu. \nVeri kaybını önlemek için en az {s1} gereklidir. Yine de devam edilsin mi?"
+    Text = "Depolama Neredeyse Dolu. \nVeri kaybını önlemek için en az {s1} gerekli. Yine de devam edilsin mi?"
   },
   TipsType_20222_LeftBtnDesc = {Text = "İptal"},
   TipsType_20222_RightBtnDesc = {Text = "Onayla"},
@@ -4168,7 +4170,7 @@ local Text_TipsType = readonly({
     Text = "Simge olmadan yan ipucu"
   },
   TipsType_30003_Desc = {
-    Text = "{s1} Kilitli Değil"
+    Text = "Kilidi açmak için: {s1}"
   },
   TipsType_30004_Desc = {
     Text = "{s1} Gelişmiş Mod Kilidi Açıldı"
@@ -4226,9 +4228,7 @@ local Text_TipsType = readonly({
   TipsType_40005_Desc = {
     Text = "Koruyucular, Soruşturmalar, Perde Araları ve meydan okumalar yoluyla Koruyucu EXP’si kazanır. Daha yüksek Koruyucu Seviyeleri daha fazla oynanış seçeneğinin kilidini açar."
   },
-  TipsType_40005_Title = {
-    Text = "Koruyucu TP"
-  },
+  TipsType_40005_Title = {Text = "Seviye"},
   TipsType_40006_Desc = {
     Text = "Komut Kartları Arithmetica harcar. Kullanılmayan puanlar devretmez. Arithmetica her turun başında tamamen yenilenir."
   },
@@ -4261,7 +4261,7 @@ local Text_TipsType = readonly({
     Text = "Soruşturma Devam Ediyor"
   },
   TipsType_AbyssChallengeRevivalTips_Desc = {
-    Text = "Gümüş Anahtar ölümcül bir tehlike hissediyor. Acil Gnosis etkinleştirilsin mi?\n(Diriliş 1 Acil Gnosis tüketir. Her gün sabah 9'da 1 tane alırsınız.)"
+    Text = "Gümüş Anahtar ölümcül bir tehlike hissediyor. Acil Gnosis etkinleştirilsin mi?\n(Diriliş {s1} Acil Gnosis tüketir. Her gün sabah 9'da 1 tane alırsınız.)"
   },
   TipsType_AbyssChallengeRevivalTips_LeftBtnDesc = {Text = "İptal"},
   TipsType_AbyssChallengeRevivalTips_RightBtnDesc = {Text = "Onayla"},
@@ -4295,6 +4295,22 @@ local Text_TipsType = readonly({
   TipsType_AwakerRandomChestConfirm_RightBtnDesc = {Text = "Onayla"},
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "Kullanım Onayı"
+  },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = "Bu müfredatın süresince sınırsız Savaş Geri Sarmalarını kullanmak için Premium Konuların kilidini açın.\nŞimdi kilidini açmak ister misiniz?"
+  },
+  TipsType_BacktrackJumptoPassportTips_LeftBtnDesc = {Text = "İptal"},
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {Text = "Onayla"},
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "Zaman Akışı Tersine Dönüş"
+  },
+  TipsType_BacktrackNoActionTips_Desc = {
+    Text = "Bu turda herhangi bir işlem gerçekleştirmediniz.\nZaman Tersine Çevirme ile devam edilsin mi?"
+  },
+  TipsType_BacktrackNoActionTips_LeftBtnDesc = {Text = "İptal"},
+  TipsType_BacktrackNoActionTips_RightBtnDesc = {Text = "Onayla"},
+  TipsType_BacktrackNoActionTips_Title = {
+    Text = "Zaman Akışı Tersine Dönüş"
   },
   TipsType_BattleCreateFail_Desc = {
     Text = "Savaş Oluşturma Başarısız"
@@ -4396,7 +4412,7 @@ local Text_TipsType = readonly({
     Text = "Favorilerden çıkarıldı"
   },
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "\"Gül Altın Kuponu\" × {s1} harcayarak satın almak istiyor musunuz?"
+    Text = "\"{s1}\" × {s2} satın alınsın mı?"
   },
   TipsType_CoinBulkBuyConfirm_LeftBtnDesc = {Text = "İptal"},
   TipsType_CoinBulkBuyConfirm_RightBtnDesc = {Text = "Onayla"},
@@ -4414,7 +4430,7 @@ local Text_TipsType = readonly({
   },
   TipsType_DiskIsFullOrViolation_RightBtnDesc = {Text = "Onayla"},
   TipsType_DiskSpaceNotEnough_Desc = {
-    Text = "Yetersiz depolama alanı. İndirmeye devam edilsin mi?"
+    Text = "Depolama alanı yetersiz. İndirmeye devam edilsin mi?"
   },
   TipsType_DiskSpaceNotEnough_LeftBtnDesc = {Text = "İptal"},
   TipsType_DiskSpaceNotEnough_RightBtnDesc = {Text = "Onayla"},
@@ -4432,6 +4448,13 @@ local Text_TipsType = readonly({
   TipsType_FilterMaxAwakerCountTips_Desc = {
     Text = "Filtrelemek için en fazla {s1} Uyandırıcı seçin"
   },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = "Gümüş Anahtar ölümcül bir tehlike algıladı, Acil Gnosis etkinleştirilsin mi?\n<Blue:(İlk Diriliş Acil Gnosis tüketmez)>"
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {Text = "Onayla"},
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "Şimdi Canlandır?"
+  },
   TipsType_FollowBackConfirm_Desc = {
     Text = "Bu sayfadaki <color=#5EF2FF>{s1}</color> takipçiyi takip et?\n\n<color=#96947F>Şu anda takip edilen </color>{s2}<color=#A0A0A0>/{s3}\nBu miktardan daha fazla Koruyucu takip edemezsiniz. </color>"
   },
@@ -4447,6 +4470,13 @@ local Text_TipsType = readonly({
   TipsType_FrenziedOmenUpgradeConfirm_RightBtnDesc = {Text = "Onayla"},
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "Geliştirmeyi Onayla"
+  },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = "Yeni bir sürüm tespit edildi, lütfen zamanında güncelleyin:\n{s1}\n(GM üzerinden kapatılabilir)"
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {Text = "Onayla"},
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "Sürüm Bilgisi"
   },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
     Text = "Bu işlem büyük miktarda kaynak tüketecektir; Uyandırıcı'nın yeteneklerini sınıra kadar geliştirmek isteyenler için uygundur. \"Gnostik Potansiyel\" Güçlendirmesini onaylıyor musunuz?"
@@ -4471,6 +4501,9 @@ local Text_TipsType = readonly({
   TipsType_LimitAwakerEnlightenmentOverflowTips_RightBtnDesc = {Text = "Devam et"},
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "Seçimi Onayla"
+  },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "{s1} aşaması \"{s2}\" tamamlandıktan sonra açılır."
   },
   TipsType_MainResetBG_Desc = {
     Text = "Yurt arka planındaki <Blue:Görüntü> ve <Blue:Müzik> Varsayılan hâline geri yüklensin mi?"
@@ -4505,10 +4538,10 @@ local Text_TipsType = readonly({
     Text = "Soruşturma Başarısız"
   },
   TipsType_PVEReplayErrorTips_Desc = {
-    Text = "Savaş tekrar oynatması alınırken hata oluştu, lütfen daha sonra yeniden deneyin."
+    Text = "Savaş tekrarı alınırken hata oluştu, lütfen daha sonra tekrar dene"
   },
   TipsType_PVEReplayMaxRounds_Desc = {
-    Text = "Tekrar Oynatma 25 tur olan maksimum sınıra ulaştı.\nTekrar Oynatma sona erdi."
+    Text = "Tekrar, {s1} turluk maksimum sınıra ulaştı.\nTekrar sona erdi."
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {Text = "Onayla"},
   TipsType_PVEReplayMaxRounds_Title = {Text = "Onaylama"},
@@ -4531,7 +4564,7 @@ local Text_TipsType = readonly({
     Text = "Kopyalandı"
   },
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "Panoda hiçbir <color=#5EF2FF>Soruşturma</color> Dizilimi bulunamadı."
+    Text = "Panoda <color=#5EF2FF>Soruşturma</color> Dizilişi bulunamadı"
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = "Dizilim kodundaki dizilimi uygulansın mı?\nSahip olunmayan öğeler boş bırakılacaktır."
@@ -4567,7 +4600,7 @@ local Text_TipsType = readonly({
     Text = "Teslimiyet Onayı"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "Panoda hiçbir <color=#5EF2FF>Traphase</color> Dizilimi bulunamadı."
+    Text = "Panoda <color=#5EF2FF>Traphase</color> Dizilişi bulunamadı"
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "Bu Koruyucu’yu engellemen gerekiyor mu?"
@@ -4599,7 +4632,7 @@ local Text_TipsType = readonly({
     Text = "\"Temel Aktif İyon\"\n·Kilidini açtıktan sonra, bu sezon boyunca \"Günlük Tatbikatlar\"daki \"Temel Aktif İyon\" birikimli ödüllerinden elde edilen \"Gerçeklik Başlangıç Noktası\", \"Saf Çekirdek\", \"EXP\" ve \"Gümüş\" 3 katına çıkar. \"Premium Konular\" satın alındıktan sonra, bu sezonda daha önce alınan \"Temel Aktif İyon\" birikimli ödüllerinin ek çarpan kısmı geriye dönük olarak verilir."
   },
   TipsType_PassportHoistTips2_Desc = {
-    Text = "Zaman Akışı Tersine Dönüş:\nSavaş sırasında son 25 turdan herhangi birine geri dön. Bu özellik, meydan okumayı yeniden denedikten sonra bile kullanılabilir durumda kalır."
+    Text = "Zaman Tersine Çevirme:\nSavaş sırasında önceki turlardan herhangi birine geri dönün. Günde 5 ücretsiz kullanım hakkınız var.\n<color=#5EF2FF>Sınırsız</color> kullanım hakkı için Premium Konuların kilidini açın.\nBu özellik, meydan okumayı yeniden denedikten sonra da kullanılabilir."
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = "Traphase:\nBu Müfredat Sezonu boyunca, Traphase’te tüm kartların kilidi açıktır (elde edilmemiş olanlar dâhil)."
@@ -4634,6 +4667,30 @@ local Text_TipsType = readonly({
   TipsType_PvpHideCommentConfirm_Title = {Text = "Gizli"},
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "Ağ hatası tespit edildi, eşleştirme kesintiye uğradı."
+  },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "Tüm yorumları geri yüklensin mi?"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc = {Text = "Hayır"},
+  TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc = {Text = "Evet"},
+  TipsType_PvpRecoverHideCommentConfirm_Title = {
+    Text = "Gizlenenleri Geri Yükle"
+  },
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "İzleme yalnızca karşılıklı takipçiler arasında kullanılabilir."
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "Bu maçın izlenmesinden çıkarıldınız."
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {Text = "Onayla"},
+  TipsType_PvpSpectateNotKickTip_Title = {
+    Text = "Soruşturma Devam Ediyor"
+  },
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "Diğer oyuncu şu anda Traphase'de değil. İzleme yapılamıyor."
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "Bu Koruyucu izlemeyi etkinleştirmemiş."
   },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = "Hâlâ savaş devam ediyor, önceki savaşa devam edilsin mi? \n\"Hızlı Koşan Haz Treni\" sezonu güncellendi. Meydan okumaya devam ederek en yeni sezon görevlerini tamamlayabilirsiniz, ancak \"VIP Listesi\"ne giremezsiniz."
@@ -4691,7 +4748,7 @@ local Text_TipsType = readonly({
     Text = "Seçilen sayı aşıldı"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "Sıralama verileri henüz yüklenmedi. Lütfen daha sonra arayüzü tekrar açın."
+    Text = "Bu sıralama verileri henüz yüklenmedi, lütfen arayüzü daha sonra tekrar açın."
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {Text = "Onayla"},
   TipsType_ServerRankDataLoading_Title = {
@@ -4707,6 +4764,16 @@ local Text_TipsType = readonly({
   },
   TipsType_SocialRecordHideTips_Desc = {
     Text = "Savaş kayıtları gizlendi"
+  },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "Bu zorluk seviyesi Koruyucu için artık çocuk oyuncağı. Zor zorluk seviyesinde özel ödüller bulunuyor, meydan okumayı denemek ister misin?"
+  },
+  TipsType_StageOverkillTips_LeftBtnDesc = {
+    Text = "Bir Dahaki Sefere"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {Text = "Onayla"},
+  TipsType_StageOverkillTips_Title = {
+    Text = "Çocuk Oyuncağı"
   },
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "Lütfen Steam \"Ayarlar-Oyun İçi\" ve bu oyunun \"Özellikler-Genel\" bölümünden \"Oyun içinde Steam arayüzünü etkinleştir\" seçeneğini açın, ardından oyunu yeniden başlatarak tekrar deneyin."
@@ -4748,6 +4815,16 @@ local Text_TipsType = readonly({
     Text = "Yine de Devam Et"
   },
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
+    Text = "Soruşturmaya Devam Edilsin mi?"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "En iyi deneyim için önce aşağıdaki aşamaları tamamlayın"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_LeftBtnDesc = {Text = "Çıkış"},
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "Yine de Devam Et"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
     Text = "Soruşturmaya Devam Edilsin mi?"
   },
   TipsType_SummonFailureTips_Desc = {

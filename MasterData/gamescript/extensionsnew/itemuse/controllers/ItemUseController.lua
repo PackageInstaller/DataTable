@@ -67,6 +67,9 @@ function ItemUseController:OnOpenItemUseView(itemId, afterUseCallback)
   if itemId == DT.GetConstant("EnergyPotionItemTid") then
     url = Urls.EnergyItemUsePanel
   end
+  if itemId == CommonDefine.CurrencyType.SeniorMoney then
+    url = Urls.EnergyItemPayView
+  end
   UIManager.Instance:Reopen(url, itemId, afterUseCallback)
 end
 

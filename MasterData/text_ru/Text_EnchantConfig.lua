@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:высшее эхо>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "Снимает со всех врагов [Arg1] очков временной <PowerIconKeywords:силы>."
+    Text = "После разыгрывания все враги теряют [Arg1] ед. временной <ExhaustionIconKeywords:силы>."
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:истощение>"
@@ -153,7 +153,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:слабость>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "Снимает со всех врагов [Arg1] очков временной <PowerIconKeywords:силы>."
+    Text = "После разыгрывания все враги теряют [Arg1] ед. временной <ExhaustionIconKeywords:силы>."
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:высший Уровень изнеможения>"
@@ -249,7 +249,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:логика удовольствия>"
   },
   EnchantConfig_59531_Desc = {
-    Text = "После розыгрыша вытяните 2 карты, их расход арифметики уменьшается на фактический расход арифметики гравировочной карты; срабатывает лишь 1 раз за бой."
+    Text = "Гриф карты увеличивает расход арифметики на 1. После розыгрыша вытяните 3 карты, уменьшите их расход арифметики на величину расхода гравировочной карты, гравировка теряет силу в этом бою."
   },
   EnchantConfig_59531_Name = {
     Text = "<OrangeQuality:Причина Мудрости>"
@@ -267,7 +267,7 @@ local Text_EnchantConfig = readonly({
     Text = "<RedQuality:Высшая логика удовольствия>"
   },
   EnchantConfig_67416_Desc = {
-    Text = "После розыгрыша вытяните 4 карты, их расход арифметики уменьшается на фактический расход арифметики гравировочной карты; срабатывает лишь 1 раз за бой."
+    Text = "Гриф карты, расход арифметики +1. После разыгрывания вытяните 5 карт, уменьшите их расход арифметики на величину расхода гравировочной карты, Эффект гравировки в этом бою отменяется."
   },
   EnchantConfig_67416_Name = {
     Text = "<RedQuality:Высшая причина мудрости>"

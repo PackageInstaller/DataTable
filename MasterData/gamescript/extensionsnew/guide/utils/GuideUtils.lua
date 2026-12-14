@@ -29,22 +29,19 @@ end
 function GuideUtils.GetRectCommon(uiPath)
   local nodeGo = GuidePanelUtils.GetNodeGo(uiPath)
   if nodeGo then
-    do return GuideUtils.GetUIWorldRect end
-    return GuideUtils.GetUIWorldRect, nodeGo.transform
+    return GuideUtils.GetUIWorldRect(nodeGo.transform)
   end
 end
 
 function GuideUtils.GetRect_GuideGearItem()
-  do return GuideManager.Instance.GetGearRect end
-  return GuideManager.Instance.GetGearRect, GuideManager.Instance
+  return GuideManager.Instance:GetGearRect()
 end
 
 function GuideUtils.GetRect_GuideBattleAwakerHead()
   if bg.battlePanel then
     local ultiSkillPanel = bg.battlePanel.ultiSkillPanel
     local child = ultiSkillPanel:GetHead(DT.GetConstant("GuideAwaker"))
-    do return GuideUtils.GetUIWorldRect, child:GetComponent(CSRectTransform) end
-    return GuideUtils.GetUIWorldRect, child:GetComponent(CSRectTransform)
+    return GuideUtils.GetUIWorldRect(child:GetComponent(CSRectTransform))
   end
 end
 

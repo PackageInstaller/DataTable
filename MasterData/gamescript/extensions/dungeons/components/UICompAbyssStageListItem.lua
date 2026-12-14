@@ -1,4 +1,18 @@
 local UICompAbyssStageListItem, Super = NewViewComponent("UICompAbyssStageListItem")
+local LEVEL_STYLE = {
+  [CommonDefine.MadnessLevel.None] = {
+    bg = "UIResources/UIBigImages/UI_Dungeous/UI_Dungeous_Image_Difficulty_Bg6.png",
+    colorType = CommonDefine.ColorType.Normal
+  },
+  [CommonDefine.MadnessLevel.Nightmare] = {
+    bg = "UIResources/UIBigImages/UI_Dungeous/UI_Dungeous_Image_Difficulty_Bg10.png",
+    colorType = CommonDefine.ColorType.Dark
+  },
+  [CommonDefine.MadnessLevel.Madness] = {
+    bg = "UIResources/UIBigImages/UI_Dungeous/UI_Dungeous_Image_Difficulty_Bg11.png",
+    colorType = CommonDefine.ColorType.Light
+  }
+}
 
 function UICompAbyssStageListItem:ctor(uiNode, view, data, onClick, isChooseFunc, isPassedFunc)
   Super.ctor(self, uiNode, view)
@@ -28,12 +42,15 @@ function UICompAbyssStageListItem:_RefreshBaseUI()
   local recommendText = LT.Text("Copy_Recommend_Level") .. self.data.recommendLv
   self:SetText(self.ui.Text_Tip, recommendText)
   self:SetText(self.ui.Text_Title, self.data.name)
-  local isMadness = self.data.dailyChallengeMadnessDifficulty and 1 == self.data.dailyChallengeMadnessDifficulty or false
-  local bgPath = isMadness and "UIResources/UIBigImages/UI_Dungeous/UI_Dungeous_Image_Difficulty_Bg10.png" or "UIResources/UIBigImages/UI_Dungeous/UI_Dungeous_Image_Difficulty_Bg6.png"
-  local bgNode = self.ui.Basebg or self:FindChildRecursively(self.ui.uiNode, "Basebg")
-  if bgNode then
-    self:SetImage(bgNode, bgPath)
-  end
+  self:_RefreshMadnessUI()
+end
+
+function UICompAbyssStageListItem:_RefreshMadnessUI()
+  local level = self.data.dailyChallengeMadnessDifficulty or CommonDefine.MadnessLevel.None
+  local style = LEVEL_STYLE[level] or LEVEL_STYLE[CommonDefine.MadnessLevel.None]
+  self:SetImage(self.ui.Basebg, style.bg)
+  self:SetTextColorCode(self.ui.Text_Title, ColorUtils.GetColorHexCode("Dungeons05", style.colorType))
+  self:SetTextColorCode(self.ui.Text_Tip, ColorUtils.GetColorHexCode("Dungeons06", style.colorType))
 end
 
 function UICompAbyssStageListItem:_RefreshSelectedUI()

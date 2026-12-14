@@ -305,8 +305,7 @@ local function HasFeature(features, feature_bit)
 end
 
 local function AddFeature(features, feature_bit)
-  do return bitutil.bor, features end
-  return bitutil.bor, features, feature_bit
+  return bitutil.bor(features, feature_bit)
 end
 
 local function extract_sdkconfig_features(features_within_sdkconfig, SDKListeners)
@@ -419,8 +418,7 @@ end
 M.exit = gangplank.exit
 
 function M.get_opts()
-  do return EUTIL.deepcopy end
-  return EUTIL.deepcopy, init_opts or {}
+  return EUTIL.deepcopy(init_opts or {})
 end
 
 return M

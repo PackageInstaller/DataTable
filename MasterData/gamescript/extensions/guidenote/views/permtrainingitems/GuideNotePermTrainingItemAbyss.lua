@@ -176,16 +176,13 @@ function CompGuideNotePermTrainingItemAbyss:_GetAbyssTimeText()
   local now = TimeUtils.GetServerTime()
   local left = (endTime or 0) - now
   if left <= 0 then
-    do return LT.Text end
-    return LT.Text, "AbyssChallengeEndTips", nil, nil, nil, nil, nil
+    return LT.Text("AbyssChallengeEndTips")
   end
   local d, h, m = TimeUtils.ConvertTime(left)
   if d > 0 then
-    do return LT.Textf, "AbyssChallengeResetTipsDateHour", d end
-    return LT.Textf, "AbyssChallengeResetTipsDateHour", d, h
+    return LT.Textf("AbyssChallengeResetTipsDateHour", d, h)
   end
-  do return LT.Textf, "AbyssChallengeResetTipsHourMinute", h end
-  return LT.Textf, "AbyssChallengeResetTipsHourMinute", h, m
+  return LT.Textf("AbyssChallengeResetTipsHourMinute", h, m)
 end
 
 function CompGuideNotePermTrainingItemAbyss:GetSortEntry()

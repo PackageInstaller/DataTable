@@ -211,13 +211,10 @@ end
 
 function CompActivityDrawGroup:_ParseNPCOffsetAndScale()
   local raw = ActivityDrawPrizeModel.Instance:GetLotteryCfgByField("NPCOffsetAndScale", self.lotteryTid)
-  if not raw then
-    return nil
-  end
   if type(raw) == "table" then
     return tonumber(raw[1]) or 0, tonumber(raw[2]) or 0, tonumber(raw[3]) or 1
   end
-  return nil
+  return 0, 0, 1
 end
 
 function CompActivityDrawGroup:_ApplyNPCOffsetAndScale(targetGo)
@@ -225,9 +222,6 @@ function CompActivityDrawGroup:_ApplyNPCOffsetAndScale(targetGo)
     return
   end
   local offsetX, offsetY, scale = self:_ParseNPCOffsetAndScale()
-  if not offsetX then
-    return
-  end
   targetGo.transform.anchoredPosition = CS.UnityEngine.Vector2(self._originalNpcPos.x + offsetX, self._originalNpcPos.y + offsetY)
   targetGo.transform.localScale = CS.UnityEngine.Vector3(self._originalNpcScale.x * scale, self._originalNpcScale.y * scale, 1)
 end

@@ -30,8 +30,7 @@ function TalentUnlockPanel:BindCost()
   local need = cfgList[2]
   local ownNum = ItemDataUtils.GetItemNum(itemId)
   binder:BindToImage(self.ui.Image_icon_2, function()
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, itemId
+    return ItemDataUtils.GetItemIcon(itemId)
   end)
   local numText = ItemDataUtils.GetItemNumText(need, ownNum)
   binder:SetText(self.ui.Text_coin, numText)

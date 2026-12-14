@@ -53,8 +53,7 @@ function SummonCfgUtils.GetShowAwakerTidByCorrectedAwardSSR(poolTid)
     end
   end
   if targetItemTid then
-    do return ItemDataUtils.GetAwakerTidByItemTid end
-    return ItemDataUtils.GetAwakerTidByItemTid, targetItemTid, pairs(dropCfg.data_list or {})
+    return ItemDataUtils.GetAwakerTidByItemTid(targetItemTid)
   end
   return nil
 end

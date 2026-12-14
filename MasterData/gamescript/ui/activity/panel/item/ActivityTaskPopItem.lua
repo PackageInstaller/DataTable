@@ -39,11 +39,9 @@ function ActivityTaskPopItem:BindRewardButton(binder)
     end
     return btnType
   end, function()
-    do return LT.Text end
-    return LT.Text, "CommonReceive"
+    return LT.Text("CommonReceive")
   end, function()
-    do return self.GetRedState end
-    return self.GetRedState, self
+    return self:GetRedState()
   end)
 end
 
@@ -61,8 +59,7 @@ function ActivityTaskPopItem:BindAlertButton(binder)
   end, function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "TaskAvgUnlockStr"
+    return LT.Text("TaskAvgUnlockStr")
   end)
   binder:BindToVisible(self.ui.Button_Alert, function()
     if self.taskData.state ~= TaskState.Receive then

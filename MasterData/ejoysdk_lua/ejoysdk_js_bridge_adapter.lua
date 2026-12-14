@@ -10,8 +10,7 @@ local function get_module(module_name)
     if not E.Utils.start_with(module_name, "sdk_test") and not E.Utils.start_with(module_name, "ejoysdk_lua") and not E.Utils.start_with(module_name, "ejoysdk_windows_launcher") and not string.find(module_name, "ejoysdk_quickstart.") and not string.find(module_name, "ejoysdk_demo.") then
       module_name = "ejoysdk_lua." .. tostring(module_name)
     end
-    do return require, tostring(module_name) end
-    return require, tostring(module_name)
+    return require(tostring(module_name))
   else
     return nil
   end
@@ -30,8 +29,7 @@ local function callback_function(func_id, callback_params, use_output2)
 end
 
 local function return_function(func_id, return_params, use_output2)
-  do return callback_function, func_id, return_params end
-  return callback_function, func_id, return_params, use_output2
+  return callback_function(func_id, return_params, use_output2)
 end
 
 local function create_callback_function(_module, _func, func_id, use_output2)

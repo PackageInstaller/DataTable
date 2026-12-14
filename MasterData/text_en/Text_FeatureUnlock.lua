@@ -3,16 +3,16 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_FeatureUnlock = readonly({
   FeatureUnlock_100551_LockTip = {
-    Text = "Unlocks after completing Main Story 3-10: Normal"
+    Text = "Clear Faded Legacy 3-10: Normal"
   },
   FeatureUnlock_100552_LockTip = {
-    Text = "Unlocks after completing Main Story 2-15: Normal"
+    Text = "Clear Faded Legacy 2-15: Normal"
   },
   FeatureUnlock_116229_LockTip = {
     Text = "<Posse:Unlocked after completing \"See You, Neverland\": Normal>"
   },
   FeatureUnlock_116599_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_116600_FeatureName = {
     Text = "Pollux Event"
@@ -27,7 +27,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Main Story: Astral Reign Chapter 4"
   },
   FeatureUnlock_120493_LockTip = {
-    Text = "Clear Astral Reign Chapter 3: Normal to unlock"
+    Text = "Clear Astral Reign Chapter 3: Normal"
   },
   FeatureUnlock_120493_UnlockDesc = {
     Text = [[
@@ -39,34 +39,31 @@ local Text_FeatureUnlock = readonly({
     Text = "Main Story: Astral Reign Chapter 4: Hard"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "Clear Astral Reign Chapter 3: Hard and Chapter 4: Normal to unlock"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"Paradise\": Hard Unlocked>"
+    Text = "Clear Astral Reign Chapter 3: Normal"
   },
   FeatureUnlock_120989_LockTip = {
     Text = "Not yet available"
   },
   FeatureUnlock_120990_LockTip = {
-    Text = "<Posse:Unlocks after completing Astral Reign Chapter 4: Normal>"
+    Text = "<Posse:Clear Astral Reign Chapter 4: Normal>"
   },
   FeatureUnlock_120991_LockTip = {
-    Text = "<Posse:Unlocks after completing Celestial Aria: Normal>"
+    Text = "<Posse:Clear Celestial Aria: Normal>"
   },
   FeatureUnlock_122563_FeatureName = {
     Text = "Mouchette Event"
   },
   FeatureUnlock_122564_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_123278_LockTip = {
-    Text = "Unlocks after completing \"Baptism of Silver and Blood\" Normal"
+    Text = "Clear \"Baptism of Silver and Blood\" Normal"
   },
   FeatureUnlock_123279_LockTip = {
     Text = "Not yet available"
   },
   FeatureUnlock_125344_LockTip = {
-    Text = "<Posse:Unlocks after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_125345_FeatureName = {Text = "Xu Event"},
   FeatureUnlock_126274_FeatureName = {
@@ -76,7 +73,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Astral Reign Ch. 5"
   },
   FeatureUnlock_126363_LockTip = {
-    Text = "Clear Astral Reign Ch. 4: Normal"
+    Text = "Clear Astral Reign Chapter 4: Normal"
   },
   FeatureUnlock_126363_UnlockDesc = {
     Text = [[
@@ -88,37 +85,34 @@ local Text_FeatureUnlock = readonly({
     Text = "Astral Reign Ch. 5: Hard"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "Clear Astral Reign Ch. 4: Hard and Ch. 5: Normal"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"Fated Theater\": Hard Unlocked>"
+    Text = "Clear Astral Reign Chapter 4: Normal"
   },
   FeatureUnlock_128099_FeatureName = {Text = "Arcade"},
   FeatureUnlock_128099_LockTip = {
-    Text = "Unlocks after completing Main Story 1-2 Normal"
+    Text = "Clear Faded Legacy 1-2: Normal"
   },
   FeatureUnlock_129487_FeatureName = {
     Text = "Hectic Skybound Rail"
   },
   FeatureUnlock_129507_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_129645_LockTip = {
-    Text = "Unlocks after completing Main Story 1-2 Normal"
+    Text = "Clear Faded Legacy 1-2: Normal"
   },
   FeatureUnlock_130172_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_130173_FeatureName = {Text = "Saya Event"},
   FeatureUnlock_130899_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_130900_FeatureName = {
     Text = "Vortice Event"
   },
   FeatureUnlock_133714_FeatureName = {Text = "Handbook"},
   FeatureUnlock_133714_LockTip = {
-    Text = "Unlocks after completing Main Story 1-11: Normal"
+    Text = "Clear Faded Legacy 1-11: Normal"
   },
   FeatureUnlock_133714_UnlockDesc = {
     Text = [[
@@ -130,13 +124,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Weekly Trials"
   },
   FeatureUnlock_134019_LockTip = {
-    Text = "Unlocks after completing Main Story 1-11: Normal"
+    Text = "Clear Faded Legacy 1-11: Normal"
   },
   FeatureUnlock_134020_FeatureName = {
     Text = "Daily Drills"
   },
   FeatureUnlock_134020_LockTip = {
-    Text = "Unlocks after completing Main Story 1-11: Normal"
+    Text = "Clear Faded Legacy 1-11: Normal"
   },
   FeatureUnlock_140304_LockTip = {
     Text = "Unlocked after completing \"The Forgotten Seed of Love\" · Normal"
@@ -148,13 +142,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Taboo Quests"
   },
   FeatureUnlock_140473_LockTip = {
-    Text = "Unlocks after completing Main Story 1-11: Normal"
+    Text = "Clear Faded Legacy 1-11: Normal"
   },
   FeatureUnlock_141300_FeatureName = {
     Text = "Pontos Event"
   },
   FeatureUnlock_141301_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_141798_FeatureName = {
     Text = "Caraboo Event"
@@ -169,10 +163,10 @@ local Text_FeatureUnlock = readonly({
     Text = "Lotan: Cetarchon Event"
   },
   FeatureUnlock_145362_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_146356_FeatureName = {
-    Text = "\"Investigation\" Astral Reign Chapter 6"
+    Text = "Main Story: Astral Reign Chapter 6"
   },
   FeatureUnlock_146356_LockTip = {
     Text = "Unlocked after completing \"Investigation\" Astral Reign Chapter 5 · Normal"
@@ -184,28 +178,13 @@ local Text_FeatureUnlock = readonly({
 <FeatureUnlockDesc:Rattling along in an old motor-car, you arrive in Hyperborea, four thousand meters above the world. Here, atop the mist-veiled peak of the icy mountain, a dark ritual awaits the climbers.>]]
   },
   FeatureUnlock_146357_FeatureName = {
-    Text = "\"Investigation\" Astral Reign Chapter 6 · Hard"
+    Text = "Main Story: Astral Reign Chapter 6: Hard"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "Unlocked after completing \"Investigation\" Astral Reign Chapter 5 · Hard and Chapter 6 · Normal"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"When the Mountain Feasts\": Hard Unlocked>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "Unlocks after completing \"Five-Day Tales\"·Normal"
-  },
-  FeatureUnlock_147084_LockTip = {
-    Text = "Not yet available"
-  },
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "Genesis Ogier Event"
+    Text = "Unlocked after completing \"Investigation\" Astral Reign Chapter 5 · Normal"
   },
   FeatureUnlock_147392_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_147393_LockTip = {
     Text = "Not yet available"
@@ -217,7 +196,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Tinct: Vespera Event"
   },
   FeatureUnlock_147801_FeatureName = {
-    Text = "Material Breakdown"
+    Text = "Material Dismantle"
   },
   FeatureUnlock_147801_LockTip = {
     Text = "Clear the Prologue"
@@ -229,24 +208,66 @@ local Text_FeatureUnlock = readonly({
     Text = "Reach Keeper Level 45"
   },
   FeatureUnlock_148488_FeatureName = {
-    Text = "Covenant Bind"
+    Text = "Covenant Binding"
   },
   FeatureUnlock_148488_LockTip = {
-    Text = "Investigation Level 60 Unlocked"
+    Text = "Unlocks at Investigation Level 60"
   },
   FeatureUnlock_148488_UnlockDesc = {
     Text = [[
-<FeatureUnlockTitle:Pact Fusion Unlocked>
+<FeatureUnlockTitle:Covenant Binding Unlocked>
 
 <FeatureUnlockDesc:Mythag has deciphered from ancient texts a fusion formula for inscribing pacts into spirit cores, capable of greatly enhancing the amplification effects of pacts. Give it a try.
-Fuse a pact with an Awakener to gain additional bonuses to primary attributes.>]]
+Bind Covenants with an Awakener to gain additional bonuses to primary attributes.>]]
+  },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "Ogier: Oathbound Event"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "Clear \"The Pentameron\" Normal"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
+  },
+  FeatureUnlock_148883_LockTip = {
+    Text = "Not yet available"
+  },
+  FeatureUnlock_151449_FeatureName = {
+    Text = "Main Story: Astral Reign Chapter 7"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "Clear Astral Reign Chapter 6: Normal"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:Investigation \"When the Stars Are Right · Temp Text\" is now available>\n\n<FeatureUnlockDesc:Temp Text>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "Main Story: Astral Reign Chapter 7: Hard"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "Clear Astral Reign Chapter 6: Normal"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "Vivian Event"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "Taisui Event"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "Tulu: Godking Event"
   },
   FeatureUnlock_16955_FeatureName = {Text = "Synthesis"},
   FeatureUnlock_16955_LockTip = {
-    Text = "Unlocks after completing Main Story 2-15: Normal"
+    Text = "Clear Faded Legacy 2-15: Normal"
   },
   FeatureUnlock_16956_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear Main Story Prologue"
   },
   FeatureUnlock_16957_FeatureName = {
     Text = "Silver Prime Extraction"
@@ -258,7 +279,7 @@ Fuse a pact with an Awakener to gain additional bonuses to primary attributes.>]
     Text = "Investigation Chapter 2"
   },
   FeatureUnlock_16958_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 1: Normal"
+    Text = "Clear Faded Legacy Chapter 1: Normal"
   },
   FeatureUnlock_16958_UnlockDesc = {
     Text = [[
@@ -270,7 +291,7 @@ Fuse a pact with an Awakener to gain additional bonuses to primary attributes.>]
     Text = "Investigation Chapter 3"
   },
   FeatureUnlock_16959_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 2: Normal"
+    Text = "Clear Faded Legacy Chapter 2: Normal"
   },
   FeatureUnlock_16959_UnlockDesc = {
     Text = [[
@@ -282,7 +303,7 @@ Fuse a pact with an Awakener to gain additional bonuses to primary attributes.>]
     Text = "Town of Madness"
   },
   FeatureUnlock_16960_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 3: Normal"
+    Text = "Clear Faded Legacy Chapter 3: Normal"
   },
   FeatureUnlock_16961_FeatureName = {
     Text = "Ultra Journey: Fissure (Rotation)"
@@ -306,7 +327,7 @@ Fuse a pact with an Awakener to gain additional bonuses to primary attributes.>]
     Text = "Chain of Darkness"
   },
   FeatureUnlock_16964_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 3: Normal"
+    Text = "Clear Faded Legacy Chapter 3: Normal"
   },
   FeatureUnlock_16965_FeatureName = {
     Text = "Covenant Dismantle"
@@ -316,7 +337,7 @@ Fuse a pact with an Awakener to gain additional bonuses to primary attributes.>]
   },
   FeatureUnlock_16966_FeatureName = {Text = "Tutorial"},
   FeatureUnlock_16966_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear the Prologue"
   },
   FeatureUnlock_16967_FeatureName = {
     Text = "Main Story Prologue"
@@ -326,13 +347,13 @@ Fuse a pact with an Awakener to gain additional bonuses to primary attributes.>]
     Text = "Distorted Mountains"
   },
   FeatureUnlock_16969_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 4: Normal"
+    Text = "Clear Faded Legacy Chapter 4: Normal"
   },
   FeatureUnlock_16970_FeatureName = {
     Text = "Lightless Realm"
   },
   FeatureUnlock_16970_LockTip = {
-    Text = "Unlocks after completing Main Story 2-4: Normal"
+    Text = "Clear Faded Legacy 2-4: Normal"
   },
   FeatureUnlock_16970_UnlockDesc = {
     Text = [[
@@ -352,7 +373,7 @@ Dispatch teams from different Realms for generous rewards.>]]
     Text = "Phantasmal Dive"
   },
   FeatureUnlock_16972_LockTip = {
-    Text = "Unlocked after completing Main Story 2-12 Normal"
+    Text = "Clear Faded Legacy 2-12: Normal"
   },
   FeatureUnlock_16972_UnlockDesc = {
     Text = [[
@@ -372,7 +393,7 @@ Overcome negative Resonance pressure: new challenges daily.>]]
     Text = "Investigation Chapter 4"
   },
   FeatureUnlock_16977_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 3: Normal"
+    Text = "Clear Faded Legacy Chapter 3: Normal"
   },
   FeatureUnlock_16977_UnlockDesc = {
     Text = [[
@@ -384,13 +405,13 @@ Overcome negative Resonance pressure: new challenges daily.>]]
     Text = "Frenzied Wax Museum"
   },
   FeatureUnlock_16978_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 2: Normal"
+    Text = "Clear Faded Legacy Chapter 2: Normal"
   },
   FeatureUnlock_16979_FeatureName = {
     Text = "Investigation Chapter 5"
   },
   FeatureUnlock_16979_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 4: Normal"
+    Text = "Clear Faded Legacy Chapter 4: Normal"
   },
   FeatureUnlock_16979_UnlockDesc = {
     Text = [[
@@ -415,22 +436,22 @@ Upgrade in Covenant Enhancement to boost Mainstats.>]]
     Text = "Realm Mastery"
   },
   FeatureUnlock_16981_LockTip = {
-    Text = "Unlocks after completing Main Story 1-5: Normal"
+    Text = "Clear Faded Legacy 1-5: Normal"
   },
   FeatureUnlock_16982_FeatureName = {
     Text = "Sculpted Secrets"
   },
   FeatureUnlock_16982_LockTip = {
-    Text = "Unlocks after completing Main Story 3-10: Normal"
+    Text = "Clear Faded Legacy 3-10: Normal"
   },
   FeatureUnlock_16983_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_16984_FeatureName = {
     Text = "Investigation Chapter 6"
   },
   FeatureUnlock_16984_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 5: Normal"
+    Text = "Clear Faded Legacy Chapter 5: Normal"
   },
   FeatureUnlock_16984_UnlockDesc = {
     Text = [[
@@ -439,10 +460,10 @@ Upgrade in Covenant Enhancement to boost Mainstats.>]]
 <FeatureUnlockDesc:The ship of Sona-Nyl carries humanity's hope for freedom...>]]
   },
   FeatureUnlock_16985_FeatureName = {
-    Text = "Taboo Records"
+    Text = "Verboten Covenant"
   },
   FeatureUnlock_16985_LockTip = {
-    Text = "Keeper Level 25"
+    Text = "Reach Keeper Level 25"
   },
   FeatureUnlock_16985_UnlockDesc = {
     Text = [[
@@ -460,7 +481,7 @@ Trace their past to obtain more Covenant sets.>]]
   },
   FeatureUnlock_16988_FeatureName = {Text = "Worm's Den"},
   FeatureUnlock_16988_LockTip = {
-    Text = "Keeper Level 20"
+    Text = "Reach Keeper Level 20"
   },
   FeatureUnlock_16989_FeatureName = {
     Text = "Investigation Chapter 2: Madness"
@@ -477,7 +498,7 @@ Trace their past to obtain more Covenant sets.>]]
   },
   FeatureUnlock_16991_FeatureName = {Text = "Interlude"},
   FeatureUnlock_16991_LockTip = {
-    Text = "Clear Main Story 1-2 Normal"
+    Text = "Clear Faded Legacy 1-2: Normal"
   },
   FeatureUnlock_16991_UnlockDesc = {
     Text = [[
@@ -499,68 +520,65 @@ Venture into the fallen past to undergo trials and obtain more materials.>]]
     Text = "City of Big Smoke"
   },
   FeatureUnlock_16994_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 1: Normal"
+    Text = "Clear Faded Legacy Chapter 1: Normal"
   },
   FeatureUnlock_16996_FeatureName = {
     Text = "Grasp of Piety"
   },
   FeatureUnlock_16996_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 5: Normal"
+    Text = "Clear Faded Legacy Chapter 5: Normal"
   },
   FeatureUnlock_16998_FeatureName = {
     Text = "Ruins of Pohnpei"
   },
   FeatureUnlock_16998_LockTip = {
-    Text = "Keeper Level 20"
+    Text = "Reach Keeper Level 20"
   },
   FeatureUnlock_17000_FeatureName = {
     Text = "Journey Record"
   },
   FeatureUnlock_17000_LockTip = {
-    Text = "Unlocks after completing Main Story 1-5: Normal"
+    Text = "Clear Faded Legacy 1-5: Normal"
   },
   FeatureUnlock_17001_FeatureName = {
     Text = "Corrosion Training"
   },
-  FeatureUnlock_17001_LockTip = {Text = "Stay tuned"},
+  FeatureUnlock_17001_LockTip = {Text = "Stay Tuned"},
   FeatureUnlock_17002_FeatureName = {
     Text = "Rose Scrip Exchange"
   },
   FeatureUnlock_17002_LockTip = {
-    Text = "Unlocks after completing Main Story 1-2: Normal"
+    Text = "Clear Faded Legacy 1-2: Normal"
   },
   FeatureUnlock_17003_FeatureName = {
     Text = "Investigation Chapter 4: Hard"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "Unlock after completing Main Story Chapter 3: Hard and Chapter 4: Normal"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"Where Silence Reigns\": Hard Unlocked>"
+    Text = "Clear Faded Legacy Chapter 3: Normal"
   },
   FeatureUnlock_17004_FeatureName = {
     Text = "Schwarzschild Throat"
   },
   FeatureUnlock_17004_LockTip = {
-    Text = "Keeper Level 20"
+    Text = "Reach Keeper Level 20"
   },
   FeatureUnlock_17005_FeatureName = {Text = "Interlude"},
-  FeatureUnlock_17005_LockTip = {Text = "Stay tuned"},
+  FeatureUnlock_17005_LockTip = {Text = "Stay Tuned"},
   FeatureUnlock_17006_FeatureName = {
     Text = "Bloody Residue"
   },
   FeatureUnlock_17006_LockTip = {
-    Text = "Unlocks after completing Main Story 1-13: Normal"
+    Text = "Clear Faded Legacy 1-13: Normal"
   },
   FeatureUnlock_17007_FeatureName = {
     Text = "Cosmic Residue"
   },
   FeatureUnlock_17007_LockTip = {
-    Text = "Unlocks after completing Main Story 1-13: Normal"
+    Text = "Clear Faded Legacy 1-13: Normal"
   },
   FeatureUnlock_17008_FeatureName = {Text = "Curriculum"},
   FeatureUnlock_17008_LockTip = {
-    Text = "Unlocks after completing Main Story 1-11: Normal"
+    Text = "Clear Faded Legacy 1-11: Normal"
   },
   FeatureUnlock_17008_UnlockDesc = {
     Text = [[
@@ -573,20 +591,20 @@ Complete tasks to increase level and unlock rewards.>]]
     Text = "Marsh of Caro: Fissure"
   },
   FeatureUnlock_17009_LockTip = {
-    Text = "Unlocks after completing Main Story 2-4: Normal"
+    Text = "Clear Faded Legacy 2-4: Normal"
   },
   FeatureUnlock_17010_LockTip = {
     Text = "Unlock after completing \"Phantom of the Rainy Town\": Normal"
   },
   FeatureUnlock_17011_FeatureName = {
-    Text = "Shadow Beyond"
+    Text = "Shadows Beyond"
   },
   FeatureUnlock_17011_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 4: Normal"
+    Text = "Clear Faded Legacy Chapter 4: Normal"
   },
   FeatureUnlock_17012_FeatureName = {Text = "Library"},
   FeatureUnlock_17012_LockTip = {
-    Text = "Unlocks after completing Main Story Prologue"
+    Text = "Clear Main Story Prologue"
   },
   FeatureUnlock_17013_FeatureName = {
     Text = "Sediment Exchange"
@@ -597,7 +615,7 @@ Complete tasks to increase level and unlock rewards.>]]
   FeatureUnlock_17014_FeatureName = {
     Text = "Covenant Reprint"
   },
-  FeatureUnlock_17014_LockTip = {Text = "Stay tuned"},
+  FeatureUnlock_17014_LockTip = {Text = "Stay Tuned"},
   FeatureUnlock_17015_FeatureName = {Text = "Awakening"},
   FeatureUnlock_17015_LockTip = {
     Text = "Clear the Prologue"
@@ -609,15 +627,15 @@ Complete tasks to increase level and unlock rewards.>]]
 <FeatureUnlockDesc:Use "Pure Core" and "Luminous Core" to obtain Awakeners and Wheels of Destiny.
 Also grants "Radix Sediment" for rare materials in the Mythag Shop.>]]
   },
-  FeatureUnlock_17016_FeatureName = {Text = "Alchemy"},
+  FeatureUnlock_17016_FeatureName = {Text = "Foundry"},
   FeatureUnlock_17016_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear the Prologue"
   },
   FeatureUnlock_17017_FeatureName = {
     Text = "Abyssal Residue"
   },
   FeatureUnlock_17017_LockTip = {
-    Text = "Unlocks after completing Main Story 1-13: Normal"
+    Text = "Clear Faded Legacy 1-13: Normal"
   },
   FeatureUnlock_17017_UnlockDesc = {
     Text = [[
@@ -633,35 +651,32 @@ Also grants "Radix Sediment" for rare materials in the Mythag Shop.>]]
     Text = "Psyche Deepdive"
   },
   FeatureUnlock_17020_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear Main Story Prologue"
   },
   FeatureUnlock_17021_LockTip = {
-    Text = "Unlocks after completing \"Blood and Sand\": Normal"
+    Text = "Clear \"Blood and Sand\": Normal"
   },
   FeatureUnlock_17022_FeatureName = {Text = "Alumni"},
   FeatureUnlock_17022_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear Main Story Prologue"
   },
   FeatureUnlock_17023_FeatureName = {
-    Text = "Purchase Silvers"
+    Text = "Purchase Silver"
   },
   FeatureUnlock_17023_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear the Prologue"
   },
   FeatureUnlock_17024_FeatureName = {
     Text = "D-Jewel Exchange"
   },
   FeatureUnlock_17024_LockTip = {
-    Text = "Unlocks after completing Main Story 2-12: Normal"
+    Text = "Clear Faded Legacy 2-12: Normal"
   },
   FeatureUnlock_17025_FeatureName = {
     Text = "Investigation Chapter 2: Hard"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "Unlocks after completing \"Investigation\" 1-8: Hard"
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"Waxen Legacy\": Hard Unlocked>"
+    Text = "Clear Faded Legacy Chapter 1: Normal"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "Reach Keeper Level 35"
@@ -688,20 +703,20 @@ Also grants "Radix Sediment" for rare materials in the Mythag Shop.>]]
     Text = "Clear the Prologue"
   },
   FeatureUnlock_17033_FeatureName = {
-    Text = "Outer Sea of Storms"
+    Text = "The Outer Sea"
   },
   FeatureUnlock_17033_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 6: Normal"
+    Text = "Clear Faded Legacy Chapter 6: Normal"
   },
   FeatureUnlock_17034_FeatureName = {Text = "Mail Box"},
   FeatureUnlock_17034_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear the Prologue"
   },
   FeatureUnlock_17035_FeatureName = {
     Text = "Chaos Cluster"
   },
   FeatureUnlock_17035_LockTip = {
-    Text = "Keeper Level 20"
+    Text = "Reach Keeper Level 20"
   },
   FeatureUnlock_17035_UnlockDesc = {
     Text = [[
@@ -712,7 +727,7 @@ Utilize Realm characteristics to obtain Awakener Skill upgrade materials.>]]
   },
   FeatureUnlock_17036_FeatureName = {Text = "Event"},
   FeatureUnlock_17036_LockTip = {
-    Text = "Unlocks after completing Main Story 1-2: Normal"
+    Text = "Clear Faded Legacy 1-2: Normal"
   },
   FeatureUnlock_17036_UnlockDesc = {
     Text = [[
@@ -724,22 +739,19 @@ Keepers can claim rewards from event activities here. Complete tasks for generou
     Text = "Special Ops"
   },
   FeatureUnlock_17037_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear Main Story Prologue"
   },
   FeatureUnlock_17038_FeatureName = {
     Text = "Investigation Chapter 5: Hard"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "Unlock after completing Main Story Chapter 4: Hard and Chapter 5: Normal"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"Eye of the Storm\": Hard Unlocked>"
+    Text = "Clear Faded Legacy Chapter 4: Normal"
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "Hymn of the Womb"
   },
   FeatureUnlock_17039_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 6: Normal"
+    Text = "Clear Faded Legacy Chapter 6: Normal"
   },
   FeatureUnlock_17040_FeatureName = {Text = "Manual"},
   FeatureUnlock_17040_LockTip = {
@@ -749,7 +761,7 @@ Keepers can claim rewards from event activities here. Complete tasks for generou
     Text = "Dissolution Ruins"
   },
   FeatureUnlock_17041_LockTip = {
-    Text = "Unlocks after completing Main Story 1-2 Normal"
+    Text = "Clear Faded Legacy 1-2: Normal"
   },
   FeatureUnlock_17041_UnlockDesc = {
     Text = [[
@@ -758,7 +770,7 @@ Keepers can claim rewards from event activities here. Complete tasks for generou
 <FeatureUnlockDesc:Search for remnants among the ruins of Dissolution to exchange for Rose Scrip or temper Gnosis Elixirs at the Mythag Administrative Office.>]]
   },
   FeatureUnlock_17042_FeatureName = {Text = "Society"},
-  FeatureUnlock_17042_LockTip = {Text = "Stay tuned"},
+  FeatureUnlock_17042_LockTip = {Text = "Stay Tuned"},
   FeatureUnlock_17043_FeatureName = {
     Text = "Covenant Transcription"
   },
@@ -777,32 +789,29 @@ Mainstats remain unaffected.>]]
     Text = "Investigation Chapter 3: Hard"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "Unlock after completing \"Investigation\" 3-5: Normal and Chapter 2: Hard"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"Beware of Hounds\": Hard Unlocked>"
+    Text = "Clear Faded Legacy Chapter 2: Normal"
   },
   FeatureUnlock_17045_FeatureName = {
-    Text = "Wheel Dismantle"
+    Text = "Wheels Dismantle"
   },
   FeatureUnlock_17045_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear the Prologue"
   },
   FeatureUnlock_17046_FeatureName = {
     Text = "Mission Reports"
   },
   FeatureUnlock_17046_LockTip = {
-    Text = "Unlocks after completing Main Story 1-5: Normal"
+    Text = "Clear Faded Legacy 1-5: Normal"
   },
   FeatureUnlock_17047_FeatureName = {
     Text = "Chaotic Residue"
   },
   FeatureUnlock_17047_LockTip = {
-    Text = "Unlocks after completing Main Story 1-13: Normal"
+    Text = "Clear Faded Legacy 1-13: Normal"
   },
   FeatureUnlock_17048_FeatureName = {Text = "Giftboxes"},
   FeatureUnlock_17048_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear Main Story Prologue"
   },
   FeatureUnlock_17049_FeatureName = {
     Text = "Marsh of Caro: Fissure (Rotation)"
@@ -823,17 +832,17 @@ Mainstats remain unaffected.>]]
     Text = "Complete Caro Swamp: Fissure VIII to unlock"
   },
   FeatureUnlock_17052_LockTip = {
-    Text = "<Posse:Complete Main Story 1-2: Normal to unlock>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_17053_FeatureName = {
     Text = "Traphase Exchange"
   },
   FeatureUnlock_17053_LockTip = {
-    Text = "Unlocks after completing Main Story 3-2: Normal"
+    Text = "Clear Faded Legacy 3-2: Normal"
   },
   FeatureUnlock_17054_FeatureName = {Text = "Traphase"},
   FeatureUnlock_17054_LockTip = {
-    Text = "Unlocks after completing Main Story 3-2: Normal"
+    Text = "Clear Faded Legacy 3-2: Normal"
   },
   FeatureUnlock_17054_UnlockDesc = {
     Text = [[
@@ -847,7 +856,7 @@ Consider resource investment carefully.>]]
     Text = "Material Conversion"
   },
   FeatureUnlock_17055_LockTip = {
-    Text = "Unlocks after completing Main Story 3-10: Normal"
+    Text = "Clear Faded Legacy 3-10: Normal"
   },
   FeatureUnlock_17056_FeatureName = {
     Text = "Investigation: Madness Mode"
@@ -857,16 +866,16 @@ Consider resource investment carefully.>]]
     Text = "<FeatureUnlockTitle:Investigation: Madness Unlocked>"
   },
   FeatureUnlock_17057_LockTip = {
-    Text = "Unlocks after completing Main Story 1-2 Normal"
+    Text = "Clear Faded Legacy 1-2: Normal"
   },
   FeatureUnlock_17058_FeatureName = {
     Text = "Achievements"
   },
   FeatureUnlock_17058_LockTip = {
-    Text = "Unlocks after completing Main Story 1-5: Normal"
+    Text = "Clear Faded Legacy 1-5: Normal"
   },
   FeatureUnlock_17059_LockTip = {
-    Text = "Unlocks after completing Main Story 1-2 Normal"
+    Text = "Clear Faded Legacy 1-2: Normal"
   },
   FeatureUnlock_17060_FeatureName = {
     Text = "Aequor Legacy: Fissure (Rotation)"
@@ -890,7 +899,7 @@ Consider resource investment carefully.>]]
     Text = "Ultra Journey: Fissure"
   },
   FeatureUnlock_17063_LockTip = {
-    Text = "Unlocks after completing Main Story 2-4: Normal"
+    Text = "Clear Faded Legacy 2-4: Normal"
   },
   FeatureUnlock_17064_FeatureName = {
     Text = "Investigation Chapter 1"
@@ -899,7 +908,7 @@ Consider resource investment carefully.>]]
     Text = "Aequor Legacy: Fissure"
   },
   FeatureUnlock_17065_LockTip = {
-    Text = "Unlocks after completing Main Story 2-4: Normal"
+    Text = "Clear Faded Legacy 2-4: Normal"
   },
   FeatureUnlock_17066_FeatureName = {
     Text = "Investigation Chapter 4: Madness"
@@ -912,19 +921,16 @@ Consider resource investment carefully.>]]
     Text = "Chaos Domain: Fissure"
   },
   FeatureUnlock_17067_LockTip = {
-    Text = "Unlocks after completing Main Story 2-4: Normal"
+    Text = "Clear Faded Legacy 2-4: Normal"
   },
   FeatureUnlock_17068_FeatureName = {
     Text = "Investigation Chapter 1: Hard"
-  },
-  FeatureUnlock_17068_LockTip = {
-    Text = "Unlock after completing Main Story 3-5: Normal"
   },
   FeatureUnlock_17069_FeatureName = {
     Text = "Investigation: Hard Mode"
   },
   FeatureUnlock_17069_LockTip = {
-    Text = "Unlock after completing Main Story 3-5: Normal"
+    Text = "Clear Main Story 3-5: Normal"
   },
   FeatureUnlock_17069_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Investigation: Hard Unlocked>"
@@ -933,22 +939,19 @@ Consider resource investment carefully.>]]
     Text = "Investigation Chapter 6: Hard"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "Unlock after completing Main Story Chapter 5: Hard and Chapter 6: Normal"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"Twisted Stars\": Hard Unlocked>"
+    Text = "Clear Faded Legacy Chapter 5: Normal"
   },
   FeatureUnlock_17071_FeatureName = {
     Text = "Ship of the Dark Sea"
   },
   FeatureUnlock_17071_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 5: Normal"
+    Text = "Clear Faded Legacy Chapter 5: Normal"
   },
   FeatureUnlock_17072_FeatureName = {
     Text = "Tears of the Doll"
   },
   FeatureUnlock_17072_LockTip = {
-    Text = "Unlocks after completing Main Story 3-10: Normal"
+    Text = "Clear Faded Legacy 3-10: Normal"
   },
   FeatureUnlock_17073_FeatureName = {
     Text = "Investigation Chapter 1: Madness"
@@ -970,7 +973,7 @@ Strategic combinations enhance abilities.>]]
     Text = "Assignments"
   },
   FeatureUnlock_17075_LockTip = {
-    Text = "Unlocks after completing Main Story 1-8: Normal"
+    Text = "Clear Main Story 1-8: Normal"
   },
   FeatureUnlock_17075_UnlockDesc = {
     Text = [[
@@ -986,13 +989,13 @@ Dispatch Awakeners for Silver and materials.>]]
     Text = "Not yet available"
   },
   FeatureUnlock_20227_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_20455_LockTip = {
     Text = "Unlock after completing \"The Knight's Wish\": Normal"
   },
   FeatureUnlock_20456_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_20457_LockTip = {
     Text = "Not yet available"
@@ -1004,7 +1007,7 @@ Dispatch Awakeners for Silver and materials.>]]
     Text = "Not yet available"
   },
   FeatureUnlock_20460_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_20461_LockTip = {
     Text = "Unlock after completing \"Pale Lord\": Normal"
@@ -1013,28 +1016,28 @@ Dispatch Awakeners for Silver and materials.>]]
     Text = "Not yet available"
   },
   FeatureUnlock_20463_LockTip = {
-    Text = "<Posse:Complete Main Story 1-2: Normal to unlock>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_20785_FeatureName = {
     Text = "Investigation Exchange"
   },
   FeatureUnlock_20785_LockTip = {
-    Text = "Unlock after completing Main Story 1-2: Normal"
+    Text = "Clear Main Story 1-2: Normal"
   },
   FeatureUnlock_20786_FeatureName = {
     Text = "Lightless Exchange"
   },
   FeatureUnlock_20786_LockTip = {
-    Text = "Unlocks after completing Main Story 2-4: Normal"
+    Text = "Clear Main Story 2-4: Normal"
   },
   FeatureUnlock_21402_FeatureName = {
     Text = "Training Tasks"
   },
   FeatureUnlock_21452_FeatureName = {
-    Text = "Transcendental Existence"
+    Text = "Arcane Dominion"
   },
   FeatureUnlock_21452_LockTip = {
-    Text = "Unlocks after completing Main Story 3-10: Normal"
+    Text = "Clear Faded Legacy 3-10: Normal"
   },
   FeatureUnlock_21452_UnlockDesc = {
     Text = [[
@@ -1074,31 +1077,31 @@ Challenge them with Menophin for rare Awakener materials.>]]
     Text = "Not yet available"
   },
   FeatureUnlock_23701_LockTip = {
-    Text = "<Posse:Complete Main Story 1-2: Normal to unlock>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_24502_LockTip = {
-    Text = "Unlocks after completing \"Tribute to the Rose\": Normal"
+    Text = "Clear \"Tribute to the Rose\": Normal"
   },
   FeatureUnlock_24503_LockTip = {
     Text = "Not yet available"
   },
   FeatureUnlock_24504_LockTip = {
-    Text = "<Posse:Complete Main Story 1-2: Normal to unlock>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_25070_LockTip = {
-    Text = "Unlocks after completing \"One Step Away\": Normal"
+    Text = "Clear \"One Step Away\": Normal"
   },
   FeatureUnlock_25071_LockTip = {
     Text = "Not yet available"
   },
   FeatureUnlock_25072_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_25256_FeatureName = {
     Text = "D-Effect Zone"
   },
   FeatureUnlock_25256_LockTip = {
-    Text = "Unlocks after completing Main Story 4-3: Normal"
+    Text = "Clear Main Story 4-3: Normal"
   },
   FeatureUnlock_25256_UnlockDesc = {
     Text = [[
@@ -1111,13 +1114,13 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
     Text = "Magic Plot Shop"
   },
   FeatureUnlock_35576_LockTip = {
-    Text = "Unlocks after completing Main Story 1-10: Normal"
+    Text = "Clear Faded Legacy 1-10: Normal"
   },
   FeatureUnlock_36165_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_36166_LockTip = {
-    Text = "Unlocks after completing \"Eadem Omnia\": Normal"
+    Text = "Clear \"Eadem Omnia\": Normal"
   },
   FeatureUnlock_36167_LockTip = {
     Text = "Not yet available"
@@ -1126,38 +1129,38 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
     Text = "Not yet available"
   },
   FeatureUnlock_36629_LockTip = {
-    Text = "Unlocks after completing \"Feast of Flames\": Normal"
+    Text = "Clear \"Feast of Flames\": Normal"
   },
   FeatureUnlock_36630_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_38850_FeatureName = {
-    Text = "Wanda's Treasures"
+    Text = "Wanda's Treasure Vault"
   },
   FeatureUnlock_38850_LockTip = {
-    Text = "Unlocks after completing Main Story 1-10: Normal"
+    Text = "Clear Faded Legacy 1-10: Normal"
   },
   FeatureUnlock_38851_FeatureName = {
-    Text = "City on the Lake"
+    Text = "City in the Lake"
   },
   FeatureUnlock_43518_LockTip = {
     Text = "Not yet available"
   },
   FeatureUnlock_43519_LockTip = {
-    Text = "Unlocks after completing \"The Fall of A Giant\": Normal"
+    Text = "Clear \"The Fall of A Giant\": Normal"
   },
   FeatureUnlock_43520_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_44550_FeatureName = {Text = "Salvador"},
   FeatureUnlock_44568_LockTip = {
     Text = "Not yet available"
   },
   FeatureUnlock_44569_LockTip = {
-    Text = "Unlocks after completing \"The Color of Blood\": Normal"
+    Text = "Clear \"The Color of Blood\": Normal"
   },
   FeatureUnlock_44570_LockTip = {
-    Text = "<Posse:Complete Main Story 1-2: Normal to unlock>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_44700_LockTip = {
     Text = "Clear \"Kill for Jealousy\" in the \"Special Ops: The Color of Blood\""
@@ -1175,10 +1178,10 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
     Text = "Clear \"Ignite the White Hope\" in the \"Special Ops: The Color of Blood\""
   },
   FeatureUnlock_46186_LockTip = {
-    Text = "<Posse:Complete Main Story 1-2: Normal to unlock>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_46187_LockTip = {
-    Text = "Unlocks after completing \"Serene Fission\": Normal"
+    Text = "Clear \"Serene Fission\": Normal"
   },
   FeatureUnlock_46188_LockTip = {
     Text = "Not yet available"
@@ -1205,7 +1208,7 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
     Text = "Investigation Chapter 7"
   },
   FeatureUnlock_48920_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 6: Normal"
+    Text = "Clear Faded Legacy Chapter 6: Normal"
   },
   FeatureUnlock_48920_UnlockDesc = {
     Text = [[
@@ -1217,10 +1220,7 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
     Text = "Investigation Chapter 7: Hard"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "Unlock after completing Main Story Chapter 6: Hard and Chapter 7: Normal"
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"Desire's Flow\": Hard Unlocked>"
+    Text = "Clear Faded Legacy Chapter 6: Normal"
   },
   FeatureUnlock_48922_FeatureName = {
     Text = "Investigation Chapter 7: Madness"
@@ -1233,19 +1233,19 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
     Text = "Relics of the Sand"
   },
   FeatureUnlock_49170_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 7: Normal"
+    Text = "Clear Faded Legacy Chapter 7: Normal"
   },
   FeatureUnlock_49171_FeatureName = {
     Text = "Wall of Desert Sands"
   },
   FeatureUnlock_49171_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 7: Normal"
+    Text = "Clear Faded Legacy Chapter 7: Normal"
   },
   FeatureUnlock_49205_FeatureName = {
     Text = "Awakener Trial"
   },
   FeatureUnlock_49205_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear Main Story Prologue"
   },
   FeatureUnlock_49296_FeatureName = {
     Text = "Wheel of Destiny"
@@ -1284,7 +1284,7 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
     Text = "No Related Collections Yet"
   },
   FeatureUnlock_49306_FeatureName = {
-    Text = "Tome of Alluvium"
+    Text = "Encyclopedia"
   },
   FeatureUnlock_49306_LockTip = {
     Text = "No Related Collections Yet"
@@ -1314,13 +1314,13 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
     Text = "General Task Types"
   },
   FeatureUnlock_49418_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear Main Story Prologue"
   },
   FeatureUnlock_49567_FeatureName = {
     Text = "Reproduction Frenzy"
   },
   FeatureUnlock_49567_LockTip = {
-    Text = "Unlocks after completing Main Story 7-3: Normal"
+    Text = "Clear Main Story 7-3: Normal"
   },
   FeatureUnlock_49567_UnlockDesc = {
     Text = [[
@@ -1332,7 +1332,7 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
     Text = "Carnal Desires"
   },
   FeatureUnlock_51255_FeatureName = {
-    Text = "Story magic: light copy"
+    Text = "The Magic of Storytelling: Light Rerun"
   },
   FeatureUnlock_51256_LockTip = {
     Text = "Unlocks after clearing \"Andy Johnson's Power\" in \"Special Ops: The Magic of Stories\""
@@ -1363,10 +1363,10 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
   },
   FeatureUnlock_51757_FeatureName = {Text = "Dreamscape"},
   FeatureUnlock_51757_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear Main Story Prologue"
   },
   FeatureUnlock_51759_LockTip = {
-    Text = "<Posse:Complete Main Story 1-2: Normal to unlock>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_54118_FeatureName = {
     Text = "Epistle to the Rose"
@@ -1375,7 +1375,7 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
     Text = "Before Spring Fades"
   },
   FeatureUnlock_55458_LockTip = {
-    Text = "<Posse:Complete Main Story 1-2: Normal to unlock>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_55459_LockTip = {
     Text = "Unlock after completing \"Rose's Abode\": Normal"
@@ -1390,16 +1390,16 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
     Text = "Complete \"Happy Hunting!\": Normal to unlock"
   },
   FeatureUnlock_57709_LockTip = {
-    Text = "<Posse:Complete Main Story 1-2: Normal to unlock>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_57710_LockTip = {
     Text = "Not yet available"
   },
   FeatureUnlock_57712_LockTip = {
-    Text = "Unlocks after completing \"Elworth's Returnee\": Normal"
+    Text = "Clear \"Elworth's Returnee\": Normal"
   },
   FeatureUnlock_57714_LockTip = {
-    Text = "<Posse:Complete Main Story 1-2: Normal to unlock>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_58025_FeatureName = {
     Text = "Murphy Event"
@@ -1435,7 +1435,7 @@ Dispatch teams to lift the Black Tide alert for Gnosis Primer, Silver, and Black
     Text = "Investigation Chapter 8"
   },
   FeatureUnlock_58907_LockTip = {
-    Text = "Unlocks after completing Main Story Chapter 7: Normal"
+    Text = "Clear Faded Legacy Chapter 7: Normal"
   },
   FeatureUnlock_58907_UnlockDesc = {
     Text = [[
@@ -1448,7 +1448,7 @@ The conductor's baton rises. Are you ready to hear the universe's deepest occult
     Text = "Investigation Finale"
   },
   FeatureUnlock_58908_LockTip = {
-    Text = "Unlock after completing Main Story Chapter 8: Normal"
+    Text = "Clear Faded Legacy Chapter 8: Normal"
   },
   FeatureUnlock_58908_UnlockDesc = {
     Text = [[
@@ -1463,19 +1463,13 @@ Upon awakening, nothing remained.>]]
     Text = "Investigation Finale: Hard"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "Unlock after completing Main Story Chapter 8: Hard and Chapter 9: Normal"
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"A Long Dream's End\": Hard Unlocked>"
+    Text = "Clear Faded Legacy Chapter 8: Normal"
   },
   FeatureUnlock_58911_FeatureName = {
     Text = "Investigation Chapter 8: Hard"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "Unlock after completing Main Story Chapter 7: Hard and Chapter 8: Normal"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"Last Symphony\": Hard Unlocked>"
+    Text = "Clear Faded Legacy Chapter 7: Normal"
   },
   FeatureUnlock_58912_FeatureName = {
     Text = "Investigation Chapter 8: Madness"
@@ -1488,13 +1482,13 @@ Upon awakening, nothing remained.>]]
     Text = "Prime Fissure"
   },
   FeatureUnlock_58913_LockTip = {
-    Text = "Unlock after completing Main Story Chapter 8: Normal"
+    Text = "Clear Faded Legacy Chapter 8: Normal"
   },
   FeatureUnlock_58914_FeatureName = {
-    Text = "Tide of the Black Pool"
+    Text = "Tides of the Black Pool"
   },
   FeatureUnlock_58914_LockTip = {
-    Text = "Unlock after completing Main Story Chapter 8: Normal"
+    Text = "Clear Faded Legacy Chapter 8: Normal"
   },
   FeatureUnlock_58915_FeatureName = {
     Text = "Investigation Finale: Madness"
@@ -1507,7 +1501,7 @@ Upon awakening, nothing remained.>]]
     Text = "Silver Communication"
   },
   FeatureUnlock_60580_LockTip = {
-    Text = "Unlocks after completing Main Story 2-1: Normal"
+    Text = "Clear Main Story 2-1: Normal"
   },
   FeatureUnlock_60580_UnlockDesc = {
     Text = [[
@@ -1517,9 +1511,6 @@ Upon awakening, nothing remained.>]]
   },
   FeatureUnlock_68887_FeatureName = {
     Text = "Clementine Event"
-  },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "Genesis Tulu Event"
   },
   FeatureUnlock_68889_FeatureName = {Text = "Tulu Event"},
   FeatureUnlock_68890_FeatureName = {
@@ -1542,13 +1533,13 @@ Upon awakening, nothing remained.>]]
     Text = "No Related Collections Yet"
   },
   FeatureUnlock_71851_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_72031_FeatureName = {
     Text = "Astral Reign Chapter 1"
   },
   FeatureUnlock_72031_LockTip = {
-    Text = "Unlock after completing Main Story Chapter 9: Normal"
+    Text = "Clear Faded Legacy Chapter 9: Normal"
   },
   FeatureUnlock_72031_UnlockDesc = {
     Text = [[
@@ -1566,10 +1557,7 @@ Upon awakening, nothing remained.>]]
     Text = "Astral Reign Chapter 1: Hard"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "Unlocks after completing Astral Reign Chapter 1: Normal"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"Return to the Big Smoke\": Hard Unlocked>"
+    Text = "Clear Faded Legacy Chapter 9: Normal"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "Murphy Rerun Event"
@@ -1581,13 +1569,13 @@ Upon awakening, nothing remained.>]]
     Text = "Not yet available"
   },
   FeatureUnlock_74241_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_74337_FeatureName = {
     Text = "My Turn Event"
   },
   FeatureUnlock_74341_LockTip = {
-    Text = "<Posse:Complete Main Story 1-2: Normal to unlock>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_74348_FeatureName = {
     Text = "Salvador Rerun Event"
@@ -1608,7 +1596,7 @@ Upon awakening, nothing remained.>]]
     Text = "Multiverse Link"
   },
   FeatureUnlock_78734_LockTip = {
-    Text = "Complete the Prologue to Unlock"
+    Text = "Clear Main Story Prologue"
   },
   FeatureUnlock_78793_FeatureName = {
     Text = "Genesis Helot Event"
@@ -1620,22 +1608,19 @@ Upon awakening, nothing remained.>]]
     Text = "Clear the Prologue"
   },
   FeatureUnlock_80156_LockTip = {
-    Text = "Clear Main Story Chapter 1-9"
+    Text = "Clear Main Story 1-9: Normal"
   },
   FeatureUnlock_80317_FeatureName = {
     Text = "Astral Reign Chapter 2: Hard"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "Unlocks after completing Astral Reign Chapter 1: Hard and Chapter 2: Normal"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"Metamorphosis\": Hard Unlocked>"
+    Text = "Clear Astral Reign Chapter 1: Normal"
   },
   FeatureUnlock_80318_FeatureName = {
     Text = "Astral Reign Chapter 2"
   },
   FeatureUnlock_80318_LockTip = {
-    Text = "Unlocks after completing Astral Reign Chapter 1: Normal"
+    Text = "Clear Astral Reign Chapter 1: Normal"
   },
   FeatureUnlock_80318_UnlockDesc = {
     Text = [[
@@ -1644,16 +1629,16 @@ Upon awakening, nothing remained.>]]
 <FeatureUnlockDesc:Following the familiar blond figure, you arrive at an unknown sanatorium of broken secrets and souls...>]]
   },
   FeatureUnlock_83813_LockTip = {
-    Text = "Unlocks after completing Main Story 1-2 Normal"
+    Text = "Clear Faded Legacy 1-2: Normal"
   },
   FeatureUnlock_84307_FeatureName = {
     Text = "Corposant Event"
   },
   FeatureUnlock_84356_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_88941_LockTip = {
-    Text = "<Posse:Complete Main Story 1-2: Normal to unlock>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_88942_FeatureName = {
     Text = "Castor Event"
@@ -1662,10 +1647,10 @@ Upon awakening, nothing remained.>]]
     Text = "Garment Ordering"
   },
   FeatureUnlock_89531_LockTip = {
-    Text = "Unlocks after completing Main Story Prologue"
+    Text = "Clear Main Story Prologue"
   },
   FeatureUnlock_90492_LockTip = {
-    Text = "Unlocks after completing Main Story 1-2 Normal"
+    Text = "Clear Faded Legacy 1-2: Normal"
   },
   FeatureUnlock_91201_FeatureName = {
     Text = "Friend Invitation Code"
@@ -1674,10 +1659,10 @@ Upon awakening, nothing remained.>]]
     Text = "Clear the Prologue"
   },
   FeatureUnlock_91202_FeatureName = {
-    Text = "Main Story Astral Reign: Chapter 3"
+    Text = "Main Story: Astral Reign Chapter 3"
   },
   FeatureUnlock_91202_LockTip = {
-    Text = "Unlocks after completing Astral Reign Chapter 2: Normal"
+    Text = "Clear Astral Reign Chapter 2: Normal"
   },
   FeatureUnlock_91202_UnlockDesc = {
     Text = [[
@@ -1687,16 +1672,13 @@ Upon awakening, nothing remained.>]]
 The King of Ghouls awaits your presence at his banquet...>]]
   },
   FeatureUnlock_91203_FeatureName = {
-    Text = "Main Story Astral Reign: Chapter 3: Hard"
+    Text = "Main Story: Astral Reign Chapter 3: Hard"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "Unlocks after completing Astral Reign Chapter 2: Hard and Chapter 3: Normal"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Investigation \"Ossuary Gala\": Hard Unlocked>"
+    Text = "Clear Astral Reign Chapter 2: Normal"
   },
   FeatureUnlock_91238_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_91239_FeatureName = {
     Text = "Roman Event"
@@ -1705,16 +1687,16 @@ The King of Ghouls awaits your presence at his banquet...>]]
     Text = "Summer Special Event Part 1"
   },
   FeatureUnlock_94857_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_95783_FeatureName = {
     Text = "Doresain Event"
   },
   FeatureUnlock_97143_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_97144_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_97145_FeatureName = {
     Text = "Kathigu-Ra Event"
@@ -1726,7 +1708,7 @@ The King of Ghouls awaits your presence at his banquet...>]]
     Text = "Murphy: Fauxborn Event"
   },
   FeatureUnlock_97894_LockTip = {
-    Text = "<Posse:Unlock after completing Main Story 1-2: Normal>"
+    Text = "<Posse:Clear Faded Legacy 1-2: Normal to unlock>"
   },
   FeatureUnlock_97895_FeatureName = {
     Text = "Summer Special Event: Part 2"

@@ -228,8 +228,7 @@ function Util.__CalcBattleActionRootOwner(battleEngine, cmdServer)
     return "未知"
   end
   if caster.GetBattleLogName then
-    do return caster.GetBattleLogName end
-    return caster.GetBattleLogName, caster
+    return caster:GetBattleLogName()
   end
   return "未知"
 end
@@ -300,8 +299,7 @@ function Util.__CalcBattleActionTarget(battleEngine, targetRoleUid)
     return "未知"
   end
   if target.GetBattleLogName then
-    do return target.GetBattleLogName end
-    return target.GetBattleLogName, target
+    return target:GetBattleLogName()
   end
   return "未知"
 end
@@ -323,8 +321,7 @@ end
 
 function Util.__GetBehaviorConceptSub(battleEngine, cmdServer)
   if cmdServer.stateId or cmdServer.stateUid then
-    do return Util.__GetStateConceptSub, battleEngine end
-    return Util.__GetStateConceptSub, battleEngine, cmdServer, nil, nil, nil, nil, nil, nil
+    return Util.__GetStateConceptSub(battleEngine, cmdServer)
   end
   local skillConfigId = cmdServer.skillConfigId
   if not skillConfigId then

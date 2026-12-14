@@ -3,10 +3,10 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Item = readonly({
   Item_10002_Desc = {
-    Text = "Đúng vậy, mọi thứ đều có thể được tinh luyện. Bản năng của bạn, trí tuệ của bạn, thậm chí cả tâm hồn của bạn... Cuối cùng bạn sẽ nhận ra rằng, bạn và họ thực sự không có gì khác biệt. \nNguyên liệu để nâng cấp thể thức tỉnh trong Hải Vực."
+    Text = "Vâng, mọi thứ đều có thể được tinh luyện. \n Bản năng của bạn, lý trí của bạn, thậm chí là linh hồn của bạn… \n Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \n Vật liệu dùng để Đánh Thức Thể Thức Tỉnh trong cõi Hải Vực."
   },
   Item_10002_Name = {
-    Text = "Bản năng đã được rèn luyện"
+    Text = "Bản Năng Tinh Luyện"
   },
   Item_10003_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Tỉ Lệ Chí Mạng, Sát Thương Chí Mạng, Thông Thạo Giới Vực, Hiệu Quả Hắc Kim."
@@ -135,10 +135,10 @@ local Text_Item = readonly({
     Text = "Mắt thấy là thật."
   },
   Item_10020_Desc = {
-    Text = "Hàng trăm triệu năm trước, chúng thống trị các đại dương ấm áp. \n Hóa thạch của crinoid cao gầy. Dùng để nâng cấp kỹ năng của thân thể được thức tỉnh trong vùng biển sâu."
+    Text = "Hàng triệu năm về trước, chúng mọc đầy rẫy khắp nơi ở vùng nước ấm. \n Hóa thạch của hoa huệ biển cao. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hải Vực."
   },
   Item_10020_Name = {
-    Text = "High Stemmed Crinoid"
+    Text = "Huệ Biển Cao"
   },
   Item_10021_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Hồi Ánh Bạc, Hồi Aliemus, Khuếch Đại Sát Thương, Kháng Tử."
@@ -332,10 +332,10 @@ local Text_Item = readonly({
     Text = "Khi nhận được Muphí lần nữa, sẽ được chuyển hóa thành để kích hoạt khởi linh của Muphí."
   },
   Item_10048_Desc = {
-    Text = "Hàng trăm triệu năm trước, chúng thống trị các đại dương ấm áp. \n Hóa thạch của crinoid cao gầy. Dùng để nâng cấp kỹ năng của thân thể được thức tỉnh trong vùng biển sâu."
+    Text = "Hàng triệu năm về trước, chúng mọc đầy rẫy khắp nơi ở vùng nước ấm. \n Hóa thạch của hoa huệ biển cao. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hải Vực."
   },
   Item_10048_Name = {
-    Text = "High Stemmed Crinoid"
+    Text = "Huệ Biển Cao"
   },
   Item_10051_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Tỉ Lệ Chí Mạng, Sát Thương Chí Mạng, Thông Thạo Giới Vực, Hiệu Quả Hắc Kim."
@@ -356,10 +356,10 @@ local Text_Item = readonly({
     Text = "Khoảnh khắc hai bàn tay nắm chặt, bạn nhìn thấy sự bối rối và hoang mang trong mắt đối phương. \n Những phần âm thanh không hoàn chỉnh giao thoa tại đây, bởi vì các bạn đã sớm đánh mất quá khứ. \n Bản nhạc im lặng sắp được viết lên, bởi vì các bạn quyết tâm lao vào tương lai."
   },
   Item_10053_Desc = {
-    Text = "Huy chương bạc đơn giản, trên đó khắc logo của Misaque. \nDùng để trao thưởng cho những Người Giữ Gìn có thành tích xuất sắc trong đối đầu pha, có thể dùng tại cửa hàng trao đổi để đổi lấy vật tư."
+    Text = "Một chiếc huy hiệu bạc khắc dấu ấn của Mythag.\nPhần thưởng cho Người Giữ Khóa làm tốt trong Đối Kháng. Có thể đổi phần thưởng tại cửa hàng."
   },
   Item_10053_Name = {
-    Text = "Huy hiệu diễn tập"
+    Text = "Huy Hiệu Đối Kháng"
   },
   Item_10055_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Khuếch Đại Sát Thương, Kháng Tử, Thông Thạo Giới Vực, Hiệu Quả Hắc Kim."
@@ -419,10 +419,10 @@ local Text_Item = readonly({
     Text = "Sức sống bị rút cạn"
   },
   Item_10062_Desc = {
-    Text = "Bây giờ không ai dám dùng nó để bói toán nữa rồi. \n Tinh thể màu tím bị bao phủ bởi dung dịch ăn mòn, được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong siêu việt giới vực."
+    Text = "Nó không còn giá trị sử dụng để chiêm tinh nữa rồi. \n Tinh thể màu tím bị bao phủ bởi Slime Phân Rã, được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_10062_Name = {
-    Text = "Minerak bị hỏng"
+    Text = "Mảnh Vỡ Khoáng Thạch"
   },
   Item_10063_Desc = {
     Text = "Đó là linh trí thất lạc của ý chí cổ xưa. Misaque thông qua nghi thức huyền bí để khơi dậy linh trí của thể thức tỉnh, thể thức tỉnh được khơi dậy sẽ tăng cường khả năng tinh thần một cách vĩnh viễn.\nKhi nhận lại Elva, sẽ chuyển đổi để kích hoạt khởi linh của Elva."
@@ -491,10 +491,10 @@ local Text_Item = readonly({
     Text = "Tôi tặng cậu kén nhộng của tôi, là thân xác thuần khiết nhất."
   },
   Item_10072_Desc = {
-    Text = "\"Đừng lo lắng, chúng tôi sẽ luôn là hậu thuẫn vững chắc nhất của bạn.\"\nThiết bị đặc biệt quý giá của Đại học Misaque. Chứa đựng sức mạnh tinh thần cực kỳ mạnh mẽ, có thể kích thích tiềm năng của thân thể được đánh thức trong nháy mắt và khôi phục trạng thái của nó. \nMỗi ngày lúc 9 giờ, nếu số lần hiện tại nhỏ hơn 5, thì có thể tự động nhận được 1 lần."
+    Text = "\"Đừng lo, chúng tôi sẽ luôn là chỗ dựa vững chắc nhất của bạn.\" \nĐại học Mythag luôn có sẵn những thiết bị chuyên dụng quý giá. Với lượng linh trí có sẵn ở bên trong, nó có thể ngay lập tức hồi phục năng lực đồng thời cường hóa sức mạnh các Thể Thức Tỉnh ngay lập tức. \nMỗi ngày vào lúc 9 giờ, nếu số lần còn lại hiện tại nhỏ hơn 5, sẽ tự động nhận được 1 lần."
   },
   Item_10072_Name = {
-    Text = "Thân thể Linh tri thức khẩn cấp"
+    Text = "Thẻ Khẩn Cấp"
   },
   Item_10073_Desc = {
     Text = "Vòng mệnh với thuộc tính cấp độ sạc chìa khóa bạc."
@@ -551,7 +551,7 @@ local Text_Item = readonly({
     Text = "Đến người bạn thân yêu"
   },
   Item_10079_StoryDesc = {
-    Text = "\"Không biết từ bao giờ, bạn đã rời đi lâu như vậy. \n\nTôi vẫn thường xuyên trong giấc mơ quay lại ngày đó, cơn đau từ vết thương súng ở cánh tay trái, sự hoang mang do mất máu, cuộc truy đuổi của đàn chuột nổi loạn... \nTrong hỗn loạn đó, bạn xuất hiện trong bộ đồng phục của trường Misaque, dẫn tôi thoát khỏi tòa lâu đài cổ xưa đầy điềm gở. \n\nỞ cuối giấc mơ đó, bạn đứng trước giường bệnh nhắc nhở tôi, đối với một điều tra viên, cái chết luôn theo sát như bóng với hình. \nTôi đã không thể phân biệt được đó là thực tế hay ảo tưởng của mình. \nMỗi khi như vậy, tôi sẽ chạm vào cánh tay trái của mình, nếu có thể chạm vào bề mặt kim loại lạnh lẽo và tinh xảo, thì đó là thực tế. \n\nNhưng trong phần lớn các giấc mơ, tôi chỉ nắm lấy một khoảng không trống rỗng.\""
+    Text = "\"Thấm thoát mà cậu đã rời đi lâu đến thế rồi.\n\nTôi vẫn thường quay về ngày hôm đó trong giấc mơ, cơn đau từ vết đạn ở cánh tay trái, cảm giác mê man hỗn loạn do mất máu, sự truy đuổi của bầy chuột bạo loạn…\nTrong mớ hỗn độn ấy, cậu trong bộ đồng phục Misaque đã xuất hiện, đưa tôi trốn thoát khỏi tòa lâu đài cổ vốn đã ngập tràn điềm gở đó.\n\nỞ cuối giấc mơ ấy, cậu đứng trước giường bệnh nhắc nhở tôi rằng, đối với điều tra viên, cái chết luôn như hình với bóng.\nTôi đã không còn phân biệt được đó là hiện thực hay chỉ là ảo tưởng của mình nữa rồi.\nMỗi lần như vậy, tôi lại chạm vào cánh tay trái của mình, nếu có thể chạm vào bề mặt kim loại lạnh lẽo tinh xảo, thì đó chính là hiện thực.\n\nThế nhưng trong phần lớn những giấc mơ, tôi chỉ nắm lấy một khoảng hư không.\""
   },
   Item_10080_Desc = {
     Text = "Vòng mệnh với thuộc tính kháng cự tử vong."
@@ -563,10 +563,10 @@ local Text_Item = readonly({
     Text = "Crowley đã liên tục giành được danh hiệu \"Giáo viên được yêu thích nhất\" trong suốt thời gian giảng dạy của mình. \n\n Giọng nói có phần vụng về mang âm điệu miền Tây Constancia cùng nụ cười chân thành đã giúp ông giành được sự mến mộ của hàng loạt sinh viên, trong đó có Herbert. \n\n Năm A. F. 2@1, Crowley đã quyết định thu nhận Herbert, một học sinh không nổi bật, bất chấp sự phản đối của mọi người. \n Herbert đã cùng ông vượt qua những ngọn núi cao, băng qua những dòng suối, và đi xuyên qua sa mạc, để lại dấu chân ở mỗi rã nứt. \n Ông vẫn còn nhớ rõ cảm giác kinh ngạc khi lần đầu tiên nhìn thấy một rã nứt. \n\n Crowley đứng trước làn sương đen dày đặc bốc lên, hình ảnh của ông trở nên thật nhỏ bé. \n \"Shhh — bạn có nghe thấy gì không?\"\n Herbert nhắm mắt lại, chỉ nghe thấy tiếng đại dương tĩnh lặng không ngừng cuộn trào, thế giới dường như rời xa anh. \n Crowley vô cùng phấn khích, ông nói: \n \"Đây là thơ. Bài thơ huyền bí và sâu sắc nhất của vũ trụ.\"\n\n Nhiều năm sau, ký ức về Crowley trong tâm trí Herbert đã phai nhạt. \n Ví dụ như cách họ hợp tác, tranh cãi, và cách ông \"vô tình\" giết chết anh. \n Nhưng anh sẽ mãi nhớ nụ cười dưới làn sương đen ấy. \n Vào khoảnh khắc đó, anh thấy được thơ."
   },
   Item_10081_Desc = {
-    Text = "Bò lết, vặn vẹo, chúng ta bò lê trong bóng tối……rít……rít……\nkén sâu bị ký sinh. Được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực thịt máu."
+    Text = "Bò lết, lăn lê, vặn vẹo, chúng ta trở mình trong bóng tối… rít… rít…\nMột chiếc kén đã bị kí sinh. Được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_10081_Name = {
-    Text = "Pupa Côn Trùng Bản Địa"
+    Text = "Kén Nhộng Tươi"
   },
   Item_10082_Desc = {
     Text = "Có thể sử dụng để xếp chồng tại bất kỳ vị trí nào vòng mệnh màu tím. (dùng cho phát triển)"
@@ -581,10 +581,10 @@ local Text_Item = readonly({
     Text = "Đồng PVP (đã hủy)"
   },
   Item_10084_Desc = {
-    Text = "Đúng vậy, mọi thứ đều có thể được tinh luyện. Bản năng của bạn, trí tuệ của bạn, thậm chí là tâm hồn của bạn... Cuối cùng bạn sẽ phát hiện ra rằng, bạn và họ thực sự không khác nhau là mấy. \n Vật liệu dùng để nâng cấp thân thể được đánh thức trong Hải Vực."
+    Text = "Vâng, mọi thứ đều có thể được tinh luyện. \n Bản năng của bạn, lý trí của bạn, thậm chí là linh hồn của bạn… \n Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \n Vật liệu dùng để Đánh Thức Thể Thức Tỉnh trong cõi Hải Vực."
   },
   Item_10084_Name = {
-    Text = "Luyện chế lý trí"
+    Text = "Lý Trí Tinh Luyện"
   },
   Item_10085_Desc = {
     Text = "Gai góc được nuôi dưỡng bởi quyền lực, đã vô tình bị cuốn vào cửa sổ hoa Fontainebleau. \n·Thương đa đoạn\n·Hồi máu qua tiêu thụ"
@@ -636,10 +636,10 @@ local Text_Item = readonly({
     Text = "Trôi nổi trong khe hở của dòng thời gian tuần hoàn."
   },
   Item_10092_Desc = {
-    Text = "Tỏa sáng với ánh sáng tím bí ẩn, được cho là mảnh vỡ còn lại khi một thiên thạch rơi xuống thung lũng sông Cambrian. \nDùng để nâng cấp kỹ năng của thân thể được đánh thức trong siêu việt giới vực."
+    Text = "Khoáng thạch lấp lánh ánh tím huyền bí, được cho là mảnh vỡ còn lại khi một thiên thạch rơi xuống thung lũng sông Cambrian. \nDùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_10092_Name = {
-    Text = "Mảnh vỡ thiên thạch"
+    Text = "Mảnh Vỡ Thiên Thạch"
   },
   Item_10093_Desc = {
     Text = "Vui lòng mở dưới sự giúp đỡ của chuyên gia. \nHộp gỗ huyền bí chứa bí ẩn cổ xưa, có thể nhận được trong Vùng đất vô ánh sáng. \nCó thể nhận các bộ phận trang phục bí ẩn song sinh trắng"
@@ -657,22 +657,22 @@ local Text_Item = readonly({
     Text = "Sợ dây rốn là thứ đầu tiên mở rộng đến vô vàn tương lai."
   },
   Item_10095_Desc = {
-    Text = "Để duy trì sự tồn tại của loài người. \n Những ký ức được bảo tồn trong khung hình, dùng làm nguyên liệu để thăng cấp giới vực thịt máu và đánh thức thân thể được đánh thức."
+    Text = "Để duy trì và bảo vệ cho sự tồn vong của loài người. \n Ký Ức được bảo tồn trong một chiếc khung. Dùng làm nguyên liệu Đánh Thức cho Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_10095_Name = {
-    Text = "Bản sao ký ức"
+    Text = "Bản Sao Ký Ức"
   },
   Item_10096_Desc = {
-    Text = "Cho chúng tôi những nhận thức chưa thể biết. \n Đến từ phim đặc biệt của Hội thơ Filin, có thể chuyển ghi nhận thức của con người. \n Dùng để thăng cấp siêu không gian giới vực thân thể được đánh thức."
+    Text = "Ban cho chúng tôi nhận thức về những điều chưa thể biết. \n Đến từ cuộn phim đặc biệt của Hội thơ Felin, có thể ghi lại nhận thức của con người. \n Dùng để Đánh Thức Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_10096_Name = {
-    Text = "Mô hình nhận thức"
+    Text = "Mô Hình Nhận Thức"
   },
   Item_10097_Desc = {
-    Text = "Hoa ngữ: Hãy tránh xa tôi. \n Hóa thạch của hải bách hợp thấp. Dùng để nâng cấp kỹ năng của thân thể được đánh thức ở vùng giới biển sâu."
+    Text = "Ở Ngôn ngữ của loài hoa, chúng có nghĩa rằng: Hãy tránh xa tôi. \n Là hóa thạch của hoa huệ biển thấp. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hải Vực."
   },
   Item_10097_Name = {
-    Text = "Lili biển cành thấp"
+    Text = "Huệ Biển Lùn"
   },
   Item_10098_Desc = {
     Text = "Jenkin nhanh nhẹn và lẹ làng như người bạn chuột brun của cô, ẩn hiện khó lường. \n·Nhờ siêu việt nhảy vọt, gây thương lớn. \n·Có khả năng gây thương ngẫu nhiên linh hoạt"
@@ -781,10 +781,10 @@ local Text_Item = readonly({
     Text = "Gốc bọt biển (đã bị loại bỏ)"
   },
   Item_10113_Desc = {
-    Text = "Nhà có gió lùa. Còn hơn là không có. \nVỏ kén còn sót lại. Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực thịt máu."
+    Text = "Nhà có gió lùa vẫn tốt hơn không. \nVỏ kén khô còn sót lại. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_10113_Name = {
-    Text = "Pupae gió khô"
+    Text = "Kén Nhộng Khô"
   },
   Item_10114_Desc = {
     Text = "Đó là linh thức bị mất của ý chí cổ xưa. Misaque đã đánh thức linh thức qua nghi lễ huyền bí, và thân thể được đánh thức sẽ vĩnh viễn gia tăng khả năng tinh thần. \n Khi nhận lại \"24\", sẽ chuyển đổi để kích hoạt \"24\" khởi linh."
@@ -838,25 +838,25 @@ local Text_Item = readonly({
     Text = "Hãy cùng nhau tận hưởng bữa tiệc trong tiếng hân hoan vang vọng nào."
   },
   Item_116523_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116523_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116524_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116524_Name = {
     Text = "Thú tội cống lễ"
   },
   Item_116525_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116525_Name = {
     Text = "Thú tội cúng lễ"
   },
   Item_116526_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116526_Name = {
     Text = "Dâng lễ trung thành"
@@ -866,105 +866,105 @@ local Text_Item = readonly({
   },
   Item_116527_Name = {Text = "Lễ bái"},
   Item_116528_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116528_Name = {Text = "Lễ bái"},
   Item_116529_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116529_Name = {Text = "Lễ bái"},
   Item_116530_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116530_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116531_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116531_Name = {Text = "Lễ bái"},
   Item_116532_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116532_Name = {
     Text = "Thú tội phụng lễ"
   },
   Item_116533_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116533_Name = {
     Text = "trung thành dâng lễ"
   },
   Item_116534_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116534_Name = {Text = "Lễ bái"},
   Item_116535_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116535_Name = {
     Text = "Sám hối dâng lễ"
   },
   Item_116536_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116536_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116537_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116537_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116538_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116538_Name = {
     Text = "Thú tội phụng lễ"
   },
   Item_116539_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116539_Name = {
     Text = "Thú tội dâng lễ"
   },
   Item_116540_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116540_Name = {
     Text = "Thú tội dâng lễ"
   },
   Item_116541_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116541_Name = {
     Text = "Sám hối dâng lễ"
   },
   Item_116542_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116542_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116543_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116543_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116544_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116544_Name = {Text = "Lễ bái"},
   Item_116545_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116545_Name = {
     Text = "trung thành dâng lễ"
   },
   Item_116546_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116546_Name = {
     Text = "Dâng lễ trung thành"
@@ -976,65 +976,65 @@ local Text_Item = readonly({
     Text = "Dâng lễ vật trung thành"
   },
   Item_116548_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116548_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116549_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116549_Name = {
     Text = "Thú tội cống phẩm"
   },
   Item_116550_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116550_Name = {
     Text = "trung thành dâng lễ"
   },
   Item_116551_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116551_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116552_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116552_Name = {
     Text = "Thú tội cống lễ"
   },
   Item_116553_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116553_Name = {Text = "Lễ bái"},
   Item_116554_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116554_Name = {
     Text = "Sám hối dâng lễ"
   },
   Item_116555_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116555_Name = {
     Text = "Thú tội cống lễ"
   },
   Item_116556_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116556_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116557_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116557_Name = {
     Text = "Sám hối dâng lễ"
   },
   Item_116558_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116558_Name = {
     Text = "Dâng lễ trung thành"
@@ -1046,195 +1046,195 @@ local Text_Item = readonly({
     Text = "Thú tội cống lễ"
   },
   Item_116560_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116560_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116561_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116561_Name = {
     Text = "Thú tội phụng lễ"
   },
   Item_116562_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116562_Name = {
     Text = "dâng lễ trung thành"
   },
   Item_116563_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116563_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116564_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116564_Name = {
     Text = "trung thành dâng lễ"
   },
   Item_116565_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116565_Name = {Text = "Lễ bái"},
   Item_116566_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116566_Name = {Text = "Lễ bái"},
   Item_116567_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116567_Name = {
     Text = "Sám hối dâng lễ"
   },
   Item_116568_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116568_Name = {Text = "Lễ bái"},
   Item_116569_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116569_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116570_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116570_Name = {
     Text = "Thú tội lễ"
   },
   Item_116571_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116571_Name = {Text = "Lễ bái"},
   Item_116572_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116572_Name = {Text = "Lễ bái"},
   Item_116573_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116573_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116574_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116574_Name = {Text = "Lễ bái"},
   Item_116575_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116575_Name = {
     Text = "Thú tội cúng lễ"
   },
   Item_116576_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116576_Name = {Text = "Lễ bái"},
   Item_116577_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116577_Name = {
     Text = "trung thành dâng lễ"
   },
   Item_116578_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116578_Name = {
     Text = "Thú tội cống lễ"
   },
   Item_116579_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116579_Name = {Text = "Lễ bái"},
   Item_116580_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116580_Name = {Text = "Lễ bái"},
   Item_116581_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116581_Name = {Text = "Lễ bái"},
   Item_116582_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116582_Name = {
     Text = "Thú tội cống lễ"
   },
   Item_116583_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116583_Name = {Text = "Lễ bái"},
   Item_116584_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116584_Name = {
     Text = "Thú tội phụng lễ"
   },
   Item_116585_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116585_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116586_Desc = {
-    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn rực rỡ của bạn!\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết cho lòng trung thành với Người mang đèn, hỡi người công chính thuần khiết, hãy thắp sáng tâm hồn ánh sáng của bạn!\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116586_Name = {
     Text = "Dâng lễ trung thành"
   },
   Item_116587_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116587_Name = {Text = "Lễ bái"},
   Item_116588_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116588_Name = {
     Text = "Sám hối dâng lễ"
   },
   Item_116589_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116589_Name = {
     Text = "Thú tội dâng lễ"
   },
   Item_116590_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116590_Name = {Text = "Lễ bái"},
   Item_116591_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116591_Name = {
     Text = "Thú tội cống lễ"
   },
   Item_116592_Desc = {
-    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để đón nhận Phép Màu. Làm thế nào để xóa bỏ tội lỗi? Hãy để nó chảy ra từ máu.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116592_Name = {
     Text = "Thú tội cúng lễ"
   },
   Item_116593_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116593_Name = {Text = "Lễ bái"},
   Item_116594_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116594_Name = {Text = "Lễ bái"},
   Item_116595_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116595_Name = {Text = "Lễ bái"},
   Item_116596_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116596_Name = {Text = "Lễ bái"},
   Item_116597_Desc = {
-    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi ra ít nhất {s1} cái"
+    Text = "Bằng chứng cần thiết để diện kiến Con Thánh, hãy thể hiện quyết tâm hướng về ánh sáng của bạn trước Con Thánh.\n\nRơi xuống ít nhất {s1} cái"
   },
   Item_116597_Name = {Text = "Lễ bái"},
   Item_116715_Desc = {
@@ -1335,22 +1335,22 @@ local Text_Item = readonly({
     Text = "Sứ đồ của biển cả thành kính quỳ phục dưới bậc thềm của thiếu nữ, dâng lên nụ hôn mang tên trung trinh.\nTrên hải trình sai lầm, nàng đã đi quá xa rồi."
   },
   Item_118305_Desc = {
-    Text = "Khi kinh nghiệm lặn sâu đạt đến một giá trị nhất định, cấp độ lặn sâu sẽ tăng. Có thể nhận được trong Ảo mộng lặn sâu."
+    Text = "Kinh nghiệm ở chế độ Huyễn Cảnh. Khi đủ, sẽ nâng cấp. Nhận được thông qua chơi chế độ Huyễn Cảnh."
   },
   Item_118305_Name = {
-    Text = "Kinh nghiệm lặn sâu"
+    Text = "EXP Huyễn Cảnh"
   },
   Item_119011_Desc = {
-    Text = "Khi kinh nghiệm luân chọn đạt đến một giá trị nhất định, cấp độ luân chọn sẽ tăng. Có thể nhận được trong chế độ luân chọn của đối đầu pha."
+    Text = "Kinh nghiệm ở chế độ Chọn Theo Lượt. Khi đủ, sẽ nâng cấp. Nhận được thông qua chơi Đối Kháng chế độ Chọn Theo Lượt."
   },
   Item_119011_Name = {
-    Text = "Kinh nghiệm lựa chọn vòng"
+    Text = "EXP Chọn Theo Lượt"
   },
   Item_119012_Desc = {
-    Text = "Khi kinh nghiệm tổ sẵn đạt đến một giá trị nhất định, cấp độ tổ sẵn sẽ tăng. Có thể nhận được trong chế độ tổ sẵn của đối đầu pha."
+    Text = "Kinh nghiệm ở chế độ Chọn Tất Cả. Khi đủ, sẽ nâng cấp. Nhận được thông qua chơi Đối Kháng chế độ Chọn Tất Cả."
   },
   Item_119012_Name = {
-    Text = "Kinh nghiệm nhóm trước"
+    Text = "EXP Chọn Tất Cả"
   },
   Item_119149_Desc = {
     Text = "Là một bí thư ghi chép về những thí nghiệm tuyệt mật được lưu lại trong không gian Hỗn Mang.\nCó thể chọn miễn phí 1 Luân Mệnh giới hạn cõi Hỗn Mang thuộc \"Thiên Ngự\"."
@@ -1434,7 +1434,7 @@ local Text_Item = readonly({
     Text = "Yến tiệc tội lỗi"
   },
   Item_119690_Desc = {
-    Text = "Bộp bộp... bộp bộp...\nLà thợ săn giỏi nhất của Alar, tôi đã quen với mọi điều kiện khắc nghiệt - sa mạc, rừng mưa, đầm lầy, thậm chí trong bụng của quái thú đầy axit dạ dày, cũng không khiến tôi cảm thấy một chút rung động.\nNhưng không biết tại sao, khi tôi cảm nhận được chất lỏng dính này trên cơ thể, tôi vẫn không thoải mái mà rùng mình, như thể đây là thứ bùn nhão hoàn toàn không thể chạm vào của con người.\n \"Cậu bé ngoan... Cậu bé ngoan...\"\nTôi đã trở thành một đứa trẻ? Giờ vẫn chưa chắc chắn, nhưng có thể khẳng định rằng cơ thể tôi đã xảy ra một sự thay đổi nào đó.\nCó một đôi tay ấm áp nhẹ nhàng ôm lấy tôi, đưa tôi vào vòng tay của người chăm sóc nhưng phía sau, một khát vọng tràn đầy quấn quanh tôi, nhưng ấm áp như nước ối khiến tôi cảm thấy an toàn.\nTôi đã cố gắng vài lần, cuối cùng mở được mắt, nhưng cảnh tượng khiến tôi sợ hãi trước mắt làm tôi không tự chủ được mà quằn quại, cố gắng nhét toàn bộ thân thể vào bầu ngực đầy đặn.\nĐó là những cái sừng đột biến, những miệng quái vật khổng lồ chia đôi phần đầu, và chất lỏng xanh dính rỉ xuống, tôi chưa bao giờ thấy một con quái vật kinh dị như vậy... Tôi định quay đi cũng phát hiện mình như bị thôi miên, chỉ có thể trân trân ngó vào cái vật dị dạng trước mặt.\nChúng cũng đang nhìn chằm chằm vào tôi, tôi dễ dàng đọc thấy khát vọng của chúng đối với cơ thể tôi từ ánh nhìn của chúng.\nNhưng tại sao... trong ánh nhìn điên cuồng đó, lại có một sự mong đợi vô cùng trong sáng?\n \"Cậu bé ngoan... Đừng sợ...\"\nGiọng nói dịu dàng như của một người mẹ vang lên bên tai tôi, đó là cảm giác bàn tay ấm áp lướt qua toàn thân tôi, khoảnh khắc này tâm trạng tôi tự nhiên trở nên bình yên, như thể người đứng sau thực sự là mẹ tôi, và tôi đang ở trong nơi an toàn nhất.\nMặc dù lý trí của tôi nói rằng điều này là không thể, nhưng tôi vẫn như trẻ con nũng nịu nhích nhích người với bà ấy khi đang giúp tôi chải lông... đợi đã... chải lông?\nKhi nhận ra điều gì đó, tôi cố gắng chạm vào mình, nhưng trước mắt không phải là đôi tay đầy vết thương của tôi, mà là một cái móng guốc đen thui.\nÀ... thì ra là vậy... thì ra đây mới là hình dáng thực của tôi, đây là điều mẹ đã ban cho tôi...\nKhi tôi nhận ra điều này, mọi thứ ẩn sâu trong huyết mạch như được khơi dậy trong nháy mắt, tôi hiểu được danh tính, sứ mệnh của mình và... khát vọng không thể ngăn cản của tôi.\n \"Gừ——————!!\"\nTôi không thể chờ đợi thêm, nhảy khỏi vòng tay của mẹ, phát ra một tiếng g roar chói tai, lao vào giữa các anh chị em của mình.\nTôi phải thực hiện trách nhiệm của mình, tôi phải thực thi ý chí của mẹ.\n \"Gừ——————————!!!!\"\nKhi tôi gia nhập, tất cả các anh chị em đồng thời phát ra tiếng g roar kích thích, tiếng g roar đó chấn động trời đất, thông báo cho bữa tiệc bắt đầu.\nChúng tôi liếm láp, chúng tôi quấn quít, chúng tôi dùng xúc tu to lớn thâm nhập vào từng ngóc ngách của nhau, sau đó cùng nhau cắn xé, để cho thịt máu của nhau hòa quyện.\nChúng tôi chạy ra ngoài, nuốt chửng mọi thứ trước mắt, chúng tôi là con cái xui xẻo được sinh ra từ khát vọng của Mẹ Điên, là nhân vật chính duy nhất trong bữa tiệc này.\nKhông cần kiềm chế khát vọng của bản thân, chúng tôi đã lột bỏ lớp vỏ phàm tục, chúng tôi sẽ nuốt chửng một cách tự do, sinh sôi không kiềm chế, phóng thích khát vọng vô thượng được thừa hưởng từ mẹ.\nĐây là bữa tiệc dâng lên cho mẹ, chúng tôi sẽ biến thế giới này thành máu thịt bẩn thỉu, dâng lên cho mẹ tối cao!\n\nThais đứng ở trung tâm bữa tiệc, lắng nghe tiếng rên rỉ đau thương của thế giới bị nuốt chửng.\n \"Đúng vậy, chính là như vậy.\"\nNhìn những đứa con đã hoàn toàn bước vào cuộc vui, người mẹ đầy yêu thương bộc lộ tâm tư điên cuồng nhất.\n \"Hãy đi đi, hãy đi đi, không cần phải giả trang bằng thứ mong manh nữa, hãy cho thế giới thấy hình thù thật của các con!\"\nVạt sa tanh bay trong không trung theo từng bước nhảy, từ đó toát ra màu mật ngọt mờ ảo.\n \"Các con là sứ giả nguyên thủy, không cần ai công nhận, các con không còn phải kiềm chế khát vọng không được xã hội thừa nhận nữa!\"\nĐây là một điệu nhảy không bao giờ dừng lại, đây là một bữa tiệc tội lỗi không bao giờ ngừng lại.\n \"Hãy biến thế giới này thành tất cả anh chị em của các con!\""
+    Text = "Tách… tách…\nLà thợ săn xuất sắc nhất của Arlan, tôi từ lâu đã quen với đủ loại môi trường khắc nghiệt — sa mạc, rừng nhiệt đới, đầm lầy, thậm chí bên trong bụng cự thú tràn ngập dịch vị cũng không thể khiến tôi dao động mảy may.\nThế nhưng không hiểu vì sao, khi cảm nhận được chất lỏng nhớp nháp trên người, tôi vẫn khó chịu rùng mình một cái, tựa như đây là thứ nghiệt vật mà nhân loại tuyệt đối không thể chạm vào.\n\"Đứa bé ngoan… đứa bé ngoan…\"\nTôi đã biến thành một đứa trẻ sơ sinh ư? Hiện giờ vẫn chưa chắc chắn, nhưng có thể khẳng định, cơ thể tôi đã xảy ra biến đổi nào đó.\nCó một đôi bàn tay ấm áp nhẹ nhàng bế tôi lên, vùi vào lồng ngực của người nuôi dưỡng phía sau, đồng thời một luồng dục vọng tràn đầy quấn lấy tôi, nhưng lại ấm áp như nước ối khiến tôi an lòng.\nTôi đã thử mấy lần, cuối cùng cũng mở mắt ra, nhưng cảnh tượng đáng Sợ hãi trước mắt khiến tôi bất giác vặn vẹo thân thể, cố gắng vùi cả cơ thể vào bầu ngực đầy đặn.\nĐó là những chiếc sừng có xúc tu Sự biến dạng đan xen, cái miệng khổng lồ chia dọc phần đầu, dịch nhầy màu xanh lục không ngừng nhỏ giọt, tôi chưa từng thấy quái vật kinh dị như vậy… Tôi vốn muốn dời tầm mắt đi, nhưng lại phát hiện mình như bị ma ám, chỉ có thể nhìn chằm chằm không chớp mắt vào thứ dị hình trước mắt.\nChúng cũng đang nhìn chằm chằm không chớp mắt vào tôi, tôi dễ dàng đọc được từ ánh mắt ấy sự khao khát đối với da thịt của tôi.\nNhưng tại sao… trong ánh mắt điên rồ ấy, lại mang theo sự kỳ vọng Thuần Khiết đến thế?\n\"Đứa bé ngoan… đừng sợ hãi…\"\nLời nói dịu dàng như người mẹ vang lên bên tai tôi, đó là cảm giác bàn tay ấm áp lướt qua khắp cơ thể, khoảnh khắc này tâm trạng tôi bỗng trở nên bình lặng, như thể người phía sau thật sự là mẹ của tôi, còn tôi lúc này đang ở trong bến đỗ an toàn nhất.\nDù lý trí mách bảo tôi rằng điều này là bất khả thi, nhưng tôi vẫn làm nũng cọ cọ vào bàn tay bà đang chải lông cho tôi… Khoan đã… chải lông?\nNhận ra điều gì đó, tôi cố chạm vào chính mình, nhưng lại phát hiện trước mắt không phải là đôi bàn tay đầy vết sẹo của tôi, mà là một chiếc móng dê đen kịt.\nA… hóa ra là vậy… hóa ra đây mới là diện mạo vốn có của tôi, đây mới là thứ mà người mẹ ban tặng cho tôi…\nKhi tôi nhận thức được điều này, tất cả những gì chôn sâu nơi tận cùng huyết mạch lập tức hiện ra trước mắt tôi, tôi hiểu được thân phận của mình, sứ mệnh của mình, cùng với… dục vọng không thể ức chế của tôi.\n\"Gào ——————!!\"\nTôi sốt sắng nhảy ra khỏi lòng mẹ, phát ra tiếng gầm điếc tai, lao vào giữa các anh chị em.\nTôi phải hoàn thành chức trách của mình, tôi phải thực thi ý chí của người mẹ.\n\n\"Gào ——————————!!!!!!\"\nCùng với sự gia nhập của tôi, toàn bộ anh chị em đồng thời phát ra tiếng cuồng rống Hưng phấn, tiếng gầm này chấn động trời đất, tuyên bố bữa tiệc bắt đầu.\nChúng tôi liếm láp, chúng tôi quấn quýt, chúng tôi dùng xúc tu thô to thâm nhập vào từng ngóc ngách của đối phương, sau đó Cắn xé lẫn nhau, mặc cho Huyết Nhục của nhau hòa quyện.\nChúng tôi lao ra ngoài, Nuốt chửng mọi thứ trước mắt một cách bừa bãi, chúng tôi là những đứa con bất tường do Mẹ Cuồng Dục giáng xuống, là nhân vật chính duy nhất trong bữa tiệc nghiệt ngã này.\nKhông cần đè nén dục vọng của bản thân, chúng tôi đã trút bỏ lớp vỏ phàm trần, chúng tôi sẽ thỏa sức Nuốt chửng, thỏa sức sinh sôi, thỏa sức giải phóng dục vọng tối cao kế thừa từ người mẹ.\nĐây là bữa tiệc dâng lên người mẹ, chúng tôi phải biến thế giới này thành Huyết Nhục ô uế, dâng lên người mẹ chí cao vô thượng!\n\nThái Di Sơ đứng giữa bữa tiệc, lắng nghe tiếng gào khóc của thế giới đang bị Nuốt chửng.\n\"Đúng vậy, chính là như thế.\"\nNhìn những đứa con đã hoàn toàn bước vào cuộc cuồng hoan, người mẹ hiền từ lộ ra sự điên rồ nguyên bản nhất.\n\"Đi đi, đi đi, không cần phải dùng thứ Mong manh đó để ngụy trang nữa, hãy cho thế giới thấy diện mạo chân thật của các con đi!\"\nLụa mỏng bay lượn trên không trung theo từng bước nhảy, để lộ ra sắc mật ong thoắt ẩn thoắt hiện.\n\"Các con là tông đồ của Khởi nguyên, các con không cần bất kỳ ai thừa nhận, các con đã không còn phải đè nén dục vọng không được thế tục chấp nhận của mình nữa!\"\nĐây là điệu múa không bao giờ ngừng nghỉ, đây là bữa tiệc nghiệt ngã không bao giờ dừng lại.\n\"Hãy đi biến cả thế giới này thành anh chị em của các con đi!\""
   },
   Item_119690_Name = {
     Text = "Yến tiệc tội lỗi"
@@ -1620,7 +1620,7 @@ local Text_Item = readonly({
     Text = "Sự thú vị trong hộp"
   },
   Item_122106_StoryDesc = {
-    Text = "\"Người khổ hạnh suốt ngày, cầu nguyện rằng món quà này có thể làm ấm lòng linh hồn bạn, mong rằng tình yêu thương của Đức Cha sẽ xoa dịu nỗi đau trong lòng bạn, mang đến những giấc mơ ngọt ngào.\"\nĐêm bạc tuyết sắp kết thúc, ngọn nến leo lắt. Sau một thời gian dài đặt xuống tảng đá nặng nề, Salvador cởi bỏ bộ áo dài trang trọng, thay vào đó là bộ trang phục đỏ ấm áp. Để chuẩn bị cho lễ hội mùa đông ngày mai, anh đã đặc biệt đến cửa hàng nhỏ của Dafidel để chuẩn bị một bất ngờ cho các học sinh của missa. \n \"Đây là món quà cuối cùng...\"\nSalvador ngồi tĩnh lặng trên chiếc ghế cũ ở góc trường, vô thức lún sâu vào giấc mơ vì mệt mỏi. \nĐó là một giấc mơ ngọt ngào. Hộp quà dưới chân không biết vì lý do gì mà mở ra một cách lặng lẽ - bốn con người gừng đột nhiên nhảy ra, đôi mắt sáng lấp lánh được điểm bằng đường, hương quế và đinh hương xoay tròn trong không khí lạnh lẽo. \nHương thơm đánh thức ký ức bị chôn vùi, anh cảm thấy như trở về hành lang nhà thờ thời thơ ấu, những viên đường caramel tan chảy truyền tải tín hiệu ngọt ngào trên đầu lưỡi. Những phước lành bị nhiễm đớn đau và dịch bệnh, đang dần hồi phục cùng với điệu valse ngọt ngào này. \n...\nCùng lúc đó, bốn bóng hình lén lút từ từ tiến gần đến Salvador đang say giấc. \n \"Chủ nhân... chủ nhân có coi chúng ta là những đứa trẻ hư không...\"\n \"Hú hú - Orietta quá tò mò! Mở ra đi nào ~ một, hai... wow, nhiều người gừng quá!\"\n \"Cậu, cậu... đã nói tên rồi, lỡ như... họ sẽ ghét chúng ta...!\"\n \"Hì hì, chúng tôi không có ý định đánh cắp đâu! Đều là do Brown làm hết!\"\nSalvador nghe thấy những con người gừng nhỏ nói chuyện rôm rả, cảm nhận một con người gừng nhảy lên đầu gối, hơi thở quế thoảng qua mu bàn tay đầy nếp nhăn của mình. \nKhông, không phải những con người gừng trong giấc mơ, mà là những đứa trẻ nghịch ngợm trong thực tế. Salvador có thể tưởng tượng được nụ cười hạnh phúc trên khuôn mặt của bọn trẻ khi mở hộp quà một cách lén lút. Để có được khoảnh khắc đẹp đẽ, hạnh phúc và bình yên này, anh sẵn sàng chịu đựng mọi nỗi đau. \n \"Ôi... bộ râu của tôi, có phải đang bị rối với tóc không?\"\nSalvador giả vờ vẫn ngủ say, để bọn trẻ tiếp tục \"hành động bí mật\" vui vẻ này."
+    Text = "\"Hỡi người suốt ngày khổ hạnh, nguyện món quà này sưởi ấm tâm hồn bạn, nguyện tình yêu thương của Cha Thượng Đế xoa dịu nỗi đau trong lòng bạn, mang đến cho bạn những giấc mơ ngọt ngào.\"\nĐêm sương bạc sắp tàn, ngọn nến le lói. Lâu lắm rồi mới được gác lại tấm phiến đá nặng nề, Salvador cởi bỏ chiếc áo choàng trang nghiêm u tịch, khoác lên mình bộ trang phục nhung đỏ ấm áp. Vì lễ Đông Truyệt ngày mai, ông đặc biệt ghé qua cửa hàng nhỏ của Đào Đen Đá, chuẩn bị những bất ngờ cho các học trò của Misaque.\n\"Đây là món quà cuối cùng rồi…\"\nSalvador ngồi lặng trên chiếc ghế cũ ở góc sân trường, vì mệt mỏi mà vô thức chìm vào giấc mộng.\nĐó là một giấc mơ ngọt ngào. Chiếc hộp quà dưới chân không hiểu sao khẽ mở ra — bốn chiếc bánh gừng hình người bỗng nhảy vọt ra ngoài, đôi mắt điểm đường icing lấp lánh rực rỡ, hương quế và đinh hương xoay vòng trong làn không khí lạnh giá.\nMùi hương đánh thức ký ức đã bị phong kín từ lâu, ông như trở về hành lang nhà thờ thuở ấu thơ, kẹo toffee tan chảy truyền đi tín hiệu ngọt ngào trên đầu lưỡi. Những lời chúc phúc bị nỗi đau và dịch bệnh nhuốm màu, đang dần hồi sinh theo điệu valse ngọt ngào ấy.\n……\nCùng lúc đó, bốn bóng dáng lén lút đang khẽ khàng tiến lại gần Salvador đang chìm trong giấc ngủ.\n\"Chủ nhân… Chủ nhân có coi chúng ta là những đứa trẻ hư không…\"\n\"Hù hù — Ô Ryta tò mò quá! Mở ra đi nào~ Một cái, hai cái… Ồ, nhiều bánh gừng hình người quá!\"\n\"Bạn, bạn… đã nói tên ra rồi, lỡ như… họ sẽ ghét chúng ta mất…!\"\n\"Hí hí, chúng ta không có ý định lấy trộm đâu nhé! Tất cả là do brun làm đấy!\"\nSalvador nghe thấy những chiếc bánh gừng nhỏ líu lo trò chuyện, cảm nhận một chiếc bánh gừng nhảy lên đầu gối, hơi thở thơm quế phả qua mu bàn tay nhăn nheo của ông.\nKhông, không phải bánh gừng trong mơ, mà là những đứa trẻ tinh nghịch trong thực tại. Salvador có thể hình dung ra nụ cười hạnh phúc rạng rỡ trên khuôn mặt các em khi lén mở hộp quà. Vì khoảnh khắc tươi đẹp, hạnh phúc và bình yên này, ông sẵn lòng gánh chịu tất cả mọi khổ đau.\n\"Ồ… bộ râu của ta, đây là đang buộc râu với tóc lại với nhau sao?\"\nSalvador giả vờ vẫn còn say ngủ, để các em tiếp tục \"chiến dịch bí mật\" vui vẻ này."
   },
   Item_122107_Desc = {
     Text = "Vòng mệnh chức năng nhận được buff sau khi đếm ngược."
@@ -1632,7 +1632,7 @@ local Text_Item = readonly({
     Text = "Năm mới, bạn quyết định tổ chức một buổi lễ chưa từng có, để đón chào sự chuyển giao của thời gian một cách trang trọng nhất. \n Vì vậy, bạn đã chuẩn bị rất lâu. Thắp nến, để ánh sáng ấm áp chiếu sáng khuôn viên trường vào đêm đông; dựng một bục cao giữa sân tập, trải thảm nhung đỏ thẫm đầy hoa văn. Bạn thậm chí tự tay cắt ra vô số dải ruy băng được quấn bằng vàng và bạc, chỉ mong khoảnh khắc đếm ngược này vượt qua nỗi buồn chia ly, trở thành dấu ấn vĩnh cửu khi năm cũ và năm mới ôm nhau. \n Nhưng... vẫn thiếu điều gì đó. \n Bạn bước vào sâu trong kho cũ, phủi đi lớp bụi dày, cuối cùng tìm thấy chiếc đồng hồ cổ. Vỏ của nó đã phai màu, kim đồng hồ đã gãy, rơi ra do sự xâm thực của thời gian, rõ ràng là không thể sử dụng được. \n Khi đang cảm thấy bế tắc, Thái Di Sơ xuất hiện, sau lưng là một chiếc đồng hồ mới tinh. \n Chiếc đồng hồ đó thật quen thuộc. Cô vẫn cười nhí nhảnh, nhưng trong ánh mắt lại ẩn chứa một sự ấm áp kiên định. \n \"Thế nào, chiếc đồng hồ này, kết hợp với điệu nhảy của tôi, chắc chắn sẽ là buổi lễ hoành tráng nhất.\"\n \"Cái này... không phải là đồng hồ của Tà Vy chứ?\"\n \"Ôi, bạn cũng biết cô ấy cô đơn ngồi trong nước, thật buồn tẻ.\"\n \"Nếu để cô ấy tham gia vào buổi lễ của chúng ta, cảm nhận được tình yêu của tôi, có lẽ sẽ khiến cô ấy có chút hứng thú nhỉ～\"\n Đêm khuya dần buông xuống, Thái Di Sơ đứng trước chiếc đồng hồ khổng lồ, như một món quà được thời gian tự tay gói lại. \n Những dải ruy băng như những bông pháo chưa nở quấn quanh thân thể cô, dưới ánh đèn lấp lánh tạo thành sóng vàng đỏ và bạc xanh. Chiếc nơ đầy đặn ở eo chính là nút thắt cuối cùng do năm mới tự tay buộc lại—cô chính là món quà lớn nhất của năm cũ, được bọc trong lụa vui tươi, chờ đợi thời gian mở ra. \n Cánh tay cô từ từ nâng lên, đầu ngón tay dạo chơi theo ánh sáng, cuối cùng chỉ vào chiếc đồng hồ treo lơ lửng phía sau. Mười hai con số trên mặt đồng hồ kết thành ánh sáng, nhảy múa trên đầu ngón tay cô. \n Đám đông ngước nhìn điệu nhảy say mê của Thái Di Sơ, như bị không khí vui tươi lây lan, bắt đầu rung động theo nhịp điệu của cô. \n Và khi tiếng chuông vang lên, đầu ngón tay cô nhẹ nhàng chạm vào khởi đầu vĩnh cửu. Món quà bị trói buộc mở rộng vòng tay, biến tất cả sự ăn mừng được lưu trữ trong năm cũ thành những phước lành bay bổng, rải xuống trần gian."
   },
   Item_122263_Desc = {
-    Text = "Chất liệu tỏa ra từ rìa của 「Sương mù」, được cho là Mạc Hạ đang thu thập chúng, để cung cấp dinh dưỡng cho nguồn gốc của 「Sương mù」."
+    Text = "Chất liệu tỏa ra từ rìa của \"Sương mù\", được cho là Mạc Hạ đang thu thập chúng, để cung cấp dinh dưỡng cho nguồn gốc của \"Sương mù\"."
   },
   Item_122263_Name = {
     Text = "Tầm nhìn của sương mù"
@@ -2854,7 +2854,7 @@ local Text_Item = readonly({
     Text = "Bonus của hành trình điều tra · Bài sao V"
   },
   Item_126491_Desc = {
-    Text = "Có thể nhận được trong \"Tạp Chí Cổ Quốc\". \n \"Không cần phải lo lắng về những điều vụn vặt nữa. \n Tất cả những suy nghĩ và đam mê sẽ mãi mãi gắn kết với hình dáng không thể nói ra dưới đó.\""
+    Text = "Có thể nhận được trong \"Cổ Quốc Tạp Trở\".\n\"Không cần phải phiền lòng vì những chuyện vặt vãnh nữa.\nTất cả ảo tưởng đẹp đẽ và nhiệt huyết sẽ vĩnh viễn gắn kết với hình dáng khôn xiết dưới chiếc quạt kia.\""
   },
   Item_126491_Name = {
     Text = "Hình dáng thật của quạt"
@@ -2951,8 +2951,14 @@ local Text_Item = readonly({
   Item_127027_StoryDesc = {
     Text = "Đề tài học kỳ kỳ 35"
   },
+  Item_127028_Desc = {
+    Text = "Nhận được sau khi mua \"Đề tài cốt lõi\" trong \"Đề tài học kỳ\".\n\"Tem bưu chính phiên bản giới hạn phát hành nội bộ Misaque, in hình gương mặt đáng yêu của một thiếu nữ. Có lẽ chính cô ấy cũng sẽ thích món Quà Tặng này?\""
+  },
   Item_127028_Name = {
     Text = "Bộ sưu tập tem thư:Muphí"
+  },
+  Item_127028_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 39"
   },
   Item_127029_Desc = {
     Text = "\"Kiên trì tập luyện mới có thể mạnh mẽ hơn!\""
@@ -3467,7 +3473,7 @@ local Text_Item = readonly({
     Text = "Cổ tích trong bùn lầy"
   },
   Item_130039_StoryDesc = {
-    Text = "Trên kệ sách ngoài những tài liệu nghiên cứu khô khan, còn có vài cuốn sách thiếu nhi trông rất thú vị.\n《Cô bé Lọ Lem》, 《Bạch Tuyết》, 《Nàng Tiên Cá》, 《Công chúa tóc dài》…… Chủ nhân của chúng vì sao lại cất những cuốn sách này trên kệ — giờ đây đã không thể biết được nữa.\n\nNhững câu chuyện ấy dệt nên những tình tiết hoàn toàn khác biệt với hiện thực. \"Hoàng tử\", \"Công chúa\", \"Tình yêu\"…… Những từ ngữ ấy khiến trái tim thiếu nữ rung động xao xuyến.\n\nVô số ánh sáng lấp lánh trên bầu trời đêm tỏa xuống mặt đất, tựa như sắp hội tụ thành một dòng sông ánh sáng tuôn chảy.\nTrong ánh trăng tỏa rải, thiếu nữ lặng lẽ kiễng chân, giả vờ đi vào đôi giày thủy tinh trong suốt. Dường như luôn mong chờ — đêm dài tĩnh mịch, cô đơn này rồi sẽ bừng sáng……"
+    Text = "Trên kệ sách ngoài những tài liệu nghiên cứu khô khan, còn có vài cuốn sách thiếu nhi trông rất thú vị.\n\"Cô bé Lọ Lem\", \"Bạch Tuyết\", \"Nàng Tiên Cá\", \"Công chúa tóc dài\"…… Chủ nhân của chúng vì sao lại cất những cuốn sách này trên kệ — giờ đây đã không thể biết được nữa.\n\nNhững câu chuyện ấy dệt nên những tình tiết hoàn toàn khác biệt với hiện thực. \"Hoàng tử\", \"Công chúa\", \"Tình yêu\"…… Những từ ngữ ấy khiến trái tim thiếu nữ rung động xao xuyến.\n\nVô số ánh sáng lấp lánh trên bầu trời đêm tỏa xuống mặt đất, tựa như sắp hội tụ thành một dòng sông ánh sáng tuôn chảy.\nTrong ánh trăng tỏa rải, thiếu nữ lặng lẽ kiễng chân, giả vờ đi vào đôi giày thủy tinh trong suốt. Dường như luôn mong chờ — đêm dài tĩnh mịch, cô đơn này rồi sẽ bừng sáng……"
   },
   Item_130040_Desc = {
     Text = "Vảy phấn thuần khiết vô tì vết, khiến người ta cảm thấy gần gũi, dường như có thể tạo ra sự cộng hưởng kỳ diệu với vườn ươm của Saya.\nMang nó đến cho Saya, có thể nhận được phần thưởng từ cô ấy.\n\nRơi ra ít nhất {s1} cái"
@@ -3894,32 +3900,14 @@ local Text_Item = readonly({
     Text = "Khi nhận lại Sa Dã, sẽ chuyển đổi để kích hoạt khởi linh của Sa Dã."
   },
   Item_130225_Name = {Text = "Saya"},
-  Item_130363_Desc = {
-    Text = "Mở khóa sau khi nhận được thân thể được đánh thức \"Sato Gua\""
-  },
-  Item_130363_Name = {Text = "Tsathoggua"},
-  Item_130364_Desc = {
-    Text = "Đó là linh thức thất lạc của ý chí cổ xưa. Misaque thông qua nghi thức huyền bí khơi dậy linh thức của thể thức tỉnh, thể thức tỉnh được khơi dậy sẽ vĩnh viễn tăng cường khả năng tinh thần. \n Lặp lại khi nhận được Satogua, chuyển đổi để kích hoạt khởi linh của Satogua."
-  },
-  Item_130364_Name = {
-    Text = "Mảnh vỡ·Satogua"
-  },
-  Item_130364_StoryDesc = {
-    Text = "Khi nhận lại Satogua thông qua chuyển đổi, dùng để kích hoạt khởi linh của Satogua."
-  },
-  Item_130366_Name = {Text = "Tsathoggua"},
-  Item_130367_Name = {Text = "Tsathoggua"},
-  Item_130468_Desc = {
-    Text = "Vòng mệnh với thuộc tính cấp độ sạc chìa khóa bạc."
-  },
-  Item_130468_Name = {
-    Text = "Sartogua SR (văn bản tạm thời)"
-  },
-  Item_130468_StoryDesc = {
-    Text = "Sartogua SR (văn bản tạm thời)"
+  Item_130542_Desc = {
+    Text = "Có thể nhận được sau khi mua \"Chủ Đề Cốt Lõi\" trong \"Chủ Đề Học Kỳ\".\n\"Tôi nhất định sẽ biểu diễn với phong thái tốt nhất, không phụ sự kỳ vọng của chúa công!\""
   },
   Item_130542_Name = {
     Text = "Misaque giữa các màn: Orci"
+  },
+  Item_130542_StoryDesc = {
+    Text = "Chuyên đề học kỳ kỳ 38"
   },
   Item_130543_Desc = {
     Text = "Có thể nhận được sau khi mua \"Khóa Học Cốt Lõi\" trong \"Đề Tài Học Kỳ\".\n \"Vứt bỏ cái kịch bản tầm thường vô nghĩa đó đi, để ta dạy ngươi cách diễn kịch thực sự.\""
@@ -3948,8 +3936,14 @@ local Text_Item = readonly({
   Item_130545_StoryDesc = {
     Text = "Đề Tài Học Kỳ kỳ 32"
   },
+  Item_130546_Desc = {
+    Text = "Nhận được sau khi mua \"Đề tài cốt lõi\" trong \"Đề tài học kỳ\".\n\"Tôi chưa từng tham gia hoạt động tương tự... quả thực là một trải nghiệm mới lạ.\""
+  },
   Item_130546_Name = {
     Text = "Misaque giữa màn: Elva"
+  },
+  Item_130546_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 40"
   },
   Item_130547_Desc = {
     Text = "Có thể nhận được sau khi mua \"Chủ đề chính\" trong \"Đề tài học kỳ\".\n\"Cái đó... tôi, \"chúng tôi\" có thể đóng rất nhiều Nhân Vật — nếu bạn cần.\""
@@ -4617,8 +4611,14 @@ local Text_Item = readonly({
   Item_132451_StoryDesc = {
     Text = "Đề tài học kỳ số 33"
   },
+  Item_132452_Desc = {
+    Text = "Nhận được sau khi mua \"Đề tài cốt lõi\" trong \"Đề tài học kỳ\".\n\"Ngắm dáng vẻ của ngài, tôi lại có thêm kha khá Cảm hứng, vui quá đi mất.\""
+  },
   Item_132452_Name = {
     Text = "Hôm qua không phai mờ:sơn"
+  },
+  Item_132452_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 39"
   },
   Item_132453_Desc = {
     Text = "Có thể nhận được sau khi mua \"Khóa Học Cốt Lõi\" trong \"Đề Tài Học Kỳ\".\n \"Tiểu thư ta đi nghỉ đây, khi tỉnh dậy ta muốn thấy bánh quy kem bơ đường.\""
@@ -4743,6 +4743,9 @@ local Text_Item = readonly({
   Item_133404_Name = {
     Text = "Mithsage Màn Giữa: Garen"
   },
+  Item_133404_StoryDesc = {
+    Text = "Chuyên đề học kỳ kỳ 38"
+  },
   Item_133405_Name = {
     Text = "Mithsage Màn Giữa: Tavi"
   },
@@ -4828,7 +4831,7 @@ local Text_Item = readonly({
     Text = "Viết tình yêu thành bài ca, thành vần thơ.\nRồi hãy nở rộ đi, bằng niềm hân hoan của chúng ta, nhuộm màu thế giới này."
   },
   Item_140193_Desc = {
-    Text = "Dung dịch nguồn có độ tinh khiết cao được chiết xuất từ dịch dung thực, vô cùng quý giá. Có thể tinh luyện, phân rã thành Ngân Tâm.\n\nKhi tiêu hao \"Dung Dịch Nguồn\", ưu tiên trừ \"Dung Dịch Nguồn\" được tặng trước."
+    Text = "Dung dịch nguồn lỏng tinh khiết cao được chiết xuất từ dung dịch ăn mòn, cực kỳ quý giá. Có thể tinh chế, suy biến thành bạc tâm.\n\nKhi tiêu hao \"Nguồn dịch\", ưu tiên trừ \"Nguồn dịch\" được tặng.\nTrích xuất: {s1}\nTặng: {s2}"
   },
   Item_140193_Name = {
     Text = "Bạc nguyên thủy"
@@ -4882,7 +4885,7 @@ local Text_Item = readonly({
     Text = "Saya·Phi Phi"
   },
   Item_140206_Desc = {
-    Text = "Có thể nhận được sau khi mua \"Khóa Học Cốt Lõi\" trong \"Đề Tài Học Kỳ\".\n\"Tem phiên bản giới hạn phát hành nội bộ của Misager, mặt tem in hình một đoàn ｳ粘ﾎ鬱ｦ爨k稠7ﾑ齉ﾍ?ｴﾅ(ﾘ！…… Mặt tem in hình một thiếu nữ xinh đẹp tóc xanh.\""
+    Text = "Có thể nhận được sau khi mua \"Khóa Học Cốt Lõi\" trong \"Đề Tài Học Kỳ\".\n\"Tem phiên bản giới hạn phát hành nội bộ của Misager, mặt tem in hình một đoàn ｳdínhﾎðｦψkđặc7ﾑæﾍ?ｴﾅ(ﾘ！…… Mặt tem in hình một thiếu nữ xinh đẹp tóc xanh.\""
   },
   Item_140206_Name = {
     Text = "Tem Sưu Tầm: Saya"
@@ -5372,7 +5375,7 @@ local Text_Item = readonly({
     Text = "Lồng tù sống"
   },
   Item_141205_StoryDesc = {
-    Text = "Nếu ước nguyện thực sự có thể thành hiện thực, Pontos mong rằng sự chia ly trước khi đến có thể chào một tiếng.\nCha mẹ anh biến mất lặng lẽ không một lời, một buổi chiều bình yên, chị gái Leisa trả tiền thuê một chiếc xe kéo, rồi là con quái vật bằng tôn dài dài mà lúc đó anh chưa nhận ra, trong mùi dầu diesel và tiếng ầm ầm, anh đến được thị trấn ven biển đó.\nVề nơi cha mẹ đi, Leisa không hé lộ một chữ, sau cuộc cãi vã dữ dội, anh lao ra cảng tràn ngập mùi mặn tanh.\nNhững ngư dân mắt cách xa nhau đang bán những loài cá có hình dạng kỳ lạ, đến từ vực thẳm mà sức người không thể chạm tới.\n\"Này, tránh ra xa, những con cá này biết đâu cũng nhiễm lời nguyền như những thứ đã bắt chúng lên.\"\nNgười qua đường hạ thấp giọng, không ai muốn nhìn chàng trai trẻ đẹp mới đến này lội vào chỗ nước đục.\nAnh quen thói mỉm cười với đối phương, nhưng Ánh Mắt lại vô thức rơi vào chiếc mồi nhử tối tăm mục nát kia, miệng nó há rộng đầy răng nhọn, xấu xí, Sự biến dạng, phô trương, một giọng nói trong tưởng tượng kể về cuộc đời của vật chết này.\nDưới đáy biển tối tăm không ánh sáng, nó dụ dỗ, Ngấu Nghiến, không từ thủ đoạn nào, thân xác nó là một chiếc lồng giam vững chắc, nhốt giữ con cái, người thân, kẻ thù và con mồi của nó.\nNhững thứ tốt đẹp trong cuộc đời nó lẽ ra phải thoáng qua, nhưng nó đã giữ tất cả Họ lại, Họ lấy thân xác nó làm nơi nương tựa, gắn bó mật thiết, mãi mãi không Phân li.\nPontos giật mạnh đầu, hoảng loạn nhìn xung quanh trong tiếng ồn ào chói tai bên tai.\nÂm thanh tan biến như sóng triều, anh coi tất cả chỉ là một lần ngẩn ngơ, trong lòng tự chế giễu sự thần kinh của mình.\nRồi hoàn toàn không hay biết mà rơi vào Số mệnh đã định."
+    Text = "Nếu điều ước thực sự có thể thành hiện thực, Pontos mong rằng trước khi chia ly ập đến, nó có thể chào một tiếng.\nCha mẹ anh biến mất không một dấu vết. Vào một buổi chiều êm ả, chị gái Leisa đã trả tiền thuê một chiếc xe kéo, rồi tiếp sau đó là con quái vật bọc sắt dài ngoẵng mà lúc bấy giờ anh vẫn chưa biết tên, giữa mùi dầu diesel nồng nặc và tiếng ầm ầm vang dội, anh đã đến thị trấn ven biển ấy.\nVề tung tích của cha mẹ, Leisa không hé răng lấy một lời. Sau một trận cãi vã kịch liệt, anh lao ra bến cảng nồng nặc mùi tanh mặn.\nNhững cư dân miền biển với hai mắt cách nhau quá xa đang bày bán những loài cá dị hình, đến từ vực thẳm mà sức người chẳng thể nào với tới.\n\"Này, tránh xa ra một chút, lũ cá này khéo cũng dính lời nguyền y như những thứ đã bắt được nó đấy.\"\nNgười qua đường hạ giọng, chẳng ai muốn nhìn chàng thanh niên tuấn tú mới đến này dính vào rắc rối.\nTheo thói quen, anh mỉm cười với đối phương, nhưng ánh mắt lại bất giác rơi vào chiếc mồi giả u ám, mục nát kia. Chiếc miệng há to của nó đầy rẫy răng nhọn, xấu xí, vặn vẹo, phô trương, một giọng nói trong ảo tưởng đang kể về cuộc đời của vật chết này.\nDưới đáy biển sâu tăm tối, không một tia sáng, nó dụ dỗ, cướp đoạt, dùng đủ mọi thủ đoạn tàn độc. Cơ thể nó là một lồng giam kiên cố, khóa chặt con cháu, người yêu, kẻ thù và con mồi của nó.\nNhững điều tốt đẹp trong đời nó lẽ ra chỉ thoáng qua trong chớp mắt, nhưng nó đã giữ lại tất cả bọn họ. Bọn họ lấy cơ thể nó làm vật chứa, gắn kết chặt chẽ, vĩnh viễn không chia lìa.\nPontos lắc đầu thật mạnh, kinh hoàng nhìn quanh giữa những tiếng ồn ào chói tai văng vẳng bên tai.\nÂm thanh biến mất như thủy triều rút, anh coi tất cả chỉ là một thoáng mất hồn, thầm cười nhạo sự nhạy cảm thái quá của bản thân.\nRồi chẳng hề hay biết mà lao thẳng vào số mệnh đã được định sẵn."
   },
   Item_141206_Desc = {
     Text = "Đừng hỏi tại sao cá lại chạy trên đất liền, đây là Epoyanth.\n\nRơi ra ít nhất {s1} cái"
@@ -5945,25 +5948,7 @@ local Text_Item = readonly({
   Item_143936_Name = {
     Text = "Thái Tuế"
   },
-  Item_143937_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_143937_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_143938_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_143938_Name = {
-    Text = "Văn bản tạm thời"
-  },
   Item_143939_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_143940_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_143940_Name = {
     Text = "Văn bản tạm thời"
   },
   Item_144225_Desc = {
@@ -5975,365 +5960,11 @@ local Text_Item = readonly({
   Item_144225_StoryDesc = {
     Text = "Thái Tuế SR (Văn Bản Tạm Thời)"
   },
-  Item_144226_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144226_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144227_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144227_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144228_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144228_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144229_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144229_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144230_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144230_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144231_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144231_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144232_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144232_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144233_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144233_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144234_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144234_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144235_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144235_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144236_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144236_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144237_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144237_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144238_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144238_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144239_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144239_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144240_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144240_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144241_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144241_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144242_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144242_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144243_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144243_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144244_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144244_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144245_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144245_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144246_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144246_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144247_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144247_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144248_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144248_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144249_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144249_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144250_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144250_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144251_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144251_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144252_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144252_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144253_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144253_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144254_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144254_Name = {
-    Text = "Văn bản tạm thời"
-  },
   Item_144255_Desc = {
     Text = "Mở khóa sau khi nhận được Thể thức tỉnh \"Thái Tuế\""
   },
   Item_144255_Name = {
     Text = "Thái Tuế"
-  },
-  Item_144256_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144256_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144257_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144257_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144258_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144258_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144259_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144259_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144260_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144260_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144261_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144261_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144262_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144262_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144263_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144263_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144264_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144264_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144265_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144265_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144266_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144266_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144267_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144267_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144268_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144268_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144269_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144269_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144270_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144270_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144271_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144271_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144272_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144272_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144273_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144273_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144274_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144274_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144275_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144275_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144276_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144276_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144277_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144277_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144278_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144278_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144279_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144279_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144280_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144280_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144281_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144281_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144282_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144282_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144283_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144283_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144284_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144284_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144285_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144285_Name = {
-    Text = "Văn bản tạm thời"
   },
   Item_144286_Desc = {
     Text = "Đó là linh thức đã thất lạc của ý chí cổ xưa. Misaque thông qua nghi lễ huyền bí để khai sáng linh thức của Thể thức tỉnh, Thể thức tỉnh được khai sáng sẽ vĩnh viễn tăng cường năng lực tinh thần.\nNhận được khi thu thập Thái Tuế trùng lặp, dùng để kích hoạt khởi linh của Thái Tuế."
@@ -6343,84 +5974,6 @@ local Text_Item = readonly({
   },
   Item_144286_StoryDesc = {
     Text = "Nhận được khi thu thập Thái Tuế trùng lặp, dùng để kích hoạt khởi linh của Thái Tuế."
-  },
-  Item_144287_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144287_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144288_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144288_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144289_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144289_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144290_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144290_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144291_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144291_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144292_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144292_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144293_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144293_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144294_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144294_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144295_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144295_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144296_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144296_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144297_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144297_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144298_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144298_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_144299_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_144299_Name = {
-    Text = "Văn bản tạm thời"
   },
   Item_144346_Desc = {
     Text = "Văn bản tạm thời"
@@ -6458,8 +6011,14 @@ local Text_Item = readonly({
   Item_144521_StoryDesc = {
     Text = "Đề tài học kỳ kỳ 36"
   },
+  Item_144522_Desc = {
+    Text = "Có thể nhận được sau khi mua \"Chủ Đề Cốt Lõi\" trong \"Chủ Đề Học Kỳ\".\n\"Con tem giới hạn do Misaque phát hành nội bộ, dường như đang cầu xin mỗi người sưu tập nhận được nó hãy rạch rách nó, xé toạc nó ra.\""
+  },
   Item_144522_Name = {
     Text = "Bộ sưu tập tem thư: Reia"
+  },
+  Item_144522_StoryDesc = {
+    Text = "Chuyên đề học kỳ kỳ 38"
   },
   Item_144523_Name = {
     Text = "Bộ sưu tập tem thư: Yu U Hahi"
@@ -6471,19 +6030,19 @@ local Text_Item = readonly({
     Text = "Bộ sưu tập tem thư: Máu Liên · Shiro"
   },
   Item_145273_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1620 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145273_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145274_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1848 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145274_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145275_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 1440 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145275_Name = {
     Text = "Tế Phẩm Máu Đỏ"
@@ -6504,19 +6063,19 @@ local Text_Item = readonly({
     Text = "Vào ngày đau khổ và thỏa mãn nhất trong cuộc đời Lạc Đan, lưỡi kiếm trong tay nàng như cơn bão lao vào vị thần trước mắt. Thanh đại kiếm cùng thân xác hùng vĩ như hành tinh của Leviathan, cùng nhau vỡ vụn từng mảnh trong cơn bão ấy.\nSau khi trao vương miện đẫm máu cho tên nô lệ của kỵ sĩ đoàn, đổi lại, Lạc Đan chỉ đưa ra một yêu cầu duy nhất: nàng cần một vũ khí mới.\nMang trong lòng sự kính sợ và tôn kính đối với Lạc Đan, vị tân vương ra lệnh lấy xương của Leviathan, đúc cho nàng một đôi đại kiếm vô song. Trong những ngày đêm rèn giũa không ngừng nghỉ của những thợ rèn tài giỏi nhất sáu quốc gia, xương cốt của một vị thần đã chết, được tái sinh trong tay kẻ giết thần.\nMột đối thủ xứng đáng được ghi nhớ đã từng chứng kiến đôi lưỡi kiếm bất diệt này. Chiếc búa lớn của hắn đập vỡ áo giáp và đại kiếm của Lạc Đan, vết nứt lan ra như mạng nhện trên thân kiếm, những mảnh vỡ trắng sữa bắn tung trong không khí màu máu, như ngày nàng đâm vào Leviathan. Hắn tưởng mình đã tìm ra điểm yếu. Rồi, hắn thấy Lạc Đan đứng dậy trước mặt mình, thanh đại kiếm lẽ ra đã vỡ vụn đâm xuyên ngực hắn, hút lấy máu thịt hắn. Những xương mới trào ra từ chỗ vỡ, sắc bén hơn, dày đặc hơn trước. Mặt gãy mọc ra từng đốt, như bụi gai mọc hoang trong đồng nội. Hắn cảm nhận rõ ràng, sinh mệnh của mình đang bị lưỡi kiếm đúc từ xương trắng kia nhai nuốt.\nHóa ra, con quái thú từng nuốt chửng bầu trời sao chưa bao giờ chết. Từ khoảnh khắc khế ước được ký kết, Ngài đã hòa làm một với nàng. Mỗi khi Lạc Đan vung đại kiếm, những gai xương trên thân kiếm bắt đầu nở rộ, dùng những mũi nhọn sắc bén của mình gửi đến đối thủ lời chào tàn nhẫn.\nNó là vũ khí của nàng. Nàng là đôi chân của nó. Nàng và nó, từ đầu đến cuối đều chìm đắm trong cùng một khao khát. Họ bất tử bất diệt, mãi mãi không thỏa mãn.\nChiến trường không bao giờ ngừng nghỉ, là nơi quy về duy nhất của họ."
   },
   Item_145278_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 1512 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145278_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145279_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1680 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145279_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145280_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 1248 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145280_Name = {
     Text = "Tế Phẩm Máu Đỏ"
@@ -6531,49 +6090,49 @@ local Text_Item = readonly({
     Text = "Bão tố tan thành cát bụi. Bão tố chẳng bao giờ quay đầu."
   },
   Item_145282_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 960 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145282_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145283_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1728 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145283_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145284_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1320 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145284_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145285_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1452 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145285_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145286_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 1080 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145286_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145287_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1560 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145287_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145288_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 1152 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145288_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145289_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 2016 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145289_Name = {
     Text = "Tế Phẩm Máu Đỏ"
@@ -6588,19 +6147,19 @@ local Text_Item = readonly({
     Text = "Nhận được khi chuyển đổi từ Lotan: Ngư Thần trùng lặp, dùng để kích hoạt khởi linh của Lotan: Ngư Thần."
   },
   Item_145291_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 1440 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145291_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145292_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 1056 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145292_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145293_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1320 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145293_Name = {
     Text = "Tế Phẩm Máu Đỏ"
@@ -6609,31 +6168,31 @@ local Text_Item = readonly({
     Text = "Lotan: Ngư Thần"
   },
   Item_145295_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 1188 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145295_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145296_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1200 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145296_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145297_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1716 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145297_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145298_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1872 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145298_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145299_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 1440 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145299_Name = {
     Text = "Tế Phẩm Máu Đỏ"
@@ -6645,7 +6204,7 @@ local Text_Item = readonly({
     Text = "Hoàng Hôn Của Ngư Thần"
   },
   Item_145300_StoryDesc = {
-    Text = "Từ ngày ra đời, Ngài đã chìm vào cơn đói vĩnh cửu.\nXương tàn của các ngôi sao vỡ vụn giữa kẽ răng Ngài, tàn tích của các nền văn minh thối rữa trong bụng Ngài. Cơn đói của Ngài là một lời nguyền cổ xưa hơn cả thời gian. Ngài lần lượt nuốt chửng sức mạnh, sai khiến nô lệ diễn trò chơi quyền lực và dục vọng, thế nhưng Ngài chưa bao giờ hiểu rõ ý nghĩa tồn tại của mình là gì.\nCho đến khi người chiến binh mang tên Rotan xuất hiện trước mặt Ngài.\n「Leviathan.」\nNgài không còn nhớ lần cuối cùng nghe thấy tên mình là khi nào. Những vị vua quỳ phục không dám thốt ra nó, những tế sư điên loạn chỉ có thể thay thế bằng những bài thánh ca.\nVậy mà nàng dễ dàng gọi tên Ngài, như thể gọi tên một đối thủ đã chờ đợi từ lâu.\n「Đã đến lúc ngươi ra tay rồi!」\nNgài đã tồn tại mười hai nghìn năm, trong suốt khoảng vĩnh hằng dài đằng đẵng ấy, các hành tinh chỉ là thức ăn, chúng sinh chỉ là kiến cỏ, vô số kẻ mạnh chẳng qua chỉ là trò tiêu khiển nhất thời. Không có gì khiến Ngài cảm thấy no đủ, cũng không có gì khiến Ngài cảm thấy sợ hãi, cho đến ngày hôm nay.\nNgười phàm này, chiến binh này, giơ cao thanh kiếm khổng lồ, lao về phía Ngài như một cơn bão.\nKiếm khổng lồ xé toạc vảy giáp. Bên tai Ngài, vang lên tiếng gầm rú của chính mình khi sinh ra giữa hỗn mang. Lửa giận của Ngài phá hủy các thiên thể, cơn đói của Ngài nuốt chửng tinh vân.\nKiếm khổng lồ chặt đứt vuốt sắc. Ngài hồi tưởng lại, vị「thần minh」mặc bạch sa kia đã đến trước mặt Ngài, tách rời sức mạnh và ý chí của Ngài.\nKhoảnh khắc kiếm khổng lồ đâm xuyên trái tim, Leviathan bật cười.\nMười hai nghìn năm, ý chí đã mất kia, cuối cùng đã trở lại trước mặt Ngài, chặt Ngài ra từng mảnh, chinh phục Ngài, nuốt chửng Ngài. Nàng sẽ dẫn dắt Ngài, bước qua từng vùng lãnh thổ, tiến về biển sao xa hơn, chinh phục từng sự tồn tại hùng mạnh.\nVào ngày đó, con thú hỗn mang cổ xưa được tái sinh. Khoảnh khắc trở về bên nàng, Ngài hoàn toàn hiểu rõ, Ngài và nàng, được sinh ra từ sức mạnh thuần túy, triệt để.\nSức mạnh bản thân, chính là toàn bộ ý nghĩa."
+    Text = "Từ ngày ra đời, Ngài đã chìm vào cơn đói vĩnh cửu.\nXương tàn của các ngôi sao vỡ vụn giữa kẽ răng Ngài, tàn tích của các nền văn minh thối rữa trong bụng Ngài. Cơn đói của Ngài là một lời nguyền cổ xưa hơn cả thời gian. Ngài lần lượt nuốt chửng sức mạnh, sai khiến nô lệ diễn trò chơi quyền lực và dục vọng, thế nhưng Ngài chưa bao giờ hiểu rõ ý nghĩa tồn tại của mình là gì.\nCho đến khi người chiến binh mang tên Rotan xuất hiện trước mặt Ngài.\n\"Leviathan.\"\nNgài không còn nhớ lần cuối cùng nghe thấy tên mình là khi nào. Những vị vua quỳ phục không dám thốt ra nó, những tế sư điên loạn chỉ có thể thay thế bằng những bài thánh ca.\nVậy mà nàng dễ dàng gọi tên Ngài, như thể gọi tên một đối thủ đã chờ đợi từ lâu.\n\"Đã đến lúc ngươi ra tay rồi!\"\nNgài đã tồn tại mười hai nghìn năm, trong suốt khoảng vĩnh hằng dài đằng đẵng ấy, các hành tinh chỉ là thức ăn, chúng sinh chỉ là kiến cỏ, vô số kẻ mạnh chẳng qua chỉ là trò tiêu khiển nhất thời. Không có gì khiến Ngài cảm thấy no đủ, cũng không có gì khiến Ngài cảm thấy sợ hãi, cho đến ngày hôm nay.\nNgười phàm này, chiến binh này, giơ cao thanh kiếm khổng lồ, lao về phía Ngài như một cơn bão.\nKiếm khổng lồ xé toạc vảy giáp. Bên tai Ngài, vang lên tiếng gầm rú của chính mình khi sinh ra giữa hỗn mang. Lửa giận của Ngài phá hủy các thiên thể, cơn đói của Ngài nuốt chửng tinh vân.\nKiếm khổng lồ chặt đứt vuốt sắc. Ngài hồi tưởng lại, vị\"thần minh\"mặc bạch sa kia đã đến trước mặt Ngài, tách rời sức mạnh và ý chí của Ngài.\nKhoảnh khắc kiếm khổng lồ đâm xuyên trái tim, Leviathan bật cười.\nMười hai nghìn năm, ý chí đã mất kia, cuối cùng đã trở lại trước mặt Ngài, chặt Ngài ra từng mảnh, chinh phục Ngài, nuốt chửng Ngài. Nàng sẽ dẫn dắt Ngài, bước qua từng vùng lãnh thổ, tiến về biển sao xa hơn, chinh phục từng sự tồn tại hùng mạnh.\nVào ngày đó, con thú hỗn mang cổ xưa được tái sinh. Khoảnh khắc trở về bên nàng, Ngài hoàn toàn hiểu rõ, Ngài và nàng, được sinh ra từ sức mạnh thuần túy, triệt để.\nSức mạnh bản thân, chính là toàn bộ ý nghĩa."
   },
   Item_145301_Desc = {
     Text = "Hoàn thành Thành Tựu trong hoạt động \"Trò Chơi Của Leviathan\" để nhận được.\n\"Còn ai nữa không!!\""
@@ -6657,49 +6216,49 @@ local Text_Item = readonly({
     Text = "Hoạt động gameplay Lotan: Ngư Thần"
   },
   Item_145302_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 2160 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145302_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145303_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 1404 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145303_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145304_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1980 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145304_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145305_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1800 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145305_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145306_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 1296 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145306_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145307_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi xuống ít nhất 1344 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145307_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145308_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1584 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145308_Name = {
     Text = "Tế Phẩm Máu Đỏ"
   },
   Item_145309_Desc = {
-    Text = "Leviathan sẽ cảm thấy thích thú trước tham vọng và sự lạnh lùng của ngươi, người tham dự thân mến.\n\nRơi ra ít nhất 1584 cái"
+    Text = "Leviathan sẽ hài lòng trước tham vọng và sự lạnh lùng của bạn, Người Tham Dự thân mến.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_145309_Name = {
     Text = "Tế Phẩm Máu Đỏ"
@@ -6748,354 +6307,6 @@ local Text_Item = readonly({
   },
   Item_146539_Name = {
     Text = "Bonus của hành trình điều tra·Bài sao VI"
-  },
-  Item_146668_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146668_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146669_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146669_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146670_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146670_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146671_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146671_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146672_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146672_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146673_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146673_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146674_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146674_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146675_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146675_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146676_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146676_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146677_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146677_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146678_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146678_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146679_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146679_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146680_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146680_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146681_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146681_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146682_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146682_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146683_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146683_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146684_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146684_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146685_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146685_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146686_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146686_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146687_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146687_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146688_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146688_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146689_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146689_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146690_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146690_Name = {
-    Text = "Tên của chìa khóa bạc: nguồn gốc Orci"
-  },
-  Item_146690_StoryDesc = {
-    Text = "Hoạt động gameplay nguồn gốc Orci"
-  },
-  Item_146691_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146691_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146692_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146692_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146693_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146693_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146694_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146694_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146695_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146695_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146696_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146696_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146697_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146697_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146698_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146698_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146699_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146699_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146700_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146700_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146701_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146701_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146702_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146702_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146703_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146703_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146704_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146704_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146705_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146705_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146706_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146706_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146707_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146707_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146708_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146708_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146709_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146709_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146710_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146710_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146711_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146711_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146712_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146712_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146713_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146713_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146714_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146714_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146715_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146715_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146716_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146716_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146717_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146717_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146718_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146718_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146719_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146719_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146720_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146720_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146721_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146721_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146722_Desc = {
-    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
-  },
-  Item_146722_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146872_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146872_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_146947_Desc = {
-    Text = "Sau khi ghi nhớ Mật lệnh này, có thể chọn Kỹ năng chính: \"Chương mới vĩnh viễn\" khi lập đội.\n\nDù hôm qua thế nào, khi mặt trời mọc lên lần nữa, hãy lật sang trang tiếp theo của câu chuyện, đó sẽ lại là một chương hoàn toàn mới."
-  },
-  Item_146947_Name = {
-    Text = "Chương Mới Vĩnh Viễn"
-  },
-  Item_146947_StoryDesc = {
-    Text = "Dù hôm qua thế nào, khi mặt trời lại mọc, hãy lật sang trang tiếp theo của câu chuyện, đó sẽ lại là một trang hoàn toàn mới."
   },
   Item_147220_Desc = {
     Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
@@ -7645,6 +6856,1819 @@ local Text_Item = readonly({
     Text = "Túi Tiền Vàng"
   },
   Item_148484_Name = {Text = "Lông đen"},
+  Item_148637_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148637_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148638_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148638_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148639_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148639_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148640_Desc = {
+    Text = "Huy hiệu huân chương được giấu sâu nhất bên trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị vốn có đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam."
+  },
+  Item_148640_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148641_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148641_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148642_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148642_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148643_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148643_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148644_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148644_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148645_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148645_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148646_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148646_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148647_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148647_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148648_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148648_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148649_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148649_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148650_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148650_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148651_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148651_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148652_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148652_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148653_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148653_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148654_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148654_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148655_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148655_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148656_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148656_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148657_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148657_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148658_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148658_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148659_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148659_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148660_Desc = {
+    Text = "Có thể tăng cường lá chắn và sức mạnh mà Người trang bị gây ra từ \"Bùng nổ\", đồng thời cung cấp thêm lá chắn và sức mạnh khi sử dụng \"phòng thủ\"."
+  },
+  Item_148660_Name = {
+    Text = "Kỵ Sĩ Hướng Dương"
+  },
+  Item_148660_StoryDesc = {
+    Text = "\"Hãy đội vòng hoa ngay ngắn, đây chính là lễ thụ phong của em, tiểu hiệp sĩ thân yêu.\"\nKhi cúc họa mi nở rộ khắp đồng hoang, luôn có những người lính lười biếng mượn danh nghĩa hộ tống để kéo thiếu niên đi dạo nơi này.\nMón đồ trang sức đan từ loài hoa phổ biến nhất Công Quốc Aequidan được nhẹ nhàng đặt lên mái tóc vàng óng.\n\"Các hạ, có lẽ... chúng ta nên đi huấn luyện rồi chăng?\"\nThiếu niên nói vậy, nhưng vẫn ngoan ngoãn chỉnh lại vòng hoa trắng muốt cho ngay ngắn.\nLoài thực vật nhỏ bé này luôn tắm mình trong ánh sáng, tại vương quốc của thiếu niên, nó cũng là biểu tượng của niềm hy vọng.\n\nKhi mở mắt ra lần nữa, những khung cảnh rực rỡ tươi đẹp ấy đã không còn.\nChiến mã hí vang, quân địch khinh khỉnh ùa lên, giữa muôn người nghìn ngựa, cậu chỉ có một thân một mình.\nRồi sau đó, tiếng huyên náo chói tai chợt im bặt——\nThủy triều đen đặc tràn vào linh hồn cậu.\nVang lên ngay sau đó là tiếng ngọn giáo đâm xuyên da thịt xé rách, tiếng máu tươi trào dâng, tiếng kẻ thù than khóc thảm thiết.\nSự khinh miệt trên những gương mặt ấy tan biến không còn tăm tích, thay vào đó là nỗi khiếp sợ và chùn bước ngập tràn trời đất.\nCòn thiếu niên chỉ máy móc vung tay, đâm xuyên, rút ra, rồi lại giơ lên.\nCho đến khi người lính cuối cùng ngã xuống.\nKhói bụi che mờ vô số gương mặt, tàn tích của kẻ chinh phạt và kẻ bị chinh phạt chất đống trên mặt đất, chẳng còn chút khác biệt.\n\nBóng đen quấn lấy sống lưng cậu, cười khẩy: \"Tiếp tục đi chứ. Hãy hạ ngọn giáo của ngươi xuống, thêm một lần nữa.\"\n\"Giữa kẻ bảo hộ và kẻ hủy diệt, vốn dĩ chỉ cách nhau một sợi tơ mong manh. Giờ đây, ngươi đã đưa ra lựa chọn rồi.\"\n\nBóng tối bao trùm bầu trời, máu tươi thấm đẫm đại địa.\nCậu nhìn về phía đồng nội xa xăm——chỉ trong một đêm ngắn ngủi, nơi ấy đã vĩnh viễn mất đi sắc màu của ngày xưa.\nGió thổi tung tà áo thiếu niên, cũng lướt qua trảng cỏ may mắn còn sót lại.\nTrong màn đêm tĩnh lặng, nơi góc khuất mà ngay cả ác quỷ cũng không hề hay biết, một vệt trắng thuần khiết khó nhận ra vẫn vương nơi đáy mắt cậu.\nĐó là đóa cúc họa mi cuối cùng của vương quốc này, âm thầm lớn lên nơi chẳng ai để ý.\nDù đã vấy sắc đỏ thẫm, cành hoa cong gập, nhưng vẫn chưa từng ngã xuống."
+  },
+  Item_148661_Name = {
+    Text = "Ogier: Tử Thệ"
+  },
+  Item_148662_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148662_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148663_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148663_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148664_Desc = {
+    Text = "Đó là linh thức thất lạc của ý chí cổ xưa. Miskatonic thông qua nghi thức thần bí để khai mở linh thức của Kẻ Thức Tỉnh, Kẻ Thức Tỉnh được khai mở sẽ tăng vĩnh viễn năng lực tinh thần.\nThu được thông qua chuyển hóa khi nhận trùng Ogier: Tử Thệ, dùng để kích hoạt Khai Linh của Ogier: Tử Thệ."
+  },
+  Item_148664_Name = {
+    Text = "Tàn Phiến - Ogier: Tử Thệ"
+  },
+  Item_148664_StoryDesc = {
+    Text = "Thu được thông qua chuyển hóa khi nhận trùng Ogier: Tử Thệ, dùng để kích hoạt Khai Linh của Ogier: Tử Thệ."
+  },
+  Item_148665_Desc = {
+    Text = "Vòng mệnh với thuộc tính tỷ lệ chí mạng."
+  },
+  Item_148665_Name = {
+    Text = "Quá Khứ Ám Ảnh"
+  },
+  Item_148665_StoryDesc = {
+    Text = "Dịch bệnh vô danh nuốt chửng thị trấn và làng mạc, những kẻ hiếu chiến thỏa sức tàn sát trong cơn hỗn loạn, bản giao hưởng của sắt và máu sôi sục điên cuồng.\nVì sợ hãi, hay lợi dụng nỗi sợ hãi.\nSợ hãi là kẻ thù vô hình, kẻ thù cổ xưa, kẻ thù chết người.\nChàng là một hiệp sĩ không xứng đáng, chàng đã thua trước nỗi sợ hãi.\n\nThế nhưng lời thề từng trịnh trọng thốt ra vẫn còn vang vọng bên tai, năm này qua tháng khác, xuyên qua quê hương đã trở thành hư vô từ lâu.\n\"Ta sẽ đối xử nhân từ với kẻ yếu, ta sẽ dũng cảm đối mặt với kẻ thù mạnh.\"\nBóng đêm che giấu dấu chân của kẻ hành hung, dòng thác tiếng thét và tiếng khóc nhấn chìm đường phố, đám đông như bầy cừu hoảng loạn.\n\"Ta sẽ không ngần ngại chống lại kẻ ác, ta sẽ chiến đấu vì những ai không thể chiến đấu.\"\nĐầu giáo nhuốm máu, khiên bạc han gỉ, bóng tối mỉm cười thỏa mãn, đàn quạ lượn vòng trên đỉnh đầu, trong đồng tử lóe lên ánh sáng của ác quỷ.\n\"Ta sẽ giúp đỡ những ai cần ta giúp đỡ.\"\n\"Là hắn, hắn đến rồi.\" Người ta thì thầm lầm bầm, nỗi sợ hãi bóp méo khuôn mặt họ, \"Quái vật rỗng ruột, bóng ma báo thù, từ vực thẳm của cái chết trở về, để kéo kẻ thù của hắn xuống đầm lầy đen của oán hận.\"\nLà hắn. Hắn chưa quên, hắn chưa bao giờ quên.\n\nTại sao phải kiên trì? Nếu như vạn vật rồi cũng sẽ tiêu vong, dù là vinh quang hay tín ngưỡng.\nTại sao phải rút lui? Đã biết rằng dù số phận có chế giễu thế nào, con người cũng chỉ có thể quỳ gối mà thuận theo.\nChẳng lẽ chỉ để trung thành với lòng trung thành, dâng hiến cho sự dâng hiến?\nNgười hiệp sĩ cuối cùng của công quốc hỏi một cách vô vọng, linh hồn hoang tàn như thể xác tàn tạ, cặn bã của nỗi sợ hãi tự do chảy tràn, tụ lại thành biển cả của sự hủy diệt.\nNhưng lồng ngực trống rỗng vẫn im lặng không lên tiếng, câu trả lời đã mất vẫn chưa biết nơi đâu."
+  },
+  Item_148666_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148666_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148667_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148667_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148668_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148668_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148669_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148669_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148670_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148670_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148671_Desc = {
+    Text = "Sau khi ghi nhận Lệnh Khóa này, có thể chọn kỹ năng Lệnh Khóa khi lập đội: \"Chương Sử Tái Sinh\".\n\nBất kể hôm qua thế nào, khi mặt trời lại mọc, hãy lật câu chuyện sang trang tiếp theo, đó sẽ lại là một chương hoàn toàn mới."
+  },
+  Item_148671_Name = {
+    Text = "Chương Sử Tái Sinh"
+  },
+  Item_148671_StoryDesc = {
+    Text = "Dù hôm qua thế nào, khi mặt trời lại mọc, hãy lật sang trang tiếp theo của câu chuyện, đó sẽ lại là một trang hoàn toàn mới."
+  },
+  Item_148672_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148672_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148673_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148673_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148674_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148674_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148675_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148675_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148676_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148676_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148677_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148677_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148678_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148678_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148679_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148679_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148680_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148680_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148681_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148681_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148682_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148682_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148683_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148683_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148684_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148684_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148685_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148685_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148686_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148686_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148687_Desc = {
+    Text = "Nhận được khi hoàn thành thành tựu trong sự kiện \"Nếu Vinh Quang Không Còn\".\n\"Đống bùn đen này... đúng là lau kiểu gì cũng không sạch được.\""
+  },
+  Item_148687_Name = {
+    Text = "Nhân Danh Chìa Khóa Bạc: Ogier: Tử Thệ"
+  },
+  Item_148687_StoryDesc = {
+    Text = "Sự Kiện Lối Chơi Ogier: Tử Thệ"
+  },
+  Item_148688_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148688_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148689_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148689_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148690_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148690_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148691_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148691_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148692_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148692_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148693_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148693_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148694_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148694_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148695_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148695_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148696_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148696_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_148697_Desc = {
+    Text = "Mở khóa sau khi nhận được Thể Thức Tỉnh \"Ogier: Tử Thệ\""
+  },
+  Item_148697_Name = {
+    Text = "Ogier: Tử Thệ"
+  },
+  Item_148698_Desc = {
+    Text = "Huy hiệu thụ huân được giấu ở nơi sâu nhất trong áo giáp, là di vật của một vương quốc đã lụi tàn, nay giá trị ban đầu đã hoàn toàn tan biến, chỉ có thể rơi vào túi của thương nhân Tham lam.\n\nRơi ít nhất {s1} cái"
+  },
+  Item_148698_Name = {
+    Text = "Huy hiệu Cựu Nhật"
+  },
+  Item_150480_Name = {Text = "Hoa Hồng"},
+  Item_150810_Desc = {
+    Text = "\"Bao giờ thì những đứa trẻ này mới lớn khôn đây……\""
+  },
+  Item_150810_EmojiName = {
+    Text = "Trồng hoa"
+  },
+  Item_150810_Name = {
+    Text = "Salvador · Trồng hoa"
+  },
+  Item_150810_StoryDesc = {
+    Text = "Chuyên đề học kỳ kỳ 38"
+  },
+  Item_150811_Desc = {
+    Text = "\"Hu hu hu đừng đánh nữa mà!\""
+  },
+  Item_150811_EmojiName = {
+    Text = "Đừng đánh nữa"
+  },
+  Item_150811_Name = {
+    Text = "Người giữ bí mật · Đừng đánh nữa"
+  },
+  Item_150811_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 39"
+  },
+  Item_150812_Desc = {
+    Text = "\"Ngươi dám chống lại người sở hữu Lưỡi kiếm Misaque như ta sao?\""
+  },
+  Item_150812_EmojiName = {Text = "Uy nghiêm"},
+  Item_150812_Name = {
+    Text = "Người giữ bí mật - nữ·Uy nghiêm"
+  },
+  Item_150812_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 40"
+  },
+  Item_150813_Desc = {
+    Text = "\"Cơn lốc xoáy phá hủy ván cờ pha!\""
+  },
+  Item_150813_EmojiName = {
+    Text = "Lốc xoáy"
+  },
+  Item_150813_Name = {
+    Text = "Mouchette·Lốc xoáy"
+  },
+  Item_150813_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 40"
+  },
+  Item_150814_Desc = {
+    Text = "\"Ngươi dám chống lại người sở hữu Lưỡi kiếm Misaque như ta sao?\""
+  },
+  Item_150814_EmojiName = {Text = "Uy nghiêm"},
+  Item_150814_Name = {
+    Text = "Người giữ bí mật - nam·Uy nghiêm"
+  },
+  Item_150814_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 40"
+  },
+  Item_150815_Desc = {
+    Text = "\"Quá đáng lắm rồi, phải đưa tin ngay lập tức.\""
+  },
+  Item_150815_EmojiName = {
+    Text = "Chụp Ảnh"
+  },
+  Item_150815_Name = {
+    Text = "Hanna · Chụp ảnh"
+  },
+  Item_150815_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 39"
+  },
+  Item_150816_Desc = {
+    Text = "\"Ừm… trẫm đang nghe…\""
+  },
+  Item_150816_EmojiName = {
+    Text = "\"Công việc\""
+  },
+  Item_150816_Name = {
+    Text = "tulô·\"Công việc\""
+  },
+  Item_150817_Desc = {
+    Text = "\"Hu hu hu đừng đánh nữa mà!\""
+  },
+  Item_150817_EmojiName = {
+    Text = "Đừng đánh nữa"
+  },
+  Item_150817_Name = {
+    Text = "Người giữ bí mật - nam · Đừng đánh nữa"
+  },
+  Item_150817_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 39"
+  },
+  Item_150818_Desc = {
+    Text = "\"Hãy đến xem số phận ngày hôm nay của ngươi nào.\""
+  },
+  Item_150818_EmojiName = {Text = "Bói toán"},
+  Item_150818_Name = {
+    Text = "Arachne·Bói toán"
+  },
+  Item_150818_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 40"
+  },
+  Item_150819_Desc = {
+    Text = "\"Đoán xem ngươi đã quên mất điều gì nào?\""
+  },
+  Item_150819_EmojiName = {Text = "Tin xấu"},
+  Item_150819_Name = {
+    Text = "\"24\" · Tin xấu"
+  },
+  Item_150819_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 39"
+  },
+  Item_150820_Desc = {
+    Text = "\"Tránh xa thiếp một chút…\""
+  },
+  Item_150820_EmojiName = {
+    Text = "Khinh thường"
+  },
+  Item_150820_Name = {
+    Text = "Tuần · Chê bai"
+  },
+  Item_150820_StoryDesc = {
+    Text = "Chuyên đề học kỳ kỳ 38"
+  },
+  Item_150821_Desc = {
+    Text = "\"Hu hu hu đừng đánh nữa mà!\""
+  },
+  Item_150821_EmojiName = {
+    Text = "Đừng đánh nữa"
+  },
+  Item_150821_Name = {
+    Text = "Người giữ bí mật - nữ · Đừng đánh nữa"
+  },
+  Item_150821_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 39"
+  },
+  Item_150822_Desc = {
+    Text = "\"Ngươi dám chống lại người sở hữu Lưỡi kiếm Misaque như ta sao?\""
+  },
+  Item_150822_EmojiName = {Text = "Uy nghiêm"},
+  Item_150822_Name = {
+    Text = "Người giữ bí mật · Uy nghiêm"
+  },
+  Item_150822_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 40"
+  },
+  Item_150823_Desc = {
+    Text = "\"Được rồi, hiểu rồi, hóa ra là vậy~\""
+  },
+  Item_150823_EmojiName = {
+    Text = "Phỏng vấn"
+  },
+  Item_150823_Name = {
+    Text = "Hanna·Phỏng vấn"
+  },
+  Item_150824_Desc = {
+    Text = "\"Chủ nhân đang làm gì thế?\""
+  },
+  Item_150824_EmojiName = {Text = "Lén nhìn"},
+  Item_150824_Name = {
+    Text = "Lily·Lén nhìn"
+  },
+  Item_150825_Desc = {
+    Text = "\"Ngươi có nghe thấy mình đang nói gì không?\""
+  },
+  Item_150825_EmojiName = {
+    Text = "Không hiểu"
+  },
+  Item_150825_Name = {
+    Text = "Đóa · Không hiểu"
+  },
+  Item_150825_StoryDesc = {
+    Text = "Chuyên đề học kỳ kỳ 38"
+  },
+  Item_150826_Desc = {
+    Text = "\"Chờ đã, cái này là…\""
+  },
+  Item_150826_EmojiName = {
+    Text = "phát hiện"
+  },
+  Item_150826_Name = {
+    Text = "William·phát hiện"
+  },
+  Item_150827_Desc = {
+    Text = "\"Ta sẽ luôn dõi theo ngươi…\""
+  },
+  Item_150827_EmojiName = {Text = "Dõi theo"},
+  Item_150827_Name = {
+    Text = "Toguwaibo·Dõi theo"
+  },
+  Item_151259_Desc = {
+    Text = "Chơi để nhận Điểm tính toán, giữ trên tay để tích lũy tài nguyên hồi phục Sinh lực và điên cuồng, đồng thời cung cấp một lần Sự phục sinh — vòng mệnh tổng hợp."
+  },
+  Item_151259_Name = {
+    Text = "Từ tối đến tối"
+  },
+  Item_151259_StoryDesc = {
+    Text = "Hỡi người đang chìm sâu trong giấc ngủ tăm tối, xin hãy lắng nghe lời triệu thỉnh của ta.\n\nThế giới ngươi từng sinh sống đã bị bóng tối mang tên lãng quên xâm chiếm, dấu vết ngươi từng tồn tại đang bị sự hỗn độn vô thanh nuốt chửng và xóa nhòa.\n\nDù là trong quá khứ xa xăm, thuở hồng hoang khi lục địa còn chưa sinh ra, hay thời khắc cận kề ngay trước mắt, trong suốt hơn ba trăm năm sau trận Đại Hồng Thủy, làn sóng ngầm đen tối không nơi nào không tới, không nơi nào không tràn qua. Linh hồn ngươi bị làn triều đen gột rửa, để lại những giọt chất lỏng màu bạc lấp lánh.\n\nĐó là ánh sáng dẫn lối phía trước.\n\nChúng ta cầu nguyện sự thức tỉnh của ngươi, cầu nguyện mối liên kết giữa ngươi và những người tiên phong, cầu nguyện ánh huy hoàng nơi linh hồn ngươi đúc thành nền móng cho tiến trình văn minh, vượt qua bóng tối để đạt tới bất hủ.\n\nNguyện chìa khóa bạc dẫn đường cho chúng ta."
+  },
+  Item_151262_Desc = {
+    Text = "Sau khi mở khóa, hoàn thành tất cả nhiệm vụ \"Tái Sinh Từ Bóng Tối\" có thể nhận thêm phần thưởng sau"
+  },
+  Item_151262_Name = {
+    Text = "Tái Sinh Từ Bóng Tối"
+  },
+  Item_151334_Desc = {
+    Text = "Sau khi mua, có thể nhận tất cả phần thưởng đúng hạn"
+  },
+  Item_151334_Name = {
+    Text = "Phù Thủy Lúc Nửa Đêm"
+  },
+  Item_151337_Desc = {
+    Text = "Có thể nhận trong \"Phù Thủy Lúc Nửa Đêm\".\n\"Thời không là từng bong bóng hình cầu rất nhỏ. Cấm chọc vỡ bong bóng nhỏ này do Thần Cóc @2 thổi ra, nếu không độc dược của phù thủy sẽ cho ngươi biết tay.\""
+  },
+  Item_151337_Name = {
+    Text = "Cấm gõ cửa"
+  },
+  Item_151337_StoryDesc = {
+    Text = "Sự kiện đặt trước phiên bản V2.6.2"
+  },
+  Item_151409_Desc = {
+    Text = "Văn bản tạm thời.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong sự kiện điều tra \"Văn bản tạm thời\"."
+  },
+  Item_151409_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_151695_Desc = {
+    Text = "Sau khi ghi nhận Mật lệnh này, có thể chọn Kỹ năng chính khi bố trí đội hình: \"Cái Ác Từ Màn Đêm\".\nNgài sẽ cất tiếng cười quái dị lúc đêm xuống. Ngài nói, tình yêu là liều thuốc độc khiến ruột gan người ta thối rữa."
+  },
+  Item_151695_Name = {
+    Text = "Cái Ác Từ Màn Đêm"
+  },
+  Item_151695_StoryDesc = {
+    Text = "Sau khi trời tối, Ngài phát ra tiếng cười khục khục quái dị. Ngài nói, tình yêu là liều thuốc độc khiến ruột gan người ta thối rữa."
+  },
+  Item_151696_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151696_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151697_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151697_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151698_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151698_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151699_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151699_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151700_Desc = {
+    Text = "Một thẻ chỉ thị, có thể giúp bạn biết kỹ năng của mình trong trận đấu. Bạn là Vua Cóc Đen âm u, kinh dị, sau khi bị buộc tội có thể cùng một nhân vật khác đồng quy vu tận. Chắc vậy."
+  },
+  Item_151700_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151701_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151701_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151702_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151702_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151703_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151703_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151704_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151704_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151705_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151705_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151706_Desc = {
+    Text = "Mở khóa sau khi nhận được Thể thức tỉnh \"Vivian\""
+  },
+  Item_151706_Name = {Text = "Vivian"},
+  Item_151707_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151707_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151708_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151708_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151709_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151709_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151710_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151710_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151711_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151711_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151712_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151712_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151713_Desc = {
+    Text = "Một thẻ chỉ thị, có thể giúp bạn biết kỹ năng của mình trong trận đấu. Bạn là mỹ nhân cóc quyến rũ mê hồn, có thể tâm đầu ý hợp với một nhân vật khác vào ban đêm, khiến đối phương vì bạn mà tuẫn tình. Chắc vậy."
+  },
+  Item_151713_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151714_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151714_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151715_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151715_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151716_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151716_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151717_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151717_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151718_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151718_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151719_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151719_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151720_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151720_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151721_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151721_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151722_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151722_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151723_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151723_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151724_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151724_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151725_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151725_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151726_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151726_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151727_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151727_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151728_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151728_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151729_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151729_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151730_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151730_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151731_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151731_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151732_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151732_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151733_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151733_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151734_Desc = {
+    Text = "Một thẻ chỉ thị, có thể giúp bạn biết kỹ năng của mình trong trận đấu. Bạn là Vua Cóc Trắng tàn bạo vô độ, có thể chủ động chọn một nhân vật khác để cùng đồng quy vu tận. Chắc vậy."
+  },
+  Item_151734_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151735_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151735_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151736_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151736_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151737_Desc = {
+    Text = "Có thể tăng hiệu quả hồi máu cố định của Xói mòn và Bùng nổ do Người trang bị gây ra, đồng thời nhận được lượng lớn Sức mạnh tạm thởi khi Người trang bị kích hoạt Bùng nổ."
+  },
+  Item_151737_Name = {
+    Text = "Câu Đố Của Tiên Tri"
+  },
+  Item_151737_StoryDesc = {
+    Text = "Vivian không thuộc về tộc người này, nàng đã biết điều đó từ rất sớm. Đầu óc họ xoay chuyển quá chậm, lo lắng quá nhiều, nàng có lẽ có thể xử lý những mối quan hệ rối rắm này, nhưng những thứ đó là... tầm thường nhất, tầm thường nhất, tầm thường nhất.\nThỉnh thoảng, trong đầu nàng lại nảy ra những ý tưởng kỳ diệu: thế giới là một chiếc nồi nấu khổng lồ, còn mọi thứ khác đều là nguyên liệu để nấu thuốc ma. Chúng sẽ chưng cất ra danh dự, đông kết thành lịch sử, hòa trộn thành tình yêu, cho đến cuối cùng, trải qua thời gian dài đằng đẵng, ủ nên vị đắng vĩnh hằng.\nNếu không thì vì sao mọi điều vui vẻ đều có hại, còn muốn nhận được phần thưởng tốt đẹp thì thường phải trải qua gian khổ khó tưởng tượng?\nTrên đời chỉ có giấc ngủ ngọt ngào đáng tin cậy là phần thưởng dễ đạt được nhất đối với mọi sinh vật.\nVì vậy khi thần điện chọn nàng, nàng chẳng hề ngạc nhiên.\nNàng vốn không muốn tiếp xúc với con người đến thế, nên tất nhiên sẽ dùng năng lực của Ngài để tạo ra quả đắng.\nThuốc linh dược hoặc thuốc độc, chọn một bên, rồi một lần trong đời, ngươi có thể chọn bên còn lại.\n\"Đây là cơ hội chỉ có một lần trong đời đấy nhé.\"\n\"Tiên Tri\" ẩn trong bóng tối phát ra tiếng cười khúc khích.\n——Nàng chọn thuốc linh dược.\n\"Tiên Tri\" bị buộc phải chia sẻ sức mạnh với nàng nhảy phốc vào lòng nàng, tức đến kêu oang oang.\n\"Ngươi lừa ta! Đồ tiểu lừa đảo lòng dạ không thẳng thắn! Với cái tính âm trầm sau lưng của ngươi, lẽ ra ngươi phải không do dự chọn thuốc độc, cả đời đi trên con đường khám phá điều cấm kỵ ngày càng xa, trở thành một phù thủy đáng sợ khiến người người khiếp vía, rồi tình cờ gặp được sự cứu rỗi của linh hồn, cảm động sâu sắc, cuối cùng dùng cơ hội duy nhất trong đời để ủ thuốc linh dược cứu người.\"\n\"Rồi ta sẽ nói cho ngươi biết, cơ hội này là giả, khiến ngươi và Ngài đều chết trong tuyệt vọng, rõ ràng phải là như vậy mới đúng!\"\n\"Vậy thực ra dù ta chọn bên nào, cũng chỉ có thể ủ thuốc độc?\"\n\"Đương nhiên không phải, đây là một bản khế ước thật sự, ngay cả ta cũng không thể phá vỡ.\"\n\"Vậy... thực ra ta cũng không có cơ hội ủ thuốc độc một lần nào sao?\"\n\"Tiên Tri\" không nói gì. Ồ, Ngài vẫn có cơ hội: một người cả đời ủ thuốc linh dược, khi cuối cùng quyết định kết tinh một phần vị đắng.\nĐó chắc chắn sẽ là một lọ thuốc độc tuyệt vời."
+  },
+  Item_151738_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151738_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151739_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151739_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151740_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151740_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151741_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151741_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151742_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151742_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151743_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151743_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151744_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151744_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151745_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151745_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151746_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151746_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151747_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151747_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151748_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151748_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151749_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151749_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151750_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151750_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151751_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151751_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151752_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151752_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151753_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151753_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151754_Desc = {
+    Text = "Đó là linh thức thất lạc của ý chí cổ xưa. Misaque thông qua nghi thức thần bí để khai mở linh thức của Thể thức tỉnh, Thể thức tỉnh được khai mở sẽ vĩnh viễn tăng cường năng lực tinh thần.\nChuyển đổi nhận được khi nhận trùng Vivian, dùng để kích hoạt khởi linh của Vivian."
+  },
+  Item_151754_Name = {
+    Text = "Mảnh vỡ · Vivian"
+  },
+  Item_151754_StoryDesc = {
+    Text = "Nhận được khi sở hữu trùng lặp Vivian, dùng để kích hoạt khởi linh của Vivian."
+  },
+  Item_151755_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151755_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151756_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151756_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151757_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151757_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151758_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151758_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151759_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151759_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151760_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151760_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151761_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151761_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151762_Desc = {
+    Text = "Đạt được thành tựu khi hoàn thành sự kiện \"Và Rồi Chẳng Còn Ai\".\n\"Không có tạp vụ thật là tuyệt, mình đi ngủ luôn.\""
+  },
+  Item_151762_Name = {
+    Text = "Tên của chìa khóa bạc: Vivian"
+  },
+  Item_151762_StoryDesc = {
+    Text = "Sự kiện lối chơi Vivian"
+  },
+  Item_151763_Desc = {
+    Text = "Vòng mệnh với thuộc tính tỷ lệ chí mạng."
+  },
+  Item_151763_Name = {
+    Text = "Công Chúa Và Hốc Cây"
+  },
+  Item_151763_StoryDesc = {
+    Text = "Zvil không thích Vivian, từ cái tên không lên nổi mặt bàn của nàng, đến chuyện nàng sinh trước mình vài năm, huống chi là tính cách hai mặt mà nàng ghét cay ghét đắng.\nZvil không sao hiểu nổi sao mình lại có một người chị như vậy. Dù thỉnh thoảng Zvil nghe thấy Vivian lẩm bẩm than phiền trong phòng sau những buổi giao tiếp cường độ cao, nhưng phần lớn thời gian, Vivian đối với mọi người đều dịu dàng thân thiết, dịu dàng thân thiết đến thế, trừ mình ra.\n\"Zvil——em gái yêu quý của chị.\"\nZvil đang giãy giụa điên cuồng như một con nhện nhảy ngu ngốc, bị Vivian dùng một tay xách ra khỏi hốc cây. Nàng tức đến đỏ bừng mặt, quay đầu lại gào lên với Vivian.\n\"Em không đi nghe mấy bài học khó hiểu đó nữa, một chữ cũng không! Dù sao chị cũng lớn tuổi nhất, lại thông minh nhất, còn em đến cuối cùng chỉ có thể tìm một cái hốc cây cũ nát trên vùng đất nhỏ của mình, ngoài ăn và chơi bùn, thì chỉ ngủ cả đời, vậy sao em không bắt đầu từ bây giờ?\"\n\"Vì em không thể chỉ vì không học được cùng lượng kiến thức như chị ở cùng độ tuổi mà nổi giận, em cũng không thể cướp mất lý tưởng cuộc đời của chị.\"\nZvil trợn tròn mắt.\n\"Chui vào hốc cây là việc em muốn làm, còn chị từ năm 4 tuổi đã hứng thú với những sắc lệnh thuế và luật pháp rồi. Chị đã lén dùng bao nhiêu tiền may sắm của mình để chi cho những người dân thường đó? Chị thật lòng yêu họ, còn em thật lòng thấy phiền họ.\"\n\"Đương nhiên, đừng nghĩ chị sẽ thiên vị em. Nếu em muốn chiếc vương miện nặng chết đi được kia... các em, mỗi người phải gặm bao nhiêu sách, chịu bao nhiêu khổ, đều như nhau.\"\n\"Nhưng chị sẽ dốc toàn lực, dạy hết mọi kiến thức chị đã học cho các em, bảo vệ các em, phụ tá các em, cho đến khi cha mẹ cần các em ngồi lên vị trí đó, và ngày người phù hợp nhất trong số các em cũng đã sẵn sàng.\"\n\"Đến ngày đó, chị sẽ hài lòng viên mãn, không chút nghỉ ngơi chui thẳng vào hốc cây của chị, không bao giờ ra nữa, còn các em phải đúng hạn đặt tất cả những thứ chị cần ở cửa hang, rồi cút đi thật xa.\"\n……\nNhiều năm sau, Zvil rời quê hương, cuối cùng vẫn cùng thần dân của mình tái lập một quốc gia nhỏ bé, không được ghi lại trong bất kỳ cuốn sách nào.\nThỉnh thoảng vào buổi chiều thu, nàng nhìn chằm chằm hốc cây trong rừng mà thất thần.\nNàng luôn cảm thấy mình đã quên điều gì đó. Đương nhiên, thứ sức mạnh màu đen kia đã khiến mọi người quên đi quốc gia đó, và tất cả những người còn ở lại trong cung điện ấy.\nNàng đã quên một vị công chúa tên là Vivian.\nVivian là vị công chúa tệ nhất thế giới.\nNàng thông minh, duyên dáng, phóng khoáng.\nVivian là vị công chúa tốt nhất thế giới.\nNàng thô lỗ, lười biếng, tự ý làm theo ý mình.\nVivian đã tự nấu mình thành một nồi canh."
+  },
+  Item_151764_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151764_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151765_Name = {Text = "Vivian"},
+  Item_151766_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151766_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151767_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151767_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151768_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151768_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151769_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151769_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151770_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151770_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151771_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151771_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151772_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151772_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_151773_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Mỹ Nhân Cóc quyến rũ mê hồn; ban đêm, bạn có thể tâm đầu ý hợp với một nhân vật khác, khiến đối phương vì bạn mà chết theo. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151773_Name = {
+    Text = "Dấu Ấn Cóc Xinh Đẹp"
+  },
+  Item_151774_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151774_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151775_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc trắng tàn bạo, ngang ngược; bạn có thể chủ động chọn một nhân vật khác để cùng chết. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151775_Name = {
+    Text = "Dấu Ấn Cóc Trắng"
+  },
+  Item_151776_Desc = {
+    Text = "Một thẻ chỉ thị giúp xác định kỹ năng của bạn trong trận đấu. Bạn là Vua Cóc đen u ám, kinh dị; sau khi bị tố cáo, bạn có thể cùng chết với một nhân vật khác. Chắc vậy.\n\nTối thiểu rơi ra {s1} cái"
+  },
+  Item_151776_Name = {
+    Text = "Dấu Ấn Cóc Đen"
+  },
+  Item_152378_Desc = {
+    Text = "Sau khi ghi chép Mật lệnh này, có thể chọn Kỹ năng chính: \"Văn bản tạm thời\" khi lập đội.\n\nVăn bản tạm thời"
+  },
+  Item_152378_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152378_StoryDesc = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152379_Desc = {
+    Text = "Có thể nhận được trong \"Văn bản tạm thời\".\n\"Văn bản tạm thời\""
+  },
+  Item_152379_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152379_StoryDesc = {
+    Text = "Hoạt động mua trước phiên bản V2.7"
+  },
+  Item_152380_Desc = {
+    Text = "Sau khi mua, có thể nhận tất cả phần thưởng đúng hạn"
+  },
+  Item_152380_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152665_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152665_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152666_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152666_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152667_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152667_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152668_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152668_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152669_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152669_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152670_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152670_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152671_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152671_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152672_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152672_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152673_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152673_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152674_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152674_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152675_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152675_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152676_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152676_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152677_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152677_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152678_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152678_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152679_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152679_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152680_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152680_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152681_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152681_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152682_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152682_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152683_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152683_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152684_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152684_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152685_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152685_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152686_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152686_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152687_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152687_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152688_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152688_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152689_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152689_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152690_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152690_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152691_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152691_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152692_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152692_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152693_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152693_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152694_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152694_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152695_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152695_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152696_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152696_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152697_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152697_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152698_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152698_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152699_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152699_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152700_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152700_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152701_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152701_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152702_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152702_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152703_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152703_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152704_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152704_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152705_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152705_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152706_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152706_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152707_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152707_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152708_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152708_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152709_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152709_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152710_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152710_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152711_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152711_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152712_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152712_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152713_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152713_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152714_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152714_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152715_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152715_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152716_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152716_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152717_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152717_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152718_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152718_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152719_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_152719_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_152843_Name = {
+    Text = "Hôm qua không phai mờ:Vanda"
+  },
+  Item_152844_Name = {
+    Text = "Hôm qua không phai mờ:Arachne"
+  },
+  Item_152845_Name = {
+    Text = "Hôm qua không phai mờ:Wenkel"
+  },
+  Item_152846_Name = {
+    Text = "Hôm qua không phai mờ:Đào Đen Đá"
+  },
+  Item_152847_Name = {
+    Text = "Hôm qua không phai mờ:Jenkin"
+  },
+  Item_152848_Name = {
+    Text = "Hôm qua không phai mờ: Clementine"
+  },
+  Item_152849_Name = {
+    Text = "Hôm qua không phai mờ:Erika"
+  },
+  Item_152850_Name = {
+    Text = "Hôm qua không phai mờ: Cas-tơ-lơ"
+  },
+  Item_152851_Name = {
+    Text = "Hôm qua không phai mờ:Ôrla"
+  },
+  Item_152852_Desc = {
+    Text = "Nhận được sau khi mua \"Đề tài cốt lõi\" trong \"Đề tài học kỳ\".\n\"Mọi người, hãy nhìn kỹ lá cờ của tôi, theo tôi dẫn đường!\""
+  },
+  Item_152852_Name = {
+    Text = "Hôm qua không phai mờ:Crépésant"
+  },
+  Item_152852_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 40"
+  },
+  Item_152853_Desc = {
+    Text = "Nhận được sau khi mua \"Đề tài cốt lõi\" trong \"Đề tài học kỳ\".\n\"Đã nhiều lần, bạn muốn bắt chuyện với cô gái trên cột buồm này, nhưng cuối cùng chẳng nhận được hồi đáp nào. Cô ấy luôn lặng lẽ ngắm nhìn nơi xa, có lẽ đang hồi tưởng quá khứ, có lẽ đang suy ngẫm—rốt cuộc, ước nguyện có ý nghĩa gì?\""
+  },
+  Item_152853_Name = {
+    Text = "Hôm qua không phai mờ:Hilaster"
+  },
+  Item_152853_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 39"
+  },
+  Item_152854_Name = {
+    Text = "Hôm qua không phai mờ:Kasia"
+  },
+  Item_152855_Name = {
+    Text = "Hôm qua không phai mờ: Hamlin"
+  },
+  Item_152856_Desc = {
+    Text = "Nhận được sau khi mua \"Đề tài cốt lõi\" trong \"Đề tài học kỳ\".\n\"A— tôi đang luyện giọng, như vậy sẽ luôn giữ được Trạng thái tốt nhất, sẵn sàng cất tiếng hát bất cứ lúc nào.\""
+  },
+  Item_152856_Name = {
+    Text = "Hôm qua không phai mờ:tinkerer"
+  },
+  Item_152857_Desc = {
+    Text = "Nhận được sau khi mua \"Đề tài cốt lõi\" trong \"Đề tài học kỳ\".\n\"Ngài có muốn xem điệu múa mới tôi biên đạo không?\""
+  },
+  Item_152857_Name = {
+    Text = "Hôm qua không phai mờ:Liz"
+  },
+  Item_152857_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 41"
+  },
+  Item_152859_Name = {
+    Text = "Bộ sưu tập tem thư: Ô Ryta"
+  },
+  Item_152860_Name = {
+    Text = "Bộ sưu tập tem thư: Pháp Luân Tư"
+  },
+  Item_152861_Name = {
+    Text = "Bộ sưu tập tem thư: Goliath"
+  },
+  Item_152862_Name = {
+    Text = "Bộ sưu tập tem thư: Hilaster"
+  },
+  Item_152863_Name = {
+    Text = "Bộ sưu tập tem thư: sơn"
+  },
+  Item_152864_Desc = {
+    Text = "Nhận được sau khi mua \"Đề tài cốt lõi\" trong \"Đề tài học kỳ\".\n\"Tem bưu chính phiên bản giới hạn phát hành nội bộ Misaque. Đáng tiếc, một mảnh giấy mỏng manh như thế này sẽ chẳng thể xảy ra biến đổi gì—chẳng hạn như mọc thêm mang cho hoàn chỉnh hơn.\""
+  },
+  Item_152864_Name = {
+    Text = "Bộ sưu tập tem thư: Kẻ khắc sét"
+  },
+  Item_152864_StoryDesc = {
+    Text = "Đề tài học kỳ đợt 40"
+  },
+  Item_152865_Name = {
+    Text = "Bộ sưu tập tem thư: Miriam"
+  },
+  Item_152909_Desc = {
+    Text = "\"Tôi đã ghi lại toàn bộ nội dung ngài phản hồi, sẽ lập tức chuyển đến phòng công vụ của Đại học Misag!\""
+  },
+  Item_152909_Name = {
+    Text = "Hanna·Bản ghi phỏng vấn"
+  },
+  Item_152909_StoryDesc = {
+    Text = "Liên kết Discord"
+  },
+  Item_152951_Desc = {
+    Text = "Sau khi mở khóa, hoàn thành tất cả nhiệm vụ \"Thấu hiểu tâm hồn\" để nhận thêm các phần thưởng sau"
+  },
+  Item_152951_Name = {
+    Text = "Nhà Giải Phẫu Linh Hồn"
+  },
+  Item_152952_Desc = {
+    Text = "Vòng mệnh chiến thuật dụ kẻ địch tấn công để nhận hiệu ứng tăng cường thẻ bài, đồng thời thu thập mẫu vật của chúng để chế tạo Mật lệnh."
+  },
+  Item_152952_Name = {
+    Text = "Phòng Khám Của Imago"
+  },
+  Item_152952_StoryDesc = {
+    Text = "Màn mưa và bóng đêm cùng bao bọc thành Lentiennam, một thám tử cấp thấp đến nỗi ai cũng có thể thấy đã gõ cửa căn phòng này. Anh được lệnh đến điều tra nghi phạm, nhưng chỉ trong chớp mắt, đã ngồi sẵn bên bàn.\nÁnh đèn vàng vọt hắt lên tường, để lại bóng côn trùng với xúc tu run rẩy.\n\"Bác sĩ, ông biết không? Thực ra tôi chẳng hề muốn thi hành nhiệm vụ này... Nhưng tôi vẫn đến, vì chính bản thân tôi, không phải vì cái đám chết tiệt kia... Đúng, chắc chắn là vậy!\"\nBụi phốt pho rơi xuống, lấp lánh dưới ánh sáng, như mảnh vụn của linh hồn, lại giống vụn bánh quy thấm đầy đường.\n\"Thằng súc sinh cấp trên của tôi nói việc lần này đơn giản, lần nào nó cũng nói vậy. Lần trước nó nói thế, cộng sự của tôi chết; lần trước nữa nó nói thế, tôi gãy hai cái xương sườn!\"\nBướm nhẹ nhàng lượn lờ, lúc lên lúc xuống nhảy múa, vì nó khao khát được tâm sự, khao khát được giải phóng, khao khát được giải thoát.\n\"Haha, tôi đã thẩm vấn biết bao nghi phạm tự xưng có nỗi khổ riêng, họ oán trách tôi, gầm thét, cầu xin được khoan dung, nhưng ai biết được nỗi đau của tôi? Bác sĩ, tôi biết ông thần thông quảng đại, xin ông, hãy lắng nghe tôi thêm chút nữa đi——\"\nBốp. Khi nó bay lên đỉnh cao nhất, lại bị lưỡi dao vô hình đâm rách cánh, hóa thành vĩnh hằng. Vào khoảnh khắc đẹp đẽ như thế, nó trở thành tác phẩm nghệ thuật quý hiếm nhất nơi này, mang tên \"Nỗi Khổ Của Ai Đó\", chẳng nhà sưu tầm nào muốn bỏ qua nó.\nClementine chỉ mỉm cười lắng nghe. Bệnh nhân đang tuôn trào không hề hay biết, những suy nghĩ bị chôn sâu trong lòng hắn, hoặc vốn chưa từng nảy sinh, đều đã bị vắt kiệt sạch sẽ.\nCũng như hắn không biết, vẻ mặt méo mó và tiếng gào sụp đổ lúc này đang bị đông cứng lại, để người trước mặt lặp đi lặp lại thưởng thức, nhấm nháp.\n……\n\"Thật là khoảng thời gian vui vẻ, nếu đồng nghiệp của anh cũng có nỗi khổ tương tự, cũng có thể bảo họ đến tìm tôi nhé.\"\nNgày hôm đó, trong phòng khám tâm lý của Clementine thêm một con bướm tiêu bản mới, đặc biệt, nhưng nó sẽ không phải con cuối cùng. Tủ trưng bày được chạm khắc tinh xảo vẫn còn nhiều chỗ trống, có thể lấp đầy thêm nữa, thêm nữa——\nKẻ săn mồi ngồi bên bàn, đôi mắt thỏa mãn hơi híp lại. Nàng muốn thưởng thức nỗi đau này thật lâu. Không cần nàng cố ý dụ dỗ, con người vẫn tự mình đem những cảm xúc ngọt như mật đưa đến trước mặt nàng, thậm chí quên hẳn mục đích ban đầu khi đến đây.\nMưa vẫn rơi, che lấp biết bao âm thanh khác thường, nhưng tiếng côn trùng phá kén vang lên giòn giã, tiếng vo ve gọi hỗn mang vẫn đúng hẹn vang lên, đan xen trên bầu trời cả thành phố, thành bản giao hưởng thuộc riêng nàng và đồng tộc của nàng. Mỗi tiêu bản đều là một khúc ca ngâm nga nỗi đau."
+  },
+  Item_153731_Desc = {
+    Text = "Mở khóa sau khi nhận được Thể thức tỉnh \"Thần Vương·Tulô\""
+  },
+  Item_153731_Name = {
+    Text = "Thần Vương·Tulô"
+  },
+  Item_153732_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153732_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153733_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153733_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153734_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153734_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153735_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153735_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153736_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153736_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153737_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153737_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153738_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153738_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153739_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153739_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153740_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153740_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153741_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153741_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153742_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153742_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153743_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153743_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153744_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153744_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153745_Desc = {
+    Text = "Vòng mệnh với thuộc tính cấp độ sạc chìa khóa bạc."
+  },
+  Item_153745_Name = {
+    Text = "Thần Vương·TulôSR(văn bản tạm thời)"
+  },
+  Item_153745_StoryDesc = {
+    Text = "Thần Vương·TulôSR(văn bản tạm thời)"
+  },
+  Item_153746_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153746_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153747_Name = {
+    Text = "Thần Vương·Tulô"
+  },
+  Item_153748_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153748_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153749_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153749_Name = {
+    Text = "Tên của chìa khóa bạc:Thần Vương·Tulô"
+  },
+  Item_153749_StoryDesc = {
+    Text = "Sự kiện lối chơi Thần Vương·Tulô"
+  },
+  Item_153750_Name = {
+    Text = "Thần Vương·Tulô"
+  },
+  Item_153751_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153751_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153752_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153752_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153753_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153753_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153754_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153754_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153755_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153755_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153756_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153756_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153757_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153757_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153758_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153758_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153759_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153759_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153760_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153760_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153761_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153761_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153762_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153762_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153763_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153763_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153764_Desc = {
+    Text = "Đó là linh thức thất lạc của ý chí cổ xưa. Misaque dùng nghi thức thần bí để khai mở linh thức của Thể thức tỉnh; Thể thức tỉnh được khai mở sẽ vĩnh viễn tăng cường năng lực tinh thần.\nNhận được khi chuyển đổi vật phẩm lúc nhận trùng Thần Vương·Tulô, dùng để kích hoạt khởi linh của Thần Vương·Tulô."
+  },
+  Item_153764_Name = {
+    Text = "Mảnh vỡ·Thần Vương·Tulô"
+  },
+  Item_153764_StoryDesc = {
+    Text = "Nhận được khi chuyển đổi vật phẩm trùng lặp của Thần Vương·Tulô, dùng để kích hoạt khởi linh của Thần Vương·Tulô."
+  },
+  Item_153765_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153765_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153766_Desc = {
+    Text = "tạm thời\n\nRơi ra ít nhất {s1} cái"
+  },
+  Item_153766_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153963_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_153963_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_154106_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Item_154122_Desc = {
+    Text = "Kẹo lễ hội được làm đặc biệt hình dạng bí ngô, bên trong nhân trộn lẫn nhiều loại nhân khác nhau, được cho là có cơ hội nếm thử hương vị cực kỳ kỳ quái."
+  },
+  Item_154122_Name = {
+    Text = "Kẹo bí ngô vị lạ"
+  },
   Item_20124_Name = {
     Text = "Ảnh chung"
   },
@@ -7733,11 +8757,9 @@ local Text_Item = readonly({
     Text = "Kinh nghiệm gấp đôi"
   },
   Item_23731_Desc = {
-    Text = "Qua \"Giấc mơ thám hiểm\" và \"đối đầu pha\", bạn có thể nhận được kinh nghiệm của Người Giữ Gìn. Mỗi ngày, bạn có thể nhận tối đa {s1} điểm thông qua con đường này, hôm nay đã nhận được {s2} điểm."
+    Text = "Nhận được thông qua \"Thám Hiểm Huyễn Cảnh\" và \"Đối Kháng\". Mỗi ngày, bạn có thể nhận tối đa {s1} EXP thông qua cách này, hôm nay đã nhận được {s2} EXP."
   },
-  Item_23731_Name = {
-    Text = "Kinh nghiệm"
-  },
+  Item_23731_Name = {Text = "EXP"},
   Item_23899_Desc = {
     Text = "Mặc định"
   },
@@ -8004,10 +9026,10 @@ local Text_Item = readonly({
     Text = "Hộp Thăng Cấp Bậc Đầu"
   },
   Item_34699_Desc = {
-    Text = "Có thể nhìn thấy cửa sổ xoắn ốc của mảnh vỡ định mệnh. Dùng để đổi bánh xe định mệnh. \nVàng, đất hiếm, Bạc... so với số mệnh kỳ vọng, thì không có vật liệu nào đắt hơn cũng trở nên không đáng kể. \nKhi sử dụng có thể chọn 1 \"Hình thức xoay chuyển\", bánh xe định mệnh đã thức tỉnh trong các sự kiện trước và thức tỉnh trong các sự kiện bánh xe định mệnh hiện tại SSR."
+    Text = "Một chiếc cửa sổ xoắn ốc mở ra những mảnh vụn của định mệnh.\n Vàng, Bạc, đất hiếm,... chúng bỗng trở nên chẳng có giá trị gì khi so với hoài bão của bánh xe định mệnh. \n Khi sử dụng, có thể chọn 1 Luân Mệnh SSR bất kì trong \"Luân Chuyển Dòng Mệnh\", các sự kiện Luân Mệnh SSR giới hạn cũ và sự kiện Luân Mệnh SSR đang diễn ra."
   },
   Item_34699_Name = {
-    Text = "Lõi Hồi Sức Mệnh Vận"
+    Text = "Lõi Luân Mệnh"
   },
   Item_34700_Desc = {
     Text = "Hộp gỗ trang trí tinh xảo, chứa vật liệu thăng cấp trung cấp. \n Bộ đồ được Phòng Hậu cần chuẩn bị công phu, kết hợp kỹ lưỡng, phù hợp cho những điều tra viên và Người Giữ Gìn cần một số tài nguyên trong thời gian ngắn."
@@ -8046,10 +9068,10 @@ local Text_Item = readonly({
     Text = "Bổ sung kỹ năng trung cấp"
   },
   Item_34706_Desc = {
-    Text = "Vật có cộng hưởng với linh hồn. Dùng để thức tỉnh các người đánh thức cụ thể.\nCó thể là hình dáng của nó, có thể là chất liệu của nó—— đồ vật lạnh lẽo này có thể xuyên qua bức màn, kéo tinh thần đang ngủ say vào thực tại.\nKhi sử dụng có thể chọn 1 cái từ\"Nghiên cứu cõi\", người đánh thức của những sự kiện nhân vật trong quá khứ và hiện tại."
+    Text = "Là một vật phẩm cộng hưởng với linh hồn.\n Có thể là nhờ hình dạng, cũng có thể là nhờ chất liệu mà chính vật thể lạnh lẽo này có thể phóng qua tấm màn đang ngủ say của Thể Thức Tỉnh, rồi kéo linh thức đó về với thực tại. \n Khi sử dụng, có thể chọn 1 Thể Thức Tỉnh bất kì thuộc \"Nghiên Cứu Giới Vực\", các sự kiện Thể Thức Tỉnh giới hạn cũ và sự kiện Thể Thức Tỉnh đang diễn ra."
   },
   Item_34706_Name = {
-    Text = "Lõi Trở Lại Linh Hồn"
+    Text = "Lõi Thức Tỉnh"
   },
   Item_34723_Desc = {
     Text = "Đạo cụ nhận được sau khi hoàn thành \"bí ẩn kịch bản\" hoặc hoàn thành Thành tựu hoạt động trong sự kiện \"câu chuyện ma thuật\", dùng để đổi trong \"cửa hàng kịch bản ma thuật\". \nCảm hứng thoáng chốc biến mất, như những vì sao băng bay qua bầu trời đêm. Điều khác biệt là bạn có cách để giữ nó mãi mãi."
@@ -8058,7 +9080,7 @@ local Text_Item = readonly({
     Text = "Cảm hứng phiêu bạt"
   },
   Item_34724_Desc = {
-    Text = "Các hạt cảm xúc Dispersi trong trường quay tạm thời, khi chạm vào dường như nghe thấy tiếng cười vui vẻ của những đứa trẻ.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong hoạt động \"Kịch Bản Mê Hoặc\" và đặc phái ký lục \"Phép Màu Của Câu Chuyện\".\nCó thể nhận được bằng cách hoàn thành thành tích trong hoạt động giới hạn \"Phép Màu Của Câu Chuyện\"."
+    Text = "Hạt cảm xúc Dispersi trong trường quay tạm thời, khi chạm vào dường như nghe thấy tiếng cười sảng khoái của lũ trẻ.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong lối chơi sự kiện \"Kịch Bản Mê Tư\" và hồ sơ đặc phái \"Phép Thuật Của Câu Chuyện\".\nCó thể nhận được bằng cách hoàn thành thành tựu trong sự kiện giới hạn thời gian \"Phép Thuật Của Câu Chuyện\"."
   },
   Item_34724_Name = {
     Text = "Trái tim của sự diễn xuất"
@@ -8082,28 +9104,28 @@ local Text_Item = readonly({
     Text = "Câu chuyện chứa đựng phép thuật, Francis từng nói như vậy với Lily. \n Khi đó, cô sẽ ngồi bên cửa sổ với cuốn sách kể chuyện trong tay, ánh nắng đầu hè làm cho áo blouse trắng hơi ấm lên, tỏa ra hương thơm ấm áp dịu dàng. \n Cô ấy nói với giọng điệu nhẹ nhàng, từ tốn, nhưng đêm qua, sự tập trung lâu dài vào ca phẫu thuật đã tích lũy quá nhiều mệt mỏi, câu chuyện chưa đến hồi kết, Francis đã chìm vào giấc ngủ say. \n Lily chưa bao giờ trách mẹ vì gương mặt mệt mỏi của mẹ dựa vào bệ cửa sổ lại khiến cô cảm thấy an tâm đến vậy. \n\n Giờ đây, phim đã thay thế sách vở để mang lại câu chuyện và phép thuật, giống như những cuộn phim mới thay thế những cuộn phim bị hỏng do sự bất cẩn của trẻ em, giống như những người bạn mới đang thay thế những khoảnh khắc nghỉ ngơi ấm áp và đau thương trong quá khứ. \n Nhưng những ký ức bị chôn giấu vẫn như những cuộn phim đã bị lộ, ngủ yên trong một góc nào đó không ai biết đến, mặc dù không bao giờ thấy ánh sáng mặt trời, vẫn tỏa sáng rực rỡ."
   },
   Item_34908_Desc = {
-    Text = "Bào tử đã làm sai điều gì lần nữa, chúng chỉ muốn có một ngôi nhà. \n Nhộng và các bào tử lân cận. Được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực thịt máu."
+    Text = "Các bào tử đã làm gì sao? Họ chỉ đơn giản muốn một ngôi nhà mà thôi. \n Kén nhộng và các bào tử bao quanh. Được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_34908_Name = {
-    Text = "Aglomerat bao tử"
+    Text = "Kén Nhộng Bào Tử"
   },
   Item_34909_Desc = {
-    Text = "Họ hẹn gặp để cùng thực hiện cuộc thảm sát, vào mùa xuân khi hải bách hợp nở rộ. \n Dựa trên hóa thạch hải bách hợp. Được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực biển sâu."
+    Text = "Họ đã hẹn với nhau. Họ đã hứa sẽ cùng nhau thảm sát vào mùa xuân khi hoa huệ biển nở rộ. \n Dựa trên hóa thạch của huệ biển cổ đại. Được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hải Vực."
   },
   Item_34909_Name = {
-    Text = "Yuin-ta Baekhop"
+    Text = "Huệ Biển Uinta"
   },
   Item_34910_Desc = {
-    Text = "Trong một số vũ trụ song song, nó sở hữu lực lượng hủy diệt thiên địa. \n Đến từ khoáng tinh ở vùng nhiệt đới xa xôi, được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong siêu không gian giới vực."
+    Text = "Ở một vũ trụ song song, nó đã hủy diệt cả một hành tinh. \n Là khoáng thạch tinh khiết từ vùng nhiệt đới xa xôi, được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_34910_Name = {
-    Text = "Sao của Yucatán"
+    Text = "Thiên Thạch Yucatan"
   },
   Item_34911_Desc = {
-    Text = "Cánh vỗ có thể giúp tạo ra lốc xoáy, hoặc làm người ta bị dị ứng phấn hoa. \nBầy bướm pha lê. Được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Chỉ là một đôi cánh, nhưng khi vỗ có thể hô biến ra lốc xoáy càn quét, thảm họa vô biên, hoặc chỉ là dị ứng phấn hoa. \nLà một bầy bướm pha lê bí ẩn. Được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hỗn Mang."
   },
   Item_34911_Name = {
-    Text = "Tinh thể hỗn loạn"
+    Text = "Đàn Bướm Hỗn Mang"
   },
   Item_35140_Desc = {
     Text = "Đạo cụ dùng để trao đổi trong \"Cửa Hàng Kịch Bản Ma Thuật\".\nCảm hứng thoáng qua, như ngôi sao băng vụt qua bầu trời đêm. Điều khác biệt là, bạn có cách để giữ nó mãi mãi.\nÍt nhất nhận được:\nCảm hứng phiêu bạt* {s1}\nCó xác suất thấp hơn để nhận thêm Cảm hứng phiêu bạt."
@@ -8331,13 +9353,13 @@ local Text_Item = readonly({
     Text = "Đó là một giấc mơ ảo ảnh ngắn ngủi, nhẹ nhàng và mềm mại, không bao giờ được lưu lại trên phim, nhưng luôn tồn tại trong ký ức của mỗi người chụp ảnh."
   },
   Item_36863_Desc = {
-    Text = "Chạm vào nó, ta bước lên một chuyến phiêu lưu kì thú. Ôm lấy nó, ta chìm vào những giấc mơ không tưởng. \nThiết bị dùng để bảo quản bạc thô sơ. Dùng để mở khóa các màn Thâm Nhập Tiềm Thức hoặc Nhiệm Vụ Đặc Biệt."
+    Text = "Một thiết bị đặc biệt được thiết kế từ vật liệu kỳ lạ, dùng để đặt lại toàn bộ nâng cấp của Thể Thức Tỉnh và Luân Mệnh.\n Nó sẽ rửa sạch những vết nhơ trong tâm trí, những vết sẹo trong tâm hồn, trả lại mọi thứ về điểm khởi đầu. \nDùng để mở chức năng đặt lại cho Thể Thức Tỉnh hoặc Luân Mệnh."
   },
   Item_36863_Name = {
-    Text = "Ranh Giới Thực Tại"
+    Text = "Nguyên Điểm Thời Gian"
   },
   Item_36889_Desc = {
-    Text = "Hạt cảm xúc Dispersi trong Cambrian, khi chạm vào dường như ngửi thấy mùi rượu vang đỏ và tro tàn cháy bỏng.\nDùng để nâng cao cộng hưởng của người giữ bí mật trong hoạt động \"Thành phố trong hồ\".\nCó thể nhận được qua phần thưởng thành tích trong sự kiện giới hạn \"Đại tiệc bùng cháy\"."
+    Text = "Hạt cảm xúc Dispersi ở Cambrian, khi chạm vào dường như ngửi thấy mùi rượu vang đỏ và tro tàn bốc cháy.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong lối chơi sự kiện \"Thành Phố Trong Hồ\".\nCó thể nhận được bằng cách hoàn thành thành tựu trong sự kiện giới hạn thời gian \"Đại Yến Bốc Cháy\"."
   },
   Item_36889_Name = {
     Text = "Trái tim hưởng lạc"
@@ -8892,7 +9914,7 @@ local Text_Item = readonly({
     Text = "Đêm bùng phát mô phỏng"
   },
   Item_44174_Desc = {
-    Text = "Các hạt cảm xúc Dispersi trong Đền thánh, khi chạm vào dường như nghe thấy lời cầu nguyện và Thầm thì của ai đó.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong hoạt động \"Con Đường Đền Thánh\" và đặc phái ký lục \"Màu máu\".\nCó thể nhận được bằng cách hoàn thành thành tích trong hoạt động giới hạn \"Người Chăn Dắt Linh Hồn\"."
+    Text = "Hạt cảm xúc Dispersi trong Đền thánh, khi chạm vào dường như có thể nghe thấy lời cầu nguyện và Thầm thì của ai đó.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong lối chơi sự kiện \"Con Đường Đền Thánh\" và hồ sơ đặc phái \"Màu máu\".\nCó thể nhận được bằng cách hoàn thành thành tựu trong sự kiện giới hạn thời gian \"Người Chăn Dắt Linh Hồn\"."
   },
   Item_44174_Name = {
     Text = "Trái tim sám hối"
@@ -8967,10 +9989,10 @@ local Text_Item = readonly({
     Text = "Chuyến điều tra phần thưởng đặc biệt Ⅵ"
   },
   Item_44809_Desc = {
-    Text = "Trong thời gian làm nhiệm vụ, bạn có thể đăng ký chương trình đại lý thử thách hàng ngày. \nTrình bày chứng từ đại lý để nhận phần thưởng huấn luyện hàng ngày. \nLưu ý, xin đừng vắng mặt lâu trong thử thách, để tránh quên kỹ năng chiến đấu."
+    Text = "Chạm vào nó, ta bước lên một chuyến phiêu lưu kì thú. Ôm lấy nó, ta chìm vào những giấc mơ không tưởng. \nThiết bị dùng để bảo quản bạc thô sơ. Dùng để mở khóa các màn Thâm Nhập Tiềm Thức hoặc Nhiệm Vụ Đặc Biệt."
   },
   Item_44809_Name = {
-    Text = "Chứng từ đại lý"
+    Text = "Ranh Giới Thực Tại"
   },
   Item_44832_Desc = {
     Text = "Vòng mệnh có thuộc tính là dấu đen rơi."
@@ -9204,7 +10226,7 @@ local Text_Item = readonly({
     Text = "Định mệnh của Bạc Khô"
   },
   Item_45297_StoryDesc = {
-    Text = "<Bold:Cá Tuyết Bạc 24>\nMỗi lần đi qua nhà hàng cá chiên đó, tôi không thể không muốn hét lên. \nTại sao những con cá tuyết bạc bị thương luôn là nạn nhân? Chúng tôi thậm chí không phải là cá tuyết thật! \nThịt chắc, hương vị thơm ngon có phải là lỗi của chúng tôi không? \n\n<Bold:Mèo 24>\nHúp húp... Meo, meo meo (tán thành)! \n\n<Bold:Cá Tuyết Bạc 24>\nTại Vương quốc Leo, mỗi phút có một con cá tuyết bạc chết một cách thảm thương, trở thành món ăn của con người. \nĐúng vậy, trong khoảng thời gian chúng ta nói chuyện, đã có 10 con cá tuyết bạc anh dũng hy sinh. \nĐúng 10 con! Cha Thượng Đế, Ngài có nghe thấy tiếng kêu thảm thiết của chúng không? \n\n<Bold:Mèo 24>\nƯm... Meo? Meo meo meo, meo meo (ở đâu)? \n\n<Bold:Cá Tuyết Bạc 24>\nChỉ là một phép ẩn dụ thôi, ngốc ạ. Dù bạn có hơi ngốc nghếch, nhưng bạn có một trái tim vàng, có thể vượt qua bản năng thú tính và sự thiển cận của mèo. \nNghe này, tôi có một kế hoạch, cần bạn cùng tôi thực hiện... \n\n—— Trích từ《Sự cố nổ nhà hàng cá John Đại》·Tóm tắt hồ sơ: Lời khai B-03. Do bệnh viện tâm thần Bethlehem thời kỳ đó quá tải, nghi phạm đã bị từ chối tiếp nhận, và sau 23 ngày giam giữ tại tháp Lentiennam được thả ra."
+    Text = "<Bold:Cá Tuyết Bạc 24>\nMỗi lần đi qua nhà hàng cá chiên đó, tôi không thể không muốn hét lên. \nTại sao những con cá tuyết bạc bị thương luôn là nạn nhân? Chúng tôi thậm chí không phải là cá tuyết thật! \nThịt chắc, hương vị thơm ngon có phải là lỗi của chúng tôi không? \n\n<Bold:Mèo 24>\nHúp húp... Meo, meo meo (tán thành)! \n\n<Bold:Cá Tuyết Bạc 24>\nTại Vương quốc Leo, mỗi phút có một con cá tuyết bạc chết một cách thảm thương, trở thành món ăn của con người. \nĐúng vậy, trong khoảng thời gian chúng ta nói chuyện, đã có 10 con cá tuyết bạc anh dũng hy sinh. \nĐúng 10 con! Cha Thượng Đế, Ngài có nghe thấy tiếng kêu thảm thiết của chúng không? \n\n<Bold:Mèo 24>\nƯm... Meo? Meo meo meo, meo meo (ở đâu)? \n\n<Bold:Cá Tuyết Bạc 24>\nChỉ là một phép ẩn dụ thôi, ngốc ạ. Dù bạn có hơi ngốc nghếch, nhưng bạn có một trái tim vàng, có thể vượt qua bản năng thú tính và sự thiển cận của mèo. \nNghe này, tôi có một kế hoạch, cần bạn cùng tôi thực hiện... \n\n—— Trích từ\"Sự cố nổ nhà hàng cá John Đại\"·Tóm tắt hồ sơ: Lời khai B-03. Do bệnh viện tâm thần Bethlehem thời kỳ đó quá tải, nghi phạm đã bị từ chối tiếp nhận, và sau 23 ngày giam giữ tại tháp Lentiennam được thả ra."
   },
   Item_45298_Desc = {
     Text = "Ghi lại lệnh khóa này, bạn có thể chọn kỹ năng lệnh khóa: \"Bài thơ dâng mùa xuân\". \n\nHãy nhận lấy bài thơ này, bài thơ mà mùa xuân dâng tặng cho khu vườn.\nTrong sức sống hoang vắng của chúng ta, những bông hồng đang nở rộ với sắc đỏ thắm."
@@ -10369,7 +11391,7 @@ local Text_Item = readonly({
     Text = "Puzzle Ký Ức α"
   },
   Item_47304_Desc = {
-    Text = "Các hạt cảm xúc Dispersi trong bảo tàng sáp, khi chạm vào dường như nhìn thấy những giọt nước mắt, dải ruy băng đỏ và Lentiennam trong sương mù.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong hoạt động \"Mã Hóa Ký Ức\" và đặc phái ký lục \"Sự Phân Liệt Bình Yên\".\nCó thể nhận được bằng cách hoàn thành thành tích trong hoạt động giới hạn \"Đa Trọng Chữa Lành\"."
+    Text = "Hạt cảm xúc Dispersi trong bảo tàng sáp, khi chạm vào dường như nhìn thấy nước mắt, ruy băng đỏ và Lentiennam trong sương mù.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong lối chơi sự kiện \"Mã Hóa Ký Ức\" và hồ sơ đặc phái \"Phân Hạch Yên Bình\".\nCó thể nhận được bằng cách hoàn thành thành tựu trong sự kiện giới hạn thời gian \"Trị Liệu Đa Tầng\"."
   },
   Item_47304_Name = {
     Text = "Trái tim phân chia"
@@ -10423,7 +11445,7 @@ local Text_Item = readonly({
     Text = "Khóa điều trị củng cố giải ly"
   },
   Item_48115_Desc = {
-    Text = "Đừng bao giờ nghi ngờ Thượng đế, 《Hình học Cơ bản》 và đơn thuốc của bác sĩ. \n Đây là phương pháp đảm bảo sức khỏe tinh thần và thể chất của Người Giữ Gìn, được cung cấp giới hạn trong thời gian 「Chữa Lành Đa Tầng」."
+    Text = "Đừng bao giờ nghi ngờ Thượng đế, \"Hình học Cơ bản\" và đơn thuốc của bác sĩ. \n Đây là phương pháp đảm bảo sức khỏe tinh thần và thể chất của Người Giữ Gìn, được cung cấp giới hạn trong thời gian \"Chữa Lành Đa Tầng\"."
   },
   Item_48115_Name = {
     Text = "Chương trình phục hồi giải ly"
@@ -11342,7 +12364,7 @@ local Text_Item = readonly({
     Text = "nước mắt của người thờ cúng"
   },
   Item_52069_Desc = {
-    Text = "Hạt cảm xúc Dispersi trong Lemuria, khi chạm vào dường như nghe thấy tiếng cầu nguyện và than khóc của ai đó.\nDùng để nâng cao cộng hưởng của người giữ bí mật trong hoạt động \"Sự ra đời Thần Quốc\".\nCó thể nhận được qua phần thưởng thành tích trong sự kiện giới hạn \"Hiến tế vực thẳm\"."
+    Text = "Hạt cảm xúc Dispersi ở Lemuria, khi chạm vào dường như có thể nghe thấy lời cầu nguyện và tiếng than khóc của ai đó.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong lối chơi sự kiện \"Sự Ra Đời Của Thần Quốc\".\nCó thể nhận được bằng cách hoàn thành thành tựu trong sự kiện giới hạn thời gian \"Hiến tế vực thẫm\"."
   },
   Item_52069_Name = {
     Text = "Trái tim thành kính"
@@ -12387,7 +13409,7 @@ local Text_Item = readonly({
     Text = "Hoạt động đặt trước trên Steam"
   },
   Item_54472_Desc = {
-    Text = "\"À à... Hôm nay mặt biển cũng thật chói lọi... Hả, ngươi bảo đó là phản chiếu của ánh sáng ta phát ra sao?\""
+    Text = "Nhận được sau khi mua \"Đề tài cốt lõi\" trong \"Đề tài học kỳ\".\n\"A... Mặt biển hôm nay cũng rực rỡ quá... Gì cơ, anh bảo đó là bóng phản chiếu ánh sáng do tôi phát ra à?\""
   },
   Item_54472_Name = {
     Text = "Tên chìa khóa bạc: Pháp Luân Tư"
@@ -12621,10 +13643,10 @@ local Text_Item = readonly({
     Text = "Bản ghi đề tài đợt 12"
   },
   Item_54578_Desc = {
-    Text = "Khi nhận được kinh nghiệm của Người Giữ Gìn, sẽ nhận thêm 20% kinh nghiệm của Người Giữ Gìn. Nhiều hiệu ứng sẽ lấy giá trị cao nhất, không thể chồng chất. \n\nTheo báo cáo \"Ảnh hưởng tinh thần của nguồn lỏng\", những cá nhân tham gia công việc trích xuất nguồn lỏng sẽ biểu hiện sự tăng cường nhất định về năng lượng, trí tuệ và các khía cạnh khác sau khi công việc kết thúc. Thời gian trích xuất càng lâu, lượng nguồn lỏng trích xuất càng nhiều, hiệu quả càng rõ ràng. \nNgay cả khi chỉ là những hạt tản mát, sức mạnh chứa đựng trong nguồn lỏng vẫn không thể coi thường."
+    Text = "Nhận thêm 20% EXP. Nếu có trùng hiệu ứng, sẽ tính giá trị cao nhất. Không cộng dồn.\nCác nghiên cứu cho thấy những cá nhân tham gia việc trích xuất Bạc Tinh Chất sẽ thể hiện năng lực tăng cường về hiệu suất làm việc và trí tuệ. Thời gian trích xuất, lượng Bạc Tinh Chất được tạo ra sẽ là yếu tố quan trọng nhất.\nNgay cả khi chỉ là những hạt vụn, sức mạnh chứa đựng trong Bạc Tinh Chất vẫn vô cùng đáng gờm."
   },
   Item_54578_Name = {
-    Text = "Lời ca ngợi tối cao · Ⅱ"
+    Text = "Ân Điển Tối Cao  Ⅱ"
   },
   Item_54579_Desc = {
     Text = "Dấu hiệu danh phận chỉ có một số ít Người Giữ Gìn mới có thể sở hữu. \n Khi trích xuất nguồn lỏng, sẽ có những hạt nhỏ bay lượn khắp nơi. Không biết vì lý do gì, chúng đặc biệt yêu thích những đồ vật bằng kim loại, khiến dấu hiệu danh phận mà Người Giữ Gìn đeo trên mình trở nên nhuốm màu bạc mềm mại. \n Người ta nói rằng những dấu ấn như vậy có tác dụng đặc biệt."
@@ -12636,16 +13658,16 @@ local Text_Item = readonly({
     Text = "Khung avatar tích lũy nạp"
   },
   Item_54580_Desc = {
-    Text = "Khi nhận được kinh nghiệm của Người Giữ Gìn, sẽ nhận thêm 30% kinh nghiệm của Người Giữ Gìn. Nhiều hiệu ứng sẽ lấy giá trị cao nhất, không thể chồng chéo. \n\nTheo báo cáo \"Ảnh hưởng tinh thần của nguồn lỏng\", những cá nhân tham gia vào công việc trích xuất nguồn lỏng sẽ thể hiện mức độ tăng cường nhất định về năng lượng, trí tuệ, v.v. Sau khi thời gian trích xuất càng lâu, lượng nguồn lỏng trích xuất càng nhiều, hiệu quả càng rõ rệt. \nNgay cả khi chỉ là những hạt tỏa ra, sức mạnh tiềm ẩn của nguồn lỏng vẫn không thể xem nhẹ."
+    Text = "Nhận thêm 30% EXP. Nếu có trùng hiệu ứng, sẽ tính giá trị cao nhất. Không cộng dồn.\nCác nghiên cứu cho thấy những cá nhân tham gia việc trích xuất Bạc Tinh Chất sẽ thể hiện năng lực tăng cường về hiệu suất làm việc và trí tuệ. Thời gian trích xuất, lượng Bạc Tinh Chất được tạo ra sẽ là yếu tố quan trọng nhất.\nNgay cả khi chỉ là những hạt vụn, sức mạnh chứa đựng trong Bạc Tinh Chất vẫn vô cùng đáng gờm."
   },
   Item_54580_Name = {
-    Text = "Lời ca ngợi tối cao·Ⅲ"
+    Text = "Ân Điển Tối Cao Ⅲ"
   },
   Item_54581_Desc = {
-    Text = "Khi nhận được kinh nghiệm của Người Giữ Gìn, sẽ nhận thêm 10% kinh nghiệm của Người Giữ Gìn. Nhiều hiệu ứng sẽ lấy giá trị cao nhất, không thể chồng chất.\n\nTheo báo cáo \"Ảnh hưởng tâm linh của nguồn lỏng\", những cá nhân tham gia vào công việc trích xuất nguồn lỏng sẽ thể hiện một mức độ tăng cường nhất định về năng lượng, trí tuệ và các khía cạnh khác sau khi công việc kết thúc. Thời gian trích xuất càng dài, lượng nguồn lỏng trích xuất càng nhiều, hiệu ứng càng rõ rệt.\nNgay cả khi chỉ là những hạt tản mát, sức mạnh chứa đựng trong nguồn lỏng vẫn không thể xem thường."
+    Text = "Nhận thêm 10% EXP. Nếu có trùng hiệu ứng, sẽ tính giá trị cao nhất. Không cộng dồn.\nCác nghiên cứu cho thấy những cá nhân tham gia việc trích xuất Bạc Tinh Chất sẽ thể hiện năng lực tăng cường về hiệu suất làm việc và trí tuệ. Thời gian trích xuất, lượng Bạc Tinh Chất được tạo ra sẽ là yếu tố quan trọng nhất.\nNgay cả khi chỉ là những hạt vụn, sức mạnh chứa đựng trong Bạc Tinh Chất vẫn vô cùng đáng gờm."
   },
   Item_54581_Name = {
-    Text = "Lời ca ngợi tối cao Ⅰ"
+    Text = "Ân Điển Tối Cao Ⅰ"
   },
   Item_54582_Desc = {
     Text = "Dấu hiệu nhận dạng của Người Giữ Gìn, kín đáo và thuận tiện để giấu kín."
@@ -12657,28 +13679,28 @@ local Text_Item = readonly({
     Text = "Khung ảnh đại diện mặc định"
   },
   Item_54592_Desc = {
-    Text = "Khi nhận được kinh nghiệm của Người Giữ Gìn, sẽ nhận thêm 75% kinh nghiệm của Người Giữ Gìn. Khi có nhiều hiệu ứng, chỉ lấy giá trị cao nhất, không thể chồng chéo. \n\nTheo báo cáo \"Ảnh hưởng tinh thần của nguồn lỏng\", những cá nhân tham gia vào công việc trích xuất nguồn lỏng sẽ thể hiện sự tăng cường nhất định về năng lượng, trí tuệ, v.v. sau khi công việc kết thúc. Thời gian trích xuất càng dài, lượng nguồn lỏng trích xuất càng nhiều, hiệu quả càng rõ rệt. \nNgay cả khi chỉ là những hạt tản mát, sức mạnh chứa đựng trong nguồn lỏng vẫn không thể coi thường."
+    Text = "Nhận thêm 75% EXP. Nếu có trùng hiệu ứng, sẽ tính giá trị cao nhất. Không cộng dồn.\nCác nghiên cứu cho thấy những cá nhân tham gia việc trích xuất Bạc Tinh Chất sẽ thể hiện năng lực tăng cường về hiệu suất làm việc và trí tuệ. Thời gian trích xuất, lượng Bạc Tinh Chất được tạo ra sẽ là yếu tố quan trọng nhất.\nNgay cả khi chỉ là những hạt vụn, sức mạnh chứa đựng trong Bạc Tinh Chất vẫn vô cùng đáng gờm."
   },
   Item_54592_Name = {
-    Text = "Lời ca ngợi tối cao ·Ⅵ"
+    Text = "Ân Điển Tối Cao Ⅵ"
   },
   Item_54593_Desc = {
-    Text = "Khi nhận được kinh nghiệm của Người Giữ Gìn, sẽ nhận thêm 100% kinh nghiệm của Người Giữ Gìn. Nếu có nhiều hiệu ứng, chỉ lấy giá trị cao nhất, không thể chồng chéo. \n\n Theo báo cáo 《Ảnh hưởng tinh thần của nguồn lỏng》, những cá nhân tham gia vào công việc trích xuất nguồn lỏng sẽ thể hiện một mức độ tăng cường nhất định về năng lượng, trí tuệ, v.v. Sau thời gian trích xuất càng lâu, lượng nguồn lỏng trích xuất càng nhiều, hiệu ứng càng rõ rệt. \n Dù chỉ là những hạt tản mát, sức mạnh ẩn chứa trong nguồn lỏng vẫn không thể xem thường."
+    Text = "Nhận thêm 100% EXP. Nếu có trùng hiệu ứng, sẽ tính giá trị cao nhất. Không cộng dồn.\nCác nghiên cứu cho thấy những cá nhân tham gia việc trích xuất Bạc Tinh Chất sẽ thể hiện năng lực tăng cường về hiệu suất làm việc và trí tuệ. Thời gian trích xuất, lượng Bạc Tinh Chất được tạo ra sẽ là yếu tố quan trọng nhất.\nNgay cả khi chỉ là những hạt vụn, sức mạnh chứa đựng trong Bạc Tinh Chất vẫn vô cùng đáng gờm."
   },
   Item_54593_Name = {
-    Text = "Lời ca ngợi tối cao·Ⅶ"
+    Text = "Ân Điển Tối Cao Ⅶ"
   },
   Item_54594_Desc = {
-    Text = "Khi nhận được kinh nghiệm của Người Giữ Gìn, sẽ nhận thêm 45% kinh nghiệm của Người Giữ Gìn. Khi có nhiều hiệu ứng, chỉ tính giá trị cao nhất, không thể chồng chất.\n\nTheo báo cáo về ảnh hưởng tinh thần của nguồn lỏng, những cá nhân tham gia vào công việc trích xuất nguồn lỏng sẽ thể hiện sự tăng cường nhất định về năng lượng, trí tuệ và các khía cạnh khác sau khi công việc kết thúc. Thời gian trích xuất càng dài, lượng nguồn lỏng trích xuất được càng nhiều, hiệu quả càng rõ rệt.\nNgay cả khi chỉ là những hạt tỏa ra, sức mạnh chứa đựng trong nguồn lỏng vẫn không thể bị xem nhẹ."
+    Text = "Nhận thêm 45% EXP. Nếu có trùng hiệu ứng, sẽ tính giá trị cao nhất. Không cộng dồn.\nCác nghiên cứu cho thấy những cá nhân tham gia việc trích xuất Bạc Tinh Chất sẽ thể hiện năng lực tăng cường về hiệu suất làm việc và trí tuệ. Thời gian trích xuất, lượng Bạc Tinh Chất được tạo ra sẽ là yếu tố quan trọng nhất.\nNgay cả khi chỉ là những hạt vụn, sức mạnh chứa đựng trong Bạc Tinh Chất vẫn vô cùng đáng gờm."
   },
   Item_54594_Name = {
-    Text = "Lời ca ngợi tối cao·Ⅳ"
+    Text = "Ân Điển Tối Cao Ⅳ"
   },
   Item_54595_Desc = {
-    Text = "Khi nhận được kinh nghiệm của Người Giữ Gìn, sẽ nhận thêm 60% kinh nghiệm của Người Giữ Gìn. Khi có nhiều hiệu ứng, chỉ lấy giá trị cao nhất, không thể chồng chéo. \n\nTheo báo cáo 《Tác động tinh thần của nguồn lỏng》,các cá nhân tham gia vào công việc trích xuất nguồn lỏng sẽ thể hiện một mức độ tăng cường nhất định về năng lượng, trí tuệ, v.v. sau khi hoàn thành công việc. Thời gian trích xuất càng lâu, lượng nguồn lỏng trích xuất càng nhiều, hiệu ứng càng rõ rệt. \nNgay cả khi chỉ là những hạt tán xạ, sức mạnh chứa đựng trong nguồn lỏng vẫn không thể xem thường."
+    Text = "Nhận thêm 60% EXP. Nếu có trùng hiệu ứng, sẽ tính giá trị cao nhất. Không cộng dồn.\nCác nghiên cứu cho thấy những cá nhân tham gia việc trích xuất Bạc Tinh Chất sẽ thể hiện năng lực tăng cường về hiệu suất làm việc và trí tuệ. Thời gian trích xuất, lượng Bạc Tinh Chất được tạo ra sẽ là yếu tố quan trọng nhất.\nNgay cả khi chỉ là những hạt vụn, sức mạnh chứa đựng trong Bạc Tinh Chất vẫn vô cùng đáng gờm."
   },
   Item_54595_Name = {
-    Text = "Lời ca ngợi tối cao·Ⅴ"
+    Text = "Ân Điển Tối Cao Ⅴ"
   },
   Item_55126_Desc = {
     Text = "Nỗi tiếc thương là ngôn ngữ của hoa cát cánh. \nBài thơ được tìm thấy trong tro tàn của khu vườn, dùng để đổi chỗ vật tư tại \"Vườn Hoa Cát Cánh\"."
@@ -12699,367 +13721,367 @@ local Text_Item = readonly({
     Text = "thơ văn u uất"
   },
   Item_55129_Desc = {
-    Text = "Ngọn lửa đã tắt, Tàn tro rải đầy mặt đất, nơi từng nở đầy hoa hồng.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong hoạt động \"Chuyện Cũ Trong Vườn\" và đặc phái ký lục \"Nơi Trú Ngụ Của Hoa Hồng\".\nCó thể nhận được bằng cách hoàn thành thành tích trong hoạt động giới hạn \"Trước Khi Sự tàn phai Trong mùa xuân\"."
+    Text = "Ngọn lửa lớn đã tắt, đầy đất Tàn tro rơi xuống nơi từng nở rộ hoa hồng.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong lối chơi sự kiện \"Chuyện Cũ Vườn Hoa\" và hồ sơ đặc phái \"Nơi Cư Trú Của Hoa Hồng\".\nCó thể nhận được bằng cách hoàn thành thành tựu trong sự kiện giới hạn thời gian \"Trước Khi Mùa Xuân Tàn Phai\"."
   },
   Item_55129_Name = {
     Text = "Trái tim tro tàn"
   },
   Item_55246_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 570 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55246_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55247_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 570 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55247_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55248_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 461 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55248_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55249_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 518 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55249_Name = {
     Text = "thơ văn u uất"
   },
   Item_55250_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 726 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55250_Name = {
     Text = "thơ văn u uất"
   },
   Item_55251_Desc = {
-    Text = "Tiếc nuối là ngôn ngữ của hoa campanula. \nThơ được tìm thấy trong tro tàn của vườn hoa, dùng để đổi chỗ vật tư tại \"Vườn Hoa Campanula\". \n\nÍt nhất rơi ra 720 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55251_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55252_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 674 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55252_Name = {
     Text = "thơ văn u uất"
   },
   Item_55253_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 461 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55253_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55254_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 726 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55254_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55255_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 518 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55255_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55256_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 518 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55256_Name = {
     Text = "thơ văn u uất"
   },
   Item_55257_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 422 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55257_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55258_Desc = {
-    Text = "Hân hoan là ngôn ngữ của hoa hồng. \nThơ tìm thấy trong tro tàn của vườn hoa, dùng để đổi chỗ vật tư tại \"vườn hồng\". \n\nÍt nhất rơi ra 720 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55258_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55259_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 518 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55259_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55260_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 461 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55260_Name = {
     Text = "thơ văn u uất"
   },
   Item_55261_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 576 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55261_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55262_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 576 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55262_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55263_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 576 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55263_Name = {
     Text = "thơ văn u uất"
   },
   Item_55264_Desc = {
-    Text = "Tiếc nuối là ngôn ngữ của hoa campanula. \nThơ được tìm thấy trong tro tàn của vườn hoa, dùng để đổi chỗ vật tư tại \"Vườn Hoa Campanula\". \n\nÍt nhất rơi ra 720 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55264_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55265_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 538 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55265_Name = {
     Text = "thơ văn u uất"
   },
   Item_55266_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 384 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55266_Name = {
     Text = "thơ văn u uất"
   },
   Item_55267_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 674 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55267_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55268_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 726 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55268_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55269_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 518 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55269_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55270_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 726 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55270_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55271_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 674 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55271_Name = {
     Text = "thơ văn u uất"
   },
   Item_55272_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 384 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55272_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55273_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 922 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55273_Name = {
     Text = "thơ văn u uất"
   },
   Item_55274_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 422 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55274_Name = {
     Text = "thơ văn u uất"
   },
   Item_55275_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 538 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55275_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55276_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 1290 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55276_Name = {
     Text = "thơ văn u uất"
   },
   Item_55277_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 499 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55277_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55278_Desc = {
-    Text = "Buồn bã là ngôn ngữ của hoa diên vĩ. \nThơ được tìm thấy trong tro tàn của khu vườn, dùng để đổi chỗ vật tư tại \"vườn diên vĩ\". \n\nÍt nhất sẽ rơi ra 720 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55278_Name = {
     Text = "thơ văn u uất"
   },
   Item_55279_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 499 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55279_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55280_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 570 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55280_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55281_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 538 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55281_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55282_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 576 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55282_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55283_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 518 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55283_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55284_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 576 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55284_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55285_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 576 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55285_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55286_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 384 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55286_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55287_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 570 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55287_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55288_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 576 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55288_Name = {
     Text = "thơ văn u uất"
   },
   Item_55289_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 576 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55289_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55290_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 674 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55290_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55291_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 570 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55291_Name = {
     Text = "thơ văn u uất"
   },
   Item_55292_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 1106 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55292_Name = {
     Text = "thơ văn u uất"
   },
   Item_55293_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 570 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55293_Name = {
     Text = "thơ văn u uất"
   },
   Item_55294_Desc = {
-    Text = "Buồn bã là ngôn ngữ của hoa diên vĩ. \nThơ được tìm thấy trong tro tàn của khu vườn, dùng để đổi chỗ vật tư tại \"vườn diên vĩ\". \n\nÍt nhất sẽ rơi ra 720 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55294_Name = {
     Text = "thơ văn u uất"
   },
   Item_55295_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 576 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55295_Name = {
     Text = "thơ văn u uất"
   },
   Item_55296_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 726 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55296_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55297_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 499 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55297_Name = {
     Text = "thơ văn u uất"
   },
   Item_55298_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 674 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55298_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55299_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 1198 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55299_Name = {
     Text = "thơ văn u uất"
   },
   Item_55300_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 726 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55300_Name = {
     Text = "thơ văn u uất"
   },
   Item_55301_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 1382 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55301_Name = {
     Text = "thơ văn u uất"
   },
   Item_55302_Desc = {
-    Text = "Niềm vui là ngôn ngữ hoa hồng.\nThơ ca được tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi vật tư tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra 422 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55302_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55303_Desc = {
-    Text = "Nỗi tiếc nuối chính là ngôn ngữ của hoa cúc tím.\nThơ văn tìm thấy trong tro tàn của khu vườn, được sử dụng để trao đổi hàng hoá tại \"Vườn hoa cúc tím\".\n\nÍt nhất rớt 674 cái"
+    Text = "Tiếc nuối là ngôn ngữ loài hoa của hoa cát cánh.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa cát cánh\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55303_Name = {
     Text = "Thơ của tiếc nuối"
   },
   Item_55304_Desc = {
-    Text = "Hân hoan là ngôn ngữ của hoa hồng. \nThơ tìm thấy trong tro tàn của vườn hoa, dùng để đổi chỗ vật tư tại \"vườn hồng\". \n\nÍt nhất rơi ra 720 cái"
+    Text = "Hoan hỉ là ngôn ngữ loài hoa của hoa hồng.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa hồng\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55304_Name = {
     Text = "Thơ vui vẻ"
   },
   Item_55305_Desc = {
-    Text = "Nỗi buồn là ngôn ngữ của hoa iris.\nThơ ca được phát hiện trong tro tàn của khu vườn, được dùng để trao đổi vật tư tại \"Vườn iris\".\n\nTối thiểu rơi 1014 cái"
+    Text = "U sầu là ngôn ngữ loài hoa của hoa diên vĩ.\nBài thơ được phát hiện trong tro tàn khu vườn, dùng để đổi vật phẩm tại \"Vườn hoa diên vĩ\".\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_55305_Name = {
     Text = "thơ văn u uất"
@@ -13113,7 +14135,7 @@ local Text_Item = readonly({
     Text = "Khóa điều trị củng cố giải ly"
   },
   Item_55896_Desc = {
-    Text = "Đừng bao giờ nghi ngờ Thượng đế, 《Hình học Cơ bản》 và đơn thuốc của bác sĩ. \n Đây là phương pháp đảm bảo sức khỏe tinh thần và thể chất của Người Giữ Gìn, được cung cấp giới hạn trong thời gian 「Chữa Lành Đa Tầng」."
+    Text = "Đừng bao giờ nghi ngờ Thượng đế, \"Hình học Cơ bản\" và đơn thuốc của bác sĩ. \n Đây là phương pháp đảm bảo sức khỏe tinh thần và thể chất của Người Giữ Gìn, được cung cấp giới hạn trong thời gian \"Chữa Lành Đa Tầng\"."
   },
   Item_55896_Name = {
     Text = "Chương trình phục hồi giải ly"
@@ -13321,7 +14343,7 @@ local Text_Item = readonly({
     Text = "Bông hướng dương non"
   },
   Item_56493_Desc = {
-    Text = "Các hạt cảm xúc Dispersi trong dãy núi tuyết Elworth. Khi chạm vào dường như nghe thấy tiếng Cắn xé và nuốt chửng của dã thú.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong hoạt động \"Hàm Răng Khổng Lồ Của Núi\" và đặc phái ký lục \"Người Trở Về Elworth\".\nCó thể nhận được bằng cách hoàn thành thành tích trong hoạt động giới hạn \"Khi Núi Tuyết Tan chảy\"."
+    Text = "Hạt cảm xúc Dispersi trên núi tuyết Elworth. Khi chạm vào dường như nghe thấy tiếng Cắn xé và nuốt chửng của dã thú.\nDùng để tăng cường cộng hưởng của người giữ bí mật trong lối chơi sự kiện \"Cự Khẩu Vùng Núi\" và hồ sơ đặc phái \"Người Trở Về Của Elworth\".\nCó thể nhận được bằng cách hoàn thành thành tựu trong sự kiện giới hạn thời gian \"Khi Núi Tuyết Tan Chảy\"."
   },
   Item_56493_Name = {
     Text = "Trái Tim Tiêu Thụ"
@@ -15187,31 +16209,31 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61942_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61942_Name = {
     Text = "Bông hướng dương non"
   },
   Item_61943_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61943_Name = {
     Text = "Bông hoa đóng băng"
   },
   Item_61944_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61944_Name = {
     Text = "Bông hoa đóng băng"
   },
   Item_61945_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61945_Name = {
     Text = "Bông hoa đóng băng"
   },
   Item_61946_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61946_Name = {
     Text = "Bông hoa đóng băng"
@@ -15223,13 +16245,13 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61948_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61948_Name = {
     Text = "Bông hoa đóng băng"
   },
   Item_61949_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61949_Name = {
     Text = "Bông hoa đóng băng"
@@ -15241,31 +16263,31 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61951_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61951_Name = {
     Text = "Bông hướng dương non"
   },
   Item_61952_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61952_Name = {
     Text = "Bông hướng dương non"
   },
   Item_61953_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61953_Name = {
     Text = "Bông hoa đóng băng"
   },
   Item_61954_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61954_Name = {
     Text = "Bông hướng dương non"
   },
   Item_61955_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61955_Name = {
     Text = "Bông hoa đóng băng"
@@ -15277,7 +16299,7 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61957_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61957_Name = {
     Text = "Bông hoa đóng băng"
@@ -15295,7 +16317,7 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61960_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61960_Name = {
     Text = "Bông hoa đóng băng"
@@ -15313,7 +16335,7 @@ local Text_Item = readonly({
     Text = "Bông hướng dương non"
   },
   Item_61963_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61963_Name = {
     Text = "Bông hoa đóng băng"
@@ -15325,13 +16347,13 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61965_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61965_Name = {
     Text = "Bông hoa đóng băng"
   },
   Item_61966_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61966_Name = {
     Text = "Bông hướng dương non"
@@ -15349,37 +16371,37 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61969_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61969_Name = {
     Text = "Bông hoa đóng băng"
   },
   Item_61970_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời phủ lên nó lớp màu cam vàng, chúc mừng sự sống bền bỉ sinh ra nơi đây.\nNụ hoa mới nở từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Hy vọng phục sinh\".\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_61970_Name = {
     Text = "Bông hướng dương non"
   },
   Item_61971_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61971_Name = {
     Text = "Bông hướng dương non"
   },
   Item_61972_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61972_Name = {
     Text = "Bông hoa đóng băng"
   },
   Item_61973_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61973_Name = {
     Text = "Bông hướng dương non"
   },
   Item_61974_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61974_Name = {
     Text = "Bông hướng dương non"
@@ -15391,13 +16413,13 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61976_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61976_Name = {
     Text = "Bông hoa đóng băng"
   },
   Item_61977_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61977_Name = {
     Text = "Bông hoa đóng băng"
@@ -15409,13 +16431,13 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61979_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61979_Name = {
     Text = "Bông hướng dương non"
   },
   Item_61980_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61980_Name = {
     Text = "Bông hoa đóng băng"
@@ -15427,13 +16449,13 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61982_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61982_Name = {
     Text = "Bông hoa đóng băng"
   },
   Item_61983_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61983_Name = {
     Text = "Bông hoa đóng băng"
@@ -15445,7 +16467,7 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61985_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61985_Name = {
     Text = "Bông hoa đóng băng"
@@ -15457,7 +16479,7 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61987_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61987_Name = {
     Text = "Bông hướng dương non"
@@ -15469,25 +16491,25 @@ local Text_Item = readonly({
     Text = "Bông hướng dương non"
   },
   Item_61989_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61989_Name = {
     Text = "Bông hoa đóng băng"
   },
   Item_61990_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61990_Name = {
     Text = "Bông hoa đóng băng"
   },
   Item_61991_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61991_Name = {
     Text = "Bông hướng dương non"
   },
   Item_61992_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời phủ lên nó lớp màu cam vàng, chúc mừng sự sống bền bỉ sinh ra nơi đây.\nNụ hoa mới nở từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Hy vọng phục sinh\".\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_61992_Name = {
     Text = "Bông hướng dương non"
@@ -15499,7 +16521,7 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61994_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61994_Name = {
     Text = "Bông hướng dương non"
@@ -15511,7 +16533,7 @@ local Text_Item = readonly({
     Text = "Búp hoa sương bạc"
   },
   Item_61996_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_61996_Name = {
     Text = "Bông hoa đóng băng"
@@ -15529,13 +16551,13 @@ local Text_Item = readonly({
     Text = "Bông hướng dương non"
   },
   Item_61999_Desc = {
-    Text = "Ánh mặt trời phủ lên nó màu cam vàng, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Hy vọng Tái Sinh\".\n\nRơi ít nhất {s1} cái"
+    Text = "Ánh sáng mặt trời nhuộm cho nó một màu cam vàng, chúc mừng cuộc sống bất khuất được ra đời tại đây.\nNụ hoa mới sinh từ đỉnh núi Elworth, được dùng trong sự kiện “Hy vọng phục sinh” để trao đổi kho hàng.\n\nÍt nhất rơi {s1} cái"
   },
   Item_61999_Name = {
     Text = "Bông hướng dương non"
   },
   Item_62000_Desc = {
-    Text = "Băng tuyết phủ lên nó màu xanh u tối, chúc mừng sinh lực bất khuất được sinh ra nơi đây.\nNụ hoa mới nở trên đỉnh núi Elworth, dùng để trao đổi vật tư trong \"Tham Vọng Nuốt chửng\".\n\nRơi ít nhất {s1} cái"
+    Text = "Băng tuyết làm cho nó phủ một màu xanh u tối, kỷ niệm cuộc sống kiên cường không bao giờ gục ngã nơi đây.\nNụ hoa tái sinh từ đỉnh núi Elworth, dùng để trao đổi kho hàng trong \"Tham vọng nuốt chửng\".\n\nÍt nhất rơi {s1} cái"
   },
   Item_62000_Name = {
     Text = "Bông hoa đóng băng"
@@ -16279,10 +17301,10 @@ local Text_Item = readonly({
     Text = "nước mắt của người thờ cúng"
   },
   Item_66386_Desc = {
-    Text = "Bạn sẽ tin tưởng lẫn nhau. \nMức độ đồng điệu tinh thần giữa Người Giữ Gìn và thân thể được đánh thức có thể mở khóa thêm hồ sơ và câu chuyện."
+    Text = "Bạn sẽ tin tưởng lẫn nhau. \nĐộ Hảo Cảm giữa Người Giữ Khóa và Thể Thức Tỉnh sẽ mở khóa thêm nhiều phần trong hồ sơ và những câu chuyện."
   },
   Item_66386_Name = {
-    Text = "tỷ lệ đồng điều"
+    Text = "Độ Hảo Cảm"
   },
   Item_66763_Desc = {
     Text = "Kim đồng hồ xoay không ngừng, cùng tiến về phía trước với những kẻ không bao giờ quay đầu.\nVào khoảnh khắc đến đích cuối cùng, mọi cánh cửa sẽ mở ra cho bạn, mọi bản nhạc sẽ vang lên vì bạn.\nKim đồng hồ tinh xảo trước cổng tận cùng, dùng để trao đổi vật tư trong \"Tiếng vọng\".\n\nRơi ít nhất {s1} cái"
@@ -16519,16 +17541,16 @@ local Text_Item = readonly({
     Text = "Giấc mơ ngốc nghếch"
   },
   Item_67377_Desc = {
-    Text = "Đối với Người Giữ Gìn, bất kể là dấu hiệu nhận diện hay hình ảnh thể hiện cảm xúc trong giao tiếp bạc tâm, đều quan trọng như sức mạnh tinh thần — những người vô hình đã nói như vậy. \n Sau khi thu thập một số lượng nhất định, có thể sử dụng để ngẫu nhiên nhận được một biểu tượng, biểu cảm chiến đấu độc quyền, hoặc biểu tượng, biểu cảm chiến đấu từ các đề tài và mùa đối đầu pha trước đây."
+    Text = "Đối với Người Giữ Khóa, bất kể là những dấu ấn định danh hay là những biểu tượng cảm xúc thể hiện qua Liên Lạc Lõi Bạc đều quan trọng như sức khỏe tinh thần, Kẻ Vô Dạng đã nói thế.\n Sau khi thu thập đủ một số lượng nhất định, có thể sử dụng để nhận ngẫu nhiên một Ảnh Đại Diện giới hạn, Biểu Cảm Đối Kháng hiện tại và từ những mùa Nhật Ký, Đối Kháng cũ."
   },
   Item_67377_Name = {
-    Text = "Voucher của Wraith"
+    Text = "Thẻ Quà Tặng Vô Dạng"
   },
   Item_67378_Desc = {
-    Text = "Xảo quyệt, hay thay đổi. Bạn đã chứng minh giá trị của mình cho người vô hình. Sớm thôi, Ngài sẽ gửi cho bạn lời mời, mời bạn cùng trở thành hóa thân của mọi thứ trong thế gian, vô hình và không có thực. \nHãy sử dụng sau khi thu thập một số lượng nhất định, bạn có thể chọn một biểu tượng hoặc biểu cảm chiến đấu chưa có trong \"Phiếu quà tặng của người vô hình\"."
+    Text = "Khó đoán, xảo quyệt. Bản đã chứng minh được bản thân với Kẻ Vô Dạng. Sớm thôi, Ngài sẽ gửi cho bạn một lời mời để cùng hóa thân thành muôn vàn vật thể thế gian, và rồi hòa mình vào hư không quên lãng. \nSau khi thu thập một số lượng nhất định, bạn có thể sử dụng để chọn một trong các Ảnh Đại Diện hoặc Biểu Cảm chưa nhận được trong Thẻ Quà Tặng Vô Dạng."
   },
   Item_67378_Name = {
-    Text = "Lời mời của Vô hình giả"
+    Text = "Lời Mời Từ Kẻ Vô Dạng"
   },
   Item_68281_Desc = {
     Text = "Bộ Hậu cần đã cấp giấy phép đặc biệt cho những Người Giữ Gìn hoàn thành \"điều tra hành động\". Mỗi lần hoàn thành điều tra hành động, Người Giữ Gìn có thể mua một loạt các sản phẩm bạc tâm quý hiếm đặc biệt cho chuyến xuất phát tiếp theo. \n Số lượng có hạn, mong rằng chìa khóa bạc sẽ dẫn dắt chúng ta."
@@ -16577,15 +17599,6 @@ local Text_Item = readonly({
   },
   Item_68683_StoryDesc = {
     Text = "Định mệnh giữa mụ phù thủy và mũ rộng vành đôi khi giống như mối quan hệ gà và trứng, không rõ là mũ đã làm nên phù thủy hay phù thủy tạo nên mũ.\nDẫu sao thì, Hoa thủy tiên sở hữu một chiếc mũ rộng vành đủ thanh nhã.\nChiếc mũ này ban đầu thuộc về chủ tiệm trước đây, khi đó Hoa thủy tiên vẫn chưa có tên, chỉ là một linh hồn mơ màng, một dã thú đã bị chế ngự.\nNgười phụ nữ luôn mỉm cười ấy đã dẫn dắt cô, với sự kiên nhẫn như dạy cho một đứa trẻ, mà từ từ chỉ cho cô cách trở thành \"người\" và bí quyết giao tiếp với người khác.\nThành phố cảng phồn hoa với nền thương mại phát triển, là nơi hội tụ tinh hoa văn hóa nhân loại thời bấy giờ. Phố nơi cửa hàng trao đổi tọa lạc có đầy đủ các cửa hàng đa dạng, còn chủ tiệm luôn có thể trò chuyện tự nhiên như bạn cũ với tất cả các chủ tiệm.\n\"Cô ấy thật tài giỏi,\" Hoa thủy tiên suy nghĩ, \"nhưng không có gì lạ, không ai không thích cô ấy cả.\"\nChủ tiệm thích đi mua sắm, và đó là lần đầu tiên trong cả ngàn năm Hoa thủy tiên được yêu cầu đưa ra ý kiến riêng khi đã hóa thân thành những nhân vật mà người phụ nữ đã cắt đầu.\n\"Bạn thấy chiếc nào đẹp hơn? Chiếc mũ nhỏ hay chiếc mũ rộng vành này?\"\nNgười phụ nữ đứng trước gương, thử những chiếc mũ phong phú. Với Hoa thủy tiên, đó chỉ là những vật dụng để che phủ cơ thể, tạo dáng như người.\nNhưng ngày hôm đó, khi nhìn thấy chiếc mũ rộng vành trên đầu của chủ tiệm trông như một bông hoa lớn, hình ảnh người phụ nữ mang chiếc mũ ấy đi dạo cùng mình trên bãi biển bất ngờ hiện lên trong đầu cô.\n\"Chiếc này.\" Cô đột nhiên lên tiếng, \"Là chiếc này.\"\nChủ tiệm ngạc nhiên quay đầu lại, như không ngờ cô sẽ thể hiện sở thích một cách rõ ràng như vậy.\n\"Được rồi, quả là một chiếc mũ đẹp, bởi vì bạn đã chọn cho tôi, tôi sẽ thật trân trọng nó.\"\nKhông biết có phải để khuyến khích Hoa thủy tiên hay không, chiếc mũ như đã hứa trở thành vật dụng thường trực trên đầu chủ tiệm, cho đến khi từ tay đang dần buông lơi, chủ tiệm tự trao lại cho Hoa thủy tiên cùng một cái đầu mỉm cười.\n\"Thật là một chiếc mũ đẹp, tôi sẽ thật trân trọng nó.\"\nBông hoa tím, đen nở rộ cuối cùng đã nở trên đầu của chủ nhân mới."
-  },
-  Item_68688_Desc = {
-    Text = "Vòng mệnh với thuộc tính cấp độ sạc chìa khóa bạc."
-  },
-  Item_68688_Name = {
-    Text = "Nguồn gốc tulô SR (văn bản tạm thời)"
-  },
-  Item_68688_StoryDesc = {
-    Text = "Nguồn gốc tulô SR (văn bản tạm thời)"
   },
   Item_68689_Desc = {
     Text = "Vòng mệnh với thuộc tính cấp độ sạc chìa khóa bạc."
@@ -17295,7 +18308,7 @@ local Text_Item = readonly({
     Text = "Quà tặng của dòng chảy vàng"
   },
   Item_69892_Desc = {
-    Text = "Đừng bao giờ nghi ngờ Thượng đế, 《Hình học Cơ bản》 và đơn thuốc của bác sĩ. \n Đây là phương pháp đảm bảo sức khỏe tinh thần và thể chất của Người Giữ Gìn, được cung cấp giới hạn trong thời gian 「Chữa Lành Đa Tầng」."
+    Text = "Đừng bao giờ nghi ngờ Thượng đế, \"Hình học Cơ bản\" và đơn thuốc của bác sĩ. \n Đây là phương pháp đảm bảo sức khỏe tinh thần và thể chất của Người Giữ Gìn, được cung cấp giới hạn trong thời gian \"Chữa Lành Đa Tầng\"."
   },
   Item_69892_Name = {
     Text = "Chương trình phục hồi giải ly"
@@ -17469,331 +18482,331 @@ local Text_Item = readonly({
     Text = "Hướng dẫn trước khi lễ"
   },
   Item_71393_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể, các bộ phận bánh răng. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71393_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71394_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71394_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71395_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng răng cưa để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71395_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71396_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận bánh răng. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71396_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71397_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71397_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71398_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71398_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71399_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71399_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71400_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71400_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71401_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71401_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71402_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng răng cưa để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71402_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71403_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71403_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71404_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận bánh răng. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71404_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71405_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71405_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71406_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận răng cưa. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71406_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71407_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể của bánh răng. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71407_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71408_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71408_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71409_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71409_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71410_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận răng cưa. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71410_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71411_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận răng cưa. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71411_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71412_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận bánh răng. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71412_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71413_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71413_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71414_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng răng cưa để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71414_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71415_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng răng cưa để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71415_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71416_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể, các bộ phận bánh răng. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71416_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71417_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71417_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71418_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng răng cưa để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71418_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71419_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71419_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71420_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71420_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71421_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71421_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71422_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71422_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71423_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận răng cưa. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71423_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71424_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71424_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71425_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận răng cưa. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_71425_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71426_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng răng cưa để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71426_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71427_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận răng cưa. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71427_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71428_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71428_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71429_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận răng cưa. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71429_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71430_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê.\nĐóa dùng để sửa chữa thân thể của các bộ phận răng cưa. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng.\n\nRơi ra ít nhất {s1} cái"
   },
   Item_71430_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71431_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71431_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71432_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71432_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71433_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng răng cưa để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71433_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71434_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng răng cưa để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71434_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71435_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71435_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71436_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng răng cưa để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71436_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71437_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71437_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71438_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71438_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71439_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận răng cưa. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71439_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71440_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng răng cưa để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71440_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71441_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng răng cưa để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71441_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71442_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận răng cưa. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71442_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71443_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71443_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71444_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng răng cưa để sửa chữa thân thể. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71444_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71445_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc răng cưa tinh xảo đại diện cho công nghệ tiên tiến của thời đại, có thể loại bỏ phần cũ kỹ của búp bê. \n Đóa dùng để sửa chữa thân thể bằng các bộ phận bánh răng. Được sử dụng để đổi chỗ vật tư cần thiết tại cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71445_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_71446_Desc = {
-    Text = "Bánh răng tinh vi đại diện cho công nghệ tiên tiến nhất thời đại, có thể thay thế những bộ phận cũ kỹ của búp bê.\nBánh răng linh kiện mà đóa dùng để sửa chữa thân thể. Dùng để đổi vật phẩm cần thiết tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chiếc bánh răng chính xác đại diện cho công nghệ hàng đầu của thời đại, có thể thay thế phần cũ của nhân ngẫu. \n Đóa dùng để sửa chữa thân thể. Dùng để đổi chỗ vật tư cần thiết trong cửa hàng. \n\n Rơi ra ít nhất {s1} cái"
   },
   Item_71446_Name = {
     Text = "Phụ kiện búp bê"
   },
   Item_72089_Desc = {
-    Text = "\"Quả sồi đại diện cho sự khởi đầu của một cuộc phiêu lưu, chúng ta cần thêm thật nhiều quả sồi!\" — Ignađis. Quả sồi được ngưng tụ bởi phép thuật của Ignađis, dùng để đổi chỗ vật tư trong 「Lượt Thưởng Kỳ Diệu」."
+    Text = "\"Quả sồi đại diện cho sự khởi đầu của một cuộc phiêu lưu, chúng ta cần thêm thật nhiều quả sồi!\" — Ignađis. Quả sồi được ngưng tụ bởi phép thuật của Ignađis, dùng để đổi chỗ vật tư trong \"Lượt Thưởng Kỳ Diệu\"."
   },
   Item_72089_Name = {
     Text = "Quả sồi phép thuật"
@@ -18176,7 +19189,7 @@ local Text_Item = readonly({
     Text = "Bị thương"
   },
   Item_72870_Name = {
-    Text = "Buồn bã Misaque: Kẻ khắc sét · bị thương"
+    Text = "Kẻ khắc sét · bị thương"
   },
   Item_72870_StoryDesc = {
     Text = "Đề tài khóa học kỳ thứ 19"
@@ -18841,7 +19854,7 @@ local Text_Item = readonly({
     Text = "Vé sưu tập skin độc quyền"
   },
   Item_72937_Desc = {
-    Text = "\"Tin tức, tin tức, đâu có tin tức lớn?\""
+    Text = "Nhận được sau khi mua \"Đề tài cốt lõi\" trong \"Đề tài học kỳ\".\n\"Tin tức, tin tức, tin nóng ở đâu rồi?\""
   },
   Item_72937_Name = {
     Text = "Tên chìa khóa bạc: Hannah"
@@ -19173,13 +20186,13 @@ local Text_Item = readonly({
     Text = "Đá Mộng Lưu"
   },
   Item_74200_Desc = {
-    Text = "Hạt cảm xúc Dispersi trong thành phố sương mù tro tàn, khi chạm vào dường như nghe thấy tiếng 咆哮 tuyệt vọng bất lực của ai đó.\nDùng để nâng cao cộng hưởng của người giữ bí mật trong sự kiện điều tra \"Trở Lại Thành Phố Sương Mù\"."
+    Text = "Hạt cảm xúc Dispersi trong thành phố sương mù tro tàn, khi chạm vào dường như nghe thấy tiếng Gầm Rú tuyệt vọng bất lực của ai đó.\nDùng để nâng cao cộng hưởng của người giữ bí mật trong sự kiện điều tra \"Trở Lại Thành Phố Sương Mù\"."
   },
   Item_74200_Name = {
     Text = "Trái tim tuyệt diệt"
   },
   Item_75778_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu xương thú khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng lách cách như nghiến răng. Có lẽ chỉ là ảo giác của bạn. \nDường như có thể lấy lòng được chủ cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75778_Name = {
     Text = "Skull của thú nhợt nhạt"
@@ -19191,13 +20204,13 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75780_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ cứng đầu đã thấm sâu vào xương, không thể lau sạch. \ndường như có thể giành được sự yêu thích của chủ cửa hàng. \n\nít nhất rơi ra {s1} cái"
   },
   Item_75780_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
   },
   Item_75781_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu lạo xạo như đang nghiến răng, có lẽ đó chỉ là ảo giác của bạn. \nDường như có thể được lòng người chủ cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75781_Name = {
     Text = "Skull của thú nhợt nhạt"
@@ -19233,13 +20246,13 @@ local Text_Item = readonly({
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75787_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu ken két như đang nghiến răng, có lẽ đó chỉ là ảo giác của bạn. \nDường như có thể giành được sự yêu thích của chủ quán. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75787_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75788_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu lách cách như đang nghiến răng, có lẽ đó chỉ là ảo giác của bạn. \nDường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất rớt {s1} cái"
   },
   Item_75788_Name = {
     Text = "Skull của thú nhợt nhạt"
@@ -19251,7 +20264,7 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75790_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú nhuốm đầy bùn máu, màu đỏ sẫm đã thấm sâu vào bên trong xương, không thể lau sạch. \ndường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nít nhất rơi ra {s1} cái"
   },
   Item_75790_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
@@ -19263,19 +20276,19 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75792_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ sẫm đã thấm sâu vào xương, không thể lau sạch. \nDường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất rơi {s1}"
   },
   Item_75792_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
   },
   Item_75793_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu lách cách như đang nghiến răng, có lẽ đó chỉ là ảo giác của bạn. \nDường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất rớt {s1} cái"
   },
   Item_75793_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75794_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ sẫm đã thấm sâu vào xương, không thể lau sạch. \ndường như sẽ được chủ cửa hàng yêu thích. \n\nít nhất rơi ra {s1} cái"
   },
   Item_75794_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
@@ -19287,25 +20300,25 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75796_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ sẫm đã thấm sâu vào xương, không thể xóa sạch. \nCó vẻ như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75796_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
   },
   Item_75797_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú nhuốm đầy bùn máu, màu đỏ sẫm đã thấm sâu vào bên trong xương, không thể lau sạch. \ndường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nít nhất rơi ra {s1} cái"
   },
   Item_75797_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
   },
   Item_75798_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ sẫm đã thấm sâu vào bên trong xương, không thể lau sạch. \ncó thể sẽ được người chủ cửa hàng yêu thích. \n\nít nhất xuất hiện {s1} cái"
   },
   Item_75798_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
   },
   Item_75799_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu xương thú khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu ken két như đang nghiến răng, có lẽ chỉ là tưởng tượng của bạn thôi. \nDường như có thể lấy lòng được chủ cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75799_Name = {
     Text = "Skull của thú nhợt nhạt"
@@ -19317,7 +20330,7 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75801_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo, xanh xao, đôi khi phát ra tiếng kêu ken két như đang nghiến răng, có lẽ chỉ là ảo giác thôi. \nCó vẻ sẽ khiến chủ quán vui lòng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75801_Name = {
     Text = "Skull của thú nhợt nhạt"
@@ -19329,7 +20342,7 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75803_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ sẫm đã thấm sâu vào xương, không thể lau sạch. \ndường như sẽ được chủ cửa hàng yêu thích. \n\nít nhất rơi ra {s1} cái"
   },
   Item_75803_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
@@ -19341,19 +20354,19 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75805_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu xương thú khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu ken két như đang nghiến răng, có lẽ đó chỉ là ảo giác của bạn. \nDường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75805_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75806_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ của một con thú khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu ken két như nghiến răng, có lẽ chỉ là ảo giác của bạn. \nDường như nó có thể khiến chủ cửa hàng cảm thấy hài lòng. \n\nÍt nhất sẽ rơi ra {s1} cái"
   },
   Item_75806_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75807_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ của một con quái vật khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu ken két như nghiến răng, có lẽ chỉ là ảo giác của bạn. \n Dường như nó có thể khiến chủ cửa hàng cảm thấy hài lòng. \n\n Ít nhất sẽ rơi ra {s1} cái"
   },
   Item_75807_Name = {
     Text = "Skull của thú nhợt nhạt"
@@ -19371,43 +20384,43 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75810_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú khô héo và xanh xao thỉnh thoảng phát ra tiếng kêu như nghiến răng, có lẽ chỉ là ảo giác của bạn. \nCó vẻ sẽ khiến chủ quán vui lòng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75810_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75811_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu ken két như đang nghiến răng, có lẽ đó chỉ là ảo giác của bạn. \nDường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75811_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75812_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và xanh xao, thỉnh thoảng phát ra tiếng kêu ken két như đang nghiến răng, có lẽ đó chỉ là ảo giác của bạn. \nCó vẻ như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất rơi ra {s1}"
   },
   Item_75812_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75813_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Giống như một cái sọ thú ngâm trong bùn máu, màu đỏ đậm đã thấm sâu vào xương, không thể lau sạch. \nDường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất {s1} đơn vị"
   },
   Item_75813_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
   },
   Item_75814_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Giống như một cái sọ thú ngâm trong bùn máu, màu đỏ đậm đã thấm sâu vào xương, không thể lau sạch. \nDường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất {s1} đơn vị"
   },
   Item_75814_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
   },
   Item_75815_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và xanh xao, thỉnh thoảng phát ra tiếng kêu ken két như đang nghiến răng, có lẽ đó chỉ là ảo giác của bạn. \nDường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75815_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75816_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ sẫm đã thấm sâu vào xương, không thể lau sạch. \nDường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất rơi {s1}"
   },
   Item_75816_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
@@ -19419,7 +20432,7 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75818_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ sẫm đã thấm sâu vào xương, không thể lau sạch. \ncó vẻ sẽ được ông chủ cửa hàng yêu thích. \n\nít nhất rơi ra {s1} cái"
   },
   Item_75818_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
@@ -19431,13 +20444,13 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75820_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ đậm đã thấm sâu vào xương, không thể lau sạch. \nCó vẻ như sẽ được chủ cửa hàng yêu thích. \n\nÍt nhất sẽ rớt ra {s1} cái"
   },
   Item_75820_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
   },
   Item_75821_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ đậm đã thấm sâu vào xương, không thể lau sạch. \nCó vẻ như sẽ được chủ cửa hàng yêu thích. \n\nÍt nhất sẽ rớt ra {s1} cái"
   },
   Item_75821_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
@@ -19449,7 +20462,7 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75823_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ sẫm đã thấm sâu vào bên trong xương, không thể lau sạch. \nDường như có thể giành được sự yêu thích của chủ quán. \n\nÍt nhất rơi ra {s1} món"
   },
   Item_75823_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
@@ -19461,25 +20474,25 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75825_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu lách cách như đang nghiến răng, có lẽ chỉ là ảo giác của bạn thôi. \nDường như có thể nhận được sự yêu thích của chủ quán. \n\nÍt nhất rơi {s1} cái"
   },
   Item_75825_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75826_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú khô héo và xanh xao thỉnh thoảng phát ra tiếng kêu như nghiến răng, có lẽ chỉ là ảo giác của bạn. \nCó vẻ sẽ khiến chủ quán vui lòng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75826_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75827_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu ken két như đang nghiến răng, có lẽ đó chỉ là ảo giác của bạn. \nDường như có thể thu hút sự chú ý của chủ cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75827_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75828_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu lách cách như đang nghiến răng, có lẽ chỉ là ảo giác của bạn thôi. \nDường như có thể nhận được sự yêu thích của chủ quán. \n\nÍt nhất rơi {s1} cái"
   },
   Item_75828_Name = {
     Text = "Skull của thú nhợt nhạt"
@@ -19497,19 +20510,19 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75831_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ sẫm đã thấm sâu vào bên trong xương, không thể lau sạch. \nDường như có thể giành được sự yêu thích của chủ quán. \n\nÍt nhất rơi ra {s1} món"
   },
   Item_75831_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
   },
   Item_75832_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ con thú khô héo và xanh xao thỉnh thoảng phát ra tiếng kêu ken két như đang nghiến răng, có lẽ đó chỉ là ảo giác của bạn. \nDường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75832_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75833_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ con thú khô héo và xanh xao thỉnh thoảng phát ra tiếng kêu ken két như đang nghiến răng, có lẽ đó chỉ là ảo giác của bạn. \nDường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75833_Name = {
     Text = "Skull của thú nhợt nhạt"
@@ -19521,37 +20534,37 @@ local Text_Item = readonly({
     Text = "Đầu lâu thú bóng"
   },
   Item_75835_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu xương thú khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng lách cách như nghiến răng. Có lẽ chỉ là ảo giác của bạn. \nDường như có thể lấy lòng được chủ cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75835_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75836_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và nhợt nhạt thỉnh thoảng phát ra tiếng kêu ken két như đang nghiến răng, có lẽ chỉ là ảo giác của bạn. \nCó vẻ sẽ làm hài lòng chủ quán. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75836_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75837_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu ken két như nghiến răng, có lẽ đó chỉ là ảo giác của bạn. \nDường như có thể giành được sự yêu thích của người chủ cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75837_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75838_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như một cái sọ thú ngâm trong bùn máu, màu đỏ sẫm đã thấm sâu vào xương, không thể xóa sạch. \ndường như có thể được chủ cửa hàng yêu thích. \n\nít nhất rơi ra {s1} hạt"
   },
   Item_75838_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
   },
   Item_75839_Desc = {
-    Text = "Hộp sọ dã thú khô héo và trắng bệch, thỉnh thoảng phát ra tiếng lục cục như tiếng nghiến răng, có lẽ chỉ là ảo giác của bạn thôi.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Đầu sọ thú hoang khô héo và nhợt nhạt, thỉnh thoảng phát ra tiếng kêu lách cách như nghiến răng, có lẽ chỉ là ảo giác của bạn. \nDường như sẽ khiến chủ quán cảm thấy hài lòng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75839_Name = {
     Text = "Skull của thú nhợt nhạt"
   },
   Item_75840_Desc = {
-    Text = "Hộp sọ dã thú như thể đã ngâm trong bùn máu, màu đỏ thẫm ngoan cố đã thấm sâu vào bên trong xương, không thể xóa bỏ.\nCó vẻ có thể lấy được cảm tình của vị chủ cửa hàng đó.\n\nRơi ít nhất {s1} cái"
+    Text = "Như cái sọ thú ngâm trong bùn máu, màu đỏ sẫm đã ăn sâu vào tận xương, không thể lau sạch. \nCó vẻ sẽ làm chủ cửa hàng hài lòng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_75840_Name = {
     Text = "Xương đầu thú vật màu đỏ thẫm"
@@ -19654,7 +20667,7 @@ local Text_Item = readonly({
     Text = "Bất thường của Chủ nghĩa Hiện thực"
   },
   Item_77877_StoryDesc = {
-    Text = "Anh ta nhìn thấy ngọn tháp nhà thờ tan chảy như một cây nến, nhỏ giọt xuống đôi cánh trắng của vị linh mục. Những thánh tích trên kính màu thối rữa với tốc độ cực nhanh thành bộ xương, rồi ngay lập tức lùi lại trở thành trẻ sơ sinh. Những hình dạng hình học nhọn và tròn mềm được đọc ra từ miệng tín đồ, chất đầy cả hội trường.\nAnh ta nhìn thấy không gian nhà ga lặp đi lặp lại gập lại thành không gian phi Euclid, sân ga ở xa gần như trong tầm tay, cửa soát vé ở gần lại trở nên xa vời. Đồng hồ trong sảnh quay ngược chiều kim đồng hồ, đám đông như xương khô bị những đường dây vô hình kéo lùi lại, khói tím dày đặc như hoa violet bay từ đám mây vào ống khói của chiếc tàu.\nAnh ta nhìn thấy \"Không\" trong rừng trở thành thực thể, cây cối, đá, dây leo chỉ là những đường viền trong suốt do \"Không\" vẽ ra. Lông thiên nga là những mảnh màu mosaic liên tục thay đổi, nơi chúng bơi qua, mặt hồ đông cứng thành kính màu trong suốt. Dưới ghế dài của cặp tình nhân, bóng râm màu cam rực rỡ đang cố gắng gặm nhấm mắt cá chân của chủ nhân.\nAnh ta nhìn thấy những nốt nhạc của nhà hát opera như những giọt mưa rơi xuống khán giả, anh ta nhìn thấy nghĩa trang nhẹ nhàng gợn sóng, giống như một cái bìu của quái vật khổng lồ đang thở... \nAnh ta thấy nhiều, rất nhiều. Anh ta đã kể lại những gì anh ta nhìn thấy cho mẹ, thầy, bạn bè của mình, anh ta đã vẽ những gì anh ta nhìn thấy lên bức tranh. Anh ta muốn mang thế giới mà mình thấy đến trước mặt mọi người, nhưng những người xung quanh anh ấy ngày càng ít lại, một thế giới ngày càng xa rời anh ta.\nNhưng tại sao lại như vậy? Anh ta chỉ ghi lại những điều mà mình đã thấy. Pikman không thể hiểu nổi điều đó.\nPikman buồn khổ đứng trước gương. Anh ta thấy một con xác sống gặm nhấm cái miệng đầy răng nhọn vào anh ta.\n \"Không có gì quan trọng hơn việc nhìn thấy sự thật. Điên loạn, hỗn loạn, tham lam... có muốn xem không, Pikman?\"\nPikman nhận ra cười với anh ta, bước vào tấm gương đó.\nAnh ta chỉ muốn tận mắt chứng kiến điều thực sự điên cuồng nhất, và trung thành vẽ nó lên vải của mình.\nAnh ta không phải là con người, cũng không phải là xác sống.\nAnh ta chỉ là họa sĩ hiện thực Pikman."
+    Text = "Anh nhìn thấy ngọn tháp chuông nhà thờ tan chảy như sáp nến, nhỏ giọt lên đôi cánh trắng muốt của vị linh mục. Hình tượng thánh đồ trên kính màu thối rữa thành xương sọ với tốc độ cực nhanh, rồi lại đảo ngược thành hài nhi trong chớp mắt. Những hình khối hình học sắc nhọn và mềm mại được tụng niệm ra từ miệng các tín đồ, chất đầy toàn bộ đại sảnh.\nAnh nhìn thấy không gian nhà ga liên tục gập lại thành không gian phi Euclid, sân ga đằng xa lại gần ngay trước mắt, cửa soát vé gần bên lại xa xôi không thể với tới. Đồng hồ đại sảnh xoay ngược chiều kim đồng hồ, dòng người như những bộ xương khô như bị những sợi tơ vô hình giật dây đi lùi, làn khói nồng đậm như sắc hoa violet từ tầng mây trôi vào ống khói xe lửa.\nAnh nhìn thấy sự \"trống rỗng\" trong rừng rậm ngưng tụ thành thực thể, cây cối, nham thạch, dây leo chỉ là những đường viền bán trong suốt do ranh giới của sự \"trống rỗng\" phác họa nên. Lông vũ của thiên nga là những mảng màu mosaic không ngừng biến đổi, nơi chúng bơi qua, nước hồ đông cứng thành kính màu bán trong suốt. Dưới chiếc ghế dài nơi đôi tình nhân nép vào nhau, cái bóng màu cam rực rỡ đang cố gặm nhấm mắt cá chân của chủ nhân.\nAnh nhìn thấy những nốt nhạc trong nhà hát opera rơi như mưa xuống hàng ghế khán giả, anh nhìn thấy nghĩa địa khẽ nhấp nhô, giống như bề mặt da đang thở của một con cự quái…\nAnh đã nhìn thấy rất nhiều, rất nhiều. Anh kể những gì mình thấy cho mẹ, thầy giáo, bạn bè, anh vẽ những gì mình thấy vào trong tranh. Anh muốn mang thế giới trong mắt mình đến trước mặt mọi người, nhưng người bên cạnh anh ngày một ít đi, một thế giới ngày càng rời xa anh.\nNhưng tại sao lại như vậy chứ? Anh chỉ ghi chép lại những thứ mình nhìn thấy mà thôi. Pickman nghĩ mãi mà không sao hiểu nổi.\nPickman đau buồn đứng trước gương. Anh nhìn thấy một con ghoul đang nhe hàm răng nhọn hoắt cười với anh.\n\"Không có gì quan trọng hơn việc chứng kiến sự thật. Điên cuồng, hỗn độn, tham lam… Có muốn đi xem không, Pickman?\"\nPickman đã tỏ tường mỉm cười với nó, bước vào tấm gương đó.\nAnh chỉ muốn tận mắt chứng kiến sự thật điên cuồng tột cùng kia, trung thực khắc họa chúng lên khung vải của mình.\nAnh không phải con người, cũng chẳng phải ghoul.\nAnh chỉ là Họa sĩ Pickman của chủ nghĩa hiện thực."
   },
   Item_77879_Name = {Text = "Pollux"},
   Item_77880_Name = {Text = "Caraboo"},
@@ -19665,7 +20678,7 @@ local Text_Item = readonly({
     Text = "Thánh hỏa dẫn lối"
   },
   Item_77882_StoryDesc = {
-    Text = "「Chúng ta dùng đồng và sắt phàm tục, đo lường quỹ đạo của những vì sao, nhưng vực thẳm vô tận có thuật toán riêng của mình, không thể định liệu trước.」\nTrên con tàu đang từ từ chìm, Copperchant đọc bài thơ \"Khúc Hải Dẫn Tưởng nhớ Thủy Thủ」.\nCô đã biết vận mệnh của mình, cũng đã chọn vận mệnh của mình, vậy nên đối diện cái chết, cô không sợ hãi, chỉ có sự bình yên—bình yên mà cháy, bình yên mà hoàn thành lần cuối dẫn đường.\nNhưng ánh sáng từ đám cháy quá rực rỡ, cô không thể thấy đường phía trước, không thể phát ra âm thanh hay vẫy cờ. Dưới sự dẫn đường không đầy đủ như vậy, liệu tàu có thể đi đúng hướng?\nCô không biết và vì vậy sinh ra nỗi sợ hãi và lo âu.\nLúc này,\" Khúc Hải Dẫn Tưởng nhớ Thủy Thủ\" đã đưa ra hướng dẫn:「Người điều hướng trẻ tuổi ơi, ngươi cuối cùng sẽ bị ôm trong lòng nước mặn, biến thành ngọn lửa lân tinh dẫn đường.」\nNgọn lửa lân tinh dẫn đường? Copperchant im lặng. Quả thực cô đã nghe kể về câu chuyện lửa Thánh Elmo lan truyền giữa các thủy thủ, nhưng cơ thể phàm tục làm sao có thể biến thành ngọn lửa thánh chiếu sáng thế gian?\nNhưng dù hy vọng mỏng manh, Copperchant vẫn không ngừng cầu nguyện trong lòng: cầu nguyện mình có thể thực hiện nhiệm vụ, hoàn thành công việc hướng dẫn cuối cùng.\nNgoại trừ Copperchant tự mình, không ai có thể nghe thấy lời cầu nguyện này, nhưng như vậy đã đủ rồi—\nTrong bóng tối, chính lõi bạc đã dùng chất nhầy phân rã là dưỡng liệu, bùng phát ánh sáng mạnh mẽ, thực hiện lòng ước nguyện cuối cùng của cô.\n「Sổ Đen Triều Thần sẽ ghi lại tên ngươi, khiến sóng giận dữ gào thét cho ngươi vang lên khúc nhạc an hòa vĩnh cửu.」\nCuối cùng, như bài thơ\" Khúc Hải Dẫn Tưởng nhớ Thủy Thủ\" đã nói, cô chết trên biển.\nNhưng cô đã vượt qua bài thơ\" Khúc Hải Dẫn Tưởng nhớ Thủy Thủ」.\nĐó là sự ngạo mạn và khuyên bảo của người điều hướng nhân loại khi đối diện với biển cả, mà giờ đây, cô đã trở thành lửa Thánh Elmo, dẫn đường con tàu vĩnh viễn."
+    Text = "\"Chúng ta dùng đồng và sắt phàm tục, đo lường quỹ đạo của những vì sao, nhưng vực thẳm vô tận có thuật toán riêng của mình, không thể định liệu trước.\"\nTrên con tàu đang từ từ chìm, Copperchant đọc bài thơ \"Khúc Hải Dẫn Tưởng nhớ Thủy Thủ\".\nCô đã biết vận mệnh của mình, cũng đã chọn vận mệnh của mình, vậy nên đối diện cái chết, cô không sợ hãi, chỉ có sự bình yên—bình yên mà cháy, bình yên mà hoàn thành lần cuối dẫn đường.\nNhưng ánh sáng từ đám cháy quá rực rỡ, cô không thể thấy đường phía trước, không thể phát ra âm thanh hay vẫy cờ. Dưới sự dẫn đường không đầy đủ như vậy, liệu tàu có thể đi đúng hướng?\nCô không biết và vì vậy sinh ra nỗi sợ hãi và lo âu.\nLúc này,\" Khúc Hải Dẫn Tưởng nhớ Thủy Thủ\" đã đưa ra hướng dẫn:\"Người điều hướng trẻ tuổi ơi, ngươi cuối cùng sẽ bị ôm trong lòng nước mặn, biến thành ngọn lửa lân tinh dẫn đường.\"\nNgọn lửa lân tinh dẫn đường? Copperchant im lặng. Quả thực cô đã nghe kể về câu chuyện lửa Thánh Elmo lan truyền giữa các thủy thủ, nhưng cơ thể phàm tục làm sao có thể biến thành ngọn lửa thánh chiếu sáng thế gian?\nNhưng dù hy vọng mỏng manh, Copperchant vẫn không ngừng cầu nguyện trong lòng: cầu nguyện mình có thể thực hiện nhiệm vụ, hoàn thành công việc hướng dẫn cuối cùng.\nNgoại trừ Copperchant tự mình, không ai có thể nghe thấy lời cầu nguyện này, nhưng như vậy đã đủ rồi—\nTrong bóng tối, chính lõi bạc đã dùng chất nhầy phân rã là dưỡng liệu, bùng phát ánh sáng mạnh mẽ, thực hiện lòng ước nguyện cuối cùng của cô.\n\"Sổ Đen Triều Thần sẽ ghi lại tên ngươi, khiến sóng giận dữ gào thét cho ngươi vang lên khúc nhạc an hòa vĩnh cửu.\"\nCuối cùng, như bài thơ\" Khúc Hải Dẫn Tưởng nhớ Thủy Thủ\" đã nói, cô chết trên biển.\nNhưng cô đã vượt qua bài thơ\" Khúc Hải Dẫn Tưởng nhớ Thủy Thủ\".\nĐó là sự ngạo mạn và khuyên bảo của người điều hướng nhân loại khi đối diện với biển cả, mà giờ đây, cô đã trở thành lửa Thánh Elmo, dẫn đường con tàu vĩnh viễn."
   },
   Item_77884_Name = {
     Text = "Pharaon Đen"
@@ -19866,36 +20879,6 @@ local Text_Item = readonly({
   Item_78732_Name = {
     Text = "Ám Triều Trùng Minh·Đặt Mua Giới Hạn Thời Gian"
   },
-  Item_78758_Desc = {
-    Text = "Đó là linh thức đã mất của ý chí cổ đại. Misaque thông qua nghi lễ huyền bí để khai sáng linh thức của thể thức tỉnh, thể thức tỉnh được khai sáng sẽ vĩnh viễn tăng cường khả năng tinh thần. \nLặp lại khi có được Chúa Tịch Giấc của Nguồn Gốc để chuyển đổi, dùng để kích hoạt khởi linh cho Chúa Tịch Giấc của Nguồn Gốc."
-  },
-  Item_78758_Name = {
-    Text = "Mảnh vỡ · Chủ của giấc ngủ nguồn gốc"
-  },
-  Item_78758_StoryDesc = {
-    Text = "Khi nhận được Nguồn Gốc của Chủ Nhân Trầm Ngủ nhiều lần, hệ thống sẽ tự động chuyển đổi thành tài nguyên dùng để kích hoạt Khởi Linh cho Nguồn Gốc của Chủ Nhân Trầm Ngủ."
-  },
-  Item_78759_Name = {
-    Text = "Chúa Tịch Giấc của Nguồn Gốc"
-  },
-  Item_78760_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_78760_Name = {
-    Text = "Nhân danh chìa khóa bạc: Chủ nhân đang ngủ của nguồn cội"
-  },
-  Item_78760_StoryDesc = {
-    Text = "Hoạt động sự kiện Chủ nhân đang ngủ say của Nguồn gốc"
-  },
-  Item_78761_Desc = {
-    Text = "Mở khóa sau khi nhận được thân thể được đánh thức \"Chủ Nguồn gốc Trầm ngủ\""
-  },
-  Item_78761_Name = {
-    Text = "Chúa Tịch Giấc của Nguồn Gốc"
-  },
-  Item_78762_Name = {
-    Text = "Chúa Tịch Giấc của Nguồn Gốc"
-  },
   Item_78774_Desc = {
     Text = "Có thể tăng đáng kể năng lượng chìa khóa bạc, sát thương gây ra bởi cơn thịnh nộ bùng phát và lá chắn của người sở hữu. Cùng với việc chuyển đổi tư thế râu chạm, có thể nhận được nhiều điên cuồng và tăng cường sát thương mà kẻ địch phải chịu."
   },
@@ -20020,7 +21003,7 @@ local Text_Item = readonly({
     Text = "Mặt trời sắp đến"
   },
   Item_78885_StoryDesc = {
-    Text = "Mặt trời phát ra hơn 300 triệu tỷ tỷ joule năng lượng mỗi giây, trong đó một phần tỷ sẽ dưới dạng ánh sáng và nhiệt, di chuyển hơn 14,7 tỷ mét từ không gian đến trái đất.\nNăng lượng này đáp ứng nhu cầu của tất cả sinh vật trên trái đất, cho phép tất cả các loài trong ba vực phức tạp, khổng lồ và hỗn loạn này tiến hành sinh sản và tiến hóa một cách suôn sẻ.\n\n \"Đây là chân lý của thế giới, không có gì có thể thay đổi.\"\nAnh ta không ngừng tự nhắc nhở mình như vậy để duy trì sự ổn định tinh thần.\n \"Nhưng tại sao... lại nóng như vậy, sáng như vậy.\"\nBởi vì thứ ở cách 14,7 tỷ mét đó đang từ từ chiếm lĩnh con ngươi của anh.\nÁnh sáng và nhiệt từ con ngươi của anh tỏa ra, thiêu đốt từng inch cơ thể quý giá.\n \"Tôi đã hiểu, tôi đã hiểu tại sao ánh sáng phải mất 8 phút 20 giây mới đến được trái đất.\"\n \"Bởi vì chúng ta không thể trả giá, đối diện với ánh sáng rực rỡ.\"\nKhi anh chấp nhận mọi thứ, anh bắt đầu cười lớn.\n \"Thì ra tôi còn gần mặt trời hơn cả Icarus.\""
+    Text = "Mặt trời phát ra hơn 300 trilu-ju mỗi giây, tỷ lệ phần trăm nhỏ bé trong số đó sẽ di chuyển hơn 14,7 tỷ mét từ không gian đến trái đất dưới dạng ánh sáng và nhiệt.\nNhững năng lượng này thỏa mãn nhu cầu của tất cả sinh vật trên trái đất, cho phép tất cả các loài trong ba miền phức tạp, khổng lồ và hỗn loạn có thể sinh sản và tiến hóa một cách suôn sẻ.\n\n \"Đây là chân lý của thế giới, không có trường hợp nào có thể thay đổi.\"\nÔng ta không ngừng tự nhắc nhở bản thân như vậy để giữ cho tinh thần ổn định.\n \"Nhưng tại sao... lại nóng thế, sáng thế.\"\nBởi vì vật thể từ 14,7 tỷ mét đang dần dần chiếm giữ con ngươi của ông.\nÁnh sáng và nhiệt từ đồng tử đang lan rộng ra, thiêu đốt mọi inch cơ thể quý giá của ông.\n \"Tôi hiểu rồi, tôi hiểu rồi, tôi hiểu tại sao ánh sáng lại mất 8 phút 20 giây mới đến trái đất.\"\n \"Bởi vì chúng ta không thể trả giá, đối diện với cái giá của ánh sáng.\"\nKhi ông chấp nhận mọi thứ, ông bắt đầu cười lớn.\n \"Nguyên lại ôi tôi còn gần mặt trời hơn cả Icarus.\""
   },
   Item_79294_Name = {
     Text = "Đảo ngược lượt"
@@ -20059,181 +21042,181 @@ local Text_Item = readonly({
     Text = "Báo cáo chẩn đoán"
   },
   Item_79609_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79609_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79610_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79610_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79611_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79611_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79612_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79612_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79613_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79613_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79614_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79614_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79615_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79615_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79616_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79616_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79617_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79617_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79618_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79618_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79619_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79619_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79620_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79620_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79621_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79621_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79622_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79622_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79623_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79623_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79624_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79624_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79625_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79625_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79626_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79626_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79627_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79627_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79628_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79628_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79629_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79629_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79630_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79630_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79631_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79631_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79632_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79632_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79633_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79633_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79634_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79634_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79635_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79635_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79636_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79636_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79637_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79637_Name = {
     Text = "Báo cáo chẩn đoán"
   },
   Item_79638_Desc = {
-    Text = "Báo cáo chẩn đoán bị cố tình xóa phần tên, ghi lại các vấn đề mà bệnh nhân phải chịu đựng, có lẽ Clementine sẵn lòng thưởng thức những món ngon được tạo thành từ ký ức này. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Báo cáo chẩn đoán với khu vực tên bị cố ý xóa đi, ghi lại các vấn đề khác nhau mà bệnh nhân gặp phải, có lẽ Clementine muốn nếm thử những món ngon được tạo ra từ Ký ức. Dùng để trao đổi vật tư trong cửa hàng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_79638_Name = {
     Text = "Báo cáo chẩn đoán"
@@ -20281,325 +21264,325 @@ local Text_Item = readonly({
     Text = "Cờ hiệu"
   },
   Item_81701_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81701_Name = {
     Text = "Cờ hiệu"
   },
   Item_81702_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81702_Name = {
     Text = "Cờ hiệu"
   },
   Item_81703_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81703_Name = {
     Text = "Cờ hiệu"
   },
   Item_81704_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81704_Name = {
     Text = "Cờ hiệu"
   },
   Item_81705_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81705_Name = {
     Text = "Cờ hiệu"
   },
   Item_81706_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81706_Name = {
     Text = "Cờ hiệu"
   },
   Item_81707_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81707_Name = {
     Text = "Cờ hiệu"
   },
   Item_81708_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81708_Name = {
     Text = "Cờ hiệu"
   },
   Item_81709_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81709_Name = {
     Text = "Cờ hiệu"
   },
   Item_81710_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81710_Name = {
     Text = "Cờ hiệu"
   },
   Item_81711_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81711_Name = {
     Text = "Cờ hiệu"
   },
   Item_81712_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81712_Name = {
     Text = "Cờ hiệu"
   },
   Item_81713_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81713_Name = {
     Text = "Cờ hiệu"
   },
   Item_81714_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81714_Name = {
     Text = "Cờ hiệu"
   },
   Item_81715_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81715_Name = {
     Text = "Cờ hiệu"
   },
   Item_81716_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81716_Name = {
     Text = "Cờ hiệu"
   },
   Item_81717_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81717_Name = {
     Text = "Cờ hiệu"
   },
   Item_81718_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81718_Name = {
     Text = "Cờ hiệu"
   },
   Item_81719_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81719_Name = {
     Text = "Cờ hiệu"
   },
   Item_81720_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81720_Name = {
     Text = "Cờ hiệu"
   },
   Item_81721_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81721_Name = {
     Text = "Cờ hiệu"
   },
   Item_81722_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81722_Name = {
     Text = "Cờ hiệu"
   },
   Item_81723_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81723_Name = {
     Text = "Cờ hiệu"
   },
   Item_81724_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81724_Name = {
     Text = "Cờ hiệu"
   },
   Item_81725_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81725_Name = {
     Text = "Cờ hiệu"
   },
   Item_81726_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81726_Name = {
     Text = "Cờ hiệu"
   },
   Item_81727_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81727_Name = {
     Text = "Cờ hiệu"
   },
   Item_81728_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81728_Name = {
     Text = "Cờ hiệu"
   },
   Item_81729_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81729_Name = {
     Text = "Cờ hiệu"
   },
   Item_81730_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81730_Name = {
     Text = "Cờ hiệu"
   },
   Item_81731_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81731_Name = {
     Text = "Cờ hiệu"
   },
   Item_81732_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81732_Name = {
     Text = "Cờ hiệu"
   },
   Item_81733_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81733_Name = {
     Text = "Cờ hiệu"
   },
   Item_81734_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81734_Name = {
     Text = "Cờ hiệu"
   },
   Item_81735_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81735_Name = {
     Text = "Cờ hiệu"
   },
   Item_81736_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81736_Name = {
     Text = "Cờ hiệu"
   },
   Item_81737_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81737_Name = {
     Text = "Cờ hiệu"
   },
   Item_81738_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81738_Name = {
     Text = "Cờ hiệu"
   },
   Item_81739_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81739_Name = {
     Text = "Cờ hiệu"
   },
   Item_81740_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81740_Name = {
     Text = "Cờ hiệu"
   },
   Item_81741_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81741_Name = {
     Text = "Cờ hiệu"
   },
   Item_81742_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81742_Name = {
     Text = "Cờ hiệu"
   },
   Item_81743_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81743_Name = {
     Text = "Cờ hiệu"
   },
   Item_81744_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81744_Name = {
     Text = "Cờ hiệu"
   },
   Item_81745_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81745_Name = {
     Text = "Cờ hiệu"
   },
   Item_81746_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81746_Name = {
     Text = "Cờ hiệu"
   },
   Item_81747_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81747_Name = {
     Text = "Cờ hiệu"
   },
   Item_81748_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81748_Name = {
     Text = "Cờ hiệu"
   },
   Item_81749_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81749_Name = {
     Text = "Cờ hiệu"
   },
   Item_81750_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81750_Name = {
     Text = "Cờ hiệu"
   },
   Item_81751_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81751_Name = {
     Text = "Cờ hiệu"
   },
   Item_81752_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81752_Name = {
     Text = "Cờ hiệu"
   },
   Item_81753_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81753_Name = {
     Text = "Cờ hiệu"
   },
   Item_81754_Desc = {
-    Text = "Cờ hiệu mang ý nghĩa \"Điều hướng viên đang ở trên tàu này\", có lẽ Crépésant sẽ sưu tập chúng. Dùng để đổi vật phẩm tại cửa hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Câu cờ có nghĩa là \"Thủy thủ trưởng đang trên tàu\", có lẽ Copper Sanga sẽ thu thập chúng. Dùng để trao đổi vật tư trong cửa hàng.\n\nít nhất rơi ra {s1} cái"
   },
   Item_81754_Name = {
     Text = "Cờ hiệu"
@@ -20693,13 +21676,13 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88805_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88805_Name = {
     Text = "Sách số học"
   },
   Item_88806_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88806_Name = {
     Text = "Sách văn học"
@@ -20717,7 +21700,7 @@ local Text_Item = readonly({
     Text = "Sách văn học"
   },
   Item_88811_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88811_Name = {
     Text = "Sách văn học"
@@ -20729,13 +21712,13 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88814_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88814_Name = {
     Text = "Sách văn học"
   },
   Item_88815_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88815_Name = {
     Text = "Sách văn học"
@@ -20747,7 +21730,7 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88817_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88817_Name = {
     Text = "Sách văn học"
@@ -20759,7 +21742,7 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88820_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88820_Name = {
     Text = "Sách số học"
@@ -20771,25 +21754,25 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88823_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88823_Name = {
     Text = "Sách số học"
   },
   Item_88824_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88824_Name = {
     Text = "Sách văn học"
   },
   Item_88825_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88825_Name = {
     Text = "Sách số học"
   },
   Item_88826_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88826_Name = {
     Text = "Sách số học"
@@ -20801,13 +21784,13 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88828_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88828_Name = {
     Text = "Sách văn học"
   },
   Item_88829_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88829_Name = {
     Text = "Sách văn học"
@@ -20825,7 +21808,7 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88832_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88832_Name = {
     Text = "Sách văn học"
@@ -20837,19 +21820,19 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88834_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88834_Name = {
     Text = "Sách văn học"
   },
   Item_88835_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88835_Name = {
     Text = "Sách văn học"
   },
   Item_88836_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88836_Name = {
     Text = "Sách văn học"
@@ -20861,7 +21844,7 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88839_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88839_Name = {
     Text = "Sách số học"
@@ -20873,13 +21856,13 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88842_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88842_Name = {
     Text = "Sách văn học"
   },
   Item_88843_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88843_Name = {
     Text = "Sách văn học"
@@ -20891,13 +21874,13 @@ local Text_Item = readonly({
     Text = "Sách số học"
   },
   Item_88846_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88846_Name = {
     Text = "Sách văn học"
   },
   Item_88847_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88847_Name = {
     Text = "Sách văn học"
@@ -20909,7 +21892,7 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88850_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88850_Name = {
     Text = "Sách số học"
@@ -20927,37 +21910,37 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88853_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88853_Name = {
     Text = "Sách số học"
   },
   Item_88854_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88854_Name = {
     Text = "Sách số học"
   },
   Item_88855_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88855_Name = {
     Text = "Sách văn học"
   },
   Item_88857_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88857_Name = {
     Text = "Sách số học"
   },
   Item_88858_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88858_Name = {
     Text = "Sách văn học"
   },
   Item_88859_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88859_Name = {
     Text = "Sách văn học"
@@ -20975,55 +21958,55 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88862_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88862_Name = {
     Text = "Sách số học"
   },
   Item_88863_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88863_Name = {
     Text = "Sách văn học"
   },
   Item_88864_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88864_Name = {
     Text = "Sách số học"
   },
   Item_88865_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88865_Name = {
     Text = "Sách số học"
   },
   Item_88867_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88867_Name = {
     Text = "Sách số học"
   },
   Item_88869_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88869_Name = {
     Text = "Sách số học"
   },
   Item_88870_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88870_Name = {
     Text = "Sách văn học"
   },
   Item_88871_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88871_Name = {
     Text = "Sách văn học"
   },
   Item_88872_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88872_Name = {
     Text = "Sách số học"
@@ -21050,25 +22033,25 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88876_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88876_Name = {
     Text = "Sách số học"
   },
   Item_88877_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88877_Name = {
     Text = "Sách số học"
   },
   Item_88878_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88878_Name = {
     Text = "Sách văn học"
   },
   Item_88879_Desc = {
-    Text = "Sách văn học tuyển tập các tiểu thuyết kinh điển của danh gia, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách văn học thu thập các tiểu thuyết kinh điển của những tác gia danh tiếng, rất hấp dẫn một người không biết học hỏi nào đó. Được sử dụng như một Mục để Trao đổi trong \"Mong muốn biết.\" \n\nRơi ít nhất {s1} cái"
   },
   Item_88879_Name = {
     Text = "Sách văn học"
@@ -21104,31 +22087,31 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88988_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88988_Name = {
     Text = "Sách số học"
   },
   Item_88989_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88989_Name = {
     Text = "Sách số học"
   },
   Item_88990_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88990_Name = {
     Text = "Sách số học"
   },
   Item_88991_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88991_Name = {
     Text = "Sách số học"
   },
   Item_88992_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88992_Name = {
     Text = "Sách số học"
@@ -21140,7 +22123,7 @@ local Text_Item = readonly({
     Text = "Sách về sự thông minh"
   },
   Item_88994_Desc = {
-    Text = "Cuốn sách khoa học giải thích các khái niệm toán lý uyên thâm, rất thu hút một người vô tri hiếu học nào đó. Vật phẩm dùng để trao đổi trong \"Ước Nguyện Cầu Tri\".\n\nRơi ít nhất {s1} cái"
+    Text = "Cuốn sách khoa học giải thích lý thuyết toán học sâu sắc, thu hút một người ngu dốt thích học hỏi. Được dùng để trao đổi dụng cụ trong \"Mong muốn tri thức\".\n\nTối thiểu rớt {s1} cái"
   },
   Item_88994_Name = {
     Text = "Sách số học"
@@ -21170,7 +22153,7 @@ local Text_Item = readonly({
     Text = "Huấn luyện đồng đội"
   },
   Item_89652_StoryDesc = {
-    Text = "Dù không có ký ức về đoạn đời trước, từ cơ bắp chưa phát triển của bạn có thể thấy bạn chắc hẳn không phải là người yêu thích thể thao hay bạo lực.\nBạn thực sự không hiểu tại sao tiêu chuẩn chiến đấu mà Misaque đặt ra cho điều tra viên lại cao đến vậy, toàn diện đến vậy.\nChẳng lẽ trọng tâm của điều tra viên không phải là hai chữ \"điều tra\", không phải là trí tuệ, logic chặt chẽ và một chút vận may vừa đủ sao?\nMỗi lần bị Ramona kéo dậy từ chăn ở ký túc xá, đứng trên sân tập trống rỗng đối mặt với những đợt tấn công liên tiếp, bạn lại đặc biệt nhớ đến những bài học logic châm biếm của giáo sư Đóa. Ngay cả những bài tập dồn dập và những bài kiểm tra khiến bạn đau đầu cũng nhẹ nhàng hơn nhiều so với nỗi đau bị đánh đập và ngã trong huấn luyện chiến đấu.\nLần thứ 19, bạn bị thanh kiếm chặn tất cả lối đi ép mất thăng bằng, ngã ngồi xuống đất, cảm giác như toàn thân sắp gãy vụn.\nThở hổn hển, bạn chán nản lau mồ hôi trên trán, nhất quyết không chịu đứng dậy nữa.\nRamona không có biểu hiện bất ngờ nào, cô ấy vung một đường kiếm đẹp mắt rồi thu kiếm lại, gót giày vang lên từng tiếng khi tiến về phía bạn. Bạn nhắm mắt lại, quyết tâm chịu đựng mọi lời chỉ trích và phê bình.\nĐáng ngạc nhiên là không có bất kỳ cú đánh hay lời mắng chửi nào đến, ba giây sau bạn mở mắt, chỉ thấy một gương mặt tươi cười nhẹ nhàng ở gần.\nRamona hơi cúi người, một bàn tay được bao bởi găng tay trắng chìa ra phía bạn.\n「Thực ra bạn đã rất cố gắng rồi, tôi biết. Nhưng những gì chúng ta phải đối mặt luôn là nỗi sợ hãi và nguy hiểm không thể biết trước, ngay cả tôi cũng sẽ có những khoảnh khắc bất ngờ không thể lường trước.」\n「Thì cứ coi như để tôi yên tâm một chút, làm lại lần nữa nhé, đồng đội.」"
+    Text = "Dù không có ký ức về đoạn đời trước, từ cơ bắp chưa phát triển của bạn có thể thấy bạn chắc hẳn không phải là người yêu thích thể thao hay bạo lực.\nBạn thực sự không hiểu tại sao tiêu chuẩn chiến đấu mà Misaque đặt ra cho điều tra viên lại cao đến vậy, toàn diện đến vậy.\nChẳng lẽ trọng tâm của điều tra viên không phải là hai chữ \"điều tra\", không phải là trí tuệ, logic chặt chẽ và một chút vận may vừa đủ sao?\nMỗi lần bị Ramona kéo dậy từ chăn ở ký túc xá, đứng trên sân tập trống rỗng đối mặt với những đợt tấn công liên tiếp, bạn lại đặc biệt nhớ đến những bài học logic châm biếm của giáo sư Đóa. Ngay cả những bài tập dồn dập và những bài kiểm tra khiến bạn đau đầu cũng nhẹ nhàng hơn nhiều so với nỗi đau bị đánh đập và ngã trong huấn luyện chiến đấu.\nLần thứ 19, bạn bị thanh kiếm chặn tất cả lối đi ép mất thăng bằng, ngã ngồi xuống đất, cảm giác như toàn thân sắp gãy vụn.\nThở hổn hển, bạn chán nản lau mồ hôi trên trán, nhất quyết không chịu đứng dậy nữa.\nRamona không có biểu hiện bất ngờ nào, cô ấy vung một đường kiếm đẹp mắt rồi thu kiếm lại, gót giày vang lên từng tiếng khi tiến về phía bạn. Bạn nhắm mắt lại, quyết tâm chịu đựng mọi lời chỉ trích và phê bình.\nĐáng ngạc nhiên là không có bất kỳ cú đánh hay lời mắng chửi nào đến, ba giây sau bạn mở mắt, chỉ thấy một gương mặt tươi cười nhẹ nhàng ở gần.\nRamona hơi cúi người, một bàn tay được bao bởi găng tay trắng chìa ra phía bạn.\n\"Thực ra bạn đã rất cố gắng rồi, tôi biết. Nhưng những gì chúng ta phải đối mặt luôn là nỗi sợ hãi và nguy hiểm không thể biết trước, ngay cả tôi cũng sẽ có những khoảnh khắc bất ngờ không thể lường trước.\"\n\"Thì cứ coi như để tôi yên tâm một chút, làm lại lần nữa nhé, đồng đội.\""
   },
   Item_89842_Desc = {
     Text = "Một mảnh giấy vé xuất hiện không biết từ lúc nào, khi chạm vào sẽ hiện ra những ảo giác bí ẩn. Có thể sử dụng tại \"Đặt áo\"để đổi lấy áo giản đơn giai đoạn 1."
@@ -21313,15 +22296,6 @@ local Text_Item = readonly({
   Item_90857_StoryDesc = {
     Text = "Hoạt động mua trước phiên bản V2.5"
   },
-  Item_90858_Desc = {
-    Text = "Có thể nhận được trong \"Văn bản tạm thời\".\n\"Văn bản tạm thời\""
-  },
-  Item_90858_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Item_90858_StoryDesc = {
-    Text = "Hoạt động mua trước phiên bản V2.7"
-  },
   Item_90859_Desc = {
     Text = "Có thể nhận được trong \"Uyên Hải Thai Động·Kỷ Hành giới hạn thời gian\".\n \"Khi vinh quang trong lồng ngực tỏa ra thế giới, Thần Mẫu trên bàn thờ đã rơi giọt nước mắt cuối cùng, với tư cách là một con người.\""
   },
@@ -21351,12 +22325,6 @@ local Text_Item = readonly({
   },
   Item_90912_Name = {
     Text = "Thai Động Uyên Hải·Hành Trình Giới Hạn"
-  },
-  Item_90913_Desc = {
-    Text = "Sau khi mua, có thể nhận tất cả phần thưởng đúng hạn"
-  },
-  Item_90913_Name = {
-    Text = "Văn bản tạm thời"
   },
   Item_90914_Desc = {
     Text = "Sau khi mua, có thể nhận tất cả phần thưởng đúng hạn"
@@ -21631,7 +22599,7 @@ local Text_Item = readonly({
     Text = "Uvhash - Vương miện máu"
   },
   Item_91765_Desc = {
-    Text = "Dù đã trải qua bao nhiêu năm, anh ta cũng không thể quên thời đại đó, thời đại thuộc về vinh quang của đấu sĩ.\n \"Uvhash...\"\nBan đầu, chủ nô lệ mua anh ta với giá cao còn phải tuyên bố tên của anh ta với mọi người, nhưng sau khi anh ta giết hết mọi đối thủ, rút ruột tay không ra khỏi bụng đối thủ, uống cạn máu của họ, cả đấu trường sôi sục vì anh ta.\n \"Kẻ Khát Máu\"\"Quỷ Dữ\"\"Bạo Chúa của Đấu Trường\"...\nNhững danh xưng của anh ta không ngừng thay đổi, đồng thời, đối thủ của anh ta cũng không ngừng mạnh mẽ hơn.\nTrẻ em, người già, phụ nữ, đàn ông, thậm chí là hổ sư tử, đều đã là đối thủ của anh ta, và đều lần lượt bị anh ta đánh bại.\nAnh ta không hứng thú với tiếng thổn thức của kẻ thất bại, càng không thể nhớ nổi những lời nói vô vị dường như hỏi \"Anh chiến đấu vì điều gì\" trước khi chết.\nAnh ta chỉ không ngừng lặp lại một việc đơn giản: giết chóc.\nChỉ cần anh ta còn sống, còn đứng trong đấu trường, anh ta chính là vị vua không ngai ở đây.\nVà việc đơn giản đó, đã mang lại cho anh ta mọi thứ.\nMọi người gọi tên anh ta, tiếng huyên náo đủ để làm rung chuyển đấu trường lớn nhất Roma. Nhưng anh ta khinh thường.\nMọi người ném tiền vào anh ta, đồng tiền đủ để trải mặt đất đầy sỏi và máu của đấu trường. Nhưng anh ta không đáng quan tâm.\nNhững tiếng nói, tiền bạc đó, những người yêu thích và tôn thờ, trong mắt anh ta đều là những thứ đáng ghê tởm chán ngấy, chỉ có máu ấm mới có thể chạm tới, chỉ có giết chóc là thực sự.\nBởi vì điều anh ta khao khát, luôn luôn là một điều đơn giản:\nTôi đến, tôi thấy, tôi giết chóc."
+    Text = "Dù trải qua bao nhiêu năm tháng, hắn cũng sẽ không quên thời đại ấy, thời đại vinh quang thuộc về Gladiator.\n\"Uvhash…\"\nBan đầu, tên chủ nô bỏ món tiền lớn mua hắn còn phải xướng tên hắn trước đám đông, nhưng sau khi hắn tàn sát mọi đối thủ, tay không moi nội tạng kẻ thù, hút cạn máu của chúng, cả đấu trường đã sôi sục vì hắn.\n\"Kẻ Khát máu\", \"Ác ma\", \"Bạo chúa đấu trường\"…\nNhững danh xưng mà người ta dành cho hắn không ngừng thay đổi, đồng thời, đối thủ của hắn cũng không ngừng mạnh lên.\nTrẻ em, người già, phụ nữ, đàn ông, thậm chí cả hổ và sư tử, đều từng là đối thủ của hắn, và đều lần lượt bị hắn đánh bại.\nHắn không hứng thú với tiếng gào khóc của kẻ thua cuộc, lại càng không thể ghi nhớ những lời trăn trối nhàm chán như \"Ngươi đang chiến đấu vì điều gì\".\nHắn chỉ không ngừng lặp lại một việc đơn giản: chém giết.\nChỉ cần hắn còn sống, còn đứng trên đấu trường, hắn chính là vị vua không vương miện nơi đây.\nVà điều đơn giản ấy đã mang lại cho hắn tất cả.\nMọi người Gọi tên hắn, những đợt sóng âm thanh dâng trào đủ để làm rung chuyển đấu trường La Mã lớn nhất. Nhưng hắn lại khịt mũi coi thường.\nMọi người vung tiền như rác vì hắn, những đồng tiền vàng ném xuống đủ để rải kín mặt đất đầy sỏi cát và máu của đấu trường. Nhưng hắn chẳng thèm đoái hoài.\nNhững âm thanh ấy, tiền tài ấy, sự yêu thích và sùng bái ấy, trong mắt hắn đều là những thứ kinh tởm đáng ghét, chỉ có dòng máu ấm nóng mới có thể chạm tới, chỉ có chém giết mới là chân thật.\nBởi vì thứ hắn khao khát, mãi mãi chỉ là một việc đơn giản:\nTa đến, ta thấy, ta chém giết."
   },
   Item_91765_Name = {
     Text = "Vương Miện Rèn Máu"
@@ -21649,7 +22617,7 @@ local Text_Item = readonly({
     Text = "Agrippa·Hợp đồng xám"
   },
   Item_94417_Desc = {
-    Text = "Dù đã trải qua bao nhiêu năm, anh ta cũng không thể quên thời đại đó, thời đại thuộc về vinh quang của đấu sĩ.\n \"Uvhash...\"\nBan đầu, chủ nô lệ mua anh ta với giá cao còn phải tuyên bố tên của anh ta với mọi người, nhưng sau khi anh ta giết hết mọi đối thủ, rút ruột tay không ra khỏi bụng đối thủ, uống cạn máu của họ, cả đấu trường sôi sục vì anh ta.\n \"Kẻ Khát Máu\"\"Quỷ Dữ\"\"Bạo Chúa của Đấu Trường\"...\nNhững danh xưng của anh ta không ngừng thay đổi, đồng thời, đối thủ của anh ta cũng không ngừng mạnh mẽ hơn.\nTrẻ em, người già, phụ nữ, đàn ông, thậm chí là hổ sư tử, đều đã là đối thủ của anh ta, và đều lần lượt bị anh ta đánh bại.\nAnh ta không hứng thú với tiếng thổn thức của kẻ thất bại, càng không thể nhớ nổi những lời nói vô vị dường như hỏi \"Anh chiến đấu vì điều gì\" trước khi chết.\nAnh ta chỉ không ngừng lặp lại một việc đơn giản: giết chóc.\nChỉ cần anh ta còn sống, còn đứng trong đấu trường, anh ta chính là vị vua không ngai ở đây.\nVà việc đơn giản đó, đã mang lại cho anh ta mọi thứ.\nMọi người gọi tên anh ta, tiếng huyên náo đủ để làm rung chuyển đấu trường lớn nhất Roma. Nhưng anh ta khinh thường.\nMọi người ném tiền vào anh ta, đồng tiền đủ để trải mặt đất đầy sỏi và máu của đấu trường. Nhưng anh ta không đáng quan tâm.\nNhững tiếng nói, tiền bạc đó, những người yêu thích và tôn thờ, trong mắt anh ta đều là những thứ đáng ghê tởm chán ngấy, chỉ có máu ấm mới có thể chạm tới, chỉ có giết chóc là thực sự.\nBởi vì điều anh ta khao khát, luôn luôn là một điều đơn giản:\nTôi đến, tôi thấy, tôi giết chóc."
+    Text = "Dù trải qua bao nhiêu năm tháng, hắn cũng sẽ không quên thời đại ấy, thời đại vinh quang thuộc về Gladiator.\n\"Uvhash…\"\nBan đầu, tên chủ nô bỏ món tiền lớn mua hắn còn phải xướng tên hắn trước đám đông, nhưng sau khi hắn tàn sát mọi đối thủ, tay không moi nội tạng kẻ thù, hút cạn máu của chúng, cả đấu trường đã sôi sục vì hắn.\n\"Kẻ Khát máu\", \"Ác ma\", \"Bạo chúa đấu trường\"…\nNhững danh xưng mà người ta dành cho hắn không ngừng thay đổi, đồng thời, đối thủ của hắn cũng không ngừng mạnh lên.\nTrẻ em, người già, phụ nữ, đàn ông, thậm chí cả hổ và sư tử, đều từng là đối thủ của hắn, và đều lần lượt bị hắn đánh bại.\nHắn không hứng thú với tiếng gào khóc của kẻ thua cuộc, lại càng không thể ghi nhớ những lời trăn trối nhàm chán như \"Ngươi đang chiến đấu vì điều gì\".\nHắn chỉ không ngừng lặp lại một việc đơn giản: chém giết.\nChỉ cần hắn còn sống, còn đứng trên đấu trường, hắn chính là vị vua không vương miện nơi đây.\nVà điều đơn giản ấy đã mang lại cho hắn tất cả.\nMọi người Gọi tên hắn, những đợt sóng âm thanh dâng trào đủ để làm rung chuyển đấu trường La Mã lớn nhất. Nhưng hắn lại khịt mũi coi thường.\nMọi người vung tiền như rác vì hắn, những đồng tiền vàng ném xuống đủ để rải kín mặt đất đầy sỏi cát và máu của đấu trường. Nhưng hắn chẳng thèm đoái hoài.\nNhững âm thanh ấy, tiền tài ấy, sự yêu thích và sùng bái ấy, trong mắt hắn đều là những thứ kinh tởm đáng ghét, chỉ có dòng máu ấm nóng mới có thể chạm tới, chỉ có chém giết mới là chân thật.\nBởi vì thứ hắn khao khát, mãi mãi chỉ là một việc đơn giản:\nTa đến, ta thấy, ta chém giết."
   },
   Item_94417_Name = {
     Text = "Vương Miện Rèn Máu"
@@ -21673,12 +22641,6 @@ local Text_Item = readonly({
   Item_94441_StoryDesc = {
     Text = "Khi nhận được Moksha lần nữa, chuyển đổi để kích hoạt khai ngộ của Moksha."
   },
-  Item_94442_Desc = {
-    Text = "Mở khoá sau khi nhận được người đánh thức \"Khởi nguyên Ogier\""
-  },
-  Item_94442_Name = {
-    Text = "Khởi nguyên Ogier"
-  },
   Item_94443_Desc = {
     Text = "Vòng mệnh với thuộc tính kháng cự tử vong."
   },
@@ -21689,27 +22651,6 @@ local Text_Item = readonly({
     Text = "\"Lấy lý trí làm ngọn đèn sáng, sẽ xua tan được sương mù cuộc đời.\"\nĐã từ lâu, Mộc Hạ từng nghe câu nói như vậy.\nCó lẽ là lần nào đó kỹ thuật viên của công ty Thoreau buột miệng cảm thán khi đang hiệu chỉnh đèn xua sương? Hay có lẽ là lời đùa cợt của một người qua đường nào đó trong lần cô ghé nhà hàng Fillingen?\nMộc Hạ đã quên mất rồi, điều cô có thể nhớ rõ ràng, chính là nụ cười xã giao quen thuộc trên gương mặt mình khi nghe câu nói ấy, và sự giễu cợt ẩn sau nụ cười đó.\n\"Ngọn đèn sáng ư? Ha, đồ cổ lỗ sĩ quá đi, bây giờ người ta dùng đèn pin rồi.\"\nCô không phải không biết đó chỉ là một phép ẩn dụ, cô chỉ là không thèm hiểu.\nBởi vì rồi sẽ có một ngày, cô sẽ chết. Và sau khi chết, lý trí gì, sương mù gì, đều không còn tồn tại nữa — cô sẽ hoàn toàn giải thoát khỏi thế giới này.\nĐây là suy luận hợp lý và tất yếu. Điều cô cần làm, chỉ là tận hưởng quá trình trước khi cái \"tất yếu\" ấy đến.\nNhưng chưa từng có ai nói cho cô biết, \"tất yếu\" cũng có thể gặp phải \"bất ngờ\".\nSương mù tương tự, khốn cảnh tương tự, nhưng ở đây không có đèn xua sương, không có đoàn điều tra, không có bất cứ thứ gì quen thuộc với cô. Chiếc rìu của cô có thể chém đứt quái vật trên đời, nhưng không thể chém đứt màn sương mù hóa thành từ sự cô đơn và hoang mang của chính mình.\nCô có thể quay về không? Cô sẽ quay về chứ? Rốt cuộc khi nào mới có thể quay về…\nTừng câu hỏi nổi lên từ nội tâm cô, như dòng nước sâu vô hình, từ từ nuốt chửng tâm hồn cô. Lúc này đây, suy nghĩ duy nhất, toàn bộ suy nghĩ trong lòng cô, chính là —\nGiữ lấy lý trí.\nĐừng phát điên! Đừng phát điên! Đừng phát điên!\nDù là đối mặt với sương mù của thế giới kia, sương mù của thế giới này, hay sương mù trong chính nội tâm mình.\nĐể, một lần nữa quay về."
   },
   Item_94444_Name = {Text = "Mouchette"},
-  Item_94445_Desc = {
-    Text = "Đó là tri thức bị mất của ý chí cổ xưa. Misaque thông qua một nghi thức bí ẩn để khơi dậy tri thức của thể thức tỉnh, thể thức tỉnh được khơi dậy sẽ vĩnh viễn tăng cường khả năng tinh thần. \n Khi nhận được nguồn gốc Orci lần nữa, chuyển đổi để kích hoạt khởi linh của nguồn gốc Orci."
-  },
-  Item_94445_Name = {
-    Text = "Mảnh vỡ·Khởi nguyên Ogier"
-  },
-  Item_94445_StoryDesc = {
-    Text = "Khi nhận được Ogier khởi nguyên lần nữa, chuyển đổi để kích hoạt khai ngộ của Ogier khởi nguyên."
-  },
-  Item_94446_Name = {
-    Text = "Bội Thệ·Orci"
-  },
-  Item_94447_Desc = {
-    Text = "Vòng mệnh với thuộc tính tỷ lệ chí mạng."
-  },
-  Item_94447_Name = {
-    Text = "Quá Khứ Như Bóng Theo Hình"
-  },
-  Item_94447_StoryDesc = {
-    Text = "Dịch bệnh vô danh nuốt chửng thị trấn và làng mạc, những kẻ hiếu chiến thỏa sức tàn sát trong cơn hỗn loạn, bản giao hưởng của sắt và máu sôi sục điên cuồng.\nVì sợ hãi, hay lợi dụng nỗi sợ hãi.\nSợ hãi là kẻ thù vô hình, kẻ thù cổ xưa, kẻ thù chết người.\nChàng là một hiệp sĩ không xứng đáng, chàng đã thua trước nỗi sợ hãi.\n\nThế nhưng lời thề từng trịnh trọng thốt ra vẫn còn vang vọng bên tai, năm này qua tháng khác, xuyên qua quê hương đã trở thành hư vô từ lâu.\n\"Ta sẽ đối xử nhân từ với kẻ yếu, ta sẽ dũng cảm đối mặt với kẻ thù mạnh.\"\nBóng đêm che giấu dấu chân của kẻ hành hung, dòng thác tiếng thét và tiếng khóc nhấn chìm đường phố, đám đông như bầy cừu hoảng loạn.\n\"Ta sẽ không ngần ngại chống lại kẻ ác, ta sẽ chiến đấu vì những ai không thể chiến đấu.\"\nĐầu giáo nhuốm máu, khiên bạc han gỉ, bóng tối mỉm cười thỏa mãn, đàn quạ lượn vòng trên đỉnh đầu, trong đồng tử lóe lên ánh sáng của ác quỷ.\n\"Ta sẽ giúp đỡ những ai cần ta giúp đỡ.\"\n\"Là hắn, hắn đến rồi.\" Người ta thì thầm lầm bầm, nỗi sợ hãi bóp méo khuôn mặt họ, \"Quái vật rỗng ruột, bóng ma báo thù, từ vực thẳm của cái chết trở về, để kéo kẻ thù của hắn xuống đầm lầy đen của oán hận.\"\nLà hắn. Hắn chưa quên, hắn chưa bao giờ quên.\n\nTại sao phải kiên trì? Nếu như vạn vật rồi cũng sẽ tiêu vong, dù là vinh quang hay tín ngưỡng.\nTại sao phải rút lui? Đã biết rằng dù số phận có chế giễu thế nào, con người cũng chỉ có thể quỳ gối mà thuận theo.\nChẳng lẽ chỉ để trung thành với lòng trung thành, dâng hiến cho sự dâng hiến?\nNgười hiệp sĩ cuối cùng của công quốc hỏi một cách vô vọng, linh hồn hoang tàn như thể xác tàn tạ, cặn bã của nỗi sợ hãi tự do chảy tràn, tụ lại thành biển cả của sự hủy diệt.\nNhưng lồng ngực trống rỗng vẫn im lặng không lên tiếng, câu trả lời đã mất vẫn chưa biết nơi đâu."
-  },
   Item_94448_Desc = {
     Text = "Có thể tăng sát thương cơ bản gây ra từ\"Bùng nổ điên cuồng\" và\"Đuổi theo\" của người trang bị, và đi kèm với việc sử dụng thẻ đánh, liên tục tăng sát thương gây ra từ đòn đánh của người trang bị."
   },
@@ -21718,15 +22659,6 @@ local Text_Item = readonly({
   },
   Item_94448_StoryDesc = {
     Text = "\"Khi một thế giới đang tiến đến ngày tận thế, sẽ xảy ra những niềm vui gì?\"\nMộc Hạ không biết, nhưng cô ấy đang mong đợi. \nCảm giác mong đợi này khác với trước đây, lần này không phải là những niềm vui nhỏ bé từ việc đánh bại vài cổ vật, mà là một nghiên cứu và khảo sát với quy mô của cả một thế giới. Và trong nghiên cứu và khảo sát này, điều quan trọng và cốt lõi nhất chính là một người——\nNgười Giữ Gìn của Misaque. \n \"Tôi sẽ cứu lấy thế giới này...\"\n \"Thế giới này, nhất định sẽ không đi đến số phận sụp đổ...\"\nNgười mang trong mình lý tưởng, gánh vác sự sống chết của cả một thế giới đã hứa như vậy. Để đáp lại, Mộc Hạ biết mình nên thể hiện vẻ mặt cảm động, đó là quy tắc xã giao đã được xã hội nhân loại quy ước. \nNhưng cô không muốn giả vờ nữa, hoặc nói đúng hơn, sau khi chứng kiến Người Giữ Gìn đối mặt với @4, hy sinh bản thân để cứu lấy một thế giới, cô cảm thấy không cần thiết phải giả vờ trước người đã trải qua nỗi kinh hoàng của vũ trụ. \n \"Giả vờ\" là quy tắc trò chơi của xã hội nhân loại, trang nhã nhưng nhàm chán, còn vũ trụ... vũ trụ thì chân thực và rõ ràng——\nhoặc là sinh tồn, hoặc là hủy diệt. \nVì vậy, câu trả lời của cô đối với Người Giữ Gìn cũng chân thực và rõ ràng. \n \"Tôi không quan tâm thế giới này có được cứu rỗi hay không, hoặc sẽ bị hủy diệt... So với những điều đó, tôi tò mò về bạn hơn.\"\nTôi tò mò liệu bạn có thể thực hiện lý tưởng của mình hay sẽ gục ngã trên con đường theo đuổi lý tưởng. \nCũng tò mò liệu thế giới này có đáp lại mong muốn của bạn hay không, hay sẽ không thể tránh khỏi việc đi đến hủy diệt. \nDù là loại nào, cũng sẽ là một niềm vui lớn lao và hiếm có. \nTôi sẽ luôn mong chờ ngày đó... \nbằng đôi mắt của tôi, bằng chiếc rìu của tôi, chờ đợi."
-  },
-  Item_94449_Desc = {
-    Text = "Có thể tăng cường lá chắn và sức mạnh mà Người trang bị gây ra từ \"Bùng nổ\", đồng thời cung cấp thêm lá chắn và sức mạnh khi sử dụng \"phòng thủ\"."
-  },
-  Item_94449_Name = {
-    Text = "Và Hoa Cúc Vẫn Nở Hoa"
-  },
-  Item_94449_StoryDesc = {
-    Text = "\"Hãy đội vòng hoa lên, đây là lễ trao huân chương của con đấy, chàng hiệp sĩ nhỏ thân mến của ta.\"\nKhi hoa cúc nở rộ khắp đồng nội, những người lính lười biếng thường mượn danh nghĩa hộ vệ để dẫn chàng thiếu niên lang thang nơi đây.\nMón trang sức kết từ loài hoa phổ biến nhất ở Công quốc Aquitaine, được nhẹ nhàng đặt lên mái tóc vàng óng.\n\"Thưa ngài, có lẽ… chúng ta nên luyện tập rồi?\"\nChàng thiếu niên nói vậy, nhưng vẫn ngoan ngoãn đội thẳng vòng hoa trắng tinh.\nLoài thực vật nhỏ bé này, luôn tắm mình trong ánh sáng, ở vương quốc của chàng thiếu niên, cũng là biểu tượng của hy vọng.\n\nKhi mở mắt ra lần nữa, những hình ảnh tươi sáng ấy đã không còn nữa.\nChiến mã đang hí vang, kẻ thù khinh thường ùa vào, giữa muôn vàn binh mã, chàng chỉ có một mình.\nRồi, tiếng ồn ào chói tai đột ngột im bặt——\nDòng thủy triều đen tràn vào linh hồn chàng.\nTiếp theo vang lên là tiếng xé toạc khi lưỡi giáo xuyên qua da thịt, tiếng máu tuôn chảy, tiếng than khóc của kẻ thù.\nSự khinh miệt trên những gương mặt kia tan biến không còn, thay vào đó là nỗi sợ hãi và sự rút lui bao trùm khắp nơi.\nCòn chàng thiếu niên chỉ máy móc giơ tay lên, đâm xuyên, rút ra, rồi lại giơ lên.\nCho đến khi người lính cuối cùng ngã xuống.\nKhói bụi che khuất vô số gương mặt, tàn tích của kẻ chinh phạt và người bị chinh phạt chồng chất trên mặt đất, không còn phân biệt được nữa.\n\nBóng tối quấn lấy lưng chàng, cười nhạo: \"Tiếp tục đi. Hạ giáo xuống, thêm một lần nữa.\"\n\"Giữa người bảo vệ và kẻ hủy diệt, vốn chỉ cách nhau một ranh giới mỏng manh. Giờ đây, ngươi đã đưa ra lựa chọn của mình.\"\n\nBóng tối che phủ bầu trời, máu thấm đẫm đất đai.\nChàng nhìn về phía vùng ngoại ô xa xa — chỉ qua một đêm ngắn ngủi, nơi ấy đã mãi mãi mất đi màu sắc của ngày xưa.\nGió thổi tung vạt áo của chàng thiếu niên, cũng lướt qua mảnh đất cỏ may mắn còn sót lại.\nTrong đêm tối im lặng, ở góc khuất mà cả ác quỷ cũng không hay biết, một vệt trắng tinh khôi khó nhận ra vẫn còn đọng lại trong đáy mắt chàng.\nĐó là bông hoa cúc cuối cùng của vương quốc này, lặng lẽ sinh trưởng ở nơi không ai để ý.\nDù đã nhuốm màu đỏ thắm, thân hoa cong gãy, nhưng vẫn chưa ngã xuống."
   },
   Item_94559_Desc = {
     Text = "Ghi lại nhiệm vụ này, bạn có thể chọn kỹ năng nhóm khi lập đội hình: \"Quyết tâm đi săn\".\n\nĐây là nơi hứa hẹn của Mythag dành cho các chiến binh, hũ chứa mật, tủ chứa thịt.\nKhông gì có thể ngăn cản những chiến binh dũng cảm, họ cuối cùng sẽ lấy lại những gì thuộc về mình."
@@ -21777,10 +22709,10 @@ local Text_Item = readonly({
     Text = "Trôi nổi trong khe hở của dòng thời gian tuần hoàn."
   },
   Item_9508_Desc = {
-    Text = "Để duy trì sự tồn tại của loài người. \n Những ký ức được bảo tồn trong khung hình, dùng làm nguyên liệu để thăng cấp giới vực thịt máu và đánh thức thân thể được đánh thức."
+    Text = "Để duy trì và bảo vệ cho sự tồn vong của loài người. \n Ký Ức được bảo tồn trong một chiếc khung. Dùng làm nguyên liệu Đánh Thức cho Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9508_Name = {
-    Text = "Bản sao ký ức"
+    Text = "Bản Sao Ký Ức"
   },
   Item_9509_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Khuếch Đại Sát Thương, Kháng Tử, Thông Thạo Giới Vực, Hiệu Quả Hắc Kim."
@@ -21792,91 +22724,91 @@ local Text_Item = readonly({
     Text = "Phép màu từ làn sương trắng."
   },
   Item_95105_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95105_Name = {
     Text = "In của Tử thần"
   },
   Item_95106_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95106_Name = {
     Text = "In của Tử thần"
   },
   Item_95107_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn màu hổ phách đại diện cho Katycula, ngọn lửa mãnh liệt sẽ theo viên đạn ra khỏi nòng, giáng xuống trận chiến. Trao nó cho Katycula có thể đổi lấy một số phần thưởng.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_95107_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95108_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95108_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95109_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95109_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_9510_Desc = {
-    Text = "Vâng, mọi thứ đều có thể được tinh luyện. Bản năng của bạn, trí tuệ của bạn, thậm chí là trái tim của bạn… cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \nVật liệu dùng để nâng cấp thân thể được đánh thức trong Hải Vực."
+    Text = "Vâng, mọi thứ đều có thể được tinh luyện. \n Bản năng của bạn, lý trí của bạn, thậm chí là linh hồn của bạn… \n Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \n Vật liệu dùng để Đánh Thức Thể Thức Tỉnh trong cõi Hải Vực."
   },
   Item_9510_Name = {
-    Text = "Bản năng đã được rèn luyện"
+    Text = "Bản Năng Tinh Luyện"
   },
   Item_95110_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95110_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95111_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95111_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95112_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95112_Name = {
     Text = "In của Tử thần"
   },
   Item_95113_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95113_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95114_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95114_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95115_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95115_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95116_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95116_Name = {
     Text = "In của Tử thần"
   },
   Item_95117_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95117_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95118_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95118_Name = {
     Text = "Dấu ấn của chiến tranh"
@@ -21888,10 +22820,10 @@ local Text_Item = readonly({
     Text = "In của Tử thần"
   },
   Item_9511_Desc = {
-    Text = "Tỏa sáng với ánh sáng tím bí ẩn, được cho là mảnh vỡ còn lại khi một thiên thạch rơi xuống thung lũng sông Cambrian. \nDùng để nâng cấp kỹ năng của thân thể được đánh thức trong siêu việt giới vực."
+    Text = "Khoáng thạch lấp lánh ánh tím huyền bí, được cho là mảnh vỡ còn lại khi một thiên thạch rơi xuống thung lũng sông Cambrian. \nDùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9511_Name = {
-    Text = "Mảnh vỡ thiên thạch"
+    Text = "Mảnh Vỡ Thiên Thạch"
   },
   Item_95120_Desc = {
     Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng."
@@ -21900,55 +22832,55 @@ local Text_Item = readonly({
     Text = "In của Sự Giàu Có"
   },
   Item_95121_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95121_Name = {
     Text = "In của Tử thần"
   },
   Item_95122_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95122_Name = {
     Text = "In của Tử thần"
   },
   Item_95123_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95123_Name = {
     Text = "In của Tử thần"
   },
   Item_95124_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95124_Name = {
     Text = "In của Tử thần"
   },
   Item_95125_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95125_Name = {
     Text = "In của Tử thần"
   },
   Item_95126_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95126_Name = {
     Text = "In của Tử thần"
   },
   Item_95127_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95127_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95128_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn màu hổ phách đại diện cho Katycula, ngọn lửa mãnh liệt sẽ theo viên đạn ra khỏi nòng, giáng xuống trận chiến. Trao nó cho Katycula có thể đổi lấy một số phần thưởng.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_95128_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95129_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95129_Name = {
     Text = "In của Sự Giàu Có"
@@ -21960,61 +22892,61 @@ local Text_Item = readonly({
     Text = "Hòm bí ẩn: Đối lập hai quy luật"
   },
   Item_95130_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95130_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95131_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95131_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95132_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95132_Name = {
     Text = "In của Tử thần"
   },
   Item_95133_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95133_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95134_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95134_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95135_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95135_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95136_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95136_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95137_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95137_Name = {
     Text = "In của Tử thần"
   },
   Item_95138_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95138_Name = {
     Text = "In của Tử thần"
   },
   Item_95139_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95139_Name = {
     Text = "Dấu ấn của chiến tranh"
@@ -22029,61 +22961,61 @@ local Text_Item = readonly({
     Text = "Đó là chân lý vĩnh cửu chiếu sáng đôi mắt ta."
   },
   Item_95140_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95140_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95141_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95141_Name = {
     Text = "In của Tử thần"
   },
   Item_95142_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95142_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95143_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95143_Name = {
     Text = "In của Tử thần"
   },
   Item_95144_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95144_Name = {
     Text = "In của Tử thần"
   },
   Item_95145_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95145_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95146_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95146_Name = {
     Text = "In của Tử thần"
   },
   Item_95147_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95147_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95148_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95148_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95149_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95149_Name = {
     Text = "Dấu ấn của chiến tranh"
@@ -22093,61 +23025,61 @@ local Text_Item = readonly({
   },
   Item_9514_Name = {Text = "Karen"},
   Item_95150_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95150_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95151_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95151_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95152_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95152_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95153_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95153_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95154_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95154_Name = {
     Text = "In của Tử thần"
   },
   Item_95155_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95155_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95156_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95156_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95157_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95157_Name = {
     Text = "In của Tử thần"
   },
   Item_95158_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95158_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95159_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn màu hổ phách đại diện cho Katycula, ngọn lửa mãnh liệt sẽ theo viên đạn ra khỏi nòng, giáng xuống trận chiến. Trao nó cho Katycula có thể đổi lấy một số phần thưởng.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_95159_Name = {
     Text = "Dấu ấn của chiến tranh"
@@ -22162,55 +23094,55 @@ local Text_Item = readonly({
     Text = "Chưa hoàn thành"
   },
   Item_95160_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95160_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95161_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95161_Name = {
     Text = "In của Tử thần"
   },
   Item_95162_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95162_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95163_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95163_Name = {
     Text = "In của Tử thần"
   },
   Item_95164_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95164_Name = {
     Text = "In của Tử thần"
   },
   Item_95165_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95165_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95166_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95166_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95167_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn màu hổ phách đại diện cho Katycula, ngọn lửa mãnh liệt sẽ theo viên đạn ra khỏi nòng, giáng xuống trận chiến. Trao nó cho Katycula có thể đổi lấy một số phần thưởng.\n\nTối thiểu rơi ra {s1} cái"
   },
   Item_95167_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95168_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95168_Name = {
     Text = "In của Sự Giàu Có"
@@ -22228,64 +23160,64 @@ local Text_Item = readonly({
     Text = "Thần thú nơi thiên đường"
   },
   Item_9516_StoryDesc = {
-    Text = "Thời gian trôi qua, lơ-tan đã không còn nhớ rõ lắm về ký ức của thời điểm hành tinh mới sinh. \nCô chỉ nhớ rằng, mình là một sinh linh được chọn. \n\nĐó là câu chuyện xảy ra trước khi mọi khái niệm ra đời. \n「Sức sống」chưa kịp bén rễ, 「thần minh」cũng xa xôi ngoài trời cao. \nTrong đám mây sao hỗn loạn, hỗn độn va chạm với nhau, vật chất dần thành hình trong sự va đập và khuấy đảo. \nHành tinh nhỏ thu thập bụi sao, đá núi nhô lên thành hình, khí quyển lắng xuống thành những vùng nước lớn. \nRồi, nơi đây được tuyên bố trở thành một 「hành tinh」. \n\nLinh hồn hỗn loạn bị giam cầm trong nhà tù của thời gian, va đập vào đất mới sinh. \nKhông thể kiểm soát bản tính tàn bạo, bị dục vọng phá hủy điều khiển, Người ấy đã làm sụp đổ vô số dãy núi, lấp đầy vô số dòng sông. \nRồi——「thần minh」đã vượt qua các vì sao xa xôi, giáng xuống hành tinh hoang vu. \n\n「thần minh」đem đến hạt giống của văn minh, cũng giam giữ linh hồn hỗn loạn trong thân thể của 「trật tự」. \n「Hãy……kết một giao ước với tôi.」 \nĐối mặt với linh hồn hỗn loạn đang gầm thét, thần minh bọc trong vải trắng thì thầm. \n「Một nền văn minh vĩ đại sẽ ra đời ở đây.」 \n「Bạn sẽ gặp những trí giả vô vi, sẽ đối đầu với những lưỡi kiếm do dự……trong tương lai, bạn sẽ không còn bị kiểm soát bởi sự phá hủy và hủy diệt.」 \n「Trước khi ngày đó đến……trước khi chúng ta tái ngộ, hãy thay tôi bảo vệ nơi này.」"
+    Text = "Thời gian trôi qua, lơ-tan đã không còn nhớ rõ lắm về ký ức của thời điểm hành tinh mới sinh. \nCô chỉ nhớ rằng, mình là một sinh linh được chọn. \n\nĐó là câu chuyện xảy ra trước khi mọi khái niệm ra đời. \n\"Sức sống\"chưa kịp bén rễ, \"thần minh\"cũng xa xôi ngoài trời cao. \nTrong đám mây sao hỗn loạn, hỗn độn va chạm với nhau, vật chất dần thành hình trong sự va đập và khuấy đảo. \nHành tinh nhỏ thu thập bụi sao, đá núi nhô lên thành hình, khí quyển lắng xuống thành những vùng nước lớn. \nRồi, nơi đây được tuyên bố trở thành một \"hành tinh\". \n\nLinh hồn hỗn loạn bị giam cầm trong nhà tù của thời gian, va đập vào đất mới sinh. \nKhông thể kiểm soát bản tính tàn bạo, bị dục vọng phá hủy điều khiển, Người ấy đã làm sụp đổ vô số dãy núi, lấp đầy vô số dòng sông. \nRồi——\"thần minh\"đã vượt qua các vì sao xa xôi, giáng xuống hành tinh hoang vu. \n\n\"thần minh\"đem đến hạt giống của văn minh, cũng giam giữ linh hồn hỗn loạn trong thân thể của \"trật tự\". \n\"Hãy……kết một giao ước với tôi.\" \nĐối mặt với linh hồn hỗn loạn đang gầm thét, thần minh bọc trong vải trắng thì thầm. \n\"Một nền văn minh vĩ đại sẽ ra đời ở đây.\" \n\"Bạn sẽ gặp những trí giả vô vi, sẽ đối đầu với những lưỡi kiếm do dự……trong tương lai, bạn sẽ không còn bị kiểm soát bởi sự phá hủy và hủy diệt.\" \n\"Trước khi ngày đó đến……trước khi chúng ta tái ngộ, hãy thay tôi bảo vệ nơi này.\""
   },
   Item_95170_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95170_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95171_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95171_Name = {
     Text = "In của Tử thần"
   },
   Item_95172_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95172_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95173_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95173_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95174_Desc = {
-    Text = "Viên đạn màu hổ phách đại diện cho Katie Gula, ngọn lửa dữ dội sẽ theo viên đạn rời nòng mà giáng xuống chiến trường. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Đại diện cho viên đạn màu hổ phách của Katie, ngọn lửa mãnh liệt sẽ đồng hành cùng viên đạn ra khỏi nòng súng và đến chiến trường. Giao nó cho Katie để đổi lấy một số phần thưởng.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_95174_Name = {
     Text = "Dấu ấn của chiến tranh"
   },
   Item_95175_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95175_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95176_Desc = {
-    Text = "Bóng tối xám xịt bao phủ chặt viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Bóng tối xám chặt chẽ bao bọc viên đạn này, sự xuất hiện của nó tượng trưng cho máu và cái chết không thể tránh khỏi. Giao nó cho Katiegula có thể đổi lấy một số phần thưởng.\n\nÍt nhất rơi xuống {s1} cái"
   },
   Item_95176_Name = {
     Text = "In của Tử thần"
   },
   Item_95177_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95177_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95178_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95178_Name = {
     Text = "In của Sự Giàu Có"
   },
   Item_95179_Desc = {
-    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các ủy thác liên quan đến tài phú. Giao nó cho Katie Gula có thể đổi lấy một số phần thưởng.\n\nRơi ít nhất {s1} cái"
+    Text = "Viên đạn tỏa sáng ánh vàng, thường được dùng để đánh dấu các giao dịch liên quan đến của cải. Đưa nó cho Katie Gula để đổi lấy một số phần thưởng.\n\nTối thiểu rơi {s1} cái"
   },
   Item_95179_Name = {
     Text = "In của Sự Giàu Có"
@@ -22327,10 +23259,10 @@ local Text_Item = readonly({
     Text = "Anh ta được chôn cất vào mùa xuân năm @2."
   },
   Item_9521_Desc = {
-    Text = "Bò lết, vặn vẹo, chúng ta bò lê trong bóng tối……rít……rít……\nkén sâu bị ký sinh. Được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực thịt máu."
+    Text = "Bò lết, lăn lê, vặn vẹo, chúng ta trở mình trong bóng tối… rít… rít…\nMột chiếc kén đã bị kí sinh. Được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9521_Name = {
-    Text = "Pupa Côn Trùng Bản Địa"
+    Text = "Kén Nhộng Tươi"
   },
   Item_9522_Desc = {
     Text = "Dùng để khóa tối đa hai thuộc tính phụ khi Hoàn Ký, ngoài ra cũng thể dùng để đổi lại thành tàn dư của những Khế Ước. \nCho đến tận bây giờ, ngòi bút vẫn còn vương vấn những nét mực uốn lượn ngày xưa."
@@ -22375,10 +23307,10 @@ local Text_Item = readonly({
     Text = "Khoa học phân tích quang phổ, nghệ thuật phân tích quang hợp."
   },
   Item_9527_Desc = {
-    Text = "Đúng vậy, mọi thứ đều có thể tinh luyện. Bản năng của bạn, trí tuệ của bạn, thậm chí cả trái tim của bạn... Cuối cùng bạn sẽ nhận ra, bạn và họ thực sự không có gì khác biệt. \nVật liệu dùng để nâng cấp thể thức tỉnh trong Hải Vực."
+    Text = "Vâng, mọi thứ đều có thể được tinh luyện. \n Bản năng của bạn, lý trí của bạn, thậm chí là linh hồn của bạn… \n Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \n Vật liệu dùng để Đánh Thức Thể Thức Tỉnh trong cõi Hải Vực."
   },
   Item_9527_Name = {
-    Text = "Bản năng đã được rèn luyện"
+    Text = "Bản Năng Tinh Luyện"
   },
   Item_9528_Name = {
     Text = "Khóa đầu"
@@ -22415,10 +23347,10 @@ local Text_Item = readonly({
     Text = "chìa khóa bạc"
   },
   Item_9534_Desc = {
-    Text = "Bây giờ không ai dám dùng nó để bói toán nữa rồi. \n Tinh thể màu tím bị bao phủ bởi dung dịch ăn mòn, được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong siêu việt giới vực."
+    Text = "Nó không còn giá trị sử dụng để chiêm tinh nữa rồi. \n Tinh thể màu tím bị bao phủ bởi Slime Phân Rã, được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9534_Name = {
-    Text = "Minerak bị hỏng"
+    Text = "Mảnh Vỡ Khoáng Thạch"
   },
   Item_9535_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Tỉ Lệ Chí Mạng, Sát Thương Chí Mạng, Thông Thạo Giới Vực, Hiệu Quả Hắc Kim."
@@ -22469,10 +23401,10 @@ local Text_Item = readonly({
     Text = "Khi nhận được Liz lần nữa, sẽ được chuyển hóa thành vật phẩm để kích hoạt khởi linh của Liz."
   },
   Item_9541_Desc = {
-    Text = "Nó không phải là một tác phẩm nghệ thuật, mà là kết cục bi thương khi con bướm va chạm với nhà luyện kim. \n Bướm pha lê bình thường. Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Tưởng chừng là một tác phẩm nghệ thuật, nào ngờ nó chỉ là một kết cục bi thương khi con bướm ấy va phải những quá trình luyện kim.\n Cánh bướm pha lê bình thường. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hỗn Mang"
   },
   Item_9541_Name = {
-    Text = "Bướm tinh thể mất màu"
+    Text = "Bướm Pha Lê Đục"
   },
   Item_9542_Desc = {
     Text = "Điều kỳ diệu sót lại sau những thảm họa. \n Loại tinh thể Phân Rã có thể rơi ra ở Thử Thách Hàng Tuần. Thứ tỏa sáng như ánh trăng này có thể dùng để đổi tại Cửa Hàng Mythag."
@@ -22487,10 +23419,10 @@ local Text_Item = readonly({
     Text = "Đá Triết Gia"
   },
   Item_9544_Desc = {
-    Text = "Lịch sử có thể lặp lại, vũ trụ có thể là ngoại lệ. \nTrang giấy rách ghi lại những ký tự huyền bí, dùng để thăng cấp vật liệu thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Lịch sử có thể lặp lại, nhưng có lẽ vũ trụ không hề hoạt động như thế.\n Trang giấy này được ghi lại bằng ngôn ngữ huyền bí, dùng làm vật liệu để Đánh Thức Thể Thức Tỉnh cõi Hỗn Mang."
   },
   Item_9544_Name = {
-    Text = "Phân đoạn thuần trắng"
+    Text = "Mảnh Giấy Trắng"
   },
   Item_9545_Desc = {
     Text = "\"Tôi không nghĩ rằng mình còn có thể đứng dậy. Có cơ hội chiến đấu vì công lý một lần nữa là vinh dự của tôi.\"\n·Xóa bỏ trạng thái tiêu cực cho đội\n·Khả năng bảo vệ bùng nổ"
@@ -22580,10 +23512,10 @@ local Text_Item = readonly({
     Text = "Hải Vực Hiệu Triệu: Hồi Ức Lãng Quên"
   },
   Item_9551_Desc = {
-    Text = "Cánh chỉ chịu trách nhiệm cung cấp vẻ đẹp, có giá năm phiến đá. \n Con bướm pha lê lấp lánh. Phần lớn thân thể đã bị kết tinh hóa. \n Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Đôi cánh ấy giờ chẳng còn giá trị gì, có lẽ là hơn năm đồng… gì đó.\n Cánh bướm pha lê lấp lánh. Phần lớn thân thể đã bị kết tinh hóa. \n Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hỗn Mang"
   },
   Item_9551_Name = {
-    Text = "Bướm tinh thể lấp lánh"
+    Text = "Bướm Pha Lê Sáng"
   },
   Item_9552_Desc = {
     Text = "Thuộc tính chính được nhận ngẫu nhiên từ tỷ lệ chí mạng, thương chí mạng, cấp độ sạc chìa khóa bạc và cấp độ hồi điên cuồng."
@@ -22616,10 +23548,10 @@ local Text_Item = readonly({
     Text = "Tương truyền rằng người đầu tiên chế tạo ra Golem đã nuôi dưỡng nó bằng chính máu của họ."
   },
   Item_9555_Desc = {
-    Text = "Đúng vậy, mọi thứ đều có thể được tinh luyện. Bản năng của bạn, trí tuệ của bạn, thậm chí cả trái tim của bạn... Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra không khác gì nhau. \n Nguyên liệu để nâng cấp thể thức tỉnh Hải Vực."
+    Text = "Vâng, mọi thứ đều có thể được tinh luyện. \n Bản năng của bạn, lý trí của bạn, thậm chí là linh hồn của bạn… \n Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \n Vật liệu dùng để Đánh Thức Thể Thức Tỉnh trong cõi Hải Vực."
   },
   Item_9555_Name = {
-    Text = "Temper tâm hồn"
+    Text = "Linh Trí Tinh Luyện"
   },
   Item_9556_Desc = {
     Text = "Khi kinh nghiệm đạt đến một mức nhất định, cấp độ của Người Giữ Khóa sẽ được nâng lên. Có thể tiêu thụ Menophin để nhận thêm  trong các chế độ chơi như Điều Tra, Thực Hành , v.v."
@@ -22661,16 +23593,16 @@ local Text_Item = readonly({
     Text = "Hộp Hỗ Trợ Đặc Huấn"
   },
   Item_9559_Desc = {
-    Text = "Để duy trì sự tồn tại của loài người. \n Những ký ức được bảo tồn trong khung hình, dùng làm nguyên liệu để thăng cấp giới vực thịt máu và đánh thức thân thể được đánh thức."
+    Text = "Để duy trì và bảo vệ cho sự tồn vong của loài người. \n Ký Ức được bảo tồn trong một chiếc khung. Dùng làm nguyên liệu Đánh Thức cho Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9559_Name = {
-    Text = "Bản sao ký ức"
+    Text = "Bản Sao Ký Ức"
   },
   Item_9560_Desc = {
-    Text = "Lịch sử có thể lặp lại, vũ trụ có thể là ngoại lệ.\nVăn thư ghi chép chữ viết huyền bí, dùng làm vật liệu để thăng cấp thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Lịch sử có thể lặp lại, nhưng có lẽ vũ trụ không hề hoạt động như thế.\n Tập giấy này được ghi lại bằng ngôn ngữ huyền bí, dùng làm vật liệu để Đánh Thức Thể Thức Tỉnh cõi Hỗn Mang."
   },
   Item_9560_Name = {
-    Text = "Tài liệu Sạch"
+    Text = "Tập Giấy Trắng"
   },
   Item_9561_Desc = {
     Text = "Chỉ sử dụng vũ khí SR cho thử nghiệm"
@@ -22688,10 +23620,10 @@ local Text_Item = readonly({
     Text = "Hộp Bí Ẩn: Tiệc Từ Xa"
   },
   Item_9563_Desc = {
-    Text = "Trao cho chúng ta tri thức mà ta không biết. \nPhim đặc biệt từ Hiệp hội thơ Phêlin, có thể chuyển ngữ tri thức của con người. \nDùng để khai sáng người đánh thức vương quốc siêu cấp."
+    Text = "Ban cho chúng tôi linh hồn vô hình, tri thức vô biên. \n Đến từ cuộn phim đặc biệt của Hội thơ Felin, có thể ghi lại cội nguồn của con người. \n Dùng để Đánh Thức Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9563_Name = {
-    Text = "Mô hình linh tri thức"
+    Text = "Mô Hình Linh Tri Thức"
   },
   Item_9564_Desc = {
     Text = "Thuộc tính chính được nhận ngẫu nhiên từ các lựa chọn: thông thạo giới vực, rơi dấu đen, kháng cự tử vong và hiệu ứng sát thương."
@@ -22712,43 +23644,43 @@ local Text_Item = readonly({
     Text = "Đó là chân lý vĩnh cửu chiếu sáng đôi mắt ta."
   },
   Item_95667_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân thành phố di hài không thích thấy thi thể bị xúc phạm, ngay cả những phần còn lại cũng vậy. Có lẽ bạn có thể đổi chúng lấy một món quà đẹp tại quán ăn.  \n\n\nÍt nhất rơi {s1} cái"
   },
   Item_95667_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95668_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95668_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95669_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95669_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95670_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95670_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95671_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95671_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95672_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95672_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95673_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95673_Name = {
     Text = "Xương tay thối rữa"
@@ -22765,13 +23697,13 @@ local Text_Item = readonly({
   },
   Item_95675_Name = {Text = "Doresain"},
   Item_95676_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân thành phố di hài không thích thấy thi thể bị xúc phạm, ngay cả những phần còn lại cũng vậy. Có lẽ bạn có thể đổi chúng lấy một món quà đẹp tại quán ăn.  \n\n\nÍt nhất rơi {s1} cái"
   },
   Item_95676_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95677_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95677_Name = {
     Text = "Xương tay thối rữa"
@@ -22783,7 +23715,7 @@ local Text_Item = readonly({
     Text = "Xương tay thối rữa"
   },
   Item_95679_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân thành phố di hài không thích thấy thi thể bị xúc phạm, ngay cả những phần còn lại cũng vậy. Có lẽ bạn có thể đổi chúng lấy một món quà đẹp tại quán ăn.  \n\n\nÍt nhất rơi {s1} cái"
   },
   Item_95679_Name = {
     Text = "Xương tay thối rữa"
@@ -22793,56 +23725,56 @@ local Text_Item = readonly({
   },
   Item_9567_Name = {Text = "Bạc"},
   Item_95680_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95680_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95681_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95681_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95682_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân thành phố di hài không thích thấy thi thể bị xúc phạm, ngay cả những phần còn lại cũng vậy. Có lẽ bạn có thể đổi chúng lấy một món quà đẹp tại quán ăn.  \n\n\nÍt nhất rơi {s1} cái"
   },
   Item_95682_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95683_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95683_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95684_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95684_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95685_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95685_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95686_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân thành phố di hài không thích thấy thi thể bị xúc phạm, ngay cả những phần còn lại cũng vậy. Có lẽ bạn có thể đổi chúng lấy một món quà đẹp tại quán ăn.  \n\n\nÍt nhất rơi {s1} cái"
   },
   Item_95686_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95687_Name = {Text = "Doresain"},
   Item_95688_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân thành phố di hài không thích thấy thi thể bị xúc phạm, ngay cả những phần còn lại cũng vậy. Có lẽ bạn có thể đổi chúng lấy một món quà đẹp tại quán ăn.  \n\n\nÍt nhất rơi {s1} cái"
   },
   Item_95688_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95689_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95689_Name = {
     Text = "Xương tay thối rữa"
@@ -22870,43 +23802,43 @@ local Text_Item = readonly({
     Text = "Trăng tròn đã lên cao, vua xác sống chào bạn.\nTối nay, chúng ta sẽ uống căm hận từ đầu tướng địch.\nTối nay, chúng ta sẽ đo lường sự vĩnh hằng bằng xương sườn của người yêu."
   },
   Item_95692_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95692_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95693_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95693_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95694_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95694_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95695_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân thành phố di hài không thích thấy thi thể bị xúc phạm, ngay cả những phần còn lại cũng vậy. Có lẽ bạn có thể đổi chúng lấy một món quà đẹp tại quán ăn.  \n\n\nÍt nhất rơi {s1} cái"
   },
   Item_95695_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95696_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95696_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95697_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95697_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95698_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95698_Name = {
     Text = "Xương tay thối rữa"
@@ -22939,25 +23871,25 @@ local Text_Item = readonly({
     Text = "Hoạt động của Dullesain"
   },
   Item_95701_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân thành phố di hài không thích thấy thi thể bị xúc phạm, ngay cả những phần còn lại cũng vậy. Có lẽ bạn có thể đổi chúng lấy một món quà đẹp tại quán ăn.  \n\n\nÍt nhất rơi {s1} cái"
   },
   Item_95701_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95702_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95702_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95703_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân thành phố di hài không thích thấy thi thể bị xúc phạm, ngay cả những phần còn lại cũng vậy. Có lẽ bạn có thể đổi chúng lấy một món quà đẹp tại quán ăn.  \n\n\nÍt nhất rơi {s1} cái"
   },
   Item_95703_Name = {
     Text = "Xương tay thối rữa"
   },
   Item_95704_Desc = {
-    Text = "Chủ nhân của Thành Phố Mộ Bia không thích nhìn thấy người chết bị Xâm phạm, dù chỉ là những chi thể còn sót lại này cũng không được. Có lẽ có thể dùng chúng để đổi lấy một món quà tốt tại nhà hàng.\n\nRơi ít nhất {s1} cái"
+    Text = "Chủ nhân của Thành phố Mai Táng không thích thấy những người đã khuất bị xúc phạm, ngay cả những phần thân thể còn sót lại cũng không được. Có lẽ có thể đổi chúng lấy một món quà tốt trong nhà hàng.\n\n Ít nhất rơi ra {s1} cái"
   },
   Item_95704_Name = {
     Text = "Xương tay thối rữa"
@@ -22969,13 +23901,13 @@ local Text_Item = readonly({
     Text = "Hồi kết của bài thơ"
   },
   Item_9570_StoryDesc = {
-    Text = "Khi cô mở mắt trong nhà hoa, ngọn lửa đã bao trùm cả khu vườn, tiến đến trước mặt cô. \nCánh cửa nhà hoa bị khóa từ bên ngoài, không khí ngập tràn mùi rượu và dầu. Cô gọi tên Collette lớn tiếng, cho đến khi giọng nói bị khói làm khản đặc, đáp lại cô chỉ có tiếng gió của ngọn lửa. \nCô cảm thấy may mắn. May thay Collette ra ngoài, nếu không với ngọn lửa lớn như vậy, cô ấy cũng sẽ gặp nguy hiểm. \nCô cảm thấy buồn. Trong khoảnh khắc cuối cùng của cuộc đời, cô không thể gặp người bạn thân yêu lần cuối. Khi Collette trở về, nhìn thấy khu vườn bị thiêu rụi và bản thân cô, chắc chắn cô ấy sẽ rất buồn? \nCô cảm thấy tiếc nuối. Cuộc sống của họ đang trở nên tốt đẹp hơn, nhưng ngọn lửa này sẽ kết thúc mọi thứ. \nCháy. Ngôi nhà đang cháy. Bầu trời đang cháy. Lá cây đang cháy. Hoa đang cháy. Những cảnh tượng từng diễn ra trong khu vườn hiện lên trước mắt cô: cô đưa cô ấy đến khu vườn, cô đưa cho cô ấy một bông hồng, cô làm việc suốt cả ngày để mang đến cho cô ấy những chiếc bánh mì mềm mại. Họ chơi đùa, đuổi bắt, nằm dưới ánh nắng bình yên, mơ ước về ngày họ sẽ sống trong phòng của quý bà. \nCháy. Quá khứ đang cháy. Tương lai đang cháy. Khu vườn mang theo tất cả câu chuyện và tình cảm, đang cháy điên rồ. \nNước mắt chảy xuống khuôn mặt cô, dưới sức nóng của ngọn lửa, nhanh chóng biến mất. \nCô cảm thấy đẹp. Trong thơ ca, nỗi đau và sự tiếc nuối là đẹp. Cô tìm kiếm khắp nơi, tìm thấy giấy và bút đã bị ngọn lửa xâm chiếm gần hết. \nLòng biết ơn, tình yêu, sự lưu luyến, lời chúc phúc, vẻ đẹp. Cô muốn để lại tất cả những điều tốt đẹp nhất này cho Collette. \n \"... gửi Collette. Ôrla, trong ngọn lửa.\"\nTại cuối trang thơ, cô để lại dấu ký cuối cùng. \nỞ cách đó trăm mét, trên con đường đối diện khu vườn, Collette dường như cảm nhận được điều gì đó. Cô ngẩng đầu lên, ánh sáng của ngọn lửa chiếu rọi lên khuôn mặt cô. \nNước mắt chảy xuống khuôn mặt cô, dưới sức nóng của ngọn lửa, nhanh chóng biến mất."
+    Text = "Khi cô mở mắt ra trong nhà kính trồng hoa, ngọn lửa lớn đã quét qua cả khu vườn, ập đến trước mặt cô.\nỔ khóa nhà hoa đã bị khóa từ bên ngoài, trong không khí nồng nặc mùi cồn và dầu mỡ. Cô lớn tiếng gọi tên Colette, cho đến khi giọng khàn đặc vì sặc khói, đáp lại cô cũng chỉ có tiếng gầm rít của ngọn lửa.\nCô cảm thấy may mắn. May mà Colette đã ra ngoài, nếu không trong ngọn lửa lớn nhường này, cô ấy cũng sẽ gặp nguy hiểm.\nCô cảm thấy buồn bã. Vào khoảnh khắc cuối cùng của cuộc đời, cô đã không thể gặp mặt người bạn tri kỷ lần cuối. Khi Colette trở về, nhìn thấy khu vườn bị thiêu rụi và bản thân mình, chắc hẳn sẽ đau lòng lắm nhỉ?\nCô cảm thấy nuối tiếc. Cuộc sống của họ đang dần tốt lên, nhưng ngọn lửa này sẽ đặt dấu chấm hết cho họ.\nCháy. Ngôi nhà đang cháy. Bầu trời đang cháy. Lá cây đang cháy. Cánh hoa đang cháy. Từng khung cảnh trải qua trong khu vườn diễn ra, luân chuyển trước mắt cô: cô dẫn cô ấy đến khu vườn, cô đưa cho cô ấy bông hồng, cô dùng một ngày lao động để mang về cho cô ấy ổ bánh mì mềm mại. Họ vui đùa, đuổi bắt, nằm dưới ánh nắng yên bình, mơ tưởng về một ngày được dọn vào căn phòng của phu nhân Bá tước.\nCháy. Quá khứ đang cháy. Tương lai đang cháy. Khu vườn mang theo tất cả câu chuyện, tất cả tình cảm, điên cuồng bốc cháy.\nNước mắt lăn dài trên má cô, dưới sự thiêu đốt của ngọn lửa, nhanh chóng biến mất không dấu vết.\nCô cảm thấy đẹp đẽ. Trong thi ca, đau đớn và nuối tiếc là một vẻ đẹp. Cô tìm kiếm khắp nơi, tìm được giấy và bút sắp bị ngọn lửa thiêu rụi hoàn toàn.\nBiết ơn, quyến luyến, lưu luyến, chúc phúc, tươi đẹp. Cô muốn để lại tất cả những gì tốt đẹp nhất cho Colette.\n\"…Gửi Colette. Ôrla, giữa biển lửa.\"\nỞ phần cuối của trang thơ, cô để lại chữ ký cuối cùng.\nCách đó trăm mét, trên con đường đối diện khu vườn, Colette dường như cảm nhận được điều gì đó. Cô ngẩng đầu lên, ánh lửa dữ dội phản chiếu lên gương mặt cô.\nNước mắt lăn dài trên má cô, dưới sự thiêu đốt của ngọn lửa, nhanh chóng biến mất không dấu vết."
   },
   Item_9571_Desc = {
-    Text = "Tỏa sáng với ánh sáng tím bí ẩn, được cho là mảnh vỡ còn lại khi một thiên thạch rơi xuống thung lũng sông Cambrian. \nDùng để nâng cấp kỹ năng của thân thể được đánh thức trong siêu việt giới vực."
+    Text = "Khoáng thạch lấp lánh ánh tím huyền bí, được cho là mảnh vỡ còn lại khi một thiên thạch rơi xuống thung lũng sông Cambrian. \nDùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9571_Name = {
-    Text = "Mảnh vỡ thiên thạch"
+    Text = "Mảnh Vỡ Thiên Thạch"
   },
   Item_9573_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Hồi Ánh Bạc, Hồi Aliemus, Khuếch Đại Sát Thương, Kháng Tử."
@@ -22991,10 +23923,10 @@ local Text_Item = readonly({
   },
   Item_9574_Name = {Text = "Doll"},
   Item_9575_Desc = {
-    Text = "Bây giờ không ai dám dùng nó để bói toán nữa rồi. \n Tinh thể màu tím bị bao phủ bởi dung dịch ăn mòn, được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong siêu việt giới vực."
+    Text = "Nó không còn giá trị sử dụng để chiêm tinh nữa rồi. \n Tinh thể màu tím bị bao phủ bởi Slime Phân Rã, được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9575_Name = {
-    Text = "Minerak bị hỏng"
+    Text = "Mảnh Vỡ Khoáng Thạch"
   },
   Item_9576_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Tỉ Lệ Chí Mạng, Sát Thương Chí Mạng, Hồi Ánh Bạc, Hồi Aliemus."
@@ -23012,7 +23944,7 @@ local Text_Item = readonly({
     Text = "Bộ sưu tập quý giá nhất"
   },
   Item_9577_StoryDesc = {
-    Text = "Bạn lần đầu tiên gặp một golem sống là tại nhà của nữ học giả. \n「Cho đến tận bây giờ, cô ấy vẫn làm tôi ngạc nhiên. Đối với tôi, cô ấy chính là vũ trụ.」\nGolem mỉm cười cơ khí với bạn, miệng lảm nhảm những lời mơ hồ. \nBạn nhìn vào đôi mắt xám của cô ấy, cảm thấy như đang đứng giữa một biển xám cuồn cuộn, ánh sáng lấp lánh đang bò từ một đường chân trời sang đường chân trời khác. \n\nTrước khi rời đi, nữ học giả đưa cho bạn một cuốn sổ cũ nát, ghi chép cách chế tạo golem. \nĐêm hôm đó, bạn trải ra nó và nghiên cứu những công thức và chú ngữ viết vội, nhưng trong đầu bạn đầy rẫy nụ cười khó nắm bắt của golem. \nBạn không thể quên cô ấy. \n\nMấy ngày sau, bạn tìm một lý do để ghé thăm lại. \nBạn bước qua đống sách, dụng cụ, xương cốt chất cao như núi, tách ra lớp màn dày và mạng nhện bị cuốn vào, cuối cùng ngồi xổm trước golem. \nNữ học giả co ro ở góc phòng. Chỉ vài ngày, cô ấy đã tiều tụy, ánh mắt đã mất hết ánh sáng. \n「Bạn vẫn đến... giống như họ.」\nNữ học giả ho yếu đuối. \n「Đúng vậy... tôi đến rồi.」\nBạn nhặt lấy tay golem và hôn liên tục. \nNgón tay lạnh nhẹ vuốt cổ bạn, kèm theo chút đau đớn nhỏ, bạn nhắm mắt. \n\nKhi tỉnh dậy, bạn đang tắm trong ánh nắng trắng ấm áp, thân thể di chuyển theo nhịp sóng biển dịu dàng. \nBạn cảm thấy nhẹ nhàng chưa từng có, như linh hồn đã rời khỏi thân thể. \nBạn quay đầu, nhìn thấy những đầu lâu màu xám đen. \nHọ hét lên, vặn vẹo, như những bông hoa đen hoang dã, rải rác trên biển nguyên chất xám. \n「Không——」\nHọng ói ra chất lỏng đen, bạn không thể cử động. \nThì ra bạn cũng đã trở thành một phần của những đầu lâu đó. \n\n「@2 năm 6 tháng, nhà luyện kim nổi tiếng Romanin Ludwig được phát hiện chết một cách kỳ lạ trong thư phòng nhà mình, đầu lâu biến mất, cùng với cuốn sách luyện kim bí ẩn...」\n\n(Nội dung trên được ghi chép trong Tập II của 「Những Điều Thú Vị về Luyện Kim」 tại Thư viện Misaque)"
+    Text = "Bạn lần đầu tiên gặp một golem sống là tại nhà của nữ học giả. \n\"Cho đến tận bây giờ, cô ấy vẫn làm tôi ngạc nhiên. Đối với tôi, cô ấy chính là vũ trụ.\"\nGolem mỉm cười cơ khí với bạn, miệng lảm nhảm những lời mơ hồ. \nBạn nhìn vào đôi mắt xám của cô ấy, cảm thấy như đang đứng giữa một biển xám cuồn cuộn, ánh sáng lấp lánh đang bò từ một đường chân trời sang đường chân trời khác. \n\nTrước khi rời đi, nữ học giả đưa cho bạn một cuốn sổ cũ nát, ghi chép cách chế tạo golem. \nĐêm hôm đó, bạn trải ra nó và nghiên cứu những công thức và chú ngữ viết vội, nhưng trong đầu bạn đầy rẫy nụ cười khó nắm bắt của golem. \nBạn không thể quên cô ấy. \n\nMấy ngày sau, bạn tìm một lý do để ghé thăm lại. \nBạn bước qua đống sách, dụng cụ, xương cốt chất cao như núi, tách ra lớp màn dày và mạng nhện bị cuốn vào, cuối cùng ngồi xổm trước golem. \nNữ học giả co ro ở góc phòng. Chỉ vài ngày, cô ấy đã tiều tụy, ánh mắt đã mất hết ánh sáng. \n\"Bạn vẫn đến... giống như họ.\"\nNữ học giả ho yếu đuối. \n\"Đúng vậy... tôi đến rồi.\"\nBạn nhặt lấy tay golem và hôn liên tục. \nNgón tay lạnh nhẹ vuốt cổ bạn, kèm theo chút đau đớn nhỏ, bạn nhắm mắt. \n\nKhi tỉnh dậy, bạn đang tắm trong ánh nắng trắng ấm áp, thân thể di chuyển theo nhịp sóng biển dịu dàng. \nBạn cảm thấy nhẹ nhàng chưa từng có, như linh hồn đã rời khỏi thân thể. \nBạn quay đầu, nhìn thấy những đầu lâu màu xám đen. \nHọ hét lên, vặn vẹo, như những bông hoa đen hoang dã, rải rác trên biển nguyên chất xám. \n\"Không——\"\nHọng ói ra chất lỏng đen, bạn không thể cử động. \nThì ra bạn cũng đã trở thành một phần của những đầu lâu đó. \n\n\"@2 năm 6 tháng, nhà luyện kim nổi tiếng Romanin Ludwig được phát hiện chết một cách kỳ lạ trong thư phòng nhà mình, đầu lâu biến mất, cùng với cuốn sách luyện kim bí ẩn...\"\n\n(Nội dung trên được ghi chép trong Tập II của \"Những Điều Thú Vị về Luyện Kim\" tại Thư viện Misaque)"
   },
   Item_9578_Desc = {
     Text = "Chế phẩm bí ẩn do Winkle phát triển nhằm giúp điều tra viên giữ được lý trí trong huyễn cảnh. Tác dụng phụ không rõ, xin sử dụng cẩn thận. \n Khi lượng Menophine hiện tại nhỏ hơn 300, chúng sẽ được tự động bổ sung 1 Menophine mỗi 5 phút; Vượt quá 300, sẽ tự động bổ sung 1 Menophine mỗi 15 phút. \n Tối đa có thể giữ 3000 Menophine."
@@ -23034,7 +23966,7 @@ local Text_Item = readonly({
     Text = "Chào đời bí mật"
   },
   Item_9581_StoryDesc = {
-    Text = "Mẹ. mẹ. \nMuphí đã mất hầu hết ký ức liên quan đến người đó từ lâu. \nCó người nói rằng, người mẹ sắp chết đã bảo vệ cô, máu làm nghẹt cổ họng cô. \nSau đó mọi người xông lên, thô lỗ tách họ ra. \nChính vào khoảnh khắc đó, Muphí nhìn thấy khuôn mặt của mẹ. Đó là một khuôn mặt điên rồ nhưng rất đẹp. \nKể từ khi có thể nhớ, cô đã có một \"mẹ\" mới. \nÔn hòa, cẩn trọng, bà ấy sẽ đáp ứng mọi yêu cầu vô lý của Muphí, nhưng vẫn giữ khoảng cách vừa đủ. \nKhi Muphí nghĩ rằng mối quan hệ của họ sẽ tiếp tục như vậy, giống như biểu cảm của Miriam không bao giờ thay đổi, cô bị nâng lên ngai vàng đen tối, trong giấc mơ thấy quả \"trứng\" phát sáng. \nNó lấp lánh trong đêm tối, giống như đôi mắt, lại giống như ngôi sao. Tiếng hát hư ảo vang vọng xung quanh đền thánh: \n<Italic:từ @1 của con gái mình, thần minh của @1 đến @1...> \nCô được giao một sứ mệnh vĩ đại có liên quan và không liên quan đến cô: trở thành người mẹ giúp thần minh tái sinh. \nThật kỳ lạ. Cô vẫn chưa hiểu rõ thế nào là mẹ, thế nào là con gái, nhưng lại phải bắt đầu học cách làm một \"mẹ\". \nMuphí nhớ lại khuôn mặt đẹp đẽ nhưng điên rồ kia, nhớ lại vị ngọt đắng trên đầu lưỡi. \nNgười phụ nữ đẹp đẽ đó, chắc chắn không muốn tôi rơi xuống mộ phần như thế này, phải không?"
+    Text = "Mẹ. Mẹ.\nMuphí từ lâu đã đánh mất phần lớn ký ức liên quan đến mẹ.\nCó người nói, người mẹ cận kề cái chết đã che chở cho cô, máu tươi sặc vào cổ họng cô.\nSau đó mọi người xông lên, thô bạo tách rời hai mẹ con.\nNgay tại khoảnh khắc ấy, Muphí đã nhìn thấy dung mạo của mẹ. Gương mặt đó thần sắc điên cuồng, nhưng lại vô cùng xinh đẹp.\nSau khi biết nhớ sự việc, cô có một người \"mẹ\" mới.\nÔn hòa, thận trọng, bà đáp ứng mọi yêu cầu vô lý của Muphí, nhưng luôn giữ một khoảng cách không gần không xa.\nKhi Muphí tưởng rằng mối quan hệ của họ sẽ mãi mãi như thế, cũng giống như biểu cảm không bao giờ thay đổi của Miriam, thì cô được nâng lên thật cao trên ngai vàng đen kịt, và nhìn thấy \"trứng\" tỏa ra lân quang trong giấc mộng.\nNó lấp lánh trong đêm tối, như đôi mắt, lại như những vì sao. Tiếng hát phiêu diêu vang vọng xung quanh thánh sở:\n<Italic:Từ trong @1 của con gái ngài, thần linh @1 giáng lâm @1…>\nCô được trao cho một sứ mệnh vĩ đại vừa liên quan lại vừa chẳng liên quan đến mình: Trở thành người mẹ khiến thần minh tái sinh.\nThật kỳ lạ làm sao. Cô còn chưa hiểu rõ thế nào là mẹ, thế nào là con gái, vậy mà đã phải bắt đầu học cách làm một người \"mẹ\".\nMuphí nhớ lại gương mặt xinh đẹp mà điên cuồng kia, nhớ lại hương vị vừa ngọt ngào vừa đắng ngắt nơi đầu lưỡi.\nNgười xinh đẹp ấy, hẳn là không hy vọng mình rơi xuống nấm mồ như thế này đâu, phải không?"
   },
   Item_9582_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Hồi Ánh Bạc, Hồi Aliemus, Thông Thạo Giới Vực, Hiệu Quả Hắc Kim."
@@ -23065,10 +23997,10 @@ local Text_Item = readonly({
     Text = "Hú... ú... ú..."
   },
   Item_9586_Desc = {
-    Text = "Nhà có gió lùa. Còn hơn là không có. \nVỏ kén còn sót lại. Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực thịt máu."
+    Text = "Nhà có gió lùa vẫn tốt hơn không. \nVỏ kén khô còn sót lại. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9586_Name = {
-    Text = "Pupae gió khô"
+    Text = "Kén Nhộng Khô"
   },
   Item_9587_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Hồi Ánh Bạc, Hồi Aliemus, Khuếch Đại Sát Thương, Kháng Tử."
@@ -23110,22 +24042,22 @@ local Text_Item = readonly({
     Text = "Chưa hoàn thành"
   },
   Item_9592_Desc = {
-    Text = "Để duy trì sự tồn tại của loài người. \n Cảm xúc được bảo tồn trong khung hình. Dùng làm nguyên liệu thăng cấp giới vực thịt máu để thức tỉnh thân thể."
+    Text = "Để duy trì và bảo vệ cho sự tồn vong của loài người. \n Cảm xúc được bảo tồn trong một chiếc khung. Dùng làm nguyên liệu Đánh Thức cho Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9592_Name = {
-    Text = "Bản sao cảm xúc"
+    Text = "Bản Sao Cảm Xúc"
   },
   Item_9593_Desc = {
-    Text = "Lịch sử có thể lặp lại, vũ trụ có thể là ngoại lệ.\nVăn thư ghi chép chữ viết huyền bí, dùng làm vật liệu để thăng cấp thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Lịch sử có thể lặp lại, nhưng có lẽ vũ trụ không hề hoạt động như thế.\n Tập giấy này được ghi lại bằng ngôn ngữ huyền bí, dùng làm vật liệu để Đánh Thức Thể Thức Tỉnh cõi Hỗn Mang."
   },
   Item_9593_Name = {
-    Text = "Tài liệu Sạch"
+    Text = "Tập Giấy Trắng"
   },
   Item_9594_Desc = {
-    Text = "Biểu tượng, chữ viết, ký ức,… nó sẽ sửa đổi mọi thứ.\nDùng để chuyển ghi bí ẩn. Sau khi chuyển ghi, bí ẩn sẽ ngẫu nhiên tạo ra thuộc tính phụ mới."
+    Text = "Bất kể là những biểu tượng, dòng chữ hay ký ức,… nó sẽ thay đổi tất cả. \nDùng cho việc nâng cấp Khế Ước và Hoàn Ký. Khế Ước khi được nâng cấp sẽ tăng thuộc tính chính. Khi Hoàn Ký sẽ nhận được ngẫu nhiên thuộc tính phụ với cấp độ khác nhau."
   },
   Item_9594_Name = {
-    Text = "Chấn ấn nghìn mặt"
+    Text = "Dấu Ấn Vạn Diện"
   },
   Item_9595_Desc = {
     Text = "Đó là linh trí thất lạc của ý chí cổ xưa. Misaque thông qua nghi thức huyền bí để khơi dậy linh trí của thể thức tỉnh, thể thức tỉnh được khơi dậy sẽ tăng cường khả năng tinh thần một cách vĩnh viễn.\nKhi nhận lại tinkerer, sẽ kích hoạt khởi linh của tinkerer."
@@ -23184,10 +24116,10 @@ local Text_Item = readonly({
   },
   Item_9603_Name = {Text = "Lily"},
   Item_9604_Desc = {
-    Text = "Ban cho chúng tôi một tinh thần bí ẩn. \n Xuất phát từ phim đặc biệt của Hội thơ Philin, có khả năng chuyển ghi tinh thần con người. \n Dùng làm vật liệu để thăng cấp thân thể được đánh thức trong siêu không gian giới vực."
+    Text = "Ban cho chúng tôi tinh thần mà chưa thể thấu. \n Đến từ cuộn phim đặc biệt của Hội thơ Felin, có thể ghi lại tinh thần của con người. \n Dùng để Đánh Thức Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9604_Name = {
-    Text = "Templat tinh thần"
+    Text = "Mô Hình Tinh Thần"
   },
   Item_9605_Name = {
     Text = "Sổ tay của Francis"
@@ -23199,10 +24131,10 @@ local Text_Item = readonly({
     Text = "Tiệc xa xôi"
   },
   Item_9607_Desc = {
-    Text = "Một số công việc hàng ngày phức tạp nhưng không thể không làm. \nCon dấu màu đỏ dùng để phê duyệt báo cáo, giúp tăng tiến độ đề tài học kỳ, chứng minh rằng bạn là một học sinh chăm chỉ và không bao giờ lười biếng."
+    Text = "Là những công việc nhàm chán nhưng không thể thiếu. \nCon dấu màu đỏ dùng để phê duyệt báo cáo, giúp tăng tiến độ Nhật Ký, chứng minh rằng bạn là một học sinh chăm chỉ và không bao giờ lười biếng."
   },
   Item_9607_Name = {
-    Text = "Bukti chủ đề"
+    Text = "EXP Môn Học"
   },
   Item_9608_Desc = {
     Text = "Vũ khí R chỉ dành cho thử nghiệm"
@@ -23239,10 +24171,10 @@ local Text_Item = readonly({
     Text = "Slime Ngọt"
   },
   Item_9613_Desc = {
-    Text = "Lịch sử có thể lặp lại, vũ trụ có thể là ngoại lệ. \nTrang giấy rách ghi lại những ký tự huyền bí, dùng để thăng cấp vật liệu thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Lịch sử có thể lặp lại, nhưng có lẽ vũ trụ không hề hoạt động như thế.\n Trang giấy này được ghi lại bằng ngôn ngữ huyền bí, dùng làm vật liệu để Đánh Thức Thể Thức Tỉnh cõi Hỗn Mang."
   },
   Item_9613_Name = {
-    Text = "Phân đoạn thuần trắng"
+    Text = "Mảnh Giấy Trắng"
   },
   Item_9614_Desc = {
     Text = "Đó là linh trí thất lạc của ý chí cổ xưa. Misaque thông qua nghi thức huyền bí để khơi dậy linh trí của thể thức tỉnh, thể thức tỉnh được khơi dậy sẽ tăng cường khả năng tinh thần một cách vĩnh viễn.\nKhi nhận thêm Vanda thông qua chuyển đổi, dùng để kích hoạt khởi linh của Vanda."
@@ -23296,10 +24228,10 @@ local Text_Item = readonly({
     Text = "Bướm Pha Lê Sáng"
   },
   Item_9622_Desc = {
-    Text = "Đúng vậy, mọi thứ đều có thể được tinh luyện. Bản năng của bạn, trí tuệ của bạn, thậm chí cả trái tim của bạn... cuối cùng bạn sẽ nhận ra, bạn và họ thực sự không khác gì nhau. \nVật liệu dùng để nâng cấp thân thể được đánh thức trong Hải Vực."
+    Text = "Vâng, mọi thứ đều có thể được tinh luyện. \n Bản năng của bạn, lý trí của bạn, thậm chí là linh hồn của bạn… \n Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \n Vật liệu dùng để Đánh Thức Thể Thức Tỉnh trong cõi Hải Vực."
   },
   Item_9622_Name = {
-    Text = "Luyện chế lý trí"
+    Text = "Lý Trí Tinh Luyện"
   },
   Item_9623_Desc = {
     Text = "Tăng lượng sát thương mà người sở hữu tạo ra mỗi lần, sau khi kết thúc lượt siêu vi, có thể kích hoạt thêm độc cho kẻ thù."
@@ -23349,10 +24281,10 @@ local Text_Item = readonly({
     Text = "Hú... ú... ú..."
   },
   Item_9629_Desc = {
-    Text = "Hàng trăm triệu năm trước, chúng thống trị các đại dương ấm áp. \n Hóa thạch của crinoid cao gầy. Dùng để nâng cấp kỹ năng của thân thể được thức tỉnh trong vùng biển sâu."
+    Text = "Hàng triệu năm về trước, chúng mọc đầy rẫy khắp nơi ở vùng nước ấm. \n Hóa thạch của hoa huệ biển cao. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hải Vực."
   },
   Item_9629_Name = {
-    Text = "High Stemmed Crinoid"
+    Text = "Huệ Biển Cao"
   },
   Item_9630_Desc = {
     Text = "Có xác suất nhận được thêm sức mạnh số học và điều khiển xúc tu tấn công kẻ thù trong khi sử dụng \"Đánh đòn\"."
@@ -23373,10 +24305,10 @@ local Text_Item = readonly({
     Text = "Tương truyền rằng, người tạo ra Golem đầu tiên đã dùng chính tay của mình để phá hủy nó."
   },
   Item_9632_Desc = {
-    Text = "Ban cho chúng tôi một tinh thần bí ẩn. \n Xuất phát từ phim đặc biệt của Hội thơ Philin, có khả năng chuyển ghi tinh thần con người. \n Dùng làm vật liệu để thăng cấp thân thể được đánh thức trong siêu không gian giới vực."
+    Text = "Ban cho chúng tôi tinh thần mà chưa thể thấu. \n Đến từ cuộn phim đặc biệt của Hội thơ Felin, có thể ghi lại tinh thần của con người. \n Dùng để Đánh Thức Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9632_Name = {
-    Text = "Templat tinh thần"
+    Text = "Mô Hình Tinh Thần"
   },
   Item_96331_Desc = {
     Text = "Có thể nhận được sau khi mua \"Chủ đề cốt lõi\" trong \"Đề tài học kỳ\".\n \"Bất kể khi nào đến Bể đen, bạn đều thấy trên mặt cô ấy là nụ cười kỳ quái đó, bạn thường nghi ngờ liệu có phải dung thực đã phá hủy vỏ não vận động của cô ấy, hay phần amygdala biểu đạt cảm xúc chỉ còn lại duy nhất một loại này.\""
@@ -23397,10 +24329,10 @@ local Text_Item = readonly({
     Text = "Đề tài học kỳ thứ 20"
   },
   Item_9633_Desc = {
-    Text = "Nó không phải là một tác phẩm nghệ thuật, mà là kết cục bi thương khi con bướm va chạm với nhà luyện kim. \n Bướm pha lê bình thường. Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Tưởng chừng là một tác phẩm nghệ thuật, nào ngờ nó chỉ là một kết cục bi thương khi con bướm ấy va phải những quá trình luyện kim.\n Cánh bướm pha lê bình thường. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hỗn Mang"
   },
   Item_9633_Name = {
-    Text = "Bướm tinh thể mất màu"
+    Text = "Bướm Pha Lê Đục"
   },
   Item_9634_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Tỉ Lệ Chí Mạng, Sát Thương Chí Mạng, Hồi Ánh Bạc, Hồi Aliemus."
@@ -23431,10 +24363,10 @@ local Text_Item = readonly({
   },
   Item_9638_Name = {Text = "ảnh cũ"},
   Item_9639_Desc = {
-    Text = "Đúng vậy, mọi thứ đều có thể được tinh luyện. Bản năng của bạn, trí tuệ của bạn, thậm chí cả trái tim của bạn... Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \n Vật liệu dùng để nâng cấp Thể thức tỉnh cõi Hải Vực."
+    Text = "Vâng, mọi thứ đều có thể được tinh luyện. \n Bản năng của bạn, lý trí của bạn, thậm chí là linh hồn của bạn… \n Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \n Vật liệu dùng để Đánh Thức Thể Thức Tỉnh trong cõi Hải Vực."
   },
   Item_9639_Name = {
-    Text = "Luyện chế lý trí"
+    Text = "Lý Trí Tinh Luyện"
   },
   Item_9640_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Tỉ Lệ Chí Mạng, Sát Thương Chí Mạng, Hồi Ánh Bạc, Hồi Aliemus."
@@ -23461,7 +24393,7 @@ local Text_Item = readonly({
     Text = "Cái chết của thiếu nữ san hô"
   },
   Item_9642_StoryDesc = {
-    Text = "Cô ấy không bao giờ mơ. \n\n Học trò điêu khắc trẻ tuổi tin tưởng vào lý trí và trật tự tuyệt đối, giống như những tác phẩm lạnh lẽo của cô. \n Ngay từ lần đầu tiên nhìn thấy nó, cô đã bị mê hoặc. \n Mềm mại, tinh khiết — đó là nguyên liệu màu sắc hoàn hảo. \n Cô bận rộn dưới ánh trăng, mang chất nhầy đen từ nghĩa địa về xưởng. \n\n Một tuần sau, bức điêu khắc mang tên 《@2》 được trưng bày tại triển lãm. \n Đêm hôm đó, cô nghe thấy tiếng sóng biển từ xa. \n Đó là lần đầu tiên cô mơ. \n Dưới ánh sáng buổi sáng yên tĩnh, cung điện dưới đáy biển phủ đầy bụi đang say giấc. \n Cô đi qua những rạn san hô trắng, hít thở trong không khí tràn ngập sự cô đơn và lãng quên. \n\n Khi tỉnh dậy, ngón tay cô đang co quắp, chuyển sang màu đen, cuối cùng đã mọc ra san hô trắng. \n Cô ngửi đi ngửi lại, cảm nhận những tiếng thì thầm từ cổ xưa, của vô số sinh vật. \n Đó là hóa thạch thật sự mềm mại. \n Cô cười một cách thần kinh — thì ra đây là mơ. \n Cô tự nhốt mình trong xưởng, bắt đầu sáng tạo quên mình. \n Đúc khuôn, nặn đất, tô màu… \n Hỗn loạn, có trật tự. Vô cơ, hữu cơ. \n\n Cô sẽ mãi mãi mơ."
+    Text = "Cô ấy không bao giờ mơ. \n\n Học trò điêu khắc trẻ tuổi tin tưởng vào lý trí và trật tự tuyệt đối, giống như những tác phẩm lạnh lẽo của cô. \n Ngay từ lần đầu tiên nhìn thấy nó, cô đã bị mê hoặc. \n Mềm mại, tinh khiết — đó là nguyên liệu màu sắc hoàn hảo. \n Cô bận rộn dưới ánh trăng, mang chất nhầy đen từ nghĩa địa về xưởng. \n\n Một tuần sau, bức điêu khắc mang tên \"@2\" được trưng bày tại triển lãm. \n Đêm hôm đó, cô nghe thấy tiếng sóng biển từ xa. \n Đó là lần đầu tiên cô mơ. \n Dưới ánh sáng buổi sáng yên tĩnh, cung điện dưới đáy biển phủ đầy bụi đang say giấc. \n Cô đi qua những rạn san hô trắng, hít thở trong không khí tràn ngập sự cô đơn và lãng quên. \n\n Khi tỉnh dậy, ngón tay cô đang co quắp, chuyển sang màu đen, cuối cùng đã mọc ra san hô trắng. \n Cô ngửi đi ngửi lại, cảm nhận những tiếng thì thầm từ cổ xưa, của vô số sinh vật. \n Đó là hóa thạch thật sự mềm mại. \n Cô cười một cách thần kinh — thì ra đây là mơ. \n Cô tự nhốt mình trong xưởng, bắt đầu sáng tạo quên mình. \n Đúc khuôn, nặn đất, tô màu… \n Hỗn loạn, có trật tự. Vô cơ, hữu cơ. \n\n Cô sẽ mãi mãi mơ."
   },
   Item_9643_Desc = {
     Text = "Tinh thể hình lập phương được tạo thành từ sức mạnh tinh thần hoạt động mạnh mẽ của Người Giữ Gìn kỳ cựu, có thể đổi lấy những nguyên liệu quý hiếm tại cửa hàng nhỏ của Dafdell."
@@ -23512,10 +24444,10 @@ local Text_Item = readonly({
     Text = "Phép màu từ làn sương trắng."
   },
   Item_9649_Desc = {
-    Text = "Lịch sử có thể lặp lại, vũ trụ có thể là ngoại lệ. \nTrang giấy rách ghi lại những ký tự huyền bí, dùng để thăng cấp vật liệu thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Lịch sử có thể lặp lại, nhưng có lẽ vũ trụ không hề hoạt động như thế.\n Trang giấy này được ghi lại bằng ngôn ngữ huyền bí, dùng làm vật liệu để Đánh Thức Thể Thức Tỉnh cõi Hỗn Mang."
   },
   Item_9649_Name = {
-    Text = "Phân đoạn thuần trắng"
+    Text = "Mảnh Giấy Trắng"
   },
   Item_9650_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Hồi Ánh Bạc, Hồi Aliemus, Khuếch Đại Sát Thương, Kháng Tử."
@@ -23597,10 +24529,10 @@ local Text_Item = readonly({
     Text = "Tương truyền rằng, người tạo ra Golem đầu tiên đã dùng chính tay của mình để phá hủy nó."
   },
   Item_9660_Desc = {
-    Text = "Nhà có gió lùa. Còn hơn là không có. \nVỏ kén còn sót lại. Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực thịt máu."
+    Text = "Nhà có gió lùa vẫn tốt hơn không. \nVỏ kén khô còn sót lại. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9660_Name = {
-    Text = "Pupae gió khô"
+    Text = "Kén Nhộng Khô"
   },
   Item_96616_Desc = {
     Text = "Sau khi mở khóa, hoàn thành tất cả nhiệm vụ trong \"Vài Đợt Đỏ Lá\" có thể nhận thêm các phần thưởng sau"
@@ -23628,6 +24560,9 @@ local Text_Item = readonly({
   },
   Item_9663_StoryDesc = {
     Text = "Hãy cùng nhau tận hưởng bữa tiệc trong tiếng hân hoan vang vọng nào."
+  },
+  Item_96640_Desc = {
+    Text = "Mason gần đây có được một chiếc ô giấy dầu.\nĐó là một trong số những món đồ lưu niệm do điều tra viên trở về sau khi thực hiện nhiệm vụ ở các nước phương Đông mang lại. Nan ô bằng tre mảnh mai nâng đỡ tán ô đỏ tươi rực rỡ với độ dẻo dai khó tin.\nCô từng lo lắng món đồ thủ công Mong manh như thế chỉ có thể dùng để ngắm, nhưng khi cẩn thận che ô bước vào màn mưa, cô phát hiện không một giọt mưa nào thấm qua mặt giấy mỏng manh dường như chỉ cần vươn tay là chọc thủng ấy. Trong hương dầu thoang thoảng, cô đứng dưới vầng sáng đỏ mờ ảo, cảm thấy say mê nét đẹp phương Đông hơn bao giờ hết.\nSau khi nhận được thông báo Misaque sắp tổ chức dạ tiệc ngoài trời mùa thu, Mason lập tức nhớ đến chiếc ô giấy dầu đó. Cô muốn may một bộ lễ phục phù hợp với nó, che chiếc ô ấy dạo bước qua con đường nhỏ trong khuôn viên trường.\nCô từng là nữ công nhân dệt giỏi nhất Lentiennam cơ mà, dù chưa từng thấy trang phục phương Đông, cô vẫn dựa theo vài dòng giới thiệu ít ỏi trong cuốn sách mượn từ thư viện, dựa vào trí tưởng tượng dưới ánh đèn bàn tỉ mỉ Cắt may.\nRen, chuỗi hạt, tà váy chấm đất, cùng ống tay áo dài thướt tha trong trang phục phương Đông. Cô đã khâu những món đồ trang trí mà mình cho là đẹp nhất vào chiếc váy dạ hội này, rồi đặc biệt thêm vào viền váy và lớp lót tay áo màu đỏ.\n\"Như vậy là có thể xứng với chiếc ô đó rồi nhỉ.\"\nMason đứng bên ma-nơ-canh, cẩn thận ngắm nhìn chiếc váy voan trắng muốt do chính tay mình tạo ra, rồi bỗng nhiên ôm lấy đầu.\n\"Một kẻ ngu xuẩn hèn mọn như mày mà cũng xứng mặc bộ lễ phục thuần khiết như thế này sao?\"\n\"Không, không được chạm vào nó… A!\"\nNhân cách ác ý đột nhiên xuất hiện, bốn cánh tay đau đớn vật lộn cào xé thành một mớ — tiếng thét chói tai, lăn lộn, máu tươi bắn tung tóe đầm đìa.\n\"Ha ha ha, chưa đủ! Vẫn chưa đủ đỏ! Phải đỏ như chiếc ô kia mới đúng chứ!\"\nVài phút, hoặc vài tiếng sau, khi Mason mơ màng tỉnh lại từ sàn phòng, góc tay áo và tà váy của bộ lễ phục đã bắn đầy máu của chính cô.\nCô run rẩy rửa sạch tay, rồi tốn bao công sức thử vò giặt tà váy dày dặn, nhưng chỉ thấy vết máu ngoan cố loang ra thành mảng đỏ nhạt lớn hơn.\n\"Nhưng mà, tối mai dạ tiệc đã bắt đầu rồi…\"\nSau khi nhận ra không còn kịp làm lại cái mới, Mason sững sờ tại chỗ, rơi nước mắt vì bản thân vô dụng lại một lần nữa mang lại rắc rối.\n\"Chị ơi, váy của chị làm xong chưa? Xem em dẫn ai đến này! Aigis nói em ấy cũng muốn học may quần áo với chị… Chị?\"\nJenkin vừa lôi kéo người bạn ngượng ngùng vừa hào hứng đẩy cửa bước vào chợt ngừng bặt, hai đứa trẻ bối rối dừng lại ở cửa, nhìn về phía Mason đang vội vàng lau nước mắt.\nTrong lời giải thích gượng gạo ra vẻ thoải mái của cô, lũ trẻ im lặng nhìn nhau.\n\"Không sao đâu, chị vẫn còn những chiếc váy đẹp khác mà, chiếc này thì để lần sau… lần sau hẵng mặc.\"\nAigis trông còn buồn hơn cả Mason, em vuốt ve những đường viền ren được may tỉ mỉ, bỗng đỏ bừng mặt, sốt ruột túm chặt lấy tay áo của Mason.\n\"Vừa nãy trên đường Aigis và Jenkin đến đây, có một anh họa sĩ tóc trắng đang ngồi vẽ lá phong trong rừng phong, chúng ta có thể mời anh ấy đến vẽ tranh lên váy không, những vết bẩn này… những vệt đỏ này nhất định cũng có thể biến thành những chiếc lá phong xinh đẹp!\"\nTrong tiếng reo hò trợn tròn mắt hét lên \"Thiên tài quá\" của Jenkin, sống mũi Mason cay cay, mỉm cười ôm chặt hai đứa em gái tốt nhất vào lòng.\nTối hôm sau, giữa ngàn lá đỏ bay rợp trời, dưới chiếc ô đỏ thắm, trên tà váy trắng muốt đung đưa ấy cũng đong đầy những tán phong rơi đỏ rực."
   },
   Item_96640_Name = {
     Text = "Lá phong rơi như máu"
@@ -23666,16 +24601,16 @@ local Text_Item = readonly({
     Text = "Cô ấy được gọi là đứa con bị nguyền rủa, sinh ra cùng với cái chết, là người con không được chúc phúc. \n \"Chiếc nôi\" thuộc về cô ấy và em gái vừa vỡ, ánh sáng rực rỡ đã chảy ra từ khe hở, bám rễ trên mặt đất. Trong khoảnh khắc, cỏ xanh héo úa, hoa tươi trở nên xám xịt, thậm chí cả những cây lớn ở xa, cá trong hồ cũng bị cô ấy hút hết sinh lực, trở thành những xác không hồn. \nDân tộc của cô ấy kinh hoàng, vội vàng chuyển tất cả các chiếc nôi khác đi. Cô ấy cố gắng phá vỡ chiếc nôi, như một con chim non đập tan vỏ trứng, tay cô ấy duỗi ra nhưng bị tránh né với sự ghê tởm, những gì cô ấy nhìn thấy chỉ là những khuôn mặt đầy chán ghét. \nChỉ có em gái cô ấy, người sinh sau cô ấy vào đêm đó, lại trưởng thành sớm hơn cô ấy, luôn ôm lấy cô ấy. Dùng giọng hát giống như một con chim linh thiêng, cô ấy hát bài hát ru một bài lại một bài. \nNgủ đi, ngủ đi, chị yêu dấu của tôi; \nNgủ đi, ngủ đi, giấc mơ tốt đẹp sẽ đến. \n\nCô ấy không nên tồn tại, nếu cô ấy không tồn tại, em gái xinh đẹp của cô ấy sẽ không bị dính bóng tối tội lỗi. \nEm gái đáng thương của tôi, cô ấy luôn nghĩ, bạn đã gánh chịu giá cả của sự tồn tại mà không nên gánh chịu. \nEm gái đáng thương của tôi, cô ấy luôn nghĩ, miễn là chị có thể làm được, nhất định sẽ tận lực vì bạn. \nNgủ đi, ngủ đi, em yêu dấu của tôi; \nNgủ đi, ngủ đi, tôi vẫn yêu bạn trong giấc mơ."
   },
   Item_9668_Desc = {
-    Text = "Lịch sử có thể lặp lại, vũ trụ có thể là ngoại lệ. \nCuốn bí kíp ghi chép bằng chữ viết huyền bí, dùng để thăng cấp vật liệu thân thể được thức tỉnh trong giới vực hỗn loạn."
+    Text = "Lịch sử có thể lặp lại, nhưng có lẽ vũ trụ không hề hoạt động như thế.\n Bí thư này được ghi lại bằng ngôn ngữ huyền bí, dùng làm vật liệu để Đánh Thức Thể Thức Tỉnh cõi Hỗn Mang."
   },
   Item_9668_Name = {
-    Text = "Chương Bí Mật Trắng Sạch"
+    Text = "Bí Thư Trắng"
   },
   Item_9669_Desc = {
-    Text = "Để duy trì sự tồn tại của loài người. \n Ý thức được bảo tồn trong khung hình. Dùng làm vật liệu để thăng cấp giới vực thịt máu, thức tỉnh thân thể được đánh thức."
+    Text = "Để duy trì và bảo vệ cho sự tồn vong của loài người. \n Ý Thức được bảo tồn trong một chiếc khung. Dùng làm nguyên liệu Đánh Thức cho Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9669_Name = {
-    Text = "Bản sao ý thức"
+    Text = "Bản Sao Ý Thức"
   },
   Item_9670_Name = {
     Text = "chìa khóa"
@@ -23709,10 +24644,10 @@ local Text_Item = readonly({
   },
   Item_9674_Name = {Text = "Pandia"},
   Item_9675_Desc = {
-    Text = "Hàng trăm triệu năm trước, chúng thống trị các đại dương ấm áp. \n Hóa thạch của crinoid cao gầy. Dùng để nâng cấp kỹ năng của thân thể được thức tỉnh trong vùng biển sâu."
+    Text = "Hàng triệu năm về trước, chúng mọc đầy rẫy khắp nơi ở vùng nước ấm. \n Hóa thạch của hoa huệ biển cao. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hải Vực."
   },
   Item_9675_Name = {
-    Text = "High Stemmed Crinoid"
+    Text = "Huệ Biển Cao"
   },
   Item_9676_Desc = {
     Text = "Một phép màu chỉ có thể tạo ra với tỉ lệ dưới 0.0833%. \nMảnh đá vụn ánh đỏ sẫm, dùng để chế tạo Đá Triết Gia."
@@ -23727,7 +24662,7 @@ local Text_Item = readonly({
     Text = "Sắc lệch nữ hoàng"
   },
   Item_9677_StoryDesc = {
-    Text = "Về nguồn gốc chính xác của Vanda, người dân làng Cambrian có nhiều lời đồn thổi. \n\nCó người nói rằng, họ đã tận mắt nhìn thấy Vanda ngồi trên một tảng đá khổng lồ rơi xuống bờ hồ. \nCó người nói rằng, cô ấy là nữ Pharaoh đến từ Lemvah, ông ta từng thấy những gai nhọn y hệt trên xác ướp. \nCòn có người nói rằng, cô ấy là nữ công tước đến từ vùng Flan, sau khi liên tục khiến bốn người chồng qua đời, cô đã kế thừa một khối tài sản khổng lồ. \n...\n\nNhững lời đồn thổi như gió bay đi, người dân làng tiếp tục cày cấy, dệt vải, xay bột. \nTrong những năm tháng khó khăn, thuế nặng nề như lưỡi dao treo trên đầu, chặt đứt mọi nhánh cây và ước mơ. \nChỉ là... mỗi khi đi ngang qua khu vực hồ nơi nữ hoàng nghỉ ngơi, âm nhạc từ trong rừng rậm dễ dàng cuốn hút trái tim mọi người. \nĐó là giai điệu không nên xuất hiện ở đây. \nNó quá vui vẻ, quá lười biếng, đến mức trở nên tà ác, giống như tiếng thì thầm của quỷ dữ. \n\n \"Hãy đến đây, hãy buông bỏ tất cả.\"\n \"Vị vua từ bi ngồi giữa hồ, Người đang chờ đợi sự phục vụ của những kẻ mù mắt...\"\n\nVì vậy, vào một đêm không gió, người dân mệt mỏi đặt xuống dụng cụ nông nghiệp, quyết định thỏa mãn sự tò mò trốn chạy. \nÔng ta vòng qua rừng cây, qua cây cầu nhỏ, hai bên đường hoa nở rộ, ông ta thậm chí không liếc nhìn. \nÔng ta nhìn thấy hồ nước màu xanh. \nNó nối liền với bầu trời sao thấp, bên bờ là một tòa lâu đài cổ kính. \n\nNữ hoàng đội mão gai ngồi giữa hồ, kiên nhẫn chờ đợi những tín đồ đến hành hương. \nCô ấy giơ tay ra, tận hưởng những nụ hôn và sự tôn sùng từ loài người. \nMây đen tan đi, trăng sáng lên. \nNữ hoàng đâm gai nhọn vào lưng ông ta. \nChất chích điện lan dọc theo mạch máu, ông ta quỳ gối, bị chặt bỏ tứ chi, bị moi mắt. \n\nTừ đó, trọng lực nặng nề từ mặt đất không thể giữ ông ta lại nữa, tất cả thơ ca và ước mơ của ông ta chỉ còn gắn bó với nữ hoàng. \nÔng ta cuối cùng đã đón nhận số phận của mình."
+    Text = "Về lai lịch chính xác của Vanda, dân làng Cambrian mỗi người một ý.\n\nCó người nói, họ tận mắt thấy Vanda ngồi trên một tảng đá khổng lồ rơi xuống bên hồ.\nCó người nói, nàng là nữ pharaoh đến từ Lemvahi, người ấy từng thấy chính chiếc gai sống lưng y hệt trên thân xác ướp.\nLại có người nói, nàng là nữ công tước đến từ Cao nguyên Franco, sau khi liên tiếp khắc chết bốn đời chồng, đã thừa kế khối tài sản kếch xù.\n……\n\nLời đồn tan đi như gió, dân làng tiếp tục cày cấy, dệt vải, xay bột.\nTrong những năm tháng cơ cực ấy, thuế má nặng nề là lưỡi dao treo lơ lửng trên đầu, chặt đứt mọi nhánh rẽ và ý nghĩ lệch lạc.\nChỉ là... mỗi khi đi ngang qua vùng hồ nơi nữ vương ngự, tiếng nhạc vọng ra từ giữa rừng cây vẫn dễ dàng níu lấy lòng người.\nĐó là giai điệu không nên xuất hiện ở nơi này.\nNó quá vui tươi, quá lười nhác, đến mức trở nên tà ác, tựa như lời thì thầm của quỷ dữ.\n\n\"Đến đây đi, hãy buông bỏ tất cả.\"\n\"Đấng từ bi ngự giữa hồ, Ngài lặng lẽ chờ đợi sự phụng sự của những kẻ tôi tớ mù lòa……\"\n\nThế rồi, vào một đêm không gió, người dân kiệt sức đặt nông cụ xuống, quyết định chiều theo tính tò mò đang lén lút trỗi dậy.\nAnh ta vòng qua rừng, băng qua cầu nhỏ, hai bên đường hoa nở rộ, anh ta chẳng thèm liếc lấy một cái.\nAnh ta nhìn thấy mặt hồ xanh biếc.\nNó nối liền với bầu trời sao rủ thấp, bên bờ sừng sững một tòa thành cổ.\n\nNữ vương đầu đội gai nhọn ngự giữa hồ, kiên nhẫn chờ đợi những thần dân đến hành hương.\nNàng đưa tay ra, đón nhận nụ hôn và sự tôn thờ từ phàm nhân.\nMây đen tan đi, trăng sáng mọc lên.\nNữ vương đâm chiếc gai sống lưng vào xương sống anh ta.\nThứ chất lỏng tê liệt lan theo mạch máu, anh ta quỵ xuống đất, bị chặt đứt tứ chi, bị móc mất đôi mắt.\n\nĐến lúc này, lực hút nặng nề từ mặt đất không còn níu giữ được anh ta nữa, mọi thi ca và giấc mộng của anh ta đều chỉ còn gắn bó với vị nữ vương ấy.\nCuối cùng, anh ta đã đón nhận số phận của chính mình."
   },
   Item_9679_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Tỉ Lệ Chí Mạng, Sát Thương Chí Mạng, Thông Thạo Giới Vực, Hiệu Quả Hắc Kim."
@@ -23864,10 +24799,10 @@ local Text_Item = readonly({
     Text = "Người mà không thể chọc vào tại trường Misaque, nếu đóa tự nhận mình là thứ hai, thì người đứng đầu chắc chắn là bà Sylvie. \n\n Là bác sĩ tâm lý duy nhất của Misaque, bà này không chỉ phải chịu trách nhiệm an ủi các điều tra viên bị kinh hoàng trong nhiệm vụ, mà còn phải giúp họ kiểm soát cảm xúc bùng nổ của những thân thể được đánh thức. \n Không chỉ không sợ hãi những thân thể được đánh thức, bà còn có thể đối đầu với họ về mặt tinh thần —— đây rốt cuộc là một vị cường giả như thế nào? \n\n Mang theo sự tò mò về cái chưa biết, những tân sinh viên mất đi một chút lòng kính sợ đã lẻn vào phòng khám của bà Sylvie vào đêm khuya. \n\n Rồi, họ mất đi ý thức. \n Khi tỉnh dậy trên quảng trường trường học vào buổi sáng hôm sau, họ đau đầu như búa bổ, nhưng trong lòng lại rõ ràng hơn bao giờ hết. \n Có người nhặt được bức thư rơi ra từ túi của họ: \n\n \"Nếu cần tư vấn tâm lý, hãy đăng ký trước với cô Erika nhé —— \n Sylvie\""
   },
   Item_9694_Desc = {
-    Text = "Bây giờ không ai dám dùng nó để bói toán nữa rồi. \n Tinh thể màu tím bị bao phủ bởi dung dịch ăn mòn, được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong siêu việt giới vực."
+    Text = "Nó không còn giá trị sử dụng để chiêm tinh nữa rồi. \n Tinh thể màu tím bị bao phủ bởi Slime Phân Rã, được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9694_Name = {
-    Text = "Minerak bị hỏng"
+    Text = "Mảnh Vỡ Khoáng Thạch"
   },
   Item_9695_Desc = {
     Text = "Vòng mệnh với thuộc tính tỷ lệ chí mạng."
@@ -23897,97 +24832,97 @@ local Text_Item = readonly({
     Text = "Tà Vy chìm sâu dưới đáy hồ đen. \n\n Nơi đó quanh năm không có âm thanh và ánh sáng, chỉ có một mảng tối tăm tuyệt vọng. \n Chưa từng có khách nhân nào ghé thăm nơi này, chưa từng có âm thanh nào đến được đây. \n Đây là nơi hủy diệt không thể với tới—— \n\n Vì thảm họa đã đến. \n\n Là người nắm giữ thời gian, cô đã chứng kiến quá nhiều kết cục đau thương. \n Là một phần trong quy tắc, cô cũng bất lực trước sự đến của màn đêm. \n Nếu đã như vậy, chỉ còn cách ẩn náu ở nơi không tồn tại, lấy tư thế không tồn tại chờ đợi người được gọi là \"biến số\"đến. \n\n Người đó cuối cùng sẽ đến."
   },
   Item_96985_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pickman mua sắm với số lượng lớn đã trở về với bản chất của nó. \n\nRơi ít nhất {s1} cái"
   },
   Item_96985_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_96986_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, để điên cuồng vẽ nên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_96986_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_96987_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều đã trở về với bản chất của nó. \n\nRơi ít nhất {s1} cái"
   },
   Item_96987_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_96988_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Số lượng lớn màu sắc mà Pikman mua sắm đã khiến màu sắc trở về với bản chất vốn có. \n\n Rơi ít nhất {s1} cái"
   },
   Item_96988_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_96989_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Pikman mua sắm màu sắc với số lượng lớn, điên cuồng vẽ lên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_96989_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_9698_Desc = {
-    Text = "Lịch sử có thể lặp lại, vũ trụ có thể là ngoại lệ.\nVăn thư ghi chép chữ viết huyền bí, dùng làm vật liệu để thăng cấp thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Lịch sử có thể lặp lại, nhưng có lẽ vũ trụ không hề hoạt động như thế.\n Tập giấy này được ghi lại bằng ngôn ngữ huyền bí, dùng làm vật liệu để Đánh Thức Thể Thức Tỉnh cõi Hỗn Mang."
   },
   Item_9698_Name = {
-    Text = "Tài liệu Sạch"
+    Text = "Tập Giấy Trắng"
   },
   Item_96990_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Sơn mà Pikman mua sắm rất nhiều, được điểm xuyết trên vải tranh bằng những giấc mơ huyền ảo. \n\nRơi ít nhất {s1} cái"
   },
   Item_96990_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_96991_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều đã trở về với bản chất của nó. \n\nRơi ít nhất {s1} cái"
   },
   Item_96991_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_96992_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, được điểm xuyết lên bức tranh bằng những giấc mơ. \n\nRơi ít nhất {s1} cái"
   },
   Item_96992_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_96993_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, để điên cuồng vẽ viết linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_96993_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_96994_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Sơn mà Pikman mua sắm rất nhiều, điên cuồng viết lên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_96994_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_96995_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm số lượng lớn đã trở về với bản chất của nó. \n\nRơi ít nhất {s1} chiếc"
   },
   Item_96995_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_96996_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Sơn mà Pikman mua sắm rất nhiều, điểm xuyết lên bức tranh bằng những giấc mơ. \n\n Rơi ít nhất {s1} cái"
   },
   Item_96996_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_96997_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm nhiều, được điểm xuyết trên bức tranh bằng giấc mơ. \n\nRơi ít nhất {s1} cái"
   },
   Item_96997_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_96998_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Pikman mua sắm rất nhiều màu vẽ, điên cuồng vẽ lên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_96998_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_96999_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm nhiều đã trở về với bản chất của nó. \n\n Rơi ít nhất {s1} cái"
   },
   Item_96999_Name = {
     Text = "Nhiễm chân thực"
@@ -23996,61 +24931,61 @@ local Text_Item = readonly({
     Text = "Học sinh bị đá hóa"
   },
   Item_97000_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, điểm xuyết lên bức tranh bằng giấc mơ. \n\nRơi ít nhất {s1} cái"
   },
   Item_97000_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97001_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm ồ ạt, điên cuồng viết lên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_97001_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97002_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, điểm xuyết lên bức tranh bằng ảo mộng. \n\nRơi ít nhất {s1} cái"
   },
   Item_97002_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97003_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Pikman mua sắm rất nhiều màu sắc, điên cuồng viết lên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_97003_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97004_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc trở lại bản chất của nó nhờ vào việc Pikman mua sắm một lượng lớn màu sắc. \n\nRơi ít nhất {s1} cái"
   },
   Item_97004_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97005_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Sơn mà Pikman mua sắm rất nhiều, được điểm xuyết trên vải tranh bằng những giấc mơ huyền ảo. \n\nRơi ít nhất {s1} cái"
   },
   Item_97005_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97006_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, được điểm xuyết trên bức tranh bằng những giấc mơ. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97006_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97007_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, viết lên linh hồn bằng sự điên cuồng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97007_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97008_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm nhiều, được điểm xuyết lên canvas bằng giấc mơ. \n\nRơi ít nhất {s1} cái"
   },
   Item_97008_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97009_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua về với số lượng lớn đã trở về bản chất của nó. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97009_Name = {
     Text = "Nhiễm chân thực"
@@ -24065,127 +25000,127 @@ local Text_Item = readonly({
     Text = "Suỵt… bí mật ẩn trong đệm thịt mềm mại."
   },
   Item_97010_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Pikman mua sắm rất nhiều màu sắc, điên cuồng vẽ lên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_97010_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97011_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, để điên cuồng viết lên linh hồn. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97011_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97012_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm nhiều, vẽ lên linh hồn bằng sự điên cuồng. \n\n Ít nhất rơi ra {s1} món"
   },
   Item_97012_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97013_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm nhiều đã trở về với bản chất của nó. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97013_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97014_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, viết lên linh hồn bằng sự điên cuồng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97014_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97015_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm nhiều đã trở về với bản chất thật. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97015_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97016_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm nhiều, được điểm xuyết trên bức tranh bằng những giấc mơ. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97016_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97017_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, điểm xuyết lên bức tranh bằng giấc mơ. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97017_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97018_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, điểm xuyết trên bức tranh bằng giấc mơ. \n\nRơi ít nhất {s1} cái"
   },
   Item_97018_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97019_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, dùng để điên cuồng vẽ lên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_97019_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_9701_Desc = {
-    Text = "Cho chúng tôi những nhận thức chưa thể biết. \n Đến từ phim đặc biệt của Hội thơ Filin, có thể chuyển ghi nhận thức của con người. \n Dùng để thăng cấp siêu không gian giới vực thân thể được đánh thức."
+    Text = "Ban cho chúng tôi nhận thức về những điều chưa thể biết. \n Đến từ cuộn phim đặc biệt của Hội thơ Felin, có thể ghi lại nhận thức của con người. \n Dùng để Đánh Thức Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9701_Name = {
-    Text = "Mô hình nhận thức"
+    Text = "Mô Hình Nhận Thức"
   },
   Item_97020_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua về với số lượng lớn đã trở về bản chất của nó. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97020_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97021_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Pikman mua sắm rất nhiều màu sắc, điên cuồng vẽ lên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_97021_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97022_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Số lượng lớn màu sắc mà Pikman mua sắm đã khiến màu sắc trở về với bản chất của nó. \n\nRơi ít nhất {s1} cái"
   },
   Item_97022_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97023_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Số lượng lớn màu sắc mà Pikman mua sắm đã khiến màu sắc trở về với bản chất vốn có. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97023_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97024_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm với số lượng lớn đã trở về với bản chất của nó. \n\nRơi ít nhất {s1} cái"
   },
   Item_97024_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97025_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, dùng để điên cuồng viết lên linh hồn. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97025_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97026_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Sơn mà Pikman mua sắm rất nhiều, được điểm xuyết lên bức tranh bằng giấc mơ. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97026_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97027_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Số lượng lớn màu sắc mà Pikman mua sắm đã mang lại sự trở lại chân thực cho màu sắc. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97027_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97028_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, được điểm xuyết lên tấm vải bằng những giấc mơ. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97028_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97029_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều đã trở về với bản chất của nó. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97029_Name = {
     Text = "Nhiễm chân thực"
@@ -24197,61 +25132,61 @@ local Text_Item = readonly({
     Text = "Ký sinh của thiếu nữ"
   },
   Item_97030_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, điểm xuyết lên bức tranh bằng những giấc mơ. \n\n Rơi ít nhất {s1} chiếc"
   },
   Item_97030_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97031_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc trở về bản chất nhờ vào việc Pikman mua sắm rất nhiều màu sắc. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97031_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97032_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, để điên cuồng vẽ viết linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_97032_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97033_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Pikman mua sắm màu sắc với số lượng lớn, điên cuồng vẽ lên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_97033_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97034_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Pikman mua sắm rất nhiều màu sắc, điên cuồng vẽ lên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_97034_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97035_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, tô điểm cho bức tranh bằng những giấc mơ. \n\nRơi ít nhất {s1} cái"
   },
   Item_97035_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97036_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pickman mua sắm số lượng lớn, được vẽ điên cuồng lên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_97036_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97037_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Sự mua sắm màu sắc ồ ạt của Pikman đã khiến màu sắc trở lại bản chất của nó. \n\nÍt nhất rơi ra {s1} món"
   },
   Item_97037_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97038_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm nhiều, được điểm xuyết trên bức tranh bằng những giấc mơ. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97038_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97039_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Pikman mua sắm rất nhiều màu sắc, điên cuồng viết lên linh hồn. \n\nÍt nhất rơi ra {s1} món"
   },
   Item_97039_Name = {
     Text = "Nhiễm điên cuồng"
@@ -24266,61 +25201,61 @@ local Text_Item = readonly({
     Text = "A. F. 314, một đêm đông sâu thẳm, tiếng nổ vang vọng khắp rừng Akutê. \nĐất rung chuyển, rừng sáng như ban ngày. Kèm theo tiếng thét của sức sống và tiếng khóc của tự nhiên, thị trấn bị san phẳng. \nTheo lời của học sinh dự bị hệ Thức Tỉnh Dexter, người tham gia cuộc điều tra \"Thảm họa Akutê\", trong ánh lửa bừng lên đêm đó, có những tia sáng đen và bạc lấp lánh."
   },
   Item_97040_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều trở về với bản chất của nó. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97040_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97041_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc trở về với bản chất nhờ vào việc Pikman mua sắm một lượng lớn màu sắc. \n\nRơi ít nhất {s1} cái"
   },
   Item_97041_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97042_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều trở về với bản chất của nó. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97042_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97043_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Sơn mà Pikman mua sắm rất nhiều, được điểm xuyết lên bức tranh bằng giấc mơ. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97043_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97044_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, được điểm xuyết lên tấm vải bằng những giấc mơ. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97044_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97045_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pickman mua sắm số lượng lớn, được vẽ điên cuồng lên linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_97045_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97046_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm với số lượng lớn, khiến sắc màu trở về với bản chất của nó. \n\nRơi ít nhất {s1} món"
   },
   Item_97046_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97047_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, được điểm xuyết lên bức tranh bằng những giấc mơ. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97047_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97048_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, được điểm xuyết lên bức tranh bằng những giấc mơ. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97048_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97049_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm nhiều, vẽ lên linh hồn bằng sự điên cuồng. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97049_Name = {
     Text = "Nhiễm điên cuồng"
@@ -24335,43 +25270,43 @@ local Text_Item = readonly({
     Text = "Sợi dây thời gian đứt gãy, những phím đàn đang chảy đều vỡ vụn. \n Họ đứng bên ngoài hiện thực, dùng hiện thực làm chất liệu vá lại những thiếu sót, để bản nhạc không bao giờ hạ màn lại vang lên trên cao. \n Còn những giọt nước mắt rơi xuống khi giấc mơ tỉnh lại thì chảy về đâu, không ai biết."
   },
   Item_97050_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, được điểm xuyết trên bức tranh bằng những giấc mơ. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97050_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97051_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, điểm tô lên bức tranh bằng giấc mơ. \n\n Rơi ít nhất {s1} cái"
   },
   Item_97051_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97052_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, điểm tô lên khung vải bằng những giấc mộng ảo.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm với số lượng lớn, điểm xuyết lên bức tranh bằng giấc mơ. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_97052_Name = {
     Text = "Nhiễm mộng ảo"
   },
   Item_97053_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc trở về với bản chất nhờ vào việc Pikman mua sắm một lượng lớn màu sắc. \n\nRơi ít nhất {s1} cái"
   },
   Item_97053_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97054_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Pikman đã mua rất nhiều màu sắc, điên cuồng vẽ viết linh hồn. \n\n Ít nhất rơi ra {s1} cái"
   },
   Item_97054_Name = {
     Text = "Nhiễm điên cuồng"
   },
   Item_97055_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, để màu sắc trở về với bản chất thật sự của nó.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua với số lượng lớn, đã trở về với bản chất của nó. \n\nRơi ít nhất {s1} cái"
   },
   Item_97055_Name = {
     Text = "Nhiễm chân thực"
   },
   Item_97056_Desc = {
-    Text = "Màu vẽ được Pickman mua sắm với số lượng lớn, dùng sự điên cuồng để vẽ lên tâm hồn.\n\nRơi ít nhất {s1} cái"
+    Text = "Màu sắc mà Pikman mua sắm rất nhiều, để điên cuồng viết lên linh hồn. \n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97056_Name = {
     Text = "Nhiễm điên cuồng"
@@ -24395,10 +25330,10 @@ local Text_Item = readonly({
     Text = "Ai mà chả thích một chú thỏ bông xinh xắn trắng trẻo, đúng chứ?"
   },
   Item_9707_Desc = {
-    Text = "Ban cho chúng tôi một tinh thần bí ẩn. \n Xuất phát từ phim đặc biệt của Hội thơ Philin, có khả năng chuyển ghi tinh thần con người. \n Dùng làm vật liệu để thăng cấp thân thể được đánh thức trong siêu không gian giới vực."
+    Text = "Ban cho chúng tôi tinh thần mà chưa thể thấu. \n Đến từ cuộn phim đặc biệt của Hội thơ Felin, có thể ghi lại tinh thần của con người. \n Dùng để Đánh Thức Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9707_Name = {
-    Text = "Templat tinh thần"
+    Text = "Mô Hình Tinh Thần"
   },
   Item_9708_Desc = {
     Text = "Trang phục:\nlời thì thầm tại mộ địa Ⅰ\nlời thì thầm tại mộ địa Ⅱ\nlời thì thầm tại mộ địa Ⅲ\nlời thì thầm tại mộ địa Ⅳ\nlời thì thầm tại mộ địa Ⅴ\nlời thì thầm tại mộ địa Ⅵ"
@@ -24474,10 +25409,10 @@ local Text_Item = readonly({
     Text = "Chưa hoàn thành"
   },
   Item_9717_Desc = {
-    Text = "Nó không phải là một tác phẩm nghệ thuật, mà là kết cục bi thương khi con bướm va chạm với nhà luyện kim. \n Bướm pha lê bình thường. Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Tưởng chừng là một tác phẩm nghệ thuật, nào ngờ nó chỉ là một kết cục bi thương khi con bướm ấy va phải những quá trình luyện kim.\n Cánh bướm pha lê bình thường. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hỗn Mang"
   },
   Item_9717_Name = {
-    Text = "Bướm tinh thể mất màu"
+    Text = "Bướm Pha Lê Đục"
   },
   Item_9718_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Tỉ Lệ Chí Mạng, Sát Thương Chí Mạng, Hồi Ánh Bạc, Hồi Aliemus."
@@ -24501,10 +25436,10 @@ local Text_Item = readonly({
     Text = "Hành trình Táng Hài"
   },
   Item_9720_Desc = {
-    Text = "Trong một số vũ trụ song song, nó sở hữu lực lượng hủy diệt thiên địa. \n Đến từ khoáng tinh ở vùng nhiệt đới xa xôi, được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong siêu không gian giới vực."
+    Text = "Ở một vũ trụ song song, nó đã hủy diệt cả một hành tinh. \n Là khoáng thạch tinh khiết từ vùng nhiệt đới xa xôi, được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9720_Name = {
-    Text = "Sao của Yucatán"
+    Text = "Thiên Thạch Yucatan"
   },
   Item_9721_Desc = {
     Text = "Trang phục: \nTái diễn hóa I \nTái diễn hóa II \nTái diễn hóa III \nTái diễn hóa IV \nTái diễn hóa V \nTái diễn hóa VI"
@@ -24576,10 +25511,10 @@ local Text_Item = readonly({
     Text = "Doresain: Hãy nhớ đến tôi"
   },
   Item_9729_Desc = {
-    Text = "Để duy trì sự tồn tại của loài người. \n Những ký ức được bảo tồn trong khung hình, dùng làm nguyên liệu để thăng cấp giới vực thịt máu và đánh thức thân thể được đánh thức."
+    Text = "Để duy trì và bảo vệ cho sự tồn vong của loài người. \n Ký Ức được bảo tồn trong một chiếc khung. Dùng làm nguyên liệu Đánh Thức cho Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9729_Name = {
-    Text = "Bản sao ký ức"
+    Text = "Bản Sao Ký Ức"
   },
   Item_9730_Desc = {
     Text = "Trang phục: \nBài thơ vòng I\nBài thơ vòng II\nBài thơ vòng III\nBài thơ vòng IV\nBài thơ vòng V\nBài thơ vòng VI"
@@ -24615,10 +25550,10 @@ local Text_Item = readonly({
     Text = "Khi nhận thêm Hilaster, hệ thống sẽ chuyển đổi để kích hoạt khởi linh của Hilaster."
   },
   Item_9733_Desc = {
-    Text = "Bò lết, vặn vẹo, chúng ta bò lê trong bóng tối……rít……rít……\nkén sâu bị ký sinh. Được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực thịt máu."
+    Text = "Bò lết, lăn lê, vặn vẹo, chúng ta trở mình trong bóng tối… rít… rít…\nMột chiếc kén đã bị kí sinh. Được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9733_Name = {
-    Text = "Pupa Côn Trùng Bản Địa"
+    Text = "Kén Nhộng Tươi"
   },
   Item_97349_Desc = {
     Text = "\"Mùi hương tuyệt diệu như vậy... thật đẹp đẽ, kẻ đã khuất nào mới phát ra?\""
@@ -24704,7 +25639,7 @@ local Text_Item = readonly({
     Text = "Nhân danh chìa khóa bạc: William nhỏ"
   },
   Item_97357_StoryDesc = {
-    Text = "Hoạt động玩法 William nhỏ"
+    Text = "Hoạt động chơi William nhỏ"
   },
   Item_97358_Desc = {
     Text = "Có thể nhận được sau khi mua \"Chủ đề cốt lõi\" trong \"Đề tài học kỳ\".\n \"Ảnh chụp trang bìa của một hồ sơ tuyệt mật, người chụp ảnh đã hoàn thành việc chụp ảnh một cách ngoan ngoãn theo chỉ đạo của Người Giữ Gìn.\""
@@ -24900,7 +25835,7 @@ local Text_Item = readonly({
     Text = "\"Bạn là một thứ dễ thương như vậy, đương nhiên tôi thích rồi.\""
   },
   Item_97377_EmojiName = {
-    Text = "<OrangeQuality:Trái tim liên kết·Vanda>"
+    Text = "Trái tim liên kết·Vanda"
   },
   Item_97377_Name = {
     Text = "Wanda·So với tim"
@@ -24915,7 +25850,7 @@ local Text_Item = readonly({
     Text = "đóng băng"
   },
   Item_97378_Name = {
-    Text = "<OrangeQuality:Chiều ảnh·Máu Liên · Shiro>"
+    Text = "Chiều ảnh·Máu Liên · Shiro"
   },
   Item_97378_StoryDesc = {
     Text = "Đề tài khóa học kỳ thứ 22"
@@ -25367,10 +26302,10 @@ local Text_Item = readonly({
     Text = "Tình cờ không thể tránh khỏi. Hữu hạn nhưng vô vàn khả năng."
   },
   Item_9743_Desc = {
-    Text = "Bào tử đã làm sai điều gì lần nữa, chúng chỉ muốn có một ngôi nhà. \n Nhộng và các bào tử lân cận. Được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực thịt máu."
+    Text = "Các bào tử đã làm gì sao? Họ chỉ đơn giản muốn một ngôi nhà mà thôi. \n Kén nhộng và các bào tử bao quanh. Được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9743_Name = {
-    Text = "Aglomerat bao tử"
+    Text = "Kén Nhộng Bào Tử"
   },
   Item_9744_Name = {Text = "ruột"},
   Item_9745_Desc = {
@@ -25983,10 +26918,10 @@ local Text_Item = readonly({
     Text = "Đàn Bướm Hỗn Mang"
   },
   Item_9770_Desc = {
-    Text = "Nó không phải là một tác phẩm nghệ thuật, mà là kết cục bi thương khi con bướm va chạm với nhà luyện kim. \n Bướm pha lê bình thường. Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Tưởng chừng là một tác phẩm nghệ thuật, nào ngờ nó chỉ là một kết cục bi thương khi con bướm ấy va phải những quá trình luyện kim.\n Cánh bướm pha lê bình thường. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hỗn Mang"
   },
   Item_9770_Name = {
-    Text = "Bướm tinh thể mất màu"
+    Text = "Bướm Pha Lê Đục"
   },
   Item_9771_Desc = {
     Text = "Ở Ngôn ngữ của loài hoa, chúng có nghĩa rằng: Hãy tránh xa tôi. \n Là hóa thạch của hoa huệ biển thấp. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hải Vực."
@@ -26022,10 +26957,10 @@ local Text_Item = readonly({
     Text = "Hú... ú... ú..."
   },
   Item_9775_Desc = {
-    Text = "Cánh chỉ chịu trách nhiệm cung cấp vẻ đẹp, có giá năm phiến đá. \n Con bướm pha lê lấp lánh. Phần lớn thân thể đã bị kết tinh hóa. \n Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Đôi cánh ấy giờ chẳng còn giá trị gì, có lẽ là hơn năm đồng… gì đó.\n Cánh bướm pha lê lấp lánh. Phần lớn thân thể đã bị kết tinh hóa. \n Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hỗn Mang"
   },
   Item_9775_Name = {
-    Text = "Bướm tinh thể lấp lánh"
+    Text = "Bướm Pha Lê Sáng"
   },
   Item_9776_Desc = {
     Text = "Ngọt ngào, hơi cứng, dùng để ngậm. Chúng được truyền qua tay nhau, gắn liền với những lời đàm tiếu của lũ trẻ con. Qua năm tháng, nó đã trở thành biểu tượng của tri kỷ và những kỷ niệm thơ ấu. \nLà loại kẹo mà đứa trẻ nào cũng thích. Dùng để nâng cao cấp độ kỹ năng Thể Thức Tỉnh."
@@ -26034,31 +26969,31 @@ local Text_Item = readonly({
     Text = "Kẹo May Mắn"
   },
   Item_97775_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 1800 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97775_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97776_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 2520 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97776_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97777_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 2340 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97777_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97778_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 1800 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97778_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97779_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 2142 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97779_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
@@ -26073,55 +27008,55 @@ local Text_Item = readonly({
     Text = "Khi nhận lại Salvador, nó sẽ được chuyển đổi và dùng để kích hoạt khởi linh của Salvador."
   },
   Item_97780_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 1800 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97780_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97781_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 1620 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97781_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97782_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 2259 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97782_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97783_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 1557 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97783_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97784_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 1440 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97784_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97785_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 1485 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97785_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97786_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 1656 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97786_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97787_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 1350 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97787_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97788_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 1890 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97788_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
@@ -26139,61 +27074,61 @@ local Text_Item = readonly({
     Text = "Gông Xích Nhúng Chàm"
   },
   Item_97790_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 2304 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97790_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97791_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 2700 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97791_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97792_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 1323 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97792_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97793_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 1980 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97793_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97794_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 2106 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97794_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97795_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 1683 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97795_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97796_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 1647 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97796_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97797_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 1809 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97797_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97798_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 1200 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97798_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97799_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 2025 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97799_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
@@ -26205,37 +27140,37 @@ local Text_Item = readonly({
     Text = "Phôi Tượng Sáp"
   },
   Item_97800_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 1980 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97800_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97801_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 1953 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97801_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97802_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 1503 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97802_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97803_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 2160 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97803_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97804_Desc = {
-    Text = "Vỏ sò bờ biển huyễn hóa từ tiềm thức tập thể của Thể Thức Tỉnh Misage bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp đã vỡ vụn trong giấc mộng ảo. \n\nÍt nhất rơi ra 1755 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97804_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
   },
   Item_97805_Desc = {
-    Text = "Vỏ sò bờ biển được huyễn hóa từ tiềm thức tập thể của thể thức tỉnh Misagar cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, chứa đựng những ký ức tươi đẹp đã vỡ tan trong giấc mộng.\n\nÍt nhất rơi ra 2475 cái"
+    Text = "Những vỏ sò ven biển được hình thành từ tiềm thức tập thể của các Thể thức tỉnh Misaque bị cuốn trôi trong đại dương ký ức, mỗi chiếc đều độc nhất vô nhị, ẩn chứa những ký ức tươi đẹp vỡ tan trong mộng ảo.\n\nÍt nhất rơi ra {s1} cái"
   },
   Item_97805_Name = {
     Text = "Vỏ sò đặc sản bãi biển"
@@ -26389,10 +27324,10 @@ local Text_Item = readonly({
     Text = "Đề tài khóa học kỳ thứ 21"
   },
   Item_9798_Desc = {
-    Text = "Cho chúng tôi những nhận thức chưa thể biết. \n Đến từ phim đặc biệt của Hội thơ Filin, có thể chuyển ghi nhận thức của con người. \n Dùng để thăng cấp siêu không gian giới vực thân thể được đánh thức."
+    Text = "Ban cho chúng tôi nhận thức về những điều chưa thể biết. \n Đến từ cuộn phim đặc biệt của Hội thơ Felin, có thể ghi lại nhận thức của con người. \n Dùng để Đánh Thức Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9798_Name = {
-    Text = "Mô hình nhận thức"
+    Text = "Mô Hình Nhận Thức"
   },
   Item_97991_Desc = {
     Text = "Một lễ hội tốt đẹp nên là lý do cho một bữa tiệc cuồng nhiệt.\nĐể đánh giá xem một lễ hội có đủ yêu thích hay không, nguồn gốc của nó là điều cực kỳ quan trọng. Lễ hội quá nhỏ, như lễ hội khuyến khích trồng cây hay tưởng nhớ một con chuột đất ngu ngốc, thì không đủ để tận hưởng; lễ hội quá lớn, như lễ hội Bạc Sương, thì quá nghiêm trang và có quá nhiều quy tắc.\nLật lại toàn bộ lịch, điều mà Murphy mong chờ nhất chính là ngày được gọi là Lễ Thánh Tuần. Lễ hội chu đáo này tự nhiên đi kèm với một bữa tiệc đêm, tất cả mọi người đều có thể mặc trang phục kỳ lạ, và điều quan trọng nhất là, vào ngày này, vô vàn món ngon ngọt sẽ chiếm lĩnh mọi ngóc ngách của Mythag.\nKẹo trái cây, kẹo thuốc rượu, kẹo sữa, kẹo bạc hà, kẹo bơ, sô cô la đủ loại... Hả! Đây chẳng phải là một lễ hội dành riêng cho các tiểu thư sao?\nMurphy phấn khởi đội cái mũ phù thủy nhọn, thay bộ váy bí ngô phồng lên, rồi nghiêm túc chọn một cái giỏ bí ngô lớn nhất mà ra ngoài. \n \"Cái gì? Bạn nói rằng những kẹo này là dành cho trẻ con?\"\nNhìn thấy bóng dáng của Jenkin trở về với đầy ắp những kẹo, tiểu thư không thể tin được mà nhướn mày, những xúc tu dưới váy dường như không hài lòng mà đong đưa. \nHai hàng răng nghiến lại tức giận, cô ta cười khẩy một tiếng, thình lình đập cái giỏ bí ngô xuống quầy. \n \"Không muốn phát kẹo sao, thì tốt thôi, giờ tôi không phải là trẻ con, mà là cướp! Cướp! Tôi đếm đến ba, tất cả kẹo của các người đều phải được gói lại cho tôi! Nhanh lên!\"\nNgười phục vụ trong nhà hàng đầy mồ hôi bị buộc phải dọn sạch bàn kẹo, sau đó nhìn tiểu thư ôm cái giỏ đầy ắp kẹo, rời đi trong tiếng cười điên cuồng. \nTiếng cười kỳ quái này vẫn vang vọng trong khuôn viên trường suốt cả đêm, sau đó, trong Mythag, xuất hiện một truyền thuyết như thế này: vào đêm Lễ Thánh Tuần, tất cả những ai mang theo kẹo sẽ bị một phù thủy săn kẹo bao quanh, chỉ có việc thành tâm giao nộp tất cả đồ ngọt, mới có thể thoát khỏi tay của mụ phù thủy đáng sợ."
@@ -26419,10 +27354,10 @@ local Text_Item = readonly({
     Text = "Bí Thư Trắng"
   },
   Item_9800_Desc = {
-    Text = "Để duy trì sự tồn tại của loài người. \n Cảm xúc được bảo tồn trong khung hình. Dùng làm nguyên liệu thăng cấp giới vực thịt máu để thức tỉnh thân thể."
+    Text = "Để duy trì và bảo vệ cho sự tồn vong của loài người. \n Cảm xúc được bảo tồn trong một chiếc khung. Dùng làm nguyên liệu Đánh Thức cho Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9800_Name = {
-    Text = "Bản sao cảm xúc"
+    Text = "Bản Sao Cảm Xúc"
   },
   Item_9801_Desc = {
     Text = "Đó là linh trí thất lạc của ý chí cổ xưa. Misaque thông qua nghi thức huyền bí để khơi dậy linh trí của thể thức tỉnh, thể thức tỉnh được khơi dậy sẽ tăng cường khả năng tinh thần một cách vĩnh viễn.\nKhi nhận thêm Ô Ryta, sẽ chuyển đổi để kích hoạt khởi linh của Ô Ryta."
@@ -26446,16 +27381,16 @@ local Text_Item = readonly({
     Text = "Thuốc An Thần"
   },
   Item_9805_Desc = {
-    Text = "Lịch sử có thể lặp lại, vũ trụ có thể là ngoại lệ.\nVăn thư ghi chép chữ viết huyền bí, dùng làm vật liệu để thăng cấp thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Lịch sử có thể lặp lại, nhưng có lẽ vũ trụ không hề hoạt động như thế.\n Tập giấy này được ghi lại bằng ngôn ngữ huyền bí, dùng làm vật liệu để Đánh Thức Thể Thức Tỉnh cõi Hỗn Mang."
   },
   Item_9805_Name = {
-    Text = "Tài liệu Sạch"
+    Text = "Tập Giấy Trắng"
   },
   Item_9806_Desc = {
-    Text = "Tỏa sáng với ánh sáng tím bí ẩn, được cho là mảnh vỡ còn lại khi một thiên thạch rơi xuống thung lũng sông Cambrian. \nDùng để nâng cấp kỹ năng của thân thể được đánh thức trong siêu việt giới vực."
+    Text = "Khoáng thạch lấp lánh ánh tím huyền bí, được cho là mảnh vỡ còn lại khi một thiên thạch rơi xuống thung lũng sông Cambrian. \nDùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9806_Name = {
-    Text = "Mảnh vỡ thiên thạch"
+    Text = "Mảnh Vỡ Thiên Thạch"
   },
   Item_9807_Desc = {
     Text = "Vũ khí SSR chỉ dùng cho thử nghiệm bởi người lập kế hoạch"
@@ -26535,10 +27470,10 @@ local Text_Item = readonly({
     Text = "Đồng hồ bỏ túi của Francis"
   },
   Item_9823_Desc = {
-    Text = "Vâng, mọi thứ đều có thể tinh luyện. Bản năng của bạn, trí tuệ của bạn, thậm chí là trái tim của bạn... Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \nVật liệu dùng để nâng cấp thể thức tỉnh trong Hải Vực."
+    Text = "Vâng, mọi thứ đều có thể được tinh luyện. \n Bản năng của bạn, lý trí của bạn, thậm chí là linh hồn của bạn… \n Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \n Vật liệu dùng để Đánh Thức Thể Thức Tỉnh trong cõi Hải Vực."
   },
   Item_9823_Name = {
-    Text = "Luyện chế lý trí"
+    Text = "Lý Trí Tinh Luyện"
   },
   Item_9824_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Hồi Ánh Bạc, Hồi Aliemus, Khuếch Đại Sát Thương, Kháng Tử."
@@ -26628,10 +27563,10 @@ local Text_Item = readonly({
     Text = "bộ tăng cường linh tri thứcⅠ"
   },
   Item_9838_Desc = {
-    Text = "Ban cho chúng tôi một tinh thần bí ẩn. \n Xuất phát từ phim đặc biệt của Hội thơ Philin, có khả năng chuyển ghi tinh thần con người. \n Dùng làm vật liệu để thăng cấp thân thể được đánh thức trong siêu không gian giới vực."
+    Text = "Ban cho chúng tôi tinh thần mà chưa thể thấu. \n Đến từ cuộn phim đặc biệt của Hội thơ Felin, có thể ghi lại tinh thần của con người. \n Dùng để Đánh Thức Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9838_Name = {
-    Text = "Templat tinh thần"
+    Text = "Mô Hình Tinh Thần"
   },
   Item_9839_Name = {
     Text = "Giấy viết thư"
@@ -26825,10 +27760,10 @@ local Text_Item = readonly({
     Text = "Mồ mả nhà ngươi chẳng đáng để nhổ bọt!"
   },
   Item_9866_Desc = {
-    Text = "Đúng vậy, mọi thứ đều có thể được tinh luyện. Bản năng của bạn, trí tuệ của bạn, thậm chí cả trái tim của bạn... Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \n Vật liệu dùng để nâng cấp thân thể được đánh thức từ Hải Vực."
+    Text = "Vâng, mọi thứ đều có thể được tinh luyện. \n Bản năng của bạn, lý trí của bạn, thậm chí là linh hồn của bạn… \n Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \n Vật liệu dùng để Đánh Thức Thể Thức Tỉnh trong cõi Hải Vực."
   },
   Item_9866_Name = {
-    Text = "Bản năng đã được rèn luyện"
+    Text = "Bản Năng Tinh Luyện"
   },
   Item_9867_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Tỉ Lệ Chí Mạng, Sát Thương Chí Mạng, Hồi Ánh Bạc, Hồi Aliemus."
@@ -26888,7 +27823,7 @@ local Text_Item = readonly({
     Text = "Trái tim hiệp sĩ"
   },
   Item_9873_StoryDesc = {
-    Text = "Anh ta được Đại công chỉ định làm hiệp sĩ khi mới chỉ chứng kiến bảy mùa trên thế giới. \n\nLời đùa của Đại công với đứa trẻ đã bị mọi người coi là thật. \nCác hiệp sĩ huấn luyện anh ta về cưỡi ngựa và võ nghệ, các nữ quan dạy anh ta về lễ nghi, và công chúa cũng tin tưởng và dựa vào hiệp sĩ nhỏ bé này. \n\nDạo bước trên đồng cỏ cao nguyên của Aquitaine và thung lũng, hiệp sĩ trẻ tuổi dắt ngựa của công chúa. Công chúa nằm bất lực trên lưng ngựa, bóng tối vô hình đang tiêu thụ thân thể cô. \n\n \"Công chúa, chúng ta không thể đi tiếp nữa.\"\nQua thung lủng này, qua dòng sông kia, sẽ rời xa đất đai nuôi dưỡng họ. \nChiến tranh lan rộng bên ngoài, kẻ thù dòm ngó mảnh đất màu mỡ từ bên kia bờ. \nVới rào cản tự nhiên, mảnh đất nhỏ bé có thể sống sót, duy trì danh dự của một \"quốc gia\". \nTại đầu thung lủng, họ chứng kiến sự sụp đổ và nỗi đau bên kia bờ. \nLời cầu nguyện và nỗi buồn của những người vô tội rơi xuống dòng sông, trở thành một phần của bài thơ chiến thắng. \n\nDù là quốc gia vĩ đại đến đâu, cũng không thể cản được bị cuốn vào dòng lịch sử. \n\nKẻ thù chặt đứt đôi tay non nớt, anh ta không còn có thể cầm giáo và khiên. \nKẻ thù dẫm nát đôi chân yếu đuối, khiến anh ta chỉ có thể nhìn trân trối khi kỵ binh địch đập mở cửa cung điện. \nHiệp sĩ cố gắng cắn vào chân ngựa của quân địch, nhưng không thể ngăn chặn hành động tàn bạo của kẻ thù. \n\nRồi, anh ta lần đầu tiên thấy \"dịch hạch đen\" mà công chúa nói. \n\nDòng lũ đen ào ạt ra khỏi cửa cung điện, lấp kín giáp chân của kỵ binh, nhưng không ai dừng lại vì điều đó. \nDòng \"dịch hạch đen\" cuồn cuộn tràn vào miệng mũi, xâm nhập vào phổi, nhưng anh ta vẫn không muốn gục ngã tại đây. \nSau đó, giọng nói quen thuộc nhất trực tiếp vang lên trong đầu anh. \n \"Anh đã làm đủ rồi... hiệp sĩ trung thành nhất của tôi.\"\n\nCuối cùng, trước mắt chỉ còn trống rỗng."
+    Text = "Khi cậu được Đại công tước chỉ định làm kỵ sĩ, cậu mới chỉ chứng kiến bảy mùa luân chuyển trên cõi đời này.\n\nLời nói đùa trong lúc cao hứng trêu chọc con trẻ của Đại công tước, lại được mọi người xem là thật.\nCác kỵ sĩ huấn luyện võ nghệ cưỡi ngựa bắn cung cho cậu, các nữ quan dạy dỗ lễ nghi cho cậu, và công chúa cũng tin tưởng dựa dẫm vào kỵ sĩ bé nhỏ này.\n\nRảo bước trên cao nguyên hoang dã giữa Aquitaine và hẻm núi, người kỵ sĩ trẻ tuổi dắt ngựa cho công chúa. Công chúa yếu ớt nằm sấp trên lưng ngựa, bóng tối vô hình đang dần nuốt chửng cơ thể nàng.\n\n\"Công chúa, chúng ta không thể đi tiếp nữa.\"\nBăng qua hẻm núi này, vượt qua con sông này, sẽ rời khỏi mảnh đất đã nuôi dưỡng họ.\nKhói lửa chiến tranh lan tràn bên ngoài, kẻ thù bên kia bờ thèm khát nhìn chăm chú vào mảnh đất phì nhiêu.\nNhờ có hiểm trở tự nhiên ngăn cách, mảnh đất nhỏ bé mới có thể kéo dài chút hơi tàn để sống sót, duy trì tôn nghiêm của một \"quốc gia\".\nỞ bờ bên này của hẻm núi, họ đã chứng kiến sự diệt vong và thống khổ của bờ bên kia.\nLời cầu xin và nỗi bi thương của những kẻ vô tội rơi xuống dòng sông, trở thành một phần trong khúc ca thắng trận của kẻ chiến thắng.\n\nDù là vương quốc vĩ đại đến đâu, cũng sẽ không thể ngăn cản việc bị cuốn vào dòng chảy lịch sử.\n\nKẻ thù chém đứt đôi bàn tay non nớt, cậu không còn có thể nâng lên ngọn giáo và chiếc khiên.\nKẻ thù giẫm nát đôi đầu gối mỏng manh, khiến cậu chỉ có thể trơ mắt nhìn thiết kỵ đập tan cổng hành cung.\nNgười kỵ sĩ giãy giụa cắn vào chân chiến mã của quân địch, nhưng vẫn không thể ngăn cản được hành vi tàn bạo của chúng.\n\nSau đó, lần đầu tiên cậu nhìn thấy \"bệnh dịch đen\" trong lời kể của công chúa.\n\nDòng chất lỏng đen ngòm như lũ quét tràn ra khỏi cửa hành cung, ngập qua giáp chân của lũ thiết kỵ, nhưng không một ai vì thế mà dừng lại.\nCơn sóng cuộn trào của \"bệnh dịch đen\" tràn vào mũi miệng, sặc vào buồng phổi, nhưng cậu vẫn không muốn ngã gục tại nơi này.\nRồi sau đó, giọng nói vô cùng quen thuộc vang lên trực tiếp trong tâm trí cậu.\n\"Ngươi đã làm đủ nhiều rồi… người kỵ sĩ trung thành nhất của ta.\"\n\nCuối cùng, trước mắt chỉ còn lại một màu trắng xóa."
   },
   Item_9874_Desc = {
     Text = "Bộ trang bị: \nThỏ Bị Nguyền I\nThỏ Bị Nguyền II\nThỏ Bị Nguyền III\nThỏ Bị Nguyền IV\nThỏ Bị Nguyền V\nThỏ Bị Nguyền VI"
@@ -26897,10 +27832,10 @@ local Text_Item = readonly({
     Text = "Thỏ bị nguyền rủa"
   },
   Item_9875_Desc = {
-    Text = "Bò lết, vặn vẹo, chúng ta bò trong bóng tối âm u……\nkén sâu bị ký sinh. Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực thịt máu."
+    Text = "Bò lết, lăn lê, vặn vẹo, chúng ta trở mình trong bóng tối… rít… rít…\nMột chiếc kén đã bị kí sinh. Được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9875_Name = {
-    Text = "Pupa Côn Trùng Bản Địa"
+    Text = "Kén Nhộng Tươi"
   },
   Item_9876_Desc = {
     Text = "Vòng mệnh với thuộc tính tỷ lệ chí mạng."
@@ -26981,10 +27916,10 @@ local Text_Item = readonly({
     Text = "Mắt thấy một cô gái quê mặc váy lễ lộng lẫy, trang sức vàng bạc, quạt lông chim, lẻn vào thế giới của giới thượng lưu tinh hoa... \n Không gì bất lịch sự hơn. Dưới phạm thượng, quả thật là dưới phạm thượng...! \n Theo tôi, nên bắt buộc những người thuộc tầng lớp thấp hơn đeo biểu tượng và huy hiệu phù hợp, để tránh bị nhầm lẫn với chúng ta. \n — Công tước Philip Harold \n\n Nếu bạn sống ở Lentiennam, chắc chắn đã nghe nói về cái gọi là \"Hiệu ứng Sorrel\". \n Vẫn đang lo lắng vì quần áo nhà mình không bán được? Vậy thì bạn nên cầu nguyện có chút mối quan hệ, để nhận được sự ưu ái của bà Sorrel — đúng vậy, dù chỉ là một chiếc mũ hình đuôi heo ngốc nghếch, miễn là nó được bà Sorrel đội trên đầu, nó sẽ trở thành món đồ hot. \n Bà ấy chính là thần tượng đại chúng của thời đại mới. \n — \"Bài kiểm tra danh tiếng của bà Sorrel\", Tạp chí Quý cô \n\n Đó là một đêm hè trời quang đãng. \n Chúng tôi cùng ngồi trên sân thượng lát đá cẩm thạch, uống rượu quý hiếm được chế biến qua nhiều năm, bàn luận về thơ ca và hòa bình thế giới. \n Rồi chuyện xảy ra @4 \n Nói trọng điểm? Khụ khụ, xin lỗi... \n Tóm lại, người phụ nữ này đã lừa tôi ba nghìn lôi ô phường, hai phần bất động sản ở Suliran, và một trái tim chân thành! \n — Một vị tử tước lòng tan vỡ không muốn tiết lộ tên"
   },
   Item_9885_Desc = {
-    Text = "Hoa ngữ: Hãy tránh xa tôi. \n Hóa thạch của hải bách hợp thấp. Dùng để nâng cấp kỹ năng của thân thể được đánh thức ở vùng giới biển sâu."
+    Text = "Ở Ngôn ngữ của loài hoa, chúng có nghĩa rằng: Hãy tránh xa tôi. \n Là hóa thạch của hoa huệ biển thấp. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hải Vực."
   },
   Item_9885_Name = {
-    Text = "Lili biển cành thấp"
+    Text = "Huệ Biển Lùn"
   },
   Item_9887_Desc = {
     Text = "Thuộc tính chính được chọn ngẫu nhiên từ cấp độ hồi nạp điên cuồng, kháng cự tử vong, cấp độ sạc chìa khóa bạc và sát thương hiệu quả."
@@ -27008,10 +27943,10 @@ local Text_Item = readonly({
     Text = "Một nghìn năm về trước, năm phút bằng khoảng 1134 gram cát mịn."
   },
   Item_9890_Desc = {
-    Text = "Cho chúng tôi những nhận thức chưa thể biết. \n Đến từ phim đặc biệt của Hội thơ Filin, có thể chuyển ghi nhận thức của con người. \n Dùng để thăng cấp siêu không gian giới vực thân thể được đánh thức."
+    Text = "Ban cho chúng tôi nhận thức về những điều chưa thể biết. \n Đến từ cuộn phim đặc biệt của Hội thơ Felin, có thể ghi lại nhận thức của con người. \n Dùng để Đánh Thức Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9890_Name = {
-    Text = "Mô hình nhận thức"
+    Text = "Mô Hình Nhận Thức"
   },
   Item_9891_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Tỉ Lệ Chí Mạng, Sát Thương Chí Mạng, Khuếch Đại Sát Thương, Kháng Tử."
@@ -27082,10 +28017,10 @@ local Text_Item = readonly({
     Text = "Khi nhận lại Orci, sẽ chuyển đổi thành phần thưởng để kích hoạt khởi linh của Orci."
   },
   Item_9903_Desc = {
-    Text = "Lịch sử có thể lặp lại, vũ trụ có thể là ngoại lệ. \nTrang giấy rách ghi lại những ký tự huyền bí, dùng để thăng cấp vật liệu thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Lịch sử có thể lặp lại, nhưng có lẽ vũ trụ không hề hoạt động như thế.\n Trang giấy này được ghi lại bằng ngôn ngữ huyền bí, dùng làm vật liệu để Đánh Thức Thể Thức Tỉnh cõi Hỗn Mang."
   },
   Item_9903_Name = {
-    Text = "Phân đoạn thuần trắng"
+    Text = "Mảnh Giấy Trắng"
   },
   Item_9904_Desc = {
     Text = "Ban cho chúng tôi tinh thần mà chưa thể thấu. \n Đến từ cuộn phim đặc biệt của Hội thơ Felin, có thể ghi lại tinh thần của con người. \n Dùng để Đánh Thức Thể Thức Tỉnh cõi Siêu Chiều."
@@ -27107,10 +28042,10 @@ local Text_Item = readonly({
     Text = "Suỵt… bí mật ẩn trong đệm thịt mềm mại."
   },
   Item_9907_Desc = {
-    Text = "Hoa ngữ: Hãy tránh xa tôi. \n Hóa thạch của hải bách hợp thấp. Dùng để nâng cấp kỹ năng của thân thể được đánh thức ở vùng giới biển sâu."
+    Text = "Ở Ngôn ngữ của loài hoa, chúng có nghĩa rằng: Hãy tránh xa tôi. \n Là hóa thạch của hoa huệ biển thấp. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hải Vực."
   },
   Item_9907_Name = {
-    Text = "Lili biển cành thấp"
+    Text = "Huệ Biển Lùn"
   },
   Item_9908_Name = {
     Text = "Ramona: Thời Quy"
@@ -27128,10 +28063,10 @@ local Text_Item = readonly({
     Text = "Ảo giác thối rữa sinh ra những cầu vồng biến dạng trên võng mạc - \n vì vậy khái niệm \"màu sắc\"được nâng tầm trong thế giới ảo, chỉ còn lại những sắc màu điên cuồng chảy trên xác chết của thực tại."
   },
   Item_9910_Desc = {
-    Text = "Để duy trì sự tồn tại của loài người. \n Cảm xúc được bảo tồn trong khung hình. Dùng làm nguyên liệu thăng cấp giới vực thịt máu để thức tỉnh thân thể."
+    Text = "Để duy trì và bảo vệ cho sự tồn vong của loài người. \n Cảm xúc được bảo tồn trong một chiếc khung. Dùng làm nguyên liệu Đánh Thức cho Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9910_Name = {
-    Text = "Bản sao cảm xúc"
+    Text = "Bản Sao Cảm Xúc"
   },
   Item_9912_Name = {Text = "ví"},
   Item_9913_Desc = {
@@ -27155,10 +28090,10 @@ local Text_Item = readonly({
   },
   Item_99158_Name = {Text = "phi thăng"},
   Item_9915_Desc = {
-    Text = "Họ hẹn gặp để cùng thực hiện cuộc thảm sát, vào mùa xuân khi hải bách hợp nở rộ. \n Dựa trên hóa thạch hải bách hợp. Được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực biển sâu."
+    Text = "Họ đã hẹn với nhau. Họ đã hứa sẽ cùng nhau thảm sát vào mùa xuân khi hoa huệ biển nở rộ. \n Dựa trên hóa thạch của huệ biển cổ đại. Được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hải Vực."
   },
   Item_9915_Name = {
-    Text = "Yuin-ta Baekhop"
+    Text = "Huệ Biển Uinta"
   },
   Item_99163_Desc = {
     Text = "Đưa vào nước này, nói lời tạm biệt với nhân gian. \n Rơi ngẫu nhiên các bộ phận của bộ trang phục Giao ước Styx."
@@ -27189,10 +28124,10 @@ local Text_Item = readonly({
     Text = "Hú... ú... ú..."
   },
   Item_9919_Desc = {
-    Text = "Cánh chỉ chịu trách nhiệm cung cấp vẻ đẹp, có giá năm phiến đá. \n Con bướm pha lê lấp lánh. Phần lớn thân thể đã bị kết tinh hóa. \n Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Đôi cánh ấy giờ chẳng còn giá trị gì, có lẽ là hơn năm đồng… gì đó.\n Cánh bướm pha lê lấp lánh. Phần lớn thân thể đã bị kết tinh hóa. \n Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hỗn Mang"
   },
   Item_9919_Name = {
-    Text = "Bướm tinh thể lấp lánh"
+    Text = "Bướm Pha Lê Sáng"
   },
   Item_9920_Name = {
     Text = "Biểu tượng Học viện Nữ hoàng"
@@ -27381,10 +28316,10 @@ local Text_Item = readonly({
     Text = "Hãy sinh sôi! Hãy nảy nở. Hãy để những linh hồn mang hạt giống của Cây Mẹ lan tỏa khắp thế gian."
   },
   Item_9924_Desc = {
-    Text = "Bây giờ không ai dám dùng nó để bói toán nữa rồi. \n Tinh thể màu tím bị bao phủ bởi dung dịch ăn mòn, được sử dụng để nâng cấp kỹ năng của thân thể được đánh thức trong siêu việt giới vực."
+    Text = "Nó không còn giá trị sử dụng để chiêm tinh nữa rồi. \n Tinh thể màu tím bị bao phủ bởi Slime Phân Rã, được sử dụng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9924_Name = {
-    Text = "Minerak bị hỏng"
+    Text = "Mảnh Vỡ Khoáng Thạch"
   },
   Item_9925_Desc = {
     Text = "Để duy trì và bảo vệ cho sự tồn vong của loài người. \n Ý Thức được bảo tồn trong một chiếc khung. Dùng làm nguyên liệu Đánh Thức cho Thể Thức Tỉnh cõi Huyết Nhục."
@@ -27399,16 +28334,16 @@ local Text_Item = readonly({
     Text = "Hộp quà nhiệm vụ"
   },
   Item_9927_Desc = {
-    Text = "Hoa ngữ: Hãy tránh xa tôi. \n Hóa thạch của hải bách hợp thấp. Dùng để nâng cấp kỹ năng của thân thể được đánh thức ở vùng giới biển sâu."
+    Text = "Ở Ngôn ngữ của loài hoa, chúng có nghĩa rằng: Hãy tránh xa tôi. \n Là hóa thạch của hoa huệ biển thấp. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hải Vực."
   },
   Item_9927_Name = {
-    Text = "Lili biển cành thấp"
+    Text = "Huệ Biển Lùn"
   },
   Item_9928_Desc = {
-    Text = "Cho chúng tôi những nhận thức chưa thể biết. \n Đến từ phim đặc biệt của Hội thơ Filin, có thể chuyển ghi nhận thức của con người. \n Dùng để thăng cấp siêu không gian giới vực thân thể được đánh thức."
+    Text = "Ban cho chúng tôi nhận thức về những điều chưa thể biết. \n Đến từ cuộn phim đặc biệt của Hội thơ Felin, có thể ghi lại nhận thức của con người. \n Dùng để Đánh Thức Thể Thức Tỉnh cõi Siêu Chiều."
   },
   Item_9928_Name = {
-    Text = "Mô hình nhận thức"
+    Text = "Mô Hình Nhận Thức"
   },
   Item_9929_Name = {
     Text = "Đầu tượng sáp"
@@ -27439,10 +28374,10 @@ local Text_Item = readonly({
     Text = "Mộng dược liệu"
   },
   Item_9935_Desc = {
-    Text = "Đúng vậy, mọi thứ đều có thể được tinh luyện. Bản năng của bạn, trí tuệ của bạn, thậm chí là trái tim của bạn... Cuối cùng bạn sẽ nhận ra, bạn và họ thực sự không có gì khác biệt. \nVật liệu dùng để nâng cấp thân thể được đánh thức trong hải vực."
+    Text = "Vâng, mọi thứ đều có thể được tinh luyện. \n Bản năng của bạn, lý trí của bạn, thậm chí là linh hồn của bạn… \n Cuối cùng bạn sẽ nhận ra, bạn và họ thực ra cũng không khác gì nhau. \n Vật liệu dùng để Đánh Thức Thể Thức Tỉnh trong cõi Hải Vực."
   },
   Item_9935_Name = {
-    Text = "Bản năng đã được rèn luyện"
+    Text = "Bản Năng Tinh Luyện"
   },
   Item_9938_Desc = {
     Text = "Đó là linh trí thất lạc của ý chí cổ xưa. Misaque thông qua nghi thức huyền bí để khơi dậy linh trí của thể thức tỉnh, thể thức tỉnh được khơi dậy sẽ tăng cường khả năng tinh thần một cách vĩnh viễn.\nKhi nhận lại Goliath, sẽ chuyển đổi để kích hoạt khởi linh của Goliath."
@@ -27497,10 +28432,10 @@ local Text_Item = readonly({
     Text = "Chưa hoàn thành"
   },
   Item_9946_Desc = {
-    Text = "Để duy trì sự tồn tại của loài người. \n Cảm xúc được bảo tồn trong khung hình. Dùng làm nguyên liệu thăng cấp giới vực thịt máu để thức tỉnh thân thể."
+    Text = "Để duy trì và bảo vệ cho sự tồn vong của loài người. \n Cảm xúc được bảo tồn trong một chiếc khung. Dùng làm nguyên liệu Đánh Thức cho Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9946_Name = {
-    Text = "Bản sao cảm xúc"
+    Text = "Bản Sao Cảm Xúc"
   },
   Item_9947_Desc = {
     Text = "Tăng mức điên loạn của người sở hữu và nhận được một ít năng lượng chìa khóa bạc sau khi phát động bùng nổ điên loạn."
@@ -27518,16 +28453,16 @@ local Text_Item = readonly({
     Text = "Tiêu chuẩn Bí ẩn SSR"
   },
   Item_9949_Desc = {
-    Text = "Lịch sử có thể lặp lại, vũ trụ có thể là ngoại lệ. \nTrang giấy rách ghi lại những ký tự huyền bí, dùng để thăng cấp vật liệu thân thể được đánh thức trong giới vực hỗn loạn."
+    Text = "Lịch sử có thể lặp lại, nhưng có lẽ vũ trụ không hề hoạt động như thế.\n Trang giấy này được ghi lại bằng ngôn ngữ huyền bí, dùng làm vật liệu để Đánh Thức Thể Thức Tỉnh cõi Hỗn Mang."
   },
   Item_9949_Name = {
-    Text = "Phân đoạn thuần trắng"
+    Text = "Mảnh Giấy Trắng"
   },
   Item_9950_Desc = {
-    Text = "Hoa ngữ: Hãy tránh xa tôi. \n Hóa thạch của hải bách hợp thấp. Dùng để nâng cấp kỹ năng của thân thể được đánh thức ở vùng giới biển sâu."
+    Text = "Ở Ngôn ngữ của loài hoa, chúng có nghĩa rằng: Hãy tránh xa tôi. \n Là hóa thạch của hoa huệ biển thấp. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Hải Vực."
   },
   Item_9950_Name = {
-    Text = "Lili biển cành thấp"
+    Text = "Huệ Biển Lùn"
   },
   Item_9951_Desc = {
     Text = "Các thuộc tính chính sẽ ngẫu nhiên giữa Tỉ Lệ Chí Mạng, Sát Thương Chí Mạng, Thông Thạo Giới Vực, Hiệu Quả Hắc Kim."
@@ -27642,16 +28577,16 @@ local Text_Item = readonly({
     Text = "Máu tế từ màn đêm đặc"
   },
   Item_9963_Desc = {
-    Text = "Nhà có gió lùa. Còn hơn là không có. \nVỏ kén còn sót lại. Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực thịt máu."
+    Text = "Nhà có gió lùa vẫn tốt hơn không. \nVỏ kén khô còn sót lại. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9963_Name = {
-    Text = "Pupae gió khô"
+    Text = "Kén Nhộng Khô"
   },
   Item_9965_Desc = {
-    Text = "Nhà có gió lùa. Còn hơn là không có. \nVỏ kén còn sót lại. Dùng để nâng cấp kỹ năng của thân thể được đánh thức trong giới vực thịt máu."
+    Text = "Nhà có gió lùa vẫn tốt hơn không. \nVỏ kén khô còn sót lại. Dùng để nâng cấp kỹ năng của Thể Thức Tỉnh cõi Huyết Nhục."
   },
   Item_9965_Name = {
-    Text = "Pupae gió khô"
+    Text = "Kén Nhộng Khô"
   },
   Item_9966_Desc = {
     Text = "Đừng coi thường giọt pha lê lạnh giá này. Một giọt của thứ chất lỏng này có thể cấu thành nên cả một thế giới.\nPha lê dạng giọt nước, có thể sử dụng để Chế Tạo những vật liệu nâng cao cấp độ kỹ năng Thể Thức Tỉnh."

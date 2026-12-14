@@ -13,17 +13,14 @@ function AwakerVoiceDetailComp:OnBind(binder)
   self.binder = binder
   binder:BindToText(self.ui.Text_CV, function()
     local awakerId = self.awakerModel.selectAwakerId
-    do return LT.Textf, "VoiceActorTips", LT.Text(DT.AwakerConfig[awakerId].VoiceActor) end
-    return LT.Textf, "VoiceActorTips", LT.Text(DT.AwakerConfig[awakerId].VoiceActor)
+    return LT.Textf("VoiceActorTips", LT.Text(DT.AwakerConfig[awakerId].VoiceActor))
   end)
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text, self.storyModel:GetCurVoiceTitle() end
-    return LT.Text, self.storyModel:GetCurVoiceTitle()
+    return LT.Text(self.storyModel:GetCurVoiceTitle())
   end)
   binder:BindToText(self.ui.Text_Story, function()
     local showContent = self.storyModel:GetCurVoiceContent()
-    do return LT.Text end
-    return LT.Text, showContent
+    return LT.Text(showContent)
   end)
   binder:BindToCircularListView(self.ui.ScrollView_Story, function()
     return self.storyModel.voiceShowList
@@ -40,11 +37,13 @@ function AwakerVoiceDetailComp:OnBind(binder)
       end
       self.storyModel:SetCurSelectVoiceId(awakerVoiceData.tid)
       if self.storyModel.voiceSelectTab == CommonDefine.AwakerVoiceTab.Pvp then
-        AwakerVoiceController.Instance:ReqMarkPvpOpeningVoiceRead({
-          awakerVoiceData.tid
-        }, function()
-          awakerVoiceData.unlock = CommonDefine.AwakerStoryVoiceState.Read
-        end)
+        if awakerVoiceData.unlock ~= CommonDefine.AwakerStoryVoiceState.Lock then
+          AwakerVoiceController.Instance:ReqMarkPvpOpeningVoiceRead({
+            awakerVoiceData.tid
+          }, function()
+            awakerVoiceData.unlock = CommonDefine.AwakerStoryVoiceState.Read
+          end)
+        end
       else
         AwakerDataUtils.ReadVoice(self.awakerModel.selectAwakerId, {
           awakerVoiceData.tid
@@ -83,8 +82,7 @@ function AwakerVoiceDetailComp:OnBind(binder)
   end)
   binder:BindToCircularListView(self.ui.ScrollView_Story_Lock, function()
     local list = self.storyModel:GetVoiceLockList()
-    do return self.storyModel.GetVoiceLockList end
-    return self.storyModel.GetVoiceLockList, self.storyModel
+    return self.storyModel:GetVoiceLockList()
   end, function(itemBinder, item, index)
     local list = self.storyModel:GetVoiceLockList()
     local data = list[index]
@@ -182,8 +180,7 @@ end
 
 function AwakerVoiceDetailComp:_RefreshPvpRedDot()
   self.binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_Pvp, CommonDefine.RedDotType.TextNew, nil, function()
-    do return AwakerVoiceModel.Instance.IsAwakerHaveUnlockPvpVoice, AwakerVoiceModel.Instance end
-    return AwakerVoiceModel.Instance.IsAwakerHaveUnlockPvpVoice, AwakerVoiceModel.Instance, self.awakerModel.selectAwakerId
+    return AwakerVoiceModel.Instance:IsAwakerHaveUnlockPvpVoice(self.awakerModel.selectAwakerId)
   end))
 end
 
@@ -199,6 +196,18 @@ function AwakerVoiceDetailComp:Init()
 end
 
 function AwakerVoiceDetailComp:RemoveRedPoints()
+  if self.storyModel.voiceSelectTab == CommonDefine.AwakerVoiceTab.Pvp then
+    local pvpVoiceList = {}
+    for _, data in pairs(self.storyModel.voiceShowList) do
+      if data.unlock ~= CommonDefine.AwakerStoryVoiceState.Lock then
+        table.insert(pvpVoiceList, data.tid)
+      end
+    end
+    if #pvpVoiceList > 0 then
+      AwakerVoiceController.Instance:ReqMarkPvpOpeningVoiceRead(pvpVoiceList)
+    end
+    return
+  end
   local voiceList = {}
   for _, data in pairs(self.storyModel.voiceShowList) do
     table.insert(voiceList, data.tid)
@@ -206,11 +215,7 @@ function AwakerVoiceDetailComp:RemoveRedPoints()
   if #voiceList <= 0 then
     return
   end
-  if self.storyModel.voiceSelectTab == CommonDefine.AwakerVoiceTab.Pvp then
-    AwakerVoiceController.Instance:ReqMarkPvpOpeningVoiceRead(voiceList)
-  else
-    AwakerDataUtils.ReadVoice(self.awakerModel.selectAwakerId, voiceList)
-  end
+  AwakerDataUtils.ReadVoice(self.awakerModel.selectAwakerId, voiceList)
 end
 
 return AwakerVoiceDetailComp

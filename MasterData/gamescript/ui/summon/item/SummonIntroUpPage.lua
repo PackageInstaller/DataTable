@@ -9,8 +9,7 @@ end
 function SummonIntroUpPage:OnBind(binder)
   binder:SetText(self.ui.Text_Up_Title, LT.Text("Summon_LongDesc_Text1"))
   binder:BindToCircularListView(self.ui.ScrollView_Up_Awaker_SSR, function()
-    do return self.model.GetUpPageInfoList end
-    return self.model.GetUpPageInfoList, self.model
+    return self.model:GetUpPageInfoList()
   end, function(itemBinder, uiNode, index)
     local infoList = self.model:GetUpPageInfoList()
     itemBinder:BindComponent(SummonIntroUpPageItem(uiNode, infoList[index]))

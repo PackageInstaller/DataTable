@@ -16,8 +16,7 @@ function TaskCfgUtils.GetCfgField(field, cfgTid)
 end
 
 function TaskCfgUtils.GetTaskCompleteAward(taskTid)
-  do return TaskDataUtils.GetTaskCompleteAward end
-  return TaskDataUtils.GetTaskCompleteAward, taskTid
+  return TaskDataUtils.GetTaskCompleteAward(taskTid)
 end
 
 local taskType2TaskTidsDict = {}

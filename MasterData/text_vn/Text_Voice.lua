@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Voice = readonly({
   Voice_100335_AwakerVoiceContent = {
-    Text = "Người giữ gìn, cho tôi hỏi khi nào tôi có thể tham quan nghĩa trang của học viện không? Những linh hồn vĩ đại đang chôn cất ở đó nhất định sẽ mang lại cho tôi cảm hứng khác thường! Hãy yên tâm, tôi đảm bảo sẽ không đào xác ra để ngắm gần nữa..."
+    Text = "Người giữ bí mật, xin hỏi khi nào tôi có thể đến tham quan nghĩa địa của học viện? Những linh hồn vĩ đại được chôn cất ở đó chắc chắn sẽ mang lại cho tôi nguồn cảm hứng phi thường! Xin hãy yên tâm, tôi bảo đảm sẽ không đào những thi thể đó lên để quan sát cận cảnh nữa đâu…"
   },
   Voice_100335_AwakerVoiceTitle = {
     Text = "Câu chuyện bên lề: Về Người mẫu"
@@ -3019,7 +3019,7 @@ local Text_Voice = readonly({
     Text = "Đạt cấp độ khởi linh 7 để mở khóa"
   },
   Voice_149684_AwakerVoiceContent = {
-    Text = "Cảm ơn sự cúng dường của các tín đồ! Giáo mẫu thấu hiểu lòng người sẽ cho tạc một bức tượng vàng ròng thờ ngài trong thần điện. Ôi chà, để bức tượng đó thể hiện được dáng vẻ lạnh lùng thanh tú của ngài, còn phải tìm kiếm thêm nhiều thứ nữa~"
+    Text = "Cảm tạ sự phụng hiến của chư vị tín đồ! Đức mẹ đỡ đầu thấu tình đạt lý sẽ đúc một bức tượng bằng vàng ròng cho bạn trong thần điện. Ái chà, để bức tượng này có thể thể hiện được vóc dáng lạnh lùng thanh tú của ngài, chắc phải tìm kiếm thêm một phen nữa rồi~"
   },
   Voice_149684_AwakerVoiceTitle = {
     Text = "Khởi linh·cấu trúc"
@@ -3182,6 +3182,554 @@ local Text_Voice = readonly({
   Voice_150104_UnlockDesc = {
     Text = "Mở khóa sau khi nhận được thân thể được đánh thức \"Orci\""
   },
+  Voice_150442_AwakerVoiceContent = {
+    Text = "Để tôi yểm trợ."
+  },
+  Voice_150442_AwakerVoiceTitle = {
+    Text = "Phòng thủ·2"
+  },
+  Voice_150443_AwakerVoiceContent = {
+    Text = "Rất giống với sức mạnh quấn quanh người tôi, thậm chí còn tà ác hơn, đây chính là sự tồn tại mà ngài đang đối đầu sao?"
+  },
+  Voice_150443_AwakerVoiceTitle = {
+    Text = "Lời nói phiếm, Về cuộc khủng hoảng"
+  },
+  Voice_150444_AwakerVoiceContent = {
+    Text = "Tôi hiểu rất rõ, những tổn thất đã gây ra sẽ chẳng bao giờ có thể khôi phục, cái gọi là chuộc tội cũng chỉ là tự an ủi bản thân. Nhưng dù vậy… Khoan đã, xin đừng xoa đầu tôi, chủ nhân."
+  },
+  Voice_150444_AwakerVoiceTitle = {
+    Text = "Tỷ lệ đồng điều·4"
+  },
+  Voice_150444_UnlockDesc = {
+    Text = "Tỷ lệ đồng điều đạt cấp 8 sẽ mở khóa"
+  },
+  Voice_150445_AwakerVoiceContent = {
+    Text = "Vật vô định hình, có thể biến hóa thành vạn vật."
+  },
+  Voice_150445_AwakerVoiceTitle = {
+    Text = "Khai mở linh trí"
+  },
+  Voice_150446_AwakerVoiceContent = {
+    Text = "Chiến thắng là điều hiển nhiên."
+  },
+  Voice_150446_AwakerVoiceTitle = {
+    Text = "Điều tra thành công"
+  },
+  Voice_150448_AwakerVoiceContent = {
+    Text = "Chỉ đến mức này thôi à."
+  },
+  Voice_150448_AwakerVoiceTitle = {
+    Text = "Bị đánh·một"
+  },
+  Voice_150449_AwakerVoiceContent = {
+    Text = "Lại không thể… bảo vệ được…"
+  },
+  Voice_150449_AwakerVoiceTitle = {
+    Text = "Việc điều tra đã bị dừng"
+  },
+  Voice_150450_AwakerVoiceContent = {
+    Text = "Ngài vẫn thì thầm bên tai tôi, thúc giục tôi chĩa mũi thương vào người vô tội… Không sao, nhờ vào sự tin tưởng của ngài, tôi tin mình có thể chống cự được."
+  },
+  Voice_150450_AwakerVoiceTitle = {
+    Text = "Khởi linh·cấu trúc"
+  },
+  Voice_150450_UnlockDesc = {
+    Text = "Mở khóa khi đạt cấp độ khởi linh 11"
+  },
+  Voice_150451_AwakerVoiceContent = {
+    Text = "Sức mạnh vô hình đang cuộn trào… khó kiểm soát hơn tôi tưởng."
+  },
+  Voice_150451_AwakerVoiceTitle = {
+    Text = "Khởi linh·nhìn xa"
+  },
+  Voice_150451_UnlockDesc = {
+    Text = "Cấp độ khởi linh 1 mở khóa"
+  },
+  Voice_150452_AwakerVoiceContent = {
+    Text = "Hãy ở sau lưng tôi."
+  },
+  Voice_150452_AwakerVoiceTitle = {
+    Text = "Bắt đầu điều tra"
+  },
+  Voice_150453_AwakerVoiceContent = {
+    Text = "Ta ghét sự yếu đuối vô năng, ý chí không kiên định, tàn sát người vô tội... Đúng vậy, đó đều là ta của quá khứ. Ta vô cùng căm ghét chính bản thân đã gây ra nhiều tội ác đến thế."
+  },
+  Voice_150453_AwakerVoiceTitle = {
+    Text = "Lời nói phiếm·điều không thích"
+  },
+  Voice_150454_AwakerVoiceContent = {
+    Text = "Đừng hòng lại gần."
+  },
+  Voice_150454_AwakerVoiceTitle = {
+    Text = "Kỹ Năng·1·Sóng Ngầm 1"
+  },
+  Voice_150455_AwakerVoiceContent = {
+    Text = "Đừng chạm vào tôi! …Không, xin lỗi, tôi chỉ lo sẽ làm ngài bị thương."
+  },
+  Voice_150455_AwakerVoiceTitle = {
+    Text = "Lời nói phiếm·chạm vào"
+  },
+  Voice_150456_AwakerVoiceContent = {
+    Text = "Tôi biết, chỉ có người với niềm tin kiên định mới khống chế được sức mạnh khủng khiếp này, và tôi đã giằng xé với Hắn rất lâu trong sâu thẳm ý thức."
+  },
+  Voice_150456_AwakerVoiceTitle = {
+    Text = "Khởi linh·suy ngẫm"
+  },
+  Voice_150456_UnlockDesc = {
+    Text = "Đạt cấp độ khởi linh 3 để mở khóa"
+  },
+  Voice_150457_AwakerVoiceContent = {
+    Text = "Dù năng lực yếu ớt nhưng luôn ôm ấp hy vọng ngây thơ, vả lại cậu ấy vô cùng thuần khiết. Tôi nghĩ, đó mới là dáng vẻ nên có khi trở thành một \"kỵ sĩ\", còn tôi thì đã chẳng còn cơ hội để trở thành người như vậy nữa rồi."
+  },
+  Voice_150457_AwakerVoiceTitle = {
+    Text = "Chuyện phiếm: Về Orci"
+  },
+  Voice_150457_UnlockDesc = {
+    Text = "Mở khóa sau khi nhận được thân thể được đánh thức \"Orci\""
+  },
+  Voice_150458_AwakerVoiceContent = {
+    Text = "Trở về… hư vô!"
+  },
+  Voice_150458_AwakerVoiceTitle = {
+    Text = "Kỹ năng·2"
+  },
+  Voice_150459_AwakerVoiceContent = {
+    Text = "Tan biến đi."
+  },
+  Voice_150459_AwakerVoiceTitle = {
+    Text = "Đánh · một"
+  },
+  Voice_150460_AwakerVoiceContent = {
+    Text = "Sự xao động của Ngài dường như đã giảm đi đáng kể. Chẳng lẽ… là vì có ngài ở đây sao?"
+  },
+  Voice_150460_AwakerVoiceTitle = {
+    Text = "Khởi linh thể ngộ"
+  },
+  Voice_150460_UnlockDesc = {
+    Text = "Đạt cấp độ khởi linh 7 để mở khóa"
+  },
+  Voice_150461_AwakerVoiceContent = {
+    Text = "Có mệnh lệnh gì không? Nếu không có việc gì, tôi sẽ tự đi tuần tra."
+  },
+  Voice_150461_AwakerVoiceTitle = {
+    Text = "Tỷ lệ đồng điều·một"
+  },
+  Voice_150461_UnlockDesc = {
+    Text = "Mở khóa khi đạt cấp 2 tỷ lệ đồng điều"
+  },
+  Voice_150462_AwakerVoiceContent = {
+    Text = "Khói bếp lúc hoàng hôn, thảm cỏ vừa mưa xong, nụ cười hạnh phúc của mọi người... tất cả đều hướng về hòa bình, đó là điều ta yêu thích. Ta sẽ dâng hiến tất cả để bảo vệ nó."
+  },
+  Voice_150462_AwakerVoiceTitle = {
+    Text = "Chuyện vặt·đồ vật yêu thích"
+  },
+  Voice_150463_AwakerVoiceContent = {
+    Text = "Tôi có thể cảm nhận được sức mạnh trong cơ thể mình mạnh mẽ hơn bao giờ hết, nhưng tôi lại không còn nghe thấy giọng nói giày vò ấy nữa. Chắc chắn là nhờ ngài luôn ở bên, không ngừng động viên tôi, nên ý chí của tôi mới đủ sức đối kháng với nó.\n…Cảm ơn ngài, chủ nhân."
+  },
+  Voice_150463_AwakerVoiceTitle = {
+    Text = "Khởi linh · nở rộ"
+  },
+  Voice_150463_UnlockDesc = {
+    Text = "Đạt cấp độ khởi linh 15 để mở khóa"
+  },
+  Voice_150464_AwakerVoiceContent = {
+    Text = "Ngài để ý đến thứ bùn đen trên người tôi sao?\nNó là nền tảng sức mạnh của tôi, cũng là cội nguồn của tuyệt vọng. Tuy ồn ào, nhưng nó có thể tự do biến đổi hình dạng, rất tiện dùng trong chiến đấu. Tôi thường biến nó thành thương và khiên, vì từng có người tận tình dạy tôi cách sử dụng hai loại vũ khí này… Sao cơ? Ngài muốn sờ thử à? Không được, nguy hiểm lắm."
+  },
+  Voice_150464_AwakerVoiceTitle = {
+    Text = "Tỷ lệ đồng điều·2"
+  },
+  Voice_150464_UnlockDesc = {
+    Text = "Tỷ lệ đồng điều mở khóa ở cấp 4"
+  },
+  Voice_150465_AwakerVoiceContent = {
+    Text = "Misaque... như một đất nước tươi đẹp và hòa bình. Ta từng cũng có một mái nhà như thế, giờ đến cả ghi chép cũng không còn lại."
+  },
+  Voice_150465_AwakerVoiceTitle = {
+    Text = "Lời nói phiếm, Về Misaque"
+  },
+  Voice_150466_AwakerVoiceContent = {
+    Text = "Nếu không phiền, ngài có thể kể cho tôi nghe vài trải nghiệm khi làm người giữ bí mật không? Không, tôi không phải muốn nghe kể chuyện, chỉ là hy vọng học hỏi được từ đó. Dù sao thì, về việc \"bảo vệ\", ngài là tiền bối không thể bàn cãi của tôi."
+  },
+  Voice_150466_AwakerVoiceTitle = {
+    Text = "Tỷ lệ đồng điều·ba"
+  },
+  Voice_150466_UnlockDesc = {
+    Text = "Tỷ lệ đồng điều mở ở cấp 6"
+  },
+  Voice_150467_AwakerVoiceContent = {
+    Text = "Tôi từng không dám hy vọng mình còn có thể bảo vệ ai, càng không dám mơ tưởng một ngày nào đó có thể đền bù tội lỗi, nhưng ngài đã trao cho tôi khả năng ấy. Có thể nói, đối với \"Orci\", ngài chính là ý nghĩa tồn tại của tôi lúc này."
+  },
+  Voice_150467_AwakerVoiceTitle = {
+    Text = "Lời nói dạo·Về Người Giữ Gìn"
+  },
+  Voice_150468_AwakerVoiceContent = {
+    Text = "Im lặng đi! …Xin lỗi, khi sức mạnh tăng lên, con quỷ kia cũng càng lúc càng hoạt động mạnh."
+  },
+  Voice_150468_AwakerVoiceTitle = {
+    Text = "Nhận nâng cấp hai"
+  },
+  Voice_150469_AwakerVoiceContent = {
+    Text = "Bùn lầy hỡi, hãy mang hình hài tường thành, sừng sững nơi đây!"
+  },
+  Voice_150469_AwakerVoiceTitle = {
+    Text = "Siêu Cuồng Nộ"
+  },
+  Voice_150470_AwakerVoiceContent = {
+    Text = "Không sao."
+  },
+  Voice_150470_AwakerVoiceTitle = {
+    Text = "Bị đánh·2"
+  },
+  Voice_150471_AwakerVoiceContent = {
+    Text = "Danh dự, chính nghĩa, lòng trung thành… tất cả những gì xứng đáng được gọi là đức hạnh đều đã chết dưới tay chính tôi. Người được ngài triệu hồi đến đây không phải một kỵ sĩ mang trong mình ánh sáng, mà chỉ là một kẻ tội đồ vô dụng. Dẫu vậy, tôi vẫn sẽ dốc sức bảo vệ ngài bằng thân xác tàn tạ này. Xin hãy ra lệnh — nếu ngài vẫn còn tin tưởng tôi."
+  },
+  Voice_150471_AwakerVoiceTitle = {
+    Text = "Hoán tỉnh"
+  },
+  Voice_150472_AwakerVoiceContent = {Text = "Hừ……"},
+  Voice_150472_AwakerVoiceTitle = {
+    Text = "Phòng thủ·I"
+  },
+  Voice_150473_AwakerVoiceContent = {
+    Text = "Ngài thật sự muốn thăng chức cho tôi sao? …Được thôi, cảm ơn ngài."
+  },
+  Voice_150473_AwakerVoiceTitle = {
+    Text = "Nhận được nâng cấp·một"
+  },
+  Voice_150474_AwakerVoiceContent = {
+    Text = "Nuốt chửng… hủy diệt… Chậc, đừng hòng quấy nhiễu ta! Lần này, ta sẽ không để ngươi đắc ý nữa."
+  },
+  Voice_150474_AwakerVoiceTitle = {
+    Text = "Khởi linh · độ tập trung"
+  },
+  Voice_150474_UnlockDesc = {
+    Text = "Cấp độ khởi linh đạt 2 mở khóa"
+  },
+  Voice_150475_AwakerVoiceContent = {
+    Text = "Nói thật, chủ nhân, nhìn ngài dốc hết sức chống lại tai họa, bảo vệ thế giới, trong lòng tôi lại có chút ngưỡng mộ. Giá mà tôi cũng có thể trở thành trợ lực cho ngài… Vậy sao, ngài đồng ý rồi à.\nNếu đã vậy… xin hãy cho phép tôi ở bên cạnh ngài cho đến khi chuyến hành trình của ngài đi đến hồi kết. Với tư cách là kỵ sĩ chỉ thuộc về ngài, tôi nguyện dùng hết phần đời còn lại để dọn sạch mọi chướng ngại cho ngài."
+  },
+  Voice_150475_AwakerVoiceTitle = {
+    Text = "Tỷ lệ đồng điều·năm"
+  },
+  Voice_150475_UnlockDesc = {
+    Text = "Mở khóa khi đạt cấp 10"
+  },
+  Voice_150477_AwakerVoiceContent = {
+    Text = "Lấy thân xác này, đúc thành thành lũy kiên cố."
+  },
+  Voice_150477_AwakerVoiceTitle = {Text = "Bùng nổ"},
+  Voice_150478_AwakerVoiceContent = {Text = "Ha!"},
+  Voice_150478_AwakerVoiceTitle = {Text = "Đánh·2"},
+  Voice_150479_AwakerVoiceContent = {
+    Text = "Nếu có sức mạnh này, tôi có thể bảo vệ nhiều người hơn…"
+  },
+  Voice_150479_AwakerVoiceTitle = {
+    Text = "Nhận nâng cấp·ba"
+  },
+  Voice_152209_AwakerVoiceContent = {
+    Text = "Xuyên thủng!"
+  },
+  Voice_152209_AwakerVoiceTitle = {
+    Text = "Kỹ Năng·1·Sóng Ngầm 3"
+  },
+  Voice_152211_AwakerVoiceContent = {
+    Text = "Lấy thân xác này, đúc thành thành lũy kiên cố."
+  },
+  Voice_152211_AwakerVoiceTitle = {Text = "Nộ 2"},
+  Voice_152212_AwakerVoiceContent = {Text = "Hừ!"},
+  Voice_152212_AwakerVoiceTitle = {
+    Text = "Kỹ Năng·1·Sóng Ngầm 2"
+  },
+  Voice_152214_AwakerVoiceContent = {
+    Text = "Trở về… hư vô!"
+  },
+  Voice_152214_AwakerVoiceTitle = {
+    Text = "Kỹ năng·2"
+  },
+  Voice_152216_AwakerVoiceContent = {
+    Text = "Bùn lầy hỡi, hãy mang hình hài tường thành, sừng sững nơi đây!"
+  },
+  Voice_152216_AwakerVoiceTitle = {
+    Text = "Siêu hạn cơn thịnh nộ bùng phát·hai"
+  },
+  Voice_152465_AwakerVoiceContent = {
+    Text = "Sức mạnh của tiểu thư Máu Liên · Shiro dường như đến từ lòng hận thù mãnh liệt của cô ấy. Nhưng theo tôi thấy, một khi ngọn lửa thù hận bùng cháy, nó sẽ không ngừng lan rộng, nuốt chửng tất cả, cuối cùng chỉ khiến người ta mất mát nhiều hơn."
+  },
+  Voice_152465_AwakerVoiceTitle = {
+    Text = "Chuyện phiếm: Về Máu Liên · Shiro"
+  },
+  Voice_152465_UnlockDesc = {
+    Text = "Sau khi nhận thân thể đánh thức \"Máu Liên · Shiro\", sẽ mở khóa"
+  },
+  Voice_152466_AwakerVoiceContent = {
+    Text = "Dẫu cho những điều tôi từng trân quý đều sẽ tan biến vào hư vô, tôi vẫn sẽ bảo vệ người khác cho đến phút cuối cùng. Ít nhất, tôi không muốn phải ôm theo hối tiếc mà chết đi nữa."
+  },
+  Voice_152466_AwakerVoiceTitle = {
+    Text = "Chuyện phiếm: Về điều trân quý"
+  },
+  Voice_154125_AwakerVoiceContent = {
+    Text = "Theo lý thì một người không thể vừa là bạn thân, tổ tiên, chủ nhân và chiếc mũ của bạn, vậy mà cậu lại làm được.\nÀ, gọi là chủ nhân có hơi quá không? Nhưng dạo gần đây tôi thấy trong truyện tranh minh họa đang rất thịnh hành đó? Cậu là chủ nhân của một Công Chúa Phù Thủy cơ mà, cứ ra ngoài nói khắp nơi đi, khỏi cảm ơn tôi."
+  },
+  Voice_154125_AwakerVoiceTitle = {
+    Text = "Lời nói dạo·Về Người Giữ Gìn"
+  },
+  Voice_154126_AwakerVoiceContent = {
+    Text = "Người bi quan ư? Tất nhiên là không, ta luôn hứng thú với tri thức, cũng luôn hứng thú với những điều chưa biết. Ta sẵn lòng truyền đạt tri thức đáng sợ nhất thế gian này cho tất cả những kẻ liều lĩnh, ngông cuồng không biết trời cao đất dày."
+  },
+  Voice_154126_AwakerVoiceTitle = {
+    Text = "Khởi linh·suy ngẫm"
+  },
+  Voice_154126_UnlockDesc = {
+    Text = "Đạt cấp độ khởi linh 3 để mở khóa"
+  },
+  Voice_154127_AwakerVoiceContent = {
+    Text = "Trò chơi có thể chơi trong phòng mà ta không cần động tay, sách vở, đồ ăn vặt… tất nhiên, chắc bạn cũng đoán được thứ ta thích nhất là gì rồi.\nNếu Miriam thật lòng kính trọng vị thần của mình, sẵn lòng xem việc ngủ là tín ngưỡng hàng đầu, ta sẽ nghiêm túc cân nhắc gia nhập Lemuria.\nTa không đùa đâu!"
+  },
+  Voice_154127_AwakerVoiceTitle = {
+    Text = "Chuyện vặt·đồ vật yêu thích"
+  },
+  Voice_154128_AwakerVoiceContent = {Text = "Ưm!"},
+  Voice_154128_AwakerVoiceTitle = {
+    Text = "Bị đánh·một"
+  },
+  Voice_154129_AwakerVoiceContent = {
+    Text = "Giấc ngủ… chỉ có giấc ngủ mới có ý nghĩa. Ngủ đi, giấc ngủ yên bình không mộng mị ngọt ngào biết bao. Trong mộng tuy cũng ẩn chứa hiểm nguy, nhưng so với những hiểm nguy không thể dò xét giữa các vì sao, hiểm nguy trong mộng chẳng đáng kể chút nào — miễn là đừng để các Ngài phát hiện ra bạn."
+  },
+  Voice_154129_AwakerVoiceTitle = {
+    Text = "Khởi linh · độ tập trung"
+  },
+  Voice_154129_UnlockDesc = {
+    Text = "Cấp độ khởi linh đạt 2 mở khóa"
+  },
+  Voice_154130_AwakerVoiceContent = {
+    Text = "Rốt cuộc tại sao chứ? Trong đầu người phàm rốt cuộc chứa những gì vậy, người giữ bí mật? Họ phiền chết đi được, đúng không? Cứ tự ý quyết định, cứ lấy danh nghĩa tình yêu để làm đủ thứ chuyện chẳng cần thiết, thật chẳng thể hiểu nổi! Họ không thể chỉ xuất hiện khi cần người chơi cùng một trò chơi, rồi xong việc thì dứt khoát bỏ đi sao?"
+  },
+  Voice_154130_AwakerVoiceTitle = {
+    Text = "Tỷ lệ đồng điều·ba"
+  },
+  Voice_154130_UnlockDesc = {
+    Text = "Tỷ lệ đồng điều mở ở cấp 6"
+  },
+  Voice_154132_AwakerVoiceContent = {
+    Text = "Bạn hiểu được mà, phải không? Nhờ sức mạnh bạn mang đến cho ta, ta hiểu bạn là một sự tồn tại như thế nào, ta hiểu bạn đứng trên lập trường hoàn toàn khác với thân phận bẩm sinh của mình ra sao. Chúng ta cùng một loại người."
+  },
+  Voice_154132_AwakerVoiceTitle = {
+    Text = "Khởi linh·cấu trúc"
+  },
+  Voice_154132_UnlockDesc = {
+    Text = "Mở khóa khi đạt cấp độ khởi linh 11"
+  },
+  Voice_154133_AwakerVoiceContent = {Text = "Cút ngay."},
+  Voice_154133_AwakerVoiceTitle = {
+    Text = "Đánh · một"
+  },
+  Voice_154134_AwakerVoiceContent = {
+    Text = "Hãy đối mặt với cơn giận của phù thủy đi!"
+  },
+  Voice_154134_AwakerVoiceTitle = {
+    Text = "Kỹ năng đặc biệt · Một"
+  },
+  Voice_154135_AwakerVoiceContent = {
+    Text = "Ngươi muốn dùng gì để trao đổi? Ta có thể giúp ngươi ủ @2, nấu @2, thậm chí là... ồ, bị phát hiện rồi.\nĐó là ta học từ tiểu thuyết mới đấy. Không thấy nói ra lời thoại này rất phấn khích sao?"
+  },
+  Voice_154135_AwakerVoiceTitle = {
+    Text = "Nhận nâng cấp·ba"
+  },
+  Voice_154136_AwakerVoiceContent = {
+    Text = "Ngươi yếu quá."
+  },
+  Voice_154136_AwakerVoiceTitle = {
+    Text = "Phòng thủ·I"
+  },
+  Voice_154138_AwakerVoiceContent = {
+    Text = "Ư~ngáp, không có việc gì khác thì ta đi ngủ trước đây."
+  },
+  Voice_154138_AwakerVoiceTitle = {
+    Text = "Điều tra thành công"
+  },
+  Voice_154139_AwakerVoiceContent = {
+    Text = "Đừng hòng nhúng chàm thần dân của công chúa!"
+  },
+  Voice_154139_AwakerVoiceTitle = {Text = "Bùng nổ"},
+  Voice_154140_AwakerVoiceContent = {
+    Text = "Được rồi, được rồi, không tiễn các ngươi đâu. Nhưng khi cần thì ta vẫn sẽ giúp."
+  },
+  Voice_154140_AwakerVoiceTitle = {
+    Text = "Nhận nâng cấp hai"
+  },
+  Voice_154141_AwakerVoiceContent = {
+    Text = "Rác rưởi."
+  },
+  Voice_154141_AwakerVoiceTitle = {
+    Text = "Phòng thủ·2"
+  },
+  Voice_154142_AwakerVoiceContent = {
+    Text = "Ta có thể cho ngươi biết rất nhiều kiến thức... Ngươi chẳng lẽ không muốn mình biết còn ít hơn một cái mũ sao?"
+  },
+  Voice_154142_AwakerVoiceTitle = {
+    Text = "Nhận được nâng cấp·một"
+  },
+  Voice_154143_AwakerVoiceContent = {
+    Text = "Phiền chết đi được, ta sẽ biến tất cả các ngươi thành cóc!"
+  },
+  Voice_154143_AwakerVoiceTitle = {
+    Text = "Việc điều tra đã bị dừng"
+  },
+  Voice_154144_AwakerVoiceContent = {
+    Text = "Đúng vậy, ta quả thật rất may mắn. Cuối cùng, cha mẹ đã được như ý, bảo vệ vương quốc và danh dự, thủ hộ đất nước ấy đến giây phút cuối cùng. Thần dân, nhất là lũ trẻ, đều sống sót. Vì vậy ta chưa bao giờ hối hận; nếu được làm lại, ta vẫn sẽ đưa ra lựa chọn như thế.\nÀ, có lẽ trừ chuyện phải nhớ nhai thêm vài miếng cà độc dược giảm đau trước khi nước sôi."
+  },
+  Voice_154144_AwakerVoiceTitle = {
+    Text = "Tỷ lệ đồng điều·2"
+  },
+  Voice_154144_UnlockDesc = {
+    Text = "Tỷ lệ đồng điều mở khóa ở cấp 4"
+  },
+  Voice_154145_AwakerVoiceContent = {
+    Text = "Gubble, độc chết chúng nó!"
+  },
+  Voice_154145_AwakerVoiceTitle = {
+    Text = "Kỹ năng·1"
+  },
+  Voice_154146_AwakerVoiceContent = {
+    Text = "Bạn có từng nghe qua thuyết này chưa: mọi thứ trong thế giới này đều bắt nguồn từ một quả trứng vượt ngoài thời gian, không gian và mọi khái niệm vật lý, nó tuần hoàn luân chuyển không ngừng, mọi thứ đều có thể cùng tồn tại, nhưng luôn luôn chỉ là duy nhất.\nTôi là bạn, Gubble là bạn, bạn là tôi, chúng ta đều có thể là một chiếc mũ tên gọi là Gubble."
+  },
+  Voice_154146_AwakerVoiceTitle = {
+    Text = "Chuyện phiếm: Về Gubble"
+  },
+  Voice_154147_AwakerVoiceContent = {
+    Text = "Mẹ ngươi không dạy ngươi đừng trêu chọc phù thủy sao?"
+  },
+  Voice_154147_AwakerVoiceTitle = {
+    Text = "Bắt đầu điều tra"
+  },
+  Voice_154148_AwakerVoiceContent = {Text = "Á!"},
+  Voice_154148_AwakerVoiceTitle = {
+    Text = "Bị đánh·2"
+  },
+  Voice_154149_AwakerVoiceContent = {
+    Text = "Được rồi, được rồi, đừng nhìn ta bằng ánh mắt ấy. Được thôi, ta thừa nhận mình chỉ đang cố tỏ ra cứng rắn. Bạn hiểu cho ta mà, đúng không? Dù sao thì chúng ta cũng giống nhau đến thế. Những kẻ vốn chẳng phải con người như chúng ta cứ bị đám nhân loại ngốc nghếch, đáng yêu nắm trong lòng bàn tay, vì sống chết của họ mà tìm đủ mọi cách."
+  },
+  Voice_154149_AwakerVoiceTitle = {
+    Text = "Tỷ lệ đồng điều·4"
+  },
+  Voice_154149_UnlockDesc = {
+    Text = "Tỷ lệ đồng điều đạt cấp 8 sẽ mở khóa"
+  },
+  Voice_154150_AwakerVoiceContent = {
+    Text = "Hãy sa vào bầu trời sao không lối quay về!"
+  },
+  Voice_154150_AwakerVoiceTitle = {
+    Text = "Siêu Cuồng Nộ"
+  },
+  Voice_154151_AwakerVoiceContent = {
+    Text = "Dù ta đã dùng nó để bảo vệ những thần dân cuối cùng, đất nước của ta cũng vì nó mà diệt vong. Thật đáng tiếc, ngay cả trong tri thức Ngài ban cho ta cũng không có cách nào xóa bỏ thảm họa này."
+  },
+  Voice_154151_AwakerVoiceTitle = {
+    Text = "Lời nói phiếm, Về cuộc khủng hoảng"
+  },
+  Voice_154152_AwakerVoiceContent = {
+    Text = "Bạn đã bao giờ tưởng tượng chưa, liệu có khả năng sự vô tri chính là lớp màn che quyến rũ và cần thiết giữa nỗi kinh hoàng tột độ với hiện thực?\nNhưng chỉ những ai chủ động vén nó lên mới có thể giành lấy chút cơ hội sống quý giá cho những thứ vừa đáng yêu vừa ngốc nghếch ấy, trước khi sự tàn khốc ập đến."
+  },
+  Voice_154152_AwakerVoiceTitle = {
+    Text = "Khởi linh thể ngộ"
+  },
+  Voice_154152_UnlockDesc = {
+    Text = "Đạt cấp độ khởi linh 7 để mở khóa"
+  },
+  Voice_154153_AwakerVoiceContent = {
+    Text = "\"Một câu chửi thề thật to\".\nThật là… tệ hại hết sức.\nThật là… tuyệt vời hết sức.\nCứ thế nhé, người giữ bí mật. Hãy để chúng ta vắt kiệt tâm sức, lo lắng đến nát lòng. Xin cứ thoải mái sử dụng sức mạnh của ta, tận dụng toàn bộ tri thức ta biết, vì những điều có ý nghĩa giữa muôn vàn điều vô nghĩa, hãy trao đi tất cả những gì chúng ta có."
+  },
+  Voice_154153_AwakerVoiceTitle = {
+    Text = "Tỷ lệ đồng điều·năm"
+  },
+  Voice_154153_UnlockDesc = {
+    Text = "Mở khóa khi đạt cấp 10"
+  },
+  Voice_154154_AwakerVoiceContent = {
+    Text = "Ở đây chẳng có vương quốc, thần dân hay công chúa gì đâu, oà hú! Chưa kể còn có những cuộc liên lạc bằng bạc tâm tuyệt vời và dịch vụ giao hàng tiện lợi hết mức, với cả ta không cần phải lúc nào cũng giữ nụ cười tám chiếc răng mỗi khi ra ngoài nữa, khỏi phải nghe mấy vị đại thần già than thở, lải nhải!"
+  },
+  Voice_154154_AwakerVoiceTitle = {
+    Text = "Lời nói phiếm, Về Misaque"
+  },
+  Voice_154155_AwakerVoiceContent = {
+    Text = "Chết đi."
+  },
+  Voice_154155_AwakerVoiceTitle = {Text = "Đánh·2"},
+  Voice_154156_AwakerVoiceContent = {
+    Text = "Giãy giụa chỉ là phí thời gian."
+  },
+  Voice_154156_AwakerVoiceTitle = {
+    Text = "Kỹ năng·2"
+  },
+  Voice_154157_AwakerVoiceContent = {
+    Text = "Quần Tinh ẩn chứa vô vàn bí mật, chúng quá bao la, quá đáng sợ, đến mức sự bận rộn của mỗi cá nhân và nỗ lực khám phá thế gian đều trở nên vô nghĩa."
+  },
+  Voice_154157_AwakerVoiceTitle = {
+    Text = "Khởi linh·nhìn xa"
+  },
+  Voice_154157_UnlockDesc = {
+    Text = "Cấp độ khởi linh 1 mở khóa"
+  },
+  Voice_154158_AwakerVoiceContent = {
+    Text = "Xin đừng lo lắng. Giờ đây, khi bạn đứng giữa những điều chưa biết và hiện thực mà bạn yêu quý, chống lại sức mạnh vô thượng, bạn sẽ không đơn độc đâu.\nMột phù thủy quyền năng, một phù thủy nhỏ bé, một nàng công chúa đã hiểu được tình yêu là gì từ những người phàm, sẽ mãi ở bên bạn."
+  },
+  Voice_154158_AwakerVoiceTitle = {
+    Text = "Khởi linh · nở rộ"
+  },
+  Voice_154158_UnlockDesc = {
+    Text = "Đạt cấp độ khởi linh 15 để mở khóa"
+  },
+  Voice_154159_AwakerVoiceContent = {
+    Text = "Nếu bạn còn đánh thức ta thêm lần nữa khi ta sắp ngủ thiếp đi, ta sẽ thật sự để cái mũ của mình cắn bạn đấy. Ta không đùa đâu."
+  },
+  Voice_154159_AwakerVoiceTitle = {
+    Text = "Lời nói phiếm·chạm vào"
+  },
+  Voice_154160_AwakerVoiceContent = {
+    Text = "Hả? Đến giờ dậy rồi sao? Ư~ha——ngáp, buồn ngủ quá..."
+  },
+  Voice_154160_AwakerVoiceTitle = {
+    Text = "Hoán tỉnh"
+  },
+  Voice_154161_AwakerVoiceContent = {
+    Text = "Bạn biết không, trong những ký ức đầu tiên, thật ra ta chẳng cảm nhận được sợ hãi, hay nói đúng hơn là buồn bã, vui vẻ, tức giận… chẳng có gì cả.\nNơi sâu thẳm trong lòng ta chỉ là khoảng không trống rỗng, mọi thứ đều khiến ta thấy phiền phức. Ta chỉ muốn ở một mình, thu nạp thêm tri thức và suy ngẫm thật lâu.\nCó lẽ ta là một dị vật khoác da người, vậy mà dị vật như ta lại may mắn đến thế. Cha, mẹ, các em trai em gái, các Ngài chẳng bận tâm tình yêu của mình được ném vào cái giếng sâu nào… mà thật ra, cái giếng sâu ấy cũng đã được lấp đầy."
+  },
+  Voice_154161_AwakerVoiceTitle = {
+    Text = "Tỷ lệ đồng điều·một"
+  },
+  Voice_154161_UnlockDesc = {
+    Text = "Mở khóa khi đạt cấp 2 tỷ lệ đồng điều"
+  },
+  Voice_154162_AwakerVoiceContent = {
+    Text = "Lũ tạp nham nên rút lui rồi."
+  },
+  Voice_154162_AwakerVoiceTitle = {
+    Text = "Khai mở linh trí"
+  },
+  Voice_154163_AwakerVoiceContent = {
+    Text = "Không, ta nhất định không tham gia mấy buổi salon hay tiệc trà gì đâu. Ở nơi này, những buổi tụ họp đáng sợ như thế nhiều quá rồi. Hơn nữa, ta rất nghi ngờ bọn họ nhất quyết muốn đặt ta vào chỗ ngồi của khách như đặt một con búp bê sưu tầm, chỉ vì cái danh công chúa."
+  },
+  Voice_154163_AwakerVoiceTitle = {
+    Text = "Lời nói phiếm·điều không thích"
+  },
+  Voice_154175_AwakerVoiceContent = {
+    Text = "Có một Thể thức tỉnh cũng thích ngủ, lại thức tỉnh sớm hơn bạn và có nhiều thời gian thử nghiệm hơn, quả là chuyện tốt. Bạn không thể tưởng tượng được anh ấy đã cho ta bao nhiêu lời khuyên ngủ nghỉ siêu tuyệt vời đâu."
+  },
+  Voice_154175_AwakerVoiceTitle = {
+    Text = "Trò chuyện: Về tulô"
+  },
+  Voice_154175_UnlockDesc = {
+    Text = "Mở khóa sau khi nhận được thức tỉnh thể \"tulô\""
+  },
+  Voice_154176_AwakerVoiceContent = {
+    Text = "Đáng lẽ ta nên tìm dịp xin lỗi anh ấy. Khi đó ta không ngờ dược phẩm lại phát huy tác dụng chậm đến vậy. Ta vốn nghĩ ít nhất anh ấy có thể sống sót, có lẽ còn cứu được vài người nữa… dù sao thì anh ấy cũng có một trái tim nhiệt thành và lương thiện đến thế."
+  },
+  Voice_154176_AwakerVoiceTitle = {
+    Text = "Chuyện phiếm: về Ogier: Tử Thệ"
+  },
+  Voice_154176_UnlockDesc = {
+    Text = "Mở khóa sau khi nhận được Thể Thức Tỉnh \"Ogier: Tử Thệ\""
+  },
   Voice_22276_AwakerVoiceContent = {
     Text = "Hãy kết thúc nhanh đi, đừng nán lại trên đường phố."
   },
@@ -3318,7 +3866,7 @@ local Text_Voice = readonly({
     Text = "Lời nói dạo · Lần đầu tiên được sống"
   },
   Voice_45160_AwakerVoiceContent = {
-    Text = "Nhiều người trong Giáo Đình cho rằng, \"ngọn lửa trắng\" được đề cập trong《kinh điển》chính là ánh trăng: vị sứ giả xanh xao sẽ xuất hiện từ ánh trăng, dẫn dắt chúng ta thoát khỏi khổ nạn. \nNhưng tôi biết, ngọn lửa thật sự là linh hồn đang cháy trong lòng bạn và tôi."
+    Text = "Nhiều người trong Giáo Đình cho rằng, \"ngọn lửa trắng\" được đề cập trong\"kinh điển\"chính là ánh trăng: vị sứ giả xanh xao sẽ xuất hiện từ ánh trăng, dẫn dắt chúng ta thoát khỏi khổ nạn. \nNhưng tôi biết, ngọn lửa thật sự là linh hồn đang cháy trong lòng bạn và tôi."
   },
   Voice_45160_AwakerVoiceTitle = {
     Text = "Chuyện trò · Liên quan đến \"lửa nhợt nhạt\""
@@ -3426,7 +3974,7 @@ local Text_Voice = readonly({
     Text = "Điều tra thành công"
   },
   Voice_4924_AwakerVoiceContent = {
-    Text = "Cảm nhận được nguồn không tinh khiết... lại gần thêm một bước với bản thể... Ôi trời ơi! Hãy để ta xé toạc thế giới này!"
+    Text = "Cảm nhận được nguồn ô uế bất tịnh……lại tiến thêm một bước về phía bản thể……a a a, để ta xé nát thế giới này!"
   },
   Voice_4924_AwakerVoiceTitle = {
     Text = "Khởi linh·cấu trúc"
@@ -3435,7 +3983,7 @@ local Text_Voice = readonly({
     Text = "Mở khóa khi đạt cấp độ khởi linh 11"
   },
   Voice_4925_AwakerVoiceContent = {
-    Text = "Chúng tôi... đã sẵn sàng. Xin vui lòng ra lệnh, Thủ Bí Nhân."
+    Text = "Chúng ta……đã sẵn sàng. Xin hãy ra lệnh, người giữ bí mật."
   },
   Voice_4925_AwakerVoiceTitle = {
     Text = "Khởi linh · nở rộ"
@@ -3444,7 +3992,7 @@ local Text_Voice = readonly({
     Text = "Đạt cấp độ khởi linh 15 để mở khóa"
   },
   Voice_4926_AwakerVoiceContent = {
-    Text = "Thưa ngài, ông thật là người tốt. Tiếc thay tôi không có gì để báo đáp ông, tôi chỉ là một kẻ chẳng có ích gì..."
+    Text = "Lão gia, ngài thật là người tốt bụng. Tiếc là tôi chẳng có gì để báo đáp ngài, tôi chỉ là một kẻ vô dụng..."
   },
   Voice_4926_AwakerVoiceTitle = {
     Text = "Khởi linh·suy ngẫm"
@@ -3453,7 +4001,7 @@ local Text_Voice = readonly({
     Text = "Đạt cấp độ khởi linh 3 để mở khóa"
   },
   Voice_4927_AwakerVoiceContent = {
-    Text = "... Nữa bước nữa, có thể tách rời hoàn toàn khỏi \"họ(chỉ nữ giới)\" rồi sao?"
+    Text = "……Thêm một bước nữa, là có thể hoàn toàn tách khỏi \"họ\" sao?"
   },
   Voice_4927_AwakerVoiceTitle = {
     Text = "Khởi linh thể ngộ"
@@ -3462,7 +4010,7 @@ local Text_Voice = readonly({
     Text = "Đạt cấp độ khởi linh 7 để mở khóa"
   },
   Voice_4928_AwakerVoiceContent = {
-    Text = "Ể, tôi vẫn còn sống...... Ngài, thật sự sẽ không lấy trộm nội tạng của tôi, bắt tôi đi làm thí nghiệm chứ?"
+    Text = "Hả, tôi vẫn còn sống... Ngài thật sự sẽ không lấy trộm nội tạng của tôi, bắt tôi đi làm thí nghiệm chứ?"
   },
   Voice_4928_AwakerVoiceTitle = {
     Text = "Khởi linh · độ tập trung"
@@ -3651,7 +4199,7 @@ local Text_Voice = readonly({
     Text = "Kỹ năng·2·cuồng loạn"
   },
   Voice_4959_AwakerVoiceContent = {
-    Text = "Xin lỗi... Tôi không muốn như thế này.."
+    Text = "Xin lỗi... Ta không muốn thế này..."
   },
   Voice_4959_AwakerVoiceTitle = {
     Text = "Kỹ năng·2·u uất"
@@ -3863,7 +4411,7 @@ local Text_Voice = readonly({
     Text = "Kỹ năng·2"
   },
   Voice_4990_AwakerVoiceContent = {
-    Text = "Ừm...... dùng sức, dùng sức hơn chút. Đúng rồi, giống như vậy......"
+    Text = "Ừm…… mạnh lên, mạnh thêm chút nữa. Đúng, cứ như thế này……"
   },
   Voice_4990_AwakerVoiceTitle = {
     Text = "Lời nói phiếm·chạm vào"
@@ -4357,7 +4905,7 @@ local Text_Voice = readonly({
     Text = "Mở khóa khi đạt cấp 2 tỷ lệ đồng điều"
   },
   Voice_5065_AwakerVoiceContent = {
-    Text = "Có ý nghĩa... Ngươi không sợ sau khi ta có được lực lượng, ta sẽ xé ngươi ra thành mảnh và ném cho cá ăn sao?"
+    Text = "Thú vị... Ngươi không sợ sau khi nhận được sức mạnh, ta sẽ xé ngươi thành từng mảnh cho cá ăn sao?"
   },
   Voice_5065_AwakerVoiceTitle = {
     Text = "Nhận được nâng cấp·một"
@@ -4401,7 +4949,7 @@ local Text_Voice = readonly({
     Text = "Hoán tỉnh"
   },
   Voice_5073_AwakerVoiceContent = {
-    Text = "Sờ thử......đây đều là những vết sẹo để lại từ sân đấu giác năm xưa, dấu hiệu của một người đàn ông mạnh mẽ!"
+    Text = "Cứ sờ thử xem... Đây đều là vết sẹo để lại từ thời còn ở đấu trường, huy chương của đàn ông!"
   },
   Voice_5073_AwakerVoiceTitle = {
     Text = "Lời nói phiếm·chạm vào"
@@ -4707,7 +5255,7 @@ local Text_Voice = readonly({
     Text = "Bị đánh·2"
   },
   Voice_5098_AwakerVoiceContent = {
-    Text = "Chúa tể đang chìm trong giấc ngủ thì thầm bên tai tôi, những tàn tích dưới biển sâu không ngừng tái cấu trúc trước mắt tôi... Cảnh tượng đã xuất hiện vô số lần trong giấc mơ, cuối cùng đã trở thành sự thật sao?"
+    Text = "Vị chúa tể đang ngủ say thì thầm mê sảng bên tai tôi, tàn tích đáy biển sâu không ngừng tái tổ hợp trước mắt tôi…… Những cảnh tượng từng xuất hiện vô số lần trong giấc mơ, cuối cùng đã thành hiện thực rồi sao?"
   },
   Voice_5098_AwakerVoiceTitle = {
     Text = "Khởi linh · nở rộ"
@@ -4773,7 +5321,7 @@ local Text_Voice = readonly({
     Text = "Nhận nâng cấp hai"
   },
   Voice_5107_AwakerVoiceContent = {
-    Text = "Không đau không ngứa, nhưng...vẫn rất cảm ơn."
+    Text = "Không đau không ngứa, nhưng…… vẫn vô cùng cảm ơn."
   },
   Voice_5107_AwakerVoiceTitle = {
     Text = "Nhận nâng cấp·ba"
@@ -4930,7 +5478,7 @@ local Text_Voice = readonly({
     Text = "Hoán tỉnh"
   },
   Voice_5137_AwakerVoiceContent = {
-    Text = "Đó là... dòng chất lỏng đen sẫm chảy trong mạch máu, lực lượng cuối cùngxóa bỏ mọi tiếng rên rỉ!\"Tôi\"đã ra đời từ đó, sinh ra để phá hủy! Hahaha!"
+    Text = "Đó là……dòng chất nhờn đen kịt cuộn chảy trong mạch máu, sức mạnh tối thượng hủy diệt mọi tiếng rên rỉ! \"Tôi\" sinh ra từ đây, sinh ra để phá hoại! Ha ha ha!"
   },
   Voice_5137_AwakerVoiceTitle = {
     Text = "Lời nói phiếm · về Rỗng Rỗng"
@@ -5144,13 +5692,13 @@ local Text_Voice = readonly({
     Text = "Hoán tỉnh"
   },
   Voice_5172_AwakerVoiceContent = {
-    Text = "Tôi thích ăn bạch tuộc nướng, bạch tuộc luộc, bạch tuộc chiên... Một số người nghĩ rằng tôi đang cố ý xúc phạm thần minh, xin lỗi, vì bạch tuộc thực sự quá ngon, hahahaha!"
+    Text = "Ta thích ăn bạch tuộc nướng, bạch tuộc luộc, bạch tuộc chiên... Có kẻ cho rằng ta cố tình báng bổ thần linh, xin lỗi nhé, vì bạch tuộc thực sự quá ngon, haha haha haha!"
   },
   Voice_5172_AwakerVoiceTitle = {
     Text = "Chuyện vặt·đồ vật yêu thích"
   },
   Voice_5173_AwakerVoiceContent = {
-    Text = "Sâu. các vì sao. ta là...... Yu U Hahi!giết...... để ta giết!"
+    Text = "Giun. Quần Tinh. Ta là... Uvhash! Giết... để ta giết!"
   },
   Voice_5173_AwakerVoiceTitle = {
     Text = "Khởi linh · nở rộ"
@@ -5159,7 +5707,7 @@ local Text_Voice = readonly({
     Text = "Đạt cấp độ khởi linh 15 để mở khóa"
   },
   Voice_5174_AwakerVoiceContent = {
-    Text = "Thân thể màu đỏ sẫm, xúc tu đập nhịp, miệng không ngừng mở và đóng... Tuyệt vời! Tuyệt vời! Tôi đã không thể chờ đợi để xé toạc cổ họng của ai đó!"
+    Text = "Thân thể đỏ thẫm, xúc tu đập từng nhịp, miệng khoang không ngừng đóng mở... Tốt, tốt lắm! Ta đã không chờ nổi nữa để xé toạc cổ họng của ai đó!"
   },
   Voice_5174_AwakerVoiceTitle = {
     Text = "Khởi linh·cấu trúc"
@@ -5168,7 +5716,7 @@ local Text_Voice = readonly({
     Text = "Mở khóa khi đạt cấp độ khởi linh 11"
   },
   Voice_5175_AwakerVoiceContent = {
-    Text = "Hahahaha, chính là cảm giác này! Cho tôi thêm một chút...... gấp đôi, không, gấp mười lần liều lượng!"
+    Text = "Hahaha, đúng cảm giác này! Cho ta thêm chút nữa... gấp đôi, không, gấp mười liều lượng!"
   },
   Voice_5175_AwakerVoiceTitle = {
     Text = "Khởi linh thể ngộ"
@@ -5183,7 +5731,7 @@ local Text_Voice = readonly({
     Text = "Khai mở linh trí"
   },
   Voice_5177_AwakerVoiceContent = {
-    Text = "Cảm giác kỳ diệu này...... cũng không tệ. Tốt hơn cà độc dược của phù thủy Levant."
+    Text = "Cảm giác kỳ diệu này…… cũng không tệ. Còn hay hơn cả cây cà độc dược của phù thủy Levant."
   },
   Voice_5177_AwakerVoiceTitle = {
     Text = "Khởi linh · độ tập trung"
@@ -5210,7 +5758,7 @@ local Text_Voice = readonly({
     Text = "Tỷ lệ đồng điều mở khóa ở cấp 4"
   },
   Voice_5180_AwakerVoiceContent = {
-    Text = "Tôi từ trong đôi mắt của bạn... đã thấy ánh sáng, đó là ngọn lửa của tham vọng và dục vọng. Hỡi phàm nhân, hãy hiểu rõ chính mình! Chúng ta... mới thực sự là đồng loại!"
+    Text = "Từ đôi mắt ngươi... ta thấy ánh sáng lấp lánh, đó là ngọn lửa dã tâm và dục vọng mãnh liệt. Phàm nhân, hãy tự biết mình! Chúng ta mới là cùng một loại người!"
   },
   Voice_5180_AwakerVoiceTitle = {
     Text = "Tỷ lệ đồng điều·ba"
@@ -5390,7 +5938,7 @@ local Text_Voice = readonly({
     Text = "Mở khóa khi đạt cấp 10"
   },
   Voice_5205_AwakerVoiceContent = {
-    Text = "Ya! Được chủ nhân coi trọng, Gia Lân chỉ là một nữ hầu thấp hèn mà thôi..."
+    Text = "A! Được chủ nhân coi trọng, Gia Lân chỉ là một thị nữ hèn mọn thôi ạ……"
   },
   Voice_5205_AwakerVoiceTitle = {
     Text = "Khởi linh·nhìn xa"
@@ -5630,7 +6178,7 @@ local Text_Voice = readonly({
     Text = "Kỹ năng·2"
   },
   Voice_5244_AwakerVoiceContent = {
-    Text = "Cảm giác được tắm trong ánh nắng mặt trời... hóa ra lại mềm mại đến vậy, khiến người ta muốn rơi nước mắt."
+    Text = "Cảm giác tắm mình dưới ánh mặt trời…… hóa ra lại mềm mại đến thế, khiến người ta muốn rơi lệ."
   },
   Voice_5244_AwakerVoiceTitle = {
     Text = "Khởi linh·cấu trúc"
@@ -5639,7 +6187,7 @@ local Text_Voice = readonly({
     Text = "Mở khóa khi đạt cấp độ khởi linh 11"
   },
   Voice_5245_AwakerVoiceContent = {
-    Text = "Vì lòng biết ơn... tôi sẽ dựng lên một bàn thờ bí ẩn sâu trong nỗi đau của mình dành cho bạn."
+    Text = "Để tỏ lòng cảm tạ…… tôi muốn xây một tế đàn bí mật ở sâu trong nỗi đau của mình, dành cho ngài."
   },
   Voice_5245_AwakerVoiceTitle = {
     Text = "Khởi linh · nở rộ"
@@ -5648,7 +6196,7 @@ local Text_Voice = readonly({
     Text = "Đạt cấp độ khởi linh 15 để mở khóa"
   },
   Voice_5246_AwakerVoiceContent = {
-    Text = "Thịt máu của anh trai và thân thể của tôi, hòa hợp chặt chẽ hơn..."
+    Text = "Máu thịt của anh trai và cơ thể tôi đã hòa hợp và gắn kết chặt chẽ hơn nữa rồi……"
   },
   Voice_5246_AwakerVoiceTitle = {
     Text = "Khởi linh·suy ngẫm"
@@ -5821,7 +6369,7 @@ local Text_Voice = readonly({
     Text = "Mở khóa sau khi nhận được thân thể được đánh thức “Erika”"
   },
   Voice_5272_AwakerVoiceContent = {
-    Text = "Cánh tay, những cánh tay thật phiền phức! Chúng cứ kéo tóc tôi mãi. Không thể kiểm soát được đôi tay của mình, tôi thật sự tệ hại... hay là..."
+    Text = "Cánh tay, cái cánh tay phiền phức! Chúng cứ túm lấy tóc ta không buông. Ngay cả tay mình cũng không điều khiển nổi, ta đúng là kẻ vô dụng……chi bằng……"
   },
   Voice_5272_AwakerVoiceTitle = {
     Text = "Lời nói dạo · Về bản thân"
@@ -5900,7 +6448,7 @@ local Text_Voice = readonly({
     Text = "Cấp độ khởi linh đạt 2 mở khóa"
   },
   Voice_5283_AwakerVoiceContent = {
-    Text = "Đây là âm nhạc cổ xưa như nước hồ, thuộc về 「chúng ta」. Chủ nhân, hãy cùng nhảy múa nào! Trong khi giọng nói của Gia Lân vẫn còn đây..."
+    Text = "Đây là âm nhạc cổ xưa như hồ nước, thuộc về \"chúng ta\". Chủ nhân, cùng nhảy múa nào! Trước khi giọng nói của Gia Lân bị \"Ngài\" đoạt mất……"
   },
   Voice_5283_AwakerVoiceTitle = {
     Text = "Khởi linh·cấu trúc"
@@ -5909,7 +6457,7 @@ local Text_Voice = readonly({
     Text = "Mở khóa khi đạt cấp độ khởi linh 11"
   },
   Voice_5284_AwakerVoiceContent = {
-    Text = "Chủ nhân!Giọng của Gia Lân... đang biến mất... cứu..."
+    Text = "Chủ nhân! Giọng của Gia Lân……đang biến mất……cứu……"
   },
   Voice_5284_AwakerVoiceTitle = {
     Text = "Khởi linh · nở rộ"
@@ -5918,7 +6466,7 @@ local Text_Voice = readonly({
     Text = "Đạt cấp độ khởi linh 15 để mở khóa"
   },
   Voice_5285_AwakerVoiceContent = {
-    Text = "Mắt của Gia Lân đã được cải thiện... Chủ nhân, anh có phải lại quên chải đầu không!"
+    Text = "Thị lực của Gia Lân đã tốt hơn rồi……chủ nhân, người lại quên chải tóc rồi phải không!"
   },
   Voice_5285_AwakerVoiceTitle = {
     Text = "Khởi linh·suy ngẫm"
@@ -6422,7 +6970,7 @@ local Text_Voice = readonly({
     Text = "Mở khóa khi đạt cấp độ khởi linh 11"
   },
   Voice_5362_AwakerVoiceContent = {
-    Text = "Hãy yên tâm, chúng tôi đều rất có ích. Tôi có thể may vá, dọn dẹp, một người khác lại rất mạnh mẽ trong chiến đấu, còn những người khác..."
+    Text = "Xin yên tâm, chúng tôi ai cũng rất hữu dụng. Ta có thể may vá, quét dọn, còn người kia giỏi chiến đấu, và còn có những ta khác……"
   },
   Voice_5362_AwakerVoiceTitle = {
     Text = "Lời nói dạo·Về Người Giữ Gìn"
@@ -6601,7 +7149,7 @@ local Text_Voice = readonly({
   },
   Voice_5391_AwakerVoiceTitle = {Text = "Nộ 2"},
   Voice_5392_AwakerVoiceContent = {
-    Text = "Yu U Hahi...... anh ấy có chút giống như anh trai tôi, thường khiến tôi nhớ đến những ngày u ám, lạnh lùng và mất ngủ."
+    Text = "Uvhash…… anh ấy hơi giống anh trai tôi, luôn khiến tôi nhớ lại những ngày tháng u ám, lạnh nhạt và mất ngủ ấy."
   },
   Voice_5392_AwakerVoiceTitle = {
     Text = "Lời nói phiếm·về Yu U Hahi（Yu U Hahi）"
@@ -6917,7 +7465,7 @@ local Text_Voice = readonly({
     Text = "Nhận nâng cấp·ba"
   },
   Voice_5441_AwakerVoiceContent = {
-    Text = "Ôi! Những vết bẩn và hỗn loạn này...... Đôi chân tôi không có nơi để đặt. Vậy thì, hãy dâng tấm lưng mềm mại của ngươi ra, phàm nhân."
+    Text = "Ơ! Đống bẩn thỉu và uế tạp đầy đất này……chân ta chẳng biết đặt vào đâu. Vậy thì, hãy dâng tấm lưng mềm mại của ngươi lên đây, phàm nhân."
   },
   Voice_5441_AwakerVoiceTitle = {
     Text = "Hoán tỉnh"
@@ -7016,7 +7564,7 @@ local Text_Voice = readonly({
     Text = "Lời nói phiếm · về linh kiện"
   },
   Voice_5454_AwakerVoiceContent = {
-    Text = "Cảm hứng, liên tục..."
+    Text = "Cảm hứng, tuôn trào không ngừng……"
   },
   Voice_5454_AwakerVoiceTitle = {
     Text = "Nhận nâng cấp·ba"
@@ -7597,7 +8145,7 @@ local Text_Voice = readonly({
     Text = "Việc điều tra đã bị dừng"
   },
   Voice_5517_AwakerVoiceContent = {
-    Text = "Ya! Bây giờ là mấy giờ rồi! Xin lỗi chủ nhân...... Gia Lân không nên làm việc mà lại mất tập trung! Nhưng thực sự là quá buồn ngủ......"
+    Text = "A! Mấy giờ rồi thế này! Xin lỗi chủ nhân……Gia Lân không nên lơ là công việc! Nhưng thật sự quá buồn ngủ……"
   },
   Voice_5517_AwakerVoiceTitle = {
     Text = "Lời nói phiếm·chạm vào"
@@ -7786,7 +8334,7 @@ local Text_Voice = readonly({
     Text = "Bị đánh·bốn"
   },
   Voice_5545_AwakerVoiceContent = {
-    Text = "Đang tìm kiếm \"rỗng rỗng\" trong hồ sơ rộng lớn… Không cần thiết? Bạn muốn biết thái độ của tôi với \"rỗng rỗng\" chứ? Tôi hiểu rồi, đang thức tỉnh hệ thống để tìm kiếm \"vũ khí chống rỗng rỗng\"… Kết quả: 「0」."
+    Text = "Đang tìm kiếm \"rỗng rỗng\" trong hồ sơ rộng lớn… Không cần thiết? Bạn muốn biết thái độ của tôi với \"rỗng rỗng\" chứ? Tôi hiểu rồi, đang thức tỉnh hệ thống để tìm kiếm \"vũ khí chống rỗng rỗng\"… Kết quả: \"0\"."
   },
   Voice_5545_AwakerVoiceTitle = {
     Text = "Lời nói phiếm · về Rỗng Rỗng"
@@ -7851,7 +8399,7 @@ local Text_Voice = readonly({
     Text = "Cấp độ khởi linh 1 mở khóa"
   },
   Voice_5555_AwakerVoiceContent = {
-    Text = "Máu của người sắp chết là một chất lỏng nhầy nhụa. Chỉ cần một đường cắt nhẹ trên cổ, máu sẽ chảy qua kẽ răng, biến thành những dòng ấm áp mảnh mai, từ từ nhỏ giọt vào bụng tôi... hehe, thật ngon lành."
+    Text = "Máu của người sắp chết là một chất lỏng trơn nhớt. Chỉ cần khẽ rạch một đường trên cổ, máu tươi liền theo kẽ răng chảy thành mấy sợi nóng ấm, từ từ tràn vào bụng tôi…… hehe, ngon thật."
   },
   Voice_5555_AwakerVoiceTitle = {
     Text = "Lời nói phiếm · Về máu"
@@ -8411,7 +8959,7 @@ local Text_Voice = readonly({
     Text = "Lời bâng quơ · Về Người Giữ Bí Mật 1"
   },
   Voice_56319_AwakerVoiceContent = {
-    Text = "Hoa nở đẹp biết bao nhiêu, thì hoa tàn cũng buồn bã biết bấy nhiêu. Dù có buồn bao nhiêu lần đi nữa, tôi vẫn không thể cưỡng lại được việc dừng lại, thương xót những bông hoa ấy. Nếu vì sợ đau khổ mà làm ngơ trước chúng, thì những bông hoa ấy sẽ buồn biết bao nhiêu…"
+    Text = "Hoa nở rộ đẹp đẽ bao nhiêu thì khi hoa tàn lại khiến người ta đau buồn bấy nhiêu, nhưng dẫu có đau buồn bao nhiêu lần, tôi vẫn không kìm được dừng bước để tiếc thương cho những bông hoa ấy. Nếu vì sợ hãi đau đớn mà nhắm mắt làm ngơ trước chúng, thì những bông hoa đó sẽ đau lòng biết bao…"
   },
   Voice_56319_AwakerVoiceTitle = {
     Text = "Lời nói · về nỗi đau"
@@ -8876,7 +9424,7 @@ local Text_Voice = readonly({
     Text = "Phòng thủ·I"
   },
   Voice_5687_AwakerVoiceContent = {
-    Text = "Điều ghét...? Không có đâu. Bạn có từng ghét một hạt bụi, hay một chiếc lá không?"
+    Text = "Thứ đáng ghét à……? Không có đâu nhé. Ngài có ghét một hạt bụi, hay một chiếc lá cây không?"
   },
   Voice_5687_AwakerVoiceTitle = {
     Text = "Lời nói phiếm·điều không thích"
@@ -9066,7 +9614,7 @@ local Text_Voice = readonly({
   Voice_5715_AwakerVoiceTitle = {
     Text = "Phòng thủ·I"
   },
-  Voice_5716_AwakerVoiceContent = {Text = "Ư......"},
+  Voice_5716_AwakerVoiceContent = {Text = "Ư…"},
   Voice_5716_AwakerVoiceTitle = {
     Text = "Phòng thủ·I"
   },
@@ -9297,7 +9845,7 @@ local Text_Voice = readonly({
     Text = "Cấp độ khởi linh đạt 2 mở khóa"
   },
   Voice_5755_AwakerVoiceContent = {
-    Text = "Bạn là người hầu yêu quý của tôi. Tôi biết, các bạn gọi đó là bạn bè, đồng đội, đồng chí... không sao cả, tùy bạn thích."
+    Text = "Ngươi là tôi tớ yêu quý của ta. Ta biết các ngươi gọi đó là bạn bè, đồng đội, chiến hữu… không sao, tùy ngươi vui là được."
   },
   Voice_5755_AwakerVoiceTitle = {
     Text = "Lời nói dạo·Về Người Giữ Gìn"
@@ -9363,7 +9911,7 @@ local Text_Voice = readonly({
     Text = "Lời nói phiếm·điều không thích"
   },
   Voice_5764_AwakerVoiceContent = {
-    Text = "Ừ? Mọi người sao lại im lặng vậy? Gia Lân ghét sự yên tĩnh, để tôi kể cho các bạn một câu chuyện nhé. Xưa kia có một ngọn núi..."
+    Text = "Hửm? Sao mọi người đều im lặng thế? Gia Lân ghét yên tĩnh, để ta kể các người nghe một câu chuyện nhé. Ngày xưa có một ngọn núi……"
   },
   Voice_5764_AwakerVoiceTitle = {
     Text = "Lời nói phiếm·điều không thích"
@@ -10052,7 +10600,7 @@ local Text_Voice = readonly({
     Text = "Chuyện vặt·đồ vật yêu thích"
   },
   Voice_5842_AwakerVoiceContent = {
-    Text = "Bị quét ra khỏi cửa, lưu lạc trên biển...... trải nghiệm một lần là đủ rồi."
+    Text = "Bị đuổi khỏi nhà, lưu lạc trên biển cả... Trải nghiệm một lần là đủ rồi."
   },
   Voice_5842_AwakerVoiceTitle = {
     Text = "Việc điều tra đã bị dừng"
@@ -11025,7 +11573,7 @@ local Text_Voice = readonly({
     Text = "Kỹ năng·1"
   },
   Voice_5991_AwakerVoiceContent = {
-    Text = "Pandia... cô ấy gọi điều này là huấn luyện à? Haha... cho tôi cười một chút đã. Con người cuối cùng vẫn quá nhân từ và mềm yếu, làm gì cũng giống như đang đóng vai."
+    Text = "Pandia… nàng ta cũng gọi chuyện này là huấn luyện sao? Haha… để ta cười một lát đã. Rốt cuộc con người vẫn quá mềm lòng, làm gì trông cũng như trò chơi trẻ con."
   },
   Voice_5991_AwakerVoiceTitle = {
     Text = "Lời rỗi · Về Pandia"
@@ -11066,7 +11614,7 @@ local Text_Voice = readonly({
     Text = "Bị đánh·một"
   },
   Voice_5998_AwakerVoiceContent = {
-    Text = "Chỉ cần một chút đá, hai con dao khắc, và ba bó hoa diên vĩ hướng dương...... Tôi có thể tạo ra mọi thứ cho bạn."
+    Text = "Chỉ cần một ít đá, hai con dao khắc, cùng ba bó diên vĩ hướng dương mà lớn lên…… Tôi có thể tạo nên mọi thứ cho ngài."
   },
   Voice_5998_AwakerVoiceTitle = {
     Text = "Khởi linh·suy ngẫm"
@@ -11213,7 +11761,7 @@ local Text_Voice = readonly({
     Text = "Việc điều tra đã bị dừng"
   },
   Voice_6022_AwakerVoiceContent = {
-    Text = "Hãy run rẩy trước sức mạnh này...... Nó đang chờ để nghiền nát bạn."
+    Text = "Hãy để cơ bắp này run rẩy đi... Nó luôn sẵn sàng chém đứt đầu ngươi."
   },
   Voice_6022_AwakerVoiceTitle = {
     Text = "Lời nói phiếm·chạm vào"
@@ -11286,7 +11834,7 @@ local Text_Voice = readonly({
     Text = "Đánh · một"
   },
   Voice_6033_AwakerVoiceContent = {
-    Text = "Thật đáng kinh ngạc......Một câu nói vô tư của bạn đã giải quyết được vấn đề sáng tạo khiến tôi đau đầu trong nhiều tháng."
+    Text = "Thật đáng kinh ngạc…… Chỉ một câu nói thoáng qua của ngài đã giải được bài toán sáng tác khiến tôi bận lòng suốt mấy tháng."
   },
   Voice_6033_AwakerVoiceTitle = {
     Text = "Khởi linh·nhìn xa"
@@ -12189,7 +12737,7 @@ local Text_Voice = readonly({
     Text = "Cấp độ khởi linh 1 mở khóa"
   },
   Voice_6124_AwakerVoiceContent = {
-    Text = "Ừm...... vừa đủ nhẹ nhàng vừa đủ mạnh mẽ, kỹ thuật massage rất tốt~"
+    Text = "Ừm… lực vừa phải, kỹ thuật mát-xa khá tốt~"
   },
   Voice_6124_AwakerVoiceTitle = {
     Text = "Lời nói phiếm·chạm vào"
@@ -12243,7 +12791,7 @@ local Text_Voice = readonly({
     Text = "Mở khóa khi đạt cấp 10"
   },
   Voice_6132_AwakerVoiceContent = {
-    Text = "Tôi từng làm việc đến nửa đêm hàng ngày, dệt vải, giặt giũ, dọn dẹp, làm bảo mẫu, thậm chí là quét rác… Tôi đã làm mọi việc chỉ cần có thể kiếm tiền. Lúc đó, sống, cũng chỉ đơn giản là sống mà thôi. \n Bây giờ, chúng tôi có thức ăn tươi ngon, giường ấm áp, còn có những người tốt bụng như quý ông đây… thật sự là điều không dám nghĩ tới."
+    Text = "Trước kia ngày nào ta cũng làm việc đến nửa đêm, dệt vải, giặt đồ, quét dọn, trông trẻ, thậm chí quét đường……việc gì cũng làm, miễn kiếm được tiền. Khi ấy, sống chỉ là sống mà thôi.\nBây giờ, chúng ta có đồ ăn tươi ngon, giường ấm êm, còn có những vị lão gia nhân hậu như ngài……đến mơ ta cũng không dám nghĩ tới."
   },
   Voice_6132_AwakerVoiceTitle = {
     Text = "Tỷ lệ đồng điều·4"
@@ -12270,7 +12818,7 @@ local Text_Voice = readonly({
     Text = "Tỷ lệ đồng điều mở khóa ở cấp 4"
   },
   Voice_6135_AwakerVoiceContent = {
-    Text = "Tôi hiện đang cảm thấy rất tốt. Gì, bạn nói tôi đã bị một thứ khác chiếm lấy tâm trí? Buồn cười, thật nực cười... ờ…"
+    Text = "Ta bây giờ cảm thấy cực kỳ tốt. Cái gì, ngài nói tâm trí ta đã bị thứ khác chiếm đoạt ư? Nói, nói bậy……ờ……"
   },
   Voice_6135_AwakerVoiceTitle = {
     Text = "Tỷ lệ đồng điều·một"
@@ -12528,7 +13076,7 @@ local Text_Voice = readonly({
     Text = "Bị đánh·một"
   },
   Voice_6174_AwakerVoiceContent = {
-    Text = "Ư! Nhiệt độ của bạn vẫn còn hơi cao đối với san hô. Nhưng... nó vừa ấm áp, vừa nồng nhiệt. Tôi rất thích."
+    Text = "Ư! Nhiệt độ của ngài đối với san hô vẫn hơi cao rồi. Nhưng…… nó vừa ấm áp, lại vừa nóng bỏng. Tôi rất thích."
   },
   Voice_6174_AwakerVoiceTitle = {
     Text = "Lời nói phiếm·chạm vào"
@@ -12685,7 +13233,7 @@ local Text_Voice = readonly({
     Text = "Lời nói dạo·Về Người Giữ Gìn"
   },
   Voice_6200_AwakerVoiceContent = {
-    Text = "Tôi hiện đang rất phấn khích... Nếu không muốn chết, tốt nhất là hãy tránh xa tôi."
+    Text = "Bây giờ tôi đang rất phấn khích…… Nếu không muốn chết, tốt nhất hãy tránh xa tôi ra."
   },
   Voice_6200_AwakerVoiceTitle = {
     Text = "Nhận nâng cấp hai"
@@ -12825,7 +13373,7 @@ local Text_Voice = readonly({
     Text = "Mở khóa khi đạt cấp độ khởi linh 11"
   },
   Voice_6220_AwakerVoiceContent = {
-    Text = "Tôi thấy... Ngài ấy từ bóng tối dưới đáy giếng leo lên, vô số con mắt hiện ra trên những khối thịt. Chúng nhìn chằm chằm vào tôi, gọi tôi là... vị thần của mê cung."
+    Text = "Ta thấy... Ngài trườn lên từ bóng tối dưới giếng, vô số con mắt hiện ra trên trứng thịt. Chúng nhìn chằm chằm vào ta, gọi ta... là Thần của Mê Cung."
   },
   Voice_6220_AwakerVoiceTitle = {
     Text = "Khởi linh · nở rộ"
@@ -12965,7 +13513,7 @@ local Text_Voice = readonly({
     Text = "Kỹ năng·1"
   },
   Voice_6242_AwakerVoiceContent = {
-    Text = "Nụ cười và lễ nghi là một lớp giáp, giúp tôi và người khác giữ khoảng cách, tránh xa những rắc rối nhàm chán. Còn về mặt thật của tôi... tôi không ngại thể hiện cho bạn đâu."
+    Text = "Nụ cười và lễ nghi là một lớp giáp, giúp tôi giữ khoảng cách với người khác, tránh xa những phiền nhiễu nhàm chán. Còn về con người thật của tôi…… tôi không ngại cho ngài thấy đâu nhé."
   },
   Voice_6242_AwakerVoiceTitle = {
     Text = "Tỷ lệ đồng điều·4"
@@ -12974,7 +13522,7 @@ local Text_Voice = readonly({
     Text = "Tỷ lệ đồng điều đạt cấp 8 sẽ mở khóa"
   },
   Voice_6243_AwakerVoiceContent = {
-    Text = "Suy nghĩ tích tụ thành vôi trắng, sau đó bị xối rửa thành sơn đẹp đẽ. Chúng hòa làm một với tôi, bên trong nhịp tim của tôi vẫn đập mạnh mẽ... Bạn có muốn lắng nghe chăng?"
+    Text = "Những suy nghĩ chồng chất thành đá vôi trắng, rồi bị dòng nước cuốn trôi thành san hô tuyệt đẹp. Chúng hợp nhất thành một với tôi, bên trong là nhịp mạch đập của tôi…… Ngài có muốn đến lắng nghe không?"
   },
   Voice_6243_AwakerVoiceTitle = {
     Text = "Tỷ lệ đồng điều·năm"
@@ -13167,7 +13715,7 @@ local Text_Voice = readonly({
     Text = "Điều tra thành công"
   },
   Voice_6274_AwakerVoiceContent = {
-    Text = "Nghe nói có một tên trộm từ khu ổ chuột đến, còn mang theo một con chuột béo? Hê hê hê hê...... Hãy xem tôi thay trời hành đạo, giúp chủ nhân trừ hại!"
+    Text = "Nghe nói có tên trộm từ khu ổ chuột tới, còn dắt theo một con chuột béo? Hihihi……để ta thay trời hành đạo, trừ họa cho chủ nhân!"
   },
   Voice_6274_AwakerVoiceTitle = {
     Text = "Chuyện phiếm · Về Jenkin"
@@ -13512,7 +14060,7 @@ local Text_Voice = readonly({
     Text = "Kỹ năng·2"
   },
   Voice_6329_AwakerVoiceContent = {
-    Text = "Đã thử qua việc đổ trực tiếp dung dịch ăn mòn vào thân thể chưa? Chất lỏng màu đen giống như rắn độc, leo lên tim bạn, sau đó... rầm! Thân thể bạn sẽ nổ tung thành một khối chất lỏng ấm áp. Kinh tởm, nhưng rất hiệu quả."
+    Text = "Ngươi đã thử rót dung dịch ăn mòn thẳng vào cơ thể chưa? Chất nhờn đen như rắn độc, một đường quấn lên tim ngươi, rồi... Bùm! Cơ thể ngươi sẽ nổ tung thành một đống nước sệt ấm nóng. Kinh tởm, nhưng rất hiệu quả."
   },
   Voice_6329_AwakerVoiceTitle = {
     Text = "Lời nói phiếm · về Rỗng Rỗng"
@@ -13545,7 +14093,7 @@ local Text_Voice = readonly({
     Text = "Bắt đầu điều tra"
   },
   Voice_6334_AwakerVoiceContent = {
-    Text = "Vòng mắt đen của bạn lại đậm hơn rồi... Sao lại phải vất vả đến vậy? Bạn cần phải học cách tận hưởng thời gian rảnh rỗi như tôi."
+    Text = "Quầng thâm mắt của ngươi lại đậm rồi……sao phải vất vả thế? Ngươi phải học theo ta, biết tận hưởng thời gian nhàn rỗi."
   },
   Voice_6334_AwakerVoiceTitle = {
     Text = "Khởi linh · độ tập trung"
@@ -13563,7 +14111,7 @@ local Text_Voice = readonly({
     Text = "Cấp độ khởi linh 1 mở khóa"
   },
   Voice_6336_AwakerVoiceContent = {
-    Text = "Tốt lắm......đang dần trở về hình dạng ban đầu."
+    Text = "Tốt lắm……đã bắt đầu gần với hình dạng vốn có rồi."
   },
   Voice_6336_AwakerVoiceTitle = {
     Text = "Khởi linh·cấu trúc"
@@ -13572,7 +14120,7 @@ local Text_Voice = readonly({
     Text = "Mở khóa khi đạt cấp độ khởi linh 11"
   },
   Voice_6337_AwakerVoiceContent = {
-    Text = "Đây là lực lượng đủ để đối kháng \"sự thối nát xanh\"... Bạn đã chạm vào những gì không nên chạm. Còn tôi, sẽ không bao giờ để bạn rời đi nữa."
+    Text = "Đây là sức mạnh đủ sức chống lại \"Sự thối rữa xanh\"……ngươi đã chạm vào thứ không nên chạm. Còn ta, sẽ không bao giờ để ngươi rời đi nữa."
   },
   Voice_6337_AwakerVoiceTitle = {
     Text = "Khởi linh · nở rộ"
@@ -13581,7 +14129,7 @@ local Text_Voice = readonly({
     Text = "Đạt cấp độ khởi linh 15 để mở khóa"
   },
   Voice_6338_AwakerVoiceContent = {
-    Text = "Shhh...... Ánh sáng bình minh của thung lũng sông, có lẽ đây là lần đầu tiên bạn thấy nó, phải không? Đây là phần thưởng dành cho lòng trung thành của bạn."
+    Text = "Suỵt……ánh hồng ban mai nơi thung lũng buổi sớm, chắc ngươi cũng là lần đầu được thấy nhỉ? Đây là phần thưởng cho lòng trung thành của ngươi."
   },
   Voice_6338_AwakerVoiceTitle = {
     Text = "Khởi linh·suy ngẫm"
@@ -14263,7 +14811,7 @@ local Text_Voice = readonly({
     Text = "Tỷ lệ đồng điều mở ở cấp 6"
   },
   Voice_6438_AwakerVoiceContent = {
-    Text = "Hãy để tôi nói với bạn một bí mật... thực ra tôi ghét máu. Ghét màu sắc của nó, ghét mùi vị của nó. Nhưng tôi không thể sống thiếu nó. \n... Tôi nuốt máu vào, rồi lại nôn ra hết... Tôi khinh thường chính mình."
+    Text = "Kể ngài nghe một bí mật nhé…… Thật ra tôi ghét máu. Ghét màu sắc của nó, ghét mùi vị của nó. Nhưng tôi không thể rời xa nó.\n…… Tôi nuốt máu tươi vào thực quản, rồi lại nôn ra hết…… Tôi khinh bỉ chính bản thân mình."
   },
   Voice_6438_AwakerVoiceTitle = {
     Text = "Tỷ lệ đồng điều·2"
@@ -14506,7 +15054,7 @@ local Text_Voice = readonly({
     Text = "Chuyện vặt·đồ vật yêu thích"
   },
   Voice_6470_AwakerVoiceContent = {
-    Text = "Pickman và tôi đang hợp tác với một số tác phẩm nghệ thuật thú vị, khám phá cách tái cấu trúc chủ nghĩa biểu hiện trừu tượng thông qua việc giải cấu trúc chủ nghĩa nguyên thủy thị giác... Ể, Ô Ryta sao lại ngất đi?"
+    Text = "Tôi và Pickman đang cùng hợp tác vài tác phẩm nghệ thuật sắp đặt thú vị, tìm hiểu cách thông qua giải cấu trúc chủ nghĩa nguyên thủy thị giác để tái cấu trúc chủ nghĩa biểu hiện trừu tượng…… Ơ, sao Ô Ryta lại ngất xỉu thế?"
   },
   Voice_6470_AwakerVoiceTitle = {
     Text = "Chuyện vặt · Về Ô Ryta"
@@ -14839,7 +15387,7 @@ local Text_Voice = readonly({
     Text = "Điều tra thành công"
   },
   Voice_6525_AwakerVoiceContent = {
-    Text = "Tôi thích dạo chơi. Dạo chơi mà không có mục đích cụ thể. Vùng đầm lầy, nghĩa trang, phòng bệnh, lâu đài bỏ hoang...... Ở những nơi này, tôi luôn tìm thấy những bất ngờ thú vị."
+    Text = "Tôi thích đi lang thang. Lang thang không mục đích. Đầm lầy, nghĩa địa, phòng bệnh, lâu đài bỏ hoang…… ở những nơi như thế, tôi luôn gặt hái được niềm vui bất ngờ."
   },
   Voice_6525_AwakerVoiceTitle = {
     Text = "Chuyện vặt·đồ vật yêu thích"
@@ -14887,7 +15435,7 @@ local Text_Voice = readonly({
     Text = "Cấp độ khởi linh 1 mở khóa"
   },
   Voice_6532_AwakerVoiceContent = {
-    Text = "Rất tốt... bạn có một đôi mắt tinh tường để nhận biết con người."
+    Text = "Tốt... Ngươi có đôi mắt tinh tường có thể nhìn người."
   },
   Voice_6532_AwakerVoiceTitle = {
     Text = "Khởi linh·nhìn xa"
@@ -14896,7 +15444,7 @@ local Text_Voice = readonly({
     Text = "Cấp độ khởi linh 1 mở khóa"
   },
   Voice_6533_AwakerVoiceContent = {
-    Text = "Quê hương của Gia Lân rất đẹp! Đó là một thành phố đá nằm trên hồ. \n Mỗi khi trăng tròn hơn, chúng tôi nhảy múa im lặng trong ngọn lửa để tế lễ…... \n Thú thực, khi Gia Lân mới đến đại học, mỗi tối đều rất nhớ nhà, còn khóc thầm trong chăn nữa. Nhưng bây giờ, Gia Lân đã có một ngôi nhà mới, những người thân mới, mọi thứ đều tốt đẹp hơn!"
+    Text = "Quê hương của Gia Lân rất đẹp! Là thành đá nằm giữa hồ đó.\nMỗi khi trăng khuyết, chúng ta sẽ lặng lẽ nhảy múa trong lửa, cúng tế……\nNói thật, lúc Gia Lân mới đến đại học, ngày nào cũng nhớ nhà, còn lén khóc trong chăn nữa cơ. Nhưng bây giờ, Gia Lân đã có nhà mới, người nhà mới, mọi thứ đều tốt đẹp hơn rồi!"
   },
   Voice_6533_AwakerVoiceTitle = {
     Text = "Tỷ lệ đồng điều·năm"
@@ -15181,7 +15729,7 @@ local Text_Voice = readonly({
     Text = "Lời nói phiếm·Về Đại học Misag"
   },
   Voice_6576_AwakerVoiceContent = {
-    Text = "Cảm giác thật kỳ lạ... Tôi có phải sắp chết không? Không, cứu tôi! Đừng mà!!!"
+    Text = "Cảm giác này thật kỳ lạ... Có phải ta sắp chết rồi không? Không, cứu tôi với! Đừng!!!"
   },
   Voice_6576_AwakerVoiceTitle = {
     Text = "Khởi linh·nhìn xa"
@@ -15330,9 +15878,7 @@ local Text_Voice = readonly({
   Voice_6600_AwakerVoiceTitle = {
     Text = "Việc điều tra đã bị dừng"
   },
-  Voice_6601_AwakerVoiceContent = {
-    Text = "Đừng ..."
-  },
+  Voice_6601_AwakerVoiceContent = {Text = "Đừng…"},
   Voice_6601_AwakerVoiceTitle = {
     Text = "Phòng thủ·phiền muộn"
   },
@@ -15341,7 +15887,7 @@ local Text_Voice = readonly({
     Text = "Phòng thủ·cuồng nộ"
   },
   Voice_6603_AwakerVoiceContent = {
-    Text = "Reia là ai? À, người phụ nữ cầu xin tôi đánh cô ấy. Haha, khá thú vị... Nơi này cũng không đến nỗi quá buồn chán."
+    Text = "Reia là ai? À, người phụ nữ đã cầu xin ta đánh cô ta ấy. Haha, thú vị đấy... Nơi này cũng không đến nỗi nhàm chán."
   },
   Voice_6603_AwakerVoiceTitle = {
     Text = "Chuyện vặt · Về Reia"
@@ -15808,7 +16354,7 @@ local Text_Voice = readonly({
     Text = "Lời nói phiếm · về Rỗng Rỗng"
   },
   Voice_6680_AwakerVoiceContent = {
-    Text = "Sự chờ đợi nghìn năm, cuối cùng đã đến lúc... Tôi mới là người duy nhất thống trị Phi-li-tin!"
+    Text = "Chờ đợi ẩn mình suốt ngàn năm, khoảnh khắc này cuối cùng cũng đến... Ta mới chính là chúa tể duy nhất của Phi-lí-tin!"
   },
   Voice_6680_AwakerVoiceTitle = {
     Text = "Khởi linh · nở rộ"
@@ -15817,7 +16363,7 @@ local Text_Voice = readonly({
     Text = "Đạt cấp độ khởi linh 15 để mở khóa"
   },
   Voice_6681_AwakerVoiceContent = {
-    Text = "Vừa rồi đi qua, có phải là giống lai biển sâu không? Ừ... Hãy nhìn cái lưng thẳng này, đêm nay ta sẽ thấy hắn quỳ gối bò sụp xuống."
+    Text = "Kẻ vừa đi ngang qua là con lai biển sâu sao? Ừm… nhìn sống lưng thẳng tắp kia xem, tối nay ta muốn thấy dáng vẻ hắn quỳ rạp dưới đất."
   },
   Voice_6681_AwakerVoiceTitle = {
     Text = "Lời nói phiếm · Về Kẻ khắc sét"
@@ -17915,7 +18461,7 @@ local Text_Voice = readonly({
     Text = "Mở khóa khi đạt cấp độ khởi linh 11"
   },
   Voice_95399_AwakerVoiceContent = {
-    Text = "Hãy đến, người giữ gìn, ngồi lại một chút nào, giờ đây chúng ta thật xa lạ.\nBạn có biết không, khi lần đầu tiên gặp bạn, tôi chưa bao giờ nghĩ rằng một ngày nào đó, tôi có thể tháo gỡ lớp vỏ bị gọi là tàn nhẫn và lạnh lùng của mình tại đây. Thật sự là có chút buồn cười, vị chúa tể bùng nổ tiếng tăm lại khao khát có một người thân để tâm sự.\nHãy hứa với tôi, nếu ngày đó bạn không chịu nổi…… thì hãy gọi tên tôi trong tâm trí bạn, tôi sẽ dẫn bạn đến vương quốc của tôi. Mặc dù điều này chỉ có thể trì hoãn mọi thứ xảy ra, nhưng ít nhất vào khoảnh khắc cuối cùng, bạn có thể nghỉ ngơi thật tốt trong vòng tay tôi."
+    Text = "Nào, người giữ bí mật, ngồi lại gần chút đi, giờ trông xa cách quá.\nNgươi biết không, lần đầu gặp ngươi, ta chưa từng nghĩ rằng có ngày mình có thể trút bỏ lớp vỏ được gọi là tàn nhẫn và lạnh lùng ở bên ngươi. Nghe thật buồn cười nhỉ, Chúa tể bùng nổ lẫy lừng hung danh, vậy mà lại khao khát có một người thân để giãi bày lòng mình.\nHứa với ta, nếu một ngày nào đó ngươi không thể gắng gượng nổi nữa… hãy gọi tên ta trong lòng. Ta sẽ đưa ngươi cùng đến vương quốc của ta. Dù điều đó chỉ có thể trì hoãn mọi thứ, nhưng ít nhất trong giây phút cuối cùng, ngươi có thể nghỉ ngơi thật yên bình trong vòng tay ta."
   },
   Voice_95399_AwakerVoiceTitle = {
     Text = "Tỷ lệ đồng điều·năm"

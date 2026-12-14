@@ -26,11 +26,9 @@ function PVPFightRecordItem:OnBind(binder)
     end
     return btnType
   end, function()
-    do return LT.Text end
-    return LT.Text, "CommonReceive"
+    return LT.Text("CommonReceive")
   end, function()
-    do return self.GetRedState end
-    return self.GetRedState, self
+    return self:GetRedState()
   end)
   self.ui.Button_Get:SetActive(self.taskData.state == CommonDefine.TaskState.Receive)
   self.ui.Text_C_Lost:SetActive(self.taskData.state == CommonDefine.TaskState.UnDone)

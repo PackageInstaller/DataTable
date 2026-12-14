@@ -124,8 +124,7 @@ function MonsterIconBase:_GetMonsterTypeStr()
   if not CopyDataUtils.HasMonsterTypeName(monsterTid) then
     return ""
   end
-  do return CopyDataUtils.GetMonsterTypeName end
-  return CopyDataUtils.GetMonsterTypeName, monsterTid, monsterTid
+  return CopyDataUtils.GetMonsterTypeName(monsterTid)
 end
 
 function MonsterIconBase:_IsShowMonsterTypeName()

@@ -23,8 +23,7 @@ function CommonPopupConfirmTips:OnBind(binder)
       if not confirmBtnTipsData.textFunc then
         return (not confirmBtnTipsData.text or confirmBtnTipsData.text == "") and LT.Text("UniversalConfirmButton") or LT.Text(confirmBtnTipsData.text)
       end
-      do return end
-      return confirmBtnTipsData.textFunc, confirmBtnTipsData.text
+      return confirmBtnTipsData.textFunc()
     end, confirmBtnTipsData.redFunc, nil, nil)
   end
   if cancelBtnTipsData then
@@ -45,14 +44,12 @@ function CommonPopupConfirmTips:OnBind(binder)
   end
   if self.data.textTitleCN then
     binder:BindToText(self.ui.Text_Title, function()
-      do return LT.Text end
-      return LT.Text, self.data.textTitleCN
+      return LT.Text(self.data.textTitleCN)
     end)
   end
   if self.data.textTitleEN then
     binder:BindToText(self.ui.Text_Title_En, function()
-      do return LT.Text end
-      return LT.Text, self.data.textTitleEN
+      return LT.Text(self.data.textTitleEN)
     end)
   end
 end

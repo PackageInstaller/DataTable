@@ -161,8 +161,7 @@ function CollectEventGroupCom:_FillEventCell(cellGO, index)
     if not isUnlock then
       return false
     end
-    do return RedPointDataUtils.IsShowCollectionItem end
-    return RedPointDataUtils.IsShowCollectionItem, collectTid
+    return RedPointDataUtils.IsShowCollectionItem(collectTid)
   end)
   self:AddButtonClickListener(cellUI.Btn_Click, function()
     if isUnlock then

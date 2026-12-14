@@ -93,8 +93,7 @@ function StatsStore.new(data_type, queue, max_queue_size, buff_size, queue_excee
   if nil == obj then
     return nil
   end
-  do return setmetatable, obj end
-  return setmetatable, obj, StatsStore, buff_size, queue_exceeded_counter, collect_counter
+  return setmetatable(obj, StatsStore)
 end
 
 local EventStore = {__name = "EventStore"}
@@ -106,8 +105,7 @@ function EventStore.new(data_type, queue, max_queue_size, buff_size, queue_excee
   if nil == obj then
     return nil
   end
-  do return setmetatable, obj end
-  return setmetatable, obj, EventStore, buff_size, queue_exceeded_counter, collect_counter
+  return setmetatable(obj, EventStore)
 end
 
 local LogStore = {__name = "LogStore"}
@@ -119,8 +117,7 @@ function LogStore.new(data_type, queue, max_queue_size, buff_size, queue_exceede
   if nil == obj then
     return nil
   end
-  do return setmetatable, obj end
-  return setmetatable, obj, LogStore, buff_size, queue_exceeded_counter, collect_counter
+  return setmetatable(obj, LogStore)
 end
 
 local TraceStore = {__name = "TraceStore"}
@@ -132,8 +129,7 @@ function TraceStore.new(data_type, queue, max_queue_size, buff_size, queue_excee
   if nil == obj then
     return nil
   end
-  do return setmetatable, obj end
-  return setmetatable, obj, TraceStore, buff_size, queue_exceeded_counter, collect_counter
+  return setmetatable(obj, TraceStore)
 end
 
 local DEFAULT_MAX_QUEUE_SIZE = 100
@@ -216,8 +212,7 @@ end
 function M.retrieve_data(dtype)
   local store = store_full_list[dtype]
   if store then
-    do return store.retrieve_data end
-    return store.retrieve_data, store, nil
+    return store:retrieve_data()
   else
     E.LOG.error(LOGGER, "retrieve_data ... store is nil")
   end

@@ -195,7 +195,8 @@ function PVEGameplay:InitStateFromSvrData(stateList)
     return
   end
   local player = self.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
-  for _, v in pairs(stateList) do
+  local orderedStateList = self:BuildStateListByTriggerPriority(stateList)
+  for _, v in ipairs(orderedStateList) do
     local ownerData = v.ownerData
     local stateCfg = self.battleEngine.battleDT.State[v.stateId]
     if not stateCfg then
@@ -203,7 +204,7 @@ function PVEGameplay:InitStateFromSvrData(stateList)
     else
       for propertyName, _ in pairs(stateCfg.ExistProperty or {}) do
         if propertyName == BP.max_hp then
-          goto lbl_183
+          goto lbl_186
         end
       end
       if ownerData.targetType == "PlayerRole" then
@@ -251,12 +252,44 @@ function PVEGameplay:InitStateFromSvrData(stateList)
         end
       end
     end
-    ::lbl_183::
+    ::lbl_186::
   end
 end
 
 function PVEGameplay:GetInitData()
   return self.battleInitData
+end
+
+function PVEGameplay:GetCarriedStateTriggerPriority(stateData)
+  local stateCfg = self.battleEngine.battleDT.State[stateData.stateId]
+  if not stateCfg or not stateCfg.TriggerPriority then
+    return -1
+  end
+  return stateCfg.TriggerPriority
+end
+
+function PVEGameplay:BuildStateListByTriggerPriority(stateList)
+  local indexedStateList = {}
+  local orderIndex = 0
+  for _, stateData in pairs(stateList) do
+    orderIndex = orderIndex + 1
+    table.insert(indexedStateList, {
+      stateData = stateData,
+      orderIndex = orderIndex,
+      triggerPriority = self:GetCarriedStateTriggerPriority(stateData)
+    })
+  end
+  table.sort(indexedStateList, function(leftState, rightState)
+    if leftState.triggerPriority ~= rightState.triggerPriority then
+      return leftState.triggerPriority < rightState.triggerPriority
+    end
+    return leftState.orderIndex < rightState.orderIndex
+  end)
+  local orderedStateList = {}
+  for _, indexedState in ipairs(indexedStateList) do
+    table.insert(orderedStateList, indexedState.stateData)
+  end
+  return orderedStateList
 end
 
 return PVEGameplay

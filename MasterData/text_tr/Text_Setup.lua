@@ -15,11 +15,29 @@ local Text_Setup = readonly({
   Setup_134015_SetupTitle = {
     Text = "Giriş Arka Planını Değiştir"
   },
-  Setup_148459_SetupDesc = {
-    Text = "Afinite Seviyesi 20'ye ulaşıldığında, bu Uyandırıcı Operasyon ve Traphase savaşlarında özel bir kart görünümü sergileyecektir."
+  Setup_150843_SetupTitle = {
+    Text = "Varsayılan Fare İmleci"
   },
-  Setup_148459_SetupTitle = {
-    Text = "\"Scintilla\" Etkisi"
+  Setup_152418_SetupTitle = {
+    Text = "\"D-Etki Bölgesi\" Mücadelesi Yapılmadı"
+  },
+  Setup_152419_SetupTitle = {
+    Text = "\"Mythag'ın Hediyeleri\" Etkinliği Güncellendi"
+  },
+  Setup_152420_SetupTitle = {
+    Text = "\"Traphase - Serbest Seçim\" Sezon Görevleri Tamamlanmadı"
+  },
+  Setup_152421_SetupTitle = {
+    Text = "\"Hayali Dalış\" Sezon Görevleri Tamamlanmadı"
+  },
+  Setup_152422_SetupTitle = {
+    Text = "\"Çılgın Gökyüzü Rayı\" Sezon Görevleri Tamamlanmadı"
+  },
+  Setup_152423_SetupTitle = {
+    Text = "\"Traphase - Sıralı Seçim\" Sezon Görevleri Tamamlanmadı"
+  },
+  Setup_152424_SetupTitle = {
+    Text = "Aylık Değişim Mağazası Yenilemesi"
   },
   Setup_18433_SetupTitle = {Text = "Oyun Metni"},
   Setup_18434_SetupTitle = {

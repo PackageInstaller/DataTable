@@ -28,7 +28,7 @@ end
 function UICompAbyssRankItem:_Refresh()
   self.ui.Btn_Replay:SetActive(true)
   self:LoadAllLangFont(self.ui.Text_Name)
-  local rankText = self.data.rewardRankIndex and self.data.rewardRankIndex > 0 and self.data.rewardRankIndex or LT.Text("AbyssChallengeRankNotOnTheList")
+  local rankText = self.data.rank and self.data.rank > 0 and self.data.rank or LT.Text("AbyssChallengeRankNotOnTheList")
   self:SetText(self.ui.Text_Rank, rankText)
   local scoreText
   if self.data.isSelfRank and self.data.normalScore and AbyssExtModel.Instance:IsAbyssRevivalFeatureEnabled() then

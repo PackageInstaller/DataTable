@@ -50,11 +50,9 @@ function CompDailyWeekRewardItem:OnEnterComponent()
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "CommonReceive"
+    return LT.Text("CommonReceive")
   end, function()
-    do return end
-    return self.redPointFunc, nil
+    return self.redPointFunc()
   end)
 end
 

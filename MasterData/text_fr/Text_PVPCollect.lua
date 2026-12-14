@@ -18,7 +18,7 @@ local Text_PVPCollect = readonly({
     Text = "Orbis Fatum"
   },
   PVPCollect_125437_UnknownName = {
-    Text = "Échos du manoir"
+    Text = "Souvenirs du manoir"
   },
   PVPCollect_129562_UnknownName = {
     Text = "feux d'artifice de fin d'année"
@@ -41,8 +41,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "Texte temporaire"
   },
-  PVPCollect_149734_UnknownName = {
+  PVPCollect_152050_UnknownName = {
     Text = "Permanent Nouveau Chapitre"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "Mal né de la nuit"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "Texte temporaire"
   },
   PVPCollect_18229_UnknownName = {
     Text = "Funérailles immortelles"

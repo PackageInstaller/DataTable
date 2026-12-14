@@ -1,3 +1,4 @@
+local T_ScrollRect = typeof(CS.UnityEngine.UI.ScrollRect)
 local GuideNotePermTrainingView, Super = NewClass("GuideNotePermTrainingView", BaseView)
 GuideNotePermTrainingView.uiResCls = "UI/UI_GuideNote/UI_GuideNote_Prefab/UI_GuideNote_Panel_PermTrain.prefab"
 local PERM_TRAIN_ITEM_CLASSES = {
@@ -26,11 +27,13 @@ end
 
 function GuideNotePermTrainingView:OnEnterView()
   Super.OnEnterView(self)
+  self:_ResetTrainViewContentPos()
   self:_RequestRankInfoBatch()
   self:_SortPermTrainingItems()
 end
 
 function GuideNotePermTrainingView:RefreshOnRendered()
+  self:_ResetTrainViewContentPos()
   for _, cls in ipairs(PERM_TRAIN_ITEM_CLASSES) do
     local comp = self:GetViewComponent(self.root, cls)
     if comp then
@@ -43,6 +46,16 @@ end
 
 function GuideNotePermTrainingView:_RequestRankInfoBatch()
   GuideNotePermTrainingRankUi.RequestRankInfoBatch()
+end
+
+function GuideNotePermTrainingView:_ResetTrainViewContentPos()
+  if not self.ui or not self.ui.TrainView then
+    return
+  end
+  local scrollRect = self.ui.TrainView:GetComponent(T_ScrollRect)
+  if scrollRect and scrollRect.content then
+    scrollRect.content.anchoredPosition = CS.UnityEngine.Vector2(0, 0)
+  end
 end
 
 function GuideNotePermTrainingView:OnExitView()

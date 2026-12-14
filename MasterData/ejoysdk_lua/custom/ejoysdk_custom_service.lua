@@ -22,8 +22,7 @@ local function get_custom_service_vendor()
   if "android" == os then
     local CLOUDGAME_3RD = require("ejoysdk_lua.ejoysdk_cloudgame_3rd")
     if CLOUDGAME_3RD.is_cloudgame() then
-      do return end
-      return CLOUDGAME_3RD.get_cloudgame_vendor, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      return CLOUDGAME_3RD.get_cloudgame_vendor()
     end
   end
   local vendor_names = EVDS.get_native_vendors(EV.ABILITY.CUSTOM_SERVICE)

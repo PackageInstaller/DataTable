@@ -45,7 +45,7 @@ local Text_ErrCode = readonly({
     Text = "Beceri yükseltme koşulları karşılanmadı"
   },
   ErrCode_ERR_AWAKER_NOT_BREAKLEVEL_Desc = {
-    Text = "Uyandıran’ın Yüceltme seviyesi yetersiz"
+    Text = "Yetersiz Seviye"
   },
   ErrCode_ERR_AWAKER_START_DROP_DATE_Desc = {
     Text = "Uyandıran henüz Alınabilir değil"
@@ -70,6 +70,9 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_BATTLE_CREATE_FAILED_Desc = {
     Text = "Savaş Oluşturma Başarısız"
+  },
+  ErrCode_ERR_BATTLE_FINISH_Desc = {
+    Text = "Savaş sona erdi"
   },
   ErrCode_ERR_BP_BUYLEVEL_NOT_ENOUGH_Desc = {
     Text = "Geçiş Belgesi seviyesi satın almak için para birimi yetersiz"
@@ -141,7 +144,7 @@ local Text_ErrCode = readonly({
     Text = "Senaryo meydan okumaları için hikâye görevleri bulunamadı"
   },
   ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc = {
-    Text = "Hayali Dalış güncelleniyor. Lütfen daha sonra tekrar dene."
+    Text = "Hayali Dalış verileri güncelleniyor. Lütfen daha sonra tekrar deneyin."
   },
   ErrCode_ERR_CHALLENGE_TASK_FINISH_Desc = {
     Text = "Meydan okuma Tamamlandı. Ödüller tekrar alınamaz."
@@ -336,7 +339,7 @@ local Text_ErrCode = readonly({
     Text = "Binaları Yükseltme/kurma koşulları yetersiz"
   },
   ErrCode_ERR_FACTORY_UPGRADE_ITEMS_Desc = {
-    Text = "Yükseltme/inşa için yeterli eşya yok"
+    Text = "Yükseltme/İnşaat için gerekli eşyalar yetersiz"
   },
   ErrCode_ERR_GAIN_BATTLE_PRIZE_Desc = {
     Text = "Mevcut düğümde alınabilir ödül yok."
@@ -394,6 +397,9 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_IN_COPIES_Desc = {
     Text = "Örnek durum hatası, lütfen yeniden giriş yap"
+  },
+  ErrCode_ERR_IN_PVP_WATCH_Desc = {
+    Text = "Zaten maçı izliyorsun."
   },
   ErrCode_ERR_ITEM_BAG_FULL_Desc = {
     Text = "Envanter dolu"
@@ -503,6 +509,12 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_NOT_HAVE_ITEM_Desc = {
     Text = "Eşya sahip değil"
+  },
+  ErrCode_ERR_NOT_IN_PVP_Desc = {
+    Text = "Diğer oyuncu PvP'den ayrıldı."
+  },
+  ErrCode_ERR_NOT_IN_PVP_WATCH_Desc = {
+    Text = "Artık maçı izlemiyorsun."
   },
   ErrCode_ERR_NOT_MOVE_Desc = {
     Text = "Hareket edilemiyor"
@@ -848,6 +860,15 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_VERSION_TOO_OLD_Desc = {
     Text = "Sürüm uyuşmazlığı, lütfen güncelle. Güncellediysen, kampüs bakımının bitmesini bekle."
+  },
+  ErrCode_ERR_WATCH_FULL_Desc = {
+    Text = "Diğer oyuncunun izleyici yuvaları dolu."
+  },
+  ErrCode_ERR_WATCH_HIDE_Desc = {
+    Text = "Diğer oyuncu izleyici modunu devre dışı bıraktı."
+  },
+  ErrCode_ERR_WATCH_KICKED_Desc = {
+    Text = "Bu maçı izleme oturumundan çıkarıldın ve yeniden katılamazsın."
   },
   ErrCode_FAILED_Desc = {
     Text = "Başarısızlık"

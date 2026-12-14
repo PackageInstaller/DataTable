@@ -90,8 +90,7 @@ function AvgDialogPanelNew:OnBind(binder)
   binder:BindToRaw(function(_, newDialogInfo, oldDialogInfo)
     self:OnBeforeNextChat(newDialogInfo, oldDialogInfo)
   end, function()
-    do return self.avgModel.GetDialogInfo end
-    return self.avgModel.GetDialogInfo, self.avgModel
+    return self.avgModel:GetDialogInfo()
   end, true)
   binder:BindToRaw(function(childBinder, value, old)
     if true == old and not value then
@@ -206,8 +205,7 @@ function AvgDialogPanelNew:GetIsRealPlay(storyId)
     return
   end
   if 1 == self.avgModel.chatIndex and self.avgModel.video then
-    do return self.avgVideoComp.IsVideoPrepared, self.avgVideoComp end
-    return self.avgVideoComp.IsVideoPrepared, self.avgVideoComp, self.avgModel.video
+    return self.avgVideoComp:IsVideoPrepared(self.avgModel.video)
   end
   return true
 end
@@ -315,8 +313,7 @@ function AvgDialogPanelNew:BindDialogEvent(binder, avgModel)
       EventMgr.Instance.OnStoryTail:Dispatch(avgModel.storyId)
     end
   end, function()
-    do return self.avgModel.IsEnd end
-    return self.avgModel.IsEnd, self.avgModel
+    return self.avgModel:IsEnd()
   end)
   binder:BindEvent(EventMgr.Instance.SkipDialog, function()
     avgModel:SetClose()
@@ -358,8 +355,7 @@ function AvgDialogPanelNew:BindDialogEvent(binder, avgModel)
       self:Close()
     end)
   end, function()
-    do return avgModel.IsEnd end
-    return avgModel.IsEnd, avgModel
+    return avgModel:IsEnd()
   end)
 end
 
@@ -402,8 +398,7 @@ function AvgDialogPanelNew:BindDialogUI(binder, avgModel)
     return not avgModel:IsCaption()
   end)
   binder:BindToVisible(self.ui.Group_Caption, function()
-    do return avgModel.IsDialogType, avgModel end
-    return avgModel.IsDialogType, avgModel, DialogType.CaptionDialog
+    return avgModel:IsDialogType(DialogType.CaptionDialog)
   end)
   binder:BindToVisible(self.ui.Group_Caption2, function()
     return avgModel:IsDialogType(DialogType.CaptionDialogWhite) and self.inDelayInit.value
@@ -421,8 +416,7 @@ function AvgDialogPanelNew:BindDialogUI(binder, avgModel)
       self.textComp:ClearDialogText()
     end
   end, function()
-    do return self.GetIsShowGroupDialog end
-    return self.GetIsShowGroupDialog, self
+    return self:GetIsShowGroupDialog()
   end, true)
   binder:BindToRaw(function(_, newChatIndex)
     if 1 == newChatIndex and self.avgModel.video then

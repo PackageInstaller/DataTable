@@ -30,13 +30,11 @@ function ActivityCfgUtils.GetStageGroupList(activityTid)
     return
   end
   local stageGroupTypeId = activityConfig.ActivityPara1[1]
-  do return CopyDataUtils.GetStageGroupIdList end
-  return CopyDataUtils.GetStageGroupIdList, stageGroupTypeId
+  return CopyDataUtils.GetStageGroupIdList(stageGroupTypeId)
 end
 
 function ActivityCfgUtils.GetSubPlotStageGroupList(activityTid)
-  do return ActivityCfgUtils.GetCfgField, "ActivityPara3" end
-  return ActivityCfgUtils.GetCfgField, "ActivityPara3", activityTid
+  return ActivityCfgUtils.GetCfgField("ActivityPara3", activityTid)
 end
 
 function ActivityCfgUtils.GetBestExperienceTipsId(activityTid)

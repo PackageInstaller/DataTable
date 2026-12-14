@@ -80,8 +80,7 @@ end
 function MapGearManager:GetCurrGearType()
   local triggerObj = self:GetTriggerObj()
   if triggerObj then
-    do return triggerObj.GetType end
-    return triggerObj.GetType, triggerObj
+    return triggerObj:GetType()
   end
 end
 
@@ -92,8 +91,7 @@ end
 
 function MapGearManager:GetGearByPos(x, y)
   local idx = self.parent:GetIdxByPos(x, y)
-  do return self.GetGearByIdx, self end
-  return self.GetGearByIdx, self, idx
+  return self:GetGearByIdx(idx)
 end
 
 function MapGearManager:GetGearByIdx(idx)
@@ -120,8 +118,7 @@ end
 function MapGearManager:GetTriggerObj()
   local uid = MapModel.Instance:GetTriggerGearUid()
   if uid then
-    do return self.GetGearByUid, self end
-    return self.GetGearByUid, self, uid
+    return self:GetGearByUid(uid)
   end
 end
 
@@ -132,8 +129,7 @@ function MapGearManager:SetWaitingTrigger(isWaiting, gear)
 end
 
 function MapGearManager:InTrigger()
-  do return MapModel.Instance.InGearTrigger end
-  return MapModel.Instance.InGearTrigger, MapModel.Instance
+  return MapModel.Instance:InGearTrigger()
 end
 
 function MapGearManager:OnDestroy()

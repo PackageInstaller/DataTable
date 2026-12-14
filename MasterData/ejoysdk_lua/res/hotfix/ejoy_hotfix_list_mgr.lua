@@ -43,8 +43,7 @@ local function _check_support_fst()
 end
 
 local function _create_fst_index_mapping(res_mapping, index_mapping)
-  do return setmetatable, {} end
-  return setmetatable, {}, {
+  return setmetatable({}, {
     __index = function(_t, key)
       E.LOG.d(TAG, "query " .. key)
       if UTILS.is_text_empty(key) then
@@ -65,26 +64,7 @@ local function _create_fst_index_mapping(res_mapping, index_mapping)
       end
       return nil
     end
-  }, function(_t, key)
-    E.LOG.d(TAG, "query " .. key)
-    if UTILS.is_text_empty(key) then
-      return nil
-    end
-    local _mapping = res_mapping[key]
-    if _mapping then
-      _mapping = E.Utils.split_string(_mapping, ",")
-      local _res_list = {}
-      for _, _index in ipairs(_mapping) do
-        local _res_file = index_mapping[tonumber(_index)]
-        if _res_file then
-          table.insert(_res_list, _res_file)
-        end
-      end
-      E.LOG.d(TAG, {res_list = _res_list})
-      return _res_list
-    end
-    return nil
-  end
+  })
 end
 
 local function _create_fst_from_file(self, res_file, index_file)
@@ -113,8 +93,7 @@ function M:get_file_list_if_exists()
     return self.fst_map
   elseif E.File.exists_fullpath(self.index_mapping) and E.File.exists_fullpath(self.res_mapping) then
     E.LOG.d(TAG, "file all ready")
-    do return _create_fst_from_file, self, self.res_mapping end
-    return _create_fst_from_file, self, self.res_mapping, self.index_mapping
+    return _create_fst_from_file(self, self.res_mapping, self.index_mapping)
   end
   return nil
 end

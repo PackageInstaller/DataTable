@@ -41,8 +41,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "Văn bản tạm thời"
   },
-  PVPCollect_149734_UnknownName = {
-    Text = "Chương Mới Vĩnh Viễn"
+  PVPCollect_152050_UnknownName = {
+    Text = "Chương Sử Tái Sinh"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "Cái Ác Từ Màn Đêm"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "Văn bản tạm thời"
   },
   PVPCollect_18229_UnknownName = {
     Text = "lễ tang bất diệt"

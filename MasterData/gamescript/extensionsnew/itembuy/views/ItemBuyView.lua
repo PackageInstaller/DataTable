@@ -11,11 +11,19 @@ function ItemBuyView:ctor(buyData)
   self._costNum = buyData.costNum
   self._buyFunc = buyData.buyFunc
   self._title = buyData.title
-  self._maxBuyCount = buyData.maxBuyCount
+  self._stockCount = buyData.stockCount or buyData.maxBuyCount
+  self._maxBuyCount = self:_GetMaxBuyCount()
   self._coinList = buyData.cointList or {
     self._buyTid,
     self._costTid
   }
+end
+
+function ItemBuyView:_GetMaxBuyCount()
+  local price = self._costNum or 1
+  local haveMoney = ItemDataUtils.GetItemNum(self._costTid) or 0
+  local maxBuyCount = math.max(math.floor(haveMoney / price), 0)
+  return self._stockCount and math.min(self._stockCount, maxBuyCount) or maxBuyCount
 end
 
 function ItemBuyView:RegisterEvents()
@@ -51,6 +59,8 @@ end
 function ItemBuyView:_RefreshView()
   if self._shopId then
     self._maxBuyCount = SummonDataUtils.GetMaxTicketBuyCount(self._shopId)
+  else
+    self._maxBuyCount = self:_GetMaxBuyCount()
   end
   self._addNum = MathUtils.Clamp(self._addNum, MINBUYCOUNT, self._maxBuyCount)
   self:_UpdateSlider()
@@ -92,7 +102,7 @@ function ItemBuyView:_SetConfirmButtons()
     clickFunc = System.fn(self, self._OnClickConfirm),
     text = LT.Text("Event_Shop_BuyBtn_Y"),
     stateFunc = function()
-      return CommonDefine.BtnType.High
+      return self:_GetConfirmBtnState()
     end
   }
   local cancelBtnTipsData = {
@@ -108,7 +118,7 @@ function ItemBuyView:_SetConfirmButtons()
     cancelBtnTipsData = cancelBtnTipsData,
     textTitleCN = LT.Text("ShopConfirmExchange")
   }
-  self:AddViewComponent(self.ui.UI_Common_Popup_Tips_Confirm_M, UICompCommonPopupConfirmTips, data)
+  self._confirmTipsComp = self:AddViewComponent(self.ui.UI_Common_Popup_Tips_Confirm_M, UICompCommonPopupConfirmTips, data)
 end
 
 function ItemBuyView:_SetViewText()
@@ -117,9 +127,12 @@ function ItemBuyView:_SetViewText()
   self:SetText(self.ui.Text_Item_Num, "")
   self:SetText(self.ui.Text_Group_No_Money_Title, LT.Text("ShopExchangeQuantity"))
   self:SetText(self.ui.Text_Group_Buy_Title, LT.Text("ShopExchangeQuantity"))
-  self:SetText(self.ui.Text_Have, LT.Textf("Shop_Now_Num_Goods_Str", ItemDataUtils.GetItemNum(self._buyTid)))
+  self:SetText(self.ui.Text_Have, LT.Textf("Shop_Now_Num_Goods_Str", UICurrencyUtils.FormatTradeNum(ItemDataUtils.GetItemNum(self._buyTid))))
   self.ui.Text_Group_Buy_Residue:SetActive(false)
   self.ui.Text_Group_No_Money_Residue:SetActive(false)
+  if self.ui.Text_SellOut then
+    self:SetText(self.ui.Text_SellOut, LT.Text("MainShopSingleBuyConfirmPanel_SellOut"))
+  end
 end
 
 function ItemBuyView:_RefreshQuantity()
@@ -141,12 +154,18 @@ function ItemBuyView:_RefreshCost()
 end
 
 function ItemBuyView:_RefreshVisible()
+  local soldOut = self:_IsShowSoldOut()
   local noMoney = self._costNum > ItemDataUtils.GetItemNum(self._costTid)
-  self.ui.Group_No_Money:SetActive(noMoney)
-  self.ui.Group_Buy:SetActive(not noMoney)
+  self.ui.Group_SellOut:SetActive(soldOut)
+  self.ui.Group_No_Money:SetActive(not soldOut and noMoney)
+  self.ui.Group_Buy:SetActive(not soldOut and not noMoney)
   local onlyOneCount = self._maxBuyCount == MINBUYCOUNT
-  self:SetActive(self.ui.Group_Slider, not noMoney and not onlyOneCount)
-  self:SetActive(self.ui.Image_One_Good, not noMoney and onlyOneCount)
+  local showBuyGroup = not soldOut and not noMoney
+  self:SetActive(self.ui.Group_Slider, showBuyGroup and not onlyOneCount)
+  self:SetActive(self.ui.Image_One_Good, showBuyGroup and onlyOneCount)
+  if self._confirmTipsComp then
+    self._confirmTipsComp:SetButtonState(self._confirmTipsComp.ui.Btn_Confirm, self:_GetConfirmBtnState())
+  end
 end
 
 function ItemBuyView:_OnSliderValueChanged()
@@ -198,7 +217,7 @@ function ItemBuyView:_OnClickMax()
 end
 
 function ItemBuyView:_OnClickConfirm()
-  ShopController.Instance:CheckBulkBuyConfirm({
+  MainShopController.Instance:CheckBulkBuyConfirm({
     costItemId = self._costTid,
     totalCost = self._costNum * self._addNum,
     gainItemTid = self._buyTid,
@@ -209,6 +228,9 @@ function ItemBuyView:_OnClickConfirm()
 end
 
 function ItemBuyView:_DoConfirmBuy()
+  if self:_CheckShowSoldOut() then
+    return
+  end
   if self._buyFunc then
     self._buyFunc(self._addNum)
   end
@@ -218,12 +240,23 @@ function ItemBuyView:_OnClickCancel()
   self:Close()
 end
 
+function ItemBuyView:_IsShowSoldOut()
+  return self._stockCount <= 0
+end
+
 function ItemBuyView:_CheckShowSoldOut()
-  if self._maxBuyCount <= 0 then
+  if self:_IsShowSoldOut() then
     Alert.ShowStr(LT.Text("StoreSoldOut"))
     return true
   end
   return false
+end
+
+function ItemBuyView:_GetConfirmBtnState()
+  if self._maxBuyCount <= 0 then
+    return CommonDefine.BtnType.Unclickable
+  end
+  return CommonDefine.BtnType.High
 end
 
 return ItemBuyView

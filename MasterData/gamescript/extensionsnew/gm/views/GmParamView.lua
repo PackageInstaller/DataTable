@@ -288,8 +288,7 @@ function GmParamView:_GetDefaultArg(index)
 end
 
 function GmParamView:_GetSaveKey(index)
-  do return string.format, CommonDefine.LocalSaveKeyCommon.GMPrefix .. SAVE_KEY_FMT, self._config.name end
-  return string.format, CommonDefine.LocalSaveKeyCommon.GMPrefix .. SAVE_KEY_FMT, self._config.name, index
+  return string.format(CommonDefine.LocalSaveKeyCommon.GMPrefix .. SAVE_KEY_FMT, self._config.name, index)
 end
 
 function GmParamView:_SetupAttackAllEnemyHitCountParam()

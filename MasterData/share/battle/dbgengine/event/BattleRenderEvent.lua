@@ -98,7 +98,13 @@ local BattleRenderEvent = {
   LockedEnemyChanged = 1098,
   ChaosType2Skill2TimesChange = 1099,
   SyncLives = 1100,
-  CardDisplayChange = 1101
+  CardDisplayChange = 1101,
+  MonsterChangeMiniIcon = 1102,
+  TargetMarkTimeline = 1103,
+  SyncFreeRewind = 1104,
+  AwakerHide = 1105,
+  AwakerUnhide = 1106,
+  GodRealmPhase = 1107
 }
 local Id2Key = {}
 for key, id in pairs(BattleRenderEvent) do

@@ -16,8 +16,7 @@ function WorldStageEnchantComponent:OnBind(binder)
     return self.enchantConfig.Name
   end)
   binder:BindToText(self.ui.Text_Description, function()
-    do return SkillUtils.GetEnchantDesc end
-    return SkillUtils.GetEnchantDesc, self.enchantConfig.ID
+    return SkillUtils.GetEnchantDesc(self.enchantConfig.ID)
   end)
   binder:BindToText(self.ui.Text_Creation_Creation, function()
     local enchantTypeMap = {
@@ -34,8 +33,7 @@ function WorldStageEnchantComponent:GetRootPosition()
   local localPos = CS.Framework.UIUtilTool.ConvertUIWorldPosToLocalPos(self.rootGameObject.transform.position, CS.UnityEngine.GameObject.Find("UIRoot"):GetComponent(typeof(RectTransform)), CameraManager:GetUICamera())
   local rootSize = self.rootGameObject:GetComponent(typeof(RectTransform)).sizeDelta
   local Pivot = self.rootGameObject.transform.pivot
-  do return CS.UnityEngine.Vector2, localPos.x - Pivot.x * rootSize.x end
-  return CS.UnityEngine.Vector2, localPos.x - Pivot.x * rootSize.x, localPos.y + (1 - Pivot.y) * rootSize.y, (1 - Pivot.y) * rootSize.y, rootSize.y
+  return CS.UnityEngine.Vector2(localPos.x - Pivot.x * rootSize.x, localPos.y + (1 - Pivot.y) * rootSize.y)
 end
 
 function WorldStageEnchantComponent:AdjustPosition()

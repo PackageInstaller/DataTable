@@ -18,8 +18,7 @@ function AssistAwakerSkillItem:OnBind(binder)
     end
   end)
   binder:BindToText(self.ui.Text_Skill_Level, function()
-    do return string.format, "Lv.%s" end
-    return string.format, "Lv.%s", self.skill.lv
+    return string.format("Lv.%s", self.skill.lv)
   end)
 end
 

@@ -14,7 +14,7 @@ local urlToOnlineStateMap = {
   [Urls.BattlePassMainPanel] = SocialDefine.OnlineState.Battlepass,
   [Urls.DungeonsMainView] = SocialDefine.OnlineState.Challenge,
   [Urls.CopyMainView] = SocialDefine.OnlineState.MainCopy,
-  [Urls.MainShopPanel] = SocialDefine.OnlineState.Shop,
+  [Urls.MainShopView] = SocialDefine.OnlineState.Shop,
   [Urls.SummonPanel] = SocialDefine.OnlineState.Summon,
   [Urls.TaskMainPanel] = SocialDefine.OnlineState.Manual,
   [Urls.BagView] = SocialDefine.OnlineState.Bag,
@@ -51,7 +51,7 @@ function SocialStateUtils.SetPlayerStateByUI(topUI)
     return
   end
   if table.contains({
-    Urls.WorldStageMainPanel,
+    WorldStageMainController.Instance:GetWorldStageMainPanelUrl(),
     Urls.DbgBattlePanel
   }, topUI) then
     local stageGroupId, stageId = stageData.groupId, stageData.stageId
@@ -79,16 +79,13 @@ local StateNameMap = {
 
 function SocialStateUtils.GetStateDesc(stateKey)
   if StateNameMap[stateKey] then
-    do return LT.Text end
-    return LT.Text, StateNameMap[stateKey], nil
+    return LT.Text(StateNameMap[stateKey])
   end
   local langKey = "SocializeOnLineState_" .. stateKey
   if DT.LanguageConfig[langKey] then
-    do return LT.Text end
-    return LT.Text, langKey
+    return LT.Text(langKey)
   end
-  do return LT.Text end
-  return LT.Text, "SocialSystemStrollingAround"
+  return LT.Text("SocialSystemStrollingAround")
 end
 
 return SocialStateUtils

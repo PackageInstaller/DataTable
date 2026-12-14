@@ -12,82 +12,79 @@ local Text_Produce = readonly({
     Text = "Buena voluntad de los ciudadanos"
   },
   Produce_44283_UnlockTips = {
-    Text = "Desbloqueado después de activar el \"Método Fácil\" en \"Resonancia: Tenedor del Alma\""
+    Text = "Desbloqueado tras activar \"El camino fácil\" en \"Resonancia: bifurcación del alma\""
   },
   Produce_44283_WorldviewText = {
-    Text = "Las Almas Grises se Regocijan: El Padre nos enseña a tratar a los demás con bondad. ¿Qué mejor manera de mostrar amor que a través de una venta benéfica?\nVen aquí para reclamar tus cupones de caridad y deja que tu buena voluntad se difunda a través del papel y los bienes."
+    Text = "Las almas grises se alegran: el Padre nos enseñó a ser buenos, ¿qué mejor manera de mostrar amor que una venta benéfica?\nVen a recoger tu cupón de venta benéfica y deja que tu bondad se transmita con los productos"
   },
   Produce_47535_Name = {
-    Text = "Almacenamiento de Borde"
+    Text = "Almacenamiento en el Borde"
   },
   Produce_47535_UnlockTips = {
-    Text = "Desbloqueado tras activar \"Diagnóstico: Trastorno de Identidad Disociativa\" en \"Resonancia: Síndrome de Separación\""
+    Text = "Desbloqueado al activar \"Diagnóstico: Esquizofrenia\" en \"Resonancia: Síndrome de Separación\""
   },
   Produce_47535_WorldviewText = {
-    Text = "El Sistema Límbico, también conocido como el \"Cerebro de Mamífero Antiguo\", almacena emociones en lugar de instintos. Esta es la área más abundante dentro del cerebro de \"24\", que está abierta a todos los forasteros."
+    Text = "El Sistema de Borde, también conocido como \"Cerebro de Mamífero Antiguo\", almacena emociones en lugar de instintos. Es la región más rica del cerebro de \"24\", abierta a todos los forasteros"
   },
   Produce_52089_Name = {
-    Text = "Decreto del soberano"
+    Text = "Decreto del rey"
   },
   Produce_52089_UnlockTips = {
-    Text = "Desbloqueado después de activar el \"Juicio Sacrificial\" en \"Resonancia: Ritual Abisal\""
+    Text = "Desbloqueado al activar \"Prueba de Sacrificio\" en \"Resonancia: Ritual del Abismo\""
   },
   Produce_52089_WorldviewText = {
-    Text = "El Rey de Lemuria reposa en el trono sagrado. Esperas a que el Rey despierte y entregue decretos divinos desde el reino de los sueños a Su pueblo."
+    Text = "El rey de Lemuria duerme en el trono sagrado. Esperas, esperando que el rey despierte y traiga el sagrado edicto de los sueños a su pueblo"
   },
   Produce_55173_Name = {
     Text = "Beso de la musa"
   },
   Produce_55173_UnlockTips = {
-    Text = "Desbloqueado después de activar \"Todo Crece\" en \"Resonancia: Elegía del Jardín\""
+    Text = "Desbloqueado al activar \"Crecimiento de Todo\" en \"Resonancia: Elegía del Jardín\""
   },
   Produce_55173_WorldviewText = {
-    Text = "Vaga a través del mundo de la poesía y experimenta el bautismo de la belleza.\nCuando menos lo esperes, la Musa te besará la frente."
+    Text = "Pasea por el mundo de la poesía, siente la belleza.\nEn un momento inesperado, la musa te besará en la frente"
   },
   Produce_56437_Name = {
-    Text = "Decreto del soberano"
+    Text = "Decreto del rey"
   },
   Produce_56437_UnlockTips = {
-    Text = "Desbloqueado después de activar el \"Juicio Sacrificial\" en \"Resonancia: Ritual Abisal\""
+    Text = "Desbloqueado al activar \"Prueba de Sacrificio\" en \"Resonancia: Ritual del Abismo\""
   },
   Produce_56437_WorldviewText = {
-    Text = "El Rey de Lemuria reposa en el trono sagrado. Esperas a que el Rey despierte y entregue decretos divinos desde el reino de los sueños a Su pueblo."
+    Text = "El rey de Lemuria duerme en el trono sagrado. Esperas, esperando que el rey despierte y traiga el sagrado edicto de los sueños a su pueblo"
   },
   Produce_56438_Name = {
     Text = "Buena voluntad de los ciudadanos"
   },
   Produce_56438_UnlockTips = {
-    Text = "Desbloqueado después de activar el \"Método Fácil\" en \"Resonancia: Tenedor del Alma\""
+    Text = "Desbloqueado tras activar \"El camino fácil\" en \"Resonancia: bifurcación del alma\""
   },
   Produce_56438_WorldviewText = {
-    Text = "Las Almas Grises se Regocijan: El Padre nos enseña a tratar a los demás con bondad. ¿Qué mejor manera de mostrar amor que a través de una venta benéfica?\nVen aquí para reclamar tus cupones de caridad y deja que tu buena voluntad se difunda a través del papel y los bienes."
+    Text = "Las almas grises se alegran: el Padre nos enseñó a ser buenos, ¿qué mejor manera de mostrar amor que una venta benéfica?\nVen a recoger tu cupón de venta benéfica y deja que tu bondad se transmita con los productos"
   },
   Produce_56439_Name = {
-    Text = "Almacenamiento de Borde"
+    Text = "Almacenamiento en el Borde"
   },
   Produce_56439_UnlockTips = {
-    Text = "Desbloqueado tras activar \"Diagnóstico: Trastorno de Identidad Disociativa\" en \"Resonancia: Síndrome de Separación\""
+    Text = "Desbloqueado al activar \"Diagnóstico: Esquizofrenia\" en \"Resonancia: Síndrome de Separación\""
   },
   Produce_56439_WorldviewText = {
-    Text = "El Sistema Límbico, también conocido como el \"Cerebro de Mamífero Antiguo\", almacena emociones en lugar de instintos. Esta es la área más abundante dentro del cerebro de \"24\", que está abierta a todos los forasteros."
-  },
-  Produce_88982_Name = {
-    Text = "Sueño巡梭"
+    Text = "El Sistema de Borde, también conocido como \"Cerebro de Mamífero Antiguo\", almacena emociones en lugar de instintos. Es la región más rica del cerebro de \"24\", abierta a todos los forasteros"
   },
   Produce_88982_WorldviewText = {
-    Text = "Este es el sueño de Castor, vagando por el oscuro subterráneo durante incontables noches, buscando constantemente esa salida que irradia luz cálida. Por favor, síguelo, acompáñalo y guíalo hacia ese futuro lleno de esperanza."
+    Text = "Este es el sueño de Castor, quien ha deambulado por las profundidades oscuras en innumerables noches, buscando sin cesar la salida que emana una luz cálida. Síguele, acompáñale, guíale hacia ese futuro lleno de esperanza."
   },
   Produce_95258_Name = {
-    Text = "La tranquila fogata"
+    Text = "Banquete sin conflictos"
   },
   Produce_95258_WorldviewText = {
-    Text = "Este banquete no tiene caos, ni alboroto, solo la nostalgia del pasado. El vino en las copas es tan delicioso que nadie quiere despertar."
+    Text = "Esta fiesta carece de caos y ruido, solo hay recuerdos entrañables del pasado. El vino en la copa es tan exquisito que nadie desea despertar."
   },
   Produce_97706_Name = {
-    Text = "Texto temporal"
+    Text = "Fiesta de blasfemia"
   },
   Produce_97706_WorldviewText = {
-    Text = "Texto temporal"
+    Text = "Innumerables tentáculos se enroscaban alrededor de la plegaria profana, mientras los Marchadores de Mares danzaban enloquecidos en la marea de sangre del líquido fetal del padre de todos. ¡Él regresará, Él despertará!\nPara este gran renacimiento, el sacrificio es insignificante, la agonía es trivial. ¡Canta, canta por siempre en el ciclo sin fin!"
   }
 })
 return Text_Produce

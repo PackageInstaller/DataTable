@@ -188,8 +188,7 @@ function FreeTrialView:UpdateRed()
   local func = RedPointDataUtils.TrialStageHasAward
   if self.redCom == nil then
     self.redCom = self:AddViewComponentOnce(self.ui.Com_RedDot, UICompRedDot, CommonDefine.RedDotType.Dot, nil, function()
-      do return func end
-      return func, FreeTrialModel.Instance.curStageId
+      return func(FreeTrialModel.Instance.curStageId)
     end)
   else
     local result = func(FreeTrialModel.Instance.curStageId)

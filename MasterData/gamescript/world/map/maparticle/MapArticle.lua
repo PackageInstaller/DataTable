@@ -23,14 +23,12 @@ end
 
 function MapArticle:GetPosition()
   self:InitError()
-  do return self.AvatarCp.GetPosition end
-  return self.AvatarCp.GetPosition, self.AvatarCp
+  return self.AvatarCp:GetPosition()
 end
 
 function MapArticle:GetGameObject()
   self:InitError()
-  do return self.AvatarCp.GetTriggerGameObject end
-  return self.AvatarCp.GetTriggerGameObject, self.AvatarCp
+  return self.AvatarCp:GetTriggerGameObject()
 end
 
 function MapArticle:TriggerEffect(callback)

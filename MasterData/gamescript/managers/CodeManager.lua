@@ -12,15 +12,11 @@ function Trycall(func, ...)
     args = {
       ...
     }
-    do return _xpcall, function()
+    return _xpcall(function()
       func(unpack(args))
-    end end
-    return _xpcall, function()
-      func(unpack(args))
-    end, __TRACKBACK__
+    end, __TRACKBACK__)
   else
-    do return _xpcall, func end
-    return _xpcall, func, __TRACKBACK__
+    return _xpcall(func, __TRACKBACK__)
   end
 end
 
@@ -32,8 +28,7 @@ function SetGlobal(key, value)
 end
 
 function GetGlobal(key)
-  do return rawget, _ENV end
-  return rawget, _ENV, key
+  return rawget(_ENV, key)
 end
 
 function GetModule(name)
@@ -229,15 +224,12 @@ local function GitHotReload_pickGitCwd(projectRoot)
   
   local luaGit = Path.Combine(projectRoot, "LuaClientGit")
   if hasGit(luaGit) then
-    do return tostring end
-    return tostring, luaGit
+    return tostring(luaGit)
   end
   if hasGit(projectRoot) then
-    do return tostring end
-    return tostring, projectRoot
+    return tostring(projectRoot)
   end
-  do return tostring end
-  return tostring, projectRoot
+  return tostring(projectRoot)
 end
 
 function ReloadGameScriptFilesFromGitSinceHead()
@@ -407,8 +399,7 @@ function CodeManager:RedirectXPcall()
     if not ret[1] then
       Logger.Error(errorTraceback)
     end
-    do return table.unpack end
-    return table.unpack, ret, oldXpcall(f, msgHandle, arg1, ...)
+    return table.unpack(ret)
   end
   
   local oldResume = coroutine.resume

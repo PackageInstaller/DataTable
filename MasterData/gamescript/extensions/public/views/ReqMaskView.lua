@@ -160,8 +160,7 @@ function ReqMaskView:_GetUidOrUtdid()
   local pkgInfo = E.get_pkg_info()
   if pkgInfo and pkgInfo.utdid then
     local utdid = pkgInfo.utdid
-    do return _ejoysdk_crypt.base64encode, tostring(utdid) end
-    return _ejoysdk_crypt.base64encode, tostring(utdid)
+    return _ejoysdk_crypt.base64encode(tostring(utdid))
   end
   return ""
 end

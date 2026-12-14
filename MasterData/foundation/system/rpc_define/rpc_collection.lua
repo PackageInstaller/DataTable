@@ -20,12 +20,11 @@ local Paramsas = {
 
 function M.rpc_function(...)
   local params = M.rpc_params(...)
-  do return M.decorator end
-  return M.decorator, function(info)
+  return M.decorator(function(info)
     if #params > 0 then
       info.params = params
     end
-  end
+  end)
 end
 
 function M.rpc_params(...)

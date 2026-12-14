@@ -3,10 +3,10 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_RelicConfig = readonly({
   RelicConfig_100300_BattleDesc = {
-    Text = "Después de que comience la batalla, obtén 3 capas de \"<MindWall:muro mental>\" y 1 capa de \"<TrueConfess:confesión>\". Después de activar 3 veces \"<MindWall:muro mental>\", obtén 1 capa de \"<BarrierCrash:desintegración de la barrera>\". Tras liberar la explosión de locura, cambia \"<TrueConfess:confesión>\" por \"<ShadowSelf:sombra de la personalidad>\"."
+    Text = "Después de que comience la batalla, obtén 1 capa de «<MindWall:muro mental>». Después de 3 turnos, transfórmala en «<BarrierCrash:desintegración de la barrera>»."
   },
   RelicConfig_100300_Desc = {
-    Text = "Después de que comience la batalla, obtén 3 capas de \"<MindWall:pared mental>\" y 1 capa de \"<TrueConfess:confesión>\". Tras activar 3 veces \"<MindWall:pared mental>\", obtén 1 capa de \"<BarrierCrash:desintegración de la barrera>\". Después de liberar la exaltación, cambia \"<TrueConfess:confesión>\" a \"<ShadowSelf:sombra de la personalidad>\"."
+    Text = "Después de que comience la batalla, obtén 1 capa de «<MindWall:pared mental>». Tras 3 turnos, transfórmala en «<BarrierCrash:desintegración de la barrera>»."
   },
   RelicConfig_100300_Name = {
     Text = "Análisis del alma"
@@ -99,10 +99,10 @@ local Text_RelicConfig = readonly({
     Text = "El día de tu transformación será tu fin"
   },
   RelicConfig_100407_BattleDesc = {
-    Text = "Cada vez que causas daño, obtienes [Arg1] <PowerIconKeywords:fuerza> temporal, con un máximo de 15 activaciones por turno."
+    Text = "Obtén [Arg1] de <PowerIconKeywords:FUE> temporal cada vez que se inflija Daño Activo, hasta 15 veces por turno."
   },
   RelicConfig_100407_Desc = {
-    Text = "Cada vez que causas daño, obtienes [Arg1] <PowerIconKeywords:fuerza> temporal, activándose un máximo de 15 veces por turno."
+    Text = "Obtén [Arg1] de <PowerIconKeywords:FUE> temporal cada vez que se inflija Daño Activo, hasta 15 veces por turno."
   },
   RelicConfig_100407_Name = {
     Text = "<WhiteQuality:Ágata de filigrana pintada>"
@@ -135,10 +135,10 @@ local Text_RelicConfig = readonly({
     Text = "Nacido del mal puro, aunque no sea su deseo"
   },
   RelicConfig_100410_BattleDesc = {
-    Text = "Cada vez que causas daño, obtienes [Arg1] de fuerza temporal, con un máximo de 15 activaciones por turno."
+    Text = "Obtén [Arg1] de <PowerIconKeywords:FUE> temporal cada vez que se inflija Daño Activo, hasta 15 veces por turno."
   },
   RelicConfig_100410_Desc = {
-    Text = "Cada vez que causas daño, obtienes [Arg1] de <PowerIconKeywords:fuerza> temporal, activándose un máximo de 15 veces por turno."
+    Text = "Obtén [Arg1] de <PowerIconKeywords:FUE> temporal cada vez que se inflija Daño Activo, hasta 15 veces por turno."
   },
   RelicConfig_100410_Name = {
     Text = "<OrangeQuality:Ágata de filigrana pintada+>"
@@ -255,7 +255,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Caleidoscopio>"
   },
   RelicConfig_120373_BattleDesc = {
-    Text = "Jugar las primeras [Arg1] \"rueda del destino\" con coste de aritmética -5/-3/-1/+1, roba 1 carta."
+    Text = "Jugar las primeras [Arg1] \"<PVPWeaponKeywords:rueda del destino>\" con coste de aritmética -5/-3/-1/+1, roba 1 carta."
   },
   RelicConfig_120373_Desc = {
     Text = "Jugar las primeras [Arg1] cartas de \"<PVPWeaponKeywords:Rueda del destino>\" con coste de aritmética -5/-3/-1/+1, roba 1 carta."
@@ -291,10 +291,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:\"El regreso de la plata pura · Locura\">"
   },
   RelicConfig_121691_BattleDesc = {
-    Text = "El Daño Final de Exaltar de todos los Cuerpos Despertados aumenta en un 100%. Cada vez que un Cuerpo Despertado usa Exaltar, se obtiene Keyflare equivalente al 500% del Aliemus Base de dicho Cuerpo Despertado, y el Aliemus Base de todos los Cuerpos Despertados se reduce en 20 puntos, hasta un máximo de 5 veces."
+    Text = "Daño Final de Exaltar de todos los Despertados +100%. Cada vez que se libera Exaltar, se obtiene Llave Plateada equivalente al 500% de la Alienación básica del Despertado y se reduce la Alienación básica de todos los Despertados en 20, hasta 5 veces."
   },
   RelicConfig_121691_Desc = {
-    Text = "El Daño Final de Exaltar de todos los Cuerpos Despertados aumenta en un 100%. Cada vez que un Cuerpo Despertado usa Exaltar, se obtiene Keyflare equivalente al 500% del Aliemus Base de dicho Cuerpo Despertado, y el Aliemus Base de todos los Cuerpos Despertados se reduce en 20 puntos, hasta un máximo de 5 veces."
+    Text = "Daño Final de Exaltar de todos los Despertados +100%. Cada vez que se libera Exaltar, se obtiene Llave Plateada equivalente al 500% de la Alienación básica del Despertado y se reduce la Alienación básica de todos los Despertados en 20, hasta 5 veces."
   },
   RelicConfig_121691_Name = {
     Text = "<OrangeQuality:\"El regreso de la plata pura · miedo\">"
@@ -318,10 +318,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:\"El regreso de la plata pura · Scathe\">"
   },
   RelicConfig_121694_BattleDesc = {
-    Text = "Cada Despertado obtiene 25 puntos de alienación por la primera \"tarjeta de comando\" de cada turno y coloca una <DerivativeCardKeywords_4:conocimiento> en su mano. Después de liberar 4 veces \"exaltar\", se eliminan los estados de <Seal:sellado> de todos los Despertados y todos ellos obtienen 50 puntos de alienación."
+    Text = "Al inicio del turno, todos los Despertados obtienen 25 de Alienación y roban una <DerivativeCardKeywords_4:Inspiración> a su mano. Tras desatar \"Exaltar\" 4 veces, elimina el estado <Seal:Sellado> de todos los Despertados y les otorga 50 de Alienación."
   },
   RelicConfig_121694_Desc = {
-    Text = "Todos los Despertados obtienen 25 puntos de locura por la primera \"Tarjeta de comando\" de cada turno y colocan una <DerivativeCardKeywords_4:Conocimiento> en la mano. Después de liberar \"Exaltar\" 4 veces, se eliminan todos los estados de <Seal:Sellado> de los Despertados y todos los Despertados obtienen 50 puntos de locura."
+    Text = "Al inicio del turno, todos los Despertados obtienen 25 de Alienación y roban una <DerivativeCardKeywords_4:Inspiración> a su mano. Tras desatar \"Exaltar\" 4 veces, elimina el estado <Seal:Sellado> de todos los Despertados y les otorga 50 de Alienación."
   },
   RelicConfig_121694_Name = {
     Text = "<OrangeQuality:\"El regreso de la plata pura · Deceit\">"
@@ -372,10 +372,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Manifestación de Pesadilla>"
   },
   RelicConfig_122629_BattleDesc = {
-    Text = "Habrá el doble de cartas de Despertado en el mazo de robo. Después de jugar una carta, cuando el número de cartas en la mano sea menor que [Arg1] por primera vez en este turno, roba [Arg2] cartas."
+    Text = "Habrá el doble de cartas de Despertado en el mazo de robo. Tras jugar una carta, cuando el número de cartas sea inferior a [Arg1] por primera vez en este turno, roba [Arg2] <plural value=\"[Arg2]\" singular=\"carta\" plural=\"cartas\">."
   },
   RelicConfig_122629_Desc = {
-    Text = "Habrá el doble de cartas de Despertado en el mazo de robo. Después de jugar una carta, si el número de cartas en la mano es menor que [Arg1] por primera vez en este turno, roba [Arg2] cartas."
+    Text = "Habrá el doble de cartas de Despertado en el mazo de robo. Tras jugar una carta, cuando el número de cartas sea inferior a [Arg1] por primera vez en este turno, roba [Arg2] <plural value=\"[Arg2]\" singular=\"carta\" plural=\"cartas\">."
   },
   RelicConfig_122629_Name = {
     Text = "<OrangeQuality:Disco alegre>"
@@ -540,10 +540,10 @@ local Text_RelicConfig = readonly({
     Text = "Escultor de cera: Ayudante del doctor, cliente de los funerarios, proveedor de los gusanos de tumba"
   },
   RelicConfig_13742_BattleDesc = {
-    Text = "Daño crítico +50%. Cada tercer ataque será un crítico seguro"
+    Text = "Daño Crítico +50%. Cada tercer daño activo o daño de tentáculos tiene garantizado ser un Golpe crítico."
   },
   RelicConfig_13742_Desc = {
-    Text = "Daño crítico +50%. Cada tercer ataque será un crítico seguro"
+    Text = "Daño Crítico +50%. Cada tercer daño activo o daño de tentáculos tiene garantizado ser un Golpe crítico."
   },
   RelicConfig_13742_Name = {
     Text = "<OrangeQuality: Péndulo crono\"Meditación\">"
@@ -635,7 +635,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "La tasa crítica aumenta un 25%, el daño del primer daño causado en cada turno se duplica"
   },
   RelicConfig_13751_Desc = {
-    Text = "La tasa crítica aumenta un 25%, el daño del primer daño causado en cada turno se duplica"
+    Text = "Probabilidad de Crítico +25%; duplica el primer daño activo o daño de tentáculos infligido cada turno."
   },
   RelicConfig_13751_Name = {
     Text = "<OrangeQuality:péndulo crono\"Profundización\">"
@@ -665,10 +665,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Requiere contenido adicional para la creación"
   },
   RelicConfig_13754_BattleDesc = {
-    Text = "El quinto daño que causes será un golpe crítico"
+    Text = "Cada 5.º daño activo o daño de tentáculos que inflijas siempre asesta un Golpe crítico."
   },
   RelicConfig_13754_Desc = {
-    Text = "El quinto daño que causes será un golpe crítico"
+    Text = "Cada 5.º daño activo o daño de tentáculos que inflijas siempre asesta un Golpe crítico."
   },
   RelicConfig_13754_Name = {
     Text = "<WhiteQuality:Corrector de visión>"
@@ -1346,7 +1346,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Al comenzar la batalla, todos los enemigos reciben [Arg1] puntos <RetaliateIconKeywords:contraataque>. Cada vez que se inflige daño, el despertador con menos locura recibe 6 puntos de locura"
   },
   RelicConfig_13816_Desc = {
-    Text = "Al comenzar la batalla, todos los enemigos reciben [Arg1] puntos <RetaliateIconKeywords:contraataque>. Cada vez que se inflige daño, el despertador con menos locura recibe 6 puntos de locura"
+    Text = "Al inicio del combate, todos los enemigos obtienen [Arg1] de <RetaliateIconKeywords:Contrataque>. Cada vez que se inflija daño, el Despertado con menor Alienación obtiene 6 de Alienación."
   },
   RelicConfig_13816_Name = {
     Text = "<RedQuality:☆Campana de lamento☆>"
@@ -1541,10 +1541,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "\"Vaya, el reloj se detuvo.\""
   },
   RelicConfig_13833_BattleDesc = {
-    Text = "Cada vez que se causa 1 daño, se aplica a la meta [Arg1] capas <IntoxicationIconKeywords:veneno>. Si se alcanza un total acumulado de 25 activaciones dentro de esta batalla, se activa inmediatamente el <IntoxicationIconKeywords:veneno> en todos los enemigos"
+    Text = "Por cada 1 instancia de Daño activo o de tentáculo infligida, aplica [Arg1] acumulaciones de <IntoxicationIconKeywords:envenenamiento> al objetivo. Si se acumula 25 veces en esta batalla, activa inmediatamente el <IntoxicationIconKeywords:envenenamiento> de todos los enemigos."
   },
   RelicConfig_13833_Desc = {
-    Text = "Cada vez que se causa 1 daño, se aplica a la meta [Arg1] capas <IntoxicationIconKeywords:veneno>. Si se alcanza un total acumulado de 25 activaciones dentro de esta batalla, se activa inmediatamente el <IntoxicationIconKeywords:veneno> en todos los enemigos"
+    Text = "Por cada 1 instancia de Daño activo o de tentáculo infligida, aplica [Arg1] acumulaciones de <IntoxicationIconKeywords:envenenamiento> al objetivo. Si se acumula 25 veces en esta batalla, activa inmediatamente el <IntoxicationIconKeywords:envenenamiento> de todos los enemigos."
   },
   RelicConfig_13833_Name = {
     Text = "<OrangeQuality:☆Máquina de coser polvorienta☆>"
@@ -1625,10 +1625,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "\"No temas, esto es solo magia.\""
   },
   RelicConfig_13840_BattleDesc = {
-    Text = "Cada 3 turnos, se añade 1 nivel de <WeaknessIconKeywords:debilidad> a todos los enemigos. Al infligir daño a enemigos <WeaknessIconKeywords:debilidad>, se ganarán [Arg1] puntos de <PowerIconKeywords:poder> temporalmente, con un máximo de 3 activaciones por turno"
+    Text = "Cada 3 turnos, añade 1 acumulación de <WeaknessIconKeywords:Debilidad> a todos los enemigos. Tras infligir daño a un enemigo con <WeaknessIconKeywords:Debilidad>, obtén [Arg1] de <PowerIconKeywords:Fuerza> temporal, hasta un máximo de 3 activaciones por turno."
   },
   RelicConfig_13840_Desc = {
-    Text = "Cada 3 turnos, se añade 1 nivel de <WeaknessIconKeywords:Síntoma: Debilidad> a todos los enemigos. Al infligir daño a enemigos con <WeaknessIconKeywords:Síntoma: Debilidad>, se ganarán [Arg1] puntos de <PowerIconKeywords:FUE> Temporal, con un máximo de 3 activaciones por turno"
+    Text = "Cada 3 turnos, añade 1 acumulación de <WeaknessIconKeywords:Debilidad> a todos los enemigos. Tras infligir daño a un enemigo con <WeaknessIconKeywords:Debilidad>, obtén [Arg1] de <PowerIconKeywords:Fuerza> temporal, hasta un máximo de 3 activaciones por turno."
   },
   RelicConfig_13840_Name = {
     Text = "<WhiteQuality:Niño travieso>"
@@ -1673,10 +1673,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "La última obra de un artista demente, dicen que refleja su rostro aterrorizado"
   },
   RelicConfig_13845_BattleDesc = {
-    Text = "Al agotar el último punto de aritmética, obtienes 2 aritméticas. Se puede activar un máximo de 2 veces por turno"
+    Text = "When the last 1 Arithmetica is depleted, gain 2 Arithmetica. Triggers up to twice per turn."
   },
   RelicConfig_13845_Desc = {
-    Text = "Al agotar el último punto de aritmética, obtienes 2 aritméticas. Se puede activar un máximo de 2 veces por turno"
+    Text = "When the last 1 Arithmetica is depleted, gain 2 Arithmetica. Triggers up to twice per turn."
   },
   RelicConfig_13845_Name = {
     Text = "<OrangeQuality:☆Máquina diferencial plateada☆>"
@@ -1718,10 +1718,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality: Péndulo crono\"Impuro\">"
   },
   RelicConfig_13849_BattleDesc = {
-    Text = "Cada turno, tras infligir el 3º daño, obtiene [Arg1] puntos de escudo. Tras infligir el 6º daño, obtiene [Arg2] puntos de <PowerIconKeywords:Fuerza>"
+    Text = "Tras infligir daño por 3.ª vez cada turno, obtén [Arg1] de Blindaje. Tras infligir daño por 6.ª vez cada turno, obtén [Arg2] de <PowerIconKeywords:Fuerza>."
   },
   RelicConfig_13849_Desc = {
-    Text = "Cada turno, tras infligir el 3º daño, obtiene [Arg1] puntos de escudo. Tras infligir el 6º daño, obtiene [Arg2] puntos de <PowerIconKeywords:Fuerza>"
+    Text = "Tras infligir daño por 3.ª vez cada turno, obtén [Arg1] de Blindaje. Tras infligir daño por 6.ª vez cada turno, obtén [Arg2] de <PowerIconKeywords:Fuerza>."
   },
   RelicConfig_13849_Name = {
     Text = "<WhiteQuality:Salida de emergencia>"
@@ -1754,10 +1754,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Disfruta, pero no comas"
   },
   RelicConfig_13853_BattleDesc = {
-    Text = "Cada vez que cause Daño, obtendrá [Arg1] puntos Temporales de <RetaliateIconKeywords:Contador>, con un máximo de 5 activaciones por turno. La quinta activación colocará una <DerivativeCardKeywords_4:\"Inspiración\"> en el Mazo de robo."
+    Text = "Cada vez que se inflija daño activo o daño de tentáculos, obtén [Arg1] de <RetaliateIconKeywords:Contrataque> temporal, lo cual se puede activar hasta 5 veces por turno. Al activarse por 5.ª vez, pon un <DerivativeCardKeywords_4:\"Conocimiento\"> en el Mazo de robo."
   },
   RelicConfig_13853_Desc = {
-    Text = "Cada vez que cause Daño, obtendrá [Arg1] puntos Temporales de <RetaliateIconKeywords:Contador>, con un máximo de 5 activaciones por turno. La quinta activación colocará una <DerivativeCardKeywords_4:\"Inspiración\"> en el Mazo de robo."
+    Text = "Cada vez que se inflija daño activo o daño de tentáculos, obtén [Arg1] de <RetaliateIconKeywords:Contrataque> temporal, lo cual se puede activar hasta 5 veces por turno. Al activarse por 5.ª vez, pon un <DerivativeCardKeywords_4:\"Conocimiento\"> en el Mazo de robo."
   },
   RelicConfig_13853_Name = {
     Text = "<WhiteQuality:Cuchillo ritual perdido>"
@@ -1862,10 +1862,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "¡Ríe a carcajadas!"
   },
   RelicConfig_13862_BattleDesc = {
-    Text = "Al recoger, pierdes permanentemente [Arg1] <PowerIconKeywords:Fuerza>. Cada vez que causas daño, recuperas [Arg2] puntos de vida, hasta 6 veces por turno"
+    Text = "Al recoger, pierdes permanentemente [Arg1] <ExhaustionIconKeywords:Fuerza>. Cada vez que causas daño, recuperas [Arg2] puntos de vida, hasta 6 veces por turno"
   },
   RelicConfig_13862_Desc = {
-    Text = "Al recoger, pierdes permanentemente [Arg1] <PowerIconKeywords:Fuerza>. Cada vez que causas daño, recuperas [Arg2] puntos de vida, hasta 6 veces por turno"
+    Text = "Al recoger, pierdes permanentemente [Arg1] <ExhaustionIconKeywords:Fuerza>. Cada vez que causas daño, recuperas [Arg2] puntos de vida, hasta 6 veces por turno"
   },
   RelicConfig_13862_Name = {
     Text = "<RedQuality:Beso de la lamprea>"
@@ -1910,10 +1910,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "El violín del famoso violinista Eric Eckstein.\nHoy en día, ya no puede tocarse"
   },
   RelicConfig_13866_BattleDesc = {
-    Text = "Cada 3 turnos, se añade 1 nivel de <VulnerabilityIconKeywords:vulnerable> a todos los enemigos. Cuando se inflige daño a los enemigos <VulnerabilityIconKeywords:vulnerable>, perderán [Arg1] puntos de <PowerIconKeywords:poder> temporalmente, con un máximo de 3 activaciones por turno"
+    Text = "Cada 3 turnos, añade 1 acumulación de <VulnerabilityIconKeywords:Vulnerable> a todos los enemigos. Tras infligir daño a un enemigo <VulnerabilityIconKeywords:Vulnerable>, reduce su <ExhaustionIconKeywords:Fuerza> temporal en [Arg1], hasta un máximo de 3 activaciones por turno."
   },
   RelicConfig_13866_Desc = {
-    Text = "Cada 3 turnos, se añade 1 nivel de <VulnerabilityIconKeywords:vulnerable> a todos los enemigos. Cuando se inflige daño a los enemigos <VulnerabilityIconKeywords:vulnerable>, perderán [Arg1] puntos de <PowerIconKeywords:poder> temporalmente, con un máximo de 3 activaciones por turno"
+    Text = "Cada 3 turnos, añade 1 acumulación de <VulnerabilityIconKeywords:Vulnerable> a todos los enemigos. Tras infligir daño a un enemigo <VulnerabilityIconKeywords:Vulnerable>, reduce su <ExhaustionIconKeywords:Fuerza> temporal en [Arg1], hasta un máximo de 3 activaciones por turno."
   },
   RelicConfig_13866_Name = {
     Text = "<WhiteQuality:Rito de primavera>"
@@ -2453,10 +2453,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality:péndulo crono\"Inmersión\">"
   },
   RelicConfig_13917_BattleDesc = {
-    Text = "Si la intención del enemigo es atacar, después de causar daño, reduce temporalmente su <PowerIconKeywords:poder> en [Arg1] puntos, de lo contrario, añade <BleedingIconKeywords:sangrado> equivalente al 25% del daño, pudiendo activarse un máximo de 6 veces por turno"
+    Text = "Si la intención del enemigo es atacar, después de causar daño, reduce temporalmente su <ExhaustionIconKeywords:poder> en [Arg1] puntos, de lo contrario, añade <BleedingIconKeywords:sangrado> equivalente al 25% del daño, pudiendo activarse un máximo de 6 veces por turno"
   },
   RelicConfig_13917_Desc = {
-    Text = "Si la intención del enemigo es atacar, después de causar daño, reduce temporalmente su <PowerIconKeywords:poder> en [Arg1] puntos, de lo contrario, añade <BleedingIconKeywords:sangrado> equivalente al 25% del daño, pudiendo activarse un máximo de 6 veces por turno"
+    Text = "Si la intención del enemigo es atacar, después de causar daño, reduce temporalmente su <ExhaustionIconKeywords:poder> en [Arg1] puntos, de lo contrario, añade <BleedingIconKeywords:sangrado> equivalente al 25% del daño, pudiendo activarse un máximo de 6 veces por turno"
   },
   RelicConfig_13917_Name = {
     Text = "<WhiteQuality:Corazón alienígena>"
@@ -2465,10 +2465,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Dos \"corazones\" juntos"
   },
   RelicConfig_13918_BattleDesc = {
-    Text = "Cada vez que causas daño, obtienes [Arg1] puntos de <PowerIconKeywords:fuerza> temporal, se acumula hasta 3 veces. Al alcanzar el máximo, el efecto se duplica"
+    Text = "Cada vez que se inflija daño activo o daño de tentáculos, obtén [Arg1] de <PowerIconKeywords:Fuerza> temporal, hasta 3 veces. Con el número máximo de acumulaciones, el efecto se duplica."
   },
   RelicConfig_13918_Desc = {
-    Text = "Cada vez que causas daño, obtienes [Arg1] puntos de <PowerIconKeywords:fuerza> temporal, se acumula hasta 3 veces. Al alcanzar el máximo, el efecto se duplica"
+    Text = "Cada vez que se inflija daño activo o daño de tentáculos, obtén [Arg1] de <PowerIconKeywords:Fuerza> temporal, hasta 3 veces. Con el número máximo de acumulaciones, el efecto se duplica."
   },
   RelicConfig_13918_Name = {
     Text = "<WhiteQuality:Ágata>"
@@ -2492,7 +2492,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "El efecto de debilidad aumenta en 5%. Al aplicar <WeaknessIconKeywords:debilidad>, roba temporalmente [Arg1] puntos de <PowerIconKeywords:fuerza> del objetivo"
   },
   RelicConfig_13920_Desc = {
-    Text = "El efecto de Síntoma: Debilidad aumenta en 5%. Al aplicar <WeaknessIconKeywords:Síntoma: Debilidad>, roba temporalmente [Arg1] puntos de <PowerIconKeywords:FUE> del objetivo"
+    Text = "El efecto de debilidad aumenta en 5%. Al aplicar <WeaknessIconKeywords:debilidad>, roba temporalmente [Arg1] puntos de <PowerIconKeywords:fuerza> del objetivo"
   },
   RelicConfig_13920_Name = {
     Text = "<WhiteQuality:Foto descolorida>"
@@ -2525,10 +2525,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Desvaneciéndose"
   },
   RelicConfig_13923_BattleDesc = {
-    Text = "Por cada daño causado, obtén [Arg1] puntos de escudo. Al inicio de cada turno, por cada 3 puntos de escudo restante, obtén 1 punto de <PowerIconKeywords:fuerza> temporal y daño de tentáculo"
+    Text = "Por cada instancia de daño activo o daño de tentáculos infligido, obtén [Arg1] de Blindaje. Al inicio del turno, por cada 3 de Blindaje restante, obtén 1 de <PowerIconKeywords:Fuerza> temporal y de Daño de tentáculos."
   },
   RelicConfig_13923_Desc = {
-    Text = "Por cada daño causado, obtén [Arg1] puntos de escudo. Al inicio de cada turno, por cada 3 puntos de escudo restante, obtén 1 punto de <PowerIconKeywords:fuerza> temporal y daño de tentáculo"
+    Text = "Por cada instancia de daño activo o daño de tentáculos infligido, obtén [Arg1] de Blindaje. Al inicio del turno, por cada 3 de Blindaje restante, obtén 1 de <PowerIconKeywords:Fuerza> temporal y de Daño de tentáculos."
   },
   RelicConfig_13923_Name = {
     Text = "<OrangeQuality:péndulo crono\"Secretos»>"
@@ -2819,10 +2819,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<RedQuality:Péndulo Dimensional–Acecho>"
   },
   RelicConfig_140840_BattleDesc = {
-    Text = "Tamaño Máximo de la Mano +1. Al inicio del combate, genera 1 carta \"<DerivativeCardKeywords_148:驭魇>\" y la coloca en la Mano. Al Jugar el \"Golpe Básico\" del Cuerpo Despertado, el coste de Aritmética de \"<DerivativeCardKeywords_148:驭魇>\" -1 y causa [Arg1] puntos de Corrosión a todos los enemigos. Al Jugar la \"Defensa básica\" del Cuerpo Despertado, obtiene [Arg2] puntos de Fortaleza y el Efecto de Daño Final y la Fortaleza de la próxima vez que se juegue \"<DerivativeCardKeywords_148:驭魇>\" aumentan un [Arg3]%."
+    Text = "Tamaño Máximo de la Mano +1. Al inicio del combate, genera 1 carta \"<DerivativeCardKeywords_148:Dominar la Pesadilla>\" y la coloca en la Mano. Al Jugar el \"Golpe Básico\" del Despertado, el coste de Aritmética de \"<DerivativeCardKeywords_148:Dominar la Pesadilla>\" –1 y causa [Arg1] puntos de Corrosión a todos los enemigos. Al Jugar la \"Defensa básica\" del Despertado, obtiene [Arg2] puntos de Fuerza y el Efecto de Daño Final y la Fuerza de la próxima vez que se juegue \"<DerivativeCardKeywords_148:Dominar la Pesadilla>\" aumentan un [Arg3]%."
   },
   RelicConfig_140840_Desc = {
-    Text = "Tamaño Máximo de la Mano +1. Al inicio del combate, genera 1 carta \"<DerivativeCardKeywords_148:驭魇>\" y la coloca en la Mano. Al Jugar el \"Golpe Básico\" del Cuerpo Despertado, el coste de Aritmética de \"<DerivativeCardKeywords_148:驭魇>\" -1 y causa [Arg1] puntos de Corrosión a todos los enemigos. Al Jugar la \"Defensa básica\" del Cuerpo Despertado, obtiene [Arg2] puntos de Fortaleza y el Efecto de Daño Final y la Fortaleza de la próxima vez que se juegue \"<DerivativeCardKeywords_148:驭魇>\" aumentan un [Arg3]%."
+    Text = "Tamaño Máximo de la Mano +1. Al inicio del combate, genera 1 carta \"<DerivativeCardKeywords_148:Dominar la Pesadilla>\" y la coloca en la Mano. Al Jugar el \"Golpe Básico\" del Despertado, el coste de Aritmética de \"<DerivativeCardKeywords_148:Dominar la Pesadilla>\" –1 y causa [Arg1] puntos de Corrosión a todos los enemigos. Al Jugar la \"Defensa básica\" del Despertado, obtiene [Arg2] puntos de Fuerza y el Efecto de Daño Final y la Fuerza de la próxima vez que se juegue \"<DerivativeCardKeywords_148:Dominar la Pesadilla>\" aumentan un [Arg3]%."
   },
   RelicConfig_140840_Name = {
     Text = "El Esfuerzo Inútil"
@@ -2882,10 +2882,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Dulce y precioso... ¿o no?"
   },
   RelicConfig_148525_BattleDesc = {
-    Text = "Al inicio del turno, Ogier Vinculado por Juramento gana [Arg1] de Alienación, y \"Surge Oscuro\" ya no reduce el número de robos."
+    Text = "Al inicio del turno, Ogier: Juramentado obtiene [Arg1] de Alienación. \"Resaca\" ya no reduce el robo de cartas. Las Acumulaciones máximas de \"Resaca\" y \"Culpa\" aumentan a 5."
   },
   RelicConfig_148525_Desc = {
-    Text = "Al inicio del turno, Ogier Vinculado por Juramento gana [Arg1] de Alienación, y \"Surge Oscuro\" ya no reduce el número de robos."
+    Text = "Al inicio del turno, Ogier: Juramentado obtiene [Arg1] de Alienación. \"Resaca\" ya no reduce el robo de cartas. Las Acumulaciones máximas de \"Resaca\" y \"Culpa\" aumentan a 5."
   },
   RelicConfig_148525_Name = {
     Text = "<OrangeQuality:Imagen Dimensional·Voto Oscuro·Ogier>"
@@ -2902,11 +2902,65 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
   RelicConfig_149665_StoryDesc = {
     Text = "No trae el frío.\nSimplemente le recuerda a la tierra que el invierno nunca se fue."
   },
+  RelicConfig_150663_BattleDesc = {
+    Text = "Al inicio de la exploración, Límite de creación+1 y el entorno actual se considera \"Campos de Hielo\"."
+  },
+  RelicConfig_150663_Desc = {
+    Text = "Al inicio de la exploración, Límite de creación+1 y el entorno actual se considera \"Campos de Hielo\"."
+  },
+  RelicConfig_150663_Name = {
+    Text = "<OrangeQuality:Globo de Cristal>"
+  },
+  RelicConfig_150663_StoryDesc = {
+    Text = "No trae el frío.\nSimplemente le recuerda a la tierra que el invierno nunca se fue."
+  },
+  RelicConfig_151981_BattleDesc = {
+    Text = "Tamaño Máximo de la Mano +1. Al inicio del combate, añade 1 <DerivativeCardKeywords_164:\"Caldera\"> a tu mano. Al inicio del turno, si tienes una <DerivativeCardKeywords_164:\"Caldera\">, puedes agotar 1 carta de tu mano y ponerla en la <DerivativeCardKeywords_164:\"Caldera\">. Cuando se cumplan las condiciones de preparación, la <DerivativeCardKeywords_164:\"Caldera\"> se transforma en una <DerivativeCardKeywords_165:\"Poción\">."
+  },
+  RelicConfig_151981_Desc = {
+    Text = "Tamaño Máximo de la Mano +1. Al inicio del combate, añade 1 <DerivativeCardKeywords_164:\"Caldera\"> a tu mano. Al inicio del turno, si tienes una <DerivativeCardKeywords_164:\"Caldera\">, puedes agotar 1 carta de tu mano y ponerla en la <DerivativeCardKeywords_164:\"Caldera\">. Cuando se cumplan las condiciones de preparación, la <DerivativeCardKeywords_164:\"Caldera\"> se transforma en una <DerivativeCardKeywords_165:\"Poción\">."
+  },
+  RelicConfig_151981_Name = {
+    Text = "Placa de policía"
+  },
+  RelicConfig_151981_StoryDesc = {
+    Text = "Puede que pasen muchos siglos más antes de que alguien averigüe por qué una historia ambientada en un bosque de medianoche bajo una luna de sangre —con Brujas y Videntes— todavía necesita celebrar elecciones para elegir a un alguacil."
+  },
+  RelicConfig_152074_BattleDesc = {
+    Text = "Al inicio del turno y tras liberar Exaltar, obtén 1 acumulación de \"<Genesis_Ogier_Tips_1:Sprint>\". Tras liberar 2 Posses, convierte \"<Genesis_Ogier_Tips_1:Sprint>\" en \"<Genesis_Ogier_Tips_2:Carga temeraria>\". Cuando \"<Genesis_Ogier_Tips_2:Carga temeraria>\" alcance 16 acumulaciones por primera vez, elimina \"<Genesis_Ogier_Tips_2:Carga temeraria>\" y obtén \"<Genesis_Ogier_Tips_3:Carga hacia la gloria>\"."
+  },
+  RelicConfig_152074_Desc = {
+    Text = "Al inicio del turno y tras liberar Exaltar, obtén 1 acumulación de \"<Genesis_Ogier_Tips_1:Sprint>\". Tras liberar 2 Posses, convierte \"<Genesis_Ogier_Tips_1:Sprint>\" en \"<Genesis_Ogier_Tips_2:Carga temeraria>\". Cuando \"<Genesis_Ogier_Tips_2:Carga temeraria>\" alcance 16 acumulaciones por primera vez, elimina \"<Genesis_Ogier_Tips_2:Carga temeraria>\" y obtén \"<Genesis_Ogier_Tips_3:Carga hacia la gloria>\"."
+  },
+  RelicConfig_152074_Name = {
+    Text = "Espuela ceremonial"
+  },
+  RelicConfig_152074_StoryDesc = {
+    Text = "Un símbolo de caballería, bañado en oro y otorgado por el rey. Sin embargo, como simple escudero, solo se le concedió un par de espuelas de plata. En cuanto a la promesa dorada... esa esperanza fue cercenada hace mucho tiempo."
+  },
+  RelicConfig_152481_BattleDesc = {
+    Text = "Al inicio del turno, Vivian obtiene [Arg1] Alienación. El límite de <LianyaoKeywords:Preparar> aumenta de 3 a 5. Al inicio del combate, <LianyaoKeywords:prepara> una vez y reduce en 3 la cuenta regresiva de la <DerivativeCardKeywords_166:Caldera>."
+  },
+  RelicConfig_152481_Desc = {
+    Text = "Al inicio del turno, Vivian obtiene [Arg1] Alienación. El límite de <LianyaoKeywords:Preparar> aumenta de 3 a 5. Al inicio del combate, <LianyaoKeywords:prepara> una vez y reduce en 3 la cuenta regresiva de la <DerivativeCardKeywords_166:Caldera>."
+  },
+  RelicConfig_152481_Name = {
+    Text = "<OrangeQuality:Imagen Dimensional: Vivian>"
+  },
+  RelicConfig_153931_BattleDesc = {
+    Text = "Al comienzo del turno, Murphy obtiene [Arg1] puntos de locura. El \"golpe\" y la \"defensa\" de Murphy pueden convertir el [Arg2]% del \"sacrificio\" en daño de tentáculo temporal, pero solo pueden activarse una vez por turno."
+  },
+  RelicConfig_153931_Desc = {
+    Text = "Al comienzo del turno, Murphy obtiene [Arg1] puntos de locura. El \"golpe\" y la \"defensa\" de Murphy pueden convertir el [Arg2]% del \"sacrificio\" en daño de tentáculo temporal, pero solo pueden activarse una vez por turno."
+  },
+  RelicConfig_153931_Name = {
+    Text = "<OrangeQuality:Imagen Dimensional·Murphy>"
+  },
   RelicConfig_20164_BattleDesc = {
-    Text = "Cada daño otorga [Arg1] de <PowerIconKeywords:Fuerza> temporal, hasta 5 capas. Al alcanzar el máximo, otorga [Arg1] de <PowerIconKeywords:Fuerza>"
+    Text = "Por cada instancia de daño activo o daño de tentáculos infligido, obtén [Arg1] de <PowerIconKeywords:Fuerza> temporal, hasta 5 acumulaciones. Al alcanzar el límite de acumulaciones, obtén [Arg1] de <PowerIconKeywords:Fuerza>."
   },
   RelicConfig_20164_Desc = {
-    Text = "Cada daño otorga [Arg1] de <PowerIconKeywords:Fuerza> temporal, hasta 5 capas. Al alcanzar el máximo, otorga [Arg1] de <PowerIconKeywords:Fuerza>"
+    Text = "Por cada instancia de daño activo o daño de tentáculos infligido, obtén [Arg1] de <PowerIconKeywords:Fuerza> temporal, hasta 5 acumulaciones. Al alcanzar el límite de acumulaciones, obtén [Arg1] de <PowerIconKeywords:Fuerza>."
   },
   RelicConfig_20164_Name = {
     Text = "<OrangeQuality:péndulo crono\"Despertar\">"
@@ -3044,7 +3098,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Al recoger, la resistencia a la muerte se duplica. Después de infligir daño, también infliges <BleedingIconKeywords: sangrado> equivalente al 50% del daño. Cada vez que se activa la resistencia a la muerte, todos los enemigos sufren un sangrado inmediato 1 vez"
   },
   RelicConfig_20177_Desc = {
-    Text = "Al recoger, la resistencia a la muerte se duplica. Después de infligir daño, también infliges <BleedingIconKeywords: sangrado> equivalente al 50% del daño. Cada vez que se activa la resistencia a la muerte, todos los enemigos sufren un sangrado inmediato 1 vez"
+    Text = "Recoger este objeto tras la muerte duplica la Resistencia a la muerte. Tras infligir Daño Activo o Daño de tentáculos, inflige <BleedingIconKeywords:Sangrar> igual al 50% del daño infligido. Cada vez que se active la Resistencia a la muerte, todos los enemigos activan inmediatamente 1 instancia de Sangrar."
   },
   RelicConfig_20177_Name = {
     Text = "<OrangeQuality: Péndulo crono\"Resurrección\">"
@@ -3083,10 +3137,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality: Péndulo crono\"Retroceso\">"
   },
   RelicConfig_23689_BattleDesc = {
-    Text = "Al recoger, todos los Despertados obtienen 30 puntos de locura. Cada vez que liberas la exaltación, aumenta el conteo en 1. Al liberar la llave, obtienes [Arg1] puntos de precaución temporal, [Arg2] puntos de <PowerIconKeywords:fuerza> temporal y todos los Despertados obtienen 6 puntos de locura, consumiendo todo el conteo, cada punto de conteo tiene efecto 1 vez adicional."
+    Text = "Al recogerlo, otorga a todos los Despertados 30 de Alienación. Cada lanzamiento de Exaltar aumenta el Contador en 1 punto. Tras liberar la Posse, obtiene [Arg1] de Precaución temporal, [Arg2] de <PowerIconKeywords:FUE> temporal, y todos los Despertados obtienen 6 de Alienación, consumiendo todo el Contador, y cada punto de Contador surtirá efecto 1 vez adicional."
   },
   RelicConfig_23689_Desc = {
-    Text = "Al recoger, todos los Despertados obtienen 30 puntos de locura. Cada vez que liberes la explosión de locura, aumenta en 1 el conteo. Después de liberar la llave, obtienes [Arg1] puntos de precaución temporal, [Arg2] puntos de <PowerIconKeywords:fuerza> temporal y todos los Despertados obtienen 6 puntos de locura, consumiendo todo el conteo, cada punto de conteo tiene efecto 1 vez adicional."
+    Text = "Al recogerlo, otorga a todos los Despertados 30 de Alienación. Cada lanzamiento de Exaltar aumenta el Contador en 1 punto. Tras liberar la Posse, obtiene [Arg1] de Precaución temporal, [Arg2] de <PowerIconKeywords:FUE> temporal, y todos los Despertados obtienen 6 de Alienación, consumiendo todo el Contador, y cada punto de Contador surtirá efecto 1 vez adicional."
   },
   RelicConfig_23689_Name = {
     Text = "<OrangeQuality:péndulo crono\"Cargar»>"
@@ -3101,19 +3155,19 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality:péndulo crono\"Fisura»>"
   },
   RelicConfig_23691_BattleDesc = {
-    Text = "Por cada 5 daños causados, recupera [Arg1] puntos de vida. Por cada punto de vida perdido, daño de tentáculo +[Arg2], si pierdes más de [Arg3] puntos de vida, activa todos los tentáculos una vez"
+    Text = "Por cada 5 daños activos o de tentáculos infligidos, recupera [Arg1] de vida. Por cada 1 pérdida de vida, daño de tentáculo +[Arg2], si la pérdida de vida supera el 10% de la vida máxima, excita todos los tentáculos 1 vez."
   },
   RelicConfig_23691_Desc = {
-    Text = "Cada vez que se causa 5 puntos de daño, se recuperan [Arg1] puntos de vida. Por cada punto de vida perdido, el daño de tentáculo aumenta +[Arg2]; si se pierde más del 10% de la vida máxima, todos los tentáculos se activan 1 vez"
+    Text = "Por cada 5 daños activos o de tentáculos infligidos, recupera [Arg1] de vida. Por cada 1 pérdida de vida, daño de tentáculo +[Arg2], si la pérdida de vida supera el 10% de la vida máxima, excita todos los tentáculos 1 vez."
   },
   RelicConfig_23691_Name = {
     Text = "<OrangeQuality:péndulo crono\"Marea»>"
   },
   RelicConfig_35135_BattleDesc = {
-    Text = "Por cada daño causado, obtén [Arg1] puntos de <PowerIconKeywords:fuerza> temporal y [Arg2] puntos de daño temporal de tentáculos, con un máximo de 12 activaciones por turno. Si en un turno se causan 4 daños, aplica 1 nivel de Vulnerable a todos los enemigos y obtén [Arg3] puntos de blindaje; si se causan 8 daños, aplica 1 nivel de Debilidad a todos los enemigos y recupera [Arg3] puntos de PV."
+    Text = "Por cada instancia de Daño Activo o Daño de tentáculos infligida, obtiene [Arg1] de <PowerIconKeywords:FUE> temporal y [Arg2] de Daño temporal de tentáculos, hasta 12 activaciones por turno. Si se infligen 4 instancias de daño en un solo turno, aplica 1 acumulación de Vulnerable a todos los enemigos y obtiene [Arg3] de Blindaje. Si se infligen 8 instancias de daño en el mismo turno, aplica 1 acumulación de Debilidad a todos los enemigos y restaura [Arg3] PV."
   },
   RelicConfig_35135_Desc = {
-    Text = "Por cada daño causado, obtén [Arg1] puntos de <PowerIconKeywords:fuerza> temporal y [Arg2] puntos de daño temporal de tentáculos, con un máximo de 12 activaciones por turno. Si se causan 4 daños en un turno, aplica 1 nivel de Vulnerable a todos los enemigos y obtén [Arg3] puntos de Blindaje; si se causan 8 daños, aplica 1 nivel de Debilidad a todos los enemigos y recupera [Arg3] puntos de PV."
+    Text = "Por cada instancia de Daño Activo o Daño de tentáculos infligida, obtiene [Arg1] de <PowerIconKeywords:FUE> temporal y [Arg2] de Daño temporal de tentáculos, hasta 12 activaciones por turno. Si se infligen 4 instancias de daño en un solo turno, aplica 1 acumulación de Vulnerable a todos los enemigos y obtiene [Arg3] de Blindaje. Si se infligen 8 instancias de daño en el mismo turno, aplica 1 acumulación de Debilidad a todos los enemigos y restaura [Arg3] PV."
   },
   RelicConfig_35135_Name = {
     Text = "<OrangeQuality: Péndulo crono\"Enamorado\">"
@@ -3146,10 +3200,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality:péndulo crono\"Extensión»>"
   },
   RelicConfig_35139_BattleDesc = {
-    Text = "Al recoger, el daño de grupo aumenta en un 30%. Cada 4º daño infligido será un golpe crítico, y el daño crítico se incrementa en un 50%. Si ese daño resulta en una eliminación, obtiene 5 sigilos negros"
+    Text = "Al recoger, aumenta la Amplificación de Daño del equipo en un 30%. Cada 4.ª instancia de Daño Activo o Daño de tentáculos infligida será un Golpe crítico, y el Daño Crítico +50%. Si el golpe resulta en una eliminación, obtén 5 Marca negra."
   },
   RelicConfig_35139_Desc = {
-    Text = "Al recoger, el daño de grupo aumenta en un 30%. Cada 4º daño infligido será un golpe crítico, y el daño crítico se incrementa en un 50%. Si ese daño resulta en una eliminación, obtiene 5 sigilos negros"
+    Text = "Al recoger, aumenta la Amplificación de Daño del equipo en un 30%. Cada 4.ª instancia de Daño Activo o Daño de tentáculos infligida será un Golpe crítico, y el Daño Crítico +50%. Si el golpe resulta en una eliminación, obtén 5 Marca negra."
   },
   RelicConfig_35139_Name = {
     Text = "<OrangeQuality:péndulo crono\"Final»>"
@@ -3173,19 +3227,19 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality: Péndulo crono\"Insomnio\">"
   },
   RelicConfig_39302_BattleDesc = {
-    Text = "Cada vez que se causa 4 puntos de daño, se baraja 1 <DerivativeCardKeywords_4:\"inspiración\"> en la pila de robo, máximo 3 veces por turno. Después de liberar exaltación, se juegan y consumen todas las <DerivativeCardKeywords_4:\"inspiración\"> en la pila"
+    Text = "Baraja 1 <DerivativeCardKeywords_4:\"Inspiración\"> en el Mazo de robo por cada 4 golpes, hasta 3 veces por turno. Tras un Exaltar, juega y Agota todas las <DerivativeCardKeywords_4:\"Inspiración\"> del Mazo de robo."
   },
   RelicConfig_39302_Desc = {
-    Text = "Cada vez que se causa 4 puntos de daño, se baraja 1 <DerivativeCardKeywords_4:\"inspiración\"> en la pila de robo, máximo 3 veces por turno. Después de liberar exaltación, se juegan y consumen todas las <DerivativeCardKeywords_4:\"inspiración\"> en la pila"
+    Text = "Baraja 1 <DerivativeCardKeywords_4:\"Inspiración\"> en el Mazo de robo por cada 4 golpes, hasta 3 veces por turno. Tras un Exaltar, juega y Agota todas las <DerivativeCardKeywords_4:\"Inspiración\"> del Mazo de robo."
   },
   RelicConfig_39302_Name = {
     Text = "<OrangeQuality:péndulo crono\"Sueño perdido»>"
   },
   RelicConfig_39303_BattleDesc = {
-    Text = "Cuando la aritmética actual es impar, se considera que tienes [Arg2] puntos de <AlertIconKeywords:alerta> temporal adicionales. Cuando la aritmética actual es par, se considera que tienes [Arg1] puntos de <PowerIconKeywords:fuerza> temporal adicionales y [Arg3] puntos de daño de tentáculos temporal. Por cada creación de oro que poseas, el efecto de esta creación aumenta en un 50%, y por cada criatura maldita que poseas, aumenta en un 80%."
+    Text = "Cuando la aritmética actual es impar, se considera que tienes [Arg2] puntos de alerta temporal adicionales. Cuando la aritmética actual es par, se considera que tienes [Arg1] puntos de <PowerIconKeywords:fuerza> temporal adicionales y [Arg3] puntos de daño de tentáculos temporal. Por cada creación de oro que poseas, el efecto de esta creación aumenta en un 50%, y por cada criatura maldita que poseas, aumenta en un 80%."
   },
   RelicConfig_39303_Desc = {
-    Text = "Cuando la aritmética actual es impar, se considera que tienes [Arg2] puntos adicionales de <AlertIconKeywords:alerta> temporal. Cuando la aritmética actual es par, se considera que tienes [Arg1] puntos adicionales de <PowerIconKeywords:fuerza> temporal y [Arg3] puntos de daño temporal de tentáculos. Por cada creación de oro que poseas, el efecto de esta creación aumenta en un 50%, y por cada criatura maldita que poseas, aumenta en un 80%."
+    Text = "Cuando la aritmética actual es impar, se considera que tienes [Arg2] puntos adicionales de alerta temporal. Cuando la aritmética actual es par, se considera que tienes [Arg1] puntos adicionales de <PowerIconKeywords:fuerza> temporal y [Arg3] puntos de daño temporal de tentáculos. Por cada creación de oro que poseas, el efecto de esta creación aumenta en un 50%, y por cada criatura maldita que poseas, aumenta en un 80%."
   },
   RelicConfig_39303_Name = {
     Text = "<OrangeQuality: Péndulo crono\"Sueño Impactante\">"
@@ -3287,10 +3341,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "El avaro trata a los demás como objetos, obteniendo su placer del sufrimiento ajeno"
   },
   RelicConfig_44608_BattleDesc = {
-    Text = "Al recoger, pierdes permanentemente [Arg1] <PowerIconKeywords:Fuerza>. Cada vez que causas daño, recuperas [Arg2] puntos de vida, hasta 6 veces por turno"
+    Text = "Al recoger, pierdes permanentemente [Arg1] <ExhaustionIconKeywords:Fuerza>. Cada vez que causas daño, recuperas [Arg2] puntos de vida, hasta 6 veces por turno"
   },
   RelicConfig_44608_Desc = {
-    Text = "Al recoger, pierdes permanentemente [Arg1] <PowerIconKeywords:Fuerza>. Cada vez que causas daño, recuperas [Arg2] puntos de vida, hasta 6 veces por turno"
+    Text = "Al recoger, pierdes permanentemente [Arg1] <ExhaustionIconKeywords:Fuerza>. Cada vez que causas daño, recuperas [Arg2] puntos de vida, hasta 6 veces por turno"
   },
   RelicConfig_44608_Name = {
     Text = "<RedQuality:Culpable·Beso de la lamprea>"
@@ -3409,10 +3463,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Todo deseo ha sido dejado atrás"
   },
   RelicConfig_44664_BattleDesc = {
-    Text = "Al recoger, obtienes permanentemente [Arg1] <PowerIconKeywords:Fuerza>. Cada vez que causas daño, recuperas [Arg2] puntos de vida, hasta 6 veces por turno"
+    Text = "Obtén permanentemente [Arg1] de <PowerIconKeywords:FUE> tras recogerlo. Cada vez que se inflija Daño Activo o Daño de tentáculos, cura [Arg2] PV, con un máximo de 6 activaciones por turno."
   },
   RelicConfig_44664_Desc = {
-    Text = "Al recoger, obtienes permanentemente [Arg1] <PowerIconKeywords:Fuerza>. Cada vez que causas daño, recuperas [Arg2] puntos de vida, hasta 6 veces por turno"
+    Text = "Obtén permanentemente [Arg1] de <PowerIconKeywords:FUE> tras recogerlo. Cada vez que se inflija Daño Activo o Daño de tentáculos, cura [Arg2] PV, con un máximo de 6 activaciones por turno."
   },
   RelicConfig_44664_Name = {
     Text = "<OrangeQuality:Bendición: Beso de la lamprea>"
@@ -3472,10 +3526,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality: Péndulo crono\"Equilibrio\">"
   },
   RelicConfig_50489_BattleDesc = {
-    Text = "Tasa crítica y daño crítico aumentan un 100%. Por cada daño causado, la tasa crítica y el daño crítico de todos los despertadores disminuyen un 10%, hasta un máximo del 50%. Por cada daño causado, el envenenamiento y el contraataque en este turno aumentan un 10%, hasta un máximo del 50%"
+    Text = "Probabilidad de Crítico y Daño Crítico +100%. Por cada instancia de Daño Activo o Daño de tentáculos infligida este turno, la Probabilidad de Crítico y el Daño Crítico de todos los Despertados –10%, y el daño infligido de Veneno y Contrataque +10%, hasta 5 acumulaciones."
   },
   RelicConfig_50489_Desc = {
-    Text = "Tasa crítica y daño crítico aumentan un 100%. Por cada daño causado / daño de tentáculo, en este turno: la tasa crítica y el daño crítico de todos los despertadores disminuyen un 10%, hasta un máximo del 50%. El envenenamiento y el contraataque aumentan un 10%, hasta un máximo del 50%"
+    Text = "Probabilidad de Crítico y Daño Crítico +100%. Por cada instancia de Daño Activo o Daño de tentáculos infligida este turno, la Probabilidad de Crítico y el Daño Crítico de todos los Despertados –10%, y el daño infligido de Veneno y Contrataque +10%, hasta 5 acumulaciones."
   },
   RelicConfig_50489_Name = {
     Text = "<OrangeQuality:péndulo crono\"Desplazamiento»>"
@@ -3490,7 +3544,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality:péndulo temporal\"Evolución\">"
   },
   RelicConfig_51687_BattleDesc = {
-    Text = "Las cartas de comando que no son \"golpe\" o \"defensa\" otorgarán 15 puntos de alienación al Despertado correspondiente después de jugarse, siempre que no sean cartas derivadas, activándose hasta 5 veces por turno. La primera vez que se active por turno, la carta jugada será devuelta a la mano."
+    Text = "Las Tarjetas de comando que no son \"golpear\" o \"Defensa\", si la carta no es una carta Derivada, otorgarán 15 puntos de Aliemus al Cuerpo Despertado correspondiente después de Jugar, activándose hasta 5 veces por turno. La primera vez que se active por turno, la carta jugada será devuelta a la mano."
   },
   RelicConfig_51687_Desc = {
     Text = "Las Tarjetas de comando que no son \"golpear\" o \"Defensa\", si la carta no es una carta Derivada, otorgarán 15 puntos de Aliemus al Cuerpo Despertado correspondiente después de Jugar, activándose hasta 5 veces por turno. La primera vez que se active por turno, la carta jugada será devuelta a la mano."
@@ -3781,10 +3835,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality:Batuta de la orquesta>"
   },
   RelicConfig_60723_StoryDesc = {
-    Text = [[
-Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
-
- Conduciendo notas, conduciendo alma, conduciendo destino.]]
+    Text = "La delgada batuta, sin embargo, posee una fuerza más poderosa que la de un garrote. \n Dirigiendo notas, dirigiendo almas, dirigiendo destinos."
   },
   RelicConfig_60724_BattleDesc = {
     Text = "Al comienzo de la batalla, se obtienen los sellos \"vulnerabilidad\" y \"explosión\" y sus sellos avanzados, selecciona los sellos en las cartas"
@@ -3796,7 +3847,7 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:péndulo crono\"Mensaje del director\">"
   },
   RelicConfig_60724_StoryDesc = {
-    Text = "Las palabras del fundador de Mythag resuenan en tus oídos.\n\nQue la llave plateada ilumine tu camino, guardián de Mythag."
+    Text = "Las palabras del fundador de Misaq resuenan en tus oídos.\n\nQue la Llave de Plata ilumine tu camino, guardián de Misaq."
   },
   RelicConfig_60725_BattleDesc = {
     Text = "Al comienzo de la batalla, se obtienen los sellos \"locura\" y \"catalizador\" y sus sellos avanzados, selecciona los sellos en las cartas"
@@ -3808,7 +3859,7 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:péndulo crono\"Mensaje del director\">"
   },
   RelicConfig_60725_StoryDesc = {
-    Text = "Las palabras del fundador de Mythag resuenan en tus oídos.\n\nQue la llave plateada ilumine tu camino, guardián de Mythag."
+    Text = "Las palabras del fundador de Misaq resuenan en tus oídos.\n\nQue la Llave de Plata ilumine tu camino, guardián de Misaq."
   },
   RelicConfig_60726_BattleDesc = {
     Text = "Al comenzar la batalla, recibirás el sello de \"debilidad\" y el sello de \"cálculo\" junto con su sello avanzado, elige los sellos para las cartas"
@@ -3820,7 +3871,7 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:péndulo crono\"Mensaje del director\">"
   },
   RelicConfig_60726_StoryDesc = {
-    Text = "Las palabras del fundador de Mythag resuenan en tus oídos.\n\nQue la llave plateada ilumine tu camino, guardián de Mythag."
+    Text = "Las palabras del fundador de Misaq resuenan en tus oídos.\n\nQue la Llave de Plata ilumine tu camino, guardián de Misaq."
   },
   RelicConfig_60727_BattleDesc = {
     Text = "Al comenzar la batalla, recibirás el sello de \"muralla de hierro\" y el sello de \"habilidad\" junto con su sello avanzado, elige los sellos para las cartas"
@@ -3832,7 +3883,7 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:péndulo crono\"Mensaje del director\">"
   },
   RelicConfig_60727_StoryDesc = {
-    Text = "Las palabras del fundador de Mythag resuenan en tus oídos.\n\nQue la llave plateada ilumine tu camino, guardián de Mythag."
+    Text = "Las palabras del fundador de Misaq resuenan en tus oídos.\n\nQue la Llave de Plata ilumine tu camino, guardián de Misaq."
   },
   RelicConfig_60728_BattleDesc = {
     Text = "Al comienzo de la batalla, se obtienen los sellos \"gestación\" y \"eco\" y sus sellos avanzados, selecciona los sellos en las cartas"
@@ -3844,7 +3895,7 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:péndulo crono\"Mensaje del director\">"
   },
   RelicConfig_60728_StoryDesc = {
-    Text = "Las palabras del fundador de Mythag resuenan en tus oídos.\n\nQue la llave plateada ilumine tu camino, guardián de Mythag."
+    Text = "Las palabras del fundador de Misaq resuenan en tus oídos.\n\nQue la Llave de Plata ilumine tu camino, guardián de Misaq."
   },
   RelicConfig_60729_BattleDesc = {
     Text = "Al comienzo de la batalla, se obtienen los sellos \"destreza\" e \"inspiración\" y sus sellos avanzados, selecciona los sellos en las cartas"
@@ -3856,7 +3907,7 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:péndulo crono\"Mensaje del director\">"
   },
   RelicConfig_60729_StoryDesc = {
-    Text = "Las palabras del fundador de Mythag resuenan en tus oídos.\n\nQue la llave plateada ilumine tu camino, guardián de Mythag."
+    Text = "Las palabras del fundador de Misaq resuenan en tus oídos.\n\nQue la Llave de Plata ilumine tu camino, guardián de Misaq."
   },
   RelicConfig_60730_BattleDesc = {
     Text = "Al comenzar la batalla, recibirás el sello de \"brutalidad\" y el sello de \"agotamiento\" junto con su sello avanzado, elige los sellos para las cartas"
@@ -3868,7 +3919,7 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:péndulo crono\"Mensaje del director\">"
   },
   RelicConfig_60730_StoryDesc = {
-    Text = "Las palabras del fundador de Mythag resuenan en tus oídos.\n\nQue la llave plateada ilumine tu camino, guardián de Mythag."
+    Text = "Las palabras del fundador de Misaq resuenan en tus oídos.\n\nQue la Llave de Plata ilumine tu camino, guardián de Misaq."
   },
   RelicConfig_60731_BattleDesc = {
     Text = "Al comienzo de la batalla, se obtienen 2 sellos de \"conjunto\" y sus sellos avanzados, selecciona los sellos en las cartas"
@@ -3880,7 +3931,7 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:péndulo crono\"Mensaje del director\">"
   },
   RelicConfig_60731_StoryDesc = {
-    Text = "Las palabras del fundador de Mythag resuenan en tus oídos.\n\nQue la llave plateada ilumine tu camino, guardián de Mythag."
+    Text = "Las palabras del fundador de Misaq resuenan en tus oídos.\n\nQue la Llave de Plata ilumine tu camino, guardián de Misaq."
   },
   RelicConfig_60732_BattleDesc = {
     Text = "Al comienzo de la batalla, se obtienen los sellos \"planificación\" y \"espejo\" y sus sellos avanzados, selecciona los sellos en las cartas"
@@ -3892,19 +3943,19 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:péndulo crono\"Mensaje del director\">"
   },
   RelicConfig_60732_StoryDesc = {
-    Text = "Las palabras del fundador de Mythag resuenan en tus oídos.\n\nQue la llave plateada ilumine tu camino, guardián de Mythag."
+    Text = "Las palabras del fundador de Misaq resuenan en tus oídos.\n\nQue la Llave de Plata ilumine tu camino, guardián de Misaq."
   },
   RelicConfig_65376_BattleDesc = {
     Text = "Inicialmente, hay [Arg1] miembros del equipo de investigación. Al comenzar la batalla, coloca 5 cartas de <DerivativeCardKeywords_73:desconfianza> en la biblioteca"
   },
   RelicConfig_65376_Desc = {
-    Text = "Inicialmente, hay [Arg1] miembros del Equipo de Investigación. Al comenzar la batalla, coloca 5 cartas de <DerivativeCardKeywords_73:Sospecha> en la biblioteca."
+    Text = "Inicialmente, hay [Arg1] miembros del equipo de investigación. Al comenzar la batalla, coloca 5 cartas de <DerivativeCardKeywords_73:desconfianza> en la biblioteca"
   },
   RelicConfig_65376_Name = {
     Text = "<OrangeQuality:Expedición Científica>"
   },
   RelicConfig_65376_StoryDesc = {
-    Text = "Las palabras del fundador de Mythag resuenan en tus oídos.\n\nQue la llave plateada ilumine tu camino, guardián de Mythag."
+    Text = "Las palabras del fundador de Misaq resuenan en tus oídos.\n\nQue la Llave de Plata ilumine tu camino, guardián de Misaq."
   },
   RelicConfig_65406_BattleDesc = {
     Text = "Al inicio del turno, obtiene [Arg1] <DerivativeCardKeywords_71:\"Luz Humana Brillante\">.\n<D05EX_Relic:Todo tu esfuerzo valió la pena, casi salvaste al equipo de investigación. Los sobrevivientes te agradecen sinceramente.>"
@@ -4621,10 +4672,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "Es dulce y suave, con aroma a rosas"
   },
   RelicConfig_70728_BattleDesc = {
-    Text = "Usa postura de mar tranquilo para hacer que todos los enemigos pierdan [Arg1] puntos de <ExhaustionIconKeywords: fuerza> temporal, con un tiempo de reutilización de 3 rondas."
+    Text = "Usa la postura Mar en Calma para hacer que todos los enemigos pierdan [Arg1] puntos de <ExhaustionIconKeywords:fuerza> temporal. Tiene un enfriamiento de 3 turnos."
   },
   RelicConfig_70728_Desc = {
-    Text = "Usa postura de mar tranquilo para hacer que todos los enemigos pierdan [Arg1] puntos de <ExhaustionIconKeywords: fuerza> temporal, con un tiempo de reutilización de 3 rondas."
+    Text = "Usa la postura Mar en Calma para hacer que todos los enemigos pierdan [Arg1] puntos de <ExhaustionIconKeywords:fuerza> temporal. Tiene un enfriamiento de 3 turnos."
   },
   RelicConfig_70728_Name = {
     Text = "<OrangeQuality:Extremidad anónima+>"
@@ -4645,10 +4696,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "Se filtra un rojo tenue"
   },
   RelicConfig_70731_BattleDesc = {
-    Text = "Cuando un enemigo te ataca, inflige [Arg1] de Daño Fijo. Este DMG disfruta de un bono de <RetaliateIconKeywords:Contador> del [Arg2]%. Cada enemigo puede activar este efecto hasta 1 vez por turno."
+    Text = "Cuando un enemigo te ataca, inflige [Arg1] de Daño Fijo. Este <FixedDamage:DMG disfruta> de un bono de <RetaliateIconKeywords:Contador> del [Arg2]%. Cada enemigo puede activar este efecto hasta 1 vez por turno."
   },
   RelicConfig_70731_Desc = {
-    Text = "Cuando un enemigo te ataca, inflige Daño Fijo igual al [Arg3]% del PV Max del equipo. Este DMG disfruta de un bono de <RetaliateIconKeywords:Contador> del [Arg2]%. Cada enemigo puede activar este efecto hasta 1 vez por turno."
+    Text = "Cuando un enemigo te ataca, inflige Daño Fijo igual al [Arg3]% del PV Max del equipo. Este <FixedDamage:DMG disfruta> de un bono de <RetaliateIconKeywords:Contador> del [Arg2]%. Cada enemigo puede activar este efecto hasta 1 vez por turno."
   },
   RelicConfig_70731_Name = {
     Text = "<OrangeQuality:Cuchillo ritual perdido+>"
@@ -4705,10 +4756,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "El fin del destino"
   },
   RelicConfig_70736_BattleDesc = {
-    Text = "Usa postura de mar tranquilo para hacer que todos los enemigos pierdan [Arg1] puntos de <ExhaustionIconKeywords: fuerza> temporal, con un tiempo de reutilización de 3 rondas."
+    Text = "Usa la postura Mar en Calma para hacer que todos los enemigos pierdan [Arg1] puntos de <ExhaustionIconKeywords:fuerza> temporal. Tiene un enfriamiento de 3 turnos."
   },
   RelicConfig_70736_Desc = {
-    Text = "Usa postura de mar tranquilo para hacer que todos los enemigos pierdan [Arg1] puntos de <ExhaustionIconKeywords: fuerza> temporal, con un tiempo de reutilización de 3 rondas."
+    Text = "Usa la postura Mar en Calma para hacer que todos los enemigos pierdan [Arg1] puntos de <ExhaustionIconKeywords:fuerza> temporal. Tiene un enfriamiento de 3 turnos."
   },
   RelicConfig_70736_Name = {
     Text = "<WhiteQuality:Extremidad anónima>"
@@ -4921,10 +4972,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "En las risas nocturnas, la silueta de la canoa se desliza libremente sobre el lago"
   },
   RelicConfig_70754_BattleDesc = {
-    Text = "Cada turno, después de usar por primera vez «embriones» directamente, el daño activo causará sangrado equivalente al [Arg1]% del daño infligido durante este turno."
+    Text = "Cada turno, después de usar por primera vez «embriones» directamente, el daño activo causará <BleedingIconKeywords:sangrado> equivalente al [Arg1]% del daño infligido durante este turno."
   },
   RelicConfig_70754_Desc = {
-    Text = "Cada turno, después de usar por primera vez «embriones» directamente, el daño activo causará sangrado equivalente al [Arg1]% del daño infligido durante este turno."
+    Text = "Cada turno, después de usar por primera vez «embriones» directamente, el daño activo causará <BleedingIconKeywords:sangrado> equivalente al [Arg1]% del daño infligido durante este turno."
   },
   RelicConfig_70754_Name = {
     Text = "<WhiteQuality:Guijarro ensangrentado>"
@@ -4933,10 +4984,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "Uno, dos, tres, cuatro, cinco"
   },
   RelicConfig_70755_BattleDesc = {
-    Text = "Cada vez que causas daño, obtienes [Arg1] puntos de <PowerIconKeywords:fuerza> temporal, con un máximo de 15 activaciones por turno."
+    Text = "Obtén [Arg1] de <PowerIconKeywords:FUE> temporal cada vez que se inflija Daño Activo o Daño de tentáculos, hasta 15 veces por turno."
   },
   RelicConfig_70755_Desc = {
-    Text = "Cada vez que causas daño, obtienes [Arg1] puntos de <PowerIconKeywords:fuerza> temporal, con un máximo de 15 activaciones por turno."
+    Text = "Obtén [Arg1] de <PowerIconKeywords:FUE> temporal cada vez que se inflija Daño Activo o Daño de tentáculos, hasta 15 veces por turno."
   },
   RelicConfig_70755_Name = {
     Text = "<OrangeQuality:Ágata enredada+>"
@@ -5041,10 +5092,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "Un candado grueso y sólido, difícil de abrir sin llave.\nClaro, para un ladrón maestro no es nada"
   },
   RelicConfig_70764_BattleDesc = {
-    Text = "Cuando un enemigo te ataca, inflige [Arg1] de Daño Fijo. Este DMG disfruta de un bono de <RetaliateIconKeywords:Contador> del [Arg2]%. Cada enemigo puede activar este efecto hasta 1 vez por turno."
+    Text = "Cuando un enemigo te ataca, inflige [Arg1] de Daño Fijo. Este <FixedDamage:DMG disfruta> de un bono de <RetaliateIconKeywords:Contador> del [Arg2]%. Cada enemigo puede activar este efecto hasta 1 vez por turno."
   },
   RelicConfig_70764_Desc = {
-    Text = "Cuando un enemigo te ataca, inflige Daño Fijo igual al [Arg3]% del PV Max del equipo. Este DMG disfruta de un bono de <RetaliateIconKeywords:Contador> del [Arg2]%. Cada enemigo puede activar este efecto hasta 1 vez por turno."
+    Text = "Cuando un enemigo te ataca, inflige Daño Fijo igual al [Arg3]% del PV Max del equipo. Este <FixedDamage:DMG disfruta> de un bono de <RetaliateIconKeywords:Contador> del [Arg2]%. Cada enemigo puede activar este efecto hasta 1 vez por turno."
   },
   RelicConfig_70764_Name = {
     Text = "<WhiteQuality:Cuchillo ritual perdido>"
@@ -5053,10 +5104,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "Daga de hoja curva, comúnmente usada en rituales"
   },
   RelicConfig_70765_BattleDesc = {
-    Text = "Cada vez que causas daño, obtienes [Arg1] puntos de <PowerIconKeywords:fuerza> temporal, con un máximo de 15 activaciones por turno."
+    Text = "Obtén [Arg1] de <PowerIconKeywords:FUE> temporal cada vez que se inflija Daño Activo o Daño de tentáculos, hasta 15 veces por turno."
   },
   RelicConfig_70765_Desc = {
-    Text = "Cada vez que causas daño, obtienes [Arg1] puntos de <PowerIconKeywords:fuerza> temporal, con un máximo de 15 activaciones por turno."
+    Text = "Obtén [Arg1] de <PowerIconKeywords:FUE> temporal cada vez que se inflija Daño Activo o Daño de tentáculos, hasta 15 veces por turno."
   },
   RelicConfig_70765_Name = {
     Text = "<WhiteQuality:Ágata>"
@@ -5101,10 +5152,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "Ha transmitido innumerables secretos, ya sean voluntarios o forzados"
   },
   RelicConfig_70769_BattleDesc = {
-    Text = "Cada turno, después de usar por primera vez «embriones» directamente, el daño activo causará sangrado equivalente al [Arg1]% del daño infligido durante este turno."
+    Text = "Cada turno, después de usar por primera vez «embriones» directamente, el daño activo causará <BleedingIconKeywords:sangrado> equivalente al [Arg1]% del daño infligido durante este turno."
   },
   RelicConfig_70769_Desc = {
-    Text = "Cada turno, después de usar por primera vez «embriones» directamente, el daño activo causará sangrado equivalente al [Arg1]% del daño infligido durante este turno."
+    Text = "Cada turno, después de usar por primera vez «embriones» directamente, el daño activo causará <BleedingIconKeywords:sangrado> equivalente al [Arg1]% del daño infligido durante este turno."
   },
   RelicConfig_70769_Name = {
     Text = "<OrangeQuality:Guijarro ensangrentado+>"
@@ -5149,10 +5200,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "Una billetera de cuero marcada con el emblema de la Universidad de Mitag.  \nAhora está vacía, sin nada dentro"
   },
   RelicConfig_70774_BattleDesc = {
-    Text = "Los primeros cinco daños causados en cada turno aumentan en [Arg1]%."
+    Text = "Aumenta las primeras cinco instancias de Daño Activo o Daño de tentáculos infligidas cada turno en un [Arg1]%."
   },
   RelicConfig_70774_Desc = {
-    Text = "Los primeros cinco daños causados en cada turno aumentan en [Arg1]%."
+    Text = "Aumenta las primeras cinco instancias de Daño Activo o Daño de tentáculos infligidas cada turno en un [Arg1]%."
   },
   RelicConfig_70774_Name = {
     Text = "<WhiteQuality:Corrector de visión>"
@@ -5173,10 +5224,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "No se puede identificar el líquido contaminado"
   },
   RelicConfig_70777_BattleDesc = {
-    Text = "Después de jugar 4 cartas de comando pertenecientes a Despertados diferentes en un mismo turno, todos los Despertados obtienen [Arg1] puntos de aliemus, con un enfriamiento de 3 turnos."
+    Text = "Después de Jugar consecutivamente Tarjetas de comando de 4 Cuerpo Despertados diferentes en el mismo turno, todos los Cuerpo Despertados obtienen [Arg1] puntos de Alienación. Tiempo de enfriamiento: 3 turnos."
   },
   RelicConfig_70777_Desc = {
-    Text = "Después de jugar 4 cartas de comando pertenecientes a Despertados diferentes en un mismo turno, todos los Despertados obtienen [Arg1] puntos de aliemus, con un enfriamiento de 3 turnos."
+    Text = "Después de Jugar consecutivamente Tarjetas de comando de 4 Cuerpo Despertados diferentes en el mismo turno, todos los Cuerpo Despertados obtienen [Arg1] puntos de Alienación. Tiempo de enfriamiento: 3 turnos."
   },
   RelicConfig_70777_Name = {
     Text = "<WhiteQuality:Velo del dios sin nombre>"
@@ -5245,10 +5296,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "El doctor de anatomía nunca ve a mujeres hermosas, solo un costal de huesos, nervios inflamados por enfermedades, músculos y tejidos"
   },
   RelicConfig_70783_BattleDesc = {
-    Text = "Los primeros cinco daños causados en cada turno aumentan en [Arg1]%."
+    Text = "Aumenta las primeras cinco instancias de Daño Activo o Daño de tentáculos infligidas cada turno en un [Arg1]%."
   },
   RelicConfig_70783_Desc = {
-    Text = "Los primeros cinco daños causados en cada turno aumentan en [Arg1]%."
+    Text = "Aumenta las primeras cinco instancias de Daño Activo o Daño de tentáculos infligidas cada turno en un [Arg1]%."
   },
   RelicConfig_70783_Name = {
     Text = "<OrangeQuality:Corrector de visión+>"
@@ -5269,10 +5320,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "A diferencia del destino cambiante, las estrellas tienen sus propias leyes"
   },
   RelicConfig_70785_BattleDesc = {
-    Text = "Después de jugar 4 cartas de comando pertenecientes a Despertados diferentes en un mismo turno, todos los Despertados obtienen [Arg1] puntos de aliemus, con un enfriamiento de 3 turnos."
+    Text = "Después de Jugar consecutivamente Tarjetas de comando de 4 Cuerpo Despertados diferentes en el mismo turno, todos los Cuerpo Despertados obtienen [Arg1] puntos de Alienación. Tiempo de enfriamiento: 3 turnos."
   },
   RelicConfig_70785_Desc = {
-    Text = "Después de jugar 4 cartas de comando pertenecientes a Despertados diferentes en un mismo turno, todos los Despertados obtienen [Arg1] puntos de aliemus, con un enfriamiento de 3 turnos."
+    Text = "Después de Jugar consecutivamente Tarjetas de comando de 4 Cuerpo Despertados diferentes en el mismo turno, todos los Cuerpo Despertados obtienen [Arg1] puntos de Alienación. Tiempo de enfriamiento: 3 turnos."
   },
   RelicConfig_70785_Name = {
     Text = "<OrangeQuality:Velo del Dios Desconocido+>"
@@ -5605,7 +5656,7 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:Imagen Dimensional·Liz>"
   },
   RelicConfig_71241_BattleDesc = {
-    Text = "Al comienzo del turno, Helot-catena obtiene [Arg1] puntos de aliemus. El daño activo de Helot-catena aplica [Arg2]% de <BleedingIconKeywords:sangrando>, e inflige sangrado equivalente al daño sobrante a los otros enemigos al matar a uno."
+    Text = "Al comienzo del turno, Helot-catena obtiene [Arg1] puntos de aliemus. El daño activo de Helot-catena aplica [Arg2]% de sangrando, e inflige sangrado equivalente al daño sobrante a los otros enemigos al matar a uno."
   },
   RelicConfig_71241_Desc = {
     Text = "Al comienzo del turno, Helot: Catena obtiene [Arg1] puntos de Aliemus. El Daño Activo de Helot: Catena aplica [Arg2]% de Sangrar, e inflige Sangrar equivalente al daño sobrante a los otros enemigos al matar a uno."
@@ -5722,10 +5773,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:Imagen Dimensional·Fient>"
   },
   RelicConfig_71254_BattleDesc = {
-    Text = "Al comenzar el turno, Tawil obtiene [Arg1] puntos de aliemus. Si durante el mismo turno se juegan [Arg2] cartas de comando de Tawil, se añade 1 carta \"llave de plata de luz\" a la mano. Tiene un tiempo de enfriamiento de [Arg3] turnos."
+    Text = "Al inicio del turno, Tawil obtiene [Arg1] de Alienación. Si se juegan [Arg2] Tarjetas de comando de Tawil en un solo turno, añade 1 <DerivativeCardKeywords_67:«Luz del Alba de la Llave de Plata»> a la mano. Tiempo de recarga: [Arg3] turnos."
   },
   RelicConfig_71254_Desc = {
-    Text = "Al comenzar el turno, Tawil obtiene [Arg1] puntos de aliemus. Si durante el mismo turno se juegan [Arg2] cartas de comando de Tawil, se añade 1 carta \"llave de plata de luz\" a la mano. Tiene un tiempo de enfriamiento de [Arg3] turnos."
+    Text = "Al inicio del turno, Tawil obtiene [Arg1] de Alienación. Si se juegan [Arg2] Tarjetas de comando de Tawil en un solo turno, añade 1 <DerivativeCardKeywords_67:«Luz del Alba de la Llave de Plata»> a la mano. Tiempo de recarga: [Arg3] turnos."
   },
   RelicConfig_71254_Name = {
     Text = "<OrangeQuality:Imagen Dimensional·Tavi>"
@@ -5767,10 +5818,10 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:Imagen Dimensional de Uwahasi>"
   },
   RelicConfig_71259_BattleDesc = {
-    Text = "Al comienzo del turno, Eigis obtiene [Arg1] puntos de locura. Cuando Eigis causa daño a un enemigo con <VulnerabilityIconKeywords:vulnerable>, también le roba [Arg2] puntos de fuerza temporal, activándose como máximo [Arg3] veces por turno."
+    Text = "Al comienzo del turno, Eigis obtiene [Arg1] puntos de locura. Cuando Eigis causa daño a un enemigo con vulnerable, también le roba [Arg2] puntos de fuerza temporal, activándose como máximo [Arg3] veces por turno."
   },
   RelicConfig_71259_Desc = {
-    Text = "Al comienzo del turno, Eigis obtiene [Arg1] puntos de locura. Cuando Eigis causa daño a un enemigo con <VulnerabilityIconKeywords:vulnerable>, también le roba [Arg2] puntos de fuerza temporal, activándose como máximo [Arg3] veces por turno."
+    Text = "Al comienzo del turno, Eigis obtiene [Arg1] puntos de locura. Cuando Eigis causa daño a un enemigo con vulnerable, también le roba [Arg2] puntos de fuerza temporal, activándose como máximo [Arg3] veces por turno."
   },
   RelicConfig_71259_Name = {
     Text = "<OrangeQuality:Imagen Dimensional·Aegis>"
@@ -5794,19 +5845,19 @@ Una delgada batuta de conductor, pero posee una fuerza mayor que una palanca.
     Text = "<OrangeQuality:Imagen Dimensional de Falos>"
   },
   RelicConfig_71262_BattleDesc = {
-    Text = "Al comenzar el turno, Pandia obtiene [Arg1] puntos de aliemus. Tras liberar la exhalación de aliemus, obtiene un <RetaliateIconKeywords:contraataque> permanente equivalente al [Arg2]% del contraataque temporal."
+    Text = "Al comenzar el turno, Pandia obtiene [Arg1] puntos de aliemus. Tras liberar la exhalación de aliemus, obtiene un contraataque permanente equivalente al [Arg2]% del contraataque temporal."
   },
   RelicConfig_71262_Desc = {
-    Text = "Al comenzar el turno, Pandia obtiene [Arg1] puntos de aliemus. Tras liberar la exhalación de aliemus, obtiene un <RetaliateIconKeywords:contraataque> permanente equivalente al [Arg2]% del contraataque temporal."
+    Text = "Al comenzar el turno, Pandia obtiene [Arg1] puntos de aliemus. Tras liberar la exhalación de aliemus, obtiene un contraataque permanente equivalente al [Arg2]% del contraataque temporal."
   },
   RelicConfig_71262_Name = {
     Text = "<OrangeQuality:Imagen Dimensional · Pandia>"
   },
   RelicConfig_71263_BattleDesc = {
-    Text = "Al inicio del turno, Lily gana [Arg1] Aliemus. El límite de Resistir de Lily aumenta un 100%. Cuando libera \"Flor sobre limo\" o \"Golpe para proteger,\" recupera el 8% de Vida de las acumulaciones de \"Resistir.\""
+    Text = "Al inicio del turno, Lily obtiene [Arg1] puntos de Alienación. El límite de Paciencia de Lily aumenta en 100%. Al liberar \"Flor inmortal sobre limo\" o \"Huelga para proteger\", Lily recupera PV equivalentes al 8% de las Acumulaciones de \"Paciencia\"."
   },
   RelicConfig_71263_Desc = {
-    Text = "Al inicio del turno, Lily gana [Arg1] Aliemus. El límite de Resistir de Lily aumenta un 100%. Cuando libera \"Flor sobre limo\" o \"Golpe para proteger,\" recupera el 8% de Vida de las acumulaciones de \"Resistir.\""
+    Text = "Al inicio del turno, Lily obtiene [Arg1] puntos de Alienación. El límite de Paciencia de Lily aumenta en 100%. Al liberar \"Flor inmortal sobre limo\" o \"Huelga para proteger\", Lily recupera PV equivalentes al 8% de las Acumulaciones de \"Paciencia\"."
   },
   RelicConfig_71263_Name = {
     Text = "<OrangeQuality:Imagen Dimensional - Lili>"
@@ -6141,22 +6192,22 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality:Imagen Dimensional de Agripa>"
   },
   RelicConfig_84113_BattleDesc = {
-    Text = "Al inicio del turno, Caraboo obtiene [Arg1] Alienación. Las cartas de \"Bendición\" de Caraboo ofrecen 1 opción más al ser <FaxianKeywords:descubiertas>. El Exaltar de Caraboo inflige Acumulaciones de Corrosión iguales a la cantidad de daño infligido."
+    Text = "Al inicio del turno, Caraboo obtiene [Arg1] Alienación. Las cartas de <DerivativeCardKeywords_152:Bendición> de Caraboo ofrecen 1 opción adicional al ser <FaxianKeywords:descubiertas>. Por cada instancia de daño infligido por Exaltar, inflige Acumulaciones de <Corrosion:Corrosión> iguales al daño infligido tras concluir Exaltar."
   },
   RelicConfig_84113_Desc = {
-    Text = "Al inicio del turno, Caraboo obtiene [Arg1] Alienación. Las cartas de \"Bendición\" de Caraboo ofrecen 1 opción más al ser <FaxianKeywords:descubiertas>. El Exaltar de Caraboo inflige Acumulaciones de Corrosión iguales a la cantidad de daño infligido."
+    Text = "Al inicio del turno, Caraboo obtiene [Arg1] Alienación. Las cartas de <DerivativeCardKeywords_152:Bendición> de Caraboo ofrecen 1 opción adicional al ser <FaxianKeywords:descubiertas>. Por cada instancia de daño infligido por Exaltar, inflige Acumulaciones de <Corrosion:Corrosión> iguales al daño infligido tras concluir Exaltar."
   },
   RelicConfig_84113_Name = {
     Text = "<OrangeQuality:Imagen Dimensional: Caraboo>"
   },
   RelicConfig_84114_BattleDesc = {
-    Text = "Al inicio del turno, Pikeman gana [Arg1] Aliemus. Cada vez que se gana una acumulación de \"Inspiración,\" reduce aleatoriamente el agotamiento aritmético de 1 carta de mano por 1 este turno. Cuando Pikeman agote una \"Inspiración,\" todos los Despertadores ganan [Arg2] puntos de Aliemus."
+    Text = "Al comenzar el turno, Pickman obtiene [Arg1] puntos de Aliemus. Por cada Acumulación de \"creatividad\" obtenida, reduce aleatoriamente el Coste de Aritmética de 1 Carta en la Mano en 1 durante este turno. Cuando Pickman consume \"creatividad\", todos los Cuerpos Despertados obtienen adicionalmente [Arg2] puntos de Aliemus."
   },
   RelicConfig_84114_Desc = {
-    Text = "Al inicio del turno, Pikeman gana [Arg1] Aliemus. Cada vez que se gana una acumulación de \"Inspiración,\" reduce aleatoriamente el agotamiento aritmético de 1 carta de mano por 1 este turno. Cuando Pikeman agote una \"Inspiración,\" todos los Despertadores ganan [Arg2] puntos de Aliemus."
+    Text = "Al comenzar el turno, Pickman obtiene [Arg1] puntos de Aliemus. Por cada Acumulación de \"creatividad\" obtenida, reduce aleatoriamente el Coste de Aritmética de 1 Carta en la Mano en 1 durante este turno. Cuando Pickman consume \"creatividad\", todos los Cuerpos Despertados obtienen adicionalmente [Arg2] puntos de Aliemus."
   },
   RelicConfig_84114_Name = {
-    Text = "<OrangeQuality:Imagen Dimensional·Pikeman>"
+    Text = "<OrangeQuality:Imagen Dimensional: Pickman>"
   },
   RelicConfig_84116_BattleDesc = {
     Text = "Al comenzar el turno, Erika obtiene [Arg1] puntos de locura. Cuando Erika juega [Arg2] cartas de comando en un mismo turno, obtiene 2 puntos de aritmética y aumenta en 1 el bono de poder y alerta aplicado a \"Explosión electromagnética\" en esta batalla."
@@ -6168,13 +6219,13 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality:Imagen Dimensional: Erika>"
   },
   RelicConfig_84117_BattleDesc = {
-    Text = "Al comienzo de la ronda, Murphy: fauxborn gana [Arg1] locura. \"Vals Espiral\" se activa 3 veces cada 3 liberaciones."
+    Text = "Al comenzar el turno, Murphy: Falso Engendro obtiene [Arg1] puntos de Aliemus. \"Danza Circular de Luo Yan\" se activa 3 veces cada 3.ª vez que se Juega."
   },
   RelicConfig_84117_Desc = {
-    Text = "Al comienzo de la ronda, Murphy: fauxborn gana [Arg1] locura. \"Vals Espiral\" se activa 3 veces cada 3 liberaciones."
+    Text = "Al comenzar el turno, Murphy: Falso Engendro obtiene [Arg1] puntos de Aliemus. \"Danza Circular de Luo Yan\" se activa 3 veces cada 3.ª vez que se Juega."
   },
   RelicConfig_84117_Name = {
-    Text = "<OrangeQuality:imagen dimensional: murphy: fauxborn>"
+    Text = "<OrangeQuality:Imagen Dimensional: Murphy: Falso Engendro>"
   },
   RelicConfig_84118_BattleDesc = {
     Text = "Al inicio del turno, Casiah obtiene [Arg1] puntos de locura. Cada vez que roba una carta, Casiah obtiene [Arg2] puntos adicionales de locura. Cuando Casiah libera su exaltación, todos los enemigos pierden [Arg3] puntos de fuerza."
@@ -6184,15 +6235,6 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
   },
   RelicConfig_84118_Name = {
     Text = "<OrangeQuality:Imagen Dimensional de Cassia>"
-  },
-  RelicConfig_84119_BattleDesc = {
-    Text = "Al comienzo del turno, Murphy obtiene [Arg1] puntos de locura. El \"golpe\" y la \"defensa\" de Murphy pueden convertir el [Arg2]% del \"sacrificio\" en daño de tentáculo temporal, pero solo pueden activarse una vez por turno."
-  },
-  RelicConfig_84119_Desc = {
-    Text = "Al comienzo del turno, Murphy obtiene [Arg1] puntos de locura. El \"golpe\" y la \"defensa\" de Murphy pueden convertir el [Arg2]% del \"sacrificio\" en daño de tentáculo temporal, pero solo pueden activarse una vez por turno."
-  },
-  RelicConfig_84119_Name = {
-    Text = "<OrangeQuality:Imagen Dimensional·Murphy>"
   },
   RelicConfig_84121_BattleDesc = {
     Text = "Aracne obtiene [Arg1] puntos de Aliemus al inicio del turno. \"golpear\" y \"defensa\" activan inmediatamente 1 vez Buscar: \"Hilos infinitos\", como máximo 1 vez por turno cada uno."
@@ -6213,13 +6255,13 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality:Imagen Dimensional·Turú>"
   },
   RelicConfig_84123_BattleDesc = {
-    Text = "Al comienzo de la ronda, Pollux gana [Arg1] aliemus. Al inicio de la batalla, gana 1 \"Corazón Sagrado\", el \"Corazón Sagrado\" hará que todos los enemigos sean vulnerables en la 3ª consumo, y causará 2 veces daño."
+    Text = "Al inicio del turno, Pollux obtiene [Arg1] puntos de Aliemus. Al comenzar la batalla, obtiene 1 \"Sagrado Corazón\". Al agotarse en su 3.er uso, \"Sagrado Corazón\" inflige Vulnerable a todos los enemigos y causa Daño dos veces."
   },
   RelicConfig_84123_Desc = {
-    Text = "Al comienzo de la ronda, Pollux gana [Arg1] aliemus. Al inicio de la batalla, gana 1 \"Corazón Sagrado\", el \"Corazón Sagrado\" hará que todos los enemigos sean vulnerables en la 3ª consumo, y causará 2 veces daño."
+    Text = "Al inicio del turno, Pollux obtiene [Arg1] puntos de Aliemus. Al comenzar la batalla, obtiene 1 \"Sagrado Corazón\". Al agotarse en su 3.er uso, \"Sagrado Corazón\" inflige Vulnerable a todos los enemigos y causa Daño dos veces."
   },
   RelicConfig_84123_Name = {
-    Text = "<OrangeQuality:Imagen Dimensional·Póllux>"
+    Text = "<OrangeQuality:Imagen Dimensional: Pollux>"
   },
   RelicConfig_84124_BattleDesc = {
     Text = "Al inicio del turno, Hameln obtiene [Arg1] puntos de aliemus. El costo de aritmética de \"Obertura del Alma\" se reduce en [Arg2], y el número básico de daño aumenta en [Arg3]."
@@ -6237,7 +6279,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Al inicio del turno, Katie Gula obtiene [Arg1] puntos de Aliemus. Tras acumular 10 Acumulaciones de \"llama viva\", se roba inmediatamente 1 Tarjeta de comando de Katie Gula y se le otorgan 3 Acumulaciones de \"llama viva\". Este efecto no acumulará más durante el resto de este turno."
   },
   RelicConfig_84125_Name = {
-    Text = "<OrangeQuality:Imagen Dimensional·Katie Gula>"
+    Text = "<OrangeQuality:Imagen Dimensional: Katie Gula>"
   },
   RelicConfig_84126_BattleDesc = {
     Text = "Al comenzar el turno, Castor obtiene [Arg1] puntos de locura. Al iniciar la batalla, coloca 2 cartas \"pluma negra\" en tu mano y, tras jugar por primera vez una carta \"pluma negra\" en el turno, obtén [Arg2] puntos de fuerza temporales."
@@ -6279,10 +6321,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Solución de sangre corrupta con hipercuerda"
   },
   RelicConfig_89646_BattleDesc = {
-    Text = "Al inicio del turno, obtén 250 puntos de energía-s de llave de plata. \n Después de usar el Despertar de la Llave de Plata, coloca 1 carta \"Destello de llave de plata\" en tu mano. \n Al inicio de cada turno, descubre el apoyo de 1 Despertado."
+    Text = "Al inicio del turno, obtén 250 puntos de energía-s de llave de plata. \n Después de usar el Despertar de la Llave de Plata, coloca 1 carta <DerivativeCardKeywords_129:\"Destello de llave de plata\"> en tu mano. \n Al inicio de cada turno, descubre el apoyo de 1 Despertado."
   },
   RelicConfig_89646_Desc = {
-    Text = "Al inicio del turno, obtén 250 puntos de energía-s de llave de plata. \n Después de usar el Despertar de la Llave de Plata, coloca 1 carta \"Destello de llave de plata\" en tu mano. \n Al inicio de cada turno, descubre el apoyo de 1 Despertado."
+    Text = "Al inicio del turno, obtén 250 puntos de energía-s de llave de plata. \n Después de usar el Despertar de la Llave de Plata, coloca 1 carta <DerivativeCardKeywords_129:\"Destello de llave de plata\"> en tu mano. \n Al inicio de cada turno, descubre el apoyo de 1 Despertado."
   },
   RelicConfig_89646_Name = {
     Text = "Tratamiento de evolución integrada"
@@ -6318,37 +6360,37 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Incitación en el momento del nacimiento del Hijo Pálido.\nCuidado, están a punto de llegar."
   },
   RelicConfig_94695_BattleDesc = {
-    Text = "Después de que un Despertador es asesinado, otros aliados ganan [Arg1] <StrongEffectKeywords: Efecto Fuerte>, este efecto solo puede ser activado una vez para cada Despertador."
+    Text = "Cuando un Cuerpo Despertado es eliminado, otros aliados obtienen [Arg1] <StrongEffectKeywords:Amplificación>. Este efecto solo puede activarse una vez por cada Cuerpo Despertado."
   },
   RelicConfig_94695_Desc = {
-    Text = "Después de que un Despertador es asesinado, otros aliados ganan [Arg1] <StrongEffectKeywords: Efecto Fuerte>, este efecto solo puede ser activado una vez para cada Despertador."
+    Text = "Cuando un Cuerpo Despertado es eliminado, otros aliados obtienen [Arg1] <StrongEffectKeywords:Amplificación>. Este efecto solo puede activarse una vez por cada Cuerpo Despertado."
   },
   RelicConfig_94695_Name = {
     Text = "<OrangeQuality:Ceniza Ardiente de la Estrella Negra>"
   },
   RelicConfig_94696_BattleDesc = {
-    Text = "Tras comenzar la batalla, el límite inicial de aritmética aumenta en +[Arg1]."
+    Text = "Tras comenzar la batalla, coloca [Arg1] <PVPDerivativeCardKeywords_21:\"Abrazo carcomedor de huesos\"> en la mano."
   },
   RelicConfig_94696_Desc = {
-    Text = "Tras comenzar la batalla, el límite inicial de aritmética aumenta en +[Arg1]."
+    Text = "Tras comenzar la batalla, coloca [Arg1] <PVPDerivativeCardKeywords_21:\"Abrazo carcomedor de huesos\"> en la mano."
   },
   RelicConfig_94696_Name = {
     Text = "<OrangeQuality:Inyector activo>"
   },
   RelicConfig_94697_BattleDesc = {
-    Text = "Al final del turno, descarta toda la mano y roba el número correspondiente de cartas."
+    Text = "Al final del turno, descarta toda tu mano y roba la misma cantidad de cartas."
   },
   RelicConfig_94697_Desc = {
-    Text = "Al final del turno, descarta toda la mano y roba el número correspondiente de cartas."
+    Text = "Al final del turno, descarta toda tu mano y roba la misma cantidad de cartas."
   },
   RelicConfig_94697_Name = {
     Text = "<OrangeQuality:Campana de seducción>"
   },
   RelicConfig_94698_BattleDesc = {
-    Text = "Después de que comience la batalla, coloca [Arg1] <PVPDerivativeCardKeywords_22:Golpea Último, Golpea Mejor> y <PVPDerivativeCardKeywords_23:Voces en Tu Cabeza> en el mazo de robo."
+    Text = "Después de que comience la batalla, coloca [Arg1] cartas de\"<PVPDerivativeCardKeywords_22:Golpea al último, golpea mejor>\"y\"<PVPDerivativeCardKeywords_23:Voces en tu cabeza>\"en el mazo de robo."
   },
   RelicConfig_94698_Desc = {
-    Text = "Después de que comience la batalla, coloca [Arg1] <PVPDerivativeCardKeywords_22:Golpea Último, Golpea Mejor> y <PVPDerivativeCardKeywords_23:Voces en Tu Cabeza> en el mazo de robo."
+    Text = "Después de que comience la batalla, coloca [Arg1] cartas de\"<PVPDerivativeCardKeywords_22:Golpea al último, golpea mejor>\"y\"<PVPDerivativeCardKeywords_23:Voces en tu cabeza>\"en el mazo de robo."
   },
   RelicConfig_94698_Name = {
     Text = "<OrangeQuality:Artefacto de Alfonso>"
@@ -6375,10 +6417,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<OrangeQuality:Imagen Dimensional de Dursain>"
   },
   RelicConfig_96652_BattleDesc = {
-    Text = "Al comienzo del turno, otorga a 1 carta de comando en mano el efecto de \"<BurningKeywords2:Quemadura>\" y acumula 1 capa de \"<Heat:Llama Oscura>\". Una vez que \"<Heat:Llama Oscura>\" alcanza 3 capas, coloca una carta de \"<Overload:Llama Infinita>\" en tu mano."
+    Text = "Al inicio del turno, aplica <BurningKeywords2:Quemar> a 1 Tarjeta de comando en la Mano y obtén 1 Acumulación de <Heat:Llama Oscura>. Cuando <Heat:Llama Oscura> alcance 3 Acumulaciones, añade 1 <Overload:Llamas infinitas> a la Mano."
   },
   RelicConfig_96652_Desc = {
-    Text = "Al comienzo del turno, otorga a 1 carta de comando en mano el efecto de \"<BurningKeywords2:Quemadura>\" y acumula 1 capa de \"<Heat:Llama Oscura>\". Una vez que \"<Heat:Llama Oscura>\" alcanza 3 capas, coloca una carta de \"<Overload:Llama Infinita>\" en tu mano."
+    Text = "Al inicio del turno, aplica <BurningKeywords2:Quemar> a 1 Tarjeta de comando en la Mano y obtén 1 Acumulación de <Heat:Llama Oscura>. Cuando <Heat:Llama Oscura> alcance 3 Acumulaciones, añade 1 <Overload:Llamas infinitas> a la Mano."
   },
   RelicConfig_96652_Name = {
     Text = "Llama Oscura"
@@ -6435,10 +6477,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Hoy, olvidaremos el miedo, olvidaremos el dolor, y solo disfrutaremos de la fiesta."
   },
   RelicConfig_98274_BattleDesc = {
-    Text = "Límite de cartas en mano +1, al comenzar la batalla obtén \"<DerivativeCardKeywords_116:Paleta>\". \nAl inicio del turno, obtén 1 \"<PrimaryColor:Primario>\" y haz que 2 Tarjetas de comando obtengan aleatoriamente \"<ColorInkKeywords:Pintar>\". Después de jugar una carta \"<ColorInkKeywords:Pintar>\", obtén 1 \"<PrimaryColor:Primario>\" en orden. \nLos \"<PrimaryColor:Primario>\" utilizados se registrarán en la \"<DerivativeCardKeywords_116:Paleta>\". Si hay 2 tipos diferentes de \"<PrimaryColor:Primario>\" en la \"<DerivativeCardKeywords_116:Paleta>\", se otorgará un efecto de bonificación continua. \nSi hay 3 tipos diferentes de \"<PrimaryColor:Primario>\" en la \"<DerivativeCardKeywords_116:Paleta>\", inmediatamente todos los enemigos pierden el 5% de su PV Max, y se vacía la \"<DerivativeCardKeywords_116:Paleta>\".\n\n."
+    Text = "Límite de cartas en mano +1, al comenzar la batalla obtén «<DerivativeCardKeywords_116:Paleta>». \nAl inicio del turno, obtén 1 «<PrimaryColor:Primario>» y haz que 2 Tarjetas de comando obtengan aleatoriamente «<ColorInkKeywords:Pintar>». Después de jugar una carta «<ColorInkKeywords:Pintar>», obtén 1 «<PrimaryColor:Primario>» en orden. \nLos «<PrimaryColor:Primario>» utilizados se registrarán en la «<DerivativeCardKeywords_116:Paleta>». Si hay 2 tipos diferentes de «<PrimaryColor:Primario>» en la «<DerivativeCardKeywords_116:Paleta>», se otorgará un efecto de bonificación continua. \nPaleta con 3 tipos diferentes de «<PrimaryColor:Primario>», inmediatamente todos los enemigos pierden el 5% de su PV Max, y se vacía la «<DerivativeCardKeywords_116:Paleta>»."
   },
   RelicConfig_98274_Desc = {
-    Text = "Límite de cartas en mano +1, al comenzar la batalla obtén \"<DerivativeCardKeywords_116:Paleta>\". \nAl inicio del turno, obtén 1 \"<PrimaryColor:Primario>\" y haz que 2 Tarjetas de comando obtengan aleatoriamente \"<ColorInkKeywords:Pintar>\". Después de jugar una carta \"<ColorInkKeywords:Pintar>\", obtén 1 \"<PrimaryColor:Primario>\" en orden. \nLos \"<PrimaryColor:Primario>\" utilizados se registrarán en la \"<DerivativeCardKeywords_116:Paleta>\". Si hay 2 tipos diferentes de \"<PrimaryColor:Primario>\" en la \"<DerivativeCardKeywords_116:Paleta>\", se otorgará un efecto de bonificación continua. \nSi hay 3 tipos diferentes de \"<PrimaryColor:Primario>\" en la \"<DerivativeCardKeywords_116:Paleta>\", inmediatamente todos los enemigos pierden el 5% de su PV Max, y se vacía la \"<DerivativeCardKeywords_116:Paleta>\".\n\n."
+    Text = "Límite de cartas en mano +1, al comenzar la batalla obtén «<DerivativeCardKeywords_116:Paleta>». \nAl inicio del turno, obtén 1 «<PrimaryColor:Primario>» y haz que 2 Tarjetas de comando obtengan aleatoriamente «<ColorInkKeywords:Pintar>». Después de jugar una carta «<ColorInkKeywords:Pintar>», obtén 1 «<PrimaryColor:Primario>» en orden. \nLos «<PrimaryColor:Primario>» utilizados se registrarán en la «<DerivativeCardKeywords_116:Paleta>». Si hay 2 tipos diferentes de «<PrimaryColor:Primario>» en la «<DerivativeCardKeywords_116:Paleta>», se otorgará un efecto de bonificación continua. \nPaleta con 3 tipos diferentes de «<PrimaryColor:Primario>», inmediatamente todos los enemigos pierden el 5% de su PV Max, y se vacía la «<DerivativeCardKeywords_116:Paleta>»."
   },
   RelicConfig_98274_Name = {
     Text = "Paleta de Fenómenos Anómalos"
@@ -6483,10 +6525,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Pensamientos cuantificados"
   },
   RelicConfig_98370_BattleDesc = {
-    Text = "Al comenzar la batalla, causa [Arg1] capas de <WeaknessIconKeywords:debilidad> y <VulnerabilityIconKeywords:vulnerabilidad> a todos los enemigos. Este efecto también se activa después de \"Aniquilación\", pero tiene un enfriamiento de 3 turnos."
+    Text = "Al comenzar la batalla, causa [Arg1] capas de debilidad y vulnerabilidad a todos los enemigos. Este efecto también se activa después de \"Aniquilación\", pero tiene un enfriamiento de 3 turnos."
   },
   RelicConfig_98370_Desc = {
-    Text = "Al comenzar la batalla, inflige [Arg1] capas de debilidad y vulnerabilidad a todos los enemigos. Este efecto también se activa tras \"Aniquilación\", pero tiene un tiempo de enfriamiento de 3 turnos."
+    Text = "Al comenzar la batalla, inflige [Arg1] capas de <WeaknessIconKeywords:debilidad> y <VulnerabilityIconKeywords:vulnerabilidad> a todos los enemigos. Este efecto también se activa tras \"Aniquilación\", pero tiene un tiempo de enfriamiento de 3 turnos."
   },
   RelicConfig_98370_Name = {
     Text = "<WhiteQuality:Desviador Espacial>"
@@ -6507,10 +6549,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Ya no simboliza justicia"
   },
   RelicConfig_98372_BattleDesc = {
-    Text = "Al final del turno, si la energía-llave de plata está llena, consume [Arg1] puntos de energía-llave de plata para añadir una carta \"llave de plata de brillo\" a la mano."
+    Text = "Al final del turno, si la energía-llave de plata está llena, consume [Arg1] puntos de energía-llave de plata para añadir una carta <DerivativeCardKeywords_129:\"llave de plata de brillo\"> a la mano."
   },
   RelicConfig_98372_Desc = {
-    Text = "Al final del turno, si la energía-llave de plata está completa, consume [Arg1] puntos de energía-llave de plata para añadir una carta \"llave de plata de brillo\" a la mano."
+    Text = "Al final del turno, si la energía-llave de plata está completa, consume [Arg1] puntos de energía-llave de plata para añadir una carta <DerivativeCardKeywords_129:\"llave de plata de brillo\"> a la mano."
   },
   RelicConfig_98372_Name = {
     Text = "<WhiteQuality:En la luz del ocaso>"
@@ -6534,7 +6576,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "La primera vez que uses \"llave\" en cada turno, aplica [Arg1] capas de veneno a todos los enemigos y obtén [Arg2] capas de contraataque."
   },
   RelicConfig_98374_Desc = {
-    Text = "La primera vez que uses \"llave\" en cada turno, aplica [Arg1] capas de veneno a todos los enemigos y obtén [Arg2] capas de contraataque."
+    Text = "La primera vez que uses \"llave\" en cada turno, aplica [Arg1] capas de <IntoxicationIconKeywords:veneno> a todos los enemigos y obtén [Arg2] capas de <RetaliateIconKeywords:contraataque>."
   },
   RelicConfig_98374_Name = {
     Text = "<OrangeQuality:Lámpara de deseos del profeta+>"
@@ -6543,10 +6585,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Responde a tu deseo"
   },
   RelicConfig_98375_BattleDesc = {
-    Text = "Al final del turno, si la energía de llave de plata está llena, consume [Arg1] puntos de energía de llave de plata para añadir una carta \"llave de plata de luz\" a tu mano."
+    Text = "Al final del turno, si la energía de llave de plata está llena, consume [Arg1] puntos de energía de llave de plata para añadir una carta <DerivativeCardKeywords_67:\"llave de plata de luz\"> a tu mano."
   },
   RelicConfig_98375_Desc = {
-    Text = "Al final del turno, si la energía de llave de plata está llena, consume [Arg1] puntos de energía de llave de plata para añadir una carta \"llave de plata de luz\" a la mano."
+    Text = "Al final del turno, si la energía de llave de plata está llena, consume [Arg1] puntos de energía de llave de plata para añadir una carta <DerivativeCardKeywords_67:\"llave de plata de luz\"> a la mano."
   },
   RelicConfig_98375_Name = {
     Text = "<OrangeQuality:En el crepúsculo+>"
@@ -6582,7 +6624,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Al comenzar la batalla, obtén [Arg1]% de efecto de daño potente. Al recibir daño, obtén [Arg2] puntos de contraataque, con un máximo de 3 activaciones por turno."
   },
   RelicConfig_98378_Desc = {
-    Text = "Al comenzar la batalla, obtén [Arg1]% de efecto de daño potente. Al recibir daño, obtén [Arg2] contraataques, con un máximo de 3 activaciones por turno."
+    Text = "Al comenzar la batalla, obtén [Arg1]% de efecto de daño potente. Al recibir daño, obtén [Arg2] <RetaliateIconKeywords:contraataques>, con un máximo de 3 activaciones por turno."
   },
   RelicConfig_98378_Name = {
     Text = "<OrangeQuality:Salida de emergencia+>"
@@ -6627,10 +6669,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Florece en la tierra sin luz"
   },
   RelicConfig_98382_BattleDesc = {
-    Text = "Después de que comience la batalla, gana [Arg1] <ProficientInRealmsIconKeywords:maestría de reino>. Al inicio de turnos impares, roba [Arg2] cartas, al inicio de turnos pares, gana [Arg2] puntos de aritmética."
+    Text = "Tras el inicio de la batalla, obtén [Arg1] <ProficientInRealmsIconKeywords:maestría en reinos>. Al inicio de turnos impares, roba [Arg2] cartas; al inicio de turnos pares, obtén [Arg2] puntos de aritmética."
   },
   RelicConfig_98382_Desc = {
-    Text = "Después de que comience la batalla, gana [Arg1] <ProficientInRealmsIconKeywords:maestría de reino>. Al inicio de turnos impares, roba [Arg2] cartas, al inicio de turnos pares, gana [Arg2] puntos de aritmética."
+    Text = "Tras el inicio de la batalla, obtén [Arg1] <ProficientInRealmsIconKeywords:maestría en reinos>. Al inicio de turnos impares, roba [Arg2] cartas; al inicio de turnos pares, obtén [Arg2] puntos de aritmética."
   },
   RelicConfig_98382_Name = {
     Text = "<OrangeQuality:Rueda del Sol y la Luna+>"
@@ -6666,7 +6708,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "La primera vez que uses \"llave\" en cada turno, aplica [Arg1] capas de veneno a todos los enemigos y obtén [Arg2] capas de contraataque."
   },
   RelicConfig_98385_Desc = {
-    Text = "La primera vez que se use \"llave\" en cada turno, aplica [Arg1] capas de veneno a todos los enemigos y obtiene [Arg2] capas de contraataque."
+    Text = "La primera vez que se use \"llave\" en cada turno, aplica [Arg1] capas de <IntoxicationIconKeywords:veneno> a todos los enemigos y obtiene [Arg2] capas de <RetaliateIconKeywords:contraataque>."
   },
   RelicConfig_98385_Name = {
     Text = "<WhiteQuality:Lámpara de deseos del profeta>"
@@ -6690,7 +6732,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Al comenzar la batalla, inflige [Arg1] capas de debilidad y vulnerabilidad a todos los enemigos. Este efecto también se activa tras \"Aniquilación\", pero tiene un tiempo de enfriamiento de 3 turnos."
   },
   RelicConfig_98387_Desc = {
-    Text = "Al comenzar la batalla, inflige [Arg1] capas de debilidad y vulnerabilidad a todos los enemigos. Este efecto también se activa tras \"Aniquilación\", pero tiene un tiempo de enfriamiento de 3 turnos."
+    Text = "Al comenzar la batalla, inflige [Arg1] capas de <WeaknessIconKeywords:debilidad> y <VulnerabilityIconKeywords:vulnerabilidad> a todos los enemigos. Este efecto también se activa tras \"Aniquilación\", pero tiene un tiempo de enfriamiento de 3 turnos."
   },
   RelicConfig_98387_Name = {
     Text = "<OrangeQuality:Desviador Espacial+>"
@@ -6711,10 +6753,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Una vez fue una ofrenda"
   },
   RelicConfig_98389_BattleDesc = {
-    Text = "Después de que comience la batalla, gana [Arg1] <ProficientInRealmsIconKeywords:maestría de reino>. Al inicio de turnos impares, roba [Arg2] cartas, al inicio de turnos pares, gana [Arg2] puntos de aritmética."
+    Text = "Tras el inicio de la batalla, obtén [Arg1] <ProficientInRealmsIconKeywords:maestría en reinos>. Al inicio de turnos impares, roba [Arg2] cartas; al inicio de turnos pares, obtén [Arg2] puntos de aritmética."
   },
   RelicConfig_98389_Desc = {
-    Text = "Después de que comience la batalla, gana [Arg1] <ProficientInRealmsIconKeywords:maestría de reino>. Al inicio de turnos impares, roba [Arg2] cartas, al inicio de turnos pares, gana [Arg2] puntos de aritmética."
+    Text = "Tras el inicio de la batalla, obtén [Arg1] <ProficientInRealmsIconKeywords:maestría en reinos>. Al inicio de turnos impares, roba [Arg2] cartas; al inicio de turnos pares, obtén [Arg2] puntos de aritmética."
   },
   RelicConfig_98389_Name = {
     Text = "<WhiteQuality:Rueda del Sol y la Luna>"
@@ -6726,7 +6768,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Cada vez que robas o descartas una carta, obtienes [Arg1] de fuerza temporal, con un máximo de 15 activaciones por turno."
   },
   RelicConfig_98390_Desc = {
-    Text = "Cada vez que robas o descartas una carta, obtienes [Arg1] de fuerza temporal, con un máximo de 15 activaciones por turno."
+    Text = "Cada vez que robas o descartas una carta, obtienes [Arg1] de <PowerIconKeywords:fuerza> temporal, con un máximo de 15 activaciones por turno."
   },
   RelicConfig_98390_Name = {
     Text = "<WhiteQuality:Preludio silencioso>"
@@ -6759,10 +6801,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Medicamento de composición desconocida.\nSe dice que el famoso violinista Eric lo prefiere"
   },
   RelicConfig_98393_BattleDesc = {
-    Text = "Todos los Despertados obtienen [Arg1] puntos de energía-s de llave de plata al usar una \"carta de comando\" por primera vez en cada turno."
+    Text = "Todos los Despertados generan [Arg1] de Llave Plateada con su primera \"Tarjeta de comando\" cada turno."
   },
   RelicConfig_98393_Desc = {
-    Text = "Todos los Despertados obtienen [Arg1] puntos de energía-s de llave de plata al usar una \"carta de comando\" por primera vez en cada turno."
+    Text = "Todos los Despertados generan [Arg1] de Llave Plateada con su primera \"Tarjeta de comando\" cada turno."
   },
   RelicConfig_98393_Name = {
     Text = "<WhiteQuality:Elocuencia>"
@@ -6771,10 +6813,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "No solo los comerciantes son elocuentes, también los devotos"
   },
   RelicConfig_98394_BattleDesc = {
-    Text = "La primera vez que se use una \"llave\" en cada turno, se devolverá el [Arg1]% de la energía-s de llave de plata consumida."
+    Text = "El primer \"Posse\" de cada turno reembolsa el [Arg1]% de la Llave Plateada consumida."
   },
   RelicConfig_98394_Desc = {
-    Text = "La primera vez que se use \"llave\" en cada turno, se devolverá el [Arg1]% de la energía-s de llave de plata consumida."
+    Text = "El primer \"Posse\" de cada turno reembolsa el [Arg1]% de la Llave Plateada consumida."
   },
   RelicConfig_98394_Name = {
     Text = "<WhiteQuality:Pata de conejo>"
@@ -6786,7 +6828,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Al comenzar la batalla, obtén un efecto de daño potente del [Arg1]%. Tras causar daño activo, inflige [Arg2] capas de veneno a todos los enemigos. Este efecto puede activarse un máximo de 5 veces por turno."
   },
   RelicConfig_98395_Desc = {
-    Text = "Al comenzar la batalla, obtén un efecto de daño potente del [Arg1]%. Tras causar daño activo, inflige [Arg2] capas de veneno a todos los enemigos, con un máximo de 5 activaciones por turno."
+    Text = "Al comenzar la batalla, obtén un efecto de daño potente del [Arg1]%. Tras causar daño activo, inflige [Arg2] capas de <IntoxicationIconKeywords:veneno> a todos los enemigos, con un máximo de 5 activaciones por turno."
   },
   RelicConfig_98395_Name = {
     Text = "<OrangeQuality:Cetro del Sacerdote+>"
@@ -6819,10 +6861,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Uno de los inventos más malvados de la humanidad"
   },
   RelicConfig_98398_BattleDesc = {
-    Text = "Al comenzar la batalla, hacer que todos los enemigos pierdan temporalmente [Arg1] puntos de <PowerIconKeywords:fuerza>. Usar \"Horno Carmesí\" también activa este efecto, pero tiene un enfriamiento de 3 turnos."
+    Text = "Al comenzar la batalla, hacer que todos los enemigos pierdan temporalmente [Arg1] puntos de <ExhaustionIconKeywords:fuerza>. Usar \"Horno Carmesí\" también activa este efecto, pero tiene un enfriamiento de 3 turnos."
   },
   RelicConfig_98398_Desc = {
-    Text = "Al comenzar la batalla, hacer que todos los enemigos pierdan temporalmente [Arg1] puntos de fuerza. Usar \"Horno Carmesí\" también activa este efecto, pero tiene un tiempo de enfriamiento de 3 turnos."
+    Text = "Al comenzar la batalla, hacer que todos los enemigos pierdan temporalmente [Arg1] puntos de <ExhaustionIconKeywords:fuerza>. Usar \"Horno Carmesí\" también activa este efecto, pero tiene un tiempo de enfriamiento de 3 turnos."
   },
   RelicConfig_98398_Name = {
     Text = "<OrangeQuality:Manos hábiles+>"
@@ -6846,7 +6888,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Cada vez que robas o descartas una carta, obtienes [Arg1] de fuerza temporal, con un máximo de 15 activaciones por turno."
   },
   RelicConfig_98400_Desc = {
-    Text = "Cada vez que robes o descartes una carta, obtén [Arg1] de fuerza temporal, con un máximo de 15 activaciones por turno."
+    Text = "Cada vez que robes o descartes una carta, obtén [Arg1] de <PowerIconKeywords:fuerza> temporal, con un máximo de 15 activaciones por turno."
   },
   RelicConfig_98400_Name = {
     Text = "<OrangeQuality:Preludio silencioso+>"
@@ -6858,7 +6900,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Al comenzar la batalla, obtén un [Arg1]% adicional de efecto de daño potente. Cada turno, al recibir una contraofensiva por primera vez, obtén [Arg2] aritmética."
   },
   RelicConfig_98401_Desc = {
-    Text = "Al comenzar la batalla, obtén un [Arg1]% de efecto de daño potente. Al recibir una contraofensiva por primera vez en cada turno, obtén [Arg2] puntos de aritmética."
+    Text = "Al comenzar la batalla, obtén un [Arg1]% de efecto de daño potente. Al recibir una <RetaliateIconKeywords:contraofensiva> por primera vez en cada turno, obtén [Arg2] puntos de aritmética."
   },
   RelicConfig_98401_Name = {
     Text = "<OrangeQuality:Diario de Putney+>"
@@ -6903,10 +6945,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Preserva la belleza efímera para siempre"
   },
   RelicConfig_98405_BattleDesc = {
-    Text = "Todos los Despertados obtienen [Arg1] puntos de energía-s de llave de plata la primera vez que se use una \"carta de comando\" en cada turno."
+    Text = "Todos los Despertados generan [Arg1] de Llave Plateada con su primera \"Tarjeta de comando\" cada turno."
   },
   RelicConfig_98405_Desc = {
-    Text = "Todos los Despertados obtienen [Arg1] puntos de energía-s de llave de plata la primera vez que se use una \"carta de comando\" en cada turno."
+    Text = "Todos los Despertados generan [Arg1] de Llave Plateada con su primera \"Tarjeta de comando\" cada turno."
   },
   RelicConfig_98405_Name = {
     Text = "<OrangeQuality:Elocuencia+>"
@@ -6927,10 +6969,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "El carpintero hizo una marioneta vívida para su esposa, que reemplazaría a su hijo, durmiendo en su vientre"
   },
   RelicConfig_98407_BattleDesc = {
-    Text = "La primera vez que se use \"llave\" en cada turno, se devolverá el [Arg1]% de la energía-s de llave de plata consumida."
+    Text = "El primer \"Posse\" de cada turno reembolsa el [Arg1]% de la Llave Plateada consumida."
   },
   RelicConfig_98407_Desc = {
-    Text = "La primera vez que se use una \"llave\" en cada turno, se devolverá el [Arg1]% de la energía-s de llave de plata consumida."
+    Text = "El primer \"Posse\" de cada turno reembolsa el [Arg1]% de la Llave Plateada consumida."
   },
   RelicConfig_98407_Name = {
     Text = "<OrangeQuality:Pata de conejo+>"
@@ -6951,10 +6993,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Disfruta, pero no comas"
   },
   RelicConfig_98409_BattleDesc = {
-    Text = "Al comenzar la batalla, hacer que todos los enemigos pierdan temporalmente [Arg1] puntos de fuerza. Usar \"Horno Carmesí\" también activa este efecto, pero tiene un tiempo de enfriamiento de 3 turnos."
+    Text = "Al comenzar la batalla, hacer que todos los enemigos pierdan temporalmente [Arg1] puntos de <ExhaustionIconKeywords:fuerza>. Usar \"Horno Carmesí\" también activa este efecto, pero tiene un tiempo de enfriamiento de 3 turnos."
   },
   RelicConfig_98409_Desc = {
-    Text = "Al comenzar la batalla, hacer que todos los enemigos pierdan temporalmente [Arg1] puntos de <PowerIconKeywords:fuerza>. Usar \"Horno Carmesí\" también activa este efecto, pero tiene un enfriamiento de 3 turnos."
+    Text = "Al comenzar la batalla, hacer que todos los enemigos pierdan temporalmente [Arg1] puntos de <ExhaustionIconKeywords:fuerza>. Usar \"Horno Carmesí\" también activa este efecto, pero tiene un enfriamiento de 3 turnos."
   },
   RelicConfig_98409_Name = {
     Text = "<WhiteQuality:Manos hábiles>"
@@ -7002,7 +7044,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Al comenzar la batalla, obtén [Arg1]% de efecto de daño potente. Después de recibir daño, obtén [Arg2] contraataques, con un máximo de 3 activaciones por turno."
   },
   RelicConfig_98413_Desc = {
-    Text = "Al comenzar la batalla, obtén [Arg1]% de efecto de daño potente. Al recibir daño, obtén [Arg2] contraataques, con un máximo de 3 activaciones por turno."
+    Text = "Al comenzar la batalla, obtén [Arg1]% de efecto de daño potente. Al recibir daño, obtén [Arg2] <RetaliateIconKeywords:contraataques>, con un máximo de 3 activaciones por turno."
   },
   RelicConfig_98413_Name = {
     Text = "<WhiteQuality:Salida de emergencia>"
@@ -7038,7 +7080,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Al comenzar la batalla, obtén un [Arg1]% de efecto de daño potente. Al recibir una contraofensiva por primera vez en cada turno, obtén [Arg2] puntos de aritmética."
   },
   RelicConfig_98416_Desc = {
-    Text = "Al comenzar la batalla, obtén un [Arg1]% adicional de daño potente. La primera vez que recibes una contraofensiva en cada turno, obtén [Arg2] aritmética."
+    Text = "Al comenzar la batalla, obtén un [Arg1]% adicional de daño potente. La primera vez que recibes una <RetaliateIconKeywords:contraofensiva> en cada turno, obtén [Arg2] aritmética."
   },
   RelicConfig_98416_Name = {
     Text = "<WhiteQuality:Diario de Putney>"
@@ -7062,7 +7104,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Al comenzar la batalla, obtén un efecto de daño potente del [Arg1]%. Al aplicar veneno por primera vez en cada turno, roba [Arg2] cartas."
   },
   RelicConfig_98418_Desc = {
-    Text = "Al comenzar la batalla, obtén [Arg1]% de efecto de daño potente. Al aplicar veneno por primera vez en cada turno, roba [Arg2] cartas."
+    Text = "Al comenzar la batalla, obtén [Arg1]% de efecto de daño potente. Al aplicar <IntoxicationIconKeywords:veneno> por primera vez en cada turno, roba [Arg2] cartas."
   },
   RelicConfig_98418_Name = {
     Text = "<OrangeQuality:Papiro de Reind+>"
@@ -7074,7 +7116,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Tras liberar 5 veces la \"exaltación\", las próximas [Arg1] cartas de comando no derivadas tendrán un efecto adicional 1 vez."
   },
   RelicConfig_98419_Desc = {
-    Text = "Cada vez que se lance \"Exaltar\" 5 veces, los siguientes [Arg1] cartas de comando innatas tendrán efecto 1 vez adicional."
+    Text = "Después de liberar 5 veces la \"exaltación\", las próximas [Arg1] cartas de comando no derivadas tendrán efecto adicional 1 vez."
   },
   RelicConfig_98419_Name = {
     Text = "<WhiteQuality:Vino de las Estrellas>"
@@ -7122,7 +7164,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Al comenzar la batalla, obtienes [Arg1]% de efecto de daño potente. Tras causar daño activo, inflige [Arg2] capas de veneno a todos los enemigos, con un máximo de 5 activaciones por turno."
   },
   RelicConfig_98423_Desc = {
-    Text = "Al comenzar la batalla, obtén [Arg1]% de efecto de daño potente. Tras causar daño activo, inflige [Arg2] capas de veneno a todos los enemigos, con un máximo de 5 activaciones por turno."
+    Text = "Al comenzar la batalla, obtén [Arg1]% de efecto de daño potente. Tras causar daño activo, inflige [Arg2] capas de <IntoxicationIconKeywords:veneno> a todos los enemigos, con un máximo de 5 activaciones por turno."
   },
   RelicConfig_98423_Name = {
     Text = "<WhiteQuality:Bastón del sacerdote>"
@@ -7134,7 +7176,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Al comenzar la batalla, obtienes [Arg1]% de efecto de daño potente. Al aplicar veneno por primera vez en cada turno, robas [Arg2] cartas."
   },
   RelicConfig_98424_Desc = {
-    Text = "Al comenzar la batalla, obtienes [Arg1]% de efecto de daño potente. Al aplicar veneno por primera vez en cada turno, robas [Arg2] cartas."
+    Text = "Al comenzar la batalla, obtienes [Arg1]% de efecto de daño potente. Al aplicar <IntoxicationIconKeywords:veneno> por primera vez en cada turno, robas [Arg2] cartas."
   },
   RelicConfig_98424_Name = {
     Text = "<WhiteQuality:Papiro de Reind>"

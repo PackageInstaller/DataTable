@@ -17,11 +17,29 @@ local Text_Setup = readonly({
   Setup_134015_SetupTitle = {
     Text = "ログイン背景アニメーションの変更"
   },
-  Setup_148459_SetupDesc = {
-    Text = "同調率が20レベルに達した時、この覚醒体は「調査」または「対人戦」の戦闘中に特別なカード外観を表示する。"
+  Setup_150843_SetupTitle = {
+    Text = "デフォルトマウスポインター"
   },
-  Setup_148459_SetupTitle = {
-    Text = "「輝き」効果"
+  Setup_152418_SetupTitle = {
+    Text = "「融災禁域」に未挑戦"
+  },
+  Setup_152419_SetupTitle = {
+    Text = "「学園の贈り物」イベント更新"
+  },
+  Setup_152420_SetupTitle = {
+    Text = "「対人戦–プレセットモード」シーズン任務未完了"
+  },
+  Setup_152421_SetupTitle = {
+    Text = "「幻夢深潜」シーズン任務未完了"
+  },
+  Setup_152422_SetupTitle = {
+    Text = "「疾走する歓喜の特急」シーズン任務未完了"
+  },
+  Setup_152423_SetupTitle = {
+    Text = "「対人戦–ローテーションモード」シーズン任務未完了"
+  },
+  Setup_152424_SetupTitle = {
+    Text = "交換ショップが毎月リフレッシュ"
   },
   Setup_18433_SetupTitle = {
     Text = "ゲームテキスト"

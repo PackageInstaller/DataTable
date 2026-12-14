@@ -24,7 +24,7 @@ local Text_Produce = readonly({
     Text = "\"Rezonans: Dissociative Syndrome\" içinde \"Teşhis: Dissociative Identity Disorder\" etkinleştirildikten sonra açılır."
   },
   Produce_47535_WorldviewText = {
-    Text = "“Eski Memeli Beyni” olarak da bilinen Limbik Sistem, içgüdüleri değil duyguları depolar. Bu, “24”ün beyninde, tüm Yabancılar’a açık olan en geniş alandır."
+    Text = "\"Eski Memeli Beyni\" olarak da bilinen Limbik Sistem, içgüdüleri değil duyguları depolar. Bu, \"24\"ün beyninde, tüm Yabancılar’a açık olan en geniş alandır."
   },
   Produce_52089_Name = {
     Text = "Tanrı Kralın Fermanı"
@@ -39,10 +39,10 @@ local Text_Produce = readonly({
     Text = "Müz'ün Öpücüğü"
   },
   Produce_55173_UnlockTips = {
-    Text = "\"Rezonans: Bahçe Ağıdı\"nda \"Her Şey Büyür\" etkinleştirildikten sonra kilit açılır"
+    Text = "\"Rezonans: Bahçe Ağıdı\" içinde \"Her Şey Büyür\" etkinleştirildikten sonra açılır"
   },
   Produce_55173_WorldviewText = {
-    Text = "Şiir Dünyası’nda dolaş ve güzelliğin vaftizini deneyimle.\nEn az beklediğin anda, Musa gelip alnını öpecek."
+    Text = "Şiir dünyasında dolaş ve güzelliğin seni baştan aşağı yıkamasına izin ver.\nGafil bir anda, Musa alnına usulca bir öpücük konduracak."
   },
   Produce_56437_Name = {
     Text = "Tanrı Kralın Fermanı"
@@ -69,19 +69,19 @@ local Text_Produce = readonly({
     Text = "\"Rezonans: Dissociative Syndrome\" içinde \"Teşhis: Dissociative Identity Disorder\" etkinleştirildikten sonra açılır."
   },
   Produce_56439_WorldviewText = {
-    Text = "“Eski Memeli Beyni” olarak da bilinen Limbik Sistem, içgüdüleri değil duyguları depolar. Bu, “24”ün beyninde, tüm Yabancılar’a açık olan en geniş alandır."
+    Text = "\"Eski Memeli Beyni\" olarak da bilinen Limbik Sistem, içgüdüleri değil duyguları depolar. Bu, \"24\"ün beyninde, tüm Yabancılar’a açık olan en geniş alandır."
   },
   Produce_88982_Name = {
     Text = "Rüya Devriyesi"
   },
   Produce_88982_WorldviewText = {
-    Text = "Bu, Castor’un rüyasıdır; sayısız gece boyunca karanlık yeraltında dolaşarak, sürekli o sıcak ışık saçan çıkışı arar. Lütfen onu takip et, ona eşlik et ve onu o umut dolu geleceğe doğru rehberlik et."
+    Text = "Burası Castor’un düşü; sayısız gece boyunca karanlık yeraltında dolaştığı, sıcak ışık saçan bir çıkışı durmaksızın aradığı yer. Lütfen onu takip et, ona eşlik et ve onu o umut dolu geleceğe doğru yönlendir."
   },
   Produce_95258_Name = {
     Text = "Sessiz Kamp Ateşi"
   },
   Produce_95258_WorldviewText = {
-    Text = "Bu şölen ne kaos barındırıyor ne de gürültü; yalnızca geçmişin nostaljisi var. Kadehlerdeki şarap öylesine leziz ki kimse uyanmak istemiyor."
+    Text = "Bu şölenin ne kaosu vardı ne gürültüsü—yalnızca hatırlanmaya değer, kıymetli bir geçmiş. Kadehlerdeki şarap öylesine nefisti ki, kimse uyanmak istemedi."
   },
   Produce_97706_Name = {
     Text = "Küfür Karnavalı"

@@ -26,8 +26,7 @@ function WorldStageRelicThreeSelectPanel:OnBind(binder)
       return CommonDefine.BtnType.High
     end
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalConfirmButton"
+    return LT.Text("UniversalConfirmButton")
   end, nil, nil, nil)
   for i = 1, 3 do
     if self.showData.relics[i] then

@@ -40,8 +40,7 @@ function TeamDataUtils.GetCurTeamAtk()
       awakerNum = awakerNum + 1
     end
   end
-  do return math.ceil end
-  return math.ceil, teamAtk / awakerNum, ipairs(DataCenter.teamData.Team.awakerTids)
+  return math.ceil(teamAtk / awakerNum)
 end
 
 function TeamDataUtils.GetCurTeamLevel()
@@ -53,8 +52,7 @@ function TeamDataUtils.GetCurTeamLevel()
       awakerNum = awakerNum + 1
     end
   end
-  do return math.ceil end
-  return math.ceil, teamLevel / awakerNum, ipairs(DataCenter.teamData.Team.awakerTids)
+  return math.ceil(teamLevel / awakerNum)
 end
 
 function TeamDataUtils.GetTeamAwakerTids()
@@ -86,8 +84,7 @@ function TeamDataUtils.GetTeamOccMaster()
 end
 
 function TeamDataUtils.IsBanTid(stageGroupType, tid)
-  do return PlayerDataUtils.IsBanTidByStageType, stageGroupType end
-  return PlayerDataUtils.IsBanTidByStageType, stageGroupType, tid
+  return PlayerDataUtils.IsBanTidByStageType(stageGroupType, tid)
 end
 
 return TeamDataUtils

@@ -26,8 +26,7 @@ function M.LOG.error(tag, message)
 end
 
 function M.is_log_open()
-  do return end
-  return EL.is_log_open, nil
+  return EL.is_log_open()
 end
 
 return M

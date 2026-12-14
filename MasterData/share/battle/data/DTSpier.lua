@@ -7,8 +7,7 @@ function DTFileSpier.new(owner, file, cache)
     __file = file,
     __cache = cache or false
   }
-  do return setmetatable, inst end
-  return setmetatable, inst, DTFileSpier
+  return setmetatable(inst, DTFileSpier)
 end
 
 function DTFileSpier:__index(key)
@@ -33,8 +32,7 @@ function DTSpier.new(owner, cache)
     __dtFiles = {},
     __cache = cache or false
   }
-  do return setmetatable, inst end
-  return setmetatable, inst, DTSpier
+  return setmetatable(inst, DTSpier)
 end
 
 function DTSpier:__index(key)
@@ -42,11 +40,9 @@ function DTSpier:__index(key)
   if type(func) == "function" then
     return function(arg1, ...)
       if arg1 == self then
-        do return func, self, ... end
-        return func, self, ...
+        return func(self, ...)
       else
-        do return func, self, arg1, ... end
-        return func, self, arg1, ...
+        return func(self, arg1, ...)
       end
     end
   end

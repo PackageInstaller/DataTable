@@ -231,8 +231,7 @@ end
 
 function DailyChallengeDifficultyView:_IsInitialStateTipsVisible()
   local stageTid = self.stageTid
-  do return StageInitialStateModel.Instance.ExistsInitialState, StageInitialStateModel.Instance end
-  return StageInitialStateModel.Instance.ExistsInitialState, StageInitialStateModel.Instance, stageTid
+  return StageInitialStateModel.Instance:ExistsInitialState(stageTid)
 end
 
 function DailyChallengeDifficultyView:_OnClickInitStateClick()
@@ -266,7 +265,7 @@ end
 function DailyChallengeDifficultyView:RegisterEvents()
   self:AddButtonClickListener(self.ui.Btn_Relics, function()
     local relicGroupList = DailyChallengeController.Instance:GetRelicGroupList()
-    UIManager.Instance:Reopen(Urls.MainCopyRelicGroupPanel, self.stageTid, relicGroupList)
+    UIManager.Instance:Reopen(Urls.CopyRelicGroupView, self.stageTid, relicGroupList)
   end)
   self:AddButtonClickListener(self.ui.Btn_AwardDesc, function()
     UIManager.Instance:Reopen(Urls.CommonillustrateView, nil, LT.Text("DailyChallengeExpRewardCoefficientLevelTips"))

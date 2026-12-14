@@ -18,8 +18,7 @@ function ArtCollectionEventView:_GetFeature()
 end
 
 function ArtCollectionEventView:_GetKey()
-  do return end
-  return PlayerDataUtils.GetFeatureMainTypeKey
+  return PlayerDataUtils.GetFeatureMainTypeKey()
 end
 
 function ArtCollectionEventView:_GetCollectCompRes()

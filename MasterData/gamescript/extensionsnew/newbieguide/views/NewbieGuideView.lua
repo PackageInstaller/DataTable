@@ -82,13 +82,11 @@ function NewbieGuideView:_InitMaskMaterial()
 end
 
 function NewbieGuideView:IsForceGuide()
-  do return NewbieGuideModel.Instance.IsForceGuide end
-  return NewbieGuideModel.Instance.IsForceGuide, NewbieGuideModel.Instance
+  return NewbieGuideModel.Instance:IsForceGuide()
 end
 
 function NewbieGuideView:IsClickAnywhereGuide()
-  do return NewbieGuideModel.Instance.IsClickAnywhereGuide end
-  return NewbieGuideModel.Instance.IsClickAnywhereGuide, NewbieGuideModel.Instance
+  return NewbieGuideModel.Instance:IsClickAnywhereGuide()
 end
 
 function NewbieGuideView:_IsNeedForbidClick()
@@ -147,13 +145,11 @@ function NewbieGuideView:_BindDirection()
 end
 
 function NewbieGuideView:GetGuideDirection()
-  do return NewbieGuideModel.Instance.GetGuideDirection end
-  return NewbieGuideModel.Instance.GetGuideDirection, NewbieGuideModel.Instance
+  return NewbieGuideModel.Instance:GetGuideDirection()
 end
 
 function NewbieGuideView:GetNodeName()
-  do return NewbieGuideModel.Instance.GetNodeName end
-  return NewbieGuideModel.Instance.GetNodeName, NewbieGuideModel.Instance
+  return NewbieGuideModel.Instance:GetNodeName()
 end
 
 function NewbieGuideView:_PlayHandAnim()

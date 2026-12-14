@@ -27,8 +27,7 @@ end
 
 function TipsGenerateUtils.GetLocalPosition(gameObj)
   local localPos = CS.Framework.UIUtilTool.ConvertUIWorldPosToLocalPos(gameObj.transform.position, CS.UnityEngine.GameObject.Find("UIRoot"):GetComponent(typeof(RectTransform)), CameraManager:GetUICamera())
-  do return CS.UnityEngine.Vector2, localPos.x end
-  return CS.UnityEngine.Vector2, localPos.x, localPos.y, CameraManager:GetUICamera()
+  return CS.UnityEngine.Vector2(localPos.x, localPos.y)
 end
 
 return TipsGenerateUtils

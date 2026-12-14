@@ -20,6 +20,11 @@ function TrinketBindModel:ResetByAwakerData(awakerData, boundTrinkets)
   self:ResetByPartType(1)
 end
 
+function TrinketBindModel:ClearAwakerSession()
+  self.awakerData = nil
+  self.curBoundTrinkets = nil
+end
+
 function TrinketBindModel:IsBindMode()
   return true
 end
@@ -80,8 +85,7 @@ function TrinketBindModel:GetCurEquipTrinketUid()
 end
 
 function TrinketBindModel:_GetListExemptUid()
-  do return self.GetCurEquipTrinketUid end
-  return self.GetCurEquipTrinketUid, self
+  return self:GetCurEquipTrinketUid()
 end
 
 function TrinketBindModel:GetCurPartBoundTrinketUid()

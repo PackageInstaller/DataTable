@@ -29,8 +29,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "Altar de la Arena"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "Fardo del buhonero"
+  },
+  ShopType_152467_ShopName = {
     Text = "Texto temporal"
+  },
+  ShopType_153909_ShopName = {
+    Text = "Altar de la Arena"
   },
   ShopType_18651_ShopName = {
     Text = "Intercambio de inmersión profunda"

@@ -25,8 +25,7 @@ function M.os_remove(file_path)
     end
     return result, msg
   else
-    do return os.remove end
-    return os.remove, file_path, result, msg, file_utf8_to_acp(file_path)
+    return os.remove(file_path)
   end
 end
 
@@ -52,8 +51,7 @@ function M.os_rename(origin_name, des_name)
     end
     return result, msg
   else
-    do return os.rename, origin_name end
-    return os.rename, origin_name, des_name, ", origin_name:", tostring(origin_name), ", msg:", tostring(msg), msg
+    return os.rename(origin_name, des_name)
   end
 end
 
@@ -109,8 +107,7 @@ function M.os_copy(origin_name, des_name)
     end
     return result, msg
   else
-    do return do_copy, origin_name end
-    return do_copy, origin_name, des_name, msg, des_name, file_utf8_to_acp(des_name)
+    return do_copy(origin_name, des_name)
   end
 end
 

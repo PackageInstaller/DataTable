@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality: Gema Tingkat Lanjut>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "Setelah digunakan, semua musuh kehilangan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara."
+    Text = "Setelah di-play, membuat semua musuh kehilangan [Arg1] poin <ExhaustionIconKeywords:Kekuatan> Sementara."
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:Kelelahan>"
@@ -153,7 +153,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Kelemahan>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "Setelah digunakan, semua musuh kehilangan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara."
+    Text = "Setelah di-play, membuat semua musuh kehilangan [Arg1] poin <ExhaustionIconKeywords:Kekuatan> Sementara."
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:Kelelahan Tingkat Lanjut>"
@@ -249,7 +249,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Prinsip Kegembiraan>"
   },
   EnchantConfig_59531_Desc = {
-    Text = "Setelah dimainkan, tarik 2 kartu, konsumsi Aritmetika mereka berkurang sebesar konsumsi Aritmetika aktual kartu Orison, hanya berlaku 1 kali per pertempuran."
+    Text = "Kartu Orison Lelah Aritmetika +1. Setelah dimainkan, tarik 3 kartu, kurangi Lelah Aritmetika mereka sesuai dengan Lelah Aritmetika Kartu Orison, Orison tidak aktif selama Pertempuran ini."
   },
   EnchantConfig_59531_Name = {
     Text = "<OrangeQuality: Prinsip Intelektual>"
@@ -267,7 +267,7 @@ local Text_EnchantConfig = readonly({
     Text = "<RedQuality:Prinsip Kesenangan Tingkat Lanjut>"
   },
   EnchantConfig_67416_Desc = {
-    Text = "Setelah dimainkan, tarik 4 kartu, konsumsi Aritmetika mereka berkurang sebesar konsumsi Aritmetika aktual kartu Orison, hanya berlaku 1 kali per pertempuran."
+    Text = "Konsumsi Aritmetika kartu Orison +1. Setelah dimainkan, tarik 5 kartu dan kurangi konsumsi Aritmetika mereka sebesar konsumsi Aritmetika kartu Orison. Selama pertempuran ini, Orison tidak aktif."
   },
   EnchantConfig_67416_Name = {
     Text = "<RedQuality:Prinsip Kecerdasan Tinggi>"

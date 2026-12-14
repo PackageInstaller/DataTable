@@ -24,8 +24,7 @@ function BagItemDetailsModel:GetItemIcon(itemData)
   if not itemData then
     return ""
   end
-  do return ItemDataUtils.GetIcon end
-  return ItemDataUtils.GetIcon, itemData.tid
+  return ItemDataUtils.GetIcon(itemData.tid)
 end
 
 function BagItemDetailsModel:GetWeaponExclusiveDesc(weapon)
@@ -54,8 +53,7 @@ function BagItemDetailsModel:GetWeaponExclusiveDesc(weapon)
   local exclusiveAwakerConfig = DT.AwakerConfig[awakerTid]
   local exclusiveAwakerName = LT.Text(exclusiveAwakerConfig.Title)
   local tips = LT.Textf("WeaponExclusiveTips", exclusiveAwakerName, exclusiveAwakerName)
-  do return string.format, "<Color='%s'>%s</Color>", color end
-  return string.format, "<Color='%s'>%s</Color>", color, tips
+  return string.format("<Color='%s'>%s</Color>", color, tips)
 end
 
 return BagItemDetailsModel

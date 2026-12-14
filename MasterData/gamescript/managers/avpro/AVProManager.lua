@@ -14,8 +14,7 @@ function AVProManager:Awake()
   end
   
   function CS.Z1VideoInterface.GetVideoFullPath(videoUrl)
-    do return StrUtils.GetVideoUrl end
-    return StrUtils.GetVideoUrl, videoUrl
+    return StrUtils.GetVideoUrl(videoUrl)
   end
   
   self.isErrorOccu = false

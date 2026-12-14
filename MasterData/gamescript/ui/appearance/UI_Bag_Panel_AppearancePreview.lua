@@ -36,12 +36,10 @@ function UI_Bag_Panel_AppearancePreview:OnBind(binder)
         self.ui.Text_Head_Collection:SetActive(true)
         self.ui.Text_Emoji_Collection:SetActive(true)
         binder:BindToText(self.ui.Text_Head_Collection, function()
-          do return self.GetCollectionProgressText, self end
-          return self.GetCollectionProgressText, self, self.headList
+          return self:GetCollectionProgressText(self.headList)
         end)
         binder:BindToText(self.ui.Text_Emoji_Collection, function()
-          do return self.GetCollectionProgressText, self end
-          return self.GetCollectionProgressText, self, self.emojList
+          return self:GetCollectionProgressText(self.emojList)
         end)
       end
     end)
@@ -89,8 +87,7 @@ function UI_Bag_Panel_AppearancePreview:GetCollectionProgressText(itemList)
       ownerNum = ownerNum + 1
     end
   end
-  do return string.format, "%s/%s", ownerNum end
-  return string.format, "%s/%s", ownerNum, total, nil, nil, ItemDataUtils.GetGenderDifferenceRealItem(itemId), ItemDataUtils.GetItemNum(realId), realId
+  return string.format("%s/%s", ownerNum, total)
 end
 
 function UI_Bag_Panel_AppearancePreview:OnTabClick(tabIndex)

@@ -12,7 +12,7 @@ local Text_FeatureUnlock = readonly({
     Text = "<Posse: Selesaikan \"Selamat tinggal, Tanah Tak Berujung\"·Normal untuk membuka kunci>"
   },
   FeatureUnlock_116599_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_116600_FeatureName = {
     Text = "Aktivitas Pollux"
@@ -36,10 +36,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operasi\"Bab 4 Bintang ·Keras"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "Selesai \"Operasi\" bab 3·Sulur Kesusahan dan bab 4·Biasa kemudian dibuka"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi Penyidikan\"Taman\"· Tingkat Kesulitan Sulit telah dibuka>"
+    Text = "Selesai \"Operasi\" bab 3·Biasa kemudian dibuka"
   },
   FeatureUnlock_120989_LockTip = {
     Text = "Sementara belum dibuka"
@@ -54,7 +51,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Kegiatan Moyasha"
   },
   FeatureUnlock_122564_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_123278_LockTip = {
     Text = "Selesaikan \"Pembaptisan Perak dan Darah\"·Normal untuk membuka"
@@ -63,7 +60,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Sementara belum dibuka"
   },
   FeatureUnlock_125344_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_125345_FeatureName = {
     Text = "Kegiatan Xu"
@@ -84,10 +81,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operasi Penyelidikan\"Bab Bintang Kelima ·Keras"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "Selesaikan \"Operasi\"Bab Bintang 4·Keras dan Bab 5·Normal untuk membuka kunci"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi \"Teater Merajut Hidup\" tingkat kesulitan keras telah dibuka>"
+    Text = "Selesaikan \"Operasi\"Bab Bintang ke-4·Normal untuk membuka kunci"
   },
   FeatureUnlock_128099_FeatureName = {
     Text = "Koridor Memori"
@@ -96,22 +90,22 @@ local Text_FeatureUnlock = readonly({
     Text = "Setelah menyelesaikan \"Operasi\" 1-2·Normal akan terbuka"
   },
   FeatureUnlock_129487_FeatureName = {
-    Text = "Kereta Kegembiraan Berkecepatan Tinggi"
+    Text = "Kereta Khusus Kesenangan yang Melaju Kencang"
   },
   FeatureUnlock_129507_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_129645_LockTip = {
     Text = "Setelah menyelesaikan \"Operasi\" 1-2·Normal akan terbuka"
   },
   FeatureUnlock_130172_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_130173_FeatureName = {
     Text = "Kegiatan Saya"
   },
   FeatureUnlock_130899_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_130900_FeatureName = {
     Text = "Kegiatan Mosk"
@@ -156,7 +150,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Aktivitas Pontos"
   },
   FeatureUnlock_141301_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_141798_FeatureName = {
     Text = "Aktivitas Caraboo"
@@ -171,7 +165,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Aktivitas Lotan: Cetarchon"
   },
   FeatureUnlock_145362_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_146356_FeatureName = {
     Text = "\"Operasi\" Bab Bintang Bab 6"
@@ -186,25 +180,10 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operasi\" Bab Bintang Bab 6 ·Keras"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "Selesaikan \"Operasi\" Bab Bintang Bab 5 · Keras dan Bab 6·Normal untuk membuka"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi \"Kala Gunung Bersuka-ria\"·Kesulitan Keras telah dibuka>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "Selesaikan \"Lima Hari Cerita\"·Normal untuk membuka"
-  },
-  FeatureUnlock_147084_LockTip = {
-    Text = "Sementara belum dibuka"
-  },
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "Aktivitas Genesis Ogier"
+    Text = "Selesaikan \"Operasi\" Bab Bintang Bab 5·Normal untuk membuka"
   },
   FeatureUnlock_147392_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_147393_LockTip = {
     Text = "Sementara belum dibuka"
@@ -239,6 +218,48 @@ local Text_FeatureUnlock = readonly({
 
 <FeatureUnlockDesc:Mythag telah menguraikan dari naskah kuno sebuah formula penyatuan yang mengukir perjanjian ke dalam Inti jiwa, mampu meningkatkan efek amplifikasi perjanjian secara signifikan. Silakan coba.
 Gabungkan perjanjian dengan Awakener untuk mendapatkan bonus atribut utama tambahan.>]]
+  },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "Event Pengemban Sumpah · Ogier"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "Selesaikan \"Lima Hari Cerita\"·Normal untuk membuka"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
+  },
+  FeatureUnlock_148883_LockTip = {
+    Text = "Sementara belum dibuka"
+  },
+  FeatureUnlock_151449_FeatureName = {
+    Text = "\"Operasi\" Bagian Bintang Bab 7"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "Terbuka setelah menyelesaikan \"Operasi\" Bagian Bintang Bab 6 · Normal"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:Operasi \"Saat Bintang Selaras · Teks Sementara\" telah dibuka>\n\n<FeatureUnlockDesc:Teks Sementara>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "\"Operasi\" Bagian Bintang Bab 7 · Sulit"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "Terbuka setelah menyelesaikan \"Operasi\" Bagian Bintang Bab 6 · Normal"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "Event Vivian"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "Acara Tai Sui"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "Acara Tulu: Sovereign"
   },
   FeatureUnlock_16955_FeatureName = {
     Text = "Penggabungan Material"
@@ -415,7 +436,7 @@ Penjaga dapat meningkatkan Covenant di layar penguatan Covenant untuk meningkatk
     Text = "Selesaikan \"Operasi\"3-10·Normal untuk membuka"
   },
   FeatureUnlock_16983_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_16984_FeatureName = {
     Text = "\"Operasi Penyelidikan\"Bab 6"
@@ -527,10 +548,7 @@ Menuju ke masa lalu yang telah musnah untuk menjalani ujian, dan dapatkan lebih 
     Text = "\"Operasi\"Bab 4 ·Keras"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "Selesaikan \"Operasi Penyelidikan\"Bab 3·Keras dan Bab 4·Normal untuk membuka kunci"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi Penyelidikan \"Dalam Kesunyian\"· Tingkat Kesulitan Keras telah dibuka>"
+    Text = "Setelah menyelesaikan \"Operasi\"Bab 3·Normal, akan terbuka"
   },
   FeatureUnlock_17004_FeatureName = {
     Text = "Tenggorokan Schwarzschild"
@@ -664,10 +682,7 @@ Melalui upacara kebangkitan juga bisa mendapatkan "Sedimen akar", untuk ditukark
     Text = "\"Operasi Penyelidikan\"Bab 2 ·Keras"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "Setelah menyelesaikan \"Operasi Penyelidikan\"1-8·Keras, akan terbuka."
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi \"Patung Lilin\"·Kesulitan Keras telah dibuka>"
+    Text = "Setelah menyelesaikan \"Operasi Penyelidikan\"Bab 1·Normal"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "Penyelidikan Level 35 Terbuka"
@@ -734,10 +749,7 @@ Penjaga dapat mengambil manfaat partisipasi dalam kegiatan dan aktivitas permain
     Text = "\"Operasi\"Bab 5 ·Keras"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "Selesaikan \"Operasi Penyelidikan\"Bab 4·Keras dan Bab 5·Normal untuk membuka kunci"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi Penyelidikan \"Mata badai\"· Tingkat Kesulitan Keras telah dibuka>"
+    Text = "Setelah menyelesaikan \"Operasi\"Bab 4·Normal"
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "Canto dari Janin Suci"
@@ -785,10 +797,7 @@ Transkripsi tidak mempengaruhi jenis dan nilai atribut utama Covenant.>]]
     Text = "\"Operasi Penyelidikan\"Bab 3 ·Keras"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "Selesaikan \"Operasi Penyelidikan\"3-5·Normal dan Bab 2·Keras untuk membuka kunci"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi Penyelidikan \"Awas anjing\"·Keras telah dibuka>"
+    Text = "Setelah menyelesaikan \"Operasi Penyelidikan\"Bab 2·Normal"
   },
   FeatureUnlock_17045_FeatureName = {
     Text = "Roda Takdir Terpecah"
@@ -831,7 +840,7 @@ Transkripsi tidak mempengaruhi jenis dan nilai atribut utama Covenant.>]]
     Text = "Selesaikan Caro·RetakanⅧ untuk membuka"
   },
   FeatureUnlock_17052_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_17053_FeatureName = {
     Text = "Penukaran Fase"
@@ -926,9 +935,6 @@ Mode ini adalah permainan tambahan yang diberikan oleh permainan, untuk mengejar
   FeatureUnlock_17068_FeatureName = {
     Text = "\"Operasi\"Bab 1 ·Keras"
   },
-  FeatureUnlock_17068_LockTip = {
-    Text = "Setelah menyelesaikan \"Operasi\"3-5·Normal, akan terbuka."
-  },
   FeatureUnlock_17069_FeatureName = {
     Text = "\"Operasi Penyelidikan\"·Keras"
   },
@@ -942,10 +948,7 @@ Mode ini adalah permainan tambahan yang diberikan oleh permainan, untuk mengejar
     Text = "\"Operasi\"Bab 6 ·Keras"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "Selesaikan \"Operasi Penyelidikan\"Bab 5·Keras dan Bab 6·Normal untuk membuka kunci"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi \"Bintang Bengkok\"·Kesulitan Keras telah dibuka>"
+    Text = "Setelah menyelesaikan \"Operasi Penyelidikan\"Bab 5·Normal"
   },
   FeatureUnlock_17071_FeatureName = {
     Text = "Perahu Laut Gelap"
@@ -996,13 +999,13 @@ Kirim Pembangun untuk menyelesaikan tugas, dapatkan Perak dan berbagai bahan.>]]
     Text = "Sementara belum dibuka"
   },
   FeatureUnlock_20227_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_20455_LockTip = {
     Text = "Selesaikan \"Harapan Ksatria\"·Normal untuk membuka kunci"
   },
   FeatureUnlock_20456_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_20457_LockTip = {
     Text = "Sementara belum dibuka"
@@ -1014,7 +1017,7 @@ Kirim Pembangun untuk menyelesaikan tugas, dapatkan Perak dan berbagai bahan.>]]
     Text = "Sementara belum dibuka"
   },
   FeatureUnlock_20460_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_20461_LockTip = {
     Text = "Selesaikan \"Pemimpin Pucat\"·Normal untuk membuka"
@@ -1023,7 +1026,7 @@ Kirim Pembangun untuk menyelesaikan tugas, dapatkan Perak dan berbagai bahan.>]]
     Text = "Sementara belum dibuka"
   },
   FeatureUnlock_20463_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_20785_FeatureName = {
     Text = "Penyelidikan Penukaran"
@@ -1084,7 +1087,7 @@ Menggunakan Menofin untuk tantangan dapat memberikan bahan peningkatan Keterampi
     Text = "Sementara belum dibuka"
   },
   FeatureUnlock_23701_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_24502_LockTip = {
     Text = "Selesaikan \"Pujian Mawar\"·Normal untuk membuka"
@@ -1093,7 +1096,7 @@ Menggunakan Menofin untuk tantangan dapat memberikan bahan peningkatan Keterampi
     Text = "Sementara belum dibuka"
   },
   FeatureUnlock_24504_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_25070_LockTip = {
     Text = "Selesaikan \"Selangkah Lagi\"·Normal untuk membuka"
@@ -1102,7 +1105,7 @@ Menggunakan Menofin untuk tantangan dapat memberikan bahan peningkatan Keterampi
     Text = "Sementara belum dibuka"
   },
   FeatureUnlock_25072_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_25256_FeatureName = {
     Text = "Efek-d regional terlarang"
@@ -1124,7 +1127,7 @@ Penjaga dapat mengirim beberapa tim untuk menantang dan mendapatkan Nuklir Jiwa 
     Text = "Selesaikan \"Operasi\"1-10 ·Normal untuk membuka"
   },
   FeatureUnlock_36165_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_36166_LockTip = {
     Text = "Selesaikan \"Segala Sesuatu Seperti Biasa\"·Normal untuk membuka"
@@ -1139,7 +1142,7 @@ Penjaga dapat mengirim beberapa tim untuk menantang dan mendapatkan Nuklir Jiwa 
     Text = "Selesaikan \"Pesta Api yang Menyala\"·Normal untuk membuka kunci"
   },
   FeatureUnlock_36630_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_38850_FeatureName = {
     Text = "Peti harta wanda"
@@ -1157,7 +1160,7 @@ Penjaga dapat mengirim beberapa tim untuk menantang dan mendapatkan Nuklir Jiwa 
     Text = "Selesaikan \"Runtuhnya Raksasa\"·Normal untuk membuka"
   },
   FeatureUnlock_43520_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_44550_FeatureName = {Text = "Salvador"},
   FeatureUnlock_44568_LockTip = {
@@ -1167,7 +1170,7 @@ Penjaga dapat mengirim beberapa tim untuk menantang dan mendapatkan Nuklir Jiwa 
     Text = "Selesaikan \"Warna Darah\"·Normal untuk membuka"
   },
   FeatureUnlock_44570_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_44700_LockTip = {
     Text = "Setelah menyelesaikan \"Pembunuhan karena Cemburu\" di \"Catatan Tugas Khusus: Warna Darah\", akan terbuka."
@@ -1185,7 +1188,7 @@ Penjaga dapat mengirim beberapa tim untuk menantang dan mendapatkan Nuklir Jiwa 
     Text = "Setelah menyelesaikan \"Membakar Harapan Putih\" di \"Catatan Tugas Khusus: Warna Darah\" untuk membuka kunci"
   },
   FeatureUnlock_46186_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_46187_LockTip = {
     Text = "Selesaikan \"Fisi Damai\"·Normal untuk membuka"
@@ -1224,10 +1227,7 @@ Penjaga dapat mengirim beberapa tim untuk menantang dan mendapatkan Nuklir Jiwa 
     Text = "\"Operasi\"Bab 7 ·Keras"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "Setelah menyelesaikan \"Operasi Penyelidikan\" Bab 6·Keras dan Bab 7·Normal, akan terbuka."
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi \"Sungai Nafsu\"·Kesulitan Keras telah dibuka>"
+    Text = "Setelah menyelesaikan \"Operasi\" Bab 6·Normal"
   },
   FeatureUnlock_48922_FeatureName = {
     Text = "\"Operasi\"Bab 7 ·Kegilaan"
@@ -1376,7 +1376,7 @@ Penjaga dapat mengirim beberapa tim untuk menantang dan mendapatkan Nuklir Jiwa 
     Text = "Setelah menyelesaikan Bab Pendahuluan, fitur akan terbuka."
   },
   FeatureUnlock_51759_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_54118_FeatureName = {
     Text = "Dengan buku mawar"
@@ -1385,7 +1385,7 @@ Penjaga dapat mengirim beberapa tim untuk menantang dan mendapatkan Nuklir Jiwa 
     Text = "Sebelum taman layu"
   },
   FeatureUnlock_55458_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_55459_LockTip = {
     Text = "Selesaikan \"Rose's Dwelling\"·Normal untuk membuka"
@@ -1400,7 +1400,7 @@ Penjaga dapat mengirim beberapa tim untuk menantang dan mendapatkan Nuklir Jiwa 
     Text = "Selesaikan \"Berburu dengan Senang!\"·Normal untuk membuka"
   },
   FeatureUnlock_57709_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_57710_LockTip = {
     Text = "Sementara belum dibuka"
@@ -1409,7 +1409,7 @@ Penjaga dapat mengirim beberapa tim untuk menantang dan mendapatkan Nuklir Jiwa 
     Text = "Selesaikan \"Orang yang Kembali ke Elworth\"·Normal untuk membuka"
   },
   FeatureUnlock_57714_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_58025_FeatureName = {
     Text = "Kegiatan Murphy"
@@ -1473,19 +1473,13 @@ Dia terbangun dengan kaget dari tidurnya. Segala sesuatu dalam mimpi itu, tidak 
     Text = "\"Operasi\" Bab Terakhir ·Keras"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "Setelah menyelesaikan \"Operasi Penyelidikan\"Bab 8·Keras dan Bab 9·Normal, akan terbuka."
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi \"Ketika Mimpi Panjang Berakhir\"· Tingkat Kesulitan Keras telah dibuka>"
+    Text = "Setelah menyelesaikan \"Operasi Penyelidikan\" Bab 8·Normal akan terbuka"
   },
   FeatureUnlock_58911_FeatureName = {
     Text = "\"Operasi\"Bab 8 ·Keras"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "Selesaikan \"Operasi Penyelidikan\"Bab 7·Keras dan Bab 8·Normal untuk membuka kunci"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi Penyelidikan \"Symphony terakhir\"·Keras telah dibuka>"
+    Text = "Setelah menyelesaikan \"Operasi\"Bab 7·Normal, akan terbuka."
   },
   FeatureUnlock_58912_FeatureName = {
     Text = "\"Operasi\"Bab 8 ·Kegilaan"
@@ -1532,9 +1526,6 @@ Dia terbangun dengan kaget dari tidurnya. Segala sesuatu dalam mimpi itu, tidak 
   FeatureUnlock_68887_FeatureName = {
     Text = "Aktivitas Clementine"
   },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "Genesis Tulu"
-  },
   FeatureUnlock_68889_FeatureName = {
     Text = "Kegiatan Tulu"
   },
@@ -1558,7 +1549,7 @@ Dia terbangun dengan kaget dari tidurnya. Segala sesuatu dalam mimpi itu, tidak 
     Text = "Belum ada koleksi terkait."
   },
   FeatureUnlock_71851_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_72031_FeatureName = {
     Text = "\"Operasi\"Bab 1 Babak Bintang"
@@ -1579,10 +1570,7 @@ Dia terbangun dengan kaget dari tidurnya. Segala sesuatu dalam mimpi itu, tidak 
     Text = "\"Operasi\"Bab 1 Bintang · Keras"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "Selesaikan \"Operasi\"Babak Bintang 1·Normal untuk membuka kunci"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi \"Kembali ke Kota Kabut\"· Tingkat Kesulitan Keras telah dibuka>"
+    Text = "Setelah menyelesaikan \"Operasi\"Bab 9·Normal, akan terbuka"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "Kegiatan Rekaman Ulang Murphy"
@@ -1594,13 +1582,13 @@ Dia terbangun dengan kaget dari tidurnya. Segala sesuatu dalam mimpi itu, tidak 
     Text = "Sementara belum dibuka"
   },
   FeatureUnlock_74241_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_74337_FeatureName = {
     Text = "Aktivitas Putaran Terbalik"
   },
   FeatureUnlock_74341_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_74348_FeatureName = {
     Text = "Salvador Reprint Event"
@@ -1639,10 +1627,7 @@ Dia terbangun dengan kaget dari tidurnya. Segala sesuatu dalam mimpi itu, tidak 
     Text = "\"Operasi Penyelidikan\" Bab 2 Bintang ·Keras"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "Setelah menyelesaikan \"Operasi\" Bab bintang ke-1 bagian Keras dan Bab ke-2 bagian Normal, akan terbuka"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasi Investigasi\"Transformasi\"·Tingkat Kesulitan Tinggi Telah Dibuka>"
+    Text = "Selesaikan \"Operasi\"Babak Bintang 1·Normal untuk membuka kunci"
   },
   FeatureUnlock_80318_FeatureName = {
     Text = "\"Operasi Penyelidikan\" Bab 2 Bintang"
@@ -1660,10 +1645,10 @@ Dia terbangun dengan kaget dari tidurnya. Segala sesuatu dalam mimpi itu, tidak 
     Text = "Keper Sanga bergerak"
   },
   FeatureUnlock_84356_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_88941_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_88942_FeatureName = {
     Text = "Aktivitas Kastor"
@@ -1696,29 +1681,26 @@ Dia terbangun dengan kaget dari tidurnya. Segala sesuatu dalam mimpi itu, tidak 
     Text = "\"Operasi Penyelidikan\"Bab 3 Bintang ·Keras"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "Selesaikan bab 2 dari \"Operasi Penyelidikan\" bagian bintang · Kesulitan dan bab 3 · Umum untuk membuka kunci"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Operasi Penyelidikan\"Pesta\"· Tingkat Kesulitan telah dibuka>"
+    Text = "Selesaikan bab 2 dari \"Operasi Penyelidikan\" bagian bintang · Umum untuk membuka kunci"
   },
   FeatureUnlock_91238_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_91239_FeatureName = {Text = "Acara Roma"},
   FeatureUnlock_94856_FeatureName = {
     Text = "Kegiatan Musim Panas Spesial Bagian Pertama"
   },
   FeatureUnlock_94857_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_95783_FeatureName = {
     Text = "Duel Shein beraktivitas"
   },
   FeatureUnlock_97143_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_97144_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_97145_FeatureName = {
     Text = "Kegiatan Katyugura"
@@ -1730,7 +1712,7 @@ Dia terbangun dengan kaget dari tidurnya. Segala sesuatu dalam mimpi itu, tidak 
     Text = "Genesis Aequor Lady Event"
   },
   FeatureUnlock_97894_LockTip = {
-    Text = "<Posse:Selesaikan 「Operasi Investigasi」1-2·Normal untuk membuka>"
+    Text = "<Posse:Selesaikan \"Operasi Investigasi\"1-2·Normal untuk membuka>"
   },
   FeatureUnlock_97895_FeatureName = {
     Text = "Kegiatan Musim Panas Spesial·Bagian Bawah"

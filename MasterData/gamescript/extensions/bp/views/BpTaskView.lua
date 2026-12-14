@@ -99,8 +99,7 @@ function BpTaskView:CheckEnergyOver()
     end
   end
   if energyItemNum > 0 then
-    do return GetEnergyCheckUtils.EnergyIsOverMax end
-    return GetEnergyCheckUtils.EnergyIsOverMax, energyItemNum, 1, nil, ipairs(BpTaskModel.Instance.curTaskList)
+    return GetEnergyCheckUtils.EnergyIsOverMax(energyItemNum)
   else
     return false
   end
@@ -122,8 +121,7 @@ function BpTaskView:_InitTaskTabGroupView()
     end
     return #BpTaskModel.Instance.taskTabList
   end, function(view, index)
-    do return self._TaskTabCellAtIndex, self, view end
-    return self._TaskTabCellAtIndex, self, view, index
+    return self:_TaskTabCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -146,8 +144,7 @@ function BpTaskView:_InitTaskItemGroupView()
     end
     return #BpTaskModel.Instance.curTaskList
   end, function(view, index)
-    do return self._TaskItemCellAtIndex, self, view end
-    return self._TaskItemCellAtIndex, self, view, index
+    return self:_TaskItemCellAtIndex(view, index)
   end, function()
     return width, height
   end)

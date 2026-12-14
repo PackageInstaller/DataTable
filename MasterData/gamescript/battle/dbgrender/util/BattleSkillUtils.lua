@@ -11,30 +11,7 @@ function BattleSkillUtils.GetCondListValueByIndex(condListCfg, index)
   return entry[2]
 end
 
-function BattleSkillUtils.RebuildDescArgsFromSkillArgs(descKey, skillArgs)
-  local argMap = {}
-  for i, v in ipairs(skillArgs or {}) do
-    if type(v) == "number" then
-      argMap[i] = math.ceil(v)
-    else
-      argMap[i] = v
-    end
-  end
-  local curValues = {}
-  local baseValues = {}
-  local slots = SkillUtils.ParseCnDescSlots(descKey or "")
-  for _, slot in ipairs(slots) do
-    local value = 0
-    if slot.argNum then
-      value = argMap[slot.argNum] or 0
-    end
-    table.insert(curValues, value)
-    table.insert(baseValues, value)
-  end
-  return {curValues = curValues, baseValues = baseValues}
-end
-
-function BattleSkillUtils.BuildDisplayBattleDesc(skillTid, condList, skillArgs, descArgs)
+function BattleSkillUtils.BuildDisplayBattleDesc(skillTid, condList, _, descArgs)
   local skillCfg = DT.Skill and DT.Skill[skillTid]
   if not skillCfg then
     return nil
@@ -44,14 +21,10 @@ function BattleSkillUtils.BuildDisplayBattleDesc(skillTid, condList, skillArgs, 
   if not battleDescKey then
     return nil
   end
-  if type(skillArgs) == "table" and #skillArgs > 0 then
-    descArgs = BattleSkillUtils.RebuildDescArgsFromSkillArgs(battleDescKey, skillArgs)
-  end
-  do return BattleSkillUtils.__ReplaceDescArgs, battleDescKey end
-  return BattleSkillUtils.__ReplaceDescArgs, battleDescKey, descArgs or {
+  return BattleSkillUtils.__ReplaceDescArgs(battleDescKey, descArgs or {
     curValues = {},
     baseValues = {}
-  }, {}
+  })
 end
 
 function BattleSkillUtils.GetBreakAndPotencyLevel(awaker)
@@ -103,13 +76,12 @@ function BattleSkillUtils.GetSkillName(skillCfg, breakLevel, potencyLevel, param
     local tempResult = CmdParserUtils.GetCfgByCond(skillCfg.tempName, cmdParser, parserEnv)
     if tempResult then
       local name = LT.Text(tempResult)
-      do return BattleSkillUtils.ResolveShowIfStateText, name end
-      return BattleSkillUtils.ResolveShowIfStateText, name, {
+      return BattleSkillUtils.ResolveShowIfStateText(name, {
         awaker = parserEnv.awaker,
         card = parserEnv.card,
         skillId = parserEnv.skillId,
         cmdParserClient = cmdParser
-      }, parserEnv.skillId
+      })
     end
   end
   local newParams = table.clone(params or {})
@@ -121,13 +93,7 @@ function BattleSkillUtils.GetSkillName(skillCfg, breakLevel, potencyLevel, param
     return ""
   end
   name = LT.Text(name)
-  do return BattleSkillUtils.ResolveShowIfStateText, name end
-  return BattleSkillUtils.ResolveShowIfStateText, name, newParams, name, {
-    awaker = parserEnv.awaker,
-    card = parserEnv.card,
-    skillId = parserEnv.skillId,
-    cmdParserClient = cmdParser
-  }, parserEnv.skillId
+  return BattleSkillUtils.ResolveShowIfStateText(name, newParams)
 end
 
 function BattleSkillUtils.GetSkillIcon(skillCfg, params)
@@ -157,6 +123,27 @@ function BattleSkillUtils.GetSkillIcon(skillCfg, params)
   return skillCfg.Icon or ""
 end
 
+function BattleSkillUtils.GetOwnerMismatchPVPCardIcon(skillCfg, ownerUid)
+  if not skillCfg or not skillCfg.AwakerID then
+    return nil
+  end
+  if not ownerUid then
+    return nil
+  end
+  if not bg or not bg.battleDataCenter then
+    return nil
+  end
+  local owner = bg.battleDataCenter:GetAwakerDataModel(ownerUid)
+  if not owner or owner.tid == skillCfg.AwakerID then
+    return nil
+  end
+  local awakerCfg = DT.AwakerConfig[owner.tid]
+  if not awakerCfg or not awakerCfg.PVPCardIcon then
+    return nil
+  end
+  return bg.battleDataCenter:ReplaceSkinPath(awakerCfg.PVPCardIcon, ownerUid)
+end
+
 function BattleSkillUtils.ResolveShowIfStateText(str, params)
   if not str or not string.find(str, "%[ShowIfState:") then
     return str
@@ -170,12 +157,10 @@ function BattleSkillUtils.ResolveShowIfStateText(str, params)
     parserEnv.awaker = parserEnv.card.awaker
   end
   if not parserEnv.awaker and not parserEnv.card then
-    do return string.replace, str, "%[ShowIfState:.-%]" end
-    return string.replace, str, "%[ShowIfState:.-%]", "", nil
+    return string.replace(str, "%[ShowIfState:.-%]", "")
   end
   local cmdParser = params and params.cmdParserClient or BattleCmdParserClient(parserEnv)
-  do return string.gsub, str, "%[ShowIfState:(.-)%]" end
-  return string.gsub, str, "%[ShowIfState:(.-)%]", function(cmd)
+  return string.gsub(str, "%[ShowIfState:(.-)%]", function(cmd)
     local value = cmdParser:GetValueByCmd(cmd)
     if not value or 0 == value or false == value then
       return ""
@@ -184,17 +169,14 @@ function BattleSkillUtils.ResolveShowIfStateText(str, params)
     if stateId then
       local stateCfg = DT.State[tonumber(stateId)]
       if stateCfg and stateCfg.Name then
-        do return LT.Text end
-        return LT.Text, stateCfg.Name
+        return LT.Text(stateCfg.Name)
       end
     end
     if type(value) == "number" then
-      do return tostring, math.ceil(value) end
-      return tostring, math.ceil(value)
+      return tostring(math.ceil(value))
     end
-    do return tostring end
-    return tostring, value, math.ceil(value)
-  end
+    return tostring(value)
+  end)
 end
 
 function BattleSkillUtils.GetSkillDesc(skillCfg, breakLevel, potencyLevel, params)
@@ -233,14 +215,9 @@ function BattleSkillUtils.GetSkillBattleDesc(skillCfg, breakLevel, potencyLevel,
   newParams.breakSkillLevel = breakLevel
   newParams.potencyLevel = potencyLevel
   newParams.skillId = skillCfg.ID
-  do return BattleSkillUtils.GetMatchTQ, (SkillCfgUtils.GetFieldBattleDesc(skillCfg.ID, nil, {
+  return BattleSkillUtils.GetMatchTQ(SkillCfgUtils.GetFieldBattleDesc(skillCfg.ID, nil, {
     awaker = params.awaker
-  })) end
-  return BattleSkillUtils.GetMatchTQ, SkillCfgUtils.GetFieldBattleDesc(skillCfg.ID, nil, {
-    awaker = params.awaker
-  }), newParams, nil, {
-    awaker = params.awaker
-  }, params.awaker
+  }), newParams)
 end
 
 function BattleSkillUtils.IsXCostText(costText)
@@ -255,8 +232,7 @@ function BattleSkillUtils.GetSkillCost(skillCfg, breakLevel, potencyLevel, param
   newParams.breakSkillLevel = breakLevel
   newParams.potencyLevel = potencyLevel
   newParams.skillId = skillCfg.ID
-  do return BattleSkillUtils.GetMatchTQ, skillCfg.Cost end
-  return BattleSkillUtils.GetMatchTQ, skillCfg.Cost, newParams
+  return BattleSkillUtils.GetMatchTQ(skillCfg.Cost, newParams)
 end
 
 function BattleSkillUtils.GetResolvedSkillCost(skillCfg, breakLevel, potencyLevel, params)
@@ -275,8 +251,7 @@ function BattleSkillUtils.GetResolvedSkillCost(skillCfg, breakLevel, potencyLeve
     return "X"
   end
   if tonumber(cost) then
-    do return tonumber end
-    return tonumber, cost, nil, nil, nil, nil, nil
+    return tonumber(cost)
   end
   local parserEnv = {
     awaker = newParams.awaker,
@@ -289,8 +264,7 @@ function BattleSkillUtils.GetResolvedSkillCost(skillCfg, breakLevel, potencyLeve
   local cmdParser = newParams.cmdParserClient or BattleCmdParserClient(parserEnv)
   local value = cmdParser:GetValueByCmd(cost)
   if type(value) == "number" then
-    do return math.max, 0, math.ceil(value) end
-    return math.max, 0, math.ceil(value)
+    return math.max(0, math.ceil(value))
   end
   return value
 end
@@ -300,8 +274,7 @@ function BattleSkillUtils.GetSkillType(skillCfg, breakLevel, potencyLevel)
     return
   end
   assert(skillCfg.Type, string.format("skillCfg.Type is nil, skillCfg.Name = %s", skillCfg.Name))
-  do return BattleUtilServer.GetTQList, skillCfg.Type, breakLevel end
-  return BattleUtilServer.GetTQList, skillCfg.Type, breakLevel, potencyLevel, string.format("skillCfg.Type is nil, skillCfg.Name = %s", skillCfg.Name)
+  return BattleUtilServer.GetTQList(skillCfg.Type, breakLevel, potencyLevel)
 end
 
 function BattleSkillUtils.GetSkillGlowCond(skillCfg, breakLevel, potencyLevel)
@@ -313,8 +286,7 @@ function BattleSkillUtils.GetSkillGlowCond(skillCfg, breakLevel, potencyLevel)
     potencyLevel = potencyLevel,
     skillId = skillCfg.ID
   }
-  do return BattleSkillUtils.GetMatchTQ, skillCfg.GlowCond end
-  return BattleSkillUtils.GetMatchTQ, skillCfg.GlowCond, params
+  return BattleSkillUtils.GetMatchTQ(skillCfg.GlowCond, params)
 end
 
 function BattleSkillUtils.GetSkillCmdList(skillCfg, breakLevel, potencyLevel)
@@ -326,8 +298,7 @@ function BattleSkillUtils.GetSkillCmdList(skillCfg, breakLevel, potencyLevel)
     potencyLevel = potencyLevel,
     skillId = skillCfg.ID
   }
-  do return BattleSkillUtils.GetMatchTQ, skillCfg.CmdList end
-  return BattleSkillUtils.GetMatchTQ, skillCfg.CmdList, params
+  return BattleSkillUtils.GetMatchTQ(skillCfg.CmdList, params)
 end
 
 function BattleSkillUtils.GetSkillCmdTarget(skillCfg, breakLevel, potencyLevel)
@@ -339,8 +310,7 @@ function BattleSkillUtils.GetSkillCmdTarget(skillCfg, breakLevel, potencyLevel)
     potencyLevel = potencyLevel,
     skillId = skillCfg.ID
   }
-  do return BattleSkillUtils.GetMatchTQ, skillCfg.CmdTarget end
-  return BattleSkillUtils.GetMatchTQ, skillCfg.CmdTarget, params
+  return BattleSkillUtils.GetMatchTQ(skillCfg.CmdTarget, params)
 end
 
 function BattleSkillUtils.GetSkillPara(skillCfg, breakLevel, potencyLevel)
@@ -352,8 +322,7 @@ function BattleSkillUtils.GetSkillPara(skillCfg, breakLevel, potencyLevel)
     potencyLevel = potencyLevel,
     skillId = skillCfg.ID
   }
-  do return BattleSkillUtils.GetMatchTQ, skillCfg.Para end
-  return BattleSkillUtils.GetMatchTQ, skillCfg.Para, params
+  return BattleSkillUtils.GetMatchTQ(skillCfg.Para, params)
 end
 
 function BattleSkillUtils.GetSkillExistState(skillCfg, breakLevel, potencyLevel, params)
@@ -371,26 +340,22 @@ function BattleSkillUtils.GetSkillExistState(skillCfg, breakLevel, potencyLevel,
 end
 
 function BattleSkillUtils.GetSkillStatePara(skillCfg, breakLevel, potencyLevel)
-  do return BattleUtilServer.GetTQList, skillCfg.StatePara, breakLevel end
-  return BattleUtilServer.GetTQList, skillCfg.StatePara, breakLevel, potencyLevel
+  return BattleUtilServer.GetTQList(skillCfg.StatePara, breakLevel, potencyLevel)
 end
 
 function BattleSkillUtils.GetSkillStateLayer(skillCfg, breakLevel, potencyLevel)
   if not skillCfg then
     return {}
   end
-  do return BattleUtilServer.GetTQList, skillCfg.StateLayer, breakLevel end
-  return BattleUtilServer.GetTQList, skillCfg.StateLayer, breakLevel, potencyLevel
+  return BattleUtilServer.GetTQList(skillCfg.StateLayer, breakLevel, potencyLevel)
 end
 
 function BattleSkillUtils.GetSkillOriginalCoefficient(skillCfg, breakLevel, potencyLevel)
-  do return BattleUtilServer.GetTQList, skillCfg.OriginalCoefficient, breakLevel end
-  return BattleUtilServer.GetTQList, skillCfg.OriginalCoefficient, breakLevel, potencyLevel
+  return BattleUtilServer.GetTQList(skillCfg.OriginalCoefficient, breakLevel, potencyLevel)
 end
 
 function BattleSkillUtils.GetSkillCoefficientTypelist(skillCfg, breakLevel, potencyLevel)
-  do return BattleUtilServer.GetTQList, skillCfg.CoefficientTypelist, breakLevel end
-  return BattleUtilServer.GetTQList, skillCfg.CoefficientTypelist, breakLevel, potencyLevel
+  return BattleUtilServer.GetTQList(skillCfg.CoefficientTypelist, breakLevel, potencyLevel)
 end
 
 function BattleSkillUtils.GetSkillEffectNameList(skillCfg, breakLevel, potencyLevel)
@@ -399,8 +364,7 @@ function BattleSkillUtils.GetSkillEffectNameList(skillCfg, breakLevel, potencyLe
     potencyLevel = potencyLevel,
     skillId = skillCfg.ID
   }
-  do return BattleSkillUtils.GetMatchTQ, skillCfg.EffectNameList end
-  return BattleSkillUtils.GetMatchTQ, skillCfg.EffectNameList, params
+  return BattleSkillUtils.GetMatchTQ(skillCfg.EffectNameList, params)
 end
 
 function BattleSkillUtils.GetSkillPropertyNameList(skillCfg, breakLevel, potencyLevel)
@@ -409,8 +373,7 @@ function BattleSkillUtils.GetSkillPropertyNameList(skillCfg, breakLevel, potency
     potencyLevel = potencyLevel,
     skillId = skillCfg.ID
   }
-  do return BattleSkillUtils.GetMatchTQ, skillCfg.PropertyNameList end
-  return BattleSkillUtils.GetMatchTQ, skillCfg.PropertyNameList, params
+  return BattleSkillUtils.GetMatchTQ(skillCfg.PropertyNameList, params)
 end
 
 function BattleSkillUtils.GetSkillNameByTid(skillTid, ownerAwakerOrNil)
@@ -420,8 +383,7 @@ function BattleSkillUtils.GetSkillNameByTid(skillTid, ownerAwakerOrNil)
   end
   local _, potencyLevel = BattleSkillUtils.GetBreakAndPotencyLevel(ownerAwakerOrNil)
   local breakSkillLevel = BattleSkillUtils.GetBreakSkillLevel(ownerAwakerOrNil)
-  do return BattleSkillUtils.GetSkillName, skillCfg, breakSkillLevel end
-  return BattleSkillUtils.GetSkillName, skillCfg, breakSkillLevel, potencyLevel
+  return BattleSkillUtils.GetSkillName(skillCfg, breakSkillLevel, potencyLevel)
 end
 
 function BattleSkillUtils.GetCardDesc(skillId, ownerAwaker, skillLevel, cardArgs, card)
@@ -446,8 +408,7 @@ function BattleSkillUtils.GetCardDesc(skillId, ownerAwaker, skillLevel, cardArgs
     curValues = {},
     baseValues = {}
   }
-  do return BattleSkillUtils.__ReplaceDescArgs, desc end
-  return BattleSkillUtils.__ReplaceDescArgs, desc, cardArgs, skillLevel or 1, params
+  return BattleSkillUtils.__ReplaceDescArgs(desc, cardArgs)
 end
 
 function BattleSkillUtils.GetCardEnchantSmallIcon(runeTid, cardUid)
@@ -478,8 +439,7 @@ function BattleSkillUtils.__ReplaceDescArgs(desc, cardArgs, cnDesc)
   local slots = SkillUtils.ParseCnDescSlots(cnDesc)
   local replaceParam = SkillUtils.BuildDescArgsReplaceParam(slots, cardArgs.curValues)
   desc = SkillUtils.ReplaceDescArgPlaceholders(desc, slots, replaceParam)
-  do return StateDataUtils.ReplacePosAwakerNameText end
-  return StateDataUtils.ReplacePosAwakerNameText, desc, slots, replaceParam
+  return StateDataUtils.ReplacePosAwakerNameText(desc)
 end
 
 function BattleSkillUtils.IsColdBloodRecoverTimes()
@@ -523,8 +483,7 @@ function BattleSkillUtils.GetMatchTQList(tqListOrCondList, params)
       return result
     end
   end
-  do return BattleUtilServer.GetTQList, tqListOrCondList, breakSkillLevel end
-  return BattleUtilServer.GetTQList, tqListOrCondList, breakSkillLevel, potencyLevel
+  return BattleUtilServer.GetTQList(tqListOrCondList, breakSkillLevel, potencyLevel)
 end
 
 function BattleSkillUtils.GetMatchTQ(tqTextOrCondText, params)
@@ -537,13 +496,11 @@ function BattleSkillUtils.GetMatchTQ(tqTextOrCondText, params)
       return result
     end
   end
-  do return BattleUtilServer.GetTQText, tqTextOrCondText, breakSkillLevel end
-  return BattleUtilServer.GetTQText, tqTextOrCondText, breakSkillLevel, potencyLevel
+  return BattleUtilServer.GetTQText(tqTextOrCondText, breakSkillLevel, potencyLevel)
 end
 
 function BattleSkillUtils.GetBlessingCardMarkStateId()
-  do return DT.GetOriginalConstant end
-  return DT.GetOriginalConstant, "BlessingCardType"
+  return DT.GetOriginalConstant("BlessingCardType")
 end
 
 function BattleSkillUtils.IsBlessingCard(cardUid)

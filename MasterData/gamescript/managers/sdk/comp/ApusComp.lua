@@ -28,7 +28,7 @@ function ApusComp:Update(deltaTime)
     return
   end
   local isLoading = BattleManager.Instance.isBattleResReady
-  if not bg.battleScene or not isLoading then
+  if bg.battleScene and not isLoading then
     Apus.engine_stats_update_delta_time(UnityTime.unscaledDeltaTime)
   end
 end

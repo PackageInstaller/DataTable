@@ -44,8 +44,7 @@ end
 
 function M.get_check_update_res_info_cache(namespace, res_key)
   local ks = get_check_update_res_info_keystore(namespace, res_key)
-  do return ks.get end
-  return ks.get, ks
+  return ks:get()
 end
 
 function M.check_and_update(namespace, res_info, opts, listeners)
@@ -278,8 +277,7 @@ function M.group_res_update(namespace, res_key, group_name, opts, listeners)
 end
 
 function M.get_res_state(_namespace, _res_key, info_flags)
-  do return ER.get_res_state, _namespace, _res_key end
-  return ER.get_res_state, _namespace, _res_key, info_flags
+  return ER.get_res_state(_namespace, _res_key, info_flags)
 end
 
 function M.get_simple_res_state(_namespace, _res_key)

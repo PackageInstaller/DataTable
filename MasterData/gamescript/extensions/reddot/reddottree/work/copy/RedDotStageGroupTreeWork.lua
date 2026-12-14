@@ -9,8 +9,7 @@ function RedDotStageGroupTreeWork:Execute()
   if not MainCopyDataUtils.IsStageGroupUnlock(self.stageGroupTid) then
     return false
   end
-  do return Super.Execute end
-  return Super.Execute, self
+  return Super.Execute(self)
 end
 
 return RedDotStageGroupTreeWork

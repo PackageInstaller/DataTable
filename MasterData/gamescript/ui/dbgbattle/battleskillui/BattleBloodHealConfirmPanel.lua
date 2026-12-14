@@ -19,8 +19,7 @@ function BattleBloodHealConfirmPanel:OnBind(binder)
   self:BindConfirmGroup()
   self:BindBloodHeal()
   binder:BindToVisible(self.ui.Group_Button, function()
-    do return bg.battleDataCenter.IsMyActionCamp end
-    return bg.battleDataCenter.IsMyActionCamp, bg.battleDataCenter
+    return bg.battleDataCenter:IsMyActionCamp()
   end)
 end
 
@@ -70,19 +69,16 @@ end
 
 function BattleBloodHealConfirmPanel:BindBloodHeal()
   self.binder:BindToText(self.ui.Text_Value, function()
-    do return self.GetBloodHealValue end
-    return self.GetBloodHealValue, self
+    return self:GetBloodHealValue()
   end)
   local skillId = bg.DT.GetConstant("BloodHealSkill")
   local skillCfg = bg.DT.Skill[skillId]
   self.binder:SetText(self.ui.Text_C_Title, skillCfg and skillCfg.Name or "")
   self.binder:BindToImageFillAmount(self.ui.Image_Blood, function()
-    do return self.GetBloodHealProgress end
-    return self.GetBloodHealProgress, self
+    return self:GetBloodHealProgress()
   end)
   self.binder:BindToImageFillAmount(self.ui.Image_water01, function()
-    do return self.GetBloodHealProgress end
-    return self.GetBloodHealProgress, self
+    return self:GetBloodHealProgress()
   end)
   self.ui.Image_water01:SetActive(false)
   self.binder:BindToRaw(function(_, progress, oldProgress)
@@ -92,12 +88,10 @@ function BattleBloodHealConfirmPanel:BindBloodHeal()
     local y = (topY - bottomY) * progress + bottomY
     self.ui.UI_Battle_Blood_Drop_Wave01.transform.anchoredPosition = Vector2(x, y)
   end, function()
-    do return self.GetBloodHealProgress end
-    return self.GetBloodHealProgress, self
+    return self:GetBloodHealProgress()
   end)
   self.binder:BindToVisible(self.ui.Group_Max, function()
-    do return self.GetBloodHealProgress end
-    return self.GetBloodHealProgress, self
+    return self:GetBloodHealProgress()
   end)
   self.binder:BindToVisible(self.ui.UI_Battle_Blood_Drop_Wave01, function()
     return self:GetBloodHealProgress() < 1
@@ -111,23 +105,20 @@ end
 function BattleBloodHealConfirmPanel:GetBloodHealValue()
   local cmdParser = BattleCmdParserClient({})
   local value = cmdParser:GetValueByCmd(bg.DT.GetConstant("BloodHealCount"))
-  do return Mathf.CeilToInt end
-  return Mathf.CeilToInt, value, bg.DT.GetConstant("BloodHealCount")
+  return Mathf.CeilToInt(value)
 end
 
 function BattleBloodHealConfirmPanel:GetBloodHealMaxValue()
   local cmdParser = BattleCmdParserClient({})
   local stateCfg = DT.State[bg.DT.GetConstant("BloodHealStateId")]
-  do return cmdParser.GetValueByCmd, cmdParser end
-  return cmdParser.GetValueByCmd, cmdParser, stateCfg.MaxLayer
+  return cmdParser:GetValueByCmd(stateCfg.MaxLayer)
 end
 
 function BattleBloodHealConfirmPanel:GetBloodHealProgress()
   local cur = self:GetBloodHealValue()
   local max = self:GetBloodHealMaxValue()
   if max and 0 ~= max then
-    do return math.min, 1 end
-    return math.min, 1, cur / max
+    return math.min(1, cur / max)
   end
   return 0
 end

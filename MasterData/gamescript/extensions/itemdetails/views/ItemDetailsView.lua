@@ -124,6 +124,12 @@ function ItemDetailsView:_RefreshAll()
   self:_RefreshLayout()
 end
 
+function ItemDetailsView:_GetShowOwn(itemType)
+  local showOwnTxtTypeGroup = DT.GetOriginalConstant("ItemTipsNum")
+  local showOwn = table.contains(showOwnTxtTypeGroup, itemType)
+  return showOwn and itemType ~= ItemType.Weapon
+end
+
 function ItemDetailsView:_RefreshBasicInfo(itemData)
   local tid = itemData.tid
   local itemType = ItemDetailsModel.Instance:GetItemType()
@@ -149,12 +155,11 @@ function ItemDetailsView:_RefreshBasicInfo(itemData)
   self:SetText(self.ui.Text_Type, subTypeName)
   self:SetTextColorByHtml(self.ui.Text_Type, boundTextColor)
   self:SetTextColorByHtml(self.ui.Textt_Main_Property_Count, boundTextColor)
-  local showOwnTxtTypeGroup = DT.GetOriginalConstant("ItemTipsNum")
-  local showOwn = table.contains(showOwnTxtTypeGroup, itemType)
+  local showOwn = self:_GetShowOwn(itemType)
   self.ui.Image_Possess:SetActive(showOwn)
   if showOwn then
-    local ownNum = ItemDataUtils.IsPayMoneyType(tid) and ItemDataUtils.GetPayMoneyTotalNum() or ItemDataUtils.GetItemNum(tid)
-    self:SetText(self.ui.Text_Possess, LT.Textf("CommonTipsOwnedText", ownNum))
+    local ownNum = ItemDataUtils.IsPayMoneyOrFreePayMoneyType(tid) and ItemDataUtils.GetPayMoneyTotalNum() or ItemDataUtils.GetItemNum(tid)
+    self:SetText(self.ui.Text_Possess, LT.Textf("CommonTipsOwnedText", UICurrencyUtils.FormatTradeNum(ownNum)))
     self:SetTextColorByHtml(self.ui.Text_Possess, boundTextColor)
   end
   local itemSubType = ItemDetailsModel.Instance:GetItemSubType()
@@ -206,11 +211,8 @@ function ItemDetailsView:_RefreshWeaponInfo(itemData)
     self.ui.Image_Max:SetActive(false)
   end
   if self.ui.Text_WeaponHave then
-    local showWeaponHave = self._openParams.showWeaponHave == true
-    self.ui.Text_WeaponHave:SetActive(showWeaponHave)
-    if showWeaponHave then
-      self:SetText(self.ui.Text_WeaponHave, ItemDataUtils.GetWeaponOwnedDisplayText(itemData.tid))
-    end
+    self.ui.Text_WeaponHave:SetActive(true)
+    self:SetText(self.ui.Text_WeaponHave, ItemDataUtils.GetWeaponOwnedDisplayText(itemData.tid))
   end
   local desc1 = SkillUtils.GetWeaponStateDesc(itemData.tid, itemData.level)
   if "" == desc1 then
@@ -586,11 +588,10 @@ end
 
 function ItemDetailsView:_GetItemDesc(tid)
   local config = ItemDataUtils.GetItemConfig(tid)
-  if ItemDataUtils.IsPayMoneyType(tid) and config then
+  if ItemDataUtils.IsPayMoneyOrFreePayMoneyType(tid) and config then
     local payMoneyNum = ItemDataUtils.GetItemNum(CommonDefine.CurrencyType.PayMoney, true)
     local freePayMoneyNum = ItemDataUtils.GetItemNum(CommonDefine.CurrencyType.FreePayMoney, true)
-    do return LT.Textf, config.Desc, payMoneyNum end
-    return LT.Textf, config.Desc, payMoneyNum, freePayMoneyNum, nil, nil, nil, nil, nil
+    return LT.Textf(config.Desc, payMoneyNum, freePayMoneyNum)
   end
   if config and config.SubType == ItemSubType.ActivityShowDropItem then
     local dropCfg = DT.Drop[config.SpParam and config.SpParam[1] or 0]
@@ -601,12 +602,10 @@ function ItemDetailsView:_GetItemDesc(tid)
           minItemCount = math.min(data.DropNum, minItemCount)
         end
       end
-      do return LT.Textf, config.Desc end
-      return LT.Textf, config.Desc, minItemCount, pairs(dropCfg.data_list)
+      return LT.Textf(config.Desc, minItemCount)
     end
   end
-  do return ItemDataUtils.GetItemDesc end
-  return ItemDataUtils.GetItemDesc, tid, LT.Textf, config.Desc, minItemCount, pairs(dropCfg.data_list)
+  return ItemDataUtils.GetItemDesc(tid)
 end
 
 function ItemDetailsView:_GetMainAttr()
@@ -633,8 +632,7 @@ function ItemDetailsView:_GetMainAttrName()
   local itemType = ItemDetailsModel.Instance:GetItemType()
   local tid = chosenItemData.tid
   if itemType == ItemType.Weapon then
-    do return ItemDataUtils.GetWeaponAttrName end
-    return ItemDataUtils.GetWeaponAttrName, tid
+    return ItemDataUtils.GetWeaponAttrName(tid)
   elseif itemType == ItemType.Trinket then
     local attr = self:_GetMainAttr()
     return attr and attr.name or ""
@@ -650,8 +648,7 @@ function ItemDetailsView:_GetMainAttrValue()
   local itemType = ItemDetailsModel.Instance:GetItemType()
   local tid = chosenItemData.tid
   if itemType == ItemType.Weapon then
-    do return ItemDataUtils.GetWeaponAttrValue end
-    return ItemDataUtils.GetWeaponAttrValue, tid, nil, nil
+    return ItemDataUtils.GetWeaponAttrValue(tid)
   elseif itemType == ItemType.Trinket then
     local attr = self:_GetMainAttr()
     local attrValue = attr and attr.count or ""

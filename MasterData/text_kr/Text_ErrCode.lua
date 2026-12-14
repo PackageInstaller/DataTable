@@ -45,13 +45,13 @@ local Text_ErrCode = readonly({
     Text = "스킬 업그레이드 조건에 미치지 못했습니다"
   },
   ErrCode_ERR_AWAKER_NOT_BREAKLEVEL_Desc = {
-    Text = "깨어남체 승격 레벨 부족"
+    Text = "각성체 승격 레벨 부족"
   },
   ErrCode_ERR_AWAKER_START_DROP_DATE_Desc = {
-    Text = "깨어남체가 아직 개방되지 않았습니다"
+    Text = "각성체가 아직 개방되지 않았습니다"
   },
   ErrCode_ERR_AWAKER_USED_Desc = {
-    Text = "깨어남체가 이미 사용되었습니다"
+    Text = "각성체가 이미 사용되었습니다"
   },
   ErrCode_ERR_AlREADY_BAN_Desc = {
     Text = "중복 블랙리스트 추가 불가"
@@ -69,13 +69,16 @@ local Text_ErrCode = readonly({
     Text = "블랙리스트 인원 수가 최대치에 도달했습니다"
   },
   ErrCode_ERR_BATTLE_CREATE_FAILED_Desc = {
-    Text = "전투 생성 실타래패"
+    Text = "전투 생성 실패"
+  },
+  ErrCode_ERR_BATTLE_FINISH_Desc = {
+    Text = "전투 종료됨"
   },
   ErrCode_ERR_BP_BUYLEVEL_NOT_ENOUGH_Desc = {
     Text = "패스 레벨 구매에 필요한 재화가 부족합니다"
   },
   ErrCode_ERR_BP_FAIL_Desc = {
-    Text = "작업 실타래패"
+    Text = "작업 실패"
   },
   ErrCode_ERR_BP_NOT_CONFIG_PRIZE_Desc = {
     Text = "패스에 구매 특권 가격이 설정되지 않습니다"
@@ -141,7 +144,7 @@ local Text_ErrCode = readonly({
     Text = "던전 도전의 스토리 라인 미션을 찾을 수 없습니다"
   },
   ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc = {
-    Text = "환몽 심잠 레벨 데이터 업데이트 중입니다. 잠시 후 다시 시도해 주세요."
+    Text = "환몽심잠 단계 데이터 업데이트 중입니다. 잠시 후 다시 시도해 주세요."
   },
   ErrCode_ERR_CHALLENGE_TASK_FINISH_Desc = {
     Text = "도전 과제가 완료되어, 보상을 다시 수령할 수 없습니다."
@@ -300,7 +303,7 @@ local Text_ErrCode = readonly({
     Text = "전용 카드가 변경되지 않아 전환할 수 없습니다"
   },
   ErrCode_ERR_EXCLUSIVE_CARD_NOT_SWITCH_Desc = {
-    Text = "전용 카드 전환 실타래패"
+    Text = "전용 카드 전환 실패"
   },
   ErrCode_ERR_EXCLUSIVE_CARD_NOT_UPGRADE_SWITCH_Desc = {
     Text = "전용 카드가 업그레이드되지 않아 전환할 수 없습니다"
@@ -309,7 +312,7 @@ local Text_ErrCode = readonly({
     Text = "해당 전용 카드 UUID를 찾을 수 없습니다"
   },
   ErrCode_ERR_EXPIRED_SUPPORTLIST_Desc = {
-    Text = "소환 전투 깨어남체가 만료되었습니다. 소환 목록을 새로 고치고 다시 선택하세요."
+    Text = "소환 전투 각성체가 만료되었습니다. 소환 목록을 새로 고치고 다시 선택하세요."
   },
   ErrCode_ERR_FACTORY_COMPOSE_ITEM_LOCK_Desc = {
     Text = "합성 아이템 미개방"
@@ -324,7 +327,7 @@ local Text_ErrCode = readonly({
     Text = "건물이 이미 존재하여 재건설할 수 없습니다"
   },
   ErrCode_ERR_FACTORY_HAVE_ACTOR_Desc = {
-    Text = "위치에 이미 깨어남체가 있어 입주할 수 없습니다"
+    Text = "위치에 이미 각성체가 있어 입주할 수 없습니다"
   },
   ErrCode_ERR_FACTORY_MAX_LEVEL_Desc = {
     Text = "건물이 최대 레벨에 도달하였습니다"
@@ -375,7 +378,7 @@ local Text_ErrCode = readonly({
     Text = "상점 갱신 횟수가 부족합니다"
   },
   ErrCode_ERR_HOME_PLAYERLEVEL_LOCK_Desc = {
-    Text = "깨어남자 조사 등급이 부족합니다"
+    Text = "각성자 조사 등급이 부족합니다"
   },
   ErrCode_ERR_ILLEGAL_CHARACTER_Desc = {
     Text = "요약에 비속어나 민감한 문자가 포함되어 있습니다. 다시 입력해 주세요."
@@ -394,6 +397,9 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_IN_COPIES_Desc = {
     Text = "던전 상태 오류, 다시 로그인해 주세요"
+  },
+  ErrCode_ERR_IN_PVP_WATCH_Desc = {
+    Text = "이미 관전 중입니다"
   },
   ErrCode_ERR_ITEM_BAG_FULL_Desc = {
     Text = "가방이 가득 찼습니다"
@@ -469,16 +475,16 @@ local Text_ErrCode = readonly({
     Text = "우편이 존재하지 않습니다"
   },
   ErrCode_ERR_MATCH_FAIL_Desc = {
-    Text = "매칭 실타래패"
+    Text = "매칭 실패"
   },
   ErrCode_ERR_MAXSUMMONLIMIT_Desc = {
-    Text = "최대 깨어남 가능 횟수에 도달했습니다!"
+    Text = "최대 각성 가능 횟수에 도달했습니다!"
   },
   ErrCode_ERR_MONEYCHALLENGE_NOT_CHALLENGE_Desc = {
     Text = "선택한 골드 던전은 도전할 수 없습니다"
   },
   ErrCode_ERR_MONEYCHALLENGE_NOT_CHOOSE_ROUSE_Desc = {
-    Text = "출전할 깨어남체를 선택해 주세요"
+    Text = "출전할 각성체를 선택해 주세요"
   },
   ErrCode_ERR_MONEYCHALLENGE_NOT_CONDITION_Desc = {
     Text = "선택한 골드 던전이 아직 미개방되었습니다. 지정된 조사 던전을 먼저 완료해 주세요!"
@@ -504,6 +510,12 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_NOT_HAVE_ITEM_Desc = {
     Text = "해당 아이템을 보유하지 않았습니다"
   },
+  ErrCode_ERR_NOT_IN_PVP_Desc = {
+    Text = "상대방이 PVP에서 나갔습니다"
+  },
+  ErrCode_ERR_NOT_IN_PVP_WATCH_Desc = {
+    Text = "이미 관전 중이 아닙니다"
+  },
   ErrCode_ERR_NOT_MOVE_Desc = {
     Text = "이동 불가"
   },
@@ -514,7 +526,7 @@ local Text_ErrCode = readonly({
     Text = "보상 조건을 충족하지 못하여 수령할 수 없습니다"
   },
   ErrCode_ERR_NO_AWAKER_DETAIL_Desc = {
-    Text = "개인 정보 업데이트 중입니다. 잠시 후 다시 확인해 주세요."
+    Text = "프로필 업데이트 중입니다. 잠시 후 다시 확인해 주세요."
   },
   ErrCode_ERR_NO_FRIEND_GAME_Desc = {
     Text = "현재 진행 중인 친선 경기가 없습니다."
@@ -553,7 +565,7 @@ local Text_ErrCode = readonly({
     Text = "해당 보상은 존재하지 않습니다"
   },
   ErrCode_ERR_PUTENCHANT_FAIL_Desc = {
-    Text = "계령 장착 실타래패"
+    Text = "계령 장착 실패"
   },
   ErrCode_ERR_PVPCOLLECT_NOT_FIND_Desc = {
     Text = "PVP 컬렉션 추가 미획득"
@@ -577,7 +589,7 @@ local Text_ErrCode = readonly({
     Text = "도전할 상대방이 없습니다"
   },
   ErrCode_ERR_PVP_NOT_FIND_ROUSE_Desc = {
-    Text = "출전할 깨어남체를 선택해 주세요"
+    Text = "출전할 각성체를 선택해 주세요"
   },
   ErrCode_ERR_PVP_OverWinTime_Desc = {
     Text = "양측 중 한 팀이 이미 두 번의 승리를 거둬 더 이상 진행할 수 없습니다"
@@ -613,46 +625,46 @@ local Text_ErrCode = readonly({
     Text = "엘리트화에 필요한 재료 수량이 부족합니다"
   },
   ErrCode_ERR_ROLE_ADVANCE_NOT_MONEY_Desc = {
-    Text = "깨어남체 업그레이드에 필요한 재화가 부족합니다"
+    Text = "각성체 업그레이드에 필요한 재화가 부족합니다"
   },
   ErrCode_ERR_ROLE_DATA_Desc = {
     Text = "캐릭터 데이터 오류"
   },
   ErrCode_ERR_ROLE_ENERGY_FULL_Desc = {
-    Text = "깨어남체 강림도가 가득 차, 계속 업그레이드시킬 수 없습니다"
+    Text = "각성체 강림도가 가득 차, 계속 업그레이드시킬 수 없습니다"
   },
   ErrCode_ERR_ROLE_LEVEl_NOENOUGH_Desc = {
-    Text = "깨어남체 레벨이 부족합니다"
+    Text = "각성체 레벨이 부족합니다"
   },
   ErrCode_ERR_ROLE_MAX_LEVEL_Desc = {
-    Text = "깨어남체가 최고 레벨에 도달해 더 이상 업그레이드할 수 없습니다"
+    Text = "각성체가 최고 레벨에 도달해 더 이상 업그레이드할 수 없습니다"
   },
   ErrCode_ERR_ROLE_MONEY_NOT_ENOUGH_Desc = {
     Text = "재화가 부족합니다"
   },
   ErrCode_ERR_ROLE_NOT_ADVANCE_Desc = {
-    Text = "깨어남체가 최고 단계로 승격되었습니다"
+    Text = "각성체가 최고 단계로 승격되었습니다"
   },
   ErrCode_ERR_ROLE_NOT_ARRIVED_MAXLEVEL_Desc = {
     Text = "최고 등급에 도달하지 않아 더 이상 업그레이드할 수 없습니다"
   },
   ErrCode_ERR_ROLE_NOT_FIND_Desc = {
-    Text = "깨어남체 데이터를 찾을 수 없습니다"
+    Text = "각성체 데이터를 찾을 수 없습니다"
   },
   ErrCode_ERR_ROLE_NOT_SKILL_Desc = {
-    Text = "깨어남체에 스킬이 존재하지 않습니다"
+    Text = "각성체에 스킬이 존재하지 않습니다"
   },
   ErrCode_ERR_ROLE_NOT_SLOTDATA_Desc = {
     Text = "슬롯 정보가 없습니다"
   },
   ErrCode_ERR_ROLE_POTENCY_MAX_Desc = {
-    Text = "깨어남체 잠재력이 최고 레벨에 도달했습니다"
+    Text = "각성체 잠재력이 최고 레벨에 도달했습니다"
   },
   ErrCode_ERR_ROLE_POTENCY_UPGRADE_NOT_ITEM_Desc = {
-    Text = "깨어남체 잠재력 업그레이드에 필요한 아이템이 부족합니다"
+    Text = "각성체 잠재력 업그레이드에 필요한 아이템이 부족합니다"
   },
   ErrCode_ERR_ROLE_SKILL_LOCKED_Desc = {
-    Text = "깨어남체의 스킬이 아직 해제되지 않았습니다"
+    Text = "각성체의 스킬이 아직 해제되지 않았습니다"
   },
   ErrCode_ERR_ROLE_SKILL_MAX_Desc = {
     Text = "스킬 최대 레벨 도달"
@@ -673,22 +685,22 @@ local Text_ErrCode = readonly({
     Text = "이미 업그레이드하여, 재진급할 수 없습니다."
   },
   ErrCode_ERR_ROLE_UPLEVEL_NOT_ITEM_Desc = {
-    Text = "깨어남체 업그레이드에 필요한 아이템이 부족합니다"
+    Text = "각성체 업그레이드에 필요한 아이템이 부족합니다"
   },
   ErrCode_ERR_ROLE_UPLEVEL_NOT_MONEY_Desc = {
-    Text = "깨어남체 업그레이드에 필요한 재화가 부족합니다"
+    Text = "각성체 업그레이드에 필요한 재화가 부족합니다"
   },
   ErrCode_ERR_SCHOOL_NOT_MATCH_Desc = {
     Text = "영역이 조건을 충족하지 않습니다"
   },
   ErrCode_ERR_SCHOOL_TOWN_AWAKER_REQUIREMENT_Desc = {
-    Text = "영역탑 출전의 깨어남체가 영역 요구사항을 충족하지 않습니다"
+    Text = "영역탑 출전의 각성체가 영역 요구사항을 충족하지 않습니다"
   },
   ErrCode_ERR_SCHOOL_TOWN_BATCH_MATCH_Desc = {
     Text = "들어간 스테이지가 현재 시작 스테이지 목록에 없습니다"
   },
   ErrCode_ERR_SCHOOL_TOWN_SAME_AWAKER_Desc = {
-    Text = "영역탑에서는 동일한 깨어남체를 출전할 수 없습니다"
+    Text = "영역탑에서는 동일한 각성체를 출전할 수 없습니다"
   },
   ErrCode_ERR_SENIORMONEY_NOT_ENOUGH_Desc = {
     Text = "은심이 부족합니다"
@@ -745,7 +757,7 @@ local Text_ErrCode = readonly({
     Text = "터치가 너무 자주 이루어졌습니다, 잠시 후에 다시 시도해 주세요"
   },
   ErrCode_ERR_SUMMON_NOT_OPEN_Desc = {
-    Text = "깨어남 기능 미개방"
+    Text = "각성 기능 미개방"
   },
   ErrCode_ERR_TALENT_ACTIVE_CONDITION_Desc = {
     Text = "활성화 조건 부족"
@@ -775,7 +787,7 @@ local Text_ErrCode = readonly({
     Text = "초기화 횟수가 존재하지 않습니다"
   },
   ErrCode_ERR_TALENT_UNLOCK_Desc = {
-    Text = "깨어남체 생산 효과가 해제되어, 재해금할 필요가 없습니다"
+    Text = "각성체 생산 효과가 해제되어, 재해금할 필요가 없습니다"
   },
   ErrCode_ERR_TASKMODULE_PRIZE_NOT_GAIN_Desc = {
     Text = "보상 수령 완료"
@@ -802,16 +814,16 @@ local Text_ErrCode = readonly({
     Text = "파티 이름 길이는 8자 미만으로 설정할 수 있습니다"
   },
   ErrCode_ERR_TEAM_NEED_4_AWAKER_Desc = {
-    Text = "파티에서 깨어남체 수가 4명이 충족되어야 카드를 닫을 수 있습니다"
+    Text = "파티에서 각성체 수가 4명이 충족되어야 카드를 닫을 수 있습니다"
   },
   ErrCode_ERR_TEAM_NO_TEAM_Desc = {
     Text = "파티 구성을 찾을 수 없습니다"
   },
   ErrCode_ERR_TEAM_NO_WEAPON_SLOT_Desc = {
-    Text = "파티 깨어남체에 명륜이 설정되지 않았습니다"
+    Text = "파티 각성체에 명륜이 설정되지 않았습니다"
   },
   ErrCode_ERR_TEAM_SCHOOLMIX_Desc = {
-    Text = "파티 내 깨어남체에 영역 충돌이 발생하여 조정이 필요합니다"
+    Text = "파티 내 각성체에 영역 충돌이 발생하여 조정이 필요합니다"
   },
   ErrCode_ERR_TEAM_WEAPON_NOT_EXISTS_Desc = {
     Text = "명륜이 존재하지 않습니다"
@@ -832,26 +844,33 @@ local Text_ErrCode = readonly({
     Text = "먼저 상대방의 팔로우를 취소한 후 블랙리스트에 추가할 수 있습니다"
   },
   ErrCode_ERR_UNIT_USED_ONCE_Desc = {
-    Text = "깨어남체, 명륜 또는 계령은 금일 해당 게임 모드에서 이미 사용되었습니다"
+    Text = "각성체, 명륜 또는 계령은 금일 해당 게임 모드에서 이미 사용되었습니다"
   },
   ErrCode_ERR_UNLOCK_SUB_PLOT_AVAILABLE_Desc = {
-    Text = "해제 실타래패: 서브 퀘스트 사용 가능"
+    Text = "해제 실패: 서브 퀘스트 사용 가능"
   },
   ErrCode_ERR_UNLOCK_SUB_PLOT_NOT_OPEN_Desc = {
-    Text = "서브 스토리 해제 실타래패: 서브 스토리 미개방"
+    Text = "서브 스토리 해제 실패: 서브 스토리 미개방"
   },
   ErrCode_ERR_UNLOCK_SUB_PLOT_NO_UNLOCKITEM_Desc = {
-    Text = "해제 실타래패: 해제할 필요가 없는 아이템"
+    Text = "해제 실패: 해제할 필요가 없는 아이템"
   },
   ErrCode_ERR_UNLOCK_SUB_PLOT_UNLOCKED_Desc = {
-    Text = "해제 실타래패: 이미 해제됨"
+    Text = "해제 실패: 이미 해제됨"
   },
   ErrCode_ERR_VERSION_TOO_OLD_Desc = {
     Text = "버전 정보가 일치하지 않습니다, 최신 클라이언트로 업데이트해 주세요. 이미 업데이트가 끝난 경우 서버 점검 종료를 기다려주세요."
   },
-  ErrCode_FAILED_Desc = {
-    Text = "실타래패"
+  ErrCode_ERR_WATCH_FULL_Desc = {
+    Text = "상대방의 관전 인원이 가득 찼습니다"
   },
+  ErrCode_ERR_WATCH_HIDE_Desc = {
+    Text = "상대방이 관전을 비활성화했습니다"
+  },
+  ErrCode_ERR_WATCH_KICKED_Desc = {
+    Text = "이번 판의 관전에서 제외되어 다시 입장할 수 없습니다"
+  },
+  ErrCode_FAILED_Desc = {Text = "실패"},
   ErrCode_IS_CREATE_ROLE_Desc = {
     Text = "이미 있는 캐릭터는 다시 생성할 필요가 없습니다"
   },

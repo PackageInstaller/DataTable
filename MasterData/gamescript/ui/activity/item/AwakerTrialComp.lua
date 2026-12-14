@@ -52,14 +52,12 @@ function AwakerTrialComp:OnBind(binder)
   binder:BindButtonClick(self.ui.UI_Summon_Btn_Jump, System.fn(self, self._OnShowDetailBtnClick))
   binder:BindButtonClick(self.ui.Btn_Summon, System.fn(self, self._OnClickSummon))
   binder:BindZ1Button(self.ui.UI_Common_Btn_Level1x5_Small, System.fn(self, self._OnClickGainPrize), nil, function()
-    do return LT.Text end
-    return LT.Text, "CommonReceive"
+    return LT.Text("CommonReceive")
   end, function()
     return RedPointDataUtils.RedAttrType.Red
   end)
   binder:BindZ1Button(self.ui.UI_Common_Btn_Level1, System.fn(self, self._OnClickTrial), nil, function()
-    do return LT.Text end
-    return LT.Text, "ActivityStartTrial"
+    return LT.Text("ActivityStartTrial")
   end)
   binder:BindToVisible(self.ui.Text_C_Fail, System.fn(self, self._ShowRunning))
   binder:BindToVisible(self.ui.UI_Common_Btn_Level1x5_Small, System.fn(self, self._ShowGainPrize))
@@ -282,24 +280,21 @@ function AwakerTrialComp:_GetAwakerSchoolIcon()
   if not config then
     return
   end
-  do return AwakerDataUtils.GetSchoolIcon end
-  return AwakerDataUtils.GetSchoolIcon, config.School
+  return AwakerDataUtils.GetSchoolIcon(config.School)
 end
 
 function AwakerTrialComp:_GetAwakerQualityIcon()
   if not self:_CheckAwakerValid() then
     return
   end
-  do return AwakerDataUtils.GetAwakerQualityIcon end
-  return AwakerDataUtils.GetAwakerQualityIcon, self.currAwakerTid.value
+  return AwakerDataUtils.GetAwakerQualityIcon(self.currAwakerTid.value)
 end
 
 function AwakerTrialComp:_GetAwakerName()
   if not self:_CheckAwakerValid() then
     return
   end
-  do return AwakerDataUtils.GetAwakerName end
-  return AwakerDataUtils.GetAwakerName, self.currAwakerTid.value
+  return AwakerDataUtils.GetAwakerName(self.currAwakerTid.value)
 end
 
 function AwakerTrialComp:_OnClickGainPrize()

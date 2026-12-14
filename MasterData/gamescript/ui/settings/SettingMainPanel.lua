@@ -57,8 +57,7 @@ function SettingMainPanel:OnBind(binder)
     binder:SetText(tempUI.Text_Toggle, LT.Text(DT.CommonID[toggleName].Desc))
     itemBinder:BindComponent(RedDotComponent(tempUI.Com_RedDot, CommonDefine.RedDotType.Dot, function()
       local tabList = model.allContentMap[toggleName]
-      do return SettingManager.Instance.EnableRedByTab, SettingManager.Instance end
-      return SettingManager.Instance.EnableRedByTab, SettingManager.Instance, tabList
+      return SettingManager.Instance:EnableRedByTab(tabList)
     end))
   end)
   for i = 1, 6 do
@@ -71,12 +70,10 @@ function SettingMainPanel:OnBind(binder)
       return self.model.curSelectTab == tabType
     end)
     binder:BindNormalListView(self.ui["ScrollView_Content_" .. i], function()
-      do return model.GetContentList, model end
-      return model.GetContentList, model, tabType
+      return model:GetContentList(tabType)
     end, function(index)
       local contentData = model:GetContentList(tabType)[index]
-      do return self.GetPrefabType end
-      return self.GetPrefabType, contentData.itemType
+      return self.GetPrefabType(contentData.itemType)
     end, function(itemBinder, item, index)
       local contentData = model:GetContentList(tabType)[index]
       if contentData.itemType == SettingItemType.Space then
@@ -97,8 +94,7 @@ function SettingMainPanel:OnBind(binder)
     return model.curSelectTab
   end)
   binder:BindToVisible(self.ui.Btn_DebugGM, function()
-    do return end
-    return ApplicationUtils.is_open_gm, nil
+    return ApplicationUtils.is_open_gm()
   end)
   if ApplicationUtils.is_open_gm() then
     binder:BindZ1Button(self.ui.Btn_DebugGM, function()

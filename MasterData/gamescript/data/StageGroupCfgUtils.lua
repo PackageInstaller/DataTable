@@ -34,13 +34,11 @@ function StageGroupCfgUtils.ParseStageGroupAvgInfo(targetDT, stageGroupTid)
 end
 
 function StageGroupCfgUtils.GetActivityTask2AvgDict(stageGroupTid)
-  do return StageGroupCfgUtils.ParseStageGroupAvgInfo, DT.Task end
-  return StageGroupCfgUtils.ParseStageGroupAvgInfo, DT.Task, stageGroupTid
+  return StageGroupCfgUtils.ParseStageGroupAvgInfo(DT.Task, stageGroupTid)
 end
 
 function StageGroupCfgUtils.GetActivityTid2AvgDict(stageGroupTid)
-  do return StageGroupCfgUtils.ParseStageGroupAvgInfo, DT.Activity end
-  return StageGroupCfgUtils.ParseStageGroupAvgInfo, DT.Activity, stageGroupTid
+  return StageGroupCfgUtils.ParseStageGroupAvgInfo(DT.Activity, stageGroupTid)
 end
 
 function StageGroupCfgUtils.GetShowPopupAvgTids(stageGroupTid, fromActivityTid)

@@ -246,6 +246,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Button_Addition_Text_C_Tips_Content = {
     Text = "ボーナス"
   },
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {Text = "選択"},
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {Text = "能力"},
   PanelText_UI_Awaker_Item_Info_Text_C_Configuration_Content = {
     Text = "チーム編成"
@@ -409,6 +410,9 @@ local Text_PanelText = readonly({
     Text = "発動済み"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {Text = "能力"},
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "カードの外観"
+  },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
     Text = "レベル上限に到達"
   },
@@ -502,11 +506,17 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_1_Content = {Text = "昇級"},
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_2_Content = {Text = "転写"},
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {Text = "昇級"},
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "推奨属性"
+  },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "密約詳細"
   },
   PanelText_UI_Awaker_Item_Voice_Text_C_Battle_Normal_Content = {Text = "戦闘"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Battle_Select_Content = {Text = "戦闘"},
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "音声ダウンロード"
+  },
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Normal_Content = {Text = "対人戦"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Select_Content = {Text = "対人戦"},
   PanelText_UI_Awaker_Item_Weapon_Refine_Text_C_Coin_Need_Content = {Text = "必要"},
@@ -645,20 +655,21 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Popup_Backtrace_Tip_Text_C_Toggle_2_Content = {
     Text = "特殊覚醒体"
   },
-  PanelText_UI_Awaker_Popup_Backtrace_Tip_Text_C_Toggle_3_Content = {
-    Text = "運命の札"
-  },
+  PanelText_UI_Awaker_Popup_Backtrace_Tip_Text_C_Toggle_3_Content = {Text = "命輪"},
   PanelText_UI_Awaker_Popup_Backtrace_Tip_Text_Time_Content = {
     Text = "他の場所を見てみよう"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "他の覚醒体に装備されているか、編隊/方案/助っ人に存在する密契は自動的に取り外されます"
+    Text = "編隊、密契プランまたは助っ人に装備中の密契は、結合後に自動で外れます。"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "以下の密契を結合しますか？"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "結合確認"
+  },
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "カードの外観"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {Text = "必要"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Cancel_Name_Content = {
@@ -1255,6 +1266,22 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Screening_Content = {
     Text = "24時間再表示しない"
   },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {Text = "高難度"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content = {Text = "通常"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {
+    Text = "一括受取"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "ステージ実績"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {Text = "高難度"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content = {Text = "通常"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {
+    Text = "一括受取"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "累積報酬"
+  },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Begone_Content = {
     Text = "他の場所を見てみましょう"
   },
@@ -1302,7 +1329,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
     Text = "報酬情報"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {Text = "高難度"},
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {Text = "記録"},
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content = {Text = "通常"},
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {
     Text = "一括受取"
   },
@@ -1317,7 +1346,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Remember_Content = {
     Text = "夢を遡る"
   },
-  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "簡単"},
+  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "通常"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {Text = "未達成"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_Lost_Content = {Text = "未達成"},
   PanelText_UI_Chapter_Item_Chapter_Big_Text_C_Expect_Content = {
@@ -1336,7 +1365,10 @@ local Text_PanelText = readonly({
     Text = "乞うご期待"
   },
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
-    Text = "ステージ進行"
+    Text = "普通進捗"
+  },
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {
+    Text = "難しい進捗"
   },
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Free_Unlock_Content = {
     Text = "期間限定無料解放"
@@ -1363,10 +1395,10 @@ local Text_PanelText = readonly({
     Text = "期間限定無料解放"
   },
   PanelText_UI_Chapter_Item_Special_02_Text_C_Free_Unlock_Content = {
-    Text = "期間限定無料開放"
+    Text = "期間限定無料解放"
   },
   PanelText_UI_Chapter_Item_Special_03_Text_C_Free_Unlock_Content = {
-    Text = "期間限定無料開放"
+    Text = "期間限定無料解放"
   },
   PanelText_UI_Chapter_Item_StageAchieve_Text_C_Lost_Content = {Text = "未達成"},
   PanelText_UI_Chapter_Item_Success_List_Text_Lost_Content = {Text = "未達成"},
@@ -1668,6 +1700,13 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "アイテム使用確認"
   },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {Text = "確認"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "データのダウンロード"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "データのダウンロード"
+  },
   PanelText_UI_Common_Popup_Tip_01_Text_C_Screening_Content = {
     Text = "本日の通知はこれ以上表示しない"
   },
@@ -1715,7 +1754,14 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
     Text = "上下にスワイプして報酬をもっと見る"
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "能力紹介"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {Text = "召喚へ"},
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {Text = "評価へ"},
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "アカウント連携"
+  },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "スペシャルサンクス"
   },
@@ -1744,7 +1790,7 @@ local Text_PanelText = readonly({
     Text = "アーカイブ済み"
   },
   PanelText_UI_Copy_Item_StoryChapter_Text_C_Free_Unlock_Content = {
-    Text = "期間限定無料開放"
+    Text = "期間限定無料解放"
   },
   PanelText_UI_Copy_Item_StoryChapter_Text_C_Lock_Content = {
     Text = "まだ解放されていません。"
@@ -2098,6 +2144,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "任務報酬"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {
+    Text = "フォローランキング"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {
+    Text = "フォローランキング"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Info_Content = {
     Text = "守秘者情報"
   },
@@ -2112,6 +2164,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {
     Text = "記録再生"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "シーズンランキング"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "シーズンランキング"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {Text = "特訓値"},
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_Title_Content = {
@@ -2156,6 +2214,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {
     Text = "ランキング範囲"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {
+    Text = "フォローランキング"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {
+    Text = "フォローランキング"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "今の報酬"
@@ -2231,6 +2295,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {
     Text = "ランキング範囲"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {
+    Text = "フォローランキング"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {
+    Text = "フォローランキング"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
     Text = "調査称号"
@@ -2327,6 +2397,10 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "このステージの星評価"
   },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "このステージの星評価"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {Text = "未達成"},
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {Text = "未達成"},
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Title_Content = {
     Text = "このステージの星評価"
@@ -2995,7 +3069,7 @@ local Text_PanelText = readonly({
     Text = "来、狂気、殺戮、痛みを音符にし、この星々の間で輝くレクイエムを奏でよう。\nその愚かな混沌の至高存在は、目覚めるべきではない、今も、未来も。"
   },
   PanelText_UI_Events_2ndAnnivWB_StageGroup_Text_C_Title_Content = {
-    Text = "辰星レクイエム"
+    Text = "原初共闘"
   },
   PanelText_UI_Events_Activity_StageGroup_Text_C_Introduction_Content = {
     Text = "神の約束がもうすぐ近づいている。\n数千年の待機が歓喜の終局を迎え、約束の地が海から浮かび上がるだろう。\n神は神母の胸腔から蘇生し、七日の終結の時、新しい世界が降臨するだろう。"
@@ -3239,7 +3313,7 @@ local Text_PanelText = readonly({
     Text = "ステージ解放のヒント"
   },
   PanelText_UI_Events_Panel_2ndAnnivWorldBoss_Text_C_Challenge_Content = {
-    Text = "辰星レクイエム"
+    Text = "原初共闘"
   },
   PanelText_UI_Events_Panel_2ndAnnivWorldBoss_Text_C_ProgressTitle_Content = {
     Text = "世界キル進行"
@@ -3276,7 +3350,7 @@ local Text_PanelText = readonly({
     Text = "人形の舞台"
   },
   PanelText_UI_Events_Panel_Arachne_Text_C_RecordTip_Content = {
-    Text = "期間限定無料開放"
+    Text = "期間限定無料解放"
   },
   PanelText_UI_Events_Panel_Arachne_Text_C_Record_Content = {
     Text = "特務記録"
@@ -3385,7 +3459,7 @@ local Text_PanelText = readonly({
     Text = "ウマーパティの宝物"
   },
   PanelText_UI_Events_Panel_Caraboo_Text_C_RecordTip_Content = {
-    Text = "期間限定無料開放"
+    Text = "期間限定無料解放"
   },
   PanelText_UI_Events_Panel_Caraboo_Text_C_Record_Content = {
     Text = "特務記録"
@@ -3442,10 +3516,10 @@ local Text_PanelText = readonly({
     Text = "鏡に映る囚人"
   },
   PanelText_UI_Events_Panel_Clementine_StageGroup_Text_C_Introduction_Content = {
-    Text = "あれ以来、彼女が涙を流すことは二度となかった。\n異形の者たちがあふれる世界を、たった一人、あてもなく彷徨い続ける。\n壮大な計画がまもなく始まる。それは、彼女にとっての終幕であり、最後の別れ。\n彼女は最高の精神科医であり、そしてこれは、彼女が成し遂げた最も偉大なる「治療」であった。"
+    Text = "あの日から、彼女は一滴の涙も流さなくなった。\nただ独り、異形が満ちる世界を漂い、彷徨い続ける。\n壮大な計画は、まもなく幕を開ける。それは、彼女が幕を下ろすための最後の別れ。\n彼女は最も優れた精神科医。\nでこれは、彼女が成し遂げた最高の治療である。"
   },
   PanelText_UI_Events_Panel_Clementine_StageGroup_Text_C_Title_Content = {
-    Text = "不安の緩和"
+    Text = "恐怖治療"
   },
   PanelText_UI_Events_Panel_Clementine_Text_C_Can_Unlockable_Content = {
     Text = "受け取り可能"
@@ -3454,7 +3528,7 @@ local Text_PanelText = readonly({
     Text = "プレイ期間限定開催"
   },
   PanelText_UI_Events_Panel_Clementine_Text_C_Challenge_Content = {
-    Text = "不安の緩和"
+    Text = "恐怖治療"
   },
   PanelText_UI_Events_Panel_Clementine_Text_C_Fill_Up_Content = {
     Text = "(保存上限まで："
@@ -3477,10 +3551,10 @@ local Text_PanelText = readonly({
     Text = "達成報酬"
   },
   PanelText_UI_Events_Panel_Clementine_Text_C_Shop_Content = {
-    Text = "神経診療室"
+    Text = "心理診療室"
   },
   PanelText_UI_Events_Panel_Clementine_Text_C_Topic_Content = {
-    Text = "記憶の底に埋もれて"
+    Text = "記憶の底に眠る"
   },
   PanelText_UI_Events_Panel_ClotherLottery_Text_C_Empty_Content = {
     Text = "全報酬を獲得済み"
@@ -3596,6 +3670,34 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "イベント説明"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = "人々は言う、最も純潔なる者のみが、かの伝説の金杯を見つけ出せると。\nそこで魔術師は夜の闇に身を潜め、影の中から囁きかける。\n羊の群れに突撃して斬り結べ、風車の巨人の目を刺し貫け。行け、行くがよい。\nこれは結末の知れぬ旅路。あらゆる絶望と無意味から始まった。血と炎、そして哀鳴は背後から広がり、遥か彼方へと続いていく。"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {Text = "共鳴"},
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "聖杯を求める旅"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "プレイ期間限定開催"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "聖杯を求める旅"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "期間限定無料解放"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "意識潜行"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "達成報酬"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "行商人のリュック"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "栄光が失われたなら"
   },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = "宙を舞う指揮棒の先から、轟音が響く。\n長き夢に沈め……破滅の終章まで。"
@@ -3797,7 +3899,7 @@ local Text_PanelText = readonly({
     Text = "貪戮の角逐"
   },
   PanelText_UI_Events_Panel_LotanCetarchon_Text_C_RecordTip_Content = {
-    Text = "期間限定無料開放"
+    Text = "期間限定無料解放"
   },
   PanelText_UI_Events_Panel_LotanCetarchon_Text_C_Record_Content = {
     Text = "意識潜行"
@@ -3886,7 +3988,7 @@ local Text_PanelText = readonly({
     Text = "受け取り可能まで"
   },
   PanelText_UI_Events_Panel_Miriam_Text_C_RecordTip_Content = {
-    Text = "期間限定無料開放"
+    Text = "期間限定無料解放"
   },
   PanelText_UI_Events_Panel_Miriam_Text_C_Record_Content = {
     Text = "異夢視界"
@@ -3916,7 +4018,7 @@ local Text_PanelText = readonly({
     Text = "モスクと海"
   },
   PanelText_UI_Events_Panel_Mosk_Text_C_RecordTip_Content = {
-    Text = "期間限定無料開放"
+    Text = "期間限定無料解放"
   },
   PanelText_UI_Events_Panel_Mosk_Text_C_Record_Content = {
     Text = "溺れ沈む"
@@ -3931,17 +4033,17 @@ local Text_PanelText = readonly({
     Text = "メスクスの呼び声"
   },
   PanelText_UI_Events_Panel_Mouchette_StageGroup_Text_C_Introduction_Content = {
-    Text = "突然ある日、あなたは自分が変わったことに気づいた。\n誰もそのことに気づいていない。なぜなら、あなたは同じ行動、同じ美しい容姿を持っているから。\nしかし、あなたはよくわかっている。その鮮やかな赤い心は、霧でできた仮面に覆われてしまった。\n「もし私がずっと偽装し続けられたら、私は以前の私であり続けるのだろうか？」\n嬉しいことに、この疑問はあなたの脳内に一秒以上留まることはなかった。結局、その仮面を剥がす前に、誰もあなたの本当の考えを知らない。\n「じゃあ、出発しよう〜」"
+    Text = "ある日突然、自分が変化したことに気づいた。\n誰もそれに気づかない。\n振る舞いも、目を奪うような美貌も、依然と何ひとつ変わらないから。\nだけど自分は分かっている。\nもとは鮮やかに赤かった心を、霧でできた仮面が覆っている。\n「ずっと偽り続けたら、あたしはこれまでのあたしのままなのかな？」\n幸いなことに、この疑問があなたの頭に留まっていたのは一秒にも満たなかった。\nどうせ仮面が剥がされるまで、本当の考えは誰にも分からない。\n「まあ、ひとまず出発しよ～」"
   },
   PanelText_UI_Events_Panel_Mouchette_StageGroup_Text_C_Resonance_Content = {Text = "共鳴"},
   PanelText_UI_Events_Panel_Mouchette_StageGroup_Text_C_Title_Content = {
-    Text = "迷子の自分"
+    Text = "失われた自我"
   },
   PanelText_UI_Events_Panel_Mouchette_Text_C_ChallengeTip_Content = {
     Text = "プレイ期間限定開催"
   },
   PanelText_UI_Events_Panel_Mouchette_Text_C_Challenge_Content = {
-    Text = "迷子の自分"
+    Text = "失われた自我"
   },
   PanelText_UI_Events_Panel_Mouchette_Text_C_RecordTip_Content = {
     Text = "期間限定無料開放"
@@ -3956,10 +4058,10 @@ local Text_PanelText = readonly({
     Text = "達成報酬"
   },
   PanelText_UI_Events_Panel_Mouchette_Text_C_Shop_Content = {
-    Text = "茉夏の小屋"
+    Text = "ムシェットの小屋"
   },
   PanelText_UI_Events_Panel_Mouchette_Text_C_Topic_Content = {
-    Text = "霧境の燔礼"
+    Text = "霧境の燔祭"
   },
   PanelText_UI_Events_Panel_Murphy_StageGroup_Text_C_Introduction_Content = {
     Text = "神は@1暗闇の@2の中、偉大な@3世界に降臨する。"
@@ -4008,7 +4110,7 @@ local Text_PanelText = readonly({
     Text = "神国が浮上する"
   },
   PanelText_UI_Events_Panel_OriDoll_StageGroup_Text_C_Introduction_Content = {
-    Text = "彼女は世界の果ての大きな扉を見つめ、ためらうことなく一歩を踏み出した。\nカチッ、彼女はドアノブを回し、急いでドアの向こうを覗いた。\nしかし、ドアの向こうには何もなく、彼女は空間を踏み外し、虚無に落ちていった。\n彼女は早くに気づくべきだった、贈り物はあまりにも直接であれば、必ず高い代価が伴うのだから。"
+    Text = "彼女は世界の果ての大きな扉を見つめ、ためらうことなく一歩を踏み出した。\nカチッ、彼女はドアノブを回し、急いで扉の向こうを除き込んだ。\nしかし、扉の向こうには何もなく、彼女は足を踏み外し、虚無へと落ちていった。\n彼女は早くに気づくべきだった、直接与えられる贈り物には、必ず高い代価が伴うのだから。"
   },
   PanelText_UI_Events_Panel_OriDoll_StageGroup_Text_C_Resonance_Content = {Text = "共鳴"},
   PanelText_UI_Events_Panel_OriDoll_StageGroup_Text_C_Title_Content = {
@@ -4049,7 +4151,7 @@ local Text_PanelText = readonly({
     Text = "師の教え"
   },
   PanelText_UI_Events_Panel_OriDoll_Text_C_Topic_Content = {
-    Text = "一歩の隔たり"
+    Text = "半歩の隔たり"
   },
   PanelText_UI_Events_Panel_OriHelot_Text_C_Can_Unlockable_Content = {
     Text = "受け取り可能"
@@ -4114,7 +4216,7 @@ local Text_PanelText = readonly({
     Text = "受け取り可能まで："
   },
   PanelText_UI_Events_Panel_OriMurphy_Text_C_RecordTip_Content = {
-    Text = "期間限定無料開放"
+    Text = "期間限定無料解放"
   },
   PanelText_UI_Events_Panel_OriMurphy_Text_C_Record_Content = {
     Text = "特務記録"
@@ -4255,7 +4357,7 @@ local Text_PanelText = readonly({
     Text = "高所巡狩"
   },
   PanelText_UI_Events_Panel_Pontos_Text_C_RecordTip_Content = {
-    Text = "期間限定無料開放"
+    Text = "期間限定無料解放"
   },
   PanelText_UI_Events_Panel_Pontos_Text_C_Record_Content = {
     Text = "意識潜行"
@@ -4292,7 +4394,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_RailWay_Text_C_Rank_Content = {Text = "VIP名簿"},
   PanelText_UI_Events_Panel_RailWay_Text_C_RecordTip_Content = {
-    Text = "期間限定無料開放"
+    Text = "期間限定無料解放"
   },
   PanelText_UI_Events_Panel_RailWay_Text_C_Record_Content = {
     Text = "特務記録"
@@ -4463,11 +4565,11 @@ local Text_PanelText = readonly({
     Text = "この覚醒体の試遊完了で報酬獲得"
   },
   PanelText_UI_Events_Panel_StElmosFire_StageGroup_Text_C_Introduction_Content = {
-    Text = "古い六分儀は星の角度を測り、古びた海図は航路を描き、ボロボロのコンパスが進むべき方向を示す……\nたとえ深く、凍てつく黒い海の中にあろうとも、探索者たちはそのありふれた銅と鉄の道具で、人々のために道を指し示す。\nどうか、すべての導き手が迷いに囚われませんように。"
+    Text = "旧式の六分儀が星の角度を測り、古き海図が航路を引き、古びた羅針盤が進むべき方向を定める……\n深く冷たい暗い膿の中でも、ありふれた銅と鉄だけを頼りに、人々の行く先を照らす探求者がいる。\nすべての導き手が、道に迷うことのないように。"
   },
   PanelText_UI_Events_Panel_StElmosFire_StageGroup_Text_C_Resonance_Content = {Text = "共鳴"},
   PanelText_UI_Events_Panel_StElmosFire_StageGroup_Text_C_Title_Content = {
-    Text = "深海漂流"
+    Text = "深淵の漂流"
   },
   PanelText_UI_Events_Panel_StElmosFire_Text_C_Can_Unlockable_Content = {
     Text = "受け取り可能"
@@ -4476,7 +4578,7 @@ local Text_PanelText = readonly({
     Text = "プレイ期間限定開催"
   },
   PanelText_UI_Events_Panel_StElmosFire_Text_C_Challenge_Content = {
-    Text = "深海漂流"
+    Text = "深淵の漂流"
   },
   PanelText_UI_Events_Panel_StElmosFire_Text_C_Fill_Up_Content = {
     Text = "(保存上限まで："
@@ -4490,7 +4592,7 @@ local Text_PanelText = readonly({
     Text = "期間限定無料開放"
   },
   PanelText_UI_Events_Panel_StElmosFire_Text_C_Record_Content = {
-    Text = "最後の誘導"
+    Text = "最後の航路案内"
   },
   PanelText_UI_Events_Panel_StElmosFire_Text_C_Resonance_Content = {
     Text = "共鳴：山脈の呑み込み"
@@ -4499,10 +4601,10 @@ local Text_PanelText = readonly({
     Text = "達成報酬"
   },
   PanelText_UI_Events_Panel_StElmosFire_Text_C_Shop_Content = {
-    Text = "船員の秘宝"
+    Text = "船乗りの秘宝"
   },
   PanelText_UI_Events_Panel_StElmosFire_Text_C_Topic_Content = {
-    Text = "暴雨の中で揺れ動く"
+    Text = "嵐の中で揺らめいて"
   },
   PanelText_UI_Events_Panel_Summer1_StageGroup_Text_C_Introduction_Content = {
     Text = "友情第一、勝負は二の次——なんてね！\n灼熱の太陽の下で汗を流し、優勝を目指せ！"
@@ -4597,7 +4699,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_Tawil_StageGroup_Text_C_Resonance_Content = {Text = "共鳴"},
   PanelText_UI_Events_Panel_Tawil_StageGroup_Text_C_Title_Content = {
-    Text = "最終テスト"
+    Text = "最終試験"
   },
   PanelText_UI_Events_Panel_Tawil_Text_C_Can_Unlockable_Content = {
     Text = "受け取り可能"
@@ -4606,7 +4708,7 @@ local Text_PanelText = readonly({
     Text = "プレイ期間限定開催"
   },
   PanelText_UI_Events_Panel_Tawil_Text_C_Challenge_Content = {
-    Text = "最終テスト"
+    Text = "最終試験"
   },
   PanelText_UI_Events_Panel_Tawil_Text_C_Fill_Up_Content = {
     Text = "(補充まで："
@@ -4629,6 +4731,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_Tawil_Text_C_Reward_Content = {
     Text = "達成報酬"
+  },
+  PanelText_UI_Events_Panel_Tawil_Text_C_Shop_Content = {
+    Text = "遥かな残響"
   },
   PanelText_UI_Events_Panel_Tawil_Text_C_Topic_Content = {
     Text = "万象の門"
@@ -4770,6 +4875,34 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "多重治療・復刻"
   },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = "お掛けください、親愛なる皆さん、ブラッドムーンが呼んでいます。\n静寂なる殺戮を、音もなき滅びを呼び寄せています。"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {Text = "共鳴"},
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {
+    Text = "闇夜の殺人劇"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "プレイ期間限定開催"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {
+    Text = "闇夜の殺人劇"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "期間限定無料解放"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "意識潜行"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "達成報酬"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {
+    Text = "魔薬の坩堝"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "そして誰もいなくなった"
+  },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = "イサラウ、湖中の城……その場所はワンダの故郷と言い伝えられている。\n今、あなたは夢の門をくぐり抜け、無数の鐘が鳴り響く、古の塔群へと辿りつく……"
   },
@@ -4821,10 +4954,10 @@ local Text_PanelText = readonly({
     Text = "燃える饗宴"
   },
   PanelText_UI_Events_Panel_WorldBoss_Text_C_Challenge_Content = {
-    Text = "辰星レクイエム"
+    Text = "原初共闘"
   },
   PanelText_UI_Events_Panel_WorldBoss_Text_C_ProgressTitle_Content = {
-    Text = "再戦原初の進捗"
+    Text = "原初共闘の進捗"
   },
   PanelText_UI_Events_Panel_WorldBoss_Text_C_Rank_Content = {
     Text = "栄誉名簿"
@@ -4848,7 +4981,7 @@ local Text_PanelText = readonly({
     Text = "玄女無相"
   },
   PanelText_UI_Events_Panel_Xu_Text_C_RecordTip_Content = {
-    Text = "期間限定無料開放"
+    Text = "期間限定無料解放"
   },
   PanelText_UI_Events_Panel_Xu_Text_C_Record_Content = {
     Text = "意識潜行"
@@ -4953,11 +5086,12 @@ local Text_PanelText = readonly({
     Text = "あなたたちの最も原初の絶望に直面せよ。あなたたちの最も原初の恐れに直面せよ。\n見えない互いの側に立ち、そして彼を打ち勝つ。"
   },
   PanelText_UI_Events_WorldBoss_StageGroup_Text_C_Title_Content = {
-    Text = "辰星レクイエム"
+    Text = "原初共闘"
   },
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
     Text = "覚醒体説明"
   },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {Text = "残り"},
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "素材が揃いました"
   },
@@ -4978,19 +5112,67 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Choose_Content = {
     Text = "タップして覚醒体を選択"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content = {
+    Text = "共通素材"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {Text = "詳細"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "変更不可"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {Text = "才能"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "素材が揃いました"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "レベル素材"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {Text = "レベル"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content = {
+    Text = "強化素材"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_More_Content = {
     Text = "さらなる強化"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "推奨なし"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
     Text = "覚醒体を一人選択"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "他の覚醒体に切り替えて確認できます"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "他の覚醒体に切り替えて確認できます"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "推奨編隊"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "推奨密契"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {
+    Text = "推奨命輪"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {
+    Text = "育成概要"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content = {
+    Text = "スキル素材"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Skill_Content = {Text = "スキル"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Talent_Content = {Text = "才能"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Time_Content = {
     Text = "他の場所を見てみましょう"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "密契結合"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "推奨密契"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {
+    Text = "推奨命輪"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {Text = "移動"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_DailyChallenge_Content = {Text = "移動"},
@@ -5042,7 +5224,28 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
     Text = "対人戦・ドラフトモード"
   },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content = {Text = "すべて"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {
+    Text = "期間限定"
+  },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {Text = "常設"},
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "日々の訓練"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {
+    Text = "一括受取"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "今週の試練"
+  },
   PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {Text = "移動"},
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {
+    Text = "アーカイブ済み"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "未完了コンテンツの残り報酬"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {Text = "調査"},
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {Text = "移動"},
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_ItemsPreview_Content = {
     Text = "残り資源予告"
@@ -5429,6 +5632,9 @@ local Text_PanelText = readonly({
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
     Text = "タップして覚醒体の位置を変更"
   },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "観戦を退出"
+  },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_My_Content = {
     Text = "準備完了！"
   },
@@ -5436,6 +5642,9 @@ local Text_PanelText = readonly({
     Text = "準備完了！"
   },
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {Text = "選択"},
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "観戦を退出"
+  },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "報酬を選択してください"
   },
@@ -5478,7 +5687,7 @@ local Text_PanelText = readonly({
     Text = "基本アクティビティ\n報酬3倍"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
-    Text = "戦闘ターン\nリセット"
+    Text = "戦闘巻き戻し\n回数無制限"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = "対人戦\n全カード\n使い放題"
@@ -5736,6 +5945,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Item_Role_Text_C_Decks_Content = {Text = "デッキ"},
   PanelText_UI_Pvp_Item_Role_Text_C_Maniac_Content = {Text = "狂気"},
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {Text = "勝利数"},
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {Text = "観戦"},
   PanelText_UI_Pvp_Panel_Battle_Text_High_Content = {Text = "降伏"},
   PanelText_UI_Pvp_Panel_Collection_Comment_Text_C_NoTask_Content = {
     Text = "コメントはまだありません"
@@ -5818,6 +6028,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
     Text = "特定の方法で入手可能"
   },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "観戦を許可"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {
     Text = "勝利数報酬"
   },
@@ -5878,6 +6091,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {
     Text = "ルール説明"
+  },
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {
+    Text = "観戦メンバー"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Speed_Content = {
     Text = "精密マッチング"
@@ -5962,7 +6178,7 @@ local Text_PanelText = readonly({
     Text = "遺物を選択"
   },
   PanelText_UI_Pvp_Panel_Train_Text_C_Weapons_Content = {
-    Text = "運命の札追加"
+    Text = "命輪追加"
   },
   PanelText_UI_Pvp_Panel_lineup_Show_Text_C_Point_01_Content = {
     Text = "ポイント"
@@ -5987,6 +6203,40 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Dan_Text_C_Continue_Content = {Text = "続行"},
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "連勝ボーナス"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "総合推移"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {Text = "情報"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {
+    Text = "記録なし"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "プレセット推移"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content = {
+    Text = "ランキング"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "ローテーション推移"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {
+    Text = "ルール説明"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "*過去4週間以内のいずれかの週で、この対象のサンプル数が少ないことを示します。データが不安定な可能性があるため、参考程度にご覧ください"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "現在の使用率"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "過去の使用率"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "現在の勝率"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "過去の勝率"
   },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {
     Text = "霊知啓発"
@@ -6098,6 +6348,15 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {
     Text = "戦闘勝利"
   },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {Text = "観戦"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {
+    Text = "データがありません"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content = {
+    Text = "他の場所を見てみましょう"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content = {Text = "更新"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {Text = "対人戦"},
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "過去最高対人戦ポイント："
   },
@@ -6119,6 +6378,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {
     Text = "ランキング報酬"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {
+    Text = "フォローランキング"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {
+    Text = "フォローランキング"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {Text = "報酬"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Big_Content = {
     Text = "守秘者情報"
@@ -6133,13 +6398,10 @@ local Text_PanelText = readonly({
     Text = "ランキング"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content = {
-    Text = "本シーズンで1勝以上すると、シーズン終了時に精算報酬が配布されます。"
+    Text = "本シーズンに1勝すると、シーズン終了時に精算報酬を獲得できます"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {
     Text = "記録なし"
-  },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "本シーズンに一回参加すると「シーズンランキング」に入れます。"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {
     Text = "プリセットモード"
@@ -6158,6 +6420,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "対人戦称号"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "本シーズン中に1戦参加すると「シーズンランキング」に入れます"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_Time_Content = {
     Text = "他の場所を見てみましょう"
@@ -6211,6 +6476,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "一括編成"
   },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {
+    Text = "全員退出"
+  },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {Text = "コピー"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Done_Content = {
     Text = "私をフォロー済み"
@@ -6225,6 +6493,13 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Tip_Comment_Text_C_Save_Content = {Text = "削除"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "コメント詳細"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content = {
+    Text = "キャンセル"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {Text = "確定"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {
+    Text = "ラウンド選択"
   },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {Text = "特典"},
   PanelText_UI_Recharge_Courtesy_Item_Text_C_DiscountMultipleTitle_Content = {Text = "お得"},
@@ -6256,7 +6531,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Recharge_Instructions_Text_Name_Content = {Text = "向かう"},
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Cost_Tips_Content = {Text = "合計"},
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "購入不要なアイテムを削除できる"
+    Text = "購入するアイテムを選択できます"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "購入確認"
@@ -6315,7 +6590,7 @@ local Text_PanelText = readonly({
     Text = "カスタマーサポート"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "※累計で300シルバーコア+3000シルバーコアを獲得可能"
+    Text = "※累計で「シルバーコア」×6300を獲得可能"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "本日受け取り済"
@@ -6383,7 +6658,7 @@ local Text_PanelText = readonly({
     Text = "エンフェリン\nパス"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "※累計で「シルバーコア」×300+「シルバーコア」×6000を獲得可能"
+    Text = "※累計で「シルバーコア」×6300を獲得可能"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {
     Text = "ミサゴ商店"
@@ -6846,7 +7121,7 @@ local Text_PanelText = readonly({
     Text = "救援覚醒体なし\n※「覚醒体の絞り込み」を調整してください"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content = {
-    Text = "相互フォローしている守秘者の救援覚醒体で出撃可能"
+    Text = "相互フォローしているシークレットキーパーの助っ人覚醒体を出撃させることができます"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Title_Content = {
     Text = "救援を選択"

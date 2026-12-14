@@ -139,11 +139,9 @@ end
 function MainPanelActiviyBannerComp:_IsActivityBannerOpened(activityData)
   local activityCfg = ActivityDataUtils.GetConfig(activityData.activityTid)
   if activityCfg and activityCfg.ActivityType == ActivityDefine.ActivityType.TwoAndAHalfAnniversaryRAIDActiviity then
-    do return self._IsRaidActivityBannerOpened, self, activityData end
-    return self._IsRaidActivityBannerOpened, self, activityData, activityCfg
+    return self:_IsRaidActivityBannerOpened(activityData, activityCfg)
   end
-  do return ActivityManager.Instance.IsActivityBannerOpenedAboutTimeType, ActivityManager.Instance end
-  return ActivityManager.Instance.IsActivityBannerOpenedAboutTimeType, ActivityManager.Instance, activityData, activityCfg
+  return ActivityManager.Instance:IsActivityBannerOpenedAboutTimeType(activityData)
 end
 
 function MainPanelActiviyBannerComp:_RefreshOriBannerListIfNeeded()
@@ -234,8 +232,7 @@ function MainPanelActiviyBannerComp:_RefreshDotGroup()
 end
 
 function MainPanelActiviyBannerComp:_GetOriBannerList()
-  do return end
-  return ActivityDataUtils.GetMainPanelBannerActivityTidList
+  return ActivityDataUtils.GetMainPanelBannerActivityTidList()
 end
 
 function MainPanelActiviyBannerComp:RollBanner(idx)

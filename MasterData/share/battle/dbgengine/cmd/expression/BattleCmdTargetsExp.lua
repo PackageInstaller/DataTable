@@ -23,8 +23,7 @@ local function GetAvgAttr(target, attrType)
     local num = awaker:GetProperty(attrType) or 0
     total = total + num
   end
-  do return math.max, 0 end
-  return math.max, 0, total / #awakerList, ipairs(awakerList)
+  return math.max(0, total / #awakerList)
 end
 
 local AttrFunc = {
@@ -32,8 +31,7 @@ local AttrFunc = {
     if not target.GetID then
       return 0
     end
-    do return target.GetID end
-    return target.GetID, target
+    return target:GetID()
   end,
   uid = function(target)
     return target.uid
@@ -45,22 +43,19 @@ local AttrFunc = {
     if not target.GetSchoolConfigId then
       return 0
     end
-    do return target.GetSchoolConfigId end
-    return target.GetSchoolConfigId, target
+    return target:GetSchoolConfigId()
   end,
   AwakerType = function(target)
     if not target.GetAwakerType then
       return 0
     end
-    do return target.GetAwakerType end
-    return target.GetAwakerType, target
+    return target:GetAwakerType()
   end,
   IntentionType = function(target)
     if target.roleType ~= bc.RoleType.Monster then
       return 0
     end
-    do return target.monsterBehaviorComp.GetIntentionType end
-    return target.monsterBehaviorComp.GetIntentionType, target.monsterBehaviorComp
+    return target.monsterBehaviorComp:GetIntentionType()
   end,
   Intention = function(target)
     if target.roleType ~= bc.RoleType.Monster then
@@ -86,15 +81,13 @@ local AttrFunc = {
     if not target.GetBattleFieldPos then
       return 0
     end
-    do return target.GetBattleFieldPos end
-    return target.GetBattleFieldPos, target
+    return target:GetBattleFieldPos()
   end,
   Level = function(target)
     return target.level
   end,
   Type = function(target)
-    do return target.GetType end
-    return target.GetType, target
+    return target:GetType()
   end,
   CurDeck = function(target)
     if not target.deck then
@@ -109,49 +102,40 @@ local AttrFunc = {
     return target.GetUseCost and target:GetUseCost() or 0
   end,
   reverse_state_count = function(target)
-    do return target.battleEngine.stateMgr.GetStateNum, target.battleEngine.stateMgr, target end
-    return target.battleEngine.stateMgr.GetStateNum, target.battleEngine.stateMgr, target, bc.BuffType.Debuff
+    return target.battleEngine.stateMgr:GetStateNum(target, bc.BuffType.Debuff)
   end,
   positive_state_count = function(target)
-    do return target.battleEngine.stateMgr.GetStateNum, target.battleEngine.stateMgr, target end
-    return target.battleEngine.stateMgr.GetStateNum, target.battleEngine.stateMgr, target, bc.BuffType.Buff
+    return target.battleEngine.stateMgr:GetStateNum(target, bc.BuffType.Buff)
   end,
   CurDeathResist = function(target)
     return target.GetCurDeathResist and target:GetCurDeathResist() or 0
   end,
   tentacle_dmg = function(target)
     if target.GetTentacleDamage then
-      do return target.GetTentacleDamage end
-      return target.GetTentacleDamage, target
+      return target:GetTentacleDamage()
     end
     return 0
   end,
   tentacle_dmg_show = function(target)
     if target.GetShowTentacleDamage then
-      do return target.GetShowTentacleDamage end
-      return target.GetShowTentacleDamage, target
+      return target:GetShowTentacleDamage()
     end
     return 0
   end,
   Camp = function(target)
-    do return target.GetCamp end
-    return target.GetCamp, target
+    return target:GetCamp()
   end,
   AvgCrit = function(target)
-    do return GetAvgAttr, target end
-    return GetAvgAttr, target, BP.crit
+    return GetAvgAttr(target, BP.crit)
   end,
   AvgCritDamage = function(target)
-    do return GetAvgAttr, target end
-    return GetAvgAttr, target, BP.crit_damage
+    return GetAvgAttr(target, BP.crit_damage)
   end,
   AvgPhysique = function(target)
-    do return GetAvgAttr, target end
-    return GetAvgAttr, target, BP.physique
+    return GetAvgAttr(target, BP.physique)
   end,
   AvgDefence = function(target)
-    do return GetAvgAttr, target end
-    return GetAvgAttr, target, BP.def
+    return GetAvgAttr(target, BP.def)
   end,
   TargetType = function(target)
     local BattleCardServer = require("Battle.DbgEngine.Card.BattleCardServer")
@@ -160,61 +144,52 @@ local AttrFunc = {
     end
     local BattleUnitBase = require("Battle.DbgEngine.Role.BattleUnitBase")
     if target.is and target:is(BattleUnitBase) then
-      do return target.GetTargetType end
-      return target.GetTargetType, target, BattleUnitBase
+      return target:GetTargetType()
     end
   end,
   MonsterType = function(target)
     if target:IsRoleType(bc.RoleType.Monster) then
-      do return target.GetType end
-      return target.GetType, target, bc.RoleType.Monster
+      return target:GetType()
     end
   end,
   MonsterCategory = function(target)
     if target:IsRoleType(bc.RoleType.Monster) then
-      do return target.GetCfgCol, target end
-      return target.GetCfgCol, target, "Category"
+      return target:GetCfgCol("Category")
     end
   end,
   [BP.max_monster_hp_num] = function(target)
     if target:IsRoleType(bc.RoleType.Monster) then
-      do return target.GetMaxHpNum end
-      return target.GetMaxHpNum, target, bc.RoleType.Monster
+      return target:GetMaxHpNum()
     end
   end,
   [BP.monster_hp_num] = function(target)
     if target:IsRoleType(bc.RoleType.Monster) then
-      do return target.GetHpNum end
-      return target.GetHpNum, target, bc.RoleType.Monster
+      return target:GetHpNum()
     end
   end,
   CardType = function(target)
     local BattleCardServer = require("Battle.DbgEngine.Card.BattleCardServer")
     if target.is and target.is(BattleCardServer) then
-      do return target.GetType end
-      return target.GetType, target
+      return target:GetType()
     end
   end,
   [BP.tentacle_crit_dmg] = function(target)
     if not target.schoolCompPVE then
       return 0
     end
-    do return target.schoolCompPVE.GetTentacleCritDmg end
-    return target.schoolCompPVE.GetTentacleCritDmg, target.schoolCompPVE
+    return target.schoolCompPVE:GetTentacleCritDmg()
   end,
   [BP.tentacle_crit] = function(target)
     if not target.schoolCompPVE then
       return 0
     end
-    do return target.schoolCompPVE.GetTentacleCrit end
-    return target.schoolCompPVE.GetTentacleCrit, target.schoolCompPVE
+    return target.schoolCompPVE:GetTentacleCrit()
   end,
   CmdID = function(target)
     if not target.GetCmdID then
       return 0
     end
-    do return target.GetCmdID end
-    return target.GetCmdID, target
+    return target:GetCmdID()
   end,
   slot = function(target)
     local BattleCardServer = require("Battle.DbgEngine.Card.BattleCardServer")
@@ -227,22 +202,19 @@ local AttrFunc = {
     if not target.property then
       return 0
     end
-    do return target.property.GetMaxUltiEnergy end
-    return target.property.GetMaxUltiEnergy, target.property
+    return target.property:GetMaxUltiEnergy()
   end,
   BasicKeeperEnergy = function(target)
     if not target.property then
       return 0
     end
-    do return target.property.GetBasicKeeperEnergy end
-    return target.property.GetBasicKeeperEnergy, target.property
+    return target.property:GetBasicKeeperEnergy()
   end,
   MaxKeeperEnergy = function(target)
     if not target.property then
       return 0
     end
-    do return target.property.GetMaxKeeperEnergy end
-    return target.property.GetMaxKeeperEnergy, target.property
+    return target.property:GetMaxKeeperEnergy()
   end,
   allowIgnoreCost = function(target)
     if not target.allowIgnoreCost then
@@ -251,12 +223,10 @@ local AttrFunc = {
     return target.allowIgnoreCost
   end,
   AtkForce = function(target)
-    do return math.ceil end
-    return math.ceil, target:GetProperty(BP.atk) * (1 + target:GetProperty(BP.atk_per) / 100), 1 + target:GetProperty(BP.atk_per) / 100, target, BP.atk_per
+    return math.ceil(target:GetProperty(BP.atk) * (1 + target:GetProperty(BP.atk_per) / 100))
   end,
   DefForce = function(target)
-    do return math.ceil end
-    return math.ceil, target:GetProperty(BP.def) * (1 + target:GetProperty(BP.def_per) / 100), 1 + target:GetProperty(BP.def_per) / 100, target, BP.def_per
+    return math.ceil(target:GetProperty(BP.def) * (1 + target:GetProperty(BP.def_per) / 100))
   end
 }
 
@@ -300,11 +270,9 @@ function BattleCmdTargetsExp:GetAttr(attrName)
   end
   local attrFunc = AttrFunc[attrName]
   if attrFunc then
-    do return attrFunc, target end
-    return attrFunc, target, self, {owner}, owner
+    return attrFunc(target, self)
   elseif target.GetProperty then
-    do return target.GetProperty, target end
-    return target.GetProperty, target, attrName, {owner}, owner
+    return target:GetProperty(attrName)
   else
     self.battleEngine:Error("找不到对应的属性" .. attrName)
     return 0
@@ -401,8 +369,7 @@ function BattleCmdTargetsExp:GetCardBySlot(slots, num, levelType)
       table.insert(retCards, slotCards[i])
     end
   end
-  do return target.battleEngine.cardMgr.CreateCardsByID, target.battleEngine.cardMgr, retCards end
-  return target.battleEngine.cardMgr.CreateCardsByID, target.battleEngine.cardMgr, retCards, self.cmdParser, table.insert, retCards, slotCards[i], self.battleEngine, "找不到对应卡槽 " .. slot .. " 的卡牌 ", slot, " 的卡牌 "
+  return target.battleEngine.cardMgr:CreateCardsByID(retCards, self.cmdParser)
 end
 
 function BattleCmdTargetsExp:IsInDeck(deck)
@@ -470,8 +437,7 @@ function BattleCmdTargetsExp:HasBuff()
   if not target then
     return false
   end
-  do return self.battleEngine.stateMgr.HasStateByType, self.battleEngine.stateMgr, target.uid end
-  return self.battleEngine.stateMgr.HasStateByType, self.battleEngine.stateMgr, target.uid, bc.BuffType.Buff
+  return self.battleEngine.stateMgr:HasStateByType(target.uid, bc.BuffType.Buff)
 end
 
 function BattleCmdTargetsExp:HasDebuff()
@@ -479,8 +445,7 @@ function BattleCmdTargetsExp:HasDebuff()
   if not target then
     return false
   end
-  do return self.battleEngine.stateMgr.HasStateByType, self.battleEngine.stateMgr, target.uid end
-  return self.battleEngine.stateMgr.HasStateByType, self.battleEngine.stateMgr, target.uid, bc.BuffType.Debuff
+  return self.battleEngine.stateMgr:HasStateByType(target.uid, bc.BuffType.Debuff)
 end
 
 function BattleCmdTargetsExp:HasStateIDList(...)
@@ -489,8 +454,7 @@ function BattleCmdTargetsExp:HasStateIDList(...)
     return false
   end
   local list = table.pack(...)
-  do return self.battleEngine.stateMgr.HasStateByStateIds, self.battleEngine.stateMgr, target.uid end
-  return self.battleEngine.stateMgr.HasStateByStateIds, self.battleEngine.stateMgr, target.uid, list
+  return self.battleEngine.stateMgr:HasStateByStateIds(target.uid, list)
 end
 
 function BattleCmdTargetsExp:GetEquipWeapon()
@@ -517,8 +481,7 @@ function BattleCmdTargetsExp:GetEquipWeapon()
       end
     end
   end
-  do return target.battleEngine.cardMgr.CreateCardsByID, target.battleEngine.cardMgr, cardDataList end
-  return target.battleEngine.cardMgr.CreateCardsByID, target.battleEngine.cardMgr, cardDataList, self.cmdParser, ipairs(stateList)
+  return target.battleEngine.cardMgr:CreateCardsByID(cardDataList, self.cmdParser)
 end
 
 function BattleCmdTargetsExp:CardTypeMatch(...)
@@ -543,8 +506,7 @@ function BattleCmdTargetsExp:IsAwaker()
   if not target then
     return false
   end
-  do return target.IsRoleType, target end
-  return target.IsRoleType, target, bc.RoleType.Awaker
+  return target:IsRoleType(bc.RoleType.Awaker)
 end
 
 function BattleCmdTargetsExp:GetFirstTarget()
@@ -567,8 +529,7 @@ function BattleCmdTargetsExp:GetLikeLevel()
   if not target:IsRoleType(bc.RoleType.Awaker) then
     return 0
   end
-  do return target.GetLikeLevel end
-  return target.GetLikeLevel, target, bc.RoleType.Awaker
+  return target:GetLikeLevel()
 end
 
 function BattleCmdTargetsExp:RemoveByUniqueID(uid)
@@ -578,8 +539,7 @@ function BattleCmdTargetsExp:RemoveByUniqueID(uid)
       table.insert(list, target)
     end
   end
-  do return BattleCmdTargetsExp, self.cmdParser end
-  return BattleCmdTargetsExp, self.cmdParser, list, ipairs(self.targets)
+  return BattleCmdTargetsExp(self.cmdParser, list)
 end
 
 function BattleCmdTargetsExp:CardTagMatch(...)
@@ -605,8 +565,7 @@ function BattleCmdTargetsExp:HasTag(tag)
   if not tagManager then
     return false
   end
-  do return tagManager.HasTag, tagManager end
-  return tagManager.HasTag, tagManager, tag
+  return tagManager:HasTag(tag)
 end
 
 return BattleCmdTargetsExp

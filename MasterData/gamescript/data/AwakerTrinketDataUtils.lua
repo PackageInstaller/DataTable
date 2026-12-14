@@ -50,14 +50,12 @@ function AwakerTrinketDataUtils.GetMainAttr(uid, extraItemDataMap)
   else
     trinket = ItemDataUtils.GetItemByUid(uid)
   end
-  do return AwakerTrinketDataUtils.GetMainAttrByItemData end
-  return AwakerTrinketDataUtils.GetMainAttrByItemData, trinket
+  return AwakerTrinketDataUtils.GetMainAttrByItemData(trinket)
 end
 
 function AwakerTrinketDataUtils.GetClientMainAttr(uid)
   local mainAttr = AwakerTrinketDataUtils.GetMainAttr(uid)
-  do return AwakerTrinketDataUtils.TrinketAttrToClientAttr end
-  return AwakerTrinketDataUtils.TrinketAttrToClientAttr, mainAttr
+  return AwakerTrinketDataUtils.TrinketAttrToClientAttr(mainAttr)
 end
 
 function AwakerTrinketDataUtils.GetSubAttrs(uid)
@@ -65,8 +63,7 @@ function AwakerTrinketDataUtils.GetSubAttrs(uid)
   if not trinket then
     return
   end
-  do return AwakerTrinketDataUtils.GetSubAttrsByItemData end
-  return AwakerTrinketDataUtils.GetSubAttrsByItemData, trinket
+  return AwakerTrinketDataUtils.GetSubAttrsByItemData(trinket)
 end
 
 function AwakerTrinketDataUtils.GetSubAttrsByItemData(itemData)
@@ -447,11 +444,9 @@ end
 function AwakerTrinketDataUtils.GetAttrFmtStringWithMax(attr)
   local value = AwakerTrinketDataUtils.GetAttrValueString(attr.count or 0)
   if attr.isPercent then
-    do return string.format, "%s%%" end
-    return string.format, "%s%%", value
+    return string.format("%s%%", value)
   else
-    do return string.format, "%s" end
-    return string.format, "%s", value
+    return string.format("%s", value)
   end
 end
 
@@ -459,36 +454,30 @@ function AwakerTrinketDataUtils.GetAttrValueString(value)
   value = value or 0
   local integerValue, demical = math.modf(value)
   if demical >= 0.9999 then
-    do return string.format, "%d", math.floor(integerValue + 1) end
-    return string.format, "%d", math.floor(integerValue + 1)
+    return string.format("%d", math.floor(integerValue + 1))
   end
   if math.abs(demical) < 1.0E-4 then
-    do return string.format, "%d", math.floor(value) end
-    return string.format, "%d", math.floor(value)
+    return string.format("%d", math.floor(value))
   else
-    do return tostring end
-    return tostring, value, math.floor(value)
+    return tostring(value)
   end
 end
 
 function AwakerTrinketDataUtils.GetAttrFmtString(attr)
-  do return AwakerTrinketDataUtils.GetAttrFmtStringByValue, attr.count end
-  return AwakerTrinketDataUtils.GetAttrFmtStringByValue, attr.count, attr.isPercent
+  return AwakerTrinketDataUtils.GetAttrFmtStringByValue(attr.count, attr.isPercent)
 end
 
 function AwakerTrinketDataUtils.GetAttrFmtStringByValue(value, isPercent)
   value = AwakerTrinketDataUtils.GetAttrValueString(value)
   if isPercent then
-    do return string.format, "%s%%" end
-    return string.format, "%s%%", value
+    return string.format("%s%%", value)
   else
     return value
   end
 end
 
 local function GetQualitySort(tid)
-  do return ItemCfgUtils.GetItemQualitySort end
-  return ItemCfgUtils.GetItemQualitySort, tid
+  return ItemCfgUtils.GetItemQualitySort(tid)
 end
 
 local function Compare(a, b, order)
@@ -510,29 +499,24 @@ function AwakerTrinketDataUtils.SortByLevel(a, b, order)
   local sortA = nil == rawA and 999 or rawA
   local sortB = nil == rawB and 999 or rawB
   if sortA ~= sortB then
-    do return Compare, sortA, sortB end
-    return Compare, sortA, sortB, order, nil, nil, nil, nil, nil, nil
+    return Compare(sortA, sortB, order)
   end
   local suitOrderA = aParams.suitOrder
   local suitOrderB = bParams.suitOrder
   if suitOrderA ~= suitOrderB then
-    do return Compare, suitOrderA, suitOrderB end
-    return Compare, suitOrderA, suitOrderB, SortOrder.Ascend, nil, nil, nil, nil
+    return Compare(suitOrderA, suitOrderB, SortOrder.Ascend)
   end
   local partA = aParams.part
   local partB = bParams.part
   if partA ~= partB then
-    do return Compare, partA, partB end
-    return Compare, partA, partB, SortOrder.Ascend, nil, nil
+    return Compare(partA, partB, SortOrder.Ascend)
   end
   local mainAttrIdA = aParams.mainAttrId
   local mainAttrIdB = bParams.mainAttrId
   if mainAttrIdA ~= mainAttrIdB then
-    do return Compare, mainAttrIdA, mainAttrIdB end
-    return Compare, mainAttrIdA, mainAttrIdB, SortOrder.Ascend
+    return Compare(mainAttrIdA, mainAttrIdB, SortOrder.Ascend)
   end
-  do return Compare, a.tid, b.tid end
-  return Compare, a.tid, b.tid, SortOrder.Ascend
+  return Compare(a.tid, b.tid, SortOrder.Ascend)
 end
 
 function AwakerTrinketDataUtils.SortByLevelOnly(a, b, order)
@@ -540,8 +524,7 @@ function AwakerTrinketDataUtils.SortByLevelOnly(a, b, order)
   local rawB = b and GetItemLevel(b)
   local sortA = nil == rawA and 999 or rawA
   local sortB = nil == rawB and 999 or rawB
-  do return Compare, sortA, sortB end
-  return Compare, sortA, sortB, order
+  return Compare(sortA, sortB, order)
 end
 
 function AwakerTrinketDataUtils.SortByTimestamp(a, b, order)
@@ -554,17 +537,13 @@ function AwakerTrinketDataUtils.SortByTimestamp(a, b, order)
       local qualitySortA = GetQualitySort(a.tid)
       local qualitySortB = GetQualitySort(b.tid)
       if qualitySortA == qualitySortB then
-        do return AwakerTrinketDataUtils.CommonSort, a end
-        return AwakerTrinketDataUtils.CommonSort, a, b, nil
+        return AwakerTrinketDataUtils.CommonSort(a, b)
       end
-      do return AwakerTrinketDataUtils.SortByQuality, a, b end
-      return AwakerTrinketDataUtils.SortByQuality, a, b, SortOrder.Descend
+      return AwakerTrinketDataUtils.SortByQuality(a, b, SortOrder.Descend)
     end
-    do return AwakerTrinketDataUtils.SortByLevelOnly, a, b end
-    return AwakerTrinketDataUtils.SortByLevelOnly, a, b, SortOrder.Descend, b, SortOrder.Descend
+    return AwakerTrinketDataUtils.SortByLevelOnly(a, b, SortOrder.Descend)
   end
-  do return Compare, timestampA, timestampB end
-  return Compare, timestampA, timestampB, order, b, SortOrder.Descend, b, SortOrder.Descend
+  return Compare(timestampA, timestampB, order)
 end
 
 function AwakerTrinketDataUtils.SortByQuality(a, b, order)
@@ -575,14 +554,11 @@ function AwakerTrinketDataUtils.SortByQuality(a, b, order)
     local aLevel = GetItemLevel(a)
     local bLevel = GetItemLevel(b)
     if aLevel == bLevel then
-      do return AwakerTrinketDataUtils.CommonSort, a end
-      return AwakerTrinketDataUtils.CommonSort, a, b, nil
+      return AwakerTrinketDataUtils.CommonSort(a, b)
     end
-    do return AwakerTrinketDataUtils.SortByLevelOnly, a, b end
-    return AwakerTrinketDataUtils.SortByLevelOnly, a, b, SortOrder.Descend
+    return AwakerTrinketDataUtils.SortByLevelOnly(a, b, SortOrder.Descend)
   end
-  do return Compare, qualitySortA, qualitySortB end
-  return Compare, qualitySortA, qualitySortB, order, b, SortOrder.Descend
+  return Compare(qualitySortA, qualitySortB, order)
 end
 
 function AwakerTrinketDataUtils.CommonSort(a, b)
@@ -590,16 +566,13 @@ function AwakerTrinketDataUtils.CommonSort(a, b)
     local attrNumA = a.attrs and #a.attrs or 0
     local attrNumB = b.attrs and #b.attrs or 0
     if attrNumA == attrNumB then
-      do return Compare, a.timestamp, b.timestamp end
-      return Compare, a.timestamp, b.timestamp, SortOrder.Descend
+      return Compare(a.timestamp, b.timestamp, SortOrder.Descend)
     end
-    do return Compare, attrNumA, attrNumB end
-    return Compare, attrNumA, attrNumB, SortOrder.Descend
+    return Compare(attrNumA, attrNumB, SortOrder.Descend)
   end
   local aBaseSortID = ItemCfgUtils.GetCfgField("BaseSortID", a.tid)
   local bBaseSortID = ItemCfgUtils.GetCfgField("BaseSortID", b.tid)
-  do return Compare, aBaseSortID, bBaseSortID end
-  return Compare, aBaseSortID, bBaseSortID, SortOrder.Ascend
+  return Compare(aBaseSortID, bBaseSortID, SortOrder.Ascend)
 end
 
 function AwakerTrinketDataUtils.SortByAttrType(a, b, attrType, order)
@@ -616,11 +589,9 @@ function AwakerTrinketDataUtils.SortByAttrType(a, b, attrType, order)
   local attrValA = aParams.attrs[attrId]
   local attrValB = bParams.attrs[attrId]
   if attrValA == attrValB then
-    do return AwakerTrinketDataUtils.SortByLevel, a, b end
-    return AwakerTrinketDataUtils.SortByLevel, a, b, SortOrder.Descend
+    return AwakerTrinketDataUtils.SortByLevel(a, b, SortOrder.Descend)
   end
-  do return Compare, attrValA, attrValB end
-  return Compare, attrValA, attrValB, order
+  return Compare(attrValA, attrValB, order)
 end
 
 function AwakerTrinketDataUtils.SortByCompletionRate(a, b, order)
@@ -635,31 +606,26 @@ function AwakerTrinketDataUtils.SortByCompletionRate(a, b, order)
     bCompletRate = b.completRate
   end
   if aCompletRate ~= bCompletRate then
-    do return Compare, aCompletRate, bCompletRate end
-    return Compare, aCompletRate, bCompletRate, order, nil, nil, nil, nil, nil, nil, nil, nil
+    return Compare(aCompletRate, bCompletRate, order)
   end
   local aParams = TrinketSortingModel.Instance:TryCalSortingParam(a)
   local bParams = TrinketSortingModel.Instance:TryCalSortingParam(b)
   local suitOrderA = aParams.suitOrder
   local suitOrderB = bParams.suitOrder
   if suitOrderA ~= suitOrderB then
-    do return Compare, suitOrderA, suitOrderB end
-    return Compare, suitOrderA, suitOrderB, SortOrder.Ascend, nil, nil, nil, nil
+    return Compare(suitOrderA, suitOrderB, SortOrder.Ascend)
   end
   local partA = aParams.part
   local partB = bParams.part
   if partA ~= partB then
-    do return Compare, partA, partB end
-    return Compare, partA, partB, SortOrder.Ascend, nil, nil
+    return Compare(partA, partB, SortOrder.Ascend)
   end
   local mainAttrIdA = aParams.mainAttrId
   local mainAttrIdB = bParams.mainAttrId
   if mainAttrIdA ~= mainAttrIdB then
-    do return Compare, mainAttrIdA, mainAttrIdB end
-    return Compare, mainAttrIdA, mainAttrIdB, SortOrder.Ascend
+    return Compare(mainAttrIdA, mainAttrIdB, SortOrder.Ascend)
   end
-  do return Compare, a.tid, b.tid end
-  return Compare, a.tid, b.tid, SortOrder.Ascend
+  return Compare(a.tid, b.tid, SortOrder.Ascend)
 end
 
 local Schoolweight = CommonDefine.Schoolweight
@@ -681,29 +647,24 @@ function AwakerTrinketDataUtils.SortWeaponBySchool(a, b, order)
             local bSchool = Schoolweight[AwakerDataUtils.GetAwakerConfig(configB.RecommendedAwaker).School]
             if aSchool == bSchool then
             else
-              do return Compare, aSchool, bSchool end
-              do return Compare, aSchool, bSchool, order end
+              do return Compare(aSchool, bSchool, order) end
               goto lbl_78
             end
           end
         end
       else
         ::lbl_78::
-        do return Compare, isRecommendA, isRecommendB end
-        return Compare, isRecommendA, isRecommendB, order, bSchool, order
+        return Compare(isRecommendA, isRecommendB, order)
       end
     end
     local aLevel = GetItemLevel(a)
     local bLevel = GetItemLevel(b)
     if aLevel == bLevel then
-      do return AwakerTrinketDataUtils.CommonSort, a end
-      return AwakerTrinketDataUtils.CommonSort, a, b, order, bSchool, order
+      return AwakerTrinketDataUtils.CommonSort(a, b)
     end
-    do return AwakerTrinketDataUtils.SortByLevelOnly, a, b end
-    return AwakerTrinketDataUtils.SortByLevelOnly, a, b, SortOrder.Descend, bSchool, order
+    return AwakerTrinketDataUtils.SortByLevelOnly(a, b, SortOrder.Descend)
   end
-  do return Compare, qualitySortA, qualitySortB end
-  return Compare, qualitySortA, qualitySortB, order, AwakerTrinketDataUtils.SortByLevelOnly, a, b, SortOrder.Descend, bSchool, order
+  return Compare(qualitySortA, qualitySortB, order)
 end
 
 function AwakerTrinketDataUtils.SortWeaponByPotency(a, b, order)
@@ -713,14 +674,11 @@ function AwakerTrinketDataUtils.SortWeaponByPotency(a, b, order)
     local qualitySortA = GetQualitySort(a.tid)
     local qualitySortB = GetQualitySort(b.tid)
     if qualitySortA == qualitySortB then
-      do return AwakerTrinketDataUtils.CommonSort, a end
-      return AwakerTrinketDataUtils.CommonSort, a, b, nil
+      return AwakerTrinketDataUtils.CommonSort(a, b)
     end
-    do return AwakerTrinketDataUtils.SortByQuality, a, b end
-    return AwakerTrinketDataUtils.SortByQuality, a, b, order
+    return AwakerTrinketDataUtils.SortByQuality(a, b, order)
   end
-  do return AwakerTrinketDataUtils.SortByLevel, a, b end
-  return AwakerTrinketDataUtils.SortByLevel, a, b, order, b, order
+  return AwakerTrinketDataUtils.SortByLevel(a, b, order)
 end
 
 function AwakerTrinketDataUtils.SortWeaponByAttrType(a, b, attrType, order)
@@ -745,17 +703,13 @@ function AwakerTrinketDataUtils.SortWeaponByAttrType(a, b, attrType, order)
       local qualitySortA = GetQualitySort(a.tid)
       local qualitySortB = GetQualitySort(b.tid)
       if qualitySortA == qualitySortB then
-        do return AwakerTrinketDataUtils.CommonSort, a end
-        return AwakerTrinketDataUtils.CommonSort, a, b, nil
+        return AwakerTrinketDataUtils.CommonSort(a, b)
       end
-      do return AwakerTrinketDataUtils.SortByQuality, a, b end
-      return AwakerTrinketDataUtils.SortByQuality, a, b, SortOrder.Descend
+      return AwakerTrinketDataUtils.SortByQuality(a, b, SortOrder.Descend)
     end
-    do return AwakerTrinketDataUtils.SortByLevel, a, b end
-    return AwakerTrinketDataUtils.SortByLevel, a, b, SortOrder.Descend, b, SortOrder.Descend
+    return AwakerTrinketDataUtils.SortByLevel(a, b, SortOrder.Descend)
   end
-  do return Compare, attrValA, attrValB end
-  return Compare, attrValA, attrValB, order, b, SortOrder.Descend, b, SortOrder.Descend
+  return Compare(attrValA, attrValB, order)
 end
 
 local SortTable = {
@@ -816,14 +770,11 @@ function AwakerTrinketDataUtils.Sort(list, sortType, sortOrder, sortWithLock, so
     local lockSortValueB = itemB.locked and lockSortDefault or notLockSortDefault
     if not sortWithLock or lockSortValueA == lockSortValueB then
       if not attrName then
-        do return func, itemA, itemB end
-        return func, itemA, itemB, sortOrder, nil
+        return func(itemA, itemB, sortOrder)
       end
-      do return func, itemA, itemB, attrName end
-      return func, itemA, itemB, attrName, sortOrder
+      return func(itemA, itemB, attrName, sortOrder)
     end
-    do return Compare, lockSortValueA, lockSortValueB end
-    return Compare, lockSortValueA, lockSortValueB, sortOrder, sortOrder
+    return Compare(lockSortValueA, lockSortValueB, sortOrder)
   end
   
   tableSort(list, sortFunc)
@@ -851,11 +802,9 @@ function AwakerTrinketDataUtils.WeaponSort(list, sortType, sortOrder)
   local function sortFunc(a, b)
     local attrName = sortData.attrName
     if not attrName then
-      do return func, a, b end
-      return func, a, b, sortOrder, nil
+      return func(a, b, sortOrder)
     end
-    do return func, a, b, attrName end
-    return func, a, b, attrName, sortOrder
+    return func(a, b, attrName, sortOrder)
   end
   
   tableSort(list, sortFunc)
@@ -891,11 +840,9 @@ function AwakerTrinketDataUtils.WeaponSortForWeaponChange(list, sortType, sortOr
     end
     local attrName = sortData.attrName
     if not attrName then
-      do return func, a, b end
-      return func, a, b, sortOrder, nil
+      return func(a, b, sortOrder)
     end
-    do return func, a, b, attrName end
-    return func, a, b, attrName, sortOrder
+    return func(a, b, attrName, sortOrder)
   end
   
   tableSort(list, sortFunc)
@@ -981,12 +928,10 @@ function AwakerTrinketDataUtils.GetSuitName(suitId)
     return ""
   end
   if suitId == ALL_SUIT_ID then
-    do return LT.Text end
-    return LT.Text, "全部", nil
+    return LT.Text("全部")
   end
   local config = DT.TrinketSuitEffect[suitId]
-  do return LT.Text end
-  return LT.Text, config.Name
+  return LT.Text(config.Name)
 end
 
 function AwakerTrinketDataUtils.GetSuitItemNum(suitId)
@@ -998,8 +943,7 @@ function AwakerTrinketDataUtils.GetSuitItemNum(suitId)
     end
     return suitItemNum
   end
-  do return ItemDataUtils.GetSuitItemNum end
-  return ItemDataUtils.GetSuitItemNum, suitId, pairs(suitNumMap)
+  return ItemDataUtils.GetSuitItemNum(suitId)
 end
 
 function AwakerTrinketDataUtils.ToggleTrinkFilterPanel(isOpen, trinketModel, position, callabck)
@@ -1065,20 +1009,21 @@ function AwakerTrinketDataUtils.GetInvalidTrinketSuitInfos(awakerList, trinketDa
   end
   local validMap = {}
   for idx, awakerData in ipairs(awakerList) do
-    if not awakerData or not awakerData.trinkets then
+    if not awakerData or not awakerData.tid then
     else
-      local suitActiveMap = AwakerTrinketDataUtils.GetSuitActiveMapByTrinketDatas(trinketDatas[idx])
+      local awakerTidKey = math.abs(awakerData.tid)
+      local suitActiveMap = AwakerTrinketDataUtils.GetSuitActiveMapByTrinketDatas(trinketDatas[idx] or {})
       for suitTid, activeNum in pairs(suitActiveMap) do
         local suitEffectConfig = AwakerTrinketDataUtils.GetTrinketSuitConfig(suitTid)
         local isTeamUniqueEffectSuit = AwakerTrinketDataUtils.CheckTrinketEffectTeamUnique(suitTid)
         if isTeamUniqueEffectSuit and activeNum >= suitEffectConfig.SuitEffectNum_2 then
           if not validMap[suitTid] then
-            validMap[suitTid] = awakerData.tid
+            validMap[suitTid] = awakerTidKey
           else
-            if not invalidMap[awakerData.tid] then
-              invalidMap[awakerData.tid] = {}
+            if not invalidMap[awakerTidKey] then
+              invalidMap[awakerTidKey] = {}
             end
-            table.insert(invalidMap[awakerData.tid], suitTid)
+            table.insert(invalidMap[awakerTidKey], suitTid)
           end
         end
       end
@@ -1095,7 +1040,7 @@ function AwakerTrinketDataUtils.GetInvalidTrinketAwakerNames(awakerList, trinket
   local awakerNames = {}
   for _, awakerData in ipairs(awakerList) do
     local awakerTid = awakerData and awakerData.tid
-    if awakerTid and invalidMap[awakerTid] then
+    if awakerTid and invalidMap[math.abs(awakerTid)] then
       local awakerName = AwakerDataUtils.GetAwakerName(awakerTid)
       if awakerName then
         table.insert(awakerNames, awakerName)
@@ -1331,8 +1276,7 @@ function AwakerTrinketDataUtils.GetTrinketChipTid(itemTid)
   if not suitTid then
     return nil
   end
-  do return AwakerTrinketDataUtils.GetTrinketSuitConfigByField, "TrinketChip" end
-  return AwakerTrinketDataUtils.GetTrinketSuitConfigByField, "TrinketChip", suitTid
+  return AwakerTrinketDataUtils.GetTrinketSuitConfigByField("TrinketChip", suitTid)
 end
 
 function AwakerTrinketDataUtils.GetTrinketMaxNumber()
@@ -1439,8 +1383,7 @@ end
 
 function AwakerTrinketDataUtils.GetTrinketCompletionRateByUid(itemUid)
   local itemData = ItemDataUtils.GetItemByUid(itemUid)
-  do return AwakerTrinketDataUtils.GetTrinketCompletionRate end
-  return AwakerTrinketDataUtils.GetTrinketCompletionRate, itemData
+  return AwakerTrinketDataUtils.GetTrinketCompletionRate(itemData)
 end
 
 function AwakerTrinketDataUtils.GetTrinketPreviewCompletionRate(itemUid, previewLevel, subAttrs)
@@ -1460,8 +1403,7 @@ function AwakerTrinketDataUtils.GetTrinketPreviewCompletionRate(itemUid, preview
   else
     previewItemData.attrs = itemData.attrs
   end
-  do return AwakerTrinketDataUtils.GetTrinketCompletionRate end
-  return AwakerTrinketDataUtils.GetTrinketCompletionRate, previewItemData, ipairs(subAttrs)
+  return AwakerTrinketDataUtils.GetTrinketCompletionRate(previewItemData)
 end
 
 function AwakerTrinketDataUtils.GetTrinketSuitCompletionRate(trinketSuitData)
@@ -1649,8 +1591,7 @@ function AwakerTrinketDataUtils.GetBindBonusDisplayCount(count, isPercent)
   local _ = isPercent
   count = count or 0
   local bonusValue = count * (1 + GetBindBonusRate())
-  do return FloorToTenths end
-  return FloorToTenths, bonusValue
+  return FloorToTenths(bonusValue)
 end
 
 function AwakerTrinketDataUtils.GetBindBonusAggDisplayCount(totalCount, mainContributions, isPercent)
@@ -1664,8 +1605,7 @@ function AwakerTrinketDataUtils.GetBindBonusAggDisplayCount(totalCount, mainCont
     rawMainSum = rawMainSum + rawVal
     boostedMainSum = boostedMainSum + AwakerTrinketDataUtils.GetBindBonusDisplayCount(rawVal, isPercent)
   end
-  do return FloorToTenths end
-  return FloorToTenths, totalCount - rawMainSum + boostedMainSum, ipairs(mainContributions)
+  return FloorToTenths(totalCount - rawMainSum + boostedMainSum)
 end
 
 function AwakerTrinketDataUtils.CollectBindBonusMainContributions(trinketItems, boundTrinkets)
@@ -1747,8 +1687,7 @@ function AwakerTrinketDataUtils.IsTrinketBindBonusActiveByUid(uid)
 end
 
 function AwakerTrinketDataUtils.IsTrinketBoundForCellTag(itemData)
-  do return AwakerTrinketDataUtils.IsTrinketBindBonusActive end
-  return AwakerTrinketDataUtils.IsTrinketBindBonusActive, itemData
+  return AwakerTrinketDataUtils.IsTrinketBindBonusActive(itemData)
 end
 
 function AwakerTrinketDataUtils.IsTrinketBoundForLight(uid)
@@ -1796,8 +1735,7 @@ function AwakerTrinketDataUtils.GetBindBonusAttrText(attrText)
   if not color or "" == color then
     color = ColorUtils.GetColorHexCode("Yellow", CommonDefine.ColorType.Light) or BIND_BONUS_YELLOW_FALLBACK
   end
-  do return StrUtils.GetColorText, attrText end
-  return StrUtils.GetColorText, attrText, color
+  return StrUtils.GetColorText(attrText, color)
 end
 
 function AwakerTrinketDataUtils.WrapAttrTextWithBindBonus(attrText, itemDataOrUid)
@@ -1808,8 +1746,36 @@ function AwakerTrinketDataUtils.WrapAttrTextWithBindBonus(attrText, itemDataOrUi
   if not AwakerTrinketDataUtils.IsTrinketBindBonusActive(itemData) then
     return attrText or ""
   end
-  do return AwakerTrinketDataUtils.GetBindBonusAttrText end
-  return AwakerTrinketDataUtils.GetBindBonusAttrText, attrText
+  return AwakerTrinketDataUtils.GetBindBonusAttrText(attrText)
+end
+
+function AwakerTrinketDataUtils.GetRecommendAttrTidList(awakerTid)
+  local list = {}
+  if not awakerTid or 0 == awakerTid then
+    return list
+  end
+  local awakerCfg = DT.AwakerConfig[awakerTid]
+  if not awakerCfg then
+    return list
+  end
+  local tidList = awakerCfg.RecommendProperties
+  if type(tidList) ~= "table" then
+    return list
+  end
+  for _, attrTid in ipairs(tidList) do
+    if attrTid and 0 ~= attrTid and DT.ActorAttrType[attrTid] then
+      list[#list + 1] = attrTid
+    end
+  end
+  return list
+end
+
+function AwakerTrinketDataUtils.GetRecommendAttrTidMap(awakerTid)
+  local map = {}
+  for _, attrTid in ipairs(AwakerTrinketDataUtils.GetRecommendAttrTidList(awakerTid)) do
+    map[attrTid] = true
+  end
+  return map
 end
 
 return AwakerTrinketDataUtils

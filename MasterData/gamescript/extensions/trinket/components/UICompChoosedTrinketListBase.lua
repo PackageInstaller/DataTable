@@ -61,9 +61,7 @@ function UICompChoosedTrinketListBase:_RefreshTrinketListView()
   self.trinketViewDatas = self:GetFilterTrinksList()
   if self.trinketViewDatas then
     local function isChoosed(uid)
-      do return self.IsTrinketChoosing, self end
-      
-      return self.IsTrinketChoosing, self, uid
+      return self:IsTrinketChoosing(uid)
     end
     
     local function onChoosed(tid, uid)
@@ -78,8 +76,7 @@ function UICompChoosedTrinketListBase:_RefreshTrinketListView()
     end
     
     local function getOwnerTid(uid)
-      do return self.GetTrinketOwnerTid, self end
-      return self.GetTrinketOwnerTid, self, uid
+      return self:GetTrinketOwnerTid(uid)
     end
     
     for i = 1, #self.trinketViewDatas do
@@ -153,8 +150,7 @@ end
 
 function UICompChoosedTrinketListBase:GetFilterTrinksList()
   if self.delegate and self.delegate.GetFilterTrinksList then
-    do return self.delegate.GetFilterTrinksList end
-    return self.delegate.GetFilterTrinksList, self.delegate
+    return self.delegate:GetFilterTrinksList()
   end
 end
 
@@ -220,8 +216,7 @@ end
 
 function UICompChoosedTrinketListBase:IsTrinketChoosing(uid)
   if self.delegate and self.delegate.IsTrinketChoosing then
-    do return self.delegate.IsTrinketChoosing, self.delegate end
-    return self.delegate.IsTrinketChoosing, self.delegate, uid
+    return self.delegate:IsTrinketChoosing(uid)
   end
   return false
 end
@@ -234,24 +229,21 @@ end
 
 function UICompChoosedTrinketListBase:GetTrinketOwnerTid(uid)
   if self.delegate and self.delegate.GetTrinketOwnerTid then
-    do return self.delegate.GetTrinketOwnerTid, self.delegate end
-    return self.delegate.GetTrinketOwnerTid, self.delegate, uid
+    return self.delegate:GetTrinketOwnerTid(uid)
   end
   return 0
 end
 
 function UICompChoosedTrinketListBase:GetCurPartType()
   if self.delegate and self.delegate.GetCurPartType then
-    do return self.delegate.GetCurPartType end
-    return self.delegate.GetCurPartType, self.delegate
+    return self.delegate:GetCurPartType()
   end
   return 0
 end
 
 function UICompChoosedTrinketListBase:GetModel()
   if self.delegate and self.delegate.GetModel then
-    do return self.delegate.GetModel end
-    return self.delegate.GetModel, self.delegate
+    return self.delegate:GetModel()
   end
 end
 

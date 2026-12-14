@@ -27,8 +27,7 @@ function SocialPlayerInfoPanel:OnBind(binder)
     if not uid then
       return
     end
-    do return LT.Textf, "GMUserIdText" end
-    return LT.Textf, "GMUserIdText", uid
+    return LT.Textf("GMUserIdText", uid)
   end)
   GlobalDispatcher:AddListener(NotifyId.OnTrinketBoundDataChanged, self._OnTrinketBoundDataChanged, self)
 end
@@ -205,8 +204,7 @@ function SocialPlayerInfoPanel:_BindToggles(binder)
       end, function()
         return self.model.page == page
       end, nil, function()
-        do return self._IsHideReview, self end
-        return self._IsHideReview, self, page
+        return self:_IsHideReview(page)
       end, function()
         Alert.Show("SocialRecordHideTips")
       end)

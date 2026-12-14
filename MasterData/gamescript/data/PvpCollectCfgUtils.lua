@@ -24,22 +24,18 @@ function PvpCollectCfgUtils.GetCollectionName(tid)
     return
   end
   if config.Type == CommonDefine.PVPCollectionType.KeeperSkill and not PVPCollectionDataUtils.HasOwnedCollection(tid) then
-    do return PvpCollectCfgUtils.GetKeeperSkillPosseUnknowDesc end
-    return PvpCollectCfgUtils.GetKeeperSkillPosseUnknowDesc, tid, nil
+    return PvpCollectCfgUtils.GetKeeperSkillPosseUnknowDesc(tid)
   end
   if config.Type == CommonDefine.PVPCollectionType.Awaker then
     local awakerTid = ItemDataUtils.GetAwakerTidByItemTid(config.Item)
-    do return AwakerDataUtils.GetAwakerName end
-    return AwakerDataUtils.GetAwakerName, awakerTid
+    return AwakerDataUtils.GetAwakerName(awakerTid)
   end
-  do return PvpCollectCfgUtils.GetCollectionPvpSkillName end
-  return PvpCollectCfgUtils.GetCollectionPvpSkillName, tid, awakerTid
+  return PvpCollectCfgUtils.GetCollectionPvpSkillName(tid)
 end
 
 function PvpCollectCfgUtils.GetCollectionPvpSkillDesc(collectTid)
   local skillTid = PvpCollectCfgUtils.GetCollectionPvpSkillTid(collectTid)
-  do return SkillUtils.GetAwakerSkillDesc, {}, skillTid end
-  return SkillUtils.GetAwakerSkillDesc, {}, skillTid, 1
+  return SkillUtils.GetAwakerSkillDesc({}, skillTid, 1)
 end
 
 function PvpCollectCfgUtils.GetCollectionPvpSkillTid(collectTid)
@@ -74,13 +70,11 @@ function PvpCollectCfgUtils.GetCollectionPvpSkillName(collectTid)
   end
   local cfgPvpSkill = collectItemCfg.PVPSkill
   if not cfgPvpSkill then
-    do return LT.Text end
-    return LT.Text, collectItemCfg.Name, nil, nil, nil, nil
+    return LT.Text(collectItemCfg.Name)
   end
   local skillTid = cfgPvpSkill[1]
   local skillConfig = DT.Skill[skillTid]
-  do return BattleSkillUtils.GetSkillName, skillConfig, 0 end
-  return BattleSkillUtils.GetSkillName, skillConfig, 0, 0
+  return BattleSkillUtils.GetSkillName(skillConfig, 0, 0)
 end
 
 function PvpCollectCfgUtils.GetKeeperSkillPosseUnknowDesc(collectTid)
@@ -92,13 +86,11 @@ function PvpCollectCfgUtils.GetKeeperSkillPosseUnknowDesc(collectTid)
   if not config or not config.UnknownName then
     return
   end
-  do return LT.Text end
-  return LT.Text, config.UnknownName
+  return LT.Text(config.UnknownName)
 end
 
 function PvpCollectCfgUtils.GetCollectionType(collectTid)
-  do return PvpCollectCfgUtils.GetCfgField, "Type" end
-  return PvpCollectCfgUtils.GetCfgField, "Type", collectTid
+  return PvpCollectCfgUtils.GetCfgField("Type", collectTid)
 end
 
 function PvpCollectCfgUtils.GetCollectAwakerPosition(collectTid)
@@ -118,8 +110,7 @@ function PvpCollectCfgUtils.GetCollectAwakerTid(collectTid)
   if config.Type ~= CommonDefine.PVPCollectionType.Awaker then
     return nil
   end
-  do return ItemDataUtils.GetAwakerTidByItemTid end
-  return ItemDataUtils.GetAwakerTidByItemTid, config.Item
+  return ItemDataUtils.GetAwakerTidByItemTid(config.Item)
 end
 
 function PvpCollectCfgUtils.GetCollectAwakerPvpSkillList(collectionTid)
@@ -193,14 +184,12 @@ function PvpCollectCfgUtils.GetCollectAwakerSkillInfoList(collectionTid)
 end
 
 function PvpCollectCfgUtils.GetCollectionFormationImage(collectionTid)
-  do return PvpCollectCfgUtils.GetCfgField, "FormationImage" end
-  return PvpCollectCfgUtils.GetCfgField, "FormationImage", collectionTid
+  return PvpCollectCfgUtils.GetCfgField("FormationImage", collectionTid)
 end
 
 function PvpCollectCfgUtils.GetCollectAwakerPvpPosition(collectionTid)
   local awakerTid = PvpCollectCfgUtils.GetCollectAwakerTid(collectionTid)
-  do return AwakerCfgUtils.GetCfgField, "PVPPosition" end
-  return AwakerCfgUtils.GetCfgField, "PVPPosition", awakerTid
+  return AwakerCfgUtils.GetCfgField("PVPPosition", awakerTid)
 end
 
 function PvpCollectCfgUtils.GetCollectAwakerFormationImage(collectionTid, skinTid)
@@ -213,12 +202,10 @@ function PvpCollectCfgUtils.GetCollectAwakerFormationImage(collectionTid, skinTi
     return formationImage
   end
   if not skinTid then
-    do return AwakerDataUtils.ReplaceMyAwakerSkinRes, formationImage end
-    return AwakerDataUtils.ReplaceMyAwakerSkinRes, formationImage, awakerTid, nil, nil
+    return AwakerDataUtils.ReplaceMyAwakerSkinRes(formationImage, awakerTid)
   end
   local targetResNo = AwakerDataUtils.GetAwakerResNum(awakerTid, true, skinTid)
-  do return AwakerDataUtils.ReplaceSkinRes, formationImage, awakerTid end
-  return AwakerDataUtils.ReplaceSkinRes, formationImage, awakerTid, targetResNo
+  return AwakerDataUtils.ReplaceSkinRes(formationImage, awakerTid, targetResNo)
 end
 
 function PvpCollectCfgUtils.GetCollectAwakerCollectImage(collectionTid)
@@ -228,8 +215,7 @@ function PvpCollectCfgUtils.GetCollectAwakerCollectImage(collectionTid)
   end
   local awakerTid = PvpCollectCfgUtils.GetCollectAwakerTid(collectionTid)
   if awakerTid then
-    do return AwakerDataUtils.ReplaceMyAwakerSkinRes, collectImage end
-    return AwakerDataUtils.ReplaceMyAwakerSkinRes, collectImage, awakerTid
+    return AwakerDataUtils.ReplaceMyAwakerSkinRes(collectImage, awakerTid)
   end
   return collectImage
 end
@@ -241,14 +227,12 @@ end
 
 function PvpCollectCfgUtils.GetItemCfgByCollectTid(collectTid)
   local itemTid = PvpCollectCfgUtils.GetCfgField("Item", collectTid)
-  do return ItemCfgUtils.GetCfg end
-  return ItemCfgUtils.GetCfg, itemTid
+  return ItemCfgUtils.GetCfg(itemTid)
 end
 
 function PvpCollectCfgUtils.GetAwakerTidByCollectTid(collectTid)
   local itemCfg = PvpCollectCfgUtils.GetItemCfgByCollectTid(collectTid)
-  do return ItemCfgUtils.GetItemAwakerTid end
-  return ItemCfgUtils.GetItemAwakerTid, itemCfg.ID
+  return ItemCfgUtils.GetItemAwakerTid(itemCfg.ID)
 end
 
 local __weaponPvpSkillTid2CollectTidMap
@@ -278,6 +262,39 @@ end
 
 function PvpCollectCfgUtils.IsWeaponPvpSkillTid(skillTid)
   return PvpCollectCfgUtils.GetWeaponCollectTidByPvpSkillTid(skillTid) ~= nil
+end
+
+local __awakerTid2CollectTidMap
+
+function PvpCollectCfgUtils._InitAwakerTid2CollectTidMap()
+  if __awakerTid2CollectTidMap then
+    return
+  end
+  __awakerTid2CollectTidMap = {}
+  for collectTid, cfg in pairs(DT.PVPCollect) do
+    if cfg.Type == CommonDefine.PVPCollectionType.Awaker then
+      local awakerTid = PvpCollectCfgUtils.GetCollectAwakerTid(collectTid)
+      if awakerTid then
+        __awakerTid2CollectTidMap[awakerTid] = collectTid
+      end
+    end
+  end
+end
+
+function PvpCollectCfgUtils.GetCollectTidByAwakerTid(awakerTid)
+  if not awakerTid then
+    return
+  end
+  PvpCollectCfgUtils._InitAwakerTid2CollectTidMap()
+  return __awakerTid2CollectTidMap[awakerTid]
+end
+
+function PvpCollectCfgUtils.IsCollectDisplayedByCfgTime(collectTid)
+  local displayDate = PvpCollectCfgUtils.GetCfgField("DisplayDate", collectTid)
+  if not displayDate then
+    return true
+  end
+  return displayDate < TimeUtils.GetServerTime()
 end
 
 return PvpCollectCfgUtils

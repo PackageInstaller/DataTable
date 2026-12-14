@@ -41,6 +41,12 @@ local Text_MapNodeType = readonly({
   MapNodeType_149067_Name = {
     Text = "上空蜃気楼"
   },
+  MapNodeType_151501_Desc = {
+    Text = "シルバーキーがあなたをここに導き、ここにあるものと共鳴する。"
+  },
+  MapNodeType_151501_Name = {
+    Text = "上空蜃気楼"
+  },
   MapNodeType_18391_Desc = {
     Text = "危険か好機かは、あなたの選択次第。"
   },

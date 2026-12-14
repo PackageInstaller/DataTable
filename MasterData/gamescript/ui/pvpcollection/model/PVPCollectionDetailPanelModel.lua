@@ -5,8 +5,7 @@ local function createPVPCollectionDetailPanelModelState(data)
   
   function state.collectionTid()
     if data and data.currCollectTidFunc then
-      do return end
-      return data.currCollectTidFunc, nil
+      return data.currCollectTidFunc()
     end
     return 0
   end
@@ -71,8 +70,7 @@ local function createPVPCollectionDetailPanelModelViews(data)
     if not tid then
       return
     end
-    do return PvpCollectCfgUtils.GetCollectionType end
-    return PvpCollectCfgUtils.GetCollectionType, tid
+    return PvpCollectCfgUtils.GetCollectionType(tid)
   end
   
   function views:GetSkillType(tid)
@@ -97,13 +95,11 @@ local function createPVPCollectionDetailPanelModelViews(data)
   end
   
   function views:GetAwakerAttrValue()
-    do return PvpCollectCfgUtils.GetCollectAwakerHp end
-    return PvpCollectCfgUtils.GetCollectAwakerHp, data.collectionTid
+    return PvpCollectCfgUtils.GetCollectAwakerHp(data.collectionTid)
   end
   
   function views:GetAwakerPVPUltiSkillTid()
-    do return PvpCollectCfgUtils.GetCollectAwakerUltiSkillTid end
-    return PvpCollectCfgUtils.GetCollectAwakerUltiSkillTid, data.collectionTid
+    return PvpCollectCfgUtils.GetCollectAwakerUltiSkillTid(data.collectionTid)
   end
   
   function views:GetAwakerUltiSkillName()
@@ -112,8 +108,7 @@ local function createPVPCollectionDetailPanelModelViews(data)
       return
     end
     local skillConfig = DT.Skill[skillTid]
-    do return BattleSkillUtils.GetSkillName, skillConfig, 0 end
-    return BattleSkillUtils.GetSkillName, skillConfig, 0, 0
+    return BattleSkillUtils.GetSkillName(skillConfig, 0, 0)
   end
   
   function views:GetAwakerUltiSkillDesc()
@@ -129,13 +124,11 @@ local function createPVPCollectionDetailPanelModelViews(data)
     if not awakerData then
       return
     end
-    do return SkillUtils.GetAwakerSkillDesc, awakerData, skillTid end
-    return SkillUtils.GetAwakerSkillDesc, awakerData, skillTid, 1
+    return SkillUtils.GetAwakerSkillDesc(awakerData, skillTid, 1)
   end
   
   function views:GetSkillTypeInfoList(collectionTid)
-    do return PvpCollectCfgUtils.GetCollectAwakerSkillInfoList end
-    return PvpCollectCfgUtils.GetCollectAwakerSkillInfoList, collectionTid
+    return PvpCollectCfgUtils.GetCollectAwakerSkillInfoList(collectionTid)
   end
   
   function views:GetCollectionCost()
@@ -159,8 +152,7 @@ local function createPVPCollectionDetailPanelModelViews(data)
       return
     end
     local skillTid = itemCfg.PVPSkill[1]
-    do return SkillUtils.GetAwakerSkillDesc, {}, skillTid end
-    return SkillUtils.GetAwakerSkillDesc, {}, skillTid, 1
+    return SkillUtils.GetAwakerSkillDesc({}, skillTid, 1)
   end
   
   function views:GetWeaponOrKeeperSkillStory()

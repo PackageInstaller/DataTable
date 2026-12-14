@@ -32,8 +32,7 @@ function PopupFeatureUnlockComp:CheckPopup()
     UIManager.Instance:Reopen(Urls.FeatureUnlockPanel, showData, closeCb)
     self:SetBusy(true)
   end
-  do return self.DealBtnUnlockFx end
-  return self.DealBtnUnlockFx, self, self, true, showData, closeCb
+  return self:DealBtnUnlockFx()
 end
 
 function PopupFeatureUnlockComp:DealBtnUnlockFx()

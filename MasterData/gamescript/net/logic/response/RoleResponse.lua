@@ -339,9 +339,16 @@ RPC("T")
 
 function RoleResponse:OnGmNotice(data)
   Logger.Info("RoleResponse:OnGmNotice: data = %s", table.tostring(data))
-  if data.cmd and data.cmd == "GmTrainTrinket" and data.data and data.data.showMsg then
-    Alert.Show(20003, nil, nil, data.data.title or "洗练统计", data.data.showMsg)
+  if data.cmd then
+    if data.cmd == "GmTrainTrinket" then
+      if data.data and data.data.showMsg then
+        Alert.Show(20003, nil, nil, data.data.title or "洗练统计", data.data.showMsg)
+      end
+    elseif data.cmd == "QueryServerVersion" then
+      GmVersionDataUtils.OnQueryServerVersionNotice(data)
+    end
   end
+  self:Dispatch("OnGmNotice", data)
 end
 
 RPC("T")

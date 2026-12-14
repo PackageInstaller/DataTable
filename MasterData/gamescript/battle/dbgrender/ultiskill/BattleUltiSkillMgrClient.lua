@@ -7,6 +7,9 @@ function BattleUltiSkillMgrClient:ctor()
 end
 
 function BattleUltiSkillMgrClient:InitAllUltiSkills(roleDataList)
+  self.ultiSkillList = {}
+  self.ultiSkillMap = {}
+  roleDataList = roleDataList or {}
   for _, awakerData in ipairs(roleDataList) do
     if awakerData.roleType == bc.RoleType.Awaker then
       local data = {

@@ -23,8 +23,7 @@ function SocialPlayerListDropItem:OnBind(binder)
       obj:SetActive(false)
     else
       self.binder:BindToText(itemRes.Text_Drop_Item_Tips, function()
-        do return LT.Text end
-        return LT.Text, dropData.text
+        return LT.Text(dropData.text)
       end)
       local checkUnlockFunc = dropData.checkUnlockFunc
       self.binder:BindButtonClick(itemRes.Btn_Click, function()
@@ -74,8 +73,7 @@ end
 
 function SocialPlayerListDropItem:GetLocalPosition(gameObj)
   local localPos = CS.Framework.UIUtilTool.ConvertUIWorldPosToLocalPos(gameObj.transform.position, CS.UnityEngine.GameObject.Find("UIRoot"):GetComponent(typeof(RectTransform)), CameraManager:GetUICamera())
-  do return CS.UnityEngine.Vector2, localPos.x end
-  return CS.UnityEngine.Vector2, localPos.x, localPos.y, CameraManager:GetUICamera()
+  return CS.UnityEngine.Vector2(localPos.x, localPos.y)
 end
 
 function SocialPlayerListDropItem:OnMaskClicked()

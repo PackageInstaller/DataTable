@@ -165,8 +165,7 @@ function TeamWeaponEquipView:_OnInitWeaponGroup()
     end
     return #self.model.weaponList
   end, function(view, index)
-    do return self._WeaponItemCellAtIndex, self, view end
-    return self._WeaponItemCellAtIndex, self, view, index
+    return self:_WeaponItemCellAtIndex(view, index)
   end)
 end
 
@@ -217,8 +216,7 @@ function TeamWeaponEquipView:_WeaponItemCellAtIndex(view, index)
   end
   
   local function noEquipFunc()
-    do return self.model._CheckWeaponCanNotEquip, self.model, value.tid end
-    return self.model._CheckWeaponCanNotEquip, self.model, value.tid, value.uid
+    return self.model:_CheckWeaponCanNotEquip(value.tid, value.uid)
   end
   
   local itemData = {
@@ -573,19 +571,15 @@ end
 function TeamWeaponEquipView:_GetChangeBtnText()
   local oldWeaponUid = self.model.weaponedGroup[self.model.curSelectWeaponSlot]
   if oldWeaponUid == self.model.curSelectWeaponUid then
-    do return LT.Text end
-    return LT.Text, "RoleDetailsEquipDetails_Btn_Remove", nil
+    return LT.Text("RoleDetailsEquipDetails_Btn_Remove")
   end
   if 0 ~= self.model:GetWeaponOwnedAwaker(self.model.curSelectWeaponUid) then
-    do return LT.Text end
-    return LT.Text, "RoleDetailsEquipDetails_Btn_Change", self.model.curSelectWeaponUid
+    return LT.Text("RoleDetailsEquipDetails_Btn_Change")
   end
   if 0 == oldWeaponUid then
-    do return LT.Text end
-    return LT.Text, "RoleDetailsEquipDetails_Btn_PutOn", self.model.curSelectWeaponUid
+    return LT.Text("RoleDetailsEquipDetails_Btn_PutOn")
   end
-  do return LT.Text end
-  return LT.Text, "RoleDetailsEquipDetails_Btn_Change", self.model.curSelectWeaponUid
+  return LT.Text("RoleDetailsEquipDetails_Btn_Change")
 end
 
 function TeamWeaponEquipView:_GetFightedWeaponInfo(checkWeaponTid)
@@ -670,8 +664,7 @@ function TeamWeaponEquipView:_CheckSSRWeaponNumValid(weaponUid, equipedWeaponUid
 end
 
 function TeamWeaponEquipView:_IsFightedWeapon(weaponCfg)
-  do return self.model._GetFightedWeaponInfo, self.model end
-  return self.model._GetFightedWeaponInfo, self.model, weaponCfg.ID
+  return self.model:_GetFightedWeaponInfo(weaponCfg.ID)
 end
 
 return TeamWeaponEquipView

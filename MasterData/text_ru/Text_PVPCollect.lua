@@ -6,7 +6,7 @@ local Text_PVPCollect = readonly({
     Text = "Прекрасный момент"
   },
   PVPCollect_120525_UnknownName = {
-    Text = "временный текст"
+    Text = "Своенравный корабль"
   },
   PVPCollect_120526_UnknownName = {
     Text = "Из Туманного предела"
@@ -41,8 +41,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "временный текст"
   },
-  PVPCollect_149734_UnknownName = {
-    Text = "Постоянный новый том"
+  PVPCollect_152050_UnknownName = {
+    Text = "Непрерывная летопись"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "Порождённое ночью зло"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "временный текст"
   },
   PVPCollect_18229_UnknownName = {
     Text = "Вечные похороны"

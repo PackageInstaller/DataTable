@@ -76,8 +76,7 @@ function M.get_init_res_downloading_size()
 end
 
 function M.get_res_state()
-  do return cloud_res_model.get_res_state end
-  return cloud_res_model.get_res_state, cloud_res_model
+  return cloud_res_model:get_res_state()
 end
 
 function M.start_download()

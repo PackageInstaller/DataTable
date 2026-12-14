@@ -1802,7 +1802,7 @@ local AvgRole = readonly({
     ID = 1244,
     CnID = "本源希洛",
     BaseSortID = 245,
-    RoleName = "AvgRole_1244_RoleName|血链·希洛",
+    RoleName = "AvgRole_1244_RoleName|「希洛」",
     AwakerResource = "B05EX_NF",
     Sign = "AvgRole_1244_Sign|别烦我"
   },
@@ -1810,7 +1810,7 @@ local AvgRole = readonly({
     ID = 1245,
     CnID = "本源拉蒙娜",
     BaseSortID = 246,
-    RoleName = "AvgRole_1245_RoleName|拉蒙娜",
+    RoleName = "AvgRole_1245_RoleName|「拉蒙娜」",
     AwakerResource = "C01EX_NF",
     Sign = "AvgRole_1245_Sign|等待与你相见。"
   },
@@ -6905,7 +6905,7 @@ local AvgRole = readonly({
   },
   [1971] = {
     ID = 1971,
-    CnID = "本源图鲁？",
+    CnID = "神王·图鲁？",
     BaseSortID = 971,
     RoleName = "AvgRole_1971_RoleName|？？？"
   },
@@ -7625,7 +7625,7 @@ local AvgRole = readonly({
     ID = 2100,
     CnID = "诞妄·墨菲",
     BaseSortID = 1075,
-    RoleName = "AvgRole_2100_RoleName|墨菲",
+    RoleName = "AvgRole_2100_RoleName|「墨菲」",
     AwakerResource = "O02EX_AF",
     Sign = "AvgRole_2100_Sign|如何买完所有限定款？"
   },
@@ -7665,7 +7665,7 @@ local AvgRole = readonly({
   },
   [2106] = {
     ID = 2106,
-    CnID = "？？？（神王图鲁）",
+    CnID = "？？？（神王·图鲁）",
     BaseSortID = 1081,
     RoleName = "AvgRole_2106_RoleName|？？？",
     AwakerResource = "SpChar_AdultTulu_NF"
@@ -9166,14 +9166,15 @@ local AvgRole = readonly({
     ID = 2406,
     CnID = "山之蠕虫",
     BaseSortID = 1294,
-    RoleName = "AvgRole_2406_RoleName|山之蠕虫"
+    RoleName = "AvgRole_2406_RoleName|山之蠕虫",
+    HeadIcon = "Portrait_Small_Monster_S2B0006_AT"
   },
   [2407] = {
     ID = 2407,
     CnID = "苹果蠕虫",
     BaseSortID = 1295,
     RoleName = "AvgRole_2407_RoleName|苹果上的蠕虫",
-    HeadIcon = "Icon_StoryBig_053"
+    HeadIcon = "Portrait_Small_Monster_S2B0006_AT"
   },
   [2408] = {
     ID = 2408,
@@ -9187,7 +9188,7 @@ local AvgRole = readonly({
     CnID = "卡拉布幼年版",
     BaseSortID = 1297,
     RoleName = "AvgRole_2409_RoleName|卡拉布",
-    AwakerResource = "B11_AF"
+    AwakerResource = "B11_NF"
   },
   [2410] = {
     ID = 2410,
@@ -9207,14 +9208,14 @@ local AvgRole = readonly({
     CnID = "影子",
     BaseSortID = 1300,
     RoleName = "AvgRole_2412_RoleName|影子",
-    AwakerResource = "B11_AF"
+    AwakerResource = "B11_NF"
   },
   [2413] = {
     ID = 2413,
     CnID = "「影子」",
     BaseSortID = 1301,
     RoleName = "AvgRole_2413_RoleName|「影子」",
-    AwakerResource = "B11_AF"
+    AwakerResource = "B11_HF"
   },
   [2414] = {
     ID = 2414,
@@ -9258,130 +9259,132 @@ local AvgRole = readonly({
   },
   [2420] = {
     ID = 2420,
-    CnID = "负誓奥吉尔（人类）",
+    CnID = "负誓·奥吉尔",
     BaseSortID = 1308,
-    RoleName = "AvgRole_2420_RoleName|奥吉尔",
-    AwakerResource = "O04_AF"
+    RoleName = "AvgRole_2420_RoleName|「奥吉尔」",
+    AwakerResource = "C03EX_NF",
+    Sign = "AvgRole_2420_Sign|如有任务安排，请直接联络。"
   },
   [2421] = {
     ID = 2421,
-    CnID = "负誓奥吉尔？",
+    CnID = "负誓奥吉尔（人类）",
     BaseSortID = 1309,
-    RoleName = "AvgRole_2421_RoleName|？？？",
-    AwakerResource = "O04_HF"
+    RoleName = "AvgRole_2421_RoleName|「奥吉尔」",
+    Tittle = "AvgRole_2421_Tittle|你的骑士",
+    AwakerResource = "SpChar_C03EX_NF"
   },
   [2422] = {
     ID = 2422,
-    CnID = "伪善的牧师",
+    CnID = "负誓奥吉尔？",
     BaseSortID = 1310,
-    RoleName = "AvgRole_2422_RoleName|伪善的牧师",
-    AwakerResource = "SpChar_White_NF"
+    RoleName = "AvgRole_2422_RoleName|？？？",
+    Tittle = "AvgRole_2422_Tittle|你的骑士",
+    AwakerResource = "SpChar_C03EX_NF"
   },
   [2423] = {
     ID = 2423,
-    CnID = "愚昧的村民1",
+    CnID = "伪善的牧师",
     BaseSortID = 1311,
-    RoleName = "AvgRole_2423_RoleName|愚昧的村民",
-    AwakerResource = "SpChar_Drunkard_NF"
+    RoleName = "AvgRole_2423_RoleName|伪善的牧师",
+    AwakerResource = "SpChar_White_NF"
   },
   [2424] = {
     ID = 2424,
-    CnID = "愚昧的村民2",
+    CnID = "愚昧的村民1",
     BaseSortID = 1312,
     RoleName = "AvgRole_2424_RoleName|愚昧的村民",
-    AwakerResource = "SpChar_LisaMon_NF"
+    AwakerResource = "SpChar_Drunkard_NF"
   },
   [2425] = {
     ID = 2425,
-    CnID = "善良的修女",
+    CnID = "愚昧的村民2",
     BaseSortID = 1313,
-    RoleName = "AvgRole_2425_RoleName|善良的修女",
-    AwakerResource = "SpChar_FemaleNurse_NF"
+    RoleName = "AvgRole_2425_RoleName|愚昧的村民",
+    AwakerResource = "SpChar_LisaMon_NF"
   },
   [2426] = {
     ID = 2426,
-    CnID = "疯癫的庄园主",
+    CnID = "愚昧的村民3",
     BaseSortID = 1314,
-    RoleName = "AvgRole_2426_RoleName|疯癫的庄园主",
-    AwakerResource = "SpChar_UndeadServant1_NF"
+    RoleName = "AvgRole_2426_RoleName|愚昧的村民",
+    AwakerResource = "SpChar_Peasant_NF"
   },
   [2427] = {
     ID = 2427,
-    CnID = "巡逻的卫兵",
+    CnID = "善良的修女",
     BaseSortID = 1315,
-    RoleName = "AvgRole_2427_RoleName|巡逻的卫兵",
-    AwakerResource = "SpChar_Knight_NF"
+    RoleName = "AvgRole_2427_RoleName|善良的修女",
+    AwakerResource = "SpChar_FemaleNurse_NF"
   },
   [2428] = {
     ID = 2428,
-    CnID = "墓园的司事",
+    CnID = "疯癫的庄园主",
     BaseSortID = 1316,
-    RoleName = "AvgRole_2428_RoleName|墓园的司事",
-    AwakerResource = "SpChar_LemuriaOldMan_NF"
+    RoleName = "AvgRole_2428_RoleName|疯癫的庄园主",
+    AwakerResource = "SpChar_Squire_NF"
   },
   [2429] = {
     ID = 2429,
-    CnID = "濒死的卫兵",
+    CnID = "巡逻的卫兵",
     BaseSortID = 1317,
-    RoleName = "AvgRole_2429_RoleName|濒死的卫兵",
+    RoleName = "AvgRole_2429_RoleName|巡逻的卫兵",
     AwakerResource = "SpChar_Knight_NF"
   },
   [2430] = {
     ID = 2430,
-    CnID = "重病的领主",
+    CnID = "墓园的司事",
     BaseSortID = 1318,
-    RoleName = "AvgRole_2430_RoleName|重病的领主",
-    AwakerResource = "SpChar_AlistairDark_NF"
+    RoleName = "AvgRole_2430_RoleName|墓园的司事",
+    AwakerResource = "SpChar_LemuriaOldMan_NF"
   },
   [2431] = {
     ID = 2431,
-    CnID = "淳朴的少女",
+    CnID = "濒死的卫兵",
     BaseSortID = 1319,
-    RoleName = "AvgRole_2431_RoleName|淳朴的少女",
-    AwakerResource = "SpChar_Lisa_Shadow_NF"
+    RoleName = "AvgRole_2431_RoleName|濒死的卫兵",
+    AwakerResource = "SpChar_Knight_NF"
   },
   [2432] = {
     ID = 2432,
-    CnID = "寡言的外科理发师",
+    CnID = "重病的领主",
     BaseSortID = 1320,
-    RoleName = "AvgRole_2432_RoleName|寡言的外科理发师",
-    AwakerResource = "SpChar_SculptorNorm_NF"
+    RoleName = "AvgRole_2432_RoleName|重病的领主",
+    AwakerResource = "SpChar_Lord_NF"
   },
   [2433] = {
     ID = 2433,
-    CnID = "慌张的村民",
+    CnID = "淳朴的少女",
     BaseSortID = 1321,
-    RoleName = "AvgRole_2433_RoleName|慌张的村民",
-    AwakerResource = "SpChar_SnowGuide_NF"
+    RoleName = "AvgRole_2433_RoleName|淳朴的少女",
+    AwakerResource = "SpChar_Lisa_NF"
   },
   [2434] = {
     ID = 2434,
-    CnID = "惊恐的村民",
+    CnID = "寡言的外科理发师",
     BaseSortID = 1322,
-    RoleName = "AvgRole_2434_RoleName|惊恐的村民",
-    AwakerResource = "SpChar_OldMale_NF"
+    RoleName = "AvgRole_2434_RoleName|寡言的外科理发师",
+    AwakerResource = "SpChar_SculptorNorm_NF"
   },
   [2435] = {
     ID = 2435,
-    CnID = "负誓·奥吉尔",
+    CnID = "慌张的村民",
     BaseSortID = 1323,
-    RoleName = "AvgRole_2435_RoleName|负誓·奥吉尔",
-    AwakerResource = "C03EX_NF",
-    HeadIcon = "如有任务安排，请直接联络。"
+    RoleName = "AvgRole_2435_RoleName|慌张的村民",
+    AwakerResource = "SpChar_SnowGuide_NF"
   },
   [2436] = {
     ID = 2436,
-    CnID = "愚昧的村民3",
+    CnID = "惊恐的村民",
     BaseSortID = 1324,
-    RoleName = "AvgRole_2436_RoleName|愚昧的村民",
-    AwakerResource = "SpChar_OldMale_NF"
+    RoleName = "AvgRole_2436_RoleName|惊恐的村民",
+    AwakerResource = "SpChar_Peasant_NF"
   },
   [2437] = {
     ID = 2437,
     CnID = "惊恐的铁匠",
     BaseSortID = 1325,
     RoleName = "AvgRole_2437_RoleName|惊恐的铁匠",
-    AwakerResource = "SpChar_OldMale_NF"
+    AwakerResource = "SpChar_Peasant_NF"
   },
   [2438] = {
     ID = 2438,
@@ -9403,6 +9406,208 @@ local AvgRole = readonly({
     BaseSortID = 1328,
     RoleName = "AvgRole_2440_RoleName|怪物",
     AwakerResource = "SpChar_PigMale_NF"
+  },
+  [2441] = {
+    ID = 2441,
+    CnID = "薇薇安？",
+    BaseSortID = 1329,
+    RoleName = "AvgRole_2441_RoleName|懒散的声音",
+    AwakerResource = "C20_HF"
+  },
+  [2442] = {
+    ID = 2442,
+    CnID = "蟾蜍守密人？",
+    BaseSortID = 1330,
+    RoleName = "AvgRole_2442_RoleName|刻薄的声音",
+    Tittle = "AvgRole_2442_Tittle|先知",
+    AwakerResource = "SpChar_Frog_NF"
+  },
+  [2443] = {
+    ID = 2443,
+    CnID = "审查会成员1",
+    BaseSortID = 1331,
+    RoleName = "AvgRole_2443_RoleName|审查会成员",
+    AwakerResource = "SpChar_MTCAgent_NF"
+  },
+  [2444] = {
+    ID = 2444,
+    CnID = "大公",
+    BaseSortID = 1332,
+    RoleName = "AvgRole_2444_RoleName|@1大公",
+    AwakerResource = "SpChar_Bertrand_NF"
+  },
+  [2445] = {
+    ID = 2445,
+    CnID = "胆怯的孩童",
+    BaseSortID = 1333,
+    RoleName = "AvgRole_2445_RoleName|胆怯的孩童",
+    AwakerResource = "SpChar_Girl_NF"
+  },
+  [2446] = {
+    ID = 2446,
+    CnID = "忧愁的男人",
+    BaseSortID = 1334,
+    RoleName = "AvgRole_2446_RoleName|忧愁的男人",
+    AwakerResource = "SpChar_LemuriaOldMan_NF"
+  },
+  [2447] = {
+    ID = 2447,
+    CnID = "愤怒的女人",
+    BaseSortID = 1335,
+    RoleName = "AvgRole_2447_RoleName|愤怒的女人",
+    AwakerResource = "SpChar_Female_NF"
+  },
+  [2448] = {
+    ID = 2448,
+    CnID = "窃窃私语的人们",
+    BaseSortID = 1336,
+    RoleName = "AvgRole_2448_RoleName|窃窃私语的人们",
+    AwakerResource = "SpChar_LemuriaOldMan_NF"
+  },
+  [2449] = {
+    ID = 2449,
+    CnID = "兹维尔",
+    BaseSortID = 1337,
+    RoleName = "AvgRole_2449_RoleName|兹维尔",
+    AwakerResource = "SpChar_LittlePrincess_NF"
+  },
+  [2450] = {
+    ID = 2450,
+    CnID = "塞缪",
+    BaseSortID = 1338,
+    RoleName = "AvgRole_2450_RoleName|塞缪",
+    AwakerResource = "SpChar_LittlePrince_NF"
+  },
+  [2451] = {
+    ID = 2451,
+    CnID = "兹维尔和塞缪",
+    BaseSortID = 1339,
+    RoleName = "AvgRole_2451_RoleName|兹维尔和塞缪",
+    AwakerResource = "SpChar_LittlePrince_NF"
+  },
+  [2452] = {
+    ID = 2452,
+    CnID = "侍女们",
+    BaseSortID = 1340,
+    RoleName = "AvgRole_2452_RoleName|侍女们",
+    AwakerResource = "SpChar_Maid_NF"
+  },
+  [2453] = {
+    ID = 2453,
+    CnID = "？？？（大公）",
+    BaseSortID = 1341,
+    RoleName = "AvgRole_2453_RoleName|？？？",
+    AwakerResource = "SpChar_Bertrand_NF"
+  },
+  [2454] = {
+    ID = 2454,
+    CnID = "？？？（公爵夫人）",
+    BaseSortID = 1342,
+    RoleName = "AvgRole_2454_RoleName|？？？",
+    AwakerResource = "SpChar_SnowWoman_NF"
+  },
+  [2455] = {
+    ID = 2455,
+    CnID = "？？？（兹维尔）",
+    BaseSortID = 1343,
+    RoleName = "AvgRole_2455_RoleName|？？？",
+    AwakerResource = "SpChar_LittlePrincess_NF"
+  },
+  [2456] = {
+    ID = 2456,
+    CnID = "？？？（塞缪）",
+    BaseSortID = 1344,
+    RoleName = "AvgRole_2456_RoleName|？？？",
+    AwakerResource = "SpChar_LittlePrince_NF"
+  },
+  [2457] = {
+    ID = 2457,
+    CnID = "温柔的女声",
+    BaseSortID = 1345,
+    RoleName = "AvgRole_2457_RoleName|温柔的女声",
+    AwakerResource = "SpChar_SnowWoman_NF"
+  },
+  [2458] = {
+    ID = 2458,
+    CnID = "公爵夫人",
+    BaseSortID = 1346,
+    RoleName = "AvgRole_2458_RoleName|@2公爵夫人",
+    AwakerResource = "SpChar_SnowWoman_NF"
+  },
+  [2459] = {
+    ID = 2459,
+    CnID = "？？？（民众）",
+    BaseSortID = 1347,
+    RoleName = "AvgRole_2459_RoleName|？？？",
+    AwakerResource = "SpChar_LemuriaOldMan_NF"
+  },
+  [2460] = {
+    ID = 2460,
+    CnID = "斥侯",
+    BaseSortID = 1348,
+    RoleName = "AvgRole_2460_RoleName|斥侯",
+    AwakerResource = "SpChar_Gladiator_NF"
+  },
+  [2461] = {
+    ID = 2461,
+    CnID = "士官2",
+    BaseSortID = 1349,
+    RoleName = "AvgRole_2461_RoleName|士官",
+    AwakerResource = "SpChar_Knight_NF"
+  },
+  [2462] = {
+    ID = 2462,
+    CnID = "咕噜咕噜",
+    BaseSortID = 1350,
+    RoleName = "AvgRole_2462_RoleName|咕噜咕噜",
+    Tittle = "AvgRole_2462_Tittle|普通活帽子",
+    AwakerResource = "SpChar_Frog_NF"
+  },
+  [2463] = {
+    ID = 2463,
+    CnID = "蟾蜍守密人",
+    BaseSortID = 1351,
+    RoleName = "AvgRole_2463_RoleName|%player%",
+    Tittle = "AvgRole_2463_Tittle|先知",
+    AwakerResource = "SpChar_Frog_NF"
+  },
+  [2464] = {
+    ID = 2464,
+    CnID = "人类薇薇安",
+    BaseSortID = 1352,
+    RoleName = "AvgRole_2464_RoleName|薇薇安",
+    AwakerResource = "C20_HF"
+  },
+  [2465] = {
+    ID = 2465,
+    CnID = "守密人（薇薇安版）",
+    BaseSortID = 1353,
+    RoleName = "AvgRole_2465_RoleName|薇薇安",
+    Tittle = "AvgRole_2465_Tittle|<Yellow:%player%>",
+    AwakerResource = "C20_HF"
+  },
+  [2466] = {
+    ID = 2466,
+    CnID = "负誓·奥吉尔？",
+    BaseSortID = 1354,
+    RoleName = "AvgRole_2466_RoleName|？？？",
+    AwakerResource = "C03EX_NF",
+    Sign = "AvgRole_2466_Sign|你的骑士"
+  },
+  [2467] = {
+    ID = 2467,
+    CnID = "忧虑的祖母",
+    BaseSortID = 1355,
+    RoleName = "AvgRole_2467_RoleName|忧虑的祖母",
+    AwakerResource = "SpChar_Grandma_NF"
+  },
+  [2468] = {
+    ID = 2468,
+    CnID = "薇薇安",
+    BaseSortID = 1356,
+    RoleName = "AvgRole_2468_RoleName|薇薇安",
+    AwakerResource = "C20_AF",
+    Sign = "AvgRole_2468_Sign|入睡，勿扰。"
   }
 })
 return AvgRole

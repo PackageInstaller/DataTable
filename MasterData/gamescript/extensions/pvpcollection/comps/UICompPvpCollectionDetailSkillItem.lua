@@ -45,7 +45,7 @@ function UICompPvpCollectionDetailSkillItem:_RefreshView()
   self:SetText(self.ui.Text_Sheet, ItemNumUtils.GetStr(self._num or ""))
   self:SetText(self.ui.Text_Name, skillName)
   self:SetActive(self.ui.Group_Sheet, self:_IsNumVisible())
-  local comp = AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_Name)
+  local comp = AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_Name, 0, 0, 0, nil, true, true)
   if comp then
     comp:SetBtn(self.ui.Btn_Card)
   end

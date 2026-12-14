@@ -79,11 +79,9 @@ function SocialRelationSearchPanel:_OnBindChangeStrangerBtn()
   end)
   binder:BindToText(self.ui.Text_Name_Another, function()
     if 0 == model.changeBtnCD then
-      do return LT.Text end
-      return LT.Text, "SocialSystemChangeBatch", nil
+      return LT.Text("SocialSystemChangeBatch")
     end
-    do return LT.Textf, "SocialSystemCoolDown" end
-    return LT.Textf, "SocialSystemCoolDown", model.changeBtnCD
+    return LT.Textf("SocialSystemCoolDown", model.changeBtnCD)
   end)
 end
 
@@ -119,8 +117,7 @@ function SocialRelationSearchPanel:_OnBindSearchGroup()
     end
     return CommonDefine.Z1ButtonState.Unclickable
   end, function()
-    do return LT.Text end
-    return LT.Text, "SocialSystemSearch"
+    return LT.Text("SocialSystemSearch")
   end)
   binder:BindZ1Button(self.ui.Btn_Remove, function()
     local newStr = ""

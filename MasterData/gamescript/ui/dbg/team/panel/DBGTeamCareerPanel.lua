@@ -13,12 +13,10 @@ function DBGTeamCareerPanel:OnBind(binder)
   local CommonPopupFullTipsDataData = {}
   binder:BindComponent(CommonPopupFullTips(self.ui.UI_Common_Popup_Tips_Full, CommonPopupFullTipsDataData))
   binder:BindToText(self.ui.Text_Host_Title, function()
-    do return self.GetPanelTitle, self end
-    return self.GetPanelTitle, self, self.isPvp
+    return self:GetPanelTitle(self.isPvp)
   end)
   binder:BindToText(self.ui.Text_Tips, function()
-    do return self.GetPanelTips, self end
-    return self.GetPanelTips, self, self.isPvp
+    return self:GetPanelTips(self.isPvp)
   end)
   local careerShowList = {}
   for _, data in pairs(self.careerEffectList) do
@@ -49,20 +47,16 @@ end
 
 function DBGTeamCareerPanel:GetPanelTitle(isPvp)
   if not isPvp then
-    do return LT.Text end
-    return LT.Text, "Team_Occupation_Tips"
+    return LT.Text("Team_Occupation_Tips")
   end
-  do return LT.Text end
-  return LT.Text, "PVP_School_Title_String"
+  return LT.Text("PVP_School_Title_String")
 end
 
 function DBGTeamCareerPanel:GetPanelTips(isPvp)
   if not isPvp then
-    do return LT.Text end
-    return LT.Text, "School_Tips_String"
+    return LT.Text("School_Tips_String")
   end
-  do return LT.Text end
-  return LT.Text, "PVP_School_Tips_String"
+  return LT.Text("PVP_School_Tips_String")
 end
 
 return DBGTeamCareerPanel

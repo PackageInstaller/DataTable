@@ -12,8 +12,7 @@ end
 
 function BattleAwakerUltiSkillPainting.GetBinder()
   if bg.battleScene then
-    do return bg.battleScene.binder.createChild end
-    return bg.battleScene.binder.createChild, bg.battleScene.binder
+    return bg.battleScene.binder:createChild()
   end
 end
 

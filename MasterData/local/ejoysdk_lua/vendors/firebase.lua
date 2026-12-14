@@ -900,8 +900,7 @@ local function init_handler()
 end
 
 local function sha1_hex(data)
-  do return _ejoysdk_crypt.hexencode, _ejoysdk_crypt.sha1(data) end
-  return _ejoysdk_crypt.hexencode, _ejoysdk_crypt.sha1(data)
+  return _ejoysdk_crypt.hexencode(_ejoysdk_crypt.sha1(data))
 end
 
 local cache_app_instance_id = ""

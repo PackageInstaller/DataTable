@@ -429,8 +429,7 @@ function AwakerFilterListModel:GetSchoolAwakerCount(school)
 end
 
 function AwakerFilterListModel:GetFilterMaxAwakerCount()
-  do return DT.GetOriginalConstant, "FilterMaxAwakerCount" end
-  return DT.GetOriginalConstant, "FilterMaxAwakerCount", CommonDefine.TeamAwakerCount
+  return DT.GetOriginalConstant("FilterMaxAwakerCount", CommonDefine.TeamAwakerCount)
 end
 
 return AwakerFilterListModel

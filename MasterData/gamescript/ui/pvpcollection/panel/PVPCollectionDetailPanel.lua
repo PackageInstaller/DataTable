@@ -42,20 +42,16 @@ function PVPCollectionDetailPanel:_BindAwakerDetailComp(binder)
   }
   binder:BindToText(self.ui.Text_Name_Role, System.bind(self._GetTargetCollectionTypeName, self, targetTypeList))
   binder:BindToImage(self.ui.Image_Hoist_Icon, function()
-    do return self.model.GetAwakerAttrIcon end
-    return self.model.GetAwakerAttrIcon, self.model
+    return self.model:GetAwakerAttrIcon()
   end)
   binder:BindToText(self.ui.Text_Hoist_Name, function()
-    do return self.model.GetAwakerAttrName end
-    return self.model.GetAwakerAttrName, self.model
+    return self.model:GetAwakerAttrName()
   end)
   binder:BindToText(self.ui.Text_Hoist_CurrValue, function()
-    do return self.model.GetAwakerAttrValue end
-    return self.model.GetAwakerAttrValue, self.model
+    return self.model:GetAwakerAttrValue()
   end)
   binder:BindToText(self.ui.Text_Role_Quantity, function()
-    do return self.model.GetCollectionWinTimes end
-    return self.model.GetCollectionWinTimes, self.model
+    return self.model:GetCollectionWinTimes()
   end)
   self:_BindUltiSkill(binder)
   self:_BindSkillCards(binder)
@@ -102,17 +98,14 @@ end
 
 function PVPCollectionDetailPanel:_BindUltiSkill(binder)
   binder:BindToText(self.ui.Text_Maniac, function()
-    do return self.model.GetAwakerUltiSkillName end
-    return self.model.GetAwakerUltiSkillName, self.model
+    return self.model:GetAwakerUltiSkillName()
   end)
   binder:BindToVisible(self.ui.Image_Detailed_Empty, System.fn(self, self._IsSelectUltiSkillShow))
   binder:BindToText(self.ui.Text_Skill_Name, function()
-    do return end
-    return self.model.GetAwakerUltiSkillName, nil
+    return self.model.GetAwakerUltiSkillName()
   end)
   binder:BindToText(self.ui.Text_Skill_Desc, function()
-    do return end
-    return self.model.GetAwakerUltiSkillDesc, nil
+    return self.model.GetAwakerUltiSkillDesc()
   end, nil, nil, {banKeywordBtn = true})
   binder:BindButtonClick(self.ui.Btn_Maniac, System.bind(self._OnClickUltiSkill, self, true))
   binder:BindButtonClick(self.ui.Btn_Mask_UltiSkill, System.bind(self._OnClickUltiSkill, self, false))
@@ -258,12 +251,10 @@ function PVPCollectionDetailPanel:_BindWeaponOrKeeperSkillDetailComp(binder)
   }
   binder:BindToText(self.ui.Text_Name_First, System.bind(self._GetTargetCollectionTypeName, self, targetTypeList))
   binder:BindToText(self.ui.Text_Attribute_CurrValue, function()
-    do return self.model.GetCollectionCost end
-    return self.model.GetCollectionCost, self.model
+    return self.model:GetCollectionCost()
   end)
   binder:BindToText(self.ui.Text_Quantity, function()
-    do return self.model.GetCollectionWinTimes end
-    return self.model.GetCollectionWinTimes, self.model
+    return self.model:GetCollectionWinTimes()
   end)
   self:_BindJumpers()
 end

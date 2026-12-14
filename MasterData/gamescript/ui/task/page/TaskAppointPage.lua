@@ -85,8 +85,7 @@ function TaskAppointPage:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Recall, System.fn(self, self.OnClickBtnRecall), function()
     return BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Task_Dispatch_Callback_Title"
+    return LT.Text("Task_Dispatch_Callback_Title")
   end)
   binder:BindToVisible(self.ui.Btn_Recall, function()
     if not self.vueTaskData.value.state then
@@ -126,17 +125,14 @@ function TaskAppointPage:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Refresh, function()
     if self:CheckIsSpecialAppoint() then
-      do return LT.Text end
-      return LT.Text, "Task_Appoint_Newer_Tips", nil, nil, nil, nil
+      return LT.Text("Task_Appoint_Newer_Tips")
     end
     local curNum = TaskDataUtils.GetCurDispatchNum()
     local maxNum = TaskDataUtils.GetMaxDispatchNum()
-    do return LT.Textf, "Task_Appoint_TimesLeft", curNum end
-    return LT.Textf, "Task_Appoint_TimesLeft", curNum, maxNum
+    return LT.Textf("Task_Appoint_TimesLeft", curNum, maxNum)
   end)
   binder:BindToVisible(self.ui.Image_Icon_Time, function()
-    do return self.CheckIsSpecialAppoint end
-    return self.CheckIsSpecialAppoint, self
+    return self:CheckIsSpecialAppoint()
   end)
   binder:BindComponent(AwakerSpecialSkillAdditionItem(self.ui.UI_Awaker_Button_Addition, CommonDefine.AwakerSpecialSkillType.AppointTaskRewardAdd))
   binder:BindToVisible(self.ui.Image_Extra, System.fn(self, self._IsShowExtraAwardTips))
@@ -305,8 +301,7 @@ function TaskAppointPage:SetSubView(taskData)
 end
 
 function TaskAppointPage:GetAwardList(taskCfg, awakerList)
-  do return TaskDataUtils.GetDispatchAwardList, taskCfg end
-  return TaskDataUtils.GetDispatchAwardList, taskCfg, awakerList
+  return TaskDataUtils.GetDispatchAwardList(taskCfg, awakerList)
 end
 
 function TaskAppointPage:_GetTimeTakeText()
@@ -338,8 +333,7 @@ function TaskAppointPage:_IsShowExtraAwardTips()
   if not self.vueTaskData.value.tid then
     return
   end
-  do return TaskDataUtils.HasExtraAward end
-  return TaskDataUtils.HasExtraAward, self.vueTaskData.value.tid
+  return TaskDataUtils.HasExtraAward(self.vueTaskData.value.tid)
 end
 
 function TaskAppointPage:IsBattle()
@@ -532,8 +526,7 @@ function TaskAppointPage:BindReceiveAllBtn()
     end
     return BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "DispatchReceiveAll"
+    return LT.Text("DispatchReceiveAll")
   end, function()
     return self:CheckHaveCompleteTask() and RedPointDataUtils.RedAttrType.Red or false
   end)
@@ -560,8 +553,7 @@ function TaskAppointPage:_GetSendAwardList(taskTid, sendAwakerList)
 end
 
 function TaskAppointPage:CheckHaveCompleteTask()
-  do return table.next, self:GetCompleteTaskTids() end
-  return table.next, self:GetCompleteTaskTids()
+  return table.next(self:GetCompleteTaskTids())
 end
 
 function TaskAppointPage:GetCompleteTaskTids()

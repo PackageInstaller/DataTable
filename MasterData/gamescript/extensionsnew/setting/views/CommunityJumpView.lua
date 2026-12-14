@@ -45,8 +45,7 @@ function CommunityJumpView:_InitThanksLetter()
   self:SetText(entryRes.Text_RewardCount, ItemNumUtils.GetStr(rewardCount))
   entryRes.Group_Reward.gameObject:SetActive(self:_CheckCanReceiveReward())
   self:AddViewComponentOnce(entryRes.Com_RedDot, UICompRedDot, CommonDefine.RedDotType.Dot, function()
-    do return self._CheckCanReceiveReward end
-    return self._CheckCanReceiveReward, self
+    return self:_CheckCanReceiveReward()
   end)
 end
 

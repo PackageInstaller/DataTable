@@ -9,8 +9,7 @@ function M.init()
   APUS.set_static_label("script_version", tostring(script_ver))
   APUS.set_position_func(function()
     if Global.viewport:vp_is_init() then
-      do return Global.viewport.get_center_grid end
-      return Global.viewport.get_center_grid, Global.viewport
+      return Global.viewport:get_center_grid()
     end
   end)
   APUS.set_login_func(function()

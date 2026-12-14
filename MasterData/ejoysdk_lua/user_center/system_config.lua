@@ -137,8 +137,7 @@ function M.get(key)
 end
 
 function M.get_si()
-  do return USERCENTER_SI.get end
-  return USERCENTER_SI.get, USERCENTER_SI
+  return USERCENTER_SI:get()
 end
 
 return M

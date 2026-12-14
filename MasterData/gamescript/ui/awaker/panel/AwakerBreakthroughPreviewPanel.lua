@@ -37,8 +37,7 @@ function AwakerBreakthroughPreviewPanel:OnBind(binder)
   end
   binder:BindToText(self.ui.Text_Steps, function()
     local previewLv = self.model:GetAwakerBreakthroughStarPreview(awakerTid)
-    do return LT.Textf, "BreakthroughTitleText" end
-    return LT.Textf, "BreakthroughTitleText", previewLv
+    return LT.Textf("BreakthroughTitleText", previewLv)
   end)
   self.breakthroughStars:BindStarRed(binder, awakerTid)
   binder:BindToRaw(function(_, star)
@@ -72,8 +71,7 @@ function AwakerBreakthroughPreviewPanel:OnBind(binder)
       binder:SetText(self.ui.Text_Introduce, text)
     end
   end, function()
-    do return self.model.GetAwakerBreakthroughStarPreview, self.model end
-    return self.model.GetAwakerBreakthroughStarPreview, self.model, awakerTid
+    return self.model:GetAwakerBreakthroughStarPreview(awakerTid)
   end)
   local starRootTrans = self.ui.RootStars.transform
   for idx = 0, starRootTrans.childCount - 1 do
@@ -99,12 +97,10 @@ function AwakerBreakthroughPreviewPanel:OnBind(binder)
       childBinder:BindComponent(AwakerBreakthroughMaterial(mtrlGO, itemInfo, _previewStar <= currStar))
     end
   end, function()
-    do return self.model.GetAwakerBreakthroughMtrlCostPreview, self.model end
-    return self.model.GetAwakerBreakthroughMtrlCostPreview, self.model, awakerTid
+    return self.model:GetAwakerBreakthroughMtrlCostPreview(awakerTid)
   end)
   binder:BindToText(self.ui.Text_Coin_Count, function()
-    do return self.model.GetAwakerBreakthroughGoldCostPreview, self.model end
-    return self.model.GetAwakerBreakthroughGoldCostPreview, self.model, awakerTid
+    return self.model:GetAwakerBreakthroughGoldCostPreview(awakerTid)
   end)
   binder:BindToRaw(function(childBinder, rewardList)
     local rewardGOList = self:_PrepareRewardGOList(#rewardList)
@@ -113,8 +109,7 @@ function AwakerBreakthroughPreviewPanel:OnBind(binder)
       childBinder:BindComponent(AwakerBreakthroughReward(self.model, rewardGO, reward))
     end
   end, function()
-    do return self.model.GetAwakerBreakthroughRewardPreview, self.model end
-    return self.model.GetAwakerBreakthroughRewardPreview, self.model, awakerTid
+    return self.model:GetAwakerBreakthroughRewardPreview(awakerTid)
   end)
   binder:BindButtonClick(self.ui.Btn_Click_UP, function()
     local star = self.model:GetAwakerBreakthroughStarPreview(awakerTid)
@@ -155,8 +150,7 @@ function AwakerBreakthroughPreviewPanel:OnBind(binder)
     local receiveState = self.model:GetAwakerBreakthroughRewardReceiveStatePreview(awakerTid)
     return receiveState == AwakerBreakThrough.RewardAvailable and BtnType.High or BtnType.Unclickable
   end, function()
-    do return LT.Text end
-    return LT.Text, "BreakThrough_Preview_Btn_Str"
+    return LT.Text("BreakThrough_Preview_Btn_Str")
   end, function()
     local star = self.model:GetAwakerBreakthroughStarPreview(awakerTid)
     local awaker = AwakerDataUtils.GetAwakerData(awakerTid)

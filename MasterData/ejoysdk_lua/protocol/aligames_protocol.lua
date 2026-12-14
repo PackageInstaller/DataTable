@@ -123,8 +123,7 @@ local function get_env()
     return l_env
   end
   local EI = require("ejoysdk_lua.ejoysdk_init")
-  do return end
-  return EI.env
+  return EI.env()
 end
 
 local function inner_update_ac_center_host(host)
@@ -195,8 +194,7 @@ end
 local function get_api_type(api)
   local service_type = SERVICE_MAPPING[api or ""] or nil
   if service_type then
-    do return string.sub, service_type or "", 1 end
-    return string.sub, service_type or "", 1, 2
+    return string.sub(service_type or "", 1, 2)
   end
   return api
 end

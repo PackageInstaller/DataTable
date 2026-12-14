@@ -204,8 +204,7 @@ function M.new_poster(event_name, stats_func, ...)
       ...
     }
   }
-  do return setmetatable, obj end
-  return setmetatable, obj, EventPoster
+  return setmetatable(obj, EventPoster)
 end
 
 function EventPoster:post(labels, trace_id, msg)
@@ -219,9 +218,7 @@ M.clean_stats = clean_stats
 
 function M.post(event_name, labels, trace_id, msg, stats)
   local function post_fn()
-    do return post, event_name, labels, trace_id, msg end
-    
-    return post, event_name, labels, trace_id, msg, stats
+    return post(event_name, labels, trace_id, msg, stats)
   end
   
   xpcall(post_fn, ErrUtils.handle_err)

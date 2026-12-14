@@ -9,22 +9,22 @@ local Text_BattlePass = readonly({
     Text = "Rastreo de la profecía"
   },
   BattlePass_18595_Name = {
-    Text = "Medición del Índice Gnóstico"
+    Text = "Determinación del índice gnóstico"
   },
   BattlePass_18596_Name = {
-    Text = "Observaciones de los Mares del Sur"
+    Text = "Notas de observación del sur"
   },
   BattlePass_18597_Name = {
-    Text = "Guía de Observación de Clados"
+    Text = "Guía de observación de clados"
   },
   BattlePass_18598_Name = {
     Text = "Rastreo de la profecía"
   },
   BattlePass_18599_Name = {
-    Text = "Encuesta Ambiental del Ojo de la Tormenta"
+    Text = "Inspección ambiental del ojo de la tormenta"
   },
   BattlePass_18600_Name = {
-    Text = "Cultivo de Material Activo"
+    Text = "Cultivo de Sustancias Activas"
   },
   BattlePass_18601_Name = {
     Text = "Exploración secreta del sueño"
@@ -42,37 +42,37 @@ local Text_BattlePass = readonly({
     Text = "Registro de investigación polar"
   },
   BattlePass_54531_Name = {
-    Text = "Observaciones de los Mares del Sur"
+    Text = "Notas de observación del sur"
   },
   BattlePass_54532_Name = {
     Text = "Rastreo de la profecía"
   },
   BattlePass_54533_Name = {
-    Text = "Encuesta Ambiental del Ojo de la Tormenta"
+    Text = "Inspección ambiental del ojo de la tormenta"
   },
   BattlePass_54534_Name = {
-    Text = "Guía de Observación de Clados"
+    Text = "Guía de observación de clados"
   },
   BattlePass_54535_Name = {
     Text = "Rastreo de la profecía"
   },
   BattlePass_54536_Name = {
-    Text = "Observaciones de los Mares del Sur"
+    Text = "Notas de observación del sur"
   },
   BattlePass_54537_Name = {
     Text = "Exploración secreta del sueño"
   },
   BattlePass_54538_Name = {
-    Text = "Encuesta Ambiental del Ojo de la Tormenta"
+    Text = "Inspección ambiental del ojo de la tormenta"
   },
   BattlePass_54539_Name = {
-    Text = "Medición del Índice Gnóstico"
+    Text = "Determinación del índice gnóstico"
   },
   BattlePass_54540_Name = {
-    Text = "Medición del Índice Gnóstico"
+    Text = "Determinación del índice gnóstico"
   },
   BattlePass_54541_Name = {
-    Text = "Cultivo de Material Activo"
+    Text = "Cultivo de Sustancias Activas"
   },
   BattlePass_81130_Name = {
     Text = "Registro de investigación polar"

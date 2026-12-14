@@ -192,8 +192,7 @@ end
 
 function InvitationCodeView:RefreshInvitationCoin()
   self.binder:BindToText(self.ui.Text_InvitationValue, function()
-    do return ItemDataUtils.GetItemNum end
-    return ItemDataUtils.GetItemNum, cd.CurrencyType.InvitationCoin
+    return ItemDataUtils.GetItemNum(cd.CurrencyType.InvitationCoin)
   end)
 end
 

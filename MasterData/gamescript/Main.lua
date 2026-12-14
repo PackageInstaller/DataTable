@@ -71,8 +71,7 @@ function GetUIResObj(name)
   if uiAssetsNameCls[name] then
     return uiAssetsNameCls[name]
   end
-  do return CreateUIResObj end
-  return CreateUIResObj, name
+  return CreateUIResObj(name)
 end
 
 local function _RedirectRequire()
@@ -85,8 +84,7 @@ local function _RedirectRequire()
   local function new_require(name)
     local longPath = modulepath2longpath[name]
     if longPath then
-      do return old_require end
-      return old_require, longPath, nil, nil
+      return old_require(longPath)
     end
     if string.sub(name, 1, #UIPackagePrefix) == UIPackagePrefix then
       if uiAssetsPath2Cls[name] then
@@ -99,8 +97,7 @@ local function _RedirectRequire()
         return uiRes
       end
     end
-    do return old_require end
-    return old_require, name, uiAssetsPath2Cls, #UIPackagePrefix
+    return old_require(name)
   end
   
   require = new_require
@@ -216,6 +213,10 @@ local function InitCoreComponenets(coreContainer)
   LoginStepTracker.Instance:TrackStep(39)
   coreContainer:AddComponent(InputManager)
   LoginStepTracker.Instance:TrackStep(40)
+  coreContainer:AddComponent(GamepadInputManager)
+  if ApplicationUtils.IsWindowsOrEditor() then
+    VirtualCursorManager.Instance:Init()
+  end
   coreContainer:AddComponent(CursorManager)
   coreContainer:AddComponent(EffectManager)
   LoginStepTracker.Instance:TrackStep(41)
@@ -332,11 +333,9 @@ function Main:_RedirectTipsType()
   function mt.__index(t, k)
     k = tostring(k)
     if oldIndex then
-      do return oldIndex, t end
-      return oldIndex, t, k
+      return oldIndex(t, k)
     end
-    do return rawget, t end
-    return rawget, t, k
+    return rawget(t, k)
   end
   
   setmetatable(tipsType, mt)

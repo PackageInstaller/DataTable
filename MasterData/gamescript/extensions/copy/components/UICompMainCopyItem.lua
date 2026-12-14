@@ -171,8 +171,7 @@ end
 
 function UICompMainCopyItem:_EnterChapterView()
   if self.isPrologue then
-    do return self._EnterPrologue end
-    return self._EnterPrologue, self, nil, nil, nil, nil, nil, nil
+    return self:_EnterPrologue()
   end
   
   local function OpenMainChapter()

@@ -10,15 +10,15 @@ end
 
 function UIStageKeeperRoleItem:OnEnterComponent()
   self:_RefreshImage()
-  self:_OnKeeperSkillEnergyChanged()
+  self:_OnEnergyChanged()
 end
 
 function UIStageKeeperRoleItem:RegisterNotifications()
-  self:RegisterLocalNotify(NotifyId.OnKeeperSkillEnergyChanged, self._OnKeeperSkillEnergyChanged, self)
+  self:RegisterLocalNotify(NotifyId.OnWorldStageMainEnergyChanged, System.fn(self, self._OnEnergyChanged))
 end
 
 function UIStageKeeperRoleItem:RegisterEvents()
-  self.binder:BindButtonClick(self.ui.Btn_Click, System.fn(self, self._OpenKeeperRoleTips))
+  self:AddButtonClickListener(self.ui.Btn_Click, System.fn(self, self._OpenKeeperRoleTips))
 end
 
 function UIStageKeeperRoleItem:OnExitComponent()
@@ -31,7 +31,7 @@ end
 
 function UIStageKeeperRoleItem:_RefreshImage()
   local headRes = GenderDataUtils.GetBattleMainHeadRes(self._roleInfo.gender)
-  self.binder:SetImage(self.ui.Icon_Awaker, headRes)
+  self:SetImage(self.ui.Icon_Awaker, headRes)
 end
 
 function UIStageKeeperRoleItem:_RefreshProgressUi()
@@ -50,13 +50,13 @@ function UIStageKeeperRoleItem:_RefreshProgressUi()
   end
   local skillProgressInfo = KeeperSkillUtils.GetKeeperSkillProgressInfo()
   if foreProgressUi then
-    self.binder:SetImage(foreProgressUi, skillProgressInfo[foreEnergyLevel].progressImg)
+    self:SetImage(foreProgressUi, skillProgressInfo[foreEnergyLevel].progressImg)
     local foreImgProgress = foreProgressUi:GetComponent(typeof(CS.UnityEngine.UI.Image))
     local percent = self._model:GetKeeperSkillCostPercent(newKeeperEnergy)
     foreImgProgress.fillAmount = percent
   end
   if backProgressUi then
-    self.binder:SetImage(backProgressUi, skillProgressInfo[backEnergyLevel].progressImg)
+    self:SetImage(backProgressUi, skillProgressInfo[backEnergyLevel].progressImg)
     local backImgProgress = backProgressUi:GetComponent(typeof(CS.UnityEngine.UI.Image))
     backImgProgress.fillAmount = 1
   end
@@ -79,7 +79,7 @@ function UIStageKeeperRoleItem:_SetScalers(maxValue)
   self._circleScaler:Apply(avgValue, maxValue)
 end
 
-function UIStageKeeperRoleItem:_OnKeeperSkillEnergyChanged()
+function UIStageKeeperRoleItem:_OnEnergyChanged()
   local percent = self._model:GetKeeperSkillPercent()
   self.ui.Image_Skill:GetComponent(typeof(CS.UnityEngine.UI.Image)).fillAmount = percent
   local chargePercent = self._model:GetKeeperChargePercent()

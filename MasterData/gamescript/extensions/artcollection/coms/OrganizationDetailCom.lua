@@ -24,8 +24,7 @@ function OrganizationDetailCom:InitTitle()
 end
 
 function OrganizationDetailCom:GetContentList()
-  do return CollectionHallCfgUtils.GetContentList end
-  return CollectionHallCfgUtils.GetContentList, self.collectId
+  return CollectionHallCfgUtils.GetContentList(self.collectId)
 end
 
 function OrganizationDetailCom:GetCacheObj()

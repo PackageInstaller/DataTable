@@ -415,8 +415,7 @@ function STEAM.is_support_channel_sdk()
 end
 
 function STEAM.is_support_steam_sdk()
-  do return end
-  return STEAM.is_support_channel_sdk, nil
+  return STEAM.is_support_channel_sdk()
 end
 
 function STEAM.can_auto_login()
@@ -427,16 +426,14 @@ function STEAM.can_auto_login()
 end
 
 function STEAM.need_sdk_login()
-  do return end
-  return STEAM.is_support_channel_sdk, nil
+  return STEAM.is_support_channel_sdk()
 end
 
 function STEAM.check_token(_outsource, _info)
 end
 
 function STEAM.merge_info(info, pinfo)
-  do return STEAM.merge_helper, info end
-  return STEAM.merge_helper, info, pinfo
+  return STEAM.merge_helper(info, pinfo)
 end
 
 function STEAM.simple_token()

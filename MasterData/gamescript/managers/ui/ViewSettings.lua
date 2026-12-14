@@ -14,6 +14,12 @@ local ViewSettings = {
   [Urls.ServerSelect] = {
     viewType = UIDefine.ViewType.WindowView
   },
+  [Urls.LoginAccountListView] = {
+    viewType = UIDefine.ViewType.WindowView
+  },
+  [Urls.LoginAccountNoteInputView] = {
+    viewType = UIDefine.ViewType.WindowView
+  },
   [Urls.TestCircleScroll] = {
     viewType = UIDefine.ViewType.WindowView
   },
@@ -71,10 +77,10 @@ local ViewSettings = {
   [Urls.SummonOptionalLimitPanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.SummonMixPoolLimitPanel] = {
+  [Urls.SummonMixPoolLimitView] = {
     viewType = UIDefine.ViewType.FullScreenView
   },
-  [Urls.SummonOptionalMixPoolLimitPanel] = {
+  [Urls.SummonOptionalMixPoolLimitView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.SummonSkinResultPanel] = {
@@ -126,7 +132,7 @@ local ViewSettings = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.CommonConceptView] = {
-    viewType = UIDefine.ViewType.WindowView
+    viewType = UIDefine.ViewType.FullScreenView
   },
   [Urls.ArtCollectionCGView] = {
     viewType = UIDefine.ViewType.FullScreenView
@@ -135,7 +141,7 @@ local ViewSettings = {
     viewType = UIDefine.ViewType.FullScreenView
   },
   [Urls.ArtCollectionOSTMusicView] = {
-    viewType = UIDefine.ViewType.WindowView
+    viewType = UIDefine.ViewType.FullScreenView
   },
   [Urls.ArtCollectionRelicView] = {
     viewType = UIDefine.ViewType.FullScreenView
@@ -150,13 +156,13 @@ local ViewSettings = {
     viewType = UIDefine.ViewType.FullScreenView
   },
   [Urls.ArtCollectionTrinketDetailView] = {
-    viewType = UIDefine.ViewType.WindowView
+    viewType = UIDefine.ViewType.FullScreenView
   },
   [Urls.ArtCollectionWeaponDetailView] = {
-    viewType = UIDefine.ViewType.WindowView
+    viewType = UIDefine.ViewType.FullScreenView
   },
   [Urls.ArtCollectionHistoryMainView] = {
-    viewType = UIDefine.ViewType.WindowView
+    viewType = UIDefine.ViewType.FullScreenView
   },
   [Urls.MainCGView] = {
     viewType = UIDefine.ViewType.ChildTabView
@@ -389,13 +395,10 @@ local ViewSettings = {
   [Urls.TicketRestorePanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.DiamondShopPanel] = {
+  [Urls.DiamondShopView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.DiamondDonateFundView] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.ShopChooseCardPanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.ExclusiveCardShopPanel] = {
@@ -431,6 +434,9 @@ local ViewSettings = {
   [Urls.HighDifficultTips] = {
     viewType = UIDefine.ViewType.WindowView
   },
+  [Urls.MadnessDifficultTips] = {
+    viewType = UIDefine.ViewType.WindowView
+  },
   [Urls.UI_Story_Portrait_TestPanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
@@ -450,9 +456,6 @@ local ViewSettings = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.TalentSkillBattlePanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.TalentStageChapterlView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.ConnectUpInformPanel] = {
@@ -563,9 +566,6 @@ local ViewSettings = {
   [Urls.PVPRankPanel] = {
     viewType = UIDefine.ViewType.FullScreenView
   },
-  [Urls.PVPRankRewardPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
   [Urls.PVPFightRecordPanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
@@ -608,7 +608,7 @@ local ViewSettings = {
   [Urls.PvPBattleTrainPanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.PVPTrainCardSelectPanel] = {
+  [Urls.PVPTrainCardSelectView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.PvPSelectCreationPanel] = {
@@ -618,6 +618,9 @@ local ViewSettings = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.PVEReplayBattlePanel] = {
+    viewType = UIDefine.ViewType.WindowView
+  },
+  [Urls.PvpReplayRoundView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.PvPOtherSelectInitCardPanel] = {
@@ -725,6 +728,9 @@ local ViewSettings = {
   [Urls.AwakerSkillAffixPanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
+  [Urls.AwakerCardAppearanceView] = {
+    viewType = UIDefine.ViewType.WindowView
+  },
   [Urls.AwakerAffectionPanel] = {
     viewType = UIDefine.ViewType.FullScreenView
   },
@@ -740,7 +746,7 @@ local ViewSettings = {
   [Urls.DBGMainCopyOutPanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.DbgMainCopyAwakerSelectionPanel] = {
+  [Urls.WorldStageCopyAwakerSelectionView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.FirstBattleFailUI] = {
@@ -800,6 +806,9 @@ local ViewSettings = {
   [Urls.GuideNoteResSummaryView] = {
     viewType = UIDefine.ViewType.WindowView
   },
+  [Urls.GuideNoteMainResExplorationView] = {
+    viewType = UIDefine.ViewType.WindowView
+  },
   [Urls.BattlePassExchangePanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
@@ -809,40 +818,28 @@ local ViewSettings = {
   [Urls.BattlePassLevelUpTips] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.MainShopPanel] = {
+  [Urls.MainShopView] = {
     viewType = UIDefine.ViewType.FullScreenView
   },
-  [Urls.MainShopBuyConfirmPanel] = {
+  [Urls.MainShopSingleBuyConfirmView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.MainShopSingleBuyConfirmPanel] = {
+  [Urls.MainShopGiftBagBuyConfirmView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.MainShopGiftBagBuyConfirmPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.MainShopResetPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.MainShopMonthCardRewardPanel] = {
+  [Urls.MainShopMonthCardRewardView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.MainShopEnergyMonthCardTips] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.MainShopLimitPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.AwakerClipOptionalPanel] = {
+  [Urls.MainShopLimitView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.ActivityShopView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.MainShopView] = {
-    viewType = UIDefine.ViewType.FullScreenView
-  },
-  [Urls.ShopOneKeyPurchaseView] = {
+  [Urls.MainShopOneKeyPurchaseView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.ActivityTaskListPanel] = {
@@ -860,7 +857,7 @@ local ViewSettings = {
   [Urls.TurntableRatePanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.ChargeMainPanel] = {
+  [Urls.ChargeView] = {
     viewType = UIDefine.ViewType.FullScreenView
   },
   [Urls.ItemUsePanel] = {
@@ -870,6 +867,9 @@ local ViewSettings = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.EnergyItemUsePanel] = {
+    viewType = UIDefine.ViewType.WindowView
+  },
+  [Urls.EnergyItemPayView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.ItemUseSelectPanel] = {
@@ -899,7 +899,7 @@ local ViewSettings = {
   [Urls.DailyTaskOverItemTipPanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.RenamePanel] = {
+  [Urls.RenameView] = {
     viewType = UIDefine.ViewType.FullScreenView
   },
   [Urls.AwakerFavorGainedPanel] = {
@@ -932,31 +932,19 @@ local ViewSettings = {
   [Urls.SelectShowingAwakerPanel] = {
     viewType = UIDefine.ViewType.FullScreenView
   },
-  [Urls.MainCopyChapterPanel] = {
+  [Urls.CopyChapterView] = {
     viewType = UIDefine.ViewType.FullScreenView
   },
-  [Urls.MainCopyMonsterDetailPanel] = {
+  [Urls.CopyAchieveView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.MainCopyAchievePanel] = {
+  [Urls.CopyProgressRewardView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.MainCopyProgressRewardPanel] = {
+  [Urls.CopyStarView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.MainCopySurveyPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.MainCopyStarPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.MainCopyStageDetailPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.MainCopyRelicGroupPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.MainCopyAchievementTips] = {
+  [Urls.CopyRelicGroupView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.BattleAwakerSkillPanel] = {
@@ -986,43 +974,28 @@ local ViewSettings = {
   [Urls.KeyMaskView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.CopyStageDetailPanel] = {
+  [Urls.WorldStageEventView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageEventPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.BattleCardPanel] = {
+  [Urls.WorldStageBattleCardView] = {
     viewType = UIDefine.ViewType.FullScreenView
   },
-  [Urls.WorldStageDisplayPanel] = {
+  [Urls.WorldStageEventOptionView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageEventOptionPanel] = {
+  [Urls.WorldStageCardFlyView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageDisplayListPanel] = {
+  [Urls.WorldStageCardViewEx] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageDisplayCardList] = {
+  [Urls.WorldStageMainView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageCardFlyPanel] = {
+  [Urls.WorldStageNewShopView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageCardPanelEx] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.WorldStageMainPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.WorldStageNewShopPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.WorldStageAwakerSelectPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.WorldStageBattleRewardPanel] = {
+  [Urls.WorldStageBattleRewardView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.WorldStageGetAwardTip] = {
@@ -1031,58 +1004,46 @@ local ViewSettings = {
   [Urls.WorldStageBattleSettleTip] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageBattleWinTip] = {
+  [Urls.PvpBattleWinTip] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageBattleFailTip] = {
+  [Urls.PvpBattleFailTip] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageRelicSelectPanel] = {
+  [Urls.WorldStageRelicSelectView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageRelicThreeSelectPanel] = {
+  [Urls.WorldStageRelicThreeSelectView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageEnterPanel] = {
+  [Urls.WorldStageEnterView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageCardSelectPanel] = {
+  [Urls.WorldStageCardSelectView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageSelectSingleCardPanel] = {
+  [Urls.WorldStageSelectSingleCardView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageCurseCardPanel] = {
+  [Urls.WorldStageShopCardView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageRemoveCardConfirm] = {
+  [Urls.WorldStageShopConfirmView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageShopCardPanel] = {
+  [Urls.WorldStageRelicShowView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageShopConfirmPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.WorldStageRelicShowPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.WorldStageEnchantConfirmPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.StageStarDetailPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.DbgCopyTaskPanel] = {
+  [Urls.WorldStageStarDetailView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.WorldStageOpeningAnim] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.WorldStageDescPanel] = {
+  [Urls.WorldStageDescView] = {
     viewType = UIDefine.ViewType.WindowView
   },
-  [Urls.DailyChallengeDescPanel] = {
+  [Urls.WorldStageDailyChallengeDescView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.TaskMainPanel] = {
@@ -1298,6 +1259,9 @@ local ViewSettings = {
   [Urls.CommonillustrateView] = {
     viewType = UIDefine.ViewType.FullScreenView
   },
+  [Urls.CommonTipAwakerDetailView] = {
+    viewType = UIDefine.ViewType.WindowView
+  },
   [Urls.CommonFloatTipsPanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
@@ -1403,6 +1367,9 @@ local ViewSettings = {
   [Urls.ActivityReturnAwardPanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
+  [Urls.TrinketChooseAwakerPanel] = {
+    viewType = UIDefine.ViewType.WindowView
+  },
   [Urls.TrinketStrengthenPanel] = {
     viewType = UIDefine.ViewType.WindowView
   },
@@ -1415,16 +1382,10 @@ local ViewSettings = {
   [Urls.PVPCollectionListPanel] = {
     viewType = UIDefine.ViewType.FullScreenView
   },
-  [Urls.PVPCollectionDetailPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
-  [Urls.PvpCollectionPotencyPanel] = {
-    viewType = UIDefine.ViewType.WindowView
-  },
   [Urls.PvpCollectionMainView] = {
     viewType = UIDefine.ViewType.FullScreenView
   },
-  [Urls.ChargeVoucherCostConfirmPanel] = {
+  [Urls.ChargeVoucherCostConfirmView] = {
     viewType = UIDefine.ViewType.WindowView
   },
   [Urls.TaskMainView] = {

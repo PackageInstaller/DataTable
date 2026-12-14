@@ -32,8 +32,7 @@ function AwakerTrinketSuitInfoComp:BindTrinketSuitEffects(binder)
     self.ui.Text_C_Empty_2:SetActive(0 == #descs)
     self:RefreshSuitEffectsList(childBinder)
   end, function()
-    do return self.trinketModel.GetActiveSuitEffectDescList end
-    return self.trinketModel.GetActiveSuitEffectDescList, self.trinketModel
+    return self.trinketModel:GetActiveSuitEffectDescList()
   end)
 end
 
@@ -100,8 +99,7 @@ end
 
 function AwakerTrinketSuitInfoComp:BindTrinketSuitGatherAll(binder)
   binder:BindToVisible(self.ui.Image_Finish, function()
-    do return self.trinketModel.IsSuitGatherAll end
-    return self.trinketModel.IsSuitGatherAll, self.trinketModel
+    return self.trinketModel:IsSuitGatherAll()
   end)
   binder:BindToImage(self.ui.Image_Finish, function()
     local isGatherAll = self.trinketModel:IsSuitGatherAll()
@@ -171,8 +169,7 @@ function AwakerTrinketSuitInfoComp:BindTrinketSuitRecommentRedPoint(binder)
     if not self.model:HasOwnedAwaker(awakerTid) then
       return false
     end
-    do return RedPointDataUtils.GetRedPointState, RedType.AwakerTrinket end
-    return RedPointDataUtils.GetRedPointState, RedType.AwakerTrinket, {awakerTid}, awakerTid
+    return RedPointDataUtils.GetRedPointState(RedType.AwakerTrinket, {awakerTid})
   end))
 end
 
@@ -234,18 +231,18 @@ function AwakerTrinketSuitInfoComp:BindRecommendEquip(binder)
   end, function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "Trinket_Suggest_Btn"
+    return LT.Text("Trinket_Suggest_Btn")
   end)
 end
 
 function AwakerTrinketSuitInfoComp:BindTrinketSuitAttrs(binder)
-  binder:BindToRaw(function(childBinder, n, _)
-    if not n then
+  binder:ReactiveFunction(function(childBinder)
+    local attrList = self.trinketModel.currActiveTrinketAttrs
+    if not attrList then
       return
     end
-    local attrList = n
     local bindBonusDisplayMap = AwakerTrinketDataUtils.GetBindBonusAttrDisplayMap(self.trinketModel.trinkets, attrList)
+    local recAttrTidMap = AwakerTrinketDataUtils.GetRecommendAttrTidMap(self.model.selectAwakerId)
     local ct_transform = self.ui.Content_Props.transform
     local cnt = self:ReserveChildren(ct_transform, #attrList)
     for i = 1, #attrList do
@@ -264,6 +261,7 @@ function AwakerTrinketSuitInfoComp:BindTrinketSuitAttrs(binder)
       local itemData = {
         showAttr = showAttr,
         clientAttr = attr,
+        showRecAttr = recAttrTidMap[attr.tid] == true,
         resourceCls = UI_Awaker_Item_Trinket_AttributeResource
       }
       local go = ct_transform:GetChild(i - 1).gameObject
@@ -274,8 +272,6 @@ function AwakerTrinketSuitInfoComp:BindTrinketSuitAttrs(binder)
       local go = ct_transform:GetChild(i - 1).gameObject
       go:SetActive(false)
     end
-  end, function()
-    return self.trinketModel.currActiveTrinketAttrs
   end)
 end
 
@@ -299,8 +295,7 @@ function AwakerTrinketSuitInfoComp:BindChangeTrinket(binder)
   end, function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "RoleDetailsEquipDetails_Btn_Change"
+    return LT.Text("RoleDetailsEquipDetails_Btn_Change")
   end, nil, nil, nil)
 end
 

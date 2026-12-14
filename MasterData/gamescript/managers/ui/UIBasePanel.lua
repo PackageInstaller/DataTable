@@ -64,8 +64,7 @@ end
 function UIBasePanel:_GetChildDepth(tf, rootTf, depth)
   if tf ~= rootTf then
     depth = depth + 1
-    do return self._GetChildDepth, self, tf.parent, rootTf end
-    return self._GetChildDepth, self, tf.parent, rootTf, depth
+    return self:_GetChildDepth(tf.parent, rootTf, depth)
   end
   return depth
 end
@@ -202,8 +201,7 @@ function UIBasePanel:LoadUI(callback)
 end
 
 function UIBasePanel:_GetUIResCls()
-  do return UIManager.GetUIResObj end
-  return UIManager.GetUIResObj, self.uiResCls
+  return UIManager.GetUIResObj(self.uiResCls)
 end
 
 function UIBasePanel:ResetPanel()
@@ -445,6 +443,7 @@ function UIBasePanel:SetRendered(isRendering)
     return
   end
   self.isRendering = isRendering
+  EventMgr.Instance.OnPanelRenderStateChanged:Dispatch(self.url, self.isRendering)
   self.binder:SetCanvasGroup(self.root, isRendering and 1 or 0)
   if not isRendering then
     self.ui.uiNode.transform.anchoredPosition3D = Vector3(9999, 9999, 0)
@@ -521,32 +520,28 @@ function UIBasePanel:RemoveViewComponentOnce(gameObject, viewComponentCls)
   if not self.viewCompsMgr then
     return
   end
-  do return self.viewCompsMgr.RemoveViewComponentOnce, self.viewCompsMgr, gameObject end
-  return self.viewCompsMgr.RemoveViewComponentOnce, self.viewCompsMgr, gameObject, viewComponentCls
+  return self.viewCompsMgr:RemoveViewComponentOnce(gameObject, viewComponentCls)
 end
 
 function UIBasePanel:GetViewComponent(gameObject, viewComponentCls)
   if not self.viewCompsMgr then
     return
   end
-  do return self.viewCompsMgr.GetViewComponent, self.viewCompsMgr, gameObject end
-  return self.viewCompsMgr.GetViewComponent, self.viewCompsMgr, gameObject, viewComponentCls
+  return self.viewCompsMgr:GetViewComponent(gameObject, viewComponentCls)
 end
 
 function UIBasePanel:AddViewComponent(gameObject, viewComponentCls, ...)
   if not self.viewCompsMgr then
     return
   end
-  do return self.viewCompsMgr.AddViewComponent, self.viewCompsMgr, gameObject, viewComponentCls, ... end
-  return self.viewCompsMgr.AddViewComponent, self.viewCompsMgr, gameObject, viewComponentCls, ...
+  return self.viewCompsMgr:AddViewComponent(gameObject, viewComponentCls, ...)
 end
 
 function UIBasePanel:AddViewComponentOnce(gameObject, viewComponentCls, ...)
   if not self.viewCompsMgr then
     return
   end
-  do return self.viewCompsMgr.AddViewComponentOnce, self.viewCompsMgr, gameObject, viewComponentCls, ... end
-  return self.viewCompsMgr.AddViewComponentOnce, self.viewCompsMgr, gameObject, viewComponentCls, ...
+  return self.viewCompsMgr:AddViewComponentOnce(gameObject, viewComponentCls, ...)
 end
 
 function UIBasePanel:AddRedPoint(gameObject, redPointID, redArgs)

@@ -77,6 +77,15 @@ local Text_Charge = readonly({
   Charge_140509_Name = {
     Text = "ถุงโชคดีสามเท่าสายป้องกัน hk"
   },
+  Charge_153709_Name = {
+    Text = "ยาเบิกจ่ายพิเศษ"
+  },
+  Charge_153710_Name = {
+    Text = "บัตรกำนัลผู้ไร้ลักษณ์"
+  },
+  Charge_153711_Name = {
+    Text = "คูปองกุหลาบทอง"
+  },
   Charge_18362_Name = {
     Text = "การสังเกตุดวงจันทร์"
   },

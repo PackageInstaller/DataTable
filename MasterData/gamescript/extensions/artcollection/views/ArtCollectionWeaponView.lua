@@ -20,8 +20,7 @@ function ArtCollectionWeaponView:_GetFeature()
 end
 
 function ArtCollectionWeaponView:_GetKey()
-  do return end
-  return PlayerDataUtils.GetFeatureMainTypeKey
+  return PlayerDataUtils.GetFeatureMainTypeKey()
 end
 
 function ArtCollectionWeaponView:_GetCollectCompRes()

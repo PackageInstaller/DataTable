@@ -20,8 +20,7 @@ end
 
 function AwaiterList:WhenAll()
   self.waiting = true
-  do return Awaiter.WhenAll end
-  return Awaiter.WhenAll, self.awaiters
+  return Awaiter.WhenAll(self.awaiters)
 end
 
 function AwaiterList:Recycle()

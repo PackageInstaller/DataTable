@@ -18,8 +18,7 @@ function UIBattleKeeperRoleAwakeItem:_OnBtnShortPress()
 end
 
 function UIBattleKeeperRoleAwakeItem:_CheckInCD()
-  do return bg.battleDataCenter.CheckKeeperSkillAwakeInCD end
-  return bg.battleDataCenter.CheckKeeperSkillAwakeInCD, bg.battleDataCenter
+  return bg.battleDataCenter:CheckKeeperSkillAwakeInCD()
 end
 
 return UIBattleKeeperRoleAwakeItem

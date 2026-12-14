@@ -92,8 +92,7 @@ function EmojiController:SetEnemyEmojiState(show)
 end
 
 function EmojiController:GetEnemyEmojiState()
-  do return EmojiModel.Instance.GetEnemyEmojiState end
-  return EmojiModel.Instance.GetEnemyEmojiState, EmojiModel.Instance
+  return EmojiModel.Instance:GetEnemyEmojiState()
 end
 
 function EmojiController:GetUsingEmojiList()

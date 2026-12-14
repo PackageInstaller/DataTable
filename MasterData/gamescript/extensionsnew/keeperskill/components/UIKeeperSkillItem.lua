@@ -67,8 +67,7 @@ end
 function UIKeeperSkillItem:_RefreshRedDot()
   self:AddViewComponentOnce(self.ui.Red_Dot, UICompRedDot, CommonDefine.RedDotType.TextNew, function()
     local itemId = KeeperSkillUtils.GetItemIdBySkill(self._skillId)
-    do return RedPointDataUtils.GetKeeperRedPoint end
-    return RedPointDataUtils.GetKeeperRedPoint, itemId
+    return RedPointDataUtils.GetKeeperRedPoint(itemId)
   end)
 end
 
@@ -109,14 +108,12 @@ function UIKeeperSkillItem:_IsSelected()
 end
 
 function UIKeeperSkillItem:_IsSkillObtained()
-  do return KeeperSkillUtils.IsUnlocked end
-  return KeeperSkillUtils.IsUnlocked, self._skillId
+  return KeeperSkillUtils.IsUnlocked(self._skillId)
 end
 
 function UIKeeperSkillItem:_CheckIsPvpOnly()
   local skillItemTid = KeeperSkillUtils.GetItemIdBySkill(self._skillId)
-  do return KeeperSkillUtils.CheckSkillItemIsPvpOnly end
-  return KeeperSkillUtils.CheckSkillItemIsPvpOnly, skillItemTid
+  return KeeperSkillUtils.CheckSkillItemIsPvpOnly(skillItemTid)
 end
 
 return UIKeeperSkillItem

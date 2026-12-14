@@ -8,6 +8,20 @@ local ITEM_SUBTYPE_ORDER = {
   WeeklyMaterial = 300,
   SpecialMaterial = 200
 }
+local MATERIAL_TYPE_TITLE_KEY = {
+  Common = "UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial",
+  Level = "UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial",
+  Skill = "UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial"
+}
+local MATERIAL_TYPE_ORDER = {
+  "Common",
+  "Level",
+  "Skill"
+}
+
+local function _GetMaterialTypeTitle(itemType)
+  return LT.PanelText(MATERIAL_TYPE_TITLE_KEY[itemType] or "")
+end
 
 local function _IsWeeklyStageGroupType(stageGroupType)
   return stageGroupType == CommonDefine.StageGroupType.WeekBoss or stageGroupType == CommonDefine.StageGroupType.WeeklyCopy or stageGroupType == CommonDefine.StageGroupType.WeeklyCopy2
@@ -22,11 +36,9 @@ local function _GetWeekBossFeatureUnlockTips(stageGroupId)
   local featureId = CommonDefine.FeatureId.WeekBossChallenge
   local data = stageGroupId and PlayerDataUtils.GetFeatureUnlockData(featureId, stageGroupId) or nil
   if data and data.cfg and data.cfg.LockTip then
-    do return LT.Text end
-    return LT.Text, data.cfg.LockTip, nil
+    return LT.Text(data.cfg.LockTip)
   end
-  do return PlayerDataUtils.GetFeatureLogicUnlockTips, featureId end
-  return PlayerDataUtils.GetFeatureLogicUnlockTips, featureId, 0
+  return PlayerDataUtils.GetFeatureLogicUnlockTips(featureId, 0)
 end
 
 function CompGuideNoteAwakerStrengthMaterial:ctor(uiNode, view, groupData)
@@ -37,8 +49,6 @@ function CompGuideNoteAwakerStrengthMaterial:ctor(uiNode, view, groupData)
 end
 
 function CompGuideNoteAwakerStrengthMaterial:OnEnterComponent()
-  self:AddButtonClickListener(self.ui.Btn_Goto, System.fn(self, self._OnClickMaterialGoto))
-  self:AddButtonClickListener(self.ui.Btn_Sweep, System.fn(self, self._OnClickMaterialSweep))
   self:_RefreshByGroup(self._groupData)
 end
 
@@ -47,191 +57,38 @@ function CompGuideNoteAwakerStrengthMaterial:OnRefreshComponent(groupData)
   self:_RefreshByGroup(groupData)
 end
 
-function CompGuideNoteAwakerStrengthMaterial:_SetFullState(isFullState)
-  local isFull = true == isFullState
-  self:SetActive(self.ui.Group_Full, isFull)
-  self:SetActive(self.ui.Text_Tip, false)
-  self:SetActive(self.ui.Group_Btns, not isFull)
-  self:SetActive(self.ui.Material_1, not isFull)
-  self:SetActive(self.ui.Material_2, not isFull)
-  self:SetActive(self.ui.Material_3, not isFull)
-end
-
 function CompGuideNoteAwakerStrengthMaterial:_RefreshByGroup(groupData)
-  if not groupData then
-    self:_SetFullState(false)
-    self:_RefreshMaterialSlots(nil)
-    self:_SetMaterialButtonsState(false, false)
-    return
-  end
-  local itemList = groupData.itemList or {}
-  local isFullState = groupData.groupType ~= "TrinketRecommend" and #itemList <= 0
-  self:_SetFullState(isFullState)
+  self:SetText(self.ui.Text_Title, _GetMaterialTypeTitle(groupData.itemType))
   self:_RefreshWeeklyRemainTip(groupData)
-  if isFullState then
-    self:_RefreshMaterialSlots(nil)
-    self:_SetMaterialButtonsState(false, false)
-    return
-  end
-  self:_RefreshMaterialSlots(itemList)
-  local canGoto, canSweep = CompGuideNoteAwakerStrengthMaterial._CalcMaterialButtonState(groupData)
-  self:_SetMaterialButtonsState(canGoto, canSweep)
+  self:_RefreshMaterialSlots(groupData and groupData.itemList or nil)
 end
 
 function CompGuideNoteAwakerStrengthMaterial:_RefreshWeeklyRemainTip(group)
-  if not self.ui or not self.ui.Text_Tip then
-    return
-  end
   local show = false
   local tipText = ""
-  if group and group.noBattle ~= true and group.groupId and 0 ~= group.groupId then
-    local groupCfg = CopyDataUtils.GetStageGroupConfig(group.groupId)
-    local stageGroupType = groupCfg and groupCfg.Type or nil
-    if _IsWeeklyStageGroupType(stageGroupType) then
-      local leftTime = CopyDataUtils.GetWeekBossRewardCnt() or 0
-      local totalTime = DT.GetConstant("WeeklyBossStageRewardCount") or 0
-      local colorVal = 0 == leftTime and "#B7544A" or "#2B8BA0"
-      tipText = LT.Textf("WeeklyBossRemainTimes", colorVal, leftTime, totalTime)
-      show = true
+  if group and group.itemType == "Skill" then
+    for _, item in ipairs(group.itemList or {}) do
+      local stageGroups = CompGuideNoteAwakerStrengthMaterial._TryBuildItemStageGroups(item.tid)
+      for _, g in ipairs(stageGroups) do
+        local groupCfg = CopyDataUtils.GetStageGroupConfig(g.groupId)
+        if _IsWeeklyStageGroupType(groupCfg and groupCfg.Type or nil) then
+          local leftTime = CopyDataUtils.GetWeekBossRewardCnt() or 0
+          local totalTime = DT.GetConstant("WeeklyBossStageRewardCount") or 0
+          local colorVal = 0 == leftTime and "#B7544A" or "#2B8BA0"
+          tipText = LT.Textf("WeeklyBossRemainTimes", colorVal, leftTime, totalTime)
+          show = true
+          break
+        end
+      end
+      if show then
+        break
+      end
     end
   end
   self:SetActive(self.ui.Text_Tip, show)
   if show then
     self:SetText(self.ui.Text_Tip, tipText)
   end
-end
-
-function CompGuideNoteAwakerStrengthMaterial:_OnClickMaterialGoto()
-  local group = self._groupData
-  if not group then
-    return
-  end
-  local sourceTid = CompGuideNoteAwakerStrengthMaterial._GetSourceItemTid(group)
-  local gotoStageId = group.gotoStageId or group.stageId or 0
-  if not (group.noBattle ~= true and group.groupId) or 0 == group.groupId then
-    if sourceTid and 0 ~= sourceTid then
-      ItemDataUtils.ShowItemDetailTips(self.binder, self.ui.Btn_Goto, nil, sourceTid, true)
-    end
-    return
-  end
-  local groupCfg = CopyDataUtils.GetStageGroupConfig(group.groupId)
-  local stageGroupType = groupCfg and groupCfg.Type or nil
-  local stageId = gotoStageId
-  if _IsWeeklyStageGroupType(stageGroupType) and not _IsWeekBossFeatureUnlocked(group.groupId) then
-    local unlockTips = _GetWeekBossFeatureUnlockTips(group.groupId)
-    Alert.ShowStr(unlockTips)
-    return
-  end
-  if CopyDataUtils and CopyDataUtils.CheckStageGroupIsFeatrueLock and CopyDataUtils.CheckStageGroupIsFeatrueLock(group.groupId) then
-    return
-  end
-  local canGoto, lockReason = CompGuideNoteAwakerStrengthMaterial._CheckGotoStageAvailable(group.groupId, stageId)
-  if true ~= canGoto then
-    if lockReason and "" ~= lockReason and Alert and Alert.ShowStr then
-      Alert.ShowStr(lockReason)
-    end
-    return
-  end
-  if stageGroupType == CommonDefine.StageGroupType.DisposableSchoolTower or stageGroupType == CommonDefine.StageGroupType.AlternationSchoolTower then
-    UIManager.Instance:Reopen(Urls.SchoolTowerDetailView, group.groupId, stageId)
-    return
-  end
-  if stageGroupType == CommonDefine.StageGroupType.WeekBoss or stageGroupType == CommonDefine.StageGroupType.WeeklyCopy or stageGroupType == CommonDefine.StageGroupType.WeeklyCopy2 then
-    local exModel = WeekBossExtModel and WeekBossExtModel.Instance or nil
-    if exModel then
-      local stageGroupIdList = CopyDataUtils.GetStageGroupIdList(CommonDefine.StageGroupType.WeekBoss, true) or {}
-      exModel:SetStageGroupIdList(stageGroupIdList)
-      exModel:SetSelectedStageGroupId(group.groupId)
-      UIManager.Instance:Reopen(Urls.DungeonWeekBossSubPanel, group.groupId, exModel.featureId, exModel.stageGroupType, CommonDefine.DBGEntryPage.WeekBossPanel, stageId)
-      return
-    end
-  end
-  if stageGroupType then
-    DungeonMaterialModel.Instance:SetStageGroupType(stageGroupType)
-  end
-  DungeonMaterialModel.Instance:SetStageGroupId(group.groupId)
-  UIManager.Instance:Reopen(Urls.DungeonMaterailSubView, stageId)
-end
-
-function CompGuideNoteAwakerStrengthMaterial:_OnClickMaterialSweep()
-  local group = self._groupData
-  local sweepStageId = CompGuideNoteAwakerStrengthMaterial._ResolveSweepStageId(group)
-  if not (group and sweepStageId) or 0 == sweepStageId then
-    return
-  end
-  local sweepGroupCfg = CopyDataUtils.GetStageGroupConfig(group.groupId)
-  local sweepGroupType = sweepGroupCfg and sweepGroupCfg.Type or nil
-  if _IsWeeklyStageGroupType(sweepGroupType) and not _IsWeekBossFeatureUnlocked(group.groupId) then
-    local unlockTips = _GetWeekBossFeatureUnlockTips(group.groupId)
-    Alert.ShowStr(unlockTips)
-    return
-  end
-  if CopyDataUtils and CopyDataUtils.CheckStageGroupIsFeatrueLock and CopyDataUtils.CheckStageGroupIsFeatrueLock(group.groupId) then
-    return
-  end
-  if CopyDataUtils and CopyDataUtils.CheckStageIsUnlocked then
-    local isUnlocked, lockReason = CopyDataUtils.CheckStageIsUnlocked(sweepStageId)
-    if true ~= isUnlocked then
-      if lockReason and "" ~= lockReason and Alert and Alert.ShowStr then
-        Alert.ShowStr(lockReason)
-      end
-      return
-    end
-  end
-  if CopyDataUtils and CopyDataUtils.CheckLevelReach and true ~= CopyDataUtils.CheckLevelReach(sweepStageId) then
-    if Alert and Alert.ShowStr then
-      Alert.ShowStr(LT.Text("SchoolTowerChallengeNotReachLevelTips"))
-    end
-    return
-  end
-  local sweepLimitTimes
-  if group and group.groupId and 0 ~= group.groupId then
-    local groupCfg = CopyDataUtils.GetStageGroupConfig(group.groupId)
-    local stageGroupType = groupCfg and groupCfg.Type or nil
-    local isWeeklyStageGroup = _IsWeeklyStageGroupType(stageGroupType)
-    if isWeeklyStageGroup then
-      sweepLimitTimes = CopyDataUtils.GetWeekBossRewardCnt() or 0
-    end
-    if isWeeklyStageGroup and sweepLimitTimes <= 0 then
-      local tipsCfg = DT.TipsType and DT.TipsType.WeekChallengeSweepTips
-      Alert.ShowStr(tipsCfg and tipsCfg.Desc and LT.Text(tipsCfg.Desc) or LT.Text("SweepTipsUnopenTxt"))
-      return
-    end
-  end
-  local canSweep, _, tip = CopyDataUtils.IsCanSweepInCondition(sweepStageId)
-  if true ~= canSweep then
-    if type(tip) == "string" and string.find(tip, "No StageData", 1, true) then
-      local isUnlocked, lockReason = CopyDataUtils.CheckStageIsUnlocked(sweepStageId)
-      if true ~= isUnlocked and lockReason and "" ~= lockReason and Alert and Alert.ShowStr then
-        Alert.ShowStr(lockReason)
-      elseif Alert and Alert.ShowStr then
-        Alert.ShowStr(LT.Text("MainShopSingleBuyConfirmPanel_Lock"))
-      end
-      return
-    end
-    if tip and "" ~= tip and Alert and Alert.ShowStr then
-      Alert.ShowStr(tip)
-    end
-    return
-  end
-  CopyDataUtils.OpenSweepPanel(sweepStageId, nil, sweepLimitTimes)
-end
-
-function CompGuideNoteAwakerStrengthMaterial:_SetMaterialButtonsState(canGoto, canSweep)
-  local group = self._groupData
-  local isCopySource = group and group.noBattle ~= true and group.groupId and 0 ~= group.groupId
-  if self.ui and self.ui.Btn_Goto and self:GetButton(self.ui.Btn_Goto) then
-    local btnState = true == canGoto and CommonDefine.BtnType.High or CommonDefine.BtnType.Unclickable
-    self:SetButtonState(self.ui.Btn_Goto, btnState)
-  end
-  if self.ui and self.ui.Btn_Sweep then
-    self:SetActive(self.ui.Btn_Sweep, true == isCopySource)
-    if true == isCopySource and self:GetButton(self.ui.Btn_Sweep) then
-      local btnState = true == canSweep and CommonDefine.BtnType.High or CommonDefine.BtnType.Unclickable
-      self:SetButtonState(self.ui.Btn_Sweep, btnState)
-    end
-  end
-  self:_RefreshGotoButtonText()
 end
 
 function CompGuideNoteAwakerStrengthMaterial._GetSourceItemTid(group)
@@ -248,16 +105,6 @@ function CompGuideNoteAwakerStrengthMaterial._GetSourceItemTid(group)
   return 0
 end
 
-function CompGuideNoteAwakerStrengthMaterial:_RefreshGotoButtonText()
-  if not self.ui or not self.ui.Btn_Goto then
-    return
-  end
-  local group = self._groupData
-  local isSourceMode = group and (group.noBattle == true or not group.groupId or 0 == group.groupId)
-  local btnText = isSourceMode and LT.PanelText("UI_Bag_Item_Detail_Text_C_Source") or LT.PanelText("UI_Recharge_Instructions_Text_Name")
-  self:SetButtonText(self.ui.Btn_Goto, btnText)
-end
-
 function CompGuideNoteAwakerStrengthMaterial:_ClearMaterialIcons()
   for _, comp in ipairs(self._materialIconComps or {}) do
     if comp and comp.binder then
@@ -270,9 +117,9 @@ end
 function CompGuideNoteAwakerStrengthMaterial:_RefreshMaterialSlots(itemList)
   self:_ClearMaterialIcons()
   local slots = {
-    self.ui and self.ui.Material_1 or nil,
-    self.ui and self.ui.Material_2 or nil,
-    self.ui and self.ui.Material_3 or nil
+    self.ui.Material_1,
+    self.ui.Material_2,
+    self.ui.Material_3
   }
   for idx, slotGo in ipairs(slots) do
     if slotGo then
@@ -718,20 +565,10 @@ function CompGuideNoteAwakerStrengthMaterial.BuildNeedList(awakerTid, compareDat
     CompGuideNoteAwakerStrengthMaterial._AppendAllAwakerTalentNeed(awakerTid, needMap)
   end
   CompGuideNoteAwakerStrengthMaterial._AppendLevelNeed(awakerTid, compareData, needMap)
-  local needMapSize = 0
-  for _ in pairs(needMap) do
-    needMapSize = needMapSize + 1
-  end
-  local parts = {}
-  for tid, needNum in pairs(needMap) do
-    table.insert(parts, string.format("%s:%s", tostring(tid), tostring(needNum)))
-  end
   local needList = {}
-  local lackDebugParts = {}
   for tid, needNum in pairs(needMap) do
     local ownNum = ItemDataUtils.GetItemNum(tid) or 0
     local lackNum = math.max(0, needNum - ownNum)
-    table.insert(lackDebugParts, string.format("tid=%s need=%s own=%s lack=%s", tostring(tid), tostring(needNum), tostring(ownNum), tostring(lackNum)))
     if lackNum > 0 then
       table.insert(needList, {
         tid = tid,
@@ -998,16 +835,43 @@ function CompGuideNoteAwakerStrengthMaterial.CollectPrefetchStageGroupIds(acquir
   return ids
 end
 
+function CompGuideNoteAwakerStrengthMaterial.BuildTypeGroups(needList)
+  if type(needList) ~= "table" or #needList <= 0 then
+    return {}
+  end
+  local groupMap = {}
+  for _, item in ipairs(needList) do
+    local itemType = CompGuideNoteAwakerStrengthMaterial._GetMaterialItemType(item.tid)
+    groupMap[itemType] = groupMap[itemType] or {
+      itemType = itemType,
+      itemList = {}
+    }
+    table.insert(groupMap[itemType].itemList, item)
+  end
+  local groups = {}
+  for _, itemType in ipairs(MATERIAL_TYPE_ORDER) do
+    local group = groupMap[itemType]
+    if group and #group.itemList > 0 then
+      table.insert(groups, group)
+    end
+  end
+  return groups
+end
+
+function CompGuideNoteAwakerStrengthMaterial._GetMaterialItemType(itemTid)
+  local cfg = ItemDataUtils.GetItemConfig(itemTid)
+  local subType = cfg and cfg.SubType or ""
+  if "ExpMaterial" == subType then
+    return "Level"
+  elseif "SkillMaterial" == subType or "WeeklyMaterial" == subType then
+    return "Skill"
+  end
+  return "Common"
+end
+
 function CompGuideNoteAwakerStrengthMaterial.BuildAcquireGroups(needList)
   if type(needList) ~= "table" or #needList <= 0 then
-    return {
-      {
-        groupId = 0,
-        stageId = 0,
-        itemList = {},
-        noBattle = true
-      }
-    }
+    return {}
   end
   local groupMap = {}
   for _, item in ipairs(needList or {}) do

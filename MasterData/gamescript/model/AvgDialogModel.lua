@@ -101,14 +101,12 @@ local function createAvgDialogModelViews(data)
   end
   
   function views:GetChatIndexesByTags(tags)
-    do return AvgStoryManager.Instance.GetChatIndexesByTags, AvgStoryManager.Instance, self.storyId end
-    return AvgStoryManager.Instance.GetChatIndexesByTags, AvgStoryManager.Instance, self.storyId, tags
+    return AvgStoryManager.Instance:GetChatIndexesByTags(self.storyId, tags)
   end
   
   function views:IsPlayFadeIn()
     local Type = CommonDefine.AvgDialogType
-    do return self.IsDialogType, self, Type.CaptionDialog end
-    return self.IsDialogType, self, Type.CaptionDialog, Type.CaptionDialogWhite
+    return self:IsDialogType(Type.CaptionDialog, Type.CaptionDialogWhite)
   end
   
   function views:IsPlayFadeOut()
@@ -157,8 +155,7 @@ local function createAvgDialogModelViews(data)
   end
   
   function views:IsNeedClickActionId(actionId)
-    do return table.contains, AvgNeedClickAction end
-    return table.contains, AvgNeedClickAction, actionId
+    return table.contains(AvgNeedClickAction, actionId)
   end
   
   function views:CheckActionId(actionId)
@@ -198,19 +195,16 @@ local function createAvgDialogModelViews(data)
   
   function views:IsCaption()
     local Type = CommonDefine.AvgDialogType
-    do return self.IsDialogType, self, Type.CaptionDialog, Type.CaptionDialogWhite, Type.LongCaption end
-    return self.IsDialogType, self, Type.CaptionDialog, Type.CaptionDialogWhite, Type.LongCaption, Type.RollCaption
+    return self:IsDialogType(Type.CaptionDialog, Type.CaptionDialogWhite, Type.LongCaption, Type.RollCaption)
   end
   
   function views:IsAvgNovel()
     local Type = CommonDefine.AvgDialogType
-    do return self.IsDialogType, self, Type.Novel end
-    return self.IsDialogType, self, Type.Novel, Type.NovelEnd
+    return self:IsDialogType(Type.Novel, Type.NovelEnd)
   end
   
   function views:IsRadioDrama()
-    do return self.IsDialogType, self end
-    return self.IsDialogType, self, cd.AvgDialogType.RadioDrama
+    return self:IsDialogType(cd.AvgDialogType.RadioDrama)
   end
   
   function views:GetRoleData(roleType, pos)
@@ -278,15 +272,13 @@ local function createAvgDialogModelViews(data)
     if roleCfg and roleCfg.RoleName then
       roleName = LT.Text(roleCfg.RoleName)
     end
-    do return StrUtils.ReplaceAvgContent end
-    return StrUtils.ReplaceAvgContent, roleName
+    return StrUtils.ReplaceAvgContent(roleName)
   end
   
   function views:GetTalkerTitle(talkRoleInfo)
     local roleInfo = talkRoleInfo or self:GetTalkRoleInfo(self:GetDialogInfo().TalkRole)
     local roleCfg = roleInfo.roleCfg
-    do return LT.Text end
-    return LT.Text, roleCfg.Tittle
+    return LT.Text(roleCfg.Tittle)
   end
   
   function views:GetTalkerIcon(talkRoleInfo)
@@ -297,8 +289,7 @@ local function createAvgDialogModelViews(data)
       if PlayerDataUtils.IsInAprileFool() then
         local replacementTid = PlayerDataUtils.GetAprileFoolReplaceItem()
         if replacementTid and ItemDataUtils.IsAvatarItem(replacementTid) then
-          do return ItemDataUtils.GetAvatarIcon end
-          return ItemDataUtils.GetAvatarIcon, replacementTid
+          return ItemDataUtils.GetAvatarIcon(replacementTid)
         end
       end
       return genderItem.AVGAvatarRes
@@ -309,16 +300,14 @@ local function createAvgDialogModelViews(data)
           if PlayerDataUtils.IsInAprileFool() then
             local replacementTid = PlayerDataUtils.GetAprileFoolReplaceItem()
             if replacementTid and ItemDataUtils.IsAvatarItem(replacementTid) then
-              do return ItemDataUtils.GetAvatarIcon end
-              return ItemDataUtils.GetAvatarIcon, replacementTid
+              return ItemDataUtils.GetAvatarIcon(replacementTid)
             end
           end
           return genderItem.AVGAvatarRes
         end
       end
       if roleCfg.AwakerResource then
-        do return PortraitUtils.GetMiniHead, roleCfg.AwakerResource end
-        return PortraitUtils.GetMiniHead, roleCfg.AwakerResource, roleInfo.expression
+        return PortraitUtils.GetMiniHead(roleCfg.AwakerResource, roleInfo.expression)
       end
       if roleCfg.HeadIcon then
         local headUrl = string.format("Portraits/Minihead/%s.png", roleCfg.HeadIcon)
@@ -415,6 +404,12 @@ local function createAvgDialogModelViews(data)
   
   function views:GetScreenffectMap()
     return self.screenEffectMap
+  end
+  
+  function views:ConsumeWhiteSmokeFallProgress()
+    local progress = self.whiteSmokeFallProgress
+    self.whiteSmokeFallProgress = nil
+    return progress
   end
   
   function views:GetCurRolePosAndType()
@@ -594,6 +589,7 @@ local function createAvgDialogModelActions(data)
     self.itemId = nil
     self.isForbidHideRoleAnim = nil
     self.isShakeDialog = nil
+    self.whiteSmokeFallProgress = nil
     self.optionIds = nil
     self.video = nil
     self.videoTimeA = nil
@@ -687,6 +683,11 @@ local function createAvgDialogModelActions(data)
   
   function actions:SetShakeDialog(isShake)
     self.isShakeDialog = isShake
+  end
+  
+  function actions:SetWhiteSmokeFallProgress(step, total)
+    self.whiteSmokeFallProgress = {step = step, total = total}
+    self.screenEffectMap[CommonDefine.AvgScreenEffect.WhiteSmokeFall] = true
   end
   
   function actions:SetWaterColorOffset(roleId, enabled, x, y)
@@ -920,10 +921,11 @@ local function createAvgDialogModelActions(data)
     self:DebugLog("AvgRoleList:", self.chatIndex, table.tostring(data.roleList))
   end
   
-  function actions:SetTestRoleId(roleId, roleType, expression)
+  function actions:SetTestRoleId(awakerResource, roleType, expression)
     roleType = roleType or CommonDefine.AvgRoleType.Normal
     local roleData = {
-      roleId = roleId,
+      roleId = awakerResource,
+      awakerResource = awakerResource,
       isTalker = true,
       rolePos = roleType == CommonDefine.AvgRoleType.Normal and 3 or 1,
       roleType = roleType,

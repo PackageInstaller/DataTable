@@ -122,8 +122,7 @@ end
 
 function M:query_runtime_task(task_id)
   local tag_name = self._data.runtime_taskid_tag_map[task_id]
-  do return self.query_runtime_task_with_tag, self end
-  return self.query_runtime_task_with_tag, self, tag_name
+  return self:query_runtime_task_with_tag(tag_name)
 end
 
 function M:_inner_create_download_task(task_id, file_list, file_ext, opts, download_state_listener, download_progress_listener, model_instance)
@@ -279,8 +278,7 @@ function M:get_download_state_by_tag_impl(tag_name)
   local task = self:query_runtime_task_with_tag(tag_name)
   self:log_debug("get_download_state_by_tag downloading result:" .. type(task))
   if task then
-    do return task.get_download_state end
-    return task.get_download_state, task, "get_download_state_by_tag downloading result:" .. type(task), type(task), task
+    return task:get_download_state()
   else
     return nil, EC.DOWNLOAD_ERROR_CODES.UNKNOWN_TASK, "unknown task tag:" .. tostring(tag_name)
   end

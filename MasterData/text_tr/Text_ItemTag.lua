@@ -17,9 +17,7 @@ local Text_ItemTag = readonly({
   ItemTag_18660_Name = {
     Text = "Ahit Güçlendirme Malzemesi"
   },
-  ItemTag_18661_Name = {
-    Text = "Görev Deneyimi"
-  },
+  ItemTag_18661_Name = {Text = "Konu DP"},
   ItemTag_18662_Name = {
     Text = "Rezonans Etkinleştirme Malzemesi"
   },
@@ -107,7 +105,9 @@ local Text_ItemTag = readonly({
   ItemTag_34758_Name = {
     Text = "Etkinlik Para Birimi"
   },
-  ItemTag_46796_Name = {Text = "İfade"},
+  ItemTag_46796_Name = {
+    Text = "Duygu İfadesi"
+  },
   ItemTag_49407_Name = {
     Text = "Süreli Çift Ödül"
   },

@@ -21,7 +21,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Adv. Spike>"
   },
   EnchantConfig_18171_Desc = {
-    Text = "When played, takes effect [Arg1] additional <plural value=\"[Arg1]\" singular=\"time\" plural=\"times\">, and you receive [Arg2] Black Sigils. (This Orison also affixed <DepleteIconKeywords:Exhaust> and <GuyouKeywords:Innate> to the card.)"
+    Text = "The engraved card gains <DepleteIconKeywords:Exhaust> and <GuyouKeywords:Innate>. When played, takes effect [Arg1] additional <plural value=\"[Arg1]\" singular=\"time\" plural=\"times\">, and you receive [Arg2] Black Sigils."
   },
   EnchantConfig_18171_Name = {
     Text = "<OrangeQuality:Adv. Echo>"
@@ -75,7 +75,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Adv. Might>"
   },
   EnchantConfig_18180_Desc = {
-    Text = "When played, this card's Awakener gains <Energy:[Arg1]> Aliemus."
+    Text = "When played, this card's Awakener gains [Arg1] Aliemus."
   },
   EnchantConfig_18180_Name = {
     Text = "<OrangeQuality:Adv. Berserk>"
@@ -101,7 +101,7 @@ Insight: Gain 1 Arithmetica. Draw 1 card. <RetainIconKeywords:Retain>. <DepleteI
     Text = "<WhiteQuality:Vulnerable>"
   },
   EnchantConfig_18184_Desc = {
-    Text = "When played, gain <Block:[Arg1]> Shield."
+    Text = "When played, gain [Arg1] Shield."
   },
   EnchantConfig_18184_Name = {
     Text = "<OrangeQuality:Adv. Bastion>"
@@ -113,7 +113,7 @@ Insight: Gain 1 Arithmetica. Draw 1 card. <RetainIconKeywords:Retain>. <DepleteI
     Text = "<WhiteQuality:Toxin>"
   },
   EnchantConfig_18186_Desc = {
-    Text = "At the start of each battle, shuffle [Arg1] basic copy of the engraved card into the Draw Pile. Both the engraved card and the copy it creates have <RetainIconKeywords:Retain>."
+    Text = "At the start of each battle, shuffle [Arg1] basic copies of the engraved card into the Draw Pile. Both the engraved card and the copies it creates have <RetainIconKeywords:Retain>."
   },
   EnchantConfig_18186_Name = {
     Text = "<WhiteQuality:Mirror>"
@@ -175,7 +175,7 @@ Insight: Gain 1 Arithmetica. Draw 1 card. <RetainIconKeywords:Retain>. <DepleteI
     Text = "<WhiteQuality:Might>"
   },
   EnchantConfig_18196_Desc = {
-    Text = "When played, gain <Block:[Arg1]> Shield."
+    Text = "When played, gain [Arg1] Shield."
   },
   EnchantConfig_18196_Name = {
     Text = "<WhiteQuality:Bastion>"
@@ -187,7 +187,7 @@ Insight: Gain 1 Arithmetica. Draw 1 card. <RetainIconKeywords:Retain>. <DepleteI
     Text = "<OrangeQuality:Adv. Computation>"
   },
   EnchantConfig_18198_Desc = {
-    Text = "When played, all other Awakeners gain <Energy:[Arg1]> Aliemus."
+    Text = "When played, all other Awakeners gain [Arg1] Aliemus."
   },
   EnchantConfig_18198_Name = {
     Text = "<OrangeQuality:Adv. Catalysis>"
@@ -205,7 +205,7 @@ Insight: Gain 1 Arithmetica. Draw 1 card. <RetainIconKeywords:Retain>. <DepleteI
     Text = "<WhiteQuality:Echo>"
   },
   EnchantConfig_18201_Desc = {
-    Text = "When played, this card's Awakener gains <Energy:[Arg1]> Aliemus."
+    Text = "When played, this card's Awakener gains [Arg1] Aliemus."
   },
   EnchantConfig_18201_Name = {
     Text = "<WhiteQuality:Berserk>"
@@ -217,13 +217,13 @@ Insight: Gain 1 Arithmetica. Draw 1 card. <RetainIconKeywords:Retain>. <DepleteI
     Text = "<WhiteQuality:Burst>"
   },
   EnchantConfig_18203_Desc = {
-    Text = "When played, all other Awakeners gain <Energy:[Arg1]> Aliemus."
+    Text = "When played, all other Awakeners gain [Arg1] Aliemus."
   },
   EnchantConfig_18203_Name = {
     Text = "<WhiteQuality:Catalyst>"
   },
   EnchantConfig_18204_Desc = {
-    Text = "When played, add [Arg1] copy of it to a Temporary <DimensionalSpaceIconKeywords:Ultra Space> slot."
+    Text = "When played, add [Arg1] <plural value=\"[Arg1]\" singular=\"copy\" plural=\"copies\"> of it to Temporary <DimensionalSpaceIconKeywords:Ultra Space> slots."
   },
   EnchantConfig_18204_Name = {
     Text = "<WhiteQuality:Warp>"
@@ -247,31 +247,31 @@ Insight: Gain 1 Arithmetica. Draw 1 card. <RetainIconKeywords:Retain>. <DepleteI
     Text = "<WhiteQuality:Birth>"
   },
   EnchantConfig_59530_Desc = {
-    Text = "Play to discard all cards other than the Awakener, and draw 5 random non-Awakener cards. This effect can only be triggered once per battle."
+    Text = "Upon use, discard all cards in hand that do not belong to this Awakener. Gain 5 random non-Awakener cards. Takes effect once per battle."
   },
   EnchantConfig_59530_Name = {
     Text = "<OrangeQuality:Lex Volis>"
   },
   EnchantConfig_59531_Desc = {
-    Text = "Play to draw 2 cards, their Arithmetica Cost reduces the actual consumption of Orison cards, and it is effective only once per battle."
+    Text = "Play to draw 2 cards. The drawn cards' Arithmetica Cost will be reduced by this card's Arithmetica Cost. Takes effect once per battle."
   },
   EnchantConfig_59531_Name = {
     Text = "<OrangeQuality:Lex Nous>"
   },
   EnchantConfig_59532_Desc = {
-    Text = "Play to gain 3 additional Base Copies of <RetainIconKeywords:Retain> and <DepleteIconKeywords:Exhaust>, effective only once per battle."
+    Text = "After playing, gain 3 Base Copies with <RetainIconKeywords:Retain> and <DepleteIconKeywords:Exhaust> attached. Takes effect once per battle."
   },
   EnchantConfig_59532_Name = {
     Text = "<OrangeQuality:Lex Genis>"
   },
   EnchantConfig_67415_Desc = {
-    Text = "Play to discard all cards other than the Awakener, and draw 5 random non-Awakener cards. This effect can only be triggered once per battle."
+    Text = "Upon use, discard all cards in hand that do not belong to this Awakener. Gain 5 random non-Awakener cards. Takes effect once per battle."
   },
   EnchantConfig_67415_Name = {
     Text = "<RedQuality:Adv. Lex Volis>"
   },
   EnchantConfig_67416_Desc = {
-    Text = "Play to draw 4 cards; their Arithmetica Cost reduces by the Cost of this card, effective only once per battle."
+    Text = "Play to draw 4 cards. The drawn cards' Arithmetica Cost will be reduced by this card's Arithmetica Cost. Takes effect once per battle."
   },
   EnchantConfig_67416_Name = {
     Text = "<RedQuality:Adv. Lex Nous>"

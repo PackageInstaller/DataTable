@@ -2,14 +2,12 @@ local GuideNoteAwakerStrengthCompareModel = {}
 local cd = CommonDefine
 
 function GuideNoteAwakerStrengthCompareModel.BuildLevelText(level, levelLimit)
-  do return string.format, "Lv.%s/%s", tostring(level or 0), tostring(levelLimit or 0) end
-  return string.format, "Lv.%s/%s", tostring(level or 0), tostring(levelLimit or 0)
+  return string.format("Lv.%s/%s", tostring(level or 0), tostring(levelLimit or 0))
 end
 
 function GuideNoteAwakerStrengthCompareModel.BuildSkillText(skills, targetLevel)
   if type(skills) ~= "table" or 0 == #skills then
-    do return tostring end
-    return tostring, targetLevel or 0, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return tostring(targetLevel or 0)
   end
   local desc = ""
   for i, skill in ipairs(skills) do
@@ -55,8 +53,7 @@ function GuideNoteAwakerStrengthCompareModel.GetReachableSkillTargetLevel(curLv,
   local maxLv = tonumber(maxSkillLv) or 0
   local breakSkill = tonumber(curBreakSkill) or 0
   if maxLv <= 0 or level >= maxLv then
-    do return math.max, level end
-    return math.max, level, maxLv
+    return math.max(level, maxLv)
   end
   while level < maxLv do
     local unlocked = AwakerDataUtils.CheckSkillLevelUpUnlockCondition(level)
@@ -170,8 +167,7 @@ end
 function GuideNoteAwakerStrengthCompareModel.BuildCompareData(awakerTid)
   local awaker = AwakerDataUtils.GetAwakerData(awakerTid)
   if not awaker then
-    do return end
-    return GuideNoteAwakerStrengthCompareModel.BuildEmptyCompareData, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return GuideNoteAwakerStrengthCompareModel.BuildEmptyCompareData()
   end
   local curLevel = awaker.level or 1
   local curPotency = AwakerDataUtils.GetAwakerPotencyLevel(awakerTid) or 0

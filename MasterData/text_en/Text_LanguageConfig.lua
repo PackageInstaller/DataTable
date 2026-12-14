@@ -37,10 +37,10 @@ Because I am very good at waiting.]]
     Text = "Ability Sealed"
   },
   LanguageConfig_AboutToCompose_CN = {
-    Text = "Ready to Synthesize"
+    Text = "To be Synthesized"
   },
   LanguageConfig_AboutToDecompose_CN = {
-    Text = "About to Dismantle"
+    Text = "To be Dismantled"
   },
   LanguageConfig_AbyssAllClearanceChallengeScore_CN = {Text = "Total TP"},
   LanguageConfig_AbyssChallengeAwakerAssistRuleTitle_CN = {
@@ -48,7 +48,6 @@ Because I am very good at waiting.]]
   },
   LanguageConfig_AbyssChallengeAwakerAssistRule_CN = {
     Text = [[
-
 In the "D-Effect Zone," you can use 1 Combat Assist, and the Support Awakener and Wheel of Destiny will not be affected by the restriction rules. (The Keeper can view the detailed restriction rules in the Rules section of the D-Effect Zone.)
 When resetting an Investigation team with a Support Awakener, you will regain 1 Combat Assist use.]]
   },
@@ -70,36 +69,13 @@ When resetting an Investigation team with a Support Awakener, you will regain 1 
   },
   LanguageConfig_AbyssChallengeRankThisPeriod_CN = {Text = "This Issue"},
   LanguageConfig_AbyssChallengeResetTipsDateHour_CN = {
-    Text = "Resets in {s1}d and {s2}hrs"
+    Text = "Resets in {s1}d {s2}h"
   },
   LanguageConfig_AbyssChallengeResetTipsHourMinute_CN = {
-    Text = "Resets in {s1}hrs and {s2}min"
+    Text = "Resets in {s1}h {s2}m"
   },
   LanguageConfig_AbyssChallengeRevivalCostTips_CN = {
     Text = "You have less than 3 Emergency Gnosis. Proceed?"
-  },
-  LanguageConfig_AbyssChallengeRuleDesc_CN = {
-    Text = [[
-<Title:"D-Effect Zone">
-The D-Effect Zone is a high-difficulty gameplay system. Keepers need to flexibly assemble multiple challenge teams to acquire as much Training Points as possible for more rewards.
-
-<Title:"Basic Rules of the Zone">
-The D-Effect Zone is divided into 5 waves, each containing levels of varying difficulty.
-Upon clearing a level, corresponding amounts of Training Points can be obtained, which can be viewed in the level detail interface.
-When the Training Points reaches the specified requirement, in addition to receiving Silver and Black Offering, rare items "Gnosis Primer" and "Refined Gnosis Primer" can also be obtained! These are mysterious soul cores sourced from the depths of Mythag's Black Pool, which can help Awakeners increase their level cap, up to level 80!
-The "D-Effect Zone" will periodically update the level content and rewards. After the current period ends, unclaimed rewards will no longer be obtainable, so Keepers should remember to complete and claim them on time~
-
-<Title:"Special Rules of the Zone">
-In the D-Effect Zone, there are unique restriction rules: the same Awakener and Posse, as well as the same Wheel of Destiny, cannot participate again. Keepers can flexibly choose their challenge team based on the initial Relic, monsters, and recommended levels.
-Level II alarm levels will have their challenge team's combat abilities affected by the D-Tide, and specific effects can be viewed in the level detail interface.
-After completing a challenge, if the Keeper finds a better team composition, they can use the "Reset" function to reset the challenge team for the corresponding level. Upon resetting, Awakeners, Posse, and Wheel of Destiny can re-enter, but the Training Points acquired from that level will be deducted (not affecting the reward status).
-When Keepers repeatedly challenge the same wave's level, they must perform a reset first before proceeding with the challenge. This means that in each wave, a Keeper can obtain Training Points from only one level, and cannot collect it again.
-In the "D-Effect Zone," one assistance can be used. The assistance Awakener and Wheel of Destiny will not be affected by the restriction rules; resetting a challenge team with assistance Awakener will also return one assistance chance.
-
-<Title:"Leaderboard">
-You can now check the current and previous Training Points leaderboards, as well as other Keepers' completion information in the D-Effect Zone, providing reference information for Keepers.
-The leaderboard will display the highest Training Points and corresponding completion information for this period; resetting will not affect rankings, nor will it impact the display of completion team information.
-]]
   },
   LanguageConfig_AbyssChallengeRuleTitle_CN = {Text = "Rules"},
   LanguageConfig_AbyssChallengeScore_CN = {
@@ -108,7 +84,7 @@ The leaderboard will display the highest Training Points and corresponding compl
   LanguageConfig_AbyssChallengeStageClearance_CN = {Text = "Clear {s1}"},
   LanguageConfig_AbyssChallengeTipsTitle_CN = {Text = "Rules"},
   LanguageConfig_AbyssChallengeTipsV2_CN = {
-    Text = "<Title:D-Effect Zone>\n\nThe D-Effect Zone is a high-difficulty gameplay system. Keepers need to flexibly assemble multiple challenge lineups to earn as many Training Points as possible and obtain more rewards.\n\n<Title:Basic Rules>\n\nThe D-Effect Zone is divided into 5 waves, each containing stages of varying difficulty levels.\nAfter clearing a stage, you can obtain the corresponding number of Training Points, which can be viewed in the stage details screen.\nOnce Training Points reach the specified requirements, in addition to claiming Silver Offering and Black Offering, you can also obtain the rare materials Gnosis Primer and Refined Gnosis Primer! These are mysterious Dream Cores produced from the Black Pool deep beneath Mythag, capable of raising an Awakener's level cap by up to level 90!\nThe D-Effect Zone periodically updates its stage content and rewards—generally once every 14 days. After the current period ends, any ongoing challenges from the previous period will immediately conclude, and unclaimed rewards will no longer be obtainable. Keepers, remember to complete and claim rewards in time~\n\n<Title:Special Rules>\n\nThe D-Effect Zone has its own unique restriction rules: the same Awakener and Posse, or Wheels of Destiny with the same name, cannot be fielded more than once. Keepers can flexibly choose their lineup for each challenge based on the starting Relics, enemies, and recommended level.\nAfter completing a challenge, if a Keeper finds a better combination, they can use the Reset function to reset the challenge lineup for the corresponding stage. After resetting, Awakeners, Posses, and Wheels of Destiny can be fielded again, but the Training Points earned from clearing that stage will also be deducted (this does not affect reward status).\nYou can use Support 1 time in the D-Effect Zone. The Support Awakener and Wheel of Destiny are not subject to the restriction rules. When resetting a challenge lineup that includes a Support Awakener, 1 use of Support will also be returned.\nDuring a challenge, you may use an Emergency Gnosis to assist with clearing. Each use consumes 3 Emergency Gnosis. Challenges completed after using one will be specially marked, and Training Point rewards can still be claimed normally, but they will not count toward the leaderboard.\n\n<Title:Extra Challenge>\n\nAfter clearing any stage, you can unlock that stage's Extra Challenge and face a higher-difficulty test.\nExtra Challenges require a separately assembled challenge lineup and are also subject to restriction rules: the same Awakener and Posse, or Wheels of Destiny with the same name, cannot be fielded more than once. Support uses are shared with normal challenges (1 use total across all modes).\nClearing an Extra Challenge grants 5 Training Points, which count toward the current period's total Training Points, helping you claim more rewards and improve your leaderboard ranking.\nYou can use the Reset function to separately reset the Extra Challenge lineup or the normal challenge lineup.\nIf you reset the normal challenge lineup after clearing the Extra Challenge, the Extra Challenge lineup will become the new normal challenge lineup, the Extra Challenge progress will be cleared, and the Extra Challenge Training Points will be deducted.\n\n<Title:Leaderboard>\n\nYou can now view the Training Points leaderboard for the current and previous periods, as well as other Keepers' clear information in the D-Effect Zone, providing reference intel for Keepers.\nThe leaderboard displays the Training Points and clear information at the time the highest Training Points for the current period were achieved. Resets will not affect rankings or the display of clear lineup information.\nPlease note that Training Points earned by clearing challenges using an Emergency Gnosis will be specially marked and will not count toward the leaderboard."
+    Text = "<Title:D-Effect Zone>\n\nThe D-Effect Zone is a high-difficulty gameplay system. Keepers need to flexibly assemble multiple challenge lineups to earn as many Training Points as possible and obtain more rewards.\n\n<Title:Basic Rules>\n\nThe D-Effect Zone is divided into 5 waves, each containing stages of varying difficulty levels.\nAfter clearing a stage, you can obtain the corresponding number of Training Points, which can be viewed in the stage details screen.\nOnce Training Points reach the specified requirements, in addition to claiming Silver and Black Offering, you can also obtain the rare materials Gnosis Fragment, Gnosis Primer and Refined Gnosis Fragment! These are mysterious Gnosis produced from the Black Pool deep beneath Mythag, capable of raising an Awakener's level cap up to level 90!\nThe D-Effect Zone periodically updates its stage content and rewards—generally once every 14 days. After the current period ends, any ongoing challenges from the previous period will immediately conclude, and unclaimed rewards will no longer be obtainable. Keepers, remember to complete and claim rewards in time~\n\n<Title:Special Rules>\n\nThe D-Effect Zone has its own unique restriction rules: the same Awakener and Posse, or Wheels of Destiny with the same name, cannot be fielded more than once. Keepers can flexibly choose their lineup for each challenge based on the starting Relics, enemies, and recommended level.\nAfter completing a challenge, if a Keeper finds a better combination, they can use the Reset function to reset the challenge lineup for the corresponding stage. After resetting, Awakeners, Posses, and Wheels of Destiny can be fielded again, but the Training Points earned from clearing that stage will also be deducted (this does not affect reward status).\nYou can use Support 1 time in the D-Effect Zone. The Support Awakener and Wheel of Destiny are not subject to the restriction rules. When resetting a challenge lineup that includes a Support Awakener, 1 use of Support will also be returned.\nDuring a challenge, you may use an Emergency Gnosis to assist with clearing. Each use consumes 3 Emergency Gnosis. Challenges completed after using one will be specially marked, and Training Point rewards can still be claimed normally, but they will not count toward the leaderboard.\n\n<Title:Extra Challenge>\n\nAfter clearing any stage, you can unlock that stage's Extra Challenge and face a higher-difficulty test.\nExtra Challenges require a separately assembled challenge lineup and are also subject to restriction rules: the same Awakener and Posse, or Wheels of Destiny with the same name, cannot be fielded more than once. Support uses are shared with normal challenges (1 use total across all modes).\nClearing an Extra Challenge grants 5 Training Points, which count toward the current period's total Training Points, helping you claim more rewards and improve your leaderboard ranking.\nYou can use the Reset function to separately reset the Extra Challenge lineup or the normal challenge lineup.\nIf you reset the normal challenge lineup after clearing the Extra Challenge, the Extra Challenge lineup will become the new normal challenge lineup, the Extra Challenge progress will be cleared, and the Extra Challenge Training Points will be deducted.\n\n<Title:Leaderboard>\n\nYou can now view the Training Points leaderboard for the current and previous periods, as well as other Keepers' clear information in the D-Effect Zone, providing reference intel for Keepers.\nThe leaderboard displays the Training Points and clear information at the time the highest Training Points for the current period were achieved. Resets will not affect rankings or the display of clear lineup information.\nPlease note that Training Points earned by clearing challenges using an Emergency Gnosis will be specially marked and will not count toward the leaderboard."
   },
   LanguageConfig_AbyssChallengeTips_CN = {
     Text = "<Title:\"D-Effect Zone\">\n·The D-Effect Zone is a high-difficulty gameplay system. Keepers need to flexibly assemble multiple challenge lineups to earn as many Training Points as possible and obtain more rewards.\n\n<Title:\"Zone Basic Rules\">\n·The D-Effect Zone is divided into 5 waves, each containing stages of varying difficulty levels.\n·After clearing a stage, you can obtain the corresponding number of Training Points, which can be viewed in the stage details screen.\n·Once Training Points reach the specified requirements, in addition to claiming \"Silver\" and \"Black Offering\", you can also obtain the rare materials \"Gnosis Primer\" and \"Refined Gnosis Primer\"! These are mysterious Dream Cores produced from the Black Pool deep beneath Mythag, capable of raising an Awakener's level cap by up to level 90!\n·The \"D-Effect Zone\" periodically updates its stage content and rewards—generally once every 14 days. After the current period ends, unclaimed rewards will no longer be obtainable. Keepers, remember to complete and claim rewards in time~\n\n<Title:\"Zone Special Rules\">\n·The D-Effect Zone has its own unique restriction rules: the same Awakener and Posse, or Wheels of Destiny with the same name, cannot be fielded more than once. Keepers can flexibly choose their lineup for each challenge based on the starting Relics, enemies, and recommended level.\n·After completing a challenge, if a Keeper finds a better combination, they can use the \"Reset\" function to reset the challenge lineup for the corresponding stage. After resetting, Awakeners, Posses, and Wheels of Destiny can be fielded again, but the Training Points earned from clearing that stage will also be deducted (this does not affect reward status).\n·You can use Support 1 time in the \"D-Effect Zone\". The Support Awakener and Wheel of Destiny are not subject to the restriction rules. When resetting a challenge lineup that includes a Support Awakener, 1 use of Support will also be returned.\n\n<Title:\"Extra Challenge\">\n·After clearing any stage, you can unlock that stage's \"Extra Challenge\" and face a higher-difficulty test.\n·Extra Challenges require a separately assembled challenge lineup and are also subject to restriction rules: the same Awakener and Posse, or Wheels of Destiny with the same name, cannot be fielded more than once. Support uses are shared with normal challenges (1 use total across all modes).\n·Clearing an Extra Challenge grants 5 Training Points, which count toward the current period's total Training Points, helping you claim more rewards and improve your leaderboard ranking.\n·You can use the \"Reset\" function to separately reset the Extra Challenge lineup or the normal challenge lineup.\n·If you reset the normal challenge lineup after clearing the Extra Challenge, the Extra Challenge lineup will become the new normal challenge lineup, the Extra Challenge progress will be cleared, and the Extra Challenge Training Points will be deducted.\n\n<Title:\"Leaderboard\">\n·You can now view the Training Points leaderboard for the current and previous periods, as well as other Keepers' clear information in the D-Effect Zone, providing reference intel for Keepers.\n·The leaderboard displays the Training Points and clear information at the time the highest Training Points for the current period were achieved. Resets will not affect rankings or the display of clear lineup information."
@@ -184,10 +160,10 @@ The leaderboard will display the highest Training Points and corresponding compl
     Text = "<DayTime:Day {s1}>"
   },
   LanguageConfig_ActivityShopIsEnd_1_CN = {
-    Text = "{s1}d {s2}hrs remaining"
+    Text = "{s1}d {s2}h remaining"
   },
   LanguageConfig_ActivityShopIsEnd_2_CN = {
-    Text = "{s1}hrs {s2}min remaining"
+    Text = "{s1}h {s2}m remaining"
   },
   LanguageConfig_ActivitySignReceiveRewardTimeLabel_CN = {
     Text = "Remaining Awakenings:"
@@ -199,7 +175,7 @@ The leaderboard will display the highest Training Points and corresponding compl
     Text = "Start Trial"
   },
   LanguageConfig_ActivityTaskGroupOpenCountDownFormat_CN = {
-    Text = "Unlocking in {s1}days, {s2}hrs, and {s3}min"
+    Text = "Unlocking in {s1}d {s2}h {s3}m"
   },
   LanguageConfig_ActivityTaskTotalFinished_CN = {Text = "Complete"},
   LanguageConfig_ActivityTaskWeeklyTitle_CN = {
@@ -215,7 +191,9 @@ The leaderboard will display the highest Training Points and corresponding compl
   LanguageConfig_ActivityTimePermanent_CN = {Text = "Permanent"},
   LanguageConfig_ActorString_Sort_Ascend_CN = {Text = "▲ Low"},
   LanguageConfig_ActorString_Sort_Descend_CN = {Text = "▼ High"},
-  LanguageConfig_Actor_Skill_Upgrade_MaxLeve_CN = {Text = "Maxed"},
+  LanguageConfig_Actor_Skill_Upgrade_MaxLeve_CN = {
+    Text = "Level Maxed"
+  },
   LanguageConfig_AffixConnect_CN = {Text = "of"},
   LanguageConfig_AfterTheNth_CN = {
     Text = "After No. {s1}"
@@ -262,7 +240,7 @@ You can decompose a Covenant here; as decomposition is irreversible, please choo
   LanguageConfig_AlchemyDecomposeWrongResultTips_CN = {
     Text = "Incorrect answer. Please try again."
   },
-  LanguageConfig_AlchemyWorkshop_CN = {Text = "Alchemy"},
+  LanguageConfig_AlchemyWorkshop_CN = {Text = "Foundry"},
   LanguageConfig_AlertBossKilled_CN = {
     Text = "All avatars of the Primordial Vision have been eliminated; no further challenges can be made."
   },
@@ -277,7 +255,7 @@ You can decompose a Covenant here; as decomposition is irreversible, please choo
   },
   LanguageConfig_AlreadyGot_CN = {Text = "Acquired"},
   LanguageConfig_Aoerlagongminglianluo1_CN = {
-    Text = "Synthesize Offerings."
+    Text = "You may choose to compose a verse."
   },
   LanguageConfig_Aoerlagongminglianluo2_CN = {
     Text = "Upgrade an Imagery."
@@ -293,7 +271,7 @@ You can decompose a Covenant here; as decomposition is irreversible, please choo
   },
   LanguageConfig_AssistAwakerSortTypeTrinketCompletion_CN = {Text = "Completion"},
   LanguageConfig_AssistAwakerSortTypeWeaponPotency_CN = {
-    Text = "Wheel of Destiny Ascension Level"
+    Text = "WoD Ascension Rank"
   },
   LanguageConfig_AssistanceSystemIntroduction_CN = {
     Text = "Set 1 Awakener as support. Mutually followed Keepers can use your Support Awakener in Dissolution Ruins, Verboten Covenant, and Phantasmal Dive.\nEach successful investigation by another Keeper using your Support Awakener grants you Rose Scrip ×1000, up to 20 times daily.\nAfter receiving Support Awakener rewards 50 times, you must claim the rewards to continue receiving more."
@@ -402,7 +380,7 @@ Some events may have additional special combat assistance rules. Please refer to
     Text = "Awakener Preview"
   },
   LanguageConfig_AwakerRandomChestTipTitle_CN = {
-    Text = "Randomly Obtain an Awakener"
+    Text = "Random Awakener"
   },
   LanguageConfig_AwakerRandomSelectTitle_CN = {
     Text = "Random Awakener"
@@ -411,7 +389,7 @@ Some events may have additional special combat assistance rules. Please refer to
     Text = "Click on an Awakener to view details"
   },
   LanguageConfig_AwakerSelectTitle_CN = {
-    Text = "Choose Awakener"
+    Text = "Select Awakener"
   },
   LanguageConfig_AwakerSelectUseDetailTips_CN = {
     Text = "Long press an Awakener to view details"
@@ -528,13 +506,13 @@ Complete various tasks in "Daily Drills" and "Weekly Trails" to raise your Topic
     Text = "New Topic Unlocked"
   },
   LanguageConfig_BPOpenPreviewTxt_CN = {
-    Text = "New Curriculum in {s1}d {s2}hrs"
+    Text = "New Curriculum in {s1}d {s2}h"
   },
   LanguageConfig_BPRuleTxt2_CN = {
     Text = "\n\n<Title:[Special Curriculum]>\nThis Special Curriculum runs from {s1} to {s2} (GMT+8). Complete tasks to earn 2× Topic EXP and accelerate your progress."
   },
   LanguageConfig_BPRuleTxt_CN = {
-    Text = "<Title:[Topic Categories]>\nFor each issue, Basic Topics are unlocked by default. Keepers can also unlock Advanced Topics to earn a wider variety of rewards.\nStandard issues last for 28 days. Occasionally, Mythag opens Special Topics with shorter durations; during these events, Topic EXP is doubled to help Keepers complete the Topic faster!\n<Blue:Standard Topics (28 Days):>\nUnlocking \"Advanced Topics\" requires Silver Prime ×680 (you immediately receive Silver ×680).\nUnlocking \"Premium Topics\" requires Silver Prime ×1280 (you immediately receive Silver ×1460).\nUpgrading from \"Advanced\" to \"Premium\" requires Silver Prime ×780 (you immediately receive Silver ×780).\n<Blue:Special Topics:>\nTopic EXP gained during the period is doubled.\nUnlocking \"Advanced Topics\" requires Silver Prime ×680 (you immediately receive Silver ×680).\nUnlocking \"Premium Topics\" requires Silver Prime ×980 (you immediately receive Silver ×1070).\nUpgrading from \"Advanced\" to \"Premium\" requires Silver Prime ×390 (you immediately receive Silver ×390).\n<Title:[Premium Topic Privileges]>\nUnlocking \"Premium Topics\" grants specific privileges for the duration of the current issue:\nDuring this Curriculum Season, Basic Active Ions Rewards (Reality Verges, Pure Cores, Silvers, EXP) are tripled. (If you completed Daily Drills before purchasing Premium, the 3× bonus rewards are granted retroactively).\nYou can use \"Time Reversal\" in battles to return to previous turns.\nYou temporarily unlock all cards in \"Traphase.\"\n<Title:[Topic Levels]>\nKeepers gain Topic EXP by completing Topic Tasks to increase their Topic Level and claim rewards.\nDaily Drills refresh at 09:00, and Weekly Trials refresh every Monday at 09:00 (GMT+8).\nAfter reaching Level 50, you will receive an extra reward for every subsequent Level increase."
+    Text = "<Title:[Topic Categories]>\nFor each issue, Basic Topics are unlocked by default. Keepers can also unlock Advanced Topics to earn a wider variety of rewards.\nStandard issues last for 28 days. Occasionally, Mythag opens Special Topics with shorter durations; during these events, Topic EXP is doubled to help Keepers complete the Topic faster!\n<Blue:Standard Topics (28 Days):>\nUnlocking \"Advanced Topics\" requires Silver Prime ×680 (you immediately receive Silver ×680).\nUnlocking \"Premium Topics\" requires Silver Prime ×1280 (you immediately receive Silver ×1460).\nUpgrading from \"Advanced\" to \"Premium\" requires Silver Prime ×780 (you immediately receive Silver ×780).\n<Blue:Special Topics:>\nTopic EXP gained during the period is doubled.\nUnlocking \"Advanced Topics\" requires Silver Prime ×680 (you immediately receive Silver ×680).\nUnlocking \"Premium Topics\" requires Silver Prime ×980 (you immediately receive Silver ×1070).\nUpgrading from \"Advanced\" to \"Premium\" requires Silver Prime ×390 (you immediately receive Silver ×390).\n<Title:[Premium Topic Privileges]>\nUnlocking \"Premium Topics\" grants specific privileges for the duration of the current issue:\nDuring this Curriculum Season, Basic Active Ions Rewards (Reality Verges, Pure Cores, Silvers, EXP) are tripled. (If you completed Daily Drills before purchasing Premium, the 3× bonus rewards are granted retroactively).\nYou can use \"Time Reversal\" in battles to return to previous turns for an unlimited amount of times.\nYou temporarily unlock all cards in \"Traphase.\"\n<Title:[Topic Levels]>\nKeepers gain Topic EXP by completing Topic Tasks to increase their Topic Level and claim rewards.\nDaily Drills refresh at 09:00, and Weekly Trials refresh every Monday at 09:00 (GMT+8).\nAfter reaching Level 50, you will receive an extra reward for every subsequent Level increase."
   },
   LanguageConfig_BPSingleChooseTitle_CN = {
     Text = "Please select rewards"
@@ -589,6 +567,12 @@ The Awakener itself will be returned as different items depending on its source.
   LanguageConfig_BacktrackCannotSkipTips_CN = {
     Text = "In investigation. Cannot switch."
   },
+  LanguageConfig_BacktrackDailyFreeTimesTips_CN = {
+    Text = "Daily Free Attempts {s1}/{s2}"
+  },
+  LanguageConfig_BacktrackMoreTimesBtn_CN = {
+    Text = "More Attempts"
+  },
   LanguageConfig_BacktrackRedirectHint_CN = {
     Text = "Go to Unlock"
   },
@@ -602,13 +586,13 @@ The Awakener itself will be returned as different items depending on its source.
     Text = "The Reset feature will be disabled after {s1}."
   },
   LanguageConfig_BacktrackTips1_CN = {
-    Text = "Special Awakeners can only perform \"Development Reset.\""
+    Text = "Special Awakeners are only available for \"Development Reset.\""
   },
   LanguageConfig_BacktrackTips2_CN = {
     Text = "After 'Development Reset' or 'Enlightenment Reset', you can no longer perform 'Genesis Return'."
   },
   LanguageConfig_BacktrackTips3_CN = {
-    Text = "Special Awakeners cannot perform \"Genesis Return.\""
+    Text = "Special Awakeners are not available for \"Genesis Return.\""
   },
   LanguageConfig_BacktrackWeapon_Rules_CN = {
     Text = [[
@@ -669,10 +653,10 @@ The following items can be used in the Inventory interface.
     Text = "Increase Tentacle DMG"
   },
   LanguageConfig_BattlePassLeftTimeLess_CN = {
-    Text = "{s1}hrs {s2}min"
+    Text = "{s1}h {s2}m"
   },
   LanguageConfig_BattlePassLeftTimeMore_CN = {
-    Text = "{s1}d {s2}hrs"
+    Text = "{s1}d {s2}h"
   },
   LanguageConfig_BattlePassLevel_CN = {Text = "Level %d"},
   LanguageConfig_BattleSchoolEffectTipsTitle_CN = {
@@ -731,13 +715,13 @@ The following items can be used in the Inventory interface.
     Text = "Select Command Card"
   },
   LanguageConfig_Battle_Cooldown_CN = {
-    Text = "In Cooldown"
+    Text = "On Cooldown..."
   },
   LanguageConfig_Battle_DeathResist_CN = {
     Text = "Death Resistance"
   },
   LanguageConfig_Battle_Defeated_Title_CHN_CN = {
-    Text = "Battle Failed"
+    Text = "You Lost..."
   },
   LanguageConfig_Battle_DisCardGroup_Str_CN = {
     Text = "Discard Pile ({s1})"
@@ -776,7 +760,7 @@ The following items can be used in the Inventory interface.
   },
   LanguageConfig_Battle_ResonanceBuff_Str_CN = {Text = "Resonance"},
   LanguageConfig_Battle_State_Layer_CN = {
-    Text = "{s1} Stacks"
+    Text = "{s1} <plural value=\"{s1}\" singular=\"stack\" plural=\"stacks\">"
   },
   LanguageConfig_Battle_Str_DeathResist_CN = {
     Text = "Death Resistance!"
@@ -784,7 +768,7 @@ The following items can be used in the Inventory interface.
   LanguageConfig_Battle_Str_Round_CN = {Text = "Turn"},
   LanguageConfig_Battle_Strengthen_Str_CN = {Text = "Enhance"},
   LanguageConfig_Battle_Threat_Save_CN = {Text = "Safe"},
-  LanguageConfig_Battle_Threat_Unknown_CN = {Text = "Unknown"},
+  LanguageConfig_Battle_Threat_Unknown_CN = {Text = "???"},
   LanguageConfig_Battle_Tips_BeDamageInfo_CN = {
     Text = "The total incoming DMG from all enemies this turn. Gain Shield to block the DMG."
   },
@@ -874,7 +858,7 @@ Whenever an enemy dies, tentacle DMG is permanently increased.]]
     Text = "Select Command Card"
   },
   LanguageConfig_Battle_Win_SelectRelic_CN = {Text = "Relic"},
-  LanguageConfig_Battle_Win_Title_CHN_CN = {Text = "Victory"},
+  LanguageConfig_Battle_Win_Title_CHN_CN = {Text = "Victory!"},
   LanguageConfig_Battle_expect_Str_hurt_CN = {
     Text = "Monster Turn DMG"
   },
@@ -944,7 +928,7 @@ Whenever an enemy dies, tentacle DMG is permanently increased.]]
     Text = "End Pointer Bonus"
   },
   LanguageConfig_BonusAffix_ThaisActivity_CN = {
-    Text = "Greed Bonus"
+    Text = "Desire Bonus"
   },
   LanguageConfig_BonusAffix_TuluActivity_CN = {
     Text = "Thoughts Bonus"
@@ -953,7 +937,7 @@ Whenever an enemy dies, tentacle DMG is permanently increased.]]
     Text = "Treasure Bonus"
   },
   LanguageConfig_BonusCardAwardText_CN = {
-    Text = "Greed Bonus"
+    Text = "Desire Bonus"
   },
   LanguageConfig_BonusCardRateText_CN = {
     Text = "\"Seed of Abundance\" drop rate buff: <NetworkDelayGreen:{s1}>"
@@ -995,7 +979,7 @@ SR Wheel of Destiny "Serene Truth": Ascension 0/1/2/3 or above, bonus 20%/30%/40
   },
   LanguageConfig_BonusRuleContent_CastorActivity_CN = {
     Text = [[
-1. Keepers owning specific Awakeners or Wheels of Destiny (deployment not required) gain additional drop bonuses for "Common Sense Textbook," "Mathematics Textbook," and "Literature Textbook" in "Soaring Through the Azure Sky" stage mission rewards (including Reenact). Specific bonuses are as follows:
+1. Keepers owning specific Awakeners or Wheels of Destiny (deployment not required) gain additional drop bonuses for "General Studies Textbook," "Mathematics Textbook," and "Literature Textbook" in "Soaring Through the Azure Sky" stage mission rewards (including Reenact). Specific bonuses are as follows:
 Awakener "Castor": Enlighten 0/1/2/3 or above, bonus 20%/30%/40%/50%.
 SSR Wheel of Destiny "Unbearable Freedom": Ascension 0/1/2/3 or above, bonus 20%/30%/40%/50%.
 SR Wheel of Destiny "Lone Feather": Ascension 0/1/2/3 or above, bonus 20%/30%/40%/50%.
@@ -1019,10 +1003,18 @@ SR Wheel of Destiny "Witch's Wide-brimmed Hat": Ascension 0/1/2/3 or above, bonu
   },
   LanguageConfig_BonusRuleContent_DoresainActivity_CN = {
     Text = [[
-1. Keepers owning specific Awakeners or Wheels of Destiny (deployment not required) gain additional drop bonuses for "Rotten Phalanges" in "Soulfeast" stage mission rewards (including Reenact). Specific bonuses are as follows:
+1. Keepers owning specific Awakeners or Wheels of Destiny (deployment not required) gain additional drop bonuses for "Rotten Phalanges" in "Soulsfeast" stage mission rewards (including Reenact). Specific bonuses are as follows:
 Awakener "Doresain": Enlighten 0/1/2/3 or above, bonus 20%/30%/40%/50%.
 SSR Wheel of Destiny "Kiss of Repose": Ascension 0/1/2/3 or above, bonus 20%/30%/40%/50%.
 SR Wheel of Destiny "Macabre Delicacies": Ascension 0/1/2/3 or above, bonus 20%/30%/40%/50%.
+2. "Event Bonuses" from different Awakeners or Wheels of Destiny are calculated cumulatively.]]
+  },
+  LanguageConfig_BonusRuleContent_GenesisOgierActivity_CN = {
+    Text = [[
+1. Keepers who own specific Awakeners or Wheels of Destiny (not required to be deployed) can earn additional drop bonuses for "Medal of Old" in "Quest for the Grail" stage mission rewards. The specific bonuses are as follows:
+Awakener "Ogier: Oathbound": Enlighten 0/1/2/3 or above, bonus 20%/30%/40%/50%.
+SSR Wheel of Destiny "Ever Sunward": Ascension 0/1/2/3 or above, bonus 20%/30%/40%/50%.
+SR Wheel of Destiny "Shadowed by the Past": Ascension 0/1/2/3 or above, bonus 20%/30%/40%/50%.
 2. "Event Bonuses" from different Awakeners or Wheels of Destiny are calculated cumulatively.]]
   },
   LanguageConfig_BonusRuleContent_GenesisTinctActivity_CN = {
@@ -1215,6 +1207,17 @@ SSR Wheel of Destiny "Hymn of the Sovereign": Ascension 0/1/2/3 or above, bonus 
 SR Wheel of Destiny "Blue Stone Throne": Ascension 0/1/2/3 or above, bonus 20%/30%/40%/50%.
 2. "Event Bonuses" from different Awakeners or Wheels of Destiny are calculated cumulatively.]]
   },
+  LanguageConfig_BonusRuleContent_TuluGodkingActivity_CN = {
+    Text = "1,Keepers who possess a specific Awakener or Wheel of Destiny (no deployment required) can receive additional drop bonuses for the \"Temporary Text\" in the Stage task rewards for \"Temporary Text.\" The specific bonuses are as follows:\n·Awakener \"Tulu: Godking\": Enlighten 0/1/2/3 and above, bonus 20%/30%/40%/50%.\n·SSR Wheel of Destiny \"Temporary Text\": Ascension 0/1/2/3 and above, bonus 20%/30%/40%/50%.\n·SR Wheel of Destiny \"Temporary Text\": Ascension 0/1/2/3 and above, bonus 20%/30%/40%/50%.\n2,Activity bonuses from different Awakeners or Wheels of Destiny are calculated cumulatively."
+  },
+  LanguageConfig_BonusRuleContent_VivianActivity_CN = {
+    Text = [[
+1. Keepers owning specific Awakeners or Wheels of Destiny (deployment not required) gain additional drop bonuses for "Dire Toad Token," "Pale Toad Token," and "Toad Belle Token" in "Murder Mystery Night" stage mission rewards (including Reenact). Specific bonuses are as follows:
+Awakener "Vivian": Enlighten 0/1/2/3 or above, bonus 20%/30%/40%/50%.
+SSR Wheel of Destiny "The Seer's Riddle": Ascension 0/1/2/3 or above, bonus 20%/30%/40%/50%.
+SR Wheel of Destiny "She and Her Tree Hole": Ascension 0/1/2/3 or above, bonus 20%/30%/40%/50%.
+2. "Event Bonuses" from different Awakeners or Wheels of Destiny are calculated cumulatively.]]
+  },
   LanguageConfig_BonusRuleContent_WandaActivity_CN = {
     Text = [[
 1. Keepers owning specific Awakeners or Wheels of Destiny (deployment not required) gain additional drop bonuses for "Original Tibia," "Tornoceras," and "Spiral Ruins" in "Feast of Flames" stage mission rewards (including Reenact). Specific bonuses are as follows:
@@ -1285,7 +1288,9 @@ SR Wheel of Destiny "Magnolia's Lure": Ascension 0/1/2/3 or above, bonus 20%/30%
   LanguageConfig_BoutBloodSkillMaxTimesTips_CN = {
     Text = "The Crimson Furnace cannot be used again this turn"
   },
-  LanguageConfig_BpRewardSourceName_CN = {Text = "Premium"},
+  LanguageConfig_BpRewardSourceName_CN = {
+    Text = "Premium Topics"
+  },
   LanguageConfig_BpUnPurchaseLevelClickTips_CN = {
     Text = "Cannot purchase levels now"
   },
@@ -1294,10 +1299,10 @@ SR Wheel of Destiny "Magnolia's Lure": Ascension 0/1/2/3 or above, bonus 20%/30%
   LanguageConfig_BreakThroughCondition_3_CN = {Text = "<Gray:III>"},
   LanguageConfig_BreakThrough_Btn_Str_CN = {Text = "Edify"},
   LanguageConfig_BreakThrough_Completed_Deblock_Skill_Str_CN = {
-    Text = "New Skill Can Be Activated"
+    Text = "New Skill Available"
   },
   LanguageConfig_BreakThrough_Completed_Title_Str_CN = {
-    Text = "Edification Done"
+    Text = "Successfully Edified"
   },
   LanguageConfig_BreakThrough_Detail_Btn_Str_CN = {Text = "Edify"},
   LanguageConfig_BreakThrough_Detail_Deblock_Skill_Str_CN = {
@@ -1313,7 +1318,7 @@ SR Wheel of Destiny "Magnolia's Lure": Ascension 0/1/2/3 or above, bonus 20%/30%
   LanguageConfig_BreakThrough_Preview_Btn_Str_CN = {Text = "Claim"},
   LanguageConfig_BreakThrough_Preview_Completed_Tips_CN = {Text = "Edified"},
   LanguageConfig_BreakThrough_Preview_Completed_Tips_Str_CN = {
-    Text = "Reward Claimed"
+    Text = "Rewards Claimed"
   },
   LanguageConfig_BreakThrough_Preview_Item_Str_CN = {Text = "Materials"},
   LanguageConfig_BreakThrough_Preview_Not_Completed_Tips_CN = {
@@ -1352,7 +1357,7 @@ SR Wheel of Destiny "Magnolia's Lure": Ascension 0/1/2/3 or above, bonus 20%/30%
     Text = "Purchase Silver"
   },
   LanguageConfig_C05AFNotUseCard_CN = {
-    Text = "Insufficient Black Sigil"
+    Text = "Insufficient Black Sigils"
   },
   LanguageConfig_C15AFNotUseCard_CN = {
     Text = "Insufficient Keyflare"
@@ -1366,9 +1371,11 @@ SR Wheel of Destiny "Magnolia's Lure": Ascension 0/1/2/3 or above, bonus 20%/30%
   LanguageConfig_CancelAutoBattle_CN = {
     Text = "Auto-Battle has been canceled"
   },
-  LanguageConfig_CancelSelectAllAwaker_CN = {Text = "Cancel All"},
+  LanguageConfig_CancelSelectAllAwaker_CN = {
+    Text = "Deselect All"
+  },
   LanguageConfig_CanceledText_CN = {Text = "Cancelled"},
-  LanguageConfig_CardString_01_CN = {Text = "Damage"},
+  LanguageConfig_CardString_01_CN = {Text = "DMG"},
   LanguageConfig_CardString_02_CN = {Text = "Ability"},
   LanguageConfig_CardString_03_CN = {Text = "State"},
   LanguageConfig_CardString_04_CN = {Text = "Skill"},
@@ -1382,7 +1389,7 @@ Once played, this card will be permanently removed from the deck.]]
   LanguageConfig_CardTip_Innate_CN = {
     Text = [[
 <CardTip:Innate>
-At the start of the battle, this card appears in your hand.]]
+At battle start, this card appears in your hand.]]
   },
   LanguageConfig_CardTip_Metallicize_CN = {
     Text = [[
@@ -1461,6 +1468,9 @@ At the end of each turn, gain Shield equal to the current number of Fortify stac
   LanguageConfig_Card_Select_Discard_Tips2_CN = {
     Text = "Choose 2 Cards to Discard"
   },
+  LanguageConfig_Card_Select_Exhaust_CN = {
+    Text = "Choose a card to put into the Cauldron as an ingredient."
+  },
   LanguageConfig_Card_Select_Get_Tips1_CN = {
     Text = "Choose 1 card to add to your hand"
   },
@@ -1490,6 +1500,9 @@ At the end of each turn, gain Shield equal to the current number of Fortify stac
   },
   LanguageConfig_Card_Select_Get_Tips3_CN = {
     Text = "Choose 3 cards to add to your hand"
+  },
+  LanguageConfig_Card_Select_Get_TipsMingWen_CN = {
+    Text = "Choose 1 \"Glyph\" to add to your hand, grant it \"Retain\", and set its cost to 0."
   },
   LanguageConfig_Card_Select_Get_Tips_Caroboo_CN = {
     Text = "Coins or chocolates? Let's see if you've got the eyes for it!"
@@ -1537,10 +1550,13 @@ At the end of each turn, gain Shield equal to the current number of Fortify stac
     Text = "Choose 1 card to add to your hand and place the rest in the Discard Pile."
   },
   LanguageConfig_Card_Select_Get_Tipslaxiang_CN = {
-    Text = "Choose 1 card in hand, making its Arithmetica Cost 0,"
+    Text = "Choose 1 card in hand, making its Arithmetica Cost 0."
   },
   LanguageConfig_Card_Select_Get_Tipslengcai_CN = {
     Text = "Choose 1 wondrous Relic."
+  },
+  LanguageConfig_Card_Select_Get_Tipslianyao_CN = {
+    Text = "Choose 1 Potion ingredient to add to the Cauldron."
   },
   LanguageConfig_Card_Select_Get_Tipspikeman1_CN = {
     Text = "Choose 1 card to add to your hand, and grant it \"Exhaust\" and \"Retain\"."
@@ -1565,6 +1581,9 @@ At the end of each turn, gain Shield equal to the current number of Fortify stac
   },
   LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN = {
     Text = "Choose 1 Blessing and twist it into a Curse"
+  },
+  LanguageConfig_Card_Select_Get_Unit7Resonance_CN = {
+    Text = "Consume Inscriptions to choose and rally a faction."
   },
   LanguageConfig_Card_Select_Get_tawil_CN = {
     Text = "Choose 3 Command Cards to Exhaust"
@@ -1710,7 +1729,7 @@ The Arithmetica cost of Command Cards becomes 0.]]
   LanguageConfig_Card_Tip_Innate_CN = {
     Text = [[
 <CardTip:Innate>
-At the start of the battle, this card appears in your hand.]]
+At battle start, this card appears in your hand.]]
   },
   LanguageConfig_Card_Tip_LifeSteal_CN = {
     Text = [[
@@ -1730,7 +1749,7 @@ At turn end, gain Shield equal to the current number of Guard stacks. Each time 
   LanguageConfig_Card_Tip_NoDiscard_CN = {
     Text = [[
 <CardTip:Retain>
-Cards with Retain are not discarded at the end of the turn.]]
+Cards with Retain are not discarded at turn end.]]
   },
   LanguageConfig_Card_Tip_Regenerate_CN = {
     Text = [[
@@ -1845,7 +1864,7 @@ Consume 1 Caro Embryo from your hand to trigger an additional effect.]]
 Complete the corresponding Investigation Operation;
 Use the designated amount of "Reality Verge" to unlock.
 2. During Limited Time Multiverse Link events, they can be unlocked for free without consuming "Reality Verge." Investigation Progress will be preserved after the event ends.
-3. Complete Multiverse Link Investigations for the first time to get a Pure Core.]]
+3. Clear Multiverse Link Investigations for the first time to get a Pure Core.]]
   },
   LanguageConfig_CollaborationSubplotTipsTitle_CN = {Text = "Rules"},
   LanguageConfig_CollectionBoxCollectCountdown_CN = {
@@ -1931,7 +1950,7 @@ After unlocking, it can be set as the dormitory background.]]
   LanguageConfig_CommonReceive_CN = {Text = "Claim"},
   LanguageConfig_CommonTabAll_CN = {Text = "All"},
   LanguageConfig_CommonTipsOwnedText_CN = {
-    Text = "Currently Owned: {s1}"
+    Text = "In Possession: {s1}"
   },
   LanguageConfig_Common_Button_Confirm_CN = {Text = "Confirm"},
   LanguageConfig_CommonlyAssistCount_CN = {
@@ -1955,7 +1974,7 @@ After unlocking, it can be set as the dormitory background.]]
     Text = "Material Synthesis"
   },
   LanguageConfig_CompositeRemainTips_CN = {
-    Text = "Remaining syntheses: <color=#ffffff>{s1}</color>"
+    Text = "Remaining Syntheses: <color=#ffffff>{s1}</color>"
   },
   LanguageConfig_ComsumeSet_CN = {Text = "Settings"},
   LanguageConfig_ConductPasswordBattle1_CN = {
@@ -2029,7 +2048,7 @@ After unlocking, it can be set as the dormitory background.]]
   LanguageConfig_CopySettleUncleared_CN = {Text = "None"},
   LanguageConfig_CopySweepBtnText_CN = {Text = "Reenact"},
   LanguageConfig_Copy_Lock_CN = {
-    Text = "{s1} reaches {s2} to unlock {s3}."
+    Text = "Unlock {s3} when {s1} reaches {s2}"
   },
   LanguageConfig_Copy_Recommend_Level_CN = {
     Text = "Rec. Level:"
@@ -2038,7 +2057,7 @@ After unlocking, it can be set as the dormitory background.]]
     Text = "Rec. Realm:"
   },
   LanguageConfig_CosmeticsRandChestRateText_CN = {
-    Text = "<Title: Probability>\n1. Each use grants:\n  - 10% chance: \"Formless One's Voucher\" (exclusive avatar & Traphase emote)\n  - 90% chance: Limited avatars/emotes from past Premium Topics & Traphase seasons\n\n2. All exclusive items have equal 10% drop rates. See \"Exclusive Avatar and Traphase Emote List\" below.\n\n3. Availability timeline:\n  - Premium Topic items: Added to drops ~1 year after Curriculum ends\n  - Traphase season items: Added immediately after season ends\n\n4. Past-limited items share 90% probability:\n  - Includes \"Formless One's Invitation\"\n  - When no other past-limited items exist, \"Formless One's Invitation\" occupies full 90%\n\n5. Duplicate conversion:\n  - Owned items → 1 \"Formless One's Invitation\"\n  - Collect Invitations to redeem any unobtained item from \"Formless One's Gift Card\"\n\n<Title: Exclusive Avatar and Combat Emote List>\n1. Exclusive Avatars:\n  - By the Silver Key: [Alva, Goliath, Uvhash, Casiah, Czort, Dexter, Sylvia, William]\n\n2. Exclusive Traphase Emotes:\n  - Crazy Mythag: [Uvhash: Gimme, Brown: Confused, Helot: Kill!]\n  - Easy Mythag: [Sylvia: Tea Time, Czort: Night Owl, Ogier: Salute, Lotan: Bro!, Ramona: Facepalm, Doll: Battery Low]\n  - Traphase Comm: Keeper: Me?\n  - Wisdom Mythag: [Goliath: Strong, Leigh: Tears, Nautila: Eh?, Jenkin: Pondering, Agrippa: Stare, Caecus: Grudge]\n  - Little Mythag: Jenkin: Bleh"
+    Text = "<Title:Probability>\n1. Each use grants:\n  - 10% chance: \"Formless One's Voucher\" (exclusive avatar & Traphase emote)\n  - 90% chance: Limited avatars/emotes from past Premium Topics & Traphase seasons\n\n2. All exclusive items have equal 10% drop rates. See \"Exclusive Avatar and Traphase Emote List\" below.\n\n3. Availability timeline:\n  - Premium Topic items: Added to drops ~1 year after Curriculum ends\n  - Traphase season items: Added immediately after season ends\n\n4. Past-limited items share 90% probability:\n  - Includes \"Formless One's Invitation\"\n  - When no other past-limited items exist, \"Formless One's Invitation\" occupies full 90%\n\n5. Duplicate conversion:\n  - Owned items → 1 \"Formless One's Invitation\"\n  - Collect Invitations to redeem any unobtained item from \"Formless One's Gift Card\"\n\n<Title:Exclusive Avatar and Combat Emote List>\n1. Exclusive Avatars:\n  - By the Silver Key: [Alva, Goliath, Uvhash, Casiah, Czort, Dexter, Sylvia, William]\n\n2. Exclusive Traphase Emotes:\n  - Crazy Mythag: [Uvhash: Gimme, Brown: Confused, Helot: Kill!]\n  - Easy Mythag: [Sylvia: Tea Time, Czort: Night Owl, Ogier: Salute, Lotan: Bro!, Ramona: Facepalm, Doll: Battery Low]\n  - Traphase Comm: Keeper: Me?\n  - Wisdom Mythag: [Goliath: Strong, Leigh: Tears, Nautila: Eh?, Jenkin: Pondering, Agrippa: Stare, Caecus: Grudge]\n  - Little Mythag: Jenkin: Bleh"
   },
   LanguageConfig_CosmeticsRandChestRateTitle_CN = {
     Text = "Probability Description"
@@ -2064,6 +2083,8 @@ After unlocking, it can be set as the dormitory background.]]
   LanguageConfig_CurrencyNotEnoughTitle_CN = {
     Text = "Insufficient Silver Prime"
   },
+  LanguageConfig_CurrencyUnitWan_CN = {Text = "10K"},
+  LanguageConfig_CurrencyUnitYi_CN = {Text = "100M"},
   LanguageConfig_CurrentLevelFavorability_1_CN = {
     Text = "(Current: {s1})"
   },
@@ -2148,7 +2169,7 @@ Phantasmal Dive: Madness: D-jewel * 900
   },
   LanguageConfig_DailyChallengeAwardIllustrateTitle_CN = {Text = "Rules"},
   LanguageConfig_DailyChallengeAwardPreviewTitle_CN = {
-    Text = "Reward Preview"
+    Text = "Rewards Preview"
   },
   LanguageConfig_DailyChallengeAwardSendTimeText_CN = {
     Text = "Rewards will be sent to your mailbox the next day at %s."
@@ -2167,18 +2188,16 @@ Phantasmal Dive: Madness: D-jewel * 900
   },
   LanguageConfig_DailyChallengeClearButton_CN = {Text = "Clear"},
   LanguageConfig_DailyChallengeCountdown_Hour_CN = {
-    Text = "Weekly Trial Rewards Reset: {s1}d {s2}hrs"
+    Text = "Weekly Trial Rewards Reset: {s1}d {s2}h"
   },
   LanguageConfig_DailyChallengeCountdown_Minute_CN = {
-    Text = "Weekly Trial Rewards Reset: {s1}hrs {s2}min"
+    Text = "Weekly Trial Rewards Reset: {s1}h {s2}m"
   },
   LanguageConfig_DailyChallengeCountdown_Week_CN = {
     Text = "Weekly Ranking Reset: {s1}"
   },
   LanguageConfig_DailyChallengeDimension_CN = {Text = "Pure Ultra"},
-  LanguageConfig_DailyChallengeEmptyTips_CN = {
-    Text = "No records available"
-  },
+  LanguageConfig_DailyChallengeEmptyTips_CN = {Text = "No Records"},
   LanguageConfig_DailyChallengeEnterButtonGreyTips_CN = {
     Text = "Please select a Resonance challenge item."
   },
@@ -2209,12 +2228,12 @@ If Rec. Level is higher than (your Keeper Level -20), successful challenges will
     Text = "({s1})\"{s2}\": {s3}"
   },
   LanguageConfig_DailyChallengeInstructionsV2_CN = {
-    Text = "<Title:[Phantasmal Dive]>\nInitial Relics and Stage Relics refresh every Monday at 9:00 AM (GMT+8).\nEach challenge randomly enters a unique scenario.\n<Title:[Deep Dive EXP]>\nWhen \"Keeper Level\" aligns with the Stage's recommended level, completing the challenge fulfills Deep Dive Achievements and grants \"Deep Dive EXP\".\n\"Challenge Journey\": Earn base Deep Dive EXP when the challenge difficulty's \"Recommended Level\" exceeds \"Keeper Level\" - 40.\n\"Transcendence Journey\": Warn additional base Deep Dive EXP when the challenge difficulty's \"Recommended Level\" exceeds \"Keeper Level\" - 20.\n<Title:[Deep Dive Level]>\nUpon reaching sufficient Deep Dive EXP, Deep Dive Level increases. Each level up grants abundant rewards.\n<Title:[Season Update]>\nSeason typically resets every 28 days.\nInvestigation scores are calculated upon completion. Each season records the highest investigation score for rankings. Repeated attempts can improve scores. Identical scores result in tied rankings.\nAt season end, rankings are finalized and rewards delivered via mail. Access ranking rewards through \"Leaderboard\" —\"Rewards\".\nEach season features Seasonal Quests. Completing them grants abundant rewards. Quests reset at season end.\n<Title: [Seasonal Awakener Enhancement]>\nEach season, two random Awakeners per Realm become frenzied during Phantasmal Dive, increasing CON, ATK, and DEF by 50%.\n<Title: [Investigation Score]>\nInvestigation scores combine the Stage's base difficulty score with completed scoring items. Higher difficulty yields higher base scores.\nScoring items:\n1. \"Sandglass\": The initial round count is 50, with an additional 20 points for each remaining round.\n2. \"Abyss Summon\": When 1 / 2 / 3 / 4 enhanced Awakeners are deployed, earn 250 / 500 / 750 / 1000 points.\n3. \"Timely Rescue\": Each time 1 Emergency Gnosis is used, the investigation score -20%, with multiple triggers multiplying the reduction.\n4. \"Phantasmal Pioneer\": Earn 500 points for the first play of each day."
+    Text = "<Title:[Phantasmal Dive]>\nInitial Relics and Stage Relics refresh every Monday at 9:00 AM (GMT+8).\nEach challenge randomly enters a unique scenario.\n<Title:[Deep Dive EXP]>\nWhen \"Keeper Level\" aligns with the Stage's recommended level, completing the challenge fulfills Deep Dive Achievements and grants \"Deep Dive EXP\".\n\"Challenge Journey\": Earn base Deep Dive EXP when the challenge difficulty's \"Recommended Level\" exceeds \"Keeper Level\" - 40.\n\"Transcendence Journey\": Warn additional base Deep Dive EXP when the challenge difficulty's \"Recommended Level\" exceeds \"Keeper Level\" - 20.\n<Title:[Deep Dive Level]>\nUpon reaching sufficient Deep Dive EXP, Deep Dive Level increases. Each level up grants abundant rewards.\n<Title:[Season Update]>\nSeason typically resets every 28 days.\nInvestigation scores are calculated upon completion. Each season records the highest investigation score for rankings. Repeated attempts can improve scores. Identical scores result in tied rankings.\nAt season end, rankings are finalized and rewards delivered via mail. Access ranking rewards through \"Leaderboard\" —\"Rewards\".\nEach season features Seasonal Quests. Completing them grants abundant rewards. Quests reset at season end.\n<Title:[Seasonal Awakener Enhancement]>\nEach season, two random Awakeners per Realm become frenzied during Phantasmal Dive, increasing CON, ATK, and DEF by 50%.\n<Title:[Investigation Score]>\nInvestigation scores combine the Stage's base difficulty score with completed scoring items. Higher difficulty yields higher base scores.\nScoring items:\n1. \"Sandglass\": The initial round count is 50, with an additional 20 points for each remaining round.\n2. \"Abyss Summon\": When 1 / 2 / 3 / 4 enhanced Awakeners are deployed, earn 250 / 500 / 750 / 1000 points.\n3. \"Timely Rescue\": Each time 1 Emergency Gnosis is used, the investigation score -20%, with multiple triggers multiplying the reduction.\n4. \"Phantasmal Pioneer\": Earn 500 points for the first play of each day."
   },
   LanguageConfig_DailyChallengeInstructions_CN = {
     Text = [[
 <Title:Phantasmal Dive>
-Initial Relics and stage Relics change every Monday at 9:00 (GMT+8).
+Initial Relics and Stage Relics change every Monday at 9:00 (GMT+8).
 Each challenge randomly enters a different challenge scene.
 
 <Title:Dive EXP>
@@ -2296,7 +2315,7 @@ If Keepers have a tie score, ranking is sorted by challenge time, but the reward
     Text = "Cumulative Rewards {s1}/{s2}"
   },
   LanguageConfig_DailyChallengeRewardPreview_CN = {
-    Text = "Reward Preview"
+    Text = "Rewards Preview"
   },
   LanguageConfig_DailyChallengeRewardTips_1_CN = {
     Text = "Select a higher difficulty to earn more rewards."
@@ -2373,10 +2392,10 @@ If there's loot to grab, take it all.]]
     Text = "Potion Tempering"
   },
   LanguageConfig_DailyCopy_Str_Money_Title_CN = {
-    Text = "Rose Scrip Search"
+    Text = "Rose Scrip Hunting"
   },
   LanguageConfig_DailyCopy_Str_Ocean_Title_CN = {
-    Text = "Abyssal Afterimage"
+    Text = "Abyssal Residue"
   },
   LanguageConfig_DailyCopy_Str_Title_CN = {
     Text = "Dissolution Ruins"
@@ -2516,7 +2535,7 @@ If there's stuff to grab, might as well take it all.]]
     Text = "Dismantle Amount"
   },
   LanguageConfig_DecomposeTitle_CN = {
-    Text = "Wheel Dismantle"
+    Text = "Wheels Dismantle"
   },
   LanguageConfig_DeepSeaInvasionDefensiveActiviityTips10_CN = {
     Text = "Level Adjusted"
@@ -2598,7 +2617,7 @@ May the Silver Key guide us.]]
   LanguageConfig_DispatchNoReceiveTask_CN = {
     Text = "No completed Assignments for now"
   },
-  LanguageConfig_DispatchNormal_CN = {Text = "Deploy Now"},
+  LanguageConfig_DispatchNormal_CN = {Text = "Dispatch"},
   LanguageConfig_DispatchOneClickFormation_CN = {
     Text = "Quick Deploy"
   },
@@ -2756,7 +2775,9 @@ May the Silver Key guide us.]]
   LanguageConfig_EnterPassword_CN = {
     Text = "Input <color=#5EF2FF>Password</color>"
   },
-  LanguageConfig_Event_ItemOwnCnt_CN = {Text = "Held: {s1}"},
+  LanguageConfig_Event_ItemOwnCnt_CN = {
+    Text = "In Possession: {s1}"
+  },
   LanguageConfig_Event_ItemUseCancel_CN = {Text = "Cancel"},
   LanguageConfig_Event_ItemUseCnt_CN = {
     Text = "Number of Uses"
@@ -2769,10 +2790,10 @@ May the Silver Key guide us.]]
   LanguageConfig_Event_Shop_BuyBtn_N_CN = {Text = "Cancel"},
   LanguageConfig_Event_Shop_BuyBtn_Y_CN = {Text = "Confirm"},
   LanguageConfig_Event_Shop_BuyTip_1_CN = {
-    Text = "Insufficient Black Sigil"
+    Text = "Insufficient Black Sigils"
   },
   LanguageConfig_Event_Shop_BuyTip_2_CN = {
-    Text = "Insufficient Black Sigil"
+    Text = "Insufficient Black Sigils"
   },
   LanguageConfig_Event_Shop_String_5_CN = {Text = "Sold Out"},
   LanguageConfig_ExaltUpgradeDescription_CN = {
@@ -2869,7 +2890,7 @@ You obtained {s1} "{s2}" card(s).]]
     Text = "Symptoms (Stress Deprecated)"
   },
   LanguageConfig_ExploreSpiritDesc_CN = {
-    Text = "An unseen gaze bears down on you with an almost physical weight. You struggle to breathe as your vision slowly blurs… (Stress Deprecated)"
+    Text = "An unseen gaze bears down on you with an almost physical weight. You struggle to breathe as your vision slowly blurs... (Stress Deprecated)"
   },
   LanguageConfig_ExploreSpiritTitle_CN = {
     Text = "Stress Overload (Stress Deprecated)"
@@ -2962,7 +2983,7 @@ When the Awakener equips a +12 SSR Wheel of Destiny, "Overlimit Causality" activ
     Text = "\"Tawil: Gateway of All Realms\""
   },
   LanguageConfig_FinalBoss_Tips1_CN = {
-    Text = "Even an omniscient deity has things it cannot resist. Using a Posse will cause its intent to switch—adjusting your strategy can help you overcome it more effectively!"
+    Text = "Even an omniscient deity has weaknesses. Using a Posse will cause it to change its intent, so adapting your strategy can help you overcome it more effectively."
   },
   LanguageConfig_FinalBoss_Tips2_CN = {
     Text = "Playing a large number of Command Cards will cause it to accelerate its Actions—prepare your defenses in advance!"
@@ -2995,7 +3016,7 @@ When the Awakener equips a +12 SSR Wheel of Destiny, "Overlimit Causality" activ
     Text = "Devouring effect activated!"
   },
   LanguageConfig_Float_Tip_DefenceCrash_CN = {
-    Text = "Shield broken!"
+    Text = "Shield Broken!"
   },
   LanguageConfig_Float_Tip_DimensionJump_CN = {
     Text = "Leap effect activated!"
@@ -3079,7 +3100,7 @@ When the Awakener equips a +12 SSR Wheel of Destiny, "Overlimit Causality" activ
   LanguageConfig_Formation_SelectRole_Sure_Btn2_CN = {Text = "Deploy"},
   LanguageConfig_Formation_SelectRole_Sure_Btn3_CN = {Text = "Replace"},
   LanguageConfig_Formation_SelectRole_Title_String_CN = {
-    Text = "Select Awakeners"
+    Text = "Select Awakener"
   },
   LanguageConfig_FreeTrialRuleDesc_CN = {
     Text = [[
@@ -3141,6 +3162,12 @@ Join Morimens and embark on an adventure journey! Download using my invitation c
   LanguageConfig_FunctionNotComplete_CN = {
     Text = "Feature not yet completed"
   },
+  LanguageConfig_GMNowVersionShowDirty_CN = {
+    Text = "(Not Latest)"
+  },
+  LanguageConfig_GMNowVersionShow_CN = {
+    Text = "{s1} Version: <color=#75ecff>{s2}</color> ({s3})"
+  },
   LanguageConfig_GMUserIdText_CN = {Text = "UID: {s1}"},
   LanguageConfig_GMVersionText_CN = {Text = "Ver: v{s1}"},
   LanguageConfig_GamePassportTip_CN = {
@@ -3179,7 +3206,7 @@ Claim Extra Task Rewards]]
   LanguageConfig_GoGetWord_CN = {Text = "Purchase"},
   LanguageConfig_GoTo_CN = {Text = "Proceed"},
   LanguageConfig_GoldShopRefreshDesc_CN = {
-    Text = "{s1}hrs {s2}min"
+    Text = "{s1}h {s2}m"
   },
   LanguageConfig_GoldShopRefreshTimesOutTips_CN = {
     Text = "Manual Refresh Limit Reached"
@@ -3191,7 +3218,7 @@ Claim Extra Task Rewards]]
     Text = "<SummonOrange:Selected Awakener & WoD> Rate-Up Banner!"
   },
   LanguageConfig_GoldenWeekSummonDesc2_CN = {
-    Text = "Cannot Be Changed During This Event"
+    Text = "Cannot be changed once selected"
   },
   LanguageConfig_GoodSourcePVP_CN = {Text = "Traphase"},
   LanguageConfig_GoodSourceSocial_CN = {
@@ -3201,7 +3228,11 @@ Claim Extra Task Rewards]]
     Text = "Meet any of the Conditions:"
   },
   LanguageConfig_GuideNote_CrazyOmen_CN = {
-    Text = "Madness Omen Upgrade Conditions"
+    Text = [[
+Madness Omen
+A type of Awakener Talent. The Awakener starts each Exploration with more Aliemus.
+
+How to level up:]]
   },
   LanguageConfig_GuideNote_ExplorationProgress_CN = {
     Text = "Current Progress"
@@ -3218,14 +3249,46 @@ Claim Extra Task Rewards]]
   LanguageConfig_GuideNote_MoreImprovement_CN = {
     Text = "More Upgrades"
   },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_Abyss_CN = {
+    Text = "High usage in D-Effect Zone"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_CN = {
+    Text = "Suggested Lineup"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_DailyChallenge_CN = {
+    Text = "High usage in Phantasmal Dive"
+  },
   LanguageConfig_GuideNote_RecommendMystic_CN = {
     Text = "Recc. Covenant"
+  },
+  LanguageConfig_GuideNote_Recommend_Attributes_CN = {
+    Text = "Rec. Attributes:"
+  },
+  LanguageConfig_GuideNote_ResExploration_MainCopy_CN = {
+    Text = "Investigation"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Achieve_CN = {
+    Text = "Achievements"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_First_CN = {
+    Text = "First Clear"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Hide_CN = {Text = "Hidden"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Perfect_CN = {
+    Text = "Three Stars"
+  },
+  LanguageConfig_GuideNote_ResSummary_Achievement_CN = {
+    Text = "Achievements"
+  },
+  LanguageConfig_GuideNote_ResSummary_Infinity_CN = {Text = "Unlimited"},
+  LanguageConfig_GuideNote_ResSummary_Shop_CN = {
+    Text = "Shop Exchange"
   },
   LanguageConfig_GuideNote_ResetTime_CN = {Text = "Reset Time"},
   LanguageConfig_GuideNote_Rules_Description3_CN = {
     Text = [[
 <Title:Growth Guide>
-Select an Awakener to view required materials and recommended Covenants. Material costs are calculated based on what you currently have and your reachable limit.]]
+Select an Awakener to view required materials and recommended Team Lineups & Covenants. Material costs are calculated based on what you currently have and your reachable limit.]]
   },
   LanguageConfig_GuideNote_Rules_Title1_CN = {
     Text = "Daily Drills"
@@ -3250,7 +3313,7 @@ Select an Awakener to view required materials and recommended Covenants. Materia
   },
   LanguageConfig_GuideNote_Title1_CN = {Text = "Handbook"},
   LanguageConfig_GuideNote_Title2_CN = {
-    Text = "Daily Drills"
+    Text = "Periodic Tasks"
   },
   LanguageConfig_GuideNote_Title3_CN = {
     Text = "Weekly Trials"
@@ -3279,7 +3342,7 @@ Select an Awakener to view required materials and recommended Covenants. Materia
   LanguageConfig_HolyRelicTypeName_CN = {
     Text = "<OrangeRelic:Blessed Relic>"
   },
-  LanguageConfig_Hour_CN = {Text = "hrs"},
+  LanguageConfig_Hour_CN = {Text = "h"},
   LanguageConfig_HowToPlayTxt_CN = {
     Text = "Event Rules"
   },
@@ -3336,16 +3399,14 @@ Select an Awakener to view required materials and recommended Covenants. Materia
     Text = "Free Awakening"
   },
   LanguageConfig_InviteWeapon_CN = {
-    Text = "Choose a WoD"
+    Text = "Select Wheel of Destiny"
   },
   LanguageConfig_IsNewDotText_CN = {Text = "HOT"},
   LanguageConfig_ItemByDecompose_CN = {
     Text = "Materials obtained from dismantling"
   },
   LanguageConfig_ItemEquipping_CN = {Text = "Current"},
-  LanguageConfig_ItemForCompose_CN = {
-    Text = "Crafting Recipe"
-  },
+  LanguageConfig_ItemForCompose_CN = {Text = "Recipe"},
   LanguageConfig_ItemGain_AwakerGainLikeReward_CHN_CN = {
     Text = "Affinity Reward"
   },
@@ -3357,6 +3418,7 @@ Select an Awakener to view required materials and recommended Covenants. Materia
   },
   LanguageConfig_ItemGain_String_MainTitle_CHN_CN = {Text = "New Items"},
   LanguageConfig_ItemGain_String_MainTitle_CN = {Text = "New Items"},
+  LanguageConfig_ItemGain_String_MainTitle_ENG_CN = {Text = "ITEMS"},
   LanguageConfig_ItemGain_String_ShareTitle_CN = {
     Text = "Share Rewards"
   },
@@ -3372,7 +3434,7 @@ Select an Awakener to view required materials and recommended Covenants. Materia
     Text = "\"{s1}\" × {s2}"
   },
   LanguageConfig_ItemNameShow_CN = {Text = "{s1}"},
-  LanguageConfig_ItemNeed_CN = {Text = "Consumes"},
+  LanguageConfig_ItemNeed_CN = {Text = "Requires"},
   LanguageConfig_ItemType_Awaker_CN = {Text = "Awakener"},
   LanguageConfig_ItemType_HeadAndEmoji_CN = {
     Text = "Avatar and Emote"
@@ -3445,7 +3507,7 @@ Select an Awakener to view required materials and recommended Covenants. Materia
     Text = "Insufficient Rose Scrips"
   },
   LanguageConfig_LackOfItemForCompose_CN = {
-    Text = "Insufficient materials to craft."
+    Text = "Insufficient materials"
   },
   LanguageConfig_LackOfItemForDecompose_CN = {
     Text = "No materials available for dismantling."
@@ -3769,22 +3831,22 @@ You'll have someone more important than yourself, more important than anything e
     Text = "So close, just the teensiest bit more! One more try, hmm?"
   },
   LanguageConfig_LotteryPhoneticDialogue61_CN = {
-    Text = "Suggested Translation"
+    Text = "Hehe... Think you can lay your hands on the almighty potion? A weakling like you? You can dream!"
   },
   LanguageConfig_LotteryPhoneticDialogue62_CN = {
-    Text = "Suggested Translation"
+    Text = "What?! Did you just steal my potion? Impossible! Stop running!!"
   },
   LanguageConfig_LotteryPhoneticDialogue63_CN = {
-    Text = "Suggested Translation"
+    Text = "It's all right. Stray onto the wrong path we may, eventually we'll reach the fabled Apple Isle."
   },
   LanguageConfig_LotteryPhoneticDialogue64_CN = {
-    Text = "Suggested Translation"
+    Text = "I knew you could do it!"
   },
   LanguageConfig_LotteryPhoneticDialogue65_CN = {
-    Text = "Suggested Translation"
+    Text = "Yaaawn—still no luck? Hurry it up, I need my nap."
   },
   LanguageConfig_LotteryPhoneticDialogue66_CN = {
-    Text = "Suggested Translation"
+    Text = "Mm-hmm, sure. Take whatever you want."
   },
   LanguageConfig_LotteryPhoneticDialogue6_CN = {
     Text = "Oh, not bad luck at all. Unlike Big John next door, my wares are all about practical results. Hope it serves you well."
@@ -3856,7 +3918,7 @@ You'll have someone more important than yourself, more important than anything e
     Text = "Expires in {s1} Days"
   },
   LanguageConfig_Mail_CountDown_Hour_CN = {
-    Text = "Expires in {s1}hrs"
+    Text = "Expires in {s1}h"
   },
   LanguageConfig_Mail_CountDown_Soon_CN = {
     Text = "Expiring Soon"
@@ -3890,7 +3952,9 @@ Special mails, such as birthday wishes, will be moved to the Saved Mails folder 
   LanguageConfig_MainCopyOutPanelTrinketMaxTips_CN = {
     Text = "Your Convenant backpack is full. Newly acquired Covenants have been sent via mail."
   },
-  LanguageConfig_MainCopyTitle_CN = {Text = "Operation"},
+  LanguageConfig_MainCopyTitle_CN = {
+    Text = "Investigation"
+  },
   LanguageConfig_MainInterface_Awaker_CN = {Text = "Awakener"},
   LanguageConfig_MainInterface_Bag_CN = {Text = "Inventory"},
   LanguageConfig_MainInterface_Battlepass_CN = {
@@ -3963,7 +4027,7 @@ Special mails, such as birthday wishes, will be moved to the Saved Mails folder 
   LanguageConfig_MainLines_HideCondition_CN = {
     Text = "Hidden Conditions ({s1}/{s2})"
   },
-  LanguageConfig_MainLines_Investigation_Reward_CN = {Text = "Reward"},
+  LanguageConfig_MainLines_Investigation_Reward_CN = {Text = "Rewards"},
   LanguageConfig_MainLines_NextStep_CN = {Text = "Next"},
   LanguageConfig_MainLines_StopThere_CN = {Text = "Exit"},
   LanguageConfig_MainLines_ThreeStarConditionTips_CN = {Text = "Evaluation"},
@@ -4012,22 +4076,22 @@ Special mails, such as birthday wishes, will be moved to the Saved Mails folder 
     Text = "It's not... my... fault..."
   },
   LanguageConfig_MonsterMeatReaction2_CN = {
-    Text = "Itﾉ'S nOｲt... 驫M8y... fAﾃUlｬt..."
+    Text = "Itﾉ'S nOｲt... §M8y... fAﾃUlｬt..."
   },
   LanguageConfig_MonsterMeatReaction3_CN = {
     Text = "Just want to... survive..."
   },
   LanguageConfig_MonsterMeatReaction4_CN = {
-    Text = "JuﾗSt wｸaNt Tﾎo... sｸUﾑrvｦiVe麤..."
+    Text = "JuﾗSt wｸaNt Tﾎo... sｸUﾑrvｦiVe¿..."
   },
   LanguageConfig_MonsterMeatTips1_CN = {
-    Text = "Thﾑe fｦleJshﾒ reｩCoｧgｯNiｸzes Awｯakeﾙnerｸ3 CaRﾝdsﾔ龥, Bｽut oｱVerﾏ-coGｮniﾌTion Coﾙrr.ﾈUp3tS iｽt..."
+    Text = "Thﾑe fｦleJshﾒ reｩCoｧgｯNiｸzes Awｯakeﾙnerｸ3 CaRﾝdsﾔ†, Bｽut oｱVerﾏ-coGｮniﾌTion Coﾙrr.ﾈUp3tS iｽt..."
   },
   LanguageConfig_MonsterMeatTips2_CN = {
     Text = "The flesh recognizes Awakener Cards, but over-cognition corrupts it..."
   },
   LanguageConfig_MonsterMeat_Bubble1_CN = {
-    Text = "Th鬱ｿInG7s... tHｾat cﾐA4n bE eAt齉eNﾙ..."
+    Text = "ThðｿInG7s... tHｾat cﾐA4n bE eAtæeNﾙ..."
   },
   LanguageConfig_MonsterMeat_Bubble2_CN = {
     Text = "Things... that can be eaten..."
@@ -4366,7 +4430,7 @@ It fills you with determination...]]
     Text = "Every 3 cards played will freeze 1 Command Card. Proceed with caution!"
   },
   LanguageConfig_Monster_B05EX_SideDia4_CN = {
-    Text = "Remaining frozen cards will shatter this turn, converting into DMG dealt to enemies... Watch out!"
+    Text = "Remaining frozen cards will shatter this turn, converting into the enemy's power... Watch out!"
   },
   LanguageConfig_Monster_B05EX_SideDia5_CN = {
     Text = "Watch out! Doll's \"Finale\" is piling up... At 10 stacks, she will usher in the true end..."
@@ -4375,7 +4439,7 @@ It fills you with determination...]]
     Text = "I have witnessed... the power of my lord."
   },
   LanguageConfig_Monster_B05EX_SideDia7_CN = {
-    Text = "Breaking its Shield will deal massive DMG, but will also grant it temporary STR. Proceed with caution."
+    Text = "Breaking their Shield will deal massive DMG, but will also grant them temporary STR. Proceed with caution."
   },
   LanguageConfig_Monster_B05EX_SideDia8_CN = {
     Text = "I will uphold this vow forever!"
@@ -4420,7 +4484,7 @@ It fills you with determination...]]
     Text = "Packed offerings! Love it!"
   },
   LanguageConfig_Monster_B11AF_bubble_06_CN = {
-    Text = "What? You’ve got nothing?!"
+    Text = "What? You've got nothing?!"
   },
   LanguageConfig_Monster_B11AF_bubble_07_CN = {
     Text = "A half offering isn't bad~ Persevere~!"
@@ -4652,7 +4716,7 @@ It fills you with determination...]]
     Text = "Chains and dimensional barriers are the forte of the Dimensional Hounds... Try to deal damage each turn to defeat the embodiment of deceit..."
   },
   LanguageConfig_Monster_FL05_CN = {
-    Text = "The usual means of attack don't seem to work... Try a different approach to break the embodiment of the heresy..."
+    Text = "The usual means of attack don't seem to work... Try a different approach to break the avatar of Heresy..."
   },
   LanguageConfig_Monster_FL06_CN = {
     Text = "Enemies will drive you into madness... The Silver Key may help you regain a part of your sanity... Defeat the embodiment of madness!"
@@ -4781,7 +4845,7 @@ It fills you with determination...]]
     Text = "Burn in the blaze of a billion suns!"
   },
   LanguageConfig_Monster_KathiguRa_03_CN = {
-    Text = "The Living Flame, reignite here!"
+    Text = "Blazing fire, rise from ash and oblivion!"
   },
   LanguageConfig_Monster_KathiguRa_04_CN = {
     Text = "The enemy is about to unleash a powerful attack! Play Burn cards to weaken them."
@@ -4814,7 +4878,7 @@ It fills you with determination...]]
     Text = "The enemy will perform Dance to Destruction, making you discard your hand to fuel its attack. Play as many cards as possible!"
   },
   LanguageConfig_Monster_Liz_Tips3_CN = {
-    Text = "After the enemy loses HP, it will fuel the Green Flames, controlling the rhythm!"
+    Text = "The enemy's Green Flames will burn brighter after taking DMG. Tread carefully!"
   },
   LanguageConfig_Monster_MLYM_Tips_CN = {
     Text = "Caution! Unleashing Exalt grants \"Call\" stacks, boosting enemy power. They unleash powerful skills at 5 stacks!"
@@ -4826,7 +4890,7 @@ It fills you with determination...]]
     Text = "If the DMG isn't fully blocked, gain an additional \"Wound\"."
   },
   LanguageConfig_Monster_Mofei_Tips_CN = {
-    Text = "Damage dealt this turn is a guaranteed Critical Hit—seize the opportunity!"
+    Text = "Damage dealt this turn is guaranteed to Crit—seize the opportunity!"
   },
   LanguageConfig_Monster_Mouchette_Bubble1_CN = {
     Text = "Shining☆Tornado"
@@ -4841,7 +4905,7 @@ It fills you with determination...]]
     Text = "Note that every time the \"Sealed 'Dawn'\" attack is blocked, she becomes stronger!"
   },
   LanguageConfig_Monster_Mouchette_Tips2_CN = {
-    Text = "Be careful! Each time the \"Sealed Dawn\" attack deals damage, she becomes more frenzied!"
+    Text = "Be careful! Every time \"Mistborne Sojourner\" deals DMG, she becomes crazier!"
   },
   LanguageConfig_Monster_Neurotoxin_Bubble_CN = {
     Text = "Act on the will of the \"Divine Mother\"!"
@@ -4875,6 +4939,75 @@ It fills you with determination...]]
   },
   LanguageConfig_Monster_NewUnit5_EndBoss_Tips2_CN = {
     Text = "Playing a Command Card will enter a Dimensional Rift and grant the same-named card \"Shattered Fate\". Accumulate Shattered Fate and let Arachne correct this distorted fate!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken1_CN = {
+    Text = "Key of Goetia Critically Damaged!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken2_CN = {
+    Text = "Feather of Justice Critically Damaged!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken3_CN = {
+    Text = "Eye of Ruin Critically Damaged!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken4_CN = {
+    Text = "Thread of Fate Critically Damaged!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken5_CN = {
+    Text = "Mirror of Foresight Critically Damaged!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble1_CN = {
+    Text = "Offer your worship, offer your oaths... You shall be swallowed by the flood!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble2_CN = {
+    Text = "Treasures... all mine... my power!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble3_CN = {
+    Text = "Let me savor you properly!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble4_CN = {
+    Text = "Reflect on your sins within my belly!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble5_CN = {
+    Text = "My flesh, my treasures, my power!! Give them back, give them all back!!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt1_CN = {
+    Text = "Key of Goetia Damaged!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt2_CN = {
+    Text = "Feather of Justice Damaged!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt3_CN = {
+    Text = "Eye of Ruin Damaged!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt4_CN = {
+    Text = "Thread of Fate Damaged!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt5_CN = {
+    Text = "Mirror of Foresight Damaged!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Name_CN = {
+    Text = "Rlim Shaikorth"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips1_CN = {
+    Text = "The enemy has launched a rapid attack! Block the enemy's damage to prevent them from building up strength!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips2_CN = {
+    Text = "The enemy has seized the power of a mighty treasure! Destroy the treasure to stabilize the situation!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips3_CN = {
+    Text = "The effect of \"Fruit of Temptation\" has been removed, but a scathing chill is spreading... End this battle as quickly as possible!"
+  },
+  LanguageConfig_Monster_NewUnit6_N_Bless_CN = {
+    Text = "<Italic:\"Rapture's blessing is nothing like that trickster fairy's, you know.\">"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble1_CN = {
+    Text = "No one can escape the verdict of fate—not even fate itself."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble2_CN = {
+    Text = "Come, children, take up the threads—let this grand tragedy begin!"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Tips1_CN = {
+    Text = "Beware! Unblocked DMG will inflict Final Verdict!"
   },
   LanguageConfig_Monster_O01_SideDia1_CN = {Text = "zzzZZZZ..."},
   LanguageConfig_Monster_O01_SideDia2_CN = {
@@ -5218,10 +5351,10 @@ It fills you with determination...]]
     Text = "Arithmetica Overload!"
   },
   LanguageConfig_OwnedCount_CN = {
-    Text = "Already Owned: {s1}"
+    Text = "In Possession: {s1}"
   },
   LanguageConfig_Owned_CN = {
-    Text = "Already Owned"
+    Text = "In Possession"
   },
   LanguageConfig_PVETeamShareCode_CN = {
     Text = "Investigation Lineup\nKeeper: {1}（{2}） Team: {3}\n\n{10}, {21}, {23}, {25}\n{30}, {41}, {43}, {45}\n{50}, {61}, {63}, {65}\n{70}, {81}, {83}, {85}\n{4}\n\n{0}"
@@ -5302,7 +5435,7 @@ Seasonal Mission: Both "All Pick" and "Draft Pick" have Seasonal Missions. Compl
     Text = "Unlock after triggering this dialogue in Traphase"
   },
   LanguageConfig_PVPRankRewardCountdown_CN = {
-    Text = "The current season has {s1}d and {s2}hrs remaining."
+    Text = "The current season has {s1}d {s2}h remaining."
   },
   LanguageConfig_PVPRankingRuleDesc_CN = {
     Text = "<Title:[Ranked Leaderboard]>\n\"All Pick\" and \"Draft Pick\" each have their own independent seasons and seasonal leaderboards. Seasonal leaderboard rewards will be settled at the end of each season.\nParticipating in one match within the current season will place you on the seasonal leaderboard for the corresponding mode, with your all-time highest score in the season used as the ranking basis. Winning one match within the current season will qualify you to receive rewards based on your seasonal leaderboard standing at the end of the season.\n<Title:[Ranking Distribution]>\nDuel titles are assigned based on ranked score percentiles as follows:\n     ·Legendary: Top 2%\n     ·Dominator: 2%~10%\n     ·Grandmaster: 10%~25%\n     ·Veteran: 25%~50%\n     ·Adept: 50%~75%\n     ·Novice: 75% and Later\nWhen multiple Keepers share the same score, rankings will be determined by the order in which they entered the leaderboard; however, duel titles and rewards will still be based on the highest rank achieved at that score."
@@ -5311,18 +5444,22 @@ Seasonal Mission: Both "All Pick" and "Draft Pick" have Seasonal Missions. Compl
     Text = "Ranking Rules"
   },
   LanguageConfig_PVPRecordTime_Day_CN = {Text = "{s1}d ago"},
-  LanguageConfig_PVPRecordTime_Hour_CN = {
-    Text = "{s1}hrs ago"
-  },
+  LanguageConfig_PVPRecordTime_Hour_CN = {Text = "{s1}h ago"},
   LanguageConfig_PVPRecordTime_Minute_CN = {Text = "{s1}m ago"},
   LanguageConfig_PVPSeasonBonus_CN = {
     Text = "Season Bonus"
   },
   LanguageConfig_PVPSeasonCountdown_CN = {
-    Text = "{s1}d {s2}hrs"
+    Text = "{s1}d {s2}h"
   },
   LanguageConfig_PVPSettleAccelerateField_CN = {
     Text = "Keeper EXP Boost"
+  },
+  LanguageConfig_PVPSpectateAttentionBtnUnClickableStateTips_CN = {
+    Text = "Already following this player."
+  },
+  LanguageConfig_PVPSpectateGoodBtnUnClickableStateTips_CN = {
+    Text = "You've already liked this player."
   },
   LanguageConfig_PVPTargetErrorTips_CN = {
     Text = "Skill target error, please reselect."
@@ -5431,7 +5568,7 @@ Once an event is recorded in "Arcade," previous progress will be automatically r
   },
   LanguageConfig_PlayerExpRuleTitle_CN = {Text = "About"},
   LanguageConfig_PlayerLevelTaskLabel_CN = {
-    Text = "Growth Record"
+    Text = "Journey Record"
   },
   LanguageConfig_PlayerLv_CN = {
     Text = "Keeper Level"
@@ -5639,7 +5776,7 @@ As @2 falls at {s3}, I will remember your desolate heart.]]
     Text = "Sylvan Omen"
   },
   LanguageConfig_PotencyComingSoon_CN = {
-    Text = "This Awakener's Over-Exaltation Ability is not yet available. Stay tuned."
+    Text = "This Awakener's Over-Exaltation Ability is not yet available. Stay Tuned."
   },
   LanguageConfig_PotencyNumberOfLayers_CN = {Text = "Floor {s1}"},
   LanguageConfig_PotencyPopupTitle_CN = {
@@ -5713,7 +5850,7 @@ All Exclusive Rewards will be unlocked over time.]]
     Text = "<OrangeRelic:Special Relic>"
   },
   LanguageConfig_PvEReplayAddRoundsNum_CN = {
-    Text = "Extra · Boss Turns"
+    Text = "Extra: Boss Turns"
   },
   LanguageConfig_PvEReplayCode_CN = {
     Text = "Investigation-{3} Battle Replay\nKeeper: {1}（{2}）\n\n{4}, {5}, {6}, {17}\n{7}, {8}, {9}, {18}\n{10}, {11}, {12}, {19}\n{13}, {14}, {15}, {20}\n{16}\n\n{0}"
@@ -5724,7 +5861,9 @@ All Exclusive Rewards will be unlocked over time.]]
   LanguageConfig_PvEReplayRoundsNum_CN = {
     Text = "Boss Fight Turns"
   },
-  LanguageConfig_PvEReplayTabNullDesc_CN = {Text = "No Records"},
+  LanguageConfig_PvEReplayTabNullDesc_CN = {
+    Text = "No Investigation Records"
+  },
   LanguageConfig_PvPChallengeBtnText_CN = {Text = "Challenge"},
   LanguageConfig_PvPExitReplay_CN = {
     Text = "Exit Recording"
@@ -5799,7 +5938,7 @@ All Exclusive Rewards will be unlocked over time.]]
     Text = "Edit Roster"
   },
   LanguageConfig_PvPTeamSingleBuildAwakerTitle_CN = {
-    Text = "Choose Awakeners"
+    Text = "Select Awakener"
   },
   LanguageConfig_PvPTeamSingleBuildKeyTitle_CN = {
     Text = "Choose Posses"
@@ -5888,9 +6027,18 @@ All Exclusive Rewards will be unlocked over time.]]
   LanguageConfig_PvpOnlyKeeperSkillClickTips_CN = {
     Text = "This Posse is exclusive for \"Traphase\" and cannot be used in investigations for now"
   },
+  LanguageConfig_PvpRecoverHideBtnText_CN = {Text = "Restore"},
   LanguageConfig_PvpRuleTipsCreationTitle_CN = {
     Text = "[Draft Mode Relic]"
   },
+  LanguageConfig_PvpSpectateExitBtn_CN = {
+    Text = "Exit Spectating"
+  },
+  LanguageConfig_PvpSpectateWaitTip_CN = {
+    Text = "Entering spectator mode..."
+  },
+  LanguageConfig_PvpSpectateWaitTitle_CN = {Text = "Spectate"},
+  LanguageConfig_PvpSpectateWatchingTip_CN = {Text = "Spectating"},
   LanguageConfig_PvpTaskViewTitle_CN = {
     Text = "Game Records"
   },
@@ -5904,7 +6052,7 @@ All Exclusive Rewards will be unlocked over time.]]
   },
   LanguageConfig_PvpVoiceName_SkillReady_CN = {Text = "Fatal Blow"},
   LanguageConfig_QuantityHeld_CN = {
-    Text = "Owned: {s1}"
+    Text = "In Possession: {s1}"
   },
   LanguageConfig_QuestionnaireEmailSender_CN = {
     Text = "Mythag Administration Office"
@@ -6001,7 +6149,7 @@ Each challenge includes 3 Phases, with 6 Battles in each phase.
 You are currently at Phase {s1} - Battle {s2}.]]
   },
   LanguageConfig_RailWayStageDifficultyBuffContent1_CN = {
-    Text = "<Title:Phase Rewards>\nFirst Phase: Defeat Elite/Boss to earn \"VIP Points\" ×25/75 \nSecond Phasre: Defeat Elite/Boss to earn \"VIP Points\" ×50/150 \nThird Phase: Defeat Elite/Boss to earn \"VIP Points\" ×75/225\n<Title:Starting Relics>\nGain \"Little N's Pristine Camera\" at start.\n<OrangeQuality:Golden Harmony>: \"Arithmetica Harmony\" now only increases Arithmetica Cost by 1. Each 1% DMG Amplification increases Occult Research Depth by 1%.\n<RedQuality:Transit Fatigue>: Healing effects -50% in battle."
+    Text = "<Title:Phase Rewards>\nFirst Phase: Defeat Elite/Boss to earn \"VIP Points\" ×25/75 \nSecond Phase: Defeat Elite/Boss to earn \"VIP Points\" ×50/150 \nThird Phase: Defeat Elite/Boss to earn \"VIP Points\" ×75/225\n<Title:Starting Relics>\nGain \"Little N's Pristine Camera\" at start.\n<OrangeQuality:Golden Harmony>: \"Arithmetica Harmony\" now only increases Arithmetica Cost by 1. Each 1% DMG Amplification increases Occult Research Depth by 1%.\n<RedQuality:Transit Fatigue>: HP Recovery effects -50% in battle."
   },
   LanguageConfig_RailWayStageDifficultyBuffContent2_CN = {
     Text = [[
@@ -6011,14 +6159,14 @@ The higher the difficulty, the more VIP Points you will earn. If you finished al
 Gain "Little N's Worn Camera" at start.
 <OrangeQuality:Golden Harmony>: "Arithmetica Harmony" now only increases Arithmetica Cost by 1. Each 1% DMG Amplification increases Occult Research Depth by 1%.
 <OrangeQuality:Dimensional Gift>: Gain 1 random Dimensional Relic at start. Hand Limit +1.
-<RedQuality:Transit Fatigue>: Healing -50% in battle.
+<RedQuality:Transit Fatigue>: HP Recovery -50% in battle.
 <RedQuality:Motion Vertigo>: Start battle with -50% Aliemus/Keyflare.]]
   },
   LanguageConfig_RailWayStageDifficultyBuffContent3V2_CN = {
-    Text = "<Title:Special Challenge>\nUnder Madness Difficulty, after completing Phase 3, an additional Phase 4 final Boss \"Tawil\" challenge will be unlocked.\n<Title:Stage Rewards>\nThe higher the challenge difficulty, the more \"VIP Points\" you will earn. \"VIP Points\" earned from completing three phases increased by 400%.\nAfter defeating the final Boss \"Tawil\", you can additionally earn \"VIP Points\" × 1500.\n<Title:Initial Relics>\nAt the start of the Investigation, obtain the Relic \"Little \"N\"'s Chaotic Camera\"\n·<OrangeQuality:Golden Harmony>: The maximum Arithmetica increase effect from \"Arithmetica Harmony\" is 1 point. For every 1% DMG Amplification owned, the Occult Research effect increases by 1%.\n·<OrangeQuality:Dimensional Gift>: At the start of exploration, randomly obtain 1 Dimensional Image Relic, and the Maximum Hand Size increases by 2.\n·<OrangeQuality:Blessed Ritual>: The Boss rewards for Phase 1 and Phase 2 are changed to a choice of 1 from 3 random Blessed Relics.\n·<RedQuality:Transit Fatigue>: All HP Healing effects in battle are reduced by 50%.\n·<RedQuality:Motion Vertigo>: At the start of battle, all Awakeners' current Aliemus and Keyflare are reduced by 50%.\n·<RedQuality:Evernight Rail>: At the start of exploration, all Awakeners' Base Aliemus and maximum Keyflare are increased by 50%."
+    Text = "<Title:Special Challenge>\nUnder Madness Difficulty, after completing Phase 3, an additional Phase 4 final Boss \"Tawil\" challenge will be unlocked.\n<Title:Stage Rewards>\nThe higher the challenge difficulty, the more \"VIP Points\" you will earn. \"VIP Points\" earned from completing three phases increased by 400%.\nAfter defeating the final Boss \"Tawil\", you can additionally earn \"VIP Points\" × 1500.\n<Title:Initial Relics>\nAt the start of the Investigation, obtain the Relic \"Little \"N\"'s Chaotic Camera\"\n·<OrangeQuality:Golden Harmony>: The maximum Arithmetica increase effect from \"Arithmetica Harmony\" is 1 point. For every 1% DMG Amplification owned, the Occult Research effect increases by 1%.\n·<OrangeQuality:Dimensional Gift>: At the start of exploration, randomly obtain 1 Dimensional Image Relic, and the Maximum Hand Size increases by 2.\n·<OrangeQuality:Blessed Ritual>: The Boss rewards for Phase 1 and Phase 2 are changed to a choice of 1 from 3 random Blessed Relics.\n·<RedQuality:Transit Fatigue>: All HP HP Recovery effects in battle are reduced by 50%.\n·<RedQuality:Motion Vertigo>: At battle start, all Awakeners' current Aliemus and Keyflare are reduced by 50%.\n·<RedQuality:Evernight Rail>: At the start of exploration, all Awakeners' Base Aliemus and maximum Keyflare are increased by 50%."
   },
   LanguageConfig_RailWayStageDifficultyBuffContent3_CN = {
-    Text = "<Title:Stage Rewards>\nThe higher the challenge difficulty, the more \"VIP Points\" you will earn. Completing all three stages increases \"VIP Points\" gained by 400%\n<Title:Starting Relic>\nAt the start of the investigation, obtain the Relic \"Little N's Chaotic Camera\"\n·<OrangeQuality:Golden Harmony>: The Arithmetica boost effect from \"Arithmetica Harmony\" is capped at 1, and every 1% of DMG Amplification increases the Occult Research effect by 1%.\n·<OrangeQuality:Dimensional Gift>: At the start of exploration, randomly obtain 1 Dimensional Image Relic, and Hand Limit increases by 2.\n·<OrangeQuality:Blessed Ritual>: The rewards for defeating the Stage 1 and Stage 2 Bosses are changed to a choice of 1 from 3 random Blessed Relics.\n·<RedQuality:Transit Fatigue>: All HP Healing effects are reduced by 50% during combat.\n·<RedQuality:Motion Vertigo>: At the start of combat, all Awakeners' current Aliemus and Keyflare are reduced by 50%.\n·<RedQuality:Evernight Rail>: At the start of exploration, all Awakeners' Base Aliemus and Keyflare cap are increased by 50%"
+    Text = "<Title:Stage Rewards>\nThe higher the challenge difficulty, the more \"VIP Points\" you will earn. Completing all three stages increases \"VIP Points\" gained by 400%\n<Title:Starting Relic>\nAt the start of the investigation, obtain the Relic \"Little N's Chaotic Camera\"\n·<OrangeQuality:Golden Harmony>: The Arithmetica boost effect from \"Arithmetica Harmony\" is capped at 1, and every 1% of DMG Amplification increases the Occult Research effect by 1%.\n·<OrangeQuality:Dimensional Gift>: At the start of exploration, randomly obtain 1 Dimensional Image Relic, and Hand Limit increases by 2.\n·<OrangeQuality:Blessed Ritual>: The rewards for defeating the Stage 1 and Stage 2 Bosses are changed to a choice of 1 from 3 random Blessed Relics.\n·<RedQuality:Transit Fatigue>: All HP HP Recovery effects are reduced by 50% during combat.\n·<RedQuality:Motion Vertigo>: At the start of combat, all Awakeners' current Aliemus and Keyflare are reduced by 50%.\n·<RedQuality:Evernight Rail>: At the start of exploration, all Awakeners' Base Aliemus and Keyflare Limit are increased by 50%"
   },
   LanguageConfig_RailWayStageInformationTitle_CN = {
     Text = "Stage Rules"
@@ -6054,9 +6202,7 @@ You are currently at Phase {s1} - Battle {s2}.]]
   LanguageConfig_RankDataFirstLoadTip_CN = {
     Text = "Requesting Data"
   },
-  LanguageConfig_RankDataNull_CN = {
-    Text = "No records available"
-  },
+  LanguageConfig_RankDataNull_CN = {Text = "No Records"},
   LanguageConfig_RankListAchievementCount_CN = {
     Text = "Achivements"
   },
@@ -6351,10 +6497,19 @@ Confirm resource deletion?]]
     Text = "After use, gain <Blue:{s1}> Menophin"
   },
   LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN = {
-    Text = "Consume <Blue:{s1}> Silver, gain <Blue:{s2}> Menophin. Remaining attempts today: <Blue:{s3}>"
+    Text = "Consume <Blue:{s1}> Silver, gain <Blue:{s2}> Menophin."
   },
   LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN = {
-    Text = "The more daily replenishments, the more Silver required"
+    Text = "Remaining attempts today: <Blue:{s3}>"
+  },
+  LanguageConfig_ReplenishEnergy_PayCountLimit_CN = {
+    Text = "You have reached the daily purchase limit"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewCountTip_CN = {
+    Text = "Exchange Count"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewTitle_CN = {
+    Text = "Quick Exchange"
   },
   LanguageConfig_ReplenishEnergy_Supplement_CN = {
     Text = "Supplement Method"
@@ -6369,7 +6524,7 @@ Confirm resource deletion?]]
     Text = "Case Closed"
   },
   LanguageConfig_ResetTaskTimeCountdown_CN = {
-    Text = "Resets in {s1}hrs and {s2}min"
+    Text = "Resets in {s1}h {s2}m"
   },
   LanguageConfig_ResonanceActiveDefault_CN = {
     Text = "Enabled by Default"
@@ -6410,7 +6565,7 @@ Confirm resource deletion?]]
   LanguageConfig_ResonanceTipsName_CN = {Text = "\"%s\""},
   LanguageConfig_ResonanceUnlockText_CN = {Text = "Locked"},
   LanguageConfig_ResonanceUnlockTips_CN = {
-    Text = "Unlocks after activating {s1}"
+    Text = "Activate {s1}"
   },
   LanguageConfig_ResonanceUnlock_And_CN = {Text = "And"},
   LanguageConfig_ResonanceUnlock_Or_CN = {Text = "Or"},
@@ -6425,7 +6580,7 @@ Confirm resource deletion?]]
     Text = "At node [Unfinished Wax Sculpture], choose 1 card and reduce its Arithmetica Cost by 1."
   },
   LanguageConfig_Resonance_Group_Desc_3_CN = {
-    Text = "At the node [Strange Pustule], add \"Mutated Heart\" to the deck, 0 Arithmetica Cost. Discard all cards in hand and draw a number of cards equal to the discarded count +1. Exhaust."
+    Text = "At the node [Strange Pustule], add a \"Mutated Heart\" to the deck. Arithmetica Cost: 0. When played, discard all cards in hand and draw a number of cards equal to the discarded count +1. Exhaust."
   },
   LanguageConfig_Resonance_Group_Desc_4_CN = {
     Text = "At node [Honey Mead], add 1 \"Honey Mead\" to your deck— Arithmetica Cost 1, gain 1 stack of Temporary Barrier, Exhaust."
@@ -6437,7 +6592,7 @@ Confirm resource deletion?]]
     Text = "At \"Pale Sails,\" add one \"Utopian Veil\" to your deck. 1 Arithmetica Cost. View 3 Posses different from the currently equipped ones, choose 1 to Unleash immediately, which does not trigger Posse cooldown. Can be used 1 additional time during Boss Battle. Exhaust."
   },
   LanguageConfig_Resonance_Group_Desc_7_CN = {
-    Text = "Near the starting point of exploration, you will encounter a Special Resonance Event— <TutorialHighlight:Nourishing Mother>. Select a Command Card to gain the special <TutorialHighlight:Birth> Orison, but also gain 3 random Symptom Cards.\n<TutorialHighlight:Birth> Orison: Grants the card Retain. At turn end, if still in hand, gain an additional Base Copy of this card with Exhaust and Retain."
+    Text = "Near the starting point of exploration, you will encounter a Special Resonance Event— Nourishing Mother. Select a Command Card to gain the special Birth Orison, but also gain 3 random Symptom Cards.\nBirth Orison: Grants the card Retain. At turn end, if still in hand, gain an additional Base Copy of this card with Exhaust and Retain."
   },
   LanguageConfig_Resonance_Group_Desc_8_CN = {
     Text = [[
@@ -6455,7 +6610,7 @@ During the exploration, you will continuously face the dilemma of "Suspicion," r
   LanguageConfig_Resonance_Group_Desc_Horla_CN = {
     Text = [[
 At the start of the exploration, gain the initial Relic "Horla's Pen and Ink": After the battle, gain 1 stack of "Pen and Ink." When "Pen and Ink" reaches 2 stacks, it is consumed to randomly place 1 "Imagery" card into your deck.
-In the special Resonance event [Spring's Gift], you may choose "Compose Verse": Select 3 "Imagery" cards and have Horla craft a "Verse" for you.]]
+In the special Resonance event [The Gift of Spring], you may choose "Compose Verse": Select 3 "Imagery" cards and have Horla write a "Verse" for you.]]
   },
   LanguageConfig_Resonance_Group_Desc_Lily_CN = {
     Text = "At the Resonance Event \"Producer's Myth,\" selecting the option \"Ask Partner for Help\" grants a choice of 3 Advanced Orisons."
@@ -6500,6 +6655,9 @@ When playing "Loop Reflection," discover a "Remembrance Effect" to unleash it, E
   LanguageConfig_Resonance_Group_Desc_x6_CN = {
     Text = "Placeholder Text, description for Chapter 6 Resonance feature."
   },
+  LanguageConfig_Resonance_Group_Desc_x7_CN = {
+    Text = "Temporary text, Astral Chapter 7 Resonance feature description."
+  },
   LanguageConfig_Resonance_Group_Name_1_CN = {
     Text = "Children's Song"
   },
@@ -6515,7 +6673,9 @@ When playing "Loop Reflection," discover a "Remembrance Effect" to unleash it, E
   LanguageConfig_Resonance_Group_Name_5_CN = {
     Text = "Mariner's Log"
   },
-  LanguageConfig_Resonance_Group_Name_6_CN = {Text = "Pale Sails"},
+  LanguageConfig_Resonance_Group_Name_6_CN = {
+    Text = "Pure White Sails"
+  },
   LanguageConfig_Resonance_Group_Name_7_CN = {
     Text = "Million Offsprings"
   },
@@ -6536,7 +6696,7 @@ Weekly Purchase Limit: {s1}/3)]]
   LanguageConfig_ResurrectionCoinSkillDescription_CN = {
     Text = "After death, activate to restore all HP, Aliemus, and Keyflare. Grants Immunity to all DMG for the turn."
   },
-  LanguageConfig_Resurrection_CN = {Text = "Revive"},
+  LanguageConfig_Resurrection_CN = {Text = "Revival"},
   LanguageConfig_ReturnEventRewardButtonText_CN = {
     Text = "Restart Supply"
   },
@@ -6692,7 +6852,7 @@ When the Ultra Realm reaches its limit, gain an extra Ultra Round. During this t
   },
   LanguageConfig_School_Ocean_Content_String_CN = {
     Text = [[
-At the start of the battle, generate 1 Tentacle, which attacks front-row enemies at turn end.
+At battle start, generate 1 Tentacle, which attacks front-row enemies at turn end.
 Each Exalt triggers an additional Tentacle attack at turn end.
 Every 3 STR increase Tentacle DMG by 1; losing 3 STR decreases Tentacle DMG by 1.]]
   },
@@ -6799,7 +6959,7 @@ Click to view details.]]
   },
   LanguageConfig_SelectTrinketSuit_CN = {Text = "Select Set"},
   LanguageConfig_Select_yixiangCard_CN = {
-    Text = "Choose 3 Imagery to Compose a Verse"
+    Text = "Choose 3 Imageries to Compose a Verse"
   },
   LanguageConfig_SelectedSpecNumAwakers_CN = {
     Text = "Please select {s1} Awakeners"
@@ -6845,7 +7005,7 @@ Click to view details.]]
     Text = "No Such Reward"
   },
   LanguageConfig_Server_Warn_19_CN = {
-    Text = "Reward Claimed"
+    Text = "Rewards Claimed"
   },
   LanguageConfig_Server_Warn_1_CN = {Text = "Success"},
   LanguageConfig_Server_Warn_20_CN = {
@@ -6927,7 +7087,7 @@ Click to view details.]]
     Text = "I pulled {s1} in \"Morimens\". Come check it out!"
   },
   LanguageConfig_ShareTwitterText_CN = {
-    Text = "I got {s1} in \"Morimens.\" Come check it out!"
+    Text = "I pulled {s1} in \"Morimens\". Come check it out!"
   },
   LanguageConfig_ShenGuoShangFu_01_CN = {
     Text = "Kill all sea monsters, and the final enemy will appear!"
@@ -6972,6 +7132,9 @@ Click to view details.]]
     Text = "Arena Altar"
   },
   LanguageConfig_ShopName_ActivityShop20_CN = {
+    Text = "Peddler's Pack"
+  },
+  LanguageConfig_ShopName_ActivityShop21_CN = {
     Text = "Suggested Translation"
   },
   LanguageConfig_ShopName_ActivityShop2_CN = {
@@ -7045,7 +7208,7 @@ Click to view details.]]
   LanguageConfig_Shop_Confirm_Revert_Str_Title_CN = {Text = "Confirm"},
   LanguageConfig_Shop_GiftBag_Exchange_CN = {Text = "Redeem"},
   LanguageConfig_Shop_Now_Num_Goods_Str_CN = {
-    Text = "Currently Owned: {s1}"
+    Text = "In Possession: {s1}"
   },
   LanguageConfig_Shop_Refresh_Cost_Text_CN = {
     Text = "Consumes {s1} Black Sigils"
@@ -7092,6 +7255,9 @@ Click to view details.]]
   LanguageConfig_SkinTurntableActivityDesc3_CN = {
     Text = "Skin claimed!"
   },
+  LanguageConfig_SkinTurntableActivityOwnedTip_CN = {
+    Text = "\"Candy Snatcher\" already owned. Duplicates will be converted into \"Soul Rewind Core\" ×1."
+  },
   LanguageConfig_SmallPotencyDesc_CN = {
     Text = "Minor Enlighten (Deprecated)"
   },
@@ -7117,7 +7283,7 @@ Consume a specified quantity of "Reality Verge" to unlock.
     Text = "EXP Boost {s1}%"
   },
   LanguageConfig_SocialSystemAccumulatedRatingThisWeek_CN = {
-    Text = "Weekly Total Score"
+    Text = "Weekly Cumulative Score"
   },
   LanguageConfig_SocialSystemAddNewFans_CN = {
     Text = "New Followers"
@@ -7160,31 +7326,27 @@ Consume a specified quantity of "Reality Verge" to unlock.
   LanguageConfig_SocialSystemFollowed_CN = {Text = "Followed"},
   LanguageConfig_SocialSystemHighestRecord_CN = {Text = "Record"},
   LanguageConfig_SocialSystemHighestTitle_CN = {Text = "Title"},
-  LanguageConfig_SocialSystemInterrelated_CN = {Text = "Mutuals"},
+  LanguageConfig_SocialSystemInterrelated_CN = {Text = "Mutual"},
   LanguageConfig_SocialSystemIntroductionNone_CN = {
-    Text = "No description available"
+    Text = "No description"
   },
   LanguageConfig_SocialSystemIntroductionNotYetEdited_CN = {
-    Text = "Click to enter a description"
+    Text = "Enter description"
   },
   LanguageConfig_SocialSystemIntroduction_CN = {Text = "Edit Bio"},
   LanguageConfig_SocialSystemInvitation_CN = {
     Text = "The Invitation"
   },
-  LanguageConfig_SocialSystemJustVisited_CN = {
-    Text = "Just Arrived"
-  },
+  LanguageConfig_SocialSystemJustVisited_CN = {Text = "Recent"},
   LanguageConfig_SocialSystemLeaveNoteName_CN = {
     Text = "Nickname for [{s1}]. Clears on unfollow."
   },
   LanguageConfig_SocialSystemLikeEmptyStatusDesc_CN = {
-    Text = "Go and like more interesting Keepers."
+    Text = "No liked Keepers yet? Go show some love to other Keepers!"
   },
-  LanguageConfig_SocialSystemLikeHistory_CN = {
-    Text = "Like Records"
-  },
+  LanguageConfig_SocialSystemLikeHistory_CN = {Text = "Like"},
   LanguageConfig_SocialSystemLookupEmptyStatusDesc_CN = {
-    Text = "Click to refresh and meet more interesting Keepers"
+    Text = "Refresh to meet more Keepers."
   },
   LanguageConfig_SocialSystemLookupEmptyStatusTitle_CN = {
     Text = "No strangers yet"
@@ -7194,19 +7356,19 @@ Consume a specified quantity of "Reality Verge" to unlock.
   LanguageConfig_SocialSystemModifyRemarks_CN = {Text = "Edit Notes"},
   LanguageConfig_SocialSystemNewAddition_CN = {Text = "NEW"},
   LanguageConfig_SocialSystemNewFansTip_CN = {
-    Text = "You can view {s1} newly added <plural value=\"{s1}\" singular=\"follower\" plural=\"followers\">."
+    Text = "View the most recent {s1} new <plural value=\"{s1}\" singular=\"follower\" plural=\"followers\">."
   },
   LanguageConfig_SocialSystemNoFoundInTheSearch_CN = {
-    Text = "No other Keepers found"
+    Text = "No Keepers found"
   },
   LanguageConfig_SocialSystemRank_CN = {
     Text = "Leaderboard"
   },
   LanguageConfig_SocialSystemSchoolTowerGap_CN = {
-    Text = "Lightless Realm: Fissure"
+    Text = "Lightless Realm"
   },
   LanguageConfig_SocialSystemSchoolTowerWheelGap_CN = {
-    Text = "Lightless Realm: Rotation Gap"
+    Text = "Lightless Realm: Rotation"
   },
   LanguageConfig_SocialSystemSearchPlayers_CN = {Text = "Enter UID"},
   LanguageConfig_SocialSystemSearchResult_CN = {
@@ -7222,12 +7384,14 @@ Consume a specified quantity of "Reality Verge" to unlock.
   LanguageConfig_SocialSystemStrollingAround_CN = {
     Text = "Wandering..."
   },
-  LanguageConfig_SocialSystemSurveyProgress_CN = {Text = "Operation"},
+  LanguageConfig_SocialSystemSurveyProgress_CN = {
+    Text = "Investigation"
+  },
   LanguageConfig_SocialSystemVisitedDaysAgo_CN = {
     Text = "Visited {s1} days ago"
   },
   LanguageConfig_SocialSystemVisitedHoursAgo_CN = {
-    Text = "Visited {s1}hrs ago"
+    Text = "Visited {s1} hours ago"
   },
   LanguageConfig_SocialSystemVisitedMinutesAgo_CN = {
     Text = "Visited {s1} minutes ago"
@@ -7247,13 +7411,13 @@ Consume a specified quantity of "Reality Verge" to unlock.
     Text = "Liked you {s1} days ago"
   },
   LanguageConfig_SocializeAdmireTime_Hour_CN = {
-    Text = "Liked you {s1}hrs ago"
+    Text = "Liked you {s1} hours ago"
   },
   LanguageConfig_SocializeAdmireTime_JustNow_CN = {
-    Text = "Just Liked You"
+    Text = "Liked you just now"
   },
   LanguageConfig_SocializeAdmireTime_Minute_CN = {
-    Text = "Liked you {s1} mins ago"
+    Text = "Liked you {s1} minutes ago"
   },
   LanguageConfig_SocializeAwakerLevel_CN = {
     Text = "Awakener Level"
@@ -7302,6 +7466,12 @@ Consume a specified quantity of "Reality Verge" to unlock.
   LanguageConfig_SocializeOnLineState_Manual_CN = {
     Text = "Viewing Academic Progress..."
   },
+  LanguageConfig_SocializeOnLineState_PVPDraft_CN = {
+    Text = "Traphase Matching (Draft Pick)..."
+  },
+  LanguageConfig_SocializeOnLineState_PVPPreBuilt_CN = {
+    Text = "Traphase Matching (All Pick)..."
+  },
   LanguageConfig_SocializeOnLineState_PVP_CN = {
     Text = "Traphase Matching..."
   },
@@ -7327,7 +7497,7 @@ Consume a specified quantity of "Reality Verge" to unlock.
     Text = "Online {s1}h ago"
   },
   LanguageConfig_SocializeOnLineTime_Minute_CN = {
-    Text = "Online {s1}min ago"
+    Text = "Online {s1}m ago"
   },
   LanguageConfig_SocializeOnLineTime_Month_CN = {
     Text = "Online {s1} <plural value=\"{s1}\" singular=\"month\" plural=\"months\"> ago"
@@ -7354,10 +7524,10 @@ Consume a specified quantity of "Reality Verge" to unlock.
     Text = "Followed you {s1} days ago"
   },
   LanguageConfig_Socialize_FollowTime_Hour_CN = {
-    Text = "Followed you {s1}hrs ago"
+    Text = "Followed you {s1} hours ago"
   },
   LanguageConfig_Socialize_FollowTime_JustNow_CN = {
-    Text = "Followed just now"
+    Text = "Followed you just now"
   },
   LanguageConfig_Socialize_FollowTime_Minute_CN = {
     Text = "Followed you {s1} minutes ago"
@@ -7376,7 +7546,7 @@ Consume a specified quantity of "Reality Verge" to unlock.
     Text = "Ashen Ruins"
   },
   LanguageConfig_SpecialShopNoStrengthRelicTips_CN = {
-    Text = "No Relic can be strengthened."
+    Text = "No Relic available for enhancing."
   },
   LanguageConfig_SpecialShopRefreshCostLabel_CN = {Text = "Cost"},
   LanguageConfig_SpecialSubplotTipsText_CN = {
@@ -7442,7 +7612,7 @@ Consume 7 "Reality Verges" to unlock.
     Text = "Event Closed"
   },
   LanguageConfig_StageCopyUnlockDescFomat_CN = {
-    Text = "Unlocking in {s1}"
+    Text = "To Unlock: {s1}"
   },
   LanguageConfig_StageHideRewardsButton_CN = {
     Text = "Hidden ({s1}/{s2})"
@@ -7458,6 +7628,14 @@ May the Silver Key illuminate your path.]]
   LanguageConfig_StageInitialStateContent_CN = {Text = "\"%s\": %s"},
   LanguageConfig_StageInitialStateTitle_1_CN = {Text = "Buffs"},
   LanguageConfig_StageInitialStateTitle_CN = {Text = "Debuffs"},
+  LanguageConfig_StageMadnessDifficultTipsContent_CN = {
+    Text = [[
+The road ahead is fraught with danger, hiding threats beyond human capability to overcome.
+Prepare thoroughly and make every decision with care.
+Pay tribute to those who dare to confront the darkness and the unknown.
+May the Silver Key illuminate your path.]]
+  },
+  LanguageConfig_StageMadnessDifficultTipsTitle_CN = {Text = "Warning"},
   LanguageConfig_StageOpenCountdownText_CN = {
     Text = "Unlocking after: {s1}"
   },
@@ -7468,7 +7646,7 @@ May the Silver Key illuminate your path.]]
     Text = "Achievements"
   },
   LanguageConfig_StageUnlockCountdownText_CN = {
-    Text = "Unlocking in {s1}d {s2}hrs"
+    Text = "Unlocking in {s1}d {s2}h"
   },
   LanguageConfig_StarRatingRules_CN = {
     Text = "Exploration in each stage is evaluated based on the number of turns in the boss battle, with a maximum of 3 stars per stage. Accumulating stars grants Silver Core rewards."
@@ -7498,9 +7676,7 @@ May the Silver Key illuminate your path.]]
   LanguageConfig_StoreBuyCancel_CN = {Text = "Cancel"},
   LanguageConfig_StoreBuyConfirm_CN = {Text = "Confirm"},
   LanguageConfig_StoreEnchantmentCancel_CN = {Text = "Cancel"},
-  LanguageConfig_StoreEnchantmentConfirmTitle_CN = {
-    Text = "Engrave This Card?"
-  },
+  LanguageConfig_StoreEnchantmentConfirmTitle_CN = {Text = "Engrave?"},
   LanguageConfig_StoreEnchantmentConfirm_CN = {Text = "Confirm"},
   LanguageConfig_StoreGiveBloodTitle_CN = {Text = "Perception"},
   LanguageConfig_StoreGiveBlood_CN = {
@@ -7663,7 +7839,7 @@ Reach Keeper Level 25 to unlock: "Verboten Covenant," which provides Covenant, e
   LanguageConfig_SubplotActivityRewardTimeTips_CN = {
     Text = [[
 
-<GrayState:(Unlocking in {s1}d {s2}hrs)>]]
+<GrayState:(Unlocking in {s1}d {s2}h)>]]
   },
   LanguageConfig_SubplotFreeTips_CN = {
     Text = "During the event, enjoy <WeaponEffect_Num:Free Access> to the following investigation content."
@@ -7734,11 +7910,15 @@ Once an Awakener and Wheel are chosen, they cannot be changed for this event.]]
   LanguageConfig_SummonSelectAwakerBtnUnClickTips_CN = {
     Text = "Please Select an Awakener First"
   },
-  LanguageConfig_SummonSelectAwakerOwnedLabel_CN = {Text = "Owned"},
+  LanguageConfig_SummonSelectAwakerOwnedLabel_CN = {
+    Text = "In Possession"
+  },
   LanguageConfig_SummonTargetPoolNotSelectTips_CN = {
     Text = "Select a Wheel of Destiny to start Awakening"
   },
-  LanguageConfig_SummonTrial_CN = {Text = "Trial"},
+  LanguageConfig_SummonTrial_CN = {
+    Text = "Awakener Trial"
+  },
   LanguageConfig_SummonTripleLabel_CN = {Text = "×3"},
   LanguageConfig_SummonTypeText_0_CN = {
     Text = "Standard WoD Awakening"
@@ -7756,7 +7936,7 @@ Once an Awakener and Wheel are chosen, they cannot be changed for this event.]]
     Text = "Self-Select Character Awakening"
   },
   LanguageConfig_SummonTypeText_15_CN = {
-    Text = "Fated Soiree · Triple Awakening"
+    Text = "Fated Soiree: Triple Awakening"
   },
   LanguageConfig_SummonTypeText_16_CN = {
     Text = "Oathbound Oracle"
@@ -7812,7 +7992,7 @@ If the SSR obtained from this awakening is not one of the selected Rate-Up Awake
     Text = "<SummonOrange:{s1} Awakeners of Choice> Rate-Up Banner"
   },
   LanguageConfig_SummonType_14SummonDesc2_CN = {
-    Text = "Once selected, this term cannot be changed again"
+    Text = "Cannot be changed once selected"
   },
   LanguageConfig_SummonType_17FinishSelect_CN = {
     Text = "Confirm Selection"
@@ -7835,7 +8015,7 @@ If the SSR obtained from this awakening is not one of the selected Rate-Up Awake
   LanguageConfig_SummonType_17SelectType_4_CN = {Text = "Male"},
   LanguageConfig_SummonType_17SelectType_5_CN = {Text = "Female"},
   LanguageConfig_SummonType_17SelectedDesc_CN = {
-    Text = "Awakeners and Recommended WoDs Designated"
+    Text = "Awakeners & WoDs Selected"
   },
   LanguageConfig_SummonType_17SelectedTips_CN = {
     Text = "{s1} selected"
@@ -7880,7 +8060,7 @@ If the SSR obtained from this awakening is not one of the selected Rate-Up Awake
   LanguageConfig_Summon_ReselectTimes_CN = {
     Text = "Rerolls: {s1}/{s2}"
   },
-  LanguageConfig_Summon_Reselect_Btn_CN = {Text = "Awaken"},
+  LanguageConfig_Summon_Reselect_Btn_CN = {Text = "Reawaken"},
   LanguageConfig_Summon_SchoolSelected_CN = {
     Text = "Current Selection: {s1}"
   },
@@ -7953,6 +8133,7 @@ The conditions to unlock reenactment vary for different stages. When locked, the
   LanguageConfig_TDJZMainDia1_CN = {
     Text = "The eternal night is approaching. Flock to the light for redemption."
   },
+  LanguageConfig_TagRemaining_CN = {Text = "Remaining"},
   LanguageConfig_TalentActivationConditionPrompt_CN = {
     Text = "Activation Conditions Must Be Met"
   },
@@ -8108,7 +8289,7 @@ Note: Awakeners in their Genesis form cannot be assigned.]]
     Text = "This task has been completed and cannot be recalled."
   },
   LanguageConfig_Task_Dispatch_Hour_CN = {
-    Text = "{s1}hrs {s2}min"
+    Text = "{s1}h {s2}m"
   },
   LanguageConfig_Task_Dispatch_LeftTime_CN = {
     Text = "Remaining [to Be Deleted]"
@@ -8120,7 +8301,7 @@ Note: Awakeners in their Genesis form cannot be assigned.]]
     Text = "{s1} Minutes"
   },
   LanguageConfig_Task_Dispatch_NeedTime_CN = {
-    Text = "Requires {s1}hrs"
+    Text = "Requires {s1}h"
   },
   LanguageConfig_Task_Dispatch_NeedTime_Min_CN = {
     Text = "Takes {s1} Minutes"
@@ -8165,7 +8346,7 @@ As the Keeper Level increases, items in the Exchange Shop will be upgraded and n
     Text = "In Progress"
   },
   LanguageConfig_Task_State_Received_CN = {
-    Text = "Reward Claimed"
+    Text = "Rewards Claimed"
   },
   LanguageConfig_Task_SubTab_Achievement_CN = {
     Text = "Achievements"
@@ -8194,9 +8375,7 @@ As the Keeper Level increases, items in the Exchange Shop will be upgraded and n
   LanguageConfig_TeamRecommendLevel_CN = {
     Text = "Rec. Lv: {s1}"
   },
-  LanguageConfig_TeamSchoolRequired_CN = {
-    Text = "Party Requirements"
-  },
+  LanguageConfig_TeamSchoolRequired_CN = {Text = "Require:"},
   LanguageConfig_TeamSkillStrength_CN = {
     Text = "Skill Strength"
   },
@@ -8279,13 +8458,13 @@ As the Keeper Level increases, items in the Exchange Shop will be upgraded and n
     Text = "No Blacklist"
   },
   LanguageConfig_TextEventNotFinished_CN = {
-    Text = "Unlocks after completing \"{s1}\""
+    Text = "Clear \"{s1}\""
   },
   LanguageConfig_TextFightBoss_CN = {
     Text = "Stellar Requiem"
   },
   LanguageConfig_TextUnlockEvent_CN = {
-    Text = "Unlocks after completing \"{s1}\""
+    Text = "Clear \"{s1}\""
   },
   LanguageConfig_Text_Discount_Unlock_CN = {
     Text = "Limited-Time Offer"
@@ -8394,14 +8573,23 @@ During Auto-Transcription, each transcription result will be displayed, and you 
     Text = "No Covenant available to Bind. Please select at least one."
   },
   LanguageConfig_TrinketBindRuleDesc_CN = {
-    Text = "<Title:Covenant Binding>\nKeepers can now bind Covenants to Awakeners.\nEach Awakener has 6 binding slots (one Covenant per slot).\nOnce bound, the Covenant’s primary attribute is increased by 50%.\nBound Covenants will not appear in your Inventory or the Alchemy system.\nIf an Awakener has no Covenant equipped in a lineup or Support slot, their bound Covenant will be automatically equipped.\nUpgrading a bound Covenant will not unbind it; its boosted attributes will update automatically.\n\n<Title:Covenant Unbind>\nTo change or remove a bind, use the unbind option on the Covenant Bind screen.\nUnbinding a single slot costs 10 Covenants of the same type (any slot position can be used as cost)."
+    Text = [[
+<Title:Covenant Binding>
+Keepers can now bind Covenants to Awakeners.
+Each Awakener has 6 binding slots (one Covenant per slot).
+Once bound, the Covenant's primary attribute is increased by 50%.
+Bound Covenants will not appear in your Inventory or the Alchemy system.
+If an Awakener has no Covenant equipped in a lineup or Support slot, their bound Covenant will be automatically equipped.
+Upgrading a bound Covenant will not unbind it; its boosted attributes will update automatically.
+
+<Title:Covenant Unbind>
+To change or remove a bind, use the unbind option on the Covenant Bind screen.
+Unbinding a single slot costs 10 Covenants of the same type (any slot position can be used as cost).]]
   },
   LanguageConfig_TrinketBindSuccessTips_CN = {
     Text = "Covenant Bound Successfully"
   },
-  LanguageConfig_TrinketBind_CN = {
-    Text = "Bind Covenants"
-  },
+  LanguageConfig_TrinketBind_CN = {Text = "Bind"},
   LanguageConfig_TrinketChangeBindSuccessTips_CN = {
     Text = "Covenant Binding Modified Successfully"
   },
@@ -8469,14 +8657,12 @@ When choosing to lock one attribute, you can check "Consume Remembrance Quills t
     Text = "No attributes"
   },
   LanguageConfig_TrinketEquipped_CN = {Text = "Equipped"},
-  LanguageConfig_TrinketFilterMainAttrTitle_CN = {
-    Text = "Mainstat: (affected by position)"
-  },
+  LanguageConfig_TrinketFilterMainAttrTitle_CN = {Text = "Mainstat"},
   LanguageConfig_TrinketFilterPartTitle_CN = {Text = "Position"},
   LanguageConfig_TrinketFilterSubAttrTitle_CN = {Text = "Substat"},
   LanguageConfig_TrinketFilterSuitTitle_CN = {Text = "Set"},
   LanguageConfig_TrinketGetNewEntries_CN = {
-    Text = "Transcribe for new Substats"
+    Text = "Transcribe to roll new Substats"
   },
   LanguageConfig_TrinketInvalidPrompt_CN = {
     Text = "<Block:{s1}><Damage:The 6-piece set bonus is a Team Unique effect and cannot be stacked. This effect is currently active on <Block:{s2}>, and therefore it is not active here.>"
@@ -8509,7 +8695,7 @@ When choosing to lock one attribute, you can check "Consume Remembrance Quills t
   LanguageConfig_TrinketStrengCostItemNotEnoughTips_CN = {
     Text = "Insufficient Thousand Faces Seal"
   },
-  LanguageConfig_TrinketStrengthNeed_CN = {Text = "Consumes"},
+  LanguageConfig_TrinketStrengthNeed_CN = {Text = "Requires"},
   LanguageConfig_TrinketStrengthTitle_CN = {
     Text = "Covenant Details"
   },
@@ -8564,9 +8750,7 @@ When choosing to lock one attribute, you can check "Consume Remembrance Quills t
     Text = "Overflow Materials"
   },
   LanguageConfig_TrinketUpgradeConsume_CN = {Text = "Materials"},
-  LanguageConfig_TrinketUpgradeLevelSuccess_CN = {
-    Text = "Successfully Enhanced"
-  },
+  LanguageConfig_TrinketUpgradeLevelSuccess_CN = {Text = "Enhanced"},
   LanguageConfig_TrinketUpgradeNoneMats_CN = {
     Text = "No Covenants with matching sets and positions"
   },
@@ -8574,7 +8758,7 @@ When choosing to lock one attribute, you can check "Consume Remembrance Quills t
     Text = "Select Upgrade Materials"
   },
   LanguageConfig_TrinketUpgrade_CN = {Text = "Upgrade"},
-  LanguageConfig_Trinket_Suggest_Btn_CN = {Text = "HOT"},
+  LanguageConfig_Trinket_Suggest_Btn_CN = {Text = "Rec."},
   LanguageConfig_TrinketsEquipedByAwakersTips_CN = {
     Text = "The following Covenant is currently being equipped. Do you wish to proceed?"
   },
@@ -8587,7 +8771,7 @@ When choosing to lock one attribute, you can check "Consume Remembrance Quills t
     Text = "Triple Kill!!"
   },
   LanguageConfig_TripleSummonReward_CN = {
-    Text = "1 Awaken · Triple Rewards"
+    Text = "1 Awakening & Triple Rewards"
   },
   LanguageConfig_Tuluhuodong1_CN = {
     Text = "Choose \"Slumber\" or \"Awaken\"."
@@ -8625,21 +8809,21 @@ When choosing to lock one attribute, you can check "Consume Remembrance Quills t
   LanguageConfig_UIKeeperSkillChoose_CN = {Text = "Select"},
   LanguageConfig_UIKeeperSkillUsed_CN = {Text = "In Use"},
   LanguageConfig_UI_Recharge_Panel_DayShopItemRefresh_CN = {
-    Text = "{s1}d {s2}hrs"
+    Text = "{s1}d {s2}h"
   },
   LanguageConfig_UI_Recharge_Panel_DayShopItemRefresh_Hour_CN = {
-    Text = "{s1}hrs {s2}min"
+    Text = "{s1}h {s2}m"
   },
   LanguageConfig_UI_Recharge_Panel_Deadline_CN = {
-    Text = "{s1}d {s2}hrs until removal"
+    Text = "{s1}d {s2}h until removal"
   },
   LanguageConfig_UI_Recharge_Panel_Deadline_Hour_CN = {
-    Text = "{s1}hrs and {s2}min until removal"
+    Text = "{s1}h {s2}m until removal"
   },
   LanguageConfig_UI_Recharge_Panel_HaveItemCondition_CN = {
     Text = "Unlock after Obtaining {s1}"
   },
-  LanguageConfig_UI_Recharge_Panel_HourShopItemRefresh_CN = {Text = "0d {s1}hrs"},
+  LanguageConfig_UI_Recharge_Panel_HourShopItemRefresh_CN = {Text = "0d {s1}h"},
   LanguageConfig_UI_Recharge_Panel_Main_Text_Toggle_Battle_Pass_CN = {
     Text = "Curriculum Honor"
   },
@@ -8650,10 +8834,10 @@ When choosing to lock one attribute, you can check "Consume Remembrance Quills t
     Text = "Sediment Exchange"
   },
   LanguageConfig_UI_Recharge_Panel_Main_Text_Toggle_Normal_GiftBag_CN = {
-    Text = "Selected Gift Box"
+    Text = "Selected Giftboxes"
   },
   LanguageConfig_UI_Recharge_Panel_Main_Text_Toggle_Normal_Month_CN = {
-    Text = "Moonphase vigil"
+    Text = "Moonphase Vigil"
   },
   LanguageConfig_UI_Recharge_Panel_Main_Text_Toggle_Normal_Recharge_CN = {
     Text = "Prime Extraction"
@@ -8665,13 +8849,13 @@ When choosing to lock one attribute, you can check "Consume Remembrance Quills t
     Text = "Reach Keeper Level {s1}"
   },
   LanguageConfig_UI_Recharge_Panel_SpecialSaleDeadline_CN = {
-    Text = "Ends in {s1}d and {s2}hrs"
+    Text = "Ending in {s1}d {s2}h"
   },
   LanguageConfig_UI_Recharge_Panel_SpecialSaleDeadline_Hour_CN = {
-    Text = "Ends in {s1}hrs {s2}min"
+    Text = "Ending in {s1}h {s2}m"
   },
   LanguageConfig_UI_WeekBoss_Refresh_CN = {
-    Text = "Refresh in {s1}d and {s2}hrs"
+    Text = "Refresh in {s1}d {s2}h"
   },
   LanguageConfig_UWHXSideDia1_CN = {
     Text = "Heh... Is this really all you've got?"
@@ -8689,11 +8873,9 @@ When choosing to lock one attribute, you can check "Consume Remembrance Quills t
     Text = "Over-Exaltation"
   },
   LanguageConfig_UltlSkillName_CN = {Text = "Exalt"},
-  LanguageConfig_UltraPotencyCommingsoon_CN = {
-    Text = "Stay Tuned..."
-  },
+  LanguageConfig_UltraPotencyCommingsoon_CN = {Text = "Stay Tuned"},
   LanguageConfig_UltraPotencyDesc_CN = {
-    Text = "When an Awakener reaches Psyche Surge +12, the \"Absolute Axiom\" is activated."
+    Text = "When the Psyche Surge of the Awakener reaches +12, the \"Absolute Axiom\" is activated, granting unique effects."
   },
   LanguageConfig_UltraPotencyKeywords_CN = {
     Text = "<UltraPotencyKeywords:Absolute Axiom>"
@@ -8811,9 +8993,7 @@ When choosing to lock one attribute, you can check "Consume Remembrance Quills t
   LanguageConfig_WeaponPreviewTitle_CN = {
     Text = "Wheel of Destiny Preview"
   },
-  LanguageConfig_WeaponRandomChestTipTitle_CN = {
-    Text = "Randomly Obtain a Wheel of Destiny"
-  },
+  LanguageConfig_WeaponRandomChestTipTitle_CN = {Text = "Random WoD"},
   LanguageConfig_WeaponRandomSelectTitle_CN = {Text = "Random WoD"},
   LanguageConfig_WeaponReachBreakthroughLimit_CN = {
     Text = "Level Maxed"
@@ -8834,16 +9014,14 @@ When choosing to lock one attribute, you can check "Consume Remembrance Quills t
     Text = "Click the WoD to view details"
   },
   LanguageConfig_WeaponSelectTitle_CN = {
-    Text = "WoD Selection"
+    Text = "Select Wheel of Destiny"
   },
   LanguageConfig_WeaponSelectUseDetailTips_CN = {
     Text = "Long press the WoD to view details"
   },
   LanguageConfig_WeaponSortTypeName_1_CN = {Text = "Level"},
   LanguageConfig_WeaponSortTypeName_2_CN = {Text = "Rarity"},
-  LanguageConfig_WeaponSortTypeName_3_CN = {
-    Text = "Acquisition Order"
-  },
+  LanguageConfig_WeaponSortTypeName_3_CN = {Text = "Recent"},
   LanguageConfig_WeaponSortTypeName_4_CN = {Text = "Realm"},
   LanguageConfig_WeaponSortTypeName_5_CN = {Text = "Ascension"},
   LanguageConfig_WeaponTypeName_CN = {
@@ -8855,7 +9033,7 @@ When choosing to lock one attribute, you can check "Consume Remembrance Quills t
   LanguageConfig_WeaponUnequip_CN = {
     Text = "Not Equipped"
   },
-  LanguageConfig_Weapon_Suggest_Btn_CN = {Text = "HOT"},
+  LanguageConfig_Weapon_Suggest_Btn_CN = {Text = "Rec."},
   LanguageConfig_WeekChallengeAwakerCannotChoose_CN = {
     Text = "Out of Attempts"
   },
@@ -8883,7 +9061,7 @@ Keepers can reset progress for Domain levels that have been completed; upon rese
     Text = "Reward Preview"
   },
   LanguageConfig_WeekChallengeRulesOfPlay_CN = {
-    Text = "Lightless Realm: Fissure"
+    Text = "Lightless Realm"
   },
   LanguageConfig_WeekChallengeStarNumReach_CN = {
     Text = "Challenge star goal reached."
@@ -9011,7 +9189,7 @@ Conquer the Doom and win rare rewards.]]
   LanguageConfig_statistic_state_concept_poison_CN = {Text = "Poison"},
   LanguageConfig_statistic_state_concept_sacrifice_CN = {Text = "Sacrifice"},
   LanguageConfig_statistic_type_filter_block_CN = {Text = "Shield"},
-  LanguageConfig_statistic_type_filter_damage_CN = {Text = "Damage"},
+  LanguageConfig_statistic_type_filter_damage_CN = {Text = "DMG"},
   LanguageConfig_statistic_type_filter_heal_CN = {Text = "Heal"},
   LanguageConfig_test_api_a1_CN = {
     Text = "Choose 1 group of Posses to unleash in sequence"

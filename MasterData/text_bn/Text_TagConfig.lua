@@ -153,7 +153,7 @@ local Text_TagConfig = readonly({
     Text = "কাইন্ড"
   },
   TagConfig_90643_TagDesc = {
-    Text = "এরা গভীর সাগর থেকে এসেছে।"
+    Text = "এরা সমুদ্রের গভীর থেকে আগত।"
   },
   TagConfig_90643_TagName = {
     Text = "অ্যাকুওর"

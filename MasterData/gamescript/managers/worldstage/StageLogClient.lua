@@ -2,8 +2,7 @@ local System = require("System.System")
 local StageLogClient = System.NewClass("StageLogClient")
 
 function StageLogClient:IsEnabled()
-  do return end
-  return ApplicationUtils.is_editor_mode
+  return ApplicationUtils.is_editor_mode()
 end
 
 function StageLogClient:GetCsLogInstance()

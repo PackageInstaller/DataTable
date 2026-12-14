@@ -51,7 +51,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Exageras, mi tienda solo hace intercambios justos. Si vienen demasiados clientes que solo miran y no compran, también me dará dolor de cabeza."
   },
   PVPOpeningVoice_100016_AwakerVoiceContent = {
-    Text = "¿Un esclavo que no conoce el miedo? Muy bien, muy interesante. Será divertido entrenarlo."
+    Text = "¿Un esclavo que no le teme a lo desconocido? Perfecto. Muy entretenido de entrenar."
   },
   PVPOpeningVoice_100017_AwakerVoiceContent = {
     Text = "¡Qué fe tan aburrida que un dios requiera que sus creyentes abandonen todos sus deseos."
@@ -423,7 +423,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Convertirse en... cenizas..."
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "Nautilus, ¡máxima velocidad!"
+    Text = "Ilusión, ¡máxima velocidad!"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
     Text = "Una vez que cometes un error, solo se requiere un castigo; si cometes el mismo error dos veces, eso es estupidez. Odio a los sirvientes estúpidos."
@@ -799,7 +799,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Purificaré los pecados en tu corazón."
   },
   PVPOpeningVoice_120281_AwakerVoiceContent = {
-    Text = "Hmph, irrespetuoso."
+    Text = "Hm, irrespetuoso"
   },
   PVPOpeningVoice_120282_AwakerVoiceContent = {
     Text = "¿Vas a ofrecerme el supremo pergamino del nacimiento de los dioses?"
@@ -1143,6 +1143,72 @@ local Text_PVPOpeningVoice = readonly({
   },
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "A ver... ¿cuál de vosotros parece un aperitivo fácil...?"
+  },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "Texto temporal reservado para el Dios Rey Tulu"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_154173_AwakerVoiceContent = {
+    Text = "Texto temporal"
+  },
+  PVPOpeningVoice_154174_AwakerVoiceContent = {
+    Text = "Texto temporal"
   },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "Parece que pisé una rama mientras me movía sigilosamente..."
@@ -1709,7 +1775,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "¡Sé testigo de esta visión de la realidad!"
   },
   PVPOpeningVoice_99927_AwakerVoiceContent = {
-    Text = "¡Por favor, escucha este poema de amor del ruiseñor para la rosa!"
+    Text = "¡Por favor, escucha el poema de amor de este ruiseñor a la rosa!"
   },
   PVPOpeningVoice_99928_AwakerVoiceContent = {
     Text = "¡Entendido, Instructora Alva!"

@@ -15,8 +15,7 @@ function GuideModel:SyncFromDataCenter()
 end
 
 function GuideModel:GetGuideCfg()
-  do return end
-  return GuideUtils.GetCurGuideCfg
+  return GuideUtils.GetCurGuideCfg()
 end
 
 function GuideModel:GetGuideContent()
@@ -31,8 +30,7 @@ function GuideModel:GetHeadIcon()
   end
   local awaker = cfg.AwakerHead
   if tonumber(awaker) then
-    do return AwakerDataUtils.GetLittleIcon, tonumber(awaker) end
-    return AwakerDataUtils.GetLittleIcon, tonumber(awaker)
+    return AwakerDataUtils.GetLittleIcon(tonumber(awaker))
   end
   if type(awaker) == "string" then
     return awaker

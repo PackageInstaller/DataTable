@@ -99,8 +99,7 @@ function M.set_heartbeat_options(_options)
 end
 
 function M.get_heartbeat_options()
-  do return end
-  return server.get_heartbeat_options, nil
+  return server.get_heartbeat_options()
 end
 
 local real_init_func_has_invoked = false
@@ -157,8 +156,7 @@ M.SYSTEM_GAME = chat_base.SYSTEM_GAME
 local start_with = E.Utils.start_with
 
 function M.get_session_type(session_id)
-  do return chat_base.get_session_type end
-  return chat_base.get_session_type, session_id
+  return chat_base.get_session_type(session_id)
 end
 
 function M.personal_session_id(with_player_id)

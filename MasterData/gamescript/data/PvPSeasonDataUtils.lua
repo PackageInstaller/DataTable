@@ -75,12 +75,10 @@ end
 
 function PvPSeasonDataUtils.GetSeasonData(pvpType)
   if pvpType == PvpDefine.PvpType.PreBuilt then
-    do return SeasonRotationModel.Instance.GetPvpPrebuildSeasonData end
-    return SeasonRotationModel.Instance.GetPvpPrebuildSeasonData, SeasonRotationModel.Instance
+    return SeasonRotationModel.Instance:GetPvpPrebuildSeasonData()
   end
   if pvpType == PvpDefine.PvpType.Draft then
-    do return SeasonRotationModel.Instance.GetPvpDraftSeasonData end
-    return SeasonRotationModel.Instance.GetPvpDraftSeasonData, SeasonRotationModel.Instance
+    return SeasonRotationModel.Instance:GetPvpDraftSeasonData()
   end
 end
 
@@ -150,14 +148,11 @@ function PvPSeasonDataUtils.GetPvpBattleTimeDesc(timestamp)
     return ""
   end
   if d >= 1 then
-    do return LT.Textf, "PVPRecordTime_Day", math.floor(d) end
-    return LT.Textf, "PVPRecordTime_Day", math.floor(d)
+    return LT.Textf("PVPRecordTime_Day", math.floor(d))
   elseif h >= 1 then
-    do return LT.Textf, "PVPRecordTime_Hour", math.floor(h) end
-    return LT.Textf, "PVPRecordTime_Hour", math.floor(h)
+    return LT.Textf("PVPRecordTime_Hour", math.floor(h))
   end
-  do return LT.Textf, "PVPRecordTime_Minute", math.floor(math.max(1, m)) end
-  return LT.Textf, "PVPRecordTime_Minute", math.floor(math.max(1, m))
+  return LT.Textf("PVPRecordTime_Minute", math.floor(math.max(1, m)))
 end
 
 return PvPSeasonDataUtils

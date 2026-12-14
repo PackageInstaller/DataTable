@@ -23,32 +23,27 @@ end
 
 function AwakerSkinCfgUtils.GetSkinQualityImage(skinTid)
   local quality = AwakerSkinCfgUtils.GetSkinQuality(skinTid)
-  do return ItemQualityCfgUtils.GetCfgField, "ItemQualityColor" end
-  return ItemQualityCfgUtils.GetCfgField, "ItemQualityColor", quality
+  return ItemQualityCfgUtils.GetCfgField("ItemQualityColor", quality)
 end
 
 function AwakerSkinCfgUtils.GetSkinQualityBottomImage(skinTid)
   local quality = AwakerSkinCfgUtils.GetSkinQuality(skinTid)
-  do return ItemQualityCfgUtils.GetCfgField, "ItemQualityFrame" end
-  return ItemQualityCfgUtils.GetCfgField, "ItemQualityFrame", quality
+  return ItemQualityCfgUtils.GetCfgField("ItemQualityFrame", quality)
 end
 
 function AwakerSkinCfgUtils.GetSkinShopQualityImage(skinTid)
   local quality = AwakerSkinCfgUtils.GetSkinQuality(skinTid)
-  do return ItemQualityCfgUtils.GetCfgField, "GiftBagQualityRes" end
-  return ItemQualityCfgUtils.GetCfgField, "GiftBagQualityRes", quality
+  return ItemQualityCfgUtils.GetCfgField("GiftBagQualityRes", quality)
 end
 
 function AwakerSkinCfgUtils.GetSkinShopQualityBottomImage(skinTid)
   local quality = AwakerSkinCfgUtils.GetSkinQuality(skinTid)
-  do return ItemQualityCfgUtils.GetCfgField, "ShopItemQualityRes" end
-  return ItemQualityCfgUtils.GetCfgField, "ShopItemQualityRes", quality
+  return ItemQualityCfgUtils.GetCfgField("ShopItemQualityRes", quality)
 end
 
 function AwakerSkinCfgUtils.GetSkinItemQualityBottomImage(skinTid)
   local quality = AwakerSkinCfgUtils.GetSkinQuality(skinTid)
-  do return ItemQualityCfgUtils.GetCfgField, "PaitingFrame" end
-  return ItemQualityCfgUtils.GetCfgField, "PaitingFrame", quality
+  return ItemQualityCfgUtils.GetCfgField("PaitingFrame", quality)
 end
 
 return AwakerSkinCfgUtils

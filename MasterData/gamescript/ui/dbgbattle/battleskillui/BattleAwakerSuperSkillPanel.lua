@@ -7,19 +7,16 @@ function BattleAwakerSuperSkillPanel:OnBind(binder)
 end
 
 function BattleAwakerSuperSkillPanel:_GetUltiSkillDesc()
-  do return self.battleAwakerInfo.GetSuperUltlSkillDesc end
-  return self.battleAwakerInfo.GetSuperUltlSkillDesc, self.battleAwakerInfo
+  return self.battleAwakerInfo:GetSuperUltlSkillDesc()
 end
 
 function BattleAwakerSuperSkillPanel:_GetSkillName()
   local awakerData = self.battleAwakerInfo:GetAwakerDataModel()
   local info = AwakerDataUtils.GetSuperUltiSkillInfo(awakerData.tid)
   if info and info.name then
-    do return LT.Text end
-    return LT.Text, info.name
+    return LT.Text(info.name)
   end
-  do return Super._GetSkillName end
-  return Super._GetSkillName, self
+  return Super._GetSkillName(self)
 end
 
 return BattleAwakerSuperSkillPanel

@@ -2,12 +2,14 @@ local TrinketFilterAttrsPanel, Super = System.NewClass("TrinketFilterAttrsPanel"
 TrinketFilterAttrsPanel.uiResCls = UI_Alchemy_Popup_AttributeResource
 local TrinketFilterState = CommonDefine.TrinketFilterState
 
-function TrinketFilterAttrsPanel:ctor()
+function TrinketFilterAttrsPanel:ctor(awakerTid)
   Super.ctor(self)
+  self.awakerTid = awakerTid or 0
 end
 
 function TrinketFilterAttrsPanel:OnBind(binder)
   self.binder = binder
+  self.recAttrTidMap = AwakerTrinketDataUtils.GetRecommendAttrTidMap(self.awakerTid)
   self:BindAttrsList(binder)
   self:BindCommonPopupConfirm(binder)
 end
@@ -40,6 +42,7 @@ function TrinketFilterAttrsPanel:_FillCellBaseInfo(uiRes, attrId)
   local attrType = DT.ActorAttrType[attrId]
   self.binder:SetImage(uiRes.Image_Icon, attrType.Icon)
   self.binder:SetText(uiRes.Text_All, LT.Text(attrType.Text))
+  self.binder:SetActive(uiRes.Image_Rec_Attr, self.recAttrTidMap[attrId] == true)
 end
 
 function TrinketFilterAttrsPanel:_FillCellToggles(uiRes, attrId)

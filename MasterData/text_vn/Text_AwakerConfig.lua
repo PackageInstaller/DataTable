@@ -17,9 +17,7 @@ local Text_AwakerConfig = readonly({
     Text = "Chăm chú vào vẻ đẹp khiến người ta rùng mình này, cô ấy \"yêu\" bạn, Ngài sẽ mãi mãi, mãi mãi \"đồng hành\" cùng bạn."
   },
   AwakerConfig_125346_Title = {Text = "Xu"},
-  AwakerConfig_125346_VoiceActor = {
-    Text = "Điền Trung Lý Huệ"
-  },
+  AwakerConfig_125346_VoiceActor = {Text = "Tanaka Rie"},
   AwakerConfig_125346_Weight = {Text = "?+105lbs"},
   AwakerConfig_130226_Age = {
     Text = "không biết"
@@ -42,14 +40,6 @@ local Text_AwakerConfig = readonly({
     Text = "Kawamura Midori"
   },
   AwakerConfig_130226_Weight = {Text = "?"},
-  AwakerConfig_130384_Age = {Text = "?"},
-  AwakerConfig_130384_Gender = {Text = "Nữ"},
-  AwakerConfig_130384_Gi = {Text = "?"},
-  AwakerConfig_130384_Height = {Text = "?"},
-  AwakerConfig_130384_Name = {Text = "Tsathoggua"},
-  AwakerConfig_130384_Painter = {Text = "Bala bala"},
-  AwakerConfig_130384_Title = {Text = "Tsathoggua"},
-  AwakerConfig_130384_Weight = {Text = "?"},
   AwakerConfig_130901_Age = {
     Text = "7 tháng 13"
   },
@@ -86,6 +76,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132340_Title = {
     Text = "Thực Thể Cấm Kỵ"
   },
+  AwakerConfig_132340_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132340_Weight = {Text = "?"},
   AwakerConfig_132374_Age = {Text = "?"},
   AwakerConfig_132374_Gender = {Text = "Nam"},
@@ -101,6 +92,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132374_Title = {
     Text = "Thực Thể Cấm Kỵ"
   },
+  AwakerConfig_132374_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132374_Weight = {Text = "?"},
   AwakerConfig_132375_Age = {Text = "?"},
   AwakerConfig_132375_Gender = {Text = "Nam"},
@@ -116,6 +108,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132375_Title = {
     Text = "Thực Thể Cấm Kỵ"
   },
+  AwakerConfig_132375_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132375_Weight = {Text = "?"},
   AwakerConfig_132376_Age = {Text = "?"},
   AwakerConfig_132376_Gender = {Text = "Nam"},
@@ -131,6 +124,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132376_Title = {
     Text = "Thực Thể Cấm Kỵ"
   },
+  AwakerConfig_132376_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132376_Weight = {Text = "?"},
   AwakerConfig_141302_Age = {
     Text = "27 tháng 8"
@@ -149,7 +143,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_141302_Title = {Text = "Pontus"},
   AwakerConfig_141302_VoiceActor = {
-    Text = "Suwa Junichi"
+    Text = "Suwabe Junichi"
   },
   AwakerConfig_141302_Weight = {
     Text = "Không thể đo lường"
@@ -165,6 +159,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_143941_Title = {
     Text = "Thái Tuế"
   },
+  AwakerConfig_143941_VoiceActor = {Text = "Maruna"},
   AwakerConfig_143941_Weight = {Text = "?"},
   AwakerConfig_145363_Age = {
     Text = "3 tháng 21"
@@ -187,7 +182,7 @@ local Text_AwakerConfig = readonly({
     Text = "Lotan: Ngư Thần"
   },
   AwakerConfig_145363_VoiceActor = {
-    Text = "Miyazono Miku"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_147397_Age = {Text = "3 tháng 7"},
   AwakerConfig_147397_Characteristic = {
@@ -201,7 +196,69 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_147397_Title = {
     Text = "Mộ Tinh·Tincture"
   },
-  AwakerConfig_147397_VoiceActor = {Text = "Okabe Mika"},
+  AwakerConfig_147397_VoiceActor = {
+    Text = "Okamoto Mika"
+  },
+  AwakerConfig_148578_Age = {Text = "5 tháng 5"},
+  AwakerConfig_148578_AwakerIntroduction = {
+    Text = "·Từng là kỵ sĩ chết trong hận thù, nay trong cơ thể vẫn cuộn trào lớp bùn đen mất kiểm soát, chiến đấu vì điều mới tìm được đáng để bảo hộ.\n·Khi \"Sôi Sục\" liên tục tích lũy, sát thương càng thêm ấn tượng, gánh nặng bản thân phải gánh chịu cũng càng nặng nề; vào thời khắc then chốt sẽ chuyển hóa toàn bộ \"Sôi Sục\" thành sức mạnh bảo hộ.\n·Trong ải lần này, sẽ mang theo Ogier: Tử Thệ cấp 50, cấp kỹ năng 5, Khai Linh 3 ra trận, khi hiệp bắt đầu rút 3 lá bài, nhận 3 điểm Tính Lực, tất cả Thể Thức Tỉnh nhận 20 Cuồng Khí."
+  },
+  AwakerConfig_148578_Gender = {Text = "Nam"},
+  AwakerConfig_148578_Introduction = {
+    Text = "Đừng nghe lời Thầm thì đầy cám dỗ đó, Ngài sẽ dẫn dắt bạn rơi thẳng xuống địa ngục. Con đường đã rẽ lối trước mắt, bước về phía sát lục hay Bảo vệ, câu trả lời nằm trong tim bạn."
+  },
+  AwakerConfig_148578_Name = {
+    Text = "Ogier: Tử Thệ"
+  },
+  AwakerConfig_148578_Painter = {Text = "Bala bala"},
+  AwakerConfig_148578_SummonSlogan = {
+    Text = "Hiệp sĩ một lần nữa giương cao khiên và giáo trước bóng tối bất khả chiến bại, anh sẽ giành lấy vinh quang cho mình, hoặc đón nhận cái chết."
+  },
+  AwakerConfig_148578_Title = {
+    Text = "Ogier: Tử Thệ"
+  },
+  AwakerConfig_148578_VoiceActor = {Text = "Otowa Rina"},
+  AwakerConfig_151844_Age = {
+    Text = "Ngày 22 tháng 2"
+  },
+  AwakerConfig_151844_AwakerIntroduction = {
+    Text = "·Nữ phù thủy uể oải nhưng uyên bác, có thể Pha Chế các loại thuốc mang nhiều công dụng để hỗ trợ đồng đội hoặc gây nhiễu địch, nhưng mỗi lần hành động cô lại rơi vào giấc ngủ trong chốc lát.\n·Nếu người cô trân quý bị đe dọa hay xâm hại, vị nữ phù thủy vốn thờ ơ thường ngày sẽ bộc phát sức mạnh khiến người ta khiếp sợ, không kẻ địch nào có thể an toàn chịu đựng cơn thịnh nộ của cô.\n·Trong màn chơi này, Vivian và lơ-tan với Cấp độ 50, cấp độ kỹ năng 5, khởi linh 3 sẽ xuất chiến, khi trận đấu bắt đầu nhận được 300 điểm lực lượng, mỗi hiệp rút thêm 2 lá bài, nhận 2 Điểm tính toán."
+  },
+  AwakerConfig_151844_Gender = {Text = "Nữ"},
+  AwakerConfig_151844_Introduction = {
+    Text = "Đừng bao giờ làm phiền giấc ngủ của nữ phù thủy, nếu không cô ấy sẽ trút lên bạn cơn thịnh nộ khó lòng chống đỡ."
+  },
+  AwakerConfig_151844_Name = {Text = "Vivian"},
+  AwakerConfig_151844_Painter = {Text = "Bala bala"},
+  AwakerConfig_151844_SummonSlogan = {
+    Text = "Thảm họa khiến chẳng ai sống sót sắp ập đến ư? Được rồi, được rồi, cứ để cô ấy ngủ thêm một giấc đã…"
+  },
+  AwakerConfig_151844_Title = {Text = "Vivian"},
+  AwakerConfig_151844_VoiceActor = {
+    Text = "Yuduki Kazuka"
+  },
+  AwakerConfig_151844_Weight = {
+    Text = "Bạn có lịch sự không?"
+  },
+  AwakerConfig_153811_Age = {Text = "?"},
+  AwakerConfig_153811_Gender = {Text = "Nam"},
+  AwakerConfig_153811_Gi = {Text = "?"},
+  AwakerConfig_153811_Height = {Text = "?"},
+  AwakerConfig_153811_Introduction = {
+    Text = "Văn bản tạm thời"
+  },
+  AwakerConfig_153811_Name = {
+    Text = "Thần Vương·Tulô"
+  },
+  AwakerConfig_153811_Painter = {Text = "Bala bala"},
+  AwakerConfig_153811_SummonSlogan = {
+    Text = "Văn bản tạm thời"
+  },
+  AwakerConfig_153811_Title = {
+    Text = "Thần Vương·Tulô"
+  },
+  AwakerConfig_153811_VoiceActor = {Text = "Maruna"},
+  AwakerConfig_153811_Weight = {Text = "?"},
   AwakerConfig_15560_Age = {
     Text = "10 tháng 28"
   },
@@ -221,12 +278,14 @@ local Text_AwakerConfig = readonly({
     Text = "Đừng mù quáng tin vào vẻ ngọt ngào bên ngoài, dưới lớp vỏ nhiệt tình có thể ẩn chứa linh hồn xấu xa."
   },
   AwakerConfig_15560_Title = {Text = "Pandia"},
-  AwakerConfig_15560_VoiceActor = {Text = "Cam Yuuki"},
+  AwakerConfig_15560_VoiceActor = {
+    Text = "Tachibana Yuki"
+  },
   AwakerConfig_15562_Age = {
     Text = "1 tháng 31"
   },
   AwakerConfig_15562_AwakerIntroduction = {
-    Text = "·Khi kết thúc lượt, nếu 「Lửa Xanh」 ở trong bộ bài hoặc không gian siêu việt, nó sẽ được nâng cấp thành <DerivativeCardKeywords_19:「Lửa Xanh Bị Phân Huỷ」>, sau khi nâng cấp có thể gây thương cao hơn và <IntoxicationIconKeywords:trúng độc>. \n·Khi đối mặt với thương nhiều đợt, thông qua 「lửa dụ dỗ」 có thể nhận được nhiều lá 「Lửa Xanh」. \n·Cơn thịnh nộ bùng phát có thể phát hành tất cả các thẻ bài của Liz trong tay mà không cần sức tính toán, tích lũy Lửa Xanh sẽ gây sát thương bùng nổ cao. \n·Trong thử thách này, Liz cấp 50, kỹ năng cấp 5, khởi linh cấp 3 sẽ tham chiến, mỗi lượt sẽ nhận được 7 điểm <PowerIconKeywords:lực lượng>, 15 điểm điên cuồng, sau khi bắt đầu lượt siêu việt còn sẽ nhận được 100 điểm điên cuồng. Kẻ địch sẽ được tăng cường trong lượt đầu tiên."
+    Text = "·Khi kết thúc lượt, nếu \"Lửa Xanh\" ở trong bộ bài hoặc không gian siêu việt, nó sẽ được nâng cấp thành <DerivativeCardKeywords_19:\"Lửa Xanh Bị Phân Huỷ\">, sau khi nâng cấp có thể gây thương cao hơn và <IntoxicationIconKeywords:trúng độc>. \n·Khi đối mặt với thương nhiều đợt, thông qua \"lửa dụ dỗ\" có thể nhận được nhiều lá \"Lửa Xanh\". \n·Cơn thịnh nộ bùng phát có thể phát hành tất cả các thẻ bài của Liz trong tay mà không cần sức tính toán, tích lũy Lửa Xanh sẽ gây sát thương bùng nổ cao. \n·Trong thử thách này, Liz cấp 50, kỹ năng cấp 5, khởi linh cấp 3 sẽ tham chiến, mỗi lượt sẽ nhận được 7 điểm <PowerIconKeywords:lực lượng>, 15 điểm điên cuồng, sau khi bắt đầu lượt siêu việt còn sẽ nhận được 100 điểm điên cuồng. Kẻ địch sẽ được tăng cường trong lượt đầu tiên."
   },
   AwakerConfig_15562_Characteristic = {
     Text = "Trúng độc bùng phát    vòng tuần hoàn tài nguyên"
@@ -242,7 +301,7 @@ local Text_AwakerConfig = readonly({
     Text = "Đầu ngón chân quay vòng đã mang theo ước mơ của cô, sự theo đuổi của cô, và khi tất cả sụp đổ, ngọn lửa xanh lục cháy bừng từ sự căm hận và tuyệt vọng."
   },
   AwakerConfig_15562_Title = {Text = "Liz"},
-  AwakerConfig_15562_VoiceActor = {Text = "Aoi Yuka"},
+  AwakerConfig_15562_VoiceActor = {Text = "Aoike Yuka"},
   AwakerConfig_15562_Weight = {Text = "?"},
   AwakerConfig_15563_Age = {
     Text = "8 tháng 20"
@@ -264,7 +323,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15563_Title = {Text = "Tulu"},
   AwakerConfig_15563_VoiceActor = {
-    Text = "Miyazono Miku"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15564_Age = {
     Text = "5 tháng 20"
@@ -287,7 +346,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15564_Title = {Text = "Goliath"},
   AwakerConfig_15564_VoiceActor = {
-    Text = "Mộc Hạ Chương Thừa"
+    Text = "Kinoshita Akitsugu"
   },
   AwakerConfig_15564_Weight = {Text = "?"},
   AwakerConfig_15565_Age = {
@@ -333,7 +392,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15566_Title = {Text = "Celeste"},
   AwakerConfig_15566_VoiceActor = {
-    Text = "Phong Đào"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15566_Weight = {Text = "?"},
   AwakerConfig_15567_Age = {
@@ -380,7 +439,7 @@ local Text_AwakerConfig = readonly({
     Text = "Ramona: Thời Quy"
   },
   AwakerConfig_15568_VoiceActor = {
-    Text = "Yamamoto Aiko"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15569_Age = {
     Text = "3 tháng 21"
@@ -399,7 +458,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15569_Title = {Text = "Lotan"},
   AwakerConfig_15569_VoiceActor = {
-    Text = "Miyazono Miku"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15570_Age = {Text = "1 tháng 1"},
   AwakerConfig_15570_Characteristic = {
@@ -416,7 +475,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15570_Title = {Text = "Doll"},
   AwakerConfig_15570_VoiceActor = {
-    Text = "Ngư Cốc Gia Đại"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15571_Age = {Text = "9 tháng 9"},
   AwakerConfig_15571_AwakerIntroduction = {
@@ -436,7 +495,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15571_Title = {Text = "Karen"},
   AwakerConfig_15571_VoiceActor = {
-    Text = "Nikomi Yukino"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15572_Age = {Text = "4 tháng 1"},
   AwakerConfig_15572_AwakerIntroduction = {
@@ -455,9 +514,7 @@ local Text_AwakerConfig = readonly({
     Text = "Biến mất những thứ hữu hình là trò gì? Buổi biểu diễn của cô ấy có thể đánh cắp linh hồn."
   },
   AwakerConfig_15572_Title = {Text = "Casiah"},
-  AwakerConfig_15572_VoiceActor = {
-    Text = "Thất Túc Lãm"
-  },
+  AwakerConfig_15572_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15573_Age = {Text = "6 tháng 8"},
   AwakerConfig_15573_Characteristic = {
     Text = "Thương    phá vỡ phòng ngự"
@@ -473,7 +530,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15573_Title = {Text = "Aurita"},
   AwakerConfig_15573_VoiceActor = {
-    Text = "Điền Thôn Dụ Gia Lợi"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15574_Age = {Text = "3 tháng 7"},
   AwakerConfig_15574_AwakerIntroduction = {
@@ -492,7 +549,9 @@ local Text_AwakerConfig = readonly({
     Text = "Trong lồng vàng tơ, dưới xiềng xích vô hình, chim sơn ca chỉ hót, chỉ hót."
   },
   AwakerConfig_15574_Title = {Text = "Tinct"},
-  AwakerConfig_15574_VoiceActor = {Text = "Okabe Mika"},
+  AwakerConfig_15574_VoiceActor = {
+    Text = "Okamoto Mika"
+  },
   AwakerConfig_15575_Age = {Text = "4 tháng 8"},
   AwakerConfig_15575_AwakerIntroduction = {
     Text = "·Điên cuồng bùng phát và Thức tỉnh linh tri có khả năng rút bài mạnh mẽ, tăng tỷ lệ dung sai của đội. \n·\"Dòng chảy sâu thẳm\" có thể khiến râu chạm mỗi lần tấn công gây <IntoxicationIconKeywords:trúng độc> lên tất cả kẻ địch. Khi kết hợp với việc điều khiển râu chạm tấn công và \"Biển cuồng nhiệt\", có thể áp dụng lượng lớn <IntoxicationIconKeywords:trúng độc> lên kẻ địch chỉ trong một lần. \n·Trong thử thách này, Pháp Luân Tư cấp 50, kỹ năng cấp 5, khởi linh 3 sẽ xuất chiến. Kẻ địch nhận tăng cường ngay lượt đầu."
@@ -511,7 +570,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15575_Title = {Text = "Faros"},
   AwakerConfig_15575_VoiceActor = {
-    Text = "Phong Đào"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15575_Weight = {Text = "?"},
   AwakerConfig_15576_Age = {
@@ -538,7 +597,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15577_Age = {Text = "3 tháng 7"},
   AwakerConfig_15577_AwakerIntroduction = {
-    Text = "·Bùng nổ điên cuồng có thể cung cấp kháng cự tử vong vĩnh viễn cho phe ta. \n ·Sau khi kích hoạt kháng cự tử vong, khả năng phòng thủ và khả năng hồi phục sẽ được nâng cao. \n ·Khai mở linh trí và thẻ lệnh đều có thể nhận được nhiều phản công và làm yếu kẻ thù <PowerIconKeywords:lực lượng>, có lợi thế khi đối mặt với nhiều kẻ thù và nhiều lần sát thương. \n ·Trong cấp độ này, sẽ mang theo Phiệt cấp 50, kỹ năng cấp 5, khởi linh 3 ra trận, mỗi lượt nhận 30 <EmbryoFusionIconKeywords:Dung hợp Phôi thai>, 10 điểm điên cuồng, kẻ thù trong hai lượt đầu sẽ nhận được tăng cường."
+    Text = "·Bùng nổ có thể cung cấp kháng cự tử vong vĩnh viễn cho phe ta.\n·Sau khi kích hoạt kháng cự tử vong, năng lực phòng thủ và năng lực Trả lời đều sẽ được tăng cường.\n·Khai mở linh trí và thẻ lệnh đều có thể nhận được lượng lớn phản công và làm suy yếu <PowerIconKeywords:sức mạnh> kẻ địch, có ưu thế khi đối mặt với nhiều kẻ địch và nhiều lần sát thương.\n·Trong ải lần này, sẽ mang theo Phiệt Cấp độ 50, Cấp độ kỹ năng 5, khởi linh 3 xuất chiến, mỗi hiệp nhận được 30 <EmbryoFusionIconKeywords:Dung hợp Phôi thai>, 10 điểm điên cuồng, kẻ địch 2 hiệp đầu sẽ nhận được tăng cường."
   },
   AwakerConfig_15577_Characteristic = {
     Text = "Kháng cự tử vong    chiếm đoạt sức mạnh"
@@ -564,6 +623,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15578_Name = {Text = "Jenkin"},
   AwakerConfig_15578_Painter = {Text = "Bala bala"},
   AwakerConfig_15578_Title = {Text = "Jenkin"},
+  AwakerConfig_15578_VoiceActor = {Text = "Maruna"},
   AwakerConfig_15579_Age = {Text = "9 tháng 7"},
   AwakerConfig_15579_AwakerIntroduction = {
     Text = "·Sở hữu khả năng phòng ngự mạnh mẽ và cung cấp điên cuồng. \n·Bùng nổ có thể khiến 1 thể thức tỉnh khác nhận được nhiều điên cuồng, giúp họ có thể giải phóng nhiều bùng nổ hơn, thậm chí liên tục giải phóng bùng nổ trong 1 lượt. \n·Khai mở linh trí cho phép nhận phản công khi áp dụng lá chắn, cũng có khả năng phản công khi đối mặt với nhiều kẻ thù. \nTrong cấp độ này, sẽ mang theo Winkel cấp 50, kỹ năng cấp 5, khởi linh cấp 3 và lơ-tan ra trận, trong trận thử nghiệm sẽ nhận được tăng cường, kẻ thù sẽ nhận được tăng cường trong lượt đầu tiên."
@@ -581,9 +641,7 @@ local Text_AwakerConfig = readonly({
     Text = "Ngay cả bóng tối trong ký ức cũng sẽ thu hút lời nguyền đáng sợ ấy."
   },
   AwakerConfig_15579_Title = {Text = "Winkle"},
-  AwakerConfig_15579_VoiceActor = {
-    Text = "Thất Túc Lãm"
-  },
+  AwakerConfig_15579_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15580_Age = {
     Text = "12 tháng 7"
   },
@@ -603,9 +661,7 @@ local Text_AwakerConfig = readonly({
     Text = "Hoa súng chưa nở, hòa mình vào lòng đại dương."
   },
   AwakerConfig_15580_Title = {Text = "Nymphaea"},
-  AwakerConfig_15580_VoiceActor = {
-    Text = "Đông Hải Lâm Á Dụ"
-  },
+  AwakerConfig_15580_VoiceActor = {Text = "Shoji Ayu"},
   AwakerConfig_15581_Age = {
     Text = "6 tháng 15"
   },
@@ -625,12 +681,10 @@ local Text_AwakerConfig = readonly({
     Text = "\"mẹ, ở đâu?\""
   },
   AwakerConfig_15581_Title = {Text = "Lily"},
-  AwakerConfig_15581_VoiceActor = {
-    Text = "Thịnh Huệ Lý Hoa"
-  },
+  AwakerConfig_15581_VoiceActor = {Text = "Mori Erika"},
   AwakerConfig_15582_Age = {Text = "7 tháng 2"},
   AwakerConfig_15582_AwakerIntroduction = {
-    Text = "·Thẻ lệnh có hiệu ứng độc đáo <O07CardKeyWord:tế lễ>, sẽ chuyển hóa <O07CardKeyWord2:「thánh lễ」> tăng cường thẻ lệnh. \n·Sử dụng cơn điên cuồng bùng phát không chỉ có thể nhận được nhiều <O07CardKeyWord2:「thánh lễ」> hơn, mà còn sẽ nhận được các hiệu ứng khác nhau dựa trên tư thế râu chạm khác nhau. \n·Ba thẻ Thức tỉnh linh tri thức được đánh ra dần dần, mỗi thẻ có khả năng khác nhau, cuối cùng còn có thể liên tục nhận được thẻ tăng cường mạnh mẽ 「hình bóng thần quốc」. \n·Trong lần thử thách này, sẽ mang theo Miriam và Ô Ryta cấp độ 50, kỹ năng cấp độ 5, khởi linh 3, giới hạn bài trong tay +2, Miriam ban đầu có 35 điên cuồng, mỗi lượt nhận được 20 điểm điên cuồng."
+    Text = "·Thẻ lệnh có hiệu ứng độc đáo <O07CardKeyWord:tế lễ>, sẽ chuyển hóa <O07CardKeyWord2:\"thánh lễ\"> tăng cường thẻ lệnh. \n·Sử dụng cơn điên cuồng bùng phát không chỉ có thể nhận được nhiều <O07CardKeyWord2:\"thánh lễ\"> hơn, mà còn sẽ nhận được các hiệu ứng khác nhau dựa trên tư thế râu chạm khác nhau. \n·Ba thẻ Thức tỉnh linh tri thức được đánh ra dần dần, mỗi thẻ có khả năng khác nhau, cuối cùng còn có thể liên tục nhận được thẻ tăng cường mạnh mẽ \"hình bóng thần quốc\". \n·Trong lần thử thách này, sẽ mang theo Miriam và Ô Ryta cấp độ 50, kỹ năng cấp độ 5, khởi linh 3, giới hạn bài trong tay +2, Miriam ban đầu có 35 điên cuồng, mỗi lượt nhận được 20 điểm điên cuồng."
   },
   AwakerConfig_15582_Characteristic = {
     Text = "Râu chạm sinh thành    hỗ trợ cuồng nộ"
@@ -646,7 +700,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15582_Title = {Text = "Miryam"},
   AwakerConfig_15582_VoiceActor = {
-    Text = "Bắc Kỳ Đồng"
+    Text = "Kitazaki Hitomi"
   },
   AwakerConfig_15583_Age = {
     Text = "2 tháng 14"
@@ -667,7 +721,9 @@ local Text_AwakerConfig = readonly({
     Text = "Cẩn thận, nỗi buồn của cô ấy còn khó đối phó hơn cả gai hoa hồng."
   },
   AwakerConfig_15583_Title = {Text = "Horla"},
-  AwakerConfig_15583_VoiceActor = {Text = "Cam Yuuki"},
+  AwakerConfig_15583_VoiceActor = {
+    Text = "Tachibana Yuki"
+  },
   AwakerConfig_15584_Age = {Text = "2 tháng 9"},
   AwakerConfig_15584_AwakerIntroduction = {
     Text = "\n·Sinh lực càng thấp, thương và trả lời càng mạnh. \n·Tích lũy phôi thai trước, sử dụng cơn thịnh nộ bùng nổ không giới hạn <DevouredIconKeywords:tiêu thụ> để gây ra một lượng sát thương lớn. \n·Trong màn này, sẽ mang theo Sorrel cấp 50, kỹ năng cấp 5, khởi linh 3, sinh lực ban đầu là 40%."
@@ -686,7 +742,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15584_Title = {Text = "Sorel"},
   AwakerConfig_15584_VoiceActor = {
-    Text = "Điền Thôn Dụ Gia Lợi"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15585_Age = {Text = "5 tháng 5"},
   AwakerConfig_15585_Characteristic = {
@@ -705,9 +761,7 @@ local Text_AwakerConfig = readonly({
     Text = "\"Tôi sẽ không để bất kỳ ai bị thương nữa.\""
   },
   AwakerConfig_15585_Title = {Text = "Ogier"},
-  AwakerConfig_15585_VoiceActor = {
-    Text = "Yama Tsubasa (Otoha Risa)"
-  },
+  AwakerConfig_15585_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15586_Age = {
     Text = "11 tháng 2"
   },
@@ -728,7 +782,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15586_Title = {Text = "Wanda"},
   AwakerConfig_15586_VoiceActor = {
-    Text = "Bản Đa Ma Lệ Tử"
+    Text = "Honda Mariko"
   },
   AwakerConfig_15587_Age = {
     Text = "12 tháng 25"
@@ -772,13 +826,13 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15588_Title = {Text = "Alva"},
   AwakerConfig_15588_VoiceActor = {
-    Text = "Nikomi Yukino"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15589_Age = {
     Text = "12 tháng 22"
   },
   AwakerConfig_15589_AwakerIntroduction = {
-    Text = "· Là 「Mẹ Thần」 được những người dấn thân vào biển tôn kính, bà đã thiết lập trật tự mới để bảo vệ tất cả thần dân, gia tăng mạnh mẽ hiệu ứng cơ bản của khu vực biển sâu. \n· Định mệnh đảo ngược đã ban cho bà quyền năng tối thượng, có khả năng hiến tế sinh mạng của kẻ thù như một món quà dâng lên thần linh, nhưng quyền lực cấm kỵ thường phải trả một cái giá rất đắt... \n· Trong màn chơi này, sẽ có sự xuất hiện của 「Mộng sinh · Muphí」 và 「Tulô」 với cấp độ 50, cấp kỹ năng 5, và khai linh 3."
+    Text = "· Là \"Mẹ Thần\" được những người dấn thân vào biển tôn kính, bà đã thiết lập trật tự mới để bảo vệ tất cả thần dân, gia tăng mạnh mẽ hiệu ứng cơ bản của khu vực biển sâu. \n· Định mệnh đảo ngược đã ban cho bà quyền năng tối thượng, có khả năng hiến tế sinh mạng của kẻ thù như một món quà dâng lên thần linh, nhưng quyền lực cấm kỵ thường phải trả một cái giá rất đắt... \n· Trong màn chơi này, sẽ có sự xuất hiện của \"Mộng sinh · Muphí\" và \"Tulô\" với cấp độ 50, cấp kỹ năng 5, và khai linh 3."
   },
   AwakerConfig_15589_Characteristic = {
     Text = "Kích hoạt râu chạm    bổ sung sức tính toán"
@@ -820,7 +874,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15590_Title = {Text = "Daffodil"},
   AwakerConfig_15590_VoiceActor = {
-    Text = "Tiểu Thanh Thuỷ Á Mỹ"
+    Text = "Koshimizu Ami"
   },
   AwakerConfig_15591_Age = {
     Text = "6 tháng 27"
@@ -839,7 +893,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15591_Title = {Text = "Aigis"},
   AwakerConfig_15591_VoiceActor = {
-    Text = "Yamamoto Ainoh"
+    Text = "Yamamoto Ayano"
   },
   AwakerConfig_15592_Age = {
     Text = "10 tháng 31"
@@ -860,12 +914,10 @@ local Text_AwakerConfig = readonly({
     Text = "Ngoài vẻ dịu dàng và thanh tú, sự sắc nét và tính tấn công cũng là một phần của nghệ thuật."
   },
   AwakerConfig_15592_Title = {Text = "Sanga"},
-  AwakerConfig_15592_VoiceActor = {
-    Text = "Yama Tsubasa (Otoha Risa)"
-  },
+  AwakerConfig_15592_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15593_Age = {Text = "1 tháng 1"},
   AwakerConfig_15593_AwakerIntroduction = {
-    Text = "「Tập hợp chuột」tiêu thụ sức tính toán để tạo ra <DerivativeCardKeywords_12:「đám chuột xông tới」>, tiêu thụ sức tính toán càng nhiều, số lần gây thương càng cao, có thể tích lũy sức tính toán để tạo ra sát thương cực cao trong một lần. \n·Mỗi lần sử dụng 「Brâu ra trận!」đều có thể tăng sát thương cho 「Brâu ra trận!」và <DerivativeCardKeywords_12:「đám chuột xông tới」>. \n·Cơn thịnh nộ bùng phát và Thức tỉnh linh tri có thể tăng tỷ lệ chí mạng và thương harming chí mạng của Jenkin, tiếp tục tăng cường khả năng tấn công của Jenkin. \n·Trong lượt này, sẽ xuất chiến với Jenkin cấp độ 50, kỹ năng cấp 5, khởi linh 3, mỗi lượt sẽ nhận được 1 lá <DerivativeCardKeywords_4:「cảm hứng」>, kẻ địch sẽ nhận được tăng cường trong lượt đầu tiên."
+    Text = "\"Tập hợp chuột\"tiêu thụ sức tính toán để tạo ra <DerivativeCardKeywords_12:\"đám chuột xông tới\">, tiêu thụ sức tính toán càng nhiều, số lần gây thương càng cao, có thể tích lũy sức tính toán để tạo ra sát thương cực cao trong một lần. \n·Mỗi lần sử dụng \"Brâu ra trận!\"đều có thể tăng sát thương cho \"Brâu ra trận!\"và <DerivativeCardKeywords_12:\"đám chuột xông tới\">. \n·Cơn thịnh nộ bùng phát và Thức tỉnh linh tri có thể tăng tỷ lệ chí mạng và thương harming chí mạng của Jenkin, tiếp tục tăng cường khả năng tấn công của Jenkin. \n·Trong lượt này, sẽ xuất chiến với Jenkin cấp độ 50, kỹ năng cấp 5, khởi linh 3, mỗi lượt sẽ nhận được 1 lá <DerivativeCardKeywords_4:\"cảm hứng\">, kẻ địch sẽ nhận được tăng cường trong lượt đầu tiên."
   },
   AwakerConfig_15593_Characteristic = {
     Text = "Thương nhiều lần    bạo kích"
@@ -880,6 +932,7 @@ local Text_AwakerConfig = readonly({
     Text = "Đừng coi thường chuột, bạn sẽ phải trả giá đắt đó!"
   },
   AwakerConfig_15593_Title = {Text = "Jenkin"},
+  AwakerConfig_15593_VoiceActor = {Text = "Maruna"},
   AwakerConfig_15594_Age = {
     Text = "11 tháng 11"
   },
@@ -919,13 +972,13 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15595_Title = {Text = "Ramona"},
   AwakerConfig_15595_VoiceActor = {
-    Text = "Yamamoto Aiko"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15596_Age = {
     Text = "4 tháng 19"
   },
   AwakerConfig_15596_AwakerIntroduction = {
-    Text = "·Có khả năng sao chép thẻ bài độc đáo, sức tính toán tiêu thụ của thẻ bài đã sao chép còn giảm. \n·Thức tỉnh linh tri có thể nhận được <DerivativeCardKeywords_10:Con Thánh>, sau khi bị cơn điên cuồng bùng phát của thịt máu tiêu thụ sẽ kích hoạt 2 lần hiệu ứng nuốt chửng, khi phát hành lệnh khóa còn có thể chuyển đổi <DerivativeCardKeywords_2:「Phôi Thai」> thành <DerivativeCardKeywords_10:Con Thánh>. \n·Trong lần thử thách này, sẽ mang theo 「Thái Di Sơ」 và 「Ramona」 ở cấp độ 50, kỹ năng cấp độ 5, khởi linh cấp 3, cùng với thân thể được đánh thức và ước nguyện nhỏ nhỏ ra trận."
+    Text = "·Có khả năng sao chép thẻ bài độc đáo, sức tính toán tiêu thụ của thẻ bài đã sao chép còn giảm. \n·Thức tỉnh linh tri có thể nhận được <DerivativeCardKeywords_10:Con Thánh>, sau khi bị cơn điên cuồng bùng phát của thịt máu tiêu thụ sẽ kích hoạt 2 lần hiệu ứng nuốt chửng, khi phát hành lệnh khóa còn có thể chuyển đổi <DerivativeCardKeywords_2:\"Phôi Thai\"> thành <DerivativeCardKeywords_10:Con Thánh>. \n·Trong lần thử thách này, sẽ mang theo \"Thái Di Sơ\" và \"Ramona\" ở cấp độ 50, kỹ năng cấp độ 5, khởi linh cấp 3, cùng với thân thể được đánh thức và ước nguyện nhỏ nhỏ ra trận."
   },
   AwakerConfig_15596_Characteristic = {
     Text = "Sao chép thẻ bài    Nguồn cung điên cuồng"
@@ -941,13 +994,13 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15596_Title = {Text = "Thais"},
   AwakerConfig_15596_VoiceActor = {
-    Text = "Yamamoto Aiko"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15597_Age = {
     Text = "6 tháng 28"
   },
   AwakerConfig_15597_AwakerIntroduction = {
-    Text = "·Cơn thịnh nộ bùng phát có thể hồi phục nhiều sức sống, sức sống càng thấp hồi phục càng nhiều. \n·Sau khi Thức tỉnh linh tri thức, sử dụng thẻ lệnh của bản thân có thể nâng cao <EmbryoFusionIconKeywords:phôi hợp tử>, từ đó nhận được nhiều <DerivativeCardKeywords_2:「phôi thai」> hơn, cung cấp hỗ trợ tài nguyên cho đội hình sinh mệnh. \n·Trong lần thử thách này, sẽ mang theo Reia cấp độ 50, kỹ năng cấp 5, khởi linh 3 để tham chiến."
+    Text = "·Cơn thịnh nộ bùng phát có thể hồi phục nhiều sức sống, sức sống càng thấp hồi phục càng nhiều. \n·Sau khi Thức tỉnh linh tri thức, sử dụng thẻ lệnh của bản thân có thể nâng cao <EmbryoFusionIconKeywords:phôi hợp tử>, từ đó nhận được nhiều <DerivativeCardKeywords_2:\"phôi thai\"> hơn, cung cấp hỗ trợ tài nguyên cho đội hình sinh mệnh. \n·Trong lần thử thách này, sẽ mang theo Reia cấp độ 50, kỹ năng cấp 5, khởi linh 3 để tham chiến."
   },
   AwakerConfig_15597_Characteristic = {
     Text = "Hồi phục sức sống    tăng cường lực lượng"
@@ -983,7 +1036,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15598_Title = {Text = "Uvhash"},
   AwakerConfig_15598_VoiceActor = {
-    Text = "Morita Eion"
+    Text = "Morita Kaito"
   },
   AwakerConfig_15599_Age = {
     Text = "5 tháng 30"
@@ -1005,7 +1058,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15599_Title = {Text = "Salvador"},
   AwakerConfig_15599_VoiceActor = {
-    Text = "Nan Đại Điển"
+    Text = "Kusunoki Taiten"
   },
   AwakerConfig_15600_Age = {
     Text = "4 tháng 15"
@@ -1028,7 +1081,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15600_Title = {Text = "Agrippa"},
   AwakerConfig_15600_VoiceActor = {
-    Text = "Ishikawa Asuna"
+    Text = "Ishikawa Anna"
   },
   AwakerConfig_15601_Age = {
     Text = "7 tháng 19"
@@ -1075,7 +1128,7 @@ local Text_AwakerConfig = readonly({
     Text = "Doll: Tận Thế"
   },
   AwakerConfig_15602_VoiceActor = {
-    Text = "Ngư Cốc Gia Đại"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15603_Age = {
     Text = "9 tháng 29"
@@ -1096,7 +1149,7 @@ local Text_AwakerConfig = readonly({
     Text = "Cô ấy là cơ sở dữ liệu lớn nhất của Misaque, là máy tìm kiếm toàn năng."
   },
   AwakerConfig_15603_Title = {Text = "Erica"},
-  AwakerConfig_15603_VoiceActor = {Text = "Miura Cô"},
+  AwakerConfig_15603_VoiceActor = {Text = "Miura Saki"},
   AwakerConfig_15604_Age = {Text = "6 tháng 6"},
   AwakerConfig_15604_AwakerIntroduction = {
     Text = "·Cơn thịnh nộ bùng phát và kỹ năng đều có tính ngẫu nhiên, càng may mắn, lợi ích càng lớn. \n·Thức tỉnh linh tri có thể nhận hoặc chọn nâng cấp \"Di sản của Hỗn Loạn\". \n·Trong lần thử thách này, sẽ mang theo Lắc và Lơ-tan với cấp độ 50, kỹ năng cấp 5, khởi linh 3, ban đầu Lắc có 25% tỷ lệ chí mạng tăng cường, tất cả các sáng tạo \"Di sản của Hỗn Loạn\" và một bộ thẻ bài thêm, kẻ địch nhận tăng cường tạm thời ở lượt đầu."
@@ -1116,6 +1169,9 @@ local Text_AwakerConfig = readonly({
     Text = "\"Hãy cược thêm một lần cuối cùng? Lần này, cùng đặt cược vào tương lai của cả hai nhé.\""
   },
   AwakerConfig_15604_Title = {Text = "Ryker"},
+  AwakerConfig_15604_VoiceActor = {
+    Text = "Takanaka Yusei"
+  },
   AwakerConfig_54116_Age = {
     Text = "12 tháng 31"
   },
@@ -1136,7 +1192,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_54116_Title = {Text = "Tawil"},
   AwakerConfig_54116_VoiceActor = {
-    Text = "Yamamoto Aiko"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_54116_Weight = {
     Text = "không biết"
@@ -1158,7 +1214,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_54117_Title = {Text = "Hameln"},
   AwakerConfig_54117_VoiceActor = {
-    Text = "Dã Cung Nhất Phạm"
+    Text = "Nomiya Kazunori"
   },
   AwakerConfig_77911_Age = {Text = "?"},
   AwakerConfig_77911_Gender = {Text = "Nữ"},
@@ -1171,6 +1227,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77911_Title = {
     Text = "Kền kền"
   },
+  AwakerConfig_77911_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77911_Weight = {Text = "?"},
   AwakerConfig_77913_Age = {
     Text = "Ngày 30 tháng 8"
@@ -1188,9 +1245,7 @@ local Text_AwakerConfig = readonly({
     Text = "Cô ấy là mặt trời không bao giờ lặn, sẽ mang đến cái chết bình đẳng."
   },
   AwakerConfig_77913_Title = {Text = "Kathigu-ra"},
-  AwakerConfig_77913_VoiceActor = {
-    Text = "Lông chim ưu hảo"
-  },
+  AwakerConfig_77913_VoiceActor = {Text = "Toba Yuko"},
   AwakerConfig_77914_Age = {Text = "?"},
   AwakerConfig_77914_Gender = {Text = "Nữ"},
   AwakerConfig_77914_Gi = {Text = "?"},
@@ -1198,6 +1253,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77914_Name = {Text = "Lantigos"},
   AwakerConfig_77914_Painter = {Text = "Bala bala"},
   AwakerConfig_77914_Title = {Text = "Lantigos"},
+  AwakerConfig_77914_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77914_Weight = {Text = "?"},
   AwakerConfig_77917_Age = {
     Text = "Ngày 20 tháng 6"
@@ -1216,7 +1272,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77917_Title = {Text = "Pollux"},
   AwakerConfig_77917_VoiceActor = {
-    Text = "Phùng Triều Quang Minh"
+    Text = "Aizawa Mitsuaki"
   },
   AwakerConfig_77918_Age = {
     Text = "24 tháng 5"
@@ -1235,7 +1291,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77918_Title = {Text = "Arachne"},
   AwakerConfig_77918_VoiceActor = {
-    Text = "Oonishi Saori"
+    Text = "Onishi Saori"
   },
   AwakerConfig_77921_Age = {
     Text = "27 tháng 4"
@@ -1253,6 +1309,9 @@ local Text_AwakerConfig = readonly({
     Text = "Tiên nữ ban phước, hoan nghênh cúng dường! Vị ân nhân này, muốn chọn mức giá nào?"
   },
   AwakerConfig_77921_Title = {Text = "Caraboo"},
+  AwakerConfig_77921_VoiceActor = {
+    Text = "Kugimiya Rie"
+  },
   AwakerConfig_77922_Age = {
     Text = "Ngày 3 tháng 10"
   },
@@ -1269,6 +1328,7 @@ local Text_AwakerConfig = readonly({
     Text = "Trách nhiệm của cô ấy, bổn phận của cô ấy, sinh mạng của cô ấy đều gắn liền với con tàu, ngoài ra, không còn gì khác."
   },
   AwakerConfig_77922_Title = {Text = "Corposant"},
+  AwakerConfig_77922_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77923_Age = {
     Text = "Ngày 20 tháng 6"
   },
@@ -1303,6 +1363,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77924_Title = {
     Text = "Chim Shatak"
   },
+  AwakerConfig_77924_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77924_Weight = {Text = "?"},
   AwakerConfig_77925_Age = {
     Text = "16 tháng 8"
@@ -1353,6 +1414,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77927_Title = {
     Text = "Pharaon Đen"
   },
+  AwakerConfig_77927_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77927_Weight = {Text = "?"},
   AwakerConfig_77928_Age = {Text = "?"},
   AwakerConfig_77928_Gender = {Text = "Nữ"},
@@ -1361,19 +1423,8 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77928_Name = {Text = "Afrugomon"},
   AwakerConfig_77928_Painter = {Text = "Bala bala"},
   AwakerConfig_77928_Title = {Text = "Afrugomon"},
+  AwakerConfig_77928_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77928_Weight = {Text = "?"},
-  AwakerConfig_78754_Age = {Text = "?"},
-  AwakerConfig_78754_Gender = {Text = "Nữ"},
-  AwakerConfig_78754_Gi = {Text = "?"},
-  AwakerConfig_78754_Height = {Text = "?"},
-  AwakerConfig_78754_Name = {
-    Text = "Chúa Tịch Giấc của Nguồn Gốc"
-  },
-  AwakerConfig_78754_Painter = {Text = "Bala bala"},
-  AwakerConfig_78754_Title = {
-    Text = "Chúa Tịch Giấc của Nguồn Gốc"
-  },
-  AwakerConfig_78754_Weight = {Text = "?"},
   AwakerConfig_78840_Age = {Text = "?"},
   AwakerConfig_78840_Characteristic = {
     Text = "Tìm kiếm thẻ bài    nhiều lần thương"
@@ -1389,7 +1440,7 @@ local Text_AwakerConfig = readonly({
     Text = "Mèo trường Misaque"
   },
   AwakerConfig_78840_VoiceActor = {
-    Text = "Yamamoto Aiko"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78840_Weight = {Text = "?"},
   AwakerConfig_78841_Age = {Text = "?"},
@@ -1407,7 +1458,7 @@ local Text_AwakerConfig = readonly({
     Text = "Mèo trường Misaque"
   },
   AwakerConfig_78841_VoiceActor = {
-    Text = "Yamamoto Aiko"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78841_Weight = {Text = "?"},
   AwakerConfig_94450_Age = {
@@ -1432,21 +1483,6 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_94450_VoiceActor = {
     Text = "Hasegawa Ikumi"
   },
-  AwakerConfig_94451_Age = {Text = "5 tháng 5"},
-  AwakerConfig_94451_AwakerIntroduction = {
-    Text = "·Từng là hiệp sĩ chết trong oán hận, trong người vẫn còn cuộn trào bùn đen tối tăm không thể kiểm soát, chiến đấu vì thứ mới tìm được — thứ xứng đáng được bảo vệ.\n·Theo \"Ám Dũng\" không ngừng tích lũy, sát thương ngày càng đáng kể, gánh nặng bản thân phải chịu cũng ngày càng nặng nề hơn; vào thời khắc then chốt sẽ biến toàn bộ \"Ám Dũng\" thành sức mạnh bảo vệ.\n·Trong màn chơi lần này, sẽ mang Phụ Thệ·Orci cấp độ 50, cấp kỹ năng 5, khởi linh 3 ra chiến đấu, khi bắt đầu lượt rút 3 lá bài, nhận được 3 điểm tính toán, tất cả Thể thức tỉnh nhận được 20 điên cuồng."
-  },
-  AwakerConfig_94451_Gender = {Text = "Nam"},
-  AwakerConfig_94451_Introduction = {
-    Text = "Người hiệp sĩ từng mất tất cả, khi gánh chịu mọi tội lỗi, anh một lần nữa lập lời thề bảo vệ."
-  },
-  AwakerConfig_94451_Name = {
-    Text = "Bội Thệ·Orci"
-  },
-  AwakerConfig_94451_Painter = {Text = "Bala bala"},
-  AwakerConfig_94451_Title = {
-    Text = "Khởi nguyên · Ogier"
-  },
   AwakerConfig_95786_Age = {
     Text = "Ngày 20 tháng 11"
   },
@@ -1464,7 +1500,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_95786_Title = {Text = "Doresain"},
   AwakerConfig_95786_VoiceActor = {
-    Text = "Tử An Vũ Nhân"
+    Text = "Koyasu Takehito"
   }
 })
 return Text_AwakerConfig

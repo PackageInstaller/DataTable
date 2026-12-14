@@ -584,8 +584,7 @@ local function get_third_party_type_by_name(vendor_name)
 end
 
 function M.get_third_party_type_by_vendor(vendor_name)
-  do return get_third_party_type_by_name end
-  return get_third_party_type_by_name, vendor_name
+  return get_third_party_type_by_name(vendor_name)
 end
 
 function M.get_vendor_by_third_party_type(third_party_type)
@@ -689,8 +688,7 @@ end
 
 function M.user_info()
   local current_region_user_info = get_current_region_user_cache()
-  do return UTILS.deepcopy end
-  return UTILS.deepcopy, current_region_user_info
+  return UTILS.deepcopy(current_region_user_info)
 end
 
 function M.async_user_info(cb)

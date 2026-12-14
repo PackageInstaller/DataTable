@@ -13,17 +13,14 @@ end
 function MainCopyAchievementItem:OnBind(binder)
   binder:BindToText(self.ui.Text_Finish_Title, function()
     local taskCfg = DT.Task[self.taskId.value]
-    do return LT.Text end
-    return LT.Text, taskCfg.Name
+    return LT.Text(taskCfg.Name)
   end)
   binder:BindToText(self.ui.Text_Finish_Tips, function()
     local taskCfg = DT.Task[self.taskId.value]
-    do return LT.Text end
-    return LT.Text, taskCfg.Desc
+    return LT.Text(taskCfg.Desc)
   end)
   binder:BindToText(self.ui.Text_Lost, function()
-    do return LT.Text end
-    return LT.Text, "WeekChallengeNotReached"
+    return LT.Text("WeekChallengeNotReached")
   end)
   binder:BindToVisible(self.ui.Text_Lost, function()
     return self.state.value == CommonDefine.MainCopyAchieveState.NotAchieved
@@ -41,8 +38,7 @@ function MainCopyAchievementItem:OnBind(binder)
       end
     end, nil, self.stageId, self.taskId.value)
   end, nil, function()
-    do return LT.Text end
-    return LT.Text, "StoryLineTask_String_Available"
+    return LT.Text("StoryLineTask_String_Available")
   end, function()
     return RedPointDataUtils.RedAttrType.Red
   end)

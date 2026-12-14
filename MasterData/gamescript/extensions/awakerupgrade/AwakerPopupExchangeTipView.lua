@@ -80,16 +80,14 @@ function AwakerPopupExchangeTipView:_InitTableview()
   self.consumeTableView = self:CreateTableview(self.ui.ScrollView_Consume, function()
     return self.consumeItemsNoMoney and #self.consumeItemsNoMoney or 0
   end, function(view, index)
-    do return self._ItemCellAtIndex, self, view, index, self.consumeItemsNoMoney end
-    return self._ItemCellAtIndex, self, view, index, self.consumeItemsNoMoney, true
+    return self:_ItemCellAtIndex(view, index, self.consumeItemsNoMoney, true)
   end, function()
     return w, h
   end)
   self.compositeTableView = self:CreateTableview(self.ui.ScrollView_Composite, function()
     return self.compositeItems and #self.compositeItems or 0
   end, function(view, index)
-    do return self._ItemCellAtIndex, self, view, index end
-    return self._ItemCellAtIndex, self, view, index, self.compositeItems
+    return self:_ItemCellAtIndex(view, index, self.compositeItems)
   end, function()
     return w, h
   end)

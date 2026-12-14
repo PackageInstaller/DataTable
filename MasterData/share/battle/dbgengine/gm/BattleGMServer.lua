@@ -339,7 +339,10 @@ local gmFunc = {
   [bc.BattleGMType.CheckEnergy] = function(self, msgData)
     local camp = msgData.camp or bc.BattleCamp.Camp1
     local player = self.battleEngine.roleMgr:GetPlayer(camp)
-    player:GainEnergy(msgData.energyNum)
+    if not player then
+      return
+    end
+    player:GainEnergy(msgData.energyNum, player.uid)
   end,
   [bc.BattleGMType.AddUtiEnergy] = function(self, msgData)
     local camp = msgData.camp or bc.BattleCamp.Camp1
@@ -415,9 +418,20 @@ local gmFunc = {
     local awaker = player:GetAwakerList()[1]
     local textType = bc.FloatingTextType.Heal
     if skipTimer then
-      self.battleEngine.instantRecordMgr:OnFloatingText(awaker.uid, "倒计时已开启，手动结束回合，下个回合会有倒计时", textType)
+      self.battleEngine.instantRecordMgr:OnFloatingText(awaker.uid, "倒计时已开启，下回合生效", textType)
     else
-      self.battleEngine.instantRecordMgr:OnFloatingText(awaker.uid, "倒计时已关闭，已经在倒计时中的开启的定时器不受影响", textType)
+      local timer = self.battleEngine:GetTimer()
+      if timer and timer.RemoveTimer then
+        if timer.HasTimer and timer:HasTimer("PVPTurnCountdown") then
+          self.battleEngine.instantRecordMgr:OnTurnCountDown(false)
+        end
+        timer:RemoveTimer("PVPTurnCountdown")
+        timer:RemoveTimer("handcardTimeout")
+      end
+      if self.battleEngine.gameplay then
+        self.battleEngine.gameplay.boutEndTs = nil
+      end
+      self.battleEngine.instantRecordMgr:OnFloatingText(awaker.uid, "倒计时已关闭", textType)
     end
     self.battleEngine:SetSkipTimer(not skipTimer)
   end,
@@ -464,36 +478,28 @@ local gmFunc = {
     self.battleEngine:SendCommand(BattleCommand.rd_CommandResult, msgData)
   end,
   [bc.BattleGMType.SetAwakerAttr] = function(self, msgData)
-    do return BattleGMServer.SetAwakerAttr, self end
-    return BattleGMServer.SetAwakerAttr, self, msgData
+    return BattleGMServer.SetAwakerAttr(self, msgData)
   end,
   [bc.BattleGMType.SetMonsterAttr] = function(self, msgData)
-    do return BattleGMServer.SetMonsterAttr, self end
-    return BattleGMServer.SetMonsterAttr, self, msgData
+    return BattleGMServer.SetMonsterAttr(self, msgData)
   end,
   [bc.BattleGMType.SetHandCardAttr] = function(self, msgData)
-    do return BattleGMServer.SetHandCardAttr, self end
-    return BattleGMServer.SetHandCardAttr, self, msgData
+    return BattleGMServer.SetHandCardAttr(self, msgData)
   end,
   [bc.BattleGMType.SetAwakerStateLayer] = function(self, msgData)
-    do return BattleGMServer.SetAwakerStateLayer, self end
-    return BattleGMServer.SetAwakerStateLayer, self, msgData
+    return BattleGMServer.SetAwakerStateLayer(self, msgData)
   end,
   [bc.BattleGMType.SetMonsterStateLayer] = function(self, msgData)
-    do return BattleGMServer.SetMonsterStateLayer, self end
-    return BattleGMServer.SetMonsterStateLayer, self, msgData
+    return BattleGMServer.SetMonsterStateLayer(self, msgData)
   end,
   [bc.BattleGMType.SetHandCardStateLayer] = function(self, msgData)
-    do return BattleGMServer.SetHandCardStateLayer, self end
-    return BattleGMServer.SetHandCardStateLayer, self, msgData
+    return BattleGMServer.SetHandCardStateLayer(self, msgData)
   end,
   [bc.BattleGMType.SetPosRoleStateLayer] = function(self, msgData)
-    do return BattleGMServer.SetPosRoleStateLayer, self end
-    return BattleGMServer.SetPosRoleStateLayer, self, msgData
+    return BattleGMServer.SetPosRoleStateLayer(self, msgData)
   end,
   [bc.BattleGMType.SetPosRoleAttr] = function(self, msgData)
-    do return BattleGMServer.SetPosRoleAttr, self end
-    return BattleGMServer.SetPosRoleAttr, self, msgData
+    return BattleGMServer.SetPosRoleAttr(self, msgData)
   end,
   [bc.BattleGMType.PrintBattleStatPackDump] = function(self, msgData)
     local statsMgr = self.battleEngine.statsMgr
@@ -511,11 +517,9 @@ function BattleGMServer:SafeLogStr(value)
   end
   local ok, str = pcall(function()
     if type(value) == "table" then
-      do return table.tostring end
-      return table.tostring, value
+      return table.tostring(value)
     end
-    do return tostring end
-    return tostring, value
+    return tostring(value)
   end)
   if not ok or not str then
     return "serialize_err"

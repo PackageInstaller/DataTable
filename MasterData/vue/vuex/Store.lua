@@ -47,8 +47,7 @@ function Store:constructor(rootModule, plugins, strict, hook)
 end
 
 function Store:createDispatchProxy(mutations)
-  do return DispatchProxy.new, self end
-  return DispatchProxy.new, self, mutations
+  return DispatchProxy.new(self, mutations)
 end
 
 function Store:getState()

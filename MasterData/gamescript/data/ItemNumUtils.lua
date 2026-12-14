@@ -8,11 +8,9 @@ function ItemNumUtils.GetStr(itemTidOrName, itemNum)
     else
       itemName = LT.Text(itemTidOrName or "")
     end
-    do return LT.Textf, "ItemNameNumShow", itemName end
-    return LT.Textf, "ItemNameNumShow", itemName, itemNum
+    return LT.Textf("ItemNameNumShow", itemName, itemNum)
   else
-    do return LT.Textf, "ItemNumShow" end
-    return LT.Textf, "ItemNumShow", itemTidOrName or "", itemName, itemNum
+    return LT.Textf("ItemNumShow", itemTidOrName or "")
   end
 end
 
@@ -23,8 +21,7 @@ function ItemNumUtils.GetNextLineStr(itemTidOrName, itemNum)
   else
     itemName = LT.Text(itemTidOrName or "")
   end
-  do return LT.Textf, "ItemNameNumNextLineShow", itemName end
-  return LT.Textf, "ItemNameNumNextLineShow", itemName, itemNum
+  return LT.Textf("ItemNameNumNextLineShow", itemName, itemNum)
 end
 
 function ItemNumUtils.GetNameStr(itemTidOrName)
@@ -34,8 +31,7 @@ function ItemNumUtils.GetNameStr(itemTidOrName)
   else
     itemName = LT.Text(itemTidOrName or "")
   end
-  do return LT.Textf, "ItemNameShow" end
-  return LT.Textf, "ItemNameShow", itemName or ""
+  return LT.Textf("ItemNameShow", itemName or "")
 end
 
 function ItemNumUtils.GetFlatListStr(itemTidList)

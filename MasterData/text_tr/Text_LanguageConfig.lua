@@ -41,7 +41,7 @@ local Text_LanguageConfig = readonly({
     Text = "\n \"D-Etkisi Yasak Bölgesi\" nde 1 Savaş Desteği kullanabilirsin ve Destek Uyandırıcı ile Kader Çarkı kısıtlama kurallarından etkilenmez.(Muhafız, D-Etkisi Yasak Bölgesi’nin Kurallar bölümünde ayrıntılı kısıtlama kurallarını görüntüleyebilir.)\nDestek Uyandırıcı içeren bir Soruşturma ekibini sıfırladığında, 1 Savaş Desteği kullanım hakkını geri kazanırsın."
   },
   LanguageConfig_AbyssChallengeBattleTips_CN = {
-    Text = "Bu savaşta kullanılan Uyandırıcılar, Kader Çarkları ve Müfreze diğer Bölgesel D-Etkisi Yasak Bölgeleri’nde görevlendirilemez."
+    Text = "*Once cleared, the Awakeners, Wheels of Destiny, and Posses cannot be deployed in other Regional D-Effect Zones."
   },
   LanguageConfig_AbyssChallengeEndTips_CN = {Text = "Sona Erdi"},
   LanguageConfig_AbyssChallengeHistoricalRecord_CN = {Text = "Fazladan"},
@@ -70,9 +70,6 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_AbyssChallengeRevivalCostTips_CN = {
     Text = "3'ten az Acil Gnosis'iniz var. Devam edilsin mi?"
   },
-  LanguageConfig_AbyssChallengeRuleDesc_CN = {
-    Text = "<Title:\"D-Effect Zone\">\nD-Etkisi Yasak Bölgesi, yüksek zorlukta bir oynanış sistemidir. Koruyucular, mümkün olduğunca çok Eğitim Puanları elde edip daha fazla ödül almak için birden fazla meydan okuma ekibini esnek biçimde kurmalıdır.\n\n<Title:\"Basic Rules of the Zone\">\nD-Etkisi Yasak Bölgesi 5 dalgaya ayrılır ve her dalga, farklı zorluk derecelerine sahip bölümler içerir.\nBir bölümü tamamladığınızda, karşılık gelen miktarda Eğitim Puanları elde edebilirsiniz; bunlar bölüm detayları arayüzünde görüntülenebilir.\nEğitim Puanları belirli bir gereksinime ulaştığında, Gümüş ve Kara Sunu’ya ek olarak, nadir “Gnosis Özü” ve “Arıtılmış İlksel Ruh Çekirdeği” eşyaları da elde edilebilir! Bunlar, Mythag’ın Kara Havuz’unun derinliklerinden gelen gizemli ruh çekirdekleridir ve Uyananların seviye sınırını 80. seviyeye kadar yükseltmelerine yardımcı olabilir!\n“D-Etkisi Yasak Bölgesi” bölüm içeriğini ve ödülleri periyodik olarak güncelleyecektir. Mevcut dönem sona erdikten sonra alınmamış ödüller artık elde edilemez; bu yüzden Koruyucuların zamanında tamamlayıp ödüllerini almayı unutmaması gerekir~\n\n<Title:\"Special Rules of the Zone\">\nD-Etkisi Yasak Bölgesi’nde kendine özgü kısıtlama kuralları vardır: aynı Uyanan ve Çete ile aynı Kader Çarkı yeniden katılamaz. Koruyucular, başlangıç Kalıntısı’na, canavarlara ve önerilen seviyelere göre meydan okuma ekiplerini esnek biçimde seçebilir.\nSeviye II alarm düzeylerinde, meydan okuma ekibinin savaş yetenekleri D-Dalgası’ndan etkilenecektir; belirli etkiler bölüm detayları arayüzünde görüntülenebilir.\nBir meydan okumayı tamamladıktan sonra Koruyucu daha iyi bir takım kompozisyonu bulursa, ilgili bölüm için meydan okuma ekibini sıfırlamak üzere “Sıfırla” işlevini kullanabilir. Sıfırlamanın ardından Uyananlar, Çete ve Kader Çarkı yeniden girebilir; ancak o bölümden kazanılan Eğitim Puanları düşülecektir (ödül durumunu etkilemez).\nKoruyucular aynı dalganın aynı bölümüne tekrar tekrar meydan okumak istediklerinde, önce bir sıfırlama yapmaları gerekir. Bu, her dalgada bir Koruyucunun yalnızca tek bir bölümden Eğitim Puanları elde edebileceği ve bunları tekrar toplayamayacağı anlamına gelir.\n“D-Etkisi Yasak Bölgesi”nde bir kez yardım kullanılabilir. Yardımcı Uyanan ve Kader Çarkı kısıtlama kurallarından etkilenmez; yardımcı Uyanan içeren bir meydan okuma ekibini sıfırlamak, bir yardım hakkını da iade eder.\n\n<Title:\"Leaderboard\">\nKoruyucular artık D-Etkisi Yasak Bölgesi’ndeki mevcut ve önceki Eğitim Puanları lider tablolarını ve diğer Koruyucuların tamamlama bilgilerini görüntüleyerek kendilerine referans sağlayabilir.\nLider tablosu, bu dönem için en yüksek Eğitim Puanlarını ve karşılık gelen tamamlama bilgilerini gösterecektir; sıfırlama, sıralamayı etkilemeyeceği gibi tamamlama ekibi bilgilerinin gösterimini de etkilemez.\n"
-  },
   LanguageConfig_AbyssChallengeRuleTitle_CN = {Text = "Kurallar"},
   LanguageConfig_AbyssChallengeScore_CN = {
     Text = "Toplam Puan:"
@@ -82,7 +79,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_AbyssChallengeTipsTitle_CN = {Text = "Kurallar"},
   LanguageConfig_AbyssChallengeTipsV2_CN = {
-    Text = "<Title:Bölgesel D-Etkisi>\n\nD-Etki Bölgesi, yüksek zorluklu bir oyun sistemidir. Koruyucuların mümkün olduğunca fazla Eğitim Puanı kazanmak ve daha fazla ödül elde etmek için birden fazla meydan okuma kadrosunu esnek biçimde oluşturması gerekir.\n\n<Title:Temel Kurallar>\n\nD-Etki Bölgesi, her biri farklı zorluk seviyelerinde aşamalar içeren 5 dalgaya bölünmüştür.\nBir aşamayı temizledikten sonra, aşama detayları ekranında görüntülenebilen ilgili sayıda Eğitim Puanı elde edebilirsiniz.\nEğitim Puanları belirtilen gereksinimlere ulaştığında, Gümüş Adak ve Kara Sunu almanın yanı sıra nadir materyaller olan Gnosis Kılavuzu ve Rafine Gnosis Elkitabı da elde edebilirsiniz! Bunlar, Mythag'ın derinliklerindeki Kara Havuz'dan üretilen gizemli Rüya Özleridir ve bir Uyandırıcının seviye sınırını 90. seviyeye kadar yükseltebilir!\nD-Etki Bölgesi, aşama içeriğini ve ödüllerini periyodik olarak günceller; genellikle her 14 günde bir. Mevcut dönem sona erdiğinde, önceki döneme ait devam eden tüm meydan okumalar derhal sonuçlanır ve talep edilmemiş ödüller artık alınamaz. Koruyucular, ödülleri zamanında tamamlamayı ve almayı unutmayın~\n\n<Title:Özel Kurallar>\n\nD-Etki Bölgesi'nin kendine özgü kısıtlama kuralları vardır: aynı Uyandırıcı ve Müfreze ya da aynı isimli Kader Çarkları birden fazla kez sahaya sürülemez. Koruyucular, başlangıç Kalıntılarına, düşmanlara ve önerilen seviyeye göre her meydan okuma için kadrosunu esnek biçimde seçebilir.\nBir meydan okumayı tamamladıktan sonra, bir Koruyucu daha iyi bir kombinasyon bulursa ilgili aşamanın meydan okuma kadrosunu sıfırlamak için Sıfırla işlevini kullanabilir. Sıfırlamanın ardından Uyandırıcılar, Müfrezeler ve Kader Çarkları yeniden sahaya sürülebilir; ancak o aşamayı temizleyerek kazanılan Eğitim Puanları da düşülür (bu, ödül durumunu etkilemez).\nD-Etki Bölgesi'nde 1 kez Destek kullanabilirsiniz. Destek Uyandırıcısı ve Kader Çarkı, kısıtlama kurallarına tabi değildir. Destek Uyandırıcısı içeren bir meydan okuma kadrosu sıfırlandığında, 1 Destek kullanım hakkı da iade edilir.\nBir meydan okuma sırasında, temizlemeye yardımcı olmak için Acil Gnosis kullanabilirsiniz. Her kullanım 3 Acil Gnosis tüketir. Kullanıldıktan sonra tamamlanan meydan okumalar özel olarak işaretlenir ve Eğitim Puanı ödülleri yine de normal şekilde alınabilir; ancak bu sonuçlar sıralamaya dahil edilmez.\n\n<Title:Ekstra Meydan Okuma>\n\nHerhangi bir aşamayı temizledikten sonra, o aşamanın Ekstra Meydan Okuma'sının kilidini açabilir ve daha yüksek zorluklu bir sınavla yüzleşebilirsiniz.\nEkstra Meydan Okumalar, ayrıca oluşturulmuş bir meydan okuma kadrosu gerektirir ve kısıtlama kurallarına tabidir: aynı Uyandırıcı ve Müfreze ya da aynı isimli Kader Çarkları birden fazla kez sahaya sürülemez. Destek kullanımları normal meydan okumalarla paylaşılır (tüm modlarda toplam 1 kullanım).\nEkstra Meydan Okuma'yı temizlemek 5 Eğitim Puanı kazandırır; bu puanlar mevcut dönemin toplam Eğitim Puanlarına eklenir, daha fazla ödül almanıza ve sıralama konumunuzu yükseltmenize yardımcı olur.\nEkstra Meydan Okuma kadrosunu veya normal meydan okuma kadrosunu ayrı ayrı sıfırlamak için Sıfırla işlevini kullanabilirsiniz.\nEkstra Meydan Okuma'yı temizledikten sonra normal meydan okuma kadrosunu sıfırlarsanız, Ekstra Meydan Okuma kadrosu yeni normal meydan okuma kadrosu olur, Ekstra Meydan Okuma ilerlemesi sıfırlanır ve Ekstra Meydan Okuma Eğitim Puanları düşülür.\n\n<Title:Sıralama>\n\nArtık mevcut ve önceki dönemlere ait Eğitim Puanları sıralamasını ve diğer Koruyucuların D-Etki Bölgesi'ndeki temizleme bilgilerini görüntüleyebilir, Koruyuculara referans istihbaratı sağlayabilirsiniz.\nSıralama, mevcut dönemde en yüksek Eğitim Puanına ulaşıldığı andaki Eğitim Puanlarını ve temizleme bilgilerini gösterir. Sıfırlamalar, sıralamaları veya temizleme kadrosu bilgilerinin görüntülenmesini etkilemez.\nLütfen dikkat: Acil Gnosis kullanılarak tamamlanan meydan okumalardan kazanılan Eğitim Puanları özel olarak işaretlenir ve sıralamaya dahil edilmez."
+    Text = "<Title:D-Etki Bölgesi>\n\nD-Etki Bölgesi, yüksek zorluk seviyesine sahip bir oynanış sistemidir. Koruyucuların mümkün olduğunca çok Eğitim Puanı kazanmak ve daha fazla ödül elde etmek için esnek bir şekilde birden fazla meydan okuma kadrosu kurması gerekir.\n\n<Title:Temel Kurallar>\n\nD-Etki Bölgesi, her biri farklı zorluk seviyelerinde aşamalar içeren 5 dalgaya ayrılmıştır.\nBir aşamayı temizledikten sonra aşama ayrıntıları ekranında görüntülenebilen ilgili miktardaki Eğitim Puanını kazanabilirsin.\nEğitim Puanları belirtilen gereksinimlere ulaştığında; Gümüş ve Kara Sunu almanın yanı sıra nadir materyaller olan Gnosis Parçası, Gnosis Kılavuzu ve Arıtılmış Gnosis Parçası'nı da elde edebilirsin! Bunlar, Mythag'in derinliklerindeki Kara Havuz'dan üretilen ve bir Uyandırıcının seviye sınırını 90. seviyeye kadar yükseltebilen gizemli Gnosis'lerdir!\nD-Etki Bölgesi, aşama içeriklerini ve ödüllerini periyodik olarak—genellikle her 14 günde bir—günceller. Mevcut dönem sona erdiğinde, önceki döneme ait devam eden tüm meydan okumalar derhal sonlanır ve alınmamış ödüller artık kazanılamaz. Koruyucular, ödülleri vaktinde tamamlamayı ve almayı unutmayın~\n\n<Title:Özel Kurallar>\n\nD-Etki Bölgesi'nin kendine özgü kısıtlama kuralları vardır: Aynı Uyandırıcı ve Müfreze veya aynı ada sahip Kader Çarkları birden fazla kez sahaya sürülemez. Koruyucular, başlangıç Kalıntılarına, düşmanlara ve önerilen seviyeye bağlı olarak her meydan okuma için kadrolarını esnek bir şekilde seçebilirler.\nBir meydan okumayı tamamladıktan sonra bir Koruyucu daha iyi bir kombinasyon bulursa ilgili aşamanın meydan okuma kadrosunu sıfırlamak için Sıfırla işlevini kullanabilir. Sıfırlamadan sonra Uyandırıcılar, Müfrezeler ve Kader Çarkları tekrar sahaya sürülebilir, ancak o aşamayı temizleyerek kazanılan Eğitim Puanları da düşülecektir (bu durum ödül durumunu etkilemez).\nD-Etki Bölgesi'nde Destek 1 kez kullanılabilir. Destek Uyandırıcısı ve Kader Çarkı kısıtlama kurallarına tabi değildir. Bir Destek Uyandırıcısı içeren bir meydan okuma kadrosu sıfırlandığında 1 Destek hakkı da iade edilir.\nBir meydan okuma sırasında temizlemeye yardımcı olması için bir Acil Gnosis kullanabilirsin. Her kullanım 3 Acil Gnosis tüketir. Bir tane kullanıldıktan sonra tamamlanan meydan okumalar özel olarak işaretlenir ve Eğitim Puanı ödülleri yine normal şekilde alınabilir, ancak bunlar liderlik tablosuna dahil edilmez.\n\n<Title:Ek Meydan Okuma>\n\nHerhangi bir aşamayı temizledikten sonra o aşamanın Ek Meydan Okumasının kilidini açabilir ve daha yüksek zorlukta bir sınamayla yüzleşebilirsin.\nEk Meydan Okumalar ayrı olarak kurulmuş bir meydan okuma kadrosu gerektirir ve bunlar da kısıtlama kurallarına tabidir: Aynı Uyandırıcı ve Müfreze veya aynı ada sahip Kader Çarkları birden fazla kez sahaya sürülemez. Destek kullanımları normal meydan okumalarla paylaşılır (tüm modlar genelinde toplam 1 kullanım).\nBir Ek Meydan Okumayı temizlemek 5 Eğitim Puanı kazandırır; bu puanlar mevcut dönemin toplam Eğitim Puanına dahil edilerek daha fazla ödül almana ve liderlik tablosu sıralamanı yükseltmene yardımcı olur.\nEk Meydan Okuma kadrosunu veya normal meydan okuma kadrosunu ayrı ayrı sıfırlamak için Sıfırla işlevini kullanabilirsin.\nEk Meydan Okumayı temizledikten sonra normal meydan okuma kadrosunu sıfırlarsan Ek Meydan Okuma kadrosu yeni normal meydan okuma kadrosu haline gelir, Ek Meydan Okuma ilerlemesi sıfırlanır ve Ek Meydan Okuma Eğitim Puanları düşülür.\n\n<Title:Liderlik Tablosu>\n\nArtık mevcut ve önceki dönemlerin Eğitim Puanları liderlik tablosunu ve D-Etki Bölgesi'ndeki diğer Koruyucuların temizleme bilgilerini görüntüleyebilir, böylece Koruyucular için referans bilgiler edinebilirsin.\nLiderlik tablosu, mevcut dönem için en yüksek Eğitim Puanına ulaşıldığı andaki Eğitim Puanlarını ve temizleme bilgilerini gösterir. Sıfırlamalar sıralamaları veya temizleme kadrosu bilgilerinin görüntülenmesini etkilemez.\nLütfen bir Acil Gnosis kullanılarak temizlenen meydan okumalardan kazanılan Eğitim Puanlarının özel olarak işaretleneceğini ve liderlik tablosuna dahil edilmeyeceğini unutma."
   },
   LanguageConfig_AbyssChallengeTips_CN = {
     Text = "<Title:\"D-Etki Bölgesi\">\n·D-Etki Bölgesi, yüksek zorluklu bir oyun sistemidir. Koruyucuların birden fazla meydan okuma takımını esnek biçimde oluşturması ve mümkün olduğunca fazla Eğitim Puanı toplaması gerekmektedir.\n\n<Title:\"Bölge Temel Kuralları\">\n·D-Etki Bölgesi toplam 5 dalgadan oluşur; her dalga farklı zorluk seviyelerinde Sahneler içerir.\n·Sahneyi temizledikten sonra belirli miktarda Eğitim Puanı kazanılır; ayrıntılar Sahne detay ekranında görüntülenebilir.\n·Eğitim Puanları belirli bir miktara ulaştığında \"Gümüş\" ve \"Kara Sunu\"nun yanı sıra nadir malzeme \"Gnosis Kılavuzu\" ve \"Rafine Gnosis Elkitabı\" da elde edilebilir! Bunlar Mythag'ın yeraltı Kara Havuzundan çıkan gizemli Gnosis çekirdekleridir; Uyandırıcıların seviye sınırını en fazla 90. seviyeye kadar artırmalarına yardımcı olur!\n·\"D-Etki Bölgesi\" periyodik olarak Sahne içeriklerini ve ödüllerini günceller; genel olarak her 14 günde bir güncellenir. Dönem sona erdikten sonra alınmamış ödüller artık elde edilemez; Koruyucular zamanında tamamlamayı ve almayı unutmasın~\n\n<Title:\"Bölge Özel Kuralları\">\n·D-Etki Bölgesi'nde kendine özgü kısıtlama kuralları geçerlidir: Aynı Uyandırıcı ve Müfreze ile aynı isimli Kader Çarkı tekrar sahaya çıkamaz; Koruyucular başlangıç Kalıntısına, düşmanlara ve önerilen seviyeye göre meydan okuma takımını esnek biçimde seçebilir.\n·Meydan okumayı tamamladıktan sonra Koruyucu daha iyi bir kombinasyon keşfederse, \"Sıfırla\" işlevini kullanarak ilgili Sahnenin meydan okuma takımını sıfırlayabilir. Sıfırlamanın ardından Uyandırıcı, Müfreze ve Kader Çarkı yeniden sahaya çıkabilir; ancak o Sahneden kazanılan Eğitim Puanları da düşülür (ödül durumunu etkilemez).\n·\"D-Etki Bölgesi\"nde 1 kez Destek kullanılabilir; Destek Uyandırıcısı ve Kader Çarkı kısıtlama kurallarından etkilenmez. Destek Uyandırıcısı içeren meydan okuma takımı sıfırlandığında 1 Destek hakkı iade edilir.\n\n<Title:\"Ekstra Meydan Okuma\">\n·Herhangi bir Sahneyi temizledikten sonra o Sahnenin \"Ekstra Meydan Okuma\"sı açılır ve daha yüksek zorlukla yüzleşilebilir.\n·Ekstra Meydan Okuma için ayrı bir meydan okuma takımı oluşturulması gerekir ve aynı kısıtlama kuralları geçerlidir: Aynı Uyandırıcı ve Müfreze ile aynı isimli Kader Çarkı tekrar sahaya çıkamaz; Destek hakkı normal meydan okumayla paylaşılır (tüm oyun için toplam 1 kez).\n·Ekstra Meydan Okumayı temizlemek 5 Eğitim Puanı kazandırır; bu puan dönemin toplam Eğitim Puanına eklenir ve daha fazla ödül almanıza ile sıralama tablonuzdaki yerinizi yükseltmenize katkı sağlar.\n·\"Sıfırla\" işleviyle Ekstra Meydan Okuma takımı veya normal meydan okuma takımı ayrı ayrı sıfırlanabilir.\n·Ekstra tamamlamanın ardından normal meydan okuma takımı sıfırlanırsa, Ekstra Meydan Okuma takımı yeni normal meydan okuma takımına dönüşür, Ekstra Meydan Okuma ilerlemesi sıfırlanır ve ekstra tamamlama Eğitim Puanları düşülür.\n\n<Title:\"Sıralama Tablosu\">\n·Şu anda bu dönem ve geçen dönemin Eğitim Puanı sıralama tablolarını ve diğer Koruyucuların D-Etki Bölgesi'ndeki temizleme bilgilerini görüntüleyerek referans alabilirsiniz.\n·Sıralama tablosu, bu dönemin en yüksek Eğitim Puanına ulaşıldığındaki Eğitim Puanı ve temizleme bilgilerini gösterir; sıfırlama sıralamayı etkilemez ve temizleme takım bilgilerinin görüntülenmesini de etkilemez."
@@ -195,7 +192,7 @@ local Text_LanguageConfig = readonly({
     Text = "▼ Yüksek"
   },
   LanguageConfig_Actor_Skill_Upgrade_MaxLeve_CN = {
-    Text = "Seviye Maksimumda"
+    Text = "Level Maxed"
   },
   LanguageConfig_AffixConnect_CN = {Text = "/"},
   LanguageConfig_AfterTheNth_CN = {
@@ -220,7 +217,7 @@ local Text_LanguageConfig = readonly({
     Text = "Geçerli Ahit kilitli."
   },
   LanguageConfig_AlchemyDecomposeTrinketRuleContent_CN = {
-    Text = "Burada bir Ahit'i parçalayabilirsiniz; Taş Ayrışması geri alınamaz olduğundan lütfen dikkatle seçim yapın.\n2. Seçilen Ahit Geliştirilmiş ise, Taş Ayrışması işlemine devam etmek için bir sınavı tamamlamanız gerekir.\n3. Şu anda bir \"Takım Dizilişi\"nde, \"Ahit Planı\"nda kullanılan ya da bir Uyanan'a takılı olan Ahit'ler Taş Ayrışmasına tabi tutulamaz.\n"
+    Text = "Burada bir Ahdi ayrıştırabilirsin; ayrıştırma işlemi geri alınamaz, bu yüzden lütfen dikkatli seç.\n2. Seçilen Ahit Güçlendirilmiş ise ayrıştırma işlemine devam etmek için bir testi tamamlamalısın.\n3. Hâlihazırda \"Takım Dizilişi\", \"Ahit Planı\" içinde kullanılan veya bir Uyandırıcıya kuşanılmış Ahitler ayrıştırılamaz."
   },
   LanguageConfig_AlchemyDecomposeWeaponConfirmTIps_CN = {
     Text = "Bu Söküm, yüksek değerli bir eşya olan <Blue:SSR Kader Çarkı veya Yüceltilmiş Çarklar> içeriyor. Onaylamak için giriş kutusuna <Blue:düzgün cevabı> gir."
@@ -234,7 +231,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_AlchemyDecomposeWrongResultTips_CN = {
     Text = "Yanlış cevap. Lütfen tekrar deneyin."
   },
-  LanguageConfig_AlchemyWorkshop_CN = {Text = "Simya"},
+  LanguageConfig_AlchemyWorkshop_CN = {
+    Text = "Dökümhane"
+  },
   LanguageConfig_AlertBossKilled_CN = {
     Text = "Kökenin Görüş Alanı’nın tüm avatarları yok edildi; artık başka meydan okuma yapılamaz."
   },
@@ -299,7 +298,7 @@ local Text_LanguageConfig = readonly({
     Text = "Destek Kuralları"
   },
   LanguageConfig_AwakerAssistRule_CN = {
-    Text = "Çözünme Harabeleri, Yasak Ahitname, Hayali Dalış ve Gizemli Hakimiyet gibi oynanışlara girerken, karşılıklı olarak takip ettiğin bir Koruyucuya ait 1 Destek Uyananını savaş yardımı birimi olarak kullanmayı seçebilirsin.\nYardımcı Uyanan, mevcut dizilimin diyar kısıtlamalarını karşılamak zorundadır; koşulları karşılamayan herhangi bir yardımcı Uyanan sahaya çıkamaz. Koruyucular, katılmadan önce geri dönüp dizilimi ayarlayabilir.\nBazı etkinliklerde ek özel savaş yardımı kuralları bulunabilir. Ayrıntılar için lütfen o etkinliğin \"Etkinlik Açıklaması\" na bak."
+    Text = "Çözülüş Harabeleri, Yasak Ahit, Hayali Dalış ve Gizemli Hâkimiyet gibi oyun modlarına katılırken, karşılıklı olarak takip ettiğin bir Koruyucunun 1 Destek Uyandırıcısını savaş destek birimi olarak kullanmayı seçebilirsin.\nDestek veren Uyandırıcı, mevcut takım dizilişinin diyar kısıtlamalarını karşılamalıdır; koşulları karşılamayan hiçbir destek Uyandırıcısı sahaya çıkamaz. Koruyucular katılmadan önce geri dönüp takım dizilişini ayarlayabilir.\nBazı etkinliklerde ek özel savaş desteği kuralları bulunabilir. Ayrıntılar için lütfen ilgili etkinliğin \"Etkinlik Açıklaması\"na göz at."
   },
   LanguageConfig_AwakerChipChestPreviewTitle_CN = {
     Text = "Uyandırma Kırık Parçası Önizlemesi"
@@ -318,7 +317,7 @@ local Text_LanguageConfig = readonly({
     Text = "Somatik Senkron gerçekleştirmek için Uyum Simgesi ×1 kullanmayı onaylıyor musunuz?"
   },
   LanguageConfig_AwakerFavorBreakThroughSuccessSubTip_CN = {
-    Text = "Afinite sınırı {s1}. Seviyeye yükseltildi"
+    Text = "Afinite sınırı {s1}/{s2}. Seviyeye yükseltildi"
   },
   LanguageConfig_AwakerFavorBreakThroughSuccessTip_CN = {
     Text = "Somatik Senkron Tamamlandı"
@@ -446,14 +445,12 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_AwakerTrinketStrengthenBtnText_CN = {Text = "Geliştir"},
   LanguageConfig_AwakerTypeName_CN = {Text = "Uyandıran"},
   LanguageConfig_AwakerUpgradeBtnText_CN = {Text = "Yükseltme"},
-  LanguageConfig_AwakerUpgradeButton_CN = {
-    Text = "Seviye Atla"
-  },
+  LanguageConfig_AwakerUpgradeButton_CN = {Text = "Yükseltme"},
   LanguageConfig_AwakerUpgradeMaterialCompose_CN = {
     Text = "Malzeme Sentezi"
   },
   LanguageConfig_AwakerUpgradeMaxBtnText_CN = {
-    Text = "Seviye Maksimumda"
+    Text = "Level Maxed"
   },
   LanguageConfig_AwakerUseTimesLimitTips_CN = {
     Text = "*Tamamlandıktan sonra, görevlendirilen Uyandırıcılar yeniden seçilemez."
@@ -534,7 +531,7 @@ local Text_LanguageConfig = readonly({
     Text = "\n\n<Title:[Special Curriculum]>\nBu Özel Müfredat, {s1} ile {s2} (GMT+8) arasında sürer. Görevleri tamamlayarak 2x Konu TP’si kazan ve ilerleyişini hızlandır."
   },
   LanguageConfig_BPRuleTxt_CN = {
-    Text = "<Title:[Konu Kategorileri]>\n·Her sayıda Temel Konular varsayılan olarak açıktır. Koruyucular ayrıca daha çeşitli ödüller kazanmak için İleri Konuları açabilir.\n·Standart sayılar 28 gün sürer. Zaman zaman Mythag daha kısa süreli Özel Konular açar; bu etkinliklerde Koruyucuların Konuyu daha hızlı tamamlamasına yardımcı olmak için Konu EXP'si iki katına çıkar!\n \n·Standart Konular (28 Gün):\n  ·\"İleri Konular\"ı açmak için Gümüş Özsu ×680 gerekir (anında Gümüş ×680 alırsın).\n  ·\"Premium Konular\"ı açmak için Gümüş Özsu ×1280 gerekir (anında Gümüş ×1460 alırsın).\n  ·\"İleri\"den \"Premium\"a yükseltmek için Gümüş Özsu ×780 gerekir (anında Gümüş ×780 alırsın).\n \n·Özel Konular:\n  ·Bu süre boyunca kazanılan \"Konu EXP\"si iki katına çıkar.\n  ·\"İleri Konular\"ı açmak için Gümüş Özsu ×680 gerekir (anında Gümüş ×680 alırsın).\n  ·\"Premium Konular\"ı açmak için Gümüş Özsu ×980 gerekir (anında Gümüş ×1070 alırsın).\n  ·\"İleri\"den \"Premium\"a yükseltmek için Gümüş Özsu ×390 gerekir (anında Gümüş ×390 alırsın).\n\n<Title:[Premium Konu Ayrıcalıkları]>\n·\"Premium Konular\"ı açmak, mevcut sayı süresince belirli ayrıcalıklar sağlar.\n·Bu Ders Kaydı Sezonu boyunca Temel Aktif İyon Ödülleri (Gerçeklik Başlangıç Noktaları, Saf Çekirdekler, EXP, Gümüşler) üç katına çıkar. (Premium satın almadan önce Günlük Tatbikatları tamamladıysan, 3 kat bonus ödüller geriye dönük olarak verilir).\n·Savaşlarda önceki turlara dönmek için \"Zaman Tersine Çevirme\" kullanabilirsin.\n·\"Traphase\"deki tüm kartları geçici olarak açarsın.\n\n<Title:[Konu Seviyeleri]>\n·Koruyucular, El Kitabı'ndaki Günlük Tatbikatları ve Haftalık Denemeleri tamamlayarak Konu EXP'si kazanır, Konu Seviyelerini yükseltir ve ödülleri talep eder.\n·\"Günlük Tatbikatlar\" saat 09:00'da yenilenir ve \"Haftalık Denemeler\" her Pazartesi saat 09:00'da (GMT+8) yenilenir.\n·Seviye 50'ye ulaştıktan sonra, her sonraki Seviye artışı için ekstra bir ödül alırsın."
+    Text = "<Title:[Konu Kategorileri]>\nHer sayı için Temel Konular varsayılan olarak açılır. Koruyucular ayrıca daha çeşitli ödüller kazanmak için İleri Konuları da açabilir.\nStandart sayılar 28 gün sürer. Mythag zaman zaman daha kısa süreli Özel Konular açar; bu etkinlikler sırasında Koruyucuların Konuyu daha hızlı tamamlamasına yardımcı olmak için Konu EXP'si iki katına çıkar!\n<Blue:Standart Konular (28 Gün):>\n\"İleri Konular\"ı açmak için 680 Gümüş Asıl gerekir (hemen 680 Gümüş alırsınız).\n\"Premium Konular\"ı açmak için 1280 Gümüş Asıl gerekir (hemen 1460 Gümüş alırsınız).\n\"İleri\"den \"Premium\"a yükseltmek için 780 Gümüş Asıl gerekir (hemen 780 Gümüş alırsınız).\n<Blue:Özel Konular:>\nBu süre boyunca kazanılan Konu EXP'si iki katına çıkar.\n\"İleri Konular\"ı açmak için 680 Gümüş Asıl gerekir (hemen 680 Gümüş alırsınız).\n\"Premium Konular\"ı açmak için 980 Gümüş Asıl gerekir (hemen 1070 Gümüş alırsınız).\n\"İleri\"den \"Premium\"a yükseltmek için 390 Gümüş Asıl gerekir (hemen 390 Gümüş alırsınız).\n<Title:[Premium Konu Ayrıcalıkları]>\n\"Premium Konular\"ı açmak, mevcut sayının süresi boyunca aşağıdaki ayrıcalıkları sağlar:\nBu Müfredat Sezonu boyunca Temel Aktif İyon ödülleri (Gerçeklik Başlangıç Noktaları, Saf Çekirdekler, Gümüşler, EXP) üç katına çıkar. (Premium satın almadan önce Günlük Tatbikatları tamamladıysanız 3 kat bonus ödüller geriye dönük olarak verilir.)\nSavaşlarda önceki turlara dönmek için \"Zaman Tersine Çevirme\"yi sınırsız sayıda kullanabilirsiniz.\n\"Traphase\"deki tüm kartların kilidi geçici olarak açılır.\n<Title:[Konu Seviyeleri]>\nKoruyucular, Konu Görevlerini tamamlayarak Konu EXP'si kazanır, Konu Seviyelerini yükseltir ve ödülleri alır.\nGünlük Tatbikatlar 09.00'da, Haftalık Denemeler ise her pazartesi 09.00'da (GMT+8) yenilenir.\nSeviye 50'ye ulaştıktan sonra, sonraki her Seviye artışında ek bir ödül kazanırsınız."
   },
   LanguageConfig_BPSingleChooseTitle_CN = {
     Text = "\"Lütfen ödülleri seçin\""
@@ -560,6 +557,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BacktrackCannotSkipTips_CN = {
     Text = "Soruşturma sürüyor. Değiştirilemez."
+  },
+  LanguageConfig_BacktrackDailyFreeTimesTips_CN = {
+    Text = "Günlük Ücretsiz Denemeler {s1}/{s2}"
+  },
+  LanguageConfig_BacktrackMoreTimesBtn_CN = {
+    Text = "Daha Fazla Deneme"
   },
   LanguageConfig_BacktrackRedirectHint_CN = {
     Text = "Kilidi Açmaya Git"
@@ -625,7 +628,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_BattleBuff_2_CN = {
     Text = "Hasarı Artır"
   },
-  LanguageConfig_BattleBuff_3_CN = {Text = "SAV"},
+  LanguageConfig_BattleBuff_3_CN = {Text = "Savunma"},
   LanguageConfig_BattleBuff_4_CN = {
     Text = "Karakter Kalkanını Artır"
   },
@@ -691,7 +694,9 @@ local Text_LanguageConfig = readonly({
     Text = "Kara Mühür"
   },
   LanguageConfig_Battle_Btn_TurnInfo_CN = {Text = "Raundlar"},
-  LanguageConfig_Battle_CardGroup_CN = {Text = "Deste"},
+  LanguageConfig_Battle_CardGroup_CN = {
+    Text = "Çekme Destesi"
+  },
   LanguageConfig_Battle_Cards_Number_CN = {
     Text = "{s1}<size=20>    /     {s2}</size>"
   },
@@ -706,7 +711,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Battle_DeathResist_CN = {Text = "Direnç"},
   LanguageConfig_Battle_Defeated_Title_CHN_CN = {
-    Text = "Savaş Başarısız"
+    Text = "Kaybettin..."
   },
   LanguageConfig_Battle_Defeated_Title_EN_CN = {Text = "YENİLDİ"},
   LanguageConfig_Battle_DisCardGroup_Str_CN = {
@@ -788,7 +793,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Battle_Tips_DimensionName_CN = {Text = "Ultra Uzay"},
   LanguageConfig_Battle_Tips_DimensionTips_CN = {
-    Text = "Her turda oynanan ilk <CardKeyWord:Komut Kartı> \"Tekillik Bükülmesi\"ni tetikler ve geçici olarak <CardKeyWord:Ultra Diyar>'a kopyalanarak Sıçrama efektini tetikler.\nUltra Diyar sınırına ulaştığında, ekstra bir Ultra Tur kazanırsın. Bu turda kart çekilmez, ancak Ultra Diyar'daki tüm kartlar eline eklenir. Ultra Tur tüm Sıçrama efektlerini tetikleyebilir."
+    Text = "Her turda oynanan ilk Komut Kartı \"Tekillik Bükülmesi\"ni tetikler ve geçici olarak <CardKeyWord:Ultra Diyar>'a kopyalanarak Sıçrama efektini tetikler.\nUltra Diyar sınırına ulaştığında, ekstra bir Ultra Tur kazanırsın. Bu turda kart çekilmez, ancak Ultra Diyar'daki tüm kartlar eline eklenir. Ultra Tur tüm Sıçrama efektlerini tetikleyebilir."
   },
   LanguageConfig_Battle_Tips_EffectEnd_CN = {
     Text = "{s1} etkisi sona erdi"
@@ -846,7 +851,7 @@ local Text_LanguageConfig = readonly({
     Text = "Komut Kartı Seç"
   },
   LanguageConfig_Battle_Win_SelectRelic_CN = {
-    Text = "Bir Kalıntı Seç"
+    Text = "Kalıntıları Seç"
   },
   LanguageConfig_Battle_Win_Title_CHN_CN = {Text = "Zafer!"},
   LanguageConfig_Battle_Win_Title_EN_CN = {Text = "ZAFER"},
@@ -962,6 +967,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_BonusRuleContent_DoresainActivity_CN = {
     Text = "1. Belirli bir Uyanan ya da Kader Çarkı'na sahip olmanız (sahaya sürülmesi gerekmez), \"Ruh Yiyici Şölen\" mücadelelerinde \"Çürümüş Parmak Kemikleri\" için ek düşüş bonusları sağlar. Özel bonuslar aşağıdaki gibidir:\nUyanan \"Doresain\": Aydınlanma 0/1/2/3 veya üzeri, bonus sırasıyla %20/%30/%40/%50 artar.\nSSR Kader Çarkı \"Huzur Öpücüğü\": Yükseliş 0/1/2/3 veya üzeri, bonus sırasıyla %20/%30/%40/%50 artar.\nSR Kader Çarkı \"Makabere Lezzetler\": Yükseliş 0/1/2/3 veya üzeri, bonus sırasıyla %20/%30/%40/%50 artar.\n2. Farklı Uyananlar veya Kader Çarkları'ndan gelen \"Etkinlik Bonusları\" birikimli olarak uygulanır."
   },
+  LanguageConfig_BonusRuleContent_GenesisOgierActivity_CN = {
+    Text = "1. Belirli Uyandırıcılara veya Kader Çarklarına sahip olan Koruyucular (konuşlandırılmaları gerekmez), \"Kâse Arayışı\" sahne görevi ödüllerinde \"Kadim Madalya\" için ek düşürme bonusları kazanabilir. Belirli bonuslar aşağıdaki gibidir:\nUyandırıcı \"Ogier: Yeminli\": Aydınlanma 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\nSSR Kader Çarkı \"Daima Güneşe Doğru\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\nSR Kader Çarkı \"Geçmişin Gölgesinde\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n2. Farklı Uyandırıcılardan veya Kader Çarklarından gelen \"Etkinlik Bonusları\" kümülatif olarak hesaplanır."
+  },
   LanguageConfig_BonusRuleContent_GenesisTinctActivity_CN = {
     Text = "1. Belirli Uyandırıcılara veya Kader Çarklarına sahip Koruyucular (konuşlandırılmış olmaları gerekmez), \"Önerilen Çeviri\" sahne görevi ödüllerinde (Yeniden Canlandırma dahil) \"Önerilen Çeviri\" için ek düşürme bonusu kazanır. Belirli bonuslar aşağıdaki gibidir:\nUyandırıcı \"Lotan: Cetarchon\": Aydınlanma 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\nSSR Kader Çarkı \"Önerilen Çeviri\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\nSR Kader Çarkı \"Önerilen Çeviri\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n2. Farklı Uyandırıcılardan veya Kader Çarklarından gelen \"Etkinlik Bonusları\" kümülatif olarak hesaplanır."
   },
@@ -1039,6 +1047,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BonusRuleContent_TuluActivity_CN = {
     Text = "1. Belirli bir Uyanan veya Kader Çarkı’na sahip Muhafız(sahaya sürülmesi gerekmez), \"Aequor Bakışı\" seviye görev ödüllerinde yer alan \"Yorgun Düşünceler\", \"Kederli Düşünceler\" ve \"Neşeli Düşünceler\" için ek düşüş bonusları(yeniden ortaya çıkışlar dâhil) sağlayabilir. Özel bonuslar şöyledir:\nUyanan \"Tulu\": Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\nSSR Kader Çarkı \"Tanrı Kralın İlahisi\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\nSR Kader Çarkı \"Mavi Taş Tahtı\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n2. Farklı Uyananlar veya Kader Çarkları’ndan gelen \"Düşünce Bonusları\" toplamalı olarak hesaplanır."
+  },
+  LanguageConfig_BonusRuleContent_TuluGodkingActivity_CN = {
+    Text = "1,Koruyucu, belirli bir Uyandırıcıya veya Kader Çarkı'na sahip olduğunda (sahaya sürmesi gerekmez), \"Geçici Metin\" Sahne görev ödüllerindeki \"Geçici Metin\" için ek düşme bonusu kazanabilir. Bonuslar şöyledir:\n·Uyandırıcı \"Tulu: Tanrı Kral\": Aydınlanma seviyesi 0/1/2/3 ve üzeri için sırasıyla %20/%30/%40/%50 bonus.\n·SSR Kader Çarkı \"Geçici Metin\": Yükseliş seviyesi 0/1/2/3 ve üzeri için sırasıyla %20/%30/%40/%50 bonus.\n·SR Kader Çarkı \"Geçici Metin\": Yükseliş seviyesi 0/1/2/3 ve üzeri için sırasıyla %20/%30/%40/%50 bonus.\n2,Farklı Uyandırıcıların veya Kader Çarklarının \"Etkinlik Bonusu\" birikimli olarak hesaplanır."
+  },
+  LanguageConfig_BonusRuleContent_VivianActivity_CN = {
+    Text = "1, Koruyucu, belirli bir Uyandırıcı'ya veya Kader Çarkı'na sahipse (kadroya dahil edilmesi gerekmez), \"Cinayet Gizemi Gecesi\" Sahne görev ödüllerindeki \"Kara Kurbağa Kralı Jetonu\", \"Solgun Kurbağa Kralı Jetonu\" ve \"Kurbağa Güzeli Jetonu\"na ek düşüş bonusu kazandırabilir. Bonuslar aşağıdaki gibidir:\n·Uyandırıcı \"Vivian\": Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n·SSR Kader Çarkı \"Kahinin Bilmecesi\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n·SR Kader Çarkı \"O ve Ağaç Deliği\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n2, Farklı Uyandırıcı veya Kader Çarkı'nın \"etkinlik bonusları\" toplamsal olarak hesaplanır."
   },
   LanguageConfig_BonusRuleContent_WandaActivity_CN = {
     Text = "1. Belirli Uyandırıcılar'a veya Kader Çarkları'na sahip olan Koruyucular(sahip olmak yeterlidir, sahaya sürülmeleri gerekmez), \"Alevlerin Şöleni\" Aşama ödüllerinde(Yeniden Canlandırma dâhil) \"Orijinal Kaval Kemiği\", \"Tornoceras\" ve \"Sarmal Kalıntılar\" için ek düşüş bonusları kazanabilir. Özel bonuslar şöyledir:\n·Uyandırıcı \"Wanda\": Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n·SSR Kader Çarkı \"Kraliçenin Fermanı\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n·SR Kader Çarkı \"Isarawu'nun Bakışı\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n2. Farklı Uyandırıcılar veya Kader Çarkları'ndan gelen \"Nadir Bonus\" istiflenerek hesaplanır."
@@ -1152,7 +1166,7 @@ local Text_LanguageConfig = readonly({
     Text = "Etkinleştirme Başarılı"
   },
   LanguageConfig_BreakThrough_Skill_Block_Str_CN = {
-    Text = "Seviye Maksimumda"
+    Text = "Level Maxed"
   },
   LanguageConfig_BreakThrough_Skill_Deblock_Str_CN = {
     Text = "Yüceltme Kademesi {s1} seviyesinde açılır"
@@ -1207,7 +1221,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_CanceledText_CN = {
     Text = "İptal Edildi"
   },
-  LanguageConfig_CardString_01_CN = {Text = "Hasar"},
+  LanguageConfig_CardString_01_CN = {Text = "DMG"},
   LanguageConfig_CardString_02_CN = {Text = "Yetenek"},
   LanguageConfig_CardString_03_CN = {Text = "Durum"},
   LanguageConfig_CardString_04_CN = {Text = "Yetenek"},
@@ -1294,6 +1308,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_Card_Select_Discard_Tips2_CN = {
     Text = "Atmak İçin 2 Kart Seç"
   },
+  LanguageConfig_Card_Select_Exhaust_CN = {
+    Text = "Malzeme olarak Kazan'a koymak için bir kart seçin."
+  },
   LanguageConfig_Card_Select_Get_Tips1_CN = {
     Text = "Eline eklemek için 1 kart seç"
   },
@@ -1323,6 +1340,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Card_Select_Get_Tips3_CN = {
     Text = "Eline eklemek için 3 kart seç"
+  },
+  LanguageConfig_Card_Select_Get_TipsMingWen_CN = {
+    Text = "Elinize eklemek için 1 \"Glif\" seçin, ona \"Sakla\" özelliği verin ve maliyetini 0 yapın."
   },
   LanguageConfig_Card_Select_Get_Tips_Caroboo_CN = {
     Text = "Bir tahmin et, olur mu?"
@@ -1370,10 +1390,13 @@ local Text_LanguageConfig = readonly({
     Text = "Elinize eklemek için 1 kart seçin ve kalanları Atılmış Kart Destesi’ne koyun."
   },
   LanguageConfig_Card_Select_Get_Tipslaxiang_CN = {
-    Text = "Elinden 1 kart seç; bu kartın Arithmetica Maliyeti 0 olur,"
+    Text = "Elindeki 1 kartı seç; Arithmetica Maliyeti 0 olsun."
   },
   LanguageConfig_Card_Select_Get_Tipslengcai_CN = {
     Text = "1 harikulade Kalıntı seç."
+  },
+  LanguageConfig_Card_Select_Get_Tipslianyao_CN = {
+    Text = "İksir malzemesi olarak Kazana eklemek için 1 malzeme seçin."
   },
   LanguageConfig_Card_Select_Get_Tipspikeman1_CN = {
     Text = "Elinize eklemek için 1 kart seçin ve ona \"Tüketme\" ve \"Sakla\" verin."
@@ -1394,10 +1417,13 @@ local Text_LanguageConfig = readonly({
     Text = "1 Anımsama etkisi seç ve serbest bırak."
   },
   LanguageConfig_Card_Select_Get_Unit4BossBuff_CN = {
-    Text = "1 Lütuf seç"
+    Text = "1 Lütuf Seç"
   },
   LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN = {
-    Text = "1 Lütuf seç ve onu bir Lanet’e bük"
+    Text = "1 Lütuf Seç ve onu Lanete dönüştür"
+  },
+  LanguageConfig_Card_Select_Get_Unit7Resonance_CN = {
+    Text = "Yazıt harca, toplanacak bir fraksiyon seç."
   },
   LanguageConfig_Card_Select_Get_tawil_CN = {
     Text = "Tüketmek için 3 Komut Kartı seç"
@@ -1699,7 +1725,7 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_CommonReceive_CN = {Text = "Al"},
   LanguageConfig_CommonTabAll_CN = {Text = "Tümü"},
   LanguageConfig_CommonTipsOwnedText_CN = {
-    Text = "Şu Anda Sahip Olduğun: {s1}"
+    Text = "Zaten Sahip Olunan: {s1}"
   },
   LanguageConfig_Common_Button_Confirm_CN = {Text = "Onayla"},
   LanguageConfig_CommonlyAssistCount_CN = {
@@ -1759,7 +1785,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Dönüştürüldü"
   },
   LanguageConfig_CopyAchievementBtnGroupName_CN = {
-    Text = "Sahne Başarımı"
+    Text = "Başarımlar"
   },
   LanguageConfig_CopyCollectBtnGroupName_CN = {Text = "Derece"},
   LanguageConfig_CopyLeftLineup_CN = {
@@ -1808,7 +1834,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Önerilen Diyar:"
   },
   LanguageConfig_CosmeticsRandChestRateText_CN = {
-    Text = "<Title: Olasılık>\n1. Her kullanımda verilir:\n  - %10 şans: \"Biçimsiz Olan'ın Kuponu\" (özel avatar ve Traphase ifadesi)\n  - %90 şans: Geçmiş Premium Konular ve Traphase sezonlarından sınırlı avatarlar/ifadeler\n\n2. Tüm özel öğeler eşit %10 düşme oranına sahiptir. Aşağıdaki \"Özel Avatar ve Traphase İfade Listesi\"ne bakın.\n\n3. Erişilebilirlik zaman çizelgesi:\n  - Premium Konu öğeleri: Ders Kaydı sona erdikten ~1 yıl sonra düşmelere eklenir\n  - Traphase sezonu öğeleri: Sezon bittikten hemen sonra eklenir\n\n4. Geçmiş sınırlı öğeler %90 olasılığı paylaşır:\n  - \"Biçimsiz Olan'ın Daveti\" dahildir\n  - Başka geçmiş sınırlı öğe olmadığında, \"Biçimsiz Olan'ın Daveti\" %90'ın tamamını kaplar\n\n5. Kopya dönüşümü:\n  - Sahip olunan öğeler → 1 \"Biçimsiz Olan'ın Daveti\"\n  - \"Biçimsiz Olan'ın Hediye Kartı\"ndan elde edilmemiş herhangi bir öğeyi almak için Davetleri toplayın\n\n<Title: Özel Avatar ve Savaş İfadesi Listesi>\n1. Özel Avatarlar:\n  - Gümüş Anahtar Tarafından: [Alva, Golyat, Uvhash, Casiah, Czort, Dexter, Sylvia, William]\n\n2. Özel Traphase İfadeleri:\n  - Çılgın Mythag: [Uvhash: Ver Bana, Brown: Kafası Karışık, Helot: Öldürme!]\n  - Kolay Mythag: [Sylvia: Çay Saati, Czort: Gece Kuşu, Ogier: Selam, Lotan: Kardeş!, Ramona: Avuç İçi Yüze, Doll: Pil Düşük]\n  - Traphase İletişim: Koruyucu: Ben mi?\n  - Bilge Mythag: [Golyat: Güçlü, Leigh: Gözyaşları, Nautila: Ha?, Jenkin: Düşünüyor, Agrippa: Bakış, Caecus: Kin]\n  - Küçük Mythag: Jenkin: Blee"
+    Text = "<Title:Olasılık>\n1. Her kullanımda verilir:\n  - %10 şans: \"Biçimsiz Olan'ın Kuponu\" (özel avatar ve Traphase ifadesi)\n  - %90 şans: Geçmiş Premium Konular ve Traphase sezonlarından sınırlı avatarlar/ifadeler\n\n2. Tüm özel öğeler eşit %10 düşme oranına sahiptir. Aşağıdaki \"Özel Avatar ve Traphase İfade Listesi\"ne bakın.\n\n3. Erişilebilirlik zaman çizelgesi:\n  - Premium Konu öğeleri: Ders Kaydı sona erdikten ~1 yıl sonra düşmelere eklenir\n  - Traphase sezonu öğeleri: Sezon bittikten hemen sonra eklenir\n\n4. Geçmiş sınırlı öğeler %90 olasılığı paylaşır:\n  - \"Biçimsiz Olan'ın Daveti\" dahildir\n  - Başka geçmiş sınırlı öğe olmadığında, \"Biçimsiz Olan'ın Daveti\" %90'ın tamamını kaplar\n\n5. Kopya dönüşümü:\n  - Sahip olunan öğeler → 1 \"Biçimsiz Olan'ın Daveti\"\n  - \"Biçimsiz Olan'ın Hediye Kartı\"ndan elde edilmemiş herhangi bir öğeyi almak için Davetleri toplayın\n\n<Title:Özel Avatar ve Savaş İfadesi Listesi>\n1. Özel Avatarlar:\n  - Gümüş Anahtar Tarafından: [Alva, Golyat, Uvhash, Casiah, Czort, Dexter, Sylvia, William]\n\n2. Özel Traphase İfadeleri:\n  - Çılgın Mythag: [Uvhash: Ver Bana, Brown: Kafası Karışık, Helot: Öldürme!]\n  - Kolay Mythag: [Sylvia: Çay Saati, Czort: Gece Kuşu, Ogier: Selam, Lotan: Kardeş!, Ramona: Avuç İçi Yüze, Doll: Pil Düşük]\n  - Traphase İletişim: Koruyucu: Ben mi?\n  - Bilge Mythag: [Golyat: Güçlü, Leigh: Gözyaşları, Nautila: Ha?, Jenkin: Düşünüyor, Agrippa: Bakış, Caecus: Kin]\n  - Küçük Mythag: Jenkin: Blee"
   },
   LanguageConfig_CosmeticsRandChestRateTitle_CN = {
     Text = "Olasılık Açıklaması"
@@ -1829,11 +1855,16 @@ Verilen HASARI %25 azalt.]]
     Text = "Mevcut Etki"
   },
   LanguageConfig_CurrencyNotEnoughText_CN = {
-    Text = "“Gümüş Çekirdek Özü” yetersiz. Özsu Çıkarımı’na gitmek ister misiniz?"
+    Text = "\"Gümüş Çekirdek Özü\" yetersiz. Özsu Çıkarımı’na gitmek ister misiniz?"
   },
   LanguageConfig_CurrencyNotEnoughTitle_CN = {
     Text = "Gümüş Çekirdek Özü yetersiz"
   },
+  LanguageConfig_CurrencyUnitB_CN = {Text = "Mlr"},
+  LanguageConfig_CurrencyUnitK_CN = {Text = "Bin"},
+  LanguageConfig_CurrencyUnitM_CN = {Text = "Mn"},
+  LanguageConfig_CurrencyUnitWan_CN = {Text = "10K"},
+  LanguageConfig_CurrencyUnitYi_CN = {Text = "100M"},
   LanguageConfig_CurrentLevelFavorability_1_CN = {
     Text = "(Şu anki: {s1})"
   },
@@ -1949,7 +1980,7 @@ Verilen HASARI %25 azalt.]]
   },
   LanguageConfig_DailyChallengeExpAttenuationRulesTipsTitle_CN = {Text = "Kurallar"},
   LanguageConfig_DailyChallengeExpAttenuationRulesTips_CN = {
-    Text = "“Muhafız Seviyesi” veya “Takım Ortalama Seviyesi” önerilen seviyeden belirgin biçimde yüksekse, Derin Dalış EXP’si azaltılır."
+    Text = "\"Muhafız Seviyesi\" veya \"Takım Ortalama Seviyesi\"önerilen seviyeden belirgin biçimde yüksekse, Derin Dalış EXP’si azaltılır."
   },
   LanguageConfig_DailyChallengeExpOutAttenuation_CN = {Text = "Zayıflama"},
   LanguageConfig_DailyChallengeExpOutBase_CN = {
@@ -1968,10 +1999,10 @@ Verilen HASARI %25 azalt.]]
     Text = "({s1})\"{s2}\": {s3}"
   },
   LanguageConfig_DailyChallengeInstructionsV2_CN = {
-    Text = "<Title:[Hayali Dalış]>\nBaşlangıç Kalıntıları ve Sahne Kalıntıları her Pazartesi saat 09:00'da (GMT+8) yenilenir.\nHer meydan okuma rastgele benzersiz bir senaryoya girer.\n<Title:[Derin Dalış EXP]>\n\"Koruyucu Seviyesi\" Sahnenin önerilen seviyesiyle örtüştüğünde, meydan okumayı tamamlamak Derin Dalış Başarımlarını yerine getirir ve \"Derin Dalış EXP\" kazandırır.\n\"Meydan Okuma Yolculuğu\": Meydan okumanın zorluk \"Önerilen Seviyesi\", \"Koruyucu Seviyesi\" - 40'ı aştığında temel Derin Dalış EXP'si kazan.\n\"Aşkınlık Yolculuğu\": Meydan okumanın zorluk \"Önerilen Seviyesi\", \"Koruyucu Seviyesi\" - 20'yi aştığında ek temel Derin Dalış EXP'si kazan.\n<Title:[Derin Dalış Seviyesi]>\nYeterli Derin Dalış EXP'sine ulaşıldığında Derin Dalış Seviyesi artar. Her seviye atlamada bol miktarda ödül kazanılır.\n<Title:[Sezon Güncellemesi]>\nSezon genellikle her 28 günde bir sıfırlanır.\nOperasyon puanları tamamlanma üzerine hesaplanır. Her sezon sıralama için en yüksek operasyon puanını kaydeder. Tekrarlanan denemeler puanları artırabilir. Eşit puanlar beraberlik sıralamasıyla sonuçlanır.\nSezon sonunda sıralamalar kesinleşir ve ödüller posta yoluyla teslim edilir. Sıralama ödüllerine \"Liderlik Tablosu\" — \"Ödüller\" üzerinden erişin.\nHer sezonda Sezonluk Görevler bulunur. Bunları tamamlamak bol miktarda ödül kazandırır. Görevler sezon sonunda sıfırlanır.\n<Title: [Sezonluk Uyandırıcı Güçlendirmesi]>\nHer sezonda, her Diyar'dan rastgele iki Uyandırıcı Hayali Dalış sırasında çılgına döner ve KON, ATK ile SAV değerlerini %50 artırır.\n<Title: [Operasyon Puanı]>\nOperasyon puanları, Sahnenin temel zorluk puanını tamamlanan puanlama öğeleriyle birleştirir. Daha yüksek zorluk, daha yüksek temel puan sağlar.\nPuanlama öğeleri:\n1. \"Kum Saati\": Başlangıç tur sayısı 50'dir; her kalan tur için ek 20 puan kazanılır.\n2. \"Uçurum Çağırma\": 1 / 2 / 3 / 4 güçlendirilmiş Uyandırıcı konuşlandırıldığında 250 / 500 / 750 / 1000 puan kazan.\n3. \"Zamanında Kurtarma\": Her 1 Acil Gnosis kullanımında operasyon puanı -%20 olur; birden fazla tetiklemede azalma çarpılır.\n4. \"Hayali Öncü\": Her günün ilk oynanışında 500 puan kazan."
+    Text = "<Title:[Hayali Dalış]>\nBaşlangıç Kalıntıları ve Sahne Kalıntıları her pazartesi saat 09:00'da (GMT+8) yenilenir.\nHer meydan okuma rastgele benzersiz bir senaryoya girer.\n<Title:[Derin Dalış EXP'si]>\n\"Koruyucu Seviyesi\" Sahnenin önerilen seviyesiyle uyumlu olduğunda, meydan okumayı tamamlamak Derin Dalış Başarımlarını yerine getirir ve \"Derin Dalış EXP'si\" kazandırır.\n\"Meydan Okuma Yolculuğu\": Meydan okuma zorluğunun \"Önerilen Seviyesi\", \"Koruyucu Seviyesi\" - 40 değerini aştığında temel Derin Dalış EXP'si kazan.\n\"Aşkınlık Yolculuğu\": Meydan okuma zorluğunun \"Önerilen Seviyesi\", \"Koruyucu Seviyesi\" - 20 değerini aştığında ek temel Derin Dalış EXP'si kazan.\n<Title:[Derin Dalış Seviyesi]>\nYeterli Derin Dalış EXP'sine ulaşıldığında Derin Dalış Seviyesi artar. Her seviye atlama bol miktarda ödül kazandırır.\n<Title:[Sezon Güncellemesi]>\nSezon genellikle her 28 günde bir sıfırlanır.\nOperasyon puanları tamamlandığında hesaplanır. Her sezon, sıralamalar için en yüksek operasyon puanını kaydeder. Tekrarlanan denemeler puanları geliştirebilir. Aynı puanlar eşit sıralamayla sonuçlanır.\nSezon sonunda sıralamalar kesinleşir ve ödüller posta yoluyla teslim edilir. Sıralama ödüllerine \"Lider Tablosu\" — \"Ödüller\" üzerinden erişebilirsin.\nHer sezonda Sezonluk Görevler bulunur. Bunları tamamlamak bolca ödül kazandırır. Görevler sezon sonunda sıfırlanır.\n<Title:[Sezonluk Uyandırıcı Güçlendirmesi]>\nHer sezon, Diyar başına rastgele iki Uyandırıcı Hayali Dalış sırasında çılgına dönerek KON, SLD ve SAV değerlerini %50 artırır.\n<Title:[Operasyon Puanı]>\nOperasyon puanları, Sahnenin temel zorluk puanı ile tamamlanan puanlama maddelerini birleştirir. Daha yüksek zorluk, daha yüksek temel puanlar sağlar.\nPuanlama maddeleri:\n1. \"Kum Saati\": Başlangıç tur sayısı 50'dir ve kalan her tur için ek 20 puan verilir.\n2. \"Uçurum Çağırma\": 1 / 2 / 3 / 4 güçlendirilmiş Uyandırıcı konuşlandırıldığında 250 / 500 / 750 / 1000 puan kazanılır.\n3. \"Zamanında Kurtarış\": Her 1 Acil Gnosis kullanıldığında operasyon puanı -%20 olur ve birden fazla tetiklenme bu kesintiyi katlar.\n4. \"Hayali Öncü\": Her günün ilk oynanışı için 500 puan kazanılır."
   },
   LanguageConfig_DailyChallengeInstructions_CN = {
-    Text = "<Title:Hayali Dalış>\nBaşlangıç Kalıntıları ve Sahne Kalıntıları her Pazartesi saat 9'da (GMT+8) değişir.\nHer meydan okumada rastgele bir meydan okuma sahnesi girilir.\n\n<Title:Derin Dalış EXP>\nKoruyucular, \"Koruyucu Seviyesi\" sahnenin önerilen seviyesine yakınken Dalış Başarımlarını tamamlayarak \"Derin Dalış EXP\" kazanır.\n : \"Meydan Okuma Yolculuğu\": Önerilen seviye [Koruyucu Seviyesi - 40]'tan yüksek olduğunda temel Derin Dalış EXP kazanılır.\n : \"Aşma Yolculuğu\": Önerilen seviye [Koruyucu Seviyesi - 20]'den yüksek olduğunda ek olarak bir temel Derin Dalış EXP daha kazanılır.\n\n<Title:Derin Dalış Seviyesi>\nDerin Dalış EXP belirli değerlere ulaştığında Derin Dalış Seviyesi yükselir ve her seviyede zengin ödüller kazanılır.\n\n<Title:Sezon Sıfırlaması>\nGenel olarak sezon her 28 günde bir sıfırlanır.\nOperasyonlar puan kazandırır. Her sezondaki en yüksek puan sezon sıralaması için kaydedilir. Puanı artırmak için operasyonlar tekrarlanabilir. Eşit puanlar aynı sırayla sonuçlanır.\nSezon sonunda sezon sıralaması hesaplanır ve sıralama ödülleri e-posta ile gönderilir. Ödülleri \"Sıralama Tablosu\" - \"Sıralama Ödülleri\" seçeneğinden görüntüleyebilirsiniz.\nHer sezonda Sezon Görevleri bulunur. Tamamlamak zengin ödüller kazandırır. Sezon Görevleri sezon sonunda sıfırlanır.\n\n<Title:Sezon Güçlendirilmiş Uyandırıcıları>\nHer sezonda her Diyar'dan iki rastgele Uyandırıcı, Hayali Dalış'ta \"Çılgın\" hale gelir ve KON, SLD ile SAV değerleri %50 artar.\n\n<Title:Soruşturma Puanı>\nPuanlar, sahnenin temel zorluk puanı ve tamamlanan puan kalemleri baz alınarak hesaplanır. Daha yüksek zorluklar daha yüksek temel puan sunar.\nPuan kalemleri:\n1. \"Kum Saati\": 50 turda başlar; her kalan tur için 20 puan kazanılır.\n2. \"Uçurumun Çağrısı\": 1/2/3/4 Güçlendirilmiş Uyandırıcı konuşlandırıldığında 250 / 500 / 750 / 1000 puan kazanılır.\n3. \"Hayali Kurtarış\": Her Acil Gnosis kullanımında soruşturma puanı %20 azalır (çarpımsal).\n4. \"Rüya Öncüsü\": Günlük ilk oynanışta 500 puan kazanılır."
+    Text = "<Title:Hayali Dalış>\nBaşlangıç Kalıntıları ve Sahne Kalıntıları her pazartesi saat 09:00'da (GMT+8) değişir.\nHer meydan okuma rastgele farklı bir meydan okuma sahnesine girer.\n\n<Title:Dalış EXP'si>\nKoruyucular, \"Koruyucu Seviyesi\" sahnenin önerilen seviyesine yakın olduğunda Dalış başarımlarını tamamlayarak \"Dalış EXP'si\" kazanır.\n\"Meydan Okuma Yolculuğu\": Önerilen seviye [Koruyucu Seviyesi - 40]'tan yüksek olduğunda temel Dalış EXP'si elde et.\n\"Aşkınlık Yolculuğu\": Önerilen seviye [Koruyucu Seviyesi - 20]'den yüksek olduğunda ek bir miktar temel Dalış EXP'si elde et.\n\n<Title:Dalış Seviyesi>\nDalış EXP'si belirli aşamalara ulaştıkça Dalış Seviyen artar ve her seviyede bol miktarda ödül verir.\n\n<Title:Sezon Sıfırlaması>\nNormal koşullarda sezonlar her 28 günde bir sıfırlanır.\nOperasyonlar bir puan kazandırır. Sezon sıralaması için her sezonun en yüksek puanı kaydedilir. Puanını artırmak için operasyonları tekrarlayabilirsin. Eşit puanlar aynı sıralamayla sonuçlanır.\nSezon sıralamaları her sezonun sonunda belirlenir ve sıralama ödülleri posta yoluyla gönderilir. Ödülleri \"Lider Tablosu\" - \"Sıralama Ödülleri\" üzerinden görüntüleyebilirsin.\nHer sezonda sezonluk görevler yer alır. Bol miktarda ödül kazanmak için bunları tamamla. Sezonluk görevler sezon sonunda sıfırlanır.\n\n<Title:Sezonluk Güçlendirilmiş Uyandırıcılar>\nHer sezon, her Diyardan rastgele iki Uyandırıcı Hayali Dalış'ta \"Manik\" hâle gelerek KON, SLD ve SAV değerlerini %50 artırır.\n\n<Title:Operasyon Puanı>\nPuanlar, sahnenin temel zorluk puanına ve tamamlanan puanlama maddelerine göre hesaplanır. Daha yüksek zorluklar daha yüksek temel puanlar sunar.\nPuanlama maddeleri:\n1. \"Kum Saati\": 50 turla başlar; kalan her tur için 20 puan kazanılır.\n2. \"Uçurumun Çağrısı\": 1/2 Güçlendirilmiş Uyandırıcı konuşlandırmak için 250 / 500 puan kazanılır.\n3. \"Hayali Kurtarış\": Acil Gnosis'in her kullanımı operasyon puanını %20 azaltır (çarparak).\n4. \"Rüya Öncüsü\": Günün ilk oyunu için 500 puan kazanılır."
   },
   LanguageConfig_DailyChallengeLevel_CN = {Text = "Sv. {s1}"},
   LanguageConfig_DailyChallengeLimitedDoubleLessTip_CN = {Text = "Çift"},
@@ -2040,10 +2071,10 @@ Verilen HASARI %25 azalt.]]
     Text = "Skor Çarpanı <OptionHighlight_Dadly:× {s1}>"
   },
   LanguageConfig_DailyChallengeStarAwardShort_CN = {
-    Text = "Sonraki ödülü kazanmak için {s1} daha gerekli."
+    Text = "Sonraki ödülü kazanmak için {s1}<Star> daha gerekli."
   },
   LanguageConfig_DailyChallengeTips_CN = {
-    Text = "Perde Arası Tatbikatı: Tüm Uyanışçıların seviye ve beceri seviyeleri 1’e ayarlanır. Kalıntıların gücü, Koruyucu Seviyesi 1’e göre eşleştirilir."
+    Text = "Ara Bölüm Tatbikatı: Tüm Uyandırıcıların seviyeleri ve beceri seviyeleri 1 olarak ayarlanır. Kalıntıların gücü, 1. seviyedeki Koruyucu Seviyesi ile eşleşir."
   },
   LanguageConfig_DailyChallengeTodayRelicGetConfirmButton_CN = {Text = "Onayla"},
   LanguageConfig_DailyChallengeTodayRelicGetTitle_CN = {
@@ -2121,7 +2152,7 @@ Verilen HASARI %25 azalt.]]
     Text = "İstatistikler"
   },
   LanguageConfig_DataTransmissionTips_CN = {
-    Text = "Veri aktarımı sürüyor. Lütfen bekleyin."
+    Text = "Veri aktarımı devam ediyor. Lütfen bekle."
   },
   LanguageConfig_DateFormat_CN = {Text = "{s1}~{s2}"},
   LanguageConfig_DayChallengeOptionalDifficuly1_10_CN = {
@@ -2235,7 +2266,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Söküm Miktarı"
   },
   LanguageConfig_DecomposeTitle_CN = {
-    Text = "Çark Sökme"
+    Text = "Tekerlek Sökümü"
   },
   LanguageConfig_DeepSeaInvasionDefensiveActiviityTips10_CN = {
     Text = "Seviye Ayarlandı"
@@ -2435,7 +2466,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Lex Nous'u Tam Olarak Kavramak için 1 Kart Seç"
   },
   LanguageConfig_EnchantmentUnit8_Title4_CN = {
-    Text = "“Uçurum Yankısı” Duasını vermek için en fazla 2 kart seç."
+    Text = "\"Uçurum Yankısı\" Duasını vermek için en fazla 2 kart seç."
   },
   LanguageConfig_EnergyCommonAutoRecoverTips_CN = {
     Text = "Mevcut dolum hızı: 5dk/birim"
@@ -2485,7 +2516,7 @@ Verilen HASARI %25 azalt.]]
     Text = "<color=#5EF2FF>Şifreyi</color> gir"
   },
   LanguageConfig_Event_ItemOwnCnt_CN = {
-    Text = "\"Elde: {s1}\""
+    Text = "Zaten Sahip Olunan: {s1}"
   },
   LanguageConfig_Event_ItemUseCancel_CN = {Text = "İptal"},
   LanguageConfig_Event_ItemUseCnt_CN = {
@@ -2526,7 +2557,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Takas Edilen Ürün"
   },
   LanguageConfig_ExchangeCostItemNotEnoughTips_CN = {
-    Text = "Yetersiz malzeme"
+    Text = "Yetersiz Malzeme"
   },
   LanguageConfig_ExchangeCostItemNumNotEnoughTips_CN = {
     Text = "Seçilen malzemeler yetersiz: {s1}, borsa işlemi sürdürülemiyor."
@@ -2565,7 +2596,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Bazı eşyalar dönüştürüldü"
   },
   LanguageConfig_ExpiredText_CN = {
-    Text = "Aşağıdaki eşyaların süresi doldu ve artık kullanılamaz."
+    Text = "Aşağıdaki eşyalar artık alınabilir değil."
   },
   LanguageConfig_ExploreCurseConfirm_CN = {
     Text = "Baskı Altında İlerle (Stres Kaldırıldı)"
@@ -2670,7 +2701,7 @@ Verilen HASARI %25 azalt.]]
     Text = "\"Tawil: Tüm Diyarların Kapısı\""
   },
   LanguageConfig_FinalBoss_Tips1_CN = {
-    Text = "Her şeyi bilen tanrının bile karşı koyamayacağı şeyler vardır. Müfreze kullanmak O'nun niyetinin değişmesine neden olur; stratejiyi ayarlamak daha etkili bir şekilde üstesinden gelmenizi sağlar!"
+    Text = "Her şeyi bilen bir tanrının bile zayıflıkları vardır. Bir Müfreze kullanmak niyetini değiştirmesine neden olur, bu yüzden stratejinizi uyarlamak onu daha etkili bir şekilde alt etmenize yardımcı olabilir."
   },
   LanguageConfig_FinalBoss_Tips2_CN = {
     Text = "Çok sayıda Komut Kartı oynamak O'nun Eylemini hızlandırır, önceden tedbir alın!"
@@ -2846,6 +2877,12 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_FunctionNotComplete_CN = {
     Text = "Özellik henüz tamamlanmadı"
   },
+  LanguageConfig_GMNowVersionShowDirty_CN = {
+    Text = "(Güncel Değil)"
+  },
+  LanguageConfig_GMNowVersionShow_CN = {
+    Text = "{s1} Sürümü: <color=#75ecff>{s2}</color> ({s3})"
+  },
   LanguageConfig_GMUserIdText_CN = {Text = "UID: {s1}"},
   LanguageConfig_GMVersionText_CN = {
     Text = "Sür: v{s1}"
@@ -2904,7 +2941,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Koşullardan herhangi birini karşılayın:"
   },
   LanguageConfig_GuideNote_CrazyOmen_CN = {
-    Text = "Delilik Alameti Yükseltme Koşulları"
+    Text = "Delilik Alameti\nBir Uyandırıcı Yeteneği türü. Uyandırıcı, her Keşfe daha fazla Aliemus ile başlar.\n\nSeviye atlatma yolu:"
   },
   LanguageConfig_GuideNote_ExplorationProgress_CN = {
     Text = "Mevcut İlerleme"
@@ -2921,14 +2958,46 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_GuideNote_MoreImprovement_CN = {
     Text = "Daha Fazla Yükseltme"
   },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_Abyss_CN = {
+    Text = "D-Etki Bölgesi'nde sıkça kullanılır"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_CN = {
+    Text = "Önerilen Takım Dizilişi"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_DailyChallenge_CN = {
+    Text = "Hayali Dalış'ta sıkça kullanılır"
+  },
   LanguageConfig_GuideNote_RecommendMystic_CN = {
     Text = "Önerilen Ahit"
   },
+  LanguageConfig_GuideNote_Recommend_Attributes_CN = {
+    Text = "Önerilen Özellikler:"
+  },
+  LanguageConfig_GuideNote_ResExploration_MainCopy_CN = {
+    Text = "Soruşturma"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Achieve_CN = {
+    Text = "Başarımlar"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_First_CN = {
+    Text = "İlk Tamamlama"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Hide_CN = {Text = "Gizli"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Perfect_CN = {
+    Text = "Üç Yıldız"
+  },
+  LanguageConfig_GuideNote_ResSummary_Achievement_CN = {
+    Text = "Başarımlar"
+  },
+  LanguageConfig_GuideNote_ResSummary_Infinity_CN = {
+    Text = "Sınırsız"
+  },
+  LanguageConfig_GuideNote_ResSummary_Shop_CN = {Text = "Kullan"},
   LanguageConfig_GuideNote_ResetTime_CN = {
     Text = "Sıfırlanma Zamanı"
   },
   LanguageConfig_GuideNote_Rules_Description3_CN = {
-    Text = "<Title:Gelişim Rehberi>\nGerekli malzemeleri ve önerilen Ahitleri görüntülemek için bir Uyandırıcı seçin. Malzeme maliyetleri, mevcut sahip olduklarınıza ve ulaşılabilir limitinize göre hesaplanır."
+    Text = "<Title:Gelişim Rehberi>\nGerekli malzemeleri ve önerilen Takım Dizilişleri ile Ahitleri görüntülemek için bir Uyandırıcı seçin. Malzeme maliyetleri, şu anda sahip olduklarınıza ve ulaşabileceğiniz sınıra göre hesaplanır."
   },
   LanguageConfig_GuideNote_Rules_Title1_CN = {
     Text = "Günlük Tatbikatlar"
@@ -2953,7 +3022,7 @@ Verilen HASARI %25 azalt.]]
   },
   LanguageConfig_GuideNote_Title1_CN = {Text = "El Kitabı"},
   LanguageConfig_GuideNote_Title2_CN = {
-    Text = "Günlük Tatbikatlar"
+    Text = "Dönemsel Görevler"
   },
   LanguageConfig_GuideNote_Title3_CN = {
     Text = "Haftalık Denemeler"
@@ -3035,7 +3104,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Ücretsiz Uyanış"
   },
   LanguageConfig_InviteWeapon_CN = {
-    Text = "Kader Çarkı Seç"
+    Text = "Select Wheel of Destiny"
   },
   LanguageConfig_IsNewDotText_CN = {Text = "SICAK"},
   LanguageConfig_ItemByDecompose_CN = {
@@ -3085,14 +3154,12 @@ Verilen HASARI %25 azalt.]]
     Text = "\"{s1}\" × {s2}"
   },
   LanguageConfig_ItemNameShow_CN = {Text = "{s1}"},
-  LanguageConfig_ItemNeed_CN = {
-    Text = "Gereksinimler"
-  },
+  LanguageConfig_ItemNeed_CN = {Text = "Gerektirir"},
   LanguageConfig_ItemType_Awaker_CN = {Text = "Uyandıran"},
   LanguageConfig_ItemType_HeadAndEmoji_CN = {
     Text = "Avatar ve İfade"
   },
-  LanguageConfig_ItemType_Material_CN = {Text = "Malzemeler"},
+  LanguageConfig_ItemType_Material_CN = {Text = "Malzeme"},
   LanguageConfig_ItemType_Specail_CN = {Text = "Özel"},
   LanguageConfig_ItemType_Trinket_CN = {Text = "Ahit"},
   LanguageConfig_ItemType_Weapon_CN = {
@@ -3102,7 +3169,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Kullanım Sayısı"
   },
   LanguageConfig_ItemUsingDesc_CN = {
-    Text = "Kullanımda"
+    Text = "Kuşanılmış"
   },
   LanguageConfig_KMMainDia1_CN = {
     Text = "Koş... çabuk..."
@@ -3130,9 +3197,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Müfreze {s1} seçildi"
   },
   LanguageConfig_KeeperSkillTitle_CN = {Text = "Müfreze"},
-  LanguageConfig_Keeper_Cost_CN = {
-    Text = "Enerji Tüketimi:"
-  },
+  LanguageConfig_Keeper_Cost_CN = {Text = "Tüketim:"},
   LanguageConfig_KilledMonsterCount_CN = {
     Text = "<color=#5EF2FF> {s1} </color> Kedi Yakalandı"
   },
@@ -3165,7 +3230,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Zanaat için yeterli malzeme yok."
   },
   LanguageConfig_LackOfItemForDecompose_CN = {
-    Text = "Sökülecek malzeme yok"
+    Text = "Söküm için alınabilir malzeme yok."
   },
   LanguageConfig_LackOfTrinketForRecast_CN = {
     Text = "Ekipman dışı SSR Ahit yok."
@@ -3203,7 +3268,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Seviye Üst Sınırı Artışı"
   },
   LanguageConfig_LevelSuppression_Description_Detail_CN = {
-    Text = "Önerilen seviye, Soruşturma’nın zorluk derecesini gösterir. Eğer takımın ortalama seviyesi veya Koruyucu Seviyen bu önerinin altındaysa, ciddi zorluklarla karşılaşman beklenmelidir."
+    Text = "Önerilen seviye, Operasyonun zorluğunu gösterir. Takımın ortalama seviyesi veya Koruyucu Seviyen bu önerinin altındaysa büyük zorluklar beklenmelidir."
   },
   LanguageConfig_LevelSuppression_Description_Title_CN = {
     Text = "Önerilen Seviye"
@@ -3222,9 +3287,7 @@ Verilen HASARI %25 azalt.]]
     Text = "CON artık en fazla <TipsHighlightText_1:{s1} > HP’ye dönüşür."
   },
   LanguageConfig_Level_Up_Energy_Str_CN = {Text = "Menofin"},
-  LanguageConfig_Level_Up_Level_Str_CN = {
-    Text = "Koruyucu TP"
-  },
+  LanguageConfig_Level_Up_Level_Str_CN = {Text = "Seviye"},
   LanguageConfig_Level_Up_Max_Energy_Str_CN = {
     Text = "Menofin Üst Sınırı"
   },
@@ -3473,22 +3536,22 @@ Verilen HASARI %25 azalt.]]
     Text = "Çok yakın, sadece ufacık bir tık daha! Bir kez daha dene, olur mu?"
   },
   LanguageConfig_LotteryPhoneticDialogue61_CN = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+    Text = "Kekekeke, senin gibi bir zayıf, evrensel İksir'e göz dikmeyi mi düşünüyorsun?"
   },
   LanguageConfig_LotteryPhoneticDialogue62_CN = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+    Text = "Ne?! İksirimi mi çaldın? İmkânsız! Dur, kaçma!!"
   },
   LanguageConfig_LotteryPhoneticDialogue63_CN = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+    Text = "Sorun değil. Yanlış yola sapabiliriz ama sonunda efsanevi Elma Adası'na ulaşırız."
   },
   LanguageConfig_LotteryPhoneticDialogue64_CN = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+    Text = "Bunu başarabileceğini biliyordum!"
   },
   LanguageConfig_LotteryPhoneticDialogue65_CN = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+    Text = "Yaaaw—hâlâ şansın yaver gitmedi mi? Çabuk ol, kestirmem gerek."
   },
   LanguageConfig_LotteryPhoneticDialogue66_CN = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+    Text = "Hı hı, tabii. Ne istiyorsan al."
   },
   LanguageConfig_LotteryPhoneticDialogue6_CN = {
     Text = "Hiç de kötü şans sayılmaz. Yan kapıdaki Büyük John’un aksine, benim mallarım tamamen somut sonuçlarla ilgilidir. Umarım sana iyi hizmet eder."
@@ -3614,7 +3677,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Yasak Ahitname"
   },
   LanguageConfig_MainInterface_Btn_WeekChallenge_CN = {
-    Text = "Işıksız Diyar"
+    Text = "Lightless Realm"
   },
   LanguageConfig_MainInterface_Challenge_CN = {
     Text = "Perde Arası"
@@ -3626,9 +3689,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Soruşturma"
   },
   LanguageConfig_MainInterface_Recharge_CN = {Text = "Mağaza"},
-  LanguageConfig_MainInterface_Shop_CN = {
-    Text = "Borsa Mağazası"
-  },
+  LanguageConfig_MainInterface_Shop_CN = {Text = "Dükkan"},
   LanguageConfig_MainInterface_Summon_CN = {Text = "Uyanış"},
   LanguageConfig_MainLinesChallenge_CN = {
     Text = "Soruşturma"
@@ -3675,9 +3736,7 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_MainLines_HideCondition_CN = {
     Text = "Gizli Koşullar ({s1}/{s2})"
   },
-  LanguageConfig_MainLines_Investigation_Reward_CN = {
-    Text = "Soruşturma Ödülü"
-  },
+  LanguageConfig_MainLines_Investigation_Reward_CN = {Text = "Rewards"},
   LanguageConfig_MainLines_NextStep_CN = {
     Text = "Sonraki Adım"
   },
@@ -3718,10 +3777,10 @@ Verilen HASARI %25 azalt.]]
   },
   LanguageConfig_MaxLevel_Str_CN = {Text = "Maks"},
   LanguageConfig_MaxLevel_Tips_CN = {
-    Text = "Seviye Maksimumda"
+    Text = "Level Maxed"
   },
   LanguageConfig_MaxLevel_Tips_Exp_CN = {
-    Text = "Seviye Maksimumda"
+    Text = "Level Maxed"
   },
   LanguageConfig_MaxPotencyAwakerShopTips_CN = {
     Text = "Tamamen Aydınlanmış"
@@ -3735,22 +3794,22 @@ Verilen HASARI %25 azalt.]]
     Text = "Bu... benim... hatam... değil..."
   },
   LanguageConfig_MonsterMeatReaction2_CN = {
-    Text = "Beﾉnimｲ...驫ha8tam değﾃ...Pilｬ..."
+    Text = "Beﾉnimｲ...§ha8tam değﾃ...Pilｬ..."
   },
   LanguageConfig_MonsterMeatReaction3_CN = {
     Text = "Sadece... yaşamak... istiyorum..."
   },
   LanguageConfig_MonsterMeatReaction4_CN = {
-    Text = "Saﾗdecｸe...ﾎ麤yaşaﾑmakw isｦtiyoｬrum..."
+    Text = "Saﾗdecｸe...ﾎ¿yaşaﾑmakw isｦtiyoｬrum..."
   },
   LanguageConfig_MonsterMeatTips1_CN = {
-    Text = "Etﾑ parçasıw görünüşeｦ göreJ Uyandırıcıﾒ Kartｩlarıﾇ齉 tanıｯyabiliyor7,ﾘ ancakL aşırıﾝ tanımaQ süreciｱ onunﾏ bilincinir aşındırıｮyor...ﾌd侵ﾙ蚀3itｪ...ﾔ龥G识ｽ...ﾈ..."
+    Text = "Etﾑ parçasıw görünüşeｦ göreJ Uyandırıcıﾒ Kartｩlarıﾇæ tanıｯyabiliyor7,ﾘ ancakL aşırıﾝ tanımaQ süreciｱ onunﾏ bilincinir aşındırıｮyor...ﾌdaşınﾙdır3itｪ...ﾔ†Gbilinçｽ...ﾈ..."
   },
   LanguageConfig_MonsterMeatTips2_CN = {
     Text = "Et parçası görünüşe göre Uyandırıcı Kartları tanıyabiliyor, ancak aşırı tanıma onun bilincini aşındırıyor…"
   },
   LanguageConfig_MonsterMeat_Bubble1_CN = {
-    Text = "Yeﾐ4Pｾ......nilebilirqｪ齉ﾙ olanKt......nの東鬱ｿ7şeylerｪ"
+    Text = "Yeﾐ4Pｾ......nilebilirqｪæﾙ olanKt......nのþðｿ7şeylerｪ"
   },
   LanguageConfig_MonsterMeat_Bubble2_CN = {
     Text = "Yenilebilecek… şeyler"
@@ -3886,7 +3945,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Bedenin ağırlaşıyor. Komut vermek gitgide zorlaşıyor..."
   },
   LanguageConfig_Monster_B0001_2_CN = {
-    Text = "Üzgünüm..."
+    Text = "Özür dilerim..."
   },
   LanguageConfig_Monster_B0001_3_CN = {
     Text = "Dikkat! Bu tur oynanmayan Kartlar taşa dönüşecek..."
@@ -3922,10 +3981,10 @@ Verilen HASARI %25 azalt.]]
     Text = "\"@1, @1’deki evinde rüya görerek bekler...\""
   },
   LanguageConfig_Monster_B0005_4_CN = {
-    Text = "“Kaos dağılacak ve yıldızlar... yerlerine geri dönecek.”"
+    Text = "\"Kaos dağılacak ve yıldızlar... yerlerine geri dönecek.\""
   },
   LanguageConfig_Monster_B0005_5_CN = {
-    Text = "“Rab’bim, saygısızlara Yargı’nı iletmeme izin ver...!”"
+    Text = "\"Rab’bim, saygısızlara Yargı’nı iletmeme izin ver...!\""
   },
   LanguageConfig_Monster_B0005_6_CN = {
     Text = "\"Hayır... Hayır! Neden beni durduruyorsun...!\""
@@ -3937,7 +3996,7 @@ Verilen HASARI %25 azalt.]]
     Text = "\"Kutsala saygısızlık... Rab’bin vekilinin adına, ilahi cezalandırmayı indireceğim!\""
   },
   LanguageConfig_Monster_B0005_Tips_1_CN = {
-    Text = "Bir zamanlar “Miryam” diye bilinen yaratık, ilahi dikkat için dua ediyor..."
+    Text = "Bir zamanlar \"Miryam\" diye bilinen yaratık, ilahi dikkat için dua ediyor..."
   },
   LanguageConfig_Monster_B0007_SideDia1_CN = {
     Text = "Ana Ağaç, Aramlıların etinden büyük bir kısmı yuttu..."
@@ -4169,7 +4228,7 @@ Verilen HASARI %25 azalt.]]
     Text = "\"Topraktan Yeniden Doğuş, doğuş, Topraktan Yeniden Doğuş, doğuş...\""
   },
   LanguageConfig_Monster_C0502_2_CN = {
-    Text = "Düşman bedenine “Deniz Yaratığı” İmplant etti! Kart oynamak Hasar verecek ve onu zayıflatacak!"
+    Text = "Düşman bedenine \"Deniz Yaratığı\"İmplant etti! Kart oynamak Hasar verecek ve onu zayıflatacak!"
   },
   LanguageConfig_Monster_C0502_CN = {
     Text = "\"Ben... seni gördüm...\""
@@ -4184,7 +4243,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Dikkat! Düşmanın ağır darbesi tüm kartlarınızı çöpe atacak!"
   },
   LanguageConfig_Monster_C0603BOSS_Tips_1_CN = {
-    Text = "Düşman her belirli miktarda can kaybettiğinde, karnından bir “Gnosis’in Çocuğu” doğacak!"
+    Text = "Düşman her belirli miktarda can kaybettiğinde, karnından bir \"Gnosis’in Çocuğu\" doğacak!"
   },
   LanguageConfig_Monster_C0603_Title_CN = {
     Text = "Dikkat et! Taşkınlığı Serbest Bırakmak, düşmanlara STR’lerini artıran \"Kuluçka\" Durumu verir. 5 yığında, güçlü bir Beceri serbest bırakılacak!"
@@ -4205,7 +4264,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Düşman Kalp Gözü Bıçağı’nı serbest bırakmaya hazırlanıyor! Hasarı azaltmak için Karakter Kalkanı’nı kır!"
   },
   LanguageConfig_Monster_C702BOSS_SideDia1_CN = {
-    Text = "“Kutsal Nehir Nubia” güçlü bir saldırı başlatmak üzere! Onu zayıflatmak için diğer düşmanları yok et!"
+    Text = "\"Kutsal Nehir Nubia\" güçlü bir saldırı başlatmak üzere! Onu zayıflatmak için diğer düşmanları yok et!"
   },
   LanguageConfig_Monster_C702_SideDia1_CN = {
     Text = "\"Serket\" güçlü bir saldırı başlatmak üzere! Onu zayıflatmak için diğer düşmanları yok et!"
@@ -4594,6 +4653,75 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_Monster_NewUnit5_EndBoss_Tips2_CN = {
     Text = "Komut kartı oynamak Boyutsal Yarığa girilmesini sağlar ve aynı isimli karta\"Kaderin Kırıkları\"kazandırır. Kaderin Kırıklarını biriktirerek Arachne'nin bu çarpık kaderi düzeltmesine izin ver!"
   },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken1_CN = {
+    Text = "Goetia Anahtarı ağır hasar gördü!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken2_CN = {
+    Text = "Adalet Tüyü ağır hasar gördü!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken3_CN = {
+    Text = "Yıkım Gözü ağır hasar gördü!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken4_CN = {
+    Text = "Kader İpi ağır hasar gördü!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken5_CN = {
+    Text = "Öngörü Aynası ağır hasar gördü!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble1_CN = {
+    Text = "Sunun ibadetinizi, sunun yeminlerinizi… Seli boylu boşluğa gömüleceksiniz!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble2_CN = {
+    Text = "Hazineler… hepsi benim… Benim gücüm!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble3_CN = {
+    Text = "Seni güzelce çiğneyeyim!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble4_CN = {
+    Text = "Karnımda pişman ol!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble5_CN = {
+    Text = "Caro'm, hazinelerim, gücüm!! Geri ver, hepsini geri ver!!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt1_CN = {
+    Text = "Goetia Anahtarı hasar gördü!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt2_CN = {
+    Text = "Adalet Tüyü hasar gördü!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt3_CN = {
+    Text = "Yıkım Gözü hasar gördü!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt4_CN = {
+    Text = "Kader İpi hasar gördü!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt5_CN = {
+    Text = "Öngörü Aynası hasar gördü!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Name_CN = {
+    Text = "Lu@1·Şako@3"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips1_CN = {
+    Text = "Düşman hızlı bir Pusu başlattı! Yedek biriktirmelerini önlemek için düşmanın hasarını Engelle!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips2_CN = {
+    Text = "Düşman güçlü bir hazinenin gücünü ele geçirdi! Durumu istikrara kavuşturmak için hazineyi İmha Et!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips3_CN = {
+    Text = "\"Baştan Çıkarma Meyvesi\"nin Etkisi kaldırıldı, ancak Kemik Delici bir soğukluk yayılıyor… Bu savaşı mümkün olduğunca çabuk bitir!"
+  },
+  LanguageConfig_Monster_NewUnit6_N_Bless_CN = {
+    Text = "\"Coşku\"nun Lütfu, sahtekar perininki gibi değil."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble1_CN = {
+    Text = "Hiç kimse kaderin hükmünden kaçamaz; kaderin kendisi bile."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble2_CN = {
+    Text = "Gelin çocuklar, ipleri elinize alın; bu büyük trajedi başlasın!"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Tips1_CN = {
+    Text = "Dikkat! Engellenmeyen Hasar Son Karar'ı tetikler!"
+  },
   LanguageConfig_Monster_O01_SideDia1_CN = {Text = "zzzZZZZ..."},
   LanguageConfig_Monster_O01_SideDia2_CN = {
     Text = "*&...%¥...@...&...zzzzZZZZ..."
@@ -4885,7 +5013,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Bonus Uyandırıcı Alınabilir Değil"
   },
   LanguageConfig_Nonimagery_1_1_1_1_CN = {Text = "Ağlıyor"},
-  LanguageConfig_Nonimagery_1_1_1_2_CN = {Text = "Bakış"},
+  LanguageConfig_Nonimagery_1_1_1_2_CN = {Text = "[Gaze]"},
   LanguageConfig_Nonimagery_1_1_1_3_CN = {Text = "Aşmak"},
   LanguageConfig_Nonimagery_1_2_1_1_CN = {Text = "Henüz"},
   LanguageConfig_Nonimagery_1_2_1_2_CN = {Text = "Veya"},
@@ -4931,9 +5059,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Toplam Afinite"
   },
   LanguageConfig_Option_RankListLikeCount_CN = {Text = "Beğeniler"},
-  LanguageConfig_Option_RankListLoginDays_CN = {
-    Text = "Giriş Günleri"
-  },
+  LanguageConfig_Option_RankListLoginDays_CN = {Text = "Aktif Gün"},
   LanguageConfig_Option_RankListPlayerLevel_CN = {
     Text = "Koruyucu Seviyesi"
   },
@@ -4953,7 +5079,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Arithmetica Aşırı Yükü!"
   },
   LanguageConfig_OwnedCount_CN = {
-    Text = "Sahip Olunan: {s1}"
+    Text = "Zaten Sahip Olunan: {s1}"
   },
   LanguageConfig_Owned_CN = {
     Text = "Zaten Sahip"
@@ -5037,6 +5163,12 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_PVPSettleAccelerateField_CN = {
     Text = "Koruyucu DEN Güçlendirmesi"
   },
+  LanguageConfig_PVPSpectateAttentionBtnUnClickableStateTips_CN = {
+    Text = "Bu oyuncuyu zaten takip ediyorsun."
+  },
+  LanguageConfig_PVPSpectateGoodBtnUnClickableStateTips_CN = {
+    Text = "Bu oyuncuyu zaten beğendin."
+  },
   LanguageConfig_PVPTargetErrorTips_CN = {
     Text = "Beceri hedefinde hata, lütfen yeniden seç."
   },
@@ -5096,7 +5228,7 @@ Verilen HASARI %25 azalt.]]
   },
   LanguageConfig_PasswordBattleQueueButton_CN = {Text = "Kuyrukta"},
   LanguageConfig_PasswordBattleRuleTips_CN = {
-    Text = "Şifreli Savaş: Bir savaş oluşturduktan sonra, <color=#5EF2FF>Şifreyi</color> paylaşarak sosyal medya veya mesajlaşma yazılımları üzerinden başkalarını davet edebilirsiniz.\nDiğer Bekçiler aynı <color=#5EF2FF>Şifreyi</color> girerek savaşınıza katılabilir.\nAynı anda yalnızca bir kişiyle savaş başlatabileceğiniz için, yerler başvuru sırasına göredir. Savaş başarıyla başladığında, davet edilen diğer tüm Bekçiler reddedilir.\n\nSavaşı Reddet: Karşılaşmak istemediğiniz bir Bekçiyle karşılaşırsanız, eşleşmeyi reddedebilirsiniz.\nÇok fazla savaşı reddetmek, bir engelleme uyarısını tetikler; bu da engel kaldırılana dek o Bekçinin gelecekteki savaşlarınıza katılmasını engeller."
+    Text = "Şifreli Savaş: Bir savaş oluşturduktan sonra <color=#5EF2FF>Şifre</color>'yi sosyal medya veya mesajlaşma uygulamaları üzerinden paylaşarak başkalarını davet edebilirsiniz.\nDiğer Koruyucular aynı <color=#5EF2FF>Şifre</color>'yi girerek savaşınıza katılabilir.\nAynı anda yalnızca bir kişiyle savaş başlatabileceğiniz için öncelik ilk gelenindir. Savaş başarıyla başladığında davet edilen diğer tüm Koruyucular reddedilecektir.\n\nSavaşı Reddet: Savaşmak istemediğiniz bir Koruyucu ile karşılaşırsanız eşleşmeyi reddedebilirsiniz.\nÇok fazla savaşı reddetmek, engel kaldırılana kadar o Koruyucunun gelecekteki savaşlarınıza katılmasını önleyen bir engelleme uyarısını tetikler."
   },
   LanguageConfig_PasswordBattle_CN = {
     Text = "Şifre Modu"
@@ -5338,7 +5470,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Zamanla açılan tüm ödülleri almak için satın al"
   },
   LanguageConfig_PreOrderNeedWaitTobeClaimed_CN = {
-    Text = "{s1} sonrasında Alınabilir"
+    Text = "{s1} içinde alınabilir"
   },
   LanguageConfig_PreOrderNotPurchasedNeedWait_CN = {
     Text = "{s1} içinde kilidi açmak için satın al"
@@ -5583,9 +5715,20 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_PvpOnlyKeeperSkillClickTips_CN = {
     Text = "Bu Çete yalnızca \"Traphase\" için özeldir ve şimdilik Soruşturmalar’da kullanılamaz."
   },
+  LanguageConfig_PvpRecoverHideBtnText_CN = {
+    Text = "Geri Yükle"
+  },
   LanguageConfig_PvpRuleTipsCreationTitle_CN = {
     Text = "[Draft Mode Relic]"
   },
+  LanguageConfig_PvpSpectateExitBtn_CN = {
+    Text = "İzleyicilikten Çık"
+  },
+  LanguageConfig_PvpSpectateWaitTip_CN = {
+    Text = "İzleyici moduna giriliyor..."
+  },
+  LanguageConfig_PvpSpectateWaitTitle_CN = {Text = "İzle"},
+  LanguageConfig_PvpSpectateWatchingTip_CN = {Text = "İzleniyor"},
   LanguageConfig_PvpTaskViewTitle_CN = {
     Text = "Traphase Kaydı"
   },
@@ -5603,7 +5746,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Ölümcül Darbe"
   },
   LanguageConfig_QuantityHeld_CN = {
-    Text = "Sahip Olunan: {s1}"
+    Text = "Zaten Sahip Olunan: {s1}"
   },
   LanguageConfig_QuestionnaireEmailSender_CN = {
     Text = "Mythag İdare Ofisi"
@@ -5739,9 +5882,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Toplam Afinite"
   },
   LanguageConfig_RankListLikeCount_CN = {Text = "Beğeniler"},
-  LanguageConfig_RankListLoginDays_CN = {
-    Text = "Giriş Günleri"
-  },
+  LanguageConfig_RankListLoginDays_CN = {Text = "Aktif Gün"},
   LanguageConfig_RankListPlayerLevel_CN = {
     Text = "Koruyucu Seviye/DEN"
   },
@@ -5843,7 +5984,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Bu tür bir kurtuluş kodu için kullanım sınırına ulaştınız."
   },
   LanguageConfig_RedemptionTips_10607_CN = {
-    Text = "Sistem meşgul. Lütfen daha sonra tekrar deneyin."
+    Text = "Sistem meşgul. Lütfen daha sonra tekrar dene."
   },
   LanguageConfig_RedemptionTips_10608_CN = {
     Text = "Girdiğiniz karakter ID’si veya adı yanlış. Lütfen yeniden deneyin."
@@ -5861,13 +6002,13 @@ Verilen HASARI %25 azalt.]]
     Text = "Bu ödülü almak için gereken koşulları karşılamıyorsunuz."
   },
   LanguageConfig_RedemptionTips_200_CN = {
-    Text = "Kurtuluş başarılı! Lütfen kısa süre içinde posta kutunuzu kontrol edin."
+    Text = "Kurtuluş başarılı! Lütfen kısa süre içinde posta kutunu kontrol et."
   },
   LanguageConfig_RedemptionTips_419_CN = {
     Text = "Kurtuluş kodu mevcut değil."
   },
   LanguageConfig_RedemptionTips_429_CN = {
-    Text = "Eylem çok sık. Lütfen daha sonra tekrar deneyin."
+    Text = "İşlem çok sık yapıldı. Lütfen daha sonra tekrar dene."
   },
   LanguageConfig_RedemptionTips_430_CN = {
     Text = "Kurtuluş kodu ödülleri alınabilir değil."
@@ -5946,7 +6087,7 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_RelicGroup_5_CN = {
     Text = "İrin ve Kan"
   },
-  LanguageConfig_RelicGroup_6_CN = {Text = "Vahşet"},
+  LanguageConfig_RelicGroup_6_CN = {Text = "Fantazya"},
   LanguageConfig_RelicGroup_7_CN = {
     Text = "Tüyler Ürperten Güzellik"
   },
@@ -5985,7 +6126,9 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_RemainValidTime_CN = {
     Text = "Kalan Geçerlilik Süresi:"
   },
-  LanguageConfig_RemoveBuff_CN = {Text = "Dağıt"},
+  LanguageConfig_RemoveBuff_CN = {
+    Text = "Etkiyi Kaldır"
+  },
   LanguageConfig_RemoveCardHint_CN = {
     Text = "Silinen kartlar bu soruşturmadan kalıcı olarak kaldırılacak. Lütfen dikkatle seç."
   },
@@ -5994,7 +6137,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Cinsiyet Değiştirme işlevi {s1} sonra yeniden alınabilir olacak"
   },
   LanguageConfig_RepairTipsContent_CN = {
-    Text = "Bu işlem, indirilen tüm oyun kaynaklarını silecek ve onaydan sonra yeniden indirecek.\nBu işlev yalnızca oyun çökme ya da düzgün başlatılamama gibi sorunlarla karşılaşıldığında Bugünün Önerisi edilir.\nKaynak silme onaylansın mı?"
+    Text = "Bu işlem, indirilen tüm oyun kaynaklarını silecek ve onaylandıktan sonra yeniden indirecektir.\nBu işlev yalnızca oyun çökmeler veya düzgün başlatılamama gibi sorunlarla karşılaştığında önerilir.\nKaynakların silinmesini onaylıyor musun?"
   },
   LanguageConfig_RepairTipsTitle_CN = {
     Text = "Kaynak Onarımı"
@@ -6024,10 +6167,19 @@ Verilen HASARI %25 azalt.]]
     Text = "\"Kullanımdan sonra <Blue:{s1}> Menofin kazan\""
   },
   LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN = {
-    Text = "<Blue:{s1}> Gümüş harca, <Blue:{s2}> Menofin kazan. Bugün kalan deneme sayısı: <Blue:{s3}>"
+    Text = "<Blue:{s1}> Gümüş harcayarak <Blue:{s2}> Menofin kazanın."
   },
   LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN = {
-    Text = "Günlük yenileme sayısı arttıkça, gereken Gümüş de artar"
+    Text = "Bugün kalan deneme sayısı: <Blue:{s3}>"
+  },
+  LanguageConfig_ReplenishEnergy_PayCountLimit_CN = {
+    Text = "Günlük satın alma sınırına ulaştınız"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewCountTip_CN = {
+    Text = "Takas Sayısı"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewTitle_CN = {
+    Text = "Hızlı Takas"
   },
   LanguageConfig_ReplenishEnergy_Supplement_CN = {
     Text = "\"Tamamlama Yöntemi\""
@@ -6114,13 +6266,13 @@ Verilen HASARI %25 azalt.]]
     Text = "\"Bembeyaz Yelkenler\"de, destesine bir \"Ütopya Perdesi\" kartı ekle. 1 Arithmetica Maliyeti. Mevcut sahipliğinden 3 farklı Posse kartını gör, içlerinden 1’ini Posse bekleme süresini tetiklemeden derhal serbest bırakmak için seç. Reis Savaşlarında fazladan bir kez daha kullanılabilir. Tüketilir."
   },
   LanguageConfig_Resonance_Group_Desc_7_CN = {
-    Text = "Keşfin başlangıç noktasının yakınlarında, özel bir Rezonans Olayıyla karşılaşacaksın— <TutorialHighlight:Besleyici Ana>. Özel <TutorialHighlight:Doğum> Lütfu’nu elde etmek için bir Komut Kartı seç, ancak bunun karşılığında rastgele 3 Semptom kartı da alırsın.\n<TutorialHighlight:Doğum> Lütfu: Bu karta Elde Tut özelliği verir. Tur sonunda hâlâ Elde ise, bu kartın Tükenir ve Elde Tut özelliklerine sahip ek bir Temel Kopyasını kazanırsın."
+    Text = "Keşfin başlangıç noktasının yakınlarında, özel bir Rezonans Olayıyla karşılaşacaksın— Besleyici Ana. Özel Doğum Lütfu’nu elde etmek için bir Komut Kartı seç, ancak bunun karşılığında rastgele 3 Semptom kartı da alırsın.\nDoğum Lütfu: Bu karta Elde Tut özelliği verir. Tur sonunda hâlâ Elde ise, bu kartın Tükenir ve Elde Tut özelliklerine sahip ek bir Temel Kopyasını kazanırsın."
   },
   LanguageConfig_Resonance_Group_Desc_8_CN = {
     Text = "Başlangıç Noktası yakınında [Giriş Töreni] adlı Özel bir Rezonans Olayı bulunabilir ve destenize [Kutup Alacakaranlığı] ekler.\n[Kutup Alacakaranlığı]: Çekme Destenizden veya Atılmış Kart Destenizden 1 Komut Kartı seçin, elinize alın ve Arithmetica Maliyetini 0'a düşürün. (Tek kullanımlık, ardından Tükenir.)"
   },
   LanguageConfig_Resonance_Group_Desc_9_CN = {
-    Text = "Keşif başlangıç noktasının yakınında, özel bir Rezonans olayıyla karşılaşacaksın —[弥萨格学生证]; [Kutup Alacakaranlığı] desteğine eklenir ve sekizinci bölümdeki tüm güçlendirmeleri miras alır."
+    Text = "Keşif başlangıç noktasının yakınında, özel bir Rezonans olayıyla karşılaşacaksın —[Giriş Töreni]; [Kutup Alacakaranlığı] desteğine eklenir ve sekizinci bölümdeki tüm güçlendirmeleri miras alır."
   },
   LanguageConfig_Resonance_Group_Desc_D05EX_CN = {
     Text = "Başlangıç Kalıntısı \"Keşif Ekibi\" kazan: 30 Keşif Ekibi üyesiyle başla. Savaş başlangıcında desteye 5 \"Şüphe\" kartı yerleştir. \"Şüphe\": Oynandığında, farklı sayıda üye tüketerek farklı efektler tetikler.\nKeşif sırasında sürekli olarak \"Şüphe\" ikilemiyle karşılaşacak ve ekip üyeleri arasında kayıplar yaşayacaksın. Bir Temas Noktasına Erişim, kurtarma şansı sağlar. Sonunda güvenli tahliye gerçekleştiğinde, kalan Keşif Ekibi üyelerinin sayısına göre \"Kurtarma Madalyası\" kazanırsın. Ne kadar çok kişi tahliye edilirse, \"Kurtarma Madalyası\" o kadar güçlü olur."
@@ -6161,6 +6313,9 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_Resonance_Group_Desc_x6_CN = {
     Text = "Yer Tutucu Metin, Yıldız Bölümü altı Rezonans özelliği açıklaması."
   },
+  LanguageConfig_Resonance_Group_Desc_x7_CN = {
+    Text = "Geçici metin, Yıldız Nişanı VII Rezonans işlev açıklaması."
+  },
   LanguageConfig_Resonance_Group_Name_1_CN = {
     Text = "Çocukların Şarkısı"
   },
@@ -6177,7 +6332,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Denizcinin Seyir Defteri"
   },
   LanguageConfig_Resonance_Group_Name_6_CN = {
-    Text = "Solgun Yelkenler"
+    Text = "Saf Beyaz Yelkenler"
   },
   LanguageConfig_Resonance_Group_Name_7_CN = {
     Text = "Milyonlarca Yavru"
@@ -6255,13 +6410,13 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_RoleInterfaceSort_Str_SupType_CN = {Text = "Özel"},
   LanguageConfig_RoleInterface_Btn_Determine_CN = {Text = "Kapat"},
   LanguageConfig_RoleInterface_SortTypeBtn_Atk_CN = {Text = "SLD"},
-  LanguageConfig_RoleInterface_SortTypeBtn_Collection_CN = {Text = "Topla"},
-  LanguageConfig_RoleInterface_SortTypeBtn_Def_CN = {Text = "Savunma"},
+  LanguageConfig_RoleInterface_SortTypeBtn_Collection_CN = {
+    Text = "Koleksiyonlar"
+  },
+  LanguageConfig_RoleInterface_SortTypeBtn_Def_CN = {Text = "DEF"},
   LanguageConfig_RoleInterface_SortTypeBtn_Favorability_CN = {Text = "Yakınlık"},
   LanguageConfig_RoleInterface_SortTypeBtn_Hp_CN = {Text = "KON"},
-  LanguageConfig_RoleInterface_SortTypeBtn_Level_CN = {
-    Text = "Koruyucu TP"
-  },
+  LanguageConfig_RoleInterface_SortTypeBtn_Level_CN = {Text = "Seviye"},
   LanguageConfig_RoleInterface_SortTypeBtn_Potency_CN = {
     Text = "Aydınlanma"
   },
@@ -6287,7 +6442,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Kazımak için bir kart seç"
   },
   LanguageConfig_SDKLogining_CN = {
-    Text = "Kullanıcı Merkezine giriş yapılıyor..."
+    Text = "Kullanıcı Merkezi'ne giriş yapılıyor..."
   },
   LanguageConfig_SEWDResonance1_1_CN = {
     Text = "Rastgele bir Günahkâr Kalıntı kazan"
@@ -6354,9 +6509,7 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_ScoreAchieveNum_CN = {
     Text = "Toplam Derin Dalış TP: {s1}"
   },
-  LanguageConfig_ScoreAchieveTitle_CN = {
-    Text = "Derin Dalış Kayıtları"
-  },
+  LanguageConfig_ScoreAchieveTitle_CN = {Text = "Kayıtlar"},
   LanguageConfig_ScoreMaxTo_CN = {
     Text = "Toplam Derin Dalış TP"
   },
@@ -6472,7 +6625,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Gizli Diyar Etkinliği Tamamlandı"
   },
   LanguageConfig_Server_Warn_12_CN = {
-    Text = "Gizli Diyar Etkinliği Yapılandırma Türü Hatalı"
+    Text = "Hatalı Gizli Diyar Etkinliği Yapılandırma Türü"
   },
   LanguageConfig_Server_Warn_13_CN = {
     Text = "Gizli Diyar Etkinliği Mevcut Değil"
@@ -6588,9 +6741,7 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_ShopChargeDesc_CN = {
     Text = "{s2}’dan {s1} damla"
   },
-  LanguageConfig_ShopConfirmExchange_CN = {
-    Text = "Borsa Onayla"
-  },
+  LanguageConfig_ShopConfirmExchange_CN = {Text = "Onayla"},
   LanguageConfig_ShopEnchantGiftText_CN = {Text = "Bir Hediye"},
   LanguageConfig_ShopExchangeQuantity_CN = {Text = "Miktar:"},
   LanguageConfig_ShopItem_Str_Free_CN = {Text = "Ücretsiz"},
@@ -6624,13 +6775,16 @@ Verilen HASARI %25 azalt.]]
     Text = "Arena Sunağı"
   },
   LanguageConfig_ShopName_ActivityShop20_CN = {
+    Text = "Seyyar Satıcının Çantası"
+  },
+  LanguageConfig_ShopName_ActivityShop21_CN = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
   LanguageConfig_ShopName_ActivityShop2_CN = {
     Text = "Ego Tahlili"
   },
   LanguageConfig_ShopName_ActivityShop3_CN = {
-    Text = "Gizemli kodeks emporyumu"
+    Text = "Sihirli Senaryo Dükkânı"
   },
   LanguageConfig_ShopName_ActivityShop4_CN = {
     Text = "Altın Kızıl Şölen"
@@ -6648,7 +6802,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Ego Tahlili"
   },
   LanguageConfig_ShopName_ActivityShop9_CN = {
-    Text = "Wanda'nın Hazine Mahzeni"
+    Text = "Wanda'nın Hazine Sandığı"
   },
   LanguageConfig_ShopName_ReturnCoinShop_CN = {
     Text = "Okula Dönüş Mağazası"
@@ -6696,12 +6850,10 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_Shop_Confirm_Revert_Str_Tips_CN = {
     Text = "Şimdi yenilensin mi?"
   },
-  LanguageConfig_Shop_Confirm_Revert_Str_Title_CN = {
-    Text = "Sıfırlamayı Onayla"
-  },
+  LanguageConfig_Shop_Confirm_Revert_Str_Title_CN = {Text = "Onayla"},
   LanguageConfig_Shop_GiftBag_Exchange_CN = {Text = "Kullan"},
   LanguageConfig_Shop_Now_Num_Goods_Str_CN = {
-    Text = "\"Elde: {s1}\""
+    Text = "Zaten Sahip Olunan: {s1}"
   },
   LanguageConfig_Shop_Refresh_Cost_Text_CN = {
     Text = "{s1} Kara Mühür tüketir"
@@ -6757,6 +6909,9 @@ Verilen HASARI %25 azalt.]]
   },
   LanguageConfig_SkinTurntableActivityDesc3_CN = {
     Text = "Kostüm alındı!"
+  },
+  LanguageConfig_SkinTurntableActivityOwnedTip_CN = {
+    Text = "\"Şeker Kapkaççısı\" zaten sahip olunan bir eşya. Kopyaları ×1 \"Ruh Geri Sarma Çekirdeği\"ne dönüştürülecek."
   },
   LanguageConfig_SmallPotencyDesc_CN = {
     Text = "İkincil Aydınlanma (kullanımdan kaldırıldı)"
@@ -6826,12 +6981,8 @@ Verilen HASARI %25 azalt.]]
   LanguageConfig_SocialSystemFollowed_CN = {
     Text = "Takip Ediliyor"
   },
-  LanguageConfig_SocialSystemHighestRecord_CN = {
-    Text = "En Yüksek Kayıt"
-  },
-  LanguageConfig_SocialSystemHighestTitle_CN = {
-    Text = "En Yüksek Unvan"
-  },
+  LanguageConfig_SocialSystemHighestRecord_CN = {Text = "Puan"},
+  LanguageConfig_SocialSystemHighestTitle_CN = {Text = "Unvan"},
   LanguageConfig_SocialSystemInterrelated_CN = {
     Text = "Karşılıklı"
   },
@@ -6877,7 +7028,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Liderlik Tablosu"
   },
   LanguageConfig_SocialSystemSchoolTowerGap_CN = {
-    Text = "Işıksız Diyar"
+    Text = "Lightless Realm"
   },
   LanguageConfig_SocialSystemSchoolTowerWheelGap_CN = {
     Text = "Işıksız Âlem: Dönüşüm Aralığı"
@@ -6918,7 +7069,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Ziyaretçiler"
   },
   LanguageConfig_SocialUnfollowedFans_CN = {
-    Text = "Takibi Bırakıldı"
+    Text = "Takip Edilmiyor"
   },
   LanguageConfig_SocializeAdmireReason_CN = {Text = "{s1}’dan"},
   LanguageConfig_SocializeAdmireTime_Day_CN = {
@@ -6981,6 +7132,12 @@ Verilen HASARI %25 azalt.]]
   },
   LanguageConfig_SocializeOnLineState_Manual_CN = {
     Text = "Akademik İlerleme Görüntüleniyor..."
+  },
+  LanguageConfig_SocializeOnLineState_PVPDraft_CN = {
+    Text = "Traphase Eşleşmesi (Seçim Turu)..."
+  },
+  LanguageConfig_SocializeOnLineState_PVPPreBuilt_CN = {
+    Text = "Traphase Eşleşmesi (Serbest Seçim)..."
   },
   LanguageConfig_SocializeOnLineState_PVP_CN = {
     Text = "Traphase Eşleştirme..."
@@ -7120,7 +7277,7 @@ Verilen HASARI %25 azalt.]]
     Text = "Etkinlik Kapandı"
   },
   LanguageConfig_StageCopyUnlockDescFomat_CN = {
-    Text = "{s1} Kilitli Değil"
+    Text = "Kilidi açmak için: {s1}"
   },
   LanguageConfig_StageHideRewardsButton_CN = {
     Text = "Gizli ({s1}/{s2})"
@@ -7130,10 +7287,16 @@ Verilen HASARI %25 azalt.]]
   },
   LanguageConfig_StageHighDifficultTipsTitle_CN = {Text = "Uyarı"},
   LanguageConfig_StageInitialStateContent_CN = {Text = "\"%s\": %s"},
-  LanguageConfig_StageInitialStateTitle_1_CN = {Text = "Etki"},
+  LanguageConfig_StageInitialStateTitle_1_CN = {
+    Text = "Güçlendirmeler"
+  },
   LanguageConfig_StageInitialStateTitle_CN = {
     Text = "Zayıflatmalar"
   },
+  LanguageConfig_StageMadnessDifficultTipsContent_CN = {
+    Text = "İlerideki yol tehlikelerle dolu; insan kudretini aşan tehditleri gizliyor.\nİyice hazırlan ve her kararı dikkatle ver.\nKaranlıkla ve Bilinmeyen Yaratık ile yüzleşmeye cüret edenlere saygı göster.\nGümüş Anahtar yolunu aydınlatsın."
+  },
+  LanguageConfig_StageMadnessDifficultTipsTitle_CN = {Text = "Uyarı"},
   LanguageConfig_StageOpenCountdownText_CN = {
     Text = "Açılma koşulu: {s1}"
   },
@@ -7387,7 +7550,7 @@ Kalan:
     Text = "Uyanışa başlamak için bir Kader Çarkı seç"
   },
   LanguageConfig_SummonTrial_CN = {
-    Text = "Uyanış Deneme Görevi"
+    Text = "Uyandırıcı Sınavı"
   },
   LanguageConfig_SummonTypeText_0_CN = {
     Text = "Standart Kader Çarkı Uyanışı"
@@ -7497,7 +7660,7 @@ Kalan:
     Text = "Uyandırma ×1"
   },
   LanguageConfig_Summon_DrawTenTimes_Btn_CN = {
-    Text = "5 Kez Uyanış"
+    Text = "5 Kez Uyandırma"
   },
   LanguageConfig_Summon_Free_CN = {Text = "Ücretsiz"},
   LanguageConfig_Summon_History_Btn_CN = {Text = "Geçmiş"},
@@ -7529,7 +7692,9 @@ Kalan:
   LanguageConfig_Summon_ReselectTimes_CN = {
     Text = "Yeniden Atmalar: {s1}/{s2}"
   },
-  LanguageConfig_Summon_Reselect_Btn_CN = {Text = "Uyanış"},
+  LanguageConfig_Summon_Reselect_Btn_CN = {
+    Text = "Yeniden Uyanış"
+  },
   LanguageConfig_Summon_SchoolSelected_CN = {
     Text = "Geçerli Seçim: {s1}"
   },
@@ -7595,6 +7760,7 @@ Kalan:
   LanguageConfig_TDJZMainDia1_CN = {
     Text = "Ebedi Gece yaklaşıyor. Kurtuluş için ışığa akın edin."
   },
+  LanguageConfig_TagRemaining_CN = {Text = "Kalan"},
   LanguageConfig_TalentActivationConditionPrompt_CN = {
     Text = "Etkinleştirme Koşulları Karşılanmalı"
   },
@@ -7612,7 +7778,7 @@ Kalan:
     Text = "Yükseltme Koşulları"
   },
   LanguageConfig_TalentUpgradeInsufficientMaterial_CN = {
-    Text = "Yetersiz malzeme"
+    Text = "Yetersiz Malzeme"
   },
   LanguageConfig_TapToSummon_CN = {
     Text = "Gümüş Anahtarı Yerleştir"
@@ -7710,7 +7876,9 @@ Kalan:
   LanguageConfig_Task_Daily_Name_CN = {
     Text = "Günlük Görevler"
   },
-  LanguageConfig_Task_Dispatch_AwakerState_CN = {Text = "Görevler"},
+  LanguageConfig_Task_Dispatch_AwakerState_CN = {
+    Text = "Görevde..."
+  },
   LanguageConfig_Task_Dispatch_Awakers_CN = {
     Text = "Uyandırıcıları Konuşlandır"
   },
@@ -7833,7 +8001,7 @@ Kalan:
     Text = "Önerilen Sv: {s1}"
   },
   LanguageConfig_TeamSchoolRequired_CN = {
-    Text = "Grup Gereksinimleri"
+    Text = "Gereksinim:"
   },
   LanguageConfig_TeamSkillStrength_CN = {
     Text = "Beceri Gücü"
@@ -7928,7 +8096,7 @@ Kalan:
     Text = "Süreli Açılış"
   },
   LanguageConfig_Text_Enter_Plot_CN = {
-    Text = "Hikâye Moduna Gir"
+    Text = "Hikâyeyi Başlat"
   },
   LanguageConfig_Text_Unlock_CN = {Text = "Kilidi Aç"},
   LanguageConfig_TheNth_CN = {
@@ -7972,9 +8140,7 @@ Kalan:
     Text = "Yükseliş {s1}"
   },
   LanguageConfig_TitleRate_CN = {Text = "Olasılık"},
-  LanguageConfig_TitleRewardItems_CN = {
-    Text = "Ödül Eşyası"
-  },
+  LanguageConfig_TitleRewardItems_CN = {Text = "Ödüller"},
   LanguageConfig_TitleReward_CN = {Text = "Ödüller"},
   LanguageConfig_Today_CN = {Text = "Bu Hafta"},
   LanguageConfig_TopBarItemTypeName_CN = {
@@ -8061,7 +8227,7 @@ Kalan:
     Text = "<Title:Transkripsiyon>\nTranskripsiyon, Ahit Alt İstatistiklerinin türünü ve değerini değiştirebilir; Ana İstatistiğin türü ve değeri üzerinde hiçbir etkisi yoktur.\nTranskripsiyon sırasında, Alt İstatistik türleri Ana İstatistikle çakışabilir ve Alt İstatistik türleri birbirleriyle de çakışabilir.\nTranskripsiyon sırasında, Alt İstatistikler değerlerinde farklı güçlerde artışlar alacaktır.\nAhit Transkripsiyonu kilidi açıldıktan sonra, Koruyucu tarafından yeni elde edilen tüm Ahitler, bir kez olmak üzere otomatik ve ücretsiz biçimde transkribe edilecektir.\n\n<Title:Kilitleme>\nTranskripsiyon sırasında belirli Alt İstatistiklerin korunması gerekiyorsa, Alt İstatistiğin yanındaki kilit düğmesine tıklayarak onu kilitleyebilirsin; kilitli Alt İstatistiklerin türleri ve değerleri transkripsiyon süresince korunacaktır.\nAynı anda en fazla iki Alt İstatistik kilitlenebilir.\nBir Alt İstatistiği kilitlemek, ek olarak \"Ahit Kalıntı Nüsha\"*20 maliyeti gerektirir; iki Alt İstatistiği kilitlemek ise ek olarak \"Anı Tüy Kalemi\"*10 maliyeti gerektirir.\nTek bir niteliği kilitlemeyi seçtiğinde, \"Kalıntıları Tamamlamak için Anı Tüy Kalemlerini Tüket\" seçeneğini işaretleyebilirsin; işaretlenirse, mevcut \"Ahit Kalıntı Nüsha\" yetersiz olduğunda, transkripsiyona devam etmek için karşılık gelen sayıda Anı Tüy Kalemi otomatik olarak tüketilecektir."
   },
   LanguageConfig_TrinketConversion_CN = {
-    Text = "Transkripsiyon"
+    Text = "Yazıya Dök"
   },
   LanguageConfig_TrinketCopyRules_CN = {
     Text = "1. Yasak Ahitname içindeki sahneleri temizledikten sonra bir Ahit elde edebilirsin!\n2. Farklı önerilen seviyelere sahip sahneler, farklı miktarlarda Ahit verir.\n Önerilen seviyesi 25 olan bir sahne 1 Ahit verir.\n Önerilen seviyesi 35 olan bir sahne 2 Ahit verir.\n Önerilen seviyesi 45 olan bir sahne 3 Ahit verir.\n3. Sahne meydan okumasını tamamladıktan sonra Yeniden Canlandırma kilidini açarsın; bu, o sahnenin görev ödüllerini anında almanı sağlar. Her Yeniden Canlandırma, bir Soruşturma için gereken Menofin miktarına eşdeğer Menofin tüketir.\n4. Soruşturma Olayı’nın her bir bölümünü tamamladığında, bir Ahit sahnesi açılır.\n5. Yüksek zorlukta bir sahneyi üç yıldızla tamamlarsan, daha düşük zorluktaki sahnelerin ilerleyişi otomatik olarak üç yıldızla tamamlanmış olarak işaretlenir."
@@ -8082,7 +8248,7 @@ Kalan:
     Text = "Kuşanılmış"
   },
   LanguageConfig_TrinketFilterMainAttrTitle_CN = {
-    Text = "Ana Özellik: (konuma göre etkilenir)"
+    Text = "Ana Özellik"
   },
   LanguageConfig_TrinketFilterPartTitle_CN = {Text = "Konum"},
   LanguageConfig_TrinketFilterSubAttrTitle_CN = {
@@ -8121,9 +8287,7 @@ Kalan:
   LanguageConfig_TrinketStrengCostItemNotEnoughTips_CN = {
     Text = "Yetersiz Bin Yüz Mührü"
   },
-  LanguageConfig_TrinketStrengthNeed_CN = {
-    Text = "Gereksinimler"
-  },
+  LanguageConfig_TrinketStrengthNeed_CN = {Text = "Gerektirir"},
   LanguageConfig_TrinketStrengthTitle_CN = {
     Text = "Ahit Ayrıntıları"
   },
@@ -8201,7 +8365,7 @@ Kalan:
     Text = "Aşağıdaki Ahit şu anda kuşanılıyor. Devam etmek istiyor musunuz?"
   },
   LanguageConfig_TrinketsUpgradeMaxLevel_CN = {
-    Text = "Maksimum Seviyeye Ulaşıldı"
+    Text = "Seviye Maksimumda"
   },
   LanguageConfig_TrinketsUpgradeMax_CN = {
     Text = "Seviye Maksimum"
@@ -8245,7 +8409,7 @@ Kalan:
   LanguageConfig_UIKeeperSkillChooseAll_CN = {Text = "Tümü"},
   LanguageConfig_UIKeeperSkillChoose_CN = {Text = "Seç"},
   LanguageConfig_UIKeeperSkillUsed_CN = {
-    Text = "Kullanımda"
+    Text = "Kuşanılmış"
   },
   LanguageConfig_UI_Recharge_Panel_DayShopItemRefresh_CN = {
     Text = "{s1}g {s2}sa"
@@ -8271,7 +8435,7 @@ Kalan:
   },
   LanguageConfig_UI_Recharge_Panel_Main_Text_Toggle_Normal_AdvanceDC_CN = {Text = "Tortu"},
   LanguageConfig_UI_Recharge_Panel_Main_Text_Toggle_Normal_GiftBag_CN = {
-    Text = "Seçili Hediye Kutusu"
+    Text = "Seçili Hediye Kutuları"
   },
   LanguageConfig_UI_Recharge_Panel_Main_Text_Toggle_Normal_Month_CN = {
     Text = "Ay Evresi Nöbeti"
@@ -8316,7 +8480,7 @@ Kalan:
     Text = "Takipte kalın"
   },
   LanguageConfig_UltraPotencyDesc_CN = {
-    Text = "<When the Psyche Surge of the Awakener reaches +12, the \"Absolute Axiom\" is activated, granting unique effects.:Uyandıran’ın Kişilik Derinleşmesi +12’ye ulaştığında “Mutlak Aksiyom” etkinleşir ve ona özgü etkiler bahşeder.>"
+    Text = "Uyandıran’ın Kişilik Derinleşmesi +12’ye ulaştığında “Mutlak Aksiyom” etkinleşir ve ona özgü etkiler bahşeder."
   },
   LanguageConfig_UltraPotencyKeywords_CN = {
     Text = "<UltraPotencyKeywords:Nihai Kural>"
@@ -8447,7 +8611,7 @@ Kalan:
     Text = "Rastgele bir Kader Çarkı Elde Et"
   },
   LanguageConfig_WeaponReachBreakthroughLimit_CN = {
-    Text = "Seviye Maksimumda"
+    Text = "Level Maxed"
   },
   LanguageConfig_WeaponReachNewRefineLevel_CN = {
     Text = "\"{s1}’e Yükseltildi\""
@@ -8461,22 +8625,22 @@ Kalan:
   LanguageConfig_WeaponRefined_03_CN = {
     Text = "Tamamen Yükseltilmiş WoD’lar otomatik olarak dönüştürülecek"
   },
-  LanguageConfig_WeaponRefined_04_CN = {Text = "Değiştir"},
+  LanguageConfig_WeaponRefined_04_CN = {
+    Text = "Dönüşüm"
+  },
   LanguageConfig_WeaponRefined_CN = {
-    Text = "Yığılmış"
+    Text = "Yükseltildi"
   },
   LanguageConfig_WeaponSelectPreviewDetailTips_CN = {
     Text = "Ayrıntıları görüntülemek için KÇ'ye tıklayın"
   },
   LanguageConfig_WeaponSelectTitle_CN = {
-    Text = "Kader Çarkı Seç"
+    Text = "Select Wheel of Destiny"
   },
   LanguageConfig_WeaponSelectUseDetailTips_CN = {
     Text = "Ayrıntıları görüntülemek için KÇ'ye uzun basın"
   },
-  LanguageConfig_WeaponSortTypeName_1_CN = {
-    Text = "Koruyucu TP"
-  },
+  LanguageConfig_WeaponSortTypeName_1_CN = {Text = "Seviye"},
   LanguageConfig_WeaponSortTypeName_2_CN = {Text = "Nadirlilik"},
   LanguageConfig_WeaponSortTypeName_3_CN = {
     Text = "Edinim Sırası"
@@ -8508,13 +8672,13 @@ Kalan:
     Text = "Tamamlanmadı"
   },
   LanguageConfig_WeekChallengeRewardHaveBeenObtained_CN = {
-    Text = "Tüm ödüller alındı"
+    Text = "Tüm ödüller alındı."
   },
   LanguageConfig_WeekChallengeRewardsPreview_CN = {
     Text = "Ödül Önizlemesi"
   },
   LanguageConfig_WeekChallengeRulesOfPlay_CN = {
-    Text = "Işıksız Diyar"
+    Text = "Lightless Realm"
   },
   LanguageConfig_WeekChallengeStarNumReach_CN = {
     Text = "Meydan okuma yıldızı hedefi ulaşıldı."
@@ -8569,7 +8733,7 @@ Kalan:
   },
   LanguageConfig_WorldstageShopRelicStrengthTitle_CN = {Text = "Ayin"},
   LanguageConfig_WorldstageShopRelicStrength_CN = {
-    Text = "Gümüş Kalıntıları Kara Mühürler ile Altın’a Yükselt. Her Yükseltme’den sonra maliyet artar."
+    Text = "Gümüş Kalıntıları Kara Mühürler ile Altına yükselt. Her yükseltmeden sonra maliyet artar."
   },
   LanguageConfig_XLMainDia1_CN = {
     Text = "Hıh, yapabileceğini mi sanıyorsun?"
@@ -8611,10 +8775,10 @@ Kalan:
     Text = "İhlal tespit edildi. Lütfen itirazda bulunmak için [Customer Service] ile iletişime geç."
   },
   LanguageConfig_risk_error_msg_maliciousEnv_CN = {
-    Text = "Cihaz veya ağ sorunu tespit edildi. Lütfen daha sonra yeniden dene."
+    Text = "Cihaz veya ağ sorunu tespit edildi. Lütfen daha sonra tekrar dene."
   },
   LanguageConfig_risk_error_msg_requestLimit_CN = {
-    Text = "Sistem meşgul. Lütfen daha sonra tekrar deneyin."
+    Text = "Sistem meşgul. Lütfen daha sonra tekrar dene."
   },
   LanguageConfig_setUp_CN = {Text = "Ayarlar"},
   LanguageConfig_statistic_battle_filter_all_CN = {
@@ -8642,7 +8806,7 @@ Kalan:
   LanguageConfig_statistic_state_concept_poison_CN = {Text = "Zehir"},
   LanguageConfig_statistic_state_concept_sacrifice_CN = {Text = "Kurban"},
   LanguageConfig_statistic_type_filter_block_CN = {Text = "Kalkan"},
-  LanguageConfig_statistic_type_filter_damage_CN = {Text = "Hasar"},
+  LanguageConfig_statistic_type_filter_damage_CN = {Text = "DMG"},
   LanguageConfig_statistic_type_filter_heal_CN = {
     Text = "İyileştirme"
   },
@@ -8656,7 +8820,7 @@ Kalan:
     Text = "3. tur: 2 kişi seçilebilir, işaret ver"
   },
   LanguageConfig_test_api_a4_CN = {
-    Text = "4. tur: {状态@空状态} olanları filtrele\n4 kişi seçmek zorunlu, işaret ver"
+    Text = "4. tur: {Durum@Boş Durum} olanları filtrele\n4 kişi seçmek zorunlu, işaret ver"
   },
   LanguageConfig_yixiang10_1_CN = {Text = "Demet"},
   LanguageConfig_yixiang10_2_CN = {Text = "Demet"},

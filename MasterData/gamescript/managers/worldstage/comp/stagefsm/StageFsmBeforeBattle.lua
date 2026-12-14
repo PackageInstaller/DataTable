@@ -20,8 +20,7 @@ function StageFsmBeforeBattle:IsValid()
 end
 
 function StageFsmBeforeBattle:CheckEnter()
-  do return self.IsValid end
-  return self.IsValid, self
+  return self:IsValid()
 end
 
 function StageFsmBeforeBattle:CheckExit()

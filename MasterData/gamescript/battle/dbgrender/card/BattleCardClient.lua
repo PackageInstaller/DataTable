@@ -88,18 +88,15 @@ function BattleCardClient:GetResolvedCostText()
     skillId = self.vueConfigId.value,
     awaker = self.ownerRoleDataMode
   }
-  do return BattleSkillUtils.GetMatchTQ, cfgCost end
-  return BattleSkillUtils.GetMatchTQ, cfgCost, params
+  return BattleSkillUtils.GetMatchTQ(cfgCost, params)
 end
 
 function BattleCardClient:IsXCost()
-  do return BattleSkillUtils.IsXCostText, self:GetResolvedCostText() end
-  return BattleSkillUtils.IsXCostText, self:GetResolvedCostText()
+  return BattleSkillUtils.IsXCostText(self:GetResolvedCostText())
 end
 
 function BattleCardClient:IsHandKeeperSkillCard()
-  do return self.CardTypeMatch, self end
-  return self.CardTypeMatch, self, bc.SkillType.Keeper_Skill
+  return self:CardTypeMatch(bc.SkillType.Keeper_Skill)
 end
 
 function BattleCardClient:GetBaseCost()
@@ -117,8 +114,7 @@ function BattleCardClient:GetBaseCost()
     return 0
   end
   local originCost = self:GetProperty(BP.card_origin_cost) or 0
-  do return math.max, 0 end
-  return math.max, 0, originCost + self:GetCostDelta(), self
+  return math.max(0, originCost + self:GetCostDelta())
 end
 
 function BattleCardClient:GetCostDelta()
@@ -168,8 +164,7 @@ function BattleCardClient:GetCostHarmonize()
 end
 
 function BattleCardClient:GetCurCost()
-  do return self.GetBaseCost end
-  return self.GetBaseCost, self
+  return self:GetBaseCost()
 end
 
 function BattleCardClient:IsCmdCard()
@@ -199,16 +194,14 @@ function BattleCardClient:GetCost()
   if self:IsHandKeeperSkillCard() then
     return baseCost
   end
-  do return math.max, 0 end
-  return math.max, 0, baseCost + self:GetCostHarmonize(), self
+  return math.max(0, baseCost + self:GetCostHarmonize())
 end
 
 function BattleCardClient:GetCostText()
   if self:IsXCost() then
     return "X"
   end
-  do return self.GetCost end
-  return self.GetCost, self
+  return self:GetCost()
 end
 
 function BattleCardClient:GetConfigCost()
@@ -308,7 +301,7 @@ function BattleCardClient:CanUse()
     ownerRole = bg.battleDataCenter:GetRoleDataModelByTid(self.configData.AwakerID)
   end
   if ownerRole then
-    forbitUseCard = forbitUseCard + (playerRole:GetProperty(BP.forbit_use_card) or 0)
+    forbitUseCard = forbitUseCard + (ownerRole:GetProperty(BP.forbit_use_card) or 0)
   end
   local forbidStrikeCard = ownerRole and ownerRole:GetProperty(BP.forbit_strike_card) or 0
   local PVPComa = ownerRole and ownerRole:GetProperty(BP.PVPComa) or 0
@@ -335,8 +328,7 @@ function BattleCardClient:CanUse()
     return false, LT.Text(DT.TipsType[10902].Desc)
   end
   if self:IsHandKeeperSkillCard() then
-    do return self.CanUseHandKeeperSkill end
-    return self.CanUseHandKeeperSkill, self, LT.Text(DT.TipsType[10902].Desc)
+    return self:CanUseHandKeeperSkill()
   end
   if bg.isPVE and not myCost then
     return false, bc.CardFailedReason.Useless
@@ -408,8 +400,7 @@ function BattleCardClient:CheckUsable()
 end
 
 function BattleCardClient:IsBlessingCard()
-  do return BattleSkillUtils.IsBlessingCard end
-  return BattleSkillUtils.IsBlessingCard, self.uid
+  return BattleSkillUtils.IsBlessingCard(self.uid)
 end
 
 function BattleCardClient:Dispose()
@@ -423,13 +414,11 @@ function BattleCardClient:Tick(deltaTime)
 end
 
 function BattleCardClient:GetCritChance()
-  do return self.property.GetProperty, self.property end
-  return self.property.GetProperty, self.property, BP.crit
+  return self.property:GetProperty(BP.crit)
 end
 
 function BattleCardClient:GetCritDamage()
-  do return self.property.GetProperty, self.property end
-  return self.property.GetProperty, self.property, BP.crit_damage
+  return self.property:GetProperty(BP.crit_damage)
 end
 
 function BattleCardClient:UpdateCardArgs(args)
@@ -441,8 +430,7 @@ function BattleCardClient:GetProperty(propertyName)
   if not self.property then
     return 0
   end
-  do return self.property.GetProperty, self.property end
-  return self.property.GetProperty, self.property, propertyName
+  return self.property:GetProperty(propertyName)
 end
 
 function BattleCardClient:IsConfuse()
@@ -483,6 +471,10 @@ function BattleCardClient:GetConfigData()
 end
 
 function BattleCardClient:GetCardIcon()
+  local mismatchIcon = BattleSkillUtils.GetOwnerMismatchPVPCardIcon(self.configData, self.ownerUid)
+  if mismatchIcon then
+    return mismatchIcon
+  end
   local parserEnv = {
     awaker = self.ownerRoleDataMode,
     skillId = self.skillId,
@@ -508,14 +500,12 @@ function BattleCardClient:GetCardIcon()
     skillId = self.skillId,
     skillLevel = self.skillLevel
   })
-  do return bg.battleDataCenter.ReplaceSkinPath, bg.battleDataCenter, icon end
-  return bg.battleDataCenter.ReplaceSkinPath, bg.battleDataCenter, icon, self.ownerUid, nil, stateData.configData, DT.State[stateData.stateId].CardBgState, bg.battleDataCenter:ReplaceSkinPath(stateCardBg, self.ownerUid)
+  return bg.battleDataCenter:ReplaceSkinPath(icon, self.ownerUid)
 end
 
 function BattleCardClient:GetCardDescription()
   if #(self.composeCardUids or {}) > 0 then
-    do return self.GetCardComposeDesc, self end
-    return self.GetCardComposeDesc, self, self.composeCardUids, nil, nil
+    return self:GetCardComposeDesc(self.composeCardUids)
   end
   local desc = self:GetCardSkillDesc()
   local stateDesc = bg.battleDataCenter.stateData:GetCardStateListDesc(self.uid)
@@ -526,15 +516,13 @@ function BattleCardClient:GetCardDescription()
       desc = desc .. stateDesc
     end
   end
-  do return LT.Text end
-  return LT.Text, desc, stateDesc
+  return LT.Text(desc)
 end
 
 function BattleCardClient:GetCardSkillDesc()
   local awaker = self.ownerRoleDataMode or bg.battleScene:GetAwakerByTid(self.configData.AwakerID, self.camp)
   awaker = awaker or bg.battleScene:GetPlayerRoleByCamp(self.camp)
-  do return BattleSkillUtils.GetCardDesc, self.configId, awaker, self.skillLevel or 1, self.descArgs.value end
-  return BattleSkillUtils.GetCardDesc, self.configId, awaker, self.skillLevel or 1, self.descArgs.value, self
+  return BattleSkillUtils.GetCardDesc(self.configId, awaker, self.skillLevel or 1, self.descArgs.value, self)
 end
 
 function BattleCardClient:GetCardComposeDesc(composeCardUids)
@@ -552,8 +540,7 @@ function BattleCardClient:GetCardComposeDesc(composeCardUids)
   if stateDesc and "" ~= stateDesc then
     table.insert(cardDescs, stateDesc)
   end
-  do return table.concat, cardDescs, LangTable.GetDescJoinSeparator() end
-  return table.concat, cardDescs, LangTable.GetDescJoinSeparator()
+  return table.concat(cardDescs, LangTable.GetDescJoinSeparator())
 end
 
 function BattleCardClient:SetLeftUseCount(leftUseCount)
@@ -619,11 +606,10 @@ end
 function BattleCardClient:GetConfigName()
   local _, potencyLevel = BattleSkillUtils.GetBreakAndPotencyLevel(self.ownerRoleDataMode)
   local breakSkillLevel = BattleSkillUtils.GetBreakSkillLevel(self.ownerRoleDataMode)
-  do return BattleSkillUtils.GetSkillName, self.srcConfigData, breakSkillLevel, potencyLevel end
-  return BattleSkillUtils.GetSkillName, self.srcConfigData, breakSkillLevel, potencyLevel, {
+  return BattleSkillUtils.GetSkillName(self.srcConfigData, breakSkillLevel, potencyLevel, {
     awaker = self.ownerRoleDataMode,
     card = self
-  }, self.ownerRoleDataMode
+  })
 end
 
 return BattleCardClient

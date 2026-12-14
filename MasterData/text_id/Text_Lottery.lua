@@ -113,24 +113,6 @@ local Text_Lottery = readonly({
   Lottery_141554_Name = {
     Text = "Berkah Putih Murni"
   },
-  Lottery_143761_DrawBtnText = {
-    Text = "Teks sementara"
-  },
-  Lottery_143761_DrawTitle = {
-    Text = "Teks sementara"
-  },
-  Lottery_143761_Name = {
-    Text = "Teks sementara"
-  },
-  Lottery_143761_RuleContent = {
-    Text = "<Title:Pendahuluan>\n1, Setiap penukaran akan menghabiskan \"Temporary\"/\"Temporary\"/\"Temporary\" × 750, dan secara acak mendapatkan lima hadiah item dari \"Temporary\".\n2, Hadiah item di setiap \"Temporary\" dibagi menjadi dua jenis:\"Item Spesial\" dan \"Item Umum\". Saat reset, jumlah tersisa hadiah Item Spesial dapat direset ke batas maksimum. Aturan spesifiknya adalah:\n(1)2 kali reset pertama: Setelah \"Item Spesial\" tidak tersisa, Penjaga dapat memilih untuk mereset, setelah reset jumlah tersisa \"Item Spesial\" dan \"Item Umum\" akan direset ke batas maksimum; atau dapat memilih untuk melanjutkan penukaran, setelah \"Item Umum\" juga tidak tersisa, harus melakukan reset untuk dapat melanjutkan penukaran.\n(2)Reset mulai ke-3: Reset hanya dapat dilakukan setelah \"Item Umum\" tidak tersisa, reset akan mereset jumlah tersisa \"Item Umum\" ke batas maksimum,\"Item Spesial\" tidak akan direset lagi."
-  },
-  Lottery_143762_Name = {
-    Text = "Teks sementara"
-  },
-  Lottery_143763_Name = {
-    Text = "Teks sementara"
-  },
   Lottery_147104_Name = {
     Text = "Teks sementara"
   },
@@ -148,6 +130,22 @@ local Text_Lottery = readonly({
   },
   Lottery_147106_Name = {
     Text = "Teks sementara"
+  },
+  Lottery_151581_Name = {
+    Text = "Tarian Romantis Berdua"
+  },
+  Lottery_151582_DrawBtnText = {Text = "Racik"},
+  Lottery_151582_DrawTitle = {
+    Text = "Kuali Ramuan"
+  },
+  Lottery_151582_Name = {
+    Text = "Duel Pistol Ganda"
+  },
+  Lottery_151582_RuleContent = {
+    Text = "<Title:Pengantar>\n1, Setiap pertukaran akan menghabiskan \"Token Katak Galak\"/\"Token Katak Putih\"/\"Token Putri Katak\" × 750, dan secara acak mendapatkan lima hadiah item dari \"Kuali Ramuan\".\n2, Hadiah item setiap \"Kuali Ramuan\" dibagi menjadi dua jenis, yaitu \"Item Spesial\" dan \"Item Umum\". Saat reset, sisa jumlah hadiah \"Item Spesial\" dapat direset hingga batas maksimum, dengan aturan sebagai berikut:\n(1) 2 reset pertama: Setelah \"Item Spesial\" tidak memiliki sisa jumlah, Penjaga dapat memilih untuk melakukan reset. Setelah reset, sisa jumlah \"Item Spesial\" dan \"Item Umum\" akan direset ke batas maksimum. Penjaga juga dapat memilih untuk melanjutkan pertukaran; setelah \"Item Umum\" juga tidak memiliki sisa jumlah, harus dilakukan reset terlebih dahulu sebelum dapat melanjutkan pertukaran.\n(2) Mulai reset ke-3: Reset hanya dapat dilakukan setelah \"Item Umum\" tidak memiliki sisa jumlah. Reset akan mengembalikan sisa jumlah \"Item Umum\" ke batas maksimum, sedangkan \"Item Spesial\" tidak lagi direset."
+  },
+  Lottery_151583_Name = {
+    Text = "Truk Bom Bunuh Diri"
   },
   Lottery_44279_DrawBtnText = {
     Text = "Menukar barang"
@@ -310,11 +308,11 @@ local Text_Lottery = readonly({
   },
   Lottery_79567_RuleContent = {
     Text = [[
-<Title:Ikhtisar>
-1. Setiap kali "Mengirim Laporan" akan menghabiskan 1000 "Laporan Diagnosis", secara acak mendapatkan lima hadiah item dari "Ruang Terapi Saraf".
-2. Hadiah item di "Ruang Terapi Saraf" dibagi menjadi dua jenis:"Item Khusus" dan "Item Biasa", saat direset dapat mengatur ulang jumlah sisa hadiah item khusus menjadi batas atas, aturan spesifik sebagai berikut:
-(1)5 kali reset pertama: Setelah "Item Khusus" tidak memiliki jumlah sisa, Penjaga dapat memilih untuk mereset, setelah reset, jumlah sisa "Item Khusus" dan "Item Biasa" akan direset ke batas atas; atau dapat memilih untuk terus menukar, setelah "Item Biasa" juga tidak memiliki jumlah sisa, reset diperlukan untuk dapat melanjutkan pertukaran.
-(2)Reset ke-6 dan seterusnya: Hanya dapat mereset setelah "Item Biasa" tidak memiliki jumlah sisa, reset akan mengatur ulang jumlah sisa "Item Biasa" ke batas atas,"Item Khusus" tidak akan direset lagi.]]
+<Title:Pengenalan>
+1. Setiap "Kirim Laporan" akan mengonsumsi 1000 "Laporan Diagnosis", dan memperoleh 5 hadiah item secara acak dari "Klinik Neurologi".
+2. Hadiah item di "Klinik Neurologi" dibagi menjadi dua jenis: "Item Spesial" dan "Item Umum". Saat reset, sisa jumlah hadiah Item Spesial dapat direset ke batas maksimum, dengan aturan terperinci sebagai berikut:
+(1) 5 reset pertama: Saat "Item Spesial" sudah tidak tersisa, Penjaga dapat memilih untuk mereset. Setelah reset, sisa jumlah "Item Spesial" dan "Item Umum" akan direset ke batas maksimum; Penjaga juga dapat memilih untuk terus menukar, dan ketika "Item Umum" juga sudah tidak tersisa, reset harus dilakukan agar dapat melanjutkan penukaran.
+(2) Reset ke-6 dan seterusnya: Reset baru dapat dilakukan setelah "Item Umum" sudah tidak tersisa. Reset akan mereset sisa jumlah "Item Umum" ke batas maksimum, dan "Item Spesial" tidak akan direset lagi.]]
   },
   Lottery_81263_DrawBtnText = {
     Text = "Serahkan bendera"

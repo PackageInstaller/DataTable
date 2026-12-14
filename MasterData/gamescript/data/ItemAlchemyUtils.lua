@@ -191,8 +191,7 @@ end
 function ItemAlchemyUtils.OpenUpgradeViewWithAwakerTid(awakerTid, notOpen, otherMoney)
   local awaker = AwakerDataUtils.GetAwakerData(awakerTid)
   local requireItem = awaker.nextBreakthroughStarMtrlCost
-  do return ItemAlchemyUtils.OpenUpgradeView, requireItem, notOpen end
-  return ItemAlchemyUtils.OpenUpgradeView, requireItem, notOpen, otherMoney
+  return ItemAlchemyUtils.OpenUpgradeView(requireItem, notOpen, otherMoney)
 end
 
 function ItemAlchemyUtils.OpenUpgradeViewWithItemList(data, notOpen, otherMoney)
@@ -203,11 +202,7 @@ function ItemAlchemyUtils.OpenUpgradeViewWithItemList(data, notOpen, otherMoney)
       count = item.num
     })
   end
-  do return ItemAlchemyUtils.OpenUpgradeView, requireItem, notOpen end
-  return ItemAlchemyUtils.OpenUpgradeView, requireItem, notOpen, otherMoney, nil, nil, table.insert, requireItem, {
-    id = item.tid,
-    count = item.num
-  }, item.num
+  return ItemAlchemyUtils.OpenUpgradeView(requireItem, notOpen, otherMoney)
 end
 
 function ItemAlchemyUtils.OpenUpgradeViewWithItemKeyList(data, notOpen, otherMoney)
@@ -215,8 +210,7 @@ function ItemAlchemyUtils.OpenUpgradeViewWithItemKeyList(data, notOpen, otherMon
   for itemTid, itemCount in pairs(data) do
     table.insert(requireItem, {id = itemTid, count = itemCount})
   end
-  do return ItemAlchemyUtils.OpenUpgradeView, requireItem, notOpen end
-  return ItemAlchemyUtils.OpenUpgradeView, requireItem, notOpen, otherMoney, nil, nil, table.insert, requireItem, {id = itemTid, count = itemCount}
+  return ItemAlchemyUtils.OpenUpgradeView(requireItem, notOpen, otherMoney)
 end
 
 function ItemAlchemyUtils.OpenUpgradeViewWithItemFlatList(costItems, notOpen, otherMoney)
@@ -227,8 +221,7 @@ function ItemAlchemyUtils.OpenUpgradeViewWithItemFlatList(costItems, notOpen, ot
     local count = costItems[i + 1]
     table.insert(requireItem, {id = tid, count = count})
   end
-  do return ItemAlchemyUtils.OpenUpgradeView, requireItem, notOpen end
-  return ItemAlchemyUtils.OpenUpgradeView, requireItem, notOpen, otherMoney, costItems[i], costItems[i + 1], table.insert, requireItem, {id = tid, count = count}
+  return ItemAlchemyUtils.OpenUpgradeView(requireItem, notOpen, otherMoney)
 end
 
 function ItemAlchemyUtils.MaxComposeCount(itemTid, conversionId)
@@ -237,8 +230,7 @@ function ItemAlchemyUtils.MaxComposeCount(itemTid, conversionId)
   if not remainCompositeTime then
     return ret
   end
-  do return math.min, ret end
-  return math.min, ret, remainCompositeTime
+  return math.min(ret, remainCompositeTime)
 end
 
 function ItemAlchemyUtils.GetComposeMoneyCost(formatId)
@@ -485,21 +477,12 @@ function ItemAlchemyUtils.UnpackTable(t, sortFunc)
   end
   table.sort(ret, function(a, b)
     if sortFunc then
-      do return sortFunc, a end
-      return sortFunc, a, b
+      return sortFunc(a, b)
     else
       return DT.Item[a[1]].BaseSortID < DT.Item[b[1]].BaseSortID
     end
   end)
-  do return table.unpack end
-  return table.unpack, ret, function(a, b)
-    if sortFunc then
-      do return sortFunc, a end
-      return sortFunc, a, b
-    else
-      return DT.Item[a[1]].BaseSortID < DT.Item[b[1]].BaseSortID
-    end
-  end, pairs(t)
+  return table.unpack(ret)
 end
 
 function ItemAlchemyUtils.IsExchangeItem(targetTid)

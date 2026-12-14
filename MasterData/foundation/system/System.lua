@@ -90,8 +90,7 @@ function System.readonly(mt)
       assert(false, "can't change readonly table")
     end,
     __next = function(old_next, _, index)
-      do return old_next, mt end
-      return old_next, mt, index
+      return old_next(mt, index)
     end
   })
   return obj
@@ -101,8 +100,7 @@ function System.GetLanguageValue(v)
   if not System.LanguageFunc then
     return v
   end
-  do return System.LanguageFunc end
-  return System.LanguageFunc, v
+  return System.LanguageFunc(v)
 end
 
 function System.SetLanguageFunc(func)
@@ -111,8 +109,7 @@ end
 
 function System.ReadonlyWithDefault(mt, default, language)
   if nil == default and nil == language then
-    do return System.readonly end
-    return System.readonly, mt, nil, nil, nil
+    return System.readonly(mt)
   end
   local obj = {}
   setmetatable(obj, {
@@ -332,22 +329,18 @@ local function NewPoolType(kind, fullname, ...)
 end
 
 function System.NewClass(name, ...)
-  do return NewType, "C", name, ... end
-  return NewType, "C", name, ...
+  return NewType("C", name, ...)
 end
 
 function System.NewPoolClass(name, ...)
-  do return NewPoolType, "C", name, ... end
-  return NewPoolType, "C", name, ...
+  return NewPoolType("C", name, ...)
 end
 
 function System.NewComponent(name, super, ...)
   if super then
-    do return System.NewClass, name, super, ... end
-    return System.NewClass, name, super, ...
+    return System.NewClass(name, super, ...)
   else
-    do return System.NewClass, name, UIMvvmComponent, ... end
-    return System.NewClass, name, UIMvvmComponent, ...
+    return System.NewClass(name, UIMvvmComponent, ...)
   end
 end
 
@@ -362,13 +355,11 @@ function System.NewAbstractClass(name, ...)
 end
 
 function System.NewStruct(name, ...)
-  do return NewType, "S", name, ... end
-  return NewType, "S", name, ...
+  return NewType("S", name, ...)
 end
 
 function System.NewInterface(name, ...)
-  do return NewType, "I", name, ... end
-  return NewType, "I", name, ...
+  return NewType("I", name, ...)
 end
 
 function System.NewEnum(t)
@@ -411,9 +402,7 @@ function System.fn(target, method)
   local f = target[method]
   if nil == f then
     function f(...)
-      do return method, target, ... end
-      
-      return method, target, ...
+      return method(target, ...)
     end
     
     target[method] = f
@@ -432,8 +421,7 @@ function System.bind(method, ...)
     table.append(temp, {
       ...
     })
-    do return method, table.unpack(temp) end
-    return method, table.unpack(temp)
+    return method(table.unpack(temp))
   end
   
   return f
@@ -442,8 +430,7 @@ end
 local BaseType = {__name = "BaseType", __kind = "C"}
 
 function BaseType:GetType()
-  do return getmetatable end
-  return getmetatable, self
+  return getmetatable(self)
 end
 
 function BaseType:GetReflectionType()
@@ -461,18 +448,15 @@ end
 BaseType.isDerivedFrom = System.isDerivedFrom
 
 function BaseType:cast(type)
-  do return System.cast, self end
-  return System.cast, self, type
+  return System.cast(self, type)
 end
 
 function BaseType:as(type)
-  do return System.as, self end
-  return System.as, self, type
+  return System.as(self, type)
 end
 
 function BaseType:is(type)
-  do return System.is, self end
-  return System.is, self, type
+  return System.is(self, type)
 end
 
 BaseType.__index = BaseType

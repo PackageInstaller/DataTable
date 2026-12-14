@@ -10,26 +10,22 @@ function M.is_support()
 end
 
 function M.create(name, initial_owner)
-  do return winmutex_c.create, name end
-  return winmutex_c.create, name, initial_owner
+  return winmutex_c.create(name, initial_owner)
 end
 
 function M.lock(handle, timeout)
   if -1 == timeout then
     timeout = winmutex_c.INFINITE
   end
-  do return handle.lock, handle end
-  return handle.lock, handle, timeout
+  return handle:lock(timeout)
 end
 
 function M.unlock(handle)
-  do return handle.unlock end
-  return handle.unlock, handle
+  return handle:unlock()
 end
 
 function M.get_handle(handle)
-  do return handle.getHandle end
-  return handle.getHandle, handle
+  return handle:getHandle()
 end
 
 return M

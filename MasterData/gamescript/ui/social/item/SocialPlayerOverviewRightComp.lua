@@ -167,13 +167,13 @@ function SocialPlayerOverviewRightComp:_UpdateAssistAwaker(binder)
   if self.ui.Image_PremiumCardFace then
     if self.model.isMyInfo then
     end
-    local showPremium = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(assistAwaker.tid, assistAwaker)
+    local showPremium = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(assistAwaker.tid, assistAwaker, not self.model.isMyInfo)
     binder:SetActive(self.ui.Image_PremiumCardFace, showPremium)
   end
   if self.ui.Image_AwakerFavor then
     if self.model.isMyInfo then
     end
-    local showFavor = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(assistAwaker.tid, assistAwaker)
+    local showFavor = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(assistAwaker.tid, assistAwaker, not self.model.isMyInfo)
     binder:SetActive(self.ui.Image_AwakerFavor, showFavor)
   end
   binder:SetText(self.ui.Text_AwakerName, AwakerDataUtils.GetAwakerName(assistAwaker.tid))
@@ -228,7 +228,7 @@ function SocialPlayerOverviewRightComp:_RenderDisplayAwakerItem(binder, obj, awa
   if ui.Image_AwakerFavor then
     if self.model.isMyInfo then
     end
-    local showFavor = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerInfo.tid, awakerInfo)
+    local showFavor = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerInfo.tid, awakerInfo, not self.model.isMyInfo)
     binder:SetActive(ui.Image_AwakerFavor, showFavor)
   end
 end
@@ -245,11 +245,9 @@ function SocialPlayerOverviewRightComp:_BindAwakerPortraitItem(binder, imageObj)
       return
     end
     if self.model.isMyInfo then
-      do return AwakerDataUtils.GetAwakerResNum, assistAwaker.tid end
-      return AwakerDataUtils.GetAwakerResNum, assistAwaker.tid, false
+      return AwakerDataUtils.GetAwakerResNum(assistAwaker.tid, false)
     end
-    do return AwakerSkinUtils.GetSkinResNum, assistAwaker.curSkin end
-    return AwakerSkinUtils.GetSkinResNum, assistAwaker.curSkin, assistAwaker.tid
+    return AwakerSkinUtils.GetSkinResNum(assistAwaker.curSkin, assistAwaker.tid)
   end)
 end
 
@@ -483,8 +481,7 @@ function SocialPlayerOverviewRightComp:_SetAwakerTrinketShow(_, awakerData)
 end
 
 function SocialPlayerOverviewRightComp:_HasAssistReward()
-  do return self.model.HasAssistReward end
-  return self.model.HasAssistReward, self.model
+  return self.model:HasAssistReward()
 end
 
 function SocialPlayerOverviewRightComp:_RecycleTrinketLightComps()

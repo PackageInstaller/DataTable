@@ -7,7 +7,7 @@ local SdkErrorCode = readonly({
     BaseSortID = 1,
     Code = -1001,
     OSType = "Android",
-    Content = "SdkErrorCode_68170_Content|网络繁忙，请稍后重试"
+    Content = "SdkErrorCode_68170_Content|网络繁忙，请稍候重试"
   },
   [68172] = {
     ID = 68172,
@@ -25,7 +25,7 @@ local SdkErrorCode = readonly({
     BaseSortID = 4,
     Code = -1002,
     OSType = "Android",
-    Content = "SdkErrorCode_68174_Content|网络繁忙，请稍后重试"
+    Content = "SdkErrorCode_68174_Content|网络繁忙，请稍候重试"
   },
   [68173] = {
     ID = 68173,
@@ -33,7 +33,7 @@ local SdkErrorCode = readonly({
     BaseSortID = 5,
     Code = -1003,
     OSType = "Android",
-    Content = "SdkErrorCode_68173_Content|网络繁忙，请稍后重试"
+    Content = "SdkErrorCode_68173_Content|网络繁忙，请稍候重试"
   },
   [68176] = {
     ID = 68176,
@@ -49,7 +49,7 @@ local SdkErrorCode = readonly({
     BaseSortID = 7,
     Code = -1005,
     OSType = "Android",
-    Content = "SdkErrorCode_68175_Content|网络繁忙，请稍后重试"
+    Content = "SdkErrorCode_68175_Content|网络繁忙，请稍候重试"
   },
   [68248] = {
     ID = 68248,
@@ -57,7 +57,7 @@ local SdkErrorCode = readonly({
     BaseSortID = 8,
     Code = -1006,
     OSType = "Android",
-    Content = "SdkErrorCode_68248_Content|网络繁忙，请稍后重试"
+    Content = "SdkErrorCode_68248_Content|网络繁忙，请稍候重试"
   },
   [68158] = {
     ID = 68158,
@@ -65,7 +65,7 @@ local SdkErrorCode = readonly({
     BaseSortID = 9,
     Code = -1100,
     OSType = "Android",
-    Content = "SdkErrorCode_68158_Content|网络繁忙，请稍后重试"
+    Content = "SdkErrorCode_68158_Content|网络繁忙，请稍候重试"
   },
   [68240] = {
     ID = 68240,

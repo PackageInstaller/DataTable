@@ -114,8 +114,7 @@ M.DEFAULT_PROGRESS_NOTIFY_INTERVAL_MILLIS = 1000
 M.CHCKED_FILE_STATE_KEY = {REAL_SIZE = "real_size", TOTAL_SIZE = "total_size"}
 
 function M.static_get_download_temp_file_path(model_instance, dest_file_dir, name)
-  do return model_instance._get_download_temp_file_path, model_instance, dest_file_dir end
-  return model_instance._get_download_temp_file_path, model_instance, dest_file_dir, name
+  return model_instance:_get_download_temp_file_path(dest_file_dir, name)
 end
 
 function M:model_task_name()
@@ -181,13 +180,11 @@ function M:_is_log_level_allow(log_level)
 end
 
 local function char_to_hex(c)
-  do return string.format, "%%%02X", string.byte(c) end
-  return string.format, "%%%02X", string.byte(c)
+  return string.format("%%%02X", string.byte(c))
 end
 
 local function hex_to_char(x)
-  do return string.char, tonumber(x, 16) end
-  return string.char, tonumber(x, 16)
+  return string.char(tonumber(x, 16))
 end
 
 local function url_encode(url)
@@ -211,8 +208,7 @@ local function check_encode_url(url)
 end
 
 function M._test_check_encode_url(url)
-  do return check_encode_url end
-  return check_encode_url, url
+  return check_encode_url(url)
 end
 
 function M:_notify_download_state_changed()
@@ -661,8 +657,7 @@ function M:_check_init_download_state()
     local checked_state = self._data.init_check_params[M.TASK_INIT_PARAMS.CHECKED_INIT_STATE]
     return checked_state, checked_info
   else
-    do return M._static_check_init_download_state, self._data.url, self._data.task_id, self._data.file_ext, self._data.file_dest_info, self._data.model_instance end
-    return M._static_check_init_download_state, self._data.url, self._data.task_id, self._data.file_ext, self._data.file_dest_info, self._data.model_instance, self._data.init_check_params
+    return M._static_check_init_download_state(self._data.url, self._data.task_id, self._data.file_ext, self._data.file_dest_info, self._data.model_instance, self._data.init_check_params)
   end
 end
 

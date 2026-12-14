@@ -144,12 +144,10 @@ end
 
 function MainPanelPVP:_RefreshCareerLevelRedDot()
   self.binder:BindComponent(RedDotComponent(self.ui.RedDot_Precon, nil, nil, function()
-    do return RedPointDataUtils.IsShowCareerLevelReward end
-    return RedPointDataUtils.IsShowCareerLevelReward, CareerLevelDefine.CareerLevelType.PvpPreBuilt
+    return RedPointDataUtils.IsShowCareerLevelReward(CareerLevelDefine.CareerLevelType.PvpPreBuilt)
   end))
   self.binder:BindComponent(RedDotComponent(self.ui.RedDot_DraftPick, nil, nil, function()
-    do return RedPointDataUtils.IsShowCareerLevelReward end
-    return RedPointDataUtils.IsShowCareerLevelReward, CareerLevelDefine.CareerLevelType.PvpDraft
+    return RedPointDataUtils.IsShowCareerLevelReward(CareerLevelDefine.CareerLevelType.PvpDraft)
   end))
 end
 
@@ -267,12 +265,10 @@ function MainPanelPVP:_CreateSeasonTaskTableViews()
           self:_ReqTaskAward(seasonTaskId)
         end,
         isGotFunc = function()
-          do return TaskDataUtils.TaskFinshAndGetedAward end
-          return TaskDataUtils.TaskFinshAndGetedAward, seasonTaskId
+          return TaskDataUtils.TaskFinshAndGetedAward(seasonTaskId)
         end,
         isShowRing = function()
-          do return TaskDataUtils.IsTaskCanReward end
-          return TaskDataUtils.IsTaskCanReward, seasonTaskId
+          return TaskDataUtils.IsTaskCanReward(seasonTaskId)
         end
       }
       itemComps[gameObj] = self.binder:BindComponent(CommonIconItemType2(gameObj, itemData))
@@ -397,15 +393,13 @@ end
 
 function MainPanelPVP:_BindRecordBtn()
   self.binder:BindToVisible(self.ui.Image_RecordRedDot, function()
-    do return end
-    return RedPointDataUtils.IsPVPChallengeTaskReward, nil
+    return RedPointDataUtils.IsPVPChallengeTaskReward()
   end)
 end
 
 function MainPanelPVP:_BindEmojiBtn()
   self.binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_Expression, CommonDefine.RedDotType.TextNew, nil, function()
-    do return end
-    return RedPointDataUtils.IsPVPEmojiNew, nil
+    return RedPointDataUtils.IsPVPEmojiNew()
   end))
 end
 

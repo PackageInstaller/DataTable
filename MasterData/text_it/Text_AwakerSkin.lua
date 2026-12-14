@@ -15,7 +15,7 @@ local Text_AwakerSkin = readonly({
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
   AwakerSkin_133479_Name = {
-    Text = "L'Attimo della Liberazione"
+    Text = "Lo spezzacatene"
   },
   AwakerSkin_133707_Name = {
     Text = "Reminiscenza involuta"

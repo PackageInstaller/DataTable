@@ -13,8 +13,7 @@ M.DEFAULT_PROGRESS_NOTIFY_INTERVAL_MILLIS = DT.DEFAULT_PROGRESS_NOTIFY_INTERVAL_
 M.CHCKED_FILE_STATE_KEY = DT.CHCKED_FILE_STATE_KEY
 
 function M.static_get_download_temp_file_path(model_instance, dest_file_dir, name)
-  do return DT.static_get_download_temp_file_path, model_instance, dest_file_dir end
-  return DT.static_get_download_temp_file_path, model_instance, dest_file_dir, name
+  return DT.static_get_download_temp_file_path(model_instance, dest_file_dir, name)
 end
 
 function M:start_download()
@@ -34,33 +33,27 @@ function M:remove_download(cb)
 end
 
 function M:get_download_state(no_copy)
-  do return self.get_download_state_impl, self end
-  return self.get_download_state_impl, self, no_copy
+  return self:get_download_state_impl(no_copy)
 end
 
 function M:task_id()
-  do return self.task_id_impl end
-  return self.task_id_impl, self
+  return self:task_id_impl()
 end
 
 function M:task_tag_name()
-  do return self.task_tag_name_impl end
-  return self.task_tag_name_impl, self
+  return self:task_tag_name_impl()
 end
 
 function M:task_info()
-  do return self.task_info_impl end
-  return self.task_info_impl, self
+  return self:task_info_impl()
 end
 
 function M:is_downloading()
-  do return self.is_downloading_impl end
-  return self.is_downloading_impl, self
+  return self:is_downloading_impl()
 end
 
 function M:get_download_properties()
-  do return self.get_download_properties_impl end
-  return self.get_download_properties_impl, self
+  return self:get_download_properties_impl()
 end
 
 function M:update_download_properties(properties)

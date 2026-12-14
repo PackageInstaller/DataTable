@@ -3,8 +3,7 @@ local TempVector2 = CS.UnityEngine.Vector2(0, 0)
 local StrUtils = System.NewClass("StrUtils")
 StrUtils.prefixSymbolFuncMap = {
   ["$"] = function(str)
-    do return string.format("%.2f", tonumber(str) * 100):gsub("%.?0+$", "").gsub, string.format("%.2f", tonumber(str) * 100):gsub("%.?0+$", ""), "%.$" end
-    return string.format("%.2f", tonumber(str) * 100):gsub("%.?0+$", "").gsub, string.format("%.2f", tonumber(str) * 100):gsub("%.?0+$", ""), "%.$", ""
+    return string.format("%.2f", tonumber(str) * 100):gsub("%.?0+$", ""):gsub("%.$", "")
   end
 }
 StrUtils.WordsEffectType = {
@@ -235,8 +234,7 @@ function StrUtils.DumpStringBytes(str, maxLen)
   if limit < #str then
     parts[#parts + 1] = "..."
   end
-  do return table.concat, parts end
-  return table.concat, parts, " ", nil, #parts + 1, string.format("%02X", string.byte(str, i)), "%02X", string.byte(str, i)
+  return table.concat(parts, " ")
 end
 
 function StrUtils.GetUtf8LastChar(str)
@@ -247,8 +245,7 @@ function StrUtils.GetUtf8LastChar(str)
   if not start then
     return ""
   end
-  do return string.sub, str end
-  return string.sub, str, start
+  return string.sub(str, start)
 end
 
 function StrUtils.GetUtf8CharBeforeByteIndex(str, byteIndex)
@@ -259,8 +256,7 @@ function StrUtils.GetUtf8CharBeforeByteIndex(str, byteIndex)
   if not charStart then
     return ""
   end
-  do return string.sub, str, charStart end
-  return string.sub, str, charStart, byteIndex - 1
+  return string.sub(str, charStart, byteIndex - 1)
 end
 
 function StrUtils.GetUtf8SecondLastChar(str)
@@ -271,8 +267,7 @@ function StrUtils.GetUtf8SecondLastChar(str)
   if not lastStart or lastStart <= 1 then
     return ""
   end
-  do return StrUtils.GetUtf8CharBeforeByteIndex, str end
-  return StrUtils.GetUtf8CharBeforeByteIndex, str, lastStart
+  return StrUtils.GetUtf8CharBeforeByteIndex(str, lastStart)
 end
 
 function StrUtils.ToWesternNoBreakNameText(text)
@@ -282,8 +277,7 @@ function StrUtils.ToWesternNoBreakNameText(text)
   if string.find(text, "<", 1, true) then
     return text
   end
-  do return string.gsub, text, " " end
-  return string.gsub, text, " ", " ", true
+  return string.gsub(text, " ", " ")
 end
 
 function StrUtils.ReplaceWesternParamBoundarySpace(desc, value)
@@ -399,8 +393,7 @@ local function CollapseRepeatedPeriods(input)
       i = i + 1
     end
   end
-  do return table.concat end
-  return table.concat, result, result, c, k + 1, chars[k], chars[k], "%s", table.insert, result, chars[k]
+  return table.concat(result)
 end
 
 function StrUtils.EnsureWesternSpaceAfterPeriodBeforeKeyword(str)
@@ -492,8 +485,7 @@ function StrUtils.SetWordEffectStr(str, parseWordEffectFunc)
     end
     startIndex, endIndex = StrUtils.FindNextWordEffectTag(str, nextIndex)
   end
-  do return StrUtils.CleanupWesternDescText end
-  return StrUtils.CleanupWesternDescText, str, startIndex + #richText, StrUtils.FindNextWordEffectTag(str, nextIndex)
+  return StrUtils.CleanupWesternDescText(str)
 end
 
 function StrUtils.FindNextWordEffectTag(str, index)
@@ -550,19 +542,16 @@ function StrUtils.ToHtmlStringRGB(color)
   local r = math.max(math.min(255, math.floor(color.r * 255 + 0.5)), 0)
   local g = math.max(math.min(255, math.floor(color.g * 255 + 0.5)), 0)
   local b = math.max(math.min(255, math.floor(color.b * 255 + 0.5)), 0)
-  do return string.format, "%02X%02X%02X", r, g end
-  return string.format, "%02X%02X%02X", r, g, b
+  return string.format("%02X%02X%02X", r, g, b)
 end
 
 function StrUtils.GetConfuseText(textGo, showStr)
   if not textGo then
-    do return StrUtils.Fix2ConfuseText end
-    return StrUtils.Fix2ConfuseText, showStr, nil, nil, nil
+    return StrUtils.Fix2ConfuseText(showStr)
   end
   local textComp = StrUtils.GetTextComp(textGo)
   local colorHex = string.format("color=#%s", StrUtils.ToHtmlStringRGB(textComp.color))
-  do return StrUtils.Fix2ConfuseText, showStr end
-  return StrUtils.Fix2ConfuseText, showStr, colorHex
+  return StrUtils.Fix2ConfuseText(showStr, colorHex)
 end
 
 function StrUtils.GetTextComp(owner)
@@ -577,8 +566,7 @@ function StrUtils.Fix2ConfuseText(str, colorHex)
   local index = 1
   if not string.find(str, "<", 0, true) or not string.find(str, ">", 0, true) then
     local cnt, strConcat = StrUtils.GetStringLength(str)
-    do return StrUtils.ReplaceConfuse_TMP, cnt, colorHex end
-    return StrUtils.ReplaceConfuse_TMP, cnt, colorHex, strConcat, nil, nil, nil, nil, nil, nil, nil
+    return StrUtils.ReplaceConfuse_TMP(cnt, colorHex, strConcat)
   end
   local startIndex, endIndex = string.find(str, "%b<>", index)
   while startIndex do
@@ -603,8 +591,7 @@ function StrUtils.Fix2ConfuseText(str, colorHex)
     end
   end
   local cnt, strConcat = StrUtils.GetStringLength(str)
-  do return StrUtils.ReplaceConfuse_TMP, cnt, colorHex end
-  return StrUtils.ReplaceConfuse_TMP, cnt, colorHex, strConcat, "%b<>", index, text .. ":" .. strArr[i], ":", strArr[i]
+  return StrUtils.ReplaceConfuse_TMP(cnt, colorHex, strConcat)
 end
 
 StrUtils.ConfuseTMP = {s = "@5", n = "@7"}
@@ -675,11 +662,9 @@ function StrUtils.TruncateUtf8String(s, n)
     return s
   end
   if dropping >= 128 and dropping < 192 then
-    do return StrUtils.TruncateUtf8String, s end
-    return StrUtils.TruncateUtf8String, s, n - 1, nil
+    return StrUtils.TruncateUtf8String(s, n - 1)
   end
-  do return string.sub, s, 1 end
-  return string.sub, s, 1, n
+  return string.sub(s, 1, n)
 end
 
 function StrUtils.TruncateChineseString(str, len)
@@ -935,25 +920,21 @@ end
 
 function StrUtils.GetGreenText(text)
   local color = CommonDefine.TextColorDefine.Green
-  do return StrUtils.GetColorText, text end
-  return StrUtils.GetColorText, text, color
+  return StrUtils.GetColorText(text, color)
 end
 
 function StrUtils.GetRedText(text)
   local color = CommonDefine.TextColorDefine.Red
-  do return StrUtils.GetColorText, text end
-  return StrUtils.GetColorText, text, color
+  return StrUtils.GetColorText(text, color)
 end
 
 function StrUtils.GetColorText(text, color)
-  do return string.format, "<color=%s>%s</color>", color end
-  return string.format, "<color=%s>%s</color>", color, text
+  return string.format("<color=%s>%s</color>", color, text)
 end
 
 function StrUtils.GetCostStr(cost, isEnough)
   local key = isEnough and "Shop1" or "Shop3"
-  do return StrUtils.GetWordsEffectRichText, key end
-  return StrUtils.GetWordsEffectRichText, key, cost
+  return StrUtils.GetWordsEffectRichText(key, cost)
 end
 
 function StrUtils.FindLast(s, pattern, plain)
@@ -999,8 +980,7 @@ function StrUtils.ParseEmojiNumber(num, emojiName)
     end
     table.insert(numbers, string.format("<sprite=\"%s\" index=%s>", emojiName, char))
   end
-  do return table.concat end
-  return table.concat, numbers, 1, math.floor(num)
+  return table.concat(numbers)
 end
 
 function StrUtils.ConvertHexToRGB(str)
@@ -1022,11 +1002,9 @@ function StrUtils.NumberConvert(num, showDemicalNum)
     if num > 99999999 then
       num = 99999999
     end
-    do return string.format, "%dK" end
-    return string.format, "%dK", math.floor(num * demicalNum / 1000) / demicalNum, num * demicalNum / 1000
+    return string.format("%dK", math.floor(num * demicalNum / 1000) / demicalNum)
   end
-  do return math.floor end
-  return math.floor, num, math.floor(num * demicalNum / 1000) / demicalNum, num * demicalNum / 1000
+  return math.floor(num)
 end
 
 function StrUtils.CheckAppendVideoLangSuffix(videoName)
@@ -1100,8 +1078,7 @@ end
 function StrUtils.UrlDecode(str)
   str = string.gsub(str, "+", " ")
   str = string.gsub(str, "%%(%x%x)", function(h)
-    do return string.char, tonumber(h, 16) end
-    return string.char, tonumber(h, 16)
+    return string.char(tonumber(h, 16))
   end)
   return str
 end
@@ -1153,8 +1130,7 @@ function StrUtils.SubStr(str, len)
     byteCount = StrUtils.Utf8ByteCount(curByte)
     charCount = charCount + (1 == byteCount and 1 or 2)
     if len < charCount then
-      do return string.sub, str, 1 end
-      return string.sub, str, 1, i - 1
+      return string.sub(str, 1, i - 1)
     end
     i = i + byteCount
   end
@@ -1224,8 +1200,7 @@ function StrUtils.IsCnJpAlphaNum(str)
 end
 
 function StrUtils.SplitAnnounce(str)
-  do return string.split, str end
-  return string.split, str, "\n"
+  return string.split(str, "\n")
 end
 
 function StrUtils.SplitTitleAndContent(str)
@@ -1274,8 +1249,7 @@ function StrUtils.CheckDescContainKeywords(str)
   str = StrUtils.SetWordEffectStr(str)
   str = LT.ReplaceUnicodeSpace(str)
   str = StrUtils.ReplaceAvgContent(str)
-  do return StrUtils.CheckContainsEffectLink end
-  return StrUtils.CheckContainsEffectLink, str
+  return StrUtils.CheckContainsEffectLink(str)
 end
 
 function StrUtils.SearchByKeyStr(keyStr, text)
@@ -1425,8 +1399,7 @@ function StrUtils.CapitalizeFirstLetter(str)
   local first_char = str:match("(%a)")
   if first_char then
     local capitalized_char = first_char:upper()
-    do return str.gsub, str, first_char, capitalized_char end
-    return str.gsub, str, first_char, capitalized_char, 1
+    return str:gsub(first_char, capitalized_char, 1)
   else
     return str
   end
@@ -1464,8 +1437,7 @@ function StrUtils.GetPercentNum(numVal, percentFormat)
   if math.floor(percentage) == percentage then
     return tostring(math.floor(percentage)) .. "%"
   else
-    do return string.format, percentPartFormat end
-    return string.format, percentPartFormat, percentage
+    return string.format(percentPartFormat, percentage)
   end
 end
 

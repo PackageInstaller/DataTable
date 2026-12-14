@@ -190,11 +190,9 @@ local function get_pkg_download_full_path()
   local os = E.Sysinfo.os()
   local file_dir = E.File.get_ext_file_dir()
   if "android" == os then
-    do return E.Path.join, file_dir end
-    return E.Path.join, file_dir, ANDROID_INSTALL_DIR_PATH, nil, nil
+    return E.Path.join(file_dir, ANDROID_INSTALL_DIR_PATH)
   elseif "windows" == os then
-    do return E.Path.join, file_dir end
-    return E.Path.join, file_dir, WINDOWS_INSTALL_DIR_PATH, nil, nil
+    return E.Path.join(file_dir, WINDOWS_INSTALL_DIR_PATH)
   else
     E.LOG.debug(TAG, "get_pkg_download_full_path os is not android or windows return nil, os: " .. tostring(os))
     return ""
@@ -235,8 +233,7 @@ local function check_is_pkg_downloaded()
     return false
   end
   if "android" == os or "windows" == os then
-    do return E.File.exists, pkg_install_path end
-    return E.File.exists, pkg_install_path, true, tostring(pkg_install_path), pkg_install_path
+    return E.File.exists(pkg_install_path, true)
   else
     E.LOG.error(TAG, "check_is_pkg_downloaded os is not android or windows, os: " .. tostring(os))
     return false
@@ -637,8 +634,7 @@ function Controller:execute(options, cb)
 end
 
 function M.get_app_update_manager_static_info()
-  do return UTILS.deepcopy end
-  return UTILS.deepcopy, app_update_manager_static_info
+  return UTILS.deepcopy(app_update_manager_static_info)
 end
 
 function M.request_config_and_run_update(_params, cb)

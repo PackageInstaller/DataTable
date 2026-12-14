@@ -16,31 +16,25 @@ function SocialPvpRecordItem:OnBind(binder)
   binder:LoadAllLangFont(self.ui.Text_PlayerName)
   binder:LoadAllLangFont(self.ui.Text_EnemyName)
   binder:BindToVisible(self.ui.Image_Victory_Str, function()
-    do return self.IsWin end
-    return self.IsWin, self
+    return self:IsWin()
   end)
   binder:BindToVisible(self.ui.Image_Fail_Str, function()
-    do return self.IsFail end
-    return self.IsFail, self
+    return self:IsFail()
   end)
   binder:BindToText(self.ui.Text_BattleType, function()
-    do return self.GetPVPGameplayType end
-    return self.GetPVPGameplayType, self
+    return self:GetPVPGameplayType()
   end)
   binder:BindToText(self.ui.Text_BattleTime, function()
-    do return PvPSeasonDataUtils.GetPvpBattleTimeDesc end
-    return PvPSeasonDataUtils.GetPvpBattleTimeDesc, self.recordData.timestamp
+    return PvPSeasonDataUtils.GetPvpBattleTimeDesc(self.recordData.timestamp)
   end)
   binder:BindToText(self.ui.Text_PlayerName, function()
     return self.facade.name
   end)
   binder:BindToText(self.ui.Text_EnemyName, function()
-    do return self.GetEnemyName end
-    return self.GetEnemyName, self
+    return self:GetEnemyName()
   end)
   binder:BindToText(self.ui.Text_Value, function()
-    do return self.GetDeltaScoreText end
-    return self.GetDeltaScoreText, self
+    return self:GetDeltaScoreText()
   end)
   binder:BindZ1Button(self.ui.Btn_Click, function()
     self:OnViewDetailInfo()
@@ -93,12 +87,10 @@ end
 function SocialPvpRecordItem:GetPVPGameplayType()
   local PVPGameplayType = self.recordData.PVPGameplayType
   if PVPGameplayType == CommonDefine.PVPGameplayType.Match then
-    do return LT.Text end
-    return LT.Text, "PvpMatchBattle"
+    return LT.Text("PvpMatchBattle")
   end
   if PVPGameplayType == CommonDefine.PVPGameplayType.Friend then
-    do return LT.Text end
-    return LT.Text, "PvpFriendBattle"
+    return LT.Text("PvpFriendBattle")
   end
   return ""
 end

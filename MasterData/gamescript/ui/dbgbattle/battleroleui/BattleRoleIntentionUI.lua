@@ -89,8 +89,7 @@ function BattleRoleIntentionUI:OnBindTentaclePos(binder)
       uiTf.localScale = Vector3(0.8, 0.8, 1)
     end
   end, function()
-    do return self.roleData.GetTentacleMaxCount end
-    return self.roleData.GetTentacleMaxCount, self.roleData
+    return self.roleData:GetTentacleMaxCount()
   end)
 end
 

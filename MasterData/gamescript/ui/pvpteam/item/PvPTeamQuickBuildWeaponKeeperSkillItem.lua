@@ -22,8 +22,7 @@ function PvPTeamQuickBuildWeaponKeeperSkillItem:OnBind(binder)
       cBinder:SetActive(typeToImageUIMap[nVal], true)
     end
   end, function()
-    do return end
-    return self.itemTypeFunc, nil
+    return self.itemTypeFunc()
   end)
   binder:BindButtonClick(self.ui.Btn_Click, self.clickFunc)
   binder:BindToImage(self.ui.Image_Key, self.mainIconFunc)
@@ -33,8 +32,7 @@ function PvPTeamQuickBuildWeaponKeeperSkillItem:OnBind(binder)
   end)
   binder:BindToVisible(self.ui.TemporaryUnLock, function()
     local tid = self.tidFunc()
-    do return PVPCollectionDataUtils.IsUnlockByBattlePass end
-    return PVPCollectionDataUtils.IsUnlockByBattlePass, tid
+    return PVPCollectionDataUtils.IsUnlockByBattlePass(tid)
   end)
 end
 

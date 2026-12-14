@@ -10,8 +10,7 @@ function variance.new()
     var = 0,
     n = 0
   }
-  do return setmetatable, obj end
-  return setmetatable, obj, variance
+  return setmetatable(obj, variance)
 end
 
 function variance:update(value)
@@ -37,8 +36,7 @@ function variance:clear()
 end
 
 function M.new_variance()
-  do return end
-  return variance.new, nil
+  return variance.new()
 end
 
 return M

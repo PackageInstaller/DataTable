@@ -45,8 +45,7 @@ local function survey_url(api)
   if string.sub(api, 1, 1) ~= "/" then
     api = "/" .. api
   end
-  do return survey_url_base, api end
-  return survey_url_base, api, url_base, 1
+  return survey_url_base(api, url_base)
 end
 
 local function request_get_survey_list(player_token, cb)

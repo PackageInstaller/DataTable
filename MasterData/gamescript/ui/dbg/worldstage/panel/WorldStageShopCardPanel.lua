@@ -23,8 +23,7 @@ function WorldStageShopCardPanel:OnBind(binder)
     self.ui.Text_Sell_Tips:SetActive(true)
     binder:BindToText(self.ui.Text_Sell_Price, System.fn(self, self.GetSellPriceText))
     binder:BindToText(self.ui.Text_Sell_Tips, function()
-      do return LT.Text end
-      return LT.Text, "CellCardHint"
+      return LT.Text("CellCardHint")
     end)
   end
   binder:BindToText(self.ui.Text_Title, function()
@@ -38,8 +37,7 @@ function WorldStageShopCardPanel:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Enchant, function()
     if self.runeTid then
-      do return SkillUtils.GetEnchantDesc end
-      return SkillUtils.GetEnchantDesc, self.runeTid
+      return SkillUtils.GetEnchantDesc(self.runeTid)
     end
     return ""
   end)
@@ -57,8 +55,7 @@ function WorldStageShopCardPanel:OnBind(binder)
   end, function()
     return self.btnState.value
   end, function()
-    do return LT.Text end
-    return LT.Text, "Common_Button_Confirm"
+    return LT.Text("Common_Button_Confirm")
   end, nil, nil, nil)
   binder:BindToImage(self.ui.Image_Icon, function()
     if self.runeTid then
@@ -155,8 +152,7 @@ function WorldStageShopCardPanel:GetSellPriceText()
     local card = self:GetCard(uid) or {}
     price = price + (card.price or 0)
   end
-  do return string.format, "%s +%s", (LT.Text("PhiloStone")) end
-  return string.format, "%s +%s", LT.Text("PhiloStone"), price, nil, nil, {}, card.price or 0, uid
+  return string.format("%s +%s", LT.Text("PhiloStone"), price)
 end
 
 function WorldStageShopCardPanel:GetCard(uid)

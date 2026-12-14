@@ -109,8 +109,7 @@ function CopySubplotGroupModel:GetStageGroupName()
 end
 
 function CopySubplotGroupModel:GetCurrStageGroupTotalStar()
-  do return MainCopyDataUtils.GetTotalStar end
-  return MainCopyDataUtils.GetTotalStar, self.stageGroupId
+  return MainCopyDataUtils.GetTotalStar(self.stageGroupId)
 end
 
 function CopySubplotGroupModel:GetCurrStageGroupStar()
@@ -187,8 +186,7 @@ function CopySubplotGroupModel:IsActivitySubplot(stageGroupTid)
 end
 
 function CopySubplotGroupModel:IsSubplotInActivity()
-  do return ActivityManager.Instance.HasOpeningSubplotActivity, ActivityManager.Instance end
-  return ActivityManager.Instance.HasOpeningSubplotActivity, ActivityManager.Instance, self.stageGroupId
+  return ActivityManager.Instance:HasOpeningSubplotActivity(self.stageGroupId)
 end
 
 function CopySubplotGroupModel:HasStarPrize()

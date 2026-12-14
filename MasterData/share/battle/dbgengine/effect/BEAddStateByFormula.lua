@@ -4,58 +4,47 @@ local bc = require("Battle.BattleConst")
 local BEAddStateByFormula, Super = System.NewClass("BEAddStateByFormula", BEAddStateParent)
 
 function BEAddStateByFormula:CalcStateLayerByDamgeFormula(target, layer, formulaSubType)
-  do return self.cmdServer.GetRealDmg, self.cmdServer, layer, target, false, nil end
-  return self.cmdServer.GetRealDmg, self.cmdServer, layer, target, false, nil, formulaSubType
+  return self.cmdServer:GetRealDmg(layer, target, false, nil, formulaSubType)
 end
 
 function BEAddStateByFormula:CalcStateLayerByHealFormula(target, layer, formulaSubType)
-  do return self.cmdServer.GetRealHeal, self.cmdServer, layer, target, nil end
-  return self.cmdServer.GetRealHeal, self.cmdServer, layer, target, nil, formulaSubType
+  return self.cmdServer:GetRealHeal(layer, target, nil, formulaSubType)
 end
 
 function BEAddStateByFormula:CalcStateLayerByBlockFormula(target, layer, formulaSubType)
-  do return self.cmdServer.GetRealBlock, self.cmdServer, layer, target, nil end
-  return self.cmdServer.GetRealBlock, self.cmdServer, layer, target, nil, formulaSubType
+  return self.cmdServer:GetRealBlock(layer, target, nil, formulaSubType)
 end
 
 function BEAddStateByFormula:CalcStateLayerUltiEnergyFormula(target, layer, formulaSubType)
-  do return self.cmdServer.GetRealUltiEnergy, self.cmdServer, layer, target end
-  return self.cmdServer.GetRealUltiEnergy, self.cmdServer, layer, target, formulaSubType
+  return self.cmdServer:GetRealUltiEnergy(layer, target, formulaSubType)
 end
 
 function BEAddStateByFormula:CalcStateLayerByPoisonFormula(target, layer, formulaSubType)
-  do return self.cmdServer.GetRealPoison, self.cmdServer, layer, target, nil end
-  return self.cmdServer.GetRealPoison, self.cmdServer, layer, target, nil, formulaSubType
+  return self.cmdServer:GetRealPoison(layer, target, nil, formulaSubType)
 end
 
 function BEAddStateByFormula:CalcStateLayerByCounterattackFormula(target, layer, formulaSubType)
-  do return self.cmdServer.GetRealCounterattack, self.cmdServer, layer, target, nil end
-  return self.cmdServer.GetRealCounterattack, self.cmdServer, layer, target, nil, formulaSubType
+  return self.cmdServer:GetRealCounterattack(layer, target, nil, formulaSubType)
 end
 
 function BEAddStateByFormula:CalcStateLayerByPowerFormula(target, layer, formulaSubType)
-  do return self.cmdServer.GetRealPower, self.cmdServer, layer, target, nil end
-  return self.cmdServer.GetRealPower, self.cmdServer, layer, target, nil, formulaSubType
+  return self.cmdServer:GetRealPower(layer, target, nil, formulaSubType)
 end
 
 function BEAddStateByFormula:CalcStateLayerByTentaclePowerFormula(target, layer, formulaSubType)
-  do return self.cmdServer.GetRealTentaclePower, self.cmdServer, layer, target, nil end
-  return self.cmdServer.GetRealTentaclePower, self.cmdServer, layer, target, nil, formulaSubType
+  return self.cmdServer:GetRealTentaclePower(layer, target, nil, formulaSubType)
 end
 
 function BEAddStateByFormula:CalcStateLayerByExhaustionFormula(target, layer, formulaSubType)
-  do return self.cmdServer.GetRealExhaustion, self.cmdServer, layer, target, nil end
-  return self.cmdServer.GetRealExhaustion, self.cmdServer, layer, target, nil, formulaSubType
+  return self.cmdServer:GetRealExhaustion(layer, target, nil, formulaSubType)
 end
 
 function BEAddStateByFormula:CalcStateLayerByFateCutFormula(target, layer, formulaSubType)
-  do return self.cmdServer.GetRealFateCut, self.cmdServer, layer, target, nil end
-  return self.cmdServer.GetRealFateCut, self.cmdServer, layer, target, nil, formulaSubType
+  return self.cmdServer:GetRealFateCut(layer, target, nil, formulaSubType)
 end
 
 function BEAddStateByFormula:CalcStateLayerByCorrosionFormula(target, layer, formulaSubType)
-  do return self.cmdServer.GetRealCorrosion, self.cmdServer, layer, target, nil end
-  return self.cmdServer.GetRealCorrosion, self.cmdServer, layer, target, nil, formulaSubType
+  return self.cmdServer:GetRealCorrosion(layer, target, nil, formulaSubType)
 end
 
 local FORMULA_SKIP_CASTER_STATE_LAYER_PER = {

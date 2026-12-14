@@ -135,8 +135,7 @@ function OneLineMapEntity:GetIdxByPos(posX, posY)
   if posY < 0 or posY > height then
     Logger.Error(string.format("OneLineMapEntity.GetIdxByPos param Error posY = %s", posY))
   end
-  do return self.model.GetIdxByPos, self.model, posX end
-  return self.model.GetIdxByPos, self.model, posX, posY
+  return self.model:GetIdxByPos(posX, posY)
 end
 
 function OneLineMapEntity:GetPosByIdx(idx)
@@ -161,8 +160,7 @@ function OneLineMapEntity:GetBgm()
     if table.contains(self.cfgData.DefaultMusic, self.mapBgmData[self.cfgData.ID].newBgm) then
       return self.mapBgmData[self.cfgData.ID].newBgm
     else
-      do return self.RandomBgm end
-      return self.RandomBgm, self, self.mapBgmData[self.cfgData.ID].newBgm, self.cfgData.ID, self.saveKey, self.mapBgmData, true
+      return self:RandomBgm()
     end
   end
   local randomBgm = self:RandomBgm()
@@ -236,18 +234,15 @@ function OneLineMapEntity:PlayAwakerVoice(voiceId)
 end
 
 function OneLineMapEntity:GetMapWidth()
-  do return self.model.GetMapWidth end
-  return self.model.GetMapWidth, self.model
+  return self.model:GetMapWidth()
 end
 
 function OneLineMapEntity:GetMapHeight()
-  do return self.model.GetMapHeight end
-  return self.model.GetMapHeight, self.model
+  return self.model:GetMapHeight()
 end
 
 function OneLineMapEntity:GetRolePos()
-  do return self.model.GetRolePos end
-  return self.model.GetRolePos, self.model
+  return self.model:GetRolePos()
 end
 
 function OneLineMapEntity:SetRolePos(x, y)
@@ -255,8 +250,7 @@ function OneLineMapEntity:SetRolePos(x, y)
 end
 
 function OneLineMapEntity:GetFieldOfView(y, level)
-  do return self.model.GetFieldOfView, self.model, y end
-  return self.model.GetFieldOfView, self.model, y, level
+  return self.model:GetFieldOfView(y, level)
 end
 
 function OneLineMapEntity:GetMapId()
@@ -264,13 +258,11 @@ function OneLineMapEntity:GetMapId()
 end
 
 function OneLineMapEntity:GetGearData()
-  do return self.model.GetGearData end
-  return self.model.GetGearData, self.model
+  return self.model:GetGearData()
 end
 
 function OneLineMapEntity:GetGearDataByPos(x, y)
-  do return self.model.GetGearDataByPos, self.model, x end
-  return self.model.GetGearDataByPos, self.model, x, y
+  return self.model:GetGearDataByPos(x, y)
 end
 
 function OneLineMapEntity:SetGearFinished(x, y)
@@ -278,18 +270,15 @@ function OneLineMapEntity:SetGearFinished(x, y)
 end
 
 function OneLineMapEntity:GetMistData()
-  do return self.model.GetMistData end
-  return self.model.GetMistData, self.model
+  return self.model:GetMistData()
 end
 
 function OneLineMapEntity:GetMaterialTid(posX, posY)
-  do return self.model.GetMaterialTid, self.model, posX end
-  return self.model.GetMaterialTid, self.model, posX, posY
+  return self.model:GetMaterialTid(posX, posY)
 end
 
 function OneLineMapEntity:GetUnitGridPath(posX, posY)
-  do return self.model.GetUnitGridPath, self.model, posX end
-  return self.model.GetUnitGridPath, self.model, posX, posY
+  return self.model:GetUnitGridPath(posX, posY)
 end
 
 local DefaultGridPath = "MUnit/MUnit_02/Grid/MUnit_Grid_M0001/MUnit_Grid_M0001.prefab"
@@ -319,7 +308,7 @@ function OneLineMapEntity:OnEnterMap()
   local effectManager = self.effectMgr
   if WorldRecoveryManager.Instance:IsRecovery() then
     effectManager:ResetAtmosphere()
-    if not UIManager.Instance:GetWindow(Urls.WorldStageMainPanel) then
+    if not WorldStageMainController.Instance:IsWorldStageMainViewOpen() then
       WorldStageManager.Instance.OpenWorldstageMainPanel(self.stageData.groupId, self.stageData.stageId)
     end
     effectManager:PlayStageEnterAnim(function()
@@ -338,8 +327,8 @@ function OneLineMapEntity:OnEnterMap()
       end
     end)
   elseif self.isShow then
-    UIManager.Instance:CloseByUrl(Urls.WorldStageMainPanel)
-    if not UIManager.Instance:GetWindow(Urls.WorldStageMainPanel) then
+    WorldStageMainController.Instance:CloseWorldStageMainView()
+    if not WorldStageMainController.Instance:IsWorldStageMainViewOpen() then
       WorldStageManager.Instance.OpenWorldstageMainPanel(self.stageData.groupId, self.stageData.stageId)
     end
     effectManager:PlayStageEnterAnim(function()
@@ -347,11 +336,11 @@ function OneLineMapEntity:OnEnterMap()
         return
       end
       UIManager.Instance:CloseByUrl(Urls.WorldStageOpeningAnim)
-      UIManager.Instance:GetWindow(Urls.WorldStageMainPanel)
+      WorldStageMainController.Instance:GetWorldStageMainWindow()
       self.binder:BindTimer(0.1, 0, nil, function()
         self:OnEnterMapFinish()
       end)
-      UIManager.Instance:Reopen(Urls.WorldStageEnterPanel)
+      UIManager.Instance:Reopen(Urls.WorldStageEnterView)
     end)
   else
     self:OnEnterMapFinish()
@@ -359,7 +348,7 @@ function OneLineMapEntity:OnEnterMap()
 end
 
 function OneLineMapEntity:OnEnterMapFinish()
-  if not UIManager.Instance:GetWindow(Urls.WorldStageMainPanel) then
+  if not WorldStageMainController.Instance:IsWorldStageMainViewOpen() then
     WorldStageManager.Instance.OpenWorldstageMainPanel(self.stageData.groupId, self.stageData.stageId)
   end
   self.onelineMgr:OnAfterEnter()
@@ -470,8 +459,7 @@ function OneLineMapEntity:GetClickState()
 end
 
 function OneLineMapEntity:GetMoveGridTime()
-  do return DT.GetConstant, "GridMoveTime" end
-  return DT.GetConstant, "GridMoveTime", 0.5
+  return DT.GetConstant("GridMoveTime", 0.5)
 end
 
 function OneLineMapEntity:GetAllTerrain()
@@ -486,8 +474,7 @@ function OneLineMapEntity:GetMistOpenTime()
 end
 
 function OneLineMapEntity:GetGridUpTime()
-  do return DT.GetConstant, "GridUpDelay" end
-  return DT.GetConstant, "GridUpDelay", 0.5
+  return DT.GetConstant("GridUpDelay", 0.5)
 end
 
 function OneLineMapEntity:GetMistOpenSpeed()

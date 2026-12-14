@@ -193,13 +193,11 @@ function OSTMusicCom:SetSelected(isSelected)
 end
 
 function OSTMusicCom:_CheckIsUnlock()
-  do return ArtCollectionModel.Instance.IsUnlock, ArtCollectionModel.Instance end
-  return ArtCollectionModel.Instance.IsUnlock, ArtCollectionModel.Instance, self.musicId
+  return ArtCollectionModel.Instance:IsUnlock(self.musicId)
 end
 
 function OSTMusicCom:_CheckIsItemUnlock()
-  do return ArtCollectionModel.Instance.IsItemUnlocked, ArtCollectionModel.Instance end
-  return ArtCollectionModel.Instance.IsItemUnlocked, ArtCollectionModel.Instance, self.musicId
+  return ArtCollectionModel.Instance:IsItemUnlocked(self.musicId)
 end
 
 function OSTMusicCom:_CheckIsAllUnlock()

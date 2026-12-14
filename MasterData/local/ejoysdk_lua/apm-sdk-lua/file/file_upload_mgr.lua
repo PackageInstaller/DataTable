@@ -25,8 +25,7 @@ function file_uploader.new(metric_name)
   assert(nil ~= support_metric_names[metric_name], "metric_name:" .. metric_name .. " is not supportted")
   file_uploaders[metric_name] = 0
   local obj = {metric_name = metric_name}
-  do return setmetatable, obj end
-  return setmetatable, obj, file_uploader, " is not supportted"
+  return setmetatable(obj, file_uploader)
 end
 
 function file_uploader:upload(file_path, extra_labels)
@@ -63,8 +62,7 @@ function file_uploader:upload(file_path, extra_labels)
 end
 
 function M.new_file_uploader(metric_name)
-  do return file_uploader.new end
-  return file_uploader.new, metric_name
+  return file_uploader.new(metric_name)
 end
 
 return M

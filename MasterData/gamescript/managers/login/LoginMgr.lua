@@ -86,6 +86,9 @@ function LoginMgr:ResetAllData()
   DailyDungeonUtils.ResetAll()
   DBGTeamDataUtils.ResetAll()
   MainCopyDataUtils.ResetAll()
+  if PermResDataUtils then
+    PermResDataUtils.ResetAll()
+  end
   MapDataUtils.ResetAll()
   PlayerDataUtils.RestAll()
   PvPSettleDataUtils.Reset()
@@ -207,6 +210,9 @@ function LoginMgr:_OnLoginSuccess(data, errCode)
     MobileFileDataManager.Instance:OnSaveCommInfo()
     self.model:SetGameServerNode(serverNode)
   end
+  if LoginAccountListController and LoginAccountListController.Instance:IsFeatureEnabled() then
+    LoginAccountListController.Instance:RecordLocalAfterLoginSuccess()
+  end
   Logger.Info("#[LoginRequest] User用户ID:%s ServerId:%s", DataCenter.playerData.DRole.uid, data.playerProfile.serverId)
   ReconnectMgr.Instance:Enable()
   GameTimeEventManager.Instance:Enable()
@@ -216,6 +222,7 @@ function LoginMgr:_OnLoginSuccess(data, errCode)
   MobileFileDataManager.Instance:OpenPlayerFile(self.model.serverId, self:GetAccount())
   EventMgr.Instance.OnOpenPlayerLocalFile:Dispatch()
   GameEssentialDataRequestor.Instance:Start()
+  GmVersionDataUtils.ResetVersionCheck()
 end
 
 function LoginMgr:EnterGame()
@@ -373,13 +380,11 @@ function LoginMgr:_RequestSdkFuncByCo(requestFunc, sdkFuncListener, ...)
   requestFunc(...)
   ReportStepLog("RequestSdkFunc_End", string.format("request sdk func, co:%s, result:%s", tostring(co), table.tostring(result)))
   if result then
-    do return table.unpack end
-    return table.unpack, result, string.format("request sdk func, co:%s, result:%s", tostring(co), table.tostring(result))
+    return table.unpack(result)
   end
   ReportStepLog("ReadyToYeild", string.format("request sdk func, co:%s", tostring(co)))
   waiting = true
-  do return end
-  return Coroutine.Yield, "ReadyToYeild", string.format("request sdk func, co:%s", tostring(co))
+  return Coroutine.Yield()
 end
 
 function LoginMgr:_LoginPlatform()
@@ -791,6 +796,7 @@ end
 function LoginMgr:Logout()
   self:SetExistHistoryLogin(false)
   WaitingView.Instance:Hide(self, WaitingView.Flag_Logining)
+  GmVersionDataUtils.StopVersionCheck()
   SdkMgr.Instance:DelegateEventOnce(SdkFuncListener.Logout, System.fn(self, self._OnLogout))
   SdkMgr.Instance:Logout()
 end
@@ -901,8 +907,7 @@ function LoginMgr:_LoginServer(conn, token, uid)
         if not ret then
           return ret, conn
         end
-        do return self._LoginServer, self, newConn, token end
-        return self._LoginServer, self, newConn, token, data.uid, Alert.Show, tipsId, nil, nil, nil, desc, LT.Textf("TimeFormatYMDHm", y, m, d, h, M)
+        return self:_LoginServer(newConn, token, data.uid)
       end
       self.model:SetIsLogin(true)
       if data and data.uid and data.address then
@@ -911,8 +916,7 @@ function LoginMgr:_LoginServer(conn, token, uid)
         if not ret then
           return ret, conn
         end
-        do return self._LoginServer, self, newConn, token end
-        return self._LoginServer, self, newConn, token, data.uid, Alert.Show, tipsId, nil, nil, nil, desc, LT.Textf("TimeFormatYMDHm", y, m, d, h, M)
+        return self:_LoginServer(newConn, token, data.uid)
       else
         ErrorMsg.ShowErrCodeTips(errCode, data)
       end
@@ -980,8 +984,7 @@ function LoginMgr:_ChooseServer(playerServerList, serverList)
     return true
   end
   local notCrowdedServerInfo = self:_GetNotCrowdedServerInfo(serverList)
-  do return self._SetChooseServerInfo, self end
-  return self._SetChooseServerInfo, self, notCrowdedServerInfo, ipairs(serverList)
+  return self:_SetChooseServerInfo(notCrowdedServerInfo)
 end
 
 function LoginMgr:_GetNotCrowdedServerInfo(serverList)

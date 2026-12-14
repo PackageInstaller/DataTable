@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:İleri Yankı>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "Oynadıktan sonra tüm düşmanların [Arg1] puan Geçici <PowerIconKeywords:Güç> kaybetmesini sağlar."
+    Text = "Oynadıktan sonra tüm düşmanların [Arg1] puan Geçici <ExhaustionIconKeywords:Güç> kaybetmesini sağlar."
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:Tükenme>"
@@ -57,7 +57,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Hükümranlık>"
   },
   EnchantConfig_18177_Desc = {
-    Text = "[Arg1] kart çek."
+    Text = "Oynandığında, [Arg1] kart çek."
   },
   EnchantConfig_18177_Name = {
     Text = "<OrangeQuality:İleri Ustalık>"
@@ -75,7 +75,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Gelişmiş Kaba Güç>"
   },
   EnchantConfig_18180_Desc = {
-    Text = "Oynandığında, kendi Uyanan’ının Aliemus’unu <Energy:[Arg1]> artır."
+    Text = "Oynandığında, kendi Uyanan’ının Aliemus’unu [Arg1] artır."
   },
   EnchantConfig_18180_Name = {
     Text = "<OrangeQuality:Gelişmiş Çılgınlık>"
@@ -99,7 +99,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Savunmasız>"
   },
   EnchantConfig_18184_Desc = {
-    Text = "Oynandığında, <Block:[Arg1]> Karakter Kalkanı kazan."
+    Text = "Oynandığında, [Arg1] Karakter Kalkanı kazan."
   },
   EnchantConfig_18184_Name = {
     Text = "<OrangeQuality:Gelişmiş Demir Kale>"
@@ -123,7 +123,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Gelişmiş Patlama>"
   },
   EnchantConfig_18188_Desc = {
-    Text = "[Arg1] kart çek."
+    Text = "Oynandığında, [Arg1] kart çek."
   },
   EnchantConfig_18188_Name = {
     Text = "<WhiteQuality:Ustalık>"
@@ -153,7 +153,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Zayıflık>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "Oynadıktan sonra tüm düşmanların [Arg1] puan Geçici <PowerIconKeywords:Güç> kaybetmesini sağlar."
+    Text = "Oynadıktan sonra tüm düşmanların [Arg1] puan Geçici <ExhaustionIconKeywords:Güç> kaybetmesini sağlar."
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:Gelişmiş Tükenme>"
@@ -171,7 +171,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Kaba Güç>"
   },
   EnchantConfig_18196_Desc = {
-    Text = "Oynandığında, <Block:[Arg1]> Karakter Kalkanı kazan."
+    Text = "Oynandığında, [Arg1] Karakter Kalkanı kazan."
   },
   EnchantConfig_18196_Name = {
     Text = "<WhiteQuality:Burç>"
@@ -183,7 +183,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Gelişmiş Hesaplama>"
   },
   EnchantConfig_18198_Desc = {
-    Text = "Oynandığında, diğer tüm Uyananların Aliemus’unu <Energy:[Arg1]> artır."
+    Text = "Oynandığında, diğer tüm Uyananların Aliemus’unu [Arg1] artır."
   },
   EnchantConfig_18198_Name = {
     Text = "<OrangeQuality:İleri Kataliz>"
@@ -201,7 +201,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Yankı>"
   },
   EnchantConfig_18201_Desc = {
-    Text = "Oynandığında, kendi Uyanan’ının Aliemus’unu <Energy:[Arg1]> artır."
+    Text = "Oynandığında, kendi Uyanan’ının Aliemus’unu [Arg1] artır."
   },
   EnchantConfig_18201_Name = {
     Text = "<WhiteQuality:Çılgınlık>"
@@ -213,7 +213,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Patlama>"
   },
   EnchantConfig_18203_Desc = {
-    Text = "Oynandığında, diğer tüm Uyananların Aliemus’unu <Energy:[Arg1]> artır."
+    Text = "Oynandığında, diğer tüm Uyananların Aliemus’unu [Arg1] artır."
   },
   EnchantConfig_18203_Name = {
     Text = "<WhiteQuality:Katalizör>"
@@ -243,7 +243,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Doğuş>"
   },
   EnchantConfig_59530_Desc = {
-    Text = "Kullanıldığında, eldeki bu Uyanışçıya ait olmayan tüm kartları at. 5 Komut dışı kart kazan. Savaş başına bir kez etkisini gösterir."
+    Text = "Kullanıldığında, eldeki bu Uyandırıcıya ait olmayan tüm kartları at. 5 Uyandırıcı olmayan rastgele kart kazan. Savaş başına bir kez etkisini gösterir."
   },
   EnchantConfig_59530_Name = {
     Text = "<OrangeQuality:Lex Volis>"
@@ -261,7 +261,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Lex Genis>"
   },
   EnchantConfig_67415_Desc = {
-    Text = "Kullanıldığında, eldeki bu Uyanışçıya ait olmayan tüm kartları at. 5 Komut dışı kart kazan. Savaş başına bir kez etkisini gösterir."
+    Text = "Kullanıldığında, eldeki bu Uyandırıcıya ait olmayan tüm kartları at. 5 Uyandırıcı olmayan rastgele kart kazan. Savaş başına bir kez etkisini gösterir."
   },
   EnchantConfig_67415_Name = {
     Text = "<RedQuality:İleri Lex Volis>"

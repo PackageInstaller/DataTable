@@ -323,8 +323,7 @@ end
 function M.static_is_file_exists(res_path)
   local ejoy_res_parent_dir = M.static_get_app_ext_file_dir()
   local abs_using_ns_cfg_path = ejoy_res_parent_dir .. "/" .. res_path
-  do return EHR.is_file_exists end
-  return EHR.is_file_exists, abs_using_ns_cfg_path
+  return EHR.is_file_exists(abs_using_ns_cfg_path)
 end
 
 function M.static_get_res_path(namespace, res_key)
@@ -395,8 +394,7 @@ end
 function M.static_get_using_res_file_list(game_apply_dest_path)
   local LOCAL_FILE_LIST = require("ejoysdk_lua.res.model.res_src.ejoy_local_file_list")
   local local_file_list = LOCAL_FILE_LIST.static_get_file_list(game_apply_dest_path, false)
-  do return local_file_list.get_file_list end
-  return local_file_list.get_file_list, local_file_list
+  return local_file_list:get_file_list()
 end
 
 function M.static_update_using_res_file_list(game_apply_dest_path, file_list)

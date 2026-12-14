@@ -278,6 +278,10 @@ local Text_PanelText = readonly({
   PanelText_UI_Alchemy_Popup_Suit_Item1_Text_C_Not_Content = {Text = "Nichtig"},
   PanelText_UI_Announcement_Item_Title_Text_New_Info_Content = {Text = "Neu"},
   PanelText_UI_Awaker_Button_Addition_Text_C_Tips_Content = {Text = "Bonus"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {Text = "Auswahl"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Using_Content = {
+    Text = "In Verwendung"
+  },
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {
     Text = "Eigenschaften"
   },
@@ -440,6 +444,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {
     Text = "Eigenschaften"
   },
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "Karten-Kosmetik"
+  },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
     Text = "Maximallevel erreicht"
   },
@@ -545,6 +552,9 @@ local Text_PanelText = readonly({
     Text = "Transkription"
   },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {Text = "Aufstieg"},
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "Empf. Werte"
+  },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "Bündnis Details"
   },
@@ -552,6 +562,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Voice_Text_C_Battle_Select_Content = {Text = "Kampf"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Normal_Content = {Text = "Alltag"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Select_Content = {Text = "Alltag"},
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "Audio herunterladen"
+  },
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Normal_Content = {
     Text = "Phasenduell"
   },
@@ -741,13 +754,16 @@ Zweite Rad des Schicksals freischalten]]
     Text = "Schau dich woanders um"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "Bündnisse, die von anderen Erweckern ausgerüstet oder in Aufstellungen/Plänen/Unterstützung vorhanden sind, wurden automatisch entfernt"
+    Text = "Ausgerüstete Bündnisse oder Bündnisse in Aufstellungen/Plänen/Unterstützung werden beim Binden automatisch entfernt."
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "Fesselung des folgenden Bündnisses bestätigen?"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "Bindungsänderung bestätigen"
+  },
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "Karten-Kosmetik"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {
     Text = "Erforderlich"
@@ -1016,10 +1032,10 @@ Zweite Rad des Schicksals freischalten]]
     Text = "Verstärkung"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Max_High_Content = {
-    Text = "Level Up bis Max"
+    Text = "Auf maximalen Level aufsteigen"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Max_Normal_Content = {
-    Text = "Level Up bis Max"
+    Text = "Auf maximalen Level aufsteigen"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Name_3_Content = {Text = "Aufstieg"},
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Title_Content = {Text = "Level"},
@@ -1369,6 +1385,22 @@ Zweite Rad des Schicksals freischalten]]
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Screening_Content = {
     Text = "Heute keine weiteren Erinnerungen"
   },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {Text = "Schwierig"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content = {Text = "Normal"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {
+    Text = "Ein-Klick-Abholung"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "Level-Erfolge"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {Text = "Schwierig"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content = {Text = "Normal"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {
+    Text = "Ein-Klick-Abholung"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "Kumulative Belohnungen"
+  },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Bright_Content = {Text = "Gebet"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Content = {Text = "Gebet"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Begone_Content = {
@@ -1428,9 +1460,11 @@ Zweite Rad des Schicksals freischalten]]
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
     Text = "Belohnungsvorschau"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {Text = "Schwierig"},
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {
     Text = "Aufzeichnung"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content = {Text = "Normal"},
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {
     Text = "Ein-Klick-Abholung"
   },
@@ -1441,7 +1475,7 @@ Zweite Rad des Schicksals freischalten]]
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Difficulty_Content = {Text = "Schwierig"},
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Nightmare_Content = {Text = "Albtraum"},
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Remember_Content = {Text = "Erinnerung"},
-  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "Einfach"},
+  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "Normal"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {
     Text = "Nicht erreicht"
   },
@@ -1460,7 +1494,10 @@ Zweite Rad des Schicksals freischalten]]
   },
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Expect_Content = {Text = "Demnächst"},
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
-    Text = "Vollständig"
+    Text = "Fortschritt"
+  },
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {
+    Text = "Schwierig-Fortschritt"
   },
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Chaoter_Content = {
     Text = "Traumansicht"
@@ -1775,7 +1812,7 @@ Zweite Rad des Schicksals freischalten]]
     Text = "In Verwendung"
   },
   PanelText_UI_Common_Item_WuPin_Type2_Text_C_Full_Content = {
-    Text = "Die Aufstieg ist voll"
+    Text = "Erleuchten voll"
   },
   PanelText_UI_Common_Item_WuPin_Type2_Text_C_Tab_Double_Content = {Text = "Doppelt"},
   PanelText_UI_Common_Item_WuPin_Type2_Text_C_Tab_Nor_Content = {
@@ -1803,6 +1840,16 @@ Zweite Rad des Schicksals freischalten]]
   },
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "Gegenstandsverwendung bestätigen"
+  },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Cancel_Content = {Text = "Beenden"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {
+    Text = "Bestätigen"
+  },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "Ressourcendownload"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "Ressourcendownload"
   },
   PanelText_UI_Common_Popup_Tip_01_Text_C_Screening_Content = {
     Text = "Heute keine weiteren Hinweise"
@@ -1855,8 +1902,17 @@ Zweite Rad des Schicksals freischalten]]
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
     Text = "Nach oben und unten wischen, um mehr Belohnungen zu sehen"
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "Fähigkeitsbeschreibung"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {
+    Text = "Zum Erwachen"
+  },
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {
     Text = "Zur Bewertung"
+  },
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "Konto verbinden"
   },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "Besonderer Dank"
@@ -1994,7 +2050,7 @@ Zweite Rad des Schicksals freischalten]]
   PanelText_UI_Dungeons_Panel_CopyStatistics_Text_C_All_Content = {Text = "Alles"},
   PanelText_UI_Dungeons_Panel_CopyStatistics_Text_C_Awaker_Content = {Text = "Einsatz"},
   PanelText_UI_Dungeons_Panel_CopyStatistics_Text_C_BattleStatistics_Content = {
-    Text = "Kampfstatistike"
+    Text = "Kampfstatistik"
   },
   PanelText_UI_Dungeons_Panel_CopyStatistics_Text_C_Damage_Content = {
     Text = "Verursacht Schaden"
@@ -2250,6 +2306,12 @@ Zweite Rad des Schicksals freischalten]]
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "Aufgabenbelohnung"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {
+    Text = "Gefolgte Rangliste"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {
+    Text = "Gefolgte Rangliste"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Info_Content = {
     Text = "Hüter-Informationen"
   },
@@ -2262,6 +2324,12 @@ Zweite Rad des Schicksals freischalten]]
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Rank_Content = {Text = "Rang"},
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {
     Text = "Wiedergabe der Aufzeichnungen"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "Saisonrangliste"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "Saisonrangliste"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {
     Text = "Trainingspunkte"
@@ -2304,6 +2372,12 @@ Zweite Rad des Schicksals freischalten]]
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {
     Text = "Rangbereich"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {
+    Text = "Gefolgte Rangliste"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {
+    Text = "Gefolgte Rangliste"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "Aktuelle Belohnung"
@@ -2375,6 +2449,12 @@ Zweite Rad des Schicksals freischalten]]
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {
     Text = "Rangbereich"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {
+    Text = "Gefolgte Rangliste"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {
+    Text = "Gefolgte Rangliste"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
     Text = "Ermittlungstitel"
@@ -2453,7 +2533,7 @@ Zweite Rad des Schicksals freischalten]]
     Text = "Arithmetica"
   },
   PanelText_UI_Dungeons_Tip_AwakerFavor_Text_C_Extra_Content = {
-    Text = "Zusätzlicher Bonus"
+    Text = "Zusatzbonus"
   },
   PanelText_UI_Dungeons_Tip_AwakerFavor_Text_C_KeeperSkill_Content = {Text = "Keyflare"},
   PanelText_UI_Dungeons_Tip_AwakerFavor_Text_C_Manual_Content = {
@@ -2474,6 +2554,12 @@ Zweite Rad des Schicksals freischalten]]
   },
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "Sterne in diesem Level erreicht"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "Sternebewertung in diesem Level erreicht"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {
+    Text = "Nicht erreicht"
   },
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {
     Text = "Nicht erreicht"
@@ -2607,13 +2693,13 @@ Zweite Rad des Schicksals freischalten]]
     Text = "Level-Schöpfungen"
   },
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_Extra_Content = {
-    Text = "Extra Pass Aufstellung"
+    Text = "Zusätzliche Aufstellung für den Abschluss"
   },
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_Integral_Content = {
     Text = "Abschlusspunkte"
   },
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_LineUp_Content = {
-    Text = "Teamzusammensetzung zum Räumen"
+    Text = "Abschluss von Aufstellung"
   },
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_Monster_Content = {
     Text = "Monstervorschau"
@@ -3016,7 +3102,7 @@ Zweite Rad des Schicksals freischalten]]
     Text = "Sommerlanges Fest"
   },
   PanelText_UI_Event_Activity_SummonBenefits_Text_C_Summon_Content = {
-    Text = "Kostenlose Beschwörung"
+    Text = "Kostenloses Beschwören"
   },
   PanelText_UI_Event_Activity_Thing_Item_Text_C_Sold_Out_Content = {
     Text = "Bereits ausverkauft"
@@ -3372,7 +3458,7 @@ Zweite Rad des Schicksals freischalten]]
     Text = "Requiem der Sternen"
   },
   PanelText_UI_Events_Panel_2ndAnnivWorldBoss_Text_C_ProgressTitle_Content = {
-    Text = "Welt Tötungsfortschritt"
+    Text = "Fortschritt zum Töten in der Welt"
   },
   PanelText_UI_Events_Panel_ActivityPassport_Text_C_OneKey_Content = {
     Text = "Ein-Klick-Abholung"
@@ -3729,6 +3815,34 @@ Zweite Rad des Schicksals freischalten]]
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "Aktionsbeschreibung"
   },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = "Man sagt, nur wer reinsten Herzens ist, kann den goldenen Gral finden.\nIn Dunkelheit gehüllt, flüstert der Magier aus den Schatten:\n„Stürme in die Herden und durchbohre die Augen der Windmühlenriesen. Los, geh weiter.“\nEine Pilgerfahrt ohne verheißenes Ende, geboren aus vollkommener Verzweiflung und Ungerechtigkeit. Blut, Feuer und Wehklagen breiten sich in seiner Spur aus und ziehen sich bis in weite Ferne."
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {Text = "Resonanz"},
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "Suche nach dem Gral"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "Spielmodus zeitlich begrenzt geöffnet"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "Suche nach dem Gral"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "Eingeschränkter freier Zugang"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "Bewusstseinsdrift"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "Erreichungsbelohnung"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "Krämerbündel"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "Sollte Ruhm verblassen"
+  },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = "Donnerklang, ertönt an der Spitze seines Stabs.\nTauche in den langen Traum ein, bis zum letzten Akt der Zerstörung"
   },
@@ -4062,7 +4176,7 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
     Text = "Ruf von Mosk"
   },
   PanelText_UI_Events_Panel_Mouchette_StageGroup_Text_C_Introduction_Content = {
-    Text = "Eines Tages bemerkst du plötzlich, dass du anders geworden bist. \n Niemand bemerkt dies, denn du zeigst weiterhin dasselbe Verhalten und hast dasselbe schöne Aussehen. \n Aber du weißt sehr gut, dass das einst strahlend rote Herz jetzt von einer Maske aus Nebel bedeckt ist. \n \"Wenn ich weiter so tun kann, bin ich dann immer noch derselbe wie früher?\" \n Glücklicherweise bleibt diese Frage nicht länger als eine Sekunde in deinem Kopf; schließlich weiß vor dem Abnehmen der Maske niemand, was du wirklich denkst. \n \"Dann lass uns aufbrechen~\""
+    Text = "Eines Tages bemerkst du plötzlich, dass du dich verändert hast. \n Niemand hat es bemerkt, denn du verhältst dich gleich, hast das gleiche anmutige Aussehen. \n Aber du weißt genau, dass dein einst knallrotes Herz nun von einer Maske aus Nebel überzogen ist. \n „Wenn ich mich weiterhin tarnen kann, bin ich dann immer noch der, der ich früher war?\" \n Glücklicherweise blieb diese Frage nicht länger als eine Sekunde in deinem Kopf, denn bevor die Maske abgenommen wird, kennt niemand deine wahren Gedanken. \n „Dann lass uns aufbrechen~\""
   },
   PanelText_UI_Events_Panel_Mouchette_StageGroup_Text_C_Resonance_Content = {Text = "Resonanz"},
   PanelText_UI_Events_Panel_Mouchette_StageGroup_Text_C_Title_Content = {
@@ -4899,6 +5013,30 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "Mehrfachheilung·Replik"
   },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = "Nehmt Platz, liebe Freunde – der Blutmond ruft. Er kündigt ein lautloses Gemetzel an, einen stummen Untergang."
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {Text = "Resonanz"},
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {Text = "Krimiabend"},
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "Spielmodus zeitlich begrenzt geöffnet"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {Text = "Krimiabend"},
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "Eingeschränkter freier Zugang"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "Bewusstseinsdrift"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "Erreichungsbelohnung"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {
+    Text = "Brodelnder Kessel"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "Und dann gab es keines mehr"
+  },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = "Isalaou, die Stadt im See, soll der Geburtsort von Wanda sein. \nDiesmal wirst du durch die Tür der Träume schreiten und dort die alte Türme voller Glockenzungen erreichen"
   },
@@ -4955,7 +5093,9 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_Events_Panel_WorldBoss_Text_C_ProgressTitle_Content = {
     Text = "Gemeinsame Ursprüngliche Schlacht - Fortschritt"
   },
-  PanelText_UI_Events_Panel_WorldBoss_Text_C_Rank_Content = {Text = "Rangliste"},
+  PanelText_UI_Events_Panel_WorldBoss_Text_C_Rank_Content = {
+    Text = "Verdienstverzeichnis"
+  },
   PanelText_UI_Events_Panel_WorldBoss_Text_C_Record_Content = {
     Text = "Sondereinsatzdokument"
   },
@@ -4963,16 +5103,16 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
     Text = "Entscheidung: Urschatten"
   },
   PanelText_UI_Events_Panel_Xu_StageGroup_Text_C_Introduction_Content = {
-    Text = "Aus Liebe entsteht Groll, aus Groll entsteht Hass, dick, anhaltend und düster...\nDer Himmel antwortet nicht auf deine Bitten, und es gibt keinen Ausweg unter der Erde, daher antwortet das Lachen, das im nächtlichen Dunst verborgen ist, deinem Ruf, und du musst keinen Preis zahlen. \nSieh sie an, gehorche ihr, verschmelze mit ihr, werde sie."
+    Text = "Aus Liebe entsteht Groll, aus Groll entsteht Hass, klebrig, verbunden, düster...\n Der Himmel antwortet nicht auf dein Flehen, der Boden bietet keinen Ausweg, und so antwortet das Lachen, das im Nebel der Nacht verborgen ist, deinem Ruf, ohne dass du einen Preis zahlen musst. \n Schau sie an, folge ihr, verschmelze mit ihr, werde sie."
   },
   PanelText_UI_Events_Panel_Xu_StageGroup_Text_C_Title_Content = {
-    Text = "Obsidian-Matriarchin"
+    Text = "Xuan-Nü ohne Form"
   },
   PanelText_UI_Events_Panel_Xu_Text_C_ChallengeTip_Content = {
     Text = "Spielmodus zeitlich begrenzt geöffnet"
   },
   PanelText_UI_Events_Panel_Xu_Text_C_Challenge_Content = {
-    Text = "Obsidian-Matriarchin"
+    Text = "Xuan-Nü ohne Form"
   },
   PanelText_UI_Events_Panel_Xu_Text_C_RecordTip_Content = {
     Text = "Eingeschränkter freier Zugang"
@@ -4984,10 +5124,10 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
     Text = "Erreichungsbelohnung"
   },
   PanelText_UI_Events_Panel_Xu_Text_C_Shop_Content = {
-    Text = "Verlassene Opfergabe"
+    Text = "Verlassene Wildhaus"
   },
   PanelText_UI_Events_Panel_Xu_Text_C_Topic_Content = {
-    Text = "Huangpu Flüstern"
+    Text = "Nachrichten aus Haicheng"
   },
   PanelText_UI_Events_Popup_ClotherLotteryRate_Text_C_Awards_Content = {Text = "Belohnung"},
   PanelText_UI_Events_Popup_ClotherLotteryRate_Text_C_CurRate_Content = {
@@ -5056,7 +5196,9 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   },
   PanelText_UI_Events_Popup_WorldBossRank_Text_C_Rank_Assist_Content = {Text = "Rang"},
   PanelText_UI_Events_Popup_WorldBossRank_Text_C_Rank_Kill_Content = {Text = "Rang"},
-  PanelText_UI_Events_Popup_WorldBossRank_Text_C_Title_Content = {Text = "Rangliste"},
+  PanelText_UI_Events_Popup_WorldBossRank_Text_C_Title_Content = {
+    Text = "Verdienstverzeichnis"
+  },
   PanelText_UI_Events_RAID_StageGroup_Text_C_Introduction_Content = {
     Text = "Schwarz, schwarz, schwarz...\nDie pechschwarzen Monster kreischen, brüllen und tanzen wild, strömen wie eine Flut auf dich zu.\n„Pfft—\"\n„Dieses hier hatte kaum Silber. Denk daran, nächstes Mal mehr mitzubringen.\""
   },
@@ -5081,6 +5223,9 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
     Text = "Erwachte Beschreibung"
   },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {
+    Text = "Verbleibend"
+  },
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "Materialien bereit"
   },
@@ -5103,18 +5248,60 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Choose_Content = {
     Text = "Zum Auswählen klicken"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content = {
+    Text = "Allgemeine Materialien"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {Text = "Details"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "Nicht austauschbar"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {Text = "Talent"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "Materialien bereit"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "Level-Aufwertungsmaterialien"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {Text = "Level"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content = {
+    Text = "Materialien"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_More_Content = {Text = "Mehr"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "Noch keine Empfehlungen"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
     Text = "Einen Erweckten Körper auswählen"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "Wechsle zu einem anderen Erwecker, um ihn anzusehen"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "Wechsle zu einem anderen Erwecker, um ihn anzusehen"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "Empf. Teams"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "Empf. Bündnis"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {Text = "Empf. WoD"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {Text = "Übersicht"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content = {
+    Text = "Fähigkeitsmaterial"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Skill_Content = {Text = "Fähigkeit"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Talent_Content = {Text = "Talent"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Time_Content = {
     Text = "Schau dich woanders um"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "Bündnis-Fessel"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "Empf. Bündnis"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {Text = "Empf. WoD"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {Text = "Gehe zu"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_DailyChallenge_Content = {Text = "Gehe zu"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Pvp_Content = {Text = "Gehe zu"},
@@ -5157,7 +5344,26 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
     Text = "Phasenduell – Wahlmodus"
   },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content = {Text = "Alles"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {Text = "Begrenzt"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {Text = "Permanente"},
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "Tägliche Übungen"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {
+    Text = "Ein-Klick-Abholung"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "Wöchentliche Prüfung"
+  },
   PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {Text = "Gehe zu"},
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {Text = "Archiviert"},
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "Verbleibende Belohnungen aus nicht abgeschlossenen Inhalten"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {
+    Text = "Ermittlungseinsatz"
+  },
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {Text = "Gehe zu"},
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_ItemsPreview_Content = {
     Text = "Vorschau verbleibender Ressourcen"
@@ -5429,7 +5635,9 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
     Text = "Bereits abgeschlossen"
   },
   PanelText_UI_Main_Panel_1_Text_C_GamePassport_Content = {Text = "Archiv"},
-  PanelText_UI_Main_Panel_1_Text_C_Lesson_Content = {Text = "Lehrplan"},
+  PanelText_UI_Main_Panel_1_Text_C_Lesson_Content = {
+    Text = "Themenprotokoll"
+  },
   PanelText_UI_Main_Panel_1_Text_C_Main_Content = {Text = "Ermittlung"},
   PanelText_UI_Main_Panel_1_Text_C_Mission_Content = {Text = "Handbuch"},
   PanelText_UI_Main_Panel_1_Text_C_Pvp_Content = {Text = "Traphase\n"},
@@ -5527,10 +5735,16 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
     Text = "Erwachenskörper-Position ändern"
   },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "Zuschauen beenden"
+  },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_My_Content = {Text = "Bereit!"},
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_Other_Content = {Text = "Bereit!"},
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {
     Text = "Ausgewählt"
+  },
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "Zuschauen beenden"
   },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "Bitte wählen Sie Ihre Belohnung"
@@ -5547,7 +5761,9 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_Passport_Instructions_Text_C_Remainder_Content = {
     Text = "Verbleibende Zeit dieser Periode"
   },
-  PanelText_UI_Passport_Instructions_Text_C_Title_Content = {Text = "Lehrplan"},
+  PanelText_UI_Passport_Instructions_Text_C_Title_Content = {
+    Text = "Themenprotokoll"
+  },
   PanelText_UI_Passport_Money_Item_New_Text_C_Additional_Content = {
     Text = "Sofort freischalten"
   },
@@ -5574,7 +5790,7 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
     Text = "Tägliche Aufgaben\nBelohnungen ×3"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
-    Text = "Kampfrunde\nRückverfolgung"
+    Text = "Kampfrunde\nUnbegrenztes Rückgängigmachen"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = "Phasenduell\n Voller Kartenspaß"
@@ -5638,7 +5854,9 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
     Text = "Inhalt aller aktuellen fortgeschrittenen Themen"
   },
   PanelText_UI_Passport_Panel_Main_New_Text_C_Mail_Content = {Text = "Regeln"},
-  PanelText_UI_Passport_Panel_Main_New_Text_C_Title_Content = {Text = "Lehrplan"},
+  PanelText_UI_Passport_Panel_Main_New_Text_C_Title_Content = {
+    Text = "Themenprotokoll"
+  },
   PanelText_UI_Passport_Panel_Main_Text_C_Experience_Content = {
     Text = "Aufgabenerfahrung"
   },
@@ -5655,7 +5873,9 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_Passport_Panel_Main_Text_C_Online_Content = {
     Text = "Wöchentliches Erfahrungslimit"
   },
-  PanelText_UI_Passport_Panel_Main_Text_C_Title_Content = {Text = "Lehrplan"},
+  PanelText_UI_Passport_Panel_Main_Text_C_Title_Content = {
+    Text = "Themenprotokoll"
+  },
   PanelText_UI_Passport_Popup_Player_LevelUp_Text_C_Title_Content = {
     Text = "Aufgabenlevel erhöht"
   },
@@ -5807,6 +6027,7 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_Pvp_Item_Role_Text_C_Decks_Content = {Text = "Kartendeck"},
   PanelText_UI_Pvp_Item_Role_Text_C_Maniac_Content = {Text = "Aliemus"},
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {Text = "Siege"},
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {Text = "Zuschauen"},
   PanelText_UI_Pvp_Panel_Battle_Text_High_Content = {Text = "Ergeben"},
   PanelText_UI_Pvp_Panel_Collection_Comment_Text_C_NoTask_Content = {
     Text = "Keine Kommentare"
@@ -5884,6 +6105,9 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
     Text = "Kann durch bestimmte Wege erhalten werden"
   },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "Zuschauer zulassen"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {
     Text = "Siegesbelohnung"
   },
@@ -5935,6 +6159,7 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_RotationMode_Score_Content = {Text = "Punkte"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {Text = "Regeln"},
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {Text = "Zuschauer"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Speed_Content = {
     Text = "Geschwindigkeit zuerst"
   },
@@ -6035,6 +6260,36 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   },
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "Siegesserien-Bonus"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "Gesamttrend"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {Text = "Nachricht"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {
+    Text = "Keine Aufzeichnungen"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "Trend im Vorgruppierungsmodus"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content = {Text = "Rang"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "Trend im Wahlmodus"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {Text = "Regeln"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "*Gibt an, dass die Stichprobengröße für diesen Eintrag in mindestens einer der letzten 4 Wochen gering war. Die Daten könnten instabil sein; mit Vorsicht verwenden."
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "Aktuelle Auswahlrate"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "Historische Auswahlrate"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "Aktuelle Siegesrate"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "Historische Siegesrate"
   },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {Text = "Erwachen"},
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Use_Content = {
@@ -6148,6 +6403,19 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {
     Text = "Schlacht gewonnen"
   },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {Text = "Zuschauen"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {
+    Text = "Keine Daten vorhanden"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content = {
+    Text = "Schau dich woanders um"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content = {
+    Text = "Aktualisieren"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {
+    Text = "Phasenduell"
+  },
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "Höchste historische Punktzahl im Spiel:"
   },
@@ -6169,6 +6437,12 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {
     Text = "Rangbelohnung"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {
+    Text = "Gefolgte Rangliste"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {
+    Text = "Gefolgte Rangliste"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {Text = "Belohnung"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Big_Content = {
     Text = "Hüter-Informationen"
@@ -6181,13 +6455,10 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Grade_Content = {Text = "Rang"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content = {
-    Text = "Gewinne in dieser Saison ein Spiel, um am Ende der Saison eine Belohnung zu erhalten."
+    Text = "Gewinne in dieser Saison ein Spiel, um am Ende der Saison Belohnungen zu erhalten"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {
     Text = "Keine Aufzeichnungen"
-  },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "Nimm in dieser Saison an einem Spiel teil, um in die „Saisonrangliste\" zu kommen."
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {
     Text = "Phasenduell"
@@ -6206,6 +6477,9 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "Schachtitel"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "Nimm in dieser Saison an einem Match teil, um in die saisonale Rangliste aufgenommen zu werden"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_Time_Content = {
     Text = "Schau dich woanders um"
@@ -6261,6 +6535,9 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "Schnelle Teamaufstellung"
   },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {
+    Text = "Alle entfernen"
+  },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {Text = "Kopieren"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Done_Content = {
     Text = "Folgt mir bereits"
@@ -6275,6 +6552,13 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_Pvp_Tip_Comment_Text_C_Save_Content = {Text = "Löschen"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "Kommentar Details"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content = {Text = "Abbrechen"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {
+    Text = "Bestätigen"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {
+    Text = "Zug auswählen"
   },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {
     Text = "Zusätzlich geschenkt"
@@ -6302,13 +6586,15 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   PanelText_UI_Recharge_Exchange_Tips_Text_C_illustrate_Content = {
     Text = "Spielregeln"
   },
-  PanelText_UI_Recharge_Instructions_Text_C_Title_Content = {Text = "Lehrplan"},
+  PanelText_UI_Recharge_Instructions_Text_C_Title_Content = {
+    Text = "Themenprotokoll"
+  },
   PanelText_UI_Recharge_Instructions_Text_Name_Content = {Text = "Gehe zu"},
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Cost_Tips_Content = {
     Text = "Gesamtverbrauch"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "Du kannst unnötige Gegenstände entfernen"
+    Text = "Wähle Gegenstände zum Kauf aus."
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "Kauf bestätigen"
@@ -6373,7 +6659,7 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
     Text = "Kundendienst kontaktieren"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "*Insgesamt 300 Silberkernkristalle + 3000 Silberkerne erhältlich"
+    Text = "*Insgesamt 6,300 Silberkerne erhältlich!"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "Heute abgeholt"
@@ -6449,7 +6735,7 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
     Text = "Scheidenversorgung"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "*Insgesamt 300 + 6000 Silber erhältlich!"
+    Text = "*Insgesamt 6,300 Silberkerne erhältlich!"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {
     Text = "Misaq-Geschäft"
@@ -6911,7 +7197,7 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
     Text = "Keine Unterstützungs-Erweckten"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content = {
-    Text = "Mit den Kampfunterstützungen der gegenseitig befreundeten Geheimnisträger in den Kampf ziehen"
+    Text = "Du kannst die Erwecker von gegenseitigen Freunden ausleihen."
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Title_Content = {
     Text = "Wähle Unterstützung"
@@ -7094,7 +7380,7 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
   },
   PanelText_UI_Summon_Btn_Realms_Text_C_Name_Content = {Text = "Wählen"},
   PanelText_UI_Summon_Item_OptionalLimit_Text_C_Full_Content = {
-    Text = "Die Aufstieg ist voll"
+    Text = "Erleuchten voll"
   },
   PanelText_UI_Summon_Item_OptionalLimit_Text_C_Have_Content = {Text = "Besitzt"},
   PanelText_UI_Summon_Item_Probability_Text_C_Name_Content = {
@@ -7233,13 +7519,13 @@ Er wird alles jagen, bis alles zu Asche verbrannt ist.]]
     Text = "Wähle Erwachenskörper"
   },
   PanelText_UI_Summon_Popup_OptionalLimit_Text_C_Confirm_Content = {
-    Text = "Auswahl bestätigen"
+    Text = "Auswahl abschließen"
   },
   PanelText_UI_Summon_Popup_OptionalLimit_Text_C_Tip_Content = {
     Text = "Lange drücken, um die Details des Erwachten anzuzeigen"
   },
   PanelText_UI_Summon_Popup_OptionalMixPoolLimit_Text_C_Confirm_Content = {
-    Text = "Auswahl bestätigen"
+    Text = "Auswahl abschließen"
   },
   PanelText_UI_Summon_Popup_OptionalMixPoolLimit_Text_C_Tip_Content = {
     Text = "Lange drücken, um die Details des Erwachten anzuzeigen"

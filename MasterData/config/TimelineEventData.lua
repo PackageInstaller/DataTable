@@ -832,6 +832,53 @@ return {
       file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C02_AF/BUnit_Awaker_C02_AF_SuperExSkill.prefab"
     }
   },
+  BUnit_Awaker_C03EX_AF = {
+    Attack = {
+      castTime = 0.36666667461395264,
+      duration = 1,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C03EX_AF/BUnit_Awaker_C03EX_AF_Attack.prefab"
+    },
+    Defence = {
+      castTime = 0.4333333671092987,
+      duration = 1.1666667461395264,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C03EX_AF/BUnit_Awaker_C03EX_AF_Defence.prefab"
+    },
+    ExSkill = {
+      castTime = 8.133333206176758,
+      duration = 9.30000114440918,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C03EX_AF/BUnit_Awaker_C03EX_AF_ExSkill.prefab"
+    },
+    Exalt = {
+      castTime = 1.3666666746139526,
+      duration = 2.4666666984558105,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C03EX_AF/BUnit_Awaker_C03EX_AF_Exalt.prefab"
+    },
+    Skill1_1 = {
+      castTime = 1.0666667222976685,
+      duration = 2,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C03EX_AF/BUnit_Awaker_C03EX_AF_Skill1_1.prefab"
+    },
+    Skill1_2 = {
+      castTime = 1.0666667222976685,
+      duration = 2.1666667461395264,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C03EX_AF/BUnit_Awaker_C03EX_AF_Skill1_2.prefab"
+    },
+    Skill1_3 = {
+      castTime = 1.0666667222976685,
+      duration = 2.3333334922790527,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C03EX_AF/BUnit_Awaker_C03EX_AF_Skill1_3.prefab"
+    },
+    Skill2 = {
+      castTime = 0.7666666507720947,
+      duration = 1.8333333730697632,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C03EX_AF/BUnit_Awaker_C03EX_AF_Skill2.prefab"
+    },
+    SuperExSkill = {
+      castTime = 8.133333206176758,
+      duration = 9.30000114440918,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C03EX_AF/BUnit_Awaker_C03EX_AF_SuperExSkill.prefab"
+    }
+  },
   BUnit_Awaker_C03_AF = {
     Attack = {
       castTime = 0.46666669845581055,
@@ -881,7 +928,7 @@ return {
       file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C04EX_AF/BUnit_Awaker_C04EX_AF_Defence.prefab"
     },
     ExSkill = {
-      castTime = 5,
+      castTime = 2.950000047683716,
       castTime2 = 4.849999904632568,
       duration = 8.699999809265137,
       file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C04EX_AF/BUnit_Awaker_C04EX_AF_ExSkill.prefab"
@@ -914,7 +961,7 @@ return {
       file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C04EX_AF/BUnit_Awaker_C04EX_AF_Special2.prefab"
     },
     SuperExSkill = {
-      castTime = 5,
+      castTime = 2.950000047683716,
       castTime2 = 4.849999904632568,
       duration = 8.699999809265137,
       file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C04EX_AF/BUnit_Awaker_C04EX_AF_SuperExSkill.prefab"
@@ -1534,6 +1581,63 @@ return {
       castTime = 5.333333492279053,
       duration = 7.700000286102295,
       file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C17_AF/BUnit_Awaker_C17_AF_SuperExSkill.prefab"
+    }
+  },
+  BUnit_Awaker_C20_AF = {
+    Attack = {
+      castTime = 0.5166666507720947,
+      castTime2 = 1.3166667222976685,
+      duration = 1.3333333730697632,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C20_AF/BUnit_Awaker_C20_AF_Attack.prefab"
+    },
+    Defence = {
+      castTime = 0.40000003576278687,
+      duration = 1.5000001192092896,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C20_AF/BUnit_Awaker_C20_AF_Defence.prefab"
+    },
+    ExSkill = {
+      castTime = 5.483333110809326,
+      castTime2 = 7.349999904632568,
+      duration = 7.366666793823242,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C20_AF/BUnit_Awaker_C20_AF_ExSkill.prefab"
+    },
+    Exalt = {
+      castTime = 1.25,
+      duration = 2.500000238418579,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C20_AF/BUnit_Awaker_C20_AF_Exalt.prefab"
+    },
+    Skill1 = {
+      castTime = 1.0499999523162842,
+      castTime2 = 1.9833333492279053,
+      duration = 2,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C20_AF/BUnit_Awaker_C20_AF_Skill1.prefab"
+    },
+    Skill2 = {
+      castTime = 1.149999976158142,
+      castTime2 = 2.316666603088379,
+      duration = 2.3333334922790527,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C20_AF/BUnit_Awaker_C20_AF_Skill2.prefab"
+    },
+    Special1 = {
+      castTime = 1.5499999523162842,
+      castTime2 = 3.9166667461395264,
+      duration = 3.9333336353302,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C20_AF/BUnit_Awaker_C20_AF_Special1.prefab"
+    },
+    Special2 = {
+      castTime = 0,
+      duration = 4,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C20_AF/BUnit_Awaker_C20_AF_Special2.prefab"
+    },
+    Special3 = {
+      castTime = 0,
+      duration = 4,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C20_AF/BUnit_Awaker_C20_AF_Special3.prefab"
+    },
+    SuperExSkill = {
+      castTime = 7.349999904632568,
+      duration = 7.366666793823242,
+      file = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C20_AF/BUnit_Awaker_C20_AF_SuperExSkill.prefab"
     }
   },
   BUnit_Awaker_D01_AF = {
@@ -3228,6 +3332,26 @@ return {
       castTime = 3.3333332538604736,
       duration = 4.75,
       file = "TimelineRoot/Skill/Keeper/BUnit_Keeper/BUnit_Keeper_Skill55.prefab"
+    },
+    Skill56 = {
+      castTime = 2.6500000953674316,
+      duration = 3.616666555404663,
+      file = "TimelineRoot/Skill/Keeper/BUnit_Keeper/BUnit_Keeper_Skill56.prefab"
+    },
+    Skill57 = {
+      castTime = 3.116666555404663,
+      duration = 4.183333396911621,
+      file = "TimelineRoot/Skill/Keeper/BUnit_Keeper/BUnit_Keeper_Skill57.prefab"
+    },
+    Skill59 = {
+      castTime = 2.9666666984558105,
+      duration = 4.183333396911621,
+      file = "TimelineRoot/Skill/Keeper/BUnit_Keeper/BUnit_Keeper_Skill59.prefab"
+    },
+    Skill60 = {
+      castTime = 3.2166666984558105,
+      duration = 4.183333396911621,
+      file = "TimelineRoot/Skill/Keeper/BUnit_Keeper/BUnit_Keeper_Skill60.prefab"
     }
   },
   BUnit_Keeper_Female = {
@@ -4596,7 +4720,7 @@ return {
   BUnit_Monster_C0701 = {
     Summon = {
       castTime = 0,
-      duration = 2.6666667461395264,
+      duration = 1.5666667222976685,
       file = "TimelineRoot/Skill/Monster/BUnit_Monster_C0701/BUnit_Monster_C0701_Summon.prefab"
     }
   },
@@ -4640,8 +4764,8 @@ return {
   },
   BUnit_Monster_C0702 = {
     Summon = {
-      castTime = 0,
-      duration = 1.5666667222976685,
+      castTime = 0.8666667342185974,
+      duration = 5.6666669845581055,
       file = "TimelineRoot/Skill/Monster/BUnit_Monster_C0702/BUnit_Monster_C0702_Summon.prefab"
     }
   },
@@ -5134,7 +5258,8 @@ return {
       file = "TimelineRoot/Skill/Monster/BUnit_Monster_S2B0006/BUnit_Monster_S2B0006_Attack.prefab"
     },
     Attack2 = {
-      castTime = 0,
+      castTime = 1.399999976158142,
+      castTime2 = 2.4000000953674316,
       duration = 4,
       file = "TimelineRoot/Skill/Monster/BUnit_Monster_S2B0006/BUnit_Monster_S2B0006_Attack2.prefab"
     },
@@ -5185,11 +5310,11 @@ return {
     },
     Summon = {
       castTime = 7.7166666984558105,
-      castTime2 = 7.833333492279053,
-      castTime3 = 7.9666666984558105,
-      castTime4 = 8.116666793823242,
-      castTime5 = 8.233333587646484,
-      duration = 10.000000953674316,
+      castTime2 = 7.933333396911621,
+      castTime3 = 8.149999618530273,
+      castTime4 = 8.383333206176758,
+      castTime5 = 8.616666793823242,
+      duration = 10.016666412353516,
       file = "TimelineRoot/Skill/Monster/BUnit_Monster_S2B0006/BUnit_Monster_S2B0006_Summon.prefab"
     }
   },

@@ -4,7 +4,6 @@ UI_Story_Portrait_TestPanel.uiResCls = UI_Story_Portrait_TestResource
 function UI_Story_Portrait_TestPanel:ctor()
   Super.ctor(self)
   self.portraitNo = Vue.ref(nil)
-  self.roleId = Vue.ref(nil)
   self.roleType = Vue.ref(nil)
   self.expression = Vue.ref(nil)
 end
@@ -22,7 +21,6 @@ function UI_Story_Portrait_TestPanel:OnBind(binder)
   self.roleComp:Awake()
   binder:BindChildPanel(Urls.SimpleListView, self.ui.Simple_List_Panel, self:GetAvgNewPortraits(), function(data)
     self.portraitNo.value = data.resId
-    self.roleId.value = data.roleId
     self.expression.value = nil
     self:SetPortrait()
   end, true)
@@ -48,7 +46,6 @@ function UI_Story_Portrait_TestPanel:OnBind(binder)
   binder:BindToText(self.ui.Text_EmojName, function()
     return self.expression.value
   end)
-  self.RedirectToAvgRole()
   binder:BindButtonClick(self.ui.Btn_Normal, System.bind(self.SetRoleType, self, CommonDefine.AvgRoleType.Normal))
   binder:BindButtonClick(self.ui.Btn_Vertical, System.bind(self.SetRoleType, self, CommonDefine.AvgRoleType.Vertical))
   binder:BindButtonClick(self.ui.Btn_Horizontal, System.bind(self.SetRoleType, self, CommonDefine.AvgRoleType.Horizontal))
@@ -60,18 +57,27 @@ function UI_Story_Portrait_TestPanel:SetRoleType(roleType)
 end
 
 function UI_Story_Portrait_TestPanel:SetPortrait()
-  self.avgModel:SetTestRoleId(self.roleId.value, self.roleType.value, self.expression.value)
+  if not self.portraitNo.value then
+    return
+  end
+  self.avgModel:SetTestRoleId(self.portraitNo.value, self.roleType.value, self.expression.value)
   self.roleComp:SetRoleList()
   self.roleComp:DoEnterDialog()
   self:SetTalkRole()
 end
 
 function UI_Story_Portrait_TestPanel:SetTalkRole()
+  local portraitNo = self.portraitNo.value
   local talkRoleInfo = {
-    roleId = self.roleId.value,
+    roleId = portraitNo,
     headEmoj = nil,
     expression = self.expression.value,
-    roleCfg = DT.AvgRole[self.roleId.value] or {}
+    roleCfg = {
+      ID = portraitNo,
+      AwakerResource = portraitNo,
+      RoleName = portraitNo,
+      Tittle = ""
+    }
   }
   self.binder:SetText(self.avgUI.Text_Name, self.avgModel:GetTalkerName(talkRoleInfo))
   self.binder:SetText(self.avgUI.Text_Name_Sec, self.avgModel:GetTalkerTitle(talkRoleInfo))
@@ -83,50 +89,20 @@ end
 function UI_Story_Portrait_TestPanel:GetAvgEmoj()
 end
 
-local preDTAvgRole
-local mockAvgRoleMap = {}
-local mockAvgRoleId = -10000
-
 function UI_Story_Portrait_TestPanel:GetAvgNewPortraits()
   local list = {}
   local resMap = {}
-  for roleId, cfg in pairs(DT.AvgRole) do
-    if cfg.AwakerResource then
-      resMap[cfg.AwakerResource] = roleId
-    end
+  if not DT.PortraitCenter then
+    return list
   end
-  for res, roleId in pairs(resMap) do
-    table.insert(list, {
-      id = res,
-      text = res,
-      resId = res,
-      roleId = roleId
-    })
-  end
-  local _, mockRourceCfg = table.next(DT.AvgRole)
   for k in pairs(DT.PortraitCenter) do
-    local reskey = string.match(k, "Portrait_Full_Awaker_([%w_]+)")
-    if not reskey then
-      reskey = string.match(k, "Portrait_Full_SpChar_([%w_]+)")
-      if reskey then
-        reskey = "SpChar_" .. reskey
-        print("-------------spchar ", reskey)
-      end
-    end
+    local reskey = self:ParsePortraitResKey(k)
     if reskey and not resMap[reskey] then
-      print("----------------new mock role ", reskey)
-      local mockRoleCfg = table.deepclone(mockRourceCfg)
-      mockAvgRoleId = mockAvgRoleId - 1
-      mockRoleCfg.ID = mockAvgRoleId
-      mockRoleCfg.AwakerResource = reskey
-      mockRoleCfg.RoleName = "MockRole"
-      mockRoleCfg.Tittle = mockAvgRoleId
-      mockAvgRoleMap[mockAvgRoleId] = mockRoleCfg
+      resMap[reskey] = true
       table.insert(list, {
         id = reskey,
         text = reskey,
-        resId = reskey,
-        roleId = mockAvgRoleId
+        resId = reskey
       })
     end
   end
@@ -136,20 +112,18 @@ function UI_Story_Portrait_TestPanel:GetAvgNewPortraits()
   return list
 end
 
-function UI_Story_Portrait_TestPanel.RedirectToAvgRole()
-  if preDTAvgRole then
+function UI_Story_Portrait_TestPanel:ParsePortraitResKey(portraitCenterKey)
+  if string.find(portraitCenterKey, "_Face_", 1, true) then
     return
   end
-  preDTAvgRole = DT.AvgRole
-  DT.AvgRole = {}
-  setmetatable(DT.AvgRole, {
-    __index = function(t, k)
-      if mockAvgRoleMap[k] then
-        return mockAvgRoleMap[k]
-      end
-      return preDTAvgRole[k]
-    end
-  })
+  local reskey = string.match(portraitCenterKey, "Portrait_Full_Awaker_([%w_]+)") or string.match(portraitCenterKey, "Portrait_Middle_Awaker_([%w_]+)")
+  if reskey then
+    return reskey
+  end
+  reskey = string.match(portraitCenterKey, "Portrait_Full_SpChar_([%w_]+)") or string.match(portraitCenterKey, "Portrait_Middle_SpChar_([%w_]+)")
+  if reskey then
+    return "SpChar_" .. reskey
+  end
 end
 
 return UI_Story_Portrait_TestPanel

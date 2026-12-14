@@ -210,8 +210,7 @@ function M.init(opt, cb2)
       end
       
       function VENDOR_ADS.getAdStatus(params)
-        do return UNI.sync_call, ADS_VENDER_NAME, ADS_STATUS, params end
-        return UNI.sync_call, ADS_VENDER_NAME, ADS_STATUS, params, nil
+        return UNI.sync_call(ADS_VENDER_NAME, ADS_STATUS, params, nil)
       end
       
       function VENDOR_ADS.showAd(params, cb)
@@ -223,8 +222,7 @@ function M.init(opt, cb2)
       end
       
       function VENDOR_ADS.support_ad_types()
-        do return UNI.sync_call, ADS_VENDER_NAME, ADS_SUPPORT_AD_TYPES, {} end
-        return UNI.sync_call, ADS_VENDER_NAME, ADS_SUPPORT_AD_TYPES, {}, nil
+        return UNI.sync_call(ADS_VENDER_NAME, ADS_SUPPORT_AD_TYPES, {}, nil)
       end
     elseif "ios" == os_config then
       function VENDOR_ADS.loadAd(params, cb)
@@ -232,8 +230,7 @@ function M.init(opt, cb2)
       end
       
       function VENDOR_ADS.getAdStatus(params)
-        do return UNI.sync_call, ADS_VENDER_NAME, ADS_STATUS, params end
-        return UNI.sync_call, ADS_VENDER_NAME, ADS_STATUS, params, nil
+        return UNI.sync_call(ADS_VENDER_NAME, ADS_STATUS, params, nil)
       end
       
       function VENDOR_ADS.showAd(params, cb)
@@ -245,8 +242,7 @@ function M.init(opt, cb2)
       end
       
       function VENDOR_ADS.support_ad_types()
-        do return UNI.sync_call, ADS_VENDER_NAME, ADS_SUPPORT_AD_TYPES, {} end
-        return UNI.sync_call, ADS_VENDER_NAME, ADS_SUPPORT_AD_TYPES, {}, nil
+        return UNI.sync_call(ADS_VENDER_NAME, ADS_SUPPORT_AD_TYPES, {}, nil)
       end
     elseif "weixin" == os_config then
       function VENDOR_ADS.loadAd(params, cb)

@@ -37,6 +37,9 @@ function BattleEngineData.Create(initData)
   data.draftRelicTid = initData.draftRelicTid
   data.mapNodeGroupId = initData.mapNodeGroupId or 0
   data.respawnCost = initData.respawnCost or 1
+  data.hasFirstFreeRespawn = initData.hasFirstFreeRespawn == true
+  data.freeRewindTotalTimes = initData.freeRewindTotalTimes or 0
+  data.freeRewindUseTimes = 0
   return data
 end
 

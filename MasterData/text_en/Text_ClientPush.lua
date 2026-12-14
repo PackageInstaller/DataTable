@@ -2,6 +2,48 @@ __reload_all = true
 local System = require("System.System")
 local readonly = System.readonly
 local Text_ClientPush = readonly({
+  ClientPush_152408_Body = {
+    Text = "Keeper, only 24 hours remain until this season's \"D-Effect Zone\" goes into lockdown. Be sure to keep an eye on it."
+  },
+  ClientPush_152408_Title = {
+    Text = "FROM: Ramona"
+  },
+  ClientPush_152409_Body = {
+    Text = "Keeper, this season's \"Phantasmal Dive\" ends in 24 hours. Stay sharp and finish the remaining tasks."
+  },
+  ClientPush_152409_Title = {
+    Text = "FROM: Ramona"
+  },
+  ClientPush_152410_Body = {
+    Text = "Keeper, the Traphase season ends in 24 hours. Your All Pick mission is still incomplete—make sure you've covered all your bases."
+  },
+  ClientPush_152410_Title = {
+    Text = "FROM: Ramona"
+  },
+  ClientPush_152411_Body = {
+    Text = "Keeper, a new batch of gifts from Mythag have arrived. Head over to \"Gifts from Mythag\" to claim them."
+  },
+  ClientPush_152411_Title = {
+    Text = "FROM: Ramona"
+  },
+  ClientPush_152412_Body = {
+    Text = "Keeper, \"Hectic Skybound Rail\" reaches its final station in 24 hours. There are still unfinished Seasonal Missions on the board."
+  },
+  ClientPush_152412_Title = {
+    Text = "FROM: Ramona"
+  },
+  ClientPush_152413_Body = {
+    Text = "Keeper, the Mythag Store has been restocked. Hmm... If there's anything you need, you can go stock up now."
+  },
+  ClientPush_152413_Title = {
+    Text = "FROM: Ramona"
+  },
+  ClientPush_152414_Body = {
+    Text = "Keeper, the Traphase season ends in 24 hours. Your Draft Pick mission is still incomplete—make sure you've covered all your bases."
+  },
+  ClientPush_152414_Title = {
+    Text = "FROM: Ramona"
+  },
   ClientPush_18731_Body = {
     Text = "Menophin has been replenished. Continue your investigation journey."
   },

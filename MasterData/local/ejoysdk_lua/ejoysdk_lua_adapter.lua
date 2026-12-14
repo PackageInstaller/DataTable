@@ -18,8 +18,7 @@ local function get_module(module_name)
     if not E.Utils.start_with(module_name, "sdk_test") and not E.Utils.start_with(module_name, "ejoysdk_lua") and not string.find(module_name, "ejoysdk_quickstart.") and not string.find(module_name, "ejoysdk_demo.") then
       module_name = "ejoysdk_lua." .. tostring(module_name)
     end
-    do return require, tostring(module_name) end
-    return require, tostring(module_name)
+    return require(tostring(module_name))
   else
     return nil
   end

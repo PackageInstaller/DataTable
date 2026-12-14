@@ -69,9 +69,7 @@ local Text_TagConfig = readonly({
   TagConfig_84293_TagDesc = {
     Text = "Creature misteriose nate dalla Dissoluzione, le cui strutture stesse sono una Creatura Sconosciuta completa."
   },
-  TagConfig_84293_TagName = {
-    Text = "Aberrazione"
-  },
+  TagConfig_84293_TagName = {Text = "Mutante"},
   TagConfig_84294_TagDesc = {
     Text = "Quando li incontri, allontanati in fretta. È l'unico consiglio che riceverai."
   },
@@ -127,7 +125,7 @@ local Text_TagConfig = readonly({
   },
   TagConfig_90642_TagName = {Text = "Kynde"},
   TagConfig_90643_TagDesc = {
-    Text = "Provengono dal mare profondo."
+    Text = "Provengono dalle profondità del mare."
   },
   TagConfig_90643_TagName = {Text = "Aequor"},
   TagConfig_90644_TagDesc = {

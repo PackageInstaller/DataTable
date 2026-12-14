@@ -135,8 +135,7 @@ end
 
 function CompHomeAchievementTaskItem.ConvertTimeStamp(historyData)
   local y, m, d = TimeUtils.GetTimestampYmdHMS(tonumber(historyData))
-  do return string.format, "%s-%s-%s", y, m end
-  return string.format, "%s-%s-%s", y, m, d
+  return string.format("%s-%s-%s", y, m, d)
 end
 
 function CompHomeAchievementTaskItem.ShowDirectly(historyData)

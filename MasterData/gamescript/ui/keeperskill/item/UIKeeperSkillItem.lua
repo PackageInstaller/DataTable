@@ -35,13 +35,11 @@ function UIKeeperSkillItem:OnBind(binder)
   self.binder:BindToText(self.ui.Text_Creation_Creation, System.fn(self, self.GetSkillCost))
   self.binder:BindToTextColor(self.ui.Text_Creation_Creation, System.fn(self, self.GetTextColorType))
   self.binder:BindToVisible(self.ui.Btn_Selected, function()
-    do return self.IsSelected end
-    return self.IsSelected, self
+    return self:IsSelected()
   end)
   self.binder:BindComponent(RedDotComponent(self.ui.Red_Dot, CommonDefine.RedDotType.TextNew, function()
     local itemId = KeeperSkillUtils.GetItemIdBySkill(self.skillId)
-    do return RedPointDataUtils.GetKeeperRedPoint end
-    return RedPointDataUtils.GetKeeperRedPoint, itemId
+    return RedPointDataUtils.GetKeeperRedPoint(itemId)
   end))
 end
 
@@ -83,13 +81,11 @@ function UIKeeperSkillItem:OnClick()
 end
 
 function UIKeeperSkillItem:GetSkillIcon()
-  do return KeeperSkillUtils.GetSkillIcon end
-  return KeeperSkillUtils.GetSkillIcon, self.skillId
+  return KeeperSkillUtils.GetSkillIcon(self.skillId)
 end
 
 function UIKeeperSkillItem:GetSkillName()
-  do return KeeperSkillUtils.GetSkillName end
-  return KeeperSkillUtils.GetSkillName, self.skillId
+  return KeeperSkillUtils.GetSkillName(self.skillId)
 end
 
 function UIKeeperSkillItem:GetTextColorType()
@@ -97,13 +93,11 @@ function UIKeeperSkillItem:GetTextColorType()
 end
 
 function UIKeeperSkillItem:GetSkillCost()
-  do return LT.Textf, "KeeperSkillEnergy", KeeperSkillUtils.GetCost() end
-  return LT.Textf, "KeeperSkillEnergy", KeeperSkillUtils.GetCost()
+  return LT.Textf("KeeperSkillEnergy", KeeperSkillUtils.GetCost())
 end
 
 function UIKeeperSkillItem:IsSkillObtained()
-  do return KeeperSkillUtils.IsUnlocked end
-  return KeeperSkillUtils.IsUnlocked, self.skillId
+  return KeeperSkillUtils.IsUnlocked(self.skillId)
 end
 
 function UIKeeperSkillItem:IsNotObtained()
@@ -112,8 +106,7 @@ end
 
 function UIKeeperSkillItem:_CheckIsPvpOnly()
   local skillItemTid = KeeperSkillUtils.GetItemIdBySkill(self.skillId)
-  do return KeeperSkillUtils.CheckSkillItemIsPvpOnly end
-  return KeeperSkillUtils.CheckSkillItemIsPvpOnly, skillItemTid
+  return KeeperSkillUtils.CheckSkillItemIsPvpOnly(skillItemTid)
 end
 
 return UIKeeperSkillItem

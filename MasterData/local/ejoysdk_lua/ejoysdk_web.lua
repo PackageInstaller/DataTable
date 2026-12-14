@@ -109,8 +109,7 @@ local function fill_webview_startup_data(data)
 end
 
 function M.get_startup_data(data)
-  do return fill_webview_startup_data end
-  return fill_webview_startup_data, data
+  return fill_webview_startup_data(data)
 end
 
 function M.open_webview(url, hosts, params, _screen_orientation, on_js_callback, on_close_callback)
@@ -140,8 +139,7 @@ local function fill_default_options(_options)
 end
 
 function M.get_fill_default_options(data)
-  do return fill_default_options end
-  return fill_default_options, data
+  return fill_default_options(data)
 end
 
 function M.to_webview_open_params(hosts, params, options)

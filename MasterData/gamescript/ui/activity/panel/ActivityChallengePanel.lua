@@ -16,8 +16,7 @@ function ActivityChallengePanel:OnBind(binder)
   local model = binder:createModel(CommonStageModel, self.stageGroupId, self.featureId)
   self.model = model
   binder:BindToText(self.ui.Text_C_Title, function()
-    do return model.GetTitle end
-    return model.GetTitle, model
+    return model:GetTitle()
   end)
   binder:SetImageSync(self.ui.Image_Bg, self:_GetImageBg())
   self:BindInitRelic()
@@ -45,14 +44,12 @@ function ActivityChallengePanel:OnBind(binder)
   end, System.fn(self, self._OnClickInitStateClick)))
   binder:BindToText(self.ui.Text_Suppress, function()
     local nameSuppress = LT.Text(StageInitialStateModel.Instance:GetStageInitStateText(self.model.selectedStageId))
-    do return LT.Textf, "DisasterReliefKuroshioEntryNameFormat", (LT.Text("DisasterReliefKuroshio")) end
-    return LT.Textf, "DisasterReliefKuroshioEntryNameFormat", LT.Text("DisasterReliefKuroshio"), nameSuppress
+    return LT.Textf("DisasterReliefKuroshioEntryNameFormat", LT.Text("DisasterReliefKuroshio"), nameSuppress)
   end)
   binder:BindToRaw(function(_, _, _)
     self:SetProgress()
   end, function()
-    do return self.GetProgress end
-    return self.GetProgress, self
+    return self:GetProgress()
   end)
   self:BindChallengeCount()
   self:BindReplayRecordBtn(binder)
@@ -75,18 +72,15 @@ function ActivityChallengePanel:BindChallengeCount()
     if 0 ~= limitCount then
       local countText = string.format("%d/%d", winCount, limitCount)
       if limitCount <= winCount then
-        do return LT.Textf, "DeepSeaInvasionDefensiveActiviityTips8", string.color(countText, "#FF0000") end
-        return LT.Textf, "DeepSeaInvasionDefensiveActiviityTips8", string.color(countText, "#FF0000")
+        return LT.Textf("DeepSeaInvasionDefensiveActiviityTips8", string.color(countText, "#FF0000"))
       else
-        do return LT.Textf, "DeepSeaInvasionDefensiveActiviityTips8" end
-        return LT.Textf, "DeepSeaInvasionDefensiveActiviityTips8", countText, string.color(countText, "#FF0000")
+        return LT.Textf("DeepSeaInvasionDefensiveActiviityTips8", countText)
       end
     end
   end)
   self.binder:BindToTextColorOld(self.ui.Text_ChallengeCount, function()
     if self:IsMaxChallengeCount() then
-      do return ColorUtils.GetColorHexCode, "UXWarning" end
-      return ColorUtils.GetColorHexCode, "UXWarning", cd.ColorType.Dark
+      return ColorUtils.GetColorHexCode("UXWarning", cd.ColorType.Dark)
     end
   end)
 end
@@ -103,8 +97,7 @@ end
 
 function ActivityChallengePanel:_IsInitialStateTipsVisible()
   local stageTid = self.model.selectedStageId
-  do return StageInitialStateModel.Instance.ExistsInitialState, StageInitialStateModel.Instance end
-  return StageInitialStateModel.Instance.ExistsInitialState, StageInitialStateModel.Instance, stageTid
+  return StageInitialStateModel.Instance:ExistsInitialState(stageTid)
 end
 
 function ActivityChallengePanel:GetProgress()
@@ -138,8 +131,7 @@ function ActivityChallengePanel:_OnClickInitStateClick()
 end
 
 function ActivityChallengePanel:GetCfgStageList()
-  do return CopyDataUtils.GetCfgStageList end
-  return CopyDataUtils.GetCfgStageList, self.stageGroupId
+  return CopyDataUtils.GetCfgStageList(self.stageGroupId)
 end
 
 function ActivityChallengePanel:GetCfgStageByIndex(index)
@@ -176,8 +168,7 @@ function ActivityChallengePanel:JumpToStage(gotoStageId)
       end)
     end
   end, function()
-    do return self.GetCfgStageIndexByStageId, self end
-    return self.GetCfgStageIndexByStageId, self, model.selectedStageId
+    return self:GetCfgStageIndexByStageId(model.selectedStageId)
   end)
 end
 
@@ -190,8 +181,7 @@ function ActivityChallengePanel:BindStageTab(childBinder, item, index)
   local stageId = stageCfg.ID
   local itemUI = UI_Event_Challenge_ItemResource(item)
   childBinder:BindToText(itemUI.Text_Desc, function()
-    do return model.GetStageName, model end
-    return model.GetStageName, model, stageId
+    return model:GetStageName(stageId)
   end)
   childBinder:BindZ1Button(itemUI.uiNode, function()
     model:SetSelectedStageId(stageId)
@@ -230,8 +220,7 @@ function ActivityChallengePanel:BindStageTab(childBinder, item, index)
       end
     end)
   end, function()
-    do return CopyDataUtils.CheckStageIsInOpenTime end
-    return CopyDataUtils.CheckStageIsInOpenTime, stageId
+    return CopyDataUtils.CheckStageIsInOpenTime(stageId)
   end)
   childBinder:BindToVisible(itemUI.Image_Finish, function()
     local _ = self.model.stageInfoVer
@@ -242,7 +231,7 @@ function ActivityChallengePanel:BindStageTab(childBinder, item, index)
     return stageInfo.curPassStageTid == stageId
   end)
   childBinder:BindToVisible(itemUI.Image_Madness, function()
-    return stageCfg.DailyChallengeMadnessDifficulty and 1 == stageCfg.DailyChallengeMadnessDifficulty or false
+    return CopyDataUtils.IsMadnessStage(stageId)
   end)
 end
 
@@ -260,12 +249,10 @@ function ActivityChallengePanel:BindStageInfo(childBinder, stageId)
   childBinder:SetActive(self.ui.Text_Cost, (model:GetSelectedCost() or 0) > 0)
   childBinder:SetText(self.ui.Text_Consume, model:GetSelectedSecondModeCost())
   childBinder:BindToImage(self.ui.Image_Item, function()
-    do return model.GetCostIcon end
-    return model.GetCostIcon, model
+    return model:GetCostIcon()
   end, false)
   childBinder:BindToImage(self.ui.Image_Consume, function()
-    do return model.GetCostIcon end
-    return model.GetCostIcon, model
+    return model:GetCostIcon()
   end, false)
   childBinder:BindZ1Button(self.ui.Btn_Challenge, System.fn(self, self.OnBtnChallenge), function()
     if not CopyDataUtils.CheckStageIsInOpenTime(model.selectedStageId) or not CopyDataUtils.GetStageUnlockedByUnlockCondition(model.selectedStageId, self.activityTid) then
@@ -275,17 +262,14 @@ function ActivityChallengePanel:BindStageInfo(childBinder, stageId)
     if 0 ~= limitCount and winCount and limitCount and limitCount <= winCount then
       return CommonDefine.BtnType.Unclickable
     end
-    do return model.GetChallengeBtnState end
-    return model.GetChallengeBtnState, model
+    return model:GetChallengeBtnState()
   end, function()
-    do return LT.Text end
-    return LT.Text, "DailyCopy_Start"
+    return LT.Text("DailyCopy_Start")
   end)
   local isDoubleFight = self.model:GetIsDoubleFight()
   self.ui.Btn_Double:SetActive(isDoubleFight)
   childBinder:BindZ1Button(self.ui.Btn_Double, System.fn(self, self.OnBtnDouble), function()
-    do return model.GetChallengeBtnState end
-    return model.GetChallengeBtnState, model
+    return model:GetChallengeBtnState()
   end)
   local isShowSweep = self.model:GetIsShowSweep()
   self.layoutGroup = self.ui.Group_Btn:GetComponent(typeof(CS.UnityEngine.UI.HorizontalLayoutGroup))
@@ -304,8 +288,7 @@ function ActivityChallengePanel:BindStageInfo(childBinder, stageId)
   childBinder:BindZ1Button(self.ui.Btn_Sweep, System.fn(self, self.OnBtnSweep), function()
     return self.model:GetIsCanSweep(self.activityTid) and CommonDefine.BtnType.High or CommonDefine.BtnType.Unclickable
   end, function()
-    do return LT.Text end
-    return LT.Text, "CopySweepBtnText"
+    return LT.Text("CopySweepBtnText")
   end)
   if self.model:GetIsCanSweep(self.activityTid) then
     self.ui.Btn_Sweep.transform:SetAsLastSibling()
@@ -582,7 +565,7 @@ function ActivityChallengePanel:BindStageRelicList()
   end)
   self.binder:BindButtonClick(self.ui.Btn_Creation, function()
     if self.model.selectedStageId then
-      UIManager.Instance:Reopen(Urls.MainCopyRelicGroupPanel, self.model.selectedStageId)
+      UIManager.Instance:Reopen(Urls.CopyRelicGroupView, self.model.selectedStageId)
     end
   end)
 end

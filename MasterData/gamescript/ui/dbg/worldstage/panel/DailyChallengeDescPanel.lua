@@ -66,8 +66,7 @@ function DailyChallengeDescPanel:OnBindDailyTaskGroup(binder)
         binder:BindToRaw(function(cbinder, taskDesc)
           cbinder:SetText(uiRes.Text_Achievement, taskDesc)
         end, function()
-          do return self._GetTaskDesc, self end
-          return self._GetTaskDesc, self, taskTid
+          return self:_GetTaskDesc(taskTid)
         end)
         binder:BindToRaw(function(cBinder, taskCount)
           cBinder:SetActive(uiRes.Image_Win, false)

@@ -73,8 +73,7 @@ function TutorialMainModel:GetMinPage()
 end
 
 function TutorialMainModel:GetMaxPage()
-  do return TutorialDataUtils.GetTutorialMaxPageByTid end
-  return TutorialDataUtils.GetTutorialMaxPageByTid, self._curSelectTutorialItemTid
+  return TutorialDataUtils.GetTutorialMaxPageByTid(self._curSelectTutorialItemTid)
 end
 
 function TutorialMainModel:SetCurPage(page)

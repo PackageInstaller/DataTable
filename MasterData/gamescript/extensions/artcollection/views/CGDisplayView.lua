@@ -10,6 +10,8 @@ function CGDisplayView:ctor(cfgId)
   self.curDisplayId = cfgId
   self.curIndex = 0
   self.cgList = {}
+  self._switchCount = 0
+  self._lastSwitchTime = 0
   self.isShowAwaker = true
 end
 
@@ -121,8 +123,7 @@ function CGDisplayView:ShowActivityPrefab(actType)
 end
 
 function CGDisplayView:IsAllowShowAwaker()
-  do return ArtCollectionModel.Instance.IsAllowShowAwaker, ArtCollectionModel.Instance end
-  return ArtCollectionModel.Instance.IsAllowShowAwaker, ArtCollectionModel.Instance, self.curDisplayId
+  return ArtCollectionModel.Instance:IsAllowShowAwaker(self.curDisplayId)
 end
 
 function CGDisplayView:CreateAwakerPortrait()
@@ -149,7 +150,7 @@ function CGDisplayView:ChangeRenderCG()
   local collectCfg = DT.CollectionHall[self.curDisplayId]
   if self.cgGo and collectCfg and collectCfg.Picture then
     local material = self.cgGo:GetComponentInChildren(typeof(CS.UnityEngine.MeshRenderer)).material
-    local sprite = self:LoadAsset(collectCfg.Picture)
+    local sprite = self:LoadAsset(self:SetPicture(collectCfg.Picture))
     if sprite then
       material:SetTexture("_MainTex", sprite.texture)
     end
@@ -163,6 +164,18 @@ function CGDisplayView:ChangeRenderCG()
     tex:Apply()
     CS.UnityEngine.RenderTexture.active = prev
   end
+end
+
+function CGDisplayView:SetPicture(pic)
+  if pic and string.contains(pic, ";") then
+    local picList = string.split(pic, ";")
+    if PlayerDataUtils.IsMale() then
+      pic = picList[1]
+    else
+      pic = picList[2]
+    end
+  end
+  return pic
 end
 
 function CGDisplayView:OnClickSetBg()
@@ -226,6 +239,12 @@ function CGDisplayView:OnClickCancel()
 end
 
 function CGDisplayView:OnClickNext()
+  local time = CS.UnityEngine.Time.time
+  if time - self._lastSwitchTime < 0.5 then
+    return
+  end
+  self._lastSwitchTime = time
+  self:_CheckSwitchGc()
   if self.curIndex < #self.cgList then
     self.curIndex = self.curIndex + 1
   else
@@ -236,6 +255,12 @@ function CGDisplayView:OnClickNext()
 end
 
 function CGDisplayView:OnClickBefore()
+  local time = CS.UnityEngine.Time.time
+  if time - self._lastSwitchTime < 0.5 then
+    return
+  end
+  self._lastSwitchTime = time
+  self:_CheckSwitchGc()
   if self.curIndex > 1 then
     self.curIndex = self.curIndex - 1
   else
@@ -243,6 +268,14 @@ function CGDisplayView:OnClickBefore()
   end
   self.curDisplayId = self.cgList[self.curIndex]
   self:RefreshView()
+end
+
+function CGDisplayView:_CheckSwitchGc()
+  self._switchCount = self._switchCount + 1
+  if self._switchCount > 10 then
+    ResGcMgr.Instance:UnloadUnusedAssets()
+    self._switchCount = 0
+  end
 end
 
 function CGDisplayView:OnSwip(direction)

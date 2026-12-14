@@ -24,8 +24,7 @@ local function createWeaponNewEnhanceModelViews(data)
     if self.weaponConfig == nil then
       return ""
     end
-    do return LT.Text end
-    return LT.Text, self.weaponConfig.Name
+    return LT.Text(self.weaponConfig.Name)
   end
   
   return views

@@ -558,7 +558,7 @@ local Text_PopupAd = readonly({
     Text = "「崇尊诞仪」限时唤醒"
   },
   PopupAd_121881_DescriptionText = {
-    Text = "活动期间，可从中唤醒忘却篇超维界域限定唤醒体及其推荐命轮命轮。\n·若连续 2 次唤醒获得的SSR不为唤醒体，则下次唤醒获取的SSR必定为唤醒体。\n·若连续 2 次唤醒获得的SSR不为命轮，则下次唤醒获取的SSR必定为命轮。"
+    Text = "活动期间，可从中唤醒忘却篇超维界域限定唤醒体及其推荐命轮。\n·若连续 2 次唤醒获得的SSR不为唤醒体，则下次唤醒获取的SSR必定为唤醒体。\n·若连续 2 次唤醒获得的SSR不为命轮，则下次唤醒获取的SSR必定为命轮。"
   },
   PopupAd_121881_SubTitleText = {
     Text = "唤醒简介"
@@ -567,7 +567,7 @@ local Text_PopupAd = readonly({
     Text = "「千光折射」限时唤醒"
   },
   PopupAd_121882_DescriptionText = {
-    Text = "活动期间，可从中唤醒忘却篇深海界域限定唤醒体及其推荐命轮命轮。\n·若连续 2 次唤醒获得的SSR不为唤醒体，则下次唤醒获取的SSR必定为唤醒体。\n·若连续 2 次唤醒获得的SSR不为命轮，则下次唤醒获取的SSR必定为命轮。"
+    Text = "活动期间，可从中唤醒忘却篇深海界域限定唤醒体及其推荐命轮。\n·若连续 2 次唤醒获得的SSR不为唤醒体，则下次唤醒获取的SSR必定为唤醒体。\n·若连续 2 次唤醒获得的SSR不为命轮，则下次唤醒获取的SSR必定为命轮。"
   },
   PopupAd_121882_SubTitleText = {
     Text = "唤醒简介"
@@ -576,7 +576,7 @@ local Text_PopupAd = readonly({
     Text = "「蚀海潜航」限时唤醒"
   },
   PopupAd_121883_DescriptionText = {
-    Text = "活动期间，可从中唤醒忘却篇混沌界域限定唤醒体及其推荐命轮命轮。\n·若连续 2 次唤醒获得的SSR不为唤醒体，则下次唤醒获取的SSR必定为唤醒体。\n·若连续 2 次唤醒获得的SSR不为命轮，则下次唤醒获取的SSR必定为命轮。"
+    Text = "活动期间，可从中唤醒忘却篇混沌界域限定唤醒体及其推荐命轮。\n·若连续 2 次唤醒获得的SSR不为唤醒体，则下次唤醒获取的SSR必定为唤醒体。\n·若连续 2 次唤醒获得的SSR不为命轮，则下次唤醒获取的SSR必定为命轮。"
   },
   PopupAd_121883_SubTitleText = {
     Text = "唤醒简介"
@@ -585,7 +585,7 @@ local Text_PopupAd = readonly({
     Text = "「无界空响」限时唤醒"
   },
   PopupAd_121884_DescriptionText = {
-    Text = "活动期间，可从中唤醒忘却篇血肉界域限定唤醒体及其推荐命轮命轮。\n·若连续 2 次唤醒获得的SSR不为唤醒体，则下次唤醒获取的SSR必定为唤醒体。\n·若连续 2 次唤醒获得的SSR不为命轮，则下次唤醒获取的SSR必定为命轮。"
+    Text = "活动期间，可从中唤醒忘却篇血肉界域限定唤醒体及其推荐命轮。\n·若连续 2 次唤醒获得的SSR不为唤醒体，则下次唤醒获取的SSR必定为唤醒体。\n·若连续 2 次唤醒获得的SSR不为命轮，则下次唤醒获取的SSR必定为命轮。"
   },
   PopupAd_121884_SubTitleText = {
     Text = "唤醒简介"
@@ -667,15 +667,6 @@ local Text_PopupAd = readonly({
   },
   PopupAd_124056_TitleText = {
     Text = "「三相衡生」限时唤醒"
-  },
-  PopupAd_124057_DescriptionText = {
-    Text = "·参与活动可以获得：\n活动限定SR命轮「深海的呼唤」、活动限定头像「以银钥之名：弥利亚姆」。以及「银芯」、「无垢之芯」、「流明之芯」等奖励！"
-  },
-  PopupAd_124057_SubTitleText = {
-    Text = "活动简介"
-  },
-  PopupAd_124057_TitleText = {
-    Text = "「沉渊之祀·复刻」限时活动"
   },
   PopupAd_124058_SubTitleText = {
     Text = "玩法特色"
@@ -933,7 +924,7 @@ local Text_PopupAd = readonly({
     Text = "「银枢幻衣」新内容上线"
   },
   PopupAd_133274_DescriptionText = {
-    Text = "·参与活动可以获得：\n「无垢之芯」、「流明之芯」、「贤石碎屑」、「拟态凝晶」等奖励！\n活动期间，异梦视界「征厨房记」免费解锁开启。通关后，即可获得钥令「猎食决心」。"
+    Text = "·参与活动可以获得：\n「无垢之芯」、「流明之芯」、「贤石碎屑」、「拟态凝晶」等奖励！\n活动期间，异梦视界「征厨房记」免费解锁。通关后，即可获得钥令「猎食决心」。"
   },
   PopupAd_133274_SubTitleText = {
     Text = "活动简介"
@@ -1095,7 +1086,7 @@ local Text_PopupAd = readonly({
     Text = "「颅庭挽歌」限时纪行"
   },
   PopupAd_96001_DescriptionText = {
-    Text = "活动期间，累计登录 7 天可获得「流明之芯」×10，第 7 天可额外获得限定对战头像「排球『大将』」。\n活动期间，异梦视界「再见永无乡」免费解锁开启。通关后，即可获得全新钥令「定格的仲夏留念」。"
+    Text = "活动期间，累计登录 7 天可获得「流明之芯」×10，第 7 天可额外获得限定对战头像「排球『大将』」。\n活动期间，异梦视界「再见永无乡」免费解锁。通关后，即可获得全新钥令「定格的仲夏留念」。"
   },
   PopupAd_96001_SubTitleText = {
     Text = "活动简介"
@@ -1104,7 +1095,7 @@ local Text_PopupAd = readonly({
     Text = "新活动开放"
   },
   PopupAd_96046_DescriptionText = {
-    Text = "·可唤醒所有「忘却篇」的SSR唤醒体和SSR命轮。！\n·通过唤醒获取到的SSR必定为「忘却篇」限定SSR唤醒体或限定SSR命轮。\n·若连续 2 次唤醒获得的SSR不为唤醒体，则下次唤醒获取的SSR必定为唤醒体！"
+    Text = "·可唤醒所有「忘却篇」的SSR唤醒体和SSR命轮！\n·通过唤醒获取到的SSR必定为「忘却篇」限定SSR唤醒体或限定SSR命轮。\n·若连续 2 次唤醒获得的SSR不为唤醒体，则下次唤醒获取的SSR必定为唤醒体！"
   },
   PopupAd_96046_SubTitleText = {
     Text = "唤醒简介"
@@ -1224,7 +1215,7 @@ local Text_PopupAd = readonly({
     Text = "「三相衡生」限时唤醒"
   },
   PopupAd_97969_DescriptionText = {
-    Text = "·参与活动可以获得：\n「无垢之芯」、「流明之芯」、「贤石碎屑」、「拟态凝晶」等奖励！\n活动期间，异梦视界「再见，永无乡」免费解锁开启。通关后，即可获得全新钥令「美梦一刹」。"
+    Text = "·参与活动可以获得：\n「无垢之芯」、「流明之芯」、「贤石碎屑」、「拟态凝晶」等奖励！\n活动期间，异梦视界「再见，永无乡」免费解锁。通关后，即可获得全新钥令「美梦一刹」。"
   },
   PopupAd_97969_SubTitleText = {
     Text = "活动简介"

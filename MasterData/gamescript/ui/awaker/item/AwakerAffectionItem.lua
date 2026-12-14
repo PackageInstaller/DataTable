@@ -26,15 +26,13 @@ function AwakerAffectionItem:OnBind(binder)
     binder:BindToText(self.ui.Text_Lv, function()
       local lv = self.cfg.AwakerFavorabilityLevel
       if self.isBreakthroughLevel and lv > self.model:GetBreakthroughLevel() then
-        do return string.format, "<color=%s>%d</color>", CommonDefine.TextColorDefine.Gray end
-        return string.format, "<color=%s>%d</color>", CommonDefine.TextColorDefine.Gray, lv
+        return string.format("<color=%s>%d</color>", CommonDefine.TextColorDefine.Gray, lv)
       end
       return lv
     end)
   end
   binder:BindToText(self.ui.Text_Num, function()
-    do return self.model.GetTotalNeedExp, self.model end
-    return self.model.GetTotalNeedExp, self.model, self.cfg.AwakerFavorabilityLevel
+    return self.model:GetTotalNeedExp(self.cfg.AwakerFavorabilityLevel)
   end)
   binder:BindZ1Button(self.ui.Button, function()
     self.model:SetSelectLv(self.cfg.AwakerFavorabilityLevel)

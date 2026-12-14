@@ -58,55 +58,27 @@ function AwakerAffectionPanel:BindButton(binder)
     return unlock and CommonDefine.BtnType.High or CommonDefine.BtnType.Unclickable
   end, function()
     if self:_NeedBreakthrough() then
-      do return LT.Text end
-      return LT.Text, "AwakerFavorBreakThrough"
+      return LT.Text("AwakerFavorBreakThrough")
     end
-    do return LT.Text end
-    return LT.Text, "BreakThrough_Preview_Btn_Str"
+    return LT.Text("BreakThrough_Preview_Btn_Str")
   end)
 end
 
 function AwakerAffectionPanel:BindFile(binder)
   local storyCfgMap = {}
-  local condition = CommonDefine.AwakerFileUnlock_Condition
   self.storyCfgMap = storyCfgMap
   for _, config in pairs(DT.AwakerStory) do
-    if config.ActorIndex == self.awakerId then
-      local lvCondition = condition.AwakerFavorabilityLevel
-      local typeMatch = config.ConditionType == lvCondition or config.ConditionType_1 == lvCondition
-      if typeMatch then
-        local lv = 0
-        if config.ConditionType == lvCondition then
-          lv = config.ConditionPara[1]
-        else
-          lv = config.ConditionPara_1[1]
-        end
-        storyCfgMap[lv] = config
-      end
-    end
+    self:_TryAddFavorFileCfg(storyCfgMap, config, config.ActorIndex == self.awakerId)
   end
   local voiceCfgMap = {}
   self.voiceCfgMap = voiceCfgMap
   for _, config in pairs(DT.Voice) do
-    if config.AwakerID == self.awakerId then
-      local lvCondition = condition.AwakerFavorabilityLevel
-      local typeMatch = config.ConditionType == lvCondition or config.ConditionType_1 == lvCondition
-      if typeMatch then
-        local lv = 0
-        if config.ConditionType == lvCondition then
-          lv = config.ConditionPara[1]
-        else
-          lv = config.ConditionPara_1[1]
-        end
-        voiceCfgMap[lv] = config
-      end
-    end
+    self:_TryAddFavorFileCfg(voiceCfgMap, config, config.AwakerID == self.awakerId)
   end
   binder:BindToRaw(function(childBinder, selectLv)
     self:UpdateFileShow(childBinder)
   end, function()
-    do return self.model.GetSelectLv end
-    return self.model.GetSelectLv, self.model
+    return self.model:GetSelectLv()
   end)
 end
 
@@ -148,8 +120,35 @@ function AwakerAffectionPanel:UpdateFileShow(binder)
 end
 
 function AwakerAffectionPanel:IsConditionFinish(conditionType, param)
-  do return AwakerAffectDataUtils.StoryOrVoiceUnlockCheck, self.awakerId, conditionType end
-  return AwakerAffectDataUtils.StoryOrVoiceUnlockCheck, self.awakerId, conditionType, param
+  return AwakerAffectDataUtils.StoryOrVoiceUnlockCheck(self.awakerId, conditionType, param)
+end
+
+function AwakerAffectionPanel:_IsSkinExclusiveFileCfg(config)
+  if config.AwakerSkin and 0 ~= config.AwakerSkin then
+    return true
+  end
+  return AwakerDataUtils.GetVoiceUnlockSkinItem(config) ~= nil
+end
+
+function AwakerAffectionPanel:_GetFavorUnlockLevel(config)
+  local lvCondition = CommonDefine.AwakerFileUnlock_Condition.AwakerFavorabilityLevel
+  if config.ConditionType == lvCondition then
+    return config.ConditionPara and config.ConditionPara[1]
+  end
+  if config.ConditionType_1 == lvCondition then
+    return config.ConditionPara_1 and config.ConditionPara_1[1]
+  end
+  return nil
+end
+
+function AwakerAffectionPanel:_TryAddFavorFileCfg(cfgMap, config, ownerMatched)
+  if not ownerMatched or self:_IsSkinExclusiveFileCfg(config) then
+    return
+  end
+  local lv = self:_GetFavorUnlockLevel(config)
+  if lv then
+    cfgMap[lv] = config
+  end
 end
 
 function AwakerAffectionPanel:UpdateRewardShow()
@@ -215,8 +214,7 @@ function AwakerAffectionPanel:BindReward(binder)
       end
     end
   end, function()
-    do return self.model.GetSelectLv end
-    return self.model.GetSelectLv, self.model
+    return self.model:GetSelectLv()
   end)
   local contentNodeLayout = self.ui.Content:GetComponent(typeof(CS.UnityEngine.UI.HorizontalLayoutGroup))
   if contentNodeLayout then
@@ -226,8 +224,7 @@ end
 
 function AwakerAffectionPanel:BindCurlike(binder)
   binder:BindToText(self.ui.Text_Steps, function()
-    do return self.model.GetAwakerLike end
-    return self.model.GetAwakerLike, self.model
+    return self.model:GetAwakerLike()
   end)
 end
 
@@ -261,22 +258,6 @@ function AwakerAffectionPanel:BindLvScroll(binder)
   end
 end
 
-function AwakerAffectionPanel:_UpdateLvScrollPosition()
-  local startMoveCnt = 2
-  local viewShowCnt = 4
-  local itemCnt = self.model:GetMaxLv() - 1
-  if viewShowCnt >= itemCnt then
-    return
-  end
-  self.ScrollRect = self.ui.ScrollView_Item:GetComponent(typeof(CS.UnityEngine.UI.ScrollRect))
-  local offsetPerItem = 1.0 / (itemCnt - viewShowCnt)
-  local lvIndex = self.model:GetSelectLv() - 1
-  if lvIndex > 2 then
-    local offset = lvIndex - startMoveCnt
-    self.ScrollRect.horizontalNormalizedPosition = offset * offsetPerItem
-  end
-end
-
 function AwakerAffectionPanel:BindIllustrate(binder)
   binder:BindButtonClick(self.ui.UI_Common_Btn_Question, function()
     local title = LT.Text("AwakerFavorability_Description_Title")
@@ -292,8 +273,7 @@ function AwakerAffectionPanel:BindMaskClose(binder)
 end
 
 function AwakerAffectionPanel:_IsAtBreakthroughLevel()
-  do return AwakerFavorabilityCfgUtils.HasBreakoutCost, self.awakerId, self.model:GetSelectLv() end
-  return AwakerFavorabilityCfgUtils.HasBreakoutCost, self.awakerId, self.model:GetSelectLv()
+  return AwakerFavorabilityCfgUtils.HasBreakoutCost(self.awakerId, self.model:GetSelectLv())
 end
 
 function AwakerAffectionPanel:_NeedBreakthrough()
@@ -312,8 +292,7 @@ function AwakerAffectionPanel:BindBreakthrough(binder)
     return
   end
   binder:BindToVisible(self.ui.Group_Breakthrough, function()
-    do return self._NeedBreakthrough end
-    return self._NeedBreakthrough, self
+    return self:_NeedBreakthrough()
   end)
   if self.ui.ScrollView_Breakthrough then
     local btCircular = self.ui.ScrollView_Breakthrough:GetComponent(T_CircularScrollView)
@@ -362,8 +341,7 @@ function AwakerAffectionPanel:BindBreakthrough(binder)
         end
       end
     end, function()
-      do return self.model.GetSelectLv end
-      return self.model.GetSelectLv, self.model
+      return self.model:GetSelectLv()
     end)
     local contentNode = self.ui.ScrollView_Breakthrough:GetComponent(T_ScrollRect).content
     local contentNodeLayout = contentNode and contentNode:GetComponent(typeof(CS.UnityEngine.UI.HorizontalLayoutGroup))
@@ -402,7 +380,7 @@ function AwakerAffectionPanel:_ReqBreakthrough()
     end
     self.model:UpdateBreakthroughLevel()
     self.model:UpdateMaxAndMinLv()
-    self:_UpdateLvScrollPosition()
+    self:BindLvScroll(self.binder)
     EventMgr.Instance.AwakerAffecttionEvent:Dispatch()
     local nextLv = self.model:GetSelectLv()
     UIManager.Instance:Reopen(Urls.ActiveSuccessPanel, LT.Text("AwakerFavorBreakThroughSuccessTip"), nil, nil, LT.Textf("AwakerFavorBreakThroughSuccessSubTip", nextLv - 1, nextLv), true)

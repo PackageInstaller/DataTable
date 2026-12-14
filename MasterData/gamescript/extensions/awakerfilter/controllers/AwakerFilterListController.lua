@@ -102,8 +102,7 @@ function AwakerFilterListController:ToggleAwaker(awakerTid)
   model:ToggleAwakerInSelectedList(awakerTid)
   self:CalculateSelectedType()
   model:Notify(NotifyId.OnAwakerFilterListChange, model:GetFilterType())
-  do return model.IsAwakerSelected, model end
-  return model.IsAwakerSelected, model, awakerTid, model:GetFilterType()
+  return model:IsAwakerSelected(awakerTid)
 end
 
 function AwakerFilterListController:ToggleSelectAll()

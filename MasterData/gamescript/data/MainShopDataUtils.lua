@@ -177,6 +177,7 @@ function MainShopDataUtils.OnRefreshChargeData(data)
     MainShopData.chargeData[key] = value
   end
   MainShopDataUtils.SetExchangeNum(data.exchangeNum)
+  ChargeModel.Instance:OnChargeDataChange()
 end
 
 function MainShopDataUtils.FindShopItemIndex(list, tid)
@@ -239,7 +240,7 @@ function MainShopDataUtils.PurchaseMonthCard(callback, monthCardType)
     if callback then
       callback()
     end
-    ShopController.Instance:OnMonthCardDataChanged(monthCardType)
+    MainShopController.Instance:OnMonthCardDataChanged(monthCardType)
   end, function(svrData)
     Logger.Info("PurchaseMonthCard Failed data ", table.tostring(svrData))
   end, monthCardType)
@@ -368,6 +369,21 @@ function MainShopDataUtils.GetFeatrueUnlockByMainShopTypeTag(typeTag)
   return unlocked
 end
 
+function MainShopDataUtils.GetShopLockTipByMainShopTypeTag(typeTag)
+  local tid, typeKey
+  if typeTag == CommonDefine.MainShopTypeTag.BattlePassReview then
+    tid = CommonDefine.FeatureId.BattlePass
+    typeKey = 0
+  else
+    tid = CommonDefine.FeatureId.Shop
+    typeKey = MainShopDataUtils.GetShopRealType(typeTag)
+  end
+  if not tid or not typeKey then
+    return nil
+  end
+  return PlayerDataUtils.GetFeatureLogicUnlockTips(tid, typeKey)
+end
+
 function MainShopDataUtils.IsShopInOpenTime(shopTypeTid)
   if not shopTypeTid then
     return true
@@ -452,6 +468,7 @@ function MainShopDataUtils.OnUpdateShopGoods(data)
     for _, itemId in ipairs(priceChange) do
       Alert.ShowStr(LT.Textf(str, ItemDataUtils.GetItemName(itemId)))
     end
+    GlobalDispatcher:Dispatch(NotifyId.OnMainShopGoodsDataSynced)
   end
 end
 
@@ -533,8 +550,7 @@ function MainShopDataUtils.GetLockShopStr(shopCfgId)
   local goodsConfig = DT.Shop[shopCfgId]
   local unlockType = MainShopDataUtils.GetShopItemLockedReason(shopCfgId)
   if MainShopDataUtils.ShopUnlockType2FuncMap[unlockType] and MainShopDataUtils.ShopUnlockType2FuncMap[unlockType].GetLockShopStrFunc then
-    do return MainShopDataUtils.ShopUnlockType2FuncMap[unlockType].GetLockShopStrFunc end
-    return MainShopDataUtils.ShopUnlockType2FuncMap[unlockType].GetLockShopStrFunc, goodsConfig
+    return MainShopDataUtils.ShopUnlockType2FuncMap[unlockType].GetLockShopStrFunc(goodsConfig)
   end
   return ""
 end
@@ -565,8 +581,7 @@ end
 function MainShopDataUtils.IsAwakerByShopId(shopCfgId)
   local goodsConfig = DT.Shop[shopCfgId]
   local itemId = goodsConfig.Item[1]
-  do return MainShopDataUtils.IsAwaker end
-  return MainShopDataUtils.IsAwaker, itemId
+  return MainShopDataUtils.IsAwaker(itemId)
 end
 
 function MainShopDataUtils.IsMaxPotencyByShopId(shopCfgId)
@@ -578,8 +593,7 @@ function MainShopDataUtils.IsMaxPotencyByShopId(shopCfgId)
   if not itemId then
     return false
   end
-  do return MainShopDataUtils.IsMaxPotencyByItemId end
-  return MainShopDataUtils.IsMaxPotencyByItemId, itemId
+  return MainShopDataUtils.IsMaxPotencyByItemId(itemId)
 end
 
 function MainShopDataUtils.IsMoonCardEndTsGreaterCurTs()
@@ -606,18 +620,29 @@ function MainShopDataUtils.IsMaxPotencyByItemId(itemId)
   return false
 end
 
-function MainShopDataUtils.GetCanBuyChipNum(itemTid)
-  local itemCfg = DT.Item[itemTid]
-  if not ItemDataUtils.IsAwakerChip(itemTid) then
-    return 0
+function MainShopDataUtils.IsMainExchangeShop(shopCfgId)
+  local goodsConfig = DT.Shop[shopCfgId]
+  local shopTypeId = goodsConfig and goodsConfig.ShopType
+  local shopTypeCfg = shopTypeId and DT.ShopType[shopTypeId]
+  local typeTag = shopTypeCfg and shopTypeCfg.TypeTag
+  return typeTag == CommonDefine.MainShopTypeTag.GoldShop or typeTag == CommonDefine.MainShopTypeTag.AdvanceDC or typeTag == CommonDefine.MainShopTypeTag.MainCopyShop or typeTag == CommonDefine.MainShopTypeTag.TowerShop or typeTag == CommonDefine.MainShopTypeTag.DailyChallenge
+end
+
+function MainShopDataUtils.IsNeedMaxLevelAlert(shopCfgId, itemTid)
+  local haveMaxLevel = ItemDataUtils.IsHaveMaxLevelWeapon(itemTid)
+  local isMaxPotency = MainShopDataUtils.IsMaxPotencyByShopId(shopCfgId)
+  if MainShopDataUtils.IsMainExchangeShop(shopCfgId) then
+    return haveMaxLevel and not isMaxPotency
   end
-  local awakerChipNum = ItemDataUtils.GetItemNum(itemTid)
-  local awakerTid = itemCfg.SpParam[1]
-  local awakerData = AwakerDataUtils.GetAwakerData(awakerTid)
-  local awakerPotencyLevel = awakerData and AwakerDataUtils.GetAwakerPotencyIndex(awakerTid, awakerData.potency) or 0
-  local chipMaxOwnedNum = DT.GetConstant("AwakerChipMaxOwnedNum")
-  do return math.max, chipMaxOwnedNum - (awakerChipNum + awakerPotencyLevel) end
-  return math.max, chipMaxOwnedNum - (awakerChipNum + awakerPotencyLevel), 0
+  return haveMaxLevel or isMaxPotency
+end
+
+function MainShopDataUtils.IsExcludeFromOneKeyBuy(shopItemData)
+  return ItemDataUtils.IsAwakerChip(shopItemData.itemTid) and MainShopDataUtils.IsMaxPotencyByShopId(shopItemData.tid)
+end
+
+function MainShopDataUtils.GetCanBuyChipNum(itemTid)
+  return ItemDataUtils.GetAwakerChipRemainOwnedNum(itemTid)
 end
 
 function MainShopDataUtils.OnOpenShop(shopType, onClose)
@@ -625,16 +650,12 @@ function MainShopDataUtils.OnOpenShop(shopType, onClose)
     MainShopDataUtils.UpdateEnergyMonthBySvrData(svrData)
   end, CommonDefine.MonthCardType.Energy)
   if MainShopData.isInit then
-    UIManager.Instance:Reopen(Urls.MainShopPanel, shopType, onClose)
+    UIManager.Instance:Reopen(Urls.MainShopView, shopType, onClose)
   else
     MainShopDataUtils.ReqShopData(function(_)
-      UIManager.Instance:Reopen(Urls.MainShopPanel, shopType, onClose)
+      UIManager.Instance:Reopen(Urls.MainShopView, shopType, onClose)
     end)
   end
-end
-
-function MainShopDataUtils.OpenAwakerClipOptionalPanel(itemTid, goodsTid)
-  UIManager.Instance:Reopen(Urls.AwakerClipOptionalPanel, itemTid, goodsTid)
 end
 
 function MainShopDataUtils.OpenEnergyMonthCardExchangePanel()
@@ -664,7 +685,7 @@ function MainShopDataUtils.ReqOnShopBuyGoods(uid, shopType, num, callback)
     if callback then
       callback(data)
     end
-    ShopExtModel.Instance:LocalNotify(NotifyId.OnUpdateShopGoodsList, data.shopType)
+    ShopExtModel.Instance:LocalNotify(NotifyId.OnMainShopUpdateShopGoodsList, data.shopType)
   end, nil, uid, shopType, num)
 end
 
@@ -679,7 +700,7 @@ function MainShopDataUtils.ReqBuyItem(shopItemTid, num, callback)
     if callback then
       callback(data)
     end
-    ShopExtModel.Instance:LocalNotify(NotifyId.OnUpdateShopGoodsList, data.shopType)
+    ShopExtModel.Instance:LocalNotify(NotifyId.OnMainShopUpdateShopGoodsList, data.shopType)
   end, nil, shopItemTid, shopCfg.ShopType, num or 1)
 end
 
@@ -723,7 +744,7 @@ function MainShopDataUtils.ReqOnBuyMultipleChooseItem(shopItemId, params, callba
     if callback then
       callback(data)
     end
-    ShopExtModel.Instance:LocalNotify(NotifyId.OnUpdateShopGoodsList, params.shopType)
+    ShopExtModel.Instance:LocalNotify(NotifyId.OnMainShopUpdateShopGoodsList, params.shopType)
   end, function(_, data)
     Logger.Debug("OnBuyMultipleChooseItem failed data", table.tostring(data))
   end, shopItemId, params)
@@ -763,8 +784,7 @@ function MainShopDataUtils.GetMonthCardRemainDays(endTs)
     return 0
   end
   local countdown = endTs - TimeUtils.GetServerTime()
-  do return TimeUtils.SecsToDays end
-  return TimeUtils.SecsToDays, countdown
+  return TimeUtils.SecsToDays(countdown)
 end
 
 function MainShopDataUtils.GetEnergyMonthCardTs()
@@ -825,8 +845,7 @@ end
 function MainShopDataUtils.GetShopDataByTag(typeTag)
   local shopTypeId = MainShopDataUtils.GetShopTypeIDByTag(typeTag)
   if shopTypeId then
-    do return MainShopDataUtils.GetShopData end
-    return MainShopDataUtils.GetShopData, shopTypeId
+    return MainShopDataUtils.GetShopData(shopTypeId)
   end
 end
 
@@ -842,6 +861,82 @@ function MainShopDataUtils.GetShopGoodDataByItemTid(shopType, itemTid)
     end
   end
   return nil
+end
+
+local itemTid2MainShopGoodsCache
+
+local function BuildItemTid2MainShopGoodsCache()
+  local cache = {}
+  for shopTid, shopCfg in pairs(DT.Shop or {}) do
+    local itemTids = shopCfg.Item
+    if itemTids and itemTids[1] then
+      local shopTypeId = shopCfg.ShopType
+      local shopTypeCfg = shopTypeId and DT.ShopType[shopTypeId] or nil
+      if shopTypeCfg and shopTypeCfg.MainShopType then
+        local candidateList = cache[itemTids[1]]
+        if not candidateList then
+          candidateList = {}
+          cache[itemTids[1]] = candidateList
+        end
+        table.insert(candidateList, {
+          shopTid = shopTid,
+          shopTypeId = shopTypeId,
+          sortId = shopTypeCfg.SortID or 0
+        })
+      end
+    end
+  end
+  return cache
+end
+
+local function FindShopGoodsData(shopTypeId, shopTid)
+  local goodsList = MainShopDataUtils.GetShopGoodsList(shopTypeId)
+  if not goodsList then
+    return nil
+  end
+  for _, goodsData in pairs(goodsList) do
+    if goodsData.tid == shopTid then
+      return goodsData
+    end
+  end
+  return nil
+end
+
+function MainShopDataUtils.GetExchangeShopSourceByItemTid(itemTid)
+  if not itemTid or itemTid <= 0 then
+    return nil
+  end
+  if nil == itemTid2MainShopGoodsCache then
+    itemTid2MainShopGoodsCache = BuildItemTid2MainShopGoodsCache()
+  end
+  local candidateList = itemTid2MainShopGoodsCache[itemTid]
+  if not candidateList then
+    return nil
+  end
+  local best, bestLocked
+  for _, candidate in ipairs(candidateList) do
+    local goodsData = FindShopGoodsData(candidate.shopTypeId, candidate.shopTid)
+    local onSaleData = {
+      tid = candidate.shopTid,
+      expireTs = goodsData and goodsData.expireTs or nil
+    }
+    if MainShopDataUtils.CheckShopItemIsOnSale(onSaleData) and (not goodsData or not MainShopDataUtils.IsShopSellOut(goodsData)) then
+      local source = {
+        shopTid = candidate.shopTid,
+        shopTypeId = candidate.shopTypeId,
+        sortId = candidate.sortId,
+        isLocked = nil ~= MainShopDataUtils.GetShopItemLockedReason(candidate.shopTid)
+      }
+      if source.isLocked then
+        if nil == bestLocked or source.sortId < bestLocked.sortId or source.sortId == bestLocked.sortId and source.shopTid < bestLocked.shopTid then
+          bestLocked = source
+        end
+      elseif nil == best or source.sortId < best.sortId or source.sortId == best.sortId and source.shopTid < best.shopTid then
+        best = source
+      end
+    end
+  end
+  return best or bestLocked
 end
 
 function MainShopDataUtils.CheckStageFirstClearGoodCanShow(shopData)
@@ -881,11 +976,9 @@ function MainShopDataUtils.GetNextFreshTime(refreshTime)
   local leftTime = refreshTime - TimeUtils.GetServerTime()
   local days, hours, minutes = TimeUtils.ShopItemFormat(leftTime)
   if days >= 1 then
-    do return LT.Textf, "UI_Recharge_Panel_DayShopItemRefresh", days end
-    return LT.Textf, "UI_Recharge_Panel_DayShopItemRefresh", days, hours
+    return LT.Textf("UI_Recharge_Panel_DayShopItemRefresh", days, hours)
   else
-    do return LT.Textf, "UI_Recharge_Panel_DayShopItemRefresh_Hour", hours end
-    return LT.Textf, "UI_Recharge_Panel_DayShopItemRefresh_Hour", hours, minutes
+    return LT.Textf("UI_Recharge_Panel_DayShopItemRefresh_Hour", hours, minutes)
   end
 end
 
@@ -893,11 +986,9 @@ function MainShopDataUtils.GetDeadline(OffSaleDate)
   local leftTime = tonumber(OffSaleDate) - TimeUtils.GetServerTime()
   local days, hours, minutes = TimeUtils.ShopItemFormat(leftTime)
   if days >= 1 then
-    do return LT.Textf, "UI_Recharge_Panel_Deadline", days end
-    return LT.Textf, "UI_Recharge_Panel_Deadline", days, hours
+    return LT.Textf("UI_Recharge_Panel_Deadline", days, hours)
   else
-    do return LT.Textf, "UI_Recharge_Panel_Deadline_Hour", hours end
-    return LT.Textf, "UI_Recharge_Panel_Deadline_Hour", hours, minutes
+    return LT.Textf("UI_Recharge_Panel_Deadline_Hour", hours, minutes)
   end
 end
 
@@ -905,11 +996,9 @@ function MainShopDataUtils.GetSpecialSaleTimeText(specialSaleEndTime)
   local leftTime = tonumber(specialSaleEndTime) - TimeUtils.GetServerTime()
   local days, hours, minutes = TimeUtils.ShopItemFormat(leftTime)
   if days >= 1 then
-    do return LT.Textf, "UI_Recharge_Panel_SpecialSaleDeadline", days end
-    return LT.Textf, "UI_Recharge_Panel_SpecialSaleDeadline", days, hours
+    return LT.Textf("UI_Recharge_Panel_SpecialSaleDeadline", days, hours)
   else
-    do return LT.Textf, "UI_Recharge_Panel_SpecialSaleDeadline_Hour", hours end
-    return LT.Textf, "UI_Recharge_Panel_SpecialSaleDeadline_Hour", hours, minutes
+    return LT.Textf("UI_Recharge_Panel_SpecialSaleDeadline_Hour", hours, minutes)
   end
 end
 
@@ -936,9 +1025,11 @@ function MainShopDataUtils.GetGoodRemaining(shopItemData)
     return 0
   end
   local itemType = itemCfg.Type
-  if itemType == cd.ItemType.Weapon and itemCfg.Quality == CommonDefine.CommonQuality.Orange then
-    local allRefineLevel = ItemDataUtils.GetWeaponAllRefineLevelByTid(itemTid)
-    rst = math.min(rst, DT.GetConstant("UnLockExtraSSRWeaponLv") + 1 - allRefineLevel)
+  if itemType == cd.ItemType.Weapon then
+    if MainShopDataUtils.IsMainExchangeShop(shopItemData.tid) or itemCfg.Quality == CommonDefine.CommonQuality.Orange then
+      local allRefineLevel = ItemDataUtils.GetWeaponAllRefineLevelByTid(itemTid)
+      rst = math.min(rst, DT.GetConstant("UnLockExtraSSRWeaponLv") + 1 - allRefineLevel)
+    end
   elseif ItemDataUtils.IsAwakerChip(itemTid) then
     rst = math.min(rst, ItemDataUtils.GetAwakerChipRemainOwnedNum(itemTid))
   end
@@ -1101,9 +1192,15 @@ function MainShopDataUtils.GetAwakerChipItems(data)
   local tmp = {}
   for _, v in ipairs(data) do
     local itemTid = v.itemTid
-    local awakerTid = ItemDataUtils.GetAwakerTidByItemTid(itemTid)
-    if not ItemDataUtils.IsAwakerChip(itemTid) or AwakerDataUtils.HasOwnedAwaker(awakerTid) then
+    local itemCfg = ItemDataUtils.GetItemConfig(itemTid)
+    if not itemCfg then
+      Logger.Warn("MainShopDataUtils.GetAwakerChipItems item config nil, tid=" .. tostring(itemTid))
       table.insert(tmp, v)
+    else
+      local awakerTid = ItemDataUtils.GetAwakerTidByItemTid(itemTid)
+      if not ItemDataUtils.IsAwakerChip(itemTid) or AwakerDataUtils.HasOwnedAwaker(awakerTid) then
+        table.insert(tmp, v)
+      end
     end
   end
   return tmp
@@ -1130,8 +1227,7 @@ function MainShopDataUtils.GetMoonCardCountDownDay()
   end
   local endTs = MainShopDataUtils.GetMoonCardEndTs()
   local curTs = TimeUtils.GetServerTime()
-  do return TimeUtils.ConvertTime end
-  return TimeUtils.ConvertTime, endTs - curTs
+  return TimeUtils.ConvertTime(endTs - curTs)
 end
 
 function MainShopDataUtils.GetExchangeNum()
@@ -1230,8 +1326,7 @@ function MainShopDataUtils.UpdateEnergyMonthBySvrData(svrData)
 end
 
 function MainShopDataUtils.GetStageFirstClearLockStr(goodsConfig)
-  do return LT.Text end
-  return LT.Text, goodsConfig.UnlockText
+  return LT.Text(goodsConfig.UnlockText)
 end
 
 function MainShopDataUtils.GetHaveSpecificItemLockStr(goodsConfig)
@@ -1240,13 +1335,11 @@ function MainShopDataUtils.GetHaveSpecificItemLockStr(goodsConfig)
   end
   local _, itemTid = goodsConfig.UnlockCondPara[1], goodsConfig.UnlockCondPara[2]
   local itemName = ItemDataUtils.GetItemName(tonumber(itemTid))
-  do return LT.Textf, "UI_Recharge_Panel_HaveItemCondition" end
-  return LT.Textf, "UI_Recharge_Panel_HaveItemCondition", itemName
+  return LT.Textf("UI_Recharge_Panel_HaveItemCondition", itemName)
 end
 
 function MainShopDataUtils.GetPlayerLevelConditionLockStr(goodsConfig)
-  do return LT.Textf, "UI_Recharge_Panel_PlayerLevelCondition" end
-  return LT.Textf, "UI_Recharge_Panel_PlayerLevelCondition", goodsConfig.PlayerLevelCondition
+  return LT.Textf("UI_Recharge_Panel_PlayerLevelCondition", goodsConfig.PlayerLevelCondition)
 end
 
 MainShopDataUtils.ShopUnlockType2FuncMap = {

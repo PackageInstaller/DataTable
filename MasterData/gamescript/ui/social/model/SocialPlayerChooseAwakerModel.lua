@@ -20,8 +20,7 @@ local function createSocialPlayerChooseAwakerModelState(initData)
   
   function state.awakerMap()
     if not state.includeNotOwnedOpened then
-      do return end
-      return AwakerDataUtils.GetOwnedAwakerMap, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      return AwakerDataUtils.GetOwnedAwakerMap()
     end
     local ret = {}
     local awakerMap = AwakerDataUtils.GetAwakerDataMap() or {}

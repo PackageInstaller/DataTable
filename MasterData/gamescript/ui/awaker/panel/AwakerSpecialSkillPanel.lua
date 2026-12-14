@@ -15,13 +15,11 @@ function AwakerSpecialSkillPanel:OnBind(binder)
   binder:BindButtonClick(self.ui.Btn_Mask, System.fn(self, self._OnFilterMaskClick))
   binder:BindToVisible(self.ui.Btn_Mask, System.fn(self, self._OnFilterMaskVisible))
   binder:BindZ1Button(self.ui.Button_Tips, System.fn(self, self._OnFilterTypeClick), nil, function()
-    do return self.model.GetSpecialSkillEffectTypeName, self.model end
-    return self.model.GetSpecialSkillEffectTypeName, self.model, self.model.filter
+    return self.model:GetSpecialSkillEffectTypeName(self.model.filter)
   end)
   binder:BindToVisible(self.ui.UI_Popup_Type, System.fn(self, self._FiltersVisibleFunc))
   binder:BindToText(self.ui.Text_C_Type, function()
-    do return self.model.GetSpecialSkillEffectTypeName, self.model end
-    return self.model.GetSpecialSkillEffectTypeName, self.model, self.model.filter
+    return self.model:GetSpecialSkillEffectTypeName(self.model.filter)
   end)
   binder:BindToText(self.ui.Text_Tips, System.fn(self, self._GetActiveNum))
   binder:BindComponent(BtnCloseItem(self.ui.UI_Common_Btn_Back2, System.fn(self, self.Close)))
@@ -45,8 +43,7 @@ end
 
 function AwakerSpecialSkillPanel:_GetActiveNum()
   local numInfo = self.model:GetSpecialSkillActiveNum(self.model.filter)
-  do return LT.Textf, "SpecialSkillActiveNumText", numInfo.activeNum end
-  return LT.Textf, "SpecialSkillActiveNumText", numInfo.activeNum, numInfo.totalNum
+  return LT.Textf("SpecialSkillActiveNumText", numInfo.activeNum, numInfo.totalNum)
 end
 
 function AwakerSpecialSkillPanel:_GetEffectList()
@@ -91,8 +88,7 @@ function AwakerSpecialSkillPanel:_OnFilterUpdate(itemBinder, go, index)
     end
     return Z1ButtonState.Normal
   end, function()
-    do return self.model.GetSpecialSkillEffectTypeName, self.model end
-    return self.model.GetSpecialSkillEffectTypeName, self.model, filterType
+    return self.model:GetSpecialSkillEffectTypeName(filterType)
   end)
 end
 

@@ -17,8 +17,7 @@ function ResonanceItem:OnBind(binder)
   self:BindRedPoint()
   self:BindResonanceSelected()
   binder:BindToText(self.ui.Text_Name, function()
-    do return self.resonanceModel.GetResonanceLevelProgress, self.resonanceModel end
-    return self.resonanceModel.GetResonanceLevelProgress, self.resonanceModel, self.resonanceConfig.ID
+    return self.resonanceModel:GetResonanceLevelProgress(self.resonanceConfig.ID)
   end)
   binder:BindButtonClick(self.ui.Btn_Click, System.fn(self, self.OnClick))
   binder:BindToVisible(self.ui.Group_Senior, function()
@@ -47,8 +46,7 @@ function ResonanceItem:OnBind(binder)
     self.ui.bg_High_Square:SetActive(isElite)
     self.ui.bg_High_Circle:SetActive(not isElite)
   end, function()
-    do return self.resonanceModel.GetResonanceType, self.resonanceModel end
-    return self.resonanceModel.GetResonanceType, self.resonanceModel, self.resonanceConfig.ID
+    return self.resonanceModel:GetResonanceType(self.resonanceConfig.ID)
   end)
 end
 
@@ -75,8 +73,7 @@ function ResonanceItem:BindResonanceState()
     return not ResonanceDataUtils.IsResonanceUnLocked(self.resonanceConfig.ID)
   end)
   self.binder:BindToVisible(self.ui.Group_Normal, function()
-    do return ResonanceDataUtils.IsResonanceActive end
-    return ResonanceDataUtils.IsResonanceActive, self.resonanceConfig.ID
+    return ResonanceDataUtils.IsResonanceActive(self.resonanceConfig.ID)
   end)
   self.binder:BindToVisible(self.ui.Group_High, function()
     return not ResonanceDataUtils.IsResonanceActive(self.resonanceConfig.ID) and ResonanceDataUtils.IsResonanceUnLocked(self.resonanceConfig.ID)
@@ -85,16 +82,13 @@ end
 
 function ResonanceItem:BindResonanceIcon()
   self.binder:BindToImage(self.ui.Group_Unclickable_Icon, function()
-    do return self.resonanceModel.GetResonanceUnlockIcon, self.resonanceModel end
-    return self.resonanceModel.GetResonanceUnlockIcon, self.resonanceModel, self.resonanceConfig.ID
+    return self.resonanceModel:GetResonanceUnlockIcon(self.resonanceConfig.ID)
   end)
   self.binder:BindToImage(self.ui.Group_Normal_Icon, function()
-    do return self.resonanceModel.GetResonanceIcon, self.resonanceModel end
-    return self.resonanceModel.GetResonanceIcon, self.resonanceModel, self.resonanceConfig.ID
+    return self.resonanceModel:GetResonanceIcon(self.resonanceConfig.ID)
   end)
   self.binder:BindToImage(self.ui.Group_High_Icon, function()
-    do return self.resonanceModel.GetResonanceUnactionIcon, self.resonanceModel end
-    return self.resonanceModel.GetResonanceUnactionIcon, self.resonanceModel, self.resonanceConfig.ID
+    return self.resonanceModel:GetResonanceUnactionIcon(self.resonanceConfig.ID)
   end)
 end
 

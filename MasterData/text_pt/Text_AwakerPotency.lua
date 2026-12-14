@@ -6,10 +6,10 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_122466_PotencyDesc = {
-    Text = "Para cada 1% de Resistência à Morte que Mouchette, sua Roda do Destino e Pacto possuírem, aumente a Taxa de Crítico e o Dano Crítico em 0,15%. Cada vez que a Resistência à Morte for ativada, o Dano Crítico fornecido por \"Viajante do Névoa\" é duplicado nesta batalha."
+    Text = "Mouchette ganha 0,15% de taxa crítica e dano crítico para cada 1% de Resistência à Morte proveniente dela mesma, da Roda do destino e do Mystik, e cada vez que a Resistência à Morte é ativada, o dano crítico fornecido pelo \"Viajante da Névoa\" é dobrado nesta batalha."
   },
   AwakerPotency_122466_PotencyName = {
-    Text = "Viajante do Reino da Névoa"
+    Text = "Viajante da Névoa"
   },
   AwakerPotency_122467_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -24,7 +24,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_122471_PotencyDesc = {
-    Text = "\"A Explosão Humana\" gera 1 cópia temporária de um cartão \"Golpe\" que não seja o último \"Golpe\" jogado e reduz seu Custo de Aritmética em 1."
+    Text = "\"A Explosão Humana\" gera 1 cópia temporária de um \"golpe\" que não seja o último \"golpe\" jogado e reduz seu consumo de potência de cálculo em -1."
   },
   AwakerPotency_122471_PotencyName = {
     Text = "O passado que não podemos voltar"
@@ -36,7 +36,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_122474_PotencyDesc = {
-    Text = "\"Shining☆Tornado\" aumenta o número de instâncias de dano de Mouchette em +1 neste turno."
+    Text = "\"Brilho☆Redemoinho\" aumenta o número de dano de Mouchette em +1 neste turno."
   },
   AwakerPotency_122474_PotencyName = {
     Text = "Esculpindo um futuro"
@@ -96,7 +96,7 @@ local Text_AwakerPotency = readonly({
     Text = "\"Atração até os ossos\": Fusão de embriões +15. Para cada 1% de Dano potencializado que Xu, suas Rodas do destino e Mystiks possuem, a Fusão de embriões obtida por este efeito +0.2."
   },
   AwakerPotency_125356_PotencyName = {
-    Text = "Inimizade do Coração"
+    Text = "Rancor emocional"
   },
   AwakerPotency_125357_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -105,22 +105,22 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_125359_PotencyDesc = {
-    Text = "O número máximo de pilhas de \"Encantamento\" aumenta de 5 para 10. \"Voto da Névoa\" dobra o efeito de \"Ressonância\" para a próxima instância acionada por ele mesmo."
+    Text = "Limite de \"Embriagado\" aumentado de 5 para 10. \"Voto na Névoa Noturna\" dobra o efeito de \"Ressonância\" que será acionado na próxima vez."
   },
   AwakerPotency_125359_PotencyName = {
-    Text = "Beijo do Nirvana"
+    Text = "Beijo de Felicidade"
   },
   AwakerPotency_125360_PotencyDesc = {
     Text = "Fusão de embriões +100. Ao escolher \"Promessa\", o \"Envenenamento\" e \"Embriagado\" infligidos são triplicados; ao escolher \"Roubo de Alma\", acumula Forno Carmesim igual a 20% da Constituição para cada capa de \"Embriagado\" removida."
   },
   AwakerPotency_125360_PotencyName = {
-    Text = "Tumba Kármica"
+    Text = "Sepultamento no Mar do Pecado"
   },
   AwakerPotency_125361_PotencyDesc = {
-    Text = "\"Golpe\" e \"Defesa\" ganham Ressonância 3: ganhe adicionalmente 15 Aliemus."
+    Text = "\"golpear\" e \"Defesa\" ganham Ressonância 3: ganham 15 pontos de Fúria adicionais."
   },
   AwakerPotency_125361_PotencyName = {
-    Text = "Ventilador e Foice"
+    Text = "Leque e Foice"
   },
   AwakerPotency_13057_PotencyDesc = {
     Text = "Despertar \"Auto-bloqueio\" é reforçado: Ao ser Disparado, outro Corpo Desperto com a menor Fúria ganha 80 de Fúria."
@@ -139,7 +139,7 @@ local Text_AwakerPotency = readonly({
     Text = "Brincando e rindo"
   },
   AwakerPotency_13060_PotencyDesc = {
-    Text = "'A \"Troca Equivalente\" aumenta em 20% os efeitos de recuperação de saúde e de descarte, a cada carta descartada, recupera saúde adicional e ganha um escudo equivalente.'"
+    Text = "\"Troca equivalente\" aumenta os efeitos de Recuperar vida básico e Recuperar vida por descarte em 20%. Para cada carta descartada, uma quantidade adicional de Vida é recuperada e uma quantidade igual de Escudo é obtida."
   },
   AwakerPotency_13060_PotencyName = {
     Text = "Escapar da morte"
@@ -157,7 +157,7 @@ local Text_AwakerPotency = readonly({
     Text = "Passagem infinita"
   },
   AwakerPotency_13064_PotencyDesc = {
-    Text = "Aumenta o efeito de veneno causado por Nínfea em 50% por 3 turnos."
+    Text = "Aumenta o efeito de Envenenamento causado por Nymphaea em 50%, durando 3 turnos."
   },
   AwakerPotency_13064_PotencyName = {
     Text = "Cerimônia fúnebre no mar profundo"
@@ -190,7 +190,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13074_PotencyDesc = {
-    Text = "Um tentáculo ataca 5 vezes, obtendo um Contra-ataque de 25% ao dano causado."
+    Text = "1 tentáculo ataca 5 vezes, ganhando 25% de Contrataque do dano causado."
   },
   AwakerPotency_13074_PotencyName = {
     Text = "Vontade teimosa"
@@ -211,7 +211,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13080_PotencyDesc = {
-    Text = "\"\"Carícia do Passado\" aumenta a Força em 50%, e os efeitos do \"Instinto Sagrado\" são duplicados."
+    Text = "\"Carícia do passado\"aumenta o poder obtido em 50%,\"Instinto sagrado\"duplica o efeito selecionado"
   },
   AwakerPotency_13080_PotencyName = {
     Text = "Se esconder na floresta"
@@ -229,13 +229,13 @@ local Text_AwakerPotency = readonly({
     Text = "Sangue inseparável"
   },
   AwakerPotency_13083_PotencyDesc = {
-    Text = "\"Poof!\" O Artífice ganha 3 Aliemus para cada cartão embaralhado."
+    Text = "\"Desaparecer completamente!\" A cada carta embaralhada, o Ilusionista ganha 3 pontos de fúria"
   },
   AwakerPotency_13083_PotencyName = {
     Text = "Leitura de mentes"
   },
   AwakerPotency_13084_PotencyDesc = {
-    Text = "\"Arte Perdida\"Aumenta o dano base e o escudo em 25%, com um adicional de 25% de aumento na taxa de crítico e no dano crítico."
+    Text = "\"'A Arte Perdida' aumenta o dano base e a proteção em 25%, e também recebe um bônus de 25% em taxa crítica e dano crítico.\""
   },
   AwakerPotency_13084_PotencyName = {
     Text = "Festa da arte"
@@ -273,7 +273,7 @@ local Text_AwakerPotency = readonly({
     Text = "\"Vórtice! Fluxo! Bala!\" causa adicionalmente Dano Puro igual a 0,5% da Vida máxima do alvo. Domínio de área +50 após usar \"Abismo! Vórtice! Canhão!\".\nPara cada ponto de Domínio de área que Mosk, suas Rodas do destino e Mystiks possuem: \"Vórtice! Fluxo! Bala!\" causa Dano Puro extra igual a 0,005% da Vida máxima do alvo, e o Domínio de área ganho após lançar \"Abismo! Vórtice! Canhão!\" aumenta em 0,5."
   },
   AwakerPotency_130904_PotencyName = {
-    Text = "Marés infinitas e ondulantes"
+    Text = "Onda incessante"
   },
   AwakerPotency_130905_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -312,7 +312,7 @@ local Text_AwakerPotency = readonly({
     Text = "\"Golpear\" e \"Defesa\" de Mosk aumentam a Taxa de Crítico da próxima Fúria Explosiva de Mosk em +10%, e reduzem o consumo básico de Poder de cálculo do próximo \"Carregar\" em 1."
   },
   AwakerPotency_130914_PotencyName = {
-    Text = "Abismo Rugidor"
+    Text = "O Abismo Estrondoso"
   },
   AwakerPotency_130915_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -381,7 +381,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desejo Insaciável"
   },
   AwakerPotency_13107_PotencyDesc = {
-    Text = "\"O Golpe Básico obtém uma <RetaliateIconKeywords:retaliação> temporária de 50% do dano. A Defesa Básica obtém uma <RetaliateIconKeywords:retaliação> equivalente a [Arg1]% do poder de ataque.\""
+    Text = "\"O Golpe Básico obtém uma retaliação temporária de 50% do dano. A Defesa Básica obtém uma retaliação equivalente a [Arg1]% do poder de ataque.\""
   },
   AwakerPotency_13107_PotencyName = {
     Text = "Aproveite a dor"
@@ -441,7 +441,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13123_PotencyDesc = {
-    Text = "\"Escamas Protetoras\" Escudo aumentado em 20% e ganha Retenção."
+    Text = "\"Escamas protetoras\" aumentam o escudo em 20% e garantem retenção"
   },
   AwakerPotency_13123_PotencyName = {
     Text = "Agregação de Escamas e Espinhos"
@@ -459,7 +459,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13127_PotencyDesc = {
-    Text = "\"Dançar para a Destruição\" Puxe 1 carta para cada 2 cartas descartadas."
+    Text = "\"Dança para a destruição\"descarte 2 cartas para comprar 1 carta"
   },
   AwakerPotency_13127_PotencyName = {
     Text = "Aurora Final"
@@ -468,7 +468,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13129_PotencyDesc = {
-    Text = "Preencha sua mão com \"Grito, Sangue!\" com Esgotamento e Passageiro. Uvhash causa 1 instância a mais de dano neste turno."
+    Text = "Preenche a mão com \"Grite, sangue!\" com Exaustão e Nada. Uvhash causa 1 instância adicional de Dano neste turno."
   },
   AwakerPotency_13129_PotencyName = {
     Text = "Dom da Blood Surge"
@@ -513,7 +513,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13142_PotencyDesc = {
-    Text = "\"Ferve, sangue!\" Aumenta o dano base em 33% e causa 2 danos adicionais quando a vida está abaixo de 25%."
+    Text = "\"Ferva, sangue!\"Dano base aumentado em 33%, causa 2 danos extras quando a vida está abaixo de 25%"
   },
   AwakerPotency_13142_PotencyName = {
     Text = "Canto fúnebre de Roma"
@@ -531,7 +531,7 @@ local Text_AwakerPotency = readonly({
     Text = "Despertar \"Maldição de estagnação\" é aprimorado: Após Aigis liberar Fúria Explosiva, sua próxima \"Defesa\" entra em efeito 3 vezes, Dano básico da Fúria Explosiva +50%."
   },
   AwakerPotency_13145_PotencyName = {
-    Text = "Lágrima cristalizada"
+    Text = "Lágrimas congeladas"
   },
   AwakerPotency_13146_PotencyDesc = {
     Text = "Causa Dano Puro adicional igual a 15% da Vida máxima do alvo a todos os inimigos. O Dano básico de \"Bicho do Caos\" +100% para esta batalha."
@@ -561,7 +561,7 @@ local Text_AwakerPotency = readonly({
     Text = "Integridade ao encontrar dinheiro"
   },
   AwakerPotency_13153_PotencyDesc = {
-    Text = "\"Escolhido\" aumenta a Maestria do Reino em 20 pontos, concede Preparar 1 e Retenção."
+    Text = "\"O escolhido\" aumenta a maestria no reino em 20 pontos, ganhando Preparação 1 e Reserva"
   },
   AwakerPotency_13153_PotencyName = {
     Text = "Chegada Final"
@@ -576,7 +576,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13157_PotencyDesc = {
-    Text = "Não consome mais o Sonogênico, desencadeia simultaneamente \"Vinculação Hipnótica\", \"Contra-ataque de Sono\" e \"Ecos de Sussurros\"."
+    Text = "superexaltação：Não consome Guia de sonhos, desencadeia simultaneamente \"Hipnose vascular\", \"Contra-ataque de sono profundo\" e \"Ecos de sussurros\"."
   },
   AwakerPotency_13157_PotencyName = {
     Text = "Guia dos Sonhos Perdidos"
@@ -606,7 +606,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13165_PotencyDesc = {
-    Text = "\"Carnaval Mágico\"Puxe uma carta extra. Puxar uma carta de Sintoma ou de Estado também causa 1 Dano a um inimigo aleatório."
+    Text = "\"Carnaval Mágico\"puxa 1 carta extra; puxar uma carta de sintoma ou carta de estado também causará 1 dano a um inimigo aleatório"
   },
   AwakerPotency_13165_PotencyName = {
     Text = "Ilusão de ótica"
@@ -639,10 +639,10 @@ local Text_AwakerPotency = readonly({
     Text = "Despertar do Conhecimento Espiritual \"Ajuste de parâmetros\" é aprimorado: Depois que Erica liberar Fúria Explosiva, sua Fúria Explosiva adicionalmente desfruta de 1x bônus de Força e Alerta."
   },
   AwakerPotency_13174_PotencyName = {
-    Text = "Decreto Final"
+    Text = "Fim do Acordo"
   },
   AwakerPotency_13175_PotencyDesc = {
-    Text = "\"Dano de Decapitação\" ganha um multiplicador de bônus de Força dobrado para cada Tentáculo."
+    Text = "\"Dano de decapitação\" para cada tentáculo, aumenta o bônus de força de \"Dano de decapitação\" em 1 vez"
   },
   AwakerPotency_13175_PotencyName = {
     Text = "Morte e renascimento"
@@ -690,7 +690,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13185_PotencyDesc = {
-    Text = "\"A Onda da Indulgência\" é considerada uma \"batida\", e a Força adquirida é dobrada."
+    Text = "\"Onda Desenfreada\" é considerado um \"Golpe\", e a força recebida é dobrada"
   },
   AwakerPotency_13185_PotencyName = {
     Text = "Vontade de Luta Elevada"
@@ -759,7 +759,7 @@ local Text_AwakerPotency = readonly({
     Text = "Eu vou me transformar em um monstro para você"
   },
   AwakerPotency_13187_PotencyDesc = {
-    Text = "O Poder Total aumentado em 100%. A Taxa Crítica e o Dano Crítico de todos os despertadores aumentados em 10%."
+    Text = "superexaltação：O poder obtido aumenta em 100%, a Taxa de Crítico e o Dano crítico de todos os Corpo Desperto aumentam em 10%."
   },
   AwakerPotency_13187_PotencyName = {
     Text = "Beijo de Sangue Pálido"
@@ -823,7 +823,7 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_13205_PotencyName = {Text = "Nascido"},
   AwakerPotency_13206_PotencyDesc = {
-    Text = "\"Compaixão da Beleza\" ganha escudos iguais a [Arg1]% da defesa para cada tentáculo presente. (O efeito aumenta com o nível da \"Compaixão da Beleza\".)"
+    Text = "\"Compaixão pela Beleza\" para cada tentáculo, ganha adicionalmente um escudo equivalente a [Arg1]% da defesa. (O efeito aumenta com o nível de \"Compaixão pela Beleza\")"
   },
   AwakerPotency_13206_PotencyName = {
     Text = "Rastejante diante da beleza"
@@ -838,7 +838,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13209_PotencyDesc = {
-    Text = "Obtenha 24 pontos de domínio do reino. A próxima carta de comando \"24\" terá efeito 3 vezes."
+    Text = "Obtém 24 pontos de Domínio de área. A próxima Carta de comando de \"24\" terá efeito 3 vezes."
   },
   AwakerPotency_13209_PotencyName = {
     Text = "Anatomia distorcida"
@@ -859,7 +859,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13215_PotencyDesc = {
-    Text = "\"Quando 'Abraço do Puxa-saco' ativa Devorar, a Força adquirida é dobrada.\""
+    Text = "\"Abraço do Adulador\" dobra a força ao ativar Devorar"
   },
   AwakerPotency_13215_PotencyName = {
     Text = "Notas do Porão"
@@ -877,7 +877,7 @@ local Text_AwakerPotency = readonly({
     Text = "Renascimento da Pátria"
   },
   AwakerPotency_13219_PotencyDesc = {
-    Text = "\"Defesa Básica\" aumenta o escudo ganho em 25%, ganhando um contra-ataque igual ao escudo."
+    Text = "\"Defesa Básica\" aumenta a geração de Escudo em +25% e concede Contrataque equivalente à quantidade de Escudo."
   },
   AwakerPotency_13219_PotencyName = {
     Text = "Canção Murcha"
@@ -941,7 +941,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13233_PotencyDesc = {
-    Text = "\"Análise Ofensiva\" concede um adicional de 35 Keyflare Regen para cada custo de 1 em Aritmética de cada carta comprada."
+    Text = "\"Análise ofensiva\" para cada 1 ponto de poder gasto, ganha 35 pontos de recarga de chave de prata"
   },
   AwakerPotency_13233_PotencyName = {
     Text = "Expectativa Desconhecida"
@@ -1007,7 +1007,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13236_PotencyDesc = {
-    Text = "No início do turno, restaura HP equivalente a [Arg1]% da CON da boneca, durando 3 turnos. (o efeito escala com o nível da habilidade \"Racionalidade, Verdade e Realidade\")."
+    Text = "No início do turno, recupera Vida equivalente a [Arg1]% da Constituição da Doll, durando 3 turnos. (O efeito aumenta conforme o nível de \"Razão, Verdade e Realidade\")."
   },
   AwakerPotency_13236_PotencyName = {
     Text = "Análise mental"
@@ -1193,13 +1193,13 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13243_PotencyDesc = {
-    Text = "\"Transformação de Autodestruição\" aplica 1 turno de Vulnerável a todos os inimigos quando \"Excitação\" é escolhida, e aplica 1 turno de Fraqueza a todos os inimigos quando \"Maldição\" é escolhida."
+    Text = "\"Modo de Autodestruição\"Ao selecionar \"Excitação\", aplique 1 turno de vulnerabilidade a todos os inimigos. Ao selecionar \"Maldição\", aplique 1 turno de fraqueza a todos os inimigos."
   },
   AwakerPotency_13243_PotencyName = {
     Text = "Vindo do Céu Norte"
   },
   AwakerPotency_13244_PotencyDesc = {
-    Text = "\"Lâmina Desafiadora\" é considerada como \"Ataque.\" O dano base de \"Ataque\" de Lotan aumenta em 30%."
+    Text = "\"Lâmina indomada\"é considerada \"Golpe\". O dano base de \"Golpe\" de lotan aumenta em 30%"
   },
   AwakerPotency_13244_PotencyName = {
     Text = "Vento de espada indomável"
@@ -1211,7 +1211,7 @@ local Text_AwakerPotency = readonly({
     Text = "Enviado da Extinção"
   },
   AwakerPotency_13246_PotencyDesc = {
-    Text = "\"Fim, Porta da Verdade e Abismo\" e \"Colapso do Destino\" aumentam a quantidade base de Veneno em 50%, com um aumento adicional de 15% para cada camada de \"Final\". O limite de empilhamento para as camadas de \"Final\" foi removido."
+    Text = "A quantidade base de veneno causada por \"O fim, a verdade e a porta do abismo\" e \"Colapso do destino\" aumenta em 50%, e cada camada de \"Fim\" aumenta adicionalmente em 15%, sem limite máximo de acumulação para as camadas de Fim."
   },
   AwakerPotency_13246_PotencyName = {
     Text = "Mycélium ressonante"
@@ -1293,7 +1293,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13271_PotencyDesc = {
-    Text = "Faz com que os próximos 3 cartas de comando de Sorel tenham efeito 2 vezes. Cada vez que esta Exaltação causar dano, ao final do turno, cura HP igual a CON [Arg1]%."
+    Text = "Faz com que as próximas 3 Cartas de comando de Sorel tenham efeito 2 vezes. Cada vez que esta Fúria Explosiva causar Dano, ao final do turno, cura Vida igual a [Arg1]% da Constituição."
   },
   AwakerPotency_13271_PotencyName = {
     Text = "Desejo Infinito de Rosa"
@@ -1353,7 +1353,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13287_PotencyDesc = {
-    Text = "Coloque 3 cartas \"Sonho Sem Cor\" que aumentam a cura em 50% na mão e anexe Exaustão."
+    Text = "Coloca na mão 3 \"Sonho Branco Puro\" que aumentam a recuperação em 50% e adiciona exaustão."
   },
   AwakerPotency_13287_PotencyName = {
     Text = "Vigília da Deusa"
@@ -1386,7 +1386,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13295_PotencyDesc = {
-    Text = "Embaralhe 1 <DerivativeCardKeywords_43:\"Cozinha Maravilhosa\"> na pilha de compra e na pilha de descarte, respectivamente."
+    Text = "Embaralha 1 <DerivativeCardKeywords_43:\"Prato Maravilhoso\"> no Mazo de robo e no Monte de descarte, respectivamente."
   },
   AwakerPotency_13295_PotencyName = {
     Text = "Refeição farta"
@@ -1431,7 +1431,7 @@ local Text_AwakerPotency = readonly({
     Text = "Precipitado de protoplasma"
   },
   AwakerPotency_13306_PotencyDesc = {
-    Text = "\"Halberd Despedaçado\" concede [Arg1] Aliemus. (O efeito aumenta com o nível do \"Halberd Despedaçado\")"
+    Text = "\"Lança Quebrada\" ganha [Arg1] Loucura. (Efeito aumenta com o nível de \"Lança Quebrada\")"
   },
   AwakerPotency_13306_PotencyName = {
     Text = "Despertar da Linhagem Sanguínea"
@@ -1452,7 +1452,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13312_PotencyDesc = {
-    Text = "\"\"Dor de Desejos Não Satisfeitos\" ganha 10 Aliemus."
+    Text = "\"Dor da Insatisfação\" ganha 10 pontos de loucura"
   },
   AwakerPotency_13312_PotencyName = {
     Text = "Vá para o sol"
@@ -1461,7 +1461,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13314_PotencyDesc = {
-    Text = "Escudo obtido +200%. \"A Arte Perdida\" e \"Golpe Básico\" desfrutam de um bônus adicional de 100% em escudo durante esta batalha."
+    Text = "Escudo obtido +200%. \"Arte Perdida\" e \"Golpe Básico\" recebem um bônus adicional de 100% em Escudo nesta batalha."
   },
   AwakerPotency_13314_PotencyName = {
     Text = "Promessa do Mar de Coral"
@@ -1485,7 +1485,7 @@ local Text_AwakerPotency = readonly({
     Text = "Tudo pela justiça"
   },
   AwakerPotency_13320_PotencyDesc = {
-    Text = "Adicione 1 \"Postura de Combate\" e \"Corte de Precisão\" com exaustão à sua mão. O dano crítico de Alva nesta batalha é aumentado em 25%."
+    Text = "superexaltação：Coloca 1 \"Posição de combate\" e 1 \"Lâmina do Olho do Coração\" adicionais com exaustão na mão. O Dano crítico de Alva nesta luta +25%."
   },
   AwakerPotency_13320_PotencyName = {
     Text = "Justiça e verdade caminham juntas"
@@ -1494,7 +1494,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13322_PotencyDesc = {
-    Text = "\"Reconstrução Psíquica\" ganha escudos iguais a [Arg1]% da defesa para cada cartão descartado (o efeito aumenta com o nível de \"Reconstrução Psíquica\"). Puxe 1 cartão imediatamente se um salto for acionado."
+    Text = "\"Reconstrução psíquica\" para cada carta descartada, você obtém um escudo equivalente a [Arg1]% da defesa na próxima rodada (o efeito aumenta com o nível de \"Reconstrução Psíquica\"). Se um salto for acionado, imediatamente compre 1 carta"
   },
   AwakerPotency_13322_PotencyName = {
     Text = "Terra Perdida"
@@ -1521,7 +1521,7 @@ local Text_AwakerPotency = readonly({
     Text = "Providência Desafiadora"
   },
   AwakerPotency_13329_PotencyDesc = {
-    Text = "Ao escolher \"Usurpar\", o Dano Base de \"Domínio da Lâmina\" adicionado à sua mão é aumentado em 400%, e o Custo de Aritmética se torna 0. Ao escolher \"Dormência\", \"Domínio da Lâmina\" não é adicionado, e em vez disso, 2 cartas de \"Dano de Decapitação\" são adicionadas à sua mão, concedendo-lhes \"Exaurir\", \"Preparar 1\" e \"Conservar\"."
+    Text = "Ao escolher \"usurpação\", o Dano básico de \"Poder da grande lâmina\" colocado na mão +400%, e o Consumo de potência de cálculo se torna 0. Ao escolher \"hibernação\", não coloque \"Poder da grande lâmina\"; em vez disso, adicione 2 cópias de \"Dano de decapitação\" à sua mão, concedendo-lhes os efeitos de \"Consumo\", \"Pronto 1\" e \"Preservar\"."
   },
   AwakerPotency_13329_PotencyName = {
     Text = "Força do Pulso do Gigante"
@@ -1548,7 +1548,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13336_PotencyDesc = {
-    Text = "\"Silent Watch\" contagem máxima de pilha aumentada para 3."
+    Text = "\"Vigília Silenciosa\" pode acumular até 3 vezes"
   },
   AwakerPotency_13336_PotencyName = {
     Text = "Regras da Empregada"
@@ -1572,7 +1572,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13341_PotencyDesc = {
-    Text = "\"Eco Suave\" e \"Aurora\" ganham uma quantidade equivalente de dano crítico juntamente com taxa crítica."
+    Text = "\"Sons suaves e ecoantes\" e \"Aurora\" ganham taxa crítica e também recebem dano crítico equivalente"
   },
   AwakerPotency_13341_PotencyName = {
     Text = "Cair do alto"
@@ -1581,7 +1581,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13343_PotencyDesc = {
-    Text = "\"Culinária Maravilhosa\"tem uma chance de 50% de ativar um efeito maravilhoso aleatório, incluindo ganhar 10 Aliemus para si mesmo, conceder 5 Aliemus a aliados, tornar todos os inimigos Vulneráveis por 1 turno, infligir Fraqueza a todos os inimigos por 1 turno, puxar 1 carta, ou ganhar 200 Chave."
+    Text = "\"'Cozinha Maravilhosa' tem 50% de chance de ativar um efeito maravilhoso aleatório, incluindo ganhar 10 de aliemus, outros aliados ganhando 5 de aliemus, deixar todos os inimigos vulneráveis por 1 rodada, fraquejar todos os inimigos por 1 rodada, puxar 1 carta ou ganhar 200 de s-energia.\""
   },
   AwakerPotency_13343_PotencyName = {
     Text = "Livro de cozinha fermentada"
@@ -1602,7 +1602,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13349_PotencyDesc = {
-    Text = "Aumente o limite de resistência em 100% para esta batalha, concedendo resistência igual ao HP máximo. Adicione 2 cartas \"Golpe para Proteger\" com exaustão adicional à sua mão."
+    Text = "Aumenta o limite de Paciência em 100% nesta luta, ganhando Paciência igual à Vida máxima. Coloca na mão 2 cartas \"Golpe de recompensa\" adicionais com Exaustão."
   },
   AwakerPotency_13349_PotencyName = {
     Text = "Ouvir os desejos"
@@ -1617,10 +1617,10 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13353_PotencyDesc = {
-    Text = "\"Despertar da Sede de Batalha\" é aprimorado: Após Lotan jogar \"Defesa\", o próximo \"Lâmina de Desafio\" jogado neste turno ativa 2 vezes."
+    Text = "O Despertar do Conhecimento Espiritual \"Desejo de batalha incontrolável\" recebe Reforço, e após Lotan disparar \"Defesa\", a próxima \"Lâmina Rebelde\" neste turno terá efeito 2 vezes."
   },
   AwakerPotency_13353_PotencyName = {
-    Text = "Leviatã Primal"
+    Text = "Canto das Baleias Eternas"
   },
   AwakerPotency_13354_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -1638,7 +1638,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13358_PotencyDesc = {
-    Text = "\"Fluxo Reverso\" é retido. Para cada 2 Tentáculos, cause uma instância adicional de Dano."
+    Text = "\"Corrente Reversa\" obtém retenção. Cada 2 tentáculos causam dano extra"
   },
   AwakerPotency_13358_PotencyName = {
     Text = "Rebelião contida"
@@ -1692,7 +1692,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13370_PotencyDesc = {
-    Text = "\"Grito, sangue!\" DANO Base e Força aumentam em 30%."
+    Text = "\"Grite, sangue!\" Aumenta o dano base e a força em 30%"
   },
   AwakerPotency_13370_PotencyName = {Text = "Gladiador"},
   AwakerPotency_13371_PotencyName = {
@@ -1702,7 +1702,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13373_PotencyDesc = {
-    Text = "\"A quantidade do desenho 'Justiça Sem Fim' aumentou em +1.\""
+    Text = "\"Justiça Infinita\" +1 carta comprada"
   },
   AwakerPotency_13373_PotencyName = {
     Text = "Luta eterna, sem descanso"
@@ -1717,10 +1717,10 @@ local Text_AwakerPotency = readonly({
     Text = "Despertar \"Separação da mente e do corpo\" é reforçado: O \"golpear\" e a \"Defesa\" de Doll agora também geram Escudo."
   },
   AwakerPotency_13376_PotencyName = {
-    Text = "Ego Reestruturado"
+    Text = "Reformular a si mesmo"
   },
   AwakerPotency_13377_PotencyDesc = {
-    Text = "Aumenta o efeito emocional correspondente para 600%. Obtém 3 \"Metáfora\" universal: consumido como qualquer \"Metáfora\" emocional durante a próxima transição de poema."
+    Text = "Aumenta o bônus correspondente ao efeito emocional para 600%. Obtém 3 camadas de \"metáfora\" universal, que pode ser tratada como uma \"metáfora\" de qualquer emoção. A metáfora universal tem prioridade para ser consumida quando um efeito de Salto é ativado."
   },
   AwakerPotency_13377_PotencyName = {
     Text = "Tinta Poética"
@@ -1825,7 +1825,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13406_PotencyDesc = {
-    Text = "Reduz temporariamente a Força de todos os inimigos em [Arg1]% de sua DEF (escala com o nível de Cradle of Stars)."
+    Text = "Reduz temporariamente a Força de todos os inimigos em [Arg1]% da Defesa deles (aumenta conforme o nível do Berço das Estrelas)."
   },
   AwakerPotency_13406_PotencyName = {
     Text = "O novo broto que surge da pupa"
@@ -1840,7 +1840,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13410_PotencyDesc = {
-    Text = "Concede 24% adicionais de FORÇA de ATK e dano de Tentáculo. Nas próximas 5 vezes que \"Divisão Glandular\" for jogada, compre 1 carta."
+    Text = "Ganhe adicionalmente 24% de Força de ataque e Dano de tentáculo. Sempre que Disparar \"Divisão de glândulas\" nas próximas 5 vezes, compre 1 Carta."
   },
   AwakerPotency_13410_PotencyName = {
     Text = "coleção de medusas"
@@ -1867,7 +1867,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13419_PotencyDesc = {
-    Text = "Adiciona 2 cópias de \"Sagrado\" à mão, aumentando o Limite de Tentáculos e a Contagem de Tentáculos em +1."
+    Text = "superexaltação: Adicione 2 cópias de \"Sacramento\" à sua mão, Limite de tentáculos e Número de tentáculos +1."
   },
   AwakerPotency_13419_PotencyName = {
     Text = "Não tendo passado pelo sofrimento dos outros"
@@ -1909,7 +1909,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13430_PotencyDesc = {
-    Text = "\"Sacrifício Supremo\" aumenta temporariamente o dano crítico em 15% do dano crítico básico de Miryam."
+    Text = "\"Sacrifício supremo\" aumenta o dano crítico temporário, com valor equivalente a 15% do dano crítico original de miryam"
   },
   AwakerPotency_13430_PotencyName = {
     Text = "Marcha solitária e penosa"
@@ -1918,7 +1918,7 @@ local Text_AwakerPotency = readonly({
     Text = "Despertar \"Inversão do aumento de entropia\" é reforçado: O limite de ativações por turno é removido."
   },
   AwakerPotency_13431_PotencyName = {
-    Text = "Singularidade Infinita"
+    Text = "Singularidade da unificação infinita"
   },
   AwakerPotency_13432_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -1949,17 +1949,17 @@ local Text_AwakerPotency = readonly({
     Text = "O Despertar do Conhecimento Espiritual \"Ardor Cavaleiro\" recebe Reforço, e a Força que Ogier obtém através do \"Ardor Cavaleiro\" aumenta adicionalmente em 50%. Após acionar a Resistência à Morte nesta batalha, a Força temporária obtida pela Fúria Explosiva de Ogier é aumentada para 3 vezes."
   },
   AwakerPotency_13440_PotencyName = {
-    Text = "Lealdade Imortal"
+    Text = "Lealdade, até a morte"
   },
   AwakerPotency_13441_PotencyDesc = {
-    Text = "\"Função Sobrecarregada\" Salto: Aplica tanto dano quanto efeitos de escudo."
+    Text = "\"Sobrecarga de função\" ganha um salto: tem tanto efeito de dano quanto escudo"
   },
   AwakerPotency_13441_PotencyName = {Text = "Reiniciar"},
   AwakerPotency_13442_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13443_PotencyDesc = {
-    Text = "\"Tragédia Cor de Mel\" dobra o dano base e concede um contra-ataque igual a [Arg1]% do Ataque."
+    Text = "\"A tragédia cor de mel\" dobra o dano básico e ganha um contra-ataque equivalente a [Arg1]% do poder de ataque"
   },
   AwakerPotency_13443_PotencyName = {
     Text = "Você não é bem-comportado"
@@ -1986,7 +1986,7 @@ local Text_AwakerPotency = readonly({
     Text = "Quando o carmesim permeia os espinhos"
   },
   AwakerPotency_13449_PotencyDesc = {
-    Text = "\"Chama Verde Corrompida\" será aprimorada para \"Chama Verde Mortal\" se permanecer na mão ou no Espaço Ultra ao final do turno."
+    Text = "\"Chama Verde Corrupta\" se estiver na mão ou no espaço dimensional ao fim do turno, evolui para \"Chama Verde da Morte\""
   },
   AwakerPotency_13449_PotencyName = {
     Text = "Grão verde"
@@ -2002,7 +2002,7 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_13452_PotencyName = {Text = "alma morta"},
   AwakerPotency_13453_PotencyDesc = {
-    Text = "\"lei do mais forte\" remove todo o str dos inimigos enquanto obtém adicionalmente str temporário equivalente ao valor removido."
+    Text = "\"Os fortes são respeitados\": Além de remover a Força de todos os inimigos, ganha a mesma quantidade de Força temporária."
   },
   AwakerPotency_13453_PotencyName = {
     Text = "Dois tigres em uma montanha"
@@ -2032,7 +2032,7 @@ local Text_AwakerPotency = readonly({
     Text = "A \"Cerimônia de Nascimento\" aplicada aumenta em 5 camadas. Gere 3 cartas de \"Dança Circular de Luo Yan\" com consumo de potência de cálculo 2 e que adicionam \"Pronto\" e \"Consumo\"."
   },
   AwakerPotency_13460_PotencyName = {
-    Text = "Laço Etéreo"
+    Text = "Céu do Ciclo Infinito"
   },
   AwakerPotency_13461_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -2069,7 +2069,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13471_PotencyDesc = {
-    Text = "Escudo do personagem atual +50%, ignora o limite do Escudo do personagem. A Taxa de Contrataque aumenta para 500%."
+    Text = "<OverLimitUtlSkillKeywords:superexaltação>：A Geração de Escudo desta Fúria Explosiva ignora o Limite do escudo, e o multiplicador do Gatilho de Contrataque é aumentado para 500%."
   },
   AwakerPotency_13471_PotencyName = {
     Text = "Motor ligado!"
@@ -2084,7 +2084,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13475_PotencyDesc = {
-    Text = "\"Peregrino de Rua\" Ganhe um \"Marrom, Ataque!\" extra."
+    Text = "\"As crianças da névoa da cidade\" ganham uma carta adicional de \"Marrom, ataque!\""
   },
   AwakerPotency_13475_PotencyName = {
     Text = "Dissolução preta"
@@ -2135,7 +2135,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13489_PotencyDesc = {
-    Text = "Aplique <WeaknessIconKeywords:fraqueza> e <VulnerabilityIconKeywords:vulnerável> a todos os inimigos por 1 turno. O próximo Posse liberado terá efeito 2 vezes."
+    Text = "Aplica <WeaknessIconKeywords:Sintoma: Enfraquecer> e <VulnerabilityIconKeywords:Vulnerável> a todos os inimigos por 1 turno. A próxima Ordem de chave lançada terá efeito 2 vezes."
   },
   AwakerPotency_13489_PotencyName = {
     Text = "Labirinto da Mente Infinita"
@@ -2180,7 +2180,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13502_PotencyDesc = {
-    Text = "\"Poder do Abismo\" concede a Golias uma taxa crítica temporária de 25% ao escolher \"Usurpar\" e concede a Golias 25 pontos de Aliemus ao escolher \"Hibernate\"."
+    Text = "\"A Força do Abismo\" ao escolher \"Usurpar\", Golias ganha 25% de taxa crítica temporária; ao escolher \"Aguarde\"， Golias ganha 25 pontos de loucura"
   },
   AwakerPotency_13502_PotencyName = {
     Text = "Ambição sem limites"
@@ -2192,7 +2192,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13505_PotencyDesc = {
-    Text = "\"Transferindo o Intangível\" aumenta o escudo e o contra-ataque em 25%. O Despertar selecionado libera Exaltar duas vezes neste turno antes de entrar em tempo de recarga."
+    Text = "\"Transferindo o intangível\" aumenta o escudo e contra-ataque em 25%. Faz com que o despertador escolhido lance 2 vezes de exaltação antes de entrar em cooldown"
   },
   AwakerPotency_13505_PotencyName = {
     Text = "Morrendo e renascendo"
@@ -2207,7 +2207,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13509_PotencyDesc = {
-    Text = "Limite temporário de cartas +2, adicione 2 cartas \"Forma Irregular\" à mão, e Helot ganha +25% de Dano Crítico."
+    Text = "Limite de cartas na mão temporariamente +2, adicione 2 \"forma irregular\" à sua mão, e Helot ganha 25% de Dano crítico."
   },
   AwakerPotency_13509_PotencyName = {
     Text = "Sangue por sangue"
@@ -2228,13 +2228,13 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13516_PotencyDesc = {
-    Text = "Rouse \"Primeira Doutrina\" ganha Aumento, aumentando o DMG base de Ramona em mais 10% a cada vez que ativa."
+    Text = "Despertar do Conhecimento Espiritual \"Primeira filosofia\" recebe Reforço, aumentando em 10% o dano básico causado por Ramona a cada vez que ativa."
   },
   AwakerPotency_13516_PotencyName = {
-    Text = "Tempera Sublime"
+    Text = "Apex da destilação"
   },
   AwakerPotency_13517_PotencyDesc = {
-    Text = "\"Criação Secreta\" concede imediatamente um escudo igual a [Arg1]% da Defesa. (O efeito aumenta à medida que o nível de \"Criação Secreta\" melhora.)"
+    Text = "\"Criação Fechada\" ganha um escudo igual a [Arg1]% da defesa. (O efeito aumenta com o nível de \"Criação Fechada\")"
   },
   AwakerPotency_13517_PotencyName = {
     Text = "Pahatan como uma canção"
@@ -2288,7 +2288,7 @@ local Text_AwakerPotency = readonly({
     Text = "Despertar \"Auto-reprodução\" é reforçado: O \"golpear\" de Aurita causa Dano de perfuração e aciona 2 instâncias adicionais de Dano."
   },
   AwakerPotency_13530_PotencyName = {
-    Text = "Amizade Cintilante"
+    Text = "Amigo próximo brilhante"
   },
   AwakerPotency_13531_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -2297,7 +2297,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13533_PotencyDesc = {
-    Text = "\"\"Cirurgia Externa\" aumenta a duração da Fraqueza em 1 turno e a cura em 33%."
+    Text = "\"'Cirurgia Exterior' aumenta o número de rodadas de fraqueza em 1 e a quantidade de cura em 33%.\""
   },
   AwakerPotency_13533_PotencyName = {
     Text = "Razão pura"
@@ -2309,7 +2309,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13536_PotencyDesc = {
-    Text = "Aumento de 200% na geração de escudo, instâncias de dano de Ogier +1, durando 3 turnos."
+    Text = "O escudo obtido aumenta em 200%, o número de instâncias de Dano de Ogier +1, durando 3 turnos."
   },
   AwakerPotency_13536_PotencyName = {
     Text = "Dedicação à Determinação"
@@ -2342,7 +2342,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13544_PotencyDesc = {
-    Text = "Dano Recebido → Efeito de conversão de cura da Fornalha Carmesim +250%. \"Golpe Básico\" e \"Fim do Sofrimento\" recebem um bônus adicional de 100% de STR. Dentro desta exploração, o Limite da Fornalha Carmesim é aumentado em 2% da HP Máxima, até 10%."
+    Text = "O efeito de conversão de Dano recebido → Recuperar do Forno Carmesim aumenta em 250%. \"Golpe Básico\" e \"Sofrimento a ser eliminado\" recebem um bônus adicional de 100% de força. Nesta exploração, o limite do Forno Carmesim aumenta em 2% da Vida máxima, até um máximo de 10%."
   },
   AwakerPotency_13544_PotencyName = {
     Text = "Rito de Criação"
@@ -2384,7 +2384,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13555_PotencyDesc = {
-    Text = "Comando para todos os tentáculos atacarem duas vezes no fim do turno."
+    Text = "No final do turno, ordene que todos os tentáculos ataquem 2 vezes."
   },
   AwakerPotency_13555_PotencyName = {
     Text = "Dia Prometido"
@@ -2396,7 +2396,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13558_PotencyDesc = {
-    Text = "\"A 'Anthem of Blood and Sand' concede um aumento adicional de 1x na Força a cada Devorar.\""
+    Text = "\"Canção de Sangue e Areia\" dobra bônus de força por devorar"
   },
   AwakerPotency_13558_PotencyName = {
     Text = "O fim do feiticeiro"
@@ -2405,13 +2405,13 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13560_PotencyDesc = {
-    Text = "Despertar \"「Bênção」\" é reforçado: Forno Carmesim acumulado por \"Bênção do Criador\" e \"sangue e ossos abençoados\" +25%. Quando \"Exorcismo\" é selecionado para \"Sofrimento a ser eliminado,\" cada 1% de Vida máxima consumida do Forno concede +5% Dano Final."
+    Text = "Despertar \"\"Bênção\"\" é reforçado: Forno Carmesim acumulado por \"Bênção do Criador\" e \"sangue e ossos abençoados\" +25%. Quando \"Exorcismo\" é selecionado para \"Sofrimento a ser eliminado,\" cada 1% de Vida máxima consumida do Forno concede +5% Dano Final."
   },
   AwakerPotency_13560_PotencyName = {
     Text = "Eucaristia Amarga"
   },
   AwakerPotency_13561_PotencyDesc = {
-    Text = "\"Defesa Básica\" compra 2 cartas; se não forem cartas do Jenkin, descarte-as."
+    Text = "\"Defesa Básica\" compra 2 cartas. Se não forem cartas de Jenkin, descarte-as."
   },
   AwakerPotency_13561_PotencyName = {
     Text = "Memórias da Borboleta Dourada"
@@ -2435,7 +2435,7 @@ local Text_AwakerPotency = readonly({
     Text = "Esquecimento de si e do mundo"
   },
   AwakerPotency_13566_PotencyDesc = {
-    Text = "\"Golpe Básico\" causa 2 instâncias de dano, ganhando um contra-ataque temporário de 50% de dano."
+    Text = "\"Golpe Básico\" causa Dano 2 vezes e ganha Contrataque Temporário equivalente a 50% do Dano causado."
   },
   AwakerPotency_13566_PotencyName = {
     Text = "Estrelas Gêmeas"
@@ -2447,7 +2447,7 @@ local Text_AwakerPotency = readonly({
     Text = "Viajante de Klein"
   },
   AwakerPotency_13568_PotencyDesc = {
-    Text = "Exaltar \"Paradoxo Convergente\": Escolha qualquer Bando desbloqueado para substituir o atual. Ele será restaurado após o uso ou no final da batalha."
+    Text = "Explosão de aliemus\"paradoxo convergente\"escolha uma chave de qualquer chave desbloqueada para substituir a chave atual, a chave será restaurada após o uso ou o fim da batalha"
   },
   AwakerPotency_13568_PotencyName = {
     Text = "Prisioneiro de Mobius"
@@ -2471,7 +2471,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13574_PotencyDesc = {
-    Text = "Concede ao Despertador selecionado 35 Aliemus no início do turno por 3 turnos."
+    Text = "Faz com que o Corpo Desperto escolhido ganhe 35 pontos de Fúria no início do turno, durando 3 turnos."
   },
   AwakerPotency_13574_PotencyName = {
     Text = "Salto espaço-tempo"
@@ -2574,13 +2574,13 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13600_PotencyDesc = {
-    Text = "Além disso, coloque 2 cópias de \"Mil Miragens\" na mão, aumentando o Dano Base de \"Reaver de Crânio\" em 50% nesta batalha."
+    Text = "Adicionalmente, coloque 2 cópias de \"Ilusão de Mil Faces\" na mão, aumentando o Dano básico de \"Golpe de pescoço\" em 50% neste combate."
   },
   AwakerPotency_13600_PotencyName = {
     Text = "Névoa Fantasmagórica"
   },
   AwakerPotency_13601_PotencyDesc = {
-    Text = "\"Gains Inesperados\" também reduzirá o custo de Aritmética do Cartão escolhido em 1 se um acerto crítico ocorrer. \"Duelo\", cada acerto crítico concederá a Ryker 3 pontos adicionais de Aliemus."
+    Text = "\"Colheita inesperada\" Se um golpe crítico reduzirá o consumo de capacidade do cartão escolhido em 1 adicional.\"Momento do duelo\" A cada golpe crítico, Ryker ganhará 3 pontos de loucura extra"
   },
   AwakerPotency_13601_PotencyName = {
     Text = "Sorte Duplicada"
@@ -2598,7 +2598,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13606_PotencyDesc = {
-    Text = "\"All-In\" causa 3 Dano e reduz o custo de Arithmetica de Cartões desenhados em 1."
+    Text = "\"Aposta Descontrolada\" causa 3 pontos de dano, reduzindo o custo de poder das cartas puxadas em 1"
   },
   AwakerPotency_13606_PotencyName = {Text = "Jackpot!"},
   AwakerPotency_13607_PotencyName = {
@@ -2644,7 +2644,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13620_PotencyDesc = {
-    Text = "Infligir \"Vulnerável\" a todos os inimigos antes de causar dano. Obter Contra-ataque igual a [Arg1]% do ATQ."
+    Text = "Aplica \"Vulnerável\" em todos os inimigos antes de causar Dano. Obtém Contador equivalente a [Arg1]% da Força de ataque."
   },
   AwakerPotency_13620_PotencyName = {
     Text = "Doce como mel"
@@ -2668,7 +2668,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13627_PotencyDesc = {
-    Text = "Após lançar \"Meu Próprio Funeral\", o número de pilhas de Veneno infligidas por \"Meu Próprio Funeral\" aumenta em [Arg1]% do Ataque nesta Batalha (o Efeito aumenta com o nível de \"Meu Próprio Funeral\")."
+    Text = "Após liberar\"meu próprio funeral\"，na batalha atual, o número de camadas de veneno causadas por\"meu próprio funeral\"aumenta igual a [Arg1]% do poder de ataque (o efeito aumenta conforme o nível de\"meu próprio funeral\")"
   },
   AwakerPotency_13627_PotencyName = {
     Text = "Ondas de neve com flores flutuantes"
@@ -2704,7 +2704,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13637_PotencyDesc = {
-    Text = "Defina o Custo Aritmético de 5 cartas aleatórias na mão como 0 até o final do turno."
+    Text = "Faz com que 5 cartas aleatórias na mão tenham Consumo de potência de cálculo igual a 0 até o fim do turno."
   },
   AwakerPotency_13637_PotencyName = {
     Text = "Ritmos que atravessam o cosmos"
@@ -2731,7 +2731,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13645_PotencyDesc = {
-    Text = "\"Efeito do Ritual\" aumentado em 30%. Cada conversão de um \"Sacramento\" em \"Obsession\" aumenta o dano base de Miryam e o veneno base de \"Oração ao Abismo\" em 15% nesta batalha."
+    Text = "\"Efeito ritual\" aumenta em 30%. Cada vez que 1 carta de \"Santa\" for convertida em \"Foliagem\", o dano base que Miryam causa nesta batalha e o dano base causado por \"Oração ao Abismo\" aumentam em 15%"
   },
   AwakerPotency_13645_PotencyName = {
     Text = "Ilusão desvanecida"
@@ -2746,7 +2746,7 @@ local Text_AwakerPotency = readonly({
     Text = "Costa áspera"
   },
   AwakerPotency_13657_PotencyDesc = {
-    Text = "\"A Simbiose Alienígena\" ganha 2 Aliemus. Enquanto em uma personalidade depressiva, todos os inimigos são enfraquecidos por 1 turno; enquanto em uma personalidade maníaca, todos os inimigos se tornam vulneráveis por 1 turno."
+    Text = "\"Simbiogênese\" aumenta a loucura obtida em 2 pontos. Em personalidade depressiva, enfraquece todos os inimigos por 1 rodada; em personalidade maníaca, torna todos os inimigos vulneráveis por 1 rodada"
   },
   AwakerPotency_13657_PotencyName = {
     Text = "Cinto de Restrição"
@@ -2758,7 +2758,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13660_PotencyDesc = {
-    Text = "\"A Ordem do Abismo\" faz tentáculos atacarem todos os inimigos. Se a forma atual é \"Mar Calmo\", o consumo de Aritmética é reduzido em 2."
+    Text = "\"Ordem do Abismo\" faz com que os tentáculos ataquem todos os inimigos; se a postura atual for \"Mar Calmo\", o custo de aritmética diminui em 2"
   },
   AwakerPotency_13660_PotencyName = {
     Text = "Sussurro da Noite"
@@ -2800,7 +2800,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13673_PotencyDesc = {
-    Text = "Desenhe 2 Cartas de Comando de Agrippa que não sejam de Golpe ou Defesa. Reduza o Custo Aritmético de 2 dessas cartas em 1 neste turno."
+    Text = "Comprar carta de 2 Cartas de comando de Agrippa que não são de golpear ou Defesa. Reduza o Consumo de potência de cálculo de 2 dessas cartas em 1 neste turno."
   },
   AwakerPotency_13673_PotencyName = {
     Text = "Senhor do Labirinto"
@@ -2812,7 +2812,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13677_PotencyDesc = {
-    Text = "Ao iniciar a rodada, acumule uma recuperação de fornalha carmesim equivalente a 6% do vigor. O exaltar <aquele que protege> faz com que Salvador ganhe 35% de dano crítico temporário"
+    Text = "Ao iniciar a rodada, acumule uma recuperação de fornalha carmesim equivalente a 6% do vigor. O exaltar aquele que protege faz com que Salvador ganhe 35% de dano crítico temporário"
   },
   AwakerPotency_13677_PotencyName = {
     Text = "Oferecer redenção"
@@ -2866,13 +2866,13 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13688_PotencyDesc = {
-    Text = "\"Rage Vent\" Se os PV estiverem abaixo de 50%, a força adquirida é dobrada. O Efeito de configuração de \"Helot Chainball\" é alterado para Configuração 2."
+    Text = "\"Descarregar Ódio\" se a vida estiver abaixo de 50%, a força recebida é dobrada. O efeito de preparação de \"Corrente Sanguinária\" muda para Preparação 2"
   },
   AwakerPotency_13688_PotencyName = {
     Text = "Se vingar com paixão"
   },
   AwakerPotency_13689_PotencyDesc = {
-    Text = "\"Ataque para Proteger\" Atualiza do Nível 1 para o Nível 2: Dano Base e Taxa Crítica aumentados em 20%."
+    Text = "\"Golpe para proteger\" prepara 1 para upgrade 2, aumentando o dano base e a taxa crítica em 20%"
   },
   AwakerPotency_13689_PotencyName = {
     Text = "Devoração Viscosa"
@@ -2890,7 +2890,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13694_PotencyDesc = {
-    Text = "Coloque 1 \"Super Montagem!\" com <DepleteIconKeywords:Exausto> na mão."
+    Text = "Coloca 1 \"Super grande reunião!\" com <DepleteIconKeywords:Consumo> na mão."
   },
   AwakerPotency_13694_PotencyName = {
     Text = "Ataque surpresa!"
@@ -2908,7 +2908,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13699_PotencyDesc = {
-    Text = "O veneno aplicado pela \"A Campainha do Sinos\" aumenta em 100%, ganhando um escudo equivalente a [Arg1]% de defesa (o efeito aumenta com o nível de \"A Campainha do Sinos\")."
+    Text = "\"Sino fúnebre soa à distância\" aumenta o Envenenamento aplicado em 100% e concede Escudo equivalente a [Arg1]% da Defesa (o efeito aumenta com o nível de \"Sino fúnebre soa à distância\")."
   },
   AwakerPotency_13699_PotencyName = {
     Text = "Corpo do mar"
@@ -2929,13 +2929,13 @@ local Text_AwakerPotency = readonly({
     Text = "Para cada tentáculo \"Murphy: Fauxborn\" que você possui, a taxa de crítico aumenta em 3%. Para cada 1% da \"Vida máxima\" que você sacrifica ou \"Sacrifício Atrasado\", o dano crítico de \"Murphy: Fauxborn\" aumenta em 3%."
   },
   AwakerPotency_13703_PotencyName = {
-    Text = "Gravidez invertida"
+    Text = "Gestação Invertida"
   },
   AwakerPotency_13704_PotencyDesc = {
     Text = "\"Golpear\" ou \"Defesa\" compra 1 carta de \"Hino do mar profundo\", ativando no máximo 1 vez por turno."
   },
   AwakerPotency_13704_PotencyName = {
-    Text = "Apocalipse profano"
+    Text = "Fim de blasfêmia"
   },
   AwakerPotency_13705_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -2944,13 +2944,13 @@ local Text_AwakerPotency = readonly({
     Text = "\"Dança Circular de Luo Yan\" aumenta o dano de tentáculo, escudo e dano final em 10%, e a cada 1 ponto de nível de carga da chave de prata, aumenta adicionalmente em 0,2%."
   },
   AwakerPotency_13706_PotencyName = {
-    Text = "Súplica do ajoelhado"
+    Text = "Oração dos que se ajoelham"
   },
   AwakerPotency_13710_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_13711_PotencyDesc = {
-    Text = "\"Não Entre\" Ganhe Prep 1."
+    Text = "\"Não entre em áreas de alta temperatura\" ganha preparação 1"
   },
   AwakerPotency_13711_PotencyName = {
     Text = "Porca perdida"
@@ -2996,19 +2996,19 @@ local Text_AwakerPotency = readonly({
     Text = "fita vermelha"
   },
   AwakerPotency_13724_PotencyDesc = {
-    Text = "\"Pássaro da Felicidade Imortal\" desencadeia a revivificação, e todos os Despertadores ganham 25 pontos de Aliemus, com a capacidade de aplicar o efeito de revivificação novamente após 6 rodadas."
+    Text = "\"Pássaro Imortal\" ao ressuscitar, todos os despertos ganham 25 pontos de loucura e podem aplicar o efeito de ressurreição novamente após 6 turnos"
   },
   AwakerPotency_13724_PotencyName = {
     Text = "Sem alegria nem tristeza"
   },
   AwakerPotency_13725_PotencyDesc = {
-    Text = "Para cada rodada que \"Sonho Branco\" for mantido, na próxima vez que for jogado, ele restaurará uma quantidade adicional de vida igual a [Arg1]% da Vitalidade (o efeito aumenta com o nível de \"Sonho Branco\")."
+    Text = "\"Sonho Branco\" para cada rodada mantida, o próximo uso aumentará a recuperação de vida em [Arg1]% equivalente à constituição (o efeito aumenta com o nível de \"Sonho Branco\")"
   },
   AwakerPotency_13725_PotencyName = {
     Text = "Guidance dos Ancestros"
   },
   AwakerPotency_13726_PotencyDesc = {
-    Text = "Obtenha 3 pilhas de Negentropia, ignore o limite de pilhas. Reduza o Custo Aritmético das cartas copiadas para 0."
+    Text = "Obtém 3 capas de Negentropia, ignorando o limite de capas. Reduz o Consumo de potência de cálculo das cartas copiadas para 0."
   },
   AwakerPotency_13726_PotencyName = {
     Text = "Dedos estendidos em direção aos dias antigos"
@@ -3023,7 +3023,7 @@ local Text_AwakerPotency = readonly({
     Text = "Solidão Antiga"
   },
   AwakerPotency_13729_PotencyDesc = {
-    Text = "\"Corte Caótico\" aumenta o dano base em 33%. Quando em um estado depressivo, o custo de Arithmetica dos cartões correspondentes é reduzido em 1; quando em um estado maníaco, o número de acertos aumenta em 1."
+    Text = "\"Corte Caótico\" aumenta o dano base em 33%. Em estado de personalidade depressiva, o custo de poder da carta correspondente é reduzido em 1, em estado de personalidade maníaca, o número de acertos de dano é aumentado em 1"
   },
   AwakerPotency_13729_PotencyName = {Text = "histeria"},
   AwakerPotency_13730_PotencyDesc = {
@@ -3216,13 +3216,13 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_148465_PotencyDesc = {
-    Text = "O Escudo e o multiplicador de força causados por \"Coração do Cavaleiro Imortal\" aumentam em 20%, cada camada de \"Corrente Sombria\" aumenta o Dano crítico de Voto Sombrio·Ogier em 10%.\nPara cada 1% de Taxa de Crítico do próprio Corpo Desperto de Voto Sombrio·Ogier, da Roda do destino e do Mystik, o Escudo e o multiplicador de força causados por \"Coração do Cavaleiro Imortal\" aumentam adicionalmente em 0,6%, e cada camada de \"Corrente Sombria\" aumenta o Dano crítico de Voto Sombrio·Ogier adicionalmente em 0,3%."
+    Text = "Multiplicadores de geração de Escudo e FOR de \"Coração Inabalável\" +10%. Cada acúmulo de \"Subcorrente\" concede a Ogier: Juramentado +10% de Dano crítico.\nPara cada 1% de Taxa de Crítico fornecida por Ogier: Juramentado e seu WoD & Mystik equipados, os multiplicadores de geração de Escudo e FOR de \"Coração Inabalável\" aumentam adicionalmente em +0.3%, e o Dano crítico concedido por cada acúmulo de \"Subcorrente\" aumenta adicionalmente em +0.3%."
   },
   AwakerPotency_148465_PotencyName = {
     Text = "Guardando a Causa"
   },
   AwakerPotency_148466_PotencyDesc = {
-    Text = "O Despertar \"Empatia com o Pântano Negro\" é Reforçado, o Dano básico de \"Ponta de Lança Manchada pelo Pecado\" é aumentado em 100%, além de receber um bônus de Poder de 200%, e o Efeito de Aumento de Escudo de \"Defesa\" passa a ser 100%."
+    Text = "O Despertar do Conhecimento Espiritual \"Carne Feita Fortaleza\" é aprimorado.\n\"Lança Manchada pelo Pecado\" ganha +200% de Dano básico e um bônus adicional de 400% de FOR. O aumento de Escudo Base das cartas de \"Defesa\" de Ogier: Fiel ao Juramento passa a ser de 100%."
   },
   AwakerPotency_148466_PotencyName = {
     Text = "Voto, Como Foi Desde o Início"
@@ -3237,10 +3237,10 @@ local Text_AwakerPotency = readonly({
     Text = "A força obtida torna-se 3 vezes maior."
   },
   AwakerPotency_148469_PotencyName = {
-    Text = "Eu Sou o Muro"
+    Text = "Juramento ao Amanhã"
   },
   AwakerPotency_148470_PotencyDesc = {
-    Text = "O efeito de Aumento de Dano Final da Carta de comando por cada camada de \"Corrente Sombria\" passa a ser 50%, e o efeito de aumento de Escudo e força causado por \"Coração do Cavaleiro Imortal\" a cada camada de \"Corrente Sombria\" consumida passa a ser 50%."
+    Text = "Cada acúmulo de \"Subcorrente\" agora aumenta o Dano Final das Cartas de comando de Ogier: Juramentado em 50%. O aumento de Escudo Base e FOR fornecido por \"Coração Inabalável\" para cada acúmulo de \"Subcorrente\" consumido passa a ser de 50%."
   },
   AwakerPotency_148470_PotencyName = {
     Text = "Caído pelo Bem Maior"
@@ -3255,10 +3255,127 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_148474_PotencyDesc = {
-    Text = "\"golpear\" Toma efeito 1 vez adicional."
+    Text = "\"golpear\" surte efeito 1 vez adicional. <TurnUniqueKeywords:Turno Único>: Quando \"golpear\" for disparado, compra 1 \"Lança Manchada pelo Pecado\"."
   },
   AwakerPotency_148474_PotencyName = {
     Text = "Lembrado pelo Brilho"
+  },
+  AwakerPotency_152482_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_152483_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_152484_PotencyDesc = {
+    Text = "A FOR Persistente obtida de \"O Adormecido dos Charnecos\" aumenta em 50%. Todas as Poções também fazem com que todos os inimigos recebam 10% a mais de Dano Ativo e Dano de tentáculo neste turno."
+  },
+  AwakerPotency_152484_PotencyName = {
+    Text = "Pacto do Templo"
+  },
+  AwakerPotency_152485_PotencyDesc = {
+    Text = "Despertar \"Pergaminho de Pergaminho\" é aprimorado. As Habilidades de Vivian custam 1 a menos de Poder de cálculo."
+  },
+  AwakerPotency_152485_PotencyName = {
+    Text = "Poção Única na Vida"
+  },
+  AwakerPotency_152486_PotencyDesc = {
+    Text = "A recuperação de Vida é triplicada."
+  },
+  AwakerPotency_152486_PotencyName = {
+    Text = "A Escuridão Saciante"
+  },
+  AwakerPotency_152487_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_152488_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_152489_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_152490_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_152491_PotencyDesc = {
+    Text = "\"Chuva de Sopa vinda do Alto\" concede +100% de bônus de Força. Para cada 1% de Taxa de Crítico do Corpo Desperto de Vivian, da Roda do destino e do Mystik, concede +5% adicional de bônus de Força. \"O que estiver à mão\" concede +10% de Taxa de Crítico Temporária ao Corpo Desperto selecionado. Para cada 1% de Taxa de Crítico do Corpo Desperto de Vivian, da Roda do destino e do Mystik, concede +0.3% adicional de Taxa de Crítico Temporária a esse Corpo Desperto. Este efeito é influenciado pela \"Fúria Ardente\"."
+  },
+  AwakerPotency_152491_PotencyName = {
+    Text = "Herdeira do Trono"
+  },
+  AwakerPotency_152492_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_152493_PotencyDesc = {
+    Text = "Turno Único: depois que Vivian disparar um \"Golpe\" básico ou uma \"Defesa\", compre 1 de suas Habilidades, priorizando uma Habilidade que ainda não esteja na Mão."
+  },
+  AwakerPotency_152493_PotencyName = {
+    Text = "Deus Sapo Impuro"
+  },
+  AwakerPotency_152494_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_152495_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_152496_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_153812_PotencyDesc = {
+    Text = "O Dano, o Escudo e a recuperação de Vida de Tulu: Soberano aumentam temporariamente em 35%. Em vez disso, escolha 3 entre 10 cartas de Habilidade do Domínio atual e ganhe imediatamente 3 de Poder de cálculo."
+  },
+  AwakerPotency_153812_PotencyName = {
+    Text = "Brilho Infinito de Bilhões"
+  },
+  AwakerPotency_153813_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_153814_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_153815_PotencyDesc = {
+    Text = "\"Golpe Básico\" e \"Defesa Básica\" concedem a Tulu: Soberano 3% de Taxa de Crítico e Dano crítico, até 30%. Na primeira vez que Resistência à Morte é ativada durante a exploração, adicione 1 \"Ecos do passado\" à sua Mão."
+  },
+  AwakerPotency_153815_PotencyName = {
+    Text = "Existência inexistente"
+  },
+  AwakerPotency_153816_PotencyDesc = {
+    Text = "\"Órbita Giratória\" e \"Golpe Básico\" concedem +10% de Taxa de Crítico. Para cada 1 ponto de Nível de Recarga de Fúria do Corpo Desperto de Tulu: Soberano, da Roda do destino e do Mystik, a Taxa de Crítico de \"Órbita Giratória\" e \"Golpe Básico\" aumenta em 0.75% adicional."
+  },
+  AwakerPotency_153816_PotencyName = {
+    Text = "Poder do Rei Deus"
+  },
+  AwakerPotency_153817_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_153818_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_153819_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_153820_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_153821_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_153822_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_153823_PotencyDesc = {
+    Text = "\"O cartão descoberto por 'Tudo se Une' recebe 1 de preparação.\""
+  },
+  AwakerPotency_153823_PotencyName = {
+    Text = "Onisciente e onipotente"
+  },
+  AwakerPotency_153824_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_153825_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
+  },
+  AwakerPotency_153826_PotencyName = {
+    Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_21727_PotencyDesc = {
     Text = "\"Sete artes, transmitir a virtude\" aumenta o Escudo e Força temporária em 20%. Se o personagem estiver em estado frágil, \"Sete artes, transmitir a virtude\" concede um adicional de 33% de escudo."
@@ -3267,7 +3384,7 @@ local Text_AwakerPotency = readonly({
     Text = "Misericórdia para ajudar os fracos"
   },
   AwakerPotency_21728_PotencyDesc = {
-    Text = "\"A \"Arma Perfurante\" aumenta a duração de vulnerabilidade em +1 turno, dano básico em +100% e multiplicador de Força em 1."
+    Text = "\"Arma de Penetração\" aumenta a contagem de rodadas vulneráveis em +1, dano base +100% e multiplicador de poder em +1"
   },
   AwakerPotency_21728_PotencyName = {
     Text = "Honestidade, fiel a si mesmo"
@@ -3297,7 +3414,7 @@ local Text_AwakerPotency = readonly({
     Text = "Concerto de Almas"
   },
   AwakerPotency_54163_PotencyDesc = {
-    Text = "\"Melodia Ecoante\" reduz o consumo de Aritmética da carta em 2."
+    Text = "\"Som de eco\"reduz o consumo de capacidade das cartas em -2"
   },
   AwakerPotency_54163_PotencyName = {
     Text = "Valsa no sonho"
@@ -3321,7 +3438,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_54169_PotencyDesc = {
-    Text = "Cada vez que dano for causado, aplique aleatoriamente 1 Debuff Maravilhoso ao alvo. Escolha 1 carta adicional ao adicionar \"Rondino\"."
+    Text = "Cada vez que Dano é causado, aplica aleatoriamente 1 Efeito Negativo Estranho ao alvo. Escolha 1 carta adicional ao adicionar \"Melodia em loop\"."
   },
   AwakerPotency_54169_PotencyName = {
     Text = "Sonata do Fim"
@@ -3381,7 +3498,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_54184_PotencyDesc = {
-    Text = "O dano, a geração de escudo e a recuperação de HP de Tawil aumentam temporariamente em 35%. Descubra 3 cartas de habilidade entre 10 em vez de 5 cartas do reino atual e obtenha imediatamente 3 Aritmética."
+    Text = "O Dano, geração de Escudo e Recuperar vida de Tawil aumentam temporariamente em 35%. Descobrir 3 cartas de habilidade de 10 em vez de 5 cartas do Domínio atual e obtém imediatamente 3 pontos de Poder de cálculo."
   },
   AwakerPotency_54184_PotencyName = {
     Text = "Brilho Infinito de Bilhões"
@@ -3411,7 +3528,7 @@ local Text_AwakerPotency = readonly({
     Text = "Sacrifício sem arrependimento"
   },
   AwakerPotency_78948_PotencyDesc = {
-    Text = "\"Golpe Básico\" e \"Defesa Básica\" ganham 5 pontos de Loucura, obtendo \"aftershock\": da próxima vez que obter Loucura aumenta em 5, empilhando até 2 vezes."
+    Text = "\"\"Golpe Básico\" e \"Defesa Básica\" ganham aumento de 5 pontos de loucura, ganham \"Réplica\": aumenta em 5 pontos a loucura recebida na próxima jogada, acumulando no máximo 2 vezes.\""
   },
   AwakerPotency_78948_PotencyName = {
     Text = "Murmure da Estrela Polar"
@@ -3453,7 +3570,7 @@ local Text_AwakerPotency = readonly({
     Text = "O Dano básico, Escudo e Fúria gerados pelas cartas de \"golpear\" e \"Defesa\" +50%."
   },
   AwakerPotency_78970_PotencyName = {
-    Text = "Flama sempre ardente"
+    Text = "Estado@Monstro Katigura Combustão Ouvinte"
   },
   AwakerPotency_78971_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -3534,7 +3651,7 @@ local Text_AwakerPotency = readonly({
     Text = "Devoções Veladas"
   },
   AwakerPotency_78998_PotencyDesc = {
-    Text = "Faça a descoberta de 2 conjuntos de cartas de \"Bênção\" com \"Doms\" diferentes, cada conjunto contém 2 cartas. Escolha 1 conjunto para adicionar à mão. Reduza permanentemente o FOR de todos os inimigos em 9% da Defesa de Caraboo."
+    Text = "Faça a descoberta de 2 conjuntos de cartas de \"Bênção\" com diferentes \"Dons\" e \"Preços\", cada conjunto contendo 2 cartas. Escolha 1 conjunto para adicionar à mão. Reduz de forma Persistente a FOR de todos os inimigos em 9% da Defesa de Caraboo."
   },
   AwakerPotency_78998_PotencyName = {
     Text = "Conto de Fadas Perfeito"
@@ -3550,12 +3667,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79001_PotencyName = {
     Text = "Desenvolvimento da personalidade"
-  },
-  AwakerPotency_79002_PotencyDesc = {
-    Text = "O dano, escudo e recuperação de vida causados por O Senhor Adormecido da Origem aumentam Temporariamente em 35%. Em vez disso, Descubra 3 cartas de habilidade entre as 10 disponíveis no Domínio atual e obtenha imediatamente 3 pontos de Poder de cálculo."
-  },
-  AwakerPotency_79002_PotencyName = {
-    Text = "Brilho Infinito de Bilhões"
   },
   AwakerPotency_79003_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -3578,9 +3689,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79009_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
-  AwakerPotency_79010_PotencyName = {
-    Text = "Desenvolvimento da personalidade"
-  },
   AwakerPotency_79011_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
@@ -3593,15 +3701,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79013_PotencyName = {
     Text = "Bater à porta da mente"
   },
-  AwakerPotency_79014_PotencyName = {
-    Text = "Desenvolvimento da personalidade"
-  },
-  AwakerPotency_79016_PotencyDesc = {
-    Text = "\"Lidar com o Princípio de Todas as Coisas\"a carta de comando com custo de aritmética -1. \"Asas que Transcendem o Tempo\"coloca uma carta de \"inspiração\"extra em mãos"
-  },
-  AwakerPotency_79016_PotencyName = {
-    Text = "Sabedoria infinita"
-  },
   AwakerPotency_79017_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
@@ -3609,9 +3708,6 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79020_PotencyName = {
-    Text = "Desenvolvimento da personalidade"
-  },
-  AwakerPotency_79021_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79024_PotencyDesc = {
@@ -3651,9 +3747,6 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79031_PotencyName = {
-    Text = "Desenvolvimento da personalidade"
-  },
-  AwakerPotency_79033_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79034_PotencyName = {
@@ -3713,15 +3806,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79050_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
-  AwakerPotency_79051_PotencyName = {
-    Text = "Desenvolvimento da personalidade"
-  },
-  AwakerPotency_79052_PotencyDesc = {
-    Text = "\"O cartão descoberto por 'Tudo se Une' recebe 1 de preparação.\""
-  },
-  AwakerPotency_79052_PotencyName = {
-    Text = "Onisciente e onipotente"
-  },
   AwakerPotency_79053_PotencyDesc = {
     Text = "A cada 7ª vez que Caraboo Disparar \"golpear\" ou \"Defesa\", ganhe 1 pilha de \"Oferenda\" e faça a descoberta de 2 cartas de \"Bênção\" com \"Preços\" diferentes. Escolha 1 para adicionar à sua mão."
   },
@@ -3768,7 +3852,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79065_PotencyDesc = {
-    Text = "Obtém 3 Tentáculos. O efeito da carta descartada \"Repercussão\" é ativado uma vez a mais."
+    Text = "Ganhe 3 tentáculos. O efeito \"Réplica\" das cartas descartadas ativa uma vez adicional."
   },
   AwakerPotency_79065_PotencyName = {
     Text = "Enfrente a morte como se fosse para casa no fogo celestial"
@@ -3815,12 +3899,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79076_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
-  AwakerPotency_79077_PotencyName = {
-    Text = "Desenvolvimento da personalidade"
-  },
-  AwakerPotency_79078_PotencyName = {
-    Text = "Desenvolvimento da personalidade"
-  },
   AwakerPotency_79079_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
@@ -3855,10 +3933,10 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79089_PotencyDesc = {
-    Text = "No início da batalha, conceda a Ketti Gula todas as cartas de Comando originais com 1 camada de \"Chama Viva\". Para cada camada de \"Chama Eruptiva\" adquirida, o dano base de Ketti Gula nesta batalha aumenta em 5%."
+    Text = "No início da batalha, aplique 1 capa de \"Chama Viva\" a todas as Cartas de comando padrão de Katie Gula. Para cada capa de \"Chama Explosiva\" obtida, o Dano básico de Katie Gula +5% nesta batalha."
   },
   AwakerPotency_79089_PotencyName = {
-    Text = "Purgatório sem fim"
+    Text = "Inferno Infinito"
   },
   AwakerPotency_79090_PotencyDesc = {
     Text = "Despertar \"Fogo do Karma Reacendido\" é aprimorado: Os efeitos de Dano Final e Força de cada capa de \"Chama Viva\" +30%."
@@ -3872,16 +3950,10 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79093_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
-  AwakerPotency_79096_PotencyName = {
-    Text = "Desenvolvimento da personalidade"
-  },
   AwakerPotency_79097_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79098_PotencyName = {
-    Text = "Desenvolvimento da personalidade"
-  },
-  AwakerPotency_79099_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79100_PotencyDesc = {
@@ -3929,9 +4001,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79120_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
-  AwakerPotency_79121_PotencyName = {
-    Text = "Desenvolvimento da personalidade"
-  },
   AwakerPotency_79122_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
@@ -3962,12 +4031,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79129_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
-  AwakerPotency_79131_PotencyDesc = {
-    Text = "\"O Golpe Básico\" e \"a Defesa Básica\" concedem ao Lorde do Sono Primordial 3% de taxa crítica e dano crítico, até um máximo de 30%. Ao ativar a Resistência à Morte pela primeira vez durante a exploração, adicione uma carta \"Eco do Passado\" à sua mão."
-  },
-  AwakerPotency_79131_PotencyName = {
-    Text = "Existência inexistente"
-  },
   AwakerPotency_79132_PotencyDesc = {
     Text = "\"Terapia de Reconstrução da Vida\" concede adicionalmente 200% da energia da chave de prata de Clementine. Para cada camada de \"Empatia\" removida, aumenta o dano base causado por Clementine em 3%. Após o término de cada batalha, aumenta o dano base causado por Clementine em 25%."
   },
@@ -3979,9 +4042,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79133_PotencyName = {
     Text = "Você eventualmente se recuperará"
-  },
-  AwakerPotency_79134_PotencyName = {
-    Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79135_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -4029,25 +4089,25 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79147_PotencyDesc = {
-    Text = "Oração de \"Oração\" é atualizada para \"Oração Avançada\", Oração de \"Relíquia Prateada\" é atualizada para \"Relíquia Dourada\"."
+    Text = "As \"Orações\" pintadas com Tinta colorida são aprimoradas para \"Orações Avançadas\", e as \"Criações de prata\" pintadas com Tinta colorida são aprimoradas para \"Criações de ouro\"."
   },
   AwakerPotency_79147_PotencyName = {
-    Text = "Composição centrada"
+    Text = "Gravação central"
   },
   AwakerPotency_79148_PotencyDesc = {
-    Text = "Após Pikeman exaustar \"Inspiração\", ganha adicionalmente 50 pontos de Aliemus, e pode liberar Exaltação de Aliemus duas vezes neste turno."
+    Text = "Após Pickman consumir \"Criatividade\", ele ganha adicionalmente 50 de Fúria e pode usar Fúria Explosiva 2 vezes nesta rodada."
   },
   AwakerPotency_79148_PotencyName = {
-    Text = "Invocação da musa"
+    Text = "Chamado da Musa"
   },
   AwakerPotency_79149_PotencyName = {
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79150_PotencyDesc = {
-    Text = "\"Golpe\" ou \"Defesa\" puxa 1 habilidade do Despertador convocado, que pode ser ativada no máximo 1 vez por rodada."
+    Text = "\"Golpear\" ou \"Defesa\" compra 1 \"Habilidade\" dos Corpos Despertos posicionados, com efeito até 1 vez por rodada."
   },
   AwakerPotency_79150_PotencyName = {
-    Text = "Renderização entrelaçada"
+    Text = "Técnica de cruzamento"
   },
   AwakerPotency_79151_PotencyDesc = {
     Text = "Quando Esgotado no seu 3º uso, \"Coração Santo\" faz com que a próxima Carta de comando de Pollux tenha efeito 1 vez adicional."
@@ -4056,10 +4116,10 @@ local Text_AwakerPotency = readonly({
     Text = "Nova Aliança Divina"
   },
   AwakerPotency_79152_PotencyDesc = {
-    Text = "Para cada 1 carta na mão, \"ataque\" e \"defesa\" ganham 1 ponto adicional de aliemus.\nToda vez que 1 \"Coração Sagrado\" é jogado, o custo aritmético do próximo \"Julgar da Purificação\" é reduzido em 1 ponto."
+    Text = "Para cada carta na mão, \"golpear\" e \"Defesa\" geram +1 Fúria.\nPara cada \"Coração Santo\" Disparado, o Consumo de potência de cálculo do próximo \"Julgamento da Liberação\" –1."
   },
   AwakerPotency_79152_PotencyName = {
-    Text = "Chamas de redenção"
+    Text = "Chama da Salvação"
   },
   AwakerPotency_79153_PotencyDesc = {
     Text = "No início da batalha, coloque 1 \"Coração Santo\" na sua mão."
@@ -4077,10 +4137,10 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79157_PotencyDesc = {
-    Text = "Quando o \"Terra Flare\" tem 3 camadas de \"Chama Viva\", o dano base aumenta em 50%. Quando o \"Tiro Final\" tem 3 camadas de \"Chama Viva\", o poder ganho aumenta o ataque de Katie em 3%."
+    Text = "Quando \"Fulgura gigante\" tiver 3 capas de \"Chama Viva\", seu Dano básico +50%. Quando \"Tiro no Fim do Caminho\" tiver 3 capas de \"Chama Viva\", ganhe FOR adicional equivalente a 3% da Força de ataque de Katie Gula."
   },
   AwakerPotency_79157_PotencyName = {
-    Text = "Colapso astral"
+    Text = "Fusão das Mil Estrelas"
   },
   AwakerPotency_79161_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -4122,7 +4182,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79173_PotencyDesc = {
-    Text = "Neste turno, todas as Cartas de Comando de Pollux ganham +50% de efeito \"Expiação pela Dor\"; sua próxima Carta de Comando terá efeito mais 1 vez. Coloque 1 \"Coração Sagrado\" a mais na mão."
+    Text = "Neste turno, todas as Cartas de comando de Pollux ganham +50% de efeito de \"Redenção da dor\"; sua próxima Carta de comando tem efeito 1 vez a mais. Coloque mais 1 \"Coração Santo\" na mão."
   },
   AwakerPotency_79173_PotencyName = {
     Text = "A luz que ilumina a noite branca"
@@ -4152,7 +4212,7 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79182_PotencyDesc = {
-    Text = "Ganhe 1 camada de \"Fantasia\" e \"descubra\" 1 vez adicionalmente."
+    Text = "Ganhe 1 acúmulo de \"Devaneio\" e adicionalmente \"Descobrir\" 1 vez."
   },
   AwakerPotency_79182_PotencyName = {
     Text = "A arte é loucura"
@@ -4176,10 +4236,10 @@ local Text_AwakerPotency = readonly({
     Text = "Desenvolvimento da personalidade"
   },
   AwakerPotency_79189_PotencyDesc = {
-    Text = "Causa 2 instâncias adicionais de dano e, em vez disso, aplique aleatoriamente 5 pilhas de \"Fiamma\" nas cartas de comando de Kathigu-Ra em sua mão."
+    Text = "Cause 2 instâncias adicionais de Dano e, em vez disso, aplique aleatoriamente 5 capas de \"Chama Viva\" às Cartas de comando de Katie Gula na mão."
   },
   AwakerPotency_79189_PotencyName = {
-    Text = "Verdade derretedora"
+    Text = "Verdade fundida em tudo"
   },
   AwakerPotency_79190_PotencyName = {
     Text = "Desenvolvimento da personalidade"
@@ -4356,7 +4416,7 @@ local Text_AwakerPotency = readonly({
     Text = "Banquete das Almas"
   },
   AwakerPotency_95792_PotencyDesc = {
-    Text = "\"Festa da Noite Eterna\" aumento de Dano básico em 300%. Subsequentemente, \"Festa da Noite Eterna\" no mesmo turno ganha um bônus adicional de 100% de Poder."
+    Text = "\"Banquete da Noite Eterna\" tem dano base aumentado em 300%. Após ser jogado, os próximos \"Banquete da Noite Eterna\" jogados neste turno recebem um bônus adicional de 100% de poder."
   },
   AwakerPotency_95792_PotencyName = {
     Text = "Festa da Noite Eterna"

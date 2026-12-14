@@ -1,2 +1,1 @@
-do return System.NewInterface end
-return System.NewInterface, "IUpdater"
+return System.NewInterface("IUpdater")

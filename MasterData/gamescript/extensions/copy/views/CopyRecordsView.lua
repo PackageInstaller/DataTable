@@ -52,8 +52,7 @@ function CopyRecordsView:OnCopyRecordUpdate()
 end
 
 function CopyRecordsView:GetRecordDatas()
-  do return CopyRecordsModel.Instance.GetStageRecords, CopyRecordsModel.Instance, self.stageId, self:GetSortType() end
-  return CopyRecordsModel.Instance.GetStageRecords, CopyRecordsModel.Instance, self.stageId, self:GetSortType()
+  return CopyRecordsModel.Instance:GetStageRecords(self.stageId, self:GetSortType())
 end
 
 function CopyRecordsView:GetSortType()

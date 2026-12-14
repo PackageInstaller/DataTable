@@ -54,13 +54,11 @@ function UICompPvpDraftPoolBase:_OnClick()
 end
 
 function UICompPvpDraftPoolBase:_IsPicked()
-  do return PvpDraftModel.Instance.IsCollectionPicked, PvpDraftModel.Instance end
-  return PvpDraftModel.Instance.IsCollectionPicked, PvpDraftModel.Instance, self._collectionTid
+  return PvpDraftModel.Instance:IsCollectionPicked(self._collectionTid)
 end
 
 function UICompPvpDraftPoolBase:_IsSelected()
-  do return PvpDraftModel.Instance.IsCollectionSelected, PvpDraftModel.Instance end
-  return PvpDraftModel.Instance.IsCollectionSelected, PvpDraftModel.Instance, self._collectionTid
+  return PvpDraftModel.Instance:IsCollectionSelected(self._collectionTid)
 end
 
 function UICompPvpDraftPoolBase:_IsChoosingPlayerChanged()
@@ -111,7 +109,7 @@ function UICompPvpDraftPoolBase:_RefreshAwakerFavor()
     return
   end
   local awakerTid = self:_GetAwakerTid()
-  local showFavor = nil ~= awakerTid and FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, nil) or false
+  local showFavor = nil ~= awakerTid and FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, nil, false) or false
   self:SetActive(self.ui.Image_AwakerFavor, showFavor)
 end
 

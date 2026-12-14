@@ -16,8 +16,7 @@ local function get_traceback_info()
       table.insert(lines, line)
     end
   end
-  do return table.concat, lines end
-  return table.concat, lines, "\n", stack:gmatch("[^\r\n]+")
+  return table.concat(lines, "\n")
 end
 
 M.get_traceback_info = get_traceback_info

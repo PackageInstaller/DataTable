@@ -72,8 +72,7 @@ local function newparser(src, saxtbl)
   end
   
   local function parse_error(errmsg)
-    do return _parse_error, acc + pos end
-    return _parse_error, acc + pos, errmsg
+    return _parse_error(acc + pos, errmsg)
   end
   
   local function tellc()
@@ -105,38 +104,31 @@ local function newparser(src, saxtbl)
       end
       pos = pos + 1
     end
-    do return sax_f end
-    return sax_f, ret, 1, nil, tellc(), pos + 1, "invalid char", i
+    return sax_f(ret)
   end
   
   local function f_nul()
     if "ull" == sub(json, pos, pos + 2) then
       pos = pos + 3
-      do return sax_null end
-      return sax_null, nil, pos, pos + 2, nil
+      return sax_null(nil)
     end
-    do return generic_constant, "ull", 3, nil end
-    return generic_constant, "ull", 3, nil, sax_null
+    return generic_constant("ull", 3, nil, sax_null)
   end
   
   local function f_fls()
     if "alse" == sub(json, pos, pos + 3) then
       pos = pos + 4
-      do return sax_boolean end
-      return sax_boolean, false, pos, pos + 3, nil
+      return sax_boolean(false)
     end
-    do return generic_constant, "alse", 4, false end
-    return generic_constant, "alse", 4, false, sax_boolean
+    return generic_constant("alse", 4, false, sax_boolean)
   end
   
   local function f_tru()
     if "rue" == sub(json, pos, pos + 2) then
       pos = pos + 3
-      do return sax_boolean end
-      return sax_boolean, true, pos, pos + 2, nil
+      return sax_boolean(true)
     end
-    do return generic_constant, "rue", 3, true end
-    return generic_constant, "rue", 3, true, sax_boolean
+    return generic_constant("rue", 3, true, sax_boolean)
   end
   
   local radixmark = match(tostring(0.5), "[^0-9]")
@@ -147,14 +139,12 @@ local function newparser(src, saxtbl)
     end
     
     function fixedtonumber(s)
-      do return tonumber, gsub(s, ".", radixmark) end
-      return tonumber, gsub(s, ".", radixmark)
+      return tonumber(gsub(s, ".", radixmark))
     end
   end
   
   local function number_error()
-    do return parse_error end
-    return parse_error, "invalid number"
+    return parse_error("invalid number")
   end
   
   local function generic_number(mns)
@@ -216,8 +206,7 @@ local function newparser(src, saxtbl)
         num = mininteger
       end
     end
-    do return sax_number end
-    return sax_number, num
+    return sax_number(num)
   end
   
   local function f_zro(mns)
@@ -225,16 +214,13 @@ local function newparser(src, saxtbl)
     if "" == num then
       if pos > jsonlen then
         pos = pos - 1
-        do return generic_number end
-        return generic_number, mns, nil, nil
+        return generic_number(mns)
       end
       if "" == c then
         if mns then
-          do return sax_number end
-          return sax_number, -0.0, nil, nil
+          return sax_number(-0.0)
         end
-        do return sax_number end
-        return sax_number, 0, nil, nil
+        return sax_number(0)
       end
       if "e" == c or "E" == c then
         num, c = match(json, "^([^eE]*[eE][-+]?[0-9]+)([-+.A-Za-z]?)", pos)
@@ -242,25 +228,20 @@ local function newparser(src, saxtbl)
           pos = pos + #num
           if pos > jsonlen then
             pos = pos - #num - 1
-            do return generic_number end
-            return generic_number, mns, "^([^eE]*[eE][-+]?[0-9]+)([-+.A-Za-z]?)", pos
+            return generic_number(mns)
           end
           if mns then
-            do return sax_number end
-            return sax_number, -0.0, "^([^eE]*[eE][-+]?[0-9]+)([-+.A-Za-z]?)", pos
+            return sax_number(-0.0)
           end
-          do return sax_number end
-          return sax_number, 0.0, "^([^eE]*[eE][-+]?[0-9]+)([-+.A-Za-z]?)", pos
+          return sax_number(0.0)
         end
       end
       pos = pos - 1
-      do return generic_number end
-      return generic_number, mns, "^([^eE]*[eE][-+]?[0-9]+)([-+.A-Za-z]?)", pos
+      return generic_number(mns)
     end
     if 46 ~= byte(num) or 46 == byte(num, -1) then
       pos = pos - 1
-      do return generic_number end
-      return generic_number, mns, -1, pos
+      return generic_number(mns)
     end
     if "" ~= c then
       if "e" == c or "E" == c then
@@ -268,47 +249,40 @@ local function newparser(src, saxtbl)
       end
       if "" ~= c then
         pos = pos - 1
-        do return generic_number end
-        return generic_number, mns, "^([^eE]*[eE][-+]?[0-9]+)([-+.A-Za-z]?)", pos
+        return generic_number(mns)
       end
     end
     pos = pos + #num
     if pos > jsonlen then
       pos = pos - #num - 1
-      do return generic_number end
-      return generic_number, mns, "^([^eE]*[eE][-+]?[0-9]+)([-+.A-Za-z]?)", pos
+      return generic_number(mns)
     end
     c = fixedtonumber(num)
     if mns then
       c = -c
     end
-    do return sax_number end
-    return sax_number, c, "^([^eE]*[eE][-+]?[0-9]+)([-+.A-Za-z]?)", pos
+    return sax_number(c)
   end
   
   local function f_num(mns)
     pos = pos - 1
     local num, c = match(json, "^([0-9]+%.?[0-9]*)([-+.A-Za-z]?)", pos)
     if 46 == byte(num, -1) then
-      do return generic_number end
-      return generic_number, mns, -1, nil
+      return generic_number(mns)
     end
     if "" ~= c then
       if "e" ~= c and "E" ~= c then
-        do return generic_number end
-        return generic_number, mns, -1, nil
+        return generic_number(mns)
       end
       num, c = match(json, "^([^eE]*[eE][-+]?[0-9]+)([-+.A-Za-z]?)", pos)
       if not num or "" ~= c then
-        do return generic_number end
-        return generic_number, mns, "^([^eE]*[eE][-+]?[0-9]+)([-+.A-Za-z]?)", pos
+        return generic_number(mns)
       end
     end
     pos = pos + #num
     if pos > jsonlen then
       pos = pos - #num
-      do return generic_number end
-      return generic_number, mns, "^([^eE]*[eE][-+]?[0-9]+)([-+.A-Za-z]?)", pos
+      return generic_number(mns)
     end
     c = fixedtonumber(num)
     if mns then
@@ -317,8 +291,7 @@ local function newparser(src, saxtbl)
         c = mininteger
       end
     end
-    do return sax_number end
-    return sax_number, c, "[^0-9]", pos
+    return sax_number(c)
   end
   
   local function f_mns()
@@ -327,12 +300,10 @@ local function newparser(src, saxtbl)
       pos = pos + 1
       if c > 48 then
         if c < 58 then
-          do return f_num end
-          return f_num, true
+          return f_num(true)
         end
       elseif c > 47 then
-        do return f_zro end
-        return f_zro, true
+        return f_zro(true)
       end
     end
     parse_error("invalid number")
@@ -415,8 +386,7 @@ local function newparser(src, saxtbl)
   setmetatable(f_str_escapetbl, f_str_escapetbl)
   
   local function surrogate_first_error()
-    do return parse_error end
-    return parse_error, "1st surrogate pair byte not continued by 2nd"
+    return parse_error("1st surrogate pair byte not continued by 2nd")
   end
   
   local f_str_surrogate_prev = 0
@@ -428,22 +398,18 @@ local function newparser(src, saxtbl)
       if ucode ~= inf then
         if ucode < 128 then
           if rest then
-            do return char, ucode end
-            return char, ucode, rest, nil, nil, nil
+            return char(ucode, rest)
           end
-          do return char end
-          return char, ucode, rest, nil, nil, nil
+          return char(ucode)
         elseif ucode < 2048 then
           c1 = floor(ucode / 64)
           c2 = ucode - c1 * 64
           c1 = c1 + 192
           c2 = c2 + 128
           if rest then
-            do return char, c1, c2 end
-            return char, c1, c2, rest, nil, nil
+            return char(c1, c2, rest)
           end
-          do return char, c1 end
-          return char, c1, c2, rest, nil, nil
+          return char(c1, c2)
         elseif ucode < 55296 or ucode >= 57344 then
           c1 = floor(ucode / 4096)
           ucode = ucode - c1 * 4096
@@ -453,11 +419,9 @@ local function newparser(src, saxtbl)
           c2 = c2 + 128
           c3 = c3 + 128
           if rest then
-            do return char, c1, c2, c3 end
-            return char, c1, c2, c3, rest, nil
+            return char(c1, c2, c3, rest)
           end
-          do return char, c1, c2 end
-          return char, c1, c2, c3, rest, nil
+          return char(c1, c2, c3)
         elseif ucode >= 55296 and ucode < 56320 then
           if 0 == f_str_surrogate_prev then
             f_str_surrogate_prev = ucode
@@ -483,11 +447,9 @@ local function newparser(src, saxtbl)
             c3 = c3 + 128
             c4 = c4 + 128
             if rest then
-              do return char, c1, c2, c3, c4 end
-              return char, c1, c2, c3, c4, rest
+              return char(c1, c2, c3, c4, rest)
             end
-            do return char, c1, c2, c3 end
-            return char, c1, c2, c3, c4, rest
+            return char(c1, c2, c3, c4)
           end
           parse_error("2nd surrogate pair byte appeared without 1st")
         end
@@ -540,11 +502,9 @@ local function newparser(src, saxtbl)
       end
     end
     if iskey then
-      do return sax_key end
-      return sax_key, str, "\\(.)([^\\]?[^\\]?[^\\]?[^\\]?[^\\]?)", f_str_subst, newpos - 1
+      return sax_key(str)
     end
-    do return sax_string end
-    return sax_string, str, "\\(.)([^\\]?[^\\]?[^\\]?[^\\]?[^\\]?)", f_str_subst, newpos - 1
+    return sax_string(str)
   end
   
   local function f_ary()
@@ -587,8 +547,7 @@ local function newparser(src, saxtbl)
       end
     end
     rec_depth = rec_depth - 1
-    do return end
-    return sax_endarray, spaces, jsonlen, "no closing bracket of an array", pos
+    return sax_endarray()
   end
   
   local function f_obj()
@@ -650,8 +609,7 @@ local function newparser(src, saxtbl)
       end
     end
     rec_depth = rec_depth - 1
-    do return end
-    return sax_endobject, spaces, jsonlen, "no closing bracket of an object", pos
+    return sax_endobject()
   end
   
   dispatcher = {
@@ -837,8 +795,7 @@ local function newfileparser(fn, saxtbl)
     return s
   end
   
-  do return newparser, gen end
-  return newparser, gen, saxtbl
+  return newparser(gen, saxtbl)
 end
 
 return {newparser = newparser, newfileparser = newfileparser}

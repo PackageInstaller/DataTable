@@ -71,8 +71,7 @@ end
 
 function ActivityKarenTaskView:_GetCountDown(countDown)
   local _, h, m, _ = TimeUtils.ConvertTime(countDown)
-  do return LT.Textf, "ResetTaskTimeCountdown", h end
-  return LT.Textf, "ResetTaskTimeCountdown", h, m
+  return LT.Textf("ResetTaskTimeCountdown", h, m)
 end
 
 function ActivityKarenTaskView:_RefreshOneClickReceiveBtn()
@@ -88,8 +87,7 @@ function ActivityKarenTaskView:_CreateTaskDataTableView()
     end
     return #self._taskDataList
   end, function(view, index)
-    do return self._TaskCellAtIndex, self, view end
-    return self._TaskCellAtIndex, self, view, index
+    return self:_TaskCellAtIndex(view, index)
   end, function()
     return width, height
   end)

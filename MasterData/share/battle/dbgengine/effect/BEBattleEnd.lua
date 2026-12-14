@@ -52,8 +52,7 @@ function BEBattleEnd:EffectEnd()
     local boutTotal = self.battleEngine.boutMgr:GetBoutNum()
     self.battleEngine:LogBattleWithTab("最终玩家血量:%s/%s 总回合数 %s", hp1, maxHp1, boutTotal)
   end
-  do return Super.EffectEnd end
-  return Super.EffectEnd, self, 0, self.battleEngine.boutMgr:GetBoutNum(), self.battleEngine.LogBattleWithTab, self.battleEngine, "最终玩家血量:%s/%s 总回合数 %s", hp1, maxHp1, boutTotal
+  return Super.EffectEnd(self)
 end
 
 return BEBattleEnd

@@ -136,8 +136,7 @@ function NetworkProfilerView:_InitTypeTableView()
   self._typeTableView = self:CreateTableview(self.ui.ScrollView_Option, function()
     return #self._typeDataList
   end, function(view, index)
-    do return self._TypeCellAtIndex, self, view end
-    return self._TypeCellAtIndex, self, view, index
+    return self:_TypeCellAtIndex(view, index)
   end, function()
     return 360, 96
   end)
@@ -162,8 +161,7 @@ function NetworkProfilerView:_InitStatsTableView()
   self._statsTableView = self:CreateTableview(self.ui.ScrollView_Detail, function()
     return #self._statsDataList
   end, function(view, index)
-    do return self._StatsCellAtIndex, self, view end
-    return self._StatsCellAtIndex, self, view, index
+    return self:_StatsCellAtIndex(view, index)
   end, function()
     return 800, 230
   end)
@@ -315,8 +313,7 @@ function NetworkProfilerView:_ExportToMarkdown()
       table.insert(lines, "| - | - | - | - | - | - | - |")
     end
   end
-  do return table.concat, lines end
-  return table.concat, lines, "\n", pairs(typeNames)
+  return table.concat(lines, "\n")
 end
 
 function NetworkProfilerView:_UpdateSortType(sortType)

@@ -7,13 +7,13 @@ local Text_CommonID = readonly({
     Text = "Maximaler Schaden"
   },
   CommonID_AchieveCommemorativeData_Poison_Desc = {
-    Text = "Maximale Etagen"
+    Text = "Höchste Ebene"
   },
   CommonID_AchieveCommemorativeData_Time_Desc = {
     Text = "Abschlusszeit"
   },
   CommonID_AchieveType0_Desc = {
-    Text = "Alle Errungenschaften"
+    Text = "Alle Erfolge"
   },
   CommonID_AchieveType1_Desc = {
     Text = "Wachstumsgeschichte"
@@ -22,38 +22,38 @@ local Text_CommonID = readonly({
     Text = "Untersuchungsmarke"
   },
   CommonID_AchieveType3_Desc = {
-    Text = "Kampfaufzeichnung"
+    Text = "Kampflogbuch"
   },
   CommonID_AchieveType4_Desc = {
-    Text = "Das Leben des Geheimniswächters"
+    Text = "Geheimes Leben"
   },
   CommonID_Add_State_Desc = {
-    Text = "Füge Zustand hinzu"
+    Text = "Status hinzufügen"
   },
   CommonID_All_Desc = {Text = "Alle"},
   CommonID_AnyAvgFirstTrigger_Desc = {
-    Text = "Mission Abschlussbedingung: Triggern Sie einen beliebigen Geschichts-Knoten"
+    Text = "Aufgabenbedingung: Löse einen beliebigen Story-Knoten aus"
   },
   CommonID_AnyEntryInGroupUnlock_Desc = {
-    Text = "Kriterien für den Abschluss der Mission: Jeden Eintrag im Gruppenkompendium freischalten"
+    Text = "Aufgabenbedingung: Schalte einen beliebigen Eintrag im Katalog frei"
   },
   CommonID_AnyEventFirstTrigger_Desc = {
-    Text = "Kriterien zum Abschluss der Quest: Jedes [Ereignis] auslöse"
+    Text = "Aufgabenbedingung: Löse ein beliebiges Ereignis aus"
   },
   CommonID_AnyItemFirstGet_Desc = {
-    Text = "Quest-Bedingung für den Abschluss: Erhalte einen beliebigen Gegenstand"
+    Text = "Bedingungen für den Abschluss der Mission: Erhalte einen bestimmten Gegenstand"
   },
   CommonID_AnyNodeTypeFirstTrigger_Desc = {
-    Text = "Bedingung für den Abschluss der Mission: Irgendein Knotentyp auslösen"
+    Text = "Aufgabenbedingung: Löse einen beliebigen Knotentyp aus"
   },
   CommonID_AnyRelicFirstGet_Desc = {
-    Text = "Aufgabenerfüllungsbedingung: Erhalte irgendein Relikt"
+    Text = "Aufgabenbedingung: Erhalte ein beliebiges Artefakt"
   },
   CommonID_AnyStageFirstClear_Desc = {
-    Text = "Mission Abschlusskriterien: Räumen Sie eine beliebige Etappe in der Liste zum ersten Mal ab"
+    Text = "Aufgabenbedingung: Schließe eine beliebige Stufe in der Liste zum ersten Mal ab"
   },
   CommonID_AppointTaskRewardAdd_Desc = {
-    Text = "Zu weisen, um Belohnungen zu erhöhen"
+    Text = "Auftragsbelohnung erhöht"
   },
   CommonID_Attr_Promote_Desc = {
     Text = "Eigenschaftssteigerung"
@@ -62,19 +62,19 @@ local Text_CommonID = readonly({
     Text = "Erwachter Tod"
   },
   CommonID_AwakerMonster_Desc = {
-    Text = "Erwecker Führer"
+    Text = "Erweckungskörper-Anführer"
   },
   CommonID_BN_Desc = {
     Text = "Bengalisch (Alpha)"
   },
   CommonID_BanBattlePos_Desc = {
-    Text = "Kann nicht eingesetzt werden"
+    Text = "Nicht einsetzbar"
   },
   CommonID_Battle_Desc = {Text = "Kampf"},
   CommonID_Blue_Desc = {Text = "Blau"},
   CommonID_Boss_Desc = {Text = "Anführer"},
   CommonID_BundleShortcutKey_Desc = {
-    Text = "Schlüssel binden"
+    Text = "Tastenbelegung"
   },
   CommonID_CN_Desc = {
     Text = "Vereinfachtes Chinesisch"
@@ -100,18 +100,24 @@ local Text_CommonID = readonly({
     Text = "In Entwicklung"
   },
   CommonID_Card_Extend_Desc = {
-    Text = "Abgeleitete Karte"
+    Text = "Ableitungskarte"
   },
   CommonID_Card_Fraud_Desc = {Text = "Betrug"},
   CommonID_Card_Imagery_Desc = {
     Text = "Imagination"
   },
+  CommonID_Card_Inscription_Desc = {
+    Text = "Glyphenkarte"
+  },
   CommonID_Card_KeeperSkill_Desc = {
-    Text = "Posse Karte"
+    Text = "Schlüsselbefehl-Karte"
   },
   CommonID_Card_Potion_Desc = {Text = "Trankkarte"},
   CommonID_Card_Skill_Desc = {
     Text = "Fähigkeitskarte"
+  },
+  CommonID_Card_StarSign_Desc = {
+    Text = "Asterismuskarte"
   },
   CommonID_Card_State_Desc = {
     Text = "Zustandskarte"
@@ -120,36 +126,36 @@ local Text_CommonID = readonly({
     Text = "Schlagkarte"
   },
   CommonID_Card_Weapon_Desc = {
-    Text = "Rad des Schicksals Karte"
+    Text = "Schicksalsrad-Karte"
   },
   CommonID_CastSkillLevel_Desc = {
-    Text = "Fähigkeit Casting Level"
+    Text = "Zauberfähigkeitsstufe"
   },
   CommonID_Challenge_Desc = {Text = "Ermittlung"},
   CommonID_Change_Skill_Desc = {
-    Text = "Fähigkeit ersetzen"
+    Text = "Fähigkeitswechsel"
   },
   CommonID_Chinese_Desc = {Text = "Chinesisch"},
   CommonID_ChooseHandCard_Desc = {
-    Text = "Wählen Sie eine Handkarte aus"
+    Text = "Wähle Handkarte"
   },
   CommonID_ClickToQuit_Desc = {
-    Text = "Klicke, um zu beende"
+    Text = "Klicke, um zu beenden"
   },
   CommonID_ClickToView_Desc = {
-    Text = "Klicke, um anzuzeige"
+    Text = "Klicke, um zu sehen"
   },
   CommonID_Click_Desc = {
-    Text = "Klicken Sie, um zu springen"
+    Text = "Klicke, um zu springen"
   },
   CommonID_Close_Desc = {Text = "Schließen"},
   CommonID_ComingSoon_Desc = {Text = "Demnächst"},
   CommonID_CommonAttr_Desc = {
-    Text = "Allgemeine Attributsteigerung"
+    Text = "Allgemeine Attributsverstärkung"
   },
   CommonID_Common_Desc = {Text = "Normal"},
   CommonID_ContinuousSound_Desc = {
-    Text = "Fortlaufende Wiedergabe"
+    Text = "Weiter abspielen"
   },
   CommonID_CopperAchieve_Desc = {Text = "Kupfer"},
   CommonID_CountingStart_Desc = {
@@ -163,10 +169,10 @@ local Text_CommonID = readonly({
   },
   CommonID_DPS_Desc = {Text = "ANG"},
   CommonID_DepressionHit_Desc = {
-    Text = "Treffer-induzierte Depression"
+    Text = "Treffer-Depression"
   },
   CommonID_DisableKeeperSkill_Desc = {
-    Text = "Protagonistenfähigkeiten deaktivieren"
+    Text = "Hauptcharakter-Fähigkeiten deaktivieren"
   },
   CommonID_DisableTrinketSuitEffect_Desc = {
     Text = "Deaktiviere Bündnis"
@@ -174,7 +180,7 @@ local Text_CommonID = readonly({
   CommonID_DisableWeapon_Desc = {
     Text = "Schicksrad deaktivieren"
   },
-  CommonID_Display_Desc = {Text = "Visuell"},
+  CommonID_Display_Desc = {Text = "Bild"},
   CommonID_DropdownList_Desc = {
     Text = "Dropdown-Liste"
   },
@@ -186,33 +192,33 @@ local Text_CommonID = readonly({
   },
   CommonID_Elite_Desc = {Text = "Elite"},
   CommonID_EmojiType_10_Desc = {
-    Text = "Kleiner Mythag"
+    Text = "Kleiner Missaga"
   },
   CommonID_EmojiType_11_Desc = {
     Text = "Ich bin dran"
   },
   CommonID_EmojiType_12_Desc = {
-    Text = "Mythag täglich"
+    Text = "Missaga-Alltag"
   },
   CommonID_EmojiType_13_Desc = {
-    Text = "Glücklicher Mythag"
+    Text = "Glückliche Missaga"
   },
   CommonID_EmojiType_14_Desc = {
-    Text = "Unglücklicher Mythos"
+    Text = "Nicht glücklich mit Misaq"
   },
-  CommonID_EmojiType_15_Desc = {Text = "Schulleben"},
+  CommonID_EmojiType_15_Desc = {
+    Text = "Campusleben"
+  },
   CommonID_EmojiType_16_Desc = {
-    Text = "Friedlicher Tag"
+    Text = "Ein Tag des Friedens"
   },
-  CommonID_EmojiType_17_Desc = {
-    Text = "Nach der Schule"
-  },
+  CommonID_EmojiType_17_Desc = {Text = "Freizeit"},
   CommonID_EmojiType_18_Desc = {Text = "Misaq"},
   CommonID_EmojiType_19_Desc = {
     Text = "Misaq Ferien"
   },
   CommonID_EmojiType_1_Desc = {
-    Text = "Dicker Mythag"
+    Text = "Weiche Missaga"
   },
   CommonID_EmojiType_20_Desc = {
     Text = "Winterüberfahrt Misaq"
@@ -221,10 +227,10 @@ local Text_CommonID = readonly({
     Text = "Lebkuchenparty"
   },
   CommonID_EmojiType_22_Desc = {
-    Text = "Campus-Fakten"
+    Text = "Campusgeschichten"
   },
   CommonID_EmojiType_23_Desc = {
-    Text = "Mythag-Ermittler"
+    Text = "Misaq-Ermittler"
   },
   CommonID_EmojiType_24_Desc = {
     Text = "Misaq Zwischenakt"
@@ -232,31 +238,33 @@ local Text_CommonID = readonly({
   CommonID_EmojiType_25_Desc = {
     Text = "Lied von Shaye"
   },
-  CommonID_EmojiType_2_Desc = {Text = "Mori Mori"},
+  CommonID_EmojiType_2_Desc = {
+    Text = "Vorabend des Kreises"
+  },
   CommonID_EmojiType_3_Desc = {
-    Text = "Weltliche Wunder"
+    Text = "Die Welt in all ihren Facetten"
   },
   CommonID_EmojiType_4_Desc = {
-    Text = "Mori-Chibis"
+    Text = "Vorabend des Vergessens"
   },
   CommonID_EmojiType_5_Desc = {
-    Text = "Traphase-Kommunikation"
+    Text = "Phasenkommunikation"
   },
   CommonID_EmojiType_6_Desc = {
-    Text = "Leuchtender Mythos"
+    Text = "Leuchte Missaga"
   },
   CommonID_EmojiType_7_Desc = {
-    Text = "Verrückter Mythag"
+    Text = "Verrückte Missaga"
   },
   CommonID_EmojiType_8_Desc = {
-    Text = "Einfache Mythag"
+    Text = "Entspannte Missaga"
   },
   CommonID_EmojiType_9_Desc = {
-    Text = "Weisheitsmythos"
+    Text = "Weise Missaga"
   },
   CommonID_Enchant_Desc = {Text = "Gebet"},
   CommonID_Entrance_Desc = {
-    Text = "Popup-Eintrag"
+    Text = "Popup-Eingang"
   },
   CommonID_FALSE_Desc = {Text = "Nein"},
   CommonID_FR_Desc = {
@@ -266,20 +274,20 @@ local Text_CommonID = readonly({
     Text = "Verstärkung"
   },
   CommonID_FreeBattlePos_Desc = {
-    Text = "Freie Bereitstellung"
+    Text = "Freie Aufstellung"
   },
   CommonID_FullScreen_Desc = {Text = "Vollbild"},
   CommonID_Gender_Boy_Desc = {Text = "Männlich"},
   CommonID_Gender_Girl_Desc = {Text = "Frau"},
   CommonID_GetLikeLevel_Desc = {Text = "Funktion"},
-  CommonID_GmaeVoice_Desc = {Text = "Spielaudio"},
+  CommonID_GmaeVoice_Desc = {Text = "Spielton"},
   CommonID_GoldAchieve_Desc = {Text = "Gold"},
-  CommonID_Hall_Desc = {Text = "Lounge"},
+  CommonID_Hall_Desc = {Text = "Halle"},
   CommonID_HarvestAdd_Desc = {
-    Text = "Erhöhte Zuhause-Belohnunge"
+    Text = "Heimat-Belohnung erhöht"
   },
   CommonID_HaveAwaker_Desc = {
-    Text = "Bedingung für den Abschluss der Mission: Besitze einen beliebigen Erwacher aus der Liste"
+    Text = "Aufgabenbedingung: Besitze eine beliebige Erweckungseinheit aus der Liste"
   },
   CommonID_HeadType_1_Desc = {
     Text = "Im Namen des Silbernen Schlüssels"
@@ -303,7 +311,7 @@ local Text_CommonID = readonly({
   },
   CommonID_Image_Desc = {Text = "Bild"},
   CommonID_Intent_AttackBuff_Desc = {
-    Text = "Monster beabsichtigt anzugreifen und zu stärken."
+    Text = "Das Monster beabsichtigt, anzugreifen und zu verstärken"
   },
   CommonID_Intent_AttackDebuffD09Skill2_Desc = {
     Text = "Monsterabsicht Angriff und Schwächung"
@@ -312,25 +320,25 @@ local Text_CommonID = readonly({
     Text = "Monsterabsicht Angriff und Schwächung"
   },
   CommonID_Intent_AttackDefence_Desc = {
-    Text = "Monsterabsichten: Angriff und Verteidigung"
+    Text = "Monsterabsicht Angriff und Verteidigung"
   },
   CommonID_Intent_Attack_Desc = {
-    Text = "Monster beabsichtigt anzugreifen"
+    Text = "Monsterabsicht Angriff"
   },
   CommonID_Intent_Buff_Desc = {
     Text = "Das Monster beabsichtigt zu verstärken"
   },
   CommonID_Intent_Burst2_Desc = {
-    Text = "Monsterabsichten: Aliemus (Nicht-Angriff)"
+    Text = "Monsterabsicht Wahnsinn nicht Angriff"
   },
   CommonID_Intent_Burst3_Desc = {
-    Text = "Monsterabsicht: Super Aliemus"
+    Text = "Das Monster beabsichtigt, super Wahnsinn zu entfesseln"
   },
   CommonID_Intent_Burst4_Desc = {
-    Text = "Das Monster beabsichtigt, das Ende zu entfesseln."
+    Text = "Monsterabsicht: Endgültigkeit freisetzen"
   },
   CommonID_Intent_Burst_Desc = {
-    Text = "Monsterabsicht: Aliemus"
+    Text = "Monsterabsicht Wahnsinn"
   },
   CommonID_Intent_DCB022Buff_Desc = {
     Text = "Das Monster beabsichtigt zu verstärken"
@@ -339,19 +347,19 @@ local Text_CommonID = readonly({
     Text = "Das Monster beabsichtigt zu verstärken"
   },
   CommonID_Intent_Debuff_Desc = {
-    Text = "Monster beabsichtigt zu schwächen"
+    Text = "Monsterabsicht Schwächung"
   },
   CommonID_Intent_DefenceBuff_Desc = {
-    Text = "Monster beabsichtigt zu verteidigen und zu stärken."
+    Text = "Das Monster beabsichtigt, sich zu verteidigen und zu verstärken"
   },
   CommonID_Intent_DefenceDebuff_Desc = {
-    Text = "Monsterabsichten: Verteidigung und Schwächen"
+    Text = "Monsterabsicht Verteidigung und Schwächung"
   },
   CommonID_Intent_Defence_Desc = {
-    Text = "Monsterabsicht: Verteidigung"
+    Text = "Monsterabsicht Verteidigung"
   },
   CommonID_Intent_Dizzy_Desc = {
-    Text = "Monsterabsicht: Betäuben"
+    Text = "Monsterabsicht Betäubung"
   },
   CommonID_Intent_HeavyAttackDCB02_Desc = {
     Text = "Monsterabsicht schwerer Angriff"
@@ -360,10 +368,10 @@ local Text_CommonID = readonly({
     Text = "Monsterabsicht schwerer Angriff"
   },
   CommonID_Intent_StrongBuff_Desc = {
-    Text = "Monster beabsichtigt, signifikante Verstärkung zu erfahren"
+    Text = "Das Monster beabsichtigt, stark zu verstärken"
   },
   CommonID_Intent_StrongDebuff_Desc = {
-    Text = "Monster hat die Absicht, erheblich zu schwächen"
+    Text = "Monsterabsicht starke Schwächung"
   },
   CommonID_Intent_Unknown1_Desc = {
     Text = "Monsterabsicht unklar"
@@ -394,14 +402,14 @@ local Text_CommonID = readonly({
     Text = "Koreanisch (GPT beta)"
   },
   CommonID_Keeper_Skill_Desc = {
-    Text = "Protagonistenfähigkeiten"
+    Text = "Hauptcharakter-Fähigkeiten"
   },
   CommonID_KeyType_1_Desc = {
     Text = "Vergessenes Kapitel"
   },
   CommonID_KeyType_2_Desc = {Text = "Chaosreich"},
   CommonID_KeyType_3_Desc = {
-    Text = "Aequor-Reich"
+    Text = "Tiefseereich"
   },
   CommonID_KeyType_4_Desc = {
     Text = "Fleischreich"
@@ -409,50 +417,47 @@ local Text_CommonID = readonly({
   CommonID_KeyType_5_Desc = {
     Text = "Ultra Reich"
   },
-  CommonID_Key_Desc = {
-    Text = "Schaltfläche"
-  },
+  CommonID_Key_Desc = {Text = "Taste"},
   CommonID_Language_Desc = {Text = "Sprache"},
   CommonID_LevelLimit_Promote_Desc = {
     Text = "Stufenobergrenze erhöht"
   },
   CommonID_Low_Desc = {Text = "Niedrig"},
   CommonID_Management_Desc = {
-    Text = "Geh zur Verwaltung"
+    Text = "Zur Verwaltung"
   },
   CommonID_ManiaHit_Desc = {
-    Text = "Rasend bei Treffer"
+    Text = "Treffer-Manie"
   },
   CommonID_MasterVolume_Desc = {
     Text = "Gesamtsteuerung"
   },
   CommonID_MaterialsReturn_Desc = {
-    Text = "Erstattete erschöpfte Ressource"
+    Text = "Verbrauchte Ressourcen zurückgeben"
   },
   CommonID_MessagePush_Desc = {
-    Text = "Benachrichtigungs-Push"
+    Text = "Nachricht senden"
   },
-  CommonID_Middle_Desc = {
-    Text = "Vorgeschlagene Übersetzung"
-  },
+  CommonID_Message_Desc = {Text = "Nachricht"},
+  CommonID_Middle_Desc = {Text = "Mittel"},
   CommonID_Modify_Desc = {
     Text = "Zum Ändern klicken"
   },
   CommonID_MonsterGrade1_Desc = {
-    Text = "Ein Mob der Stufe 1"
+    Text = "Ein kleiner Feind"
   },
   CommonID_MonsterGrade2_Desc = {
-    Text = "Stufe 2 Diener"
+    Text = "Zweitklassiger Gegner"
   },
   CommonID_MotherTreeMonster_Desc = {
     Text = "Der Mutterbaum"
   },
   CommonID_MultiplierXP_Desc = {
-    Text = "Mehrfacher EXP Boost"
+    Text = "Multiplizierte Erfahrung Verstärkung"
   },
-  CommonID_Mute_Desc = {Text = "Stille"},
+  CommonID_Mute_Desc = {Text = "Stumm"},
   CommonID_NotAwakerMonster_Desc = {
-    Text = "Nicht-erwachter Anführer"
+    Text = "Nicht-Erweckter Anführer"
   },
   CommonID_Open_Desc = {Text = "Öffnen"},
   CommonID_OperationImpossible_Desc = {
@@ -471,7 +476,9 @@ local Text_CommonID = readonly({
   CommonID_PassiveSkill_Desc = {
     Text = "Passive Fähigkeit"
   },
-  CommonID_PersonalProfile_Desc = {Text = "Profil"},
+  CommonID_PersonalProfile_Desc = {
+    Text = "Persönliche Akte"
+  },
   CommonID_PlayerEnter_Desc = {
     Text = "Spielbeginn, nachdem die Spieler ihre Karten ausgewählt haben"
   },
@@ -489,47 +496,56 @@ local Text_CommonID = readonly({
     Text = "Russisch (GPT beta)"
   },
   CommonID_RedGlow_Desc = {
-    Text = "Rote Lichteffekt"
+    Text = "Rote Lichteffekte"
   },
   CommonID_Red_Desc = {Text = "Fluch"},
   CommonID_Redeem_Desc = {
-    Text = "Geh zur Einlösung"
+    Text = "Zum Austausch"
   },
   CommonID_ReletedAwakerInEnemies_Desc = {
     Text = "Gespräch zwischen Erweckten des feindlichen Lagers und unseren Erweckten"
   },
   CommonID_Relic_Desc = {Text = "Relikt"},
   CommonID_Repair_Desc = {
-    Text = "Gehe zur Reparatur"
+    Text = "Zur Reparatur"
   },
   CommonID_ResNeedReduce_Desc = {
-    Text = "Ressourcenanforderungen reduziert"
+    Text = "Ressourcenbedarf reduziert"
   },
   CommonID_SUP_Desc = {Text = "Chor"},
   CommonID_SellCard_Desc = {
     Text = "Karten verkaufen"
   },
-  CommonID_ShortcutKey_Desc = {Text = "Hotkey"},
+  CommonID_ShortcutKey_Desc = {
+    Text = "Schnelltaste"
+  },
   CommonID_SilverAchieve_Desc = {Text = "Silber"},
-  CommonID_Sin_Desc = {Text = "Ursünde"},
+  CommonID_Sin_Desc = {Text = "Erbsünde"},
   CommonID_SkillReady_Desc = {
     Text = "Der Moment, in dem die Wahnsinn-Leiste voll ist und ein Wahnsinn-Ausbruch ausgelöst werden kann"
   },
   CommonID_Skill_LevelUp_Desc = {
-    Text = "Upgrade Fähigkeit"
+    Text = "Fähigkeiten aufrüsten"
   },
-  CommonID_Slider_Desc = {Text = "Wertregler"},
+  CommonID_Slider_Desc = {
+    Text = "Werteschieber"
+  },
   CommonID_SlotCardLevel_Desc = {
-    Text = "Ursprüngliches Slot-Niveau"
+    Text = "Ursprüngliche Slot-Stufe"
   },
-  CommonID_SoundBalance_Desc = {Text = "Tonbalance"},
+  CommonID_SoundBalance_Desc = {
+    Text = "Stimmengleichgewicht"
+  },
   CommonID_SpecificCommunicateTrig_Desc = {
-    Text = "Bedingung für den Abschluss der Mission: Den vorgeschriebenen Kommunikationsdialog auslösen."
+    Text = "Aufgabe abgeschlossen: Spezielles Kommunikator-Gespräch ausgelöst"
   },
   CommonID_StageDropAdd_Desc = {
-    Text = "Erhöhte Dungeon-Ausbeute"
+    Text = "Dungeon-Belohnungen erhöht"
   },
-  CommonID_Switch_Desc = {Text = "Wechseln"},
+  CommonID_StageGroupAllClear_Desc = {
+    Text = "Missionsabschlussbedingung: Schließe die Level innerhalb eines angegebenen Bereichs eines Kapitels ab; wenn kein Level angegeben ist, muss die gesamte Levelgruppe abgeschlossen werden\nParameter 1: Levelgruppen-ID\nParameter 2: Level.Sequenz"
+  },
+  CommonID_Switch_Desc = {Text = "Schalter"},
   CommonID_System_Desc = {Text = "System"},
   CommonID_TH_Desc = {
     Text = "Thai (GPT beta)"
@@ -542,12 +558,12 @@ local Text_CommonID = readonly({
     Text = "Traditionelles Chinesisch"
   },
   CommonID_T_Desc = {Text = "Wächter"},
-  CommonID_TaskCount_Desc = {Text = "Zähle"},
+  CommonID_TaskCount_Desc = {Text = "Zählen"},
   CommonID_TaskInProgress_Desc = {
     Text = "In Bearbeitung"
   },
   CommonID_TaweiMonster_Desc = {
-    Text = "Tawil die Dunkle"
+    Text = "Dunkler Tawil"
   },
   CommonID_Through1_Desc = {
     Text = "Passive Fähigkeit 1"
@@ -563,31 +579,29 @@ local Text_CommonID = readonly({
     Text = "Verherrlichung"
   },
   CommonID_UtlSkill_Promote_Desc = {
-    Text = "Über-Erhöhung"
+    Text = "Übergrenzüberschreitung Aelius-Explosion"
   },
   CommonID_VN_Desc = {
     Text = "Vietnamesisch (GPT beta)"
   },
-  CommonID_VeryHigh_Desc = {
-    Text = "Extrem hoch"
-  },
+  CommonID_VeryHigh_Desc = {Text = "Sehr hoch"},
   CommonID_VeryLow_Desc = {
-    Text = "Extrem niedrig"
+    Text = "Sehr niedrig"
   },
   CommonID_View_Desc = {
-    Text = "Geh und schau es dir an"
+    Text = "Zur Ansicht"
   },
-  CommonID_Voice_Desc = {Text = "Ton"},
+  CommonID_Voice_Desc = {Text = "Stimme"},
   CommonID_Web_Desc = {
-    Text = "Seitenweiterleitung"
+    Text = "Webseite weiterleiten"
   },
   CommonID_White_Desc = {Text = "Silber"},
   CommonID_WindowNotFocusVoice_Desc = {
-    Text = "Fenster unscharfer Soundeffekt"
+    Text = "Fenster nicht fokussiert Soundeffekte"
   },
   CommonID_Window_Desc = {Text = "Fenster"},
   CommonID_YellowGlow_Desc = {
-    Text = "Gelbes Lichteffekt"
+    Text = "Gelber Lichteffekt"
   }
 })
 return Text_CommonID

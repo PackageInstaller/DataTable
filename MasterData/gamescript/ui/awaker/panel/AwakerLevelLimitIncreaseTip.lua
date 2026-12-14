@@ -1,15 +1,15 @@
 local UIBasePanel = require("Managers.UI.UIBasePanel")
 local System = require("System.System")
 local UI_Other_Popup_Player_LevelUpResource = require("UI.UIPackages.UI_Other_Popup_Player_LevelUpResource")
-local DT = require("System.DataTable")
 local AwakerAudioManager = require("Managers.AwakerAudioManager")
 local SuccessPanelUtils = require("UI.Common.SuccessPanelUtils")
 local AwakerLevelLimitIncreaseTip, Super = System.NewClass("AwakerLevelLimitIncreaseTip", UIBasePanel)
 AwakerLevelLimitIncreaseTip.uiResCls = UI_Other_Popup_Player_LevelUpResource
 
-function AwakerLevelLimitIncreaseTip:ctor(awakerId)
+function AwakerLevelLimitIncreaseTip:ctor(awakerId, onClose)
   Super.ctor(self)
   self.awakerId = awakerId
+  self.onClose = onClose
 end
 
 function AwakerLevelLimitIncreaseTip:OnBind(binder)
@@ -22,8 +22,7 @@ function AwakerLevelLimitIncreaseTip:OnBind(binder)
     return true
   end)
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, "LevelLimitIncrease"
+    return LT.Text("LevelLimitIncrease")
   end)
   binder:BindToText(self.ui.Text_Level_Current, function()
     local awakerLevel = AwakerDataUtils.GetAwakerLevel(self.awakerId)
@@ -40,8 +39,7 @@ function AwakerLevelLimitIncreaseTip:OnBind(binder)
     return true
   end)
   binder:BindToText(self.ui.Text_Group_Desc_1, function()
-    do return LT.Textf, "AwakerLevelLimitIncreaseTo", AwakerDataUtils.GetAwakerMaxLevelWithLimitIncrease(self.awakerId) end
-    return LT.Textf, "AwakerLevelLimitIncreaseTo", AwakerDataUtils.GetAwakerMaxLevelWithLimitIncrease(self.awakerId)
+    return LT.Textf("AwakerLevelLimitIncreaseTo", AwakerDataUtils.GetAwakerMaxLevelWithLimitIncrease(self.awakerId))
   end)
   binder:BindToVisible(self.ui.Group_Desc_2, function()
     return true
@@ -50,8 +48,7 @@ function AwakerLevelLimitIncreaseTip:OnBind(binder)
     return true
   end)
   binder:BindToText(self.ui.Text_Group_Desc_2, function()
-    do return LT.Text end
-    return LT.Text, "ContinueToUpgrade"
+    return LT.Text("ContinueToUpgrade")
   end)
   binder:BindToVisible(self.ui.Group_Desc_3, function()
     return false
@@ -70,6 +67,11 @@ end
 
 function AwakerLevelLimitIncreaseTip:Close()
   Super.Close(self)
+  local onClose = self.onClose
+  self.onClose = nil
+  if onClose then
+    onClose()
+  end
 end
 
 return AwakerLevelLimitIncreaseTip

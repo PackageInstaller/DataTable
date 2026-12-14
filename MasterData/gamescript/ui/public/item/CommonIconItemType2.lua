@@ -38,6 +38,9 @@ function CommonIconItemType2:ctor(uiNode, itemData)
   self.tipPosX = itemData.tipPosX
   self.extraDescBgType = itemData.extraDescBgType
   self.extraDesc = itemData.extraDesc
+  if self.itemTid and self.itemTid.value == CommonDefine.CurrencyType.FreePayMoney then
+    self.extraDesc = LT.Text("GiveAwayItem")
+  end
   self.itemAwardTypeDesc = itemData.itemAwardTypeDesc
   self.isPreview = itemData.isPreview
   self.isolateStreamerMaterialForRectMask = itemData.isolateStreamerMaterialForRectMask
@@ -60,8 +63,7 @@ function CommonIconItemType2:OnBind(binder)
         self:SpecialShowCntDesc("")
         return
       else
-        do return LT.Text end
-        return LT.Text, self.itemCount.value, ""
+        return LT.Text(self.itemCount.value)
       end
     end)
   end
@@ -74,20 +76,17 @@ function CommonIconItemType2:OnBind(binder)
         return ""
       end
       local topLabelStr = itemAwardTypeDescMap[self.itemAwardType]
-      do return LT.Text end
-      return LT.Text, topLabelStr
+      return LT.Text(topLabelStr)
     end)
   end
   binder:BindToVisible(self.ui.Icon_Role, function()
-    do return self._IsAwakerImage end
-    return self._IsAwakerImage, self
+    return self:_IsAwakerImage()
   end)
   binder:BindToVisible(self.ui.Icon_Common, function()
     return not self:_IsAwakerImage()
   end)
   binder:BindToVisible(self.ui.Group_Expression, function()
-    do return self._IsEmojiItem end
-    return self._IsEmojiItem, self
+    return self:_IsEmojiItem()
   end)
   binder:BindToImage(self.ui.Icon_Role, function()
     if not self:_IsAwakerImage() then
@@ -101,15 +100,12 @@ function CommonIconItemType2:OnBind(binder)
     end
     if self.awakerId then
       if self.curSkin then
-        do return AwakerDataUtils.GetLittleIcon, self.awakerId, true end
-        return AwakerDataUtils.GetLittleIcon, self.awakerId, true, self.curSkin
+        return AwakerDataUtils.GetLittleIcon(self.awakerId, true, self.curSkin)
       end
-      do return AwakerDataUtils.GetLittleIcon end
-      return AwakerDataUtils.GetLittleIcon, self.awakerId, true, self.curSkin
+      return AwakerDataUtils.GetLittleIcon(self.awakerId)
     end
     if self.itemTid and self.itemTid.value then
-      do return ItemDataUtils.GetItemIcon end
-      return ItemDataUtils.GetItemIcon, self.itemTid.value, true, self.curSkin
+      return ItemDataUtils.GetItemIcon(self.itemTid.value)
     end
     return ""
   end)
@@ -122,11 +118,9 @@ function CommonIconItemType2:OnBind(binder)
     end
     if self.itemTid and self.itemTid.value then
       if self.isRelic then
-        do return RelicDataUtils.GetRelicIcon end
-        return RelicDataUtils.GetRelicIcon, self.itemTid.value
+        return RelicDataUtils.GetRelicIcon(self.itemTid.value)
       end
-      do return ItemDataUtils.GetItemIcon end
-      return ItemDataUtils.GetItemIcon, self.itemTid.value
+      return ItemDataUtils.GetItemIcon(self.itemTid.value)
     end
     return ""
   end)
@@ -138,8 +132,7 @@ function CommonIconItemType2:OnBind(binder)
       config = RelicDataUtils.GetRelicConfig(self.itemTid.value)
     end
     if config then
-      do return ItemDataUtils.GetCommonItemBottomQualityFrame, config end
-      return ItemDataUtils.GetCommonItemBottomQualityFrame, config, self.ui.Image_Bg_Black
+      return ItemDataUtils.GetCommonItemBottomQualityFrame(config, self.ui.Image_Bg_Black)
     end
     return ""
   end)
@@ -163,14 +156,12 @@ function CommonIconItemType2:OnBind(binder)
       if not awakerTid then
         return false
       end
-      do return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerTid, AwakerDataUtils.GetAwakerData(awakerTid) end
-      return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerTid, AwakerDataUtils.GetAwakerData(awakerTid)
+      return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, AwakerDataUtils.GetAwakerData(awakerTid), false)
     end)
   end
   binder:BindToVisible(self.ui.Group_Get, function()
     if self.isGotFunc then
-      do return end
-      return self.isGotFunc, nil
+      return self.isGotFunc()
     end
     return self.isGot
   end)
@@ -182,15 +173,13 @@ function CommonIconItemType2:OnBind(binder)
   end)
   binder:BindToVisible(self.ui.Image_Select, function()
     if self.selectFunc then
-      do return end
-      return self.selectFunc, nil
+      return self.selectFunc()
     end
     return false
   end)
   binder:BindToVisible(self.ui.Image_Look, function()
     if self.lockFunc then
-      do return end
-      return self.lockFunc, nil
+      return self.lockFunc()
     end
     return false
   end)
@@ -204,8 +193,7 @@ function CommonIconItemType2:OnBind(binder)
   end
   binder:BindComponent(require("UI.Common.RedDotComponent")(self.ui.Group_Sub_RedDot, CommonDefine.RedDotType.Dot, nil, function()
     if self.redFunc then
-      do return end
-      return self.redFunc, nil
+      return self.redFunc()
     end
     return false
   end))
@@ -236,8 +224,7 @@ function CommonIconItemType2:_OnBindSkinItem()
   self.binder:SetActive(self.ui.Group_Skin, true)
   self.binder:SetActive(self.ui.Image_SkinQuality, true)
   self.binder:BindToImage(self.ui.Image_SkinQuality, function()
-    do return AwakerSkinCfgUtils.GetSkinItemQualityBottomImage end
-    return AwakerSkinCfgUtils.GetSkinItemQualityBottomImage, skinTid
+    return AwakerSkinCfgUtils.GetSkinItemQualityBottomImage(skinTid)
   end)
   AwakerUiUtils.RefreshAwakerSkinStarGroup(self, self.binder, skinTid)
 end
@@ -256,8 +243,7 @@ end
 
 function CommonIconItemType2:_OnDarkImageVisible()
   if self.darkShowFunc then
-    do return end
-    return self.darkShowFunc
+    return self.darkShowFunc()
   end
   return false
 end
@@ -269,8 +255,7 @@ function CommonIconItemType2:_OnExtraDescVisible()
   if self.itemTid and self.itemTid.value == CommonDefine.CurrencyType.FreePayMoney then
     return true
   end
-  do return self._OnExtraOriginVisible end
-  return self._OnExtraOriginVisible, self
+  return self:_OnExtraOriginVisible()
 end
 
 function CommonIconItemType2:_OnExtraOriginVisible()
@@ -282,8 +267,7 @@ function CommonIconItemType2:_GetExtraOriginAwakerIcon()
     return
   end
   local AwakerDataUtils = require("Data.AwakerDataUtils")
-  do return AwakerDataUtils.GetCircleHeadIcon end
-  return AwakerDataUtils.GetCircleHeadIcon, self.extraOrigin
+  return AwakerDataUtils.GetCircleHeadIcon(self.extraOrigin)
 end
 
 function CommonIconItemType2:_GetExtraDescText()
@@ -291,15 +275,9 @@ function CommonIconItemType2:_GetExtraDescText()
     return self.extraDesc
   end
   if self.extraDescFunc then
-    do return end
-    return self.extraDescFunc, nil
+    return self.extraDescFunc()
   end
-  if self.itemTid and self.itemTid.value == CommonDefine.CurrencyType.FreePayMoney then
-    do return LT.Text end
-    return LT.Text, "GiveAwayItem"
-  end
-  do return self._GetExtraOriginDesc end
-  return self._GetExtraOriginDesc, self
+  return self:_GetExtraOriginDesc()
 end
 
 function CommonIconItemType2:_CheckTabTextOverflow(text)
@@ -337,8 +315,7 @@ function CommonIconItemType2:_GetExtraOriginDesc()
     return
   end
   local AwakerDataUtils = require("Data.AwakerDataUtils")
-  do return AwakerDataUtils.GetSpecialSkillOriginDescByAwaker end
-  return AwakerDataUtils.GetSpecialSkillOriginDescByAwaker, self.extraOrigin
+  return AwakerDataUtils.GetSpecialSkillOriginDescByAwaker(self.extraOrigin)
 end
 
 function CommonIconItemType2:OnClickItem()
@@ -402,8 +379,7 @@ function CommonIconItemType2:_GetAwakerTid()
     return self.awakerId
   end
   if self:_IsAwakerImage() then
-    do return ItemDataUtils.GetAwakerTidByItemTid end
-    return ItemDataUtils.GetAwakerTidByItemTid, self.itemTid.value
+    return ItemDataUtils.GetAwakerTidByItemTid(self.itemTid.value)
   end
   return nil
 end

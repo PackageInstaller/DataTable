@@ -147,22 +147,22 @@ local Text_SdkErrorCode = readonly({
     Text = "Koneksi jaringan tidak stabil, silakan coba restart permainan atau periksa jaringan"
   },
   SdkErrorCode_68158_Content = {
-    Text = "Jaringan sedang sibuk, silakan coba lagi nanti."
+    Text = "Jaringan sibuk, silakan coba lagi nanti"
   },
   SdkErrorCode_68159_Content = {
     Text = "Unduhan file gagal, silakan periksa ruang tersisa pada perangkat Anda."
   },
   SdkErrorCode_68170_Content = {
-    Text = "Jaringan sedang sibuk, silakan coba lagi nanti."
+    Text = "Jaringan sibuk, silakan coba lagi nanti"
   },
   SdkErrorCode_68173_Content = {
-    Text = "Jaringan sedang sibuk, silakan coba lagi nanti."
+    Text = "Jaringan sibuk, silakan coba lagi nanti"
   },
   SdkErrorCode_68174_Content = {
-    Text = "Jaringan sedang sibuk, silakan coba lagi nanti."
+    Text = "Jaringan sibuk, silakan coba lagi nanti"
   },
   SdkErrorCode_68175_Content = {
-    Text = "Jaringan sedang sibuk, silakan coba lagi nanti."
+    Text = "Jaringan sibuk, silakan coba lagi nanti"
   },
   SdkErrorCode_68176_Content = {
     Text = "Tidak ada tautan internet, silakan periksa jaringan"
@@ -207,7 +207,7 @@ local Text_SdkErrorCode = readonly({
     Text = "Jaringan tidak stabil, silakan periksa jaringan Anda dan coba lagi."
   },
   SdkErrorCode_68248_Content = {
-    Text = "Jaringan sedang sibuk, silakan coba lagi nanti."
+    Text = "Jaringan sibuk, silakan coba lagi nanti"
   },
   SdkErrorCode_68250_Content = {
     Text = "Unduhan file gagal, silakan periksa ruang tersisa pada perangkat Anda."

@@ -69,20 +69,16 @@ function CopyController:GetBattleFinishJumper(stageGroupTid, jumpActivityTid)
     end
   else
     if groupType == CommonDefine.StageGroupType.Prologue then
-      do return self.GetPrologueBattleFinishJumper, self end
-      return self.GetPrologueBattleFinishJumper, self, stageGroupTid, nil
+      return self:GetPrologueBattleFinishJumper(stageGroupTid)
     end
     if groupType == CommonDefine.StageGroupType.MainCopy then
-      do return self.GetMainCopyBattleFinishJumper, self, stageGroupTid end
-      return self.GetMainCopyBattleFinishJumper, self, stageGroupTid, CommonDefine.Difficulty.Normal
+      return self:GetMainCopyBattleFinishJumper(stageGroupTid, CommonDefine.Difficulty.Normal)
     end
     if groupType == CommonDefine.StageGroupType.MainCopyHard then
-      do return self.GetMainCopyBattleFinishJumper, self, stageGroupTid end
-      return self.GetMainCopyBattleFinishJumper, self, stageGroupTid, CommonDefine.Difficulty.Hard
+      return self:GetMainCopyBattleFinishJumper(stageGroupTid, CommonDefine.Difficulty.Hard)
     end
     if groupType == CommonDefine.StageGroupType.MainCopyCrazy then
-      do return self.GetMainCopyBattleFinishJumper, self, stageGroupTid end
-      return self.GetMainCopyBattleFinishJumper, self, stageGroupTid, CommonDefine.Difficulty.Super
+      return self:GetMainCopyBattleFinishJumper(stageGroupTid, CommonDefine.Difficulty.Super)
     end
     return function()
       UIManager.Instance:Reopen(Urls.MainPanel)

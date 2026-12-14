@@ -20,8 +20,7 @@ if ApplicationUtils.is_editor_mode() then
     end
     return function(fenv)
       local func = load(string.format("return %s", str), nil, nil, fenv)
-      do return end
-      return func, nil, nil, fenv
+      return func()
     end
   end
 end

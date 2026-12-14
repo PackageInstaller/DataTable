@@ -50,8 +50,7 @@ function AvgCmdComponent:ExecuteNextCmd()
     return
   end
   curCmd:OnDestroy()
-  do return self.ExecuteNextCmd end
-  return self.ExecuteNextCmd, self
+  return self:ExecuteNextCmd()
 end
 
 function AvgCmdComponent:ParseCmdStr(cmdStr)

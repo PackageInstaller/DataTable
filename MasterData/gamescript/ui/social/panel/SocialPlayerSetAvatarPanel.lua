@@ -36,8 +36,7 @@ function SocialPlayerSetAvatarPanel:_BindToggleComp(obj, page, socialSubType)
   self.binder:BindZ1Button(obj, function()
     self.selectItemSubType.value = page
   end, nil, nil, function()
-    do return SocialRedUtils.GetSocialRed end
-    return SocialRedUtils.GetSocialRed, {socialSubType}, socialSubType
+    return SocialRedUtils.GetSocialRed({socialSubType})
   end, function()
     return self.selectItemSubType.value == page
   end)
@@ -148,10 +147,9 @@ function SocialPlayerSetAvatarPanel:_OnUpdateAvatarItem(binder, obj, index)
       self.selectFrameTid.value = itemData.tid
     end,
     redFunc = function()
-      do return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.Item end
-      return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.Item, {
+      return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.Item, {
         itemData.uid
-      }, itemData.uid
+      })
     end
   })))
 end
@@ -173,8 +171,7 @@ function SocialPlayerSetAvatarPanel:_GetAvatarIntro(tid)
     Logger.Warn("[_GetAvatarIntro] Social Avatar param error, tid:", tid)
     return
   end
-  do return ItemDataUtils.GetItemDesc end
-  return ItemDataUtils.GetItemDesc, tid, tid
+  return ItemDataUtils.GetItemDesc(tid)
 end
 
 function SocialPlayerSetAvatarPanel:_OnClickConfirm()

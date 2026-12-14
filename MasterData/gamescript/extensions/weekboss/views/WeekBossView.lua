@@ -53,8 +53,7 @@ end
 
 function WeekBossView:RegisterAchievementRedDot()
   self.binder:BindComponent(RedDotComponent(self.ui.RedDot_ActivityAchievement, CommonDefine.RedDotType.Red, nil, function()
-    do return RedPointDataUtils.IsTaskListRedByConstKey end
-    return RedPointDataUtils.IsTaskListRedByConstKey, "WeekBossChallengePerfectRewardTaskGroup"
+    return RedPointDataUtils.IsTaskListRedByConstKey("WeekBossChallengePerfectRewardTaskGroup")
   end))
 end
 

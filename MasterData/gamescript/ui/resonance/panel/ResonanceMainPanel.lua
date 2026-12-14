@@ -98,8 +98,7 @@ function ResonanceMainPanel:BindResonanceDetailComp()
     self.detailComp = childBinder:BindComponent(ResonanceDetailComp(self.ui.UI_Chapter_Popup_Vibes_List, self.resonanceModel, self))
     self.detailComp.uiAnimController:PlayState("UI_Chapter_Popup_Vibes_List_Enter")
   end, function()
-    do return self.resonanceModel.GetSelectResonanceID end
-    return self.resonanceModel.GetSelectResonanceID, self.resonanceModel
+    return self.resonanceModel:GetSelectResonanceID()
   end)
 end
 

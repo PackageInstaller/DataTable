@@ -5,33 +5,31 @@ local Text_AvgRole = readonly({
   AvgRole_1001_Tittle = {Text = "Guardián"},
   AvgRole_1002_RoleName = {Text = "Cuidador"},
   AvgRole_1002_Tittle = {
-    Text = "Encargado del Asilo"
+    Text = "Cuidador del asilo"
   },
   AvgRole_1003_RoleName = {Text = "Mujer"},
   AvgRole_1004_RoleName = {
     Text = "Mujer de mediana edad"
   },
   AvgRole_1005_RoleName = {
-    Text = "Empleada charlatana"
+    Text = "Empleada habladora"
   },
   AvgRole_1006_RoleName = {
-    Text = "Empleado masculino angustiado"
+    Text = "Empleado angustiado"
   },
-  AvgRole_1007_RoleName = {Text = "Chica"},
+  AvgRole_1007_RoleName = {Text = "Niña"},
   AvgRole_1008_RoleName = {Text = "Mason"},
   AvgRole_1008_Tittle = {Text = "\"24\""},
-  AvgRole_1009_RoleName = {
-    Text = "Guardia de seguridad"
-  },
+  AvgRole_1009_RoleName = {Text = "Seguridad"},
   AvgRole_1010_RoleName = {Text = "¿¿??"},
   AvgRole_1010_Tittle = {
-    Text = "La Chica de Blanco"
+    Text = "Chica de blanco"
   },
   AvgRole_1011_RoleName = {
     Text = "Hombre de mediana edad"
   },
   AvgRole_1012_RoleName = {
-    Text = "Joven Mujer"
+    Text = "Joven mujer"
   },
   AvgRole_1013_RoleName = {Text = "Dr. Miller"},
   AvgRole_1014_RoleName = {
@@ -39,51 +37,51 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1015_RoleName = {Text = "Capitán"},
   AvgRole_1015_Tittle = {
-    Text = "Capitán del Tercer Equipo de Respuesta del Comité del Tratado de Mystia"
+    Text = "Capitán del equipo de tercera respuesta de la Comisión de Revisión del Tratado de Mystia"
   },
-  AvgRole_1016_RoleName = {Text = "Huérfano"},
+  AvgRole_1016_RoleName = {
+    Text = "Niño vagabundo"
+  },
   AvgRole_1017_RoleName = {Text = "Robert"},
-  AvgRole_1018_RoleName = {Text = "Huérfano"},
+  AvgRole_1018_RoleName = {
+    Text = "Niño vagabundo"
+  },
   AvgRole_1019_RoleName = {Text = "¿¿¿???"},
   AvgRole_1020_RoleName = {Text = "¿¿¿???"},
   AvgRole_1021_RoleName = {Text = "¿¿??"},
-  AvgRole_1022_RoleName = {Text = "T‘yog"},
+  AvgRole_1022_RoleName = {Text = "Tiyog"},
   AvgRole_1023_RoleName = {Text = "George"},
   AvgRole_1023_Tittle = {
-    Text = "Muñeca de Rogers"
+    Text = "Muñeco de Rogers"
   },
-  AvgRole_1024_RoleName = {Text = "@1ta@2lia"},
+  AvgRole_1024_RoleName = {Text = "@1Torre @2"},
   AvgRole_1025_RoleName = {Text = "¿¿¿???"},
   AvgRole_1026_RoleName = {Text = "¿¿¿???"},
   AvgRole_1027_RoleName = {Text = "¿¿¿???>"},
   AvgRole_1028_RoleName = {
-    Text = "Dama Misteriosa"
+    Text = "Dama misteriosa"
   },
   AvgRole_1029_RoleName = {Text = "¿¿¿???"},
   AvgRole_1030_RoleName = {
-    Text = "Mr. Lawrence"
+    Text = "Señor Lawrence"
   },
   AvgRole_1031_RoleName = {Text = "¿¿¿???"},
   AvgRole_1032_RoleName = {Text = "Alistair"},
   AvgRole_1033_RoleName = {Text = "¿¿¿???"},
   AvgRole_1034_RoleName = {
-    Text = "Escultura de cera mujer"
+    Text = "Figura de cera femenina"
   },
   AvgRole_1035_RoleName = {
-    Text = "Lady chatterley"
+    Text = "Señora Chatead"
   },
   AvgRole_1036_RoleName = {Text = "¿¿¿"},
   AvgRole_1037_RoleName = {
-    Text = "Las esculturas de cera"
+    Text = "Figuras de cera"
   },
-  AvgRole_1038_RoleName = {
-    Text = "Niño pequeño"
-  },
-  AvgRole_1039_RoleName = {
-    Text = "Todo el mundo"
-  },
+  AvgRole_1038_RoleName = {Text = "Niño"},
+  AvgRole_1039_RoleName = {Text = "Todos"},
   AvgRole_1040_RoleName = {
-    Text = "George el lloró"
+    Text = "George llorando"
   },
   AvgRole_1041_RoleName = {
     Text = "Miembro de la asociación"
@@ -98,23 +96,21 @@ local Text_AvgRole = readonly({
     Text = "Chica somnolienta"
   },
   AvgRole_1047_RoleName = {Text = "Conductor"},
-  AvgRole_1048_RoleName = {Text = "Doncella"},
-  AvgRole_1049_RoleName = {
-    Text = "Doncella pálida"
-  },
+  AvgRole_1048_RoleName = {Text = "Chica"},
+  AvgRole_1049_RoleName = {Text = "Chica Pura"},
   AvgRole_1050_RoleName = {
-    Text = "Anciano tosiente"
+    Text = "Anciano tosiendo"
   },
   AvgRole_1051_RoleName = {
     Text = "Anciano tranquilo"
   },
   AvgRole_1052_RoleName = {
-    Text = "Lenguaje inquietante"
+    Text = "Lenguaje extraño"
   },
-  AvgRole_1053_RoleName = {Text = "\"tú\""},
+  AvgRole_1053_RoleName = {Text = "\"Tú\""},
   AvgRole_1054_RoleName = {Text = "Tawil"},
   AvgRole_1054_Sign = {
-    Text = "Haré todo lo posible."
+    Text = "Haré todo lo posible"
   },
   AvgRole_1055_RoleName = {Text = "\"Tavi\""},
   AvgRole_1056_RoleName = {Text = "¿¿¿???"},
@@ -123,35 +119,31 @@ local Text_AvgRole = readonly({
     Text = "Mujer llorando"
   },
   AvgRole_1059_RoleName = {
-    Text = "Escultura de cera llorando"
+    Text = "Figura de cera llorando"
   },
-  AvgRole_1060_RoleName = {Text = "Cecily"},
+  AvgRole_1060_RoleName = {Text = "Cecilia"},
   AvgRole_1060_Tittle = {
-    Text = "Miembro del equipo de montañismo"
+    Text = "Miembro del equipo de escalada"
   },
-  AvgRole_1061_RoleName = {
-    Text = "Niño pequeño a"
-  },
-  AvgRole_1062_RoleName = {
-    Text = "Niño pequeño b"
-  },
+  AvgRole_1061_RoleName = {Text = "Niño A"},
+  AvgRole_1062_RoleName = {Text = "Niño B"},
   AvgRole_1063_RoleName = {
     Text = "Niño rubio"
   },
   AvgRole_1063_Tittle = {
-    Text = "Chiquillo de la Calle"
+    Text = "Niño callejero"
   },
   AvgRole_1064_RoleName = {
     Text = "Niño sin dientes"
   },
   AvgRole_1064_Tittle = {
-    Text = "Chiquillo de la Calle"
+    Text = "Niño callejero"
   },
   AvgRole_1065_RoleName = {
-    Text = "El niño con gafas rotas"
+    Text = "Niño con gafas rotas"
   },
   AvgRole_1065_Tittle = {
-    Text = "Chiquillo de la Calle"
+    Text = "Niño callejero"
   },
   AvgRole_1066_RoleName = {Text = "Diana"},
   AvgRole_1067_RoleName = {Text = "Niños"},
@@ -159,30 +151,28 @@ local Text_AvgRole = readonly({
     Text = "Agente del Comité de Revisión"
   },
   AvgRole_1068_Tittle = {
-    Text = "Miembro del Primer Equipo de Respuesta del Comité del Tratado Mystia"
+    Text = "Miembro del equipo de primera respuesta de la Comisión de Revisión del Tratado de Mystia"
   },
   AvgRole_1069_RoleName = {Text = "Lucy"},
   AvgRole_1070_RoleName = {
-    Text = "Voz Misteriosa"
+    Text = "Voz misteriosa"
   },
-  AvgRole_1071_RoleName = {
-    Text = "Alumno de último año"
-  },
+  AvgRole_1071_RoleName = {Text = "Senpai"},
   AvgRole_1071_Tittle = {
-    Text = "Estudiante de la Universidad Mythag"
+    Text = "Estudiante de la Universidad de Mitag"
   },
   AvgRole_1072_RoleName = {Text = "Estudiante"},
   AvgRole_1072_Tittle = {
-    Text = "Estudiante de la Universidad Mythag"
+    Text = "Estudiante de la Universidad de Mitag"
   },
   AvgRole_1073_RoleName = {
-    Text = "Detective Veterano"
+    Text = "Detective veterano"
   },
   AvgRole_1074_RoleName = {
-    Text = "Joven Detective"
+    Text = "Joven detective"
   },
   AvgRole_1075_RoleName = {
-    Text = "Estudiante agudo"
+    Text = "Estudiante enérgico"
   },
   AvgRole_1076_RoleName = {
     Text = "Estudiante tímido"
@@ -191,127 +181,125 @@ local Text_AvgRole = readonly({
     Text = "Mujer en la nieve"
   },
   AvgRole_1078_RoleName = {
-    Text = "Chica Misteriosa"
+    Text = "Chica misteriosa"
   },
   AvgRole_1079_RoleName = {
     Text = "Voz femenina fría"
   },
   AvgRole_1080_RoleName = {
-    Text = "Escultura de cera chica"
+    Text = "Niña de cera"
   },
   AvgRole_1081_RoleName = {
-    Text = "Escultura de cera niño"
+    Text = "Niño de cera"
   },
-  AvgRole_1082_RoleName = {Text = "Voz a"},
-  AvgRole_1083_RoleName = {Text = "Voz b"},
+  AvgRole_1082_RoleName = {Text = "Voz A"},
+  AvgRole_1083_RoleName = {Text = "Voz B"},
   AvgRole_1084_RoleName = {Text = "¿?"},
   AvgRole_1085_RoleName = {Text = "¿¿¿???"},
   AvgRole_1086_RoleName = {Text = "Posadero"},
   AvgRole_1087_RoleName = {
-    Text = "Voz de niña"
+    Text = "Voz de la niña"
   },
   AvgRole_1088_RoleName = {
     Text = "Niño rubio"
   },
   AvgRole_1088_Tittle = {
-    Text = "Residentes de Lai Town"
+    Text = "Habitantes del pueblo de Lai"
   },
   AvgRole_1089_RoleName = {
     Text = "Niño sin dientes"
   },
   AvgRole_1089_Tittle = {
-    Text = "Residentes de Lai Town"
+    Text = "Habitantes del pueblo de Lai"
   },
   AvgRole_1090_RoleName = {Text = "Carcelero"},
   AvgRole_1090_Tittle = {
-    Text = "Los Recuerdos de Helot"
+    Text = "Los recuerdos de Helo"
   },
   AvgRole_1091_RoleName = {
-    Text = "Monstruo chirriante"
+    Text = "Monstruo chillón"
   },
   AvgRole_1092_RoleName = {
-    Text = "Monstruo acobardado"
+    Text = "Monstruo Acurrucado"
   },
   AvgRole_1093_RoleName = {
-    Text = "Escultura de Cera A"
+    Text = "Figura de cera A"
   },
   AvgRole_1094_RoleName = {
-    Text = "Escultura de Cera B"
+    Text = "Figura de cera B"
   },
   AvgRole_1095_RoleName = {
-    Text = "Escultura de Cera C"
+    Text = "Figura de cera C"
   },
   AvgRole_1096_RoleName = {
     Text = "Paciente de mediana edad"
   },
   AvgRole_1097_RoleName = {
-    Text = "Joven Paciente"
+    Text = "Joven paciente"
   },
   AvgRole_1098_RoleName = {Text = "Mia"},
   AvgRole_1099_RoleName = {Text = "Paciente"},
   AvgRole_1100_RoleName = {Text = "Marinero"},
   AvgRole_1101_RoleName = {Text = "monstruo"},
-  AvgRole_1102_RoleName = {
-    Text = "\"pequeño mac\""
-  },
+  AvgRole_1102_RoleName = {Text = "\"Mikey\""},
   AvgRole_1103_RoleName = {Text = "¿¿¿???"},
   AvgRole_1104_RoleName = {Text = "¿¿¿???"},
   AvgRole_1105_RoleName = {Text = "Conductor"},
   AvgRole_1105_Tittle = {
-    Text = "Chófer del Duque Harold"
+    Text = "Chofer del Duque Harold"
   },
   AvgRole_1106_RoleName = {Text = "¿¿¿???"},
   AvgRole_1107_RoleName = {
     Text = "Marchador de mares"
   },
   AvgRole_1108_RoleName = {
-    Text = "Mujer débil"
+    Text = "La mujer débil"
   },
   AvgRole_1109_RoleName = {
-    Text = "Discípulo Masculino"
+    Text = "Devoto masculino"
   },
   AvgRole_1110_RoleName = {
-    Text = "Cultista femenina"
+    Text = "Fiel femenina"
   },
   AvgRole_1111_RoleName = {Text = "¿Murphy?"},
   AvgRole_1112_RoleName = {
-    Text = "Una persona que se asemeja a un capitán"
+    Text = "Alguien con aspecto de capitán"
   },
-  AvgRole_1114_RoleName = {Text = "Aigi@1"},
+  AvgRole_1114_RoleName = {Text = "Ai Ji@1"},
   AvgRole_1114_Tittle = {Text = "Asilo@2"},
   AvgRole_1115_RoleName = {Text = "Ai@2"},
-  AvgRole_1115_Tittle = {Text = "Workh@4"},
+  AvgRole_1115_Tittle = {Text = "Ji@4"},
   AvgRole_1117_RoleName = {
-    Text = "Doncella pura"
+    Text = "Doncella Sagrada"
   },
   AvgRole_1118_RoleName = {Text = "Ramona"},
   AvgRole_1118_Sign = {
-    Text = "Si no se puede contactar temporalmente, contacta primero al Guardián."
+    Text = "Si no puedes contactar temporalmente, contacta al Guardián del Secreto"
   },
   AvgRole_1119_RoleName = {
-    Text = "Génesis Ramona"
+    Text = "Murphy de génesis"
   },
   AvgRole_1120_RoleName = {Text = "Doll"},
   AvgRole_1120_Sign = {
-    Text = "Horario de Oficina: Lunes a Domingo, 8:00 AM - 11:30 PM"
+    Text = "Horario de oficina: Lunes a domingo 8:00-23:30"
   },
   AvgRole_1121_RoleName = {Text = "Doll"},
-  AvgRole_1122_RoleName = {Text = "\"muñeca\""},
+  AvgRole_1122_RoleName = {Text = "\"Muñeca\""},
   AvgRole_1123_RoleName = {Text = "Ogier"},
   AvgRole_1123_Sign = {
-    Text = "¡Mantén el deber del caballero!"
+    Text = "¡Cumple con tu deber de caballero!"
   },
   AvgRole_1124_RoleName = {Text = "Lotan"},
   AvgRole_1124_Sign = {
-    Text = "¡Trae a alguien que pueda luchar!"
+    Text = "Tráeme a alguien que sepa pelear"
   },
   AvgRole_1125_RoleName = {Text = "Ryker"},
   AvgRole_1125_Sign = {
-    Text = "La fortuna sonríe a mi favor."
+    Text = "La diosa de la suerte me sonríe"
   },
   AvgRole_1126_RoleName = {Text = "\"24\""},
   AvgRole_1126_Sign = {
-    Text = "Si ves a Jenkin, por favor contáctame."
+    Text = "Si ves a Jenkins, por favor contacta"
   },
   AvgRole_1127_RoleName = {Text = "Nautila"},
   AvgRole_1127_Sign = {
@@ -323,10 +311,10 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1129_RoleName = {Text = "Pandia"},
   AvgRole_1129_Sign = {
-    Text = "Abraza el afecto en el dolor~"
+    Text = "Disfruta el dolor, querido~"
   },
   AvgRole_1129_Tittle = {
-    Text = "Curador del museo de cera"
+    Text = "Administrador del museo de cera"
   },
   AvgRole_1130_RoleName = {Text = "Lily"},
   AvgRole_1130_Sign = {
@@ -334,55 +322,55 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1131_RoleName = {Text = "Alva"},
   AvgRole_1131_Sign = {
-    Text = "Debo permanecer firme."
+    Text = "Debo ser firme"
   },
   AvgRole_1132_RoleName = {Text = "Karen"},
   AvgRole_1132_Sign = {
-    Text = "¡La versátil sirvienta espera tus órdenes!"
+    Text = "¡Criada versátil a tu servicio!"
   },
   AvgRole_1133_RoleName = {Text = "Lydia"},
   AvgRole_1134_RoleName = {Text = "Thais"},
   AvgRole_1134_Sign = {
-    Text = "La vida continúa como un largo río."
+    Text = "La vida fluye como un río"
   },
   AvgRole_1135_RoleName = {Text = "Salvador"},
   AvgRole_1135_Sign = {
-    Text = "Que la luz del Padre brille sobre nosotros."
+    Text = "Que la luz del Padre nos ilumine"
   },
   AvgRole_1136_RoleName = {Text = "Aigis"},
   AvgRole_1136_Sign = {
-    Text = "Eso es, ¿Aigis ayudó a todos?"
+    Text = "¿Aigis ha ayudado a todos?"
   },
   AvgRole_1136_Tittle = {
     Text = "Huérfano del asilo"
   },
   AvgRole_1137_RoleName = {Text = "Sorel"},
   AvgRole_1137_Sign = {
-    Text = "¡Bienvenido a mi salón!"
+    Text = "Bienvenido a mi salón"
   },
   AvgRole_1138_RoleName = {Text = "Helot"},
   AvgRole_1138_Sign = {Text = "."},
   AvgRole_1139_RoleName = {
-    Text = "Helot (Corrompida)"
+    Text = "Silo (oscuridad)"
   },
   AvgRole_1140_RoleName = {Text = "Agrippa"},
   AvgRole_1140_Sign = {
-    Text = "Lo diré una última vez: ¡mi laberinto no es un parque de atracciones!"
+    Text = "Por última vez: ¡mi laberinto no es un parque temático!"
   },
   AvgRole_1141_RoleName = {Text = "Uvhash"},
   AvgRole_1141_Sign = {
-    Text = "Si tienes agallas, ven a buscarme."
+    Text = "Si tienes agallas, ven"
   },
   AvgRole_1142_RoleName = {Text = "Leigh"},
   AvgRole_1142_Sign = {
-    Text = "Vamos, no te contengas. Castígame como es debido~"
+    Text = "Ven, no tengas piedad, castígame bien~"
   },
   AvgRole_1142_Tittle = {
-    Text = "Paciente sanguívoro"
+    Text = "La paciente sanguinaria"
   },
   AvgRole_1143_RoleName = {Text = "Faint"},
   AvgRole_1143_Sign = {
-    Text = "Las flores siempre florecen."
+    Text = "Las flores siempre florecerán"
   },
   AvgRole_1144_RoleName = {Text = "Dursayn"},
   AvgRole_1144_Sign = {
@@ -397,92 +385,94 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1146_RoleName = {Text = "Liz"},
   AvgRole_1146_Sign = {
-    Text = "Zapatilla de punta rotativa."
+    Text = "Zapatos de punta giratorios"
   },
   AvgRole_1147_RoleName = {Text = "Daffodil"},
   AvgRole_1147_Sign = {
-    Text = "Precios justos, sin trampas."
+    Text = "Precio justo, sin engaños"
   },
   AvgRole_1148_RoleName = {Text = "Daffodil"},
   AvgRole_1149_RoleName = {Text = "Tinct"},
   AvgRole_1149_Sign = {
-    Text = "Escucha mi canción."
+    Text = "Escucha mi canto"
   },
   AvgRole_1150_RoleName = {
     Text = "Tinct: Vespera"
   },
   AvgRole_1151_RoleName = {Text = "Wanda"},
   AvgRole_1151_Sign = {
-    Text = "Ustedes son todos mis amados sirvientes."
+    Text = "Todos son mis adorables sirvientes"
   },
   AvgRole_1152_RoleName = {Text = "Winkle"},
   AvgRole_1152_Sign = {
-    Text = "Recompensa ofrecida por suministros de café."
+    Text = "Se busca suministro de café, se paga"
   },
   AvgRole_1153_RoleName = {Text = "Horla"},
   AvgRole_1153_Sign = {
-    Text = "Que la poesía habite en nuestros corazones."
+    Text = "Que tengamos poesía en el corazón"
   },
   AvgRole_1154_RoleName = {Text = "Jenkin"},
   AvgRole_1154_Sign = {
-    Text = "¡El Mejor Ladrón de Londinium ha llegado!"
+    Text = "¡El mejor ladrón de Lentinién está aquí!"
   },
   AvgRole_1154_Tittle = {
-    Text = "El Gran Ladrón de Londinium (Autoproclamado)"
+    Text = "El mejor ladrón de Lentinién (autoproclamado)"
   },
   AvgRole_1155_RoleName = {Text = "Erica"},
   AvgRole_1155_Sign = {
-    Text = "Si tienes alguna pregunta, envía \"Consulta\" a través del comunicador."
+    Text = "Si tienes preguntas, envía \"consulta\" en el comunicador"
   },
   AvgRole_1156_RoleName = {Text = "Casiah"},
   AvgRole_1156_Sign = {
-    Text = "¡Espectáculo diario del carnaval mágico!"
+    Text = "¡Carnaval de magia, funciones diarias!"
   },
   AvgRole_1157_RoleName = {Text = "Arachne"},
   AvgRole_1157_Sign = {
     Text = "El destino no lanza los dados."
   },
-  AvgRole_1158_RoleName = {Text = "Nag y yeb"},
+  AvgRole_1158_RoleName = {
+    Text = "Nagoth & Yebor"
+  },
   AvgRole_1159_RoleName = {Text = "Tulu"},
   AvgRole_1159_Sign = {
-    Text = "No molestar."
+    Text = "No molestar"
   },
   AvgRole_1160_RoleName = {Text = "Murphy"},
   AvgRole_1160_Sign = {
-    Text = "Acepta varias invitaciones para el té de la tarde; sin cupcakes, sin trato."
+    Text = "Aceptar todas las invitaciones a la hora del té, sin pastelitos no hay trato"
   },
   AvgRole_1161_RoleName = {
     Text = "Origen Muphi"
   },
   AvgRole_1162_RoleName = {Text = "Faros"},
   AvgRole_1162_Sign = {
-    Text = "Que mi hogar me guíe."
+    Text = "Que mi hogar me guíe"
   },
   AvgRole_1163_RoleName = {Text = "Caecus"},
   AvgRole_1163_Sign = {
-    Text = "Todo es una prueba de linajes."
+    Text = "Todo es una prueba de la sangre"
   },
   AvgRole_1164_RoleName = {Text = "Caecus"},
   AvgRole_1165_RoleName = {Text = "Aurita"},
   AvgRole_1165_Sign = {
-    Text = "¡Amigos, ven a jugar conmigo!"
+    Text = "¡Compañeros, vengan a jugar conmigo!"
   },
   AvgRole_1166_RoleName = {Text = "Goliath"},
   AvgRole_1166_Sign = {
-    Text = "¿Te atreves a retarme a un combate de fuerza?"
+    Text = "¿Quieres desafiar mi fuerza?"
   },
   AvgRole_1167_RoleName = {Text = "Miryam"},
   AvgRole_1168_RoleName = {Text = "Miryam"},
   AvgRole_1168_Sign = {
-    Text = "El Reino de Dios protegerá a su pueblo."
+    Text = "El reino de dios protegerá a su pueblo"
   },
   AvgRole_1169_RoleName = {Text = "Sanga"},
   AvgRole_1169_Sign = {
-    Text = "Todos somos esculturas que aún deben completarse."
+    Text = "Todos somos esculturas en espera"
   },
   AvgRole_1170_RoleName = {Text = "Celeste"},
   AvgRole_1170_Sign = {
-    Text = "Haz un deseo a mí."
+    Text = "Pide un deseo"
   },
   AvgRole_1171_RoleName = {Text = "Corposant"},
   AvgRole_1171_Sign = {
@@ -491,29 +481,29 @@ local Text_AvgRole = readonly({
   AvgRole_1178_RoleName = {Text = "¿¿¿???"},
   AvgRole_1179_RoleName = {Text = "Hannah"},
   AvgRole_1179_Tittle = {
-    Text = "Editor Diario de la Universidad Mythag"
+    Text = "Editor en jefe del Diario de la Universidad de Mitag"
   },
   AvgRole_1180_RoleName = {Text = "Herbert"},
   AvgRole_1180_Tittle = {
-    Text = "Presidente de la Asociación de Escultores"
+    Text = "Presidente de la asociación de escultores"
   },
   AvgRole_1181_RoleName = {Text = "Czort"},
   AvgRole_1181_Tittle = {
-    Text = "Director interino"
+    Text = "Decano Interino"
   },
   AvgRole_1182_RoleName = {Text = "Dexter"},
   AvgRole_1182_Tittle = {Text = "Noble"},
   AvgRole_1183_RoleName = {Text = "William"},
   AvgRole_1183_Tittle = {
-    Text = "Investigador senior"
+    Text = "Investigador veterano"
   },
   AvgRole_1184_RoleName = {
-    Text = "Chica disoluta"
+    Text = "Estudiante Corroída"
   },
   AvgRole_1185_RoleName = {Text = "Ramona"},
   AvgRole_1186_RoleName = {Text = "Sarah"},
   AvgRole_1186_Tittle = {
-    Text = "Administrador de Asilo"
+    Text = "Administrador del asilo"
   },
   AvgRole_1187_RoleName = {Text = "Rogers"},
   AvgRole_1187_Tittle = {
@@ -521,17 +511,17 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1188_RoleName = {Text = "Diana"},
   AvgRole_1188_Tittle = {
-    Text = "Encargado del Asilo"
+    Text = "Cuidador del asilo"
   },
   AvgRole_1189_RoleName = {Text = "Clementine"},
   AvgRole_1189_Sign = {
-    Text = "Deseo embarcarme en un viaje espiritual contigo."
+    Text = "Deseo emprender contigo un viaje del alma."
   },
-  AvgRole_1189_Tittle = {Text = "Doctor"},
+  AvgRole_1189_Tittle = {Text = "Psicólogo"},
   AvgRole_1190_RoleName = {Text = "Clementine"},
   AvgRole_1191_RoleName = {Text = "George"},
   AvgRole_1191_Tittle = {
-    Text = "Escultura de Cera"
+    Text = "Pequeña estatua de cera"
   },
   AvgRole_1192_RoleName = {Text = "Rogers"},
   AvgRole_1192_Tittle = {
@@ -542,95 +532,89 @@ local Text_AvgRole = readonly({
     Text = "Escultor de cera"
   },
   AvgRole_1194_RoleName = {
-    Text = "\"escultura de cera\""
+    Text = "\"Estatua de Cera\""
   },
   AvgRole_1195_RoleName = {Text = "Albino"},
   AvgRole_1196_RoleName = {Text = "Marrón"},
-  AvgRole_1196_Tittle = {
-    Text = "Pequeño Ratón"
-  },
+  AvgRole_1196_Tittle = {Text = "Ratón"},
   AvgRole_1197_RoleName = {Text = "Francis"},
   AvgRole_1198_RoleName = {Text = "Francis"},
   AvgRole_1199_RoleName = {Text = "Murphy"},
   AvgRole_1199_Sign = {
-    Text = "Acepta varias invitaciones para el té de la tarde; sin cupcakes, sin trato."
+    Text = "Aceptar todas las invitaciones a la hora del té, sin pastelitos no hay trato"
   },
   AvgRole_1200_RoleName = {Text = "Bertrand"},
   AvgRole_1200_Tittle = {Text = "Coronel"},
   AvgRole_1201_RoleName = {Text = "Elton"},
   AvgRole_1201_Tittle = {Text = "Capitán"},
   AvgRole_1202_RoleName = {
-    Text = "Rogers en la infancia"
+    Text = "Infancia de Rogers"
   },
-  AvgRole_1203_RoleName = {
-    Text = "Pequeño Mac"
-  },
+  AvgRole_1203_RoleName = {Text = "Xiaomike"},
   AvgRole_1203_Tittle = {
     Text = "Huérfano del asilo"
   },
   AvgRole_1204_RoleName = {
-    Text = "El NPC de la Asociación de Escultores"
+    Text = "NPC de los escultores"
   },
-  AvgRole_1205_RoleName = {
-    Text = "Miembros del Comité"
-  },
+  AvgRole_1205_RoleName = {Text = "Enviado"},
   AvgRole_1206_RoleName = {Text = "Kum"},
   AvgRole_1207_RoleName = {Text = "Lisa"},
   AvgRole_1207_Tittle = {
-    Text = "Residentes de Lai Town"
+    Text = "Habitantes del pueblo de Lai"
   },
   AvgRole_1208_RoleName = {
-    Text = "La madre de Lisa"
+    Text = "Madre de Lisa"
   },
   AvgRole_1208_Tittle = {
-    Text = "Residentes de Lai Town"
+    Text = "Habitantes del pueblo de Lai"
   },
   AvgRole_1209_RoleName = {Text = "¿¿¿???"},
-  AvgRole_1210_RoleName = {Text = "Doncella"},
+  AvgRole_1210_RoleName = {Text = "Chica"},
   AvgRole_1211_RoleName = {Text = "¿¿¿???"},
   AvgRole_1212_RoleName = {Text = "Residente"},
   AvgRole_1213_RoleName = {
-    Text = "??? (masculino)"
+    Text = "¿¿¿(hombre)"
   },
   AvgRole_1214_RoleName = {
-    Text = "??? (femenino)"
+    Text = "¿¿¿(mujer)"
   },
-  AvgRole_1215_RoleName = {Text = "Juventud"},
+  AvgRole_1215_RoleName = {Text = "El chico"},
   AvgRole_1216_RoleName = {
     Text = "Marchador de mares joven"
   },
   AvgRole_1217_RoleName = {Text = "Mujer"},
-  AvgRole_1218_RoleName = {Text = "Juventud"},
+  AvgRole_1218_RoleName = {Text = "El chico"},
   AvgRole_1219_RoleName = {Text = "Amigo"},
   AvgRole_1220_RoleName = {
-    Text = "Cultista Masculino"
+    Text = "Fiel masculino"
   },
   AvgRole_1221_RoleName = {Text = "¿¿¿???"},
   AvgRole_1222_RoleName = {Text = "¿¿¿???"},
   AvgRole_1223_RoleName = {
-    Text = "Primer Oficial"
+    Text = "Primer oficial"
   },
   AvgRole_1224_RoleName = {
-    Text = "Ingeniero jefe"
+    Text = "Jefe de Máquinas"
   },
-  AvgRole_1225_RoleName = {Text = "¿Muñeca?"},
-  AvgRole_1226_RoleName = {Text = "\"mason\""},
+  AvgRole_1225_RoleName = {Text = "¿Doal?"},
+  AvgRole_1226_RoleName = {Text = "\"Mason\""},
   AvgRole_1227_RoleName = {Text = "¿¿¿???"},
   AvgRole_1228_RoleName = {Text = "¿¿¿???"},
   AvgRole_1228_Tittle = {
-    Text = "Una Mujer Severamente"
+    Text = "Mujer severa"
   },
   AvgRole_1229_RoleName = {Text = "¿¿¿???"},
   AvgRole_1229_Tittle = {
-    Text = "Hombre de un ojo"
+    Text = "Hombre tuerto"
   },
   AvgRole_1230_RoleName = {Text = "¿¿¿???"},
   AvgRole_1230_Tittle = {
-    Text = "Monstruo Gigante"
+    Text = "Una criatura enorme"
   },
   AvgRole_1231_RoleName = {Text = "¿¿¿???"},
   AvgRole_1231_Tittle = {
-    Text = "Mujer velada"
+    Text = "Mujer del Velo Negro"
   },
   AvgRole_1232_RoleName = {Text = "Soldado"},
   AvgRole_1232_Tittle = {
@@ -641,74 +625,72 @@ local Text_AvgRole = readonly({
     Text = "Soldado espartano"
   },
   AvgRole_1234_RoleName = {Text = "Esclavo"},
-  AvgRole_1234_Tittle = {Text = "Tirio"},
+  AvgRole_1234_Tittle = {Text = "Tilos"},
   AvgRole_1235_RoleName = {Text = "Esclavo"},
-  AvgRole_1235_Tittle = {Text = "Tirio"},
+  AvgRole_1235_Tittle = {Text = "Tilos"},
   AvgRole_1236_RoleName = {Text = "Esclavo"},
-  AvgRole_1236_Tittle = {Text = "Tirio"},
+  AvgRole_1236_Tittle = {Text = "Tilos"},
   AvgRole_1237_RoleName = {Text = "Esclavo"},
-  AvgRole_1237_Tittle = {Text = "Tirio"},
+  AvgRole_1237_Tittle = {Text = "Tilos"},
   AvgRole_1238_RoleName = {Text = "Esclavos"},
   AvgRole_1239_RoleName = {
-    Text = "Lady regente"
+    Text = "Esposa del Gobernador"
   },
   AvgRole_1239_Tittle = {
-    Text = "Aristócrata espartano"
+    Text = "Noble espartano"
   },
   AvgRole_1240_RoleName = {Text = "Esclavo"},
-  AvgRole_1240_Tittle = {Text = "Tirio"},
+  AvgRole_1240_Tittle = {Text = "Tilos"},
   AvgRole_1241_RoleName = {Text = "Esclavo"},
-  AvgRole_1241_Tittle = {Text = "Tirio"},
+  AvgRole_1241_Tittle = {Text = "Tilos"},
   AvgRole_1242_RoleName = {
-    Text = "Aristócrata espartano"
+    Text = "Noble espartano"
   },
   AvgRole_1243_RoleName = {Text = "Soldados"},
-  AvgRole_1244_RoleName = {
-    Text = "Helot: Catena"
-  },
+  AvgRole_1244_RoleName = {Text = "\"Helot\""},
   AvgRole_1244_Sign = {
-    Text = "Déjame en paz"
+    Text = "No me molestes"
   },
-  AvgRole_1245_RoleName = {Text = "Ramona"},
+  AvgRole_1245_RoleName = {Text = "\"Ramona\""},
   AvgRole_1245_Sign = {
-    Text = "Esperando conocerte."
+    Text = "Esperando verte"
   },
-  AvgRole_1246_RoleName = {Text = "\"muñeca\""},
+  AvgRole_1246_RoleName = {Text = "\"Muñeca\""},
   AvgRole_1246_Sign = {
-    Text = "Abre bien los ojos y observa las falsedades del mundo."
+    Text = "Mira bien, la falsedad de este mundo"
   },
-  AvgRole_1247_RoleName = {Text = "Iglenn"},
+  AvgRole_1247_RoleName = {Text = "Glen"},
   AvgRole_1247_Tittle = {
-    Text = "Nuevo Líder de los Filisteos"
+    Text = "Nuevo Líder Filisteo"
   },
   AvgRole_1248_RoleName = {Text = "¿¿¿???"},
   AvgRole_1249_RoleName = {Text = "¿¿¿???"},
   AvgRole_1250_RoleName = {Text = "¿Hermana?"},
   AvgRole_1251_RoleName = {Text = "¿¿¿???"},
-  AvgRole_1252_RoleName = {Text = "Vick"},
+  AvgRole_1252_RoleName = {Text = "Vic"},
   AvgRole_1253_RoleName = {
-    Text = "Capitán del escuadrón del comité"
+    Text = "Capitán del Comité de Censura"
   },
   AvgRole_1254_RoleName = {
-    Text = "\"voz de tawil\""
+    Text = "\"La voz de Tawil\""
   },
   AvgRole_1255_RoleName = {
-    Text = "Soldado de la inquisición"
+    Text = "Soldado del Tribunal"
   },
   AvgRole_1256_RoleName = {
-    Text = "Soldado de la inquisición"
+    Text = "Soldado del Tribunal"
   },
   AvgRole_1257_RoleName = {
-    Text = "Mrs. López"
+    Text = "Señora López"
   },
   AvgRole_1258_RoleName = {
-    Text = "El maestro del cuerpo"
+    Text = "Dueño del cuerpo"
   },
   AvgRole_1259_RoleName = {Text = "¿¿¿???"},
   AvgRole_1260_RoleName = {Text = "Mujer"},
   AvgRole_1261_RoleName = {Text = "¿¿¿???"},
   AvgRole_1262_RoleName = {
-    Text = "Viejo libre"
+    Text = "Viejo Freeman"
   },
   AvgRole_1263_RoleName = {
     Text = "Cazador de cráneos"
@@ -727,89 +709,87 @@ local Text_AvgRole = readonly({
     Text = "Cráneo Brillante"
   },
   AvgRole_1269_RoleName = {
-    Text = "Cráneo afilado"
+    Text = "Cabeza puntiaguda"
   },
   AvgRole_1270_RoleName = {
     Text = "Cráneo rugiente"
   },
-  AvgRole_1271_RoleName = {Text = "\"yo\""},
+  AvgRole_1271_RoleName = {Text = "\"Yo\""},
   AvgRole_1272_RoleName = {Text = "Ingrid"},
   AvgRole_1273_RoleName = {
-    Text = "\"vieja mosquete\""
+    Text = "\"Viejo Mosquete\""
   },
-  AvgRole_1274_RoleName = {
-    Text = "Miembro de la Tripulación"
-  },
-  AvgRole_1275_RoleName = {
-    Text = "Miembro de la Tripulación"
-  },
-  AvgRole_1276_RoleName = {Text = "Irving"},
+  AvgRole_1274_RoleName = {Text = "Tripulante"},
+  AvgRole_1275_RoleName = {Text = "Tripulante"},
+  AvgRole_1276_RoleName = {Text = "Owen"},
   AvgRole_1277_RoleName = {Text = "Bill"},
   AvgRole_1278_RoleName = {
-    Text = "Irving y Bill"
+    Text = "Owen & Bill"
   },
   AvgRole_1279_RoleName = {Text = "Isaac"},
   AvgRole_1280_RoleName = {Text = "Anders"},
-  AvgRole_1284_RoleName = {Text = "Aldea"},
-  AvgRole_1285_RoleName = {Text = "Aldea"},
-  AvgRole_1286_RoleName = {Text = "Aldea"},
-  AvgRole_1287_RoleName = {Text = "Aldea"},
+  AvgRole_1284_RoleName = {Text = "Aldeano"},
+  AvgRole_1285_RoleName = {Text = "Aldeano"},
+  AvgRole_1286_RoleName = {Text = "Aldeano"},
+  AvgRole_1287_RoleName = {Text = "Aldeano"},
   AvgRole_1288_RoleName = {Text = "Aldeanos"},
   AvgRole_1289_RoleName = {Text = "Emily"},
   AvgRole_1290_RoleName = {Text = "Enfermera"},
   AvgRole_1291_RoleName = {
-    Text = "Miryam y faros"
+    Text = "Miriam y Faros"
   },
   AvgRole_1292_RoleName = {
-    Text = "Miembros de la tripulación"
+    Text = "Tripulantes"
   },
-  AvgRole_1293_RoleName = {
-    Text = "Miembro de la Tripulación"
-  },
+  AvgRole_1293_RoleName = {Text = "Tripulante"},
   AvgRole_1294_RoleName = {
-    Text = "Niño dejado atrás"
+    Text = "Niño solitario"
   },
   AvgRole_1295_RoleName = {Text = "¿¿¿???"},
   AvgRole_1296_RoleName = {Text = "Barnett"},
-  AvgRole_1297_RoleName = {Text = "Elvis"},
-  AvgRole_1298_RoleName = {Text = "Montañés"},
+  AvgRole_1297_RoleName = {Text = "Aivis"},
+  AvgRole_1298_RoleName = {
+    Text = "Montañista"
+  },
   AvgRole_1299_RoleName = {
-    Text = "Topógrafo enojado"
+    Text = "Exploradores enojados"
   },
   AvgRole_1300_RoleName = {
-    Text = "Topógrafo asustado"
+    Text = "Explorador asustado"
   },
-  AvgRole_1301_RoleName = {Text = "Topógrafo"},
+  AvgRole_1301_RoleName = {
+    Text = "Miembro del equipo de exploración"
+  },
   AvgRole_1302_RoleName = {
     Text = "Personal médico"
   },
-  AvgRole_1303_RoleName = {Text = "Local"},
-  AvgRole_1304_RoleName = {Text = "\"esclavo\""},
+  AvgRole_1303_RoleName = {Text = "Nativo"},
+  AvgRole_1304_RoleName = {Text = "\"Helot\""},
   AvgRole_1305_RoleName = {Text = "Helot"},
-  AvgRole_1306_RoleName = {Text = "Montañas"},
+  AvgRole_1306_RoleName = {Text = "Cordillera"},
   AvgRole_1307_RoleName = {Text = "Albino"},
-  AvgRole_1308_RoleName = {Text = "Noble dama"},
+  AvgRole_1308_RoleName = {Text = "Dama noble"},
   AvgRole_1309_RoleName = {Text = "Princesa"},
-  AvgRole_1310_RoleName = {Text = "Sirvienta"},
+  AvgRole_1310_RoleName = {Text = "Doncella"},
   AvgRole_1311_RoleName = {
-    Text = "Caballero de entrenamiento"
+    Text = "Contra el caballero en entrenamiento"
   },
   AvgRole_1312_RoleName = {
-    Text = "Caballero espectador"
+    Text = "Caballeros observando"
   },
   AvgRole_1313_RoleName = {
-    Text = "Comandante caballero"
+    Text = "Capitán de caballeros"
   },
   AvgRole_1314_RoleName = {
     Text = "Caballero guardián"
   },
   AvgRole_1315_RoleName = {Text = "Explorador"},
-  AvgRole_1316_RoleName = {Text = "Sargento"},
-  AvgRole_1317_RoleName = {Text = "Doncella"},
+  AvgRole_1316_RoleName = {Text = "Oficial"},
+  AvgRole_1317_RoleName = {Text = "Chica"},
   AvgRole_1318_RoleName = {Text = "Monstruos"},
   AvgRole_1319_RoleName = {Text = "Juliette"},
   AvgRole_1320_RoleName = {
-    Text = "Voz femenina misteriosa"
+    Text = "Voz femenina extraña"
   },
   AvgRole_1321_RoleName = {
     Text = "Ciudadano de mediana edad"
@@ -818,78 +798,70 @@ local Text_AvgRole = readonly({
     Text = "Joven ciudadano"
   },
   AvgRole_1323_RoleName = {
-    Text = "Persona mayor"
+    Text = "Ciudadano veterano"
   },
   AvgRole_1324_RoleName = {
     Text = "Ciudadano de mediana edad"
   },
-  AvgRole_1325_RoleName = {Text = "Anciano"},
+  AvgRole_1325_RoleName = {Text = "Viejo"},
   AvgRole_1326_RoleName = {Text = "Soldado"},
   AvgRole_1327_RoleName = {Text = "Caleb"},
-  AvgRole_1328_RoleName = {Text = "Hombre"},
+  AvgRole_1328_RoleName = {Text = "El hombre"},
   AvgRole_1329_RoleName = {
     Text = "Hombre de mediana edad"
   },
-  AvgRole_1330_RoleName = {
-    Text = "Vieja mujer"
-  },
-  AvgRole_1331_RoleName = {
-    Text = "Todo el mundo"
-  },
+  AvgRole_1330_RoleName = {Text = "Vieja"},
+  AvgRole_1331_RoleName = {Text = "Todos"},
   AvgRole_1332_RoleName = {Text = "Multitud"},
-  AvgRole_1333_RoleName = {
-    Text = "La multitud"
-  },
-  AvgRole_1334_RoleName = {
-    Text = "Miembros del Comité"
-  },
+  AvgRole_1333_RoleName = {Text = "Multitud"},
+  AvgRole_1334_RoleName = {Text = "Enviado"},
   AvgRole_1335_RoleName = {
-    Text = "Voz misteriosa"
+    Text = "Voz extraña"
   },
   AvgRole_1336_RoleName = {
-    Text = "Gran sabueso"
+    Text = "Perro gigante"
   },
   AvgRole_1337_RoleName = {
     Text = "Voz ansiosa"
   },
   AvgRole_1338_RoleName = {Text = "Voz suave"},
-  AvgRole_1339_RoleName = {Text = "Agosto"},
+  AvgRole_1339_RoleName = {Text = "Augusto"},
   AvgRole_1340_RoleName = {
-    Text = "Huésped masculino"
+    Text = "Invitado masculino"
   },
-  AvgRole_1341_RoleName = {Text = "Lady guest"},
+  AvgRole_1341_RoleName = {Text = "Invitada"},
   AvgRole_1342_RoleName = {
     Text = "Invitado anciano"
   },
   AvgRole_1343_RoleName = {
-    Text = "\"sanga petrificada\""
+    Text = "\"Shan Petrificado\""
   },
-  AvgRole_1344_RoleName = {Text = "Joven Paul"},
+  AvgRole_1344_RoleName = {Text = "Paul joven"},
   AvgRole_1345_RoleName = {
-    Text = "Maestro Paul"
+    Text = "Señor Paul"
   },
   AvgRole_1346_RoleName = {
-    Text = "Porteador de noticias de la Cité"
+    Text = "Gacetillero de Cité"
   },
   AvgRole_1347_RoleName = {
-    Text = "Sanga de doncella"
+    Text = "El coral de la chica"
   },
   AvgRole_1348_RoleName = {Text = "¿¿¿???"},
   AvgRole_1349_RoleName = {Text = "¿¿¿???"},
   AvgRole_1350_RoleName = {
-    Text = "Mujer Alegre"
+    Text = "Mujer alegre"
   },
   AvgRole_1351_RoleName = {
-    Text = "Mujer serena"
+    Text = "Mujer firme"
   },
-  AvgRole_1352_RoleName = {Text = "Mei"},
+  AvgRole_1352_RoleName = {Text = "Mei Yi"},
   AvgRole_1353_RoleName = {
-    Text = "Tendero misterioso"
+    Text = "Dueño de tienda misterioso"
   },
   AvgRole_1354_RoleName = {Text = "¿¿¿???"},
-  AvgRole_1355_RoleName = {Text = "Purin"},
+  AvgRole_1355_RoleName = {Text = "Pulin"},
   AvgRole_1356_RoleName = {
-    Text = "Monstruos D-slime"
+    Text = "Monstruo de baba de disolución"
   },
   AvgRole_1357_RoleName = {
     Text = "Joven soldado"
@@ -898,35 +870,35 @@ local Text_AvgRole = readonly({
     Text = "Soldado veterano"
   },
   AvgRole_1359_RoleName = {
-    Text = "Estudiante femenina tímida"
+    Text = "Estudiante tímida"
   },
   AvgRole_1360_RoleName = {
-    Text = "Estudiante femenina constante"
+    Text = "Estudiante firme"
   },
   AvgRole_1361_RoleName = {Text = "Charlotte"},
   AvgRole_1362_RoleName = {
     Text = "\"Charlotte\""
   },
   AvgRole_1363_RoleName = {
-    Text = "Feliz Charlotte"
+    Text = "Charlotte feliz"
   },
   AvgRole_1364_RoleName = {
-    Text = "Charlotte afligida"
+    Text = "Charlotte triste"
   },
   AvgRole_1365_RoleName = {
-    Text = "Charlotte juguetona"
+    Text = "Charlotte traviesa"
   },
   AvgRole_1366_RoleName = {
-    Text = "Temerosa Charlotte"
+    Text = "Charlotte asustada"
   },
   AvgRole_1367_RoleName = {
-    Text = "Charlo tranquila"
+    Text = "Charlotte tranquila"
   },
-  AvgRole_1368_RoleName = {Text = "\"ramona\""},
-  AvgRole_1369_RoleName = {Text = "\"muñeca\""},
-  AvgRole_1370_RoleName = {Text = "\"william\""},
+  AvgRole_1368_RoleName = {Text = "\"Ramona\""},
+  AvgRole_1369_RoleName = {Text = "\"Muñeca\""},
+  AvgRole_1370_RoleName = {Text = "\"William\""},
   AvgRole_1370_Tittle = {
-    Text = "Investigador senior"
+    Text = "Investigador veterano"
   },
   AvgRole_1371_RoleName = {
     Text = "Esclavo irritable"
@@ -935,16 +907,14 @@ local Text_AvgRole = readonly({
     Text = "Esclavo sombrío"
   },
   AvgRole_1373_RoleName = {
-    Text = "Esclavo sospechoso"
+    Text = "Esclavo desconfiado"
   },
-  AvgRole_1374_RoleName = {Text = "Noble dama"},
+  AvgRole_1374_RoleName = {Text = "Dama noble"},
   AvgRole_1375_RoleName = {Text = "¿¿¿??"},
   AvgRole_1376_RoleName = {Text = "¿¿¿???"},
-  AvgRole_1377_RoleName = {
-    Text = "\"margarita\""
-  },
+  AvgRole_1377_RoleName = {Text = "\"Dafdel\""},
   AvgRole_1377_Tittle = {
-    Text = "Antiguo dueño de la tienda de cambios"
+    Text = "Expropietario de la tienda de intercambio"
   },
   AvgRole_1378_RoleName = {Text = "Narrador"},
   AvgRole_1378_Tittle = {Text = "Casiah"},
@@ -960,7 +930,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1383_Tittle = {Text = "Lily"},
   AvgRole_1384_RoleName = {
-    Text = "Chica valiente"
+    Text = "Valiente chica"
   },
   AvgRole_1384_Tittle = {Text = "Lily"},
   AvgRole_1385_RoleName = {
@@ -968,7 +938,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1385_Tittle = {Text = "Casiah"},
   AvgRole_1386_RoleName = {
-    Text = "Detective g"
+    Text = "Inspector G"
   },
   AvgRole_1386_Tittle = {Text = "Ogier"},
   AvgRole_1387_RoleName = {
@@ -976,7 +946,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1387_Tittle = {Text = "Lily"},
   AvgRole_1388_RoleName = {
-    Text = "Asistente del anochecer"
+    Text = "Asistente nocturno"
   },
   AvgRole_1388_Tittle = {Text = "Jenkin"},
   AvgRole_1389_RoleName = {Text = "Narrador"},
@@ -986,7 +956,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1390_Tittle = {Text = "Aurita"},
   AvgRole_1391_RoleName = {
-    Text = "Behemoth impaciente"
+    Text = "Bestia impaciente"
   },
   AvgRole_1391_Tittle = {Text = "Lotan"},
   AvgRole_1392_RoleName = {
@@ -994,15 +964,15 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1392_Tittle = {Text = "Lily"},
   AvgRole_1393_RoleName = {
-    Text = "Mutante de disolución"
+    Text = "Mutante Corroído"
   },
   AvgRole_1394_RoleName = {
-    Text = "Guardabosques del anochecer"
+    Text = "Vigilante nocturno"
   },
   AvgRole_1394_Tittle = {Text = "Marrón"},
   AvgRole_1395_RoleName = {Text = "¿¿¿???"},
   AvgRole_1396_RoleName = {
-    Text = "Voz distante"
+    Text = "Sonido distante"
   },
   AvgRole_1397_RoleName = {
     Text = "Joven mujer"
@@ -1014,9 +984,7 @@ local Text_AvgRole = readonly({
   AvgRole_1400_RoleName = {
     Text = "Hombre de mediana edad"
   },
-  AvgRole_1401_RoleName = {
-    Text = "Voz áspera"
-  },
+  AvgRole_1401_RoleName = {Text = "Voz ruda"},
   AvgRole_1402_RoleName = {Text = "Voz sumisa"},
   AvgRole_1404_RoleName = {Text = "Ramona AF"},
   AvgRole_1406_RoleName = {Text = "Muñeca AF"},
@@ -1057,20 +1025,16 @@ local Text_AvgRole = readonly({
   AvgRole_1435_RoleName = {Text = "Aurita NF"},
   AvgRole_1436_RoleName = {Text = "Goliat AF"},
   AvgRole_1437_RoleName = {Text = "Goliat NF"},
-  AvgRole_1438_RoleName = {Text = "Miryam AF"},
-  AvgRole_1439_RoleName = {Text = "Miryam NF"},
-  AvgRole_1440_RoleName = {Text = "Miryam HF"},
-  AvgRole_1441_RoleName = {Text = "Sanga AF"},
-  AvgRole_1442_RoleName = {Text = "SangaNF"},
+  AvgRole_1438_RoleName = {Text = "Miriam AF"},
+  AvgRole_1439_RoleName = {Text = "Miriam NF"},
+  AvgRole_1440_RoleName = {Text = "Miriam HF"},
+  AvgRole_1441_RoleName = {Text = "Shan AF"},
+  AvgRole_1442_RoleName = {Text = "Shan NF"},
   AvgRole_1443_RoleName = {Text = "Celeste AF"},
   AvgRole_1444_RoleName = {Text = "Celeste NF"},
   AvgRole_1445_RoleName = {Text = "Thais AF"},
-  AvgRole_1446_RoleName = {
-    Text = "Salvador AF"
-  },
-  AvgRole_1447_RoleName = {
-    Text = "Salvador NF"
-  },
+  AvgRole_1446_RoleName = {Text = "SalvadorAF"},
+  AvgRole_1447_RoleName = {Text = "SalvadorNF"},
   AvgRole_1448_RoleName = {Text = "Aigis"},
   AvgRole_1448_Tittle = {
     Text = "Huérfano del asilo"
@@ -1088,14 +1052,12 @@ local Text_AvgRole = readonly({
   AvgRole_1459_RoleName = {Text = "Desmayo AF"},
   AvgRole_1460_RoleName = {Text = "Liz AF"},
   AvgRole_1461_RoleName = {Text = "Liz NF"},
-  AvgRole_1462_RoleName = {Text = "Dafodil AF"},
-  AvgRole_1463_RoleName = {
-    Text = "Daffodil NF"
+  AvgRole_1462_RoleName = {Text = "Dafdel AF"},
+  AvgRole_1463_RoleName = {Text = "Dafdel NF"},
+  AvgRole_1464_RoleName = {Text = "Dafdel HF"},
+  AvgRole_1465_RoleName = {
+    Text = "Tinctura AF"
   },
-  AvgRole_1464_RoleName = {
-    Text = "Daffodil HF"
-  },
-  AvgRole_1465_RoleName = {Text = "Tintura AF"},
   AvgRole_1466_RoleName = {Text = "Tinct"},
   AvgRole_1467_RoleName = {Text = "Wanda AF"},
   AvgRole_1468_RoleName = {Text = "Wanda NF"},
@@ -1103,87 +1065,83 @@ local Text_AvgRole = readonly({
   AvgRole_1470_RoleName = {Text = "Horla AF"},
   AvgRole_1471_RoleName = {Text = "Horla NF"},
   AvgRole_1472_RoleName = {Text = "Horla HF"},
-  AvgRole_1473_RoleName = {Text = "Jenkin AF"},
-  AvgRole_1474_RoleName = {Text = "Jenkin NF"},
-  AvgRole_1475_RoleName = {Text = "Jenkin HF"},
-  AvgRole_1476_RoleName = {Text = "Erica AF"},
-  AvgRole_1477_RoleName = {Text = "Erica NF"},
-  AvgRole_1478_RoleName = {Text = "Erica HF"},
-  AvgRole_1479_RoleName = {Text = "Casiah AF"},
-  AvgRole_1480_RoleName = {Text = "Casiah NF"},
+  AvgRole_1473_RoleName = {Text = "Jenkins AF"},
+  AvgRole_1474_RoleName = {Text = "Jenkins NF"},
+  AvgRole_1475_RoleName = {Text = "Jenkins HF"},
+  AvgRole_1476_RoleName = {Text = "E-Rica AF"},
+  AvgRole_1477_RoleName = {Text = "E-Rica NF"},
+  AvgRole_1478_RoleName = {Text = "E-Rica HF"},
+  AvgRole_1479_RoleName = {Text = "Kasia AF"},
+  AvgRole_1480_RoleName = {Text = "Kasia NF"},
   AvgRole_1481_RoleName = {Text = "¿¿¿???"},
   AvgRole_1482_RoleName = {
-    Text = "Viejo libre"
+    Text = "Viejo Freeman"
   },
   AvgRole_1483_RoleName = {
-    Text = "Viejo libre"
+    Text = "Viejo Freeman"
   },
   AvgRole_1484_RoleName = {
-    Text = "Viejo libre"
+    Text = "Viejo Freeman"
   },
   AvgRole_1485_RoleName = {Text = "Ramona"},
   AvgRole_1485_Tittle = {Text = "Probador"},
-  AvgRole_1543_RoleName = {Text = "\"harriet\""},
+  AvgRole_1543_RoleName = {Text = "\"Harriet\""},
   AvgRole_1544_RoleName = {Text = "Erica"},
   AvgRole_1545_RoleName = {
     Text = "Marchador de mares"
   },
   AvgRole_1545_Tittle = {
-    Text = "Guardia imperial"
+    Text = "Guardia personal"
   },
   AvgRole_1546_RoleName = {
-    Text = "Joven Werther"
+    Text = "Vitt, el chico"
   },
   AvgRole_1547_RoleName = {Text = "\"Pony\""},
-  AvgRole_1548_RoleName = {
-    Text = "Vieja mujer"
-  },
+  AvgRole_1548_RoleName = {Text = "Vieja"},
   AvgRole_1549_RoleName = {
     Text = "Abuela Betty"
   },
   AvgRole_1550_RoleName = {Text = "Agrippa"},
   AvgRole_1551_RoleName = {
-    Text = "Fantasma de la casa de trabajo"
+    Text = "Fantasma del asilo"
   },
   AvgRole_1552_RoleName = {Text = "Cuidador"},
   AvgRole_1552_Tittle = {
-    Text = "Asistente del sanatorio"
+    Text = "Cuidador del sanatorio"
   },
   AvgRole_1553_RoleName = {Text = "Jenkin"},
   AvgRole_1553_Sign = {
-    Text = "¡El Mejor Ladrón de Londinium ha llegado!"
+    Text = "¡El mejor ladrón de Lentinién está aquí!"
   },
   AvgRole_1553_Tittle = {
-    Text = "El Gran Ladrón de Londinium (Autoproclamado)"
+    Text = "El mejor ladrón de Lentinién (autoproclamado)"
   },
   AvgRole_1554_RoleName = {Text = "Mariposa"},
   AvgRole_1555_RoleName = {
-    Text = "Ciudadano de la Cité"
+    Text = "Ciudadano de Cité"
   },
   AvgRole_1556_RoleName = {Text = "Oruga"},
-  AvgRole_1557_RoleName = {Text = "Pintor"},
+  AvgRole_1557_RoleName = {Text = "pintor"},
   AvgRole_1558_RoleName = {Text = "Colette"},
   AvgRole_1559_RoleName = {
-    Text = "Monstruo tonto"
+    Text = "Monstruo estúpido"
   },
   AvgRole_1560_RoleName = {
     Text = "Monstruo irritable"
   },
-  AvgRole_1561_RoleName = {Text = "Vecino a"},
-  AvgRole_1562_RoleName = {Text = "Vecino b"},
+  AvgRole_1561_RoleName = {Text = "Vecino A"},
+  AvgRole_1562_RoleName = {Text = "Vecino B"},
   AvgRole_1563_RoleName = {Text = "Guardia"},
-  AvgRole_1564_RoleName = {
-    Text = "El campanero"
-  },
+  AvgRole_1564_RoleName = {Text = "Campanero"},
   AvgRole_1565_RoleName = {Text = "Ciudadano"},
   AvgRole_1566_RoleName = {
-    Text = "Miembro de la asociación de escultores"
+    Text = "Miembros de la asociación de escultores"
   },
   AvgRole_1567_RoleName = {
-    Text = "Ciudadano a"
+    Text = "Ciudadano A"
   },
   AvgRole_1568_RoleName = {
-    Text = "Ciudadano b"
+    Text = "Ciudadano B"
   },
   AvgRole_1569_Tittle = {Text = "Guardián"},
   AvgRole_1570_RoleName = {Text = "Horla"},
@@ -1200,48 +1158,48 @@ local Text_AvgRole = readonly({
     Text = "Voz femenina animada"
   },
   AvgRole_1577_RoleName = {
-    Text = "Director de funeral"
+    Text = "Maestro de ceremonias del funeral"
   },
   AvgRole_1578_RoleName = {
     Text = "Duque Harold"
   },
   AvgRole_1579_RoleName = {
-    Text = "Celebridad a"
+    Text = "Celebridad A"
   },
   AvgRole_1580_RoleName = {
-    Text = "Celebridad b"
+    Text = "Celebridad B"
   },
   AvgRole_1581_RoleName = {
-    Text = "Celebridad c"
+    Text = "Celebridad C"
   },
   AvgRole_1582_RoleName = {Text = "Mayordomo"},
   AvgRole_1582_Tittle = {
     Text = "Mayordomo de Harold"
   },
   AvgRole_1583_RoleName = {
-    Text = "Detective Veterano"
+    Text = "Detective veterano"
   },
   AvgRole_1584_RoleName = {
-    Text = "Joven detective femenina"
+    Text = "Joven detective"
   },
   AvgRole_1585_RoleName = {
-    Text = "Joven detective masculino"
+    Text = "Joven detective"
   },
   AvgRole_1586_RoleName = {
-    Text = "Invitado de abajo"
+    Text = "Huéspedes de abajo"
   },
   AvgRole_1587_RoleName = {
-    Text = "Invitado en la sala privada"
+    Text = "Invitados del palco"
   },
   AvgRole_1588_RoleName = {
     Text = "Personal del teatro"
   },
-  AvgRole_1589_RoleName = {Text = "Nicholas"},
+  AvgRole_1589_RoleName = {Text = "Nicolás"},
   AvgRole_1589_Tittle = {
     Text = "Hijo de Harold"
   },
   AvgRole_1590_RoleName = {
-    Text = "Chica charlatana"
+    Text = "Chica ruidosa"
   },
   AvgRole_1591_RoleName = {
     Text = "Guardaespaldas"
@@ -1251,13 +1209,13 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1593_RoleName = {Text = "Silvia"},
   AvgRole_1593_Tittle = {
-    Text = "Consejero de Mythag"
+    Text = "Psicoterapeuta de Missaga"
   },
   AvgRole_1594_RoleName = {
-    Text = "Cortés caballero de campo"
+    Text = "Gentil terrateniente"
   },
   AvgRole_1595_RoleName = {
-    Text = "La doncella Sorel"
+    Text = "Sorel, la chica"
   },
   AvgRole_1596_RoleName = {
     Text = "Mujer llorando"
@@ -1267,16 +1225,16 @@ local Text_AvgRole = readonly({
     Text = "Padre de Sorel"
   },
   AvgRole_1598_RoleName = {
-    Text = "Sorel mutado"
+    Text = "Sorel Mutado"
   },
   AvgRole_1599_RoleName = {
     Text = "Joven ciudadano"
   },
   AvgRole_1600_RoleName = {
-    Text = "Persona mayor"
+    Text = "Ciudadano veterano"
   },
   AvgRole_1601_RoleName = {
-    Text = "Ciudadano celoso"
+    Text = "Ciudadanos fervorosos"
   },
   AvgRole_1602_RoleName = {
     Text = "Ciudadano ruidoso"
@@ -1288,29 +1246,29 @@ local Text_AvgRole = readonly({
   AvgRole_1605_RoleName = {
     Text = "Marchador de mares joven"
   },
-  AvgRole_1606_RoleName = {Text = "Juventud"},
+  AvgRole_1606_RoleName = {Text = "El chico"},
   AvgRole_1607_RoleName = {Text = "monstruo"},
   AvgRole_1608_RoleName = {
-    Text = "Cultista femenina"
+    Text = "Fiel femenina"
   },
   AvgRole_1609_RoleName = {
     Text = "Anciano misterioso"
   },
-  AvgRole_1610_RoleName = {Text = "Rebeca"},
+  AvgRole_1610_RoleName = {Text = "Rebecca"},
   AvgRole_1610_Tittle = {
-    Text = "Madre de sorel"
+    Text = "Madre de Sorel"
   },
   AvgRole_1611_RoleName = {
     Text = "Joven guerrero"
   },
   AvgRole_1611_Tittle = {
-    Text = "Guerrero filisteo"
+    Text = "Guerrero Filisteo"
   },
   AvgRole_1612_RoleName = {
-    Text = "Guerrero anciano"
+    Text = "Guerrero veterano"
   },
   AvgRole_1612_Tittle = {
-    Text = "Guerrero filisteo"
+    Text = "Guerrero Filisteo"
   },
   AvgRole_1613_RoleName = {Text = "¿¿¿???"},
   AvgRole_1614_RoleName = {
@@ -1319,352 +1277,358 @@ local Text_AvgRole = readonly({
   AvgRole_1615_RoleName = {
     Text = "Voz masculina profunda"
   },
-  AvgRole_1616_RoleName = {Text = "Paje"},
+  AvgRole_1616_RoleName = {Text = "Sirviente"},
   AvgRole_1617_RoleName = {
-    Text = "Acolito ciego"
+    Text = "Siervo ciego"
   },
   AvgRole_1618_RoleName = {
     Text = "Sirviente sin cabeza"
   },
-  AvgRole_1619_RoleName = {Text = "El anciano"},
+  AvgRole_1619_RoleName = {Text = "Anciano"},
   AvgRole_1619_Tittle = {
-    Text = "El padre de Susanna"
+    Text = "Padre de Suzana"
   },
   AvgRole_1620_RoleName = {
     Text = "Aldeano masculino"
   },
-  AvgRole_1621_RoleName = {
-    Text = "Aldeana (femenina)"
-  },
+  AvgRole_1621_RoleName = {Text = "Aldeana"},
   AvgRole_1622_RoleName = {
     Text = "Conde Guderian"
   },
   AvgRole_1623_RoleName = {Text = "Caballero"},
   AvgRole_1623_Tittle = {
-    Text = "Caballero de Guderian"
+    Text = "Caballeros de Guderian"
   },
   AvgRole_1624_RoleName = {
-    Text = "Chico sucio"
+    Text = "Niño sucio"
   },
   AvgRole_1625_RoleName = {
-    Text = "Granjero mutado"
+    Text = "Campesino Mutado"
   },
   AvgRole_1626_RoleName = {
-    Text = "Esposa de granja mutada"
+    Text = "Campesina Mutada"
   },
-  AvgRole_1627_RoleName = {Text = "Sussana"},
+  AvgRole_1627_RoleName = {Text = "Suzana"},
   AvgRole_1627_Tittle = {
-    Text = "Sirvienta personal de Wanda"
+    Text = "La doncella personal de Wanda"
   },
-  AvgRole_1628_RoleName = {
-    Text = "Pequeño Beckman"
-  },
+  AvgRole_1628_RoleName = {Text = "Beckman"},
   AvgRole_1628_Tittle = {
-    Text = "El hermano menor de Susanna"
+    Text = "Hermano de Suzana"
   },
   AvgRole_1629_RoleName = {
     Text = "El anciano en la esquina"
   },
   AvgRole_1633_RoleName = {
-    Text = "Voz familiar"
+    Text = "Una voz familiar"
   },
   AvgRole_1634_RoleName = {
-    Text = "Doncella impaciente"
+    Text = "Chica impaciente"
   },
   AvgRole_1635_RoleName = {Text = "Amigo"},
   AvgRole_1636_RoleName = {
-    Text = "Primer Oficial"
+    Text = "Primer oficial"
   },
   AvgRole_1637_RoleName = {
-    Text = "Ingeniero jefe"
+    Text = "Jefe de Máquinas"
   },
   AvgRole_1638_RoleName = {Text = "¿¿¿???"},
   AvgRole_1639_RoleName = {Text = "¿¿¿???"},
-  AvgRole_1640_RoleName = {Text = "@4's voice"},
+  AvgRole_1640_RoleName = {Text = "@4 voz"},
   AvgRole_1641_RoleName = {
-    Text = "Acolito ciego"
+    Text = "Siervo ciego"
   },
   AvgRole_1642_RoleName = {
     Text = "Sombra \"24\""
   },
   AvgRole_1643_RoleName = {
-    Text = "Erudito \"24\""
+    Text = "Erudito\"24\""
   },
   AvgRole_1644_RoleName = {Text = "¿¿¿???"},
-  AvgRole_1645_RoleName = {Text = "Joker \"24\""},
+  AvgRole_1645_RoleName = {Text = "Payaso\"24\""},
   AvgRole_1646_RoleName = {
-    Text = "Monstruo Jenkin"
+    Text = "Monstruo Jenkins"
   },
   AvgRole_1647_RoleName = {
     Text = "Tom sin dientes"
   },
-  AvgRole_1648_RoleName = {Text = "Gato \"24\""},
+  AvgRole_1648_RoleName = {Text = "Gatito\"24\""},
   AvgRole_1649_RoleName = {
-    Text = "Voz amortiguada"
+    Text = "Sonido borroso"
   },
   AvgRole_1650_RoleName = {Text = "Pandia"},
   AvgRole_1650_Sign = {
-    Text = "Abraza el afecto en el dolor~"
+    Text = "Disfruta el dolor, querido~"
   },
-  AvgRole_1651_RoleName = {Text = "Sophia"},
-  AvgRole_1652_RoleName = {Text = "Sophia"},
+  AvgRole_1651_RoleName = {Text = "Sofía"},
+  AvgRole_1652_RoleName = {Text = "Sofía"},
   AvgRole_1653_RoleName = {
     Text = "Joven hombre"
   },
   AvgRole_1654_RoleName = {
-    Text = "Ciudadano Curioso"
+    Text = "Ciudadano curioso"
   },
   AvgRole_1655_RoleName = {
-    Text = "Ciudadano espectador"
+    Text = "Ciudadano curioso"
   },
   AvgRole_1656_RoleName = {
-    Text = "Ciudadano espectador"
+    Text = "Ciudadanos observando"
   },
   AvgRole_1657_RoleName = {Text = "Edward"},
   AvgRole_1658_RoleName = {
-    Text = "Ciudadano enojado"
+    Text = "Ciudadanos enojados"
   },
   AvgRole_1659_RoleName = {
-    Text = "Ciudadano grosero"
+    Text = "Ciudadanos groseros"
   },
   AvgRole_1660_RoleName = {Text = "Ciudadanos"},
   AvgRole_1661_RoleName = {
-    Text = "Ciudadano golpeador"
+    Text = "Ciudadano llamando a la puerta"
   },
   AvgRole_1662_RoleName = {
-    Text = "Ciudadanos afuera"
+    Text = "Los ciudadanos afuera"
   },
   AvgRole_1663_RoleName = {
-    Text = "Ciudadano desgastado"
+    Text = "Ciudadanos harapientos"
   },
   AvgRole_1664_RoleName = {
-    Text = "Ciudadano en las escaleras"
+    Text = "Ciudadanos en las escaleras"
   },
   AvgRole_1665_RoleName = {
-    Text = "Ciudadano enfurecido"
+    Text = "Ciudadanos furiosos"
   },
   AvgRole_1666_RoleName = {
-    Text = "Ciudadano asombrado"
+    Text = "Ciudadano sorprendido"
   },
   AvgRole_1667_RoleName = {
-    Text = "Agente competente del comité"
+    Text = "Agente eficiente del comité de revisión"
   },
   AvgRole_1668_RoleName = {
-    Text = "Agente del comité eficiente"
+    Text = "Rápido agente del comité"
   },
   AvgRole_1669_RoleName = {
-    Text = "Oficial de mediana edad"
+    Text = "Oficial de policía de mediana edad"
   },
   AvgRole_1670_RoleName = {
-    Text = "Joven oficial"
+    Text = "Oficial Joven"
   },
   AvgRole_1671_RoleName = {Text = "Abogado"},
   AvgRole_1672_RoleName = {Text = "Olivia"},
   AvgRole_1672_Tittle = {
-    Text = "Hermana mayor de Sophia"
+    Text = "Hermana de Sofía"
   },
-  AvgRole_1673_RoleName = {Text = "So@1ia"},
+  AvgRole_1673_RoleName = {Text = "S@1ya"},
   AvgRole_1674_RoleName = {
-    Text = "Ciudadano c"
+    Text = "Ciudadano C"
   },
   AvgRole_1675_RoleName = {
-    Text = "Sophia y Edward"
+    Text = "Sofía & Eduardo"
   },
   AvgRole_1676_RoleName = {
     Text = "Agente del Comité de Revisión"
   },
   AvgRole_1677_RoleName = {
-    Text = "Ciudadano con un palo de madera"
+    Text = "Ciudadano con palo"
   },
   AvgRole_1678_RoleName = {Text = "Thompson"},
   AvgRole_1679_RoleName = {
-    Text = "Ciudadanos en la parte trasera"
+    Text = "Ciudadanos de la retaguardia"
   },
   AvgRole_1680_RoleName = {
-    Text = "Ciudadano ansioso"
+    Text = "Ciudadanos ansiosos"
   },
   AvgRole_1681_RoleName = {
     Text = "Ciudadano alto"
   },
   AvgRole_1682_RoleName = {
-    Text = "Lady chaztan"
+    Text = "Señora Chaztan"
   },
   AvgRole_1682_Tittle = {
-    Text = "Madre de Sophia"
+    Text = "Madre de Sofía"
   },
   AvgRole_1683_RoleName = {Text = "¿¿¿???"},
   AvgRole_1684_RoleName = {Text = "Mason"},
   AvgRole_1684_Tittle = {
-    Text = "\"24\" en el dominio"
+    Text = "Número \"24\" en el dominio"
   },
   AvgRole_1685_RoleName = {Text = "¿¿¿???"},
   AvgRole_1686_RoleName = {Text = "Juliette"},
   AvgRole_1686_Tittle = {
-    Text = "El mensajero de Aramitas"
+    Text = "Mensajero de Arlan"
   },
   AvgRole_1687_RoleName = {Text = "¿¿¿???"},
   AvgRole_1688_RoleName = {
-    Text = "Aramita diligente"
+    Text = "Los amables aram"
   },
   AvgRole_1689_RoleName = {
-    Text = "Aramita alegre"
+    Text = "Aram alegre"
   },
   AvgRole_1690_RoleName = {
-    Text = "Aramita nerviosa"
+    Text = "Los aram tensos"
   },
   AvgRole_1691_RoleName = {Text = "¿¿¿???"},
   AvgRole_1692_RoleName = {
-    Text = "Aram hembra vertiendo vino"
+    Text = "Mujer de Aran sirviendo vino"
   },
   AvgRole_1693_RoleName = {
-    Text = "Guerrero aram suspirante"
+    Text = "Guerrero de Aran suspirante"
   },
   AvgRole_1694_RoleName = {
-    Text = "Guerrero aram bebiendo"
+    Text = "Guerrero de Arlan bebiendo"
   },
   AvgRole_1695_RoleName = {
-    Text = "Aramita en pánico"
+    Text = "Aterrado Aram"
   },
   AvgRole_1696_RoleName = {
-    Text = "Joven aramite"
+    Text = "Joven de la tribu de Arlan"
   },
-  AvgRole_1697_RoleName = {Text = "Neferure"},
+  AvgRole_1697_RoleName = {Text = "Nefruri"},
   AvgRole_1698_RoleName = {
-    Text = "Voz masculina astuta"
+    Text = "Voz masculina resbaladiza"
   },
   AvgRole_1699_RoleName = {
-    Text = "Hombre de atuendo espléndido"
+    Text = "Hombre elegantemente vestido"
   },
   AvgRole_1700_RoleName = {
-    Text = "Mujer con maquillaje exquisito"
+    Text = "Mujer con maquillaje impecable"
   },
   AvgRole_1701_RoleName = {
-    Text = "Hombre con accesorios caros"
+    Text = "Hombre adornado con oro y plata"
   },
-  AvgRole_1702_RoleName = {Text = "Bailarín"},
+  AvgRole_1702_RoleName = {
+    Text = "Bailarín/Bailarina"
+  },
   AvgRole_1703_RoleName = {Text = "¿¿¿???"},
   AvgRole_1704_RoleName = {Text = "Ariel"},
-  AvgRole_1704_Tittle = {Text = "Bailarín"},
-  AvgRole_1705_RoleName = {Text = "Carolina"},
-  AvgRole_1705_Tittle = {Text = "Bailarín"},
-  AvgRole_1706_RoleName = {Text = "Lysa"},
-  AvgRole_1706_Tittle = {Text = "Bailarín"},
+  AvgRole_1704_Tittle = {
+    Text = "Bailarín/Bailarina"
+  },
+  AvgRole_1705_RoleName = {Text = "Caroline"},
+  AvgRole_1705_Tittle = {
+    Text = "Bailarín/Bailarina"
+  },
+  AvgRole_1706_RoleName = {Text = "Ryza"},
+  AvgRole_1706_Tittle = {
+    Text = "Bailarín/Bailarina"
+  },
   AvgRole_1707_RoleName = {Text = "Gerald"},
   AvgRole_1707_Tittle = {
-    Text = "Administrador de la tropa"
+    Text = "Gerente de la compañía de danza"
   },
   AvgRole_1715_RoleName = {
-    Text = "Joven Miryam"
+    Text = "Miriam joven"
   },
   AvgRole_1716_RoleName = {
-    Text = "Joven Miryam"
+    Text = "Miriam joven"
   },
   AvgRole_1717_RoleName = {Text = "Miryam"},
   AvgRole_1718_RoleName = {Text = "¿¿¿???"},
-  AvgRole_1719_RoleName = {Text = "Inos"},
-  AvgRole_1720_RoleName = {Text = "Sarah"},
+  AvgRole_1719_RoleName = {Text = "Enos"},
+  AvgRole_1720_RoleName = {Text = "Sara"},
   AvgRole_1721_RoleName = {Text = "Deborah"},
   AvgRole_1722_RoleName = {
     Text = "Sumo sacerdote"
   },
   AvgRole_1723_RoleName = {
-    Text = "Sumo sacerdote"
+    Text = "Viejo sumo sacerdote"
   },
   AvgRole_1724_RoleName = {Text = "Sacerdote"},
   AvgRole_1725_RoleName = {
     Text = "Aprendiz de mediana edad"
   },
   AvgRole_1726_RoleName = {
-    Text = "Joven aprendiz"
+    Text = "Aprendiz Joven"
   },
   AvgRole_1727_RoleName = {
-    Text = "La hija del criminal"
+    Text = "Hija del criminal"
   },
-  AvgRole_1728_RoleName = {Text = "Talis ornn"},
+  AvgRole_1728_RoleName = {Text = "Talis Orn"},
   AvgRole_1729_RoleName = {Text = "Talis"},
-  AvgRole_1730_RoleName = {Text = "Abisha"},
+  AvgRole_1730_RoleName = {Text = "Abishai"},
   AvgRole_1731_RoleName = {
-    Text = "Cabeza de la familia Ornn"
+    Text = "Jefe de la familia Orne"
   },
   AvgRole_1732_RoleName = {
-    Text = "Segundo hijo de la familia Or"
+    Text = "Segundo hijo de la familia Orne"
   },
   AvgRole_1733_RoleName = {
-    Text = "Cabeza de la familia Edmond"
+    Text = "Líder de la familia Edmund"
   },
-  AvgRole_1734_RoleName = {Text = "Creyente"},
+  AvgRole_1734_RoleName = {Text = "Fiel"},
   AvgRole_1735_RoleName = {
-    Text = "Devoto emocionado"
+    Text = "Fiel emocionado"
   },
   AvgRole_1736_RoleName = {
-    Text = "Creyente leal"
+    Text = "Fiel devoto"
   },
   AvgRole_1737_RoleName = {
-    Text = "Creyente celoso"
+    Text = "Fervientes seguidores"
   },
   AvgRole_1738_RoleName = {
-    Text = "Guardia sordo"
+    Text = "Guardia torpe"
   },
   AvgRole_1739_RoleName = {
-    Text = "Guardia valiente"
+    Text = "Valiente guardia"
   },
   AvgRole_1740_RoleName = {Text = "Invitado"},
   AvgRole_1741_RoleName = {
-    Text = "Noble Cruel"
+    Text = "Noble cruel"
   },
   AvgRole_1742_RoleName = {
-    Text = "Noble cobarde"
+    Text = "Noble tímido"
   },
   AvgRole_1743_RoleName = {
     Text = "Noble valiente"
   },
-  AvgRole_1744_RoleName = {Text = "Profundo"},
-  AvgRole_1745_RoleName = {Text = "Profundos"},
+  AvgRole_1744_RoleName = {Text = "Tritón"},
+  AvgRole_1745_RoleName = {Text = "Tritones"},
   AvgRole_1746_RoleName = {
-    Text = "Capitán filisteo"
+    Text = "Capitán Filisteo"
   },
   AvgRole_1747_RoleName = {
-    Text = "Guerrero filisteo"
+    Text = "Guerrero Filisteo"
   },
-  AvgRole_1748_RoleName = {Text = "Infante"},
+  AvgRole_1748_RoleName = {Text = "Bebé"},
   AvgRole_1749_RoleName = {Text = "Guardia"},
   AvgRole_1749_Tittle = {
-    Text = "Guardia de zona d-efecto regional"
+    Text = "Guardia de la Zona de Desastre"
   },
-  AvgRole_1750_RoleName = {Text = "Sirvienta"},
-  AvgRole_1751_RoleName = {Text = "Neferure"},
+  AvgRole_1750_RoleName = {Text = "Doncella"},
+  AvgRole_1751_RoleName = {Text = "Nefruri"},
   AvgRole_1752_RoleName = {Text = "Vendedor"},
   AvgRole_1753_RoleName = {
-    Text = "Soldado aram asustado"
+    Text = "Soldado de Arlan asustado"
   },
   AvgRole_1754_RoleName = {
-    Text = "Soldado de aram robusto"
+    Text = "Soldado de Arlan resuelto"
   },
   AvgRole_1755_RoleName = {
-    Text = "Soldado de Aram abrumado de felicidad"
+    Text = "Soldado de Arlan llorando de alegría"
   },
   AvgRole_1756_RoleName = {
-    Text = "Soldado de Aram arrodillado en el suelo"
+    Text = "Soldado de Arlan arrodillado"
   },
   AvgRole_1757_RoleName = {
-    Text = "Soldado de Aram"
+    Text = "Soldado de Arlan"
   },
   AvgRole_1758_RoleName = {
-    Text = "Aram femenina"
+    Text = "Mujer de Arlan"
   },
-  AvgRole_1759_RoleName = {Text = "Posadero"},
-  AvgRole_1760_RoleName = {Text = "Canto bajo"},
+  AvgRole_1759_RoleName = {Text = "Posadera"},
+  AvgRole_1760_RoleName = {
+    Text = "Canto profundo"
+  },
   AvgRole_1761_RoleName = {
-    Text = "Gran sabueso"
+    Text = "Perro gigante"
   },
   AvgRole_1763_RoleName = {Text = "Ryker"},
   AvgRole_1764_RoleName = {Text = "¿¿¿???"},
   AvgRole_1765_RoleName = {
-    Text = "Joven Thais"
+    Text = "Thais joven"
   },
-  AvgRole_1766_RoleName = {Text = "Monarca"},
+  AvgRole_1766_RoleName = {Text = "Rey"},
   AvgRole_1767_RoleName = {Text = "Ministro"},
-  AvgRole_1768_RoleName = {Text = "Heraldo"},
+  AvgRole_1768_RoleName = {Text = "Mensajero"},
   AvgRole_1769_RoleName = {
     Text = "Mujer extraña"
   },
@@ -1675,30 +1639,34 @@ local Text_AvgRole = readonly({
   AvgRole_1772_RoleName = {Text = "Thais"},
   AvgRole_1773_RoleName = {Text = "¿¿¿???"},
   AvgRole_1774_RoleName = {
-    Text = "Lemuriano anciano"
+    Text = "Anciano de Lemuria"
   },
-  AvgRole_1775_RoleName = {Text = "Lemuriano"},
-  AvgRole_1776_RoleName = {Text = "Lemuriana"},
+  AvgRole_1775_RoleName = {
+    Text = "Hombre de Lemuria"
+  },
+  AvgRole_1776_RoleName = {
+    Text = "Mujer de Lemuria"
+  },
   AvgRole_1777_RoleName = {
-    Text = "Silueta de avatar f1"
+    Text = "Silueta de avatar - Mujer 1"
   },
   AvgRole_1778_RoleName = {
-    Text = "Silueta de avatar m1"
+    Text = "Silueta de avatar - Hombre 1"
   },
   AvgRole_1779_RoleName = {
-    Text = "Silueta de avatar m2"
+    Text = "Silueta de avatar - Hombre 2"
   },
   AvgRole_1780_RoleName = {
-    Text = "Guardia tranquilo"
+    Text = "Guardián firme"
   },
   AvgRole_1781_RoleName = {
-    Text = "Guardia ansioso"
+    Text = "Guardia Ansiosa"
   },
   AvgRole_1782_RoleName = {Text = "Paya"},
   AvgRole_1783_RoleName = {Text = "¿¿¿???"},
   AvgRole_1784_RoleName = {Text = "Colette"},
   AvgRole_1785_RoleName = {Text = "¿¿¿???"},
-  AvgRole_1786_RoleName = {Text = "Dama noble"},
+  AvgRole_1786_RoleName = {Text = "Señora"},
   AvgRole_1787_RoleName = {Text = "Colette"},
   AvgRole_1788_RoleName = {Text = "Horla"},
   AvgRole_1789_RoleName = {
@@ -1716,30 +1684,30 @@ local Text_AvgRole = readonly({
   AvgRole_1793_RoleName = {Text = "monstruo"},
   AvgRole_1794_RoleName = {Text = "¿¿??"},
   AvgRole_1794_Sign = {
-    Text = "Abre bien los ojos y observa las ilusiones de este mundo."
+    Text = "Mira bien, la falsedad de este mundo"
   },
   AvgRole_1795_RoleName = {Text = "Tinct"},
   AvgRole_1795_Sign = {
-    Text = "¿Canta aún una alondra sin voz?"
+    Text = "¿Canta el ruiseñor mudo?"
   },
   AvgRole_1796_RoleName = {Text = "Hameln"},
   AvgRole_1796_Sign = {
-    Text = "Ensayo en progreso. Por favor espera."
+    Text = "En ensayo, por favor espera"
   },
   AvgRole_1797_RoleName = {Text = "\"N\""},
   AvgRole_1798_RoleName = {Text = "¿¿??"},
   AvgRole_1799_RoleName = {Text = "¿¿¿???"},
   AvgRole_1800_RoleName = {Text = "Elsa"},
   AvgRole_1801_RoleName = {
-    Text = "Buzón Extraño"
+    Text = "Buzón extraño"
   },
   AvgRole_1802_RoleName = {
-    Text = "Disco de vinilo"
+    Text = "Disco de Vinilo"
   },
   AvgRole_1803_RoleName = {
-    Text = "Los elegidos"
+    Text = "Los favorecidos"
   },
-  AvgRole_1804_RoleName = {Text = "Karnak"},
+  AvgRole_1804_RoleName = {Text = "Karnahk"},
   AvgRole_1805_RoleName = {Text = "Apofis"},
   AvgRole_1806_RoleName = {Text = "¿¿¿???"},
   AvgRole_1807_RoleName = {Text = "Sacerdote"},
@@ -1750,7 +1718,7 @@ local Text_AvgRole = readonly({
   AvgRole_1810_RoleName = {Text = "¿¿¿???"},
   AvgRole_1811_RoleName = {Text = "¿¿¿???"},
   AvgRole_1812_RoleName = {
-    Text = "Líder del comité"
+    Text = "Líder del Comité de Censura"
   },
   AvgRole_1813_RoleName = {
     Text = "Agente del Comité de Revisión"
@@ -1760,15 +1728,15 @@ local Text_AvgRole = readonly({
     Text = "Portadores de linternas"
   },
   AvgRole_1816_RoleName = {
-    Text = "Gemelos portadores de luz"
+    Text = "Gemelos de la Linterna"
   },
   AvgRole_1817_RoleName = {Text = "¿¿¿???"},
   AvgRole_1818_RoleName = {Text = "¿¿¿???"},
   AvgRole_1819_RoleName = {
-    Text = "Agente atormentado"
+    Text = "Agente dolorido"
   },
   AvgRole_1820_RoleName = {
-    Text = "Agente confundido"
+    Text = "Agente en pánico"
   },
   AvgRole_1821_RoleName = {Text = "Juliette"},
   AvgRole_1822_RoleName = {Text = "Clementine"},
@@ -1779,32 +1747,32 @@ local Text_AvgRole = readonly({
     Text = "Ramona: Bucle"
   },
   AvgRole_1826_Sign = {
-    Text = "Esperando conocerte."
+    Text = "Esperando verte"
   },
   AvgRole_1827_RoleName = {
-    Text = "Muñeca de Génesis AF"
+    Text = "Origen de muñeca AF"
   },
   AvgRole_1828_RoleName = {
-    Text = "Muñeca de Génesis NF"
+    Text = "Origen de muñeca NF"
   },
   AvgRole_1829_RoleName = {Text = "¿Tawil?"},
   AvgRole_1830_RoleName = {Text = "¿N?"},
-  AvgRole_1831_RoleName = {Text = "¿Thais?"},
+  AvgRole_1831_RoleName = {Text = "¿Téïs?"},
   AvgRole_1832_RoleName = {
-    Text = "Chokmah-da'at"
+    Text = "Chiehoma-Daat"
   },
   AvgRole_1833_RoleName = {Text = "Tohuwabohu"},
   AvgRole_1834_RoleName = {
-    Text = "Ilusión de Ramona"
+    Text = "El fantasma de Ramona"
   },
   AvgRole_1835_RoleName = {
-    Text = "Ilusión de la muñeca"
+    Text = "El fantasma de Dól"
   },
   AvgRole_1836_RoleName = {
-    Text = "Ilusión de Lotan"
+    Text = "El fantasma de Lotan"
   },
   AvgRole_1837_RoleName = {
-    Text = "Ilusión de Ogier"
+    Text = "El fantasma de Ogier"
   },
   AvgRole_1838_RoleName = {Text = "¿¿¿???"},
   AvgRole_1839_RoleName = {Text = "¿¿¿???"},
@@ -1871,7 +1839,7 @@ local Text_AvgRole = readonly({
     Text = "Chica aterrorizada"
   },
   AvgRole_1864_RoleName = {
-    Text = "Chica valiente"
+    Text = "Valiente chica"
   },
   AvgRole_1865_RoleName = {Text = "Tulu"},
   AvgRole_1866_RoleName = {
@@ -1899,7 +1867,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1875_RoleName = {Text = "¿¿¿???"},
   AvgRole_1877_RoleName = {
-    Text = "Mutante de disolución"
+    Text = "Mutante Corroído"
   },
   AvgRole_1878_RoleName = {
     Text = "Doll: Infierno"
@@ -1919,7 +1887,7 @@ local Text_AvgRole = readonly({
     Text = "Paciente Corroído"
   },
   AvgRole_1887_RoleName = {
-    Text = "Discípulo Masculino"
+    Text = "Devoto masculino"
   },
   AvgRole_1888_RoleName = {Text = "¿¿¿???"},
   AvgRole_1889_RoleName = {
@@ -1934,7 +1902,7 @@ local Text_AvgRole = readonly({
     Text = "El padre de William"
   },
   AvgRole_1894_RoleName = {Text = "Berkeley"},
-  AvgRole_1895_RoleName = {Text = "Jen@1士"},
+  AvgRole_1895_RoleName = {Text = "James @1"},
   AvgRole_1896_RoleName = {Text = "Emma"},
   AvgRole_1897_RoleName = {Text = "@1Diana"},
   AvgRole_1898_RoleName = {
@@ -1968,20 +1936,20 @@ local Text_AvgRole = readonly({
   AvgRole_1912_RoleName = {Text = "@2 puerta"},
   AvgRole_1913_RoleName = {Text = "Clementine"},
   AvgRole_1913_Sign = {
-    Text = "Deseo embarcarme en un viaje espiritual contigo."
+    Text = "Deseo emprender contigo un viaje del alma."
   },
   AvgRole_1914_RoleName = {Text = "Jenkin"},
   AvgRole_1915_RoleName = {
-    Text = "Mutante de disolución"
+    Text = "Mutante Corroído"
   },
   AvgRole_1916_RoleName = {
-    Text = "Mutante de disolución"
+    Text = "Mutante Corroído"
   },
   AvgRole_1917_RoleName = {Text = "¿¿¿???"},
   AvgRole_1918_RoleName = {Text = "¿¿¿???"},
   AvgRole_1919_RoleName = {Text = "Herbert"},
   AvgRole_1919_Tittle = {
-    Text = "Presidente de la Asociación de Escultores"
+    Text = "Presidente de la asociación de escultores"
   },
   AvgRole_1920_RoleName = {Text = "Castor"},
   AvgRole_1920_Sign = {
@@ -2102,7 +2070,7 @@ local Text_AvgRole = readonly({
   AvgRole_1963_RoleName = {Text = "¿¿¿???"},
   AvgRole_1964_RoleName = {Text = "Francis"},
   AvgRole_1964_Tittle = {
-    Text = "Mayordomo del palacio de los osarios"
+    Text = "Mayordomo de la Mansión Real"
   },
   AvgRole_1965_RoleName = {Text = "¿¿¿???"},
   AvgRole_1966_RoleName = {Text = "Ilena"},
@@ -2197,7 +2165,7 @@ local Text_AvgRole = readonly({
     Text = "Silueta de Pikman"
   },
   AvgRole_2018_RoleName = {
-    Text = "Ciudadanos tímidos"
+    Text = "Ciudadano tímido"
   },
   AvgRole_2019_RoleName = {
     Text = "Ciudadano informal"
@@ -2248,7 +2216,7 @@ local Text_AvgRole = readonly({
     Text = "Anciano majestuoso"
   },
   AvgRole_2037_RoleName = {
-    Text = "Mayordomo del palacio de los osarios"
+    Text = "Mayordomo de la Mansión Real"
   },
   AvgRole_2038_RoleName = {
     Text = "Noble grosero"
@@ -2288,7 +2256,7 @@ local Text_AvgRole = readonly({
   AvgRole_2055_RoleName = {
     Text = "Estudiante Femenina"
   },
-  AvgRole_2056_RoleName = {Text = "Chica"},
+  AvgRole_2056_RoleName = {Text = "Niña"},
   AvgRole_2057_RoleName = {Text = "Ella"},
   AvgRole_2058_RoleName = {Text = "Tulu"},
   AvgRole_2059_RoleName = {Text = "¿¿¿???"},
@@ -2308,7 +2276,7 @@ local Text_AvgRole = readonly({
   AvgRole_2067_RoleName = {Text = "recluta"},
   AvgRole_2068_RoleName = {Text = "Pollux"},
   AvgRole_2069_RoleName = {Text = "Pollux"},
-  AvgRole_2100_RoleName = {Text = "Murphy"},
+  AvgRole_2100_RoleName = {Text = "\"Murphy\""},
   AvgRole_2100_Sign = {
     Text = "¿Cómo comprar todas las ediciones limitadas?"
   },
@@ -2494,7 +2462,7 @@ local Text_AvgRole = readonly({
     Text = "Hombre maltrecho"
   },
   AvgRole_2262_RoleName = {
-    Text = "Mujer Alegre"
+    Text = "Mujer alegre"
   },
   AvgRole_2263_RoleName = {Text = "Bartender"},
   AvgRole_2264_RoleName = {
@@ -2656,7 +2624,7 @@ local Text_AvgRole = readonly({
     Text = "Joven sarcástico"
   },
   AvgRole_2322_RoleName = {
-    Text = "Mujer Alegre"
+    Text = "Mujer alegre"
   },
   AvgRole_2323_RoleName = {
     Text = "\"romántico\""
@@ -2678,7 +2646,7 @@ local Text_AvgRole = readonly({
     Text = "Hombre maltrecho"
   },
   AvgRole_2342_RoleName = {
-    Text = "Mujer Alegre"
+    Text = "Mujer alegre"
   },
   AvgRole_2343_RoleName = {Text = "Bartender"},
   AvgRole_2344_RoleName = {
@@ -2740,7 +2708,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_2368_RoleName = {Text = "Aigis"},
   AvgRole_2368_Sign = {
-    Text = "Eso es, ¿Aigis ayudó a todos?"
+    Text = "¿Aigis ha ayudado a todos?"
   },
   AvgRole_2369_RoleName = {Text = "Saya"},
   AvgRole_2370_RoleName = {
@@ -2763,7 +2731,7 @@ local Text_AvgRole = readonly({
   AvgRole_2376_RoleName = {
     Text = "La Voz de Saya"
   },
-  AvgRole_2377_RoleName = {Text = "Joe"},
+  AvgRole_2377_RoleName = {Text = "Jo"},
   AvgRole_2378_RoleName = {Text = "Varo"},
   AvgRole_2379_RoleName = {
     Text = "Guerrero que finge calma"
@@ -2858,54 +2826,61 @@ local Text_AvgRole = readonly({
     Text = "Voz del fondo del lago"
   },
   AvgRole_2419_RoleName = {Text = "Castor"},
-  AvgRole_2420_RoleName = {Text = "Ogier"},
-  AvgRole_2421_RoleName = {
-    Text = "<Yellow:%player%>"
+  AvgRole_2420_RoleName = {Text = "\"Ogier\""},
+  AvgRole_2420_Sign = {
+    Text = "Si tienes alguna misión, ponte en contacto conmigo directamente."
+  },
+  AvgRole_2421_RoleName = {Text = "\"Ogier\""},
+  AvgRole_2421_Tittle = {
+    Text = "Tu caballero"
   },
   AvgRole_2422_RoleName = {
-    Text = "Sacerdote Hipócrita"
+    Text = "<Yellow:%player%>"
+  },
+  AvgRole_2422_Tittle = {
+    Text = "Tu caballero"
   },
   AvgRole_2423_RoleName = {
-    Text = "Aldeano Ignorante"
+    Text = "Sacerdote Hipócrita"
   },
   AvgRole_2424_RoleName = {
     Text = "Aldeano Ignorante"
   },
   AvgRole_2425_RoleName = {
-    Text = "Monja Bondadosa"
+    Text = "Aldeano Ignorante"
   },
   AvgRole_2426_RoleName = {
-    Text = "Señor de la Mansión Enloquecido"
+    Text = "Aldeano Ignorante"
   },
   AvgRole_2427_RoleName = {
-    Text = "Guardia en Patrulla"
+    Text = "Monja Bondadosa"
   },
   AvgRole_2428_RoleName = {
-    Text = "Sepulturero del Cementerio"
+    Text = "Señor de la Mansión Enloquecido"
   },
   AvgRole_2429_RoleName = {
-    Text = "Guardia Moribundo"
+    Text = "Guardia en Patrulla"
   },
   AvgRole_2430_RoleName = {
-    Text = "Señor Gravemente Enfermo"
+    Text = "Sepulturero del Cementerio"
   },
   AvgRole_2431_RoleName = {
-    Text = "Doncella Inocente"
+    Text = "Guardia Moribundo"
   },
   AvgRole_2432_RoleName = {
-    Text = "Cirujano Barbero Taciturno"
+    Text = "Señor Gravemente Enfermo"
   },
   AvgRole_2433_RoleName = {
-    Text = "Aldeano Desconcertado"
+    Text = "Doncella Inocente"
   },
   AvgRole_2434_RoleName = {
-    Text = "Aldeano Aterrorizado"
+    Text = "Cirujano Barbero Taciturno"
   },
   AvgRole_2435_RoleName = {
-    Text = "Origen: Ogier"
+    Text = "Aldeano Desconcertado"
   },
   AvgRole_2436_RoleName = {
-    Text = "Aldeano Ignorante"
+    Text = "Aldeano Aterrorizado"
   },
   AvgRole_2437_RoleName = {
     Text = "Herrero aterrorizado"
@@ -2913,6 +2888,74 @@ local Text_AvgRole = readonly({
   AvgRole_2438_RoleName = {Text = "monstruo"},
   AvgRole_2439_RoleName = {Text = "monstruo"},
   AvgRole_2440_RoleName = {Text = "monstruo"},
+  AvgRole_2441_RoleName = {
+    Text = "Voz perezosa"
+  },
+  AvgRole_2442_RoleName = {Text = "Voz mordaz"},
+  AvgRole_2442_Tittle = {Text = "Profeta"},
+  AvgRole_2443_RoleName = {Text = "Enviado"},
+  AvgRole_2444_RoleName = {
+    Text = "Gran duque @1"
+  },
+  AvgRole_2445_RoleName = {
+    Text = "Niño temeroso"
+  },
+  AvgRole_2446_RoleName = {
+    Text = "Hombre apesadumbrado"
+  },
+  AvgRole_2447_RoleName = {
+    Text = "Mujer furiosa"
+  },
+  AvgRole_2448_RoleName = {
+    Text = "Gente susurrando"
+  },
+  AvgRole_2449_RoleName = {Text = "Zwier"},
+  AvgRole_2450_RoleName = {Text = "Samu"},
+  AvgRole_2451_RoleName = {
+    Text = "Zwier y Samu"
+  },
+  AvgRole_2452_RoleName = {Text = "Doncellas"},
+  AvgRole_2453_RoleName = {
+    Text = "<Yellow:%player%>"
+  },
+  AvgRole_2454_RoleName = {
+    Text = "<Yellow:%player%>"
+  },
+  AvgRole_2455_RoleName = {
+    Text = "<Yellow:%player%>"
+  },
+  AvgRole_2456_RoleName = {
+    Text = "<Yellow:%player%>"
+  },
+  AvgRole_2457_RoleName = {
+    Text = "Voz femenina suave"
+  },
+  AvgRole_2458_RoleName = {Text = "Duquesa @2"},
+  AvgRole_2459_RoleName = {
+    Text = "<Yellow:%player%>"
+  },
+  AvgRole_2460_RoleName = {Text = "Explorador"},
+  AvgRole_2461_RoleName = {Text = "Oficial"},
+  AvgRole_2462_RoleName = {Text = "Gubble"},
+  AvgRole_2462_Tittle = {
+    Text = "Un sombrero parlante corriente"
+  },
+  AvgRole_2463_Tittle = {Text = "Profeta"},
+  AvgRole_2464_RoleName = {Text = "Vivian"},
+  AvgRole_2465_RoleName = {Text = "Vivian"},
+  AvgRole_2466_RoleName = {
+    Text = "<Yellow:%player%>"
+  },
+  AvgRole_2466_Sign = {
+    Text = "Tu caballero"
+  },
+  AvgRole_2467_RoleName = {
+    Text = "Abuela preocupada"
+  },
+  AvgRole_2468_RoleName = {Text = "Vivian"},
+  AvgRole_2468_Sign = {
+    Text = "Durmiendo. No molestar."
+  },
   AvgRole_7777001_RoleName = {Text = "Murphy"},
   AvgRole_8001_RoleName = {Text = "¿¿¿???"},
   AvgRole_8002_RoleName = {Text = "Ignatius"}

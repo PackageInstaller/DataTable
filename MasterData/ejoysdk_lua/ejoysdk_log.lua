@@ -222,8 +222,7 @@ function M.del_block_tags(f_tags)
 end
 
 function M.get_block_tags()
-  do return E_UTILS.deepcopy end
-  return E_UTILS.deepcopy, block_tags
+  return E_UTILS.deepcopy(block_tags)
 end
 
 function M.is_block_tag()
@@ -239,14 +238,12 @@ function M.set_white_modules(f_modules)
 end
 
 function M.get_white_modules()
-  do return E_UTILS.deepcopy end
-  return E_UTILS.deepcopy, white_modules
+  return E_UTILS.deepcopy(white_modules)
 end
 
 local function log_time()
   if _ejoysdk.system_ms then
-    do return math.floor, _ejoysdk.system_ms() end
-    return math.floor, _ejoysdk.system_ms()
+    return math.floor(_ejoysdk.system_ms())
   else
     return os.time() * 1000
   end

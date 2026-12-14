@@ -26,8 +26,7 @@ function M.inject_methods(hook_config)
         local method = value
         local origin_method = lua_f[method_name]
         lua_f[method_name] = function(...)
-          do return method, origin_method, ... end
-          return method, origin_method, ...
+          return method(origin_method, ...)
         end
       elseif "table" == type then
         local table_name = key
@@ -35,8 +34,7 @@ function M.inject_methods(hook_config)
         for method_name, method in pairs(hook_table) do
           local origin_method = lua_f[table_name][method_name]
           lua_f[table_name][method_name] = function(...)
-            do return method, origin_method, ... end
-            return method, origin_method, ...
+            return method(origin_method, ...)
           end
         end
       end

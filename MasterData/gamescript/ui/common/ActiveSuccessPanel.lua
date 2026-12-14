@@ -19,22 +19,23 @@ function ActiveSuccessPanel:ctor(str, closeFunc, awakerTid)
 end
 
 function ActiveSuccessPanel:OnBind(binder)
-  local function OnAnimEnd()
-    self.binder:BindTimer(2.0, 0, nil, System.fn(self, self.CloseCall))
-  end
-  
   self.uiRoot = UI_Common_Popup_Tip_2Resource(self.ui.UI_Common_Popup_Tip_2)
   self.binder = binder
   local animController = self.uiRoot.uiNode:GetComponent(typeof(UIAnimationController))
-  animController:PlayState("UI_Common_Popup_Tip_2_Open", OnAnimEnd)
+  animController:PlayState("UI_Common_Popup_Tip_2_Open")
   self:SetTitle(self.titleText)
+  local closeDelay = 2.0
   if self.awakerId then
     AudioManager.Instance:PostSoundEvent("AWAKER_ENHANCE")
     local triggerTime = CommonDefine.AwakerVoiceTrigger.AwakerPromote
     local awakerData = AwakerDataUtils.GetAwakerData(self.awakerId)
     local voiceId = AwakerAudioManager.Instance:GetAwakerVoiceId(triggerTime, self.awakerId, awakerData and awakerData.curSkin)
-    SuccessPanelUtils.ShowAwakerVoice(voiceId, self)
+    local voiceDuration = SuccessPanelUtils.ShowAwakerVoice(voiceId, self)
+    if voiceDuration and closeDelay < voiceDuration then
+      closeDelay = voiceDuration
+    end
   end
+  self.binder:BindTimer(closeDelay, 0, nil, System.fn(self, self.CloseCall))
 end
 
 function ActiveSuccessPanel:CloseCall()

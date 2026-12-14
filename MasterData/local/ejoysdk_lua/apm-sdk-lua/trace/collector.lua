@@ -108,9 +108,7 @@ end
 
 function M.collect(span)
   local function collect_fn()
-    do return collect end
-    
-    return collect, span
+    return collect(span)
   end
   
   xpcall(collect_fn, ErrUtils.handle_err)

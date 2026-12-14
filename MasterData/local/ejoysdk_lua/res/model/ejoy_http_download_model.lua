@@ -105,8 +105,7 @@ local function guess_file_name_from_url(url)
 end
 
 function M._test_guess_file_name_from_url(url)
-  do return guess_file_name_from_url end
-  return guess_file_name_from_url, url
+  return guess_file_name_from_url(url)
 end
 
 local function _check_ios_path_valid(path, _storage_type)
@@ -142,8 +141,7 @@ local function _check_ios_path_valid(path, _storage_type)
 end
 
 function M._test_check_ios_path_valid(path, _storage_type)
-  do return _check_ios_path_valid, path end
-  return _check_ios_path_valid, path, _storage_type
+  return _check_ios_path_valid(path, _storage_type)
 end
 
 local function get_file_dest_info_with_params(url, path, name, _storage_type)
@@ -199,8 +197,7 @@ function M._test_mock_os(os_val)
 end
 
 function M._test_get_file_dest_info_with_params(url, path, name, _storage_type)
-  do return get_file_dest_info_with_params, url, path, name end
-  return get_file_dest_info_with_params, url, path, name, _storage_type
+  return get_file_dest_info_with_params(url, path, name, _storage_type)
 end
 
 local function get_file_signature_info(url, file_ext, opts)
@@ -213,8 +210,7 @@ local function get_file_signature_info(url, file_ext, opts)
 end
 
 function M._test_get_file_signature_info(url, file_ext, opts)
-  do return get_file_signature_info, url, file_ext end
-  return get_file_signature_info, url, file_ext, opts
+  return get_file_signature_info(url, file_ext, opts)
 end
 
 function M.get_file_dest_info(url, file_ext, opts)
@@ -222,13 +218,11 @@ function M.get_file_dest_info(url, file_ext, opts)
   local path = file_signature_info.path
   local name = file_signature_info.name
   local storage_type = file_signature_info.storage_type
-  do return get_file_dest_info_with_params, url, path, name end
-  return get_file_dest_info_with_params, url, path, name, storage_type
+  return get_file_dest_info_with_params(url, path, name, storage_type)
 end
 
 function M._test_get_file_dest_info(url, file_ext, opts)
-  do return M.get_file_dest_info, url, file_ext end
-  return M.get_file_dest_info, url, file_ext, opts
+  return M.get_file_dest_info(url, file_ext, opts)
 end
 
 local function gen_task_id(url, file_ext, opts)
@@ -236,19 +230,16 @@ local function gen_task_id(url, file_ext, opts)
   local path = file_signature_info.path
   local name = file_signature_info.name
   local storage_type = file_signature_info.storage_type
-  do return M.find_task_id, url, path, name end
-  return M.find_task_id, url, path, name, storage_type
+  return M.find_task_id(url, path, name, storage_type)
 end
 
 function M.static_get_task_id(url, file_ext, opts)
-  do return gen_task_id, url, file_ext end
-  return gen_task_id, url, file_ext, opts
+  return gen_task_id(url, file_ext, opts)
 end
 
 function M.find_task_id(url, dest_path, name, storage_type)
   local file_dest_info = get_file_dest_info_with_params(url, dest_path, name, storage_type)
-  do return M._do_find_task_id end
-  return M._do_find_task_id, file_dest_info, name, storage_type
+  return M._do_find_task_id(file_dest_info)
 end
 
 function M._do_find_task_id(file_dest_info)
@@ -305,15 +296,13 @@ end
 function M:query_runtime_task(url, dest_path, name, storage_type)
   local task_id = M.find_task_id(url, dest_path, name, storage_type)
   local tag_name = self._data.runtime_taskid_tag_map[task_id]
-  do return self.query_runtime_task_with_tag, self end
-  return self.query_runtime_task_with_tag, self, tag_name
+  return self:query_runtime_task_with_tag(tag_name)
 end
 
 function M:_inner_create_download_task_with_init_params(url, file_ext, opts, download_state_listener, download_progress_listener, model_instance, init_check_params)
   local task_id = init_check_params[DT.TASK_INIT_PARAMS.TASK_ID]
   local file_dest_info = init_check_params[DT.TASK_INIT_PARAMS.DEST_FILE_INFO]
-  do return self._inner_do_create_task, self, task_id, url, file_ext, opts, file_dest_info, download_state_listener, download_progress_listener, model_instance end
-  return self._inner_do_create_task, self, task_id, url, file_ext, opts, file_dest_info, download_state_listener, download_progress_listener, model_instance, init_check_params
+  return self:_inner_do_create_task(task_id, url, file_ext, opts, file_dest_info, download_state_listener, download_progress_listener, model_instance, init_check_params)
 end
 
 function M:_inner_create_download_task(url, file_ext, opts, download_state_listener, download_progress_listener, model_instance)
@@ -321,8 +310,7 @@ function M:_inner_create_download_task(url, file_ext, opts, download_state_liste
   local task_id = file_ext.task_id
   task_id = task_id or gen_task_id(url, file_ext, opts)
   local file_dest_info = M.get_file_dest_info(url, file_ext, opts)
-  do return self._inner_do_create_task, self, task_id, url, file_ext, opts, file_dest_info, download_state_listener, download_progress_listener end
-  return self._inner_do_create_task, self, task_id, url, file_ext, opts, file_dest_info, download_state_listener, download_progress_listener, model_instance
+  return self:_inner_do_create_task(task_id, url, file_ext, opts, file_dest_info, download_state_listener, download_progress_listener, model_instance)
 end
 
 function M:_inner_do_create_task(task_id, url, file_ext, opts, file_dest_info, download_state_listener, download_progress_listener, model_instance, init_check_params)
@@ -386,13 +374,11 @@ local function check_save_path_valid(_storage_type, _dest_path)
   if not storage_path_check_result then
     return false, "storage is set to external_other, so dest_path should NOT be nil!!!, storage:" .. tostring(_storage_type) .. ", path:" .. tostring(_dest_path)
   end
-  do return _check_ios_path_valid, _dest_path end
-  return _check_ios_path_valid, _dest_path, _storage_type, ", path:", tostring(_dest_path), _dest_path, tostring(_dest_path), _dest_path
+  return _check_ios_path_valid(_dest_path, _storage_type)
 end
 
 function M._test_check_save_path_valid(_storage_type, _dest_path)
-  do return check_save_path_valid, _storage_type end
-  return check_save_path_valid, _storage_type, _dest_path
+  return check_save_path_valid(_storage_type, _dest_path)
 end
 
 function M:create_task_impl(_url, file_ext, opts, download_state_listener, download_progress_listener)
@@ -579,8 +565,7 @@ end
 function M:get_download_state_impl(url, _path, _name, _storage_type)
   local task = self:query_runtime_task(url, _path, _name, _storage_type)
   if task then
-    do return task.get_download_state end
-    return task.get_download_state, task, _path, _name, _storage_type, nil
+    return task:get_download_state()
   else
     local offline_task = self:_create_offline_download_task(url, _path, _name, _storage_type)
     local download_state = offline_task:get_download_state()
@@ -596,8 +581,7 @@ function M:get_download_state_by_tag_impl(tag_name)
   local task = self:query_runtime_task_with_tag(tag_name)
   self:log_debug("get_download_state_by_tag downloading result:" .. type(task))
   if task then
-    do return task.get_download_state end
-    return task.get_download_state, task, "get_download_state_by_tag downloading result:" .. type(task), type(task), task, nil, nil
+    return task:get_download_state()
   else
     local task_cache = self._data.runtime_task_infos[tag_name]
     if task_cache and next(task_cache) ~= nil then

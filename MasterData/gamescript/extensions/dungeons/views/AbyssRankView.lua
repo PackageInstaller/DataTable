@@ -4,6 +4,11 @@ local T_ScrollRect = typeof(CS.UnityEngine.UI.ScrollRect)
 local TransformUtil = CS.Framework.TransformUtil
 local _SetAnchoredPos = TransformUtil.SetAnchoredPos
 local _GetAnchoredPos = TransformUtil.GetAnchoredPos
+local TabKeys = {Season = "Season", Attention = "Attention"}
+local RankTypeMap = {
+  [TabKeys.Season] = RankDefine.RankType.AbyssChallenge,
+  [TabKeys.Attention] = RankDefine.RankType.FriendAbyssChallenge
+}
 
 function AbyssRankView:ctor(curActivityTid)
   Super.ctor(self)
@@ -11,18 +16,37 @@ function AbyssRankView:ctor(curActivityTid)
   self.controller = AbyssController.Instance
   self.selectActivityTid = curActivityTid
   self.curPeriodActivityTid = curActivityTid
+  self._tabKey = TabKeys.Season
 end
 
 function AbyssRankView:OnBuildView()
   self.rankScrollRect = self.ui.ScrollView_Rank:GetComponent(T_ScrollRect)
   self.dropdownContentTf = self.ui.Content.transform
-  self:_CheckAndShowFirstLoadTip()
-  self:_RequestRankPage()
 end
 
 function AbyssRankView:RegisterEvents()
   self:_InitDropdown()
   self:_CreateRankTableView()
+  if self.ui.Btn_Season then
+    self:SetZ1Toggle(self.ui.Btn_Season, true)
+  end
+  if self.ui.Btn_Attention then
+    self:SetZ1Toggle(self.ui.Btn_Attention, false)
+  end
+  if self.ui.Btn_Season then
+    self:AddZ1ToggleValueChangedListener(self.ui.Btn_Season, function(isOn)
+      if isOn then
+        self:_SwitchToTab(TabKeys.Season)
+      end
+    end)
+  end
+  if self.ui.Btn_Attention then
+    self:AddZ1ToggleValueChangedListener(self.ui.Btn_Attention, function(isOn)
+      if isOn then
+        self:_SwitchToTab(TabKeys.Attention)
+      end
+    end)
+  end
 end
 
 function AbyssRankView:RegisterNotifications()
@@ -37,16 +61,14 @@ function AbyssRankView:OnEnterView()
     self.selectActivityTid = curActivityTid
     self.dropdownOptionList = self.model:GetSeasonOptionList(self.curPeriodActivityTid)
     self:_RefreshDropdown()
-    self:_ResetRankPagination()
-    self:_RequestRankPage()
   end
   self:_SetBgComp()
   self:_SetFirstSelectDropdownValue()
-  self:_RefreshView(true)
+  self:_ReloadCurrentRank()
 end
 
 function AbyssRankView:_CheckAndShowFirstLoadTip()
-  local rankList = RankModel.Instance:GetRankListData(RankDefine.RankType.AbyssChallenge, self.selectActivityTid)
+  local rankList = RankModel.Instance:GetRankListData(self:_GetCurRankType(), self.selectActivityTid)
   if not rankList or 0 == #rankList then
     self.ui.Group_Null_Black:SetActive(true)
     if self.ui.Text_C_NoTask then
@@ -88,6 +110,9 @@ function AbyssRankView:_SetFirstSelectDropdownValue()
 end
 
 function AbyssRankView:_RefreshView(isReloadData)
+  if not self.ui then
+    return
+  end
   self:_RefreshRankList(isReloadData)
   self:_RefreshSelfRank()
   self:_RefreshEmptyState()
@@ -149,8 +174,7 @@ function AbyssRankView:_CreateRankTableView()
     end
     return #self.rankList
   end, function(view, index)
-    do return self._RankCellAtIndex, self, view end
-    return self._RankCellAtIndex, self, view, index
+    return self:_RankCellAtIndex(view, index)
   end)
   self:_SetupRankScroll(self.rankTableView)
 end
@@ -220,7 +244,7 @@ function AbyssRankView:_RefreshRankList(isReloadData)
     return
   end
   if isReloadData then
-    self.rankList = self.model:GetRankList(self.selectActivityTid)
+    self.rankList = self.model:GetRankList(self.selectActivityTid, self:_GetCurRankType())
     self.rankTableView:ReloadData()
   else
     self.rankTableView:Refresh()
@@ -228,7 +252,10 @@ function AbyssRankView:_RefreshRankList(isReloadData)
 end
 
 function AbyssRankView:_RefreshSelfRank()
-  local rankData = RankModel.Instance:GetSelfRankData(RankDefine.RankType.AbyssChallenge, self.selectActivityTid)
+  if not self.ui then
+    return
+  end
+  local rankData = RankModel.Instance:GetSelfRankData(self:_GetCurRankType(), self.selectActivityTid)
   local selfUid = PlayerDataUtils.GetPlayerUid()
   
   local function _OnClickAvatar()
@@ -265,8 +292,8 @@ function AbyssRankView:_RefreshSelfRank()
     rankScore = AbyssExtModel.Instance:GetMaxScore()
   end
   rankData.score = rankScore
-  local isV260 = self.model:IsUseV260RewardConfigForActivity(self.selectActivityTid)
-  if isV260 and AbyssExtModel.Instance:IsAbyssRevivalFeatureEnabled() then
+  local isNewRewardRule = self.model:IsUseV260RewardConfigForActivity(self.selectActivityTid)
+  if isNewRewardRule and AbyssExtModel.Instance:IsAbyssRevivalFeatureEnabled() then
     local normalScore = rankData.normalScore
     local revivalScore = rankData.revivalScore
     if nil == normalScore and nil == revivalScore then
@@ -350,25 +377,63 @@ function AbyssRankView:_RefreshEmptyState()
 end
 
 function AbyssRankView:_OnRankDataChanged(rankType)
-  if rankType ~= RankDefine.RankType.AbyssChallenge then
+  if rankType ~= self:_GetCurRankType() then
     return
   end
   if self.ui.Text_C_NoTask then
     self:SetText(self.ui.Text_C_NoTask, "")
   end
   self:_RefreshView(true)
+  self:_ScheduleInvalidRankRefresh()
 end
 
 function AbyssRankView:_DoRequestRankData(startIndex, count, onSuccess, onFail)
+  if self._tabKey == TabKeys.Attention then
+    self.controller:ReqAbyssFriendRankData(self.selectActivityTid, startIndex, count, onSuccess, onFail)
+    return
+  end
   self.controller:ReqAbyssRankData(self.selectActivityTid, startIndex, count, onSuccess, onFail)
+end
+
+function AbyssRankView:_GetCurRankType()
+  return RankTypeMap[self._tabKey] or RankTypeMap[TabKeys.Season]
+end
+
+function AbyssRankView:_SwitchToTab(tabKey)
+  if self._tabKey == tabKey then
+    return
+  end
+  self._tabKey = tabKey
+  self:_ReloadCurrentRank()
 end
 
 function AbyssRankView:_GetRankListCount()
   return self.rankList and #self.rankList or 0
 end
 
+function AbyssRankView:_GetRankTableView()
+  return self.rankTableView
+end
+
+function AbyssRankView:_GetRankRefreshContext()
+  return self:_GetCurRankType(), self.selectActivityTid
+end
+
 function AbyssRankView:_OnRankPageSuccess()
   self:_RefreshView(true)
+end
+
+function AbyssRankView:_OnInvalidRankRefreshDone()
+  self:_RefreshView(true)
+end
+
+function AbyssRankView:_ReloadCurrentRank()
+  RankModel.Instance:ClearRank(self:_GetCurRankType(), self.selectActivityTid)
+  self:_ResetRankPagination()
+  self:_RefreshView(true)
+  self:_CheckAndShowFirstLoadTip()
+  self:_RequestRankPage()
+  self:_ResetRankScroll(self.rankTableView)
 end
 
 function AbyssRankView:_OnSeasonChanged(index)
@@ -380,9 +445,7 @@ function AbyssRankView:_OnSeasonChanged(index)
     return
   end
   self.selectActivityTid = optionData.key
-  self:_ResetRankPagination()
-  self:_RequestRankPage()
-  self:_ResetRankScroll(self.rankTableView)
+  self:_ReloadCurrentRank()
 end
 
 function AbyssRankView:_OnClickClose()

@@ -174,11 +174,9 @@ end
 
 function PvPMatchingPanel:GetCancelBtnText()
   if self.isCanceling.value then
-    do return LT.Text end
-    return LT.Text, "PvpMatchCanceling"
+    return LT.Text("PvpMatchCanceling")
   end
-  do return LT.Text end
-  return LT.Text, "UniversalCancelButton"
+  return LT.Text("UniversalCancelButton")
 end
 
 function PvPMatchingPanel:Close()

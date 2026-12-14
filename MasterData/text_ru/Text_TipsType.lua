@@ -525,10 +525,10 @@ local Text_TipsType = readonly({
     Text = "Ремонт завершен"
   },
   TipsType_10133_Desc = {
-    Text = "GM не смог найти предмет с названием \"\"..arg1..\"\""
+    Text = "GM: по названию предмета [{s1}] не удалось найти соответствующий предмет."
   },
   TipsType_10134_Desc = {
-    Text = "Событие \"\"..arg1..\"\" не существует"
+    Text = "Событие [{s1}] не существует."
   },
   TipsType_10135_Desc = {
     Text = "Текущий: нажмите{s1}"
@@ -645,7 +645,7 @@ local Text_TipsType = readonly({
     Text = "Изменение успешно"
   },
   TipsType_10173_Desc = {
-    Text = "Скопировано в Поглощение удара"
+    Text = "Скопировано в Поглощение удара обмена"
   },
   TipsType_10174_Desc = {
     Text = "Командная Карта успешно получена"
@@ -939,7 +939,7 @@ local Text_TipsType = readonly({
     Text = "Подтвердить"
   },
   TipsType_10272_Desc = {
-    Text = "Сервер ещё не открыт, пожалуйста, попробуйте позже."
+    Text = "Сервер еще не открыт. Пожалуйста, повторите попытку позже."
   },
   TipsType_10273_Desc = {
     Text = "Операция успешно выполнена"
@@ -1783,7 +1783,7 @@ local Text_TipsType = readonly({
     Text = "Это создание уже есть, невозможно получить повторно"
   },
   TipsType_10558_Desc = {
-    Text = "Содержимое системного буфера обмена будет получено и выполнена <Positive:\"вставить\">,\nВы уверены, что хотите продолжить?"
+    Text = "Содержимое системного буфера обмена будет получено и <Positive:[вставлено]>,\nподтвердить?"
   },
   TipsType_10558_LeftBtnDesc = {
     Text = "Отмена"
@@ -1819,7 +1819,7 @@ local Text_TipsType = readonly({
     Text = "Сердечник из серебра: ошибка связи, пожалуйста, проверьте сеть и попробуйте снова ({s1})"
   },
   TipsType_10566_Desc = {
-    Text = "Проблемы с соединением сердечника из серебра, пожалуйста, попробуйте позже ({s1})"
+    Text = "Ошибка связи Серебра, пожалуйста, повторите попытку позже ({s1})"
   },
   TipsType_10567_Desc = {
     Text = "Получение информации о сервере закончилось неудачей!{s1}"
@@ -2047,7 +2047,7 @@ local Text_TipsType = readonly({
     Text = "Подсказка"
   },
   TipsType_10628_Desc = {
-    Text = "Новое имя не может совпадать с текущим"
+    Text = "Новое имя не может совпадать с текущим."
   },
   TipsType_10629_Desc = {
     Text = "Введите от {s1}~{s2} символов"
@@ -2222,7 +2222,7 @@ local Text_TipsType = readonly({
     Text = "Скорость увеличена в 2 раза"
   },
   TipsType_10722_Desc = {
-    Text = "Вход на территорию кампуса перегружен, пожалуйста, попробуйте позже"
+    Text = "Вход в кампус перегружен, пожалуйста, повторите попытку позже."
   },
   TipsType_10723_Desc = {
     Text = "Сохранение успешно"
@@ -2300,7 +2300,7 @@ local Text_TipsType = readonly({
     Text = "Дата рождения неверна, невозможно настройки"
   },
   TipsType_10746_Desc = {
-    Text = "Скопировано в Поглощение удара"
+    Text = "Скопировано в Поглощение удара обмена"
   },
   TipsType_10747_Desc = {
     Text = "Лайк успешно поставлен"
@@ -2415,7 +2415,7 @@ local Text_TipsType = readonly({
     Text = "Сегодняшнее посредничество уже Завершено, повторное посредничество невозможно"
   },
   TipsType_10821_Desc = {
-    Text = "Текущий запас ресурсов отсутствует, пожалуйста, приходите позже"
+    Text = "В настоящее время припасов нет, пожалуйста, загляните позже."
   },
   TipsType_10822_Desc = {
     Text = "Мероприятие завершено"
@@ -4378,7 +4378,7 @@ local Text_TipsType = readonly({
     Text = "Подтвердить"
   },
   TipsType_20188_Desc = {
-    Text = "Недостаточно места для хранения, необходимо оставить минимум {s1} места, иначе это может привести к потере ресурсов во время работы, продолжить загрузку нового?"
+    Text = "Недостаточно места на накопителе. Требуется освободить не менее {s1} места, иначе во время работы ресурсы могут быть утеряны. Продолжить загрузку новых ресурсов?"
   },
   TipsType_20188_LeftBtnDesc = {
     Text = "Отмена"
@@ -4634,7 +4634,7 @@ local Text_TipsType = readonly({
     Text = "Подтвердить"
   },
   TipsType_20222_Desc = {
-    Text = "Недостаточно места для хранения, необходимо оставить минимум {s1} места, иначе это может привести к потере ресурсов во время работы, продолжить загрузку нового?"
+    Text = "Недостаточно места на накопителе. Требуется освободить не менее {s1} места, иначе во время работы ресурсы могут быть утеряны. Продолжить загрузку новых ресурсов?"
   },
   TipsType_20222_LeftBtnDesc = {
     Text = "Отмена"
@@ -4742,7 +4742,7 @@ local Text_TipsType = readonly({
     Text = "Расследовать и подтвердить"
   },
   TipsType_20233_Desc = {
-    Text = "Недостаточно материалов для выполнения запроса. Использовать следующие материалы для补足?"
+    Text = "Недостаточно материалов для выполнения запроса. Использовать следующие материалы для восполнения?"
   },
   TipsType_20233_LeftBtnDesc = {
     Text = "Отмена"
@@ -4891,7 +4891,7 @@ local Text_TipsType = readonly({
     Text = "Подтверждение приглашения"
   },
   TipsType_20353_Desc = {
-    Text = "Код приглашения скопирован в Поглощение удара обмена."
+    Text = "Код приглашения скопирован в буфер обмена."
   },
   TipsType_20354_Desc = {
     Text = "Вы уже являетесь приглашенным."
@@ -5131,6 +5131,30 @@ local Text_TipsType = readonly({
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "Подтверждение использования"
   },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = "Разблокируйте ключевое задание, чтобы неограниченно возвращаться к предыдущим раундам боя в течение срока действия задания этого периода.\nПерейти к разблокировке?"
+  },
+  TipsType_BacktrackJumptoPassportTips_LeftBtnDesc = {
+    Text = "Отмена"
+  },
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {
+    Text = "Подтвердить"
+  },
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "Обратный ход времени"
+  },
+  TipsType_BacktrackNoActionTips_Desc = {
+    Text = "В этом раунде ещё не было совершено никаких действий.\nПодтвердить возврат?"
+  },
+  TipsType_BacktrackNoActionTips_LeftBtnDesc = {
+    Text = "Отмена"
+  },
+  TipsType_BacktrackNoActionTips_RightBtnDesc = {
+    Text = "Подтвердить"
+  },
+  TipsType_BacktrackNoActionTips_Title = {
+    Text = "Обратный ход времени"
+  },
   TipsType_BattleCreateFail_Desc = {
     Text = "Ошибка создания боя"
   },
@@ -5231,7 +5255,7 @@ local Text_TipsType = readonly({
     Text = "Закладки отменены"
   },
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "Потратить «Купон «Роза»» × {s1} для покупки?"
+    Text = "Потратить «{s1}» × {s2} на покупку?"
   },
   TipsType_CoinBulkBuyConfirm_LeftBtnDesc = {
     Text = "Отмена"
@@ -5255,7 +5279,7 @@ local Text_TipsType = readonly({
     Text = "Подтвердить"
   },
   TipsType_DiskSpaceNotEnough_Desc = {
-    Text = "Недостаточно места для хранения, продолжить попытку загрузки?"
+    Text = "Недостаточно места в хранилище. Продолжить загрузку?"
   },
   TipsType_DiskSpaceNotEnough_LeftBtnDesc = {
     Text = "Отмена"
@@ -5281,6 +5305,15 @@ local Text_TipsType = readonly({
   TipsType_FilterMaxAwakerCountTips_Desc = {
     Text = "Можно выбрать не более {s1} пробуждённых для фильтрации"
   },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = "Серебряный ключ ощутил смертельную опасность. Использовать экстренный гнозис?\n<Blue:(Первое возрождение не расходует экстренный гнозис)>"
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {
+    Text = "Подтвердить"
+  },
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "Подтверждение воскрешения"
+  },
   TipsType_FollowBackConfirm_Desc = {
     Text = "Подтвердить, что хотите уделять внимание <color=#5EF2FF>{s1}</color> подписчикам на текущей странице? \n\n<color=#96947F>Текущее внимание </color>{s2}<color=#A0A0A0>/{s3}\nПосле превышения лимита невозможно будет подписаться</color>"
   },
@@ -5304,6 +5337,15 @@ local Text_TipsType = readonly({
   },
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "Усиление подтверждено"
+  },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = "Обнаружена новая версия, пожалуйста, своевременно обновитесь:\n{s1}\n(можно отключить в GM)"
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {
+    Text = "Подтвердить"
+  },
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "Информация о версии"
   },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
     Text = "Это действие потребует большого количества ресурсов. Оно подходит для тех, кто хочет развить способности Пробуждённого до предела. Подтвердить Усиление «Гностический потенциал»?"
@@ -5341,8 +5383,11 @@ local Text_TipsType = readonly({
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "Подтвердить выбор"
   },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "Открывается после прохождения уровня {s1} «{s2}»."
+  },
   TipsType_MainResetBG_Desc = {
-    Text = "Необходимо восстановить фон общежития <Blue:「изображение」> и <Blue:「музыка」> до стандартных настроек?"
+    Text = "Необходимо восстановить фон общежития <Blue:«изображение»> и <Blue:«музыка»> до стандартных настроек?"
   },
   TipsType_MainResetBG_LeftBtnDesc = {
     Text = "Отмена"
@@ -5378,10 +5423,10 @@ local Text_TipsType = readonly({
     Text = "Расследование неудачно"
   },
   TipsType_PVEReplayErrorTips_Desc = {
-    Text = "Ошибка получения воспроизведения битвы, пожалуйста, повторите попытку позже"
+    Text = "Ошибка получения записи боя, пожалуйста, повторите попытку позже"
   },
   TipsType_PVEReplayMaxRounds_Desc = {
-    Text = "Воспроизведение достигло максимального лимита в 25 ходов,\nвоспроизведение завершено."
+    Text = "Повтор достиг максимального ограничения в {s1} раундов,\nповтор завершён."
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {
     Text = "Подтвердить"
@@ -5405,10 +5450,10 @@ local Text_TipsType = readonly({
     Text = "Во время воспроизведения битвы операции недоступны"
   },
   TipsType_PVETeamShareCodeCopyTips_Desc = {
-    Text = "Скопировано в Поглощение удара"
+    Text = "Скопировано в Поглощение удара обмена"
   },
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "Не удалось правильно распознать, что в Поглощение удара обмена есть <color=#5EF2FF>Операция</color> состав команды"
+    Text = "Не удалось обнаружить в буфере обмена отряд <color=#5EF2FF>операции расследования</color>"
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = "Вы хотите подтвердить сохранение конфигурации команды, соответствующей этому коду состав команды?\nЧасти, которых у вас нет, будут пустыми."
@@ -5456,7 +5501,7 @@ local Text_TipsType = readonly({
     Text = "Подтверждение капитуляции"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "Не удалось правильно распознать, что в Поглощение удара обмена есть <color=#5EF2FF>Фазовая ловушка</color> состав команды"
+    Text = "Не удалось обнаружить в буфере обмена отряд <color=#5EF2FF>фазового противостояния</color>"
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "Нужно ли заблокировать этого Хранителя тайн?"
@@ -5496,13 +5541,13 @@ local Text_TipsType = readonly({
     Text = "«Базовый активный ион»\n·После разблокировки, в течение текущего периода исследований, награды за накопление «Базовых активных ионов» в «Повседневной тренировке» — «Точка начала реальности», «Чистое ядро», «опыт», «Серебро» — увеличиваются в 3 раза. После покупки «Премиум темы» будет доначислена дополнительная часть за уже полученные накопительные награды «Базовых активных ионов» за текущий период."
   },
   TipsType_PassportHoistTips2_Desc = {
-    Text = "«Обратное течение»\n·Можно вернуться в ранее пройденные ходы в бою.\n·Можно вернуться к любому из последних 25 ходов в бою.\n·После повторного вызова всё равно можно использовать функцию возврата, чтобы вернуться к предыдущим ходам."
+    Text = "«Время вспять»\n·У Хранителя есть 5 попыток использовать «Время вспять» в день.\n·После разблокировки ключевого задания можно использовать «Время вспять» <color=#5EF2FF>неограниченное число раз</color>.\n·«Время вспять» позволяет вернуться к любому из уже пройденных в бою раундов.\n·Даже после повторного испытания можно воспользоваться функцией «Время вспять», чтобы вернуться к предыдущему раунду."
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = "«Фазовая ловушка»\n· После разблокировки, можно использовать все карты «Фазовой ловушки» в течение данного обсуждения."
   },
   TipsType_Password_CopiedTips_Desc = {
-    Text = "<color=#5EF2FF>Значение фазы</color> скопировано в Поглощение удара обмена"
+    Text = "<color=#5EF2FF>Значение фазы</color> скопировано в буфер обмена"
   },
   TipsType_PayMoneyBuyConfirmDescDetail_Desc = {
     Text = "Потратить <Blue:«Премиальное серебро» × {s1} >для покупки?\n\n<size=30><color=#ACBFCA>При расходе «Премиального серебра» сначала списывается подаренное «Премиальное серебро».\n(Получено: {s2}, Подарено: {s3})</color></size>"
@@ -5541,6 +5586,32 @@ local Text_TipsType = readonly({
   },
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "Обнаружена нестабильная сеть, подбор игроков прерван."
+  },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "Восстановить все его комментарии?"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc = {Text = "Нет"},
+  TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc = {Text = "Да"},
+  TipsType_PvpRecoverHideCommentConfirm_Title = {
+    Text = "Восстановить скрытое"
+  },
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "Чтобы наблюдать за игрой, нужно подписаться друг на друга."
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "Вас удалили из зрителей этого матча."
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {
+    Text = "Подтвердить"
+  },
+  TipsType_PvpSpectateNotKickTip_Title = {
+    Text = "Подсказка"
+  },
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "Противник сейчас не участвует в фазовом поединке, наблюдать невозможно."
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "Этот Хранитель не включил режим наблюдения."
   },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = "Вы всё ещё в бою. Продолжить предыдущий бой? \n Сезон «Экспресс Радости» обновлён. Продолжение позволит выполнить задания нового сезона, но войти в «Список почётных гостей» будет невозможно."
@@ -5618,7 +5689,7 @@ local Text_TipsType = readonly({
     Text = "Превышено выбранное количество"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "Данные рейтинга ещё не загружены, пожалуйста, повторно откройте интерфейс позже."
+    Text = "Данные этого рейтинга еще не загрузились, пожалуйста, откройте окно позже."
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {
     Text = "Подтвердить"
@@ -5640,6 +5711,18 @@ local Text_TipsType = readonly({
   },
   TipsType_SocialRecordHideTips_Desc = {
     Text = "Боевые записи скрыты"
+  },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "Эта сложность не представляет для Хранителя никакого вызова. На уровне «Сложный» предусмотрены особые награды. Хотите попробовать свои силы?"
+  },
+  TipsType_StageOverkillTips_LeftBtnDesc = {
+    Text = "В следующий раз"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {
+    Text = "Подтвердить"
+  },
+  TipsType_StageOverkillTips_Title = {
+    Text = "Проще простого"
   },
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "Пожалуйста, включите опцию «Включить интерфейс Steam в игре» в разделе Steam «Настройки — В игре» и в свойствах игры «Свойства — Общие», затем перезапустите игру и повторите попытку."
@@ -5689,6 +5772,16 @@ local Text_TipsType = readonly({
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
     Text = "Расследовать и подтвердить"
   },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "Для обеспечения наилучшего сюжетного опыта предлагается пройти следующие Уровни расследования."
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_LeftBtnDesc = {Text = "Выход"},
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "Необходимо расследовать"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
+    Text = "Расследовать и подтвердить"
+  },
   TipsType_SummonFailureTips_Desc = {
     Text = "Информация о материалах для призыва изменилась, пожалуйста, выполните призыв заново"
   },
@@ -5708,7 +5801,7 @@ local Text_TipsType = readonly({
     Text = "<Blue:Внимание: как только выбрано, изменения в этом мероприятии невозможно внести!>"
   },
   TipsType_SummonType_14SelectConfirm_Desc = {
-    Text = "Подтверждаете ли вы выбор пробуждённого <OrangeQuality:「{s1}」,「{s2}」,「{s3}」,「{s4}」> как целевой UP для данного события?"
+    Text = "Подтверждаете ли вы выбор пробуждённого <OrangeQuality:«{s1}»,«{s2}»,«{s3}»,«{s4}»> как целевой UP для данного события?"
   },
   TipsType_SummonType_14SelectConfirm_LeftBtnDesc = {
     Text = "Отмена"
@@ -5852,7 +5945,7 @@ local Text_TipsType = readonly({
     Text = "Подтверждение разделения"
   },
   TipsType_TryAgainLaterTips_Desc = {
-    Text = "Данное <color=#5EF2FF>значение фазы</color> используется, пожалуйста, попробуйте позже"
+    Text = "Это <color=#5EF2FF>значение фазы</color> уже используется, пожалуйста, повторите попытку позже"
   },
   TipsType_WaitOppositeSideAccept_Desc = {
     Text = "Ожидание\n{s1}\nпринятия приглашения от <Blue:{s2}>"

@@ -48,8 +48,7 @@ local function createAwakerTalentModelState(awakerModel)
   state.mode = AwakerSkillMode.DBG
   
   function state.maxPotencyIndex()
-    do return AwakerDataUtils.GetMaxPotencyIndex end
-    return AwakerDataUtils.GetMaxPotencyIndex, state.selectAwakerId
+    return AwakerDataUtils.GetMaxPotencyIndex(state.selectAwakerId)
   end
   
   function state.totalPotencyList()
@@ -58,8 +57,7 @@ local function createAwakerTalentModelState(awakerModel)
     if 0 == awakerTid then
       return list
     end
-    do return AwakerDataUtils.GetAwakerPotencyList end
-    return AwakerDataUtils.GetAwakerPotencyList, awakerTid
+    return AwakerDataUtils.GetAwakerPotencyList(awakerTid)
   end
   
   function state.potencyList()
@@ -76,8 +74,7 @@ local function createAwakerTalentModelState(awakerModel)
   
   function state.potencyActiveState()
     local potencyIndex = state.selectPotencyIndex
-    do return state.GetPotencyActiveState, state end
-    return state.GetPotencyActiveState, state, potencyIndex
+    return state:GetPotencyActiveState(potencyIndex)
   end
   
   function state.enoughItemToActive()
@@ -134,8 +131,7 @@ local function createAwakerTalentModelState(awakerModel)
   state.hasSelectAttrPotency = false
   
   function state.attrPotencyStartIndex()
-    do return AwakerDataUtils.GetAwakerAttrPotencyStartIndex end
-    return AwakerDataUtils.GetAwakerAttrPotencyStartIndex, state.selectAwakerId
+    return AwakerDataUtils.GetAwakerAttrPotencyStartIndex(state.selectAwakerId)
   end
   
   return state
@@ -149,8 +145,7 @@ local function createAwakerTalentModellViews(model)
   end
   
   function views:GetPotencyConfig(tid)
-    do return AwakerDataUtils.GetPotencyConfig end
-    return AwakerDataUtils.GetPotencyConfig, tid
+    return AwakerDataUtils.GetPotencyConfig(tid)
   end
   
   function views:GetPotencyAddAttrs(awakerTid, potencyTid)
@@ -162,23 +157,19 @@ local function createAwakerTalentModellViews(model)
   end
   
   function views:GetAwakerPassivePotencyActiveNum(awakerTid)
-    do return AwakerDataUtils.GetAwakerPassivePotencyActiveNum end
-    return AwakerDataUtils.GetAwakerPassivePotencyActiveNum, awakerTid
+    return AwakerDataUtils.GetAwakerPassivePotencyActiveNum(awakerTid)
   end
   
   function views:GetAwakerPassivePotencyMaxNum(awakerTid)
-    do return AwakerDataUtils.GetAwakerPassivePotencyMaxNum end
-    return AwakerDataUtils.GetAwakerPassivePotencyMaxNum, awakerTid
+    return AwakerDataUtils.GetAwakerPassivePotencyMaxNum(awakerTid)
   end
   
   function views:GetAwakerAttrPotencyActiveNum(awakerTid)
-    do return AwakerDataUtils.GetAwakerAttrPotencyActiveNum end
-    return AwakerDataUtils.GetAwakerAttrPotencyActiveNum, awakerTid
+    return AwakerDataUtils.GetAwakerAttrPotencyActiveNum(awakerTid)
   end
   
   function views:GetAwakerAttrPotencyMaxNum(awakerTid)
-    do return AwakerDataUtils.GetAwakerAttrPotencyMaxNum end
-    return AwakerDataUtils.GetAwakerAttrPotencyMaxNum, awakerTid
+    return AwakerDataUtils.GetAwakerAttrPotencyMaxNum(awakerTid)
   end
   
   function views:GetPotencyActiveState(potencyIndex)
@@ -208,8 +199,7 @@ local function createAwakerTalentModellViews(model)
       return ""
     end
     local config = self:GetPotencyConfig(potency)
-    do return LT.Text end
-    return LT.Text, config.PotencyName
+    return LT.Text(config.PotencyName)
   end
   
   function views:GetPotencyDesc(awakerTid, potency, mode, skillModel)
@@ -278,8 +268,7 @@ local function createAwakerTalentModellViews(model)
   end
   
   function views:GetPotencyTypeName(potencyTid)
-    do return AwakerDataUtils.GetPotencyTypeName end
-    return AwakerDataUtils.GetPotencyTypeName, potencyTid
+    return AwakerDataUtils.GetPotencyTypeName(potencyTid)
   end
   
   function views:GetPotencyCostItemId(awakerTid)

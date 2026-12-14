@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Voice = readonly({
   Voice_100335_AwakerVoiceContent = {
-    Text = "Koruyucu, Mythag mezarlığına ne zaman geri dönebilirim? Oraya gömülü büyük ruhlar bana büyük ilhamlar vermeli! Merak etme, bu sefer o cesetleri daha yakından bakmak için kazmayacağıma söz veriyorum..."
+    Text = "Koruyucu, Mythag mezarlığına ne zaman dönebilirim? Oraya gömülen yüce ruhlar bana kesin harika fikirler verir! Merak etme, daha yakından bakmak için o cesetleri bir daha kazıp çıkarmayacağıma söz veriyorum..."
   },
   Voice_100335_AwakerVoiceTitle = {
     Text = "Sohbet: Modeller Hakkında"
@@ -33,7 +33,7 @@ local Text_Voice = readonly({
     Text = "Ah, enfes bir siyah boya! Eskiden resimlerimde çok Çözünme sıvısı kullanırdım, ama o eserlerin hepsi yok oldu. Eski evrenden gelen renkler, resmimi yutup dünyaca sonsuza dek unutuldu... Bu daha da iyi değil mi?!"
   },
   Voice_100339_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_100340_AwakerVoiceContent = {
     Text = "Yaklaşmama izin ver... daha fazlasını görmeme izin ver! Bu ışıklar, bu gölgeler, bu şekiller... Daha önce yaptığım her şey bunun yanında çöp..."
@@ -237,7 +237,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Hameln Hakkında"
   },
   Voice_100372_UnlockDesc = {
-    Text = "“Uyanış” Sanga elde edildikten sonra açılır"
+    Text = "\"Uyanış\" Sanga elde edildikten sonra açılır"
   },
   Voice_100373_AwakerVoiceContent = {
     Text = "Bak, Koruyucu! Tuvaldeki o ebedi, çılgın sahne! Ne kadar güzel, ne kadar yıkıcı! Bu delilikten ve Pain’den filizlenen şey sanattır..."
@@ -738,7 +738,7 @@ local Text_Voice = readonly({
     Text = "Çözünme hakkında bildiğim, memleketteki Sis Felaketi hakkında bildiğim kadar—yani hiçbir şey. Ama işte tam da bu onları böylesine büyüleyici kılıyor, değil mi?"
   },
   Voice_123787_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_123788_AwakerVoiceContent = {
     Text = "Adım Mouchette, müfettiş... Aa evet, artık A.U.G.E.'nin ön saflarında değilim. Kendimi yeniden tanıtayım—Ben Mouchette, sadece tatlı, sevimli bir kız çocuğuyum."
@@ -789,7 +789,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Salvador Hakkında"
   },
   Voice_123797_UnlockDesc = {
-    Text = "Uyanışçı \"Salvador\" elde edildikten sonra açılır"
+    Text = "Uyanışçı \"Salvador\" edinildiğinde açılır"
   },
   Voice_123798_AwakerVoiceContent = {
     Text = "Hah, fena değil..."
@@ -901,7 +901,9 @@ local Text_Voice = readonly({
   Voice_126950_AwakerVoiceTitle = {
     Text = "Yükseltme·II"
   },
-  Voice_126951_AwakerVoiceContent = {Text = "Eyvah!"},
+  Voice_126951_AwakerVoiceContent = {
+    Text = "<Italic:Aiyah!>"
+  },
   Voice_126951_AwakerVoiceTitle = {
     Text = "Darbe·Üçüncü"
   },
@@ -953,7 +955,7 @@ local Text_Voice = readonly({
   Voice_126958_UnlockDesc = {
     Text = "Aydınlanma Seviyesi 11’de açılır"
   },
-  Voice_126959_AwakerVoiceContent = {Text = "Elbette."},
+  Voice_126959_AwakerVoiceContent = {Text = "Evet!"},
   Voice_126959_AwakerVoiceTitle = {Text = "Darbe·II"},
   Voice_126960_AwakerVoiceContent = {
     Text = "Oh? Neden kollarının altında o izleri taşıdıklarını mı soruyorsun? Bunu son derece eğlendirici bulmuyor musun?"
@@ -961,7 +963,9 @@ local Text_Voice = readonly({
   Voice_126960_AwakerVoiceTitle = {
     Text = "Sohbet: Kabaran Lütuf Tarikatı"
   },
-  Voice_126961_AwakerVoiceContent = {Text = "Eyvah!"},
+  Voice_126961_AwakerVoiceContent = {
+    Text = "<Italic:Aiyah!>"
+  },
   Voice_126961_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
@@ -1074,7 +1078,7 @@ local Text_Voice = readonly({
   Voice_126979_AwakerVoiceTitle = {
     Text = "Savunma·Birinci"
   },
-  Voice_126980_AwakerVoiceContent = {Text = "Elbette."},
+  Voice_126980_AwakerVoiceContent = {Text = "Evet!"},
   Voice_126980_AwakerVoiceTitle = {Text = "Darbe·IV"},
   Voice_126981_AwakerVoiceContent = {
     Text = "Benim de bir zamanlar böyle güzel, uysal bir kızım vardı. Baştan çıkarıcı bir çiçek tomurcuğu, elbette birkaç dikene ihtiyacı vardı—öylece bir vazonun içine konulamazdı."
@@ -1095,7 +1099,7 @@ local Text_Voice = readonly({
     Text = "Her şey Boşluk'ta son bulur. O zamana kadar neden benimle biraz daha zevk aramıyorsun?\n\nİçin rahat olsun, Çözünme'ye daha fazla direnemeyeceğin gün geldiğinde, Onun seni önce almasına izin vermeyeceğim."
   },
   Voice_126983_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_126984_AwakerVoiceContent = {Text = "Sıkıcı."},
   Voice_126984_AwakerVoiceTitle = {
@@ -1225,7 +1229,7 @@ local Text_Voice = readonly({
     Text = "Hayır, hayır! Coalsie, Vortice korur!"
   },
   Voice_129664_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_129665_AwakerVoiceContent = {
     Text = "Yine mi? Yine!"
@@ -1273,7 +1277,9 @@ local Text_Voice = readonly({
   Voice_129673_AwakerVoiceTitle = {
     Text = "Özel Beceri: I"
   },
-  Voice_129674_AwakerVoiceContent = {Text = "Yaşasın!"},
+  Voice_129674_AwakerVoiceContent = {
+    Text = "Haydi, haydi!"
+  },
   Voice_129674_AwakerVoiceTitle = {
     Text = "Soruşturma Başlıyor"
   },
@@ -1283,7 +1289,9 @@ local Text_Voice = readonly({
   Voice_129675_AwakerVoiceTitle = {
     Text = "Savunma·Birinci"
   },
-  Voice_129676_AwakerVoiceContent = {Text = "Dövüş!"},
+  Voice_129676_AwakerVoiceContent = {
+    Text = "DÖVÜŞ! BENİMLE!"
+  },
   Voice_129676_AwakerVoiceTitle = {
     Text = "Sohbet: Golyat Hakkında"
   },
@@ -1410,7 +1418,7 @@ local Text_Voice = readonly({
     Text = "Ben! Girdap! Yahoo!"
   },
   Voice_129695_AwakerVoiceTitle = {Text = "Uyanış"},
-  Voice_130511_AwakerVoiceContent = {Text = "Püf—"},
+  Voice_130511_AwakerVoiceContent = {Text = "FİYUUU—"},
   Voice_130511_AwakerVoiceTitle = {Text = "Beceri·II"},
   Voice_133720_AwakerVoiceContent = {
     Text = "Hata düzeltilmeli."
@@ -1420,7 +1428,7 @@ local Text_Voice = readonly({
     Text = "Önündeki trajedi, sayısız olasılık arasında yalnızca bir bakıştan ibaret.\n\nKaderin perdesinin ardında karanlığa yutulmuş bir sahne var—\nışıklar sönmüş, oyuncular gitmiş, her şey derinlere geri dönmüş.\n\nAma son burası değil.\nIşıkların geri döneceği güne dek bu nankör emeğe katlanma kararlılığını taşıyorum."
   },
   Voice_133721_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_133722_AwakerVoiceContent = {
     Text = "Her ruhun kaderi ipliklerle taşınır... ama seninki çözemediğim bir senaryo. Bu dünyaya ne gibi bir doğaçlama getireceğini merakla bekliyorum."
@@ -1432,7 +1440,7 @@ local Text_Voice = readonly({
     Text = "Sahne her zaman senindi. Öne çık, sevgili kukla."
   },
   Voice_133723_AwakerVoiceTitle = {Text = "Beceri·II"},
-  Voice_133724_AwakerVoiceContent = {Text = "Hm?"},
+  Voice_133724_AwakerVoiceContent = {Text = "Efendim?"},
   Voice_133724_AwakerVoiceTitle = {Text = "Darbe·IV"},
   Voice_133725_AwakerVoiceContent = {
     Text = "Her şey geçmiş bir son söz. Her şey yeni bir önsöz. Aramızdaki yeni bölüm senin yazmanı bekliyor, Koruyucu."
@@ -1530,7 +1538,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Hameln Hakkında"
   },
   Voice_133737_UnlockDesc = {
-    Text = "“Uyanış” Sanga elde edildikten sonra açılır"
+    Text = "\"Uyanış\" Sanga elde edildikten sonra açılır"
   },
   Voice_133738_AwakerVoiceContent = {
     Text = "Bir hikâye daha, güzelce tamamlanmış, sonuna yaklaşıyor."
@@ -1781,7 +1789,7 @@ local Text_Voice = readonly({
     Text = "Saya ile oynamak ister misin?"
   },
   Voice_139875_AwakerVoiceTitle = {Text = "Darbe·II"},
-  Voice_139876_AwakerVoiceContent = {Text = "CIKCIIK!"},
+  Voice_139876_AwakerVoiceContent = {Text = "CIYAK!"},
   Voice_139876_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
@@ -1973,7 +1981,7 @@ local Text_Voice = readonly({
     Text = "Dışarıda bu dünyayı yok edecek kadar büyük bir karanlık getirebilecek tehditler var, değil mi? Biliyorum. Profesör Doll bana her şeyi anlattı."
   },
   Voice_140539_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_140540_AwakerVoiceContent = {
     Text = "Kaba insanları sevmiyorum. Bana kötü bir his veriyorlar..."
@@ -2000,7 +2008,7 @@ local Text_Voice = readonly({
   Voice_141964_AwakerVoiceTitle = {
     Text = "Özel Beceri: III"
   },
-  Voice_141965_AwakerVoiceContent = {Text = "Elbette."},
+  Voice_141965_AwakerVoiceContent = {Text = "Evet!"},
   Voice_141965_AwakerVoiceTitle = {
     Text = "Vuruş·Beş"
   },
@@ -2105,7 +2113,7 @@ local Text_Voice = readonly({
     Text = "Anıları silmek, varlığı yok etmek. Tanıdık geliyor… ne demek istediğimi anlıyorsun; kaynakları farklı olsa da görünüşe göre onlar her zaman ışıksız yerlerden filizleniyor."
   },
   Voice_143518_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_143519_AwakerVoiceContent = {
     Text = "Heybetime meydan okuyacak kadar aptal olmamalıydınız."
@@ -2213,7 +2221,7 @@ local Text_Voice = readonly({
   Voice_143533_AwakerVoiceTitle = {
     Text = "Taşkınlık"
   },
-  Voice_143534_AwakerVoiceContent = {Text = "Hıh!"},
+  Voice_143534_AwakerVoiceContent = {Text = "Hah!"},
   Voice_143534_AwakerVoiceTitle = {Text = "Darbe"},
   Voice_143535_AwakerVoiceContent = {
     Text = "Akıllıca bir hareket, küçük arkadaşım. Dışarıdan gelen canavarların inananları her zaman cesetleri denize atmak kadar aptal olur, bu bir Hediye sayılmaz, değil mi?"
@@ -2317,7 +2325,7 @@ local Text_Voice = readonly({
     Text = "Bu dünyanın solup gitmesini pek umursamıyorum—ama güç arayışımın önünde engel olmasına da izin vermeyeceğim."
   },
   Voice_146167_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_146168_AwakerVoiceContent = {
     Text = "Yalnızca unutuluş beklediği için varoluşun değerini sorgulamak... Bu tür çocuksu tartışmalarla ilgilenmiyorum. Yıkımın hiçbir önemi yok, anının da. Gücün kendisi anlam taşır."
@@ -2451,9 +2459,9 @@ local Text_Voice = readonly({
   Voice_146186_UnlockDesc = {
     Text = "Aydınlanma Seviyesi 2’de açılır"
   },
-  Voice_146187_AwakerVoiceContent = {Text = "Hm?"},
+  Voice_146187_AwakerVoiceContent = {Text = "Efendim?"},
   Voice_146187_AwakerVoiceTitle = {Text = "Darbe·II"},
-  Voice_146188_AwakerVoiceContent = {Text = "Hm?"},
+  Voice_146188_AwakerVoiceContent = {Text = "Efendim?"},
   Voice_146188_AwakerVoiceTitle = {
     Text = "Darbe·Üçüncü"
   },
@@ -2639,7 +2647,7 @@ local Text_Voice = readonly({
   Voice_147507_AwakerVoiceTitle = {
     Text = "Soruşturma Başarılı"
   },
-  Voice_147508_AwakerVoiceContent = {Text = "Şşşt..."},
+  Voice_147508_AwakerVoiceContent = {Text = "Şşş..."},
   Voice_147508_AwakerVoiceTitle = {
     Text = "Beceri·Birinci"
   },
@@ -2702,7 +2710,7 @@ local Text_Voice = readonly({
   Voice_147518_AwakerVoiceTitle = {
     Text = "Soruşturma Başlıyor"
   },
-  Voice_147519_AwakerVoiceContent = {Text = "Tamam."},
+  Voice_147519_AwakerVoiceContent = {Text = "Pekâlâ."},
   Voice_147519_AwakerVoiceTitle = {
     Text = "Savunma·II"
   },
@@ -2717,7 +2725,7 @@ local Text_Voice = readonly({
     Text = "Yükseltme·II"
   },
   Voice_147522_AwakerVoiceContent = {
-    Text = "*İç çeker*..."
+    Text = "*iç çeker*..."
   },
   Voice_147522_AwakerVoiceTitle = {
     Text = "Savunma·Birinci"
@@ -2891,7 +2899,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 7’de açılır"
   },
   Voice_149684_AwakerVoiceContent = {
-    Text = "Sunularınız için teşekkürler, sadık kullarım! Her şeyi anlayışla karşılayan Vaftiz Anneniz, tapınağa sizin altın yaldızlı bir heykelinizi de diktirtecek. Aman canım—o soğuk, zarif siluetinizi yakalamak için biraz daha fazla toplamam gerekecek~"
+    Text = "Sunularınız için hepinize teşekkür ederim, sadık kullarım! Her daim anlayışlı Vaftiz Anneniz, tapınağa sizin de som altından bir heykelinizi diktirecek. Aman tanrım—o soğuk, zarif endamınızı yakalayabilmek için biraz daha fazla toplamam gerekecek anlaşılan~"
   },
   Voice_149684_AwakerVoiceTitle = {
     Text = "Aydınlanma: Yükseliş"
@@ -3019,7 +3027,7 @@ local Text_Voice = readonly({
     Text = "Caraboo'nun kutsalı dünyadaki her hastalığı iyileştirebilir—elbette bu kara veba da dahil... Elbette gerçek! Yeter ki yeterince dindar olasın, Caraboo'ya yeterince güvenesin, hehe."
   },
   Voice_149702_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_149703_AwakerVoiceContent = {Text = "Ay~"},
   Voice_149703_AwakerVoiceTitle = {Text = "Darbe·II"},
@@ -3047,6 +3055,528 @@ local Text_Voice = readonly({
   },
   Voice_150104_UnlockDesc = {
     Text = "Uyanıklaştırıcı \"Ogier\" elde edildikten sonra açılır"
+  },
+  Voice_150442_AwakerVoiceContent = {
+    Text = "Arkanı kollayacağım."
+  },
+  Voice_150442_AwakerVoiceTitle = {
+    Text = "Savunma·II"
+  },
+  Voice_150443_AwakerVoiceContent = {
+    Text = "Bedenimi saran güce çok benziyor, yalnızca... daha şeytani. Bunca zamandır savaştığınız şey bu muydu lordum?"
+  },
+  Voice_150443_AwakerVoiceTitle = {
+    Text = "Chat: About Dissolution"
+  },
+  Voice_150444_AwakerVoiceContent = {
+    Text = "İşlediğim suçların asla geri alınamayacağını biliyorum. \"Kefaret\", kendime sunduğum bir teselliden başka bir şey değil. Ama yine de... Bekle... Lütfen başımı okşama, efendim."
+  },
+  Voice_150444_AwakerVoiceTitle = {
+    Text = "Afinite·IV"
+  },
+  Voice_150444_UnlockDesc = {
+    Text = "Afinite Seviye 8’de açılır"
+  },
+  Voice_150445_AwakerVoiceContent = {
+    Text = "Biçimsiz olan... her şeye dönüşebilir."
+  },
+  Voice_150445_AwakerVoiceTitle = {Text = "Uyanış"},
+  Voice_150446_AwakerVoiceContent = {
+    Text = "Zafer, beklendiği gibi."
+  },
+  Voice_150446_AwakerVoiceTitle = {
+    Text = "Soruşturma Başarılı"
+  },
+  Voice_150448_AwakerVoiceContent = {
+    Text = "Sadece bir sıyrık."
+  },
+  Voice_150448_AwakerVoiceTitle = {
+    Text = "Darbe·Birinci"
+  },
+  Voice_150449_AwakerVoiceContent = {
+    Text = "Yine... Onları koruyamadım..."
+  },
+  Voice_150449_AwakerVoiceTitle = {
+    Text = "Soruşturma Durduruldu"
+  },
+  Voice_150450_AwakerVoiceContent = {
+    Text = "Hâlâ kulağıma fısıldıyor, mızrağımı masumlara çevirmemi istiyor... Ama endişelenme. Buna direnebileceğimi biliyorum. Bana olan inancın, kendime inanmam için gereken gücü verdi."
+  },
+  Voice_150450_AwakerVoiceTitle = {
+    Text = "Aydınlanma: Yükseliş"
+  },
+  Voice_150450_UnlockDesc = {
+    Text = "Aydınlanma Seviyesi 11’de açılır"
+  },
+  Voice_150451_AwakerVoiceContent = {
+    Text = "Biçimsiz güç durmadan kaynıyor... Hayal ettiğimden de zor kontrol edilebiliyor."
+  },
+  Voice_150451_AwakerVoiceTitle = {
+    Text = "Aydınlanma: Gözlem"
+  },
+  Voice_150451_UnlockDesc = {
+    Text = "Aydınlanma Seviyesi 1’de açılır"
+  },
+  Voice_150452_AwakerVoiceContent = {
+    Text = "Arkamda kal."
+  },
+  Voice_150452_AwakerVoiceTitle = {
+    Text = "Soruşturma Başlıyor"
+  },
+  Voice_150453_AwakerVoiceContent = {
+    Text = "Zayıfları, kararsızları ve masumlara zarar verenleri hor görürüm. Çünkü... tam olarak eskiden ben de böyleydim. İşlediğim tüm günahlar yüzünden kendimden tiksiniyorum."
+  },
+  Voice_150453_AwakerVoiceTitle = {
+    Text = "Sohbet: Nefret Ettiklerim"
+  },
+  Voice_150454_AwakerVoiceContent = {Text = "Geri dur!"},
+  Voice_150454_AwakerVoiceTitle = {Text = "Beceri: I"},
+  Voice_150455_AwakerVoiceContent = {
+    Text = "Bana dokunma! ...Hayır, affet beni. Sadece sana zarar verebileceğimden korktum."
+  },
+  Voice_150455_AwakerVoiceTitle = {
+    Text = "Sohbet: Dokun"
+  },
+  Voice_150456_AwakerVoiceContent = {
+    Text = "Biliyorum... Sadece sarsılmayanlar bu korkunç güce hakim olabilir. İçimin derinliklerinde Onunla fazlasıyla uzun zamandır mücadele ettim."
+  },
+  Voice_150456_AwakerVoiceTitle = {
+    Text = "Aydınlanma: Tefekkür"
+  },
+  Voice_150456_UnlockDesc = {
+    Text = "Aydınlanma Seviyesi 3’te açılır"
+  },
+  Voice_150457_AwakerVoiceContent = {
+    Text = "Gücü sınırlı, umutları naif olsa da saf ve lekesiz kalmayı başarıyor. Bence gerçek bir şövalye böyle olmalı. Yine de ben asla bir daha onun gibi biri olamam."
+  },
+  Voice_150457_AwakerVoiceTitle = {
+    Text = "Sohbet: Ogier Hakkında"
+  },
+  Voice_150457_UnlockDesc = {
+    Text = "Uyanıklaştırıcı \"Ogier\" elde edildikten sonra açılır"
+  },
+  Voice_150458_AwakerVoiceContent = {
+    Text = "Biçimsizliğe dön…!"
+  },
+  Voice_150458_AwakerVoiceTitle = {Text = "Beceri·II"},
+  Voice_150459_AwakerVoiceContent = {Text = "Yok ol."},
+  Voice_150459_AwakerVoiceTitle = {
+    Text = "Darbe·Birinci"
+  },
+  Voice_150460_AwakerVoiceContent = {
+    Text = "Huzursuzluğu dinmiş gibi görünüyor. Yoksa... sen burada olduğun için mi?"
+  },
+  Voice_150460_AwakerVoiceTitle = {
+    Text = "Aydınlanma: Kavrayış"
+  },
+  Voice_150460_UnlockDesc = {
+    Text = "Aydınlanma Seviyesi 7’de açılır"
+  },
+  Voice_150461_AwakerVoiceContent = {
+    Text = "Benim için bir emriniz var mı lordum? Yoksa devriyeme döneceğim."
+  },
+  Voice_150461_AwakerVoiceTitle = {
+    Text = "Afinite·Birinci"
+  },
+  Voice_150461_UnlockDesc = {
+    Text = "Afinite Seviye 2’de açılır"
+  },
+  Voice_150462_AwakerVoiceContent = {
+    Text = "Akşamüstü bir ocaktan yükselen duman, yağmurla ıslanmış çayırlar, insanların gülümseyen yüzleri... Hepsi barışın habercisi. İşte değer verdiğim şey bu. Ve onu korumak için tüm gücümü vereceğim."
+  },
+  Voice_150462_AwakerVoiceTitle = {
+    Text = "Sohbet: Sevdiğim Şeyler"
+  },
+  Voice_150463_AwakerVoiceContent = {
+    Text = "Ölçüsüz bir güç hissediyorum, ama o işkence eden ses kayboldu. Ona karşı durmak için irademi güçlendiren, senin yorulmak bilmeyen cesaretlendirmen olmalı.\n...Teşekkür ederim. Teşekkür ederim, efendim."
+  },
+  Voice_150463_AwakerVoiceTitle = {
+    Text = "Aydınlanma: Serpilme"
+  },
+  Voice_150463_UnlockDesc = {
+    Text = "Aydınlanma Seviyesi 15’te açılır"
+  },
+  Voice_150464_AwakerVoiceContent = {
+    Text = "Vücuduma yapışan o kara balçığı mı merak ediyorsun?\nBu, gücümün kaynağı... ve umutsuzluğumun da. Huzursuz olsa da her şekle girebilir, bu yüzden savaşta bana iyi hizmet eder. Ona mızrak ve kalkan biçimi veriyorum, çünkü bir zamanlar biri onları nasıl kullanacağımı öğretmek için büyük özen gösterdi... Ne? Ona dokunmak mı istiyorsun? Buna izin veremem. Çok tehlikeli."
+  },
+  Voice_150464_AwakerVoiceTitle = {
+    Text = "Afinite·II"
+  },
+  Voice_150464_UnlockDesc = {
+    Text = "Afinite Seviye 4’te açılır"
+  },
+  Voice_150465_AwakerVoiceContent = {
+    Text = "Mythag... ne kadar güzel, huzurlu bir yer. Bir zamanlar böyle bir evim vardı, ama şimdi ondan bir iz bile kalmadı."
+  },
+  Voice_150465_AwakerVoiceTitle = {
+    Text = "Sohbet: Mythag Hakkında"
+  },
+  Voice_150466_AwakerVoiceContent = {
+    Text = "Zahmet olmazsa bana Koruyucu olarak geçirdiğiniz zamanlardan bahseder misiniz? Hayır, bir masal dinlemek istemiyorum, sadece öğrenmeyi arzuluyorum. Ne de olsa \"koruma\" yolunda benden çok önce yürüdünüz."
+  },
+  Voice_150466_AwakerVoiceTitle = {
+    Text = "Afinite·Üçüncü"
+  },
+  Voice_150466_UnlockDesc = {
+    Text = "Afinite Seviye 6’da açılır"
+  },
+  Voice_150467_AwakerVoiceContent = {
+    Text = "Başka birini korumayı umut etmeye de bir kefaret yolu bulmaya da hiç cüret edememiştim; yine de siz bunu mümkün kıldınız. Benim gibi biri için lordum... burada kalmamın tek sebebi sizsiniz."
+  },
+  Voice_150467_AwakerVoiceTitle = {
+    Text = "Sohbet: Koruyucu Hakkında"
+  },
+  Voice_150468_AwakerVoiceContent = {
+    Text = "Sessiz ol! ...Affet beni, efendim. Gücüm arttıkça o şeytan daha huzursuz oluyor."
+  },
+  Voice_150468_AwakerVoiceTitle = {
+    Text = "Yükseltme·II"
+  },
+  Voice_150469_AwakerVoiceContent = {
+    Text = "Ey balçık, bir sur gibi dikil burada!"
+  },
+  Voice_150469_AwakerVoiceTitle = {
+    Text = "Aşırı Taşkınlık"
+  },
+  Voice_150470_AwakerVoiceContent = {Text = "Sorun yok."},
+  Voice_150470_AwakerVoiceTitle = {Text = "Darbe·II"},
+  Voice_150471_AwakerVoiceContent = {
+    Text = "Onur, adalet, sadakat... adına layık her erdem, kendi elimle yok oldu. Çağırdığın şey bir erdem şövalyesi değil, sadece bir günahkâr. Yine de, bu kırık bedenle seni koruyacağım. Lütfen emrini ver... hâlâ bana güvenebiliyorsan."
+  },
+  Voice_150471_AwakerVoiceTitle = {Text = "Uyanış"},
+  Voice_150472_AwakerVoiceContent = {Text = "Hmph..."},
+  Voice_150472_AwakerVoiceTitle = {
+    Text = "Savunma·Birinci"
+  },
+  Voice_150473_AwakerVoiceContent = {
+    Text = "Gerçekten beni yükseltmek mi istiyorsun? ...Dediğin gibi olsun, efendim. Teşekkür ederim."
+  },
+  Voice_150473_AwakerVoiceTitle = {
+    Text = "Yükseltme·Birinci"
+  },
+  Voice_150474_AwakerVoiceContent = {
+    Text = "<Italic:Yut... Yık...> Tch—beni etkilemeyi aklından bile geçirme! Bir daha iradene boyun eğmeyeceğim!"
+  },
+  Voice_150474_AwakerVoiceTitle = {
+    Text = "Aydınlanma: Düşün"
+  },
+  Voice_150474_UnlockDesc = {
+    Text = "Aydınlanma Seviyesi 2’de açılır"
+  },
+  Voice_150475_AwakerVoiceContent = {
+    Text = "Efendim, itiraf etmeliyim—dünyayı kurtarmak ve felaketlerle savaşmak için kendini her seferinde tüketişini izlerken, içimde sessiz bir özlem kabarıyor. Keşke sana bir faydam olabilseydi... Gerçekten izin veriyor musun? Anlıyorum.\nO halde... yolculuğun sonuna kadar yanında kalmama izin ver. Senin şövalyen olarak, yalnızca senin, bu hayatta kalan zamanı önündeki her engeli temizleyerek geçireceğim."
+  },
+  Voice_150475_AwakerVoiceTitle = {Text = "Afinite: V"},
+  Voice_150475_UnlockDesc = {
+    Text = "Afinite Seviye 10’da açılır"
+  },
+  Voice_150477_AwakerVoiceContent = {
+    Text = "Bu beden, aşılmaz bir kale olsun."
+  },
+  Voice_150477_AwakerVoiceTitle = {
+    Text = "Taşkınlık"
+  },
+  Voice_150478_AwakerVoiceContent = {Text = "Ha!"},
+  Voice_150478_AwakerVoiceTitle = {Text = "Darbe·II"},
+  Voice_150479_AwakerVoiceContent = {
+    Text = "Bu güçle daha fazla insanı koruyabilirim..."
+  },
+  Voice_150479_AwakerVoiceTitle = {
+    Text = "Yükseltme·Üçüncü"
+  },
+  Voice_152209_AwakerVoiceContent = {
+    Text = "Delip geç!"
+  },
+  Voice_152209_AwakerVoiceTitle = {
+    Text = "Yetenek · I · Gizli Akıntı III"
+  },
+  Voice_152211_AwakerVoiceContent = {
+    Text = "Bu beden, aşılmaz bir kale olsun."
+  },
+  Voice_152211_AwakerVoiceTitle = {
+    Text = "Taşkınlık·II"
+  },
+  Voice_152212_AwakerVoiceContent = {Text = "Hıh!"},
+  Voice_152212_AwakerVoiceTitle = {
+    Text = "Yetenek · I · Gizli Akıntı II"
+  },
+  Voice_152214_AwakerVoiceContent = {
+    Text = "Biçimsizliğe dön…!"
+  },
+  Voice_152214_AwakerVoiceTitle = {Text = "Beceri·II"},
+  Voice_152216_AwakerVoiceContent = {
+    Text = "Ey balçık, bir sur gibi dikil burada!"
+  },
+  Voice_152216_AwakerVoiceTitle = {
+    Text = "Aşırı Taşkınlık·II"
+  },
+  Voice_152465_AwakerVoiceContent = {
+    Text = "Bayan Helot-catena'nın gücü, görünüşe göre içindeki o yoğun nefretten geliyor. Ama bana göre, nefret bir kez alevlendiğinde durmadan yayılır, her şeyi yutar ve nihayetinde insanın sadece daha fazlasını kaybetmesine yol açar."
+  },
+  Voice_152465_AwakerVoiceTitle = {
+    Text = "Sohbet: Helot-catena Hakkında"
+  },
+  Voice_152465_UnlockDesc = {
+    Text = "Uyanışçı \"Helot: Catena\" edinildiğinde açılır"
+  },
+  Voice_152466_AwakerVoiceContent = {
+    Text = "Bir zamanlar değer verdiğim her şey yok olup gidecek olsa bile sonuna kadar başkalarını koruyacağım. En azından bir kez daha pişmanlıklar içinde ölmek istemiyorum."
+  },
+  Voice_152466_AwakerVoiceTitle = {
+    Text = "Sohbet: Değer Verilen Şeyler Hakkında"
+  },
+  Voice_154125_AwakerVoiceContent = {
+    Text = "Teoride tek bir kişi aynı anda en iyi arkadaşım, atam, efendim ve şapkam olamaz. Yine de bir şekilde sen bunu başardın.\n\nAh, \"efendi\" sözcüğü fazla mı geldi? Son zamanlarda resimli kitaplarda pek popüler görünüyor. Artık bir cadı-prensesin efendisisin. Git, herkese anlat. Teşekkür etmene gerek yok."
+  },
+  Voice_154125_AwakerVoiceTitle = {
+    Text = "Sohbet: Koruyucu Hakkında"
+  },
+  Voice_154126_AwakerVoiceContent = {
+    Text = "Bir kötümser mi? Kesinlikle hayır. Bilgiye ve bilinmeyene hayranım. Gökyüzüne bir kez olsun bakmayacak kadar pervasız, hatta kibirli olan her ahmağa bu dünyanın barındırdığı en korkunç bilgiyi vermeye hazırım."
+  },
+  Voice_154126_AwakerVoiceTitle = {
+    Text = "Aydınlanma: Tefekkür"
+  },
+  Voice_154126_UnlockDesc = {
+    Text = "Aydınlanma Seviyesi 3’te açılır"
+  },
+  Voice_154127_AwakerVoiceContent = {
+    Text = "Odamdan hiç kıpırdamadan oynayabileceğim oyunlar, kitaplar, atıştırmalıklar... ve tabii ki mutlak favorim. Ne olduğunu tahmin edebilirsin herhâlde. Miriam tanrısına gerçekten saygı duysaydı, uykuyu inancın ilk maddesi yapardı; ben de Lemurya'ya katılmayı ciddi ciddi düşünürdüm. Şaka yapmıyorum!"
+  },
+  Voice_154127_AwakerVoiceTitle = {
+    Text = "Sohbet: Sevdiğim Şeyler"
+  },
+  Voice_154128_AwakerVoiceContent = {Text = "Of!"},
+  Voice_154128_AwakerVoiceTitle = {
+    Text = "Darbe·Birinci"
+  },
+  Voice_154129_AwakerVoiceContent = {
+    Text = "Uyu... Önemli olan tek şey uyumak. Uyu. Rüyasız bir uyku dayanılmaz derecede tatlıdır. Elbette rüyaların da tehlikeleri var ama yıldızların arasında bekleyen ölçülemez şeylerle kıyaslandığında, bir rüyanın tehlikelerinden söz etmeye bile değmez. Yeter ki oradayken Seni fark etmesinler."
+  },
+  Voice_154129_AwakerVoiceTitle = {
+    Text = "Aydınlanma: Düşün"
+  },
+  Voice_154129_UnlockDesc = {
+    Text = "Aydınlanma Seviyesi 2’de açılır"
+  },
+  Voice_154130_AwakerVoiceContent = {
+    Text = "Ama neden? Ölümlüler o küçük kafalarının içinde ne saklıyor, Koruyucu? Yorucu oluyorlar, değil mi? Hep kendi bildiklerini yapıyorlar. Sürekli tamamen gereksiz şeyler yapıp sonra da bunlara aşk adını veriyorlar. Onları hiç anlayamıyorum. Sadece bir kutu oyunu oynayacak birine ihtiyaçları olduğunda gelip, oyun bitince de usulca çekip gidemezler mi?"
+  },
+  Voice_154130_AwakerVoiceTitle = {
+    Text = "Afinite·Üçüncü"
+  },
+  Voice_154130_UnlockDesc = {
+    Text = "Afinite Seviye 6’da açılır"
+  },
+  Voice_154132_AwakerVoiceContent = {
+    Text = "Anlıyorsun, değil mi? Bana verdiğin güç sayesinde artık gerçekte ne olduğunu görüyorum. Doğuştan taşımak zorunda olduğun kimlikle tamamen çelişen konumunu anlıyorum. Biz aynı türdeniz."
+  },
+  Voice_154132_AwakerVoiceTitle = {
+    Text = "Aydınlanma: Yükseliş"
+  },
+  Voice_154132_UnlockDesc = {
+    Text = "Aydınlanma Seviyesi 11’de açılır"
+  },
+  Voice_154133_AwakerVoiceContent = {Text = "Defol."},
+  Voice_154133_AwakerVoiceTitle = {
+    Text = "Darbe·Birinci"
+  },
+  Voice_154134_AwakerVoiceContent = {
+    Text = "Şimdi bir cadıyı uyandırdın!"
+  },
+  Voice_154134_AwakerVoiceTitle = {
+    Text = "Özel Beceri: I"
+  },
+  Voice_154135_AwakerVoiceContent = {
+    Text = "Karşılığında ne istersin? Sana f@2e şişelemeyi, gl@3 demlemeyi ve hatta st... Oh. Yakaladın beni. Bu satırı yakın zamanda okuduğum bir romandan aldım. Böyle bir cümleyi yüksek sesle söylemek eğlenceli, değil mi?"
+  },
+  Voice_154135_AwakerVoiceTitle = {
+    Text = "Yükseltme·Üçüncü"
+  },
+  Voice_154136_AwakerVoiceContent = {
+    Text = "Hayal kırıklığı."
+  },
+  Voice_154136_AwakerVoiceTitle = {
+    Text = "Savunma·Birinci"
+  },
+  Voice_154138_AwakerVoiceContent = {
+    Text = "Haaa—aaah. Başka bir şey yoksa, uyumaya geri dönüyorum."
+  },
+  Voice_154138_AwakerVoiceTitle = {
+    Text = "Soruşturma Başarılı"
+  },
+  Voice_154139_AwakerVoiceContent = {
+    Text = "Halkım sana dokunulacak değil!"
+  },
+  Voice_154139_AwakerVoiceTitle = {
+    Text = "Taşkınlık"
+  },
+  Voice_154140_AwakerVoiceContent = {
+    Text = "Tamam, tamam. Kaldır onu. Zaten önemli olduğunda yardım ederdim."
+  },
+  Voice_154140_AwakerVoiceTitle = {
+    Text = "Yükseltme·II"
+  },
+  Voice_154141_AwakerVoiceContent = {
+    Text = "Saçmalık."
+  },
+  Voice_154141_AwakerVoiceTitle = {
+    Text = "Savunma·II"
+  },
+  Voice_154142_AwakerVoiceContent = {
+    Text = "Sana pek çok şey öğretebilirim... Bir şapkadan daha az şey bilmek istemezsin, değil mi?"
+  },
+  Voice_154142_AwakerVoiceTitle = {
+    Text = "Yükseltme·Birinci"
+  },
+  Voice_154143_AwakerVoiceContent = {
+    Text = "Dayanılmaz. Her birinizi kurbağaya çevireceğim!"
+  },
+  Voice_154143_AwakerVoiceTitle = {
+    Text = "Soruşturma Durduruldu"
+  },
+  Voice_154144_AwakerVoiceContent = {
+    Text = "Evet. Gerçekten de şanslıydım. Babamla annem tam da her zaman istediklerine kavuştu: ülkelerine ve onuruna kendilerini adayarak, son ana kadar ülkeyi ayakta tutmak. Halkları, özellikle de çocuklar hayatta kaldı. Yani hayır, hiç pişman olmadım. Yeniden yapma şansım olsa yine aynı seçimi yapardım. Yine de bir dahaki sefere su kaynamaya başlamadan önce acıyı dindirmek için birkaç güzelavrat otu yaprağı daha çiğnemeyi unutmazdım."
+  },
+  Voice_154144_AwakerVoiceTitle = {
+    Text = "Afinite·II"
+  },
+  Voice_154144_UnlockDesc = {
+    Text = "Afinite Seviye 4’te açılır"
+  },
+  Voice_154145_AwakerVoiceContent = {
+    Text = "Gubble, onları zehirle!"
+  },
+  Voice_154145_AwakerVoiceTitle = {
+    Text = "Beceri·Birinci"
+  },
+  Voice_154146_AwakerVoiceContent = {
+    Text = "Teoriyi duydun mu? Bu dünyadaki her şey bir yumurtadan gelmiş. Zamanın, uzayın ve tüm fiziksel kavramların dışında duran bir yumurtadan. Başlangıcıyla sonunun bir çember oluşturduğu bitimsiz bir döngüde. Her şey aynı anda var olabilir, ama yine de her şeyden yalnızca bir tane vardır. \nBen senim. Gubble sensin. Sen benim. Hepimiz Gubble denen bir şapka olabiliriz."
+  },
+  Voice_154146_AwakerVoiceTitle = {
+    Text = "Sohbet: Gubble Hakkında"
+  },
+  Voice_154147_AwakerVoiceContent = {
+    Text = "Annen sana hiç öğretmedi mi? Bir cadıyı asla kışkırtma."
+  },
+  Voice_154147_AwakerVoiceTitle = {
+    Text = "Soruşturma Başlıyor"
+  },
+  Voice_154148_AwakerVoiceContent = {Text = "Argh!"},
+  Voice_154148_AwakerVoiceTitle = {Text = "Darbe·II"},
+  Voice_154149_AwakerVoiceContent = {
+    Text = "Pekâlâ, pekâlâ. Bana öyle bakmayı kes. Evet, ağzımdan çıkanı kulağım duymuyor. Ama beni anlıyorsun, değil mi? Ne de olsa birbirimize çok benziyoruz. Bizim gibiler—gerçekten insan olmayan varlıklar—şu aptal, sevimli insanlar tarafından piyon gibi oynatılıyor, ama yine de onları hayatta tutmak için elimizden geleni yapıyoruz."
+  },
+  Voice_154149_AwakerVoiceTitle = {
+    Text = "Afinite·IV"
+  },
+  Voice_154149_UnlockDesc = {
+    Text = "Afinite Seviye 8’de açılır"
+  },
+  Voice_154150_AwakerVoiceContent = {
+    Text = "Seninle birlikte yıldızların dibine!"
+  },
+  Voice_154150_AwakerVoiceTitle = {
+    Text = "Aşırı Taşkınlık"
+  },
+  Voice_154151_AwakerVoiceContent = {
+    Text = "Çözülme... Son tebaamı korumak için onu kullandım ama krallığımı yıkan da oydu. Yazık. Onların içime akıttığı onca bilginin tek bir sayfasında bile böyle bir şeyi önlemenin yolu yazmıyordu."
+  },
+  Voice_154151_AwakerVoiceTitle = {
+    Text = "Chat: About Dissolution"
+  },
+  Voice_154152_AwakerVoiceContent = {
+    Text = "Hiç düşündün mü... cehalet, insanlıkla Büyük Dehşet arasında hoş ve gerekli bir perde olabilir mi? Ama o perdeyi kaldırmayı seçenler, zalimlik sonunda gelip çattığında, o sevimli, budala yaratıklar için azıcık kıymetli zaman—hayatta kalma şansı—kazandırabilir."
+  },
+  Voice_154152_AwakerVoiceTitle = {
+    Text = "Aydınlanma: Kavrayış"
+  },
+  Voice_154152_UnlockDesc = {
+    Text = "Aydınlanma Seviyesi 7’de açılır"
+  },
+  Voice_154153_AwakerVoiceContent = {
+    Text = "<Italic:*çok yüksek sesli bir küfür*>\nBu... anlatılamayacak kadar berbat.\nBu... kesinlikle harika.\nÖyle olsun, Koruyucu. Kendimizi paramparça edene kadar düşünelim. Kalplerimizi paramparça edene kadar kaygılanalım. Gücümü dilediğin gibi kullan. Bildiğim her şeyi işe koş. Bu anlamsızlığın ortasında, elimizde ne varsa o olmayan birkaç kişi için harcayalım."
+  },
+  Voice_154153_AwakerVoiceTitle = {Text = "Afinite: V"},
+  Voice_154153_UnlockDesc = {
+    Text = "Afinite Seviye 10’da açılır"
+  },
+  Voice_154154_AwakerVoiceContent = {
+    Text = "Burada krallık yok. Tebaa yok. Prenses yok. Yaşasın! Bir de Gümüş iletişim araçlarının, kapıya kadar gelen yemeklerin... ve artık halka açık yerlerde, yaşlı bakanların bir saatlik iç çekişlerine, dillerini şaklatmalarına ve başa sarıp duran nutuklarına katlanmamak için yüzüme kusursuz, sekiz dişli bir gülümsemeyi çivilemek zorunda olmayışımın güzelliğinden hiç söz etmeyelim!"
+  },
+  Voice_154154_AwakerVoiceTitle = {
+    Text = "Sohbet: Mythag Hakkında"
+  },
+  Voice_154155_AwakerVoiceContent = {Text = "Kahrol."},
+  Voice_154155_AwakerVoiceTitle = {Text = "Darbe·II"},
+  Voice_154156_AwakerVoiceContent = {
+    Text = "Direnmek, elindeki o az zamanı boşa harcamaktır."
+  },
+  Voice_154156_AwakerVoiceTitle = {Text = "Beceri·II"},
+  Voice_154157_AwakerVoiceContent = {
+    Text = "Yıldızlar sırlarla dolup taşıyor. Öylesine engin, öylesine dehşet vericiler. Yıldızların karşısında, herhangi bir kişinin didinip durması ve dünyayı anlamaya çalışması neredeyse hiçbir anlam ifade etmiyor."
+  },
+  Voice_154157_AwakerVoiceTitle = {
+    Text = "Aydınlanma: Gözlem"
+  },
+  Voice_154157_UnlockDesc = {
+    Text = "Aydınlanma Seviyesi 1’de açılır"
+  },
+  Voice_154158_AwakerVoiceContent = {
+    Text = "Merak etme. Bundan böyle, bilinmeyenle pek sevdiğin gerçeklik arasında durup kavrayışın ötesindeki güçlere karşı koyarken yalnız olmayacaksın. \nYanında... çok güçlü bir cadı olacak. Çok küçük bir cadı. Ölümlüleri izleyerek aşkın ne olduğunu öğrenmiş bir prenses. Her zaman yanında olacak."
+  },
+  Voice_154158_AwakerVoiceTitle = {
+    Text = "Aydınlanma: Serpilme"
+  },
+  Voice_154158_UnlockDesc = {
+    Text = "Aydınlanma Seviyesi 15’te açılır"
+  },
+  Voice_154159_AwakerVoiceContent = {
+    Text = "Tam uykuya dalacakken beni bir kez daha uyandır, şapkamı seni ısırtırım. Şaka yapmıyorum."
+  },
+  Voice_154159_AwakerVoiceTitle = {
+    Text = "Sohbet: Dokun"
+  },
+  Voice_154160_AwakerVoiceContent = {
+    Text = "Mm...? Yataktan kalkma saati çoktan geldi mi? Nnh—haaa—aaah... Barbarca. Çok uykum var..."
+  },
+  Voice_154160_AwakerVoiceTitle = {Text = "Uyanış"},
+  Voice_154161_AwakerVoiceContent = {
+    Text = "Bir şey öğrenmek ister misin? En eski anılarımda korku hissedemiyordum. Ya da keder. Sevinç veya öfke de. Hiçbir şey.\nİçimde, derinlerde, sadece bir hiçlik vardı. Her şey can sıkıcı geliyordu. Tek istediğim yalnız bırakılmak, daha fazla bilgi toplamak ve canım ne kadar isterse o kadar düşünmekti.\n\nBir kızın bedenine bürünmüş başka bir şey olmam tamamen mümkün. Ama başka şeyler arasında inanılmaz şanslıydım. Babam, annem, erkek ve kız kardeşlerim... Sevgilerini nasıl dipsiz bir kuyuya akıttıklarını hiç umursamadılar. Ve bir şekilde, o kuyu gerçekten de doldu."
+  },
+  Voice_154161_AwakerVoiceTitle = {
+    Text = "Afinite·Birinci"
+  },
+  Voice_154161_UnlockDesc = {
+    Text = "Afinite Seviye 2’de açılır"
+  },
+  Voice_154162_AwakerVoiceContent = {
+    Text = "Bu haşereler hoş karşılanma sınırını çoktan aştı."
+  },
+  Voice_154162_AwakerVoiceTitle = {Text = "Uyanış"},
+  Voice_154163_AwakerVoiceContent = {
+    Text = "Hayır. Ne bir salona ne de bir çay partisine katılacağım. Burası, insanı dehşete düşürecek kadar çok etkinliğe ev sahipliği yapıyor. Beni şeref konuğunun sandalyesine oturtmakta ısrar etmelerinin tek nedeninin prenses sözcüğü olduğundan da şüpheleniyorum. Ben koleksiyonluk bir bebeğim; rafta nasıl durduğumu seviyorlar."
+  },
+  Voice_154163_AwakerVoiceTitle = {
+    Text = "Sohbet: Nefret Ettiklerim"
+  },
+  Voice_154175_AwakerVoiceContent = {
+    Text = "Senin gibi uyumayı seven, üstelik senden önce uyanıp denemek için daha fazla vakti olan bir Uyandırıcı’nın olması gerçekten harika. Bana verdiği o müthiş uyku tavsiyelerinin sayısını düşünmek bile istemiyorum."
+  },
+  Voice_154175_AwakerVoiceTitle = {
+    Text = "Sohbet: Tulu Hakkında"
+  },
+  Voice_154175_UnlockDesc = {
+    Text = "\"Tulu\" Uyandıranı edinince açılır"
+  },
+  Voice_154176_AwakerVoiceContent = {
+    Text = "Ondan özür dilemek için gerçekten bir fırsat kollamalıyım. O sırada iksirin etkisini göstermesinin bu kadar uzun süreceğini düşünmemiştim. En azından hayatta kalabileceğini sanıyordum; belki birkaç kişiyi daha kurtarabilirdi… Ne de olsa böylesine tutkulu ve iyi bir kalbi vardı."
+  },
+  Voice_154176_AwakerVoiceTitle = {
+    Text = "Laf arasında: Ogier: Yeminli hakkında"
+  },
+  Voice_154176_UnlockDesc = {
+    Text = "Uyandırıcı \"Yemin Bozan · Ogier\" elde edildikten sonra açılır"
   },
   Voice_22276_AwakerVoiceContent = {
     Text = "Çabuk, toparlan! Sokaklarda oyalanma."
@@ -3288,7 +3818,7 @@ local Text_Voice = readonly({
     Text = "Soruşturma Başarılı"
   },
   Voice_4924_AwakerVoiceContent = {
-    Text = "Hissediyorum... Kirlilik Kaynağı’nı... Gerçek suretimize bir adım daha... Ahhh, bu dünyayı paramparça edeceğim!"
+    Text = "Bunu hissediyorum... Kirliliğin Kaynağı... Gerçek formumuza bir adım daha yaklaştık... Ahhh, bu dünyayı paramparça edeceğim!"
   },
   Voice_4924_AwakerVoiceTitle = {
     Text = "Aydınlanma: Yükseliş"
@@ -3297,7 +3827,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 11’de açılır"
   },
   Voice_4925_AwakerVoiceContent = {
-    Text = "Biz... hazırız. Lütfen emri ver, Koruyucu."
+    Text = "Biz... hazırız. Emrini ver, Koruyucu."
   },
   Voice_4925_AwakerVoiceTitle = {
     Text = "Aydınlanma: Serpilme"
@@ -3306,7 +3836,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 15’te açılır"
   },
   Voice_4926_AwakerVoiceContent = {
-    Text = "{Male=Efendim,Female=Hanımefendi}, siz gerçekten çok iyisiniz. Ne yazık ki, ben değersiz biri olduğumdan size karşılık verecek hiçbir şeyim yok..."
+    Text = "{Male=Efendim,Female=Hanımefendi}, gerçekten çok naziksiniz. Ne yazık ki, değersiz biri olarak size karşılık verecek hiçbir şeyim yok..."
   },
   Voice_4926_AwakerVoiceTitle = {
     Text = "Aydınlanma: Tefekkür"
@@ -3315,7 +3845,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 3’te açılır"
   },
   Voice_4927_AwakerVoiceContent = {
-    Text = "... Sadece biraz daha, sonra \"onlardan\" tamamen ayrılmış mı olacağım?"
+    Text = "...Biraz daha ileri gidersem, \"onlardan\" tamamen ayrılmış olacak mıyım?"
   },
   Voice_4927_AwakerVoiceTitle = {
     Text = "Aydınlanma: Kavrayış"
@@ -3324,7 +3854,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 7’de açılır"
   },
   Voice_4928_AwakerVoiceContent = {
-    Text = "Ha? Hâlâ hayattayım... Sen... Organlarımı çalmayacak ya da beni deneylerde kullanmayacak mısın, gerçekten?"
+    Text = "Ha? Hâlâ hayattayım... Siz... Gerçekten organlarımı çalmayacak ya da beni deneylerde kullanmayacak mısınız?"
   },
   Voice_4928_AwakerVoiceTitle = {
     Text = "Aydınlanma: Düşün"
@@ -3476,7 +4006,7 @@ local Text_Voice = readonly({
   Voice_4953_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
-  Voice_4954_AwakerVoiceContent = {Text = "Elbette."},
+  Voice_4954_AwakerVoiceContent = {Text = "Evet!"},
   Voice_4954_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
@@ -3501,7 +4031,7 @@ local Text_Voice = readonly({
     Text = "Beceri: II: Mani"
   },
   Voice_4959_AwakerVoiceContent = {
-    Text = "Üzgünüm... Bunun olmasını istememiştim..."
+    Text = "Özür dilerim... Bunun olmasını istemedim..."
   },
   Voice_4959_AwakerVoiceTitle = {
     Text = "Beceri: II: Depresyon"
@@ -3705,7 +4235,7 @@ local Text_Voice = readonly({
   },
   Voice_4989_AwakerVoiceTitle = {Text = "Beceri·II"},
   Voice_4990_AwakerVoiceContent = {
-    Text = "Hmm... Daha sert, daha sert. Evet, işte böyle..."
+    Text = "Hmm... Daha sert, daha sert. Evet, tam böyle..."
   },
   Voice_4990_AwakerVoiceTitle = {
     Text = "Sohbet: Dokun"
@@ -4167,7 +4697,7 @@ local Text_Voice = readonly({
     Text = "Afinite Seviye 2’de açılır"
   },
   Voice_5065_AwakerVoiceContent = {
-    Text = "İlginç… Güç kazandığımda seni parçalara ayırıp balıklara yem edeceğimden korkmuyor musun?"
+    Text = "İlginç... Güce kavuştuğumda seni parça parça edip balıklara yem etmemden korkmuyor musun?"
   },
   Voice_5065_AwakerVoiceTitle = {
     Text = "Yükseltme·Birinci"
@@ -4213,7 +4743,7 @@ local Text_Voice = readonly({
   },
   Voice_5072_AwakerVoiceTitle = {Text = "Uyanış"},
   Voice_5073_AwakerVoiceContent = {
-    Text = "Touch me all you like... These are the scars I earned at the arena, a man's badges of honor!\nİstediğin kadar dokun bana... Bunlar arenada kazandığım yaralar, bir erkeğin onur nişanları!"
+    Text = "İstediğin kadar dokun... Bunlar arenada kazandığım yaralar, bir erkeğin onur madalyaları!"
   },
   Voice_5073_AwakerVoiceTitle = {
     Text = "Sohbet: Dokun"
@@ -4511,7 +5041,7 @@ local Text_Voice = readonly({
   Voice_5097_AwakerVoiceContent = {Text = "(İnleme)"},
   Voice_5097_AwakerVoiceTitle = {Text = "Darbe·II"},
   Voice_5098_AwakerVoiceContent = {
-    Text = "Uyuyan egemenlik kulağıma mırıldanıyor, derin denizin harabeleri gözlerimin önünde durmadan yeniden şekilleniyor... Sayısız rüya sahnesi sonunda gerçeğe mi dönüştü?"
+    Text = "Uyuyan egemen kulağıma fısıldıyor, derin denizin harabeleri gözlerimin önünde durmaksızın yeniden inşa oluyor... Sayısız rüya sahneleri sonunda gerçek mi oldu?"
   },
   Voice_5098_AwakerVoiceTitle = {
     Text = "Aydınlanma: Serpilme"
@@ -4571,7 +5101,7 @@ local Text_Voice = readonly({
     Text = "Yükseltme·II"
   },
   Voice_5107_AwakerVoiceContent = {
-    Text = "Bu bana hiçbir şey hissettirmedi ama... yine de size son derece minnettarım."
+    Text = "Bu bana hiçbir şey hissettirmedi ama... yine de çok minnettarım."
   },
   Voice_5107_AwakerVoiceTitle = {
     Text = "Yükseltme·Üçüncü"
@@ -4626,7 +5156,7 @@ local Text_Voice = readonly({
     Text = "Hıııh—"
   },
   Voice_5118_AwakerVoiceTitle = {Text = "Uyanış"},
-  Voice_5119_AwakerVoiceContent = {Text = "Elbette."},
+  Voice_5119_AwakerVoiceContent = {Text = "İyi."},
   Voice_5119_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
@@ -4716,7 +5246,7 @@ local Text_Voice = readonly({
   },
   Voice_5135_AwakerVoiceTitle = {Text = "Uyanış"},
   Voice_5137_AwakerVoiceContent = {
-    Text = "O... damarlarımda dolaşan siyah, koyu sıvı; tüm acı çığlıklarını susturan nihai güç! \"Ben\" bundan doğdum, imha etmek için doğdum! HAHAHA!"
+    Text = "Bu, damarlarımda dolaşan siyah, yapışkan sıvı; tüm acı çığlıklarını susturan nihai güç! \"Ben\" bundan doğdum, yok etmek için doğdum! HAHAHA!"
   },
   Voice_5137_AwakerVoiceTitle = {
     Text = "Sohbet: Çözünme Hakkında"
@@ -4756,7 +5286,7 @@ local Text_Voice = readonly({
   Voice_5143_AwakerVoiceTitle = {
     Text = "Savunma·Birinci"
   },
-  Voice_5144_AwakerVoiceContent = {Text = "Elbette."},
+  Voice_5144_AwakerVoiceContent = {Text = "İyi."},
   Voice_5144_AwakerVoiceTitle = {
     Text = "Savunma·II"
   },
@@ -4910,13 +5440,13 @@ local Text_Voice = readonly({
   },
   Voice_5171_AwakerVoiceTitle = {Text = "Uyanış"},
   Voice_5172_AwakerVoiceContent = {
-    Text = "Izgara ahtapotu severim, haşlanmış ahtapotu severim, kızarmış ahtapotu severim... Bazıları bunun küfür olduğunu söylüyor. Ha, affedin ama ahtapot fazlasıyla lezzetli, hahahaha!"
+    Text = "Izgara ahtapotu, haşlanmış ahtapotu, kızartılmış ahtapotu severim... Bazıları bunun küfür olduğunu söyler. Ha, özür dilerim, ama ahtapot gerçekten çok lezzetli, hahaha!"
   },
   Voice_5172_AwakerVoiceTitle = {
     Text = "Sohbet: Sevdiğim Şeyler"
   },
   Voice_5173_AwakerVoiceContent = {
-    Text = "Worms. Stars. I am... Uvhash! Kill... let me kill!\nKurtlar. Yıldızlar. Ben... Uvhash’ım! Öldür... bırak öldüreyim!"
+    Text = "Solucanlar. Yıldızlar. Ben... Uvhash'im! Öldür... bırak öldüreyim!"
   },
   Voice_5173_AwakerVoiceTitle = {
     Text = "Aydınlanma: Serpilme"
@@ -4925,7 +5455,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 15’te açılır"
   },
   Voice_5174_AwakerVoiceContent = {
-    Text = "Crimson body, pulsating tentacles, mouthparts constantly opening and closing... Great! I can't wait to tear a throat apart!\nKızıl beden, atan Dokunaçlar, durmadan açılıp kapanan ağız parçaları... Harika! Bir boğazı parçalamak için sabırsızlanıyorum!"
+    Text = "Kızıl bir beden, kıvranan dokunaçlar, sürekli açılıp kapanan ağız parçaları... Harika! Bir boğazı parçalamak için sabırsızlanıyorum!"
   },
   Voice_5174_AwakerVoiceTitle = {
     Text = "Aydınlanma: Yükseliş"
@@ -4934,7 +5464,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 11’de açılır"
   },
   Voice_5175_AwakerVoiceContent = {
-    Text = "Hahaha, that's the feeling! Give me more... double, no, ten times the dose!\nHahaha, işte bu his! Daha ver... iki kat, yok, on kat doz ver!"
+    Text = "Hahaha, işte bu his! Daha fazla ver bana... İki katı, hayır, on katı dozu!"
   },
   Voice_5175_AwakerVoiceTitle = {
     Text = "Aydınlanma: Kavrayış"
@@ -4947,7 +5477,7 @@ local Text_Voice = readonly({
   },
   Voice_5176_AwakerVoiceTitle = {Text = "Uyanış"},
   Voice_5177_AwakerVoiceContent = {
-    Text = "This strange feeling... not bad. Better than that Levantine wizard's nightshade.\nBu tuhaf his... fena değil. O Levanten Büyücü’nün güzelavratotudundan bile iyi."
+    Text = "Bu tuhaf his... fena değil. Şu Levantenli büyücünün gece gölgesi otundan iyi."
   },
   Voice_5177_AwakerVoiceTitle = {
     Text = "Aydınlanma: Düşün"
@@ -4974,7 +5504,7 @@ local Text_Voice = readonly({
     Text = "Afinite Seviye 4’te açılır"
   },
   Voice_5180_AwakerVoiceContent = {
-    Text = "Gözlerinde ışığı görüyorum. O arzuyu, o hırsı... yanıyor. İtiraf et, ölümlü! Biz aynı türdeniz."
+    Text = "Gözlerindeki ışığı görüyorum. O arzu, o hırs... yanıyor. Kabul et, ölümlü! Biz aynı türdeniz."
   },
   Voice_5180_AwakerVoiceTitle = {
     Text = "Afinite·Üçüncü"
@@ -5144,7 +5674,7 @@ local Text_Voice = readonly({
     Text = "Afinite Seviye 10’da açılır"
   },
   Voice_5205_AwakerVoiceContent = {
-    Text = "Ah! İhsanınız için teşekkürler, Karen sadece mütevazı bir hizmetçi..."
+    Text = "Ah! Nazikliğin için teşekkür ederim, Karen sadece mütevazı bir hizmetçi..."
   },
   Voice_5205_AwakerVoiceTitle = {
     Text = "Aydınlanma: Gözlem"
@@ -5374,7 +5904,7 @@ local Text_Voice = readonly({
   },
   Voice_5243_AwakerVoiceTitle = {Text = "Beceri·II"},
   Voice_5244_AwakerVoiceContent = {
-    Text = "Yeniden güneş ışığına bürünmek... Bunun bu kadar hoş, bu kadar sıcak hissettirdiğini bilmiyordum. Gözlerimi yaşlarla dolduruyor."
+    Text = "Yeniden güneş ışığına gömülmenin hissi... Bu kadar hoş, bu kadar sıcak olduğunu bilmiyordum. Gözlerimi yaşartıyor."
   },
   Voice_5244_AwakerVoiceTitle = {
     Text = "Aydınlanma: Yükseliş"
@@ -5383,7 +5913,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 11’de açılır"
   },
   Voice_5245_AwakerVoiceContent = {
-    Text = "Minnetimi ifade etmek için... Acımın derinliklerinde senin için gizli bir sunak inşa edeceğim."
+    Text = "Minnettarlığımı ifade etmek için... Senin için acımın derinliklerinde gizli bir sunak inşa edeceğim."
   },
   Voice_5245_AwakerVoiceTitle = {
     Text = "Aydınlanma: Serpilme"
@@ -5392,7 +5922,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 15’te açılır"
   },
   Voice_5246_AwakerVoiceContent = {
-    Text = "Sevgili kardeşimin etiyle benimki gitgide daha kusursuz biçimde kaynaşıyor..."
+    Text = "Sevgili kardeşimin etiyle benimki daha mükemmel bir biçimde birleşiyor..."
   },
   Voice_5246_AwakerVoiceTitle = {
     Text = "Aydınlanma: Tefekkür"
@@ -5565,7 +6095,7 @@ local Text_Voice = readonly({
     Text = "\"Erica\" Uyandıranı edinince açılır"
   },
   Voice_5272_AwakerVoiceContent = {
-    Text = "Kollar, şu baş belası kollar! Saçlarıma sürekli yapışıyorlar. Kendi ellerimi bile kontrol edemiyorum—ne işe yaramaz bir kadınım ben... Belki de..."
+    Text = "Kollar, şu can sıkıcı kollar! Hep saçıma yapışıyorlar. Kendi ellerimi bile kontrol edemiyorum—ne kadar işe yaramaz bir kadınım... Belki de gitmeliyim..."
   },
   Voice_5272_AwakerVoiceTitle = {
     Text = "Sohbet: Helot’un Kendisi Hakkında"
@@ -5611,7 +6141,7 @@ local Text_Voice = readonly({
     Text = "Afinite Seviye 4’te açılır"
   },
   Voice_5279_AwakerVoiceContent = {
-    Text = "Issız gezegendeki günlerimiz boyunca, o nüfuzlu kişilerin merhameti, kız kardeşimle bana hayatta kalmamız için gereken kaynakları sağladı. Sonunda, gezegenden kaçma fırsatını da verdiler bana, her ne kadar yalnızca bir kişiyle sınırlı olsa da. Onların hepsi benim iyilikçilerim; tıpkı bana kalacak bir yer veren sen, Koruyucu, gibi."
+    Text = "O artık ıssızlaşmış gezegende geçirdiğimiz günlerde, nüfuzlu kişilerin merhameti kız kardeşimle bana hayatta kalmamız için gereken kaynakları sağladı. Sonunda, ölmekte olan gezegenden kaçma fırsatını da verdiler bana, her ne kadar yalnızca bir kişiyle sınırlı olsa da. Onların hepsi benim iyilikseverlerim; tıpkı bana kalacak bir yer veren sen, Koruyucu, gibi."
   },
   Voice_5279_AwakerVoiceTitle = {
     Text = "Afinite·Üçüncü"
@@ -5644,7 +6174,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 2’de açılır"
   },
   Voice_5283_AwakerVoiceContent = {
-    Text = "Bu, göl suyu kadar kadim, \"bize\" ait bir müzik. Efendim, hadi birlikte dans edelim! Sesim \"O\" tarafından alınmadan önce dans edip şarkı söyleyelim..."
+    Text = "Bu, göl suyu kadar eski olan ve \"bize\" ait olan müzik. Efendim, hadi birlikte dans edelim! \"O\" sesimi almadan önce dans edip şarkı söyleyeceğiz..."
   },
   Voice_5283_AwakerVoiceTitle = {
     Text = "Aydınlanma: Yükseliş"
@@ -5653,7 +6183,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 11’de açılır"
   },
   Voice_5284_AwakerVoiceContent = {
-    Text = "Usta! Sesim... sönüyor... Yardım edin..."
+    Text = "Efendim! Sesim... Sönüyor... Yardım edin..."
   },
   Voice_5284_AwakerVoiceTitle = {
     Text = "Aydınlanma: Serpilme"
@@ -5662,7 +6192,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 15’te açılır"
   },
   Voice_5285_AwakerVoiceContent = {
-    Text = "Görüşüm düzeldi... Efendim, yine saçınızı taramayı mı unuttunuz?!"
+    Text = "Görme gücüm arttı... Efendim, saçınızı yine taramayı mı unuttunuz?!"
   },
   Voice_5285_AwakerVoiceTitle = {
     Text = "Aydınlanma: Tefekkür"
@@ -6130,7 +6660,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 11’de açılır"
   },
   Voice_5362_AwakerVoiceContent = {
-    Text = "Merak etmeyin, hepimiz oldukça işe yararız. Ben dikebilirim, temizlik yapabilirim; başka bir ben dövüşte çok iyidir, diğerleri ise..."
+    Text = "Merak etme, hepimiz oldukça işe yararız. Ben dikiş dikebilir ve temizlik yapabilirim, bir başka ben savaşta üstündür, diğerleri ise..."
   },
   Voice_5362_AwakerVoiceTitle = {
     Text = "Sohbet: Koruyucu Hakkında"
@@ -6187,9 +6717,7 @@ local Text_Voice = readonly({
   Voice_5371_AwakerVoiceTitle = {
     Text = "Savunma·Birinci"
   },
-  Voice_5372_AwakerVoiceContent = {
-    Text = "Geri çekil."
-  },
+  Voice_5372_AwakerVoiceContent = {Text = "Geri dur."},
   Voice_5372_AwakerVoiceTitle = {
     Text = "Savunma·II"
   },
@@ -6303,7 +6831,7 @@ local Text_Voice = readonly({
     Text = "Taşkınlık·II"
   },
   Voice_5392_AwakerVoiceContent = {
-    Text = "Uvhash... Bana kardeşimi hatırlatıyor; Karanlık, soğuk ve Uykusuz günlerin Anılarını geri getiriyor."
+    Text = "Uvhash... Bana kardeşimi hatırlatıyor, karanlık, soğuk ve uykusuz günlerin anılarını geri getiriyor."
   },
   Voice_5392_AwakerVoiceTitle = {
     Text = "Sohbet: Uvhash Hakkında"
@@ -6453,7 +6981,9 @@ local Text_Voice = readonly({
   Voice_5414_AwakerVoiceTitle = {
     Text = "Soruşturma Durduruldu"
   },
-  Voice_5415_AwakerVoiceContent = {Text = "Geri dur!"},
+  Voice_5415_AwakerVoiceContent = {
+    Text = "Çekil önümden!"
+  },
   Voice_5415_AwakerVoiceTitle = {Text = "Darbe·II"},
   Voice_5416_AwakerVoiceContent = {Text = "Hıh!"},
   Voice_5416_AwakerVoiceTitle = {
@@ -6465,7 +6995,7 @@ local Text_Voice = readonly({
   Voice_5417_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
-  Voice_5418_AwakerVoiceContent = {Text = "Aptal"},
+  Voice_5418_AwakerVoiceContent = {Text = "Aptal!"},
   Voice_5418_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
@@ -6611,7 +7141,7 @@ local Text_Voice = readonly({
     Text = "Yükseltme·Üçüncü"
   },
   Voice_5441_AwakerVoiceContent = {
-    Text = "Ugh! Her yerde sefalet ve keşmekeş... Ayağımı koyacak düzgün bir yer bile bulamıyorum. Pekâlâ, bana yumuşak sırtını sun, ölümlü."
+    Text = "Of! Her yer pislik ve dağınıklık içinde... Ayağımı koyacak uygun bir yer bulmakta zorlanıyorum. Pekâlâ, yumuşak sırtını bana sun, ölümlü."
   },
   Voice_5441_AwakerVoiceTitle = {Text = "Uyanış"},
   Voice_5442_AwakerVoiceContent = {
@@ -6704,7 +7234,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Yedek Parçalar Hakkında"
   },
   Voice_5454_AwakerVoiceContent = {
-    Text = "İlhamlar sonsuzca akıyor..."
+    Text = "İlhamlar durmaksızın akıyor..."
   },
   Voice_5454_AwakerVoiceTitle = {
     Text = "Yükseltme·Üçüncü"
@@ -6750,13 +7280,13 @@ local Text_Voice = readonly({
     Text = "Aşırı Taşkınlık"
   },
   Voice_54605_AwakerVoiceContent = {
-    Text = "Buyrun, Afiyet Olsun!"
+    Text = "Here's Your Meal!"
   },
   Voice_54605_AwakerVoiceTitle = {
     Text = "Aşırı Taşkınlık"
   },
   Voice_54606_AwakerVoiceContent = {
-    Text = "Buyrun, Afiyet Olsun!"
+    Text = "Here's Your Meal!"
   },
   Voice_54606_AwakerVoiceTitle = {
     Text = "Aşırı Taşkınlık·II"
@@ -7271,7 +7801,7 @@ local Text_Voice = readonly({
     Text = "Soruşturma Durduruldu"
   },
   Voice_5517_AwakerVoiceContent = {
-    Text = "Ah! Saat kaç oldu?! Özür dilerim, Efendim... Böyle yan çizmemeliydim! Ama... öyle yorgunum ki... Ne olurrr?"
+    Text = "Ah! Saat kaç?! Özür dilerim, efendim... Tembellik etmemeliydim! Ama... çok yorgunum... Lütfeeen?"
   },
   Voice_5517_AwakerVoiceTitle = {
     Text = "Sohbet: Dokun"
@@ -7462,7 +7992,7 @@ local Text_Voice = readonly({
   Voice_5548_AwakerVoiceTitle = {
     Text = "Savunma·Birinci"
   },
-  Voice_5549_AwakerVoiceContent = {Text = "Hımpf"},
+  Voice_5549_AwakerVoiceContent = {Text = "Hıh."},
   Voice_5549_AwakerVoiceTitle = {
     Text = "Savunma·II"
   },
@@ -7503,7 +8033,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 1’de açılır"
   },
   Voice_5555_AwakerVoiceContent = {
-    Text = "Can çekişenin kanı kaygan bir sıvıdır. Boynuna hafif bir kesik atman yeter; kan dişlerin arasından akarak sıcak ırmaklara dönüşür, yavaşça karnımı doldurur... Heh. Lezzetli."
+    Text = "Ölmekte olanların kanı kayganımsı bir sıvıdır. Boyna hafif bir kesik yeter, kan dişlerin arasından akar ve yavaşça karnımı dolduran sıcak akıntılara dönüşür... Hehe. Lezzetli."
   },
   Voice_5555_AwakerVoiceTitle = {
     Text = "Sohbet: Kan Hakkında"
@@ -7596,7 +8126,7 @@ local Text_Voice = readonly({
   Voice_5568_UnlockDesc = {
     Text = "Afinite Seviye 10’da açılır"
   },
-  Voice_5569_AwakerVoiceContent = {Text = "Peki."},
+  Voice_5569_AwakerVoiceContent = {Text = "Tamam."},
   Voice_5569_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
@@ -7995,7 +8525,7 @@ local Text_Voice = readonly({
   Voice_5629_UnlockDesc = {
     Text = "Uyanışçı \"Miryam\" elde edildikten sonra açılır"
   },
-  Voice_5630_AwakerVoiceContent = {Text = "Elbette."},
+  Voice_5630_AwakerVoiceContent = {Text = "Evet!"},
   Voice_5630_AwakerVoiceTitle = {
     Text = "Özel Beceri: I"
   },
@@ -8039,7 +8569,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Koruyucu Hakkında - 1"
   },
   Voice_56319_AwakerVoiceContent = {
-    Text = "Açan çiçeklerin güzelliğine, soluşlarının hüznü eşlik eder. Kaç kez ağıt yakarsam yakayım, durup onlar için yas tutmaktan kendimi alamam. Acıdan korkup onları görmezden gelseydim, bu çiçekler ne kadar da üzgün olurdu..."
+    Text = "Açan çiçeklerin güzelliği, solmalarının hüznüyle boy ölçüşür. Ne kadar kederlensem de durup onlar için yas tutmaktan kendimi alamıyorum. Acı korkusuyla onları görmezden gelseydim, bu çiçekler ne kadar da üzülürdü..."
   },
   Voice_56319_AwakerVoiceTitle = {
     Text = "Sohbet: Onun Acısı Hakkında"
@@ -8090,7 +8620,7 @@ local Text_Voice = readonly({
     Text = "Uyanıklaştırıcı \"Nymphaea\" elde edildikten sonra açılır"
   },
   Voice_56325_AwakerVoiceContent = {
-    Text = "Her zaman etrafımda “hayaletlerin” varlığını hissettim; açıklanamaz bir musallat ya da büyülenme gibi, dünyaya dair umudumu emip tüketiyorlar. Ama eğer bu bir hayaletse, süt ve suyun havaya karışıp kaybolmasını nasıl açıklarsın...?"
+    Text = "Her zaman etrafımda \"hayaletlerin\" varlığını hissettim; açıklanamaz bir musallat ya da büyülenme gibi, dünyaya dair umudumu emip tüketiyorlar. Ama eğer bu bir hayaletse, süt ve suyun havaya karışıp kaybolmasını nasıl açıklarsın...?"
   },
   Voice_56325_AwakerVoiceTitle = {
     Text = "Sohbet: Hayaletler Hakkında"
@@ -8156,7 +8686,7 @@ local Text_Voice = readonly({
     Text = "Yetenek: IV"
   },
   Voice_5637_AwakerVoiceContent = {
-    Text = "(Bastırılmış bir tahammül iniltisi)"
+    Text = "(Dikkatli, bastırılmış bir dayanma iniltisi)"
   },
   Voice_5637_AwakerVoiceTitle = {Text = "Darbe·IV"},
   Voice_56386_AwakerVoiceContent = {
@@ -8422,7 +8952,9 @@ local Text_Voice = readonly({
   Voice_5677_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
-  Voice_5678_AwakerVoiceContent = {Text = "Ah..."},
+  Voice_5678_AwakerVoiceContent = {
+    Text = "Acıtıyor..."
+  },
   Voice_5678_AwakerVoiceTitle = {
     Text = "Darbe·Üçüncü"
   },
@@ -8486,7 +9018,7 @@ local Text_Voice = readonly({
     Text = "Savunma·Birinci"
   },
   Voice_5687_AwakerVoiceContent = {
-    Text = "Nefret ettiğim şeyler mi...? Hiç yok. Bir toz zerresinden ya da bir yapraktan nefret eder miydin?"
+    Text = "Nefret ettiğim şeyler mi...? Hiçbiri. Bir toz zerresinden ya da bir yapraktan nefret eder misin?"
   },
   Voice_5687_AwakerVoiceTitle = {
     Text = "Sohbet: Nefret Ettiklerim"
@@ -8524,7 +9056,7 @@ local Text_Voice = readonly({
   },
   Voice_5693_AwakerVoiceTitle = {Text = "Darbe·II"},
   Voice_5694_AwakerVoiceContent = {
-    Text = "(Bastırılmış bir tahammül iniltisi)"
+    Text = "(Dikkatli, bastırılmış bir dayanma iniltisi)"
   },
   Voice_5694_AwakerVoiceTitle = {
     Text = "Darbe·Üçüncü"
@@ -8555,7 +9087,7 @@ local Text_Voice = readonly({
     Text = "\"Winkle\" Uyandıranı edinince açılır"
   },
   Voice_5699_AwakerVoiceContent = {
-    Text = "Ben hep yıkımın varışını bekledim, hiç “direnç” göstermeyi düşünmedim... Sığ ruhumun uçurumu aşmasına yardım eder misin? Kıl payı hayatta kaldığım bir dünyada bile bana hâlâ kurtuluş bahşediyorsun..."
+    Text = "Ben hep yıkımın varışını bekledim, hiç \"direnç\" göstermeyi düşünmedim... Sığ ruhumun uçurumu aşmasına yardım eder misin? Kıl payı hayatta kaldığım bir dünyada bile bana hâlâ kurtuluş bahşediyorsun..."
   },
   Voice_5699_AwakerVoiceTitle = {Text = "Afinite: V"},
   Voice_5699_UnlockDesc = {
@@ -8748,7 +9280,9 @@ local Text_Voice = readonly({
     Text = "(Bastırılmış bir acı iniltisi)"
   },
   Voice_5732_AwakerVoiceTitle = {Text = "Darbe·II"},
-  Voice_5733_AwakerVoiceContent = {Text = "Ah..."},
+  Voice_5733_AwakerVoiceContent = {
+    Text = "Acıtıyor..."
+  },
   Voice_5733_AwakerVoiceTitle = {Text = "Darbe·IV"},
   Voice_5734_AwakerVoiceContent = {
     Text = "Benimle birlikte batmak ister misin?"
@@ -8863,7 +9397,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 2’de açılır"
   },
   Voice_5755_AwakerVoiceContent = {
-    Text = "Sen benim sevgili uşağımsın. Sen buna arkadaş, ortak, yoldaş diyorsun... Nasıl adlandırırsan adlandır."
+    Text = "Sen benim sevgili hizmetkârımsın. Bunu dost, ortak, yoldaş diye adlandırdığını biliyorum... İstediğin gibi adlandır."
   },
   Voice_5755_AwakerVoiceTitle = {
     Text = "Sohbet: Koruyucu Hakkında"
@@ -8929,7 +9463,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Nefret Ettiklerim"
   },
   Voice_5764_AwakerVoiceContent = {
-    Text = "Hmm? Neden herkes suskun? Karen sessizlikten nefret eder. Size bir hikâye anlatayım. Evvel zaman içinde, kalbur saman içinde, bir dağ varmış..."
+    Text = "Hm? Neden herkes sessiz? Karen sessizliği sevmez. Sana bir hikâye anlatayım. Bir zamanlar, bir dağ varmış..."
   },
   Voice_5764_AwakerVoiceTitle = {
     Text = "Sohbet: Nefret Ettiklerim"
@@ -9011,7 +9545,7 @@ local Text_Voice = readonly({
     Text = "Darbe·Birinci"
   },
   Voice_5780_AwakerVoiceContent = {
-    Text = "Bana bırak."
+    Text = "Bunu senin için saklayacağım."
   },
   Voice_5780_AwakerVoiceTitle = {Text = "Beceri·II"},
   Voice_57818_AwakerVoiceContent = {
@@ -9027,7 +9561,7 @@ local Text_Voice = readonly({
     Text = "Aşırı Taşkınlık·II"
   },
   Voice_5781_AwakerVoiceContent = {
-    Text = "Bana bırak."
+    Text = "Bunu senin için saklayacağım."
   },
   Voice_5781_AwakerVoiceTitle = {
     Text = "Yetenek: IV"
@@ -9161,7 +9695,9 @@ local Text_Voice = readonly({
   Voice_57839_AwakerVoiceTitle = {
     Text = "Aşırı Taşkınlık"
   },
-  Voice_5783_AwakerVoiceContent = {Text = "Geri dur!"},
+  Voice_5783_AwakerVoiceContent = {
+    Text = "Çekil önümden!"
+  },
   Voice_5783_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
@@ -9345,13 +9881,13 @@ local Text_Voice = readonly({
     Text = "Sohbet: Nefret Ettiklerim"
   },
   Voice_5802_AwakerVoiceContent = {
-    Text = "Din adamlarıyla aram pek iyi değildir. Sıkıcı ve katıdırlar, kemerlerini de sevgili “Tanrı”larına vermişler. Ne yazık, Bay Salvador ne de güzel kokuyor..."
+    Text = "Din adamlarıyla aram pek iyi değildir. Sıkıcı ve katıdırlar, kemerlerini de sevgili \"Tanrı\" larına vermişler. Ne yazık, Bay Salvador ne de güzel kokuyor..."
   },
   Voice_5802_AwakerVoiceTitle = {
     Text = "Sohbet: Salvador Hakkında"
   },
   Voice_5802_UnlockDesc = {
-    Text = "Uyanışçı \"Salvador\" elde edildikten sonra açılır"
+    Text = "Uyanışçı \"Salvador\" edinildiğinde açılır"
   },
   Voice_5803_AwakerVoiceContent = {
     Text = "Savaş’ın verdiği heyecan her şeyden üstün—kazanmak bile yanına yaklaşamaz."
@@ -9502,7 +10038,7 @@ local Text_Voice = readonly({
     Text = "Taşkınlık"
   },
   Voice_5825_AwakerVoiceContent = {
-    Text = "Buyrun, Afiyet Olsun!"
+    Text = "Here's Your Meal!"
   },
   Voice_5825_AwakerVoiceTitle = {
     Text = "Taşkınlık·II"
@@ -9575,14 +10111,12 @@ local Text_Voice = readonly({
   Voice_5836_UnlockDesc = {
     Text = "Aydınlanma Seviyesi 1’de açılır"
   },
-  Voice_5837_AwakerVoiceContent = {
-    Text = "Geri çekil."
-  },
+  Voice_5837_AwakerVoiceContent = {Text = "Geri dur."},
   Voice_5837_AwakerVoiceTitle = {
     Text = "Savunma·II"
   },
   Voice_5838_AwakerVoiceContent = {
-    Text = "Çekil önümden."
+    Text = "Çekil kenara."
   },
   Voice_5838_AwakerVoiceTitle = {
     Text = "Savunma·Birinci"
@@ -9604,7 +10138,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Sevdiğim Şeyler"
   },
   Voice_5842_AwakerVoiceContent = {
-    Text = "Sürgün edilip denizde başıboş bırakılmanın tadı… Bir kez yaşamak yeter de artar."
+    Text = "Sürgün edilmenin ve denizde sürüklenmenin tadı... Bir kez yeter de artar bile."
   },
   Voice_5842_AwakerVoiceTitle = {
     Text = "Soruşturma Durduruldu"
@@ -10046,7 +10580,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Salvador Hakkında"
   },
   Voice_5920_UnlockDesc = {
-    Text = "Uyanışçı \"Salvador\" elde edildikten sonra açılır"
+    Text = "Uyanışçı \"Salvador\" edinildiğinde açılır"
   },
   Voice_5921_AwakerVoiceContent = {
     Text = "Londinium'un lağımlarında her şeyi bulabilirsin: somon, sabun, yarısı içilmiş viski... Bunu nereden biliyorum mu diye soruyorsun? Bir keresinde kardeşimin cesedini orada sekiz kilometre boyunca sürükledim..."
@@ -10489,7 +11023,7 @@ local Text_Voice = readonly({
     Text = "Beceri·Birinci"
   },
   Voice_5991_AwakerVoiceContent = {
-    Text = "Pandia... O varlığa hâkim dişi mi diyor? Haha... İzin ver, biraz eğleneyim. İnsanlar hâlâ fazla yufka yürekli; yaptıkları her şey çocuk oyuncağı gibi duruyor."
+    Text = "Pandia... Bunun hâkimelik olduğunu mu sanıyor? Haha... Bir an eğlenmeme izin ver. İnsanlar hâlâ fazla yumuşak kalpli; yaptıkları her şey sadece çocuk oyunu gibi görünüyor."
   },
   Voice_5991_AwakerVoiceTitle = {
     Text = "Sohbet: Pandia Hakkında"
@@ -10526,7 +11060,7 @@ local Text_Voice = readonly({
     Text = "Darbe·Birinci"
   },
   Voice_5998_AwakerVoiceContent = {
-    Text = "Bana yalnızca biraz taş, iki keski ve güneşe bakan üç iris çiçeği gerek... senin için her şeyi yaratabilirim."
+    Text = "Sadece biraz taş, iki keski ve güneşe bakan üç iris yeter... ve senin için her şeyi yapabilirim."
   },
   Voice_5998_AwakerVoiceTitle = {
     Text = "Aydınlanma: Tefekkür"
@@ -10542,7 +11076,7 @@ local Text_Voice = readonly({
     Text = "Hepsi bu mu?"
   },
   Voice_6000_AwakerVoiceTitle = {Text = "Darbe·II"},
-  Voice_6001_AwakerVoiceContent = {Text = "Elbette."},
+  Voice_6001_AwakerVoiceContent = {Text = "İyi."},
   Voice_6001_AwakerVoiceTitle = {Text = "Darbe·IV"},
   Voice_6002_AwakerVoiceContent = {
     Text = "Bu anlamsız çırpınış..."
@@ -10603,7 +11137,7 @@ local Text_Voice = readonly({
   Voice_6012_AwakerVoiceTitle = {
     Text = "Savunma·Birinci"
   },
-  Voice_6013_AwakerVoiceContent = {Text = "Hımpf"},
+  Voice_6013_AwakerVoiceContent = {Text = "Hıh."},
   Voice_6013_AwakerVoiceTitle = {
     Text = "Savunma·II"
   },
@@ -10649,7 +11183,7 @@ local Text_Voice = readonly({
     Text = "Soruşturma Durduruldu"
   },
   Voice_6022_AwakerVoiceContent = {
-    Text = "Bu kasların önünde titreyin... Başınızı koparmaya her zaman hazırlar."
+    Text = "Bu kaslarımın önünde titre... Kafanı koparmaya her zaman hazırlar."
   },
   Voice_6022_AwakerVoiceTitle = {
     Text = "Sohbet: Dokun"
@@ -10720,7 +11254,7 @@ local Text_Voice = readonly({
     Text = "Darbe·Birinci"
   },
   Voice_6033_AwakerVoiceContent = {
-    Text = "Tamamen büyüleyici... Rastgele söylediğin bir söz, aylardır beni rahatsız eden yaratıcı bir sorunu çözdü."
+    Text = "Harika... Söylediğin bir laf, aylardır beni uğraştıran bir yaratıcı sorunu çözdü."
   },
   Voice_6033_AwakerVoiceTitle = {
     Text = "Aydınlanma: Gözlem"
@@ -11177,7 +11711,7 @@ local Text_Voice = readonly({
   },
   Voice_60985_AwakerVoiceTitle = {Text = "Uyanış"},
   Voice_60986_AwakerVoiceContent = {
-    Text = "Bir zamanlar, müziği neredeyse içgüdüsel olarak kavrayan biriyle tanışmıştım. Bu kişinin yarattığı konçertolar ve senfoniler unutulmazdı.\nGerçek bir dâhiydi."
+    Text = "Bir zamanlar müziğe neredeyse içgüdüsel bir anlayışa sahip biriyle tanışmıştım. Bu kişinin yarattığı konçertolar ve senfoniler unutulmazdı.\nGerçek bir dahi."
   },
   Voice_60986_AwakerVoiceTitle = {
     Text = "Sohbet: Arkadaşı Hakkında"
@@ -11218,13 +11752,13 @@ local Text_Voice = readonly({
   Voice_60991_UnlockDesc = {
     Text = "Aydınlanma Seviyesi 11’de açılır"
   },
-  Voice_60992_AwakerVoiceContent = {Text = "Hımm."},
+  Voice_60992_AwakerVoiceContent = {Text = "Ugh."},
   Voice_60992_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
   Voice_60993_AwakerVoiceContent = {Text = "Kaba."},
   Voice_60993_AwakerVoiceTitle = {Text = "Darbe·II"},
-  Voice_60994_AwakerVoiceContent = {Text = "Hımm."},
+  Voice_60994_AwakerVoiceContent = {Text = "Ugh."},
   Voice_60994_AwakerVoiceTitle = {
     Text = "Darbe·Üçüncü"
   },
@@ -11268,7 +11802,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Dokun"
   },
   Voice_61000_AwakerVoiceContent = {
-    Text = "Bir zamanlar övülmüştüm, ama... bu gerçek Yetenek değildi.\nEserlerim, benden öncekilerin basit taklitleriydi."
+    Text = "Bir zamanlar övüldüm, ama... bu gerçek bir yetenek değildi.\nEserlerim yalnızca öncüllerimin taklitleriydi."
   },
   Voice_61000_AwakerVoiceTitle = {
     Text = "Sohbet: Onun Eserleri Hakkında"
@@ -11293,7 +11827,7 @@ local Text_Voice = readonly({
   },
   Voice_61003_AwakerVoiceTitle = {Text = "Uyanış"},
   Voice_61004_AwakerVoiceContent = {
-    Text = "Yeşil dansçı, saray kumpanyasının başrolüne yaraşır bir zarafete sahipti.\nFırsat verilse, gerçekten Ortak Yaratım yapmayı umardım."
+    Text = "Yeşil dansçı, bir saray topluluğunun baş dansçısı olmaya layık bir zarafete sahipti.\nFırsat verilse, gerçekten birlikte çalışmayı çok isterdim."
   },
   Voice_61004_AwakerVoiceTitle = {
     Text = "Sohbet: Liz Hakkında"
@@ -11408,7 +11942,7 @@ local Text_Voice = readonly({
     Text = "Afinite Seviye 10’da açılır"
   },
   Voice_61021_AwakerVoiceContent = {
-    Text = "Kendimi kelimelerden çok müzikle ifade etmeyi tercih ederim. Ama seninle iletişim kurmak, sayısız kez prova edilmiş bir orkestrayı yönetmek gibi—akıcı ve sık sık hoş sürprizlerle dolu.\nHem müzikte hem bende senin için özel bir yer var."
+    Text = "Kendimi kelimelerle değil müzikle ifade etmeyi tercih ederim. Ama seninle iletişim kurmak, sayısız kez prova edilmiş bir orkestrayı yönetmek gibi—akıcı ve çoğu zaman hoş sürprizlerle dolu.\nHem müzik hem de ben için özel bir yerin var."
   },
   Voice_61021_AwakerVoiceTitle = {
     Text = "Afinite·IV"
@@ -11417,7 +11951,7 @@ local Text_Voice = readonly({
     Text = "Afinite Seviye 8’de açılır"
   },
   Voice_61022_AwakerVoiceContent = {
-    Text = "Bir senfonide çalgılar arasındaki uyum hayati önem taşır; her bölümün sahneye giriş ve çıkışı, müziğe bambaşka bir deneyim kazandırır.\nDemek istediğim şu: Eğer Uyandıranları komuta etmek bir icraysa, sen bunu iyi yapıyorsun."
+    Text = "Bir senfonide enstrümanlar arasındaki uyum çok önemlidir; her bölümün nasıl girip çıktığı müziğe farklı bir deneyim katar.\nDemek istediğim, Uyandırıcıları yönetmek bir performanssa, sen bunu iyi yapıyorsun."
   },
   Voice_61022_AwakerVoiceTitle = {
     Text = "Afinite·Üçüncü"
@@ -11595,7 +12129,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 1’de açılır"
   },
   Voice_6124_AwakerVoiceContent = {
-    Text = "Hmm... Masajda gitgide ustalaşıyorsun. Baskıyı güzel uyguluyorsun~"
+    Text = "Hmm... Masaj yapmakta giderek ustalaşıyorsun. Baskıyı güzel ayarlıyorsun~"
   },
   Voice_6124_AwakerVoiceTitle = {
     Text = "Sohbet: Dokun"
@@ -11643,7 +12177,7 @@ local Text_Voice = readonly({
     Text = "Afinite Seviye 10’da açılır"
   },
   Voice_6132_AwakerVoiceContent = {
-    Text = "Eskiden her gün gece yarısına kadar çalışırdım—iplik eğirmek, yıkamak, temizlemek, çocuk bakmak, hatta çöp toplamak... Para kazanmak için her şeyi yapardım. O zamanlar yaşamak sadece hayatta kalmaktı. Şimdi ise taze yiyeceklerimiz, sıcak yatağımız ve senin gibi iyi kalpli bir efendimiz var... Hayallerimin bile ötesinde."
+    Text = "Her gün gece yarısına kadar çalışırdım—eğirmek, yıkamak, temizlemek, çocuk bakmak, hatta çöp toplamak... Para kazanmak için her şeyi yapardım. O zamanlar yaşamak sadece hayatta kalmaktan ibaretti. Şimdi ise taze yiyeceğimiz, sıcak yatağımız ve senin gibi nazik bir efendimiz var... Bu, en çılgın hayallerimin ötesinde."
   },
   Voice_6132_AwakerVoiceTitle = {
     Text = "Afinite·IV"
@@ -11670,7 +12204,7 @@ local Text_Voice = readonly({
     Text = "Afinite Seviye 4’te açılır"
   },
   Voice_6135_AwakerVoiceContent = {
-    Text = "Şu an kendimi harika hissediyorum. Ne? Aklımın başka bir şey tarafından ele geçirildiğini mi söylüyorsun? O-olamaz... uh..."
+    Text = "Şu an kendimi harika hissediyorum. Ne? Zihnimin başka bir şey tarafından ele geçirildiğini mi söylüyorsun? Y-yok artık... şey..."
   },
   Voice_6135_AwakerVoiceTitle = {
     Text = "Afinite·Birinci"
@@ -11784,7 +12318,7 @@ local Text_Voice = readonly({
     Text = "Taşkınlık"
   },
   Voice_6154_AwakerVoiceContent = {
-    Text = "Hıh, saygısız mahlûk."
+    Text = "Hıh. Küstah hödükler."
   },
   Voice_6154_AwakerVoiceTitle = {
     Text = "Soruşturma Başlıyor"
@@ -11914,7 +12448,7 @@ local Text_Voice = readonly({
     Text = "Darbe·Birinci"
   },
   Voice_6174_AwakerVoiceContent = {
-    Text = "Ugh! Sıcaklığın mercan için biraz fazla yüksek. Ama... sıcak ve yoğun. Hoşuma gidiyor."
+    Text = "Uf! Mercan için sıcaklığın biraz fazla yüksek. Ama... sıcak ve yoğun. Hoşuma gidiyor."
   },
   Voice_6174_AwakerVoiceTitle = {
     Text = "Sohbet: Dokun"
@@ -12051,7 +12585,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Koruyucu Hakkında"
   },
   Voice_6200_AwakerVoiceContent = {
-    Text = "Şu anda gerçekten, gerçekten heyecanlıyım... Hâlâ yaşamak istiyorsan, benden uzak dursan iyi olur."
+    Text = "Şu an gerçekten, gerçekten heyecanlıyım... Hâlâ yaşamak istiyorsan, benden uzak dur."
   },
   Voice_6200_AwakerVoiceTitle = {
     Text = "Yükseltme·II"
@@ -12183,7 +12717,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 11’de açılır"
   },
   Voice_6220_AwakerVoiceContent = {
-    Text = "Gördüm... Kuyunun karanlığından tırmanarak yükseliyordu; etten yumurtasının üzerinde sayısız göz belirdi. Bana dikildiler, beni çağırdılar... Labirent Tanrısı!"
+    Text = "Gördüm... Kuyunun karanlığından tırmanıyordu; etten yumurtasının üzerinde sayısız göz belirdi. Bana baktılar, beni çağırdılar... Labirent Tanrısı!"
   },
   Voice_6220_AwakerVoiceTitle = {
     Text = "Aydınlanma: Serpilme"
@@ -12313,7 +12847,7 @@ local Text_Voice = readonly({
     Text = "Beceri·Birinci"
   },
   Voice_6242_AwakerVoiceContent = {
-    Text = "Gülümsemeler ve görgü kuralları bir katman zırh görevi görür; başkalarıyla arama mesafe koymama ve sıkıcı rahatsızlıklardan kaçınmama yardım eder. Gerçek benliğime gelince... onu sana göstermekte sakınca görmüyorum."
+    Text = "Gülümsemeler ve görgü kuralları bir zırh tabakası görevi görür, başkalarından uzak durmama ve sıkıcı rahatsızlıklardan kaçınmama yardımcı olur. Gelelim gerçek benliğime... Onu sana göstermekte bir sakınca görmem."
   },
   Voice_6242_AwakerVoiceTitle = {
     Text = "Afinite·IV"
@@ -12322,7 +12856,7 @@ local Text_Voice = readonly({
     Text = "Afinite Seviye 8’de açılır"
   },
   Voice_6243_AwakerVoiceContent = {
-    Text = "Düşüncelerim beyaz kireçtaşı gibi birikir ve güzel mercanlara dönüşerek yıkanır. Benimle birleşir, kalp atışımla birlikte nabız gibi atar... Dinler misin?"
+    Text = "Düşüncelerim beyaz kireç taşı gibi birikir ve güzel mercanlara dönüşerek yıkanır. Bana karışırlar, kalp atışımla birlikte nabız atarlar... Dinler misin?"
   },
   Voice_6243_AwakerVoiceTitle = {Text = "Afinite: V"},
   Voice_6243_UnlockDesc = {
@@ -12487,7 +13021,7 @@ local Text_Voice = readonly({
     Text = "Soruşturma Başarılı"
   },
   Voice_6274_AwakerVoiceContent = {
-    Text = "Gecekondu mahallelerinden bir hırsız gelmiş, yanında da şişko bir sıçan getirmiş, duydum? Hehehe... Efendim için bu belayı nasıl ortadan kaldırdığımı izleyin!"
+    Text = "Gecekondu mahallesinden bir hırsızın, yanında şişman bir fareyle ortaya çıktığını duydum? Hehehe... Efendim için bu belayı ortadan kaldırmamı izle!"
   },
   Voice_6274_AwakerVoiceTitle = {
     Text = "Sohbet: Jenkin Hakkında"
@@ -12641,7 +13175,7 @@ local Text_Voice = readonly({
   },
   Voice_6296_AwakerVoiceTitle = {Text = "Uyanış"},
   Voice_6297_AwakerVoiceContent = {
-    Text = "Her ne kadar pasifist olsam da, “onlar” belli ki öyle düşünmüyor..."
+    Text = "Her ne kadar pasifist olsam da, \"onlar\" belli ki öyle düşünmüyor..."
   },
   Voice_6297_AwakerVoiceTitle = {
     Text = "Soruşturma Başlıyor"
@@ -12650,7 +13184,9 @@ local Text_Voice = readonly({
   Voice_6298_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
-  Voice_6299_AwakerVoiceContent = {Text = "Geri dur!"},
+  Voice_6299_AwakerVoiceContent = {
+    Text = "Çekil önümden!"
+  },
   Voice_6299_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
@@ -12696,7 +13232,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Salvador Hakkında"
   },
   Voice_6306_UnlockDesc = {
-    Text = "Uyanışçı \"Salvador\" elde edildikten sonra açılır"
+    Text = "Uyanışçı \"Salvador\" edinildiğinde açılır"
   },
   Voice_6307_AwakerVoiceContent = {
     Text = "Zaman sınırlı. Harekete geçelim."
@@ -12815,7 +13351,7 @@ local Text_Voice = readonly({
   },
   Voice_6328_AwakerVoiceTitle = {Text = "Beceri·II"},
   Voice_6329_AwakerVoiceContent = {
-    Text = "Hiç damarlarınıza zorla D-balçık basıldığını hissettiniz mi? Siyah sümüksü şey kalbinizin etrafına engerek gibi dolanır ve sonra... pat! Bedeniniz sıcak, pütürlü bir bulamaca dönüşerek infilak eder. İğrenç, ama etkili."
+    Text = "Damarlarına hiç D-balçık zorla enjekte edildi mi? Siyah bulamaç bir engerek gibi kalbinin etrafına dolanır, sonra... patlar! Bedenin sıcak, lapa gibi bir yığına dönüşür. İğrenç, ama etkili."
   },
   Voice_6329_AwakerVoiceTitle = {
     Text = "Sohbet: Çözünme Hakkında"
@@ -12848,7 +13384,7 @@ local Text_Voice = readonly({
     Text = "Soruşturma Başlıyor"
   },
   Voice_6334_AwakerVoiceContent = {
-    Text = "Göz altı halkaların daha da koyulaşıyor... Neden kendini böyle zorluyorsun? Benim gibi olmalı, tembelliğin keyfine varmayı öğrenmelisin."
+    Text = "Göz altların giderek kötüleşiyor... Neden kendini bu kadar yoruyorsun? Benim gibi olup boş vakitlerinin keyfini çıkarmayı öğrenmelisin."
   },
   Voice_6334_AwakerVoiceTitle = {
     Text = "Aydınlanma: Düşün"
@@ -12866,7 +13402,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 1’de açılır"
   },
   Voice_6336_AwakerVoiceContent = {
-    Text = "Güzel... Asıl formuma biraz daha yaklaşıyorum."
+    Text = "İyi... Orijinal formuma giderek yaklaşıyorum."
   },
   Voice_6336_AwakerVoiceTitle = {
     Text = "Aydınlanma: Yükseliş"
@@ -12875,7 +13411,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 11’de açılır"
   },
   Voice_6337_AwakerVoiceContent = {
-    Text = "Bu, \"Yeşil Çürüme\" ye karşı koyma Gücü... Yasak olana dokundun. Bana gelince, seni bir daha asla bırakmayacağım."
+    Text = "Bu, \"Yeşil Bozulma\"ya karşı koyma gücü... Yasak olan bir şeye dokundun. Bana gelince, seni bir daha asla bırakmayacağım."
   },
   Voice_6337_AwakerVoiceTitle = {
     Text = "Aydınlanma: Serpilme"
@@ -12884,7 +13420,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 15’te açılır"
   },
   Voice_6338_AwakerVoiceContent = {
-    Text = "Şşş... Vadinin sabah kızıllığı—bunu ilk kez görüyorsun, değil mi? Bunu, sadakatinin mükâfatı say."
+    Text = "Şşt... Vadinin sabah ışıltısı—bunu ilk kez görüyor olmalısın, değil mi? Sadakatinin ödülü olarak kabul et."
   },
   Voice_6338_AwakerVoiceTitle = {
     Text = "Aydınlanma: Tefekkür"
@@ -13137,7 +13673,7 @@ local Text_Voice = readonly({
     Text = "Yükseltme·Üçüncü"
   },
   Voice_6373_AwakerVoiceContent = {
-    Text = "Kazandık. Mutlu musun? “Mutlu” olmak nasıl bir his?"
+    Text = "Kazandık. Mutlu musun? \"Mutlu\" olmak nasıl bir his?"
   },
   Voice_6373_AwakerVoiceTitle = {
     Text = "Soruşturma Başarılı"
@@ -13510,7 +14046,9 @@ local Text_Voice = readonly({
   Voice_6432_AwakerVoiceTitle = {
     Text = "Sohbet: Çözünme Hakkında"
   },
-  Voice_6433_AwakerVoiceContent = {Text = "Hadi ama."},
+  Voice_6433_AwakerVoiceContent = {
+    Text = "Haydi, gel artık."
+  },
   Voice_6433_AwakerVoiceTitle = {
     Text = "Savunma·Birinci"
   },
@@ -13540,7 +14078,7 @@ local Text_Voice = readonly({
     Text = "Afinite Seviye 6’da açılır"
   },
   Voice_6438_AwakerVoiceContent = {
-    Text = "Sana bir sır vereyim... Aslında kandan nefret ederim. Renginden, tadından tiksiniyorum. Ama onsuz yaşayamıyorum... Kanı yutuyorum, sonra hepsini kusuyorum... Ah, kendimden ne kadar nefret ediyorum."
+    Text = "Bir sır vereyim... Aslında kandan tiksiniyorum. Rengini, tadını sevmiyorum. Ama onsuz yaşayamıyorum... Kanı yutuyorum, sonra hepsini kusuyorum... Ah, kendimden ne kadar nefret ediyorum."
   },
   Voice_6438_AwakerVoiceTitle = {
     Text = "Afinite·II"
@@ -13779,7 +14317,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Sevdiğim Şeyler"
   },
   Voice_6470_AwakerVoiceContent = {
-    Text = "Pickman’la birlikte büyüleyici bazı yerleştirme işleri üzerinde çalışıyoruz; görsel ilkelciliği yapıbozuma uğratarak soyut temsilciliğin yeniden inşasını araştırıyoruz... Ha? Aurita neden bayıldı ki?"
+    Text = "Pickman ve ben büyüleyici bir enstalasyon sanatı üzerinde çalışıyoruz; görsel ilkelliği yapısöküme uğratarak soyut temsiliyetçiliğin yeniden inşasını araştırıyoruz... Hmm, Aurita neden bayıldı?"
   },
   Voice_6470_AwakerVoiceTitle = {
     Text = "Sohbet: Aurita Hakkında"
@@ -13883,7 +14421,9 @@ local Text_Voice = readonly({
   Voice_6483_AwakerVoiceTitle = {
     Text = "Vuruş: Depresyon: I"
   },
-  Voice_6484_AwakerVoiceContent = {Text = "Ah..."},
+  Voice_6484_AwakerVoiceContent = {
+    Text = "Acıtıyor..."
+  },
   Voice_6484_AwakerVoiceTitle = {
     Text = "Darbe: Depresyon·II"
   },
@@ -13897,7 +14437,9 @@ local Text_Voice = readonly({
     Text = "İlahi Cezalandırma!"
   },
   Voice_6486_AwakerVoiceTitle = {Text = "Beceri·II"},
-  Voice_6487_AwakerVoiceContent = {Text = "Sıkıcı."},
+  Voice_6487_AwakerVoiceContent = {
+    Text = "Usandırıcı."
+  },
   Voice_6487_AwakerVoiceTitle = {
     Text = "Savunma·II"
   },
@@ -14027,7 +14569,7 @@ local Text_Voice = readonly({
   Voice_6512_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
-  Voice_6513_AwakerVoiceContent = {Text = "Hmm...!"},
+  Voice_6513_AwakerVoiceContent = {Text = "Hngh...!"},
   Voice_6513_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
@@ -14090,7 +14632,7 @@ local Text_Voice = readonly({
     Text = "Soruşturma Başarılı"
   },
   Voice_6525_AwakerVoiceContent = {
-    Text = "Amaçsızca dolaşmaktan hoşlanırım. Bataklıklar, mezarlıklar, revirler, terk edilmiş kaleler... Bu yerlerde daima beklenmedik hazlar bulurum."
+    Text = "Amaçsızca dolaşmayı severim. Bataklıklar, mezarlıklar, hastaneler, terk edilmiş kaleler... Bu yerlerde her zaman beklenmedik zevkler bulurum."
   },
   Voice_6525_AwakerVoiceTitle = {
     Text = "Sohbet: Sevdiğim Şeyler"
@@ -14138,7 +14680,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 1’de açılır"
   },
   Voice_6532_AwakerVoiceContent = {
-    Text = "Pekâlâ… Ehliyetli insanları ayırt etme konusunda keskin bir göze sahipsin."
+    Text = "Pekâlâ... Yetenekli insanları fark etmekte gözün keskin."
   },
   Voice_6532_AwakerVoiceTitle = {
     Text = "Aydınlanma: Gözlem"
@@ -14147,7 +14689,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 1’de açılır"
   },
   Voice_6533_AwakerVoiceContent = {
-    Text = "Memleketim çok güzel! Bir gölün içindeki taş bir şehir. Her dolunayda, alevlerin içinde sessizce dans ederiz, ibadet ederiz... Açıkçası, bu okula ilk geldiğimde her gece evimi özler, yatakta ağlardım. Ama şimdi yeni bir evim ve ailem var. Her şey daha iyiye gidiyor!"
+    Text = "Memleketim çok güzel! Bir gölün içinde taş bir şehir. Her dolunayda, alevlerin içinde sessizce dans edip tapınıyoruz... Açıkçası, bu okula ilk geldiğimde her gece evimi özleyip yatakta ağladım. Ama şimdi yeni bir evim ve ailem var. Her şey daha iyiye gidiyor!"
   },
   Voice_6533_AwakerVoiceTitle = {Text = "Afinite: V"},
   Voice_6533_UnlockDesc = {
@@ -14180,7 +14722,7 @@ local Text_Voice = readonly({
     Text = "Darbe·Birinci"
   },
   Voice_6539_AwakerVoiceContent = {
-    Text = "Beni bundan kurtar..."
+    Text = "Beni bağışla!"
   },
   Voice_6539_AwakerVoiceTitle = {Text = "Darbe·II"},
   Voice_6540_AwakerVoiceContent = {
@@ -14527,9 +15069,9 @@ local Text_Voice = readonly({
   Voice_6597_AwakerVoiceTitle = {
     Text = "Yükseltme·Üçüncü"
   },
-  Voice_6598_AwakerVoiceContent = {Text = "Kaybol!"},
+  Voice_6598_AwakerVoiceContent = {Text = "Yok ol."},
   Voice_6598_AwakerVoiceTitle = {Text = "Beceri·II"},
-  Voice_6599_AwakerVoiceContent = {Text = "Kaybol!"},
+  Voice_6599_AwakerVoiceContent = {Text = "Yok ol."},
   Voice_6599_AwakerVoiceTitle = {
     Text = "Beceri·Birinci"
   },
@@ -14548,7 +15090,7 @@ local Text_Voice = readonly({
     Text = "Savunma: Mani"
   },
   Voice_6603_AwakerVoiceContent = {
-    Text = "Who is Leigh? Oh, the woman who begged me to beat her up. Haha, interesting... This place isn't boring after all.\nLeigh kim? Ha, bana yalvarıp beni dövmemi isteyen Kadın. Haha, ilginç... Demek ki burası o kadar da sıkıcı değilmiş."
+    Text = "Leigh kim? Ah, beni dövmemi yalvaran kadın. Haha, ilginç... Bu yer sonuçta sıkıcı değilmiş."
   },
   Voice_6603_AwakerVoiceTitle = {
     Text = "Sohbet: Leigh Hakkında"
@@ -14701,7 +15243,9 @@ local Text_Voice = readonly({
   Voice_6626_AwakerVoiceTitle = {
     Text = "Sohbet: Sevdiğim Şeyler"
   },
-  Voice_6627_AwakerVoiceContent = {Text = "Hadi ama."},
+  Voice_6627_AwakerVoiceContent = {
+    Text = "Haydi, gel artık."
+  },
   Voice_6627_AwakerVoiceTitle = {
     Text = "Savunma·Birinci"
   },
@@ -14892,7 +15436,7 @@ local Text_Voice = readonly({
     Text = "Yükseltme·Birinci"
   },
   Voice_6658_AwakerVoiceContent = {
-    Text = "Katlanılabilir."
+    Text = "İdare edilebilir bir şey."
   },
   Voice_6658_AwakerVoiceTitle = {Text = "Darbe·II"},
   Voice_6659_AwakerVoiceContent = {
@@ -14999,7 +15543,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Çözünme Hakkında"
   },
   Voice_6680_AwakerVoiceContent = {
-    Text = "Bu an nihayet geldi, binlerce yıllık Bekleyiş’in ardından… Ben, Filistin’in biricik hükümdarıyım!"
+    Text = "Binlerce yıllık beklemenin ardından bu an sonunda geldi... Ben Perizitlerin tek ve biricik hükümdarıyım!"
   },
   Voice_6680_AwakerVoiceTitle = {
     Text = "Aydınlanma: Serpilme"
@@ -15008,7 +15552,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 15’te açılır"
   },
   Voice_6681_AwakerVoiceContent = {
-    Text = "Az önce yanından geçtiğimiz o, melez bir Derin Varlık mıydı? Hmm... Şu kasılmış duruşuna bak. Bu gece, o güzel küçük sırtını nasıl kavis verip önümde sürüneceğini göreceğim."
+    Text = "Az önce yanından geçtiğimiz şey yarı kanlı bir Derin Varlık mıydı? Hmm... Şu kasılmış duruşuna bak. Bu gece, o güzel küçük sırtını büküşünü, önümde diz çökmesini izleyeceğim."
   },
   Voice_6681_AwakerVoiceTitle = {
     Text = "Sohbet: Caecus Hakkında"
@@ -15549,7 +16093,7 @@ local Text_Voice = readonly({
   Voice_67306_AwakerVoiceTitle = {
     Text = "Yükseltme·II"
   },
-  Voice_67307_AwakerVoiceContent = {Text = "Hımm."},
+  Voice_67307_AwakerVoiceContent = {Text = "Ugh."},
   Voice_67307_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
@@ -15612,7 +16156,7 @@ local Text_Voice = readonly({
     Text = "Bu, Onların iradesi... Hayır, bu, nefeslerinin içinde her şeyi kuşatan bilinçsiz bir bakıştır."
   },
   Voice_67316_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_67317_AwakerVoiceContent = {
     Text = "Hepsini... göremedim..."
@@ -16078,7 +16622,7 @@ local Text_Voice = readonly({
     Text = "Ruhsal hastalık bu çağa özgü değil; zamanı ve mekânı Aşmakta. Çözünme de öyle. İkisi de insan bilişinin sınırlarını Aşmıyor mu?"
   },
   Voice_81170_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_81171_AwakerVoiceContent = {
     Text = "Şşş... sessiz ol. Şimdi, seni götüreceğim sona doğru yürü."
@@ -16144,7 +16688,7 @@ local Text_Voice = readonly({
     Text = "Neden var olduğunu bilmiyorum. Bildiğim tek şey şu: Başarıyla rota çizmek ve Herkes’i eve getirmek zorundayım."
   },
   Voice_84188_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_84189_AwakerVoiceContent = {
     Text = "İçin rahat olsun, bu gücü gemiyi güvenle yönlendirmek için kullanacağım ve asla kötüye kullanmayacağım."
@@ -16675,7 +17219,7 @@ local Text_Voice = readonly({
     Text = "Uzun, çok uzun bir süre o siyah, yapışkan sıvının içinde kaldım—öyle uzun ki zamanı unuttum, öyle uzun ki Pollux bile beni unuttu. Fiziksel bir acı getirmedi... sadece ruhumun çözünüşünü izlerken duyduğum dehşeti."
   },
   Voice_90373_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_90374_AwakerVoiceContent = {
     Text = "Çocukluktan beri başkalarıyla konuşmamıza izin verilmezdi. “Arkadaş” benim için yabancı bir kavramdı... yakın zamana dek. Pollux ve ben birbirimiz için her şeydik: kardeş, dost, yoldaş Tutsak, tek teselli. Şimdi... belki de yeni arkadaşlar edinmeliyim."
@@ -16698,7 +17242,7 @@ local Text_Voice = readonly({
   },
   Voice_90377_AwakerVoiceTitle = {Text = "Darbe·IV"},
   Voice_90378_AwakerVoiceContent = {
-    Text = "Çekil önümden!"
+    Text = "Çekil yoldan!"
   },
   Voice_90378_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
@@ -16778,7 +17322,7 @@ local Text_Voice = readonly({
     Text = "Bana, bu uçurumvari karanlığın imana layık olduğu söylendi. Sadıklara ulaştıracağım bir lütuf olduğu… Şimdi ise bu karanlık çoktan beni içten içe çürüttü, varlığımın ta kendisiyle kaynaştı… Yine de bu günahkâr bedende atan yürek, asla kirletilemeyecek bir mabed olarak kalıyor. Emin ol, bana bahşettiği gücü bu dünyaya gerçek takdisi getirmek için kullanacağım!"
   },
   Voice_95063_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_95064_AwakerVoiceContent = {
     Text = "Görkemli adını müjdeleyeceğim, ve her ne kirli ve necis ise, onun parıltısıyla arındırılacak."
@@ -16888,7 +17432,7 @@ local Text_Voice = readonly({
     Text = "Sohbet: Salvador Hakkında"
   },
   Voice_95077_UnlockDesc = {
-    Text = "Uyanışçı \"Salvador\" elde edildikten sonra açılır"
+    Text = "Uyanışçı \"Salvador\" edinildiğinde açılır"
   },
   Voice_95078_AwakerVoiceContent = {
     Text = "Kalbim İç Ateş’le yanıyor!"
@@ -16923,9 +17467,7 @@ local Text_Voice = readonly({
     Text = "Küstahlık!"
   },
   Voice_95083_AwakerVoiceTitle = {Text = "Darbe·II"},
-  Voice_95084_AwakerVoiceContent = {
-    Text = "Lanet olsun."
-  },
+  Voice_95084_AwakerVoiceContent = {Text = "Tsk."},
   Voice_95084_AwakerVoiceTitle = {
     Text = "Darbe·Birinci"
   },
@@ -17046,7 +17588,7 @@ local Text_Voice = readonly({
     Text = "Aydınlanma Seviyesi 11’de açılır"
   },
   Voice_95399_AwakerVoiceContent = {
-    Text = "Buraya gel. Daha yakına otur. Bu kadar gergin olmana gerek yok. \nKomik, değil mi? İlk tanıştığımızda, böyle rahat olabileceğimi hiç düşünmezdim. Ha, yüce Yaşayan Alev, tamamen güvenebileceği bir aile özlüyor.\nŞimdi bana bir söz ver. O gün geldiğinde... daha fazla dayanamadığında— Adımı söyle. Ve Ben, Biz, geleceğiz. Seni Krallığımıza alacağız. Belki sadece kaçınılmazı erteleyecektir... ama son anlarında, Bizim kucağımızda huzur bulacaksın."
+    Text = "Gel buraya. Daha yakına otur. Bu kadar katı durmana gerek yok. \nGülünç, değil mi? İlk tanıştığımızda, bu kadar gardımı indirebileceğimi hiç düşünmemiştim. Ha, yüce Yaşayan Alev, tamamen güvenebileceği bir aileyi özlüyor.\"\n\"Şimdi bana bir söz ver. Gün geldiğinde... artık dayanamadığında... Benim adımı anarsın. Ve Ben, Biz geliriz. Sizi Krallığımıza alırız. Bu kaçınılmazı yalnızca geciktirebilir... ama son anlarında, Bizim kucaklayışımızda, huzur içinde dinleneceksin."
   },
   Voice_95399_AwakerVoiceTitle = {Text = "Afinite: V"},
   Voice_95399_UnlockDesc = {
@@ -17168,7 +17710,7 @@ local Text_Voice = readonly({
     Text = "Savunma·Birinci"
   },
   Voice_95422_AwakerVoiceContent = {
-    Text = "Geri adım at."
+    Text = "Geri çekil."
   },
   Voice_95422_AwakerVoiceTitle = {
     Text = "Savunma·II"
@@ -17177,7 +17719,7 @@ local Text_Voice = readonly({
     Text = "Çözünme hakkında ne mi düşünüyorum? Git de bir lağım faresine kral hakkında ne düşündüğünü sor. Benim cevabım basit: derin, içgüdüsel bir tiksinti. Fırsat ver, deve sütü şarabından bir kadeh doldurayım ve silahlarım onları küle çevirirken çığlıklarını dinleyeyim."
   },
   Voice_95423_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_95424_AwakerVoiceContent = {
     Text = "Alevlerin daha da parlak yanmasını ister misin?"
@@ -17299,7 +17841,7 @@ local Text_Voice = readonly({
     Text = "Halkım ve ben kalıcılığın güzelliğine hürmet ederiz. Çözünme, yaşayan bir insanı yavaş yavaş aşındırır, varlığının tüm izlerini siler... Böylesine zalim bir işkenceye izin verilmemeli."
   },
   Voice_96366_AwakerVoiceTitle = {
-    Text = "Sohbet: Kriz Hakkında"
+    Text = "Chat: About Dissolution"
   },
   Voice_96367_AwakerVoiceContent = {
     Text = "Benim gibi Bay Pickman da ölümsüzleştirilmiş güzelliğin peşinde. Daha yakın dostlar olabilirdik. Ama o, yemeyi muhafaza edilmiş ebediyete bir ihlal olarak görüyor. Ne dar bir sanatsal felsefe."
@@ -17413,7 +17955,7 @@ local Text_Voice = readonly({
     Text = "Darbe·Birinci"
   },
   Voice_96385_AwakerVoiceContent = {
-    Text = "Dikkatli ol."
+    Text = "Adımlarına dikkat et."
   },
   Voice_96385_AwakerVoiceTitle = {
     Text = "Savunma·II"

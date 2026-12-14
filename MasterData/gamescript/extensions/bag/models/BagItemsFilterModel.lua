@@ -205,6 +205,11 @@ function BagItemsFilterModel:SetPartFilter(part, state)
   self:LocalNotify(NotifyId.OnTrinketFiltersChanged)
 end
 
+function BagItemsFilterModel:ApplyFiltersAndNotify(filters)
+  self:HandleFiltersSelected(filters)
+  self:LocalNotify(NotifyId.OnTrinketFiltersChanged)
+end
+
 function BagItemsFilterModel:HandleFiltersSelected(filters)
   local existedInclude
   for k, v in pairs(filters) do
@@ -322,8 +327,7 @@ function BagItemsFilterModel:GetTrinketSortType()
 end
 
 function BagItemsFilterModel:GetTrinketSortTypeName()
-  do return AwakerTrinketDataUtils.GetSortTypeName end
-  return AwakerTrinketDataUtils.GetSortTypeName, self.trinketSortType
+  return AwakerTrinketDataUtils.GetSortTypeName(self.trinketSortType)
 end
 
 function BagItemsFilterModel:SetTrinketSortOrder(order)
@@ -343,8 +347,7 @@ function BagItemsFilterModel:SetWeaponSortType(sortType)
 end
 
 function BagItemsFilterModel:GetWeaponSortTypeName()
-  do return AwakerTrinketDataUtils.GetWeaponSortTypeName end
-  return AwakerTrinketDataUtils.GetWeaponSortTypeName, self.weaponSortType
+  return AwakerTrinketDataUtils.GetWeaponSortTypeName(self.weaponSortType)
 end
 
 function BagItemsFilterModel:SetWeaponSortOrder(order)

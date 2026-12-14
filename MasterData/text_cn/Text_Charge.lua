@@ -61,6 +61,15 @@ local Text_Charge = readonly({
   Charge_140509_Name = {
     Text = "三倍福袋防御型hk"
   },
+  Charge_153709_Name = {
+    Text = "特批药剂"
+  },
+  Charge_153710_Name = {
+    Text = "无形者的礼券"
+  },
+  Charge_153711_Name = {
+    Text = "蔷薇金券"
+  },
   Charge_18362_Name = {
     Text = "月相观测"
   },

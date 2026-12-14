@@ -33,8 +33,7 @@ local function createSubplotGroupModelState(stageGroupTid)
   state.difficult2Group = {}
   
   function state.hasSubplotActivity()
-    do return ActivityManager.Instance.HasOpeningSubplotActivity, ActivityManager.Instance end
-    return ActivityManager.Instance.HasOpeningSubplotActivity, ActivityManager.Instance, state.curGroupTid
+    return ActivityManager.Instance:HasOpeningSubplotActivity(state.curGroupTid)
   end
   
   function state.isLarge()
@@ -59,30 +58,26 @@ local function createSubplotGroupModelViews(data)
     if not data:CheckNumblerValid(stageGroupTid) then
       return false
     end
-    do return CopyDataUtils.IsNormalSubplotGroup end
-    return CopyDataUtils.IsNormalSubplotGroup, stageGroupTid, stageGroupTid
+    return CopyDataUtils.IsNormalSubplotGroup(stageGroupTid)
   end
   
   function views:IsHardGroup(stageGroupTid)
     if not data:CheckNumblerValid(stageGroupTid) then
       return false
     end
-    do return CopyDataUtils.IsHardSubplotGroup end
-    return CopyDataUtils.IsHardSubplotGroup, stageGroupTid, stageGroupTid
+    return CopyDataUtils.IsHardSubplotGroup(stageGroupTid)
   end
   
   function views:IsCrazyGroup(stageGroupTid)
     if not data:CheckNumblerValid(stageGroupTid) then
       return false
     end
-    do return CopyDataUtils.IsCrazySubplotGroup end
-    return CopyDataUtils.IsCrazySubplotGroup, stageGroupTid, stageGroupTid
+    return CopyDataUtils.IsCrazySubplotGroup(stageGroupTid)
   end
   
   function views:GetCurrStageGroupTotalStar(stageGroupId)
     stageGroupId = stageGroupId or data.curGroupTid
-    do return MainCopyDataUtils.GetTotalStar end
-    return MainCopyDataUtils.GetTotalStar, stageGroupId
+    return MainCopyDataUtils.GetTotalStar(stageGroupId)
   end
   
   function views:GetStarProgressText()
@@ -91,8 +86,7 @@ local function createSubplotGroupModelViews(data)
     end
     local totalStar = MainCopyDataUtils.GetTotalStar(data.curGroupTid)
     local currStar = data.curGroupData.totalStar
-    do return string.format, "%s/%s", currStar end
-    return string.format, "%s/%s", currStar, totalStar
+    return string.format("%s/%s", currStar, totalStar)
   end
   
   function views:GetStageGroupDesc(stageGroupTid)
@@ -230,8 +224,7 @@ local function createSubplotGroupModelViews(data)
         progress = progress + 1
       end
     end
-    do return string.format, "%s/%s", progress end
-    return string.format, "%s/%s", progress, maxAchieveCount, nil, nil, nil
+    return string.format("%s/%s", progress, maxAchieveCount)
   end
   
   return views

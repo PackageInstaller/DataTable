@@ -15,8 +15,7 @@ local function _FormatRoundAxisValue(num)
   if n <= 0 then
     return "0"
   end
-  do return tostring end
-  return tostring, bc.NumberToK(n) or n, n
+  return tostring(bc.NumberToK(n) or n)
 end
 
 function UICompCopyBattleStatisticRoundList:ctor(uiNode, view, viewModel)

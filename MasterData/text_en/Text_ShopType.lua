@@ -25,12 +25,18 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "Arena Altar"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "Peddler's Pack"
+  },
+  ShopType_152467_ShopName = {
     Text = "Suggested Translation"
+  },
+  ShopType_153909_ShopName = {
+    Text = "Arena Altar"
   },
   ShopType_18651_ShopName = {Text = "D-Jewel"},
   ShopType_18652_ShopName = {
-    Text = "Silver Purchase"
+    Text = "Purchase Silver"
   },
   ShopType_18653_ShopName = {
     Text = "Traphase Exchange"
@@ -123,13 +129,13 @@ local Text_ShopType = readonly({
     Text = "Garment Ordering"
   },
   ShopType_88979_ShopName = {
-    Text = "Literature Elective Course"
+    Text = "Literature Elective"
   },
   ShopType_88980_ShopName = {
-    Text = "Science Elective Course"
+    Text = "Science Elective"
   },
   ShopType_88981_ShopName = {
-    Text = "General Elective Course"
+    Text = "General Elective"
   },
   ShopType_89257_ShopName = {
     Text = "Daily Free Giftbox"

@@ -392,7 +392,7 @@ local Text_Task = readonly({
     Text = "Có ít nhất 8 thẻ bài khắcăng khi hoàn thành"
   },
   Task_10202_Name = {
-    Text = "Lực Khắcăng"
+    Text = "Lực Khắc Ấn"
   },
   Task_10203_Desc = {
     Text = "Hoàn thành với ít nhất 2 thân thể hỗn độn"
@@ -749,7 +749,7 @@ local Text_Task = readonly({
     Text = "Có ít nhất 8 thẻ bài khắcăng khi hoàn thành"
   },
   Task_10270_Name = {
-    Text = "Lực Khắcăng"
+    Text = "Lực Khắc Ấn"
   },
   Task_10271_Desc = {
     Text = "Hoàn thành trong vòng 28 bước di chuyển"
@@ -1050,7 +1050,7 @@ local Text_Task = readonly({
     Text = "Đạt 5 thẻ bài khắcăng ít nhất khi hoàn thành"
   },
   Task_10326_Name = {
-    Text = "Lực Khắcăng"
+    Text = "Lực Khắc Ấn"
   },
   Task_10327_Desc = {
     Text = "Hoàn thành khi triệu chứng ≤ 2"
@@ -1815,7 +1815,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành màn chơi"
   },
   Task_10472_Desc = {
-    Text = "Hoàn thành chương 2 của câu chuyện chính \"Nhân danh bình tượng nến\""
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   Task_10473_CompleteCondDesc = {
     Text = "Phái đi cấp độ tổng>={s1}"
@@ -2049,13 +2049,13 @@ local Text_Task = readonly({
     Text = "Thấy rõ hơn"
   },
   Task_10514_Desc = {
-    Text = "Số lượng thẻ bài loại X khi hoàn thành phải nhỏ hơn hoặc bằng 3"
+    Text = "Khi hoàn thành, số lượng thẻ bài loại X nhỏ hơn hoặc bằng 3"
   },
   Task_10514_Name = {
     Text = "Miễn dịch tiên phong"
   },
   Task_10515_Desc = {
-    Text = "Số lượng thẻ bài loại X khi hoàn thành phải lớn hơn hoặc bằng 3"
+    Text = "Khi hoàn thành, số lượng thẻ bài loại X lớn hơn hoặc bằng 3"
   },
   Task_10515_Name = {
     Text = "Thông báo bệnh nguy kịch"
@@ -2103,7 +2103,7 @@ local Text_Task = readonly({
     Text = "Nhiệm vụ 2"
   },
   Task_10524_Desc = {
-    Text = "Hoàn thành sự kiện chính tuyến điều tra · khó khăn 1-8"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\" ở độ khó Khó khăn"
   },
   Task_10524_Name = {
     Text = "Nhiệm vụ 3"
@@ -2205,7 +2205,7 @@ local Text_Task = readonly({
     Text = "Giai đoạn thứ hai"
   },
   Task_10540_Desc = {
-    Text = "Hoàn thành điều tra chương 1 \"Bí mật khu Đông\" khó"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\" ở độ khó Khó khăn"
   },
   Task_10544_Desc = {
     Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
@@ -2256,7 +2256,7 @@ local Text_Task = readonly({
     Text = "Đạt 5 thẻ bài khắcăng ít nhất khi hoàn thành"
   },
   Task_10553_Name = {
-    Text = "Lực Khắcăng"
+    Text = "Lực Khắc Ấn"
   },
   Task_10554_Desc = {
     Text = "Hoàn thành khi triệu chứng ≤ 2"
@@ -2502,7 +2502,7 @@ local Text_Task = readonly({
     Text = "Có ít nhất 8 thẻ bài khắcăng khi hoàn thành"
   },
   Task_10607_Name = {
-    Text = "Lực Khắcăng"
+    Text = "Lực Khắc Ấn"
   },
   Task_10608_Desc = {
     Text = "Người giữ bí mật đạt cấp 25"
@@ -3085,7 +3085,7 @@ local Text_Task = readonly({
     Text = "Có ít nhất 8 thẻ bài khắcăng khi hoàn thành"
   },
   Task_10722_Name = {
-    Text = "Lực Khắcăng"
+    Text = "Lực Khắc Ấn"
   },
   Task_10723_Desc = {
     Text = "Hoàn thành tất cả các trận chiến với tối đa 4 lần cơn thịnh nộ bùng phát"
@@ -3748,7 +3748,7 @@ local Text_Task = readonly({
     Text = "Có ít nhất 10 thẻ bài khắcăng khi hoàn thành"
   },
   Task_10834_Name = {
-    Text = "Lực Khắcăng"
+    Text = "Lực Khắc Ấn"
   },
   Task_10835_Desc = {
     Text = "Hoàn thành màn chơi"
@@ -3959,7 +3959,7 @@ local Text_Task = readonly({
     Text = "Chúa Siêu Việt V"
   },
   Task_10880_Desc = {
-    Text = "Hoàn thành sự kiện điều tra chính tuyến · khó khăn 2-11"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\" ở độ khó Khó khăn"
   },
   Task_10880_Name = {
     Text = "Nhiệm vụ 3"
@@ -3986,7 +3986,7 @@ local Text_Task = readonly({
     Text = "Có ít nhất 8 thẻ bài khắcăng khi hoàn thành"
   },
   Task_10884_Name = {
-    Text = "Lực Khắcăng"
+    Text = "Lực Khắc Ấn"
   },
   Task_10885_Desc = {
     Text = "Hoàn thành với ít nhất 2 thân thể hỗn độn"
@@ -4022,7 +4022,7 @@ local Text_Task = readonly({
     Text = "Có ít nhất 10 thẻ bài khắcăng khi hoàn thành"
   },
   Task_10890_Name = {
-    Text = "Lực Khắcăng"
+    Text = "Lực Khắc Ấn"
   },
   Task_10892_Desc = {
     Text = "Hoàn thành trong vòng 28 bước di chuyển"
@@ -4340,7 +4340,7 @@ local Text_Task = readonly({
     Text = "Sức sống còn lại  <size=20><color=#747474>khi hoàn thành, mỗi 1% sức sống còn lại được 1 điểm, tối đa 100 điểm</color></size>"
   },
   Task_10953_Desc = {
-    Text = "Hoàn thành điều tra chương 2 của câu chuyện chính \"Tên gọi của bình tượng nến\"ở độ khó khó khăn"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\" ở độ khó Khó khăn"
   },
   Task_10954_Desc = {
     Text = "\"an ủi\" những đứa trẻ tức giận"
@@ -4454,7 +4454,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành sự kiện điều tra 1-13 được mở khóa"
   },
   Task_10976_Desc = {
-    Text = "Hoàn thành sự kiện điều tra chính tuyến · khó khăn 4-12"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\" ở độ khó Khó khăn"
   },
   Task_10976_Name = {
     Text = "Nhiệm vụ 3"
@@ -4733,7 +4733,7 @@ local Text_Task = readonly({
     Text = "Có ít nhất 8 thẻ bài khắcăng khi hoàn thành"
   },
   Task_11030_Name = {
-    Text = "Lực Khắcăng"
+    Text = "Lực Khắc Ấn"
   },
   Task_11031_Desc = {
     Text = "Hoàn thành màn chơi"
@@ -5400,7 +5400,7 @@ local Text_Task = readonly({
     Text = "Tinh thần sảng khoái"
   },
   Task_11156_Desc = {
-    Text = "Hoàn thành chương 1 của câu chuyện chính \"Bí mật khu Đông\""
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\""
   },
   Task_11157_Desc = {
     Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
@@ -5911,7 +5911,7 @@ local Text_Task = readonly({
     Text = "Thích bài đánh giá trong \"Sưu tầm\""
   },
   Task_118999_Desc = {
-    Text = "Trong「Sưu tầm」chơi thử thức tỉnh thể và đánh bại 1「Mèo đen quen thuộc」"
+    Text = "Trong\"Sưu tầm\"chơi thử thức tỉnh thể và đánh bại 1\"Mèo đen quen thuộc\""
   },
   Task_119000_Desc = {
     Text = "Trong chế độ tiền nhóm đã đạt được 3000 điểm"
@@ -5932,7 +5932,7 @@ local Text_Task = readonly({
     Text = "Cờ gặp cao thủ·Chuẩn bị trước"
   },
   Task_119006_Desc = {
-    Text = "Tại「Hồ sơ người giữ gìn」xem lại bản ghi trận chiến của「Đối kháng không gian」"
+    Text = "Tại\"Hồ sơ người giữ gìn\"xem lại bản ghi trận chiến của\"Đối kháng không gian\""
   },
   Task_119007_Desc = {
     Text = "Tham gia 1 lần \"Chiến đấu mật mã\""
@@ -6004,7 +6004,7 @@ local Text_Task = readonly({
     Text = "Sự sụp đổ của thiên đường"
   },
   Task_120504_Desc = {
-    Text = "Thông quan chương 4 phần sao phía trên 4-6"
+    Text = "Hoàn thành Chiến dịch Điều tra Phần 2, 4-6"
   },
   Task_120505_Desc = {
     Text = "Hoàn thành sự kiện điều tra \"Thiên đường\" khó khă"
@@ -6028,7 +6028,7 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_120509_Desc = {
-    Text = "Thông quan chương 4 phần sao phía trên độ khó \"Vườn Địa Đàng\""
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\" ở độ khó khó khăn"
   },
   Task_120510_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
@@ -6037,7 +6037,7 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_120512_Desc = {
-    Text = "Thông quan chương 4 phần sao phía trên 4-6"
+    Text = "Hoàn thành Chiến dịch Điều tra Phần 2, 4-6"
   },
   Task_120514_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
@@ -6046,16 +6046,16 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_120516_Desc = {
-    Text = "Thông quan chương 4 phần sao phía trên độ khó 4-5"
+    Text = "Hoàn thành 5 màn đầu ở độ khó khó khăn của Chương 4 Phần 2 trong Chiến dịch Điều tra"
   },
   Task_120517_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_120518_Desc = {
-    Text = "Thông quan chương 4 phần sao phía trên độ khó 4-5"
+    Text = "Hoàn thành 5 màn đầu ở độ khó khó khăn của Chương 4 Phần 2 trong Chiến dịch Điều tra"
   },
   Task_120519_Desc = {
-    Text = "Thông quan chương 4 phần sao phía trên \"Vườn Địa Đàng\""
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   Task_120520_Desc = {
     Text = "Trong sự kiện điều tra \"@1@2\" cảm ứng 7 lần"
@@ -6067,7 +6067,7 @@ local Text_Task = readonly({
     Text = "Tiếng vọng hư vô IV"
   },
   Task_120521_Desc = {
-    Text = "Thông quan chương 4 phần sao phía trên độ khó \"Vườn Địa Đàng\""
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\" ở độ khó khó khăn"
   },
   Task_120522_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
@@ -6082,7 +6082,7 @@ local Text_Task = readonly({
     Text = "Tiếng vọng hư vô II"
   },
   Task_120524_Desc = {
-    Text = "Thông quan chương 4 phần sao phía trên \"Vườn Địa Đàng\""
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   Task_120535_Desc = {
     Text = "Hoàn thành chương 4 của phần quên \"Trong im lặng\""
@@ -6160,7 +6160,7 @@ local Text_Task = readonly({
     Text = "Sử dụng thức tỉnh biển sâu và thức tỉnh siêu cấp để hoàn thành 5 lần khó khăn VI trở lên của \"Lao xuống huyễn tưởng\""
   },
   Task_120880_Desc = {
-    Text = "Tại「Bảng xếp hạng Lao xuống huyễn tưởng」xem lại 1 lần"
+    Text = "Tại\"Bảng xếp hạng Lao xuống huyễn tưởng\"xem lại 1 lần"
   },
   Task_120882_Desc = {
     Text = "Chỉ sử dụng thức tỉnh siêu cấp cõi thông qua 1 lần \"Lao xuống huyễn tưởng\""
@@ -6181,7 +6181,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành 1 lần \"Giấc mơ thám hiểm\""
   },
   Task_120891_Desc = {
-    Text = "Tại「Bảng xếp hạng Lao xuống huyễn tưởng」sao chép 1 lần đội hình"
+    Text = "Tại\"Bảng xếp hạng Lao xuống huyễn tưởng\"sao chép 1 lần đội hình"
   },
   Task_120892_Desc = {
     Text = "\"Lao xuống huyễn tưởng\"điểm cao nhất đạt 2000"
@@ -6663,7 +6663,7 @@ local Text_Task = readonly({
     Text = "Vượt qua hoàn hảo"
   },
   Task_121843_Desc = {
-    Text = "Chịu đựng mọi lời nguyền của Thánh Tượng và đánh bại \"Hình ảnh Thiên Đường\" trong vòng 15 lượt."
+    Text = "Chịu đựng tất cả lời nguyền thánh tượng, và đánh bại \"Công viên Chiếu Ảnh\" trong vòng 15 lượt."
   },
   Task_121843_Name = {
     Text = "Sự sụp đổ của thiên đường·Ẩn"
@@ -6789,10 +6789,10 @@ local Text_Task = readonly({
     Text = "Sử dụng thân thể được đánh thức trong giới vực hỗn loạn để chiến thắng 2 lần trong \"Bản thân lạc lối\""
   },
   Task_122411_Desc = {
-    Text = "Khi ra trận với 1/2 Thể thức tỉnh đã tăng cường, nhận được 250 / 500 điểm. (Hiện tại ra trận: {s1})"
+    Text = "Khi sử dụng 1/2 Thể thức tỉnh tăng cường xuất chiến, nhận 250 / 500 điểm. (Hiện đang xuất chiến: {s1})"
   },
   Task_122411_Name = {
-    Text = "Vực Thẳm Gọi<size=20><color=#747474>Khi ra trận với 1/2 Thể thức tỉnh đã tăng cường, nhận được 250 / 500 điểm </color></size>"
+    Text = "Tiếng Gọi Vực Thẳm<size=20><color=#747474>Khi sử dụng 1/2 Thể thức tỉnh tăng cường xuất chiến, nhận 250 / 500 điểm </color></size>"
   },
   Task_122584_Name = {
     Text = "Tiêu diệt tất cả các BOSS"
@@ -7395,13 +7395,13 @@ local Text_Task = readonly({
     Text = "Thông quan \"Đảo Ngược, Đảo Ngược\" bất kỳ độ khó"
   },
   Task_126385_Desc = {
-    Text = "Thông quan Thiên Tinh Thiên Chương 5 \"Nhà Hát Dệt Mệnh\"Độ khó Khó"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\" ở độ khó khó khăn"
   },
   Task_126386_Desc = {
-    Text = "Thông quan Thiên Tinh Thiên Chương 5 \"Nhà Hát Dệt Mệnh\"Độ khó Khó"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\" ở độ khó khó khăn"
   },
   Task_126387_Desc = {
-    Text = "Thông quan Thiên Tinh Thiên Chương 5 5-7"
+    Text = "Hoàn thành Chiến dịch Điều tra Phần 2, 5-7"
   },
   Task_126388_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
@@ -7422,22 +7422,22 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_126395_Desc = {
-    Text = "Thông quan Thiên Tinh Thiên Chương 5 \"Nhà Hát Dệt Mệnh\""
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   Task_126396_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_126397_Desc = {
-    Text = "Thông quan Thiên Tinh Thiên Chương 5 5-6 Độ khó Khó"
+    Text = "Hoàn thành 6 màn đầu ở độ khó khó khăn của Chương 5 Phần 2 trong Chiến dịch Điều tra"
   },
   Task_126398_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_126399_Desc = {
-    Text = "Thông quan Thiên Tinh Thiên Chương 5 5-6 Độ khó Khó"
+    Text = "Hoàn thành 6 màn đầu ở độ khó khó khăn của Chương 5 Phần 2 trong Chiến dịch Điều tra"
   },
   Task_126400_Desc = {
-    Text = "Thông quan Thiên Tinh Thiên Chương 5 5-7"
+    Text = "Hoàn thành Chiến dịch Điều tra Phần 2, 5-7"
   },
   Task_126401_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
@@ -7446,7 +7446,7 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_126403_Desc = {
-    Text = "Thông quan Thiên Tinh Thiên Chương 5 \"Nhà Hát Dệt Mệnh\""
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   Task_126493_Desc = {
     Text = "Cổ quốc tạp cẩm VII"
@@ -7792,15 +7792,6 @@ local Text_Task = readonly({
   Task_130213_Desc = {
     Text = "Sử dụng Thể Thức Tỉnh Giới Vực Hỗn Loạn giành chiến thắng 2 lần trong \"Tân Sinh Đảo Ngược\""
   },
-  Task_130412_Desc = {
-    Text = "Nhận được nguồn gốc Orci khi khởi linh 2"
-  },
-  Task_130412_Name = {
-    Text = "Nhận được nguồn gốc Orci khi khởi linh 2"
-  },
-  Task_130412_UnlockCondDesc = {
-    Text = "Sự kiện @ Gói quà Thể thức tỉnh nguồn gốc Orci khởi linh 2"
-  },
   Task_130413_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
   },
@@ -7822,58 +7813,7 @@ local Text_Task = readonly({
   Task_130416_UnlockCondDesc = {
     Text = "Sự kiện @ Gói quà khởi linh thân thể được đánh thức Sa Ya 2"
   },
-  Task_130417_Desc = {
-    Text = "Khi nhận được Sato Guya, khởi linh cấp 2"
-  },
-  Task_130417_Name = {
-    Text = "Khi nhận được Sato Guya, khởi linh cấp 2"
-  },
-  Task_130417_UnlockCondDesc = {
-    Text = "Hoạt động @thân thể được đánh thức Sát Tô Cổ Á khởi linh gói quà 2 hoạt động"
-  },
-  Task_130418_Desc = {
-    Text = "Nhận được Satogua khi khởi linh cấp 6"
-  },
-  Task_130418_Name = {
-    Text = "Nhận được Satogua khi khởi linh cấp 6"
-  },
-  Task_130418_UnlockCondDesc = {
-    Text = "Hoạt động @thân thể được đánh thức Sát Tô Cổ Á khởi linh gói quà 2 hoạt động"
-  },
-  Task_130420_UnlockCondDesc = {
-    Text = "Vui lòng nhận gói quà trước đó"
-  },
-  Task_130421_UnlockCondDesc = {
-    Text = "Vui lòng nhận gói quà trước đó"
-  },
   Task_130424_UnlockCondDesc = {
-    Text = "Vui lòng nhận gói quà trước đó"
-  },
-  Task_130425_UnlockCondDesc = {
-    Text = "Vui lòng nhận gói quà trước đó"
-  },
-  Task_130427_Desc = {
-    Text = "Nhận được nguồn gốc Orci khi khởi linh 6"
-  },
-  Task_130427_Name = {
-    Text = "Nhận được nguồn gốc Orci khi khởi linh 6"
-  },
-  Task_130427_UnlockCondDesc = {
-    Text = "Sự kiện @ Gói quà Thể thức tỉnh nguồn gốc Orci khởi linh 2"
-  },
-  Task_130429_UnlockCondDesc = {
-    Text = "Vui lòng nhận gói quà trước đó"
-  },
-  Task_130440_UnlockCondDesc = {
-    Text = "Vui lòng nhận gói quà trước đó"
-  },
-  Task_130441_UnlockCondDesc = {
-    Text = "Vui lòng nhận gói quà trước đó"
-  },
-  Task_130442_UnlockCondDesc = {
-    Text = "Vui lòng nhận gói quà trước đó"
-  },
-  Task_130446_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_130447_UnlockCondDesc = {
@@ -7881,12 +7821,6 @@ local Text_Task = readonly({
   },
   Task_130448_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
-  },
-  Task_130459_Desc = {
-    Text = "Tỷ lệ đồng điều của nguồn gốc Orci đạt cấp 10"
-  },
-  Task_130460_Desc = {
-    Text = "Satoquya tỷ lệ đồng điều đạt cấp 10"
   },
   Task_130461_Desc = {
     Text = "Tỷ lệ đồng điều của Sa Dã đạt cấp 10"
@@ -8965,14 +8899,8 @@ local Text_Task = readonly({
   Task_134125_Desc = {
     Text = "Saya đạt Thâm Hóa Nhân Cách 12"
   },
-  Task_134126_Desc = {
-    Text = "Tsathoggua đạt Thâm Hóa Nhân Cách 12"
-  },
   Task_134127_Desc = {
     Text = "Thais đạt Thâm Hóa Nhân Cách 12"
-  },
-  Task_134128_Desc = {
-    Text = "Bản Nguyên Chúa Tể Say Ngủ đạt Thâm Hóa Nhân Cách 12"
   },
   Task_134129_Desc = {
     Text = "Shilo đạt Thâm Hóa Nhân Cách 12"
@@ -9215,7 +9143,7 @@ local Text_Task = readonly({
     Text = "Giá trị luyện tập ở khu vực d-khu vực đạt đến 100"
   },
   Task_138762_Desc = {
-    Text = "Sau khi chịu đựng \"Bi Ca Vượt Trên Số Phận\", đánh bại \"Lưới Phản Bội\" Neferea."
+    Text = "Sau khi chịu \"Bi ca vượt qua số mệnh\", đánh bại \"Lưới Bội Phản\" Nephreya."
   },
   Task_138762_Name = {
     Text = "Diễn Viên Chính Định Mệnh·Ẩn"
@@ -9710,112 +9638,85 @@ local Text_Task = readonly({
     Text = "Ở lại Epoyanth"
   },
   Task_144311_Desc = {
-    Text = "Khi ra trận với 1/2/3/4 Thể thức tỉnh đã được tăng cường, nhận được 250 / 500 750 / 1000 điểm. (Hiện tại ra trận: {s1})"
+    Text = "Khi sử dụng 1/2/3/4 Thể thức tỉnh tăng cường xuất chiến, nhận 250 / 500 750 / 1000 điểm. (Hiện đang xuất chiến: {s1})"
   },
   Task_144311_Name = {
-    Text = "Vực Thẳm Gọi<size=20><color=#747474>Khi ra trận với 1/2/3/4 Thể thức tỉnh đã tăng cường, nhận được 250 / 500 / 750 / 1000 điểm </color></size>"
+    Text = "Tiếng Gọi Vực Thẳm<size=20><color=#747474>Khi sử dụng 1/2/3/4 Thể thức tỉnh tăng cường xuất chiến, nhận 250 / 500 / 750 / 1000 điểm </color></size>"
   },
   Task_144312_Desc = {
     Text = "Hoàn thành việc lang thang ý thức \"Văn bản Tạm Thời\""
   },
   Task_144313_Desc = {
-    Text = "Tân sinh đảo ngược·Thông quan"
+    Text = "Hành trình tìm kiếm Chén Thánh·Hoàn thành"
   },
   Task_144314_Desc = {
-    Text = "Hoàn thành \"Tổn thương não\" ở độ khó điên cuồng"
-  },
-  Task_144315_Desc = {
-    Text = "Sử dụng Thể Thức Tỉnh Giới Vực Thâm Hải giành chiến thắng 1 lần trong \"Tân Sinh Đảo Ngược\""
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
   },
   Task_144316_Desc = {
-    Text = "Hoàn thành \"Chén rượu cuối cùng\" ở độ khó điên cuồng"
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
   },
   Task_144317_Desc = {
-    Text = "Hoàn thành \"Chén rượu cuối cùng\" ở bất kỳ độ khó nào"
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144318_Desc = {
-    Text = "Tân sinh đảo ngược·Giới vực"
+    Text = "Hành trình tìm kiếm Chén Thánh·Cõi"
   },
   Task_144319_Desc = {
-    Text = "Thông quan \"Bệnh viện\"ở bất kỳ độ khó nào"
-  },
-  Task_144320_Desc = {
-    Text = "Sử dụng Thể Thức Tỉnh Giới Vực Thâm Hải giành chiến thắng 2 lần trong \"Tân Sinh Đảo Ngược\""
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144321_Desc = {
-    Text = "Hoàn thành \"Bàn ăn\" ở bất kỳ độ khó nào"
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144322_Desc = {
-    Text = "Hoàn thành \"Bàn ăn\" ở độ khó điên cuồng"
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
   },
   Task_144323_Desc = {
-    Text = "Thông quan \"Nhà\"ở bất kỳ độ khó nào"
-  },
-  Task_144324_Desc = {
-    Text = "Sử dụng Thể Thức Tỉnh Giới Vực Siêu Chiều giành chiến thắng 1 lần trong \"Tân Sinh Đảo Ngược\""
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144325_Desc = {
-    Text = "Hoàn thành \"Giếng nước\" ở bất kỳ độ khó nào"
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144326_Desc = {
-    Text = "Thông quan \"Nhà\"ở bất kỳ độ khó nào"
-  },
-  Task_144327_Desc = {
-    Text = "Sử dụng Thể Thức Tỉnh Giới Vực Hỗn Loạn giành chiến thắng 2 lần trong \"Tân Sinh Đảo Ngược\""
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144328_Desc = {
-    Text = "Thông quan \"Bệnh viện\"ở bất kỳ độ khó nào"
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144329_Desc = {
-    Text = "Hoàn thành \"Giếng nước\" ở bất kỳ độ khó nào"
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144330_Desc = {
-    Text = "Hoàn thành \"Trường học\" ở bất kỳ độ khó nào"
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144331_Desc = {
-    Text = "Hoàn thành \"Tổn thương não\" ở bất kỳ độ khó nào"
-  },
-  Task_144332_Desc = {
-    Text = "Hoàn thành tất cả thành tựu \"Tân Sinh Đảo Ngược · Thông Quan\""
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144333_Desc = {
-    Text = "Hoàn thành \"Bàn ăn\" ở bất kỳ độ khó nào"
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144334_Desc = {
-    Text = "Hoàn thành \"Trường học\" ở độ khó điên cuồng"
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
   },
   Task_144335_Desc = {
-    Text = "Thông quan \"Nhà\"độ khó Điên Cuồng"
-  },
-  Task_144336_Desc = {
-    Text = "Sử dụng Thể Thức Tỉnh Giới Vực Huyết Nhục giành chiến thắng 1 lần trong \"Tân Sinh Đảo Ngược\""
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
   },
   Task_144337_Desc = {
-    Text = "Hoàn thành \"Tổn thương não\" ở bất kỳ độ khó nào"
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144338_Desc = {
-    Text = "Hoàn thành \"Trường học\" ở bất kỳ độ khó nào"
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144339_Desc = {
-    Text = "Hoàn thành \"Chén rượu cuối cùng\" ở bất kỳ độ khó nào"
-  },
-  Task_144340_Desc = {
-    Text = "Sử dụng Thể Thức Tỉnh Giới Vực Huyết Nhục giành chiến thắng 2 lần trong \"Tân Sinh Đảo Ngược\""
-  },
-  Task_144341_Desc = {
-    Text = "Sử dụng Thể Thức Tỉnh Giới Vực Hỗn Loạn giành chiến thắng 1 lần trong \"Tân Sinh Đảo Ngược\""
-  },
-  Task_144342_Desc = {
-    Text = "Sử dụng Thể Thức Tỉnh Giới Vực Siêu Chiều giành chiến thắng 2 lần trong \"Tân Sinh Đảo Ngược\""
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_144343_Desc = {
-    Text = "Tân sinh đảo ngược·Điên cuồng"
+    Text = "Hành trình tìm kiếm Chén Thánh·Điên rồ"
   },
   Task_144344_Desc = {
-    Text = "Hoàn thành \"Giếng nước\" ở độ khó điên cuồng"
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
   },
   Task_144345_Desc = {
-    Text = "Thông quan \"Bệnh Viện\"độ khó Điên Cuồng"
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
   },
   Task_144360_Desc = {
     Text = "Tích lũy đánh ra 300 lá bài"
@@ -9991,9 +9892,6 @@ local Text_Task = readonly({
   Task_145479_Name = {
     Text = "Ta Chính Là Bão Tố"
   },
-  Task_145576_Desc = {
-    Text = "Văn bản Tạm thời · Đặc Quyền Có Thời Hạn"
-  },
   Task_145578_Desc = {
     Text = "Vạn Nguyện Mô Phỏng·Độc quyền giới hạn thời gian"
   },
@@ -10007,28 +9905,28 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_146545_Desc = {
-    Text = "Hoàn thành Bài sao chương 6 6-9"
+    Text = "Hoàn thành Chiến dịch Điều tra Phần 2, 6-9"
   },
   Task_146546_Desc = {
-    Text = "Hoàn thành Bài sao chương 6 \"Đại Tiệc Trên Núi Tuyết\" độ khó khó khăn"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\" ở độ khó khó khăn"
   },
   Task_146547_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_146548_Desc = {
-    Text = "Hoàn thành Bài sao chương 6 \"Đại Tiệc Trên Núi Tuyết\" độ khó khó khăn"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\" ở độ khó khó khăn"
   },
   Task_146549_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_146550_Desc = {
-    Text = "Hoàn thành Bài sao chương 6 6-9"
+    Text = "Hoàn thành Chiến dịch Điều tra Phần 2, 6-9"
   },
   Task_146552_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_146553_Desc = {
-    Text = "Hoàn thành Bài sao chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
   },
   Task_146554_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
@@ -10037,10 +9935,10 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_146556_Desc = {
-    Text = "Hoàn thành Bài sao Chương 6 6-5 độ khó khăn"
+    Text = "Hoàn thành 5 màn đầu ở độ khó khó khăn của Chương 6 Phần 2 trong Chiến dịch Điều tra"
   },
   Task_146557_Desc = {
-    Text = "Hoàn thành Bài sao Chương 6 6-5 độ khó khăn"
+    Text = "Hoàn thành 5 màn đầu ở độ khó khó khăn của Chương 6 Phần 2 trong Chiến dịch Điều tra"
   },
   Task_146558_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
@@ -10049,127 +9947,7 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_146560_Desc = {
-    Text = "Hoàn thành Bài sao chương 6 \"Đại Tiệc Trên Núi Tuyết\""
-  },
-  Task_146801_Desc = {
-    Text = "Sử dụng người đánh thức vùng biển sâu trong \"Văn bản tạm thời\" để thắng 1 lầ"
-  },
-  Task_146802_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146803_Desc = {
-    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
-  },
-  Task_146804_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146805_Desc = {
-    Text = "Sử dụng người đánh thức vùng máu thịt trong \"Văn bản tạm thời\" để thắng 2 lầ"
-  },
-  Task_146806_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146807_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146808_Desc = {
-    Text = "Hoàn thành duy thức tiềm hành \"Ngũ Nhật Đàm\""
-  },
-  Task_146809_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146810_Desc = {
-    Text = "Sử dụng người đánh thức vùng biển sâu trong \"Văn bản tạm thời\" để thắng 2 lầ"
-  },
-  Task_146811_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146812_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146813_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146814_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146815_Desc = {
-    Text = "Sử dụng người đánh thức vùng hỗn loạn trong \"Văn bản tạm thời\" để thắng 1 lầ"
-  },
-  Task_146816_Desc = {
-    Text = "Sử dụng người đánh thức vùng siêu cấp trong \"Văn bản tạm thời\" để thắng 1 lầ"
-  },
-  Task_146817_Desc = {
-    Text = "Văn bản tạm·hoàn thành"
-  },
-  Task_146818_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146819_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146820_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146821_Desc = {
-    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
-  },
-  Task_146822_Desc = {
-    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
-  },
-  Task_146823_Desc = {
-    Text = "Văn bản tạm thời·giới vực"
-  },
-  Task_146824_Desc = {
-    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
-  },
-  Task_146825_Desc = {
-    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
-  },
-  Task_146826_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146827_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146828_Desc = {
-    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
-  },
-  Task_146829_Desc = {
-    Text = "Sử dụng người đánh thức vùng hỗn loạn trong \"Văn bản tạm thời\" để thắng 2 lầ"
-  },
-  Task_146830_Desc = {
-    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
-  },
-  Task_146831_Desc = {
-    Text = "Sử dụng người đánh thức vùng siêu cấp trong \"Văn bản tạm thời\" để thắng 2 lầ"
-  },
-  Task_146832_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146833_Desc = {
-    Text = "Sử dụng người đánh thức vùng máu thịt trong \"Văn bản tạm thời\" để thắng 1 lầ"
-  },
-  Task_146834_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146835_Desc = {
-    Text = "Bản nháp·điên cuồng"
-  },
-  Task_146836_Desc = {
-    Text = "Hoàn thành tất cả thành tựu \"Văn bản tạm thời·Thông qua\""
-  },
-  Task_146837_Desc = {
-    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
-  },
-  Task_146838_Desc = {
-    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
-  },
-  Task_146839_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
-  },
-  Task_146840_Desc = {
-    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
   },
   Task_147442_Desc = {
     Text = "Sử dụng người đánh thức vùng máu thịt trong \"Văn bản tạm thời\" để thắng 2 lầ"
@@ -10210,12 +9988,6 @@ local Text_Task = readonly({
   Task_147461_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
   },
-  Task_147464_Desc = {
-    Text = "Hoàn thành duy thức tiềm hành \"bản văn tạm thời\""
-  },
-  Task_147464_Name = {
-    Text = "Văn bản tạm thời"
-  },
   Task_147465_Desc = {
     Text = "Khởi linh 6 khi nhận được Mộ Tinh·Tincture"
   },
@@ -10239,12 +10011,6 @@ local Text_Task = readonly({
   },
   Task_147476_Desc = {
     Text = "Hoàn thành tất cả thành tựu \"Văn bản tạm thời·Thông qua\""
-  },
-  Task_147478_Desc = {
-    Text = "Hoàn thành duy thức tiềm hành \"Văn bản tạm thời\" ở độ khó khó khăn"
-  },
-  Task_147478_Name = {
-    Text = "Nội dung tạm thời·khó khăn"
   },
   Task_147483_Desc = {
     Text = "Sử dụng người đánh thức vùng siêu cấp trong \"Văn bản tạm thời\" để thắng 2 lầ"
@@ -10283,7 +10049,7 @@ local Text_Task = readonly({
     Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
   },
   Task_147563_Desc = {
-    Text = "Bản nháp·điên cuồng"
+    Text = "Văn bản tạm thời·Điên rồ"
   },
   Task_147564_Desc = {
     Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
@@ -10301,7 +10067,7 @@ local Text_Task = readonly({
     Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
   },
   Task_147569_Desc = {
-    Text = "Văn bản tạm thời·giới vực"
+    Text = "Văn bản tạm thời·Cõi"
   },
   Task_147570_Desc = {
     Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
@@ -10316,82 +10082,40 @@ local Text_Task = readonly({
     Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
   },
   Task_147574_Desc = {
-    Text = "Văn bản tạm·hoàn thành"
+    Text = "Văn bản tạm thời·Hoàn thành"
   },
   Task_147575_Desc = {
     Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
   },
   Task_147676_Desc = {
-    Text = "Cấp độ người chơi đạt cấp 2"
+    Text = "Người giữ bí mật nâng cấp lần đầu"
   },
   Task_147676_Name = {
-    Text = "(Chờ đóng gói)"
+    Text = "Bài học đầu tiên"
   },
   Task_147677_Desc = {
-    Text = "Sở hữu 1 Thể thức tỉnh cấp 10"
+    Text = "Thể thức tỉnh nâng cấp lần đầu"
   },
   Task_147677_Name = {
-    Text = "(Chờ đóng gói)"
+    Text = "Khởi đầu của sự tạo hình"
   },
   Task_147678_Desc = {
     Text = "Hoàn thành Điều tra sự kiện \"Ngày Nhập Học\""
   },
   Task_147678_Name = {
-    Text = "(Chờ đóng gói)"
+    Text = "Đêm trước dài dằng dặc"
   },
   Task_147679_Desc = {
-    Text = "Sở hữu 5 Thể thức tỉnh"
+    Text = "Hoàn thành lần Hoán tỉnh đầu tiên"
   },
   Task_147679_Name = {
-    Text = "(Chờ đóng gói)"
-  },
-  Task_147894_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Task_147894_Name = {
-    Text = "Mục tiêu"
+    Text = "Đến từ bỉ ngạn"
   },
   Task_147895_Desc = {
     Text = "Hoàn thành điều tra sự kiện \"Đại Tiệc Trên Núi Tuyết\" ở độ khó khó khăn"
   },
   Task_147895_Name = {
     Text = "Giấc Ngủ Ở Độ Cao 8840m·Khó Khăn"
-  },
-  Task_147896_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Task_147896_Name = {
-    Text = "Mục tiêu"
-  },
-  Task_147897_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Task_147897_Name = {
-    Text = "Mục tiêu"
-  },
-  Task_147898_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Task_147898_Name = {
-    Text = "Mục tiêu"
-  },
-  Task_147899_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Task_147899_Name = {
-    Text = "Mục tiêu"
-  },
-  Task_147900_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Task_147900_Name = {
-    Text = "Mục tiêu"
-  },
-  Task_147901_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Task_147901_Name = {
-    Text = "Mục tiêu"
   },
   Task_147902_Desc = {
     Text = "Trong cuộc điều tra sự kiện \"@1@2\" cộng hưởng 9 lần"
@@ -10401,18 +10125,6 @@ local Text_Task = readonly({
   },
   Task_147902_Name2 = {
     Text = "Bảy Lễ Bái Của Kẻ Không Dối IV"
-  },
-  Task_147903_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Task_147903_Name = {
-    Text = "Mục tiêu"
-  },
-  Task_147904_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Task_147904_Name = {
-    Text = "Mục tiêu"
   },
   Task_147905_Desc = {
     Text = "Trong cuộc điều tra sự kiện \"@1@2\" cảm ứng 3 lần"
@@ -10449,18 +10161,6 @@ local Text_Task = readonly({
   },
   Task_147908_Name2 = {
     Text = "Giấc Ngủ Ở Độ Cao 8840m"
-  },
-  Task_147909_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Task_147909_Name = {
-    Text = "Mục tiêu"
-  },
-  Task_147910_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Task_147910_Name = {
-    Text = "Mục tiêu"
   },
   Task_148121_Desc = {
     Text = "Hoàn thành 15 lần phái cử"
@@ -10510,29 +10210,779 @@ local Text_Task = readonly({
   Task_148136_Desc = {
     Text = "Tích lũy đánh ra 300 lá bài"
   },
-  Task_148489_Desc = {
-    Text = "Hoàn thành duy thức tiềm hành \"Ngũ Nhật Đàm\""
+  Task_148901_Desc = {
+    Text = "Sử dụng Thể thức tỉnh trong siêu chiều cõi để chiến thắng 1 lần trong \"Hành trình tìm kiếm Chén Thánh\""
   },
-  Task_148489_Name = {
-    Text = "Khải Hoàn Của Kẻ Mất Quê Hương"
+  Task_148903_Desc = {
+    Text = "Hoàn thành \"Về Với Ánh Sáng\" ở độ khó điên cuồng"
   },
-  Task_148490_Desc = {
-    Text = "Hoàn thành duy thức tiềm hành \"Ngũ Nhật Đàm\" độ khó khó khăn"
+  Task_148904_Desc = {
+    Text = "Hoàn thành \"Kỵ Sĩ Vô Hình\" ở độ khó bất kỳ"
   },
-  Task_148490_Name = {
-    Text = "Khải Hoàn Của Kẻ Mất Quê Hương·Khó Khăn"
+  Task_148905_Desc = {
+    Text = "Hoàn thành \"Tận cùng hoang nguyên\" ở bất kỳ độ khó nào"
   },
-  Task_149335_Desc = {
-    Text = "Giết rồng"
+  Task_148906_Desc = {
+    Text = "Sử dụng Thể thức tỉnh Cõi thịt máu để chiến thắng 1 lần trong \"Hành trình tìm kiếm Chén Thánh\""
   },
-  Task_149335_Name = {
-    Text = "Mục tiêu"
+  Task_148907_Desc = {
+    Text = "Hoàn thành \"Lời hẹn chưa đến\" ở độ khó Điên Cuồng"
+  },
+  Task_148908_Desc = {
+    Text = "Hoàn thành \"Kỵ Sĩ Vô Hình\" ở độ khó điên cuồng"
+  },
+  Task_148909_Desc = {
+    Text = "Hoàn thành \"Cám dỗ của yêu ảnh\" ở bất kỳ độ khó nào"
+  },
+  Task_148910_Desc = {
+    Text = "Hoàn thành \"Tận cùng hoang nguyên\" ở độ khó Điên Cuồng"
+  },
+  Task_148911_Desc = {
+    Text = "Hoàn thành \"Xương khô sau cuộc chiến\" ở độ khó bất kỳ"
+  },
+  Task_148912_Desc = {
+    Text = "Hoàn thành \"Vị trí nguy hiểm\" ở bất kỳ độ khó nào"
+  },
+  Task_148913_Desc = {
+    Text = "Hoàn thành \"Xương khô sau cuộc chiến\" ở độ khó điên cuồng"
+  },
+  Task_148914_UnlockCondDesc = {
+    Text = "Vui lòng nhận gói quà trước đó"
+  },
+  Task_148915_Desc = {
+    Text = "Hoàn thành \"Tháp Bóng Tối\" ở độ khó điên cuồng"
+  },
+  Task_148916_Desc = {
+    Text = "Tỷ Lệ Đồng Điệu của Ogier: Tử Thệ đạt cấp 10"
+  },
+  Task_148917_Desc = {
+    Text = "Hoàn thành \"Tháp Bóng Tối\" ở độ khó bất kỳ"
+  },
+  Task_148918_Desc = {
+    Text = "Hoàn thành \"Hành hương về oán hận\" ở độ khó điên cuồng"
+  },
+  Task_148919_Desc = {
+    Text = "Sử dụng Thể thức tỉnh Hải Vực để chiến thắng 2 lần trong \"Hành trình tìm kiếm Chén Thánh\""
+  },
+  Task_148920_Desc = {
+    Text = "Hoàn thành \"Hành hương về oán hận\" ở độ khó bất kỳ"
+  },
+  Task_148921_Desc = {
+    Text = "Hoàn thành \"Tận cùng hoang nguyên\" ở bất kỳ độ khó nào"
+  },
+  Task_148922_Desc = {
+    Text = "Hoàn thành \"Lời hẹn chưa đến\" ở bất kỳ độ khó nào"
+  },
+  Task_148923_Desc = {
+    Text = "Hành trình tìm kiếm Chén Thánh·Điên rồ"
+  },
+  Task_148924_Desc = {
+    Text = "Khai Linh 2 khi nhận được Ogier: Tử Thệ"
+  },
+  Task_148924_Name = {
+    Text = "Khai Linh 2 khi nhận được Ogier: Tử Thệ"
+  },
+  Task_148924_UnlockCondDesc = {
+    Text = "Sự kiện@Gói quà Khai Linh Thể Thức Tỉnh Ogier: Tử Thệ 2 Sự kiện"
+  },
+  Task_148926_Desc = {
+    Text = "Hoàn thành \"Cám dỗ của yêu ảnh\" ở bất kỳ độ khó nào"
+  },
+  Task_148927_Desc = {
+    Text = "Đạt tất cả thành tựu của \"Hành trình tìm kiếm Chén Thánh·Hoàn thành\""
+  },
+  Task_148928_Desc = {
+    Text = "Hành trình tìm kiếm Chén Thánh·Hoàn thành"
+  },
+  Task_148929_Desc = {
+    Text = "Hoàn thành \"Xương khô sau cuộc chiến\" ở độ khó bất kỳ"
+  },
+  Task_148930_Desc = {
+    Text = "Sử dụng Thể thức tỉnh trong siêu chiều cõi để chiến thắng 2 lần trong \"Hành trình tìm kiếm Chén Thánh\""
+  },
+  Task_148931_Desc = {
+    Text = "Hoàn thành \"Vị trí nguy hiểm\" ở độ khó Điên Cuồng"
+  },
+  Task_148933_Desc = {
+    Text = "Sử dụng Thể thức tỉnh Hải Vực để chiến thắng 1 lần trong \"Hành trình tìm kiếm Chén Thánh\""
+  },
+  Task_148934_Desc = {
+    Text = "Hoàn thành \"Về Với Ánh Sáng\" ở độ khó bất kỳ"
+  },
+  Task_148935_Desc = {
+    Text = "Hoàn thành \"Lời hẹn chưa đến\" ở bất kỳ độ khó nào"
+  },
+  Task_148936_Desc = {
+    Text = "Hoàn thành \"Về Với Ánh Sáng\" ở độ khó bất kỳ"
+  },
+  Task_148937_Desc = {
+    Text = "Hoàn thành \"Vị trí nguy hiểm\" ở bất kỳ độ khó nào"
+  },
+  Task_148938_Desc = {
+    Text = "Sử dụng Thể thức tỉnh từ cõi hỗn mang để chiến thắng 1 lần trong \"Hành trình tìm kiếm Chén Thánh\""
+  },
+  Task_148939_Desc = {
+    Text = "Sử dụng Thể thức tỉnh Cõi thịt máu để chiến thắng 2 lần trong \"Hành trình tìm kiếm Chén Thánh\""
+  },
+  Task_148940_UnlockCondDesc = {
+    Text = "Vui lòng nhận gói quà trước đó"
+  },
+  Task_148941_Desc = {
+    Text = "Hoàn thành \"Cám dỗ của yêu ảnh\" ở độ khó Điên Cuồng"
+  },
+  Task_148942_Desc = {
+    Text = "Vượt ải Tiềm Du Ý Thức \"Năm Ngày Năm Đêm\""
+  },
+  Task_148943_Desc = {
+    Text = "Hành trình tìm kiếm Chén Thánh·Cõi"
+  },
+  Task_148944_Desc = {
+    Text = "Hoàn thành \"Tháp Bóng Tối\" ở độ khó bất kỳ"
+  },
+  Task_148945_UnlockCondDesc = {
+    Text = "Vui lòng nhận gói quà trước đó"
+  },
+  Task_148946_Desc = {
+    Text = "Hoàn thành \"Hành hương về oán hận\" ở độ khó bất kỳ"
+  },
+  Task_148947_Desc = {
+    Text = "Khi nhận Ogier: Tử Thệ đạt Khai Linh 6"
+  },
+  Task_148947_Name = {
+    Text = "Khi nhận Ogier: Tử Thệ đạt Khai Linh 6"
+  },
+  Task_148947_UnlockCondDesc = {
+    Text = "Sự kiện@Gói quà Khai Linh Thể Thức Tỉnh Ogier: Tử Thệ 2 Sự kiện"
+  },
+  Task_148948_Desc = {
+    Text = "Sử dụng Thể thức tỉnh từ cõi hỗn mang để chiến thắng 2 lần trong \"Hành trình tìm kiếm Chén Thánh\""
+  },
+  Task_148949_UnlockCondDesc = {
+    Text = "Vui lòng nhận gói quà trước đó"
+  },
+  Task_148950_Desc = {
+    Text = "Hoàn thành \"Kỵ Sĩ Vô Hình\" ở độ khó bất kỳ"
   },
   Task_149989_Desc = {
     Text = "Hoàn thành Bài sao Chương 6 6-1"
   },
   Task_149990_Desc = {
-    Text = "Nguồn gốc Orci đạt nhân cách sâu hóa 12"
+    Text = "Ogier: Tử Thệ đạt Thâm Hóa Nhân Cách 12"
+  },
+  Task_150430_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_150430_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_150431_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_150431_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_150432_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_150432_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_150433_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_150433_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_150434_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_150434_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_150435_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_150435_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_150436_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_150436_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_150437_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_150437_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_150438_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_150438_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_150439_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_150439_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_150525_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_150526_Desc = {
+    Text = "Khi Hoàn thành Sinh lực không thấp hơn 60%"
+  },
+  Task_150612_Desc = {
+    Text = "Trong trạng thái tất cả bảo vật của nó đều bị hư hại nghiêm trọng, hãy đánh bại \"Sâu Núi\" trong vòng 15 lượt."
+  },
+  Task_150612_Name = {
+    Text = "Thất Tinh Liên Châu·Ẩn"
+  },
+  Task_150931_Name = {
+    Text = "Vượt lại ải nhánh Ogier: Tử Thệ Thường 5"
+  },
+  Task_151264_Desc = {
+    Text = "Thức tỉnh 30 lần"
+  },
+  Task_151265_Desc = {
+    Text = "Đăng nhập tổng cộng 1 ngày"
+  },
+  Task_151266_Desc = {
+    Text = "Tích lũy đánh ra 300 lá bài"
+  },
+  Task_151267_Desc = {
+    Text = "Thức tỉnh 30 lần"
+  },
+  Task_151268_Desc = {
+    Text = "Sử dụng hỗ trợ 3 lần"
+  },
+  Task_151269_Desc = {
+    Text = "Hoàn thành 15 lần phái cử"
+  },
+  Task_151270_Desc = {
+    Text = "Giá trị luyện tập ở khu vực d-khu vực đạt đến 100"
+  },
+  Task_151271_Desc = {
+    Text = "Giá trị luyện tập ở khu vực d-khu vực đạt đến 100"
+  },
+  Task_151272_Desc = {
+    Text = "Sử dụng hỗ trợ 3 lần"
+  },
+  Task_151273_Desc = {
+    Text = "Hoàn thành nhiệm vụ mùa bất kỳ trong \"Thử Thách Cấm Kỵ\""
+  },
+  Task_151274_Desc = {
+    Text = "\"Ion Hoạt Tính Tinh Túy\"đạt 1000"
+  },
+  Task_151275_Desc = {
+    Text = "Hoàn thành 15 lần phái cử"
+  },
+  Task_151276_Desc = {
+    Text = "Đăng nhập tổng cộng 1 ngày"
+  },
+  Task_151277_Desc = {
+    Text = "\"Ion Hoạt Tính Tinh Túy\"đạt 1000"
+  },
+  Task_151278_Desc = {
+    Text = "Hoàn thành nhiệm vụ mùa bất kỳ trong \"Thử Thách Cấm Kỵ\""
+  },
+  Task_151279_Desc = {
+    Text = "Tích lũy đánh ra 300 lá bài"
+  },
+  Task_151306_Desc = {
+    Text = "Phù Thủy Lúc Nửa Đêm·Độc Quyền Giới Hạn"
+  },
+  Task_151307_Desc = {
+    Text = "Phù Thủy Lúc Nửa Đêm Ⅶ"
+  },
+  Task_151308_Desc = {
+    Text = "Phù Thủy Lúc Nửa ĐêmⅡ"
+  },
+  Task_151309_Desc = {
+    Text = "Phù Thủy Lúc Nửa Đêm Ⅲ"
+  },
+  Task_151311_Desc = {
+    Text = "Phù Thủy Lúc Nửa ĐêmⅠ"
+  },
+  Task_151313_Desc = {
+    Text = "Phù Thủy Lúc Nửa Đêm Ⅵ"
+  },
+  Task_151315_Desc = {
+    Text = "Phù Thủy Lúc Nửa Đêm Ⅴ"
+  },
+  Task_151318_Desc = {
+    Text = "Phù Thủy Lúc Nửa Đêm Ⅳ"
+  },
+  Task_151321_Desc = {
+    Text = "Phù Thủy Lúc Nửa Đêm·Miễn Phí"
+  },
+  Task_151358_Desc = {
+    Text = "Cuộc chiến cuối cùng giành chiến thắng trong vòng 10 hiệp"
+  },
+  Task_151469_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_151469_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_151470_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_151470_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_151471_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_151471_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_151472_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_151472_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_151473_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_151473_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_151474_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_151474_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_151475_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_151475_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_151476_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_151476_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_151477_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_151477_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_151478_Desc = {
+    Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
+  },
+  Task_151478_Name = {
+    Text = "Vượt qua hoàn hảo"
+  },
+  Task_151857_Desc = {
+    Text = "Hoàn thành \"Bình Minh Hé Lộ\" ở bất kỳ độ khó nào"
+  },
+  Task_151858_Desc = {
+    Text = "Hoàn thành \"Sát Nhân\" ở bất kỳ độ khó nào"
+  },
+  Task_151859_Desc = {
+    Text = "Hoàn thành tất cả thành tựu của \"Đêm Của Sát Nhân·Hoàn thành\""
+  },
+  Task_151860_Desc = {
+    Text = "Hoàn thành \"Tiên Tri\" ở bất kỳ độ khó nào"
+  },
+  Task_151861_Desc = {
+    Text = "Hoàn thành \"Bảo Vệ\" ở bất kỳ độ khó nào"
+  },
+  Task_151862_Desc = {
+    Text = "Đêm Của Sát Nhân·Hoàn thành"
+  },
+  Task_151863_Desc = {
+    Text = "Dùng Thể thức tỉnh Cõi thịt máu giành chiến thắng 1 lần trong \"Đêm Của Sát Nhân\""
+  },
+  Task_151864_Desc = {
+    Text = "Khi nhận Vivian khởi linh 6"
+  },
+  Task_151864_Name = {
+    Text = "Khi nhận Vivian khởi linh 6"
+  },
+  Task_151864_UnlockCondDesc = {
+    Text = "Sự kiện@Sự kiện gói quà khởi linh 2 Thể thức tỉnh Vivian"
+  },
+  Task_151865_Desc = {
+    Text = "Dùng Thể thức tỉnh trong siêu chiều cõi giành chiến thắng 1 lần trong \"Đêm Của Sát Nhân\""
+  },
+  Task_151866_Desc = {
+    Text = "Hoàn thành \"Phù Thủy\" ở bất kỳ độ khó nào"
+  },
+  Task_151867_Desc = {
+    Text = "Hoàn thành \"Tiên Tri\" ở bất kỳ độ khó nào"
+  },
+  Task_151868_Desc = {
+    Text = "Hoàn thành \"Bình Minh Hé Lộ\" độ khó điên cuồng"
+  },
+  Task_151869_Desc = {
+    Text = "Hoàn thành \"Bảo Vệ\" độ khó điên cuồng"
+  },
+  Task_151870_Desc = {
+    Text = "Hoàn thành \"Phù Thủy\" độ khó điên cuồng"
+  },
+  Task_151872_Desc = {
+    Text = "Dùng Thể thức tỉnh Cõi thịt máu giành chiến thắng 2 lần trong \"Đêm Của Sát Nhân\""
+  },
+  Task_151874_Desc = {
+    Text = "Đêm Của Sát Nhân·Cõi"
+  },
+  Task_151875_Desc = {
+    Text = "Hoàn thành duy thức tiềm hành \"Nhật Ký của Công Chúa\""
+  },
+  Task_151876_Desc = {
+    Text = "Dùng Thể thức tỉnh từ cõi hỗn mang giành chiến thắng 1 lần trong \"Đêm Của Sát Nhân\""
+  },
+  Task_151877_Desc = {
+    Text = "Hoàn thành \"Thợ Săn\" ở bất kỳ độ khó nào"
+  },
+  Task_151878_Desc = {
+    Text = "Hoàn thành \"Đêm Đến, Nhắm Mắt Lại\" độ khó điên cuồng"
+  },
+  Task_151879_Desc = {
+    Text = "Hoàn thành \"Thợ Săn\" ở bất kỳ độ khó nào"
+  },
+  Task_151880_Desc = {
+    Text = "Hoàn thành \"Tiên Tri\" độ khó điên cuồng"
+  },
+  Task_151881_Desc = {
+    Text = "Khi nhận Vivian khởi linh 2"
+  },
+  Task_151881_Name = {
+    Text = "Khi nhận Vivian khởi linh 2"
+  },
+  Task_151881_UnlockCondDesc = {
+    Text = "Sự kiện@Sự kiện gói quà khởi linh 2 Thể thức tỉnh Vivian"
+  },
+  Task_151882_Desc = {
+    Text = "Dùng Thể thức tỉnh Hải Vực giành chiến thắng 2 lần trong \"Đêm Của Sát Nhân\""
+  },
+  Task_151883_UnlockCondDesc = {
+    Text = "Vui lòng nhận gói quà trước đó"
+  },
+  Task_151884_UnlockCondDesc = {
+    Text = "Vui lòng nhận gói quà trước đó"
+  },
+  Task_151885_Desc = {
+    Text = "Hoàn thành \"Sát Nhân\" độ khó điên cuồng"
+  },
+  Task_151886_Desc = {
+    Text = "Hoàn thành \"Đêm Đến, Nhắm Mắt Lại\" ở bất kỳ độ khó nào"
+  },
+  Task_151887_Desc = {
+    Text = "Hoàn thành \"Đêm Đến, Nhắm Mắt Lại\" ở bất kỳ độ khó nào"
+  },
+  Task_151889_UnlockCondDesc = {
+    Text = "Vui lòng nhận gói quà trước đó"
+  },
+  Task_151890_Desc = {
+    Text = "Hoàn thành \"Bảo Vệ\" ở bất kỳ độ khó nào"
+  },
+  Task_151891_Desc = {
+    Text = "Dùng Thể thức tỉnh từ cõi hỗn mang giành chiến thắng 2 lần trong \"Đêm Của Sát Nhân\""
+  },
+  Task_151892_Desc = {
+    Text = "Dùng Thể thức tỉnh trong siêu chiều cõi giành chiến thắng 2 lần trong \"Đêm Của Sát Nhân\""
+  },
+  Task_151893_Desc = {
+    Text = "Hoàn thành \"Sát Nhân\" ở bất kỳ độ khó nào"
+  },
+  Task_151894_Desc = {
+    Text = "Hoàn thành \"Bình Minh Hé Lộ\" ở bất kỳ độ khó nào"
+  },
+  Task_151895_Desc = {
+    Text = "Hoàn thành \"Thợ Săn\" độ khó điên cuồng"
+  },
+  Task_151896_Desc = {
+    Text = "Dùng Thể thức tỉnh Hải Vực giành chiến thắng 1 lần trong \"Đêm Của Sát Nhân\""
+  },
+  Task_151897_Desc = {
+    Text = "Đêm Của Sát Nhân·Điên rồ"
+  },
+  Task_151898_Desc = {
+    Text = "Hoàn thành \"Phù Thủy\" ở bất kỳ độ khó nào"
+  },
+  Task_151899_UnlockCondDesc = {
+    Text = "Vui lòng nhận gói quà trước đó"
+  },
+  Task_151900_Desc = {
+    Text = "Tỷ lệ đồng điều của Vivian đạt cấp 10"
+  },
+  Task_151901_Desc = {
+    Text = "Vivian đạt sâu hóa nhân cách 12"
+  },
+  Task_152047_Desc = {
+    Text = "Giết rồng"
+  },
+  Task_152047_Name = {
+    Text = "Mục tiêu"
+  },
+  Task_152048_Desc = {
+    Text = "Hoàn thành Tiềm Du Ý Thức \"Năm Ngày Năm Đêm\""
+  },
+  Task_152048_Name = {
+    Text = "Khải Hoàn Của Kẻ Mất Quê Hương"
+  },
+  Task_152049_Desc = {
+    Text = "Hoàn thành Tiềm Du Ý Thức \"Năm Ngày Năm Đêm\" độ khó Khó"
+  },
+  Task_152049_Name = {
+    Text = "Khải Hoàn Của Kẻ Mất Quê Hương·Khó khăn"
+  },
+  Task_152382_Desc = {
+    Text = "Văn bản tạm thời·Miễn phí"
+  },
+  Task_152383_Desc = {
+    Text = "Văn bản tạm thờiIII"
+  },
+  Task_152384_Desc = {
+    Text = "Văn bản tạm thờiVII"
+  },
+  Task_152385_Desc = {
+    Text = "Bản văn tạm II"
+  },
+  Task_152386_Desc = {
+    Text = "Văn bản tạm I"
+  },
+  Task_152387_Desc = {
+    Text = "Văn bản tạm thờiV"
+  },
+  Task_152388_Desc = {
+    Text = "Văn bản tạm thờiVI"
+  },
+  Task_152389_Desc = {
+    Text = "Văn bản Tạm thời · Đặc Quyền Có Thời Hạn"
+  },
+  Task_152390_Desc = {
+    Text = "Văn bản tạm thờiIV"
+  },
+  Task_152741_Desc = {
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
+  },
+  Task_152742_Desc = {
+    Text = "Sử dụng người đánh thức vùng máu thịt trong \"Văn bản tạm thời\" để thắng 1 lầ"
+  },
+  Task_152743_Desc = {
+    Text = "Sử dụng người đánh thức vùng biển sâu trong \"Văn bản tạm thời\" để thắng 2 lầ"
+  },
+  Task_152744_Desc = {
+    Text = "Sử dụng người đánh thức vùng máu thịt trong \"Văn bản tạm thời\" để thắng 2 lầ"
+  },
+  Task_152745_Desc = {
+    Text = "Sử dụng người đánh thức vùng siêu cấp trong \"Văn bản tạm thời\" để thắng 1 lầ"
+  },
+  Task_152746_Desc = {
+    Text = "Sử dụng người đánh thức vùng hỗn loạn trong \"Văn bản tạm thời\" để thắng 2 lầ"
+  },
+  Task_152747_Desc = {
+    Text = "Sử dụng người đánh thức vùng hỗn loạn trong \"Văn bản tạm thời\" để thắng 1 lầ"
+  },
+  Task_152748_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_152749_Desc = {
+    Text = "Hoàn thành tất cả thành tựu \"Văn bản tạm thời·Thông qua\""
+  },
+  Task_152750_Desc = {
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
+  },
+  Task_152751_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_152752_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_152753_Desc = {
+    Text = "Sử dụng người đánh thức vùng siêu cấp trong \"Văn bản tạm thời\" để thắng 2 lầ"
+  },
+  Task_152754_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_152755_Desc = {
+    Text = "Sử dụng người đánh thức vùng biển sâu trong \"Văn bản tạm thời\" để thắng 1 lầ"
+  },
+  Task_152910_Desc = {
+    Text = "Liên kết tài khoản Discord trong \"Hội Cựu Sinh Viên-Cộng đồng\""
+  },
+  Task_152954_Desc = {
+    Text = "Đăng nhập tổng cộng 1 ngày"
+  },
+  Task_152955_Desc = {
+    Text = "Hoàn thành nhiệm vụ mùa bất kỳ trong \"Thử Thách Cấm Kỵ\""
+  },
+  Task_152956_Desc = {
+    Text = "\"Ion Hoạt Tính Tinh Túy\"đạt 1000"
+  },
+  Task_152957_Desc = {
+    Text = "Hoàn thành 15 lần phái cử"
+  },
+  Task_152958_Desc = {
+    Text = "Hoàn thành nhiệm vụ mùa bất kỳ trong \"Thử Thách Cấm Kỵ\""
+  },
+  Task_152959_Desc = {
+    Text = "Thức tỉnh 30 lần"
+  },
+  Task_152960_Desc = {
+    Text = "Giá trị luyện tập ở khu vực d-khu vực đạt đến 100"
+  },
+  Task_152961_Desc = {
+    Text = "Đăng nhập tổng cộng 1 ngày"
+  },
+  Task_152962_Desc = {
+    Text = "Tích lũy đánh ra 300 lá bài"
+  },
+  Task_152963_Desc = {
+    Text = "Thức tỉnh 30 lần"
+  },
+  Task_152964_Desc = {
+    Text = "Tích lũy đánh ra 300 lá bài"
+  },
+  Task_152965_Desc = {
+    Text = "Sử dụng hỗ trợ 3 lần"
+  },
+  Task_152966_Desc = {
+    Text = "\"Ion Hoạt Tính Tinh Túy\"đạt 1000"
+  },
+  Task_152967_Desc = {
+    Text = "Sử dụng hỗ trợ 3 lần"
+  },
+  Task_152968_Desc = {
+    Text = "Giá trị luyện tập ở khu vực d-khu vực đạt đến 100"
+  },
+  Task_152969_Desc = {
+    Text = "Hoàn thành 15 lần phái cử"
+  },
+  Task_153844_Desc = {
+    Text = "Nhận Thần Vương·Tulô khi Khởi linh 2"
+  },
+  Task_153844_Name = {
+    Text = "Nhận Thần Vương·Tulô khi Khởi linh 2"
+  },
+  Task_153844_UnlockCondDesc = {
+    Text = "Sự kiện@Sự kiện gói quà Khởi linh 2 của Thể thức tỉnh Thần Vương·Tulô"
+  },
+  Task_153845_UnlockCondDesc = {
+    Text = "Vui lòng nhận gói quà trước đó"
+  },
+  Task_153846_UnlockCondDesc = {
+    Text = "Vui lòng nhận gói quà trước đó"
+  },
+  Task_153847_Desc = {
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
+  },
+  Task_153848_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_153849_Desc = {
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
+  },
+  Task_153850_UnlockCondDesc = {
+    Text = "Vui lòng nhận gói quà trước đó"
+  },
+  Task_153851_Desc = {
+    Text = "Sử dụng người đánh thức vùng biển sâu trong \"Văn bản tạm thời\" để thắng 2 lầ"
+  },
+  Task_153852_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_153853_Desc = {
+    Text = "Sử dụng người đánh thức vùng máu thịt trong \"Văn bản tạm thời\" để thắng 1 lầ"
+  },
+  Task_153854_Desc = {
+    Text = "Sử dụng người đánh thức vùng hỗn loạn trong \"Văn bản tạm thời\" để thắng 2 lầ"
+  },
+  Task_153855_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_153856_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_153857_Desc = {
+    Text = "Thần Vương·Tulô đạt nhân cách sâu hóa 12"
+  },
+  Task_153858_Desc = {
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
+  },
+  Task_153859_Desc = {
+    Text = "Sử dụng người đánh thức vùng hỗn loạn trong \"Văn bản tạm thời\" để thắng 1 lầ"
+  },
+  Task_153860_Desc = {
+    Text = "Sử dụng người đánh thức vùng biển sâu trong \"Văn bản tạm thời\" để thắng 1 lầ"
+  },
+  Task_153861_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_153862_Desc = {
+    Text = "Sử dụng người đánh thức vùng máu thịt trong \"Văn bản tạm thời\" để thắng 2 lầ"
+  },
+  Task_153863_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_153864_Desc = {
+    Text = "Hoàn thành tất cả thành tựu \"Văn bản tạm thời·Thông qua\""
+  },
+  Task_153865_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_153866_Desc = {
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
+  },
+  Task_153867_Desc = {
+    Text = "Thần Vương·Tulô đạt tỷ lệ đồng điều cấp 10"
+  },
+  Task_153868_Desc = {
+    Text = "Văn bản tạm thời·Điên rồ"
+  },
+  Task_153869_Desc = {
+    Text = "Văn bản tạm thời·Cõi"
+  },
+  Task_153870_Desc = {
+    Text = "Nhận Thần Vương·Tulô khi Khởi linh 6"
+  },
+  Task_153870_Name = {
+    Text = "Nhận Thần Vương·Tulô khi Khởi linh 6"
+  },
+  Task_153870_UnlockCondDesc = {
+    Text = "Sự kiện@Sự kiện gói quà Khởi linh 2 của Thể thức tỉnh Thần Vương·Tulô"
+  },
+  Task_153871_Desc = {
+    Text = "Sử dụng người đánh thức vùng siêu cấp trong \"Văn bản tạm thời\" để thắng 1 lầ"
+  },
+  Task_153872_Desc = {
+    Text = "Sử dụng người đánh thức vùng siêu cấp trong \"Văn bản tạm thời\" để thắng 2 lầ"
+  },
+  Task_153873_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_153874_Desc = {
+    Text = "Văn bản tạm thời·Hoàn thành"
+  },
+  Task_153875_Desc = {
+    Text = "Đánh bại độ khó điên loạn \"Văn bản tạm thời\""
+  },
+  Task_153877_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_153878_Desc = {
+    Text = "Hoàn thành \"văn bản tạm thời\" bất kỳ độ khó nào"
+  },
+  Task_153880_UnlockCondDesc = {
+    Text = "Vui lòng nhận gói quà trước đó"
+  },
+  Task_153964_Desc = {
+    Text = "Hoàn thành duy thức tiềm hành \"Nhật Ký của Công Chúa\""
+  },
+  Task_153964_Name = {
+    Text = "Chiếc mũ tệ nhất thế giới"
   },
   Task_19734_Desc = {
     Text = "Hoàn thành chiến dịch siêu việt·khe hởVI"
@@ -10712,7 +11162,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_21007_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21008_Desc = {
     Text = "Khi hoàn thành, không có quá 1 thẻ triệu chứng"
@@ -10736,19 +11186,19 @@ local Text_Task = readonly({
     Text = "Hoàn thành với ít nhất 5 sáng tạo"
   },
   Task_21011_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21012_Desc = {
     Text = "Hoàn thành với ít nhất 5 sáng tạo"
   },
   Task_21012_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21013_Desc = {
     Text = "Hoàn thành với ít nhất 5 sáng tạo"
   },
   Task_21013_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21014_Desc = {
     Text = "Cuộc chiến cuối cùng, trong một lượt tối thiểu tăng thêm lá chắn bằng 50% máu tối đa"
@@ -10904,13 +11354,13 @@ local Text_Task = readonly({
     Text = "Hoàn thành với ít nhất 5 sáng tạo"
   },
   Task_21040_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21041_Desc = {
     Text = "Hoàn thành với ít nhất 5 sáng tạo"
   },
   Task_21041_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21042_Desc = {
     Text = "Khi vượt qua, sức sống không được thấp hơn 50%"
@@ -10970,7 +11420,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 2 vật phẩm"
   },
   Task_21051_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21052_Desc = {
     Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
@@ -11012,7 +11462,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_21058_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21059_Desc = {
     Text = "Độ khám phá đạt 100%"
@@ -11048,7 +11498,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 2 vật phẩm"
   },
   Task_21064_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21065_Desc = {
     Text = "Khi hoàn thành, số lượng thẻ triệu chứng không vượt quá 2"
@@ -11078,7 +11528,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_21069_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21070_Desc = {
     Text = "Cuộc chiến cuối cùng, một lượt đánh ra ít nhất 4 thẻ bài"
@@ -11258,7 +11708,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_21099_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21100_Desc = {
     Text = "Khi vượt qua, sức sống không được thấp hơn 50%"
@@ -11276,7 +11726,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 8 món đồ"
   },
   Task_21102_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21103_Desc = {
     Text = "Khi hoàn thành, không có quá 1 thẻ triệu chứng"
@@ -11492,7 +11942,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_21139_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21140_Desc = {
     Text = "Cuộc chiến cuối cùng, đánh ra ít nhất 5 thẻ trong 1 lượt"
@@ -11522,7 +11972,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 2 vật phẩm"
   },
   Task_21144_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21145_Desc = {
     Text = "Hoàn thành khi dùng điểm liên lạc hồi sức sống không quá 1 lần"
@@ -11534,7 +11984,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_21146_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21147_Desc = {
     Text = "Khi hoàn thành, số lượng thẻ triệu chứng không vượt quá 2"
@@ -11594,7 +12044,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 8 món đồ"
   },
   Task_21156_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21157_Desc = {
     Text = "Khi vượt qua, sức sống không được thấp hơn 50%"
@@ -11642,7 +12092,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_21164_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21165_Desc = {
     Text = "Cuộc chiến cuối cùng, một lượt đánh ra ít nhất 4 thẻ bài"
@@ -11876,7 +12326,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 2 vật phẩm"
   },
   Task_21204_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21205_Desc = {
     Text = "Khi hoàn thành, số lượng thẻ triệu chứng không vượt quá 2"
@@ -11906,7 +12356,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_21209_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21210_Desc = {
     Text = "Cuộc chiến cuối cùng, một lượt đánh ra ít nhất 4 thẻ bài"
@@ -11984,7 +12434,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_21222_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21223_Desc = {
     Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
@@ -12008,7 +12458,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 2 vật phẩm"
   },
   Task_21226_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21227_Desc = {
     Text = "Nhận được ít nhất 4 loại khắc ấn khác nhau"
@@ -12200,7 +12650,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_21258_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21259_Desc = {
     Text = "Cuộc chiến cuối cùng, đánh ra ít nhất 5 thẻ trong 1 lượt"
@@ -12236,7 +12686,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 2 vật phẩm"
   },
   Task_21264_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21265_Desc = {
     Text = "Cuộc chiến cuối cùng giành chiến thắng trong vòng 10 hiệp"
@@ -12278,7 +12728,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành với ít nhất 5 sáng tạo"
   },
   Task_21271_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_21272_Desc = {
     Text = "Cuộc chiến cuối cùng giành chiến thắng trong vòng 10 hiệp"
@@ -12776,7 +13226,7 @@ local Text_Task = readonly({
     Text = "Nhận được 11 khắcăng và 100 điểm"
   },
   Task_23715_Name = {
-    Text = "Sức mạnh khắcăng  <size=20><color=#747474>nhận được 11 khắcăng</color></size>"
+    Text = "Lực Khắc Ấn  <size=20><color=#747474>Nhận 11 Khắc ấn</color></size>"
   },
   Task_23716_Desc = {
     Text = "Cuộc chiến cuối cùng, trong một lượt gây 50% thương của thủ lĩnh, nhận được 100 điểm"
@@ -12854,7 +13304,7 @@ local Text_Task = readonly({
     Text = "Nhận được 10 khắcăng và 100 điểm"
   },
   Task_23876_Name = {
-    Text = "Sức mạnh khắcăng  <size=20><color=#747474>nhận được 10 khắcăng</color></size>"
+    Text = "Lực Khắc Ấn  <size=20><color=#747474>Nhận 10 Khắc ấn</color></size>"
   },
   Task_23877_Desc = {
     Text = "Cuộc chiến cuối cùng, trong một lượt sử dụng “cơn thịnh nộ bùng phát” ít nhất 4 lần, nhận được 100 điểm"
@@ -12920,7 +13370,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành với ít nhất 5 sáng tạo"
   },
   Task_24139_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_24140_Desc = {
     Text = "Cuộc chiến cuối cùng, trong một lượt, đánh ít nhất 6 thẻ bài"
@@ -12932,7 +13382,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành với ít nhất 5 sáng tạo"
   },
   Task_24141_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_24142_Desc = {
     Text = "Cuộc chiến cuối cùng, trong một lượt, đánh ít nhất 6 thẻ bài"
@@ -13016,7 +13466,7 @@ local Text_Task = readonly({
     Text = "Với 7/9/11 khắcăng, đạt 30/60/100 điểm."
   },
   Task_24458_Name = {
-    Text = "Sức mạnh khắc ấn<size=20><color=#747474>nhận được 7 khắc ấn</color></size>"
+    Text = "Lực Khắc Ấn<size=20><color=#747474>Nhận 7 Khắc ấn</color></size>"
   },
   Task_24459_Desc = {
     Text = "Nhận được 4/5/6 vật tạo vàng, nhận được 30/60/100 điểm."
@@ -13136,19 +13586,19 @@ local Text_Task = readonly({
     Text = "Nhận được 6/7/8 vật phẩm sáng tạo, nhận được 30/60/100 điểm."
   },
   Task_24478_Name = {
-    Text = "Trở về với đầy túi<size=20><color=#747474>nhận được 7 sáng tạo</color></size>"
+    Text = "Đầy Ắp Trở Về<size=20><color=#747474>Nhận 7 Di vật</color></size>"
   },
   Task_24479_Desc = {
     Text = "Nhận được 6/7/8 vật phẩm sáng tạo, nhận được 30/60/100 điểm."
   },
   Task_24479_Name = {
-    Text = "Trở về với đầy tay<size=20><color=#747474>nhận được 6 sáng tạo</color></size>"
+    Text = "Đầy Ắp Trở Về<size=20><color=#747474>Nhận 6 Di vật</color></size>"
   },
   Task_24480_Desc = {
     Text = "Cuộc chiến cuối cùng trong một lượt chơi nhận được lá chắn tương đương 25%/50%/75% sức sống tối đa, nhận được 30/60/100 điểm."
   },
   Task_24480_Name = {
-    Text = "Thân thép<size=20><color=#747474>cuộc chiến cuối cùng nhận được lá chắn bằng 25% máu tối đa mỗi lượt</color></size>"
+    Text = "Thân hình bằng thép<size=20><color=#747474>Trong một lượt Trận chiến cuối, nhận lá chắn bằng 25% Sinh lực tối đa</color></size>"
   },
   Task_24481_Desc = {
     Text = "Cuộc chiến cuối cùng, trong một lượt gây thương tích bằng 20%/30%/40% máu tối đa của thủ lĩnh, nhận 30/60/100 điểm."
@@ -13160,7 +13610,7 @@ local Text_Task = readonly({
     Text = "Nhận được 6/7/8 vật phẩm sáng tạo, nhận được 30/60/100 điểm."
   },
   Task_24482_Name = {
-    Text = "Về với đầy tay<size=20><color=#747474>nhận được 8 sáng tạo</color></size>"
+    Text = "Đầy Ắp Trở Về<size=20><color=#747474>Nhận 8 Di vật</color></size>"
   },
   Task_24483_Desc = {
     Text = "Nhận được 5/7/9 loại khắcăng khác nhau và đạt 30/60/100 điểm."
@@ -13208,7 +13658,7 @@ local Text_Task = readonly({
     Text = "Cuộc chiến cuối cùng trong một lượt chơi nhận được lá chắn tương đương 25%/50%/75% sức sống tối đa, nhận được 30/60/100 điểm."
   },
   Task_24490_Name = {
-    Text = "Thân thép<size=20><color=#747474>cuộc chiến cuối cùng tạo ra lá chắn bằng 50% máu tối đa mỗi lượt</color></size>"
+    Text = "Thân hình bằng thép<size=20><color=#747474>Trong một lượt Trận chiến cuối, nhận lá chắn bằng 50% Sinh lực tối đa</color></size>"
   },
   Task_24491_Desc = {
     Text = "Cuộc chiến cuối cùng, mỗi lượt đánh ra 5/7/9 thẻ bài, nhận được 30/60/100 điểm."
@@ -13220,7 +13670,7 @@ local Text_Task = readonly({
     Text = "Với 7/9/11 khắcăng, đạt 30/60/100 điểm."
   },
   Task_24492_Name = {
-    Text = "Lực của khắcăng<size=20><color=#747474>nhận được 11 dấu khắcăng</color></size>"
+    Text = "Lực Khắc Ấn<size=20><color=#747474>Nhận 11 Khắc ấn</color></size>"
   },
   Task_24493_Desc = {
     Text = "Cuộc chiến cuối cùng, mỗi lượt đánh ra 5/7/9 thẻ bài, nhận được 30/60/100 điểm."
@@ -13238,7 +13688,7 @@ local Text_Task = readonly({
     Text = "Cuộc chiến cuối cùng trong một lượt chơi nhận được lá chắn tương đương 25%/50%/75% sức sống tối đa, nhận được 30/60/100 điểm."
   },
   Task_24495_Name = {
-    Text = "Thân thép<size=20><color=#747474>cuộc chiến cuối cùng cấp lá chắn bằng 75% máu tối đa</color></size>"
+    Text = "Thân hình bằng thép<size=20><color=#747474>Trong một lượt Trận chiến cuối, nhận lá chắn bằng 75% Sinh lực tối đa</color></size>"
   },
   Task_24496_Desc = {
     Text = "Cuộc chiến cuối cùng, trong một lượt gây thương tích bằng 20%/30%/40% máu tối đa của thủ lĩnh, nhận 30/60/100 điểm."
@@ -13736,34 +14186,34 @@ local Text_Task = readonly({
     Text = "Thực Tướng Tìm Kiếm<size=20><color=#747474>có 6 sáng tạo</color></size>"
   },
   Task_40471_Desc = {
-    Text = "Cuộc chiến cuối cùng 11/10/9/8 lượt, giành được 250/500/750/1000\n/1000 điểm."
+    Text = "Trận chiến cuối giành chiến thắng trong vòng 11/10/9/8 hiệp, nhận 250/500/750/1000 điểm."
   },
   Task_40471_Name = {
-    Text = "Chìm Mơ Tật Đi<size=20><color=#747474>đánh bại thủ lĩnh trong vòng 8 lượt</color></size>"
+    Text = "Chạy Nhanh trong Mộng<size=20><color=#747474>đánh bại thủ lĩnh trong vòng 8 lượt</color></size>"
   },
   Task_40472_Desc = {
-    Text = "Cuộc chiến cuối cùng 11/10/9/8 lượt, giành được 250/500/750/1000\n/1000 điểm."
+    Text = "Trận chiến cuối giành chiến thắng trong vòng 11/10/9/8 hiệp, nhận 250/500/750/1000 điểm."
   },
   Task_40472_Name = {
-    Text = "Chìm Mơ Tật Đi<size=20><color=#747474>đánh bại thủ lĩnh trong vòng 8 lượt</color></size>"
+    Text = "Chạy Nhanh trong Mộng<size=20><color=#747474>đánh bại thủ lĩnh trong vòng 8 lượt</color></size>"
   },
   Task_40473_Desc = {
-    Text = "Cuộc chiến cuối cùng 11/10/9/8 lượt, giành được 250/500/750/1000\n/1000 điểm."
+    Text = "Trận chiến cuối giành chiến thắng trong vòng 11/10/9/8 hiệp, nhận 250/500/750/1000 điểm."
   },
   Task_40473_Name = {
-    Text = "Đi nhanh trong giấc mơ<size=20><color=#747474>khiến boss thất bại trong vòng 9 lượt</color></size>"
+    Text = "Chạy Nhanh trong Mộng<size=20><color=#747474>đánh bại thủ lĩnh trong vòng 9 lượt</color></size>"
   },
   Task_40474_Desc = {
-    Text = "Cuộc chiến cuối cùng 11/10/9/8 lượt, giành được 250/500/750/1000\n/1000 điểm."
+    Text = "Trận chiến cuối giành chiến thắng trong vòng 11/10/9/8 hiệp, nhận 250/500/750/1000 điểm."
   },
   Task_40474_Name = {
-    Text = "Đi nhanh trong giấc mơ<size=20><color=#747474>đánh bại trùm trong vòng 10 lượt</color></size>"
+    Text = "Chạy Nhanh trong Mộng<size=20><color=#747474>đánh bại thủ lĩnh trong vòng 10 hiệp</color></size>"
   },
   Task_40475_Desc = {
-    Text = "Cuộc chiến cuối cùng 11/10/9/8 lượt, giành được 250/500/750/1000\n/1000 điểm."
+    Text = "Trận chiến cuối giành chiến thắng trong vòng 11/10/9/8 hiệp, nhận 250/500/750/1000 điểm."
   },
   Task_40475_Name = {
-    Text = "Bước Nhanh Trong Mơ<size=20><color=#747474>đánh bại thủ lĩnh trong vòng 11 lượt</color></size>"
+    Text = "Chạy Nhanh trong Mộng<size=20><color=#747474>đánh bại thủ lĩnh trong vòng 11 hiệp</color></size>"
   },
   Task_40476_Desc = {
     Text = "Cuộc chiến cuối cùng giành chiến thắng, được 1000 điểm."
@@ -13832,28 +14282,28 @@ local Text_Task = readonly({
     Text = "Mục tiêu"
   },
   Task_43561_Desc = {
-    Text = "Hoàn thành chương 6 của cốt truyện điều tra chính \"sao sao đảo ngược\""
+    Text = "Hoàn thành chương 6 của điều tra hành động \"Ngôi sao xoắn\""
   },
   Task_43562_Desc = {
-    Text = "Hoàn thành điều tra chương 5 của câu chuyện chính \"Mắt Bão\""
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\""
   },
   Task_43563_Desc = {
-    Text = "Hoàn thành chương 3 của cốt truyện chính \"Cẩn thận chó dữ\""
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\""
   },
   Task_43564_Desc = {
-    Text = "Hoàn thành chương 6 của cốt truyện chính \"sao sao đảo ngược\"ở độ khó khó khăn"
+    Text = "Hoàn thành chương 6 của điều tra hành động \"Ngôi sao xoắn\" ở độ khó Khó khăn"
   },
   Task_43565_Desc = {
-    Text = "Hoàn thành chương 4 của cốt truyện chính \"Trong im lặng\"ở độ khó khó khăn"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\" ở độ khó Khó khăn"
   },
   Task_43566_Desc = {
-    Text = "Hoàn thành điều tra chương 3 của cốt truyện chính \"Cẩn thận chó dữ\"ở độ khó cao"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\" ở độ khó Khó khăn"
   },
   Task_43567_Desc = {
-    Text = "Hoàn thành nhiệm vụ điều tra chương 5 của cốt truyện chính \"Mắt Bão\"ở độ khó khó khăn"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\" ở độ khó Khó khăn"
   },
   Task_43568_Desc = {
-    Text = "Hoàn thành điều tra chương 4 của câu chuyện chính \"Trong im lặng\""
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\""
   },
   Task_43822_Desc = {
     Text = "Có 1 thức tỉnh thể cấp 80"
@@ -15268,7 +15718,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_49772_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_49773_Desc = {
     Text = "Nhận được ít nhất 4 loại khắc ấn khác nhau"
@@ -15310,7 +15760,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_49779_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_49780_Desc = {
     Text = "Nhận được ít nhất 4 loại khắc ấn khác nhau"
@@ -15376,7 +15826,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 7 tạo vật"
   },
   Task_49790_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_49791_Desc = {
     Text = "Khi hoàn thành, không sử dụng điểm liên lạc để hồi phục sức sống"
@@ -15466,7 +15916,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 7 tạo vật"
   },
   Task_49805_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_49806_Desc = {
     Text = "Khi hoàn thành, không sử dụng điểm liên lạc để hồi phục sức sống"
@@ -16329,7 +16779,7 @@ local Text_Task = readonly({
     Text = "Nhiệm vụ 2"
   },
   Task_55853_Desc = {
-    Text = "Hoàn thành điều tra hành động · Chế độ Thường Chương 7"
+    Text = "Hoàn thành Chiến dịch Điều tra Chương 7 \"Sông Dục Vọng\""
   },
   Task_55853_Name = {
     Text = "Nhiệm vụ 3"
@@ -16371,7 +16821,7 @@ local Text_Task = readonly({
     Text = "Nhiệm vụ 2"
   },
   Task_55860_Desc = {
-    Text = "Hoàn thành điều tra hành động · Chế độ thông thường chương 6"
+    Text = "Hoàn thành Chiến dịch Điều tra Chương 6 \"Ngôi sao xoắn\""
   },
   Task_55860_Name = {
     Text = "Nhiệm vụ 3"
@@ -16773,13 +17223,13 @@ local Text_Task = readonly({
     Text = "Hoàn thành \"Hành Hình Giả\" bất kỳ độ khó"
   },
   Task_56414_Desc = {
-    Text = "Tử Cung Tối · hoàn thành"
+    Text = "Tử cung tối tăm·Hoàn thành"
   },
   Task_56415_Desc = {
     Text = "Hoàn thành \"Quấn Xác\"ở bất kỳ độ khó nào"
   },
   Task_56416_Desc = {
-    Text = "Tử cung tối · giới vực"
+    Text = "Tử cung tối tăm·Cõi"
   },
   Task_56417_Desc = {
     Text = "Hoàn thành \"ẩn náu\"ở bất kỳ độ khó nào"
@@ -16842,19 +17292,19 @@ local Text_Task = readonly({
     Text = "Sử dụng thân thể được đánh thức trong siêu không gian giới vực tại \"tử cung đen\"để chiến thắng 1 lần"
   },
   Task_57137_Desc = {
-    Text = "Tử cung tối tăm · điên cuồng"
+    Text = "Tử cung tối tăm·Điên rồ"
   },
   Task_57369_Desc = {
     Text = "Hoàn thành \"ngậm cành cây\"ở bất kỳ mức độ khó nào"
   },
   Task_57370_Desc = {
-    Text = "Truyện đêm trăng·điên cuồng"
+    Text = "Truyện đêm trăng·Điên rồ"
   },
   Task_57371_Desc = {
     Text = "Hoàn thành \"Mê cung phòng kín\"ở bất kỳ độ khó nào"
   },
   Task_57372_Desc = {
-    Text = "Truyện đêm trăng·hoàn thành"
+    Text = "Truyện đêm trăng·Hoàn thành"
   },
   Task_57373_Desc = {
     Text = "Hoàn thành \"Cành cây ngậm\"ở độ khó điên cuồng"
@@ -16911,7 +17361,7 @@ local Text_Task = readonly({
     Text = "Sử dụng thân thể được đánh thức trong \"Truyện đêm trăng\"để chiến thắng 1 lần"
   },
   Task_57391_Desc = {
-    Text = "Truyện đêm trăng·giới vực"
+    Text = "Truyện đêm trăng·Cõi"
   },
   Task_57392_Desc = {
     Text = "Hoàn thành \"Bạn Của Thám Tử\"độ khó điên cuồng"
@@ -16992,7 +17442,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành \"tố cáo\" bất kỳ độ khó nào"
   },
   Task_58109_Desc = {
-    Text = "Hoàn thành độ khó 「Điên cuồng」cấp độ \"Paranoid\""
+    Text = "Hoàn thành độ khó \"Điên cuồng\"cấp độ \"Paranoid\""
   },
   Task_58110_Desc = {
     Text = "Hoàn thành \"tranh đoạt\" bất kỳ độ khó nào"
@@ -17064,7 +17514,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành sự kiện điều tra \"{s1}\""
   },
   Task_58500_Desc = {
-    Text = "Âm thanh rền vang·hoàn thành"
+    Text = "Tiếng gầm rền·Hoàn thành"
   },
   Task_58501_Desc = {
     Text = "Hoàn thành \"Sắp xếp dàn nhạc\"độ khó điên cuồng"
@@ -17103,7 +17553,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành \"Mê Đường Mộng Dẫn\" bất kỳ độ khó nào"
   },
   Task_58513_Desc = {
-    Text = "Tiếng gầm vang · giới vực"
+    Text = "Tiếng gầm rền·Cõi"
   },
   Task_58514_Desc = {
     Text = "Hoàn thành \"Dư Âm\"độ khó điên cuồng"
@@ -17112,7 +17562,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành \"Tiểu Bộ Vũ Khúc\"ở bất kỳ độ khó nào"
   },
   Task_58516_Desc = {
-    Text = "Âm thanh ùng oàng · điên cuồng"
+    Text = "Tiếng gầm rền·Điên rồ"
   },
   Task_58517_Desc = {
     Text = "Hoàn thành \"Khoái bản\"ở bất kỳ độ khó nào"
@@ -17280,7 +17730,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 8 món đồ"
   },
   Task_59005_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_59006_Desc = {
     Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
@@ -17292,7 +17742,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_59007_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_59008_Desc = {
     Text = "Không kích hoạt linh tri thức khẩn cấp để hoàn thành thử thách"
@@ -17358,7 +17808,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_59018_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_59019_Desc = {
     Text = "Hoàn thành khi thức tỉnh tất cả các thân thể"
@@ -17370,13 +17820,13 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 2 vật phẩm"
   },
   Task_59020_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_59021_Desc = {
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_59021_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_59022_Desc = {
     Text = "Khi hoàn thành, số lượng thẻ triệu chứng không vượt quá 2"
@@ -17454,7 +17904,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 2 vật phẩm"
   },
   Task_59034_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_59035_Desc = {
     Text = "Cuộc chiến cuối cùng không vượt quá 12 hiệp để giành chiến thắng"
@@ -17466,7 +17916,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật bị nguyền rủa"
   },
   Task_59036_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_59037_Desc = {
     Text = "Cuộc chiến cuối cùng không vượt quá 18 lượt để giành chiến thắng"
@@ -17526,7 +17976,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 8 món đồ"
   },
   Task_59046_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_59047_Desc = {
     Text = "Cuộc chiến cuối cùng, đánh ra ít nhất 5 thẻ trong 1 lượt"
@@ -17571,7 +18021,7 @@ local Text_Task = readonly({
     Text = "Sau khi hoàn thành cấp độ 8-10 để mở khóa"
   },
   Task_60443_Desc = {
-    Text = "Hoàn thành điều tra chương 4 của câu chuyện chính \"Trong im lặng\""
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\""
   },
   Task_60444_Desc = {
     Text = "Đạt giá trị huấn luyện 150 lần đầu tiên"
@@ -17586,43 +18036,43 @@ local Text_Task = readonly({
     Text = "Giá trị huấn luyện đạt 100 lần đầu"
   },
   Task_60448_Desc = {
-    Text = "Hoàn thành chương 4 của cốt truyện chính \"Trong im lặng\"ở độ khó khó khăn"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\" ở độ khó Khó khăn"
   },
   Task_60449_Desc = {
     Text = "Giá trị huấn luyện đạt 300 lần đầu"
   },
   Task_60450_Desc = {
-    Text = "Hoàn thành chương 2 của câu chuyện chính \"Nhân danh bình tượng nến\""
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   Task_60451_Desc = {
-    Text = "Hoàn thành nhiệm vụ điều tra chương 5 của cốt truyện chính \"Mắt Bão\"ở độ khó khó khăn"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\" ở độ khó Khó khăn"
   },
   Task_60452_Desc = {
     Text = "Giá trị đặc huấn đạt lần đầu tiên 225"
   },
   Task_60453_Desc = {
-    Text = "Hoàn thành chương 1 của câu chuyện chính \"Bí mật khu Đông\""
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\""
   },
   Task_60454_Desc = {
-    Text = "Hoàn thành chương 6 của cốt truyện chính \"sao sao đảo ngược\"ở độ khó khó khăn"
+    Text = "Hoàn thành chương 6 của điều tra hành động \"Ngôi sao xoắn\" ở độ khó Khó khăn"
   },
   Task_60455_Desc = {
-    Text = "Hoàn thành điều tra chương 2 của câu chuyện chính \"Tên gọi của bình tượng nến\"ở độ khó khó khăn"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\" ở độ khó Khó khăn"
   },
   Task_60456_Desc = {
-    Text = "Hoàn thành điều tra chương 5 của câu chuyện chính \"Mắt Bão\""
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\""
   },
   Task_60457_Desc = {
-    Text = "Hoàn thành điều tra chương 3 của cốt truyện chính \"Cẩn thận chó dữ\"ở độ khó cao"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\" ở độ khó Khó khăn"
   },
   Task_60458_Desc = {
-    Text = "Hoàn thành điều tra chương 1 \"Bí mật khu Đông\" khó"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\" ở độ khó Khó khăn"
   },
   Task_60459_Desc = {
-    Text = "Hoàn thành chương 3 của cốt truyện chính \"Cẩn thận chó dữ\""
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\""
   },
   Task_60460_Desc = {
-    Text = "Hoàn thành chương 6 của cốt truyện điều tra chính \"sao sao đảo ngược\""
+    Text = "Hoàn thành chương 6 của điều tra hành động \"Ngôi sao xoắn\""
   },
   Task_60461_Desc = {
     Text = "Điểm huấn luyện đạt lần đầu 350"
@@ -18141,28 +18591,28 @@ local Text_Task = readonly({
     Text = "Nhận Muphí"
   },
   Task_61157_Desc = {
-    Text = "Hoàn thành điều tra chương 8 của cốt truyện chính \"Bản giao hưởng cuối cùng\"ở mức khó"
+    Text = "Hoàn thành chương 8 của điều tra hành động \"Bản giao hưởng cuối\" ở độ khó Khó khăn"
   },
   Task_61158_Desc = {
-    Text = "Hoàn thành điều tra chương 7 của cốt truyện chính \"Dục Hà\""
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   Task_61159_Desc = {
-    Text = "Hoàn thành điều tra chương 7 \"Dục Hà\"độ khó khó khăn"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\" ở độ khó Khó khăn"
   },
   Task_61160_Desc = {
-    Text = "Hoàn thành điều tra chương 8 của cốt truyện chính \"Bản giao hưởng cuối cùng\"ở mức khó"
+    Text = "Hoàn thành chương 8 của điều tra hành động \"Bản giao hưởng cuối\" ở độ khó Khó khăn"
   },
   Task_61161_Desc = {
-    Text = "Hoàn thành chương 8 của cốt truyện chính \"Bản giao hưởng cuối cùng\""
+    Text = "Hoàn thành chương 8 của điều tra hành động \"Bản giao hưởng cuối\""
   },
   Task_61162_Desc = {
-    Text = "Hoàn thành điều tra chương 7 \"Dục Hà\"độ khó khó khăn"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\" ở độ khó Khó khăn"
   },
   Task_61163_Desc = {
-    Text = "Hoàn thành điều tra chương 7 của cốt truyện chính \"Dục Hà\""
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   Task_61164_Desc = {
-    Text = "Hoàn thành chương 8 của cốt truyện chính \"Bản giao hưởng cuối cùng\""
+    Text = "Hoàn thành chương 8 của điều tra hành động \"Bản giao hưởng cuối\""
   },
   Task_61186_Desc = {
     Text = "Hoàn thành \"một đoạn ký ức\"ở mọi độ khó"
@@ -20100,7 +20550,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 8 món đồ"
   },
   Task_66581_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_66582_Desc = {
     Text = "Thắng trong vòng 25 lượt"
@@ -20118,7 +20568,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 8 món đồ"
   },
   Task_66584_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_66585_Desc = {
     Text = "Cuộc chiến cuối cùng, trong một lượt gây ít nhất 200000 điểm sát thương"
@@ -20277,13 +20727,13 @@ local Text_Task = readonly({
     Text = "Tìm thấy 2 điểm kết thúc chương cuối \"@1@2\""
   },
   Task_67113_Desc2 = {
-    Text = "Tìm 2 điểm phân tích chương cuối của tuyến chính \"Thời Điểm Giấc Mơ Dài Kết Thúc\""
+    Text = "Tìm 2 Điểm tách ra của Chương cuối cốt truyện \"Giấc mơ dài tàn\""
   },
   Task_67113_Name2 = {
     Text = "Lời thì thầm tiềm ẩn IX"
   },
   Task_67114_Desc = {
-    Text = "Hoàn thành sự kiện điều tra \"Khi giấc mơ dài kết thúc\" khó khăn"
+    Text = "Hoàn thành Điều tra sự kiện \"Giấc mơ dài tàn\" ở độ khó khó khăn"
   },
   Task_67114_Name = {
     Text = "Canh gác, đến hơi thở cuối cùng · khó khăn"
@@ -20292,7 +20742,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành sự kiện điều tra \"@1@2\""
   },
   Task_67115_Desc2 = {
-    Text = "Hoàn thành sự kiện điều tra \"Khi Trường Mộng Kết Thúc\""
+    Text = "Hoàn thành Điều tra sự kiện \"Giấc mơ dài tàn\""
   },
   Task_67115_Name2 = {
     Text = "Canh gác đến hơi thở cuối cùng"
@@ -20301,7 +20751,7 @@ local Text_Task = readonly({
     Text = "Trong cuộc điều tra sự kiện \"@1@2\" cảm ứng 3 lần"
   },
   Task_67116_Desc2 = {
-    Text = "Trong sự kiện \"Dài Mộng Tận Thời\", cảm ứng 3 lần"
+    Text = "Cộng hưởng 3 lần trong Điều tra sự kiện \"Giấc mơ dài tàn\""
   },
   Task_67116_Name2 = {
     Text = "Vọng âm tột độ"
@@ -20875,7 +21325,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất một vật tạo vàng"
   },
   Task_70947_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_70948_Desc = {
     Text = "Khi hoàn thành, số lượng thẻ triệu chứng không vượt quá 2"
@@ -20887,13 +21337,13 @@ local Text_Task = readonly({
     Text = "Hoàn thành khi mang theo ít nhất 2 vật phẩm"
   },
   Task_70949_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_70950_Desc = {
     Text = "Hoàn thành khi mang theo ít nhất một vật tạo vàng"
   },
   Task_70950_Name = {
-    Text = "Kho báu kỳ binh"
+    Text = "Kho báu bí mật"
   },
   Task_70951_Desc = {
     Text = "Cuộc chiến cuối cùng, đánh ra ít nhất 5 thẻ trong 1 lượt"
@@ -24040,52 +24490,52 @@ local Text_Task = readonly({
     Text = "Hoàn thành \"nó và cô ấy\"ở bất kỳ độ khó nào"
   },
   Task_76237_Desc = {
-    Text = "Hoàn thành chương 1-5 của phần Tinh Vân ở độ khó Khó Khăn"
+    Text = "Hoàn thành 5 màn đầu ở độ khó khó khăn của Chương 1 Phần 2 trong Chiến dịch Điều tra"
   },
   Task_76238_Desc = {
-    Text = "Hoàn thành chương cuối \"Dài Mộng Tận Thời\""
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\""
   },
   Task_76239_Desc = {
-    Text = "Hoàn thành chương 1 của câu chuyện Sao Băng, từ 1 đến 6"
+    Text = "Hoàn thành Chiến dịch Điều tra Phần 2, 1-6"
   },
   Task_76240_Desc = {
-    Text = "Hoàn thành chương cuối 9-3 độ khó"
+    Text = "Hoàn thành 3 màn đầu ở độ khó khó khăn của Chương cuối trong Chiến dịch Điều tra"
   },
   Task_76241_Desc = {
-    Text = "Hoàn thành chương cuối cùng \"Khi Mơ Dài Kết Thúc\" khó khăn"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\" ở độ khó Khó khăn"
   },
   Task_76242_Desc = {
-    Text = "Hoàn thành chương cuối \"Dài Mộng Tận Thời\""
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\""
   },
   Task_76243_Desc = {
-    Text = "Hoàn thành chương 1 của phần Sao \"Trở lại sương đô\"ở độ khó Khó"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\" ở độ khó khó khăn"
   },
   Task_76244_Desc = {
-    Text = "Hoàn thành chương 1 của phần Sao \"Trở lại sương đô\"ở độ khó Khó"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\" ở độ khó khó khăn"
   },
   Task_76245_Desc = {
-    Text = "Hoàn thành Chương cuối cùng 9-4"
+    Text = "Hoàn thành Chiến dịch Điều tra Chương cuối 9-4"
   },
   Task_76246_Desc = {
-    Text = "Hoàn thành chương 1 của câu chuyện Sao Băng, từ 1 đến 6"
+    Text = "Hoàn thành Chiến dịch Điều tra Phần 2, 1-6"
   },
   Task_76247_Desc = {
-    Text = "Hoàn thành chương 1 \"Trở lại sương đô\""
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\""
   },
   Task_76248_Desc = {
-    Text = "Hoàn thành chương 1-5 của phần Tinh Vân ở độ khó Khó Khăn"
+    Text = "Hoàn thành 5 màn đầu ở độ khó khó khăn của Chương 1 Phần 2 trong Chiến dịch Điều tra"
   },
   Task_76249_Desc = {
-    Text = "Hoàn thành chương cuối cùng \"Khi Mơ Dài Kết Thúc\" khó khăn"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\" ở độ khó Khó khăn"
   },
   Task_76250_Desc = {
-    Text = "Hoàn thành chương cuối 9-3 độ khó"
+    Text = "Hoàn thành 3 màn đầu ở độ khó khó khăn của Chương cuối trong Chiến dịch Điều tra"
   },
   Task_76251_Desc = {
-    Text = "Hoàn thành Chương cuối cùng 9-4"
+    Text = "Hoàn thành Chiến dịch Điều tra Chương cuối 9-4"
   },
   Task_76252_Desc = {
-    Text = "Hoàn thành chương 1 \"Trở lại sương đô\""
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\""
   },
   Task_76339_Desc = {
     Text = "Hoàn thành \"Trở về Biển Xám\"ở bất kỳ độ khó nào"
@@ -25223,39 +25673,6 @@ local Text_Task = readonly({
   Task_78730_Desc = {
     Text = "Sóng Tiếng Côn Trùng IV"
   },
-  Task_78740_Desc = {
-    Text = "Khi nhận Chúa tể đang ngủ, khởi linh cấp 6"
-  },
-  Task_78740_Name = {
-    Text = "Khi nhận Chúa tể đang ngủ, khởi linh cấp 6"
-  },
-  Task_78740_UnlockCondDesc = {
-    Text = "Sự kiện @ Gói quà khởi linh nguồn gốc thân thể được đánh thức"
-  },
-  Task_78741_Desc = {
-    Text = "Nguồn gốc của Chúa tể ngủ say đạt tỷ lệ đồng điều cấp 10"
-  },
-  Task_78742_UnlockCondDesc = {
-    Text = "Vui lòng nhận gói quà trước đó"
-  },
-  Task_78743_UnlockCondDesc = {
-    Text = "Vui lòng nhận gói quà trước đó"
-  },
-  Task_78745_UnlockCondDesc = {
-    Text = "Vui lòng nhận gói quà trước đó"
-  },
-  Task_78746_UnlockCondDesc = {
-    Text = "Vui lòng nhận gói quà trước đó"
-  },
-  Task_78748_Desc = {
-    Text = "Khi nhận được Chủ nguồn gốc đang ngủ say, kích hoạt khởi linh cấp 2"
-  },
-  Task_78748_Name = {
-    Text = "Khi nhận được Chủ nguồn gốc đang ngủ say, kích hoạt khởi linh cấp 2"
-  },
-  Task_78748_UnlockCondDesc = {
-    Text = "Sự kiện @ Gói quà khởi linh nguồn gốc thân thể được đánh thức"
-  },
   Task_78763_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
   },
@@ -25837,10 +26254,10 @@ local Text_Task = readonly({
     Text = "Mục tiêu"
   },
   Task_80286_Desc = {
-    Text = "Hoàn thành chương 2-9 phần Hình tinh"
+    Text = "Hoàn thành Chiến dịch Điều tra Phần 2, 2-9"
   },
   Task_80287_Desc = {
-    Text = "Hoàn thành chương 2-6 độ khó của phần Hình tinh"
+    Text = "Hoàn thành 6 màn đầu ở độ khó khó khăn của Chương 2 Phần 2 trong Chiến dịch Điều tra"
   },
   Task_80288_Desc = {
     Text = "Hoàn thành sự kiện điều tra \"@1@2\""
@@ -25864,13 +26281,13 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_80292_Desc = {
-    Text = "Hoàn thành chương \"Biến hình\" phần 2"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\""
   },
   Task_80293_Desc = {
-    Text = "Hoàn thành chương \"Biến hình\" độ khó khó của phần 2"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\" ở độ khó khó khăn"
   },
   Task_80294_Desc = {
-    Text = "Hoàn thành chương 2-6 độ khó của phần Hình tinh"
+    Text = "Hoàn thành 6 màn đầu ở độ khó khó khăn của Chương 2 Phần 2 trong Chiến dịch Điều tra"
   },
   Task_80295_Desc = {
     Text = "Trong cuộc điều tra sự kiện \"@1@2\" cộng hưởng 9 lần"
@@ -25900,7 +26317,7 @@ local Text_Task = readonly({
     Text = "Biến thể hồi âm"
   },
   Task_80298_Desc = {
-    Text = "Hoàn thành chương 2-9 phần Hình tinh"
+    Text = "Hoàn thành Chiến dịch Điều tra Phần 2, 2-9"
   },
   Task_80299_Desc = {
     Text = "Trong cuộc điều tra sự kiện \"@1@2\" cảm ứng 11 lần"
@@ -25915,7 +26332,7 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_80301_Desc = {
-    Text = "Hoàn thành chương \"Biến hình\" phần 2"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\""
   },
   Task_80302_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
@@ -25939,7 +26356,7 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_80310_Desc = {
-    Text = "Hoàn thành chương \"Biến hình\" độ khó khó của phần 2"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\" ở độ khó khó khăn"
   },
   Task_80419_Name = {
     Text = "Hoàn thành lại phần sao băng 2_18"
@@ -26061,7 +26478,7 @@ local Text_Task = readonly({
     Text = "Thông gió giấc mơ"
   },
   Task_81083_Desc = {
-    Text = "Du Hải Mê Hành·Điên Loạn"
+    Text = "Mất tích trong đại dương sâu thẳm·Điên rồ"
   },
   Task_81084_Desc = {
     Text = "Vượt qua \"Khúc ca cuối cùng\"ở bất kỳ độ khó nào"
@@ -26148,7 +26565,7 @@ local Text_Task = readonly({
     Text = "Vượt qua \"Khúc ca cuối cùng\"độ khó Điên loạn"
   },
   Task_81112_Desc = {
-    Text = "Du Hải Mê Hành·Thông Qua"
+    Text = "Mất tích trong đại dương sâu thẳm·Hoàn thành"
   },
   Task_81113_Desc = {
     Text = "Vượt qua \"Quá trình ngôi sao\"ở bất kỳ độ khó nào"
@@ -26169,7 +26586,7 @@ local Text_Task = readonly({
     Text = "Vượt qua \"Sao mờ\"ở bất kỳ độ khó nào"
   },
   Task_81119_Desc = {
-    Text = "Du Hải Mê Hành·Cõi"
+    Text = "Mất tích trong đại dương sâu thẳm·Cõi"
   },
   Task_81120_Desc = {
     Text = "Sử dụng người đánh thức chiều không gian hỗn loạn để giành chiến thắng 2 lần trong \"Đại dương lạc lối\""
@@ -26529,14 +26946,8 @@ local Text_Task = readonly({
   Task_90867_Desc = {
     Text = "Vạn Nguyện Mô Phỏng I"
   },
-  Task_90868_Desc = {
-    Text = "Văn bản tạm thời·Miễn phí"
-  },
   Task_90869_Desc = {
     Text = "Khúc Ca Mê Cung VII"
-  },
-  Task_90870_Desc = {
-    Text = "Văn bản tạm thờiIV"
   },
   Task_90871_Desc = {
     Text = "Số phận đồng hình III"
@@ -26549,9 +26960,6 @@ local Text_Task = readonly({
   },
   Task_90874_Desc = {
     Text = "Hải vực thai động VI"
-  },
-  Task_90875_Desc = {
-    Text = "Văn bản tạm I"
   },
   Task_90876_Desc = {
     Text = "Hải vực thai động · miễn phí"
@@ -26574,17 +26982,8 @@ local Text_Task = readonly({
   Task_90882_Desc = {
     Text = "Định mệnh đồng hành II"
   },
-  Task_90883_Desc = {
-    Text = "Văn bản tạm thờiV"
-  },
   Task_90884_Desc = {
     Text = "Khúc Ca Mê Cung V"
-  },
-  Task_90885_Desc = {
-    Text = "Văn bản tạm thờiVI"
-  },
-  Task_90886_Desc = {
-    Text = "Văn bản tạm thờiVII"
   },
   Task_90887_Desc = {
     Text = "Con đường định mệnh liên hợp VI"
@@ -26606,9 +27005,6 @@ local Text_Task = readonly({
   },
   Task_90893_Desc = {
     Text = "Hải vực thai động II"
-  },
-  Task_90894_Desc = {
-    Text = "Văn bản tạm thờiIII"
   },
   Task_90895_Desc = {
     Text = "Định mệnh liên hợpVII"
@@ -26639,9 +27035,6 @@ local Text_Task = readonly({
   },
   Task_90904_Desc = {
     Text = "Vạn Nguyện Mô Phỏng VII"
-  },
-  Task_90905_Desc = {
-    Text = "Bản văn tạm II"
   },
   Task_91028_Desc = {
     Text = "Qua \"Vòng nguyệt quế dũng sĩ\" ở mức độ điên loạn"
@@ -26680,7 +27073,7 @@ local Text_Task = readonly({
     Text = "Sử dụng Người đánh thức Vương quốc siêu cấp để giành chiến thắng 2 lần trong \"Săn mồi thiêng liêng\""
   },
   Task_91040_Desc = {
-    Text = "Qua \"Thế giới mộng mơ「Đoán bếp núc」\""
+    Text = "Qua \"Thế giới mộng mơ\"Đoán bếp núc\"\""
   },
   Task_91041_Desc = {
     Text = "Qua \"Vòng nguyệt quế dũng sĩ\" ở bất kỳ mức độ nào"
@@ -26863,7 +27256,7 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_91358_Desc = {
-    Text = "Thực hiện vượt ải chương 3-5 phần Bứt phá"
+    Text = "Hoàn thành Chiến dịch Điều tra Phần 2, 3-5"
   },
   Task_91359_Desc = {
     Text = "Hoàn thành sự kiện điều tra \"@1@2\""
@@ -26872,28 +27265,28 @@ local Text_Task = readonly({
     Text = "Hoàn thành sự kiện điều tra \"Thỏa mãn\""
   },
   Task_91359_Name2 = {
-    Text = "Bữa ăn chung của xương và linh hồn"
+    Text = "Bữa tiệc của xương và linh hồn"
   },
   Task_91360_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_91361_Desc = {
-    Text = "Thực hiện vượt ải chương 3-5 phần Bứt phá độ khó khó khă"
+    Text = "Hoàn thành 5 màn đầu ở độ khó khó khăn của Chương 3 Phần 2 trong Chiến dịch Điều tra"
   },
   Task_91362_Desc = {
-    Text = "Thực hiện vượt ải chương \"Thỏa mãn\"độ khó khó khă"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\" ở độ khó khó khăn"
   },
   Task_91363_Desc = {
     Text = "Hoàn thành sự kiện điều tra \"Thỏa thích\"độ khó cao"
   },
   Task_91363_Name = {
-    Text = "Bữa ăn giữa xương và linh hồn·Khó khăn"
+    Text = "Bữa tiệc của xương và linh hồn·Khó khăn"
   },
   Task_91364_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_91365_Desc = {
-    Text = "Thực hiện vượt ải chương \"Thoả mãn\" phần Bứt phá"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\""
   },
   Task_91366_UnlockCondDesc = {
     Text = "Vui lòng nhận gói quà trước đó"
@@ -26917,16 +27310,16 @@ local Text_Task = readonly({
     Text = "Vui lòng nhận gói quà trước đó"
   },
   Task_91379_Desc = {
-    Text = "Thực hiện vượt ải chương 2-5 phần Bứt phá độ khó khó khă"
+    Text = "Hoàn thành 5 màn đầu ở độ khó khó khăn của Chương 3 Phần 2 trong Chiến dịch Điều tra"
   },
   Task_91380_Desc = {
-    Text = "Thực hiện vượt ải chương 2-5 phần Bứt phá"
+    Text = "Hoàn thành Chiến dịch Điều tra Phần 2, 3-5"
   },
   Task_91381_Desc = {
-    Text = "Thực hiện vượt ải chương \"Thỏa mãn\"độ khó khó khă"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\" ở độ khó khó khăn"
   },
   Task_91382_Desc = {
-    Text = "Thực hiện vượt ải chương \"Thoả mãn\" phần Bứt phá"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\""
   },
   Task_91436_Desc = {
     Text = "Đạt được tích lũy 1 trận thắng trong mùa giải này"
@@ -27447,7 +27840,7 @@ local Text_Task = readonly({
     Text = "Hoàn thành 1 lần \"24\" màn chơi hỗn mang thử nghiệm"
   },
   Task_96840_Desc = {
-    Text = "Cuốn tranh dị giới·Thông qua"
+    Text = "Cuộn tranh dị giới·Hoàn thành"
   },
   Task_96841_Desc = {
     Text = "Hoàn thành \"Biến Đổi Địa Ngục\" với bất kỳ độ khó nào"
@@ -27495,7 +27888,7 @@ local Text_Task = readonly({
     Text = "Vượt qua \"Cuồng hoan định cách\" bất kỳ độ khó"
   },
   Task_96856_Desc = {
-    Text = "Cuốn tranh dị giới·Cõi"
+    Text = "Cuộn tranh dị giới·Cõi"
   },
   Task_96857_Desc = {
     Text = "Sử dụng người đánh thức trong vùng biển sâu để thắng 2 lần trong \"Bản đồ bên ngoài\""
@@ -27528,7 +27921,7 @@ local Text_Task = readonly({
     Text = "Vượt qua \"Gò đỉnh ác mộng\" bất kỳ độ khó"
   },
   Task_96867_Desc = {
-    Text = "Cuốn tranh dị giới·Điên loạn"
+    Text = "Cuộn tranh dị giới·Điên rồ"
   },
   Task_96868_Desc = {
     Text = "Vượt qua \"Cuồng hoan định cách\" bất kỳ độ khó"

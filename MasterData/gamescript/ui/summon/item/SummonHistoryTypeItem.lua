@@ -10,8 +10,7 @@ end
 function SummonHistoryTypeItem:OnBind(binder)
   binder:BindButtonClick(self.ui.Btn_Mtrl_Type_1, System.fn(self, self.OnClick))
   binder:BindToText(self.ui.Text_Name, function()
-    do return LT.Text end
-    return LT.Text, "SummonTypeText_" .. self.summonType, self.summonType
+    return LT.Text("SummonTypeText_" .. self.summonType)
   end)
 end
 

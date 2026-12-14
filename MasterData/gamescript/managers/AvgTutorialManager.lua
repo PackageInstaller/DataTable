@@ -7,7 +7,7 @@ function AvgTutorialManager:ctor()
   self.url2FeatureIdMap = {
     [Urls.CopyMainView] = FeatureId.MainCopy,
     [Urls.SummonPanel] = FeatureId.DrawCard,
-    [Urls.MainShopPanel] = FeatureId.Shop,
+    [Urls.MainShopView] = FeatureId.Shop,
     [Urls.TaskMainView] = FeatureId.Task,
     [Urls.MailView] = FeatureId.Mail,
     [Urls.AlchemyMainPanel] = FeatureId.ItemConversion,
@@ -83,13 +83,11 @@ function AvgTutorialManager:PlayTutorialAvgByUrl(url)
 end
 
 function AvgTutorialManager:CreateSaveKeyBySubStr(postStr, subStr)
-  do return self.CreateSaveKeyByPostStr, self end
-  return self.CreateSaveKeyByPostStr, self, subStr .. "_" .. postStr, "_", postStr
+  return self:CreateSaveKeyByPostStr(subStr .. "_" .. postStr)
 end
 
 function AvgTutorialManager:Get_SaveVal(mainKey, saveKey)
-  do return ClientDataUtils.GetData, mainKey, saveKey end
-  return ClientDataUtils.GetData, mainKey, saveKey, 0
+  return ClientDataUtils.GetData(mainKey, saveKey, 0)
 end
 
 function AvgTutorialManager:Set_SaveVal(mainKey, saveKey, saveVal)

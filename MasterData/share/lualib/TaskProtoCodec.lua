@@ -32,14 +32,12 @@ end
 
 function TaskProtoCodec.EncodeTaskForOnOpen(task, taskTypeKey)
   local fieldMap = TaskProtoCodec.GetOnOpenFieldMap(taskTypeKey)
-  do return ProtoEntityConverter.ToArray, task end
-  return ProtoEntityConverter.ToArray, task, fieldMap
+  return ProtoEntityConverter.ToArray(task, fieldMap)
 end
 
 function TaskProtoCodec.DecodeTaskForOnOpen(taskTypeKey, arr)
   local fieldMap = TaskProtoCodec.GetOnOpenFieldMap(taskTypeKey)
-  do return ProtoEntityConverter.ToObject, arr end
-  return ProtoEntityConverter.ToObject, arr, fieldMap
+  return ProtoEntityConverter.ToObject(arr, fieldMap)
 end
 
 function TaskProtoCodec.TaskDataToKeyValue(taskData)

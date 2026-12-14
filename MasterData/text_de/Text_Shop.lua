@@ -6,7 +6,7 @@ local Text_Shop = readonly({
     Text = "Abschluss der Ermittlungsoperation Sternenkapitel Kapitel 4 freigeschaltet"
   },
   Shop_126405_UnlockText = {
-    Text = "Schließe Kapitel 5 des Astralen Regiments ab, um es freizuschalten"
+    Text = "Kapitel 5 der Ermittlungsoperation Sternenkapitel wurde entsperrt"
   },
   Shop_146564_UnlockText = {
     Text = "Abgeschlossen Ermittlungseinsatz Sternekapitel Kapitel 6 freischalten"

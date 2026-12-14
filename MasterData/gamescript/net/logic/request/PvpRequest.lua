@@ -63,8 +63,7 @@ end
 
 function PvpRequest:StartBattle()
   Logger.Proto("PvpRequest:StartBattle")
-  do return NetworkMgr.Instance.BattleFlow.StartBattle end
-  return NetworkMgr.Instance.BattleFlow.StartBattle, NetworkMgr.Instance.BattleFlow
+  return NetworkMgr.Instance.BattleFlow:StartBattle()
 end
 
 function PvpRequest:OnReceiveCommand(msgId, msgData)

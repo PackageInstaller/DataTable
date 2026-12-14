@@ -67,8 +67,7 @@ end
 
 function ArtCollectionOSTView:_RefreshProgress()
   self:AddViewComponentOnce(self.ui.Image_Mail, CollectionRewardCom, self:_GetRewardType(), function()
-    do return ArtCollectionModel.Instance.GetTotalOstProgress end
-    return ArtCollectionModel.Instance.GetTotalOstProgress, ArtCollectionModel.Instance
+    return ArtCollectionModel.Instance:GetTotalOstProgress()
   end)
 end
 

@@ -3,10 +3,10 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_RelicConfig = readonly({
   RelicConfig_100300_BattleDesc = {
-    Text = "Après le début du combat, obtenez 3 couches de « <MindWall:barrière mentale> » et 1 couche de « <TrueConfess:confession> ». Après avoir déclenché 3 fois « <MindWall:barrière mentale> », obtenez 1 couche de « <BarrierCrash:écroulement de barrière> ». Après avoir libéré l'exaltation, changez « <TrueConfess:confession> » en « <ShadowSelf:ombre de la personnalité> »."
+    Text = "Après le début du combat, obtenez 1 couche de « <MindWall:barrière mentale> ». Après 3 tours, transformez-la en « <BarrierCrash:écroulement de barrière> »."
   },
   RelicConfig_100300_Desc = {
-    Text = "Après le début de la bataille, obtenez 3 couches de « <MindWall:barrière mentale> » et 1 couche de « <TrueConfess:confession> ». Après avoir déclenché 3 fois « <MindWall:barrière mentale> », obtenez 1 couche de « <BarrierCrash:effondrement de barrière> ». Après avoir libéré l'explosion de folie, changez « <TrueConfess:confession> » en « <ShadowSelf:ombre de personnalité> »."
+    Text = "Après le début de la bataille, obtenez 1 couche de « <MindWall:barrière mentale> ». Après 3 tours, transformez-la en « <BarrierCrash:effondrement de barrière> »."
   },
   RelicConfig_100300_Name = {
     Text = "Analyse de l'esprit"
@@ -99,10 +99,10 @@ local Text_RelicConfig = readonly({
     Text = "Le jour de la métamorphose sera ta fin"
   },
   RelicConfig_100407_BattleDesc = {
-    Text = "Chaque fois que vous infligez des dégâts, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire, jusqu'à 15 fois par tour."
+    Text = "Gagnez [Arg1] <PowerIconKeywords:FOR> Temporaire chaque fois que des Dégâts Directs sont infligés, jusqu'à 15 fois par tour."
   },
   RelicConfig_100407_Desc = {
-    Text = "Chaque fois que vous infligez des dégâts, obtenez [Arg1] points de force temporaire, jusqu'à 15 fois par tour."
+    Text = "Gagnez [Arg1] <PowerIconKeywords:FOR> Temporaire chaque fois que des Dégâts Directs sont infligés, jusqu'à 15 fois par tour."
   },
   RelicConfig_100407_Name = {
     Text = "<WhiteQuality:Agate Enroulée peinte>"
@@ -135,10 +135,10 @@ local Text_RelicConfig = readonly({
     Text = "Né de la pure méchanceté, même si ce n'était pas son souhait"
   },
   RelicConfig_100410_BattleDesc = {
-    Text = "Chaque fois que vous infligez des dégâts, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire, jusqu'à 15 fois par tour."
+    Text = "Gagnez [Arg1] <PowerIconKeywords:FOR> Temporaire chaque fois que des Dégâts Directs sont infligés, jusqu'à 15 fois par tour."
   },
   RelicConfig_100410_Desc = {
-    Text = "Chaque fois que vous infligez des dégâts, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire, jusqu'à 15 fois par tour."
+    Text = "Gagnez [Arg1] <PowerIconKeywords:FOR> Temporaire chaque fois que des Dégâts Directs sont infligés, jusqu'à 15 fois par tour."
   },
   RelicConfig_100410_Name = {
     Text = "<OrangeQuality:Agate Enroulée peinte+>"
@@ -291,10 +291,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:«Le retour en argent pur· Fou»>"
   },
   RelicConfig_121691_BattleDesc = {
-    Text = "Tous les éveilleurs voient les Dégâts Finaux de leur Exaltation augmenter de 100 %. Chaque fois qu'un éveilleur utilise l'Exaltation, obtenez des Fragments de clé équivalents à 500 % de l'Aliemus de base de cet éveilleur, et l'Aliemus de base de tous les éveilleurs est réduit de 20, avec un maximum de 5 réductions."
+    Text = "Dégâts Finaux d'Exaltation de tous les Éveilleurs +100 %. Chaque fois qu'une Exaltation est utilisée, obtient des Fragments de clé à hauteur de 500 % de la Base Aliemus de l'Éveilleur, et réduit la Base Aliemus de tous les Éveilleurs de 20, jusqu'à 5 fois."
   },
   RelicConfig_121691_Desc = {
-    Text = "Tous les éveilleurs voient les Dégâts Finaux de leur Exaltation augmenter de 100 %. Chaque fois qu'un éveilleur utilise l'Exaltation, obtenez des Fragments de clé équivalents à 500 % de l'Aliemus de base de cet éveilleur, et l'Aliemus de base de tous les éveilleurs est réduit de 20, avec un maximum de 5 réductions."
+    Text = "Dégâts Finaux d'Exaltation de tous les Éveilleurs +100 %. Chaque fois qu'une Exaltation est utilisée, obtient des Fragments de clé à hauteur de 500 % de la Base Aliemus de l'Éveilleur, et réduit la Base Aliemus de tous les Éveilleurs de 20, jusqu'à 5 fois."
   },
   RelicConfig_121691_Name = {
     Text = "<OrangeQuality:«Le retour en argent pur· Peur»>"
@@ -318,10 +318,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:«Le retour en argent pur·Scathe»>"
   },
   RelicConfig_121694_BattleDesc = {
-    Text = "Tous les éveilleurs gagnent 25 points de fureur lors de la première carte d'instruction de chaque tour et mettent une carte <DerivativeCardKeywords_4:perspicacité> dans leur main. Après avoir libéré 4 fois l'Exaltation, l'état <Seal:scellé> de tous les éveilleurs est annulé, et tous les éveilleurs reçoivent 50 points de fureur."
+    Text = "Au début du tour, tous les Éveilleurs gagnent 25 points de Fureur et piochent une <DerivativeCardKeywords_4:Clairvoyance> dans leur main. Après avoir déclenché « Exaltation » 4 fois, retire le statut <Seal:Scellé> de tous les Éveilleurs et leur confère 50 points de Fureur."
   },
   RelicConfig_121694_Desc = {
-    Text = "Tous les éveilleurs gagnent 25 points de fureur lors de la première carte d'instruction de chaque tour et mettent une carte <DerivativeCardKeywords_4:«perspicacité»> dans leur main. Après avoir libéré 4 fois l'Exaltation, annulez l'état <Seal:scellé> de tous les éveilleurs et faites-leur gagner 50 points de fureur."
+    Text = "Au début du tour, tous les Éveilleurs gagnent 25 points de Fureur et piochent une <DerivativeCardKeywords_4:Clairvoyance> dans leur main. Après avoir déclenché « Exaltation » 4 fois, retire le statut <Seal:Scellé> de tous les Éveilleurs et leur confère 50 points de Fureur."
   },
   RelicConfig_121694_Name = {
     Text = "<OrangeQuality:«Le retour en argent pur·Deceit»>"
@@ -336,10 +336,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:«Le retour en argent pur· Lamento»>"
   },
   RelicConfig_122625_BattleDesc = {
-    Text = "Au début de la bataille, placez [Arg1] \"<PVPDerivativeCardKeywords_25:Thé Rouge de Sylvia>\" dans votre main."
+    Text = "Après le début du combat, mettez [Arg1] cartes «<PVPDerivativeCardKeywords_25:Thé rouge de Sylvia>» dans votre Main."
   },
   RelicConfig_122625_Desc = {
-    Text = "Au début de la bataille, placez [Arg1] \"<PVPDerivativeCardKeywords_25:Thé Rouge de Sylvia>\" dans votre main."
+    Text = "Après le début du combat, mettez [Arg1] cartes «<PVPDerivativeCardKeywords_25:Thé rouge de Sylvia>» dans votre Main."
   },
   RelicConfig_122625_Name = {
     Text = "<OrangeQuality:thé noir de Ceylan>"
@@ -372,10 +372,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Manifestation du Cauchemar>"
   },
   RelicConfig_122629_BattleDesc = {
-    Text = "Il y aura le double de cartes Éveilleur dans la Pioche. Après avoir joué une carte, si le nombre de cartes dans la Main est inférieur à [Arg1] pour la première fois ce tour, piochez [Arg2] cartes."
+    Text = "Il y aura deux fois plus de cartes d'Éveilleur dans la Pioche. Après avoir joué une carte, lorsque le nombre de cartes passe sous [Arg1] pour la première fois ce tour, piochez [Arg2] <plural value=\"[Arg2]\" singular=\"carte\" plural=\"cartes\">."
   },
   RelicConfig_122629_Desc = {
-    Text = "Il y aura le double de cartes d'Éveilleur dans la Pioche. Après avoir joué une carte, si le nombre de cartes en main est inférieur à [Arg1] pour la première fois ce tour-ci, piochez [Arg2] cartes."
+    Text = "Il y aura deux fois plus de cartes d'Éveilleur dans la Pioche. Après avoir joué une carte, lorsque le nombre de cartes passe sous [Arg1] pour la première fois ce tour, piochez [Arg2] <plural value=\"[Arg2]\" singular=\"carte\" plural=\"cartes\">."
   },
   RelicConfig_122629_Name = {
     Text = "<OrangeQuality:Disque de joie>"
@@ -390,16 +390,16 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Couteau sacrificiel perdu>"
   },
   RelicConfig_122768_BattleDesc = {
-    Text = "Au début du tour, piochez [Arg1] cartes « Frappe » avec un coût en arithmétique de -1. Après avoir libéré Exalt, générez [Arg2] cartes « Frappe » du Réveilleur correspondant avec <DepleteIconKeywords:épuiser>, <PrepareKeypvewords:Préparer 1>, et <RetainIconKeywords:Conserver>. \n Pour chaque [Arg3] « Frappe » jouée dans un délai de 1 tour, gagnez [Arg4] points temporaires <PowerIconKeywords:Force> ; après avoir joué [Arg5] cartes « Frappe », piochez [Arg6] cartes et gagnez [Arg7] arithmétique ; après avoir joué [Arg8] cartes « Frappe », tous les éveilleurs gagnent [Arg9] aliemus."
+    Text = "Au début du tour, piochez [Arg1] cartes « Attaque » avec un coût d'Arithmetica de -1. Après avoir libéré l'exaltation, générez [Arg2] cartes « Attaque » correspondantes au réveilleur avec <DepleteIconKeywords:épuiser>, <PrepareKeypvewords:Prépare1> et <RetainIconKeywords:Garder>.\nPour chaque [Arg3] cartes « Attaque » jouées dans un tour, gagnez [Arg4] points de <PowerIconKeywords:Force> temporaire ; après avoir joué [Arg5] cartes « Attaque », piochez [Arg6] cartes et gagnez [Arg7] points d'Arithmetica ; après avoir joué [Arg8] cartes « Attaque », tous les réveilleurs gagnent [Arg9] points de fureur."
   },
   RelicConfig_122768_Desc = {
-    Text = "Au début du tour, piochez [Arg1] cartes « Frappe » avec un coût en arithmétique de -1. Après avoir libéré Exalt, générez [Arg2] cartes « Frappe » du Réveilleur correspondant avec <DepleteIconKeywords:épuiser>, <PrepareKeypvewords:Préparer 1>, et <RetainIconKeywords:Conserver>. \n Pour chaque [Arg3] « Frappe » jouée dans un délai de 1 tour, gagnez [Arg4] points temporaires <PowerIconKeywords:Force> ; après avoir joué [Arg5] cartes « Frappe », piochez [Arg6] cartes et gagnez [Arg7] arithmétique ; après avoir joué [Arg8] cartes « Frappe », tous les éveilleurs gagnent [Arg9] aliemus."
+    Text = "Au début du tour, piochez [Arg1] cartes « Attaque » avec un coût d'Arithmetica de -1. Après avoir libéré l'exaltation, générez [Arg2] cartes « Attaque » correspondantes au réveilleur avec <DepleteIconKeywords:épuiser>, <PrepareKeypvewords:Prépare1> et <RetainIconKeywords:Garder>.\nPour chaque [Arg3] cartes « Attaque » jouées dans un tour, gagnez [Arg4] points de <PowerIconKeywords:Force> temporaire ; après avoir joué [Arg5] cartes « Attaque », piochez [Arg6] cartes et gagnez [Arg7] points d'Arithmetica ; après avoir joué [Arg8] cartes « Attaque », tous les réveilleurs gagnent [Arg9] points de fureur."
   },
   RelicConfig_122768_Name = {
     Text = "Écho de l'autre monde"
   },
   RelicConfig_122768_StoryDesc = {
-    Text = "Échos se mêlant dans la brume d'un autre monde, conduisant à la distorsion, à la folie et à une réalité indéniable."
+    Text = "Les échos mêlés dans le brouillard d'un autre monde mènent à la distorsion, à la folie et à un réel indiscutable."
   },
   RelicConfig_123724_BattleDesc = {
     Text = "Au début du tour, Mouchette gagne [Arg1] points de Fureur et génère 1 « Attaque » temporaire avec un coût d'Arithmetica de 0. Chaque fois que « Rencontre dramatique » se déclenche, les effets augmentant les dommages de base et les dommages d'attaque causés par « Tornade Éclatante☆ » dans ce combat augmentent de [Arg2] %."
@@ -408,7 +408,7 @@ local Text_RelicConfig = readonly({
     Text = "Au début du tour, Mouchette gagne [Arg1] points de Fureur et génère 1 « Attaque » temporaire avec un coût d'Arithmetica de 0. Chaque fois que « Rencontre dramatique » se déclenche, les effets augmentant les dommages de base et les dommages d'attaque causés par « Tornade Éclatante☆ » dans ce combat augmentent de [Arg2] %."
   },
   RelicConfig_123724_Name = {
-    Text = "<OrangeQuality:Image dimensionnelle : Moxia>"
+    Text = "<OrangeQuality:Image Dimensionnelle·Mouchette>"
   },
   RelicConfig_125488_BattleDesc = {
     Text = "Tous les éveillés gagnent [Arg1] points de fureur lors de la première carte d'instruction jouée chaque tour. Après avoir joué 4 cartes d'instruction appartenant à différents éveillés dans un même tour, appliquez [Arg2]% de nos PV Max d'<IntoxicationIconKeywords:poison> à tous les ennemis."
@@ -417,22 +417,22 @@ local Text_RelicConfig = readonly({
     Text = "Tous les Éveilleurs gagnent [Arg1] points de Fureur lors de la première Carte d'instruction jouée par tour. Après avoir joué 4 Cartes d'instruction appartenant à différents Éveilleurs en un tour, appliquez [Arg2]% des PV Max de notre équipe en tant que<IntoxicationIconKeywords:Poison>."
   },
   RelicConfig_125488_Name = {
-    Text = "L'orgueil des concubines"
+    Text = "L'attitude de la concubine"
   },
   RelicConfig_125489_BattleDesc = {
-    Text = "Au début du tour, Xu gagne [Arg1] aliemus et applique 1 couche de <WitherKeywords:Envoûté> à tous les ennemis. La première carte de commandement que Xu joue chaque tour déclenchera toujours l'effet \"Résonance\"."
+    Text = "Au début de chaque tour, Xu obtient [Arg1] Fureur et applique 1 couche<WitherKeywords:Ivresse> à tous les ennemis. La première carte d'instruction jouée par Xu à chaque tour déclenche toujours l'effet « Résonance »."
   },
   RelicConfig_125489_Desc = {
-    Text = "Au début du tour, Xu gagne [Arg1] aliemus et applique 1 couche de <WitherKeywords:Envoûté> à tous les ennemis. La première carte de commandement que Xu joue chaque tour déclenchera toujours l'effet \"Résonance\"."
+    Text = "Au début de chaque tour, Xu obtient [Arg1] Fureur et applique 1 couche<WitherKeywords:Ivresse> à tous les ennemis. La première carte d'instruction jouée par Xu à chaque tour déclenche toujours l'effet « Résonance »."
   },
   RelicConfig_125489_Name = {
-    Text = "<OrangeQuality:Image dimensionnelle : Xu>"
+    Text = "<OrangeQuality:Image Dimensionnelle·Xu>"
   },
   RelicConfig_126673_BattleDesc = {
-    Text = "Taille maximale de main +3. Enregistrez les 3 premières cartes de commandement non dérivées jouées à chaque tour, et au début du tour 3 tours plus tard, réduisez leur coût en arithmétique de 1 et ajoutez des copies avec <DepleteIconKeywords:Épuisé> à votre main."
+    Text = "Limite Max de la Main +3. Notez les 3 premières cartes d'instruction non dérivées jouées chaque tour, et au début du tour après 3 tours, réduisez leur coût d'Arithmetica de -1 et ajoutez une copie avec <DepleteIconKeywords:Consommation> à votre main."
   },
   RelicConfig_126673_Desc = {
-    Text = "Taille maximale de main +3. Enregistrez les 3 premières cartes de commandement non dérivées jouées à chaque tour, et au début du tour 3 tours plus tard, réduisez leur coût en arithmétique de 1 et ajoutez des copies avec <DepleteIconKeywords:Épuisé> à votre main."
+    Text = "Limite Max de la Main +3. Notez les 3 premières cartes d'instruction non dérivées jouées chaque tour, et au début du tour après 3 tours, réduisez leur coût d'Arithmetica de -1 et ajoutez une copie avec <DepleteIconKeywords:Consommation> à votre main."
   },
   RelicConfig_126673_Name = {
     Text = "Roue du destin"
@@ -540,13 +540,13 @@ local Text_RelicConfig = readonly({
     Text = "Sculpteur de cire : assistant du docteur, client des pompes funèbres, bienfaiteur des vers de tombe"
   },
   RelicConfig_13742_BattleDesc = {
-    Text = "Dégâts critiques +50%. Chaque troisième attaque inflige un coup critique garanti"
+    Text = "Dégâts Critiques +50 %. Une instance de Dégâts Directs ou de Dégâts des tentacules sur trois est garantie d'être un Critique."
   },
   RelicConfig_13742_Desc = {
-    Text = "Dégâts critiques +50%. Chaque troisième attaque inflige un coup critique garanti"
+    Text = "Dégâts Critiques +50 %. Une instance de Dégâts Directs ou de Dégâts des tentacules sur trois est garantie d'être un Critique."
   },
   RelicConfig_13742_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Méditation\">"
+    Text = "<OrangeQuality: pendule chronique«Méditation»>"
   },
   RelicConfig_13743_BattleDesc = {
     Text = "Au début du tour, le réveilleur avec le moins d'aliemus gagne 15 aliemus. Lors de la pose de 2 cartes consommatrices d'arithmetica plus faibles que la précédente, le réveilleur avec le moins d'aliemus gagne 15 aliemus"
@@ -579,7 +579,7 @@ local Text_RelicConfig = readonly({
     Text = "L'effet de bonus recommandé par le royaume est augmenté à 50 %, et au début du niveau, votre taux de marque de chance est doublé"
   },
   RelicConfig_13745_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Deep Sleep\">"
+    Text = "<OrangeQuality:pendule chronique«sommeil profond»>"
   },
   RelicConfig_13747_BattleDesc = {
     Text = "Immunité à 1 mort, restaure immédiatement 10% de vie après activation, devient invalide après 3 activations"
@@ -633,10 +633,10 @@ local Text_RelicConfig = readonly({
     Text = "Taux critique augmenté de 25 %, les dégâts infligés lors du premier coup de chaque tour sont doublés"
   },
   RelicConfig_13751_Desc = {
-    Text = "Taux critique augmenté de 25 %, les dégâts infligés lors du premier coup de chaque tour sont doublés"
+    Text = "Taux Critique +25 % ; double les premiers dégâts actifs ou Dégâts des tentacules infligés chaque tour."
   },
   RelicConfig_13751_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum \"Approfondissement\">"
+    Text = "<OrangeQuality: pendule chronique«Approfondir»>"
   },
   RelicConfig_13752_BattleDesc = {
     Text = "Au début du tour, régénérez [Arg1] de vie. Si la vie est inférieure à 50%, régénérez [Arg2]"
@@ -663,10 +663,10 @@ local Text_RelicConfig = readonly({
     Text = "Nécessite une création avec contenu supplémentaire"
   },
   RelicConfig_13754_BattleDesc = {
-    Text = "Chaque 5ème dégâts que tu infliges sera un coup critique"
+    Text = "Tous les 5 dégâts actifs ou Dégâts des tentacules que vous infligez sont toujours des Critiques."
   },
   RelicConfig_13754_Desc = {
-    Text = "Chaque 5ème dégâts que tu infliges sera un coup critique"
+    Text = "Tous les 5 dégâts actifs ou Dégâts des tentacules que vous infligez sont toujours des Critiques."
   },
   RelicConfig_13754_Name = {
     Text = "<WhiteQuality:Correcteur de vision>"
@@ -684,7 +684,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:Prisme>"
   },
   RelicConfig_13755_StoryDesc = {
-    Text = "\"La lumière est composée de sept couleurs.\""
+    Text = "«La lumière est composée de sept couleurs.»"
   },
   RelicConfig_13756_BattleDesc = {
     Text = "Lors de la collecte, perdre toutes les autres reliques et obtenir aléatoirement 2 reliques en or"
@@ -822,7 +822,7 @@ local Text_RelicConfig = readonly({
     Text = "Arithmetica Max augmenté de 2. Après avoir joué « Attaque » ou « Défense », le réveilleur correspondant obtient 5 points de fureur. Après avoir libéré l'Exaltation, obtenez 1 « Attaque » avec une consommation de Vide associée au réveilleur correspondant, après avoir libéré le Décret Clé, obtenez aléatoirement 1 « Défense » avec une consommation de Vide associée."
   },
   RelicConfig_13768_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Wings\">"
+    Text = "<OrangeQuality:pendule chronique«ailes»>"
   },
   RelicConfig_13769_BattleDesc = {
     Text = "Au début du tour, <EmbryoFusionIconKeywords:Fusion d'Embryon>+30. Tous vos effets de <DevouredIconKeywords:Dévorer> deviennent <UnlimitedDevouredIconKeywords:Dévoration Infinie>."
@@ -855,7 +855,7 @@ local Text_RelicConfig = readonly({
     Text = "La recharge de clé en argent de tous les réveilleurs augmente de 30. Après avoir libéré une clé, mélangez 3 cartes <DerivativeCardKeywords_4:« inspiration »> dans votre bibliothèque"
   },
   RelicConfig_13771_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Léger sommeil\">"
+    Text = "<OrangeQuality: pendule chronique«Sommeil léger»>"
   },
   RelicConfig_13772_BattleDesc = {
     Text = "Après le combat, obtenez 75 sigils noirs supplémentaires et 1 carte de symptômes"
@@ -888,7 +888,7 @@ local Text_RelicConfig = readonly({
     Text = "En jouant une carte ayant un coût en arithmetica réel de 3, tirez 1 carte et gagnez 2 en arithmetica ; en jouant une carte ayant un coût en arithmetica réel de 4 ou plus, le coût en arithmetica des autres cartes en main est réduit de 1"
   },
   RelicConfig_13774_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Eye\">"
+    Text = "<OrangeQuality: pendule chronique«Œil»>"
   },
   RelicConfig_13775_BattleDesc = {
     Text = "Lors de la collecte, choisir une carte d'ordre pour lui ajouter « intrinsèque », « conserver » et « piocher 1 carte après avoir joué »"
@@ -981,10 +981,10 @@ local Text_RelicConfig = readonly({
     Text = "Création de test"
   },
   RelicConfig_13783_BattleDesc = {
-    Text = "Après avoir joué la 3e carte à chaque tour, placez 1 <DerivativeCardKeywords_4:\"Inspiration\"> dans la pile de défausse. Après avoir joué la 6e carte à chaque tour, placez 1 <DerivativeCardKeywords_4:\"Inspiration\"> de la pile de défausse dans votre main."
+    Text = "Après avoir joué la 3ème carte de chaque tour, mettez 1 carte <DerivativeCardKeywords_4:«inspiration»> dans la pile de défausse. Après avoir joué la 6ème carte, prenez 1 carte <DerivativeCardKeywords_4:«inspiration»> de la pile de défausse dans votre main"
   },
   RelicConfig_13783_Desc = {
-    Text = "Après avoir joué la 3e carte à chaque tour, placez 1 <DerivativeCardKeywords_4:\"Inspiration\"> dans la pile de défausse. Après avoir joué la 6e carte à chaque tour, placez 1 <DerivativeCardKeywords_4:\"Inspiration\"> de la pile de défausse dans votre main."
+    Text = "Après avoir joué la 3ème carte de chaque tour, mettez 1 carte <DerivativeCardKeywords_4:«inspiration»> dans la pile de défausse. Après avoir joué la 6ème carte, prenez 1 carte <DerivativeCardKeywords_4:«inspiration»> de la pile de défausse dans votre main"
   },
   RelicConfig_13783_Name = {
     Text = "<WhiteQuality:Lumière de la civilisation>"
@@ -1104,7 +1104,7 @@ local Text_RelicConfig = readonly({
     Text = "Lors du ramassage, les sceaux obtenus par l'équipe deviennent 150% de la valeur originale. Après la régénération de PV, tous les éveilleurs gagnent 3 points de fureur ; après avoir perdu des PV, obtenez [Arg1] points de <PowerIconKeywords:force> et des dégâts des tentacules, jusqu'à 5 fois par tour au total."
   },
   RelicConfig_13793_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Lune\">"
+    Text = "<OrangeQuality: pendule chronique«Lune»>"
   },
   RelicConfig_13794_BattleDesc = {
     Text = "Après la fin du tour, tous les réveilleurs obtiennent 5 folie. Pour chaque point d'arsenal restant, tous les réveilleurs reçoivent en plus 3 folie"
@@ -1167,13 +1167,13 @@ local Text_RelicConfig = readonly({
     Text = ": Médicament de composition inconnue.\nOn dit que le célèbre violoniste Éric l'apprécie beaucoup"
   },
   RelicConfig_13799_BattleDesc = {
-    Text = "Au début du premier tour de bataille, ajoutez <DerivativeCardKeywords_1:\"Écho des Ombres\"> à votre main ; au deuxième tour, ajoutez <DerivativeCardKeywords_39:\"Résonance de la Clé Argentée\"> ; au troisième tour, ajoutez <DerivativeCardKeywords_41:\"Écho du Passé\">."
+    Text = "Au début du premier tour du combat, ajoutez <DerivativeCardKeywords_1:«écho des ombres»> dans votre main ; au début du deuxième tour, ajoutez <DerivativeCardKeywords_41:«résonance de clé en argent»> dans votre main ; au début du troisième tour, ajoutez <DerivativeCardKeywords_39:«écho du passé»> dans votre main"
   },
   RelicConfig_13799_Desc = {
-    Text = "Au début du premier tour de bataille, ajoutez <DerivativeCardKeywords_1:\"Écho des Ombres\"> à votre main ; au deuxième tour, ajoutez <DerivativeCardKeywords_39:\"Résonance de la Clé Argentée\"> ; au troisième tour, ajoutez <DerivativeCardKeywords_41:\"Écho du Passé\">."
+    Text = "Au début du premier tour du combat, ajoutez <DerivativeCardKeywords_1:«écho des ombres»> dans votre main ; au début du deuxième tour, ajoutez <DerivativeCardKeywords_41:«résonance de clé en argent»> dans votre main ; au début du troisième tour, ajoutez <DerivativeCardKeywords_39:«écho du passé»> dans votre main"
   },
   RelicConfig_13799_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Stars\">"
+    Text = "<OrangeQuality:pendule chronique«étoiles»>"
   },
   RelicConfig_13800_BattleDesc = {
     Text = "Au début du tour, ajouter 1 <DerivativeCardKeywords_6: \"parapluie\"> à la main, après avoir joué 6 cartes, augmenter la garde de toutes les <DerivativeCardKeywords_6: \"parapluie\"><AlertIconKeywords: alerte> dans votre main de [Arg2]"
@@ -1242,7 +1242,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Communication abyssale>"
   },
   RelicConfig_13806_StoryDesc = {
-    Text = "Dans les périphéries désolées, un téléphone sonne dans la cabine solitaire. \n\"Ténèbres... sifflement... infini... sifflement... ténèbres...\""
+    Text = "Dans la campagne déserte, une cabine téléphonique solitaire sonne.\n«Sombre... sss... sans fin... sss... obscurité...»"
   },
   RelicConfig_13807_BattleDesc = {
     Text = "Au début de la bataille, <EmbryoFusionIconKeywords:Fusion d'Embryon>+50. Pour chaque Corps éveillé ayant au moins 50 points d'Aliemus, un effet supplémentaire se produit."
@@ -1302,7 +1302,7 @@ local Text_RelicConfig = readonly({
     Text = "<RedQuality:☆Chair de l'immortel☆>"
   },
   RelicConfig_13812_StoryDesc = {
-    Text = "\"La vie marine perd souvent des membres pour survivre.\""
+    Text = "«Les créatures marines sacrifient souvent un membre pour survivre.»"
   },
   RelicConfig_13813_BattleDesc = {
     Text = "Après le début du combat, la vie actuelle des ennemis d'élite et du chef diminue de 20 %"
@@ -1344,7 +1344,7 @@ local Text_RelicConfig = readonly({
     Text = "Au début du combat, tous les ennemis gagnent [Arg1] points <RetaliateIconKeywords: comptoir>. Chaque fois que des dégâts sont infligés, le réveilleur avec le moins de aliemus gagne 6 points de aliemus"
   },
   RelicConfig_13816_Desc = {
-    Text = "Au début du combat, tous les ennemis gagnent [Arg1] points <RetaliateIconKeywords: comptoir>. Chaque fois que des dégâts sont infligés, le réveilleur avec le moins de aliemus gagne 6 points de aliemus"
+    Text = "Au début du combat, tous les ennemis gagnent [Arg1] <RetaliateIconKeywords:Contre-attaque>. Chaque fois que des dégâts sont infligés, l'Éveilleur ayant le moins de Fureur gagne 6 Fureur."
   },
   RelicConfig_13816_Name = {
     Text = "<RedQuality:☆Cloche de lamentation☆>"
@@ -1402,7 +1402,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<WhiteQuality:☆Préparation d'encens☆>"
   },
   RelicConfig_13820_StoryDesc = {
-    Text = "\"Un arôme doux et séduisant.\""
+    Text = "«Parfum doux et envoûtant.»"
   },
   RelicConfig_13821_BattleDesc = {
     Text = "Après avoir libéré l'exaltation, tirez 1 carte. Si vos points de vie sont inférieurs à 25%, tirez 1 carte supplémentaire"
@@ -1462,10 +1462,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Racine inversée"
   },
   RelicConfig_13826_BattleDesc = {
-    Text = "Lorsque vous jouez une carte de buff, une carte de symptôme ou une carte d'état, l'éveillé avec le moins d'Aliemus gagne 10 Aliemus."
+    Text = "Chaque fois que vous jouez une carte de Buff, une Carte de symptômes, ou une Carte d'état, le Corps éveillé avec le moins d'Aliemus gagne 10 Aliemus."
   },
   RelicConfig_13826_Desc = {
-    Text = "Lorsque vous jouez une carte de buff, une carte de symptôme ou une carte d'état, l'éveillé avec le moins d'Aliemus gagne 10 Aliemus."
+    Text = "Chaque fois que vous jouez une carte de Buff, une Carte de symptômes, ou une Carte d'état, le Corps éveillé avec le moins d'Aliemus gagne 10 Aliemus."
   },
   RelicConfig_13826_Name = {
     Text = "<WhiteQuality:Album de timbres>"
@@ -1540,13 +1540,13 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<WhiteQuality:Chronomètre hypercorde>"
   },
   RelicConfig_13832_StoryDesc = {
-    Text = "\"Oh non, la montre de poche s'est arrêtée.\""
+    Text = "«Oh, la montre s'est arrêtée.»"
   },
   RelicConfig_13833_BattleDesc = {
-    Text = "Chaque fois qu'un dommage est infligé, appliquez [Arg1] couches <IntoxicationIconKeywords:poison> à la cible. Si le nombre d'activations dans ce combat atteint 25, déclenchez immédiatement <IntoxicationIconKeywords:poison> sur tous les ennemis"
+    Text = "Pour chaque instance de dégâts actifs ou de dégâts des tentacules infligée, inflige [Arg1] <plural value=\"[Arg1]\" singular=\"charge\" plural=\"charges\"> de <IntoxicationIconKeywords:Poison> à la cible. Si le nombre de déclenchements atteint 25 au cours de ce combat, déclenche immédiatement <IntoxicationIconKeywords:Poison> sur tous les ennemis."
   },
   RelicConfig_13833_Desc = {
-    Text = "Chaque fois qu'un dommage est infligé, appliquez [Arg1] couches <IntoxicationIconKeywords:poison> à la cible. Si le nombre d'activations dans ce combat atteint 25, déclenchez immédiatement <IntoxicationIconKeywords:poison> sur tous les ennemis"
+    Text = "Pour chaque instance de dégâts actifs ou de dégâts des tentacules infligée, inflige [Arg1] <plural value=\"[Arg1]\" singular=\"charge\" plural=\"charges\"> de <IntoxicationIconKeywords:Poison> à la cible. Si le nombre de déclenchements atteint 25 au cours de ce combat, déclenche immédiatement <IntoxicationIconKeywords:Poison> sur tous les ennemis."
   },
   RelicConfig_13833_Name = {
     Text = "<OrangeQuality:☆Machine à coudre poussiéreuse☆>"
@@ -1564,7 +1564,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<OrangeQuality:Chapitre des sages>"
   },
   RelicConfig_13834_StoryDesc = {
-    Text = "\"À quel point les humains sont fous, croyant aveuglément simplement parce que c'est ancien.\""
+    Text = "«Les humains sont si stupides, ils croient aveuglément à cause de la tradition.»"
   },
   RelicConfig_13835_BattleDesc = {
     Text = "Piochez 1 carte au début du tour"
@@ -1624,13 +1624,13 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<WhiteQuality:☆Gants magiques☆>"
   },
   RelicConfig_13839_StoryDesc = {
-    Text = "\"N’aie pas peur, ce n'est qu'une illusion.\""
+    Text = "«N'aie pas peur, ce n'est que de la magie.»"
   },
   RelicConfig_13840_BattleDesc = {
-    Text = "Tous les 3 tours, ajoute 1 niveau de <WeaknessIconKeywords:Faiblesse> à tous les ennemis. Infliger des dégâts à un ennemi <WeaknessIconKeywords:Faible> donne [Arg1] points de <PowerIconKeywords:Force> temporaire, jusqu'à 3 fois par tour"
+    Text = "Tous les 3 tours, applique 1 charge de <WeaknessIconKeywords:Faiblesse> à tous les ennemis. Après avoir infligé des dégâts à un ennemi affecté par <WeaknessIconKeywords:Faiblesse>, vous gagnez [Arg1] <PowerIconKeywords:Force> temporaire, avec un maximum de 3 déclenchements par tour."
   },
   RelicConfig_13840_Desc = {
-    Text = "Tous les 3 tours, ajoute 1 niveau de <WeaknessIconKeywords:Symptôme : Affaiblir> à tous les ennemis. Infliger des Dommages à un ennemi avec <WeaknessIconKeywords:Symptôme : Affaiblir> donne [Arg1] points Temporaire de <PowerIconKeywords:FOR>, jusqu'à 3 fois par tour."
+    Text = "Tous les 3 tours, applique 1 charge de <WeaknessIconKeywords:Faiblesse> à tous les ennemis. Après avoir infligé des dégâts à un ennemi affecté par <WeaknessIconKeywords:Faiblesse>, vous gagnez [Arg1] <PowerIconKeywords:Force> temporaire, avec un maximum de 3 déclenchements par tour."
   },
   RelicConfig_13840_Name = {
     Text = "<WhiteQuality:Enfant terrible>"
@@ -1675,16 +1675,16 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "La dernière œuvre d'un artiste fou, où l'on dit qu'on peut voir son visage terrifié"
   },
   RelicConfig_13845_BattleDesc = {
-    Text = "Lorsque tu épuises tes 1 dernier point de puissance arithmétique, tu obtiens 2 points de puissance. Peut être déclenché 2 fois par tour au maximum"
+    Text = "Lorsque vous dépensez le dernier point d'Arithmetica, gagnez 2 Arithmetica. Déclenchable 2 fois par tour au maximum."
   },
   RelicConfig_13845_Desc = {
-    Text = "Lorsque tu épuises tes 1 dernier point de puissance arithmétique, tu obtiens 2 points de puissance. Peut être déclenché 2 fois par tour au maximum"
+    Text = "Lorsque vous dépensez le dernier point d'Arithmetica, gagnez 2 Arithmetica. Déclenchable 2 fois par tour au maximum."
   },
   RelicConfig_13845_Name = {
     Text = "<OrangeQuality:☆Machine différentielle argentée☆>"
   },
   RelicConfig_13845_StoryDesc = {
-    Text = "\"Cela a changé l'histoire.\""
+    Text = "«Il a changé l'histoire.»"
   },
   RelicConfig_13846_BattleDesc = {
     Text = "À chaque fois que vous perdez des points de vie, vous gagnez [Arg1] point(s) <PowerIconKeywords:pouvoir>, avec un maximum de 10 accumulations par combat. Quand le maximum est atteint, restaurez 25 % des points de vie perdus"
@@ -1717,13 +1717,13 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Lors de la collecte, la maîtrise du royaume de l'équipe devient 150% de la valeur d'origine. Après avoir joué la 5ème carte d'ordre de chaque tour, tous les réveilleurs gagnent 20 points de folie"
   },
   RelicConfig_13848_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum \"Impur\">"
+    Text = "<OrangeQuality: pendule chronique«Impure»>"
   },
   RelicConfig_13849_BattleDesc = {
-    Text = "Après avoir infligé des dégâts pour la 3ème fois par tour, gagnez [Arg1] points de bouclier. Après avoir infligé des dégâts pour la 6ème fois par tour, gagnez [Arg2] points de <PowerIconKeywords:pouvoir>"
+    Text = "Après avoir infligé des dégâts pour la 3e fois chaque tour, gagnez [Arg1] Bouclier. Après avoir infligé des dégâts pour la 6e fois chaque tour, gagnez [Arg2] <PowerIconKeywords:FOR>."
   },
   RelicConfig_13849_Desc = {
-    Text = "Après avoir infligé des dégâts pour la 3ème fois par tour, gagnez [Arg1] points de bouclier. Après avoir infligé des dégâts pour la 6ème fois par tour, gagnez [Arg2] points de <PowerIconKeywords:pouvoir>"
+    Text = "Après avoir infligé des dégâts pour la 3e fois chaque tour, gagnez [Arg1] Bouclier. Après avoir infligé des dégâts pour la 6e fois chaque tour, gagnez [Arg2] <PowerIconKeywords:FOR>."
   },
   RelicConfig_13849_Name = {
     Text = "<WhiteQuality:Sortie de secours>"
@@ -1756,10 +1756,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Profitez-en, mais ne le mangez pas"
   },
   RelicConfig_13853_BattleDesc = {
-    Text = "Chaque fois que vous infligez des Dommages, gagnez [Arg1] points Temporaire de <RetaliateIconKeywords:Contre-attaque>, pouvant être déclenché un maximum de 5 fois par tour. Lors du cinquième déclenchement, ajoutez une <DerivativeCardKeywords_4:« Clairvoyance »> à la Pioche."
+    Text = "Chaque fois que des dégâts actifs ou des Dégâts des tentacules sont infligés, gagnez [Arg1] <RetaliateIconKeywords:Contre-attaque> temporaire, pouvant se déclencher jusqu'à 5 fois par tour. Lorsqu'il se déclenche pour la 5e fois, place une <DerivativeCardKeywords_4:« Clairvoyance »> dans la Pioche."
   },
   RelicConfig_13853_Desc = {
-    Text = "Chaque fois que vous infligez des Dommages, gagnez [Arg1] points Temporaire de <RetaliateIconKeywords:Contre-attaque>, pouvant être déclenché un maximum de 5 fois par tour. Lors du cinquième déclenchement, ajoutez une <DerivativeCardKeywords_4:« Clairvoyance »> à la Pioche."
+    Text = "Chaque fois que des dégâts actifs ou des Dégâts des tentacules sont infligés, gagnez [Arg1] <RetaliateIconKeywords:Contre-attaque> temporaire, pouvant se déclencher jusqu'à 5 fois par tour. Lorsqu'il se déclenche pour la 5e fois, place une <DerivativeCardKeywords_4:« Clairvoyance »> dans la Pioche."
   },
   RelicConfig_13853_Name = {
     Text = "<WhiteQuality:Couteau sacrificiel perdu>"
@@ -1828,10 +1828,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = ": Quelqu'un est resté pour toujours cet été-là"
   },
   RelicConfig_13859_BattleDesc = {
-    Text = "Au début du tour, tirez 1 carte. Au début de la bataille, mélangez 1 <DerivativeCardKeywords_4:\"Inspiration\"> dans votre deck. Chaque bataille augmentera le nombre de cartes <DerivativeCardKeywords_4:\"Inspiration\"> mélangées dans votre deck de 1, jusqu'à un maximum de 3 fois."
+    Text = "Au début du tour, tire 1 carte. Au début du combat, mélange 1 carte <DerivativeCardKeywords_4:«inspiration»> dans ta pioche. Chaque combat réussi augmentera de 1 la carte mélangée <DerivativeCardKeywords_4:«inspiration»> jusqu'à un maximum de 3 fois"
   },
   RelicConfig_13859_Desc = {
-    Text = "Au début du tour, tirez 1 carte. Au début de la bataille, mélangez 1 <DerivativeCardKeywords_4:\"Inspiration\"> dans votre deck. Chaque bataille augmentera le nombre de cartes <DerivativeCardKeywords_4:\"Inspiration\"> mélangées dans votre deck de 1, jusqu'à un maximum de 3 fois."
+    Text = "Au début du tour, tire 1 carte. Au début du combat, mélange 1 carte <DerivativeCardKeywords_4:«inspiration»> dans ta pioche. Chaque combat réussi augmentera de 1 la carte mélangée <DerivativeCardKeywords_4:«inspiration»> jusqu'à un maximum de 3 fois"
   },
   RelicConfig_13859_Name = {
     Text = "<OrangeQuality:Miroir de Prasno>"
@@ -1864,10 +1864,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Riez à gorge déployée !"
   },
   RelicConfig_13862_BattleDesc = {
-    Text = "Après ramassage, perdez définitivement [Arg1] <PowerIconKeywords:force>. Chaque fois que vous infligez des dégâts, récupérez [Arg2] points de vie, jusqu'à 6 fois par tour"
+    Text = "Après ramassage, perdez définitivement [Arg1] <ExhaustionIconKeywords:force>. Chaque fois que vous infligez des dégâts, récupérez [Arg2] points de vie, jusqu'à 6 fois par tour"
   },
   RelicConfig_13862_Desc = {
-    Text = "Après ramassage, perdez définitivement [Arg1] <PowerIconKeywords:force>. Chaque fois que vous infligez des dégâts, récupérez [Arg2] points de vie, jusqu'à 6 fois par tour"
+    Text = "Après ramassage, perdez définitivement [Arg1] <ExhaustionIconKeywords:force>. Chaque fois que vous infligez des dégâts, récupérez [Arg2] points de vie, jusqu'à 6 fois par tour"
   },
   RelicConfig_13862_Name = {
     Text = "<RedQuality:Baiser de la lamproie>"
@@ -1912,10 +1912,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Le violon du célèbre violoniste Eric Eckstein.\nAujourd'hui, il ne peut plus être joué"
   },
   RelicConfig_13866_BattleDesc = {
-    Text = "Tous les 3 tours, ajoute 1 niveau de <VulnerabilityIconKeywords:Vulnérabilité> à tous les ennemis. Infliger des dégâts à un ennemi <VulnerabilityIconKeywords:Vulnérable> lui fait perdre [Arg1] points de <PowerIconKeywords:Force> temporaire, jusqu'à 3 fois par tour"
+    Text = "Tous les 3 tours, applique 1 charge de <VulnerabilityIconKeywords:Vulnérable> à tous les ennemis. Après avoir infligé des dégâts à un ennemi <VulnerabilityIconKeywords:Vulnérable>, réduit sa <ExhaustionIconKeywords:Force> temporaire de [Arg1], avec un maximum de 3 déclenchements par tour."
   },
   RelicConfig_13866_Desc = {
-    Text = "Tous les 3 tours, ajoute 1 niveau de <VulnerabilityIconKeywords:Vulnérabilité> à tous les ennemis. Infliger des dégâts à un ennemi <VulnerabilityIconKeywords:Vulnérable> lui fait perdre [Arg1] points de <PowerIconKeywords:Force> temporaire, jusqu'à 3 fois par tour"
+    Text = "Tous les 3 tours, applique 1 charge de <VulnerabilityIconKeywords:Vulnérable> à tous les ennemis. Après avoir infligé des dégâts à un ennemi <VulnerabilityIconKeywords:Vulnérable>, réduit sa <ExhaustionIconKeywords:Force> temporaire de [Arg1], avec un maximum de 3 déclenchements par tour."
   },
   RelicConfig_13866_Name = {
     Text = "<WhiteQuality:Sacrifice du printemps>"
@@ -1945,7 +1945,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<WhiteQuality:☆Plan d'évasion☆>"
   },
   RelicConfig_13868_StoryDesc = {
-    Text = "\"Après l'embarquement, veuillez d'abord localiser la sortie de secours la plus proche de votre cabine.\""
+    Text = "«Après l'embarquement, trouvez d'abord la sortie de secours la plus proche de votre cabine.»"
   },
   RelicConfig_13869_BattleDesc = {
     Text = "<ProficientInRealmsIconKeywords:Maîtrise des Royaumes> +100. Chaque dégât actif augmente les dégâts de tentacule de [Arg1], chaque dégât de tentacule donne [Arg2] bouclier, max 6 fois/tour"
@@ -1954,7 +1954,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<ProficientInRealmsIconKeywords:Maîtrise des Royaumes> +100. Chaque dégât actif augmente les dégâts de tentacule de [Arg1], chaque dégât de tentacule donne [Arg2] bouclier, max 6 fois/tour"
   },
   RelicConfig_13869_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Cauchemar\">"
+    Text = "<OrangeQuality: pendule chronique«Cauchemar»>"
   },
   RelicConfig_13870_BattleDesc = {
     Text = "Chaque fois que 1 point d'arithmétique est consommé, le réveilleur correspondant obtient 2 points de colère"
@@ -2080,7 +2080,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<WhiteQuality:Statue de la mère>"
   },
   RelicConfig_13882_StoryDesc = {
-    Text = "\"Je te donnerai tout, tout ce que tu veux, s'il te plaît, laisse-le partir.\""
+    Text = "«Tiens, je te donne tout, s'il te plaît, épargne-le.»"
   },
   RelicConfig_13883_BattleDesc = {
     Text = "Chaque fois qu'un éveillé effectue une <DevouredIconKeywords: dévoration>, les autres éveillés gagnent 10 folie"
@@ -2095,10 +2095,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Le jour de la métamorphose sera ta fin"
   },
   RelicConfig_13884_BattleDesc = {
-    Text = "\"Frappe\" applique [Arg1] piles de <IntoxicationIconKeywords:Poison> à tous les ennemis."
+    Text = "«'Coup' inflige [Arg1] couches d'<IntoxicationIconKeywords:empoisonnement> à tous les ennemis.»"
   },
   RelicConfig_13884_Desc = {
-    Text = "\"Frappe\" applique [Arg1] piles de <IntoxicationIconKeywords:Poison> à tous les ennemis."
+    Text = "«'Coup' inflige [Arg1] couches d'<IntoxicationIconKeywords:empoisonnement> à tous les ennemis.»"
   },
   RelicConfig_13884_Name = {
     Text = "<WhiteQuality:Neurotoxine>"
@@ -2107,10 +2107,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Extraction, raffinement"
   },
   RelicConfig_13885_BattleDesc = {
-    Text = "Au début de la bataille, mettez 1 <DerivativeCardKeywords_1:\"Écho des Ombres\"> dans votre main. S'il s'agit d'une bataille de boss, gagnez un 1 supplémentaire <DerivativeCardKeywords_1:\"Écho des Ombres\">."
+    Text = "Au début de la bataille, placez 1 carte <DerivativeCardKeywords_1:«résonance spectrale»> dans votre main; s'il s'agit d'un combat de boss, obtenez 1 carte supplémentaire <DerivativeCardKeywords_1:«résonance spectrale»>"
   },
   RelicConfig_13885_Desc = {
-    Text = "Au début de la bataille, mettez 1 <DerivativeCardKeywords_1:\"Écho des Ombres\"> dans votre main. S'il s'agit d'une bataille de boss, gagnez un 1 supplémentaire <DerivativeCardKeywords_1:\"Écho des Ombres\">."
+    Text = "Au début de la bataille, placez 1 carte <DerivativeCardKeywords_1:«résonance spectrale»> dans votre main; s'il s'agit d'un combat de boss, obtenez 1 carte supplémentaire <DerivativeCardKeywords_1:«résonance spectrale»>"
   },
   RelicConfig_13885_Name = {
     Text = "<WhiteQuality:Équipement de communication>"
@@ -2119,10 +2119,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Attendre ou craindre le moment où il sonnera"
   },
   RelicConfig_13886_BattleDesc = {
-    Text = "Chaque fois que vous réinitialisez le deck, ajoutez 2 <DerivativeCardKeywords_6:\"Trident\"> et 1 <DerivativeCardKeywords_5:\"Parasol\"> à votre main."
+    Text = "Chaque fois que la bibliothèque est réinitialisée, ajoutez 2 cartes <DerivativeCardKeywords_5:«Trident»> et 1 carte <DerivativeCardKeywords_6:«Parapluie»> à votre main"
   },
   RelicConfig_13886_Desc = {
-    Text = "Chaque fois que vous réinitialisez le deck, ajoutez 2 <DerivativeCardKeywords_6:\"Trident\"> et 1 <DerivativeCardKeywords_5:\"Parasol\"> à votre main."
+    Text = "Chaque fois que la bibliothèque est réinitialisée, ajoutez 2 cartes <DerivativeCardKeywords_5:«Trident»> et 1 carte <DerivativeCardKeywords_6:«Parapluie»> à votre main"
   },
   RelicConfig_13886_Name = {
     Text = "<WhiteQuality:☆Petit sac de dame☆>"
@@ -2191,10 +2191,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Projette une ombre déformée"
   },
   RelicConfig_13892_BattleDesc = {
-    Text = "Gagnez une quête. Complétez la quête pour recevoir des récompenses. [Event Placeholder]"
+    Text = "Obtenir une quête. Terminer la quête pour obtenir une récompense. [Événement de quête en attente]"
   },
   RelicConfig_13892_Desc = {
-    Text = "Gagnez une quête. Complétez la quête pour recevoir des récompenses. [Event Placeholder]"
+    Text = "Obtenir une quête. Terminer la quête pour obtenir une récompense. [Événement de quête en attente]"
   },
   RelicConfig_13892_Name = {
     Text = "<WhiteQuality:Journal usé>"
@@ -2233,7 +2233,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Chaque fois que vous perdez des PV, l'éveillé avec le moins de folie gagne 10 folie. Chaque 5 pertes de PV, récupérez 20% des PV perdus"
   },
   RelicConfig_13895_Name = {
-    Text = "<OrangeQuality:Pendule Chrono\"Analyse\">"
+    Text = "<OrangeQuality:pendule chronique«analyse»>"
   },
   RelicConfig_13896_BattleDesc = {
     Text = "Augmente la puissance arithmetica de 2. Chaque fois que la pile de cartes est réinitialisée, ajoutez 1<DerivativeCardKeywords_9:« trébucher »> à la pile de tirage"
@@ -2275,7 +2275,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début du tour, <ProficientInRealmsIconKeywords:maîtrise des royaumes> +50. Sans état négatif, <ProficientInRealmsIconKeywords:maîtrise des royaumes> +150"
   },
   RelicConfig_13899_Name = {
-    Text = "<WhiteQuality:☆\"Pour la Liberté\"☆>"
+    Text = "<WhiteQuality:☆«À la liberté»☆>"
   },
   RelicConfig_13899_StoryDesc = {
     Text = "Une poignée de noyaux d'argent, rappelant des souvenirs"
@@ -2401,7 +2401,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<WhiteQuality:Dévouement>"
   },
   RelicConfig_13911_StoryDesc = {
-    Text = "\"Je te donnerai tout, absolument tout. S'il te plaît, épargne-moi.\""
+    Text = "«Tiens, je te donne tout, s'il te plaît, épargne-moi.»"
   },
   RelicConfig_13912_BattleDesc = {
     Text = "À la fin du tour, pour chaque carte restante dans la main, obtenir 1 point d'arsenal au début du prochain tour"
@@ -2410,7 +2410,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "À la fin du tour, pour chaque carte restante dans la main, obtenir 1 point d'arsenal au début du prochain tour"
   },
   RelicConfig_13912_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Performance\">"
+    Text = "<OrangeQuality: pendule chronique«Interprétation»>"
   },
   RelicConfig_13913_BattleDesc = {
     Text = "Au début du tour, si la vie est supérieure à [Arg1], perdre [Arg1] points de vie, et gagner [Arg2] points <PowerIconKeywords: pouvoir> et [Arg3] points <AlertIconKeywords: alerte> durant ce tour"
@@ -2425,10 +2425,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Une partie sacrée.\nMême séparée du tronc, elle conserve sa chaleur"
   },
   RelicConfig_13914_BattleDesc = {
-    Text = "\"Attaque\" gagne 2 Arithmetica et défausse 1 carte aléatoire ; \"Défense\" pioche 2 cartes et perd 1 Arithmetica. Peut être déclenché jusqu'à 3 fois par tour."
+    Text = "«L'attaque» obtient 2 points de calcul, défaussez 1 carte au hasard; «La défense» pioche 2 cartes, perd 1 point de calcul. Peut être déclenché un maximum de 3 fois par tour"
   },
   RelicConfig_13914_Desc = {
-    Text = "\"Attaque\" gagne 2 Arithmetica et défausse 1 carte aléatoire ; \"Défense\" pioche 2 cartes et perd 1 Arithmetica. Peut être déclenché jusqu'à 3 fois par tour."
+    Text = "«L'attaque» obtient 2 points de calcul, défaussez 1 carte au hasard; «La défense» pioche 2 cartes, perd 1 point de calcul. Peut être déclenché un maximum de 3 fois par tour"
   },
   RelicConfig_13914_Name = {
     Text = "<RedQuality:Disque joyeux>"
@@ -2443,7 +2443,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "L'effet de bonus de recommandation de domaine est augmenté de 50 %, et votre <ProficientInRealmsIconKeywords:Maîtrise des domaines> est doublé au début du niveau"
   },
   RelicConfig_13915_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Entrer dans le Rêve\">"
+    Text = "<OrangeQuality: pendule chronique«Entrer dans le rêve»>"
   },
   RelicConfig_13916_BattleDesc = {
     Text = "Après avoir déclenché une Exaltation, la prochaine carte de commandement jouée prend effet deux fois."
@@ -2452,13 +2452,13 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Après avoir déclenché une Exaltation, la prochaine carte de commandement jouée prend effet deux fois."
   },
   RelicConfig_13916_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum \"Plongée\">"
+    Text = "<OrangeQuality: pendule chronique«Plongée»>"
   },
   RelicConfig_13917_BattleDesc = {
-    Text = "Si l'intention de l'ennemi est d'attaquer, après avoir infligé des dégâts, sa <PowerIconKeywords:pouvoir> sera temporairement réduite de [Arg1] points, sinon ajoutez un <BleedingIconKeywords:saignement> équivalent à 25% des dégâts, avec un maximum de 6 déclenchements par tour"
+    Text = "Si l'intention de l'ennemi est d'attaquer, après avoir infligé des dégâts, sa <ExhaustionIconKeywords:pouvoir> sera temporairement réduite de [Arg1] points, sinon ajoutez un <BleedingIconKeywords:saignement> équivalent à 25% des dégâts, avec un maximum de 6 déclenchements par tour"
   },
   RelicConfig_13917_Desc = {
-    Text = "Si l'intention de l'ennemi est d'attaquer, après avoir infligé des dégâts, sa <PowerIconKeywords:pouvoir> sera temporairement réduite de [Arg1] points, sinon ajoutez un <BleedingIconKeywords:saignement> équivalent à 25% des dégâts, avec un maximum de 6 déclenchements par tour"
+    Text = "Si l'intention de l'ennemi est d'attaquer, après avoir infligé des dégâts, sa <ExhaustionIconKeywords:pouvoir> sera temporairement réduite de [Arg1] points, sinon ajoutez un <BleedingIconKeywords:saignement> équivalent à 25% des dégâts, avec un maximum de 6 déclenchements par tour"
   },
   RelicConfig_13917_Name = {
     Text = "<WhiteQuality:Cœur alien>"
@@ -2467,10 +2467,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Deux \"cœurs\" entrelacés"
   },
   RelicConfig_13918_BattleDesc = {
-    Text = "Chaque fois que vous infligez des dégâts, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire, jusqu'à 3 fois. L'effet est doublé lorsque les couches sont pleines"
+    Text = "Chaque fois que des dégâts actifs ou des Dégâts des tentacules sont infligés, gagnez [Arg1] <PowerIconKeywords:Force> temporaire, jusqu'à 3 fois. Au nombre maximum de charges, l'effet est doublé."
   },
   RelicConfig_13918_Desc = {
-    Text = "Chaque fois que vous infligez des dégâts, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire, jusqu'à 3 fois. L'effet est doublé lorsque les couches sont pleines"
+    Text = "Chaque fois que des dégâts actifs ou des Dégâts des tentacules sont infligés, gagnez [Arg1] <PowerIconKeywords:Force> temporaire, jusqu'à 3 fois. Au nombre maximum de charges, l'effet est doublé."
   },
   RelicConfig_13918_Name = {
     Text = "<WhiteQuality:Agate enroulée>"
@@ -2494,7 +2494,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Effet de faiblesse augmenté de 5 %. Vole temporairement [Arg1] points de <PowerIconKeywords:force> en appliquant <WeaknessIconKeywords:faiblesse>"
   },
   RelicConfig_13920_Desc = {
-    Text = "Effet de Symptôme : Affaiblir augmenté de 5 %. En appliquant <WeaknessIconKeywords:Symptôme : Affaiblir>, vole temporairement [Arg1] points de <PowerIconKeywords:FOR> à la cible."
+    Text = "Effet de faiblesse augmenté de 5 %. Vole temporairement [Arg1] points de <PowerIconKeywords:force> en appliquant <WeaknessIconKeywords:faiblesse>"
   },
   RelicConfig_13920_Name = {
     Text = "<WhiteQuality:Photo décolorée>"
@@ -2527,13 +2527,13 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Fondre progressivement"
   },
   RelicConfig_13923_BattleDesc = {
-    Text = "Pour chaque dégât infligé, gagnez [Arg1] points de bouclier. Au début du tour, pour chaque 3 points de bouclier restants, gagnez 1 point de <PowerIconKeywords:force> temporaire et des dégâts de tentacule"
+    Text = "Pour chaque instance de Dégâts Directs ou de Dégâts des tentacules infligée, gagnez [Arg1] Bouclier. Au début du tour, pour chaque tranche de 3 Boucliers restants, gagnez 1 <PowerIconKeywords:FOR> Temporaire et Dégâts des tentacules."
   },
   RelicConfig_13923_Desc = {
-    Text = "Pour chaque dégât infligé, gagnez [Arg1] points de bouclier. Au début du tour, pour chaque 3 points de bouclier restants, gagnez 1 point de <PowerIconKeywords:force> temporaire et des dégâts de tentacule"
+    Text = "Pour chaque instance de Dégâts Directs ou de Dégâts des tentacules infligée, gagnez [Arg1] Bouclier. Au début du tour, pour chaque tranche de 3 Boucliers restants, gagnez 1 <PowerIconKeywords:FOR> Temporaire et Dégâts des tentacules."
   },
   RelicConfig_13923_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Secret\">"
+    Text = "<OrangeQuality:pendule chronique«secret»>"
   },
   RelicConfig_13924_BattleDesc = {
     Text = "Chaque fois que l'effet <TransitionIconKeywords:saut> est déclenché, volez [Arg1] points temporaires de <PowerIconKeywords:pouvoir> à tous les ennemis, et si un seul ennemi est présent, volez également [Arg2] points temporaires de <PowerIconKeywords:pouvoir>"
@@ -2569,7 +2569,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<OrangeQuality:☆Médaille de la guilde☆>"
   },
   RelicConfig_13926_StoryDesc = {
-    Text = "\"Porte-le, et tu es membre de la Chambre de Commerce de Londinium.\""
+    Text = "«En le portant, tu deviens membre de la guilde de Lentini.»"
   },
   RelicConfig_13927_BattleDesc = {
     Text = "Lors de la collecte, supprimer 1 carte de symptôme. Améliorer 1 oraison aléatoire en une oraison avancée"
@@ -2593,7 +2593,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<OrangeQuality:Miroir rituel de Memphis>"
   },
   RelicConfig_13928_StoryDesc = {
-    Text = "\"Que vois-tu à l’intérieur ?\""
+    Text = "«Qu'as-tu vu là-dedans ?»"
   },
   RelicConfig_13929_BattleDesc = {
     Text = "Chaque fois que vous perdez des PV, gagnez [Arg1] <plural value=\"[Arg1]\" singular=\"charge\" plural=\"charges\"> de <RetaliateIconKeywords:Contre-attaque>. Si c'est le 3e déclenchement en un seul tour, déclenchez une <RetaliateIconKeywords:Contre-attaque> à 100% contre tous les ennemis."
@@ -2620,10 +2620,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Un certain onguent local pour blessures, merci de ne pas l'utiliser sans l'avis d'un médecin"
   },
   RelicConfig_13931_BattleDesc = {
-    Text = "Gagnez [Arg1] <PowerIconKeywords:STR> lors de la prise. Gagnez [Arg2] Temporaire <PowerIconKeywords:STR> chaque fois qu'un <DerivativeCardKeywords_2:\"Embryon\"> est fusionné"
+    Text = "Après ramassage, gagnez [Arg1] <PowerIconKeywords:force>. Chaque fois qu'un <DerivativeCardKeywords_2:«embryon»> est fusionné, gagnez [Arg2] points de <PowerIconKeywords:force> temporaire"
   },
   RelicConfig_13931_Desc = {
-    Text = "Gagnez [Arg1] <PowerIconKeywords:STR> lors de la prise. Gagnez [Arg2] Temporaire <PowerIconKeywords:STR> chaque fois qu'un <DerivativeCardKeywords_2:\"Embryon\"> est fusionné"
+    Text = "Après ramassage, gagnez [Arg1] <PowerIconKeywords:force>. Chaque fois qu'un <DerivativeCardKeywords_2:«embryon»> est fusionné, gagnez [Arg2] points de <PowerIconKeywords:force> temporaire"
   },
   RelicConfig_13931_Name = {
     Text = "<WhiteQuality:Galet ensanglanté>"
@@ -2701,10 +2701,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Défi quotidien Création hebdomadaire 1"
   },
   RelicConfig_13939_BattleDesc = {
-    Text = "Au début du tour 3, augmentez le taux critique dans cette bataille de 15%, et ajoutez 1 <DerivativeCardKeywords_39:\"Échos du Passé\"> à votre main."
+    Text = ": Au début du 3ème tour, le taux critique de cette bataille augmente de 15%, et 1 <DerivativeCardKeywords_39:«Éclats du passé»> est ajouté à ta main"
   },
   RelicConfig_13939_Desc = {
-    Text = "Au début du tour 3, augmentez le taux critique dans cette bataille de 15%, et ajoutez 1 <DerivativeCardKeywords_39:\"Échos du Passé\"> à votre main."
+    Text = ": Au début du 3ème tour, le taux critique de cette bataille augmente de 15%, et 1 <DerivativeCardKeywords_39:«Éclats du passé»> est ajouté à ta main"
   },
   RelicConfig_13939_Name = {
     Text = "<OrangeQuality:Offrande passée>"
@@ -2723,16 +2723,16 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Élégant et coûteux, mais pas très pratique"
   },
   RelicConfig_13941_BattleDesc = {
-    Text = "\"Frappe\" restaure [Arg1] Vie et réduit de [Arg1] piles de <IntoxicationIconKeywords:Poison>."
+    Text = "«'Coup' restaure [Arg1] points de vie, réduit de [Arg1] couches d'<IntoxicationIconKeywords:empoisonnement>.»"
   },
   RelicConfig_13941_Desc = {
-    Text = "\"Frappe\" restaure [Arg1] Vie et réduit de [Arg1] piles de <IntoxicationIconKeywords:Poison>."
+    Text = "«'Coup' restaure [Arg1] points de vie, réduit de [Arg1] couches d'<IntoxicationIconKeywords:empoisonnement>.»"
   },
   RelicConfig_13941_Name = {
     Text = "<WhiteQuality:Pince hémostatique>"
   },
   RelicConfig_13941_StoryDesc = {
-    Text = "\"Dépêche-toi, dépêche-toi ! Donne-le-moi !\""
+    Text = "«Vite, donne-le-moi !»"
   },
   RelicConfig_13942_BattleDesc = {
     Text = "Pour chaque tentacule, à la fin du tour, obtenez [Arg1] points de bouclier ; si le tentacule est en position calme, cet effet obtient 50 % de bouclier supplémentaires"
@@ -2819,10 +2819,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<RedQuality:Pendule Dimensionnel–Embuscade>"
   },
   RelicConfig_140840_BattleDesc = {
-    Text = "Limite Max de la Main +1. Au début du combat, génère 1 carte «<DerivativeCardKeywords_148:驭魇>» placée dans la Main. Lorsque vous jouez la «Frappe basique» d›un Corps éveillé, le coût d›Arithmetica de «<DerivativeCardKeywords_148:驭魇>» est réduit de -1 et inflige [Arg1] points de Corrosion à tous les ennemis. Lorsque vous jouez la «Défense de base» d›un Corps éveillé, obtenez [Arg2] points de Force et les Dégâts Finaux et la Force de la prochaine utilisation de «<DerivativeCardKeywords_148:驭魇>» sont augmentés de [Arg3]%."
+    Text = "Limite Max de la Main +1. Au début du combat, génère 1 carte «<DerivativeCardKeywords_148:Dompte-cauchemar>» placée dans la Main. Lorsque vous jouez la «Frappe basique» d'un Éveilleur, le coût d'Arithmetica de «<DerivativeCardKeywords_148:Dompte-cauchemar>» est réduit de -1 et inflige [Arg1] points de Corrosion à tous les ennemis. Lorsque vous jouez la «Défense de base» d'un Éveilleur, obtenez [Arg2] points de Force et l'effet de Dégâts Finaux et la Force de la prochaine utilisation de «<DerivativeCardKeywords_148:Dompte-cauchemar>» sont augmentés de [Arg3]%."
   },
   RelicConfig_140840_Desc = {
-    Text = "Limite Max de la Main +1. Au début du combat, génère 1 carte «<DerivativeCardKeywords_148:驭魇>» placée dans la Main. Lorsque vous jouez la «Frappe basique» d›un Corps éveillé, le coût d›Arithmetica de «<DerivativeCardKeywords_148:驭魇>» est réduit de -1 et inflige [Arg1] points de Corrosion à tous les ennemis. Lorsque vous jouez la «Défense de base» d›un Corps éveillé, obtenez [Arg2] points de Force et les Dégâts Finaux et la Force de la prochaine utilisation de «<DerivativeCardKeywords_148:驭魇>» sont augmentés de [Arg3]%."
+    Text = "Limite Max de la Main +1. Au début du combat, génère 1 carte «<DerivativeCardKeywords_148:Dompte-cauchemar>» placée dans la Main. Lorsque vous jouez la «Frappe basique» d'un Éveilleur, le coût d'Arithmetica de «<DerivativeCardKeywords_148:Dompte-cauchemar>» est réduit de -1 et inflige [Arg1] points de Corrosion à tous les ennemis. Lorsque vous jouez la «Défense de base» d'un Éveilleur, obtenez [Arg2] points de Force et l'effet de Dégâts Finaux et la Force de la prochaine utilisation de «<DerivativeCardKeywords_148:Dompte-cauchemar>» sont augmentés de [Arg3]%."
   },
   RelicConfig_140840_Name = {
     Text = "Le Labeur Vain"
@@ -2861,10 +2861,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Les os du Léviathan protègent Ses élus, les rendant invincibles et immortels."
   },
   RelicConfig_147547_BattleDesc = {
-    Text = "Au début du tour, Casiah reçoit [Arg1] points de folie. Pour chaque carte piochée, Casiah gagne [Arg2] points de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent [Arg3] points de <PowerIconKeywords:puissance>."
+    Text = "Au début du tour, Casiah reçoit [Arg1] points de folie. Pour chaque carte piochée, Casiah gagne [Arg2] points de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent [Arg3] points de puissance."
   },
   RelicConfig_147547_Desc = {
-    Text = "Au début du tour, Casiah reçoit [Arg1] points de folie. Pour chaque carte piochée, Casiah gagne [Arg2] points de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent [Arg3] points de <PowerIconKeywords:puissance>."
+    Text = "Au début du tour, Casiah reçoit [Arg1] points de folie. Pour chaque carte piochée, Casiah gagne [Arg2] points de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent [Arg3] points de puissance."
   },
   RelicConfig_147547_Name = {
     Text = "<OrangeQuality:Image dimensionnelle · Cassia>"
@@ -2882,10 +2882,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Doux et précieux... ou pas ?"
   },
   RelicConfig_148525_BattleDesc = {
-    Text = "Au début du tour, Ogier Lié par Serment gagne [Arg1] Fureur, et « Surge Sombre » ne réduit plus le nombre de pioches."
+    Text = "Au début du tour, Ogier : Assermenté gagne [Arg1] de Fureur. « Ressac » ne réduit plus la pioche de cartes. Le nombre max de charges de « Ressac » et de « Culpabilité » est augmenté à 5."
   },
   RelicConfig_148525_Desc = {
-    Text = "Au début du tour, Ogier Lié par Serment gagne [Arg1] Fureur, et « Surge Sombre » ne réduit plus le nombre de pioches."
+    Text = "Au début du tour, Ogier : Assermenté gagne [Arg1] de Fureur. « Ressac » ne réduit plus la pioche de cartes. Le nombre max de charges de « Ressac » et de « Culpabilité » est augmenté à 5."
   },
   RelicConfig_148525_Name = {
     Text = "<OrangeQuality:Image Dimensionnelle·Serment Brisé·Ogier>"
@@ -2902,14 +2902,68 @@ Ding ling, ding ling, il a faim, tu le sais]]
   RelicConfig_149665_StoryDesc = {
     Text = "Il n'apporte pas le froid.\nIl rappelle simplement à la terre que l'hiver n'est jamais parti."
   },
+  RelicConfig_150663_BattleDesc = {
+    Text = "Au début de l'exploration, Limite de création+1, et l'environnement actuel est considéré comme « Champs de Glace »."
+  },
+  RelicConfig_150663_Desc = {
+    Text = "Au début de l'exploration, Limite de création+1, et l'environnement actuel est considéré comme « Champs de Glace »."
+  },
+  RelicConfig_150663_Name = {
+    Text = "<OrangeQuality:Globe de Cristal>"
+  },
+  RelicConfig_150663_StoryDesc = {
+    Text = "Il n'apporte pas le froid.\nIl rappelle simplement à la terre que l'hiver n'est jamais parti."
+  },
+  RelicConfig_151981_BattleDesc = {
+    Text = "Limite Max de la Main +1. Au début du combat, ajoutez 1 <DerivativeCardKeywords_164:« Chaudron »> à votre main. Au début du tour, si vous avez un <DerivativeCardKeywords_164:« Chaudron »>, vous pouvez épuiser 1 carte de votre main et la placer dans le <DerivativeCardKeywords_164:« Chaudron »>. Une fois les conditions de préparation remplies, le <DerivativeCardKeywords_164:« Chaudron »> se transforme en <DerivativeCardKeywords_165:« Potion »>."
+  },
+  RelicConfig_151981_Desc = {
+    Text = "Limite Max de la Main +1. Au début du combat, ajoutez 1 <DerivativeCardKeywords_164:« Chaudron »> à votre main. Au début du tour, si vous avez un <DerivativeCardKeywords_164:« Chaudron »>, vous pouvez épuiser 1 carte de votre main et la placer dans le <DerivativeCardKeywords_164:« Chaudron »>. Une fois les conditions de préparation remplies, le <DerivativeCardKeywords_164:« Chaudron »> se transforme en <DerivativeCardKeywords_165:« Potion »>."
+  },
+  RelicConfig_151981_Name = {
+    Text = "Insigne de police"
+  },
+  RelicConfig_151981_StoryDesc = {
+    Text = "Il faudra peut-être encore bien des siècles avant que quelqu’un ne comprenne pourquoi une histoire qui se déroule dans une forêt de minuit, sous une lune de sang, avec des sorcières et des voyants, doit quand même organiser l’élection d’un shérif."
+  },
+  RelicConfig_152074_BattleDesc = {
+    Text = "Au début du tour et après avoir utilisé une Exaltation, gagne 1 charge de « <Genesis_Ogier_Tips_1:Sprint> ». Tous les 2 Décrets Clés déployés, convertit « <Genesis_Ogier_Tips_1:Sprint> » en « <Genesis_Ogier_Tips_2:Ruée tête baissée> ». Lorsque « <Genesis_Ogier_Tips_2:Ruée tête baissée> » atteint 16 charges pour la première fois, retire « <Genesis_Ogier_Tips_2:Ruée tête baissée> » et gagne « <Genesis_Ogier_Tips_3:Charge vers la gloire> »."
+  },
+  RelicConfig_152074_Desc = {
+    Text = "Au début du tour et après avoir utilisé une Exaltation, gagne 1 charge de « <Genesis_Ogier_Tips_1:Sprint> ». Tous les 2 Décrets Clés déployés, convertit « <Genesis_Ogier_Tips_1:Sprint> » en « <Genesis_Ogier_Tips_2:Ruée tête baissée> ». Lorsque « <Genesis_Ogier_Tips_2:Ruée tête baissée> » atteint 16 charges pour la première fois, retire « <Genesis_Ogier_Tips_2:Ruée tête baissée> » et gagne « <Genesis_Ogier_Tips_3:Charge vers la gloire> »."
+  },
+  RelicConfig_152074_Name = {
+    Text = "Éperon cérémoniel"
+  },
+  RelicConfig_152074_StoryDesc = {
+    Text = "Un symbole de chevalerie, doré à l'or fin et conféré par le roi. Pourtant, en tant que simple écuyer, il ne reçut qu'une paire d'éperons d'argent. Quant à la promesse dorée... cet espoir fut brisé il y a bien longtemps."
+  },
+  RelicConfig_152481_BattleDesc = {
+    Text = "Au début du tour, Vivian gagne [Arg1] Fureur. La limite de <LianyaoKeywords:Concoction> passe de 3 à 5. Au début du combat, réalisez une <LianyaoKeywords:Concoction> et réduisez de 3 le compte à rebours du <DerivativeCardKeywords_166:Chaudron>."
+  },
+  RelicConfig_152481_Desc = {
+    Text = "Au début du tour, Vivian gagne [Arg1] Fureur. La limite de <LianyaoKeywords:Concoction> passe de 3 à 5. Au début du combat, réalisez une <LianyaoKeywords:Concoction> et réduisez de 3 le compte à rebours du <DerivativeCardKeywords_166:Chaudron>."
+  },
+  RelicConfig_152481_Name = {
+    Text = "<OrangeQuality:Image Dimensionnelle : Vivian>"
+  },
+  RelicConfig_153931_BattleDesc = {
+    Text = "Au début du tour, Murphy obtient [Arg1] points de folie. L'« attaque » et la « défense » de Murphy peuvent convertir [Arg2] % du « sacrifice » en dégâts de tentacule temporaires, mais cet effet ne peut se déclencher qu'une seule fois par tour."
+  },
+  RelicConfig_153931_Desc = {
+    Text = "Au début du tour, Murphy obtient [Arg1] points de folie. L'« attaque » et la « défense » de Murphy peuvent convertir [Arg2] % du « sacrifice » en dégâts de tentacule temporaires, mais cet effet ne peut se déclencher qu'une seule fois par tour."
+  },
+  RelicConfig_153931_Name = {
+    Text = "<OrangeQuality:Image dimensionnelle · Murphy>"
+  },
   RelicConfig_20164_BattleDesc = {
-    Text = "Chaque fois qu'un dommage est infligé, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire, jusqu'à 5 couches, et lorsque les couches sont complètes, obtenez [Arg1] points de <PowerIconKeywords:force>"
+    Text = "Pour chaque instance de dégâts actifs ou de Dégâts des tentacules infligée, gagnez [Arg1] <PowerIconKeywords:Force> temporaire, jusqu'à 5 charges. Lorsque la limite de charges est atteinte, gagnez [Arg1] <PowerIconKeywords:Force>."
   },
   RelicConfig_20164_Desc = {
-    Text = "Chaque fois qu'un dommage est infligé, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire, jusqu'à 5 couches, et lorsque les couches sont complètes, obtenez [Arg1] points de <PowerIconKeywords:force>"
+    Text = "Pour chaque instance de dégâts actifs ou de Dégâts des tentacules infligée, gagnez [Arg1] <PowerIconKeywords:Force> temporaire, jusqu'à 5 charges. Lorsque la limite de charges est atteinte, gagnez [Arg1] <PowerIconKeywords:Force>."
   },
   RelicConfig_20164_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum \"Agitation\">"
+    Text = "<OrangeQuality: pendule chronique«Insomnie»>"
   },
   RelicConfig_20165_BattleDesc = {
     Text = "Lors de la collecte, éveiller tous les réveilleurs. Après avoir joué <ExaltIconKeywords:réveil>, obtenir aléatoirement 2 cartes d'ordre de ce réveilleur et ajouter « épuiser » et « illusion »"
@@ -2930,7 +2984,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<ProficientInRealmsIconKeywords:Maîtrise des Royaumes> +100. Reprenez la 1ère carte jouée chaque tour depuis la pile de défausse. Au début du tour ultra, lorsque la limite de cartes à main +5 et dupliquez votre main, les cartes dupliquées ajoutent <NothingnessIconKeywords:Vide> et <DepleteIconKeywords:Consommation>."
   },
   RelicConfig_20166_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Dream Theft\">"
+    Text = "<OrangeQuality:pendule chronique«vol de rêve»>"
   },
   RelicConfig_20167_BattleDesc = {
     Text = "À la fin du tour, s'il y a des arsenaux restants, piocher 2 cartes supplémentaires au prochain tour ; s'il y a des cartes restantes, obtenir 2 points d'arsenal supplémentaires au prochain tour"
@@ -2951,7 +3005,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Limite de tentacule +2. Après avoir libéré l'explosion de folie, les dégâts de tentacule +[Arg1]. Si 3 explosions de folie sont libérées dans un tour, toutes les tentacules sont activées une fois"
   },
   RelicConfig_20168_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Léger sommeil\">"
+    Text = "<OrangeQuality: pendule chronique«Sommeil léger»>"
   },
   RelicConfig_20169_BattleDesc = {
     Text = "<ProficientInRealmsIconKeywords:Maîtrise de Royaume> +100. Chaque carte jouée, <EmbryoFusionIconKeywords:Fusion d'Embryon> +10 ; si PV < 25%, l'augmentation devient 20%. Cet effet peut se déclencher max 10 fois par tour."
@@ -2960,13 +3014,13 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<ProficientInRealmsIconKeywords:Maîtrise de Royaume> +100. Chaque carte jouée, <EmbryoFusionIconKeywords:Fusion d'Embryon> +10 ; si PV < 25%, l'augmentation devient 20%. Cet effet peut se déclencher max 10 fois par tour."
   },
   RelicConfig_20169_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Surge\">"
+    Text = "<OrangeQuality: pendule chronique«Flux»>"
   },
   RelicConfig_20170_BattleDesc = {
-    Text = "Au début du combat, tous les Réveilleurs gagnent 50 points d'Aliemus. Pigez 2 <DerivativeCardKeywords_1:\"Écho Éclipsé\"> dans votre main."
+    Text = "Au début du combat, tous les réveilleurs gagnent 50 points de aliemus. Placez 2 cartes <DerivativeCardKeywords_1:«retour d'ombre»> dans votre main"
   },
   RelicConfig_20170_Desc = {
-    Text = "Au début du combat, tous les Réveilleurs gagnent 50 points d'Aliemus. Pigez 2 <DerivativeCardKeywords_1:\"Écho Éclipsé\"> dans votre main."
+    Text = "Au début du combat, tous les réveilleurs gagnent 50 points de aliemus. Placez 2 cartes <DerivativeCardKeywords_1:«retour d'ombre»> dans votre main"
   },
   RelicConfig_20170_Name = {
     Text = "<OrangeQuality:Équipement de communication+>"
@@ -2993,7 +3047,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Chaque fois que 3 cartes d'instruction sont jouées par tour, gagnez 1 carte <DerivativeCardKeywords_4:« perspicacité »>. Lorsque 6 cartes sont atteintes, gagnez encore 1 carte <DerivativeCardKeywords_4:« perspicacité »>. Après avoir atteint 10 cartes, au début du prochain tour, vous pouvez choisir 2 cartes de votre bibliothèque à ajouter à votre main."
   },
   RelicConfig_20172_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Écho\">"
+    Text = "<OrangeQuality: pendule chronique«Écho»>"
   },
   RelicConfig_20173_BattleDesc = {
     Text = "Les dégâts infligés aux ennemis en état négatif augmentent de 50 %, et le tueur gagne 100 folie après avoir tué un ennemi"
@@ -3014,7 +3068,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "À la récupération, Amplification de Dégâts de l'équipe x150%. Au début du tour, inflige [Arg1] <FixedDamage:DGT Purs> à un ennemi aléatoire. Pour chaque Décret Clé utilisé dans ce combat, augmente les DGT infligés de [Arg2]. Ce bonus de DGT bénéficie du bonus d'Amplification de Dégâts de l'équipe."
   },
   RelicConfig_20174_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Lost\">"
+    Text = "<OrangeQuality:pendule chronique«égarement»>"
   },
   RelicConfig_20175_BattleDesc = {
     Text = "Effet de <WeaknessIconKeywords:faiblesse> augmenté de 8 %, effet <VulnerabilityIconKeywords:vulnérable> augmenté de 25 %. Vole temporairement [Arg1] points de <PowerIconKeywords:force> en appliquant <WeaknessIconKeywords:faiblesse> ou <VulnerabilityIconKeywords:vulnérabilité>."
@@ -3044,10 +3098,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Après ramassage, la résistance à la mort est doublée. Après avoir infligé des dégâts, appliquez un <BleedingIconKeywords:saignement> égal à 50% des dégâts. Chaque fois que la résistance à la mort est déclenchée, tous les ennemis subissent immédiatement un saignement"
   },
   RelicConfig_20177_Desc = {
-    Text = "Après ramassage, la résistance à la mort est doublée. Après avoir infligé des dégâts, appliquez un <BleedingIconKeywords:saignement> égal à 50% des dégâts. Chaque fois que la résistance à la mort est déclenchée, tous les ennemis subissent immédiatement un saignement"
+    Text = "Ramasser cet objet après la mort double la Résistance à la mort. Après avoir infligé des Dégâts Directs ou des Dégâts des tentacules, inflige <BleedingIconKeywords:Saignement> à hauteur de 50 % des dégâts infligés. Chaque fois que la Résistance à la mort est déclenchée, tous les ennemis déclenchent immédiatement 1 occurrence de Saignement."
   },
   RelicConfig_20177_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum \"Renaissance\">"
+    Text = "<OrangeQuality: pendule chronique«Résurrection»>"
   },
   RelicConfig_20178_BattleDesc = {
     Text = "Chaque fois que des dégâts directs sont infligés, obtenez 3 points de fureur et appliquez [Arg1] couches d'<IntoxicationIconKeywords:poison> à la cible. Si le nombre d'activations dans ce combat atteint 25, déclenchez immédiatement <IntoxicationIconKeywords:poison> sur tous les ennemis."
@@ -3062,10 +3116,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Une mère aimante, réparant les blessures du cœur"
   },
   RelicConfig_21906_BattleDesc = {
-    Text = "\"Attaque\" gagne 3 Arithmetica et défausse 1 carte aléatoire ; \"Défense\" pioche 3 cartes et perd 1 Arithmetica."
+    Text = "«L'attaque» obtient 3 points de calcul, défaussez 1 carte au hasard ; «La défense» pioche 3 cartes, perd 1 point de calcul"
   },
   RelicConfig_21906_Desc = {
-    Text = "\"Attaque\" gagne 3 Arithmetica et défausse 1 carte aléatoire ; \"Défense\" pioche 3 cartes et perd 1 Arithmetica."
+    Text = "«L'attaque» obtient 3 points de calcul, défaussez 1 carte au hasard ; «La défense» pioche 3 cartes, perd 1 point de calcul"
   },
   RelicConfig_21906_Name = {
     Text = "<RedQuality:Disque joyeux+>"
@@ -3080,16 +3134,16 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Chaque fois que vous déclenchez un dévoré, gagnez 30 points <EmbryoFusionIconKeywords:fusion d'embryon> et [Arg1] points <PowerIconKeywords:force>. Si c'est la deuxième fois que cela se produit dans un tour, gagnez 1 point d'arithmética, piochez 1 carte; si c'est la troisième fois, gagnez 2 points d'arithmética, piochez 2 cartes."
   },
   RelicConfig_23688_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum \"Réverbération\">"
+    Text = "<OrangeQuality: pendule chronique«Retour de dévoré»>"
   },
   RelicConfig_23689_BattleDesc = {
-    Text = "Après la collecte, tous les éveillés obtiennent 30 points de folie. Chaque fois que l'exaltation est utilisée, ajoutez 1 au compteur. Après l'activation du décret clé, obtenez [Arg1] points de précaution temporaire, [Arg2] points de <PowerIconKeywords:force> temporaire et tous les éveillés reçoivent 6 points de folie, consommant tous les compteurs, chaque point de compteur ayant un effet supplémentaire 1 fois."
+    Text = "Ramasser cet objet confère 30 points de Fureur à tous les Éveilleurs. Chaque utilisation d'Exaltation augmente le Compteur de 1 point. Après avoir utilisé le Décret Clé, gagne [Arg1] Précaution temporaire, [Arg2] <PowerIconKeywords:FOR> temporaire, et tous les Éveilleurs gagnent 6 points de Fureur, consommant tout le Compteur, chaque point de Compteur prenant effet 1 fois supplémentaire."
   },
   RelicConfig_23689_Desc = {
-    Text = "Après avoir ramassé, tous les éveilleurs obtiennent 30 points de folie. Chaque fois que vous libérez l'exaltation, augmentez le compteur de 1. Après avoir activé le décret clé, gagnez [Arg1] points de précaution temporaire, [Arg2] points de <PowerIconKeywords:force> temporaire et tous les éveilleurs obtiennent 6 points de folie, dépensant tous les compteurs, chaque point de compteur prenant effet 1 fois supplémentaire."
+    Text = "Ramasser cet objet confère 30 points de Fureur à tous les Éveilleurs. Chaque utilisation d'Exaltation augmente le Compteur de 1 point. Après avoir utilisé le Décret Clé, gagne [Arg1] Précaution temporaire, [Arg2] <PowerIconKeywords:FOR> temporaire, et tous les Éveilleurs gagnent 6 points de Fureur, consommant tout le Compteur, chaque point de Compteur prenant effet 1 fois supplémentaire."
   },
   RelicConfig_23689_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Charge\">"
+    Text = "<OrangeQuality:pendule chronique«charge»>"
   },
   RelicConfig_23690_BattleDesc = {
     Text = "Pour chaque point d'arithmetica supplémentaire obtenu ou chaque carte supplémentaire piochée, volez [Arg1] points de <PowerIconKeywords:Force> à tous les ennemis, obtenez 4% de taux de coup critique temporaire, les effets de combat d'élite ou de chef sont doublés. Au début du tour ultra, gagnez [Arg2] points de <PowerIconKeywords:Force>, les dégâts critiques +15%."
@@ -3098,34 +3152,34 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Pour chaque point d'arithmetica supplémentaire ou chaque carte supplémentaire piochée, volez [Arg1] points de <PowerIconKeywords:Force> à tous les ennemis, obtenez 4% de taux critique temporaire, les effets de combat d'Élite ou de Chef sont doublés. Après le début du tour ultra, gagnez [Arg2] points de <PowerIconKeywords:Force>, les dégâts critiques +15%."
   },
   RelicConfig_23690_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Fissure\">"
+    Text = "<OrangeQuality:pendule chronique«fissure»>"
   },
   RelicConfig_23691_BattleDesc = {
-    Text = "Pour chaque 5 dégâts infligés, récupérez [Arg1] points de vie. Pour chaque perte de vie, dégâts de tentacule +[Arg2], si la perte de vie dépasse [Arg3] points, activez tous les tentacules 1 fois"
+    Text = "Pour chaque tranche de 5 occurrences de Dégâts Directs ou de Dégâts des tentacules infligées, restaure [Arg1] PV. Pour chaque point de PV perdu, Dégâts des tentacules +[Arg2]. Si les PV perdus dépassent 10% des PV max, déclenche tous les Tentacules une fois."
   },
   RelicConfig_23691_Desc = {
-    Text = "Chaque fois que 5 dommages sont infligés, restaurez [Arg1] points de vie. Chaque fois que 1 point de vie est perdu, les dégâts de tentacule +[Arg2], si la perte de vie dépasse 10 % de la santé max, tous les tentacules sont activés une fois"
+    Text = "Pour chaque tranche de 5 occurrences de Dégâts Directs ou de Dégâts des tentacules infligées, restaure [Arg1] PV. Pour chaque point de PV perdu, Dégâts des tentacules +[Arg2]. Si les PV perdus dépassent 10% des PV max, déclenche tous les Tentacules une fois."
   },
   RelicConfig_23691_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Tide Surge\">"
+    Text = "<OrangeQuality: pendule chronique«Vague montante»>"
   },
   RelicConfig_35135_BattleDesc = {
-    Text = "Pour chaque dégât infligé, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire et [Arg2] points de dommages temporaires des tentacules, jusqu'à 12 fois par tour. Si 4 dégâts sont infligés en un tour, appliquez 1 niveau de Vulnérabilité à tous les ennemis et obtenez [Arg3] points de bouclier. Si 8 dégâts sont infligés, appliquez 1 niveau de Faiblesse à tous les ennemis et restaurez [Arg3] points de PV."
+    Text = "Pour chaque occurrence de Dégâts Directs ou de Dégâts des tentacules infligée, gagne [Arg1] <PowerIconKeywords:FOR> temporaire et [Arg2] Dommage temporaire des tentacules, jusqu'à 12 déclenchements par tour. Si 4 occurrences de dégâts sont infligées au cours d'un même tour, applique 1 charge de Vulnérable à tous les ennemis et gagne [Arg3] Bouclier. Si 8 occurrences de dégâts sont infligées au cours du même tour, applique 1 charge de Symptôme : Affaiblir à tous les ennemis et restaure [Arg3] PV."
   },
   RelicConfig_35135_Desc = {
-    Text = "Chaque fois qu'un dommage est infligé, gagnez [Arg1] points de <PowerIconKeywords:Force> temporaire et [Arg2] points de dommages temporaires des tentacules, jusqu'à 12 fois par tour. Si 4 dommages sont infligés en un tour, appliquez 1 couche de Vulnérabilité à tous les ennemis et gagnez [Arg3] points de bouclier, et si 8 dommages sont infligés, appliquez 1 couche de Faiblesse à tous les ennemis et restaurez [Arg3] points de PV."
+    Text = "Pour chaque occurrence de Dégâts Directs ou de Dégâts des tentacules infligée, gagne [Arg1] <PowerIconKeywords:FOR> temporaire et [Arg2] Dommage temporaire des tentacules, jusqu'à 12 déclenchements par tour. Si 4 occurrences de dégâts sont infligées au cours d'un même tour, applique 1 charge de Vulnérable à tous les ennemis et gagne [Arg3] Bouclier. Si 8 occurrences de dégâts sont infligées au cours du même tour, applique 1 charge de Symptôme : Affaiblir à tous les ennemis et restaure [Arg3] PV."
   },
   RelicConfig_35135_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Fascination\">"
+    Text = "<OrangeQuality: pendule chronique«Enivrer»>"
   },
   RelicConfig_35136_BattleDesc = {
-    Text = "\"Les dégâts de l'Attaque\" et \"le bouclier de Défense\" augmentent de 30%. Si tu joues 4 cartes ou plus d'Attaque et de Défense en un tour, tire 2 cartes et gagne 1 Arithmetica au début du tour suivant."
+    Text = "Les Dégâts de «Attaque» et le Bouclier de «Défense» augmentent de 30 %. Si vous jouez 4 cartes «Attaque» et «Défense» ou plus en un tour, piochez 2 cartes et gagnez 1 Arithmetica au début du tour suivant."
   },
   RelicConfig_35136_Desc = {
-    Text = "\"Les dégâts de l'Attaque\" et \"le bouclier de Défense\" augmentent de 30%. Si tu joues 4 cartes ou plus d'Attaque et de Défense en un tour, tire 2 cartes et gagne 1 Arithmetica au début du tour suivant."
+    Text = "Les Dégâts de «Attaque» et le Bouclier de «Défense» augmentent de 30 %. Si vous jouez 4 cartes «Attaque» et «Défense» ou plus en un tour, piochez 2 cartes et gagnez 1 Arithmetica au début du tour suivant."
   },
   RelicConfig_35136_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Obstination\">"
+    Text = "<OrangeQuality: pendule chronique«Obstiné»>"
   },
   RelicConfig_35137_BattleDesc = {
     Text = "À chaque carte jouée, gagnez [Arg1] points de <PowerIconKeywords:puissance> temporaire et récupérez [Arg2] points de vie. Après avoir infligé des dégâts, retirez [Arg2] points de <PowerIconKeywords:puissance> obtenus. Le Réveillé gagne 30 points de folie pour chaque ennemi tué"
@@ -3134,7 +3188,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "À chaque carte jouée, gagnez [Arg1] points de <PowerIconKeywords:puissance> temporaire et récupérez [Arg2] points de vie. Après avoir infligé des dégâts, retirez [Arg2] points de <PowerIconKeywords:puissance> obtenus. Le Réveillé gagne 30 points de folie pour chaque ennemi tué"
   },
   RelicConfig_35137_Name = {
-    Text = "<OrangeQuality:Pendule Chrono\"Accumulation\">"
+    Text = "<OrangeQuality: pendule chronique«Accumulation»>"
   },
   RelicConfig_35138_BattleDesc = {
     Text = "Après avoir libéré l'exaltation, appliquez [Arg1] points de poison à un ennemi aléatoire. Chaque fois que vous jouez une carte d'instruction, obtenez [Arg2] points de contre-attaque temporaire. À la fin de chaque 4ème tour, infligez des dégâts équivalents à la somme des niveaux d'empoisonnement des ennemis et des niveaux de contre-attaque."
@@ -3143,16 +3197,16 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Après avoir libéré l'exaltation, appliquez [Arg1] points de poison à un ennemi aléatoire. Chaque fois qu'une carte d'instruction est jouée, obtenez [Arg2] points de contre-attaque temporaire. À la fin de chaque 4ème tour, infligez des dégâts équivalents à la somme des niveaux d'empoisonnement des ennemis et des niveaux de contre-attaque."
   },
   RelicConfig_35138_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Spread\">"
+    Text = "<OrangeQuality:pendule chronique«propagation»>"
   },
   RelicConfig_35139_BattleDesc = {
-    Text = "Après la collecte, le pouvoir de l'équipe augmente de 30%. Chaque 4ème dégâts infligé critiquement frappe, et les dégâts critiques augmentent de 50%, si ce coup cause une élimination, obtenir 5 sigils noirs"
+    Text = "À l'obtention, augmente l'Amplification de Dégâts de l'équipe de 30 %. Une occurrence de Dégâts Directs ou de Dégâts des tentacules infligée sur 4 sera un Critique, et Dégâts Critiques +50 %. Si le coup élimine une cible, gagne 5 Marques noires."
   },
   RelicConfig_35139_Desc = {
-    Text = "Après la collecte, le pouvoir de l'équipe augmente de 30%. Chaque 4ème dégâts infligé critiquement frappe, et les dégâts critiques augmentent de 50%, si ce coup cause une élimination, obtenir 5 sigils noirs"
+    Text = "À l'obtention, augmente l'Amplification de Dégâts de l'équipe de 30 %. Une occurrence de Dégâts Directs ou de Dégâts des tentacules infligée sur 4 sera un Critique, et Dégâts Critiques +50 %. Si le coup élimine une cible, gagne 5 Marques noires."
   },
   RelicConfig_35139_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Résiliation\">"
+    Text = "<OrangeQuality:pendule chronique«fin»>"
   },
   RelicConfig_36823_BattleDesc = {
     Text = "Après avoir libéré l'exaltation de la folie, piochez 1 carte. Pour chaque carte défaussée, tous les réveilleurs gagnent 3 de folie, maximum 15 par tour"
@@ -3161,7 +3215,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Après avoir libéré l'exaltation de la folie, piochez 1 carte. Pour chaque carte défaussée, tous les réveilleurs gagnent 3 de folie, maximum 15 par tour"
   },
   RelicConfig_36823_Name = {
-    Text = "<OrangeQuality: Pendule Chrono \"Aller et Venir\">"
+    Text = "<OrangeQuality: pendule chronique«Aller-retour»>"
   },
   RelicConfig_36824_BattleDesc = {
     Text = "Chaque fois que vous consommez de l'arithmetica, piochez 1 carte, maximum 5 fois par tour. Chaque fois que le paquet est réinitialisé, obtenez 2 points d'arithmetica"
@@ -3170,16 +3224,16 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Chaque fois que vous consommez de l'arithmetica, piochez 1 carte, maximum 5 fois par tour. Chaque fois que le paquet est réinitialisé, obtenez 2 points d'arithmetica"
   },
   RelicConfig_36824_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum \"Insomniaque\">"
+    Text = "<OrangeQuality: pendule chronique«Insomnie»>"
   },
   RelicConfig_39302_BattleDesc = {
-    Text = "Chaque fois que vous infligez 4 points de dégâts, mélangez 1 carte <DerivativeCardKeywords_4:« inspiration »> dans la pile de pioche, pouvant être déclenché un maximum de 3 fois par tour. Après avoir libéré l'exaltation de la folie, jouez et consommez toutes les cartes <DerivativeCardKeywords_4:« inspiration »> dans votre pioche."
+    Text = "Mélange 1 <DerivativeCardKeywords_4:« Clairvoyance »> dans la Pioche tous les 4 coups, jusqu'à 3 fois par tour. Après une Exaltation, joue et épuise toutes les cartes <DerivativeCardKeywords_4:« Clairvoyance »> de la Pioche."
   },
   RelicConfig_39302_Desc = {
-    Text = "Chaque fois que vous infligez 4 points de dégâts, mélangez 1 carte <DerivativeCardKeywords_4:« inspiration »> dans la pile de pioche, pouvant être déclenché un maximum de 3 fois par tour. Après avoir libéré l'exaltation de la folie, jouez et consommez toutes les cartes <DerivativeCardKeywords_4:« inspiration »> dans votre pioche."
+    Text = "Mélange 1 <DerivativeCardKeywords_4:« Clairvoyance »> dans la Pioche tous les 4 coups, jusqu'à 3 fois par tour. Après une Exaltation, joue et épuise toutes les cartes <DerivativeCardKeywords_4:« Clairvoyance »> de la Pioche."
   },
   RelicConfig_39302_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Lost Dream\">"
+    Text = "<OrangeQuality:pendule chronique«rêve perdu»>"
   },
   RelicConfig_39303_BattleDesc = {
     Text = "Lorsque la puissance actuelle est impair, considérez que vous avez [Arg2] points de précaution temporaire supplémentaires. Lorsque la puissance actuelle est paire, considérez que vous avez [Arg1] points de <PowerIconKeywords:Force> temporaire supplémentaires et [Arg3] points de dommages temporaires des tentacules. Pour chaque création en or que vous possédez, l'effet de cette relique augmente de 50 %, et pour chaque créature maudite que vous possédez, augmente de 80 %."
@@ -3188,7 +3242,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Lorsque la puissance actuelle est impair, cela est considéré comme un bonus supplémentaire de [Arg2] points de précaution temporaire. Lorsque la puissance actuelle est paire, cela est considéré comme un bonus supplémentaire de [Arg1] points de <PowerIconKeywords:force> temporaire et [Arg3] points de dommages temporaires des tentacules. Pour chaque création en or que vous possédez, l'effet de cette relique augmente de 50 %, et pour chaque créature maudite que vous possédez, cela augmente de 80 %."
   },
   RelicConfig_39303_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum \"Réveil de Rêve\">"
+    Text = "<OrangeQuality: pendule chronique«Rêve troublant»>"
   },
   RelicConfig_44192_BattleDesc = {
     Text = "Au début de chaque tour, tous les réveilleurs gagnent 20 points de folie. La santé max est réduite de 50%"
@@ -3287,10 +3341,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "L'avide traite les autres comme des objets, trouvant son plaisir dans la souffrance des autres"
   },
   RelicConfig_44608_BattleDesc = {
-    Text = "Après ramassage, perdez définitivement [Arg1] <PowerIconKeywords:force>. Chaque fois que vous infligez des dégâts, récupérez [Arg2] points de vie, jusqu'à 6 fois par tour"
+    Text = "Après ramassage, perdez définitivement [Arg1] <ExhaustionIconKeywords:force>. Chaque fois que vous infligez des dégâts, récupérez [Arg2] points de vie, jusqu'à 6 fois par tour"
   },
   RelicConfig_44608_Desc = {
-    Text = "Après ramassage, perdez définitivement [Arg1] <PowerIconKeywords:force>. Chaque fois que vous infligez des dégâts, récupérez [Arg2] points de vie, jusqu'à 6 fois par tour"
+    Text = "Après ramassage, perdez définitivement [Arg1] <ExhaustionIconKeywords:force>. Chaque fois que vous infligez des dégâts, récupérez [Arg2] points de vie, jusqu'à 6 fois par tour"
   },
   RelicConfig_44608_Name = {
     Text = "<RedQuality:Culpabilité·Baiser de la lamproie>"
@@ -3335,10 +3389,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Brûler le désir, obtenir la rédemption"
   },
   RelicConfig_44656_BattleDesc = {
-    Text = "Limite de Relique +[Arg1], rafraîchir le compteur dans \"D-marque\" +1. Après la bataille, gagne 125 Le sigil noir. En le ramassant, tu peux choisir de supprimer jusqu'à 6 Cartes de symptôme."
+    Text = "Limite de créature +[Arg1], nombre de rafraîchissements dans«d-marque»+1. Après la fin de la bataille, obtention de 125 le sigil noir, lors de la prise peut choisir jusqu'à 6 cartes de symptôme à supprimer"
   },
   RelicConfig_44656_Desc = {
-    Text = "Limite de Relique +[Arg1], rafraîchir le compteur dans \"D-marque\" +1. Après la bataille, gagne 125 Le sigil noir. En le ramassant, tu peux choisir de supprimer jusqu'à 6 Cartes de symptôme."
+    Text = "Limite de créature +[Arg1], nombre de rafraîchissements dans«d-marque»+1. Après la fin de la bataille, obtention de 125 le sigil noir, lors de la prise peut choisir jusqu'à 6 cartes de symptôme à supprimer"
   },
   RelicConfig_44656_Name = {
     Text = "<OrangeQuality:Bénédiction : Empreinte de jade>"
@@ -3407,10 +3461,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Tous les désirs sont abandonnés"
   },
   RelicConfig_44664_BattleDesc = {
-    Text = "Après ramassage, gagnez définitivement [Arg1] <PowerIconKeywords:force>. Chaque fois que vous infligez des dégâts, récupérez [Arg2] points de vie, jusqu'à 6 fois par tour"
+    Text = "Gagne définitivement [Arg1] <PowerIconKeywords:FOR> après l'avoir ramassé. Chaque fois que des Dégâts Directs ou des Dégâts des tentacules sont infligés, soigne [Arg2] PV, avec un maximum de 6 déclenchements par tour."
   },
   RelicConfig_44664_Desc = {
-    Text = "Après ramassage, gagnez définitivement [Arg1] <PowerIconKeywords:force>. Chaque fois que vous infligez des dégâts, récupérez [Arg2] points de vie, jusqu'à 6 fois par tour"
+    Text = "Gagne définitivement [Arg1] <PowerIconKeywords:FOR> après l'avoir ramassé. Chaque fois que des Dégâts Directs ou des Dégâts des tentacules sont infligés, soigne [Arg2] PV, avec un maximum de 6 déclenchements par tour."
   },
   RelicConfig_44664_Name = {
     Text = "<OrangeQuality:Bénédiction : Baiser de la lamproie>"
@@ -3419,13 +3473,13 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Refuse ce baiser de déchéance, les bras du Père sont plus chaleureux que toute obscurité"
   },
   RelicConfig_47444_BattleDesc = {
-    Text = "\"Attaque\" et \"Défense\" gagnent 50 Keyflare supplémentaires. Chaque fois que vous jouez une carte avec un coût d'Arithmetica de 2 ou plus, piochez une carte avec un coût d'Arithmetica de 1 et réduisez son coût à 0, jusqu'à 3 fois par tour."
+    Text = "«L'attaque» et «la défense» reçoivent 50 points d'énergie en argent supplémentaires. Chaque fois que vous jouez une carte avec un coût de calcul de 2 ou plus, piochez une carte avec un coût de calcul de 1 et réduisez son coût à 0, max 3 fois par tour"
   },
   RelicConfig_47444_Desc = {
-    Text = "\"Attaque\" et \"Défense\" gagnent 50 Keyflare supplémentaires. Chaque fois que vous jouez une carte avec un coût d'Arithmetica de 2 ou plus, piochez une carte avec un coût d'Arithmetica de 1 et réduisez son coût à 0, jusqu'à 3 fois par tour."
+    Text = "«L'attaque» et «la défense» reçoivent 50 points d'énergie en argent supplémentaires. Chaque fois que vous jouez une carte avec un coût de calcul de 2 ou plus, piochez une carte avec un coût de calcul de 1 et réduisez son coût à 0, max 3 fois par tour"
   },
   RelicConfig_47444_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum \"Âmes Sœurs\">"
+    Text = "<OrangeQuality: pendule chronique«Jumeau»>"
   },
   RelicConfig_50338_BattleDesc = {
     Text = "Au début de la bataille, mélangez tous les <ExaltIconKeywords:réveils> des Réveilleurs dans la pioche. Après le sixième tour, Thais fournira un soutien au combat à chaque tour"
@@ -3434,7 +3488,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début de la bataille, mélangez tous les <ExaltIconKeywords:réveils> des Réveilleurs dans la pioche. Après le sixième tour, Thais fournira un soutien au combat à chaque tour"
   },
   RelicConfig_50338_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum \"Passion\">"
+    Text = "<OrangeQuality: pendule chronique«Passion»>"
   },
   RelicConfig_50338_StoryDesc = {
     Text = "Il a dit, n'aie pas peur"
@@ -3452,13 +3506,13 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Sans l'eau précieuse du désert, ses yeux sont devenus secs"
   },
   RelicConfig_50487_BattleDesc = {
-    Text = "Au début du premier tour de bataille, ajoute <DerivativeCardKeywords_46:\"Virus Prion\"> à ta main ; au 3ème tour, ajoute <DerivativeCardKeywords_49:\"Attaque gloutonne\"> à ta main ; après avoir déclenché la Résistance, ajoute <DerivativeCardKeywords_52:\"Cocon de Revival\"> à ta main."
+    Text = "Au début du premier tour du combat, ajoutez <DerivativeCardKeywords_46:«virus prion»> dans votre main ; au début du troisième tour, ajoutez <DerivativeCardKeywords_49:«attaque gloutonne»> dans votre main ; après avoir déclenché la résistance à la mort, ajoutez <DerivativeCardKeywords_52:«cocon de résurrection»> dans votre main"
   },
   RelicConfig_50487_Desc = {
-    Text = "Au début du premier tour de bataille, ajoute <DerivativeCardKeywords_46:\"Virus Prion\"> à ta main ; au 3ème tour, ajoute <DerivativeCardKeywords_49:\"Attaque gloutonne\"> à ta main ; après avoir déclenché la Résistance, ajoute <DerivativeCardKeywords_52:\"Cocon de Revival\"> à ta main."
+    Text = "Au début du premier tour du combat, ajoutez <DerivativeCardKeywords_46:«virus prion»> dans votre main ; au début du troisième tour, ajoutez <DerivativeCardKeywords_49:«attaque gloutonne»> dans votre main ; après avoir déclenché la résistance à la mort, ajoutez <DerivativeCardKeywords_52:«cocon de résurrection»> dans votre main"
   },
   RelicConfig_50487_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"La Bénédiction\">"
+    Text = "<OrangeQuality:pendule chronique«la bénédiction»>"
   },
   RelicConfig_50488_BattleDesc = {
     Text = "À la fin du tour : l'éveillé avec le moins de folie gagne 35 points de folie. Si la vie restante est ≥ 50%, gagnez [Arg1] points de <PowerIconKeywords:force>. Si la vie restante est < 50%, récupérez [Arg2] points de vie"
@@ -3467,16 +3521,16 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "À la fin du tour : l'éveillé avec le moins de folie gagne 35 points de folie. Si la vie actuelle est ≥ 50%, gagnez [Arg1] points de <PowerIconKeywords:force>. Si la vie actuelle est < 50%, récupérez [Arg2] points de vie"
   },
   RelicConfig_50488_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Équilibrer\">"
+    Text = "<OrangeQuality: pendule chronique«Équilibre»>"
   },
   RelicConfig_50489_BattleDesc = {
-    Text = "Taux critique et dommages critiques augmentent de 100 %. Pour chaque point de dégâts infligé, les coups critiques et les dommages critiques de tous les éveillés diminuent de 10 %, au maximum de 50 %. Pour chaque point de dégâts infligé, le poison infligé et la contre-attaque augmentent de 10 %, au maximum de 50 %."
+    Text = "Taux Critique et Dégâts Critiques +100 %. Pour chaque occurrence de Dégâts Directs ou de Dégâts des tentacules infligée ce tour-ci, le Taux Critique et les Dégâts Critiques de tous les Éveilleurs diminuent de 10 %, et les dégâts de Poison et de Contre-attaque infligés augmentent de 10 %, jusqu'à 5 charges."
   },
   RelicConfig_50489_Desc = {
-    Text = "Taux critique et dégâts critiques augmentent de 100 %. Pour chaque point de dégâts infligé/dégâts de tentacule, ce tour : tous les dégâts critiques des réveilleurs diminuent de 10 %, au maximum de 50 %. Le poison infligé et le contre-offensif augmentent de 10 %, au maximum de 50 %"
+    Text = "Taux Critique et Dégâts Critiques +100 %. Pour chaque occurrence de Dégâts Directs ou de Dégâts des tentacules infligée ce tour-ci, le Taux Critique et les Dégâts Critiques de tous les Éveilleurs diminuent de 10 %, et les dégâts de Poison et de Contre-attaque infligés augmentent de 10 %, jusqu'à 5 charges."
   },
   RelicConfig_50489_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Flow Surge\">"
+    Text = "<OrangeQuality: pendule chronique«Flux de transfert»>"
   },
   RelicConfig_51686_BattleDesc = {
     Text = "Chaque fois qu'une carte d'instruction appartenant à un éveillé différent de la précédente est jouée, l'éveillé correspondant gagne 3 points de fureur et accumule 1 niveau de « vitalité ». Lorsque 10 niveaux sont accumulés, toutes les « vitalités » sont réinitialisées, et une carte d'instruction aléatoire avec un coût d'arithmetica réduit de 1 et ayant « consommation » est placée dans la main de chaque éveillé, effect déclenchable jusqu'à 1 fois par tour."
@@ -3485,16 +3539,16 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Chaque fois qu'une carte d'instruction appartenant à un éveillé différent de la précédente est jouée, l'éveillé concerné gagne 3 points de fureur et accumule 1 niveau de « vitalité ». Lorsque 10 niveaux sont accumulés, tous les niveaux de « vitalité » sont réinitialisés, et une carte d'instruction aléatoire avec un coût d'arithmetica réduit de 1 et possédant « consommation » est ajoutée à la main de chaque éveillé, déclenchable une seule fois par tour."
   },
   RelicConfig_51686_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Evolution\">"
+    Text = "<OrangeQuality:pendule chronique«transformation»>"
   },
   RelicConfig_51687_BattleDesc = {
-    Text = "Après avoir joué une carte d'instruction qui n'est ni « Attaque » ni « Défense », si cette carte n'est pas une carte dérivée, l'Éveilleur correspondant gagne 15 points de Fureur, déclenchable jusqu'à 5 fois par tour. Lors de la première activation de chaque tour, la carte jouée est également renvoyée dans la main."
+    Text = "Après avoir joué une Carte d'instruction qui n'est pas « Attaque » ou « Défense », si cette carte n'est pas une Carte Dérivée, le Corps éveillé correspondant gagne 15 Aliemus, déclenchable jusqu'à 5 fois par tour. Lors du premier déclenchement de chaque tour, la carte jouée est également renvoyée dans la main."
   },
   RelicConfig_51687_Desc = {
     Text = "Après avoir joué une Carte d'instruction qui n'est pas « Attaque » ou « Défense », si cette carte n'est pas une Carte Dérivée, le Corps éveillé correspondant gagne 15 Aliemus, déclenchable jusqu'à 5 fois par tour. Lors du premier déclenchement de chaque tour, la carte jouée est également renvoyée dans la main."
   },
   RelicConfig_51687_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Projection\">"
+    Text = "<OrangeQuality: pendule chronique«Projection»>"
   },
   RelicConfig_51688_BattleDesc = {
     Text = "En ramassant, ajoutez « réservée » à toutes les cartes de commandement. À la fin du tour, si le nombre de cartes en main est supérieur ou égal à 5, réduisez de 1 la consommation d'arithmetica de 3 cartes en main au hasard, sinon, tirez 3 cartes"
@@ -3503,7 +3557,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "En ramassant, ajoutez « réservée » à toutes les cartes de commandement. À la fin du tour, si le nombre de cartes en main est supérieur ou égal à 5, réduisez de 1 la consommation d'arithmetica de 3 cartes en main au hasard, sinon, tirez 3 cartes"
   },
   RelicConfig_51688_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum \"Lit Chaud\">"
+    Text = "<OrangeQuality: pendule chronique«Berceau»>"
   },
   RelicConfig_51689_BattleDesc = {
     Text = "Au début du combat, placez 3 cartes de symptômes aléatoires dans le deck. Au début du tour, piochez 1 carte. Chaque fois que vous jouez une carte de symptômes, gagnez 2 points d'arithmétique. Pour chaque carte de symptômes défaussée, tous les éveilleurs gagnent 5 points de fureur, déclenchable jusqu'à 5 fois par tour."
@@ -3512,7 +3566,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début du combat, placez 3 cartes de symptômes aléatoires dans la pile de cartes. Au début du tour, tirez 1 carte. Pour chaque carte de symptômes jouée, gagnez 2 points d'arithmetica. Pour chaque carte de symptômes défaussée, tous les éveilleurs gagnent 5 points de fureur, pouvant se déclencher jusqu'à 5 fois par tour."
   },
   RelicConfig_51689_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Plague\">"
+    Text = "<OrangeQuality: pendule chronique«Épidémie»>"
   },
   RelicConfig_55847_BattleDesc = {
     Text = "Simulation Set de 7 Artefacts Standards"
@@ -3648,85 +3702,85 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Il érige une épaisse barrière pour repousser le vent, la pluie et la malchance."
   },
   RelicConfig_57791_BattleDesc = {
-    Text = "Limite de Relique +1. Dans les cinq premiers rounds de bataille, gagne une Relique au début de chaque round, y compris \"Broche Rubis, Agate Étrangleuse, Signal SOS, Oiseau Annonceur de Malheur, Pendule Chrono·Enchantement\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«broche en rubis, agate enroulée, signal de détresse, oiseau de rituel de malchance, pendule chronique·envoûtement»"
   },
   RelicConfig_57791_Desc = {
-    Text = "Limite de Relique +1. Dans les cinq premiers rounds de bataille, gagne une Relique au début de chaque round, y compris \"Broche Rubis, Agate Étrangleuse, Signal SOS, Oiseau Annonceur de Malheur, Pendule Chrono·Enchantement\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«broche en rubis, agate enroulée, signal de détresse, oiseau de rituel de malchance, pendule chronique·envoûtement»"
   },
   RelicConfig_57791_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Trésor Englouti\">"
+    Text = "<OrangeQuality: pendule chronique«Trésor de naufrage»>"
   },
   RelicConfig_57791_StoryDesc = {
     Text = "La légende dit que Lémuria a sombré dans ces eaux. Qui pourrait résister à l'envie d'explorer les secrets des trésors des épaves ?"
   },
   RelicConfig_57792_BattleDesc = {
-    Text = "+1 emplacement de relique. Obtenez une relique au début de chacun des cinq premiers tours en bataille : \"Trident, Carnet de Vaccins de L'Étranger, Dossier d'Arcana, Gravure Mentale, Pendule Chrono·Charge\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«trident, porte-stampes étrangers, enregistrement des arcanes, gravure de la conscience, pendule chronique·accumulation»"
   },
   RelicConfig_57792_Desc = {
-    Text = "+1 emplacement de relique. Obtenez une relique au début de chacun des cinq premiers tours en bataille : \"Trident, Carnet de Vaccins de L'Étranger, Dossier d'Arcana, Gravure Mentale, Pendule Chrono·Charge\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«trident, porte-stampes étrangers, enregistrement des arcanes, gravure de la conscience, pendule chronique·accumulation»"
   },
   RelicConfig_57792_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Trésor Englouti\">"
+    Text = "<OrangeQuality: pendule chronique«Trésor de naufrage»>"
   },
   RelicConfig_57792_StoryDesc = {
     Text = "La légende dit que Lémuria a sombré dans ces eaux. Qui peut résister à l'envie d'explorer le secret des trésors engloutis ?"
   },
   RelicConfig_57793_BattleDesc = {
-    Text = "Limite de Relique +1. Dans les cinq premiers rounds de bataille, au début de chaque round, gagne une relique, y compris \"Mâchoire Laser, Pommade Suspecte, Machine à Coudre Poussiéreuse, Langue de Xénotype, Pendule Chrono·Reflux\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«mâchoire laser, pommade suspecte, machine à coudre poussiéreuse, langue des étrangers, pendule chronique·déplacement»"
   },
   RelicConfig_57793_Desc = {
-    Text = "Limite de Relique +1. Dans les cinq premiers rounds de bataille, au début de chaque round, gagne une relique, y compris \"Mâchoire Laser, Pommade Suspecte, Machine à Coudre Poussiéreuse, Langue de Xénotype, Pendule Chrono·Reflux\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«mâchoire laser, pommade suspecte, machine à coudre poussiéreuse, langue des étrangers, pendule chronique·déplacement»"
   },
   RelicConfig_57793_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Trésor Englouti\">"
+    Text = "<OrangeQuality: pendule chronique«Trésor de naufrage»>"
   },
   RelicConfig_57793_StoryDesc = {
     Text = "La légende dit que Lémuria a sombré dans ces eaux. Qui peut résister à l'envie d'explorer le secret des trésors engloutis ?"
   },
   RelicConfig_57794_BattleDesc = {
-    Text = "Limite de Relique +1. Dans les cinq premiers rounds de bataille, au début de chaque round, gagne une relique, y compris \"Gilet Ortie, Montre de Poche Héréditaire, Extrait des Anciens, Limbe de Soulagement, Pendule Chrono·Prolifération\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«gilet analgésique, montre des ancêtres, chapitre des sages, membre de secours, pendule chronique·propagation»"
   },
   RelicConfig_57794_Desc = {
-    Text = "Limite de Relique +1. Dans les cinq premiers rounds de bataille, au début de chaque round, gagne une relique, y compris \"Gilet Ortie, Montre de Poche Héréditaire, Extrait des Anciens, Limbe de Soulagement, Pendule Chrono·Prolifération\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«gilet analgésique, montre des ancêtres, chapitre des sages, membre de secours, pendule chronique·propagation»"
   },
   RelicConfig_57794_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Trésor Englouti\">"
+    Text = "<OrangeQuality: pendule chronique«Trésor de naufrage»>"
   },
   RelicConfig_57794_StoryDesc = {
     Text = "La légende dit que Lémuria a sombré dans ces eaux. Qui peut résister à l'envie d'explorer les secrets des trésors de navires coulés ?"
   },
   RelicConfig_57795_BattleDesc = {
-    Text = "Limite de Relique +1. Dans les cinq premiers rounds de bataille, au début de chaque round, gagne une relique, y compris \"Lame de Saule Roussie, Hémostat, Ancien Puzzle, Conscience de Nuée, Pendule Chrono·Néféré\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«couteau en forme de feuille rouillée, pince à hémorragie, vieux puzzle, conscience de nuée, pendule chronique·jumeaux»"
   },
   RelicConfig_57795_Desc = {
-    Text = "Limite de Relique +1. Dans les cinq premiers rounds de bataille, au début de chaque round, gagne une relique, y compris \"Lame de Saule Roussie, Hémostat, Ancien Puzzle, Conscience de Nuée, Pendule Chrono·Néféré\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«couteau en forme de feuille rouillée, pince à hémorragie, vieux puzzle, conscience de nuée, pendule chronique·jumeaux»"
   },
   RelicConfig_57795_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Trésor Englouti\">"
+    Text = "<OrangeQuality: pendule chronique«Trésor de naufrage»>"
   },
   RelicConfig_57795_StoryDesc = {
     Text = "La légende dit que Lémuria a sombré dans ces eaux. Qui peut résister à l'envie d'explorer les secrets des trésors engloutis ?"
   },
   RelicConfig_57796_BattleDesc = {
-    Text = "Limite de Relique +1. Dans les cinq premiers rounds de bataille, gagne une Relique au début de chaque round, y compris \"Minuteur de Précision, Boutons de Manchette de Feuille de Laurier, Voile du Dieu Sans Nom, Façade de Cauchemar, Pendule Chrono·Équilibre\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«chronomètre précis, boutons de manchette au laurier, voile de l'Anonyme, apparence de cauchemar, pendule chronique·équilibre»"
   },
   RelicConfig_57796_Desc = {
-    Text = "Limite de Relique +1. Dans les cinq premiers rounds de bataille, gagne une Relique au début de chaque round, y compris \"Minuteur de Précision, Boutons de Manchette de Feuille de Laurier, Voile du Dieu Sans Nom, Façade de Cauchemar, Pendule Chrono·Équilibre\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«chronomètre précis, boutons de manchette au laurier, voile de l'Anonyme, apparence de cauchemar, pendule chronique·équilibre»"
   },
   RelicConfig_57796_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Trésor Englouti\">"
+    Text = "<OrangeQuality: pendule chronique«Trésor de naufrage»>"
   },
   RelicConfig_57796_StoryDesc = {
     Text = "La légende dit que Lémuria a sombré dans ces eaux. Qui peut résister à l'envie d'explorer le secret des trésors engloutis ?"
   },
   RelicConfig_57797_BattleDesc = {
-    Text = "Limite de Relique +1. Dans les cinq premiers rounds de bataille, gagne une relique au début de chaque round, y compris \"Portefeuille Neuf, Emblème Mythag, Vin des Étoiles, Baiser de la Lamproie, Pendule Chrono·Œil\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«portefeuille flambant neuf, emblème de mythag, vin des étoiles, baiser de l'anguille à sept branchies, pendule chronique·œil»"
   },
   RelicConfig_57797_Desc = {
-    Text = "Limite de Relique +1. Dans les cinq premiers rounds de bataille, gagne une relique au début de chaque round, y compris \"Portefeuille Neuf, Emblème Mythag, Vin des Étoiles, Baiser de la Lamproie, Pendule Chrono·Œil\"."
+    Text = "Limite de créature +1. Au cours des cinq premiers tours après le début de la bataille, une créature sera obtenue au début de chaque tour, incluant«portefeuille flambant neuf, emblème de mythag, vin des étoiles, baiser de l'anguille à sept branchies, pendule chronique·œil»"
   },
   RelicConfig_57797_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Trésor Englouti\">"
+    Text = "<OrangeQuality: pendule chronique«Trésor de naufrage»>"
   },
   RelicConfig_57797_StoryDesc = {
     Text = "La légende dit que Lémuria a sombré dans ces eaux. Qui peut résister à l'envie de découvrir le secret des trésors engloutis ?"
@@ -3738,7 +3792,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, la limite de calcul est augmentée de 1, réveille tous les réveilleurs. Pendant les 5 prochains tours, au début de chaque tour, un artefact sera obtenu, comme \"épée en feuille rouillée, nouvel axe, notre maison, crochet étrange, pendule chronique·envoûtement\""
   },
   RelicConfig_58872_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Secret Treasure α\">"
+    Text = "<OrangeQuality: pendule chronique«Trésor α»>"
   },
   RelicConfig_58873_BattleDesc = {
     Text = "Au début du combat, la limite de calcul est augmentée de 1, réveille tous les réveilleurs. Pendant les 5 prochains tours, au début de chaque tour, un artefact sera obtenu, comme \"encre douce, phonographe silencieux, vin des étoiles, chapeau magique, pendule chronique·flux\""
@@ -3747,16 +3801,16 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, la limite de calcul est augmentée de 1, réveille tous les réveilleurs. Pendant les 5 prochains tours, au début de chaque tour, un artefact sera obtenu, comme \"encre douce, phonographe silencieux, vin des étoiles, chapeau magique, pendule chronique·flux\""
   },
   RelicConfig_58873_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Secret Treasure β\">"
+    Text = "<OrangeQuality: pendule chronique«Trésor β»>"
   },
   RelicConfig_59118_BattleDesc = {
-    Text = "Au début du tour, gagnez 1 « Dé Chanceux de Ryker », augmentant le résultat du lancer de dés de +1. Au début du tour et après chaque lancer de dés, tous les Réveilleurs gagnent 4 % de Dégâts Critiques, jusqu'à un maximum de 100 %."
+    Text = "Au début du tour, obtient 1 carte «Dés de chance de Ryker», le nombre de points produit par le dé +1. Au début du tour et après chaque lancer de dé, tous les réveilleurs obtiennent 4 % de dégâts critiques, maximum 100%"
   },
   RelicConfig_59118_Desc = {
-    Text = "Au début du tour, gagnez 1 « Dé Chanceux de Ryker », augmentant le résultat du lancer de dés de +1. Au début du tour et après chaque lancer de dés, tous les Réveilleurs gagnent 4 % de Dégâts Critiques, jusqu'à un maximum de 100 %."
+    Text = "Au début du tour, obtient 1 carte «Dés de chance de Ryker», le nombre de points produit par le dé +1. Au début du tour et après chaque lancer de dé, tous les réveilleurs obtiennent 4 % de dégâts critiques, maximum 100%"
   },
   RelicConfig_59118_Name = {
-    Text = "<OrangeQuality: Pendule Chrono \"Cadeau du Chaos\">"
+    Text = "<OrangeQuality: pendule chronique«Don Chaos»>"
   },
   RelicConfig_59118_StoryDesc = {
     Text = "Les péchés anciens sont gravés ici"
@@ -3783,7 +3837,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "<OrangeQuality:Baguette de chef d'orchestre>"
   },
   RelicConfig_60723_StoryDesc = {
-    Text = "Une fine baguette de chef d'orchestre, mais possédant une force plus grande qu'un pied-de-biche.\n\n Diriger des notes, diriger des âmes, diriger le destin."
+    Text = "Une baguette fine mais plus puissante qu'un pied-de-biche.\n\n Dirigez les notes, les âmes, le destin"
   },
   RelicConfig_60724_BattleDesc = {
     Text = "Au début du combat, gagnez les oraisons de « vulnérable » et « explosion » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
@@ -3792,10 +3846,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, gagnez les oraisons de « vulnérable » et « explosion » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
   },
   RelicConfig_60724_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Message du Principal\">"
+    Text = "<OrangeQuality: pendule chronique«Message du directeur»>"
   },
   RelicConfig_60724_StoryDesc = {
-    Text = "Les mots du fondateur de Mythag résonnent dans tes oreilles.\n\nQue la clé argentée éclaire ton chemin, gardien de Mythag."
+    Text = "Les mots du fondateur de Mizag résonnent dans tes oreilles.\nQue la Clé d'Argent éclaire ton chemin, Gardien de Mizag."
   },
   RelicConfig_60725_BattleDesc = {
     Text = "Au début du combat, gagnez les oraisons de « aliemus » et « catalyse » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
@@ -3804,10 +3858,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, gagnez les oraisons de « aliemus » et « catalyse » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
   },
   RelicConfig_60725_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Message du Principal\">"
+    Text = "<OrangeQuality: pendule chronique«Message du directeur»>"
   },
   RelicConfig_60725_StoryDesc = {
-    Text = "Les mots du fondateur de Mythag résonnent dans tes oreilles.\n\nQue la clé argentée éclaire ton chemin, gardien de Mythag."
+    Text = "Les mots du fondateur de Mizag résonnent dans tes oreilles.\nQue la Clé d'Argent éclaire ton chemin, Gardien de Mizag."
   },
   RelicConfig_60726_BattleDesc = {
     Text = "Au début du combat, gagnez les oraisons de « faiblesse » et « planification » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
@@ -3816,10 +3870,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, gagnez les oraisons de « faiblesse » et « planification » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
   },
   RelicConfig_60726_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Message du Principal\">"
+    Text = "<OrangeQuality: pendule chronique«Message du directeur»>"
   },
   RelicConfig_60726_StoryDesc = {
-    Text = "Les mots du fondateur de Mythag résonnent dans tes oreilles.\n\nQue la clé argentée éclaire ton chemin, gardien de Mythag."
+    Text = "Les mots du fondateur de Mizag résonnent dans tes oreilles.\nQue la Clé d'Argent éclaire ton chemin, Gardien de Mizag."
   },
   RelicConfig_60727_BattleDesc = {
     Text = "Au début du combat, gagnez les oraisons de « mur de fer » et « main habile » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
@@ -3828,10 +3882,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, gagnez les oraisons de « mur de fer » et « main habile » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
   },
   RelicConfig_60727_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Message du Principal\">"
+    Text = "<OrangeQuality: pendule chronique«Message du directeur»>"
   },
   RelicConfig_60727_StoryDesc = {
-    Text = "Les mots du fondateur de Mythag résonnent dans tes oreilles.\n\nQue la clé argentée éclaire ton chemin, gardien de Mythag."
+    Text = "Les mots du fondateur de Mizag résonnent dans tes oreilles.\nQue la Clé d'Argent éclaire ton chemin, Gardien de Mizag."
   },
   RelicConfig_60728_BattleDesc = {
     Text = "Au début du combat, gagnez les oraisons de « gestation » et « écho » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
@@ -3840,10 +3894,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, gagnez les oraisons de « gestation » et « écho » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
   },
   RelicConfig_60728_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Message du Principal\">"
+    Text = "<OrangeQuality: pendule chronique«Message du directeur»>"
   },
   RelicConfig_60728_StoryDesc = {
-    Text = "Les mots du fondateur de Mythag résonnent dans tes oreilles.\n\nQue la clé argentée éclaire ton chemin, gardien de Mythag."
+    Text = "Les mots du fondateur de Mizag résonnent dans tes oreilles.\nQue la Clé d'Argent éclaire ton chemin, Gardien de Mizag."
   },
   RelicConfig_60729_BattleDesc = {
     Text = "Au début du combat, gagnez les oraisons de « main habile » et « inspiration » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
@@ -3852,10 +3906,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, gagnez les oraisons de « main habile » et « inspiration » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
   },
   RelicConfig_60729_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Message du Principal\">"
+    Text = "<OrangeQuality: pendule chronique«Message du directeur»>"
   },
   RelicConfig_60729_StoryDesc = {
-    Text = "Les mots du fondateur de Mythag résonnent dans tes oreilles.\n\nQue la clé argentée éclaire ton chemin, gardien de Mythag."
+    Text = "Les mots du fondateur de Mizag résonnent dans tes oreilles.\nQue la Clé d'Argent éclaire ton chemin, Gardien de Mizag."
   },
   RelicConfig_60730_BattleDesc = {
     Text = "Au début du combat, gagnez les oraisons de « force brute » et « épuisement » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
@@ -3864,10 +3918,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, gagnez les oraisons de « force brute » et « épuisement » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
   },
   RelicConfig_60730_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Message du Principal\">"
+    Text = "<OrangeQuality: pendule chronique«Message du directeur»>"
   },
   RelicConfig_60730_StoryDesc = {
-    Text = "Les mots du fondateur de Mythag résonnent dans tes oreilles.\n\nQue la clé argentée éclaire ton chemin, gardien de Mythag."
+    Text = "Les mots du fondateur de Mizag résonnent dans tes oreilles.\nQue la Clé d'Argent éclaire ton chemin, Gardien de Mizag."
   },
   RelicConfig_60731_BattleDesc = {
     Text = "Au début du combat, gagnez 2 oraisons de « concert » et leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
@@ -3876,10 +3930,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, gagnez 2 oraisons de « concert » et leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
   },
   RelicConfig_60731_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Message du Principal\">"
+    Text = "<OrangeQuality: pendule chronique«Message du directeur»>"
   },
   RelicConfig_60731_StoryDesc = {
-    Text = "Les mots du fondateur de Mythag résonnent dans tes oreilles.\n\nQue la clé argentée éclaire ton chemin, gardien de Mythag."
+    Text = "Les mots du fondateur de Mizag résonnent dans tes oreilles.\nQue la Clé d'Argent éclaire ton chemin, Gardien de Mizag."
   },
   RelicConfig_60732_BattleDesc = {
     Text = "Au début du combat, gagnez les oraisons de « planification » et « image » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
@@ -3888,28 +3942,28 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, gagnez les oraisons de « planification » et « image » ainsi que leurs oraisons avancées, choisissez les oraisons à apposer sur les cartes"
   },
   RelicConfig_60732_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Message du Principal\">"
+    Text = "<OrangeQuality: pendule chronique«Message du directeur»>"
   },
   RelicConfig_60732_StoryDesc = {
-    Text = "Les mots du fondateur de Mythag résonnent dans tes oreilles.\n\nQue la clé argentée éclaire ton chemin, gardien de Mythag."
+    Text = "Les mots du fondateur de Mizag résonnent dans tes oreilles.\nQue la Clé d'Argent éclaire ton chemin, Gardien de Mizag."
   },
   RelicConfig_65376_BattleDesc = {
     Text = "Le groupe de recherche initial comprend [Arg1] membres. Au début du combat, placez 5 cartes <DerivativeCardKeywords_73:suspicions> dans la pioche"
   },
   RelicConfig_65376_Desc = {
-    Text = "L'Équipe de Recherche initiale comprend [Arg1] membres. Au début du combat, mélangez 5 cartes <DerivativeCardKeywords_73:Soupçon> dans la pioche."
+    Text = "Le groupe de recherche initial comprend [Arg1] membres. Au début du combat, placez 5 cartes <DerivativeCardKeywords_73:suspicions> dans la pioche"
   },
   RelicConfig_65376_Name = {
     Text = "<OrangeQuality:Expédition scientifique>"
   },
   RelicConfig_65376_StoryDesc = {
-    Text = "Les mots du fondateur de Mythag résonnent dans tes oreilles.\n\nQue la clé argentée éclaire ton chemin, gardien de Mythag."
+    Text = "Les mots du fondateur de Mizag résonnent dans tes oreilles.\nQue la Clé d'Argent éclaire ton chemin, Gardien de Mizag."
   },
   RelicConfig_65406_BattleDesc = {
-    Text = "Au début du tour, obtenez [Arg1] <DerivativeCardKeywords_71:\"Lueur Radieuse de l'Humanité\">.\n<D05EX_Relic:Tous vos efforts valent la peine ; vous avez presque sauvé l'équipe de recherche, et les survivants vous sont sincèrement reconnaissants.>"
+    Text = "Au début du tour, gagnez [Arg1] <DerivativeCardKeywords_71:«Lueur Humaine Brillante»>.\n<D05EX_Relic:Tous vos efforts en valaient la peine. Vous avez presque sauvé toute l'équipe d'expédition. Les survivants vous sont sincèrement reconnaissants.>"
   },
   RelicConfig_65406_Desc = {
-    Text = "Au début du tour, obtenez [Arg1] <DerivativeCardKeywords_71:\"Lueur Radieuse de l'Humanité\">.\n<D05EX_Relic:Tous vos efforts valent la peine ; vous avez presque sauvé l'équipe de recherche, et les survivants vous sont sincèrement reconnaissants.>"
+    Text = "Au début du tour, gagnez [Arg1] <DerivativeCardKeywords_71:«Lueur Humaine Brillante»>.\n<D05EX_Relic:Tous vos efforts en valaient la peine. Vous avez presque sauvé toute l'équipe d'expédition. Les survivants vous sont sincèrement reconnaissants.>"
   },
   RelicConfig_65406_Name = {
     Text = "<OrangeQuality:Médaille de sauvetage en platine>"
@@ -3918,10 +3972,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Tous tes efforts en valaient la peine, tu as presque sauvé l'équipe de recherche, les survivants te sont sincèrement reconnaissants"
   },
   RelicConfig_65407_BattleDesc = {
-    Text = "Au début du tour, gagnez [Arg1] <DerivativeCardKeywords_72:\"Éclat Humain Brillant\">.\n<D05EX_Relic:Vous avez créé un miracle incroyable; tout le monde a survécu après le désastre, et vous êtes salué comme un grand héros. Votre légende se répandra bientôt à travers la montagne enneigée.>"
+    Text = "Au début du tour, gagner [Arg1] <DerivativeCardKeywords_72: \"lueur d'humanité éclatante\">.\n<D05EX_Relic: Vous avez créé un miracle incroyable, tous ont survécu après le désastre, vous êtes le grand héros dans le cœur des gens, votre légende pourrait bientôt se répandre autour de la montagne de neige.>"
   },
   RelicConfig_65407_Desc = {
-    Text = "Au début du tour, gagnez [Arg1] <DerivativeCardKeywords_72:\"Éclat Humain Brillant\">.\n<D05EX_Relic:Vous avez créé un miracle incroyable; tout le monde a survécu après le désastre, et vous êtes salué comme un grand héros. Votre légende se répandra bientôt à travers la montagne enneigée.>"
+    Text = "Au début du tour, gagner [Arg1] <DerivativeCardKeywords_72: \"lueur d'humanité éclatante\">.\n<D05EX_Relic: Vous avez créé un miracle incroyable, tous ont survécu après le désastre, vous êtes le grand héros dans le cœur des gens, votre légende pourrait bientôt se répandre autour de la montagne de neige.>"
   },
   RelicConfig_65407_Name = {
     Text = "<OrangeQuality:Médaille de sauvetage en diamant>"
@@ -3930,10 +3984,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Vous avez accompli un miracle incroyable, tous ont survécu à la catastrophe. Vous êtes devenu le grand héros dans le cœur des gens, et votre légende pourrait se répandre autour de la montagne de neige"
   },
   RelicConfig_65408_BattleDesc = {
-    Text = "Au début du tour, gagnez [Arg1] <DerivativeCardKeywords_68:\"Évanouissement de l'Homme Radieux\">.\n<D05EX_Relic:Pour échapper à la montagne enneigée, vous avez adopté une stratégie prioritaires sur l'efficacité, regardant les gens périr un par un. Les yeux des survivants tenaient plus de peur que de gratitude.>"
+    Text = "Au début du tour, gagner [Arg1] <DerivativeCardKeywords_68: \"lueur d'humanité décolorée\">.\n<D05EX_Relic: Pour sortir de la montagne de neige, vous avez choisi la stratégie de priorité sur le bénéfice, regardant les gens mourir un par un, les survivants vous regardent avec plus de peur que de gratitude.>"
   },
   RelicConfig_65408_Desc = {
-    Text = "Au début du tour, gagnez [Arg1] <DerivativeCardKeywords_68:\"Évanouissement de l'Homme Radieux\">.\n<D05EX_Relic:Pour échapper à la montagne enneigée, vous avez adopté une stratégie prioritaires sur l'efficacité, regardant les gens périr un par un. Les yeux des survivants tenaient plus de peur que de gratitude.>"
+    Text = "Au début du tour, gagner [Arg1] <DerivativeCardKeywords_68: \"lueur d'humanité décolorée\">.\n<D05EX_Relic: Pour sortir de la montagne de neige, vous avez choisi la stratégie de priorité sur le bénéfice, regardant les gens mourir un par un, les survivants vous regardent avec plus de peur que de gratitude.>"
   },
   RelicConfig_65408_Name = {
     Text = "<OrangeQuality:Médaille de sauvetage·Bronze>"
@@ -3942,10 +3996,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Pour sortir de la montagne de neige, tu as choisi une stratégie axée sur l'efficacité, regardant les gens mourir un par un, tandis que les survivants te regardent avec plus de peur que de reconnaissance"
   },
   RelicConfig_65409_BattleDesc = {
-    Text = "Au début du tour, obtenez [Arg1] <DerivativeCardKeywords_69:\"Lueur Foulée de l'Humanité\">.\n<D05EX_Relic:Vous avez peut-être fait de votre mieux. Bien que la moitié des gens aient péri, vous avez au moins sauvé l'autre moitié. Après tout, les sacrifices sont inévitables.>"
+    Text = "Au début du tour, gagnez [Arg1] <DerivativeCardKeywords_69:«Lueur Humaine Modérée»>.\n<D05EX_Relic:Vous avez peut-être fait de votre mieux. Bien que la moitié des gens soient morts, vous en avez sauvé l'autre moitié. Après tout, les sacrifices sont inévitables.>"
   },
   RelicConfig_65409_Desc = {
-    Text = "Au début du tour, obtenez [Arg1] <DerivativeCardKeywords_69:\"Lueur Foulée de l'Humanité\">.\n<D05EX_Relic:Vous avez peut-être fait de votre mieux. Bien que la moitié des gens aient péri, vous avez au moins sauvé l'autre moitié. Après tout, les sacrifices sont inévitables.>"
+    Text = "Au début du tour, gagnez [Arg1] <DerivativeCardKeywords_69:«Lueur Humaine Modérée»>.\n<D05EX_Relic:Vous avez peut-être fait de votre mieux. Bien que la moitié des gens soient morts, vous en avez sauvé l'autre moitié. Après tout, les sacrifices sont inévitables.>"
   },
   RelicConfig_65409_Name = {
     Text = "<OrangeQuality:Médaille de sauvetage en argent>"
@@ -3954,10 +4008,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Tu as peut-être essayé, même si la moitié est morte, tu as sauvé l'autre moitié. Après tout, les sacrifices sont inévitables"
   },
   RelicConfig_65410_BattleDesc = {
-    Text = "Au début du tour, gagnez [Arg1] <DerivativeCardKeywords_70:\"Lustre de l'Humanité\">.\n<D05EX_Relic:Vous avez sauvé la plupart des gens, réécrivant leurs tragiques destins. Vous avez fait de votre mieux, n'est-ce pas?>"
+    Text = "Au début du tour, gagnez [Arg1] <DerivativeCardKeywords_70:«Lueur Humaine»>.\n<D05EX_Relic:Vous avez sauvé la majorité des gens, changeant leur destin tragique. Vous avez fait de votre mieux, n'est-ce pas?>"
   },
   RelicConfig_65410_Desc = {
-    Text = "Au début du tour, gagnez [Arg1] <DerivativeCardKeywords_70:\"Lustre de l'Humanité\">.\n<D05EX_Relic:Vous avez sauvé la plupart des gens, réécrivant leurs tragiques destins. Vous avez fait de votre mieux, n'est-ce pas?>"
+    Text = "Au début du tour, gagnez [Arg1] <DerivativeCardKeywords_70:«Lueur Humaine»>.\n<D05EX_Relic:Vous avez sauvé la majorité des gens, changeant leur destin tragique. Vous avez fait de votre mieux, n'est-ce pas?>"
   },
   RelicConfig_65410_Name = {
     Text = "<OrangeQuality:Médaille de sauvetage·Or>"
@@ -3984,7 +4038,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, la limite d’Arithmetica est augmentée de 1, réveillez tous les éveilleurs. Pendant les 5 prochains tours, au début de chaque tour, une relique sera obtenue, comme « équipement de communication, le Sacrifice du Printemps, béquille de prêtre, oiseau du Rituel de Malchance, pendule temporel·projection »."
   },
   RelicConfig_65569_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Trésor Secret δ\">"
+    Text = "<OrangeQuality: pendule chronique«Trésor δ»>"
   },
   RelicConfig_65570_BattleDesc = {
     Text = "Au début du combat, la limite de calcul est augmentée de 1, réveillez tous les éveilleurs. Pendant les 5 prochains tours, au début de chaque tour, un artefact sera obtenu, comme « badge de Missag, mallette du médecin, batterie prototype, conscience gravée, pendule temporel·évolution »."
@@ -3993,7 +4047,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, la limite de calcul est augmentée de 1, réveille tous les éveilleurs. Pendant les 5 prochains tours, au début de chaque tour, un artefact sera obtenu, comme « badge de Missag, mallette du médecin, batterie prototype, conscience gravée, pendule temporel·Évolution »."
   },
   RelicConfig_65570_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Trésor Secret γ\">"
+    Text = "<OrangeQuality: pendule chronique«Trésor γ»>"
   },
   RelicConfig_66515_BattleDesc = {
     Text = "Au début du combat, la limite d'Arithmetica est augmentée de 1, réveille tous les Éveilleurs. Pendant les 5 prochains tours, au début de chaque tour, un artefact sera obtenu, comme « Putney Morning Post, principes esthétiques, chant de la populace, visage brisé, pendule temporel·transit »."
@@ -4002,7 +4056,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, la limite d’Arithmetica est augmentée de 1, réveille tous les Éveilleurs. Pendant les 5 prochains tours, au début de chaque tour, une Relique sera obtenue, comme « Putney Morning Post, Principes esthétiques, Chant de la populace, Visage brisé, Pendule temporel·Transit »."
   },
   RelicConfig_66515_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Secret Treasure ε\">"
+    Text = "<OrangeQuality: pendule chronique«Trésor ε»>"
   },
   RelicConfig_66518_BattleDesc = {
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début des tours impairs, découvrez une relique, découvrir un total de cinq fois"
@@ -4011,7 +4065,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début des tours impairs, découvrez une relique, découvrir un total de cinq fois"
   },
   RelicConfig_66518_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Souhait β\">"
+    Text = "<OrangeQuality: pendule chronique«Vœu β»>"
   },
   RelicConfig_66519_BattleDesc = {
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début des tours impairs, découvrez une relique, découvrir un total de cinq fois"
@@ -4020,7 +4074,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début des tours impairs, découvrez une relique, découvrir un total de cinq fois"
   },
   RelicConfig_66519_Name = {
-    Text = "<OrangeQuality:Pendule Chrono \"Souhait α\">"
+    Text = "<OrangeQuality: pendule chronique«Vœu α»>"
   },
   RelicConfig_67690_BattleDesc = {
     Text = "Au début de chaque tour, tous les réveilleurs gagnent 25 points de folie. Lors de la collecte, la santé max devient 1,5 fois"
@@ -4047,10 +4101,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Les souvenirs sont figés dans le temps passé, enfouis au fond du noir"
   },
   RelicConfig_67789_BattleDesc = {
-    Text = "Lorsque ramassé, placez 1 <DerivativeCardKeywords_1:\"Écho Éthéré\"> dans votre main."
+    Text = "En ramassant, mettez 1 carte <DerivativeCardKeywords_1:«Écho des ombres»> dans votre main"
   },
   RelicConfig_67789_Desc = {
-    Text = "Lorsque ramassé, placez 1 <DerivativeCardKeywords_1:\"Écho Éthéré\"> dans votre main."
+    Text = "En ramassant, mettez 1 carte <DerivativeCardKeywords_1:«Écho des ombres»> dans votre main"
   },
   RelicConfig_67789_Name = {
     Text = "<WhiteQuality:Équipement de communication>"
@@ -4083,10 +4137,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Ce n'est pas seulement le temps qui peut décolorer les tissus, la peur et la douleur aussi"
   },
   RelicConfig_67793_BattleDesc = {
-    Text = "Au début du combat, tous les Réveilleurs gagnent 50 points d'Aliemus. Pigez 2 <DerivativeCardKeywords_1:\"Écho Éclipsé\"> dans votre main."
+    Text = "Au début du combat, tous les réveilleurs gagnent 50 points de aliemus. Placez 2 cartes <DerivativeCardKeywords_1:«retour d'ombre»> dans votre main"
   },
   RelicConfig_67793_Desc = {
-    Text = "Quand ramassé, tous les Réveilleurs gagnent 50 points d'Aliemus, et placez 2 <DerivativeCardKeywords_1:\"Écho Éthéré\"> dans votre main."
+    Text = "En ramassant, tous les réveilleurs obtiennent 50 points d’aliemus, mettez 2 cartes <DerivativeCardKeywords_1:«Écho des ombres»> dans votre main"
   },
   RelicConfig_67793_Name = {
     Text = "<OrangeQuality:dispositif de communication +β>"
@@ -4113,7 +4167,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
   },
   RelicConfig_67818_Name = {
-    Text = "<OrangeQuality:\"Porte de Tout ε\">"
+    Text = "<OrangeQuality:«Porte des mille phénomènes ε»>"
   },
   RelicConfig_67819_BattleDesc = {
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
@@ -4122,7 +4176,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
   },
   RelicConfig_67819_Name = {
-    Text = "<OrangeQuality:\"Porte de Tout ζ\">"
+    Text = "<OrangeQuality:«Porte des mille phénomènes ζ»>"
   },
   RelicConfig_67820_BattleDesc = {
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
@@ -4131,7 +4185,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
   },
   RelicConfig_67820_Name = {
-    Text = "<OrangeQuality:\"Porte de Tout θ\">"
+    Text = "<OrangeQuality:«Porte des mille phénomènes θ»>"
   },
   RelicConfig_67821_BattleDesc = {
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
@@ -4140,7 +4194,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
   },
   RelicConfig_67821_Name = {
-    Text = "<OrangeQuality:\"Porte de Tout γ\">"
+    Text = "<OrangeQuality:«Porte des mille phénomènes γ»>"
   },
   RelicConfig_67822_BattleDesc = {
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
@@ -4158,7 +4212,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
   },
   RelicConfig_67823_Name = {
-    Text = "<OrangeQuality:\"Porte de Tout η\">"
+    Text = "<OrangeQuality:«Porte des mille phénomènes η»>"
   },
   RelicConfig_67824_BattleDesc = {
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
@@ -4167,7 +4221,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
   },
   RelicConfig_67824_Name = {
-    Text = "<OrangeQuality:\"Porte de Tout δ\">"
+    Text = "<OrangeQuality:«Porte des mille phénomènes δ»>"
   },
   RelicConfig_67825_BattleDesc = {
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
@@ -4185,7 +4239,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début du combat, le plafond de l'arithmétique +1, réveillez tous les réveilleurs. Au début du tour, découvrez une « relique » ou « soutien » au hasard, découvrir un total de cinq fois"
   },
   RelicConfig_67826_Name = {
-    Text = "<OrangeQuality:\"Porte de Tout ι\">"
+    Text = "<OrangeQuality:«Porte des mille phénomènes ι»>"
   },
   RelicConfig_68651_BattleDesc = {
     Text = "Au début du combat, réveillez tous les éveilleurs, ajoutez <DerivativeCardKeywords_84:« Lueur du souvenir - Statue de cire inachevée »> à votre main, copiez toutes les cartes de la pioche. Chaque tour, piochez 5 cartes supplémentaires et obtenez 5 points d'arithmetica. Après avoir joué « Attaque » ou « Défense », obtenez [Arg1] points de bouclier."
@@ -4437,7 +4491,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "<OrangeQuality:Chapitre des sages+>"
   },
   RelicConfig_70711_StoryDesc = {
-    Text = "\"À quel point les humains sont fous, croyant aveuglément simplement parce que c'est ancien.\""
+    Text = "«Les humains sont si stupides, ils croient aveuglément à cause de la tradition.»"
   },
   RelicConfig_70712_BattleDesc = {
     Text = "Utilisez l'Éveil de la clé d'argent pour obtenir [Arg1] points de <PowerIconKeywords:force> et [Arg2] points de s-énergie."
@@ -4545,7 +4599,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "<WhiteQuality:Machine à différence argentée>"
   },
   RelicConfig_70721_StoryDesc = {
-    Text = "\"Cela a changé l'histoire.\""
+    Text = "«Il a changé l'histoire.»"
   },
   RelicConfig_70722_BattleDesc = {
     Text = "Utilisez l'Éveil de la clé d'argent pour obtenir [Arg1] points de <PowerIconKeywords:force> et [Arg2] points de s-énergie."
@@ -4605,7 +4659,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "<WhiteQuality:Chronomètre hypercorde>"
   },
   RelicConfig_70726_StoryDesc = {
-    Text = "\"Oh non, la montre de poche s'est arrêtée.\""
+    Text = "«Oh, la montre s'est arrêtée.»"
   },
   RelicConfig_70727_BattleDesc = {
     Text = "À la fin du tour, récupère [Heal:Arg1] PV."
@@ -4620,10 +4674,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Il est doux et raffiné, avec un parfum de rose"
   },
   RelicConfig_70728_BattleDesc = {
-    Text = "Utilisez une posture de mer tranquille pour faire perdre à tous les ennemis [Arg1] points de <ExhaustionIconKeywords: force> temporaire, avec un temps de recharge de 3 tours."
+    Text = "Utilisez la posture Mer Calme pour faire perdre à tous les ennemis [Arg1] points de <ExhaustionIconKeywords:force> temporaire. Temps de refroidissement : 3 tours."
   },
   RelicConfig_70728_Desc = {
-    Text = "Utilisez une posture de mer tranquille pour faire perdre à tous les ennemis [Arg1] points de <ExhaustionIconKeywords: force> temporaire, avec un temps de recharge de 3 tours."
+    Text = "Utilisez la posture Mer Calme pour faire perdre à tous les ennemis [Arg1] points de <ExhaustionIconKeywords:force> temporaire. Temps de refroidissement : 3 tours."
   },
   RelicConfig_70728_Name = {
     Text = "<OrangeQuality:Membre inconnu+>"
@@ -4644,10 +4698,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Un rouge discret suinte"
   },
   RelicConfig_70731_BattleDesc = {
-    Text = "Lorsqu'un ennemi vous attaque, inflige [Arg1] Dégâts Fixes. Ces DGT bénéficient d'un bonus de <RetaliateIconKeywords:Contre-attaque> de [Arg2]%. Chaque ennemi peut déclencher cet effet jusqu'à 1 fois par tour."
+    Text = "Lorsqu'un ennemi vous attaque, inflige [Arg1] Dégâts Fixes. Ces <FixedDamage:DGT bénéficient> d'un bonus de <RetaliateIconKeywords:Contre-attaque> de [Arg2]%. Chaque ennemi peut déclencher cet effet jusqu'à 1 fois par tour."
   },
   RelicConfig_70731_Desc = {
-    Text = "Lorsqu'un ennemi vous attaque, inflige des Dégâts Fixes égaux à [Arg3]% des PV Max de l'équipe. Ces DGT bénéficient d'un bonus de <RetaliateIconKeywords:Contre-attaque> de [Arg2]%. Chaque ennemi peut déclencher cet effet jusqu'à 1 fois par tour."
+    Text = "Lorsqu'un ennemi vous attaque, inflige des Dégâts Fixes égaux à [Arg3]% des PV Max de l'équipe. Ces <FixedDamage:DGT bénéficient> d'un bonus de <RetaliateIconKeywords:Contre-attaque> de [Arg2]%. Chaque ennemi peut déclencher cet effet jusqu'à 1 fois par tour."
   },
   RelicConfig_70731_Name = {
     Text = "<OrangeQuality:Couteau sacrificiel perdu+>"
@@ -4704,10 +4758,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Fin du destin"
   },
   RelicConfig_70736_BattleDesc = {
-    Text = "Utilisez une posture de mer tranquille pour faire perdre à tous les ennemis [Arg1] points de <ExhaustionIconKeywords: force> temporaire, avec un temps de recharge de 3 tours."
+    Text = "Utilisez la posture Mer Calme pour faire perdre à tous les ennemis [Arg1] points de <ExhaustionIconKeywords:force> temporaire. Temps de refroidissement : 3 tours."
   },
   RelicConfig_70736_Desc = {
-    Text = "Utilisez une posture de mer tranquille pour faire perdre à tous les ennemis [Arg1] points de <ExhaustionIconKeywords: force> temporaire, avec un temps de recharge de 3 tours."
+    Text = "Utilisez la posture Mer Calme pour faire perdre à tous les ennemis [Arg1] points de <ExhaustionIconKeywords:force> temporaire. Temps de refroidissement : 3 tours."
   },
   RelicConfig_70736_Name = {
     Text = "<WhiteQuality:Membre inconnu>"
@@ -4725,7 +4779,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "<WhiteQuality:Gants magiques>"
   },
   RelicConfig_70737_StoryDesc = {
-    Text = "\"N’aie pas peur, ce n'est qu'une illusion.\""
+    Text = "«N'aie pas peur, ce n'est que de la magie.»"
   },
   RelicConfig_70738_BattleDesc = {
     Text = "À la fin du tour, récupère [Heal:Arg1] PV."
@@ -4845,7 +4899,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "<OrangeQuality:Gants magiques+>"
   },
   RelicConfig_70747_StoryDesc = {
-    Text = "\"N’aie pas peur, ce n'est qu'une illusion.\""
+    Text = "«N'aie pas peur, ce n'est que de la magie.»"
   },
   RelicConfig_70748_BattleDesc = {
     Text = "Utiliser l'Éveil de la clé d'argent puis obtenir [Arg1] point de bouclier et [Arg2] points de s-énergie."
@@ -4860,10 +4914,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Jusqu'à présent, il est profondément aimé par quelqu'un"
   },
   RelicConfig_70749_BattleDesc = {
-    Text = "Chaque fois qu'une carte entre dans l'espace ultra-dimensionnel, si cette carte appartient à un propriétaire différent des autres cartes ultra-dimensionnelles, place [Arg1] cartes <DerivativeCardKeywords_4:\"Inspiration\"> en main."
+    Text = "Chaque fois qu'une carte entre dans l'espace dimensionnel, si cette carte appartient à un propriétaire différent de celui des autres cartes de l'espace dimensionnel, ajoutez [Arg1] carte(s) <DerivativeCardKeywords_4:«inspiration»> à votre main."
   },
   RelicConfig_70749_Desc = {
-    Text = "Chaque fois qu'une carte entre dans l'espace ultra-dimensionnel, si cette carte appartient à un propriétaire différent des autres cartes ultra-dimensionnelles, place [Arg1] cartes <DerivativeCardKeywords_4:\"Inspiration\"> en main."
+    Text = "Chaque fois qu'une carte entre dans l'espace dimensionnel, si cette carte appartient à un propriétaire différent de celui des autres cartes de l'espace dimensionnel, ajoutez [Arg1] carte(s) <DerivativeCardKeywords_4:«inspiration»> à votre main."
   },
   RelicConfig_70749_Name = {
     Text = "<OrangeQuality:Artefact d'Alfonso+>"
@@ -4905,7 +4959,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "<WhiteQuality:Chapitre du sage>"
   },
   RelicConfig_70752_StoryDesc = {
-    Text = "\"À quel point les humains sont fous, croyant aveuglément simplement parce que c'est ancien.\""
+    Text = "«Les humains sont si stupides, ils croient aveuglément à cause de la tradition.»"
   },
   RelicConfig_70753_BattleDesc = {
     Text = "Au début de la bataille, appliquez [Arg1] couches <VulnerabilityIconKeywords:vulnérable> à tous les ennemis, l'effet est doublé lors des combats de boss. Tous les réveilleurs voient leurs dégâts de base augmenter de [Arg2] %."
@@ -4932,10 +4986,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Un, deux, trois, quatre, cinq"
   },
   RelicConfig_70755_BattleDesc = {
-    Text = "Chaque fois que des dégâts sont infligés, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire, jusqu'à 15 fois par tour."
+    Text = "Gagne [Arg1] <PowerIconKeywords:FOR> temporaire chaque fois que des Dégâts Directs sont infligés, jusqu'à 15 fois par tour."
   },
   RelicConfig_70755_Desc = {
-    Text = "Chaque fois que des dégâts sont infligés, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire, jusqu'à 15 fois par tour."
+    Text = "Gagne [Arg1] <PowerIconKeywords:FOR> temporaire chaque fois que des Dégâts Directs sont infligés, jusqu'à 15 fois par tour."
   },
   RelicConfig_70755_Name = {
     Text = "<OrangeQuality:Agate enroulée+>"
@@ -5025,7 +5079,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "<OrangeQuality:Machine à différence argentée+>"
   },
   RelicConfig_70762_StoryDesc = {
-    Text = "\"Cela a changé l'histoire.\""
+    Text = "«Il a changé l'histoire.»"
   },
   RelicConfig_70763_BattleDesc = {
     Text = "Après avoir libéré « l'exaltation », gagnez [Arg1] points temporaires de <PowerIconKeywords:pouvoir>."
@@ -5040,10 +5094,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Un verrou épais et solide, difficile à ouvrir sans clé.\nBien sûr, cela ne pose aucun problème pour un certain voleur"
   },
   RelicConfig_70764_BattleDesc = {
-    Text = "Lorsqu'un ennemi vous attaque, inflige [Arg1] Dégâts Fixes. Ces DGT bénéficient d'un bonus de <RetaliateIconKeywords:Contre-attaque> de [Arg2]%. Chaque ennemi peut déclencher cet effet jusqu'à 1 fois par tour."
+    Text = "Lorsqu'un ennemi vous attaque, inflige [Arg1] Dégâts Fixes. Ces <FixedDamage:DGT bénéficient> d'un bonus de <RetaliateIconKeywords:Contre-attaque> de [Arg2]%. Chaque ennemi peut déclencher cet effet jusqu'à 1 fois par tour."
   },
   RelicConfig_70764_Desc = {
-    Text = "Lorsqu'un ennemi vous attaque, inflige des Dégâts Fixes égaux à [Arg3]% des PV Max de l'équipe. Ces DGT bénéficient d'un bonus de <RetaliateIconKeywords:Contre-attaque> de [Arg2]%. Chaque ennemi peut déclencher cet effet jusqu'à 1 fois par tour."
+    Text = "Lorsqu'un ennemi vous attaque, inflige des Dégâts Fixes égaux à [Arg3]% des PV Max de l'équipe. Ces <FixedDamage:DGT bénéficient> d'un bonus de <RetaliateIconKeywords:Contre-attaque> de [Arg2]%. Chaque ennemi peut déclencher cet effet jusqu'à 1 fois par tour."
   },
   RelicConfig_70764_Name = {
     Text = "<WhiteQuality:Couteau sacrificiel perdu>"
@@ -5052,10 +5106,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Dague à lame courbée, souvent utilisée dans les rituels"
   },
   RelicConfig_70765_BattleDesc = {
-    Text = "Chaque fois que des dégâts sont infligés, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire, jusqu'à 15 fois par tour."
+    Text = "Gagne [Arg1] <PowerIconKeywords:FOR> temporaire chaque fois que des Dégâts Directs sont infligés, jusqu'à 15 fois par tour."
   },
   RelicConfig_70765_Desc = {
-    Text = "Chaque fois que des dégâts sont infligés, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire, jusqu'à 15 fois par tour."
+    Text = "Gagne [Arg1] <PowerIconKeywords:FOR> temporaire chaque fois que des Dégâts Directs sont infligés, jusqu'à 15 fois par tour."
   },
   RelicConfig_70765_Name = {
     Text = "<WhiteQuality:Agate enroulée>"
@@ -5148,10 +5202,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Un portefeuille en cuir portant le blason de l'université de Mythag.\nIl est maintenant vide, ne contenant rien"
   },
   RelicConfig_70774_BattleDesc = {
-    Text = "Les dégâts infligés lors des cinq premières attaques de chaque tour augmentent de [Arg1] %."
+    Text = "Augmente de [Arg1] % les cinq premières occurrences de Dégâts Directs ou de Dégâts des tentacules infligées à chaque tour."
   },
   RelicConfig_70774_Desc = {
-    Text = "Les dégâts infligés lors des cinq premières attaques de chaque tour augmentent de [Arg1] %."
+    Text = "Augmente de [Arg1] % les cinq premières occurrences de Dégâts Directs ou de Dégâts des tentacules infligées à chaque tour."
   },
   RelicConfig_70774_Name = {
     Text = "<WhiteQuality:Correcteur de vision>"
@@ -5172,10 +5226,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Impossible d'identifier le liquide contaminé"
   },
   RelicConfig_70777_BattleDesc = {
-    Text = "Après avoir joué 4 cartes de commandement appartenant à différents éveilleurs au cours d'un même tour, tous les éveilleurs gagnent [Arg1] points d'aliemus, avec un temps de recharge de 3 tours."
+    Text = "Lorsque 4 Cartes d'instruction de Corps éveillés différents sont jouées consécutivement au cours d'un même tour, tous les Corps éveillés gagnent [Arg1] points d'Aliemus. Temps de recharge de 3 tours."
   },
   RelicConfig_70777_Desc = {
-    Text = "Après avoir joué 4 cartes de commandement appartenant à différents éveilleurs au cours d'un même tour, tous les éveilleurs gagnent [Arg1] points d'aliemus, avec un temps de recharge de 3 tours."
+    Text = "Lorsque 4 Cartes d'instruction de Corps éveillés différents sont jouées consécutivement au cours d'un même tour, tous les Corps éveillés gagnent [Arg1] points d'Aliemus. Temps de recharge de 3 tours."
   },
   RelicConfig_70777_Name = {
     Text = "<WhiteQuality:Voile du Dieu sans nom>"
@@ -5244,10 +5298,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Le médecin de la dissection ne voit jamais de belles femmes, seulement un sac de os, des nerfs enflammés par la maladie, des muscles et des tissus"
   },
   RelicConfig_70783_BattleDesc = {
-    Text = "Les dégâts infligés lors des cinq premières attaques de chaque tour augmentent de [Arg1] %."
+    Text = "Augmente de [Arg1] % les cinq premières occurrences de Dégâts Directs ou de Dégâts des tentacules infligées à chaque tour."
   },
   RelicConfig_70783_Desc = {
-    Text = "Les dégâts infligés lors des cinq premières attaques de chaque tour augmentent de [Arg1] %."
+    Text = "Augmente de [Arg1] % les cinq premières occurrences de Dégâts Directs ou de Dégâts des tentacules infligées à chaque tour."
   },
   RelicConfig_70783_Name = {
     Text = "<OrangeQuality:Correcteur de vision+>"
@@ -5256,10 +5310,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Quelqu'un a trouvé la vérité à travers elle"
   },
   RelicConfig_70784_BattleDesc = {
-    Text = "Chaque fois qu'une carte entre dans l'espace ultra-dimensionnel, si cette carte appartient à un propriétaire différent des autres cartes ultra-dimensionnelles, place [Arg1] cartes <DerivativeCardKeywords_4:\"Inspiration\"> en main."
+    Text = "Chaque fois qu'une carte entre dans l'espace dimensionnel, si cette carte appartient à un propriétaire différent de celui des autres cartes de l'espace dimensionnel, ajoutez [Arg1] carte(s) <DerivativeCardKeywords_4:«inspiration»> à votre main."
   },
   RelicConfig_70784_Desc = {
-    Text = "Chaque fois qu'une carte entre dans l'espace ultra-dimensionnel, si cette carte appartient à un propriétaire différent des autres cartes ultra-dimensionnelles, place [Arg1] cartes <DerivativeCardKeywords_4:\"Inspiration\"> en main."
+    Text = "Chaque fois qu'une carte entre dans l'espace dimensionnel, si cette carte appartient à un propriétaire différent de celui des autres cartes de l'espace dimensionnel, ajoutez [Arg1] carte(s) <DerivativeCardKeywords_4:«inspiration»> à votre main."
   },
   RelicConfig_70784_Name = {
     Text = "<WhiteQuality:Artefact d'Alfonso>"
@@ -5268,10 +5322,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Contrairement au destin capricieux, les étoiles suivent leurs propres lois"
   },
   RelicConfig_70785_BattleDesc = {
-    Text = "Après avoir joué 4 cartes de commandement appartenant à différents éveilleurs au cours d'un même tour, tous les éveilleurs gagnent [Arg1] points d'aliemus, avec un temps de recharge de 3 tours."
+    Text = "Lorsque 4 Cartes d'instruction de Corps éveillés différents sont jouées consécutivement au cours d'un même tour, tous les Corps éveillés gagnent [Arg1] points d'Aliemus. Temps de recharge de 3 tours."
   },
   RelicConfig_70785_Desc = {
-    Text = "Après avoir joué 4 cartes de commandement appartenant à différents éveilleurs au cours d'un même tour, tous les éveilleurs gagnent [Arg1] points d'aliemus, avec un temps de recharge de 3 tours."
+    Text = "Lorsque 4 Cartes d'instruction de Corps éveillés différents sont jouées consécutivement au cours d'un même tour, tous les Corps éveillés gagnent [Arg1] points d'Aliemus. Temps de recharge de 3 tours."
   },
   RelicConfig_70785_Name = {
     Text = "<OrangeQuality:Voile du Dieu sans nom+>"
@@ -5385,7 +5439,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "<OrangeQuality:Chronomètre hypercorde+>"
   },
   RelicConfig_70794_StoryDesc = {
-    Text = "\"Oh non, la montre de poche s'est arrêtée.\""
+    Text = "«Oh, la montre s'est arrêtée.»"
   },
   RelicConfig_70795_BattleDesc = {
     Text = "Après avoir joué une carte de commandement non dérivée, mélangez [Arg1] copies temporaires de cette carte avec une consommation d'arithmétique réduite de 2 dans la pile de pioche. Temps de recharge : 3 tours."
@@ -5466,7 +5520,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début de la bataille, le plafond de l'arithmétique augmente de 1, réveillez tous les réveilleurs. Au début des tours impairs, choisissez 1 relique parmi 2, effet persistant pendant 5 tours impairs."
   },
   RelicConfig_70986_Name = {
-    Text = "<OrangeQuality:Cadran Chrono \"Souhait η\">"
+    Text = "<OrangeQuality: pendule chronique«Vœu η»>"
   },
   RelicConfig_70987_BattleDesc = {
     Text = "Au début de la bataille, le plafond de l'arithmétique augmente de 1, réveillez tous les réveilleurs. Au début des tours impairs, choisissez 1 relique parmi 2, effet persistant pendant 5 tours impairs."
@@ -5475,7 +5529,7 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "Au début de la bataille, le plafond de l'arithmétique augmente de 1, réveillez tous les réveilleurs. Au début des tours impairs, choisissez 1 relique parmi 2, effet persistant pendant 5 tours impairs."
   },
   RelicConfig_70987_Name = {
-    Text = "<OrangeQuality:Cadran Chrono \"Souhait ζ\">"
+    Text = "<OrangeQuality: pendule chronique«Vœu ζ»>"
   },
   RelicConfig_71195_BattleDesc = {
     Text = "Au début du tour, Ramona circulaire obtient [Arg1] points de folie. Lorsque « Boucle » est déclenchée pour la première fois chaque tour, obtenez [Arg2] points d'énergie de clé argentée et [Arg3] couches de « négentropie »."
@@ -5622,10 +5676,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "<OrangeQuality:Image dimensionnelle · Shiro>"
   },
   RelicConfig_71243_BattleDesc = {
-    Text = "Au début du tour, Casiah reçoit [Arg1] points de folie. Pour chaque carte piochée, Casiah gagne [Arg2] points de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent [Arg3] points de <PowerIconKeywords:puissance>."
+    Text = "Au début du tour, Casiah reçoit [Arg1] points de folie. Pour chaque carte piochée, Casiah gagne [Arg2] points de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent [Arg3] points de puissance."
   },
   RelicConfig_71243_Desc = {
-    Text = "Au début du tour, Casiah reçoit [Arg1] points de folie. Pour chaque carte piochée, Casiah gagne [Arg2] points de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent [Arg3] points de <PowerIconKeywords:puissance>."
+    Text = "Au début du tour, Casiah reçoit [Arg1] points de folie. Pour chaque carte piochée, Casiah gagne [Arg2] points de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent [Arg3] points de puissance."
   },
   RelicConfig_71243_Name = {
     Text = "<OrangeQuality:Image dimensionnelle · Cassia>"
@@ -5721,10 +5775,10 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "<OrangeQuality:Image dimensionnelle · Fient>"
   },
   RelicConfig_71254_BattleDesc = {
-    Text = "Au début du tour, Tawil obtient [Arg1] points d'aliemus. Si [Arg2] cartes de commandement de Tawil sont jouées au cours d'un même tour, ajoutez 1 carte <DerivativeCardKeywords_67:\"Clé d'Aube Argentée\"> à la main. Temps de recharge : [Arg3] tours."
+    Text = "Au début du tour, Tawil obtient [Arg1] points de Fureur. Si [Arg2] Cartes d'instruction de Tawil sont jouées au cours d'un même tour, ajoutez 1 <DerivativeCardKeywords_67:«Clarté de la Clé d'Argent»> dans la main. Temps de recharge : [Arg3] <plural value=\"[Arg3]\" singular=\"tour\" plural=\"tours\">."
   },
   RelicConfig_71254_Desc = {
-    Text = "Au début du tour, Tawil obtient [Arg1] points d'aliemus. Si [Arg2] cartes de commandement de Tawil sont jouées au cours d'un même tour, ajoutez 1 carte <DerivativeCardKeywords_67:\"Clé d'Aube Argentée\"> à la main. Temps de recharge : [Arg3] tours."
+    Text = "Au début du tour, Tawil obtient [Arg1] points de Fureur. Si [Arg2] Cartes d'instruction de Tawil sont jouées au cours d'un même tour, ajoutez 1 <DerivativeCardKeywords_67:«Clarté de la Clé d'Argent»> dans la main. Temps de recharge : [Arg3] <plural value=\"[Arg3]\" singular=\"tour\" plural=\"tours\">."
   },
   RelicConfig_71254_Name = {
     Text = "<OrangeQuality:Image dimensionnelle · Tavi>"
@@ -5793,19 +5847,19 @@ Le bouton gueule grande aime tout ce qui est rond, comme la lune, les jetons et 
     Text = "<OrangeQuality:Image dimensionnelle · Falo>"
   },
   RelicConfig_71262_BattleDesc = {
-    Text = "Au début du tour, Pandia obtient [Arg1] points de folie. Après avoir libéré l'exaltation, Pandia gagne un <RetaliateIconKeywords:contre-attaque> permanent équivalent à [Arg2]% du <RetaliateIconKeywords:contre-attaque> temporaire."
+    Text = "Au début du tour, Pandia obtient [Arg1] points de folie. Après avoir libéré l'exaltation, Pandia gagne un contre-attaque permanent équivalent à [Arg2]% du contre-attaque temporaire."
   },
   RelicConfig_71262_Desc = {
-    Text = "Au début du tour, Pandia obtient [Arg1] points de folie. Après avoir libéré l'exaltation, Pandia gagne un <RetaliateIconKeywords:contre-attaque> permanent équivalent à [Arg2]% du <RetaliateIconKeywords:contre-attaque> temporaire."
+    Text = "Au début du tour, Pandia obtient [Arg1] points de folie. Après avoir libéré l'exaltation, Pandia gagne un contre-attaque permanent équivalent à [Arg2]% du contre-attaque temporaire."
   },
   RelicConfig_71262_Name = {
     Text = "<OrangeQuality:Image dimensionnelle · Pandia>"
   },
   RelicConfig_71263_BattleDesc = {
-    Text = "Au début du tour, Lily gagne [Arg1] Aliemus. La limite d'Endurer de Lily augmente de 100%. Lorsqu'elle déclenche \"Fleur sur la vase\" ou \"Frapper pour protéger\", elle récupère 8% de Vie des piles \"Endurer\"."
+    Text = "Au début du tour, Lily obtient [Arg1] points d'Aliemus. La limite de Patience de Lily augmente de 100 %, lorsqu'elle utilise « Fleur immortelle sur la boue » ou « Frappes de représailles », elle récupère des PV égaux à 8 % des charges de « Patience »."
   },
   RelicConfig_71263_Desc = {
-    Text = "Au début du tour, Lily gagne [Arg1] Aliemus. La limite d'Endurer de Lily augmente de 100%. Lorsqu'elle déclenche \"Fleur sur la vase\" ou \"Frapper pour protéger\", elle récupère 8% de Vie des piles \"Endurer\"."
+    Text = "Au début du tour, Lily obtient [Arg1] points d'Aliemus. La limite de Patience de Lily augmente de 100 %, lorsqu'elle utilise « Fleur immortelle sur la boue » ou « Frappes de représailles », elle récupère des PV égaux à 8 % des charges de « Patience »."
   },
   RelicConfig_71263_Name = {
     Text = "<OrangeQuality:Image dimensionnelle · Lili>"
@@ -5932,10 +5986,10 @@ Ding ling, ding ling, l'enfant hurle ;
 Ding ling, ding ling, il a faim, tu le sais]]
   },
   RelicConfig_78666_BattleDesc = {
-    Text = "Au début du tour, obtenez [Arg1] points de <RetaliateIconKeywords:comptoir>. Après avoir libéré [Arg2] fois l'exaltation en un tour, retirez [Arg3]% de comptoir permanent et recevez [Arg4]% du montant retiré en comptoir temporaire, temps de recharge de [Arg5] tours."
+    Text = "Au début du tour, obtenez [Arg1] points de comptoir. Après avoir libéré [Arg2] fois l'exaltation en un tour, retirez [Arg3]% de comptoir permanent et recevez [Arg4]% du montant retiré en comptoir temporaire, temps de recharge de [Arg5] tours."
   },
   RelicConfig_78666_Desc = {
-    Text = "Au début du tour, obtenez [Arg1] points de <RetaliateIconKeywords:comptoir>. Après avoir libéré [Arg2] fois l'exaltation en un tour, retirez [Arg3]% de comptoir permanent et recevez [Arg4]% du montant retiré en comptoir temporaire, temps de recharge de [Arg5] tours."
+    Text = "Au début du tour, obtenez [Arg1] points de comptoir. Après avoir libéré [Arg2] fois l'exaltation en un tour, retirez [Arg3]% de comptoir permanent et recevez [Arg4]% du montant retiré en comptoir temporaire, temps de recharge de [Arg5] tours."
   },
   RelicConfig_78666_Name = {
     Text = "<RedQuality:Cadavre du chemin>"
@@ -6082,7 +6136,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<OrangeQuality:«Anneau des profondeurs marines»>"
   },
   RelicConfig_83509_StoryDesc = {
-    Text = "Les dormeurs dans l'océan abyssal commencent à montrer l'autorité oubliée au monde."
+    Text = "«Il a changé l'histoire.»"
   },
   RelicConfig_83510_BattleDesc = {
     Text = "Au début de l'exploration, le plafond des créations augmente de +1, les réveilleurs du domaine « chair » obtiennent leurs « images dimensionnelles ». Pour chaque réveilleur du domaine « chair » présent dans l'équipe, le plafond des créations augmente de +1."
@@ -6142,22 +6196,22 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<OrangeQuality:Image dimensionnelle · Agrippa>"
   },
   RelicConfig_84113_BattleDesc = {
-    Text = "Au début du tour, Caraboo gagne [Arg1] Fureur. Les cartes «Bénédiction» de Caraboo offrent 1 option supplémentaire lors d'une <FaxianKeywords:découverte>. L'Exaltation de Caraboo inflige des charges de Corrosion égales aux dégâts infligés."
+    Text = "Au début du tour, Caraboo gagne [Arg1] Fureur. Les cartes <DerivativeCardKeywords_152:Bénédiction> de Caraboo offrent 1 option supplémentaire lors de la <FaxianKeywords:découverte>. Pour chaque instance de DGT infligée par l'Exaltation, inflige des charges de <Corrosion:Corrosion> égales aux DGT infligés une fois l'Exaltation terminée."
   },
   RelicConfig_84113_Desc = {
-    Text = "Au début du tour, Caraboo gagne [Arg1] Fureur. Les cartes «Bénédiction» de Caraboo offrent 1 option supplémentaire lors d'une <FaxianKeywords:découverte>. L'Exaltation de Caraboo inflige des charges de Corrosion égales aux dégâts infligés."
+    Text = "Au début du tour, Caraboo gagne [Arg1] Fureur. Les cartes <DerivativeCardKeywords_152:Bénédiction> de Caraboo offrent 1 option supplémentaire lors de la <FaxianKeywords:découverte>. Pour chaque instance de DGT infligée par l'Exaltation, inflige des charges de <Corrosion:Corrosion> égales aux DGT infligés une fois l'Exaltation terminée."
   },
   RelicConfig_84113_Name = {
     Text = "<OrangeQuality:Image Dimensionnelle : Caraboo>"
   },
   RelicConfig_84114_BattleDesc = {
-    Text = "Au début du tour, Pikeman gagne [Arg1] Aliemus. Chaque fois qu'une charge d'\"Inspiration\" est gagnée, réduisez aléatoirement l'épuisement arithmetic d'une carte de la main de 1 ce tour. Quand Pikeman épuise une \"Inspiration\", tous les Réveilleurs gagnent [Arg2] points d'Aliemus."
+    Text = "Au début du tour, Pickman obtient [Arg1] Aliemus. Pour chaque charge de «Créativité» obtenue, réduisez aléatoirement le Coût d'Arithmetica d'1 carte en main de 1 pour ce tour. Lorsque Pickman consomme «Créativité», tous les Corps éveillés obtiennent en plus [Arg2] Aliemus."
   },
   RelicConfig_84114_Desc = {
-    Text = "Au début du tour, Pikeman gagne [Arg1] Aliemus. Chaque fois qu'une charge d'\"Inspiration\" est gagnée, réduisez aléatoirement l'épuisement arithmetic d'une carte de la main de 1 ce tour. Quand Pikeman épuise une \"Inspiration\", tous les Réveilleurs gagnent [Arg2] points d'Aliemus."
+    Text = "Au début du tour, Pickman obtient [Arg1] Aliemus. Pour chaque charge de «Créativité» obtenue, réduisez aléatoirement le Coût d'Arithmetica d'1 carte en main de 1 pour ce tour. Lorsque Pickman consomme «Créativité», tous les Corps éveillés obtiennent en plus [Arg2] Aliemus."
   },
   RelicConfig_84114_Name = {
-    Text = "<OrangeQuality:Dimension Image·Pickman>"
+    Text = "<OrangeQuality:Image Dimensionnelle : Pickman>"
   },
   RelicConfig_84116_BattleDesc = {
     Text = "Au début du tour, Erica obtient [Arg1] points de folie. Lorsque Erica joue [Arg2] cartes de commandement en 1 tour, elle obtient 2 points d'arithmétique et fait bénéficier « Explosion électromagnétique » d'un bonus supplémentaire de puissance et de vigilance pendant cette bataille."
@@ -6169,31 +6223,22 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<OrangeQuality:Image dimensionnelle · Érika>"
   },
   RelicConfig_84117_BattleDesc = {
-    Text = "Au début du round, Murphy : fauxné obtient [Arg1] de folie. \"Spiral Waltz\" s'active 3 fois tous les 3 relâchements."
+    Text = "Au début du tour, Murphy : Égarée obtient [Arg1] points de Fureur. «Danse Circulaire de Luo Yan» prend effet 3 fois toutes les 3 utilisations."
   },
   RelicConfig_84117_Desc = {
-    Text = "Au début du round, Murphy : fauxné obtient [Arg1] de folie. \"Spiral Waltz\" s'active 3 fois tous les 3 relâchements."
+    Text = "Au début du tour, Murphy : Égarée obtient [Arg1] points de Fureur. «Danse Circulaire de Luo Yan» prend effet 3 fois toutes les 3 utilisations."
   },
   RelicConfig_84117_Name = {
-    Text = "<OrangeQuality:image dimensionnelle: murphy: faux-né>"
+    Text = "<OrangeQuality:Image Dimensionnelle : Murphy : Égarée>"
   },
   RelicConfig_84118_BattleDesc = {
-    Text = "Au début du tour, Casiah reçoit [Arg1] points de folie. Pour chaque carte piochée, Casiah gagne [Arg2] points de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent [Arg3] points de <PowerIconKeywords:puissance>."
+    Text = "Au début du tour, Casiah reçoit [Arg1] points de folie. Pour chaque carte piochée, Casiah gagne [Arg2] points de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent [Arg3] points de puissance."
   },
   RelicConfig_84118_Desc = {
-    Text = "Au début du tour, Casiah reçoit [Arg1] points de folie. Pour chaque carte piochée, Casiah gagne [Arg2] points de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent [Arg3] points de <PowerIconKeywords:puissance>."
+    Text = "Au début du tour, Casiah reçoit [Arg1] points de folie. Pour chaque carte piochée, Casiah gagne [Arg2] points de folie. Lorsque Casiah libère l'exaltation, tous les ennemis perdent [Arg3] points de puissance."
   },
   RelicConfig_84118_Name = {
     Text = "<OrangeQuality:Image dimensionnelle · Cassia>"
-  },
-  RelicConfig_84119_BattleDesc = {
-    Text = "Au début du tour, Murphy obtient [Arg1] points de folie. L'« attaque » et la « défense » de Murphy peuvent convertir [Arg2] % du « sacrifice » en dégâts de tentacule temporaires, mais cet effet ne peut se déclencher qu'une seule fois par tour."
-  },
-  RelicConfig_84119_Desc = {
-    Text = "Au début du tour, Murphy obtient [Arg1] points de folie. L'« attaque » et la « défense » de Murphy peuvent convertir [Arg2] % du « sacrifice » en dégâts de tentacule temporaires, mais cet effet ne peut se déclencher qu'une seule fois par tour."
-  },
-  RelicConfig_84119_Name = {
-    Text = "<OrangeQuality:Image dimensionnelle · Murphy>"
   },
   RelicConfig_84121_BattleDesc = {
     Text = "Au début du tour, Arachne reçoit [Arg1] Aliemus. « Attaque » et « Défense » déclenchent immédiatement la Chasse : « Pelote Éternelle » une fois, chacune prenant effet au maximum une fois par tour."
@@ -6214,13 +6259,13 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<OrangeQuality:Image dimensionnelle · Turu>"
   },
   RelicConfig_84123_BattleDesc = {
-    Text = "Au début du tour, Pollux gagne [Arg1] aliemus. Au début de la bataille, gagnez 1 \"Cœur Sacré\", le \"Cœur Sacré\" rendra tous les ennemis vulnérables lors de la 3ème consommation, et infligera 2 fois les dégâts."
+    Text = "Au début du tour, Pollux gagne [Arg1] Aliemus. Au début de la bataille, obtenez 1 « Cœur sacré ». Lorsqu'il est épuisé à sa 3e utilisation, « Cœur sacré » inflige Vulnérable à tous les ennemis et inflige des Dommages deux fois."
   },
   RelicConfig_84123_Desc = {
-    Text = "Au début du tour, Pollux gagne [Arg1] aliemus. Au début de la bataille, gagnez 1 \"Cœur Sacré\", le \"Cœur Sacré\" rendra tous les ennemis vulnérables lors de la 3ème consommation, et infligera 2 fois les dégâts."
+    Text = "Au début du tour, Pollux gagne [Arg1] Aliemus. Au début de la bataille, obtenez 1 « Cœur sacré ». Lorsqu'il est épuisé à sa 3e utilisation, « Cœur sacré » inflige Vulnérable à tous les ennemis et inflige des Dommages deux fois."
   },
   RelicConfig_84123_Name = {
-    Text = "<OrangeQuality:Image Dimensionnelle·Pollux>"
+    Text = "<OrangeQuality:Image Dimensionnelle : Pollux>"
   },
   RelicConfig_84124_BattleDesc = {
     Text = "Au début du tour, Hameln reçoit [Arg1] points d'aliemus. La consommation en arithmétique de « Prélude de l'âme » est réduite de [Arg2], et le nombre de dégâts de base est augmenté de [Arg3]."
@@ -6238,7 +6283,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début du tour, Kadigula reçoit [Arg1] points de Fureur. Après avoir accumulé 10 charges de «Flamme vivante», piochez immédiatement 1 Carte d'instruction de Kadigula et accordez-lui 3 charges de «Flamme vivante». Cet effet n'accumulera plus de charges pour le reste de ce tour."
   },
   RelicConfig_84125_Name = {
-    Text = "<OrangeQuality:Image Dimensionnelle·Katie Gula>"
+    Text = "<OrangeQuality:Image Dimensionnelle : Kadigula>"
   },
   RelicConfig_84126_BattleDesc = {
     Text = "Au début du tour, Castor obtient [Arg1] points de folie. Au début de la bataille, placez 2 cartes « plume noire » dans la main. Après avoir joué une « plume noire » pour la première fois chaque tour, obtenez [Arg2] points de force temporaire."
@@ -6280,10 +6325,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Préparation de sang corrompu hyperspatial"
   },
   RelicConfig_89646_BattleDesc = {
-    Text = "Obtenez 250 Flamboiement de clé au début du tour.\nAprès avoir utilisé Rouse de Flamboiement de clé, placez 1 <DerivativeCardKeywords_129:\"Lueur de clé d'argent\"> dans votre main.\nDécouvrez 1 carte de soutien d'éveilleur au début du tour."
+    Text = "Au début du tour, obtenez 250 Fragments de clé.\nAprès avoir utilisé l'Éveil des Fragments de clé, ajoutez 1 <DerivativeCardKeywords_129:« Lueur de la clé d'argent »> à votre main.\nAu début du tour, effectuez une Découverte d'1 carte d'Assistance au combat de Corps éveillé."
   },
   RelicConfig_89646_Desc = {
-    Text = "Obtenez 250 Flamboiement de clé au début du tour.\nAprès avoir utilisé Rouse de Flamboiement de clé, placez 1 <DerivativeCardKeywords_129:\"Lueur de clé d'argent\"> dans votre main.\nDécouvrez 1 carte de soutien d'éveilleur au début du tour."
+    Text = "Au début du tour, obtenez 250 Fragments de clé.\nAprès avoir utilisé l'Éveil des Fragments de clé, ajoutez 1 <DerivativeCardKeywords_129:« Lueur de la clé d'argent »> à votre main.\nAu début du tour, effectuez une Découverte d'1 carte d'Assistance au combat de Corps éveillé."
   },
   RelicConfig_89646_Name = {
     Text = "<Yellow:Raffinement de potion>"
@@ -6317,37 +6362,37 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "L'encouragement à la naissance du Fils pâle. \n Attention, ils arrivent bientôt."
   },
   RelicConfig_94695_BattleDesc = {
-    Text = "Après qu'un Réveilleur soit tué, les autres alliés gagnent [Arg1] <StrongEffectKeywords: Fort Effet>, cet effet ne peut être déclenché qu'une fois pour chaque Réveilleur."
+    Text = "Lorsqu'un Éveilleur est éliminé, les autres alliés obtiennent [Arg1] <StrongEffectKeywords:Amplification>. Cet effet ne peut être déclenché qu'une seule fois par Éveilleur."
   },
   RelicConfig_94695_Desc = {
-    Text = "Après qu'un Réveilleur soit tué, les autres alliés gagnent [Arg1] <StrongEffectKeywords: Fort Effet>, cet effet ne peut être déclenché qu'une fois pour chaque Réveilleur."
+    Text = "Lorsqu'un Éveilleur est éliminé, les autres alliés obtiennent [Arg1] <StrongEffectKeywords:Amplification>. Cet effet ne peut être déclenché qu'une seule fois par Éveilleur."
   },
   RelicConfig_94695_Name = {
     Text = "<OrangeQuality:Cendres de l'étoile noire>"
   },
   RelicConfig_94696_BattleDesc = {
-    Text = "Après le début de la bataille, placez [Arg1] <PVPDerivativeCardKeywords_21:Étreinte glaçante> dans votre main."
+    Text = "Après le début de la bataille, placez [Arg1] <PVPDerivativeCardKeywords_21:Étreinte Corrosive> dans votre main."
   },
   RelicConfig_94696_Desc = {
-    Text = "Après le début de la bataille, placez [Arg1] <PVPDerivativeCardKeywords_21:Étreinte glaçante> dans votre main."
+    Text = "Après le début de la bataille, placez [Arg1] <PVPDerivativeCardKeywords_21:Étreinte Corrosive> dans votre main."
   },
   RelicConfig_94696_Name = {
     Text = "<OrangeQuality:Injecteur actif>"
   },
   RelicConfig_94697_BattleDesc = {
-    Text = "À la fin du tour, défaussez toute la main et piochez le nombre correspondant de cartes."
+    Text = "À la fin du tour, défaussez toute votre main et piochez un nombre égal de cartes."
   },
   RelicConfig_94697_Desc = {
-    Text = "À la fin du tour, défaussez toute la main et piochez le nombre correspondant de cartes."
+    Text = "À la fin du tour, défaussez toute votre main et piochez un nombre égal de cartes."
   },
   RelicConfig_94697_Name = {
     Text = "<OrangeQuality:Carillon envoûtant>"
   },
   RelicConfig_94698_BattleDesc = {
-    Text = "Après le début de la bataille, placez [Arg1] <PVPDerivativeCardKeywords_22:Frappez Dernier, Frappez Mieux> et <PVPDerivativeCardKeywords_23:Voix dans Votre Tête> dans la pile de pioche."
+    Text = "Après le début de la bataille, placez [Arg1] <PVPDerivativeCardKeywords_22:Contre-attaque> et <PVPDerivativeCardKeywords_23:Des voix dans votre tête> dans la Pioche."
   },
   RelicConfig_94698_Desc = {
-    Text = "Après le début de la bataille, placez [Arg1] <PVPDerivativeCardKeywords_22:Frappez Dernier, Frappez Mieux> et <PVPDerivativeCardKeywords_23:Voix dans Votre Tête> dans la pile de pioche."
+    Text = "Après le début de la bataille, placez [Arg1] <PVPDerivativeCardKeywords_22:Contre-attaque> et <PVPDerivativeCardKeywords_23:Des voix dans votre tête> dans la Pioche."
   },
   RelicConfig_94698_Name = {
     Text = "<OrangeQuality:Artefact d'Alfonso>"
@@ -6365,19 +6410,19 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "«La Lune Sanglante s'élève, et tous les cadavres doivent lever leur verre pour boire ensemble.»"
   },
   RelicConfig_95976_BattleDesc = {
-    Text = "Au début du tour, Dullayan gagne [Arg1] points d'aliemus et [Arg2] points de <PowerIconKeywords:pouvoir>. Lorsque Dullayan consomme des « débris », il obtient 20 % de pouvoir permanent sous forme de pouvoir temporaire."
+    Text = "Au début du tour, Dullayan gagne [Arg1] points d'aliemus et [Arg2] points de pouvoir. Lorsque Dullayan consomme des « débris », il obtient 20 % de pouvoir permanent sous forme de pouvoir temporaire."
   },
   RelicConfig_95976_Desc = {
-    Text = "Au début du tour, Dullayan gagne [Arg1] points d'aliemus et [Arg2] points de <PowerIconKeywords:pouvoir>. Lorsque Dullayan consomme des « débris », il obtient 20 % de pouvoir permanent sous forme de pouvoir temporaire."
+    Text = "Au début du tour, Dullayan gagne [Arg1] points d'aliemus et [Arg2] points de pouvoir. Lorsque Dullayan consomme des « débris », il obtient 20 % de pouvoir permanent sous forme de pouvoir temporaire."
   },
   RelicConfig_95976_Name = {
     Text = "<OrangeQuality:Image dimensionnelle · Dulséane>"
   },
   RelicConfig_96652_BattleDesc = {
-    Text = "Au début du tour, accordez à 1 Carte de commandement en main l'effet \"<BurningKeywords2:Brûlure>\" et accumulez 1 couche de \"<Heat:Flamme sombre>\". Une fois que \"<Heat:Flamme sombre>\" atteint 3 couches, placez une carte de \"<Overload:Brasier infini>\" dans votre main."
+    Text = "Au début du tour, appliquez <BurningKeywords2:Brûler> à 1 Carte d'instruction en main et gagnez 1 charge de <Heat:Flamme Obscure>. Lorsque <Heat:Flamme Obscure> atteint 3 charges, ajoutez 1 <Overload:Flamme infinie> à votre main."
   },
   RelicConfig_96652_Desc = {
-    Text = "Au début du tour, accordez à 1 Carte de commandement en main l'effet \"<BurningKeywords2:Brûlure>\" et accumulez 1 couche de \"<Heat:Flamme sombre>\". Une fois que \"<Heat:Flamme sombre>\" atteint 3 couches, placez une carte de \"<Overload:Brasier infini>\" dans votre main."
+    Text = "Au début du tour, appliquez <BurningKeywords2:Brûler> à 1 Carte d'instruction en main et gagnez 1 charge de <Heat:Flamme Obscure>. Lorsque <Heat:Flamme Obscure> atteint 3 charges, ajoutez 1 <Overload:Flamme infinie> à votre main."
   },
   RelicConfig_96652_Name = {
     Text = "Flamme Obscure"
@@ -6434,10 +6479,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Aujourd'hui, nous oublierons la peur, oublierons la douleur, et ne profiterons que de la fête."
   },
   RelicConfig_98274_BattleDesc = {
-    Text = "Limite de cartes en main +1, obtenez « <DerivativeCardKeywords_116:Palette> » au début du combat. \nAu début du tour, obtenez 1 « <PrimaryColor:Bleu> » et appliquez au hasard « <ColorInkKeywords:Peindre> » à 2 Cartes d'instruction. Après avoir joué une carte « <ColorInkKeywords:Peindre> », obtenez successivement 1 « <PrimaryColor:Bleu> ». \nLes « <PrimaryColor:Bleu> » joués seront enregistrés sur la « <DerivativeCardKeywords_116:Palette> ». Si la « <DerivativeCardKeywords_116:Palette> » contient 2 « <PrimaryColor:Bleu> » différents, un effet d'amélioration continue sera appliqué. \nSi la « <DerivativeCardKeywords_116:Palette> » contient 3 « <PrimaryColor:Bleu> » différents, faites immédiatement perdre 5 % de la vie maximale à tous les ennemis, puis videz la « <DerivativeCardKeywords_116:Palette> »."
+    Text = "Limite de cartes en main +1, obtenez « <DerivativeCardKeywords_116:Palette> » au début du combat. \nAu début du tour, obtenez 1 « <PrimaryColor:Bleu> » et appliquez au hasard « <ColorInkKeywords:Peindre> » à 2 Cartes d'instruction. Après avoir joué une carte « <ColorInkKeywords:Peindre> », obtenez successivement 1 « <PrimaryColor:Bleu> ». \nLes « <PrimaryColor:Bleu> » joués seront enregistrés sur la « <DerivativeCardKeywords_116:Palette> ». Si la « <DerivativeCardKeywords_116:Palette> » contient 2 « <PrimaryColor:Bleu> » différents, un effet d'amélioration continue sera appliqué. \nSi la Palette contient 3 « <PrimaryColor:Bleu> » différents, faites immédiatement perdre 5 % de la vie maximale à tous les ennemis, puis videz la « <DerivativeCardKeywords_116:Palette> »."
   },
   RelicConfig_98274_Desc = {
-    Text = "Limite de cartes en main +1, obtenez « <DerivativeCardKeywords_116:Palette> » au début du combat. \nAu début du tour, obtenez 1 « <PrimaryColor:Bleu> » et appliquez au hasard « <ColorInkKeywords:Peindre> » à 2 Cartes d'instruction. Après avoir joué une carte « <ColorInkKeywords:Peindre> », obtenez successivement 1 « <PrimaryColor:Bleu> ». \nLes « <PrimaryColor:Bleu> » joués seront enregistrés sur la « <DerivativeCardKeywords_116:Palette> ». Si la « <DerivativeCardKeywords_116:Palette> » contient 2 « <PrimaryColor:Bleu> » différents, un effet d'amélioration continue sera appliqué. \nSi la « <DerivativeCardKeywords_116:Palette> » contient 3 « <PrimaryColor:Bleu> » différents, faites immédiatement perdre 5 % de la vie maximale à tous les ennemis, puis videz la « <DerivativeCardKeywords_116:Palette> »."
+    Text = "Limite de cartes en main +1, obtenez « <DerivativeCardKeywords_116:Palette> » au début du combat. \nAu début du tour, obtenez 1 « <PrimaryColor:Bleu> » et appliquez au hasard « <ColorInkKeywords:Peindre> » à 2 Cartes d'instruction. Après avoir joué une carte « <ColorInkKeywords:Peindre> », obtenez successivement 1 « <PrimaryColor:Bleu> ». \nLes « <PrimaryColor:Bleu> » joués seront enregistrés sur la « <DerivativeCardKeywords_116:Palette> ». Si la « <DerivativeCardKeywords_116:Palette> » contient 2 « <PrimaryColor:Bleu> » différents, un effet d'amélioration continue sera appliqué. \nSi la Palette contient 3 « <PrimaryColor:Bleu> » différents, faites immédiatement perdre 5 % de la vie maximale à tous les ennemis, puis videz la « <DerivativeCardKeywords_116:Palette> »."
   },
   RelicConfig_98274_Name = {
     Text = "Palette d'anomalies"
@@ -6485,7 +6530,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début du combat, infligez [Arg1] couches de faiblesse et de vulnérabilité à tous les ennemis. Cet effet est également déclenché après « l'anéantissement », mais avec un temps de recharge de 3 tours."
   },
   RelicConfig_98370_Desc = {
-    Text = "Au début de la bataille, infligez [Arg1] couches de faiblesse et de vulnérabilité à tous les ennemis. Cet effet est également déclenché après « Annihilation », mais avec un temps de recharge de 3 tours."
+    Text = "Au début de la bataille, infligez [Arg1] couches de <WeaknessIconKeywords:faiblesse> et de <VulnerabilityIconKeywords:vulnérabilité> à tous les ennemis. Cet effet est également déclenché après « Annihilation », mais avec un temps de recharge de 3 tours."
   },
   RelicConfig_98370_Name = {
     Text = "<WhiteQuality:Déflecteur spatial>"
@@ -6506,10 +6551,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Ne symbolise plus la justice"
   },
   RelicConfig_98372_BattleDesc = {
-    Text = "À la fin du tour, si la clé d'éclat est pleine, consommez [Arg1] clé d'éclat pour placer une <DerivativeCardKeywords_129:\"Lueur de clé d'argent\"> dans votre main."
+    Text = "À la fin du tour, si l'énergie de la clé d'argent est pleine, consommez [Arg1] points de fragment de clé pour ajouter une carte <DerivativeCardKeywords_129:« Lueur de la clé d'argent »> à votre main."
   },
   RelicConfig_98372_Desc = {
-    Text = "À la fin du tour, si la clé d'éclat est pleine, consommez [Arg1] clé d'éclat pour placer une <DerivativeCardKeywords_129:\"Lueur de clé d'argent\"> dans votre main."
+    Text = "À la fin du tour, si l'énergie de la clé d'argent est pleine, consommez [Arg1] points de fragment de clé pour ajouter une carte <DerivativeCardKeywords_129:« Lueur de la clé d'argent »> à votre main."
   },
   RelicConfig_98372_Name = {
     Text = "<WhiteQuality:Dans la lumière du crépuscule>"
@@ -6533,7 +6578,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "La première fois que vous utilisez une « Clé » à chaque tour, appliquez [Arg1] couches de poison à tous les ennemis et obtenez [Arg2] couches de contre-attaque."
   },
   RelicConfig_98374_Desc = {
-    Text = "La première fois que vous utilisez une « clé » à chaque tour, appliquez [Arg1] couches de poison à tous les ennemis et obtenez [Arg2] couches de contre-attaque."
+    Text = "La première fois que vous utilisez une « clé » à chaque tour, appliquez [Arg1] couches de <IntoxicationIconKeywords:poison> à tous les ennemis et obtenez [Arg2] couches de <RetaliateIconKeywords:contre-attaque>."
   },
   RelicConfig_98374_Name = {
     Text = "<OrangeQuality:Lanterne à souhaits du prophète+>"
@@ -6542,10 +6587,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Répondre à ton souhait"
   },
   RelicConfig_98375_BattleDesc = {
-    Text = "À la fin du tour, si la clé de flamme est pleine, consommez [Arg1] clé de flamme pour ajouter une carte <DerivativeCardKeywords_67:\"Aube de la clé d'argent\"> à votre main."
+    Text = "À la fin du tour, si le fragment de clé est plein, consommez [Arg1] points de fragment de clé pour ajouter une carte <DerivativeCardKeywords_67:« Clarté de la Clé d'Argent »> à votre main."
   },
   RelicConfig_98375_Desc = {
-    Text = "À la fin du tour, si la clé de flamme est pleine, consommez [Arg1] clé de flamme pour ajouter une carte <DerivativeCardKeywords_67:\"Aube de la clé d'argent\"> à votre main."
+    Text = "À la fin du tour, si le fragment de clé est plein, consommez [Arg1] points de fragment de clé pour ajouter une carte <DerivativeCardKeywords_67:« Clarté de la Clé d'Argent »> à votre main."
   },
   RelicConfig_98375_Name = {
     Text = "<OrangeQuality:Dans la lumière du crépuscule+>"
@@ -6575,13 +6620,13 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<WhiteQuality:Prisme>"
   },
   RelicConfig_98377_StoryDesc = {
-    Text = "\"La lumière est composée de sept couleurs.\""
+    Text = "«La lumière est composée de sept couleurs.»"
   },
   RelicConfig_98378_BattleDesc = {
-    Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Après avoir subi des dégâts, obtenez [Arg2] points de <RetaliateIconKeywords:comptoir>, avec un maximum de 3 déclenchements par tour."
+    Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Après avoir subi des dégâts, obtenez [Arg2] points de comptoir, avec un maximum de 3 déclenchements par tour."
   },
   RelicConfig_98378_Desc = {
-    Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Après avoir subi des dégâts, obtenez [Arg2] comptoir, avec un maximum de 3 déclenchements par tour."
+    Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Après avoir subi des dégâts, obtenez [Arg2] <RetaliateIconKeywords:comptoir>, avec un maximum de 3 déclenchements par tour."
   },
   RelicConfig_98378_Name = {
     Text = "<OrangeQuality:Sortie de secours+>"
@@ -6624,10 +6669,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Fleurir dans les ténèbres"
   },
   RelicConfig_98382_BattleDesc = {
-    Text = "After the battle starts, gain [Arg1] <ProficientInRealmsIconKeywords:maîtrise des royaumes>. At the start of odd turns, draw [Arg2] cards, at the start of even turns, gain [Arg2] points of arithmetica."
+    Text = "Après le début de la bataille, obtenez [Arg1] <ProficientInRealmsIconKeywords:maîtrise des domaines>. Au début du tour impair, piochez [Arg2] cartes, et au début du tour pair, obtenez [Arg2] points d'arithmetica."
   },
   RelicConfig_98382_Desc = {
-    Text = "After the battle starts, gain [Arg1] <ProficientInRealmsIconKeywords:maîtrise des royaumes>. At the start of odd turns, draw [Arg2] cards, at the start of even turns, gain [Arg2] points of arithmetica."
+    Text = "Après le début de la bataille, obtenez [Arg1] <ProficientInRealmsIconKeywords:maîtrise des domaines>. Au début du tour impair, piochez [Arg2] cartes, et au début du tour pair, obtenez [Arg2] points d'arithmetica."
   },
   RelicConfig_98382_Name = {
     Text = "<OrangeQuality:Roue du Soleil et de la Lune+>"
@@ -6663,7 +6708,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "La première fois que vous utilisez une « clé » à chaque tour, appliquez [Arg1] couches de poison à tous les ennemis et obtenez [Arg2] couches de contre-attaque."
   },
   RelicConfig_98385_Desc = {
-    Text = "La première fois que vous utilisez une « clé » à chaque tour, appliquez [Arg1] couches de poison à tous les ennemis et obtenez [Arg2] couches de contre-attaque."
+    Text = "La première fois que vous utilisez une « clé » à chaque tour, appliquez [Arg1] couches de <IntoxicationIconKeywords:poison> à tous les ennemis et obtenez [Arg2] couches de <RetaliateIconKeywords:contre-attaque>."
   },
   RelicConfig_98385_Name = {
     Text = "<WhiteQuality:Lanterne à souhaits du prophète>"
@@ -6672,10 +6717,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Répondre à ton souhait"
   },
   RelicConfig_98386_BattleDesc = {
-    Text = "Au début du tour, si la vie est en dessous de 50%, augmentez temporairement les dégâts forts de [Arg1]%. Si la vie est en dessous de 25%, piochez [Arg2] cartes supplémentaires et gagnez [Arg2] Arithmetica."
+    Text = "Au début du tour, si la vie est inférieure à 50 %, amplification de dégâts temporaire +[Arg1] %, si la vie est inférieure à 25 %, piochez [Arg2] cartes supplémentaires et obtenez [Arg2] points d'arithmetica."
   },
   RelicConfig_98386_Desc = {
-    Text = "Au début du tour, si la vie est en dessous de 50%, augmentez temporairement les dégâts forts de [Arg1]%. Si la vie est en dessous de 25%, piochez [Arg2] cartes supplémentaires et gagnez [Arg2] Arithmetica."
+    Text = "Au début du tour, si la vie est inférieure à 50 %, amplification de dégâts temporaire +[Arg1] %, si la vie est inférieure à 25 %, piochez [Arg2] cartes supplémentaires et obtenez [Arg2] points d'arithmetica."
   },
   RelicConfig_98386_Name = {
     Text = "<WhiteQuality:trousse de médecin>"
@@ -6687,7 +6732,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début du combat, infligez [Arg1] couches de faiblesse et de vulnérabilité à tous les ennemis. Cet effet est également déclenché après « Annihilation », mais avec un temps de recharge de 3 tours."
   },
   RelicConfig_98387_Desc = {
-    Text = "Au début du combat, infligez [Arg1] couches de faiblesse et de vulnérabilité à tous les ennemis. Cet effet est également déclenché après « l'anéantissement », mais avec un temps de recharge de 3 tours."
+    Text = "Au début du combat, infligez [Arg1] couches de <WeaknessIconKeywords:faiblesse> et de <VulnerabilityIconKeywords:vulnérabilité> à tous les ennemis. Cet effet est également déclenché après « l'anéantissement », mais avec un temps de recharge de 3 tours."
   },
   RelicConfig_98387_Name = {
     Text = "<OrangeQuality:Déflecteur spatial+>"
@@ -6706,10 +6751,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
   },
   RelicConfig_98388_StoryDesc = {Text = "Offrande"},
   RelicConfig_98389_BattleDesc = {
-    Text = "After the battle starts, gain [Arg1] <ProficientInRealmsIconKeywords:maîtrise des royaumes>. At the start of odd turns, draw [Arg2] cards, at the start of even turns, gain [Arg2] points of arithmetica."
+    Text = "Après le début de la bataille, obtenez [Arg1] <ProficientInRealmsIconKeywords:maîtrise des domaines>. Au début du tour impair, piochez [Arg2] cartes, et au début du tour pair, obtenez [Arg2] points d'arithmetica."
   },
   RelicConfig_98389_Desc = {
-    Text = "After the battle starts, gain [Arg1] <ProficientInRealmsIconKeywords:maîtrise des royaumes>. At the start of odd turns, draw [Arg2] cards, at the start of even turns, gain [Arg2] points of arithmetica."
+    Text = "Après le début de la bataille, obtenez [Arg1] <ProficientInRealmsIconKeywords:maîtrise des domaines>. Au début du tour impair, piochez [Arg2] cartes, et au début du tour pair, obtenez [Arg2] points d'arithmetica."
   },
   RelicConfig_98389_Name = {
     Text = "<WhiteQuality:Roue du Soleil et de la Lune>"
@@ -6721,7 +6766,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Chaque fois que vous piochez ou défaussez une carte, obtenez [Arg1] points de force temporaire, maximum 15 fois par tour."
   },
   RelicConfig_98390_Desc = {
-    Text = "Chaque fois que vous piochez ou défaussez une carte, obtenez [Arg1] points de force temporaire, maximum 15 fois par tour."
+    Text = "Chaque fois que vous piochez ou défaussez une carte, obtenez [Arg1] points de <PowerIconKeywords:force> temporaire, maximum 15 fois par tour."
   },
   RelicConfig_98390_Name = {
     Text = "<WhiteQuality:Prélude silencieux>"
@@ -6754,10 +6799,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = ": Médicament de composition inconnue.\nOn dit que le célèbre violoniste Éric l'apprécie beaucoup"
   },
   RelicConfig_98393_BattleDesc = {
-    Text = "Tous les réveilleurs obtiennent [Arg1] points de s-énergie la première fois qu'ils jouent une « carte de commandement » chaque tour."
+    Text = "Tous les Éveilleurs génèrent [Arg1] Fragment de clé avec leur première « Carte d'instruction » à chaque tour."
   },
   RelicConfig_98393_Desc = {
-    Text = "Tous les réveilleurs obtiennent [Arg1] points de s-énergie lorsqu'ils utilisent une « carte de commande » pour la première fois chaque tour."
+    Text = "Tous les Éveilleurs génèrent [Arg1] Fragment de clé avec leur première « Carte d'instruction » à chaque tour."
   },
   RelicConfig_98393_Name = {
     Text = "<WhiteQuality:Langue acérée>"
@@ -6766,10 +6811,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Les bavards ne sont pas seulement des marchands, mais aussi des croyants dévots"
   },
   RelicConfig_98394_BattleDesc = {
-    Text = "La première fois que vous utilisez une « clé » chaque tour, récupérez [Arg1]% de l'énergie en s-énergie dépensée."
+    Text = "Le premier « Décret Clé » de chaque tour rembourse [Arg1] % des Fragments de clé consommés."
   },
   RelicConfig_98394_Desc = {
-    Text = "La première fois que vous utilisez une « clé » à chaque tour, vous récupérez [Arg1]% de l'énergie en s-énergie dépensée."
+    Text = "Le premier « Décret Clé » de chaque tour rembourse [Arg1] % des Fragments de clé consommés."
   },
   RelicConfig_98394_Name = {
     Text = "<WhiteQuality:Pied de lapin>"
@@ -6781,7 +6826,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début de la bataille, obtenez [Arg1]% d'amplification des dégâts. Après avoir infligé des dégâts actifs, appliquez [Arg2] couches de poison à tous les ennemis, avec un maximum de 5 déclenchements par tour."
   },
   RelicConfig_98395_Desc = {
-    Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Après avoir infligé des dégâts actifs, appliquez [Arg2] couches de poison à tous les ennemis, avec un maximum de 5 déclenchements par tour."
+    Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Après avoir infligé des dégâts actifs, appliquez [Arg2] couches de <IntoxicationIconKeywords:poison> à tous les ennemis, avec un maximum de 5 déclenchements par tour."
   },
   RelicConfig_98395_Name = {
     Text = "<OrangeQuality:Bâton du prêtre+>"
@@ -6814,10 +6859,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "L'une des inventions les plus maléfiques de l'humanité"
   },
   RelicConfig_98398_BattleDesc = {
-    Text = "Au début de la bataille, fait que tous les ennemis perdent temporairement [Arg1] points de force. Utiliser « Fournaise cramoisie » déclenche également cet effet, mais avec un temps de recharge de 3 tours."
+    Text = "Au début de la bataille, fait que tous les ennemis perdent temporairement [Arg1] points de <ExhaustionIconKeywords:force>. Utiliser « Fournaise cramoisie » déclenche également cet effet, mais avec un temps de recharge de 3 tours."
   },
   RelicConfig_98398_Desc = {
-    Text = "Au début de la bataille, fait que tous les ennemis perdent temporairement [Arg1] points de force. Utiliser « Fournaise cramoisie » déclenche également cet effet, mais avec un temps de recharge de 3 tours."
+    Text = "Au début de la bataille, fait que tous les ennemis perdent temporairement [Arg1] points de <ExhaustionIconKeywords:force>. Utiliser « Fournaise cramoisie » déclenche également cet effet, mais avec un temps de recharge de 3 tours."
   },
   RelicConfig_98398_Name = {
     Text = "<OrangeQuality:Main leste+>"
@@ -6841,7 +6886,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Chaque fois que vous piochez ou défaussez une carte, obtenez [Arg1] point de force temporaire, maximum 15 fois par tour."
   },
   RelicConfig_98400_Desc = {
-    Text = "Chaque fois que vous piochez ou défaussez une carte, obtenez [Arg1] point de force temporaire, maximum 15 fois par tour."
+    Text = "Chaque fois que vous piochez ou défaussez une carte, obtenez [Arg1] point de <PowerIconKeywords:force> temporaire, maximum 15 fois par tour."
   },
   RelicConfig_98400_Name = {
     Text = "<OrangeQuality:Prélude silencieux+>"
@@ -6853,7 +6898,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Après votre première riposte du tour, gagnez [Arg2] points d'arithmétique."
   },
   RelicConfig_98401_Desc = {
-    Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Lors du premier contre-coup de chaque tour, gagnez [Arg2] arithmetica."
+    Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Lors du premier <RetaliateIconKeywords:contre-coup> de chaque tour, gagnez [Arg2] arithmetica."
   },
   RelicConfig_98401_Name = {
     Text = "<OrangeQuality:Putney Morning Post+>"
@@ -6877,7 +6922,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début de la bataille, obtenez [Arg1] point de force. Pour chaque carte « consommable » jouée, obtenez [Arg2] point de force temporaire, déclenchable jusqu'à 10 fois par tour."
   },
   RelicConfig_98403_Desc = {
-    Text = "Au début de la bataille, obtenez [Arg1] point de force. Pour chaque carte « consommable » jouée, obtenez [Arg2] point de force temporaire, déclenchable jusqu'à 10 fois par tour."
+    Text = "Au début de la bataille, obtenez [Arg1] <PowerIconKeywords:force>. Pour chaque carte « consommable » jouée, obtenez [Arg2] point de <PowerIconKeywords:force temporaire>, déclenchable jusqu'à 10 fois par tour."
   },
   RelicConfig_98403_Name = {
     Text = "<OrangeQuality:Petite boîte à musique+>"
@@ -6898,10 +6943,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Préservez la beauté éphémère pour toujours"
   },
   RelicConfig_98405_BattleDesc = {
-    Text = "Tous les réveilleurs obtiennent [Arg1] points de s-énergie lorsqu'ils utilisent une « carte de commandement » pour la première fois chaque tour."
+    Text = "Tous les Éveilleurs génèrent [Arg1] Fragment de clé avec leur première « Carte d'instruction » à chaque tour."
   },
   RelicConfig_98405_Desc = {
-    Text = "Tous les réveilleurs obtiennent [Arg1] points de s-énergie lors de la première utilisation d'une « carte de commande » chaque tour."
+    Text = "Tous les Éveilleurs génèrent [Arg1] Fragment de clé avec leur première « Carte d'instruction » à chaque tour."
   },
   RelicConfig_98405_Name = {
     Text = "<OrangeQuality:Langue acérée+>"
@@ -6922,10 +6967,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Le menuisier a fabriqué une marionnette vivante pour sa femme, qui remplacera leur fils et dormira dans son ventre"
   },
   RelicConfig_98407_BattleDesc = {
-    Text = "La première fois que vous utilisez une « clé » à chaque tour, récupérez [Arg1]% de l'énergie en s-énergie dépensée."
+    Text = "Le premier « Décret Clé » de chaque tour rembourse [Arg1] % des Fragments de clé consommés."
   },
   RelicConfig_98407_Desc = {
-    Text = "La première « clé » utilisée à chaque tour rembourse [Arg1]% de l'énergie en argent dépensée."
+    Text = "Le premier « Décret Clé » de chaque tour rembourse [Arg1] % des Fragments de clé consommés."
   },
   RelicConfig_98407_Name = {
     Text = "<OrangeQuality:Pied de lapin+>"
@@ -6946,10 +6991,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Profitez-en, mais ne le mangez pas"
   },
   RelicConfig_98409_BattleDesc = {
-    Text = "Au début de la bataille, fait que tous les ennemis perdent temporairement [Arg1] points de force. Utiliser « Fournaise cramoisie » déclenche également cet effet, mais avec un temps de recharge de 3 tours."
+    Text = "Au début de la bataille, fait que tous les ennemis perdent temporairement [Arg1] points de <ExhaustionIconKeywords:force>. Utiliser « Fournaise cramoisie » déclenche également cet effet, mais avec un temps de recharge de 3 tours."
   },
   RelicConfig_98409_Desc = {
-    Text = "Au début de la bataille, fait perdre à tous les ennemis [Arg1] points de <PowerIconKeywords:force> temporaire. L'utilisation de « Fournaise cramoisie » déclenche également cet effet, mais avec un temps de recharge de 3 tours."
+    Text = "Au début de la bataille, fait perdre à tous les ennemis [Arg1] points de <ExhaustionIconKeywords:force> temporaire. L'utilisation de « Fournaise cramoisie » déclenche également cet effet, mais avec un temps de recharge de 3 tours."
   },
   RelicConfig_98409_Name = {
     Text = "<WhiteQuality:Main leste>"
@@ -6997,7 +7042,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Après avoir subi des dégâts, obtenez [Arg2] comptoir, maximum 3 déclenchements par tour."
   },
   RelicConfig_98413_Desc = {
-    Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Après avoir subi des dégâts, obtenez [Arg2] comptoir, avec un maximum de 3 déclenchements par tour."
+    Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Après avoir subi des dégâts, obtenez [Arg2] <RetaliateIconKeywords:comptoir>, avec un maximum de 3 déclenchements par tour."
   },
   RelicConfig_98413_Name = {
     Text = "<WhiteQuality:Sortie de secours>"
@@ -7033,7 +7078,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début de la bataille, obtenez [Arg1]% d'amplification des dégâts. Après votre premier contre-coup du tour, gagnez [Arg2] points d'arithmétique."
   },
   RelicConfig_98416_Desc = {
-    Text = "Au début du combat, obtenez [Arg1] % d'amplification des dégâts. Après votre première riposte du tour, gagnez [Arg2] arithmetica."
+    Text = "Au début du combat, obtenez [Arg1] % d'amplification des dégâts. Après votre première <RetaliateIconKeywords:riposte> du tour, gagnez [Arg2] arithmetica."
   },
   RelicConfig_98416_Name = {
     Text = "<WhiteQuality:Putney Morning Post>"
@@ -7057,7 +7102,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début de la bataille, obtenez [Arg1]% d'amplification des dégâts. Après la première application de poison pendant le tour, piochez [Arg2] cartes."
   },
   RelicConfig_98418_Desc = {
-    Text = "Au début de la bataille, obtenez [Arg1] % d'amplification des dégâts. Après la première application de poison du tour, piochez [Arg2] cartes."
+    Text = "Au début de la bataille, obtenez [Arg1] % d'amplification des dégâts. Après la première application de <IntoxicationIconKeywords:poison> du tour, piochez [Arg2] cartes."
   },
   RelicConfig_98418_Name = {
     Text = "<OrangeQuality:Papyrus de Reind+>"
@@ -7087,7 +7132,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "<OrangeQuality:Prisme+>"
   },
   RelicConfig_98420_StoryDesc = {
-    Text = "\"La lumière est composée de sept couleurs.\""
+    Text = "«La lumière est composée de sept couleurs.»"
   },
   RelicConfig_98421_BattleDesc = {
     Text = "Utilisez l'Éveil de la clé d'argent puis faites en sorte que les [Arg1] cartes avec le coût en arithmetica le plus élevé dans votre main obtiennent Retenue et Prêt avant d'être jouées. Obtenez [Arg2] points de s-énergie."
@@ -7117,7 +7162,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début du combat, obtenez [Arg1]% d'amplification des dégâts. Après avoir infligé des dégâts actifs, appliquez [Arg2] couches de poison à tous les ennemis, avec un maximum de 5 déclenchements par tour."
   },
   RelicConfig_98423_Desc = {
-    Text = "Au début de la bataille, obtenez [Arg1]% d'amplification des dégâts. Après avoir infligé des dégâts actifs, appliquez [Arg2] couches de poison à tous les ennemis, avec un maximum de 5 déclenchements par tour."
+    Text = "Au début de la bataille, obtenez [Arg1]% d'amplification des dégâts. Après avoir infligé des dégâts actifs, appliquez [Arg2] couches de <IntoxicationIconKeywords:poison> à tous les ennemis, avec un maximum de 5 déclenchements par tour."
   },
   RelicConfig_98423_Name = {
     Text = "<WhiteQuality:Bâton de prêtre>"
@@ -7129,7 +7174,7 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Au début de la bataille, obtenez [Arg1] % d'amplification des dégâts. Après la première application de poison pendant le tour, piochez [Arg2] cartes."
   },
   RelicConfig_98424_Desc = {
-    Text = "Au début de la bataille, obtenez [Arg1] % d'amplification des dégâts. Après la première application de poison pendant le tour, piochez [Arg2] cartes."
+    Text = "Au début de la bataille, obtenez [Arg1] % d'amplification des dégâts. Après la première application de <IntoxicationIconKeywords:poison> pendant le tour, piochez [Arg2] cartes."
   },
   RelicConfig_98424_Name = {
     Text = "<WhiteQuality:Papyrus de Reind>"
@@ -7162,10 +7207,10 @@ Ding ling, ding ling, il a faim, tu le sais]]
     Text = "Ce petit escargot jaune est de noble origine, avec une provenance parfaite et irréprochable"
   },
   RelicConfig_98427_BattleDesc = {
-    Text = "Au début du tour, si la vie est en dessous de 50%, augmentez temporairement les dégâts forts de [Arg1]%. Si la vie est en dessous de 25%, piochez [Arg2] cartes supplémentaires et gagnez [Arg2] Arithmetica."
+    Text = "Au début du tour, si la vie est inférieure à 50 %, amplification de dégâts temporaire +[Arg1] %, si la vie est inférieure à 25 %, piochez [Arg2] cartes supplémentaires et obtenez [Arg2] points d'arithmetica."
   },
   RelicConfig_98427_Desc = {
-    Text = "Au début du tour, si la vie est en dessous de 50%, augmentez temporairement les dégâts forts de [Arg1]%. Si la vie est en dessous de 25%, piochez [Arg2] cartes supplémentaires et gagnez [Arg2] Arithmetica."
+    Text = "Au début du tour, si la vie est inférieure à 50 %, amplification de dégâts temporaire +[Arg1] %, si la vie est inférieure à 25 %, piochez [Arg2] cartes supplémentaires et obtenez [Arg2] points d'arithmetica."
   },
   RelicConfig_98427_Name = {
     Text = "<OrangeQuality:Valise du médecin+>"

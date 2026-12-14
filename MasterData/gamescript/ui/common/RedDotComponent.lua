@@ -46,8 +46,7 @@ function RedDotComponent:OnBind(binder)
         self.binder:SetText(self.ui.Text_RedDot_Num, ret or 0)
       end
     end, function()
-      do return end
-      return self.showFn, nil
+      return self.showFn()
     end)
   end
 end

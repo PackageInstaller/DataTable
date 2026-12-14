@@ -46,8 +46,7 @@ function TaskAppointRstTipsView:_InitRstCompListView()
     end
     return #self.showDataList
   end, function(view, index)
-    do return self._RstCompCellAtIndex, self, view end
-    return self._RstCompCellAtIndex, self, view, index
+    return self:_RstCompCellAtIndex(view, index)
   end, function()
     return width, height
   end)

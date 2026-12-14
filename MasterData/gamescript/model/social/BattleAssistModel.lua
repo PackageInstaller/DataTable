@@ -26,6 +26,7 @@ local function modelState(teamModel)
   
   state.sortType = CommonDefine.AssistAwakerSortType.Level
   state.sortOrder = CommonDefine.SortOrder.Descend
+  state.assistExpireTime = 0
   return state
 end
 
@@ -61,8 +62,7 @@ local function modelView(data)
   end
   
   function view:IsAwakerFight_ExceptAssistSlot(awakerId)
-    do return data.teamModel.IsAwakerFight_ExceptAssistSlot, data.teamModel end
-    return data.teamModel.IsAwakerFight_ExceptAssistSlot, data.teamModel, awakerId
+    return data.teamModel:IsAwakerFight_ExceptAssistSlot(awakerId)
   end
   
   function view:SchoolBan(schoolId)
@@ -86,6 +86,14 @@ local function modelView(data)
       return true
     end
     return false
+  end
+  
+  function view:IsAssistListExpired()
+    local expireTime = data.assistExpireTime
+    if not expireTime or expireTime <= 0 then
+      return false
+    end
+    return expireTime <= TimeUtils.GetServerTime()
   end
   
   function view:GetCurAssistData()
@@ -173,6 +181,13 @@ local function modelAction(data)
   function action:SetSortOrder(order)
     data.sortOrder = order
     data:UpdateShowList()
+  end
+  
+  function action:SetAssistExpireTime(expireTime)
+    if not expireTime or expireTime <= 0 then
+      return
+    end
+    data.assistExpireTime = expireTime
   end
   
   function action:SetAssistAwaker2Team()
@@ -400,5 +415,4 @@ end
 local function onSetup(_, _)
 end
 
-do return Vue.model("BattleAssistModel", modelState):views(modelView):actions(modelAction).setup, (Vue.model("BattleAssistModel", modelState):views(modelView):actions(modelAction)) end
-return Vue.model("BattleAssistModel", modelState):views(modelView):actions(modelAction).setup, Vue.model("BattleAssistModel", modelState):views(modelView):actions(modelAction), onSetup
+return Vue.model("BattleAssistModel", modelState):views(modelView):actions(modelAction):setup(onSetup)

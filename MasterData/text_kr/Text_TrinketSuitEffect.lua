@@ -27,7 +27,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "영역 숙련 +12"
   },
   TrinketSuitEffect_18337_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: 팀 유일>: 전투 시작 시, 장착자의 공격력 12%에 해당하는 힘을 획득합니다. 현재 영역이 심해인 경우, 효과가 \"매 턴 시작 시 (50+0.25*팀 영역 숙련)% 확률로 촉수 집결 1중첩을 획득하며, 100%를 초과할 시 여러 중첩을 획득할 수 있고, 보스 전투에서는 확률이 2배로 증가합니다.\"로 변경됩니다."
+    Text = "<TeamUnique:파티 유일>: 전투 시작 시, 장착자는 자신 공격력의 12%에 해당하는 힘을 획득한다. 현재 영역이 「심해」일 경우 효과가 변경되어 매 턴 시작 시 (50 + 파티 영역 숙련 × 0.25)%의 확률로 촉수 집결 1중첩을 획득하며, 100% 초과 시 여러 중첩을 획득할 수 있고 보스전에서는 확률이 2배가 된다."
   },
   TrinketSuitEffect_18338_Name = {
     Text = "저주받은 토끼"
@@ -145,7 +145,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "장착자가 HP 75% 이상인 적에게 가하는 피해는 반드시 크리티컬이 됩니다."
   },
   TrinketSuitEffect_18351_Name = {
-    Text = "36호실타래의 고리"
+    Text = "36호실의 고리"
   },
   TrinketSuitEffect_18351_SuitEffectDesc_1 = {
     Text = "광기 충전 레벨 +2.4"

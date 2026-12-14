@@ -3,13 +3,14 @@ local featrueItemMap = {
 }
 local CommonCurrencyGroupItem, Super = System.NewComponent("CommonCurrencyGroupItem")
 
-function CommonCurrencyGroupItem:ctor(uiNode, coinList, showBg, hidePlusBtn, clickBlockFilter)
+function CommonCurrencyGroupItem:ctor(uiNode, coinList, showBg, hidePlusBtn, clickBlockFilter, formatMode)
   Super.ctor(self)
   self.ui = UI_Common_Item_Coin_GroupResource(uiNode)
   self.coinList = coinList
   self.showBg = showBg and true or false
   self.hidePlusBtn = hidePlusBtn and true or false
   self.clickBlockFilter = clickBlockFilter
+  self.formatMode = formatMode
 end
 
 function CommonCurrencyGroupItem:OnBind(binder)
@@ -31,7 +32,7 @@ function CommonCurrencyGroupItem:OnBind(binder)
           if not self.hidePlusBtn then
             clickCallBack = CurrencyDefine.CurrencyBuyFunc[coinId]
           end
-          itemBinder:BindComponent(CoinInfoComponent(coinUI, coinId, clickCallBack, nil, self.clickBlockFilter))
+          itemBinder:BindComponent(CoinInfoComponent(coinUI, coinId, clickCallBack, nil, self.clickBlockFilter, self.formatMode))
         end
       end, function()
         return coinId and self.IsFeatrueUnlockItem(coinId)
@@ -52,7 +53,7 @@ end
 
 function CommonCurrencyGroupItem:OnOpenChargePanel()
   UIManager.Instance:CloseByUrl(Urls.AlertConfirm2Panel)
-  UIManager.Instance:Reopen(Urls.ChargeMainPanel)
+  ChargeController.Instance:OpenChargeView()
 end
 
 function CommonCurrencyGroupItem:OpenResidentSummonMoneyBuyPanel()

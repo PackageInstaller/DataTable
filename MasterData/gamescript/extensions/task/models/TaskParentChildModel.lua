@@ -36,8 +36,7 @@ function TaskParentChildModel:GetFirstUnCompleteFatherChapter()
     end
     rst = rst + 1
   end
-  do return math.min, rst end
-  return math.min, rst, #self.taskGroupData, pairs(self.taskGroupData)
+  return math.min(rst, #self.taskGroupData)
 end
 
 function TaskParentChildModel:SetTaskServerIndex(serverIdx)

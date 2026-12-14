@@ -49,8 +49,7 @@ end
 
 function DungeonsTrinketView:RegisterAchievementRedDot()
   self.binder:BindComponent(RedDotComponent(self.ui.RedDot_ActivityAchievement, CommonDefine.RedDotType.Red, nil, function()
-    do return RedPointDataUtils.IsTaskListRedByConstKey end
-    return RedPointDataUtils.IsTaskListRedByConstKey, "TrinketCopyPerfectRewardTaskGroup"
+    return RedPointDataUtils.IsTaskListRedByConstKey("TrinketCopyPerfectRewardTaskGroup")
   end))
 end
 

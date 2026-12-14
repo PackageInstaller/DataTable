@@ -69,8 +69,7 @@ end
 function WorldStageManager:GetCurStageChapter()
   local stageData = self.stageDataList[self.curGroupId]
   if stageData and stageData.stageId then
-    do return CopyDataUtils.GetStageChapter end
-    return CopyDataUtils.GetStageChapter, stageData.stageId
+    return CopyDataUtils.GetStageChapter(stageData.stageId)
   end
 end
 
@@ -82,8 +81,7 @@ function WorldStageManager:GetOneLineBattleNodes()
   if not stageId then
     return
   end
-  do return CopyDataUtils.GetOneLineStageBattleNodes end
-  return CopyDataUtils.GetOneLineStageBattleNodes, stageId
+  return CopyDataUtils.GetOneLineStageBattleNodes(stageId)
 end
 
 function WorldStageManager:GetOneLineRoundInfo()
@@ -94,8 +92,7 @@ function WorldStageManager:GetOneLineRoundInfo()
   if not curStageComp then
     return
   end
-  do return curStageComp.GetRoundInfo end
-  return curStageComp.GetRoundInfo, curStageComp
+  return curStageComp:GetRoundInfo()
 end
 
 function WorldStageManager:PreDealConfig()
@@ -128,7 +125,7 @@ function WorldStageManager:Open(stageId, prepareFunc, chooseTalents, activityTid
 end
 
 function WorldStageManager.OpenWorldstageMainPanel(stageGroupId, stageId)
-  UIManager.Instance:Reopen(Urls.WorldStageMainPanel, stageGroupId, stageId)
+  WorldStageMainController.Instance:OpenWorldStageMainView(stageGroupId, stageId)
 end
 
 function WorldStageManager:GenerateStageData(stageId, chooseTalents, activityTid, extraData)
@@ -186,7 +183,53 @@ function WorldStageManager:CreateStageComp(stageType, stageData, recoverData)
   return stageComp
 end
 
+function WorldStageManager:_IsInPlay()
+  return not SceneMgr.Instance:IsInBattle() and not SceneMgr.Instance:IsInCopies() and BattleManager.Instance and BattleManager.Instance:IsInBattle()
+end
+
+function WorldStageManager:IsSameRunningStage(stageTid)
+  local curStageId = self:GetCurStageId()
+  return nil ~= curStageId and nil ~= stageTid and curStageId == stageTid
+end
+
+function WorldStageManager:_ClearRunningPlayForRecoverSwitch(reason)
+  Logger.Info("[WorldStageManager] clear running play for recover switch, reason=%s, curStageId=%s", tostring(reason), tostring(self:GetCurStageId()))
+  if BattleManager.Instance then
+    BattleManager.Instance:DisposeCurrentBattle()
+  end
+  DataCenter.barrierData.InBattle = false
+  local groupIds = {}
+  for groupId, _ in pairs(self.stageCompList) do
+    groupIds[#groupIds + 1] = groupId
+  end
+  for _, groupId in ipairs(groupIds) do
+    self:ClearStage(groupId)
+  end
+end
+
 function WorldStageManager:OnRecoveryStage(stageTid, recoverData, chooseTalents)
+  if self:_IsInPlay() then
+    local curStageId = self:GetCurStageId()
+    if curStageId and stageTid and curStageId == stageTid then
+      Logger.Info("[WorldStageManager] OnRecoveryStage: same running stage, skip recreate, stageTid=%s", tostring(stageTid))
+      return
+    end
+    if curStageId and stageTid and curStageId ~= stageTid then
+      local recoverMgr = WorldRecoveryManager.Instance
+      local savedWorldTid = recoverMgr:GetWorldTid()
+      if not savedWorldTid or 0 == savedWorldTid then
+        savedWorldTid = recoverData and recoverData.worldTid or stageTid
+      end
+      local savedType = recoverMgr.recoverType or WorldRecoveryManager.RecoverType.Copies
+      Logger.Info("[WorldStageManager] OnRecoveryStage: recover other stage, cur=%s recover=%s", tostring(curStageId), tostring(stageTid))
+      self:_ClearRunningPlayForRecoverSwitch("other copies")
+      recoverMgr:SetRecoverData(savedWorldTid, savedType)
+      recoverMgr.recoverData = recoverData
+    else
+      Logger.Info("[WorldStageManager] OnRecoveryStage: in play but stage id unknown, skip recreate, cur=%s recover=%s", tostring(curStageId), tostring(stageTid))
+      return
+    end
+  end
   if recoverData and AbyssDataUtils.IsAbyssStageTid(stageTid) and WorldRecoveryManager.Instance:IsStageExpiredByServer() then
     local stageCfg = DT.Stage[stageTid]
     local stageGroupId = stageCfg and stageCfg.BelongGroup
@@ -196,12 +239,16 @@ function WorldStageManager:OnRecoveryStage(stageTid, recoverData, chooseTalents)
     end
     return
   end
+  local oldGroupId = self.curGroupId
   local stageData = self:GenerateStageData(stageTid, chooseTalents)
   if not stageData then
     Logger.Error("[WorldStageManager] OnRecoveryStage: GenerateStageData failed, stageTid=%s", tostring(stageTid))
     return
   end
   self.stageDataList[stageData.groupId] = stageData
+  if oldGroupId and oldGroupId ~= stageData.groupId then
+    self:RemoveStageComp(oldGroupId)
+  end
   self:RemoveStageComp(stageData.groupId)
   local cfg = DT.StageGroup[stageData.groupId]
   local stageComp = self:CreateStageComp(cfg.Type, stageData, recoverData)
@@ -232,8 +279,7 @@ end
 function WorldStageManager:IsOneLineMap()
   local stageComp = self:GetCurStageComp()
   if stageComp then
-    do return stageComp.IsOneLineMap end
-    return stageComp.IsOneLineMap, stageComp
+    return stageComp:IsOneLineMap()
   end
 end
 
@@ -366,8 +412,7 @@ function WorldStageManager:GetKeeperArgs()
     return
   end
   local role = stageData.role
-  do return WorldStageManager.NormalizeKeeperDescArgs end
-  return WorldStageManager.NormalizeKeeperDescArgs, role.keeperArgs or role.keeperSkillDescArgs
+  return WorldStageManager.NormalizeKeeperDescArgs(role.keeperArgs or role.keeperSkillDescArgs)
 end
 
 function WorldStageManager:UpdateUltiArgs(tid, args)
@@ -451,8 +496,7 @@ function WorldStageManager:GetAwakerAvgAttr(attrName)
     end
   end
   if awakerNum > 0 then
-    do return math.ceil end
-    return math.ceil, value / awakerNum, pairs(roleAttrsList)
+    return math.ceil(value / awakerNum)
   end
   return 0
 end
@@ -510,7 +554,7 @@ function WorldStageManager:OnAddAwaker(data)
     skipBeginAnim = true,
     isSpecialAwakerTid = true
   }
-  if UIManager.Instance:GetWindow(Urls.WorldStageMainPanel) then
+  if WorldStageMainController.Instance:IsWorldStageMainViewOpen() then
     UIManager.Instance:Reopen(Urls.SummonNewItemPanel, nil, nil, nil, animData)
   else
     UIManager.Instance:InsertCopyUIReopenQueue(Urls.SummonNewItemPanel, nil, nil, nil, animData)
@@ -545,24 +589,21 @@ end
 function WorldStageManager:GetCurTriggeredGearType()
   local stageComp = self:GetCurStageComp()
   if stageComp then
-    do return stageComp.GetCurTriggeredGearType end
-    return stageComp.GetCurTriggeredGearType, stageComp
+    return stageComp:GetCurTriggeredGearType()
   end
 end
 
 function WorldStageManager:GetCurTriggerGearData()
   local stageComp = self:GetCurStageComp()
   if stageComp then
-    do return stageComp.GetCurTriggerGearData end
-    return stageComp.GetCurTriggerGearData, stageComp
+    return stageComp:GetCurTriggerGearData()
   end
 end
 
 function WorldStageManager:GetGearObj(gearUid)
   local stageComp = self:GetCurStageComp()
   if stageComp then
-    do return stageComp.GetGearObj, stageComp end
-    return stageComp.GetGearObj, stageComp, gearUid
+    return stageComp:GetGearObj(gearUid)
   end
 end
 
@@ -602,8 +643,7 @@ function WorldStageManager:IsBlockingMap()
   if not stageComp then
     return false
   end
-  do return stageComp.IsBlockingMap end
-  return stageComp.IsBlockingMap, stageComp
+  return stageComp:IsBlockingMap()
 end
 
 return WorldStageManager

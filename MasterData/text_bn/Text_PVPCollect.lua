@@ -41,8 +41,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
   },
-  PVPCollect_149734_UnknownName = {
+  PVPCollect_152050_UnknownName = {
     Text = "স্থায়ী নতুন অধ্যায়"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "রাত্রি থেকে আগত অশুভ"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
   },
   PVPCollect_18229_UnknownName = {
     Text = "ফিউনাস ইটার্নাম"

@@ -20,8 +20,7 @@ function BERunKeeperSkillCmd:DoEffect()
   self:__ReplaceAfterUseKeeperSkillAssociator2()
   self.totalEffectTimes = math.ceil(self.params[1] or 1)
   self.leftEffectTimes = self.totalEffectTimes
-  do return self.DoMultiEffect end
-  return self.DoMultiEffect, self
+  return self:DoMultiEffect()
 end
 
 function BERunKeeperSkillCmd:__DoMultiEffect()

@@ -10,8 +10,8 @@ function ReplenishEnergyController:OpenReplenishEnergyView()
   UIManager.Instance:Reopen(Urls.ReplenishEnergyView)
 end
 
-function ReplenishEnergyController:ReqBuyEnergy(callback)
-  ProtoManager.Instance:ReqServer("GameRequest", "OnBuyEnergy", callback)
+function ReplenishEnergyController:ReqBuyEnergy(callback, payCount)
+  ProtoManager.Instance:ReqServer("GameRequest", "OnBuyEnergy", callback, nil, payCount)
 end
 
 function ReplenishEnergyController:OnClickConfirm(tid, exchangeType, useAfterCall)
@@ -29,21 +29,23 @@ function ReplenishEnergyController:OnClickConfirm(tid, exchangeType, useAfterCal
         local energyItemNum = PlayerDataUtils.GetEnergyRestoreNum(DataCenter.playerData.DRole.level)
         
         if energyItemNum > 0 then
-          do return GetEnergyCheckUtils.EnergyIsOverMax end
-          return GetEnergyCheckUtils.EnergyIsOverMax, energyItemNum
+          return GetEnergyCheckUtils.EnergyIsOverMax(energyItemNum)
         else
           return false
         end
       end
       
-      local function ReqBuyEnergy()
-        self:ReqBuyEnergy(useAfterCall)
+      local function OpenBuy()
+        ItemDataUtils.OpenItemUsePanel(tid, useAfterCall)
       end
       
-      if CheckEnergyOver() then
-        GetEnergyCheckUtils.TipsShow(ReqBuyEnergy)
+      local leftBuyTimes = PlayerDataUtils.GetEnergyLeftBuyTimes()
+      if leftBuyTimes <= 0 then
+        Alert.ShowStr(LT.Text("ReplenishEnergy_PayCountLimit"))
+      elseif CheckEnergyOver() then
+        GetEnergyCheckUtils.TipsShow(OpenBuy)
       else
-        ReqBuyEnergy()
+        OpenBuy()
       end
     else
       DiamondShopDataUtils.OpenRechargePanel()

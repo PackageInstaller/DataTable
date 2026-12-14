@@ -127,8 +127,7 @@ function UIAudioManager:GetWidgetClickAudioEventId(widget)
   if audioCfg then
     return audioCfg.WwiseEvent
   end
-  do return self.GetUIButtonAudioEventByName, self, widget.name end
-  return self.GetUIButtonAudioEventByName, self, widget.name, widget.transform.parent and widget.transform.parent.name or nil
+  return self:GetUIButtonAudioEventByName(widget.name, widget.transform.parent and widget.transform.parent.name or nil)
 end
 
 function UIAudioManager:GetUIAudioConfigByName(name)
@@ -326,8 +325,7 @@ function UIAudioManager:SetLastTopFullUI(ui)
 end
 
 function UIAudioManager:GetTopUIElementUI()
-  do return self.stack.GetTopElement end
-  return self.stack.GetTopElement, self.stack
+  return self.stack:GetTopElement()
 end
 
 return UIAudioManager

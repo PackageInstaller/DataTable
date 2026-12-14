@@ -73,16 +73,13 @@ end
 function AlchemyCompositeExtModel:GetEffectiveMaxComposeCount(itemTid, conversionId, compositeData)
   if self:IsForceDirectComposeByConversionId(conversionId) then
     compositeData = compositeData or self:GetCompositeDataByTid(itemTid)
-    do return self.GetDirectMaxComposeCountWithData, self, compositeData end
-    return self.GetDirectMaxComposeCountWithData, self, compositeData, conversionId
+    return self:GetDirectMaxComposeCountWithData(compositeData, conversionId)
   end
-  do return ItemAlchemyUtils.MaxComposeCount, itemTid end
-  return ItemAlchemyUtils.MaxComposeCount, itemTid, conversionId, conversionId
+  return ItemAlchemyUtils.MaxComposeCount(itemTid, conversionId)
 end
 
 function AlchemyCompositeExtModel:GetDirectMaxComposeCount(tid, conversionId)
-  do return self.GetDirectMaxComposeCountWithData, self, (self:GetCompositeDataByTid(tid)) end
-  return self.GetDirectMaxComposeCountWithData, self, self:GetCompositeDataByTid(tid), conversionId, tid
+  return self:GetDirectMaxComposeCountWithData(self:GetCompositeDataByTid(tid), conversionId)
 end
 
 function AlchemyCompositeExtModel:GetDirectMaxComposeCountWithData(compositeData, conversionId)
@@ -107,8 +104,7 @@ function AlchemyCompositeExtModel:GetDirectMaxComposeCountWithData(compositeData
   if remainCompositeTime then
     maxCompositeNum = math.min(maxCompositeNum, remainCompositeTime)
   end
-  do return math.max, 0 end
-  return math.max, 0, maxCompositeNum, compositeData.convertItemTids[i], 0, 0, math.min(maxCompositeNum, math.floor(haveNum / consumeNum)), maxCompositeNum, math.floor(haveNum / consumeNum)
+  return math.max(0, maxCompositeNum)
 end
 
 function AlchemyCompositeExtModel:Update_curCompositeCurrencyCostNum()
@@ -397,8 +393,7 @@ function AlchemyCompositeExtModel:IsCompositeRemainShowRed(itemTid, conversionId
   if self:IsMaxCompositeNumNotEnough(itemTid, conversionId) then
     return false
   end
-  do return table.contains, ConversionRedPoint end
-  return table.contains, ConversionRedPoint, conversionId, conversionId
+  return table.contains(ConversionRedPoint, conversionId)
 end
 
 function AlchemyCompositeExtModel:CanComposite()

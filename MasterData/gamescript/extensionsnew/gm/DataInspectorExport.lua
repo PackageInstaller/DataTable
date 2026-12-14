@@ -463,20 +463,16 @@ function DataInspectorExport._HintByValue(pathStr, keyStr, value)
     end
   end
   if "stageGroupID" == keyStr or "stageGroupId" == keyStr or "stageGroupTid" == keyStr then
-    do return NonEmpty, CfgName("StageGroup", value) end
-    return NonEmpty, CfgName("StageGroup", value)
+    return NonEmpty(CfgName("StageGroup", value))
   end
   if "taskTid" == keyStr or "taskID" == keyStr or "taskId" == keyStr then
-    do return NonEmpty, CfgName("Task", value) end
-    return NonEmpty, CfgName("Task", value)
+    return NonEmpty(CfgName("Task", value))
   end
   if "activityTid" == keyStr or "activityID" == keyStr then
-    do return NonEmpty, CfgName("Activity", value) end
-    return NonEmpty, CfgName("Activity", value)
+    return NonEmpty(CfgName("Activity", value))
   end
   if "shopTid" == keyStr or "shopID" == keyStr then
-    do return NonEmpty, CfgName("Shop", value) end
-    return NonEmpty, CfgName("Shop", value)
+    return NonEmpty(CfgName("Shop", value))
   end
   return nil
 end
@@ -550,8 +546,7 @@ local function JsonEscape(str)
       i = i + 1
     end
   end
-  do return table.concat end
-  return table.concat, parts, parts, b, AppendJsonEscapedByte, parts, b, i, i + 3
+  return table.concat(parts)
 end
 
 DataInspectorExport._JsonEscape = JsonEscape
@@ -606,8 +601,7 @@ function SerializeValueJson(value, depth, seen)
     if value ~= value or value == math.huge or value == -math.huge then
       return "null"
     end
-    do return string.format, "%.14g" end
-    return string.format, "%.14g", value, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return string.format("%.14g", value)
   end
   if "string" == kind then
     return "\"" .. JsonEscape(value) .. "\""
@@ -744,8 +738,7 @@ function NodeToJson(node)
     buf[#buf + 1] = "{" .. NodeToJson(child) .. "}"
   end
   parts[#parts + 1] = "\"children\":[" .. table.concat(buf, ",") .. "]"
-  do return table.concat, parts end
-  return table.concat, parts, ",", "]", ",", nil, #buf + 1, "{" .. NodeToJson(child) .. "}", NodeToJson(child), "}"
+  return table.concat(parts, ",")
 end
 
 local function UnwrapRef(v)
@@ -754,8 +747,7 @@ local function UnwrapRef(v)
   end
   local inner = rawget(v, "value")
   if nil ~= inner then
-    do return UnwrapRef end
-    return UnwrapRef, inner
+    return UnwrapRef(inner)
   end
   return v
 end
@@ -1184,8 +1176,7 @@ function DataInspectorExport.BuildBattleCardGlowSnapshotFileName(snap)
   end
   local boutNumber = snap and snap.bout and snap.bout.boutNumber or 0
   local timeStr = os.date("%Y%m%d_%H%M%S", snap and snap.capturedAt or os.time())
-  do return string.format, "ClientSnap_%s_bout%s_%s.txt", battleBase, (tostring(boutNumber)) end
-  return string.format, "ClientSnap_%s_bout%s_%s.txt", battleBase, tostring(boutNumber), timeStr
+  return string.format("ClientSnap_%s_bout%s_%s.txt", battleBase, tostring(boutNumber), timeStr)
 end
 
 function DataInspectorExport.SaveBattleCardGlowSnapshotToFile(snap)
@@ -1580,8 +1571,7 @@ function DataInspectorExport.DumpClientMemoryJson()
     return "{\"ok\":false,\"error\":\"DataCenter 尚未初始化，请登录进主界面后再 Dump\"}"
   end
   local ok, payload = pcall(function()
-    do return SerializeValueJson, BuildClientMemoryRoot(), 64 end
-    return SerializeValueJson, BuildClientMemoryRoot(), 64, {}
+    return SerializeValueJson(BuildClientMemoryRoot(), 64, {})
   end)
   if not ok then
     return "{\"ok\":false,\"error\":\"" .. JsonEscape(tostring(payload)) .. "\"}"
@@ -1597,8 +1587,7 @@ function DataInspectorExport.DumpServerMemoryJson()
     return "{\"ok\":false,\"error\":\"还没有服务端内存数据（当前状态: " .. serverStatus .. "）\"}"
   end
   local ok, payload = pcall(function()
-    do return SerializeValueJson, serverMemory, 64 end
-    return SerializeValueJson, serverMemory, 64, {}
+    return SerializeValueJson(serverMemory, 64, {})
   end)
   if not ok then
     return "{\"ok\":false,\"error\":\"" .. JsonEscape(tostring(payload)) .. "\"}"

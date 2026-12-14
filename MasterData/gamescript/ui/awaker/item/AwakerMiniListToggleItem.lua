@@ -13,8 +13,7 @@ function AwakerMiniListToggleItem:OnBind(binder)
       return false
     end
     if self.redFunc then
-      do return end
-      return self.redFunc, AwakerDataUtils.GetMockAwakerMap()
+      return self.redFunc()
     end
   end))
   binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_Select, RedDotType.Dot, nil, function()
@@ -22,8 +21,7 @@ function AwakerMiniListToggleItem:OnBind(binder)
       return false
     end
     if self.redFunc then
-      do return end
-      return self.redFunc, AwakerDataUtils.GetMockAwakerMap()
+      return self.redFunc()
     end
   end))
 end

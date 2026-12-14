@@ -41,6 +41,12 @@ local Text_MapNodeType = readonly({
   MapNodeType_149067_Name = {
     Text = "Skyward Mirage"
   },
+  MapNodeType_151501_Desc = {
+    Text = "The Silver Key has guided you here. Resonate with what exists in this place."
+  },
+  MapNodeType_151501_Name = {
+    Text = "Skyward Mirage"
+  },
   MapNodeType_18391_Desc = {
     Text = "Danger or opportunity, the choice is yours."
   },
@@ -78,7 +84,9 @@ local Text_MapNodeType = readonly({
   MapNodeType_18398_Desc = {
     Text = "Trigger to receive help from Mythag University, restoring HP."
   },
-  MapNodeType_18398_Name = {Text = "Junction"},
+  MapNodeType_18398_Name = {
+    Text = "Contact Point"
+  },
   MapNodeType_18399_Desc = {
     Text = "The Silver Key has guided you here. Resonate with what exists in this place."
   },
@@ -101,7 +109,7 @@ local Text_MapNodeType = readonly({
     Text = "Luminance Spectacle"
   },
   MapNodeType_18403_Name = {
-    Text = "Special Light Show"
+    Text = "Luminance Spectacle"
   },
   MapNodeType_18404_Desc = {
     Text = "Gain Black Sigil, a currency in Dreamscape."
@@ -156,7 +164,9 @@ local Text_MapNodeType = readonly({
   MapNodeType_18413_Desc = {
     Text = "Trigger to obtain assistance from Mythag University: Restore HP or Rouse an Awakener."
   },
-  MapNodeType_18413_Name = {Text = "Junction"},
+  MapNodeType_18413_Name = {
+    Text = "Contact Point"
+  },
   MapNodeType_18414_Desc = {
     Text = "Enter the D-Mark Store, where a mysterious presence would take your Black Sigils and offer power in return."
   },
@@ -353,20 +363,18 @@ local Text_MapNodeType = readonly({
     Text = "The Silver Key has guided you here. Resonate with what exists in this place."
   },
   MapNodeType_55797_Name = {
-    Text = "Spring's Gift"
+    Text = "Gift of Spring"
   },
   MapNodeType_55798_Desc = {
     Text = "The Silver Key has guided you here. Resonate with what exists in this place."
   },
   MapNodeType_55798_Name = {
-    Text = "Muzus Blessing"
+    Text = "The Muse's Favor"
   },
   MapNodeType_57740_Desc = {
     Text = "This area, devoid of any obstructions, is completely exposed to the Committee's surveillance."
   },
-  MapNodeType_57740_Name = {
-    Text = "Monitoring Point"
-  },
+  MapNodeType_57740_Name = {Text = "Watchpoint"},
   MapNodeType_57741_Desc = {
     Text = "The committee's guards are lax; perhaps this could be a usable path?"
   },
@@ -377,7 +385,7 @@ local Text_MapNodeType = readonly({
     Text = "Juliette's enforcers seem endless. Another team of Committee agents is blocking your way."
   },
   MapNodeType_57742_Name = {
-    Text = "Agent of the Committee"
+    Text = "Committee Agent"
   },
   MapNodeType_59662_Desc = {
     Text = "The Silver Key has guided you here. Resonate with what exists in this place."
@@ -388,9 +396,7 @@ local Text_MapNodeType = readonly({
   MapNodeType_65469_Desc = {
     Text = "The Silver Key has guided you here. Resonate with what exists in this place."
   },
-  MapNodeType_65469_Name = {
-    Text = "Safe Evacuation Point"
-  },
+  MapNodeType_65469_Name = {Text = "Safe Exit"},
   MapNodeType_74221_Desc = {
     Text = "The Silver Key has guided you here. Resonate with what exists in this place."
   },

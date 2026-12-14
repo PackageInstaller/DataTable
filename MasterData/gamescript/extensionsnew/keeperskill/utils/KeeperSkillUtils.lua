@@ -25,8 +25,7 @@ function KeeperSkillUtils.CheckSkillItemIsPvpOnly(itemTid)
     return false
   end
   local pvpOnlySkillTidList = KeeperSkillUtils.GetPvpOnlySkillTidList()
-  do return table.contains, pvpOnlySkillTidList end
-  return table.contains, pvpOnlySkillTidList, itemTid
+  return table.contains(pvpOnlySkillTidList, itemTid)
 end
 
 local PvpOnlySkillTidList = {}
@@ -170,8 +169,7 @@ end
 
 function KeeperSkillUtils.GetSkillName(skillId)
   local skillConfig = DT.Skill[skillId]
-  do return BattleSkillUtils.GetSkillName, skillConfig, 0 end
-  return BattleSkillUtils.GetSkillName, skillConfig, 0, 0
+  return BattleSkillUtils.GetSkillName(skillConfig, 0, 0)
 end
 
 function KeeperSkillUtils.GetSkillDesc(skillTid, skilArgs)
@@ -184,19 +182,16 @@ function KeeperSkillUtils.GetSkillDesc(skillTid, skilArgs)
   desc = inBattle and SkillCfgUtils.GetFieldBattleDesc(skillTid) or desc
   local parserEnv = {skillId = skillTid}
   local cmdParser = BattleCmdParserClient(parserEnv)
-  do return SkillUtils.FillAwakerSkillDesc, cmdParser, desc end
-  return SkillUtils.FillAwakerSkillDesc, cmdParser, desc, skilArgs
+  return SkillUtils.FillAwakerSkillDesc(cmdParser, desc, skilArgs)
 end
 
 function KeeperSkillUtils.GetKeeperSkillDesc(keeperSkillItem, skilArgs)
   local skillId = KeeperSkillUtils.GetSkillIdByItem(keeperSkillItem)
-  do return KeeperSkillUtils.GetSkillDesc, skillId end
-  return KeeperSkillUtils.GetSkillDesc, skillId, skilArgs
+  return KeeperSkillUtils.GetSkillDesc(skillId, skilArgs)
 end
 
 function KeeperSkillUtils.GetKeeperSkillPerCost(skillId)
-  do return end
-  return KeeperSkillUtils.GetCost
+  return KeeperSkillUtils.GetCost()
 end
 
 function KeeperSkillUtils.GetKeeperMaxEnergy()
@@ -207,8 +202,7 @@ function KeeperSkillUtils.GetKeeperMaxEnergy()
 end
 
 function KeeperSkillUtils.GetKeeperEnergy()
-  do return bg.battleDataCenter.GetPlayerRoleProperty, bg.battleDataCenter end
-  return bg.battleDataCenter.GetPlayerRoleProperty, bg.battleDataCenter, bc.RoleProperty.keeper_energy
+  return bg.battleDataCenter:GetPlayerRoleProperty(bc.RoleProperty.keeper_energy)
 end
 
 function KeeperSkillUtils.GetKeeperSkillEnergyLevel(keeper_energy)

@@ -126,24 +126,6 @@ local Text_Lottery = readonly({
   Lottery_141554_Name = {
     Text = "Blessing of White"
   },
-  Lottery_143761_DrawBtnText = {
-    Text = "Suggested Translation"
-  },
-  Lottery_143761_DrawTitle = {
-    Text = "Suggested Translation"
-  },
-  Lottery_143761_Name = {
-    Text = "Suggested Translation"
-  },
-  Lottery_143761_RuleContent = {
-    Text = "<Title:Introduction>\n1. Each exchange will consume \"Temporary\" / \"Temporary\" / \"Temporary\" × 750, randomly obtaining five item rewards from \"Temporary\".\n2. The item rewards in each \"Temporary\" are divided into \"Special Items\" and \"Common Items\". Upon reset, the remaining quantity of Special Item rewards can be reset to the maximum. The specific rules are as follows:\n(1) First 2 resets: When \"Special Items\" have no Remaining quantity, Keepers may choose to reset, which will reset the Remaining quantities of both \"Special Items\" and \"Common Items\" to the maximum; they may also choose to continue exchanging. When \"Common Items\" also have no Remaining quantity, a reset must be performed to continue exchanging.\n(2) Starting from the 3rd reset: A reset can only be performed when \"Common Items\" have no Remaining quantity. The reset will restore the Remaining quantity of \"Common Items\" to the maximum, while \"Special Items\" will no longer be reset."
-  },
-  Lottery_143762_Name = {
-    Text = "Suggested Translation"
-  },
-  Lottery_143763_Name = {
-    Text = "Suggested Translation"
-  },
   Lottery_147104_Name = {
     Text = "Suggested Translation"
   },
@@ -161,6 +143,27 @@ local Text_Lottery = readonly({
   },
   Lottery_147106_Name = {
     Text = "Suggested Translation"
+  },
+  Lottery_151581_Name = {
+    Text = "Til Death Do Us Part"
+  },
+  Lottery_151582_DrawBtnText = {Text = "Concoct"},
+  Lottery_151582_DrawTitle = {
+    Text = "Bubbling Cauldron"
+  },
+  Lottery_151582_Name = {
+    Text = "Deadly Showdown"
+  },
+  Lottery_151582_RuleContent = {
+    Text = [[
+<Title:Overview>
+1. Each exchange will consume 750 Dire Toad Token / Pale Toad Token / Toad Belle Token to randomly obtain five item rewards from "Potion Cauldron."
+2. Item rewards in each "Potion Cauldron" are divided into "Special Items" and "Common Items." Resetting can restore the remaining quantity of Special Items to the maximum. The specific rules are as follows:
+(1) First 2 Resets: After all "Special Items" have been claimed, the Keeper may choose to reset, which will restore both "Special Items" and "Common Items" to their maximum quantities; alternatively, the Keeper may continue exchanging. Once "Common Items" are also depleted, a reset is required to continue exchanging.
+(2) From the 3rd Reset onward: A reset can only be performed after all "Common Items" have been claimed. The reset will restore "Common Items" to their maximum quantity, but "Special Items" will no longer be reset.]]
+  },
+  Lottery_151583_Name = {
+    Text = "Martyr's Gambit"
   },
   Lottery_44279_DrawBtnText = {
     Text = "Exchange Goods"
@@ -197,7 +200,7 @@ Shop "Smith's Bargains": Opens on the 7th day of the event.
     Text = "Big John's Magical Bazaar"
   },
   Lottery_48730_DrawBtnText = {
-    Text = "Exchange Seed Core"
+    Text = "Exchange Seed"
   },
   Lottery_48730_DrawTitle = {
     Text = "Spawn of Lust"

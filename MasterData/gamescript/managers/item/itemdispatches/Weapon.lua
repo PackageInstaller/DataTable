@@ -1,8 +1,7 @@
 local Weapon = System.NewClass("Weapon", BaseItemDispatch)
 
 function Weapon:GetItemCount(tid)
-  do return ItemDataUtils.GetBagItemNum end
-  return ItemDataUtils.GetBagItemNum, tid
+  return ItemDataUtils.GetBagItemNum(tid)
 end
 
 function Weapon:InitItem(item)
@@ -15,8 +14,7 @@ function Weapon:SyncItem(item, reason)
 end
 
 function Weapon:GetItemByTid(tid)
-  do return ItemDataUtils.GetBagItemByTid end
-  return ItemDataUtils.GetBagItemByTid, tid
+  return ItemDataUtils.GetBagItemByTid(tid)
 end
 
 function Weapon:IsStackableItem(tid)

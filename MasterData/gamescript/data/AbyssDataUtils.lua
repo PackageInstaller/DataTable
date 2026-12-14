@@ -137,8 +137,7 @@ function AbyssDataUtils.IsUnlock()
   if not unlock then
     return false
   end
-  do return ActivityManager.Instance.HasOpeningAbyssActivity end
-  return ActivityManager.Instance.HasOpeningAbyssActivity, ActivityManager.Instance
+  return ActivityManager.Instance:HasOpeningAbyssActivity()
 end
 
 function AbyssDataUtils.GetStageGroupList(activityTid)
@@ -267,8 +266,7 @@ function AbyssDataUtils.GetStageRespawnCostByStageTid(stageTid)
   local stageGroupTid = stageCfg and stageCfg.BelongGroup
   local stageGroupCfg = stageGroupTid and DT.StageGroup[stageGroupTid]
   local stageGroupType = stageGroupCfg and stageGroupCfg.Type
-  do return AbyssDataUtils.GetStageGroupTypeRespawnCost end
-  return AbyssDataUtils.GetStageGroupTypeRespawnCost, stageGroupType
+  return AbyssDataUtils.GetStageGroupTypeRespawnCost(stageGroupType)
 end
 
 return AbyssDataUtils

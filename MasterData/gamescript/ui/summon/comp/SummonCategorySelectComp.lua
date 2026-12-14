@@ -13,8 +13,7 @@ function SummonCategorySelectComp:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Choose, System.fn(self, self._OnClickChoose), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "SummonSelectAwakeBtnTips"
+    return LT.Text("SummonSelectAwakeBtnTips")
   end)
   binder:BindToVisible(self.ui.Btn_Choose, function()
     return not self:IsChoosedAwaker()
@@ -25,13 +24,11 @@ function SummonCategorySelectComp:OnBind(binder)
     if not self.poolCfg then
       return nil
     end
-    do return SummonDataUtils.GetId2SummonData end
-    return SummonDataUtils.GetId2SummonData, self.poolCfg.ID
+    return SummonDataUtils.GetId2SummonData(self.poolCfg.ID)
   end)
   if self.ui.Group_SelectedAwaker then
     binder:BindToVisible(self.ui.Group_SelectedAwaker, function()
-      do return self.IsChoosedAwaker end
-      return self.IsChoosedAwaker, self
+      return self:IsChoosedAwaker()
     end)
   end
   self:BindDesc()
@@ -49,14 +46,12 @@ function SummonCategorySelectComp:BindDesc()
   self.binder:BindToText(self.ui.Text_SelectAwake, function()
     local selectNum = SummonCategorySelectDataUtils.GetSelectNum(self.poolCfg and self.poolCfg.ID)
     if not self:IsChoosedAwaker() then
-      do return LT.Textf, "SummonType_17SelectTips" end
-      return LT.Textf, "SummonType_17SelectTips", selectNum
+      return LT.Textf("SummonType_17SelectTips", selectNum)
     end
     return ""
   end)
   self.binder:BindToText(self.ui.Text_C_Title, function()
-    do return LT.Text end
-    return LT.Text, "SummonType_17SelectedDesc"
+    return LT.Text("SummonType_17SelectedDesc")
   end)
 end
 
@@ -103,8 +98,7 @@ function SummonCategorySelectComp:_OnClickChoose()
 end
 
 function SummonCategorySelectComp:IsChoosedAwaker()
-  do return SummonDataUtils.HasConfirmedSelection end
-  return SummonDataUtils.HasConfirmedSelection, self.poolCfg and self.poolCfg.ID
+  return SummonDataUtils.HasConfirmedSelection(self.poolCfg and self.poolCfg.ID)
 end
 
 function SummonCategorySelectComp:RefreshSelected()

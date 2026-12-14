@@ -35,13 +35,11 @@ function M.check_and_update(res_info, opts, listeners)
 end
 
 function M.get_res_state(_res_key)
-  do return ERF.get_simple_res_state, ECC.NAMESPACE.QZ_CUSTOM_RES end
-  return ERF.get_simple_res_state, ECC.NAMESPACE.QZ_CUSTOM_RES, _res_key
+  return ERF.get_simple_res_state(ECC.NAMESPACE.QZ_CUSTOM_RES, _res_key)
 end
 
 function M.get_res_all_state_info(_res_key, info_flags)
-  do return ERF.get_res_state, ECC.NAMESPACE.QZ_CUSTOM_RES, _res_key end
-  return ERF.get_res_state, ECC.NAMESPACE.QZ_CUSTOM_RES, _res_key, info_flags
+  return ERF.get_res_state(ECC.NAMESPACE.QZ_CUSTOM_RES, _res_key, info_flags)
 end
 
 function M.group_res_update(res_key, group_name, opts, listeners)
@@ -91,8 +89,7 @@ function M.publish_using_res_version(res_key, version)
 end
 
 function M.static_get_using_res_config_path(res_key)
-  do return RTM.static_get_using_res_config_path, ECC.NAMESPACE.QZ_CUSTOM_RES end
-  return RTM.static_get_using_res_config_path, ECC.NAMESPACE.QZ_CUSTOM_RES, res_key
+  return RTM.static_get_using_res_config_path(ECC.NAMESPACE.QZ_CUSTOM_RES, res_key)
 end
 
 return M

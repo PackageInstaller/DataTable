@@ -24,7 +24,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Completa il Prologo"
   },
   FeatureUnlock_120493_FeatureName = {
-    Text = "\"Indagine\" Capitolo Astrale Capitolo 4"
+    Text = "Storia Principale: Capitolo Astrale Capitolo 4"
   },
   FeatureUnlock_120493_LockTip = {
     Text = "Completa Capitolo Astrale Capitolo 3: Normale per sbloccare"
@@ -36,10 +36,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Storia Principale: Capitolo Astrale Capitolo 4: Difficile"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "Completa il Capitolo Astrale Capitolo 3: Difficile e Capitolo 4: Normale per sbloccare"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Modalità Difficile di Storia Capitolo Astrale: Paradise sbloccata>"
+    Text = "Completa Capitolo Astrale Capitolo 3: Normale per sbloccare"
   },
   FeatureUnlock_120989_LockTip = {
     Text = "Non ancora disponibile"
@@ -70,7 +67,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Evento Arachne"
   },
   FeatureUnlock_126363_FeatureName = {
-    Text = "\"Indagine\" Capitolo Astrale Capitolo 5"
+    Text = "Capitolo Astrale Cap. 5"
   },
   FeatureUnlock_126363_LockTip = {
     Text = "Supera Capitolo Astrale Cap. 4: Normale"
@@ -82,10 +79,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Capitolo Astrale Cap. 5: Difficile"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "Supera Capitolo Astrale Cap. 4: Difficile e Cap. 5: Normale"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operazione \"Teatro del Destino\": Difficile Sbloccata>"
+    Text = "Supera Capitolo Astrale Cap. 4: Normale"
   },
   FeatureUnlock_128099_FeatureName = {
     Text = "Sala Giochi"
@@ -182,22 +176,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operazione\" Regno Astrale Capitolo 6 · Difficile"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "Sblocca dopo aver completato \"Operazione\" Regno Astrale Capitolo 5 · Difficile e Capitolo 6 · Normale"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operazione \"Quando la Montagna Banchetta\" · Difficile sbloccata>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "Si sblocca dopo aver completato \"Racconti dei Cinque Giorni\"·Normale"
-  },
-  FeatureUnlock_147084_LockTip = {
-    Text = "Non ancora disponibile"
-  },
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse:Si sblocca dopo aver completato la Storia Principale 1-2: Normale>"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "Attività Genesi Ogier"
+    Text = "Sblocca dopo aver completato \"Operazione\" Regno Astrale Capitolo 5 · Normale"
   },
   FeatureUnlock_147392_LockTip = {
     Text = "<Posse:Si sblocca dopo aver completato la Storia Principale 1-2: Normale>"
@@ -235,6 +214,48 @@ local Text_FeatureUnlock = readonly({
 
 <FeatureUnlockDesc:Mythag ha decifrato da antichi testi una formula di fusione per incidere i patti nei nuclei spirituali, in grado di potenziare notevolmente gli effetti di amplificazione dei patti. Provaci.
 Fondi un patto con un Risvegliatore per ottenere bonus aggiuntivi agli attributi primari.>]]
+  },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "Evento di Ogier · Spergiuro"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "Si sblocca dopo aver completato \"Racconti dei Cinque Giorni\"·Normale"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse:Si sblocca dopo aver completato la Storia Principale 1-2: Normale>"
+  },
+  FeatureUnlock_148883_LockTip = {
+    Text = "Non ancora disponibile"
+  },
+  FeatureUnlock_151449_FeatureName = {
+    Text = "\"Operazione\" Capitolo delle Stelle: Capitolo 7"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "Azzera Astral Reign Capitolo 9: Normale"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:L'Operazione \"L'ora delle stelle allineate · Testo provvisorio\" è ora disponibile>\n\n<FeatureUnlockDesc:Testo provvisorio>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "\"Operazione\" Capitolo delle Stelle: Capitolo 7 · Difficile"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "Azzera Astral Reign Capitolo 9: Normale"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "Evento di Vivian"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse:Si sblocca dopo aver completato la Storia Principale 1-2: Normale>"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "Evento Taisui"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse:Si sblocca dopo aver completato la Storia Principale 1-2: Normale>"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "Evento di Tulu: Re Divino"
   },
   FeatureUnlock_16955_FeatureName = {
     Text = "Sintesi materiali"
@@ -322,7 +343,7 @@ Fondi un patto con un Risvegliatore per ottenere bonus aggiuntivi agli attributi
     Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 4: Normale"
   },
   FeatureUnlock_16970_FeatureName = {
-    Text = "Reame Senza Luce"
+    Text = "Regno oscuro"
   },
   FeatureUnlock_16970_LockTip = {
     Text = "Si sblocca dopo aver completato la Storia Principale 2-4: Normale"
@@ -495,7 +516,7 @@ Supera la pressione negativa della Risonanza: nuove sfide ogni giorno.>]]
     Text = "Custode Livello 20"
   },
   FeatureUnlock_17000_FeatureName = {
-    Text = "Registro di Crescita"
+    Text = "Registro del Viaggio"
   },
   FeatureUnlock_17000_LockTip = {
     Text = "Si sblocca dopo aver completato la Storia principale 1-5: Normale"
@@ -514,10 +535,7 @@ Supera la pressione negativa della Risonanza: nuove sfide ogni giorno.>]]
     Text = "Indagine Capitolo 4: Difficile"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 3: Difficile e Capitolo 4: Normale"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Indagine \"Dove regna il silenzio\": Difficile Sbloccata>"
+    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 3: Normale"
   },
   FeatureUnlock_17004_FeatureName = {
     Text = "Gola di Schwarzschild"
@@ -541,7 +559,9 @@ Supera la pressione negativa della Risonanza: nuove sfide ogni giorno.>]]
   FeatureUnlock_17007_LockTip = {
     Text = "Si sblocca dopo aver completato la Storia Principale 1-13: Normale"
   },
-  FeatureUnlock_17008_FeatureName = {Text = "Curriculum"},
+  FeatureUnlock_17008_FeatureName = {
+    Text = "Registro del Corso"
+  },
   FeatureUnlock_17008_LockTip = {
     Text = "Si sblocca dopo aver completato la Storia principale 1-11: Normale"
   },
@@ -588,7 +608,7 @@ Supera la pressione negativa della Risonanza: nuove sfide ogni giorno.>]]
 <FeatureUnlockDesc:Usa "Nucleo puro" e "Nucleo di Lumen" per ottenere Risvegliatori e Ruote del Destino.
 Concede inoltre "Sedimento di Radix" per materiali rari nel Negozio Mythag.>]]
   },
-  FeatureUnlock_17016_FeatureName = {Text = "Alchimia"},
+  FeatureUnlock_17016_FeatureName = {Text = "Fucina"},
   FeatureUnlock_17016_LockTip = {
     Text = "Completa il Prologo"
   },
@@ -635,10 +655,7 @@ Concede inoltre "Sedimento di Radix" per materiali rari nel Negozio Mythag.>]]
     Text = "Indagine Capitolo 2: Difficile"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "Si sblocca dopo aver completato \"Indagine\" 1-8: Difficile"
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Indagine \"Eredità di Cera\": Difficile Sbloccata>"
+    Text = "Si sblocca dopo aver completato il Capitolo 1 della Storia principale: Normale"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "Raggiungi il Livello Custode 35"
@@ -685,7 +702,7 @@ Concede inoltre "Sedimento di Radix" per materiali rari nel Negozio Mythag.>]]
   FeatureUnlock_17035_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Rovine della Dissoluzione: Materiali Abilità Sbloccati>\n\n<FeatureUnlockDesc:Immergiti nella coscienza oltre gli eoni...\nSfrutta le caratteristiche del Reame per ottenere materiali di potenziamento delle Abilità del Risvegliatore.>"
   },
-  FeatureUnlock_17036_FeatureName = {Text = "Evento"},
+  FeatureUnlock_17036_FeatureName = {Text = "Ricompense"},
   FeatureUnlock_17036_LockTip = {
     Text = "Si sblocca dopo aver completato la Storia Principale 1-2 Normale"
   },
@@ -702,10 +719,7 @@ Concede inoltre "Sedimento di Radix" per materiali rari nel Negozio Mythag.>]]
     Text = "Indagine Capitolo 5: Difficile"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 4: Difficile e Capitolo 5: Normale"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Indagine \"Occhio del Ciclone\": Difficile Sbloccata>"
+    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 4: Normale"
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "Inno del Grembo"
@@ -751,13 +765,10 @@ Le Stat principali restano invariate.>]]
     Text = "Indagine Capitolo 3: Difficile"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "Si sblocca dopo aver completato \"Indagine\" 3-5: Normale e Capitolo 2: Difficile"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Indagine \"Attenti ai Segugi\": Difficile Sbloccata>"
+    Text = "Si sblocca dopo aver completato il Capitolo 2 della Storia principale: Normale"
   },
   FeatureUnlock_17045_FeatureName = {
-    Text = "Smantella Ruota"
+    Text = "Smantellamento Ruote"
   },
   FeatureUnlock_17045_LockTip = {
     Text = "Completa il Prologo"
@@ -805,11 +816,11 @@ Le Stat principali restano invariate.>]]
     Text = "Borsa di Scambio Traphase"
   },
   FeatureUnlock_17053_LockTip = {
-    Text = "Si sblocca dopo aver completato \"Operazione Indagine\" 3-2 · Normale"
+    Text = "Clear Faded Legacy 3-2: Normal"
   },
   FeatureUnlock_17054_FeatureName = {Text = "Traphase"},
   FeatureUnlock_17054_LockTip = {
-    Text = "Si sblocca dopo aver completato \"Operazione Indagine\" 3-2 · Normale"
+    Text = "Clear Faded Legacy 3-2: Normal"
   },
   FeatureUnlock_17054_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Traphase Disponibile>\n\n<FeatureUnlockDesc:Quando le fasi Argento interagiscono, un solo vincitore emerge.\nModalità di gioco bonus: le meccaniche possono cambiare stagionalmente.\nValuta attentamente l'investimento di risorse.>"
@@ -890,9 +901,6 @@ Le Stat principali restano invariate.>]]
   FeatureUnlock_17068_FeatureName = {
     Text = "Indagine Capitolo 1: Difficile"
   },
-  FeatureUnlock_17068_LockTip = {
-    Text = "Si sblocca dopo aver completato la Storia Principale 3-5: Normale"
-  },
   FeatureUnlock_17069_FeatureName = {
     Text = "Indagine: Modalità Difficile"
   },
@@ -906,10 +914,7 @@ Le Stat principali restano invariate.>]]
     Text = "Indagine Capitolo 6: Difficile"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 5: Difficile e Capitolo 6: Normale"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Indagine \"Stelle distorte\": Difficile Sbloccata>"
+    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 5: Normale"
   },
   FeatureUnlock_17071_FeatureName = {
     Text = "Nave del Mare Oscuro"
@@ -1094,7 +1099,7 @@ Invia squadre per revocare l'allerta Marea nera e ottenere Nucleo Spirituale Pri
     Text = "<Posse:Si sblocca dopo aver completato la Storia Principale 1-2: Normale>"
   },
   FeatureUnlock_38850_FeatureName = {
-    Text = "Camera del Tesoro di Wanda"
+    Text = "Lo scrigno dei tesori di Wanda"
   },
   FeatureUnlock_38850_LockTip = {
     Text = "Si sblocca dopo aver completato la Storia Principale 1-10: Normale"
@@ -1179,10 +1184,7 @@ Invia squadre per revocare l'allerta Marea nera e ottenere Nucleo Spirituale Pri
     Text = "Indagine Capitolo 7: Difficile"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 6: Difficile e Capitolo 7: Normale"
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Indagine \"Flusso del Desiderio\": Difficile Sbloccata>"
+    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 6: Normale"
   },
   FeatureUnlock_48922_FeatureName = {
     Text = "Indagine Capitolo 7: Follia"
@@ -1231,7 +1233,7 @@ Invia squadre per revocare l'allerta Marea nera e ottenere Nucleo Spirituale Pri
   FeatureUnlock_49301_LockTip = {
     Text = "Nessuna collezione correlata al momento"
   },
-  FeatureUnlock_49302_FeatureName = {Text = "Immagine"},
+  FeatureUnlock_49302_FeatureName = {Text = "Media"},
   FeatureUnlock_49302_LockTip = {
     Text = "Nessuna collezione correlata al momento"
   },
@@ -1241,9 +1243,7 @@ Invia squadre per revocare l'allerta Marea nera e ottenere Nucleo Spirituale Pri
   FeatureUnlock_49303_LockTip = {
     Text = "Nessuna collezione correlata al momento"
   },
-  FeatureUnlock_49304_FeatureName = {
-    Text = "Personaggio"
-  },
+  FeatureUnlock_49304_FeatureName = {Text = "Personaggi"},
   FeatureUnlock_49304_LockTip = {
     Text = "Nessuna collezione correlata al momento"
   },
@@ -1423,19 +1423,13 @@ Invia squadre per revocare l'allerta Marea nera e ottenere Nucleo Spirituale Pri
     Text = "Indagine Fine Ultima: Difficile"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 8: Difficile e Capitolo 9: Normale"
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Indagine \"Fine di un Lungo Sogno\": Difficile Sbloccata>"
+    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 8: Normale"
   },
   FeatureUnlock_58911_FeatureName = {
     Text = "Indagine Capitolo 8: Difficile"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 7: Difficile e Capitolo 8: Normale"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Storia Principale \"L'Ultima Sinfonia\": Difficile Sbloccata>"
+    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 7: Normale"
   },
   FeatureUnlock_58912_FeatureName = {
     Text = "Indagine Capitolo 8: Follia"
@@ -1482,9 +1476,6 @@ Invia squadre per revocare l'allerta Marea nera e ottenere Nucleo Spirituale Pri
   FeatureUnlock_68887_FeatureName = {
     Text = "Evento Clementine"
   },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "Evento Genesi Tulu"
-  },
   FeatureUnlock_68889_FeatureName = {
     Text = "Evento Tulu"
   },
@@ -1503,7 +1494,7 @@ Invia squadre per revocare l'allerta Marea nera e ottenere Nucleo Spirituale Pri
   FeatureUnlock_68894_FeatureName = {
     Text = "Evento Tana di Onyxia"
   },
-  FeatureUnlock_70556_FeatureName = {Text = "Evento"},
+  FeatureUnlock_70556_FeatureName = {Text = "Ricompense"},
   FeatureUnlock_70556_LockTip = {
     Text = "Nessuna collezione correlata al momento"
   },
@@ -1532,10 +1523,7 @@ Invia squadre per revocare l'allerta Marea nera e ottenere Nucleo Spirituale Pri
     Text = "Capitolo Astrale Capitolo 1: Difficile"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "Si sblocca dopo aver completato il Capitolo Astrale Capitolo 1: Normale"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Indagine \"Ritorno alla Grande Nebbia\": Difficile Sbloccata>"
+    Text = "Si sblocca dopo aver completato la Storia Principale Capitolo 9: Normale"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "Evento Replica dell'evento Murphy"
@@ -1592,10 +1580,7 @@ Invia squadre per revocare l'allerta Marea nera e ottenere Nucleo Spirituale Pri
     Text = "Capitolo Astrale Capitolo 2: Difficile"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "Si sblocca dopo aver completato il Capitolo Astrale Capitolo 1: Difficile e Capitolo 2: Normale"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Storia Principale \"Metamorfosi\": Difficile Sbloccata>"
+    Text = "Si sblocca dopo aver completato il Capitolo Astrale Capitolo 1: Normale"
   },
   FeatureUnlock_80318_FeatureName = {
     Text = "Capitolo Astrale Capitolo 2"
@@ -1652,10 +1637,7 @@ Invia squadre per revocare l'allerta Marea nera e ottenere Nucleo Spirituale Pri
     Text = "Storia principale Capitolo Astrale: Capitolo 3: Difficile"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "Si sblocca dopo aver completato il Capitolo Astrale Capitolo 2: Difficile e Capitolo 3: Normale"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Indagine \"Gala dell'Ossario\": Difficile Sbloccata>"
+    Text = "Si sblocca dopo aver completato il Capitolo Astrale Capitolo 3: Normale"
   },
   FeatureUnlock_91238_LockTip = {
     Text = "<Posse:Si sblocca dopo aver completato la Storia Principale 1-2: Normale>"

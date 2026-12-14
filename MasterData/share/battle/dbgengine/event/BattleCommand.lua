@@ -38,4 +38,11 @@ BattleCommand.IgnoreWaitingCommands = {
   [BattleCommand.lg_RewindToBout] = true,
   [BattleCommand.lg_UpdatePrivilegeLevel] = true
 }
+BattleCommand.IgnoreRewindHasActionCommands = {
+  [BattleCommand.lg_ChangeGameSpeed] = true,
+  [BattleCommand.lg_RewindToBout] = true,
+  [BattleCommand.lg_BoutEnd] = true,
+  [BattleCommand.lg_Giveup] = true,
+  [BattleCommand.lg_ClientAction] = true
+}
 return BattleCommand

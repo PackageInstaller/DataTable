@@ -144,8 +144,7 @@ function ArtCollectionController:Sort(list, elementIsTable)
 end
 
 function ArtCollectionController:IsUnlock(cfgId)
-  do return ArtCollectionModel.Instance.IsUnlock, ArtCollectionModel.Instance end
-  return ArtCollectionModel.Instance.IsUnlock, ArtCollectionModel.Instance, cfgId
+  return ArtCollectionModel.Instance:IsUnlock(cfgId)
 end
 
 function ArtCollectionController:OpenArtCollectionView()

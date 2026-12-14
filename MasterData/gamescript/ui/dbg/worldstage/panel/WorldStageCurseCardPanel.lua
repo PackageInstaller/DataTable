@@ -17,11 +17,9 @@ function WorldStageCurseCardPanel:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Desc, function()
     if 1 == #self.cardInfo then
-      do return LT.Text end
-      return LT.Text, "获得一张诅咒卡"
+      return LT.Text("获得一张诅咒卡")
     elseif 2 == #self.cardInfo then
-      do return LT.Text end
-      return LT.Text, "获得两张诅咒卡"
+      return LT.Text("获得两张诅咒卡")
     else
       return ""
     end
@@ -29,8 +27,7 @@ function WorldStageCurseCardPanel:OnBind(binder)
   binder:BindZ1Button(self.ui.UI_Common_Item_Btn_2, System.fn(self, self.OnBtnConfirm), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Common_Button_Confirm"
+    return LT.Text("Common_Button_Confirm")
   end, nil, nil, nil)
   for i = 1, 2 do
     if self.cardInfo[i] then

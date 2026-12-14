@@ -70,8 +70,7 @@ local function create_dir(dir)
 end
 
 function M.get_os()
-  do return end
-  return E.Sysinfo.os, nil
+  return E.Sysinfo.os()
 end
 
 local function calc_total_bytes()

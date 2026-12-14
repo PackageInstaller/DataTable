@@ -3,136 +3,136 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_ServerList = readonly({
   ServerList_10_ServerName = {
-    Text = "Privater Server - JYB (Instabil)"
+    Text = "Persönlicher Anzug-JYB (instabil)"
   },
   ServerList_11_ServerName = {
-    Text = "Wöchentlicher Versionsserver - Intranet"
+    Text = "Wöchentliche Version - Intern"
   },
   ServerList_12_ServerName = {
-    Text = "Persönlicher Server - Wu (Instabil)"
+    Text = "Persönlicher Anzug-Wu (instabil)"
   },
   ServerList_13_ServerName = {
-    Text = "Privater Server-ZZH (Instabil)"
+    Text = "Persönlicher Anzug-ZZH (instabil)"
   },
   ServerList_14_ServerName = {
-    Text = "Privater Server-ZYT (Instabil)"
+    Text = "Persönlicher Anzug-ZYT (instabil)"
   },
   ServerList_15_ServerName = {
-    Text = "Persönlicher Server - CHK (Instabil)"
+    Text = "Persönlicher Anzug-CHK (instabil)"
   },
   ServerList_17_ServerName = {
-    Text = "Persönlicher Server - WL (Instabil)"
+    Text = "Persönlicher Anzug-WL (instabil)"
   },
   ServerList_18_ServerName = {
-    Text = "Persönlicher Server-YL (Instabil)"
+    Text = "Persönlicher Anzug-YL (instabil)"
   },
   ServerList_19_ServerName = {
-    Text = "Persönlicher Server - TZX (Instabil)"
+    Text = "Persönlicher Anzug-TZX (instabil)"
   },
   ServerList_1_ServerName = {
-    Text = "Erstes Auditorium"
+    Text = "Erste Halle"
   },
   ServerList_20_ServerName = {
-    Text = "Persönlicher Server - BEAU"
+    Text = "Persönlicher Anzug-BEAU"
   },
   ServerList_21_ServerName = {
-    Text = "Privater Server-BJJ"
+    Text = "Persönlicher Anzug-BJJ"
   },
   ServerList_22_ServerName = {
-    Text = "Persönlicher Server - YCM (Instabil)"
+    Text = "Persönlicher Anzug-YCM (instabil)"
   },
   ServerList_23_ServerName = {
-    Text = "Privater Server-TL (Instabil)"
+    Text = "Persönlicher Anzug-TL (instabil)"
   },
   ServerList_24_ServerName = {
-    Text = "Persönlicher Server-LY-Local"
+    Text = "Persönlicher Anzug-LY-Local"
   },
   ServerList_25_ServerName = {
-    Text = "Persönlicher Server - LY-Remote"
+    Text = "Persönlicher Anzug-LY-Remote"
   },
   ServerList_26_ServerName = {
-    Text = "Persönlicher Server - LZP (Instabil)"
+    Text = "Persönlicher Anzug-LZP (instabil)"
   },
   ServerList_27_ServerName = {
-    Text = "Persönlicher Server - CSC2"
+    Text = "Persönlicher Anzug-CSC2"
   },
   ServerList_28_ServerName = {
-    Text = "Persönlicher Server - ZD"
+    Text = "Persönlicher Anzug-ZD"
   },
   ServerList_29_ServerName = {
-    Text = "Persönlicher Server - ZKN"
+    Text = "Persönlicher Anzug-ZKN"
   },
   ServerList_2_ServerName = {
-    Text = "Wöchentliche Version (Außenserver)"
+    Text = "Wöchentliche Version - Extern"
   },
   ServerList_30_ServerName = {
-    Text = "Persönlicher Server - LHH1"
+    Text = "Persönlicher Anzug-LHH1"
   },
   ServerList_31_ServerName = {
-    Text = "Persönlicher Server-hf"
+    Text = "Persönlicher Anzug-hf"
   },
   ServerList_32_ServerName = {
-    Text = "Persönlicher Server - hyf"
+    Text = "Persönlicher Anzug-hyf"
   },
   ServerList_33_ServerName = {
-    Text = "Persönlicher Server - liym"
+    Text = "Persönlicher Anzug-liym"
   },
   ServerList_34_ServerName = {
-    Text = "Persönlicher Server - lzz"
+    Text = "Persönlicher Anzug-lzz"
   },
   ServerList_35_ServerName = {
-    Text = "Persönlicher Server - jhl"
+    Text = "Persönlicher Anzug-jhl"
   },
   ServerList_36_ServerName = {
-    Text = "UX Exklusiv-Server"
+    Text = "UX-Spezialserver"
   },
   ServerList_37_ServerName = {
-    Text = "Dedizierter Server - Plattform-Testserver"
+    Text = "Exklusiv-Server - Plattform-Testserver"
   },
   ServerList_38_ServerName = {
-    Text = "Test-Intern(freigeben)"
+    Text = "Test-Intern (release)"
   },
   ServerList_39_ServerName = {
-    Text = "Test Server - Entwicklung (Kandidat)"
+    Text = "Test-Entwicklung (candidate)"
   },
   ServerList_3_ServerName = {
-    Text = "Planungsserver (Bei Bedarf aktualisieren)"
+    Text = "Testserver (nach Bedarf aktualisieren)"
   },
   ServerList_40_ServerName = {
-    Text = "Persönlicher Server - yzx"
+    Text = "Persönlicher Anzug-yzx"
   },
   ServerList_41_ServerName = {
-    Text = "Persönlicher Server - TEST"
+    Text = "Persönlicher Anzug-TEST"
   },
   ServerList_42_ServerName = {
-    Text = "Privater Server - BWG"
+    Text = "Persönlicher Anzug-bwg"
   },
   ServerList_43_ServerName = {
-    Text = "Internes QA-Server für alle Umgebungen"
+    Text = "QA-Umgebung für das gesamte Intranet"
   },
   ServerList_44_ServerName = {
-    Text = "Persönlicher Server - Sihua"
+    Text = "Persönlicher Anzug-Sihua"
   },
   ServerList_45_ServerName = {
-    Text = "Exklusiver Server - Zweiwöchentliche Version für Übersee"
+    Text = "Exklusiv-Server - Zwei-Wochen-Version"
   },
   ServerList_4_ServerName = {
     Text = "QA1-Server (instabil)"
   },
   ServerList_5_ServerName = {
-    Text = "QA2-Server (beibehalten)"
+    Text = "QA2-Server (behalten)"
   },
   ServerList_6_ServerName = {
-    Text = "QA6-Server (Behalten)"
+    Text = "QA6-Server (behalten)"
   },
   ServerList_7_ServerName = {
-    Text = "Entwicklungsserver (Häufig Aktualisiert)"
+    Text = "Entwicklungsserver (wird ständig aktualisiert)"
   },
   ServerList_8_ServerName = {
-    Text = "Mid-Platform-Test - Yuan Yang (Instabil)"
+    Text = "Mittlere Testplattform-Yuan Yang (instabil)"
   },
   ServerList_9_ServerName = {
-    Text = "Privater Server - LHH (Instabil)"
+    Text = "Persönlicher Anzug-LHH (instabil)"
   }
 })
 return Text_ServerList

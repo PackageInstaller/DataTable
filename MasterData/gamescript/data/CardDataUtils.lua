@@ -41,6 +41,25 @@ function CardDataUtils.AddCard(cardInfo)
   return card
 end
 
+function CardDataUtils.OnSyncCard(data)
+  local changed = false
+  for _, card in pairs(data) do
+    if card.type == "add" then
+      CardDataUtils.AddCard(card)
+      changed = true
+    elseif card.type == "remove" then
+      CardDataUtils.RemoveCard(card.uid)
+      changed = true
+    elseif card.type == "update" then
+      CardDataUtils.UpdateCard(card.uid, card)
+      changed = true
+    end
+  end
+  if changed and WorldStageMainModel.Instance then
+    WorldStageMainModel.Instance:OnCardCountChanged()
+  end
+end
+
 function CardDataUtils.RemoveCard(uid)
   for index, card in ipairs(DataCenter.cardData.cardBag) do
     if card.uid == uid then
@@ -130,8 +149,7 @@ function CardDataUtils.GetCardInfo(uid)
       return card
     end
   end
-  do return CardDataUtils.GetCardFromBag end
-  return CardDataUtils.GetCardFromBag, uid, uid
+  return CardDataUtils.GetCardFromBag(uid)
 end
 
 function CardDataUtils.GetCardFromBag(uid)
@@ -261,19 +279,11 @@ function CardDataUtils.GetAllCanSaleCard()
 end
 
 function CardDataUtils.ShowBattleCardPanel(params, maskClickClose)
-  UIManager.Instance:Reopen(Urls.BattleCardPanel, params, maskClickClose)
+  UIManager.Instance:Reopen(Urls.WorldStageBattleCardView, params, maskClickClose)
 end
 
 function CardDataUtils.CloseCardRemovePanel()
   UIManager.Instance:CloseByUrl(Urls.CardRemovePanel)
-end
-
-function CardDataUtils.ReopneShopCardChoosePanel(data)
-  UIManager.Instance:Reopen(Urls.ShopChooseCardPanel, data)
-end
-
-function CardDataUtils.CloseShopCardChoosePanel()
-  UIManager.Instance:CloseByUrl(Urls.ShopChooseCardPanel)
 end
 
 function CardDataUtils.ShowCardGainAnim(tid, callback, source)
@@ -303,8 +313,7 @@ function CardDataUtils.ReplaceDescArgs(desc, descArgs, cnDesc)
   local slots = SkillUtils.ParseCnDescSlots(cnDesc)
   local replaceParam = SkillUtils.BuildDescArgsReplaceParam(slots, descArgs.curValues)
   desc = SkillUtils.ReplaceDescArgPlaceholders(desc, slots, replaceParam)
-  do return StateDataUtils.ReplacePosAwakerNameText end
-  return StateDataUtils.ReplacePosAwakerNameText, desc, slots, replaceParam
+  return StateDataUtils.ReplacePosAwakerNameText(desc)
 end
 
 function CardDataUtils.GetCardKeywordTips(cardTid, uid, cardLevel, stateList, awakerData)
@@ -544,8 +553,7 @@ function CardDataUtils.GetWordEffectSkillName(wordEffectKey, wordEffectValue, aw
 end
 
 function CardDataUtils.HasDynamicArgs(desc)
-  do return string.find, desc end
-  return string.find, desc, "%b[]"
+  return string.find(desc, "%b[]")
 end
 
 function CardDataUtils.ReplaceDynamicArgsInDesc(desc, replaceFunc)
@@ -600,8 +608,7 @@ function CardDataUtils.GetCardName(configId, cardUid)
   local awakerData = CardDataUtils.GetCardAwakerData(cardUid, cardCfg)
   local breakSkillLevel, potencyLevel = CardDataUtils.GetCardSkillBreakLevels(awakerData)
   local skillName = BattleSkillUtils.GetSkillName(cardCfg, breakSkillLevel, potencyLevel, {awaker = awakerData, card = card})
-  do return LT.Text end
-  return LT.Text, skillName, potencyLevel, {awaker = awakerData, card = card}
+  return LT.Text(skillName)
 end
 
 function CardDataUtils.GetSkillCfg(skillId)
@@ -658,8 +665,7 @@ function CardDataUtils.GetCardIcon(skillId, skillLevel, cardUid, curSkin)
   if not cfg.AwakerID then
     return resPath
   end
-  do return AwakerDataUtils.ReplaceSkinRes, resPath, awakerTid end
-  return AwakerDataUtils.ReplaceSkinRes, resPath, awakerTid, skinResNum, AwakerDataUtils.ReplaceSkinRes(stateCfg.CardBgState, awakerTid, skinResNum)
+  return AwakerDataUtils.ReplaceSkinRes(resPath, awakerTid, skinResNum)
 end
 
 function CardDataUtils.GetCardConfig(configId)
@@ -672,8 +678,7 @@ end
 
 function CardDataUtils.GetCardLevelDesc(cardLv)
   assert(cardLv, "cardLv 为空")
-  do return LT.Textf, "CardLevel" end
-  return LT.Textf, "CardLevel", cardLv
+  return LT.Textf("CardLevel", cardLv)
 end
 
 function CardDataUtils.IsShowCardLevel(configId)
@@ -688,8 +693,7 @@ function CardDataUtils.GetCardDescription(skillId, skillLevel, cardUid, awakerDa
     card = CardDataUtils.GetCardInfo(cardUid)
     cardArgs = card and card.descArgs
     if #(card and card.composeCardUids or {}) > 0 then
-      do return CardDataUtils.GetCardComposeDesc, card, card.composeCardUids, skillLevel, awakerData end
-      return CardDataUtils.GetCardComposeDesc, card, card.composeCardUids, skillLevel, awakerData, useBattleDesc, nil, nil, nil, nil
+      return CardDataUtils.GetCardComposeDesc(card, card.composeCardUids, skillLevel, awakerData, useBattleDesc)
     end
   end
   local skillCfg = DT.Skill[skillId]
@@ -708,8 +712,7 @@ function CardDataUtils.GetCardDescription(skillId, skillLevel, cardUid, awakerDa
     card.ignoreStateDesc = true
   end
   local desc = SkillUtils.GetAwakerSkillDesc(awakerData, skillId, skillLevel, cardArgs, card, stateList, nil, useBattleDesc)
-  do return LT.Text end
-  return LT.Text, desc, skillLevel, cardArgs, card, stateList, nil, useBattleDesc
+  return LT.Text(desc)
 end
 
 function CardDataUtils.GetCardComposeDesc(card, composeCardUids, skillLevel, awakerData, useBattleDesc)
@@ -727,8 +730,7 @@ function CardDataUtils.GetCardComposeDesc(card, composeCardUids, skillLevel, awa
   if stateDesc and "" ~= stateDesc then
     table.insert(cardDescs, stateDesc)
   end
-  do return table.concat, cardDescs, LangTable.GetDescJoinSeparator() end
-  return table.concat, cardDescs, LangTable.GetDescJoinSeparator()
+  return table.concat(cardDescs, LangTable.GetDescJoinSeparator())
 end
 
 function CardDataUtils.GetCardTid(card)
@@ -900,7 +902,7 @@ function CardDataUtils.SortCardsByActorOrder(cards, order)
     if card then
       local tid = card.configId or card.tid
       local cardCfg = card.cardCfg or DT.Item[tid]
-      if cardCfg.ActorID then
+      if cardCfg and cardCfg.ActorID then
         if not cardDic[cardCfg.ActorID] then
           cardDic[cardCfg.ActorID] = {}
         end
@@ -924,6 +926,9 @@ function CardDataUtils.SortCardsByActorOrder(cards, order)
     local bTid = b.configId or b.tid
     local cardCfgA = a.cardCfg or DT.Item[aTid]
     local cardCfgB = b.cardCfg or DT.Item[bTid]
+    if not cardCfgA or not cardCfgB then
+      return false
+    end
     local roleA = cardCfgA.ActorID
     local roleB = cardCfgB.ActorID
     local roleIndexA = teamDic[roleA]
@@ -935,21 +940,16 @@ function CardDataUtils.SortCardsByActorOrder(cards, order)
         local slotA = cardDic[roleA][aTid]
         local slotB = cardDic[roleB][bTid]
         if slotA == slotB then
-          do return compare, a.uid end
-          return compare, a.uid, b.uid
+          return compare(a.uid, b.uid)
         end
-        do return compare, slotA end
-        return compare, slotA, slotB
+        return compare(slotA, slotB)
       end
-      do return compare, roleIndexA end
-      return compare, roleIndexA, roleIndexB, slotA, slotB
+      return compare(roleIndexA, roleIndexB)
     else
       if roleSortA == roleSortB and roleSortA == notActorCard then
-        do return compare, a.uid end
-        return compare, a.uid, b.uid, slotA, slotB
+        return compare(a.uid, b.uid)
       end
-      do return compare, roleSortA end
-      return compare, roleSortA, roleSortB, slotA, slotB
+      return compare(roleSortA, roleSortB)
     end
   end
   
@@ -986,8 +986,7 @@ function CardDataUtils.GetCardCostWithState(cost, cardUid)
       cost = cost + cmdParser:GetValueByCmd(stateCfg.ExistProperty[card_cost])
     end
   end
-  do return math.max, 0 end
-  return math.max, 0, cost, ipairs(stateList)
+  return math.max(0, cost)
 end
 
 return CardDataUtils

@@ -1,13 +1,12 @@
 local PVPRankCfgItem, Super = System.NewComponent("PVPRankCfgItem")
 
-function PVPRankCfgItem:ctor(obj, rankRow, selfRewardRankIndex, rankType, seasonTid, playersNum)
+function PVPRankCfgItem:ctor(obj, rankRow, selfRewardRankIndex, rangeFrom, rangeTo)
   Super.ctor(self)
   self.ui = UI_Pvp_Item_RankingResource(obj)
   self.rankRow = rankRow
   self.selfRewardRankIndex = selfRewardRankIndex or 0
-  self.rankType = rankType
-  self.seasonTid = seasonTid
-  self.playersNum = playersNum or 0
+  self.rangeFrom = rangeFrom or 0
+  self.rangeTo = rangeTo or 0
 end
 
 function PVPRankCfgItem:OnBind(binder)
@@ -15,11 +14,8 @@ function PVPRankCfgItem:OnBind(binder)
   self.binder:SetText(self.ui.Text_Positioning, LT.Text(self.rankRow.Name))
   self.binder:SetImage(self.ui.Image_Positioning, self.rankRow.RankIcon)
   ColorUtils.SetRankTitleColor(binder, self.rankRow.RankIcon, self.ui.Text_Positioning)
-  self.playersNum = math.max(self.playersNum or 0, 100)
-  local miniCount = math.floor((self.rankRow.RankLowerInterval or 0) * self.playersNum / 100)
-  local maxCount = math.floor((self.rankRow.RankUpperInterval or 0) * self.playersNum / 100)
-  local from = miniCount + 1
-  local to = math.max(maxCount, from)
+  local from = self.rangeFrom
+  local to = self.rangeTo
   if from < to then
     binder:SetText(self.ui.Text_Ranking_01, LT.Textf("TheNth", from))
     binder:SetText(self.ui.Text_Ranking_02, LT.Textf("TheNth", to))

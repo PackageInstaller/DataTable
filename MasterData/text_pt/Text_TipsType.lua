@@ -11,7 +11,7 @@ local Text_TipsType = readonly({
     Text = "Confirmar mudança de resolução"
   },
   TipsType_100002_Desc = {
-    Text = "Esperando {s1} aceitar um convite para revanche"
+    Text = "Aguardando {s1} aceitar o convite para outra partida..."
   },
   TipsType_100002_RightBtnDesc = {Text = "Cancelar"},
   TipsType_100002_Title = {
@@ -491,10 +491,10 @@ local Text_TipsType = readonly({
     Text = "Reparo concluído"
   },
   TipsType_10133_Desc = {
-    Text = "O GM não conseguiu encontrar o item correspondente ao nome do item [\"..arg1..\"]"
+    Text = "O GM não encontrou o item correspondente ao nome do item [{s1}]."
   },
   TipsType_10134_Desc = {
-    Text = "Evento [\"..arg1..\"] não existe"
+    Text = "O evento [{s1}] não existe."
   },
   TipsType_10135_Desc = {
     Text = "Atual: pressione {s1}"
@@ -610,9 +610,7 @@ local Text_TipsType = readonly({
   TipsType_10172_Desc = {
     Text = "Mudança bem-sucedida"
   },
-  TipsType_10173_Desc = {
-    Text = "Copiado para a área de transferência"
-  },
+  TipsType_10173_Desc = {Text = "Copiado"},
   TipsType_10174_Desc = {
     Text = "Cartão de comando obtido com sucesso"
   },
@@ -720,7 +718,7 @@ local Text_TipsType = readonly({
     Text = "É necessário que {s1} atinja o nível {s2} para poder realizar o Despertar Espiritual"
   },
   TipsType_10210_Desc = {
-    Text = "\"{s1}\" é insuficiente"
+    Text = "\"{s1}\" insuficiente"
   },
   TipsType_10211_Desc = {
     Text = "Ainda não possui \"{s1}\""
@@ -732,7 +730,7 @@ local Text_TipsType = readonly({
     Text = "Por favor, escolha os recursos primeiro"
   },
   TipsType_10214_Desc = {
-    Text = "\"{s1}\" é insuficiente"
+    Text = "\"{s1}\" insuficiente"
   },
   TipsType_10215_Desc = {
     Text = "Sucesso ao subir de nível"
@@ -902,7 +900,7 @@ local Text_TipsType = readonly({
   },
   TipsType_10271_Desc = {Text = "Confirmar"},
   TipsType_10272_Desc = {
-    Text = "Servidor não disponível, tente novamente mais tarde"
+    Text = "O servidor ainda não está disponível. Tente novamente mais tarde."
   },
   TipsType_10273_Desc = {
     Text = "Operação bem-sucedida"
@@ -1263,7 +1261,7 @@ local Text_TipsType = readonly({
     Text = "Energia de todos os Despertados aumentada"
   },
   TipsType_10395_Desc = {
-    Text = "Requer o uso do \"Olho\" para desbloquear"
+    Text = "Necessário usar \"olho\" para desbloquear"
   },
   TipsType_10396_Desc = {
     Text = "Marcações bem-sucedidas"
@@ -1371,7 +1369,7 @@ local Text_TipsType = readonly({
     Text = "Nível de iluminação já atingiu o limite"
   },
   TipsType_10434_Desc = {
-    Text = "\"{s1}\" é insuficiente"
+    Text = "\"{s1}\" insuficiente"
   },
   TipsType_10435_Desc = {
     Text = "Sem este item à venda"
@@ -1736,7 +1734,7 @@ local Text_TipsType = readonly({
     Text = "Já possui esta criação, não pode obter novamente"
   },
   TipsType_10558_Desc = {
-    Text = "Sobre recuperar o conteúdo da área de transferência do sistema e <Positive:[Colar]> isso, \nConfirmar?"
+    Text = "Prestes a recuperar o conteúdo da área de transferência do sistema e realizar <Positive:[Colar]>\nTem certeza?"
   },
   TipsType_10558_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_10558_RightBtnDesc = {Text = "Confirmar"},
@@ -1768,7 +1766,7 @@ local Text_TipsType = readonly({
     Text = "Anomalia na comunicação do chip de prata, por favor, verifique a rede e tente novamente({s1})"
   },
   TipsType_10566_Desc = {
-    Text = "Comunicação de núcleo de prata anormal, por favor, tente novamente mais tarde ({s1})"
+    Text = "Erro de comunicação do Núcleo de prata, tente novamente mais tarde({s1})."
   },
   TipsType_10567_Desc = {
     Text = "Falha ao obter informações do servidor! {s1}"
@@ -1973,12 +1971,12 @@ local Text_TipsType = readonly({
     Text = "Carta será descartada"
   },
   TipsType_10626_Desc = {
-    Text = "No Steam, por favor ative a seguinte configuração: \n[Configurações do Steam - Dentro do Jogo - Ativar a Sobreposição do Steam]\ne reinicie o jogo para que tenha efeito."
+    Text = "Por favor, ative a seguinte opção no Steam:\n[Configurações do Steam - No jogo - Ativar interface do Steam no jogo]\nE reinicie o jogo para aplicar"
   },
   TipsType_10626_RightBtnDesc = {Text = "Confirmar"},
   TipsType_10626_Title = {Text = "Dica"},
   TipsType_10628_Desc = {
-    Text = "O novo nome não pode ser igual ao atual"
+    Text = "O novo nome não pode ser igual ao atual."
   },
   TipsType_10629_Desc = {
     Text = "Insira {s1}~{s2} caracteres"
@@ -2049,7 +2047,7 @@ local Text_TipsType = readonly({
     Text = "Não obteve a chave"
   },
   TipsType_10646_Desc = {
-    Text = "\"{s1}\" é insuficiente"
+    Text = "\"{s1}\" insuficiente"
   },
   TipsType_10647_Desc = {
     Text = "A investigação do evento ainda não foi iniciada, {s1}"
@@ -2094,7 +2092,7 @@ local Text_TipsType = readonly({
     Text = "Desbloqueado após o despertar do despertador no nível {s1}"
   },
   TipsType_10709_Desc = {
-    Text = "\"{s1}\" é insuficiente"
+    Text = "\"{s1}\" insuficiente"
   },
   TipsType_10710_Desc = {Text = "Esgotado"},
   TipsType_10711_Desc = {
@@ -2131,7 +2129,7 @@ local Text_TipsType = readonly({
     Text = "Mudou para 2x"
   },
   TipsType_10722_Desc = {
-    Text = "Entrada do campus congestionada, tente novamente mais tarde"
+    Text = "A entrada do campus está congestionada, tente novamente mais tarde."
   },
   TipsType_10723_Desc = {
     Text = "Salvo com sucesso"
@@ -2196,9 +2194,7 @@ local Text_TipsType = readonly({
   TipsType_10745_Desc = {
     Text = "Data de aniversário incorreta, não é possível definir"
   },
-  TipsType_10746_Desc = {
-    Text = "Copiado para a área de transferência"
-  },
+  TipsType_10746_Desc = {Text = "Copiado"},
   TipsType_10747_Desc = {
     Text = "Curtir com sucesso"
   },
@@ -2227,7 +2223,7 @@ local Text_TipsType = readonly({
     Text = "Desbloqueio bem-sucedido"
   },
   TipsType_10756_Desc = {
-    Text = "Nenhum material empilhável disponível para inserir"
+    Text = "Nenhum material de Nível de empilhamento disponível"
   },
   TipsType_10757_Desc = {
     Text = "{s1} já participou de um desafio nesta atividade hoje e não pode ser usado novamente"
@@ -2278,7 +2274,7 @@ local Text_TipsType = readonly({
   },
   TipsType_10812_Desc = {Text = "Equipado"},
   TipsType_10813_Desc = {
-    Text = "Você tem certeza de que deseja excluir o plano [{s1}]?"
+    Text = "Deseja confirmar a exclusão do plano [{s1}]?"
   },
   TipsType_10813_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_10813_RightBtnDesc = {Text = "Confirmar"},
@@ -2298,7 +2294,7 @@ local Text_TipsType = readonly({
     Text = "Agente de hoje concluído, não pode ser repetido"
   },
   TipsType_10821_Desc = {
-    Text = "Atualmente, não há recursos, por favor, volte mais tarde"
+    Text = "Nenhum suprimento disponível no momento, confira novamente mais tarde."
   },
   TipsType_10822_Desc = {
     Text = "Evento encerrado"
@@ -2310,7 +2306,7 @@ local Text_TipsType = readonly({
     Text = "Limite de reabastecimento atingido, sem mais estoque disponível"
   },
   TipsType_10825_Desc = {
-    Text = "\"{s1}\" é insuficiente"
+    Text = "\"{s1}\" insuficiente"
   },
   TipsType_10826_Desc = {
     Text = "Sementes especiais esgotadas, escolha plantar para resetar"
@@ -2384,13 +2380,13 @@ local Text_TipsType = readonly({
     Text = "Completar a \"Opção de Investigação\" 1-15·Normal para desbloquear a cena de \"Lembrança\""
   },
   TipsType_10906_Desc = {
-    Text = "\"Reality Verge\" é insuficiente"
+    Text = "Ponto de partida real insuficiente"
   },
   TipsType_10907_Desc = {
     Text = "Desbloqueado"
   },
   TipsType_10908_Desc = {
-    Text = "{s1} o nível de Despertar Espiritual está completo, continuar a receber transformará em <TipsHighlightText:\"Fragmento de Rebobinagem da Alma ×2>. Você confirma o Despertar?"
+    Text = "{s1} O Nível de Iluminação atingiu o máximo. Os ganhos subsequentes serão convertidos em <TipsHighlightText:\"Fragmento de Gnose Refinada\" × 2>, <TipsHighlightText:\"Sedimento Raiz\" × 250>. Deseja confirmar o despertar?"
   },
   TipsType_10908_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_10908_RightBtnDesc = {Text = "Confirmar"},
@@ -2617,7 +2613,7 @@ local Text_TipsType = readonly({
   TipsType_20027_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20027_RightBtnDesc = {Text = "Confirmar"},
   TipsType_20028_Desc = {
-    Text = "Fechar esta interface resultará na perda de pegar [{s1}]. Prosseguir?"
+    Text = "Fechar esta interface abandonará a coleta de [{s1}], deseja abandonar?"
   },
   TipsType_20028_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20028_RightBtnDesc = {Text = "Confirmar"},
@@ -3251,7 +3247,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Confirmação de compra"
   },
   TipsType_20107_Desc = {
-    Text = "Você tem certeza de que deseja selecionar <Blue:{s1}>?"
+    Text = "Tem certeza que deseja selecionar <Blue:{s1}>?"
   },
   TipsType_20107_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20107_RightBtnDesc = {Text = "Confirmar"},
@@ -3437,7 +3433,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Confirmação de Investigação"
   },
   TipsType_20132_Desc = {
-    Text = "Se <TipsHighlightText:Fragmentos do Pacto> forem suficientes, eles serão consumidos primeiro quando verificados.\nSe insuficientes, <TipsHighlightText:\"{s1}\"> serão automaticamente consumidos para equilibrar a diferença."
+    Text = "Após selecionar, se <TipsHighlightText:pacto de fragmento> for suficiente, consuma primeiro o fragmento.\nCaso o fragmento não seja suficiente, consuma automaticamente <TipsHighlightText:\"{s1}\"> para completar o fragmento"
   },
   TipsType_20132_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20132_RightBtnDesc = {
@@ -3447,7 +3443,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Reabastecimento automático"
   },
   TipsType_20133_Desc = {
-    Text = "Você deseja aprofundar <TipsHighlightText:\"{s1}\"> com Gnosis?"
+    Text = "Deseja aprofundar o conhecimento de <TipsHighlightText:\"{s1}\">?"
   },
   TipsType_20133_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20133_RightBtnDesc = {Text = "Confirmar"},
@@ -3465,7 +3461,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Confirmação de Investigação"
   },
   TipsType_20137_Desc = {
-    Text = "Confirmar o consumo de <Blue:\"{s1}\"×{s2}> para desbloquear esta faixa?"
+    Text = "Desbloquear esta faixa com <Blue:\"{s1}\"*{s2}>?"
   },
   TipsType_20137_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20137_RightBtnDesc = {Text = "Confirmar"},
@@ -3481,7 +3477,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Confirmação de desbloqueio"
   },
   TipsType_20139_Desc = {
-    Text = "Você tem certeza de que deseja consumir <Blue:\"{s1}\"×{s3}> para desbloquear <Blue:\"{s2}\"?>?"
+    Text = "Desbloquear <Blue:\"{s2}\"> com <Blue:\"{s1}\"*{s3}>?"
   },
   TipsType_20139_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20139_RightBtnDesc = {Text = "Confirmar"},
@@ -3489,7 +3485,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Confirmação de desbloqueio"
   },
   TipsType_20140_Desc = {
-    Text = "<Blue:\"{s1}\">Você atingiu o limite máximo. Solicitar mais não concederá itens adicionais. Você deseja solicitar?"
+    Text = "<Blue:{s1}> A capacidade máxima de posse foi alcançada, se continuar a receber, não poderá obter este item. Deseja receber?"
   },
   TipsType_20140_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20140_RightBtnDesc = {Text = "Confirmar"},
@@ -3587,7 +3583,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Dica de conversão"
   },
   TipsType_20160_Desc = {
-    Text = "Você desbloqueou <TipsHighlightText:\"{s1}\">\nOs benefícios de desbloqueio gratuitos deste evento oferecerão a você a seguinte compensação."
+    Text = "Você desbloqueou <TipsHighlightText:\"{s1}\">\nO benefício gratuito desta atividade fornecerá a você a seguinte compensação."
   },
   TipsType_20160_RightBtnDesc = {Text = "Confirmar"},
   TipsType_20160_Title = {
@@ -3658,7 +3654,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Agora você pode ir para o \"Mergulho dos Sonhos\"!"
   },
   TipsType_20173_Desc = {
-    Text = "Você agora pode ir para \"Traphase\"!"
+    Text = "Agora você está qualificado para entrar na \"Traphase\"!"
   },
   TipsType_20174_Desc = {
     Text = "Agora você pode ir para \"Operação de Investigação - Difícil\"!"
@@ -3711,7 +3707,7 @@ Efeito da pesquisa: {s2}]]
   },
   TipsType_20187_LeftBtnDesc = {Text = "Confirmar"},
   TipsType_20188_Desc = {
-    Text = "Espaço de armazenamento insuficiente. É necessário reservar pelo menos {s1} de espaço de armazenamento, caso contrário, pode causar perda de recursos durante a execução. Deseja continuar o download?"
+    Text = "Armazenamento quase cheio. \nÉ necessário ter pelo menos {s1} para evitar perda de dados. Continuar mesmo assim?"
   },
   TipsType_20188_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20188_RightBtnDesc = {Text = "Confirmar"},
@@ -3777,7 +3773,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Confirmar substituição"
   },
   TipsType_20202_Desc = {
-    Text = "Você tem certeza de que deseja excluir o plano [{s2}] que está atualmente aplicado a {s1}?"
+    Text = "Plano aplicado a {s1}, confirmar exclusão do plano [{s2}]?"
   },
   TipsType_20202_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20202_RightBtnDesc = {Text = "Confirmar"},
@@ -3897,7 +3893,7 @@ Efeito da pesquisa: {s2}]]
   },
   TipsType_20221_LeftBtnDesc = {Text = "Confirmar"},
   TipsType_20222_Desc = {
-    Text = "Espaço de armazenamento insuficiente. É necessário reservar pelo menos {s1} de espaço de armazenamento, caso contrário, pode causar perda de recursos durante a execução. Deseja continuar o download?"
+    Text = "Armazenamento quase cheio. \nÉ necessário ter pelo menos {s1} para evitar perda de dados. Continuar mesmo assim?"
   },
   TipsType_20222_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20222_RightBtnDesc = {Text = "Confirmar"},
@@ -3939,7 +3935,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Deslize a lista para baixo para ver mais anúncios"
   },
   TipsType_20229_Desc = {
-    Text = "<Blue:{s1}> atingiu o limite de nível de ascensão.\nVocê gostaria de continuar comprando?\nQuantidade restante: {s2}"
+    Text = "\"<Blue:{s1}>\" atingiu o limite máximo de Ascensão.\nDeseja continuar a comprar?\nQuantidade restante: {s2}"
   },
   TipsType_20229_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20229_RightBtnDesc = {Text = "Confirmar"},
@@ -4087,7 +4083,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Já possui {s1} Despertado com essa função, não pode usar outro igual na mesma equipe"
   },
   TipsType_20301_Desc = {
-    Text = "Você pode agora prosseguir para \"Tarefas Regulares!\""
+    Text = "Missão de Treinamento"
   },
   TipsType_20351_Desc = {
     Text = "{s1} insuficiente, deseja usar {s2}{s3} para trocar por {s4}{s5}?"
@@ -4106,7 +4102,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Confirmar convite"
   },
   TipsType_20353_Desc = {
-    Text = "Código de convite copiado para a área de transferência."
+    Text = "Código de convite copiado!"
   },
   TipsType_20354_Desc = {
     Text = "Você já é o convidador do outro lado."
@@ -4123,7 +4119,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Confirmação de Investigação"
   },
   TipsType_20357_Desc = {
-    Text = "Você tem certeza de que não vai prestar mais atenção a este {s1} guardião?"
+    Text = "Tem certeza de que não quer mais seguir os {s1} Guardiões do segredo selecionados?"
   },
   TipsType_20357_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_20357_RightBtnDesc = {Text = "Confirmar"},
@@ -4257,7 +4253,7 @@ Efeito da pesquisa: {s2}]]
   TipsType_AbyssChallengeResetTips_RightBtnDesc = {Text = "Confirmar"},
   TipsType_AbyssChallengeResetTips_Title = {Text = "Dica"},
   TipsType_AbyssChallengeRevivalTips_Desc = {
-    Text = "A Chave de Prata detecta uma crise fatal. Ativar o Corpo de Gnosis de Emergência?\n(A ressurreição consumirá 1 Corpo de Gnosis de Emergência. Você recebe 1 diariamente às 9h.)"
+    Text = "A Chave de Prata detecta uma crise fatal. Ativar o Corpo de Gnosis de Emergência?\n(A ressurreição consumirá {s1} Corpo de Gnosis de Emergência. Você recebe 1 diariamente às 9h.)"
   },
   TipsType_AbyssChallengeRevivalTips_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_AbyssChallengeRevivalTips_RightBtnDesc = {Text = "Confirmar"},
@@ -4291,6 +4287,22 @@ Efeito da pesquisa: {s2}]]
   TipsType_AwakerRandomChestConfirm_RightBtnDesc = {Text = "Confirmar"},
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "Confirmação de Uso"
+  },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = "Desbloqueie Tópicos Avançados para usar Rebobinagens de Batalha ilimitadas durante este Currículo.\nDesbloquear agora?"
+  },
+  TipsType_BacktrackJumptoPassportTips_LeftBtnDesc = {Text = "Cancelar"},
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {Text = "Confirmar"},
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "Inversão Temporal"
+  },
+  TipsType_BacktrackNoActionTips_Desc = {
+    Text = "Você não realizou nenhuma ação neste turno.\nProsseguir com a Inversão Temporal?"
+  },
+  TipsType_BacktrackNoActionTips_LeftBtnDesc = {Text = "Cancelar"},
+  TipsType_BacktrackNoActionTips_RightBtnDesc = {Text = "Confirmar"},
+  TipsType_BacktrackNoActionTips_Title = {
+    Text = "Inversão Temporal"
   },
   TipsType_BattleCreateFail_Desc = {
     Text = "Falha na Criação da Batalha"
@@ -4392,7 +4404,7 @@ Efeito da pesquisa: {s2}]]
     Text = "Coleção cancelada"
   },
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "Deseja gastar \"Voucher Rosa\" × {s1} para realizar a compra?"
+    Text = "Comprar com \"{s1}\" × {s2}?"
   },
   TipsType_CoinBulkBuyConfirm_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_CoinBulkBuyConfirm_RightBtnDesc = {Text = "Confirmar"},
@@ -4423,10 +4435,17 @@ Efeito da pesquisa: {s2}]]
     Text = "Confirmação de compra"
   },
   TipsType_EnterSix_DigitPasswordTips_Desc = {
-    Text = "Por favor, insira <color=#5EF2FF>valor da fase</color>"
+    Text = "Insira o <color=#5EF2FF>Valor de Fase</color>"
   },
   TipsType_FilterMaxAwakerCountTips_Desc = {
     Text = "Selecione até {s1} Corpos Despertos para filtrar"
+  },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = "A Chave de Prata detectou uma crise fatal. Deseja ativar o Corpo de Gnosis de Emergência?\n<Blue:(A primeira ressurreição não consome o Corpo de Gnosis de Emergência)>"
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {Text = "Confirmar"},
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "Confirmação de Ressurreição"
   },
   TipsType_FollowBackConfirm_Desc = {
     Text = "Tem certeza de que deseja seguir os <color=#5EF2FF>{s1}</color> seguidores nesta página?\n\n<color=#96947F>Seguindo atualmente </color>{s2}<color=#A0A0A0>/{s3}\nApós atingir o limite não será possível seguir</color>"
@@ -4443,6 +4462,13 @@ Efeito da pesquisa: {s2}]]
   TipsType_FrenziedOmenUpgradeConfirm_RightBtnDesc = {Text = "Confirmar"},
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "Confirmação de reforço"
+  },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = "Nova versão detectada, atualize o quanto antes:\n{s1}\n(Pode ser desativado no GM)"
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {Text = "Confirmar"},
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "Informações da Versão"
   },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
     Text = "Esta operação consumirá uma grande quantidade de recursos, adequada para quem deseja levar as habilidades do Corpo Desperto ao limite. Confirmar o Reforço de \"Potencial Gnóstico\"?"
@@ -4468,6 +4494,9 @@ Efeito da pesquisa: {s2}]]
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "Confirmar seleção"
   },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "Desbloqueado após concluir a fase \"{s2}\" de {s1}."
+  },
   TipsType_MainResetBG_Desc = {
     Text = "Você precisa restaurar o fundo do dormitório <Blue:\"tela\"> e <Blue:\"música\"> para o padrão?"
   },
@@ -4477,10 +4506,10 @@ Efeito da pesquisa: {s2}]]
     Text = "Restaurar padrão"
   },
   TipsType_MultiSelectBox_FixItemTips_Desc = {
-    Text = "Item fixo obtido, não pode ser trocado"
+    Text = "Item Fixo, não pode ser alterado"
   },
   TipsType_MultiSelectBox_SelectTips_Desc = {
-    Text = "Por favor, complete a seleção de todos os itens selecionados por conta própria antes de prosseguir para a compra"
+    Text = "Por favor, complete todas as escolhas de itens antes de prosseguir com a compra"
   },
   TipsType_OppositeSideCancelMatchTips_Desc = {
     Text = "O oponente cancelou a partida"
@@ -4499,10 +4528,10 @@ Efeito da pesquisa: {s2}]]
     Text = "Investigação Falhou"
   },
   TipsType_PVEReplayErrorTips_Desc = {
-    Text = "Erro ao obter a gravação da batalha, por favor, tente novamente mais tarde"
+    Text = "Erro ao recuperar o replay da batalha, tente novamente mais tarde"
   },
   TipsType_PVEReplayMaxRounds_Desc = {
-    Text = "A reprodução atingiu o limite máximo de 25 turnos, \n reprodução encerrada."
+    Text = "A reprodução atingiu o limite máximo de {s1} turnos.\nA reprodução termina."
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {Text = "Confirmar"},
   TipsType_PVEReplayMaxRounds_Title = {
@@ -4523,11 +4552,9 @@ Efeito da pesquisa: {s2}]]
   TipsType_PVEReplayUnableOperateTips_Desc = {
     Text = "Não é possível realizar operações durante a reprodução da batalha"
   },
-  TipsType_PVETeamShareCodeCopyTips_Desc = {
-    Text = "Copiado para a área de transferência"
-  },
+  TipsType_PVETeamShareCodeCopyTips_Desc = {Text = "Copiado"},
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "Não foi possível reconhecer corretamente que há <color=#5EF2FF>Operação de investigação</color> formação na área de transferência"
+    Text = "Nenhuma formação de <color=#5EF2FF>Investigação</color> encontrada na área de transferência"
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = "Você confirma a salvaguarda da configuração da equipe correspondente ao código de formação?\nAs partes não mantidas dessa configuração serão deixadas vazias."
@@ -4560,10 +4587,10 @@ Efeito da pesquisa: {s2}]]
   TipsType_PVPSurrenderConfirm_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_PVPSurrenderConfirm_RightBtnDesc = {Text = "Confirmar"},
   TipsType_PVPSurrenderConfirm_Title = {
-    Text = "Confirmar Rendição"
+    Text = "Confirmar rendição"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "Não foi possível reconhecer corretamente que há uma <color=#5EF2FF>Fase de Duelo</color> na formação do clipboard"
+    Text = "Nenhuma formação de <color=#5EF2FF>Traphase</color> encontrada na área de transferência"
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "Você deseja bloquear este Guardião do Segredo?"
@@ -4575,13 +4602,13 @@ Efeito da pesquisa: {s2}]]
     Text = "O combate de senha começou"
   },
   TipsType_PVP_PasswordBattle_OthersEnterTips_Desc = {
-    Text = "Um novo guardião entrou nesta rodada da batalha criptográfica"
+    Text = "Um novo Guardião do Segredo entrou neste turno da batalha por valor de fase"
   },
   TipsType_PVP_PasswordBattle_QueueTips_Desc = {
-    Text = "Atualmente na fila..."
+    Text = "Na fila no momento..."
   },
   TipsType_PVP_PasswordBattle_QuitTips_Desc = {
-    Text = "Você quer sair da batalha de senhas?"
+    Text = "Deseja sair desta batalha por valor de fase?"
   },
   TipsType_PVP_PasswordBattle_QuitTips_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_PVP_PasswordBattle_QuitTips_RightBtnDesc = {Text = "Sair"},
@@ -4589,19 +4616,19 @@ Efeito da pesquisa: {s2}]]
     Text = "Confirmação de saída"
   },
   TipsType_PVP_PasswordBattle_RejectedTips_Desc = {
-    Text = "O oponente se recusou a lutar com você"
+    Text = "O oponente recusou lutar contra você"
   },
   TipsType_PassportHoistTips1_Desc = {
     Text = "\"Íon Ativo Básico\"\n·Após o desbloqueio, o \"Ponto de partida real\", \"Núcleo Imaculado\", \"Experiência\" e \"Núcleo de prata\" obtidos nas recompensas acumuladas de \"Íon Ativo Básico\" no \"Treinamento diário\" durante o período atual do Tema principal serão aumentados para 3 vezes. Após a compra do \"Tema principal\", a parte adicional das recompensas acumuladas de \"Íon Ativo Básico\" já recebidas neste período será compensada."
   },
   TipsType_PassportHoistTips2_Desc = {
-    Text = "\"Inversão Temporal\"\n·Pode voltar a turnos vividos durante a batalha.\n·Pode retornar a qualquer um dos 25 turnos anteriores da batalha.\n·Após um novo desafio, ainda é possível usar a função de inversão para voltar aos turnos anteriores."
+    Text = "Inversão Temporal:\nPode voltar a qualquer um dos turnos anteriores durante a batalha. Você tem 5 usos gratuitos por dia.\nDesbloqueie Tópicos Avançados para obter <color=#5EF2FF>Ilimitados</color> usos.\nEsta função continua utilizável mesmo após tentar o desafio novamente."
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = "\"Fase de Duelo\"\n·Após desbloquear, todas as cartas da \"Fase de Duelo\" estarão disponíveis durante o período deste tema."
   },
   TipsType_Password_CopiedTips_Desc = {
-    Text = "<color=#5EF2FF>O valor da fase</color> foi copiado para a área de transferência"
+    Text = "A <color=#5EF2FF>Senha</color> foi copiada para a área de transferência"
   },
   TipsType_PayMoneyBuyConfirmDescDetail_Desc = {
     Text = "Deseja gastar <Blue:\"Líquido de origem\" × {s1} >para comprar?\n\n<size=30><color=#ACBFCA>Ao consumir \"Líquido de origem\", o \"Líquido de origem\" de presente será deduzido primeiro.\n(Extraído: {s2}, Presente: {s3})</color></size>"
@@ -4631,6 +4658,28 @@ Efeito da pesquisa: {s2}]]
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "Anomalia de rede detectada, correspondência interrompida."
   },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "Deseja restaurar todos os seus comentários?"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc = {Text = "Não"},
+  TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc = {Text = "Sim"},
+  TipsType_PvpRecoverHideCommentConfirm_Title = {
+    Text = "Restaurar Ocultos"
+  },
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "A observação só está disponível entre seguidores mútuos."
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "Você foi removido da observação desta partida."
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {Text = "Confirmar"},
+  TipsType_PvpSpectateNotKickTip_Title = {Text = "Dica"},
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "O outro jogador não está atualmente no Traphase. Não é possível observar."
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "Este Guardião do segredo não ativou a observação."
+  },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = "Ainda em combate, deseja continuar a batalha anterior? \n A temporada \"Trem da Alegria Veloz\" foi atualizada. Continuar o desafio permite completar as missões da temporada mais recente, mas não será possível acessar a \"Lista de Convidados VIP\"."
   },
@@ -4642,7 +4691,9 @@ Efeito da pesquisa: {s2}]]
   },
   TipsType_RailWayContinueSaveStageSeasonSwitchTips_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_RailWayContinueSaveStageSeasonSwitchTips_RightBtnDesc = {Text = "Confirmar"},
-  TipsType_RailWayContinueSaveStageSeasonSwitchTips_Title = {Text = "CONTINUE"},
+  TipsType_RailWayContinueSaveStageSeasonSwitchTips_Title = {
+    Text = "Continuar o desafio"
+  },
   TipsType_RailWayContinueSaveStage_Desc = {
     Text = [[
 Retomar progresso: {s1} - Fase {s2} - Combate {s3}.
@@ -4680,13 +4731,13 @@ Deseja continuar o desafio?]]
     Text = "As informações de reprodução não podem estar vazias"
   },
   TipsType_SchoolConflictTips_Desc = {
-    Text = "Conflito de Reino. Por favor, reajuste a formação."
+    Text = "Existem conflitos de domínio entre os corpos despertos na equipe, por favor, faça os ajustes."
   },
   TipsType_SelectedAwakensAndCardsExceedLimit_Desc = {
     Text = "Excedeu a quantidade selecionada"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "Os dados deste ranking ainda não foram totalmente carregados. Por favor, reabra a interface mais tarde."
+    Text = "Os dados deste ranking ainda não foram carregados completamente. Aguarde um momento e reabra a interface."
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {Text = "Confirmar"},
   TipsType_ServerRankDataLoading_Title = {
@@ -4702,6 +4753,16 @@ Deseja continuar o desafio?]]
   },
   TipsType_SocialRecordHideTips_Desc = {
     Text = "Os registros de batalha estão ocultos"
+  },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "Esta dificuldade não apresenta nenhum suspense para o Guardião do segredo. A Dificuldade possui recompensas exclusivas, gostaria de tentar o desafio?"
+  },
+  TipsType_StageOverkillTips_LeftBtnDesc = {
+    Text = "Na próxima com certeza"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {Text = "Confirmar"},
+  TipsType_StageOverkillTips_Title = {
+    Text = "Com Facilidade"
   },
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "Por favor, ative a opção \"Ativar a interface Steam durante o jogo\" em Steam \"Configurações - No jogo\" e nas propriedades do jogo \"Propriedades - Geral\", depois reinicie o jogo para tentar novamente."
@@ -4745,6 +4806,16 @@ Deseja continuar o desafio?]]
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
     Text = "Confirmação de Investigação"
   },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "Para garantir a melhor experiência da trama, recomenda-se completar as seguintes fases de investigação."
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_LeftBtnDesc = {Text = "Sair"},
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "Ainda investigar"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
+    Text = "Confirmação de Investigação"
+  },
   TipsType_SummonFailureTips_Desc = {
     Text = "Os custos de material de Despertar foram alterados, tente Despertar novamente"
   },
@@ -4771,7 +4842,7 @@ Deseja continuar o desafio?]]
     Text = "<Blue:Aviso: Uma vez selecionado, não será possível alterar nesta atividade!>"
   },
   TipsType_SummonType_14SelectLimitTips_Desc = {
-    Text = "Limite de quantidade alcançado"
+    Text = "Limite de quantidade de seleção atingido"
   },
   TipsType_SummonType_17IncompleteSelectionTips_Desc = {
     Text = "Por favor, complete todas as seleções antes de tentar novamente"
@@ -4864,7 +4935,7 @@ Deseja continuar o desafio?]]
     Text = "Confirmação de Desvincular"
   },
   TipsType_TryAgainLaterTips_Desc = {
-    Text = "O <color=#5EF2FF>valor de fase</color> está atualmente em uso, por favor tente novamente mais tarde"
+    Text = "A <color=#5EF2FF>Senha</color> está em uso no momento, tente novamente mais tarde"
   },
   TipsType_WaitOppositeSideAccept_Desc = {
     Text = [[
@@ -4877,11 +4948,11 @@ Aguardando
     Text = "Combate de senha"
   },
   TipsType_WaitOthersEnter_Desc = {
-    Text = "Esperando outros Guardiões para inserir\n<Blue:{s1}>\nsenha de combate correspondente"
+    Text = "Aguardando a entrada de outros Guardiões do Segredo\n<Blue:{s1}>\nCorrespondência de Batalha por Valor de Fase"
   },
   TipsType_WaitOthersEnter_LeftBtnDesc = {Text = "Cancelar"},
   TipsType_WaitOthersEnter_RightBtnDesc = {
-    Text = "Copie <color=#5EF2FF>valor da fase</color>"
+    Text = "Copiar <color=#5EF2FF>Valor de Fase</color>"
   },
   TipsType_WaitOthersEnter_Title = {
     Text = "Combate de senha"

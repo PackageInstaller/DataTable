@@ -119,22 +119,19 @@ function BattlePopupKeeperSkillTip:_RefreshSomeAwakerAttrs()
         local final_add = bg.battleDataCenter:GetPlayerRoleProperty(BP.occupation_master_final_add) or 0
         return value * (1 + final_add / 100)
       else
-        do return CopyAwakerDataUtils.GetAwakerAttrs, 0 end
-        return CopyAwakerDataUtils.GetAwakerAttrs, 0, bc.RoleProperty.occupation_master, BP.occupation_master_final_add
+        return CopyAwakerDataUtils.GetAwakerAttrs(0, bc.RoleProperty.occupation_master)
       end
     end,
     [bc.RoleProperty.blackcoin_upgrade_per] = function()
       if bg.battleDataCenter then
-        do return bg.battleDataCenter.GetPlayerRoleProperty, bg.battleDataCenter end
-        return bg.battleDataCenter.GetPlayerRoleProperty, bg.battleDataCenter, BP.blackcoin_upgrade_per
+        return bg.battleDataCenter:GetPlayerRoleProperty(BP.blackcoin_upgrade_per)
       else
         return stageData.role.blackcoin_upgrade_per or 0
       end
     end,
     [bc.RoleProperty.basic_damage_per] = function()
       if bg.battleDataCenter then
-        do return bg.battleDataCenter.GetPlayerRoleProperty, bg.battleDataCenter end
-        return bg.battleDataCenter.GetPlayerRoleProperty, bg.battleDataCenter, BP.basic_damage_per
+        return bg.battleDataCenter:GetPlayerRoleProperty(BP.basic_damage_per)
       else
         return stageData.role.basic_damage_per or 0
       end
@@ -153,12 +150,10 @@ function BattlePopupKeeperSkillTip:_RefreshSomeAwakerAttrs()
         coffPlus = stageData.role.death_resist_coefficient_plus or 0
         deathResistCoff = 1 - (cfgCoff - coffPlus / 100)
       end
-      do return math.ceil end
-      return math.ceil, deathResist * deathResistCoff ^ deathResistTimes, BP.death_resist_coefficient_plus
+      return math.ceil(deathResist * deathResistCoff ^ deathResistTimes)
     end,
     [bc.RoleProperty.AccountLvBattleCurve] = function()
-      do return AttrUtils.GetAwakersAccountLvBattleCurve, awakerTidList, awakerLevelDict end
-      return AttrUtils.GetAwakersAccountLvBattleCurve, awakerTidList, awakerLevelDict, playerLevel
+      return AttrUtils.GetAwakersAccountLvBattleCurve(awakerTidList, awakerLevelDict, playerLevel)
     end
   }
   local datalist = AwakerDataUtils.Process2ShowAttrs(attrs)
@@ -169,8 +164,7 @@ function BattlePopupKeeperSkillTip:_RefreshSomeAwakerAttrs()
       getAttrValue = function()
         local getter = attrValueGetter[data.attrName]
         if getter then
-          do return end
-          return getter
+          return getter()
         else
           return 0
         end
@@ -211,12 +205,10 @@ function BattlePopupKeeperSkillTip:_GetSkillManiacDesc()
     max_keeper_energy = CopyAwakerDataUtils.GetAwakerAttrs(0, "max_keeper_energy") or 0
   end
   if 0 == keeper_energy_cost_per then
-    do return StrUtils.ParseEmojiNumber, num end
-    return StrUtils.ParseEmojiNumber, num, "Number2", nil, nil, nil, nil
+    return StrUtils.ParseEmojiNumber(num, "Number2")
   else
     local maxValue = math.floor(max_keeper_energy * (1 + keeper_energy_cost_per / 100))
-    do return string.format, "%s<size=38>/</size> %s", StrUtils.ParseEmojiNumber(num, "Number2"), StrUtils.ParseEmojiNumber(maxValue, "Number2") end
-    return string.format, "%s<size=38>/</size> %s", StrUtils.ParseEmojiNumber(num, "Number2"), StrUtils.ParseEmojiNumber(maxValue, "Number2")
+    return string.format("%s<size=38>/</size> %s", StrUtils.ParseEmojiNumber(num, "Number2"), StrUtils.ParseEmojiNumber(maxValue, "Number2"))
   end
 end
 

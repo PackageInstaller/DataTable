@@ -29,8 +29,7 @@ function SocialPlayerOverviewLeftComp:_BindGenderInfo(binder)
   if self.model.isMyInfo then
     binder:BindButtonClick(self.ui.Btn_Gender, System.fn(self, self._OnClickBtnGender))
     binder:BindToText(self.ui.Text_Gender, function()
-      do return LT.Text, PlayerDataUtils.GetGenderName() end
-      return LT.Text, PlayerDataUtils.GetGenderName()
+      return LT.Text(PlayerDataUtils.GetGenderName())
     end)
   else
     binder:BindToText(self.ui.Text_Gender, function()
@@ -58,8 +57,7 @@ function SocialPlayerOverviewLeftComp:_BindWhenAttentionChange(binder)
     end
     self.binder:SetText(self.ui.Text_FansNum, self.model:GetFansNum())
   end, function()
-    do return self.model.GetRelation end
-    return self.model.GetRelation, self.model
+    return self.model:GetRelation()
   end)
 end
 
@@ -109,10 +107,9 @@ function SocialPlayerOverviewLeftComp:_BindBasicInfo(binder)
     if not self.model.isMyInfo then
       return false
     end
-    do return SocialRedUtils.GetSocialRed end
-    return SocialRedUtils.GetSocialRed, {
+    return SocialRedUtils.GetSocialRed({
       RedTypeDefine.SocialSubType.NewGoodRecord
-    }, RedTypeDefine.SocialSubType.NewGoodRecord
+    })
   end))
   binder:BindButtonClick(self.ui.Btn_Ban, System.fn(self, self.OnBtnBan))
   binder:BindToVisible(self.ui.Btn_Ban, function()
@@ -137,7 +134,7 @@ function SocialPlayerOverviewLeftComp:_BindBasicInfo(binder)
             Alert.ShowStr(LT.Textf(tipCfg.Desc, hour, min))
             return
           end
-          UIManager.Instance:Reopen(Urls.RenamePanel, self.model)
+          UIManager.Instance:Reopen(Urls.RenameView)
         end)
       end)
     else
@@ -167,14 +164,11 @@ function SocialPlayerOverviewLeftComp:_BindBasicInfo(binder)
       end, function()
         local relation = self.model:GetRelation()
         if relation == SocialRelationType.Atten then
-          do return LT.Text end
-          return LT.Text, "SocialSystemFollowed"
+          return LT.Text("SocialSystemFollowed")
         elseif relation == SocialRelationType.Cor then
-          do return LT.Text end
-          return LT.Text, "SocialSystemInterrelated"
+          return LT.Text("SocialSystemInterrelated")
         elseif relation == SocialRelationType.Ban then
-          do return LT.Text end
-          return LT.Text, "TextBanned"
+          return LT.Text("TextBanned")
         end
         return ""
       end)
@@ -200,10 +194,9 @@ function SocialPlayerOverviewLeftComp:_BindBirthInfo(binder)
       if not showBirthBtn or not self.model.isMyInfo then
         return
       end
-      do return SocialRedUtils.GetSocialRed end
-      return SocialRedUtils.GetSocialRed, {
+      return SocialRedUtils.GetSocialRed({
         SocialSubType.Birthday
-      }, SocialSubType.Birthday
+      })
     end))
     if showBirthBtn then
       childBinder:BindZ1Button(self.ui.UI_Common_Btn_Redact_Time, function()
@@ -274,20 +267,16 @@ end
 
 function SocialPlayerOverviewLeftComp:_BindNote(binder)
   self.binder:BindToText(self.ui.Text_Account, function()
-    do return self.model.GetNote end
-    return self.model.GetNote, self.model
+    return self.model:GetNote()
   end)
   self.binder:BindToText(self.ui.Text_Account_Tip, function()
-    do return self.model.GetPlaceHolderText end
-    return self.model.GetPlaceHolderText, self.model
+    return self.model:GetPlaceHolderText()
   end)
   self.binder:BindToVisible(self.ui.Text_Account_Tip, function()
-    do return string.isempty, self.model:GetNote() end
-    return string.isempty, self.model:GetNote()
+    return string.isempty(self.model:GetNote())
   end)
   self.binder:BindToVisible(self.ui.Text_Account, function()
-    do return self.model.GetNote end
-    return self.model.GetNote, self.model
+    return self.model:GetNote()
   end)
   binder:BindToRaw(function(childBinder, isMyInfo)
     childBinder:SetActive(self.ui.UI_Common_Btn_Redact_Synopsis, isMyInfo)
@@ -326,33 +315,27 @@ function SocialPlayerOverviewLeftComp:_SetStageProgressInfo(binder)
 end
 
 function SocialPlayerOverviewLeftComp:_GetExpPercent()
-  do return self.model.GetExpPercent end
-  return self.model.GetExpPercent, self.model
+  return self.model:GetExpPercent()
 end
 
 function SocialPlayerOverviewLeftComp:_GetAvatar()
-  do return self.model.GetAvatar end
-  return self.model.GetAvatar, self.model
+  return self.model:GetAvatar()
 end
 
 function SocialPlayerOverviewLeftComp:_GetName()
-  do return self.model.GetRoleName end
-  return self.model.GetRoleName, self.model
+  return self.model:GetRoleName()
 end
 
 function SocialPlayerOverviewLeftComp:_GetBirth()
-  do return self.model.GetBirth end
-  return self.model.GetBirth, self.model
+  return self.model:GetBirth()
 end
 
 function SocialPlayerOverviewLeftComp:_GetNote()
-  do return self.model.GetNote end
-  return self.model.GetNote, self.model
+  return self.model:GetNote()
 end
 
 function SocialPlayerOverviewLeftComp:_GetTotalGoodNum()
-  do return self.model.GetTotalGoodNum end
-  return self.model.GetTotalGoodNum, self.model
+  return self.model:GetTotalGoodNum()
 end
 
 function SocialPlayerOverviewLeftComp:_GetLikeBtnState()

@@ -38,23 +38,19 @@ function ItemCfgUtils.CheckItemSubType(itemTid, targetSubType)
 end
 
 function ItemCfgUtils.IsAwakerChest(tid)
-  do return ItemCfgUtils.CheckItemSubType, tid end
-  return ItemCfgUtils.CheckItemSubType, tid, CommonDefine.ItemSubType.AwakerChest
+  return ItemCfgUtils.CheckItemSubType(tid, CommonDefine.ItemSubType.AwakerChest)
 end
 
 function ItemCfgUtils.IsWeaponChest(tid)
-  do return ItemCfgUtils.CheckItemSubType, tid end
-  return ItemCfgUtils.CheckItemSubType, tid, CommonDefine.ItemSubType.WeaponChest
+  return ItemCfgUtils.CheckItemSubType(tid, CommonDefine.ItemSubType.WeaponChest)
 end
 
 function ItemCfgUtils.IsAwakerRandomChest(tid)
-  do return ItemCfgUtils.CheckItemSubType, tid end
-  return ItemCfgUtils.CheckItemSubType, tid, CommonDefine.ItemSubType.AwakerRandomChest
+  return ItemCfgUtils.CheckItemSubType(tid, CommonDefine.ItemSubType.AwakerRandomChest)
 end
 
 function ItemCfgUtils.IsWeaponRandomChest(tid)
-  do return ItemCfgUtils.CheckItemSubType, tid end
-  return ItemCfgUtils.CheckItemSubType, tid, CommonDefine.ItemSubType.WeaponRandomChest
+  return ItemCfgUtils.CheckItemSubType(tid, CommonDefine.ItemSubType.WeaponRandomChest)
 end
 
 function ItemCfgUtils.IsAwakerChip(tid)
@@ -65,8 +61,7 @@ function ItemCfgUtils.IsAwakerChip(tid)
     [1] = CommonDefine.ItemSubType.AwakerChip,
     [2] = CommonDefine.ItemSubType.Awaker
   }
-  do return table.contains, checkTypeGroup end
-  return table.contains, checkTypeGroup, itemSubType
+  return table.contains(checkTypeGroup, itemSubType)
 end
 
 function ItemCfgUtils.GetTrinketSuitCfg(trinketTid)
@@ -108,8 +103,7 @@ function ItemCfgUtils.GetRandomAbsolutelyDropItemInfoList(itemTid)
     return {}
   end
   local dropTid = itemCfg.SpParam and itemCfg.SpParam[1]
-  do return DropCfgUtils.GetRandomAbsolutelyDropItemInfoList end
-  return DropCfgUtils.GetRandomAbsolutelyDropItemInfoList, dropTid
+  return DropCfgUtils.GetRandomAbsolutelyDropItemInfoList(dropTid)
 end
 
 return ItemCfgUtils

@@ -45,11 +45,9 @@ end
 function PvPReplaceCardItem:GetBattlePanel()
   local cardClient = bg.battleRender.cardMgr:GetCardByUid(self.cardUid)
   if cardClient.camp == bg.battleDataCenter:GetMyCamp() then
-    do return UIManager.Instance.GetWindow, UIManager.Instance end
-    return UIManager.Instance.GetWindow, UIManager.Instance, Urls.PvPBattleMainPanel
+    return UIManager.Instance:GetWindow(Urls.PvPBattleMainPanel)
   else
-    do return UIManager.Instance.GetWindow, UIManager.Instance end
-    return UIManager.Instance.GetWindow, UIManager.Instance, Urls.PvPBattleOppsiteMainPanel
+    return UIManager.Instance:GetWindow(Urls.PvPBattleOppsiteMainPanel)
   end
 end
 

@@ -14,13 +14,11 @@ local hotfixFailedReason = {downloadError = 1, codeError = 2}
 local downloadRetryWaitTime = 3
 
 local function HotfixInfoFileName(version, md5)
-  do return string.format, "Hotfix_%s_%s.lua", version end
-  return string.format, "Hotfix_%s_%s.lua", version, md5
+  return string.format("Hotfix_%s_%s.lua", version, md5)
 end
 
 local function HotfixCodeFileName(version, md5)
-  do return string.format, "File_%s_%s.lua", version end
-  return string.format, "File_%s_%s.lua", version, md5
+  return string.format("File_%s_%s.lua", version, md5)
 end
 
 local ClientHotfixManager, Super = System.NewClass("ClientHotfixManager", Manager)

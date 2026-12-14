@@ -99,8 +99,7 @@ end
 function PvPTeamBuildMainPanel:OnBindTeamName()
   local binder, model = self.binder, self.model
   binder:BindToText(self.ui.Text_Team_Name, function()
-    do return LT.Text, PvPTeamBuildDataUtils.GetTeamNameByIdx(model.curTeamIdx) end
-    return LT.Text, PvPTeamBuildDataUtils.GetTeamNameByIdx(model.curTeamIdx)
+    return LT.Text(PvPTeamBuildDataUtils.GetTeamNameByIdx(model.curTeamIdx))
   end)
   binder:BindButtonClick(self.ui.Btn_Rename, function()
     UIManager.Instance:Reopen(Urls.PvPTeamRenamePanel, model.curTeamIdx)
@@ -123,8 +122,7 @@ function PvPTeamBuildMainPanel:OnBindBottomBtn()
     end
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "PvPChallengeBtnText"
+    return LT.Text("PvPChallengeBtnText")
   end)
 end
 
@@ -158,11 +156,9 @@ function PvPTeamBuildMainPanel:OnBindBattlePass()
   end)
   self.binder:BindToText(self.ui.Txt_TemporaryUnLock, function()
     if BattlePassDataUtils.IsCore() then
-      do return LT.Text end
-      return LT.Text, "PVPBPUnLockTxt"
+      return LT.Text("PVPBPUnLockTxt")
     else
-      do return LT.Text end
-      return LT.Text, "PVPBPLockTxt"
+      return LT.Text("PVPBPLockTxt")
     end
   end)
 end
@@ -197,8 +193,7 @@ function PvPTeamBuildMainPanel:_CreateBaseItemData(idx, type)
     end
     local awakerTid = PvpCollectCfgUtils.GetAwakerTidByCollectTid(tid)
     if awakerTid then
-      do return AwakerDataUtils.GetAwakerBust end
-      return AwakerDataUtils.GetAwakerBust, awakerTid
+      return AwakerDataUtils.GetAwakerBust(awakerTid)
     end
     return collectCfg.CollectImage
   end
@@ -207,8 +202,7 @@ function PvPTeamBuildMainPanel:_CreateBaseItemData(idx, type)
     if 0 == model.type2GroupMap[type][idx] then
       return nil
     end
-    do return LT.Text, PvpCollectCfgUtils.GetCollectionName(model.type2GroupMap[type][idx]) end
-    return LT.Text, PvpCollectCfgUtils.GetCollectionName(model.type2GroupMap[type][idx])
+    return LT.Text(PvpCollectCfgUtils.GetCollectionName(model.type2GroupMap[type][idx]))
   end
   
   local function clickFunc()
@@ -221,8 +215,7 @@ function PvPTeamBuildMainPanel:_CreateBaseItemData(idx, type)
   
   local function nameFrameIconFunc()
     local collectTid = model.awakerGroup[idx]
-    do return PVPCollectionDataUtils.GetCollectionNameFrameImage end
-    return PVPCollectionDataUtils.GetCollectionNameFrameImage, collectTid
+    return PVPCollectionDataUtils.GetCollectionNameFrameImage(collectTid)
   end
   
   local data = {

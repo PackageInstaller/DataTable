@@ -15,11 +15,29 @@ local Text_Setup = readonly({
   Setup_134015_SetupTitle = {
     Text = "Changer l'arrière-plan de connexion"
   },
-  Setup_148459_SetupDesc = {
-    Text = "Lorsque le Taux de synchronisation atteint le niveau 20, cet Éveilleur affiche une apparence de carte spéciale dans les combats «Enquête» ou «Échecs de Phase»."
+  Setup_150843_SetupTitle = {
+    Text = "Curseur de souris par défaut"
   },
-  Setup_148459_SetupTitle = {
-    Text = "Effet «Scintilla»"
+  Setup_152418_SetupTitle = {
+    Text = "« Zone Interdite de Catastrophe de Fusion » non défiée"
+  },
+  Setup_152419_SetupTitle = {
+    Text = "Événement « Cadeau de l'Académie » mis à jour"
+  },
+  Setup_152420_SetupTitle = {
+    Text = "Tâches de saison d'« Échecs de Phase – Mode de pré-groupe » inachevées"
+  },
+  Setup_152421_SetupTitle = {
+    Text = "Tâches de saison de « Plongée dans l'illusion » inachevées"
+  },
+  Setup_152422_SetupTitle = {
+    Text = "Tâches de saison du « Train de plaisir rapide » inachevées"
+  },
+  Setup_152423_SetupTitle = {
+    Text = "Tâches de saison d'« Échecs de Phase – Mode de sélection de roue » inachevées"
+  },
+  Setup_152424_SetupTitle = {
+    Text = "Rafraîchissement mensuel de la Boutique d'Échange"
   },
   Setup_18433_SetupTitle = {
     Text = "Texte du jeu"
@@ -28,17 +46,17 @@ local Text_Setup = readonly({
     Text = "Anticrénelage"
   },
   Setup_18436_SetupTitle = {
-    Text = "Rendre Précis"
+    Text = "Précision de rendu"
   },
   Setup_18438_SetupTitle = {
-    Text = "Déplacement rouge-bleu"
+    Text = "Décalage rouge-bleu"
   },
   Setup_18439_SetupTitle = {Text = "Projection"},
   Setup_18441_SetupTitle = {
-    Text = "Menophin Reconstitué"
+    Text = "Menophin plein"
   },
   Setup_18443_SetupTitle = {
-    Text = "Confirmation d'Utilisation d'Aliemus Élever et Posse"
+    Text = "Confirmation d'exaltation et d'utilisation de posse"
   },
   Setup_18444_SetupTitle = {
     Text = "Qualité de l'image"
@@ -47,7 +65,7 @@ local Text_Setup = readonly({
     Text = "Profondeur de champ"
   },
   Setup_18448_SetupTitle = {
-    Text = "Effets de scène"
+    Text = "Effets spéciaux de scène"
   },
   Setup_18449_SetupTitle = {
     Text = "Centre utilisateur"
@@ -55,130 +73,138 @@ local Text_Setup = readonly({
   Setup_18453_SetupTitle = {Text = "Voix"},
   Setup_18454_SetupTitle = {Text = "Musique"},
   Setup_18455_SetupTitle = {
-    Text = "Mission terminée"
+    Text = "Mission déléguée terminée"
   },
   Setup_18456_SetupTitle = {
     Text = "Épanouissement"
   },
   Setup_18458_SetupTitle = {
-    Text = "Éclairage en Temps Réel"
+    Text = "Lumière en temps réel"
   },
   Setup_18459_SetupTitle = {
-    Text = "Effets Sonores"
+    Text = "Effets sonores"
   },
   Setup_18460_SetupTitle = {
-    Text = "Accord de l'utilisateur"
+    Text = "Accord utilisateur"
   },
   Setup_18461_SetupTitle = {
-    Text = "Rogner le flou des bords"
+    Text = "Bords flous de la coupe"
   },
   Setup_18462_SetupTitle = {Text = "Volume"},
   Setup_18463_SetupTitle = {
-    Text = "Code de rédemption"
+    Text = "Code d'échange"
   },
   Setup_18466_SetupTitle = {
-    Text = "Qualité des Effets Spéciaux"
+    Text = "Qualité spéciale"
   },
   Setup_18469_SetupDesc = {
-    Text = "30 FPS est plus économe en énergie, tandis que 60 FPS est plus fluide."
+    Text = "30 FPS pour plus d'économie, 60 FPS pour plus de fluidité"
   },
   Setup_18469_SetupTitle = {
-    Text = "Fréquence d'image cible"
+    Text = "Fréquence d'images cible"
   },
   Setup_21931_SetupTitle = {
     Text = "Contacter le support"
   },
   Setup_24952_SetupDesc = {
-    Text = "Une fois activé, l'interface principale et l'interface d'Opération seront affectées par la détection de gravité."
+    Text = "Après l'activation, l'interface principale, l'interface d'investigation, etc. seront affectées par la gravité"
   },
   Setup_24952_SetupTitle = {Text = "Gyroscope"},
   Setup_54468_SetupTitle = {
-    Text = "Paramètres Graphiques"
+    Text = "Paramètres d'écran"
   },
   Setup_54469_SetupTitle = {
     Text = "Résolution"
   },
   Setup_54664_SetupTitle = {
-    Text = "Affichez les Raccourcis"
+    Text = "Afficher les raccourcis"
   },
   Setup_54673_SetupTitle = {
-    Text = "Choisissez la carte 8"
+    Text = "Choisissez la carte en main 8"
   },
   Setup_54674_SetupTitle = {
-    Text = "Choisissez la carte 9"
+    Text = "Choisissez la carte en main 9"
   },
   Setup_54675_SetupTitle = {
-    Text = "Choisissez la carte 2"
+    Text = "Choisissez la carte en main 2"
   },
   Setup_54676_SetupTitle = {
-    Text = "Choisissez la Carte 3"
+    Text = "Choisissez la carte en main 3"
   },
   Setup_54677_SetupTitle = {
-    Text = "Libérer le Posse"
+    Text = "Libérer le Sceau"
   },
   Setup_54678_SetupTitle = {
-    Text = "Choisissez la carte 6"
+    Text = "Choisissez la carte en main 6"
   },
   Setup_54679_SetupTitle = {
-    Text = "Choisissez la carte 7"
+    Text = "Choisissez la carte en main 7"
   },
   Setup_54680_SetupTitle = {
-    Text = "Choisissez la Carte 4"
+    Text = "Choisissez la carte en main 4"
   },
   Setup_54681_SetupTitle = {
-    Text = "Choisissez la carte 5"
+    Text = "Choisissez la carte en main 5"
   },
-  Setup_54682_SetupTitle = {Text = "Exalter 1"},
-  Setup_54683_SetupTitle = {Text = "Exalter 2"},
-  Setup_54684_SetupTitle = {Text = "Exalter 3"},
-  Setup_54685_SetupTitle = {Text = "Exalter 4"},
+  Setup_54682_SetupTitle = {
+    Text = "Exaltation 1"
+  },
+  Setup_54683_SetupTitle = {
+    Text = "Exaltation 2"
+  },
+  Setup_54684_SetupTitle = {
+    Text = "Exaltation 3"
+  },
+  Setup_54685_SetupTitle = {
+    Text = "Exaltation 4"
+  },
   Setup_54686_SetupTitle = {
-    Text = "Voir la pile de tirages"
+    Text = "Vérifiez la pile de tirage"
   },
   Setup_54687_SetupTitle = {
-    Text = "Choisissez la carte 20"
+    Text = "Choisissez la carte en main 20"
   },
   Setup_54688_SetupTitle = {
-    Text = "Fin de Tour"
+    Text = "Fin du tour"
   },
   Setup_54689_SetupTitle = {
-    Text = "Choisissez la Carte 1"
+    Text = "Choisissez la carte en main 1"
   },
   Setup_54690_SetupTitle = {
-    Text = "Annuler et paramètres"
+    Text = "Annuler et configurer"
   },
   Setup_54691_SetupTitle = {
     Text = "Libérer la capacité du domaine 1"
   },
   Setup_54692_SetupTitle = {
-    Text = "Sélectionnez la carte 10"
+    Text = "Choisissez la carte en main 10"
   },
   Setup_54693_SetupTitle = {
-    Text = "Choisissez la carte 11"
+    Text = "Choisissez la carte en main 11"
   },
   Setup_54694_SetupTitle = {
-    Text = "Choisissez la carte 12"
+    Text = "Choisissez la carte en main 12"
   },
   Setup_54695_SetupTitle = {
-    Text = "Sélectionnez la carte 13"
+    Text = "Choisissez la carte en main 13"
   },
   Setup_54696_SetupTitle = {
-    Text = "Choisissez la carte 14"
+    Text = "Choisissez la carte en main 14"
   },
   Setup_54697_SetupTitle = {
-    Text = "Choisissez la carte 15"
+    Text = "Choisissez la carte en main 15"
   },
   Setup_54698_SetupTitle = {
-    Text = "Choisissez la carte 16"
+    Text = "Choisissez la carte en main 16"
   },
   Setup_54699_SetupTitle = {
-    Text = "Choisissez la carte 17"
+    Text = "Choisissez la carte en main 17"
   },
   Setup_54700_SetupTitle = {
-    Text = "Choisissez la carte 18"
+    Text = "Choisissez la carte en main 18"
   },
   Setup_54701_SetupTitle = {
-    Text = "Choisissez la carte 19"
+    Text = "Choisissez la carte en main 19"
   },
   Setup_55509_SetupTitle = {
     Text = "Quitter le jeu"
@@ -196,10 +222,10 @@ local Text_Setup = readonly({
     Text = "Carte précédente"
   },
   Setup_94406_SetupTitle = {
-    Text = "Prochaine carte"
+    Text = "Carte suivante"
   },
   Setup_94566_SetupTitle = {
-    Text = "Contexte dynamique de la Bataille"
+    Text = "Fond dynamique du combat"
   }
 })
 return Text_Setup

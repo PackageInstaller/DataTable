@@ -33,8 +33,7 @@ function AwakerPotencyComp:OnBind(binder)
     if not config then
       return ""
     end
-    do return self.model.GetSchoolName, self.model end
-    return self.model.GetSchoolName, self.model, config.School
+    return self.model:GetSchoolName(config.School)
   end)
   binder:BindRawTable(function()
     return self.potencyModel.potencyList
@@ -165,8 +164,7 @@ function AwakerPotencyComp:_BindPotencyRedComp()
       end))
     end)
   end, function()
-    do return self._GetAttrPotencyRed end
-    return self._GetAttrPotencyRed, self
+    return self:_GetAttrPotencyRed()
   end)
 end
 
@@ -179,8 +177,7 @@ function AwakerPotencyComp:_GetAttrPotencyRed()
   if attrPotencyStartIndex > self.potencyModel.nextActivePotencyIndex then
     return false
   end
-  do return RedPointDataUtils.GetRedPointState, RedType.AwakerPotency end
-  return RedPointDataUtils.GetRedPointState, RedType.AwakerPotency, {awakerTid}, awakerTid
+  return RedPointDataUtils.GetRedPointState(RedType.AwakerPotency, {awakerTid})
 end
 
 function AwakerPotencyComp:_GetAttrPotencyName()
@@ -198,8 +195,7 @@ function AwakerPotencyComp:_GetAttrPotencyName()
   if not potencyData then
     return
   end
-  do return self.potencyModel.GetPotencyName, self.potencyModel end
-  return self.potencyModel.GetPotencyName, self.potencyModel, potencyData.tid
+  return self.potencyModel:GetPotencyName(potencyData.tid)
 end
 
 function AwakerPotencyComp:_GetAttrPotencyTextNameColor()

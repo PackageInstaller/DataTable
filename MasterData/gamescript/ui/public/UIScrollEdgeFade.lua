@@ -128,8 +128,7 @@ local function DetectBgColor(transform)
     end
     t = t.parent
   end
-  do return Color, DEFAULT_R, DEFAULT_G, DEFAULT_B end
-  return Color, DEFAULT_R, DEFAULT_G, DEFAULT_B, 1
+  return Color(DEFAULT_R, DEFAULT_G, DEFAULT_B, 1)
 end
 
 local function CaptureBgFadeSprite(transform, fadeHeight, isTop)
@@ -159,8 +158,7 @@ local function CaptureBgFadeSprite(transform, fadeHeight, isTop)
     local h = math.floor(rect.height)
     local fh = math.min(fadeHeight, h)
     local srcY = isTop and y + h - fh or y
-    do return tex.GetPixels, tex, x, srcY, w end
-    return tex.GetPixels, tex, x, srcY, w, fh
+    return tex:GetPixels(x, srcY, w, fh)
   end)
   if not ok or not srcPixels then
     return nil, nil

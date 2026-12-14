@@ -85,7 +85,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_AbyssChallengeTipsTitle_CN = {Text = "Règles"},
   LanguageConfig_AbyssChallengeTipsV2_CN = {
-    Text = "<Title:Zone Interdite de Catastrophe de Fusion>\n\nLa Zone Interdite de Catastrophe de Fusion est un système de jeu à haute difficulté. Les Gardiens du secret doivent assembler plusieurs équipes de défi de manière flexible pour gagner un maximum de Points d'entraînement et obtenir davantage de récompenses.\n\n<Title:Règles de base>\n\nLa Zone Interdite de Catastrophe de Fusion est divisée en 5 vagues, chacune contenant des étapes de niveaux de difficulté variés.\nAprès avoir terminé une étape, vous pouvez obtenir le nombre correspondant de Points d'entraînement, consultables dans l'écran de détails de l'étape.\nUne fois que les Points d'entraînement atteignent les exigences spécifiées, en plus de récupérer le Cœur d'argent et l'Offrande noire, vous pouvez également obtenir les matériaux rares Noyau Spirituel Originel et Essence du Noyau Spirituel Originel ! Ce sont de mystérieux noyaux produits depuis la Mare Noire au plus profond du Mizag, capables d'augmenter le niveau maximum d'un Éveilleur jusqu'au niveau 90 !\nLa Zone Interdite de Catastrophe de Fusion met à jour périodiquement le contenu de ses étapes et ses récompenses — généralement toutes les 14 jours. Une fois la période en cours terminée, tout défi en cours de la période précédente se conclura immédiatement, et les récompenses non réclamées ne seront plus disponibles. Gardiens du secret, pensez à terminer vos défis et à réclamer vos récompenses à temps~\n\n<Title:Règles spéciales>\n\nLa Zone Interdite de Catastrophe de Fusion possède ses propres règles de restriction : le même Éveilleur et le même Décret Clé, ou des Roues du Destin portant le même nom, ne peuvent pas être déployés plus d'une fois. Les Gardiens du secret peuvent choisir librement leur équipe pour chaque défi en fonction des Reliques de départ, des ennemis et du niveau recommandé.\nAprès avoir terminé un défi, si un Gardien du secret trouve une meilleure combinaison, il peut utiliser la fonction Réinitialiser pour réinitialiser l'équipe de défi de l'étape correspondante. Après réinitialisation, les Éveilleurs, les Décrets Clés et les Roues du Destin peuvent à nouveau être déployés, mais les Points d'entraînement obtenus en terminant cette étape seront également déduits (cela n'affecte pas le statut des récompenses).\nVous pouvez utiliser le Soutien 1 fois dans la Zone Interdite de Catastrophe de Fusion. L'Éveilleur de Soutien et la Roue du Destin ne sont pas soumis aux règles de restriction. Lors de la réinitialisation d'une équipe de défi incluant un Éveilleur de Soutien, 1 utilisation de Soutien sera également restituée.\nPendant un défi, vous pouvez utiliser un Corps de Gnosis d'urgence pour faciliter la progression. Chaque utilisation consomme 3 Corps de Gnosis d'urgence. Les défis terminés après en avoir utilisé un seront spécialement marqués, et les récompenses en Points d'entraînement pourront toujours être réclamées normalement, mais ils ne seront pas comptabilisés dans le classement.\n\n<Title:Défi supplémentaire>\n\nAprès avoir terminé n'importe quelle étape, vous pouvez débloquer le Défi supplémentaire de cette étape et affronter une épreuve de plus haute difficulté.\nLes Défis supplémentaires nécessitent une équipe de défi assemblée séparément et sont également soumis aux règles de restriction : le même Éveilleur et le même Décret Clé, ou des Roues du Destin portant le même nom, ne peuvent pas être déployés plus d'une fois. Les utilisations de Soutien sont partagées avec les défis normaux (1 utilisation au total dans tous les modes).\nTerminer un Défi supplémentaire accorde 5 Points d'entraînement, comptabilisés dans le total de Points d'entraînement de la période en cours, vous aidant à réclamer davantage de récompenses et à améliorer votre classement.\nVous pouvez utiliser la fonction Réinitialiser pour réinitialiser séparément l'équipe du Défi supplémentaire ou l'équipe du défi normal.\nSi vous réinitialisez l'équipe du défi normal après avoir terminé le Défi supplémentaire, l'équipe du Défi supplémentaire deviendra la nouvelle équipe du défi normal, la progression du Défi supplémentaire sera effacée, et les Points d'entraînement du Défi supplémentaire seront déduits.\n\n<Title:Classement>\n\nVous pouvez désormais consulter le classement des Points d'entraînement pour les périodes en cours et précédentes, ainsi que les informations de progression des autres Gardiens du secret dans la Zone Interdite de Catastrophe de Fusion, fournissant des renseignements de référence aux Gardiens du secret.\nLe classement affiche les Points d'entraînement et les informations de progression au moment où le record de Points d'entraînement de la période en cours a été atteint. Les réinitialisations n'affecteront pas le classement ni l'affichage des informations sur l'équipe de progression.\nVeuillez noter que les Points d'entraînement obtenus en terminant des défis à l'aide d'un Corps de Gnosis d'urgence seront spécialement marqués et ne seront pas comptabilisés dans le classement."
+    Text = "<Title:Zone Interdite de Catastrophe de Fusion>\n\nLa Zone Interdite de Catastrophe de Fusion est un système de jeu de haute difficulté. Les Gardiens du secret doivent composer avec souplesse plusieurs formations de défi pour accumuler un maximum de Points d'entraînement et obtenir davantage de récompenses.\n\n<Title:Règles minimalistes>\n\nLa Zone Interdite de Catastrophe de Fusion est divisée en 5 vagues, contenant chacune des niveaux de difficulté variée.\nAprès avoir terminé un niveau, vous pouvez obtenir le nombre correspondant de Points d'entraînement, consultable sur l'écran des détails du niveau.\nLorsque les Points d'entraînement atteignent les conditions requises, en plus de récupérer des Cœurs d'argent et des Offrandes noires, vous pouvez également obtenir les matériaux rares Fragment de Noyau Spirituel, Noyau Spirituel Originel et Fragment de Noyau Spirituel Essentiel ! Il s'agit de mystérieux Gnosis issus de la Mare Noire, située dans les profondeurs de Mizag, capables d'augmenter le niveau maximum d'un Éveilleur jusqu'au niveau 90 !\nLa Zone Interdite de Catastrophe de Fusion met périodiquement à jour le contenu de ses niveaux et ses récompenses — généralement tous les 14 jours. À la fin de la période en cours, tous les défis en cours de la période précédente prendront immédiatement fin, et les récompenses non récupérées ne pourront plus être obtenues. Gardiens du secret, n'oubliez pas de terminer les défis et de récupérer vos récompenses à temps~\n\n<Title:Règles spéciales>\n\nLa Zone Interdite de Catastrophe de Fusion possède ses propres règles de restriction uniques : un même Éveilleur et Décret Clé, ou des Roues du Destin portant le même nom, ne peuvent pas être déployés plus d'une fois. Les Gardiens du secret peuvent choisir librement leur formation pour chaque défi en fonction des Reliques de départ, des ennemis et du niveau recommandé.\nAprès avoir terminé un défi, si un Gardien du secret trouve une meilleure combinaison, il peut utiliser la fonction Réinitialiser pour réinitialiser la formation de défi du niveau correspondant. Après la réinitialisation, les Éveilleurs, Décrets Clés et Roues du Destin peuvent être à nouveau déployés, mais les Points d'entraînement obtenus en terminant ce niveau seront également déduits (cela n'affecte pas l'état des récompenses).\nVous pouvez utiliser le Soutien 1 fois dans la Zone Interdite de Catastrophe de Fusion. L'Éveilleur et la Roue du Destin de Soutien ne sont pas soumis aux règles de restriction. Lors de la réinitialisation d'une formation de défi comprenant un Éveilleur de Soutien, 1 utilisation de Soutien sera également restituée.\nPendant un défi, vous pouvez utiliser un Corps de Gnosis d'urgence pour vous aider à terminer le niveau. Chaque utilisation consomme 3 Corps de Gnosis d'urgence. Les défis terminés après en avoir utilisé seront spécialement marqués, et les récompenses de Points d'entraînement pourront toujours être récupérées normalement, mais ils ne seront pas pris en compte dans le classement.\n\n<Title:Défi supplémentaire>\n\nAprès avoir terminé n'importe quel niveau, vous pouvez débloquer le Défi supplémentaire de ce niveau et faire face à une épreuve de difficulté supérieure.\nLes Défis supplémentaires nécessitent de composer une formation de défi distincte et sont également soumis aux règles de restriction : un même Éveilleur et Décret Clé, ou des Roues du Destin portant le même nom, ne peuvent pas être déployés plus d'une fois. Les utilisations de Soutien sont partagées avec les défis normaux (1 utilisation au total pour tous les modes confondus).\nTerminer un Défi supplémentaire accorde 5 Points d'entraînement, qui s'ajoutent au total de Points d'entraînement de la période en cours, vous aidant ainsi à récupérer davantage de récompenses et à améliorer votre position dans le classement.\nVous pouvez utiliser la fonction Réinitialiser pour réinitialiser séparément la formation de Défi supplémentaire ou la formation de défi normal.\nSi vous réinitialisez la formation de défi normal après avoir terminé le Défi supplémentaire, la formation du Défi supplémentaire deviendra la nouvelle formation de défi normal, la progression du Défi supplémentaire sera effacée et les Points d'entraînement du Défi supplémentaire seront déduits.\n\n<Title:Classement>\n\nVous pouvez désormais consulter le classement des Points d'entraînement de la période actuelle et de la précédente, ainsi que les informations de complétion des autres Gardiens du secret dans la Zone Interdite de Catastrophe de Fusion, offrant ainsi de précieux renseignements aux Gardiens du secret.\nLe classement affiche les Points d'entraînement et les informations de complétion au moment où le score le plus élevé de Points d'entraînement pour la période en cours a été atteint. Les réinitialisations n'affecteront ni le classement ni l'affichage des informations de formation ayant réussi.\nVeuillez noter que les Points d'entraînement obtenus en terminant des défis à l'aide d'un Corps de Gnosis d'urgence seront spécialement marqués et ne seront pas pris en compte dans le classement."
   },
   LanguageConfig_AbyssChallengeTips_CN = {
     Text = "<Title:«Zone Interdite de Catastrophe de Fusion»>\n·La Zone Interdite de Catastrophe de Fusion est un système de jeu à haute difficulté. Les Gardiens du secret doivent composer plusieurs équipes de défi de manière flexible afin d'obtenir le plus de Points d'entraînement possible et ainsi remporter davantage de récompenses.\n\n<Title:«Règles de base de la Zone Interdite»>\n·La Zone Interdite de Catastrophe de Fusion est divisée en 5 vagues, chacune contenant des niveaux de difficulté différents.\n·Après avoir terminé un niveau, vous obtenez un nombre correspondant de Points d'entraînement, consultables dans l'interface de détails du niveau.\n·Lorsque les Points d'entraînement atteignent le seuil requis, en plus de recevoir le «Cœur d'argent» et l'«Offrande noire», vous pouvez également obtenir les ressources rares «Noyau Spirituel Originel» et «Essence du Noyau Spirituel Originel» ! Il s'agit d'un noyau spirituel mystérieux extrait de la Mare Noire souterraine de Mizag, capable d'aider les Éveilleurs à augmenter leur limite de niveau, jusqu'à 90 !\n·La «Zone Interdite de Catastrophe de Fusion» met à jour périodiquement le contenu des niveaux et les récompenses, généralement tous les 14 jours. Une fois la période en cours terminée, les récompenses non réclamées ne pourront plus être obtenues — pensez à les compléter et à les récupérer à temps, Gardiens du secret~\n\n<Title:«Règles spéciales de la Zone Interdite»>\n·La Zone Interdite de Catastrophe de Fusion possède ses propres règles de restriction : un même Éveilleur, un même Décret Clé ou une Roue du Destin du même nom ne peuvent pas être déployés plusieurs fois. Les Gardiens du secret peuvent choisir librement leur équipe de défi en fonction des Reliques initiales, des monstres et du niveau recommandé.\n·Après avoir terminé un défi, si un Gardien du secret découvre une meilleure composition, il peut utiliser la fonction «Réinitialiser» pour réinitialiser l'équipe de défi du niveau correspondant. Après réinitialisation, les Éveilleurs, Décrets Clés et Roues du Destin peuvent à nouveau être déployés, mais les Points d'entraînement obtenus via ce niveau seront déduits (sans affecter l'état des récompenses).\n·Dans la «Zone Interdite de Catastrophe de Fusion», il est possible d'utiliser 1 Soutien. L'Éveilleur et la Roue du Destin de Soutien ne sont pas soumis aux règles de restriction ; lors de la réinitialisation d'une équipe de défi comprenant un Éveilleur de Soutien, 1 utilisation de Soutien est également restituée.\n\n<Title:«Défi supplémentaire»>\n·Après avoir terminé n'importe quel niveau, vous pouvez débloquer le «Défi supplémentaire» de ce niveau pour affronter une épreuve de plus haute difficulté.\n·Le défi supplémentaire nécessite une Escouade distincte et est également soumis aux règles de restriction : un même Éveilleur, un même Décret Clé ou une Roue du Destin du même nom ne peuvent pas être déployés plusieurs fois. Le nombre d'utilisations de Soutien est partagé avec le défi normal (1 seule utilisation pour tout le mode de jeu).\n·Terminer le défi supplémentaire rapporte 5 Points d'entraînement, comptabilisés dans le total de Points d'entraînement de la période en cours, contribuant à l'obtention de davantage de récompenses et à l'amélioration du classement.\n·La fonction «Réinitialiser» peut être utilisée pour réinitialiser séparément l'équipe du défi supplémentaire ou l'équipe du défi normal.\n·Si l'équipe du défi normal est réinitialisée après avoir terminé le défi supplémentaire, l'équipe du défi supplémentaire deviendra la nouvelle équipe du défi normal, la progression du défi supplémentaire sera effacée et les Points d'entraînement du défi supplémentaire terminé seront déduits.\n\n<Title:«Classement»>\n·Vous pouvez désormais consulter le classement des Points d'entraînement de la période en cours et de la période précédente, ainsi que les informations de progression des autres Gardiens du secret dans la Zone Interdite de Catastrophe de Fusion, afin de vous fournir des informations de référence.\n·Le classement affiche les Points d'entraînement et les informations de progression correspondant au score maximum de Points d'entraînement atteint lors de la période en cours. La réinitialisation n'affecte ni le classement ni l'affichage des informations d'Escouade."
@@ -131,7 +131,7 @@ local Text_LanguageConfig = readonly({
     Text = "Anniversaire"
   },
   LanguageConfig_ActivityMarkMouchetteCrossover_CN = {
-    Text = "Collaboration"
+    Text = "Interaction"
   },
   LanguageConfig_ActivityMarkOneAndAHalfYears_CN = {
     Text = "1,5e anniversaire"
@@ -221,7 +221,7 @@ local Text_LanguageConfig = readonly({
     Text = "Le pacte actuel est verrouillé"
   },
   LanguageConfig_AlchemyDecomposeTrinketRuleContent_CN = {
-    Text = "1. Le Gardien peut procéder à la décomposition de la concordance ici, une fois décomposée, elle ne peut pas être récupérée, veuillez choisir avec prudence. \n2. Si le pacte renforcé est inclus dans la roue de destin choisie pour la décomposition cette fois, le Gardien devra répondre à des questions pour pouvoir décomposer. \n3. Les concordances actuellement utilisées dans n'importe quelle « escouade » ou « proposition de concordance » ou « assistance de l'Éveillé » ne peuvent pas être décomposées."
+    Text = "Vous pouvez décomposer un Pacte ici ; la décomposition étant irréversible, veuillez faire votre choix avec précaution.\n2. Si le Pacte sélectionné a bénéficié d'un Renforcement, vous devez répondre à un questionnaire pour procéder à sa décomposition.\n3. Les Pactes actuellement utilisés dans une « Escouade », un « Plan de Pacte » ou équipés sur un Éveilleur ne peuvent pas être décomposés."
   },
   LanguageConfig_AlchemyDecomposeWeaponConfirmTIps_CN = {
     Text = "Les ressources de cette décomposition comprennent <Blue: Roue du Destin de niveau SSR ou Roue du Destin déjà superposée>, la valeur des ressources est élevée, pour confirmer la décomposition, veuillez entrer <Blue: bonne réponse> dans la zone de saisie, cliquez sur OK pour procéder à la décomposition."
@@ -297,7 +297,7 @@ local Text_LanguageConfig = readonly({
     Text = "Pour vous aider à découvrir leur style de jeu unique, le combat automatique est désactivé dans les Épreuves. Profitez du combat !"
   },
   LanguageConfig_AutocConversion_Title_CN = {
-    Text = "Choisissez les matériaux pour remplacer le Sceau des Mille Visages"
+    Text = "Choisissez les matériaux de conversion automatique"
   },
   LanguageConfig_AwakerAchievement_CN = {
     Text = ": Succès/Succès des Éveillés"
@@ -306,7 +306,7 @@ local Text_LanguageConfig = readonly({
     Text = "Règles d'assistance au combat"
   },
   LanguageConfig_AwakerAssistRule_CN = {
-    Text = "·Lors de la participation aux Ruines de la Fusion, à l'Interdit Recueil, à la Plongée dans l'illusion, à l'Existence transcendantale et à d'autres modes de jeu, vous pouvez choisir d'utiliser l'Éveillé d'assistance d'un Gardien avec qui vous vous suivez mutuellement pour participer au combat. \n·L'Éveillé d'assistance doit respecter les limites de royaume de l'escouade actuelle. Les Éveillés d'assistance qui ne remplissent pas les conditions ne peuvent pas entrer en jeu, et le Gardien peut retourner et ajuster l'escouade avant de participer. \n·Certaines activités peuvent avoir des règles d'assistance spéciales supplémentaires. Veuillez consulter les « explications de l'activité » pour plus de détails."
+    Text = "Lors des modes de jeu comme les Ruines de la Fusion, le Recueil interdit, la Plongée dans l'illusion et l'Existence transcendantale, vous pouvez choisir d'utiliser 1 Éveilleur de Soutien d'un Gardien du secret que vous suivez mutuellement comme unité d'assistance au combat.\nL'Éveilleur assistant doit respecter les restrictions de royaume de l'escouade actuelle ; tout Éveilleur assistant ne remplissant pas ces conditions ne pourra pas entrer sur le terrain. Les Gardiens du secret peuvent revenir en arrière et ajuster leur escouade avant de participer.\nCertains événements peuvent comporter des règles spéciales supplémentaires d'assistance au combat. Veuillez vous référer à la « Description de l'événement » pour plus de détails."
   },
   LanguageConfig_AwakerChipChestPreviewTitle_CN = {
     Text = "Aperçu des fragments de l'éveillé"
@@ -325,7 +325,7 @@ local Text_LanguageConfig = readonly({
     Text = "Confirmer l'utilisation d'un Jeton de Concorde ×1 pour effectuer la Synchronisation Somatique ?"
   },
   LanguageConfig_AwakerFavorBreakThroughSuccessSubTip_CN = {
-    Text = "Plafond du taux de synchronisation relevé au Nv{s1}"
+    Text = "Plafond du taux de synchronisation relevé au Nv{s1}/{s2}"
   },
   LanguageConfig_AwakerFavorBreakThroughSuccessTip_CN = {
     Text = "Synchronisation Somatique terminée"
@@ -450,7 +450,7 @@ local Text_LanguageConfig = readonly({
     Text = "Caractéristique"
   },
   LanguageConfig_AwakerTrialActivityTitle_CN = {
-    Text = "Épreuve d'équipe"
+    Text = "Niveaux d'Essai de Personnage"
   },
   LanguageConfig_AwakerTrinketStrengthenBtnText_CN = {
     Text = "Renforcement"
@@ -546,10 +546,10 @@ local Text_LanguageConfig = readonly({
     Text = "Nouveau sujet dans {s1} jours {s2} heures"
   },
   LanguageConfig_BPRuleTxt2_CN = {
-    Text = "\n\n<Title:[Tâche Spéciale]>\n·La période de tâche pour ce sujet est {s1} - {s2} (GMT+8), complétez des tâches pour recevoir le double d'expérience de tâche afin d'aider à augmenter rapidement les niveaux de tâche."
+    Text = "\n\n<Title:[Sujet spécial]>\n·La période de ce sujet est du {s1} au {s2} (GMT+8). Terminez les missions pour obtenir une expérience de sujet doublée et faire rapidement monter le niveau du projet.\n\n"
   },
   LanguageConfig_BPRuleTxt_CN = {
-    Text = "<Title:[Catégorie de sujet]>\n·Dans chaque sujet, les cours de base sont débloqués par défaut, et le Gardien peut également débloquer des sujets avancés pour obtenir des récompenses plus généreuses.\n·En général, chaque sujet dure 28 jours. Parfois, Mizag lance des sujets spéciaux de plus courte durée. Durant ces sujets spéciaux, l'expérience de sujet obtenue est doublée, aidant le Gardien à compléter le sujet en cours plus rapidement !\n \n·Sujet de 28 jours :\n  ·Débloquer le «Sujet avancé» nécessite «Élixir» ×680, et permet d'obtenir immédiatement «Cœur d'argent» ×680.\n  ·Débloquer le «Sujet principal» nécessite «Élixir» ×1280, et permet d'obtenir immédiatement «Cœur d'argent» ×1460.\n  ·Améliorer le «Sujet avancé» en «Sujet principal» nécessite «Élixir» ×780, et permet d'obtenir immédiatement «Cœur d'argent» ×780.\n \n·Sujet spécial :\n  ·L'«Expérience de sujet» obtenue durant le sujet est doublée.\n  ·Débloquer le «Sujet avancé» nécessite «Élixir» ×680, et permet d'obtenir immédiatement «Cœur d'argent» ×680.\n  ·Débloquer le «Sujet principal» nécessite «Élixir» ×980, et permet d'obtenir immédiatement «Cœur d'argent» ×1070.\n  ·Améliorer le «Sujet avancé» en «Sujet principal» nécessite «Élixir» ×390, et permet d'obtenir immédiatement «Cœur d'argent» ×390.\n\n<Title:[Privilèges du Sujet principal]>\n·Après avoir débloqué le «Sujet principal», vous pouvez bénéficier de privilèges pendant toute la durée du sujet en cours.\n·Le «Point de départ réel», le «Cœur Immaculé», l'«Expérience» et le «Cœur d'argent» obtenus dans les récompenses cumulées d'«Ion actif basique» de l'«Entraînement quotidien» sont portés à 3 fois. Après l'achat du «Sujet principal», la partie supplémentaire des récompenses cumulées d'«Ion actif basique» déjà réclamées dans la période en cours sera rétroactivement accordée.\n·Vous pouvez utiliser l'«Inversion temporelle» en combat pour revenir à un tour précédent.\n·Vous pouvez débloquer temporairement toutes les Cartes dans les «Échecs de Phase».\n\n<Title:[Niveau de sujet]>\n·Le Gardien peut obtenir de l'expérience de sujet en complétant l'Entraînement quotidien et l'Entraînement hebdomadaire du Manuel, augmenter le niveau du sujet et obtenir des récompenses généreuses.\n·L'«Entraînement quotidien» sera rafraîchi à 9h, et l'«Entraînement hebdomadaire» sera rafraîchi chaque lundi à 9h (GMT+8).\n·Après avoir atteint le niveau 50, chaque niveau supplémentaire permet d'obtenir une récompense supplémentaire."
+    Text = "<Title:[Catégories des sujets]>\nPour chaque numéro, les Cours de base sont débloqués par défaut. Les Gardiens du secret peuvent également débloquer les Sujets avancés pour obtenir une plus grande variété de récompenses.\nLes numéros standard durent 28 jours. Il arrive que Mizag ouvre des Sujets spéciaux de durée plus courte ; pendant ces événements, l’Expérience des sujets est doublée pour aider les Gardiens du secret à terminer le sujet plus rapidement !\n<Blue:Sujets standard (28 jours) :>\nLe déblocage des « Sujets avancés » nécessite 680 Élixirs de Cœur d'argent (vous recevez immédiatement 680 Cœurs d'argent).\nLe déblocage des « Sujets premium » nécessite 1 280 Élixirs de Cœur d'argent (vous recevez immédiatement 1 460 Cœurs d'argent).\nPasser des « Sujets avancés » aux « Sujets premium » nécessite 780 Élixirs de Cœur d'argent (vous recevez immédiatement 780 Cœurs d'argent).\n<Blue:Sujets spéciaux :>\nL’Expérience des sujets obtenue pendant cette période est doublée.\nLe déblocage des « Sujets avancés » nécessite 680 Élixirs de Cœur d'argent (vous recevez immédiatement 680 Cœurs d'argent).\nLe déblocage des « Sujets premium » nécessite 980 Élixirs de Cœur d'argent (vous recevez immédiatement 1 070 Cœurs d'argent).\nPasser des « Sujets avancés » aux « Sujets premium » nécessite 390 Élixirs de Cœur d'argent (vous recevez immédiatement 390 Cœurs d'argent).\n<Title:[Avantages des sujets premium]>\nLe déblocage des « Sujets premium » confère des avantages spécifiques pendant toute la durée du numéro en cours :\nPendant cette saison du Registre des sujets, les récompenses d’Ion actif basique (Points de départ réels, Cœurs Immaculés, Cœurs d’argent, Expérience) sont triplées. (Si vous avez terminé l’Entraînement quotidien avant l’achat du sujet premium, les récompenses bonus de 3× vous seront accordées rétroactivement.)\nVous pouvez utiliser l’« Inversion temporelle » en combat pour revenir aux tours précédents autant de fois que vous le souhaitez.\nVous débloquez temporairement toutes les cartes des « Échecs de Phase ».\n<Title:[Niveaux des sujets]>\nLes Gardiens du secret gagnent de l’Expérience des sujets en accomplissant des tâches de sujet, ce qui augmente leur niveau de sujet et leur permet de récupérer des récompenses.\nL’Entraînement quotidien est actualisé à 09:00, et l’Entraînement hebdomadaire est actualisé tous les lundis à 09:00 (GMT+8).\nAprès avoir atteint le niveau 50, vous recevrez une récompense supplémentaire à chaque niveau gagné."
   },
   LanguageConfig_BPSingleChooseTitle_CN = {
     Text = "Choisissez la récompense obtenue"
@@ -565,7 +565,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BPTaskTab_CN = {Text = "Mission"},
   LanguageConfig_BPTimeFormat_CN = {
-    Text = "Restant pour cette période : {s1}"
+    Text = "Restant de cette période{s1}"
   },
   LanguageConfig_BackTrack_CN = {
     Text = "Rétroaction"
@@ -574,7 +574,13 @@ local Text_LanguageConfig = readonly({
     Text = "<Title:[Réinitialisation du Développement]>\nCette opération réinitialisera tous les niveaux, ascensions, compétences et états d'Avancée Gnostique de l'Éveilleur. Tous les matériaux et bons dépensés seront entièrement remboursés.\nTous les matériaux d'ascension de Royaume consommés par l'Éveilleur seront remboursés sous forme de « Boîte d'Évolution Initiale », « Boîte d'Évolution Intermédiaire » et « Boîte d'Évolution Avancée » en quantité et rareté équivalentes. Vous pourrez choisir n'importe quel matériau d'ascension de Royaume de quantité et rareté équivalentes.\nTous les matériaux de compétences de Royaume consommés par l'Éveilleur seront remboursés sous forme de « Fourniture de compétences de base », « Fourniture de compétences intermédiaires » et « Fourniture de compétences avancées » en quantité et rareté équivalentes. Vous pourrez choisir n'importe quel matériau de compétences de Royaume de quantité et rareté équivalentes.\nTous les « Bonbon chanceux », « Boue de cire », « Serrure noire », « Cristaux dimensionnels » et « Cœur sacré » consommés par l'Éveilleur seront remboursés sous forme de 30 fois la quantité de « Cristal de Mimesis ».\n<Title:[Réinitialisation d'Éveil]>\nCette opération réinitialisera l'état de Dégagement de l'Éveilleur et remettra à zéro la limite de niveau apportée par le Dégagement. Tous les matériaux consommés seront entièrement remboursés.\nTous les Fragments de Dégagement consommés ou non utilisés par l'Éveilleur seront remboursés sous forme de différents objets selon leur source d'acquisition.\nCeux obtenus par « Vue Prototype » seront remboursés sous forme de « Vue Prototype ».\nCeux convertis à partir d'Éveilleurs à durée limitée seront remboursés sous forme de « Cœur de Retour d'Âme ».\n« Doll », « Ogier », « Lotan » retourneront « Badge d'enquête » *2500.\n« Ramona » et « Ramona : Vétuste » retourneront « Fragment : Ramona ».\nAigis, Aurita et Erica retourneront Perle d'érosion *8000.\nCeux obtenus par d'autres moyens seront remboursés sous forme de Paradis primordial.\n\n<Title:[Retour à la Genèse]>\nEn plus de tous les effets de la « Réinitialisation du Développement », cette opération réinitialisera également l'Éveilleur lui-même, le ramenant à un état non débloqué.\nLes Roues du Destin et Concordances équipées par l'Éveilleur seront retirées, et son avatar deviendra inutilisable. S'il est en cours d'utilisation, il sera remplacé par l'avatar par défaut.\nL'état de réception des récompenses d'ascension de l'Éveilleur, le Taux de synchronisation et l'état de réception des récompenses de Taux de synchronisation seront conservés et hérités lors de la récupération de cet Éveilleur.\nL'Éveilleur lui-même sera remboursé sous forme de différents objets selon sa source. Les Éveilleurs à durée limitée obtenus par Réveil limité dans le temps seront remboursés sous forme de « Cœur de Retour d'Âme » ; ceux obtenus par d'autres moyens seront remboursés sous forme de « Paradis primordial ».\n<Title:[Description des objets]>\n« Boîte d'Évolution Initiale » : lors de son utilisation, vous pouvez choisir l'un des Fragment Blanc Pur, Instinct Trempé, Copie de mémoire ou Modèle de cognition.\n« Boîte d'Évolution Intermédiaire » : lors de son utilisation, vous pouvez choisir l'un des Livre Blanc, Cuir la raison, Instance émotionnelle ou Modèle mental.\n« Boîte d'Évolution Avancée » : lors de son utilisation, vous pouvez choisir l'un des Chapitre Secret Blanc Pur, Affiner l'esprit, Copie de conscience ou Modèle de Gnosis.\n« Fourniture de compétences de base » : lors de son utilisation, vous pouvez choisir l'un des Papillon cristallin décoloré, Lili de mer à tige basse, Pupes séchées ou Minerai fracturé.\n« Fourniture de compétences intermédiaires » : lors de son utilisation, vous pouvez choisir l'un des Papillon Cristallin Étincelant, Crinoide de Tige Haute, Chrysalis natif ou Météorite fragmentée.\n« Fourniture de compétences avancées » : lors de son utilisation, vous pouvez choisir l'un des Cristal du Chaos, Lys de Yuin-ta, Aglomerat de spores ou Étoile de Yucatán.\n« Vue Prototype » : lors de son utilisation, vous pouvez choisir un fragment d'un Éveilleur de personnage SSR déverrouillé.\n« Paradis primordial » : lors de son utilisation, vous pouvez choisir un Éveilleur dans « Étude de domaine ».\n« Cœur de Retour d'Âme » : lors de son utilisation, vous pouvez choisir un Éveilleur parmi « Étude de domaine », les événements de personnages passés et les événements de personnages en cours."
   },
   LanguageConfig_BacktrackCannotSkipTips_CN = {
-    Text = "En cours d'enquête, incapable de sauter."
+    Text = "En cours d'enquête, impossible de procéder au saut."
+  },
+  LanguageConfig_BacktrackDailyFreeTimesTips_CN = {
+    Text = "Tentatives gratuites quotidiennes {s1}/{s2}"
+  },
+  LanguageConfig_BacktrackMoreTimesBtn_CN = {
+    Text = "Plus de tentatives"
   },
   LanguageConfig_BacktrackRedirectHint_CN = {
     Text = "Aller débloquer"
@@ -592,13 +598,13 @@ local Text_LanguageConfig = readonly({
     Text = "<Réveilleur spécial> ne peut effectuer que la <Révision de développement>"
   },
   LanguageConfig_BacktrackTips2_CN = {
-    Text = "Après un <Révision de développement> ou un <Illuminer rétrospectif>, il est impossible d'effectuer un <Retour de la Piscine noire>"
+    Text = "Après un <Révision de développement> ou un <Illuminer rétrospectif>, il est impossible d'effectuer un Retour de la Piscine noire"
   },
   LanguageConfig_BacktrackTips3_CN = {
-    Text = "<Réveilleur spécial> ne peut pas effectuer le <Retour de la Piscine noire>"
+    Text = "<Réveilleur spécial> ne peut pas effectuer le Retour de la Piscine noire"
   },
   LanguageConfig_BacktrackWeapon_Rules_CN = {
-    Text = "<Title:[Rewind de Couche]>\n·Cette opération va réinitialiser tous les états de couche de la Roue du Destin, et tous les matériaux consommés seront entièrement remboursés.\n·Les couches activées via \"Maître de Boucle\" seront remboursées en tant que \"Maître de Boucle\" ; les couches activées à partir des réveils limités seront remboursées en tant que \"Noyau de Retour de Destin\" ; et les couches activées par d'autres moyens seront remboursées en tant que \"Livre de Rotation\".\n<Title:[Remboursement de la Piscine Noire]>\n·Cette opération, en plus de tous les effets de \"Rewind de Fostering\", réinitialisera également la Roue du Destin elle-même.\n·La Roue du Destin limitée obtenue lors de réveils limités sera remboursée en tant que \"Noyau de Retour de Destin\" ; celles obtenues par d'autres moyens seront remboursées en tant que \"Livre de Rotation\".\n<Title:[Description de l'Objet]>\n·Les objets suivants peuvent être utilisés dans l'interface d'inventaire.\n·\"Maître de Boucle\" : Peut être utilisé comme matériel d'amélioration pour n'importe quelle Roue du Destin SSR.\n·\"Livre de Rotation\" : Lorsqu'il est utilisé, vous pouvez choisir un des Roues du Destin SSR de \"Projection de Rotation\".\n·\"Noyau de Retour de Destin\" : Lorsqu'il est utilisé, vous pouvez choisir un parmi \"Projection de Rotation\", des événements précédents de la Roue du Destin, et des événements actuels de la Roue du Destin."
+    Text = "<Title:[Retour de l'empilement]>  \n·Cette opération réinitialisera tous les états d'empilement de la roue du destin, et tous les matériaux consommés seront retournés.  \n·Pour les empilements activés par le « maître de boucle », retour à « maître de boucle » ; pour les empilements activés par un réveil temporaire de la roue du destin limitée, retour à « noyau de retour » ; pour les empilements activés par d'autres moyens, retour à « livre de rotation ».  \n<Title:[Retour de la piscine noire]>  \n·Cette opération réinitialisera également la roue du destin elle-même, en plus de tous les effets du « retour de développement ».  \n·Pour la roue du destin limitée obtenue par un réveil temporaire, retour à « noyau de retour » ; pour celle obtenue par d'autres moyens, retour à « livre de rotation ».  \n<Title:[Description des articles]>  \n·Les articles suivants sont tous utilisés dans l'interface d'inventaire.  \n·« Maître de boucle » : peut être utilisé comme matériau d'empilement pour n'importe quelle roue du destin SSR.  \n·« Livre de rotation » : lors de son utilisation, permet de choisir 1 roue SSR parmi les « dispositions de rotation ».  \n·« Noyau de retour » : lors de son utilisation, permet de choisir 1 roue SSR parmi les « dispositions de rotation », les réveils de l'événement de la roue du destin passée et actuelle"
   },
   LanguageConfig_BagCapacity_CN = {
     Text = "Quantité {s1} / {s2}"
@@ -808,7 +814,7 @@ local Text_LanguageConfig = readonly({
     Text = "Espace Hyperspatial"
   },
   LanguageConfig_Battle_Tips_DimensionTips_CN = {
-    Text = "La première Carte d'instruction jouée chaque tour déclenche « Téléportation Singulière » et est temporairement copiée dans le <CardKeyWord:Royaume ultradimensionnel> et déclenche son effet de Saut Quantique.\nLorsque le Royaume ultradimensionnel atteint sa limite, gagnez un Tour Ultra supplémentaire. Durant ce tour, vous ne piochez pas de cartes, mais toutes les cartes du Royaume ultradimensionnel sont ajoutées à votre main. Le Tour Ultra peut déclencher tous les effets de Saut Quantique."
+    Text = "La première Carte d'instruction jouée chaque tour déclenche « Téléportation Singulière » et est temporairement copiée dans le <CardKeyWord:Royaume ultradimensionnel et déclenche son effet de Saut Quantique.\nLorsque le Royaume ultradimensionnel atteint sa limite, gagnez un Tour Ultra supplémentaire. Durant ce tour, vous ne piochez pas de cartes, mais toutes les cartes du Royaume ultradimensionnel sont ajoutées à votre main. Le Tour Ultra peut déclencher tous les effets de Saut Quantique.>"
   },
   LanguageConfig_Battle_Tips_EffectEnd_CN = {
     Text = "Effet de {s1} terminé"
@@ -948,7 +954,7 @@ local Text_LanguageConfig = readonly({
     Text = "Bonus de cupidité"
   },
   LanguageConfig_BonusCardRateText_CN = {
-    Text = ":\"La Graine Mère\" reçoit un buff de Cupidité : <NetworkDelayGreen:{s1}>"
+    Text = "«La graine mère»obtient un bonus de cupidité : <NetworkDelayGreen:{s1}>"
   },
   LanguageConfig_BonusCardTipsContent_CN = {
     Text = "1. Le gardien du secret possède un éveillé ou une roue du Destin spécifique (pas besoin d'être en équipe) peut permettre à la récompense de la mission de la quête « Désir chaotique » de bénéficier d'un bonus de chute supplémentaire sur le « Noyau de Fertilité » (y compris la reproduction), les bonus spécifiques sont les suivants : \n· Éveilleur « Thais » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50% \n· Roue du Destin SSR « Élevé dans la Douceur » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50% \n· Roue du Destin SR « Baiser Ardent d'Adieu » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50% \n2. Les « bonus de cupidité » des différents éveillés ou roues du Destin sont calculés de manière cumulée."
@@ -977,6 +983,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_BonusRuleContent_DoresainActivity_CN = {
     Text = "1. Le Gardien possédant un Éveilleur ou une Roue du Destin spécifique (non requis en équipe) peut obtenir un bonus de chute supplémentaire pour les « Ossements pourris de la main » dans les récompenses de la mission de niveau « Banquet de Dévorants d'Âmes », les bonus spécifiques sont les suivants : \n· Éveilleur « Doresain » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50%. \n· Roue du Destin SSR « Dernier Baiser » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%. \n· Roue du Destin SR « Délices Macabres » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%. \n2. Les « bonus d'événement » des différents Éveilleurs ou Roues du Destin sont calculés de manière cumulée."
   },
+  LanguageConfig_BonusRuleContent_GenesisOgierActivity_CN = {
+    Text = "1. Les Gardiens du secret qui possèdent des Éveilleurs ou des Roues du Destin spécifiques (déploiement non requis) peuvent obtenir des bonus de butin supplémentaires pour « Médaille d'antan » dans les récompenses de mission du niveau « Quête du Graal ». Les bonus spécifiques sont les suivants :\nÉveilleur « Ogier : Lié par le serment » : Dégagement 0/1/2/3 ou supérieur, bonus de 20%/30%/40%/50%.\nRoue du Destin SSR « Toujours vers le soleil » : Superposition 0/1/2/3 ou supérieure, bonus de 20%/30%/40%/50%.\nRoue du Destin SR « Ombre du passé » : Superposition 0/1/2/3 ou supérieure, bonus de 20%/30%/40%/50%.\n2. Les « Bonus d'événement » issus de différents Éveilleurs ou Roues du Destin se cumulent."
+  },
   LanguageConfig_BonusRuleContent_GenesisTinctActivity_CN = {
     Text = "1. Les Gardiens du secret possédant des Éveilleurs ou des Roues du Destin spécifiques (sans obligation de déploiement) obtiennent des bonus de butin supplémentaires pour « Traduction suggérée » dans les récompenses de mission du niveau « Traduction suggérée » (y compris Reproduire). Les bonus spécifiques sont les suivants :\nÉveilleur « Lotan : Cétarchon » : Dégagement 0/1/2/3 ou plus, bonus 20%/30%/40%/50%.\nRoue du Destin SSR « Traduction suggérée » : Superposition 0/1/2/3 ou plus, bonus 20%/30%/40%/50%.\nRoue du Destin SR « Traduction suggérée » : Superposition 0/1/2/3 ou plus, bonus 20%/30%/40%/50%.\n2. Les « Bonus d'événement » provenant de différents Éveilleurs ou Roues du Destin sont calculés de manière cumulative."
   },
@@ -1002,7 +1011,7 @@ local Text_LanguageConfig = readonly({
     Text = "1,Le Gardien possède un Éveilleur ou une Roue du Destin spécifique (sans exigence de déploiement) qui permet d'obtenir un bonus de chute supplémentaire pour les récompenses de la mission « La mer et le mousse », notamment « Coquillage numéro un », « Coquillage numéro deux », « Coquillage numéro trois », avec les bonus suivants :\n· Éveilleur « Mosk » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50%.\n· Roue du Destin SSR « Éden lointain » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%.\n· Roue du Destin SR « Folie emprisonnée » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%.\n2,Les « bonus d'activité » de différents Éveilleurs ou Roues du Destin sont calculés de manière cumulative."
   },
   LanguageConfig_BonusRuleContent_MouchetteActivity_CN = {
-    Text = "1. Les Gardiens avec des Éveilleurs ou des Roues du Destin spécifiques (pas nécessairement sur le terrain) peuvent obtenir des bonus de drop supplémentaires pour « Coquille Brumeuse », « Rêve Brumeux » et « Essence Brumeuse » dans les récompenses de tâche de l'étape « Laps ». Les bonus spécifiques sont les suivants : \n· Éveilleur « Mouchette » : Éclairer 0/1/2/3 et plus, bonus 20 %/30 %/40 %/50 %. \n· Roue du Destin SSR « Déluge de la Fin du Monde » : Ascension 0/1/2/3 et plus, bonus 20 %/30 %/40 %/50 %. \n· Roue du Destin SR « Lumière de l'Intellect » : Ascension 0/1/2/3 et plus, bonus 20 %/30 %/40 %/50 %. \n2. Les « Bonus d'Événement » des différents Éveilleurs ou Roues du Destin sont calculés de manière additive."
+    Text = "1. Le Gardien possédant un Éveilleur ou une Roue du Destin spécifique (sans exigence de mise en jeu) peut faire en sorte que les récompenses de la mission « Perdu de soi » dans le niveau comprennent des bonus de chute supplémentaires pour « Vue du Brouillard », « Rêve de brouillard » et « Source de la Brume », les bonus spécifiques sont les suivants : \n· Éveilleur « Mouchette » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50%. \n· Roue du Destin SSR « Massacre jusqu'à la fin du monde » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%. \n· Roue du Destin SR « Lumière de la raison » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%. \n2. Les « bonus d'activité » des différents Éveilleurs ou Roues du Destin sont calculés de manière cumulative."
   },
   LanguageConfig_BonusRuleContent_MurphyActivity_CN = {
     Text = "1. Le gardien du secret possède un Éveilleur spécifique ou une Roue du Destin (pas besoin d'être en équipe) qui peut augmenter le bonus de chute des « Embryons insensés », « Embryons sans désirs » et « Graine insatiable » dans les récompenses de la mission de « Uterus Sombre » (y compris la reproduction). Les bonus spécifiques sont les suivants : \n· Éveilleur « Murphy » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50% \n· Roue du Destin SSR « Naissance Cachée » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50% \n· Roue du Destin SR « Sommeil sous le Glacier » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50% \n2. Les « bonus d'embryon » des différents Éveilleurs ou Roues du Destin sont cumulés."
@@ -1014,7 +1023,7 @@ local Text_LanguageConfig = readonly({
     Text = "1. Le gardien du secret possédant un Éveilleur ou une Roue du Destin spécifique (pas besoin d'être en formation) peut obtenir un bonus de chute supplémentaire pour « Bouton de fleur gelé », « Bouton de fleur d'argent givré » et « Bouton de soleil » dans la récompense de la mission de la quête « Ambition de la Bête » (y compris la reproduction), les bonus spécifiques sont les suivants :\n· Éveilleur « Chaîne de sang · Helot » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50%\n· Roue du Destin SSR « Noyade dans le Pourpre » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%\n· Roue du Destin SR « Jusqu'à la fusion de la montagne neigeuse » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%\n2. Les « bonus de bourgeon » des différents Éveilleurs ou Roues du Destin sont calculés de manière cumulative."
   },
   LanguageConfig_BonusRuleContent_OriginMurphyActivity_CN = {
-    Text = "1. Le Gardien possède des réveilleurs spécifiques ou une roue du destin (non obligatoire à déployer) pouvant fournir des bonus de drop supplémentaires pour \"Encens Apaisant\", \"Encens Répulsif Contre les Cauchemars\" et \"Encens Attrapeur de Rêves\" dans les récompenses de la tâche de la phase \"Création Sept Jours\". Les bonus spécifiques sont les suivants:\n· Réveilleur \"Murphy: Fauxborn\": Illuminer 0/1/2/3 et plus, bonus 20%/30%/40%/50%.\n· Roue du Destin SSR \"Dormir dans l'Obscurité\": Ascension 0/1/2/3 et plus, bonus 20%/30%/40%/50%.\n· Roue du Destin SR \"Toxine à Anneau Bleu\": Ascension 0/1/2/3 et plus, bonus 20%/30%/40%/50%.\n2. Différents réveilleurs ou roues du destin, les \"Bonus d'Activité\" sont calculés de manière cumulée."
+    Text = "1. Le Gardien possède un Éveilleur ou une Roue du Destin spécifique (pas besoin d'être en jeu) qui permet d'obtenir un bonus de chute supplémentaire sur les « Aromathérapie apaisante », « Diffuseur de cauchemar » et « Aromathérapie d'Attrape-rêves » dans les récompenses de la mission de niveau « Sept jours de création », les bonus spécifiques sont les suivants : \n· Éveilleur « Dame des profondeurs de l'Origine » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50%. \n· Roue du Destin SSR « Repos dans les ténèbres » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%. \n· Roue du Destin SR « Toxine à anneau bleu » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%. \n2. Les « bonus d'événement » des différents Éveilleurs ou Roues du Destin sont calculés de manière cumulative."
   },
   LanguageConfig_BonusRuleContent_PickmanActivity_CN = {
     Text = "1. Le gardien du secret possédant un Éveilleur ou une Roue du Destin spécifique (sans exigence de déploiement) peut obtenir un bonus de chute supplémentaire sur les « Teintes de la réalité », « Teintes du rêve » et « Teintes de la folie » dans les récompenses de la mission du niveau « Rouleau de l'autre monde », les bonus spécifiques sont les suivants :\n· Éveilleur « Pickman » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50%.\n· Roue du Destin SSR « Paradoxe du Réalisme » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%.\n· Roue du Destin SR « Pinceau avide » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%.\n2. Les « bonus d'événement » des différents Éveilleurs ou Roues du Destin sont calculés de manière cumulative."
@@ -1041,7 +1050,7 @@ local Text_LanguageConfig = readonly({
     Text = "1. Le gardien du secret possédant un Éveilleur ou une Roue du Destin spécifique (sans exigence de présence) peut obtenir un bonus de chute supplémentaire sur le « drapeau de signalisation » dans les récompenses de la mission de la quête « Perdu dans les abysses » (y compris la reproduction), les bonus spécifiques sont les suivants : \n· Éveilleur « Corposant » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50% \n· Roue du Destin SSR « Navigateur Flamboyant » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50% \n· Roue du Destin SR « Guide en Haute Mer » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50% \n2. Les « bonus d'événement » des différents Éveilleurs ou Roues du Destin sont calculés de manière cumulative."
   },
   LanguageConfig_BonusRuleContent_Summer2Activity_CN = {
-    Text = "1. Le Gardien débloque les \"Archives Premium\" dans les \"Chroniques des Fêtes\", gagnant un drop supplémentaire de 100% de \"Coquilles Spéciales de Bord de Mer\" (y compris la réenactation) dans les récompenses de tâche du niveau \"Nouveaux Affaires Sous le Soleil\". \n2. Notamment, les récompenses de challenge pour la première complétion en difficulté Folie ne seront pas affectées par les \"bonus d'activité.\""
+    Text = "1. Déverrouillez les « Archives Avancées » dans « Archives de vacances » pour obtenir un bonus de chute supplémentaire de 100% sur les « Coquillages de spécialité côtière » dans le niveau « Nouvelles sous le soleil » (y compris la Reconstitution).\n2. Spécialement, les récompenses de défi de première réussite en difficulté Folie ne seront pas affectées par le « bonus d'événement »."
   },
   LanguageConfig_BonusRuleContent_TaisuiActivity_CN = {
     Text = "1. Les Gardiens du secret possédant certains Corps éveillés ou Roues du Destin spécifiques (sans obligation de les déployer) peuvent obtenir des bonus de butin supplémentaires pour « Texte de Remplacement » dans les récompenses de mission de Niveau de « Texte de Remplacement ». Les bonus spécifiques sont les suivants :\n·Corps éveillé « Taisui » : Dégagement 0/1/2/3 ou plus, bonus de 20%/30%/40%/50%.\n·Roue du Destin SSR « Texte de Remplacement » : Superposition 0/1/2/3 ou plus, bonus de 20%/30%/40%/50%.\n·Roue du Destin SR « Texte de Remplacement » : Superposition 0/1/2/3 ou plus, bonus de 20%/30%/40%/50%.\n2. Le « Bonus d'Événement » provenant de différents Corps éveillés ou Roues du Destin est calculé de manière cumulative."
@@ -1055,11 +1064,17 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_BonusRuleContent_TuluActivity_CN = {
     Text = "1. Le gardien du secret possédant un Éveilleur spécifique ou une Roue du Destin (sans exigence de déploiement) peut obtenir un bonus de chute supplémentaire pour les « Pensées fatiguées », « Pensées tristes » et « Pensées joyeuses » dans les récompenses de la mission du niveau « Regard de la mer profonde » (y compris la reproduction), les bonus spécifiques sont les suivants : \n· Éveilleur « Tulu » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50% \n· Roue du Destin SSR « Hymne au Dieu-Roi » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50% \n· Roue du Destin SR « Trône de pierre bleue » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50% \n2. Les « bonus de pensées » des différents Éveilleurs ou Roues du Destin sont calculés de manière cumulative."
   },
+  LanguageConfig_BonusRuleContent_TuluGodkingActivity_CN = {
+    Text = "1, Les Gardiens du secret peuvent obtenir un bonus de butin supplémentaire sur le « texte temporaire » des récompenses des missions de Niveau « texte temporaire » en possédant certains Éveilleurs ou Roues du Destin (ils n’ont pas besoin d’être déployés). Les bonus sont les suivants :\n·Éveilleur « Tulu : Dieu-Roi » : Dégagement 0/1/2/3 ou plus, bonus de 20 %/30 %/40 %/50 %.\n·Roue du Destin SSR « texte temporaire » : Superposition 0/1/2/3 ou plus, bonus de 20 %/30 %/40 %/50 %.\n·Roue du Destin SR « texte temporaire » : Superposition 0/1/2/3 ou plus, bonus de 20 %/30 %/40 %/50 %.\n2, Les « bonus d’événement » conférés par différents Éveilleurs ou Roues du Destin se cumulent."
+  },
+  LanguageConfig_BonusRuleContent_VivianActivity_CN = {
+    Text = "1、Le Gardien du secret possédant un Éveilleur ou une Roue du Destin spécifique (sans obligation de déploiement) peut obtenir un bonus de butin supplémentaire pour les «Jeton du crapaud sinistre», «Jeton du crapaud pâle» et «Jeton de la belle crapaude» dans les récompenses de mission du Niveau «Soirée meurtre et mystère». Les bonus détaillés sont les suivants :\n·Éveilleur « Vivian » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50%.\n·Roue du Destin SSR « L’énigme du voyant » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%.\n·Roue du Destin SR « Elle et le trou de son arbre » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%.\n2、Les « bonus d’activité » des différents Éveilleurs ou Roues du Destin se cumulent."
+  },
   LanguageConfig_BonusRuleContent_WandaActivity_CN = {
     Text = "1. Le gardien du secret possédant un Éveilleur ou une Roue du Destin spécifique (non requis en formation) peut obtenir un bonus de chute supplémentaire pour les récompenses des missions du niveau « Fête Brûlante » concernant les « Os Tibia », « Coquille à feuilles rondes » et « Spirale des Ruines » (y compris la reproduction), les bonus sont les suivants :\n· Éveilleur « Wanda » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50%\n· Roue du Destin SSR « Ordre de la Reine » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%\n· Roue du Destin SR « Le regard d'Isarau » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%\n2. Les « bonus rares » des différents Éveilleurs ou Roues du Destin sont calculés de manière cumulée."
   },
   LanguageConfig_BonusRuleContent_XuActivity_CN = {
-    Text = "1. Les Gardiens avec des Éveilleurs ou des Roues du Destin spécifiques (non obligatoirement déployés) peuvent gagner des bonus de drop supplémentaires pour les « Bonbons en sirop de poire » dans les récompenses de la tâche de la « Matriarche Obsidienne », avec des bonus spécifiques comme suit : \n· Éveilleur « Xu » : Éclairer 0/1/2/3 et plus, bonus de 20 %/30 %/40 %/50 %. \n· Roue du Destin SSR « Regrets Vains » : Ascension 0/1/2/3 et plus, bonus de 20 %/30 %/40 %/50 %. \n· Roue du Destin SR « L'Attrait de la Magnolia » : Ascension 0/1/2/3 et plus, bonus de 20 %/30 %/40 %/50 %. \n2. Les « bonus d'événement » des différents Éveilleurs ou Roues du Destin sont calculés de manière cumulative."
+    Text = "1. Le gardien du secret possédant un Éveilleur ou une Roue du Destin spécifique (non requis pour être en formation) peut obtenir un bonus de chute supplémentaire pour la « Pâte de poire » dans les récompenses de la mission de niveau « Xuan Nü sans forme », les bonus spécifiques sont les suivants :\n· Éveilleur « Xu » : Dégagement 0/1/2/3 et plus, bonus de 20%/30%/40%/50%.\n· Roue du Destin SSR « Froncer les sourcils en vain » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%.\n· Roue du Destin SR « Appât de magnolia » : Superposition 0/1/2/3 et plus, bonus de 20%/30%/40%/50%.\n2. Les « bonus d'événement » des différents Éveilleurs ou Roues du Destin sont calculés de manière cumulée."
   },
   LanguageConfig_BonusRuleTitle_Activity_CN = {
     Text = "Description des bonus"
@@ -1307,6 +1322,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_Card_Select_Discard_Tips2_CN = {
     Text = "Choisissez 2 cartes à supprimer"
   },
+  LanguageConfig_Card_Select_Exhaust_CN = {
+    Text = "Choisissez une carte à placer dans le Chaudron comme ingrédient."
+  },
   LanguageConfig_Card_Select_Get_Tips1_CN = {
     Text = "Choisissez 1 carte à ajouter en main"
   },
@@ -1336,6 +1354,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Card_Select_Get_Tips3_CN = {
     Text = "Choisissez 3 cartes à ajouter en main"
+  },
+  LanguageConfig_Card_Select_Get_TipsMingWen_CN = {
+    Text = "Choisissez 1 « Glyphe » à ajouter à votre main, lui conférer « Garder » et réduire son coût à 0."
   },
   LanguageConfig_Card_Select_Get_Tips_Caroboo_CN = {
     Text = "Essaie de deviner, hmm ?"
@@ -1383,13 +1404,16 @@ local Text_LanguageConfig = readonly({
     Text = "Choisissez 1 carte à ajouter à votre main, les autres cartes vont dans la pile de défausse"
   },
   LanguageConfig_Card_Select_Get_Tipslaxiang_CN = {
-    Text = "Choisissez 1 carte en main pour réduire son coût en arithmétique à 0,"
+    Text = "Choisissez 1 carte en main pour réduire son Coût d'Arithmetica à 0."
   },
   LanguageConfig_Card_Select_Get_Tipslengcai_CN = {
     Text = "Choisissez une création incroyable"
   },
+  LanguageConfig_Card_Select_Get_Tipslianyao_CN = {
+    Text = "Choisissez 1 ingrédient de potion à ajouter au chaudron."
+  },
   LanguageConfig_Card_Select_Get_Tipspikeman1_CN = {
-    Text = "Choisissez 1 carte à ajouter à votre main et donnez-lui \"Épuiser\" et \"Retenir\"."
+    Text = "Choisissez 1 carte à ajouter à votre main et lui conférer « consommation » et « conservation »."
   },
   LanguageConfig_Card_Select_Get_Tipspikeman2_CN = {
     Text = "Choisissez et obtenez 1 Relique Peinte par Pickman, elle sera retirée au début du prochain tour."
@@ -1407,13 +1431,16 @@ local Text_LanguageConfig = readonly({
     Text = "Choisissez 1 effet de souvenirs et lâchez-le."
   },
   LanguageConfig_Card_Select_Get_Unit4BossBuff_CN = {
-    Text = "Choisissez d'obtenir 1 «Bénédiction de l'icône sacrée»"
+    Text = "Choisissez 1 Bénédiction"
   },
   LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN = {
-    Text = "Choisissez 1 « Bénédiction de l'icône sacrée », inversez-la en « malédiction »"
+    Text = "Choisissez 1 Bénédiction et transformez-la en malédiction"
+  },
+  LanguageConfig_Card_Select_Get_Unit7Resonance_CN = {
+    Text = "Consommez une gravure et choisissez une faction à rallier."
   },
   LanguageConfig_Card_Select_Get_tawil_CN = {
-    Text = "Choisissez 3 cartes de commandement à épuiser"
+    Text = "Choisissez 3 cartes d'instruction à dépenser"
   },
   LanguageConfig_Card_Select_Puppet_Tips_CN = {
     Text = "Choisissez 1 carte et forcez-la à être jouée."
@@ -1449,13 +1476,13 @@ local Text_LanguageConfig = readonly({
     Text = "Choisissez 2 cartes et ajoutez \"Boucle Sonore\""
   },
   LanguageConfig_Card_Select_Tips1_kelaimenting_CN = {
-    Text = "Sélectionnez pour transformer « Empathie » en « Trauma精神 » ou « Fixation phobique »."
+    Text = "Choose to convert \"Symbiosis\" into \"Psychic Trauma\" or \"Phobic Fixation.\""
   },
   LanguageConfig_Card_Select_Tips1_tawei_CN = {
     Text = "Choisissez 1 \"souvenir\" et déclenchez son effet"
   },
   LanguageConfig_Card_Select_Tips1_xu_CN = {
-    Text = "Choisissez « Fiancer » ou « Fasciner »."
+    Text = "Choisissez « Promesse » ou « Vol d'âme »."
   },
   LanguageConfig_Card_Select_Tips_2ndAnniversaryBOSS_CN = {
     Text = "Sélectionnez jusqu'à 3 cartes pour conférer «Réplica»"
@@ -1666,13 +1693,13 @@ local Text_LanguageConfig = readonly({
     Text = "Collection de CG de scène"
   },
   LanguageConfig_CollectionHall_Progress_StoryLineCG_CN = {
-    Text = "Collection de CG d'histoire"
+    Text = "Collecte de scénario CG"
   },
   LanguageConfig_CollectionHall_Progress_Trinket_CN = {
-    Text = "Collection de Covenants"
+    Text = "Concordance collectée"
   },
   LanguageConfig_CollectionHall_Progress_Weapon_CN = {
-    Text = "Collection de la Roue du destin"
+    Text = "Collecte de la Roue du Destin"
   },
   LanguageConfig_CollectionHall_Progress_WorldView_CN = {
     Text = "Collecte d'Aluviion"
@@ -1682,7 +1709,7 @@ local Text_LanguageConfig = readonly({
     Text = "Déverrouiller"
   },
   LanguageConfig_CollectionUnlockItem_CN = {
-    Text = "Débloquer cette animation d'arrière-plan nécessite <Blue:«{s1}» × {s2}>.\nAprès le déblocage, elle peut être définie comme fond de dortoir."
+    Text = "Pour débloquer cette animation d'arrière-plan, vous avez besoin de <Blue:«{s1}» * {s2}>.\nAprès le déblocage, vous pouvez la définir comme fond de dortoir."
   },
   LanguageConfig_Collection_Reward_Desc_CN = {
     Text = "Quantité totale collectée atteinte"
@@ -1716,7 +1743,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_CommonReceive_CN = {Text = "Réclamer"},
   LanguageConfig_CommonTabAll_CN = {Text = "Tout"},
   LanguageConfig_CommonTipsOwnedText_CN = {
-    Text = "Possession actuelle : {s1}"
+    Text = "Déjà possédé : {s1}"
   },
   LanguageConfig_Common_Button_Confirm_CN = {Text = "Confirmer"},
   LanguageConfig_CommonlyAssistCount_CN = {
@@ -1729,7 +1756,7 @@ local Text_LanguageConfig = readonly({
     Text = "Rejoignez nos communautés officielles ci-dessous !"
   },
   LanguageConfig_CompilingShaders_CN = {
-    Text = "Compilation du shader"
+    Text = "Compilation du shader en cours"
   },
   LanguageConfig_ComposeButtonText_CN = {Text = "Synthèse"},
   LanguageConfig_ComposeTimes_CN = {
@@ -1745,10 +1772,10 @@ local Text_LanguageConfig = readonly({
     Text = "Paramètres d'échange"
   },
   LanguageConfig_ConductPasswordBattle1_CN = {
-    Text = "Réalisation du combat par mot de passe - mode pré-groupe..."
+    Text = "Combat par valeur de phase : Pré-groupe"
   },
   LanguageConfig_ConductPasswordBattle2_CN = {
-    Text = "Réalisation du combat par mot de passe - mode de sélection de round..."
+    Text = "Combat par valeur de phase : Mode de sélection de roue"
   },
   LanguageConfig_ConfessionEventRulesDesc_CN = {
     Text = "<Title:Règles>\n1. Après avoir terminé Scénario principal 7-3 : Normal, « Frénésie de procréation » sera débloqué !\n2. Sous l'influence de puissances mystérieuses, les Éveilleurs tombent dans l'état de « Frénésie de procréation »... Prenez garde, chers Gardiens du secret !\n3. Lorsque le Taux de synchronisation d'un Éveilleur atteint le Niveau 10, l'événement de « Frénésie de procréation » de cet Éveilleur peut être débloqué, en consommant « Point de départ réel »*3 pour le déverrouiller. Une fois terminé, vous pouvez obtenir « Cœur Immaculé »*1 !"
@@ -1789,7 +1816,7 @@ local Text_LanguageConfig = readonly({
     Text = "Copier la formation"
   },
   LanguageConfig_CopyPassword_CN = {
-    Text = "Copier <color=#5EF2FF>valeur de phase</color>"
+    Text = "Copier la <color=#5EF2FF>valeur de phase</color>"
   },
   LanguageConfig_CopyRecording_CN = {
     Text = "Copier l'enregistrement"
@@ -1830,7 +1857,7 @@ local Text_LanguageConfig = readonly({
     Text = "Domaine recommandé :"
   },
   LanguageConfig_CosmeticsRandChestRateText_CN = {
-    Text = "<Title: Explication des probabilités>\n1. Après chaque utilisation :\n  - 10 % de chances : « Vale du Formless One » (avatar et expression de combat exclusifs)\n  - 90 % de chances : Avatars/expressions limités des Sujets principaux et saisons des Échecs de Phase précédents\n\n2. Tous les objets exclusifs se partagent 10 % de probabilité. Consultez la « Liste des avatars et expressions de combat exclusifs » ci-dessous.\n\n3. Calendrier de disponibilité :\n  - Objets des Sujets principaux : Ajoutés aux drops environ 1 an après la fin du Registre des sujets\n  - Objets des saisons des Échecs de Phase : Ajoutés immédiatement après la fin de la saison\n\n4. Les objets limités précédents se partagent 90 % de probabilité :\n  - Inclut l'« Invitation de l'Incorporel »\n  - Lorsqu'aucun autre objet limité précédent n'existe, l'« Invitation de l'Incorporel » occupe la totalité des 90 %\n\n5. Conversion des doublons :\n  - Objets déjà possédés → 1 « Invitation de l'Incorporel »\n  - Accumulez des Invitations pour échanger tout objet non obtenu parmi les « Vouchers du Wraith »\n\n<Title: Liste des avatars et expressions de combat exclusifs>\n1. Avatars exclusifs :\n  - Au nom de la Clé d'Argent : [Alva, Goliath, Uvhash, Casiah, Czort, Dexter, Sylvia, William]\n\n2. Expressions de combat exclusives :\n  - Mizag Fou : [You You Ha Xi: Je veux, Brun: Je ne sais pas, Shiro: Tue ! Tue ! Tue]\n  - Mizag Facile : [Sylvia: Boire du thé, Khôlert: Nocturne, Ogier: Salut, Rotan: Frères, Ramona: Facepalm, Dor: Batterie faible]\n  - Communication de phase : Gardien - Moi ?\n  - Sagesse de Missaga : [Goliath: Fort, Réya : Larmes, Noditra: Eh?, Jenkins: Réfléchissant, Agrippa: Observer en secret, Kékes: Rancunier]\n  - Mini Mizag : Jenkins: Tirer la langue"
+    Text = "<Title:Explication des probabilités>\n1. Après chaque utilisation :\n  - 10 % de chances : « Vale du Formless One » (avatar et expression de combat exclusifs)\n  - 90 % de chances : Avatars/expressions limités des Sujets principaux et saisons des Échecs de Phase précédents\n\n2. Tous les objets exclusifs se partagent 10 % de probabilité. Consultez la « Liste des avatars et expressions de combat exclusifs » ci-dessous.\n\n3. Calendrier de disponibilité :\n  - Objets des Sujets principaux : Ajoutés aux drops environ 1 an après la fin du Registre des sujets\n  - Objets des saisons des Échecs de Phase : Ajoutés immédiatement après la fin de la saison\n\n4. Les objets limités précédents se partagent 90 % de probabilité :\n  - Inclut l'« Invitation de l'Incorporel »\n  - Lorsqu'aucun autre objet limité précédent n'existe, l'« Invitation de l'Incorporel » occupe la totalité des 90 %\n\n5. Conversion des doublons :\n  - Objets déjà possédés → 1 « Invitation de l'Incorporel »\n  - Accumulez des Invitations pour échanger tout objet non obtenu parmi les « Vouchers du Wraith »\n\n<Title:Liste des avatars et expressions de combat exclusifs>\n1. Avatars exclusifs :\n  - Au nom de la Clé d'Argent : [Alva, Goliath, Uvhash, Casiah, Czort, Dexter, Sylvia, William]\n\n2. Expressions de combat exclusives :\n  - Mizag Fou : [You You Ha Xi: Je veux, Brun: Je ne sais pas, Shiro: Tue ! Tue ! Tue]\n  - Mizag Facile : [Sylvia: Boire du thé, Khôlert: Nocturne, Ogier: Salut, Rotan: Frères, Ramona: Facepalm, Dor: Batterie faible]\n  - Communication de phase : Gardien - Moi ?\n  - Sagesse de Missaga : [Goliath: Fort, Réya : Larmes, Noditra: Eh?, Jenkins: Réfléchissant, Agrippa: Observer en secret, Kékes: Rancunier]\n  - Mini Mizag : Jenkins: Tirer la langue"
   },
   LanguageConfig_CosmeticsRandChestRateTitle_CN = {
     Text = "Explication des probabilités"
@@ -1856,6 +1883,8 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_CurrencyNotEnoughTitle_CN = {
     Text = "Monnaie primaire insuffisante"
   },
+  LanguageConfig_CurrencyUnitWan_CN = {Text = "10K"},
+  LanguageConfig_CurrencyUnitYi_CN = {Text = "100M"},
   LanguageConfig_CurrentLevelFavorability_1_CN = {
     Text = "(Actuel : {s1})"
   },
@@ -1884,7 +1913,7 @@ local Text_LanguageConfig = readonly({
     Text = "{s1}/{s2} cartes"
   },
   LanguageConfig_DFDESideDia10_CN = {
-    Text = "Comment choisirais-tu un \"petit cadeau\" ?"
+    Text = "Un «petit cadeau», que choisiras-tu ?"
   },
   LanguageConfig_DFDESideDia11_CN = {
     Text = "Refuser le cadeau d'une dame peut porter malheur"
@@ -1994,10 +2023,10 @@ local Text_LanguageConfig = readonly({
     Text = "({s1}) « {s2} » : {s3}"
   },
   LanguageConfig_DailyChallengeInstructionsV2_CN = {
-    Text = "<Title:[Plongée dans l'illusion]>\nLes Reliques initiales et les Reliques de Niveau sont actualisées chaque Lundi à 9h00 (GMT+8).\nChaque défi entre aléatoirement dans un scénario unique.\n<Title:[Expérience de Plongée en eaux profondes]>\nLorsque le « Niveau du Gardien » correspond au niveau recommandé du Niveau, réussir le défi accomplit les Succès de Plongée en eaux profondes et octroie de l'« Expérience de Plongée en eaux profondes ».\n« Voyage du Défi » : Gagnez de l'Expérience de Plongée en eaux profondes de base lorsque le « Niveau Recommandé » de la difficulté du défi dépasse le « Niveau du Gardien » - 40.\n« Voyage de la Transcendance » : Gagnez de l'Expérience de Plongée en eaux profondes de base supplémentaire lorsque le « Niveau Recommandé » de la difficulté du défi dépasse le « Niveau du Gardien » - 20.\n<Title:[Niveau de Plongée en eaux profondes]>\nEn accumulant suffisamment d'Expérience de Plongée en eaux profondes, le Niveau de Plongée en eaux profondes augmente. Chaque montée de niveau octroie d'abondantes récompenses.\n<Title:[Mise à jour de Saison]>\nLa saison se réinitialise généralement tous les 28 jours.\nLes scores de Mission d'enquête sont calculés à la fin de celle-ci. Chaque saison enregistre le score de mission d'enquête le plus élevé pour le classement. Des tentatives répétées peuvent améliorer les scores. Des scores identiques entraînent un classement ex æquo.\nÀ la fin de la saison, les classements sont finalisés et les récompenses envoyées par courrier. Accédez aux récompenses de classement via « Classement » — « Récompenses ».\nChaque saison propose des Quêtes Saisonnières. Les accomplir octroie d'abondantes récompenses. Les quêtes se réinitialisent à la fin de la saison.\n<Title: [Amélioration Saisonnière de l'Éveilleur]>\nChaque saison, deux Corps éveillés aléatoires par Royaume entrent en frénésie lors de la Plongée dans l'illusion, augmentant la Constitution, l'ATQ et la Défense de 50%.\n<Title: [Score de Mission d'enquête]>\nLes scores de Mission d'enquête combinent le score de difficulté de base du Niveau avec les éléments de score accomplis. Une difficulté plus élevée donne des scores de base plus élevés.\nÉléments de score :\n1. « Sablier temporel » : Le nombre de tours initial est de 50, avec 20 points supplémentaires pour chaque tour restant.\n2. « Invocation des Abysses » : Lorsque 1 / 2 / 3 / 4 Corps éveillés renforcés sont déployés, gagnez 250 / 500 / 750 / 1000 points.\n3. « Secours Opportun » : Chaque fois qu'1 Corps de Gnosis d'urgence est utilisé, le score de mission d'enquête diminue de 20%, les déclenchements multiples multipliant la réduction.\n4. « Pionnier Fantasmal » : Gagnez 500 points lors de la première partie de chaque jour."
+    Text = "<Title:[Plongée dans l'illusion]>\nLes Reliques initiales et les Reliques de niveau s'actualisent chaque lundi à 9:00 (GMT+8).\nChaque défi permet d'accéder aléatoirement à un scénario unique.\n<Title:[EXP de Plongée en eaux profondes]>\nLorsque le « Niveau de Gardien du secret » correspond au niveau recommandé pour le Niveau, terminer le défi valide les succès de Plongée en eaux profondes et octroie de l'« EXP de Plongée en eaux profondes ».\n« Voyage du Défi » : gagnez de l'EXP de Plongée en eaux profondes de base lorsque le « Niveau recommandé » de la difficulté du défi dépasse le [Niveau de Gardien du secret - 40].\n« Voyage de la Transcendance » : gagnez de l'EXP de Plongée en eaux profondes de base supplémentaire lorsque le « Niveau recommandé » de la difficulté du défi dépasse le [Niveau de Gardien du secret - 20].\n<Title:[Niveau de Plongée en eaux profondes]>\nAprès avoir accumulé suffisamment d'EXP de Plongée en eaux profondes, le Niveau de Plongée en eaux profondes augmente. Chaque montée de niveau accorde d'abondantes récompenses.\n<Title:[Mise à jour de saison]>\nLa saison se réinitialise généralement tous les 28 jours.\nLes scores des Missions d'enquête sont calculés une fois celles-ci terminées. Le score de mission d'enquête le plus élevé de chaque saison est enregistré pour le classement. Les tentatives répétées permettent d'améliorer le score. Les scores identiques donnent lieu à une égalité de rang.\nÀ la fin de la saison, les classements sont finalisés et les récompenses envoyées par courrier. Accédez aux récompenses de classement via « Classement » — « Récompenses ».\nChaque saison comporte des quêtes saisonnières. Les accomplir octroie d'abondantes récompenses. Les quêtes sont réinitialisées à la fin de la saison.\n<Title:[Renforcement saisonnier des Éveilleurs]>\nChaque saison, deux Éveilleurs choisis au hasard par Royaume entrent en frénésie lors de la Plongée dans l'illusion, augmentant leur Constitution, Attaque et Défense de 50 %.\n<Title:[Score de mission d'enquête]>\nLe score de la mission d'enquête combine le score de difficulté de base du Niveau avec les objectifs de points accomplis. Une difficulté plus élevée rapporte un score de base plus important.\nObjectifs de score :\n1. « Sablier temporel » : le nombre initial de tours est de 50, avec 20 points supplémentaires pour chaque tour restant.\n2. « Invocation des Abysses » : lorsque 1 / 2 / 3 / 4 Éveilleurs renforcés sont déployés, gagnez 250 / 500 / 750 / 1000 points.\n3. « Sauvetage dans l'Illusion » : chaque fois qu'un Corps de Gnosis d'urgence est utilisé, le score de la mission d'enquête est réduit de 20 %, les déclenchements multiples multipliant la réduction.\n4. « Pionnier Fantasmal » : gagnez 500 points pour la première partie jouée chaque jour."
   },
   LanguageConfig_DailyChallengeInstructions_CN = {
-    Text = "<Title:Plongée dans l'illusion>\nLes Reliques initiales et les Reliques de niveau changent chaque Lundi à 9h00 (GMT+8).\nChaque défi entre aléatoirement dans une scène de défi différente.\n\n<Title:Expérience de Plongée>\nLes Gardiens du secret gagnent de l'« Expérience de Plongée » en accomplissant des succès de Plongée lorsque leur « Niveau de Gardien » est proche du niveau recommandé de la scène.\n : « Parcours de défi » : Obtenez de l'Expérience de Plongée de base lorsque le niveau recommandé est supérieur à [Niveau de Gardien - 40].\n : « Parcours de Transcendance » : Obtenez une portion supplémentaire d'Expérience de Plongée de base lorsque le niveau recommandé est supérieur à [Niveau de Gardien - 20].\n\n<Title:Niveau de Plongée>\nLorsque l'Expérience de Plongée atteint certains jalons, votre Niveau de Plongée augmente, accordant d'abondantes récompenses à chaque niveau.\n\n<Title:Réinitialisation de saison>\nDans des circonstances normales, les saisons se réinitialisent tous les 28 jours.\nLes Missions d'enquête accordent un score. Le score le plus élevé de chaque saison est enregistré pour le classement saisonnier. Vous pouvez répéter les missions d'enquête pour améliorer votre score. Les scores égaux donnent le même rang.\nLes classements saisonniers sont établis à la fin de chaque saison, et les récompenses de classement sont envoyées par courrier. Consultez les récompenses via « Classement » - « Récompenses de classement ».\nChaque saison propose des missions saisonnières. Accomplissez-les pour obtenir d'abondantes récompenses. Les missions saisonnières se réinitialisent à la fin de la saison.\n\n<Title:Corps éveillés renforcés de la saison>\nChaque saison, deux Corps éveillés aléatoires de chaque Royaume deviennent « Frénétiques » dans la Plongée dans l'illusion, augmentant leur Constitution, Attaque et Défense de 50 %.\n\n<Title:Score d'enquête>\nLes scores sont calculés en fonction du score de difficulté de base de la scène et des éléments de score accomplis. Les difficultés plus élevées offrent des scores de base plus élevés.\nÉléments de score :\n1. « Sablier temporel » : Commence à 50 tours ; gagnez 20 points pour chaque tour restant.\n2. « Appel des Abysses en spirale » : Gagnez 250 / 500 / 750 / 1000 points en déployant 1/2/3/4 Corps éveillés améliorés.\n3. « Sauvetage dans l'Illusion » : Chaque utilisation d'un Corps de Gnosis d'urgence réduit le score d'enquête de 20 % (multiplicatif).\n4. « Pionnier du Rêve » : Gagnez 500 points lors de la première partie du jour."
+    Text = "<Title:Plongée dans l'illusion>\nLes Reliques initiales et les Reliques de niveau changent chaque lundi à 9:00 (GMT+8).\nChaque défi permet d'entrer au hasard dans une scène de défi différente.\n\n<Title:EXP de plongée>\nLes Gardiens du secret obtiennent de l'« EXP de plongée » en accomplissant des succès de plongée lorsque leur « Niveau de Gardien du secret » est proche du niveau recommandé pour le niveau.\n« Voyage du Défi » : obtenez de l'EXP de plongée de base lorsque le niveau recommandé est supérieur à [Niveau de Gardien du secret - 40].\n« Voyage de la Transcendance » : obtenez une portion supplémentaire d'EXP de plongée de base lorsque le niveau recommandé est supérieur à [Niveau de Gardien du secret - 20].\n\n<Title:Niveau de plongée>\nLorsque l'EXP de plongée atteint certains paliers, votre Niveau de plongée augmente, accordant d'abondantes récompenses à chaque niveau.\n\n<Title:Réinitialisation de saison>\nEn temps normal, les saisons sont réinitialisées tous les 28 jours.\nLes Missions d'enquête octroient un score. Le score le plus élevé de chaque saison est enregistré pour le classement saisonnier. Vous pouvez répéter les missions d'enquête pour améliorer votre score. Les scores identiques partagent le même rang.\nLes classements saisonniers sont calculés à la fin de chaque saison, et les récompenses de classement sont envoyées par courrier. Consultez les récompenses via « Classement » - « Récompenses de classement ».\nChaque saison propose des missions saisonnières. Accomplissez-les pour remporter d'abondantes récompenses. Les missions saisonnières sont réinitialisées à la fin de la saison.\n\n<Title:Éveilleurs renforcés de la saison>\nChaque saison, deux Éveilleurs aléatoires de chaque Royaume deviennent « Frénétiques » dans la Plongée dans l'illusion, augmentant leur Constitution, Attaque et Défense de 50 %.\n\n<Title:Score de mission d'enquête>\nLes scores sont calculés en fonction du score de difficulté de base du niveau et des objectifs de points accomplis. Les difficultés plus élevées offrent des scores de base plus élevés.\nObjectifs de score :\n1. « Sablier temporel » : commence à 50 tours ; gagnez 20 points pour chaque tour restant.\n2. « Appel des Abysses » : gagnez 250 / 500 points en déployant 1 / 2 Éveilleurs renforcés.\n3. « Sauvetage dans l'Illusion » : chaque utilisation d'un Corps de Gnosis d'urgence réduit le score de la mission d'enquête de 20 % (multiplicatif).\n4. « Pionnier des rêves » : gagnez 500 points pour la première partie jouée du jour."
   },
   LanguageConfig_DailyChallengeLevel_CN = {
     Text = "Niveau {s1}"
@@ -2028,7 +2057,7 @@ local Text_LanguageConfig = readonly({
     Text = "Ultra Fond marin"
   },
   LanguageConfig_DailyChallengeRankingRuleDesc_CN = {
-    Text = "1. L'intervalle de classement pour les titres d'enquête changera dynamiquement en fonction du nombre total de participants. Les proportions sont les suivantes:\n· Légende Fantasme: Top 0,2%\n· Régent Fantasme: 0,2%~1%\n· Maître Plongeon Profond: 1%~5%\n· Savant Plongeon Profond: 5%~15%\n· Apprenti Rêve: 15%~35%\n· Novice Submersion: 35%~75%\n· Patient Insomnie: Après 75%\n2. En cas d'égalité avec d'autres Gardiens, les classements seront ordonnés en fonction du temps de réalisation du défi, mais les récompenses de classement seront basées sur le rang le plus élevé pour ce score."
+    Text = "1. La plage de classement des titres de Plongée dans l'illusion s'ajuste dynamiquement en fonction du nombre total de participants :\nLégende des rêves fantomaux : Top 0.2%\nMaître des rêves : 0.2% à 1%\nMaître de plongée profonde : 1% à 5%\nSavant de la plongée en eaux profondes : 5% à 15%\nApprentis des rêves : 15% à 35%\nPlongée débutant : 35% à 75%\nPatient insomniaque : après 75%.\nEn cas d'égalité de points entre Gardiens, le classement sera déterminé par l'ordre du temps de défi, mais les récompenses de classement seront basées sur le classement le plus élevé de ces points."
   },
   LanguageConfig_DailyChallengeRankingRuleTitle_CN = {
     Text = "Règles de classement"
@@ -2058,7 +2087,7 @@ local Text_LanguageConfig = readonly({
     Text = "Difficulté de défi atteinte"
   },
   LanguageConfig_DailyChallengeRightWeeklyTitle_CN = {
-    Text = "Records de plongée profonde Cette semaine"
+    Text = "Records de plongée en eaux profondes de cette semaine"
   },
   LanguageConfig_DailyChallengeRules_CN = {
     Text = ": Règles de plongée profonde"
@@ -2073,7 +2102,7 @@ local Text_LanguageConfig = readonly({
     Text = "Encore {s1}<Star> pour obtenir la récompense suivante"
   },
   LanguageConfig_DailyChallengeTips_CN = {
-    Text = "Interlude : tous les niveaux des réveilleurs et des compétences sont ajustés à 1, la force des reliques et celle du gardien enquêteur sont égales à celle lorsque le niveau est 1"
+    Text = "Entraînement de l'interlude : les niveaux et les niveaux de compétence de tous les Éveilleurs sont fixés à 1. La puissance des Reliques correspond au Niveau de Gardien du secret au niveau 1."
   },
   LanguageConfig_DailyChallengeTodayRelicGetConfirmButton_CN = {Text = "Confirmer"},
   LanguageConfig_DailyChallengeTodayRelicGetTitle_CN = {
@@ -2096,7 +2125,7 @@ local Text_LanguageConfig = readonly({
     Text = "(Actuel : {s1})"
   },
   LanguageConfig_DailyChallengexSettlementBasicScoreTips_CN = {
-    Text = "Score de base basé sur la difficulté du niveau défi obtenu"
+    Text = "Score de base obtenu grâce à la difficulté du Niveau"
   },
   LanguageConfig_DailyChallengexSettlementBasicScoreTitle_CN = {
     Text = "Score de base"
@@ -2149,7 +2178,7 @@ local Text_LanguageConfig = readonly({
     Text = "Statistiques des données"
   },
   LanguageConfig_DataTransmissionTips_CN = {
-    Text = "Transfert de données en cours, veuillez patienter"
+    Text = "Transfert de données en cours. Veuillez patienter."
   },
   LanguageConfig_DateFormat_CN = {
     Text = "{s1}～{s2}"
@@ -2268,7 +2297,7 @@ local Text_LanguageConfig = readonly({
     Text = "Démontage de la roulette du destin"
   },
   LanguageConfig_DeepSeaInvasionDefensiveActiviityTips10_CN = {
-    Text = "Niveau ajusté"
+    Text = "Correction de niveau obtenue"
   },
   LanguageConfig_DeepSeaInvasionDefensiveActiviityTips11_CN = {
     Text = "Correction de niveau obtenue"
@@ -2369,7 +2398,7 @@ local Text_LanguageConfig = readonly({
     Text = "Dissiper {s1}"
   },
   LanguageConfig_DissolutionJewelShopRules_CN = {
-    Text = "1. Le gardien peut échanger des biens en consommant une certaine quantité de \"d-jewel\".\n2. Lorsque le niveau d'enquête du gardien augmente, le magasin d'échange de d-jewel se mettra à niveau en conséquence et déverrouillera de nouveaux contenus.\n3. Les biens dans le magasin d'échange de d-jewel rafraîchiront automatiquement l'inventaire après un certain temps.\n4. Le gardien peut obtenir \"d-jewel\" grâce à la \"Mission d'entraînement régulier : Épreuve hebdomadaire\"."
+    Text = "1. Le Gardien peut échanger des marchandises en consommant un certain nombre de « Perles d'érosion ».\n2. Lorsque le Niveau du Gardien augmente, la boutique d'Échange de perles fusionnées s'améliore et débloque de nouveaux contenus.\n3. Les marchandises de la boutique d'Échange de perles fusionnées se renouvellent automatiquement après un certain temps.\n4. Le Gardien peut obtenir des « Perles d'érosion » en passant par « Entraînement régulier : Épreuve hebdomadaire »."
   },
   LanguageConfig_Dot_CN = {Text = "."},
   LanguageConfig_DoubleExperience_01_CN = {
@@ -2379,7 +2408,7 @@ local Text_LanguageConfig = readonly({
     Text = "Supplémentaire"
   },
   LanguageConfig_DoubleExperience_03_CN = {
-    Text = "Double Projet EXP"
+    Text = "Expérience de sujet double"
   },
   LanguageConfig_DoubleKill_CN = {
     Text = "Double kill !"
@@ -2521,10 +2550,10 @@ local Text_LanguageConfig = readonly({
     Text = "Cette semaine, {s1} bénéficie de +50 % de Constitution, Attaque et Défense dans la Plongée dans l'illusion."
   },
   LanguageConfig_EnterPassword_CN = {
-    Text = "Saisir <color=#5EF2FF>valeur de phase</color>"
+    Text = "Entrez la <color=#5EF2FF>valeur de phase</color>"
   },
   LanguageConfig_Event_ItemOwnCnt_CN = {
-    Text = "Nombre possédé : {s1}"
+    Text = "Déjà possédé : {s1}"
   },
   LanguageConfig_Event_ItemUseCancel_CN = {Text = "Annuler"},
   LanguageConfig_Event_ItemUseCnt_CN = {
@@ -2639,7 +2668,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_ExtraSSRWeaponRuleTitle_CN = {Text = "Règles"},
   LanguageConfig_ExtraSSRWeaponUnlockTips_CN = {
-    Text = "\"La Cause et l'Effet transcendants\" ont été activés !"
+    Text = "«Causalité extrême» activée !"
   },
   LanguageConfig_FailureConfirm_CN = {
     Text = "Arrêtez ici"
@@ -2722,7 +2751,7 @@ local Text_LanguageConfig = readonly({
     Text = "«Tawil : Porte des Mille Phénomènes»"
   },
   LanguageConfig_FinalBoss_Tips1_CN = {
-    Text = "Même une divinité omnisciente a ses faiblesses. Utiliser un Décret Clé modifiera Ses intentions — ajustez votre stratégie pour en tirer parti !"
+    Text = "Même une divinité omnisciente a des faiblesses. Utiliser un Décret Clé l'amènera à modifier son intention ; adapter votre stratégie vous aidera donc à en venir à bout plus efficacement."
   },
   LanguageConfig_FinalBoss_Tips2_CN = {
     Text = "Jouer un grand nombre de Cartes d'instruction accélérera Ses Actions, préparez-vous à l'avance !"
@@ -2864,7 +2893,7 @@ local Text_LanguageConfig = readonly({
     Text = "Match amical{s1}<size=24>invitation</size>"
   },
   LanguageConfig_FriendGameInviteTipsDraft_CN = {
-    Text = "Vous inviter à participer au mode de sélection des tours..."
+    Text = "En train de vous inviter à participer au Mode de sélection de roue..."
   },
   LanguageConfig_FriendGameInviteTipsNormal_CN = {
     Text = "En train de vous inviter à participer au duel pré-groupe…"
@@ -2899,6 +2928,12 @@ local Text_LanguageConfig = readonly({
     Text = "Fonction incomplète"
   },
   LanguageConfig_GMNetText_CN = {Text = "{s1} ms"},
+  LanguageConfig_GMNowVersionShowDirty_CN = {
+    Text = "(Non à jour)"
+  },
+  LanguageConfig_GMNowVersionShow_CN = {
+    Text = "Version {s1} : <color=#75ecff>{s2}</color> ({s3})"
+  },
   LanguageConfig_GMUserIdText_CN = {Text = "UID : {s1}"},
   LanguageConfig_GMVersionText_CN = {Text = "Ver : {s1}"},
   LanguageConfig_GamePassportTip_CN = {
@@ -2959,7 +2994,7 @@ local Text_LanguageConfig = readonly({
     Text = "Remplir l'une des conditions:"
   },
   LanguageConfig_GuideNote_CrazyOmen_CN = {
-    Text = "Conditions d'Obtenir amélioration du Présage de Folie"
+    Text = "Présage de Folie\nUn type de Talent d’Éveilleur. L’Éveilleur commence chaque exploration avec plus de Fureur.\n\nComment monter de niveau :"
   },
   LanguageConfig_GuideNote_ExplorationProgress_CN = {
     Text = "Progression actuelle"
@@ -2972,14 +3007,44 @@ local Text_LanguageConfig = readonly({
     Text = "Objets encore nécessaires"
   },
   LanguageConfig_GuideNote_MoreImprovement_CN = {Text = "Plus"},
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_Abyss_CN = {
+    Text = "Très utilisée dans la Zone Interdite de Catastrophe de Fusion"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_CN = {
+    Text = "Escouade suggérée"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_DailyChallenge_CN = {
+    Text = "Très utilisée dans la Plongée dans l'illusion"
+  },
   LanguageConfig_GuideNote_RecommendMystic_CN = {
     Text = "Concordance recc."
+  },
+  LanguageConfig_GuideNote_Recommend_Attributes_CN = {
+    Text = "Attributs recommandés :"
+  },
+  LanguageConfig_GuideNote_ResExploration_MainCopy_CN = {
+    Text = "Investigation"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Achieve_CN = {Text = ": Succès"},
+  LanguageConfig_GuideNote_ResExploration_Tag_First_CN = {
+    Text = "Première fois"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Hide_CN = {Text = "Cacher"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Perfect_CN = {
+    Text = "Trois étoiles"
+  },
+  LanguageConfig_GuideNote_ResSummary_Achievement_CN = {
+    Text = "Récompenses de succès"
+  },
+  LanguageConfig_GuideNote_ResSummary_Infinity_CN = {Text = "Illimité"},
+  LanguageConfig_GuideNote_ResSummary_Shop_CN = {
+    Text = "Échange en magasin"
   },
   LanguageConfig_GuideNote_ResetTime_CN = {
     Text = "Heure de Rétroaction"
   },
   LanguageConfig_GuideNote_Rules_Description3_CN = {
-    Text = "<Title:Guide de croissance>\nSélectionnez un Corps éveillé pour voir les matériaux requis et les Concordances recommandées. Les coûts en matériaux sont calculés en fonction de ce que vous possédez actuellement et de votre limite atteignable."
+    Text = "<Title:Renforcement des rituels>\nSélectionnez un Éveilleur pour voir les matériaux requis et les Escouades et Pactes recommandés. Le coût en matériaux est calculé en fonction de ce que vous possédez actuellement et de votre limite accessible."
   },
   LanguageConfig_GuideNote_Rules_Title1_CN = {
     Text = "Exercices quotidiens"
@@ -3006,7 +3071,7 @@ local Text_LanguageConfig = readonly({
     Text = "Journal du labyrinthe"
   },
   LanguageConfig_GuideNote_Title2_CN = {
-    Text = "Exercices quotidiens"
+    Text = "Tâches périodiques"
   },
   LanguageConfig_GuideNote_Title3_CN = {
     Text = "Entraînement hebdomadaire"
@@ -3043,7 +3108,7 @@ local Text_LanguageConfig = readonly({
     Text = "Immunité à la réduction d'Arithmetica"
   },
   LanguageConfig_InGameDownloadChecking_CN = {
-    Text = "Vérification des ressources en cours, veuillez patienter… {s1}%"
+    Text = "Verifying resources, please wait...{s1}%"
   },
   LanguageConfig_InGameDownloadReady_CN = {
     Text = "Préparation du téléchargement des ressources"
@@ -3061,10 +3126,10 @@ local Text_LanguageConfig = readonly({
     Text = "Téléchargement en cours : {s1}"
   },
   LanguageConfig_InGameDownloadingTips_CN = {
-    Text = "Désactiver les stratégies d'économie d'énergie ou le mode basse consommation permet les téléchargements en arrière-plan, et activer les autorisations de notification fournira des mises à jour sur l'état du téléchargement"
+    Text = "Désactiver la stratégie d'économie d'énergie ou le mode basse consommation permet de prendre en charge le téléchargement en arrière-plan, activer les autorisations de notification permet de recevoir des notifications sur l'état du téléchargement"
   },
   LanguageConfig_InGameDownloadingTitle_CN = {
-    Text = "Téléchargement des ressources"
+    Text = "Téléchargement de ressources"
   },
   LanguageConfig_InheritConsumeDrawItemConvertTips_CN = {
     Text = "Sur le point de se transformer en «Cœur Immaculé»"
@@ -3263,7 +3328,7 @@ local Text_LanguageConfig = readonly({
     Text = ": Limite de niveau augmentée"
   },
   LanguageConfig_LevelSuppression_Description_Detail_CN = {
-    Text = "·Le niveau recommandé sert de référence pour la difficulté de l'enquête pour les Gardiens du Secret. Si le niveau moyen de l'équipe ou le niveau d'enquête du Gardien est inférieur au niveau recommandé, l'enquête pourrait être plus difficile"
+    Text = "Le niveau recommandé indique la difficulté de la Mission d'enquête. Si le niveau moyen de l'équipe ou votre Niveau de Gardien du secret est inférieur à cette recommandation, attendez-vous à des défis considérables."
   },
   LanguageConfig_LevelSuppression_Description_Title_CN = {
     Text = "Niveau recommandé"
@@ -3460,13 +3525,13 @@ local Text_LanguageConfig = readonly({
     Text = "As-tu déjà vu à quoi ressemble mon rêve ? Cette scène impure et obscène à l'extrême..."
   },
   LanguageConfig_LotteryPhoneticDialogue39_CN = {
-    Text = "Les possessions matérielles sont si redondantes. Si tu as des souhaits, n'hésite pas à me parler directement..."
+    Text = "Objet extérieur, quelle redondance ! Si vous avez un souhait, n'hésitez pas à le confier directement à moi..."
   },
   LanguageConfig_LotteryPhoneticDialogue3_CN = {
     Text = "Tu as vraiment trouvé un trésor, jeune homme. Les objets de cette boutique sont tous des reliques antiques !"
   },
   LanguageConfig_LotteryPhoneticDialogue40_CN = {
-    Text = "Si tu te trouves dans les ruines anciennes de l'Extrême-Orient, souviens-toi de ne jamais offrir de sacrifices à la légère—démons et renards sauvages ? Ha... ils ne valent guère la peine d'être mentionnés."
+    Text = "Si vous vous trouvez dans les ruines anciennes et désertes de l'Extrême-Orient, n'oubliez surtout pas de faire des offrandes au hasard — démons et renards sauvages ? Héhé... ceux-là ne valent vraiment pas la peine."
   },
   LanguageConfig_LotteryPhoneticDialogue41_CN = {
     Text = "petit charbon, le meilleur !"
@@ -3535,22 +3600,22 @@ local Text_LanguageConfig = readonly({
     Text = "Si proche, juste un tout petit peu plus ! Encore un essai, hmm ?"
   },
   LanguageConfig_LotteryPhoneticDialogue61_CN = {
-    Text = "Texte temporaire"
+    Text = "Héhé... Tu crois pouvoir mettre la main sur la potion toute-puissante ? Toi, un faible ? Tu peux toujours rêver !"
   },
   LanguageConfig_LotteryPhoneticDialogue62_CN = {
-    Text = "Texte temporaire"
+    Text = "Quoi ?! Tu viens de me voler ma potion ? Impossible ! Arrête-toi !!"
   },
   LanguageConfig_LotteryPhoneticDialogue63_CN = {
-    Text = "Texte temporaire"
+    Text = "Ce n’est pas grave. On peut bien prendre le mauvais chemin, on finira par atteindre la légendaire Île aux Pommes."
   },
   LanguageConfig_LotteryPhoneticDialogue64_CN = {
-    Text = "Texte temporaire"
+    Text = "Je savais que tu y arriverais !"
   },
   LanguageConfig_LotteryPhoneticDialogue65_CN = {
-    Text = "Texte temporaire"
+    Text = "Bââille… toujours pas de chance ? Dépêche-toi, j’ai besoin de faire ma sieste."
   },
   LanguageConfig_LotteryPhoneticDialogue66_CN = {
-    Text = "Texte temporaire"
+    Text = "Mm-hmm, bien sûr. Prends ce que tu veux."
   },
   LanguageConfig_LotteryPhoneticDialogue6_CN = {
     Text = "Oh, je suis chanceux. Contrairement à ce cher John d'à côté, mes affaires cherchent l'effet pratique. J'espère que cela te sera utile"
@@ -3571,7 +3636,7 @@ local Text_LanguageConfig = readonly({
     Text = "Réinitialiser {s1}/{s2}"
   },
   LanguageConfig_LotteryRuleContent_CN = {
-    Text = "1. \"Maison de Fleurs de Corette\" a trois jardins avec les horaires d'ouverture suivants :\n·\"Jardin des Iris\" : Ouvre le 15 juillet à 9h00.\n·\"Jardin des Campanules\" : Ouvre le 17 juillet à 9h00.\n·\"Jardin des Roses\" : Ouvre le 19 juillet à 9h00.\n2. Chaque échange consommera 1 000 \"Poèmes de Désir\"/\"Poèmes de Regret\"/\"Poèmes de Joie\", accordant aléatoirement cinq récompenses d'objet du jardin.\n3. Les récompenses d'objet dans chaque jardin sont divisées en \"Objets Spéciaux\" et \"Objets Communs\". Lors de la réinitialisation, la quantité restante d'objets spéciaux peut être réinitialisée à la limite. Les règles spécifiques sont les suivantes :\n(1) Pour les deux premières réinitialisations : Lorsqu'il n'y a plus d'\"Objets Spéciaux\" restants, le Gardien peut choisir de réinitialiser. Après la réinitialisation, les quantités restantes d'\"Objets Spéciaux\" et d'\"Objets Communs\" seront réinitialisées à la limite. Sinon, ils peuvent continuer à échanger. S'il n'y a plus d'\"Objets Communs\" restants, une réinitialisation est nécessaire pour continuer l'échange.\n(2) À partir de la troisième réinitialisation : Une réinitialisation ne peut être effectuée que lorsqu'il n'y a plus d'\"Objets Communs\" restants. Cela réinitialisera la quantité restante d'\"Objets Communs\" à la limite, tandis que les \"Objets Spéciaux\" ne seront plus réinitialisés.\n4. Après le 5 août à 9h00 (GMT+8), tous les \"Poèmes\" restants qui n'ont pas été échangés seront convertis à un taux de 200 poèmes pour \"Rose d'Or *5000.\" Les Gardiens sont conseillés de vérifier leurs emails."
+    Text = "1. \"La roseraie de Colette\" possède trois jardins de fleurs, les heures d'ouverture sont les suivantes :\n· Jardin des iris : Ouverture le 15 juillet à 9 heures.\n· Jardin des campanules : Ouverture le 17 juillet à 9 heures.\n· Jardin des roses : Ouverture le 19 juillet à 9 heures.\n2. Chaque échange consommera 1000 \"Poèmes de mélancolie\" / \"Poèmes de regrets\" / \"Poèmes de joie\", et recevra au hasard cinq objets en récompense du jardin de fleurs.\n3. Les récompenses en objets de chaque jardin sont divisées en \"objets spéciaux\" et \"objets ordinaires\", lors de la réinitialisation, il est possible de remettre à zéro la quantité restante des objets spéciaux à leur maximum, les règles spécifiques sont :\n(1) Pour les 2 premières réinitialisations : Lorsque les \"objets spéciaux\" n'ont plus de quantité restante, le gardien peut choisir de se réinitialiser, après la réinitialisation, la quantité restante des \"objets spéciaux\" et des \"objets ordinaires\" sera remise à zéro maximum ; il peut aussi choisir de continuer à échanger, une fois que les \"objets ordinaires\" n'ont plus de quantité restante, une réinitialisation est nécessaire pour continuer à échanger.\n(2) À partir de la 3ème réinitialisation : Lorsque les \"objets ordinaires\" n'ont plus de quantité restante, il peut être réinitialisé, la réinitialisation remettra à zéro la quantité restante des \"objets ordinaires\" à leur maximum, les \"objets spéciaux\" ne seront plus réinitialisés.\n4. Après le 5 août à 9h00 (GMT+8), les \"poèmes\" restants non échangés seront récupérés à raison de 5000 \"roses dorées\" pour chaque 200, les gardiens doivent faire attention à vérifier leurs emails"
   },
   LanguageConfig_LotteryRuleTitle_CN = {Text = "Règles"},
   LanguageConfig_LuckyBagRedDotText_CN = {
@@ -3593,10 +3658,10 @@ local Text_LanguageConfig = readonly({
     Text = "Heure de chance - Super chance : 5！"
   },
   LanguageConfig_MLYMResonance1_1_CN = {
-    Text = "[Sacrifice Cherished Items] Perdez aléatoirement 1 carte de \"Famille Chaleureuse\", \"Amis Sincères\" ou \"Vie Stable\"."
+    Text = "[Sacrifice d'un bien précieux]Perdez aléatoirement une carte parmi «Famille chaleureuse», «Ami sincère» ou «Vie stable»"
   },
   LanguageConfig_MLYMResonance1_2_CN = {
-    Text = "[Sacrifice Cherished Items] Choisissez de perdre 1 carte de \"Famille Chaleureuse\", \"Amis Sincères\" ou \"Vie Stable\", et ajoutez 1 \"Fantasme du Royaume de Dieu\"."
+    Text = "[Sacrifice d'Objets Précieux]Choisissez une carte parmi «une famille chaleureuse», «des amis sincères» ou «une vie stable» et ajoutez 1 carte de «royaume divin fantasme»"
   },
   LanguageConfig_Mail_BackpackFull_Message_CN = {
     Text = "Cher Gardien des Secrets, les récompenses obtenues dans {s1} n'ont pas pu être récupérées car votre inventaire est plein. Elles vous sont envoyées par courrier. Veuillez vider votre inventaire"
@@ -3782,11 +3847,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_MapNodeKeyDescription_CN = {
     Text = "Une série de clés rouillées, pouvant aider le gardien à ouvrir la porte rouillée"
   },
-  LanguageConfig_MatchSuccessful_CN = {
-    Text = "Préparez-vous à la bataille"
-  },
+  LanguageConfig_MatchSuccessful_CN = {Text = "Prépare"},
   LanguageConfig_MatchingPasswordBattle_CN = {
-    Text = "Combat de mots de passe assortis..."
+    Text = "Veuillez patienter..."
   },
   LanguageConfig_MaxHp_CN = {Text = "PV Max"},
   LanguageConfig_MaxLevelWeaponShopTips_CN = {
@@ -3810,22 +3873,22 @@ local Text_LanguageConfig = readonly({
     Text = "Ce n'est... pas... ma... faute..."
   },
   LanguageConfig_MonsterMeatReaction2_CN = {
-    Text = "Ceﾉ n›estｲ...驫 pas8 maﾃ...P fauteｬ..."
+    Text = "Ceﾉ n›estｲ...§ pas8 maﾃ...P fauteｬ..."
   },
   LanguageConfig_MonsterMeatReaction3_CN = {
     Text = "Je veux juste... survivre..."
   },
   LanguageConfig_MonsterMeatReaction4_CN = {
-    Text = "Je veuxﾗ justeｸ...ﾎ麤 survivreﾑ encorew encoreｦ..."
+    Text = "Je veuxﾗ justeｸ...ﾎ¿ survivreﾑ encorew encoreｦ..."
   },
   LanguageConfig_MonsterMeatTips1_CN = {
-    Text = "Laﾑ chairw sembleｦ êtreJ capableﾒ deｩ reconnaîtreﾇ齉 lesｯ Cartes7 d›Éveilleurﾘ,L maisﾝ uneQ reconnaissanceｱ excessiveﾏ r peutｮ Corroderﾌ sad conscienceﾙ3ｪ...ﾔ龥G...ｽﾈ..."
+    Text = "Laﾑ chairw sembleｦ êtreJ capableﾒ deｩ reconnaîtreﾇæ lesｯ Cartes7 d›Éveilleurﾘ,L maisﾝ uneQ reconnaissanceｱ excessiveﾏ r peutｮ Corroderﾌ sad conscienceﾙ3ｪ...ﾔ†G...ｽﾈ..."
   },
   LanguageConfig_MonsterMeatTips2_CN = {
     Text = "La chair semble être capable de reconnaître les Cartes d'Éveilleur, mais une reconnaissance excessive peut Corroder sa conscience..."
   },
   LanguageConfig_MonsterMeat_Bubble1_CN = {
-    Text = "Peutﾐ-être4Pｾ......喰qｪ齉ﾙ mangerKt......nの東鬱ｿ7 çaｪ"
+    Text = "Peuｾt-......êtreqｪæﾙ leKt......nのþðｿ7 mangerｪ"
   },
   LanguageConfig_MonsterMeat_Bubble2_CN = {
     Text = "Des choses... que l'on peut... manger"
@@ -3982,37 +4045,37 @@ local Text_LanguageConfig = readonly({
     Text = "Sceller... la porte du monde !"
   },
   LanguageConfig_Monster_B0004_1_CN = {
-    Text = "\"Chien Dimensionnel\" a les yeux rivés sur vous... Attention aux déchirures dimensionnelles et placez des cartes pour vous protéger !"
+    Text = "«Chien Dimensionnel de Tissu» t'a ciblé... Attention aux fissures dimensionnelles, mets des cartes pour te protéger !"
   },
   LanguageConfig_Monster_B0004_2_CN = {
     Text = "Déchirer... la réalité !"
   },
   LanguageConfig_Monster_B0005_1_CN = {
-    Text = "\"Merde... quelle personne irrespectueuse...\""
+    Text = "«Maudit... impie...»"
   },
   LanguageConfig_Monster_B0005_2_CN = {
-    Text = "\"Maître du sommeil, entends mon appel...\""
+    Text = "«Maître du Sommeil, écoute mon appel...»"
   },
   LanguageConfig_Monster_B0005_3_CN = {
-    Text = "\"Éternité @1, attendant @1 d'entrer dans le rêve...\""
+    Text = "«Éternel@1, Attente@1 pour rêver...»"
   },
   LanguageConfig_Monster_B0005_4_CN = {
-    Text = "\"Le Chaos se dissipera, et les étoiles... retrouveront leurs positions.\""
+    Text = "«Le chaos se dissipe, les étoiles... se replacent»"
   },
   LanguageConfig_Monster_B0005_5_CN = {
-    Text = "\"Seigneur, permets-moi de porter un jugement sur ceux qui manquent de respect... !\""
+    Text = "«Seigneur, permettez-moi de juger les impies... !»"
   },
   LanguageConfig_Monster_B0005_6_CN = {
-    Text = "\"Non... Non ! Pourquoi m'arrêtes-tu... !\""
+    Text = "«Non...Non ! Pourquoi m'empêcher...?»"
   },
   LanguageConfig_Monster_B0005_7_CN = {
-    Text = "\"Blasphémateur... Faites face à la punition ultime !\""
+    Text = "«Profanateur... peine capitale !»"
   },
   LanguageConfig_Monster_B0005_CN = {
-    Text = "\"Sacrilège... Au nom du proxy, j'apporterai la punition divine !\""
+    Text = "«Blasphémateur... Au nom de l'Exécuteur, je vais infliger la punition divine !»"
   },
   LanguageConfig_Monster_B0005_Tips_1_CN = {
-    Text = "La créature autrefois connue sous le nom de \"Miryam\" prie pour une attention divine..."
+    Text = "La créature autrefois appelée «Miryam» prie sous le regard des dieux"
   },
   LanguageConfig_Monster_B0007_SideDia1_CN = {
     Text = "L'arbre-mère a dévoré beaucoup de chair et de sang d'Arlan"
@@ -4024,16 +4087,16 @@ local Text_LanguageConfig = readonly({
     Text = "Il est la source, il est l'abondance, il engendre d'innombrables descendants"
   },
   LanguageConfig_Monster_B0008_Name1_CN = {
-    Text = "\"Statues Jumelles\""
+    Text = "«Statue des jumeaux»"
   },
   LanguageConfig_Monster_B0008_Name2_CN = {
-    Text = "\"Enfant des Ténèbres\""
+    Text = "«Enfant des ténèbres»"
   },
   LanguageConfig_Monster_B0008_Name3_CN = {
-    Text = "\"Le Début de l'Oubli\""
+    Text = "«L'aube de l'oubli»"
   },
   LanguageConfig_Monster_B0008_Name4_CN = {
-    Text = "\"Vérité Finale de l'Oubli\""
+    Text = "«Logique de l'oubli final»"
   },
   LanguageConfig_Monster_B0008_SideDia10_CN = {
     Text = ": Désolé... Gardien... Je ne peux plus continuer"
@@ -4048,7 +4111,7 @@ local Text_LanguageConfig = readonly({
     Text = "Juliette a emprunté le pouvoir des portes; le degré de fusion avec l'icône augmente à chaque tour!"
   },
   LanguageConfig_Monster_B0008_SideDia3_CN = {
-    Text = "\"Le pouvoir de 'l'Oubli' affecte la dimension spirituelle, rendant la musique incapable d'être transmise...\""
+    Text = "«L'oubli» influence la dimension spirituelle, et la musique ne pourra plus être transmise"
   },
   LanguageConfig_Monster_B0008_SideDia4_CN = {
     Text = "Attention à la fusion des jumeaux ! Si elle atteint 100%, la conscience de Ramona pourrait être gravement affectée"
@@ -4069,7 +4132,7 @@ local Text_LanguageConfig = readonly({
     Text = "Corrosion... Destruction... Oubli... Purification !"
   },
   LanguageConfig_Monster_B0009_Name1_CN = {
-    Text = "\"Tohu Va Vohu, le Chaos Éternel\""
+    Text = "«Tohuwabohu, chaos ancien»"
   },
   LanguageConfig_Monster_B0009_SideDia1_CN = {Text = "*&…*&%&"},
   LanguageConfig_Monster_B0009_SideDia2_CN = {
@@ -4241,13 +4304,13 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_Monster_C0303_Tips_1_CN = {Text = "ZzzZZZ..."},
   LanguageConfig_Monster_C0303_Tips_2_CN = {Text = "…… ???"},
   LanguageConfig_Monster_C0502_1_CN = {
-    Text = "\"Renaître, naissance, renaissance, naissance...\""
+    Text = "«Renaissance, naissance, renaissance, naissance...»"
   },
   LanguageConfig_Monster_C0502_2_CN = {
     Text = "L'ennemi a parasité « quelque chose de marin » dans votre corps ! Jouer des cartes causera des dégâts et le rendra plus faible !"
   },
   LanguageConfig_Monster_C0502_CN = {
-    Text = "\"Je... t'ai vu...\""
+    Text = "«Je... t'ai vu...»"
   },
   LanguageConfig_Monster_C0503BOSS_Tips_1_CN = {
     Text = "Plus il reste de cartes en main, plus l'attaque de l'ennemi est faible, gardez plus de cartes pour affaiblir l'assaut !"
@@ -4265,7 +4328,7 @@ local Text_LanguageConfig = readonly({
     Text = "Attention ! Libérer l'exalter donnera à l'ennemi un état de « gestation », renforçant la puissance de l'ennemi, en atteignant 5 couches, ça déclenchera une compétence puissante !"
   },
   LanguageConfig_Monster_C06_Tips_1_CN = {
-    Text = "\"Le Patient Divisé\" est sur le point de devenir fou ! Utilisez rapidement la \"Cloche Sereine\" pour réduire son Aliemus !"
+    Text = "«Patient divisé» va devenir fou, utilise vite la «Cloche de tranquillité» pour réduire sa folie !»"
   },
   LanguageConfig_Monster_C06_Tips_2_CN = {
     Text = "Tout le monde ne peut échapper à la mort... Brisez-vous !"
@@ -4280,10 +4343,10 @@ local Text_LanguageConfig = readonly({
     Text = "L'ennemi se prépare à libérer \"Lame de l'esprit\" ! Brisez le bouclier pour réduire les dégâts !"
   },
   LanguageConfig_Monster_C702BOSS_SideDia1_CN = {
-    Text = "\"Sainte Rivière Nubie\" est sur le point de lancer une puissante attaque ! Vaincs les autres ennemis pour l'affaiblir !"
+    Text = "«Saint Fleuve Nubia» va lancer une attaque puissante ! Vaincre les autres ennemis pour l'affaiblir !"
   },
   LanguageConfig_Monster_C702_SideDia1_CN = {
-    Text = "\"Serket\" est sur le point de lancer une attaque puissante ! Vainquez les autres ennemis pour l'affaiblir !"
+    Text = "«Serqet» va lancer une attaque puissante ! Vaincre les autres ennemis pour l'affaiblir !"
   },
   LanguageConfig_Monster_C702_SideDia2_CN = {
     Text = "Il semble que l'ennemi va se cacher dans l'ombre pour se protéger"
@@ -4322,7 +4385,7 @@ local Text_LanguageConfig = readonly({
     Text = "Ton souhait, notre souhait... je le défendrai jusqu'au bout."
   },
   LanguageConfig_Monster_Castor_03_CN = {
-    Text = "L'ennemi est sur le point de libérer toutes les Plumes d'Onyx accumulées, attention à la protection !"
+    Text = "L'ennemi va libérer toutes les Plumes Noires d'un seul coup..."
   },
   LanguageConfig_Monster_Chapter8_01_CN = {
     Text = "Les moyens de récupération seront affectés, attention aux lames volantes de l'ennemi !"
@@ -4340,7 +4403,7 @@ local Text_LanguageConfig = readonly({
     Text = "Jouer une carte avec le coût en arithmetica correspondant à son intention affaiblira l'attaque de l'ennemi, mais épuisera également la carte. Agissez avec prudence !"
   },
   LanguageConfig_Monster_Chapter8_06_CN = {
-    Text = "Essayez de bloquer \"La Mélodie Primordiale\" autant que possible, sinon l'ennemi se renforcera considérablement... !"
+    Text = "Empêche autant que possible le «Son primordial», sinon l'ennemi deviendra beaucoup plus fort... !"
   },
   LanguageConfig_Monster_Chapter8_07_CN = {
     Text = "Essaye de parer... mon coup de toute ma force... !"
@@ -4370,7 +4433,7 @@ local Text_LanguageConfig = readonly({
     Text = "La Lampe nous accordera une évolution glorieuse !"
   },
   LanguageConfig_Monster_Chapter8_16_CN = {
-    Text = "\"N\" s'est déplacé derrière le doppelgänger... Trouvez le bon moment pour frapper !"
+    Text = "«N» s'est déplacé derrière son avatar... Trouvez l'occasion de le détruire d'un coup !"
   },
   LanguageConfig_Monster_Chapter8_17_CN = {
     Text = "L'ennemi a obtenu un renforcement exceptionnel... Profitez de la mèche tachée de sang pour trouver une occasion de mettre fin à l'adversaire !"
@@ -4415,19 +4478,19 @@ local Text_LanguageConfig = readonly({
     Text = "L'ennemi est entouré par une \"Barrière Dimensionnelle\" et obtiendra un bouclier massif lorsque sa vie diminuera à un certain niveau"
   },
   LanguageConfig_Monster_Decay_Tips_CN = {
-    Text = "Récupérer hp dépassant 50% max hp pour enlever l'état de décomposition —"
+    Text = "Régénération de PV supérieure à 50 % pour lever l'état de pourriture —"
   },
   LanguageConfig_Monster_DeepSeaAcolyte_Tips_CN = {
     Text = "Le « Serment de sang » de l'ennemi augmentera considérablement les dégâts temporaires de tentacule ! Infligez des dommages pour briser son « Serment de sang » !"
   },
   LanguageConfig_Monster_Doresain_01_CN = {
-    Text = "Ne me dérangez pas pendant que je dîne."
+    Text = "Ne me dérangez pas pendant que je mange..."
   },
   LanguageConfig_Monster_Doresain_02_CN = {
-    Text = "Deviens ma nourriture."
+    Text = "Oui, laissez-moi me régaler de vous..."
   },
   LanguageConfig_Monster_Doresain_03_CN = {
-    Text = "Tu devras payer le prix de tes actions."
+    Text = "Tu paieras pour tes actes..."
   },
   LanguageConfig_Monster_Doresain_04_CN = {
     Text = "Faites attention, plus l'ennemi consomme de débris, plus l'effet d'augmentation de pouvoir sera fort cette fois-ci !"
@@ -4508,22 +4571,22 @@ local Text_LanguageConfig = readonly({
     Text = "La chrysalide de l'hyperdimension@1 s'apprête à accumuler de l'énergie cosmique. Éliminez autant d'ennemis zergs que possible pour l'interrompre... !"
   },
   LanguageConfig_Monster_Faint_Bubble1_CN = {
-    Text = "Tinct ne veut pas que je quitte la coquille, mais elle est partie..."
+    Text = "Tinct ne veut pas que je quitte la coquille, mais elle n'est plus là..."
   },
   LanguageConfig_Monster_Faint_Bubble2_CN = {
     Text = "Hors de contrôle... danger... éloignez-vous de moi..."
   },
   LanguageConfig_Monster_Faint_Tips1_CN = {
-    Text = "Fainte absorbe des nutriments... Essayez de lui infliger des dégâts pour l'interrompre !"
+    Text = "Faint est en train d'absorber des nutriments... Essayez de lui infliger des dommages pour l'interrompre"
   },
   LanguageConfig_Monster_Faint_Tips2_CN = {
-    Text = "Chaque fois qu'une carte de commandement est jouée, elle absorbera de la puissance. Agissez avec prudence !"
+    Text = "Chaque fois qu'une carte d'instruction est jouée, elle absorbe de la force. Agissez avec prudence"
   },
   LanguageConfig_Monster_Faros_bubble_tips_01_CN = {
     Text = "Attention ! La défense contre les dégâts des tentacules s'accompagne d'un effet de poison !"
   },
   LanguageConfig_Monster_FishLeap_Bubble_CN = {
-    Text = "Saut scolaire !!"
+    Text = "Banc de poissons sautant !!"
   },
   LanguageConfig_Monster_Ghoul_01_CN = {
     Text = "Citadelle des Ossements, protège mon âme…"
@@ -4568,7 +4631,7 @@ local Text_LanguageConfig = readonly({
     Text = "Peu importe laquelle, ça ne sert à rien !"
   },
   LanguageConfig_Monster_KathiguRa_01_CN = {
-    Text = "Après que l'ennemi se soit Réveillé, il défausssera toutes les cartes en main restantes et accordera <BurningKeywords:Brûlure>, agissez avec prudence !"
+    Text = "Après l'Éveil, l'ennemi défaussera toutes vos cartes et leur infligera <BurningKeywords:Brûlure> !"
   },
   LanguageConfig_Monster_KathiguRa_02_CN = {
     Text = "Dans l'éclat éblouissant des milliards de lumières, brûle !"
@@ -4595,19 +4658,19 @@ local Text_LanguageConfig = readonly({
     Text = "L'ennemi se prépare à libérer « réveil de la gnosé » pour inverser la situation ! Immunisé contre tous les dégâts"
   },
   LanguageConfig_Monster_Liz_Bubble1_CN = {
-    Text = "Purifiez dans les flammes vertes !"
+    Text = "Purifiez dans Flamme verte"
   },
   LanguageConfig_Monster_Liz_Bubble2_CN = {
-    Text = "Appréciez avec révérence, la Danse de la Destruction..."
+    Text = "Admirez avec respect, la danse de la mort annoncée..."
   },
   LanguageConfig_Monster_Liz_Tips1_CN = {
-    Text = "Après avoir subi des dégâts, l'ennemi s'améliorera ; veuillez agir avec prudence !"
+    Text = "L'ennemi sera renforcé après avoir subi des dommages, veuillez agir avec prudence"
   },
   LanguageConfig_Monster_Liz_Tips2_CN = {
-    Text = "L'ennemi est sur le point de libérer Danse vers la Destruction. Défaussez toutes les cartes et jouez autant de cartes que possible !"
+    Text = "L'ennemi va libérer la Danse de la mort annoncée, abandonnez toutes les cartes et jouez autant de cartes que possible"
   },
   LanguageConfig_Monster_Liz_Tips3_CN = {
-    Text = "L'ennemi alimentera les Flammes Vertes après avoir perdu des PV, contrôlant le rythme !"
+    Text = "L'ennemi perdra des PV et alimentera la Flamme verte, contrôlez le rythme"
   },
   LanguageConfig_Monster_MLYM_Tips_CN = {
     Text = "Attention ! Libérer l'exaltation donnera à l'ennemi un état de « Appel », renforçant la puissance de l'ennemi, en atteignant 5 couches, ça déclenchera une compétence puissante !"
@@ -4619,7 +4682,7 @@ local Text_LanguageConfig = readonly({
     Text = "Si les dégâts ne sont pas complètement bloqués, une \"blessure\" supplémentaire sera infligée"
   },
   LanguageConfig_Monster_Mofei_Tips_CN = {
-    Text = "Les dégâts infligés à cet instant seront certainement un coup critique ; saisissez l'occasion !"
+    Text = "Les dégâts infligés ce tour–ci seront toujours critiques — saisissez l'opportunité !"
   },
   LanguageConfig_Monster_Mouchette_Bubble1_CN = {
     Text = "Tornade Éclatante☆——!!"
@@ -4628,19 +4691,19 @@ local Text_LanguageConfig = readonly({
     Text = "Viens ! Viens ! Le jeu de massacre a commencé, battons-nous jusqu'au bout du monde !"
   },
   LanguageConfig_Monster_Mouchette_Bubble3_CN = {
-    Text = "Clang☆Clang ! C'est l'heure du massacre—maintenant c'est mon tour~"
+    Text = "Ting☆ting ! Le temps de tuer est arrivé—c'est à mon tour maintenant~"
   },
   LanguageConfig_Monster_Mouchette_Tips1_CN = {
-    Text = "Notez qu'à chaque fois que l'attaque de « Scellé 'Aube' » est bloquée, elle devient plus forte !"
+    Text = "Attention, chaque fois que l'«Bête terrifiante dans le brouillard» subit une attaque bloquée, elle devient plus forte"
   },
   LanguageConfig_Monster_Mouchette_Tips2_CN = {
-    Text = "Attention ! Chaque fois que l'attaque de « Aube scellée » inflige des dégâts, elle devient plus fervente !"
+    Text = "Attention, chaque attaque de la «Bête terrifiante dans le brouillard» qui inflige des dommages la rendra de plus en plus fervente"
   },
   LanguageConfig_Monster_Neurotoxin_Bubble_CN = {
-    Text = "Agissez selon la volonté de la \"Déesse Mère\" !"
+    Text = "Agis selon la volonté de la « Mère divine » !"
   },
   LanguageConfig_Monster_Neurotoxin_Tips_CN = {
-    Text = "L'ennemi est sur le point d'infliger des dégâts de perçage, faites attention !"
+    Text = "L'ennemi va infliger des dégâts perforants, faites attention !"
   },
   LanguageConfig_Monster_NewUnit4_EndBoss_Bubble1_CN = {
     Text = "Tombé dans le cycle des renaissances... jouissez éternellement du paradis..."
@@ -4669,6 +4732,75 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_Monster_NewUnit5_EndBoss_Tips2_CN = {
     Text = "Jouer une carte de commande permet d'entrer dans la fissure dimensionnelle et confère aux cartes du même nom « Fragments du Destin ». Accumulez des Fragments du Destin pour qu'Arachné rectifie ce destin tordu !"
   },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken1_CN = {
+    Text = "Clé de Goétie gravement endommagée !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken2_CN = {
+    Text = "Plume de Justice gravement endommagée !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken3_CN = {
+    Text = "Œil de Ruine gravement endommagé !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken4_CN = {
+    Text = "Fil du Destin gravement endommagé !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken5_CN = {
+    Text = "Miroir de Prescience gravement endommagé !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble1_CN = {
+    Text = "Offrez vos prières, offrez vos serments… Vous serez engloutis par le flot !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble2_CN = {
+    Text = "Les trésors… sont tous à moi… Ma puissance !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble3_CN = {
+    Text = "Laisse-moi te savourer !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble4_CN = {
+    Text = "Repens-toi dans mes entrailles !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble5_CN = {
+    Text = "Mon Caro, mes trésors, mon pouvoir !! Rendez-les moi, rendez-les tous !!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt1_CN = {
+    Text = "Clé de Goétie endommagée !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt2_CN = {
+    Text = "Plume de Justice endommagée !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt3_CN = {
+    Text = "Œil de Ruine endommagé !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt4_CN = {
+    Text = "Fil du Destin endommagé !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt5_CN = {
+    Text = "Miroir de Prescience endommagé !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Name_CN = {
+    Text = "Lu@1·Charcot@3"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips1_CN = {
+    Text = "L'ennemi a lancé un Raid-surprise éclair ! Bloquez les dégâts ennemis pour les empêcher de constituer des Épargnes !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips2_CN = {
+    Text = "L'ennemi s'est emparé du pouvoir d'un trésor redoutable ! Détruisez le trésor pour stabiliser la situation !"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips3_CN = {
+    Text = "L'Effet du « Fruit de la Tentation » a été dissipé, mais un froid Scathe se répand… Mettez fin à ce combat aussi vite que possible !"
+  },
+  LanguageConfig_Monster_NewUnit6_N_Bless_CN = {
+    Text = "La Bénédiction de \"l'Extase\" n'est pas la même que celle de la fée menteuse."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble1_CN = {
+    Text = "Nul ne peut échapper au verdict du destin, pas même le destin lui-même."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble2_CN = {
+    Text = "Venez, mes enfants, saisissez les fils : que cette grande tragédie commence !"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Tips1_CN = {
+    Text = "Attention ! Les Dégâts non bloqués infligeront le Verdict final !"
+  },
   LanguageConfig_Monster_O01_SideDia1_CN = {Text = "Zzz..."},
   LanguageConfig_Monster_O01_SideDia2_CN = {
     Text = "*&…%¥…@…&…Zzzz..."
@@ -4691,7 +4823,7 @@ local Text_LanguageConfig = readonly({
     Text = "Sacrifie-toi, offrande du royaume divin !"
   },
   LanguageConfig_Monster_Ocean_Tips_CN = {
-    Text = "Au début de chaque round, tous les tentacules effectueront 1 attaque."
+    Text = "Au début de chaque tour, tous les Tentacules attaquent une fois."
   },
   LanguageConfig_Monster_Ocean_Title_CN = {Text = "Tentacule"},
   LanguageConfig_Monster_Pickman_bubble_01_CN = {
@@ -4773,7 +4905,7 @@ local Text_LanguageConfig = readonly({
     Text = "L'élévation transgressive effectue un rituel de sang, renforçant chaque tour !"
   },
   LanguageConfig_Monster_S0303_1_CN = {
-    Text = "\"Écoutez la Révélation\" renforce tous les ennemis !"
+    Text = "«Écouter la révélation» renforce tous les ennemis !"
   },
   LanguageConfig_Monster_S0303_2_CN = {
     Text = "«Délire de l'Obstination» renforce tous les ennemis !"
@@ -4782,7 +4914,7 @@ local Text_LanguageConfig = readonly({
     Text = "Attention ! La puissance dimensionnelle de l'ennemi a atteint son maximum ! Ce tour, les chaînes dimensionnelles s'activeront 3 fois, attaque prudemment !"
   },
   LanguageConfig_Monster_S0303_AT_BOSSSIZE_SideDia2_CN = {
-    Text = "\"Pour la Survie\" renforce tous les ennemis!"
+    Text = "«\"Pour la survie\" renforce tous les ennemis !»"
   },
   LanguageConfig_Monster_S0303_AT_BOSSSIZE_SideDia3_CN = {
     Text = "Des chaînes dimensionnelles pleines de haine entourent l'ennemi, scellant le premier éveillé qui l'attaque !"
@@ -4818,16 +4950,16 @@ local Text_LanguageConfig = readonly({
     Text = "L'état de \"Prière\" augmente considérablement le nombre d'attaques, infligez des dégâts pour le réduire"
   },
   LanguageConfig_Monster_Tinct_Bubble1_CN = {
-    Text = "Est-ce que je vais te perdre encore, sis... ?"
+    Text = "Je vais encore te perdre, grande sœur..."
   },
   LanguageConfig_Monster_Tinct_Bubble2_CN = {
-    Text = "Si la chanson résonne à travers l'univers, peux-tu l'entendre, sœur... ?"
+    Text = "Si la voix du chant résonne à travers l'univers, peux-tu l'entendre, sœur..."
   },
   LanguageConfig_Monster_Tinct_Tips1_CN = {
-    Text = "Le Phantasm de Tinket infligera \"Stagnation\"... jouez autant que possible les cartes conservées en main !"
+    Text = "La lumière illusoire de Tinct causera «Stagnation»... Jouez autant que possible les cartes de Garder dans votre main"
   },
   LanguageConfig_Monster_Tinct_Tips2_CN = {
-    Text = "Les cartes en main ne seront plus automatiquement défaussées, alors assurez-vous de gérer les cartes de Stagnation en temps voulu !"
+    Text = "La main ne sera plus automatiquement défaussée, veillez à traiter rapidement les cartes de stagnation"
   },
   LanguageConfig_Monster_TwistedFate1_CN = {
     Text = "Brisez @2 ! Dévorez @3 !!!"
@@ -4871,22 +5003,22 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_Monster_tawil_Bubble1_CN = {Text = "Deux…"},
   LanguageConfig_Monster_tawil_Bubble2_CN = {Text = "1…"},
   LanguageConfig_Monster_tawil_Bubble3_CN = {
-    Text = "Qu'est-ce que tu vas utiliser comme clé pour frapper à la porte finale ?"
+    Text = "Avec quoi frapperas-tu à la porte finale ?"
   },
   LanguageConfig_Monster_tawil_Bubble4_CN = {
-    Text = "Je sais. Je témoigne. J'arrive ici."
+    Text = "Je sais. Je témoigne. Je... Juliette descends ici."
   },
   LanguageConfig_Monster_tawil_Bubble5_CN = {
-    Text = "La porte ultime va s'ouvrir... la « réponse » finale est sur le point d'être révélée."
+    Text = "La Porte de l'Extrémité va s'ouvrir... la « réponse » finale est sur le point d'apparaître."
   },
   LanguageConfig_Monster_tawil_Bubble6_CN = {
-    Text = "Toutes choses commencent par une. Toutes choses retournent à une."
+    Text = "Tout commence par l'un. Tout retourne à l'un."
   },
   LanguageConfig_Monster_tawil_Tips1_CN = {
-    Text = "Chaque fois qu'une carte de commandement est utilisée, elle renforcera les attaques de l'ennemi ; veuillez agir avec prudence !"
+    Text = "Chaque utilisation de la carte d'instruction renforcera l'attaque de l'ennemi, veuillez agir avec prudence"
   },
   LanguageConfig_Monster_tawil_Tips2_CN = {
-    Text = "Essayez de bloquer les dégâts ennemis autant que possible pour éviter d'être affecté par le « paradoxe temporel » !"
+    Text = "Essayez de bloquer les dommages ennemis autant que possible, évitez d'être affecté par le « Paradoxe du cycle »"
   },
   LanguageConfig_Monster_xiluo0_CN = {
     Text = "Écoute la colère du vengeur !"
@@ -4917,10 +5049,10 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_MultiSelectBox_FixItemTitle_CN = {Text = "Objet fixe"},
   LanguageConfig_MultiSelectBox_SelectItemText_CN = {
-    Text = "Veuillez sélectionner le contenu du pack cadeau"
+    Text = "Veuillez sélectionner le contenu du paquet"
   },
   LanguageConfig_MultiSelectBox_SelectItemTitle_CN = {
-    Text = "Objet auto-sélectionné"
+    Text = "Objet sélectionné"
   },
   LanguageConfig_MustBattle_CN = {
     Text = "Doit être en combat"
@@ -4948,6 +5080,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_NewPreOrderPurchaseCountdownTips_CN = {
     Text = "Acheter dans {s1} pour recevoir une récompense exclusive temporaire"
+  },
+  LanguageConfig_NewPreOrderPurchaseTobeClaimed_CN = {
+    Text = "Disparaît dans {s1}, récupérable immédiatement après l'achat"
   },
   LanguageConfig_NextRefineLevelEffect_CN = {
     Text = "Effet après empilement"
@@ -5114,6 +5249,12 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_PVPSettleAccelerateField_CN = {
     Text = "Accélération de l'expérience du Gardien du Secret"
   },
+  LanguageConfig_PVPSpectateAttentionBtnUnClickableStateTips_CN = {
+    Text = "Vous suivez déjà ce joueur."
+  },
+  LanguageConfig_PVPSpectateGoodBtnUnClickableStateTips_CN = {
+    Text = "Vous avez déjà aimé ce joueur."
+  },
   LanguageConfig_PVPTargetErrorTips_CN = {
     Text = "Erreur de cible de compétence, veuillez sélectionner une nouvelle cible"
   },
@@ -5130,16 +5271,16 @@ local Text_LanguageConfig = readonly({
     Text = "Chat de l'école Mizag"
   },
   LanguageConfig_PVPTraning_ResetCooldown_CN = {
-    Text = "Fonction de réinitialisation en refroidissement, veuillez réessayer plus tard"
+    Text = "Fonction de réinitialisation en temps de recharge. Veuillez réessayer plus tard."
   },
   LanguageConfig_PVPWinningStreak_CN = {
     Text = "Victoire consécutive"
   },
   LanguageConfig_PVP_Opponent_Exited_CN = {
-    Text = "L'adversaire a quitté le jeu"
+    Text = "L'adversaire a quitté"
   },
   LanguageConfig_PVPandDailyChallengeExpTips_CN = {
-    Text = "Gagnez l'expérience du Gardien grâce à \"Plongée Fantasmique\" et \"Traphase\", jusqu'à {s1} points peuvent être obtenus quotidiennement. Vous avez obtenu {s2} points aujourd'hui."
+    Text = "En passant par la «plongée fantomale» et la «traphase»， on peut obtenir l'expérience du gardien, avec un maximum de {s1} points obtenus par jour, {s2} points ont été obtenus aujourd'hui"
   },
   LanguageConfig_PassportAdvancedPurchased_Txt_CN = {
     Text = "Acheté sujet avancé"
@@ -5169,16 +5310,16 @@ local Text_LanguageConfig = readonly({
     Text = "Mode de sélection de roue"
   },
   LanguageConfig_PasswordBattlePasswordPrompt_CN = {
-    Text = "Veuillez entrer un mot de passe à 6 chiffres."
+    Text = "Entrez un mot de passe à 6 chiffres."
   },
   LanguageConfig_PasswordBattleQueueButton_CN = {
     Text = "En file d'attente"
   },
   LanguageConfig_PasswordBattleRuleTips_CN = {
-    Text = "·Combat de mot de passe : Après avoir créé un combat, vous pouvez inviter au groupe sur les réseaux sociaux ou les logiciels de messagerie en publiant <color=#5EF2FF>valeur de phase</color>, d'autres gardiens peuvent rejoindre votre combat en entrant <color=#5EF2FF>valeur de phase</color>, puisque vous ne pouvez initier un combat qu'avec une personne à la fois, les places sont attribuées sur la base du premier arrivé, premier servi, et après avoir réussi à commencer le combat, les autres gardiens invités seront rejetés.\n·Rejeter le combat : Si vous rencontrez un gardien créateur avec lequel vous ne souhaitez pas vous battre, vous pouvez également refuser le combat, rejeter trop de fois déclenchera un avertissement de blocage, que vous pouvez utiliser pour les empêcher de rejoindre votre combat jusqu'à ce que le blocage soit levé."
+    Text = "Combat par Mot de Passe : après avoir créé un combat, vous pouvez inviter d'autres personnes via les réseaux sociaux ou des applications de messagerie en partageant le <color=#5EF2FF>Mot de Passe</color>.\nD'autres Gardiens du secret peuvent rejoindre votre combat en saisissant ce même <color=#5EF2FF>Mot de Passe</color>.\nPuisque vous ne pouvez lancer un combat qu'avec une seule personne à la fois, les places sont attribuées selon le principe du premier arrivé, premier servi. Dès que le combat commence, tous les autres Gardiens du secret invités seront refusés.\n\nRefuser le combat : si vous rencontrez un Gardien du secret que vous ne souhaitez pas affronter, vous pouvez refuser le match.\nRefuser trop de combats déclenchera un avertissement de blocage, empêchant ce Gardien du secret de rejoindre vos futurs combats jusqu'à ce que le blocage soit levé."
   },
   LanguageConfig_PasswordBattle_CN = {
-    Text = "Mode de mot de passe"
+    Text = "Combat de mot de passe"
   },
   LanguageConfig_PasswordBattle_FriendGame_CN = {
     Text = "Match amical"
@@ -5195,10 +5336,10 @@ local Text_LanguageConfig = readonly({
     Text = "L'empreinte mystérieuse de la marque de dissolution qui désire peut être échangée contre des objets équivalents"
   },
   LanguageConfig_PickCosmeticsAllEmojiGot_CN = {
-    Text = "Vous avez acquis toutes les émotes de bataille dans la liste"
+    Text = "Vous avez obtenu toutes les expressions de combat dans la liste"
   },
   LanguageConfig_PickCosmeticsAllPlayerAvatarsGot_CN = {
-    Text = "Vous avez acquis tous les avatars de la liste"
+    Text = "Vous avez obtenu tous les avatars dans la liste"
   },
   LanguageConfig_PlayerExpRateTxt_CN = {
     Text = "Accélération d'expérience actuelle : {s1}%"
@@ -5412,7 +5553,7 @@ local Text_LanguageConfig = readonly({
     Text = "Personnalité approfondie"
   },
   LanguageConfig_PotencyUnlockFormat_CN = {
-    Text = "Psyche Surge{s1} Débloqué"
+    Text = "Personnalité approfondie{s1} débloquée"
   },
   LanguageConfig_Potency_LevelUp_Success_CN = {
     Text = "Illumination réussie"
@@ -5421,7 +5562,7 @@ local Text_LanguageConfig = readonly({
     Text = "Réclamez toutes les récompenses dans les délais après l'achat"
   },
   LanguageConfig_PreOrderNeedWaitTobeClaimed_CN = {
-    Text = "{ s1 } pour réclamer"
+    Text = "{s1} pour réclamer"
   },
   LanguageConfig_PreOrderNotPurchasedNeedWait_CN = {
     Text = "Acheter {s1} pour réclamer"
@@ -5539,7 +5680,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_PvPReplayCode_Copy_CN = {Text = "Copié"},
   LanguageConfig_PvPReplayCode_ErrorPaste_CN = {
-    Text = "Saisie de contenu invalide ou expiré"
+    Text = "Contenu saisi invalide ou expiré"
   },
   LanguageConfig_PvPReplayModeDisp1_CN = {
     Text = "Mode de pré-groupe"
@@ -5566,7 +5707,7 @@ local Text_LanguageConfig = readonly({
     Text = "Impossible de voir les détails de l'adversaire simulé"
   },
   LanguageConfig_PvPTeamBuildChallengeNotFullTips_CN = {
-    Text = "Vous devez remplir la composition avant de pouvoir faire une correspondance"
+    Text = "Nécessite de remplir l'escouade pour le matchmaking."
   },
   LanguageConfig_PvPTeamBuildPanelSaveBtnText_CN = {
     Text = "En formation"
@@ -5597,7 +5738,7 @@ local Text_LanguageConfig = readonly({
     Text = "Publier un commentaire"
   },
   LanguageConfig_PvpCollectCommentEditLabel_CN = {
-    Text = "Nombre maximum de {s1} caractères"
+    Text = "{s1} caractères max"
   },
   LanguageConfig_PvpCollectCommentEditTimeOutTips_CN = {
     Text = "Les commentaires datant de plus de 30 jours ne peuvent pas être modifiés"
@@ -5665,13 +5806,24 @@ local Text_LanguageConfig = readonly({
     Text = "Annulation en cours"
   },
   LanguageConfig_PvpMatchEmptyPvpTypeTips_CN = {
-    Text = "Veuillez sélectionner au moins un mode avant de commencer le match"
+    Text = "Veuillez d'abord sélectionner au moins un"
   },
   LanguageConfig_PvpOnlyKeeperSkillClickTips_CN = {
     Text = "Cette clé est une clé exclusive de « Traphase » et ne peut pas être utilisée dans l'enquête pour le moment."
   },
+  LanguageConfig_PvpRecoverHideBtnText_CN = {Text = "Rétablir"},
   LanguageConfig_PvpRuleTipsCreationTitle_CN = {
     Text = "[Relique du mode Étude]"
+  },
+  LanguageConfig_PvpSpectateExitBtn_CN = {
+    Text = "Quitter le mode spectateur"
+  },
+  LanguageConfig_PvpSpectateWaitTip_CN = {
+    Text = "Passage en mode spectateur..."
+  },
+  LanguageConfig_PvpSpectateWaitTitle_CN = {Text = "Spectateur"},
+  LanguageConfig_PvpSpectateWatchingTip_CN = {
+    Text = "En mode spectateur"
   },
   LanguageConfig_PvpTaskViewTitle_CN = {
     Text = "Record d'échecs"
@@ -5684,11 +5836,11 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_PvpVoiceName_PlayerEnter_CN = {Text = "Entrée"},
   LanguageConfig_PvpVoiceName_ReletedAwakerInEnemies_CN = {
-    Text = "Chat·À propos{s1}"
+    Text = "Bavardage : À propos de {s1}"
   },
   LanguageConfig_PvpVoiceName_SkillReady_CN = {Text = "Coup fatal"},
   LanguageConfig_QuantityHeld_CN = {
-    Text = "Quantité possédée : {s1}"
+    Text = "Déjà possédé : {s1}"
   },
   LanguageConfig_QuestionnaireEmailSender_CN = {
     Text = "Bureau administratif de l'université de Mythag"
@@ -5926,7 +6078,7 @@ local Text_LanguageConfig = readonly({
     Text = "Vous avez atteint la limite d'utilisation de ce type de code d'échange"
   },
   LanguageConfig_RedemptionTips_10607_CN = {
-    Text = "Système occupé, veuillez réessayer plus tard"
+    Text = "Système occupé. Veuillez réessayer plus tard."
   },
   LanguageConfig_RedemptionTips_10608_CN = {
     Text = "Le numéro ou le nom du personnage que vous avez entré est incorrect. Veuillez réessayer"
@@ -5944,13 +6096,13 @@ local Text_LanguageConfig = readonly({
     Text = "Vous ne remplissez pas les conditions pour recevoir cette récompense de code d'échange"
   },
   LanguageConfig_RedemptionTips_200_CN = {
-    Text = "Échange réussi ! Veuillez vérifier votre boîte aux lettres plus tard"
+    Text = "Rédemption réussie ! Veuillez consulter votre boîte aux lettres sous peu."
   },
   LanguageConfig_RedemptionTips_419_CN = {
     Text = "Le code d'échange n'existe pas"
   },
   LanguageConfig_RedemptionTips_429_CN = {
-    Text = "Vos actions sont trop fréquentes, veuillez réessayer plus tard"
+    Text = "Action trop fréquente. Veuillez réessayer plus tard."
   },
   LanguageConfig_RedemptionTips_430_CN = {
     Text = "Récompense du code d'échange non disponible"
@@ -6089,7 +6241,7 @@ local Text_LanguageConfig = readonly({
     Text = "Fonction de changement de sexe disponible après {s1}"
   },
   LanguageConfig_RepairTipsContent_CN = {
-    Text = "La fonction de réparation supprimera toutes les ressources de jeu téléchargées. Après confirmation, elles seront retéléchargées.\nUtilisez cette fonction uniquement en cas de problèmes de jeu ou de plantages.\nConfirmer la suppression des ressources ?"
+    Text = "Cette action supprimera toutes les ressources de jeu téléchargées et les téléchargera à nouveau après confirmation.\nCette fonction n'est recommandée que lorsque le jeu rencontre des dysfonctionnements tels que des plantages ou des échecs de lancement.\nConfirmer la suppression des ressources ?"
   },
   LanguageConfig_RepairTipsTitle_CN = {
     Text = "Réparation des ressources"
@@ -6121,10 +6273,19 @@ local Text_LanguageConfig = readonly({
     Text = "Après utilisation, vous gagnez <Blue:{s1}> Ménophine"
   },
   LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN = {
-    Text = "Consommez <Blue:{s1}> Cœurs d'argent, obtenez <Blue:{s2}> Ménophine. Nombre d'obtentions restantes aujourd'hui : <Blue:{s3}>"
+    Text = "Consommez <Blue:{s1}> Cœur d'argent, obtenez <Blue:{s2}> Ménophine."
   },
   LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN = {
-    Text = "Plus les recharges quotidiennes sont nécessaires, plus d'Argent est requis"
+    Text = "Nombre de recharges restantes aujourd'hui : <Blue:{s3}>"
+  },
+  LanguageConfig_ReplenishEnergy_PayCountLimit_CN = {
+    Text = "Nombre maximum d'achats atteint aujourd'hui"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewCountTip_CN = {
+    Text = "Nombre d’échanges"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewTitle_CN = {
+    Text = "Échange rapide"
   },
   LanguageConfig_ReplenishEnergy_Supplement_CN = {
     Text = "Méthode de recharge"
@@ -6161,7 +6322,7 @@ local Text_LanguageConfig = readonly({
     Text = "Particules de résonance"
   },
   LanguageConfig_ResonanceRelateToEvent_CN = {
-    Text = "Affecté par l'effet [Résonance]"
+    Text = "Affecté par l'effet de [résonance]"
   },
   LanguageConfig_ResonanceResetCostConfirm_CN = {
     Text = "Voulez-vous dépenser <color=%s>%d</color>%s pour réinitialiser les points de résonance de ce niveau ?"
@@ -6198,7 +6359,7 @@ local Text_LanguageConfig = readonly({
     Text = "Dans l'événement « Route de la folie », désignez un Éveilleur pour le faire entrer en division de l'esprit, perdant ainsi ses quatre premières cartes de commandement. Par la suite, le chemin à suivre apparaîtra et vous permettra d'obtenir 1 d'entre 3 Créations en or. \n Vous pouvez récupérer les cartes de commandement perdues une par une lors des quatre événements « Fragment d'Esprit » suivants. Les cartes de commandement récupérées auront directement l'oraison unique <EnsembleKeywords:« Ensemble »>."
   },
   LanguageConfig_Resonance_Group_Desc_2_CN = {
-    Text = "À node [Statue de cire inachevée], choisissez 1 carte et réduisez son coût en Arithmetica de 1."
+    Text = "Au nœud [Sculpture inachevée], vous pouvez choisir 1 carte et réduire sa consommation d'arithmetica de 1"
   },
   LanguageConfig_Resonance_Group_Desc_3_CN = {
     Text = "Au nœud [Vésicule étrange], vous pouvez ajouter une carte [ Cœur déformé ] à la bibliothèque, consommation d'arithmetica 0, défaussez toutes les cartes en main après avoir joué et tirez +1 carte pour chaque carte défaussée, consommation"
@@ -6237,7 +6398,7 @@ local Text_LanguageConfig = readonly({
     Text = "À remplir."
   },
   LanguageConfig_Resonance_Group_Desc_SEWD_CN = {
-    Text = "L'événement \"Désir\" accorde une Relique de Péché ou une Relique d'Or aléatoire ; l'événement \"Repentance\" purifie une Relique de Péché en une Relique Bénie ; l'événement \"Rédemption\" te permet de supprimer une Carte de Symptôme pour une récompense."
+    Text = "«Desir» événement obtient un artefact de culpabilité ou une relique en or au hasard ; l'événement « Repentance » purifie un artefact de culpabilité en artefact béni ; l'événement « Rédemption » peut supprimer les cartes de symptôme pour obtenir une récompense"
   },
   LanguageConfig_Resonance_Group_Desc_Wangda_CN = {
     Text = "Lors de l'événement de résonance \"Mission d'agent\", l'option \"Obtenir des fonds\" permet d'obtenir 25 le sigil noir et une relique d'argent aléatoire"
@@ -6252,13 +6413,16 @@ local Text_LanguageConfig = readonly({
     Text = "Au cours de l'événement « Rituel pré-festif », placez 1 carte « Mélange Spécial de la Nuit des Âmes » dans la bibliothèque.\n« Mélange Spécial de la Nuit des Âmes » : Coût d'Arithmetica 1, augmente temporairement le Taux Critique et les Dégâts Critiques de tous les Éveilleurs de 10 %. Après avoir joué « Mélange Spécial de la Nuit des Âmes », placez 1 matériau à l'intérieur pour lui faire obtenir un effet spécifique de manière permanente dans ce combat !"
   },
   LanguageConfig_Resonance_Group_Desc_x4_CN = {
-    Text = "Dans l'événement \"Illusion de Murphy\", placez 3 \"Reflets du Cycle\" dans le deck.\nEn jouant \"Reflets du Cycle\", découvrez un \"Effet de Souvenir\" pour le libérer, consomme. Réaftershock : Tous les éveilleurs gagnent 5 points d'aliemus."
+    Text = "Lors de l'événement « Le Fantôme de Murphy », placez 3 « Reflets en boucle » dans la pioche.\nLorsque vous jouez « Reflet en boucle », découvrez un « Effet de Souvenir » pour le déclencher, Épuisement. Réplica : Tous les Corps éveillés gagnent 5 Aliemus."
   },
   LanguageConfig_Resonance_Group_Desc_x5_CN = {
     Text = "Texte temporaire, description de la fonction de résonance du chapitre cinq des étoiles."
   },
   LanguageConfig_Resonance_Group_Desc_x6_CN = {
     Text = "Texte de Remplacement, description de la fonctionnalité de Résonance du chapitre six des étoiles."
+  },
+  LanguageConfig_Resonance_Group_Desc_x7_CN = {
+    Text = "Texte temporaire, description de la fonction de résonance du Chapitre stellaire VII."
   },
   LanguageConfig_Resonance_Group_Name_1_CN = {
     Text = "Chanson des enfants"
@@ -6404,7 +6568,7 @@ local Text_LanguageConfig = readonly({
     Text = "Choisissez 1 carte à enchâsser avec une oraison"
   },
   LanguageConfig_SDKLogining_CN = {
-    Text = "«Centre utilisateur» en cours de connexion, veuillez patienter."
+    Text = "Connexion au Centre utilisateur..."
   },
   LanguageConfig_SEWDResonance1_1_CN = {
     Text = "Obtenez une création de culpabilité aléatoire"
@@ -6587,13 +6751,13 @@ local Text_LanguageConfig = readonly({
     Text = "Connexion interrompue"
   },
   LanguageConfig_Server_Warn_10_CN = {
-    Text = "Domaine secret correspondant non trouvé"
+    Text = "Labyrinthe introuvable"
   },
   LanguageConfig_Server_Warn_11_CN = {
     Text = "Événement du domaine secret terminé"
   },
   LanguageConfig_Server_Warn_12_CN = {
-    Text = "Erreur de type de configuration de l'événement du domaine secret"
+    Text = "Type de configuration d'événement de labyrinthe incorrect"
   },
   LanguageConfig_Server_Warn_13_CN = {
     Text = "Événement du domaine secret inexistant"
@@ -6714,9 +6878,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_ShopConfirmExchange_CN = {
     Text = "Confirmer l'échange"
   },
-  LanguageConfig_ShopEnchantGiftText_CN = {
-    Text = "\"Un cadeau\""
-  },
+  LanguageConfig_ShopEnchantGiftText_CN = {Text = "Cadeau"},
   LanguageConfig_ShopExchangeQuantity_CN = {
     Text = "Quantité d'échange"
   },
@@ -6753,6 +6915,9 @@ local Text_LanguageConfig = readonly({
     Text = "Autel de l'Arène"
   },
   LanguageConfig_ShopName_ActivityShop20_CN = {
+    Text = "Baluchon du colporteur"
+  },
+  LanguageConfig_ShopName_ActivityShop21_CN = {
     Text = "Texte temporaire"
   },
   LanguageConfig_ShopName_ActivityShop2_CN = {
@@ -6832,7 +6997,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Shop_GiftBag_Exchange_CN = {Text = "Échange"},
   LanguageConfig_Shop_Now_Num_Goods_Str_CN = {
-    Text = "Nombre possédé : {s1}"
+    Text = "Déjà possédé : {s1}"
   },
   LanguageConfig_Shop_Refresh_Cost_Text_CN = {
     Text = "Consommez {s1} le sigil noir"
@@ -6881,13 +7046,16 @@ local Text_LanguageConfig = readonly({
     Text = "Amélioration de compétence réussie"
   },
   LanguageConfig_SkinTurntableActivityDesc1_CN = {
-    Text = "Pige <color=#e3c96e>{s1}</color> à nouveau pour une chance d'obtenir un costume fantôme 4 étoiles"
+    Text = "L'apparence peut être obtenue dans <color=#e3c96e>{s1}</color> tirages supplémentaires"
   },
   LanguageConfig_SkinTurntableActivityDesc2_CN = {
-    Text = "Ce tirage a une <color=#e3c96e>{s1}%</color> chance d'obtenir un vêtement de rêve 4 étoiles"
+    Text = "<color=#e3c96e>{s1}%</color> de chances d'obtenir l'Apparence 4 étoiles"
   },
   LanguageConfig_SkinTurntableActivityDesc3_CN = {
     Text = "Continuez à piocher pour obtenir les récompenses restantes"
+  },
+  LanguageConfig_SkinTurntableActivityOwnedTip_CN = {
+    Text = "Vous possédez déjà « Affaire de vol de bonbons ». Les exemplaires en double seront convertis en 1 « Cœur de Retour d'Âme »."
   },
   LanguageConfig_SmallPotencyDesc_CN = {
     Text = "Illumination secondaire (abandonné)"
@@ -6984,7 +7152,7 @@ local Text_LanguageConfig = readonly({
     Text = ": Visite récente"
   },
   LanguageConfig_SocialSystemLeaveNoteName_CN = {
-    Text = "Assignez une remarque à [{s1}]. Se désabonner effacera la remarque."
+    Text = "Ajouter un nom pour [{s1}], supprimer l'abonnement effacera le nom"
   },
   LanguageConfig_SocialSystemLikeEmptyStatusDesc_CN = {
     Text = "Aime plus de gardiens secrets intéressants"
@@ -7124,6 +7292,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_SocializeOnLineState_Manual_CN = {
     Text = "Consultation de la progression académique..."
+  },
+  LanguageConfig_SocializeOnLineState_PVPDraft_CN = {
+    Text = "Recherche de partie d’Échecs de Phase (Mode de sélection de roue)..."
+  },
+  LanguageConfig_SocializeOnLineState_PVPPreBuilt_CN = {
+    Text = "Recherche de partie d’Échecs de Phase (Pré-groupe)..."
   },
   LanguageConfig_SocializeOnLineState_PVP_CN = {
     Text = "Jeu de traphase en cours"
@@ -7280,6 +7454,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_StageInitialStateTitle_CN = {
     Text = "Effet de malus"
+  },
+  LanguageConfig_StageMadnessDifficultTipsContent_CN = {
+    Text = "La route devant est pleine de dangers, avec des choses que les humains ne peuvent pas affronter.\nSoyez bien préparé, prenez chaque décision avec prudence.\nHommage à ceux qui osent défier l'obscurité et l'inconnu.\nQue la clé d'argent guide votre chemin"
+  },
+  LanguageConfig_StageMadnessDifficultTipsTitle_CN = {
+    Text = "Avertissement"
   },
   LanguageConfig_StageOpenCountdownText_CN = {
     Text = "{s1} pour activer"
@@ -7466,7 +7646,7 @@ local Text_LanguageConfig = readonly({
     Text = "Comment devenir plus fort"
   },
   LanguageConfig_StrongerWay_CN = {
-    Text = "· Débloquez \"Opération d'enquête\" 1-2 : Normal pour accéder aux \"Ruines de dissolution\", qui offrent une grande quantité de matériaux de développement pour les éveillés. \n · Débloquez \"Opération d'enquête\" 3-10 : Normal pour accéder à \"Existence transcendante\", qui fournit une quantité substantielle de matériaux de mise à niveau des compétences des éveillés. \n · Débloquez \"Niveau d'enquête\" 15 pour accéder à la \"Deuxième roue de destin\", permettant d'équiper une deuxième roue pour augmenter la puissance de combat. \n · Débloquez \"Niveau d'enquête\" 25 pour accéder au \"Pacte interdit\", qui fournit un grand nombre de pactes pour améliorer les capacités des éveillés."
+    Text = "Terminer le Chapitre 1–2 Normal pour déverrouiller : « Ruines de la Fusion », permet d'obtenir des matériaux de développement pour le Corps éveillé.\nTerminer le Chapitre 3–10 Normal pour déverrouiller : « Existence transcendantale », permet d'obtenir des matériaux d'amélioration des compétences du Corps éveillé.\nAtteindre le Niveau 15 de Gardien pour déverrouiller le deuxième emplacement de Roue du Destin.\nAtteindre le Niveau 25 de Gardien pour déverrouiller : « Recueil interdit », permet d'obtenir des Concordances, renforçant les capacités du Corps éveillé."
   },
   LanguageConfig_SubPlotAvgPreviewItemName_CN = {
     Text = "Révision des événements antérieurs {s1}"
@@ -7516,7 +7696,7 @@ Temps restant :
     Text = "Sélectionné<space=0.2em><color=#e1e1e1>{s1}/{s2}</color>"
   },
   LanguageConfig_SummonProbabilityUpDescFormat_CN = {
-    Text = "<SummonOrange:\"{s1}\"> Probabilité d'acquisition augmentée!"
+    Text = "<SummonOrange:«{s1}»>taux d'obtention augmenté!"
   },
   LanguageConfig_SummonRepetitiveAwaker_CN = {
     Text = "Entité éveillée répétée, convertie"
@@ -7532,7 +7712,7 @@ Temps restant :
   },
   LanguageConfig_SummonSelectAwakeBtnTips_CN = {Text = "Commencer"},
   LanguageConfig_SummonSelectAwakePanelDesc_CN = {
-    Text = "1. Mandat de Chronos : Le Gardien peut sélectionner 1 Réveiller dans la liste des Réveilleurs sélectionnables dans l'événement de Réveil de cette période comme cible pour le réveil dirigé.\n2. Roue du Destin recommandée : Après avoir sélectionné le Réveiller, la Roue du Destin recommandée pour ce Réveiller sera automatiquement sélectionnée !\n3. Probabilité de Réveil UP :\n· Chaque fois qu'un SSR est obtenu par éveil, il y a 33,33 % de chances que ce soit le Réveiller SSR sélectionné ou la Roue du Destin recommandée pour cette période, et le Réveiller et la Roue recommandée partageront la probabilité UP.\n· Si le SSR obtenu par cet éveil n'est pas le Réveiller SSR sélectionné ou la Roue du Destin pour cette période, le prochain SSR obtenu par éveil sera définitivement le Réveiller SSR sélectionné ou la Roue du Destin pour cette période.\n· Si le même objet UP est obtenu par éveil deux fois de suite, le prochain UP obtenu par éveil sera définitivement un autre objet UP pour cette période.\n4. Une fois le Réveiller et sa Roue du Destin recommandée sélectionnés, ils ne peuvent pas être changés pour le réveil dirigé dans cette période."
+    Text = "1. Mandat Chronologique :\nLe Gardien peut choisir 1 Corps éveillé dans la liste des Corps éveillés disponibles pour l'Activité de Réveil de ce Mandat Chronologique.\n2. Roue du Destin recommandée :\nAprès avoir sélectionné un Corps éveillé, la Roue du Destin recommandée pour ce Corps éveillé sera automatiquement sélectionnée.\n3. Taux de réveil UP :\nChaque fois qu'un SSR est obtenu par réveil, il y a 33,33 % de chances que ce soit le Corps éveillé SSR sélectionné ou sa Roue du Destin recommandée (probabilité partagée à parts égales).\nSi le SSR obtenu n'est pas le Corps éveillé ou la Roue du Destin sélectionnée, le prochain SSR sera nécessairement l'un d'entre eux.\nSi le même objet UP (Corps éveillé ou Roue du Destin) est obtenu deux fois de suite, le prochain UP sera nécessairement l'autre objet.\n4. Verrouillage de la sélection :\nUne fois que le Corps éveillé et la Roue du Destin sont sélectionnés, il ne sera plus possible de les changer pour cette activité."
   },
   LanguageConfig_SummonSelectAwakerBtnUnClickTips_CN = {
     Text = "Veuillez d'abord sélectionner un Réveilleur"
@@ -7614,7 +7794,7 @@ Temps restant :
     Text = "Sélection confirmée, modification impossible pendant cette période"
   },
   LanguageConfig_SummonType_17FinishSelect_CN = {
-    Text = "Confirmer la sélection"
+    Text = "Terminer le choix"
   },
   LanguageConfig_SummonType_17SelectPanelDesc_CN = {
     Text = "1. Éveil Multisélection : les Gardiens du secret peuvent sélectionner 5 Éveilleurs parmi la liste des Éveilleurs disponibles dans l'événement Éveil Multisélection de cette période. Les Éveilleurs sélectionnés et leurs Roues du Destin recommandées serviront de liste SSR pour cette Activité de Réveil.\n2. Chaque fois qu'un SSR est obtenu via l'Éveil, il y a 100 % de probabilité qu'il s'agisse de l'un des Éveilleurs sélectionnés ou de leurs Roues du Destin recommandées pour cette période.\n3. Une fois les cibles à taux augmenté sélectionnées, les objets d'Éveil ciblés ne peuvent pas être modifiés pour cette période."
@@ -7758,6 +7938,7 @@ Temps restant :
   LanguageConfig_TDJZMainDia1_CN = {
     Text = "La nuit éternelle approche, la lumière est rachetée"
   },
+  LanguageConfig_TagRemaining_CN = {Text = "Restant"},
   LanguageConfig_TalentActivationConditionPrompt_CN = {
     Text = "Nécessite de remplir les conditions d'activation"
   },
@@ -7917,7 +8098,7 @@ Temps restant :
     Text = "{s1} heures {s2} minutes"
   },
   LanguageConfig_Task_Dispatch_LeftTime_CN = {
-    Text = "Restant [À supprimer]"
+    Text = "Restant[À supprimer]"
   },
   LanguageConfig_Task_Dispatch_Level_Tips_CN = {
     Text = "Niveau de mission d'envoi total{s1}"
@@ -8034,7 +8215,7 @@ Temps restant :
     Text = "Sans éveil"
   },
   LanguageConfig_TentacleModeSwitch1_CN = {
-    Text = "\"Surge\" est la position actuelle du Tentacule et ne peut pas être sélectionnée à nouveau."
+    Text = "«Vague»Posture actuelle des tentacules, ne peut pas être choisie à nouveau"
   },
   LanguageConfig_TentacleModeSwitch2_CN = {
     Text = "Nombre de tentacules permanents insuffisant, impossible de changer à la posture « Tsunami »"
@@ -8064,7 +8245,7 @@ Temps restant :
     Text = "Dégâts de tentacule +{s1}"
   },
   LanguageConfig_TextActOpenTime_CN = {
-    Text = "\"s1\" sera disponible après {s2}."
+    Text = "«s1»sera ouvert après {s2}"
   },
   LanguageConfig_TextAlreadyReceivedAwaker_CN = {
     Text = "Réveillé : {s1}"
@@ -8079,7 +8260,7 @@ Temps restant :
   LanguageConfig_TextBan_CN = {Text = "Bloquer"},
   LanguageConfig_TextBanned_CN = {Text = "Bloqué"},
   LanguageConfig_TextBossProgress_CN = {
-    Text = "Progress: {s1}<color=#A7B9C3>/{s2}</color>"
+    Text = "Progression : {s1}<color=#A7B9C3>/{s2}</color>"
   },
   LanguageConfig_TextCancelBan_CN = {Text = "Débloquer"},
   LanguageConfig_TextComma_CN = {Text = ","},
@@ -8087,13 +8268,13 @@ Temps restant :
     Text = "Aucune liste noire"
   },
   LanguageConfig_TextEventNotFinished_CN = {
-    Text = "Débloqué après avoir terminé \"{s1}\""
+    Text = "Débloqué après avoir terminé «{s1}»"
   },
   LanguageConfig_TextFightBoss_CN = {
     Text = "Requiem des Étoiles"
   },
   LanguageConfig_TextUnlockEvent_CN = {
-    Text = "Débloqué après avoir terminé \"{s1}\""
+    Text = "Débloqué après avoir terminé «{s1}»"
   },
   LanguageConfig_Text_Discount_Unlock_CN = {
     Text = "Offre limitée"
@@ -8261,7 +8442,7 @@ Objectif de Transcription automatique du Pacte atteint !
   },
   LanguageConfig_TrinketEquipped_CN = {Text = "Équipé"},
   LanguageConfig_TrinketFilterMainAttrTitle_CN = {
-    Text = "Attribut principal : (l'attribut principal dépend de la position)"
+    Text = "Attribut principal"
   },
   LanguageConfig_TrinketFilterPartTitle_CN = {Text = "Position"},
   LanguageConfig_TrinketFilterSubAttrTitle_CN = {
@@ -8503,7 +8684,7 @@ Objectif de Transcription automatique du Pacte atteint !
   LanguageConfig_UltlSkillName_CN = {Text = "Exaltation"},
   LanguageConfig_UltraPotencyCommingsoon_CN = {Text = "À suivre"},
   LanguageConfig_UltraPotencyDesc_CN = {
-    Text = "Lorsque la montée psychique de l'éveillé atteint +12, l'« Axiome Absolu » est activé, conférant des effets uniques."
+    Text = "Lorsque la personnalité de l'Éveilleur atteint +12, la « Règle finale » sera activée, permettant d'obtenir certains effets uniques."
   },
   LanguageConfig_UltraPotencyKeywords_CN = {
     Text = "<UltraPotencyKeywords:Règle finale>"
@@ -8703,7 +8884,7 @@ Objectif de Transcription automatique du Pacte atteint !
     Text = "Étoiles de défi atteintes"
   },
   LanguageConfig_WeeklyBossInstructions_CN = {
-    Text = "\n<Title:Nombre de Récompenses>\n·Le nombre de récompenses réinitialise chaque lundi à 9h (GMT+8). Terminer n'importe quel niveau \"Arcane Dominion\" consommera 1 nombre de récompenses pour recevoir la récompense de tâche.\n·Les nombres de récompenses non utilisés ne seront pas reportés à la semaine suivante.\n\n<Title:Ré-enactement>\n·Débloquer la récollection après avoir terminé pour la première fois le défi de niveau \"Arcane Dominion\" consommera 1 nombre de récompense et accordera directement la récompense de tâche.\n·Si un niveau de haute difficulté est terminé avec trois étoiles, le progrès des niveaux de difficulté inférieure sera automatiquement marqué comme complété à trois étoiles."
+    Text = "\n<Title:Nombre de récompenses>\nLe nombre de récompenses se réinitialise chaque lundi à 9h (GMT+8). Compléter n'importe quel niveau d'« Existence transcendantale » consommera 1 tentative de récompense pour obtenir des récompenses de mission.\nLes tentatives de récompense non utilisées ne seront pas reportées à la semaine suivante.\n\n<Title:Reconstitution>\nLa Reconstitution sera débloquée après avoir complété le défi d'un niveau d'« Existence transcendantale » pour la première fois. La Reconstitution consommera 1 tentative de récompense et accordera directement les récompenses de mission.\nSi vous terminez un niveau de haute difficulté avec trois étoiles, la progression des niveaux de difficulté inférieure sera automatiquement marquée comme complétée avec trois étoiles."
   },
   LanguageConfig_WeeklyBossRemainTimes_CN = {
     Text = "Cette semaine, nombre restant de l'« Existence Transcendante » :<color={s1}>{s2}</color>/{s3}"
@@ -8758,7 +8939,7 @@ Objectif de Transcription automatique du Pacte atteint !
   },
   LanguageConfig_WorldstageShopRelicStrengthTitle_CN = {Text = "Rituel"},
   LanguageConfig_WorldstageShopRelicStrength_CN = {
-    Text = "Dépenser des sigils noirs pour transformer une relique d'argent en or, chaque amélioration nécessite davantage de sigils noirs."
+    Text = "Améliorez les Créations en argent en or avec des Marques noires. Le coût augmente après chaque amélioration."
   },
   LanguageConfig_XLMainDia1_CN = {
     Text = "Hum, juste vous"
@@ -8795,13 +8976,13 @@ Objectif de Transcription automatique du Pacte atteint !
     Text = "Vous avez atteint la limite de création de personnages"
   },
   LanguageConfig_risk_error_msg_maliciousAction_CN = {
-    Text = "Violation détectée. Merci de contacter [Service Client] pour faire appel."
+    Text = "Comportement suspect détecté, contactez le service client via l'[entrée du service client]pour faire appel"
   },
   LanguageConfig_risk_error_msg_maliciousEnv_CN = {
-    Text = "Problème de l'appareil ou du réseau, veuillez réessayer plus tard"
+    Text = "Problème d'appareil ou de réseau détecté. Veuillez réessayer plus tard."
   },
   LanguageConfig_risk_error_msg_requestLimit_CN = {
-    Text = "Système occupé, veuillez réessayer plus tard"
+    Text = "Le système est occupé. Veuillez réessayer plus tard."
   },
   LanguageConfig_setUp_CN = {
     Text = "Paramètres"
@@ -8845,7 +9026,7 @@ Objectif de Transcription automatique du Pacte atteint !
     Text = "Tour 3 : sélectionner facultativement 2 personnes pour leur attribuer une marque"
   },
   LanguageConfig_test_api_a4_CN = {
-    Text = "Tour 4 : filtrer ceux ayant l'État {状态@空状态}\nsélectionner obligatoirement 4 personnes pour leur attribuer une marque"
+    Text = "Tour 4 : filtrer ceux ayant l'État {État@État vide}\nsélectionner obligatoirement 4 personnes pour leur attribuer une marque"
   },
   LanguageConfig_yixiang10_1_CN = {Text = "Bouquet"},
   LanguageConfig_yixiang10_2_CN = {Text = "Bouquet"},

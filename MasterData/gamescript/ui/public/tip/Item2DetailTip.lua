@@ -8,8 +8,7 @@ function Item2DetailTip:OnBind(binder)
   Super.OnBind(self, binder)
   if self.dataSourceType == CommonDefine.ItemDataSourceType.Runtime then
     binder:BindToText(self.ui.Text_Level, function()
-      do return LT.Textf, "WeaponRefineLevel" end
-      return LT.Textf, "WeaponRefineLevel", self.runtimeData.level
+      return LT.Textf("WeaponRefineLevel", self.runtimeData.level)
     end)
     binder:BindToRaw(function(_, value)
       local groupStarTransform = self.ui.Group_Star.transform
@@ -25,8 +24,7 @@ function Item2DetailTip:OnBind(binder)
       return self.runtimeData.level
     end)
     binder:BindToText(self.ui.Text_Desc, function()
-      do return SkillUtils.GetWeaponStateDesc, self.runtimeData.tid end
-      return SkillUtils.GetWeaponStateDesc, self.runtimeData.tid, self.runtimeData.level
+      return SkillUtils.GetWeaponStateDesc(self.runtimeData.tid, self.runtimeData.level)
     end)
     binder:BindToText(self.ui.Text_Desc_Sec, function()
       return self.configData.StoryDesc or ""
@@ -34,12 +32,10 @@ function Item2DetailTip:OnBind(binder)
     local specialParams = self.configData.SpParam
     local attrConfig = DT.ActorAttrType[specialParams[1]]
     binder:BindToText(self.ui.Text_Prop, function()
-      do return LT.Text end
-      return LT.Text, attrConfig.Text
+      return LT.Text(attrConfig.Text)
     end)
     binder:BindToText(self.ui.Text_Prop_Count, function()
-      do return tostring end
-      return tostring, specialParams[2]
+      return tostring(specialParams[2])
     end)
     if self.configData.Type == CommonDefine.ItemType.Weapon then
       binder:SetActive(self.ui.Toggle_Lock, false)

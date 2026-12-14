@@ -107,13 +107,11 @@ function SummonIntroDetailPage:GetRuleTextData()
 end
 
 function SummonIntroDetailPage:GetAwakerCommboNum(poolType)
-  do return SummonDataUtils.GetSSRTypeComboNum, poolType end
-  return SummonDataUtils.GetSSRTypeComboNum, poolType, cd.SummonItemTypeName.AwakerItem
+  return SummonDataUtils.GetSSRTypeComboNum(poolType, cd.SummonItemTypeName.AwakerItem)
 end
 
 function SummonIntroDetailPage:GetWeaponCommboNum(poolType)
-  do return SummonDataUtils.GetSSRTypeComboNum, poolType end
-  return SummonDataUtils.GetSSRTypeComboNum, poolType, cd.SummonItemTypeName.Weapon
+  return SummonDataUtils.GetSSRTypeComboNum(poolType, cd.SummonItemTypeName.Weapon)
 end
 
 function SummonIntroDetailPage:GetSSRData()
@@ -228,8 +226,7 @@ function SummonIntroDetailPage:GetChooseUpAwakerComboNum(poolType)
   end
   local lastDropChooseUpItemType = SummonDataUtils.GetLastDropChooseUpItemType(poolType)
   if lastDropChooseUpItemType == cd.SummonItemTypeName.AwakerItem then
-    do return SummonDataUtils.GetChooseUpComboNum end
-    return SummonDataUtils.GetChooseUpComboNum, poolType
+    return SummonDataUtils.GetChooseUpComboNum(poolType)
   end
   return 0
 end
@@ -240,8 +237,7 @@ function SummonIntroDetailPage:GetChooseUpWeaponComboNum(poolType)
   end
   local lastDropChooseUpItemType = SummonDataUtils.GetLastDropChooseUpItemType(poolType)
   if lastDropChooseUpItemType == cd.SummonItemTypeName.Weapon then
-    do return SummonDataUtils.GetChooseUpComboNum end
-    return SummonDataUtils.GetChooseUpComboNum, poolType
+    return SummonDataUtils.GetChooseUpComboNum(poolType)
   end
   return 0
 end

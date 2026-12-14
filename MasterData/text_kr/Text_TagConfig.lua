@@ -17,7 +17,7 @@ local Text_TagConfig = readonly({
   },
   TagConfig_84279_TagName = {Text = "심사회"},
   TagConfig_84280_TagDesc = {
-    Text = "극단적인 융합 실타래험자들과, 잔혹한 과학 괴인들이 모인 집단이다."
+    Text = "극단적인 융합 실험자들과, 잔혹한 과학 괴인들이 모인 집단이다."
   },
   TagConfig_84280_TagName = {
     Text = "조각가 협회"
@@ -81,11 +81,9 @@ local Text_TagConfig = readonly({
   },
   TagConfig_84295_TagName = {Text = "불멸"},
   TagConfig_84297_TagDesc = {
-    Text = "은심에 의해 깨어남한 강력한 개체, 싸우게 된다면 조심해야 한다."
+    Text = "은심에 의해 각성한 강력한 개체, 싸우게 된다면 조심해야 한다."
   },
-  TagConfig_84297_TagName = {
-    Text = "깨어남체"
-  },
+  TagConfig_84297_TagName = {Text = "각성체"},
   TagConfig_84298_TagDesc = {
     Text = "그것은 벌레이며, 군체 의식의 화신이다."
   },
@@ -139,7 +137,7 @@ local Text_TagConfig = readonly({
     Text = "등불 교회"
   },
   TagConfig_94555_TagDesc = {
-    Text = "영성 지수가 낮은 깨어남체. 간단히 광기에 빠질 수 있다. 은열쇠를 제대로 쥐고, 통제를 잃지 않도록 조심하라."
+    Text = "영성 지수가 낮은 각성체. 간단히 광기에 빠질 수 있다. 은열쇠를 제대로 쥐고, 통제를 잃지 않도록 조심하라."
   },
   TagConfig_94555_TagName = {Text = "불안정"},
   TagConfig_94556_TagDesc = {
@@ -147,7 +145,7 @@ local Text_TagConfig = readonly({
   },
   TagConfig_94556_TagName = {Text = "망령"},
   TagConfig_94557_TagDesc = {
-    Text = "영성 지수가 높은 깨어남체. 안정적인 정신을 지녔고, 외부의 영향에 쉽게 흔들리지 않는다."
+    Text = "영성 지수가 높은 각성체. 안정적인 정신을 지녔고, 외부의 영향에 쉽게 흔들리지 않는다."
   },
   TagConfig_94557_TagName = {Text = "안정적"},
   TagConfig_97323_TagDesc = {

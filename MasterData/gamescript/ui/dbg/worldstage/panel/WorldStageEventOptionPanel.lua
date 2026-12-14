@@ -68,20 +68,16 @@ function WorldStageEventOptionPanel:BindDisplayListPanel(binder)
     if data and displayItemUI then
       local displayModel = binder:createModel(WorldStageDisplayModel, data.cfgName, data.cfgId)
       binder:BindToText(displayItemUI.Text_Creation_Name, function()
-        do return displayModel.GetName end
-        return displayModel.GetName, displayModel
+        return displayModel:GetName()
       end)
       binder:BindToText(displayItemUI.Text_Creation_Creation, function()
-        do return displayModel.GetSubName end
-        return displayModel.GetSubName, displayModel
+        return displayModel:GetSubName()
       end)
       binder:BindToText(displayItemUI.Text_Creation_Desc, function()
-        do return displayModel.GetDescription end
-        return displayModel.GetDescription, displayModel
+        return displayModel:GetDescription()
       end)
       binder:BindToImage(displayItemUI.Image_Icon, function()
-        do return displayModel.GetDisplayIcon end
-        return displayModel.GetDisplayIcon, displayModel
+        return displayModel:GetDisplayIcon()
       end)
       binder:BindButtonClick(displayItemUI.Btn_Click, function()
         local desc = displayModel:GetDescription()
@@ -96,26 +92,21 @@ end
 function WorldStageEventOptionPanel:BindDisplayPanel(binder)
   local displayModel = binder:createModel(WorldStageDisplayModel, self.model.GetCfgName(), self.model.GetArgList()[1].cfgId)
   binder:BindToText(self.ui.Text_Special, function()
-    do return displayModel.GetSpecialDesc end
-    return displayModel.GetSpecialDesc, displayModel
+    return displayModel:GetSpecialDesc()
   end)
   binder:BindToText(self.ui.Text_Introduce, function()
-    do return displayModel.GetDescription end
-    return displayModel.GetDescription, displayModel
+    return displayModel:GetDescription()
   end, nil, nil, {
     lockParentNode = self.ui.KeyWordTips_Node
   })
   binder:BindToText(self.ui.Text_Enchantment, function()
-    do return displayModel.GetSubName end
-    return displayModel.GetSubName, displayModel
+    return displayModel:GetSubName()
   end)
   binder:BindToText(self.ui.Text_Title, function()
-    do return displayModel.GetName end
-    return displayModel.GetName, displayModel
+    return displayModel:GetName()
   end)
   binder:BindToImage(self.ui.Image_Icon, function()
-    do return displayModel.GetDisplayIcon end
-    return displayModel.GetDisplayIcon, displayModel
+    return displayModel:GetDisplayIcon()
   end)
   binder:BindTimer(0.02, 0, nil, function()
     StrUtils.SetPreferredHeight(self.ui.Text_Special)

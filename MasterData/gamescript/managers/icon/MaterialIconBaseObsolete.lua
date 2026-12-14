@@ -157,8 +157,7 @@ function MaterialIconBaseObsolete:BindReceived()
   end
   self.binder:BindToVisible(self.ui.Group_Get, function()
     if self.data.showReceivedFunc then
-      do return end
-      return self.data.showReceivedFunc, nil
+      return self.data.showReceivedFunc()
     end
   end)
 end
@@ -195,8 +194,7 @@ function MaterialIconBaseObsolete:BindLockStatus()
     return
   end
   self.binder:BindToVisible(self.ui.Image_Sub_Lock, function()
-    do return self.data.iconItemModel.GetItemLocked, self.data.iconItemModel end
-    return self.data.iconItemModel.GetItemLocked, self.data.iconItemModel, self.data.uid
+    return self.data.iconItemModel:GetItemLocked(self.data.uid)
   end)
 end
 
@@ -213,8 +211,7 @@ function MaterialIconBaseObsolete:BindTagNew()
     end
   end, function()
     if self.redFunc then
-      do return end
-      return self.redFunc, nil, nil
+      return self.redFunc()
     end
     if self.showRedDot == false then
       return false
@@ -248,8 +245,7 @@ function MaterialIconBaseObsolete:BindTagRedDot()
     self:UpdateTagRedDot(isRed)
   end, function()
     if self.data.showRedFunc then
-      do return end
-      return self.data.showRedFunc, nil
+      return self.data.showRedFunc()
     end
     return false
   end)
@@ -289,8 +285,7 @@ function MaterialIconBaseObsolete:BindAdvancedSelected()
     if not self.data.selectNumFunc then
       return ""
     end
-    do return end
-    return self.data.selectNumFunc, nil
+    return self.data.selectNumFunc()
   end)
   self.binder:BindToVisible(self.ui.Text_Article_Count, function()
     local hasChosen = self.data.selectedFunc and self.data.selectedFunc(self.data.tid, self.data.uid)
@@ -382,8 +377,7 @@ function MaterialIconBaseObsolete:BindArticleNumber()
       if level < 0 then
         level = 0
       end
-      do return string.format, "+%s" end
-      return string.format, "+%s", level
+      return string.format("+%s", level)
     end
     local num = self.data.iconItemModel and self.data.iconItemModel:GetItemNumByTid(self.data.tid) or 0
     if self.data.articleNumberShowFunc then
@@ -459,8 +453,7 @@ function MaterialIconBaseObsolete:BindWeaponRefineStarts()
     if uid and 0 ~= uid then
       return self.data.iconItemModel and self.data.iconItemModel:GetWeaponRefineLevelByUid(self.data.uid) or 0
     end
-    do return ItemDataUtils.GetItemDefaultLevel end
-    return ItemDataUtils.GetItemDefaultLevel, self.data.tid, self.data.uid
+    return ItemDataUtils.GetItemDefaultLevel(self.data.tid)
   end)
 end
 

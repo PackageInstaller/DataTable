@@ -40,8 +40,7 @@ function BattleSfxManager:GetSfxPath(sfxId, casterRoleUid)
   local sfxConfig = bg.DT.BattleSfxConfig[sfxId]
   local sfxPath = sfxConfig.FileName
   if casterRoleUid then
-    do return bg.battleDataCenter.ReplaceSfxPath, bg.battleDataCenter, sfxPath end
-    return bg.battleDataCenter.ReplaceSfxPath, bg.battleDataCenter, sfxPath, casterRoleUid
+    return bg.battleDataCenter:ReplaceSfxPath(sfxPath, casterRoleUid)
   end
   return sfxPath
 end

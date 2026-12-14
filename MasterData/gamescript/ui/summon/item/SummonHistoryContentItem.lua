@@ -11,13 +11,11 @@ end
 
 function SummonHistoryContentItem:OnBind(binder)
   binder:BindToText(self.ui.Text_Time, function()
-    do return LT.Text end
-    return LT.Text, self.summonTime
+    return LT.Text(self.summonTime)
   end)
   binder:BindToText(self.ui.Text_Name, function()
     local config = ItemDataUtils.GetItemConfig(self.itemTid)
-    do return LT.Text end
-    return LT.Text, config.Name
+    return LT.Text(config.Name)
   end)
   binder:BindToTextColorOld(self.ui.Text_Name, function()
     local config = ItemDataUtils.GetItemConfig(self.itemTid)
@@ -31,12 +29,10 @@ function SummonHistoryContentItem:OnBind(binder)
     return nil
   end)
   binder:BindToText(self.ui.Text_Role, function()
-    do return LT.Text end
-    return LT.Text, self.poolType
+    return LT.Text(self.poolType)
   end)
   binder:BindToText(self.ui.Text_Type, function()
-    do return LT.Text end
-    return LT.Text, self.itemType
+    return LT.Text(self.itemType)
   end)
 end
 

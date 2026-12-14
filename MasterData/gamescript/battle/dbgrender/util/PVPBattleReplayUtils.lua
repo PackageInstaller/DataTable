@@ -95,8 +95,7 @@ function PVPBattleReplayUtils.GetShareContentFromCurBattle()
       break
     end
   end
-  do return PVPBattleReplayUtils.GetShareContent end
-  return PVPBattleReplayUtils.GetShareContent, recordData, pairs(recordData.statsData)
+  return PVPBattleReplayUtils.GetShareContent(recordData)
 end
 
 function PVPBattleReplayUtils.GetPlayCode(battleType, battleUuid, playerUid)
@@ -189,8 +188,7 @@ function PVPBattleReplayUtils.GetReplayInfoFromCode(shareCode)
     return
   end
   local _, replayInfo = xpcall(function()
-    do return PVPBattleReplayUtils.ParsePlayCode end
-    return PVPBattleReplayUtils.ParsePlayCode, matchedStr
+    return PVPBattleReplayUtils.ParsePlayCode(matchedStr)
   end, function(err)
     Logger.Warn("解析对战回放码失败: %s", err)
   end)

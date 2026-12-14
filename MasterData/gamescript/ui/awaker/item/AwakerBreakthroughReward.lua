@@ -14,8 +14,7 @@ function AwakerBreakthroughReward:OnBind(binder)
   end)
   binder:BindToImage(self.ui.Icon_Common, function()
     if self.itemInfo ~= nil then
-      do return ItemDataUtils.GetItemIcon end
-      return ItemDataUtils.GetItemIcon, self.itemInfo.id
+      return ItemDataUtils.GetItemIcon(self.itemInfo.id)
     else
       return ""
     end
@@ -23,8 +22,7 @@ function AwakerBreakthroughReward:OnBind(binder)
   binder:BindToImage(self.ui.Image_Quality, function()
     if self.itemInfo ~= nil then
       local config = DT.Item[self.itemInfo.id]
-      do return ItemDataUtils.GetCommonItemBottomQualityFrame, config end
-      return ItemDataUtils.GetCommonItemBottomQualityFrame, config, self.ui.Image_Bg_Black
+      return ItemDataUtils.GetCommonItemBottomQualityFrame(config, self.ui.Image_Bg_Black)
     else
       return ""
     end

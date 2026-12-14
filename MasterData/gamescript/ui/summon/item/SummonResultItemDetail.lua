@@ -337,8 +337,7 @@ end
 
 function SummonResultItemDetail:_GetTextLineCnt()
   local height = self.txtTmpComp.preferredHeight + CONTENT_ORI_HEIGHT
-  do return math.floor end
-  return math.floor, height // SUBTITLES_PER_LINE_HEIGHT
+  return math.floor(height // SUBTITLES_PER_LINE_HEIGHT)
 end
 
 function SummonResultItemDetail:_RecycleAwaiters()

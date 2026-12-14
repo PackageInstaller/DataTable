@@ -55,8 +55,7 @@ function CopySettleBaseView:_InitTeamDataListView()
     end
     return #self.model:Get_teamDataShowGroup()
   end, function(view, index)
-    do return self._TeamDataCellAtIndex, self, view end
-    return self._TeamDataCellAtIndex, self, view, index
+    return self:_TeamDataCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -131,8 +130,7 @@ function CopySettleBaseView:_CanShowBattleStatisticsBtn()
   if 1 ~= (stageCfg.DataStatistics or 1) then
     return false
   end
-  do return self._HasBattleStatisticsData end
-  return self._HasBattleStatisticsData, self
+  return self:_HasBattleStatisticsData()
 end
 
 function CopySettleBaseView:_RefreshCopyStatisticsBtn()
@@ -171,8 +169,7 @@ function CopySettleBaseView:_InitRelicListView()
     end
     return #self.model:Get_relicDatas()
   end, function(view, index)
-    do return self._RelicCellAtIndex, self, view end
-    return self._RelicCellAtIndex, self, view, index
+    return self:_RelicCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -428,8 +425,7 @@ end
 
 function CopySettleBaseView:GetRelicRowNum()
   local relicDatas = self.model:Get_relicDatas()
-  do return math.ceil end
-  return math.ceil, #relicDatas / RELIC_NUM_PER_ROW, RELIC_NUM_PER_ROW
+  return math.ceil(#relicDatas / RELIC_NUM_PER_ROW)
 end
 
 function CopySettleBaseView:GetTeamDataShowVal(stageDataId)
@@ -463,8 +459,7 @@ function CopySettleBaseView:GetShowVal_respawnedNum()
   end
   local cost = AbyssDataUtils.GetStageRespawnCostByStageTid(stageTid)
   if cost > 1 then
-    do return math.floor end
-    return math.floor, respawnedNum / cost
+    return math.floor(respawnedNum / cost)
   end
   return respawnedNum
 end

@@ -67,10 +67,10 @@ local Text_LanguageConfig = readonly({
     Text = "規則說明"
   },
   LanguageConfig_AbyssChallengeTipsV2_CN = {
-    Text = "<Title:「融災禁區」>\n·融災禁區是一個難度較高的玩法系統。守密人需要靈活搭配多個挑戰隊伍，盡可能地獲取更多的特訓值，從而獲得更多的獎勵。\n\n<Title:「禁區基礎規則」>\n·融災禁區共分為 5 個波次，每個波次中包含難度等級不同的關卡。\n·通關關卡後，可以獲得對應數量的特訓值，具體可在關卡詳情界面中查看。\n·當特訓值達到指定要求後，除了可以領取「銀芯」和「黑色貢物」外，還可以獲得珍稀物資「原初靈核」「精粹原初靈核」！它是產自彌薩格地底黑池的神秘靈核，能幫助喚醒體提升等級上限，最多提升至 90 級！\n·「融災禁區」會週期性更新關卡內容和獎勵，一般情況下，每 14 天更新一次。當期時間結束後，上一期仍在進行中的挑戰將立即結束，未領取的獎勵將無法獲取，守密人記得及時完成和領取喔~\n\n<Title:「禁區特殊規則」>\n·在融災禁區中有其獨特的限制法則：同一喚醒體和鑰令、同名命輪無法重複上場，守密人可以根據初始造物、怪物和推薦等級，靈活選擇本次挑戰的隊伍。\n·完成挑戰後，若守密人發現有更好的搭配方案，可以使用「重置」功能將對應關卡的挑戰隊伍進行重置，重置後喚醒體、鑰令和命輪都可以重新上場，但通過該關卡獲得的特訓值也會扣除（不影響獎勵狀態）。\n·在「融災禁區」中可以使用 1 次助戰，助戰喚醒體與命輪不會受到限制法則的影響；重置帶有助戰喚醒體的挑戰隊伍時，也會返回 1 次助戰次數。\n·挑戰過程中可使用「應急靈知體」協助通關，每次使用需要花費 3 個「應急靈知體」。使用後完成的挑戰與特訓值將被特殊標記，可正常領取特訓獎勵，但不計入排行榜。\n\n<Title:「額外挑戰」>\n·通關任一關卡後，即可解鎖該關卡的「額外挑戰」，迎接更高難度的考驗。\n·額外挑戰需要單獨編成挑戰隊伍，且同樣受到限制法則影響：同一喚醒體和鑰令、同名命輪無法重複上場，助戰次數與普通挑戰共享（全玩法共 1 次）。\n·通關額外挑戰可獲得 5 點特訓值，計入本期特訓值總額，助力領取更多獎勵、提升排行榜名次。\n·可使用「重置」功能單獨重置額外挑戰隊伍或普通挑戰隊伍。\n·若在額外通關後重置普通挑戰隊伍，額外挑戰隊伍將轉為新的普通挑戰隊伍，額外挑戰進度清空，並扣除額外通關特訓值。\n\n<Title:「排行榜」>\n·現在可以查看本期和上期的特訓值排行榜，以及其他守密人在融災禁區中的通關信息，為守密人提供參考情報。\n·排行榜會展示達到本期最高特訓值時的特訓值與通關信息，重置不會影響排名，也不會影響通關編隊信息展示。\n·請注意，使用「應急靈知體」通關挑戰獲得的特訓值將被特殊標記且不會計入排行榜。"
+    Text = "<Title:「融災禁區」>\n·融災禁區是一個難度較高的玩法系統。守密人需要靈活搭配多個挑戰隊伍，盡可能地獲取更多的特訓值，從而獲得更多的獎勵。\n\n<Title:「禁區基礎規則」>\n·融災禁區共分為 5 個波次，每個波次中包含難度等級不同的關卡。\n·通關關卡後，可以獲得對應數量的特訓值，具體可在關卡詳情界面中查看。\n·當特訓值達到指定要求後，除了可以領取「銀芯」和「黑色貢物」外，還可以獲得珍稀物資「靈核碎片」「原初靈核」「精粹靈核碎片」！它是產自彌薩格地底黑池的神秘靈核，能幫助喚醒體提升等級上限，最多提升至 90 級！\n·「融災禁區」會週期性更新關卡內容和獎勵，一般情況下，每 14 天更新一次。當期時間結束後，上一期仍在進行中的挑戰將立即結束，未領取的獎勵將無法獲取，守密人記得及時完成和領取喔~\n\n<Title:「禁區特殊規則」>\n·在融災禁區中有其獨特的限制法則：同一喚醒體和鑰令、同名命輪無法重複上場，守密人可以根據初始造物、怪物和推薦等級，靈活選擇本次挑戰的隊伍。\n·完成挑戰後，若守密人發現有更好的搭配方案，可以使用「重置」功能將對應關卡的挑戰隊伍進行重置，重置後喚醒體、鑰令和命輪都可以重新上場，但通過該關卡獲得的特訓值也會扣除（不影響獎勵狀態）。\n·在「融災禁區」中可以使用 1 次助戰，助戰喚醒體與命輪不會受到限制法則的影響；重置帶有助戰喚醒體的挑戰隊伍時，也會返回 1 次助戰次數。\n·挑戰過程中可使用「應急靈知體」協助通關，每次使用需要花費 3 個「應急靈知體」。使用後完成的挑戰與特訓值將被特殊標記，可正常領取特訓獎勵，但不計入排行榜。\n\n<Title:「額外挑戰」>\n·通關任一關卡後，即可解鎖該關卡的「額外挑戰」，迎接更高難度的考驗。\n·額外挑戰需要單獨編成挑戰隊伍，且同樣受到限制法則影響：同一喚醒體和鑰令、同名命輪無法重複上場，助戰次數與普通挑戰共享（全玩法共 1 次）。\n·通關額外挑戰可獲得 5 點特訓值，計入本期特訓值總額，助力領取更多獎勵、提升排行榜名次。\n·可使用「重置」功能單獨重置額外挑戰隊伍或普通挑戰隊伍。\n·若在額外通關後重置普通挑戰隊伍，額外挑戰隊伍將轉為新的普通挑戰隊伍，額外挑戰進度清空，並扣除額外通關特訓值。\n\n<Title:「排行榜」>\n·現在可以查看本期和上期的特訓值排行榜，以及其他守密人在融災禁區中的通關資訊，為守密人提供參考情報。\n·排行榜會展示達到本期最高特訓值時的特訓值與通關資訊，重置不會影響排名，也不會影響通關編隊信息展示。\n·請注意，使用「應急靈知體」通關挑戰獲得的特訓值將被特殊標記且不會計入排行榜。"
   },
   LanguageConfig_AbyssChallengeTips_CN = {
-    Text = "<Title:「融災禁區」>\n·融災禁區是一個難度較高的玩法系統。守密人需要靈活搭配多個挑戰隊伍，盡可能地獲取更多的特訓值，從而獲得更多的獎勵。\n\n<Title:「禁區基礎規則」>\n·融災禁區共分為 5 個波次，每個波次中包含難度等級不同的關卡。\n·通關關卡後，可以獲得對應數量的特訓值，具體可在關卡詳情界面中查看。\n·當特訓值達到指定要求後，除了可以領取「銀芯」和「黑色貢物」外，還可以獲得珍稀物資「原初靈核」「精粹原初靈核」！它是產自彌薩格地底黑池的神秘靈核，能幫助喚醒體提升等級上限，最多提升至 90 級！\n·「融災禁區」會週期性更新關卡內容和獎勵，一般情況下，每 14 天更新一次。當期時間結束後，未領取的獎勵將無法獲取，守密人記得及時完成和領取喔~\n\n<Title:「禁區特殊規則」>\n·在融災禁區中有其獨特的限制法則：同一喚醒體和鑰令、同名命輪無法重複上場，守密人可以根據初始造物、怪物和推薦等級，靈活選擇本次挑戰的隊伍。\n·完成挑戰後，若守密人發現有更好的搭配方案，可以使用「重置」功能將對應關卡的挑戰隊伍進行重置，重置後喚醒體、鑰令和命輪都可以重新上場，但通過該關卡獲得的特訓值也會扣除（不影響獎勵狀態）。\n·在「融災禁區」中可以使用 1 次助戰，助戰喚醒體與命輪不會受到限制法則的影響；重置帶有助戰喚醒體的挑戰隊伍時，也會返回 1 次助戰次數。\n\n<Title:「額外挑戰」>\n·通關任一關卡後，即可解鎖該關卡的「額外挑戰」，迎接更高難度的考驗。\n·額外挑戰需要單獨編成挑戰隊伍，且同樣受到限制法則影響：同一喚醒體和鑰令、同名命輪無法重複上場，助戰次數與普通挑戰共享（全玩法共 1 次）。\n·通關額外挑戰可獲得 5 點特訓值，計入本期特訓值總額，助力領取更多獎勵、提升排行榜名次。\n·可使用「重置」功能單獨重置額外挑戰隊伍或普通挑戰隊伍。\n·若在額外通關後重置普通挑戰隊伍，額外挑戰隊伍將轉為新的普通挑戰隊伍，額外挑戰進度清空，並扣除額外通關特訓值。\n\n<Title:「排行榜」>\n·現在可以查看本期和上期的特訓值排行榜，以及其他守密人在融災禁區中的通關信息，為守密人提供參考情報。\n·排行榜會展示達到本期最高特訓值時的特訓值與通關信息，重置不會影響排名，也不會影響通關編隊信息展示。"
+    Text = "<Title:「融災禁區」>\n·融災禁區是一個難度較高的玩法系統。守密人需要靈活搭配多個挑戰隊伍，盡可能地獲取更多的特訓值，從而獲得更多的獎勵。\n\n<Title:「禁區基礎規則」>\n·融災禁區共分為 5 個波次，每個波次中包含難度等級不同的關卡。\n·通關關卡後，可以獲得對應數量的特訓值，具體可在關卡詳情界面中查看。\n·當特訓值達到指定要求後，除了可以領取「銀芯」和「黑色貢物」外，還可以獲得珍稀物資「原初靈核」「精粹原初靈核」！它是產自彌薩格地底黑池的神秘靈核，能幫助喚醒體提升等級上限，最多提升至 90 級！\n·「融災禁區」會週期性更新關卡內容和獎勵，一般情況下，每 14 天更新一次。當期時間結束後，未領取的獎勵將無法獲取，守密人記得及時完成和領取喔~\n\n<Title:「禁區特殊規則」>\n·在融災禁區中有其獨特的限制法則：同一喚醒體和鑰令、同名命輪無法重複上場，守密人可以根據初始造物、怪物和推薦等級，靈活選擇本次挑戰的隊伍。\n·完成挑戰後，若守密人發現有更好的搭配方案，可以使用「重置」功能將對應關卡的挑戰隊伍進行重置，重置後喚醒體、鑰令和命輪都可以重新上場，但通過該關卡獲得的特訓值也會扣除（不影響獎勵狀態）。\n·在「融災禁區」中可以使用 1 次助戰，助戰喚醒體與命輪不會受到限制法則的影響；重置帶有助戰喚醒體的挑戰隊伍時，也會返回 1 次助戰次數。\n\n<Title:「額外挑戰」>\n·通關任一關卡後，即可解鎖該關卡的「額外挑戰」，迎接更高難度的考驗。\n·額外挑戰需要單獨編成挑戰隊伍，且同樣受到限制法則影響：同一喚醒體和鑰令、同名命輪無法重複上場，助戰次數與普通挑戰共享（全玩法共 1 次）。\n·通關額外挑戰可獲得 5 點特訓值，計入本期特訓值總額，助力領取更多獎勵、提升排行榜名次。\n·可使用「重置」功能單獨重置額外挑戰隊伍或普通挑戰隊伍。\n·若在額外通關後重置普通挑戰隊伍，額外挑戰隊伍將轉為新的普通挑戰隊伍，額外挑戰進度清空，並扣除額外通關特訓值。\n\n<Title:「排行榜」>\n·現在可以查看本期和上期的特訓值排行榜，以及其他守密人在融災禁區中的通關資訊，為守密人提供參考情報。\n·排行榜會展示達到本期最高特訓值時的特訓值與通關資訊，重置不會影響排名，也不會影響通關編隊信息展示。"
   },
   LanguageConfig_AbyssChallengeTitle_CN = {
     Text = "融災禁區"
@@ -183,7 +183,7 @@ local Text_LanguageConfig = readonly({
     Text = "當前密契已鎖定"
   },
   LanguageConfig_AlchemyDecomposeTrinketRuleContent_CN = {
-    Text = "1、守密人可以在此進行密契分解，分解後將不可恢復，請守密人謹慎選擇。\n2、若本次選擇要分解的命輪中包含已強化的密契，分解時需要守密人完成答題才可分解。\n3、當前在任意「編隊」或「密契方案」或「助戰喚醒體」中使用的密契，不可分解。"
+    Text = "1、守密人可以在此進行密契分解，分解後將不可恢復，請守密人謹慎選擇。\n2、若本次選擇要分解的命輪中包含已強化的命輪，分解時需要守密人完成答題才可分解。\n3、當前在任意「編隊」或「密契方案」或「助戰喚醒體」中使用的密契，不可分解。"
   },
   LanguageConfig_AlchemyDecomposeWeaponConfirmTIps_CN = {
     Text = "本次分解物資包含<Blue:SSR級命輪或已疊位的命輪>，物資價值較高，確認分解請在輸入框中輸入<Blue:正確答案>，點擊確定後將進行分解。"
@@ -237,7 +237,7 @@ local Text_LanguageConfig = readonly({
     Text = "命輪疊位等級"
   },
   LanguageConfig_AssistanceSystemIntroduction_CN = {
-    Text = "·守密人可以選擇1名喚醒體進行助戰、其他已互相關注的守密人可以在融蝕之墟、禁忌纂錄和幻夢深潛中使用你的助戰喚醒體出戰。\n·每次當其他守密人使用你的助戰喚醒體調查成功後、你可以獲得「薔薇金券」×1000的獎勵、每日最多可獲得20次獎勵。\n·當薔薇金券獎勵累計到50次時、守密人需先領取獎勵後才可繼續獲得助戰獎勵。"
+    Text = "·守密人可以選擇1名喚醒體進行助戰，其他已互相關注的守密人可以在融蝕之墟、禁忌纂錄和幻夢深潛中使用你的助戰喚醒體出戰。\n·每次當其他守密人使用你的助戰喚醒體調查成功後，你可以獲得「薔薇金券」×1000的獎勵，每日最多可獲得20次獎勵。\n·當薔薇金券獎勵累計到50次時，守密人需先領取獎勵後才可繼續獲得助戰獎勵。"
   },
   LanguageConfig_AssistanceSystemTitle_CN = {
     Text = "助戰規則"
@@ -248,7 +248,7 @@ local Text_LanguageConfig = readonly({
     Text = "自動戰鬥"
   },
   LanguageConfig_AutoFightForbid_CN = {
-    Text = "本場戰鬥不支援自動戰鬥、請用自己的策略通關吧"
+    Text = "本場戰鬥不支援自動戰鬥，請用自己的策略通關吧"
   },
   LanguageConfig_AutocConversion_Title_CN = {
     Text = "選擇要置換千面印章的材料"
@@ -260,7 +260,7 @@ local Text_LanguageConfig = readonly({
     Text = "助戰規則"
   },
   LanguageConfig_AwakerAssistRule_CN = {
-    Text = "·在進行融蝕之墟、禁忌纂錄、幻夢深潛、超驗存在等玩法時，可以選擇使用1名已互相關注守密人的助戰喚醒體進行出戰。\n·助戰喚醒體需滿足當前編隊的界域限制，不符合條件的助戰喚醒體無法上場，守密人可以返回調整編隊後再進行上場。\n·部分活動可能會有額外的特殊助戰規則，請查看該活動的「活動說明」進行詳細了解。"
+    Text = "·在進行腐蝕之墟、禁忌纂錄、幻夢深潛、超越存在等玩法時，可以選擇使用1名已互相關注的守密人的助戰喚醒體進行出戰。\n·助戰喚醒體需滿足當前編隊的界域限制，不符合條件的助戰喚醒體無法上場，守密人可以返回調整編隊後再進行上場。\n·部分活動可能會有額外的特殊助戰規則，請查看該活動的「活動說明」進行詳細了解。"
   },
   LanguageConfig_AwakerChipChestPreviewTitle_CN = {
     Text = "喚醒體殘片預覽"
@@ -456,7 +456,7 @@ local Text_LanguageConfig = readonly({
     Text = "\n\n<Title:【特殊課題】>\n·本期課題週期為{s1} - {s2}（GMT+8），完成任務獲取雙倍課題經驗，助力課題等級快速提升。"
   },
   LanguageConfig_BPRuleTxt_CN = {
-    Text = "<Title:【課題類別】>\n·每期課題中，基礎課題預設解鎖獲取，守密人還可透過解鎖高階課題，獲取更豐厚的獎勵。\n·通常每期課題會持續 28 天，有時候彌薩格會開啟持續時間更短的特殊課題，特殊課題期間獲取到的課題經驗都會翻倍，助力守密人更快完成當期課題！\n \n·持續 28 天的課題：\n  ·解鎖「高階課題」需要「源液」×680，可立即獲得 「銀芯」×680。\n  ·解鎖「核心課題」需要「源液」×1280，可立即獲得「銀芯」×1460。\n  ·將「高級課題」升級為「核心課題」需要「源液」×780，可立即獲得「銀芯」×780。\n \n·特殊課題：\n  ·課題期間獲得的「課題經驗」翻倍。\n  ·解鎖「高階課題」需要「源液」×680，可立即獲得 「銀芯」×680。\n  ·解鎖「核心課題」需要「源液」×980，可立即獲得「銀芯」×1070。\n  ·將「高級課題」升級為「核心課題」需要「源液」×390，可立即獲得「銀芯」×390。\n\n<Title:【核心課題特權】>\n·解鎖「核心課題」後，可以在本期課題持續期間獲得特權。\n·在「日常試訓」的「基礎活性離子」累積獎勵中獲得的「現實起點」、「無垢之芯」、「經驗」、「銀芯」提升至 3 倍。購買「核心課題」後會補發本期已領取的「基礎活性離子」累積獎勵的額外倍率部分。\n·可以在戰鬥中使用「時序逆行」返回經歷過的回合。\n·可以在「相位對弈」中限時解鎖所有卡牌。\n\n<Title:【課題等級】>\n·守密人可透過完成密境課室的日常試訓和週常試訓來獲取課題經驗，提高課題等級，獲取豐厚獎勵。\n·「日常試訓」將在9點刷新，「週常試訓」將在每週一9點(UTC+8)刷新。\n·課題等級達到50級後，每提升1級，可獲得1份額外獎勵。"
+    Text = "<Title:【課題類別】>\n·每期課題中，基礎課題預設解鎖獲得，守密人還可透過解鎖高階課題，獲得更豐厚的獎勵。\n·通常每期課題會持續 28 天，有時候彌薩格會開啟持續時間更短的特殊課題，特殊課題期間獲得的課題經驗都會翻倍，助力守密人更快完成當期課題！\n \n·持續 28 天的課題：\n  ·解鎖「高階課題」需要「源液」×680，可立即獲得「銀芯」×680。\n  ·解鎖「核心課題」需要「源液」×1280，可立即獲得「銀芯」×1460。\n  ·將「高階課題」升級為「核心課題」需要「源液」×780，可立即獲得「銀芯」×780。\n \n·特殊課題：\n  ·課題期間獲得的「課題經驗」翻倍。\n  ·解鎖「高階課題」需要「源液」×680，可立即獲得「銀芯」×680。\n  ·解鎖「核心課題」需要「源液」×980，可立即獲得「銀芯」×1070。\n  ·將「高階課題」升級為「核心課題」需要「源液」×390，可立即獲得「銀芯」×390。\n\n<Title:【核心課題特權】>\n·解鎖「核心課題」後，可以在本期課題持續期間獲得特權。\n·在「日常試訓」的「基礎活性離子」累積獎勵中獲得的「現實起點」、「無垢之芯」、「經驗」、「銀芯」提升至 3 倍。購買「核心課題」後會補發本期已領取的「基礎活性離子」累積獎勵的額外倍率部分。\n·可以在戰鬥中不限次使用「時序逆行」返回經歷過的回合。\n·可以在「相位對弈」中限時解鎖所有卡牌。\n\n<Title:【課題等級】>\n·守密人可透過完成密境課室的日常試訓和週常試訓來獲得課題經驗，提高課題等級，獲得豐厚獎勵。\n·「日常試訓」將在9點刷新，「週常試訓」將在每週一9點(UTC+8)刷新。\n·課題等級達到50級後，每提升1級，可獲得1份額外獎勵。"
   },
   LanguageConfig_BPSingleChooseTitle_CN = {
     Text = "請選擇獲得的獎勵"
@@ -479,6 +479,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BacktrackCannotSkipTips_CN = {
     Text = "正在調查中，無法進行跳轉。"
+  },
+  LanguageConfig_BacktrackDailyFreeTimesTips_CN = {
+    Text = "每日免費次數 {s1}/{s2}"
+  },
+  LanguageConfig_BacktrackMoreTimesBtn_CN = {
+    Text = "更多次數"
   },
   LanguageConfig_BacktrackRedirectHint_CN = {
     Text = "前往解鎖"
@@ -789,6 +795,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_BonusRuleContent_DoresainActivity_CN = {
     Text = "1、守密人擁有特定喚醒體或命輪（不要求上陣）可以使「噬靈之饗」關卡任務報酬中的「腐壞手骨」獲得額外的掉落加成，具體加成如下：\n·喚醒體「杜勒賽因」：啟靈0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命輪「安息之吻」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命輪「珍饈」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同喚醒體或命輪的「活動加成」以疊加的方式結算。"
   },
+  LanguageConfig_BonusRuleContent_GenesisOgierActivity_CN = {
+    Text = "1、守密人擁有特定喚醒體或命輪（不要求上陣）可以使「追尋聖杯之旅」關卡任務報酬中的「舊日勛徽」獲得額外的掉落加成，具體加成如下：\n·喚醒體「負誓·奧吉爾」：啟靈0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命輪「向陽而生」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命輪「往日如影隨形」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同喚醒體或命輪的「活動加成」以疊加的方式結算。"
+  },
   LanguageConfig_BonusRuleContent_GenesisTinctActivity_CN = {
     Text = "1、守密人擁有特定喚醒體或命輪（不要求上陣）可以使「臨時文本」關卡任務報酬中的「臨時文本」、「臨時文本」、「臨時文本」獲得額外的掉落加成，具體加成如下：\n·喚醒體「暮星·汀克特」：啟靈0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命輪「臨時文本」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命輪「臨時文本」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同喚醒體或命輪的「活動加成」以疊加的方式結算。"
   },
@@ -811,7 +820,7 @@ local Text_LanguageConfig = readonly({
     Text = "1、守密人擁有特定喚醒體或命輪（不要求上陣）可以使「神國誕臨」關卡任務報酬中的「祀者之淚」、「祀者之血」、「祀者之髓」獲得額外的掉落加成（包括重現），具體加成如下：\n·喚醒體「彌利亞姆」：啟靈0/1/2/3及以上，加成20%/30%/40%/50%\n·SSR命輪「虔誠的偉力」：疊位0/1/2/3及以上，加成20%/30%/40%/50%\n·SR命輪「深海的呼喚」：疊位0/1/2/3及以上，加成20%/30%/40%/50%\n2、不同喚醒體或命輪的「祀物加成」以疊加的方式結算。"
   },
   LanguageConfig_BonusRuleContent_MoskActivity_CN = {
-    Text = "1、守密人擁有特定喚醒體或命輪（不要求上陣）可以使「莫絲與海」關卡任務報酬中的「海螺一號」、「海螺二號」、「海螺三號」獲得額外的掉落加成、具體加成如下：\n·喚醒體「莫絲」：啟靈0/1/2/3及以上、加成20%/30%/40%/50%。\n·SSR命輪「渺遠的伊甸園」：疊位0/1/2/3及以上、加成20%/30%/40%/50%。\n·SR命輪「被囚禁的瘋狂」：疊位0/1/2/3及以上、加成20%/30%/40%/50%。\n2、不同喚醒體或命輪的「活動加成」以疊加的方式結算。"
+    Text = "1、守密人擁有特定喚醒體或命輪（不要求上陣）可以使「莫絲與海」關卡任務報酬中的「海螺一號」、「海螺二號」、「海螺三號」獲得額外的掉落加成，具體加成如下：\n·喚醒體「莫絲」：啟靈0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命輪「渺遠的伊甸園」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命輪「被囚禁的瘋狂」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同喚醒體或命輪的「活動加成」以疊加的方式結算。"
   },
   LanguageConfig_BonusRuleContent_MouchetteActivity_CN = {
     Text = "1、守密人擁有特定喚醒體或命輪（不要求上陣）可以使「迷失的自我」關卡任務報酬中的「迷霧之視」、「迷霧之夢」、「迷霧之源」獲得額外的掉落加成，具體加成如下：\n·喚醒體「茉夏」：啟靈0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命輪「狂戮至世界盡頭」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命輪「理智明燈」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同喚醒體或命輪的「活動加成」以疊加的方式結算。"
@@ -866,6 +875,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BonusRuleContent_TuluActivity_CN = {
     Text = "1、守密人擁有特定喚醒體或命輪（不要求上陣）可以使「深海凝視」關卡任務報酬中的「憊倦緒思」、「悲愁緒思」、「歡悅緒思」獲得額外的掉落加成（包括重現），具體加成如下：\n·喚醒體「圖魯」：啟靈0/1/2/3及以上，加成20%/30%/40%/50%\n·SSR命輪「神王的頌歌」：疊位0/1/2/3及以上，加成20%/30%/40%/50%\n·SR命輪「青石王座」：疊位0/1/2/3及以上，加成20%/30%/40%/50%\n2、不同喚醒體或命輪的「緒思加成」以疊加的方式結算。"
+  },
+  LanguageConfig_BonusRuleContent_TuluGodkingActivity_CN = {
+    Text = "1、守密人擁有特定喚醒體或命輪（不要求上陣）可以使「臨時文本」關卡任務報酬中的「臨時文本」獲得額外的掉落加成，具體加成如下：\n·喚醒體「神王·圖魯」：啟靈0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命輪「臨時文本」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命輪「臨時文本」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同喚醒體或命輪的「活動加成」以疊加的方式結算。"
+  },
+  LanguageConfig_BonusRuleContent_VivianActivity_CN = {
+    Text = "1、守密人擁有特定喚醒體或命輪（不要求上陣）可以使「月黑風高殺人夜」關卡任務報酬中的「黑蟾蜍王指示物」、「白蟾蜍王指示物」、「蟾蜍美人指示物」獲得額外的掉落加成，具體加成如下：\n·喚醒體「薇薇安」：啟靈0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命輪「先知的難題」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命輪「她和她的樹洞」：疊位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同喚醒體或命輪的「活動加成」以疊加的方式結算。"
   },
   LanguageConfig_BonusRuleContent_WandaActivity_CN = {
     Text = "1、守密人擁有特定喚醒體或命輪（不要求上陣）可以使「燃燒的群宴」關卡任務報酬中的「原生脛骨」、「圓葉菊石」、「螺旋遺跡」獲得額外的掉落加成（包括重現），具體加成如下：\n·喚醒體「旺達」：啟靈0/1/2/3及以上，加成20%/30%/40%/50%\n·SSR命輪「女王的戒律」：疊位0/1/2/3及以上，加成20%/30%/40%/50%\n·SR命輪「伊薩拉烏的目光」：疊位0/1/2/3及以上，加成20%/30%/40%/50%\n2、不同喚醒體或命輪的「奇珍加成」以疊加的方式結算。"
@@ -1087,6 +1102,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_Card_Select_Discard_Tips2_CN = {
     Text = "選擇 2 張牌丟棄"
   },
+  LanguageConfig_Card_Select_Exhaust_CN = {
+    Text = "請選擇卡牌作為原料，投入坩堝"
+  },
   LanguageConfig_Card_Select_Get_Tips1_CN = {
     Text = "選擇 1 張牌加入手中"
   },
@@ -1116,6 +1134,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Card_Select_Get_Tips3_CN = {
     Text = "選擇 3 張牌加入手中"
+  },
+  LanguageConfig_Card_Select_Get_TipsMingWen_CN = {
+    Text = "選擇 1 張「銘文法則」置入手中，並為其賦予「保留」，使其消耗變為 0。"
   },
   LanguageConfig_Card_Select_Get_Tips_Caroboo_CN = {
     Text = "金幣還是巧克力？考驗你的眼力的時候到了~"
@@ -1163,10 +1184,13 @@ local Text_LanguageConfig = readonly({
     Text = "選擇 1 張牌加入手中，其餘卡牌置入棄牌堆。"
   },
   LanguageConfig_Card_Select_Get_Tipslaxiang_CN = {
-    Text = "選擇 1 張手牌，使其算力消耗變為 0，"
+    Text = "選擇 1 張手牌，使其算力消耗變為 0。"
   },
   LanguageConfig_Card_Select_Get_Tipslengcai_CN = {
     Text = "選擇 1 個驚世的造物。"
+  },
+  LanguageConfig_Card_Select_Get_Tipslianyao_CN = {
+    Text = "選擇 1 種材料置入「魔藥坩堝」。"
   },
   LanguageConfig_Card_Select_Get_Tipspikeman1_CN = {
     Text = "選擇 1 張卡牌置入手中，併為其賦予「消耗」和「保留」。"
@@ -1187,16 +1211,19 @@ local Text_LanguageConfig = readonly({
     Text = "選擇 1 個追憶效果並釋放。"
   },
   LanguageConfig_Card_Select_Get_Unit4BossBuff_CN = {
-    Text = "選擇獲得 1 枚「聖象賜福」"
+    Text = "選擇獲得 1 枚「聖像賜福」"
   },
   LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN = {
-    Text = "選擇 1 枚「聖象賜福」，將其反轉為「詛咒」"
+    Text = "選擇 1 枚「聖像賜福」，將其反轉為「詛咒」"
+  },
+  LanguageConfig_Card_Select_Get_Unit7Resonance_CN = {
+    Text = "消耗銘刻，選擇召集一個勢力。"
   },
   LanguageConfig_Card_Select_Get_tawil_CN = {
     Text = "選擇 3 張指令卡將其消耗"
   },
   LanguageConfig_Card_Select_Puppet_Tips_CN = {
-    Text = "選擇 1 張卡牌、將其強制打出。"
+    Text = "選擇 1 張卡牌，將其強制打出。"
   },
   LanguageConfig_Card_Select_Redraw_Tips3_CN = {
     Text = "最多丟棄 3 張並抽取等量卡牌"
@@ -1458,7 +1485,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_CommonItemTalent_CN = {Text = "共鳴"},
   LanguageConfig_CommonReceive_CN = {Text = "領取"},
   LanguageConfig_CommonTipsOwnedText_CN = {
-    Text = "當前擁有：{s1}"
+    Text = "已擁有：{s1}"
   },
   LanguageConfig_Common_Button_Confirm_CN = {Text = "確定"},
   LanguageConfig_CommonlyAssistCount_CN = {
@@ -1489,7 +1516,7 @@ local Text_LanguageConfig = readonly({
     Text = "正在進行密碼對戰-輪選模式…"
   },
   LanguageConfig_ConfessionEventRulesDesc_CN = {
-    Text = "<Title:規則說明>\n1、通關「調查行動」7-3·普通之後、全新特別調查內容「繁衍狂熱」開放！\n2、受神秘力量影響、喚醒體們陷入了「繁衍狂熱」狀態……請各位守密人小心！\n3、當喚醒體的同調率達到 10 級後可以解鎖該喚醒體的「繁衍狂熱事件」、消耗「現實起點」× 3 進行解鎖、完成後可以獲取「無垢之芯」× 1"
+    Text = "<Title:規則說明>\n1、通關「調查行動」7-3·普通之後，全新特別調查內容「繁衍狂熱」開放！\n2、受神秘力量影響，喚醒體們陷入了「繁衍狂熱」狀態……請各位守密人小心！\n3、當喚醒體的同調率達到 10 級後可以解鎖該喚醒體的「繁衍狂熱事件」，消耗「現實起點」× 3 進行解鎖，完成後可以獲取「無垢之芯」× 1"
   },
   LanguageConfig_ConfessionEventRulesTitle_CN = {
     Text = "規則說明"
@@ -1580,8 +1607,10 @@ local Text_LanguageConfig = readonly({
     Text = "當前效果"
   },
   LanguageConfig_CurrencyNotEnoughText_CN = {
-    Text = "所需「源液」不足、是否前往源液提煉？"
+    Text = "所需「源液」不足，是否前往源液提煉？"
   },
+  LanguageConfig_CurrencyUnitWan_CN = {Text = "萬"},
+  LanguageConfig_CurrencyUnitYi_CN = {Text = "億"},
   LanguageConfig_CurrentLevelFavorability_1_CN = {
     Text = "（當前：{s1}）"
   },
@@ -1714,10 +1743,10 @@ local Text_LanguageConfig = readonly({
     Text = "挑戰征程"
   },
   LanguageConfig_DailyChallengeInstructionsV2_CN = {
-    Text = "<Title:【幻夢深潛】>\n·初始造物、關卡造物會在每週一9點(UTC+8)時發生變化。\n·每次挑戰都會隨機進入一個挑戰場景。\n<Title:【深潛經驗】>\n·若「守密人等級」與關卡的推薦等級相近，則挑戰勝利即可完成深潛成就，獲得「深潛經驗」。\n   ·「挑戰征程」：當挑戰難度的「推薦等級」高於 「守密人等級」- 40 級 時，可獲得基礎深潛經驗。\n   ·「超越征程」：當挑戰難度的「推薦等級」高於 「守密人等級」- 20 級 時，可再額外獲得一份基礎深潛經驗。\n<Title:【深潛等級】>\n·當深潛經驗達到一定值時，深潛等級提升。每升一級都可以獲得豐富的獎勵。\n<Title:【賽季更新】>\n·一般情況下，賽季每 28 天重置。\n·調查結束會獲得調查評分，每賽季會記錄本賽季最高的調查評分用作當賽季排行，可重複調查以提高評分。當與其他守密人的調查評分相同時，將會視為同一名次。\n·賽季結束時會結算本賽季排名，並通過郵件發送本賽季排名獎勵。守密人可以通過點擊「排行榜」-「排行獎勵」中查看排行獎勵。\n·每個賽季均會有賽季任務，完成賽季任務即可獲得豐富的獎勵。賽季任務會在賽季結束時重置。\n<Title:【每賽季強化喚醒體】>\n·每賽季的每個界域會有兩名隨機喚醒體在本賽季的幻夢深潛行動中變得躁狂，因此其體質、攻擊力、防禦力提高50%。\n<Title:【調查評分】>\n·調查結束會用當前關卡的難度基礎分跟完成的評分項進行結算，挑戰越高難度時難度基礎分越高。\n·下面是具體評分項。\n1、「時序沙漏」：初始回合為 50，每剩餘 1 回合額外獲得 20 分。\n2、「深淵呼喚」：使用 1 / 2 / 3 / 4 名強化喚醒體時出戰時，獲得 250 / 500 /750 / 1000 分。\n3、「幻境援救」：每使用 1 次應急靈知體，調查評分降低 20% ，多次觸發多次乘算。\n4、「拓夢先驅」：每日首次遊玩 獲得 500 分。"
+    Text = "<Title:【幻夢深潛】>\n·初始造物、關卡造物會在每週一9點(UTC+8)時發生變化。\n·每次挑戰都會隨機進入一個挑戰場景。\n<Title:【深潛經驗】>\n·若「守密人等級」與關卡的推薦等級相近，則挑戰勝利即可完成深潛成就，獲得「深潛經驗」。\n   ·「挑戰征程」：當挑戰難度的「推薦等級」高於 「守密人等級」– 40 級 時，可獲得基礎深潛經驗。\n   ·「超越征程」：當挑戰難度的「推薦等級」高於 「守密人等級」– 20 級 時，可再額外獲得一份基礎深潛經驗。\n<Title:【深潛等級】>\n·當深潛經驗達到一定值時，深潛等級提升。每升一級都可以獲得豐富的獎勵。\n<Title:【賽季更新】>\n·一般情況下，賽季每 28 天重置。\n·調查結束會獲得調查評分，每賽季會記錄本賽季最高的調查評分用作當賽季排行，可重複調查以提高評分。當與其他守密人的調查評分相同時，將會視為同一名次。\n·賽季結束時會結算本賽季排名，並透過郵件發送本賽季排名獎勵。守密人可以透過點擊「排行榜」–「排行獎勵」中查看排行獎勵。\n·每個賽季均會有賽季任務，完成賽季任務即可獲得豐富的獎勵。賽季任務會在賽季結束時重置。\n<Title:【每賽季強化喚醒體】>\n·每賽季的每個界域會有兩名隨機喚醒體在本賽季的幻夢深潛行動中變得躁狂，因此其體質、攻擊力、防禦力提高50%。\n<Title:【調查評分】>\n·調查結束會用當前關卡的難度基礎分跟完成的評分項進行結算，挑戰越高難度時難度基礎分越高。\n·下面是具體評分項。\n1、「時序沙漏」：初始回合為 50，每剩餘 1 回合額外獲得 20 分。\n2、「深淵呼喚」：使用 1 / 2 / 3 / 4 名強化喚醒體出戰時，獲得 250 / 500 /750 / 1000 分。\n3、「幻境救援」：每使用 1 次應急靈知體，調查評分降低 20% ，多次觸發多次乘算。\n4、「拓夢先驅」：每日首次遊玩 獲得 500 分。"
   },
   LanguageConfig_DailyChallengeInstructions_CN = {
-    Text = "<Title:【幻夢深潛】>\n·初始造物、關卡造物會在每週一9點(UTC+8)時發生變化。\n·每次挑戰都會隨機進入一個挑戰場景。\n<Title:【深潛經驗】>\n·若「守密人等級」與關卡的推薦等級相近，則挑戰勝利即可完成深潛成就，獲得「深潛經驗」。\n   ·「挑戰征程」：當挑戰難度的「推薦等級」高於 「守密人等級」- 40 級 時，可獲得基礎深潛經驗。\n   ·「超越征程」：當挑戰難度的「推薦等級」高於 「守密人等級」- 20 級 時，可再額外獲得一份基礎深潛經驗。\n<Title:【深潛等級】>\n·當深潛經驗達到一定值時，深潛等級提升。每升一級都可以獲得豐富的獎勵。\n<Title:【賽季更新】>\n·一般情況下，賽季每 28 天重置。\n·調查結束會獲得調查評分，每賽季會記錄本賽季最高的調查評分用作當賽季排行，可重複調查以提高評分。當與其他守密人的調查評分相同時，將會視為同一名次。\n·賽季結束時會結算本賽季排名，並通過郵件發送本賽季排名獎勵。守密人可以通過點擊「排行榜」-「排行獎勵」中查看排行獎勵。\n·每個賽季均會有賽季任務，完成賽季任務即可獲得豐富的獎勵。賽季任務會在賽季結束時重置。\n<Title:【每賽季強化喚醒體】>\n·每賽季的每個界域會有兩名隨機喚醒體在本賽季的幻夢深潛行動中變得躁狂，因此其體質、攻擊力、防禦力提高50%。\n<Title:【調查評分】>\n·調查結束會用當前關卡的難度基礎分跟完成的評分項進行結算，挑戰越高難度時難度基礎分越高。\n·下面是具體評分項。\n1、「時序沙漏」：初始回合為 50，每剩餘 1 回合額外獲得 20 分。\n2、「深淵呼喚」：使用 1/2 名強化喚醒體時出戰時，獲得 250 / 500 分。\n3、「幻境救援」：每使用 1 次應急靈知體，調查評分降低 20% ，多次觸發多次乘算。\n4、「拓夢先驅」：每日首次遊玩 獲得 500 分。"
+    Text = "<Title:【幻夢深潛】>\n·初始造物、關卡造物會在每週一9點(UTC+8)時發生變化。\n·每次挑戰都會隨機進入一個挑戰場景。\n<Title:【深潛經驗】>\n·若「守密人等級」與關卡的推薦等級相近，則挑戰勝利即可完成深潛成就，獲得「深潛經驗」。\n   ·「挑戰征程」：當挑戰難度的「推薦等級」高於 「守密人等級」– 40 級 時，可獲得基礎深潛經驗。\n   ·「超越征程」：當挑戰難度的「推薦等級」高於 「守密人等級」– 20 級 時，可再額外獲得一份基礎深潛經驗。\n<Title:【深潛等級】>\n·當深潛經驗達到一定值時，深潛等級提升。每升一級都可以獲得豐富的獎勵。\n<Title:【賽季更新】>\n·一般情況下，賽季每 28 天重置。\n·調查結束會獲得調查評分，每賽季會記錄本賽季最高的調查評分用作當賽季排行，可重複調查以提高評分。當與其他守密人的調查評分相同時，將會視為同一名次。\n·賽季結束時會結算本賽季排名，並透過郵件發送本賽季排名獎勵。守密人可以透過點擊「排行榜」–「排行獎勵」中查看排行獎勵。\n·每個賽季均會有賽季任務，完成賽季任務即可獲得豐富的獎勵。賽季任務會在賽季結束時重置。\n<Title:【每賽季強化喚醒體】>\n·每賽季的每個界域會有兩名隨機喚醒體在本賽季的幻夢深潛行動中變得躁狂，因此其體質、攻擊力、防禦力提高50%。\n<Title:【調查評分】>\n·調查結束會用當前關卡的難度基礎分跟完成的評分項進行結算，挑戰越高難度時難度基礎分越高。\n·下面是具體評分項。\n1、「時序沙漏」：初始回合為 50，每剩餘 1 回合額外獲得 20 分。\n2、「深淵呼喚」：使用 1/2 名強化喚醒體出戰時，獲得 250 / 500 分。\n3、「幻境救援」：每使用 1 次應急靈知體，調查評分降低 20% ，多次觸發多次乘算。\n4、「拓夢先驅」：每日首次遊玩 獲得 500 分。"
   },
   LanguageConfig_DailyChallengeLevel_CN = {Text = "{s1}級"},
   LanguageConfig_DailyChallengeLimitedDoubleLessTip_CN = {Text = "雙倍"},
@@ -1734,7 +1763,7 @@ local Text_LanguageConfig = readonly({
     Text = "完成上級共鳴挑戰解鎖"
   },
   LanguageConfig_DailyChallengeMagnificationDescribe_CN = {
-    Text = "當前調查評分倍率×{s1}、最終評分以調查完成為準"
+    Text = "當前調查評分倍率×{s1}，最終評分以調查完成為準"
   },
   LanguageConfig_DailyChallengeOceanDimension_CN = {
     Text = "深海超維"
@@ -1788,7 +1817,7 @@ local Text_LanguageConfig = readonly({
     Text = "還差{s1}<Star>獲得下階段獎勵"
   },
   LanguageConfig_DailyChallengeTips_CN = {
-    Text = "幕間演習：所有喚醒體等級、技能等級、調整為 1 級，造物的強度與守密人調查等級為 1 時的強度一致。"
+    Text = "幕間演習：所有喚醒體等級、技能等級調整為 1 級，造物的強度與守密人調查等級為 1 時的強度一致。"
   },
   LanguageConfig_DailyChallengeTodayRelicGetConfirmButton_CN = {Text = "確定"},
   LanguageConfig_DailyChallengeTodayRelicGetTitle_CN = {
@@ -1858,7 +1887,7 @@ local Text_LanguageConfig = readonly({
     Text = "資料統計"
   },
   LanguageConfig_DataTransmissionTips_CN = {
-    Text = "資料傳輸中，請稍後"
+    Text = "數據傳輸中，請稍候"
   },
   LanguageConfig_DateFormat_CN = {
     Text = "： {s1}~{s2}"
@@ -2033,7 +2062,7 @@ local Text_LanguageConfig = readonly({
     Text = "您捐獻的每滴源液都彌足珍貴，它們會投入融蝕研究和校舍建設中，化作彌薩格的一部分，與各位一同奔赴那個不被遺忘的未來。\n願銀鑰指引我們。"
   },
   LanguageConfig_DiamondDonateTipContent_CN = {
-    Text = "<Title:捐獻規則>\n·透過「源液捐獻」消耗的「源液」都會計入累計捐獻值。\n·此外、在「喚醒」中「銀芯」不足時直接捐獻的源液也會計入。\n<Title:獎勵規則>\n·每捐獻 1 滴「源液」對應獲得 1 點貢獻值。\n·貢獻值每達到 2500 可獲得 1 份特別回饋。\n·每 20 份回饋為一輪循環。\n·每輪循環總計回饋包括：「精粹原初靈核」×1、「原初靈核」×3、「賢者之石」×6、「追憶羽筆」×800、「無形者的禮券」×100、「千面印章」×5000、「薔薇金券」×50000000。"
+    Text = "<Title:捐獻規則>\n·透過「源液捐獻」消耗的「源液」都會計入累計捐獻值。\n·此外，在「喚醒」中「銀芯」不足時直接捐獻的源液也會計入。\n<Title:獎勵規則>\n·每捐獻 1 滴「源液」對應獲得 1 點貢獻值。\n·貢獻值每達到 2500 可獲得 1 份特別回饋。\n·每 20 份回饋為一輪循環。\n·每輪循環總計回饋包括：「精粹原初靈核」×1、「原初靈核」×3、「賢者之石」×6、「追憶羽筆」×800、「無形者的禮券」×100、「千面印章」×5000、「薔薇金券」×50000000。"
   },
   LanguageConfig_DiamondDonateTipTitle_CN = {
     Text = "規則說明"
@@ -2162,7 +2191,7 @@ local Text_LanguageConfig = readonly({
     Text = "剩餘{s1}時長大於{s2}天，無法購買"
   },
   LanguageConfig_EnergyMonthCardRuleContent_CN = {
-    Text = "【鞘內補給介紹】\n每次購買鞘內補給、可立即獲得「銀芯」× 680 與為期 30 天的鞘內補給生效時間。\n鞘內補給生效時間內、每日可從郵箱中領取「靈啡肽」× 300 和「追憶羽筆」× 30、每日9點重置【UTC+8】。\n \n【注意事項】\n鞘內補給剩餘生效時間≤180天時續購、總生效時間才會延長。\n當鞘內補給剩餘生效時間＞180天時不可再進行購買。\n如因特殊原因導致重複購買、總生效時間將無法進行累加、並將直接返還「銀芯」× 680。\n玩家在鞘內補給生效期間未領取的「靈啡肽」和「追憶羽筆」、將不會返還。"
+    Text = "【鞘內補給介紹】\n每次購買鞘內補給，可立即獲得「銀芯」× 680 與為期 30 天的鞘內補給生效時間。\n鞘內補給生效時間內，每日可從郵箱中領取「靈啡肽」× 300 和「追憶羽筆」× 30，每日9點重置【UTC+8】。\n \n【注意事項】\n鞘內補給剩餘生效時間≤180天時續購，總生效時間才會延長。\n當鞘內補給剩餘生效時間＞180天時不可再進行購買。\n如因特殊原因導致重複購買，總生效時間將無法進行累加，並將直接返還「銀芯」× 680。\n玩家在鞘內補給生效期間未領取的「靈啡肽」和「追憶羽筆」，將不會返還。"
   },
   LanguageConfig_EnergyMonthCardRuleTitle_CN = {
     Text = "鞘內補給說明"
@@ -2196,7 +2225,7 @@ local Text_LanguageConfig = readonly({
     Text = "輸入 <color=#5EF2FF>相位值</color>"
   },
   LanguageConfig_Event_ItemOwnCnt_CN = {
-    Text = "持有數：{s1}"
+    Text = "已擁有：{s1}"
   },
   LanguageConfig_Event_ItemUseCnt_CN = {
     Text = "使用數量"
@@ -2210,7 +2239,7 @@ local Text_LanguageConfig = readonly({
     Text = "等於其他技能等級的平均值"
   },
   LanguageConfig_ExchangeConfirmText_CN = {
-    Text = "「銀芯」不足、是否使用「源液」× {s1} 兌換等量「銀芯」？"
+    Text = "「銀芯」不足，是否使用「源液」× {s1} 兌換等量「銀芯」？"
   },
   LanguageConfig_ExchangeConfirmTitle_CN = {
     Text = "銀芯不足"
@@ -2367,7 +2396,7 @@ local Text_LanguageConfig = readonly({
     Text = "「塔薇：萬象門扉」"
   },
   LanguageConfig_FinalBoss_Tips1_CN = {
-    Text = "全知的神明亦有不可抵禦之物。使用鑰令會導致讓祂的意圖切換，調整策略可以更有效的攻克！"
+    Text = "全知的神明亦有不可抵禦之物。使用鑰令會導致祂的意圖切換，調整策略可以更有效地攻克！"
   },
   LanguageConfig_FinalBoss_Tips2_CN = {
     Text = "大量打出指令卡會使祂加速行動，提前做好防備！"
@@ -2479,7 +2508,7 @@ local Text_LanguageConfig = readonly({
     Text = "選擇喚醒體"
   },
   LanguageConfig_FreeTrialRuleDesc_CN = {
-    Text = "·在喚醒體試玩中、守密人可以參與所有喚醒體的試玩關卡、幫助你掌握喚醒體的基本用法。\n·常駐喚醒體的試玩關卡將提供「銀芯」、「無垢之芯」的首通獎勵！\n·限定喚醒體的試玩關卡將提供「根源沉澱」的首通獎勵"
+    Text = "·在喚醒體試玩中，守密人可以參與所有喚醒體的試玩關卡，幫助你掌握喚醒體的基本用法。\n·常駐喚醒體的試玩關卡將提供「銀芯」、「無垢之芯」的首通獎勵！\n·限定喚醒體的試玩關卡將提供「根源沉澱」的首通獎勵"
   },
   LanguageConfig_FreeTrialRuleTitle_CN = {
     Text = "規則說明"
@@ -2509,7 +2538,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_FriendInvitationCopy_CN = {Text = "複製"},
   LanguageConfig_FriendInvitationPaste_CN = {Text = "粘貼"},
   LanguageConfig_FriendInvitationRule_CN = {
-    Text = "<Title:邀請活動>\n1.守密人可以透過分享邀請碼來邀請新的守密人加入彌撒格校園、共赴冒險之旅。\n2.受邀的守密人完成任務後、您可以領取任務獎勵獲得「銀鑰輝光」、當「銀鑰輝光」達到一定數量後、可以領取豐富的獎勵！\n3.守密人等級達到5/10/15/20級後可以分別獲得20/20/20/40「銀鑰輝光」。\n4.每位守密人最多可以透過50位邀請的守密人獲取任務獎勵、超出數量的部分不再提供任務獎勵。\n5.邀請的守密人在調查等級達到5級後才會被計入已邀請人數。\n<Title:綁定邀請>\n1.守密人可以填寫邀請碼來跟邀請的玩家進行綁定、並立即獲得「銀芯」× 300的獎勵！\n2.每位守密人只能在初到彌撒格的前7天內輸入邀請碼、超時後「綁定邀請」的入口將會關閉。"
+    Text = "<Title:邀請活動>\n1.守密人可以透過分享邀請碼來邀請新的守密人加入彌撒格校園，共赴冒險之旅。\n2.受邀的守密人完成任務後，您可以領取任務獎勵獲得「銀鑰輝光」，當「銀鑰輝光」達到一定數量後，可以領取豐富的獎勵！\n3.守密人等級達到5/10/15/20級後可以分別獲得20/20/20/40「銀鑰輝光」。\n4.每位守密人最多可以透過50位邀請的守密人獲取任務獎勵，超出數量的部分不再提供任務獎勵。\n5.邀請的守密人在調查等級達到5級後才會被計入已邀請人數。\n<Title:綁定邀請>\n1.守密人可以填寫邀請碼來跟邀請的玩家進行綁定，並立即獲得「銀芯」× 300的獎勵！\n2.每位守密人只能在初到彌撒格的前7天內輸入邀請碼，超時後「綁定邀請」的入口將會關閉。"
   },
   LanguageConfig_FriendInvitationShareText_CN = {
     Text = "加入《忘卻前夜》，共赴冒險之旅！通過我的邀請碼{s1}下載，還能領取專屬獎勵！\n{s2}"
@@ -2530,7 +2559,7 @@ local Text_LanguageConfig = readonly({
     Text = "將守密人性別切換為<Blue:「{s1}」>，體驗遊戲劇情。"
   },
   LanguageConfig_GenderChangeConfirmFreeTips_CN = {
-    Text = "本次修改免費、之後修改將消耗<Blue:「{s1}」× {s2}>。"
+    Text = "本次修改免費，之後修改將消耗<Blue:「{s1}」× {s2}>。"
   },
   LanguageConfig_GenderChangeConfirmTitle_CN = {
     Text = "切換性別"
@@ -2579,7 +2608,7 @@ local Text_LanguageConfig = readonly({
     Text = "滿足升格條件(任選其一)"
   },
   LanguageConfig_GuideNote_CrazyOmen_CN = {
-    Text = "瘋狂預兆升級條件"
+    Text = "【瘋狂預兆】\n喚醒體天賦之一。提升後，喚醒體在每次調查開始時會獲得更多初始狂氣\n升級條件："
   },
   LanguageConfig_GuideNote_ExplorationProgress_CN = {
     Text = "當前收集進度"
@@ -2590,14 +2619,35 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_GuideNote_MaterialNeeded_CN = {
     Text = "還需獲得素材"
   },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_Abyss_CN = {
+    Text = "融災禁區使用率高"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_CN = {
+    Text = "參考編隊"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_DailyChallenge_CN = {
+    Text = "幻夢深潛使用率高"
+  },
   LanguageConfig_GuideNote_RecommendMystic_CN = {
     Text = "推薦密契"
+  },
+  LanguageConfig_GuideNote_Recommend_Attributes_CN = {
+    Text = "推薦屬性："
+  },
+  LanguageConfig_GuideNote_ResExploration_MainCopy_CN = {Text = "調查"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Hide_CN = {Text = "隱藏"},
+  LanguageConfig_GuideNote_ResSummary_Achievement_CN = {
+    Text = "成就獎勵"
+  },
+  LanguageConfig_GuideNote_ResSummary_Infinity_CN = {Text = "無限"},
+  LanguageConfig_GuideNote_ResSummary_Shop_CN = {
+    Text = "商店兌換"
   },
   LanguageConfig_GuideNote_ResetTime_CN = {
     Text = "重置時間"
   },
   LanguageConfig_GuideNote_Rules_Description3_CN = {
-    Text = "<Title:強化密儀>\n·選擇一名喚醒體，可以查看其所需的材料以及推薦佩戴的密契，其所需材料根據當前已有材料和當前可到達的極限所計算。"
+    Text = "<Title:強化密儀>\n·選擇一名喚醒體，可以查看其所需的材料、推薦編隊以及推薦佩戴的命輪、密契，其所需材料根據目前已有材料和目前可到達的極限計算。"
   },
   LanguageConfig_GuideNote_Rules_Title1_CN = {
     Text = "日常試訓"
@@ -2624,7 +2674,7 @@ local Text_LanguageConfig = readonly({
     Text = "密境課室"
   },
   LanguageConfig_GuideNote_Title2_CN = {
-    Text = "日常試訓"
+    Text = "試訓任務"
   },
   LanguageConfig_GuideNote_Title3_CN = {
     Text = "週常試訓"
@@ -2655,7 +2705,7 @@ local Text_LanguageConfig = readonly({
     Text = "玩法說明"
   },
   LanguageConfig_InGameDownloadChecking_CN = {
-    Text = "正在校驗資源，請稍後…{s1}%"
+    Text = "正在校驗資源，請稍候…{s1}%"
   },
   LanguageConfig_InGameDownloadReady_CN = {
     Text = "準備下載資源"
@@ -2814,7 +2864,7 @@ local Text_LanguageConfig = readonly({
     Text = "1、「特遣紀錄」的部分調查事件有專屬共鳴，可以使用共鳴升級材料激活共鳴效果，共鳴將在調查時提供強力的協助。\n2、在喚醒體限時活動期間，完成指定任務可以獲得共鳴升級材料。活動結束後，可通過消耗「薔薇金券」× 5000 額外兌換 1 個共鳴升級材料。\n3、地圖內會出現共鳴節點，移動至共鳴節點上將在本次探索獲得共鳴效果。"
   },
   LanguageConfig_LargeSubplotTipsText_CN = {
-    Text = "<Title:特遣紀錄>\n1、需要達成以下條件方可進行特遣紀錄：\n·完成對應的調查行動；\n·消耗「現實起點」× 7 解鎖。\n2、當特遣紀錄處於限時活動福利期內時、無需消耗「現實起點」即可免費解鎖。活動結束後調查進度將保留。\n3、完成特遣紀錄調查任務可以獲得無垢之芯、守密人經驗和調查徽章等獎勵。"
+    Text = "<Title:特遣紀錄>\n1、需要達成以下條件方可進行特遣紀錄：\n·完成對應的調查行動；\n·消耗「現實起點」× 7 解鎖。\n2、當特遣紀錄處於限時活動福利期內時，無需消耗「現實起點」即可免費解鎖。活動結束後調查進度將保留。\n3、完成特遣紀錄調查任務可以獲得無垢之芯、守密人經驗和調查徽章等獎勵。"
   },
   LanguageConfig_LargeSubplotTipsTitle_CN = {
     Text = "規則說明"
@@ -2842,7 +2892,7 @@ local Text_LanguageConfig = readonly({
     Text = "等級上限提升"
   },
   LanguageConfig_LevelSuppression_Description_Detail_CN = {
-    Text = "·推薦等級主要為守密人提供本次調查難度的參考標準，若隊伍平均等級或守密人調查等級低於推薦等級，進行的調查時可能會遇到較大的挑戰。"
+    Text = "·推薦等級主要為守密人提供本次調查難度的參考標準，若隊伍平均等級或守密人調查等級低於推薦等級，進行調查時可能會遇到較大的挑戰。"
   },
   LanguageConfig_LevelSuppression_Description_Title_CN = {
     Text = "推薦等級"
@@ -3033,23 +3083,20 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_LotteryPhoneticDialogue40_CN = {
     Text = "您若身處遠東的荒舊廢墟，切記萬萬不可胡亂祭奉——妖鬼野狐？嘻……那些可不值一提呢。"
   },
-  LanguageConfig_LotteryPhoneticDialogue41_CN = {
-    Text = "小煤球、最棒！"
-  },
   LanguageConfig_LotteryPhoneticDialogue42_CN = {
     Text = "小煤球，厲害！"
   },
   LanguageConfig_LotteryPhoneticDialogue43_CN = {
-    Text = "閃亮晶晶！送給、小煤球！"
+    Text = "閃亮晶晶！送給，小煤球！"
   },
   LanguageConfig_LotteryPhoneticDialogue44_CN = {
-    Text = "朋友、喜歡！莫絲、小煤球、交換！"
+    Text = "朋友，喜歡！莫絲，小煤球，交換！"
   },
   LanguageConfig_LotteryPhoneticDialogue45_CN = {
-    Text = "海螺、好漂亮！莫絲、收藏！小煤球、獎勵"
+    Text = "海螺，好漂亮！莫絲，收藏！小煤球，獎勵"
   },
   LanguageConfig_LotteryPhoneticDialogue46_CN = {
-    Text = "莫絲、喜歡！謝謝、小煤球！"
+    Text = "莫絲，喜歡！謝謝，小煤球！"
   },
   LanguageConfig_LotteryPhoneticDialogue47_CN = {
     Text = "沒錯……被命運遺棄的人啊，打破它的囚籠吧！"
@@ -3070,7 +3117,7 @@ local Text_LanguageConfig = readonly({
     Text = "你曾被什麼人無所保留地愛過，或者拋卻一切地愛過什麼人嗎？\n我覺得那是一件非常美好的事。"
   },
   LanguageConfig_LotteryPhoneticDialogue52_CN = {
-    Text = "人類的戀愛、不、生物的戀愛，真是奇妙啊。\n比自己還要重要的存在，比一切都要重要的存在。"
+    Text = "人類的戀愛、不，生物的戀愛，真是奇妙啊。\n比自己還要重要的存在，比一切都要重要的存在。"
   },
   LanguageConfig_LotteryPhoneticDialogue53_CN = {
     Text = "請和我一起等待吧，那個閃耀的、光輝的、美麗的世界的開始。"
@@ -3097,22 +3144,19 @@ local Text_LanguageConfig = readonly({
     Text = "還差一點，就差一點點啦，再來一次~"
   },
   LanguageConfig_LotteryPhoneticDialogue61_CN = {
-    Text = "臨時文本"
+    Text = "桀桀桀桀，就你這樣的弱者，也妄想染指萬能魔藥？"
   },
   LanguageConfig_LotteryPhoneticDialogue62_CN = {
-    Text = "臨時文本"
+    Text = "什麼？！魔藥被奪走了？這不可能！你回來！"
   },
   LanguageConfig_LotteryPhoneticDialogue63_CN = {
-    Text = "臨時文本"
-  },
-  LanguageConfig_LotteryPhoneticDialogue64_CN = {
-    Text = "臨時文本"
+    Text = "沒關係的，即便偶然踏上歧路，那注定的蘋果島，有朝一日一定能抵達。"
   },
   LanguageConfig_LotteryPhoneticDialogue65_CN = {
-    Text = "臨時文本"
+    Text = "呼啊——還沒抽中嗎？快一點吧，我要去休息了。"
   },
   LanguageConfig_LotteryPhoneticDialogue66_CN = {
-    Text = "臨時文本"
+    Text = "嗯嗯，知道了。你想要的都給你。"
   },
   LanguageConfig_LotteryPhoneticDialogue6_CN = {
     Text = "哦，運氣不錯嘛。不像隔壁大約翰，我的東西都是講究實際效果的。希望它能對你有用。"
@@ -4131,10 +4175,76 @@ local Text_LanguageConfig = readonly({
     Text = "接受吧，阿拉克涅……命運，將為你帶來解脫！"
   },
   LanguageConfig_Monster_NewUnit5_EndBoss_Tips1_CN = {
-    Text = "打出指令卡會使敵人的命運束縛逐漸降低、從而獲得狂熱……"
+    Text = "打出指令卡會使敵人的命運束縛逐漸降低，從而獲得狂熱……"
   },
   LanguageConfig_Monster_NewUnit5_EndBoss_Tips2_CN = {
     Text = "打出指令卡會進入維度裂隙，並賦予同名卡「命運殘碎」。積累命運殘碎，讓阿拉克涅修正這扭曲的命運吧！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken1_CN = {
+    Text = "惡魔之鑰 嚴重損毀！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken2_CN = {
+    Text = "公正之羽 嚴重損毀！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken3_CN = {
+    Text = "必滅之眼 嚴重損毀！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken4_CN = {
+    Text = "命運之絲 嚴重損毀！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken5_CN = {
+    Text = "預見之鏡 嚴重損毀！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble1_CN = {
+    Text = "獻上禮拜，獻上宣誓……你們將葬身洪流！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble2_CN = {
+    Text = "寶物……都是我的……我的力量！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble3_CN = {
+    Text = "讓我好好咀嚼你！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble5_CN = {
+    Text = "我的血肉，我的寶物，我的力量！！還給我，全部還給我！！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt1_CN = {
+    Text = "惡魔之鑰 受損！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt2_CN = {
+    Text = "公正之羽 受損！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt3_CN = {
+    Text = "必滅之眼 受損！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt4_CN = {
+    Text = "命運之絲 受損！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt5_CN = {
+    Text = "預見之鏡 受損！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Name_CN = {
+    Text = "魯@1·夏科@3"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips1_CN = {
+    Text = "敵人展開了極快的突襲！格擋敵人傷害來避免敵人積蓄力量吧！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips2_CN = {
+    Text = "敵人奪取了強大寶物的力量！破壞寶物來穩住局勢！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips3_CN = {
+    Text = "「引誘之果」的效果已被移除，但刺骨的寒冷也在瀰漫…盡快終結這場戰鬥！"
+  },
+  LanguageConfig_Monster_NewUnit6_N_Bless_CN = {
+    Text = "「歡愉」的賜福，和騙子仙女的可不一樣。"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble1_CN = {
+    Text = "無人能逃過命運的裁斷——命運本身，也不例外。"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble2_CN = {
+    Text = "來吧，孩子們，牽起絲線——讓這場盛大的悲劇開演！"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Tips1_CN = {
+    Text = "當心！未能格擋的傷害會附帶命運裁斷！"
   },
   LanguageConfig_Monster_O01_SideDia1_CN = {
     Text = "ZzzZZZZ……"
@@ -4351,7 +4461,7 @@ local Text_LanguageConfig = readonly({
     Text = "剩餘{s1}天"
   },
   LanguageConfig_MonthCardRuleText_CN = {
-    Text = "<Title:【月相觀測介紹】>\n·每次購買月相觀測、可立即獲得「銀芯」× 300 和為期 30 天的月相觀測許可。\n·月相觀測生效時間內、每日登入可領取「銀芯」× 200。（每日9點更新【UTC+8】）\n\n\n<Title:【注意事項】>\n·月相觀測剩餘生效時間≤150天內續購、可延長生效時間。\n·守密人在月相觀測生效期間如因未登入而未領取的「銀芯」不會返還。"
+    Text = "<Title:【月相觀測介紹】>\n·每次購買月相觀測，可立即獲得「銀芯」× 300 和為期 30 天的月相觀測許可。\n·月相觀測生效時間內，每日登入可領取「銀芯」× 200。（每日9點更新【UTC+8】）\n\n\n<Title:【注意事項】>\n·月相觀測剩餘生效時間≤150天內續購，可延長生效時間。\n·守密人在月相觀測生效期間如因未登入而未領取的「銀芯」不會返還。"
   },
   LanguageConfig_MoppingUp_lock_Warn_CN = {
     Text = "調查等級2級解鎖快速調查"
@@ -4528,6 +4638,12 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_PVPSettleAccelerateField_CN = {
     Text = "守密人經驗加速"
   },
+  LanguageConfig_PVPSpectateAttentionBtnUnClickableStateTips_CN = {
+    Text = "已經關注選手啦"
+  },
+  LanguageConfig_PVPSpectateGoodBtnUnClickableStateTips_CN = {
+    Text = "已經為選手按過讚啦"
+  },
   LanguageConfig_PVPTargetErrorTips_CN = {
     Text = "技能目標錯誤，請重新選擇目標"
   },
@@ -4544,7 +4660,7 @@ local Text_LanguageConfig = readonly({
     Text = "彌薩格校貓"
   },
   LanguageConfig_PVPTraning_ResetCooldown_CN = {
-    Text = "重置功能冷卻中，請稍後再試"
+    Text = "重置功能冷卻中，請稍候再試"
   },
   LanguageConfig_PVPWinningStreak_CN = {
     Text = "連續勝利"
@@ -4562,19 +4678,19 @@ local Text_LanguageConfig = readonly({
     Text = "解鎖立即獲得「銀芯」× <color=#5EF2FF><size=32>680</size></color>"
   },
   LanguageConfig_PassportHoistDoubleUpgrade_Txt_CN = {
-    Text = "升級課題立即獲得「銀芯」× <color=#5EF2FF><size=32>390</size></color>、並提升 <color=#5EF2FF><size=32>20</size></color> 級課題等級"
+    Text = "升級課題立即獲得「銀芯」× <color=#5EF2FF><size=32>390</size></color>，並提升 <color=#5EF2FF><size=32>20</size></color> 級課題等級"
   },
   LanguageConfig_PassportHoistDouble_Txt_CN = {
-    Text = "解鎖立即獲得「銀芯」× <color=#5EF2FF><size=32>1070</size></color>、並提升<color=#5EF2FF><size=32>20</size>級</color>課題等級"
+    Text = "解鎖立即獲得「銀芯」× <color=#5EF2FF><size=32>1070</size></color>，並提升<color=#5EF2FF><size=32>20</size>級</color>課題等級"
   },
   LanguageConfig_PassportHoistPurchased_Txt_CN = {
     Text = "已購買核心課題"
   },
   LanguageConfig_PassportHoistUpgrade_Txt_CN = {
-    Text = "升級課題立即獲得「銀芯」×<color=#5EF2FF><size=32>780</size></color>、並提升 <color=#5EF2FF><size=32>10</size></color> 級課題等級"
+    Text = "升級課題立即獲得「銀芯」×<color=#5EF2FF><size=32>780</size></color>，並提升 <color=#5EF2FF><size=32>10</size></color> 級課題等級"
   },
   LanguageConfig_PassportHoist_Txt_CN = {
-    Text = "解鎖立即獲得「銀芯」× <color=#5EF2FF><size=32>1460</size></color>、並提升 <color=#5EF2FF><size=32>10</size></color> 級課題等級"
+    Text = "解鎖立即獲得「銀芯」× <color=#5EF2FF><size=32>1460</size></color>，並提升 <color=#5EF2FF><size=32>10</size></color> 級課題等級"
   },
   LanguageConfig_PasswordBattle1_CN = {
     Text = "預組模式"
@@ -4587,7 +4703,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_PasswordBattleQueueButton_CN = {Text = "排隊中"},
   LanguageConfig_PasswordBattleRuleTips_CN = {
-    Text = "·密碼對戰：在創建對戰後，可以通過在 社交媒體 或 通訊軟件中發佈 <color=#5EF2FF>相位值</color> 對群體發起邀請，其他守密人可以通過輸入 <color=#5EF2FF>相位值</color> 加入你的對戰，由於同時只能與一個人發起對戰，因此對戰名額先到先得，成功開啟對戰後其他應邀的守密人將被拒絕。\n·拒絕對戰：若遇到不想與其對戰的守密人創建者也可拒絕與其對戰，拒絕過多會出現拉黑提示，可通過拉黑操作阻止其加入你的對戰，直至解除拉黑。"
+    Text = "·密碼對戰：在建立對戰後，可以透過在 社群媒體 或 通訊軟體中發布 <color=#5EF2FF>相位值</color> 對群體發起邀請，其他守密人可以透過輸入 <color=#5EF2FF>相位值</color> 加入你的對戰，由於同時只能與一個人發起對戰，因此對戰名額先到先得，成功開啟對戰後其他應邀的守密人將被拒絕。\n·拒絕對戰：若遇到不想與其對戰的守密人，建立者也可拒絕與其對戰，拒絕過多會出現封鎖提示，可透過封鎖操作阻止其加入你的對戰，直至解除封鎖。"
   },
   LanguageConfig_PasswordBattle_CN = {
     Text = "密碼對戰"
@@ -4877,9 +4993,18 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_PvpOnlyKeeperSkillClickTips_CN = {
     Text = "該鑰令為「相位對弈」專屬鑰令，暫不可在調查中使用"
   },
+  LanguageConfig_PvpRecoverHideBtnText_CN = {Text = "恢復"},
   LanguageConfig_PvpRuleTipsCreationTitle_CN = {
     Text = "【輪選造物】"
   },
+  LanguageConfig_PvpSpectateExitBtn_CN = {
+    Text = "退出觀戰"
+  },
+  LanguageConfig_PvpSpectateWaitTip_CN = {
+    Text = "正在進入觀賽…"
+  },
+  LanguageConfig_PvpSpectateWaitTitle_CN = {Text = "觀戰"},
+  LanguageConfig_PvpSpectateWatchingTip_CN = {Text = "觀戰中"},
   LanguageConfig_PvpTaskViewTitle_CN = {
     Text = "對弈紀錄"
   },
@@ -4890,7 +5015,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_PvpVoiceName_SkillReady_CN = {Text = "必殺"},
   LanguageConfig_QuantityHeld_CN = {
-    Text = "持有數量：{s1}"
+    Text = "已擁有：{s1}"
   },
   LanguageConfig_QuestionnaireEmailSender_CN = {
     Text = "彌薩格大學校務處"
@@ -4915,7 +5040,7 @@ local Text_LanguageConfig = readonly({
     Text = "雅室規格"
   },
   LanguageConfig_RailWayLevelAdjustmentTipsContent_CN = {
-    Text = "在「疾馳的歡愉專列」中有等級補償機制、具體規則如下：\n  ·調查隊伍中、等級不足 60 級的喚醒體在本次挑戰中將會補償至 60 級。\n  ·調查隊伍中、技能等級不足 5 級的喚醒體在本次挑戰中將會補償至 5 級。\n  ·調查隊伍中、「瘋狂預兆」不足 6 級的喚醒體在本次挑戰中將會補償至 6 級。\n  ·調查隊伍中、「靈塑適性」不足 5 級的喚醒體在本次挑戰中將會補償至 5 級。\n  ·若守密人等級不足60級、在本次挑戰中將會補償至60級。"
+    Text = "在「疾馳的歡愉專列」中有等級補償機制，具體規則如下：\n  ·調查隊伍中，等級不足 60 級的喚醒體在本次挑戰中將會補償至 60 級。\n  ·調查隊伍中，技能等級不足 5 級的喚醒體在本次挑戰中將會補償至 5 級。\n  ·調查隊伍中，「瘋狂預兆」不足 6 級的喚醒體在本次挑戰中將會補償至 6 級。\n  ·調查隊伍中，「靈塑適性」不足 5 級的喚醒體在本次挑戰中將會補償至 5 級。\n  ·若守密人等級不足60級，在本次挑戰中將會補償至60級。"
   },
   LanguageConfig_RailWayLevelAdjustmentTipsTitle_CN = {
     Text = "等級補償"
@@ -4933,13 +5058,13 @@ local Text_LanguageConfig = readonly({
     Text = "{s1}「貴賓積分」"
   },
   LanguageConfig_RailWayResonanceRuleContent_CN = {
-    Text = "1、在「疾馳的歡愉專列」有更豐富的共鳴強化、以便在挑戰中為守密人們提供強力的協助。\n2、在「沿途留影」中可以獲得共鳴升級材料、消耗材料可以啟用共鳴效果。\n3、每個階段都會有調查行動共鳴事件、進入調查行動共鳴事件後將獲得對應章節的強力共鳴效果、該共鳴效果會持續至整場調查結束。\n4、在「小」N「的協助」中獲得的共鳴效果將會從調查開始持續至調查結束。"
+    Text = "1、在「疾馳的歡愉專列」有更豐富的共鳴強化，以便在挑戰中為守密人們提供強力的協助。\n2、在「沿途留影」中可以獲得共鳴升級材料，消耗材料可以啟用共鳴效果。\n3、每個階段都會有調查行動共鳴事件，進入調查行動共鳴事件後將獲得對應章節的強力共鳴效果，該共鳴效果會持續至整場調查結束。\n4、在「小」N「的協助」中獲得的共鳴效果將會從調查開始持續至調查結束。"
   },
   LanguageConfig_RailWayRulesContentV2_CN = {
-    Text = "<Title:玩法簡介>\n1、「疾馳的歡愉專列」是採用「星辰篇」規則的連續挑戰模式。守密人將在多變的隨機遭遇中連續挑戰多個調查行動中出現過的最終首領！\n2、玩法中造物持有上限最高可提升至 36 個。\n3、挑戰過程中可同時擁有並強化 3 種調查行動中的強大「共鳴」效果。\n4、每使用 1 次應急靈知體，會減少 20% 本次挑戰獲取的「貴賓積分」。\n5、支持中途退出並保留進度，但隊伍狀態不會隨外部養成變化同步更新。進度至多保留至上一次挑戰的 7 天後，若保留期間沒有繼續挑戰則視為放棄挑戰，進度不再保留。\n\n<Title:等級補償>\n參與「列車啟程」會獲得等級補償，具體規則如下：\n  ·調查隊伍中，等級不足 60 級的喚醒體在本次挑戰中將會補償至 60 級。\n  ·調查隊伍中，技能等級不足 5 級的喚醒體在本次挑戰中將會補償至 5 級。\n  ·調查隊伍中，「瘋狂預兆」不足 6 級的喚醒體在本次挑戰中將會補償至 6 級。\n  ·調查隊伍中，「靈塑適性」不足 5 級的喚醒體在本次挑戰中將會補償至 5 級。\n  ·若守密人等級不足60級，在本次挑戰中將會補償至60級。\n\n<Title:關卡階段>\n1、單次挑戰總計分為三個階段，每個階段的主題敵人與共鳴效果將在對應範圍內隨機生成：\n  ·第一階段： 對應「忘卻篇」第一至四章內容。\n  ·第二階段： 對應「忘卻篇」第五至八章內容。\n  ·第三階段： 對應「星辰篇」第一至四章內容。\n ·在癲狂難度下，完成第三階段挑戰後將額外挑戰第四階段最終首領「塔薇」。\n2、擊敗階段首領後，可從隨機 3 個「時之靈擺」中擇一獲取。\n\n<Title:難度與初始造物>\n本次挑戰共設三個難度，各難度有不同的關卡獎勵和初始造物，各位守密人可以在選擇挑戰難度前了解詳細信息。\n\n<Title:關卡獎勵>\n1、通過擊敗各難度中的精英與首領可獲取「貴賓積分」，「貴賓積分」用於提升「雅室規格」等級以獲取獎勵。\n  ·第一階段：擊敗精英/首領獲得「貴賓積分」×25/75 \n  ·第二階段：擊敗精英/首領獲得「貴賓積分」×50/150 \n  ·第三階段：擊敗精英/首領獲得「貴賓積分」×75/225 \n2、挑戰的難度越高，將會獲得越多的「貴賓積分」。\n  ·【困難難度】：完成三個階段獲得的「貴賓積分」提高 150% \n\n  ·【癲狂難度】：完成三個階段獲得的「貴賓積分」提高 400%\n ·擊敗最終首領「塔薇」後，可額外獲得「貴賓積分」× 1500。\n\n<Title:賽季更新>\n1、「貴賓名錄」會記錄挑戰表現優異的守密人，每個賽季期間挑戰 1 次，並且成功獲得「貴賓積分」的守密人即可進入「貴賓名錄」。\n2、「貴賓名錄」的賽季排名會以單次挑戰獲得最多的「貴賓積分」和所用最少的「回合數」為依據，可重複挑戰以提高排名。\n3、賽季結束後，會通過郵件結算本賽季「貴賓名錄」的排名獎勵。\n4、每個賽季均會有賽季任務，完成賽季任務即可獲得豐富的獎勵。賽季任務會在每次賽季更新時重置。\n5、賽季切換時，尚在戰鬥中的關卡在完成挑戰後可以直接完成最新的賽季任務，但無法進入「貴賓名錄」。"
+    Text = "<Title:玩法簡介>\n1、「疾馳的歡愉專列」是採用「星辰篇」規則的連續挑戰模式。守密人將在多變的隨機遭遇中連續挑戰多個調查行動中出現過的最終首領！\n2、玩法中造物持有上限最高可提升至 36 個。\n3、挑戰過程中可同時擁有並強化 3 種調查行動中的強大「共鳴」效果。\n4、每使用 1 次應急靈知體，會減少 20% 本次挑戰獲取的「貴賓積分」。\n5、支持中途退出並保留進度，但隊伍狀態不會隨外部養成變化同步更新。進度至多保留至上一次挑戰的 7 天後，若保留期間沒有繼續挑戰則視為放棄挑戰，進度不再保留。\n\n<Title:等級補償>\n參與「列車啟程」會獲得等級補償，具體規則如下：\n  ·調查隊伍中，等級不足 60 級的喚醒體在本次挑戰中將會補償至 60 級。\n  ·調查隊伍中，技能等級不足 5 級的喚醒體在本次挑戰中將會補償至 5 級。\n  ·調查隊伍中，「瘋狂預兆」不足 6 級的喚醒體在本次挑戰中將會補償至 6 級。\n  ·調查隊伍中，「靈塑適性」不足 5 級的喚醒體在本次挑戰中將會補償至 5 級。\n  ·若守密人等級不足60級，在本次挑戰中將會補償至60級。\n\n<Title:關卡階段>\n1、單次挑戰總計分為三個階段，每個階段的主題敵人與共鳴效果將在對應範圍內隨機生成：\n  ·第一階段： 對應「忘卻篇」第一至四章內容。\n  ·第二階段： 對應「忘卻篇」第五至八章內容。\n  ·第三階段： 對應「星辰篇」第一至四章內容。\n ·在癲狂難度下，完成第三階段挑戰後將額外挑戰第四階段最終首領「塔薇」。\n2、擊敗階段首領後，可從隨機 3 個「時之靈擺」中擇一獲取。\n\n<Title:難度與初始造物>\n本次挑戰共設三個難度，各難度有不同的關卡獎勵和初始造物，各位守密人可以在選擇挑戰難度前了解詳細資訊。\n\n<Title:關卡獎勵>\n1、通過擊敗各難度中的精英與首領可獲取「貴賓積分」，「貴賓積分」用於提升「雅室規格」等級以獲取獎勵。\n  ·第一階段：擊敗精英/首領獲得「貴賓積分」×25/75 \n  ·第二階段：擊敗精英/首領獲得「貴賓積分」×50/150 \n  ·第三階段：擊敗精英/首領獲得「貴賓積分」×75/225 \n2、挑戰的難度越高，將會獲得越多的「貴賓積分」。\n  ·【困難難度】：完成三個階段獲得的「貴賓積分」提高 150% \n\n  ·【癲狂難度】：完成三個階段獲得的「貴賓積分」提高 400%\n ·擊敗最終首領「塔薇」後，可額外獲得「貴賓積分」× 1500。\n\n<Title:賽季更新>\n1、「貴賓名錄」會記錄挑戰表現優異的守密人，每個賽季期間挑戰 1 次，並且成功獲得「貴賓積分」的守密人即可進入「貴賓名錄」。\n2、「貴賓名錄」的賽季排名會以單次挑戰獲得最多的「貴賓積分」和所用最少的「回合數」為依據，可重複挑戰以提高排名。\n3、賽季結束後，會通過郵件結算本賽季「貴賓名錄」的排名獎勵。\n4、每個賽季均會有賽季任務，完成賽季任務即可獲得豐富的獎勵。賽季任務會在每次賽季更新時重置。\n5、賽季切換時，尚在戰鬥中的關卡在完成挑戰後可以直接完成最新的賽季任務，但無法進入「貴賓名錄」。"
   },
   LanguageConfig_RailWayRulesContent_CN = {
-    Text = "<Title:玩法簡介>\n1、「疾馳的歡愉專列」是採用「星辰篇」規則的連續挑戰模式。守密人將在多變的隨機遭遇中連續挑戰多個調查行動中出現過的最終首領！\n2、玩法中造物持有上限最高可提升至 36 個。\n3、挑戰過程中可同時擁有並強化 3 種調查行動中的強大「共鳴」效果。\n4、每使用 1 次應急靈知體，會減少 20% 本次挑戰獲取的「貴賓積分」。\n5、支持中途退出並保留進度，但隊伍狀態不會隨外部養成變化同步更新。進度至多保留至上一次挑戰的 7 天後，若保留期間沒有繼續挑戰則視為放棄挑戰，進度不再保留。\n\n<Title:等級補償>\n參與「列車啟程」會獲得等級補償，具體規則如下：\n  ·調查隊伍中，等級不足 60 級的喚醒體在本次挑戰中將會補償至 60 級。\n  ·調查隊伍中，技能等級不足 5 級的喚醒體在本次挑戰中將會補償至 5 級。\n  ·調查隊伍中，「瘋狂預兆」不足 6 級的喚醒體在本次挑戰中將會補償至 6 級。\n  ·調查隊伍中，「靈塑適性」不足 5 級的喚醒體在本次挑戰中將會補償至 5 級。\n  ·若守密人等級不足60級，在本次挑戰中將會補償至60級。\n\n<Title:關卡階段>\n1、單次挑戰總計分為三個階段，每個階段的主題敵人與共鳴效果將在對應範圍內隨機生成：\n  ·第一階段： 對應「忘卻篇」第一至四章內容。\n  ·第二階段： 對應「忘卻篇」第五至八章內容。\n  ·第三階段： 對應「星辰篇」第一至四章內容。\n2、擊敗階段首領後，可從隨機 3 個「時之靈擺」中擇一獲取。\n\n<Title:難度與初始造物>\n本次挑戰共設三個難度，各難度有不同的關卡獎勵和初始造物，各位守密人可以在選擇挑戰難度前了解詳細信息。\n\n<Title:關卡獎勵>\n1、通過擊敗各難度中的精英與首領可獲取「貴賓積分」，「貴賓積分」用於提升「雅室規格」等級以獲取獎勵。\n  ·第一階段：戰勝精英/首領獲得「貴賓積分」×25/75 \n  ·第二階段：戰勝精英/首領獲得「貴賓積分」×50/150 \n  ·第三階段：戰勝精英/首領獲得「貴賓積分」×75/225 \n2、挑戰的難度越高，將會獲得越多的「貴賓積分」。\n  ·【困難難度】：完成三個階段獲得的「貴賓積分」提高 150%\n  ·【癲狂難度】：完成三個階段獲得的「貴賓積分」提高 400%\n\n<Title:賽季更新>\n1、「貴賓名錄」會記錄挑戰表現優異的守密人，每個賽季期間挑戰 1 次，並且成功獲得「貴賓積分」的守密人即可進入「貴賓名錄」。\n2、「貴賓名錄」的賽季排名會以單次挑戰獲得最多的「貴賓積分」和所用最少的「回合數」為依據，可重複挑戰以提高排名。\n3、賽季結束後，會通過郵件結算本賽季「貴賓名錄」的排名獎勵。\n4、每個賽季均會有賽季任務，完成賽季任務即可獲得豐富的獎勵。賽季任務會在每次賽季更新時重置。\n5、賽季切換時，尚在戰鬥中的關卡在完成挑戰後可以直接完成最新的賽季任務，但無法進入最新一期「貴賓名錄」。"
+    Text = "<Title:玩法簡介>\n1、「疾馳的歡愉專列」是採用「星辰篇」規則的連續挑戰模式。守密人將在多變的隨機遭遇中連續挑戰多個調查行動中出現過的最終首領！\n2、玩法中造物持有上限最高可提升至 36 個。\n3、挑戰過程中可同時擁有並強化 3 種調查行動中的強大「共鳴」效果。\n4、每使用 1 次應急靈知體，會減少 20% 本次挑戰獲取的「貴賓積分」。\n5、支持中途退出並保留進度，但隊伍狀態不會隨外部養成變化同步更新。進度至多保留至上一次挑戰的 7 天後，若保留期間沒有繼續挑戰則視為放棄挑戰，進度不再保留。\n\n<Title:等級補償>\n參與「列車啟程」會獲得等級補償，具體規則如下：\n  ·調查隊伍中，等級不足 60 級的喚醒體在本次挑戰中將會補償至 60 級。\n  ·調查隊伍中，技能等級不足 5 級的喚醒體在本次挑戰中將會補償至 5 級。\n  ·調查隊伍中，「瘋狂預兆」不足 6 級的喚醒體在本次挑戰中將會補償至 6 級。\n  ·調查隊伍中，「靈塑適性」不足 5 級的喚醒體在本次挑戰中將會補償至 5 級。\n  ·若守密人等級不足60級，在本次挑戰中將會補償至60級。\n\n<Title:關卡階段>\n1、單次挑戰總計分為三個階段，每個階段的主題敵人與共鳴效果將在對應範圍內隨機生成：\n  ·第一階段： 對應「忘卻篇」第一至四章內容。\n  ·第二階段： 對應「忘卻篇」第五至八章內容。\n  ·第三階段： 對應「星辰篇」第一至四章內容。\n2、擊敗階段首領後，可從隨機 3 個「時之靈擺」中擇一獲取。\n\n<Title:難度與初始造物>\n本次挑戰共設三個難度，各難度有不同的關卡獎勵和初始造物，各位守密人可以在選擇挑戰難度前了解詳細資訊。\n\n<Title:關卡獎勵>\n1、通過擊敗各難度中的精英與首領可獲取「貴賓積分」，「貴賓積分」用於提升「雅室規格」等級以獲取獎勵。\n  ·第一階段：戰勝精英/首領獲得「貴賓積分」×25/75 \n  ·第二階段：戰勝精英/首領獲得「貴賓積分」×50/150 \n  ·第三階段：戰勝精英/首領獲得「貴賓積分」×75/225 \n2、挑戰的難度越高，將會獲得越多的「貴賓積分」。\n  ·【困難難度】：完成三個階段獲得的「貴賓積分」提高 150%\n  ·【癲狂難度】：完成三個階段獲得的「貴賓積分」提高 400%\n\n<Title:賽季更新>\n1、「貴賓名錄」會記錄挑戰表現優異的守密人，每個賽季期間挑戰 1 次，並且成功獲得「貴賓積分」的守密人即可進入「貴賓名錄」。\n2、「貴賓名錄」的賽季排名會以單次挑戰獲得最多的「貴賓積分」和所用最少的「回合數」為依據，可重複挑戰以提高排名。\n3、賽季結束後，會通過郵件結算本賽季「貴賓名錄」的排名獎勵。\n4、每個賽季均會有賽季任務，完成賽季任務即可獲得豐富的獎勵。賽季任務會在每次賽季更新時重置。\n5、賽季切換時，尚在戰鬥中的關卡在完成挑戰後可以直接完成最新的賽季任務，但無法進入最新一期「貴賓名錄」。"
   },
   LanguageConfig_RailWayRulesTitle_CN = {
     Text = "疾馳的歡愉專列"
@@ -4963,19 +5088,19 @@ local Text_LanguageConfig = readonly({
     Text = "癲狂難度會有 4 個階段，前 3 個階段中每個階段有 6 場戰鬥。第 4 階段會直接挑戰最終首領。\n當前已到第 {s1} 階段-第 {s2} 場戰鬥。"
   },
   LanguageConfig_RailWayStageCrazyNowDesc_CN = {
-    Text = "目前調查中會有 3 個階段、每個階段有 6 場戰鬥。\n目前已到第 {s1} 階段-第 {s2} 場戰鬥。"
+    Text = "目前調查中會有 3 個階段，每個階段有 6 場戰鬥。\n目前已到第 {s1} 階段-第 {s2} 場戰鬥。"
   },
   LanguageConfig_RailWayStageDifficultyBuffContent1_CN = {
-    Text = "<Title:關卡獎勵>\n第一階段：擊敗精英/首領獲得「貴賓積分」×25/75 \n第二階段：擊敗精英/首領獲得「貴賓積分」×50/150 \n第三階段：擊敗精英/首領獲得「貴賓積分」×75/225 \n<Title:初始造物>\n調查開始時獲得造物「小」N「的完整相機」\n·<OrangeQuality:黃金調和>：「算力調和」帶來的算力提升效果最大為 1 點、每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n·<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%。"
+    Text = "<Title:關卡獎勵>\n第一階段：擊敗精英/首領獲得「貴賓積分」×25/75 \n第二階段：擊敗精英/首領獲得「貴賓積分」×50/150 \n第三階段：擊敗精英/首領獲得「貴賓積分」×75/225 \n<Title:初始造物>\n調查開始時獲得造物「小」N「的完整相機」\n·<OrangeQuality:黃金調和>：「算力調和」帶來的算力提升效果最大為 1 點，每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n·<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%。"
   },
   LanguageConfig_RailWayStageDifficultyBuffContent2_CN = {
-    Text = "<Title:關卡獎勵>\n挑戰的難度越高、將會獲得越多的「貴賓積分」。完成三個階段獲得的「貴賓積分」提高 150%\n<Title:初始造物>\n調查開始時獲得造物「小」N「的破舊相機」\n·<OrangeQuality:黃金調和>：「算力調和」帶來的算力提高效果最大為 1 點、每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n·<OrangeQuality:維度贈禮>：探索開始時、隨機獲得 1 個維度影像造物、手牌上限提高 1 。\n·<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%。\n·<RedQuality:暈眩徵兆>：戰鬥開始時、所有喚醒體當前狂氣與銀鑰能量降低 50%。"
+    Text = "<Title:關卡獎勵>\n挑戰的難度越高，將會獲得越多的「貴賓積分」。完成三個階段獲得的「貴賓積分」提高 150%\n<Title:初始造物>\n調查開始時獲得造物「小」N「的破舊相機」\n·<OrangeQuality:黃金調和>：「算力調和」帶來的算力提高效果最大為 1 點，每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n·<OrangeQuality:維度贈禮>：探索開始時，隨機獲得 1 個維度影像造物，手牌上限提高 1 。\n·<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%。\n·<RedQuality:暈眩徵兆>：戰鬥開始時，所有喚醒體當前狂氣與銀鑰能量降低 50%。"
   },
   LanguageConfig_RailWayStageDifficultyBuffContent3V2_CN = {
     Text = "<Title:特別挑戰>\n癲狂難度下，完成第三階段後將額外挑戰第四階段最終首領「塔薇」。\n<Title:關卡獎勵>\n挑戰的難度越高，將會獲得越多的「貴賓積分」。完成三個階段獲得的「貴賓積分」提高 400%\n擊敗最終首領「塔薇」後，可額外獲得「貴賓積分」× 1500。\n<Title:初始造物>\n調查開始時獲得造物「小」N「的混亂相機」\n·<OrangeQuality:黃金調和>：「算力調和」帶來的算力提高效果最大為 1 點，每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n·<OrangeQuality:維度贈禮>：探索開始時，隨機獲得 1 個維度影像造物，手牌上限提高 2 。\n·<OrangeQuality:受祝福儀式>：戰勝第一、第二階段的首領獎勵變更為隨機受祝福造物 3 選 1。\n·<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%。\n·<RedQuality:眩暈徵兆>：戰鬥開始時，所有喚醒體當前狂氣與銀鑰能量降低 50%。\n·<RedQuality:永夜長廊>：探索開始時，所有喚醒體的基礎狂氣與銀鑰能量上限提高 50%"
   },
   LanguageConfig_RailWayStageDifficultyBuffContent3_CN = {
-    Text = "<Title:關卡獎勵>\n挑戰的難度越高、將會獲得越多的「貴賓積分」。完成三個階段獲得的「貴賓積分」提高 400%\n<Title:初始造物>\n調查開始時獲得造物「小」N「的混亂相機」\n·<OrangeQuality:黃金調和>：「算力調和」帶來的算力提升效果最大為 1 點、每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n·<OrangeQuality:維度贈禮>：探索開始時、隨機獲得 1 個維度影像造物、手牌上限提高 2 。\n·<OrangeQuality:受祝儀式>：戰勝第一、第二階段的首領獎勵變更為隨機受祝造物 3 選 1。\n·<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%。\n·<RedQuality:暈眩徵兆>：戰鬥開始時、所有喚醒體當前狂氣與銀鑰能量降低 50%。\n·<RedQuality:永夜長廊>：探索開始時、所有喚醒體的基礎狂氣與銀鑰能量上限提高 50%"
+    Text = "<Title:關卡獎勵>\n挑戰的難度越高，將會獲得越多的「貴賓積分」。完成三個階段獲得的「貴賓積分」提高 400%\n<Title:初始造物>\n調查開始時獲得造物「小」N「的混亂相機」\n·<OrangeQuality:黃金調和>：「算力調和」帶來的算力提升效果最大為 1 點，每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n·<OrangeQuality:維度贈禮>：探索開始時，隨機獲得 1 個維度影像造物，手牌上限提高 2 。\n·<OrangeQuality:受祝儀式>：戰勝第一、第二階段的首領獎勵變更為隨機受祝造物 3 選 1。\n·<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%。\n·<RedQuality:暈眩徵兆>：戰鬥開始時，所有喚醒體當前狂氣與銀鑰能量降低 50%。\n·<RedQuality:永夜長廊>：探索開始時，所有喚醒體的基礎狂氣與銀鑰能量上限提高 50%"
   },
   LanguageConfig_RailWayStageInformationTitle_CN = {
     Text = "關卡規則說明"
@@ -4987,7 +5112,7 @@ local Text_LanguageConfig = readonly({
     Text = "貴賓積分"
   },
   LanguageConfig_RailWayStageNowDesc_CN = {
-    Text = "目前調查中會有 3 個階段、每個階段有 6 場戰鬥。\n目前已到第 {s1} 階段-第 {s2} 場戰鬥。"
+    Text = "目前調查中會有 3 個階段，每個階段有 6 場戰鬥。\n目前已到第 {s1} 階段-第 {s2} 場戰鬥。"
   },
   LanguageConfig_RailWayStageNowTitle_CN = {
     Text = "調查進度"
@@ -5114,7 +5239,7 @@ local Text_LanguageConfig = readonly({
     Text = "您使用同類型兌換碼次數達到上限。"
   },
   LanguageConfig_RedemptionTips_10607_CN = {
-    Text = "系統繁忙，請稍後重試。"
+    Text = "系統繁忙，請稍候重試。"
   },
   LanguageConfig_RedemptionTips_10608_CN = {
     Text = "您輸入的角色編號或者角色名稱錯誤，請重試。"
@@ -5132,13 +5257,13 @@ local Text_LanguageConfig = readonly({
     Text = "您不滿足此兌換碼獎勵的領取條件。"
   },
   LanguageConfig_RedemptionTips_200_CN = {
-    Text = "兌換成功！請稍後前往信箱中查收。"
+    Text = "兌換成功！請稍候前往信箱中查收。"
   },
   LanguageConfig_RedemptionTips_419_CN = {
     Text = "兌換碼不存在。"
   },
   LanguageConfig_RedemptionTips_429_CN = {
-    Text = "您的操作過於頻繁，請稍後再試。"
+    Text = "您的操作過於頻繁，請稍候再試。"
   },
   LanguageConfig_RedemptionTips_430_CN = {
     Text = "兌換碼獎勵不可用。"
@@ -5224,7 +5349,7 @@ local Text_LanguageConfig = readonly({
     Text = "切換性別功能{s1}後冷卻完畢"
   },
   LanguageConfig_RepairTipsContent_CN = {
-    Text = "修復功能將刪除所有已下載的遊戲資源，點選確認後將重新下載。\n建議僅發生在遊戲無法正常進行、閃退等問題時使用此功能。\n確認是否清除資源？"
+    Text = "修復功能將刪除所有已下載的遊戲資源，點選確認後將重新下載。\n建議僅在遊戲無法正常進行、閃退等情況下使用此功能。\n確認是否清除資源？"
   },
   LanguageConfig_RepairTipsTitle_CN = {
     Text = "資源修復"
@@ -5253,13 +5378,22 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_ReplenishEnergy_Comfirm1_CN = {Text = "確認"},
   LanguageConfig_ReplenishEnergy_Comfirm2_CN = {Text = "兌換"},
   LanguageConfig_ReplenishEnergy_ExchangeDesc1_CN = {
-    Text = "使用後、獲得「靈啡肽」× <Blue:{s1}>"
+    Text = "使用後，獲得「靈啡肽」× <Blue:{s1}>"
   },
   LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN = {
-    Text = "消耗 <Blue:「銀芯」× {s1}>、獲得「靈啡肽」× <Blue:{s2}>、今日剩餘獲取次數：<Blue:{s3}>"
+    Text = "消耗 <Blue:「銀芯」× {s1}>，獲得「靈啡肽」× <Blue:{s2}>"
   },
   LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN = {
-    Text = "單日補充次數越多、所需「銀芯」越多"
+    Text = "今日剩餘獲得次數：<Blue:{s1}>"
+  },
+  LanguageConfig_ReplenishEnergy_PayCountLimit_CN = {
+    Text = "今日購買次數已達上限"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewCountTip_CN = {
+    Text = "兌換次數"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewTitle_CN = {
+    Text = "快捷兌換"
   },
   LanguageConfig_ReplenishEnergy_Supplement_CN = {
     Text = "補充方式"
@@ -5341,10 +5475,10 @@ local Text_LanguageConfig = readonly({
     Text = "探索起點附近，會遭遇特殊的共鳴事件——【孕育之母】，選擇一張指令卡，使其獲得特殊的【孕育】刻印，但也使你獲得 3 張隨機症狀卡。\n【孕育】刻印：使卡牌獲得保留，回合結束時若在手中，獲得一張附加保留和消耗的原始複製。"
   },
   LanguageConfig_Resonance_Group_Desc_8_CN = {
-    Text = "探索起點附近、會遭遇特殊的共鳴事件——【入學儀式】、將【極夜微光】加入牌庫。\n【極夜微光】：選擇抽牌堆或棄牌堆的 1 張指令卡置入手中、並使其算力消耗變為 0。使用 1 次後消耗。"
+    Text = "探索起點附近，會遭遇特殊的共鳴事件——【入學儀式】，將【極夜微光】加入牌庫。\n【極夜微光】：選擇抽牌堆或棄牌堆的 1 張指令卡置入手中，並使其算力消耗變為 0。使用 1 次後消耗。"
   },
   LanguageConfig_Resonance_Group_Desc_9_CN = {
-    Text = "探索起點附近、會遭遇特殊的共鳴事件——【入學儀式】、將【極夜微光】加入牌庫且其繼承第八章的所有加成。"
+    Text = "探索起點附近，會遭遇特殊的共鳴事件——【入學儀式】，將【極夜微光】加入牌庫且其繼承第八章的所有加成。"
   },
   LanguageConfig_Resonance_Group_Desc_D05EX_CN = {
     Text = "獲得初始造物「科考團」：初始擁有 30 科考團人數。戰鬥開始時，將 5 張「猜疑」置入牌庫中。「猜疑」：打出後將選擇消耗不同的科考團人數，獲得不同效果。\n\n在探索的過程中，將不斷的面臨「猜疑」的抉擇，科考團人員的損失，觸發聯絡處後，還有機會獲得救援，最後安全撤離時，根據剩餘科考團人數獲得「救難勳章」，撤離人數越多「救難勳章」越強大。"
@@ -5377,10 +5511,13 @@ local Text_LanguageConfig = readonly({
     Text = "在「墨菲的幻影」事件處，將 3 張「循環的倒影」置入牌庫。\n打出「循環的倒影」時，發現一個「追憶效果」將其釋放，消耗。餘波：所有喚醒體獲得 5 點狂氣。"
   },
   LanguageConfig_Resonance_Group_Desc_x5_CN = {
-    Text = "臨時文本、星辰章五共鳴功能描述。"
+    Text = "臨時文本，星辰章五共鳴功能描述。"
   },
   LanguageConfig_Resonance_Group_Desc_x6_CN = {
     Text = "臨時文本，星辰章六共鳴功能描述。"
+  },
+  LanguageConfig_Resonance_Group_Desc_x7_CN = {
+    Text = "臨時文本，星辰章七共鳴功能描述。"
   },
   LanguageConfig_Resonance_Group_Name_1_CN = {
     Text = "孩童的歌謠"
@@ -5499,7 +5636,7 @@ local Text_LanguageConfig = readonly({
     Text = "選擇1張卡牌鑲嵌刻印"
   },
   LanguageConfig_SDKLogining_CN = {
-    Text = "「使用者中心」登入中、請稍後。"
+    Text = "「使用者中心」登入中，請稍候。"
   },
   LanguageConfig_SEWDResonance1_1_CN = {
     Text = "獲得隨機負罪造物"
@@ -5669,10 +5806,10 @@ local Text_LanguageConfig = readonly({
     Text = "連接中斷"
   },
   LanguageConfig_Server_Warn_10_CN = {
-    Text = "未找到對應密境"
+    Text = "未找到對應秘境"
   },
   LanguageConfig_Server_Warn_12_CN = {
-    Text = "密境事件配置類型填寫錯誤"
+    Text = "秘境事件配置類型填寫錯誤"
   },
   LanguageConfig_Server_Warn_14_CN = {
     Text = "黑印不足，無法購買"
@@ -5813,6 +5950,9 @@ local Text_LanguageConfig = readonly({
     Text = "鬥獸場祭祀台"
   },
   LanguageConfig_ShopName_ActivityShop20_CN = {
+    Text = "遊商的背包"
+  },
+  LanguageConfig_ShopName_ActivityShop21_CN = {
     Text = "臨時文本"
   },
   LanguageConfig_ShopName_ActivityShop3_CN = {
@@ -5871,7 +6011,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Shop_GiftBag_Exchange_CN = {Text = "兌換"},
   LanguageConfig_Shop_Now_Num_Goods_Str_CN = {
-    Text = "持有數：{s1}"
+    Text = "已擁有：{s1}"
   },
   LanguageConfig_Shop_Remove_Btn_Select_CN = {
     Text = "取消選中"
@@ -5911,6 +6051,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_SkinTurntableActivityDesc3_CN = {
     Text = "繼續抽取以獲得剩餘獎品"
+  },
+  LanguageConfig_SkinTurntableActivityOwnedTip_CN = {
+    Text = "已擁有「糖果劫案」，再次獲得將轉換為「靈魂回溯之芯」×1"
   },
   LanguageConfig_SmallPotencyDesc_CN = {
     Text = "次級啟靈（已廢棄）"
@@ -6128,6 +6271,12 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_SocializeOnLineState_Manual_CN = {
     Text = "正在查看學籍檔案..."
   },
+  LanguageConfig_SocializeOnLineState_PVPDraft_CN = {
+    Text = "正在相位對弈輪選模式…"
+  },
+  LanguageConfig_SocializeOnLineState_PVPPreBuilt_CN = {
+    Text = "正在相位對弈預組模式…"
+  },
   LanguageConfig_SocializeOnLineState_PVP_CN = {
     Text = "正在相位對弈…"
   },
@@ -6203,7 +6352,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_SpecialShopRefreshCostLabel_CN = {Text = "花費"},
   LanguageConfig_SpecialSubplotTipsText_CN = {
-    Text = "<Title:異夢視界>\n1、需要達成以下條件方可進行異夢視界：\n·完成對應的調查行動；\n·消耗「現實起點」× 7 解鎖。\n2、當異夢視界處於限時活動福利期內時、無需消耗「現實起點」即可免費解鎖。活動結束後調查進度將保留。\n3、首次完成異夢視界調查任務可以獲得無垢之芯。"
+    Text = "<Title:異夢視界>\n1、需要達成以下條件方可進行異夢視界：\n·完成對應的調查行動；\n·消耗「現實起點」× 7 解鎖。\n2、當異夢視界處於限時活動福利期內時，無需消耗「現實起點」即可免費解鎖。活動結束後調查進度將保留。\n3、首次完成異夢視界調查任務可以獲得無垢之芯。"
   },
   LanguageConfig_SpecialSubplotTipsTitle_CN = {
     Text = "規則說明"
@@ -6257,6 +6406,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_StageInitialStateTitle_CN = {
     Text = "減益效果"
   },
+  LanguageConfig_StageMadnessDifficultTipsContent_CN = {
+    Text = "前路危機四伏，潛藏著人類難以匹敵之物\n準備萬全，謹慎做出每一個抉擇\n向那些勇於挑戰黑暗與未知的人們致敬\n願銀鑰指引前路"
+  },
   LanguageConfig_StageOpenCountdownText_CN = {
     Text = "{s1}後開啟"
   },
@@ -6270,7 +6422,7 @@ local Text_LanguageConfig = readonly({
     Text = "{s1}天{s2}小時後開啟"
   },
   LanguageConfig_StarRatingRules_CN = {
-    Text = "每一關的探索會根據首領戰的回合數給予調查評價、每一關最多可獲得3顆星、累積星數可兌換「銀芯」獎勵。"
+    Text = "每一關的探索會根據首領戰的回合數給予調查評價，每一關最多可獲得3顆星，累積星數可兌換「銀芯」獎勵。"
   },
   LanguageConfig_StateEffectDesc_CN = {
     Text = "狀態說明"
@@ -6342,19 +6494,19 @@ local Text_LanguageConfig = readonly({
     Text = "該劇情線尚未解鎖，無法進入。"
   },
   LanguageConfig_StorylineGuide_10_CN = {
-    Text = "當然、混亂是一切的結局。可總有人不願放棄掙扎、不是嗎？"
+    Text = "當然，混亂是一切的結局。可總有人不願放棄掙扎，不是嗎？"
   },
   LanguageConfig_StorylineGuide_11_CN = {
     Text = "不可直視頭頂的寰宇。不可直視內心的深淵。"
   },
   LanguageConfig_StorylineGuide_12_CN = {
-    Text = "進食、是這個世界唯一的美德。"
+    Text = "進食，是這個世界唯一的美德。"
   },
   LanguageConfig_StorylineGuide_13_CN = {
-    Text = "無垠的幻夢裡沒有答案。這場夢境、到了該甦醒的時候了。"
+    Text = "無垠的幻夢裡沒有答案。這場夢境，到了該甦醒的時候了。"
   },
   LanguageConfig_StorylineGuide_14_CN = {
-    Text = "命運的舞台之上、我們將扮演的角色、從來無從選擇。"
+    Text = "命運的舞台之上，我們將扮演的角色，從來無從選擇。"
   },
   LanguageConfig_StorylineGuide_15_CN = {
     Text = "旅人啊，請悄聲步入雪夜。於無願的尖峰，見證大夢的終結。"
@@ -6372,34 +6524,34 @@ local Text_LanguageConfig = readonly({
     Text = "臨時文本"
   },
   LanguageConfig_StorylineGuide_1_CN = {
-    Text = "踏入倫蒂尼恩危險的夜霧吧、守密人。屬於你的路、於此開始。"
+    Text = "踏入倫蒂尼恩危險的夜霧吧，守密人。屬於你的路，於此開始。"
   },
   LanguageConfig_StorylineGuide_20_CN = {
     Text = "臨時文本"
   },
   LanguageConfig_StorylineGuide_2_CN = {
-    Text = "藝術家、瘋子、苦行者、痴愚之人……這座城市是屬於你的展館、蠟像們站在故事開場的地方、渴盼著你的光臨。"
+    Text = "藝術家，瘋子，苦行者，痴愚之人……這座城市是屬於你的展館，蠟像們站在故事開場的地方，渴盼著你的光臨。"
   },
   LanguageConfig_StorylineGuide_3_CN = {
-    Text = "拉伊的風雪厭棄殺戮、她等待著你、只為一場交易。她將帶給你、你無比渴求的秘密。她的價格永遠殘忍、永遠合理。"
+    Text = "拉伊的風雪厭棄殺戮，她等待著你，只為一場交易。她將帶給你，你無比渴求的秘密。她的價格永遠殘忍，永遠合理。"
   },
   LanguageConfig_StorylineGuide_4_CN = {
-    Text = "回憶吧、為回憶而戰、為回憶而死。回憶是我們的福音書、我們的墓誌銘。除了回憶、我們一無所有。"
+    Text = "回憶吧，為回憶而戰，為回憶而死。回憶是我們的福音書，我們的墓誌銘。除了回憶，我們一無所有。"
   },
   LanguageConfig_StorylineGuide_5_CN = {
-    Text = "在群星墜落以前、我們面向海洋祈禱：願平靜的濤聲護我們入夢、願我們重回故土的懷抱、長夢不醒。"
+    Text = "在群星墜落以前，我們面向海洋祈禱：願平靜的濤聲護我們入夢，願我們重回故土的懷抱，長夢不醒。"
   },
   LanguageConfig_StorylineGuide_6_CN = {
-    Text = "吟詠吧——那古老的王、已重新看見祂的王座。神聖的諭令、將為每一位虔誠的子民、帶來神的國度。"
+    Text = "吟詠吧——那古老的王，已重新看見祂的王座。神聖的諭令，將為每一位虔誠的子民，帶來神的國度。"
   },
   LanguageConfig_StorylineGuide_7_CN = {
-    Text = "聆聽、祈禱、呼喚、繁衍、服從最高貴的理想與最卑微的慾望。以母親的名義、祂得以於混沌與恐懼中長存。"
+    Text = "聆聽，祈禱，呼喚，繁衍，服從最高貴的理想與最卑微的慾望。以母親的名義，祂得以於混沌與恐懼中長存。"
   },
   LanguageConfig_StorylineGuide_8_CN = {
-    Text = "長明的燈已燃起、那幽暗的光、將為你照亮通往終途的路。"
+    Text = "長明的燈已燃起，那幽暗的光，將為你照亮通往終途的路。"
   },
   LanguageConfig_StorylineGuide_9_CN = {
-    Text = "告訴祂、你的回答。"
+    Text = "告訴祂，你的回答。"
   },
   LanguageConfig_StrongerTitle_CN = {
     Text = "通過「幕間演習」獲取素材，強化你的喚醒體吧！"
@@ -6527,7 +6679,7 @@ local Text_LanguageConfig = readonly({
     Text = "新手角色喚醒"
   },
   LanguageConfig_SummonType_14SelectPanelDesc_CN = {
-    Text = "1、角色自選喚醒：守密人可從本期角色自選喚醒活動可選的喚醒體列表中選擇 4 個喚醒體作為本次UP目標。\n2、喚醒機率UP：\n·每次透過喚醒獲取到SSR時、有50%的機率為本期選定的UP喚醒體之一。 \n·若本次喚醒獲取的SSR非本期選定的UP喚醒體、則下次透過喚醒獲取的SSR必定為本期選定的UP喚醒體。\n3、UP目標一旦選定後、本期無法再更改定向喚醒對象。"
+    Text = "1、角色自選喚醒：守密人可從本期角色自選喚醒活動可選的喚醒體列表中選擇 4 個喚醒體作為本次UP目標。\n2、喚醒機率UP：\n·每次透過喚醒獲取到SSR時，有50%的機率為本期選定的UP喚醒體之一。 \n·若本次喚醒獲取的SSR非本期選定的UP喚醒體，則下次透過喚醒獲取的SSR必定為本期選定的UP喚醒體。\n3、UP目標一旦選定後，本期無法再更改定向喚醒對象。"
   },
   LanguageConfig_SummonType_14SelectTips_CN = {
     Text = "選擇 {s1} 名「忘卻篇」限時喚醒體"
@@ -6653,7 +6805,7 @@ local Text_LanguageConfig = readonly({
     Text = "超限爆發"
   },
   LanguageConfig_SweepRuleTxt_CN = {
-    Text = "<Title:重現>\n·重現可以立即獲得該關卡的任務報酬。\n·每次重現需消耗等同於進行調查所需的「靈啡肽」或獎勵次數。\n<Title:解鎖條件>\n·不同關卡解鎖重現的條件不同、在未解鎖時守密人可以查看重現彈窗中的解鎖方式提示。"
+    Text = "<Title:重現>\n·重現可以立即獲得該關卡的任務報酬。\n·每次重現需消耗等同於進行調查所需的「靈啡肽」或獎勵次數。\n<Title:解鎖條件>\n·不同關卡解鎖重現的條件不同，在未解鎖時守密人可以查看重現彈窗中的解鎖方式提示。"
   },
   LanguageConfig_SweepTipsAllTasksNotClearTxt_CN = {
     Text = "通關後，「成就獎勵」完成度達到100%解鎖"
@@ -6676,6 +6828,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_TDJZMainDia1_CN = {
     Text = "永夜將至，光沐得贖"
   },
+  LanguageConfig_TagRemaining_CN = {Text = "剩餘"},
   LanguageConfig_TalentActivationConditionPrompt_CN = {
     Text = "需要滿足啟動條件"
   },
@@ -6850,7 +7003,7 @@ local Text_LanguageConfig = readonly({
     Text = "可派遣隊伍不足"
   },
   LanguageConfig_Task_GoldShop_Rules_CN = {
-    Text = "<Title:【金券兌換規則】>\n·金券兌換商店每日9點重置【UTC+8】。\n·守密人可以消耗一定數量的「薔薇金券」、來刷新金券兌換商店的庫存。\n·每次重置最多可以手動刷新5次、消耗的「薔薇金券」數量遞增。\n·當守密人調查等級提升時、金券兌換商品會隨之升級並解鎖新內容。"
+    Text = "<Title:【金券兌換規則】>\n·金券兌換商店每日9點重置【UTC+8】。\n·守密人可以消耗一定數量的「薔薇金券」，來刷新金券兌換商店的庫存。\n·每次重置最多可以手動刷新5次，消耗的「薔薇金券」數量遞增。\n·當守密人調查等級提升時，金券兌換商品會隨之升級並解鎖新內容。"
   },
   LanguageConfig_Task_Module_Btn_CN = {
     Text = "任務入口"
@@ -7091,11 +7244,11 @@ local Text_LanguageConfig = readonly({
     Text = "規則說明"
   },
   LanguageConfig_TrinketConversionRule_CN = {
-    Text = "<Title:轉錄>\n·轉錄可以更改密契副屬性的種類和數值、對主屬性的種類和數值沒有影響。\n·轉錄時、副屬性的種類可以與主屬性重複、副屬間的種類也可以重複。\n·轉錄時、副屬性將會獲得不同強度的數值。\n·守密人解鎖密契轉錄後、通過任何方式新獲得的密契都將自動免費轉錄一次。\n\n<Title:鎖定>\n·轉錄時、如果想保留某些副屬性、可以點擊副屬性旁的鎖定按鈕進行鎖定、上鎖副屬性的種類和數值在轉錄時將會進行保留。\n·最多可同時對兩個副屬性進行鎖定。\n·鎖定1條屬性時、需要額外消耗相應的「密契殘本」× 20；鎖定2條屬性時、需要額外消耗「追憶羽筆」× 10。\n·選擇鎖定1條屬性時、可以勾選「消耗追憶羽筆補足殘本」；勾選後、若當前「密契殘本」不足、將自動消耗相應數量的追憶羽筆進行轉錄。"
+    Text = "<Title:轉錄>\n·轉錄可以更改密契副屬性的種類和數值，對主屬性的種類和數值沒有影響。\n·轉錄時，副屬性的種類可以與主屬性重複，副屬間的種類也可以重複。\n·轉錄時，副屬性將會獲得不同強度的數值。\n·守密人解鎖密契轉錄後，通過任何方式新獲得的密契都將自動免費轉錄一次。\n\n<Title:鎖定>\n·轉錄時，如果想保留某些副屬性，可以點擊副屬性旁的鎖定按鈕進行鎖定，上鎖副屬性的種類和數值在轉錄時將會進行保留。\n·最多可同時對兩個副屬性進行鎖定。\n·鎖定1條屬性時，需要額外消耗相應的「密契殘本」× 20；鎖定2條屬性時，需要額外消耗「追憶羽筆」× 10。\n·選擇鎖定1條屬性時，可以勾選「消耗追憶羽筆補足殘本」；勾選後，若當前「密契殘本」不足，將自動消耗相應數量的追憶羽筆進行轉錄。"
   },
   LanguageConfig_TrinketConversion_CN = {Text = "轉錄"},
   LanguageConfig_TrinketCopyRules_CN = {
-    Text = "1、禁忌纂錄內通關關卡後可以獲得「密契」！\n2、不同推薦等級的關卡可以獲得不同數量的「密契」。\n·推薦等級 25 級的關卡可以獲得「密契」× 1。\n·推薦等級 35 級的關卡可以獲得「密契」× 2。\n·推薦等級 45 級的關卡可以獲得「密契」× 3。\n3、完成關卡挑戰後解鎖重現、重現可以立即獲得該關卡的任務報酬。每次重現需消耗等同於進行調查所需的「靈啡肽」。\n4、每通關一章調查事件就解鎖一個密契關卡。\n5、若三星通關高難度關卡、則較低難度的關卡挑戰進度會自動標記為三星通關。"
+    Text = "1、禁忌纂錄內通關關卡後可以獲得「密契」！\n2、不同推薦等級的關卡可以獲得不同數量的「密契」。\n·推薦等級 25 級的關卡可以獲得「密契」× 1。\n·推薦等級 35 級的關卡可以獲得「密契」× 2。\n·推薦等級 45 級的關卡可以獲得「密契」× 3。\n3、完成關卡挑戰後解鎖重現，重現可以立即獲得該關卡的任務報酬。每次重現需消耗等同於進行調查所需的「靈啡肽」。\n4、每通關一章調查事件就解鎖一個密契關卡。\n5、若三星通關高難度關卡，則較低難度的關卡挑戰進度會自動標記為三星通關。"
   },
   LanguageConfig_TrinketDecomposeEmptyTips_CN = {
     Text = "暫無可分解的密契"
@@ -7107,9 +7260,7 @@ local Text_LanguageConfig = readonly({
     Text = "暫無屬性"
   },
   LanguageConfig_TrinketEquipped_CN = {Text = "已裝備"},
-  LanguageConfig_TrinketFilterMainAttrTitle_CN = {
-    Text = "主屬性：(主屬性受位置影響)"
-  },
+  LanguageConfig_TrinketFilterMainAttrTitle_CN = {Text = "主屬性"},
   LanguageConfig_TrinketFilterSubAttrTitle_CN = {Text = "副屬性"},
   LanguageConfig_TrinketFilterSuitTitle_CN = {Text = "套裝"},
   LanguageConfig_TrinketGetNewEntries_CN = {
@@ -7314,7 +7465,7 @@ local Text_LanguageConfig = readonly({
     Text = "敬請期待"
   },
   LanguageConfig_UltraPotencyDesc_CN = {
-    Text = "喚醒體人格深化達到 +12 時會激活「最終法則」、激活後可獲得一些獨特的效果。"
+    Text = "喚醒體人格深化達到 +12 時會激活「最終法則」，激活後可獲得一些獨特的效果。"
   },
   LanguageConfig_UltraPotencyKeywords_CN = {
     Text = "<UltraPotencyKeywords:最終法則>"
@@ -7447,7 +7598,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_WeaponUnequip_CN = {Text = "未裝備"},
   LanguageConfig_Weapon_Suggest_Btn_CN = {Text = "推薦"},
   LanguageConfig_WeekChallengeInstructions_CN = {
-    Text = "<Title:【無光之境】>\n·「無光之境」是一系列高難度調查關卡。守密人戰勝最終首領完成調查後、可領取豐厚的調查獎勵。守密人在「無光之境」的挑戰不會消耗「靈啡肽」。\n\n<Title:【挑戰規則】>\n·守密人戰勝密境最終首領完成調查後、可以獲取相應星級的調查評價。隨著調查評分星級的提升、可以獲得不同的獎勵。\n·在不同的「無光之境」關卡中、守密人會獲得獨特的初始造物支持、僅在當前「無光之境」關卡內生效。\n·在同一「無光之境」關卡中、守密人成功通關某一密境關卡後、將記錄當前編隊所使用的喚醒體。相同的喚醒體無法在其他密境關卡中上場。\n·守密人可對已經通關的密境關卡進行進度重置、重置後該密境下通關使用的角色以及星級記錄將會被清除、守密人可重新進行編隊調整並繼續挑戰。"
+    Text = "<Title:【無光之境】>\n·「無光之境」是一系列高難度調查關卡。守密人戰勝最終首領完成調查後，可領取豐厚的調查獎勵。守密人在「無光之境」的挑戰不會消耗「靈啡肽」。\n\n<Title:【挑戰規則】>\n·守密人戰勝密境最終首領完成調查後，可以獲取相應星級的調查評價。隨著調查評分星級的提升，可以獲得不同的獎勵。\n·在不同的「無光之境」關卡中，守密人會獲得獨特的初始造物支持，僅在當前「無光之境」關卡內生效。\n·在同一「無光之境」關卡中，守密人成功通關某一密境關卡後，將記錄當前編隊所使用的喚醒體。相同的喚醒體無法在其他密境關卡中上場。\n·守密人可對已經通關的密境關卡進行進度重置，重置後該密境下通關使用的角色以及星級記錄將會被清除，守密人可重新進行編隊調整並繼續挑戰。"
   },
   LanguageConfig_WeekChallengeNotReached_1_CN = {
     Text = "尚未達到下一階段的獎勵要求或所有獎勵均已被領取"
@@ -7500,7 +7651,7 @@ local Text_LanguageConfig = readonly({
     Text = "所有原初之視的分身均已被消滅"
   },
   LanguageConfig_WorldstageShopRelicStrength_CN = {
-    Text = "花費黑印將白銀造物強化為黃金，每次強化花費黑印都會提高。"
+    Text = "花費黑印將白銀造物強化為黃金，每次強化花費的黑印都會提高。"
   },
   LanguageConfig_XLMainDia1_CN = {
     Text = "哼，就憑你們"
@@ -7521,7 +7672,7 @@ local Text_LanguageConfig = readonly({
     Text = "我還……沒有輸！"
   },
   LanguageConfig_XuanWoHuodong1_CN = {
-    Text = "面對突然來找你玩的小煤球二世、你的選擇是……"
+    Text = "面對突然來找你玩的小煤球二世，你的選擇是……"
   },
   LanguageConfig_chaotype2_pack_select_title_CN = {
     Text = "選擇一組鑰令依次釋放"
@@ -7542,10 +7693,10 @@ local Text_LanguageConfig = readonly({
     Text = "檢測到違規行為，請前往【客服入口】聯繫客服進行申訴。"
   },
   LanguageConfig_risk_error_msg_maliciousEnv_CN = {
-    Text = "設備或網路環境異常，請稍後再試。"
+    Text = "設備或網路環境異常，請稍候再試。"
   },
   LanguageConfig_risk_error_msg_requestLimit_CN = {
-    Text = "系統繁忙，請稍後再試。"
+    Text = "系統繁忙，請稍候再試。"
   },
   LanguageConfig_setUp_CN = {Text = "設置"},
   LanguageConfig_statistic_battle_filter_all_CN = {

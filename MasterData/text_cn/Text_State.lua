@@ -335,7 +335,7 @@ local Text_State = readonly({
     Text = "鱼群飞跃额外触发"
   },
   State_117883_Desc = {
-    Text = "达到 5 层后，立即封印全体唤醒体，将意图更换为：「利莫里亚的荣光！+」。"
+    Text = "达到 5 层后，立即对所有唤醒体施加 1 层<Exalt_Seal:狂气封印>，将意图更换为：「利莫里亚的荣光！+」。"
   },
   State_117883_Name = {Text = "呼唤"},
   State_117885_Desc = {
@@ -574,7 +574,7 @@ local Text_State = readonly({
     Text = "互助契约：利莫里亚"
   },
   State_119077_Desc = {
-    Text = "「呼唤」达到 5 层后，立即封印所有唤醒体。"
+    Text = "「呼唤」达到 5 层后，立即对所有唤醒体施加 1 层<Exalt_Seal:狂气封印>。"
   },
   State_119077_Name = {
     Text = "弥利亚姆觉醒！"
@@ -674,9 +674,6 @@ local Text_State = readonly({
     Text = "镇定自若"
   },
   State_119366_Desc = {
-    Text = "弃置后回到手中"
-  },
-  State_119366_Name = {
     Text = "弃置后回到手中"
   },
   State_119367_Name = {
@@ -852,7 +849,7 @@ local Text_State = readonly({
     Text = "造成的主动和触腕伤害降低 35%，玩家当前生命高于 50%时清除。"
   },
   State_119960_Name = {
-    Text = "<PurpleKeyWord:腐朽>"
+    Text = "<RedKeyWord:腐朽>"
   },
   State_120215_Desc = {
     Text = "在守密人回合开始时对其等同于「<Abyssallock:梦境桎梏>」层数的手牌施加 1 层<SlowIconKeywords:迟缓>。每次「乐园帷幕」被主动伤害击破都会降低 1 层，并使击破的唤醒体「完全封印」 1 回合。"
@@ -1028,13 +1025,13 @@ local Text_State = readonly({
   State_121151_Name = {
     Text = "<SeastriderCurse:蹈海者咒怨>"
   },
-  State_121210_Name = {
+  State_121210_Desc = {
     Text = "给予全体敌方负面<PVPWonderfulEffectKeywords:奇妙效果>，生效 2 次"
   },
-  State_121211_Name = {
+  State_121211_Desc = {
     Text = "抽 2 张牌，获得 2 算力"
   },
-  State_121212_Name = {
+  State_121212_Desc = {
     Text = "给予全体友方正面<PVPWonderfulEffectKeywords:奇妙效果>，生效 2 次"
   },
   State_121213_Desc = {
@@ -1052,16 +1049,16 @@ local Text_State = readonly({
   State_121365_Desc = {
     Text = "额外承受 [Layer]％ 触腕伤害。"
   },
-  State_121377_Name = {
+  State_121377_Desc = {
     Text = "<RetainIconKeywords:保留>：每回合开始时获得 500点银钥能量"
   },
-  State_121378_Name = {
+  State_121378_Desc = {
     Text = "<RetainIconKeywords:保留>：所有唤醒体造成的生命回复和护盾提高40%"
   },
-  State_121380_Name = {
+  State_121380_Desc = {
     Text = "<RetainIconKeywords:保留>：所有唤醒体造成狂气提高 50%"
   },
-  State_121719_Name = {
+  State_121719_Desc = {
     Text = "<RippleKeywords:余波>：抽 1 张牌，获得 [DescArg1] 点临时<PowerIconKeywords:力量>"
   },
   State_121734_Desc = {
@@ -1107,7 +1104,7 @@ local Text_State = readonly({
     Text = "诡谲之奔流"
   },
   State_121797_Desc = {
-    Text = "造成的所有伤害、治疗与护盾效果降低 10%，上限 2 层，无法驱散，痴醉最后的施加者死亡后会移除被施加者的所有痴醉。"
+    Text = "造成的所有伤害、治疗与护盾效果降低 10%，上限 2 层，无法驱散，击杀<StatusApplier:>时移除被施加者的所有痴醉。"
   },
   State_121797_Name = {
     Text = "<PVPLostSoulKeyWords:痴醉>"
@@ -1125,7 +1122,7 @@ local Text_State = readonly({
   State_121850_Name = {
     Text = "戈利亚·支援"
   },
-  State_121863_Name = {
+  State_121863_Desc = {
     Text = "<RippleKeywords:余波>：抽 2 张牌"
   },
   State_121878_Name = {
@@ -1182,7 +1179,7 @@ local Text_State = readonly({
   State_122654_Name = {
     Text = "每次回合开始和行动结束后会试图重置空的玩家牌库，若不为空则不重置。__「仅开发用」"
   },
-  State_122706_Name = {
+  State_122706_Desc = {
     Text = "<CardKeyWord:重逢心愿>"
   },
   State_122707_Desc = {
@@ -1396,7 +1393,7 @@ local Text_State = readonly({
     Text = "监听测试2"
   },
   State_124748_Desc = {
-    Text = "敌人打出<BurningKeywords:燃烧>卡牌时，使自身获得 1 层<MonsterExFlameKeywords:爆炎>，但临时降低 [DescArg1] <PowerIconKeywords:力量>。"
+    Text = "敌人打出<BurningKeywords:燃烧>卡牌时，使自身获得 1 层<MonsterExFlameKeywords:爆炎>，但临时降低 [DescArg1] <ExhaustionIconKeywords:力量>。"
   },
   State_124748_Name = {
     Text = "不熄之焰"
@@ -1477,7 +1474,7 @@ local Text_State = readonly({
   },
   State_124887_Name = {Text = "纺织"},
   State_124888_Desc = {
-    Text = "每次打出卡牌后变化为敌方手中的随机「技能」，并使其算力消耗 -2。"
+    Text = "每次打出卡牌后变化为敌方手中的随机「技能」，并使其算力消耗 -1。"
   },
   State_124888_Name = {
     Text = "<CardKeyWord:预言>"
@@ -1488,7 +1485,7 @@ local Text_State = readonly({
   State_124890_Name = {
     Text = "永世编织之网"
   },
-  State_124892_Name = {
+  State_124892_Desc = {
     Text = "<CardKeyWord:预言>"
   },
   State_124916_Desc = {
@@ -1570,7 +1567,7 @@ local Text_State = readonly({
     Text = "双翼初张"
   },
   State_125934_Desc = {
-    Text = "消耗算力时，获得的银钥能量降低 50%。 塔微造成未被格挡的伤害后，将 1 张「<DerivativeCardKeywords_131:真·轮回悖论>」置入手中。"
+    Text = "消耗算力时，获得的银钥能量降低 50%。 塔薇造成未被格挡的伤害后，将 1 张「<DerivativeCardKeywords_131:真·轮回悖论>」置入手中。"
   },
   State_125934_Name = {
     Text = "穿越银钥之门"
@@ -2121,13 +2118,10 @@ local Text_State = readonly({
   State_130387_Name = {
     Text = "命运的葬礼"
   },
-  State_130388_Name = {
+  State_130388_Desc = {
     Text = "<RetainIconKeywords:保留>：获得 [DescArg1] 银钥能量"
   },
   State_130389_Desc = {
-    Text = "打出后使所有唤醒体获得 [DescArg1] 点狂气"
-  },
-  State_130389_Name = {
     Text = "打出后使所有唤醒体获得 [DescArg1] 点狂气"
   },
   State_130390_Desc = {
@@ -2453,7 +2447,7 @@ local Text_State = readonly({
   State_132669_Name = {
     Text = "命定超维α"
   },
-  State_132840_Name = {
+  State_132840_Desc = {
     Text = "「24」的指令卡人格效果加成翻倍。释放狂气爆发后，人格加成翻倍效果本回合失效"
   },
   State_132891_Desc = {
@@ -2502,7 +2496,7 @@ local Text_State = readonly({
     Text = "<CutKeywords:命运裁断>"
   },
   State_133395_Desc = {
-    Text = "接下来打出的下 [Layer] 张指令卡触发「维度穿梭」。"
+    Text = "接下来打出的 [Layer] 张指令卡触发「维度穿梭」。"
   },
   State_133395_Name = {
     Text = "维度穿梭"
@@ -2536,12 +2530,6 @@ local Text_State = readonly({
   },
   State_133994_Name = {
     Text = "奇点棱镜"
-  },
-  State_133998_Desc = {
-    Text = "此卡牌造成的伤害、护盾、力量变化提高 [DescArg2]％，触腕伤害、生命回复、固定中毒、固定反击的最终效果提高 [DescArg1]%，回合结束或打出后移除。"
-  },
-  State_133998_Name = {
-    Text = "<TempPowerKeywords1:临时强化 [DescArg1]>"
   },
   State_133999_Desc = {
     Text = "每拥有 1 层使该卡牌造成的伤害、固定力量和触腕伤害提高、固定中毒、固定反击最终效果提高 2%；固定护盾、固定生命回复、力量降低的最终效果提高 1%，回合结束或打出后移除。"
@@ -2644,7 +2632,7 @@ local Text_State = readonly({
     Text = "装备者造成的护盾提高 <WeaponEffect_Num:[StateArg1]%>，装备者造成「追击」时 + <WeaponEffect_Num:[StateArg2]%> 临时强效，每回合最多生效 5 次。"
   },
   State_134384_Desc = {
-    Text = "接下来打出的下 [Layer] 张指令卡触发「维度穿梭」。"
+    Text = "接下来打出的 [Layer] 张指令卡触发「维度穿梭」。"
   },
   State_134384_Name = {
     Text = "维度穿梭"
@@ -2661,16 +2649,16 @@ local Text_State = readonly({
   State_134391_Name = {
     Text = "<SingularityKeywords3:维度穿梭>"
   },
-  State_135232_Name = {
+  State_135232_Desc = {
     Text = "<AwakerCard_24Lost:<SingularityKeywords:奇点折跃>：本回合剩余时间内其他唤醒体打出指令卡后，消耗 1 层<SilkKeywords:织命>释放「<DerivativeCardKeywords_144:无尽线缕>」追击>"
   },
-  State_135233_Name = {
+  State_135233_Desc = {
     Text = "<SingularityKeywords:奇点折跃>：本回合剩余时间内其他唤醒体打出指令卡后，消耗 1 层<SilkKeywords:织命>释放「<DerivativeCardKeywords_144:无尽线缕>」追击"
   },
-  State_135919_Name = {
+  State_135919_Desc = {
     Text = "<AwakerCard_24Lost:<SingularityKeywords:奇点折跃>：本回合剩余时间内其他唤醒体打出指令卡后，消耗 1 层<SilkKeywords:织命>释放「<DerivativeCardKeywords_144:无尽线缕>」追击>"
   },
-  State_135920_Name = {
+  State_135920_Desc = {
     Text = "<SingularityKeywords:奇点折跃>：本回合剩余时间内其他唤醒体打出指令卡后，消耗 1 层<SilkKeywords:织命>释放「<DerivativeCardKeywords_144:无尽线缕>」追击"
   },
   State_135921_Desc = {
@@ -2698,10 +2686,10 @@ local Text_State = readonly({
     Text = "<KaiHuajishu:羽种>"
   },
   State_139688_Desc = {
-    Text = "队伍唯一：算力上限 +1，同类效果无法叠加。装备者每有 10 点基础狂气，造成的固定<Corrosion:侵蚀>效果提高 <WeaponEffect_Num:[StateArg1]%>，造成的胚胎融合提高 <WeaponEffect_Num:[Float:StateArg2]％>。"
+    Text = "队伍唯一：算力上限 +1，同类效果无法叠加。装备者每有 10 点基础狂气，造成的固定<Corrosion:侵蚀>效果提高 <WeaponEffect_Num:[StateArg1]%>，造成的<EmbryoFusionIconKeywords:胚胎融合>提高 <WeaponEffect_Num:[Float:StateArg2]％>。"
   },
   State_139688_WeaponDesc = {
-    Text = "算力上限 +1，同类效果无法叠加。装备者每有 10 点基础狂气，造成的固定<Corrosion:侵蚀>效果提高 <WeaponEffect_Num:[StateArg1]%>，造成的胚胎融合提高 <WeaponEffect_Num:[Float:StateArg2]％>。"
+    Text = "算力上限 +1，同类效果无法叠加。装备者每有 10 点基础狂气，造成的固定<Corrosion:侵蚀>效果提高 <WeaponEffect_Num:[StateArg1]%>，造成的<EmbryoFusionIconKeywords:胚胎融合>提高 <WeaponEffect_Num:[Float:StateArg2]％>。"
   },
   State_139689_Desc = {
     Text = "队伍唯一：使用「猩红熔炉」后，装备者获得 <WeaponEffect_Num:[StateArg1]%> 基础狂气的狂气，3 回合冷却。"
@@ -2710,7 +2698,7 @@ local Text_State = readonly({
     Text = "使用「猩红熔炉」后，装备者获得 <WeaponEffect_Num:[StateArg1]%> 基础狂气的狂气，3 回合冷却。"
   },
   State_139977_Desc = {
-    Text = "本回合若打出「打击」，则「打击」+ [DescArg1]% 伤害贯穿；否则回合结束 +[Layer] 屏障。"
+    Text = "本回合内「打击」对目标身后的敌方也造成一半伤害，若没有打出「打击」则回合结束 +[Layer] 屏障。"
   },
   State_139977_Name = {Text = "星兽"},
   State_140063_Desc = {
@@ -2909,7 +2897,7 @@ local Text_State = readonly({
   State_140873_Name = {
     Text = "<AdaptKeywords:适应>"
   },
-  State_140877_Name = {
+  State_140877_Desc = {
     Text = "额外生效 [DescArg1] 次"
   },
   State_141468_Desc = {
@@ -3117,18 +3105,6 @@ local Text_State = readonly({
   State_142954_Name = {
     Text = "算力上限"
   },
-  State_143002_Desc = {
-    Text = "<PVPWeaponKeywords:命轮>：未配置"
-  },
-  State_143002_Name = {
-    Text = "撒托古亚SR(临时文本)"
-  },
-  State_143004_Desc = {
-    Text = "<PVPWeaponKeywords:命轮>：未配置"
-  },
-  State_143004_Name = {
-    Text = "撒托古亚专武(临时文本)"
-  },
   State_143005_Desc = {
     Text = "<PVPWeaponKeywords:命轮>：未配置"
   },
@@ -3175,12 +3151,6 @@ local Text_State = readonly({
   State_143012_Name = {
     Text = "夏塔克鸟SR(临时文本)"
   },
-  State_143013_Desc = {
-    Text = "<PVPWeaponKeywords:命轮>：未配置"
-  },
-  State_143013_Name = {
-    Text = "本源奥吉尔SR(临时文本)"
-  },
   State_143014_Desc = {
     Text = "<PVPWeaponKeywords:命轮>：「狂气爆发」前损失 25% 当前生命；「狂气爆发」后对全体敌方造成 [StateArg1] 伤害并汲取等量生命。"
   },
@@ -3199,23 +3169,11 @@ local Text_State = readonly({
   State_143017_Name = {
     Text = "兰提戈斯专武(临时文本)"
   },
-  State_143018_Desc = {
-    Text = "<PVPWeaponKeywords:命轮>：未配置"
-  },
-  State_143018_Name = {
-    Text = "本源图鲁SR(临时文本)"
-  },
   State_143019_Desc = {
-    Text = "<PVPWeaponKeywords:命轮>：「狂气爆发」后使敌方全体施加 [StateArg1] 层<PVPBless:赐福>。"
+    Text = "<PVPWeaponKeywords:命轮>：「狂气爆发」后对敌方全体施加 [StateArg1] 层<PVPBless:赐福>。"
   },
   State_143019_Name = {
     Text = "恬美的真相"
-  },
-  State_143020_Desc = {
-    Text = "<PVPWeaponKeywords:命轮>：未配置"
-  },
-  State_143020_Name = {
-    Text = "本源奥吉尔专武(临时文本)"
   },
   State_143022_Desc = {
     Text = "<PVPWeaponKeywords:命轮>：未配置"
@@ -3236,13 +3194,13 @@ local Text_State = readonly({
     Text = "明悟因果"
   },
   State_143331_Desc = {
-    Text = "下回合结束前为<StatusApplier:>承受一半伤害的生命损失，此状态每个队伍唯一，绑定双方任意一人死亡时移除该效果，无法驱散。"
+    Text = "下回合结束前为<StatusApplier:>承受一半伤害的生命损失，此状态每个队伍唯一，绑定此单位或<StatusApplier:>任意一人死亡时移除该效果，无法驱散。"
   },
   State_143331_Name = {
     Text = "承受伤害"
   },
   State_143333_Desc = {
-    Text = "下回合开始前<StatusApplier:>为其承受一半伤害的生命损失，此状态每个队伍唯一，绑定双方任意一人死亡时移除该效果，无法驱散。"
+    Text = "下回合开始前<StatusApplier:>为其承受一半伤害的生命损失，此状态每个队伍唯一，绑定此单位或<StatusApplier:>任意一人死亡时移除该效果，无法驱散。"
   },
   State_143333_Name = {
     Text = "伤害转移"
@@ -3271,7 +3229,7 @@ local Text_State = readonly({
   State_143387_Name = {
     Text = "伤害转移"
   },
-  State_143406_Name = {
+  State_143406_Desc = {
     Text = "此卡牌额外生效 [DescArg1] 次"
   },
   State_143408_Desc = {
@@ -3440,7 +3398,7 @@ local Text_State = readonly({
     Text = "<WormGrowth:饱餐>"
   },
   State_145229_Desc = {
-    Text = "你也是赐福的一部分哦~。可被卡拉布狂气爆发消耗获得增益，该状态至多积攒 5 层。战斗结束后不清除"
+    Text = "你也是赐福的一部分哦~。可被卡拉布狂气爆发消耗获得增益，该状态至多积攒 5 层，战斗结束后不清除。"
   },
   State_145229_Name = {
     Text = "<SacrificialMark:供奉>"
@@ -3612,11 +3570,6 @@ local Text_State = readonly({
   State_145693_WeaponDesc = {
     Text = "卡牌不会在弃牌阶段进入弃牌堆，而是保留在手牌中。"
   },
-  State_145694_Desc = {Text = "——"},
-  State_145694_Name = {
-    Text = "与黑沼共生"
-  },
-  State_145694_WeaponDesc = {Text = "——"},
   State_145698_Desc = {
     Text = "优先攻击锁定的<StatusApplier:>，选择单体目标时仅能选择锁定目标，忽略嘲讽和隐匿。"
   },
@@ -3632,7 +3585,7 @@ local Text_State = readonly({
     Text = "<WormGrowth1:饱餐>"
   },
   State_145710_Desc = {
-    Text = "你也是赐福的一部分哦~。可被卡拉布狂气爆发消耗获得增益，该状态至多积攒 5 层。战斗结束后不清除"
+    Text = "你也是赐福的一部分哦~。可被卡拉布狂气爆发消耗获得增益，该状态至多积攒 5 层，战斗结束后不清除。"
   },
   State_145710_Name = {
     Text = "<SacrificialMark1:供奉>"
@@ -3644,7 +3597,7 @@ local Text_State = readonly({
     Text = "回溯后生命变化"
   },
   State_146041_Desc = {
-    Text = "该唤醒体感觉脱离了尘世的喧嚣。\n·回合结束之前无法进行任何行动，减免99%伤害，若目标没有抗性则会使目标获得抗性。\n·效果结束对全体友方其造成 <Damage:[Layer]> 纯粹伤害。\n·若施加时目标拥有抗性，则立即结束忽悠且对目标伤害翻倍。"
+    Text = "该唤醒体感觉脱离了尘世的喧嚣。\n·回合结束之前无法进行任何行动，减免99%伤害，若目标没有抗性则会使目标获得抗性。\n·效果结束对全体友方造成 <Damage:[Layer]> 纯粹伤害。\n·若施加时目标拥有抗性，则立即结束忽悠且对目标伤害翻倍。"
   },
   State_146041_Name = {Text = "忽悠"},
   State_146043_Desc = {
@@ -3708,18 +3661,18 @@ local Text_State = readonly({
     Text = "<Shimieluotanhuodong1:战意>"
   },
   State_146154_Desc = {
-    Text = "让该唤醒体感觉良好，其会有「技能」被被变化为「赐福?」，变化后消耗等量层数。"
+    Text = "让该唤醒体感觉良好，其会有「技能」被变化为「赐福?」，变化后消耗等量层数。"
   },
   State_146154_Name = {
     Text = "<PVPBlessColour:赐福>"
   },
   State_146155_Desc = {
-    Text = "该唤醒体感觉良好。\n·接下来会有 [Layer] 张「技能」被被变化为「赐福?」，变化后消耗等量层数。"
+    Text = "该唤醒体感觉良好。\n·接下来会有 [Layer] 张「技能」被变化为「赐福?」，变化后消耗等量层数。"
   },
   State_146155_Name = {Text = "赐福"},
   State_146155_WeaponDesc = {Text = "否"},
   State_146202_Desc = {
-    Text = "让该唤醒体感觉脱离了尘世的喧嚣。\n·回合结束之前无法进行任何行动，减免99%伤害，若目标没有抗性则会使目标获得抗性。\n·效果结束对全体友方其造成等量层数纯粹伤害。\n·若施加时目标拥有抗性，则立即结束忽悠且对目标伤害翻倍。"
+    Text = "让该唤醒体感觉脱离了尘世的喧嚣。\n·回合结束之前无法进行任何行动，减免99%伤害，若目标没有抗性则会使目标获得抗性。\n·效果结束对全体友方造成等量层数纯粹伤害。\n·若施加时目标拥有抗性，则立即结束忽悠且对目标伤害翻倍。"
   },
   State_146202_Name = {
     Text = "<CardKeyWord:忽悠>"
@@ -3863,7 +3816,7 @@ local Text_State = readonly({
     Text = "下一张打出的<DerivativeCardKeywords_152:「仙女恩赐」>的<Blessing:恩赐>效果提高 50%"
   },
   State_147737_Desc = {
-    Text = "<PVPWeaponKeywords:命轮>：装备时获得 [StateArg1] <MaxHPKeywords:最大生命>。回合开始时，对全体敌方造成 <Damage:[Damage:StateArg2]> <PVPBleedingKeywords:出血>伤害，"
+    Text = "<PVPWeaponKeywords:命轮>：装备时获得 [StateArg1] <MaxHPKeywords:最大生命>。回合开始时，对全体敌方造成 <Damage:[Damage:StateArg2]> <PVPBleedingKeywords:出血>伤害。"
   },
   State_147737_Name = {
     Text = "从黑暗到黑暗"
@@ -3899,7 +3852,7 @@ local Text_State = readonly({
     Text = "状态@卡拉布活动添加临时钥能上限_普通混沌"
   },
   State_147797_Desc = {
-    Text = "可能获得或失去狂气、<PowerIconKeywords:力量>、生命值、银钥能量和算力与抽牌。"
+    Text = "可能获得或失去狂气、生命值、银钥能量、算力与抽牌，也可能获得<PowerIconKeywords:力量>或使<ExhaustionIconKeywords:力量>降低。"
   },
   State_147797_Name = {
     Text = "皇家玛丽巧克力"
@@ -3910,22 +3863,22 @@ local Text_State = readonly({
   State_147800_Name = {
     Text = "皇家玛丽巧克力"
   },
-  State_147869_Name = {
+  State_147869_Desc = {
     Text = "抽 [Layer] 张牌"
   },
-  State_147870_Name = {
+  State_147870_Desc = {
     Text = "对所有敌人造成 [Layer] 回合虚弱"
   },
-  State_147871_Name = {
+  State_147871_Desc = {
     Text = "获得 [Energy:DescArg1] 点狂气"
   },
-  State_147872_Name = {
+  State_147872_Desc = {
     Text = "对所有敌人造成 [Layer] 回合易伤"
   },
-  State_147873_Name = {
+  State_147873_Desc = {
     Text = "获得 [Layer] 算力"
   },
-  State_147874_Name = {
+  State_147874_Desc = {
     Text = "获得 [Block:DescArg1] 护盾"
   },
   State_147962_Desc = {
@@ -3951,7 +3904,7 @@ local Text_State = readonly({
     Text = "神启新约"
   },
   State_147971_Desc = {
-    Text = "这位唤醒体还未觉醒…即将被击倒时会回复生命并获得 1 层<InvincibleUntilRoused:银芯固化>，觉醒后清除<InvincibleUntilRoused:银芯固化>并以真正的形态开始战斗。"
+    Text = "这位唤醒体还未觉醒…即将被击倒时会回复生命并获得 1 层<InvincibleUntilRoused:银芯固化>，释放觉醒后，回合结束时清除<InvincibleUntilRoused:银芯固化>并以真正的形态开始战斗。"
   },
   State_147971_Name = {
     Text = "尚未觉醒"
@@ -3981,25 +3934,13 @@ local Text_State = readonly({
     Text = "苦痛救赎"
   },
   State_148020_Desc = {
-    Text = "免疫一切伤害且无法失去生命，觉醒后移除。"
+    Text = "免疫一切伤害且无法失去生命。释放觉醒后，回合结束时移除。"
   },
   State_148020_Name = {
     Text = "银芯固化"
   },
   State_148021_Name = {
     Text = "状态@怪物通用复活觉醒前免疫清除标识"
-  },
-  State_148073_Name = {
-    Text = "抽 1 张牌"
-  },
-  State_148074_Desc = {
-    Text = "卡牌不会在弃牌阶段进入弃牌堆，而是保留在手牌中。"
-  },
-  State_148074_Name = {
-    Text = "<RetainIconKeywords:保留>"
-  },
-  State_148074_WeaponDesc = {
-    Text = "卡牌不会在弃牌阶段进入弃牌堆，而是保留在手牌中。"
   },
   State_148076_Name = {
     Text = "净世之路出牌监听"
@@ -4035,7 +3976,7 @@ local Text_State = readonly({
     Text = "缚身锁链"
   },
   State_148387_Desc = {
-    Text = "这位唤醒体还未觉醒…即将被击倒时会回复生命并获得 1 层<InvincibleUntilRoused:银芯固化>，觉醒后清除<InvincibleUntilRoused:银芯固化>并以真正的形态开始战斗。"
+    Text = "这位唤醒体还未觉醒…即将被击倒时会回复生命并获得 1 层<InvincibleUntilRoused:银芯固化>，释放觉醒后，回合结束时清除<InvincibleUntilRoused:银芯固化>并以真正的形态开始战斗。"
   },
   State_148387_Name = {
     Text = "尚未觉醒"
@@ -4121,19 +4062,13 @@ local Text_State = readonly({
   State_148520_Name = {
     Text = "桎梏仇怨"
   },
-  State_148522_Desc = {
-    Text = "队伍唯一：装备者「狂气爆发」造成的护盾和力量提高 <WeaponEffect_Num:[StateArg1]%>。"
-  },
-  State_148524_Desc = {
-    Text = "队伍唯一：装备者「狂气爆发」造成的护盾和力量提高 <WeaponEffect_Num:[StateArg1]%>。装备者「防御」造成的护盾提高<WeaponEffect_Num:[StateArg2]%>。装备者打出「防御」后获得装备者攻击力 <WeaponEffect_Num:[StateArg3]%> 的力量。"
-  },
   State_148540_Desc = {
     Text = "延迟[Layer] ：<AwakerName:[DescArg1]> 算力最高的 [StateArg1] 张指令卡算力消耗降低 [StateArg2]。"
   },
   State_148540_Name = {
     Text = "预见之镜 - 延迟[Layer]"
   },
-  State_148541_Name = {
+  State_148541_Desc = {
     Text = "移除手中选择唤醒体卡牌的「迟缓」效果"
   },
   State_148544_Desc = {
@@ -4154,7 +4089,7 @@ local Text_State = readonly({
   State_148548_Name = {
     Text = "敛入倒影"
   },
-  State_148549_Name = {
+  State_148549_Desc = {
     Text = "触发手中所有「预备」效果"
   },
   State_148553_Desc = {
@@ -4193,11 +4128,11 @@ local Text_State = readonly({
   State_148561_Name = {
     Text = "<ExclamationPointColour:扭曲心愿>"
   },
-  State_148562_Name = {
+  State_148562_Desc = {
     Text = "选择的唤醒体获得 10 点狂气"
   },
   State_148563_Desc = {
-    Text = "延迟[Layer] ：<AwakerName:[DescArg1]> 下次狂气爆发获得的护盾和生命回复提高 [StateArg1]％。"
+    Text = "延迟[Layer] ：<AwakerName:[DescArg1]> 下次狂气爆发获得的最终护盾和生命回复提高 [StateArg1]％。"
   },
   State_148563_Name = {
     Text = "公正之羽 - 延迟[Layer]"
@@ -4209,7 +4144,7 @@ local Text_State = readonly({
     Text = "命运之丝"
   },
   State_148569_Desc = {
-    Text = "<AwakerName:[DescArg1]> 下次狂气爆发获得的护盾和生命回复提高 [Layer]％。"
+    Text = "<AwakerName:[DescArg1]> 下次狂气爆发获得的最终护盾和生命回复提高 [Layer]％。"
   },
   State_148569_Name = {
     Text = "公正之羽"
@@ -4226,8 +4161,33 @@ local Text_State = readonly({
   State_148574_Name = {
     Text = "命运之丝 - 延迟[Layer]"
   },
-  State_148575_Name = {
+  State_148575_Desc = {
     Text = "选择的唤醒体获得 20 点狂气"
+  },
+  State_148973_WeaponDesc = {Text = "——"},
+  State_148975_Desc = {
+    Text = "卡牌不会在弃牌阶段进入弃牌堆，而是保留在手牌中。"
+  },
+  State_148975_Name = {
+    Text = "<RetainIconKeywords:保留>"
+  },
+  State_148975_WeaponDesc = {
+    Text = "卡牌不会在弃牌阶段进入弃牌堆，而是保留在手牌中。"
+  },
+  State_148978_Desc = {
+    Text = "<PVPWeaponKeywords:命轮>：未配置"
+  },
+  State_148978_Name = {
+    Text = "负誓·奥吉尔SR(临时文本)"
+  },
+  State_148980_Desc = {
+    Text = "抽 1 张牌"
+  },
+  State_148985_Desc = {
+    Text = "<PVPWeaponKeywords:命轮>：未配置"
+  },
+  State_148985_Name = {
+    Text = "负誓·奥吉尔专武(临时文本)"
   },
   State_149089_Name = {
     Text = "状态@提灯犬小吞食狂气标识"
@@ -4237,10 +4197,10 @@ local Text_State = readonly({
   },
   State_149092_Name = {Text = "吞食"},
   State_149094_Desc = {
-    Text = "队伍唯一：装备者狂气爆发造成基础的护盾提高 <WeaponEffect_Num:[StateArg1]%>。装备者打出造成<WeaknessIconKeywords:虚弱>的指令卡后，使下一张装备者指令卡造成的基础护盾提高 <WeaponEffect_Num:[StateArg1]%>。使用「猩红熔炉」时抽一张装备者算力消耗最高的技能卡，<EmbryoFusionIconKeywords:胚胎融合> +<WeaponEffect_Num: [StateArg1]>，3 回合冷却。"
+    Text = "队伍唯一：装备者狂气爆发造成的基础护盾提高 <WeaponEffect_Num:[StateArg1]%>。装备者打出造成<WeaknessIconKeywords:虚弱>的指令卡后，使下一张装备者指令卡造成的基础护盾提高 <WeaponEffect_Num:[StateArg1]%>。使用「猩红熔炉」时抽一张装备者算力消耗最高的技能卡，<EmbryoFusionIconKeywords:胚胎融合> +<WeaponEffect_Num: [StateArg1]>，3 回合冷却。"
   },
   State_149094_WeaponDesc = {
-    Text = "装备者狂气爆发造成基础的护盾提高 <WeaponEffect_Num:[StateArg1]%>。装备者打出造成<WeaknessIconKeywords:虚弱>的指令卡后，使下一张装备者指令卡造成的基础护盾提高 <WeaponEffect_Num:[StateArg1]%>。使用「猩红熔炉」时抽一张装备者算力消耗最高的技能卡，<EmbryoFusionIconKeywords:胚胎融合> +<WeaponEffect_Num: [StateArg1]>，3 回合冷却。"
+    Text = "装备者狂气爆发造成的基础护盾提高 <WeaponEffect_Num:[StateArg1]%>。装备者打出造成<WeaknessIconKeywords:虚弱>的指令卡后，使下一张装备者指令卡造成的基础护盾提高 <WeaponEffect_Num:[StateArg1]%>。使用「猩红熔炉」时抽一张装备者算力消耗最高的技能卡，<EmbryoFusionIconKeywords:胚胎融合> +<WeaponEffect_Num: [StateArg1]>，3 回合冷却。"
   },
   State_149122_Desc = {
     Text = "死亡后立刻召唤一名随机的「哈提猎群」或「斯库尔猎群」，使其「集群效应」降低 1 层。"
@@ -4450,7 +4410,7 @@ local Text_State = readonly({
     Text = "受到的狂气爆发伤害+50%"
   },
   State_149265_Desc = {
-    Text = "死亡后立刻召唤一名随机的「温迪戈」 ，使其「集群效应」降低 1 层。"
+    Text = "死亡后立刻召唤一名「亡雪者集群」或「噬灯者集群」 ，使其「集群效应」降低 1 层。"
   },
   State_149265_Name = {
     Text = "集群效应"
@@ -4468,7 +4428,7 @@ local Text_State = readonly({
     Text = "没入暗影"
   },
   State_149270_Desc = {
-    Text = "死亡后立刻召唤一名随机的「温迪戈」 ，使其「集群效应」降低 1 层。"
+    Text = "死亡后立刻召唤一名「噬灯者集群」或「亡雪者集群」 ，使其「集群效应」降低 1 层。"
   },
   State_149270_Name = {
     Text = "集群效应"
@@ -4477,7 +4437,7 @@ local Text_State = readonly({
     Text = "状态@提灯祈祷者迟缓层数记录"
   },
   State_149391_Desc = {
-    Text = "这位唤醒体还未觉醒…即将被击倒时会回复生命并获得 1 层<InvincibleUntilRoused:银芯固化>，觉醒后清除<InvincibleUntilRoused:银芯固化>并以真正的形态开始战斗。"
+    Text = "这位唤醒体还未觉醒…即将被击倒时会回复生命并获得 1 层<InvincibleUntilRoused:银芯固化>，释放觉醒后，回合结束时清除<InvincibleUntilRoused:银芯固化>并以真正的形态开始战斗。"
   },
   State_149391_Name = {
     Text = "尚未觉醒"
@@ -4539,13 +4499,13 @@ local Text_State = readonly({
   },
   State_149576_Name = {Text = "饱餐"},
   State_149618_Desc = {
-    Text = "2 回合后，触发以下效果：\n获得 [DescArg1] 点算力。 \n获得 [DescArg2] 点力量。 \n获得 [DescArg3] 点银钥能量。 \n获得 [DescArg5] 点狂气。 \n抽 [DescArg6] 张牌。\n获得 [DescArg7] 点临时伤害强效。\n使所有敌人临时降低 [DescArg4] 点力量。"
+    Text = "2 回合后，触发以下效果：\n获得 [DescArg1] 点算力。 \n获得 [DescArg2] 点力量。 \n获得 [DescArg3] 点银钥能量。 \n获得 [DescArg5] 点固定狂气。 \n抽 [DescArg6] 张牌。\n获得 [DescArg7] 点临时伤害强效。\n使所有敌人临时降低 [DescArg4] 点力量。"
   },
   State_149618_Name = {
     Text = "错失良机2"
   },
   State_149619_Desc = {
-    Text = "1 回合后，触发以下效果：\n获得 [DescArg1] 点算力。 \n获得 [DescArg2] 点力量。 \n获得 [DescArg3] 点银钥能量。 \n获得 [DescArg5] 点狂气。 \n抽 [DescArg6] 张牌。\n获得 [DescArg7] 点临时伤害强效。\n使所有敌人临时降低 [DescArg4] 点力量。"
+    Text = "1 回合后，触发以下效果：\n获得 [DescArg1] 点算力。 \n获得 [DescArg2] 点力量。 \n获得 [DescArg3] 点银钥能量。 \n获得 [DescArg5] 点固定狂气。 \n抽 [DescArg6] 张牌。\n获得 [DescArg7] 点临时伤害强效。\n使所有敌人临时降低 [DescArg4] 点力量。"
   },
   State_149619_Name = {
     Text = "错失良机1"
@@ -4624,7 +4584,7 @@ local Text_State = readonly({
     Text = "蜜果的谎言"
   },
   State_149744_Desc = {
-    Text = "下 [Layer] 张打出的赐福不会触发负面效果"
+    Text = "下 [Layer] 张卡拉布的「赐福」不会触发「代价」。"
   },
   State_149744_Name = {
     Text = "仙女护佑"
@@ -4643,35 +4603,17 @@ local Text_State = readonly({
   State_149782_Name = {
     Text = "万化之果"
   },
-  State_149787_Desc = {
-    Text = "每拥有 1 层，负誓·奥吉尔的指令卡最终伤害提高  [DescArg2]%，回合开始时抽牌数-1，暴击伤害提高 [DescArg3]%，上限 [DescArg1] 层，战斗结束时不清除。"
-  },
-  State_149787_Name = {
-    Text = "<KuangNu1:暗涌>"
-  },
-  State_149788_Desc = {
-    Text = "打出负誓·奥吉尔的「技能」时，消耗 1 层抽 1 张「防御」，在下次打出前获得保留，上限 [DescArg1] 层，战斗结束时不清除。"
-  },
-  State_149788_Name = {
-    Text = "<ShuZui1:自罪>"
-  },
   State_149789_Desc = {
     Text = "每拥有 1 层，负誓·奥吉尔的指令卡最终伤害提高 33%，回合开始时抽牌数-1，上限 [DescArg1] 层，战斗结束时不清除。"
   },
   State_149789_Name = {
-    Text = "<KuangNu:暗涌>"
-  },
-  State_149790_Desc = {
-    Text = "每拥有 1 层，负誓·奥吉尔的指令卡最终伤害提高  [DescArg2]%，回合开始时抽牌数-1，上限 [DescArg1] 层，战斗结束时不清除。"
-  },
-  State_149790_Name = {
-    Text = "<KuangNu1:暗涌>"
+    Text = "<AnYong:暗涌>"
   },
   State_149791_Desc = {
-    Text = "打出负誓·奥吉尔的「技能」时，消耗 1 层抽 1 张「防御」，在下次打出前获得保留，上限 [DescArg1] 层，战斗结束时不清除。"
+    Text = "打出负誓·奥吉尔的「技能」时，消耗 1 层抽 1 张负誓·奥吉尔的「防御」，在下次打出前获得保留，上限 [DescArg1] 层，战斗结束时不清除。"
   },
   State_149791_Name = {
-    Text = "<ShuZui:自罪>"
+    Text = "<ZiZui:自罪>"
   },
   State_149814_Desc = {
     Text = "临时伤害强效 +[Layer]%。"
@@ -4689,49 +4631,73 @@ local Text_State = readonly({
   State_149892_Name = {
     Text = "恬美真相"
   },
+  State_149913_Desc = {
+    Text = "回合结束前将 <WeaknessIconKeywords:虚弱>、<VulnerabilityIconKeywords:易伤>状态反转给敌方。【严重损毁，无法生效】"
+  },
   State_149913_Name = {
-    Text = "状态@巨噬蠕虫宝物特效_汀克特破损"
+    Text = "预见之镜（破损）"
+  },
+  State_149914_Desc = {
+    Text = "拥有 0 层雾盾，回合结束后移除敌方 0 点银钥能量。【彻底损毁，无法生效，无法修复】"
   },
   State_149914_Name = {
-    Text = "状态@巨噬蠕虫宝物特效_威廉破损"
+    Text = "恶魔之钥（破损）"
+  },
+  State_149915_Desc = {
+    Text = "拥有 50 层雾盾，回合结束后移除敌方 350 点银钥能量。【释放「以银钥之名·重铸」后永久破坏】"
   },
   State_149915_Name = {
-    Text = "状态@巨噬蠕虫宝物特效_威廉"
+    Text = "恶魔之钥"
+  },
+  State_149916_Desc = {
+    Text = "回合开始时获得最大生命 0% 的<CardKeyWord:霜盾>。【严重损毁，无法生效】"
   },
   State_149916_Name = {
-    Text = "状态@巨噬蠕虫宝物特效_卡斯托尔破损"
+    Text = "公正之羽（破损）"
+  },
+  State_149917_Desc = {
+    Text = "造成伤害附加 0% <BleedingIconKeywords:出血>。【严重损毁，无法生效】"
   },
   State_149917_Name = {
-    Text = "状态@巨噬蠕虫宝物特效_血链希洛破损"
+    Text = "必灭之眼（破损）"
   },
-  State_149918_Name = {
-    Text = "状态@巨噬蠕虫回合开始测试"
+  State_149919_Desc = {
+    Text = "回合结束前将 <WeaknessIconKeywords:虚弱>、<VulnerabilityIconKeywords:易伤>状态反转给敌方。【完全格挡 1 回合敌方攻击后破坏】"
   },
   State_149919_Name = {
-    Text = "状态@巨噬蠕虫宝物特效_汀克特"
+    Text = "预见之镜"
+  },
+  State_149920_Desc = {
+    Text = "每回合造成 [DescArg1] 层<MonsterCutKeywords:命运裁断>。【拥有无底创痕后破坏并清除无底创痕】"
   },
   State_149920_Name = {
-    Text = "状态@巨噬蠕虫宝物特效_阿拉克涅"
+    Text = "命运之丝"
+  },
+  State_149921_Desc = {
+    Text = "每回合造成 [DescArg1] 层<MonsterCutKeywords:命运裁断>。【严重损毁，无法生效】"
   },
   State_149921_Name = {
-    Text = "状态@巨噬蠕虫宝物特效_阿拉克涅破损"
+    Text = "命运之丝（破损）"
+  },
+  State_149922_Desc = {
+    Text = "回合开始时获得最大生命 3% 的<CardKeyWord:霜盾> ([DescArg2])。【击破 2 次<CardKeyWord:霜盾>后破坏，剩余 [DescArg1] 次】"
   },
   State_149922_Name = {
-    Text = "状态@巨噬蠕虫宝物特效_卡斯托尔"
+    Text = "公正之羽"
+  },
+  State_149923_Desc = {
+    Text = "造成伤害附加 35% <BleedingIconKeywords:出血>。【释放 5 次狂气爆发后破坏，剩余 [DescArg1] 次】"
   },
   State_149923_Name = {
-    Text = "状态@巨噬蠕虫宝物特效_血链希洛"
+    Text = "必灭之眼"
   },
   State_149930_Desc = {
     Text = "每拥有 1 层，负誓·奥吉尔的指令卡最终伤害提高 50%，回合开始时抽牌数-1，上限 [DescArg1] 层，战斗结束时不清除。"
   },
   State_149930_Name = {
-    Text = "<KuangNu2:暗涌>"
+    Text = "<AnYong2:暗涌>"
   },
   State_149931_Desc = {
-    Text = "共有 7 种效果，包括：获得力量、抽牌、获得算力、获得银钥能量、临时伤害强效提高、所有唤醒体获得狂气、临时降低所有敌人力量。"
-  },
-  State_149931_Name = {
     Text = "<Blessing:礼物>"
   },
   State_149933_Name = {
@@ -4745,6 +4711,886 @@ local Text_State = readonly({
   },
   State_149939_Name = {
     Text = "缚身锁链"
+  },
+  State_150110_Desc = {
+    Text = "造成未被格挡的伤害时，将 5% 转化为<IntoxicationIconKeywords:中毒>，并使自身最大生命提高 1%，每次失去生命时，最多失去 5% 最大生命 ([DescArg1])。"
+  },
+  State_150110_Name = {
+    Text = "引诱之果"
+  },
+  State_150116_Desc = {
+    Text = "回合开始后清除。达到 10 层后，下次打出卡牌后立刻行动并切换至下一个意图。"
+  },
+  State_150116_Name = {
+    Text = "临时狂热"
+  },
+  State_150118_Desc = {
+    Text = "初始具有 10 层临时狂热。每受到 1 次主动伤害，就获得 1 层临时狂热。"
+  },
+  State_150118_Name = {
+    Text = "剧痛狂躁"
+  },
+  State_150121_Desc = {
+    Text = "初始具有 10 层临时狂热。每受到 1 次主动伤害，就获得 1 层临时狂热。"
+  },
+  State_150121_Name = {
+    Text = "剧痛狂躁"
+  },
+  State_150413_Desc = {
+    Text = "回合开始后清除。达到 10 层后，下次打出卡牌后立刻行动并切换至下一个意图。"
+  },
+  State_150413_Name = {
+    Text = "临时狂热"
+  },
+  State_150441_Desc = {
+    Text = "无法行动，回合结束时移除 1 层。"
+  },
+  State_150441_Name = {
+    Text = "万物窒息"
+  },
+  State_150483_Name = {
+    Text = "伤害最高唤醒体"
+  },
+  State_150484_Name = {
+    Text = "伤害最高唤醒体"
+  },
+  State_150488_Desc = {
+    Text = "测试显示"
+  },
+  State_150488_Name = {
+    Text = "状态@巨噬蠕虫当前宝物计数"
+  },
+  State_150510_Desc = {
+    Text = "<RetainIconKeywordsColour:集聚 [Layer]>"
+  },
+  State_150512_Desc = {
+    Text = "<RetainIconKeywordsColour:集聚 [Layer]>"
+  },
+  State_150534_Desc = {
+    Text = "每回合都会获得最大生命 1% 的旧日余烬，但敌方每回合获得最大生命 15% 的<BoneHitKeywords:刺骨>。"
+  },
+  State_150534_Name = {Text = "支离"},
+  State_150541_Name = {
+    Text = "七星连珠"
+  },
+  State_150543_Desc = {
+    Text = "无法行动，回合结束时移除 1 层。"
+  },
+  State_150543_Name = {
+    Text = "万物窒息"
+  },
+  State_150544_Desc = {
+    Text = "若手中有 2 张同名卡牌，则将同名卡牌合并升级。"
+  },
+  State_150544_Name = {Text = "集聚 2"},
+  State_150620_Name = {
+    Text = "预见之镜"
+  },
+  State_150634_Desc = {
+    Text = "无法行动，剩余 [DescArg1] 回合。"
+  },
+  State_150634_Name = {
+    Text = "万物窒息"
+  },
+  State_150861_Desc = {
+    Text = "<FeverTips:打出后敌方立即行动>"
+  },
+  State_151359_Name = {
+    Text = "<IntoxicationColour:中毒>"
+  },
+  State_151504_Desc = {
+    Text = "测试。玩家属性，可选。\n修改<BlueKeyWord:test_gcrbf_target_flg>属性。\n0=不计算目标，1=前排敌方，2=后排敌方，3=随机敌方。"
+  },
+  State_151504_Name = {
+    Text = "测试·目标标识"
+  },
+  State_151505_Desc = {
+    Text = "测试。玩家属性，可选。\n修改<BlueKeyWord:test_gcrbf_caster_flg>属性。\n0=默认施法者，1/2/3/4=唤醒体站位序，5=玩家。"
+  },
+  State_151505_Name = {
+    Text = "测试·施法标识"
+  },
+  State_151506_Desc = {
+    Text = "测试。玩家属性，必须。\n修改<BlueKeyWord:test_gcrbf_fm_flg>属性。\n1=伤害，2=治疗，3=护盾，4=狂气，5=中毒，6=力量，7=触伤，8=反击，9=裁断，10=衰竭，11=侵蚀。"
+  },
+  State_151506_Name = {
+    Text = "测试·类型标识"
+  },
+  State_151523_Desc = {
+    Text = "本回合每造成 1 次伤害都会对目标造成 1 次 [DescArg1]% <PowerIconKeywords:临时力量>的<FixedDamage:纯粹伤害>。"
+  },
+  State_151523_Name = {
+    Text = "利莫里亚召集"
+  },
+  State_151539_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: 葬骸城光环>"
+  },
+  State_151540_Desc = {
+    Text = "每回合首张指令卡算力消耗-[Layer] 。"
+  },
+  State_151540_Name = {
+    Text = "<School_4:命运剧院光环>"
+  },
+  State_151541_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: 葬骸城光环>，<Unit7Resonance_Tips2: 利莫里亚光环>"
+  },
+  State_151542_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips3: 命运剧院光环>"
+  },
+  State_151543_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: 葬骸城光环>，<Unit7Resonance_Tips3: 命运剧院光环>"
+  },
+  State_151544_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: 葬骸城光环>，<Unit7Resonance_Tips2: 利莫里亚光环>，<Unit7Resonance_Tips3: 命运剧院光环>"
+  },
+  State_151545_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips2: 利莫里亚光环>，<Unit7Resonance_Tips3: 命运剧院光环>"
+  },
+  State_151546_WeaponDesc = {
+    Text = "打出前改变卡牌算力"
+  },
+  State_151547_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips2: 利莫里亚光环>"
+  },
+  State_151550_Desc = {
+    Text = "每回合首张指令卡算力消耗 -[DescArg1]，召集势力后消耗。"
+  },
+  State_151550_Name = {
+    Text = "<Unit7Resonance_Tips3: 命运剧院光环>"
+  },
+  State_151551_Desc = {
+    Text = "回合结束后对生命最高敌人造成其最大生命 [DescArg1]% 的伤害，召集势力后消耗。"
+  },
+  State_151551_Name = {
+    Text = "<Unit7Resonance_Tips2: 利莫里亚光环>"
+  },
+  State_151552_Desc = {
+    Text = "回合结束后所有唤醒体获得 [DescArg1] 点狂气，召集势力后消耗。"
+  },
+  State_151552_Name = {
+    Text = "<Unit7Resonance_Tips1: 葬骸城光环>"
+  },
+  State_151569_Desc = {
+    Text = "测试。接口 按公式计算结果 的返回值。"
+  },
+  State_151569_Name = {
+    Text = "测试·公式结果"
+  },
+  State_151909_Desc = {
+    Text = "<PVPWeaponKeywords:命轮>：未配置"
+  },
+  State_151909_Name = {
+    Text = "先知的难题"
+  },
+  State_151910_Desc = {
+    Text = "<PVPWeaponKeywords:命轮>：未配置"
+  },
+  State_151910_Name = {
+    Text = "她和她的树洞"
+  },
+  State_151922_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips4: 神王光环>"
+  },
+  State_151923_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: 葬骸城光环>，<Unit7Resonance_Tips4: 神王光环>"
+  },
+  State_151924_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips2: 利莫里亚光环>，<Unit7Resonance_Tips4: 神王光环>"
+  },
+  State_151925_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: 葬骸城光环>，<Unit7Resonance_Tips2: 利莫里亚光环>，<Unit7Resonance_Tips4: 神王光环>"
+  },
+  State_151926_Desc = {
+    Text = "回合结束后手中所有附带预备指令卡算力消耗 -[DescArg1]，召集势力后消耗。"
+  },
+  State_151926_Name = {
+    Text = "<Unit7Resonance_Tips4: 神王光环>"
+  },
+  State_151927_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips3: 命运剧院光环>，<Unit7Resonance_Tips4: 神王光环>"
+  },
+  State_151929_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips2: 利莫里亚光环>，<Unit7Resonance_Tips3: 命运剧院光环>，<Unit7Resonance_Tips4: 神王光环>"
+  },
+  State_151930_Desc = {
+    Text = "下 1 次任意唤醒体的狂气爆发视为超限爆发，若已为超限爆发则返还 100% 基础狂气，释放后抽其所有指令卡并使其算力消耗变为 0。"
+  },
+  State_151930_Name = {
+    Text = "神王之证"
+  },
+  State_151931_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: 葬骸城光环>，<Unit7Resonance_Tips2: 利莫里亚光环>，<Unit7Resonance_Tips3: 命运剧院光环>，<Unit7Resonance_Tips4: 神王光环>"
+  },
+  State_151932_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: 葬骸城光环>，<Unit7Resonance_Tips3: 命运剧院光环>，<Unit7Resonance_Tips4: 神王光环>"
+  },
+  State_151948_Desc = {
+    Text = "额外生效 [DescArg1] 次"
+  },
+  State_151950_Desc = {
+    Text = "本回合已通过「技能」获得 [Layer] 次狂气。"
+  },
+  State_151950_Name = {Text = "呢喃"},
+  State_151995_Desc = {
+    Text = "下一次释放钥令后，回复 10% 最大生命。"
+  },
+  State_151995_Name = {
+    Text = "克莱门汀支援"
+  },
+  State_152002_Desc = {
+    Text = "每层使其「指令卡」视为拥有 [DescArg2] 层<PowerKeywords:强化>，最多叠加 5 层。\n本次探索中累计获得 5/10/15/20/25 层时，生成 1 张<Chongzubiaoben:「虫族标本」>永久置入牌库。（当前累计获得 [DescArg3] 层）"
+  },
+  State_152002_Name = {
+    Text = "听诊记录"
+  },
+  State_152003_Desc = {
+    Text = "本回合每承受 1 次主动或触腕伤害装备者获得 1 层「听诊记录」，每层使其「指令卡」视为拥有 [DescArg1] 层<PowerKeywords:强化>，最多叠加 5 层，回合结束时移除。"
+  },
+  State_152003_Name = {Text = "听诊"},
+  State_152004_Desc = {
+    Text = "每层使其「指令卡」视为拥有 [DescArg2] 层<PowerKeywords:强化>，最多叠加 5 层。\n本次探索中累计获得 5/10/15/20/25 层时，生成 1 张<Chongzubiaoben:「虫族标本」>永久置入牌库。（当前累计获得 [DescArg3] 层）"
+  },
+  State_152004_Name = {
+    Text = "听诊记录"
+  },
+  State_152006_Desc = {
+    Text = "本回合每承受 1 次主动或触腕伤害装备者获得 1 层「听诊记录」，每层使其「指令卡」视为拥有 [DescArg1] 层<PowerKeywords:强化>，最多叠加 5 层，回合结束时移除。"
+  },
+  State_152006_Name = {Text = "听诊"},
+  State_152007_Desc = {
+    Text = "本回合每承受 1 次主动或触腕伤害装备者获得 1 层「听诊记录」，每层使其「指令卡」视为拥有 [DescArg1] 层<PowerKeywords:强化>，最多叠加 5 层，回合结束时移除。"
+  },
+  State_152007_Name = {Text = "听诊"},
+  State_152008_Desc = {
+    Text = "每层使其「指令卡」视为拥有 [DescArg2] 层<PowerKeywords:强化>，最多叠加 5 层。\n本次探索中累计获得 5/10/15/20/25 层时，生成 1 张<Chongzubiaoben:「虫族标本」>永久置入牌库。（当前累计获得 [DescArg3] 层）"
+  },
+  State_152008_Name = {
+    Text = "听诊记录"
+  },
+  State_152009_Desc = {
+    Text = "每层使其「指令卡」视为拥有 [DescArg2] 层<PowerKeywords:强化>，最多叠加 5 层。\n本次探索中累计获得 5/10/15/20/25 层时，生成 1 张<Chongzubiaoben:「虫族标本」>永久置入牌库。（当前累计获得 [DescArg3] 层）"
+  },
+  State_152009_Name = {
+    Text = "听诊记录"
+  },
+  State_152010_Desc = {
+    Text = "本回合每承受 1 次主动或触腕伤害装备者获得 1 层「听诊记录」，每层使其「指令卡」视为拥有 [DescArg1] 层<PowerKeywords:强化>，最多叠加 5 层，回合结束时移除。"
+  },
+  State_152010_Name = {Text = "听诊"},
+  State_152011_Desc = {
+    Text = "本回合每承受 1 次主动或触腕伤害装备者获得 1 层「听诊记录」，每层使其「指令卡」视为拥有 [DescArg1] 层<PowerKeywords:强化>，最多叠加 5 层，回合结束时移除。"
+  },
+  State_152011_Name = {Text = "听诊"},
+  State_152012_Desc = {
+    Text = "本回合每承受 1 次主动或触腕伤害装备者获得 1 层「听诊记录」，每层使其「指令卡」视为拥有 [DescArg1] 层<PowerKeywords:强化>，最多叠加 5 层，回合结束时移除。"
+  },
+  State_152012_Name = {Text = "听诊"},
+  State_152013_Desc = {
+    Text = "每层使拥有者「指令卡」视为拥有 [DescArg2] 层<PowerKeywords:强化>，最多叠加 5 层。\n本次探索中累计获得 5/10/15/20/25 层时，生成 1 张<Chongzubiaoben:「虫族标本」>永久置入牌库。"
+  },
+  State_152013_Name = {
+    Text = "听诊记录"
+  },
+  State_152014_Desc = {
+    Text = "本回合每承受 1 次主动或触腕伤害装备者获得 1 层「听诊记录」，每层使其「指令卡」视为拥有 [DescArg1] 层<PowerKeywords:强化>，最多叠加 5 层，回合结束时移除。"
+  },
+  State_152014_Name = {Text = "听诊"},
+  State_152015_Desc = {
+    Text = "本回合每承受 1 次主动或触腕伤害装备者获得 1 层「听诊记录」，每层使其「指令卡」视为拥有 [DescArg1] 层<PowerKeywords:强化>，最多叠加 5 层，回合结束时移除。"
+  },
+  State_152015_Name = {Text = "听诊"},
+  State_152016_Desc = {
+    Text = "每层使拥有者「指令卡」视为拥有 [DescArg2] 层<PowerKeywords:强化>，最多叠加 5 层。\n本次探索中累计获得 5/10/15/20/25 层时，生成 1 张<Chongzubiaoben:「虫族标本」>永久置入牌库。"
+  },
+  State_152016_Name = {
+    Text = "听诊记录"
+  },
+  State_152017_Desc = {
+    Text = "每层使拥有者「指令卡」视为拥有 [DescArg2] 层<PowerKeywords:强化>，最多叠加 5 层。\n本次探索中累计获得 5/10/15/20/25 层时，生成 1 张<Chongzubiaoben:「虫族标本」>永久置入牌库。"
+  },
+  State_152017_Name = {
+    Text = "听诊记录"
+  },
+  State_152018_Desc = {
+    Text = "每层使拥有者「指令卡」视为拥有 [DescArg2] 层<PowerKeywords:强化>，最多叠加 5 层。\n本次探索中累计获得 5/10/15/20/25 层时，生成 1 张<Chongzubiaoben:「虫族标本」>永久置入牌库。"
+  },
+  State_152018_Name = {
+    Text = "听诊记录"
+  },
+  State_152061_Desc = {
+    Text = "所有唤醒体造成的力量提升 [DescArg1]%。"
+  },
+  State_152061_Name = {Text = "疾驰"},
+  State_152062_Desc = {
+    Text = "队伍唯一：装备者「狂气爆发」造成的基础护盾和固定力量提高 <WeaponEffect_Num:[StateArg1]%>。"
+  },
+  State_152064_Desc = {
+    Text = "每拥有 1 层，负誓·奥吉尔的指令卡最终伤害提高  [DescArg2]%，回合开始时抽牌数-1，暴击伤害提高 [DescArg3]%，上限 [DescArg1] 层，战斗结束时不清除。"
+  },
+  State_152064_Name = {
+    Text = "<AnYong1:暗涌>"
+  },
+  State_152067_Desc = {
+    Text = "「防御」护盾 +64%，并获得等同于当前永久力量 32% 的临时力量。"
+  },
+  State_152067_Name = {
+    Text = "长驱至荣光"
+  },
+  State_152068_Desc = {
+    Text = "打出负誓·奥吉尔的「技能」时，消耗 1 层抽 1 张负誓·奥吉尔的「防御」，在下次打出前获得保留，上限 [DescArg1] 层，战斗结束时不清除。"
+  },
+  State_152068_Name = {
+    Text = "<ZiZui1:自罪>"
+  },
+  State_152071_Desc = {
+    Text = "队伍唯一：装备者「狂气爆发」造成的基础护盾和固定力量提高 <WeaponEffect_Num:[StateArg1]%>。装备者「防御」造成的基础护盾提高<WeaponEffect_Num:[StateArg2]%>。装备者打出「防御」后获得装备者攻击力 <WeaponEffect_Num:[StateArg3]%> 的力量。"
+  },
+  State_152072_Desc = {
+    Text = "每拥有 1 层，负誓·奥吉尔的指令卡最终伤害提高  [DescArg2]%，回合开始时抽牌数-1，上限 [DescArg1] 层，战斗结束时不清除。"
+  },
+  State_152072_Name = {
+    Text = "<AnYong1:暗涌>"
+  },
+  State_152073_Desc = {
+    Text = "所有唤醒体造成的护盾和生命回复效果降低 [DescArg1]%，回合开始时所有唤醒体获得 [DescArg2] 点狂气。"
+  },
+  State_152073_Name = {Text = "冲锋"},
+  State_152087_Desc = {
+    Text = "已投入 [DescArg1] 张。<DerivativeCardKeywords_165:「魔药」>获得效果：使配方：基础打击、基础防御、技能的效果提高 [DescArg2]%。"
+  },
+  State_152087_Name = {
+    Text = "配方：增益"
+  },
+  State_152088_Desc = {
+    Text = "已投入 [DescArg2] 张。<DerivativeCardKeywords_165:「魔药」>获得效果：获得 [Power:DescArg1] 点<PowerIconKeywords:力量>。"
+  },
+  State_152088_Name = {
+    Text = "配方：基础打击"
+  },
+  State_152089_Desc = {
+    Text = "已投入 [DescArg1] 张。以空寂为原料，不会取得任何有用的结果。"
+  },
+  State_152089_Name = {
+    Text = "配方：症状"
+  },
+  State_152090_Desc = {
+    Text = "已投入 [DescArg1] 张。<DerivativeCardKeywords_165:「魔药」>获得效果：将 [DescArg1] 张<DerivativeCardKeywords_115:「高级灵感」>置入手中。"
+  },
+  State_152090_Name = {
+    Text = "配方：技能"
+  },
+  State_152091_Desc = {
+    Text = "已投入 [DescArg1] 张。以空寂为原料，不会取得任何有用的结果。"
+  },
+  State_152091_Name = {
+    Text = "配方：状态"
+  },
+  State_152092_Desc = {
+    Text = "已投入 [DescArg2] 张。<DerivativeCardKeywords_165:「魔药」>获得效果：获得 <Block:[Block:DescArg1]> 点护盾。"
+  },
+  State_152092_Name = {
+    Text = "配方：基础防御"
+  },
+  State_152101_Desc = {
+    Text = "本回合「指令卡」视为拥有 [Layer] 层<PowerKeywords:强化>。"
+  },
+  State_152101_Name = {
+    Text = "伊玛戈的诊室"
+  },
+  State_152115_Desc = {
+    Text = "该效果每回合最多生效 1 次。"
+  },
+  State_152115_Name = {
+    Text = "<TurnUniqueKeywords:回合唯一>"
+  },
+  State_152118_Desc = {
+    Text = "测试。\n玩家的 test_expect_new_cost 属性值，会令本卡打出后把当前算力改为多少。受上限值规则约束。需要配合<BlueKeyWord:状态@测试_设置当前算力_监听>验收。"
+  },
+  State_152118_Name = {
+    Text = "测试·操作说明"
+  },
+  State_152119_Desc = {
+    Text = "测试。\n监听<BlueKeyWord:消耗算力后>已触发 [Layer] 次。"
+  },
+  State_152119_Name = {
+    Text = "测试·操作说明2"
+  },
+  State_152120_Desc = {
+    Text = "测试。\n监听<BlueKeyWord:获得算力后>与<BlueKeyWord:消耗算力后>事件。"
+  },
+  State_152120_Name = {
+    Text = "测试·算力监听"
+  },
+  State_152121_Desc = {
+    Text = "测试。\n监听<BlueKeyWord:获得算力后>已触发 [Layer] 次。"
+  },
+  State_152121_Name = {
+    Text = "测试·操作说明1"
+  },
+  State_152165_Desc = {
+    Text = "此卡牌造成的伤害、固定力量和触腕伤害提高、固定中毒、固定反击最终效果提高 [DescArg2]%，造成的固定护盾、固定生命回复、力量降低最终效果提高 [DescArg1]％。回合结束或打出后移除。"
+  },
+  State_152165_Name = {
+    Text = "<TempPowerKeywords1:临时强化 [DescArg1]>"
+  },
+  State_152219_Desc = {
+    Text = "已投入 [DescArg1] 张。<DerivativeCardKeywords_165:「魔药」>获得效果：将已投入<DerivativeCardKeywords_164:「坩埚」>的灵知觉醒置入手中，并使其算力消耗变为 0。"
+  },
+  State_152219_Name = {
+    Text = "配方：灵知觉醒"
+  },
+  State_152225_Desc = {
+    Text = "测试。\n当前状态施加后、回合开始后，都会通过<BlueKeyWord:设置当前算力>将算力变为 7 点。"
+  },
+  State_152225_Name = {
+    Text = "测试·设置算力"
+  },
+  State_152240_Desc = {
+    Text = "下 [Layer] 张「打击」额外生效 1 次。"
+  },
+  State_152240_Name = {
+    Text = "黑潮重生"
+  },
+  State_152241_Desc = {
+    Text = "队伍唯一：探索开始后生成 1 张<FallNight[StateArg2]:「坠入黑夜」>置入牌库。<SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152241_Name = {
+    Text = "从黑暗到黑暗"
+  },
+  State_152241_WeaponDesc = {
+    Text = "探索开始后生成 1 张<FallNight[StateArg2]:「坠入黑夜」>置入牌库。<SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152251_Desc = {
+    Text = "每有 1 层，所有唤醒体造成的力量提升 4%，上限 8 层。"
+  },
+  State_152251_Name = {Text = "疾驰"},
+  State_152252_Desc = {
+    Text = "每有 1 层，所有唤醒体造成的护盾和生命回复效果降低 4%，回合开始时所有唤醒体获得 4 点狂气。上限 16 层。"
+  },
+  State_152252_Name = {Text = "冲锋"},
+  State_152316_Desc = {
+    Text = "投入 3 张「基础打击」，<DerivativeCardKeywords_165:「魔药」>获得效果：随机生成附加<DepleteIconKeywords:消耗>的出战唤醒体的「基础打击」填满手牌，打出后额外生效 1 次。"
+  },
+  State_152316_Name = {
+    Text = "<Red:强化>"
+  },
+  State_152317_Desc = {
+    Text = "投入 3 张「基础防御」，<DerivativeCardKeywords_165:「魔药」>获得效果：随机生成附加<DepleteIconKeywords:消耗>的出战唤醒体的「基础防御」填满手牌，打出后额外生效 1 次。"
+  },
+  State_152317_Name = {
+    Text = "<Blue:强化>"
+  },
+  State_152318_Desc = {
+    Text = "投入 3 张「技能」，<DerivativeCardKeywords_165:「魔药」>获得效果：随机生成附加<DepleteIconKeywords:消耗>的出战唤醒体的「技能」填满手牌，打出后额外生效 1 次。"
+  },
+  State_152318_Name = {
+    Text = "<Green:强化>"
+  },
+  State_152325_Desc = {
+    Text = "投入 3 张不同唤醒体的「指令卡」，且至少包含「基础打击」、「基础防御」、「技能」中的两种。<DerivativeCardKeywords_165:「魔药」>获得效果：投入卡牌所属唤醒体下次狂气爆发视为超限爆发，若已为超限爆发则返还 100% 基础狂气。"
+  },
+  State_152325_Name = {
+    Text = "<Purple:亲卫>"
+  },
+  State_152326_Desc = {
+    Text = "投入相同唤醒体的「基础打击」、「基础防御」、「技能」，<DerivativeCardKeywords_165:「魔药」>获得效果：该唤醒体每回合开始时获得 <Yellow:[DescArg1]> 点固定狂气。"
+  },
+  State_152326_Name = {
+    Text = "<Yellow:激昂>"
+  },
+  State_152327_Desc = {
+    Text = "投入 3 张相同的非衍生指令卡，<DerivativeCardKeywords_165:「魔药」>获得效果：最终伤害 +[DescArg1]%。造成的护盾和生命回复 +[DescArg1]%。"
+  },
+  State_152327_Name = {
+    Text = "<WhiteQuality:女巫汤>"
+  },
+  State_152328_Desc = {
+    Text = "<AwakerName:[DescArg1]>每回合开始时获得 <Yellow:[Layer]> 点固定狂气。"
+  },
+  State_152328_Name = {
+    Text = "<Yellow:激昂>"
+  },
+  State_152330_Desc = {
+    Text = "无法被打出。"
+  },
+  State_152330_Name = {
+    Text = "无法打出"
+  },
+  State_152330_WeaponDesc = {
+    Text = "卡牌无法打出。"
+  },
+  State_152342_Desc = {
+    Text = "星阶为 [DescArg1] ，层数代表星色（红1/蓝2/绿3）"
+  },
+  State_152342_Name = {Text = "星象2"},
+  State_152343_Desc = {
+    Text = "星阶为 [DescArg1] ，层数代表星色（红1/蓝2/绿3）"
+  },
+  State_152343_Name = {Text = "星象3"},
+  State_152344_Desc = {
+    Text = "星阶为 [DescArg1] ，层数代表星色（红1/蓝2/绿3）"
+  },
+  State_152344_Name = {Text = "星象1"},
+  State_152347_Desc = {
+    Text = "获得 [Power:DescArg1] 点<PowerIconKeywords:力量>"
+  },
+  State_152359_Desc = {
+    Text = "无意义的空寂，没有任何特殊效果"
+  },
+  State_152360_Desc = {
+    Text = "获得 <Block:[Block:DescArg1]> 点护盾"
+  },
+  State_152361_Desc = {
+    Text = "将已投入<DerivativeCardKeywords_164:「坩埚」>的灵知觉醒置入手中，并使其算力消耗变为 0"
+  },
+  State_152362_Desc = {
+    Text = "将 [DescArg1] 张<DerivativeCardKeywords_115:「高级灵感」>置入手中"
+  },
+  State_152363_Desc = {
+    Text = "无意义的空寂，没有任何特殊效果"
+  },
+  State_152364_Desc = {
+    Text = "无意义的空寂，没有任何特殊效果"
+  },
+  State_152377_Desc = {
+    Text = "打出后生成 1 张<DerivativeCardKeywords_164:「坩埚」>置入手中"
+  },
+  State_152542_Desc = {
+    Text = "薇薇安触发「精致睡眠」生效时消耗 1 层，抵消「精致睡眠」效果并使当次生效造成的力量、侵蚀、狂气提高 [DescArg1]％。回合结束移除。"
+  },
+  State_152542_Name = {
+    Text = "<WrathKeywords1:焚心怒火>"
+  },
+  State_152818_Desc = {
+    Text = "造成的伤害临时降低 [Layer]％。"
+  },
+  State_152818_Name = {
+    Text = "天降沸汤"
+  },
+  State_152833_Desc = {
+    Text = "自身死亡前，每有 1 层收容使所有友方获得 [DescArg1] 层力量。 6 回合后将意图切换为「自爆」。"
+  },
+  State_152833_Name = {Text = "诅咒"},
+  State_152834_Desc = {
+    Text = "该指令卡被器皿融蚀怪收容，器皿融蚀怪死亡后返还。"
+  },
+  State_152834_Name = {Text = "被收容"},
+  State_152835_Desc = {
+    Text = "卡牌被做了手脚！打出后受到 [Layer] 点伤害，并使<CardKeyWord:暗中破坏>层数减半。"
+  },
+  State_152835_Name = {
+    Text = "<CardKeyWord:暗中破坏>"
+  },
+  State_152836_Desc = {
+    Text = "收容了 [DescArg1] 张指令卡，自身死亡前返还收容的指令卡，收容的卡牌会加强「倾倒」与「诅咒」。"
+  },
+  State_152836_Name = {Text = "收容"},
+  State_152858_Desc = {
+    Text = "记录着容纳卡牌数量，自身死亡前返还收容的指令卡，收容的卡牌会加强「倾倒」与「诅咒」。"
+  },
+  State_152858_Name = {Text = "收容"},
+  State_152890_Desc = {
+    Text = "每层使自身造成的最终伤害、生命回复、护盾降低 20%，上限 5 层。回合结束时层数 +1，打出指令卡层数 -1。若达到 5 层则移除缠绕效果并移除 50% 狂气，同时基础狂气 +50。"
+  },
+  State_152890_Name = {
+    Text = "<BlueKeyWord:缠绕>"
+  },
+  State_152892_Desc = {
+    Text = "当唤醒体打出卡牌时消耗 1 层为其附加 2 层缠绕。"
+  },
+  State_152892_Name = {
+    Text = "粘性触手"
+  },
+  State_152894_Desc = {
+    Text = "回合结束后获得 1 层粘性触手。"
+  },
+  State_152894_Name = {
+    Text = "灵性吸附"
+  },
+  State_152895_Desc = {
+    Text = "基础狂气提高 50 点。"
+  },
+  State_152895_Name = {Text = "已开花"},
+  State_152896_Desc = {
+    Text = "每层使唤醒体造成的最终伤害、生命回复、护盾降低 20%，上限 5 层。回合结束时层数 +1，打出指令卡层数 -1。若达到 5 层则移除缠绕效果并移除 50% 狂气，同时基础狂气 +50。"
+  },
+  State_152896_Name = {
+    Text = "<BoneHitKeywords:缠绕>"
+  },
+  State_152897_Desc = {
+    Text = "获得 1 层<WrathKeywords:焚心怒火>。\n根据投入材料，获得不同效果：\n「流泉草」：抽 2 张牌。\n「算珠兰」：获得 2 点算力。\n「狂啸果」：所有唤醒体获得 10 点固定狂气。\n每种材料被选择后会从材料库中移除，全部都被选择后重置。"
+  },
+  State_152897_Name = {
+    Text = "<MatterKeywords:材料>"
+  },
+  State_152898_Desc = {
+    Text = "薇薇安触发「精致睡眠」生效时消耗 1 层，抵消「精致睡眠」效果并使当次生效造成的力量、侵蚀、狂气提高 [DescArg1]％。回合结束移除。"
+  },
+  State_152898_Name = {
+    Text = "<WrathKeywords:焚心怒火>"
+  },
+  State_152904_Desc = {
+    Text = "「打击」额外生效 1 次。<TurnUniqueKeywords:回合唯一>：打出「打击」时抽 1 张「染罪枪锋」。"
+  },
+  State_152904_Name = {
+    Text = "为微光铭记"
+  },
+  State_152906_Desc = {
+    Text = "回合结束后，每有一名被「缠绕」的唤醒体，最大生命提高 0.5%。"
+  },
+  State_152906_Name = {
+    Text = "梦蚀滋长"
+  },
+  State_152946_Desc = {
+    Text = "受到主动伤害降低 [Layer]%。受到主动和触腕伤害后，使「共生母体」受到 [DescArg1]% 伤害的<FixedDamage:纯粹伤害>。死亡后使「共生母体」，获得 [DescArg2] 层<ReinforcePVEKeywords:临时加固>"
+  },
+  State_152946_Name = {Text = "共生"},
+  State_152948_Desc = {
+    Text = "战斗开始时，使其他友方获得「共生」。受到的主动和触腕伤害降低 [Layer]%，但使其他「共生」单位受到 [DescArg1]% 伤害的<FixedDamage:纯粹伤害>。场上存在其他「共生」友方时，自身造成的伤害提高 20%。"
+  },
+  State_152948_Name = {
+    Text = "共生母体"
+  },
+  State_152976_Name = {
+    Text = "共生数量"
+  },
+  State_152980_Desc = {
+    Text = "无意义的空寂，没有任何特殊效果"
+  },
+  State_153000_Desc = {
+    Text = "战斗开始时，使其他友方获得「共生」。受到的主动和触腕伤害降低 [Layer]%，但使其他「共生」单位受到 [DescArg1]% 伤害的<FixedDamage:纯粹伤害>。场上存在其他「共生」友方时，自身造成的伤害提高 30%。"
+  },
+  State_153000_Name = {
+    Text = "共生母体"
+  },
+  State_153022_Desc = {
+    Text = "若前排有空余位置，则在行动后失去 1 层，召唤 1 个「植物融蚀怪」。"
+  },
+  State_153022_Name = {
+    Text = "互助契约：植物融蚀怪"
+  },
+  State_153068_Desc = {
+    Text = "星轨内星象数为 [DescArg1]"
+  },
+  State_153068_Name = {Text = "星轨"},
+  State_153069_Desc = {
+    Text = "星序为 [DescArg1] （杂序1/顺序2/同序3）"
+  },
+  State_153069_Name = {Text = "星序"},
+  State_153075_WeaponDesc = {
+    Text = "战斗开始后该卡固定在手牌中。"
+  },
+  State_153126_Desc = {
+    Text = "<AwakerName:[DescArg1]>: [DescArg2] 层。\n<AwakerName:[DescArg3]>: [DescArg4] 层。\n<AwakerName:[DescArg5]>: [DescArg6] 层。\n<AwakerName:[DescArg7]>: [DescArg8] 层。\n"
+  },
+  State_153126_Name = {Text = "缠绕"},
+  State_153131_Desc = {
+    Text = "自身造成的最终伤害、生命回复、护盾降低 [DescArg1]%。"
+  },
+  State_153131_Name = {
+    Text = "<BlueKeyWord:缠绕 [Layer]>"
+  },
+  State_153169_Desc = {
+    Text = "所有唤醒体最终伤害 +[DescArg1]%，造成的护盾和生命回复 +[DescArg1]%。"
+  },
+  State_153169_Name = {
+    Text = "<WhiteQuality:女巫汤>"
+  },
+  State_153175_Desc = {
+    Text = "回合结束后，若该状态层数大于等于目标生命，移除所有<MonsterCutKeywords:命运裁断>并直接击杀目标。"
+  },
+  State_153175_Name = {
+    Text = "<PurpleKeyWord:命运裁断>"
+  },
+  State_153200_Desc = {
+    Text = "承受的所有伤害提高50%。"
+  },
+  State_153200_Name = {
+    Text = "暂时弃用"
+  },
+  State_153201_Desc = {
+    Text = "若存在其他友方，自身拥有 50 层<ReinforcePVEKeywords:加固>，每回合结束后对敌方施加 [DescArg1] 层<MonsterCutKeywords:命运裁断>。\n若不存在其他友方且<MutualAid4:互助契约：渊狱侍从>全部清除，永久破坏<RetainIconKeywordsColour:千丝之茧>。"
+  },
+  State_153201_Name = {
+    Text = "织命剧场"
+  },
+  State_153202_Desc = {
+    Text = "每回合开始时，<AshesPastKeyWord:旧日余烬>提高 [DescArg1]，<AshesPastKeyWord:旧日余烬>被完全移除后，减少敌方最大生命 20% 的<MonsterCutKeywords:命运裁断>。"
+  },
+  State_153202_Name = {
+    Text = "命运余烬"
+  },
+  State_153204_Name = {
+    Text = "状态@唤醒体涅芙蕾亚小怪死亡监听"
+  },
+  State_153205_Desc = {
+    Text = "若前排有空余位置，则在行动后失去 1 层，召唤 1 名「渊狱之蛛」或「冷蛛」。"
+  },
+  State_153205_Name = {
+    Text = "互助契约：渊狱侍从"
+  },
+  State_153208_Desc = {
+    Text = "每次受到伤害或失去生命时，无法超过最大生命的 [DescArg1]%。"
+  },
+  State_153208_Name = {
+    Text = "千丝之茧"
+  },
+  State_153220_Name = {
+    Text = "状态@唤醒体涅芙蕾亚小怪标记"
+  },
+  State_153696_Desc = {
+    Text = "本回合承受的主动和触腕伤害提高 [DescArg1]％。"
+  },
+  State_153696_Name = {
+    Text = "神庙契约"
+  },
+  State_153706_Desc = {
+    Text = "每拥有 1 层使该卡牌造成的伤害、固定力量和触腕伤害提高、固定中毒、固定反击最终效果提高 2%；固定护盾、固定生命回复、力量降低的最终效果提高 1%。"
+  },
+  State_153706_Name = {
+    Text = "<PowerKeywords:强化>"
+  },
+  State_153707_Desc = {
+    Text = "队伍唯一：探索开始后生成 1 张<Cuimian[StateArg2]:「伊玛戈的诊室」>置入牌库。<Chongzubiaoben:>"
+  },
+  State_153707_Name = {
+    Text = "伊玛戈的诊室"
+  },
+  State_153707_WeaponDesc = {
+    Text = "探索开始后生成 1 张<Cuimian[StateArg2]:「伊玛戈的诊室」>置入牌库。<Chongzubiaoben:>"
+  },
+  State_153708_Desc = {
+    Text = "回合结束后，若该状态层数大于等于目标生命，移除所有<MonsterCutKeywords:命运裁断>并直接击杀目标。"
+  },
+  State_153708_Name = {
+    Text = "<MonsterCutKeywords:命运裁断>"
+  },
+  State_153712_Desc = {
+    Text = "<AwakerName:[DescArg1]>、<AwakerName:[DescArg2]>、<AwakerName:[DescArg3]>下次狂气爆发视为超限爆发，若已为超限爆发则返还 100% 基础狂气。"
+  },
+  State_153712_Name = {
+    Text = "<Purple:亲卫>"
+  },
+  State_153927_Desc = {
+    Text = "<PVPWeaponKeywords:命轮>：未配置"
+  },
+  State_153927_Name = {
+    Text = "神王·图鲁SR(临时文本)"
+  },
+  State_153930_Desc = {
+    Text = "可被神王·图鲁消耗获得增益。"
+  },
+  State_153930_Name = {
+    Text = "<BlueKeyWord:记忆铭文>"
+  },
+  State_153991_Desc = {
+    Text = "生效后该唤醒体本回合无法行动。"
+  },
+  State_153991_Name = {
+    Text = "<CardKeyWord:精致睡眠>"
+  },
+  State_153993_Desc = {
+    Text = "生效后该唤醒体本回合无法行动。"
+  },
+  State_153993_Name = {
+    Text = "<CardKeyWord:精致睡眠>"
+  },
+  State_154016_Desc = {
+    Text = "队伍唯一:装备者造成的固定侵蚀效果提高 <WeaponEffect_Num:[StateArg1]%>，狂气爆发造成的固定生命回复提高 <WeaponEffect_Num:[StateArg2]%>。"
+  },
+  State_154016_WeaponDesc = {
+    Text = "装备者造成的固定侵蚀效果提高 <WeaponEffect_Num:[StateArg1]%>，狂气爆发造成的固定生命回复提高 <WeaponEffect_Num:[StateArg2]%>。"
+  },
+  State_154017_Desc = {
+    Text = "队伍唯一:装备者造成的固定侵蚀效果提高 <WeaponEffect_Num:[StateArg1]%>，狂气爆发造成的固定生命回复提高 <WeaponEffect_Num:[StateArg2]%>。装备者释放狂气爆发后，获得等同于当前永久力量 <WeaponEffect_Num:[StateArg3]%> 的临时力量，3 回合冷却。"
+  },
+  State_154017_WeaponDesc = {
+    Text = "装备者造成的固定侵蚀效果提高 <WeaponEffect_Num:[StateArg1]%>，狂气爆发造成的固定生命回复提高 <WeaponEffect_Num:[StateArg2]%>。装备者释放狂气爆发后，获得等同于当前永久力量 <WeaponEffect_Num:[StateArg3]%> 的临时力量，3 回合冷却。"
+  },
+  State_154026_Desc = {
+    Text = "下次打出「天降沸汤」时「魔药坩埚」计时-1，打出「就地取材」时额外炼制 1 次。"
+  },
+  State_154026_Name = {
+    Text = "来自暗夜的邪恶"
+  },
+  State_154040_Desc = {
+    Text = "无法释放狂气爆发，回合结束时移除 1 层。"
+  },
+  State_154040_Name = {
+    Text = "<Seal1:狂气封印>"
+  },
+  State_154061_Desc = {
+    Text = "星色为 [DescArg1] （杂色1/三色2/同色3）"
+  },
+  State_154061_Name = {Text = "星色"},
+  State_154072_Desc = {
+    Text = "本场战斗中，将卡牌从牌库中移除。"
+  },
+  State_154072_Name = {
+    Text = "<DepleteIconKeywords2:消耗>"
+  },
+  State_154072_WeaponDesc = {
+    Text = "打出后卡牌不会进入弃牌堆，在本场战斗中无法再次使用。"
+  },
+  State_154082_Desc = {
+    Text = "本回合指令卡造成伤害时附加 100% <CutKeywords:命运裁断>，每打出 1 张指令卡，使敌人本回合造成的主动和触腕伤害降低 2%。"
+  },
+  State_154082_Name = {
+    Text = "命运剧院召集"
+  },
+  State_154083_Desc = {
+    Text = "造成的主动和触腕伤害降低 [DescArg1]%。"
+  },
+  State_154083_Name = {
+    Text = "命运剧院召集"
+  },
+  State_154087_Desc = {
+    Text = "延迟[Layer] ：重复触发 1 次命运剧院效果。"
+  },
+  State_154087_Name = {
+    Text = "命运剧院 - 延迟[Layer]"
+  },
+  State_154097_Desc = {
+    Text = "下 1 次任意唤醒体的狂气爆发视为超限爆发，若已为超限爆发则返还 100% 基础狂气，释放后抽其所有指令卡并使其算力消耗变为 0。"
+  },
+  State_154097_Name = {
+    Text = "神王之证"
+  },
+  State_154098_Desc = {
+    Text = "选择召集后，将 1 张「银钥微光」置入手中"
+  },
+  State_154099_Desc = {
+    Text = "消耗后，所有唤醒体获得 [DescArg1] 狂气"
+  },
+  State_154104_Desc = {
+    Text = "每次炼制「魔药坩埚」倒计时+3，每个「魔药坩埚」最多炼制 [DescArg1] 次( [DescArg2]/[DescArg1] )。若手中没有「魔药坩埚」则生成之并选择 1 个材料作为魔药效果，否则魔药效果提高 100％。"
+  },
+  State_154104_Name = {
+    Text = "<LianyaoKeywords:魔药炼制>"
+  },
+  State_154114_Desc = {
+    Text = "测试。当作神国降临已经被触发。"
+  },
+  State_154114_Name = {
+    Text = "测试神国降临标识1"
+  },
+  State_154115_Desc = {
+    Text = "测试。监听玩家死亡后触发神国降临。"
+  },
+  State_154115_Name = {
+    Text = "测试神国降临管理"
+  },
+  State_154116_Desc = {
+    Text = "测试。机制神国降临初始化。"
+  },
+  State_154116_Name = {
+    Text = "测试神国降临初始化"
+  },
+  State_154124_Desc = {
+    Text = "测试。当作神国降临已经被退出。"
+  },
+  State_154124_Name = {
+    Text = "测试神国降临标识2"
   },
   State_19507_Desc = {
     Text = "下回合开始之前承受的主动攻击伤害和出血层数提高 25 %，施加时与加固抵消。"
@@ -4914,9 +5760,6 @@ local Text_State = readonly({
   },
   State_19555_Name = {Text = "迟缓"},
   State_19556_Desc = {
-    Text = "回合结束时，此牌算力消耗 -[Layer]。"
-  },
-  State_19556_Name = {
     Text = "<PrepareKeywords:预备 [Layer] >"
   },
   State_19557_Desc = {
@@ -4930,7 +5773,7 @@ local Text_State = readonly({
     Text = "回合结束之前无法使用狂气爆发。"
   },
   State_19560_Name = {Text = "封印"},
-  State_19561_Name = {
+  State_19561_Desc = {
     Text = "可以使用 3 次"
   },
   State_19990_Desc = {
@@ -5004,7 +5847,7 @@ local Text_State = readonly({
     Text = "战斗开始后，将两张狂气充能塞入牌库。"
   },
   State_20024_Desc = {
-    Text = "每次释放狂气爆发，获得一张能够施加 [Arg1] 点中毒的「毒性侵染」。回合结束时若手中每 3 张「毒性侵染」可以合成一张触发中毒的 「毒性发作」。"
+    Text = "每次释放狂气爆发，获得一张能够施加 [Arg1] 点中毒的「毒性侵染」。回合结束时若手中每有 3 张「毒性侵染」可以合成一张触发中毒的 「毒性发作」。"
   },
   State_20024_Name = {
     Text = "状态@造物异化异种喉舌"
@@ -5025,7 +5868,7 @@ local Text_State = readonly({
     Text = "状态@时灵摆侵食"
   },
   State_20029_Desc = {
-    Text = "每次释放狂气爆发，获得一张能够施加 [Arg1] 点中毒的「毒性侵染」。回合结束时若手中每 3 张「毒性侵染」可以合成一张触发中毒的 「毒性发作」。"
+    Text = "每次释放狂气爆发，获得一张能够施加 [Arg1] 点中毒的「毒性侵染」。回合结束时若手中每有 3 张「毒性侵染」可以合成一张触发中毒的 「毒性发作」。"
   },
   State_20029_Name = {
     Text = "状态@造物异化异种喉舌"
@@ -5122,7 +5965,7 @@ local Text_State = readonly({
     Text = "切割与伤害"
   },
   State_20608_Desc = {
-    Text = "<PVPWeaponKeywords:命轮>：「技能」和回合结束时，自身获得 <Energy:[Energy:StateArg1]> 狂气。"
+    Text = "<PVPWeaponKeywords:命轮>：「技能」后自身获得 <Energy:[Energy:StateArg1]> 狂气，每回合最多触发 5 次（当前已触发 [DescArg1] 次）。"
   },
   State_20608_Name = {Text = "呢喃"},
   State_20609_Desc = {
@@ -5288,7 +6131,7 @@ local Text_State = readonly({
     Text = "腐朽赠礼"
   },
   State_20640_Desc = {
-    Text = "<PVPWeaponKeywords:命轮>：装备时以及回合开始时，对全体敌方造成 <Damage:[Damage:StateArg1]> <PVPBleedingKeywords:出血>伤害，目标每有一张手牌<PVPBleedingKeywords:出血>伤害 +[StateArg2]。"
+    Text = "<PVPWeaponKeywords:命轮>：装备时以及回合开始时，对全体敌方造成 <Damage:[Damage:StateArg1]> <PVPBleedingKeywords:出血>伤害。目标每有一张手牌<PVPBleedingKeywords:出血>伤害 +[StateArg2]。"
   },
   State_20640_Name = {
     Text = "血肉狂宴"
@@ -5648,10 +6491,10 @@ local Text_State = readonly({
   State_21671_Name = {
     Text = "造成范围伤害__「仅开发用」"
   },
-  State_21688_Name = {
+  State_21688_Desc = {
     Text = "可以使用 1 次"
   },
-  State_21689_Name = {
+  State_21689_Desc = {
     Text = "可以使用 2 次"
   },
   State_21720_Desc = {
@@ -5880,10 +6723,10 @@ local Text_State = readonly({
   },
   State_23519_Name = {Text = "意图2b"},
   State_23520_Name = {Text = "意图2c"},
-  State_23521_Name = {
+  State_23521_Desc = {
     Text = "弃掉时消耗，扣除所有唤醒体[StateArg1]狂气，并将 5 张「症状」洗入玩家抽牌堆"
   },
-  State_23522_Name = {
+  State_23522_Desc = {
     Text = "弃掉时消耗，扣除所有唤醒体[StateArg1]狂气"
   },
   State_23524_Name = {Text = "意图3a"},
@@ -6089,7 +6932,7 @@ local Text_State = readonly({
     Text = "临时改变卡牌算力"
   },
   State_2406_Desc = {
-    Text = "耗尽最后 1 点算力时，获得 2 算力。每回合最多触发 2 次。"
+    Text = "耗尽最后 1 点算力时，获得 2 点算力。每回合最多触发 2 次。"
   },
   State_2407_Name = {Text = "观测值"},
   State_2408_Name = {Text = "水手哨"},
@@ -6126,29 +6969,6 @@ local Text_State = readonly({
   },
   State_2412_WeaponDesc = {
     Text = "下一回合造成的伤害翻倍。"
-  },
-  State_2413_Desc = {
-    Text = "打击和防御获取的狂气减少 [Layer] %。"
-  },
-  State_2413_Name = {Text = "空虚"},
-  State_2413_WeaponDesc = {
-    Text = "打击和防御获取的狂气[StateArg1]%。"
-  },
-  State_2415_Desc = {
-    Text = "若上回合受到了伤害，回合开始时获得 1 回合免疫。"
-  },
-  State_2415_Name = {Text = "适应"},
-  State_2415_WeaponDesc = {
-    Text = "若上回合受到了伤害，回合开始时获得 1 回合免疫。"
-  },
-  State_2416_Desc = {
-    Text = "其召唤的怪物生命和伤害翻倍。"
-  },
-  State_2416_Name = {
-    Text = "「蜡像世界」"
-  },
-  State_2416_WeaponDesc = {
-    Text = "其召唤的怪物生命和伤害翻倍。"
   },
   State_24174_Desc = {
     Text = "该唤醒体不再会因为伤害导致生命低于1。"
@@ -6189,7 +7009,7 @@ local Text_State = readonly({
   State_24211_Name = {
     Text = "神国腕肢"
   },
-  State_24213_Name = {
+  State_24213_Desc = {
     Text = "若此卡在手牌中，回合结束时获得 150 点银钥能量"
   },
   State_24214_Desc = {
@@ -6204,10 +7024,10 @@ local Text_State = readonly({
   State_24215_Name = {
     Text = "神国腕肢"
   },
-  State_24217_Name = {
+  State_24217_Desc = {
     Text = "清除自身<VulnerabilityIconKeywords:易伤>、<WeaknessIconKeywords:虚弱>和<FragileIconKeywords:脆弱>状态"
   },
-  State_24220_Name = {
+  State_24220_Desc = {
     Text = "获得 [DescArg1] 点护盾"
   },
   State_24222_Desc = {
@@ -6235,7 +7055,7 @@ local Text_State = readonly({
     Text = "神国腕肢"
   },
   State_24227_Desc = {
-    Text = "·回合结束后，对前排敌人造成 [DescArg2] 点，若击杀敌人，该伤害提高 [DescArg3] 点，最多提高 5 次(当前 [DescArg5] 次)。\n·守密人使用钥令后，使本回合发动的攻击目标变为全体敌人，若在首领战中，「神国腕肢」造成的伤害还会提高 [DescArg4] 点。"
+    Text = "·回合结束后，对前排敌人造成 [DescArg2] 点伤害，若击杀敌人，该伤害提高 [DescArg3] 点，最多提高 5 次(当前 [DescArg5] 次)。\n·守密人使用钥令后，使本回合发动的攻击目标变为全体敌人，若在首领战中，「神国腕肢」造成的伤害还会提高 [DescArg4] 点。"
   },
   State_24227_Name = {
     Text = "神国腕肢"
@@ -6294,15 +7114,6 @@ local Text_State = readonly({
   State_2429_WeaponDesc = {
     Text = "造成的所有伤害降低 [Layer] %。"
   },
-  State_2430_Desc = {
-    Text = "战斗开始时，全体友方获得 3 层【蜡质铠甲】。回合结束时，对我方队伍造成[Arg1]层出血。"
-  },
-  State_2430_Name = {
-    Text = "「蜡之绅士」"
-  },
-  State_2430_WeaponDesc = {
-    Text = "战斗开始时，全体友方获得 3 层【蜡质铠甲】。回合结束时，对我方队伍造成[Arg1]层出血。"
-  },
   State_2431_Desc = {
     Text = "队伍唯一：装备者造成的护盾和生命回复提高，提高量为 <WeaponEffect_Num:[StateArg1]%> 装备者的体质，装备者造成的反击提高 <WeaponEffect_Num:[StateArg3]%>，打出「防御」时还会获得装备者防御力 <WeaponEffect_Num:[StateArg4]%> 的<RetaliateIconKeywords:反击>。战斗开始后，获得等同于装备者体质 <WeaponEffect_Num:[StateArg2]%> 的<PowerIconKeywords:力量> 。若当前界域为「深海」，额外获得等量的触腕伤害。"
   },
@@ -6351,25 +7162,25 @@ local Text_State = readonly({
   State_2438_WeaponDesc = {
     Text = "状态@造物银白差分机计数"
   },
-  State_2440_Name = {
+  State_2440_Desc = {
     Text = "抽 1 张牌"
   },
-  State_2441_Name = {
+  State_2441_Desc = {
     Text = "获得 1 点算力"
   },
-  State_2442_Name = {
+  State_2442_Desc = {
     Text = "对所有敌人施加 1 层<VulnerabilityIconKeywords:易伤>"
   },
-  State_2443_Name = {
+  State_2443_Desc = {
     Text = "对所有敌人施加 1 层<WeaknessIconKeywords:虚弱>"
   },
-  State_2444_Name = {
+  State_2444_Desc = {
     Text = "获得 <Energy:[DescArg1]> 点狂气"
   },
-  State_2445_Name = {
+  State_2445_Desc = {
     Text = "其他唤醒体获得 <Energy:[DescArg1]> 点狂气"
   },
-  State_2446_Name = {
+  State_2446_Desc = {
     Text = "将 1 张<DerivativeCardKeywords_4:「灵感」>加入抽牌堆"
   },
   State_2447_Desc = {
@@ -6384,21 +7195,8 @@ local Text_State = readonly({
   State_2448_Name = {
     Text = "<CardKeyWord:保留>"
   },
-  State_2449_Desc = {
-    Text = "受到实际伤害后，获得[Layer]护盾。"
-  },
-  State_2449_Name = {Text = "缓冲"},
-  State_2449_WeaponDesc = {
-    Text = "受到实际伤害后，获得[Layer]护盾。"
-  },
   State_2450_Desc = {
     Text = "「打击」必定暴击。暴击伤害提高 50%。"
-  },
-  State_2451_Desc = {
-    Text = "回合结束时，其他友方获得 [Layer] 力量。"
-  },
-  State_2451_Name = {
-    Text = "「启明之火」"
   },
   State_2452_Desc = {
     Text = "打出后获得 [StateArg1] 点力量。"
@@ -6446,7 +7244,7 @@ local Text_State = readonly({
   State_2456_Name = {
     Text = "状态@青炎舞者启灵15"
   },
-  State_2457_Name = {
+  State_2457_Desc = {
     Text = "抽 1 张牌"
   },
   State_24584_Name = {
@@ -6579,13 +7377,6 @@ local Text_State = readonly({
   State_24719_WeaponDesc = {
     Text = "下回合开始获得上回合损失生命等量的护盾。"
   },
-  State_2471_Desc = {
-    Text = "回合开始时，我方队伍降低 1 戒备。"
-  },
-  State_2471_Name = {Text = "腐蚀"},
-  State_2471_WeaponDesc = {
-    Text = "回合开始时，我方队伍降低 1 戒备。"
-  },
   State_24720_Desc = {
     Text = "未知存在的力量仍蛰伏黑池之下，即将被击败前将彻底复苏，回复生命并以解放之姿开始战斗。"
   },
@@ -6675,11 +7466,11 @@ local Text_State = readonly({
     Text = "状态@序章重置牌库0_2_3_1"
   },
   State_2482_Desc = {
-    Text = "生命低于50%召唤1个等量生命的融蚀三角中"
+    Text = "生命低于50%召唤1个等量生命的融蚀三角"
   },
   State_2482_Name = {Text = "召唤"},
   State_2482_WeaponDesc = {
-    Text = "生命低于50%召唤1个等量生命的融蚀三角中"
+    Text = "生命低于50%召唤1个等量生命的融蚀三角"
   },
   State_2486_Desc = {
     Text = "回合开始时每有 1 名敌人就获得 1 算力。主动伤害击杀敌人时，对其他敌人造成等同于过量伤害的出血。"
@@ -6705,13 +7496,6 @@ local Text_State = readonly({
   },
   State_2491_Name = {
     Text = "临时硬化"
-  },
-  State_2492_Desc = {
-    Text = "每回合免疫首次主动伤害。"
-  },
-  State_2492_Name = {Text = "坚定"},
-  State_2492_WeaponDesc = {
-    Text = "每回合免疫首次主动伤害。"
   },
   State_2493_Desc = {
     Text = "造成的主动伤害降低 [Layer] 点。"
@@ -6780,10 +7564,6 @@ local Text_State = readonly({
   State_2499_Name = {
     Text = "凝滞诅咒"
   },
-  State_2500_Desc = {
-    Text = "每次造成实际伤害时，附加中毒。"
-  },
-  State_2500_Name = {Text = "毒素"},
   State_2501_Desc = {
     Text = "队伍唯一：队伍生命上限提高 10%。装备者造成的治疗和护盾提高 <WeaponEffect_Num:[StateArg3]%>。打出装备者的「打击」后，回复 <WeaponEffect_Num:[StateArg1]%> 已损失生命。打出装备者的「防御」后，获得 <WeaponEffect_Num:[StateArg2]%> 当前生命的护盾。该效果每回合最多各触发 1 次。"
   },
@@ -7014,7 +7794,7 @@ local Text_State = readonly({
     Text = "空想利刃施加护盾时，获得 [StateArg2] 点临时戒备。"
   },
   State_2537_Name = {
-    Text = "战场的卓识"
+    Text = "战地卓识"
   },
   State_2537_WeaponDesc = {
     Text = "空想利刃施加护盾时，获得 [StateArg2] 点临时戒备。"
@@ -7215,21 +7995,6 @@ local Text_State = readonly({
   State_2565_WeaponDesc = {
     Text = "装备者造成伤害时获得 20 点银钥能量，若造成暴击伤害，改为获得 50 点银钥能量，每回合最多触发 3 次。"
   },
-  State_2566_Desc = {
-    Text = "一回合内受到 3 次攻击后，获得 1 层临时<MadnessColour:疯狂>。"
-  },
-  State_2566_Name = {
-    Text = "「甜蜜痛楚」"
-  },
-  State_2567_Desc = {
-    Text = "已受到 [Layer] 次伤害，达到 3 次后 「甜蜜恶鬼」本回合内获得 1 层<MadnessColour:疯狂>。"
-  },
-  State_2567_Name = {
-    Text = "「甜蜜痛楚」次数"
-  },
-  State_2567_WeaponDesc = {
-    Text = "已受到 [Layer] 次伤害，达到 3 次后 「甜蜜恶鬼」本回合内获得 1 层疯狂。"
-  },
   State_2569_Desc = {
     Text = "界域推荐加成效果提升为 50%，关卡开始时你的界域精通提高 100。"
   },
@@ -7256,13 +8021,6 @@ local Text_State = readonly({
   },
   State_2572_Name = {
     Text = "<Rune_12:嗜血>"
-  },
-  State_2573_Desc = {
-    Text = "拥有 5 层【导火线】。打出卡牌后层数减少 1。当层数变为 0 时自爆，造成攻击力*2.5 的伤害。"
-  },
-  State_2573_Name = {Text = "爆弹"},
-  State_2573_WeaponDesc = {
-    Text = "拥有 5 层【导火线】。打出卡牌后层数减少 1。当层数变为 0 时自爆，造成攻击力*2.5 的伤害。"
   },
   State_2574_Desc = {
     Text = "暴击伤害+50%。如果某回合没有进行攻击，下回合必定暴击。"
@@ -7304,13 +8062,13 @@ local Text_State = readonly({
     Text = "状态@试作激光炮狂气"
   },
   State_2583_Desc = {
-    Text = "每次收到主动伤害给我方队伍增加一层计数"
+    Text = "每次受到主动伤害给我方队伍增加一层计数"
   },
   State_2583_Name = {
     Text = "状态@复仇巨刃斩首重创计数"
   },
   State_2583_WeaponDesc = {
-    Text = "每次收到主动伤害给我方队伍增加一层计数"
+    Text = "每次受到主动伤害给我方队伍增加一层计数"
   },
   State_2584_Desc = {
     Text = "每次牌库重置，获得 [Arg1] 力量。"
@@ -7323,15 +8081,6 @@ local Text_State = readonly({
   },
   State_2586_WeaponDesc = {
     Text = "获得的所有护盾降低 25 %。"
-  },
-  State_2587_Desc = {
-    Text = "伤口伤害翻倍。每次造成实际伤害，都会获得[Layer]点护盾。"
-  },
-  State_2587_Name = {
-    Text = "「噬天利齿」"
-  },
-  State_2587_WeaponDesc = {
-    Text = "伤口伤害翻倍。每次造成实际伤害，都会获得[Layer]点护盾。"
   },
   State_2588_Desc = {
     Text = "回合结束后，受到 [Layer] 点<FixedDamage:纯粹伤害>并移除该状态。回复生命时移除双倍回复量的出血层数。"
@@ -7366,15 +8115,6 @@ local Text_State = readonly({
   State_2593_Name = {
     Text = "状态@猩红血与沙的赞歌"
   },
-  State_2594_Desc = {
-    Text = "造成实际伤害获得护盾"
-  },
-  State_2594_Name = {
-    Text = "「噬天利齿」"
-  },
-  State_2594_WeaponDesc = {
-    Text = "造成实际伤害获得护盾"
-  },
   State_2595_Desc = {
     Text = "每造成 1 次伤害，就获得 [StateArg2] 点临时力量。"
   },
@@ -7395,13 +8135,6 @@ local Text_State = readonly({
   },
   State_2600_Name = {
     Text = "时灵摆「解析」"
-  },
-  State_2601_Desc = {
-    Text = "偶数回合受伤降低 50%，伤害提高 33%。"
-  },
-  State_2601_Name = {Text = "善变"},
-  State_2601_WeaponDesc = {
-    Text = "偶数回合受伤降低 50%，伤害提高 33%。"
   },
   State_2602_Desc = {
     Text = "你被锁定了！打出后永恒狂热者获得 [StateArg1] 点临时力量，移除该指令的深潜印记。"
@@ -7525,7 +8258,7 @@ local Text_State = readonly({
   State_2626_Desc = {
     Text = "触腕上限减少 1 条。回合结束时额外使所有触腕攻击 1 次。"
   },
-  State_2627_Name = {
+  State_2627_Desc = {
     Text = "获得 [StateArg1] 钥能"
   },
   State_2627_WeaponDesc = {
@@ -7699,10 +8432,6 @@ local Text_State = readonly({
     Text = "下回合开始就溜！！！！！！"
   },
   State_2656_Name = {Text = "逃跑"},
-  State_2660_Desc = {
-    Text = "战斗开始时，获得力量，但每次受到的伤害提高 5。"
-  },
-  State_2660_Name = {Text = "背水"},
   State_2661_Desc = {
     Text = "战斗开始时，所有敌人失去 [Arg1] 点力量。"
   },
@@ -7757,13 +8486,6 @@ local Text_State = readonly({
   State_2671_Name = {
     Text = "尚未觉醒"
   },
-  State_2672_Desc = {
-    Text = "每回合开始时，对我方队伍施加层【束缚】。"
-  },
-  State_2672_Name = {Text = "束缚"},
-  State_2672_WeaponDesc = {
-    Text = "每回合开始时，对我方队伍施加层【束缚】。"
-  },
   State_2674_Desc = {
     Text = "本回合内暴击率提高 [Layer] %。"
   },
@@ -7775,15 +8497,6 @@ local Text_State = readonly({
   },
   State_2676_WeaponDesc = {
     Text = "释放钥令后，装备者获得 15% 临时暴击率。若装备者当前暴击伤害大于 80%，额外获得 15% 临时暴击率。"
-  },
-  State_2677_Desc = {
-    Text = "每回合前3次受到主动/触腕的伤害降低75%。"
-  },
-  State_2677_Name = {
-    Text = "「不灭残躯」"
-  },
-  State_2677_WeaponDesc = {
-    Text = "每回合前3次受到主动/触腕的伤害降低75%。"
   },
   State_2679_Name = {
     Text = "状态@章三_共鸣7_标志"
@@ -7894,10 +8607,10 @@ local Text_State = readonly({
   State_2696_WeaponDesc = {
     Text = "状态@序章狂气0_1_2生效"
   },
-  State_2698_Name = {
+  State_2698_Desc = {
     Text = "下一回合开始时算力+1"
   },
-  State_2699_Name = {
+  State_2699_Desc = {
     Text = "下一回合开始时算力+2"
   },
   State_2701_Desc = {
@@ -8001,13 +8714,6 @@ local Text_State = readonly({
   State_2718_WeaponDesc = {
     Text = "回合结束时装备者获得 <WeaponEffect_Num:[StateArg1]> 点狂气，获得等同于装备者银钥充能的银钥能量。"
   },
-  State_2720_Desc = {
-    Text = "造成实际伤害时，降低狂气最高的唤醒体 10 狂气。"
-  },
-  State_2720_Name = {Text = "虚无"},
-  State_2720_WeaponDesc = {
-    Text = "造成实际伤害时，降低狂气最高的唤醒体 10 狂气。"
-  },
   State_2721_Name = {
     Text = "状态@关卡2_9战斗5气泡1"
   },
@@ -8034,13 +8740,6 @@ local Text_State = readonly({
   },
   State_2726_Name = {
     Text = "<Rune_10_High:高级毒素>"
-  },
-  State_2727_Desc = {
-    Text = "即将死亡时，回复 1 生命并移除该状态。"
-  },
-  State_2727_Name = {Text = "根性"},
-  State_2727_WeaponDesc = {
-    Text = "即将死亡时，回复 1 生命并移除该状态。"
   },
   State_2728_Desc = {
     Text = "回合开始时每有一个其他友方，获得 1 层<ParcloseIconKeywords:屏障>。"
@@ -8073,7 +8772,7 @@ local Text_State = readonly({
   State_2732_WeaponDesc = {
     Text = "状态@序章狂气初始化0_2_3"
   },
-  State_2734_Name = {
+  State_2734_Desc = {
     Text = "下一回合开始时抽牌数+1"
   },
   State_2735_Desc = {
@@ -8285,9 +8984,6 @@ local Text_State = readonly({
   State_2785_WeaponDesc = {
     Text = "装备者打出卡牌后，装备者获得 1 点狂气。战斗开始时，获得 <WeaponEffect_Num:[Power:DescArg1]> 点<PowerIconKeywords:力量> 。若当前界域为「深海」，额外获得 <WeaponEffect_Num:[DescArg2]> 点<CardKeyWord:触腕伤害>，后续每个回合开始后，获得 <WeaponEffect_Num:[Power:DescArg3]> 点<PowerIconKeywords:力量> 。若当前界域为「深海」，额外获得 <WeaponEffect_Num:[DescArg4]> 点<CardKeyWord:触腕伤害>."
   },
-  State_2786_Name = {
-    Text = "造物染血鹅卵石计数"
-  },
   State_2787_Desc = {
     Text = "回复生命，将 1 张【虚无终结】洗入弃牌堆。永续，销毁。"
   },
@@ -8323,15 +9019,6 @@ local Text_State = readonly({
   },
   State_2790_WeaponDesc = {
     Text = "回合结束时可以选择保留 [StateArg1] 张手牌。"
-  },
-  State_2792_Desc = {
-    Text = "战斗开始时，全体友方获得 3 层【蜡质铠甲】。回合开始时，将一张惊厥洗入我方队伍抽牌堆。"
-  },
-  State_2792_Name = {
-    Text = "「蜡之淑女」"
-  },
-  State_2792_WeaponDesc = {
-    Text = "战斗开始时，全体友方获得 3 层【蜡质铠甲】。回合开始时，将一张惊厥洗入我方队伍抽牌堆。"
   },
   State_2793_Desc = {
     Text = "状态@石之眼垂死之挣"
@@ -8392,12 +9079,6 @@ local Text_State = readonly({
   },
   State_2804_Name = {
     Text = "状态@试作激光炮爆伤"
-  },
-  State_2805_Desc = {
-    Text = "回合结束时，其他友方获得力量"
-  },
-  State_2805_Name = {
-    Text = "「启明之火」"
   },
   State_2807_Desc = {
     Text = "回合开始时，将一张本回合内获得 [Arg1] 戒备的「阳伞」加入手中，打出 6 张卡牌后，使手牌中所有的「阳伞」戒备提高 [Arg2]。"
@@ -8468,10 +9149,10 @@ local Text_State = readonly({
     Text = "临时免疫易伤"
   },
   State_2823_Desc = {
-    Text = "队伍唯一：战斗开始时对前排敌人施加 2 层<VulnerabilityIconKeywords:易伤>。回合开始时，处于易伤状态的敌人失去等同于装备者攻击力 <WeaponEffect_Num:[StateArg1]%> 的临时<PowerIconKeywords:力量>。若当前界域为「血肉」，装备者释放「狂气爆发」后，胚胎融合 +<WeaponEffect_Num:[Blood:StateArg2]>。"
+    Text = "队伍唯一：战斗开始时对前排敌人施加 2 层<VulnerabilityIconKeywords:易伤>。回合开始时，处于易伤状态的敌人失去等同于装备者攻击力 <WeaponEffect_Num:[StateArg1]%> 的临时<PowerIconKeywords:力量>。若当前界域为「血肉」，装备者释放「狂气爆发」后，<EmbryoFusionIconKeywords:胚胎融合> +<WeaponEffect_Num:[Blood:StateArg2]>。"
   },
   State_2823_WeaponDesc = {
-    Text = "战斗开始时，对前排敌人施加 2 层<VulnerabilityIconKeywords:易伤>。回合开始时，处于易伤状态的敌人失去 <WeaponEffect_Num:[Power:DescArg1]> 点临时<PowerIconKeywords:力量>。若当前界域为「血肉」，装备者释放「狂气爆发」后，胚胎融合 +<WeaponEffect_Num:[Blood:StateArg2]>。"
+    Text = "战斗开始时，对前排敌人施加 2 层<VulnerabilityIconKeywords:易伤>。回合开始时，处于易伤状态的敌人失去 <WeaponEffect_Num:[Power:DescArg1]> 点临时<PowerIconKeywords:力量>。若当前界域为「血肉」，装备者释放「狂气爆发」后，<EmbryoFusionIconKeywords:胚胎融合> +<WeaponEffect_Num:[Blood:StateArg2]>。"
   },
   State_2825_Desc = {
     Text = "怪物超维卡槽上限"
@@ -8493,12 +9174,6 @@ local Text_State = readonly({
   },
   State_2827_Name = {
     Text = "<CardKeyWord:升级>"
-  },
-  State_2829_Desc = {
-    Text = "造成实际伤害时，获得 [Layer] 点力量。"
-  },
-  State_2829_Name = {
-    Text = "「纷乱人格」"
   },
   State_2830_Desc = {
     Text = "队伍中每有一名【深海】职业唤醒体，全队最大生命(未完成)、防御、攻击提高 50%"
@@ -8584,13 +9259,6 @@ local Text_State = readonly({
   State_2853_Desc = {
     Text = "造物长眠安乐椅计数"
   },
-  State_2854_Desc = {
-    Text = "死亡后不为唤醒体提供狂气。"
-  },
-  State_2854_Name = {Text = "自私"},
-  State_2854_WeaponDesc = {
-    Text = "死亡后不为唤醒体提供狂气。"
-  },
   State_2855_Desc = {
     Text = "打击卡伤害提高 [StateArg1]%，持续 [Layer] 回合。"
   },
@@ -8627,7 +9295,7 @@ local Text_State = readonly({
   State_2860_WeaponDesc = {
     Text = "抽到时使自身最大生命降低 10%。使用后使所有唤醒体本回合暴击伤害提高 100%。无法出售。"
   },
-  State_2861_Name = {
+  State_2861_Desc = {
     Text = "(剩余:[Layer])"
   },
   State_2862_Desc = {
@@ -8655,20 +9323,20 @@ local Text_State = readonly({
     Text = "下回合开始获得上回合损失生命等量的护盾。"
   },
   State_2866_Desc = {
-    Text = "队伍唯一：手牌上限 +2，回合结束时获得等同于装备者 <WeaponEffect_Num:[StateArg1]%> 银钥充能的银钥能量。每次释放钥令后，所有唤醒体获得 <WeaponEffect_Num:[StateArg2]> 点狂气，若当前界域为「血肉」，还会使胚胎融合 <WeaponEffect_Num:+[Blood:StateArg3]> 。"
+    Text = "队伍唯一：手牌上限 +2，回合结束时获得等同于装备者 <WeaponEffect_Num:[StateArg1]%> 银钥充能的银钥能量。每次释放钥令后，所有唤醒体获得 <WeaponEffect_Num:[StateArg2]> 点狂气，若当前界域为「血肉」，还会使<EmbryoFusionIconKeywords:胚胎融合> <WeaponEffect_Num:+[Blood:StateArg3]> 。"
   },
   State_2866_WeaponDesc = {
-    Text = "手牌上限 +2，回合结束时获得 <WeaponEffect_Num:[DescArg1]> 点银钥能量。每次释放钥令后，所有唤醒体获得 <WeaponEffect_Num:[StateArg2]> 点狂气，若当前界域为「血肉」，还会使胚胎融合 <WeaponEffect_Num:+[Blood:StateArg3]> 。"
+    Text = "手牌上限 +2，回合结束时获得 <WeaponEffect_Num:[DescArg1]> 点银钥能量。每次释放钥令后，所有唤醒体获得 <WeaponEffect_Num:[StateArg2]> 点狂气，若当前界域为「血肉」，还会使<EmbryoFusionIconKeywords:胚胎融合> <WeaponEffect_Num:+[Blood:StateArg3]> 。"
   },
   State_2868_Desc = {
     Text = "回合结束时手中每有 1 张未打出的卡牌，就使所有唤醒体获得 2 狂气。"
   },
   State_2871_Desc = {
-    Text = "生命低于50%([StateArg1])召唤1个等量生命的融蚀三角中"
+    Text = "生命低于50%([StateArg1])召唤1个等量生命的融蚀三角"
   },
   State_2871_Name = {Text = "召唤"},
   State_2871_WeaponDesc = {
-    Text = "生命低于50%([StateArg1])召唤1个等量生命的融蚀三角中"
+    Text = "生命低于50%([StateArg1])召唤1个等量生命的融蚀三角"
   },
   State_2874_Desc = {
     Text = "唤醒体在被猎颅者注视，使用其卡牌可以额外抽 2 张牌。"
@@ -8691,13 +9359,6 @@ local Text_State = readonly({
   State_2877_Name = {
     Text = "迎客特权"
   },
-  State_2878_Desc = {
-    Text = "伤害次数提高 1，但伤害减少 25%。"
-  },
-  State_2878_Name = {Text = "狂乱"},
-  State_2878_WeaponDesc = {
-    Text = "伤害次数提高 1，但伤害减少 25%。"
-  },
   State_2879_Name = {
     Text = "甜蜜蛞蝓"
   },
@@ -8719,7 +9380,7 @@ local Text_State = readonly({
   State_2883_WeaponDesc = {
     Text = "装备者造成主动伤害后，有  <WeaponEffect_Num:[StateArg1]%> 的概率抽 1 张装备者的指令卡并使其算力消耗降低 1。该效果单个回合只生效 1 次。"
   },
-  State_2884_Name = {
+  State_2884_Desc = {
     Text = "造成的伤害为<PunctureDamagewords:穿刺伤害>。使手中算力最高的 1 张牌算力消耗降低 1"
   },
   State_2885_Name = {
@@ -8740,15 +9401,8 @@ local Text_State = readonly({
   State_2888_WeaponDesc = {
     Text = "消耗手牌中的胚胎，触发强大的吞噬效果。"
   },
-  State_2889_Name = {
+  State_2889_Desc = {
     Text = "选择一名唤醒体获得 <Energy:[DescArg1]> 点狂气"
-  },
-  State_2890_Desc = {
-    Text = "战斗开始时，对我方队伍造成 1 层脆弱。"
-  },
-  State_2890_Name = {Text = "破甲"},
-  State_2890_WeaponDesc = {
-    Text = "战斗开始时，对我方队伍造成 1 层脆弱。"
   },
   State_2891_Name = {
     Text = "狂气开场回复提升"
@@ -8816,12 +9470,6 @@ local Text_State = readonly({
   State_2905_WeaponDesc = {
     Text = "装备者的「狂气爆发」造成的护盾提高 <WeaponEffect_Num:[StateArg2]%>。装备者释放「狂气爆发」后，获得 [Power:DescArg1] 点临时<PowerIconKeywords:力量>。若我方队伍处于<FragileIconKeywords:脆弱>状态，效果翻倍。"
   },
-  State_2906_Desc = {
-    Text = "造成实际伤害后，使我方队伍临时降低[Layer]点力量。"
-  },
-  State_2906_Name = {
-    Text = "麻痹电击"
-  },
   State_2909_Desc = {
     Text = "拥有 [Layer] 点狂气。若狂气大于等于 5，意图变为 「扭曲的死体狂宴」，狂气降低后恢复。"
   },
@@ -8864,13 +9512,6 @@ local Text_State = readonly({
   State_2913_WeaponDesc = {
     Text = "战斗开始时脆弱自身 3 回合。"
   },
-  State_2914_Desc = {
-    Text = "生命低于 50% 时，意图变为召唤一个等量生命的 【融蚀三角中】。"
-  },
-  State_2914_Name = {Text = "裂变"},
-  State_2914_WeaponDesc = {
-    Text = "生命低于 50% 时，意图变为召唤一个等量生命的 【融蚀三角中】。"
-  },
   State_2915_Desc = {
     Text = "使「绵绵恨怨」的伤害次数 +[Layer] 次。"
   },
@@ -8883,15 +9524,6 @@ local Text_State = readonly({
   },
   State_2917_Name = {
     Text = "状态@幻梦银钥：演算"
-  },
-  State_2918_Desc = {
-    Text = "受到的伤害降低 99%。受到主动伤害后移除 1 层，回合开始时恢复至 3 层。"
-  },
-  State_2918_Name = {
-    Text = "「不灭残躯」"
-  },
-  State_2918_WeaponDesc = {
-    Text = "受到的伤害降低 99%。受到主动伤害后移除 1 层，回合开始时恢复至 3 层。"
   },
   State_2919_Desc = {
     Text = "状态@翠火翡翠映像提前"
@@ -8927,10 +9559,10 @@ local Text_State = readonly({
     Text = "状态@诅咒谵妄变化"
   },
   State_2929_Desc = {
-    Text = "队伍唯一：装备者每造成 1 次伤害，有 <WeaponEffect_Num:[StateArg3]%> 几率使装备者获得 2% 临时暴击伤害。装备者释放狂气爆发后对随机敌人造成 3 次等同于装备者攻击力 <WeaponEffect_Num:[StateArg1]%> 的主动伤害。若当前界域为「血肉」，装备者每吞噬一个胚胎，就使胚胎融合 +<WeaponEffect_Num:[Blood:StateArg2]> 。"
+    Text = "队伍唯一：装备者每造成 1 次伤害，有 <WeaponEffect_Num:[StateArg3]%> 几率使装备者获得 2% 临时暴击伤害。装备者释放狂气爆发后对随机敌人造成 3 次等同于装备者攻击力 <WeaponEffect_Num:[StateArg1]%> 的主动伤害。若当前界域为「血肉」，装备者每吞噬一个胚胎，就使<EmbryoFusionIconKeywords:胚胎融合> +<WeaponEffect_Num:[Blood:StateArg2]> 。"
   },
   State_2929_WeaponDesc = {
-    Text = "装备者每造成 1 次伤害，有 <WeaponEffect_Num:[StateArg3]%> 几率使装备者获得 2% 临时暴击伤害。装备者释放狂气爆发后对随机敌人造成 3 次 [DescArg1] 点主动伤害。若当前界域为「血肉」，装备者每吞噬一个胚胎，就使胚胎融合 +<WeaponEffect_Num:[Blood:StateArg2]> 。"
+    Text = "装备者每造成 1 次伤害，有 <WeaponEffect_Num:[StateArg3]%> 几率使装备者获得 2% 临时暴击伤害。装备者释放狂气爆发后对随机敌人造成 3 次 [DescArg1] 点主动伤害。若当前界域为「血肉」，装备者每吞噬一个胚胎，就使<EmbryoFusionIconKeywords:胚胎融合> +<WeaponEffect_Num:[Blood:StateArg2]> 。"
   },
   State_2930_Name = {
     Text = "状态@乔治@死亡时获得力量"
@@ -8983,15 +9615,6 @@ local Text_State = readonly({
   State_2942_Name = {
     Text = "战场救护"
   },
-  State_2946_Desc = {
-    Text = "疯狂连击获得极高额的护盾。"
-  },
-  State_2946_Name = {
-    Text = "「不动要塞」"
-  },
-  State_2946_WeaponDesc = {
-    Text = "疯狂连击获得极高额的护盾。"
-  },
   State_2947_Name = {Text = "溶解2"},
   State_2948_Desc = {
     Text = "打出前改变卡牌算力"
@@ -9035,13 +9658,6 @@ local Text_State = readonly({
   },
   State_2956_WeaponDesc = {
     Text = "每受到一次伤害，所有唤醒体获得 [StateArg1] 点狂气。"
-  },
-  State_2957_Desc = {
-    Text = "死亡后，原地召唤一个自身生命值 1/3 的【融蚀三角中】"
-  },
-  State_2957_Name = {Text = "融蚀"},
-  State_2957_WeaponDesc = {
-    Text = "死亡后，原地召唤一个自身生命值 1/3 的【融蚀三角中】"
   },
   State_2960_Desc = {
     Text = "偶数回合，当你的算力为 0 时，获得 2 算力。"
@@ -9275,15 +9891,6 @@ local Text_State = readonly({
   State_3015_WeaponDesc = {
     Text = "状态@蜡质铠甲我方队伍"
   },
-  State_3016_Desc = {
-    Text = "被召唤的怪物生命翻倍。"
-  },
-  State_3016_Name = {
-    Text = "「横流愧意」"
-  },
-  State_3016_WeaponDesc = {
-    Text = "被召唤的怪物生命翻倍。"
-  },
   State_3017_Name = {
     Text = "状态@诅咒谵妄"
   },
@@ -9301,13 +9908,6 @@ local Text_State = readonly({
   },
   State_3019_WeaponDesc = {
     Text = "每消费 10 黑印回复 1% 生命"
-  },
-  State_3020_Desc = {
-    Text = "若上回合受到了伤害，回合开始时获得 1 回合免疫。"
-  },
-  State_3020_Name = {Text = "适应"},
-  State_3020_WeaponDesc = {
-    Text = "若上回合受到了伤害，回合开始时获得 1 回合免疫。"
   },
   State_3021_Desc = {
     Text = "回合开始时获得 1 算力。"
@@ -9387,27 +9987,11 @@ local Text_State = readonly({
   State_30369_Name = {
     Text = "手牌上限"
   },
-  State_3036_Desc = {
-    Text = "造成的脆弱和虚弱效果由 33% 变为 50%。"
-  },
-  State_3036_Name = {
-    Text = "「寂灭余波」"
-  },
-  State_3036_WeaponDesc = {
-    Text = "造成的脆弱和虚弱效果由 33% 变为 50%。"
-  },
   State_3038_Desc = {
     Text = "队伍唯一：释放钥令后，装备者获得 <WeaponEffect_Num:[StateArg1]> 狂气。"
   },
   State_3038_WeaponDesc = {
     Text = "释放钥令后，装备者获得 <WeaponEffect_Num:[StateArg1]> 狂气。"
-  },
-  State_3040_Desc = {
-    Text = "每回合开始时，对我方队伍施加 [Layer] 层【束缚】。"
-  },
-  State_3040_Name = {Text = "束缚"},
-  State_3040_WeaponDesc = {
-    Text = "每回合开始时，对我方队伍施加 [Layer] 层【束缚】。"
   },
   State_3041_Desc = {
     Text = "永久保留在牌库中。"
@@ -9417,13 +10001,6 @@ local Text_State = readonly({
   },
   State_3042_Desc = {
     Text = "每次造成伤害时，本回合内获得 [Arg1] 力量，最多堆叠 3 次。层数满时效果翻倍。"
-  },
-  State_3043_Desc = {
-    Text = "偶数回合受伤降低 50%，伤害提高 33%。"
-  },
-  State_3043_Name = {Text = "善变"},
-  State_3043_WeaponDesc = {
-    Text = "偶数回合受伤降低 50%，伤害提高 33%。"
   },
   State_3045_Desc = {
     Text = "释放狂气爆发后，对应唤醒体获得 20 狂气。"
@@ -9456,31 +10033,8 @@ local Text_State = readonly({
   State_3049_WeaponDesc = {
     Text = "使乔治的下次攻击伤害次数提高 1 。"
   },
-  State_3050_Desc = {
-    Text = "战斗开始时，将 1 张【惊厥】洗入抽牌堆。"
-  },
-  State_3050_Name = {Text = "惊惧"},
-  State_3050_WeaponDesc = {
-    Text = "战斗开始时，将 1 张【惊厥】洗入抽牌堆。"
-  },
-  State_3051_Desc = {
-    Text = "造成未被格挡的伤害时，将一张哭喊洗入抽牌堆。"
-  },
-  State_3051_Name = {
-    Text = "灼燃蜡滴之欲"
-  },
-  State_3051_WeaponDesc = {
-    Text = "造成实际伤害时，将一张哭喊洗入抽牌堆。"
-  },
   State_3054_Name = {
     Text = "状态@诅咒休克"
-  },
-  State_3055_Desc = {
-    Text = "战斗开始时，对我方队伍造成 1 层脆弱。"
-  },
-  State_3055_Name = {Text = "贯通"},
-  State_3055_WeaponDesc = {
-    Text = "战斗开始时，对我方队伍造成 1 层脆弱。"
   },
   State_3056_Desc = {
     Text = "回合结束时，移除 1 层虚弱和易伤。"
@@ -9500,17 +10054,6 @@ local Text_State = readonly({
   },
   State_3060_WeaponDesc = {
     Text = "下回合开始时抽 [Layer] 张牌。"
-  },
-  State_3063_Desc = {
-    Text = "每次造成实际伤害时，附加[Layer]中毒。"
-  },
-  State_3063_Name = {Text = "毒素"},
-  State_3064_Desc = {
-    Text = "打出卡牌前就受到等量层数的伤害。回合结束后解除。"
-  },
-  State_3064_Name = {Text = "束缚"},
-  State_3064_WeaponDesc = {
-    Text = "打出卡牌前就受到等量层数的伤害。回合结束后解除。"
   },
   State_3065_Name = {
     Text = "状态@造物过往的贡物2"
@@ -9534,7 +10077,7 @@ local Text_State = readonly({
     Text = "队伍唯一：装备者的「打击」使目标敌人失去等同于装备者攻击力 <WeaponEffect_Num:[StateArg1]%> 的临时<PowerIconKeywords:力量>。该效果一个回合内最多触发3次。"
   },
   State_3070_WeaponDesc = {
-    Text = "装备者的「打击」使目标敌人临时降低 <WeaponEffect_Num:[Power:DescArg1]> 点<PowerIconKeywords:力量>。该效果一个回合内最多触发3次。"
+    Text = "装备者的「打击」使目标敌人临时降低 <WeaponEffect_Num:[Power:DescArg1]> 点<ExhaustionIconKeywords:力量>。该效果一个回合内最多触发3次。"
   },
   State_3071_Desc = {
     Text = "队伍唯一：打出装备者的「防御」后，获得等同于装备者攻击力 <WeaponEffect_Num:[StateArg1]%> 的临时<PowerIconKeywords:力量>。"
@@ -9597,7 +10140,7 @@ local Text_State = readonly({
     Text = "<Rune_13_High:高级折跃>"
   },
   State_3084_WeaponDesc = {
-    Text = "打出后消耗，但是会将 [StateArg1] 张临时原始复制进入超维空间。"
+    Text = "打出后消耗，但是会将 [StateArg1] 张临时原始复制置入超维空间。"
   },
   State_3087_Desc = {
     Text = "打击牌伤害提高 [Layer] %。"
@@ -9617,7 +10160,7 @@ local Text_State = readonly({
   State_3088_WeaponDesc = {
     Text = "受到的主动伤害提高[Layer]。每次受到伤害融蚀伤口都会扩大，回合开始时恢复。"
   },
-  State_3092_Name = {
+  State_3092_Desc = {
     Text = "若是首领战，所有唤醒体获得 30 狂气并解除封印状态"
   },
   State_3093_Name = {
@@ -9678,18 +10221,6 @@ local Text_State = readonly({
   State_3108_WeaponDesc = {
     Text = "偶数回合开始后，获得 1 点算力。"
   },
-  State_3109_Name = {
-    Text = "状态@第四章共鸣@算力减1"
-  },
-  State_3109_WeaponDesc = {
-    Text = "“天真的回礼”算力消耗减1"
-  },
-  State_3110_Name = {
-    Text = "状态@第四章共鸣@算力减1"
-  },
-  State_3110_WeaponDesc = {
-    Text = "“天真的回礼”算力消耗减1"
-  },
   State_3111_Desc = {
     Text = "下回合开始时，将剩余的护盾转化为2倍生命"
   },
@@ -9706,13 +10237,13 @@ local Text_State = readonly({
     Text = "装备者造成的中毒提高 <WeaponEffect_Num:[StateArg3]%>。装备者释放狂气爆发后，回复 <WeaponEffect_Num:[Heal:DescArg1]> 点生命，每剩余 1 点算力额外回复 <WeaponEffect_Num:[Heal:DescArg2]> 点生命。"
   },
   State_3113_Desc = {
-    Text = "状态@序章狂气0_1_4"
+    Text = "状态@序章狂气0_1_4__「仅开发用」"
   },
   State_3113_Name = {
-    Text = "状态@序章狂气0_1_4"
+    Text = "状态@序章狂气0_1_4__「仅开发用」"
   },
   State_3113_WeaponDesc = {
-    Text = "状态@序章狂气0_1_4"
+    Text = "状态@序章狂气0_1_4__「仅开发用」"
   },
   State_3114_Desc = {
     Text = "状态@序章狂气0_1_2"
@@ -9751,7 +10282,7 @@ local Text_State = readonly({
     Text = "[防御]获得 [Arg1] 层反击。"
   },
   State_3121_Desc = {
-    Text = "若敌人的意图不为攻击，对其造成主动或触腕伤害后，附加等同于一半伤害层数的出血。"
+    Text = "若敌人的意图不为攻击，对其造成主动或触腕伤害后，附加等同于一半伤害的出血。"
   },
   State_3123_Desc = {
     Text = "队伍唯一：装备者造成的<RetaliateIconKeywords: 反击>提高 <WeaponEffect_Num:[StateArg3]%>。每受到 1 次攻击，就获得等同于装备者攻击力 <WeaponEffect_Num:[StateArg1]%> 的临时<PowerIconKeywords:力量>。装备者使用狂气爆发后，获得等同于装备者攻击力 <WeaponEffect_Num:[StateArg2]%> 的<RetaliateIconKeywords: 反击>。"
@@ -9812,12 +10343,8 @@ local Text_State = readonly({
   State_3140_Desc = {
     Text = "战斗开始时，将「幻觉」置入超维空间，直到你的超维空间达到 4 张。"
   },
-  State_3143_Desc = {
-    Text = "造成实际伤害时，使我方队伍失去 [Layer] 临时力量。"
-  },
-  State_3143_Name = {Text = "麻痹"},
-  State_3144_Name = {
-    Text = "我方队伍\"中毒\"与\"出血\"层数减半"
+  State_3144_Desc = {
+    Text = "我方队伍中毒与出血层数减半"
   },
   State_3145_Desc = {
     Text = "在 [Layer] 回合内，不可使用卡牌。"
@@ -9843,12 +10370,6 @@ local Text_State = readonly({
   State_3149_WeaponDesc = {
     Text = "承受的所有伤害提高 50 %。"
   },
-  State_3150_Desc = {
-    Text = "一回合内受到 3 次攻击后，获得 1 层临时<MadnessColour:疯狂>。"
-  },
-  State_3150_Name = {
-    Text = "「甜蜜痛楚」"
-  },
   State_3151_Desc = {
     Text = "拾取时永久获得 [Arg1] 点力量。"
   },
@@ -9862,13 +10383,6 @@ local Text_State = readonly({
     Text = "状态@诅咒谵妄还原"
   },
   State_3154_Name = {Text = "暴击率"},
-  State_3155_Desc = {
-    Text = "每回合回复 10% 已损失生命。"
-  },
-  State_3155_Name = {Text = "医济"},
-  State_3155_WeaponDesc = {
-    Text = "每回合回复 10% 已损失生命。"
-  },
   State_3156_Desc = {
     Text = "每回合受到的第一段伤害变为5倍。"
   },
@@ -9901,7 +10415,7 @@ local Text_State = readonly({
   State_3165_Name = {
     Text = "窜行者启灵3"
   },
-  State_3166_Name = {
+  State_3166_Desc = {
     Text = "本场战斗已触发"
   },
   State_3168_Desc = {
@@ -9924,12 +10438,6 @@ local Text_State = readonly({
   },
   State_3171_Name = {
     Text = "状态@关卡2_1战斗3气泡1"
-  },
-  State_3172_Desc = {
-    Text = "每次造成伤害时，获得 [StateArg1] 点临时力量，最多堆叠 [StateArg2] 次。层数满时效果翻倍。"
-  },
-  State_3172_Name = {
-    Text = "造物染血鹅卵石"
   },
   State_3174_Desc = {
     Text = "生命上限降低 30%。"
@@ -10124,7 +10632,7 @@ local Text_State = readonly({
     Text = "释放狂气爆发后，抽 1 张牌。若生命低于 25%，额外抽 1 张牌。"
   },
   State_3223_Desc = {
-    Text = "造成的虛弱效果提高 10%。每 3 回合对所有敌人添加 1 层虚弱。"
+    Text = "造成的虚弱效果提高 10%。每 3 回合对所有敌人添加 1 层虚弱。"
   },
   State_3224_Name = {
     Text = "造物阿尔卡纳记录算力"
@@ -10178,14 +10686,6 @@ local Text_State = readonly({
   State_3232_WeaponDesc = {
     Text = "状态@怪物超维卡槽触发器"
   },
-  State_3234_Desc = {
-    Text = "战斗开始时，获得 3 力量，但每次受到的伤害提高 5。"
-  },
-  State_3234_Name = {Text = "背水"},
-  State_3235_Desc = {
-    Text = "战斗开始时，获得 [Layer] 力量，但每次受到的伤害提高 5。"
-  },
-  State_3235_Name = {Text = "背水"},
   State_3236_Desc = {
     Text = "打出后其他唤醒体获得 [StateArg1] 狂气。"
   },
@@ -10213,7 +10713,7 @@ local Text_State = readonly({
   State_3239_WeaponDesc = {
     Text = "提高[Layer]点攻击力。"
   },
-  State_3242_Name = {
+  State_3242_Desc = {
     Text = "将 2 张<DerivativeCardKeywords_4:「灵感」>置入抽牌堆"
   },
   State_3243_Desc = {
@@ -10224,22 +10724,6 @@ local Text_State = readonly({
   },
   State_3243_WeaponDesc = {
     Text = "卡牌算力增加"
-  },
-  State_3244_Desc = {
-    Text = "被召唤的怪物生命翻倍。"
-  },
-  State_3244_Name = {
-    Text = "「横流愧意」"
-  },
-  State_3244_WeaponDesc = {
-    Text = "被召唤的怪物生命翻倍。"
-  },
-  State_3245_Desc = {
-    Text = "战斗开始时，我方队伍暴击率下降 30%，暴击伤害提高 30%。"
-  },
-  State_3245_Name = {Text = "抑制"},
-  State_3245_WeaponDesc = {
-    Text = "战斗开始时，我方队伍暴击率下降 30%，暴击伤害提高 30%。"
   },
   State_3246_Desc = {
     Text = "战斗开始时普通敌人的生命增加 30 %，战斗胜利后额外提供25黑印。"
@@ -10258,13 +10742,6 @@ local Text_State = readonly({
   },
   State_3247_WeaponDesc = {
     Text = "【狂气爆发】使所有手牌算力消耗 -1。"
-  },
-  State_3249_Desc = {
-    Text = "其他友方获得 1 层<MadnessColour:疯狂>，自身死亡后解除。"
-  },
-  State_3249_Name = {Text = "躁动"},
-  State_3249_WeaponDesc = {
-    Text = "其他友方获得 1 层疯狂，自身死亡后解除。"
   },
   State_3250_Desc = {
     Text = "战斗结束后仍然保留在牌库中，但打出或被消耗后将永久移除。"
@@ -10318,15 +10795,6 @@ local Text_State = readonly({
   State_3260_WeaponDesc = {
     Text = "超维空间达到上限时，获得一个额外的超维回合，将所有超维空间卡牌加入手牌。"
   },
-  State_3261_Desc = {
-    Text = "其召唤的怪物伤害翻倍。"
-  },
-  State_3261_Name = {
-    Text = "「蜡像军团」"
-  },
-  State_3261_WeaponDesc = {
-    Text = "其召唤的怪物伤害翻倍。"
-  },
   State_3262_Desc = {
     Text = "状态@蜡质镀层我方队伍"
   },
@@ -10340,7 +10808,7 @@ local Text_State = readonly({
     Text = "状态@鹦鹉螺螺壳回击"
   },
   State_3264_Name = {Text = "必爆"},
-  State_3265_Name = {
+  State_3265_Desc = {
     Text = "弃掉时将其移除"
   },
   State_3266_Desc = {
@@ -10348,15 +10816,6 @@ local Text_State = readonly({
   },
   State_3266_Name = {
     Text = "状态@死梦之都强化跃迁"
-  },
-  State_3267_Desc = {
-    Text = "战斗开始时，获得 5 层【蜡质铠甲】。"
-  },
-  State_3267_Name = {
-    Text = "「蜡之绅士」"
-  },
-  State_3267_WeaponDesc = {
-    Text = "战斗开始时，获得 5 层【蜡质铠甲】。"
   },
   State_3268_Desc = {
     Text = "回合开始时抽 1 张牌。每当你抽到 1 张牌时，随机变化其算力消耗（0-4）。"
@@ -10393,13 +10852,13 @@ local Text_State = readonly({
     Text = "打出装备者的卡牌后，获得 <WeaponEffect_Num:[Block:DescArg1]> 护盾，每有 1 条触腕就使护盾提高 <WeaponEffect_Num:[DescArg2]>。该效果单个回合只生效 1 次。"
   },
   State_3274_Desc = {
-    Text = "每次收到主动伤害给我方队伍增加一层计数"
+    Text = "每次受到主动伤害给我方队伍增加一层计数"
   },
   State_3274_Name = {
     Text = "状态@复仇巨刃斩首重创我方队伍计数"
   },
   State_3274_WeaponDesc = {
-    Text = "每次收到主动伤害给我方队伍增加一层计数"
+    Text = "每次受到主动伤害给我方队伍增加一层计数"
   },
   State_3277_Desc = {
     Text = "打出后所属唤醒体获得 [StateArg1] 点狂气。"
@@ -10462,10 +10921,6 @@ local Text_State = readonly({
     Text = "曾为「弥利亚姆」的异怪陷入了极度的偏执与绝望，击碎她最后的妄执，终结这数千年的疯狂。"
   },
   State_3290_Name = {Text = "妄执"},
-  State_3291_Desc = {
-    Text = "造成实际伤害时，使我方队伍失去 3 临时力量。"
-  },
-  State_3291_Name = {Text = "麻痹"},
   State_3292_Desc = {
     Text = "释放狂气爆发时，敌人每将要造成 1 次伤害，就对其施加 [Arg1] 层中毒"
   },
@@ -10529,7 +10984,7 @@ local Text_State = readonly({
   State_3305_Name = {
     Text = "<Rune_17:灵感>"
   },
-  State_3307_Name = {
+  State_3307_Desc = {
     Text = "(剩余:[Layer])"
   },
   State_3308_Desc = {
@@ -10603,13 +11058,6 @@ local Text_State = readonly({
   },
   State_3325_Desc = {
     Text = "每次重置牌库时，将 2 张本回合内获得 [Arg1] 点力量的「渔叉」和 1 张本回合内获得 [Arg2] 点戒备的 「阳伞」加入手牌。"
-  },
-  State_3326_Desc = {
-    Text = "每回合免疫首次主动伤害。"
-  },
-  State_3326_Name = {Text = "坚定"},
-  State_3326_WeaponDesc = {
-    Text = "每回合免疫首次主动伤害。"
   },
   State_3327_Desc = {
     Text = "怪物死亡前生命值。"
@@ -10878,13 +11326,6 @@ local Text_State = readonly({
   State_3379_WeaponDesc = {
     Text = "生命低于 50% 时，破链者将会狂暴。"
   },
-  State_3380_Desc = {
-    Text = "战斗开始时，将 1 张【迷惑】洗入抽牌堆。"
-  },
-  State_3380_Name = {Text = "幻惑"},
-  State_3380_WeaponDesc = {
-    Text = "战斗开始时，将 1 张【迷惑】洗入抽牌堆。"
-  },
   State_3381_Name = {
     Text = "超维职业初始化"
   },
@@ -10893,13 +11334,6 @@ local Text_State = readonly({
   },
   State_3383_Name = {
     Text = "超维职业初始化"
-  },
-  State_3385_Desc = {
-    Text = "受到的主动和触腕伤害降低33%。"
-  },
-  State_3385_Name = {Text = "镜盾"},
-  State_3385_WeaponDesc = {
-    Text = "受到的主动和触腕伤害降低33%。"
   },
   State_3386_Desc = {
     Text = "装备者造成伤害、护盾、治疗提高 [StateArg1]%。（临时）"
@@ -10931,7 +11365,7 @@ local Text_State = readonly({
   State_3393_Desc = {
     Text = "回合开始时胚胎融合+30%。你的所有吞噬效果均变为无限吞噬。"
   },
-  State_3394_Name = {
+  State_3394_Desc = {
     Text = "将 1 张<DerivativeCardKeywords_4:「灵感」>置入抽牌堆"
   },
   State_3395_Desc = {
@@ -10967,25 +11401,25 @@ local Text_State = readonly({
   State_3403_Name = {
     Text = "尚未觉醒"
   },
-  State_3405_Name = {
-    Text = "所有敌人临时降低 [Power:StateArg1] 点<PowerIconKeywords:力量>， 1 回合内获得的护盾和<PowerIconKeywords:力量>降低 50%"
+  State_3405_Desc = {
+    Text = "所有敌人临时降低 [Power:StateArg1] 点<ExhaustionIconKeywords:力量>， 1 回合内获得的护盾和<ExhaustionIconKeywords:力量>降低 50%"
   },
-  State_3406_Name = {
+  State_3406_Desc = {
     Text = "获得 [StateArg1] 点<PowerIconKeywords:力量>"
   },
-  State_3407_Name = {
+  State_3407_Desc = {
     Text = "选择 1 张抽牌堆的卡牌置入手牌并使其算力消耗 -1"
   },
-  State_3408_Name = {
+  State_3408_Desc = {
     Text = "获得  <Posse:[DescArg1]>  点银钥能量。在本场战斗中「断颈一击」和「千面幻象」的基础伤害提高 10%"
   },
-  State_3409_Name = {
+  State_3409_Desc = {
     Text = "选择一名唤醒体获得 <Energy:[DescArg1]> 点狂气"
   },
-  State_3410_Name = {
+  State_3410_Desc = {
     Text = "此卡牌暴击率和暴击伤害提高 50%，造成穿刺伤害"
   },
-  State_3411_Name = {
+  State_3411_Desc = {
     Text = "自身免疫<FragileIconKeywords:脆弱>、<WeaknessIconKeywords:虚弱>、<VulnerabilityIconKeywords:易伤> 1 回合。获得 <Block:[Block:StateArg1]> 点护盾"
   },
   State_3412_Desc = {
@@ -11007,10 +11441,10 @@ local Text_State = readonly({
     Text = "拾取时从 3 个腐化刻印中选择获得 1 个。腐化刻印比普通刻印更强大，但打出时消耗卡牌。"
   },
   State_3416_Desc = {
-    Text = "队伍唯一：战斗开始后，获得等同于装备者防御力 <WeaponEffect_Num:[StateArg1]%> 的反击。触发<DeathResistanceIconKeywords: 死亡抵抗>后，获得至多总计 2 层「摇篮」：全体友方造成的护盾和生命回复提高 <WeaponEffect_Num:[StateArg2]%> ，回合结束时移除 1 层，若当前界域为「血肉」，触发<DeathResistanceIconKeywords: 死亡抵抗>后胚胎融合 <WeaponEffect_Num:+[Blood:StateArg3]> 。"
+    Text = "队伍唯一：战斗开始后，获得等同于装备者防御力 <WeaponEffect_Num:[StateArg1]%> 的反击。触发<DeathResistanceIconKeywords: 死亡抵抗>后，获得至多总计 2 层「摇篮」：全体友方造成的护盾和生命回复提高 <WeaponEffect_Num:[StateArg2]%> ，回合结束时移除 1 层，若当前界域为「血肉」，触发<DeathResistanceIconKeywords: 死亡抵抗>后<EmbryoFusionIconKeywords:胚胎融合> <WeaponEffect_Num:+[Blood:StateArg3]> 。"
   },
   State_3416_WeaponDesc = {
-    Text = "战斗开始后，获得 <WeaponEffect_Num:[Counterattack:DescArg1]> 层反击。触发<DeathResistanceIconKeywords: 死亡抵抗>后，获得至多总计 2 层「摇篮」：全体友方造成的护盾和生命回复提高 <WeaponEffect_Num:[StateArg2]%> ，回合结束时移除 1 层，若当前界域为「血肉」，触发<DeathResistanceIconKeywords: 死亡抵抗>后胚胎融合 <WeaponEffect_Num:+[Blood:StateArg3]> 。"
+    Text = "战斗开始后，获得 <WeaponEffect_Num:[Counterattack:DescArg1]> 层反击。触发<DeathResistanceIconKeywords: 死亡抵抗>后，获得至多总计 2 层「摇篮」：全体友方造成的护盾和生命回复提高 <WeaponEffect_Num:[StateArg2]%> ，回合结束时移除 1 层，若当前界域为「血肉」，触发<DeathResistanceIconKeywords: 死亡抵抗>后<EmbryoFusionIconKeywords:胚胎融合> <WeaponEffect_Num:+[Blood:StateArg3]> 。"
   },
   State_3418_Desc = {
     Text = "回合结束后，失去临时力量"
@@ -11020,13 +11454,6 @@ local Text_State = readonly({
   },
   State_3419_Desc = {
     Text = "拾取时展示 3 张具有高级或诅咒刻印的卡牌，选择一张赋予其对应刻印。"
-  },
-  State_3420_Desc = {
-    Text = "每次行动造成出血，治疗可减半出血层数。"
-  },
-  State_3420_Name = {Text = "血溅"},
-  State_3420_WeaponDesc = {
-    Text = "每次行动造成出血，治疗可减半出血层数。"
   },
   State_3421_Desc = {
     Text = "回合开始时，将一张本回合内获得 [Arg1] 力量「渔叉」加入手中。释放狂气爆发后，使手牌中所有的「渔叉」力量提高 [Arg2]。"
@@ -11054,13 +11481,6 @@ local Text_State = readonly({
   },
   State_3425_WeaponDesc = {
     Text = "生命低于 50%([StateArg1]) 时，将意图变为「绝境求生」：移除脆弱、虚弱和中毒状态，对我方队伍造成 99 层虚弱和脆弱"
-  },
-  State_3429_Desc = {
-    Text = "每次行动附加出血，治疗可移除出血效果"
-  },
-  State_3429_Name = {Text = "重伤"},
-  State_3429_WeaponDesc = {
-    Text = "每次行动附加出血，治疗可移除出血效果"
   },
   State_3430_Desc = {
     Text = "释放狂气爆发后，获得 [Arg1] 点反击。若本场战斗内第 6 次触发，则使你的反击翻倍。"
@@ -11135,20 +11555,6 @@ local Text_State = readonly({
   State_3445_WeaponDesc = {
     Text = "提高[Layer]%防御力。"
   },
-  State_3446_Desc = {
-    Text = "拥有 5 层【导火线】。打出卡牌后层数减少 1。当层数变为 0 时自爆，造成攻击力*2.5 的伤害。"
-  },
-  State_3446_Name = {Text = "爆弹"},
-  State_3446_WeaponDesc = {
-    Text = "拥有 5 层【导火线】。打出卡牌后层数减少 1。当层数变为 0 时自爆，造成攻击力*2.5 的伤害。"
-  },
-  State_3447_Desc = {
-    Text = "拥有 5 层【导火线】。打出卡牌后层数减少 1。当层数变为 0 时自爆，造成攻击力*2.5 的伤害。"
-  },
-  State_3447_Name = {Text = "爆弹"},
-  State_3447_WeaponDesc = {
-    Text = "拥有 5 层【导火线】。打出卡牌后层数减少 1。当层数变为 0 时自爆，造成攻击力*2.5 的伤害。"
-  },
   State_3448_Desc = {
     Text = "每回合结束后，激发所有触腕"
   },
@@ -11175,15 +11581,6 @@ local Text_State = readonly({
   },
   State_3450_WeaponDesc = {
     Text = "承受的伤害降低 99%，承受伤害后降低 1 层。"
-  },
-  State_3451_Desc = {
-    Text = "死亡时所有唤醒体获得 10 狂气。"
-  },
-  State_3451_Name = {
-    Text = "弥留的银屑"
-  },
-  State_3451_WeaponDesc = {
-    Text = "死亡时所有唤醒体获得 10 狂气。"
   },
   State_3452_Desc = {
     Text = "每次打出卡牌时受到 [StateArg1] 伤害并移除 1 层。回合结束时若仍存在，孵化一个「海中之物」，每有 1 层生命就提高 10%。"
@@ -11365,19 +11762,6 @@ local Text_State = readonly({
   State_3482_Desc = {
     Text = "造成的易伤效果提高 25%。每 3 回合对所有敌人添加 1 层易伤。"
   },
-  State_3483_Desc = {
-    Text = "每次行动附加出血，治疗可移除出血效果"
-  },
-  State_3483_Name = {Text = "重伤"},
-  State_3483_WeaponDesc = {
-    Text = "每次行动附加出血，治疗可移除出血效果"
-  },
-  State_3484_Desc = {
-    Text = "造成实际伤害时，获得力量。"
-  },
-  State_3484_Name = {
-    Text = "「纷乱人格」"
-  },
   State_3485_Desc = {
     Text = "状态@提灯仪式生效"
   },
@@ -11407,17 +11791,6 @@ local Text_State = readonly({
   },
   State_3490_Name = {
     Text = "被再次寄生"
-  },
-  State_3492_Desc = {
-    Text = "每个偶数回合使我方队伍力量减少[Layer]。"
-  },
-  State_3492_Name = {Text = "卸力"},
-  State_3495_Desc = {
-    Text = "每次行动附加[Layer]出血"
-  },
-  State_3495_Name = {Text = "重伤"},
-  State_3495_WeaponDesc = {
-    Text = "每次行动附加[Layer]出血，治疗可移除出血效果"
   },
   State_34964_Desc = {
     Text = "回合开始后，获得 10% 最大生命的<PainWord:忍耐>。"
@@ -11563,15 +11936,6 @@ local Text_State = readonly({
   State_3524_WeaponDesc = {
     Text = "承受的伤害提高 [Layer] 点。"
   },
-  State_3525_Desc = {
-    Text = "我方队伍每打出 1 张卡牌，就对其施加 2 层【束缚】。"
-  },
-  State_3525_Name = {
-    Text = "「东区特供」"
-  },
-  State_3525_WeaponDesc = {
-    Text = "我方队伍每打出 1 张卡牌，就对其施加 2 层【束缚】。"
-  },
   State_35264_Desc = {
     Text = "本回合每打出1张牌后「奇术师」获得 1 层幻影。"
   },
@@ -11635,17 +11999,17 @@ local Text_State = readonly({
   State_3535_WeaponDesc = {
     Text = "卡牌算力消耗增加 [Layer]点。"
   },
-  State_3536_Name = {
+  State_3536_Desc = {
     Text = "首领战可使用 3 次"
   },
   State_3537_Desc = {
-    Text = "获得\"天真的回礼\"时可进行一次刻印"
+    Text = "获得「天真的回礼」时可进行一次刻印"
   },
   State_3537_Name = {
     Text = "状态@章一_共鸣4"
   },
   State_3537_WeaponDesc = {
-    Text = "获得\"天真的回礼\"时可进行一次刻印"
+    Text = "获得「天真的回礼」时可进行一次刻印"
   },
   State_3538_Desc = {
     Text = "使用“天真的回礼”回复狂气增加"
@@ -11691,24 +12055,6 @@ local Text_State = readonly({
   },
   State_3545_WeaponDesc = {
     Text = "每出 1 张牌获得 [StateArg1]% 死亡抵抗。获得死亡抵抗时，回复 [StateArg2] 生命。"
-  },
-  State_3546_Desc = {
-    Text = "我方队伍每打出 1 张卡牌，就对其施加 [Layer] 层【束缚】。"
-  },
-  State_3546_Name = {
-    Text = "「东区特供」"
-  },
-  State_3546_WeaponDesc = {
-    Text = "我方队伍每打出 1 张卡牌，就对其施加 [Layer] 层【束缚】。"
-  },
-  State_3547_Desc = {
-    Text = "我方队伍每打出 1 张卡牌，就对其施加 [Layer] 层【束缚】。"
-  },
-  State_3547_Name = {
-    Text = "「东区特供」"
-  },
-  State_3547_WeaponDesc = {
-    Text = "我方队伍每打出 1 张卡牌，就对其施加 [Layer] 层【束缚】。"
   },
   State_3548_Desc = {
     Text = "抽到时使自身虚弱 1 回合。使用后虚弱所有敌人 1 回合。无法出售。"
@@ -11780,10 +12126,6 @@ local Text_State = readonly({
   State_3561_Name = {
     Text = "状态@幻梦银钥：乱斩计数"
   },
-  State_3562_Desc = {
-    Text = "死亡后，其他友方力量提高[Layer]。"
-  },
-  State_3562_Name = {Text = "死语"},
   State_35635_Name = {
     Text = "状态@唤醒体卡茜亚隔空取物允许发动"
   },
@@ -11857,18 +12199,11 @@ local Text_State = readonly({
   State_3568_WeaponDesc = {
     Text = "拉蒙娜造成伤害时，获得 [StateArg1] 算力。"
   },
-  State_3570_Name = {
+  State_3570_Desc = {
     Text = "下一回合开始时抽牌数+2"
   },
   State_3571_Name = {
     Text = "临时免疫虚弱"
-  },
-  State_3572_Desc = {
-    Text = "其召唤的怪物伤害翻倍。"
-  },
-  State_3572_Name = {Text = "号令者"},
-  State_3572_WeaponDesc = {
-    Text = "其召唤的怪物伤害翻倍。"
   },
   State_3573_Desc = {
     Text = "每个回合首次受到的伤害翻5倍。"
@@ -11880,16 +12215,16 @@ local Text_State = readonly({
   State_3574_Desc = {
     Text = "每当连续打出同一个唤醒体的牌，该唤醒体获得 10 狂气。"
   },
-  State_35768_Name = {
+  State_35768_Desc = {
     Text = "获得 300 点银钥能量"
   },
-  State_35769_Name = {
+  State_35769_Desc = {
     Text = "获得 1 点算力"
   },
-  State_35770_Name = {
+  State_35770_Desc = {
     Text = "驱散自身<IntoxicationIconKeywords:中毒>、封印、<SlowIconKeywords:迟缓>状态"
   },
-  State_35771_Name = {
+  State_35771_Desc = {
     Text = "获得 [DescArg1]%(<Block:[DescArg2]>) 最大生命的护盾"
   },
   State_35772_Name = {
@@ -12000,9 +12335,6 @@ local Text_State = readonly({
   State_3593_WeaponDesc = {
     Text = "装备者造成的<IntoxicationIconKeywords:中毒>提高<WeaponEffect_Num:[StateArg1]%>。「打击」对目标敌人造成 <WeaponEffect_Num:[Poison:DescArg1]> 层<IntoxicationIconKeywords:中毒>。该效果每回合最多生效 3 次。"
   },
-  State_3596_Name = {
-    Text = "残留的银芯"
-  },
   State_35970_Desc = {
     Text = "死亡后，对玩家施加 1 回合的<VulnerabilityIconKeywords:易伤>。"
   },
@@ -12011,12 +12343,6 @@ local Text_State = readonly({
     Text = "登场时，获得等同于最大生命 50% 的护盾。"
   },
   State_35971_Name = {Text = "卵壳"},
-  State_3597_Name = {
-    Text = "残留的银芯"
-  },
-  State_3598_Name = {
-    Text = "残留的银芯"
-  },
   State_3599_Desc = {
     Text = "打出 1 张实际算力消耗为 4 或以上的卡牌时，其他手牌算力消耗降低 1"
   },
@@ -12024,9 +12350,6 @@ local Text_State = readonly({
     Text = "死亡后会在原地生成「睡梦之子」。"
   },
   State_36006_Name = {Text = "受肉"},
-  State_3600_Name = {
-    Text = "残留的银芯"
-  },
   State_36013_Desc = {
     Text = "此状态也视为<SacrificeKeyWord:献祭>，下个回合开始时获得 [Layer] 层<SacrificeKeyWord:献祭>状态。"
   },
@@ -12054,7 +12377,7 @@ local Text_State = readonly({
     Text = "死亡后若存在其他友方，生成「睡梦之子」。"
   },
   State_36024_Name = {Text = "受肉"},
-  State_3603_Name = {
+  State_3603_Desc = {
     Text = "首领战中可使用2次且首次使用后回手"
   },
   State_3604_Desc = {
@@ -12075,7 +12398,7 @@ local Text_State = readonly({
   State_3607_WeaponDesc = {
     Text = "灵知觉醒打出后可以让唤醒体在本场战斗中获得特殊的能力提升。但重复打出的灵知觉醒不可叠加生效。"
   },
-  State_3608_Name = {
+  State_3608_Desc = {
     Text = "所有友方获得[StateArg1]点狂气"
   },
   State_36092_Desc = {
@@ -12094,7 +12417,7 @@ local Text_State = readonly({
   State_36094_Name = {
     Text = "灵觉寄主"
   },
-  State_3609_Name = {
+  State_3609_Desc = {
     Text = "首领战中可使用2次且首次使用后回到手牌，重新抽取的牌本回合算力消耗降低 1"
   },
   State_36111_Desc = {
@@ -12127,8 +12450,8 @@ local Text_State = readonly({
   State_3612_WeaponDesc = {
     Text = "状态@序章怪物被动13"
   },
-  State_36136_Name = {
-    Text = "在手中时，每打出 1 张其他卡牌，就受到 [StateArg1] 点<FixedDamage:纯粹伤害>。"
+  State_36136_Desc = {
+    Text = "在手中时，每打出 1 张其他卡牌，就受到 [StateArg1] 点<FixedDamage:纯粹伤害>"
   },
   State_3613_Desc = {
     Text = "状态@序章怪物被动10"
@@ -12172,10 +12495,10 @@ local Text_State = readonly({
   State_3616_WeaponDesc = {
     Text = "状态@序章怪物被动14"
   },
-  State_36173_Name = {
+  State_36173_Desc = {
     Text = "首领战可使用 [DescArg1] 次"
   },
-  State_36174_Name = {
+  State_36174_Desc = {
     Text = "（还剩 [Layer] 次）"
   },
   State_3617_Desc = {
@@ -12187,15 +12510,8 @@ local Text_State = readonly({
   State_3617_WeaponDesc = {
     Text = "状态@序章怪物被动15"
   },
-  State_36182_Name = {
+  State_36182_Desc = {
     Text = "获得 [DescArg1]%(<Block:[DescArg2]>) 最大生命的护盾并回复等量的生命，护盾随已损生命提高"
-  },
-  State_3618_Desc = {
-    Text = "受到实际伤害时获得护盾。"
-  },
-  State_3618_Name = {Text = "缓冲"},
-  State_3618_WeaponDesc = {
-    Text = "受到实际伤害时获得护盾。"
   },
   State_36196_Desc = {
     Text = "萝坦的「打击」伤害提高 30%。"
@@ -12250,20 +12566,20 @@ local Text_State = readonly({
   State_3628_Name = {
     Text = "状态@打出后破防"
   },
-  State_3629_Name = {
+  State_3629_Desc = {
     Text = "抽 2 张牌"
   },
-  State_3630_Name = {
+  State_3630_Desc = {
     Text = "对所有敌人施加 2 层<VulnerabilityIconKeywords:易伤>"
   },
   State_36315_Desc = {
     Text = "回合结束时获得 [Layer] 点力量。"
   },
   State_36315_Name = {Text = "蒙恩"},
-  State_3631_Name = {
+  State_3631_Desc = {
     Text = "获得 2 点算力"
   },
-  State_3632_Name = {
+  State_3632_Desc = {
     Text = "获得 <Energy:[DescArg1]> 点狂气"
   },
   State_36332_Desc = {
@@ -12278,7 +12594,7 @@ local Text_State = readonly({
   State_36334_Name = {
     Text = "螺湮呼唤"
   },
-  State_3633_Name = {
+  State_3633_Desc = {
     Text = "对所有敌人施加 2 层<WeaknessIconKeywords:虚弱>"
   },
   State_36346_Desc = {
@@ -12287,10 +12603,10 @@ local Text_State = readonly({
   State_36346_Name = {
     Text = "受诞之种"
   },
-  State_3634_Name = {
+  State_3634_Desc = {
     Text = "将 2 张<DerivativeCardKeywords_4:「灵感」>加入抽牌堆"
   },
-  State_3635_Name = {
+  State_3635_Desc = {
     Text = "其他唤醒体获得 <Energy:[DescArg1]> 点狂气"
   },
   State_36360_Desc = {
@@ -12517,14 +12833,7 @@ local Text_State = readonly({
   State_3673_Name = {
     Text = "造物黑星燃烧之烬"
   },
-  State_3674_Desc = {
-    Text = "回合结束时，降低所有唤醒体 10 狂气。"
-  },
-  State_3674_Name = {Text = "寂灭"},
-  State_3674_WeaponDesc = {
-    Text = "回合结束时，降低所有唤醒体 10 狂气。"
-  },
-  State_3675_Name = {
+  State_3675_Desc = {
     Text = "抽取弃牌数+ 1 张牌"
   },
   State_3676_Desc = {
@@ -12565,22 +12874,13 @@ local Text_State = readonly({
     Text = "每造成 1 次伤害，对目标施加 [Arg1] 层中毒。若本场战斗内触发次数累计达 25 次，立刻触发全体敌方中毒。"
   },
   State_3681_Desc = {
-    Text = "造成未被格挡的伤害时，对随机 2 张「指令卡」上施加 [DescArg1] 层<BrokenCard:暗中破坏>。"
+    Text = "造成未被格挡的伤害时，对随机 2 张「指令卡」施加 [DescArg1] 层<BrokenCard:暗中破坏>。"
   },
   State_3681_Name = {
     Text = "詹金觉醒！"
   },
   State_3681_WeaponDesc = {
     Text = "下回合开始获得上回合损失生命等量的护盾。"
-  },
-  State_3682_Desc = {
-    Text = "生命每下降 10%，所有唤醒体获得 10 狂气，死亡后加触腕伤害。"
-  },
-  State_3682_Name = {
-    Text = "深埋的银芯"
-  },
-  State_3682_WeaponDesc = {
-    Text = "生命每下降 10%，所有唤醒体获得 10 狂气，死亡后加触腕伤害。"
   },
   State_3683_Desc = {
     Text = "队伍唯一：装备者指令卡造成的治疗提高 <WeaponEffect_Num:[StateArg2]%>。装备者释放「狂气爆发」前，其他唤醒体获得 <WeaponEffect_Num:[StateArg1]> 点狂气。若我方队伍处于<VulnerabilityIconKeywords:易伤>状态，效果翻倍。"
@@ -12596,13 +12896,6 @@ local Text_State = readonly({
   },
   State_3684_WeaponDesc = {
     Text = "每受到 1 点伤害后降低 1 层。层数为 0 后，切换为防御模式。"
-  },
-  State_3685_Desc = {
-    Text = "抽到时失去 1 算力，抽 1 张牌。"
-  },
-  State_3685_Name = {Text = "迷惑"},
-  State_3685_WeaponDesc = {
-    Text = "抽到时失去 1 算力，抽 1 张牌。"
   },
   State_3686_Desc = {
     Text = "抽到时失去 1 算力，抽 1 张牌。"
@@ -12661,9 +12954,6 @@ local Text_State = readonly({
   State_3698_Name = {
     Text = "<Rune_13:折跃>"
   },
-  State_3699_Name = {
-    Text = "残留的银芯"
-  },
   State_3700_Desc = {
     Text = "提高[Layer]%攻击力。"
   },
@@ -12715,13 +13005,6 @@ local Text_State = readonly({
   State_3709_WeaponDesc = {
     Text = "奇数回合结束时，每点剩余算力使你下回合开始抽 1 张牌。"
   },
-  State_3711_Desc = {
-    Text = "每次行动造成 [Layer] 出血"
-  },
-  State_3711_Name = {Text = "血溅"},
-  State_3711_WeaponDesc = {
-    Text = "每次行动造成 [Layer] 出血，治疗可减半出血层数。"
-  },
   State_3712_Desc = {
     Text = "打出卡牌后将其消耗，指令卡产生 3 倍伤害和防护，持续 1 回合。"
   },
@@ -12757,15 +13040,6 @@ local Text_State = readonly({
   State_3721_Name = {Text = "消耗"},
   State_3721_WeaponDesc = {
     Text = "打出后卡牌不会进入弃牌堆，在本场战斗中无法再次使用。"
-  },
-  State_3722_Desc = {
-    Text = "每次造成伤害时，临时提高 [StateArg1] 触腕伤害，最多堆叠 5 次。层数满时生成 1 条触腕。"
-  },
-  State_3722_Name = {
-    Text = "造物祭司权杖"
-  },
-  State_3722_WeaponDesc = {
-    Text = "每次造成伤害时，临时提高 [StateArg1] 触腕伤害，最多堆叠 5 次。层数满时生成 1 条触腕。"
   },
   State_3723_Name = {
     Text = "造物黑色镜面"
@@ -12809,8 +13083,8 @@ local Text_State = readonly({
   State_3733_Desc = {
     Text = "奇数回合结束时，剩余算力转换为下回合额外抽牌；偶数回合结束时，剩余手牌转换为下回合额外算力。"
   },
-  State_3735_Name = {
-    Text = "我方队伍\"中毒\"层数减半。"
+  State_3735_Desc = {
+    Text = "我方队伍中毒层数减半。"
   },
   State_3738_Desc = {
     Text = "回合结束时胚胎融合 +15%，若手牌中有「胚胎」，回复 [Arg1] 生命。"
@@ -12845,19 +13119,19 @@ local Text_State = readonly({
   State_3744_Name = {
     Text = "造物孟菲斯仪式镜计数"
   },
-  State_3747_Name = {
+  State_3747_Desc = {
     Text = "选择 1 张抽牌堆的卡牌置入手牌"
   },
-  State_3748_Name = {
+  State_3748_Desc = {
     Text = "造成的伤害暴击率提高 [DescArg1]%，暴击伤害提高 [DescArg2]%"
   },
-  State_3750_Name = {
+  State_3750_Desc = {
     Text = "临时暴击率 +[DescArg1]%。在本场战斗中「断颈一击」和「千面幻象」的基础伤害提高 5%"
   },
-  State_3751_Name = {
+  State_3751_Desc = {
     Text = "获得 [StateArg1] 点<PowerIconKeywords:力量>"
   },
-  State_3752_Name = {
+  State_3752_Desc = {
     Text = "获得  <Posse:[DescArg1]>  点银钥能量。获得 <Block:[Block:StateArg1]> 点护盾"
   },
   State_3753_Desc = {
@@ -12958,7 +13232,7 @@ local Text_State = readonly({
     Text = "回合开始时受到伤害。"
   },
   State_3774_Desc = {
-    Text = "每次释放狂气爆发，获得一张能够施加 [Arg1] 点中毒的「毒性侵染」。回合结束时若手中每 3 张「毒性侵染」可以合成一张触发中毒的 「毒性发作」。"
+    Text = "每次释放狂气爆发，获得一张能够施加 [Arg1] 点中毒的「毒性侵染」。回合结束时若手中每有 3 张「毒性侵染」可以合成一张触发中毒的 「毒性发作」。"
   },
   State_3776_Desc = {
     Text = "每次受到主动伤害，增加一层「警觉」。「警觉」达到 3 层时进行后退。"
@@ -12989,15 +13263,6 @@ local Text_State = readonly({
   },
   State_3779_WeaponDesc = {
     Text = "触腕上限减少 2条。回合结束时额外使所有触腕攻击 1 次。"
-  },
-  State_3781_Desc = {
-    Text = "回合开始时，对牌堆顶 2 张卡牌施加「凝滞诅咒」。"
-  },
-  State_3781_Name = {
-    Text = "「深渊咒眼」"
-  },
-  State_3781_WeaponDesc = {
-    Text = "回合开始时，对牌堆顶 2 张卡牌施加「凝滞诅咒」。"
   },
   State_3782_Desc = {
     Text = "队伍唯一：探索开始时，将一张装备者的「防御」加入牌库，装备者「防御」护盾提高  <WeaponEffect_Num:[StateArg1]%>。"
@@ -13073,15 +13338,6 @@ local Text_State = readonly({
   },
   State_3794_Name = {
     Text = "状态@试作长剑爆伤"
-  },
-  State_3796_Desc = {
-    Text = "生命每下降 20%，所有唤醒体获得 10 狂气，死亡后加触腕伤害"
-  },
-  State_3796_Name = {
-    Text = "析出的银粒"
-  },
-  State_3796_WeaponDesc = {
-    Text = "生命每下降 20%，所有唤醒体获得 10 狂气，死亡后加触腕伤害"
   },
   State_3797_Desc = {
     Text = "每次受到伤害时获得 [StateArg1] 点临时力量，回合开始时移除。"
@@ -13159,10 +13415,6 @@ local Text_State = readonly({
   State_3808_WeaponDesc = {
     Text = "状态@通用改变当前生命"
   },
-  State_3810_Desc = {
-    Text = "死亡后，其他友方力量提高。"
-  },
-  State_3810_Name = {Text = "死语"},
   State_3811_Desc = {
     Text = "状态@序章重置牌库0_1_4_1"
   },
@@ -13233,7 +13485,7 @@ local Text_State = readonly({
   State_3827_WeaponDesc = {
     Text = "装备者生命回复提高 <WeaponEffect_Num:[StateArg1]%>。释放狂气爆发后，下回合开始时回复 <WeaponEffect_Num:[DescArg1]%> 已损失生命。"
   },
-  State_3830_Name = {
+  State_3830_Desc = {
     Text = "额外生效 1 次"
   },
   State_3831_Name = {
@@ -13275,13 +13527,6 @@ local Text_State = readonly({
   State_3842_Name = {Text = "虚弱"},
   State_3842_WeaponDesc = {
     Text = "造成的所有伤害降低 [DescArg1] %。"
-  },
-  State_3843_Desc = {
-    Text = "每次行动附加[Layer]出血"
-  },
-  State_3843_Name = {Text = "重伤"},
-  State_3843_WeaponDesc = {
-    Text = "每次行动附加[Layer]出血，治疗可移除出血效果"
   },
   State_3844_Desc = {
     Text = "鲸跃的所有伤害次数+1。"
@@ -13422,12 +13667,6 @@ local Text_State = readonly({
   State_3874_Name = {
     Text = "状态@风铃卡牌还原"
   },
-  State_3876_Desc = {
-    Text = "每个偶数回合使我方队伍力量减少。"
-  },
-  State_3876_Name = {
-    Text = "「死梦之孔」"
-  },
   State_3878_Desc = {
     Text = "每损失 2 点生命，下回合开始时获得 [Layer] 点护盾。"
   },
@@ -13482,7 +13721,7 @@ local Text_State = readonly({
   State_3888_WeaponDesc = {
     Text = "所有唤醒体的狂气爆发不可使用。"
   },
-  State_3890_Name = {
+  State_3890_Desc = {
     Text = "抽取弃牌数+ [DescArg1] 张牌"
   },
   State_3893_Desc = {
@@ -13516,9 +13755,6 @@ local Text_State = readonly({
   State_3900_Name = {
     Text = "卡牌被封印，无法打出，弃掉时解除"
   },
-  State_3901_Name = {
-    Text = "造物祭司权杖计数"
-  },
   State_3902_Desc = {
     Text = "本回合内造成的主动伤害降低 [Layer] 点。"
   },
@@ -13541,12 +13777,6 @@ local Text_State = readonly({
   State_3905_WeaponDesc = {
     Text = "每次承受主动伤害时，对攻击者造成 [Layer] 点<FixedDamage:纯粹伤害>。"
   },
-  State_3906_Name = {
-    Text = "残留的银芯"
-  },
-  State_3907_Name = {
-    Text = "残留的银芯"
-  },
   State_3908_Desc = {
     Text = "缸中之脑施加回复时，抽 [Arg2] 张牌。"
   },
@@ -13556,18 +13786,6 @@ local Text_State = readonly({
   State_3908_WeaponDesc = {
     Text = "缸中之脑施加回复时，抽 [Arg2] 张牌。"
   },
-  State_3909_Name = {
-    Text = "残留的银芯"
-  },
-  State_3910_Name = {
-    Text = "残留的银芯"
-  },
-  State_3911_Name = {
-    Text = "残留的银芯"
-  },
-  State_3912_Name = {
-    Text = "残留的银芯"
-  },
   State_3913_Desc = {
     Text = "队伍唯一：装备者造成的护盾提高 <WeaponEffect_Num:[StateArg1]%>。回合开始时，保留 <WeaponEffect_Num:[StateArg2]%> 剩余护盾，保留的护盾至多为 <WeaponEffect_Num:[StateArg3]%> 最大生命护盾。"
   },
@@ -13576,12 +13794,6 @@ local Text_State = readonly({
   },
   State_3914_Desc = {
     Text = "每回合释放第 2 次狂气爆发后，所有唤醒体获得 10 点狂气。每回合释放第 3 次狂气爆发后，所有唤醒体狂气冷却重置，并获得 10 点狂气。"
-  },
-  State_3915_Name = {
-    Text = "残留的银芯"
-  },
-  State_3916_Name = {
-    Text = "残留的银芯"
   },
   State_3917_Desc = {
     Text = "下回合加临时力量"
@@ -13778,7 +13990,7 @@ local Text_State = readonly({
   State_44484_Name = {
     Text = "首领战中可使用3次"
   },
-  State_44485_Name = {
+  State_44485_Desc = {
     Text = "(剩余:[Layer])"
   },
   State_44491_Name = {
@@ -14021,7 +14233,7 @@ local Text_State = readonly({
     Text = "深海的呼唤"
   },
   State_45331_Desc = {
-    Text = "<PVPWeaponKeywords:命轮>：装备时以及「打击」后，将手牌中装备者的非衍生「技能」会按顺序变成装备者的其他「技能」[ShowIfState:， <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]。"
+    Text = "<PVPWeaponKeywords:命轮>：装备时以及「打击」前，将手牌中装备者的非衍生「技能」按顺序变成装备者的其他「技能」[ShowIfState:， <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]。"
   },
   State_45331_Name = {
     Text = "往昔的花与诗"
@@ -14301,88 +14513,88 @@ local Text_State = readonly({
   State_47096_Name = {
     Text = "原质沉淀"
   },
-  State_47189_Name = {
+  State_47189_Desc = {
     Text = "切换为躁狂人格。血肉·抑郁：<EmbryoFusionIconKeywords:胚胎融合> +[Blood:StateArg5]，积攒 [StateArg6] 点猩红熔炉回复量"
   },
-  State_47192_Name = {
+  State_47192_Desc = {
     Text = "抑郁人格：也会使其他唤醒体获得 [DescArg1] 倍的狂气。躁狂人格：额外获得 [DescArg2] 倍狂气"
   },
-  State_47199_Name = {
+  State_47199_Desc = {
     Text = "切换为抑郁人格。血肉·躁狂：伤害享受 [DescArg1] 倍<PowerIconKeywords:力量>加成并对目标施加 200% 伤害的<BleedingIconKeywords:出血>，获得 [StateArg7] 点<PowerIconKeywords:力量>"
   },
-  State_47204_Name = {
+  State_47204_Desc = {
     Text = "切换为躁狂人格。混沌·抑郁：获得 <Posse:[StateArg1]> 点银钥能量，下次钥令生效 2 次"
   },
-  State_47206_Name = {
+  State_47206_Desc = {
     Text = "切换为躁狂人格。深海·抑郁：<WeaknessIconKeywords:虚弱>和<VulnerabilityIconKeywords:易伤>目标 2 回合，生成 1 条触腕, <TentacleInjurieIconKeywords:触腕伤害>+ [TentaclePower:StateArg3]"
   },
-  State_47209_Name = {
+  State_47209_Desc = {
     Text = "切换为抑郁人格。超维·躁狂：获得 15% 造成伤害的<RetaliateIconKeywords:反击>，然后对其他敌人造成等量<FixedDamage:纯粹伤害>。本回合每打出 1 张「灵感」，使该伤害在本回合内提高 [StateArg9] 点，最多提高 [StateArg10] 点"
   },
-  State_47211_Name = {
+  State_47211_Desc = {
     Text = "抑郁人格：使手牌中 [DescArg1] 张算力最高的卡牌算力消耗降低 1 点，并获得临时<RetainIconKeywords:保留>。躁狂人格：额外造成 [DescArg2] 次伤害"
   },
-  State_47212_Name = {
+  State_47212_Desc = {
     Text = "使「24」在抑郁与躁狂人格之间切换，并根据当前界域与人格，触发额外的效果"
   },
-  State_47216_Name = {
+  State_47216_Desc = {
     Text = "切换为抑郁人格。深海·躁狂：该伤害享受 [StateArg4]% <TentacleInjurieIconKeywords:触腕伤害>加成，并对所有敌人造成 30% 伤害的<IntoxicationIconKeywords:中毒>"
   },
-  State_47217_Name = {
+  State_47217_Desc = {
     Text = "切换为抑郁人格。混沌·躁狂：造成 3 次伤害，使「24」造成的所有伤害提高 [StateArg2] 点"
   },
-  State_47218_Name = {
-    Text = "切换为躁狂人格。超维·抑郁：将 2 张「灵感」加入手中，使目标临时降低 [Power:StateArg8] 点<PowerIconKeywords:力量>"
+  State_47218_Desc = {
+    Text = "切换为躁狂人格。超维·抑郁：将 2 张「灵感」加入手中，使目标临时降低 [Power:StateArg8] 点<ExhaustionIconKeywords:力量>"
   },
-  State_47222_Name = {
+  State_47222_Desc = {
     Text = "抑郁人格：使手牌中 [DescArg1] 张算力最高的卡牌算力消耗降低 1 点，并获得临时<RetainIconKeywords:保留>。<AwakerCard_24Lost:躁狂人格：额外造成 [DescArg2] 次伤害>"
   },
-  State_47224_Name = {
+  State_47224_Desc = {
     Text = "抑郁人格：也会使其他唤醒体获得 [DescArg1] 倍的狂气。<AwakerCard_24Lost:躁狂人格：额外获得 [DescArg2] 倍狂气>"
   },
-  State_47228_Name = {
+  State_47228_Desc = {
     Text = "<AwakerCard_24Lost:抑郁人格：也会使其他唤醒体获得 [DescArg1] 倍的狂气。>躁狂人格：额外获得 [DescArg2] 倍狂气"
   },
-  State_47229_Name = {
+  State_47229_Desc = {
     Text = "<AwakerCard_24Lost:抑郁人格：使手牌中 [DescArg1] 张算力最高的卡牌算力消耗降低 1 点，并获得临时<RetainIconKeywords:保留>。>躁狂人格：额外造成 [DescArg2] 次伤害"
   },
   State_47451_Name = {
     Text = "莱克钥令禁用命轮效果__「仅开发用」"
   },
-  State_47485_Name = {
+  State_47485_Desc = {
     Text = "抑郁人格：使手牌中 [DescArg1] 张算力最高的卡牌算力消耗降低 2 点，并获得临时<RetainIconKeywords:保留>。躁狂人格：额外造成 [DescArg2] 次伤害"
   },
-  State_47486_Name = {
+  State_47486_Desc = {
     Text = "抑郁人格：使手牌中 [DescArg1] 张算力最高的卡牌算力消耗降低 2 点，并获得临时<RetainIconKeywords:保留>。<AwakerCard_24Lost:躁狂人格：额外造成 [DescArg2] 次伤害>"
   },
-  State_47488_Name = {
+  State_47488_Desc = {
     Text = "抑郁人格：额外获得 <Energy: [DescArg1]> 点狂气。躁狂人格：额外获得 [DescArg2] 次护盾"
   },
-  State_47489_Name = {
+  State_47489_Desc = {
     Text = "<AwakerCard_24Lost:抑郁人格：使手牌中 [DescArg1] 张算力最高的卡牌算力消耗降低 2 点，并获得临时<RetainIconKeywords:保留>。>躁狂人格：额外造成 [DescArg2] 次伤害"
   },
-  State_47492_Name = {
+  State_47492_Desc = {
     Text = "抑郁人格：额外获得 <Energy: [DescArg1]> 点狂气。<AwakerCard_24Lost:躁狂人格：额外造成 [DescArg2] 次伤害>"
   },
-  State_47493_Name = {
+  State_47493_Desc = {
     Text = "抑郁人格：额外获得 <Energy: [DescArg1]> 点狂气。躁狂人格：额外造成 [DescArg2] 次伤害"
   },
-  State_47494_Name = {
+  State_47494_Desc = {
     Text = "抑郁人格：也会使其他唤醒体获得 [DescArg1] 倍的狂气，<WeaknessIconKeywords:虚弱>所有敌人 [DescArg3] 回合。躁狂人格：额外获得 [DescArg2] 倍狂气，<VulnerabilityIconKeywords:易伤>所有敌人 [DescArg3] 回合"
   },
-  State_47495_Name = {
+  State_47495_Desc = {
     Text = "抑郁人格：也会使其他唤醒体获得 [DescArg1] 倍的狂气，<WeaknessIconKeywords:虚弱>所有敌人 [DescArg3] 回合。<AwakerCard_24Lost:躁狂人格：额外获得 [DescArg2] 倍狂气，易伤所有敌人 [DescArg3] 回合>"
   },
-  State_47496_Name = {
+  State_47496_Desc = {
     Text = "<AwakerCard_24Lost:抑郁人格：也会使其他唤醒体获得 [DescArg1] 倍的狂气，虚弱所有敌人 [DescArg3] 回合。>躁狂人格：额外获得 [DescArg2] 倍狂气，<VulnerabilityIconKeywords:易伤>所有敌人 [DescArg3] 回合"
   },
-  State_47498_Name = {
+  State_47498_Desc = {
     Text = "<AwakerCard_24Lost:抑郁人格：额外获得 [DescArg1] 点狂气。>躁狂人格：额外造成 [DescArg2] 次伤害"
   },
-  State_47499_Name = {
+  State_47499_Desc = {
     Text = "<AwakerCard_24Lost:抑郁人格：额外获得 [DescArg1] 点狂气。>躁狂人格：额外获得 [DescArg2] 次护盾"
   },
-  State_47500_Name = {
+  State_47500_Desc = {
     Text = "抑郁人格：额外获得 <Energy: [DescArg1] > 点狂气。<AwakerCard_24Lost:躁狂人格：额外获得 [DescArg2] 次护盾>"
   },
   State_47517_Desc = {
@@ -14395,7 +14607,7 @@ local Text_State = readonly({
     Text = "银鳕鱼的决心的计数器__「仅开发用」"
   },
   State_47528_Desc = {
-    Text = "本回合「打击」+ [DescArg1]% 伤害<PVPPenetrateKeywords:贯穿 1>。"
+    Text = "本回合内「打击」对目标身后的敌方也造成一半伤害。"
   },
   State_47528_Name = {Text = "余威"},
   State_47530_Desc = {
@@ -14500,19 +14712,19 @@ local Text_State = readonly({
   State_47873_Name = {
     Text = "<PVPVulnerabilityIconColour:出血>"
   },
-  State_47887_Name = {
+  State_47887_Desc = {
     Text = "根据当前队伍界域获得不同的效果"
   },
-  State_47888_Name = {
+  State_47888_Desc = {
     Text = "血肉：「24」每消耗 1 点算力<EmbryoFusionIconKeywords:胚胎融合> +[Blood:DescArg1]，获得 [StateArg3] 点<PowerIconKeywords:力量>，「24」狂气爆发额外享受 300% 力量加成"
   },
-  State_47889_Name = {
+  State_47889_Desc = {
     Text = "深海：「24」造成的伤害享受 [StateArg2]% <TentacleInjurieIconKeywords:触腕伤害>加成，并造成 10% 伤害的<IntoxicationIconKeywords:中毒>。「24」的狂气爆发能触发敌人 [StateArg6]％ 的<IntoxicationIconKeywords:中毒>"
   },
-  State_47892_Name = {
+  State_47892_Desc = {
     Text = "混沌：「24」的暴击率和暴击伤害 +[StateArg4]%。每次使用钥令后，使「24」狂气爆发最终伤害提高 [StateArg1]%"
   },
-  State_47894_Name = {
+  State_47894_Desc = {
     Text = "超维：「24」造成的伤害享受 [StateArg5]% <RetaliateIconKeywords:反击>伤害加成，回合结束时往弃牌堆洗入 1 张「灵感」，手牌上限 +2"
   },
   State_48009_Desc = {
@@ -14548,16 +14760,16 @@ local Text_State = readonly({
   State_48013_Name = {
     Text = "<CardKeyWord:刻印：高级合奏>"
   },
-  State_48019_Name = {
+  State_48019_Desc = {
     Text = "<CardKeyWord:模拟演绎>"
   },
-  State_48020_Name = {
+  State_48020_Desc = {
     Text = "<CardKeyWord:灵魂诞生>"
   },
-  State_48021_Name = {
+  State_48021_Desc = {
     Text = "<CardKeyWord:灰雾真容>"
   },
-  State_48078_Name = {
+  State_48078_Desc = {
     Text = "<CardKeyWord:星彩拟态>"
   },
   State_48099_Desc = {
@@ -14592,7 +14804,7 @@ local Text_State = readonly({
   },
   State_48110_Name = {Text = "镜中人"},
   State_48140_Desc = {
-    Text = "探索开始时，「24」进入抑郁人格状态。\n<School_1:混沌·抑郁>：获得 <Posse:[StateArg1]> 点银钥能量，下次钥令生效 2 次。\n<School_1:混沌·躁狂>：造成 3 次伤害，使「24」造成的所有伤害提高 [StateArg2] 点。\n<School_2:深海·抑郁>：<WeaknessIconKeywords:虚弱>和<VulnerabilityIconKeywords:易伤>目标 2 回合，生成 1 条触腕，<TentacleInjurieIconKeywords:触腕伤害>+ [StateArg3]。\n<School_2:深海·躁狂>：该伤害享受 [StateArg4]% <TentacleInjurieIconKeywords:触腕伤害>加成，并对所有敌人造成 30% 造成伤害的<IntoxicationIconKeywords:中毒>。\n<School_3:血肉·抑郁>：<EmbryoFusionIconKeywords:胚胎融合> +[Blood:StateArg5]，积攒 [StateArg6] 点猩红熔炉回复量。\n<School_3:血肉·躁狂>：伤害享受 6 倍<PowerIconKeywords:力量>加成并对目标施加 200% 造成伤害的<BleedingIconKeywords:出血>，获得 [StateArg7] 点<PowerIconKeywords:力量>。\n<School_4:超维·抑郁>：将 2 张「灵感」加入手中，使目标<PowerIconKeywords:力量>临时降低 [StateArg8] 点。\n<School_4:超维·躁狂>：获得 15% 造成伤害的<RetaliateIconKeywords:反击>，然后对其他敌人造成等量<FixedDamage:纯粹伤害>。本回合每打出 1 张「灵感」，使该伤害在本回合内提高 [StateArg9] 点，最多提高 [StateArg10] 点。"
+    Text = "探索开始时，「24」进入抑郁人格状态。\n<School_1:混沌·抑郁>：获得 <Posse:[StateArg1]> 点银钥能量，下次钥令生效 2 次。\n<School_1:混沌·躁狂>：造成 3 次伤害，使「24」造成的所有伤害提高 [StateArg2] 点。\n<School_2:深海·抑郁>：<WeaknessIconKeywords:虚弱>和<VulnerabilityIconKeywords:易伤>目标 2 回合，生成 1 条触腕，<TentacleInjurieIconKeywords:触腕伤害>+ [StateArg3]。\n<School_2:深海·躁狂>：该伤害享受 [StateArg4]% <TentacleInjurieIconKeywords:触腕伤害>加成，并对所有敌人造成 30% 造成伤害的<IntoxicationIconKeywords:中毒>。\n<School_3:血肉·抑郁>：<EmbryoFusionIconKeywords:胚胎融合> +[Blood:StateArg5]，积攒 [StateArg6] 点猩红熔炉回复量。\n<School_3:血肉·躁狂>：伤害享受 6 倍<PowerIconKeywords:力量>加成并对目标施加 200% 造成伤害的<BleedingIconKeywords:出血>，获得 [StateArg7] 点<PowerIconKeywords:力量>。\n<School_4:超维·抑郁>：将 2 张「灵感」加入手中，使目标<ExhaustionIconKeywords:力量>临时降低 [StateArg8] 点。\n<School_4:超维·躁狂>：获得 15% 造成伤害的<RetaliateIconKeywords:反击>，然后对其他敌人造成等量<FixedDamage:纯粹伤害>。本回合每打出 1 张「灵感」，使该伤害在本回合内提高 [StateArg9] 点，最多提高 [StateArg10] 点。"
   },
   State_48140_Name = {
     Text = "界域与人格效果"
@@ -14678,7 +14890,7 @@ local Text_State = readonly({
   State_49149_WeaponDesc = {
     Text = "打出后将其永久移除。"
   },
-  State_49207_Name = {
+  State_49207_Desc = {
     Text = "获得 100 钥能"
   },
   State_49225_Desc = {
@@ -14884,7 +15096,7 @@ local Text_State = readonly({
     Text = "每层迟缓使卡牌的算力消耗增加 1 点。"
   },
   State_49958_Desc = {
-    Text = "承受主动和触腕伤害时，封印攻击唤醒体的狂气爆发和所有卡牌 1 回合，移除 1 层<ResentChainsKeywords:怨恨锁链>。"
+    Text = "承受主动伤害时，封印攻击唤醒体的狂气爆发和所有卡牌 1 回合，移除 1 层<ResentChainsKeywords:怨恨锁链>。"
   },
   State_49958_Name = {
     Text = "<ResentChainsKeywords1:怨恨锁链>"
@@ -15129,7 +15341,7 @@ local Text_State = readonly({
     Text = "<CardKeyWord:投身启示>"
   },
   State_53673_Desc = {
-    Text = "腺体分裂的数量最多拥有 10 张。"
+    Text = "腺体分裂最多拥有 10 张。"
   },
   State_53673_Name = {
     Text = "腺体分裂限制"
@@ -15159,7 +15371,7 @@ local Text_State = readonly({
     Text = "狂想诗篇·怒"
   },
   State_53759_Desc = {
-    Text = "所有唤醒体造成护盾与回复生命、施加的<PowerIconKeywords:力量>降低效果提高 [DescArg1]%，「纷华篇章」造成回复提高。"
+    Text = "所有唤醒体造成护盾与回复生命、施加的<ExhaustionIconKeywords:力量>降低效果提高 [DescArg1]%，「纷华篇章」造成回复提高。"
   },
   State_53759_Name = {
     Text = "哀恸诗篇·哀"
@@ -15237,7 +15449,7 @@ local Text_State = readonly({
     Text = "奥吉尔造成的主动伤害次数 +1，持续 [Layer] 回合。"
   },
   State_54071_Name = {
-    Text = "七艺，八美德"
+    Text = "奉献决心"
   },
   State_54121_Desc = {
     Text = "本场战斗中「混沌之兽」造成的基础伤害提高 [Layer]%。"
@@ -15314,23 +15526,23 @@ local Text_State = readonly({
   State_55113_Name = {
     Text = "花与诗的重逢"
   },
-  State_55465_Name = {
+  State_55465_Desc = {
     Text = "消耗 [Layer] 层隐喻「怒」，额外造成 [DescArg1] 次伤害"
   },
-  State_55466_Name = {
+  State_55466_Desc = {
     Text = "消耗 [Layer] 层隐喻「哀」，回复 <Heal:[Heal:DescArg1]> 点生命"
   },
-  State_55467_Name = {
+  State_55467_Desc = {
     Text = "消耗 [Layer] 层隐喻「惧」，额外获得 [Power:DescArg1] 点<PowerIconKeywords:力量>"
   },
-  State_55469_Name = {
+  State_55469_Desc = {
     Text = "消耗 [Layer] 层隐喻「喜」，额外获得 <Energy:[Energy:DescArg1]> 点狂气"
   },
   State_55470_Name = {
     Text = "断颈一击"
   },
   State_55485_Desc = {
-    Text = "卡茜亚打出的下 [Layer] 张卡牌获得自身攻击力 10％ 的力量。"
+    Text = "卡茜亚打出的下 [Layer] 张卡牌获得 [StateArg1] 点<PowerIconKeywords:力量>。"
   },
   State_55485_Name = {
     Text = "纵情欢笑"
@@ -15347,16 +15559,16 @@ local Text_State = readonly({
   State_55489_Name = {
     Text = "时空折跃"
   },
-  State_55806_Name = {
+  State_55806_Desc = {
     Text = "<PoetryKeywords:献诗>：给予全体敌方负面<PVPWonderfulEffectKeywords:奇妙效果> 或 给予全体友方正面<PVPWonderfulEffectKeywords:奇妙效果> 或 抽 1 张牌，获得 1 算力。最后一次献诗生效 2 次"
   },
-  State_55807_Name = {
+  State_55807_Desc = {
     Text = "抽 1 张牌，获得 1 算力"
   },
-  State_55808_Name = {
+  State_55808_Desc = {
     Text = "<PoetryKeywords:献诗>：给予全体友方正面<PVPWonderfulEffectKeywords:奇妙效果> 或 抽 1 张牌，获得 1 算力。最后一次献诗生效 2 次"
   },
-  State_55809_Name = {
+  State_55809_Desc = {
     Text = "给予全体敌方负面<PVPWonderfulEffectKeywords:奇妙效果>"
   },
   State_55811_Desc = {
@@ -15365,13 +15577,13 @@ local Text_State = readonly({
   State_55811_Name = {
     Text = "<ComaColour:抉择>"
   },
-  State_55813_Name = {
+  State_55813_Desc = {
     Text = "<PoetryKeywords:献诗>：给予全体敌方负面<PVPWonderfulEffectKeywords:奇妙效果> 或 抽 1 张牌，获得 1 算力。最后一次献诗生效 2 次"
   },
-  State_55814_Name = {
+  State_55814_Desc = {
     Text = "<PoetryKeywords:献诗>：给予全体敌方负面<PVPWonderfulEffectKeywords:奇妙效果> 或 给予全体友方正面<PVPWonderfulEffectKeywords:奇妙效果> 。最后一次献诗生效 2 次"
   },
-  State_55816_Name = {
+  State_55816_Desc = {
     Text = "给予全体友方正面<PVPWonderfulEffectKeywords:奇妙效果>"
   },
   State_55824_Desc = {
@@ -15419,7 +15631,7 @@ local Text_State = readonly({
   },
   State_56030_Name = {Text = "雪"},
   State_56031_Desc = {
-    Text = "本回合每造成 1 次伤害，临时暴击率 +[Layer]%。"
+    Text = "本回合每造成 1 次主动或触腕伤害，临时暴击率 +[Layer]%。"
   },
   State_56031_Name = {Text = "蝴蝶"},
   State_56034_Desc = {
@@ -15519,7 +15731,7 @@ local Text_State = readonly({
   },
   State_56372_Name = {Text = "花与诗"},
   State_56400_Desc = {
-    Text = "「打击」后，将手牌中自身的「技能」会按顺序变成其他「技能」 [ShowIfState:， <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]。"
+    Text = "「打击」后，将手牌中自身的「技能」按顺序变成其他「技能」 [ShowIfState:， <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]。"
   },
   State_56400_Name = {
     Text = "往昔的花与诗"
@@ -15567,7 +15779,7 @@ local Text_State = readonly({
   State_57326_Name = {
     Text = "往昔的花与诗"
   },
-  State_57335_Name = {
+  State_57335_Desc = {
     Text = "此卡伤害额外享受 [DescArg1] 倍力量加成"
   },
   State_57356_Name = {
@@ -15576,7 +15788,7 @@ local Text_State = readonly({
   State_57368_Name = {
     Text = "状态@沉渊者反击跳板"
   },
-  State_57413_Name = {
+  State_57413_Desc = {
     Text = "每点护盾使此卡伤害提高 [DescArg1] 点"
   },
   State_57417_Desc = {
@@ -15766,13 +15978,13 @@ local Text_State = readonly({
   State_58947_Desc = {
     Text = "本次关卡内暴击率提高 [Layer] % 。"
   },
-  State_59078_Name = {
+  State_59078_Desc = {
     Text = "，可以使用 1 次"
   },
-  State_59079_Name = {
+  State_59079_Desc = {
     Text = "，可以使用 2 次"
   },
-  State_59080_Name = {
+  State_59080_Desc = {
     Text = "，可以使用 3 次"
   },
   State_59117_Desc = {
@@ -15830,16 +16042,16 @@ local Text_State = readonly({
   State_59439_Name = {
     Text = "若拥有某状态则受到伤害翻倍__「仅开发用」"
   },
-  State_59519_Name = {
+  State_59519_Desc = {
     Text = "选择 1 张抽牌堆或弃牌堆的指令卡置入手中，使其算力消耗变为 0"
   },
   State_59520_Desc = {
-    Text = "打出后抽 2 张牌，使它们算力消耗降低刻印卡牌的实际算力消耗，每场战斗仅生效 1 次。"
+    Text = "打出后抽 2 张牌，使它们算力消耗降低等同于刻印卡牌实际消耗的算力，每场战斗仅生效 1 次。"
   },
   State_59520_Name = {
     Text = "<WhiteQuality:智识之理>"
   },
-  State_59521_Name = {
+  State_59521_Desc = {
     Text = "失去 10% 当前生命([DescArg1])"
   },
   State_59522_Desc = {
@@ -15848,7 +16060,7 @@ local Text_State = readonly({
   State_59522_Name = {
     Text = "<WhiteQuality:欢愉之理>"
   },
-  State_59525_Name = {
+  State_59525_Desc = {
     Text = "指令卡对应的唤醒体获得 50 点狂气"
   },
   State_59526_Desc = {
@@ -15860,7 +16072,7 @@ local Text_State = readonly({
   State_59534_Name = {
     Text = "当此标记存在时，表示此牌禁止触发幻影。__「仅开发用」"
   },
-  State_59560_Name = {
+  State_59560_Desc = {
     Text = "选择一张获得过三大质体刻印的卡牌加入手中"
   },
   State_59671_Desc = {
@@ -15881,10 +16093,10 @@ local Text_State = readonly({
   State_59878_Name = {
     Text = "混沌降临"
   },
-  State_59991_Name = {
+  State_59991_Desc = {
     Text = "，此牌打出时最多消耗 5 层<EnergyStorageKeywords:蓄力>"
   },
-  State_59993_Name = {
+  State_59993_Desc = {
     Text = "回复 10% 已损失生命([DescArg1])"
   },
   State_60000_Desc = {
@@ -15897,7 +16109,7 @@ local Text_State = readonly({
   State_60028_Name = {
     Text = "谵妄樊笼"
   },
-  State_60044_Name = {
+  State_60044_Desc = {
     Text = "使用 [Layer] 次后消耗"
   },
   State_60083_Desc = {
@@ -15953,7 +16165,7 @@ local Text_State = readonly({
     Text = "造成的所有伤害降低 [DescArg1] %。"
   },
   State_60106_Desc = {
-    Text = "回合开始后，随机其一张手牌算力消耗变化为 3，回合结束时恢复。"
+    Text = "回合开始后，随机使其一张手牌算力消耗变化为 3，回合结束时恢复。"
   },
   State_60106_Name = {
     Text = "谵妄樊笼"
@@ -16051,7 +16263,7 @@ local Text_State = readonly({
   State_60265_Name = {
     Text = "<BleedingColour: 溶血>"
   },
-  State_60279_Name = {
+  State_60279_Desc = {
     Text = "回合结束时此卡将被消耗"
   },
   State_60284_Desc = {
@@ -16086,10 +16298,10 @@ local Text_State = readonly({
     Text = "本回合释放狂气爆发后，回复已损失生命 5% ([DescArg1])。"
   },
   State_60315_Name = {Text = "安魂曲"},
-  State_60336_Name = {
+  State_60336_Desc = {
     Text = "打出后获得 1 点算力和抽 1 张牌，但此卡将被消耗"
   },
-  State_60339_Name = {
+  State_60339_Desc = {
     Text = "本回合打出后获得 1 点算力和抽 1 张牌，但此卡牌将被消耗"
   },
   State_60367_Desc = {
@@ -16235,16 +16447,16 @@ local Text_State = readonly({
     Text = "回合结束时获得 10 层「血誓」，「血誓」在受到伤害后会移除 1 层。"
   },
   State_60543_Name = {
-    Text = "灯心之火"
+    Text = "灯芯之火"
   },
-  State_60554_Name = {
+  State_60554_Desc = {
     Text = "<HuihuanbKeywords:回环乐音>"
   },
-  State_60558_Name = {
+  State_60558_Desc = {
     Text = "<HuihuanbKeywords:回环乐音>"
   },
   State_60562_Desc = {
-    Text = "打出后生效 2 次，改为「蓄势乐音」"
+    Text = "打出后额外生效 1 次并变化为「蓄势乐音」。"
   },
   State_60562_Name = {
     Text = "<HuihuanaKeywords:回环乐音>"
@@ -16259,12 +16471,12 @@ local Text_State = readonly({
     Text = "打出后哈姆林获得 3 点狂气。"
   },
   State_60567_Name = {
+    Text = "<XushiBKeywords:蓄势乐音>"
+  },
+  State_60568_Desc = {
     Text = "<XushiAKeywords:蓄势乐音>"
   },
-  State_60568_Name = {
-    Text = "<XushiAKeywords:蓄势乐音>"
-  },
-  State_60569_Name = {
+  State_60569_Desc = {
     Text = "<XushiBKeywords:蓄势乐音>"
   },
   State_60570_Desc = {
@@ -16273,7 +16485,7 @@ local Text_State = readonly({
   State_60570_Name = {
     Text = "<XushiBKeywords:蓄势乐音>"
   },
-  State_60571_Name = {
+  State_60571_Desc = {
     Text = "<HuihuanaKeywords:回环乐音>"
   },
   State_60576_Desc = {
@@ -16299,7 +16511,7 @@ local Text_State = readonly({
     Text = "回合结束后，装备者获得 5 点狂气。装备者释放狂气爆发后，本回合打出的下一张装备者的指令卡暴击率、暴击伤害、护盾、回复生命提高 <WeaponEffect_Num:[StateArg1]%>。"
   },
   State_60898_Desc = {
-    Text = "承受主动和触腕伤害时，封印攻击唤醒体的狂气爆发和所有卡牌 1 回合，移除 1 层<ResentChainsKeywords:怨恨锁链>。"
+    Text = "承受主动伤害时，封印攻击唤醒体的狂气爆发和所有卡牌 1 回合，移除 1 层<ResentChainsKeywords:怨恨锁链>。"
   },
   State_60898_Name = {
     Text = "<ResentChainsKeywords1:怨恨锁链>"
@@ -16360,7 +16572,7 @@ local Text_State = readonly({
     Text = "第四乐章"
   },
   State_61085_Desc = {
-    Text = "算力消耗- 2，打出后生效 2 次，改为「蓄势乐音」"
+    Text = "算力消耗 -2，打出后额外生效 1 次并变化为「蓄势乐音」。"
   },
   State_61085_Name = {
     Text = "<HuihuanbKeywords:回环乐音>"
@@ -16451,10 +16663,10 @@ local Text_State = readonly({
     Text = "装备者造成的基础伤害提高 <WeaponEffect_Num:[StateArg1]%>。战斗开始时，装备者获得 25 层「冰雪」，装备者打出卡牌后获得 2 点狂气并移除 1 层。「冰雪」被完全移除后，装备者获得 <WeaponEffect_Num:[StateArg2]%> 暴击率(当前剩余 [DescArg1] 层冰雪)"
   },
   State_65362_Desc = {
-    Text = "每累计受到 [StateArg1] 次主动伤害后（还剩 [Layer]）次，随机冻结手牌中 1 张指令卡。"
+    Text = "每累计受到 [StateArg1] 次主动伤害后（还剩 [Layer] 次），随机冻结手牌中 1 张指令卡。"
   },
   State_65362_Name = {Text = "霜返"},
-  State_65463_Name = {
+  State_65463_Desc = {
     Text = "获得 5 点黑印"
   },
   State_65490_Desc = {
@@ -16488,19 +16700,19 @@ local Text_State = readonly({
   State_65559_Name = {
     Text = "亘古碎屑"
   },
-  State_65564_Name = {
+  State_65564_Desc = {
     Text = "\n<D05EX_Relic:科考团成员们对希洛的怀疑不断加深，你必须在敌人逼近前做出选择，安抚混乱的团队>"
   },
-  State_65565_Name = {
+  State_65565_Desc = {
     Text = "\n<D05EX_Relic:无视团员的猜疑，继续前进>"
   },
-  State_65566_Name = {
+  State_65566_Desc = {
     Text = "\n<D05EX_Relic:和科考团员解释情况>"
   },
-  State_65567_Name = {
+  State_65567_Desc = {
     Text = "\n<D05EX_Relic:约束希洛来进一步保护团员>"
   },
-  State_65568_Name = {
+  State_65568_Desc = {
     Text = "\n<D05EX_Relic:约束希洛，并使用唤醒体的力量全力保护团员>"
   },
   State_65585_Desc = {
@@ -16516,7 +16728,7 @@ local Text_State = readonly({
     Text = "亘古穿今之锁"
   },
   State_66306_Desc = {
-    Text = "承受主动和触腕伤害时，封印攻击唤醒体的狂气爆发和所有卡牌 1 回合，移除 1 层<ResentChainsKeywords:怨恨锁链>。"
+    Text = "承受主动伤害时，封印攻击唤醒体的狂气爆发和所有卡牌 1 回合，移除 1 层<ResentChainsKeywords:怨恨锁链>。"
   },
   State_66306_Name = {
     Text = "<ResentChainsKeywords1:怨恨锁链>"
@@ -16663,7 +16875,7 @@ local Text_State = readonly({
     Text = "快乐唱片"
   },
   State_66561_Desc = {
-    Text = "每 3 回合对所有敌人添加 1 层<VulnerabilityIconKeywords:易伤>。对<VulnerabilityIconKeywords:易伤>敌人造成伤害后，使其失去 [DescArg1] 点临时<PowerIconKeywords:力量>，每回合最多触发 3 次。"
+    Text = "每 3 回合对所有敌人添加 1 层<VulnerabilityIconKeywords:易伤>。对<VulnerabilityIconKeywords:易伤>敌人造成伤害后，使其失去 [DescArg1] 点临时<ExhaustionIconKeywords:力量>，每回合最多触发 3 次。"
   },
   State_66561_Name = {Text = "春之祭"},
   State_66562_Desc = {
@@ -16893,7 +17105,7 @@ local Text_State = readonly({
     Text = "<WhiteQuality:高级繁育之理>"
   },
   State_67420_Desc = {
-    Text = "打出后抽 4 张牌，使它们算力消耗降低刻印卡牌的实际算力消耗，每场战斗仅生效 1 次。"
+    Text = "打出后抽 4 张牌，使它们算力消耗降低等同于刻印卡牌实际消耗的算力，每场战斗仅生效 1 次。"
   },
   State_67420_Name = {
     Text = "<WhiteQuality:高级智识之理>"
@@ -16999,7 +17211,7 @@ local Text_State = readonly({
     Text = "受祝·厄运仪式鸟"
   },
   State_67622_Desc = {
-    Text = "耗尽最后 1 点算力时，获得 2 算力。每回合最多触发 2 次。"
+    Text = "耗尽最后 1 点算力时，获得 2 点算力。每回合最多触发 2 次。"
   },
   State_67622_Name = {
     Text = "银白差分机"
@@ -17124,7 +17336,7 @@ local Text_State = readonly({
   State_67653_Name = {
     Text = "被遗忘者之血"
   },
-  State_67654_Name = {
+  State_67654_Desc = {
     Text = "额外生效 [DescArg1] 次"
   },
   State_67656_Desc = {
@@ -17246,7 +17458,7 @@ local Text_State = readonly({
   State_67704_Name = {
     Text = "无名之神的面纱"
   },
-  State_67796_Name = {
+  State_67796_Desc = {
     Text = "<TongxiaoKeywords:通晓万物之理>：打出后还原，获得 <Energy:[StateArg1]> 点狂气"
   },
   State_67841_WeaponDesc = {
@@ -17411,11 +17623,11 @@ local Text_State = readonly({
   },
   State_70330_Name = {Text = "兴奋"},
   State_70346_Desc = {
-    Text = "对所有敌人施加 [StateArg1] 回合 <WeaknessIconKeywords:虚弱>，并使它们在本回合中降低 [Exhaustion:StateArg3] 点<PowerIconKeywords:力量> 。"
+    Text = "对所有敌人施加 [StateArg1] 回合 <WeaknessIconKeywords:虚弱>，并使它们在本回合中降低 [Exhaustion:StateArg3] 点<ExhaustionIconKeywords:力量> 。"
   },
   State_70346_Name = {Text = "诅咒"},
   State_70347_Desc = {
-    Text = "使所有敌人在本回合中降低 [Exhaustion:StateArg3] 点<PowerIconKeywords:力量> 。"
+    Text = "使所有敌人在本回合中降低 [Exhaustion:StateArg3] 点<ExhaustionIconKeywords:力量> 。"
   },
   State_70347_Name = {Text = "诅咒"},
   State_70374_Desc = {
@@ -17744,7 +17956,7 @@ local Text_State = readonly({
     Text = "回合开始时莉兹获得 15 狂气。「告死之舞」弃掉的卡牌额外生效 1 次，3 回合冷却。"
   },
   State_71178_Desc = {
-    Text = "回合开始时拉蒙娜获得 15 狂气。每第 3 张打出拉蒙娜的指令卡时，该指令卡额外生效 1 次。"
+    Text = "回合开始时拉蒙娜获得 15 狂气。每打出第 3 张拉蒙娜的指令卡时，该指令卡额外生效 1 次。"
   },
   State_71179_Desc = {
     Text = "回合开始时尤乌哈希获得 15 狂气。尤乌哈希狂气消耗降低 10 点，每次释放狂气爆发狂气消耗额外降低 5 点，每回合能够释放 2 次狂气爆发。"
@@ -17804,7 +18016,7 @@ local Text_State = readonly({
     Text = "回合开始时艾瑞卡获得 15 狂气。艾瑞卡在 1 回合内打出 3 张指令卡后，获得 1 张「灵感」并使本场战斗「电磁爆破」享受的力量和戒备加成提高 1 倍。"
   },
   State_71277_Desc = {
-    Text = "回合开始时卡茜亚获得 15 狂气。每抽 1 张牌就使卡茜亚获得 1 点狂气。卡茜亚释放狂气爆发时所有敌人失去 32 点力量。"
+    Text = "回合开始时卡茜亚获得 15 点狂气。每抽 1 张牌就使卡茜亚获得 1 点狂气。卡茜亚释放狂气爆发时所有敌人失去 32 点力量。"
   },
   State_71278_Desc = {
     Text = "回合开始时温柯尔获得 15 狂气。每当其他唤醒体释放狂气爆发就会使温柯尔获得 5 点狂气，并使手中的「精神重建」算力消耗降低 1。"
@@ -17813,17 +18025,20 @@ local Text_State = readonly({
     Text = "伤害强效 +[StateArg1]％，持续 [Layer] 回合。"
   },
   State_71279_Name = {Text = "兴奋"},
-  State_71503_Name = {
+  State_71503_Desc = {
     Text = "「终末形态」：额外抽 3 张牌，获得 3 点算力，触发所有敌人 [DescArg1]％ <IntoxicationIconKeywords:中毒>，「熔毁·朵尔」的狂气上限提高 50 点，至多提高 3 次"
   },
   State_71581_Name = {
     Text = "灵塑适性"
   },
   State_71589_Name = {
-    Text = "激发 1 条触腕攻击敌人并回复8。"
+    Text = "激发 1 条触腕攻击敌人并回复 8 点生命。"
+  },
+  State_71605_Desc = {
+    Text = "获得 [StateArg1] 点护盾"
   },
   State_71605_Name = {
-    Text = "获得 [StateArg1] 点护盾"
+    Text = "<OrangeQuality:维度影像·珊>"
   },
   State_71650_Desc = {
     Text = "死亡后复活并召唤不同数量的分身，但它复活后居然不会获得任何加固和免疫。还能生效 [Layer] 次。"
@@ -17940,19 +18155,19 @@ local Text_State = readonly({
   State_72137_Name = {
     Text = "算力满盈"
   },
-  State_72206_Name = {
+  State_72206_Desc = {
     Text = "研究进度「[DescArg1] / 15」"
   },
-  State_72208_Name = {
+  State_72208_Desc = {
     Text = "研究进度「[DescArg1] / 2」"
   },
-  State_72212_Name = {
+  State_72212_Desc = {
     Text = "研究进度「[DescArg1] / 10」"
   },
-  State_72213_Name = {
+  State_72213_Desc = {
     Text = "研究进度「[DescArg1] / 30」"
   },
-  State_72220_Name = {
+  State_72220_Desc = {
     Text = "研究进度「[DescArg1] / 5」"
   },
   State_73518_Desc = {
@@ -18042,6 +18257,9 @@ local Text_State = readonly({
   State_74015_Name = {
     Text = "虚无终结"
   },
+  State_74016_Name = {
+    Text = "（已废弃）"
+  },
   State_74019_Desc = {
     Text = "所有唤醒体造成的中毒、反击、基础伤害提高 [Layer]％。"
   },
@@ -18054,11 +18272,11 @@ local Text_State = readonly({
   State_74142_Name = {
     Text = "灵塑适性"
   },
-  State_74219_Name = {
+  State_74219_Desc = {
     Text = "打出后将其返还手中"
   },
   State_74273_Desc = {
-    Text = "血链·希洛造成的主动伤害时，附加 [StateArg1]% 出血，持续 [Layer] 回合。"
+    Text = "血链·希洛造成主动伤害时，附加 [StateArg1]% 出血，持续 [Layer] 回合。"
   },
   State_74273_Name = {
     Text = "缚身锁链"
@@ -18070,7 +18288,7 @@ local Text_State = readonly({
     Text = "狂气上限"
   },
   State_74788_Desc = {
-    Text = "\n·存在悖论：探索开始时，死亡抵抗的 75％ 转换为最大生命值加成，至多转换 300％ 死亡抵抗，至多提升 10％ 最大生命。每次触发死亡抵抗额外将 1 张「银钥微光」置入手中。\n·无底创痕：首领战中，我方受到的生命回复量每达到生命上限的 100%，就降低后续受到的生命回复效果 25%，但使当前死亡抵抗总量提高 25%，最多触发 3 次。\n·棱彩透镜：回合开始时，若反击超过 750％ 生命上限，将超出部分层数减半，且永久反击至多堆叠 2250％ 生命上限;若敌人中毒超过 1000％ 生命上限，将超出部分层数减半，且中毒至多堆叠至 3000％ 生命上限。唤醒体根据反击获得的伤害加成量降低 70%，但造成的所有中毒与反击提高 10%。敌方回合开始时，每有一个灵知觉醒被激活，获得 25％ 当前永久反击的临时反击，并触发所有敌人 25％ 中毒。\n·命运光锥：普通怪物释放「凝视」的回合数变为 6 回合。所有战斗拥有 15 回合的限制，但 15 回合开始时，将 1 张「光锥界限」置入手中：将银钥能量和所有的唤醒体的狂气填充至最大值。"
+    Text = "\n·存在悖论：探索开始时，死亡抵抗的 75％ 转换为最大生命值加成，至多转换 300％ 死亡抵抗，至多提升 10％ 最大生命。每次触发死亡抵抗额外将 1 张「银钥微光」置入手中。\n·无底创痕：首领战中，我方受到的生命回复量每达到生命上限的 100%，就降低后续受到的生命回复效果 25%，但使当前死亡抵抗总量提高 25%，最多触发 3 次。\n·棱彩透镜：回合开始时，若反击超过 750％ 生命上限，将超出部分层数减半，且永久反击至多堆叠 2250％ 生命上限;若敌人中毒超过 1000％ 生命上限，将超出部分层数减半，且中毒至多堆叠至 3000％ 生命上限。唤醒体根据反击获得的伤害加成量降低 70%，但造成的所有中毒与反击提高 10%。敌方回合开始时，每有一个灵知觉醒被激活，获得 25％ 当前永久反击的临时反击，并触发所有敌人 25％ 中毒。\n·命运光锥：普通怪物释放「凝视」的回合数变为 6 回合。所有战斗拥有 15 回合的限制，但 15 回合开始时，将 1 张「光锥界限」置入手中：将银钥能量和所有唤醒体的狂气填充至最大值。"
   },
   State_74788_Name = {
     Text = "（暂时弃用）"
@@ -18081,25 +18299,25 @@ local Text_State = readonly({
   State_74791_Name = {
     Text = "钥能调和"
   },
-  State_74809_Name = {
+  State_74809_Desc = {
     Text = "「终末形态」：额外抽 3 张牌，获得 3 点算力，触发所有敌人 [DescArg1]％ <IntoxicationIconKeywords:中毒>，「熔毁·朵尔」的狂气上限提高 50 点，至多提高 3 次"
   },
-  State_74826_Name = {
+  State_74826_Desc = {
     Text = "随机造成 [DescArg1] 点<FixedDamage:纯粹伤害> [DescArg2] 次（该伤害受到1倍力量加成）"
   },
-  State_74827_Name = {
+  State_74827_Desc = {
     Text = "本回合所有唤醒体暴击和暴击伤害提高 [DescArg1]%"
   },
-  State_74828_Name = {
+  State_74828_Desc = {
     Text = "对全体敌方造成 [DescArg1] 点中毒"
   },
-  State_74829_Name = {
+  State_74829_Desc = {
     Text = "对全体敌方造成已损失生命 [DescArg1]% 的<FixedDamage:纯粹伤害>"
   },
-  State_74830_Name = {
+  State_74830_Desc = {
     Text = "获得 [DescArg1] 点力量"
   },
-  State_74831_Name = {
+  State_74831_Desc = {
     Text = "所有唤醒体获得 [DescArg1] 点狂气"
   },
   State_74847_Desc = {
@@ -18108,37 +18326,37 @@ local Text_State = readonly({
   State_74847_WeaponDesc = {
     Text = "装备者每回合使用的第一张指令卡造成的基础伤害提高 <WeaponEffect_Num:[StateArg1]%>。若其进入了超维空间，装备者获得 <WeaponEffect_Num:[StateArg2]> 点狂气。"
   },
-  State_74879_Name = {
+  State_74879_Desc = {
     Text = "获得 [DescArg1] 点算力"
   },
-  State_74881_Name = {
+  State_74881_Desc = {
     Text = "选择一名唤醒体获得 [DescArg1] 点狂气"
   },
-  State_74882_Name = {
+  State_74882_Desc = {
     Text = "获得 [DescArg1] 点界域精通"
   },
-  State_74883_Name = {
+  State_74883_Desc = {
     Text = "下 [DescArg1] 张打出的指令卡额外获得 [DescArg2] 点钥能"
   },
-  State_74884_Name = {
+  State_74884_Desc = {
     Text = "本回合造成的中毒、反击、出血提高 [DescArg1]%"
   },
-  State_74885_Name = {
+  State_74885_Desc = {
     Text = "所有唤醒体获得 [DescArg1] 点狂气"
   },
-  State_74887_Name = {
+  State_74887_Desc = {
     Text = "获得 [DescArg1] 点护盾"
   },
-  State_74888_Name = {
+  State_74888_Desc = {
     Text = "获得 [DescArg1] 点死亡抵抗"
   },
-  State_74889_Name = {
+  State_74889_Desc = {
     Text = "获得 [DescArg1] 层反击"
   },
-  State_74890_Name = {
+  State_74890_Desc = {
     Text = "偷取所有敌人 [DescArg1] 点临时力量"
   },
-  State_74891_Name = {
+  State_74891_Desc = {
     Text = "随机造成 [DescArg1] 点<FixedDamage:纯粹伤害> [DescArg2] 次（该伤害受到1倍力量加成）"
   },
   State_74910_Desc = {
@@ -18312,7 +18530,7 @@ local Text_State = readonly({
   State_76435_Name = {
     Text = "棱彩透镜"
   },
-  State_76528_Name = {
+  State_76528_Desc = {
     Text = "此卡视为「打击」"
   },
   State_76529_Desc = {
@@ -18545,12 +18763,6 @@ local Text_State = readonly({
   State_80792_Name = {
     Text = "巢群共感-异维"
   },
-  State_80794_Desc = {
-    Text = "卡牌无法打出，且回合结束时依然保留在手中。"
-  },
-  State_80794_Name = {
-    Text = "<Boundkeywords:缚身>"
-  },
   State_80807_Desc = {
     Text = "第五回合开始或即将死亡时，移除所有其他敌人，将意图切换为「蜕变之刻」。"
   },
@@ -18570,7 +18782,7 @@ local Text_State = readonly({
     Text = "旧日余烬"
   },
   State_80827_Desc = {
-    Text = "每累计打出 15 张卡牌，将当前的意图替换为「创伤猛击」（当前还剩 [Layer] 张)。"
+    Text = "每累计打出 15 张卡牌，将当前的意图替换为「创伤猛击」（当前还剩 [Layer] 张）。"
   },
   State_80827_Name = {
     Text = "愤怒的惩罚"
@@ -18585,25 +18797,25 @@ local Text_State = readonly({
     Text = "生命仪式"
   },
   State_81054_Desc = {
-    Text = "巢群侵蚀下，你的恐惧无所遁形。每拥有 1 层本回合造成的主动和触腕伤害伤害降低 3％，至多堆叠 15 层。"
+    Text = "巢群侵蚀下，你的恐惧无所遁形。每拥有 1 层本回合造成的主动和触腕伤害降低 3％，至多堆叠 15 层。"
   },
   State_81054_Name = {
     Text = "<D13AFKeyWordQ1:恐惧固着>"
   },
   State_81055_Desc = {
-    Text = "巢群侵蚀下，你的恐惧无所遁形。每拥有 1 层本回合承受的主动和触腕伤害伤害提高 3％，至多堆叠 10 层。"
+    Text = "巢群侵蚀下，你的恐惧无所遁形。每拥有 1 层本回合承受的主动和触腕伤害提高 3％，至多堆叠 10 层。"
   },
   State_81055_Name = {
     Text = "<D13AFKeyWord2:精神创伤>"
   },
   State_81056_Desc = {
-    Text = "巢群侵蚀下，你的恐惧无所遁形。每拥有 1 层本回合承受的主动和触腕伤害伤害提高 3％，至多堆叠 15 层。"
+    Text = "巢群侵蚀下，你的恐惧无所遁形。每拥有 1 层本回合承受的主动和触腕伤害提高 3％，至多堆叠 15 层。"
   },
   State_81056_Name = {
     Text = "<D13AFKeyWordQ2:精神创伤>"
   },
   State_81057_Desc = {
-    Text = "巢群侵蚀下，你的恐惧无所遁形。每拥有 1 层本回合造成的主动和触腕伤害伤害降低 3％，至多堆叠 10 层。"
+    Text = "巢群侵蚀下，你的恐惧无所遁形。每拥有 1 层本回合造成的主动和触腕伤害降低 3％，至多堆叠 10 层。"
   },
   State_81057_Name = {
     Text = "<D13AFKeyWord1:恐惧固着>"
@@ -18795,7 +19007,7 @@ local Text_State = readonly({
   State_84140_Name = {
     Text = "喧嚣海洋"
   },
-  State_84184_Name = {
+  State_84184_Desc = {
     Text = "该技能额外享受 [Layer]％ 力量加成"
   },
   State_84255_Desc = {
@@ -18988,25 +19200,25 @@ local Text_State = readonly({
   State_90294_Name = {
     Text = "<Corrosion:侵蚀>"
   },
-  State_90591_Name = {
+  State_90591_Desc = {
     Text = "将 [Layer] 张「灵感」置入手中"
   },
-  State_90594_Name = {
+  State_90594_Desc = {
     Text = "和 [Layer] 点临时戒备"
   },
-  State_90599_Name = {
+  State_90599_Desc = {
     Text = "使所有唤醒体获得 [Layer] 点狂气"
   },
-  State_90600_Name = {
+  State_90600_Desc = {
     Text = "获得 [Layer] 点银钥能量"
   },
-  State_90601_Name = {
+  State_90601_Desc = {
     Text = "(剩余 [DescArg1] 次<harmonyKeyWord:「调和」>)"
   },
-  State_90603_Name = {
+  State_90603_Desc = {
     Text = "获得 [Layer] 点临时力量"
   },
-  State_90604_Name = {
+  State_90604_Desc = {
     Text = "回复 [Layer] 点生命，随已损生命提高"
   },
   State_90696_Desc = {
@@ -19023,7 +19235,7 @@ local Text_State = readonly({
     Text = "苍白之卵"
   },
   State_91235_Desc = {
-    Text = "失去生命时减少等量数层，伤势归 0 时，所有唤醒体获得 10 狂气，重置伤势层数。"
+    Text = "失去生命时减少等量层数，伤势归 0 时，所有唤醒体获得 10 狂气，重置伤势层数。"
   },
   State_91235_Name = {Text = "伤势"},
   State_91236_Name = {
@@ -19240,7 +19452,7 @@ local Text_State = readonly({
     Text = "吸取食尸鬼等待"
   },
   State_95937_Desc = {
-    Text = "<PVPWeaponKeywords:命轮>：「狂气爆发」后抽 [StateArg1] 张牌，优先抽取自身「技能」，并其算力消耗 - [StateArg2] 。"
+    Text = "<PVPWeaponKeywords:命轮>：「狂气爆发」后抽 [StateArg1] 张牌，优先抽取自身「技能」，并使其算力消耗 - [StateArg2] 。"
   },
   State_95937_Name = {Text = "珍馐"},
   State_95938_Desc = {
@@ -19291,7 +19503,7 @@ local Text_State = readonly({
     Text = "装备者造成的基础伤害提高 <WeaponEffect_Num:[StateArg1]%>。若当前界域为「血肉」，装备者击杀敌方时积攒 <WeaponEffect_Num:[DescArg1]> 点猩红熔炉。"
   },
   State_95966_Desc = {
-    Text = "下回合开始时，抽 [Layer] 张牌该唤醒体卡牌。"
+    Text = "下回合开始时，抽 [Layer] 张该唤醒体卡牌。"
   },
   State_95966_Name = {
     Text = "残忍的致意"
@@ -19371,7 +19583,7 @@ local Text_State = readonly({
   State_96416_Name = {
     Text = "暴击抵抗"
   },
-  State_96603_Name = {
+  State_96603_Desc = {
     Text = "若本回合未打出，下回合开始时触发 1 次「调和」效果"
   },
   State_96610_Name = {
@@ -19617,7 +19829,7 @@ local Text_State = readonly({
     Text = "<BurningColor:爆炎>"
   },
   State_98147_Desc = {
-    Text = "敌人打出<BurningKeywords:燃烧>卡牌时，使自身获得 1 层<MonsterExFlameKeywords:爆炎>，但临时降低 [DescArg1] <PowerIconKeywords:力量>。"
+    Text = "敌人打出<BurningKeywords:燃烧>卡牌时，使自身获得 1 层<MonsterExFlameKeywords:爆炎>，但临时降低 [DescArg1] <ExhaustionIconKeywords:力量>。"
   },
   State_98147_Name = {
     Text = "不熄之焰"
@@ -19709,13 +19921,13 @@ local Text_State = readonly({
   State_98444_WeaponDesc = {
     Text = "装备者造成的基础伤害提高 <WeaponEffect_Num:[StateArg1]%>。打出 5 张装备者的指令卡后，装备者获得 <WeaponEffect_Num:[StateArg2]%> 临时暴击率，该效果每回合只能触发 1 次(当前已打出 [DescArg1]/5 张)。"
   },
-  State_98466_Name = {
+  State_98466_Desc = {
     Text = "<HuoyanKeywords1:活焰1>"
   },
-  State_98468_Name = {
+  State_98468_Desc = {
     Text = "<HuoyanKeywords3:活焰3>"
   },
-  State_98470_Name = {
+  State_98470_Desc = {
     Text = "<HuoyanKeywords2:活焰2>"
   },
   State_98474_Desc = {
@@ -19864,7 +20076,7 @@ local Text_State = readonly({
     Text = "每回合首次「钥令」后对所有敌人施加 [Arg1] 层中毒，并获得 [Arg2] 层反击。"
   },
   State_98596_Desc = {
-    Text = "每回合首次「钥令」返还消耗 [Arg1]% 消耗的银钥能量。"
+    Text = "每回合首次「钥令」返还 [Arg1]% 消耗的银钥能量。"
   },
   State_98597_Desc = {
     Text = "使用银钥觉醒后回复 [Arg1] 生命，获得 [Arg2] 点银钥能量。"
@@ -19912,7 +20124,7 @@ local Text_State = readonly({
     Text = "每释放 5 次「狂气爆发」后，下 [Arg1] 张非衍生指令卡额外生效 1 次。"
   },
   State_98615_Desc = {
-    Text = "每回合首次「钥令」返还消耗 [Arg1]% 消耗的银钥能量。"
+    Text = "每回合首次「钥令」返还 [Arg1]% 消耗的银钥能量。"
   },
   State_98616_Desc = {
     Text = "所有唤醒体造成生命回复和护盾的基础效果提高 [Arg1]%。"
@@ -19952,6 +20164,12 @@ local Text_State = readonly({
   },
   State_98632_Desc = {
     Text = "战斗开始时获得 [Arg1]% 伤害强效。每回合首次获得反击后，获得 1/2 算力。"
+  },
+  State_98685_Desc = {
+    Text = "卡牌不会在弃牌阶段进入弃牌堆，而是保留在手牌中。"
+  },
+  State_98685_Name = {
+    Text = "<RetainIconKeywords:保留>"
   },
   State_98686_Desc = {
     Text = "下 [Layer] 张非衍生指令卡额外生效 1 次。"

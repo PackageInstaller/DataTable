@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:cao cấp hồi âm>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "Đánh ra làm cho tất cả kẻ địch mất [Arg1] điểm tạm thời <PowerIconKeywords:lực lượng>."
+    Text = "Sau khi chơi, khiến tất cả kẻ địch mất [Arg1] điểm <ExhaustionIconKeywords:Sức Mạnh> tạm thời."
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:suy kiệt>"
@@ -87,7 +87,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:độc tố cao cấp>"
   },
   EnchantConfig_18182_Desc = {
-    Text = "Đánh ra và thêm [Arg1] lá <DerivativeCardKeywords_4:「cảm hứng」> vào rút bài từ bộ bài. 「Cảm hứng - Nhận 1 sức tính toán. Rút 1 lá bài, <RetainIconKeywords:giữ lại>, <DepleteIconKeywords:tiêu thụ>.」"
+    Text = "Đánh ra và thêm [Arg1] lá <DerivativeCardKeywords_4:\"cảm hứng\"> vào rút bài từ bộ bài. \"Cảm hứng - Nhận 1 sức tính toán. Rút 1 lá bài, <RetainIconKeywords:giữ lại>, <DepleteIconKeywords:tiêu thụ>.\""
   },
   EnchantConfig_18182_Name = {
     Text = "<WhiteQuality:cảm hứng>"
@@ -129,7 +129,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:bàn tay khéo léo>"
   },
   EnchantConfig_18189_Desc = {
-    Text = "Đánh ra và thêm [Arg1] lá <DerivativeCardKeywords_4:「cảm hứng」> vào rút bài từ bộ bài. 「Cảm hứng - Nhận 1 sức tính toán. Rút 1 lá bài, <RetainIconKeywords:giữ lại>, <DepleteIconKeywords:tiêu thụ>.」"
+    Text = "Đánh ra và thêm [Arg1] lá <DerivativeCardKeywords_4:\"cảm hứng\"> vào rút bài từ bộ bài. \"Cảm hứng - Nhận 1 sức tính toán. Rút 1 lá bài, <RetainIconKeywords:giữ lại>, <DepleteIconKeywords:tiêu thụ>.\""
   },
   EnchantConfig_18189_Name = {
     Text = "<OrangeQuality:cao cấp cảm hứng>"
@@ -153,7 +153,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:yếu đuối>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "Đánh ra làm cho tất cả kẻ địch mất [Arg1] điểm tạm thời <PowerIconKeywords:lực lượng>."
+    Text = "Sau khi chơi, khiến tất cả kẻ địch mất [Arg1] điểm <ExhaustionIconKeywords:Sức Mạnh> tạm thời."
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:cao cấp suy yếu>"
@@ -249,7 +249,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:lý thuyết Hân Hoan>"
   },
   EnchantConfig_59531_Desc = {
-    Text = "Sau khi đánh ra, rút 2 thẻ bài, sức tính toán tiêu thụ của chúng giảm tương đương với sức tính toán thực tế tiêu thụ của thẻ bài khắcăng, mỗi trận chiến chỉ có hiệu lực 1 lần."
+    Text = "Chi phí sức tính toán của thẻ bài khắcăng +1. Sau khi sử dụng, rút 3 thẻ bài và giảm sức tính toán của chúng tương đương với sức tính toán của thẻ bài khắcăng. Trong trận chiến này, hiệu lực khắcăng sẽ bị vô hiệu."
   },
   EnchantConfig_59531_Name = {
     Text = "<OrangeQuality:lý trí tuệ>"
@@ -267,7 +267,7 @@ local Text_EnchantConfig = readonly({
     Text = "<RedQuality:Lý thuyết hạnh phúc cao cấp>"
   },
   EnchantConfig_67416_Desc = {
-    Text = "Sau khi đánh ra, rút 4 thẻ bài, sức tính toán tiêu thụ của chúng giảm tương đương với sức tính toán thực tế tiêu thụ của thẻ bài khắcăng, mỗi trận chiến chỉ có hiệu lực 1 lần."
+    Text = "Chi phí sức tính toán của thẻ bài khắcăng +1. Sau khi đánh, rút 5 thẻ bài và giảm sức tiêu thụ của chúng tương ứng với mức tiêu thụ của thẻ bài khắcăng. Hiệu ứng khắcăng vô hiệu trong trận chiến này."
   },
   EnchantConfig_67416_Name = {
     Text = "<RedQuality:Lý trí cao cấp>"

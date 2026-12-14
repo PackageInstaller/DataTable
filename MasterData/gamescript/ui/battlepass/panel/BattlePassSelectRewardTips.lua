@@ -33,11 +33,9 @@ function BattlePassSelectRewardTips:OnBind(binder)
     return CommonDefine.BtnType.High
   end, function()
     if model.SingleReward() then
-      do return LT.Text end
-      return LT.Text, "BPChooseConfirmBtn"
+      return LT.Text("BPChooseConfirmBtn")
     end
-    do return LT.Text end
-    return LT.Text, "BPChooseNextBtn"
+    return LT.Text("BPChooseNextBtn")
   end)
   binder:BindZ1Button(self.ui.Btn_Direct, System.fn(self, self.OnClickMiddle), function()
     if model.NotSelect() then
@@ -45,21 +43,18 @@ function BattlePassSelectRewardTips:OnBind(binder)
     end
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "BPChooseColectDirectlyBtn"
+    return LT.Text("BPChooseColectDirectlyBtn")
   end)
   binder:BindZ1Button(self.ui.Btn_Cancel, System.fn(self, self.OnClickLeft), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalCancelButton"
+    return LT.Text("UniversalCancelButton")
   end)
   binder:BindToText(self.ui.Text_Num, function()
     if model.SingleReward() then
       return ""
     end
-    do return LT.Textf, "BPMultiChooseTitleNum", model.curSelectIdx end
-    return LT.Textf, "BPMultiChooseTitleNum", model.curSelectIdx, #model.dropIdList
+    return LT.Textf("BPMultiChooseTitleNum", model.curSelectIdx, #model.dropIdList)
   end)
   binder:BindToRaw(function(cBinder)
     for i = 1, ONEPAGESHOWNUM do

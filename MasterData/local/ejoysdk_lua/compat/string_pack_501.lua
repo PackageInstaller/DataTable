@@ -72,8 +72,7 @@ local function filter_pack_fmt_item(fmt_item)
     end
     return true
   else
-    do return filter end
-    return filter, fmt_item, fmt_item.n
+    return filter(fmt_item)
   end
 end
 
@@ -85,8 +84,7 @@ local function filter_unpack_fmt_item(fmt_item)
     end
     return true
   else
-    do return filter end
-    return filter, fmt_item, fmt_item.n
+    return filter(fmt_item)
   end
 end
 
@@ -105,8 +103,7 @@ local function pack_format(format, ...)
     end
   end
   if not need_filter then
-    do return struct.pack, format, ... end
-    return struct.pack, format, ...
+    return struct.pack(format, ...)
   end
   local params = {
     ...
@@ -161,8 +158,7 @@ local function pack_format(format, ...)
       end
     end
   end
-  do return struct.pack, new_format, unpack(new_params) end
-  return struct.pack, new_format, unpack(new_params)
+  return struct.pack(new_format, unpack(new_params))
 end
 
 local function unpack_format(format, ...)
@@ -180,8 +176,7 @@ local function unpack_format(format, ...)
     end
   end
   if not need_filter then
-    do return struct.unpack, format, ... end
-    return struct.unpack, format, ...
+    return struct.unpack(format, ...)
   end
   local fmt_items = {}
   local n = 0
@@ -214,14 +209,12 @@ local function unpack_format(format, ...)
     end
     new_format = new_format .. _fmt_item.fmt
   end
-  do return struct.unpack, new_format, ... end
-  return struct.unpack, new_format, ...
+  return struct.unpack(new_format, ...)
 end
 
 function M.pack(format, ...)
   if struct then
-    do return pack_format, format, ... end
-    return pack_format, format, ...
+    return pack_format(format, ...)
   else
     error("struct not implemented")
   end
@@ -229,8 +222,7 @@ end
 
 function M.unpack(format, ...)
   if struct then
-    do return unpack_format, format, ... end
-    return unpack_format, format, ...
+    return unpack_format(format, ...)
   else
     error("struct not implemented")
   end

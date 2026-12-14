@@ -55,8 +55,7 @@ end
 function BagExtModel:GetItemTypeName()
   local itemType = self.currShowType
   local typeNameCn = string.format("Bag%sTitle", itemType)
-  do return LT.Text end
-  return LT.Text, typeNameCn
+  return LT.Text(typeNameCn)
 end
 
 function BagExtModel:GetEmptyTips()
@@ -67,8 +66,7 @@ end
 
 function BagExtModel:GetEmptySourceTips()
   local sourceTips = string.format("Bag%sEmptyDesc", self.currShowType)
-  do return LT.Text end
-  return LT.Text, sourceTips
+  return LT.Text(sourceTips)
 end
 
 function BagExtModel:GetItemPageMaxNum()
@@ -132,31 +130,24 @@ end
 function BagExtModel:GetCurItemList()
   local itemType = self.currShowType
   if itemType == ItemType.Weapon then
-    do return self.GetWeaponItemList end
-    return self.GetWeaponItemList, self
+    return self:GetWeaponItemList()
   elseif itemType == ItemType.Trinket then
-    do return self.GetTrinketItemList end
-    return self.GetTrinketItemList, self
+    return self:GetTrinketItemList()
   elseif itemType == ItemType.Material then
-    do return self.GetMaterialItemList end
-    return self.GetMaterialItemList, self
+    return self:GetMaterialItemList()
   elseif itemType == ItemType.Special then
-    do return self.GetSpecialItemList end
-    return self.GetSpecialItemList, self
+    return self:GetSpecialItemList()
   elseif itemType == ItemType.KeeperSkill then
-    do return self.GetKeeperSkillItemList end
-    return self.GetKeeperSkillItemList, self
+    return self:GetKeeperSkillItemList()
   end
 end
 
 function BagExtModel:HasAnyTrinkets()
-  do return self.HasAnyItems, self end
-  return self.HasAnyItems, self, ItemType.Trinket
+  return self:HasAnyItems(ItemType.Trinket)
 end
 
 function BagExtModel:HasAnyWeapons()
-  do return self.HasAnyItems, self end
-  return self.HasAnyItems, self, ItemType.Weapon
+  return self:HasAnyItems(ItemType.Weapon)
 end
 
 function BagExtModel:HasAnyItems(itemType)
@@ -206,8 +197,7 @@ function BagExtModel:_redFunc1(tid)
   if not ItemDataUtils.IsSpecificOnceRedItem(tid) then
     return false
   end
-  do return RedPointDataUtils.GetRedPointState, RedTypeDefine.RedType.SpecificItemOnceRed end
-  return RedPointDataUtils.GetRedPointState, RedTypeDefine.RedType.SpecificItemOnceRed, {tid}, tid
+  return RedPointDataUtils.GetRedPointState(RedTypeDefine.RedType.SpecificItemOnceRed, {tid})
 end
 
 function BagExtModel:_redFunc2(uid, tid)

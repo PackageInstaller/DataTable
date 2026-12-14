@@ -87,8 +87,7 @@ function GuideNoteTierRewardTipView:_SortReward(a, b)
       return sortGroupA < sortGroupB
     end
   end
-  do return ItemDataUtils.CommonItemSortFunc, a end
-  return ItemDataUtils.CommonItemSortFunc, a, b, b
+  return ItemDataUtils.CommonItemSortFunc(a, b)
 end
 
 function GuideNoteTierRewardTipView:_GetSameItemSortGroup(reward)

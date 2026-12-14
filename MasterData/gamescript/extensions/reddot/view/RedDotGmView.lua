@@ -151,19 +151,16 @@ function RedDotGmView:_GetNodeParamDesc(node)
     return nil
   end
   table.sort(parts)
-  do return table.concat, parts end
-  return table.concat, parts, "\n", pairs(node)
+  return table.concat(parts, "\n")
 end
 
 function RedDotGmView:_FormatParamValue(v)
   local t = type(v)
   if "number" == t or "string" == t or "boolean" == t then
-    do return tostring end
-    return tostring, v, nil, nil, nil, nil, nil, nil
+    return tostring(v)
   elseif "table" == t then
     if table and table.tostring then
-      do return table.tostring end
-      return table.tostring, v, nil, nil, nil, nil, nil, nil
+      return table.tostring(v)
     end
     local count = 0
     for _ in pairs(v) do
@@ -172,11 +169,9 @@ function RedDotGmView:_FormatParamValue(v)
         break
       end
     end
-    do return string.format, "<table, count=%d>" end
-    return string.format, "<table, count=%d>", count, pairs(v)
+    return string.format("<table, count=%d>", count)
   else
-    do return string.format, "<%s>" end
-    return string.format, "<%s>", t, count, pairs(v)
+    return string.format("<%s>", t)
   end
 end
 

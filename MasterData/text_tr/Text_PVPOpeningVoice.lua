@@ -51,7 +51,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "İltifatın için minnettarım ama gerek yok. Küçük mağazamız adil ticaret uygular. Çok fazla müşteri sadece bakmaya gelip hiçbir şey almazsa, benim de başım ağrır."
   },
   PVPOpeningVoice_100016_AwakerVoiceContent = {
-    Text = "Bilinmeyen Yaratık’tan korkmayan bir Köle mi? Mükemmel. Eğitmesi son derece eğlenceli."
+    Text = "Bilinmeyenden korkmayan bir köle mi? Mükemmel. Eğitmesi çok eğlenceli."
   },
   PVPOpeningVoice_100017_AwakerVoiceContent = {
     Text = "Bir tanrı, Müminlerinden tüm arzularını terk etmelerini mi istiyor? Ne sıkıcı bir inanç."
@@ -423,7 +423,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Yakıldı... küle döndü..."
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "Nautilus, tam yol ileri!"
+    Text = "İllüzyon, tam gaz ileri!"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
     Text = "Bir hata Cezalandırma’yı hak eder, iki hata ise aptallığın kanıtıdır. Aptal hizmetkârlardan nefret ederim."
@@ -510,7 +510,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Sana defalarca söyledim, böyle amaçsız saygı duruşları sadece rüyamı bölüyor..."
   },
   PVPOpeningVoice_100169_AwakerVoiceContent = {
-    Text = "Bu melodinin doruk noktasını dinle!"
+    Text = "Zirveye kulak ver!"
   },
   PVPOpeningVoice_100170_AwakerVoiceContent = {
     Text = "Beni izle, beni dinle ve usulca yazgındaki son perdeye adım at!"
@@ -598,7 +598,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Kötü bir şey olacak gibi hissediyorum!"
   },
   PVPOpeningVoice_100199_AwakerVoiceContent = {
-    Text = "Gösterimim..."
+    Text = "Hayır... performansım..."
   },
   PVPOpeningVoice_100200_AwakerVoiceContent = {
     Text = "Ee? O zaman hepsini döverim, ha?"
@@ -799,7 +799,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Ruhunda iltihaplanan yozlaşmayı arındıracağım."
   },
   PVPOpeningVoice_120281_AwakerVoiceContent = {
-    Text = "Hıh, saygısız mahlûk."
+    Text = "Hıh. Küstah hödükler."
   },
   PVPOpeningVoice_120282_AwakerVoiceContent = {
     Text = "Bu da ne? Bana bir Tanrı’nın İlahi Doğuş’una ait yüce bir tomar mı sunmayı planlıyorsun?"
@@ -1146,6 +1146,72 @@ local Text_PVPOpeningVoice = readonly({
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "Şimdi, hanginiz kolay bir lokma gibi görünüyor...?"
   },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "Tanrı Kral Tulu için ayrılmış geçici metin"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_154173_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  PVPOpeningVoice_154174_AwakerVoiceContent = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "Gizlenmişken bir dala basmış olabilirim..."
   },
@@ -1174,7 +1240,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Seni hatırlıyorum. Uzun zaman oldu! Protezine yine bakım yapma zamanı, değil mi?"
   },
   PVPOpeningVoice_99748_AwakerVoiceContent = {
-    Text = "Biraz tükenme..."
+    Text = "Yorulmaya başlıyorum..."
   },
   PVPOpeningVoice_99749_AwakerVoiceContent = {
     Text = "Ş-ş-şey... Beni bardakları temizleterek cezalandırmayacaksın, değil mi?"
@@ -1364,7 +1430,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Çok yavaş! O trompet bir asır gecikti!"
   },
   PVPOpeningVoice_99812_AwakerVoiceContent = {
-    Text = "Nasıl olabilir..."
+    Text = "Bu... nasıl olabilir..."
   },
   PVPOpeningVoice_99813_AwakerVoiceContent = {
     Text = "Açık konuşmama izin verirsen, güce yaklaşımın biraz fazla vahşi. Sadece şiddet ve dehşete dayanarak bir taht kurarsan, o taht er ya da geç çöker; bizzat kullandığın o dehşetten doğan öfke tarafından yerle bir edilir."
@@ -1430,7 +1496,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Kamçım tamamen dolaştı."
   },
   PVPOpeningVoice_99834_AwakerVoiceContent = {
-    Text = "Böyle son bulsun."
+    Text = "Buna bir son verme vakti geldi."
   },
   PVPOpeningVoice_99835_AwakerVoiceContent = {
     Text = "Aaa. Satın almak istesen bile, onu satmazdım!"
@@ -1451,7 +1517,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Bu şiddetteki savaş geri bildirimi, Erica’nın muharebe sistemini yükseltmek için uygun görünüyor."
   },
   PVPOpeningVoice_99841_AwakerVoiceContent = {
-    Text = "Asla affetme..."
+    Text = "Asla affetmeyeceğim..."
   },
   PVPOpeningVoice_99842_AwakerVoiceContent = {
     Text = "Haha... Ben... Ben mükemmel olmak zorunda değilim!"
@@ -1469,7 +1535,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Tsk, dikkatim dağıldı..."
   },
   PVPOpeningVoice_99847_AwakerVoiceContent = {
-    Text = "Kusursuz bir performans, en hassas düzenlemeyi gerektirir."
+    Text = "Mükemmelliğe giden tek yol, kusursuz hassasiyettir."
   },
   PVPOpeningVoice_99848_AwakerVoiceContent = {
     Text = "Sesinin, hiçbir enstrümanın rakip olamayacağı bir tınısı var— kesinlikle kusursuz."
@@ -1709,7 +1775,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Bu nihai hakikate tanık olun—"
   },
   PVPOpeningVoice_99927_AwakerVoiceContent = {
-    Text = "Lütfen bu bülbülün güle yazdığı aşk şiirini dinleyin!"
+    Text = "Lütfen bu bülbülün güle olan aşk şiirini dinleyin!"
   },
   PVPOpeningVoice_99928_AwakerVoiceContent = {
     Text = "Anlaşıldı, Eğitmen Alva!"

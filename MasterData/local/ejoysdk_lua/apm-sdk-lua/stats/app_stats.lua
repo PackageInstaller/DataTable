@@ -12,8 +12,7 @@ local battery_ext_filter = {
 local function get_run_time()
   local sysinfo = E.Sysinfo
   if not EjoysdkUtils.is_windows_os() then
-    do return math.floor end
-    return math.floor, sysinfo.run_time() / 1000
+    return math.floor(sysinfo.run_time() / 1000)
   end
   sysinfo.run_time_async(function(ret)
     if ret and ret.succ then

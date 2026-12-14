@@ -73,12 +73,10 @@ function DBGMainCopyOutPanel:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Finish, function()
     local langKey = self.isSuccess and "Investigation_Successful" or "Investigation_Failed"
-    do return LT.Text end
-    return LT.Text, langKey
+    return LT.Text(langKey)
   end)
   binder:BindToText(self.ui.Text_Appraise, function()
-    do return LT.Text end
-    return LT.Text, "MainLinesInvestigationResult"
+    return LT.Text("MainLinesInvestigationResult")
   end)
   self.ui.Text_Left_Double_Count:SetActive(true)
   binder:BindToText(self.ui.Text_Left_Double_Count, function()
@@ -92,8 +90,7 @@ function DBGMainCopyOutPanel:OnBind(binder)
       local leftTime = CopyDataUtils.GetWeekBossRewardCnt()
       local totalTime = DT.GetConstant("WeeklyBossStageRewardCount")
       local colorVal = 0 == leftTime and "#B7544A" or "#2B8BA0"
-      do return LT.Textf, "WeeklyBossRemainTimes", colorVal, leftTime end
-      return LT.Textf, "WeeklyBossRemainTimes", colorVal, leftTime, totalTime
+      return LT.Textf("WeeklyBossRemainTimes", colorVal, leftTime, totalTime)
     end
     return ""
   end)
@@ -107,32 +104,25 @@ function DBGMainCopyOutPanel:OnBind(binder)
     return "+" .. settleData.expPrize
   end)
   binder:BindToText(self.ui.Text_Huodewuzi, function()
-    do return LT.Text end
-    return LT.Text, "MainLines_Investigation_Reward"
+    return self._mainAwardTitle or LT.Text("MainLines_Investigation_Reward")
   end)
   binder:BindToText(self.ui.Text_Suggest, function()
-    do return LT.Text end
-    return LT.Text, "FailureHint"
+    return LT.Text("FailureHint")
   end)
   binder:BindToText(self.ui.Text_Suggest_Daily, function()
-    do return LT.Text end
-    return LT.Text, "FailureHint"
+    return LT.Text("FailureHint")
   end)
   binder:BindToText(self.ui.Text_Achievement, function()
-    do return LT.Text end
-    return LT.Text, "AchievementGet"
+    return LT.Text("AchievementGet")
   end)
   binder:BindToText(self.ui.Text_Suggest_Title, function()
-    do return LT.Text end
-    return LT.Text, "PromoteMethod"
+    return LT.Text("PromoteMethod")
   end)
   binder:BindToText(self.ui.Text_Suggest_Detail, function()
-    do return LT.Text end
-    return LT.Text, "LevelFailureGuide"
+    return LT.Text("LevelFailureGuide")
   end)
   binder:BindToText(self.ui.Text_Exe_Title, function()
-    do return LT.Text end
-    return LT.Text, "KPLevel"
+    return LT.Text("KPLevel")
   end)
   binder:BindToText(self.ui.Text_Title, function()
     local title = LT.Text("CopiesAccount_13")
@@ -213,8 +203,7 @@ function DBGMainCopyOutPanel:OnBind(binder)
     AudioManager.Instance:PostSoundEvent("Play_Anim_Sum_Open_NoneFt")
   end
   binder:BindToText(self.ui.Text_Star_Number, function()
-    do return LT.Text end
-    return LT.Text, star
+    return LT.Text(star)
   end)
   binder:BindToVisible(self.ui.Group_Star, function()
   end)
@@ -262,8 +251,7 @@ function DBGMainCopyOutPanel:OnBind(binder)
     return "+" .. self:GetPrizeNum(3)
   end)
   binder:BindToText(self.ui.Text_Limit, function()
-    do return LT.Text end
-    return LT.Text, "MainCopyOutPanelTrinketMaxTips"
+    return LT.Text("MainCopyOutPanelTrinketMaxTips")
   end)
   binder:SetActive(self.ui.Group_Settlement_Get, false)
   self:_SetExitJumpStageGroupTid()
@@ -333,50 +321,17 @@ function DBGMainCopyOutPanel:OnBind(binder)
   else
     binder:SetActive(self.ui.Group_Award, true)
     binder:SetActive(self.ui.Group_Settlement_Get, false)
-    local stageCfg = DT.Stage[settleData.stageId]
-    local stageGroup = stageCfg.BelongGroup
-    local stageGroupConfig = CopyDataUtils.GetStageGroupConfig(stageGroup)
-    local _itemTypeTagDesc
-    if stageGroupConfig.BonusTips and stageGroupConfig.BonusTips[4] then
-      _itemTypeTagDesc = LT.Text(stageGroupConfig.BonusTips[4])
+    if self.ui.ScrollView_Article_Award then
+      binder:SetActive(self.ui.ScrollView_Article_Award, false)
     end
-    binder:BindToCircularListView(self.ui.ScrollView_Article_Award, function()
-      return self.allAwardTis
-    end, function(itemBinder, obj, index)
-      local data = self.allAwardTis[index]
-      
-      local function OnClick()
-        ItemDataUtils.ShowItemDetailTips(itemBinder, obj, data.uid, data.tid)
-      end
-      
-      local itemAwardTypeDescMap = CommonDefine.ItemAwardType2TagMap()
-      local isBonusCard = data.awardType == cd.ItemAwardType.BonusCard
-      local isExpBonus = data.awardType == cd.ItemAwardType.ExpBonus
-      local hasTag = data.awardType and data.awardType ~= cd.ItemAwardType.Normal and not isBonusCard and not isExpBonus
-      local hasAnyTag = data.awardType and data.awardType ~= cd.ItemAwardType.Normal
-      local itemData = {
-        itemTid = data.tid,
-        itemCount = self:GetPrizeNum(data.tid, data.awardType, data.extraOrigin),
-        clickFunc = OnClick,
-        extraOrigin = data.extraOrigin,
-        extraDesc = isBonusCard and _itemTypeTagDesc or hasAnyTag and itemAwardTypeDescMap[data.awardType] or nil,
-        extraDescBgType = (isBonusCard or hasTag) and CommonDefine.CommonIconExtraDescBgType.Blue or isExpBonus and CommonDefine.CommonIconExtraDescBgType.Default or nil
-      }
-      itemBinder:BindComponent(CommonIconItemType2(obj, itemData))
-      local config = DT.Item[data.tid]
-      if config and self.isShowEffect then
-        local quality = config.Quality
-        local vxPrefabAsset = itemBinder:LoadAsset(CommonRes.WupingQualityEffect[quality])
-        if vxPrefabAsset then
-          if not self.vxPrefabsList then
-            self.vxPrefabsList = {}
-          end
-          local vxPrefab = binder:Instantiate(vxPrefabAsset, obj.transform)
-          UIUtils.RemoveCloneName(vxPrefab)
-          self.vxPrefabsList[index] = vxPrefab
-        end
-      end
-    end)
+    local stageCfg = DT.Stage[settleData.stageId]
+    local stageGroup = stageCfg and stageCfg.BelongGroup
+    local stageGroupConfig = stageGroup and CopyDataUtils.GetStageGroupConfig(stageGroup)
+    local itemTypeTagDesc
+    if stageGroupConfig and stageGroupConfig.BonusTips and stageGroupConfig.BonusTips[4] then
+      itemTypeTagDesc = LT.Text(stageGroupConfig.BonusTips[4])
+    end
+    self:_BindAwardItemsInOuterScroll(binder, itemTypeTagDesc)
   end
   if self.vxPrefabsList then
     self.rewardVxTimer = binder:BindTimer(3, 0, nil, function()
@@ -423,11 +378,9 @@ end
 
 function DBGMainCopyOutPanel:GetDecreaseInfos()
   if self.params.stageType == CommonDefine.StageGroupType.DailyChallenge then
-    do return self.GetDailyChallengeAwardOutDecrease end
-    return self.GetDailyChallengeAwardOutDecrease, self
+    return self:GetDailyChallengeAwardOutDecrease()
   elseif self.params.stageType == CommonDefine.StageGroupType.RailWay then
-    do return self.GetRailWayAwardOutDecrease end
-    return self.GetRailWayAwardOutDecrease, self
+    return self:GetRailWayAwardOutDecrease()
   end
 end
 
@@ -486,16 +439,221 @@ end
 function DBGMainCopyOutPanel:ShowObjectTip(data)
 end
 
-function DBGMainCopyOutPanel:GetPrizeNum(tid, awardType, extraOrigin)
-  local basePrize = DataCenter.copiesData.copiesSettleData.basePrize
+function DBGMainCopyOutPanel:_BindAwardItemsInOuterScroll(binder, itemTypeTagDesc)
+  local rewardGroup = self.ui.Group_Reward_StageGroup
+  local templateGo = self.ui.UI_Common_Item_WuPin_Type2
+  local titleGo = self.ui.Text_Huodewuzi
+  local awardRoot = self.ui.Group_Award
+  if not (rewardGroup and templateGo and titleGo) or not awardRoot then
+    Logger.Error("DBGMainCopyOutPanel award layout missing Group_Reward_StageGroup / WuPin / Text_Huodewuzi / Group_Award")
+    return
+  end
+  self:_ClearAwardSectionClones()
+  self:_ClearRewardGroupItems(rewardGroup, templateGo)
+  binder:SetActive(rewardGroup, true)
+  binder:SetActive(templateGo, false)
+  local sections = self:_BuildAwardSectionsBySourceStage()
+  if #sections <= 0 then
+    self._mainAwardTitle = LT.Text("MainLines_Investigation_Reward")
+    return
+  end
+  local showSplitTitle = #sections > 1
+  local baseTitle = LT.Text("MainLines_Investigation_Reward")
+  local sectionHosts = {}
+  for sectionIndex, section in ipairs(sections) do
+    local host = {
+      titleGo = titleGo,
+      rewardGroup = rewardGroup,
+      templateGo = templateGo,
+      difficulty = section.difficulty,
+      list = section.list
+    }
+    if 1 == sectionIndex then
+      if showSplitTitle and section.difficulty ~= nil then
+        self._mainAwardTitle = string.format("%s · %s", baseTitle, self:_GetAwardDifficultyLabel(section.difficulty))
+      else
+        self._mainAwardTitle = baseTitle
+      end
+      binder:SetText(titleGo, self._mainAwardTitle)
+      binder:SetActive(titleGo, true)
+    else
+      local sectionTitleGo = binder:Instantiate(titleGo, awardRoot.transform)
+      local sectionRewardGroup = binder:Instantiate(rewardGroup, awardRoot.transform)
+      UIUtils.RemoveCloneName(sectionTitleGo)
+      UIUtils.RemoveCloneName(sectionRewardGroup)
+      table.insert(self._awardSectionClones, sectionTitleGo)
+      table.insert(self._awardSectionClones, sectionRewardGroup)
+      local insertIndex = rewardGroup.transform:GetSiblingIndex() + 1 + (sectionIndex - 2) * 2
+      sectionTitleGo.transform:SetSiblingIndex(insertIndex)
+      sectionRewardGroup.transform:SetSiblingIndex(insertIndex + 1)
+      local sectionTemplate = self:_FindWuPinTemplateInRewardGroup(sectionRewardGroup)
+      if not sectionTemplate then
+        sectionTemplate = binder:Instantiate(templateGo, sectionRewardGroup.transform)
+        UIUtils.RemoveCloneName(sectionTemplate)
+      end
+      self:_ClearRewardGroupItems(sectionRewardGroup, sectionTemplate)
+      binder:SetActive(sectionTemplate, false)
+      binder:SetText(sectionTitleGo, string.format("%s · %s", baseTitle, self:_GetAwardDifficultyLabel(section.difficulty)))
+      binder:SetActive(sectionTitleGo, true)
+      binder:SetActive(sectionRewardGroup, true)
+      host.titleGo = sectionTitleGo
+      host.rewardGroup = sectionRewardGroup
+      host.templateGo = sectionTemplate
+    end
+    table.insert(sectionHosts, host)
+  end
+  local itemAwardTypeDescMap = CommonDefine.ItemAwardType2TagMap()
+  local vxIndex = 0
+  for _, host in ipairs(sectionHosts) do
+    for _, data in ipairs(host.list) do
+      vxIndex = vxIndex + 1
+      local obj = binder:Instantiate(host.templateGo, host.rewardGroup.transform)
+      obj:SetActive(true)
+      UIUtils.RemoveCloneName(obj)
+      
+      local function OnClick()
+        ItemDataUtils.ShowItemDetailTips(binder, obj, data.uid, data.tid)
+      end
+      
+      local isBonusCard = data.awardType == cd.ItemAwardType.BonusCard
+      local isExpBonus = data.awardType == cd.ItemAwardType.ExpBonus
+      local hasTag = data.awardType and data.awardType ~= cd.ItemAwardType.Normal and not isBonusCard and not isExpBonus
+      local hasAnyTag = data.awardType and data.awardType ~= cd.ItemAwardType.Normal
+      local itemData = {
+        itemTid = data.tid,
+        itemCount = self:GetPrizeNum(data.tid, data.awardType, data.extraOrigin, data.sourceStageTid),
+        clickFunc = OnClick,
+        extraOrigin = data.extraOrigin,
+        extraDesc = isBonusCard and itemTypeTagDesc or hasAnyTag and itemAwardTypeDescMap[data.awardType] or nil,
+        extraDescBgType = (isBonusCard or hasTag) and CommonDefine.CommonIconExtraDescBgType.Blue or isExpBonus and CommonDefine.CommonIconExtraDescBgType.Default or nil
+      }
+      binder:BindComponent(CommonIconItemType2(obj, itemData))
+      local config = DT.Item[data.tid]
+      if config and self.isShowEffect then
+        local quality = config.Quality
+        local vxPrefabAsset = binder:LoadAsset(CommonRes.WupingQualityEffect[quality])
+        if vxPrefabAsset then
+          if not self.vxPrefabsList then
+            self.vxPrefabsList = {}
+          end
+          local vxPrefab = binder:Instantiate(vxPrefabAsset, obj.transform)
+          UIUtils.RemoveCloneName(vxPrefab)
+          self.vxPrefabsList[vxIndex] = vxPrefab
+        end
+      end
+    end
+  end
+end
+
+function DBGMainCopyOutPanel:_CanSplitAwardBySourceStage()
+  local stageType = self.params and self.params.stageType
+  return stageType == StageGroupType.MainCopy or stageType == StageGroupType.MainCopyHard or stageType == StageGroupType.MainCopyCrazy
+end
+
+function DBGMainCopyOutPanel:_GetAwardDifficultyLabel(difficulty)
+  return CopyDataUtils.GetMainCopyDifficultyTitle(difficulty)
+end
+
+function DBGMainCopyOutPanel:_GetAwardSourceDifficulty(sourceStageTid)
+  local stageId = sourceStageTid or self.settleData and self.settleData.stageId
+  if not stageId then
+    return
+  end
+  local stageCfg = DT.Stage[stageId]
+  local groupId = stageCfg and stageCfg.BelongGroup
+  if not groupId then
+    return
+  end
+  return CopyDataUtils.GetMainCopyDifficultyByGroupId(groupId)
+end
+
+function DBGMainCopyOutPanel:_BuildAwardSectionsBySourceStage()
+  local awards = self.allAwardTis or {}
+  if #awards <= 0 then
+    return {}
+  end
+  if not self:_CanSplitAwardBySourceStage() then
+    return {
+      {difficulty = nil, list = awards}
+    }
+  end
+  local sectionMap = {}
+  local order = {}
+  for _, data in ipairs(awards) do
+    local difficulty = self:_GetAwardSourceDifficulty(data.sourceStageTid)
+    local key = difficulty
+    if nil == key then
+      key = -1
+    end
+    if not sectionMap[key] then
+      sectionMap[key] = {
+        difficulty = difficulty,
+        list = {}
+      }
+      table.insert(order, key)
+    end
+    table.insert(sectionMap[key].list, data)
+  end
+  table.sort(order, function(a, b)
+    return b < a
+  end)
+  local sections = {}
+  for _, key in ipairs(order) do
+    table.insert(sections, sectionMap[key])
+  end
+  return sections
+end
+
+function DBGMainCopyOutPanel:_ClearAwardSectionClones()
+  if self._awardSectionClones then
+    for _, go in ipairs(self._awardSectionClones) do
+      if go then
+        CS.UnityEngine.GameObject.Destroy(go)
+      end
+    end
+  end
+  self._awardSectionClones = {}
+end
+
+function DBGMainCopyOutPanel:_ClearRewardGroupItems(rewardGroup, templateGo)
+  if not rewardGroup then
+    return
+  end
+  local tr = rewardGroup.transform
+  for i = tr.childCount - 1, 0, -1 do
+    local child = tr:GetChild(i).gameObject
+    if child ~= templateGo then
+      CS.UnityEngine.GameObject.Destroy(child)
+    end
+  end
+end
+
+function DBGMainCopyOutPanel:_FindWuPinTemplateInRewardGroup(rewardGroup)
+  if not rewardGroup then
+    return
+  end
+  local tr = rewardGroup.transform
+  for i = 0, tr.childCount - 1 do
+    local child = tr:GetChild(i).gameObject
+    if string.find(child.name, "UI_Common_Item_WuPin_Type2", 1, true) then
+      return child
+    end
+  end
+end
+
+function DBGMainCopyOutPanel:GetPrizeNum(tid, awardType, extraOrigin, sourceStageTid)
+  local settleData = DataCenter.copiesData.copiesSettleData
+  local basePrize = settleData.basePrize
+  local settleStageId = settleData.stageId
   local num = 0
   for index = 1, #basePrize do
     local data = basePrize[index]
-    if data.configId == tid and not awardType then
-      num = data.num + num
-    end
-    if data.configId == tid and awardType and data.awardType == awardType and data.extraOrigin == extraOrigin then
-      num = data.num
+    if sourceStageTid ~= data.sourceStageTid then
+    elseif data.configId ~= tid then
+    elseif nil == awardType then
+      num = num + data.num
+    elseif data.awardType == awardType and data.extraOrigin == extraOrigin then
+      num = num + data.num
     end
   end
   return num
@@ -505,6 +663,24 @@ local SpecialItemRewardGroup = {
   CommonDefine.ItemAwardType.BonusCard,
   CommonDefine.ItemAwardType.ExpBonus
 }
+
+function DBGMainCopyOutPanel:_BuildStageRewardTidIndex(stageId)
+  local tid2index = {}
+  local stageCfg = stageId and DT.Stage[stageId]
+  if not stageCfg then
+    return tid2index
+  end
+  for tid, _, index in table.iteraDouble(stageCfg.FirstTimeReward or {}) do
+    tid2index[tid] = index
+  end
+  for tid, _, index in table.iteraDouble(stageCfg.NormalReward or {}) do
+    tid2index[tid] = index
+  end
+  for tid, _, index in table.iteraDouble(stageCfg.PerfectReward or {}) do
+    tid2index[tid] = index
+  end
+  return tid2index
+end
 
 function DBGMainCopyOutPanel:GetShowAwardList()
   local basePrize = DataCenter.copiesData.copiesSettleData.basePrize
@@ -516,29 +692,28 @@ function DBGMainCopyOutPanel:GetShowAwardList()
       break
     end
   end
-  local stageCfg = DT.Stage[DataCenter.copiesData.copiesSettleData.stageId]
-  local tid2index = {}
-  for tid, _, index in table.iteraDouble(stageCfg.FirstTimeReward or {}) do
-    tid2index[tid] = index
-  end
-  for tid, _, index in table.iteraDouble(stageCfg.NormalReward or {}) do
-    tid2index[tid] = index
-  end
-  for tid, _, index in table.iteraDouble(stageCfg.PerfectReward or {}) do
-    tid2index[tid] = index
-  end
+  local settleStageId = DataCenter.copiesData.copiesSettleData.stageId
+  local stageCfg = DT.Stage[settleStageId]
+  local tidIndexByStage = {}
   local list = {}
   for index = 1, #basePrize do
     local data = basePrize[index]
     if not KeeperSkillUtils.IsKeeperSkillItem(data.configId) then
+      local stageIdForIndex = data.sourceStageTid or settleStageId
+      local tid2index = tidIndexByStage[stageIdForIndex]
+      if not tid2index then
+        tid2index = self:_BuildStageRewardTidIndex(stageIdForIndex)
+        tidIndexByStage[stageIdForIndex] = tid2index
+      end
       table.insert(list, {
         tid = data.configId,
         uid = data.uid,
         index = tid2index[data.configId],
         sort = 0,
         awardType = data.awardType,
-        multiNum = isFirstAward and stageCfg.FirstTimeNormalRewardMultiple or nil,
-        extraOrigin = data.extraOrigin
+        multiNum = isFirstAward and stageCfg and stageCfg.FirstTimeNormalRewardMultiple or nil,
+        extraOrigin = data.extraOrigin,
+        sourceStageTid = data.sourceStageTid
       })
     end
   end
@@ -819,6 +994,8 @@ end
 
 function DBGMainCopyOutPanel:OnUnbind()
   Super.OnUnbind(self)
+  self:_ClearAwardSectionClones()
+  self._mainAwardTitle = nil
   if self.uiTweenList then
     for _, uiTween in pairs(self.uiTweenList) do
       if uiTween then

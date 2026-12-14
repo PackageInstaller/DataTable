@@ -56,8 +56,7 @@ function AwakerTrinketDetailItem:BindBaseInfo(binder)
   end)
   binder:BindToText(self.ui.Text_Prop_Add, function()
     local level = self.model:GetLevel(self.uid.value)
-    do return string.format, "+%s" end
-    return string.format, "+%s", level
+    return string.format("+%s", level)
   end)
   binder:BindToImage(self.ui.Image_Base_Prop, function()
     local mainAttr = self.model:GetMainAttr(self.uid.value)
@@ -73,8 +72,7 @@ function AwakerTrinketDetailItem:BindBaseInfo(binder)
   end)
   binder:BindToText(self.ui.Text_Base_Prop_Count, function()
     local mainAttr = self.model:GetMainAttr(self.uid.value)
-    do return AwakerTrinketDataUtils.GetAttrFmtStringByValue, mainAttr.count or 0 end
-    return AwakerTrinketDataUtils.GetAttrFmtStringByValue, mainAttr.count or 0, mainAttr.isPercent
+    return AwakerTrinketDataUtils.GetAttrFmtStringByValue(mainAttr.count or 0, mainAttr.isPercent)
   end)
 end
 
@@ -206,8 +204,7 @@ function AwakerTrinketDetailItem:BindSuitsInfo(binder)
     local trinketInfo = ItemDataUtils.GetTrinketInfoByItemTid(self.tid.value)
     local suitId = trinketInfo and trinketInfo[2] or 0
     local activeNum = self.model:GetSuitActiveEffectNum(suitId)
-    do return self.model.GetSuitDescData, self.model, suitId, activeNum end
-    return self.model.GetSuitDescData, self.model, suitId, activeNum, true
+    return self.model:GetSuitDescData(suitId, activeNum, true)
   end)
 end
 
@@ -219,8 +216,7 @@ function AwakerTrinketDetailItem:OnBind(binder)
   binder:BindCommonLockPrefab(self.ui.UI_Common_Btn_Lock, UI_Common_Btn_LockResource, function(isOn)
     self.model:ReqItemLock(self.uid.value, isOn)
   end, function()
-    do return self.model.GetItemLocked, self.model end
-    return self.model.GetItemLocked, self.model, self.uid.value
+    return self.model:GetItemLocked(self.uid.value)
   end)
   binder:BindToText(self.ui.Text_Equip, function()
     local ownAwaker = self.model:GetOwner(self.uid.value)
@@ -241,8 +237,7 @@ function AwakerTrinketDetailItem:OnBind(binder)
     return name
   end)
   binder:BindToText(self.ui.Text_Story, function()
-    do return self.model.GetTrinketStory, self.model end
-    return self.model.GetTrinketStory, self.model, self.tid.value
+    return self.model:GetTrinketStory(self.tid.value)
   end)
   binder:BindToRaw(function(cb, show, _)
     if nil == show then

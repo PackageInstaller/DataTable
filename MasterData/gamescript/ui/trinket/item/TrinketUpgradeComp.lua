@@ -59,31 +59,26 @@ end
 
 function TrinketUpgradeComp:BindTrinketInfo(binder)
   binder:BindToImage(self.ui.Image_Icon, function()
-    do return self.strengthenModel.GetTrinketIcon end
-    return self.strengthenModel.GetTrinketIcon, self.strengthenModel
+    return self.strengthenModel:GetTrinketIcon()
   end)
   local iconLightComp = UICompTrinketIconMat(self.ui.Image_Icon, {binder = binder})
   binder:BindToRaw(function(_, hasBound, _)
     local partIndex = AwakerTrinketDataUtils.GetTrinketLightPartIndex(self.strengthenModel.trinketTid)
     iconLightComp:EnableLight(true == hasBound, partIndex)
   end, function()
-    do return AwakerTrinketDataUtils.IsTrinketBoundForLight end
-    return AwakerTrinketDataUtils.IsTrinketBoundForLight, self.strengthenModel.trinketUid
+    return AwakerTrinketDataUtils.IsTrinketBoundForLight(self.strengthenModel.trinketUid)
   end)
   self._iconLightComp = iconLightComp
   binder:BindToText(self.ui.Text_Name, function()
-    do return self.strengthenModel.GetTrinketName end
-    return self.strengthenModel.GetTrinketName, self.strengthenModel
+    return self.strengthenModel:GetTrinketName()
   end)
   binder:BindToText(self.ui.Text_Foundation_1, function()
     local level = self.strengthenModel:GetTrinketLevel()
-    do return string.format, "+%s" end
-    return string.format, "+%s", level
+    return string.format("+%s", level)
   end)
   binder:BindToText(self.ui.Text_Hoist_1, function()
     local level = self.strengthenModel:GetTrinketUpgradeLevel()
-    do return string.format, "+%s" end
-    return string.format, "+%s", level
+    return string.format("+%s", level)
   end)
   binder:BindToText(self.ui.Text_CompletRate_Cur, function()
     local completRate = AwakerTrinketDataUtils.GetTrinketCompletionRateByUid(self.strengthenModel.trinketUid)
@@ -104,8 +99,7 @@ function TrinketUpgradeComp:BindMainProp(binder)
     if not tid or 0 == tid then
       return ""
     end
-    do return LT.Text end
-    return LT.Text, DT.ActorAttrType[tid].Text
+    return LT.Text(DT.ActorAttrType[tid].Text)
   end)
   binder:BindToText(self.ui.Text_Foundation_2, function()
     local mainAttr = self.trinketModel:GetMainAttr(self.strengthenModel.trinketUid)
@@ -171,8 +165,7 @@ function TrinketUpgradeComp:BindUpgrade(binder)
     end
     return state
   end, function()
-    do return LT.Text end
-    return LT.Text, "AwakerTrinketStrengthenBtnText"
+    return LT.Text("AwakerTrinketStrengthenBtnText")
   end)
   binder:BindToRaw(function(childBinder, showData, _)
     local maxLevel = self.strengthenModel:GetTrinketMaxLevel()

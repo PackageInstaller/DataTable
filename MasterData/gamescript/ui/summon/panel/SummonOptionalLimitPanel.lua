@@ -71,11 +71,9 @@ function SummonOptionalLimitPanel:_BindEvent()
     self.binder:BindButtonClick(self.ui.UI_Common_Btn_Back1, System.fn(self, self.Close))
   end
   self.binder:BindZ1Button(self:_GetConfirmBtnGO(), System.fn(self, self._OnClickConfirm), function()
-    do return self._GetConfirmBtnType end
-    return self._GetConfirmBtnType, self
+    return self:_GetConfirmBtnType()
   end, function()
-    do return self._GetConfirmBtnText end
-    return self._GetConfirmBtnText, self
+    return self:_GetConfirmBtnText()
   end)
   self.binder:BindEvent(EventMgr.Instance.OnChooseWishAwaker, System.fn(self, self._OnChooseWishAwaker))
   self.binder:BindEvent(EventMgr.Instance.OnChooseCategorySelectAwaker, System.fn(self, self._OnChooseCategorySelectAwaker))
@@ -173,14 +171,11 @@ end
 function SummonOptionalLimitPanel:_GetConfirmBtnText()
   if self.isCategorySelect then
     if self:_IsLastCategoryStep() then
-      do return LT.PanelText end
-      return LT.PanelText, "UI_Summon_Popup_OptionalLimit_Text_C_Confirm"
+      return LT.PanelText("UI_Summon_Popup_OptionalLimit_Text_C_Confirm")
     end
-    do return LT.Text end
-    return LT.Text, "NextStep"
+    return LT.Text("NextStep")
   end
-  do return LT.PanelText end
-  return LT.PanelText, "UI_Summon_Popup_OptionalLimit_Text_C_Confirm"
+  return LT.PanelText("UI_Summon_Popup_OptionalLimit_Text_C_Confirm")
 end
 
 function SummonOptionalLimitPanel:_RefreshConfirmBtn()
@@ -409,16 +404,14 @@ function SummonOptionalLimitPanel:_InitAwakerTableView()
         self:_OnClickAwakerItem(itemTid)
       end,
       selectBgFunc = function()
-        do return self._IsSelected, self end
-        return self._IsSelected, self, itemTid
+        return self:_IsSelected(itemTid)
       end,
       conflictTipsFunc = function()
         if not self.isCategorySelect then
           return nil
         end
         local draftSlotMap = SummonCategorySelectModel.Instance:CopyDraftSlotMap()
-        do return SummonCategorySelectDataUtils.GetConflictTips, self.poolTid, itemTid, draftSlotMap end
-        return SummonCategorySelectDataUtils.GetConflictTips, self.poolTid, itemTid, draftSlotMap, self.slot
+        return SummonCategorySelectDataUtils.GetConflictTips(self.poolTid, itemTid, draftSlotMap, self.slot)
       end
     }
     itemComps[gameObj] = self.binder:BindComponent(SummonChoiceAwakerItem(gameObj, itemData))

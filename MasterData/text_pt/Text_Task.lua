@@ -3,26 +3,26 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Task = readonly({
   Task_100331_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_100331_Name = {Text = "1 Vitória"},
+  Task_100331_Name = {Text = "1 vitória"},
   Task_100332_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_100332_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_100333_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_100333_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_100334_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_100334_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_100523_Desc = {
     Text = "Completar a consciência errante \"Ilustração do Mundo Distorcido\""
@@ -37,1289 +37,1295 @@ local Text_Task = readonly({
     Text = "ampulheta de tempo<size=20><color=#747474>Cada vez que passar 1 turno de batalha, a pontuação de investigação reduz em 20 pontos</color></size>"
   },
   Task_10143_Desc = {
-    Text = "Limpeza em um total de 72 rodadas"
+    Text = "Concluir em 72 turnos"
   },
   Task_10143_Name = {
-    Text = "Limpeza em um total de 72 rodadas"
+    Text = "Concluir em 72 turnos"
   },
   Task_10144_Desc = {
-    Text = "Limpe em até 79 rodadas"
+    Text = "Concluir em 79 turnos"
   },
   Task_10144_Name = {
-    Text = "Limpe em até 79 rodadas"
+    Text = "Concluir em 79 turnos"
   },
   Task_10145_Desc = {
-    Text = "Complete o nível em até 40 passos."
+    Text = "Concluir com menos de 40 movimentos"
   },
   Task_10145_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10146_Desc = {
-    Text = "Tenha não mais que 1 Sintoma ao completar"
+    Text = "≤ 1 sintoma ao concluir"
   },
-  Task_10146_Name = {Text = "Refreshing"},
+  Task_10146_Name = {Text = "Revigorado"},
   Task_10147_Desc = {
-    Text = "Tenha não mais que 1 Sintoma ao completar"
+    Text = "≤ 1 sintoma ao concluir"
   },
-  Task_10147_Name = {Text = "Refreshing"},
+  Task_10147_Name = {Text = "Revigorado"},
   Task_10148_Desc = {
-    Text = "Limpe em até 31 rodadas"
+    Text = "Concluir em 31 turnos"
   },
   Task_10148_Name = {
-    Text = "Limpe em até 31 rodadas"
+    Text = "Concluir em 31 turnos"
   },
   Task_10149_Desc = {
-    Text = "Complete em 40 rodadas"
+    Text = "Concluir em 40 turnos"
   },
   Task_10149_Name = {
-    Text = "Complete em 40 rodadas"
+    Text = "Concluir em 40 turnos"
   },
   Task_10150_Desc = {
-    Text = "Limpe em até 47 rodadas"
+    Text = "Concluir em 47 turnos"
   },
   Task_10150_Name = {
-    Text = "Limpe em até 47 rodadas"
+    Text = "Concluir em 47 turnos"
   },
   Task_10151_Desc = {
-    Text = "Limpe em um total de 58 rodadas"
+    Text = "Concluir em 58 turnos"
   },
   Task_10151_Name = {
-    Text = "Limpe em um total de 58 rodadas"
+    Text = "Concluir em 58 turnos"
   },
   Task_10152_Desc = {
-    Text = "Limpe em até 65 rodadas"
+    Text = "Concluir em 65 turnos"
   },
   Task_10152_Name = {
-    Text = "Limpe em até 65 rodadas"
+    Text = "Concluir em 65 turnos"
   },
   Task_10153_Desc = {
-    Text = "Elimine Monstros de Dissolução"
+    Text = "Elimine o Monstro Corrosivo"
   },
   Task_10153_Name = {Text = "Alvo"},
   Task_10154_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10154_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10155_Desc = {
-    Text = "Limpar o nível em até 18 movimentos."
+    Text = "Complete em até 18 passos"
   },
   Task_10155_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10156_Desc = {
-    Text = "Tenha não mais que 3 Sintomas ao completar"
+    Text = "≤ 3 sintomas ao concluir"
   },
-  Task_10156_Name = {Text = "Refreshing"},
+  Task_10156_Name = {Text = "Revigorado"},
   Task_10157_Desc = {
-    Text = "Tenha pelo menos 100 Sigilos Negros ao completar."
+    Text = "Ter pelo menos 100 sigilos negros ao passar"
   },
   Task_10157_Name = {
-    Text = "Salvar para depois"
+    Text = "Usar na próxima rodada"
   },
   Task_10158_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10158_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10159_Desc = {
-    Text = "Ganhe a Batalha Final em até 8 turnos"
+    Text = "Vença a batalha final em até 8 turnos"
   },
   Task_10159_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10160_Desc = {
-    Text = "Tenha pelo menos 2 Relíquias ao completar"
+    Text = "≥ 2 criações ao concluir"
   },
   Task_10160_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10161_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10161_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10162_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_10162_Name = {
     Text = "Chegada Final"
   },
   Task_10163_Desc = {
-    Text = "Tenha pelo menos 4 Relíquias ao completar"
+    Text = "≥ 4 criações ao concluir"
   },
   Task_10163_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10164_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10164_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10165_Desc = {
-    Text = "Reach Affinity Level 5 with 8 Despertadores"
+    Text = "Alcançar nível 5 de afinidade com 8 ativadores"
   },
   Task_10165_Name = {
-    Text = "Parceiro Perfeito IV"
+    Text = "Parceiro em sintonia IV"
   },
   Task_10166_Desc = {
-    Text = "Reach Affinity Level 3 with 12 Despertadores"
+    Text = "Sincronização com 12 corpos despertadores atingiu o nível 3"
   },
   Task_10166_Name = {
-    Text = "Parceiro Perfeito V"
+    Text = "Parceiro em sintonia V"
   },
   Task_10167_Desc = {
-    Text = "Complete em 45 movimentos"
+    Text = "Concluir com menos de 45 movimentos"
   },
   Task_10167_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10168_Desc = {
-    Text = "Limpe em até 17 rodadas"
+    Text = "Concluir em 17 turnos"
   },
   Task_10168_Name = {
-    Text = "Limpe em até 17 rodadas"
+    Text = "Concluir em 17 turnos"
   },
   Task_10169_Desc = {
-    Text = "Tem 20 Despertadores"
+    Text = "Possui 20 Despertos"
   },
   Task_10169_Name = {
-    Text = "Lutando Lado a Lado II"
+    Text = "Lutar lado a lado II"
   },
   Task_10170_Desc = {
-    Text = "Tem 30 Despertadores"
+    Text = "Possui 30 Despertos"
   },
   Task_10170_Name = {
-    Text = "Lutando Lado a Lado III"
+    Text = "Lutar lado a lado III"
   },
   Task_10171_Desc = {
-    Text = "Realize a Cerimônia de Despertar 300 vezes"
+    Text = "Realizar 300 cerimônias de despertar"
   },
   Task_10171_Name = {
-    Text = "Guardião Genial IV"
+    Text = "Gênio Guardião de Segredos IV"
   },
   Task_10172_Desc = {
-    Text = "Tem 10 Despertadores"
+    Text = "Possui 10 Despertos"
   },
   Task_10172_Name = {
-    Text = "Lutando juntos"
+    Text = "Lutar lado a lado"
   },
   Task_10173_Desc = {
-    Text = "Reach Affinity Level 5 with 4 Despertadores"
+    Text = "Alcançar nível 5 de afinidade com 4 ativadores"
   },
   Task_10173_Name = {
-    Text = "Parceiros Perfeitos II"
+    Text = "Parceiro em sintonia II"
   },
   Task_10174_Desc = {
-    Text = "Recuperar Carteira"
+    Text = "Recupere a carteira"
   },
   Task_10174_Name = {Text = "Alvo"},
   Task_10175_Desc = {
-    Text = "Tem 40 Despertadores"
+    Text = "Possui 40 Despertos"
   },
   Task_10175_Name = {
-    Text = "Combate Cooperativo IV"
+    Text = "Lutar lado a lado IV"
   },
   Task_10176_Desc = {
-    Text = "Alcançar o Nível de Afinidade 3 com 4 Corpos Despertados"
+    Text = "Alcançar nível 3 de afinidade com 4 ativadores"
   },
   Task_10176_Name = {
-    Text = "Parceiros perfeitos"
+    Text = "Parceiro em sintonia"
   },
   Task_10177_Desc = {
-    Text = "Complete 400 corridas das Ruínas de Ponape"
+    Text = "Conclua 400 vezes Ruínas de Ponape"
   },
   Task_10177_Name = {
-    Text = "Bênção de Ponape IV"
+    Text = "Bênção de Bonaparte IV"
   },
   Task_10178_Desc = {
-    Text = "Complete 600 corridas das Ruínas de Bonapé"
+    Text = "Conclua 600 vezes Ruínas de Ponape"
   },
   Task_10178_Name = {
-    Text = "Bênção de Ponape V"
+    Text = "Bênção de Bonaparte V"
   },
   Task_10179_Desc = {
-    Text = "Complete 50 Covas de Vermes"
+    Text = "Conclua 50 vezes Covil dos Vermes"
   },
   Task_10179_Name = {
     Text = "Criador de Vermes"
   },
   Task_10180_Desc = {
-    Text = "Complete 100 corridas na Toca do Vermes"
+    Text = "Conclua 100 vezes Covil dos Vermes"
   },
   Task_10180_Name = {
-    Text = "Domador de Vermes II"
+    Text = "Criador de Vermes II"
   },
   Task_10181_Desc = {
-    Text = "Complete 200 corridas da Cova do Vermes"
+    Text = "Conclua 200 vezes Covil dos Vermes"
   },
   Task_10181_Name = {
-    Text = "Domador de Vermes III"
+    Text = "Criador de Vermes III"
   },
   Task_10182_Desc = {
-    Text = "Complete 400 corridas da Cova do Vermes"
+    Text = "Conclua 400 vezes Covil dos Vermes"
   },
   Task_10182_Name = {
-    Text = "Guardião dos Vermes IV"
+    Text = "Criador de Vermes IV"
   },
   Task_10183_Desc = {
-    Text = "Complete 600 corridas da Cova do Vermes"
+    Text = "Conclua 600 vezes Covil dos Vermes"
   },
   Task_10183_Name = {
     Text = "Criador de Vermes V"
   },
   Task_10184_Desc = {
-    Text = "Complete a Existência Transcendente uma vez"
+    Text = "Concluir 1 vez Existência Transcendental"
   },
   Task_10184_Name = {
-    Text = "Nascimento Oculto"
+    Text = "Sobre o Nascimento Secreto"
   },
   Task_10185_Desc = {
-    Text = "Complete 10 Existências Transcendentes"
+    Text = "Concluir 10 vezes Existência Transcendental"
   },
   Task_10185_Name = {
-    Text = "O Nascimento do Segredo II"
+    Text = "Sobre o Nascimento Secreto II"
   },
   Task_10186_Desc = {
-    Text = "Complete 25 corridas de Existência Transcendente"
+    Text = "Concluir 25 vezes Existência Transcendental"
   },
   Task_10186_Name = {
-    Text = "O Nascimento do Segredo III"
+    Text = "Sobre o Nascimento Secreto III"
   },
   Task_10187_Desc = {
-    Text = "Complete Investigação Evento Capítulo 3 \"Cuidado com os Cães\""
+    Text = "Complete o capítulo 3 do evento de investigação \"Cuidado com os cães\""
   },
   Task_10187_Name = {
-    Text = "Broto nascido das estrelas"
+    Text = "Broto nascido nas estrelas"
   },
   Task_10188_Desc = {
-    Text = "Complete o desafio em até 6 batalhas."
+    Text = "Passe por no máximo 6 batalhas"
   },
   Task_10188_Name = {
-    Text = "Golpe preciso"
+    Text = "Rompimento preciso"
   },
   Task_10189_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10189_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10190_Desc = {
-    Text = "Tenha não mais que 1 Sintoma ao completar"
+    Text = "≤ 1 sintoma ao concluir"
   },
-  Task_10190_Name = {Text = "Refreshing"},
+  Task_10190_Name = {Text = "Revigorado"},
   Task_10191_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10191_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10192_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10192_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10193_Desc = {
-    Text = "Encontre Jenki"
+    Text = "Encontre Jenkins"
   },
   Task_10193_Name = {Text = "Alvo"},
   Task_10194_Desc = {
-    Text = "Limpeza de Temperagem do Elixir Dificuldade I"
+    Text = "Concluir \"Refinamento de Poção\" na dificuldade I"
   },
   Task_10194_Name = {Text = "Missão 3"},
   Task_10195_Desc = {
-    Text = "Complete 2 tarefas de atribuição"
+    Text = "Completar 2 vezes a tarefa de envio"
   },
   Task_10195_Name = {Text = "Missão 2"},
   Task_10196_Desc = {
-    Text = "Despertar 40 vezes cumulativamente"
+    Text = "Despertar acumulado 40 vezes"
   },
-  Task_10196_Name = {Text = "Tarefa 1"},
+  Task_10196_Name = {Text = "Missão 1"},
   Task_10197_Desc = {
-    Text = "Atualize a Ressonância do Capítulo 1 5 vezes"
+    Text = "Ressoar 5 vezes no Capítulo 1"
   },
   Task_10197_Name = {Text = "Missão 5"},
   Task_10198_Desc = {
-    Text = "4 Despertadores alcançam o Nível 10"
+    Text = "4 despertadores no nível 10"
   },
   Task_10198_Name = {Text = "Missão 4"},
   Task_10199_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10199_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10200_Desc = {
-    Text = "Tenha não mais que 1 Sintoma ao completar"
+    Text = "≤ 1 sintoma ao concluir"
   },
-  Task_10200_Name = {Text = "Refreshing"},
+  Task_10200_Name = {Text = "Revigorado"},
   Task_10201_Desc = {
-    Text = "Escapar da sala de poder"
+    Text = "Fugir da sala de energia"
   },
   Task_10201_Name = {Text = "Alvo"},
   Task_10202_Desc = {
-    Text = "Tenha pelo menos 8 Cartões de Oração ao completar"
+    Text = "Ter pelo menos 8 cartões de oração ao passar"
   },
   Task_10202_Name = {
-    Text = "Poder de oração"
+    Text = "Poder da oração"
   },
   Task_10203_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10203_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10204_Desc = {
-    Text = "Prossiga para o local da investigação"
+    Text = "Ir para o Local de Investigação"
   },
   Task_10204_Name = {Text = "Alvo"},
   Task_10205_Desc = {
-    Text = "Ganhe a Batalha Final em até 8 turnos"
+    Text = "Vença a batalha final em até 8 turnos"
   },
   Task_10205_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10206_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10206_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10207_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10207_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10208_Desc = {
-    Text = "Complete o nível em até 35 passos"
+    Text = "Concluir com menos de 35 movimentos"
   },
   Task_10208_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10209_Desc = {
-    Text = "Tenha pelo menos 4 Relíquias ao completar"
+    Text = "≥ 4 criações ao concluir"
   },
   Task_10209_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10210_Desc = {
-    Text = "Exausto 180 Menofim"
+    Text = "Gaste 180 menofim"
   },
   Task_10210_Name = {
     Text = "Consumir Energia"
   },
   Task_10211_Desc = {
-    Text = "Livre-se das crianças que bloqueiam o caminho"
+    Text = "Livrar-se das crianças no caminho"
   },
   Task_10211_Name = {Text = "Alvo"},
   Task_10212_Desc = {
-    Text = "Complete todas as tarefas dentro da fase para reivindicar recompensas"
+    Text = "Concluir todas as missões da fase para receber a recompensa"
   },
-  Task_10212_Name = {Text = "Fase Um"},
+  Task_10212_Name = {
+    Text = "Primeira Fase"
+  },
   Task_10213_Desc = {
-    Text = "Rastrear Narciso através das dimensões"
+    Text = "Rastrear Dafdell através das dimensões"
   },
   Task_10213_Name = {Text = "Alvo"},
   Task_10215_Desc = {
-    Text = "Ganhe a batalha final em até 6 turnos"
+    Text = "Vença a batalha final em 6 turnos"
   },
   Task_10215_Name = {
-    Text = "Ganhe a batalha final em até 6 turnos"
+    Text = "Vença a batalha final em 6 turnos"
   },
   Task_10216_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10216_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10217_Desc = {
-    Text = "Ganhe a batalha final em até 15 turnos com Estresse abaixo de 500."
+    Text = "Vença em 15 rodadas na batalha final com pressão inferior a 500"
   },
   Task_10217_Name = {
-    Text = "Ganhe a batalha final em até 15 turnos com estresse abaixo de 500."
+    Text = "Vença em 15 rodadas na batalha final com pressão abaixo de 500"
   },
   Task_10218_Desc = {
-    Text = "Tem 4 Despertadores Caro de Nível 20"
+    Text = "Possui 4 Despertos de nível 20 da Carne"
   },
   Task_10218_Name = {
-    Text = "Mestre de Caro II"
+    Text = "Senhor da Carne II"
   },
   Task_10219_Desc = {
     Text = "Siga Murphy"
   },
   Task_10219_Name = {Text = "Alvo"},
   Task_10220_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10220_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10221_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10221_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10222_Desc = {
-    Text = "Jogue um total de 50 cartas"
+    Text = "Jogar 50 cartas acumuladas"
   },
   Task_10223_Desc = {
-    Text = "Procure pistas para o Caçador de Crânios"
+    Text = "Procurar pistas do Caçador de Crânios"
   },
   Task_10223_Name = {Text = "Alvo"},
   Task_10224_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10224_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10226_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10226_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10228_Desc = {
-    Text = "Procurando pelo Capitão"
+    Text = "Procurar o capitão"
   },
   Task_10228_Name = {Text = "Alvo"},
   Task_10229_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10229_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10230_Desc = {
-    Text = "Persiga o \"Cão Infernal\""
+    Text = "Aperte o \"cão infernal\""
   },
   Task_10230_Name = {Text = "Alvo"},
   Task_10231_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10231_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10232_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10232_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10233_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10233_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10234_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10234_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10235_Desc = {
-    Text = "Investigação de 60 Imagens após o Abismo"
+    Text = "Investigue 60 vezes a Imagem Residual do Abismo"
   },
   Task_10235_Name = {
-    Text = "Ruínas de Aequor III"
+    Text = "Ruínas do Mar Profundo III"
   },
   Task_10236_Desc = {
-    Text = "Investigação de 30 Imagens após o Abismo"
+    Text = "Investigue 30 vezes a Imagem Residual do Abismo"
   },
   Task_10236_Name = {
-    Text = "Ruínas de Aequor II"
+    Text = "Ruínas do Mar Profundo II"
   },
   Task_10237_Desc = {
-    Text = "Investigação de 120 Imagens Esmaecidas"
+    Text = "Investigue 120 vezes a Imagem Residual Turva"
   },
   Task_10237_Name = {
     Text = "Ruínas do Caos IV"
   },
   Task_10238_Desc = {
-    Text = "Investigação de Imagens Esmaecidas 60 vezes"
+    Text = "Investigue 60 vezes a Imagem Residual Turva"
   },
   Task_10238_Name = {
     Text = "Ruínas do Caos III"
   },
   Task_10239_Desc = {
-    Text = "Investigação de 15 Imagens após o Abismo"
+    Text = "Investigue 15 vezes a Imagem Residual do Abismo"
   },
   Task_10239_Name = {
-    Text = "Ruínas de aequor"
+    Text = "Ruínas do Mar Profundo"
   },
   Task_10240_Desc = {
-    Text = "Investigação de 240 Imagens Esmaecidas"
+    Text = "Investigue 240 vezes a Imagem Residual Turva"
   },
   Task_10240_Name = {
-    Text = "Ruínas Caóticas V"
+    Text = "Ruínas do Caos V"
   },
   Task_10241_Desc = {
-    Text = "Complete 600 Extrações de Elixir"
+    Text = "Conclua 600 vezes Refinamento de Reagentes"
   },
   Task_10241_Name = {
-    Text = "Mestre Modulator V"
+    Text = "Mestre de Modulação V"
   },
   Task_10242_Desc = {
-    Text = "Complete 400 Refinamentos de Poção"
+    Text = "Conclua 400 vezes Refinamento de Reagentes"
   },
   Task_10242_Name = {
-    Text = "Mestre Modulator IV"
+    Text = "Mestre de Modulação IV"
   },
   Task_10243_Desc = {
-    Text = "Investigação de 30 Imagens Esmaecidas"
+    Text = "Investigue 30 vezes a Imagem Residual Turva"
   },
   Task_10243_Name = {
     Text = "Ruínas do Caos II"
   },
   Task_10244_Desc = {
-    Text = "Investigação de 15 Imagens Esmaecidas"
+    Text = "Investigue 15 vezes a Imagem Residual Turva"
   },
   Task_10244_Name = {
     Text = "Ruínas do Caos"
   },
   Task_10245_Desc = {
-    Text = "Proteger Jenkin"
+    Text = "Proteger Jenkins"
   },
   Task_10245_Name = {Text = "Alvo"},
   Task_10246_Desc = {
-    Text = "Louco Impedindo Mutações"
+    Text = "Louco que Bloqueia Mutação"
   },
   Task_10246_Name = {Text = "Alvo"},
   Task_10247_Desc = {
-    Text = "Complete todas as tarefas dentro da fase para reivindicar recompensas"
+    Text = "Concluir todas as missões da fase para receber a recompensa"
   },
   Task_10247_Name = {
-    Text = "Etapa Três"
+    Text = "Terceira Fase"
   },
   Task_10248_Desc = {
-    Text = "Encontre uma ferramenta para abrir a alçapão"
+    Text = "Encontre uma ferramenta para abrir a escotilha"
   },
   Task_10248_Name = {Text = "Alvo"},
   Task_10249_Desc = {
-    Text = "Escapar do perigo"
+    Text = "Fugir do perigo"
   },
   Task_10249_Name = {Text = "Alvo"},
   Task_10250_Desc = {
-    Text = "Complete pelo menos 2 nós de evento diferentes até o final do nível."
+    Text = "No final da fase, passe por pelo menos 2 tipos de eventos"
   },
   Task_10250_Name = {
-    Text = "Gatilho de nó"
+    Text = "Tipo de gatilho de nó"
   },
   Task_10251_Desc = {
-    Text = "Complete o nível sem usar o acampamento para restaurar HP."
+    Text = "Concluir sem usar acampamento para recuperar vida"
   },
   Task_10251_Name = {
-    Text = "Trilhas Especiais"
+    Text = "Desafio Especial"
   },
   Task_10252_Desc = {
-    Text = "Mantenha pelo menos 50% de HP ao completar a Batalha Final."
+    Text = "Termine a batalha final com pelo menos 50% de vida restante"
   },
   Task_10252_Name = {
-    Text = "HP da batalha final"
+    Text = "Requisitos de vida na batalha final"
   },
   Task_10253_Desc = {
-    Text = "Limpe o jogo com pelo menos 2 Cartões de Sintoma"
+    Text = "Mínimo de 2 cartas de sintoma para completar"
   },
   Task_10253_Name = {
-    Text = "Construção de baralho"
+    Text = "Planejamento de deck"
   },
   Task_10254_Desc = {
-    Text = "Complete com um máximo de 2 cartas de sintoma"
+    Text = "Máximo de 2 cartas de sintoma para completar"
   },
   Task_10254_Name = {
-    Text = "Construção de baralho"
+    Text = "Planejamento de deck"
   },
   Task_10255_Desc = {
-    Text = "Limpe com pelo menos 30 passos"
+    Text = "Complete com pelo menos 30 passos"
   },
   Task_10255_Name = {
     Text = "Planejamento de rotas"
   },
   Task_10256_Desc = {
-    Text = "Complete em <25 passos>"
+    Text = "Complete com no máximo 25 passos"
   },
   Task_10256_Name = {
     Text = "Planejamento de rotas"
   },
   Task_10258_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10258_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10259_Desc = {
-    Text = "Número de vezes que o estado foi removido por comando (por exemplo, dispelou com sucesso o efeito de Fraqueza duas vezes)"
+    Text = "Número de vezes que o estado foi removido por instrução (exemplo: fraqueza dissipada com sucesso duas vezes)"
   },
   Task_10259_Name = {
-    Text = "Efeito de batalha"
+    Text = "Efeitos de batalha"
   },
   Task_10260_Desc = {
-    Text = "Número de vezes que um estado foi adicionado (por exemplo, adicionou com sucesso um efeito de Fraqueza uma vez)"
+    Text = "Número de vezes que o estado foi adicionado por instrução (exemplo: fraqueza adicionada com sucesso uma vez)"
   },
   Task_10260_Name = {
-    Text = "Efeito de batalha"
+    Text = "Efeitos de batalha"
   },
   Task_10265_Desc = {
-    Text = "Derrote o Caçador de Crânios"
+    Text = "Repele o Caçador de Crânios"
   },
   Task_10265_Name = {Text = "Alvo"},
   Task_10266_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10266_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10267_Desc = {
-    Text = "Complete o estágio em até 3 batalhas."
+    Text = "Passe por no máximo 3 batalhas"
   },
   Task_10267_Name = {
-    Text = "Golpe preciso"
+    Text = "Rompimento preciso"
   },
   Task_10268_Desc = {
-    Text = "Tenha pelo menos 50 Sigilos Negros ao completar"
+    Text = "Ter pelo menos 50 sigilos negros ao passar"
   },
   Task_10268_Name = {
-    Text = "Salvar para depois"
+    Text = "Usar na próxima rodada"
   },
   Task_10269_Desc = {
-    Text = "Tenha não mais que 1 Sintoma ao completar"
+    Text = "≤ 1 sintoma ao concluir"
   },
-  Task_10269_Name = {Text = "Refreshing"},
+  Task_10269_Name = {Text = "Revigorado"},
   Task_10270_Desc = {
-    Text = "Tenha pelo menos 8 Cartões de Oração ao completar"
+    Text = "Ter pelo menos 8 cartões de oração ao passar"
   },
   Task_10270_Name = {
-    Text = "Poder de oração"
+    Text = "Poder da oração"
   },
   Task_10271_Desc = {
-    Text = "Complete o nível em até 28 movimentos"
+    Text = "Complete em até 28 passos"
   },
   Task_10271_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10272_Desc = {
-    Text = "Limpar o jogo com um total de 4 ou menos Exaltações em todas as Batalhas."
+    Text = "O total de batalhas resultou em 4 ou menos vezes de exaltação"
   },
   Task_10272_Name = {
     Text = "Calma e Elegância"
   },
   Task_10273_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_10273_Name = {
     Text = "Chegada Final"
   },
   Task_10274_Desc = {
-    Text = "Tenha pelo menos 4 Relíquias ao completar"
+    Text = "≥ 4 criações ao concluir"
   },
   Task_10274_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10275_Desc = {
-    Text = "Limpe em até 73 rodadas"
+    Text = "Concluir em 73 turnos"
   },
   Task_10275_Name = {
-    Text = "Limpe em até 73 rodadas"
+    Text = "Concluir em 73 turnos"
   },
   Task_10276_Desc = {
-    Text = "Entre na Cabine do Navio"
+    Text = "Entrar no Porão"
   },
   Task_10276_Name = {Text = "Alvo"},
   Task_10277_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10277_Desc = {
-    Text = "Ficar sentado na biblioteca não trará mais Despertadores.\nSaia, mova suas pernas e busque aquela chance em dez mil na natureza."
+    Text = "Sentar na biblioteca não te dará mais despertadores.\nParta, mova suas pernas e busque a chance de um em um milhão na natureza"
   },
   Task_10277_Name = {
-    Text = "Missão: traço de mithril"
+    Text = "Missão de Investigação: Rastro de Mithril"
   },
   Task_10278_Desc = {
-    Text = "Tenha não mais que 1 Sintoma ao completar"
+    Text = "≤ 1 sintoma ao concluir"
   },
-  Task_10278_Name = {Text = "Refreshing"},
+  Task_10278_Name = {Text = "Revigorado"},
   Task_10279_Desc = {
-    Text = "Complete em 45 movimentos"
+    Text = "Concluir com menos de 45 movimentos"
   },
   Task_10279_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10280_Desc = {
-    Text = "Complete o nível em até 30 passos"
+    Text = "Complete em até 30 passos"
   },
   Task_10280_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10281_Desc = {
-    Text = "Edificar um Despertador do Reino Ultra para o Nível 2"
+    Text = "Edifique um despertador do reino ultra para o estágio 2"
   },
   Task_10281_Name = {
-    Text = "Ultra Maestria II"
+    Text = "Domínio Superdimensional II"
   },
   Task_10282_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10282_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10283_Desc = {
-    Text = "Complete todas as tarefas dentro da fase para reivindicar recompensas"
+    Text = "Concluir todas as missões da fase para receber a recompensa"
   },
   Task_10283_Name = {
-    Text = "Etapa Cinco"
+    Text = "Quinta fase"
   },
   Task_10284_Desc = {
-    Text = "Ganhe a batalha final em até 17 turnos"
+    Text = "Vença a batalha final em 17 turnos"
   },
   Task_10284_Name = {
-    Text = "Ganhe a batalha final em até 17 turnos"
+    Text = "Vença a batalha final em 17 turnos"
   },
   Task_10285_Desc = {
     Text = "Gaste 10000000 rosa dourada"
   },
-  Task_10285_Name = {Text = "Gastador V"},
+  Task_10285_Name = {
+    Text = "Esbanjar dinheiro V"
+  },
   Task_10287_Desc = {
     Text = "Gaste 5000000 rosa dourada"
   },
   Task_10287_Name = {
-    Text = "Gastador IV"
+    Text = "Esbanjar dinheiro IV"
   },
   Task_10288_Desc = {
-    Text = "Ganhe a batalha final em até 15 turnos"
+    Text = "Vença a batalha final em 15 turnos"
   },
   Task_10288_Name = {
-    Text = "Ganhe a batalha final em até 15 turnos"
+    Text = "Vença a batalha final em 15 turnos"
   },
   Task_10289_Desc = {
-    Text = "Complete o estágio em até 5 batalhas."
+    Text = "Passe por no máximo 5 batalhas"
   },
   Task_10289_Name = {
-    Text = "Golpe preciso"
+    Text = "Rompimento preciso"
   },
   Task_10290_Desc = {
-    Text = "Buscar o Som no Canto"
+    Text = "Procurar vozes nos cantos"
   },
   Task_10290_Name = {Text = "Alvo"},
   Task_10292_Desc = {
-    Text = "Login Cumulativo por 90 dias"
+    Text = "Login acumulado 90 dias"
   },
   Task_10292_Name = {
     Text = "Persistência"
   },
   Task_10293_Desc = {
-    Text = "Conectado por um total de 60 dias"
+    Text = "Login acumulado 60 dias"
   },
-  Task_10293_Name = {Text = "De além"},
+  Task_10293_Name = {
+    Text = "Vindo do outro lado"
+  },
   Task_10294_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10294_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10295_Desc = {
-    Text = "Escapar do entrelaçamento da mulher misteriosa"
+    Text = "Livrar-se da mulher misteriosa"
   },
   Task_10295_Name = {Text = "Alvo"},
   Task_10297_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10297_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10298_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10298_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10301_Desc = {
-    Text = "Elimine o Cão Infernal"
+    Text = "Elimine o cão infernal"
   },
   Task_10301_Name = {Text = "Alvo"},
   Task_10302_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10302_Desc = {
-    Text = "Caos é a lei da natureza; a ordem é uma ilusão humana."
+    Text = "Caos é a lei natural, ordem é uma ilusão humana"
   },
   Task_10302_Name = {
-    Text = "Pesquisa: hino pálido"
+    Text = "Tarefa de pesquisa: Poema branco"
   },
   Task_10302_UnlockCondDesc = {
     Text = "Guardião desbloqueado no nível 25"
   },
   Task_10303_Desc = {
-    Text = "Guardião alcança o nível 35"
+    Text = "Guardião atingiu o nível 35"
   },
   Task_10303_Name = {
-    Text = "Prova do Guardião IV"
+    Text = "Treinamento do Guardião IV"
   },
   Task_10305_Desc = {
-    Text = "Alcançar o Nível de Afinidade 3 com 8 Seres Despertados"
+    Text = "Alcançar nível 3 de afinidade com 8 ativadores"
   },
   Task_10305_Name = {
-    Text = "Parceiros Perfeitos III"
+    Text = "Parceiro em sintonia III"
   },
   Task_10307_Desc = {
-    Text = "Limpe Fissura I do Domínio do Caos"
+    Text = "Passar por \"Domínio do Caos\" intervalo I"
   },
   Task_10307_Name = {Text = "Missão 5"},
   Task_10308_Desc = {
-    Text = "Complete qualquer Prova de Imagem Residual uma vez"
+    Text = "Concluir qualquer teste de eco uma vez"
   },
   Task_10308_Name = {Text = "Missão 4"},
   Task_10309_Desc = {
-    Text = "Busca por Bilhete de Limpeza Dourado Dificuldade I"
+    Text = "Concluir Dificuldade de Investigação de Cupom de Ouro I"
   },
   Task_10309_Name = {Text = "Missão 3"},
   Task_10310_Desc = {
-    Text = "Leve 4 Despertadores para o Nível 20"
+    Text = "Eleve quatro despertos ao nível 20"
   },
   Task_10310_Name = {Text = "Missão 2"},
   Task_10311_Desc = {
-    Text = "Complete \"Phantasmal Dive\" uma vez"
+    Text = "Concluir uma vez o mergulho fantasmal"
   },
-  Task_10311_Name = {Text = "Tarefa 1"},
+  Task_10311_Name = {Text = "Missão 1"},
   Task_10313_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10313_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10314_Desc = {
-    Text = "Complete o nível em até 30 passos"
+    Text = "Complete em até 30 passos"
   },
   Task_10314_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10315_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_10315_Name = {
     Text = "Chegada Final"
   },
   Task_10316_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10316_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10317_Desc = {
-    Text = "Tenha não mais que 3 Sintomas ao completar"
+    Text = "≤ 3 sintomas ao concluir"
   },
-  Task_10317_Name = {Text = "Refreshing"},
+  Task_10317_Name = {Text = "Revigorado"},
   Task_10318_Desc = {
-    Text = "Tenha pelo menos 3 Relíquias ao completar"
+    Text = "≥ 3 criações ao concluir"
   },
   Task_10318_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10319_Desc = {
-    Text = "Ganhe a Batalha Final em até 8 turnos"
+    Text = "Vença a batalha final em até 8 turnos"
   },
   Task_10319_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10320_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10320_Desc = {
-    Text = "Nem tudo que brilha é ouro, mas certamente é valioso. \nA lenda diz que o Mythag foi fundado por um grupo isolado de alquimistas cujas ambições iam muito além da mera transmutação."
+    Text = "Coisas brilhantes não são necessariamente ouro, mas devem ser caras.\nDizem que mythag foi fundado por um grupo de alquimistas isolados, cujas ambições vão muito além de transformar pedra em ouro"
   },
   Task_10320_Name = {
-    Text = "Pesquisa: códice de fórmulas"
+    Text = "Tarefa de pesquisa: Notas de alquimia"
   },
   Task_10321_Desc = {
-    Text = "Complete o nível em até 33 passos"
+    Text = "Concluir com menos de 33 movimentos"
   },
   Task_10321_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10322_Desc = {
-    Text = "Tenha pelo menos 5 Relíquias ao completar"
+    Text = "≥ 5 criações ao concluir"
   },
   Task_10322_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10323_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10323_Desc = {
-    Text = "Falando estritamente, os Despertadores também são uma forma de Tecnologia de Chip de Prata.\nVocê deve se esforçar ao máximo para garantir que eles não fiquem para trás."
+    Text = "Em sentido estrito, despertadores também são uma forma de tecnologia de chip de prata.\nVocê deve se esforçar ao máximo para que eles não fiquem para trás"
   },
   Task_10323_Name = {
-    Text = "Pesquisa: receita de poção"
+    Text = "Tarefa de pesquisa: Preparação de fórmulas"
   },
   Task_10324_Desc = {
-    Text = "Derrote o monstro deformado no Escritório do Reitor"
+    Text = "Repele o monstro deformado na sala do diretor"
   },
   Task_10324_Name = {Text = "Alvo"},
   Task_10325_Desc = {
-    Text = "Tenha pelo menos 2 Relíquias ao completar"
+    Text = "≥ 2 criações ao concluir"
   },
   Task_10325_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10326_Desc = {
-    Text = "Tenha pelo menos 5 Cartões de Oração ao completar"
+    Text = "Ter pelo menos 5 cartões de oração ao passar"
   },
   Task_10326_Name = {
-    Text = "Poder de oração"
+    Text = "Poder da oração"
   },
   Task_10327_Desc = {
-    Text = "Tenha não mais que 2 Sintomas ao completar"
+    Text = "≤ 2 sintomas ao concluir"
   },
-  Task_10327_Name = {Text = "Refreshing"},
+  Task_10327_Name = {Text = "Revigorado"},
   Task_10328_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10328_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10329_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10329_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10330_Desc = {
-    Text = "Complete o nível em até 30 passos"
+    Text = "Complete em até 30 passos"
   },
   Task_10330_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10331_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10331_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10332_Desc = {
-    Text = "Ganhe a batalha final em até 12 turnos"
+    Text = "Vença a batalha final em 12 turnos"
   },
   Task_10332_Name = {
-    Text = "Ganhe a batalha final em até 12 turnos"
+    Text = "Vença a batalha final em 12 turnos"
   },
   Task_10333_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10333_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10334_Desc = {
-    Text = "Melhore Habilidades dos Despertar 3 vezes"
+    Text = "Aumenta a habilidade do despertador em 3 vezes"
   },
   Task_10334_Name = {
-    Text = "Entusiasta da Arena (Inativo)"
+    Text = "Entusiasta da arena (não ativado)"
   },
   Task_10335_Desc = {
-    Text = "Complete o Reino Sem Luz VIII (Inacabado)"
+    Text = "Concluir o reino sombrio VIII (incompleto)"
   },
   Task_10336_Desc = {
-    Text = "Revele os Segredos do Asilo"
+    Text = "Explorar os segredos do Asilo"
   },
   Task_10336_Name = {Text = "Alvo"},
   Task_10337_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10337_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10338_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10338_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10339_Desc = {
-    Text = "Ganhe a batalha final em até 7 turnos"
+    Text = "Vença a batalha final em 7 turnos"
   },
   Task_10339_Name = {
-    Text = "Ganhe a batalha final em até 7 turnos"
+    Text = "Vença a batalha final em 7 turnos"
   },
   Task_10340_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10340_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10341_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10341_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10342_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10342_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10343_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10343_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10344_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10344_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10345_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10345_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10346_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10346_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10347_Desc = {
-    Text = "Edificar um Despertador do Reino Ultra para o Nível 3"
+    Text = "Edifique um despertador do reino ultra para o estágio 3"
   },
   Task_10347_Name = {
-    Text = "Ultra Maestria III"
+    Text = "Domínio Superdimensional III"
   },
   Task_10348_Desc = {
-    Text = "Edificar um Despertador do Reino Caro para o Nível 3"
+    Text = "Edifique um despertador do reino da carne para o estágio 3"
   },
   Task_10348_Name = {
-    Text = "Caro Maestria III"
+    Text = "Maestria da Carne III"
   },
   Task_10349_Desc = {
-    Text = "Edificar um Despertador do Reino do Mar Profundo para o Nível 3"
+    Text = "Edifique um despertador do reino do mar profundo para o estágio 3"
   },
   Task_10349_Name = {
-    Text = "Aequor Maestria III"
+    Text = "Domínio do Mar Profundo III"
   },
   Task_10350_Desc = {
-    Text = "Edificar 1 Despertador do Reino do Caos para o Nível 3"
+    Text = "Edifique um despertador do reino do caos para o estágio 3"
   },
   Task_10350_Name = {
     Text = "Domínio do Caos III"
   },
   Task_10351_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10351_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10352_Desc = {
-    Text = "Possua 4 Despertadores Caro de Nível 40"
+    Text = "Possui 4 Despertos de nível 40 da Carne"
   },
   Task_10352_Name = {
-    Text = "Mestre de Caro IV"
+    Text = "Senhor da Carne IV"
   },
   Task_10353_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10353_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10354_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10354_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10355_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10355_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10356_Desc = {
-    Text = "Alcance Aigis"
+    Text = "Alcance a Aigis"
   },
   Task_10356_Name = {Text = "Alvo"},
   Task_10357_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10357_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10358_Desc = {
-    Text = "Ganhe a batalha final em até 3 turnos"
+    Text = "Vença a batalha final em 3 turnos"
   },
   Task_10358_Name = {
-    Text = "Ganhe a batalha final em até 3 turnos"
+    Text = "Vença a batalha final em 3 turnos"
   },
   Task_10359_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10359_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10360_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10360_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10361_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10361_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10362_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10362_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10363_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10363_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10364_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10364_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10365_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10365_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10366_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10366_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10367_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10367_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10368_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10368_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10369_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10369_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10370_Desc = {
-    Text = "Encontre 10 pontos de extração no Capítulo 2 da história principal \"@1@2\""
+    Text = "Encontre 10 pontos de precipitação no Capítulo 2 da história principal \"@1@2\""
   },
   Task_10370_Desc2 = {
-    Text = "Encontre 10 pontos de extração no Capítulo 2 da história principal \"Em Nome da Escultura de Cera\""
+    Text = "Encontre 10 pontos de precipitação no Capítulo 2 da história principal \"Em Nome da Cera\""
   },
   Task_10370_Name2 = {
-    Text = "Sombras Sussurrantes II"
+    Text = "Sussurros ocultos II"
   },
   Task_10371_Desc = {
-    Text = "Encontre 9 pontos de extração no Capítulo 3 da história principal \"@1@2\""
+    Text = "Encontre 9 pontos de precipitação no Capítulo 3 da história principal \"@1@2\""
   },
   Task_10371_Desc2 = {
-    Text = "Encontre 9 pontos de extração na história principal Capítulo 3 \"Cuidado com os Cães\""
+    Text = "Encontre 9 pontos de análise do Capítulo 3 da linha principal \"Cuidado com os cães\""
   },
   Task_10371_Name2 = {
-    Text = "Sussurros do Oculto III"
+    Text = "Sussurros ocultos III"
   },
   Task_10372_Desc = {
-    Text = "Complete 336 tarefas de atribuição"
+    Text = "Completar 336 vezes a tarefa de envio"
   },
   Task_10372_Name = {
-    Text = "Operação Especial V"
+    Text = "Missão Especial V"
   },
   Task_10373_Desc = {
-    Text = "Encontre 8 pontos de extração na história principal Capítulo 1 \"Segredo do Leste\""
+    Text = "Encontre 8 pontos de análise do Capítulo 1 da linha principal \"Segredo Oriental\""
   },
   Task_10373_Name = {
-    Text = "Sussurro oculto"
+    Text = "Sussurros ocultos"
   },
   Task_10374_Desc = {
-    Text = "Complete 84 tarefas de atribuição"
+    Text = "Completar 84 tarefas de envio"
   },
   Task_10374_Name = {
-    Text = "Operação Especial III"
+    Text = "Missão Especial III"
   },
   Task_10375_Desc = {
-    Text = "Complete 168 Tarefas"
+    Text = "Completar 168 vezes a tarefa de envio"
   },
   Task_10375_Name = {
-    Text = "Operação Especial IV"
+    Text = "Missão Especial IV"
   },
   Task_10376_Desc = {
-    Text = "Complete 12 Tarefas"
+    Text = "Completar 12 vezes a tarefa de envio"
   },
   Task_10376_Name = {
-    Text = "Operação especial"
+    Text = "Missão Especial"
   },
   Task_10377_Desc = {
-    Text = "Complete 36 Tarefas"
+    Text = "Completar 36 vezes a tarefa de envio"
   },
   Task_10377_Name = {
-    Text = "Operação Especial II"
+    Text = "Missão Especial II"
   },
   Task_10378_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10378_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10379_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10379_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10380_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10380_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10381_Desc = {
-    Text = "Encontre 12 pontos de extração no Capítulo 4 da história principal \"@1@2\""
+    Text = "Encontre 12 pontos de precipitação no Capítulo 4 da história principal \"@1@2\""
   },
   Task_10381_Desc2 = {
-    Text = "Encontre 12 pontos de extração no Capítulo 4 \"Em Silêncio\" da história principal."
+    Text = "Encontre 12 pontos de precipitação no Capítulo 4 da história principal \"No Silêncio\""
   },
   Task_10381_Name2 = {
-    Text = "Sussurros do Oculto IV"
+    Text = "Sussurros ocultos IV"
   },
   Task_10382_Desc = {
-    Text = "Possuir quatro Despertadores de Mar Profundo de nível 60"
+    Text = "Possui 4 despertadores do mar profundo de nível 60"
   },
   Task_10382_Name = {
     Text = "Senhor do Mar Profundo VI"
   },
   Task_10384_Desc = {
-    Text = "Acumule pelo menos 1000 Escudo em um turno durante a Batalha Final."
+    Text = "Acumule pelo menos 1000 de escudo em um turno na batalha final"
   },
   Task_10384_Name = {
     Text = "Defesa Excessiva"
   },
   Task_10385_Desc = {
-    Text = "Passe pelo corredor da consciência e rastreie Francis"
+    Text = "Atravessar o canal de consciência, rastrear Francis"
   },
   Task_10385_Name = {Text = "Alvo"},
   Task_10387_Desc = {
-    Text = "Elimine os Mutantes da Dissolução"
+    Text = "Eliminar a mutação corrosiva"
   },
   Task_10387_Name = {Text = "Alvo"},
   Task_10388_Desc = {
@@ -1327,645 +1333,647 @@ local Text_Task = readonly({
   },
   Task_10388_Name = {Text = "Alvo"},
   Task_10390_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10390_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10391_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10391_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10392_Desc = {
-    Text = "Fugindo do espaço dimensional e do olhar de \"Ele\""
+    Text = "Fora do espaço dimensional e do olhar de \"Ele\""
   },
   Task_10392_Name = {Text = "Alvo"},
   Task_10394_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10394_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10395_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10395_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10396_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10396_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10397_Desc = {
-    Text = "Despertar a desorientada Lily"
+    Text = "Despertar a distraída Lily"
   },
   Task_10397_Name = {Text = "Alvo"},
   Task_10404_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10404_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10405_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10405_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10406_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10406_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10407_Desc = {
-    Text = "Através do Metrô Escuro"
+    Text = "Atravessar o metrô escuro"
   },
   Task_10407_Name = {Text = "Alvo"},
   Task_10409_Desc = {
-    Text = "Escapar do asilo"
+    Text = "Fugir do manicômio"
   },
   Task_10409_Name = {Text = "Alvo"},
   Task_10413_Desc = {
-    Text = "Tenha pelo menos 4 Relíquias ao completar"
+    Text = "≥ 4 criações ao concluir"
   },
   Task_10413_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10419_Desc = {
-    Text = "Alcance Pandia"
+    Text = "Persiga Pandia"
   },
   Task_10419_Name = {Text = "Alvo"},
   Task_10420_Desc = {
-    Text = "Complete o evento de investigação \"Em Silêncio\" na dificuldade Difícil"
+    Text = "Concluir o evento de investigação\"No Silêncio\"em dificuldade difícil"
   },
   Task_10420_Name = {
-    Text = "Mãe, não estou com dor·Difícil"
+    Text = "Mamãe, não dói · Difícil"
   },
   Task_10421_Desc = {
-    Text = "Ganhe a Batalha Final em até 15 turnos"
+    Text = "Vença a batalha final em até 15 turnos"
   },
   Task_10421_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10422_Desc = {
-    Text = "Ganhe a Batalha Final em até 8 turnos"
+    Text = "Vença a batalha final em até 8 turnos"
   },
   Task_10422_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10423_Desc = {
-    Text = "Ganhe a Batalha Final em até 8 turnos"
+    Text = "Vença a batalha final em até 8 turnos"
   },
   Task_10423_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10424_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10424_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10425_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10425_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10426_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10426_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10427_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10427_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10428_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10428_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10429_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10429_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10430_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10430_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10431_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10431_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10432_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10432_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10433_Desc = {
-    Text = "Complete o desafio em até 6 batalhas."
+    Text = "Passe por no máximo 6 batalhas"
   },
   Task_10433_Name = {
-    Text = "Golpe preciso"
+    Text = "Rompimento preciso"
   },
   Task_10434_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10434_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10435_Desc = {
-    Text = "Tenha não mais que 1 Sintoma ao completar"
+    Text = "≤ 1 sintoma ao concluir"
   },
-  Task_10435_Name = {Text = "Refreshing"},
+  Task_10435_Name = {Text = "Revigorado"},
   Task_10436_Desc = {
-    Text = "Pare o pesquisador"
+    Text = "Interromper o Pesquisador"
   },
   Task_10436_Name = {Text = "Alvo"},
   Task_10437_Desc = {
-    Text = "Entre no porão"
+    Text = "Entrar no porão"
   },
   Task_10437_Name = {Text = "Alvo"},
   Task_10438_Desc = {
-    Text = "Complete em 24 rodadas"
+    Text = "Concluir em 24 turnos"
   },
   Task_10438_Name = {
-    Text = "Complete em 24 rodadas"
+    Text = "Concluir em 24 turnos"
   },
   Task_10439_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10439_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10440_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10440_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10441_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10441_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10442_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10442_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10443_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10443_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10444_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10444_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10445_Desc = {
     Text = "Consumir um total de 1000 sigilo negro"
   },
   Task_10445_Name = {
-    Text = "Convocar Negro III"
+    Text = "Invocação Negra III"
   },
   Task_10446_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10446_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10447_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10447_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10448_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10448_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10449_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10449_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10450_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10450_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10451_Desc = {
-    Text = "Complete 600 Códigos Tabu"
+    Text = "Completar 600 vezes a tabuada proibida"
   },
   Task_10451_Name = {
-    Text = "Gravador do Pacto V"
+    Text = "Gravador de pactos V"
   },
   Task_10452_Desc = {
-    Text = "Complete 400 Códigos Tabu"
+    Text = "Completar 400 vezes a tabuada proibida"
   },
   Task_10452_Name = {
-    Text = "Gravador do Pacto IV"
+    Text = "Gravador de pactos IV"
   },
   Task_10453_Desc = {
-    Text = "Complete 200 Códigos Tabu"
+    Text = "Completar 200 vezes a tabuada proibida"
   },
   Task_10453_Name = {
-    Text = "Gravador do Pacto III"
+    Text = "Gravador de pactos III"
   },
   Task_10454_Desc = {
-    Text = "Ativar o efeito do conjunto de 6 peças do Pacto"
+    Text = "Ativar efeito de conjunto de 6 peças de pacto secreto"
   },
   Task_10454_Name = {Text = "Missão 4"},
   Task_10455_Desc = {
-    Text = "Complete 50 Códigos Tabu"
+    Text = "Completar 50 vezes a tabuada proibida"
   },
   Task_10455_Name = {
-    Text = "Gravador de pacto"
+    Text = "Gravador de pactos"
   },
   Task_10456_Desc = {
-    Text = "Complete 50 Existências Transcendentes"
+    Text = "Concluir 50 vezes Existência Transcendental"
   },
   Task_10456_Name = {
-    Text = "Sobre o Nascimento do Segredo IV"
+    Text = "Sobre o Nascimento Secreto IV"
   },
   Task_10457_Desc = {
-    Text = "Encontre Lotan"
+    Text = "Encontra Lotan"
   },
   Task_10457_Name = {Text = "Alvo"},
   Task_10458_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10458_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10459_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10459_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10460_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10460_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10461_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10461_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10462_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10462_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10463_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10463_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10464_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10464_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10465_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10465_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10466_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10466_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10467_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10467_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10468_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10468_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10469_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10469_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10470_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10470_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10471_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10471_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10472_Desc = {
-    Text = "Complete o capítulo principal da investigação Capítulo 2: \"Em Nome das Esculturas de Cera\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 2 \"Em nome das estátuas de cera\""
   },
   Task_10473_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10473_Desc = {
-    Text = "Eles se contorcem em um medo não percebido.\nIgnorantes, sem luz, sem nome."
+    Text = [[
+Rolam em um medo inconsciente.
+Sem conhecimento, sem luz, sem nome]]
   },
   Task_10473_Name = {
-    Text = "Pesquisa: rima escarlate"
+    Text = "Tarefa de pesquisa: Poema vermelho"
   },
   Task_10473_UnlockCondDesc = {
     Text = "Guardião desbloqueado no nível 25"
   },
   Task_10474_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10474_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10475_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10475_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10476_Desc = {
-    Text = "Complete 400 Pesquisas de Bilhetes de Ouro"
+    Text = "Conclua 400 vezes Busca de Cupons"
   },
   Task_10476_Name = {
-    Text = "Prospector IV"
+    Text = "Garimpeiro IV"
   },
   Task_10477_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10477_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10478_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10478_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10479_Desc = {
-    Text = "Ganhe a batalha final em até 10 turnos."
+    Text = "Vença a batalha final em 10 turnos"
   },
   Task_10479_Name = {
-    Text = "Ganhe a batalha final em até 10 turnos."
+    Text = "Vença a batalha final em 10 turnos"
   },
   Task_10480_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10480_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10481_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10481_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10482_Desc = {
-    Text = "Complete a investigação principal Capítulo 4 \"Em Silêncio\""
+    Text = "Conclua o Capítulo 4 da Linha Principal de Investigação \"No Silêncio\""
   },
   Task_10483_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10483_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10484_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10484_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10485_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10485_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10486_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10486_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10487_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10487_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10488_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10488_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10489_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10489_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10490_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10490_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10492_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10492_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10493_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10493_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10494_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10494_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10495_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10495_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10496_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10496_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10497_Desc = {
-    Text = "Complete 30 Mergulhos Fantasmais"
+    Text = "Completar 30 vezes o mergulho fantasmal"
   },
   Task_10497_Name = {
-    Text = "Mergulhador Profundo III"
+    Text = "Submerso III"
   },
   Task_10498_Desc = {
-    Text = "Complete 60 Mergulhos Fantasmais"
+    Text = "Completar 60 mergulhos fantasmais"
   },
   Task_10498_Name = {
-    Text = "Mergulhador Abissal IV"
+    Text = "Submerso IV"
   },
   Task_10499_Desc = {
-    Text = "Complete 1 Mergulho Fantasma"
+    Text = "Completar 1 vez o mergulho fantasmal"
   },
-  Task_10499_Name = {
-    Text = "Mergulhador profundo"
-  },
+  Task_10499_Name = {Text = "Submerso"},
   Task_10500_Desc = {
-    Text = "Complete 15 Mergulhos Fantasma"
+    Text = "Completar 15 vezes o mergulho fantasmal"
   },
   Task_10500_Name = {
-    Text = "Mergulhador Profundo II"
+    Text = "Submerso II"
   },
   Task_10501_Desc = {
-    Text = "Causar 800 de dano"
+    Text = "Dano de 800 em um golpe"
   },
   Task_10501_Name = {
-    Text = "Dano Forte III"
+    Text = "Dano forte III"
   },
   Task_10502_Desc = {
-    Text = "Causar 1000 de Dano"
+    Text = "Dano de 1000 em um golpe"
   },
   Task_10502_Name = {
-    Text = "Dano Forte IV"
+    Text = "Dano forte IV"
   },
   Task_10503_Desc = {
-    Text = "Causar 200 de dano"
+    Text = "Dano de 200 em um golpe"
   },
-  Task_10503_Name = {Text = "Dano Forte"},
+  Task_10503_Name = {Text = "Dano forte"},
   Task_10504_Desc = {
-    Text = "Causar 400 de dano"
+    Text = "Dano de 400 em um golpe"
   },
   Task_10504_Name = {
-    Text = "Dano Forte II"
+    Text = "Dano forte II"
   },
   Task_10505_Desc = {
-    Text = "Causar 5000 Dano"
+    Text = "Dano de 5000 em um golpe"
   },
   Task_10505_Name = {
-    Text = "Dano Fatal V"
+    Text = "Dano fatal V"
   },
   Task_10506_Desc = {
-    Text = "Infligir 500 camadas de Veneno ao inimigo"
+    Text = "Sobrecarregar o inimigo com 500 camadas de veneno"
   },
   Task_10506_Name = {
-    Text = "Toxicologist"
+    Text = "Especialista em Toxicologia"
   },
-  Task_10507_Desc = {Text = "Pare Aigis"},
+  Task_10507_Desc = {
+    Text = "Impedir Aigis"
+  },
   Task_10507_Name = {Text = "Alvo"},
   Task_10510_Desc = {
-    Text = "Causar 1000 ou mais de dano em um único turno durante batalhas de elite específicas (X)."
+    Text = "Em batalha específica X, cause mais de 1000 de dano em um turno (batalha de elite X)"
   },
   Task_10510_Name = {
-    Text = "Carnaval do Tremor"
+    Text = "Carnaval de Terror"
   },
   Task_10511_Desc = {
-    Text = "Use Exaltar 5 vezes em um único turno em um tipo de batalha específico X"
+    Text = "Em uma batalha de um tipo específico X, o número de vezes que a exaltar é usada por turno é maior ou igual a 5"
   },
   Task_10511_Name = {
     Text = "Frenesi em Cadeia"
   },
   Task_10512_Desc = {
-    Text = "Use a função de recuperação do acampamento ≤1 vez durante a jogatina."
+    Text = "Concluir usando função de recuperação do acampamento no máximo 1 vez"
   },
   Task_10512_Name = {
     Text = "Casa Segura"
   },
   Task_10513_Desc = {
-    Text = "Ao completar um nível, a taxa de exploração do mapa do acampamento deve ser maior ou igual a 80%."
+    Text = "Concluir com exploração do mapa do acampamento ≥ 80%"
   },
   Task_10513_Name = {
-    Text = "Despertador"
+    Text = "Abrir os olhos"
   },
   Task_10514_Desc = {
-    Text = "O número de Cartões Tipo X é menor ou igual a 3 ao limpar a fase."
+    Text = "Quando o número de cartas do Tipo X for menor ou igual a 3 ao concluir"
   },
   Task_10514_Name = {
-    Text = "Frente imunológica"
+    Text = "Imune à vanguarda"
   },
   Task_10515_Desc = {
-    Text = "Quando o número de cartões do Tipo X for maior ou igual a 3 ao ser limpo"
+    Text = "Quando o número de cartas do Tipo X for maior ou igual a 3 ao concluir"
   },
   Task_10515_Name = {
-    Text = "Condição crítica"
+    Text = "Notificação de Estado Crítico"
   },
   Task_10516_Desc = {
-    Text = "Tenha ≥3 Relíquias de Tipo Específico X (X Ouro)"
+    Text = "Concluir com pelo menos 3 criações do tipo X (X ouro)"
   },
   Task_10516_Name = {Text = "Garimpeiro"},
   Task_10517_Desc = {
-    Text = "Ter ≥2 Tipos de Oração ao concluir (Inspiração e Inspiração Avançada são consideradas as mesmas)"
+    Text = "Obter pelo menos 2 tipos de oração ao passar (inspiração e inspiração avançada contam como o mesmo)"
   },
   Task_10517_Name = {
-    Text = "Coletor Orison"
+    Text = "Colecionador de orações"
   },
   Task_10518_Desc = {
-    Text = "Desperte pelo menos 2 Despertadores ao concluir"
+    Text = "Ter pelo menos 2 despertadores ao passar"
   },
   Task_10518_Name = {
-    Text = "Acorda acorda"
+    Text = "Momento do Despertar"
   },
   Task_10519_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10519_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10520_Desc = {
-    Text = "Repele os crentes da Luz do Templo que estão atacando"
+    Text = "Recuar os crentes que iluminam o templo"
   },
   Task_10520_Name = {Text = "Alvo"},
   Task_10521_Desc = {
@@ -1973,1114 +1981,1122 @@ local Text_Task = readonly({
   },
   Task_10521_Name = {Text = "Alvo"},
   Task_10523_Desc = {
-    Text = "Atualize qualquer habilidade de Despertar para o Nível 3"
+    Text = "Aumente qualquer habilidade do despertador para o nível 3"
   },
   Task_10523_Name = {Text = "Missão 2"},
   Task_10524_Desc = {
-    Text = "Complete Evento Principal de Investigação · Difícil 1-8"
+    Text = "Concluir Capítulo Esquecido, Capítulo 1 \"Segredos do Leste\": Dificuldade"
   },
   Task_10524_Name = {Text = "Missão 3"},
   Task_10525_Desc = {
-    Text = "Leve 4 Despertadores para o Nível 40"
+    Text = "Eleve quatro despertos ao nível 40"
   },
-  Task_10525_Name = {Text = "Tarefa 1"},
+  Task_10525_Name = {Text = "Missão 1"},
   Task_10526_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10526_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10527_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10527_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10528_Desc = {
-    Text = "Complete 100 Refinamentos de Elixir"
+    Text = "Conclua 100 vezes Refinamento de Reagentes"
   },
   Task_10528_Name = {
-    Text = "Genius Pharmacist II"
+    Text = "Gênio Farmacêutico II"
   },
   Task_10529_Desc = {
-    Text = "Limpe Fissura VI do Domínio do Caos"
+    Text = "Passar por \"Domínio do Caos\" intervalo VI"
   },
   Task_10529_Name = {Text = "Missão 5"},
   Task_10530_Desc = {
-    Text = "Batalha Final com Hilota"
+    Text = "Batalha decisiva em hilota"
   },
   Task_10530_Name = {Text = "Alvo"},
   Task_10531_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10531_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10532_Desc = {
-    Text = "Complete 200 Pesquisas de Bilhetes de Ouro"
+    Text = "Conclua 200 vezes Busca de Cupons"
   },
   Task_10532_Name = {
-    Text = "Minerador de Ouro III"
+    Text = "Garimpeiro III"
   },
   Task_10533_Desc = {
-    Text = "Assistir a Boneca a repelir os Crentes da Luz do Templo"
+    Text = "Colaborar com a Doll para repelir os crentes que iluminam o templo"
   },
   Task_10533_Name = {Text = "Alvo"},
   Task_10534_Desc = {
-    Text = "Complete 50 Pesquisas de Bilhetes de Ouro"
+    Text = "Conclua 50 vezes Busca de Cupons"
   },
   Task_10534_Name = {Text = "Garimpeiro"},
   Task_10535_Desc = {
-    Text = "Complete 100 Investigações de Vale de Ouro"
+    Text = "Conclua 100 vezes Busca de Cupons"
   },
   Task_10535_Name = {
-    Text = "Prospector de Ouro II"
+    Text = "Garimpeiro II"
   },
   Task_10536_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10536_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10537_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10537_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10538_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10538_Desc = {
-    Text = "Às vezes, o desejo de destruir é o desejo de criar.\nPegue seu pincel; a arte não precisa de preparação."
+    Text = "Às vezes, o impulso de destruir é o impulso de criar.\nPegue seu pincel, a arte não precisa de preparação"
   },
   Task_10538_Name = {
-    Text = "Missão: dadaísmo"
+    Text = "Missão de Investigação: Dadaísmo"
   },
   Task_10538_UnlockCondDesc = {
-    Text = "Desbloqueado ao completar o Evento de Investigação 1-13"
+    Text = "Concluir o evento de investigação 1-13 desbloqueado"
   },
   Task_10539_Desc = {
-    Text = "Complete todas as tarefas dentro da fase para reivindicar recompensas"
+    Text = "Concluir todas as missões da fase para receber a recompensa"
   },
-  Task_10539_Name = {Text = "Fase Dois"},
+  Task_10539_Name = {
+    Text = "Segunda fase"
+  },
   Task_10540_Desc = {
-    Text = "Complete Investigação Missão Principal Capítulo 1 \"Segredo do Leste\" em Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 1 \"Segredos do Leste\": Dificuldade"
   },
   Task_10544_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10544_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10545_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10545_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10546_Desc = {
-    Text = "Login Cumulativo por 2 dias"
+    Text = "Login acumulado 2 dias"
   },
   Task_10546_Name = {
-    Text = "Olá, guardião"
+    Text = "Olá, Guardião dos Segredos"
   },
   Task_10547_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10547_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10548_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10548_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10549_Desc = {
-    Text = "Limpe Fissura I do Domínio do Caos"
+    Text = "Passar por \"Domínio do Caos\" intervalo I"
   },
   Task_10550_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10550_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10552_Desc = {
-    Text = "Tenha pelo menos 2 Relíquias ao completar"
+    Text = "≥ 2 criações ao concluir"
   },
   Task_10552_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10553_Desc = {
-    Text = "Tenha pelo menos 5 Cartões de Oração ao completar"
+    Text = "Ter pelo menos 5 cartões de oração ao passar"
   },
   Task_10553_Name = {
-    Text = "Poder de oração"
+    Text = "Poder da oração"
   },
   Task_10554_Desc = {
-    Text = "Tenha não mais que 2 Sintomas ao completar"
+    Text = "≤ 2 sintomas ao concluir"
   },
-  Task_10554_Name = {Text = "Refreshing"},
+  Task_10554_Name = {Text = "Revigorado"},
   Task_10555_Desc = {
-    Text = "Complete todas as tarefas neste capítulo para reivindicar recompensas."
+    Text = "Pode ser reivindicado após concluir todas as missões deste capítulo"
   },
   Task_10555_Name = {
-    Text = "Mestria do Reino III"
+    Text = "Maestria em Domínios III"
   },
   Task_10556_Desc = {
-    Text = "Complete o nível em até 33 passos"
+    Text = "Concluir com menos de 33 movimentos"
   },
   Task_10556_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10557_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10557_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10558_Desc = {
-    Text = "Complete o estágio em até 5 batalhas."
+    Text = "Passe por no máximo 5 batalhas"
   },
   Task_10558_Name = {
-    Text = "Golpe preciso"
+    Text = "Rompimento preciso"
   },
   Task_10565_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10565_Desc = {
-    Text = "Seus instintos, razão e coração estão selados em uma pequena garrafa de vidro.\nO mundo não é mais sua preocupação."
+    Text = "Seu instinto, razão e coração estão presos em um pequeno frasco de vidro.\nO mundo não lhe diz mais respeito"
   },
   Task_10565_Name = {
-    Text = "Missão: dissociação"
+    Text = "Missão de Investigação: Dissociação Ativa"
   },
   Task_10565_UnlockCondDesc = {
-    Text = "Desbloqueado ao completar o Evento de Investigação 1-13"
+    Text = "Concluir o evento de investigação 1-13 desbloqueado"
   },
   Task_10571_Desc = {
-    Text = "Realize a Cerimônia de Despertar 150 vezes"
+    Text = "Realizar 150 cerimônias de despertar"
   },
   Task_10571_Name = {
-    Text = "Guardião do Gênio III"
+    Text = "Gênio Guardião de Segredos III"
   },
   Task_10572_Desc = {
-    Text = "Realize a Cerimônia de Despertar 100 vezes"
+    Text = "Realizar 100 cerimônias de despertar"
   },
   Task_10572_Name = {
-    Text = "Guardião do Gênio II"
+    Text = "Gênio Guardião de Segredos II"
   },
   Task_10575_Desc = {
-    Text = "Edificar um Despertador do Reino Caro para o Nível 5"
+    Text = "Edifique um despertador do reino da carne para o estágio 5"
   },
   Task_10575_Name = {
-    Text = "Caro Maestria V"
+    Text = "Maestria da Carne V"
   },
   Task_10576_Desc = {
-    Text = "Edificar um Despertador do Reino do Mar Profundo para o Nível 5"
+    Text = "Edifique um despertador do reino do mar profundo para o estágio 5"
   },
   Task_10576_Name = {
-    Text = "Aequor Maestria V"
+    Text = "Domínio do Mar Profundo V"
   },
   Task_10577_Desc = {
-    Text = "Realize a Cerimônia de Despertar 50 vezes"
+    Text = "Realizar 50 cerimônias de despertar"
   },
   Task_10577_Name = {
-    Text = "Guarda do Gênio"
+    Text = "Gênio Guardião de Segredos"
   },
   Task_10578_Desc = {
-    Text = "Edificar um Despertador do Reino Ultra para o Nível 5"
+    Text = "Edifique um despertador do reino ultra para o estágio 5"
   },
   Task_10578_Name = {
-    Text = "Ultra Maestria V"
+    Text = "Domínio Superdimensional V"
   },
   Task_10579_Desc = {
-    Text = "Tem 12 Pactos de Nível 9"
+    Text = "Possui 12 contratos de nível 9"
   },
   Task_10579_Name = {
-    Text = "Colecionador do Pacto II"
+    Text = "Colecionador de pactos II"
   },
   Task_10580_Desc = {
-    Text = "Possuir 6 Pactos de nível 6"
+    Text = "Possui 6 contratos de nível 6"
   },
   Task_10580_Name = {
-    Text = "Coletor de Pactos"
+    Text = "Colecionador de pactos"
   },
   Task_10581_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10581_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10582_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10582_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10583_Desc = {
-    Text = "Rastrear os restos da trilha de Francis"
+    Text = "Rastreie os vestígios de Francis"
   },
   Task_10583_Name = {Text = "Alvo"},
   Task_10584_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10584_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10585_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10585_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10586_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10586_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10587_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10587_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10588_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10588_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10589_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10589_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10590_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10590_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10591_Desc = {
-    Text = "Tenha não mais que 3 Sintomas ao completar"
+    Text = "≤ 3 sintomas ao concluir"
   },
-  Task_10591_Name = {Text = "Refreshing"},
+  Task_10591_Name = {Text = "Revigorado"},
   Task_10592_Desc = {
-    Text = "Re-entrar no Asilo Lai"
+    Text = "Reingresso no Asilo de Rai"
   },
   Task_10592_Name = {Text = "Alvo"},
   Task_10593_Desc = {
-    Text = "Ganhe a batalha final em até 15 turnos"
+    Text = "Vença a batalha final em 15 turnos"
   },
   Task_10593_Name = {
-    Text = "Ganhe a batalha final em até 15 turnos"
+    Text = "Vença a batalha final em 15 turnos"
   },
   Task_10595_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10595_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10596_Desc = {
-    Text = "Escapar do campo de neve"
+    Text = "Fugir da tundra"
   },
   Task_10596_Name = {Text = "Alvo"},
   Task_10597_Desc = {
-    Text = "Execute 3 missões"
+    Text = "Executar 3 tarefas"
   },
   Task_10597_Name = {
     Text = "Realizar delegação"
   },
   Task_10598_Desc = {
-    Text = "Limpe em até 38 rodadas"
+    Text = "Concluir em 38 turnos"
   },
   Task_10598_Name = {
-    Text = "Limpe em até 38 rodadas"
+    Text = "Concluir em 38 turnos"
   },
   Task_10599_Desc = {
     Text = "Gaste 2500000 rosa dourada"
   },
   Task_10599_Name = {
-    Text = "Gastador III"
+    Text = "Esbanjar dinheiro III"
   },
   Task_10600_Desc = {
-    Text = "Conecte-se ao jogo"
+    Text = "Login no jogo"
   },
   Task_10600_Name = {
-    Text = "Conecte-se ao jogo"
+    Text = "Login no jogo"
   },
   Task_10601_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10601_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10602_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10602_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10603_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_10603_Name = {
     Text = "Chegada Final"
   },
   Task_10604_Desc = {
-    Text = "Tenha pelo menos 4 Relíquias ao completar"
+    Text = "≥ 4 criações ao concluir"
   },
   Task_10604_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10605_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10605_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10606_Desc = {
-    Text = "Tenha não mais que 1 Sintoma ao completar"
+    Text = "≤ 1 sintoma ao concluir"
   },
-  Task_10606_Name = {Text = "Refreshing"},
+  Task_10606_Name = {Text = "Revigorado"},
   Task_10607_Desc = {
-    Text = "Tenha pelo menos 8 Cartões de Oração ao completar"
+    Text = "Ter pelo menos 8 cartões de oração ao passar"
   },
   Task_10607_Name = {
-    Text = "Poder de oração"
+    Text = "Poder da oração"
   },
   Task_10608_Desc = {
-    Text = "Guardião alcança o nível 25"
+    Text = "Guardião atingiu o nível 25"
   },
   Task_10608_Name = {
-    Text = "Prova do Guardião III"
+    Text = "Treinamento do Guardião III"
   },
   Task_10609_Desc = {
-    Text = "Limpar o jogo com um total de 4 ou menos Exaltações em todas as Batalhas."
+    Text = "O total de batalhas resultou em 4 ou menos vezes de exaltação"
   },
   Task_10609_Name = {
     Text = "Calma e Elegância"
   },
   Task_10610_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10610_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10611_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10611_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10612_Desc = {
-    Text = "Complete o estágio em até 3 batalhas."
+    Text = "Passe por no máximo 3 batalhas"
   },
   Task_10612_Name = {
-    Text = "Golpe preciso"
+    Text = "Rompimento preciso"
   },
   Task_10613_Desc = {
-    Text = "Tenha pelo menos 50 Sigilos Negros ao completar"
+    Text = "Ter pelo menos 50 sigilos negros ao passar"
   },
   Task_10613_Name = {
-    Text = "Salvar para depois"
+    Text = "Usar na próxima rodada"
   },
   Task_10614_Desc = {
-    Text = "Reach Affinity Level 3 with 16 Despertadores"
+    Text = "Sincronização com 16 corpos despertadores atingiu o nível 3"
   },
   Task_10614_Name = {
-    Text = "Parceiro Perfeito VII"
+    Text = "Parceiro em sintonia VII"
   },
   Task_10616_Desc = {
-    Text = "Possuir quatro Despertadores de Mar Profundo de nível 40"
+    Text = "Possui 4 despertadores do mar profundo de nível 40"
   },
   Task_10616_Name = {
     Text = "Senhor do Mar Profundo IV"
   },
   Task_10618_Desc = {
-    Text = "Limpe em até 48 turnos"
+    Text = "Concluir em 48 turnos"
   },
   Task_10618_Name = {
-    Text = "Limpe em até 48 turnos"
+    Text = "Concluir em 48 turnos"
   },
   Task_10619_Desc = {
-    Text = "Limpe em até 53 rodadas"
+    Text = "Concluir em 53 turnos"
   },
   Task_10619_Name = {
-    Text = "Limpe em até 53 rodadas"
+    Text = "Concluir em 53 turnos"
   },
   Task_10620_Desc = {
-    Text = "Investigação de 30 Imagens Dimensionais"
+    Text = "Investigue 30 vezes a Imagem Residual Dimensional"
   },
   Task_10620_Name = {
-    Text = "Ultra Ruínas II"
+    Text = "Ruínas Superdimensionais II"
   },
   Task_10621_Desc = {
-    Text = "Investigação de 60 Imagens Dimensionais"
+    Text = "Investigue 60 vezes a Imagem Residual Dimensional"
   },
   Task_10621_Name = {
-    Text = "Ultra Ruínas III"
+    Text = "Ruínas Superdimensionais III"
   },
   Task_10622_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10622_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10623_Desc = {
-    Text = "Investigação de 15 Imagens Dimensionais"
+    Text = "Investigue 15 vezes a Imagem Residual Dimensional"
   },
   Task_10623_Name = {
-    Text = "Ruínas de ultra"
+    Text = "Ruínas Superdimensionais"
   },
   Task_10624_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10624_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10625_Desc = {
-    Text = "Investigação de 120 instâncias de imagens estruturais"
+    Text = "Investigue 120 vezes a Imagem Residual Orgânica"
   },
   Task_10625_Name = {
-    Text = "Ruínas de Caro IV"
+    Text = "Ruínas de Carne IV"
   },
   Task_10626_Desc = {
-    Text = "Investigação de 15 instâncias de imagens orgânicas"
+    Text = "Investigue 15 vezes a Imagem Residual Orgânica"
   },
   Task_10626_Name = {
-    Text = "Ruínas de caro"
+    Text = "Ruínas de Carne"
   },
   Task_10627_Desc = {
-    Text = "Investigação de 30 instâncias de imagens estruturais"
+    Text = "Investigue 30 vezes a Imagem Residual Orgânica"
   },
   Task_10627_Name = {
-    Text = "Ruínas de Caro II"
+    Text = "Ruínas de Carne II"
   },
   Task_10628_Desc = {
-    Text = "Complete o desafio em até 6 batalhas."
+    Text = "Passe por no máximo 6 batalhas"
   },
   Task_10628_Name = {
-    Text = "Golpe preciso"
+    Text = "Rompimento preciso"
   },
   Task_10629_Desc = {
-    Text = "Investigação de 240 Imagens após o Abismo"
+    Text = "Investigue 240 vezes a Imagem Residual do Abismo"
   },
   Task_10629_Name = {
-    Text = "Ruínas Aequor V"
+    Text = "Ruínas do Mar Profundo V"
   },
   Task_10630_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10630_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10631_Desc = {
-    Text = "Na Batalha Específica X (Normal), mate 3 ou mais monstros em uma única rodada."
+    Text = "Na batalha específica X (Normal), mate ≥ 3 monstros em um turno"
   },
   Task_10631_Name = {
-    Text = "Tempo de caça"
+    Text = "Hora da caça"
   },
   Task_10632_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10632_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10633_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10633_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10634_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10634_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10635_Desc = {
-    Text = "Tenha pelo menos 5 Relíquias ao completar"
+    Text = "≥ 5 criações ao concluir"
   },
   Task_10635_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10636_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10636_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10637_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10637_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10638_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10638_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10639_Desc = {
-    Text = "Complete todas as tarefas dentro da fase para reivindicar recompensas"
+    Text = "Concluir todas as missões da fase para receber a recompensa"
   },
   Task_10639_Name = {
-    Text = "Fase Quatro"
+    Text = "Quarta fase"
   },
   Task_10640_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10640_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10641_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10641_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10642_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10642_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10643_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10643_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10644_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10644_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10645_Desc = {
-    Text = "Edificar um Despertador do Reino Ultra para o Nível 1"
+    Text = "Edifique um despertador do reino ultra para o estágio 1"
   },
   Task_10645_Name = {
-    Text = "Ultra Maestria I"
+    Text = "Domínio Superdimensional I"
   },
   Task_10646_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10646_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10647_Desc = {
-    Text = "Edificar 1 Despertador do Reino do Caos para o Nível 1"
+    Text = "Edifique um despertador do reino do caos para o estágio 1"
   },
   Task_10647_Name = {
     Text = "Domínio do Caos I"
   },
   Task_10648_Desc = {
-    Text = "Edificar um Despertador do Reino Caro para o Nível 1"
+    Text = "Edifique um despertador do reino da carne para o estágio 1"
   },
   Task_10648_Name = {
-    Text = "Caro Maestria I"
+    Text = "Maestria da Carne I"
   },
   Task_10649_Desc = {
-    Text = "Edificar um Despertador do Reino das Profundezas para o Nível 1"
+    Text = "Edifique um despertador do reino do mar profundo para o estágio 1"
   },
   Task_10649_Name = {
-    Text = "Aequor Maestria I"
+    Text = "Domínio do Mar Profundo I"
   },
   Task_10650_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10650_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10651_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10651_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10652_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_10652_Desc2 = {
-    Text = "Complete Investigação Evento \"Em Nome da Escultura de Cera\""
+    Text = "Concluir o evento de investigação\"Em Nome da Cera\""
   },
   Task_10652_Name2 = {
-    Text = "Adivinhas na cera"
+    Text = "Mistério na cera"
   },
   Task_10653_Desc = {
-    Text = "Resonam 3 vezes no evento de investigação \"Segredo do Leste\""
+    Text = "Na investigação do evento \"segredo oriental\", houve ressonância 3 vezes"
   },
   Task_10653_Name = {
     Text = "Eco de gratidão"
   },
   Task_10654_Desc = {
-    Text = "Login acumulado por 30 dias"
+    Text = "Login acumulado 30 dias"
   },
-  Task_10654_Name = {Text = "O ativista"},
+  Task_10654_Name = {Text = "Ativista"},
   Task_10656_Desc = {
-    Text = "Complete o Reino Sem Luz VII (Inacabado)"
+    Text = "Concluir o reino sombrio VII (incompleto)"
   },
-  Task_10656_Name = {Text = "O escultor"},
+  Task_10656_Name = {
+    Text = "A escultora"
+  },
   Task_10658_Desc = {
-    Text = "Cada partida: 30 pontos"
+    Text = "30 pontos por partida"
   },
   Task_10658_Name = {
-    Text = "Vitória em Batalha <size=20><color=#747474>30 pontos por partida</color></size>"
+    Text = "Vitória na batalha <size=20><color=#747474>30 pontos por partida</color></size>"
   },
   Task_10660_Desc = {Text = "Chiado"},
-  Task_10660_Name = {Text = "Chiado"},
+  Task_10660_Name = {
+    Text = "Guinch guinch"
+  },
   Task_10661_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10661_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10663_Desc = {
-    Text = "Login Cumulativo de 7 Dias"
+    Text = "Login acumulado 7 dias"
   },
-  Task_10663_Name = {Text = "Avestruz"},
+  Task_10663_Name = {
+    Text = "O pássaro madrugador pega a minhoca"
+  },
   Task_10664_Desc = {
-    Text = "Complete o nível em menos de 50 movimentos"
+    Text = "Concluir com menos de 50 movimentos"
   },
   Task_10664_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10665_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10665_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10666_Desc = {
-    Text = "Complete o estágio em até 7 batalhas."
+    Text = "Passe por no máximo 7 batalhas"
   },
   Task_10666_Name = {
-    Text = "Golpe preciso"
+    Text = "Rompimento preciso"
   },
   Task_10667_Desc = {
-    Text = "Melhore 4 Despertar para o Nível 60"
+    Text = "Eleve quatro despertos ao nível 60"
   },
-  Task_10667_Name = {Text = "Tarefa 1"},
+  Task_10667_Name = {Text = "Missão 1"},
   Task_10668_Desc = {
-    Text = "Complete 20 Operações Ofensivas/Drills Defensivos/Missões Cooperativas"
+    Text = "Concluir 20 vezes Operação de Ataque/Defesa/Cooperação"
   },
   Task_10668_Name = {
-    Text = "Livro de Material de Habilidade (Inativo)"
+    Text = "Livro de Material de Habilidade (não utilizado)"
   },
   Task_10669_Desc = {
-    Text = "Complete a investigação principal 10 vezes"
+    Text = "Conclua 10 vezes a fase principal de investigação"
   },
   Task_10669_Name = {
-    Text = "Livro de Quest Principal (Inativo)"
+    Text = "Missão Principal (não ativada)"
   },
   Task_10670_Desc = {
-    Text = "Limpe Fissura I do Pântano Caro"
+    Text = "Concluir a fissura de sangue e carne I"
   },
   Task_10671_Desc = {
-    Text = "Troca 3 vezes usando Rosa Dourada na loja"
+    Text = "No comércio, use um vale dourado de rosa para resgatar 3 vezes"
   },
   Task_10671_Name = {
-    Text = "Compra de Ouro"
+    Text = "Compra com Moedas de Ouro"
   },
   Task_10672_Desc = {
-    Text = "Como seus alunos 10 vezes"
+    Text = "Curta 10 vezes os colegas"
   },
   Task_10672_Name = {
     Text = "Curtir amigo"
   },
   Task_10673_Desc = {
-    Text = "Complete Existência Transcendente uma vez"
+    Text = "Concluir 1 vez a Existência Transcendental"
   },
   Task_10673_Name = {
-    Text = "Chefe Semanal"
+    Text = "BOSS Semanal"
   },
   Task_10674_Desc = {
-    Text = "Participar da Traphase 3 vezes"
+    Text = "Participe de traphase 3 vezes"
   },
   Task_10674_Name = {
-    Text = "Batalha PVP"
+    Text = "PVP batalha"
   },
   Task_10675_Desc = {
-    Text = "Complete as Provas Semanais"
+    Text = "Conclua o teste semanal"
   },
   Task_10675_Name = {
     Text = "Prova semanal"
   },
   Task_10676_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_10676_Name = {
-    Text = "Suporte Amigo"
+    Text = "Ajuda de amigo"
   },
   Task_10677_Desc = {
-    Text = "Os pontos acumulados desta semana para o Mergulho Fantasmal chegaram a 1800."
+    Text = "Nesta semana, o total de pontos acumulados em mergulho fantasmal chegou a 1800"
   },
   Task_10677_Name = {
     Text = "Mergulho fantasmal"
   },
   Task_10678_Desc = {
-    Text = "Ganhe 3 pontos por cada Sigilo Negro restante ao completar, até um máximo de 600 pontos."
+    Text = "Ganhar 3 pontos para cada sigilo negro restante, máximo 600 pontos ao passar"
   },
   Task_10678_Name = {
-    Text = "O Selo Negro <size=20><color=#747474>Cada Selo Negro restante marca 3 pontos no final da corrida, até um máximo de 600 pontos</color></size>"
+    Text = "Marca negra <size=20><color=#747474> Ao terminar, cada marca negra restante vale 3 pontos, máximo 600 pontos</color></size>"
   },
   Task_10679_Desc = {
-    Text = "Ganhe a Batalha Final em até 15 turnos"
+    Text = "Vença a batalha final em até 15 turnos"
   },
   Task_10679_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10680_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10680_Desc = {
-    Text = "Dimensões, espaço, quântico... Talvez você nunca consiga compreender os significados profundos por trás dessas palavras. \nAssim como você não consegue entender a maioria das coisas que acontecem neste mundo."
+    Text = "Dimensão, espaço, quântica... Talvez você nunca entenda o significado profundo dessas palavras.\nAssim como não entende a maioria das coisas que acontecem no mundo"
   },
   Task_10680_Name = {
-    Text = "Pesquisa: canto violeta"
+    Text = "Tarefa de pesquisa: Poema roxo"
   },
   Task_10680_UnlockCondDesc = {
     Text = "Guardião desbloqueado no nível 25"
   },
   Task_10681_Desc = {
-    Text = "Limpe com a Vida não abaixo de 80%"
+    Text = "Vida ≥ 80% ao concluir"
   },
   Task_10681_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10682_Desc = {
-    Text = "Ganhe a batalha final em até 25 turnos"
+    Text = "Vença a batalha final em 25 turnos"
   },
   Task_10682_Name = {
-    Text = "Ganhe a batalha final em até 25 turnos"
+    Text = "Vença a batalha final em 25 turnos"
   },
   Task_10683_Desc = {
-    Text = "Edificar 1 Despertador do Reino do Caos para o Nível 2"
+    Text = "Edifique um despertador do reino do caos para o estágio 2"
   },
   Task_10683_Name = {
-    Text = "Mestrado do Caos II"
+    Text = "Domínio do Caos II"
   },
   Task_10684_Desc = {
-    Text = "Resonou 8 vezes no evento de investigação \"@1@2\""
+    Text = "Ressoe 8 vezes no evento de investigação \"@1@2\""
   },
   Task_10684_Desc2 = {
-    Text = "Resonou 8 vezes no evento de investigação \"Cuidado com os Cães\"."
+    Text = "Na investigação do evento \"cuidado com os cães\", houve ressonância 8 vezes"
   },
   Task_10684_Name2 = {
-    Text = "Eco da Resiliência III"
+    Text = "Eco de Resiliência III"
   },
   Task_10685_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10685_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10686_Desc = {
-    Text = "Tenha pelo menos 3 Relíquias ao completar"
+    Text = "≥ 3 criações ao concluir"
   },
   Task_10686_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10687_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10687_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10688_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10688_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10689_Desc = {
-    Text = "Complete o nível em até 30 passos"
+    Text = "Complete em até 30 passos"
   },
   Task_10689_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10690_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_10690_Name = {
     Text = "Chegada Final"
   },
   Task_10691_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10691_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10692_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10692_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10693_Desc = {
-    Text = "Elimine a Fonte da Anomalia"
+    Text = "Eliminar a fonte da mutação"
   },
   Task_10693_Name = {Text = "Alvo"},
   Task_10694_Desc = {
-    Text = "Repele os crentes da Luz do Templo que estão atacando"
+    Text = "Recuar os crentes que iluminam o templo"
   },
   Task_10694_Name = {Text = "Alvo"},
   Task_10695_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10695_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10696_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10696_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10698_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10698_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10706_Desc = {
-    Text = "Fortalecer o Pacto uma vez (Incompleto)"
+    Text = "Fortalecer 1 vez o pacto (incompleto)"
   },
   Task_10706_Name = {
-    Text = "Acessório Fortalecimento (Desativado)"
+    Text = "Fortalecimento do adorno (não ativado)"
   },
   Task_10707_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10707_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10708_Desc = {
-    Text = "Complete o nível em até 35 passos"
+    Text = "Concluir com menos de 35 movimentos"
   },
   Task_10708_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10710_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10710_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10713_Desc = {
-    Text = "Edificar um Despertador do Reino do Caos para o Nível 5"
+    Text = "Edifique um despertador do reino do caos para o estágio 5"
   },
   Task_10713_Name = {
     Text = "Domínio do Caos V"
   },
   Task_10714_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10714_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10715_Desc = {
-    Text = "Quebre o Cerco"
+    Text = "Romper o cerco"
   },
   Task_10715_Name = {Text = "Alvo"},
   Task_10716_Desc = {
-    Text = "Guardião alcança o nível 5"
+    Text = "Guardião atingiu o nível 5"
   },
   Task_10716_Name = {
-    Text = "Prova do Guardião I"
+    Text = "Treinamento do Guardião I"
   },
   Task_10717_Desc = {
-    Text = "Acumule pelo menos 1500 Escudo em um turno durante a Batalha Final."
+    Text = "Acumule pelo menos 1500 de escudo em um turno na batalha final"
   },
   Task_10717_Name = {
     Text = "Defesa Excessiva"
   },
   Task_10720_Desc = {
-    Text = "Limpar Fissura do Caos VII"
+    Text = "Passar por \"Domínio do Caos\" intervalo VII"
   },
   Task_10720_Name = {Text = "Missão 5"},
   Task_10721_Desc = {
-    Text = "Fortalecer qualquer 6 Pactos até o nível 12"
+    Text = "Fortaleça aleatoriamente 6 pactos para o nível 12"
   },
   Task_10721_Name = {Text = "Missão 4"},
   Task_10722_Desc = {
-    Text = "Tenha pelo menos 8 Cartões de Oração ao completar"
+    Text = "Ter pelo menos 8 cartões de oração ao passar"
   },
   Task_10722_Name = {
-    Text = "Poder de oração"
+    Text = "Poder da oração"
   },
   Task_10723_Desc = {
-    Text = "Limpar o jogo com um total de 4 ou menos Exaltações em todas as Batalhas."
+    Text = "O total de batalhas resultou em 4 ou menos vezes de exaltação"
   },
   Task_10723_Name = {
     Text = "Calma e Elegância"
   },
   Task_10724_Desc = {
-    Text = "Atualize qualquer habilidade de Despertar para o Nível 4"
+    Text = "Aumente qualquer habilidade do despertador para o nível 4"
   },
-  Task_10724_Name = {Text = "Tarefa 1"},
+  Task_10724_Name = {Text = "Missão 1"},
   Task_10725_Desc = {
-    Text = "Acumule pelo menos 2000 Escudo em um turno durante a Batalha Final."
+    Text = "Acumule pelo menos 2000 de escudo em um turno na batalha final"
   },
   Task_10725_Name = {
     Text = "Defesa Excessiva"
   },
   Task_10727_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10727_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10728_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10728_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10729_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10729_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10733_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10733_Desc = {
-    Text = "Isso é a linguagem na qual Deus escreve o universo.\nQuando você a ouve, você está ouvindo a eternidade."
+    Text = "Era a linguagem com que Deus escreveu o universo.\nAo ouvi-la, você ouve o infinito"
   },
   Task_10733_Name = {
-    Text = "Missão: época desbotada"
+    Text = "Missão de Investigação: Fragmentos Antigos"
   },
   Task_10733_UnlockCondDesc = {
-    Text = "Desbloqueado ao completar o Evento de Investigação 1-13"
+    Text = "Concluir o evento de investigação 1-13 desbloqueado"
   },
   Task_10734_Desc = {
-    Text = "Complete 600 Pesquisas de Vouchers de Ouro"
+    Text = "Conclua 600 vezes Busca de Cupons"
   },
   Task_10734_Name = {
-    Text = "Garimpeiro de Ouro V"
+    Text = "Garimpeiro V"
   },
   Task_10735_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10735_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10736_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10736_Desc = {
-    Text = "Falando estritamente, os Despertadores também são uma forma de Tecnologia de Chip de Prata.\nVocê deve se esforçar ao máximo para garantir que eles não fiquem para trás."
+    Text = "Em sentido estrito, despertadores também são uma forma de tecnologia de chip de prata.\nVocê deve se esforçar ao máximo para que eles não fiquem para trás"
   },
   Task_10736_Name = {
-    Text = "Pesquisa: receita de poção"
+    Text = "Tarefa de pesquisa: Preparação de fórmulas"
   },
   Task_10737_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10737_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10738_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10738_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10739_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10739_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10740_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10740_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10741_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10741_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10742_Desc = {
-    Text = "Tenha pelo menos 2 Relíquias ao completar"
+    Text = "≥ 2 criações ao concluir"
   },
   Task_10742_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10743_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10743_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10744_Desc = {
-    Text = "Complete o estágio em até 5 batalhas."
+    Text = "Passe por no máximo 5 batalhas"
   },
   Task_10744_Name = {
-    Text = "Golpe preciso"
+    Text = "Rompimento preciso"
   },
   Task_10745_Desc = {
-    Text = "Tenha não mais que 3 Sintomas ao completar"
+    Text = "≤ 3 sintomas ao concluir"
   },
-  Task_10745_Name = {Text = "Refreshing"},
+  Task_10745_Name = {Text = "Revigorado"},
   Task_10746_Desc = {
-    Text = "Tenha pelo menos 100 Sigilos Negros ao completar."
+    Text = "Ter pelo menos 100 sigilos negros ao passar"
   },
   Task_10746_Name = {
-    Text = "Salvar para depois"
+    Text = "Usar na próxima rodada"
   },
   Task_10747_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10747_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10748_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_10748_Name = {
     Text = "Chegada Final"
   },
   Task_10749_Desc = {
-    Text = "Tenha pelo menos 4 Relíquias ao completar"
+    Text = "≥ 4 criações ao concluir"
   },
   Task_10749_Name = {
-    Text = "Poder das relíquias"
+    Text = "Poder de Criação"
   },
   Task_10750_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10750_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10751_Desc = {
-    Text = "Limpeza dentro de 88 rodadas"
+    Text = "Concluir em 88 turnos"
   },
   Task_10751_Name = {
-    Text = "Limpeza dentro de 88 rodadas"
+    Text = "Concluir em 88 turnos"
   },
   Task_10752_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10752_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10753_Desc = {
     Text = "Ressoe 3 vezes no evento de investigação \"@1@2\""
   },
   Task_10753_Desc2 = {
-    Text = "Resonou 3 vezes no evento de investigação \"Em Nome da Escultura de Cera\""
+    Text = "Ressoe 3 vezes no evento de investigação \"Em Nome da Cera\""
   },
   Task_10753_Name2 = {
     Text = "Eco convulsivo"
@@ -3089,286 +3105,284 @@ local Text_Task = readonly({
     Text = "Ressoe 6 vezes no evento de investigação \"@1@2\""
   },
   Task_10754_Desc2 = {
-    Text = "Resonou 6 vezes no evento de investigação \"Em Nome da Escultura de Cera\""
+    Text = "Ressoe 6 vezes no evento de investigação \"Em Nome da Cera\""
   },
   Task_10754_Name2 = {
-    Text = "Eco das Convulsões II"
+    Text = "Eco convulsivo II"
   },
   Task_10755_Desc = {
-    Text = "Resonou 8 vezes no evento de investigação \"@1@2\""
+    Text = "Ressoe 8 vezes no evento de investigação \"@1@2\""
   },
   Task_10755_Desc2 = {
-    Text = "Resonou 8 vezes no evento de investigação \"Em Nome da Escultura de Cera\""
+    Text = "Ressoe 8 vezes no evento de investigação \"Em Nome da Cera\""
   },
   Task_10755_Name2 = {
-    Text = "Ecos Convulsivos III"
+    Text = "Eco convulsivo III"
   },
   Task_10756_Desc = {
     Text = "Ressoe 3 vezes no evento de investigação \"@1@2\""
   },
   Task_10756_Desc2 = {
-    Text = "Resonou 3 vezes no evento de investigação \"Cuidado com os Cães\""
+    Text = "Na investigação do evento \"cuidado com os cães\", houve ressonância 3 vezes"
   },
   Task_10756_Name2 = {
-    Text = "Eco de contenção"
+    Text = "Eco de Resiliência"
   },
   Task_10757_Desc = {
     Text = "Ressoe 6 vezes no evento de investigação \"@1@2\""
   },
   Task_10757_Desc2 = {
-    Text = "Resonou 6 vezes no evento de investigação \"Cuidado com os Cães\""
+    Text = "Na investigação do evento \"cuidado com os cães\", houve ressonância 6 vezes"
   },
   Task_10757_Name2 = {
-    Text = "Eco da Resistência II"
+    Text = "Eco de Resiliência II"
   },
   Task_10758_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10758_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10759_Desc = {
     Text = "Ressoe 10 vezes no evento de investigação \"@1@2\""
   },
   Task_10759_Desc2 = {
-    Text = "Ressonar 10 vezes no evento de investigação \"Cuidado com os Cães\""
+    Text = "Na investigação do evento \"cuidado com os cães\", houve ressonância 10 vezes"
   },
   Task_10759_Name2 = {
-    Text = "Eco da Resistência IV"
+    Text = "Eco de Resiliência IV"
   },
   Task_10760_Desc = {
     Text = "Ressoe 3 vezes no evento de investigação \"@1@2\""
   },
   Task_10760_Desc2 = {
-    Text = "Resonou 3 vezes no evento de investigação \"Em Silêncio\""
+    Text = "Ressoe 3 vezes no evento de investigação \"No Silêncio\""
   },
-  Task_10760_Name2 = {
-    Text = "Eco de agonia"
-  },
+  Task_10760_Name2 = {Text = "Eco da dor"},
   Task_10761_Desc = {
     Text = "Ressoe 6 vezes no evento de investigação \"@1@2\""
   },
   Task_10761_Desc2 = {
-    Text = "Resonou 6 vezes no evento de investigação \"Em Silêncio\""
+    Text = "Ressoe 6 vezes no evento de investigação \"No Silêncio\""
   },
   Task_10761_Name2 = {
-    Text = "Eco da Agonia II"
+    Text = "Eco da dor II"
   },
   Task_10762_Desc = {
-    Text = "Resonou 8 vezes no evento de investigação \"@1@2\""
+    Text = "Ressoe 8 vezes no evento de investigação \"@1@2\""
   },
   Task_10762_Desc2 = {
-    Text = "Resonou 8 vezes no evento de investigação \"Em Silêncio\""
+    Text = "Ressoe 8 vezes no evento de investigação \"No Silêncio\""
   },
   Task_10762_Name2 = {
-    Text = "Eco da Agonia III"
+    Text = "Eco da dor III"
   },
   Task_10763_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10763_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10764_Desc = {
-    Text = "Completar \"Aequor\" uma vez"
+    Text = "Complete 1 vez o Abismo do Mar Profundo"
   },
   Task_10764_Name = {
-    Text = "Escalada da Torre - Aequor"
+    Text = "Escalada - Mar profundo"
   },
   Task_10765_Desc = {
-    Text = "Ganhe a Batalha Final em até 15 turnos"
+    Text = "Vença a batalha final em até 15 turnos"
   },
   Task_10765_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10766_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10766_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10767_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10767_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10768_Desc = {
-    Text = "Possuir quatro Despertadores Ultra de Nível 10"
+    Text = "Possui 4 despertadores ultra de nível 10"
   },
   Task_10768_Name = {
-    Text = "Senhor do Ultra"
+    Text = "Mestre Superdimensional"
   },
   Task_10769_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10769_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10770_Desc = {
-    Text = "Complete todas as tarefas neste capítulo para reivindicar recompensas."
+    Text = "Pode ser reivindicado após concluir todas as missões deste capítulo"
   },
   Task_10770_Name = {
-    Text = "Mestria do Reino V"
+    Text = "Maestria em Domínios V"
   },
   Task_10771_Desc = {
-    Text = "Complete o Reino do Caos uma vez"
+    Text = "Complete 1 vez o Domínio do Caos"
   },
   Task_10771_Name = {
-    Text = "Escalada da Torre - Caos"
+    Text = "Escalada - Caos"
   },
   Task_10772_Desc = {
-    Text = "Complete a Jornada da Dimensão Ultra uma vez"
+    Text = "Complete a jornada transdimensional 1 vez"
   },
   Task_10772_Name = {
-    Text = "Escalada da Torre - Ultra"
+    Text = "Escalada - Dimensão"
   },
   Task_10773_Desc = {
-    Text = "Complete o Pântano Caro uma vez"
+    Text = "Complete a Poça de Carne 1 vez"
   },
   Task_10773_Name = {
-    Text = "Escalada da Torre - Caro"
+    Text = "Escalada - Carne"
   },
   Task_10774_Desc = {
-    Text = "Limpar a Zona de efeito regional d uma vez (Pontos de Treinamento atingem 30)"
+    Text = "Complete a Zona de Fusão 1 vez (pontos de treino 30)"
   },
   Task_10774_Name = {
-    Text = "Zona D-efeito"
+    Text = "Zona de Desastre de Fusão"
   },
   Task_10775_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10775_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10776_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10776_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10777_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10777_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10778_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10778_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10779_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10779_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10780_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10780_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10781_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10781_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10782_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10782_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10783_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10783_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10784_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10784_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10785_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10785_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10786_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10786_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10787_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10787_Desc = {
-    Text = "Nem tudo que brilha é ouro, mas certamente é valioso. \nA lenda diz que o Mythag foi fundado por um grupo isolado de alquimistas cujas ambições iam muito além da mera transmutação."
+    Text = "Coisas brilhantes não são necessariamente ouro, mas devem ser caras.\nDizem que mythag foi fundado por um grupo de alquimistas isolados, cujas ambições vão muito além de transformar pedra em ouro"
   },
   Task_10787_Name = {
-    Text = "Pesquisa: códice de fórmulas"
+    Text = "Tarefa de pesquisa: Notas de alquimia"
   },
   Task_10789_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10789_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10790_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10790_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10791_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10791_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10792_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10792_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10793_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10793_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10794_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10794_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10795_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10795_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10796_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10796_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10797_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10797_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10798_Desc = {
     Text = "Sobrecarregar o inimigo com 2000 camadas de veneno"
@@ -3377,688 +3391,690 @@ local Text_Task = readonly({
     Text = "Especialista em Toxicologia III"
   },
   Task_10799_Desc = {
-    Text = "Aplique 1000 pilhas de Veneno ao inimigo"
+    Text = "Sobrecarregar o inimigo com 1000 camadas de veneno"
   },
   Task_10799_Name = {
     Text = "Especialista em Toxicologia II"
   },
   Task_10800_Desc = {
-    Text = "Balcão 4 inimigos e assegure a vitória"
+    Text = "Balcão, mate 4 inimigos e obtenha a vitória"
   },
   Task_10800_Name = {
-    Text = "Defesa justificada"
+    Text = "Legítima defesa"
   },
   Task_10801_Desc = {
     Text = "Sobrecarregar o inimigo com 5000 camadas de veneno"
   },
   Task_10801_Name = {
-    Text = "Toxicologista IV"
+    Text = "Especialista em Toxicologia IV"
   },
   Task_10802_Desc = {
-    Text = "Ao limpar a masmorra, tenha 30 cartões no baralho."
+    Text = "Concluir masmorra com 30 cartas no baralho"
   },
   Task_10802_Name = {
     Text = "Colecionador de cartas"
   },
   Task_10803_Desc = {
-    Text = "Derrote 6 inimigos com dano crítico e assegure a vitória."
+    Text = "Mate 6 inimigos com dano crítico e vença"
   },
   Task_10803_Name = {
     Text = "Violência repentina"
   },
   Task_10804_Desc = {
-    Text = "Descartar 30 cartas durante uma batalha e alcançar a vitória."
+    Text = "Descarte 30 cartas em uma batalha e vença"
   },
   Task_10804_Name = {
-    Text = "Arrogância absoluta"
+    Text = "Desprezo total"
   },
   Task_10805_Desc = {
-    Text = "Ter 8 Cartões de Sintoma em seu baralho ao limpar uma masmorra."
+    Text = "Concluir a masmorra com 8 cartas de sintoma no baralho"
   },
-  Task_10805_Name = {
-    Text = "Maldito pelo destino"
-  },
+  Task_10805_Name = {Text = "Azarado"},
   Task_10806_Desc = {
-    Text = "Consuma 10 Aritmética em um turno e alcance a vitória."
+    Text = "Um turno consome 10 de aritmética e você vence"
   },
   Task_10806_Name = {
-    Text = "Estratégia impecável"
+    Text = "Planejamento perfeito"
   },
   Task_10807_Desc = {
-    Text = "Ter 7 Relíquias ao limpar qualquer masmorra"
+    Text = "Concluir qualquer masmorra com 7 criações"
   },
   Task_10807_Name = {
-    Text = "Coletor de Relíquias"
+    Text = "Colecionador de Criação"
   },
   Task_10808_Desc = {
-    Text = "Atualize qualquer habilidade de Despertar para o Nível 5"
+    Text = "Aumente qualquer habilidade do despertador para o nível 5"
   },
   Task_10808_Name = {Text = "Missão 2"},
   Task_10809_Desc = {
-    Text = "Edificar um Despertador do Reino do Caos para o Nível 4"
+    Text = "Edifique um despertador do reino do caos para o estágio 4"
   },
   Task_10809_Name = {
-    Text = "Mestre Caótico IV"
+    Text = "Domínio do Caos IV"
   },
   Task_10810_Desc = {
-    Text = "Complete 10 Transcrições de Pacto"
+    Text = "Completar 10 transcrições de pacto"
   },
   Task_10810_Name = {Text = "Missão 4"},
   Task_10811_Desc = {
-    Text = "Limpar Fissura do Caos VIII"
+    Text = "Passar por \"Domínio do Caos\" intervalo VIII"
   },
   Task_10811_Name = {Text = "Missão 5"},
   Task_10812_Desc = {
-    Text = "Edificar um Despertador do Reino Ultra para o Nível 4"
+    Text = "Edifique um despertador do reino ultra para o estágio 4"
   },
   Task_10812_Name = {
-    Text = "Ultra Maestria IV"
+    Text = "Domínio Superdimensional IV"
   },
   Task_10814_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10814_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10815_Desc = {
-    Text = "Tenha até 6 Cartões de Oração ao completar"
+    Text = "Possuir no máximo 6 cartões de oração ao passar"
   },
   Task_10815_Name = {
-    Text = "Orison inibir"
+    Text = "Supressão da oração"
   },
   Task_10817_Desc = {
-    Text = "Complete 50 Refinamentos de Poção"
+    Text = "Conclua 50 vezes Refinamento de Reagentes"
   },
   Task_10817_Name = {
     Text = "Gênio Farmacêutico"
   },
   Task_10818_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10818_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10819_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10819_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10820_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10820_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10821_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10821_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10822_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10822_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10823_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10823_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10824_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10824_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10825_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10825_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10826_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10826_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10827_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10827_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10828_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10828_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10830_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10830_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10831_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10831_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10832_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10832_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10833_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10833_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10834_Desc = {
-    Text = "Tenha pelo menos 10 Cartões de Oração ao completar."
+    Text = "Ter pelo menos 10 cartões de oração ao passar"
   },
   Task_10834_Name = {
-    Text = "Poder de oração"
+    Text = "Poder da oração"
   },
   Task_10835_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10835_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10836_Desc = {
-    Text = "Ganhe a batalha final em até 20 turnos"
+    Text = "Vença a batalha final em 20 turnos"
   },
   Task_10836_Name = {
-    Text = "Ganhe a batalha final em até 20 turnos"
+    Text = "Vença a batalha final em 20 turnos"
   },
   Task_10839_Desc = {
-    Text = "Complete o nível em menos de 50 movimentos"
+    Text = "Concluir com menos de 50 movimentos"
   },
   Task_10839_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10840_Desc = {
-    Text = "Limpe em um total de 43 rodadas"
+    Text = "Concluir em 43 turnos"
   },
   Task_10840_Name = {
-    Text = "Limpe em um total de 43 rodadas"
+    Text = "Concluir em 43 turnos"
   },
   Task_10842_Desc = {
-    Text = "Complete Investigação Evento \"Cuidado com os Cães\" Difícil"
+    Text = "Complete a dificuldade difícil do evento de investigação \"Cuidado com os cães\""
   },
-  Task_10842_Name = {Text = "O escultor"},
+  Task_10842_Name = {
+    Text = "A escultora"
+  },
   Task_10844_Desc = {
-    Text = "Edificar um Despertador do Reino do Mar Profundo para o Nível 2"
+    Text = "Edifique um despertador do reino do mar profundo para o estágio 2"
   },
   Task_10844_Name = {
-    Text = "Aequor Maestria II"
+    Text = "Domínio do Mar Profundo II"
   },
   Task_10845_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10845_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10848_Desc = {
-    Text = "Complete o nível em até 24 passos"
+    Text = "Complete em até 24 passos"
   },
   Task_10848_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10852_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10852_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10853_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10853_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10854_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10854_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10855_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10855_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10857_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10857_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10858_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10858_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10859_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10859_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10860_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10860_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10861_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10861_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10862_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10862_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10863_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10863_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10864_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10864_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10865_Desc = {
-    Text = "Completo 100 Cerimônias de Despertar"
+    Text = "Realizar 100 cerimônias de despertar"
   },
   Task_10865_Name = {
-    Text = "Cartões de Puxar"
+    Text = "Comprar carta"
   },
   Task_10866_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10866_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10867_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10867_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10868_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10868_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10869_Desc = {
-    Text = "Limpar o jogo com um total de 4 ou menos Exaltações em todas as Batalhas."
+    Text = "O total de batalhas resultou em 4 ou menos vezes de exaltação"
   },
   Task_10869_Name = {
     Text = "Calma e Elegância"
   },
   Task_10870_Desc = {
-    Text = "Melhore Habilidades dos Despertar 100 vezes"
+    Text = "Atualizar a habilidade do Despertador 100 vezes"
   },
   Task_10870_Name = {
-    Text = "Domínio de Habilidade IV"
+    Text = "Treinamento de Habilidade IV"
   },
   Task_10871_Desc = {
-    Text = "Melhore Habilidades dos Despertar 200 vezes"
+    Text = "Atualizar a habilidade do Despertador 200 vezes"
   },
   Task_10871_Name = {
-    Text = "Refinamento de Arte V"
+    Text = "Treinamento de Habilidade V"
   },
   Task_10872_Desc = {
-    Text = "Possuir quatro Despertadores Ultra de Nível 60"
+    Text = "Possui 4 despertadores ultra de nível 60"
   },
   Task_10872_Name = {
-    Text = "Ultra Senhor VI"
+    Text = "Mestre Superdimensional VI"
   },
   Task_10873_Desc = {
-    Text = "Melhore Habilidades dos Despertar 10 vezes"
+    Text = "Atualizar a habilidade do Despertador 10 vezes"
   },
   Task_10873_Name = {
-    Text = "Aperfeiçoamento de Habilidade"
+    Text = "Treinamento de Habilidade"
   },
   Task_10874_Desc = {
-    Text = "Melhore Habilidades dos Despertar 20 vezes"
+    Text = "Atualizar a habilidade do Despertador 20 vezes"
   },
   Task_10874_Name = {
-    Text = "Domínio de Habilidade II"
+    Text = "Treinamento de Habilidade II"
   },
   Task_10875_Desc = {
-    Text = "Melhore Habilidades dos Despertar 50 vezes"
+    Text = "Atualizar a habilidade do Despertador 50 vezes"
   },
   Task_10875_Name = {
-    Text = "Domínio de Habilidade III"
+    Text = "Treinamento de Habilidade III"
   },
   Task_10876_Desc = {
-    Text = "Possuir quatro Despertadores Ultra de Nível 20"
+    Text = "Possui 4 despertadores ultra de nível 20"
   },
   Task_10876_Name = {
-    Text = "Mestre Ultra II"
+    Text = "Mestre Superdimensional II"
   },
   Task_10877_Desc = {
-    Text = "Possuir quatro Despertadores Ultra de Nível 30"
+    Text = "Possui 4 despertadores ultra de nível 30"
   },
   Task_10877_Name = {
-    Text = "Dimensão Ultra III"
+    Text = "Mestre Superdimensional III"
   },
   Task_10878_Desc = {
-    Text = "Possuir quatro Despertadores Ultra de Nível 40"
+    Text = "Possui 4 despertadores ultra de nível 40"
   },
   Task_10878_Name = {
-    Text = "Senhor da Dimensão Ultra IV"
+    Text = "Mestre Superdimensional IV"
   },
   Task_10879_Desc = {
-    Text = "Possuir quatro Despertadores Ultra de Nível 50"
+    Text = "Possui 4 despertadores ultra de nível 50"
   },
   Task_10879_Name = {
-    Text = "Senhor da Dimensão Ultra V"
+    Text = "Mestre Superdimensional V"
   },
   Task_10880_Desc = {
-    Text = "Complete Evento Principal de Investigação · Difícil 2-11"
+    Text = "Concluir Capítulo Esquecido, Capítulo 2 \"Em nome das estátuas de cera\": Dificuldade"
   },
   Task_10880_Name = {Text = "Missão 3"},
   Task_10881_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10881_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10882_Desc = {
-    Text = "Complete o nível em até 35 passos"
+    Text = "Concluir com menos de 35 movimentos"
   },
   Task_10882_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10883_Desc = {
-    Text = "Complete todas as tarefas neste capítulo para reivindicar recompensas."
+    Text = "Pode ser reivindicado após concluir todas as missões deste capítulo"
   },
   Task_10883_Name = {
-    Text = "Mestria do Reino II"
+    Text = "Maestria em Domínios II"
   },
   Task_10884_Desc = {
-    Text = "Tenha pelo menos 8 Cartões de Oração ao completar"
+    Text = "Ter pelo menos 8 cartões de oração ao passar"
   },
   Task_10884_Name = {
-    Text = "Poder de oração"
+    Text = "Poder da oração"
   },
   Task_10885_Desc = {
-    Text = "Complete o estágio com pelo menos 2 Despertadores do Caos"
+    Text = "Derrote pelo menos 2 despertadores do caos para completar"
   },
   Task_10885_Name = {
-    Text = "Ascensão no caos"
+    Text = "Caos é a Escada"
   },
   Task_10886_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10886_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10887_Desc = {
-    Text = "Ganhe a primeira batalha, derrote aquelas crianças e recupere seus pertences."
+    Text = "Primeira batalha, mate aquelas crianças e recupere suas coisas"
   },
   Task_10887_Name = {
-    Text = "Primeira batalha vencida"
+    Text = "Primeira batalha"
   },
   Task_10888_Desc = {
-    Text = "Complete o nível em até 40 passos."
+    Text = "Concluir com menos de 40 movimentos"
   },
   Task_10888_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10889_Desc = {
-    Text = "Tenha até 6 Cartões de Oração ao completar"
+    Text = "Possuir no máximo 6 cartões de oração ao passar"
   },
   Task_10889_Name = {
-    Text = "Orison inibir"
+    Text = "Supressão da oração"
   },
   Task_10890_Desc = {
-    Text = "Tenha pelo menos 10 Cartões de Oração ao completar."
+    Text = "Ter pelo menos 10 cartões de oração ao passar"
   },
   Task_10890_Name = {
-    Text = "Poder de oração"
+    Text = "Poder da oração"
   },
   Task_10892_Desc = {
-    Text = "Complete o nível em até 28 movimentos"
+    Text = "Complete em até 28 passos"
   },
   Task_10892_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10893_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10893_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10894_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10894_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10895_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10895_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10896_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10896_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10897_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10897_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10898_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10898_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10899_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10899_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10900_Desc = {
-    Text = "Para cada 1% de Resistência à Morte restante ao final do nível, você ganha 1 ponto, até um máximo de 600 pontos."
+    Text = "Concluir com 1% de resistência à morte restante, obter 1 ponto, máximo 600 pontos"
   },
   Task_10900_Name = {
-    Text = "Sem esforço <size=20><color=#747474>Ganhe 1 ponto para cada 1% de Resistência restante no final, até um máximo de 600 pontos</color></size>"
+    Text = "Com destreza <size=20><color=#747474>1 ponto para cada 1% de resistência à morte restante ao concluir, até 600 pontos</color></size>"
   },
   Task_10901_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10901_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10902_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10902_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10904_Desc = {
-    Text = "Ganhe a Batalha Final em até 8 turnos"
+    Text = "Vença a batalha final em até 8 turnos"
   },
   Task_10904_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10905_Desc = {
-    Text = "Batalha com a Escultura de Cera Subterrânea"
+    Text = "Lutar contra a escultura de cera subterrânea"
   },
   Task_10905_Name = {Text = "Alvo"},
   Task_10906_Desc = {
-    Text = "Tenha não mais que 3 Sintomas ao completar"
+    Text = "≤ 3 sintomas ao concluir"
   },
-  Task_10906_Name = {Text = "Refreshing"},
+  Task_10906_Name = {Text = "Revigorado"},
   Task_10907_Desc = {
-    Text = "Complete o estágio em até 7 batalhas."
+    Text = "Passe por no máximo 7 batalhas"
   },
   Task_10907_Name = {
-    Text = "Golpe preciso"
+    Text = "Rompimento preciso"
   },
   Task_10908_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10908_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10909_Desc = {
-    Text = "Guardião alcança o nível 15"
+    Text = "Guardião atingiu o nível 15"
   },
   Task_10909_Name = {
-    Text = "Prova do Guardião II"
+    Text = "Treinamento do Guardião II"
   },
   Task_10910_Desc = {
-    Text = "Resonam 8 vezes no evento de investigação \"Segredo do Leste\""
+    Text = "Na investigação do evento \"segredo oriental\", houve ressonância 8 vezes"
   },
   Task_10910_Name = {
-    Text = "Eco da Gratidão III"
+    Text = "Eco de gratidão III"
   },
   Task_10911_Desc = {
-    Text = "Resonou 6 vezes no evento de investigação \"Névoa do Leste\""
+    Text = "Na investigação do evento \"névoa oriental\", houve ressonância 6 vezes"
   },
   Task_10911_Name = {
-    Text = "Eco da Gratidão II"
+    Text = "Eco de gratidão II"
   },
   Task_10912_Desc = {
-    Text = "Edificar um Despertador do Reino Caro para o Nível 2"
+    Text = "Edifique um despertador do reino da carne para o estágio 2"
   },
   Task_10912_Name = {
-    Text = "Caro Maestria II"
+    Text = "Maestria da Carne II"
   },
   Task_10913_Desc = {
-    Text = "Chiado, chiado...!!"
+    Text = "Guinch guinch, guinch guinch......!!"
   },
-  Task_10913_Name = {Text = "Chiado"},
+  Task_10913_Name = {
+    Text = "Guinch guinch"
+  },
   Task_10914_Desc = {
-    Text = "Prossiga para o Escritório do Bibliotecário"
+    Text = "Ir para a Sala do Curador"
   },
   Task_10914_Name = {Text = "Alvo"},
   Task_10915_Desc = {
-    Text = "Reach Affinity Level 5 with 12 Despertadores"
+    Text = "Sincronização com 12 corpos despertadores atingiu o nível 5"
   },
   Task_10915_Name = {
-    Text = "Parceiro Perfeito VI"
+    Text = "Parceiro em sintonia VI"
   },
   Task_10916_Desc = {
-    Text = "Complete o Evento de Investigação \"Segredo do Leste\""
+    Text = "Complete o evento de investigação \"Segredo Oriental\""
   },
   Task_10916_Name = {
-    Text = "Folha de ouro"
+    Text = "Papel de Bala Dourado"
   },
   Task_10917_Desc = {
-    Text = "Reach Affinity Level 5 with 16 Despertadores"
+    Text = "Alcançar nível 5 de afinidade com 16 ativadores"
   },
   Task_10917_Name = {
-    Text = "Parceiro Perfeito VIII"
+    Text = "Parceiro em sintonia VIII"
   },
   Task_10918_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_10918_Desc2 = {
-    Text = "Complete Investigação Evento \"Cuidado com os Cães\""
+    Text = "Complete o evento de investigação \"Cuidado com os cães\""
   },
   Task_10918_Name2 = {
-    Text = "O olho além das dimensões"
+    Text = "Olho da Dimensão Transcendida"
   },
   Task_10919_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10919_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10920_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10920_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10921_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10921_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10922_Desc = {
-    Text = "Complete 200 corridas das Ruínas de Bonapé"
+    Text = "Conclua 200 vezes Ruínas de Ponape"
   },
   Task_10922_Name = {
-    Text = "Bênção de Ponape III"
+    Text = "Bênção de Bonaparte III"
   },
   Task_10923_Desc = {
-    Text = "Complete 100 corridas nas Ruínas de Ponape"
+    Text = "Conclua 100 vezes Ruínas de Ponape"
   },
   Task_10923_Name = {
-    Text = "Bênção de Bonape II"
+    Text = "Bênção de Bonaparte II"
   },
   Task_10924_Desc = {
-    Text = "Complete 400 Agregados de Caos"
+    Text = "Conclua 400 vezes Aglomerado do Caos"
   },
   Task_10924_Name = {
-    Text = "Teórico de Agrupamento IV"
+    Text = "Teórico de enxame IV"
   },
   Task_10925_Desc = {
-    Text = "Complete 200 Grupos de Caos"
+    Text = "Conclua 200 vezes Aglomerado do Caos"
   },
   Task_10925_Name = {
-    Text = "Entusiasta de Agrupamento III"
+    Text = "Teórico de enxame III"
   },
   Task_10926_Desc = {
-    Text = "Complete 50 corridas das Ruínas de Ponape"
+    Text = "Conclua 50 vezes Ruínas de Ponape"
   },
   Task_10926_Name = {
-    Text = "Bênção de Pohnpei"
+    Text = "Bênção de Bonaparte"
   },
   Task_10927_Desc = {
-    Text = "Complete 600 Agregados de Caos"
+    Text = "Conclua 600 vezes Aglomerado do Caos"
   },
   Task_10927_Name = {
-    Text = "Teórico de Agrupamento V"
+    Text = "Teórico de enxame V"
   },
   Task_10928_Desc = {
-    Text = "Investigação de 240 Imagens Dimensionais"
+    Text = "Investigue 240 vezes a Imagem Residual Dimensional"
   },
   Task_10928_Name = {
-    Text = "Ultra Ruínas V"
+    Text = "Ruínas Superdimensionais V"
   },
   Task_10929_Desc = {
-    Text = "Investigação de 120 Imagens Dimensionais"
+    Text = "Investigue 120 vezes a Imagem Residual Dimensional"
   },
   Task_10929_Name = {
-    Text = "Ultra Ruínas IV"
+    Text = "Ruínas Superdimensionais IV"
   },
   Task_10931_Desc = {
-    Text = "Complete 50 Agregados de Caos"
+    Text = "Conclua 50 vezes Aglomerado do Caos"
   },
   Task_10931_Name = {
     Text = "Teórico de enxame"
@@ -4070,442 +4086,442 @@ local Text_Task = readonly({
     Text = "Invocação Negra IV"
   },
   Task_10933_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10933_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10934_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10934_Desc = {
-    Text = "Toda vida acaba, em última análise, voltando para o mar.\nComo o fluxo incessante do tempo, marca o começo do fim."
+    Text = "Toda vida retorna ao mar.\nComo o fluxo incessante do tempo, é o começo do fim"
   },
   Task_10934_Name = {
-    Text = "Pesquisa: lamento azul"
+    Text = "Tarefa de pesquisa: Poema azul"
   },
   Task_10934_UnlockCondDesc = {
     Text = "Guardião desbloqueado no nível 25"
   },
   Task_10935_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10935_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10936_Desc = {
-    Text = "A cada rodada: 60 pontos"
+    Text = "60 pontos por partida"
   },
   Task_10936_Name = {
     Text = "Derrote Elites <size=20><color=#747474>60 pontos por partida</color></size>"
   },
   Task_10938_Desc = {
-    Text = "Tem 18 Pactos de Nível 12"
+    Text = "Possui 18 contratos de nível 12"
   },
   Task_10938_Name = {
-    Text = "Colecionador do Pacto III"
+    Text = "Colecionador de pactos III"
   },
   Task_10941_Desc = {
-    Text = "Se nenhum Despertador tiver mais de 1 carta ao completar, ganhe 100 pontos."
+    Text = "Concluir com no máximo 1 carta de despertar, obter 100 pontos"
   },
   Task_10941_Name = {
-    Text = "Ignorado <size=20><color=#747474>Completar com no máximo 1 Cartão por Despertador</color></size>"
+    Text = "Ignorado  <size=20><color=#747474>Durante a conclusão, um despertador não pode ter mais de 1 cartão</color></size>"
   },
   Task_10944_Desc = {
-    Text = "Possua quatro Despertadores Aequor de Nível 20"
+    Text = "Possui 4 despertadores do mar profundo de nível 20"
   },
   Task_10944_Name = {
     Text = "Senhor do Mar Profundo II"
   },
   Task_10946_Desc = {
-    Text = "Melhore 4 Despertar para o Nível 50"
+    Text = "Eleve quatro despertos ao nível 50"
   },
   Task_10946_Name = {Text = "Missão 2"},
   Task_10947_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10947_Name = {
-    Text = "Objetivo 1: Copiar Aguardando Embalagem"
+    Text = "Alvo 1 aguardando embalagem"
   },
   Task_10948_Desc = {
-    Text = "Investigar o Asilo"
+    Text = "Manicômio de Investigação"
   },
   Task_10948_Name = {Text = "Alvo"},
   Task_10949_Desc = {
-    Text = "Tenha não mais que 1 Sintoma ao completar"
+    Text = "≤ 1 sintoma ao concluir"
   },
-  Task_10949_Name = {Text = "Refreshing"},
+  Task_10949_Name = {Text = "Revigorado"},
   Task_10951_Desc = {
-    Text = "Ganhe 1 ponto para cada 1% de vida restante no final do nível, até um máximo de 100 pontos."
+    Text = "Concluir com 1% de vida restante, obter 1 ponto, máximo 100 pontos"
   },
   Task_10951_Name = {
-    Text = "Vida Restante <size=20><color=#747474>1 ponto por 1% de vida restante no final, até 100 pontos</color></size>"
+    Text = "Vida restante <size=20><color=#747474>1 ponto por cada 1% de vida restante ao concluir, até 100 pontos</color></size>"
   },
   Task_10953_Desc = {
-    Text = "Complete o capítulo principal da investigação Capítulo 2 \"Em Nome das Esculturas de Cera\" na dificuldade Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 2 \"Em nome das estátuas de cera\": Dificuldade"
   },
   Task_10954_Desc = {
-    Text = "\"Acalme\" as crianças iradas"
+    Text = "\"Acalme\" as crianças irritadas"
   },
   Task_10954_Name = {Text = "Alvo"},
   Task_10955_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10955_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10956_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_10956_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10957_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_10957_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10958_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10958_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10959_Desc = {
-    Text = "Complete o Reino Sem Luz III (Inacabado)"
+    Text = "Concluir o reino sombrio III (incompleto)"
   },
   Task_10962_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10962_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10963_Desc = {
-    Text = "Complete o nível em até 35 passos"
+    Text = "Concluir com menos de 35 movimentos"
   },
   Task_10963_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10964_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10964_Name = {
-    Text = "Dica do alvo: máximo 8 caracteres"
+    Text = "Dica de alvo até 8 caracteres"
   },
   Task_10965_Desc = {
-    Text = "Ganhe a Batalha Final em até 15 turnos"
+    Text = "Vença a batalha final em até 15 turnos"
   },
   Task_10965_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10966_Desc = {
-    Text = "Complete o nível em até 40 passos."
+    Text = "Concluir com menos de 40 movimentos"
   },
   Task_10966_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_10969_Desc = {
-    Text = "Limpe com a Vida não abaixo de 80%"
+    Text = "Vida ≥ 80% ao concluir"
   },
   Task_10969_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10970_Desc = {
-    Text = "Edificar um Despertador do Reino do Mar Profundo para o Nível 4"
+    Text = "Edifique um despertador do reino do mar profundo para o estágio 4"
   },
   Task_10970_Name = {
-    Text = "Aequor Maestria IV"
+    Text = "Domínio do Mar Profundo IV"
   },
   Task_10971_Desc = {
-    Text = "Ganhe a Batalha Final em até 8 turnos"
+    Text = "Vença a batalha final em até 8 turnos"
   },
   Task_10971_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_10972_Desc = {
-    Text = "Edificar um Despertador do Reino Caro para o Nível 4"
+    Text = "Edifique um despertador do reino da carne para o estágio 4"
   },
   Task_10972_Name = {
-    Text = "Caro Maestria IV"
+    Text = "Maestria da Carne IV"
   },
   Task_10973_Desc = {
-    Text = "Complete o estágio em até 7 batalhas."
+    Text = "Passe por no máximo 7 batalhas"
   },
   Task_10973_Name = {
-    Text = "Golpe preciso"
+    Text = "Rompimento preciso"
   },
   Task_10974_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10974_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10975_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_10975_Desc = {
-    Text = "\"Isso reescreverá seu coração.\"\n\"É mesmo? Então deve estar cheio de buracos.\""
+    Text = "\"Ele transcreverá seu coração.\"\n\"É mesmo? Então deve estar cheio de cicatrizes.\""
   },
   Task_10975_Name = {
-    Text = "Missão: terapia de imagem"
+    Text = "Missão de Investigação: Terapia de Imagem"
   },
   Task_10975_UnlockCondDesc = {
-    Text = "Desbloqueado ao completar o Evento de Investigação 1-13"
+    Text = "Concluir o evento de investigação 1-13 desbloqueado"
   },
   Task_10976_Desc = {
-    Text = "Complete Evento Principal de Investigação · Difícil 4-12"
+    Text = "Concluir Capítulo Esquecido, Capítulo 4 \"No Silêncio\": Dificuldade"
   },
   Task_10976_Name = {Text = "Missão 3"},
   Task_10977_Desc = {
-    Text = "Limpe em até 26 rodadas"
+    Text = "Concluir em 26 turnos"
   },
   Task_10977_Name = {
-    Text = "Limpe em até 26 rodadas"
+    Text = "Concluir em 26 turnos"
   },
   Task_10981_Desc = {
-    Text = "Ganhe a batalha final em até 5 turnos"
+    Text = "Vença a batalha final em 5 turnos"
   },
   Task_10981_Name = {
-    Text = "Ganhe a batalha final em até 5 turnos"
+    Text = "Vença a batalha final em 5 turnos"
   },
   Task_10982_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10982_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10983_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10983_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10984_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10984_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10985_Desc = {
-    Text = "Investigação de 60 instâncias de imagens estruturais"
+    Text = "Investigue 60 vezes a Imagem Residual Orgânica"
   },
   Task_10985_Name = {
-    Text = "Ruínas de Caro III"
+    Text = "Ruínas de Carne III"
   },
   Task_10986_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10986_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10987_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_10987_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_10988_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10988_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10989_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10989_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10991_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10991_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10992_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10992_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10993_Desc = {
-    Text = "Cuidado com o que se esconde no escuro"
+    Text = "Cuidado com o que se esconde na escuridão"
   },
   Task_10993_Name = {Text = "Alvo"},
   Task_10994_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10994_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10995_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_10995_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_10997_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_10997_Name = {
     Text = "Segurança em Primeiro Lugar"
   },
   Task_10998_Desc = {
-    Text = "Complete o estágio em até 7 batalhas."
+    Text = "Passe por no máximo 7 batalhas"
   },
   Task_10998_Name = {
-    Text = "Golpe preciso"
+    Text = "Rompimento preciso"
   },
   Task_10999_Desc = {
-    Text = "Ganhe a Batalha Final em até 7 turnos"
+    Text = "Vença a batalha final em até 7 turnos"
   },
   Task_10999_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_11003_Desc = {
-    Text = "Tenha não mais que 1 Sintoma ao completar"
+    Text = "≤ 1 sintoma ao concluir"
   },
-  Task_11003_Name = {Text = "Refreshing"},
+  Task_11003_Name = {Text = "Revigorado"},
   Task_11004_Desc = {
-    Text = "Assistir Lotan na perseguição aos inimigos"
+    Text = "Auxiliar Lotan na perseguição aos inimigos"
   },
   Task_11004_Name = {Text = "Alvo"},
   Task_11005_Desc = {
-    Text = "Investigação de 120 Imagens após o Abismo"
+    Text = "Investigue 120 vezes a Imagem Residual do Abismo"
   },
   Task_11005_Name = {
-    Text = "Ruínas Aequor IV"
+    Text = "Ruínas do Mar Profundo IV"
   },
   Task_11006_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11006_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11007_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_11007_Desc2 = {
-    Text = "Complete o evento de investigação \"Em Silêncio\""
+    Text = "Concluir o evento de investigação\"No Silêncio\""
   },
   Task_11007_Name2 = {
-    Text = "Mamãe, não sinto dor"
+    Text = "Mamãe, não dói"
   },
   Task_11008_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11008_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11009_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11009_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11010_Desc = {
     Text = "Acumular o consumo de 5000 sigilos negros"
   },
   Task_11010_Name = {
-    Text = "Convocar Negro V"
+    Text = "Invocação Negra V"
   },
   Task_11011_Desc = {
-    Text = "Quando a porcentagem de HP restante for ≥ 80 no momento da limpeza"
+    Text = "Concluir com vida restante ≥ 80%"
   },
   Task_11011_Name = {Text = "Moleza"},
   Task_11012_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_11012_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_11013_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11013_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11014_Desc = {
-    Text = "Fortalecer o Pacto 3 vezes"
+    Text = "Fortalecer o pacto 3 vezes"
   },
   Task_11014_Name = {
-    Text = "Teste Temporal 2 (Inativo)"
+    Text = "Teste Temporal 2 (Não Ativado)"
   },
   Task_11015_Desc = {
-    Text = "Atualize o Despertar 3 vezes"
+    Text = "Despertar 3 vezes"
   },
   Task_11015_Name = {
-    Text = "Teste Temporal 1 (Inativo)"
+    Text = "Teste Temporal 1 (Não Ativado)"
   },
   Task_11016_Desc = {
-    Text = "Em Batalha X (Elite) específica, ganhe ≥ 20 pilhas do status Veneno (Y)."
+    Text = "Em combate específico X (elite), o número de camadas do estado de envenenamento (Y) deve ser maior ou igual a 20"
   },
   Task_11016_Name = {
     Text = "Dose Viciante"
   },
   Task_11017_Desc = {
-    Text = "Acumule pelo menos 1500 Escudo em um turno durante a Batalha Final."
+    Text = "Acumule pelo menos 1500 de escudo em um turno na batalha final"
   },
   Task_11017_Name = {
     Text = "Defesa Excessiva"
   },
   Task_11018_Desc = {
-    Text = "Acumule o consumo de 500 Sigilos Negros"
+    Text = "Acumular o consumo de 500 sigilos negros"
   },
   Task_11018_Name = {
-    Text = "Convocar Negro II"
+    Text = "Invocação Negra II"
   },
   Task_11019_Desc = {
-    Text = "Possuir quatro Despertadores de Mar Profundo de Nível 30"
+    Text = "Possui 4 despertadores do mar profundo de nível 30"
   },
   Task_11019_Name = {
     Text = "Senhor do Mar Profundo III"
   },
   Task_11020_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11020_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11021_Desc = {
-    Text = "Possuir quatro Despertadores de Mar Profundo de nível 50"
+    Text = "Possui 4 despertadores do mar profundo de nível 50"
   },
   Task_11021_Name = {
     Text = "Senhor do Mar Profundo V"
   },
   Task_11022_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11022_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11023_Desc = {
-    Text = "Possua 4 Despertadores Caro de Nível 50"
+    Text = "Possui 4 Despertos de nível 50 da Carne"
   },
   Task_11023_Name = {
-    Text = "Mestre de Caro V"
+    Text = "Senhor da Carne V"
   },
   Task_11024_Desc = {
-    Text = "Acumule o consumo de 250 Sigilos Negros"
+    Text = "Consumir um total de 250 sigilo negro"
   },
   Task_11024_Name = {
     Text = "Convocação Negra"
   },
   Task_11025_Desc = {
-    Text = "Possua quatro Despertadores Aequor de Nível 10"
+    Text = "Possui 4 despertadores do mar profundo de nível 10"
   },
   Task_11025_Name = {
-    Text = "Senhor do aequor"
+    Text = "Senhor do mar profundo"
   },
   Task_11026_Desc = {
-    Text = "Possua 4 Despertadores Caro de Nível 60"
+    Text = "Possui 4 Despertos de nível 60 da Carne"
   },
   Task_11026_Name = {
-    Text = "Mestre de Caro VI"
+    Text = "Senhor da Carne VI"
   },
   Task_11027_Desc = {
-    Text = "Em Batalha X específica, jogue 20 ou mais cartas em um turno"
+    Text = "Em uma batalha de um tipo específico X, o número de cartas jogadas por turno é maior ou igual a 20"
   },
   Task_11027_Name = {
     Text = "Mestre das cartas"
@@ -4514,152 +4530,152 @@ local Text_Task = readonly({
     Text = "Ressoe 10 vezes no evento de investigação \"@1@2\""
   },
   Task_11029_Desc2 = {
-    Text = "Ressonar 10 vezes no evento de investigação \"Em Silêncio\""
+    Text = "Ressoe 10 vezes no evento de investigação \"No Silêncio\""
   },
   Task_11029_Name2 = {
-    Text = "Ecos da Dor IV"
+    Text = "Eco da dor IV"
   },
   Task_11030_Desc = {
-    Text = "Tenha pelo menos 8 Cartões de Oração ao completar"
+    Text = "Ter pelo menos 8 cartões de oração ao passar"
   },
   Task_11030_Name = {
-    Text = "Poder de oração"
+    Text = "Poder da oração"
   },
   Task_11031_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11031_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11032_Desc = {
-    Text = "Em Batalha X específica, compre 5 ou mais cartas em um turno"
+    Text = "Em uma batalha específica X, o número de cartas adicionais puxadas por turno é maior ou igual a 5"
   },
   Task_11032_Name = {
-    Text = "Serendipidade"
+    Text = "Descoberta acidental"
   },
   Task_11033_Desc = {
-    Text = "Complete o Evento de Investigação \"Em Nome da Escultura de Cera\" na dificuldade Difícil"
+    Text = "Concluir o evento de investigação\"Em Nome da Cera\"em dificuldade difícil"
   },
   Task_11033_Name = {
-    Text = "Mistério em Cera·Difícil"
+    Text = "Mistério na cera·Difícil"
   },
   Task_11034_Desc = {
-    Text = "Repelir Narciso"
+    Text = "Repele Dafdell"
   },
   Task_11034_Name = {Text = "Alvo"},
   Task_11035_Desc = {
-    Text = "Em Batalha X específica, acumule um valor de escudo de ≥ 200 (Batalha Elite X)"
+    Text = "Na batalha específica X, acumule escudo ≥ 200 (Batalha de Elite X)"
   },
   Task_11035_Name = {
-    Text = "Unbreakable"
+    Text = "Inquebrável"
   },
   Task_11036_Desc = {
-    Text = "Complete o Evento de Investigação \"Segredo do Leste\" na dificuldade Difícil"
+    Text = "Complete a dificuldade difícil do evento de investigação \"Segredo Oriental\""
   },
   Task_11036_Name = {
-    Text = "Névoa Leste·Difícil"
+    Text = "Névoa oriental·difícil"
   },
   Task_11038_Desc = {
-    Text = "Dispare a resistência à morte não mais do que uma vez após a conclusão."
+    Text = "≤ 1 resistência à morte ao concluir"
   },
   Task_11038_Name = {
     Text = "Sem tempo para morrer"
   },
   Task_11041_Desc = {
-    Text = "Ganhe a Batalha Final em até 8 turnos"
+    Text = "Vença a batalha final em até 8 turnos"
   },
   Task_11041_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_11042_Desc = {
-    Text = "Encontre Celeste"
+    Text = "Procure celeste"
   },
   Task_11042_Name = {Text = "Alvo"},
   Task_11043_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11043_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11044_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11044_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11045_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11045_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11046_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11046_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11047_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11047_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11048_Desc = {
-    Text = "Complete 100 Códices Tabu"
+    Text = "Completar 100 vezes a tabuada proibida"
   },
   Task_11048_Name = {
-    Text = "Gravador do Pacto II"
+    Text = "Gravador de pactos II"
   },
   Task_11050_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11050_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11052_Desc = {
-    Text = "Investigação de 240 instâncias de imagens estruturais"
+    Text = "Investigue 240 vezes a Imagem Residual Orgânica"
   },
   Task_11052_Name = {
-    Text = "Ruínas de Caro V"
+    Text = "Ruínas de Carne V"
   },
   Task_11053_Desc = {
-    Text = "Ganhe a batalha final em até 18 turnos"
+    Text = "Vença a batalha final em 18 turnos"
   },
   Task_11053_Name = {
-    Text = "Ganhe a batalha final em até 18 turnos"
+    Text = "Vença a batalha final em 18 turnos"
   },
   Task_11054_Desc = {
-    Text = "Visite a Cabana da Harriet"
+    Text = "Visite a cabana de Harriet"
   },
   Task_11054_Name = {Text = "Alvo"},
   Task_11057_Desc = {
-    Text = "Complete o nível em até 40 passos."
+    Text = "Concluir com menos de 40 movimentos"
   },
   Task_11057_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_11058_Desc = {
-    Text = "Tenha não mais que 1 Sintoma ao completar"
+    Text = "≤ 1 sintoma ao concluir"
   },
-  Task_11058_Name = {Text = "Refreshing"},
+  Task_11058_Name = {Text = "Revigorado"},
   Task_11059_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_11059_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_11060_Desc = {
-    Text = "Complete 100 Grupos de Caos"
+    Text = "Conclua 100 vezes Aglomerado do Caos"
   },
   Task_11060_Name = {
-    Text = "Teórico de Agrupamento II"
+    Text = "Teórico de enxame II"
   },
   Task_11061_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_11061_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_11062_Desc = {
     Text = "Alcance Murphy"
@@ -4669,160 +4685,160 @@ local Text_Task = readonly({
     Text = "Encontre a fonte do som"
   },
   Task_11063_Name = {Text = "Alvo"},
-  Task_11064_Desc = {Text = "Obrigado."},
+  Task_11064_Desc = {Text = "Obrigado"},
   Task_11064_Name = {Text = "Obrigado,"},
   Task_11065_Desc = {
     Text = "Repele Harriet"
   },
   Task_11065_Name = {Text = "Alvo"},
   Task_11066_Desc = {
-    Text = "Não esqueça de mim, ok?"
+    Text = "Não me esqueça"
   },
   Task_11066_Name = {
-    Text = "Não esqueça de mim, ok?"
+    Text = "Não me esqueça"
   },
   Task_11067_Desc = {
-    Text = "Obrigado a todos..."
+    Text = "Obrigado a vocês"
   },
   Task_11067_Name = {
-    Text = "Obrigado a todos..."
+    Text = "Obrigado a vocês"
   },
   Task_11068_Desc = {
-    Text = "Ganhe a Batalha Final em até 15 turnos"
+    Text = "Vença a batalha final em até 15 turnos"
   },
   Task_11068_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_11069_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11069_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11070_Desc = {
-    Text = "Limpe em até 16 rodadas totais"
+    Text = "Total de 16 Turnos para Completar"
   },
   Task_11070_Name = {
-    Text = "Limpe em até 16 rodadas totais"
+    Text = "Total de 16 Turnos para Completar"
   },
   Task_11071_Desc = {
-    Text = "Limpe em até 21 rodadas totais"
+    Text = "Concluir em 21 turnos"
   },
   Task_11071_Name = {
-    Text = "Limpe em até 21 rodadas totais"
+    Text = "Concluir em 21 turnos"
   },
   Task_11072_Desc = {
-    Text = "Limpe em um total de 11 rodadas"
+    Text = "Total de 11 Turnos para Completar"
   },
   Task_11072_Name = {
-    Text = "Limpe em um total de 11 rodadas"
+    Text = "Total de 11 Turnos para Completar"
   },
   Task_11073_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11073_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11074_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11074_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11075_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11075_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11076_Desc = {
-    Text = "Limpe em até 31 rodadas"
+    Text = "Concluir em 31 turnos"
   },
   Task_11076_Name = {
-    Text = "Limpe em até 31 rodadas"
+    Text = "Concluir em 31 turnos"
   },
   Task_11077_Desc = {
-    Text = "Possuir quatro Despertadores de Caos de nível 50"
+    Text = "Possui 4 despertadores do caos de nível 50"
   },
   Task_11077_Name = {
     Text = "Senhor do Caos V"
   },
   Task_11078_Desc = {
-    Text = "Possuir quatro Despertadores de Caos de Nível 40"
+    Text = "Possui 4 despertadores do caos de nível 40"
   },
   Task_11078_Name = {
     Text = "Senhor do Caos IV"
   },
   Task_11079_Desc = {
-    Text = "Tem 4 Despertadores Caro de Nível 10"
+    Text = "Possui 4 Despertos de nível 10 da Carne"
   },
   Task_11079_Name = {
-    Text = "Senhor de caro"
+    Text = "Senhor da Carne"
   },
   Task_11080_Desc = {
-    Text = "Possuir quatro Despertadores de Caos de nível 60"
+    Text = "Possui 4 despertadores do caos de nível 60"
   },
   Task_11080_Name = {
     Text = "Senhor do Caos VI"
   },
   Task_11081_Desc = {
-    Text = "Possuir quatro Despertadores de Caos de nível 10"
+    Text = "Possui 4 despertadores do caos de nível 10"
   },
   Task_11081_Name = {
     Text = "Senhor do Caos"
   },
   Task_11082_Desc = {
-    Text = "Possuir quatro Despertadores de Caos de Nível 30"
+    Text = "Possui 4 despertadores do caos de nível 30"
   },
   Task_11082_Name = {
     Text = "Senhor do Caos III"
   },
   Task_11083_Desc = {
-    Text = "Possuir quatro Despertadores de Caos de nível 20"
+    Text = "Possui 4 despertadores do caos de nível 20"
   },
   Task_11083_Name = {
     Text = "Senhor do Caos II"
   },
   Task_11084_Desc = {
-    Text = "Dispare Resistência à Morte 4 vezes em uma batalha e alcance a vitória nesta rodada."
+    Text = "Ative 4 resistências à morte em uma batalha e vença"
   },
   Task_11084_Name = {
-    Text = "Lute até a morte"
+    Text = "Luta até a morte"
   },
   Task_11085_Desc = {
-    Text = "Ataque o inimigo 15 vezes com Golpe de Tentáculo em um turno e alcance a vitória nesta partida."
+    Text = "Ataque o inimigo 15 vezes com tentáculos em um turno e vença a partida"
   },
   Task_11085_Name = {
-    Text = "Mestre de Lemúria"
+    Text = "Mestre do vórtice"
   },
   Task_11086_Desc = {
-    Text = "Dispare 5 saltos durante uma virada ultra e alcance a vitória."
+    Text = "Ative 5 saltos e vença na rodada transdimensional"
   },
   Task_11086_Name = {
-    Text = "Salto dimensional"
+    Text = "Transcendental da dimensão"
   },
   Task_11087_Desc = {
-    Text = "Devorar 5 embriões e alcançar a vitória em uma rodada."
+    Text = "Devore 5 embriões em um turno e vença"
   },
-  Task_11087_Name = {Text = "Ravenous"},
+  Task_11087_Name = {Text = "Faminto"},
   Task_11088_Desc = {
-    Text = "Ganhe jogando 15 cartas em um único turno"
+    Text = "Jogue 15 cartas em um turno e vença"
   },
-  Task_11088_Name = {Text = "Minha vez!"},
+  Task_11088_Name = {Text = "Minha vez"},
   Task_11089_Desc = {
-    Text = "Jogue 6 cartas de sintoma em um turno e vença"
+    Text = "Jogue 6 cartas de sintomas em um turno e vença"
   },
   Task_11089_Name = {
     Text = "Paciente grave"
   },
   Task_11090_Desc = {
-    Text = "Jogue 10 cartões de golpe em um turno e alcance a vitória."
+    Text = "Jogue 10 cartas de ataque em um turno e vença"
   },
   Task_11090_Name = {
     Text = "Golpe infinito"
   },
   Task_11091_Desc = {
-    Text = "Ganhe a batalha com um total de 8 ou menos cartas na mão, na pilha de descarte e na pilha de compra combinadas."
+    Text = "Ao vencer a batalha, a mão, a pilha de descarte e a pilha de cartas puxadas têm no máximo 8 cartas"
   },
   Task_11091_Name = {
     Text = "Bolsos vazios"
@@ -4832,317 +4848,317 @@ local Text_Task = readonly({
   },
   Task_11092_Name = {Text = "Alvo"},
   Task_11094_Desc = {
-    Text = "Complete Investigação Evento \"Cuidado com os Cães\" Difícil"
+    Text = "Complete a dificuldade difícil do evento de investigação \"Cuidado com os cães\""
   },
   Task_11094_Name = {
-    Text = "Olho Além das Dimensões · Difícil"
+    Text = "Olho Transdimensional·Difícil"
   },
   Task_11095_Desc = {
     Text = "Gaste 500000 rosa dourada"
   },
   Task_11095_Name = {
-    Text = "Spendthrift"
+    Text = "Esbanjar dinheiro"
   },
   Task_11096_Desc = {
     Text = "Gaste 1000000 rosa dourada"
   },
   Task_11096_Name = {
-    Text = "Gastador II"
+    Text = "Esbanjar dinheiro II"
   },
   Task_11097_Desc = {
-    Text = "Vitória na batalha contra o chefe, ganhando 1200 pontos."
+    Text = "Ao vencer a batalha contra o chefe, ganha 1200 pontos"
   },
   Task_11097_Name = {
-    Text = "Derrote o Chefe <size=20><color=#747474>Ganhe a batalha contra o chefe para ganhar 1200 pontos</color></size>"
+    Text = "Derrote Chefes <size=20><color=#747474>1200 pontos por vitória</color></size>"
   },
   Task_11098_Desc = {
-    Text = "Ganhe a batalha final em até 9 turnos"
+    Text = "Vença a batalha final em 9 turnos"
   },
   Task_11098_Name = {
-    Text = "Ganhe a batalha final em até 9 turnos"
+    Text = "Vença a batalha final em 9 turnos"
   },
   Task_11099_Desc = {
-    Text = "Retorne ao Mestre"
+    Text = "Voltar para o mestre"
   },
   Task_11099_Name = {Text = "Alvo"},
   Task_11100_Desc = {
-    Text = "Investigar a fonte do som"
+    Text = "Explorar a origem do som"
   },
   Task_11100_Name = {Text = "Alvo"},
   Task_11101_Desc = {
-    Text = "Ganhe a Batalha Final em até 8 turnos"
+    Text = "Vença a batalha final em até 8 turnos"
   },
   Task_11101_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_11102_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11102_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11103_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11103_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11104_Desc = {
-    Text = "Ganhe a Batalha Final em até 15 turnos"
+    Text = "Vença a batalha final em até 15 turnos"
   },
   Task_11104_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_11105_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11105_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11106_Desc = {
-    Text = "Possua 4 Despertadores Caro de Nível 30"
+    Text = "Possui 4 Despertos de nível 30 da Carne"
   },
   Task_11106_Name = {
-    Text = "Mestre de Caro III"
+    Text = "Senhor da Carne III"
   },
   Task_11107_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11107_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11108_Desc = {
-    Text = "Encontre a Escultura de Cera \"Primavera\""
+    Text = "Encontre a estátua de cera \"Primavera\""
   },
   Task_11108_Name = {Text = "Alvo"},
   Task_11109_Desc = {
-    Text = "Atravesse o Barco"
+    Text = "Atravessar o convés"
   },
   Task_11109_Name = {Text = "Alvo"},
   Task_11111_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11111_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11112_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_11112_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_11113_Desc = {
     Text = "Alcance o Caçador de Crânios"
   },
   Task_11113_Name = {Text = "Alvo"},
   Task_11114_Desc = {
-    Text = "Ganhe a batalha final em até 8 turnos"
+    Text = "Vença a batalha final em 8 turnos"
   },
   Task_11114_Name = {
-    Text = "Ganhe a batalha final em até 8 turnos"
+    Text = "Vença a batalha final em 8 turnos"
   },
   Task_11115_Desc = {
-    Text = "Limpe em um total de 58 rodadas"
+    Text = "Concluir em 58 turnos"
   },
   Task_11115_Name = {
-    Text = "Limpe em um total de 58 rodadas"
+    Text = "Concluir em 58 turnos"
   },
   Task_11116_Desc = {
-    Text = "Complete uma Missão Diária"
+    Text = "Completar uma missão diária"
   },
   Task_11116_Name = {
     Text = "Desafio diário"
   },
   Task_11117_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11117_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11118_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11118_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11119_Desc = {
-    Text = "Elimine o Corpo Dissolvido"
+    Text = "Elimine o corpo dissoluto"
   },
   Task_11119_Name = {Text = "Alvo"},
   Task_11120_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11120_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11121_Desc = {
-    Text = "Embarque no bote salva-vidas"
+    Text = "Subir no barco salva-vidas"
   },
   Task_11121_Name = {Text = "Alvo"},
   Task_11122_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_11122_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_11123_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_11123_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_11124_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11124_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11125_Desc = {
-    Text = "Complete todas as tarefas neste capítulo para reivindicar recompensas."
+    Text = "Pode ser reivindicado após concluir todas as missões deste capítulo"
   },
   Task_11125_Name = {
-    Text = "Mestria do Reino IV"
+    Text = "Maestria em Domínios IV"
   },
   Task_11126_Desc = {
-    Text = "Complete 200 Refinamentos de Elixir"
+    Text = "Conclua 200 vezes Refinamento de Reagentes"
   },
   Task_11126_Name = {
-    Text = "Mestre Modulator III"
+    Text = "Mestre de Modulação III"
   },
   Task_11128_Desc = {
-    Text = "Não use Gnose de Emergência para limpar"
+    Text = "Sem usar o Conhecimento de Emergência para passar"
   },
   Task_11128_Name = {
-    Text = "Limpar com uma vida  <size=20><color=#747474>Limpar sem usar Gnose de Emergência</color></size>"
+    Text = "Concluir o jogo com uma vida <size=20><color=#747474>Sem usar o Conhecimento de Emergência</color></size>"
   },
   Task_11129_Desc = {
-    Text = "Retorne ao balcão e encontre Pandia."
+    Text = "Voltar à recepção e encontrar Pandia"
   },
   Task_11129_Name = {Text = "Alvo"},
   Task_11130_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11130_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_11135_Desc = {
-    Text = "Escapar de Miryam"
+    Text = "Fugir de miryam"
   },
   Task_11135_Name = {Text = "Alvo"},
   Task_11136_Desc = {
-    Text = "Habilidades de Despertador atualizadas cumulativamente 6 vezes"
+    Text = "Aumente a habilidade do despertador um total de 6 vezes"
   },
   Task_11136_Name = {Text = "Missão 4"},
   Task_11137_Desc = {
-    Text = "Complete 1 Existência Transcendente"
+    Text = "Conclua 1 vez Existência Transcendental"
   },
   Task_11137_Name = {Text = "Missão 5"},
   Task_11138_Desc = {
-    Text = "Realize a síntese de materiais uma vez na Alquimia."
+    Text = "Realize 1 síntese de materiais na sala de alquimia"
   },
-  Task_11138_Name = {Text = "Tarefa 1"},
+  Task_11138_Name = {Text = "Missão 1"},
   Task_11139_Desc = {
-    Text = "Melhore 4 Despertar para o Nível 30"
+    Text = "Eleve quatro despertos ao nível 30"
   },
   Task_11139_Name = {Text = "Missão 2"},
   Task_11140_Desc = {
-    Text = "Limpar Fissura do Caos IV"
+    Text = "Passar por \"Domínio do Caos\" intervalo IV"
   },
   Task_11140_Name = {Text = "Missão 3"},
   Task_11141_Desc = {
-    Text = "Limpe em até 39 rodadas"
+    Text = "Concluir em 39 turnos"
   },
   Task_11141_Name = {
-    Text = "Limpe em até 39 rodadas"
+    Text = "Concluir em 39 turnos"
   },
   Task_11142_Desc = {
-    Text = "Limpe em até 33 rodadas"
+    Text = "Concluir em 33 turnos"
   },
   Task_11142_Name = {
-    Text = "Limpe em até 33 rodadas"
+    Text = "Concluir em 33 turnos"
   },
   Task_11143_Desc = {
-    Text = "Limpe em até 54 rodadas totais"
+    Text = "Concluir em 54 turnos"
   },
   Task_11143_Name = {
-    Text = "Limpe em até 54 rodadas totais"
+    Text = "Concluir em 54 turnos"
   },
   Task_11144_Desc = {
-    Text = "Limpe em até 48 turnos"
+    Text = "Concluir em 48 turnos"
   },
   Task_11144_Name = {
-    Text = "Limpe em até 48 turnos"
+    Text = "Concluir em 48 turnos"
   },
   Task_11145_Desc = {
-    Text = "Limpe em até 14 rodadas totais"
+    Text = "Total de 14 Turnos para Completar"
   },
   Task_11145_Name = {
-    Text = "Limpe em até 14 rodadas totais"
+    Text = "Total de 14 Turnos para Completar"
   },
   Task_11146_Desc = {
-    Text = "Complete o nível em menos de 50 movimentos"
+    Text = "Concluir com menos de 50 movimentos"
   },
   Task_11146_Name = {
-    Text = "Planejamento estratégico"
+    Text = "Estratégia"
   },
   Task_11147_Desc = {
-    Text = "Limpe em até 26 rodadas"
+    Text = "Concluir em 26 turnos"
   },
   Task_11147_Name = {
-    Text = "Limpe em até 26 rodadas"
+    Text = "Concluir em 26 turnos"
   },
   Task_11148_Desc = {
-    Text = "Complete em 20 rodadas"
+    Text = "Concluir em 20 turnos"
   },
   Task_11148_Name = {
-    Text = "Complete em 20 rodadas"
+    Text = "Concluir em 20 turnos"
   },
   Task_11149_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11149_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11150_Desc = {
-    Text = "Limpe em até 66 rodadas"
+    Text = "Concluir em 66 turnos"
   },
   Task_11150_Name = {
-    Text = "Limpe em até 66 rodadas"
+    Text = "Concluir em 66 turnos"
   },
   Task_11151_Desc = {
-    Text = "Complete em 60 rodadas"
+    Text = "Concluir em 60 turnos"
   },
   Task_11151_Name = {
-    Text = "Complete em 60 rodadas"
+    Text = "Concluir em 60 turnos"
   },
   Task_11152_Desc = {
-    Text = "Complete todas as tarefas dentro da fase para reivindicar recompensas"
+    Text = "Concluir todas as missões da fase para receber a recompensa"
   },
-  Task_11152_Name = {Text = "Etapa Seis"},
+  Task_11152_Name = {Text = "Sexta fase"},
   Task_11153_Desc = {
-    Text = "Complete todas as tarefas neste capítulo para reivindicar recompensas."
+    Text = "Pode ser reivindicado após concluir todas as missões deste capítulo"
   },
   Task_11153_Name = {
-    Text = "Mestria do Reino I"
+    Text = "Maestria em Domínios I"
   },
   Task_11154_Desc = {
-    Text = "Limpo o nível"
+    Text = "Passar fase"
   },
   Task_11154_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_11155_Desc = {
-    Text = "Tenha não mais que 3 Sintomas ao completar"
+    Text = "≤ 3 sintomas ao concluir"
   },
-  Task_11155_Name = {Text = "Refreshing"},
+  Task_11155_Name = {Text = "Revigorado"},
   Task_11156_Desc = {
-    Text = "Complete o Capítulo 1 da investigação principal \"Segredo do Leste\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 1 \"Segredos do Leste\""
   },
   Task_11157_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_11157_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_116471_Desc = {
     Text = "Use um Corpo Desperto do Domínio do Mar Profundo para vencer em \"Sangue amargo fundido\" duas vezes"
@@ -5178,7 +5194,7 @@ local Text_Task = readonly({
     Text = "Completar todas as conquistas de \"Sangue Amargo Fundido · Concluir\""
   },
   Task_116482_Desc = {
-    Text = "Complete \"Era Inocente\" em dificuldade de loucura"
+    Text = "Concluir no nível de loucura de\"Era Inocente\""
   },
   Task_116483_Desc = {
     Text = "Concluir qualquer dificuldade de \"Despertar Silencioso\""
@@ -5250,7 +5266,7 @@ local Text_Task = readonly({
     Text = "Concluir 1 vez a fase de teste do Pollux"
   },
   Task_116768_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_116769_Desc = {
     Text = "Concluir a Existência Transcendental 1 vez"
@@ -5259,7 +5275,7 @@ local Text_Task = readonly({
     Text = "Concluir a Existência Transcendental 1 vez"
   },
   Task_116771_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_116772_Desc = {
     Text = "Conclua 2 semanas de provas semanais"
@@ -5268,19 +5284,19 @@ local Text_Task = readonly({
     Text = "Concluir 20 tarefas de envio"
   },
   Task_116774_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_116775_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_116776_Desc = {
     Text = "Concluir 20 tarefas de envio"
   },
   Task_116777_Desc = {
-    Text = "Concluir 3 vezes o treinamento diário"
+    Text = "Consumir 1.500 pontos de Lingfétide"
   },
   Task_116778_Desc = {
-    Text = "Concluir 3 vezes o treinamento diário"
+    Text = "Consumir 1.500 pontos de Lingfétide"
   },
   Task_116779_Desc = {
     Text = "Despertar 30 vezes"
@@ -5295,26 +5311,26 @@ local Text_Task = readonly({
     Text = "Concluir 1 vez a fase de teste do Pollux"
   },
   Task_116793_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_116793_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_116794_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_116794_Name = {Text = "1 Vitória"},
+  Task_116794_Name = {Text = "1 vitória"},
   Task_116795_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_116795_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_116796_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_116796_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_116809_Desc = {
     Text = "Completar Visão de Sonhos Estranhos \"Adeus, Terra do Nunca\""
@@ -5335,10 +5351,10 @@ local Text_Task = readonly({
     Text = "Derrote o BOSS 6 N vezes"
   },
   Task_116822_Name = {
-    Text = "Derrote Todos os Chefes"
+    Text = "Matar todos os BOSS"
   },
   Task_116823_Name = {
-    Text = "Derrote o CHEFE 5 vezes"
+    Text = "Derrote o BOSS 5 N vezes"
   },
   Task_116824_Name = {
     Text = "Derrote o BOSS 1 N vezes"
@@ -5353,52 +5369,52 @@ local Text_Task = readonly({
     Text = "Derrote o BOSS 2 N vezes"
   },
   Task_116884_Desc = {
-    Text = "Login Cumulativo: 11 Dias"
+    Text = "Login acumulado 11 dias"
   },
   Task_116885_Desc = {
-    Text = "Login Cumulativo: 13 Dias"
+    Text = "Login acumulado 13 dias"
   },
   Task_116886_Desc = {
-    Text = "Conecte-se por um total de 7 dias"
+    Text = "Login acumulado 7 dias"
   },
   Task_116887_Desc = {
-    Text = "Login realizado por um total de 9 dias"
+    Text = "Login acumulado 9 dias"
   },
   Task_116888_Desc = {
-    Text = "Conecte-se por um total de 10 dias"
+    Text = "Login acumulado 10 dias"
   },
   Task_116890_Desc = {
-    Text = "Conecte-se por um total de 8 dias"
+    Text = "Login acumulado 8 dias"
   },
   Task_116891_Desc = {
-    Text = "Login realizado por um total de 16 dias"
+    Text = "Login acumulado 16 dias"
   },
   Task_116892_Desc = {
-    Text = "Conecte-se por um total de 15 dias"
+    Text = "Login acumulado 15 dias"
   },
   Task_116894_Desc = {
-    Text = "Conecte-se por um total de 4 dias"
+    Text = "Login acumulado 4 dias"
   },
   Task_116895_Desc = {
-    Text = "Faça login por 5 dias acumulados"
+    Text = "Login acumulado 5 dias"
   },
   Task_116896_Desc = {
-    Text = "Faça login por 3 dias acumulados"
+    Text = "Login acumulado 3 dias"
   },
   Task_116897_Desc = {
-    Text = "Login Cumulativo por 6 dias"
+    Text = "Login acumulado 6 dias"
   },
   Task_116899_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_116900_Desc = {
-    Text = "Login Cumulativo de 14 Dias"
+    Text = "Login acumulado 14 dias"
   },
   Task_116901_Desc = {
-    Text = "Conecte-se por um total de 2 dias"
+    Text = "Login acumulado 2 dias"
   },
   Task_116903_Desc = {
-    Text = "Login Cumulativo: 12 Dias"
+    Text = "Login acumulado 12 dias"
   },
   Task_117156_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Cidade do Lago\" uma vez"
@@ -5407,32 +5423,32 @@ local Text_Task = readonly({
     Text = "Use um despertador do Domínio da Carne para vencer em \"Cidade do Lago\" uma vez"
   },
   Task_117158_Desc = {
-    Text = "Usando o Despertar do reino Ultra para vencer uma vez em \"Cidade no Lago\""
+    Text = "Use um despertador do Ultra Domínio para vencer em \"Cidade do Lago\" uma vez"
   },
   Task_117159_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer 1 vez em \"Cidade do Lago\""
   },
   Task_117304_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_117304_Name = {Text = "1 Vitória"},
+  Task_117304_Name = {Text = "1 vitória"},
   Task_117305_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_117305_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_117306_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_117306_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_117307_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_117307_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_117487_Desc = {
     Text = "Concluir Visão de Sonhos Estranhos \"Adeus, Terra do Nunca\" na dificuldade difícil"
@@ -5682,7 +5698,7 @@ local Text_Task = readonly({
     Text = "Extrair um total de 36000 líquido de origem"
   },
   Task_119695_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_119696_Desc = {
     Text = "Concluir o Capítulo Esquecido 4 \"No Silêncio\""
@@ -5700,13 +5716,13 @@ local Text_Task = readonly({
     Text = "Completar o Capítulo 7 da \"Operação de investigação\""
   },
   Task_120500_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_120501_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_120502_Desc = {
-    Text = "\"Ressonância 2 vezes no evento de investigação \"@1@2\".\""
+    Text = "Ressoe 2 vezes no evento de investigação \"@1@2\""
   },
   Task_120502_Desc2 = {
     Text = "Ressoe 2 vezes no evento de investigação \"Paraíso\""
@@ -5715,7 +5731,7 @@ local Text_Task = readonly({
     Text = "Eco da Ilusão"
   },
   Task_120503_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_120503_Desc2 = {
     Text = "Concluir o evento de investigação \"Paraíso\""
@@ -5724,7 +5740,7 @@ local Text_Task = readonly({
     Text = "Colapso do Paraíso"
   },
   Task_120504_Desc = {
-    Text = "Concluir o Capítulo 4 da Crônica das Estrelas 4-6"
+    Text = "Concluir o Capítulo 4 do Capítulo das Estrelas 4-6"
   },
   Task_120505_Desc = {
     Text = "Concluir a investigação de eventos \"Paraíso\" em dificuldade difícil"
@@ -5742,58 +5758,58 @@ local Text_Task = readonly({
     Text = "Eco da Ilusão III"
   },
   Task_120507_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_120508_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_120509_Desc = {
-    Text = "Concluir o Capítulo 4 da Crônica das Estrelas \"Paraíso\" na dificuldade difícil"
+    Text = "Concluir Capítulo das Estrelas 4-10: Dificuldade"
   },
   Task_120510_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_120511_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_120512_Desc = {
-    Text = "Concluir o Capítulo 4 da Crônica das Estrelas 4-6"
+    Text = "Concluir o Capítulo 4 do Capítulo das Estrelas 4-6"
   },
   Task_120514_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_120515_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_120516_Desc = {
-    Text = "Concluir o Capítulo 4 da Crônica das Estrelas, 4-5, na dificuldade difícil"
+    Text = "Concluir o Capítulo 4 do Capítulo das Estrelas, 4-5, na Dificuldade"
   },
   Task_120517_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_120518_Desc = {
-    Text = "Concluir o Capítulo 4 da Crônica das Estrelas 4-5 na dificuldade difícil"
+    Text = "Concluir o Capítulo 4 do Capítulo das Estrelas, 4-5, na Dificuldade"
   },
   Task_120519_Desc = {
-    Text = "Concluir o Capítulo 4 da Crônica das Estrelas \"Paraíso\""
+    Text = "Concluir Capítulo das Estrelas 4-16"
   },
   Task_120520_Desc = {
-    Text = "Resonou 7 vezes no evento de investigação \"@1@2\""
+    Text = "Ressoe 7 vezes no evento de investigação \"@1@2\""
   },
   Task_120520_Desc2 = {
-    Text = "Ressoar 7 vezes na investigação do evento \"Paraíso\""
+    Text = "Ressoe 7 vezes na investigação de eventos \"Paraíso\""
   },
   Task_120520_Name2 = {
     Text = "Eco da Ilusão IV"
   },
   Task_120521_Desc = {
-    Text = "Concluir o Capítulo 4 da Crônica das Estrelas \"Paraíso\" na dificuldade difícil"
+    Text = "Concluir Capítulo das Estrelas 4-10: Dificuldade"
   },
   Task_120522_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_120523_Desc = {
-    Text = "\"Ressonância 4 vezes no evento de investigação \"@1@2\".\""
+    Text = "Ressoou 4 vezes no evento de investigação \"@1@2\""
   },
   Task_120523_Desc2 = {
     Text = "Ressoe 4 vezes na investigação de eventos \"Paraíso\""
@@ -5802,7 +5818,7 @@ local Text_Task = readonly({
     Text = "Eco da Ilusão II"
   },
   Task_120524_Desc = {
-    Text = "Concluir o Capítulo 4 da Crônica das Estrelas \"Paraíso\""
+    Text = "Concluir Capítulo das Estrelas 4-16"
   },
   Task_120535_Desc = {
     Text = "Concluir o Capítulo Esquecido 4 \"No Silêncio\""
@@ -5811,7 +5827,7 @@ local Text_Task = readonly({
     Text = "Concluir o Capítulo Esquecido 7 \"Rio do Desejo\""
   },
   Task_120537_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_120538_Desc = {
     Text = "Concluir o Capítulo 4 da Crônica das Estrelas \"Paraíso\""
@@ -5898,7 +5914,7 @@ local Text_Task = readonly({
     Text = "\"Pontuação máxima do 'Mergulho Fantasmal' alcança 5000\""
   },
   Task_120890_Desc = {
-    Text = "Complete \"Phantasmal Dive\" uma vez"
+    Text = "Concluir 1 vez \"Mergulho Fantasmal\""
   },
   Task_120891_Desc = {
     Text = "Copie 1 vez a formação no \"Ranking\" de \"Mergulho Fantasmal\""
@@ -5913,38 +5929,38 @@ local Text_Task = readonly({
     Text = "\"O máximo de pontos do 'Mergulho Fantasmal' atingiu 3000\""
   },
   Task_120966_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_120966_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_120967_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_120967_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_120968_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_120968_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_120969_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_120969_Name = {Text = "1 Vitória"},
+  Task_120969_Name = {Text = "1 vitória"},
   Task_120994_Desc = {
     Text = "Elimine todas as cópias de \"Rebatalha Primal·Pré-lúdio Dissonante\""
   },
   Task_120994_Name = {
-    Text = "Derrote CHEFE1"
+    Text = "Matar BOSS1"
   },
   Task_120995_Desc = {
     Text = "Elimine todas as cópias de \"Rebatalha Primal·Harmonia distorcida\""
   },
   Task_120995_Name = {
-    Text = "Derrote CHEFE4"
+    Text = "Matar BOSS4"
   },
   Task_120996_Name = {
     Text = "Evento do Boss Mundial finalizado"
@@ -5953,52 +5969,52 @@ local Text_Task = readonly({
     Text = "Elimine todas as cópias de \"Rebatalha Primal·Sono Eterno\""
   },
   Task_120997_Name = {
-    Text = "Derrote Chefe 7"
+    Text = "Derrote chefe 7"
   },
   Task_120998_Desc = {
     Text = "Elimine todas as cópias de \"Rebatalha Primal·Ritmo do Silêncio Mortal\""
   },
   Task_120998_Name = {
-    Text = "Derrote o Chefe 3"
+    Text = "Matar BOSS3"
   },
   Task_120999_Desc = {
     Text = "Elimine todas as cópias de \"Rebatalha Primal·Som Herege\""
   },
   Task_120999_Name = {
-    Text = "Derrote o CHEFE 5"
+    Text = "Matar BOSS5"
   },
   Task_121000_Desc = {
     Text = "Elimine todas as cópias de \"Rebatalha Primal·Capítulo Final da Loucura\""
   },
   Task_121000_Name = {
-    Text = "Derrote Chefe 6"
+    Text = "Derrote chefe 6"
   },
   Task_121001_Desc = {
     Text = "Elimine todas as cópias de \"Rebatalha Primal·Prelúdio Desordenado\""
   },
   Task_121001_Name = {
-    Text = "Derrote CHEFE2"
+    Text = "Matar BOSS2"
   },
   Task_121033_Desc = {
     Text = "Despertar acumulado 30 vezes"
   },
   Task_121035_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_121040_Desc = {
     Text = "Concluir 20 tarefas de envio"
   },
   Task_121041_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_121042_Desc = {
-    Text = "Concluir 3 vezes o treinamento diário"
+    Text = "Consumir 1.500 pontos de Lingfétide"
   },
   Task_121044_Desc = {
     Text = "Concluir a Existência Transcendental 1 vez"
   },
   Task_121045_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_121046_Desc = {
     Text = "Concluir 1 vez a fase de teste de Mouchette"
@@ -6007,7 +6023,7 @@ local Text_Task = readonly({
     Text = "Despertar acumulado 30 vezes"
   },
   Task_121050_Desc = {
-    Text = "Concluir 3 vezes o treinamento diário"
+    Text = "Consumir 1.500 pontos de Lingfétide"
   },
   Task_121051_Desc = {
     Text = "Conclua 2 semanas de provas semanais"
@@ -6022,7 +6038,7 @@ local Text_Task = readonly({
     Text = "Concluir a Existência Transcendental 1 vez"
   },
   Task_121061_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_121062_Desc = {
     Text = "Concluir 1 vez a fase de teste de Mouchette"
@@ -6331,70 +6347,70 @@ local Text_Task = readonly({
     Text = "Use o Corpo Desperto do Carne e Sangue e do Domínio Ultra para concluir 1 vez \"Mergulho Fantasmal\""
   },
   Task_121834_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_121834_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_121835_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_121835_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_121836_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_121836_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_121837_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_121837_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_121838_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_121838_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_121839_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_121839_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_121840_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_121840_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_121841_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_121841_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_121842_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_121842_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_121843_Desc = {
-    Text = "Suportar todas as maldições dos ícones sagrados e derrotar a \"Projeção do Paraíso\" em 15 turnos."
+    Text = "Aguente todas as maldições e derrote a \"Cortina do Paraíso\" em 15 turnos"
   },
   Task_121843_Name = {
     Text = "Colapso do Paraíso·Esconder"
   },
   Task_121844_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_121844_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_121897_Desc = {
     Text = "A cada 1 turno restante, ganha 20 pontos adicionais. (Turnos restantes atuais: {s1})"
@@ -6409,115 +6425,115 @@ local Text_Task = readonly({
     Text = "Pioneiro do Sonho<size=20><color=#747474>ganhe 500 pontos na primeira vez que jogar diariamente</color></size>"
   },
   Task_122197_Desc = {
-    Text = "Use qualquer Despertador do Caos para vencer uma vez em \"O Eu Perdido\""
+    Text = "Use um despertador do Domínio do Caos para vencer uma vez em \"Eu perdido\""
   },
   Task_122198_Desc = {
-    Text = "Limpar \"Comande os Membros\" na dificuldade Loucura"
+    Text = "Concluir no nível de loucura \"Controlar os membros\""
   },
   Task_122199_Desc = {
-    Text = "Complete \"Coração Quebrado\" na dificuldade Loucura"
+    Text = "Concluir no nível de loucura \"Quebrar o coração\""
   },
   Task_122200_Desc = {
-    Text = "Eliminar \"Apendicectomia\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Corte de apêndice\""
   },
   Task_122201_Desc = {
-    Text = "Limpar \"Controle da Fala\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Controle da fala\""
   },
   Task_122202_Desc = {
-    Text = "Concluir \"Pense por Instinto\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Pensamento Instintivo\""
   },
   Task_122203_Desc = {
-    Text = "Limpar \"Liberação do Verdadeiro Eu\" na dificuldade Loucura"
+    Text = "Concluir no nível de loucura \"Liberação do eu verdadeiro\""
   },
   Task_122204_Desc = {
-    Text = "Completar \"Vendado\" na dificuldade Loucura"
+    Text = "Concluir \"Cobrir os olhos\" no nível de dificuldade Loucura"
   },
   Task_122205_Desc = {
-    Text = "Limpar \"Quebre o Coração\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Quebrar o coração\""
   },
   Task_122206_Desc = {
-    Text = "Limpar \"Controle da Fala\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Controle da fala\""
   },
   Task_122207_Desc = {
-    Text = "Completar \"Apendicite\" no nível de loucura"
+    Text = "Concluir \"Corte de apêndice\" no nível de dificuldade Loucura"
   },
   Task_122208_Desc = {
-    Text = "Concluir \"Pense por Instinto\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Pensamento Instintivo\""
   },
   Task_122209_Desc = {
-    Text = "Use o Despertador do Ultra Reino para vencer uma vez em \"Eu Perdido\""
+    Text = "Use um despertador do Domínio Ultra para vencer uma vez em \"Eu perdido\""
   },
   Task_122210_Desc = {
-    Text = "Concluir \"Domínio dos Membros\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Controlar os membros\""
   },
   Task_122211_Desc = {
-    Text = "Limpar \"Liberte o Verdadeiro Eu\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Liberação do eu verdadeiro\""
   },
   Task_122212_Desc = {
-    Text = "Limpar Link Multidimensional \"O Batismo de Prata e Sangue\""
+    Text = "Concluir a Conexão Multidimensional \"O Batismo de Prata e Sangue\""
   },
   Task_122213_Desc = {
-    Text = "Complete todas as conquistas de \"Perdeu-se: Limpar\""
+    Text = "Concluir todas as conquistas de \"Eu perdido · Concluir\""
   },
   Task_122214_Desc = {
-    Text = "Concluir \"Véu os Olhos\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Cobrir os olhos\""
   },
   Task_122215_Desc = {
-    Text = "Eu Perdido: Reino"
+    Text = "Eu perdido · Domínio"
   },
   Task_122216_Desc = {
-    Text = "Limpar \"Pense por Instinto\" na dificuldade Loucura"
+    Text = "Concluir no nível de loucura \"Pensamento Instintivo\""
   },
   Task_122217_Desc = {
-    Text = "Concluir \"Domínio dos Membros\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Controlar os membros\""
   },
   Task_122218_Desc = {
-    Text = "Limpar \"Liberte o Verdadeiro Eu\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Liberação do eu verdadeiro\""
   },
   Task_122219_Desc = {
-    Text = "Perdido: Limpo"
+    Text = "Eu perdido · Concluir"
   },
   Task_122220_Desc = {
-    Text = "Use qualquer Despertador Caro para vencer duas vezes em \"O Eu Perdido\""
+    Text = "Use o despertador do Domínio da Carne e Sangue para vencer duas vezes em \"Eu perdido\""
   },
   Task_122221_Desc = {
-    Text = "Perder a Si Mesmo: Loucura"
+    Text = "Eu perdido · Loucura"
   },
   Task_122222_Desc = {
-    Text = "Concluir \"Véu os Olhos\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Cobrir os olhos\""
   },
   Task_122223_Desc = {
-    Text = "Completar \"Controlar a Fala\" na dificuldade Loucura"
+    Text = "Concluir no nível de loucura \"Controle da fala\""
   },
   Task_122224_Desc = {
-    Text = "Eliminar \"Apendicectomia\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Corte de apêndice\""
   },
   Task_122225_Desc = {
-    Text = "Use qualquer Despertador do Reino Aequor para vencer uma vez em \"O Eu Perdido\""
+    Text = "Use um despertador do Domínio do Mar Profundo para vencer uma vez em \"Eu perdido\""
   },
   Task_122226_Desc = {
-    Text = "Use qualquer Despertador Aequor para vencer duas vezes em \"O Eu Perdido\""
+    Text = "Use um despertador do Domínio do Mar Profundo para vencer duas vezes em \"Eu perdido\""
   },
   Task_122227_Desc = {
-    Text = "Use qualquer Despertador Caro para vencer uma vez em \"O Eu Perdido\""
+    Text = "Use um despertador do Domínio da Carne para vencer uma vez em \"Eu perdido\""
   },
   Task_122228_Desc = {
-    Text = "Limpar \"Quebre o Coração\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Quebrar o coração\""
   },
   Task_122229_Desc = {
-    Text = "Use o Despertador do Ultra Reino para vencer duas vezes em \"Eu Perdido\""
+    Text = "Use um despertador do Domínio Ultra para vencer duas vezes em \"Eu perdido\""
   },
   Task_122230_Desc = {
-    Text = "Use qualquer Despertador do Caos para vencer duas vezes em \"O Eu Perdido\""
+    Text = "Use um despertador do Domínio do Caos para vencer duas vezes em \"Eu perdido\""
   },
   Task_122411_Desc = {
-    Text = "+250/500/750/1000 pontos ao usar 1/2/3/4 Corpos Despertos reforçados ao entrar em combate. (Atualmente: {s1})"
+    Text = "Obtenha 250/500 pts quando 1/2 Corpos Despertos com Reforço semanal forem mobilizados. (Atualmente: {s1})"
   },
   Task_122411_Name = {
-    Text = "Chamar do Abismo<size=20><color=#747474>Ao usar 1/2/3/4 Corpos Despertos reforçados esta semana ao entrar em combate, ganhe 250/500/750/1000 pontos</color></size>"
+    Text = "Designação <size=20><color=#747474>obtenha 250/500 pts quando 1/2 Corpos Despertos com Reforço semanal forem mobilizados.</color></size>"
   },
   Task_122584_Name = {
-    Text = "Derrote Todos os Chefes"
+    Text = "Matar todos os BOSS"
   },
   Task_122704_Desc = {
     Text = "A taxa de sincronização de Mouchette atingiu o nível 10"
@@ -6532,16 +6548,16 @@ local Text_Task = readonly({
     Text = "Atividade @despertador Mouchette pacote de iluminação 2 Atividade"
   },
   Task_122809_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_122812_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_122816_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_122819_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_122824_Desc = {
     Text = "Obter Mouchette, Despertar Espiritual 2"
@@ -6613,10 +6629,10 @@ local Text_Task = readonly({
     Text = "Use o Corpo Desperto do Domínio do Caos para vencer 2 vezes em \"Olhar do Mar Profundo\""
   },
   Task_123324_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_123325_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_123326_Desc = {
     Text = "Concluir 20 tarefas de envio"
@@ -6625,7 +6641,7 @@ local Text_Task = readonly({
     Text = "Concluir a Existência Transcendental 1 vez"
   },
   Task_123328_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_123329_Desc = {
     Text = "Concluir 20 tarefas de envio"
@@ -6634,13 +6650,13 @@ local Text_Task = readonly({
     Text = "Concluir 1 vez a fase do Téïs Demo"
   },
   Task_123331_Desc = {
-    Text = "Concluir 3 vezes o treinamento diário"
+    Text = "Consumir 1.500 pontos de Lingfétide"
   },
   Task_123332_Desc = {
     Text = "Despertar acumulado 30 vezes"
   },
   Task_123333_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_123334_Desc = {
     Text = "Concluir 1 vez a fase de Téïs Demo"
@@ -6652,7 +6668,7 @@ local Text_Task = readonly({
     Text = "Conclua 2 semanas de provas semanais"
   },
   Task_123337_Desc = {
-    Text = "Concluir 3 vezes o treinamento diário"
+    Text = "Consumir 1.500 pontos de Lingfétide"
   },
   Task_123338_Desc = {
     Text = "Concluir a Existência Transcendental 1 vez"
@@ -6661,29 +6677,29 @@ local Text_Task = readonly({
     Text = "Despertar acumulado 30 vezes"
   },
   Task_123488_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_123488_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_123489_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_123489_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_123490_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_123490_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_123491_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_123491_Name = {Text = "1 Vitória"},
+  Task_123491_Name = {Text = "1 vitória"},
   Task_123726_Name = {
-    Text = "Reclaro a missão secundária da Mouchette na Dificuldade Normal 6"
+    Text = "Reconcluir o 6º nível secundário normal de Mouchette"
   },
   Task_123878_Desc = {
     Text = "Vença 2 vezes em \"Ambição da Besta\" usando um Corpo Desperto do Domínio do Caos"
@@ -6698,228 +6714,228 @@ local Text_Task = readonly({
     Text = "Vença 2 vezes em \"Ambição da Besta\" usando um Corpo Desperto do Domínio da Carne e Sangue"
   },
   Task_124214_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_124214_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_124215_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_124215_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_124216_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_124216_Name = {Text = "1 Vitória"},
+  Task_124216_Name = {Text = "1 vitória"},
   Task_124217_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_124217_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_124797_Desc = {
     Text = "Finalizar a conexão multidimensional \"Turno inverso\""
   },
   Task_124797_Name = {
-    Text = "Reversão Cósmica"
+    Text = "Reversão Universal"
   },
   Task_124798_Desc = {
-    Text = "Completar Link Multiversal \"Batismo de Prata e Sangue\" Difícil"
+    Text = "Completar a Conexão Multidimensional \"O Batismo de Prata e Sangue\" na dificuldade Difícil"
   },
   Task_124798_Name = {
-    Text = "O Futuro Virá: Difícil"
+    Text = "O futuro virá·Dificuldade"
   },
   Task_124799_Desc = {
-    Text = "Completar Conexão Multidimensional \"O Batismo de Prata e Sangue\""
+    Text = "Completar a Conexão Multidimensional \"O Batismo de Prata e Sangue\""
   },
   Task_124799_Name = {
     Text = "O futuro virá"
   },
   Task_124835_Desc = {
-    Text = "Complete \"Investigação - Legado Desvanecido - Capítulo 1\""
+    Text = "Concluir \"Operação de investigação - Capítulo Esquecido - Capítulo 1\""
   },
   Task_125386_Desc = {
-    Text = "Concluir \"Ascensão do Corpo\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Desmembramento\""
   },
   Task_125387_Desc = {
-    Text = "Concluir \"Sombra Atrás\" em qualquer dificuldade"
+    Text = "Concluir \"Sombra na Janela\" em qualquer dificuldade"
   },
   Task_125388_Desc = {
-    Text = "Limpar \"Sucção\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Sucção\""
   },
   Task_125389_Desc = {
-    Text = "Limpar \"Rastreando o Cheiro\" na dificuldade de Loucura"
+    Text = "Concluir no nível de loucura \"Rastro de Aroma\""
   },
   Task_125390_Desc = {
-    Text = "Limpar \"Ordem da Graça Crescente\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Forma volumosa\""
   },
   Task_125391_Desc = {
-    Text = "Use qualquer Despertador Caro para vencer uma vez em \"Matriarca Obsidiana\""
+    Text = "Use o Corpo Desperto do Domínio da Carne e Sangue para vencer em \"Senhora Misteriosa Sem Forma\" uma vez"
   },
   Task_125392_Desc = {
     Text = "Concluir a Navegação na consciência \"Conversa à sombra do leque\""
   },
   Task_125392_Name = {
-    Text = "Dorme, meu bebê"
+    Text = "Céu em pânico, terra em pânico"
   },
   Task_125393_Desc = {
-    Text = "Limpar \"Rastreando o Cheiro\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Rastro de Aroma\""
   },
   Task_125394_Desc = {
-    Text = "Limpar \"Morte Injusta\" na dificuldade de Loucura"
+    Text = "Concluir no nível de loucura de\"morte injusta\""
   },
   Task_125395_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_125396_Desc = {
-    Text = "Use qualquer Despertador do Caos para vencer duas vezes em \"Matriarca Obsidiana\""
+    Text = "Use o Corpo Desperto do Domínio do Caos para vencer em \"Senhora Misteriosa Sem Forma\" duas vezes"
   },
   Task_125397_Desc = {
-    Text = "Limpar \"Atado pelo Ódio\" na dificuldade de Loucura"
+    Text = "Concluir no nível de loucura \"Amor e ódio coexistem\""
   },
   Task_125398_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_125399_Desc = {
-    Text = "Concluir \"Morte Injusta\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"morte injusta\""
   },
   Task_125400_Desc = {
-    Text = "Use qualquer Despertador do Caos para vencer uma vez em \"Matriarca Obsidiana\""
+    Text = "Use o Corpo Desperto do Domínio do Caos para vencer em \"Senhora Misteriosa Sem Forma\" uma vez"
   },
   Task_125401_Desc = {
-    Text = "Matriarca Obsidiana: Limpo"
+    Text = "Senhora Misteriosa Sem Forma · Concluir"
   },
   Task_125402_Desc = {
-    Text = "Limpar \"Sucção\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Sucção\""
   },
   Task_125403_Desc = {
-    Text = "Concluir \"Sombra Atrás\" em qualquer dificuldade"
+    Text = "Concluir \"Sombra na Janela\" em qualquer dificuldade"
   },
   Task_125404_Desc = {
-    Text = "Completar \"Euforia\" na dificuldade Loucura"
+    Text = "Concluir no nível de loucura \"Éden\""
   },
   Task_125406_Desc = {
-    Text = "Use qualquer Despertador Aequor para vencer uma vez em \"Matriarca Obsidiana\""
+    Text = "Use o Corpo Desperto do Domínio do Mar Profundo para vencer em \"Senhora Misteriosa Sem Forma\" uma vez"
   },
   Task_125407_Desc = {
-    Text = "Concluir \"Euforia\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Éden\""
   },
   Task_125409_Desc = {
-    Text = "Concluir \"Euforia\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Éden\""
   },
   Task_125410_Desc = {
-    Text = "Use qualquer Despertador Caro para vencer duas vezes em \"Matriarca Obsidiana\""
+    Text = "Use o Corpo Desperto do Domínio da Carne e Sangue para vencer em \"Senhora Misteriosa Sem Forma\" duas vezes"
   },
   Task_125411_Desc = {
-    Text = "Use qualquer Despertador Aequor para vencer duas vezes em \"Matriarca Obsidiana\""
+    Text = "Use o Corpo Desperto do Domínio do Mar Profundo para vencer em \"Senhora Misteriosa Sem Forma\" duas vezes"
   },
   Task_125412_Desc = {
-    Text = "Limpar \"Sucção\" na dificuldade Loucura"
+    Text = "Concluir qualquer dificuldade de \"Chupar\""
   },
   Task_125413_Desc = {
-    Text = "Limpar \"Psyche Deepdive: Sussurros Atrás do Ventilador\""
+    Text = "Concluir \"Navegação na consciência: Conversa à sombra do leque\""
   },
   Task_125414_Desc = {
-    Text = "Limpar \"Armadilha de Seda\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Tecer\""
   },
   Task_125415_Desc = {
-    Text = "A afinidade de Xu alcança o nível 10"
+    Text = "A taxa de sincronização de Xu atingiu o nível 10"
   },
   Task_125416_Desc = {
-    Text = "Use qualquer Despertador Ultra para vencer duas vezes em \"Matriarca Obsidiana\""
+    Text = "Use o Corpo Desperto do Ultra Domínio para vencer em \"Senhora Misteriosa Sem Forma\" duas vezes"
   },
   Task_125417_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_125418_Desc = {
-    Text = "Ilumine 2 ao obter Xu"
+    Text = "Obtenha Xu ao ativar 2"
   },
   Task_125418_Name = {
-    Text = "Ilumine 2 ao obter Xu"
+    Text = "Obtenha Xu ao ativar 2"
   },
   Task_125418_UnlockCondDesc = {
     Text = "Atividade @despertador Xu pacote de iluminação 2 Atividade"
   },
   Task_125419_Desc = {
-    Text = "Concluir \"Amarrado pelo Ódio\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Amor e ódio coexistem\""
   },
   Task_125420_Desc = {
-    Text = "Matriarca Obsidiana: Reino"
+    Text = "Senhora Misteriosa Sem Forma · Domínio"
   },
   Task_125421_Desc = {
-    Text = "Completar \"Sombra Atrás\" na dificuldade Loucura"
+    Text = "Concluir no nível de loucura \"Sombra na Janela\""
   },
   Task_125422_Desc = {
-    Text = "Concluir \"Amarrado pelo Ódio\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Amor e ódio coexistem\""
   },
   Task_125423_Desc = {
-    Text = "Use qualquer Despertador Ultra para vencer uma vez em \"Matriarca Obsidiana\""
+    Text = "Use o Corpo Desperto do Ultra Domínio para vencer em \"Senhora Misteriosa Sem Forma\" uma vez"
   },
   Task_125424_Desc = {
-    Text = "Limpar \"Rastreando o Cheiro\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Rastro de Aroma\""
   },
   Task_125425_Desc = {
-    Text = "Limpar \"Ordem da Graça Crescente\" na dificuldade de Loucura"
+    Text = "Concluir no nível de loucura de\"Forma volumosa\""
   },
   Task_125426_Desc = {
-    Text = "Ilumine 6 ao obter Xu"
+    Text = "Obtenha Xu ao ativar 6"
   },
   Task_125426_Name = {
-    Text = "Ilumine 6 ao obter Xu"
+    Text = "Obtenha Xu ao ativar 6"
   },
   Task_125426_UnlockCondDesc = {
     Text = "Atividade @despertador Xu pacote de iluminação 2 Atividade"
   },
   Task_125427_Desc = {
-    Text = "Limpar \"Armadilha de Seda\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Tecer\""
   },
   Task_125428_Desc = {
-    Text = "Complete todas as conquistas em \"Matriarca Obsidiana: Limpar\""
+    Text = "Completar todas as conquistas de \"Senhora Misteriosa Sem Forma · Concluir\""
   },
   Task_125429_Desc = {
-    Text = "Concluir \"Ascensão do Corpo\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Desmembramento\""
   },
   Task_125430_Desc = {
-    Text = "Completar \"Armadilha de Seda\" na dificuldade de Loucura"
+    Text = "Concluir \"Tecer\" no nível de dificuldade Loucura"
   },
   Task_125431_Desc = {
-    Text = "Limpar \"Ordem da Graça Crescente\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Forma volumosa\""
   },
   Task_125432_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_125433_Desc = {
-    Text = "Concluir \"Morte Injusta\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"morte injusta\""
   },
   Task_125434_Desc = {
-    Text = "Matriarca Obsidiana: Loucura"
+    Text = "Senhora Misteriosa Sem Forma · Loucura"
   },
   Task_125435_Desc = {
-    Text = "Concluir \"Ascensão do Cadáver\" na dificuldade Loucura"
+    Text = "Concluir no nível de loucura de \"Desmembramento\""
   },
   Task_125500_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_125500_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_125501_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_125501_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_125502_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_125502_Name = {Text = "1 Vitória"},
+  Task_125502_Name = {Text = "1 vitória"},
   Task_125503_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_125503_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_125686_Desc = {
     Text = "Fugir da perseguição"
@@ -6962,64 +6978,64 @@ local Text_Task = readonly({
   },
   Task_125695_Name = {Text = "Alvo"},
   Task_125845_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_125845_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_125846_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_125846_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_125847_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_125847_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_125848_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_125848_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_125849_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_125849_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_125850_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_125850_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_125851_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_125851_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_125852_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_125852_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_125853_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_125853_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_125854_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_125854_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_126276_Desc = {
     Text = "Concluir \"Por favor, não dê spoilers\" na dificuldade de loucura"
@@ -7103,131 +7119,131 @@ local Text_Task = readonly({
     Text = "Concluir \"Reverter, reverter\" em qualquer dificuldade"
   },
   Task_126385_Desc = {
-    Text = "Concluir o Capítulo das Estrelas 5 \"Teatro do Destino\" Dificuldade Difícil"
+    Text = "Concluir Capítulo das Estrelas 5-11: Dificuldade"
   },
   Task_126386_Desc = {
-    Text = "Concluir o Capítulo das Estrelas 5 \"Teatro do Destino\" Dificuldade Difícil"
+    Text = "Concluir Capítulo das Estrelas 5-11: Dificuldade"
   },
   Task_126387_Desc = {
-    Text = "Concluir Capítulo das Estrelas Capítulo 5–7"
+    Text = "Concluir Capítulo das Estrelas 5-7"
   },
   Task_126388_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_126390_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_126391_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_126392_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_126393_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_126394_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_126395_Desc = {
-    Text = "Concluir o Capítulo das Estrelas 5 \"Teatro do Destino\""
+    Text = "Concluir Capítulo das Estrelas 5-16"
   },
   Task_126396_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_126397_Desc = {
-    Text = "Concluir Capítulo das Estrelas Capítulo 5–6: Dificuldade"
+    Text = "Concluir Capítulo das Estrelas 5-6: Dificuldade"
   },
   Task_126398_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_126399_Desc = {
-    Text = "Concluir Capítulo das Estrelas Capítulo 5–6: Dificuldade"
+    Text = "Concluir Capítulo das Estrelas 5-6: Dificuldade"
   },
   Task_126400_Desc = {
-    Text = "Concluir Capítulo das Estrelas Capítulo 5–7"
+    Text = "Concluir Capítulo das Estrelas 5-7"
   },
   Task_126401_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_126402_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_126403_Desc = {
-    Text = "Concluir o Capítulo das Estrelas 5 \"Teatro do Destino\""
+    Text = "Concluir Capítulo das Estrelas 5-16"
   },
   Task_126493_Desc = {
-    Text = "Monólogos de Panlong VII"
+    Text = "Antologia de Antigos Reinos VII"
   },
   Task_126494_Desc = {
-    Text = "Panlong Soliloquies: Exclusivo por Tempo Limitado"
+    Text = "Antologia de Antigos Reinos·Exclusivo por Tempo Limitado"
   },
   Task_126495_Desc = {
-    Text = "Panlong Solilóquios V"
+    Text = "Antologia de Antigos Reinos V"
   },
   Task_126496_Desc = {
-    Text = "Monólogos de Panlong I"
+    Text = "Antologia de Antigos Reinos I"
   },
   Task_126497_Desc = {
-    Text = "Panlong Solilóquios VI"
+    Text = "Antologia de Antigos Reinos VI"
   },
   Task_126498_Desc = {
-    Text = "Panlong: Solilóquios III"
+    Text = "Antologia de Antigos Reinos III"
   },
   Task_126499_Desc = {
-    Text = "Monólogos de Panlong IV"
+    Text = "Antologia de Antigos Reinos IV"
   },
   Task_126500_Desc = {
-    Text = "Panlong Soliloquies: Grátis"
+    Text = "Antologia de Antigos Reinos·Grátis"
   },
   Task_126501_Desc = {
-    Text = "Panlong Solilóquios II"
+    Text = "Antologia de Antigos Reinos II"
   },
   Task_127071_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_127071_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_127072_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_127072_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_127073_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_127073_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_127074_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_127074_Name = {Text = "1 Vitória"},
+  Task_127074_Name = {Text = "1 vitória"},
   Task_127094_Desc = {
-    Text = "Aurita Iluminar atinge Surto Psíquico 12"
+    Text = "Aurita Despertar Espiritual alcança Desenvolvimento da personalidade 12"
   },
   Task_127095_Desc = {
-    Text = "Gênesis Ramona Iluminação atinge Surto Psíquico 12"
+    Text = "Origem Ramona Despertar Espiritual alcança Desenvolvimento da personalidade 12"
   },
   Task_127096_Desc = {
-    Text = "Ramona Ilumine alcança a Onda Psíquica 12"
+    Text = "Ramona Despertar Espiritual alcança Desenvolvimento da personalidade 12"
   },
   Task_127097_Desc = {
-    Text = "Aigis Iluminação atinge Psyche Surge 12"
+    Text = "Aigis Despertar Espiritual alcança Desenvolvimento da personalidade 12"
   },
   Task_127098_Desc = {
-    Text = "Iluminação Lotan alcança Onda Psíquica 12"
+    Text = "Lotan Despertar Espiritual alcança Desenvolvimento da personalidade 12"
   },
   Task_127099_Desc = {
-    Text = "Erica Ilumina alcança Psyche Surge 12"
+    Text = "Erica Despertar Espiritual alcança Desenvolvimento da personalidade 12"
   },
   Task_127100_Desc = {
-    Text = "Boneca Iluminar alcança Psyche Surge 12"
+    Text = "Doll Despertar Espiritual alcança Desenvolvimento da personalidade 12"
   },
   Task_127101_Desc = {
-    Text = "Ogier Ilumina alcança Psyche Surge 12"
+    Text = "Ogier Despertar Espiritual alcança Desenvolvimento da personalidade 12"
   },
   Task_129511_Desc = {
     Text = "Utilize uma equipe composta por 3 Corporações de Carne e Sangue e 1 Corpo de Despertar Hiperdimensional para concluir na Dificuldade ou dificuldade de loucura"
@@ -7502,17 +7518,8 @@ local Text_Task = readonly({
   Task_130213_Desc = {
     Text = "Com Corpos de despertar do caos, vença duas vezes em \"renascimento de cabeça para baixo\""
   },
-  Task_130412_Desc = {
-    Text = "Obtenha o Ogier da Origem ativando o Despertar Espiritual 2"
-  },
-  Task_130412_Name = {
-    Text = "Obtenha o Ogier da Origem ativando o Despertar Espiritual 2"
-  },
-  Task_130412_UnlockCondDesc = {
-    Text = "Atividade @despertador origem Ogier pacote de iluminação 2 Atividade"
-  },
   Task_130413_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_130414_Desc = {
     Text = "Obtenha Shaye ao ativar 2"
@@ -7532,96 +7539,39 @@ local Text_Task = readonly({
   Task_130416_UnlockCondDesc = {
     Text = "Atividade @despertador shaye pacote de iluminação 2 Atividade"
   },
-  Task_130417_Desc = {
-    Text = "Obtenha Satogua ao ativar 2 Despertar Espiritual"
-  },
-  Task_130417_Name = {
-    Text = "Obtenha Satogua ao ativar 2 Despertar Espiritual"
-  },
-  Task_130417_UnlockCondDesc = {
-    Text = "Atividade @despertador Satorguia pacote de iluminação 2 Atividade"
-  },
-  Task_130418_Desc = {
-    Text = "Obtém 6 níveis de Iluminação ao obter Satogua"
-  },
-  Task_130418_Name = {
-    Text = "Obtém 6 níveis de Iluminação ao obter Satogua"
-  },
-  Task_130418_UnlockCondDesc = {
-    Text = "Atividade @despertador Satorguia pacote de iluminação 2 Atividade"
-  },
-  Task_130420_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_130421_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
   Task_130424_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_130425_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_130427_Desc = {
-    Text = "Obtenha Ogier ao ativar o Despertar Espiritual 6"
-  },
-  Task_130427_Name = {
-    Text = "Obtenha Ogier ao ativar o Despertar Espiritual 6"
-  },
-  Task_130427_UnlockCondDesc = {
-    Text = "Atividade @despertador origem Ogier pacote de iluminação 2 Atividade"
-  },
-  Task_130429_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_130440_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_130441_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_130442_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_130446_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_130447_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_130448_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_130459_Desc = {
-    Text = "A taxa de sincronização do Ogier de Origem atingiu o nível 10"
-  },
-  Task_130460_Desc = {
-    Text = "A afinidade de Satogua atingiu o nível 10"
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_130461_Desc = {
     Text = "A afinidade de Saya atingiu o nível 10"
   },
   Task_130555_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_130555_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_130556_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_130556_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_130557_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_130557_Name = {Text = "1 Vitória"},
+  Task_130557_Name = {Text = "1 vitória"},
   Task_130558_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_130558_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_130950_Desc = {
     Text = "Concluir \"Grande·Vórtice\" no nível de dificuldade Loucura"
@@ -7657,7 +7607,7 @@ local Text_Task = readonly({
     Text = "Concluir qualquer dificuldade de \"Grande·Vórtice\""
   },
   Task_130960_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_130961_Desc = {
     Text = "Mosk e Mar · Concluir"
@@ -7708,7 +7658,7 @@ local Text_Task = readonly({
     Text = "A taxa de sincronização de Mosk atingiu o nível 10"
   },
   Task_130976_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_130977_Desc = {
     Text = "Concluir qualquer dificuldade de \"Descoberta do Companheiro\""
@@ -7723,7 +7673,7 @@ local Text_Task = readonly({
     Text = "Use um Corpo Desperto do Domínio do Caos para vencer 1 vez em \"Mosk e o Mar\""
   },
   Task_130981_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_130982_Desc = {
     Text = "Concluir o nível de loucura de \"Caminho de Retorno\""
@@ -7732,7 +7682,7 @@ local Text_Task = readonly({
     Text = "Use um Corpo Desperto do Ultra Domínio para vencer em \"Mosk e o Mar\" duas vezes"
   },
   Task_130984_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_130985_Desc = {
     Text = "Concluir qualquer dificuldade de \"Momento de Navegação\""
@@ -7766,7 +7716,7 @@ local Text_Task = readonly({
     Text = "Destino Conjugado·Exclusivo por Tempo Limitado"
   },
   Task_131371_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_131372_Desc = {
     Text = "Despertar acumulado 30 vezes"
@@ -7775,37 +7725,37 @@ local Text_Task = readonly({
     Text = "Despertar acumulado 30 vezes"
   },
   Task_131374_Desc = {
-    Text = "Concluir 3 vezes o treinamento diário"
+    Text = "Consumir 1.500 pontos de Lingfétide"
   },
   Task_131375_Desc = {
     Text = "Conclua todas as tarefas de provas semanais em 1 semana"
   },
   Task_131376_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_131377_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_131378_Desc = {
     Text = "Conclua todas as tarefas de provas semanais em 1 semana"
   },
   Task_131379_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_131380_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_131381_Desc = {
-    Text = "Limpar Existência Transcendente uma vez"
+    Text = "Concluir a Existência Transcendental 1 vez"
   },
   Task_131382_Desc = {
-    Text = "Concluir 3 vezes o treinamento diário"
+    Text = "Consumir 1.500 pontos de Lingfétide"
   },
   Task_131383_Desc = {
-    Text = "Limpar Existência Transcendente uma vez"
+    Text = "Concluir a Existência Transcendental 1 vez"
   },
   Task_131384_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_131385_Desc = {
     Text = "Concluir 1 vez a fase de teste do Ryker"
@@ -8388,27 +8338,27 @@ local Text_Task = readonly({
     Text = "Concluir a Navegação na consciência \"Dia da Coroação\""
   },
   Task_132454_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_132454_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_132455_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_132455_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_132456_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_132456_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_132457_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_132457_Name = {Text = "1 Vitória"},
+  Task_132457_Name = {Text = "1 vitória"},
   Task_132689_Desc = {
     Text = "Faça login em um dispositivo PC"
   },
@@ -8452,7 +8402,7 @@ local Text_Task = readonly({
     Text = "Despertar 30 vezes"
   },
   Task_132915_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_132916_Desc = {
     Text = "Concluir 1 vez a fase de teste de Arachne"
@@ -8464,7 +8414,7 @@ local Text_Task = readonly({
     Text = "Login acumulado 1 dia"
   },
   Task_132919_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_132920_Desc = {
     Text = "Atividade Semanal atinge 1000"
@@ -8494,7 +8444,7 @@ local Text_Task = readonly({
     Text = "Login acumulado de 1 dia"
   },
   Task_132932_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 envios"
   },
   Task_132933_Desc = {
     Text = "Pontos de Treinamento da Zona Proibida de Catástrofe de Fusão atingiram 100"
@@ -8509,7 +8459,7 @@ local Text_Task = readonly({
     Text = "Íons Ativos Refinados chegam a 1000"
   },
   Task_133303_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_133304_Desc = {
     Text = "Íons Ativos Refinados chegam a 1000"
@@ -8518,10 +8468,10 @@ local Text_Task = readonly({
     Text = "Jogue um total de 300 cartas"
   },
   Task_133306_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_133307_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_133308_Desc = {
     Text = "Jogue um total de 300 cartas"
@@ -8545,7 +8495,7 @@ local Text_Task = readonly({
     Text = "Complete qualquer Missão Sazonal"
   },
   Task_133315_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_133316_Desc = {
     Text = "Login acumulado 1 dia"
@@ -8560,7 +8510,7 @@ local Text_Task = readonly({
     Text = "Curtir amigo"
   },
   Task_133941_Desc = {
-    Text = "Exausto 180 Menofim"
+    Text = "Gaste 180 menofim"
   },
   Task_133941_Name = {
     Text = "Consumir Energia"
@@ -8572,7 +8522,7 @@ local Text_Task = readonly({
     Text = "Treinamento diário"
   },
   Task_133944_Desc = {
-    Text = "Execute 3 missões"
+    Text = "Executar 3 tarefas"
   },
   Task_133944_Name = {
     Text = "Realizar delegação"
@@ -8584,16 +8534,16 @@ local Text_Task = readonly({
     Text = "Transcrição do pacto"
   },
   Task_133946_Desc = {
-    Text = "Complete Existência Transcendente uma vez"
+    Text = "Concluir 1 vez a Existência Transcendental"
   },
   Task_133946_Name = {
-    Text = "Chefe Semanal"
+    Text = "BOSS Semanal"
   },
   Task_133947_Desc = {
     Text = "Realize 20 Cerimônias de Despertar"
   },
   Task_133947_Name = {
-    Text = "Cartões de Puxar"
+    Text = "Comprar carta"
   },
   Task_133948_Desc = {
     Text = "Consuma 1500 Lingfétide"
@@ -8605,10 +8555,10 @@ local Text_Task = readonly({
     Text = "Consuma 1.000.000 Cupons de ouro rosa"
   },
   Task_133949_Name = {
-    Text = "Spendthrift"
+    Text = "Esbanjar dinheiro"
   },
   Task_134074_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_134074_Desc2 = {
     Text = "Concluir a Investigação de eventos \"Teatro do Destino\""
@@ -8659,10 +8609,10 @@ local Text_Task = readonly({
     Text = "Eco da Obediência II"
   },
   Task_134099_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_134099_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_134121_Desc = {
     Text = "Caraboo atinge Desenvolvimento da personalidade 12"
@@ -8679,14 +8629,8 @@ local Text_Task = readonly({
   Task_134125_Desc = {
     Text = "Saya atinge Desenvolvimento da personalidade 12"
   },
-  Task_134126_Desc = {
-    Text = "Satogua atinge Desenvolvimento da personalidade 12"
-  },
   Task_134127_Desc = {
     Text = "Thais atinge Desenvolvimento da personalidade 12"
-  },
-  Task_134128_Desc = {
-    Text = "O Senhor Adormecido da Origem atinge Desenvolvimento da personalidade 12"
   },
   Task_134129_Desc = {
     Text = "Helot atinge Desenvolvimento da personalidade 12"
@@ -8821,58 +8765,58 @@ local Text_Task = readonly({
     Text = "Miryam atinge Desenvolvimento da personalidade 12"
   },
   Task_134394_Desc = {
-    Text = "Login Cumulativo por 6 dias"
+    Text = "Login acumulado 6 dias"
   },
   Task_134395_Desc = {
-    Text = "Conecte-se por um total de 10 dias"
+    Text = "Login acumulado 10 dias"
   },
   Task_134396_Desc = {
-    Text = "Login realizado por um total de 16 dias"
+    Text = "Login acumulado 16 dias"
   },
   Task_134397_Desc = {
-    Text = "Conecte-se por um total de 7 dias"
+    Text = "Login acumulado 7 dias"
   },
   Task_134398_Desc = {
-    Text = "Conecte-se por um total de 15 dias"
+    Text = "Login acumulado 15 dias"
   },
   Task_134399_Desc = {
-    Text = "Login realizado por um total de 9 dias"
+    Text = "Login acumulado 9 dias"
   },
   Task_134400_Desc = {
-    Text = "Conecte-se por um total de 4 dias"
+    Text = "Login acumulado 4 dias"
   },
   Task_134401_Desc = {
-    Text = "Login Cumulativo de 14 Dias"
+    Text = "Login acumulado 14 dias"
   },
   Task_134402_Desc = {
-    Text = "Faça login por 5 dias acumulados"
+    Text = "Login acumulado 5 dias"
   },
   Task_134403_Desc = {
-    Text = "Login Cumulativo: 11 Dias"
+    Text = "Login acumulado 11 dias"
   },
   Task_134404_Desc = {
-    Text = "Login Cumulativo: 13 Dias"
+    Text = "Login acumulado 13 dias"
   },
   Task_134405_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_134406_Desc = {
-    Text = "Conecte-se por um total de 2 dias"
+    Text = "Login acumulado 2 dias"
   },
   Task_134407_Desc = {
-    Text = "Faça login por 3 dias acumulados"
+    Text = "Login acumulado 3 dias"
   },
   Task_134408_Desc = {
-    Text = "Conecte-se por um total de 8 dias"
+    Text = "Login acumulado 8 dias"
   },
   Task_134409_Desc = {
-    Text = "Login Cumulativo: 12 Dias"
+    Text = "Login acumulado 12 dias"
   },
   Task_135038_Desc = {
-    Text = "Conecte-se ao jogo"
+    Text = "Login no jogo"
   },
   Task_135038_Name = {
-    Text = "Conecte-se ao jogo"
+    Text = "Login no jogo"
   },
   Task_137649_Desc = {
     Text = "Jogue 150 cartas nesta temporada"
@@ -8890,10 +8834,10 @@ local Text_Task = readonly({
     Text = "Jogue um total de 300 cartas"
   },
   Task_138586_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_138587_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_138588_Desc = {
     Text = "Login acumulado 1 dia"
@@ -8908,7 +8852,7 @@ local Text_Task = readonly({
     Text = "Jogue um total de 300 cartas"
   },
   Task_138592_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_138593_Desc = {
     Text = "Íons Ativos Refinados chegam a 1000"
@@ -8926,7 +8870,7 @@ local Text_Task = readonly({
     Text = "Conclua 15 Envios"
   },
   Task_138598_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_138762_Desc = {
     Text = "Após receber \"Elegia que Transcende o Destino\", derrote Nefréia, a \"Rede da Traição\"."
@@ -9070,10 +9014,10 @@ local Text_Task = readonly({
     Text = "Extrair um total de 20000 primordial de prata"
   },
   Task_140191_Desc = {
-    Text = "Acumule 10000 Prata Prime"
+    Text = "Extrair um total de 10000 primordial de prata"
   },
   Task_140192_Desc = {
-    Text = "Acumule 30000 Prata Prime"
+    Text = "Extrair um total de 30000 primordial de prata"
   },
   Task_140306_Desc = {
     Text = "Concluir Conexão multidimensional \"Sementes esquecidas de amor\" na Dificuldade difícil"
@@ -9091,7 +9035,7 @@ local Text_Task = readonly({
     Text = "Jogue um total de 200 cartas"
   },
   Task_140464_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 envios"
   },
   Task_140465_Desc = {
     Text = "Login acumulado de 1 dia"
@@ -9121,19 +9065,19 @@ local Text_Task = readonly({
     Text = "Concluir \"Hidromel e Mirra\" em qualquer dificuldade"
   },
   Task_141316_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_141317_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_141318_Desc = {
     Text = "Concluir \"Solilóquio\" em qualquer dificuldade"
   },
   Task_141319_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_141320_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_141321_Desc = {
     Text = "Vencer 2 vezes em \"A Grande Caçada da Casa\" usando o Corpo Desperto do Domínio da Carne e Sangue"
@@ -9250,7 +9194,7 @@ local Text_Task = readonly({
     Text = "Complete qualquer Missão Sazonal"
   },
   Task_141513_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_141514_Desc = {
     Text = "Conclua 15 Envios"
@@ -9268,19 +9212,19 @@ local Text_Task = readonly({
     Text = "Complete qualquer Missão Sazonal"
   },
   Task_141519_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_141520_Desc = {
     Text = "Íons Ativos Refinados chegam a 1000"
   },
   Task_141521_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_141522_Desc = {
     Text = "Jogue um total de 300 cartas"
   },
   Task_141523_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_141524_Desc = {
     Text = "Despertar 30 vezes"
@@ -9313,13 +9257,13 @@ local Text_Task = readonly({
     Text = "Concluir \"Maçã\" em qualquer dificuldade"
   },
   Task_141806_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Espelho\""
+    Text = "Concluir \"Espelho\" em qualquer dificuldade"
   },
   Task_141807_Desc = {
     Text = "Concluir \"Chave\" em qualquer dificuldade"
   },
   Task_141808_Desc = {
-    Text = "Complete \"Espelho\" em dificuldade Loucura"
+    Text = "Concluir no nível de loucura \"Espelho\""
   },
   Task_141809_Desc = {
     Text = "Concluir \"Coroa\" na dificuldade de loucura"
@@ -9343,7 +9287,7 @@ local Text_Task = readonly({
     Text = "Com Corpos Despertos de Carne e Sangue, vença uma vez em \"Tesouros de Umapati\""
   },
   Task_141816_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Espelho\""
+    Text = "Concluir \"Espelho\" em qualquer dificuldade"
   },
   Task_141817_Desc = {
     Text = "Concluir \"Pena\" na dificuldade de loucura"
@@ -9394,7 +9338,7 @@ local Text_Task = readonly({
     Text = "Vincule um número de telefone ou e-mail em \"Central do Usuário - Completar Perfil\""
   },
   Task_143320_Desc = {
-    Text = "Completar a Navegação na consciência \"Ebwynnos Evermore\" no modo Dificuldade"
+    Text = "Completar a Navegação na consciência \"Ebwynnos Evermore\" na Dificuldade: Difícil"
   },
   Task_143320_Name = {
     Text = "Uma Fresca Noite de Verão · Dificuldade"
@@ -9420,112 +9364,85 @@ local Text_Task = readonly({
     Text = "Ficar em Ebwynnos"
   },
   Task_144311_Desc = {
-    Text = "Ganhe 250/500/750/1000 pts quando 1/2/3/4 Corpos Despertos aprimorados semanais forem implantados. (Atualmente: {s1})"
+    Text = "Obtenha 250/500/750/1000 pts quando 1/2/3/4 Corpos Despertos com Reforço semanal forem mobilizados. (Atualmente: {s1})"
   },
   Task_144311_Name = {
-    Text = "Chamado do Abismo<size=20><color=#747474>Ao entrar em batalha com 1/2/3/4 Corpos Despertos com Reforço, obtenha 250 / 500 / 750 / 1000 pontos </color></size>"
+    Text = "Invocação do Abismo<size=20><color=#747474>Ao mobilizar 1/2/3/4 Corpos Despertos com Reforço, ganhe 250 / 500 / 750 / 1000 pontos </color></size>"
   },
   Task_144312_Desc = {
     Text = "Concluir Navegação na consciência \"Texto temporário\""
   },
   Task_144313_Desc = {
-    Text = "Renascimento de cabeça para baixo·Concluir"
+    Text = "Jornada em Busca do Santo Graal · Conclusão"
   },
   Task_144314_Desc = {
-    Text = "Concluir \"Neurotrauma\" na dificuldade de loucura"
-  },
-  Task_144315_Desc = {
-    Text = "Com Corpos de despertar nas profundezas, vença uma vez em \"renascimento de cabeça para baixo\""
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_144316_Desc = {
-    Text = "Concluir \"Bebida Noturna\" na dificuldade de loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_144317_Desc = {
-    Text = "Concluir \"Bebida Noturna\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144318_Desc = {
-    Text = "Renascimento de cabeça para baixo: Domínio"
+    Text = "Jornada em Busca do Santo Graal · Domínio"
   },
   Task_144319_Desc = {
-    Text = "Concluir \"O Hospital\" em qualquer dificuldade"
-  },
-  Task_144320_Desc = {
-    Text = "Com Corpos de despertar nas profundezas, vença duas vezes em \"renascimento de cabeça para baixo\""
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144321_Desc = {
-    Text = "Concluir \"Mesa de Jantar\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144322_Desc = {
-    Text = "Concluir \"Mesa de Jantar\" na dificuldade de loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_144323_Desc = {
-    Text = "Concluir \"Nosso Lar\" em qualquer dificuldade"
-  },
-  Task_144324_Desc = {
-    Text = "Com Corpos de Despertar Hiperdimensional, vença uma vez em \"renascimento de cabeça para baixo\""
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144325_Desc = {
-    Text = "Concluir \"O Poço\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144326_Desc = {
-    Text = "Concluir \"Nosso Lar\" em qualquer dificuldade"
-  },
-  Task_144327_Desc = {
-    Text = "Com Corpos de despertar do caos, vença duas vezes em \"renascimento de cabeça para baixo\""
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144328_Desc = {
-    Text = "Concluir \"O Hospital\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144329_Desc = {
-    Text = "Concluir \"O Poço\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144330_Desc = {
-    Text = "Concluir \"Na Escola\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144331_Desc = {
-    Text = "Concluir \"Neurotrauma\" em qualquer dificuldade"
-  },
-  Task_144332_Desc = {
-    Text = "Complete todas as conquistas de \"renascimento de cabeça para baixo·Concluir\""
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144333_Desc = {
-    Text = "Concluir \"Mesa de Jantar\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144334_Desc = {
-    Text = "Concluir \"Na Escola\" na dificuldade de loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_144335_Desc = {
-    Text = "Concluir \"Nosso Lar\" na dificuldade de loucura"
-  },
-  Task_144336_Desc = {
-    Text = "Com Corpos Despertos de Carne e Sangue, vença uma vez em \"renascimento de cabeça para baixo\""
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_144337_Desc = {
-    Text = "Concluir \"Neurotrauma\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144338_Desc = {
-    Text = "Concluir \"Na Escola\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144339_Desc = {
-    Text = "Concluir \"Bebida Noturna\" em qualquer dificuldade"
-  },
-  Task_144340_Desc = {
-    Text = "Com Corpos Despertos de Carne e Sangue, vença duas vezes em \"renascimento de cabeça para baixo\""
-  },
-  Task_144341_Desc = {
-    Text = "Com Corpos de despertar do caos, vença uma vez em \"renascimento de cabeça para baixo\""
-  },
-  Task_144342_Desc = {
-    Text = "Com Corpos de Despertar Hiperdimensional, vença duas vezes em \"renascimento de cabeça para baixo\""
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_144343_Desc = {
-    Text = "Renascimento de cabeça para baixo·Loucura"
+    Text = "Jornada em Busca do Santo Graal · Loucura"
   },
   Task_144344_Desc = {
-    Text = "Concluir \"O Poço\" na dificuldade de loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_144345_Desc = {
-    Text = "Concluir \"O Hospital\" na dificuldade de loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_144360_Desc = {
     Text = "Jogue um total de 300 cartas"
@@ -9534,7 +9451,7 @@ local Text_Task = readonly({
     Text = "Complete qualquer Missão Sazonal"
   },
   Task_144362_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_144363_Desc = {
     Text = "Conclua 15 Envios"
@@ -9546,7 +9463,7 @@ local Text_Task = readonly({
     Text = "Despertar 30 vezes"
   },
   Task_144366_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_144367_Desc = {
     Text = "Login acumulado 1 dia"
@@ -9567,16 +9484,16 @@ local Text_Task = readonly({
     Text = "Despertar 30 vezes"
   },
   Task_144373_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_144374_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_144375_Desc = {
     Text = "Login acumulado 1 dia"
   },
   Task_145388_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_145389_Desc = {
     Text = "Com Corpos Despertos do Domínio do Mar Profundo, vencer duas vezes em \"Ganância e Sede de Sangue\""
@@ -9606,7 +9523,7 @@ local Text_Task = readonly({
     Text = "Evento @ Corpo Desperto Lotan: Cetarcon Pacote de Despertar Espiritual 2 Evento"
   },
   Task_145397_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_145398_Desc = {
     Text = "A Taxa de Sincronização de Lotan: Cetarcon atinge o Nível 10"
@@ -9633,10 +9550,10 @@ local Text_Task = readonly({
     Text = "Com Corpos Despertos do Domínio do Caos, vencer duas vezes em \"Ganância e Sede de Sangue\""
   },
   Task_145406_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_145408_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_145409_Desc = {
     Text = "Concluir \"Coroa do Desejo\" em qualquer dificuldade"
@@ -9701,212 +9618,89 @@ local Text_Task = readonly({
   Task_145479_Name = {
     Text = "Eu Sou a Tempestade"
   },
-  Task_145576_Desc = {
-    Text = "Texto Temporário · Exclusivo por Tempo Limitado"
-  },
   Task_145578_Desc = {
     Text = "Miríade de Desejos: Limitado Exclusivo"
   },
   Task_146542_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_146543_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_146544_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_146545_Desc = {
-    Text = "Concluir Capítulo das Estrelas 6-8"
+    Text = "Concluir Capítulo das Estrelas 6-9"
   },
   Task_146546_Desc = {
-    Text = "Concluir Capítulo das Estrelas Capítulo 6 \"Quando a Montanha Festeja\": Dificuldade"
+    Text = "Conclua a Operação de investigação da Parte 2, Capítulo 6 \"Quando a Montanha Festeja\" na dificuldade Difícil"
   },
   Task_146547_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_146548_Desc = {
-    Text = "Concluir Capítulo das Estrelas Capítulo 6 \"Quando a Montanha Festeja\": Dificuldade"
+    Text = "Conclua a Operação de investigação da Parte 2, Capítulo 6 \"Quando a Montanha Festeja\" na dificuldade Difícil"
   },
   Task_146549_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_146550_Desc = {
-    Text = "Concluir Capítulo das Estrelas 6-8"
+    Text = "Concluir Capítulo das Estrelas 6-9"
   },
   Task_146552_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_146553_Desc = {
-    Text = "Concluir Capítulo das Estrelas Capítulo 6 \"Quando a Montanha Festeja\""
+    Text = "Conclua a Operação de investigação da Parte 2, Capítulo 6 \"Quando a Montanha Festeja\""
   },
   Task_146554_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_146555_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_146556_Desc = {
-    Text = "Concluir o Capítulo das Estrelas, Capítulo 6 6-5 em Dificuldade"
+    Text = "Concluir Capítulo das Estrelas 6-5: Dificuldade"
   },
   Task_146557_Desc = {
-    Text = "Concluir o Capítulo das Estrelas, Capítulo 6 6-5 em Dificuldade"
+    Text = "Concluir Capítulo das Estrelas 6-5: Dificuldade"
   },
   Task_146558_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_146559_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_146560_Desc = {
-    Text = "Concluir Capítulo das Estrelas Capítulo 6 \"Quando a Montanha Festeja\""
-  },
-  Task_146801_Desc = {
-    Text = "Usando o Despertador do reino do mar profundo ganhou 1 vez em \"Texto Temporário\""
-  },
-  Task_146802_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146803_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
-  },
-  Task_146804_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146805_Desc = {
-    Text = "Usando o Despertador do reino Caro ganhou 2 vezes em \"Texto Temporário\""
-  },
-  Task_146806_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146807_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146808_Desc = {
-    Text = "Concluir a Imersão na consciência \"Cinco Dias de Conversa\""
-  },
-  Task_146809_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146810_Desc = {
-    Text = "Usando o Despertador do reino do mar profundo ganhou 2 vezes em \"Texto Temporário\""
-  },
-  Task_146811_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146812_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146813_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146814_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146815_Desc = {
-    Text = "Usando o Despertador do reino Caos ganhou 1 vez em \"Texto Temporário\""
-  },
-  Task_146816_Desc = {
-    Text = "Usando o Despertador do reino Ultra ganhou 1 vez em \"Texto Temporário\""
-  },
-  Task_146817_Desc = {
-    Text = "Texto temporário · Conclusão"
-  },
-  Task_146818_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146819_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146820_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146821_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
-  },
-  Task_146822_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
-  },
-  Task_146823_Desc = {
-    Text = "Texto temporário · Reino"
-  },
-  Task_146824_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
-  },
-  Task_146825_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
-  },
-  Task_146826_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146827_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146828_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
-  },
-  Task_146829_Desc = {
-    Text = "Usando o Despertador do reino Caos ganhou 2 vezes em \"Texto Temporário\""
-  },
-  Task_146830_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
-  },
-  Task_146831_Desc = {
-    Text = "Usando o Despertador do reino Ultra ganhou 2 vezes em \"Texto Temporário\""
-  },
-  Task_146832_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146833_Desc = {
-    Text = "Usando o Despertador do reino Caro ganhou 1 vez em \"Texto Temporário\""
-  },
-  Task_146834_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146835_Desc = {
-    Text = "Texto temporário·Loucura"
-  },
-  Task_146836_Desc = {
-    Text = "Completar todas as conquistas de \"Texto Temporário · Limpar\""
-  },
-  Task_146837_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
-  },
-  Task_146838_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
-  },
-  Task_146839_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
-  },
-  Task_146840_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Conclua a Operação de investigação da Parte 2, Capítulo 6 \"Quando a Montanha Festeja\""
   },
   Task_147442_Desc = {
-    Text = "Usando o Despertador do reino Caro ganhou 2 vezes em \"Texto Temporário\""
+    Text = "Use o despertador do Domínio da Carne duas vezes em \"Texto Temporário\""
   },
   Task_147443_Desc = {
     Text = "Taxa de Sincronização de Tinct: Vespera atinge o Nível 10"
   },
   Task_147444_Desc = {
-    Text = "Usando o Despertador do reino do mar profundo ganhou 1 vez em \"Texto Temporário\""
+    Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Texto Temporário\" uma vez"
   },
   Task_147450_Desc = {
     Text = "Concluir Navegação na consciência \"Texto temporário\""
   },
   Task_147451_Desc = {
-    Text = "Usando o Despertador do reino Ultra ganhou 1 vez em \"Texto Temporário\""
+    Text = "Use um despertador do Ultra Domínio em \"Texto Temporário\" uma vez"
   },
   Task_147452_Desc = {
-    Text = "Usando o Despertador do reino Caos ganhou 1 vez em \"Texto Temporário\""
+    Text = "Use um despertador do Domínio do Caos para vencer 1 vez em \"Texto Temporário\""
   },
   Task_147453_Desc = {
-    Text = "Usando o Despertador do reino do mar profundo ganhou 2 vezes em \"Texto Temporário\""
+    Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Texto Temporário\" duas vezes"
   },
   Task_147454_Desc = {
-    Text = "Usando o Despertador do reino Caro ganhou 1 vez em \"Texto Temporário\""
+    Text = "Use um despertador do Domínio da Carne para vencer em \"Texto Temporário\" uma vez"
   },
   Task_147456_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_147458_Desc = {
     Text = "Despertar Espiritual 2 ao obter Tinct: Vespera"
@@ -9918,13 +9712,7 @@ local Text_Task = readonly({
     Text = "Atividade@Pacote de Despertar Espiritual do Corpo Desperto Tinct: Vespera 2 Atividade"
   },
   Task_147461_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_147464_Desc = {
-    Text = "Conclua a errância \"Texto Temporário\""
-  },
-  Task_147464_Name = {
-    Text = "Texto temporário"
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_147465_Desc = {
     Text = "Despertar Espiritual 6 ao obter Tinct: Vespera"
@@ -9939,156 +9727,120 @@ local Text_Task = readonly({
     Text = "Tinct: Vespera atinge aprofundar de Personalidade 12"
   },
   Task_147472_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_147474_Desc = {
-    Text = "Usando o Despertador do reino Caos ganhou 2 vezes em \"Texto Temporário\""
+    Text = "Use um despertador do Domínio do Caos em \"Texto Temporário\" duas vezes"
   },
   Task_147475_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_147476_Desc = {
-    Text = "Completar todas as conquistas de \"Texto Temporário · Limpar\""
-  },
-  Task_147478_Desc = {
-    Text = "Concluir a Navegação na consciência \"Texto Temporário\" na dificuldade Dificuldade"
-  },
-  Task_147478_Name = {
-    Text = "Texto Temporário·Difícil"
+    Text = "Completar todas as conquistas de \"Texto Temporário · Finalizar\""
   },
   Task_147483_Desc = {
-    Text = "Usando o Despertador do reino Ultra ganhou 2 vezes em \"Texto Temporário\""
+    Text = "Use o despertador do Ultra Domínio para vencer duas vezes em \"Texto Temporário\""
   },
   Task_147552_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147553_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147554_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147555_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147556_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_147557_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147558_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147559_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147560_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_147561_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147562_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_147563_Desc = {
-    Text = "Texto temporário·Loucura"
+    Text = "Texto Temporário·Loucura"
   },
   Task_147564_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147565_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147566_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147567_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_147568_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_147569_Desc = {
-    Text = "Texto temporário · Reino"
+    Text = "Texto Temporário·Domínio"
   },
   Task_147570_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147571_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147572_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_147573_Desc = {
-    Text = "Completar o \"Texto Temporário\" no nível de dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
   },
   Task_147574_Desc = {
-    Text = "Texto temporário · Conclusão"
+    Text = "Texto Temporário·Concluir"
   },
   Task_147575_Desc = {
-    Text = "Completar \"Texto Temporário\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
   },
   Task_147676_Desc = {
-    Text = "Nível do jogador chega ao Nível 2"
+    Text = "Aumente o Nível do Guardião do segredo pela primeira vez"
   },
   Task_147676_Name = {
-    Text = "(A ser embalado)"
+    Text = "A Primeira Lição"
   },
   Task_147677_Desc = {
-    Text = "Possuir 1 Corpo Desperto de Nível 10"
+    Text = "Aumente o Nível do Corpo Desperto pela primeira vez"
   },
   Task_147677_Name = {
-    Text = "(A ser embalado)"
+    Text = "Espíritos Tomam Forma"
   },
   Task_147678_Desc = {
     Text = "Concluir a Investigação de eventos \"Dia de Matrícula\""
   },
   Task_147678_Name = {
-    Text = "(A ser embalado)"
+    Text = "Uma Longa Noite pela Frente"
   },
   Task_147679_Desc = {
-    Text = "Possuir 5 Corpos Despertos"
+    Text = "Desperte pela primeira vez"
   },
-  Task_147679_Name = {
-    Text = "(A ser embalado)"
-  },
-  Task_147894_Desc = {
-    Text = "Texto temporário"
-  },
-  Task_147894_Name = {Text = "Alvo"},
+  Task_147679_Name = {Text = "Do Além"},
   Task_147895_Desc = {
     Text = "Conclua a Trama Principal \"Quando a Montanha Festeja\" no Modo Difícil"
   },
   Task_147895_Name = {
     Text = "Repouso a 8.840 Metros: Dificuldade"
   },
-  Task_147896_Desc = {
-    Text = "Texto temporário"
-  },
-  Task_147896_Name = {Text = "Alvo"},
-  Task_147897_Desc = {
-    Text = "Texto temporário"
-  },
-  Task_147897_Name = {Text = "Alvo"},
-  Task_147898_Desc = {
-    Text = "Texto temporário"
-  },
-  Task_147898_Name = {Text = "Alvo"},
-  Task_147899_Desc = {
-    Text = "Texto temporário"
-  },
-  Task_147899_Name = {Text = "Alvo"},
-  Task_147900_Desc = {
-    Text = "Texto temporário"
-  },
-  Task_147900_Name = {Text = "Alvo"},
-  Task_147901_Desc = {
-    Text = "Texto temporário"
-  },
-  Task_147901_Name = {Text = "Alvo"},
   Task_147902_Desc = {
     Text = "Ressoe 9 vezes no evento de investigação \"@1@2\""
   },
@@ -10098,14 +9850,6 @@ local Text_Task = readonly({
   Task_147902_Name2 = {
     Text = "Rito Sétuplo dos Ingênuos IV"
   },
-  Task_147903_Desc = {
-    Text = "Texto temporário"
-  },
-  Task_147903_Name = {Text = "Alvo"},
-  Task_147904_Desc = {
-    Text = "Texto temporário"
-  },
-  Task_147904_Name = {Text = "Alvo"},
   Task_147905_Desc = {
     Text = "Ressoe 3 vezes no evento de investigação \"@1@2\""
   },
@@ -10116,7 +9860,7 @@ local Text_Task = readonly({
     Text = "Rito Sétuplo dos Ingênuos"
   },
   Task_147906_Desc = {
-    Text = "Resonou 7 vezes no evento de investigação \"@1@2\""
+    Text = "Ressoe 7 vezes no evento de investigação \"@1@2\""
   },
   Task_147906_Desc2 = {
     Text = "Ressoar 9 vezes na Trama Principal \"Quando a Montanha Festeja\""
@@ -10134,7 +9878,7 @@ local Text_Task = readonly({
     Text = "Rito Sétuplo dos Ingênuos II"
   },
   Task_147908_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_147908_Desc2 = {
     Text = "Conclua a Trama Principal \"Quando a Montanha Festeja\""
@@ -10142,19 +9886,11 @@ local Text_Task = readonly({
   Task_147908_Name2 = {
     Text = "Repouso a 8.840 Metros"
   },
-  Task_147909_Desc = {
-    Text = "Texto temporário"
-  },
-  Task_147909_Name = {Text = "Alvo"},
-  Task_147910_Desc = {
-    Text = "Texto temporário"
-  },
-  Task_147910_Name = {Text = "Alvo"},
   Task_148121_Desc = {
     Text = "Conclua 15 Envios"
   },
   Task_148122_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_148123_Desc = {
     Text = "Login acumulado 1 dia"
@@ -10172,7 +9908,7 @@ local Text_Task = readonly({
     Text = "Complete qualquer Missão Sazonal"
   },
   Task_148128_Desc = {
-    Text = "Efeito regional d de Treinamento Especial alcançado 100"
+    Text = "Conclua 2 semanas de provas semanais"
   },
   Task_148129_Desc = {
     Text = "Despertar 30 vezes"
@@ -10181,13 +9917,13 @@ local Text_Task = readonly({
     Text = "Conclua 15 Envios"
   },
   Task_148131_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_148132_Desc = {
     Text = "Íons Ativos Refinados chegam a 1000"
   },
   Task_148133_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_148134_Desc = {
     Text = "Jogue um total de 300 cartas"
@@ -10198,331 +9934,1085 @@ local Text_Task = readonly({
   Task_148136_Desc = {
     Text = "Jogue um total de 300 cartas"
   },
-  Task_148489_Desc = {
-    Text = "Completar a Imersão na consciência \"Cinco Dias de Conversa\""
+  Task_148901_Desc = {
+    Text = "Use os Corpos Despertados do Domínio Transdimensional para vencer 1 vez em \"Jornada em Busca do Santo Graal\""
   },
-  Task_148489_Name = {
-    Text = "O Triunfo dos Desterrados"
+  Task_148903_Desc = {
+    Text = "Conclua \"Retorno à Luz\" na Dificuldade Loucura"
   },
-  Task_148490_Desc = {
-    Text = "Completar a Imersão na consciência \"Cinco Dias de Conversa\" no modo Dificuldade"
+  Task_148904_Desc = {
+    Text = "Conclua \"O Cavaleiro Intangível\" em qualquer dificuldade"
   },
-  Task_148490_Name = {
-    Text = "O Triunfo dos Desterrados·Dificuldade"
+  Task_148905_Desc = {
+    Text = "Conclua \"Confins do Ermo\" em qualquer dificuldade"
   },
-  Task_149335_Desc = {
-    Text = "Matar o dragão"
+  Task_148906_Desc = {
+    Text = "Use os Corpos Despertados do Domínio de Carne para vencer 1 vez em \"Jornada em Busca do Santo Graal\""
   },
-  Task_149335_Name = {Text = "Alvo"},
+  Task_148907_Desc = {
+    Text = "Conclua \"O Encontro Não Realizado\" na Dificuldade Loucura"
+  },
+  Task_148908_Desc = {
+    Text = "Conclua \"O Cavaleiro Intangível\" na Dificuldade Loucura"
+  },
+  Task_148909_Desc = {
+    Text = "Conclua \"Tentação da Sombra Demoníaca\" em qualquer dificuldade"
+  },
+  Task_148910_Desc = {
+    Text = "Conclua \"Confins do Ermo\" na Dificuldade Loucura"
+  },
+  Task_148911_Desc = {
+    Text = "Conclua \"Ossos Restantes da Guerra\" em qualquer dificuldade"
+  },
+  Task_148912_Desc = {
+    Text = "Conclua \"Assento Perigoso\" em qualquer dificuldade"
+  },
+  Task_148913_Desc = {
+    Text = "Conclua \"Ossos Restantes da Guerra\" na Dificuldade Loucura"
+  },
+  Task_148914_UnlockCondDesc = {
+    Text = "Por favor, obtenha o pacote anterior primeiro"
+  },
+  Task_148915_Desc = {
+    Text = "Conclua \"Torre Negra\" na Dificuldade Loucura"
+  },
+  Task_148916_Desc = {
+    Text = "A Taxa de Sincronização de Ogier: Juramentado atinge o Nível 10"
+  },
+  Task_148917_Desc = {
+    Text = "Conclua \"Torre Negra\" em qualquer dificuldade"
+  },
+  Task_148918_Desc = {
+    Text = "Conclua \"Peregrinação ao Ressentimento\" na Dificuldade Loucura"
+  },
+  Task_148919_Desc = {
+    Text = "Use os Corpos Despertados do Domínio do Mar Profundo para vencer 2 vezes em \"Jornada em Busca do Santo Graal\""
+  },
+  Task_148920_Desc = {
+    Text = "Conclua \"Peregrinação ao Ressentimento\" em qualquer dificuldade"
+  },
+  Task_148921_Desc = {
+    Text = "Conclua \"Confins do Ermo\" em qualquer dificuldade"
+  },
+  Task_148922_Desc = {
+    Text = "Conclua \"O Encontro Não Realizado\" em qualquer dificuldade"
+  },
+  Task_148923_Desc = {
+    Text = "Jornada em Busca do Santo Graal · Loucura"
+  },
+  Task_148924_Desc = {
+    Text = "Despertar Espiritual 2 ao obter Ogier · Quebrador de Juramentos"
+  },
+  Task_148924_Name = {
+    Text = "Despertar Espiritual 2 ao obter Ogier · Quebrador de Juramentos"
+  },
+  Task_148924_UnlockCondDesc = {
+    Text = "Evento@Evento de Pacote de Despertar Espiritual 2 do Corpo Desperto Ogier · Quebrador de Juramentos"
+  },
+  Task_148926_Desc = {
+    Text = "Conclua \"Tentação da Sombra Demoníaca\" em qualquer dificuldade"
+  },
+  Task_148927_Desc = {
+    Text = "Conclua todas as conquistas de \"Jornada em Busca do Santo Graal · Conclusão\""
+  },
+  Task_148928_Desc = {
+    Text = "Jornada em Busca do Santo Graal · Conclusão"
+  },
+  Task_148929_Desc = {
+    Text = "Conclua \"Ossos Restantes da Guerra\" em qualquer dificuldade"
+  },
+  Task_148930_Desc = {
+    Text = "Use os Corpos Despertados do Domínio Transdimensional para vencer 2 vezes em \"Jornada em Busca do Santo Graal\""
+  },
+  Task_148931_Desc = {
+    Text = "Conclua \"Assento Perigoso\" na Dificuldade Loucura"
+  },
+  Task_148933_Desc = {
+    Text = "Use os Corpos Despertados do Domínio do Mar Profundo para vencer 1 vez em \"Jornada em Busca do Santo Graal\""
+  },
+  Task_148934_Desc = {
+    Text = "Conclua \"Retorno à Luz\" em qualquer dificuldade"
+  },
+  Task_148935_Desc = {
+    Text = "Conclua \"O Encontro Não Realizado\" em qualquer dificuldade"
+  },
+  Task_148936_Desc = {
+    Text = "Conclua \"Retorno à Luz\" em qualquer dificuldade"
+  },
+  Task_148937_Desc = {
+    Text = "Conclua \"Assento Perigoso\" em qualquer dificuldade"
+  },
+  Task_148938_Desc = {
+    Text = "Use os Corpos Despertados do Domínio do Caos para vencer 1 vez em \"Jornada em Busca do Santo Graal\""
+  },
+  Task_148939_Desc = {
+    Text = "Use os Corpos Despertados do Domínio de Carne para vencer 2 vezes em \"Jornada em Busca do Santo Graal\""
+  },
+  Task_148940_UnlockCondDesc = {
+    Text = "Por favor, obtenha o pacote anterior primeiro"
+  },
+  Task_148941_Desc = {
+    Text = "Conclua \"Tentação da Sombra Demoníaca\" na Dificuldade Loucura"
+  },
+  Task_148942_Desc = {
+    Text = "Concluir a Imersão na consciência \"Cinco Dias de Conversa\""
+  },
+  Task_148943_Desc = {
+    Text = "Jornada em Busca do Santo Graal · Domínio"
+  },
+  Task_148944_Desc = {
+    Text = "Conclua \"Torre Negra\" em qualquer dificuldade"
+  },
+  Task_148945_UnlockCondDesc = {
+    Text = "Por favor, obtenha o pacote anterior primeiro"
+  },
+  Task_148946_Desc = {
+    Text = "Conclua \"Peregrinação ao Ressentimento\" em qualquer dificuldade"
+  },
+  Task_148947_Desc = {
+    Text = "Despertar Espiritual 6 ao obter Ogier · Quebrador de Juramentos"
+  },
+  Task_148947_Name = {
+    Text = "Despertar Espiritual 6 ao obter Ogier · Quebrador de Juramentos"
+  },
+  Task_148947_UnlockCondDesc = {
+    Text = "Evento@Evento de Pacote de Despertar Espiritual 2 do Corpo Desperto Ogier · Quebrador de Juramentos"
+  },
+  Task_148948_Desc = {
+    Text = "Use os Corpos Despertados do Domínio do Caos para vencer 2 vezes em \"Jornada em Busca do Santo Graal\""
+  },
+  Task_148949_UnlockCondDesc = {
+    Text = "Por favor, obtenha o pacote anterior primeiro"
+  },
+  Task_148950_Desc = {
+    Text = "Conclua \"O Cavaleiro Intangível\" em qualquer dificuldade"
+  },
   Task_149989_Desc = {
     Text = "Concluir Capítulo das Estrelas 6-1"
   },
   Task_149990_Desc = {
-    Text = "Origem Ogier atinge aprofundamento de personalidade 12"
+    Text = "Ogier: Juramentado atinge o Surge de Consciência 12"
+  },
+  Task_150430_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_150430_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_150431_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_150431_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_150432_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_150432_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_150433_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_150433_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_150434_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_150434_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_150435_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_150435_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_150436_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_150436_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_150437_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_150437_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_150438_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_150438_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_150439_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_150439_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_150525_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_150526_Desc = {
+    Text = "Vida não inferior a 60% ao concluir"
+  },
+  Task_150612_Desc = {
+    Text = "Com todos os seus tesouros gravemente danificados, derrote o \"Verme da Montanha\" em 15 turnos."
+  },
+  Task_150612_Name = {
+    Text = "Alinhamento das Sete Estrelas·Oculto"
+  },
+  Task_150931_Name = {
+    Text = "Reconcluir o Nível secundário Normal 5 de Ogier · Quebrador de Juramentos"
+  },
+  Task_151264_Desc = {
+    Text = "Despertar 30 vezes"
+  },
+  Task_151265_Desc = {
+    Text = "Login acumulado 1 dia"
+  },
+  Task_151266_Desc = {
+    Text = "Jogue um total de 300 cartas"
+  },
+  Task_151267_Desc = {
+    Text = "Despertar 30 vezes"
+  },
+  Task_151268_Desc = {
+    Text = "Usar assistência 3 vezes"
+  },
+  Task_151269_Desc = {
+    Text = "Conclua 15 Envios"
+  },
+  Task_151270_Desc = {
+    Text = "Conclua 2 semanas de provas semanais"
+  },
+  Task_151271_Desc = {
+    Text = "Conclua 2 semanas de provas semanais"
+  },
+  Task_151272_Desc = {
+    Text = "Usar assistência 3 vezes"
+  },
+  Task_151273_Desc = {
+    Text = "Complete qualquer Missão Sazonal"
+  },
+  Task_151274_Desc = {
+    Text = "Íons Ativos Refinados chegam a 1000"
+  },
+  Task_151275_Desc = {
+    Text = "Conclua 15 Envios"
+  },
+  Task_151276_Desc = {
+    Text = "Login acumulado 1 dia"
+  },
+  Task_151277_Desc = {
+    Text = "Íons Ativos Refinados chegam a 1000"
+  },
+  Task_151278_Desc = {
+    Text = "Complete qualquer Missão Sazonal"
+  },
+  Task_151279_Desc = {
+    Text = "Jogue um total de 300 cartas"
+  },
+  Task_151306_Desc = {
+    Text = "Hora da Bruxa Sorrateira: Exclusivo Limitado"
+  },
+  Task_151307_Desc = {
+    Text = "Hora da Bruxa Sorrateira VII"
+  },
+  Task_151308_Desc = {
+    Text = "Hora da Bruxa Sorrateira II"
+  },
+  Task_151309_Desc = {
+    Text = "Hora da Bruxa Sorrateira III"
+  },
+  Task_151311_Desc = {
+    Text = "Hora da Bruxa Sorrateira I"
+  },
+  Task_151313_Desc = {
+    Text = "Hora da Bruxa Sorrateira VI"
+  },
+  Task_151315_Desc = {
+    Text = "Hora da Bruxa Sorrateira V"
+  },
+  Task_151318_Desc = {
+    Text = "Hora da Bruxa Sorrateira IV"
+  },
+  Task_151321_Desc = {
+    Text = "Hora da Bruxa Sorrateira: Grátis"
+  },
+  Task_151358_Desc = {
+    Text = "Vença a batalha final em até 10 turnos"
+  },
+  Task_151469_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_151469_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_151470_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_151470_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_151471_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_151471_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_151472_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_151472_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_151473_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_151473_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_151474_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_151474_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_151475_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_151475_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_151476_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_151476_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_151477_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_151477_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_151478_Desc = {
+    Text = "Não acione o conhecimento emergencial"
+  },
+  Task_151478_Name = {
+    Text = "Aprovação perfeita"
+  },
+  Task_151857_Desc = {
+    Text = "Concluir \"O Amanhecer Chegou\" em qualquer dificuldade"
+  },
+  Task_151858_Desc = {
+    Text = "Concluir \"Os Assassinos\" em qualquer dificuldade"
+  },
+  Task_151859_Desc = {
+    Text = "Concluir todas as tarefas de \"Noite de Mistério e Assassinato\""
+  },
+  Task_151860_Desc = {
+    Text = "Concluir \"A Vidente\" em qualquer dificuldade"
+  },
+  Task_151861_Desc = {
+    Text = "Concluir \"O Cavaleiro\" em qualquer dificuldade"
+  },
+  Task_151862_Desc = {
+    Text = "Noite de Mistério e Assassinato·Concluir"
+  },
+  Task_151863_Desc = {
+    Text = "Vencer 1 vez em \"Noite de Mistério e Assassinato\" com Corpos Despertos do Domínio da Carne e Sangue"
+  },
+  Task_151864_Desc = {
+    Text = "Despertar Espiritual 6 ao obter Vivian"
+  },
+  Task_151864_Name = {
+    Text = "Despertar Espiritual 6 ao obter Vivian"
+  },
+  Task_151864_UnlockCondDesc = {
+    Text = "Evento@Evento de Pacote de Despertar Espiritual 2 do Corpo Desperto Vivian"
+  },
+  Task_151865_Desc = {
+    Text = "Vencer 1 vez em \"Noite de Mistério e Assassinato\" com Corpos Despertos do Ultra"
+  },
+  Task_151866_Desc = {
+    Text = "Concluir \"A Bruxa\" em qualquer dificuldade"
+  },
+  Task_151867_Desc = {
+    Text = "Concluir \"A Vidente\" em qualquer dificuldade"
+  },
+  Task_151868_Desc = {
+    Text = "Concluir \"O Amanhecer Chegou\" na dificuldade de loucura"
+  },
+  Task_151869_Desc = {
+    Text = "Concluir \"O Cavaleiro\" na dificuldade de loucura"
+  },
+  Task_151870_Desc = {
+    Text = "Concluir \"A Bruxa\" na dificuldade de loucura"
+  },
+  Task_151872_Desc = {
+    Text = "Vencer 2 vezes em \"Noite de Mistério e Assassinato\" com Corpos Despertos do Domínio da Carne e Sangue"
+  },
+  Task_151874_Desc = {
+    Text = "Noite de Mistério e Assassinato·Domínio"
+  },
+  Task_151875_Desc = {
+    Text = "Concluir a Navegação na consciência \"Os Diários de uma Princesa\""
+  },
+  Task_151876_Desc = {
+    Text = "Vencer 1 vez em \"Noite de Mistério e Assassinato\" com Corpos Despertos do Caos"
+  },
+  Task_151877_Desc = {
+    Text = "Concluir \"O Caçador\" em qualquer dificuldade"
+  },
+  Task_151878_Desc = {
+    Text = "Concluir \"A Noite Cai, Olhos Fechados\" na dificuldade de loucura"
+  },
+  Task_151879_Desc = {
+    Text = "Concluir \"O Caçador\" em qualquer dificuldade"
+  },
+  Task_151880_Desc = {
+    Text = "Concluir \"O Vidente\" na dificuldade de loucura"
+  },
+  Task_151881_Desc = {
+    Text = "Despertar Espiritual 2 ao obter Vivian"
+  },
+  Task_151881_Name = {
+    Text = "Despertar Espiritual 2 ao obter Vivian"
+  },
+  Task_151881_UnlockCondDesc = {
+    Text = "Evento@Evento de Pacote de Despertar Espiritual 2 do Corpo Desperto Vivian"
+  },
+  Task_151882_Desc = {
+    Text = "Vencer 2 vezes em \"Noite de Mistério e Assassinato\" com Corpos Despertos do Mar Profundo"
+  },
+  Task_151883_UnlockCondDesc = {
+    Text = "Por favor, obtenha o pacote anterior primeiro"
+  },
+  Task_151884_UnlockCondDesc = {
+    Text = "Por favor, obtenha o pacote anterior primeiro"
+  },
+  Task_151885_Desc = {
+    Text = "Concluir \"Os Assassinos\" na dificuldade de loucura"
+  },
+  Task_151886_Desc = {
+    Text = "Concluir \"A Noite Cai, Olhos Fechados\" em qualquer dificuldade"
+  },
+  Task_151887_Desc = {
+    Text = "Concluir \"A Noite Cai, Olhos Fechados\" em qualquer dificuldade"
+  },
+  Task_151889_UnlockCondDesc = {
+    Text = "Por favor, obtenha o pacote anterior primeiro"
+  },
+  Task_151890_Desc = {
+    Text = "Concluir \"O Cavaleiro\" em qualquer dificuldade"
+  },
+  Task_151891_Desc = {
+    Text = "Vencer 2 vezes em \"Noite de Mistério e Assassinato\" com Corpos Despertos do Caos"
+  },
+  Task_151892_Desc = {
+    Text = "Vencer 2 vezes em \"Noite de Mistério e Assassinato\" com Corpos Despertos do Ultra"
+  },
+  Task_151893_Desc = {
+    Text = "Concluir \"Os Assassinos\" em qualquer dificuldade"
+  },
+  Task_151894_Desc = {
+    Text = "Concluir \"O Amanhecer Chegou\" em qualquer dificuldade"
+  },
+  Task_151895_Desc = {
+    Text = "Concluir \"O Caçador\" na dificuldade de loucura"
+  },
+  Task_151896_Desc = {
+    Text = "Vencer 1 vez em \"Noite de Mistério e Assassinato\" com Corpos Despertos do Mar Profundo"
+  },
+  Task_151897_Desc = {
+    Text = "Noite de Mistério e Assassinato·Loucura"
+  },
+  Task_151898_Desc = {
+    Text = "Concluir \"A Bruxa\" em qualquer dificuldade"
+  },
+  Task_151899_UnlockCondDesc = {
+    Text = "Por favor, obtenha o pacote anterior primeiro"
+  },
+  Task_151900_Desc = {
+    Text = "A Taxa de Sincronização de Vivian atinge o Nível 10"
+  },
+  Task_151901_Desc = {
+    Text = "Vivian atinge o Aprofundamento de Personalidade 12"
+  },
+  Task_152047_Desc = {
+    Text = "Matar o dragão"
+  },
+  Task_152047_Name = {Text = "Alvo"},
+  Task_152048_Desc = {
+    Text = "Conclua a Navegação na consciência \"O Pentamerão\""
+  },
+  Task_152048_Name = {
+    Text = "O Retorno do Exílio"
+  },
+  Task_152049_Desc = {
+    Text = "Conclua a Navegação na consciência \"O Pentamerão\": Dificuldade"
+  },
+  Task_152049_Name = {
+    Text = "O Retorno do Exílio: Dificuldade"
+  },
+  Task_152382_Desc = {
+    Text = "Texto temporário · Gratuito"
+  },
+  Task_152383_Desc = {
+    Text = "Texto temporário III"
+  },
+  Task_152384_Desc = {
+    Text = "Texto temporário VII"
+  },
+  Task_152385_Desc = {
+    Text = "Texto temporário II"
+  },
+  Task_152386_Desc = {
+    Text = "Texto temporário I"
+  },
+  Task_152387_Desc = {
+    Text = "Texto temporário V"
+  },
+  Task_152388_Desc = {
+    Text = "Texto temporário VI"
+  },
+  Task_152389_Desc = {
+    Text = "Texto Temporário · Exclusivo por Tempo Limitado"
+  },
+  Task_152390_Desc = {
+    Text = "Texto temporário IV"
+  },
+  Task_152741_Desc = {
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
+  },
+  Task_152742_Desc = {
+    Text = "Use um despertador do Domínio da Carne para vencer em \"Texto Temporário\" uma vez"
+  },
+  Task_152743_Desc = {
+    Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Texto Temporário\" duas vezes"
+  },
+  Task_152744_Desc = {
+    Text = "Use o despertador do Domínio da Carne duas vezes em \"Texto Temporário\""
+  },
+  Task_152745_Desc = {
+    Text = "Use um despertador do Ultra Domínio em \"Texto Temporário\" uma vez"
+  },
+  Task_152746_Desc = {
+    Text = "Use um despertador do Domínio do Caos em \"Texto Temporário\" duas vezes"
+  },
+  Task_152747_Desc = {
+    Text = "Use um despertador do Domínio do Caos para vencer 1 vez em \"Texto Temporário\""
+  },
+  Task_152748_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_152749_Desc = {
+    Text = "Completar todas as conquistas de \"Texto Temporário · Finalizar\""
+  },
+  Task_152750_Desc = {
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
+  },
+  Task_152751_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_152752_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_152753_Desc = {
+    Text = "Use o despertador do Ultra Domínio para vencer duas vezes em \"Texto Temporário\""
+  },
+  Task_152754_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_152755_Desc = {
+    Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Texto Temporário\" uma vez"
+  },
+  Task_152910_Desc = {
+    Text = "Vincule sua conta do Discord em \"Ex-Alunos - Comunidade\""
+  },
+  Task_152954_Desc = {
+    Text = "Login acumulado 1 dia"
+  },
+  Task_152955_Desc = {
+    Text = "Complete qualquer Missão Sazonal"
+  },
+  Task_152956_Desc = {
+    Text = "Íons Ativos Refinados chegam a 1000"
+  },
+  Task_152957_Desc = {
+    Text = "Conclua 15 Envios"
+  },
+  Task_152958_Desc = {
+    Text = "Complete qualquer Missão Sazonal"
+  },
+  Task_152959_Desc = {
+    Text = "Despertar 30 vezes"
+  },
+  Task_152960_Desc = {
+    Text = "Conclua 2 semanas de provas semanais"
+  },
+  Task_152961_Desc = {
+    Text = "Login acumulado 1 dia"
+  },
+  Task_152962_Desc = {
+    Text = "Jogue um total de 300 cartas"
+  },
+  Task_152963_Desc = {
+    Text = "Despertar 30 vezes"
+  },
+  Task_152964_Desc = {
+    Text = "Jogue um total de 300 cartas"
+  },
+  Task_152965_Desc = {
+    Text = "Usar assistência 3 vezes"
+  },
+  Task_152966_Desc = {
+    Text = "Íons Ativos Refinados chegam a 1000"
+  },
+  Task_152967_Desc = {
+    Text = "Usar assistência 3 vezes"
+  },
+  Task_152968_Desc = {
+    Text = "Conclua 2 semanas de provas semanais"
+  },
+  Task_152969_Desc = {
+    Text = "Conclua 15 Envios"
+  },
+  Task_153844_Desc = {
+    Text = "Despertar Espiritual 2 ao obter Tulu: Soberano"
+  },
+  Task_153844_Name = {
+    Text = "Despertar Espiritual 2 ao obter Tulu: Soberano"
+  },
+  Task_153844_UnlockCondDesc = {
+    Text = "Event@Corpo Desperto Tulu: Soberano Pacote de Despertar Espiritual 2 Evento"
+  },
+  Task_153845_UnlockCondDesc = {
+    Text = "Por favor, obtenha o pacote anterior primeiro"
+  },
+  Task_153846_UnlockCondDesc = {
+    Text = "Por favor, obtenha o pacote anterior primeiro"
+  },
+  Task_153847_Desc = {
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
+  },
+  Task_153848_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_153849_Desc = {
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
+  },
+  Task_153850_UnlockCondDesc = {
+    Text = "Por favor, obtenha o pacote anterior primeiro"
+  },
+  Task_153851_Desc = {
+    Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Texto Temporário\" duas vezes"
+  },
+  Task_153852_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_153853_Desc = {
+    Text = "Use um despertador do Domínio da Carne para vencer em \"Texto Temporário\" uma vez"
+  },
+  Task_153854_Desc = {
+    Text = "Use um despertador do Domínio do Caos em \"Texto Temporário\" duas vezes"
+  },
+  Task_153855_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_153856_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_153857_Desc = {
+    Text = "Tulu: Soberano alcança Surge de Psique 12"
+  },
+  Task_153858_Desc = {
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
+  },
+  Task_153859_Desc = {
+    Text = "Use um despertador do Domínio do Caos para vencer 1 vez em \"Texto Temporário\""
+  },
+  Task_153860_Desc = {
+    Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Texto Temporário\" uma vez"
+  },
+  Task_153861_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_153862_Desc = {
+    Text = "Use o despertador do Domínio da Carne duas vezes em \"Texto Temporário\""
+  },
+  Task_153863_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_153864_Desc = {
+    Text = "Completar todas as conquistas de \"Texto Temporário · Finalizar\""
+  },
+  Task_153865_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_153866_Desc = {
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
+  },
+  Task_153867_Desc = {
+    Text = "A Taxa de Sincronização de Tulu: Soberano atinge o Nível 10"
+  },
+  Task_153868_Desc = {
+    Text = "Texto Temporário·Loucura"
+  },
+  Task_153869_Desc = {
+    Text = "Texto Temporário·Domínio"
+  },
+  Task_153870_Desc = {
+    Text = "Despertar Espiritual 6 ao obter Tulu: Soberano"
+  },
+  Task_153870_Name = {
+    Text = "Despertar Espiritual 6 ao obter Tulu: Soberano"
+  },
+  Task_153870_UnlockCondDesc = {
+    Text = "Event@Corpo Desperto Tulu: Soberano Pacote de Despertar Espiritual 2 Evento"
+  },
+  Task_153871_Desc = {
+    Text = "Use um despertador do Ultra Domínio em \"Texto Temporário\" uma vez"
+  },
+  Task_153872_Desc = {
+    Text = "Use o despertador do Ultra Domínio para vencer duas vezes em \"Texto Temporário\""
+  },
+  Task_153873_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_153874_Desc = {
+    Text = "Texto Temporário·Concluir"
+  },
+  Task_153875_Desc = {
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Texto temporário\""
+  },
+  Task_153877_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_153878_Desc = {
+    Text = "Completar qualquer nível de dificuldade de\"Texto temporário\""
+  },
+  Task_153880_UnlockCondDesc = {
+    Text = "Por favor, obtenha o pacote anterior primeiro"
+  },
+  Task_153964_Desc = {
+    Text = "Concluir Navegação na consciência \"Diário da Princesa\""
+  },
+  Task_153964_Name = {
+    Text = "O Pior Chapéu do Mundo"
   },
   Task_19734_Desc = {
-    Text = "Completar Fissura VI da Jornada Ultra"
+    Text = "Concluir a viagem ultra dimensional · fissura VI"
   },
   Task_19735_Desc = {
-    Text = "Limpar Caro Pântano · Fissura VIII"
+    Text = "Passar por \"Pântano de Carne\" - intervalo VIII"
   },
   Task_19736_Desc = {
-    Text = "Limpar Ultra Jornada · Fissura IV"
+    Text = "Concluir a viagem ultra dimensional · fissura IV"
   },
   Task_19737_Desc = {
-    Text = "Limpar Caro Pântano · Fissura II"
+    Text = "Passar por \"Pântano de Carne\" - intervalo II"
   },
   Task_19738_Desc = {
-    Text = "Limpar Ultra Jornada · Fissura II"
+    Text = "Concluir a viagem ultra dimensional · fissura II"
   },
   Task_19739_Desc = {
-    Text = "Limpar Fissura Caro VI"
+    Text = "Passar por \"Pântano de Carne\" - intervalo VI"
   },
   Task_19740_Desc = {
-    Text = "Defina armadilhas e execute \"Caça\""
+    Text = "Armar armadilhas, executar \"Caça\""
   },
   Task_19740_Name = {Text = "Alvo"},
   Task_19741_Desc = {
-    Text = "Limpar Ultra Jornada: Fissura VIII"
+    Text = "Concluir a viagem ultra dimensional · fissura VIII"
   },
   Task_19742_Desc = {
-    Text = "Complete Aequor: Fissura II"
+    Text = "Passar por \"Legado do Aequor\" - intervalo II"
   },
   Task_19743_Desc = {
-    Text = "Limpar Domínio do Caos·Fissura II"
+    Text = "Passar por \"Domínio do Caos\" - intervalo II"
   },
   Task_19744_Desc = {
-    Text = "Complete Aequor: Fissura VI"
+    Text = "Passar por \"Legado do Aequor\" - intervalo VI"
   },
   Task_19745_Desc = {
-    Text = "Limpar Domínio do Caos·Fissura IV"
+    Text = "Passar por \"Domínio do Caos\" - intervalo IV"
   },
   Task_19746_Desc = {
-    Text = "Complete Aequor: Fissura IV"
+    Text = "Passar por \"Legado do Aequor\" - intervalo IV"
   },
   Task_19747_Desc = {
-    Text = "Limpar Domínio do Caos · Fissura VI"
+    Text = "Passar por \"Domínio do Caos\" - intervalo VI"
   },
   Task_19748_Desc = {
-    Text = "Limpar Domínio do Caos · Fissura VIII"
+    Text = "Passar por \"Domínio do Caos\" - intervalo VIII"
   },
   Task_19749_Desc = {
-    Text = "Complete Aequor: Fissura VIII"
+    Text = "Passar por \"Legado do Aequor\" - intervalo VIII"
   },
   Task_19750_Desc = {
-    Text = "Defina armadilhas e execute \"Caça\""
+    Text = "Armar armadilhas, executar \"Caça\""
   },
   Task_19750_Name = {Text = "Alvo"},
   Task_19751_Desc = {
-    Text = "Assistir Lotan na perseguição aos inimigos"
+    Text = "Auxiliar Lotan na perseguição aos inimigos"
   },
   Task_19751_Name = {Text = "Alvo"},
   Task_19752_Desc = {
-    Text = "Limpar Fissura Caro IV"
+    Text = "Passar por \"Pântano de Carne\" - intervalo IV"
   },
   Task_20972_Desc = {
-    Text = "Complete a Fissura I da Ultra Jornada"
+    Text = "Concluir a viagem ultra dimensional fissura I"
   },
   Task_20973_Desc = {
-    Text = "Complete Aequor: Fissura I"
+    Text = "Passar por \"Legado do Aequor\" intervalo I"
   },
   Task_20990_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_20990_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_20991_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_20991_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_20992_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_20992_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_20993_Desc = {
-    Text = "Na batalha final, ative Exaltar pelo menos 4 vezes em um turno."
+    Text = "Use aliemus pelo menos 4 vezes em 1 rodada na batalha final"
   },
   Task_20993_Name = {
-    Text = "Magia mortal"
+    Text = "Magia Letal"
   },
   Task_20994_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_20994_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_20995_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_20995_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_20996_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_20996_Name = {
     Text = "Elegante e preciso"
   },
   Task_20997_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_20997_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_20998_Desc = {
-    Text = "Puxar pelo menos 5 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 5 cartas extras em 1 rodada na batalha final"
   },
-  Task_20998_Name = {Text = "Draw!"},
+  Task_20998_Name = {
+    Text = "Comprar carta!"
+  },
   Task_20999_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_20999_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21000_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21000_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21001_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21001_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21002_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_21002_Name = {
     Text = "Abraço infinito"
   },
   Task_21003_Desc = {
-    Text = "Ganhe pelo menos 4 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 4 tipos diferentes de oração"
   },
   Task_21003_Name = {
     Text = "Marca Espiritual"
   },
   Task_21004_Desc = {
-    Text = "Causar pelo menos 240 pontos de dano em um turno durante uma batalha elite."
+    Text = "Cause pelo menos 240 de dano em um turno na batalha de elite"
   },
   Task_21004_Name = {
     Text = "Ataque total"
   },
   Task_21005_Desc = {
-    Text = "Nenhuma Recuperação de Vida da Junção ao Concluir"
+    Text = "Não usar junções para recuperar vida ao passar"
   },
   Task_21005_Name = {
-    Text = "O não aceso"
+    Text = "Pessoa sem fogo"
   },
   Task_21006_Desc = {
-    Text = "Tenha não mais que 3 Cartões de Sintoma ao completar"
+    Text = "No máximo 3 cartas de sintoma ao passar"
   },
   Task_21006_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21007_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_21007_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21008_Desc = {
-    Text = "Tenha não mais que 1 Cartão de Sintoma ao completar"
+    Text = "≤ 1 carta de sintoma ao concluir"
   },
   Task_21008_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21009_Desc = {
-    Text = "Jogue pelo menos 4 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 4 cartas em 1 rodada na batalha final"
   },
-  Task_21009_Name = {Text = "Minha vez!"},
+  Task_21009_Name = {Text = "Minha vez"},
   Task_21010_Desc = {
-    Text = "O progresso da exploração chega a 100%"
+    Text = "Exploração 100% completa"
   },
   Task_21010_Name = {
-    Text = "Sobrevoar o reino da névoa"
+    Text = "Vista da Névoa"
   },
   Task_21011_Desc = {
-    Text = "Leve pelo menos 5 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 5 criações"
   },
   Task_21011_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21012_Desc = {
-    Text = "Leve pelo menos 5 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 5 criações"
   },
   Task_21012_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21013_Desc = {
-    Text = "Leve pelo menos 5 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 5 criações"
   },
   Task_21013_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21014_Desc = {
-    Text = "Em uma rodada da batalha final, acumule um escudo igual a pelo menos 50% da saúde máxima."
+    Text = "Acumule pelo menos 50% da saúde máxima em escudo em 1 rodada na batalha final"
   },
-  Task_21014_Name = {Text = "Ironclad"},
+  Task_21014_Name = {
+    Text = "Corpo de Aço"
+  },
   Task_21015_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21015_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21016_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21016_Name = {
     Text = "Elegante e preciso"
   },
   Task_21017_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21017_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21018_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21018_Name = {
     Text = "Elegante e preciso"
   },
   Task_21019_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21019_Name = {
     Text = "Elegante e preciso"
   },
   Task_21020_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21020_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21021_Desc = {
-    Text = "Ganhe a Batalha Final em até 15 turnos"
+    Text = "Vença a batalha final em até 15 turnos"
   },
   Task_21021_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21022_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21022_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21023_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21023_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21024_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21024_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21025_Desc = {
-    Text = "Na batalha final, ative Exaltar pelo menos 4 vezes em um turno."
+    Text = "Use aliemus pelo menos 4 vezes em 1 rodada na batalha final"
   },
   Task_21025_Name = {
-    Text = "Magia mortal"
+    Text = "Magia Letal"
   },
   Task_21026_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21026_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21027_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21027_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21028_Desc = {
-    Text = "Ganhe a Batalha Final em até 15 turnos"
+    Text = "Vença a batalha final em até 15 turnos"
   },
   Task_21028_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21029_Desc = {
-    Text = "Jogue pelo menos 6 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 6 cartas em 1 rodada na batalha final"
   },
-  Task_21029_Name = {Text = "Minha vez!"},
+  Task_21029_Name = {Text = "Minha vez"},
   Task_21030_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21030_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21032_Desc = {
     Text = "Cause pelo menos 40000 de dano em um turno na batalha final"
@@ -10531,440 +11021,444 @@ local Text_Task = readonly({
     Text = "Ataque total"
   },
   Task_21033_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21033_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21034_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21034_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21035_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21035_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21036_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21036_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21037_Desc = {
-    Text = "Tenha não mais que 1 Cartão de Sintoma ao completar"
+    Text = "≤ 1 carta de sintoma ao concluir"
   },
   Task_21037_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21038_Desc = {
-    Text = "Jogue pelo menos 4 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 4 cartas em 1 rodada na batalha final"
   },
-  Task_21038_Name = {Text = "Minha vez!"},
+  Task_21038_Name = {Text = "Minha vez"},
   Task_21039_Desc = {
-    Text = "O progresso da exploração chega a 100%"
+    Text = "Exploração 100% completa"
   },
   Task_21039_Name = {
-    Text = "Sobrevoar o reino da névoa"
+    Text = "Vista da Névoa"
   },
   Task_21040_Desc = {
-    Text = "Leve pelo menos 5 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 5 criações"
   },
   Task_21040_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21041_Desc = {
-    Text = "Leve pelo menos 5 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 5 criações"
   },
   Task_21041_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21042_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21042_Name = {
     Text = "Elegante e preciso"
   },
   Task_21043_Desc = {
-    Text = "Em uma rodada da batalha final, acumule um escudo igual a pelo menos 50% da saúde máxima."
+    Text = "Acumule pelo menos 50% da saúde máxima em escudo em 1 rodada na batalha final"
   },
-  Task_21043_Name = {Text = "Ironclad"},
+  Task_21043_Name = {
+    Text = "Corpo de Aço"
+  },
   Task_21044_Desc = {
-    Text = "Ganhe pelo menos 4 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 4 tipos diferentes de oração"
   },
   Task_21044_Name = {
     Text = "Marca Espiritual"
   },
   Task_21045_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21045_Name = {
     Text = "Elegante e preciso"
   },
   Task_21046_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21046_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21047_Desc = {
-    Text = "Na batalha final, ative Exaltar pelo menos 4 vezes em um turno."
+    Text = "Use aliemus pelo menos 4 vezes em 1 rodada na batalha final"
   },
   Task_21047_Name = {
-    Text = "Magia mortal"
+    Text = "Magia Letal"
   },
   Task_21048_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21048_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21049_Desc = {
-    Text = "Tenha não mais que 1 Cartão de Sintoma ao completar"
+    Text = "≤ 1 carta de sintoma ao concluir"
   },
   Task_21049_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21050_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_21050_Name = {
     Text = "Abraço infinito"
   },
   Task_21051_Desc = {
-    Text = "Leve pelo menos 2 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 2 criações"
   },
   Task_21051_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21052_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21052_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21053_Desc = {
-    Text = "Ganhe pelo menos 4 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 4 tipos diferentes de oração"
   },
   Task_21053_Name = {
     Text = "Marca Espiritual"
   },
   Task_21054_Desc = {
-    Text = "Ganhe pelo menos 4 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 4 tipos diferentes de oração"
   },
   Task_21054_Name = {
     Text = "Marca Espiritual"
   },
   Task_21055_Desc = {
-    Text = "Causar pelo menos 980 pontos de dano em um turno durante uma batalha elite."
+    Text = "Cause pelo menos 980 de dano em um turno na batalha de elite"
   },
   Task_21055_Name = {
     Text = "Ataque total"
   },
   Task_21056_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21056_Name = {
     Text = "Elegante e preciso"
   },
   Task_21057_Desc = {
-    Text = "Tenha não mais que 3 Cartões de Sintoma ao completar"
+    Text = "No máximo 3 cartas de sintoma ao passar"
   },
   Task_21057_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21058_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_21058_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21059_Desc = {
-    Text = "O progresso da exploração chega a 100%"
+    Text = "Exploração 100% completa"
   },
   Task_21059_Name = {
-    Text = "Sobrevoar o reino da névoa"
+    Text = "Vista da Névoa"
   },
   Task_21060_Desc = {
-    Text = "Use Exaltar pelo menos 3 vezes em um único turno durante uma batalha de elite."
+    Text = "Use pelo menos 3 vezes a exaltação durante uma rodada na batalha de elites"
   },
   Task_21060_Name = {
-    Text = "Magia mortal"
+    Text = "Magia Letal"
   },
   Task_21061_Desc = {
-    Text = "Puxar pelo menos 5 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 5 cartas extras em 1 rodada na batalha final"
   },
-  Task_21061_Name = {Text = "Draw!"},
+  Task_21061_Name = {
+    Text = "Comprar carta!"
+  },
   Task_21062_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21062_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21063_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21063_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21064_Desc = {
-    Text = "Leve pelo menos 2 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 2 criações"
   },
   Task_21064_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21065_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21065_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21066_Desc = {
-    Text = "Ganhe pelo menos 3 tipos de Oração"
+    Text = "Obtenha no mínimo 3 tipos de oração"
   },
   Task_21066_Name = {
     Text = "Marca Espiritual"
   },
   Task_21067_Desc = {
-    Text = "Desperte pelo menos 2 Despertadores ao concluir"
+    Text = "Ter pelo menos 2 despertadores ao passar"
   },
   Task_21067_Name = {
     Text = "Abraço infinito"
   },
   Task_21068_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21068_Name = {
     Text = "Elegante e preciso"
   },
   Task_21069_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_21069_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21070_Desc = {
-    Text = "Jogue pelo menos 4 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 4 cartas em 1 rodada na batalha final"
   },
-  Task_21070_Name = {Text = "Minha vez!"},
+  Task_21070_Name = {Text = "Minha vez"},
   Task_21071_Desc = {
-    Text = "Na batalha final, ative Exaltar pelo menos 3 vezes em um turno."
+    Text = "Use aliemus pelo menos 3 vezes em 1 rodada na batalha final"
   },
   Task_21071_Name = {
-    Text = "Magia mortal"
+    Text = "Magia Letal"
   },
   Task_21072_Desc = {
-    Text = "Tenha não mais que 3 Cartões de Sintoma ao completar"
+    Text = "No máximo 3 cartas de sintoma ao passar"
   },
   Task_21072_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21073_Desc = {
-    Text = "Tenha não mais que 1 Cartão de Sintoma ao completar"
+    Text = "≤ 1 carta de sintoma ao concluir"
   },
   Task_21073_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21074_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21074_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21075_Desc = {
-    Text = "Possuir 4 tipos diferentes de Oração"
+    Text = "Possui 4 tipos diferentes de oração"
   },
   Task_21075_Name = {
     Text = "Marca Espiritual"
   },
   Task_21076_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21076_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21077_Desc = {
-    Text = "Jogue pelo menos 5 Cartões em uma única vez durante a Batalha Final."
+    Text = "Jogue pelo menos 5 cartas em 1 rodada na batalha final"
   },
-  Task_21077_Name = {Text = "Minha vez!"},
+  Task_21077_Name = {Text = "Minha vez"},
   Task_21078_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21078_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21079_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21079_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21080_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21080_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21081_Desc = {
-    Text = "Causar 350 Dano em uma só vez durante a Batalha Final."
+    Text = "Causar 350 pontos de dano em 1 rodada na batalha final"
   },
   Task_21081_Name = {
     Text = "Ataque total"
   },
   Task_21082_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21082_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21083_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21083_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21084_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21084_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21085_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21085_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21086_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21086_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21087_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21087_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21088_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21088_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21089_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21089_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21090_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21090_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21091_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21091_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21092_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21092_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21093_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21093_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21094_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21094_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21095_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21095_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21096_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21096_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21097_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21097_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21098_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21098_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21099_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_21099_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21100_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21100_Name = {
     Text = "Elegante e preciso"
   },
   Task_21101_Desc = {
-    Text = "Derrote pelo menos 2 monstros em um turno de qualquer batalha"
+    Text = "Eliminar pelo menos 2 monstros em um turno de qualquer batalha"
   },
-  Task_21101_Name = {
-    Text = "Raiz e caule"
-  },
+  Task_21101_Name = {Text = "Erradicar"},
   Task_21102_Desc = {
-    Text = "Leve pelo menos 8 Relíquias ao completar."
+    Text = "Concluir carregando pelo menos 8 criações"
   },
   Task_21102_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21103_Desc = {
-    Text = "Tenha não mais que 1 Cartão de Sintoma ao completar"
+    Text = "≤ 1 carta de sintoma ao concluir"
   },
   Task_21103_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21104_Desc = {
-    Text = "Jogue pelo menos 5 Cartões em uma única vez durante a Batalha Final."
+    Text = "Jogue pelo menos 5 cartas em 1 rodada na batalha final"
   },
-  Task_21104_Name = {Text = "Minha vez!"},
+  Task_21104_Name = {Text = "Minha vez"},
   Task_21105_Desc = {
-    Text = "Causar pelo menos 300 pontos de dano em um turno durante a Batalha Final"
+    Text = "Cause pelo menos 300 de dano em um turno na batalha final"
   },
   Task_21105_Name = {
     Text = "Ataque total"
   },
   Task_21106_Desc = {
-    Text = "Puxar pelo menos 3 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 3 cartas extras em 1 rodada na batalha final"
   },
-  Task_21106_Name = {Text = "Draw!"},
+  Task_21106_Name = {
+    Text = "Comprar carta!"
+  },
   Task_21107_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21107_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21108_Desc = {
     Text = "Cause pelo menos 96000 de dano em um turno na batalha final"
@@ -10973,287 +11467,291 @@ local Text_Task = readonly({
     Text = "Ataque total"
   },
   Task_21110_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21110_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21111_Desc = {
-    Text = "Tenha não mais que 1 Cartão de Sintoma ao completar"
+    Text = "≤ 1 carta de sintoma ao concluir"
   },
   Task_21111_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21112_Desc = {
-    Text = "Derrote pelo menos 2 monstros em um turno de qualquer batalha"
+    Text = "Eliminar pelo menos 2 monstros em um turno de qualquer batalha"
   },
-  Task_21112_Name = {
-    Text = "Raiz e caule"
-  },
+  Task_21112_Name = {Text = "Erradicar"},
   Task_21113_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21113_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21114_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21114_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21115_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21115_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21116_Desc = {
-    Text = "Limpe com a Vida não abaixo de 80%"
+    Text = "Vida ≥ 80% ao concluir"
   },
   Task_21116_Name = {
     Text = "Elegante e preciso"
   },
   Task_21117_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21117_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21118_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21118_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21119_Desc = {
-    Text = "Tenha não mais que 1 Cartão de Sintoma ao completar"
+    Text = "≤ 1 carta de sintoma ao concluir"
   },
   Task_21119_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21120_Desc = {
-    Text = "Derrote pelo menos 2 monstros em um turno de qualquer batalha"
+    Text = "Eliminar pelo menos 2 monstros em um turno de qualquer batalha"
   },
-  Task_21120_Name = {
-    Text = "Raiz e caule"
-  },
+  Task_21120_Name = {Text = "Erradicar"},
   Task_21121_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21121_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21122_Desc = {
-    Text = "Causar pelo menos 1600 pontos de dano em um turno durante uma batalha elite."
+    Text = "Cause pelo menos 1600 de dano em um turno na batalha de elite"
   },
   Task_21122_Name = {
     Text = "Ataque total"
   },
   Task_21123_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21123_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21124_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21124_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21125_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21125_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21126_Desc = {
-    Text = "Use Exaltar pelo menos 3 vezes em um único turno durante uma batalha de elite."
+    Text = "Use pelo menos 3 vezes a exaltação durante uma rodada na batalha de elites"
   },
   Task_21126_Name = {
-    Text = "Magia mortal"
+    Text = "Magia Letal"
   },
   Task_21127_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21127_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21128_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21128_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21129_Desc = {
-    Text = "Tenha não mais que 1 Cartão de Sintoma ao completar"
+    Text = "≤ 1 carta de sintoma ao concluir"
   },
   Task_21129_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21130_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21130_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21131_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_21131_Name = {
     Text = "Abraço infinito"
   },
   Task_21132_Desc = {
-    Text = "Causar pelo menos 6000 pontos de dano em um turno durante a Batalha Final"
+    Text = "Cause pelo menos 6000 de dano em um turno na batalha final"
   },
   Task_21132_Name = {
     Text = "Ataque total"
   },
   Task_21133_Desc = {
-    Text = "Puxar pelo menos 5 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 5 cartas extras em 1 rodada na batalha final"
   },
-  Task_21133_Name = {Text = "Draw!"},
+  Task_21133_Name = {
+    Text = "Comprar carta!"
+  },
   Task_21134_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21134_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21135_Desc = {
-    Text = "Puxar pelo menos 4 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 4 cartas extras em 1 rodada na batalha final"
   },
-  Task_21135_Name = {Text = "Draw!"},
+  Task_21135_Name = {
+    Text = "Comprar carta!"
+  },
   Task_21136_Desc = {
-    Text = "Ganhe a Batalha Final em até 15 turnos"
+    Text = "Vença a batalha final em até 15 turnos"
   },
   Task_21136_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21137_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21137_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21138_Desc = {
-    Text = "Causar pelo menos 1800 pontos de dano em um turno durante uma batalha elite."
+    Text = "Cause pelo menos 1800 de dano em um turno na batalha de elite"
   },
   Task_21138_Name = {
     Text = "Ataque total"
   },
   Task_21139_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_21139_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21140_Desc = {
-    Text = "Jogue pelo menos 5 Cartões em uma única vez durante a Batalha Final."
+    Text = "Jogue pelo menos 5 cartas em 1 rodada na batalha final"
   },
-  Task_21140_Name = {Text = "Minha vez!"},
+  Task_21140_Name = {Text = "Minha vez"},
   Task_21141_Desc = {
-    Text = "Em uma rodada da batalha final, acumule um escudo igual a pelo menos 65% da saúde máxima."
+    Text = "Acumule pelo menos 65% da saúde máxima em escudo em 1 rodada na batalha final"
   },
-  Task_21141_Name = {Text = "Ironclad"},
+  Task_21141_Name = {
+    Text = "Corpo de Aço"
+  },
   Task_21142_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21142_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21143_Desc = {
-    Text = "Ganhe pelo menos 4 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 4 tipos diferentes de oração"
   },
   Task_21143_Name = {
     Text = "Marca Espiritual"
   },
   Task_21144_Desc = {
-    Text = "Leve pelo menos 2 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 2 criações"
   },
   Task_21144_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21145_Desc = {
-    Text = "Use Junção para Recuperação de Vida não mais do que 1 vez."
+    Text = "Recuperar vida sem usar junções no máximo 1 vez ao passar"
   },
   Task_21145_Name = {
-    Text = "O não aceso"
+    Text = "Pessoa sem fogo"
   },
   Task_21146_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_21146_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21147_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21147_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21148_Desc = {
-    Text = "Causar pelo menos 500 pontos de dano em um turno durante uma batalha elite."
+    Text = "Cause pelo menos 500 de dano em um turno na batalha de elite"
   },
   Task_21148_Name = {
     Text = "Ataque total"
   },
   Task_21149_Desc = {
-    Text = "Derrote pelo menos 2 monstros em um turno de qualquer batalha"
+    Text = "Eliminar pelo menos 2 monstros em um turno de qualquer batalha"
   },
-  Task_21149_Name = {
-    Text = "Raiz e caule"
-  },
+  Task_21149_Name = {Text = "Erradicar"},
   Task_21150_Desc = {
-    Text = "Desperte pelo menos 3 Despertadores"
+    Text = "Despertar pelo menos 3 despertos"
   },
   Task_21150_Name = {
     Text = "Abraço infinito"
   },
   Task_21151_Desc = {
-    Text = "Ganhe pelo menos 4 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 4 tipos diferentes de oração"
   },
   Task_21151_Name = {
     Text = "Marca Espiritual"
   },
   Task_21152_Desc = {
-    Text = "O progresso da exploração chega a 100%"
+    Text = "Exploração 100% completa"
   },
   Task_21152_Name = {
-    Text = "Sobrevoar o reino da névoa"
+    Text = "Vista da Névoa"
   },
   Task_21153_Desc = {
-    Text = "Na batalha final, ative Exaltar pelo menos 4 vezes em um turno."
+    Text = "Use aliemus pelo menos 4 vezes em 1 rodada na batalha final"
   },
   Task_21153_Name = {
-    Text = "Magia mortal"
+    Text = "Magia Letal"
   },
   Task_21154_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21154_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21155_Desc = {
-    Text = "Em uma rodada da batalha final, acumule um escudo igual a pelo menos 60% da saúde máxima."
+    Text = "Acumule pelo menos 60% da saúde máxima em escudo em 1 rodada na batalha final"
   },
-  Task_21155_Name = {Text = "Ironclad"},
+  Task_21155_Name = {
+    Text = "Corpo de Aço"
+  },
   Task_21156_Desc = {
-    Text = "Leve pelo menos 8 Relíquias ao completar."
+    Text = "Concluir carregando pelo menos 8 criações"
   },
   Task_21156_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21157_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21157_Name = {
     Text = "Elegante e preciso"
   },
   Task_21158_Desc = {
-    Text = "Puxar pelo menos 4 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 4 cartas extras em 1 rodada na batalha final"
   },
-  Task_21158_Name = {Text = "Draw!"},
+  Task_21158_Name = {
+    Text = "Comprar carta!"
+  },
   Task_21159_Desc = {
     Text = "Cause pelo menos 5200 de dano em um turno na batalha final"
   },
@@ -11261,200 +11759,204 @@ local Text_Task = readonly({
     Text = "Ataque total"
   },
   Task_21160_Desc = {
-    Text = "Puxar pelo menos 3 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 3 cartas extras em 1 rodada na batalha final"
   },
-  Task_21160_Name = {Text = "Draw!"},
+  Task_21160_Name = {
+    Text = "Comprar carta!"
+  },
   Task_21161_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21161_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21162_Desc = {
-    Text = "Em uma rodada da batalha final, acumule um escudo igual a pelo menos 65% da saúde máxima."
+    Text = "Acumule pelo menos 65% da saúde máxima em escudo em 1 rodada na batalha final"
   },
-  Task_21162_Name = {Text = "Ironclad"},
+  Task_21162_Name = {
+    Text = "Corpo de Aço"
+  },
   Task_21163_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21163_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21164_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_21164_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21165_Desc = {
-    Text = "Jogue pelo menos 4 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 4 cartas em 1 rodada na batalha final"
   },
-  Task_21165_Name = {Text = "Minha vez!"},
+  Task_21165_Name = {Text = "Minha vez"},
   Task_21166_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21166_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21167_Desc = {
-    Text = "Possuir 4 tipos diferentes de Oração"
+    Text = "Possui 4 tipos diferentes de oração"
   },
   Task_21167_Name = {
     Text = "Marca Espiritual"
   },
   Task_21168_Desc = {
-    Text = "Causar 120 de Dano em um turno durante a Batalha Final"
+    Text = "Causar 120 pontos de dano em 1 rodada na batalha final"
   },
   Task_21168_Name = {
     Text = "Ataque total"
   },
   Task_21169_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21169_Name = {
     Text = "Elegante e preciso"
   },
   Task_21170_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21170_Name = {
     Text = "Elegante e preciso"
   },
   Task_21171_Desc = {
-    Text = "Derrote pelo menos 2 monstros em um turno de qualquer batalha"
+    Text = "Eliminar pelo menos 2 monstros em um turno de qualquer batalha"
   },
-  Task_21171_Name = {
-    Text = "Raiz e caule"
-  },
+  Task_21171_Name = {Text = "Erradicar"},
   Task_21172_Desc = {
-    Text = "Puxar pelo menos 3 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 3 cartas extras em 1 rodada na batalha final"
   },
-  Task_21172_Name = {Text = "Draw!"},
+  Task_21172_Name = {
+    Text = "Comprar carta!"
+  },
   Task_21173_Desc = {
-    Text = "Desperte pelo menos 3 Despertadores"
+    Text = "Despertar pelo menos 3 despertos"
   },
   Task_21173_Name = {
     Text = "Abraço infinito"
   },
   Task_21174_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21174_Name = {
     Text = "Elegante e preciso"
   },
   Task_21176_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21176_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21177_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21177_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21178_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21178_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21179_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21179_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21180_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21180_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21181_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21181_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21182_Desc = {
-    Text = "Tenha não mais que 1 Cartão de Sintoma ao completar"
+    Text = "≤ 1 carta de sintoma ao concluir"
   },
   Task_21182_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21183_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21183_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21184_Desc = {
-    Text = "O progresso da exploração chega a 100%"
+    Text = "Exploração 100% completa"
   },
   Task_21184_Name = {
-    Text = "Sobrevoar o reino da névoa"
+    Text = "Vista da Névoa"
   },
   Task_21185_Desc = {
-    Text = "Causar pelo menos 1000 pontos de dano em um turno durante a Batalha Final"
+    Text = "Cause pelo menos 1000 de dano em um turno na batalha final"
   },
   Task_21185_Name = {
     Text = "Ataque total"
   },
   Task_21186_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21186_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21187_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21187_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21188_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21188_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21189_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21189_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21190_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21190_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21191_Desc = {
-    Text = "Tenha não mais que 1 Cartão de Sintoma ao completar"
+    Text = "≤ 1 carta de sintoma ao concluir"
   },
   Task_21191_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21192_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21192_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21193_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21193_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21194_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21194_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21195_Desc = {
     Text = "Cause pelo menos 7300 de dano em um turno na batalha final"
@@ -11463,692 +11965,702 @@ local Text_Task = readonly({
     Text = "Ataque total"
   },
   Task_21196_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21196_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21197_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21197_Name = {
     Text = "Elegante e preciso"
   },
   Task_21198_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21198_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21199_Desc = {
-    Text = "Jogue pelo menos 4 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 4 cartas em 1 rodada na batalha final"
   },
-  Task_21199_Name = {Text = "Minha vez!"},
+  Task_21199_Name = {Text = "Minha vez"},
   Task_21200_Desc = {
-    Text = "Tenha não mais que 3 Cartões de Sintoma ao completar"
+    Text = "No máximo 3 cartas de sintoma ao passar"
   },
   Task_21200_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21201_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21201_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21202_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21202_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21203_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21203_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21204_Desc = {
-    Text = "Leve pelo menos 2 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 2 criações"
   },
   Task_21204_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21205_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21205_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21206_Desc = {
-    Text = "Ganhe pelo menos 3 tipos de Oração"
+    Text = "Obtenha no mínimo 3 tipos de oração"
   },
   Task_21206_Name = {
     Text = "Marca Espiritual"
   },
   Task_21207_Desc = {
-    Text = "Desperte pelo menos 2 Despertadores ao concluir"
+    Text = "Ter pelo menos 2 despertadores ao passar"
   },
   Task_21207_Name = {
     Text = "Abraço infinito"
   },
   Task_21208_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21208_Name = {
     Text = "Elegante e preciso"
   },
   Task_21209_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_21209_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21210_Desc = {
-    Text = "Jogue pelo menos 4 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 4 cartas em 1 rodada na batalha final"
   },
-  Task_21210_Name = {Text = "Minha vez!"},
+  Task_21210_Name = {Text = "Minha vez"},
   Task_21211_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21211_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21212_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21212_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21213_Desc = {
-    Text = "Causar pelo menos 2500 pontos de dano em um turno durante a Batalha Final"
+    Text = "Cause pelo menos 2500 de dano em um turno na batalha final"
   },
   Task_21213_Name = {
     Text = "Ataque total"
   },
   Task_21214_Desc = {
-    Text = "Puxar pelo menos 5 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 5 cartas extras em 1 rodada na batalha final"
   },
-  Task_21214_Name = {Text = "Draw!"},
+  Task_21214_Name = {
+    Text = "Comprar carta!"
+  },
   Task_21215_Desc = {
-    Text = "Jogue pelo menos 6 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 6 cartas em 1 rodada na batalha final"
   },
-  Task_21215_Name = {Text = "Minha vez!"},
+  Task_21215_Name = {Text = "Minha vez"},
   Task_21216_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21216_Name = {
     Text = "Elegante e preciso"
   },
   Task_21217_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21217_Name = {
     Text = "Elegante e preciso"
   },
   Task_21218_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_21218_Name = {
     Text = "Abraço infinito"
   },
   Task_21219_Desc = {
-    Text = "Puxar pelo menos 3 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 3 cartas extras em 1 rodada na batalha final"
   },
-  Task_21219_Name = {Text = "Draw!"},
+  Task_21219_Name = {
+    Text = "Comprar carta!"
+  },
   Task_21220_Desc = {
-    Text = "Desperte pelo menos 3 Despertadores"
+    Text = "Despertar pelo menos 3 despertos"
   },
   Task_21220_Name = {
     Text = "Abraço infinito"
   },
   Task_21221_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21221_Name = {
     Text = "Elegante e preciso"
   },
   Task_21222_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_21222_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21223_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21223_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21224_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21224_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21225_Desc = {
-    Text = "Derrote pelo menos 2 monstros em um turno de qualquer batalha"
+    Text = "Eliminar pelo menos 2 monstros em um turno de qualquer batalha"
   },
-  Task_21225_Name = {
-    Text = "Raiz e caule"
-  },
+  Task_21225_Name = {Text = "Erradicar"},
   Task_21226_Desc = {
-    Text = "Leve pelo menos 2 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 2 criações"
   },
   Task_21226_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21227_Desc = {
-    Text = "Ganhe pelo menos 4 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 4 tipos diferentes de oração"
   },
   Task_21227_Name = {
     Text = "Marca Espiritual"
   },
   Task_21228_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21228_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21229_Desc = {
-    Text = "Nenhuma Recuperação de Vida da Junção ao Concluir"
+    Text = "Não usar junções para recuperar vida ao passar"
   },
   Task_21229_Name = {
-    Text = "O não aceso"
+    Text = "Pessoa sem fogo"
   },
   Task_21230_Desc = {
-    Text = "O progresso da exploração chega a 100%"
+    Text = "Exploração 100% completa"
   },
   Task_21230_Name = {
-    Text = "Sobrevoar o reino da névoa"
+    Text = "Vista da Névoa"
   },
   Task_21231_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21231_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21232_Desc = {
-    Text = "Use Junção para Recuperação de Vida não mais do que 1 vez."
+    Text = "Recuperar vida sem usar junções no máximo 1 vez ao passar"
   },
   Task_21232_Name = {
-    Text = "O não aceso"
+    Text = "Pessoa sem fogo"
   },
   Task_21233_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21233_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21234_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21234_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21235_Desc = {
-    Text = "Puxar pelo menos 4 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 4 cartas extras em 1 rodada na batalha final"
   },
-  Task_21235_Name = {Text = "Draw!"},
+  Task_21235_Name = {
+    Text = "Comprar carta!"
+  },
   Task_21236_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21236_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21237_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21237_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21238_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21238_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21239_Desc = {
-    Text = "Na batalha final, ative Exaltar pelo menos 3 vezes em um turno."
+    Text = "Use aliemus pelo menos 3 vezes em 1 rodada na batalha final"
   },
   Task_21239_Name = {
-    Text = "Magia mortal"
+    Text = "Magia Letal"
   },
   Task_21240_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21240_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21241_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21241_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21242_Desc = {
-    Text = "Limpe com a Vida não abaixo de 80%"
+    Text = "Vida ≥ 80% ao concluir"
   },
   Task_21242_Name = {
     Text = "Elegante e preciso"
   },
   Task_21243_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21243_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21244_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21244_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21245_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21245_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21246_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21246_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21247_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21247_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21248_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21248_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21249_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21249_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21250_Desc = {
-    Text = "Ganhe a Batalha Final em até 15 turnos"
+    Text = "Vença a batalha final em até 15 turnos"
   },
   Task_21250_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21251_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21251_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21252_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21252_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21253_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21253_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21254_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21254_Name = {
     Text = "Elegante e preciso"
   },
   Task_21255_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21255_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21256_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21256_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21257_Desc = {
-    Text = "Causar pelo menos 6000 pontos de dano em um turno durante uma batalha elite."
+    Text = "Cause pelo menos 6000 de dano em um turno na batalha de elite"
   },
   Task_21257_Name = {
     Text = "Ataque total"
   },
   Task_21258_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_21258_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21259_Desc = {
-    Text = "Jogue pelo menos 5 Cartões em uma única vez durante a Batalha Final."
+    Text = "Jogue pelo menos 5 cartas em 1 rodada na batalha final"
   },
-  Task_21259_Name = {Text = "Minha vez!"},
+  Task_21259_Name = {Text = "Minha vez"},
   Task_21260_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21260_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21261_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21261_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21262_Desc = {
-    Text = "Ganhe pelo menos 4 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 4 tipos diferentes de oração"
   },
   Task_21262_Name = {
     Text = "Marca Espiritual"
   },
   Task_21263_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21263_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21264_Desc = {
-    Text = "Leve pelo menos 2 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 2 criações"
   },
   Task_21264_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21265_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21265_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21266_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21266_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21267_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21267_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21268_Desc = {
-    Text = "Desperte pelo menos 3 Despertadores"
+    Text = "Despertar pelo menos 3 despertos"
   },
   Task_21268_Name = {
     Text = "Abraço infinito"
   },
   Task_21269_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21269_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21270_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21270_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21271_Desc = {
-    Text = "Leve pelo menos 5 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 5 criações"
   },
   Task_21271_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_21272_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21272_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21273_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21273_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21274_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21274_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21275_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_21275_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21276_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21276_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21277_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21277_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21278_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21278_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21279_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21279_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21280_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_21280_Name = {
     Text = "Abraço infinito"
   },
   Task_21281_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_21281_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_21282_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21282_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21283_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21283_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21284_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21284_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21285_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21285_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21286_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21286_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21287_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21287_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21288_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21288_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21289_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21289_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21290_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21290_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21291_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21291_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21292_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21292_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21293_Desc = {
-    Text = "Ganhe a Batalha Final em até 15 turnos"
+    Text = "Vença a batalha final em até 15 turnos"
   },
   Task_21293_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21294_Desc = {
-    Text = "Em uma rodada da batalha final, acumule um escudo igual a pelo menos 60% da saúde máxima."
+    Text = "Acumule pelo menos 60% da saúde máxima em escudo em 1 rodada na batalha final"
   },
-  Task_21294_Name = {Text = "Ironclad"},
+  Task_21294_Name = {
+    Text = "Corpo de Aço"
+  },
   Task_21295_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_21295_Name = {
     Text = "Abraço infinito"
   },
   Task_21296_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_21296_Name = {
     Text = "Elegante e preciso"
   },
   Task_21297_Desc = {
-    Text = "Puxar pelo menos 4 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 4 cartas extras em 1 rodada na batalha final"
   },
-  Task_21297_Name = {Text = "Draw!"},
+  Task_21297_Name = {
+    Text = "Comprar carta!"
+  },
   Task_21298_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_21298_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21299_Desc = {
-    Text = "Ganhe a Batalha Final em até 15 turnos"
+    Text = "Vença a batalha final em até 15 turnos"
   },
   Task_21299_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_21300_Desc = {
-    Text = "Chiado, chiado...!!"
+    Text = "Guinch guinch, guinch guinch......!!"
   },
-  Task_21300_Name = {Text = "Chiado"},
+  Task_21300_Name = {
+    Text = "Guinch guinch"
+  },
   Task_21301_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_21301_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_21401_Desc = {
-    Text = "Jogue 50 Cartões"
+    Text = "Jogue 50 cartas"
   },
   Task_21401_Name = {
     Text = "Treinamento diário"
   },
   Task_21794_Desc = {
-    Text = "Faça login por 3 dias acumulados"
+    Text = "Login acumulado 3 dias"
   },
   Task_21795_Desc = {
-    Text = "Conecte-se por um total de 7 dias"
+    Text = "Login acumulado 7 dias"
   },
   Task_21821_Desc = {
-    Text = "Pontuação inicial: 40 pontos. Após 3 rodadas, deduza 5 pontos por rodada."
+    Text = "Pontuação inicial de 40, menos 5 pontos por turno após 3 turnos"
   },
   Task_21821_Name = {
-    Text = "Elite Rounds  <size=20><color=#747474>Comece com 40 pontos, perca 5 pontos por rodada após a 3ª rodada</color></size>"
+    Text = "Turnos de elite <size=20><color=#747474>40 pontos iniciais, -5 pontos por turno após 3 turnos</color></size>"
   },
   Task_21822_Desc = {
-    Text = "Pontuação inicial: 40 pontos. Para cada passo além de 40 passos, 2 pontos serão deduzidos."
+    Text = "Pontuação inicial de 40, menos 2 pontos por passo após 40 passos ao concluir"
   },
   Task_21822_Name = {
-    Text = "Total de Passos <size=20><color=#747474>Comece com 40 pontos, cada passo além de 40 desconta 2 pontos</color></size>"
+    Text = "Passos acumulados  <size=20><color=#747474>40 pontos iniciais, -2 pontos por passo após 40</color></size>"
   },
   Task_21823_Desc = {
-    Text = "Comece com 600 pontos, perca 60 pontos por turno após 12 turnos."
+    Text = "Pontuação inicial de 600, menos 60 pontos por turno após 12 turnos"
   },
   Task_21823_Name = {
-    Text = "Rodadas da Batalha Final <size=20><color=#747474>Começa em 600 pontos, descontando 60 pontos por rodada após 12 rodadas</color></size>"
+    Text = "Número de turnos na batalha final <size=20><color=#747474>600 pontos iniciais, -60 pontos por turno após 12 turnos</color></size>"
   },
   Task_21824_Desc = {
-    Text = "Pontuação inicial de 30 por partida, deduzindo 3 pontos por rodada após 2 rodadas."
+    Text = "Inicia com 30 pontos, perde 3 por turno após 2 turnos"
   },
   Task_21824_Name = {
-    Text = "Turnos de Batalha <size=20><color=#747474>Começa com 30 pontos por partida, perde 3 pontos por turno após 2 turnos</color></size>"
+    Text = "Turnos de Batalha <size=20><color=#747474>Início com 30 pontos, -3 pontos por turno após 2 turnos</color></size>"
   },
   Task_21907_Desc = {
-    Text = "Despertar 50 vezes no total"
+    Text = "Despertar acumulado 50 vezes"
   },
   Task_21908_Desc = {
-    Text = "Acumule 300 Despertar"
+    Text = "Despertar acumulado 300 vezes"
   },
   Task_21914_Desc = {
-    Text = "Alcançar o Nível de Investigação 40"
+    Text = "Nível de Investigação 40 Alcançado"
   },
   Task_21915_Desc = {
-    Text = "Complete \"Investigação Operação\" Capítulo 1"
+    Text = "Completar o Capítulo 1 da \"Opção de Investigação\""
   },
   Task_21916_Desc = {
-    Text = "Alcance o Nível de Investigação 30"
+    Text = "Nível de Investigação 30 Alcançado"
   },
   Task_21917_Desc = {
-    Text = "Nível de Investigação atinge o Nível 20"
+    Text = "Nível de Investigação 20 Alcançado"
   },
   Task_21918_Desc = {
-    Text = "Alcance o Nível de Investigação 50"
+    Text = "Nível de Investigação 50 Alcançado"
   },
   Task_22347_Desc = {
-    Text = "Derrote Uvhash"
+    Text = "Derrote uvhash"
   },
   Task_22347_Name = {Text = "Alvo"},
   Task_22348_Desc = {
-    Text = "Augustus, o Regulador de Impulsos"
+    Text = "Augusto, controle seus impulsos"
   },
   Task_22348_Name = {Text = "Alvo"},
   Task_22349_Desc = {
-    Text = "Guarde a Princesa"
+    Text = "Proteger a Princesa"
   },
   Task_22349_Name = {Text = "Alvo"},
   Task_22350_Desc = {
-    Text = "Pare Agosto"
+    Text = "Pare Auguste"
   },
   Task_22350_Name = {Text = "Alvo"},
   Task_22351_Desc = {
@@ -12156,11 +12668,11 @@ local Text_Task = readonly({
   },
   Task_22351_Name = {Text = "Alvo"},
   Task_22352_Desc = {
-    Text = "Desvie da tempestade de areia"
+    Text = "Evitar tempestades de areia"
   },
   Task_22352_Name = {Text = "Alvo"},
   Task_22353_Desc = {
-    Text = "Proteger Erica"
+    Text = "Proteja Erica"
   },
   Task_22353_Name = {Text = "Alvo"},
   Task_22354_Desc = {
@@ -12168,712 +12680,712 @@ local Text_Task = readonly({
   },
   Task_22354_Name = {Text = "Alvo"},
   Task_22355_Desc = {
-    Text = "Siga Uvhash"
+    Text = "Acompanhe Uvhash"
   },
   Task_22355_Name = {Text = "Alvo"},
   Task_22356_Desc = {
-    Text = "Repelir os escravos enfurecidos"
+    Text = "Repele os escravos furiosos"
   },
   Task_22356_Name = {Text = "Alvo"},
   Task_22358_Desc = {
-    Text = "Concede um escudo igual a 50% da saúde máxima"
+    Text = "Escudo que sobrepõe 50% da vida máxima"
   },
   Task_22358_Name = {
     Text = "Proteção da Vida II"
   },
   Task_22359_Desc = {
-    Text = "Concede um escudo igual a 30% da saúde máxima"
+    Text = "Escudo que sobrepõe 30% da vida máxima"
   },
   Task_22359_Name = {
-    Text = "Guarda da Vida I"
+    Text = "Proteção da Vida I"
   },
   Task_22380_Desc = {
-    Text = "Encontre 10 pontos de extração no Capítulo 5 da história principal \"@1@2\""
+    Text = "Encontre 10 pontos de precipitação no Capítulo 5 da história principal \"@1@2\""
   },
   Task_22380_Desc2 = {
-    Text = "Encontre 10 pontos de extração na história principal Capítulo 5 \"Olho da Tempestade\""
+    Text = "Encontre 10 pontos de precipitação no Capítulo 5 da história principal \"Olho da Tempestade\""
   },
   Task_22380_Name2 = {
-    Text = "Sussurros nas Sombras V"
+    Text = "Sussurros ocultos V"
   },
   Task_22381_Desc = {
-    Text = "Complete 600 Gargantas de Schwarzschild"
+    Text = "Conclua 600 vezes Garganta de Schwarzschild"
   },
   Task_22381_Name = {
-    Text = "Horizonte Deformado V"
+    Text = "Visão Curvada V"
   },
   Task_22382_Desc = {
-    Text = "Complete 100 Gargantas de Schwarzschild"
+    Text = "Conclua 100 vezes Garganta de Schwarzschild"
   },
   Task_22382_Name = {
-    Text = "Visão Deformada II"
+    Text = "Visão Curvada II"
   },
   Task_22383_Desc = {
-    Text = "Complete 50 corridas de Garganta de Schwarzschild"
+    Text = "Conclua 50 vezes Garganta de Schwarzschild"
   },
   Task_22383_Name = {
-    Text = "Visão distorcida"
+    Text = "Visão Curvada"
   },
   Task_22384_Desc = {
-    Text = "Complete 400 corridas de Garganta de Schwarzschild"
+    Text = "Conclua 400 vezes Garganta de Schwarzschild"
   },
   Task_22384_Name = {
-    Text = "Visão Deformada IV"
+    Text = "Visão Curvada IV"
   },
   Task_22385_Desc = {
-    Text = "Complete 200 Gargantas de Schwarzschild"
+    Text = "Conclua 200 vezes Garganta de Schwarzschild"
   },
   Task_22385_Name = {
-    Text = "Visão Deformada III"
+    Text = "Visão Curvada III"
   },
   Task_22387_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_22387_Desc2 = {
-    Text = "Complete Investigação Evento \"Olho da Tempestade\""
+    Text = "Concluir o evento de investigação\"Olho da Tempestade\""
   },
   Task_22387_Name2 = {
-    Text = "O triângulo perdido"
+    Text = "Triângulo Perdido"
   },
   Task_22388_Desc = {
     Text = "Ressoe 3 vezes no evento de investigação \"@1@2\""
   },
   Task_22388_Desc2 = {
-    Text = "No evento de investigação \"Olho da Tempestade\", ressoe 3 vezes"
+    Text = "Ressoe 3 vezes no evento de investigação \"Olho da Tempestade\""
   },
   Task_22388_Name2 = {
     Text = "Eco do desespero"
   },
   Task_22389_Desc = {
-    Text = "Complete Investigação Evento \"Olho da Tempestade\" Difícil"
+    Text = "Concluir o evento de investigação\"Olho da Tempestade\"em dificuldade difícil"
   },
   Task_22389_Name = {
-    Text = "Triângulo Perdido·Difícil"
+    Text = "Triângulo Perdido · Difícil"
   },
   Task_22390_Desc = {
-    Text = "Resonou 7 vezes no evento de investigação \"@1@2\""
+    Text = "Ressoe 7 vezes no evento de investigação \"@1@2\""
   },
   Task_22390_Desc2 = {
-    Text = "No evento de investigação \"Olho da Tempestade\", ressoe 7 vezes"
+    Text = "Ressoe 7 vezes no evento de investigação \"Olho da Tempestade\""
   },
   Task_22390_Name2 = {
-    Text = "Eco da Desesperança III"
+    Text = "Eco do desespero III"
   },
   Task_22391_Desc = {
     Text = "Ressoe 6 vezes no evento de investigação \"@1@2\""
   },
   Task_22391_Desc2 = {
-    Text = "No evento de investigação \"Olho da Tempestade\", alcance ressonância 6 vezes"
+    Text = "Ressoe 6 vezes no evento de investigação \"Olho da Tempestade\""
   },
   Task_22391_Name2 = {
-    Text = "Eco da Desesperança II"
+    Text = "Eco do desespero II"
   },
   Task_22392_Desc = {
     Text = "Ressoe 10 vezes no evento de investigação \"@1@2\""
   },
   Task_22392_Desc2 = {
-    Text = "Ressonar 10 vezes no evento de investigação \"Olho da Tempestade\""
+    Text = "Ressoe 10 vezes no evento de investigação \"Olho da Tempestade\""
   },
   Task_22392_Name2 = {
-    Text = "Ecos da Desesperança IV"
+    Text = "Eco do desespero IV"
   },
   Task_23613_Desc = {
-    Text = "Encontre Narcisso"
+    Text = "Procurar Dafodil"
   },
   Task_23613_Name = {Text = "Alvo"},
   Task_23614_Desc = {
-    Text = "Vá até a Loja de Departamentos"
+    Text = "Ir para o Shopping"
   },
   Task_23614_Name = {Text = "Alvo"},
   Task_23615_Desc = {
-    Text = "Disparo Concluído"
+    Text = "Conclua a filmagem"
   },
   Task_23615_Name = {Text = "Alvo"},
   Task_23616_Desc = {
-    Text = "Retornar à área do evento"
+    Text = "Voltar ao local do evento"
   },
   Task_23616_Name = {Text = "Alvo"},
   Task_23617_Desc = {
-    Text = "Começar Tiroteio"
+    Text = "Realizar filmagem"
   },
   Task_23617_Name = {Text = "Alvo"},
   Task_23618_Desc = {
-    Text = "Coletando Materiais"
+    Text = "Saída para Coleta de Material"
   },
   Task_23618_Name = {Text = "Alvo"},
   Task_23619_Desc = {
-    Text = "Repele inimigos"
+    Text = "Repele o inimigo"
   },
   Task_23619_Name = {Text = "Alvo"},
   Task_23620_Desc = {
-    Text = "Visitando o SANATÓRIO"
+    Text = "Visite o Sanatório"
   },
   Task_23620_Name = {Text = "Alvo"},
   Task_23646_Desc = {
-    Text = "Acumule 1000 Despertar"
+    Text = "Despertar acumulado 1000 vezes"
   },
   Task_23708_Desc = {
-    Text = "Puxe 5 cartões extras em um turno durante a Batalha Final e ganhe 100 pontos."
+    Text = "Puxe 5 cartas extras em 1 rodada na batalha final, obtenha 100 pontos"
   },
   Task_23708_Name = {
-    Text = "Puxar novamente, puxar novamente <size=20><color=#747474>Puxar 5 cartas extras por turno durante a Batalha Final</color></size>"
+    Text = "Mais uma vez, mais uma vez <size=20><color=#747474>Na batalha final, compre 5 cartas extras em um turno</color></size>"
   },
   Task_23709_Desc = {
-    Text = "Obtenha 5 Relíquias Douradas e ganhe 100 pontos."
+    Text = "Obtém 5 relíquias de ouro, ganha 100 pontos"
   },
   Task_23709_Name = {
-    Text = "Ouro Brilhante <size=20><color=#747474>Obtenha 5 Relíquias de Ouro</color></size>"
+    Text = "Brilhante como ouro <size=20><color=#747474>obtenha 5 relíquias de ouro</color></size>"
   },
   Task_23710_Desc = {
-    Text = "Obtenha 2 Relíquias Malditas e ganhe 100 pontos."
+    Text = "Obtém 2 relíquias amaldiçoadas, ganha 100 pontos"
   },
   Task_23710_Name = {
-    Text = "Reserva Secreta <size=20><color=#747474>Ganhe 2 Relíquias Malditas</color></size>"
+    Text = "Tesouro dos Estranhos  <size=20><color=#747474>Adquire 2 relíquias amaldiçoadas</color></size>"
   },
   Task_23711_Desc = {
-    Text = "Jogue 7 Cartões em uma única vez durante a Batalha Final para ganhar 100 pontos."
+    Text = "Jogue 7 cartas em 1 rodada na batalha final para obter 100 pontos"
   },
   Task_23711_Name = {
-    Text = "Minha vez <size=20><color=#747474>Jogar 7 Cartões em Uma Rodada da Batalha Final</color></size>"
+    Text = "Meu turno <size=20><color=#747474>Na batalha final, eu joguei 7 cartas em um turno</color></size>"
   },
   Task_23712_Desc = {
-    Text = "Desperte 4 Despertadores e ganhe 100 pontos."
+    Text = "Despertar 4 despertos, ganhe 100 pontos"
   },
   Task_23712_Name = {
-    Text = "Momento de Despertar <size=20><color=#747474>Despertar 4 Seres Despertados</color></size>"
+    Text = "Momento do Despertar <size=20><color=#747474>Despertar 4 despertos</color></size>"
   },
   Task_23713_Desc = {
-    Text = "Ganhe 3 Aritmética extras em um turno durante a Batalha Final e ganhe 100 pontos."
+    Text = "Ganhe 3 aritméticas extras em 1 rodada na batalha final, obtenha 100 pontos"
   },
   Task_23713_Name = {
-    Text = "Gênio Estratégico <size=20><color=#747474>Ganhe 3 Aritméticas em uma rodada da batalha final</color></size>"
+    Text = "Estratégia divina <size=20><color=#747474>ganha 3 pontos de aritmética a cada turno da batalha final</color></size>"
   },
   Task_23714_Desc = {
-    Text = "Na batalha final, use Exaltar pelo menos 3 vezes em um turno para ganhar 100 pontos."
+    Text = "Use pelo menos 3 vezes aliemus em 1 rodada na batalha final para obter 100 pontos"
   },
   Task_23714_Name = {
-    Text = "Magia Fatal <size=20><color=#747474>Use Exaltar pelo menos 3 vezes em um único turno durante a batalha final</color></size>"
+    Text = "Magia fatal  <size=20><color=#747474>Usar pelo menos 3 vezes a elevação de loucura em um turno final</color></size>"
   },
   Task_23715_Desc = {
-    Text = "Ganhe 11 Orações e ganhe 100 pontos."
+    Text = "Obtém 11 orações, ganha 100 pontos"
   },
   Task_23715_Name = {
-    Text = "Poder de Oração <size=20><color=#747474>Obter 11 Oração</color></size>"
+    Text = "Poder da oração <size=20><color=#747474>Obtenha 11 orações</color></size>"
   },
   Task_23716_Desc = {
-    Text = "Em uma rodada da batalha final, cause dano igual a 50% da saúde máxima do chefe e ganhe 100 pontos."
+    Text = "Causar dano equivalente a 50% da saúde máxima do chefe em 1 rodada na batalha final, obtenha 100 pontos"
   },
   Task_23716_Name = {
-    Text = "Chegada da Imundície <size=20><color=#747474>Cause mais de 50% da saúde máxima do chefe em dano em um turno durante a batalha final</color></size>"
+    Text = "A impureza da chegada <size=20><color=#747474>dano superior a 50% da vida máxima do chefe em um turno da batalha final</color></size>"
   },
   Task_23717_Desc = {
-    Text = "Obtenha 9 Orações diferentes e ganhe 100 pontos."
+    Text = "Obtém 9 tipos diferentes de oraçōes, ganha 100 pontos"
   },
   Task_23717_Name = {
-    Text = "Coleção de Oração <size=20><color=#747474>Obter 9 Oração diferentes</color></size>"
+    Text = "Coleção de orações <size=20><color=#747474>Obtenha 9 orações diferentes</color></size>"
   },
   Task_23718_Desc = {
-    Text = "Em uma rodada da batalha final, ganhe um escudo igual a 80% da saúde máxima e ganhe 100 pontos."
+    Text = "Ganho de escudo equivalente a 80% da saúde máxima em 1 rodada na batalha final, obtenha 100 pontos"
   },
   Task_23718_Name = {
-    Text = "Corpo de Aço <size=20><color=#747474>Ganhe um escudo igual a 80% da saúde máxima em uma jogada durante a batalha final</color></size>"
+    Text = "Corpo de aço <size=20><color=#747474>obtenha um escudo de 80% da saúde máxima em uma rodada da batalha final</color></size>"
   },
   Task_23719_Desc = {
-    Text = "Tenha não menos que 4 Cartões de Sintoma e pontue 100 pontos ao completar."
+    Text = "Ter pelo menos 4 cartas de sintoma ao passar, ganhando 100 pontos"
   },
   Task_23719_Name = {
-    Text = "Doença Terminal <size=20><color=#747474>Tenha pelo menos 4 Cartões de Sintoma na conclusão</color></size>"
+    Text = "Doença terminal  <size=20><color=#747474>Ao completar, o número de cartas de sintoma deve ser de pelo menos 4</color></size>"
   },
   Task_23720_Desc = {
-    Text = "Na batalha final, use Exaltar a cada turno para ganhar 100 pontos."
+    Text = "Use aliemus em todas as rodadas na batalha final, obtenha 100 pontos"
   },
   Task_23720_Name = {
-    Text = "Horror Show <size=20><color=#747474>Batalha final: usa exaltar a cada turno</color></size>"
+    Text = "Performances aterrorizantes <size=20><color=#747474>batalha final usa loucura todos os turnos</color></size>"
   },
   Task_23721_Desc = {
-    Text = "Obtenha 7 Relíquias e ganhe 100 pontos."
+    Text = "Obtenha 7 Criações, ganhe 100 pontos"
   },
   Task_23721_Name = {
-    Text = "Carga Completa <size=20><color=#747474>Obtidas 7 Relíquias</color></size>"
+    Text = "Retorno triunfante <size=20><color=#747474>Obter 7 criações</color></size>"
   },
   Task_23722_Desc = {
-    Text = "Derrote 4 inimigos em uma rodada de qualquer batalha e ganhe 100 pontos."
+    Text = "Eliminar 4 inimigos em um turno de qualquer batalha, ganhe 100 pontos"
   },
   Task_23722_Name = {
-    Text = "Imperdoável <size=20><color=#747474>Derrote 4 inimigos em uma única rodada de batalha</color></size>"
+    Text = "Imperdoável <size=20><color=#747474>Elimine 4 inimigos em um turno em qualquer batalha</color></size>"
   },
   Task_23789_Desc = {
-    Text = "Conecte-se por um total de 30 dias"
+    Text = "Login acumulado 30 dias"
   },
   Task_23868_Desc = {
-    Text = "Ganhe 5 partidas de Traphase"
+    Text = "Obtém 5 vitórias em traphase"
   },
   Task_23868_Name = {
     Text = "Recompensa semanal"
   },
   Task_23869_Desc = {
-    Text = "Alcançar o nível Sênior I em Traphase"
+    Text = "O nível do jogo de fase alcançou experiência sênior I"
   },
   Task_23873_Desc = {
-    Text = "Em uma rodada da batalha final, cause dano igual a 30% da saúde máxima do chefe e ganhe 100 pontos."
+    Text = "Causar dano equivalente a 30% da saúde máxima do chefe em 1 rodada na batalha final, obtenha 100 pontos"
   },
   Task_23873_Name = {
-    Text = "Chegada da Imundície <size=20><color=#747474>Cause mais de 30% da saúde máxima do chefe em dano em um turno durante a batalha final</color></size>"
+    Text = "A impureza da chegada <size=20><color=#747474>dano superior a 30% da vida máxima do chefe em um turno da batalha final</color></size>"
   },
   Task_23874_Desc = {
-    Text = "Obtenha 5 Relíquias Douradas ou Malditas e ganhe 100 pontos."
+    Text = "Obtém 5 relíquias de ouro ou amaldiçoadas, ganha 100 pontos"
   },
   Task_23874_Name = {
-    Text = "Bom e Mau <size=20><color=#747474>Obtenha 5 Relíquias de Ouro ou Amaldiçoadas, ganhe 100 pontos</color></size>"
+    Text = "Bom ou ruim <size=20><color=#747474>ganhe 5 relíquias ou relíquias amaldiçoadas, ganhe 100 pontos</color></size>"
   },
   Task_23875_Desc = {
-    Text = "Obtenha 8 Orações diferentes e ganhe 100 pontos."
+    Text = "Obtém 8 tipos diferentes de oraçōes, ganha 100 pontos"
   },
   Task_23875_Name = {
-    Text = "Coleção de Oração <size=20><color=#747474>Coletar 8 Oração diferentes</color></size>"
+    Text = "Coleção de orações <size=20><color=#747474>Obtenha 8 orações diferentes</color></size>"
   },
   Task_23876_Desc = {
-    Text = "Ganhe 10 Orações e ganhe 100 pontos."
+    Text = "Ganhe 10 orações, obtenha 100 pontos"
   },
   Task_23876_Name = {
-    Text = "Poder de Oração <size=20><color=#747474>Obter 10 Oração</color></size>"
+    Text = "Poder da oração <size=20><color=#747474>Obtenha 10 orações</color></size>"
   },
   Task_23877_Desc = {
-    Text = "Na batalha final, use Exaltar pelo menos 4 vezes em um turno para ganhar 100 pontos"
+    Text = "Use pelo menos 4 vezes aliemus em 1 rodada na batalha final para obter 100 pontos"
   },
   Task_23877_Name = {
-    Text = "Magia Fatal <size=20><color=#747474>Use Exaltar pelo menos 4 vezes em um único turno durante a batalha final</color></size>"
+    Text = "Magia fatal  <size=20><color=#747474>Usar pelo menos 4 vezes a elevação de loucura em um turno final</color></size>"
   },
   Task_23878_Desc = {
-    Text = "Derrote 3 inimigos em uma rodada de qualquer batalha para ganhar 100 pontos."
+    Text = "Eliminar 3 inimigos em um turno de qualquer batalha, ganhe 100 pontos"
   },
   Task_23878_Name = {
-    Text = "Imperdoável <size=20><color=#747474>Elimine 3 inimigos em uma rodada de qualquer batalha</color></size>"
+    Text = "Imperdoável <size=20><color=#747474>Elimine 3 inimigos em um turno em qualquer batalha</color></size>"
   },
   Task_23879_Desc = {
-    Text = "Obtenha 8 Relíquias e ganhe 100 pontos."
+    Text = "Obtenha 8 Criações, ganhe 100 pontos"
   },
   Task_23879_Name = {
-    Text = "Carga Completa <size=20><color=#747474>Obtidas 8 Relíquias</color></size>"
+    Text = "Retorno triunfante <size=20><color=#747474>Obter 8 criações</color></size>"
   },
   Task_23885_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_23886_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_23887_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_23888_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_23889_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_23890_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_23891_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_23892_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_23893_Desc = {
-    Text = "Complete \"Prole Pálida\" em Modo Normal durante O Errante."
+    Text = "Concluir a Navegação na consciência \"Descendente Pálido\" em modo normal"
   },
   Task_23893_Name = {
     Text = "Recompensa de conclusão"
   },
   Task_23894_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_23895_Desc = {
-    Text = "Complete Registro de Tarefa \"Sombra na Cidade Chuvosa\" Modo Normal"
+    Text = "Conclua o Registro de Tarefa \"Sombra da Chuva\" em modo normal"
   },
   Task_23895_Name = {
     Text = "Recompensa de conclusão"
   },
   Task_23896_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_24139_Desc = {
-    Text = "Leve pelo menos 5 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 5 criações"
   },
   Task_24139_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_24140_Desc = {
-    Text = "Jogue pelo menos 6 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 6 cartas em 1 rodada na batalha final"
   },
-  Task_24140_Name = {Text = "Minha vez!"},
+  Task_24140_Name = {Text = "Minha vez"},
   Task_24141_Desc = {
-    Text = "Leve pelo menos 5 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 5 criações"
   },
   Task_24141_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_24142_Desc = {
-    Text = "Jogue pelo menos 6 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 6 cartas em 1 rodada na batalha final"
   },
-  Task_24142_Name = {Text = "Minha vez!"},
+  Task_24142_Name = {Text = "Minha vez"},
   Task_24177_Desc = {
-    Text = "Escapar da sala de poder"
+    Text = "Fugir da sala de energia"
   },
   Task_24177_Name = {Text = "Alvo"},
   Task_24403_Desc = {
-    Text = "Perseguir a carruagem suspeita"
+    Text = "Alcance a Carruagem Suspeita"
   },
   Task_24403_Name = {Text = "Alvo"},
   Task_24404_Desc = {
-    Text = "Evite o olhar de \"N\""
+    Text = "Evitar o olhar de \"N\""
   },
   Task_24404_Name = {Text = "Alvo"},
   Task_24405_Desc = {
-    Text = "Pesquisar convite \"Nome da Rosa\""
+    Text = "Procure o convite de \"nome de rosa\""
   },
   Task_24405_Name = {Text = "Alvo"},
   Task_24406_Desc = {
-    Text = "Entre no Domínio Artificial, retorne ao dia do incidente."
+    Text = "Entrando no domínio artificial, voltando ao dia do incidente"
   },
   Task_24406_Name = {Text = "Alvo"},
   Task_24407_Desc = {
-    Text = "Capture o Homem Suspeito"
+    Text = "Capture o homem suspeito"
   },
   Task_24407_Name = {Text = "Alvo"},
   Task_24408_Desc = {
-    Text = "Alcance a Maid Karen"
+    Text = "Alcance a Dama Karen"
   },
   Task_24408_Name = {Text = "Alvo"},
   Task_24409_Desc = {
-    Text = "Defenda-se contra os ataques da misteriosa sombra negra"
+    Text = "Resista ao ataque da sombra misteriosa"
   },
   Task_24409_Name = {Text = "Alvo"},
   Task_24410_Desc = {
-    Text = "Defender contra o ataque das Sombras Mascaradas"
+    Text = "Resista ao ataque da sombra mascarada"
   },
   Task_24410_Name = {Text = "Alvo"},
   Task_24411_Desc = {
-    Text = "Capture o Sr. Lambert"
+    Text = "Capturar o Sr. Lambert"
   },
   Task_24411_Name = {Text = "Alvo"},
   Task_24412_Desc = {
-    Text = "Repelir monstros Dissolução"
+    Text = "Repele o monstro corroído"
   },
   Task_24412_Name = {Text = "Alvo"},
   Task_24457_Desc = {
-    Text = "Na batalha final, use Exaltar pelo menos 3/4 vezes em um turno para ganhar 50/100 pontos."
+    Text = "Use pelo menos 3/4 vezes aliemus em 1 rodada na batalha final para obter 50/100 pontos"
   },
   Task_24457_Name = {
-    Text = "Magia Fatal<size=20><color=#747474>Use Exaltar pelo menos 3 vezes em uma rodada da batalha final</color></size>"
+    Text = "Magia fatal<size=20><color=#747474>Usar pelo menos 3 vezes a elevação de loucura em um turno final</color></size>"
   },
   Task_24458_Desc = {
-    Text = "Obtenha 7/9/11 Orações e ganhe 30/60/100 pontos."
+    Text = "Obtém 7/9/11 oraçōes, ganha 30/60/100 pontos"
   },
   Task_24458_Name = {
-    Text = "Poder de Oração<size=20><color=#747474>Obter 7 Oração</color></size>"
+    Text = "Poder da oração <size=20><color=#747474>Obtenha 7 orações</color></size>"
   },
   Task_24459_Desc = {
-    Text = "Obtenha 4/5/6 Relíquias Douradas e ganhe 30/60/100 pontos."
+    Text = "Obtém 4/5/6 relíquias de ouro, ganha 30/60/100 pontos"
   },
   Task_24459_Name = {
-    Text = "Ouro Brilhante<size=20><color=#747474>Obtenha 5 Relíquias de Ouro</color></size>"
+    Text = "Brilhante como ouro<size=20><color=#747474>obtenha 5 relíquias de ouro</color></size>"
   },
   Task_24460_Desc = {
-    Text = "Obtenha 4/5/6 Relíquias Douradas e ganhe 30/60/100 pontos."
+    Text = "Obtém 4/5/6 relíquias de ouro, ganha 30/60/100 pontos"
   },
   Task_24460_Name = {
-    Text = "Ouro Brilhante<size=20><color=#747474>Obtenha 4 Relíquias de Ouro</color></size>"
+    Text = "Brilhante como ouro<size=20><color=#747474>obtenha 4 relíquias de ouro</color></size>"
   },
   Task_24461_Desc = {
-    Text = "Obtenha 4/5/6 Relíquias Douradas ou Malditas e ganhe 30/60/100 pontos."
+    Text = "Obtém 4/5/6 relíquias de ouro ou amaldiçoadas, ganha 30/60/100 pontos"
   },
   Task_24461_Name = {
-    Text = "Bom e Mau<size=20><color=#747474>Obtenha 6 Relíquias de Ouro ou Amaldiçoadas</color></size>"
+    Text = "Bom ou ruim <size=20><color=#747474>ganhe 6 relíquias ou relíquias amaldiçoadas</color></size>"
   },
   Task_24462_Desc = {
-    Text = "Obtenha 4/5/6 Relíquias Douradas ou Malditas e ganhe 30/60/100 pontos."
+    Text = "Obtém 4/5/6 relíquias de ouro ou amaldiçoadas, ganha 30/60/100 pontos"
   },
   Task_24462_Name = {
-    Text = "Bom e Mau<size=20><color=#747474>Obtenha 4 Relíquias de Ouro ou Amaldiçoadas</color></size>"
+    Text = "Bom ou ruim <size=20><color=#747474>ganhe 4 relíquias ou relíquias amaldiçoadas</color></size>"
   },
   Task_24463_Desc = {
-    Text = "Obtenha 4/5/6 Relíquias Douradas ou Malditas e ganhe 30/60/100 pontos."
+    Text = "Obtém 4/5/6 relíquias de ouro ou amaldiçoadas, ganha 30/60/100 pontos"
   },
   Task_24463_Name = {
-    Text = "Bom e Mau<size=20><color=#747474>Obtenha 5 Relíquias de Ouro ou Amaldiçoadas</color></size>"
+    Text = "Bom ou ruim <size=20><color=#747474>ganhe 5 relíquias ou relíquias amaldiçoadas</color></size>"
   },
   Task_24464_Desc = {
-    Text = "Obtenha 7/9/11 Orações e ganhe 30/60/100 pontos."
+    Text = "Obtém 7/9/11 oraçōes, ganha 30/60/100 pontos"
   },
   Task_24464_Name = {
-    Text = "Poder de Oração<size=20><color=#747474>Adquirir 9 Oração</color></size>"
+    Text = "Poder da oração <size=20><color=#747474>Obtenha 9 orações</color></size>"
   },
   Task_24465_Desc = {
-    Text = "Desperte 3/4 Despertadores, ganhe 50/100 pontos."
+    Text = "Despertar 3/4 despertos, ganhe 50/100 pontos"
   },
   Task_24465_Name = {
-    Text = "Desperte Momento<size=20><color=#747474>Desperte 3 Despertadores</color></size>"
+    Text = "Momento do Despertar<size=20><color=#747474>Despertar 3 despertos</color></size>"
   },
   Task_24466_Desc = {
-    Text = "Jogue 5/7/9 Cartões em uma única vez durante a Batalha Final e ganhe 30/60/100 Pontos."
+    Text = "Jogue 5/7/9 cartas em 1 rodada na batalha final para obter 30/60/100 pontos"
   },
   Task_24466_Name = {
-    Text = "Minha vez <size=20><color=#747474>Jogar 9 Cartões em Uma Rodada da Batalha Final</color></size>"
+    Text = "Meu turno <size=20><color=#747474>Na batalha final, eu joguei 9 cartas em um turno</color></size>"
   },
   Task_24467_Desc = {
-    Text = "Desperte 3/4 Despertadores, ganhe 50/100 pontos."
+    Text = "Despertar 3/4 despertos, ganhe 50/100 pontos"
   },
   Task_24467_Name = {
-    Text = "Desperte Momento<size=20><color=#747474>Desperte 4 Despertadores</color></size>"
+    Text = "Momento do Despertar<size=20><color=#747474>Despertar 4 despertos</color></size>"
   },
   Task_24468_Desc = {
-    Text = "Na batalha final, use Exaltar pelo menos 3/4 vezes em um turno para ganhar 50/100 pontos."
+    Text = "Use pelo menos 3/4 vezes aliemus em 1 rodada na batalha final para obter 50/100 pontos"
   },
   Task_24468_Name = {
-    Text = "Magia Fatal<size=20><color=#747474>Use Exaltar pelo menos 4 vezes em uma rodada da batalha final</color></size>"
+    Text = "Magia fatal<size=20><color=#747474>Usar pelo menos 4 vezes a elevação de loucura em um turno final</color></size>"
   },
   Task_24469_Desc = {
-    Text = "Ganhe 2/3/4 Aritméticas extras em um turno durante a Batalha Final e ganhe 30/60/100 pontos."
+    Text = "Ganhe 2/3/4 aritméticas extras em 1 rodada na batalha final, obtenha 30/60/100 pontos"
   },
   Task_24469_Name = {
-    Text = "Gênio Estratégico <size=20><color=#747474>Ganhe 2 Aritméticas em uma rodada da batalha final</color></size>"
+    Text = "Estratégia divina<size=20><color=#747474>ganha 2 pontos de aritmética a cada turno da batalha final</color></size>"
   },
   Task_24470_Desc = {
-    Text = "Ganhe 2/3/4 Aritméticas extras em um turno durante a Batalha Final e ganhe 30/60/100 pontos."
+    Text = "Ganhe 2/3/4 aritméticas extras em 1 rodada na batalha final, obtenha 30/60/100 pontos"
   },
   Task_24470_Name = {
-    Text = "Gênio Estratégico <size=20><color=#747474>Ganhe 3 Aritméticas adicionais em uma vez na batalha final</color></size>"
+    Text = "Estratégia divina<size=20><color=#747474>ganha 3 pontos de aritmética a cada turno da batalha final</color></size>"
   },
   Task_24471_Desc = {
-    Text = "Tenha pelo menos 3/4 Cartões de Sintoma e pontue 50/100."
+    Text = "Ter pelo menos 3/4 cartas de sintoma ao passar, ganhando 50/100 pontos"
   },
   Task_24471_Name = {
-    Text = "Doença Terminal <size=20><color=#747474>Tenha pelo menos 3 Cartões de Sintoma na conclusão</color></size>"
+    Text = "Doença terminal<size=20><color=#747474>Ao completar, o número de cartas de sintoma deve ser de pelo menos 3</color></size>"
   },
   Task_24472_Desc = {
-    Text = "Tenha pelo menos 3/4 Cartões de Sintoma e pontue 50/100."
+    Text = "Ter pelo menos 3/4 cartas de sintoma ao passar, ganhando 50/100 pontos"
   },
   Task_24472_Name = {
-    Text = "Doença Terminal <size=20><color=#747474>Tenha pelo menos 4 Cartões de Sintoma na conclusão</color></size>"
+    Text = "Doença terminal<size=20><color=#747474>Ao completar, o número de cartas de sintoma deve ser de pelo menos 4</color></size>"
   },
   Task_24473_Desc = {
-    Text = "Ganhe 2/3/4 Aritméticas extras em um turno durante a Batalha Final e ganhe 30/60/100 pontos."
+    Text = "Ganhe 2/3/4 aritméticas extras em 1 rodada na batalha final, obtenha 30/60/100 pontos"
   },
   Task_24473_Name = {
-    Text = "Mestre planejador<size=20><color=#747474>Ganhe 4 Aritmética por turno na Batalha Final</color></size>"
+    Text = "Estratégia divina<size=20><color=#747474>ganha 4 pontos de aritmética a cada turno da batalha final</color></size>"
   },
   Task_24474_Desc = {
-    Text = "Não tenha mais do que 2/1 cartas para qualquer Despertador, pontuação 50/100."
+    Text = "Concluir com no máximo 2/1 cartas de despertar, obter 50/100 pontos"
   },
   Task_24474_Name = {
-    Text = "Ignorado <size=20><color=#747474>Completar com no máximo 2 cartões para todos os Despertadores</color></size>"
+    Text = "Ignorado <size=20><color=#747474>Durante a conclusão, um despertador não pode ter mais de 2 cartões</color></size>"
   },
   Task_24475_Desc = {
-    Text = "Na batalha final, use Exaltar por 3/4/5 turnos consecutivos para ganhar 30/60/100 pontos."
+    Text = "Use aliemus por 3/4/5 rodadas consecutivas, obtenha 30/60/100 pontos"
   },
   Task_24475_Name = {
-    Text = "Show de Horror <size=20><color=#747474>Batalha final: usa exaltar por 5 turnos consecutivos</color></size>"
+    Text = "Performances aterrorizantes <size=20><color=#747474>batalha final usa loucura por 5 turnos consecutivos</color></size>"
   },
   Task_24476_Desc = {
-    Text = "Não tenha mais do que 2/1 cartas para qualquer Despertador, pontuação 50/100."
+    Text = "Concluir com no máximo 2/1 cartas de despertar, obter 50/100 pontos"
   },
   Task_24476_Name = {
-    Text = "Ignorado <size=20><color=#747474>Completar com no máximo 1 cartão para todos os Despertadores</color></size>"
+    Text = "Ignorado <size=20><color=#747474>Durante a conclusão, um despertador não pode ter mais de 1 cartão</color></size>"
   },
   Task_24477_Desc = {
-    Text = "Na batalha final, use Exaltar por 3/4/5 turnos consecutivos para ganhar 30/60/100 pontos."
+    Text = "Use aliemus por 3/4/5 rodadas consecutivas, obtenha 30/60/100 pontos"
   },
   Task_24477_Name = {
-    Text = "Horror Show <size=20><color=#747474>Batalha final: usa exaltar por 4 turnos consecutivos</color></size>"
+    Text = "Performances aterrorizantes <size=20><color=#747474>batalha final usa loucura por 4 turnos consecutivos</color></size>"
   },
   Task_24478_Desc = {
-    Text = "Obtenha 6/7/8 Relíquias e ganhe 30/60/100 pontos."
+    Text = "Obtenha 6/7/8 Criações, ganhe 30/60/100 pontos"
   },
   Task_24478_Name = {
-    Text = "Carga Completa <size=20><color=#747474>Obtidas 7 Relíquias</color></size>"
+    Text = "Retorno triunfante <size=20><color=#747474>Obter 7 criações</color></size>"
   },
   Task_24479_Desc = {
-    Text = "Obtenha 6/7/8 Relíquias e ganhe 30/60/100 pontos."
+    Text = "Obtenha 6/7/8 Criações, ganhe 30/60/100 pontos"
   },
   Task_24479_Name = {
-    Text = "Carga Completa <size=20><color=#747474>Obtidas 6 Relíquias</color></size>"
+    Text = "Retorno triunfante <size=20><color=#747474>Obter 6 criações</color></size>"
   },
   Task_24480_Desc = {
-    Text = "Em uma rodada da batalha final, ganhe um escudo igual a 25%/50%/75% da saúde máxima e ganhe 30/60/100 pontos."
+    Text = "Ganho de escudo equivalente a 25%/50%/75% da saúde máxima em 1 rodada na batalha final, obtenha 30/60/100 pontos"
   },
   Task_24480_Name = {
-    Text = "Corpo de Aço<size=20><color=#747474>Ganhe um escudo igual a 25% da saúde máxima em uma jogada durante a batalha final</color></size>"
+    Text = "Corpo de aço<size=20><color=#747474>obtenha um escudo de 25% da saúde máxima em uma rodada da batalha final</color></size>"
   },
   Task_24481_Desc = {
-    Text = "Em uma rodada da batalha final, cause dano igual a 20%/30%/40% da saúde máxima do chefe e ganhe 30/60/100 pontos."
+    Text = "Causar dano equivalente a 20%/30%/40% da saúde máxima do chefe em 1 rodada na batalha final, obtenha 30/60/100 pontos"
   },
   Task_24481_Name = {
-    Text = "Chegada da Imundície <size=20><color=#747474>Cause mais de 30% da saúde máxima do chefe em dano em um turno durante a batalha final</color></size>"
+    Text = "A impureza da chegada <size=20><color=#747474>dano superior a 30% da vida máxima do chefe em um turno da batalha final</color></size>"
   },
   Task_24482_Desc = {
-    Text = "Obtenha 6/7/8 Relíquias e ganhe 30/60/100 pontos."
+    Text = "Obtenha 6/7/8 Criações, ganhe 30/60/100 pontos"
   },
   Task_24482_Name = {
-    Text = "Carga Completa <size=20><color=#747474>Obtidas 8 Relíquias</color></size>"
+    Text = "Retorno triunfante <size=20><color=#747474>Obter 8 criações</color></size>"
   },
   Task_24483_Desc = {
-    Text = "Obtenha 5/7/9 Oração diferentes e ganhe 30/60/100 pontos."
+    Text = "Obtém 5/7/9 tipos diferentes de oraçōes, ganha 30/60/100 pontos"
   },
   Task_24483_Name = {
-    Text = "Coleção de Oração<size=20><color=#747474>Obter 9 Oração diferentes</color></size>"
+    Text = "Coleção de orações <size=20><color=#747474>Obtenha 9 orações diferentes</color></size>"
   },
   Task_24484_Desc = {
-    Text = "Obtenha 5/7/9 Oração diferentes e ganhe 30/60/100 pontos."
+    Text = "Obtém 5/7/9 tipos diferentes de oraçōes, ganha 30/60/100 pontos"
   },
   Task_24484_Name = {
-    Text = "Coleção de Oração<size=20><color=#747474>Obter 5 Oração diferentes</color></size>"
+    Text = "Coleção de orações <size=20><color=#747474>Obtenha 5 orações diferentes</color></size>"
   },
   Task_24485_Desc = {
-    Text = "Obtenha 5/7/9 Oração diferentes e ganhe 30/60/100 pontos."
+    Text = "Obtém 5/7/9 tipos diferentes de oraçōes, ganha 30/60/100 pontos"
   },
   Task_24485_Name = {
-    Text = "Coleção de Oração<size=20><color=#747474>Coletar 7 Oração diferentes</color></size>"
+    Text = "Coleção de orações <size=20><color=#747474>Obtenha 7 orações diferentes</color></size>"
   },
   Task_24486_Desc = {
-    Text = "Obtenha 4/5/6 Relíquias Douradas e ganhe 30/60/100 pontos."
+    Text = "Obtém 4/5/6 relíquias de ouro, ganha 30/60/100 pontos"
   },
   Task_24486_Name = {
-    Text = "Ouro Brilhante<size=20><color=#747474>Obtenha 6 Relíquias de Ouro</color></size>"
+    Text = "Brilhante como ouro<size=20><color=#747474>obtenha 6 relíquias de ouro</color></size>"
   },
   Task_24487_Desc = {
-    Text = "Na batalha final, use Exaltar por 3/4/5 turnos consecutivos para ganhar 30/60/100 pontos."
+    Text = "Use aliemus por 3/4/5 rodadas consecutivas, obtenha 30/60/100 pontos"
   },
   Task_24487_Name = {
-    Text = "Horror Show <size=20><color=#747474>Batalha final: usa exaltar por 3 turnos consecutivos</color></size>"
+    Text = "Performances aterrorizantes <size=20><color=#747474>batalha final usa loucura por 3 turnos consecutivos</color></size>"
   },
   Task_24488_Desc = {
-    Text = "Obtenha 2/3 Relíquias Malditas e ganhe 50/100 pontos."
+    Text = "Obtém 2/3 relíquias amaldiçoadas, ganha 50/100 pontos"
   },
   Task_24488_Name = {
-    Text = "Acervo Secreto<size=20><color=#747474>Obtenha 3 Relíquias Malditas</color></size>"
+    Text = "Tesouro dos Estranhos<size=20><color=#747474>Adquire 3 relíquias amaldiçoadas</color></size>"
   },
   Task_24489_Desc = {
-    Text = "Obtenha 2/3 Relíquias Malditas e ganhe 50/100 pontos."
+    Text = "Obtém 2/3 relíquias amaldiçoadas, ganha 50/100 pontos"
   },
   Task_24489_Name = {
-    Text = "Reserva Secreta<size=20><color=#747474>Ganhe 2 Relíquias Malditas</color></size>"
+    Text = "Tesouro dos Estranhos<size=20><color=#747474>Adquire 2 relíquias amaldiçoadas</color></size>"
   },
   Task_24490_Desc = {
-    Text = "Em uma rodada da batalha final, ganhe um escudo igual a 25%/50%/75% da saúde máxima e ganhe 30/60/100 pontos."
+    Text = "Ganho de escudo equivalente a 25%/50%/75% da saúde máxima em 1 rodada na batalha final, obtenha 30/60/100 pontos"
   },
   Task_24490_Name = {
-    Text = "Corpo de Aço<size=20><color=#747474>Ganhe um escudo igual a 50% da saúde máxima em uma jogada durante a batalha final</color></size>"
+    Text = "Corpo de aço<size=20><color=#747474>obtenha um escudo de 50% da saúde máxima em uma rodada da batalha final</color></size>"
   },
   Task_24491_Desc = {
-    Text = "Jogue 5/7/9 Cartões em uma única vez durante a Batalha Final e ganhe 30/60/100 Pontos."
+    Text = "Jogue 5/7/9 cartas em 1 rodada na batalha final para obter 30/60/100 pontos"
   },
   Task_24491_Name = {
-    Text = "Minha vez <size=20><color=#747474>Jogar 7 cartões em uma rodada durante a Batalha Final</color></size>"
+    Text = "Meu turno <size=20><color=#747474>Na batalha final, eu joguei 7 cartas em um turno</color></size>"
   },
   Task_24492_Desc = {
-    Text = "Obtenha 7/9/11 Orações e ganhe 30/60/100 pontos."
+    Text = "Obtém 7/9/11 oraçōes, ganha 30/60/100 pontos"
   },
   Task_24492_Name = {
-    Text = "Poder de Oração<size=20><color=#747474>Obter 11 Oração</color></size>"
+    Text = "Poder da oração <size=20><color=#747474>Obtenha 11 orações</color></size>"
   },
   Task_24493_Desc = {
-    Text = "Jogue 5/7/9 Cartões em uma única vez durante a Batalha Final e ganhe 30/60/100 Pontos."
+    Text = "Jogue 5/7/9 cartas em 1 rodada na batalha final para obter 30/60/100 pontos"
   },
   Task_24493_Name = {
-    Text = "Minha vez <size=20><color=#747474>Jogue 5 cartas em uma rodada da Batalha Final</color></size>"
+    Text = "Meu turno <size=20><color=#747474>Na batalha final, eu joguei 5 cartas em um turno</color></size>"
   },
   Task_24494_Desc = {
-    Text = "Em uma rodada da batalha final, cause dano igual a 20%/30%/40% da saúde máxima do chefe e ganhe 30/60/100 pontos."
+    Text = "Causar dano equivalente a 20%/30%/40% da saúde máxima do chefe em 1 rodada na batalha final, obtenha 30/60/100 pontos"
   },
   Task_24494_Name = {
-    Text = "Chegada da Imundície <size=20><color=#747474>Cause mais de 40% da saúde máxima do chefe em dano em um turno durante a batalha final</color></size>"
+    Text = "A impureza da chegada <size=20><color=#747474>dano superior a 40% da vida máxima do chefe em um turno da batalha final</color></size>"
   },
   Task_24495_Desc = {
-    Text = "Em uma rodada da batalha final, ganhe um escudo igual a 25%/50%/75% da saúde máxima e ganhe 30/60/100 pontos."
+    Text = "Ganho de escudo equivalente a 25%/50%/75% da saúde máxima em 1 rodada na batalha final, obtenha 30/60/100 pontos"
   },
   Task_24495_Name = {
-    Text = "Corpo de Aço<size=20><color=#747474>Ganhe um escudo igual a 75% da saúde máxima em uma jogada durante a batalha final</color></size>"
+    Text = "Corpo de aço<size=20><color=#747474>obtenha um escudo de 75% da saúde máxima em uma rodada da batalha final</color></size>"
   },
   Task_24496_Desc = {
-    Text = "Em uma rodada da batalha final, cause dano igual a 20%/30%/40% da saúde máxima do chefe e ganhe 30/60/100 pontos."
+    Text = "Causar dano equivalente a 20%/30%/40% da saúde máxima do chefe em 1 rodada na batalha final, obtenha 30/60/100 pontos"
   },
   Task_24496_Name = {
-    Text = "Chegada da Imundície <size=20><color=#747474>Cause mais de 20% da saúde máxima do chefe em dano em um turno durante a batalha final</color></size>"
+    Text = "A impureza da chegada <size=20><color=#747474>dano superior a 20% da vida máxima do chefe em um turno da batalha final</color></size>"
   },
   Task_24497_Desc = {
-    Text = "Derrote 3/4 inimigos em uma rodada de qualquer batalha para ganhar 50/100 pontos."
+    Text = "Eliminar 3/4 inimigos em um turno de qualquer batalha, ganhe 50/100 pontos"
   },
   Task_24497_Name = {
-    Text = "Imperdoável <size=20><color=#747474>Elimine 4 inimigos em uma única rodada de batalha</color></size>"
+    Text = "Imperdoável<size=20><color=#747474>Elimine 4 inimigos em um turno de batalha</color></size>"
   },
   Task_24498_Desc = {
-    Text = "Puxe 4/5/6 cartões extras em um turno durante a Batalha Final e ganhe 30/60/100 pontos."
+    Text = "Puxe 4/5/6 cartas extras em 1 rodada na batalha final, obtenha 30/60/100 pontos"
   },
   Task_24498_Name = {
-    Text = "Puxe Novamente, Puxe Novamente <size=20><color=#747474>Puxe 5 cartões extras em um turno durante a batalha final</color></size>"
+    Text = "Mais uma vez, mais uma vez <size=20><color=#747474>Na batalha final, compre 5 cartas extras em um turno</color></size>"
   },
   Task_24499_Desc = {
-    Text = "Puxe 4/5/6 cartões extras em um turno durante a Batalha Final e ganhe 30/60/100 pontos."
+    Text = "Puxe 4/5/6 cartas extras em 1 rodada na batalha final, obtenha 30/60/100 pontos"
   },
   Task_24499_Name = {
-    Text = "Puxar novamente, puxar novamente <size=20><color=#747474>Puxar 4 cartas extras por turno durante a Batalha Final</color></size>"
+    Text = "Mais uma vez, mais uma vez <size=20><color=#747474>Na batalha final, compre 4 cartas extras em um turno</color></size>"
   },
   Task_24500_Desc = {
-    Text = "Derrote 3/4 inimigos em uma rodada de qualquer batalha para ganhar 50/100 pontos."
+    Text = "Eliminar 3/4 inimigos em um turno de qualquer batalha, ganhe 50/100 pontos"
   },
   Task_24500_Name = {
-    Text = "Imperdoável <size=20><color=#747474>Derrote 3 inimigos em uma única rodada de batalha</color></size>"
+    Text = "Imperdoável <size=20><color=#747474>Elimine 3 inimigos em um turno em qualquer batalha</color></size>"
   },
   Task_24501_Desc = {
-    Text = "Puxe 4/5/6 cartões extras em um turno durante a Batalha Final e ganhe 30/60/100 pontos."
+    Text = "Puxe 4/5/6 cartas extras em 1 rodada na batalha final, obtenha 30/60/100 pontos"
   },
   Task_24501_Name = {
-    Text = "Puxar novamente, puxar novamente <size=20><color=#747474>Puxar 6 cartas extras durante a rodada final da batalha</color></size>"
+    Text = "Mais uma vez, mais uma vez <size=20><color=#747474>Na batalha final, compre 6 cartas extras em um turno</color></size>"
   },
   Task_24534_Desc = {
-    Text = "Alcance Ramona"
+    Text = "Persiga Ramona"
   },
   Task_24534_Name = {Text = "Alvo"},
   Task_25013_Desc = {
-    Text = "Complete o registro especial \"Ode à Rosa\" no modo normal"
+    Text = "Conclua o Registro de Tarefa \"Louvor das Rosas\" em modo normal"
   },
   Task_25013_Name = {
     Text = "Recompensa de conclusão"
   },
   Task_25014_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_25015_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_25016_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_25017_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_25018_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_25019_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_25020_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_25021_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_25022_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_25023_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_25024_Desc = {
-    Text = "Complete \"One Step Away\" em modo normal no errante"
+    Text = "Concluir a Navegação na consciência \"Um passo de distância\" em modo normal"
   },
   Task_25024_Name = {
     Text = "Recompensa de conclusão"
@@ -12883,63 +13395,63 @@ local Text_Task = readonly({
   },
   Task_25164_Name = {Text = "Alvo"},
   Task_25167_Desc = {
-    Text = "Entre na Mansão Misteriosa"
+    Text = "Entrar na mansão misteriosa"
   },
   Task_25167_Name = {Text = "Alvo"},
   Task_25168_Desc = {
-    Text = "Retornar à Caixa da Senhora Sorel"
+    Text = "Voltar ao camarote da Sra. Sorel"
   },
   Task_25168_Name = {Text = "Alvo"},
   Task_34729_Desc = {
-    Text = "Mistério do Roteiro·Ultra"
+    Text = "Mistério do roteiro · Dimensão"
   },
   Task_34731_Desc = {
-    Text = "Mistério do Roteiro·Caos"
+    Text = "Mistério do roteiro · Caos"
   },
   Task_34734_Desc = {
     Text = "Registro da força-tarefa"
   },
   Task_34737_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_34740_Desc = {
-    Text = "Mistério do Roteiro·Aequor"
+    Text = "Mistério do roteiro · Mar profundo"
   },
   Task_34741_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_34742_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_34743_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_34744_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_34745_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_34746_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_34748_Desc = {
-    Text = "Mistério do Roteiro·Caro"
+    Text = "Mistério do roteiro · Carne"
   },
   Task_34750_Desc = {
-    Text = "Desbloqueia após completar todas as tarefas no \"Registro de Operações Especiais\""
+    Text = "Conclua todas as missões de \"Registro de Tarefa\""
   },
   Task_34942_Desc = {
     Text = "Use um despertador do Domínio do Caos para acumular 25 usos do comando-chave em \"Mistério do Roteiro\""
   },
   Task_34943_Desc = {
-    Text = "Acumule 50 cartas \"Embrião\" em \"Mistério do Script\"."
+    Text = "No \"Mistério do Roteiro\", obtenha 50 \"embriões\""
   },
   Task_34944_Desc = {
-    Text = "Acumule 10 rodadas Ultra em \"Mistério do Script\""
+    Text = "No \"Mistério do Roteiro\", entre em rodadas ultra 10 vezes"
   },
   Task_34945_Desc = {
-    Text = "Acumule 250 ataques tentaculares em \"Mistério do Script\""
+    Text = "No \"Mistério do Roteiro\", use ataques de tentáculos 250 vezes"
   },
   Task_34946_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer uma vez em \"Mistério do Roteiro\""
@@ -12948,16 +13460,16 @@ local Text_Task = readonly({
     Text = "Use um despertador do Ultra Domínio para vencer 1 vez no \"Mistério do Roteiro\""
   },
   Task_34948_Desc = {
-    Text = "Acumule 100 ataques tentaculares em \"Mistério do Script\""
+    Text = "No \"Mistério do Roteiro\", use ataques de tentáculos 100 vezes"
   },
   Task_34949_Desc = {
-    Text = "Acumule 5 rodadas Ultra em \"Mistério do Script\""
+    Text = "No \"Mistério do Roteiro\", entre em rodadas ultra 5 vezes"
   },
   Task_34950_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo para vencer uma vez em \"Mistério do Roteiro\""
   },
   Task_34951_Desc = {
-    Text = "Acumule 15 cartões \"Embrião\" em \"Mistério do Script\""
+    Text = "No \"Mistério do Roteiro\", obtenha 15 \"embriões\""
   },
   Task_34952_Desc = {
     Text = "Use um despertador do Domínio do Caos para acumular 10 usos do comando-chave em \"Mistério do Roteiro\""
@@ -12966,7 +13478,7 @@ local Text_Task = readonly({
     Text = "Use um despertador do Domínio do Caos para vencer uma vez em \"Mistério do Roteiro\""
   },
   Task_35262_Desc = {
-    Text = "Desbloqueia após completar todas as tarefas do reino de \"Mistério do Roteiro\""
+    Text = "Completar todas as tarefas do reino de \"mistério do roteiro\""
   },
   Task_35263_Desc = {
     Text = "Capítulo Final"
@@ -12975,162 +13487,162 @@ local Text_Task = readonly({
     Text = "Consumir um total de 500 rosa dourada"
   },
   Task_35808_Name = {
-    Text = "Spendthrift"
+    Text = "Esbanjar dinheiro"
   },
   Task_36141_Desc = {
     Text = "Ressoe 6 vezes no evento de investigação \"@1@2\""
   },
   Task_36141_Desc2 = {
-    Text = "Resonam 6 vezes no evento de investigação \"Estrelas Distorcidas\""
+    Text = "Na investigação do evento \"estrelas distorcidas\", houve ressonância 6 vezes"
   },
   Task_36141_Name2 = {
-    Text = "Eco do Desejo II"
+    Text = "Eco do desejo II"
   },
   Task_36142_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_36142_Desc2 = {
-    Text = "Complete o Evento de Investigação \"Estrelas Retorcidas\""
+    Text = "Complete o evento de investigação \"Estrelas distorcidas\""
   },
   Task_36142_Name2 = {
-    Text = "Negando o chamado"
+    Text = "Recusar chamada"
   },
   Task_36143_Desc = {
     Text = "Ressoe 3 vezes no evento de investigação \"@1@2\""
   },
   Task_36143_Desc2 = {
-    Text = "Resonam 3 vezes no evento de investigação \"Estrelas Distorcidas\""
+    Text = "Na investigação do evento \"estrelas distorcidas\", houve ressonância 3 vezes"
   },
   Task_36143_Name2 = {
     Text = "Eco do desejo"
   },
   Task_36144_Desc = {
-    Text = "Complete o Evento de Investigação \"Estrelas Torcidas\" na dificuldade Difícil"
+    Text = "Complete a dificuldade difícil do evento de investigação \"Estrelas distorcidas\""
   },
   Task_36144_Name = {
-    Text = "Recusar Chamada·Difícil"
+    Text = "Recusar chamada - Difícil"
   },
   Task_36145_Desc = {
-    Text = "Resonou 8 vezes no evento de investigação \"@1@2\""
+    Text = "Ressoe 8 vezes no evento de investigação \"@1@2\""
   },
   Task_36145_Desc2 = {
-    Text = "Resonam 8 vezes no evento de investigação \"Estrelas Distorcidas\""
+    Text = "Na investigação do evento \"estrelas distorcidas\", houve ressonância 8 vezes"
   },
   Task_36145_Name2 = {
-    Text = "Eco do Desejo III"
+    Text = "Eco do desejo III"
   },
   Task_36155_Desc = {
-    Text = "Proteja o capitão enquanto ele dirige"
+    Text = "Cobertura para o capitão pilotar"
   },
   Task_36155_Name = {Text = "Alvo"},
   Task_36156_Desc = {
-    Text = "Entre na Sala de Poder"
+    Text = "Entrando na sala de energia"
   },
   Task_36156_Name = {Text = "Alvo"},
   Task_36157_Desc = {
-    Text = "Encontre Companheiros"
+    Text = "Procurar companheiros"
   },
   Task_36157_Name = {Text = "Alvo"},
   Task_36158_Desc = {
-    Text = "Resista ao ataque do Marinheiro"
+    Text = "Resistir à ofensiva dos marinheiros"
   },
   Task_36158_Name = {Text = "Alvo"},
   Task_36159_Desc = {
-    Text = "Aproxime-se do \"Criança Santa\""
+    Text = "Aproximar-se do \"Santo Bebê\""
   },
   Task_36159_Name = {Text = "Alvo"},
   Task_36160_Desc = {
-    Text = "Resistir ao Ataque"
+    Text = "Resistir ao ataque"
   },
   Task_36160_Name = {Text = "Alvo"},
   Task_36161_Desc = {
-    Text = "Retornar ao cockpit"
+    Text = "Voltar à cabine"
   },
   Task_36161_Name = {Text = "Alvo"},
   Task_36162_Desc = {
-    Text = "Repele inimigos"
+    Text = "Repele o inimigo"
   },
   Task_36162_Name = {Text = "Alvo"},
   Task_36163_Desc = {
-    Text = "Rumo à cabine de pilotagem"
+    Text = "Ir para a Cabine de Pilotagem"
   },
   Task_36163_Name = {Text = "Alvo"},
   Task_36164_Desc = {
-    Text = "Prossiga para a Sala de Energia"
+    Text = "Ir para a Sala de Energia"
   },
   Task_36164_Name = {Text = "Alvo"},
   Task_36169_Desc = {
-    Text = "Vá para a praça"
+    Text = "Ir para a Praça"
   },
   Task_36169_Name = {Text = "Alvo"},
   Task_36316_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_36316_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_36317_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_36317_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_36359_Desc = {
-    Text = "Encontre 10 pontos de extração no Capítulo 6 da história principal \"@1@2\""
+    Text = "Encontre 10 pontos de precipitação no Capítulo 6 da história principal \"@1@2\""
   },
   Task_36359_Desc2 = {
-    Text = "Encontre 10 pontos de extração no Capítulo 6 da história principal, \"Estrelas Torcidas\"."
+    Text = "Encontre 10 pontos de análise do Capítulo 6 da linha principal \"Estrelas Distorcidas\""
   },
   Task_36359_Name2 = {
-    Text = "Sussurros do Oculto VI"
+    Text = "Sussurros ocultos VI"
   },
   Task_36622_Desc = {
-    Text = "O Morador Controlando a Mutação"
+    Text = "Controle os aldeões mutantes"
   },
   Task_36622_Name = {Text = "Alvo"},
   Task_36623_Desc = {
-    Text = "Dirija-se à Câmara de Wanda"
+    Text = "Ir para o Quarto de Wanda"
   },
   Task_36623_Name = {Text = "Alvo"},
   Task_36624_Desc = {
-    Text = "Repelir monstros D-Slime"
+    Text = "Recuar do monstro de dissolução"
   },
   Task_36624_Name = {Text = "Alvo"},
   Task_36842_Desc = {
-    Text = "Complete \"Everything as Usual\" no modo normal em The Wandering"
+    Text = "Concluir a Navegação na consciência \"Tudo como sempre\" em modo normal"
   },
   Task_36842_Name = {
     Text = "Recompensa de conclusão"
   },
   Task_36864_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_36872_Desc = {
-    Text = "Cada uso da Gnose de Emergência reduz a pontuação de Investigação em 30%."
+    Text = "Cada uso de um Conhecimento de Emergência reduz a pontuação de investigação em 30%"
   },
   Task_36872_Name = {
-    Text = "Sobrecarga Mental <size=20><color=#747474>Cada uso de Gnose de Emergência reduz a pontuação de Investigação em 30%.</color></size>"
+    Text = "Exaustão mental  <size=20><color=#747474>Cada uso do Conhecimento de Emergência reduz a pontuação da investigação em 30%</color></size>"
   },
   Task_38749_Desc = {
-    Text = "Exausto 180 Menofim"
+    Text = "Gaste 180 menofim"
   },
   Task_38750_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_38751_Desc = {
-    Text = "Como seus alunos 10 vezes"
+    Text = "Curta 10 vezes os colegas"
   },
   Task_38752_Desc = {
-    Text = "Complete as Provas Semanais"
+    Text = "Conclua o teste semanal"
   },
   Task_38753_Desc = {
-    Text = "Execute 3 missões"
+    Text = "Executar 3 tarefas"
   },
   Task_38754_Desc = {
-    Text = "Complete all training missions"
+    Text = "Conclua todas as missões de treinamento"
   },
   Task_38755_Desc = {
-    Text = "Conquiste 1 Vitória em Mergulho Fantasmal"
+    Text = "Vitória em mergulho fantasmal 1 vez"
   },
   Task_38814_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer 1 vez em \"Cidade do Lago\""
@@ -13142,13 +13654,13 @@ local Text_Task = readonly({
     Text = "Use um despertador do Domínio do Caos para vencer em \"Cidade do Lago\" três vezes"
   },
   Task_38817_Desc = {
-    Text = "Cidade no Lago·Caro"
+    Text = "Cidade no lago · Carne"
   },
   Task_38818_Desc = {
-    Text = "Limpe qualquer Reminiscência em \"Revelação\""
+    Text = "Concluir qualquer Memória de \"Apocalipse\""
   },
   Task_38819_Desc = {
-    Text = "Complete \"Um segmento de Memória\" em qualquer recordação"
+    Text = "Concluir qualquer Memória de \"Uma Memória\""
   },
   Task_38820_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer em \"Cidade do Lago\" cinco vezes"
@@ -13160,13 +13672,13 @@ local Text_Task = readonly({
     Text = "Use um despertador do Ultra Domínio para vencer uma vez em \"Cidade do Lago\""
   },
   Task_38823_Desc = {
-    Text = "Cidade no Lago·Aequor"
+    Text = "Cidade no lago · Mar profundo"
   },
   Task_38824_Desc = {
-    Text = "Limpar \"Pequena Canna\" em qualquer reminiscência"
+    Text = "Concluir qualquer Memória de \"Freesia\""
   },
   Task_38825_Desc = {
-    Text = "Complete qualquer Lembrança de \"O Poço\""
+    Text = "Concluir qualquer Memória de \"Poço\""
   },
   Task_38826_Desc = {
     Text = "Navegação na consciência"
@@ -13181,19 +13693,19 @@ local Text_Task = readonly({
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Cidade do Lago\" uma vez"
   },
   Task_38830_Desc = {
-    Text = "Limpar qualquer recordação em \"Miragem\""
+    Text = "Concluir qualquer Memória de \"Miragem\""
   },
   Task_38831_Desc = {
-    Text = "Cidade no Lago·Caos"
+    Text = "Cidade no lago · Caos"
   },
   Task_38832_Desc = {
-    Text = "Complete \"Realidade\" em qualquer Lembrança"
+    Text = "Concluir qualquer Memória de \"Realidade\""
   },
   Task_38833_Desc = {
-    Text = "Cidade no Lago · Lembrança"
+    Text = "Cidade no lago · Memórias"
   },
   Task_38834_Desc = {
-    Text = "Complete \"Cidade de Ouro\" em qualquer Lembrança"
+    Text = "Concluir \"Cidade Dourada\" em qualquer memória"
   },
   Task_38835_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer em \"Cidade do Lago\" uma vez"
@@ -13205,37 +13717,37 @@ local Text_Task = readonly({
     Text = "Use um despertador do Domínio da Carne para vencer em \"Cidade do Lago\" três vezes"
   },
   Task_38838_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_38839_Desc = {
-    Text = "Cidade no Lago·Ultra"
+    Text = "Cidade no lago · Transdimensional"
   },
   Task_38840_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_39279_Desc = {
-    Text = "Cada uso de um Conhecimento de Emergência reduz a pontuação de investigação em 20%"
+    Text = "Cada uso de um Conhecimento de Emergência reduz a pontuação de investigação em 20%. (Vezes usadas: {s1})"
   },
   Task_39279_Name = {
-    Text = "Resgate Miragem<size=20><color=#747474>Cada uso da Gnose de Emergência reduz a pontuação de Investigação em 20%.</color></size>"
+    Text = "Resgate na ilusão <size=20><color=#747474>Usar 1 vez o conhecimento emergencial reduz a pontuação da investigação em 20% </color></size>"
   },
   Task_40465_Desc = {
-    Text = "Dispare Resistência à Morte 1/2/3 vezes ou mais para ganhar 100/300/500 pontos."
+    Text = "Acione resistência à morte 1/2/3 vezes, ganhe 100/300/500 pontos"
   },
   Task_40465_Name = {
-    Text = "Na borda da Vida e da Morte<size=20><color=#747474>Desencadeia 1 Resistência à Morte</color></size>"
+    Text = "À Beira da Morte<size=20><color=#747474>Resistência à Morte 1 vez</color></size>"
   },
   Task_40466_Desc = {
-    Text = "Dispare Resistência à Morte 1/2/3 vezes ou mais para ganhar 100/300/500 pontos."
+    Text = "Acione resistência à morte 1/2/3 vezes, ganhe 100/300/500 pontos"
   },
   Task_40466_Name = {
-    Text = "Limite da Vida e da Morte<size=20><color=#747474>Acione Resistência 3+ vezes</color></size>"
+    Text = "À Beira da Morte<size=20><color=#747474>Resistência à Morte 3 vezes ou mais</color></size>"
   },
   Task_40467_Desc = {
-    Text = "Dispare Resistência à Morte 1/2/3 vezes ou mais para ganhar 100/300/500 pontos."
+    Text = "Acione resistência à morte 1/2/3 vezes, ganhe 100/300/500 pontos"
   },
   Task_40467_Name = {
-    Text = "Limite da Vida e da Morte<size=20><color=#747474>Aciona Resistência à Morte 2 vezes</color></size>"
+    Text = "À Beira da Morte<size=20><color=#747474>Resistência à Morte 2 vezes</color></size>"
   },
   Task_40468_Desc = {
     Text = "Possuir 5/6/7/8 Criações, ganhar 250/500/750/1000 pontos."
@@ -13247,74 +13759,68 @@ local Text_Task = readonly({
     Text = "Possuir 5/6/7/8 Criações, ganhe 250/500/750/1000 pontos."
   },
   Task_40469_Name = {
-    Text = "Coleção da Realidade<size=20><color=#747474>Possua 7 Relíquias</color></size>"
+    Text = "Coleção de Realidade<size=20><color=#747474>Possui 7 criações</color></size>"
   },
   Task_40470_Desc = {
     Text = "Possua 5/6/7/8 Criações, ganhe 250/500/750/1000 pontos."
   },
   Task_40470_Name = {
-    Text = "Coleção da Realidade<size=20><color=#747474>Possua 6 Relíquias</color></size>"
+    Text = "Coleção de Realidade<size=20><color=#747474>Possui 6 criações</color></size>"
   },
   Task_40471_Desc = {
-    Text = "Vença a Batalha Final em 11/10/9/8 turnos, ganhe 250/500/750/1000\n/1000 pontos."
+    Text = "Vença a Batalha final em ≤11/10/9/8 turnos (+250/+500/+750/+1.000 pts)"
   },
   Task_40471_Name = {
-    Text = "Perseguição Rápida de Sonhos<size=20><color=#747474>Derrote o chefe em 8 rodadas</color></size>"
+    Text = "Corrida do Sonho Profundo <size=20><color=#747474>Derrote o Chefe em ≤8 turnos</color></size>"
   },
   Task_40472_Desc = {
-    Text = [[
-Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
-/1000 pontos.]]
+    Text = "Vença a Batalha final em ≤11/10/9/8 turnos (+250/+500/+750/+1.000 pts)"
   },
   Task_40472_Name = {
-    Text = "Perseguição Rápida de Sonhos<size=20><color=#747474>Derrote o chefe em 8 rodadas</color></size>"
+    Text = "Corrida do Sonho Profundo <size=20><color=#747474>Derrote o Chefe em ≤8 turnos</color></size>"
   },
   Task_40473_Desc = {
-    Text = [[
-Vence a Batalha Final em 11/10/9/8 turnos, ganha 250/500/750/1000
-/1000 pontos.]]
+    Text = "Vença a Batalha final em ≤11/10/9/8 turnos (+250/+500/+750/+1.000 pts)"
   },
   Task_40473_Name = {
-    Text = "Perseguição Rápida de Sonhos<size=20><color=#747474>Derrote o chefe em 9 rodadas</color></size>"
+    Text = "Corrida do Sonho Profundo <size=20><color=#747474>Derrote o Chefe em ≤9 turnos</color></size>"
   },
   Task_40474_Desc = {
-    Text = "Vença a Batalha Final em 11/10/9/8 turnos, ganhe 250/500/750/1000\n/1000 pontos."
+    Text = "Vença a Batalha final em ≤11/10/9/8 turnos (+250/+500/+750/+1.000 pts)"
   },
   Task_40474_Name = {
-    Text = "Golpe Rápido de Sonhos<size=20><color=#747474>Derrote o chefe em 10 rodadas</color></size>"
+    Text = "Corrida do Sonho Profundo <size=20><color=#747474>Derrote o Chefe em ≤10 turnos</color></size>"
   },
   Task_40475_Desc = {
-    Text = [[
-Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
-/1000 pontos.]]
+    Text = "Vença a Batalha final em ≤11/10/9/8 turnos (+250/+500/+750/+1.000 pts)"
   },
   Task_40475_Name = {
-    Text = "Corrida Silenciosa<size=20><color=#747474>Derrote o chefe em 11 rodadas</color></size>"
+    Text = "Corrida do Sonho Profundo <size=20><color=#747474>Derrote o Chefe em ≤11 turnos</color></size>"
   },
   Task_40476_Desc = {
-    Text = "Ganhe a batalha final e ganhe 1000 pontos."
+    Text = "Vença a batalha final, ganhe 1000 pontos"
   },
   Task_40476_Name = {
-    Text = "Vitória no Monumento do Sonho Final<size=20><color=#747474>Vitória na Batalha contra o Chefe</color></size>"
+    Text = "Monumento do Sonho Final<size=20><color=#747474>Vitória na batalha contra o chefe</color></size>"
   },
   Task_41334_Desc = {
-    Text = "Repele o chefe{s1}"
+    Text = "Repele o chefe {s1}"
   },
   Task_41334_Name = {Text = "Alvo"},
   Task_41367_Desc = {
-    Text = "Completar o Capítulo 3 da \"Operação de Investigação\""
+    Text = "Completar o Capítulo 3 da \"Opção de Investigação\""
   },
   Task_41368_Desc = {
-    Text = "Completar o Capítulo 5 da \"Operação de Investigação\""
+    Text = "Completar o Capítulo 5 da \"Opção de Investigação\""
   },
   Task_41369_Desc = {
-    Text = "Completar o Capítulo 4 da \"Operação de Investigação\""
+    Text = "Completar o Capítulo 4 da \"Opção de Investigação\""
   },
   Task_41370_Desc = {
-    Text = "Completar o Capítulo 2 da \"Operação de Investigação\""
+    Text = "Completar o Capítulo 2 da \"Opção de Investigação\""
   },
   Task_41371_Desc = {
-    Text = "Primeira vez alcançando 325 Pontos de Treinamento"
+    Text = "Valor de Treinamento Especial atinge 325 pela primeira vez"
   },
   Task_41372_Desc = {
     Text = "Valor de Treinamento Especial atinge 350 pela primeira vez"
@@ -13323,62 +13829,62 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Valor de Treinamento Especial atinge 225 pela primeira vez"
   },
   Task_41374_Desc = {
-    Text = "Primeira vez alcançando 300 Pontos de Treinamento"
+    Text = "Valor de Treinamento Especial atinge 300 pela primeira vez"
   },
   Task_41375_Desc = {
-    Text = "Pontos de Treinamento atingem 100 pela primeira vez"
+    Text = "Valor de Treinamento Especial atinge 100 pela primeira vez"
   },
   Task_41376_Desc = {
-    Text = "Primeira vez alcançando 150 Pontos de Treinamento"
+    Text = "Valor de Treinamento Especial atinge 150 pela primeira vez"
   },
   Task_41377_Desc = {
-    Text = "Primeira vez alcançando 50 Pontos de Treinamento"
+    Text = "Valor de Treinamento Especial atinge 50 pela primeira vez"
   },
   Task_41380_Desc = {
-    Text = "Complete todas as tarefas de Lembrança acima"
+    Text = "Conclua todas as missões de memória acima"
   },
   Task_43476_Desc = {
-    Text = "Guardião alcança o nível 55"
+    Text = "Guardião atingiu o nível 55"
   },
   Task_43476_Name = {
-    Text = "Prova do Guardião IV"
+    Text = "Treinamento do Guardião IV"
   },
   Task_43477_Desc = {
-    Text = "Guardião alcança o nível 45"
+    Text = "Guardião atingiu o nível 45"
   },
   Task_43477_Name = {
-    Text = "Prova do Guardião III"
+    Text = "Treinamento do Guardião III"
   },
   Task_43514_Desc = {
-    Text = "Repele Glen e seu grupo"
+    Text = "Repele Glen e outros"
   },
   Task_43514_Name = {Text = "Alvo"},
   Task_43561_Desc = {
-    Text = "Complete Investigação Missão Principal Capítulo 6 \"Estrelas Torcidas\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 6 \"Estrelas Distorcidas\""
   },
   Task_43562_Desc = {
-    Text = "Complete Investigação Linha Principal Capítulo 5 \"Olho da Tempestade\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 5 \"Olho da tempestade\""
   },
   Task_43563_Desc = {
-    Text = "Complete Investigação Linha Principal Capítulo 3 \"Cuidado com os Cães\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 3 \"Cuidado com cães agressivos\""
   },
   Task_43564_Desc = {
-    Text = "Complete Investigação Missão Principal Capítulo 6 \"Estrelas Torcidas\" em Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 6 \"Estrelas Distorcidas\": Dificuldade"
   },
   Task_43565_Desc = {
-    Text = "Complete o capítulo principal da investigação Capítulo 4 \"Em Silêncio\" na dificuldade Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 4 \"No Silêncio\": Dificuldade"
   },
   Task_43566_Desc = {
-    Text = "Complete Investigação Linha Principal Capítulo 3 \"Cuidado com os Cães\" Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 3 \"Cuidado com cães agressivos\": Dificuldade"
   },
   Task_43567_Desc = {
-    Text = "Complete Investigação Linha Principal Capítulo 5 \"Olho da Tempestade\" Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 5 \"Olho da tempestade\": Dificuldade"
   },
   Task_43568_Desc = {
-    Text = "Complete a investigação principal Capítulo 4 \"Em Silêncio\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 4 \"No Silêncio\""
   },
   Task_43822_Desc = {
-    Text = "Possua um Despertador de nível 80"
+    Text = "Possui 1 Desperto de nível 80"
   },
   Task_43822_Name = {
     Text = "\"Poder Transcendente\" I"
@@ -13408,91 +13914,91 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "A Dor Insuportável da Vida III"
   },
   Task_43828_Desc = {
-    Text = "Tenha 3 Despertadores no Nível 80"
+    Text = "Possui 3 Despertos de nível 80"
   },
   Task_43828_Name = {
-    Text = "\"Poder Além\" III"
+    Text = "\"Poder Transcendente\" III"
   },
   Task_43829_Desc = {
-    Text = "Tenha 2 Despertadores no Nível 80"
+    Text = "Possui 2 Despertos de nível 80"
   },
   Task_43829_Name = {
-    Text = "\"Poder Além\" II"
+    Text = "\"Poder Transcendente\" II"
   },
   Task_43831_Desc = {
     Text = "Sobrecarregar o inimigo com 10000 camadas de veneno"
   },
   Task_43831_Name = {
-    Text = "Veneno da realidade I"
+    Text = "Veneno da Realidade I"
   },
   Task_43832_Desc = {
-    Text = "Complete \"Desejo do Cavaleiro\" em The Wandering"
+    Text = "Concluir Navegação na consciência \"Desejo do Cavaleiro\""
   },
   Task_43832_Name = {
     Text = "As Mil e Uma Noites"
   },
   Task_43833_Desc = {
-    Text = "Completar \"Banquete Ardente\" no Errante"
+    Text = "Concluir a Navegação na consciência \"Festa em chamas\""
   },
   Task_43833_Name = {
-    Text = "Nada novo sob a lua"
+    Text = "Nada de novo sob a luz da lua"
   },
   Task_43834_Desc = {
-    Text = "Complete o registro especial \"Ode à Rosa\" no nível de dificuldade Difícil"
+    Text = "Conclua o Registro de Tarefa \"Louvor das Rosas\" em dificuldade difícil"
   },
   Task_43834_Name = {
-    Text = "A Rosa Vermelha Não Permanecerá Silenciosa · Difícil"
+    Text = "A Rosa Vermelha Não Silencia · Difícil"
   },
   Task_43835_Desc = {
-    Text = "Complete o registro especial \"Magia das Histórias\" no nível de dificuldade Difícil"
+    Text = "Conclua o Registro de Tarefa \"Magia da História\" em dificuldade difícil"
   },
   Task_43835_Name = {
-    Text = "Infância Simples · Difícil"
+    Text = "Infância Simples - Difícil"
   },
   Task_43836_Desc = {
-    Text = "Complete o registro especial \"Mágica das Histórias\""
+    Text = "Conclua o Registro de Tarefa \"Magia da História\""
   },
   Task_43836_Name = {
-    Text = "Uma infância comum"
+    Text = "Infância Simples"
   },
   Task_43837_Desc = {
-    Text = "Complete o registro especial \"Sombra da Cidade da Chuva\" no nível de dificuldade Difícil"
+    Text = "Conclua o Registro de Tarefa \"Sombra da Chuva\" em dificuldade difícil"
   },
   Task_43837_Name = {
-    Text = "A Bruxa da Era · Difícil"
+    Text = "Bruxa da Era · Difícil"
   },
   Task_43838_Desc = {
-    Text = "Complete o registro especial \"Sombra da Cidade da Chuva\""
+    Text = "Conclua o Registro de Tarefa \"Sombra da Chuva\""
   },
   Task_43838_Name = {
-    Text = "Feiticeira de uma era"
+    Text = "Bruxa da Era"
   },
   Task_43839_Desc = {
-    Text = "Complete o registro especial \"Ode à Rosa\""
+    Text = "Conclua o Registro de Tarefa \"Louvor das Rosas\""
   },
   Task_43839_Name = {
-    Text = "As rosas vermelhas nunca ficam em silêncio"
+    Text = "A Rosa Vermelha Não Silencia"
   },
   Task_43840_Desc = {
-    Text = "Batalha 2000 vezes em Traphase"
+    Text = "Em uma batalha de traphase, 2000 vezes"
   },
   Task_43840_Name = {
     Text = "Sobreposição de Fase V"
   },
   Task_43843_Desc = {
-    Text = "Desmontar uma Roda do Destino SSR"
+    Text = "Desmontar uma Roda da Vida SSR"
   },
   Task_43843_Name = {
-    Text = "Bens terrenos"
+    Text = "Objetos externos"
   },
   Task_43844_Desc = {
-    Text = "Roda do Destino empilhada 700 vezes"
+    Text = "Acúmulo da roda do destino 700 vezes"
   },
   Task_43844_Name = {
     Text = "Futuro do Emaranhamento Quântico I"
   },
   Task_43845_Desc = {
-    Text = "Melhore Habilidades dos Despertar 1.000 vezes"
+    Text = "Atualizar a habilidade do Despertador 1000 vezes"
   },
   Task_43845_Name = {
     Text = "\"Mestre de Todas as Armas\" VIII"
@@ -13504,7 +14010,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "\"Mestre de Todas as Armas\" IX"
   },
   Task_43847_Desc = {
-    Text = "Melhore Habilidades dos Despertar 1.200 vezes"
+    Text = "Atualizar a habilidade do Despertador 1200 vezes"
   },
   Task_43847_Name = {
     Text = "\"Mestre de Todas as Armas\" X"
@@ -13516,173 +14022,173 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Curiosidade valiosa"
   },
   Task_43850_Desc = {
-    Text = "Desmontar 200 Rodas do Destino"
+    Text = "Desmontar 200 Rodas da Vida"
   },
   Task_43850_Name = {
-    Text = "Alegria da desmembramento"
+    Text = "Prazer de desmembrar"
   },
   Task_43851_Desc = {
-    Text = "Desmontar 300 Rodas do Destino"
+    Text = "Desmontar 300 Rodas da Vida"
   },
   Task_43851_Name = {
-    Text = "Universo em poucas palavras"
+    Text = "O universo em uma casca de noz"
   },
   Task_43863_Desc = {
-    Text = "Batalhe 1000 vezes em Traphase"
+    Text = "Em uma batalha de traphase, 1000 vezes"
   },
   Task_43863_Name = {
     Text = "Sobreposição de Fase IV"
   },
   Task_43864_Desc = {
-    Text = "Batalha 500 vezes em Traphase"
+    Text = "Em uma batalha de traphase, 500 vezes"
   },
   Task_43864_Name = {
     Text = "Sobreposição de Fase III"
   },
   Task_43866_Desc = {
-    Text = "Complete 100 Mergulhos Fantaasmáticos"
+    Text = "Completar 100 vezes o mergulho fantasmal"
   },
   Task_43866_Name = {
-    Text = "Aventura rasa"
+    Text = "Aventura superficial"
   },
   Task_43867_Desc = {
-    Text = "Batalha 250 vezes em Traphase"
+    Text = "Em uma batalha de traphase, 250 vezes"
   },
   Task_43867_Name = {
     Text = "Sobreposição de Fase II"
   },
   Task_43868_Desc = {
-    Text = "Batalha 100 vezes em Traphase"
+    Text = "Em uma batalha de traphase, 100 vezes"
   },
   Task_43868_Name = {
     Text = "Sobreposição de Fase I"
   },
   Task_43869_Desc = {
-    Text = "Alcançar o Nível de Afinidade 10 com 40 Despertados"
+    Text = "Alcançar nível 10 de afinidade com 40 ativadores"
   },
   Task_43869_Name = {
-    Text = "Minhas asas preciosas"
+    Text = "Todos são minhas asas"
   },
   Task_43873_Desc = {
-    Text = "Roda do Destino empilhada 600 vezes"
+    Text = "Acúmulo da roda do destino 600 vezes"
   },
   Task_43873_Name = {
-    Text = "Destino Entrelaçado VI"
+    Text = "Destino Cruzado VI"
   },
   Task_43874_Desc = {
-    Text = "Roda do Destino empilhada 500 vezes"
+    Text = "Acúmulo da roda do destino 500 vezes"
   },
   Task_43874_Name = {
-    Text = "Destinos Entrelaçados V"
+    Text = "Destino Cruzado V"
   },
   Task_43875_Desc = {
-    Text = "Roda do Destino empilhada 400 vezes"
+    Text = "Acúmulo da roda do destino 400 vezes"
   },
   Task_43875_Name = {
-    Text = "Destinos Entrelaçados IV"
+    Text = "Destino Cruzado IV"
   },
   Task_43876_Desc = {
-    Text = "Roda do Destino empilhada 300 vezes"
+    Text = "Acúmulo da roda do destino 300 vezes"
   },
   Task_43876_Name = {
-    Text = "Destino Entrelaçado III"
+    Text = "Destino Cruzado III"
   },
   Task_43877_Desc = {
-    Text = "Roda do Destino empilhada 200 vezes"
+    Text = "Acúmulo da roda do destino 200 vezes"
   },
   Task_43877_Name = {
-    Text = "Destinos Entrelaçados II"
+    Text = "Destino Cruzado II"
   },
   Task_43878_Desc = {
-    Text = "Roda do Destino empilhada 100 vezes"
+    Text = "Acúmulo da roda do destino 100 vezes"
   },
   Task_43878_Name = {
-    Text = "Destinos Entrelaçados I"
+    Text = "Destino Cruzado I"
   },
   Task_43880_Desc = {
-    Text = "Ativação do Despertador: Iluminar 600 Vezes"
+    Text = "O despertador ativou a iluminação 600 vezes"
   },
   Task_43880_Name = {
-    Text = "Chamado do além"
+    Text = "Chamado do desconhecido"
   },
   Task_43881_Desc = {
-    Text = "Ativação do Despertador: Iluminar 500 Vezes"
+    Text = "O despertador ativou a iluminação 500 vezes"
   },
   Task_43881_Name = {
-    Text = "Fusão do Espírito e da Carne IV"
+    Text = "Fusão de alma e carne IV"
   },
   Task_43882_Desc = {
-    Text = "Ativação do Despertador: Iluminar 400 Vezes"
+    Text = "O despertador ativou a iluminação 400 vezes"
   },
   Task_43882_Name = {
-    Text = "Fusão de Espírito e Carne III"
+    Text = "Fusão de alma e carne III"
   },
   Task_43883_Desc = {
-    Text = "Complete \"Sculpting a Song\" no nível Difícil em The Wandering"
+    Text = "Completar a consciência errante \"Escultura como uma Canção\" em dificuldade difícil"
   },
   Task_43883_Name = {
-    Text = "Segredo de Aleph·Difícil"
+    Text = "O Segredo de Aleph · Difícil"
   },
   Task_43884_Desc = {
-    Text = "Complete \"Sangue e Areia\" em dificuldade Difícil em O Errante"
+    Text = "Completar a consciência errante \"Sangue e Areia\" em dificuldade difícil"
   },
   Task_43884_Name = {
-    Text = "Conto da Besta·Difícil"
+    Text = "Assim falou a besta·Difícil"
   },
   Task_43885_Desc = {
-    Text = "Complete \"One Step Away\" em The Wandering"
+    Text = "Concluir a Navegação na consciência \"Um passo de distância\""
   },
   Task_43885_Name = {
-    Text = "O mensageiro do circuito"
+    Text = "Mensageiro do Circuito"
   },
   Task_43886_Desc = {
-    Text = "Completar \"Tudo como Sempre\" na errância"
+    Text = "Concluir a Navegação na consciência \"Tudo como sempre\""
   },
   Task_43886_Name = {
-    Text = "A cidade invisível"
+    Text = "Cidades Invisíveis"
   },
   Task_43887_Desc = {
-    Text = "Complete \"Knight's Wish\" no nível Difícil em The Wandering"
+    Text = "Complete a dificuldade difícil da consciência do errante \"O desejo do cavaleiro\""
   },
   Task_43887_Name = {
-    Text = "Mil e Uma Noites · Difícil"
+    Text = "As Mil e Uma Noites · Difícil"
   },
   Task_43888_Desc = {
-    Text = "Completar \"Banquete Ardente\" na dificuldade Difícil no Errante"
+    Text = "Concluir a Navegação na consciência \"Festa em chamas\": Dificuldade"
   },
   Task_43888_Name = {
-    Text = "Nada de novo sob a lua · Difícil"
+    Text = "Nada de novo sob a luz da lua - Difícil"
   },
   Task_43889_Desc = {
-    Text = "Complete \"Sculpting a Song\" na errante"
+    Text = "Concluir Navegação na consciência \"Pahatan como uma canção\""
   },
   Task_43889_Name = {
-    Text = "Segredo de Aleph"
+    Text = "O Segredo de Aleph"
   },
   Task_43890_Desc = {
-    Text = "Completar \"Sangue e Areia\" no Errante"
+    Text = "Concluir Navegação na consciência \"Sangue e Areia\""
   },
   Task_43890_Name = {
     Text = "Assim falou a besta"
   },
   Task_43891_Desc = {
-    Text = "Complete \"Twisted Core\" na errante"
+    Text = "Concluir Navegação na consciência \"Núcleo distorcido\""
   },
   Task_43891_Name = {
-    Text = "As bonecas mecânicas sonham?"
+    Text = "Os autômatos sonham?"
   },
   Task_43892_Desc = {
-    Text = "Complete \"Pale Offspring\" em The Wandering"
+    Text = "Concluir a Navegação na consciência \"Descendente Pálido\""
   },
-  Task_43892_Name = {Text = "Meu demian"},
+  Task_43892_Name = {Text = "Meu Demian"},
   Task_43893_Desc = {
     Text = "Sobrecarregar o inimigo com 25000 camadas de veneno"
   },
   Task_43893_Name = {
-    Text = "Veneno da realidade II"
+    Text = "Veneno da Realidade II"
   },
   Task_43896_Desc = {
-    Text = "Complete \"One Step Away\" no nível Difícil em The Wandering"
+    Text = "Concluir a Navegação na consciência \"Um passo de distância\": Dificuldade"
   },
   Task_43896_Name = {
     Text = "Mensageiro do Circuito·Difícil"
@@ -13691,25 +14197,25 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Realizar 10000 cerimônias de despertar"
   },
   Task_43897_Name = {
-    Text = "Cantor de Gnosis"
+    Text = "Cantor da sabedoria espiritual"
   },
   Task_43898_Desc = {
-    Text = "Complete \"Núcleo Torcido\" em dificuldade Difícil em O Errante"
+    Text = "Completar a consciência errante \"Núcleo Distorcido\" em dificuldade difícil"
   },
   Task_43898_Name = {
-    Text = "Os Androides Sonham·Difícil"
+    Text = "Os autômatos sonham?·Difícil"
   },
   Task_43899_Desc = {
     Text = "Consumir um total de 100000 sigilo negro"
   },
   Task_43899_Name = {
-    Text = "Bem-vindo ao \"Luz\" IV"
+    Text = "Bem-vindo \"Luz\" IV"
   },
   Task_43900_Desc = {
     Text = "Acumular o consumo de 50000 sigilos negros"
   },
   Task_43900_Name = {
-    Text = "Bem-vindo ao \"Luz\" III"
+    Text = "Bem-vindo \"Luz\" III"
   },
   Task_43901_Desc = {
     Text = "Consumir um total de 25000 sigilo negro"
@@ -13721,283 +14227,281 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Consumir um total de 10000 sigilo negro"
   },
   Task_43902_Name = {
-    Text = "Bem-vindo \"Luz\" I"
+    Text = "Bem-vindo à \"Luz\" I"
   },
   Task_43903_Desc = {
-    Text = "Possuir 100 Pactos de nível 12"
+    Text = "Possui 100 contratos de nível 12"
   },
   Task_43903_Name = {
-    Text = "Guardião Tabu III"
+    Text = "Guardião do tabu III"
   },
   Task_43904_Desc = {
-    Text = "Possuir 150 Pactos de nível 12"
+    Text = "Possui 150 contratos de nível 12"
   },
   Task_43904_Name = {
-    Text = "Guardião Tabu IV"
+    Text = "Guardião do tabu IV"
   },
   Task_43905_Desc = {
-    Text = "Possuir 25 Pactos de nível 12"
+    Text = "Possui 25 contratos de nível 12"
   },
   Task_43905_Name = {
-    Text = "Guardião Tabu I"
+    Text = "Guardião do tabu I"
   },
   Task_43906_Desc = {
-    Text = "Possuir 50 Pactos de nível 12"
+    Text = "Possui 50 contratos de nível 12"
   },
   Task_43906_Name = {
-    Text = "Guardião Tabu II"
+    Text = "Guardião do tabu II"
   },
   Task_43907_Desc = {
     Text = "Realizar 2500 cerimônias de despertar"
   },
   Task_43907_Name = {
-    Text = "CANTOR DA ALMA II"
+    Text = "Cantor de Almas II"
   },
   Task_43908_Desc = {
     Text = "Realizar 5000 cerimônias de despertar"
   },
   Task_43908_Name = {
-    Text = "CANTOR DA ALMA III"
+    Text = "Cantor de Almas III"
   },
   Task_43909_Desc = {
-    Text = "Realize a Cerimônia de Despertar 500 vezes"
+    Text = "Realizar 500 cerimônias de despertar"
   },
   Task_43909_Name = {
-    Text = "Genius Keeper V"
+    Text = "Gênio Guardião de Segredos V"
   },
   Task_43910_Desc = {
     Text = "Realizar 1000 cerimônias de despertar"
   },
   Task_43910_Name = {
-    Text = "Cântico da Alma I"
+    Text = "Cantor de Almas I"
   },
   Task_43911_Desc = {
-    Text = "Complete \"Prole Pálida\" em dificuldade Difícil em O Errante"
+    Text = "Concluir a Navegação na consciência \"Descendente Pálido\": Dificuldade"
   },
   Task_43911_Name = {
     Text = "Meu Demian - Difícil"
   },
   Task_43916_Desc = {
-    Text = "Mude seu avatar mais de 3 vezes em um dia"
+    Text = "Trocar o avatar mais de 3 vezes em um dia"
   },
   Task_43916_Name = {
-    Text = "Mascarado mascarado"
+    Text = "Mestre dos Disfarces"
   },
   Task_43917_Desc = {
-    Text = "Fale com o Despertar 100 vezes no dormitório"
+    Text = "Converse com a entidade despertada 100 vezes no dormitório"
   },
   Task_43917_Name = {
-    Text = "Isso é tudo por hoje"
+    Text = "Vamos encerrar a conversa por aqui hoje"
   },
   Task_43918_Desc = {
-    Text = "Complete 250 Transcrições de Pacto"
+    Text = "Completar 250 transcrições de pacto"
   },
   Task_43918_Name = {
-    Text = "Algo parece estranho"
+    Text = "Algo está errado"
   },
   Task_43919_Desc = {
-    Text = "Complete 100 Transcrições de Pacto"
+    Text = "Completar 100 transcrições de pacto"
   },
   Task_43919_Name = {
-    Text = "Inspiração sem fim"
+    Text = "Escrever como um deus"
   },
   Task_43921_Desc = {
-    Text = "Complete 500 Transcrições de Pacto"
+    Text = "Completar 500 transcrições de pacto"
   },
   Task_43921_Name = {
-    Text = "Outra revisão"
+    Text = "Nova edição"
   },
   Task_43923_Desc = {
-    Text = "Causar 10000 de dano"
+    Text = "Dano de 10000 em um golpe"
   },
   Task_43923_Name = {
     Text = "A Dor Insuportável da Vida I"
   },
   Task_43928_Desc = {
-    Text = "Alcançar o Nível de Afinidade 10 com 30 Despertados"
+    Text = "Alcançar nível 10 de afinidade com 30 ativadores"
   },
   Task_43928_Name = {
-    Text = "Anatomia do 'amor'"
+    Text = "\"Análise do 'Amor'\""
   },
   Task_43930_Desc = {
-    Text = "Alcançar o Nível de Afinidade 10 com 16 Despertados"
+    Text = "Sincronização com 16 corpos despertadores atingiu o nível 10"
   },
   Task_43930_Name = {
-    Text = "Diálogo entre coração e alma"
+    Text = "Diálogo entre coração e espírito"
   },
   Task_43932_Desc = {
-    Text = "Alcançar o Nível de Afinidade 10 com 20 Corpos Despertados"
+    Text = "Alcançar nível 10 de afinidade com 20 ativadores"
   },
   Task_43932_Name = {
     Text = "Leitor de Almas"
   },
   Task_43934_Desc = {
-    Text = "Desbloquear a Forma Gênesis de Ramona"
+    Text = "Desbloquear a forma primordial de Ramona"
   },
   Task_43934_Name = {
-    Text = "Ao lado da donzela"
+    Text = "Ao lado da garota"
   },
   Task_43936_Desc = {
-    Text = "Alcançar o Nível de Afinidade 10 com 12 Despertados"
+    Text = "Sincronização com 12 corpos despertadores atingiu o nível 10"
   },
   Task_43936_Name = {
-    Text = "Despertar a alma"
+    Text = "Bata suavemente na alma adormecida"
   },
   Task_43937_Desc = {
-    Text = "Login Cumulativo: 300 Dias"
+    Text = "Login acumulado 300 dias"
   },
   Task_43937_Name = {
-    Text = "Uma vontade firme"
+    Text = "Uma determinação persistente"
   },
   Task_43938_Desc = {
-    Text = "Login Cumulativo por 365 Dias"
+    Text = "Login acumulado 365 dias"
   },
   Task_43938_Name = {
     Text = "Uma noite estrelada"
   },
   Task_43943_Desc = {
-    Text = "Login acumulado por 120 dias"
+    Text = "Login acumulado 120 dias"
   },
   Task_43943_Name = {
     Text = "Uma manhã comum"
   },
   Task_43944_Desc = {
-    Text = "Login acumulado por 150 dias"
+    Text = "Login acumulado 150 dias"
   },
   Task_43944_Name = {
     Text = "Um café simples"
   },
   Task_43945_Desc = {
-    Text = "Conectado por um total de 180 dias"
+    Text = "Login acumulado 180 dias"
   },
   Task_43945_Name = {
     Text = "Uma conversa simples"
   },
   Task_43946_Desc = {
-    Text = "Login Cumulativo por 240 Dias"
+    Text = "Login acumulado 240 dias"
   },
   Task_43946_Name = {
     Text = "Um coração ardente"
   },
   Task_43948_Desc = {
-    Text = "Ganhe 30 rodas diferentes do Destino"
+    Text = "Obtenha 30 tipos diferentes de Destinos"
   },
   Task_43948_Name = {
     Text = "Controlador do efêmero"
   },
   Task_43949_Desc = {
-    Text = "Ganhe 20 rodas diferentes do Destino"
+    Text = "Obtenha 20 tipos diferentes de Destinos"
   },
   Task_43949_Name = {
-    Text = "Aprendiz do Destino II"
+    Text = "Aprendiz do destino II"
   },
   Task_43950_Desc = {
-    Text = "Ganhe 10 Rodas do Destino diferentes"
+    Text = "Obtenha 10 tipos diferentes de Destinos"
   },
   Task_43950_Name = {
-    Text = "Acolito do Destino I"
+    Text = "Aprendiz do destino I"
   },
   Task_43953_Desc = {
-    Text = "Ganhe 40 diferentes Ruedas do Destino"
+    Text = "Obtenha 40 tipos diferentes de Destinos"
   },
   Task_43953_Name = {
-    Text = "Tecelão de destinos"
+    Text = "Tecelão do Destino"
   },
   Task_43957_Desc = {
-    Text = "Use Suporte uma vez"
+    Text = "Usar 1 vez assistência"
   },
   Task_43957_Name = {
-    Text = "Amigos em necessidade"
+    Text = "Amigos são a chave para sair"
   },
   Task_43958_Desc = {
-    Text = "Editar mensagem de perfil"
+    Text = "Modificar descrição"
   },
   Task_43958_Name = {
     Text = "Olá, mundo!"
   },
   Task_43959_Desc = {
-    Text = "Receber 1000 curtidas"
+    Text = "Recebeu 1000 curtidas"
   },
   Task_43959_Name = {
     Text = "Quando o elogio bate à porta"
   },
   Task_43961_Desc = {
-    Text = "Como 100 vezes"
+    Text = "Curtir 100 vezes"
   },
   Task_43961_Name = {
-    Text = "Um pequeno passo para fora"
+    Text = "Um pequeno passo fora do coração"
   },
   Task_43962_Desc = {
-    Text = "Como 50 vezes"
+    Text = "Curtir 50 vezes"
   },
   Task_43962_Name = {
-    Text = "Tentativa modesta"
+    Text = "Tentativa insignificante"
   },
   Task_43964_Desc = {
-    Text = "Siga 100 Alunos Notáveis"
+    Text = "Seguir 100 ex-alunos"
   },
   Task_43964_Name = {
-    Text = "Quando as estrelas se alinham"
+    Text = "Quando as Estrelas Brilham"
   },
   Task_43965_Desc = {
-    Text = "Siga 1 aluno"
+    Text = "Seguir 1 ex-aluno"
   },
-  Task_43965_Name = {
-    Text = "Qual é o seu nome?"
-  },
+  Task_43965_Name = {Text = "Seu nome?"},
   Task_43966_Desc = {
-    Text = "Total de 500 dias registrados"
+    Text = "Login acumulado 500 dias"
   },
   Task_43966_Name = {
-    Text = "O sol nasce em Kadath"
+    Text = "O sol de Kadath nasce como sempre"
   },
   Task_43967_Desc = {
-    Text = "Ative o Despertador Iluminar 60 vezes"
+    Text = "O despertador ativou a iluminação 60 vezes"
   },
   Task_43967_Name = {
-    Text = "Reunião de Almas e Corações V"
+    Text = "Encontro de alma e coração V"
   },
   Task_43968_Desc = {
-    Text = "Ative o Despertador Iluminar 100 vezes"
+    Text = "O despertador ativou a iluminação 100 vezes"
   },
   Task_43968_Name = {
     Text = "Esperando nas Sombras"
   },
   Task_43969_Desc = {
-    Text = "Ative o Despertador 30 vezes com Iluminar"
+    Text = "O despertador ativou a iluminação 30 vezes"
   },
   Task_43969_Name = {
-    Text = "Encontro do Espírito e Coração III"
+    Text = "Encontro de alma e coração III"
   },
   Task_43970_Desc = {
-    Text = "Ativação do Despertar: Iluminar 45 vezes"
+    Text = "O despertador ativou a iluminação 45 vezes"
   },
   Task_43970_Name = {
-    Text = "O Encontro do Espírito e do Coração IV"
+    Text = "Encontro de alma e coração IV"
   },
   Task_43972_Desc = {
-    Text = "Ative o Despertador 15 vezes com Iluminar"
+    Text = "O despertador ativou a iluminação 15 vezes"
   },
   Task_43972_Name = {
-    Text = "Encontro do Espírito e do Coração II"
+    Text = "Encontro de alma e coração II"
   },
   Task_43973_Desc = {
-    Text = "Tenha 4 Despertadores no Nível 80"
+    Text = "Possui 4 Despertos de nível 80"
   },
   Task_43973_Name = {
-    Text = "\"Poder Além\" IV"
+    Text = "\"Poder Transcendente\" IV"
   },
   Task_43975_Desc = {
-    Text = "Ativação do Despertador: Iluminar 200 Vezes"
+    Text = "O despertador ativou a iluminação 200 vezes"
   },
   Task_43975_Name = {
-    Text = "Fusão do Espírito e da Carne I"
+    Text = "Fusão de alma e carne I"
   },
   Task_43976_Desc = {
-    Text = "Ativação do Despertar: Iluminar 300 vezes"
+    Text = "O despertador ativou a iluminação 300 vezes"
   },
   Task_43976_Name = {
-    Text = "Fusão do Espírito e da Carne II"
+    Text = "Fusão de alma e carne II"
   },
   Task_44231_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer no \"Caminho do Santuário\" uma vez"
@@ -14009,10 +14513,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Ultra Domínio para vencer duas vezes no \"Caminho do Santuário\""
   },
   Task_44234_Desc = {
-    Text = "Limpar \"Concurso\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Disputa\""
   },
   Task_44235_Desc = {
-    Text = "Limpar \"Paranoia\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Paranoia\""
   },
   Task_44236_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Caminho do Santuário\" uma vez"
@@ -14030,22 +14534,22 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer no \"Caminho do Santuário\" três vezes"
   },
   Task_44241_Desc = {
-    Text = "Compra 150 vezes na \"Venda Mágica do Grande John\""
+    Text = "\"Venda Mágica do Grande John\" compre 150 vezes"
   },
   Task_44242_Desc = {
-    Text = "Compra 200 vezes na \"Venda Mágica do Grande John\""
+    Text = "\"Venda Mágica do Grande John\" compre 200 vezes"
   },
   Task_44243_Desc = {
-    Text = "Compra 100 vezes na \"Venda Mágica do Grande John\""
+    Text = "\"Venda Mágica do Grande John\" compre 100 vezes"
   },
   Task_44244_Desc = {
-    Text = "Compra 200 vezes na \"Loja da Sra. Gray\""
+    Text = "\"Loja da Sra. Grey\" compre 200 vezes"
   },
   Task_44245_Desc = {
-    Text = "Compre 150 vezes na \"Loja da Sra. Gray\""
+    Text = "\"Loja da Sra. Grey\" compre 150 vezes"
   },
   Task_44246_Desc = {
-    Text = "Fazer 100 compras na \"Loja da Sra. Gray\""
+    Text = "\"Loja da Sra. Grey\" compre 100 vezes"
   },
   Task_44247_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer no \"Caminho do Santuário\" três vezes"
@@ -14057,84 +14561,86 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio da Carne para vencer uma vez no \"Caminho do Santuário\""
   },
   Task_44250_Desc = {
-    Text = "Limpe qualquer dificuldade em \"Arrependimento\""
+    Text = "Concluir qualquer dificuldade de \"Confissão\""
   },
   Task_44251_Desc = {
     Text = "Local de venda beneficente da igreja"
   },
   Task_44252_Desc = {
-    Text = "\"Compre 100 vezes na 'Venda do Ferreiro'\""
+    Text = "Comprar 100 vezes na \"Venda Especial de Smith\""
   },
   Task_44253_Desc = {
-    Text = "\"Compre 200 vezes na 'Venda do Ferreiro'\""
+    Text = "Comprar 200 vezes na \"Venda Especial de Smith\""
   },
   Task_44254_Desc = {
-    Text = "\"Compre 150 vezes na 'Venda do Ferreiro'\""
+    Text = "Comprar 150 vezes na \"Venda Especial de Smith\""
   },
   Task_44255_Desc = {
-    Text = "Caminho da Igreja · Aequor"
+    Text = "Caminho da igreja · Mar profundo"
   },
   Task_44256_Desc = {
-    Text = "Caminho da Igreja · Ultra"
+    Text = "Caminho da igreja · Ultra"
   },
   Task_44257_Desc = {
-    Text = "Caminho da Igreja · Caos"
+    Text = "Caminho da igreja · Caos"
   },
   Task_44258_Desc = {
-    Text = "Complete qualquer dificuldade de \"Execução\""
+    Text = "Concluir qualquer dificuldade de \"Exigência\""
   },
   Task_44259_Desc = {
-    Text = "Desbloqueia após completar todos os níveis de \"Caminho da Igreja\" em qualquer dificuldade"
+    Text = "Completar todos os níveis de \"Caminho da Igreja\" em qualquer dificuldade"
   },
   Task_44260_Desc = {
-    Text = "Complete \"Acusação\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Acusação\""
   },
   Task_44261_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo para vencer no \"Caminho do Santuário\" duas vezes"
   },
   Task_44262_Desc = {
-    Text = "Caminho da Igreja · Caro"
+    Text = "Caminho da igreja · Carne"
   },
   Task_44263_Desc = {
-    Text = "Caminho da Igreja · Crescimento"
+    Text = "Caminho da igreja · Crescimento"
   },
   Task_44264_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
-  Task_44567_Desc = {Text = "Pare Sofia"},
+  Task_44567_Desc = {
+    Text = "Interromper Sofia"
+  },
   Task_44567_Name = {Text = "Alvo"},
   Task_45665_Desc = {
-    Text = "Complete \"O Errante: Caídos dos Gigantes\" em modo normal"
+    Text = "Concluir a Navegação na consciência \"A Queda do Gigante\" em modo normal"
   },
   Task_45665_Name = {
     Text = "Recompensa de conclusão"
   },
   Task_45666_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_46575_Desc = {
     Text = "Use um despertador do Ultra Domínio para concluir \"Memória Inconsciente\" em qualquer dificuldade"
   },
   Task_46576_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Espelho\""
+    Text = "Concluir \"Espelho\" em qualquer dificuldade"
   },
   Task_46577_Desc = {
     Text = "Use um despertador do Reino da Carne para concluir \"Cérebro Reptiliano\" em qualquer dificuldade"
   },
   Task_46578_Desc = {
-    Text = "Código de Memória: Caro"
+    Text = "Codificação de Memória·Carne"
   },
   Task_46579_Desc = {
-    Text = "Limpar \"Cérebro Reptiliano\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Cérebro de Réptil\""
   },
   Task_46580_Desc = {
     Text = "Use um despertador do Reino da Carne para concluir \"Memória Inconsciente\" em qualquer dificuldade"
   },
   Task_46581_Desc = {
-    Text = "Código de Memória: Aequor"
+    Text = "Codificação de Memória: Mar Profundo"
   },
   Task_46582_Desc = {
-    Text = "Limpar \"Memória Inconsciente\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Memória Inconsciente\""
   },
   Task_46583_Desc = {
     Text = "Use um despertador do Domínio do Caos para concluir \"Curva do Esquecimento\" em qualquer dificuldade"
@@ -14167,16 +14673,16 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para concluir \"Amígdala\" em qualquer dificuldade"
   },
   Task_46593_Desc = {
-    Text = "Desbloqueia após completar todos os níveis de \"Codificação de Memória\" em qualquer dificuldade."
+    Text = "Conclua todas as fases de qualquer dificuldade de \"Codificação de Memória·Concluído\""
   },
   Task_46594_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Curva da Amnésia\""
+    Text = "Concluir \"Curva do Esquecimento\" em qualquer dificuldade"
   },
   Task_46595_Desc = {
-    Text = "Codificação de Memória·Caos"
+    Text = "Codificação de Memória: Caos"
   },
   Task_46596_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Amígdala\""
+    Text = "Concluir qualquer dificuldade de \"Amígdala\""
   },
   Task_46597_Desc = {
     Text = "Use um despertador do Ultra Domínio para concluir a missão \"Curva do Esquecimento\" em qualquer dificuldade"
@@ -14194,7 +14700,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Reino da Carne para concluir \"Amígdala\" em qualquer dificuldade"
   },
   Task_46602_Desc = {
-    Text = "Codificação de Memória·Emergência"
+    Text = "Codificação de Memória: Emergência"
   },
   Task_46603_Desc = {
     Text = "Use um despertador do Ultra Domínio para concluir \"Amígdala\" em qualquer dificuldade"
@@ -14203,633 +14709,633 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Ultra Domínio para concluir \"Cérebro Reptiliano\" em qualquer dificuldade"
   },
   Task_46605_Desc = {
-    Text = "Código de Memória: Ultra"
+    Text = "Codificação de Memória·Transdimensional"
   },
   Task_46624_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_46798_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
-  Task_46798_Name = {Text = "200 Pontos"},
+  Task_46798_Name = {Text = "200 pontos"},
   Task_46799_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46799_Name = {Text = "450 pontos"},
   Task_46806_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
-  Task_46806_Name = {Text = "50 Pontos"},
+  Task_46806_Name = {Text = "50 pontos"},
   Task_46807_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46807_Name = {Text = "100 pontos"},
   Task_46808_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46808_Name = {Text = "150 pontos"},
   Task_46809_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46809_Name = {
     Text = "1500 pontos"
   },
   Task_46810_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
-  Task_46810_Name = {Text = "250 Pontos"},
+  Task_46810_Name = {Text = "250 pontos"},
   Task_46811_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46811_Name = {Text = "300 pontos"},
   Task_46812_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
-  Task_46812_Name = {Text = "350 Pontos"},
+  Task_46812_Name = {Text = "350 pontos"},
   Task_46821_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_46821_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_46822_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_46822_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_46823_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_46823_Name = {Text = "1 Vitória"},
+  Task_46823_Name = {Text = "1 vitória"},
   Task_46826_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46826_Name = {
-    Text = "1450 Pontos"
+    Text = "1450 pontos"
   },
   Task_46827_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46827_Name = {
     Text = "1400 pontos"
   },
   Task_46828_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46828_Name = {
-    Text = "1350 Pontos"
+    Text = "1350 pontos"
   },
   Task_46829_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46829_Name = {
     Text = "1300 pontos"
   },
   Task_46830_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46830_Name = {
-    Text = "1250 Pontos"
+    Text = "1250 pontos"
   },
   Task_46831_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46831_Name = {
     Text = "1200 pontos"
   },
   Task_46832_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46832_Name = {
     Text = "1150 pontos"
   },
   Task_46833_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46833_Name = {
     Text = "1100 pontos"
   },
   Task_46834_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46834_Name = {
-    Text = "1050 Pontos"
+    Text = "1050 pontos"
   },
   Task_46835_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46835_Name = {
     Text = "1000 pontos"
   },
   Task_46836_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46836_Name = {Text = "600 pontos"},
   Task_46837_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46837_Name = {Text = "650 pontos"},
   Task_46838_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
-  Task_46838_Name = {Text = "500 Pontos"},
+  Task_46838_Name = {Text = "500 pontos"},
   Task_46839_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46839_Name = {Text = "550 pontos"},
   Task_46840_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46840_Name = {Text = "800 pontos"},
   Task_46841_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46841_Name = {Text = "850 pontos"},
   Task_46842_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
-  Task_46842_Name = {Text = "700 Pontos"},
+  Task_46842_Name = {Text = "700 pontos"},
   Task_46843_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_46843_Name = {Text = "750 pontos"},
   Task_46844_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
-  Task_46844_Name = {Text = "900 Pontos"},
+  Task_46844_Name = {Text = "900 pontos"},
   Task_46845_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
-  Task_46845_Name = {Text = "950 Pontos"},
+  Task_46845_Name = {Text = "950 pontos"},
   Task_46846_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_46846_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_46847_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
-  Task_46847_Name = {Text = "400 Pontos"},
+  Task_46847_Name = {Text = "400 pontos"},
   Task_46850_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_46850_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_46852_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_46852_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_46853_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_46853_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_46854_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_46854_Name = {Text = "1 Vitória"},
+  Task_46854_Name = {Text = "1 vitória"},
   Task_47794_Desc = {
-    Text = "Complete todas as Fissuras do Reino VII no Reino Sem Luz"
+    Text = "Passar por todos os intervalos do reino sombrio VII"
   },
   Task_47795_Desc = {
-    Text = "Complete todas as Fissuras de Reino I no Reino Sem Luz"
+    Text = "Concluir todas as fissuras do reino sombrio I"
   },
   Task_47796_Desc = {
-    Text = "Complete todas as Fissuras de Reino III no Reino Sem Luz"
+    Text = "Passar por todos os intervalos do reino sombrio III"
   },
   Task_47797_Desc = {
-    Text = "Complete todas as Fissuras de Reino V no Reino Sem Luz"
+    Text = "Passar por todos os intervalos do reino sombrio V"
   },
   Task_47799_Desc = {
-    Text = "Complete todas as Fissuras de Reino IV no Reino Sem Luz"
+    Text = "Passar por todos os intervalos do reino sombrio IV"
   },
   Task_47800_Desc = {
-    Text = "Complete todas as Fissuras de Reino VI no Reino Sem Luz"
+    Text = "Passar por todos os intervalos do reino sombrio VI"
   },
   Task_47801_Desc = {
-    Text = "Complete todas as Fissuras do Reino VIII no Reino Sem Luz"
+    Text = "Passar por todos os intervalos do reino sombrio VIII"
   },
   Task_47802_Desc = {
-    Text = "Complete todas as Fissuras de Reino II no Reino Sem Luz"
+    Text = "Concluir todas as fissuras do reino sombrio II"
   },
   Task_48166_Desc = {
     Text = "Repele Rogers e outros"
   },
   Task_48166_Name = {Text = "Alvo"},
   Task_48167_Desc = {
-    Text = "Derrote Sombra \"24\""
+    Text = "Derrote a Sombra \"24\""
   },
   Task_48167_Name = {Text = "Alvo"},
   Task_48733_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_48733_Desc = {
-    Text = "Das ruínas da igreja desmoronada e das relíquias quebradas, o museu reivindica seus tesouros, e você reivindica os seus.\nCada um toma o que precisa."
+    Text = "O museu obtém suas relíquias dos escombros da igreja desmoronada e artefatos quebrados, e você obtém suas relíquias.\nCada um pega o que precisa"
   },
   Task_48733_Name = {
-    Text = "Missão: panteísmo"
+    Text = "Missão de Investigação: Panteísmo"
   },
   Task_48733_UnlockCondDesc = {
-    Text = "Guardião desbloqueado no nível 40."
+    Text = "Guardião desbloqueado no nível 40"
   },
   Task_48734_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_48734_Desc = {
-    Text = "Esqueça suas percepções, esqueça seu propósito.\nQual é a verdade? Eles vão te contar."
+    Text = "Esqueça seu conhecimento, esqueça seu objetivo.\nA verdade será revelada"
   },
   Task_48734_Name = {
-    Text = "Missão: a priori"
+    Text = "Missão de Investigação: Teoria A Priori"
   },
   Task_48734_UnlockCondDesc = {
     Text = "Guardião desbloqueado no nível 30"
   },
   Task_48735_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_48735_Desc = {
-    Text = "A geografia é uma mentira contada pelos que estão no poder.\nCuidado com aquelas linhas de contorno."
+    Text = "A geografia é uma mentira dos poderosos.\nCuidado com as linhas de contorno"
   },
   Task_48735_Name = {
-    Text = "Missão: planos de reconexão"
+    Text = "Missão de Investigação: Pesquisa e Mapeamento"
   },
   Task_48735_UnlockCondDesc = {
     Text = "Guardião desbloqueado no nível 20"
   },
   Task_48736_CompleteCondDesc = {
-    Text = "Nível total de atribuição >= {s1}"
+    Text = "Nível total do despacho >= {s1}"
   },
   Task_48736_Desc = {
-    Text = "Receber duas promessas não confiáveis e um sonho inesquecível."
+    Text = "Colher duas promessas não confiáveis e um sonho inesquecível"
   },
   Task_48736_Name = {
-    Text = "Missão: reino fantasma"
+    Text = "Missão de investigação: Fantasma do Reino Secreto"
   },
   Task_48736_UnlockCondDesc = {
     Text = "Guardião desbloqueado no nível 50"
   },
   Task_48775_Desc = {
-    Text = "A Afinidade de Lily alcançou o Nível 10."
+    Text = "A afinidade de Lily alcançou o nível 10"
   },
   Task_48776_Desc = {
-    Text = "A Afinidade de Aurita alcançou o Nível 10"
+    Text = "Aurita atingiu o nível 10 de afinidade"
   },
   Task_48777_Desc = {
-    Text = "Afinidade Desmaiada alcança o Nível 10"
+    Text = "Desmaio alcança afinidade nível 10"
   },
   Task_48778_Desc = {
-    Text = "A Afinidade de Wanda alcançou o Nível 10."
+    Text = "Taxa de afinidade de Wanda atinge nível 10"
   },
   Task_48779_Desc = {
-    Text = "A Afinidade de Jenkin alcançou o Nível 10."
+    Text = "O nível de afinidade de Jenkins atingiu 10"
   },
   Task_48780_Desc = {
-    Text = "Ogier Nível de Afinidade 10"
+    Text = "A afinidade de Ogier alcançou o nível 10"
   },
   Task_48781_Desc = {
-    Text = "A Afinidade de Liz alcança o Nível 10"
+    Text = "A afinidade de Liz alcançou o nível 10"
   },
   Task_48782_Desc = {
-    Text = "A Afinidade Daffodil atingiu o nível 10."
+    Text = "A taxa de sintonia de Daphodala alcançou o nível 10"
   },
   Task_48783_Desc = {
-    Text = "A Afinidade da Boneca alcança o Nível 10"
+    Text = "A afinidade de Doll alcançou o nível 10"
   },
   Task_48784_Desc = {
-    Text = "A Afinidade de Celeste atinge o Nível 10"
+    Text = "A afinidade de Celeste alcançou o nível 10"
   },
   Task_48785_Desc = {
-    Text = "Aigis atingiu o Nível de Afinidade 10."
+    Text = "Aigis alcançou nível 10 de afinidade"
   },
   Task_48786_Desc = {
-    Text = "A Afinidade de Murphy alcançou o Nível 10."
+    Text = "Murphy alcançou o nível 10 em afinidade"
   },
   Task_48787_Desc = {
-    Text = "A Afinidade de Sanga alcançou o Nível 10."
+    Text = "A afinidade de Sanga atingiu o nível 10"
   },
   Task_48788_Desc = {
-    Text = "A Afinidade de Uvhash alcançou o Nível 10."
+    Text = "Uvhash alcançou o nível 10 de afinidade"
   },
   Task_48789_Desc = {
-    Text = "A Afinidade do Náutilo alcançou o Nível 10"
+    Text = "Náutilo atinge um nível 10 de afinidade"
   },
   Task_48790_Desc = {
-    Text = "'\"24\" A Afinidade atinge o Nível 10'"
+    Text = "\"24\" taxa de afinidade alcançou nível 10"
   },
   Task_48791_Desc = {
-    Text = "A Afinidade de Agrippa atingiu o Nível 10."
+    Text = "Agrippa atinge o nível 10 de afinidade"
   },
   Task_48792_Desc = {
-    Text = "Faros Nível de Afinidade 10"
+    Text = "A afinidade de faróis atingiu o nível 10"
   },
   Task_48793_Desc = {
-    Text = "A Afinidade de Winkle atinge o Nível 10"
+    Text = "O afinidade do búzio atingiu o nível 10"
   },
   Task_48794_Desc = {
-    Text = "A Afinidade de Salvador alcançou o Nível 10."
+    Text = "A afinidade de Salvador alcançou nível 10"
   },
   Task_48795_Desc = {
-    Text = "A Afinidade do Hilota alcançou o Nível 10."
+    Text = "Hilota alcanzó el nivel 10 de afinidad"
   },
   Task_48796_Desc = {
-    Text = "A Afinidade de Erica atingiu o Nível 10."
+    Text = "O coeficiente de afinidade de Erica alcançou o nível 10"
   },
   Task_48797_Desc = {
-    Text = "A Afinidade de Ramona alcançou o Nível 10."
+    Text = "Ramona alcançou o nível 10 de afinidade"
   },
   Task_48798_Desc = {
-    Text = "A Afinidade de Sorel alcançou o Nível 10."
+    Text = "A afinidade de Sorel atingiu o nível 10"
   },
   Task_48799_Desc = {
-    Text = "A Afinidade de Thais atingiu o Nível 10"
+    Text = "A taxa de afinidade de Táias atingiu o nível 10"
   },
   Task_48800_Desc = {
-    Text = "A Afinidade de Goliath atingiu o Nível 10."
+    Text = "Goliath alcançou o nível 10 de afinidade"
   },
   Task_48801_Desc = {
-    Text = "A Afinidade de Leigh alcançou o Nível 10."
+    Text = "A taxa de afinidade de Leigh atinge o nível 10"
   },
   Task_48802_Desc = {
-    Text = "A Afinidade de Alva alcançou o Nível 10."
+    Text = "Alva alcançou nível 10 de afinidade"
   },
   Task_48803_Desc = {
-    Text = "Caecus Nível de Afinidade 10"
+    Text = "A afinidade de Caecus atingiu o nível 10"
   },
   Task_48804_Desc = {
-    Text = "A Afinidade de Tulu alcança o Nível 10"
+    Text = "A afinidade de Tulu alcançou o nível 10"
   },
   Task_48805_Desc = {
-    Text = "A Afinidade de Casiah alcança o Nível 10"
+    Text = "A afinidade de Casiah atingiu o nível 10"
   },
   Task_48806_Desc = {
-    Text = "A Afinidade de Karen alcançou o Nível 10."
+    Text = "A afinidade de Karen alcançou o nível 10"
   },
   Task_48807_Desc = {
-    Text = "O nível de Afinidade de Pandia atingiu 10."
+    Text = "A afinidade de Pandia atinge o nível 10"
   },
   Task_48808_Desc = {
-    Text = "A Afinidade da Tinta alcança o Nível 10"
+    Text = "Taxa de afinidade da Tinta atinge o nível 10"
   },
   Task_48809_Desc = {
-    Text = "A Afinidade Nínfea alcançou o Nível 10."
+    Text = "Nífea atingiu 10 níveis de afinidade"
   },
   Task_48810_Desc = {
-    Text = "A Afinidade de Lotan atingiu o Nível 10"
+    Text = "O grau de afinidade de Lotan alcançou o nível 10"
   },
   Task_48829_Desc = {
-    Text = "Login Cumulativo: 11 Dias"
+    Text = "Login acumulado 11 dias"
   },
   Task_48830_Desc = {
-    Text = "Login Cumulativo de 14 Dias"
+    Text = "Login acumulado 14 dias"
   },
   Task_48831_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_48832_Desc = {
-    Text = "Login realizado por um total de 16 dias"
+    Text = "Login acumulado 16 dias"
   },
   Task_48833_Desc = {
-    Text = "Login Cumulativo: 12 Dias"
+    Text = "Login acumulado 12 dias"
   },
   Task_48834_Desc = {
-    Text = "Login Cumulativo: 13 Dias"
+    Text = "Login acumulado 13 dias"
   },
   Task_48835_Desc = {
-    Text = "Conecte-se por um total de 10 dias"
+    Text = "Login acumulado 10 dias"
   },
   Task_48836_Desc = {
-    Text = "Faça login por 5 dias acumulados"
+    Text = "Login acumulado 5 dias"
   },
   Task_48837_Desc = {
-    Text = "Login Cumulativo por 6 dias"
+    Text = "Login acumulado 6 dias"
   },
   Task_48838_Desc = {
-    Text = "Conecte-se por um total de 7 dias"
+    Text = "Login acumulado 7 dias"
   },
   Task_48839_Desc = {
-    Text = "Conecte-se por um total de 2 dias"
+    Text = "Login acumulado 2 dias"
   },
   Task_48840_Desc = {
-    Text = "Faça login por 3 dias acumulados"
+    Text = "Login acumulado 3 dias"
   },
   Task_48841_Desc = {
-    Text = "Conecte-se por um total de 8 dias"
+    Text = "Login acumulado 8 dias"
   },
   Task_48842_Desc = {
-    Text = "Login realizado por um total de 9 dias"
+    Text = "Login acumulado 9 dias"
   },
   Task_48843_Desc = {
-    Text = "Conecte-se por um total de 15 dias"
+    Text = "Login acumulado 15 dias"
   },
   Task_48844_Desc = {
-    Text = "Conecte-se por um total de 4 dias"
+    Text = "Login acumulado 4 dias"
   },
   Task_49241_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_49241_Name = {Text = "1 Vitória"},
+  Task_49241_Name = {Text = "1 vitória"},
   Task_49242_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_49242_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_49243_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_49243_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_49244_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_49244_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_49245_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_49245_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_49246_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_49246_Name = {Text = "1 Vitória"},
+  Task_49246_Name = {Text = "1 vitória"},
   Task_49247_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_49247_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_49248_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_49248_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_49262_Desc = {
-    Text = "Ganhe a batalha final em até 30 turnos"
+    Text = "Vença a batalha final em 30 turnos"
   },
   Task_49262_Name = {
-    Text = "Ganhe a batalha final em até 30 turnos"
+    Text = "Vença a batalha final em 30 turnos"
   },
   Task_49380_Desc = {
-    Text = "Limpe \"Flor da Regeneração\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Flor Renascente\""
   },
   Task_49381_Desc = {
-    Text = "Desejo Caótico·Reaparecimento"
+    Text = "Desejo caótico · Repetição"
   },
   Task_49382_Desc = {
     Text = "Completar todas as conquistas de \"Desejo Caótico\""
   },
   Task_49383_Desc = {
-    Text = "Desejo Caótico·Limpo"
+    Text = "Desejo caótico · Conclusão"
   },
   Task_49384_Desc = {
-    Text = "Limpar \"Múltiplos Embriões\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Reprodução Múltipla\""
   },
   Task_49385_Desc = {
-    Text = "Complete \"Fallen Fruit\" em qualquer dificuldade"
+    Text = "Concluir \"Fruto Caído\" em qualquer dificuldade"
   },
   Task_49386_Desc = {
-    Text = "Reproduza 30 vezes em \"Desejo Caótico\""
+    Text = "Reapareça 30 vezes em \"Desejo Caótico\""
   },
   Task_49387_Desc = {
-    Text = "Complete qualquer dificuldade de \"Glândula de Néctar\""
+    Text = "Concluir \"Néctar\" em qualquer dificuldade"
   },
   Task_49388_Desc = {
-    Text = "Reproduza 10 vezes em \"Desejo Caótico\""
+    Text = "Reapareça 10 vezes em \"Desejo Caótico\""
   },
   Task_49389_Desc = {
-    Text = "Limpar \"Raiz Jovem\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Raízes Jovens\""
   },
   Task_49390_Desc = {
-    Text = "Limpe \"Brotar\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Germinação\""
   },
   Task_49391_Desc = {
-    Text = "Reproduza 20 vezes em \"Desejo Caótico\""
+    Text = "Reapareça 20 vezes em \"Desejo Caótico\""
   },
   Task_49392_Desc = {
-    Text = "Reproduza 50 vezes em \"Desejo Caótico\""
+    Text = "Reapareça 50 vezes em \"Desejo Caótico\""
   },
   Task_49393_Desc = {
-    Text = "Recrie 40 vezes em \"Desejo Caótico\""
+    Text = "Reapareça 40 vezes em \"Desejo Caótico\""
   },
   Task_49394_Desc = {
-    Text = "Complete \"Floret\" em qualquer dificuldade"
+    Text = "Concluir \"Cálice\" em qualquer dificuldade"
   },
   Task_49395_Desc = {
-    Text = "Completar \"Pérola do Embrião\" em qualquer dificuldade"
+    Text = "Concluir \"Óvulo\" em qualquer dificuldade"
   },
   Task_49396_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Polinização\""
+    Text = "Concluir qualquer dificuldade de \"Polinização\""
   },
   Task_49397_Desc = {
-    Text = "Limpar \"Anel Anual\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Anéis do Tempo\""
   },
   Task_49769_Desc = {
-    Text = "Em uma rodada da batalha final, acumule um escudo igual a pelo menos 50% da saúde máxima."
+    Text = "Acumule pelo menos 50% da saúde máxima em escudo em 1 rodada na batalha final"
   },
-  Task_49769_Name = {Text = "Ironclad"},
+  Task_49769_Name = {
+    Text = "Corpo de Aço"
+  },
   Task_49770_Desc = {
-    Text = "Causar pelo menos 3000 pontos de dano em um turno durante uma batalha elite."
+    Text = "Cause pelo menos 3000 de dano em um turno na batalha de elite"
   },
   Task_49770_Name = {
     Text = "Ataque total"
   },
   Task_49771_Desc = {
-    Text = "Derrote pelo menos 2 monstros em um turno de qualquer batalha"
+    Text = "Eliminar pelo menos 2 monstros em um turno de qualquer batalha"
   },
-  Task_49771_Name = {
-    Text = "Raiz e caule"
-  },
+  Task_49771_Name = {Text = "Erradicar"},
   Task_49772_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_49772_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_49773_Desc = {
-    Text = "Ganhe pelo menos 4 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 4 tipos diferentes de oração"
   },
   Task_49773_Name = {
     Text = "Marca Espiritual"
   },
   Task_49774_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_49774_Name = {
     Text = "Elegante e preciso"
   },
   Task_49775_Desc = {
-    Text = "Jogue pelo menos 7 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 7 cartas em 1 rodada na batalha final"
   },
-  Task_49775_Name = {Text = "Minha vez!"},
+  Task_49775_Name = {Text = "Minha vez"},
   Task_49776_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_49776_Name = {
     Text = "Abraço infinito"
   },
   Task_49777_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_49777_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_49778_Desc = {
-    Text = "Derrote pelo menos 2 monstros em um turno de qualquer batalha"
+    Text = "Eliminar pelo menos 2 monstros em um turno de qualquer batalha"
   },
-  Task_49778_Name = {
-    Text = "Raiz e caule"
-  },
+  Task_49778_Name = {Text = "Erradicar"},
   Task_49779_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_49779_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_49780_Desc = {
-    Text = "Ganhe pelo menos 4 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 4 tipos diferentes de oração"
   },
   Task_49780_Name = {
     Text = "Marca Espiritual"
   },
   Task_49781_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_49781_Name = {
     Text = "Elegante e preciso"
   },
   Task_49782_Desc = {
-    Text = "Jogue pelo menos 7 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 7 cartas em 1 rodada na batalha final"
   },
-  Task_49782_Name = {Text = "Minha vez!"},
+  Task_49782_Name = {Text = "Minha vez"},
   Task_49783_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_49783_Name = {
     Text = "Abraço infinito"
   },
   Task_49784_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_49784_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_49785_Desc = {
-    Text = "Em uma rodada da batalha final, acumule um escudo igual a pelo menos 50% da saúde máxima."
+    Text = "Acumule pelo menos 50% da saúde máxima em escudo em 1 rodada na batalha final"
   },
-  Task_49785_Name = {Text = "Ironclad"},
+  Task_49785_Name = {
+    Text = "Corpo de Aço"
+  },
   Task_49786_Desc = {
-    Text = "Causar pelo menos 4500 pontos de dano em um turno durante uma batalha elite."
+    Text = "Cause pelo menos 4500 de dano em um turno na batalha de elite"
   },
   Task_49786_Name = {
     Text = "Ataque total"
@@ -14841,28 +15347,28 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Ataque total"
   },
   Task_49788_Desc = {
-    Text = "Ganhe pelo menos 6 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 6 tipos diferentes de oração"
   },
   Task_49788_Name = {
     Text = "Marca Espiritual"
   },
   Task_49789_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_49789_Name = {
     Text = "Elegante e preciso"
   },
   Task_49790_Desc = {
-    Text = "Leve pelo menos 7 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 7 criações"
   },
   Task_49790_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_49791_Desc = {
-    Text = "Nenhuma Recuperação de Vida da Junção ao Concluir"
+    Text = "Não usar junções para recuperar vida ao passar"
   },
   Task_49791_Name = {
-    Text = "O não aceso"
+    Text = "Pessoa sem fogo"
   },
   Task_49792_Desc = {
     Text = "Cause pelo menos 9000 de dano em um turno na batalha de elite"
@@ -14871,239 +15377,235 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Ataque total"
   },
   Task_49793_Desc = {
-    Text = "Ganhe pelo menos 6 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 6 tipos diferentes de oração"
   },
   Task_49793_Name = {
     Text = "Marca Espiritual"
   },
   Task_49794_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_49794_Name = {
     Text = "Elegante e preciso"
   },
   Task_49795_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_49795_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_49796_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_49796_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_49797_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_49797_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_49798_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_49798_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_49799_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_49799_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_49800_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_49800_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_49801_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_49801_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_49802_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_49802_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_49803_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_49803_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_49804_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_49804_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_49805_Desc = {
-    Text = "Leve pelo menos 7 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 7 criações"
   },
   Task_49805_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_49806_Desc = {
-    Text = "Nenhuma Recuperação de Vida da Junção ao Concluir"
+    Text = "Não usar junções para recuperar vida ao passar"
   },
   Task_49806_Name = {
-    Text = "O não aceso"
+    Text = "Pessoa sem fogo"
   },
   Task_49807_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_49807_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_49808_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_49808_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_49809_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_49809_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_49810_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_49810_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_49811_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_49811_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_49812_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_49812_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_49813_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_49813_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_49814_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_49814_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_49815_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_49815_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_49816_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_49816_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_49817_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_49817_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_49818_Desc = {
-    Text = "Mate pelo menos 4 monstros em uma única rodada durante a Batalha Final."
+    Text = "Mate pelo menos 4 monstros em um turno na batalha final"
   },
-  Task_49818_Name = {
-    Text = "Raiz e caule"
-  },
+  Task_49818_Name = {Text = "Erradicar"},
   Task_49819_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_49819_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_49820_Desc = {
-    Text = "Mate pelo menos 4 monstros em uma única rodada durante a Batalha Final."
+    Text = "Mate pelo menos 4 monstros em um turno na batalha final"
   },
-  Task_49820_Name = {
-    Text = "Raiz e caule"
-  },
+  Task_49820_Name = {Text = "Erradicar"},
   Task_49821_Desc = {
-    Text = "Ganhe a Batalha Final em até 18 turnos"
+    Text = "Vença a batalha final em até 18 turnos"
   },
   Task_49821_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_49822_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_49822_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_49823_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_49823_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_49824_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_49824_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_49852_Desc = {
-    Text = "Nubia: Limpe o Campo da Ameaça"
+    Text = "Limpar o acampamento ameaçado por Núbia"
   },
   Task_49852_Name = {Text = "Alvo"},
   Task_49853_Desc = {
-    Text = "Movendo-se através da Muralha da Tempestade"
+    Text = "Seguindo em frente, na parede de tempestade"
   },
   Task_49853_Name = {Text = "Alvo"},
   Task_49854_Desc = {
-    Text = "Sequestre um soldado Aran para encontrar a localização do esqueleto."
+    Text = "Interrogar soldados Aram sobre a localização dos restos mortais"
   },
   Task_49854_Name = {Text = "Alvo"},
   Task_49855_Desc = {
-    Text = "Encontre Fonte de Água"
+    Text = "Procurar fonte de água"
   },
   Task_49855_Name = {Text = "Alvo"},
   Task_49856_Desc = {
-    Text = "Derrote Casiah e recupere o esqueleto."
+    Text = "Derrote Casiah e recupere os restos"
   },
   Task_49856_Name = {Text = "Alvo"},
   Task_49857_Desc = {
-    Text = "Lute ao lado de Táias"
+    Text = "Lutando junto com Táias"
   },
   Task_49857_Name = {Text = "Alvo"},
   Task_49858_Desc = {
-    Text = "Escapar do aperto de Casiah"
+    Text = "Escapar das garras de casiah"
   },
   Task_49858_Name = {Text = "Alvo"},
   Task_49859_Desc = {
-    Text = "Pare o Ritual de Ressurreição da Árvore Mãe"
+    Text = "Interromper o Ritual de Ressurreição da Árvore Mãe"
   },
   Task_49859_Name = {Text = "Alvo"},
   Task_49860_Desc = {
-    Text = "Mergulhe no Mar de Consciência da Árvore Mãe"
+    Text = "Adentrar o Mar da Consciência da Árvore Mãe"
   },
   Task_49860_Name = {Text = "Alvo"},
   Task_49861_Desc = {
-    Text = "Ajude os Aram a expulsar os Nubianos"
+    Text = "Ajude os Aram a expulsar os nubianos"
   },
   Task_49861_Name = {Text = "Alvo"},
   Task_49862_Desc = {
-    Text = "Procure pelo esqueleto da Árvore Mãe"
+    Text = "Procure os restos da árvore mãe"
   },
   Task_49862_Name = {Text = "Alvo"},
   Task_49863_Desc = {
@@ -15111,67 +15613,67 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   },
   Task_49863_Name = {Text = "Alvo"},
   Task_49879_Desc = {
-    Text = "Ramona: Nível de Afinidade Antiga 10 foi alcançado"
+    Text = "Afinidade de ciclo·Ramona chega ao nível 10"
   },
   Task_50033_Desc = {
     Text = "Ressoe 6 vezes no evento de investigação \"@1@2\""
   },
   Task_50033_Desc2 = {
-    Text = "Resonou 6 vezes no evento de investigação \"Rio do Desejo\""
+    Text = "Ressoe 6 vezes no evento de investigação \"Rio do Desejo\""
   },
   Task_50033_Name2 = {
-    Text = "Eco da Obsessão II"
+    Text = "Eco do delírio II"
   },
   Task_50034_Desc = {
     Text = "Ressoe 9 vezes no evento de investigação \"@1@2\""
   },
   Task_50034_Desc2 = {
-    Text = "Resonou 9 vezes no evento de investigação \"Rio do Desejo\""
+    Text = "Ressoe 9 vezes no evento de investigação \"Rio do Desejo\""
   },
   Task_50034_Name2 = {
-    Text = "Eco da Obsessão III"
+    Text = "Eco do delírio III"
   },
   Task_50035_Desc = {
-    Text = "Encontre 12 pontos de extração no Capítulo 7 da história principal \"@1@2\""
+    Text = "Encontre 12 pontos de precipitação no Capítulo 7 da história principal \"@1@2\""
   },
   Task_50035_Desc2 = {
-    Text = "Encontre 12 pontos de extração no Capítulo 7 \"Rio do Desejo\" da história principal."
+    Text = "Encontre 12 pontos de precipitação no Capítulo 7 da história principal \"Rio do Desejo\""
   },
   Task_50035_Name2 = {
-    Text = "Sussurro da Furtividade VII"
+    Text = "Sussurros ocultos VII"
   },
   Task_50036_Desc = {
     Text = "Ressoe 3 vezes no evento de investigação \"@1@2\""
   },
   Task_50036_Desc2 = {
-    Text = "Resonou 3 vezes no evento de investigação \"Rio do Desejo\""
+    Text = "Ressoe 3 vezes no evento de investigação \"Rio do Desejo\""
   },
   Task_50036_Name2 = {
-    Text = "Eco da Ilusão"
+    Text = "Eco do delírio"
   },
   Task_50037_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_50037_Desc2 = {
-    Text = "Complete Investigação Evento \"Rio do Desejo\""
+    Text = "Concluir o evento de investigação\"Rio do Desejo\""
   },
   Task_50037_Name2 = {
-    Text = "Quando a árvore sagrada queima"
+    Text = "Quando a Árvore Sagrada Queimar"
   },
   Task_50038_Desc = {
-    Text = "Complete o evento de investigação \"Rio do Desejo\" na dificuldade Difícil"
+    Text = "Concluir o evento de investigação\"Rio do Desejo\"em dificuldade difícil"
   },
   Task_50038_Name = {
-    Text = "Quando a Árvore Sagrada Queima · Difícil"
+    Text = "Quando a Árvore Sagrada Queimar: Difícil"
   },
   Task_50039_Desc = {
-    Text = "Ressonar 11 vezes no evento de investigação \"@1@2\""
+    Text = "Ressoe 11 vezes no evento de investigação \"@1@2\""
   },
   Task_50039_Desc2 = {
-    Text = "Ressonar 11 vezes no evento de investigação \"Rio do Desejo\""
+    Text = "Ressoe 11 vezes no evento de investigação \"Rio do Desejo\""
   },
   Task_50039_Name2 = {
-    Text = "Eco da Obsessão IV"
+    Text = "Eco do delírio IV"
   },
   Task_51106_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo para vencer duas vezes em \"Mistério do Roteiro\""
@@ -15180,7 +15682,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Conclua todas as missões de \"Roteiro - Mistério e Conclusão\""
   },
   Task_51108_Desc = {
-    Text = "Limpar \"Reviravolta\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Rotação de Enredo\""
   },
   Task_51109_Desc = {
     Text = "Registro da força-tarefa"
@@ -15192,7 +15694,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer uma vez no \"Mistério do Roteiro\""
   },
   Task_51111_Desc = {
-    Text = "Mistério do Roteiro·Reino"
+    Text = "Mistério do roteiro · Domínio"
   },
   Task_51112_Desc = {
     Text = "Use um despertador do Domínio do Caos no \"Mistério do Roteiro\" uma vez"
@@ -15201,93 +15703,91 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Ultra Domínio para vencer duas vezes no \"Mistério do Roteiro\""
   },
   Task_51114_Desc = {
-    Text = "Limpar \"Catarsis\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Catarsis\""
   },
   Task_51115_Desc = {
     Text = "Use um despertador do reino do caos para vencer 2 vezes no \"Mistério do Roteiro\""
   },
   Task_51116_Desc = {
-    Text = "Limpar \"Comédia Mascarada\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Comédia de Máscaras\""
   },
   Task_51117_Desc = {
-    Text = "Limpe \"Trindade\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Três Unidades\""
   },
   Task_51118_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer uma vez no \"Mistério do Roteiro\""
   },
   Task_51119_Desc = {
-    Text = "Complete \"Teoria do Arco\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Teoria do Arco\""
   },
   Task_51120_Desc = {
-    Text = "Limpe \"Pirâmide do Dramaturgo\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Pirâmide de Drama\""
   },
   Task_51121_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer uma vez no \"Mistério do Roteiro\""
   },
   Task_51122_Desc = {
-    Text = "Limpar \"a Quarta Parede do Drama\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Quarta Parede do Drama\""
   },
   Task_51123_Desc = {
-    Text = "Complete \"Strangeness Effect\" em qualquer dificuldade"
+    Text = "Concluir \"Efeito de Estranhamento\" em qualquer dificuldade"
   },
   Task_51124_Desc = {
-    Text = "Mistério do Roteiro·Conclusão"
+    Text = "Mistério do roteiro · Conclusão"
   },
   Task_51125_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer 2 vezes no \"Mistério do Roteiro\""
   },
   Task_51126_Desc = {
-    Text = "Complete \"Quiet Moment\" em qualquer dificuldade"
+    Text = "Concluir \"Momento de Silêncio\" em qualquer dificuldade"
   },
   Task_51140_Desc = {
     Text = "Concluir Registro de Missão \"Magia da História\""
   },
   Task_51141_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_51141_Name = {
     Text = "<Yellow:Desativado>"
   },
   Task_51142_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_51142_Name = {
     Text = "[Desativado]"
   },
   Task_51143_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_51143_Name = {
     Text = "<Yellow:Desativado>"
   },
   Task_51144_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
-  Task_51144_Name = {
-    Text = "<Del:Abandonado>"
-  },
+  Task_51144_Name = {Text = "Abandonado"},
   Task_51145_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
-  Task_51145_Name = {Text = "<Obsoleto>"},
+  Task_51145_Name = {Text = "Obsoleto"},
   Task_51146_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
-  Task_51146_Name = {Text = "<Obsoleto>"},
+  Task_51146_Name = {Text = "Obsoleto"},
   Task_52280_Desc = {
-    Text = "\"Altar de Erin\" Ofereça 100 Sacrifícios por Recompensas"
+    Text = "\"Altar de Erin\" oferece 100 recompensas por sacrifícios feitos"
   },
   Task_52281_Desc = {
-    Text = "\"Altar de Erin\" Ofereça 200 Sacrifícios por Recompensas"
+    Text = "\"Altar de Erin\" oferece 200 recompensas por sacrifícios feitos"
   },
   Task_52282_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer duas vezes no Ritual das Profundezas"
   },
   Task_52283_Desc = {
-    Text = "Sacrifício do Abismo: Completar"
+    Text = "Sacrifício do Abismo·Concluir"
   },
   Task_52284_Desc = {
-    Text = "Complete \"Witness\" em qualquer dificuldade"
+    Text = "Concluir \"Testemunha\" em qualquer dificuldade"
   },
   Task_52285_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo para vencer uma vez no Ritual das Profundezas"
@@ -15296,7 +15796,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer duas vezes no Ritual das Profundezas"
   },
   Task_52287_Desc = {
-    Text = "Complete qualquer dificuldade de \"Convicção\""
+    Text = "Concluir qualquer dificuldade de \"Fé\""
   },
   Task_52288_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer uma vez no Ritual das Profundezas"
@@ -15308,25 +15808,25 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Sacrifício do Abismo·Reino"
   },
   Task_52291_Desc = {
-    Text = "Complete \"Desecration\" na Paisagem dos sonhos"
+    Text = "Concluir a paisagem dos sonhos \"Profanação\""
   },
   Task_52292_Desc = {
-    Text = "\"Altar Sangrento\" oferece 100 recompensas por sacrifícios"
+    Text = "\"Altar de Sangue Escarlate\" oferece sacrifícios para obter 100 recompensas"
   },
   Task_52293_Desc = {
-    Text = "\"Altar de Sangue\" Sacrifique oferendas para receber 200 recompensas"
+    Text = "\"Altar de Sangue Escarlate\" oferece sacrifícios para obter 200 recompensas"
   },
   Task_52294_Desc = {
-    Text = "\"Altar da Alma\" Oferecer 200 Sacrifícios por Recompensas"
+    Text = "\"Altar da Alma\" oferece 200 recompensas para presentes"
   },
   Task_52295_Desc = {
-    Text = "\"Altar da Alma\" Oferecer 100 Sacrifícios por Recompensas"
+    Text = "\"Altar da Alma\" oferece 100 recompensas para presentes"
   },
   Task_52296_Desc = {
-    Text = "Complete \"Doubt\" em qualquer nível de dificuldade"
+    Text = "Concluir \"Questionamento\" em qualquer dificuldade"
   },
   Task_52297_Desc = {
-    Text = "Limpe \"Tremor\" em qualquer dificuldade"
+    Text = "Vença \"Tremor\" em qualquer dificuldade"
   },
   Task_52298_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer duas vezes no Ritual das Profundezas"
@@ -15335,7 +15835,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Ultra Domínio para vencer uma vez no Ritual das Profundezas"
   },
   Task_52300_Desc = {
-    Text = "Completar \"Chegada\" em qualquer dificuldade"
+    Text = "Concluir em qualquer nível \"Chegada\""
   },
   Task_52301_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer duas vezes no Ritual das Profundezas"
@@ -15344,38 +15844,44 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Resposta do Abismo"
   },
   Task_52303_Desc = {
-    Text = "Desbloqueia após completar todas as tarefas de \"Sacrifício do Abismo · Liberação\" e \"Resposta do Abismo\""
+    Text = "Completar todas as tarefas de \"Sacrifício do Abismo·Concluir\" e \"Resposta do Abismo\""
   },
   Task_53694_Desc = {
     Text = "Íons Ativos Refinados chegam a 1000"
   },
   Task_53695_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Complete um total de 20 tarefas"
   },
   Task_53696_Desc = {
-    Text = "Dia 1 de Registro Escolar"
+    Text = "Registro de retorno à escola - Dia 1"
   },
   Task_53697_Desc = {
     Text = "Conquiste 3 vitórias usando despertadores do reino do caos"
   },
   Task_53698_Desc = {
-    Text = "Como 10 outras pessoas na Associação de Alunos"
+    Text = "Na reunião dos alunos, curta 10 vezes para os outros"
   },
   Task_53699_Desc = {
-    Text = "Dia 6 do Retorno à Inscrição Escolar"
+    Text = "Registro de retorno à escola - Dia 6"
   },
   Task_53700_Desc = {
-    Text = "Dia 5 do Retorno à Inscrição Escolar"
+    Text = "Registro de retorno à escola - Dia 5"
   },
-  Task_53701_Desc = {Text = "Dia 4"},
-  Task_53702_Desc = {Text = "Dia 2"},
-  Task_53703_Desc = {Text = "Dia 3"},
-  Task_53704_Desc = {Text = "Dia 1"},
+  Task_53701_Desc = {Text = "Quarto dia"},
+  Task_53702_Desc = {
+    Text = "Segundo dia"
+  },
+  Task_53703_Desc = {
+    Text = "Terceiro dia"
+  },
+  Task_53704_Desc = {
+    Text = "Primeiro dia"
+  },
   Task_53705_Desc = {
     Text = "Conquiste 3 vitórias usando despertadores do reino ultra"
   },
   Task_53706_Desc = {
-    Text = "Dia 4 de Registro para Retorno à Escola"
+    Text = "Registro de retorno à escola - Dia 4"
   },
   Task_53707_Desc = {
     Text = "Conquiste 3 vitórias usando despertadores do Reino da Carne"
@@ -15384,13 +15890,13 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Conquiste 3 vitórias usando despertadores do Domínio do Mar Profundo"
   },
   Task_53709_Desc = {
-    Text = "Dia 2 de Registro Escolar"
+    Text = "Registro de retorno à escola - Dia 2"
   },
   Task_53710_Desc = {
-    Text = "Complete qualquer cultivo de Despertador"
+    Text = "Conclua qualquer treinamento de Despertar"
   },
   Task_53711_Desc = {
-    Text = "Acumule 50.000 Bilhetes de Rosa Dourada"
+    Text = "Consumir um total de 50000 rosa dourada"
   },
   Task_53712_Desc = {
     Text = "Consuma 1500 Lingfétide"
@@ -15399,52 +15905,52 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Ganhe 500 Íons Ativos Refinados"
   },
   Task_53714_Desc = {
-    Text = "Acumule 500 mil Bilhetes de Rosa Dourada"
+    Text = "Acumular o consumo de 50w rosas douradas"
   },
   Task_53715_Desc = {
-    Text = "Realize um total de 20 cerimônias de Despertar em qualquer atividade Despertar"
+    Text = "Realize um total de 20 cerimônias de despertar em qualquer atividade de despertar"
   },
   Task_53716_Desc = {
-    Text = "Complete o Reino Sem Luz ou Transcendência uma vez."
+    Text = "Concluir uma vez no reino sombrio ou na existência transcendental"
   },
   Task_53717_Desc = {
-    Text = "Assista a um Despertador ex-aluno 10 vezes"
+    Text = "Usar assistência do despertar de um ex-aluno 10 vezes"
   },
   Task_53718_Desc = {
-    Text = "Dia 3 de Registro para Retorno à Escola"
+    Text = "Registro de retorno à escola - Dia 3"
   },
   Task_53719_Desc = {
-    Text = "Use um Despertador alumni para suporte"
+    Text = "Usar assistência do despertar de um ex-aluno"
   },
   Task_53720_Desc = {
-    Text = "Troca 3 vezes usando Cupons de Ouro na Loja"
+    Text = "Use 3 cupons de ouro na loja"
   },
   Task_53721_Desc = {
     Text = "Consuma 180 Lingfétide"
   },
   Task_53722_Desc = {
-    Text = "Execute 3 missões"
+    Text = "Executar 3 tarefas"
   },
   Task_53723_Desc = {
-    Text = "Dia 7 do Retorno à Inscrição Escolar"
+    Text = "Registro de retorno à escola - Dia 7"
   },
   Task_53724_Desc = {
     Text = "Ganhe 1000 Íons Ativos Minimalistas"
   },
   Task_53725_Desc = {
-    Text = "Complete 1 Nível de Teste do Despertar"
+    Text = "Complete 1 vez a fase de teste do Despertar"
   },
   Task_53726_Desc = {
-    Text = "Realizar 1 Despertar"
+    Text = "Realizar 1 despertar"
   },
   Task_53982_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer em \"Lembranças de Rosas\" uma vez"
   },
   Task_53983_Desc = {
-    Text = "Limpe \"Jogo de Fantoches\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Jogo de Marionetes\""
   },
   Task_53984_Desc = {
-    Text = "Complete \"Gaze\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Olhar\""
   },
   Task_53985_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer em \"Lembranças de Rosas\" duas vezes"
@@ -15456,7 +15962,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Caos em \"Lembranças de Rosas\" duas vezes"
   },
   Task_53988_Desc = {
-    Text = "Memórias da Rosa·Reino"
+    Text = "Memórias da Rosa: Domínio"
   },
   Task_53989_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo em \"Lembranças de Rosas\" uma vez"
@@ -15465,242 +15971,242 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Lembranças de Rosas\" duas vezes"
   },
   Task_53991_Desc = {
-    Text = "Desbloqueia após completar todas as tarefas de \"Memórias das Rosas · Liberação\""
+    Text = "Conclua todas as missões de \"Memórias da Rosa·Concluído\""
   },
   Task_53992_Desc = {
-    Text = "Limpar \"Roteiro Inacabado\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Roteiro Inacabado\""
   },
   Task_53993_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer em \"Lembranças de Rosas\" uma vez"
   },
   Task_53994_Desc = {
-    Text = "Complete \"Rose Corner\" em qualquer dificuldade"
+    Text = "Concluir \"Espinho de Rosa\" em qualquer dificuldade"
   },
   Task_53995_Desc = {
-    Text = "Memórias da Rosa·Conclusão"
+    Text = "Memórias da Rosa: Conclusão"
   },
   Task_53996_Desc = {
     Text = "Use o despertador do Ultra Domínio para vencer em \"Lembranças de Rosas\" duas vezes"
   },
   Task_53997_Desc = {
-    Text = "Complete \"Uncle Long Legs\" em qualquer dificuldade"
+    Text = "Concluir \"Tio Longas Pernas\" em qualquer dificuldade"
   },
   Task_53998_Desc = {
-    Text = "Complete \"Gift\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Presente\""
   },
   Task_53999_Desc = {
-    Text = "Complete \"Finale\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Finale\""
   },
   Task_54000_Desc = {
-    Text = "Complete \"Fish Under the Kettle\" em qualquer dificuldade"
+    Text = "Concluir \"Peixe na Panela\" em qualquer dificuldade"
   },
   Task_54001_Desc = {
-    Text = "Completar \"Face\" em qualquer dificuldade"
+    Text = "Concluir \"Rosto\" em qualquer dificuldade"
   },
   Task_54542_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_54542_Name = {Text = "1 Vitória"},
+  Task_54542_Name = {Text = "1 vitória"},
   Task_54543_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_54543_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_54544_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_54544_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_54545_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_54545_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_54546_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_54546_Name = {Text = "1 Vitória"},
+  Task_54546_Name = {Text = "1 vitória"},
   Task_54547_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_54547_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_54548_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_54548_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_54549_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_54549_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_54550_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_54550_Name = {Text = "1 Vitória"},
+  Task_54550_Name = {Text = "1 vitória"},
   Task_54551_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_54551_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_54552_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_54552_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_54553_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_54553_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_54554_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_54554_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_54555_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_54555_Name = {Text = "1 Vitória"},
+  Task_54555_Name = {Text = "1 vitória"},
   Task_54556_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_54556_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_54557_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_54557_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_54585_Desc = {
-    Text = "Acumule 1000 Prata Prime"
+    Text = "Extrair um total de 1000 primordial de prata"
   },
   Task_54586_Desc = {
-    Text = "Acumule 3000 Prata Prime"
+    Text = "Extrair um total de 3000 primordial de prata"
   },
   Task_54587_Desc = {
-    Text = "Acumule 6000 Prata Prime"
+    Text = "Extrair um total de 6000 primordial de prata"
   },
   Task_54588_Desc = {
-    Text = "Acumule 10000 Prata Prime"
+    Text = "Extrair um total de 10000 primordial de prata"
   },
   Task_54589_Desc = {
-    Text = "Acumule 30000 Prata Prime"
+    Text = "Extrair um total de 30000 primordial de prata"
   },
   Task_54590_Desc = {
-    Text = "Acumule 60000 Prata Prime"
+    Text = "Extrair um total de 60000 primordial de prata"
   },
   Task_54591_Desc = {
-    Text = "Acumule 100000 Prata Prime"
+    Text = "Extrair um total de 100000 primordial de prata"
   },
   Task_55092_Desc = {
-    Text = "Complete todas as tarefas neste capítulo para reivindicar recompensas."
+    Text = "Pode ser reivindicado após concluir todas as missões deste capítulo"
   },
   Task_55092_Name = {
-    Text = "Domínio do Reino VII"
+    Text = "Maestria em Domínios VII"
   },
   Task_55093_Desc = {
-    Text = "Complete todas as tarefas neste capítulo para reivindicar recompensas."
+    Text = "Pode ser reivindicado após concluir todas as missões deste capítulo"
   },
   Task_55093_Name = {
-    Text = "Mestria do Reino VI"
+    Text = "Maestria em Domínios VI"
   },
   Task_55094_Desc = {
-    Text = "Eleve 3 personagens Caro ao Nível 60"
+    Text = "Eleve três personagens da carne ao nível 60"
   },
   Task_55094_Name = {
-    Text = "Domínio do Reino VII"
+    Text = "Maestria em Domínios VII"
   },
   Task_55095_Desc = {
-    Text = "Eleve três personagens Aequor para o nível 60."
+    Text = "Eleve três personagens abissais ao nível 60"
   },
   Task_55095_Name = {
-    Text = "Domínio do Reino VII"
+    Text = "Maestria em Domínios VII"
   },
   Task_55096_Desc = {
-    Text = "Leve 3 personagens Caos ao nível 60"
+    Text = "Eleve três personagens do caos ao nível 60"
   },
   Task_55096_Name = {
-    Text = "Domínio do Reino VII"
+    Text = "Maestria em Domínios VII"
   },
   Task_55097_Desc = {
-    Text = "Complete todas as tarefas neste capítulo para reivindicar recompensas."
+    Text = "Pode ser reivindicado após concluir todas as missões deste capítulo"
   },
   Task_55097_Name = {
-    Text = "Domínio do Reino VIII"
+    Text = "Maestria em Domínios VIII"
   },
   Task_55098_Desc = {
-    Text = "Leve 3 personagens Ultra ao nível 60"
+    Text = "Eleve três personagens extradimensionais ao nível 60"
   },
   Task_55098_Name = {
-    Text = "Domínio do Reino VII"
+    Text = "Maestria em Domínios VII"
   },
   Task_55099_Desc = {
-    Text = "Eleve 1 personagem Ultra ao Nível 60"
+    Text = "Eleve um personagem extradimensional ao nível 60"
   },
   Task_55099_Name = {
-    Text = "Mestria do Reino VI"
+    Text = "Maestria em Domínios VI"
   },
   Task_55100_Desc = {
-    Text = "Eleve 1 personagem Caos ao nível 60"
+    Text = "Eleve um personagem do caos ao nível 60"
   },
   Task_55100_Name = {
-    Text = "Mestria do Reino VI"
+    Text = "Maestria em Domínios VI"
   },
   Task_55101_Desc = {
-    Text = "Eleve 1 personagem Aequor ao nível 60"
+    Text = "Eleve um personagem abissal ao nível 60"
   },
   Task_55101_Name = {
-    Text = "Mestria do Reino VI"
+    Text = "Maestria em Domínios VI"
   },
   Task_55102_Desc = {
-    Text = "Eleve 1 personagem Caro ao Nível 60."
+    Text = "Eleve um personagem da carne ao nível 60"
   },
   Task_55102_Name = {
-    Text = "Mestria do Reino VI"
+    Text = "Maestria em Domínios VI"
   },
   Task_55103_Desc = {
-    Text = "Leve 6 personagens Ultra ao nível 60"
+    Text = "Eleve seis personagens extradimensionais ao nível 60"
   },
   Task_55103_Name = {
-    Text = "Domínio do Reino VIII"
+    Text = "Maestria em Domínios VIII"
   },
   Task_55104_Desc = {
-    Text = "Eleve seis personagens Aequor ao Nível 60."
+    Text = "Eleve seis personagens abissais ao nível 60"
   },
   Task_55104_Name = {
-    Text = "Domínio do Reino VIII"
+    Text = "Maestria em Domínios VIII"
   },
   Task_55105_Desc = {
-    Text = "Eleve seis personagens Caro para o nível 60."
+    Text = "Eleve seis personagens da carne ao nível 60"
   },
   Task_55105_Name = {
-    Text = "Domínio do Reino VIII"
+    Text = "Maestria em Domínios VIII"
   },
   Task_55106_Desc = {
-    Text = "Eleve seis personagens Caos para o nível 60"
+    Text = "Eleve seis personagens do caos ao nível 60"
   },
   Task_55106_Name = {
-    Text = "Domínio do Reino VIII"
+    Text = "Maestria em Domínios VIII"
   },
   Task_55177_Desc = {
     Text = "Conclua todas as tarefas em \"Jardim de memórias: Concluir\""
   },
   Task_55178_Desc = {
-    Text = "Memórias do Jardim·Reino"
+    Text = "Memórias do jardim · Domínio"
   },
   Task_55179_Desc = {
     Text = "Casa de Flores da Colette"
@@ -15709,49 +16215,49 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use o despertador do Domínio do Caos para vencer duas vezes em \"Memórias do Jardim\""
   },
   Task_55181_Desc = {
-    Text = "Limpar \"Pequeno Reino\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Pequeno Reino\""
   },
   Task_55182_Desc = {
     Text = "Use um despertador do Domínio do Caos em \"Memórias do Jardim\" uma vez"
   },
   Task_55183_Desc = {
-    Text = "Memórias do Jardim·Conclusão"
+    Text = "Memórias do jardim · Conclusão"
   },
   Task_55184_Desc = {
-    Text = "Complete \"The Poem of Blooming\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Poema Florescente\""
   },
   Task_55185_Desc = {
-    Text = "No \"Jardim das Rosas\", troque poemas para receber 100 respostas"
+    Text = "Troque poemas no \"jardim de rosas\" para receber 100 recompensas"
   },
   Task_55186_Desc = {
-    Text = "No \"Jardim das Rosas\", troque poemas para receber 200 respostas"
+    Text = "Troque poemas no \"jardim de rosas\" para receber 200 recompensas"
   },
   Task_55187_Desc = {
-    Text = "Complete \"Cinzas\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Cinzas\""
   },
   Task_55188_Desc = {
     Text = "Use o despertador do Domínio da Carne para vencer em \"Memórias do Jardim\" duas vezes"
   },
   Task_55189_Desc = {
-    Text = "No \"Jardim de Flores de Platycodon\", troque poesias para receber 200 respostas"
+    Text = "No \"canteiro de lírios\", trocar poemas para receber 200 recompensas"
   },
   Task_55190_Desc = {
-    Text = "No \"Jardim de Flores de Platycodon\", troque poemas para receber 100 respostas"
+    Text = "No \"canteiro de lírios\", trocar poemas para receber 100 recompensas"
   },
   Task_55191_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer uma vez em \"Memórias do Jardim\""
   },
   Task_55192_Desc = {
-    Text = "Complete o registro da operação especial \"Habitação da Rosa\"."
+    Text = "Concluir Registro de Missão \"Morada das Rosas\""
   },
   Task_55193_Desc = {
-    Text = "Limpar \"De Mãos Dadas\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Mãos Dadas\""
   },
   Task_55194_Desc = {
-    Text = "Complete \"The First Rose\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Primeira Rosa\""
   },
   Task_55195_Desc = {
-    Text = "Você pode obter 200 recompensas trocando poesia no \"Jardim Íris\"."
+    Text = "Troca de poemas em \"Jardim de Íris\", obtendo 200 vezes de retorno"
   },
   Task_55196_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer em \"Memórias do Jardim\" uma vez"
@@ -15766,113 +16272,117 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Memórias do Jardim\" uma vez"
   },
   Task_55200_Desc = {
-    Text = "Obtenha 100 retornos trocando poesia no \"Jardim de Íris\"."
+    Text = "Troca de poemas em \"Jardim de Íris\", obtendo 100 vezes de retorno"
   },
   Task_55426_Desc = {
     Text = "Derrote Colette"
   },
   Task_55426_Name = {Text = "Alvo"},
   Task_55852_Desc = {
-    Text = "Eleve 1 Despertador para o Nível 70"
+    Text = "Eleve um desperto ao nível 70"
   },
   Task_55852_Name = {Text = "Missão 2"},
   Task_55853_Desc = {
-    Text = "Complete Operação·Modo Normal Capítulo 7"
+    Text = "Concluir Capítulo Esquecido, Capítulo 7: Normal"
   },
   Task_55853_Name = {Text = "Missão 3"},
   Task_55854_Desc = {
-    Text = "Eleve 4 Despertadores para o Nível 62"
+    Text = "Eleve quatro despertos ao nível 62"
   },
-  Task_55854_Name = {Text = "Tarefa 1"},
+  Task_55854_Name = {Text = "Missão 1"},
   Task_55855_Desc = {
-    Text = "Qualquer Despertador atinge o Nível de Iluminação 4: Aprofundamento de Personalidade"
+    Text = "Qualquer despertador que iluminar alcance profundidade de personalidade 4"
   },
   Task_55855_Name = {Text = "Missão 4"},
   Task_55856_Desc = {
-    Text = "Nível de Treinamento de Efeito Regional D alcançado 150"
+    Text = "Valor de treino de fusão atingiu 150"
   },
   Task_55856_Name = {Text = "Missão 5"},
   Task_55857_Desc = {
-    Text = "Complete todas as tarefas dentro da fase para reivindicar recompensas"
+    Text = "Concluir todas as missões da fase para receber a recompensa"
   },
-  Task_55857_Name = {Text = "Etapa Oito"},
+  Task_55857_Name = {
+    Text = "Oitava fase"
+  },
   Task_55858_Desc = {
-    Text = "Complete todas as tarefas dentro da fase para reivindicar recompensas"
+    Text = "Concluir todas as missões da fase para receber a recompensa"
   },
-  Task_55858_Name = {Text = "Etapa Sete"},
+  Task_55858_Name = {
+    Text = "Sétima Fase"
+  },
   Task_55859_Desc = {
-    Text = "Eleve 1 Despertador para o Nível 62"
+    Text = "Eleve um desperto ao nível 62"
   },
   Task_55859_Name = {Text = "Missão 2"},
   Task_55860_Desc = {
-    Text = "Complete Operação·Modo Normal Capítulo 6"
+    Text = "Concluir Capítulo Esquecido, Capítulo 6: Normal"
   },
   Task_55860_Name = {Text = "Missão 3"},
   Task_55861_Desc = {
-    Text = "Eleve qualquer habilidade de Despertador para o Nível 6"
+    Text = "Aumente qualquer habilidade do despertador para o nível 6"
   },
-  Task_55861_Name = {Text = "Tarefa 1"},
+  Task_55861_Name = {Text = "Missão 1"},
   Task_55862_Desc = {
-    Text = "Ative qualquer Presente do Despertador uma vez"
+    Text = "Ative qualquer talento de despertar uma vez"
   },
   Task_55862_Name = {Text = "Missão 4"},
   Task_55863_Desc = {
-    Text = "Valor de Treinamento de Efeito Regional D alcançado 50"
+    Text = "Valor de treino de fusão atingiu 50"
   },
   Task_55863_Name = {Text = "Missão 5"},
   Task_56002_Desc = {
-    Text = "Complete \"Fallen of Giants\" no nível Difícil em The Wandering"
+    Text = "Completar a consciência errante \"Queda do Gigante\" em dificuldade difícil"
   },
   Task_56002_Name = {
-    Text = "Valor Inigualável·Difícil"
+    Text = "Coragem Incomparável·Difícil"
   },
   Task_56003_Desc = {
-    Text = "Complete \"Everything as Usual\" no nível Difícil em The Wandering"
+    Text = "Completar a consciência errante \"Tudo como Sempre\" em dificuldade difícil"
   },
   Task_56003_Name = {
     Text = "Cidades Invisíveis·Difícil"
   },
   Task_56004_Desc = {
-    Text = "Complete \"Fallen of Giants\" em The Wandering"
+    Text = "Concluir a Navegação na consciência \"A Queda do Gigante\""
   },
   Task_56004_Name = {
-    Text = "Ferocidade incomparável"
+    Text = "Coragem Incomparável"
   },
   Task_56005_Desc = {
-    Text = "Complete o registro especial \"Fissão Tranquila\" no nível de dificuldade Difícil"
+    Text = "Conclua o Registro de Tarefa \"Fissão Tranquila\" em dificuldade difícil"
   },
   Task_56005_Name = {
-    Text = "Retornar à Fonte do Rio · Difícil"
+    Text = "Voltar à nascente do rio · Difícil"
   },
   Task_56006_Desc = {
-    Text = "Complete o registro especial \"Cor da Sangue\" no nível de dificuldade Difícil"
+    Text = "Conclua o Registro de Tarefa \"Cor do Sangue\" em dificuldade difícil"
   },
   Task_56006_Name = {
-    Text = "Benevolência Eterna·Difícil"
+    Text = "Misericórdia Eterna · Difícil"
   },
   Task_56007_Desc = {
-    Text = "Complete o registro especial \"Fissão Tranquila\""
+    Text = "Conclua o Registro de Tarefa \"Fissão Tranquila\""
   },
   Task_56007_Name = {
-    Text = "Retorno à fonte do rio"
+    Text = "Voltar à nascente do rio"
   },
   Task_56008_Desc = {
-    Text = "Complete o registro especial \"Cor do Sangue\""
+    Text = "Conclua o Registro de Tarefa \"Cor do Sangue\""
   },
   Task_56008_Name = {
-    Text = "Mercy eterno"
+    Text = "Misericórdia Eterna"
   },
   Task_56009_Desc = {
-    Text = "Complete a \"Profanação\" na paisagem dos sonhos"
+    Text = "Completar \"Profanação\" no paisagem dos sonhos"
   },
   Task_56009_Name = {
-    Text = "Fanatismo distorcido"
+    Text = "Fé distorcida"
   },
   Task_56103_Desc = {
     Text = "Sobrecarregar o inimigo com 50000 camadas de veneno"
   },
   Task_56103_Name = {
-    Text = "Veneno da realidade III"
+    Text = "Veneno da Realidade III"
   },
   Task_56104_Desc = {
     Text = "Sobrecarregar o inimigo com 100000 camadas de veneno"
@@ -15881,110 +16391,110 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Veneno da Realidade IV"
   },
   Task_56106_Desc = {
-    Text = "Tenha 6 Despertadores no Nível 80"
+    Text = "Possui 6 Despertos de nível 80"
   },
   Task_56106_Name = {
     Text = "\"Poder Transcendente\" V"
   },
   Task_56107_Desc = {
-    Text = "Complete a Paisagem dos Sonhos \"Além do Horizonte: Superior\""
+    Text = "Completar \"Além do Horizonte - Parte 1\" na Paisagem dos Sonhos"
   },
   Task_56107_Name = {Text = "Queda"},
   Task_56108_Desc = {
-    Text = "Complete 200 Mergulhos Fantasmais"
+    Text = "Completar 200 vezes o mergulho fantasmal"
   },
   Task_56108_Name = {
-    Text = "Jornada do Coração dos Sonhos"
+    Text = "Aventuras no coração dos sonhos"
   },
   Task_56109_Desc = {
-    Text = "Complete 300 Mergulhos Fantasmais"
+    Text = "Completar 300 vezes o mergulho fantasmal"
   },
   Task_56109_Name = {
-    Text = "Caminhante dos Sonhos"
+    Text = "Caminhante dos sonhos"
   },
   Task_56110_Desc = {
-    Text = "Complete 500 Mergulhos Fantasmais"
+    Text = "Completar 500 vezes o mergulho fantasmal"
   },
   Task_56110_Name = {
-    Text = "Tecelão de Sonhos"
+    Text = "Mestre dos Sonhos"
   },
   Task_56111_Desc = {
-    Text = "Tenha 8 Despertadores no Nível 80"
+    Text = "Possui 8 Despertos de nível 80"
   },
   Task_56111_Name = {
     Text = "\"Poder Transcendente\" VI"
   },
   Task_56112_Desc = {
-    Text = "Possua 10 Despertadores de Nível 80"
+    Text = "Possui 10 Despertos de nível 80"
   },
   Task_56112_Name = {
     Text = "\"Poder Transcendente\" VII"
   },
   Task_56113_Desc = {
-    Text = "Alcançar o Nível de Afinidade 10 com 8 Despertados"
+    Text = "Alcançar nível 10 de afinidade com 8 ativadores"
   },
   Task_56113_Name = {
-    Text = "Estranhos nunca mais"
+    Text = "Encontros sem conhecer"
   },
   Task_56115_Desc = {
-    Text = "Sintetizar materiais 11111 vezes"
+    Text = "Síntese de materiais 11111 vezes"
   },
   Task_56115_Name = {
-    Text = "Caldeirão de corrida de Mythag"
+    Text = "O cadinho em alta velocidade entrou em Missaga"
   },
   Task_56116_Desc = {
-    Text = "Possuir 200 Pactos de nível 12"
+    Text = "Possui 200 contratos de nível 12"
   },
   Task_56116_Name = {
-    Text = "Guardião Tabu IV"
+    Text = "Guardião do tabu IV"
   },
   Task_56117_Desc = {
-    Text = "Alcançar o Nível de Afinidade 10 com 4 Corpos Despertados"
+    Text = "Alcançar nível 10 de afinidade com 4 ativadores"
   },
   Task_56117_Name = {
-    Text = "Dueto Perfeito IX"
+    Text = "Parceiro em sintonia IX"
   },
   Task_56118_Desc = {
-    Text = "Melhore Habilidades dos Despertar 400 vezes"
+    Text = "Atualizar a habilidade do Despertador 400 vezes"
   },
   Task_56118_Name = {
-    Text = "\"Domínio de Todas as Armas\" II"
+    Text = "\"Mestre de Todas as Armas\" II"
   },
   Task_56120_Desc = {
-    Text = "Tenha 30 Despertadores no Nível 80"
+    Text = "Possui 30 Despertos de nível 80"
   },
   Task_56120_Name = {
-    Text = "Declaração de Guerra Contra a Ilusão III"
+    Text = "Declaração de guerra à ilusão III"
   },
   Task_56121_Desc = {
-    Text = "Tenha 25 Despertadores no Nível 80"
+    Text = "Possui 25 Despertos de nível 80"
   },
   Task_56121_Name = {
-    Text = "Declaração de Guerra Contra a Ilusão II"
+    Text = "Declaração de guerra à ilusão II"
   },
   Task_56122_Desc = {
-    Text = "Possua 20 Despertadores de Nível 80"
+    Text = "Possui 20 Despertos de nível 80"
   },
   Task_56122_Name = {
-    Text = "Declaração de Guerra Contra a Ilusão I"
+    Text = "Declaração de guerra à ilusão I"
   },
   Task_56123_Desc = {
-    Text = "Possua 15 Despertadores de Nível 80"
+    Text = "Possui 15 Despertos de nível 80"
   },
   Task_56123_Name = {
     Text = "\"Poder Transcendente\" VIII"
   },
   Task_56126_Desc = {
-    Text = "Possua 40 Despertadores de Nível 80"
+    Text = "Possui 40 Despertos de nível 80"
   },
   Task_56126_Name = {
-    Text = "Declaração de Guerra Contra a Ilusão V"
+    Text = "Declaração de guerra à ilusão V"
   },
   Task_56127_Desc = {
-    Text = "Possua 35 Despertadores de Nível 80"
+    Text = "Possui 35 Despertos de nível 80"
   },
   Task_56127_Name = {
-    Text = "Declaração de Guerra Contra a Ilusão IV"
+    Text = "Declaração de guerra à ilusão IV"
   },
   Task_56128_Desc = {
     Text = "Consumir um total de 250000 sigilo negro"
@@ -16005,49 +16515,49 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Bem-vindo \"Luz\" VI"
   },
   Task_56131_Desc = {
-    Text = "Melhore Habilidades dos Despertar 800 vezes"
+    Text = "Atualizar a habilidade do Despertador 800 vezes"
   },
   Task_56131_Name = {
-    Text = "\"Mestre de Todas as Armas\"VI"
+    Text = "\"Mestre de Todas as Armas\" VI"
   },
   Task_56132_Desc = {
-    Text = "Melhore Habilidades dos Despertar 700 vezes"
+    Text = "Atualizar a habilidade do Despertador 700 vezes"
   },
   Task_56132_Name = {
-    Text = "\"Mestre de Todas as Armas\"V"
+    Text = "\"Mestre de Todas as Armas\" V"
   },
   Task_56133_Desc = {
-    Text = "Melhore Habilidades dos Despertar 600 vezes"
+    Text = "Atualizar a habilidade do Despertador 600 vezes"
   },
   Task_56133_Name = {
-    Text = "\"Domínio de Todas as Armas\" IV"
+    Text = "\"Mestre de Todas as Armas\" IV"
   },
   Task_56134_Desc = {
-    Text = "Melhore Habilidades dos Despertar 500 vezes"
+    Text = "Atualizar a habilidade do Despertador 500 vezes"
   },
   Task_56134_Name = {
-    Text = "\"Domínio de Todas as Armas\" III"
+    Text = "\"Mestre de Todas as Armas\" III"
   },
   Task_56135_Desc = {
     Text = "Completar 5000 transcrições de pacto"
   },
   Task_56135_Name = {
-    Text = "Preto Colorido"
+    Text = "Preto iridescente"
   },
   Task_56136_Desc = {
     Text = "Completar 2500 transcrições de pacto"
   },
   Task_56136_Name = {
-    Text = "Coração inconstante"
+    Text = "Coração volúvel"
   },
   Task_56137_Desc = {
     Text = "Completar 1000 transcrições de pacto"
   },
   Task_56137_Name = {
-    Text = "Voltar ao rascunho"
+    Text = "Volte ao rascunho original!"
   },
   Task_56138_Desc = {
-    Text = "Melhore Habilidades dos Despertar 900 vezes"
+    Text = "Atualizar a habilidade do Despertador 900 vezes"
   },
   Task_56138_Name = {
     Text = "\"Mestre de Todas as Armas\" VII"
@@ -16056,74 +16566,76 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Completar 10000 transcrições de pacto"
   },
   Task_56140_Name = {
-    Text = "Cliente demônio"
+    Text = "Demônio do Cliente"
   },
   Task_56156_Desc = {
-    Text = "Roda do Destino empilhada 800 vezes"
+    Text = "Acúmulo da roda do destino 800 vezes"
   },
   Task_56156_Name = {
-    Text = "O Futuro do Entrelaçamento Quântico II"
+    Text = "Futuro do Emaranhamento Quântico II"
   },
   Task_56157_Desc = {
-    Text = "Roda do Destino empilhada 900 vezes"
+    Text = "Acúmulo da roda do destino 900 vezes"
   },
   Task_56157_Name = {
     Text = "Futuro do Emaranhamento Quântico III"
   },
   Task_56161_Desc = {
-    Text = "A Afinidade de Horla atingiu o Nível 10"
+    Text = "A afinidade de Horla alcançou o nível 10"
   },
   Task_56162_Desc = {
-    Text = "A Afinidade de Miryam atingiu o Nível 10"
+    Text = "Miryam alcançou o nível 10 de afinidade"
   },
   Task_56177_Desc = {
-    Text = "Ganhe 80 diferentes Ruedas do Destino"
+    Text = "Obtenha 80 tipos diferentes de Destinos"
   },
   Task_56177_Name = {
-    Text = "Tecelão de destinos"
+    Text = "Tecelão do Destino"
   },
   Task_56178_Desc = {
-    Text = "Ganhe 70 diferentes Ruedas do Destino"
+    Text = "Obtenha 70 tipos diferentes de Destinos"
   },
   Task_56178_Name = {
     Text = "Controlador do efêmero"
   },
   Task_56179_Desc = {
-    Text = "Melhore Habilidades dos Despertar 300 vezes"
+    Text = "Atualizar a habilidade do Despertador 300 vezes"
   },
   Task_56179_Name = {
-    Text = "\"Domínio de todas as Armas\" I"
+    Text = "\"Mestre de Todas as Armas\" I"
   },
   Task_56180_Desc = {
-    Text = "Roda do Destino empilhada 1100 vezes"
+    Text = "Acúmulo da roda do destino 1100 vezes"
   },
   Task_56180_Name = {
-    Text = "O Futuro do Entrelaçamento Quântico V"
+    Text = "Futuro do Emaranhamento Quântico V"
   },
   Task_56181_Desc = {
-    Text = "Roda do Destino empilhada 1200 vezes"
+    Text = "Acúmulo da roda do destino 1200 vezes"
   },
   Task_56181_Name = {
     Text = "Futuro do Emaranhamento Quântico VI"
   },
   Task_56182_Desc = {
-    Text = "1000 Curtidas"
+    Text = "Curtir 1000 vezes"
   },
   Task_56182_Name = {
     Text = "Bandido Social"
   },
-  Task_56184_Desc = {Text = "250 Likes"},
+  Task_56184_Desc = {
+    Text = "Curtir 250 vezes"
+  },
   Task_56184_Name = {
-    Text = "Grande passo à frente"
+    Text = "Um grande passo para fora"
   },
   Task_56185_Desc = {
-    Text = "500 Curtidas"
+    Text = "Curtir 500 vezes"
   },
   Task_56185_Name = {
     Text = "Um grande passo em direção ao mundo"
   },
   Task_56186_Desc = {
-    Text = "Desmontar 2000 Rodas do Destino"
+    Text = "Desmontar 2000 Rodas da Vida"
   },
   Task_56186_Name = {
     Text = "Mestre do destino"
@@ -16135,81 +16647,81 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Agarre o destino pela garganta"
   },
   Task_56188_Desc = {
-    Text = "Ganhe 60 diferentes Ruedas do Destino"
+    Text = "Obtenha 60 tipos diferentes de Destinos"
   },
   Task_56188_Name = {
-    Text = "Aprendiz do Destino II"
+    Text = "Aprendiz do destino II"
   },
   Task_56189_Desc = {
-    Text = "Ganhe 50 diferentes Ruedas do Destino"
+    Text = "Obtenha 50 tipos diferentes de Destinos"
   },
   Task_56189_Name = {
-    Text = "Acolito do Destino I"
+    Text = "Aprendiz do destino I"
   },
   Task_56191_Desc = {
-    Text = "Roda do Destino empilhada 1000 vezes"
+    Text = "Acúmulo da roda do destino 1000 vezes"
   },
   Task_56191_Name = {
-    Text = "O Futuro do Entrelaçamento Quântico IV"
+    Text = "Futuro do Emaranhamento Quântico IV"
   },
   Task_56192_Desc = {
-    Text = "Desmontar 500 Rodas do Destino"
+    Text = "Desmontar 500 Rodas da Vida"
   },
   Task_56192_Name = {
-    Text = "Desafiando o destino"
+    Text = "Desafiar o destino"
   },
   Task_56349_Desc = {
-    Text = "Derrote o chefe \"Aigis\"."
+    Text = "Recuar o chefe \"aigis\""
   },
   Task_56349_Name = {Text = "Alvo"},
   Task_56350_Desc = {
-    Text = "Derrote o chefe \"Narciso\"."
+    Text = "Repele o chefe \"Dafdell\""
   },
   Task_56350_Name = {Text = "Alvo"},
   Task_56351_Desc = {
-    Text = "Derrote o chefe \"Leigh\"."
+    Text = "Recuar o chefe \"leigh\""
   },
   Task_56351_Name = {Text = "Alvo"},
   Task_56352_Desc = {
-    Text = "Derrote o chefe \"Horla.\""
+    Text = "Recuar o chefe \"a horla\""
   },
   Task_56352_Name = {Text = "Alvo"},
   Task_56353_Desc = {
-    Text = "Derrote o chefe \"24\"."
+    Text = "Repele o chefe \"24\""
   },
   Task_56353_Name = {Text = "Alvo"},
   Task_56412_Desc = {
-    Text = "Complete \"His Arrival\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Sua Chegada\""
   },
   Task_56413_Desc = {
-    Text = "Completar \"Executador\" em qualquer dificuldade"
+    Text = "Concluir \"Executor\" em qualquer dificuldade"
   },
   Task_56414_Desc = {
-    Text = "Ventre Sombrio · Limpo"
+    Text = "Útero Sombrio·Concluir"
   },
   Task_56415_Desc = {
-    Text = "Complete \"Shroud\" em qualquer dificuldade"
+    Text = "Concluir \"Mortalha\" em qualquer dificuldade"
   },
   Task_56416_Desc = {
-    Text = "Ventre Sombrio · Reino"
+    Text = "Útero Sombrio·Domínio"
   },
   Task_56417_Desc = {
-    Text = "Completar \"Dormência\" em qualquer dificuldade"
+    Text = "Concluir \"Hibernação\" em qualquer dificuldade"
   },
   Task_56420_Desc = {
-    Text = "Limpar \"Cordeiro de Massacre\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Massacre de Cordeiros\""
   },
   Task_56421_Desc = {
-    Text = "Limpar \"Abismo Espaço-Temporal\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Fenda Espaciotemporal\""
   },
   Task_56422_Desc = {
-    Text = "Complete \"Yellow Star\" em qualquer dificuldade"
+    Text = "Concluir \"Estrela Amarela\" em qualquer dificuldade"
   },
   Task_57121_Desc = {
-    Text = "Limpar \"Cordeiro de Massacre\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"massacre de cordeiro\""
   },
   Task_57122_Desc = {
-    Text = "Complete \"Executioner\" no nível de Loucura"
+    Text = "Completar o nível de loucura de\"executor\""
   },
   Task_57123_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Útero das Trevas\" duas vezes"
@@ -16218,22 +16730,22 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use o despertador do Ultra Domínio para vencer em \"Útero das Trevas\" duas vezes"
   },
   Task_57125_Desc = {
-    Text = "Complete \"His Arrival\" no nível de Loucura"
+    Text = "Completar o nível de loucura de\"sua chegada\""
   },
   Task_57126_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Útero das Trevas\" uma vez"
   },
   Task_57127_Desc = {
-    Text = "Limpe o \"Abismo do Tempo-Espaço\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"fendas espaço-temporais\""
   },
   Task_57128_Desc = {
-    Text = "Complete \"Yellow Star\" no nível de Loucura"
+    Text = "Concluir no nível de loucura \"Estrela Amarela\""
   },
   Task_57129_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer em \"Útero das Trevas\" uma vez"
   },
   Task_57130_Desc = {
-    Text = "Complete \"Hibernação\" em dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"hibernação\""
   },
   Task_57131_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer duas vezes em \"Útero das Trevas\""
@@ -16242,37 +16754,37 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio da Carne para vencer uma vez no \"Útero das Trevas\""
   },
   Task_57133_Desc = {
-    Text = "Complete all tasks in \"Dark Uterus · Clear\" and \"Dark Uterus · Realm\""
+    Text = "Conclua todas as missões de \"Útero Negro·Concluído\" e \"Útero Negro·Domínio\""
   },
   Task_57134_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer duas vezes no \"Útero das Trevas\""
   },
   Task_57135_Desc = {
-    Text = "Complete \"Capa\" em dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"tela de sepultura\""
   },
   Task_57136_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer em \"Útero das Trevas\" uma vez"
   },
   Task_57137_Desc = {
-    Text = "Ventre Sombrio · Loucura"
+    Text = "Útero Sombrio·Loucura"
   },
   Task_57369_Desc = {
-    Text = "Completar \"Transportador de Ramos\" em qualquer dificuldade"
+    Text = "Concluir \"Galho\" em qualquer dificuldade"
   },
   Task_57370_Desc = {
-    Text = "Contos ao Luar·Loucura"
+    Text = "Lenda da noite lunar·Loucura"
   },
   Task_57371_Desc = {
-    Text = "Complete \"Mystery of the Secret Room\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Mistério da Sala Fechada\""
   },
   Task_57372_Desc = {
-    Text = "Contos ao Luar·Concretização"
+    Text = "Lenda da noite lunar·Concluir"
   },
   Task_57373_Desc = {
-    Text = "Completar \"Acúmulo de Ramos\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"transportando galho\""
   },
   Task_57374_Desc = {
-    Text = "Complete \"Headless Corpse\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Corpo Sem Cabeça\""
   },
   Task_57375_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer em \"Lendas sob a lua\" duas vezes"
@@ -16284,16 +16796,16 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio da Carne para vencer em \"Lendas sob a lua\" uma vez"
   },
   Task_57378_Desc = {
-    Text = "Limpar \"Visitante Inesperado\" na dificuldade Loucura"
+    Text = "Vença a \"Visitante Indesejado\" na dificuldade de loucura"
   },
   Task_57379_Desc = {
-    Text = "Limpe o \"Cadáver Sem Cabeça\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"corpo sem cabeça\""
   },
   Task_57380_Desc = {
-    Text = "Desbloqueia após completar todas as tarefas de \"Contos ao Luar · Liberação\""
+    Text = "Completar todas as tarefas de \"Contos ao Luar·Concluir\""
   },
   Task_57381_Desc = {
-    Text = "Limpar \"Dilema da Fuga do Quarto\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"dilema do quarto\""
   },
   Task_57382_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer em \"Lendas sob a lua\" uma vez"
@@ -16308,202 +16820,202 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Lendas sob a lua\" duas vezes"
   },
   Task_57386_Desc = {
-    Text = "Complete \"Lucky Commoners\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Sorte dos Medíocres\""
   },
   Task_57387_Desc = {
-    Text = "Limpar \"Testemunho da Ausência\" na dificuldade Loucura"
+    Text = "Vença a \"Depoimento Ausente\" na dificuldade de loucura"
   },
   Task_57388_Desc = {
-    Text = "Complete \"Friend of Detectives\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Amigo Detetive\""
   },
   Task_57389_Desc = {
-    Text = "Complete \"Unexpected Visitor\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Visitante Inesperado\""
   },
   Task_57390_Desc = {
     Text = "Use um despertador do Domínio do Caos em \"Lendas sob a lua\" uma vez"
   },
   Task_57391_Desc = {
-    Text = "Contos ao Luar·Reino"
+    Text = "Lenda da noite lunar·Domínio"
   },
   Task_57392_Desc = {
-    Text = "Limpar \"Amigo do Detetive\" na dificuldade Loucura"
+    Text = "Vença \"Amigo Detetive\" na dificuldade de loucura"
   },
   Task_57393_Desc = {
-    Text = "Completar \"Álibi Ausente\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Confissão de Alibi\""
   },
   Task_57394_Desc = {
-    Text = "Limpar \"Comum Sorte\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"sortudo plebeu\""
   },
   Task_57404_Desc = {
-    Text = "Complete \"Epilogue\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Epílogo\""
   },
   Task_57405_Desc = {
-    Text = "Complete \"Reversal Trick\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Truque Reverso\""
   },
   Task_57406_Desc = {
-    Text = "Limpar \"Epílogo\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"pós-escrito\""
   },
   Task_57407_Desc = {
-    Text = "Complete \"Reversal Trick\" no nível de Loucura"
+    Text = "Completar o nível de loucura de\"virada mística\""
   },
   Task_57409_Desc = {
-    Text = "Complete Registro Especial \"Feliz Caçada!\""
+    Text = "Concluir Registro de Missão \"Boa Caça!\""
   },
   Task_57570_Desc = {
-    Text = "Complete \"Reversal Trick\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Truque Reverso\""
   },
   Task_57571_Desc = {
-    Text = "Complete \"Friend of Detectives\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Amigo Detetive\""
   },
   Task_57572_Desc = {
-    Text = "Complete \"Headless Corpse\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Corpo Sem Cabeça\""
   },
   Task_57573_Desc = {
-    Text = "Limpar \"Cordeiro de Massacre\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Massacre de Cordeiros\""
   },
   Task_57574_Desc = {
-    Text = "Completar \"Álibi Ausente\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Confissão de Alibi\""
   },
   Task_57575_Desc = {
-    Text = "Complete \"Yellow Star\" em qualquer dificuldade"
+    Text = "Concluir \"Estrela Amarela\" em qualquer dificuldade"
   },
   Task_57576_Desc = {
-    Text = "Complete \"His Arrival\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Sua Chegada\""
   },
   Task_57577_Desc = {
-    Text = "Completar \"Executador\" em qualquer dificuldade"
+    Text = "Concluir \"Executor\" em qualquer dificuldade"
   },
   Task_57578_Desc = {
-    Text = "Complete \"Epilogue\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Epílogo\""
   },
   Task_57579_Desc = {
-    Text = "Complete \"Shroud\" em qualquer dificuldade"
+    Text = "Concluir \"Mortalha\" em qualquer dificuldade"
   },
   Task_57580_Desc = {
-    Text = "Complete \"Unexpected Visitor\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Visitante Inesperado\""
   },
   Task_57581_Desc = {
-    Text = "Completar \"Dormência\" em qualquer dificuldade"
+    Text = "Concluir \"Hibernação\" em qualquer dificuldade"
   },
   Task_57582_Desc = {
-    Text = "Limpar \"Abismo Espaço-Temporal\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Fenda Espaciotemporal\""
   },
   Task_57583_Desc = {
-    Text = "Completar \"Transportador de Ramos\" em qualquer dificuldade"
+    Text = "Concluir \"Galho\" em qualquer dificuldade"
   },
   Task_57584_Desc = {
-    Text = "Complete \"Lucky Commoners\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Sorte dos Medíocres\""
   },
   Task_57585_Desc = {
-    Text = "Complete \"Mystery of the Secret Room\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Mistério da Sala Fechada\""
   },
   Task_58104_Desc = {
-    Text = "Limpe qualquer dificuldade em \"Arrependimento\""
+    Text = "Concluir qualquer dificuldade de \"Confissão\""
   },
   Task_58107_Desc = {
-    Text = "Complete \"Acusação\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Acusação\""
   },
   Task_58109_Desc = {
-    Text = "Limpar \"Paranoia\" dificuldade Loucura"
+    Text = "Vença \"Paranoia\" na dificuldade de loucura"
   },
   Task_58110_Desc = {
-    Text = "Limpar \"Concurso\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Disputa\""
   },
   Task_58111_Desc = {
-    Text = "Limpar \"Concurso\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Disputa\""
   },
   Task_58112_Desc = {
-    Text = "Limpe qualquer dificuldade em \"Arrependimento\""
+    Text = "Concluir qualquer dificuldade de \"Confissão\""
   },
   Task_58113_Desc = {
-    Text = "Limpar \"Paranoia\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Paranoia\""
   },
   Task_58114_Desc = {
-    Text = "Limpar \"Confissão\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"confissão\""
   },
   Task_58115_Desc = {
-    Text = "Complete qualquer dificuldade de \"Execução\""
+    Text = "Concluir qualquer dificuldade de \"Exigência\""
   },
   Task_58118_Desc = {
-    Text = "Complete \"Acusação\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"acusação\""
   },
   Task_58119_Desc = {
-    Text = "Complete \"Reclamação\" em dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"sequestro\""
   },
   Task_58120_Desc = {
-    Text = "Desbloqueia após completar todos os níveis de \"Caminho da Igreja\" em qualquer dificuldade"
+    Text = "Completar todos os níveis de \"Caminho da Igreja\" em qualquer dificuldade"
   },
   Task_58122_Desc = {
-    Text = "Complete \"Acusação\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Acusação\""
   },
   Task_58123_Desc = {
     Text = "Local de venda beneficente da igreja"
   },
   Task_58124_Desc = {
-    Text = "Limpar \"Paranoia\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Paranoia\""
   },
   Task_58126_Desc = {
-    Text = "Complete qualquer dificuldade de \"Execução\""
+    Text = "Concluir qualquer dificuldade de \"Exigência\""
   },
   Task_58128_Desc = {
-    Text = "Caminho da Igreja · Loucura"
+    Text = "Caminho da igreja · Loucura"
   },
   Task_58130_Desc = {
-    Text = "Caminho da Igreja · Crescimento"
+    Text = "Caminho da igreja · Crescimento"
   },
   Task_58131_Desc = {
-    Text = "Limpar \"Concurso\" dificuldade Loucura"
+    Text = "Vença a \"Conflito\" na dificuldade de loucura"
   },
   Task_58132_Desc = {
-    Text = "Compra 100 vezes na \"Venda Mágica do Grande John\""
+    Text = "\"Venda Mágica do Grande John\" compre 100 vezes"
   },
   Task_58133_Desc = {
-    Text = "Compra 200 vezes na \"Venda Mágica do Grande John\""
+    Text = "\"Venda Mágica do Grande John\" compre 200 vezes"
   },
   Task_58134_Desc = {
-    Text = "Fazer 100 compras na \"Loja da Sra. Gray\""
+    Text = "\"Loja da Sra. Grey\" compre 100 vezes"
   },
   Task_58135_Desc = {
-    Text = "Compra 200 vezes na \"Loja da Sra. Gray\""
+    Text = "\"Loja da Sra. Grey\" compre 200 vezes"
   },
   Task_58136_Desc = {
-    Text = "\"Compre 200 vezes na 'Venda do Ferreiro'\""
+    Text = "Comprar 200 vezes na \"Venda Especial de Smith\""
   },
   Task_58137_Desc = {
-    Text = "\"Compre 100 vezes na 'Venda do Ferreiro'\""
+    Text = "Comprar 100 vezes na \"Venda Especial de Smith\""
   },
   Task_58138_Desc = {
-    Text = "Complete o evento de investigação \"{s1}\""
+    Text = "Concluir o evento de investigação\"{s1}\""
   },
   Task_58500_Desc = {
-    Text = "Som Rugidor·Completo"
+    Text = "Som tonante·Concluir"
   },
   Task_58501_Desc = {
-    Text = "Complete \"Orquestração\" em dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"orquestra\""
   },
   Task_58502_Desc = {
-    Text = "Limpar \"Pré-lúdio\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Prelúdio\""
   },
   Task_58503_Desc = {
-    Text = "Limpar \"Pequena Valsa\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Minueto\""
   },
   Task_58504_Desc = {
-    Text = "Limpar \"Eco\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Eco\""
   },
   Task_58505_Desc = {
-    Text = "Complete \"Finale\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Finale\""
   },
   Task_58506_Desc = {
-    Text = "Limpar \"Largo\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Adagio\""
   },
   Task_58507_Desc = {
-    Text = "Limpe o \"Allegretto\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"allegro\""
   },
   Task_58508_Desc = {
-    Text = "Limpar \"Minueto\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"menuet\""
   },
   Task_58509_Desc = {
-    Text = "Limpar \"Eco\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Eco\""
   },
   Task_58510_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer 1 vez em \"Som Estrondoso\""
@@ -16512,34 +17024,34 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Caos para vencer 2 vezes em \"Som Estrondoso\""
   },
   Task_58512_Desc = {
-    Text = "Complete \"O Guia do Sonho Perdido\" em qualquer dificuldade"
+    Text = "Concluir \"Sonho Perdido\" em qualquer dificuldade"
   },
   Task_58513_Desc = {
-    Text = "Som Rugindo·Domínio"
+    Text = "Som tonante·Domínio"
   },
   Task_58514_Desc = {
-    Text = "Limpar \"Eco\" dificuldade Loucura"
+    Text = "Vença o \"Eco\" na dificuldade de loucura"
   },
   Task_58515_Desc = {
-    Text = "Limpar \"Pequena Valsa\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Minueto\""
   },
   Task_58516_Desc = {
-    Text = "Som Rugidor·Loucura"
+    Text = "Som tonante·Loucura"
   },
   Task_58517_Desc = {
-    Text = "Complete \"Allegretto\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Allegro\""
   },
   Task_58518_Desc = {
-    Text = "Limpar \"Pré-lúdio\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"abertura\""
   },
   Task_58519_Desc = {
-    Text = "Complete \"Orchestration\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Orquestração\""
   },
   Task_58520_Desc = {
-    Text = "Limpar \"Largo\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"largo\""
   },
   Task_58521_Desc = {
-    Text = "Limpar \"Largo\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Adagio\""
   },
   Task_58522_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Som Trovejante\" duas vezes"
@@ -16548,13 +17060,13 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Som Estrondoso\" uma vez"
   },
   Task_58524_Desc = {
-    Text = "Limpar \"Cortina de Queda\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Queda do Pano\""
   },
   Task_58525_Desc = {
-    Text = "Complete \"Finale\" no nível de Loucura"
+    Text = "Completar o nível de loucura de\"finale\""
   },
   Task_58526_Desc = {
-    Text = "Complete \"Sonho Mal Orientado\" em dificuldade Loucura"
+    Text = "Concluir no nível de loucura \"Chamada dos Perdedores\""
   },
   Task_58527_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer em \"Som Estrondoso\" duas vezes"
@@ -16563,28 +17075,28 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Ultra Domínio em \"Som Estrondoso\" uma vez"
   },
   Task_58529_Desc = {
-    Text = "Complete \"Allegretto\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Allegro\""
   },
   Task_58530_Desc = {
-    Text = "Complete todas as tarefas em \"Som Rugindo·Limpeza\""
+    Text = "Conclua todas as missões de \"Som Estrondoso·Concluído\""
   },
   Task_58531_Desc = {
-    Text = "Limpar \"Pré-lúdio\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Prelúdio\""
   },
   Task_58532_Desc = {
-    Text = "Limpar \"Cortina de Queda\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Queda do Pano\""
   },
   Task_58533_Desc = {
-    Text = "Complete \"Orchestration\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Orquestração\""
   },
   Task_58534_Desc = {
-    Text = "Complete \"O Guia do Sonho Perdido\" em qualquer dificuldade"
+    Text = "Concluir \"Sonho Perdido\" em qualquer dificuldade"
   },
   Task_58535_Desc = {
-    Text = "Complete \"Finale\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Finale\""
   },
   Task_58536_Desc = {
-    Text = "Limpar \"Cortina de Queda\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"cena final\""
   },
   Task_58537_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer em \"Som Estrondoso\" uma vez"
@@ -16593,143 +17105,151 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio da Carne para vencer em \"Som Estrondoso\" duas vezes"
   },
   Task_58989_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_58989_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_58990_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_58990_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_58991_Desc = {
-    Text = "Puxar pelo menos 5 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 5 cartas extras em 1 rodada na batalha final"
   },
-  Task_58991_Name = {Text = "Draw!"},
+  Task_58991_Name = {
+    Text = "Comprar carta!"
+  },
   Task_58992_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_58992_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_58993_Desc = {
-    Text = "Ganhe pelo menos 4 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 4 tipos diferentes de oração"
   },
   Task_58993_Name = {
     Text = "Marca Espiritual"
   },
   Task_58994_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_58994_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_58995_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_58995_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_58996_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_58996_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_58997_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_58997_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_58998_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_58998_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_58999_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_58999_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_59000_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_59000_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_59001_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59001_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59002_Desc = {
-    Text = "Tenha não mais que 3 Cartões de Sintoma ao completar"
+    Text = "No máximo 3 cartas de sintoma ao passar"
   },
   Task_59002_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_59003_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_59003_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_59004_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59004_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59005_Desc = {
-    Text = "Leve pelo menos 8 Relíquias ao completar."
+    Text = "Concluir carregando pelo menos 8 criações"
   },
   Task_59005_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_59006_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59006_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59007_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_59007_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_59008_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59008_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59009_Desc = {
-    Text = "Jogue pelo menos 6 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 6 cartas em 1 rodada na batalha final"
   },
-  Task_59009_Name = {Text = "Minha vez!"},
+  Task_59009_Name = {Text = "Minha vez"},
   Task_59010_Desc = {
-    Text = "Em uma rodada da batalha final, acumule um escudo igual a pelo menos 65% da saúde máxima."
+    Text = "Acumule pelo menos 65% da saúde máxima em escudo em 1 rodada na batalha final"
   },
-  Task_59010_Name = {Text = "Ironclad"},
+  Task_59010_Name = {
+    Text = "Corpo de Aço"
+  },
   Task_59011_Desc = {
-    Text = "Jogue pelo menos 6 Cartões em uma única vez durante a Batalha Final"
+    Text = "Jogue pelo menos 6 cartas em 1 rodada na batalha final"
   },
-  Task_59011_Name = {Text = "Minha vez!"},
+  Task_59011_Name = {Text = "Minha vez"},
   Task_59012_Desc = {
-    Text = "Em uma rodada da batalha final, acumule um escudo igual a pelo menos 65% da saúde máxima."
+    Text = "Acumule pelo menos 65% da saúde máxima em escudo em 1 rodada na batalha final"
   },
-  Task_59012_Name = {Text = "Ironclad"},
+  Task_59012_Name = {
+    Text = "Corpo de Aço"
+  },
   Task_59013_Desc = {
-    Text = "Puxar pelo menos 5 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 5 cartas extras em 1 rodada na batalha final"
   },
-  Task_59013_Name = {Text = "Draw!"},
+  Task_59013_Name = {
+    Text = "Comprar carta!"
+  },
   Task_59014_Desc = {
     Text = "Cause pelo menos 20000 de dano em um turno na batalha final"
   },
@@ -16737,736 +17257,744 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Ataque total"
   },
   Task_59015_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_59015_Name = {
     Text = "Elegante e preciso"
   },
   Task_59016_Desc = {
-    Text = "Ganhe pelo menos 4 tipos diferentes de Orações"
+    Text = "Obtenha no mínimo 4 tipos diferentes de oração"
   },
   Task_59016_Name = {
     Text = "Marca Espiritual"
   },
   Task_59017_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_59017_Name = {
     Text = "Elegante e preciso"
   },
   Task_59018_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_59018_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_59019_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_59019_Name = {
     Text = "Abraço infinito"
   },
   Task_59020_Desc = {
-    Text = "Leve pelo menos 2 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 2 criações"
   },
   Task_59020_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_59021_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_59021_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_59022_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_59022_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_59023_Desc = {
-    Text = "Puxar pelo menos 4 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 4 cartas extras em 1 rodada na batalha final"
   },
-  Task_59023_Name = {Text = "Draw!"},
+  Task_59023_Name = {
+    Text = "Comprar carta!"
+  },
   Task_59024_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59024_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59025_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59025_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59026_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59026_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59027_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59027_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59028_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59028_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59029_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59029_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59030_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59030_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59031_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59031_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59032_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_59032_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_59033_Desc = {
-    Text = "Desperte todos os Despertadores ao concluir"
+    Text = "Despertar todos os Despertos ao concluir"
   },
   Task_59033_Name = {
     Text = "Abraço infinito"
   },
   Task_59034_Desc = {
-    Text = "Leve pelo menos 2 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 2 criações"
   },
   Task_59034_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_59035_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_59035_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_59036_Desc = {
-    Text = "Leve pelo menos 1 Relíquia Amaldiçoada ao completar."
+    Text = "Levar pelo menos 1 relíquia amaldiçoada ao passar"
   },
   Task_59036_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_59037_Desc = {
-    Text = "Ganhe a Batalha Final em até 18 turnos"
+    Text = "Vença a batalha final em até 18 turnos"
   },
   Task_59037_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_59038_Desc = {
-    Text = "Ganhe a Batalha Final em até 12 turnos"
+    Text = "Vença a batalha final em até 12 turnos"
   },
   Task_59038_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_59039_Desc = {
-    Text = "Em uma rodada da batalha final, acumule um escudo igual a pelo menos 60% da saúde máxima."
+    Text = "Acumule pelo menos 60% da saúde máxima em escudo em 1 rodada na batalha final"
   },
-  Task_59039_Name = {Text = "Ironclad"},
+  Task_59039_Name = {
+    Text = "Corpo de Aço"
+  },
   Task_59040_Desc = {
-    Text = "Jogue pelo menos 5 Cartões em uma única vez durante a Batalha Final."
+    Text = "Jogue pelo menos 5 cartas em 1 rodada na batalha final"
   },
-  Task_59040_Name = {Text = "Minha vez!"},
+  Task_59040_Name = {Text = "Minha vez"},
   Task_59041_Desc = {
-    Text = "Em uma rodada da batalha final, acumule um escudo igual a pelo menos 60% da saúde máxima."
+    Text = "Acumule pelo menos 60% da saúde máxima em escudo em 1 rodada na batalha final"
   },
-  Task_59041_Name = {Text = "Ironclad"},
+  Task_59041_Name = {
+    Text = "Corpo de Aço"
+  },
   Task_59042_Desc = {
-    Text = "Tenha não mais que 3 Cartões de Sintoma ao completar"
+    Text = "No máximo 3 cartas de sintoma ao passar"
   },
   Task_59042_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_59043_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_59043_Name = {
     Text = "Elegante e preciso"
   },
   Task_59044_Desc = {
-    Text = "Ganhe a Batalha Final em até 18 turnos"
+    Text = "Vença a batalha final em até 18 turnos"
   },
   Task_59044_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_59045_Desc = {
-    Text = "Puxar pelo menos 4 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 4 cartas extras em 1 rodada na batalha final"
   },
-  Task_59045_Name = {Text = "Draw!"},
+  Task_59045_Name = {
+    Text = "Comprar carta!"
+  },
   Task_59046_Desc = {
-    Text = "Leve pelo menos 8 Relíquias ao completar."
+    Text = "Concluir carregando pelo menos 8 criações"
   },
   Task_59046_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_59047_Desc = {
-    Text = "Jogue pelo menos 5 Cartões em uma única vez durante a Batalha Final."
+    Text = "Jogue pelo menos 5 cartas em 1 rodada na batalha final"
   },
-  Task_59047_Name = {Text = "Minha vez!"},
+  Task_59047_Name = {Text = "Minha vez"},
   Task_59048_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_59048_Name = {
     Text = "Elegante e preciso"
   },
   Task_59438_Desc = {
-    Text = "A Afinidade de Ryker alcançou o Nível 10."
+    Text = "Ryker reached affinity level 10"
   },
   Task_60163_Desc = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_60163_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_60163_UnlockCondDesc = {
-    Text = "Desbloqueia após completar o Estágio 8-9"
+    Text = "Concluir fase 8-9 para desbloquear"
   },
   Task_60164_Desc = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_60164_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_60164_UnlockCondDesc = {
-    Text = "Desbloqueia após completar o Estágio 8-11"
+    Text = "Concluir fase 8-11 para desbloquear"
   },
   Task_60165_Desc = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_60165_Name = {
-    Text = "Complete o Nível"
+    Text = "Concluir fase"
   },
   Task_60165_UnlockCondDesc = {
-    Text = "Desbloqueia após completar o Estágio 8-10"
+    Text = "Concluir fase 8-10 para desbloquear"
   },
   Task_60443_Desc = {
-    Text = "Complete a investigação principal Capítulo 4 \"Em Silêncio\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 4 \"No Silêncio\""
   },
   Task_60444_Desc = {
-    Text = "Primeira vez alcançando 150 Pontos de Treinamento"
+    Text = "Valor de Treinamento Especial atinge 150 pela primeira vez"
   },
   Task_60445_Desc = {
-    Text = "Primeira vez alcançando 325 Pontos de Treinamento"
+    Text = "Valor de Treinamento Especial atinge 325 pela primeira vez"
   },
   Task_60446_Desc = {
-    Text = "Primeira vez alcançando 50 Pontos de Treinamento"
+    Text = "Valor de Treinamento Especial atinge 50 pela primeira vez"
   },
   Task_60447_Desc = {
-    Text = "Pontos de Treinamento atingem 100 pela primeira vez"
+    Text = "Valor de Treinamento Especial atinge 100 pela primeira vez"
   },
   Task_60448_Desc = {
-    Text = "Complete o capítulo principal da investigação Capítulo 4 \"Em Silêncio\" na dificuldade Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 4 \"No Silêncio\": Dificuldade"
   },
   Task_60449_Desc = {
-    Text = "Primeira vez alcançando 300 Pontos de Treinamento"
+    Text = "Valor de Treinamento Especial atinge 300 pela primeira vez"
   },
   Task_60450_Desc = {
-    Text = "Complete o capítulo principal da investigação Capítulo 2: \"Em Nome das Esculturas de Cera\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 2 \"Em nome das estátuas de cera\""
   },
   Task_60451_Desc = {
-    Text = "Complete Investigação Linha Principal Capítulo 5 \"Olho da Tempestade\" Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 5 \"Olho da tempestade\": Dificuldade"
   },
   Task_60452_Desc = {
     Text = "Valor de Treinamento Especial atinge 225 pela primeira vez"
   },
   Task_60453_Desc = {
-    Text = "Complete o Capítulo 1 da investigação principal \"Segredo do Leste\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 1 \"Segredos do Leste\""
   },
   Task_60454_Desc = {
-    Text = "Complete Investigação Missão Principal Capítulo 6 \"Estrelas Torcidas\" em Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 6 \"Estrelas Distorcidas\": Dificuldade"
   },
   Task_60455_Desc = {
-    Text = "Complete o capítulo principal da investigação Capítulo 2 \"Em Nome das Esculturas de Cera\" na dificuldade Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 2 \"Em nome das estátuas de cera\": Dificuldade"
   },
   Task_60456_Desc = {
-    Text = "Complete Investigação Linha Principal Capítulo 5 \"Olho da Tempestade\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 5 \"Olho da tempestade\""
   },
   Task_60457_Desc = {
-    Text = "Complete Investigação Linha Principal Capítulo 3 \"Cuidado com os Cães\" Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 3 \"Cuidado com cães agressivos\": Dificuldade"
   },
   Task_60458_Desc = {
-    Text = "Complete Investigação Missão Principal Capítulo 1 \"Segredo do Leste\" em Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 1 \"Segredos do Leste\": Dificuldade"
   },
   Task_60459_Desc = {
-    Text = "Complete Investigação Linha Principal Capítulo 3 \"Cuidado com os Cães\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 3 \"Cuidado com cães agressivos\""
   },
   Task_60460_Desc = {
-    Text = "Complete Investigação Missão Principal Capítulo 6 \"Estrelas Torcidas\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 6 \"Estrelas Distorcidas\""
   },
   Task_60461_Desc = {
     Text = "Valor de Treinamento Especial atinge 350 pela primeira vez"
   },
   Task_60601_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60602_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60603_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60604_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60606_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60607_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60608_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60609_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60610_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60611_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60612_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60613_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60614_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60615_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60616_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60617_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60618_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60619_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60620_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60622_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60623_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60624_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60625_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60626_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60627_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60628_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60629_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60630_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60631_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60633_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60634_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60635_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60636_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60637_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60638_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60639_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60640_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60641_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60642_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60643_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60644_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60645_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60646_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60647_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60648_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60649_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60650_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60651_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60653_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60654_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60655_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60656_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60657_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60658_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60659_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60660_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60661_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60663_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60664_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60665_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60666_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60667_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60668_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60669_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60670_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60671_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60672_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60673_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60674_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60675_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60676_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60677_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60678_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60680_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60681_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60682_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60683_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60684_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60685_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60686_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60687_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60688_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60689_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60690_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60691_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60692_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60694_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60696_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60697_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60699_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60742_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60743_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60747_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60748_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60749_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60750_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60751_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60752_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60754_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60755_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60757_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60758_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60759_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60760_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60761_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60763_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60765_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60766_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60768_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60769_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60770_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60772_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60773_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60774_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60777_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60778_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60779_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60780_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60781_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60782_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60783_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60784_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60785_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60787_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60788_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60789_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60790_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60793_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60795_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60796_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60797_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60798_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60799_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60800_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60801_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60803_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60804_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60805_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_60829_Desc = {
-    Text = "A Afinidade de Hameln atinge o Nível 10"
+    Text = "A afinidade de Hameln atinge o nível 10"
   },
   Task_61103_Desc = {
-    Text = "Ganhe Boneca do Gênesis"
+    Text = "Obtenha Doll"
   },
   Task_61103_Name = {
-    Text = "Ganhe Boneca do Gênesis"
+    Text = "Obtenha Doll"
   },
   Task_61104_Desc = {
-    Text = "Ganhe Hilota do Gênesis"
+    Text = "Obtenha hilota"
   },
   Task_61104_Name = {
-    Text = "Ganhe Hilota do Gênesis"
+    Text = "Obtenha hilota"
   },
   Task_61105_Desc = {
-    Text = "Obtenha Lily"
+    Text = "Obtenha lily"
   },
   Task_61105_Name = {
-    Text = "Obtenha Lily"
+    Text = "Obtenha lily"
   },
   Task_61106_Desc = {
-    Text = "Obtenha Horla"
+    Text = "Obter Horla"
   },
   Task_61106_Name = {
-    Text = "Obtenha Horla"
+    Text = "Obter Horla"
   },
   Task_61107_Desc = {
-    Text = "Obtenha Miryam"
+    Text = "Obter Miryam"
   },
   Task_61107_Name = {
-    Text = "Obtenha Miryam"
+    Text = "Obter Miryam"
   },
   Task_61108_Desc = {
-    Text = "Obtenha Ryker"
+    Text = "Obtenha ryker"
   },
   Task_61108_Name = {
-    Text = "Obtenha Ryker"
+    Text = "Obtenha ryker"
   },
   Task_61109_Desc = {
     Text = "Obtenha Sorel"
@@ -17481,78 +18009,78 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Obtenha Salvador"
   },
   Task_61111_Desc = {
-    Text = "Obtenha Wanda"
+    Text = "Obter Wanda"
   },
   Task_61111_Name = {
-    Text = "Obtenha Wanda"
+    Text = "Obter Wanda"
   },
-  Task_61112_Desc = {
-    Text = "Obtenha Tulu"
+  Task_61112_Desc = {Text = "Obter Tulu"},
+  Task_61112_Name = {Text = "Obter Tulu"},
+  Task_61113_Desc = {
+    Text = "Obtenha \"24\""
   },
-  Task_61112_Name = {
-    Text = "Obtenha Tulu"
+  Task_61113_Name = {
+    Text = "Obtenha \"24\""
   },
-  Task_61113_Desc = {Text = "Ganho \"24\""},
-  Task_61113_Name = {Text = "Ganho \"24\""},
   Task_61114_Desc = {
-    Text = "Obtenha Tawil"
+    Text = "Obter Tawil"
   },
   Task_61114_Name = {
-    Text = "Obtenha Tawil"
+    Text = "Obter Tawil"
   },
   Task_61115_Desc = {
-    Text = "Obtenha Táias"
+    Text = "Obtenha táias"
   },
   Task_61115_Name = {
-    Text = "Obtenha Táias"
+    Text = "Obtenha táias"
   },
   Task_61116_Desc = {
-    Text = "Obtenha Hameln"
+    Text = "Obtém Hameln"
   },
   Task_61116_Name = {
-    Text = "Obtenha Hameln"
+    Text = "Obtém Hameln"
   },
   Task_61117_Desc = {
-    Text = "Obtenha Narciso"
+    Text = "Obtenha Daffodil"
   },
   Task_61117_Name = {
-    Text = "Obtenha Narciso"
+    Text = "Obtenha Daffodil"
   },
   Task_61118_Desc = {
-    Text = "Obtenha Murphy"
+    Text = "Obter Murphy"
   },
   Task_61118_Name = {
-    Text = "Obtenha Murphy"
+    Text = "Obter Murphy"
   },
   Task_61157_Desc = {
-    Text = "Complete o Capítulo 8 da Investigação \"Sinfonia Final\" na dificuldade Difícil"
+    Text = "Concluir Capítulo Esquecido 8 \"Sinfonia final\": Dificuldade"
   },
   Task_61158_Desc = {
-    Text = "Complete o Capítulo 7 da Investigação \"Rio do Desejo\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 7 \"Rio do Desejo\""
   },
   Task_61159_Desc = {
-    Text = "Complete o Capítulo 7 da Investigação \"Rio do Desejo\" na dificuldade Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 7 \"Rio do Desejo\": Dificuldade"
   },
   Task_61160_Desc = {
-    Text = "Complete o Capítulo 8 da Investigação \"Sinfonia Final\" na dificuldade Difícil"
+    Text = "Concluir Capítulo Esquecido 8 \"Sinfonia final\": Dificuldade"
   },
   Task_61161_Desc = {
-    Text = "Complete o Capítulo 8 da Investigação \"Sinfonia Final\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 8 \"Sinfonia final\""
   },
   Task_61162_Desc = {
-    Text = "Complete o Capítulo 7 da Investigação \"Rio do Desejo\" na dificuldade Difícil"
+    Text = "Concluir Capítulo Esquecido, Capítulo 7 \"Rio do Desejo\": Dificuldade"
   },
   Task_61163_Desc = {
-    Text = "Complete o Capítulo 7 da Investigação \"Rio do Desejo\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 7 \"Rio do Desejo\""
   },
   Task_61164_Desc = {
-    Text = "Complete o Capítulo 8 da Investigação \"Sinfonia Final\""
+    Text = "Concluir Capítulo Esquecido, Capítulo 8 \"Sinfonia final\""
   },
   Task_61186_Desc = {
-    Text = "Limpar \"Um Segmento de Memória\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Uma Memória\""
   },
   Task_61187_Desc = {
-    Text = "Completar \"Cidade de Ouro\" em qualquer dificuldade"
+    Text = "Concluir \"Cidade Dourada\" em qualquer dificuldade"
   },
   Task_61188_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer 1 vez em \"Cidade do Lago\""
@@ -17561,28 +18089,28 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Conclua todas as missões de \"Cidade no Lago·Concluir\""
   },
   Task_61190_Desc = {
-    Text = "Limpe \"Revelação\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Apocalipse\""
   },
   Task_61191_Desc = {
-    Text = "Complete \"Reality\" no nível de Loucura"
+    Text = "Completar o nível de loucura de\"realidade\""
   },
   Task_61192_Desc = {
-    Text = "Completar \"Cidade de Ouro\" na dificuldade Loucura"
+    Text = "Concluir no nível de loucura \"Cidade Dourada\""
   },
   Task_61193_Desc = {
-    Text = "Limpar \"Miragem\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Miragem\""
   },
   Task_61194_Desc = {
-    Text = "Cidade no Lago: Completo"
+    Text = "Cidade no lago · Conclusão"
   },
   Task_61195_Desc = {
-    Text = "Complete \"Realidade\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Realidade\""
   },
   Task_61196_Desc = {
-    Text = "Limpar \"Pequena Canna\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Freesia\""
   },
   Task_61197_Desc = {
-    Text = "Limpar \"Miragem\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Miragem\""
   },
   Task_61198_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer em \"Cidade do Lago\" uma vez"
@@ -17591,823 +18119,823 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Cidade do Lago\" uma vez"
   },
   Task_61200_Desc = {
-    Text = "Limpar \"Miragem\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"miragem\""
   },
   Task_61201_Desc = {
-    Text = "Cidade no Lago·Reino"
+    Text = "Cidade no lago · Limite"
   },
   Task_61202_Desc = {
-    Text = "Completar \"Cidade de Ouro\" em qualquer dificuldade"
+    Text = "Concluir \"Cidade Dourada\" em qualquer dificuldade"
   },
   Task_61203_Desc = {
-    Text = "Limpe \"Revelação\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Apocalipse\""
   },
   Task_61204_Desc = {
-    Text = "Limpe \"Poço\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Poço\""
   },
   Task_61205_Desc = {
-    Text = "Limpar \"Um Segmento de Memória\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Uma Memória\""
   },
   Task_61206_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer em \"Cidade do Lago\" uma vez"
   },
   Task_61207_Desc = {
-    Text = "Limpar \"Pequena Canna\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"pequena flor azul\""
   },
   Task_61208_Desc = {
-    Text = "Limpar \"Revelação\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"apocalipse\""
   },
   Task_61209_Desc = {
-    Text = "Limpe \"Poço\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Poço\""
   },
   Task_61210_Desc = {
-    Text = "Limpar \"Pequena Canna\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Freesia\""
   },
   Task_61211_Desc = {
-    Text = "Cidade no Lago·Loucura"
+    Text = "Cidade no lago · Loucura"
   },
   Task_61212_Desc = {
-    Text = "Complete \"Realidade\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Realidade\""
   },
   Task_61213_Desc = {
-    Text = "Complete \"Um segmento de Memória\" na dificuldade Loucura"
+    Text = "Vença a \"Uma Memória\" na dificuldade de loucura"
   },
   Task_61214_Desc = {
-    Text = "Limpar \"Poço\" na dificuldade Loucura"
+    Text = "Vença o \"Poço\" na dificuldade de loucura"
   },
   Task_61215_Desc = {
-    Text = "Complete \"Festa em Chamas\" em The Wandering"
+    Text = "Concluir o errante \"Banquete em Chamas\""
   },
   Task_61375_Desc = {
-    Text = "Login Cumulativo: 12 Dias"
+    Text = "Login acumulado 12 dias"
   },
   Task_61376_Desc = {
-    Text = "Faça login por 3 dias acumulados"
+    Text = "Login acumulado 3 dias"
   },
   Task_61377_Desc = {
-    Text = "Login realizado por um total de 9 dias"
+    Text = "Login acumulado 9 dias"
   },
   Task_61378_Desc = {
-    Text = "Login Cumulativo: 11 Dias"
+    Text = "Login acumulado 11 dias"
   },
   Task_61379_Desc = {
-    Text = "Conecte-se por um total de 10 dias"
+    Text = "Login acumulado 10 dias"
   },
   Task_61380_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_61381_Desc = {
-    Text = "Conecte-se por um total de 4 dias"
+    Text = "Login acumulado 4 dias"
   },
   Task_61382_Desc = {
-    Text = "Conecte-se por um total de 15 dias"
+    Text = "Login acumulado 15 dias"
   },
   Task_61383_Desc = {
-    Text = "Login Cumulativo de 14 Dias"
+    Text = "Login acumulado 14 dias"
   },
   Task_61384_Desc = {
-    Text = "Faça login por 5 dias acumulados"
+    Text = "Login acumulado 5 dias"
   },
   Task_61385_Desc = {
-    Text = "Conecte-se por um total de 8 dias"
+    Text = "Login acumulado 8 dias"
   },
   Task_61386_Desc = {
-    Text = "Conecte-se por um total de 2 dias"
+    Text = "Login acumulado 2 dias"
   },
   Task_61387_Desc = {
-    Text = "Login Cumulativo: 13 Dias"
+    Text = "Login acumulado 13 dias"
   },
   Task_61388_Desc = {
-    Text = "Login Cumulativo por 6 dias"
+    Text = "Login acumulado 6 dias"
   },
   Task_61389_Desc = {
-    Text = "Login realizado por um total de 16 dias"
+    Text = "Login acumulado 16 dias"
   },
   Task_61390_Desc = {
-    Text = "Conecte-se por um total de 7 dias"
+    Text = "Login acumulado 7 dias"
   },
   Task_61394_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61395_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61396_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61397_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61398_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61399_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61400_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61401_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61402_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61403_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61404_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61405_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61407_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61408_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61409_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61410_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61411_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61412_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61413_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61414_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61415_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61416_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61417_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61418_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61419_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61420_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61421_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61422_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61425_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61426_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61427_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61428_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61430_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61431_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61432_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61433_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61434_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61435_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61436_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61438_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61439_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61440_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61441_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61442_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61443_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61444_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61445_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61446_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61447_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61448_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61449_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61450_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61451_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61452_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61453_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61455_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61456_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61457_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61458_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61459_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61460_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61461_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61462_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61463_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61464_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61465_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61466_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61468_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61469_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61470_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61471_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61472_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61473_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61474_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61475_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61476_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61477_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61478_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61479_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61481_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61519_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61520_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61521_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61522_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61523_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61524_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61525_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61526_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61527_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61528_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61616_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61617_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61620_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61621_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61622_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61623_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61626_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61627_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61628_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61629_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61631_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61633_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61634_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61636_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61637_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61639_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61640_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61642_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61643_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61644_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61645_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61648_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61649_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61650_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61652_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61653_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61654_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61655_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61657_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61659_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61660_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61661_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61662_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61665_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61666_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61668_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61669_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61671_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61672_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61673_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61675_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61676_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61678_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61679_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61681_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61682_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61684_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61685_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61687_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61688_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61690_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61691_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61693_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61694_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61696_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61697_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61699_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61700_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61701_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61702_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61704_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61705_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61706_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61707_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61709_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61710_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61712_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61713_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61716_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61717_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61719_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61720_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61722_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61723_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61725_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61726_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61727_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61729_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61731_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61733_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61734_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61735_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61736_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61739_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61740_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61743_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61744_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61748_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61749_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61750_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61751_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61753_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61754_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61756_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61757_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61758_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61759_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61762_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61763_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61765_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61766_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61767_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61769_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61770_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61771_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61772_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61774_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61777_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61778_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61781_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61782_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61783_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61784_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61785_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61788_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61789_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61791_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61792_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61794_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61795_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61796_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61797_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61798_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61801_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61802_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61804_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61805_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61807_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61808_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61810_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61811_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61814_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61815_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61816_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61817_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61819_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61820_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61821_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61824_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_61825_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_62002_Desc = {
-    Text = "Complete \"Mountain Sight\" no nível de Loucura"
+    Text = "Completar o nível de loucura de\"ver montanha\""
   },
   Task_62003_Desc = {
-    Text = "Completar \"Abrindo Caminho\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Brotação\""
   },
   Task_62004_Desc = {
-    Text = "Ambição da Besta·Reino"
+    Text = "Ambição da Besta·Domínio"
   },
   Task_62005_Desc = {
-    Text = "Limpar \"Noite Fria\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Noite Fria\""
   },
   Task_62006_Desc = {
-    Text = "Troca de botões de flores por 200 recompensas em \"Ambição de Devorar\""
+    Text = "No evento \"Ambição Devastadora\", trocando brotos, obtenha 200 retribuições"
   },
   Task_62007_Desc = {
-    Text = "Troca de botões de flores por 100 recompensas em \"Ambição de Devorar\""
+    Text = "No evento \"Ambição Devastadora\", trocando brotos, obtenha 100 retribuições"
   },
   Task_62008_Desc = {
-    Text = "Limpar \"Noite Fria\" dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"noite fria\""
   },
   Task_62009_Desc = {
-    Text = "Limpar \"Noite Fria\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Noite Fria\""
   },
   Task_62010_Desc = {
-    Text = "Complete \"Mountain Sight\" em qualquer dificuldade"
+    Text = "Concluir \"Montanha\" em qualquer dificuldade"
   },
   Task_62011_Desc = {
-    Text = "Complete \"Luta de Bestas\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Batalha de Feras\""
   },
   Task_62012_Desc = {
-    Text = "Complete \"Mountain Sight\" em qualquer dificuldade"
+    Text = "Concluir \"Montanha\" em qualquer dificuldade"
   },
   Task_62013_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer em \"Coragem da Fera\" uma vez"
@@ -18416,28 +18944,28 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Boca Gigante da Montanha"
   },
   Task_62015_Desc = {
-    Text = "Completar \"Desbravando\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"rompimento de solo\""
   },
   Task_62016_Desc = {
-    Text = "Ambição Bestial·Loucuras"
+    Text = "Ambição da Besta·Loucura"
   },
   Task_62017_Desc = {
-    Text = "Limpar \"Retorno\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"retorno\""
   },
   Task_62018_Desc = {
-    Text = "Ambição da Besta: Completar"
+    Text = "Ambição da Besta·Conquista"
   },
   Task_62019_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Coragem da Fera\" uma vez"
   },
   Task_62020_Desc = {
-    Text = "Você pode obter 100 recompensas trocando brotos em \"Esperança de Ressurreição\""
+    Text = "Troca de brotos em \"Esperança de Ressurreição\", obtendo 100 vezes de retorno"
   },
   Task_62021_Desc = {
-    Text = "Troca de botões de flores por 200 recompensas em \"Espírito de Vingança\""
+    Text = "No evento \"Vontade de Vingança\", trocando brotos, obtenha 200 retribuições"
   },
   Task_62022_Desc = {
-    Text = "Troca de botões de flores por 100 recompensas em \"Espírito de Vingança\""
+    Text = "No evento \"Vontade de Vingança\", trocando brotos, obtenha 100 retribuições"
   },
   Task_62023_Desc = {
     Text = "Conclua todas as missões de \"Coragem da Fera · Final\""
@@ -18446,764 +18974,764 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Caos para vencer uma vez em \"Coragem da Fera\""
   },
   Task_62025_Desc = {
-    Text = "Você pode obter 200 recompensas trocando brotos em \"Esperança de Ressurreição\"."
+    Text = "Troca de brotos em \"Esperança de Ressurreição\", obtendo 200 vezes de retorno"
   },
   Task_62026_Desc = {
-    Text = "Limpar \"Retorno\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Retorno\""
   },
   Task_62027_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer em \"Coragem da Fera\" uma vez"
   },
   Task_62028_Desc = {
-    Text = "Complete \"Luta de Bestas\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Batalha de Feras\""
   },
   Task_62029_Desc = {
-    Text = "Limpe a \"Luta da Besta\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"batalha de feras\""
   },
   Task_62030_Desc = {
-    Text = "Limpar \"Retorno\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Retorno\""
   },
   Task_62031_Desc = {
-    Text = "Completar \"Abrindo Caminho\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Brotação\""
   },
   Task_62092_Desc = {
-    Text = "Complete o registro da operação especial \"Retorno de Elworth\"."
+    Text = "Passar pelo documento especial \"O Regresso de Elworth\""
   },
   Task_62207_Desc = {
-    Text = "Hilota: Afinidade Catena atingiu o Nível 10."
+    Text = "Hilota do Catena de Sangue alcançou o nível 10 de afinidade"
   },
   Task_62209_Desc = {
-    Text = "Escapar da Montanha de Neve"
+    Text = "Fugir da montanha nevada"
   },
   Task_62209_Name = {Text = "Alvo"},
   Task_62231_Desc = {
-    Text = "Iluminar 6 ao obter Ryker"
+    Text = "Obtenha ryker ao ativar 6"
   },
   Task_62231_Name = {
-    Text = "Iluminar 6 ao obter Ryker"
+    Text = "Obtenha ryker ao ativar 6"
   },
   Task_62231_UnlockCondDesc = {
-    Text = "Event @ Despertar Ryker Iluminação Pacote 2 Evento"
+    Text = "Atividade @despertador ryker pacote de iluminação 2 Atividade"
   },
   Task_62232_Desc = {
-    Text = "Iluminar 2 ao obter Jenkin"
+    Text = "Obter Jenkin ativa a iluminação 2"
   },
   Task_62232_Name = {
-    Text = "Iluminar 2 ao obter Jenkin"
+    Text = "Obter Jenkin ativa a iluminação 2"
   },
   Task_62232_UnlockCondDesc = {
-    Text = "Evento @ Despertador Jenkin Pacote de Iluminar 1 Evento"
+    Text = "Evento @Despertador de Jenkin, Pacote de Iluminação 1"
   },
   Task_62233_Desc = {
-    Text = "Iluminar 6 ao obter Jenkin"
+    Text = "Obter Jenkin ativa a iluminação 6"
   },
   Task_62233_Name = {
-    Text = "Iluminar 6 ao obter Jenkin"
+    Text = "Obter Jenkin ativa a iluminação 6"
   },
   Task_62233_UnlockCondDesc = {
-    Text = "Evento @ Despertador Jenkin Pacote de Iluminação 2 Evento"
+    Text = "Evento @Despertador de Jenkin, Pacote de Iluminação 2"
   },
   Task_62234_Desc = {
-    Text = "Iluminar 2 ao obter Hameln"
+    Text = "Obtém 2 níveis de iluminação ao obter Hameln"
   },
   Task_62234_Name = {
-    Text = "Iluminar 2 ao obter Hameln"
+    Text = "Obtém 2 níveis de iluminação ao obter Hameln"
   },
   Task_62234_UnlockCondDesc = {
-    Text = "Evento @ Despertador Hameln Pacote de Iluminação 1 Evento"
+    Text = "Atividade @despertador hameln pacote de iluminação 1 Atividade"
   },
   Task_62235_Desc = {
-    Text = "Iluminar 2 ao obter Wanda"
+    Text = "Obtenha wanda ao ativar 2"
   },
   Task_62235_Name = {
-    Text = "Iluminar 2 ao obter Wanda"
+    Text = "Obtenha wanda ao ativar 2"
   },
   Task_62235_UnlockCondDesc = {
-    Text = "Event @ Despertar Wanda Iluminação Pacote 1 Evento"
+    Text = "Atividade @despertador wanda pacote de iluminação 1 Atividade"
   },
   Task_62236_Desc = {
-    Text = "Iluminar 6 ao obter Nínfea"
+    Text = "Ao obter Nínfea, iluminar 6"
   },
   Task_62236_Name = {
-    Text = "Iluminar 6 ao obter Nínfea"
+    Text = "Ao obter Nínfea, iluminar 6"
   },
   Task_62236_UnlockCondDesc = {
-    Text = "Event @ Despertar Nínfea Iluminação Pacote 2 Evento"
+    Text = "Atividade @despertador nínfea pacote de iluminação 2 Atividade"
   },
   Task_62237_Desc = {
-    Text = "Iluminar 2 ao obter Horla"
+    Text = "Ao obter Horla, iluminar 2"
   },
   Task_62237_Name = {
-    Text = "Iluminar 2 ao obter Horla"
+    Text = "Ao obter Horla, iluminar 2"
   },
   Task_62237_UnlockCondDesc = {
-    Text = "Evento @ Despertador Horla Pacote de Iluminar 1 Evento"
+    Text = "Atividade @despertador horla pacote de iluminação 1 Atividade"
   },
   Task_62238_Desc = {
-    Text = "Iluminar 6 ao obter Wanda"
+    Text = "Obtenha wanda ao ativar 6"
   },
   Task_62238_Name = {
-    Text = "Iluminar 6 ao obter Wanda"
+    Text = "Obtenha wanda ao ativar 6"
   },
   Task_62238_UnlockCondDesc = {
-    Text = "Event @ Despertar Wanda Iluminação Pacote 2 Evento"
+    Text = "Atividade @despertador wanda pacote de iluminação 2 Atividade"
   },
   Task_62239_Desc = {
-    Text = "Iluminar 2 ao obter Casiah"
+    Text = "Obtém 2 níveis de iluminação ao obter Casiah"
   },
   Task_62239_Name = {
-    Text = "Iluminar 2 ao obter Casiah"
+    Text = "Obtém 2 níveis de iluminação ao obter Casiah"
   },
   Task_62239_UnlockCondDesc = {
-    Text = "Evento @ Despertador Casiah Pacote de Presente Iluminar 1 Evento"
+    Text = "Evento @ pacote de despertar Casiah 1"
   },
   Task_62240_Desc = {
-    Text = "Iluminar 2 ao obter Faros"
+    Text = "Obtenha faróis ao ativar 2"
   },
   Task_62240_Name = {
-    Text = "Iluminar 2 ao obter Faros"
+    Text = "Obtenha faróis ao ativar 2"
   },
   Task_62240_UnlockCondDesc = {
-    Text = "Evento @ Despertador Faróis Pacote de Iluminação 1 Evento"
+    Text = "Atividade @despertador faróis pacote de iluminação 1 Atividade"
   },
   Task_62241_Desc = {
-    Text = "Iluminar 6 ao obter Hameln"
+    Text = "Obtém 6 níveis de iluminação ao obter Hameln"
   },
   Task_62241_Name = {
-    Text = "Iluminar 6 ao obter Hameln"
+    Text = "Obtém 6 níveis de iluminação ao obter Hameln"
   },
   Task_62241_UnlockCondDesc = {
-    Text = "Evento @ Despertador Hameln Pacote de Iluminação 2 Evento"
+    Text = "Atividade @despertador hameln pacote de iluminação 2 Atividade"
   },
   Task_62242_Desc = {
-    Text = "Iluminar 6 ao ganhar Tinta"
+    Text = "Obtenha tinta ao ativar 6"
   },
   Task_62242_Name = {
-    Text = "Iluminar 6 ao ganhar Tinta"
+    Text = "Obtenha tinta ao ativar 6"
   },
   Task_62242_UnlockCondDesc = {
-    Text = "Event @ Despertar Tinta Iluminar Pacote 2 Evento"
+    Text = "Atividade @despertador tinta pacote de iluminação 2 Atividade"
   },
   Task_62243_Desc = {
-    Text = "Iluminar 6 ao obter Golias"
+    Text = "Obtenha golias ao ativar 6"
   },
   Task_62243_Name = {
-    Text = "Iluminar 6 ao obter Golias"
+    Text = "Obtenha golias ao ativar 6"
   },
   Task_62243_UnlockCondDesc = {
-    Text = "Evento @ Despertador Golias Pacote de Iluminar 2 Evento"
+    Text = "Atividade @despertador golias pacote de iluminação 2 Atividade"
   },
   Task_62244_Desc = {
-    Text = "Iluminar 2 ao obter Tinta"
+    Text = "Obtenha tinta ao ativar 2"
   },
   Task_62244_Name = {
-    Text = "Iluminar 2 ao obter Tinta"
+    Text = "Obtenha tinta ao ativar 2"
   },
   Task_62244_UnlockCondDesc = {
-    Text = "Event @ Despertar Tinta Iluminar Pacote 1 Evento"
+    Text = "Atividade @despertador tinta pacote de iluminação 1 Atividade"
   },
   Task_62245_Desc = {
-    Text = "Iluminar 6 ao obter Leigh"
+    Text = "Obter Leigh ativa a iluminação 6"
   },
   Task_62245_Name = {
-    Text = "Iluminar 6 ao obter Leigh"
+    Text = "Obter Leigh ativa a iluminação 6"
   },
   Task_62245_UnlockCondDesc = {
-    Text = "Evento @ Despertador Leigh Pacote de Iluminar 2 Evento"
+    Text = "Evento @despertador leigh pacote de iluminação 2"
   },
   Task_62246_Desc = {
-    Text = "Iluminar 6 ao obter Tulu"
+    Text = "Ao obter Tulu, iluminar 6"
   },
   Task_62246_Name = {
-    Text = "Iluminar 6 ao obter Tulu"
+    Text = "Ao obter Tulu, iluminar 6"
   },
   Task_62246_UnlockCondDesc = {
-    Text = "Event @ Despertar Tulu Iluminar Pacote 2 Evento"
+    Text = "Atividade @despertador tulu pacote de iluminação 2 Atividade"
   },
   Task_62247_Desc = {
-    Text = "Iluminar 2 ao obter Uvhash"
+    Text = "Ao obter Uvhash, iluminar 2"
   },
   Task_62247_Name = {
-    Text = "Iluminar 2 ao obter Uvhash"
+    Text = "Ao obter Uvhash, iluminar 2"
   },
   Task_62247_UnlockCondDesc = {
-    Text = "Event @ Despertar Uvhash Iluminação Pacote 1 Evento"
+    Text = "Atividade @despertador uvhash pacote de iluminação 1 Atividade"
   },
   Task_62248_Desc = {
-    Text = "Iluminar 2 ao obter Tulu"
+    Text = "Ao obter Tulu, iluminar 2"
   },
   Task_62248_Name = {
-    Text = "Iluminar 2 ao obter Tulu"
+    Text = "Ao obter Tulu, iluminar 2"
   },
   Task_62248_UnlockCondDesc = {
-    Text = "Event @ Despertar Tulu Iluminação Pacote 1 Evento"
+    Text = "Atividade @despertador tulu pacote de iluminação 1 Atividade"
   },
   Task_62249_Desc = {
-    Text = "Iluminar 6 ao obter Lily"
+    Text = "Obtenha lily ao ativar 6"
   },
   Task_62249_Name = {
-    Text = "Iluminar 6 ao obter Lily"
+    Text = "Obtenha lily ao ativar 6"
   },
   Task_62249_UnlockCondDesc = {
-    Text = "Evento @ Despertador Lily Pacote de Iluminação 2 Evento"
+    Text = "Atividade @despertador lily pacote de iluminação 2 Atividade"
   },
   Task_62250_Desc = {
-    Text = "Iluminar 2 ao obter Desmaio"
+    Text = "Obtenha desmaio ao ativar 2"
   },
   Task_62250_Name = {
-    Text = "Iluminar 2 ao obter Desmaio"
+    Text = "Obtenha desmaio ao ativar 2"
   },
   Task_62250_UnlockCondDesc = {
-    Text = "Evento @ Despertador Desmaio Pacote de Iluminação 1 Evento"
+    Text = "Evento @Despertador de Feynt, Pacote de Iluminação 1"
   },
   Task_62251_Desc = {
-    Text = "Iluminar 6 ao obter Narciso"
+    Text = "Obter Narciso ativa a iluminação 6"
   },
   Task_62251_Name = {
-    Text = "Iluminar 6 ao obter Narciso"
+    Text = "Obter Narciso ativa a iluminação 6"
   },
   Task_62251_UnlockCondDesc = {
-    Text = "Evento @ Despertador Narciso Pacote de Iluminar 2 Evento"
+    Text = "Evento @despertador narciso pacote de iluminação 2"
   },
   Task_62252_Desc = {
-    Text = "Iluminar 6 ao obter Agrippa"
+    Text = "Obter Agrippa ativa a iluminação 6"
   },
   Task_62252_Name = {
-    Text = "Iluminar 6 ao obter Agrippa"
+    Text = "Obter Agrippa ativa a iluminação 6"
   },
   Task_62252_UnlockCondDesc = {
-    Text = "Evento @ Despertador Agrippa Pacote de Iluminar 2 Evento"
+    Text = "Evento @despertador agrippa pacote de iluminação 2"
   },
   Task_62253_Desc = {
-    Text = "Iluminar 2 ao obter Pandia"
+    Text = "Obtenha pandia ao ativar 2"
   },
   Task_62253_Name = {
-    Text = "Iluminar 2 ao obter Pandia"
+    Text = "Obtenha pandia ao ativar 2"
   },
   Task_62253_UnlockCondDesc = {
-    Text = "Event @ Despertar Pandia Iluminação Pacote 1 Evento"
+    Text = "Atividade @despertador pandia pacote de iluminação 1 Atividade"
   },
   Task_62254_Desc = {
-    Text = "Iluminar 2 ao obter Narciso"
+    Text = "Obter Narciso ativa a iluminação 2"
   },
   Task_62254_Name = {
-    Text = "Iluminar 2 ao obter Narciso"
+    Text = "Obter Narciso ativa a iluminação 2"
   },
   Task_62254_UnlockCondDesc = {
-    Text = "Evento @ Despertador Narciso Pacote de Iluminação 1 Evento"
+    Text = "Atividade@despertador narciso pacote de iluminação 1"
   },
   Task_62255_Desc = {
-    Text = "Iluminar 2 ao obter Sorel"
+    Text = "Obtenha sorel ao ativar 2"
   },
   Task_62255_Name = {
-    Text = "Iluminar 2 ao obter Sorel"
+    Text = "Obtenha sorel ao ativar 2"
   },
   Task_62255_UnlockCondDesc = {
-    Text = "Event @ Despertar Sorel Iluminar Pacote 1 Evento"
+    Text = "Atividade @despertador sorel pacote de iluminação 1 Atividade"
   },
   Task_62256_Desc = {
-    Text = "Iluminar 6 ao obter Pandia"
+    Text = "Obtenha pandia ao ativar 6"
   },
   Task_62256_Name = {
-    Text = "Iluminar 6 ao obter Pandia"
+    Text = "Obtenha pandia ao ativar 6"
   },
   Task_62256_UnlockCondDesc = {
-    Text = "Event @ Despertar Pandia Iluminação Pacote 2 Evento"
+    Text = "Atividade @despertador pandia pacote de iluminação 2 Atividade"
   },
   Task_62257_Desc = {
-    Text = "Iluminar 6 ao ganhar \"24\""
+    Text = "Obtém 6 níveis de iluminação quando atinge \"24\""
   },
   Task_62257_Name = {
-    Text = "Iluminar 6 ao ganhar \"24\""
+    Text = "Obtém 6 níveis de iluminação quando atinge \"24\""
   },
   Task_62257_UnlockCondDesc = {
-    Text = "Evento @ Despertador \"24\" Pacote de Presente Iluminar 2 Evento"
+    Text = "Evento @ pacote de despertar \"24\" de habilidade lâmpada 2"
   },
   Task_62258_Desc = {
-    Text = "Iluminar 2 ao obter Liz"
+    Text = "Obtenha liz ao ativar 2"
   },
   Task_62258_Name = {
-    Text = "Iluminar 2 ao obter Liz"
+    Text = "Obtenha liz ao ativar 2"
   },
   Task_62258_UnlockCondDesc = {
-    Text = "Event @ Despertar Liz Iluminar Pacote 1 Evento"
+    Text = "Atividade @despertador liz pacote de iluminação 1 Atividade"
   },
   Task_62259_Desc = {
-    Text = "Ilumine 2 ao ganhar \"24\""
+    Text = "Obtém 2 níveis de iluminação quando atinge \"24\""
   },
   Task_62259_Name = {
-    Text = "Ilumine 2 ao ganhar \"24\""
+    Text = "Obtém 2 níveis de iluminação quando atinge \"24\""
   },
   Task_62259_UnlockCondDesc = {
-    Text = "Evento @ Despertador \"24\" Pacote de Presente Iluminar 1 Evento"
+    Text = "Evento @ pacote de despertar \"24\" de habilidade lâmpada 1"
   },
   Task_62260_Desc = {
-    Text = "Iluminar 6 ao obter Liz"
+    Text = "Obtenha liz ao ativar 6"
   },
   Task_62260_Name = {
-    Text = "Iluminar 6 ao obter Liz"
+    Text = "Obtenha liz ao ativar 6"
   },
   Task_62260_UnlockCondDesc = {
-    Text = "Event @ Despertar Liz Iluminar Pacote 2 Evento"
+    Text = "Atividade @despertador liz pacote de iluminação 2 Atividade"
   },
   Task_62261_Desc = {
-    Text = "Iluminar 2 ao obter Hilota"
+    Text = "Ao obter Hilota, iluminar 2"
   },
   Task_62261_Name = {
-    Text = "Iluminar 2 ao obter Hilota"
+    Text = "Ao obter Hilota, iluminar 2"
   },
   Task_62261_UnlockCondDesc = {
-    Text = "Evento @ Despertador Hilota Pacote de Iluminação 1 Evento"
+    Text = "Atividade @despertador hilota pacote de iluminação 1 Atividade"
   },
   Task_62262_Desc = {
-    Text = "Iluminar 2 ao obter Salvador"
+    Text = "Obtenha salvador ao ativar 2"
   },
   Task_62262_Name = {
-    Text = "Iluminar 2 ao obter Salvador"
+    Text = "Obtenha salvador ao ativar 2"
   },
   Task_62262_UnlockCondDesc = {
-    Text = "Event @ Despertar Salvador Iluminar Pacote 1 Evento"
+    Text = "Evento @Despertador de Salvador, Pacote de Iluminação 1"
   },
   Task_62263_Desc = {
-    Text = "Iluminar 6 ao obter Hilota"
+    Text = "Ao obter Hilota, iluminar 6"
   },
   Task_62263_Name = {
-    Text = "Iluminar 6 ao obter Hilota"
+    Text = "Ao obter Hilota, iluminar 6"
   },
   Task_62263_UnlockCondDesc = {
-    Text = "Evento @ Despertador Hilota Pacote de Iluminação 2 Evento"
+    Text = "Atividade @despertador hilota pacote de iluminação 2 Atividade"
   },
   Task_62264_Desc = {
-    Text = "Iluminar 6 ao obter Salvador"
+    Text = "Obter Salvador ativa a iluminação 6"
   },
   Task_62264_Name = {
-    Text = "Iluminar 6 ao obter Salvador"
+    Text = "Obter Salvador ativa a iluminação 6"
   },
   Task_62264_UnlockCondDesc = {
-    Text = "Event @ Despertar Salvador Iluminar Pacote 2 Evento"
+    Text = "Evento @Despertador de Salvador, Pacote de Iluminação 2"
   },
   Task_62265_Desc = {
-    Text = "Iluminar 2 ao obter Nínfea"
+    Text = "Ao obter Nínfea, iluminar 2"
   },
   Task_62265_Name = {
-    Text = "Iluminar 2 ao obter Nínfea"
+    Text = "Ao obter Nínfea, iluminar 2"
   },
   Task_62265_UnlockCondDesc = {
-    Text = "Event @ Despertar Nínfea Iluminação Pacote 1 Evento"
+    Text = "Atividade @despertador nínfea pacote de iluminação 1 Atividade"
   },
   Task_62266_Desc = {
-    Text = "Iluminar 2 ao obter Murphy"
+    Text = "Ao obter Murphy, iluminar 2"
   },
   Task_62266_Name = {
-    Text = "Iluminar 2 ao obter Murphy"
+    Text = "Ao obter Murphy, iluminar 2"
   },
   Task_62266_UnlockCondDesc = {
-    Text = "Event @ Despertar Murphy Iluminar Pacote 1 Evento"
+    Text = "Atividade @despertador murphy pacote de iluminação 1 Atividade"
   },
   Task_62267_Desc = {
-    Text = "Iluminar 2 ao obter Ryker"
+    Text = "Obtenha ryker ao ativar 2"
   },
   Task_62267_Name = {
-    Text = "Iluminar 2 ao obter Ryker"
+    Text = "Obtenha ryker ao ativar 2"
   },
   Task_62267_UnlockCondDesc = {
-    Text = "Event @ Despertar Ryker Iluminação Pacote 1 Evento"
+    Text = "Atividade @despertador ryker pacote de iluminação 1 Atividade"
   },
   Task_62268_Desc = {
-    Text = "Iluminar 6 ao obter Tawil"
+    Text = "Ao obter Tawil, iluminar 6"
   },
   Task_62268_Name = {
-    Text = "Iluminar 6 ao obter Tawil"
+    Text = "Ao obter Tawil, iluminar 6"
   },
   Task_62268_UnlockCondDesc = {
-    Text = "Event @ Despertar Tawil Iluminar Pacote 2 Evento"
+    Text = "Atividade @despertador tawil pacote de iluminação 2 Atividade"
   },
   Task_62269_Desc = {
-    Text = "Iluminar 6 ao obter Faróis"
+    Text = "Obtenha faróis ao ativar 6"
   },
   Task_62269_Name = {
-    Text = "Iluminar 6 ao obter Faróis"
+    Text = "Obtenha faróis ao ativar 6"
   },
   Task_62269_UnlockCondDesc = {
-    Text = "Evento @ Despertador Faróis Pacote de Iluminação 2 Evento"
+    Text = "Atividade @despertador faróis pacote de iluminação 2 Atividade"
   },
   Task_62270_Desc = {
-    Text = "Iluminar 2 ao obter Tawil"
+    Text = "Ao obter Tawil, iluminar 2"
   },
   Task_62270_Name = {
-    Text = "Iluminar 2 ao obter Tawil"
+    Text = "Ao obter Tawil, iluminar 2"
   },
   Task_62270_UnlockCondDesc = {
-    Text = "Event @ Despertar Tawil Iluminação Pacote 1 Evento"
+    Text = "Atividade @despertador tawil pacote de iluminação 1 Atividade"
   },
   Task_62271_Desc = {
-    Text = "Iluminar 6 ao obter Desmaio"
+    Text = "Obtenha desmaio ao ativar 6"
   },
   Task_62271_Name = {
-    Text = "Iluminar 6 ao obter Desmaio"
+    Text = "Obtenha desmaio ao ativar 6"
   },
   Task_62271_UnlockCondDesc = {
-    Text = "Evento @ Despertador Desmaio Pacote de Iluminação 2 Evento"
+    Text = "Evento @Despertador de Feynt, Pacote de Iluminação 2"
   },
   Task_62272_Desc = {
-    Text = "Iluminar 6 ao obter Sorel"
+    Text = "Obtenha sorel ao ativar 6"
   },
   Task_62272_Name = {
-    Text = "Iluminar 6 ao obter Sorel"
+    Text = "Obtenha sorel ao ativar 6"
   },
   Task_62272_UnlockCondDesc = {
-    Text = "Event @ Despertar Sorel Iluminar Pacote 2 Evento"
+    Text = "Atividade @despertador sorel pacote de iluminação 2 Atividade"
   },
   Task_62273_Desc = {
-    Text = "Iluminar 2 ao obter Sanga"
+    Text = "Obtenha sanga ao ativar 2"
   },
   Task_62273_Name = {
-    Text = "Iluminar 2 ao obter Sanga"
+    Text = "Obtenha sanga ao ativar 2"
   },
   Task_62273_UnlockCondDesc = {
-    Text = "Event @ Despertar Sanga Iluminação Pacote 1 Evento"
+    Text = "Atividade @despertador sanga pacote de iluminação 1 Atividade"
   },
   Task_62274_Desc = {
-    Text = "Iluminar 2 ao adquirir Golias"
+    Text = "Obtenha golias ao ativar 2"
   },
   Task_62274_Name = {
-    Text = "Iluminar 2 ao adquirir Golias"
+    Text = "Obtenha golias ao ativar 2"
   },
   Task_62274_UnlockCondDesc = {
-    Text = "Evento @ Despertador Golias Pacote de Iluminar 1 Evento"
+    Text = "Atividade @despertador golias pacote de iluminação 1 Atividade"
   },
   Task_62275_Desc = {
-    Text = "Iluminar 2 ao obter Miryam"
+    Text = "Ao obter Miryam, iluminar 2"
   },
   Task_62275_Name = {
-    Text = "Iluminar 2 ao obter Miryam"
+    Text = "Ao obter Miryam, iluminar 2"
   },
   Task_62275_UnlockCondDesc = {
-    Text = "Event @ Despertar Miryam Iluminar Pacote 1 Evento"
+    Text = "Atividade @despertador miryam pacote de iluminação 1 Atividade"
   },
   Task_62276_Desc = {
-    Text = "Iluminar 6 ao obter Búzio"
+    Text = "Obtenha búzio ao ativar 6"
   },
   Task_62276_Name = {
-    Text = "Iluminar 6 ao obter Búzio"
+    Text = "Obtenha búzio ao ativar 6"
   },
   Task_62276_UnlockCondDesc = {
-    Text = "Event @ Despertar Búzio Iluminar Pacote 2 Evento"
+    Text = "Atividade @despertador búzio pacote de iluminação 2 Atividade"
   },
   Task_62277_Desc = {
-    Text = "Iluminar 2 ao obter Caecus"
+    Text = "Obtém 2 níveis de iluminação ao obter Caecus"
   },
   Task_62277_Name = {
-    Text = "Iluminar 2 ao obter Caecus"
+    Text = "Obtém 2 níveis de iluminação ao obter Caecus"
   },
   Task_62277_UnlockCondDesc = {
-    Text = "Evento @ Despertador Caecus Pacote de Presente Iluminar 1 Evento"
+    Text = "Evento @ pacote de despertar Caecus 1"
   },
   Task_62278_Desc = {
-    Text = "Iluminar 6 ao obter Miryam"
+    Text = "Obtenha miryam ao ativar 6"
   },
   Task_62278_Name = {
-    Text = "Iluminar 6 ao obter Miryam"
+    Text = "Obtenha miryam ao ativar 6"
   },
   Task_62278_UnlockCondDesc = {
-    Text = "Event @ Despertar Miryam Iluminar Pacote 2 Evento"
+    Text = "Atividade @despertador miryam pacote de iluminação 2 Atividade"
   },
   Task_62279_Desc = {
-    Text = "Iluminar 2 ao obter Búzio"
+    Text = "Obtenha búzio ao ativar 2"
   },
   Task_62279_Name = {
-    Text = "Iluminar 2 ao obter Búzio"
+    Text = "Obtenha búzio ao ativar 2"
   },
   Task_62279_UnlockCondDesc = {
-    Text = "Event @ Despertar Búzio Iluminar Pacote 1 Evento"
+    Text = "Atividade @despertador búzio pacote de iluminação 1 Atividade"
   },
   Task_62280_Desc = {
-    Text = "Iluminar 6 ao obter Caecus"
+    Text = "Obtém 6 níveis de iluminação ao obter Caecus"
   },
   Task_62280_Name = {
-    Text = "Iluminar 6 ao obter Caecus"
+    Text = "Obtém 6 níveis de iluminação ao obter Caecus"
   },
   Task_62280_UnlockCondDesc = {
-    Text = "Evento @ Despertador Caecus Pacote de Presente Iluminar 2 Evento"
+    Text = "Evento @ pacote de despertar Caecus 2"
   },
   Task_62281_Desc = {
-    Text = "Iluminar 2 ao obter Náutilo"
+    Text = "Obter Náutilo ativa a iluminação 2"
   },
   Task_62281_Name = {
-    Text = "Iluminar 2 ao obter Náutilo"
+    Text = "Obter Náutilo ativa a iluminação 2"
   },
   Task_62281_UnlockCondDesc = {
-    Text = "Event @ Despertar Náutilo Iluminação Pacote 1 Evento"
+    Text = "Atividade@despertador náutilo pacote de iluminação 1"
   },
   Task_62282_Desc = {
-    Text = "Iluminar 2 ao obter Leigh"
+    Text = "Obter Leigh ativa a iluminação 2"
   },
   Task_62282_Name = {
-    Text = "Iluminar 2 ao obter Leigh"
+    Text = "Obter Leigh ativa a iluminação 2"
   },
   Task_62282_UnlockCondDesc = {
-    Text = "Evento @ Despertador Leigh Pacote de Iluminar 1 Evento"
+    Text = "Evento @despertador leigh pacote de iluminação 1"
   },
   Task_62283_Desc = {
-    Text = "Iluminar 2 ao obter Celeste"
+    Text = "Ao obter Celeste, iluminar 2"
   },
   Task_62283_Name = {
-    Text = "Iluminar 2 ao obter Celeste"
+    Text = "Ao obter Celeste, iluminar 2"
   },
   Task_62283_UnlockCondDesc = {
-    Text = "Evento @ Despertador Celeste Pacote de Iluminar 1 Evento"
+    Text = "Atividade @despertador celeste pacote de iluminação 1 Atividade"
   },
   Task_62284_Desc = {
-    Text = "Iluminar 2 ao obter Karen"
+    Text = "Obtenha karen ao ativar 2"
   },
   Task_62284_Name = {
-    Text = "Iluminar 2 ao obter Karen"
+    Text = "Obtenha karen ao ativar 2"
   },
   Task_62284_UnlockCondDesc = {
-    Text = "Evento @ Despertador Karen Pacote de Iluminar 1 Evento"
+    Text = "Atividade @despertador karen pacote de iluminação 1 Atividade"
   },
   Task_62285_Desc = {
-    Text = "Iluminar 6 ao obter Sanga"
+    Text = "Obtenha sanga ao ativar 6"
   },
   Task_62285_Name = {
-    Text = "Iluminar 6 ao obter Sanga"
+    Text = "Obtenha sanga ao ativar 6"
   },
   Task_62285_UnlockCondDesc = {
-    Text = "Event @ Despertar Sanga Iluminação Pacote 2 Evento"
+    Text = "Atividade @despertador sanga pacote de iluminação 2 Atividade"
   },
   Task_62286_Desc = {
-    Text = "Iluminar 6 ao obter Celeste"
+    Text = "Ao obter Celeste, iluminar 6"
   },
   Task_62286_Name = {
-    Text = "Iluminar 6 ao obter Celeste"
+    Text = "Ao obter Celeste, iluminar 6"
   },
   Task_62286_UnlockCondDesc = {
-    Text = "Evento @ Despertador Celeste Pacote de Iluminar 2 Evento"
+    Text = "Atividade @despertador celeste pacote de iluminação 2 Atividade"
   },
   Task_62287_Desc = {
-    Text = "Iluminar 6 ao obter Karen"
+    Text = "Obtenha karen ao ativar 6"
   },
   Task_62287_Name = {
-    Text = "Iluminar 6 ao obter Karen"
+    Text = "Obtenha karen ao ativar 6"
   },
   Task_62287_UnlockCondDesc = {
-    Text = "Evento @ Despertador Karen Pacote de Iluminação 2 Evento"
+    Text = "Atividade @despertador karen pacote de iluminação 2 Atividade"
   },
   Task_62288_Desc = {
-    Text = "Iluminar 6 ao obter Náutilo"
+    Text = "Obter Náutilo ativa a iluminação 6"
   },
   Task_62288_Name = {
-    Text = "Iluminar 6 ao obter Náutilo"
+    Text = "Obter Náutilo ativa a iluminação 6"
   },
   Task_62288_UnlockCondDesc = {
-    Text = "Event @ Despertar Náutilo Iluminação Pacote 2 Evento"
+    Text = "Atividade@despertador náutilo pacote de iluminação 2"
   },
   Task_62289_Desc = {
-    Text = "Iluminar 6 ao obter Murphy"
+    Text = "Ao obter Murphy, iluminar 6"
   },
   Task_62289_Name = {
-    Text = "Iluminar 6 ao obter Murphy"
+    Text = "Ao obter Murphy, iluminar 6"
   },
   Task_62289_UnlockCondDesc = {
-    Text = "Event @ Despertar Murphy Iluminação Pacote 2 Evento"
+    Text = "Atividade @despertador murphy pacote de iluminação 2 Atividade"
   },
   Task_62290_Desc = {
-    Text = "Iluminar 6 ao obter Horla"
+    Text = "Ao obter Horla, iluminar 6"
   },
   Task_62290_Name = {
-    Text = "Iluminar 6 ao obter Horla"
+    Text = "Ao obter Horla, iluminar 6"
   },
   Task_62290_UnlockCondDesc = {
-    Text = "Evento @ Despertador Horla Pacote de Iluminar 2 Evento"
+    Text = "Atividade @despertador horla pacote de iluminação 2 Atividade"
   },
   Task_62291_Desc = {
-    Text = "Iluminar 2 ao obter Táias"
+    Text = "Obtenha táias ao ativar 2"
   },
   Task_62291_Name = {
-    Text = "Iluminar 2 ao obter Táias"
+    Text = "Obtenha táias ao ativar 2"
   },
   Task_62291_UnlockCondDesc = {
-    Text = "Event @ Despertar Táias Iluminação Pacote 1 Evento"
+    Text = "Atividade @despertador táias pacote de iluminação 1 Atividade"
   },
   Task_62292_Desc = {
-    Text = "Iluminar 6 ao obter Alva"
+    Text = "Obtenha alva ao ativar 6"
   },
   Task_62292_Name = {
-    Text = "Iluminar 6 ao obter Alva"
+    Text = "Obtenha alva ao ativar 6"
   },
   Task_62292_UnlockCondDesc = {
-    Text = "Evento @ Despertador Alva Pacote de Iluminação 2 Evento"
+    Text = "Atividade @despertador alva pacote de iluminação 2 Atividade"
   },
   Task_62293_Desc = {
-    Text = "Iluminar 2 ao obter Agrippa"
+    Text = "Obter Agrippa ativa a iluminação 2"
   },
   Task_62293_Name = {
-    Text = "Iluminar 2 ao obter Agrippa"
+    Text = "Obter Agrippa ativa a iluminação 2"
   },
   Task_62293_UnlockCondDesc = {
-    Text = "Evento @ Despertador Agrippa Pacote de Iluminar 1 Evento"
+    Text = "Evento @despertador agrippa pacote de iluminação 1"
   },
   Task_62294_Desc = {
-    Text = "Iluminar 2 ao obter Lily"
+    Text = "Obtenha lily ao ativar 2"
   },
   Task_62294_Name = {
-    Text = "Iluminar 2 ao obter Lily"
+    Text = "Obtenha lily ao ativar 2"
   },
   Task_62294_UnlockCondDesc = {
-    Text = "Evento @ Despertador Lily Pacote de Iluminar 1 Evento"
+    Text = "Atividade @despertador lily pacote de iluminação 1 Atividade"
   },
   Task_62295_Desc = {
-    Text = "Iluminar 6 ao obter Táias"
+    Text = "Obtenha táias ao ativar 6"
   },
   Task_62295_Name = {
-    Text = "Iluminar 6 ao obter Táias"
+    Text = "Obtenha táias ao ativar 6"
   },
   Task_62295_UnlockCondDesc = {
-    Text = "Event @ Despertar Táias Iluminação Pacote 2 Evento"
+    Text = "Atividade @despertador táias pacote de iluminação 2 Atividade"
   },
   Task_62296_Desc = {
-    Text = "Iluminar 2 ao obter Alva"
+    Text = "Obtenha alva ao ativar 2"
   },
   Task_62296_Name = {
-    Text = "Iluminar 2 ao obter Alva"
+    Text = "Obtenha alva ao ativar 2"
   },
   Task_62296_UnlockCondDesc = {
-    Text = "Evento @ Despertador Alva Pacote de Iluminação 1 Evento"
+    Text = "Atividade @despertador alva pacote de iluminação 1 Atividade"
   },
   Task_62297_Desc = {
-    Text = "Iluminar 6 ao obter Uvhash"
+    Text = "Ao obter Uvhash, iluminar 6"
   },
   Task_62297_Name = {
-    Text = "Iluminar 6 ao obter Uvhash"
+    Text = "Ao obter Uvhash, iluminar 6"
   },
   Task_62297_UnlockCondDesc = {
-    Text = "Event @ Despertar Uvhash Iluminação Pacote 2 Evento"
+    Text = "Atividade @despertador uvhash pacote de iluminação 2 Atividade"
   },
   Task_62298_Desc = {
-    Text = "Ao ganhar Genesis-Hilota, Ilumine 2"
+    Text = "Obtenha hilota ao ativar 2"
   },
   Task_62298_Name = {
-    Text = "Ao ganhar Genesis-Hilota, Ilumine 2"
+    Text = "Obtenha hilota ao ativar 2"
   },
   Task_62298_UnlockCondDesc = {
-    Text = "Evento @ Despertador Gênesis Hilota Pacote de Iluminar 1 Evento"
+    Text = "Atividade @despertador gênesis hilota pacote de iluminação 1 Atividade"
   },
   Task_62299_Desc = {
-    Text = "Ao ganhar Genesis-Hilota, Ilumine 6"
+    Text = "Obtenha hilota ao ativar 6"
   },
   Task_62299_Name = {
-    Text = "Ao ganhar Genesis-Hilota, Ilumine 6"
+    Text = "Obtenha hilota ao ativar 6"
   },
   Task_62299_UnlockCondDesc = {
-    Text = "Evento @ Despertador Gênesis Hilota Pacote de Iluminar 2 Evento"
+    Text = "Atividade @despertador gênesis hilota pacote de iluminação 2 Atividade"
   },
   Task_62300_Desc = {
-    Text = "Iluminar 6 ao obter Casiah"
+    Text = "Obtém 6 níveis de iluminação ao obter Casiah"
   },
   Task_62300_Name = {
-    Text = "Iluminar 6 ao obter Casiah"
+    Text = "Obtém 6 níveis de iluminação ao obter Casiah"
   },
   Task_62300_UnlockCondDesc = {
-    Text = "Evento @ Despertador Casiah Pacote de Iluminação 2 Evento"
+    Text = "Evento @ pacote de despertar Casiah 2"
   },
   Task_62320_Desc = {
-    Text = "Complete o registro especial \"Retorno de Elworth\" no nível de dificuldade Difícil"
+    Text = "Complete a dificuldade difícil do registro da tarefa \"O retornado de Elworth\""
   },
   Task_62320_Name = {
-    Text = "Vida, Rompendo A Montanha·Difícil"
+    Text = "Vida, rompendo a montanha · Difícil"
   },
   Task_62321_Desc = {
-    Text = "Complete o Evento de Investigação \"Sinfonia Final\" na dificuldade Difícil"
+    Text = "Complete a dificuldade difícil do evento de investigação \"Sinfonia final\""
   },
   Task_62321_Name = {
-    Text = "Batalha em Nome da Lembrança - Difícil"
+    Text = "Batalha, em nome da Memória · Difícil"
   },
   Task_62322_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_62322_Desc2 = {
-    Text = "Complete o Evento de Investigação \"Sinfonia Final\""
+    Text = "Complete o evento de investigação \"Sinfonia final\""
   },
   Task_62322_Name2 = {
-    Text = "Batalha pela lembrança"
+    Text = "Batalha, em nome da Memória"
   },
   Task_62323_Desc = {
     Text = "Ressoe 3 vezes no evento de investigação \"@1@2\""
   },
   Task_62323_Desc2 = {
-    Text = "Resonam 3 vezes no evento de investigação \"Sinfonia Final\""
+    Text = "Ressoe 3 vezes no evento de investigação \"Sinfonia Final\""
   },
   Task_62323_Name2 = {
-    Text = "Eco de resiliência"
+    Text = "Eco resiliente"
   },
   Task_62324_Desc = {
-    Text = "Complete o registro especial \"Feliz Caça!\""
+    Text = "Conclua o Registro de Tarefa \"Boa Caça!\""
   },
   Task_62324_Name = {
-    Text = "A cruel brincadeira do destino"
+    Text = "Ironia do destino"
   },
   Task_62325_Desc = {
     Text = "Ressoe 9 vezes no evento de investigação \"@1@2\""
   },
   Task_62325_Desc2 = {
-    Text = "Resonam 9 vezes no evento de investigação \"Sinfonia Final\""
+    Text = "Ressoe 9 vezes no evento de investigação \"Sinfonia Final\""
   },
   Task_62325_Name2 = {
-    Text = "Ressonância de Tenacidade III"
+    Text = "Eco resiliente III"
   },
   Task_62326_Desc = {
-    Text = "Encontre 10 Pontos de Extração no Capítulo 8 da Missão Principal \"@1@2\""
+    Text = "Encontre 10 pontos de precipitação no Capítulo 8 da história principal \"@1@2\""
   },
   Task_62326_Desc2 = {
-    Text = "Encontre 10 pontos de extração na história principal Capítulo 8 \"Sinfonia Final\""
+    Text = "Encontre 10 pontos de análise do Capítulo 8 da linha principal \"Sinfonia Final\""
   },
   Task_62326_Name2 = {
-    Text = "Sombras Sussurrantes VIII"
+    Text = "Sussurros ocultos VIII"
   },
   Task_62327_Desc = {
-    Text = "Complete o registro especial \"Retornador de Elworth\""
+    Text = "Complete o registro da tarefa \"O retornado de Elworth\""
   },
   Task_62327_Name = {
-    Text = "A vida rompe a montanha"
+    Text = "Vida, rompendo a montanha"
   },
   Task_62328_Desc = {
-    Text = "Complete o registro especial \"Feliz Caçada!\" no nível de dificuldade Difícil"
+    Text = "Conclua o Registro de Tarefa \"Boa Caça!\" em dificuldade difícil"
   },
   Task_62328_Name = {
-    Text = "Zombaria do Destino·Difícil"
+    Text = "Ironia do destino: Difícil"
   },
   Task_62329_Desc = {
-    Text = "Complete o registro especial \"Habitat da Rosa\""
+    Text = "Conclua o Registro de Tarefa \"Morada da Rosa\""
   },
   Task_62329_Name = {
-    Text = "Perfume de flores e poesia"
+    Text = "Perfume da flor e poesia"
   },
   Task_62330_Desc = {
     Text = "Ressoe 6 vezes no evento de investigação \"@1@2\""
   },
   Task_62330_Desc2 = {
-    Text = "Resonam 6 vezes no evento de investigação \"Sinfonia Final\""
+    Text = "Ressoe 6 vezes no evento de investigação \"Sinfonia Final\""
   },
   Task_62330_Name2 = {
-    Text = "Ressonância da Tenacidade II"
+    Text = "Eco resiliente II"
   },
   Task_62331_Desc = {
-    Text = "Ressonar 13 vezes no evento de investigação \"@1@2\""
+    Text = "Ressoe 13 vezes no evento de investigação \"@1@2\""
   },
   Task_62331_Desc2 = {
-    Text = "Ressonar 13 vezes no evento de investigação \"Sinfonia Final\""
+    Text = "Ressoe 13 vezes no evento de investigação \"Sinfonia Final\""
   },
   Task_62331_Name2 = {
-    Text = "Ressonância de Tenacidade IV"
+    Text = "Eco resiliente IV"
   },
   Task_62332_Desc = {
-    Text = "Complete o registro especial \"Habitat da Rosa\" no nível de dificuldade Difícil"
+    Text = "Conclua o Registro de Tarefa \"Morada da Rosa\" em dificuldade difícil"
   },
   Task_62332_Name = {
-    Text = "Fragrância de Flores e Poesia·Difícil"
+    Text = "Perfume da flor e poesia · Difícil"
   },
   Task_62346_Desc = {
-    Text = "Derrote \"A Teoria do Oblívio Completo\" sem depender da assistência de Ramona."
+    Text = "Derrote \"A Lei do Esquecimento Completo\" sem a ajuda de Ramona"
   },
   Task_62346_Name = {
     Text = "Majestade Solitária"
@@ -19212,224 +19740,224 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Com a assistência de Ramona, derrote \"O Início Esquecido\""
   },
   Task_62371_Name = {
-    Text = "Segure minha mão, guardião"
+    Text = "Segure minha mão, Guardião do Segredo"
   },
   Task_65510_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_65511_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_65512_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_65513_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_65514_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_65515_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_65516_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_65517_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_65518_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_65519_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_65722_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer em \"Codificação de Memória\" uma vez"
   },
   Task_65723_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Espelho\""
+    Text = "Concluir \"Espelho\" em qualquer dificuldade"
   },
   Task_65724_Desc = {
     Text = "Use um despertador do Ultra Domínio em \"Codificação de Memória\" uma vez"
   },
   Task_65725_Desc = {
-    Text = "Codificação da Memória·Completar"
+    Text = "Codificação de Memória·Conclusão"
   },
   Task_65726_Desc = {
-    Text = "Código de Memória: Reino"
+    Text = "Codificação de Memória·Domínio"
   },
   Task_65727_Desc = {
-    Text = "Limpe a \"Amígdala\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"amígdala\""
   },
   Task_65728_Desc = {
-    Text = "Complete \"Curve of Oblivion\" no nível de Loucura"
+    Text = "Concluir no nível de loucura \"Curva do Esquecimento\""
   },
   Task_65729_Desc = {
     Text = "Use um despertador do Domínio do Caos em \"Codificação de Memória\" uma vez"
   },
   Task_65730_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Amígdala\""
+    Text = "Concluir qualquer dificuldade de \"Amígdala\""
   },
   Task_65731_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Amígdala\""
+    Text = "Concluir qualquer dificuldade de \"Amígdala\""
   },
   Task_65732_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Espelho\""
+    Text = "Concluir \"Espelho\" em qualquer dificuldade"
   },
   Task_65733_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Curva da Amnésia\""
+    Text = "Concluir \"Curva do Esquecimento\" em qualquer dificuldade"
   },
   Task_65734_Desc = {
-    Text = "Limpar \"Cérebro Reptiliano\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Cérebro de Réptil\""
   },
   Task_65735_Desc = {
-    Text = "Desbloqueia após completar todas as tarefas de \"Codificação de Memória · Liberação\""
+    Text = "Conclua todas as missões de \"Codificação de Memória·Concluído\""
   },
   Task_65736_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Curva da Amnésia\""
+    Text = "Concluir \"Curva do Esquecimento\" em qualquer dificuldade"
   },
   Task_65737_Desc = {
-    Text = "Limpar \"Memória Inconsciente\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Memória Inconsciente\""
   },
   Task_65738_Desc = {
-    Text = "Complete \"Espelho\" em dificuldade Loucura"
+    Text = "Concluir no nível de loucura \"Espelho\""
   },
   Task_65739_Desc = {
-    Text = "Código de Memória: Loucura"
+    Text = "Codificação de Memória·Loucura"
   },
   Task_65740_Desc = {
-    Text = "Limpar \"Memória Inconsciente\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Memória Inconsciente\""
   },
   Task_65741_Desc = {
-    Text = "Complete o registro da operação especial \"Fissão Pacífica\"."
+    Text = "Passar pelo documento especial \"Fissura do silêncio\""
   },
   Task_65742_Desc = {
-    Text = "Limpar \"Memória Inconsciente\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"memória inconsciente\""
   },
   Task_65743_Desc = {
-    Text = "Limpar \"Cérebro Reptiliano\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Cérebro de Réptil\""
   },
   Task_65744_Desc = {
-    Text = "Limpar \"Cérebro Reptiliano\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"cérebro reptiliano\""
   },
   Task_65745_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo na \"Codificação de Memória\" uma vez"
   },
   Task_66015_Desc = {
-    Text = "A Afinidade de Tawil atinge o Nível 10"
+    Text = "A afinidade de Tawil atinge o nível 10"
   },
   Task_66213_Desc = {
-    Text = "Nascimento do Reino dos Deuses · Loucura"
+    Text = "O reino de Deus nasce · loucura"
   },
   Task_66214_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer em \"Nascimento do Reino Divino\" uma vez"
   },
   Task_66215_Desc = {
-    Text = "Complete \"Witness\" em qualquer dificuldade"
+    Text = "Concluir \"Testemunha\" em qualquer dificuldade"
   },
   Task_66216_Desc = {
-    Text = "Limpe \"Tremor\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"tremor\""
   },
   Task_66217_Desc = {
-    Text = "Completar \"Chegada\" em qualquer dificuldade"
+    Text = "Concluir em qualquer nível \"Chegada\""
   },
   Task_66218_Desc = {
-    Text = "Complete \"Fé\" em dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"fé inabalável\""
   },
   Task_66219_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer em \"Nascimento do Reino Divino\" uma vez"
   },
   Task_66220_Desc = {
-    Text = "Complete qualquer dificuldade de \"Convicção\""
+    Text = "Concluir qualquer dificuldade de \"Fé\""
   },
   Task_66221_Desc = {
-    Text = "Complete \"Witness\" em qualquer dificuldade"
+    Text = "Concluir \"Testemunha\" em qualquer dificuldade"
   },
   Task_66224_Desc = {
-    Text = "Complete \"Doubt\" em qualquer nível de dificuldade"
+    Text = "Concluir \"Questionamento\" em qualquer dificuldade"
   },
   Task_66227_Desc = {
-    Text = "Complete \"Desecration\" na Paisagem dos sonhos"
+    Text = "Concluir a paisagem dos sonhos \"Profanação\""
   },
   Task_66228_Desc = {
     Text = "Conclua todas as missões de \"Nascimento do Reino Divino - Final\""
   },
   Task_66229_Desc = {
-    Text = "Complete \"Witness\" no nível de Loucura"
+    Text = "Concluir no nível de loucura \"Testemunho\""
   },
   Task_66230_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Nascimento do Reino Divino\" uma vez"
   },
   Task_66231_Desc = {
-    Text = "Complete \"Chegada\" em dificuldade Loucura"
+    Text = "Concluir no nível de loucura \"Chegada\""
   },
   Task_66232_Desc = {
-    Text = "O Nascimento do Reino do Deus · Reino"
+    Text = "O reino de Deus nasce · domínio"
   },
   Task_66233_Desc = {
-    Text = "Limpe \"Tremor\" em qualquer dificuldade"
+    Text = "Vença \"Tremor\" em qualquer dificuldade"
   },
   Task_66235_Desc = {
-    Text = "Complete \"Questioning\" no nível de Loucura"
+    Text = "Concluir no nível de loucura \"Questionamento\""
   },
   Task_66236_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer em \"Nascimento do Reino Divino\" uma vez"
   },
   Task_66237_Desc = {
-    Text = "Completar \"Chegada\" em qualquer dificuldade"
+    Text = "Concluir em qualquer nível \"Chegada\""
   },
   Task_66238_Desc = {
-    Text = "Limpe \"Tremor\" em qualquer dificuldade"
+    Text = "Vença \"Tremor\" em qualquer dificuldade"
   },
   Task_66240_Desc = {
-    Text = "Nascimento do Reino de Deus · Limpo"
+    Text = "O reino de Deus nasce · triunfo"
   },
   Task_66241_Desc = {
-    Text = "Complete qualquer dificuldade de \"Convicção\""
+    Text = "Concluir qualquer dificuldade de \"Fé\""
   },
   Task_66242_Desc = {
-    Text = "Complete \"Doubt\" em qualquer nível de dificuldade"
+    Text = "Concluir \"Questionamento\" em qualquer dificuldade"
   },
   Task_66243_Desc = {
     Text = "Resposta do Abismo"
   },
   Task_66335_Desc = {
-    Text = "Escapar da Perseguição do Comitê"
+    Text = "Fugir da perseguição do comitê de censura"
   },
   Task_66335_Name = {Text = "Alvo"},
   Task_66336_Desc = {
-    Text = "Pare o Cinocefalus de relatar"
+    Text = "Impeça o Alarfante de informar"
   },
   Task_66336_Name = {Text = "Alvo"},
   Task_66337_Desc = {
-    Text = "Rompa o Bloqueio do Comitê"
+    Text = "Quebrar o bloqueio do comitê de censura"
   },
   Task_66337_Name = {Text = "Alvo"},
   Task_66338_Desc = {
-    Text = "Derrote Thais"
+    Text = "Derrote táias"
   },
   Task_66338_Name = {Text = "Alvo"},
-  Task_66339_Desc = {Text = "Derrote N"},
+  Task_66339_Desc = {Text = "Derrota N"},
   Task_66339_Name = {Text = "Alvo"},
   Task_66340_Desc = {
-    Text = "Pare a Invasão do Comitê"
+    Text = "Impedir a invasão do comitê"
   },
   Task_66340_Name = {Text = "Alvo"},
   Task_66341_Desc = {
-    Text = "Destrua as Estátuas dos Dois Deuses"
+    Text = "Destruir as estátuas gêmeas"
   },
   Task_66341_Name = {Text = "Alvo"},
   Task_66342_Desc = {
-    Text = "Resistir Hameln"
+    Text = "Resistir a Hameln"
   },
   Task_66342_Name = {Text = "Alvo"},
   Task_66343_Desc = {
-    Text = "Encontre Tawil"
+    Text = "Encontra Tawil"
   },
   Task_66343_Name = {Text = "Alvo"},
   Task_66344_Desc = {
-    Text = "Pare Juliette"
+    Text = "Impedir Juliette"
   },
   Task_66344_Name = {Text = "Alvo"},
   Task_66422_Name = {
@@ -19445,40 +19973,40 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Derrote o BOSS 4 N vezes"
   },
   Task_66426_Name = {
-    Text = "Derrote o CHEFE 5 vezes"
+    Text = "Derrote o BOSS 5 N vezes"
   },
   Task_66428_Name = {
-    Text = "Derrote Todos os Chefes"
+    Text = "Matar todos os BOSS"
   },
   Task_66580_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_66580_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_66581_Desc = {
-    Text = "Leve pelo menos 8 Relíquias ao completar."
+    Text = "Concluir carregando pelo menos 8 criações"
   },
   Task_66581_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_66582_Desc = {
     Text = "Vença a Batalha Final em até 25 turnos"
   },
   Task_66582_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_66583_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_66583_Name = {
     Text = "Elegante e preciso"
   },
   Task_66584_Desc = {
-    Text = "Leve pelo menos 8 Relíquias ao completar."
+    Text = "Concluir carregando pelo menos 8 criações"
   },
   Task_66584_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_66585_Desc = {
     Text = "Cause pelo menos 200000 de dano em uma rodada na batalha final"
@@ -19487,31 +20015,31 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Ataque total"
   },
   Task_66724_Desc = {
-    Text = "Limpar \"Partida\" dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"partida\""
   },
   Task_66725_Desc = {
-    Text = "Complete \"The Door of Worlds\" no nível de Loucura"
+    Text = "Concluir no nível de loucura \"Porta dos Mundos\""
   },
   Task_66726_Desc = {
-    Text = "Complete \"The Door of Knowledge and Action\" no nível de Loucura"
+    Text = "Completar o nível de loucura de\"porta do conhecimento e ação\""
   },
   Task_66727_Desc = {
-    Text = "Complete \"The Door of Extremity\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"porta do extremo\""
   },
   Task_66728_Desc = {
-    Text = "Limpar o \"Portão da Verdade\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"porta do certo e errado\""
   },
   Task_66729_Desc = {
-    Text = "Limpe a \"Porta da Unificação\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"porta da unificação\""
   },
   Task_66730_Desc = {
-    Text = "Limpar \"Partida\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"partida\""
   },
   Task_66731_Desc = {
-    Text = "Limpar \"A Porta da Verdade ou Falsidade\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"porta do certo e errado\""
   },
   Task_66732_Desc = {
-    Text = "Complete \"Inside the Door\" no nível de Loucura"
+    Text = "Concluir no nível de loucura \"Dentro da Porta\""
   },
   Task_66733_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo no \"Teste Final\" uma vez"
@@ -19526,28 +20054,28 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Ultra Domínio para vencer em \"Teste Final\" uma vez"
   },
   Task_66737_Desc = {
-    Text = "Limpar \"A Porta da Verdade ou Falsidade\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"porta do certo e errado\""
   },
   Task_66738_Desc = {
-    Text = "Complete \"The Door of Knowledge and Action\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"porta do conhecimento e ação\""
   },
   Task_66739_Desc = {
-    Text = "Teste Final·Loucura"
+    Text = "Teste final · Loucura"
   },
   Task_66740_Desc = {
-    Text = "Complete \"The Door of Knowledge and Action\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"porta do conhecimento e ação\""
   },
   Task_66741_Desc = {
-    Text = "Complete \"The Door of Worlds\" em qualquer dificuldade"
+    Text = "Concluir em qualquer nível \"Porta dos Mundos\""
   },
   Task_66742_Desc = {
-    Text = "Complete \"The Door of Extremity\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"porta do extremo\""
   },
   Task_66743_Desc = {
-    Text = "Complete \"Door\" em qualquer nível de dificuldade"
+    Text = "Concluir em qualquer nível \"Dentro da Porta\""
   },
   Task_66744_Desc = {
-    Text = "Teste Final: Conclusão"
+    Text = "Teste final · conclusão"
   },
   Task_66745_Desc = {
     Text = "Use o despertador do Domínio da Carne para vencer no \"Teste Final\" duas vezes"
@@ -19556,13 +20084,13 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio da Carne para vencer no \"Teste Final\" uma vez"
   },
   Task_66747_Desc = {
-    Text = "Limpe a \"Porta da Racionalidade\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"porta da razão\""
   },
   Task_66748_Desc = {
-    Text = "Limpe a \"Porta da Unificação\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"porta da unificação\""
   },
   Task_66749_Desc = {
-    Text = "Limpar \"Partida\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"partida\""
   },
   Task_66750_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer no \"Teste Final\" duas vezes"
@@ -19571,100 +20099,100 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Caos no \"Teste Final\" uma vez"
   },
   Task_66752_Desc = {
-    Text = "Complete \"Door\" em qualquer nível de dificuldade"
+    Text = "Concluir em qualquer nível \"Dentro da Porta\""
   },
   Task_66753_Desc = {
-    Text = "Limpe a \"Porta da Natureza\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"porta da natureza\""
   },
   Task_66754_Desc = {
-    Text = "Limpe a \"Porta da Natureza\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"porta da natureza\""
   },
   Task_66755_Desc = {
-    Text = "Complete \"The Door of Extremity\" no nível de Loucura"
+    Text = "Completar o nível de loucura de\"porta do extremo\""
   },
   Task_66756_Desc = {
-    Text = "Teste Final·Reino"
+    Text = "Teste final · Reino"
   },
   Task_66757_Desc = {
-    Text = "Desbloqueia após completar todas as tarefas em \"Teste Final · Limpeza\""
+    Text = "Completar todas as tarefas de \"Teste Final·Concluir\""
   },
   Task_66758_Desc = {
-    Text = "Limpe a \"Porta da Racionalidade\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"porta da razão\""
   },
   Task_66759_Desc = {
-    Text = "Limpe a \"Porta da Natureza\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"porta da natureza\""
   },
   Task_66760_Desc = {
-    Text = "Complete \"The Door of Worlds\" em qualquer dificuldade"
+    Text = "Concluir em qualquer nível \"Porta dos Mundos\""
   },
   Task_66761_Desc = {
-    Text = "Limpe a \"Porta da Racionalidade\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"porta da razão\""
   },
   Task_66762_Desc = {
-    Text = "Limpe a \"Porta da Unificação\" em qualquer dificuldade"
+    Text = "Completar o nível de qualquer dificuldade de\"porta da unificação\""
   },
   Task_67066_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_67067_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_67068_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_67069_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_67070_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_67071_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_67072_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_67073_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_67075_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_67076_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_67113_Desc = {
-    Text = "Localize 2 pontos de extração no final da história principal \"@1@2\""
+    Text = "Encontre 2 pontos de precipitação no Epílogo da história principal \"@1@2\""
   },
   Task_67113_Desc2 = {
     Text = "Encontre 2 pontos de extração do capítulo final \"Quando o longo sonho termina\" da história principal"
   },
   Task_67113_Name2 = {
-    Text = "Sussurros Ocultos IX"
+    Text = "Sussurros ocultos IX"
   },
   Task_67114_Desc = {
-    Text = "Complete Investigação Evento \"Quando o Longo Sonho Termina\" Difícil"
+    Text = "Complete a dificuldade difícil do evento de investigação \"Quando o sonho longo termina\""
   },
   Task_67114_Name = {
-    Text = "Assistir Até a Morte·Difícil"
+    Text = "Vigilância, até a morte・Difícil"
   },
   Task_67115_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_67115_Desc2 = {
-    Text = "Complete Investigação Evento \"Quando o Longo Sonho Acaba\""
+    Text = "Complete o evento de investigação \"Quando o sonho longo termina\""
   },
   Task_67115_Name2 = {
-    Text = "Assista até a morte"
+    Text = "Vigilância, até a morte"
   },
   Task_67116_Desc = {
     Text = "Ressoe 3 vezes no evento de investigação \"@1@2\""
   },
   Task_67116_Desc2 = {
-    Text = "Resonou 3 vezes no evento de investigação \"Fim do Longo Sonho\""
+    Text = "Na investigação do evento \"o fim dos longos sonhos\", houve ressonância 3 vezes"
   },
   Task_67116_Name2 = {
-    Text = "Eco da extremidade"
+    Text = "Eco do Extremo"
   },
   Task_67125_Name = {
     Text = "Derrote o BOSS 6 N vezes"
@@ -19673,11 +20201,11 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Derrote o BOSS 7 N vezes"
   },
   Task_67408_Desc = {
-    Text = "Bloquear Tohuwabohu, fechar a Porta"
+    Text = "Bloquear Tohuwabohu, fechar a porta"
   },
   Task_67408_Name = {Text = "Alvo"},
   Task_67409_Desc = {
-    Text = "Encontre o topos dentro de Mythag"
+    Text = "Encontra o traidor de Mythag"
   },
   Task_67409_Name = {Text = "Alvo"},
   Task_67410_Desc = {
@@ -19685,68 +20213,68 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   },
   Task_67410_Name = {Text = "Alvo"},
   Task_67411_Desc = {
-    Text = "Adeus aos Despertos"
+    Text = "Despedindo-me dos ativadores"
   },
   Task_67411_Name = {Text = "Alvo"},
   Task_67827_Desc = {
-    Text = "Submeter... submeter à verdade eterna do Caos..."
+    Text = "Submeta-se... submeta-se a esta eterna verdade do caos"
   },
   Task_67827_Name = {
-    Text = "Submeter... submeter à verdade eterna do Caos..."
+    Text = "Submeta-se... submeta-se a esta eterna verdade do caos"
   },
   Task_67828_Desc = {
-    Text = "A futilidade dele, além da resistência."
+    Text = "Sua loucura é irresistível"
   },
   Task_67828_Name = {
-    Text = "A futilidade dele, além da resistência."
+    Text = "Sua loucura é irresistível"
   },
   Task_67829_Desc = {
-    Text = "Sua majestade, não deve ser olhada diretamente."
+    Text = "Sua majestade é inatingível"
   },
   Task_67829_Name = {
-    Text = "Sua majestade, não deve ser olhada diretamente."
+    Text = "Sua majestade é inatingível"
   },
   Task_67919_Desc = {
     Text = "Derrote todas as cópias de \"Sona-Nyl: Olhar da Loucura\" para desbloquear"
   },
   Task_67919_Name = {
-    Text = "Derrote Chefe 6"
+    Text = "Derrote chefe 6"
   },
   Task_67920_Desc = {
     Text = "Desbloquear após eliminar todos os clones do \"Museu de Cera·Visão do Medo\""
   },
   Task_67920_Name = {
-    Text = "Derrote CHEFE2"
+    Text = "Matar BOSS2"
   },
   Task_67921_Desc = {
     Text = "Desbloqueado ao eliminar todas as cópias de \"Sanatório·Olhar Sinistro\""
   },
   Task_67921_Name = {
-    Text = "Derrote CHEFE4"
+    Text = "Matar BOSS4"
   },
   Task_67922_Desc = {
     Text = "Elimine todas as cópias de \"Brillpert, Visão Herética\" para desbloquear"
   },
   Task_67922_Name = {
-    Text = "Derrote o CHEFE 5"
+    Text = "Matar BOSS5"
   },
   Task_67923_Desc = {
     Text = "Elimine todas as cópias de \"Asilo dos Pobres - Olhar do Lamento\" para desbloquear"
   },
   Task_67923_Name = {
-    Text = "Derrote CHEFE1"
+    Text = "Matar BOSS1"
   },
   Task_67924_Desc = {
     Text = "Elimine todas as cópias de \"Lemvahi, Visão do Advento\" para desbloquear"
   },
   Task_67924_Name = {
-    Text = "Derrote Chefe 7"
+    Text = "Derrote chefe 7"
   },
   Task_67925_Desc = {
     Text = "Elimine todas as cópias de \"Lai, Visão Afiada\" para desbloquear"
   },
   Task_67925_Name = {
-    Text = "Derrote o Chefe 3"
+    Text = "Matar BOSS3"
   },
   Task_67926_Name = {
     Text = "5 cópias de todas as Visões Primordiais são eliminadas"
@@ -19761,7 +20289,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "6 cópias de todas as Visões Primordiais são eliminadas"
   },
   Task_67930_Name = {
-    Text = "Todos os avatares da Visão Primordial foram derrotados"
+    Text = "1 cópia de cada Visão Primordial é eliminada"
   },
   Task_67931_Name = {
     Text = "7 cópias de todas as Visões Primordiais são eliminadas"
@@ -19794,64 +20322,64 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Transcender as Estrelas · Grátis"
   },
   Task_68377_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68378_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68379_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68380_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68382_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68383_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68384_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68385_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68386_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68387_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68388_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68389_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68390_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68391_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68392_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68393_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68394_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68395_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68396_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68397_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_68418_Name = {
     Text = "Evento do Boss Mundial finalizado"
@@ -19860,7 +20388,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer 1 vez em \"Olhar do Mar Profundo\""
   },
   Task_68493_Desc = {
-    Text = "Complete \"Divine Eye\" no nível de Loucura"
+    Text = "Completar o nível de loucura de\"Olho Divino\""
   },
   Task_68494_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer 1 vez em \"Olhar do Mar Profundo\""
@@ -19908,13 +20436,13 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Saudade\""
   },
   Task_68509_Desc = {
-    Text = "Complete \"Nostalgia\" no nível de Loucura"
+    Text = "Completar o nível de loucura de\"nostalgia\""
   },
   Task_68510_Desc = {
     Text = "Concluir qualquer dificuldade de \"Reino da Decadência\""
   },
   Task_68511_Desc = {
-    Text = "Complete \"Dying Kingdom\" no nível de Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de \"Reino da Decadência\""
   },
   Task_68512_Desc = {
     Text = "Olhar do Mar Profundo · Domínio"
@@ -19926,48 +20454,48 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Olho Divino\""
   },
   Task_68860_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_68860_Name = {Text = "1 Vitória"},
+  Task_68860_Name = {Text = "1 vitória"},
   Task_68861_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_68861_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_68862_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_68862_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_68863_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_68863_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_68864_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_68864_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_68865_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_68865_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_68866_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_68866_Name = {Text = "1 Vitória"},
+  Task_68866_Name = {Text = "1 vitória"},
   Task_68867_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_68867_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_69819_Desc = {
     Text = "Vença a Batalha Final em 35 turnos"
@@ -19985,16 +20513,16 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer 2 vezes em \"Paixão Turbulenta\""
   },
   Task_70115_Desc = {
-    Text = "Limpar \"Raiz Jovem\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Raízes Jovens\""
   },
   Task_70116_Desc = {
-    Text = "Limpe qualquer dificuldade de \"Polinização\""
+    Text = "Concluir qualquer dificuldade de \"Polinização\""
   },
   Task_70117_Desc = {
     Text = "Concluir qualquer dificuldade de \"Raízes Jovens\""
   },
   Task_70118_Desc = {
-    Text = "Limpe \"Brotar\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Germinação\""
   },
   Task_70119_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer 1 vez em \"Paixão Turbulenta\""
@@ -20018,7 +20546,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Completar o nível de loucura de \"Cálice\""
   },
   Task_70126_Desc = {
-    Text = "Limpe \"Flor da Regeneração\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Flor Renascente\""
   },
   Task_70127_Desc = {
     Text = "Concluir qualquer dificuldade de \"Flor Renascente\""
@@ -20027,16 +20555,16 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Germinação\""
   },
   Task_70129_Desc = {
-    Text = "Complete qualquer dificuldade de \"Glândula de Néctar\""
+    Text = "Concluir \"Néctar\" em qualquer dificuldade"
   },
   Task_70130_Desc = {
-    Text = "Limpar \"Anel Anual\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Anéis do Tempo\""
   },
   Task_70131_Desc = {
-    Text = "Completar \"Pérola do Embrião\" em qualquer dificuldade"
+    Text = "Concluir \"Óvulo\" em qualquer dificuldade"
   },
   Task_70132_Desc = {
-    Text = "Complete \"Fallen Fruit\" em qualquer dificuldade"
+    Text = "Concluir \"Fruto Caído\" em qualquer dificuldade"
   },
   Task_70133_Desc = {
     Text = "Concluir \"Óvulo\" no nível de loucura"
@@ -20045,7 +20573,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Caos para vencer duas vezes em \"Paixão Turbulenta\""
   },
   Task_70135_Desc = {
-    Text = "Complete \"Floret\" em qualquer dificuldade"
+    Text = "Concluir \"Cálice\" em qualquer dificuldade"
   },
   Task_70136_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer uma vez em \"Paixão Turbulenta\""
@@ -20054,13 +20582,13 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio da Carne para vencer 2 vezes em \"Paixão Turbulenta\""
   },
   Task_70138_Desc = {
-    Text = "Limpar \"Reprodução Multipara\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Reprodução poliembrionária\""
   },
   Task_70139_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer uma vez em \"Paixão Turbulenta\""
   },
   Task_70140_Desc = {
-    Text = "Limpar \"Múltiplos Embriões\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Reprodução Múltipla\""
   },
   Task_70141_Desc = {
     Text = "Concluir \"Néctar\" na dificuldade de loucura"
@@ -20192,26 +20720,28 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Reconcluir o nível secundário normal 4 de Vanda"
   },
   Task_70941_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_70941_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_70942_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_70942_Name = {
     Text = "Elegante e preciso"
   },
   Task_70943_Desc = {
-    Text = "Puxar pelo menos 5 cartas adicionais em um turno durante a Batalha Final"
+    Text = "Puxe pelo menos 5 cartas extras em 1 rodada na batalha final"
   },
-  Task_70943_Name = {Text = "Draw!"},
+  Task_70943_Name = {
+    Text = "Comprar carta!"
+  },
   Task_70944_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_70944_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_70945_Desc = {
     Text = "Obtenha pelo menos 1 oração"
@@ -20220,7 +20750,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Marca Espiritual"
   },
   Task_70946_Desc = {
-    Text = "Limpe com a Vida não abaixo de 50%"
+    Text = "Concluir com vida ≥ 50%"
   },
   Task_70946_Name = {
     Text = "Elegante e preciso"
@@ -20229,86 +20759,86 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir carregando pelo menos 1 criação de ouro"
   },
   Task_70947_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_70948_Desc = {
-    Text = "Tenha não mais que 2 Cartões de Sintoma ao completar"
+    Text = "No máximo 2 cartas de sintoma ao passar"
   },
   Task_70948_Name = {
-    Text = "Economizador de energia"
+    Text = "Economia de energia"
   },
   Task_70949_Desc = {
-    Text = "Leve pelo menos 2 Relíquias ao completar"
+    Text = "Concluir carregando pelo menos 2 criações"
   },
   Task_70949_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_70950_Desc = {
     Text = "Concluir carregando pelo menos 1 criação de ouro"
   },
   Task_70950_Name = {
-    Text = "Recursos Ocultos"
+    Text = "Tesouro Secreto dos Guerreiros"
   },
   Task_70951_Desc = {
-    Text = "Jogue pelo menos 5 Cartões em uma única vez durante a Batalha Final."
+    Text = "Jogue pelo menos 5 cartas em 1 rodada na batalha final"
   },
-  Task_70951_Name = {Text = "Minha vez!"},
+  Task_70951_Name = {Text = "Minha vez"},
   Task_70952_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_70952_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_70953_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_70953_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_70954_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_70954_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_70955_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_70955_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_70956_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_70956_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_70957_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_70957_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_70958_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_70958_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_70959_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_70959_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_70960_Desc = {
-    Text = "Ganhe a Batalha Final em até 10 turnos"
+    Text = "Vença a batalha final em até 10 turnos"
   },
   Task_70960_Name = {
-    Text = "Resolução rápida"
+    Text = "Acabe rápido"
   },
   Task_71343_Desc = {
-    Text = "Complete \"Frenzy\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"desastre furioso\""
   },
   Task_71344_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer 1 vez em \"Portão do Nada\""
@@ -20341,7 +20871,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Brilho Extinção\""
   },
   Task_71354_Desc = {
-    Text = "Complete \"Carnival Ball\" em qualquer dificuldade"
+    Text = "Completar qualquer dificuldade de \"Festa Dançante\""
   },
   Task_71355_Desc = {
     Text = "Porta do Nada · Loucura"
@@ -20353,7 +20883,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Veneno da Realidade\""
   },
   Task_71358_Desc = {
-    Text = "Complete \"Puppet Line\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Linha de Marionetes\""
   },
   Task_71359_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer em \"Portão do Nada\" duas vezes"
@@ -20362,7 +20892,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Profecia do Caos\""
   },
   Task_71361_Desc = {
-    Text = "Complete \"Invitation\" no nível de Loucura"
+    Text = "Completar o nível de loucura de\"convite\""
   },
   Task_71362_Desc = {
     Text = "Use o despertador do Ultra Domínio para vencer em \"Portão do Nada\" duas vezes"
@@ -20380,7 +20910,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir \"Brilho da Extinção\" no nível de loucura"
   },
   Task_71367_Desc = {
-    Text = "Complete \"True Poison\" no nível de Loucura"
+    Text = "Completar o nível de loucura\"Veneno Real\""
   },
   Task_71368_Desc = {
     Text = "Concluir qualquer dificuldade de \"Linha de Marionetes\""
@@ -20389,7 +20919,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio da Carne para vencer em \"Portão do Nada\" uma vez"
   },
   Task_71370_Desc = {
-    Text = "Complete \"Doll's House\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura da\"Casa das Marionetes\""
   },
   Task_71373_Desc = {
     Text = "Concluir qualquer dificuldade de \"Estrela\""
@@ -20401,7 +20931,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Portão do Nada\" uma vez"
   },
   Task_71376_Desc = {
-    Text = "Complete \"Carnival Ball\" em qualquer dificuldade"
+    Text = "Completar qualquer dificuldade de \"Festa Dançante\""
   },
   Task_71377_Desc = {
     Text = "Concluir qualquer dificuldade de \"Casa das Marionetes\""
@@ -20416,7 +20946,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Completar o nível de loucura da \"Profecia do Caos\""
   },
   Task_71381_Desc = {
-    Text = "Complete \"Carnival Ball\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura do\"Baile de Máscaras\""
   },
   Task_71382_Desc = {
     Text = "Concluir qualquer dificuldade de \"Veneno da Realidade\""
@@ -20425,184 +20955,184 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Convite\""
   },
   Task_71757_Desc = {
-    Text = "Limpe a \"Máscara\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Comédia de Máscaras\""
   },
   Task_71758_Desc = {
-    Text = "Limpar \"Reviravolta\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Rotação de Enredo\""
   },
   Task_71759_Desc = {
-    Text = "Limpe o \"Momento de Silêncio\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Momento de Silêncio\""
   },
   Task_71760_Desc = {
-    Text = "Complete \"Quiet Moment\" em qualquer dificuldade"
+    Text = "Concluir \"Momento de Silêncio\" em qualquer dificuldade"
   },
   Task_71761_Desc = {
-    Text = "Limpe a \"Catarsis\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Catarse\""
   },
   Task_71762_Desc = {
-    Text = "Complete \"Teoria do Arco\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Teoria do Arco\""
   },
   Task_71763_Desc = {
-    Text = "Limpar a dificuldade de Loucura \"Rotação da Trama\""
+    Text = "Completar o nível de loucura\"Rotação da Trama\""
   },
   Task_71764_Desc = {
-    Text = "Limpe o \"Efeito de Desconhecimento\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Efeito de Estranhamento\""
   },
   Task_71765_Desc = {
-    Text = "Limpe a \"Lei da Trindade\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Unidade de tempo, lugar e ação\""
   },
   Task_71766_Desc = {
-    Text = "Limpe \"Trindade\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Três Unidades\""
   },
   Task_71767_Desc = {
-    Text = "Limpar \"Catarsis\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Catarsis\""
   },
   Task_71768_Desc = {
-    Text = "Limpar \"Comédia Mascarada\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Comédia de Máscaras\""
   },
   Task_71769_Desc = {
-    Text = "Limpe a \"Quarta Parede do Drama\" na dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de \"A Quarta Parede do Teatro\""
   },
   Task_71770_Desc = {
-    Text = "Limpar \"a Quarta Parede do Drama\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Quarta Parede do Drama\""
   },
   Task_71771_Desc = {
-    Text = "Complete \"Strangeness Effect\" em qualquer dificuldade"
+    Text = "Concluir \"Efeito de Estranhamento\" em qualquer dificuldade"
   },
   Task_71772_Desc = {
-    Text = "Limpar a dificuldade de Loucura \"Teoria da Luz Arcaica\""
+    Text = "Completar o nível de loucura da\"Teoria do Arco Luminoso\""
   },
   Task_71773_Desc = {
-    Text = "Limpe a \"Pirâmide de Jogos\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"pirâmide teatral\""
   },
   Task_71774_Desc = {
-    Text = "Limpe \"Pirâmide do Dramaturgo\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Pirâmide de Drama\""
   },
   Task_71775_Desc = {
     Text = "Mistério do roteiro: Loucura"
   },
   Task_71795_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71795_Name = {
     Text = "2800 pontos"
   },
   Task_71796_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71796_Name = {
     Text = "2700 pontos"
   },
   Task_71797_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71797_Name = {
     Text = "2900 pontos"
   },
   Task_71798_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71798_Name = {
     Text = "2600 pontos"
   },
   Task_71799_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71799_Name = {
     Text = "2300 pontos"
   },
   Task_71800_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71800_Name = {
     Text = "2400 pontos"
   },
   Task_71801_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71801_Name = {
     Text = "2500 pontos"
   },
   Task_71802_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71802_Name = {
     Text = "1900 pontos"
   },
   Task_71803_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71803_Name = {
     Text = "2000 pontos"
   },
   Task_71804_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71804_Name = {
     Text = "2100 pontos"
   },
   Task_71805_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71805_Name = {
     Text = "2200 pontos"
   },
   Task_71806_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71806_Name = {
     Text = "3000 pontos"
   },
   Task_71807_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71807_Name = {
     Text = "1600 pontos"
   },
   Task_71808_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71808_Name = {
     Text = "1700 pontos"
   },
   Task_71809_Desc = {
-    Text = "Máxima Pontuação de Confronto Atingida"
+    Text = "Pontuação máxima de Xadrez"
   },
   Task_71809_Name = {
     Text = "1800 pontos"
   },
   Task_71819_Desc = {
-    Text = "Complete \"Finale\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Finale\""
   },
   Task_71820_Desc = {
-    Text = "Completar \"Face\" em qualquer dificuldade"
+    Text = "Concluir \"Rosto\" em qualquer dificuldade"
   },
   Task_71821_Desc = {
-    Text = "Complete \"Uncle Long Legs\" em qualquer dificuldade"
+    Text = "Concluir \"Tio Longas Pernas\" em qualquer dificuldade"
   },
   Task_71822_Desc = {
-    Text = "Complete \"Gaze\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Olhar\""
   },
   Task_71823_Desc = {
-    Text = "Limpe \"Jogo de Fantoches\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Jogo de Marionetes\""
   },
   Task_71824_Desc = {
-    Text = "Limpar \"Roteiro Inacabado\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Roteiro Inacabado\""
   },
   Task_71825_Desc = {
-    Text = "Complete \"Rose Corner\" em qualquer dificuldade"
+    Text = "Concluir \"Espinho de Rosa\" em qualquer dificuldade"
   },
   Task_71826_Desc = {
-    Text = "Complete \"Fish Under the Kettle\" em qualquer dificuldade"
+    Text = "Concluir \"Peixe na Panela\" em qualquer dificuldade"
   },
   Task_71827_Desc = {
-    Text = "Complete \"Gift\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Presente\""
   },
   Task_71867_Desc = {
     Text = "Possuir 5/6/7/8 Criações, ganhe 250/500/750/1000 pontos."
   },
   Task_71867_Name = {
-    Text = "Coleção da Realidade<size=20><color=#747474>Possua 8 Relíquias</color></size>"
+    Text = "Coleção de Realidade<size=20><color=#747474>Possui 8 criações</color></size>"
   },
   Task_71868_Desc = {
     Text = "Cada vez que usar a Memória Muscular, a pontuação da investigação diminui 20%."
@@ -20611,91 +21141,91 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Sonâmbulo<size=20><color=#747474>Cada vez que usar a Memória Muscular, a pontuação da investigação diminui 20%</color></size>"
   },
   Task_71934_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71935_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71936_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71937_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71939_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71940_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71941_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71942_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71943_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71944_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71945_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71946_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71947_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71948_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71949_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71950_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71952_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71953_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71954_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71955_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71977_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71978_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71980_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_71981_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_72038_Name = {
     Text = "Reconcluir o nível secundário normal 4 de Tulu"
   },
   Task_72039_Desc = {
-    Text = "Complete \"<Gaze>\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"olhar\""
   },
   Task_72040_Desc = {
-    Text = "Complete \"<Fish_at_the_Bottom_of_the_Cauldron>\" na dificuldade loucura"
+    Text = "Completar o nível de loucura\"Peixe no Fundo da Panela\""
   },
   Task_72041_Desc = {
-    Text = "Limpar o <Jogo dos Fantoches> na dificuldade Loucura"
+    Text = "Completar o nível de loucura do\"jogo de marionetes\""
   },
   Task_72042_Desc = {
-    Text = "Limpar \"Presente\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"presente\""
   },
   Task_72043_Desc = {
     Text = "Concluir Registro de Missão \"Memórias da Rosa\""
@@ -20704,16 +21234,16 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Completar o nível de loucura do \"tio de pernas longas\""
   },
   Task_72045_Desc = {
-    Text = "Limpar \"Roteiro Inacabado\" na dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Roteiro Inacabado\""
   },
   Task_72046_Desc = {
     Text = "Concluir \"Espinho de Rosa\" em qualquer dificuldade"
   },
   Task_72047_Desc = {
-    Text = "Limpar o <Face> na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"rosto\""
   },
   Task_72048_Desc = {
-    Text = "Complete \"Finale\" no nível de Loucura"
+    Text = "Completar o nível de loucura de\"finale\""
   },
   Task_72049_Desc = {
     Text = "Memórias da Rosa · Loucura"
@@ -21139,7 +21669,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Sussurro\" para obter 1 vitória"
   },
   Task_73026_Desc = {
-    Text = "Use \"Ativação\" para alcançar 1 vitória"
+    Text = "Use \"Ativação\" para obter 1 vitória"
   },
   Task_73028_Desc = {
     Text = "Usar \"Daffodil\" para obter uma vitória"
@@ -21313,7 +21843,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Cuidado\" para obter 1 vitória"
   },
   Task_73128_Desc = {
-    Text = "Usando \"Ganância\" para alcançar 3 vitórias"
+    Text = "Use \"Ganância\" para obter 3 vitórias"
   },
   Task_73129_Desc = {
     Text = "Usar \"Caecus\" para obter 1 vitória"
@@ -21364,7 +21894,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use \"Tulu\" para obter 1 vitória"
   },
   Task_73154_Desc = {
-    Text = "Use \"Hope\" para alcançar 1 vitória"
+    Text = "Use \"Esperança\" para obter 1 vitória"
   },
   Task_73156_Desc = {
     Text = "Usar \"Leigh\" para obter 3 vitórias"
@@ -21385,7 +21915,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Fálos\" para obter 3 vitórias"
   },
   Task_73167_Desc = {
-    Text = "Use \"Helot\" para alcançar 1 vitória"
+    Text = "Use \"Hilota\" para obter 1 vitória"
   },
   Task_73170_Desc = {
     Text = "Usar \"Tulu\" para obter 3 vitórias"
@@ -21514,7 +22044,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Presente da Decadência\" para obter 1 vitória"
   },
   Task_73237_Desc = {
-    Text = "Usando \"Ganância\" para alcançar 1 vitória"
+    Text = "Use \"Ganância\" para obter 1 vitória"
   },
   Task_73241_Desc = {
     Text = "Usar \"Terra Inexistente\" para obter 3 vitórias"
@@ -21529,7 +22059,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Voz na Mente\" para obter 1 vitória"
   },
   Task_73250_Desc = {
-    Text = "Use \"24\" para alcançar 1 vitória"
+    Text = "Use \"24\" para obter 1 vitória"
   },
   Task_73253_Desc = {
     Text = "Usar \"Vontade de Ferro\" para obter 3 vitórias"
@@ -21574,10 +22104,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use \"Erica\" para obter 1 vitória"
   },
   Task_73280_Desc = {
-    Text = "Use \"Exile\" para alcançar 1 vitória"
+    Text = "Use \"Exílio\" para obter 1 vitória"
   },
   Task_73281_Desc = {
-    Text = "Use \"Sonho do Mar\" para alcançar 1 vitória"
+    Text = "Use \"Sonho do Mar\" para obter 1 vitória"
   },
   Task_73282_Desc = {
     Text = "Usar \"Até que a Montanha de Neve Derreta\" para obter 3 vitórias"
@@ -21823,7 +22353,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Homem no Espelho\" para conseguir 3 vitórias"
   },
   Task_73422_Desc = {
-    Text = "Use \"24\" para alcançar 3 vitórias"
+    Text = "Use \"24\" para obter 3 vitórias"
   },
   Task_73425_Desc = {
     Text = "Usar \"Vontade de Ferro\" para obter 1 vitória"
@@ -21850,7 +22380,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Memória Espiral\" para obter 3 vitórias"
   },
   Task_73437_Desc = {
-    Text = "Use \"Hope\" para alcançar 3 vitórias"
+    Text = "Use \"Esperança\" para obter 3 vitórias"
   },
   Task_73440_Desc = {
     Text = "Usar \"Sono sob a Geleira\" para obter 1 vitória"
@@ -21880,89 +22410,89 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Hino do Rei Divino\" para obter 3 vitórias"
   },
   Task_73462_Desc = {
-    Text = "Use\"Sucção\"para alcançar 1 vitória"
+    Text = "Use \"Sucção\" para obter 1 vitória"
   },
   Task_73584_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_73584_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_73585_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_73585_Name = {Text = "1 Vitória"},
+  Task_73585_Name = {Text = "1 vitória"},
   Task_73586_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_73586_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_73587_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_73587_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_73588_Desc = {
-    Text = "Bolota Mágica atinge"
+    Text = "Bolota mágica alcançada"
   },
   Task_73588_UnlockCondDesc = {
-    Text = "Desbloqueado após completar \"Reversão: O Momento de Reverter o Omniverso\", você gostaria de prosseguir para \"Reversão\"?"
+    Text = "Desbloqueado após concluir \"Reverter o turno: O momento de reverter todas as coisas\". Deseja ir para \"Reverter o turno\"?"
   },
   Task_73589_Desc = {
-    Text = "Bolota Mágica atinge"
+    Text = "Bolota mágica alcançada"
   },
   Task_73589_UnlockCondDesc = {
-    Text = "Desbloqueado após completar \"Reversão: O Momento de Reverter o Omniverso\", você gostaria de prosseguir para \"Reversão\"?"
+    Text = "Desbloqueado após concluir \"Reverter o turno: O momento de reverter todas as coisas\". Deseja ir para \"Reverter o turno\"?"
   },
   Task_73590_Desc = {
-    Text = "Bolota Mágica atinge"
+    Text = "Bolota mágica alcançada"
   },
   Task_73590_UnlockCondDesc = {
-    Text = "Desbloqueado após completar \"Reversão: O Momento de Reverter o Omniverso\", você gostaria de prosseguir para \"Reversão\"?"
+    Text = "Desbloqueado após concluir \"Reverter o turno: O momento de reverter todas as coisas\". Deseja ir para \"Reverter o turno\"?"
   },
   Task_73591_Desc = {
-    Text = "Bolota Mágica atinge"
+    Text = "Bolota mágica alcançada"
   },
   Task_73591_UnlockCondDesc = {
-    Text = "Desbloqueado após completar \"Reversão: O Momento de Reverter o Omniverso\", você gostaria de prosseguir para \"Reversão\"?"
+    Text = "Desbloqueado após concluir \"Reverter o turno: O momento de reverter todas as coisas\". Deseja ir para \"Reverter o turno\"?"
   },
   Task_73592_Desc = {
-    Text = "Bolota Mágica atinge"
+    Text = "Bolota mágica alcançada"
   },
   Task_73592_UnlockCondDesc = {
-    Text = "Desbloqueado após completar \"Reversão: O Momento de Reverter o Omniverso\", você gostaria de prosseguir para \"Reversão\"?"
+    Text = "Desbloqueado após concluir \"Reverter o turno: O momento de reverter todas as coisas\". Deseja ir para \"Reverter o turno\"?"
   },
   Task_73593_Desc = {
-    Text = "Bolota Mágica atinge"
+    Text = "Bolota mágica alcançada"
   },
   Task_73593_UnlockCondDesc = {
-    Text = "Desbloqueado após completar \"Reversão: O Momento de Reverter o Omniverso\", você gostaria de prosseguir para \"Reversão\"?"
+    Text = "Desbloqueado após concluir \"Reverter o turno: O momento de reverter todas as coisas\". Deseja ir para \"Reverter o turno\"?"
   },
   Task_73594_Desc = {
-    Text = "Bolota Mágica atinge"
+    Text = "Bolota mágica alcançada"
   },
   Task_73594_UnlockCondDesc = {
-    Text = "Desbloqueado após completar \"Reversão: O Momento de Reverter o Omniverso\", você gostaria de prosseguir para \"Reversão\"?"
+    Text = "Desbloqueado após concluir \"Reverter o turno: O momento de reverter todas as coisas\". Deseja ir para \"Reverter o turno\"?"
   },
   Task_73595_Desc = {
-    Text = "Bolota Mágica atinge"
+    Text = "Bolota mágica alcançada"
   },
   Task_73595_UnlockCondDesc = {
-    Text = "Desbloqueado após completar \"Reversão: O Momento de Reverter o Omniverso\", você gostaria de prosseguir para \"Reversão\"?"
+    Text = "Desbloqueado após concluir \"Reverter o turno: O momento de reverter todas as coisas\". Deseja ir para \"Reverter o turno\"?"
   },
   Task_73596_Desc = {
-    Text = "Bolota Mágica atinge"
+    Text = "Bolota mágica alcançada"
   },
   Task_73596_UnlockCondDesc = {
-    Text = "Desbloqueado após completar \"Reversão: O Momento de Reverter o Omniverso\", você gostaria de prosseguir para \"Reversão\"?"
+    Text = "Desbloqueado após concluir \"Reverter o turno: O momento de reverter todas as coisas\". Deseja ir para \"Reverter o turno\"?"
   },
   Task_73597_Desc = {
-    Text = "Bolota Mágica atinge"
+    Text = "Bolota mágica alcançada"
   },
   Task_73597_UnlockCondDesc = {
-    Text = "Desbloqueado após completar \"Reversão: O Momento de Reverter o Omniverso\", você gostaria de prosseguir para \"Reversão\"?"
+    Text = "Desbloqueado após concluir \"Reverter o turno: O momento de reverter todas as coisas\". Deseja ir para \"Reverter o turno\"?"
   },
   Task_73672_Desc = {
     Text = "Obtenha a Dora Primordial ativando 2"
@@ -21974,16 +22504,16 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Atividade @despertador gênesis Dora pacote de iluminação 1 Atividade"
   },
   Task_73673_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_73674_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_73676_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_73677_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_73679_Desc = {
     Text = "Obtenha a Dora Primordial ao ativar o nível 6"
@@ -22038,34 +22568,34 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   },
   Task_73889_Name = {Text = "Alvo"},
   Task_74202_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_74203_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_74204_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_74205_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_74206_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_74207_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_74208_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_74210_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_74211_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_74212_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_74222_Desc = {
     Text = "Completar a consciência do errante \"Dia da Coroação\""
@@ -22074,7 +22604,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Realeza Eterna"
   },
   Task_74223_Desc = {
-    Text = "Complete o evento de investigação \"Retorno à Cidade Nebulosa\" na dificuldade Difícil"
+    Text = "Concluir o evento de investigação \"Retorno à Cidade da Névoa\" em dificuldade difícil"
   },
   Task_74223_Name = {
     Text = "Não se perca na noite cinzenta·Difícil"
@@ -22089,10 +22619,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Eco do vazio IV"
   },
   Task_74225_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_74225_Desc2 = {
-    Text = "Complete o evento de investigação \"Retorno à Cidade Nebulosa\""
+    Text = "Concluir o evento de investigação\"Retorno à Cidade da Névoa\""
   },
   Task_74225_Name2 = {
     Text = "Não se perca na noite cinzenta"
@@ -22116,10 +22646,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Eco do vazio II"
   },
   Task_74228_Desc = {
-    Text = "Resonou 8 vezes no evento de investigação \"@1@2\""
+    Text = "Ressoe 8 vezes no evento de investigação \"@1@2\""
   },
   Task_74228_Desc2 = {
-    Text = "Resonou 8 vezes no evento de investigação \"Retorno à Cidade Nebulosa\"."
+    Text = "Resoou 8 vezes no evento de investigação \"Retorno à Cidade da Névoa\""
   },
   Task_74228_Name2 = {
     Text = "Eco do vazio III"
@@ -22147,7 +22677,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Finalizar o Capítulo 2 da história \"Reverter o Turno\""
   },
   Task_74333_UnlockCondDesc = {
-    Text = "Desbloqueado após coletar \"Maravilhas Redondas: Pontuação chega a 1200\""
+    Text = "Desbloqueado após receber\"Turno ímpar: Pontuação atingir 1200\""
   },
   Task_74334_Desc = {
     Text = "Finalizar o prólogo da história \"Reverter o turno\""
@@ -22156,7 +22686,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Finalizar o capítulo 3 da história \"Reverter o turno\""
   },
   Task_74335_UnlockCondDesc = {
-    Text = "Desbloqueado após coletar \"Maravilhas Redondas: Pontuação chega a 2400\""
+    Text = "Desbloqueado após receber\"Turno Ímpar: Pontuação de 2400\""
   },
   Task_74342_Desc = {
     Text = "Jogue 25 cartas com um personagem do tipo Guardião"
@@ -23359,7 +23889,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Jogue 825 cartas com um personagem do tipo Guardião"
   },
   Task_75738_Desc = {
-    Text = "Complete \"Headless Corpse\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Corpo Sem Cabeça\""
   },
   Task_75739_Desc = {
     Text = "Concluir qualquer dificuldade de \"Retornar ao Mar Cinzento\""
@@ -23374,52 +23904,52 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Isso e Ela\""
   },
   Task_76237_Desc = {
-    Text = "Concluir o Capítulo 1 da Crônica das Estrelas, 1-5, na dificuldade difícil"
+    Text = "Concluir o Capítulo 1 do Capítulo das Estrelas, 1-5, na Dificuldade"
   },
   Task_76238_Desc = {
-    Text = "Concluir o capítulo final \"Fim do longo sonho\""
+    Text = "Concluir o Capítulo Esquecido: Final \"O Fim de um Longo Sonho\""
   },
   Task_76239_Desc = {
-    Text = "Concluir o Capítulo 1 da Crônica das Estrelas 1-6"
+    Text = "Concluir o Capítulo 1 do Capítulo das Estrelas 1-6"
   },
   Task_76240_Desc = {
-    Text = "Concluir o Capítulo Final 9-3 na dificuldade difícil"
+    Text = "Concluir o Capítulo Esquecido: Final 9-3 na Dificuldade"
   },
   Task_76241_Desc = {
-    Text = "Concluir o Capítulo Final \"Quando o longo sonho termina\" na dificuldade difícil"
+    Text = "Concluir o Capítulo Esquecido: Final \"O Fim de um Longo Sonho\" na Dificuldade"
   },
   Task_76242_Desc = {
-    Text = "Concluir o capítulo final \"Quando o sonho longo termina\""
+    Text = "Concluir o Capítulo Esquecido: Final \"O Fim de um Longo Sonho\""
   },
   Task_76243_Desc = {
-    Text = "Concluir o Capítulo 1 da Crônica das Estrelas \"Retorno à Cidade da Névoa\" na dificuldade difícil"
+    Text = "Concluir o Capítulo 1 do Capítulo das Estrelas \"Retorno à Cidade Neblinosa\" na Dificuldade"
   },
   Task_76244_Desc = {
-    Text = "Concluir o Capítulo 1 da Crônica das Estrelas \"Retorno à Cidade da Névoa\" na dificuldade Difícil"
+    Text = "Concluir o Capítulo 1 do Capítulo das Estrelas \"Retorno à Cidade Neblinosa\" na Dificuldade"
   },
   Task_76245_Desc = {
-    Text = "Concluir o Capítulo Final 9-4"
+    Text = "Concluir o Capítulo Esquecido: Final 9-4"
   },
   Task_76246_Desc = {
-    Text = "Concluir o Capítulo 1 da Crônica das Estrelas 1-6"
+    Text = "Concluir o Capítulo 1 do Capítulo das Estrelas 1-6"
   },
   Task_76247_Desc = {
-    Text = "Concluir o Capítulo 1 da Crônica das Estrelas \"Retorno à Cidade da Névoa\""
+    Text = "Concluir Capítulo das Estrelas 1-14"
   },
   Task_76248_Desc = {
-    Text = "Concluir o Capítulo 1 da Crônica das Estrelas 1-5 na dificuldade difícil"
+    Text = "Concluir o Capítulo 1 do Capítulo das Estrelas, 1-5, na Dificuldade"
   },
   Task_76249_Desc = {
-    Text = "Concluir o Capítulo Final \"Quando o longo sonho termina\" na dificuldade difícil"
+    Text = "Concluir o Capítulo Esquecido: Final \"O Fim de um Longo Sonho\" na Dificuldade"
   },
   Task_76250_Desc = {
-    Text = "Concluir o Capítulo Final 9-3 na dificuldade difícil"
+    Text = "Concluir o Capítulo Esquecido: Final 9-3 na Dificuldade"
   },
   Task_76251_Desc = {
-    Text = "Concluir o Capítulo Final 9-4"
+    Text = "Concluir o Capítulo Esquecido: Final 9-4"
   },
   Task_76252_Desc = {
-    Text = "Concluir o Capítulo 1 da Crônica das Estrelas \"Retorno à Cidade da Névoa\""
+    Text = "Concluir Capítulo das Estrelas 1-14"
   },
   Task_76339_Desc = {
     Text = "Concluir qualquer dificuldade de \"Volte ao Mar Cinzento\""
@@ -23428,10 +23958,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Loja da Bruxa · Loucura"
   },
   Task_76341_Desc = {
-    Text = "Complete \"Caçada Noturna Chuvosa\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Caçada na Noite Chuvosa\""
   },
   Task_76342_Desc = {
-    Text = "Complete \"Pântano Demônio Fétido\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Demônio do Pântano\""
   },
   Task_76343_Desc = {
     Text = "Concluir qualquer dificuldade de \"É isso e ela\""
@@ -23446,7 +23976,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Troque e obtenha 150 itens em \"Tesouro Deslumbrante\""
   },
   Task_76347_Desc = {
-    Text = "Limpe o \"Cadáver Sem Cabeça\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"corpo sem cabeça\""
   },
   Task_76348_Desc = {
     Text = "Concluir qualquer dificuldade de \"Caçada na Noite Chuvosa\""
@@ -23455,7 +23985,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Completar o nível de loucura de \"Ela e Isso\""
   },
   Task_76350_Desc = {
-    Text = "Complete \"Retorno ao Mar Cinzento\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Volte ao Mar Cinzento\""
   },
   Task_76351_Desc = {
     Text = "Obtenha 150 itens através do intercâmbio em \"Coleção Rara\""
@@ -23482,29 +24012,29 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Loja da Bruxa · Concluir"
   },
   Task_76359_Desc = {
-    Text = "Complete \"Headless Corpse\" em qualquer nível de dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Corpo Sem Cabeça\""
   },
   Task_77674_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_77674_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_77675_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_77675_Name = {Text = "1 Vitória"},
+  Task_77675_Name = {Text = "1 vitória"},
   Task_77676_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_77676_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_77677_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_77677_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_78106_Desc = {
     Text = "Usar \"Roda em Torno de Ramona\" para obter 6 vitórias"
@@ -23597,7 +24127,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Corpo Desperto"
   },
   Task_78140_Desc = {
-    Text = "Use \"24\" para alcançar 6 vitórias"
+    Text = "Use \"24\" para obter 6 vitórias"
   },
   Task_78141_Desc = {
     Text = "Usar \"Casiah\" para obter 6 vitórias"
@@ -23609,7 +24139,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Gólias\" para obter 6 vitórias"
   },
   Task_78144_Desc = {
-    Text = "Use \"24\" para alcançar 10 vitórias"
+    Text = "Use \"24\" para obter 10 vitórias"
   },
   Task_78145_Desc = {
     Text = "Usar \"Tábua das Palavras Divinas\" para obter 6 vitórias"
@@ -23642,7 +24172,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Determinação do Bacalhau de Prata\" para obter 6 vitórias"
   },
   Task_78155_Desc = {
-    Text = "Usando \"Ganância\" para alcançar 6 vitórias"
+    Text = "Use \"Ganância\" para obter 6 vitórias"
   },
   Task_78159_Desc = {
     Text = "Usar \"Mingwu\" para obter 6 vitórias"
@@ -23795,7 +24325,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Esperar até a montanha de neve derreter\" para obter 6 vitórias"
   },
   Task_78216_Desc = {
-    Text = "Use \"Hope\" to achieve 6 victories"
+    Text = "Use \"Esperança\" para obter 6 vitórias"
   },
   Task_78217_Desc = {
     Text = "Usar \"Noite Eterna e Aurora\" para obter 6 vitórias"
@@ -24122,10 +24652,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "A afinidade de Castor atingiu o nível 10"
   },
   Task_78366_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78367_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78368_Desc = {
     Text = "Ao obter o Pássaro Shartak, ative 6"
@@ -24182,13 +24712,13 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Atividade @despertador Pollux pacote de iluminação 2 Atividade"
   },
   Task_78375_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78379_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78380_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78382_Desc = {
     Text = "Obtenha Aracne ativando o Nível 6"
@@ -24209,34 +24739,34 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Evento @Despertador Arachne, Pacote de Iluminação 2"
   },
   Task_78384_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78385_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78390_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78391_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78394_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78395_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78396_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78397_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78400_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78401_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78402_Desc = {
     Text = "Obtenha Pikman ao ativar 6"
@@ -24275,37 +24805,37 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Evento @ pacote de despertar Castor 2"
   },
   Task_78409_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78415_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78416_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78418_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78419_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78421_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78423_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78424_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78426_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78429_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78430_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78431_Desc = {
     Text = "Obtenha Calab ao ativar 2"
@@ -24326,10 +24856,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Evento @ pacote de despertar Carab 2"
   },
   Task_78435_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78436_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78437_Desc = {
     Text = "Obtenha Afogamonte ao ativar o nível 2"
@@ -24350,7 +24880,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Evento @Despertador Clementine, Pacote de Iluminação 2"
   },
   Task_78440_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78441_Desc = {
     Text = "Obtenha a Clarimundo ao ativar o nível 6"
@@ -24362,16 +24892,16 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Evento @despertador Clementine pacote de iluminação 2 Evento"
   },
   Task_78446_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78447_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78449_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78450_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78451_Desc = {
     Text = "Obtenha faraó negro ao ativar 2"
@@ -24383,22 +24913,22 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Atividade @despertador faraó negro pacote de iluminação 2 Atividade"
   },
   Task_78453_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78458_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78459_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78460_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78466_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78468_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78470_Desc = {
     Text = "Obtenha faraó negro ao ativar 6"
@@ -24428,13 +24958,13 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Evento @Despertador de Lantigos, Pacote de Iluminação 2 Evento"
   },
   Task_78481_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78483_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78484_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78485_Desc = {
     Text = "Obtenha urubu ao ativar 2"
@@ -24464,16 +24994,16 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Evento @Despertador Avergamont, Pacote de Iluminação 2"
   },
   Task_78488_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78489_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78492_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78493_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78495_Desc = {
     Text = "Obter Kupersante ativa a iluminação 6"
@@ -24485,10 +25015,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Atividade @despertador Kpersang pacote de iluminação 2 Atividade"
   },
   Task_78496_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78497_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78499_Desc = {
     Text = "Obter Kupersante ativa a iluminação 2"
@@ -24500,16 +25030,16 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Atividade @despertador Kper Sanga pacote de iluminação 2 Atividade"
   },
   Task_78573_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78574_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78576_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78577_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78599_Desc = {
     Text = "Vença a Batalha Final em 13 turnos"
@@ -24559,44 +25089,11 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   Task_78730_Desc = {
     Text = "Maré Sombria e Sons de Insetos IV"
   },
-  Task_78740_Desc = {
-    Text = "Obtenha o Gênesis Senhor do Sono ao ativar o nível 6"
-  },
-  Task_78740_Name = {
-    Text = "Obtenha o Gênesis Senhor do Sono ativando o Nível 6"
-  },
-  Task_78740_UnlockCondDesc = {
-    Text = "Evento @Despertador do Gênesis - Pacote de Iluminação do Senhor Adormecido 2"
-  },
-  Task_78741_Desc = {
-    Text = "O nível de afinidade do Senhor do Sono - Gênesis atingiu o nível 10"
-  },
-  Task_78742_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_78743_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_78745_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_78746_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
-  },
-  Task_78748_Desc = {
-    Text = "Obtenha o Gênesis Senhor do Sono ao ativar o modo 2"
-  },
-  Task_78748_Name = {
-    Text = "Obtenha o Gênesis Senhor do Sono ao ativar o modo Iluminação 2"
-  },
-  Task_78748_UnlockCondDesc = {
-    Text = "Evento @Despertador do Gênesis - Pacote de Iluminação do Senhor Adormecido 2"
-  },
   Task_78763_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78764_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78766_Desc = {
     Text = "Obtenha a Gênesis Dama do Mar Profundo ao ativar 2"
@@ -24620,76 +25117,76 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "O nível de afinidade da Dama do Mar Profundo atingiu o nível 10"
   },
   Task_78769_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_78770_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_79259_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_79259_Name = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_79283_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_79283_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_79284_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_79284_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_79285_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_79285_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_79286_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_79286_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_79287_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_79287_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_79288_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_79288_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_79289_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_79289_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_79290_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_79290_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_79291_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_79291_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_79292_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_79292_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_79304_Desc = {
     Text = "Usar \"Primeiro Encontro Imaculado\" para obter 1 vitória"
@@ -24800,7 +25297,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Sabedoria do Rato\" para obter 6 vitórias"
   },
   Task_79340_Desc = {
-    Text = "Ganhe seis vezes usando \"Glutonaria\""
+    Text = "Use \"Gula\" para obter 6 vitórias"
   },
   Task_79341_Desc = {
     Text = "Usar \"Ritual da Imortalidade\" para obter 6 vitórias"
@@ -24908,7 +25405,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Pequeno Desejo\" para obter 6 vitórias"
   },
   Task_79376_Desc = {
-    Text = "Ganhe três vezes usando \"Glutonaria\""
+    Text = "Use \"Gula\" para obter 3 vitórias"
   },
   Task_79377_Desc = {
     Text = "Usar \"Ritual do Mar\" para obter 1 vitória"
@@ -24917,7 +25414,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Usar \"Quarto Movimento\" para obter 3 vitórias"
   },
   Task_79379_Desc = {
-    Text = "Ganhe uma vez usando \"Glutonaria\""
+    Text = "Use \"Gula\" para obter 1 vitória"
   },
   Task_79380_Desc = {
     Text = "Usar \"A Resposta da Porta\" para obter 3 vitórias"
@@ -24962,7 +25459,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Ultra Domínio para vencer em \"Cura do Medo\" uma vez"
   },
   Task_79489_Desc = {
-    Text = "Limpar \"Renascimento\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"renascimento\""
   },
   Task_79490_Desc = {
     Text = "Cura do Medo · Concluir Fase"
@@ -24983,7 +25480,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir \"Mundo em Chamas\" no modo de dificuldade Loucura"
   },
   Task_79496_Desc = {
-    Text = "Limpar \"Tempo da Invasão dos Sonhos\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"hora do sonho invasor\""
   },
   Task_79497_Desc = {
     Text = "Concluir qualquer dificuldade de \"Clínica de Memória\""
@@ -25013,7 +25510,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Renascimento\""
   },
   Task_79506_Desc = {
-    Text = "Limpar \"Moth to Flame\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura da\"Mariposa do fogo\""
   },
   Task_79507_Desc = {
     Text = "Completar todas as tarefas de \"Cura do Medo · Concluir\""
@@ -25022,7 +25519,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Momento do Sonho Invasor\""
   },
   Task_79509_Desc = {
-    Text = "Limpar \"Clínica da Memória\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura da\"Clínica de Memória\""
   },
   Task_79747_Desc = {
     Text = "Obter Clementine"
@@ -25043,76 +25540,76 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   },
   Task_80220_Name = {Text = "Alvo"},
   Task_80221_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_80221_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_80222_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_80222_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_80223_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_80223_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_80224_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_80224_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_80225_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_80225_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_80226_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_80226_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_80227_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_80227_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_80228_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_80228_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_80229_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_80229_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_80230_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_80230_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_80231_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_80231_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_80232_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_80232_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_80233_Desc = {
     Text = "Confirmar \"Ramona\""
@@ -25151,40 +25648,40 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   },
   Task_80241_Name = {Text = "Alvo"},
   Task_80286_Desc = {
-    Text = "Concluir o Capítulo 2 da Crônica das Estrelas 2-9"
+    Text = "Concluir o Capítulo 2 do Capítulo das Estrelas 2-9"
   },
   Task_80287_Desc = {
-    Text = "Concluir o Capítulo 2 da Crônica das Estrelas, 2-6, na dificuldade difícil"
+    Text = "Concluir o Capítulo 2 do Capítulo das Estrelas, 2-6, na Dificuldade"
   },
   Task_80288_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_80288_Desc2 = {
-    Text = "Complete o evento de investigação \"Metamorfose\""
+    Text = "Concluir o evento de investigação\"Metamorfose\""
   },
   Task_80288_Name2 = {
     Text = "Ouça o zumbido do universo"
   },
   Task_80289_Desc = {
-    Text = "Complete o evento de investigação \"Metamorfose\" na dificuldade difícil"
+    Text = "Concluir o evento de investigação\"Metamorfose\"em dificuldade difícil"
   },
   Task_80289_Name = {
     Text = "Ouça o zumbido do universo·Difícil"
   },
   Task_80290_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_80291_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_80292_Desc = {
-    Text = "Concluir o Capítulo 2 da Crônica das Estrelas \"Metamorfose\""
+    Text = "Concluir Capítulo das Estrelas 2-18"
   },
   Task_80293_Desc = {
-    Text = "Concluir o Capítulo 2 da Crônica das Estrelas \"Metamorfose\" na dificuldade difícil"
+    Text = "Concluir o Capítulo 2 do Capítulo das Estrelas \"Metamorfose\" na Dificuldade"
   },
   Task_80294_Desc = {
-    Text = "Concluir o Capítulo 2 da Crônica das Estrelas 2-6 na dificuldade difícil"
+    Text = "Concluir o Capítulo 2 do Capítulo das Estrelas, 2-6, na Dificuldade"
   },
   Task_80295_Desc = {
     Text = "Ressoe 9 vezes no evento de investigação \"@1@2\""
@@ -25208,78 +25705,78 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Ressoe 3 vezes no evento de investigação \"@1@2\""
   },
   Task_80297_Desc2 = {
-    Text = "Ressonância 3 vezes no evento de investigação \"Transformação\""
+    Text = "Ressoe 3 vezes no evento de investigação \"Metamorfose\""
   },
   Task_80297_Name2 = {
     Text = "Eco da evolução"
   },
   Task_80298_Desc = {
-    Text = "Concluir o Capítulo 2 da Crônica das Estrelas 2-9"
+    Text = "Concluir o Capítulo 2 do Capítulo das Estrelas 2-9"
   },
   Task_80299_Desc = {
-    Text = "Ressonar 11 vezes no evento de investigação \"@1@2\""
+    Text = "Ressoe 11 vezes no evento de investigação \"@1@2\""
   },
   Task_80299_Desc2 = {
-    Text = "Ressoe 11 vezes no evento de investigação \"Metamorfose\""
+    Text = "Resonou 11 vezes no evento de investigação \"Metamorfose\""
   },
   Task_80299_Name2 = {
     Text = "Eco da evolução IV"
   },
   Task_80300_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_80301_Desc = {
-    Text = "Concluir o Capítulo 2 da Crônica das Estrelas \"Metamorfose\""
+    Text = "Concluir Capítulo das Estrelas 2-18"
   },
   Task_80302_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_80303_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_80304_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_80305_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_80306_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_80307_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_80309_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_80310_Desc = {
-    Text = "Concluir o Capítulo 2 da Crônica das Estrelas \"Metamorfose\" na dificuldade difícil"
+    Text = "Concluir o Capítulo 2 do Capítulo das Estrelas \"Metamorfose\" na Dificuldade"
   },
   Task_80419_Name = {
     Text = "Reconcluir Crônica das Estrelas 2-18"
   },
   Task_80433_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_80433_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_80434_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_80434_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_80435_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_80435_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_80436_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_80436_Name = {Text = "1 Vitória"},
+  Task_80436_Name = {Text = "1 vitória"},
   Task_80993_Desc = {
     Text = "Ferramentas de limpeza atingiram"
   },
@@ -25308,7 +25805,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Ferramentas de limpeza atingiram"
   },
   Task_81000_Desc = {
-    Text = "Login Cumulativo por 6 dias"
+    Text = "Login acumulado 6 dias"
   },
   Task_81001_Desc = {
     Text = "Concluir qualquer operação de investigação 1 vez"
@@ -25317,7 +25814,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Recordar e Limpar"
   },
   Task_81002_Desc = {
-    Text = "Faça login por 3 dias acumulados"
+    Text = "Login acumulado 3 dias"
   },
   Task_81003_Desc = {
     Text = "Ferramentas de limpeza atingiram"
@@ -25338,22 +25835,22 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Desinfecção dimensional"
   },
   Task_81008_Desc = {
-    Text = "Faça login por 5 dias acumulados"
+    Text = "Login acumulado 5 dias"
   },
   Task_81009_Desc = {
-    Text = "Conecte-se por um total de 7 dias"
+    Text = "Login acumulado 7 dias"
   },
   Task_81010_Desc = {
     Text = "Ferramentas de limpeza atingiram"
   },
   Task_81011_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_81012_Desc = {
-    Text = "Conecte-se por um total de 4 dias"
+    Text = "Login acumulado 4 dias"
   },
   Task_81013_Desc = {
-    Text = "Conecte-se por um total de 2 dias"
+    Text = "Login acumulado 2 dias"
   },
   Task_81014_Desc = {
     Text = "Ferramentas de limpeza atingiram"
@@ -25404,7 +25901,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Ultra Domínio para vencer em \"Navegação Misteriosa do Mar Profundo\" duas vezes"
   },
   Task_81092_Desc = {
-    Text = "Limpe \"Sextante Antigo\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura do\"Sextante Antigo\""
   },
   Task_81093_Desc = {
     Text = "Conclua o percurso \"Última Navegação\" de O Errante"
@@ -25461,7 +25958,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Ultra Domínio para vencer 1 vez em \"Navegação Misteriosa do Mar Profundo\""
   },
   Task_81111_Desc = {
-    Text = "Limpar \"Elegia Final\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Elegia Final\""
   },
   Task_81112_Desc = {
     Text = "Mistério do Mar Profundo · Conclusão"
@@ -25509,7 +26006,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Derrote o BOSS 7 N vezes"
   },
   Task_81774_Name = {
-    Text = "Derrote Todos os Chefes"
+    Text = "Matar todos os BOSS"
   },
   Task_81775_Name = {
     Text = "Derrote o BOSS 3 N vezes"
@@ -25524,19 +26021,19 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Derrote o BOSS 4 N vezes"
   },
   Task_81779_Name = {
-    Text = "Derrote o CHEFE 5 vezes"
+    Text = "Derrote o BOSS 5 N vezes"
   },
   Task_84111_Name = {
     Text = "Reconcluir o nível secundário normal 4 de Kupersante"
   },
   Task_84143_Desc = {
-    Text = "Login Cumulativo por 2 dias"
+    Text = "Login acumulado 2 dias"
   },
   Task_84144_Desc = {
     Text = "Login acumulado 3 dias"
   },
   Task_84145_Desc = {
-    Text = "Login Cumulativo por 2 dias"
+    Text = "Login acumulado 2 dias"
   },
   Task_84146_Desc = {
     Text = "Login acumulado 5 dias"
@@ -25545,7 +26042,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Login acumulado 8 dias"
   },
   Task_84148_Desc = {
-    Text = "Login Cumulativo por 2 dias"
+    Text = "Login acumulado 2 dias"
   },
   Task_84149_Desc = {
     Text = "Login acumulado 5 dias"
@@ -25572,7 +26069,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Login acumulado 6 dias"
   },
   Task_84157_Desc = {
-    Text = "Login Cumulativo por 2 dias"
+    Text = "Login acumulado 2 dias"
   },
   Task_84158_Desc = {
     Text = "Login acumulado 4 dias"
@@ -25584,7 +26081,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Login acumulado 1 dia"
   },
   Task_84161_Desc = {
-    Text = "Login Cumulativo de 7 Dias"
+    Text = "Login acumulado 7 dias"
   },
   Task_84162_Desc = {
     Text = "Login acumulado 5 dias"
@@ -25599,7 +26096,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Login acumulado 8 dias"
   },
   Task_84166_Desc = {
-    Text = "Login Cumulativo de 7 Dias"
+    Text = "Login acumulado 7 dias"
   },
   Task_84167_Desc = {
     Text = "Login acumulado 4 dias"
@@ -25620,29 +26117,29 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Login acumulado 3 dias"
   },
   Task_84323_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_84323_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_84324_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_84324_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_84325_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_84325_Name = {Text = "1 Vitória"},
+  Task_84325_Name = {Text = "1 vitória"},
   Task_84326_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_84326_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_84349_Desc = {
-    Text = "Complete a errância da consciência \"A Última Navegação\""
+    Text = "Concluir a Navegação na consciência \"Última navegação\""
   },
   Task_84349_Name = {
     Text = "Perseguindo Estrelas e a Orientação do Abismo"
@@ -25702,16 +26199,16 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Mensageiro da Vela\""
   },
   Task_88963_Desc = {
-    Text = "Complete a \"Areia Sem Fim\" na dificuldade de Loucura"
+    Text = "Completar o nível de loucura de\"Areia Infinita\""
   },
   Task_88964_Desc = {
-    Text = "Complete o \"Tolo\" na dificuldade de Loucura"
+    Text = "Completar o nível de loucura de\"insano\""
   },
   Task_88965_Desc = {
-    Text = "Limpe o \"Sonho de Ontem\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"sonho de ontem\""
   },
   Task_88966_Desc = {
-    Text = "Complete a \"Jornada Solitária\" na dificuldade de Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Jornada Solitária\""
   },
   Task_88967_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer em \"Voo sobre o Céu Azul\" duas vezes"
@@ -25750,52 +26247,52 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Tolo\""
   },
   Task_89577_Desc = {
-    Text = "Login Cumulativo: 12 Dias"
+    Text = "Login acumulado 12 dias"
   },
   Task_89578_Desc = {
-    Text = "Conecte-se por um total de 15 dias"
+    Text = "Login acumulado 15 dias"
   },
   Task_89579_Desc = {
-    Text = "Conecte-se por um total de 2 dias"
+    Text = "Login acumulado 2 dias"
   },
   Task_89580_Desc = {
-    Text = "Conecte-se por um total de 10 dias"
+    Text = "Login acumulado 10 dias"
   },
   Task_89581_Desc = {
-    Text = "Login Cumulativo: 11 Dias"
+    Text = "Login acumulado 11 dias"
   },
   Task_89582_Desc = {
-    Text = "Faça login por 3 dias acumulados"
+    Text = "Login acumulado 3 dias"
   },
   Task_89583_Desc = {
-    Text = "Login Cumulativo por 6 dias"
+    Text = "Login acumulado 6 dias"
   },
   Task_89584_Desc = {
-    Text = "Login realizado por um total de 16 dias"
+    Text = "Login acumulado 16 dias"
   },
   Task_89585_Desc = {
-    Text = "Conecte-se por um total de 4 dias"
+    Text = "Login acumulado 4 dias"
   },
   Task_89586_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_89587_Desc = {
-    Text = "Conecte-se por um total de 7 dias"
+    Text = "Login acumulado 7 dias"
   },
   Task_89588_Desc = {
-    Text = "Login Cumulativo de 14 Dias"
+    Text = "Login acumulado 14 dias"
   },
   Task_89589_Desc = {
-    Text = "Conecte-se por um total de 8 dias"
+    Text = "Login acumulado 8 dias"
   },
   Task_89590_Desc = {
-    Text = "Faça login por 5 dias acumulados"
+    Text = "Login acumulado 5 dias"
   },
   Task_89591_Desc = {
-    Text = "Login Cumulativo: 13 Dias"
+    Text = "Login acumulado 13 dias"
   },
   Task_89592_Desc = {
-    Text = "Login realizado por um total de 9 dias"
+    Text = "Login acumulado 9 dias"
   },
   Task_89844_Desc = {
     Text = "Despertar do pacto da trilha do destino pela primeira vez ({s1}/1)"
@@ -25816,27 +26313,27 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir missão para receber Voucher de Roupa Fantasma"
   },
   Task_90036_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_90036_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_90037_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_90037_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_90038_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_90038_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_90039_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_90039_Name = {Text = "1 Vitória"},
+  Task_90039_Name = {Text = "1 vitória"},
   Task_90495_Desc = {
     Text = "Concluir Ensino prático·Pensamentos do Caos"
   },
@@ -25849,14 +26346,8 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   Task_90867_Desc = {
     Text = "Miríade de Desejos I"
   },
-  Task_90868_Desc = {
-    Text = "Texto Temporário · Livre"
-  },
   Task_90869_Desc = {
     Text = "Elegia do Crânio VII"
-  },
-  Task_90870_Desc = {
-    Text = "Texto Temporário IV"
   },
   Task_90871_Desc = {
     Text = "Destino Conjugado III"
@@ -25869,9 +26360,6 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   },
   Task_90874_Desc = {
     Text = "Texto temporário Ⅵ"
-  },
-  Task_90875_Desc = {
-    Text = "Texto Temporário I"
   },
   Task_90876_Desc = {
     Text = "Texto temporário · Gratuito"
@@ -25894,17 +26382,8 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   Task_90882_Desc = {
     Text = "Caminho Conjugado II"
   },
-  Task_90883_Desc = {
-    Text = "Texto Temporário V"
-  },
   Task_90884_Desc = {
     Text = "Elegia do Crânio V"
-  },
-  Task_90885_Desc = {
-    Text = "Texto Temporário VI"
-  },
-  Task_90886_Desc = {
-    Text = "Texto Temporário VII"
   },
   Task_90887_Desc = {
     Text = "Caminho Conjugado VI"
@@ -25926,9 +26405,6 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   },
   Task_90893_Desc = {
     Text = "Texto temporário Ⅱ"
-  },
-  Task_90894_Desc = {
-    Text = "Texto Temporário III"
   },
   Task_90895_Desc = {
     Text = "Destinos ConjugadosVII"
@@ -25960,11 +26436,8 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   Task_90904_Desc = {
     Text = "Miríade de Desejos VII"
   },
-  Task_90905_Desc = {
-    Text = "Texto Temporário II"
-  },
   Task_91028_Desc = {
-    Text = "Completar \"Coroa do Guerreiro\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Coroa do Guerreiro\""
   },
   Task_91029_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer em \"Caça Sagrada\" uma vez"
@@ -26033,16 +26506,16 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Completar todas as conquistas de \"Caça Sagrada · Finalizar\""
   },
   Task_91051_Desc = {
-    Text = "Completar \"Chifre da Expedição\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura da\"Corneta de Expedição\""
   },
   Task_91052_Desc = {
-    Text = "Completar \"Triunfo Glorioso\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Triunfo Glorioso\""
   },
   Task_91053_Desc = {
     Text = "Caça Sagrada · Domínio"
   },
   Task_91054_Desc = {
-    Text = "Completar \"Caçador Feroz\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Caçador Feroz\""
   },
   Task_91055_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer em \"Caçada Sagrada\" duas vezes"
@@ -26076,34 +26549,34 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   },
   Task_91335_Name = {Text = "Alvo"},
   Task_91336_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_91336_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_91337_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_91337_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_91338_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_91338_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_91339_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_91339_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_91340_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_91340_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_91341_Desc = {
     Text = "Destruir a \"obra\" de Pikman"
@@ -26118,137 +26591,137 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
   },
   Task_91343_Name = {Text = "Alvo"},
   Task_91344_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_91344_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_91345_Desc = {
     Text = "Derrote o corpo dissoluto"
   },
   Task_91345_Name = {Text = "Alvo"},
   Task_91346_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_91346_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_91347_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_91347_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_91348_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_91348_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_91349_Desc = {
     Text = "Repele Golias e destrói o círculo mágico"
   },
   Task_91349_Name = {Text = "Alvo"},
   Task_91350_Desc = {
-    Text = "Complete sem acionar a Gnose de Emergência"
+    Text = "Não acione o conhecimento emergencial"
   },
   Task_91350_Name = {
-    Text = "Passagem Perfeita"
+    Text = "Aprovação perfeita"
   },
   Task_91351_Desc = {
     Text = "Derrote o mordomo Fran"
   },
   Task_91351_Name = {Text = "Alvo"},
   Task_91357_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_91358_Desc = {
-    Text = "Concluir o Capítulo 3 da Crônica das Estrelas, 3-5"
+    Text = "Concluir o Capítulo das Estrelas 3-5"
   },
   Task_91359_Desc = {
-    Text = "Complete o evento de investigação \"@1@2\""
+    Text = "Concluir o evento de investigação\"@1@2\""
   },
   Task_91359_Desc2 = {
-    Text = "Complete o evento de investigação \"Festa\""
+    Text = "Concluir o evento de investigação\"Banquete\""
   },
   Task_91359_Name2 = {
     Text = "Compartilhando uma Refeição com Ossos e Espíritos"
   },
   Task_91360_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_91361_Desc = {
-    Text = "Concluir o Capítulo 3 da Crônica das Estrelas 3-5 na dificuldade difícil"
+    Text = "Concluir a Fase 3-5 do Capítulo 3 do Capítulo das Estrelas, na Dificuldade: Difícil"
   },
   Task_91362_Desc = {
-    Text = "Concluir o Capítulo 3 da Crônica das Estrelas \"Banquete Sagrado\" na dificuldade difícil"
+    Text = "Concluir o Capítulo 3 do Capítulo das Estrelas \"Satisfação\" na Dificuldade"
   },
   Task_91363_Desc = {
-    Text = "Complete o evento de investigação \"Saciamento\" na dificuldade Difícil"
+    Text = "Concluir o evento de investigação\"Banquete\"em dificuldade difícil"
   },
   Task_91363_Name = {
     Text = "Compartilhando uma Refeição com Ossos e Espíritos · Difícil"
   },
   Task_91364_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_91365_Desc = {
-    Text = "Concluir o Capítulo 3 da Crônica das Estrelas \"Farta Ceia\""
+    Text = "Concluir o Capítulo 3 do Capítulo das Estrelas \"Satisfação\""
   },
   Task_91366_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_91367_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_91368_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_91370_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_91371_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_91372_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_91373_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_91379_Desc = {
-    Text = "Concluir o Capítulo 3 da Crônica das Estrelas, fase 2-5, na dificuldade difícil"
+    Text = "Concluir a Fase 3-5 do Capítulo 3 do Capítulo das Estrelas, na Dificuldade: Difícil"
   },
   Task_91380_Desc = {
-    Text = "Concluir o Capítulo 3 da Crônica das Estrelas 2-5"
+    Text = "Concluir o Capítulo das Estrelas 3-5"
   },
   Task_91381_Desc = {
-    Text = "Concluir o Capítulo 3 da Crônica das Estrelas \"Banquete Sagrado\" na dificuldade difícil"
+    Text = "Concluir o Capítulo 3 do Capítulo das Estrelas \"Satisfação\" na Dificuldade"
   },
   Task_91382_Desc = {
-    Text = "Concluir o Capítulo 3 da Crônica das Estrelas \"Farta Ceia\""
+    Text = "Concluir o Capítulo 3 do Capítulo das Estrelas \"Satisfação\""
   },
   Task_91436_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_91436_Name = {Text = "1 Vitória"},
+  Task_91436_Name = {Text = "1 vitória"},
   Task_91437_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_91437_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_91438_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_91438_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_91439_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_91439_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_91720_Desc = {
     Text = "7 dias de login ({s1}/7)"
@@ -26323,13 +26796,13 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Maestria em Domínios X"
   },
   Task_94497_Desc = {
-    Text = "Complete todas as tarefas neste capítulo para reivindicar recompensas."
+    Text = "Pode ser reivindicado após concluir todas as missões deste capítulo"
   },
   Task_94497_Name = {
     Text = "Maestria em Domínios X"
   },
   Task_94498_Desc = {
-    Text = "Complete todas as tarefas neste capítulo para reivindicar recompensas."
+    Text = "Pode ser reivindicado após concluir todas as missões deste capítulo"
   },
   Task_94498_Name = {
     Text = "Maestria em Domínios IX"
@@ -26359,10 +26832,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Consumir 1800 pontos de menofim"
   },
   Task_94863_Desc = {
-    Text = "Despertou cumulativamente 100 vezes"
+    Text = "Despertar acumulado 100 vezes"
   },
   Task_94865_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_94867_Desc = {
     Text = "Valor de Treinamento Especial atinge 100 pela primeira vez"
@@ -26377,10 +26850,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Consumir 1800 pontos de Menofim"
   },
   Task_94877_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_94882_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_94885_Desc = {
     Text = "Conclua 2 semanas de provas semanais"
@@ -26389,19 +26862,19 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Conclua 1 vez o nível de teste de Catigura"
   },
   Task_94888_Desc = {
-    Text = "Use Suporte 3 vezes"
+    Text = "Usar assistência 3 vezes"
   },
   Task_94891_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_94895_Desc = {
     Text = "Valor de Treinamento Especial da Zona de Desastre de Fusão atinge 100"
   },
   Task_94898_Desc = {
-    Text = "Despertou cumulativamente 100 vezes"
+    Text = "Despertar acumulado 100 vezes"
   },
   Task_94901_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_95192_Desc = {
     Text = "Concluir \"Sol da Superfície\" no nível de dificuldade Loucura"
@@ -26470,7 +26943,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Caçada à Cinza\" duas vezes"
   },
   Task_95214_Desc = {
-    Text = "Limpar o \"Alvo do Contrato\" na dificuldade Loucura"
+    Text = "Concluir o nível de loucura de\"Alvo do Contrato\""
   },
   Task_95215_Desc = {
     Text = "Concluir qualquer dificuldade de \"Mundo Silencioso\""
@@ -26491,7 +26964,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir \"Juramento Eterno\" no nível de dificuldade Loucura"
   },
   Task_95221_Desc = {
-    Text = "Cleare \"Luz do Mundo\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Luz que Cobre o Mundo\""
   },
   Task_95222_Desc = {
     Text = "Concluir qualquer dificuldade de \"Cântico do Purgatório\""
@@ -26500,7 +26973,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Completar todas as conquistas de \"Caçada da Cinza Extinta · Finalizar\""
   },
   Task_95224_Desc = {
-    Text = "Limpar a \"Canção do Purgatório\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Cântico do Purgatório\""
   },
   Task_95225_Desc = {
     Text = "Caçada da Cinza Extinta · Finalizar"
@@ -26541,28 +27014,28 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir \"Reino Minúsculo\" na dificuldade de loucura"
   },
   Task_95535_Desc = {
-    Text = "Cleare \"A Primeira Rosa\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Primeira Rosa\""
   },
   Task_95536_Desc = {
     Text = "Vencer o nível de loucura \"De mãos dadas\""
   },
   Task_95537_Desc = {
-    Text = "Limpar os \"Cantos Florescentes\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Poema em Flor\""
   },
   Task_95543_Desc = {
-    Text = "Complete \"The First Rose\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Primeira Rosa\""
   },
   Task_95544_Desc = {
-    Text = "Limpar \"De Mãos Dadas\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Mãos Dadas\""
   },
   Task_95545_Desc = {
-    Text = "Complete \"The Poem of Blooming\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Poema Florescente\""
   },
   Task_95546_Desc = {
-    Text = "Complete \"Cinzas\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Cinzas\""
   },
   Task_95547_Desc = {
-    Text = "Limpar \"Pequeno Reino\" em qualquer dificuldade"
+    Text = "Concluir qualquer dificuldade de \"Pequeno Reino\""
   },
   Task_95830_Desc = {
     Text = "Banquete de Almas · Domínio"
@@ -26574,7 +27047,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Perfumaria de Húmus\""
   },
   Task_95833_Desc = {
-    Text = "Cleare \"Fragrância Fúngica\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Perfumaria de Húmus\""
   },
   Task_95834_Desc = {
     Text = "Concluir qualquer dificuldade de \"Ativar o caixão do sono profundo\""
@@ -26592,10 +27065,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Atividade @despertador Dullerain pacote de iluminação 2 Atividade"
   },
   Task_95837_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_95838_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_95839_Desc = {
     Text = "Concluir qualquer dificuldade de \"Ativar o caixão do sono profundo\""
@@ -26607,7 +27080,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio da Carne para vencer em \"Festa Devoradora de Espíritos\" uma vez"
   },
   Task_95842_Desc = {
-    Text = "Cleare \"Rendição de Carne Óssea\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Separação do sangue e da carne\""
   },
   Task_95843_Desc = {
     Text = "Concluir \"Banquete do Espírito\" na dificuldade de loucura"
@@ -26628,7 +27101,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Completar todas as tarefas de \"Banquete das Almas·Finalizar\""
   },
   Task_95849_Desc = {
-    Text = "Limpar a \"Abertura do Caixão\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura\"Ativar o caixão do sono profundo\""
   },
   Task_95850_Desc = {
     Text = "Obtenha Dulsayn ao ativar 6"
@@ -26673,56 +27146,56 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Caos para vencer em \"Festa Devoradora de Espíritos\" duas vezes"
   },
   Task_95865_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_95866_UnlockCondDesc = {
-    Text = "Por favor, reivindique o pacote de presentes anterior."
+    Text = "Por favor, obtenha o pacote anterior primeiro"
   },
   Task_96333_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_96333_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_96334_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_96334_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_96335_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_96335_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_96336_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_96336_Name = {Text = "1 Vitória"},
+  Task_96336_Name = {Text = "1 vitória"},
   Task_96618_Desc = {
-    Text = "Troca 3 vezes usando Cupons de Ouro na Loja"
+    Text = "Use 3 cupons de ouro na loja"
   },
   Task_96619_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_96620_Desc = {
     Text = "Conclua 2 semanas de provas semanais"
   },
   Task_96621_Desc = {
-    Text = "Limpe 1 vez \"24\" Julgamento Caótico"
+    Text = "Concluir 1 vez a fase demo do \"24\" Caos"
   },
   Task_96622_Desc = {
-    Text = "Conclua todas as tarefas da Prova Semanal por 2 semanas"
+    Text = "Conclua todas as tarefas de provas semanais em 2 semanas"
   },
   Task_96623_Desc = {
     Text = "Concluir a Existência Transcendental 1 vez"
   },
   Task_96624_Desc = {
-    Text = "Conecte-se por um total de 15 dias"
+    Text = "Login acumulado 15 dias"
   },
   Task_96625_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_96626_Desc = {
     Text = "Conclua 2 semanas de provas semanais"
@@ -26734,19 +27207,19 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Consumir 1800 pontos de Menofim"
   },
   Task_96629_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_96630_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_96631_Desc = {
-    Text = "Troca 3 vezes usando Cupons de Ouro na Loja"
+    Text = "Use 3 cupons de ouro na loja"
   },
   Task_96632_Desc = {
     Text = "Consumir 1800 pontos de Menofim"
   },
   Task_96633_Desc = {
-    Text = "Limpe 1 vez \"24\" Julgamento Caótico"
+    Text = "Concluir 1 vez a fase demo do \"24\" Caos"
   },
   Task_96840_Desc = {
     Text = "Rolo de dimensões alternativas · Conquista"
@@ -26761,10 +27234,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"A Fúria da Alma da Linha\""
   },
   Task_96844_Desc = {
-    Text = "Complete \"Congelamento do Carnaval\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Congelamento do Carnaval\""
   },
   Task_96845_Desc = {
-    Text = "Complete \"Dança do Touro\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Dança do Touro Dourado\""
   },
   Task_96846_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer em \"Rolo de Imagem do Outro Mundo\" duas vezes"
@@ -26773,7 +27246,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Inspiração Invasora\""
   },
   Task_96848_Desc = {
-    Text = "Complete \"Espalhamento Carmesim\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Espalhamento Sangrento\""
   },
   Task_96849_Desc = {
     Text = "Concluir qualquer dificuldade de \"Propagação Sangrenta\""
@@ -26803,7 +27276,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Rolo de Dimensão Alternativa\" duas vezes"
   },
   Task_96858_Desc = {
-    Text = "Complete \"Frenesi da Alma em Linha\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Linhas de Almas Devastadoras\""
   },
   Task_96859_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer em \"Rolo do Outro Mundo\" uma vez"
@@ -26824,7 +27297,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer 1 vez em \"Rolo de Mundo Paralelo\""
   },
   Task_96865_Desc = {
-    Text = "Complete \"Infeção da Inspiração\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Inspiração Invasora\""
   },
   Task_96866_Desc = {
     Text = "Concluir qualquer dificuldade de \"Empilhamento de pesadelos\""
@@ -26842,22 +27315,22 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio da Carne para vencer em \"Rolo do Outro Mundo\" duas vezes"
   },
   Task_96871_Desc = {
-    Text = "Complete \"Transformação do Inferno\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Mudança do Inferno\""
   },
   Task_96872_Desc = {
-    Text = "Complete \"Pilha do Pesadelo\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Pilhas de Pesadelo\""
   },
   Task_96873_Desc = {
     Text = "Use um despertador do Ultra Domínio para vencer em \"Rolo de Dimensão Alternativa\" uma vez"
   },
   Task_97192_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_97193_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_97194_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_97195_Desc = {
     Text = "Passe 1 vez no nível de teste do Dulesain"
@@ -26887,7 +27360,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Passe 1 vez no nível de teste do Dulesain"
   },
   Task_97243_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_97244_Desc = {
     Text = "Conclua 2 semanas de provas semanais"
@@ -26902,7 +27375,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Ressoe 6 vezes no evento de investigação \"@1@2\""
   },
   Task_97309_Desc2 = {
-    Text = "Resonam 6 vezes no Evento de Investigação \"Glutting\""
+    Text = "Ressoe 6 vezes no evento de investigação \"Banquete\""
   },
   Task_97309_Name2 = {
     Text = "Eco da Gula III"
@@ -26911,25 +27384,25 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Ressoe 9 vezes no evento de investigação \"@1@2\""
   },
   Task_97310_Desc2 = {
-    Text = "\"Ressonância 9 vezes no evento de investigação \"Banquete\".\""
+    Text = "Ressoe 9 vezes no evento de investigação \"Banquete\""
   },
   Task_97310_Name2 = {
     Text = "Eco da Gula IV"
   },
   Task_97311_Desc = {
-    Text = "\"Ressonância 2 vezes no evento de investigação \"@1@2\".\""
+    Text = "Ressoe 2 vezes no evento de investigação \"@1@2\""
   },
   Task_97311_Desc2 = {
-    Text = "\"Ressonância 2 vezes no evento de investigação \"Banquete\".\""
+    Text = "Ressoe 2 vezes no evento de investigação \"Banquete\""
   },
   Task_97311_Name2 = {
     Text = "Eco da Gula"
   },
   Task_97312_Desc = {
-    Text = "\"Ressonância 4 vezes no evento de investigação \"@1@2\".\""
+    Text = "Ressoou 4 vezes no evento de investigação \"@1@2\""
   },
   Task_97312_Desc2 = {
-    Text = "\"Ressonância 4 vezes no evento de investigação \"Banquete\".\""
+    Text = "Ressoe 4 vezes no evento de investigação \"Banquete\""
   },
   Task_97312_Name2 = {
     Text = "Eco da Gula II"
@@ -26941,19 +27414,19 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Uma promessa, uma vigília · Ocultar"
   },
   Task_97673_Desc = {
-    Text = "Complete \"Dia Cinco\" na dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de \"Quinto dia\""
   },
   Task_97674_Desc = {
-    Text = "Complete \"Dia Um\" na dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de \"Primeiro dia\""
   },
   Task_97675_Desc = {
-    Text = "Complete \"Dia Dois\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Segundo dia\""
   },
   Task_97676_Desc = {
     Text = "Texto temporário · Finalização"
   },
   Task_97677_Desc = {
-    Text = "Complete \"Dia Sete\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Sétimo dia\""
   },
   Task_97678_Desc = {
     Text = "Use um despertador do Domínio do Caos para vencer 1 vez em \"Texto Temporário\""
@@ -26962,22 +27435,22 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Completar todas as conquistas de \"Texto Temporário · Finalizar\""
   },
   Task_97680_Desc = {
-    Text = "Complete \"Dia Dois\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Segundo dia\""
   },
   Task_97681_Desc = {
-    Text = "Complete \"Dia Sete\" na dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de\"Sétimo dia\""
   },
   Task_97682_Desc = {
-    Text = "Complete \"Dia Sete\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Sétimo dia\""
   },
   Task_97683_Desc = {
-    Text = "Complete \"Dia Seis\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Sexto dia\""
   },
   Task_97684_Desc = {
-    Text = "Complete \"Dia Um\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Primeiro dia\""
   },
   Task_97685_Desc = {
-    Text = "Complete \"Dia Três\" na dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de \"Terceiro dia\""
   },
   Task_97686_Desc = {
     Text = "Use um despertador do Ultra Domínio em \"Texto Temporário\" uma vez"
@@ -26986,40 +27459,40 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio da Carne para vencer em \"Texto Temporário\" uma vez"
   },
   Task_97688_Desc = {
-    Text = "Complete \"Dia Quatro\" na dificuldade Loucura"
+    Text = "Completar o nível de dificuldade \"Loucura\" de \"Quarto dia\""
   },
   Task_97689_Desc = {
-    Text = "Complete \"Dia Um\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Primeiro dia\""
   },
   Task_97690_Desc = {
     Text = "Use o despertador do Ultra Domínio para vencer duas vezes em \"Texto Temporário\""
   },
   Task_97691_Desc = {
-    Text = "Complete \"Dia Quatro\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Quarto dia\""
   },
   Task_97692_Desc = {
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Texto Temporário\" uma vez"
   },
   Task_97693_Desc = {
-    Text = "Complete \"Dia Três\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Terceiro dia\""
   },
   Task_97694_Desc = {
     Text = "Use um despertador do Domínio do Caos em \"Texto Temporário\" duas vezes"
   },
   Task_97695_Desc = {
-    Text = "Complete \"Dia Seis\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Sexto dia\""
   },
   Task_97696_Desc = {
     Text = "Use o despertador do Domínio da Carne duas vezes em \"Texto Temporário\""
   },
   Task_97697_Desc = {
-    Text = "Complete \"Dia Seis\" na dificuldade Loucura"
+    Text = "Completar o nível de loucura de\"Sexto dia\""
   },
   Task_97698_Desc = {
     Text = "Texto temporário · Loucura"
   },
   Task_97699_Desc = {
-    Text = "Complete \"Dia Quatro\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Quarto dia\""
   },
   Task_97700_Desc = {
     Text = "Texto temporário · Domínio"
@@ -27028,34 +27501,34 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Texto Temporário\" duas vezes"
   },
   Task_97702_Desc = {
-    Text = "Complete \"Dia Dois\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Segundo dia\""
   },
   Task_97703_Desc = {
-    Text = "Complete \"Dia Três\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Terceiro dia\""
   },
   Task_97704_Desc = {
-    Text = "Complete \"Dia Cinco\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Quinto dia\""
   },
   Task_97705_Desc = {
-    Text = "Complete \"Dia Cinco\" em qualquer dificuldade"
+    Text = "Completar qualquer nível de dificuldade de\"Quinto dia\""
   },
   Task_97855_Desc = {
     Text = "Use um despertador do Domínio da Carne para vencer uma vez em \"Novidades sob a Luz do Sol\""
   },
   Task_97856_Desc = {
-    Text = "Login Cumulativo por 6 dias"
+    Text = "Login acumulado 6 dias"
   },
   Task_97857_Desc = {
-    Text = "Conecte-se por um total de 4 dias"
+    Text = "Login acumulado 4 dias"
   },
   Task_97858_Desc = {
-    Text = "Complete \"Jardim Poético\" em dificuldade de loucura"
+    Text = "Completar o nível de loucura de\"Jardim Poético\""
   },
   Task_97859_Desc = {
     Text = "Concluir \"Paisagem dos Sonhos: Adeus, Terra do Nunca\""
   },
   Task_97860_Desc = {
-    Text = "Faça login por 3 dias acumulados"
+    Text = "Login acumulado 3 dias"
   },
   Task_97861_Desc = {
     Text = "Completar todas as conquistas de \"Novidades sob a Luz do Sol · Finalizar\""
@@ -27067,7 +27540,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Mar Profundo para vencer em \"Novidades Sob a Luz do Sol\" uma vez"
   },
   Task_97864_Desc = {
-    Text = "Complete \"De Volta ao Antigo Lugar\" em dificuldade de loucura"
+    Text = "Completar o nível de loucura de\"Revisitando o Passado\""
   },
   Task_97865_Desc = {
     Text = "Novas histórias sob a luz do sol · Conclusão"
@@ -27076,7 +27549,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Novidades ao Sol · Reino"
   },
   Task_97867_Desc = {
-    Text = "Complete \"Conto de Fadas Perfeito\" em dificuldade de loucura"
+    Text = "Completar o nível de loucura de\"Conto de Fadas Perfeito\""
   },
   Task_97868_Desc = {
     Text = "Concluir qualquer dificuldade de \"Jardim Poético\""
@@ -27088,7 +27561,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Concluir qualquer dificuldade de \"Sonho Mecânico\""
   },
   Task_97871_Desc = {
-    Text = "Complete \"Enfrentando o Sol Negro\" em dificuldade de loucura"
+    Text = "Completar o nível de loucura de\"Enfrentando o Sol Negro\""
   },
   Task_97872_Desc = {
     Text = "Concluir qualquer dificuldade de \"Enfrentando o Sol Negro\""
@@ -27100,22 +27573,22 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio da Carne para vencer em \"Novidades sob a Luz do Sol\" duas vezes"
   },
   Task_97875_Desc = {
-    Text = "Faça login por 5 dias acumulados"
+    Text = "Login acumulado 5 dias"
   },
   Task_97876_Desc = {
     Text = "Concluir qualquer dificuldade de \"Retorno ao Antigo Local\""
   },
   Task_97877_Desc = {
-    Text = "Conecte-se por um total de 7 dias"
+    Text = "Login acumulado 7 dias"
   },
   Task_97878_Desc = {
-    Text = "Complete \"Sonho Mecânico\" em dificuldade de loucura"
+    Text = "Completar o nível de loucura de\"Sonho Mecânico\""
   },
   Task_97879_Desc = {
     Text = "Concluir qualquer dificuldade de \"Enfrentando o Sol Negro\""
   },
   Task_97880_Desc = {
-    Text = "Conecte-se por um total de 2 dias"
+    Text = "Login acumulado 2 dias"
   },
   Task_97881_Desc = {
     Text = "Concluir qualquer dificuldade de \"Conto de Fadas Perfeito\""
@@ -27127,7 +27600,7 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Use um despertador do Domínio do Caos para vencer uma vez em \"Novidades sob a Luz do Sol\""
   },
   Task_97884_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_97885_Desc = {
     Text = "Novidades sob a luz do sol · Loucura"
@@ -27157,28 +27630,28 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Despertar acumulado 100 vezes"
   },
   Task_97955_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_97956_Desc = {
     Text = "Concluir 1 vez a Existência Transcendental"
   },
   Task_97957_Desc = {
-    Text = "Concluir 3 vezes o treinamento diário"
+    Text = "Consumir 1.500 pontos de Lingfétide"
   },
   Task_97958_Desc = {
     Text = "Concluir 20 tarefas de envio"
   },
   Task_97959_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_97960_Desc = {
-    Text = "Concluir 3 vezes o treinamento diário"
+    Text = "Consumir 1.500 pontos de Lingfétide"
   },
   Task_97961_Desc = {
-    Text = "Consumir um total de 500.000 rosas douradas"
+    Text = "Acumular 100.000 rosas douradas"
   },
   Task_97962_Desc = {
-    Text = "Complete 20 Tarefas"
+    Text = "Completar 20 tarefas de envio"
   },
   Task_97963_Desc = {
     Text = "Conclua 2 semanas de provas semanais"
@@ -27187,39 +27660,39 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Conclua 2 semanas de provas semanais"
   },
   Task_97965_Desc = {
-    Text = "Consumir um total de 500.000 rosas douradas"
+    Text = "Acumular 100.000 rosas douradas"
   },
   Task_97966_Desc = {
     Text = "Concluir a Existência Transcendental 1 vez"
   },
   Task_97967_Desc = {
-    Text = "Login acumulado por 1 dia"
+    Text = "Login acumulado 1 dia"
   },
   Task_98151_Desc = {
     Text = "Texto Temporário · Exclusivo por Tempo Limitado"
   },
   Task_98347_Desc = {
-    Text = "Conquiste 10 vitórias nesta temporada"
+    Text = "Complete 10 vitórias nesta temporada"
   },
   Task_98347_Name = {
-    Text = "10 Vitórias"
+    Text = "10 vitórias"
   },
   Task_98348_Desc = {
-    Text = "Conquiste um total de 3 vitórias nesta temporada"
+    Text = "Complete 3 vitórias nesta temporada"
   },
   Task_98348_Name = {
-    Text = "3 Vitórias"
+    Text = "3 vitórias"
   },
   Task_98349_Desc = {
-    Text = "Conquiste um total de 6 vitórias nesta temporada"
+    Text = "Complete 6 vitórias nesta temporada"
   },
   Task_98349_Name = {
-    Text = "6 Vitórias"
+    Text = "6 vitórias"
   },
   Task_98350_Desc = {
-    Text = "Conquiste 1 vitória nesta temporada"
+    Text = "Complete 1 vitória nesta temporada"
   },
-  Task_98350_Name = {Text = "1 Vitória"},
+  Task_98350_Name = {Text = "1 vitória"},
   Task_98505_Desc = {
     Text = "Completar a consciência errante \"Dia Eterno\""
   },
@@ -27227,10 +27700,10 @@ Vence a Batalha Final em 11/10/9/8 turnos ou menos, ganhe 250/500/750/1000
     Text = "Dia da Quebra do Prazer"
   },
   Task_98700_Desc = {
-    Text = "Conecte-se por um total de 15 dias"
+    Text = "Login acumulado 15 dias"
   },
   Task_98701_Desc = {
-    Text = "Conclua todas as tarefas da Prova Semanal por 2 semanas"
+    Text = "Conclua todas as tarefas de provas semanais em 2 semanas"
   }
 })
 return Text_Task

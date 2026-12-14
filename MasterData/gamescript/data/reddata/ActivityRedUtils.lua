@@ -62,8 +62,7 @@ function ActivityRedUtils.GetRailWayActivityRed(activityTid)
       return RedPointDataUtils.RedAttrType.Red
     end
   end
-  do return end
-  return RedPointDataUtils.IsRailWayEntryRed, pairs(taskList)
+  return RedPointDataUtils.IsRailWayEntryRed()
 end
 
 function ActivityRedUtils.GetBattlePassActivityRed(activityTid)

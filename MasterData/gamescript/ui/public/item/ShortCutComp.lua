@@ -17,8 +17,7 @@ function ShortCutComp:OnBind(binder)
     return DataCenter.gameData.IsShowShortCut
   end)
   binder:BindToText(self.textGo, function()
-    do return SettingManager.Instance.GetShortCutByUName, SettingManager.Instance end
-    return SettingManager.Instance.GetShortCutByUName, SettingManager.Instance, self.uName.value
+    return SettingManager.Instance:GetShortCutByUName(self.uName.value)
   end)
 end
 

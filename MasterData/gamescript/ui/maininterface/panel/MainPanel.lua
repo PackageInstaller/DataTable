@@ -19,6 +19,7 @@ function MainPanel:OnBind(binder)
   self.binder = binder
   local model = binder:createModel(MainPanelModel, self.ui)
   self.model = model
+  self._boundChildCompNames = {}
   binder:LoadAllLangFont(self.ui.Text_MQ_Level)
   binder:LoadAllLangFont(self.ui.Text_Player_Name)
   self:_BindAwakerPortrait()
@@ -60,6 +61,7 @@ function MainPanel:OnBind(binder)
 end
 
 function MainPanel:_OnCareerLevelDataChanged()
+  self.model:RefreshCareerLevelRed()
   self:_InitDefineBtn(self.binder, self.model)
 end
 
@@ -94,13 +96,11 @@ function MainPanel:_BindSummonEntry()
     cBinder:BindToVisible(self.ui.UI_Common_Item_Hint, function()
       if result.isLuckyBag then
         cBinder:BindToText(self.ui.Text_C_Recommend, function()
-          do return LT.Text end
-          return LT.Text, "LuckyBagRedDotText"
+          return LT.Text("LuckyBagRedDotText")
         end)
       else
         cBinder:BindToText(self.ui.Text_C_Recommend, function()
-          do return LT.Text end
-          return LT.Text, "IsNewDotText"
+          return LT.Text("IsNewDotText")
         end)
       end
       return result.isHint or result.isShow
@@ -153,14 +153,12 @@ function MainPanel:_BindAwakerPortrait()
             self:BindActivityPrefabBg()
           end
         end, function()
-          do return end
-          return PlayerDataUtils.GetGender, nil
+          return PlayerDataUtils.GetGender()
         end)
       end
     end
   end, function()
-    do return ArtCollectionModel.Instance.GetBgActivityDefine end
-    return ArtCollectionModel.Instance.GetBgActivityDefine, ArtCollectionModel.Instance
+    return ArtCollectionModel.Instance:GetBgActivityDefine()
   end)
   self.binder:BindEvent(EventMgr.Instance.CGActivityPlayed, function(resPath)
     if self:IsRendering() then
@@ -173,13 +171,11 @@ function MainPanel:_BindAwakerPortrait()
   end)
   self.binder:BindToVisible(self.ui.Container_Awaker, function()
     local bgTid = ArtCollectionModel.Instance:GetBgCfgId()
-    do return ArtCollectionModel.Instance.IsAllowShowAwaker, ArtCollectionModel.Instance end
-    return ArtCollectionModel.Instance.IsAllowShowAwaker, ArtCollectionModel.Instance, bgTid
+    return ArtCollectionModel.Instance:IsAllowShowAwaker(bgTid)
   end)
   self.binder:BindToVisible(self.ui.Image_Awaker_Click, function()
     local bgTid = ArtCollectionModel.Instance:GetBgCfgId()
-    do return ArtCollectionModel.Instance.IsAllowShowAwaker, ArtCollectionModel.Instance end
-    return ArtCollectionModel.Instance.IsAllowShowAwaker, ArtCollectionModel.Instance, bgTid
+    return ArtCollectionModel.Instance:IsAllowShowAwaker(bgTid)
   end)
   self.binder:BindToRaw(function(cBinder, awakerTidOrResNum)
     self:StopPlayAwakerVoice()
@@ -223,8 +219,7 @@ function MainPanel:_BindPlayerHead(binder, model)
       SocialDataUtils.OpenPlayerInfoPanel(SocialDefine.PlayerInfoPage.Overview)
     end,
     redFunc = function()
-      do return end
-      return RedPointDataUtils.GetMainHeadRed, nil
+      return RedPointDataUtils.GetMainHeadRed()
     end,
     refreshOnDay = true
   }
@@ -307,7 +302,8 @@ function MainPanel:_InitChildUIList(binder, model, childUIList)
   for _, childItem in ipairs(childUIList) do
     local childUI = self.ui[childItem.ChildItemName]
     if childUI then
-      if childItem.ChildClsName then
+      if childItem.ChildClsName and not self._boundChildCompNames[childItem.ChildItemName] then
+        self._boundChildCompNames[childItem.ChildItemName] = true
         local values = self:GetModelFuncValue(model, childItem.ChildClsValueFunc) or {}
         binder:BindComponent(UsingNow(childItem.ChildClsName)(childUI, table.unpack(values)))
       end
@@ -351,13 +347,15 @@ function MainPanel:_InitDefineBtn(binder, model)
       model:SetBtnGroupInTop(true)
     end
   end)
-  binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_Btn_Top, nil, nil, function()
-    if not model.btnGroupInTop then
-      return false
-    end
-    do return end
-    return RedPointDataUtils.IsShowMainPanelRightBottomBtnRedPoint, nil
-  end))
+  if not self._boundChildCompNames.Com_RedDot_Btn_Top then
+    self._boundChildCompNames.Com_RedDot_Btn_Top = true
+    binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_Btn_Top, nil, nil, function()
+      if not model.btnGroupInTop then
+        return false
+      end
+      return RedPointDataUtils.IsShowMainPanelRightBottomBtnRedPoint()
+    end))
+  end
   self.btnGroupContentRT = self.ui.Content_Btn_Group:GetComponent(typeof(RectTransform))
   binder:BindTimer(0.1, -1, function()
     if IsNil(self.btnGroupContentRT) then
@@ -657,8 +655,7 @@ function MainPanel:_BindAwakerChat()
       AwakerChatDataUtils.ReqCurrentDialogs()
     end
   end, function()
-    do return self._IsShowAwakerChat end
-    return self._IsShowAwakerChat, self
+    return self:_IsShowAwakerChat()
   end)
   local btnUI = UI_Main_Common_BtnResource(self.ui.Btn_Address)
   self.binder:BindToRaw(function(cBinder, isShow)
@@ -668,8 +665,7 @@ function MainPanel:_BindAwakerChat()
       cBinder:SetActive(btnUI.Com_RedDot, false)
     end
   end, function()
-    do return self._IsShowAwakerChat end
-    return self._IsShowAwakerChat, self
+    return self:_IsShowAwakerChat()
   end)
 end
 
@@ -736,8 +732,7 @@ end
 function MainPanel:_BindCollectionEntryRed()
   local Red_Collection = self.ui.Btn_Collection.transform:Find("Com_RedDot_Collection").gameObject
   self.binder:BindComponent(RedDotComponent(Red_Collection, CommonDefine.RedDotType.Dot, nil, function()
-    do return end
-    return RedPointDataUtils.NewAllCollectionReward, nil
+    return RedPointDataUtils.NewAllCollectionReward()
   end))
 end
 

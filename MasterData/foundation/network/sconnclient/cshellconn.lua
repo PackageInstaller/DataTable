@@ -47,8 +47,7 @@ function CShellconn:ConnectServer(_ip, _port, svrType, isNative, cb)
     self.disconn_cb = cb.disconnCallback
   end
   self.netManager:SetLuaHandler(self.svrType, self.OnRecvdataCallback, self.OnConnectCallback, self.OnDisConnectCallback, self)
-  do return self.netManager.Connect, self.netManager, self.ip, self.port, self.svrType end
-  return self.netManager.Connect, self.netManager, self.ip, self.port, self.svrType, self.isNative, self
+  return self.netManager:Connect(self.ip, self.port, self.svrType, self.isNative)
 end
 
 function CShellconn:ReConnectServer(cb)
@@ -69,8 +68,7 @@ function CShellconn:Send(msg)
 end
 
 function CShellconn:IsConnect()
-  do return self.netManager.IsConnected, self.netManager end
-  return self.netManager.IsConnected, self.netManager, self.svrType
+  return self.netManager:IsConnected(self.svrType)
 end
 
 function CShellconn:GetSocketState()

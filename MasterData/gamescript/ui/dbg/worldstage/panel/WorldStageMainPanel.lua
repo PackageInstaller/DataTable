@@ -184,8 +184,7 @@ function WorldStageMainPanel:RefreshView()
     local cfgCoff = DT.GetConstant("Death_resist_coefficient", 0.5)
     local coff = 1 - (cfgCoff - coffPlus / 100)
     local num = math.ceil(deathResist * coff ^ deathResistTimes)
-    do return string.format, "%d%%" end
-    return string.format, "%d%%", num
+    return string.format("%d%%", num)
   end)
   self.binder:SetText(deathResitRes.Text_Title, LT.Text("Battle_DeathResist"))
   local deathResistDesc = LT.Text("Battle_Tips_DeathResist", true)
@@ -199,8 +198,7 @@ function WorldStageMainPanel:RefreshView()
   self.binder:BindToText(luckyEnchantRes.Text_Count, function()
     local rate = role[blackcoin_upgrade_per] or 0
     local awakerRate = CopyAwakerDataUtils.GetAwakerAttrs(0, blackcoin_upgrade_per)
-    do return string.format, "%s%%", math.ceil(rate + awakerRate) end
-    return string.format, "%s%%", math.ceil(rate + awakerRate)
+    return string.format("%s%%", math.ceil(rate + awakerRate))
   end)
   self.binder:SetText(luckyEnchantRes.Text_Title, enchantName)
   self.binder:BindButtonClick(luckyEnchantRes.uiNode, function()
@@ -309,8 +307,7 @@ function WorldStageMainPanel:RefreshView()
     end
     self.binder:SetImage(self.ui.Image_Icon_Suppress, btnIconPath)
     self.binder:BindToText(self.ui.Text_Count, function()
-      do return LT.Text, StageInitialStateModel.Instance:GetStageInitStateText(self.stageId) end
-      return LT.Text, StageInitialStateModel.Instance:GetStageInitStateText(self.stageId)
+      return LT.Text(StageInitialStateModel.Instance:GetStageInitStateText(self.stageId))
     end)
     self.binder:BindButtonClick(self.ui.Group_Dissolution, function()
       UIManager.Instance:Reopen(Urls.StageInitialStateDetailView, self.stageId)
@@ -638,8 +635,7 @@ function WorldStageMainPanel:OnClickBlood()
 end
 
 function WorldStageMainPanel:GetCards()
-  do return end
-  return CardDataUtils.GetCopyCards
+  return CardDataUtils.GetCopyCards()
 end
 
 function WorldStageMainPanel:OnRespawn(isRespawn)

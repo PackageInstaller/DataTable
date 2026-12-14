@@ -71,8 +71,7 @@ function PvPMatchRstPanel:OnBindPlayerInfo()
     frameIcon = ItemDataUtils.GetItemIcon(self.playerData.avatarFrame)
   })))
   binder:BindToText(self.ui.Text_Myself, function()
-    do return LT.Text end
-    return LT.Text, self.playerData.name
+    return LT.Text(self.playerData.name)
   end)
   binder:SetText(self.ui.Text_Integral_01, self.playerData.score)
   local isInDraftPvp = PvpDraftModel.Instance:IsInDraftPvp()
@@ -87,8 +86,7 @@ function PvPMatchRstPanel:OnBindEnermyInfo()
     frameIcon = ItemDataUtils.GetItemIcon(self.enermyData.avatarFrame)
   })))
   binder:BindToText(self.ui.Text_Enemy, function()
-    do return LT.Text end
-    return LT.Text, self.enermyData.name
+    return LT.Text(self.enermyData.name)
   end)
   binder:SetText(self.ui.Text_Integral_02, self.enermyData.score)
   local isInDraftPvp = PvpDraftModel.Instance:IsInDraftPvp()

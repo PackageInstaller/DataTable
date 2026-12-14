@@ -31,8 +31,7 @@ function GotoStageItem:RefreshView()
 end
 
 function GotoStageItem:IsCanJum()
-  do return FuncJumpManager.Instance.CanJump, FuncJumpManager.Instance end
-  return FuncJumpManager.Instance.CanJump, FuncJumpManager.Instance, self.itemGetId
+  return FuncJumpManager.Instance:CanJump(self.itemGetId)
 end
 
 function GotoStageItem:_OnBtnClick()

@@ -198,6 +198,7 @@ local Text_PanelText = readonly({
     Text = "分解可獲得材料"
   },
   PanelText_UI_Alchemy_Popup_Suit_Item1_Text_C_Not_Content = {Text = "無"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {Text = "選擇"},
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {Text = "屬性"},
   PanelText_UI_Awaker_Item_Info_Text_C_Configuration_Content = {
     Text = "隊伍配置"
@@ -314,6 +315,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Item_Skill_Detail_Text_C_Warning_CN_Content = {Text = "已激發"},
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {Text = "屬性"},
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "卡牌外觀"
+  },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
     Text = "已達等級上限"
   },
@@ -372,11 +376,17 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_1_Content = {Text = "升級"},
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_2_Content = {Text = "轉錄"},
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {Text = "升級"},
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "推薦屬性"
+  },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "密契詳情"
   },
   PanelText_UI_Awaker_Item_Voice_Text_C_Battle_Normal_Content = {Text = "戰鬥"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Battle_Select_Content = {Text = "戰鬥"},
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "下載音訊"
+  },
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Normal_Content = {
     Text = "相位對弈"
   },
@@ -494,13 +504,16 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Popup_Backtrace_Tip_Text_C_Toggle_3_Content = {Text = "命輪"},
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "已被其他喚醒體裝備或在編隊/方案/助戰中存在的密契被自動卸下"
+    Text = "編隊、密契方案或助戰中已裝備的密契，在結合後將自動卸下。"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "確認結合以下密契？"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "結合確認"
+  },
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "卡牌外觀"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Confirm_Name_Content = {Text = "確定"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Tip_Content = {
@@ -1000,6 +1013,20 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Joinin_Content = {
     Text = "建議完成以下調查關卡"
   },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {Text = "困難"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {
+    Text = "一鍵領取"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "關卡成就"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {Text = "困難"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {
+    Text = "一鍵領取"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "累計獎勵"
+  },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Demon_Content = {
     Text = "暫無刻印"
   },
@@ -1036,6 +1063,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
     Text = "獎勵預覽"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {Text = "困難"},
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {Text = "記錄"},
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {
     Text = "一鍵領取"
@@ -1046,7 +1074,6 @@ local Text_PanelText = readonly({
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Difficulty_Content = {Text = "困難"},
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Nightmare_Content = {Text = "噩夢"},
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Remember_Content = {Text = "溯夢"},
-  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "簡單"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {Text = "未達成"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_Lost_Content = {Text = "未達成"},
   PanelText_UI_Chapter_Item_Chapter_Big_Text_C_Expect_Content = {
@@ -1065,7 +1092,10 @@ local Text_PanelText = readonly({
     Text = "敬請期待"
   },
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
-    Text = "關卡進度"
+    Text = "普通進度"
+  },
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {
+    Text = "困難進度"
   },
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Free_Unlock_Content = {
     Text = "限時免費解鎖"
@@ -1335,6 +1365,13 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "道具使用確認"
   },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {Text = "確認"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "資源下載"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "資源下載"
+  },
   PanelText_UI_Common_Popup_Tip_3_Text_C_ShopNeed_Content = {
     Text = "當前商品券數量"
   },
@@ -1366,8 +1403,17 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
     Text = "上下滑動可查看更多獎勵"
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "能力介紹"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {
+    Text = "前往喚醒"
+  },
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {
     Text = "前往評價"
+  },
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "綁定帳號"
   },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "特別鳴謝"
@@ -1704,6 +1750,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "任務報酬"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {
+    Text = "關注排行"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {
+    Text = "關注排行"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_En_Content = {
     Text = "Fdshsjfgjgf"
   },
@@ -1718,6 +1770,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {
     Text = "記錄回放"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "賽季排行"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "賽季排行"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {Text = "特訓值"},
   PanelText_UI_Dungeons_Popup_Award_Optimized_Text_C_OneKey_Content = {
@@ -1757,6 +1815,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {
     Text = "排名範圍"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {
+    Text = "關注排行"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {
+    Text = "關注排行"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "當前獎勵"
@@ -1826,6 +1890,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {
     Text = "排名範圍"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {
+    Text = "關注排行"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {
+    Text = "關注排行"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
     Text = "調查頭銜"
@@ -1921,6 +1991,10 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "本關星級數目達"
   },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "本關評分星級達"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {Text = "未達成"},
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {Text = "未達成"},
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Title_Content = {
     Text = "本關評分星級達"
@@ -3024,6 +3098,34 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "活動說明"
   },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = "人們說，唯有最純潔之人才能尋到那傳奇的金杯。\n於是魔法師將身形隱於黑夜，從影子中發出低語。\n衝進羊群廝殺吧，刺穿風車巨人的眼吧。去吧，去吧。\n這是一場不知結果的旅途，因一切絕望與無義而起。血火與哀鳴自身後蔓延，直至遠方。"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {Text = "共鳴"},
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "追尋聖杯之旅"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "玩法限時開放"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "追尋聖杯之旅"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "限時免費解鎖"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "意識潛遊"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "成就獎勵"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "遊商的背包"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "倘若榮光不復"
+  },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = "轟鳴之音，在他遊弋的棒尖奏響。\n沉浸長夢，直至毀滅終章。"
   },
@@ -3300,7 +3402,7 @@ local Text_PanelText = readonly({
     Text = "沉淵之祀"
   },
   PanelText_UI_Events_Panel_Mosk_StageGroup_Text_C_Introduction_Content = {
-    Text = "天空~晴朗~大海~平靜~\n莫絲~朋友~小煤球~出航！\n風暴、不怕、閃電、不怕、莫絲、朋友、小煤球~\n為了自由、要·出·發"
+    Text = "天空~晴朗~大海~平靜~\n莫絲~朋友~小煤球~出航！\n風暴，不怕，閃電，不怕，莫絲，朋友，小煤球~\n為了自由，要·出·發"
   },
   PanelText_UI_Events_Panel_Mosk_StageGroup_Text_C_Title_Content = {
     Text = "莫絲與海"
@@ -4069,6 +4171,34 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "多重療癒·復刻"
   },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = "入座吧，親愛的朋友們，血月在召喚。\n召喚一場靜謐的殺戮，一場無聲的滅亡。"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {Text = "共鳴"},
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {
+    Text = "月黑風高殺人夜"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "玩法限時開放"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {
+    Text = "月黑風高殺人夜"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "限時免費解鎖"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "意識潛遊"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "成就獎勵"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {
+    Text = "魔藥坩堝"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "今夜無人生還"
+  },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = "伊薩拉烏，湖中之城，據說是旺達故鄉的所在。\n這次你將穿過夢境的大門，抵達那遍布鐘舌的古老塔群……"
   },
@@ -4119,7 +4249,7 @@ local Text_PanelText = readonly({
     Text = "決勝：原初之影"
   },
   PanelText_UI_Events_Panel_Xu_StageGroup_Text_C_Introduction_Content = {
-    Text = "由愛中生出怨、由怨中生出恨、黏稠的、綿連的、陰沉的……\n求天不應、遁地無門、於是那隱在夜霧中的笑語回應了你的呼喚、你不用付出任何代價。\n看向她、依從她、融於她、成為她。"
+    Text = "由愛中生出怨，由怨中生出恨，黏稠的，綿連的，陰沉的……\n求天不應，遁地無門，於是那隱在夜霧中的笑語回應了你的呼喚，你不用付出任何代價。\n看向她，依從她，融於她，成為她。"
   },
   PanelText_UI_Events_Panel_Xu_StageGroup_Text_C_Title_Content = {
     Text = "玄女無相"
@@ -4230,6 +4360,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
     Text = "喚醒體說明"
   },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {Text = "剩餘"},
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "素材已滿足"
   },
@@ -4247,15 +4378,54 @@ local Text_PanelText = readonly({
     Text = "點擊選擇喚醒體"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {Text = "詳情"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "不可更換"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_En_Content = {
     Text = "Fdshsjfgjgf"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {Text = "天賦"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "素材已滿足"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "等級材料"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {Text = "等級"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "暫無推薦"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
     Text = "選擇一名喚醒體"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "可更換其他喚醒體查看"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "可更換其他喚醒體查看"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "推薦編隊"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "推薦密契"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {
+    Text = "推薦命輪"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {
+    Text = "培養概況"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Talent_Content = {Text = "天賦"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "密契結合"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "推薦密契"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {
+    Text = "推薦命輪"
+  },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Reward_Abyss_Content = {
     Text = "剩餘獎勵"
   },
@@ -4291,6 +4461,26 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
     Text = "相位對弈 - 輪選模式"
+  },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {Text = "限時"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {Text = "常駐"},
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "日常試訓"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {
+    Text = "一鍵領取"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "週常試訓"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {
+    Text = "已歸檔完成"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "尚未完成內容剩餘獎勵"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {
+    Text = "調查行動"
   },
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_ItemsPreview_Content = {
     Text = "剩餘資源預覽"
@@ -4551,7 +4741,7 @@ local Text_PanelText = readonly({
     Text = "源液捐獻"
   },
   PanelText_UI_Other_Fund_Tips_Text_C_Describe_Content = {
-    Text = "捐獻「源液」、累積貢獻、您的善行將得到回饋。 您的「總貢獻值」是累積捐獻的「源液」之和。"
+    Text = "捐獻「源液」，累積貢獻，您的善行將得到回饋。 您的「總貢獻值」是累積捐獻的「源液」之和。"
   },
   PanelText_UI_Other_Fund_Tips_Text_C_Donated_Content = {
     Text = "當前總貢獻"
@@ -4603,6 +4793,9 @@ local Text_PanelText = readonly({
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
     Text = "點擊更改喚醒體站位"
   },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "退出觀戰"
+  },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_My_Content = {
     Text = "準備就緒！"
   },
@@ -4610,6 +4803,9 @@ local Text_PanelText = readonly({
     Text = "準備就緒！"
   },
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {Text = "選定"},
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "退出觀戰"
+  },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "請選擇獲得的獎勵"
   },
@@ -4648,7 +4844,7 @@ local Text_PanelText = readonly({
     Text = "基礎活性\n三倍獎勵"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
-    Text = "戰鬥回合\n回溯"
+    Text = "戰鬥回溯\n不限次"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = "相位對弈\n全卡暢玩"
@@ -4874,6 +5070,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Item_Role_Text_C_Decks_Content = {Text = "牌組"},
   PanelText_UI_Pvp_Item_Role_Text_C_Maniac_Content = {Text = "狂氣"},
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {Text = "勝場"},
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {Text = "觀戰"},
   PanelText_UI_Pvp_Panel_Collection_Comment_Text_C_En_Content = {
     Text = "Fdshsjfgjgf"
   },
@@ -4941,6 +5138,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
     Text = "可通過特定途徑獲取"
   },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "允許觀戰"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {
     Text = "勝場獎勵"
   },
@@ -4991,6 +5191,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Main_1_Text_C_RotationMode_Score_Content = {Text = "積分"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {
     Text = "規則說明"
+  },
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {
+    Text = "觀戰校友"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Time_Content = {
     Text = "當前賽季剩餘"
@@ -5066,6 +5269,40 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "連勝加成"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "綜合走勢"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_En_Content = {
+    Text = "Fdshsjfgjgf"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {Text = "資訊"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {
+    Text = "暫無記錄"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "預組走勢"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "輪選走勢"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {
+    Text = "規則說明"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "*代表該對象近4週內至少一週的樣本較少，數據可能不穩定，請謹慎參考"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "當前登場率"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "歷史登場率"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "當前勝率"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "歷史勝率"
   },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {Text = "啟靈"},
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Use_Content = {
@@ -5148,6 +5385,16 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {
     Text = "戰鬥勝利"
   },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_En_Content = {
+    Text = "Fdshsjfgjgf"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {Text = "觀戰"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {
+    Text = "暫無資料"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {
+    Text = "相位對弈"
+  },
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "歷史最高對弈積分："
   },
@@ -5169,6 +5416,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {
     Text = "排行獎勵"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {
+    Text = "關注排行"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {
+    Text = "關注排行"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {Text = "獎勵"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Big_Content = {
     Text = "守密人資訊"
@@ -5183,13 +5436,10 @@ local Text_PanelText = readonly({
     Text = "本週排行"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content = {
-    Text = "本賽季獲勝一場即可在賽季結束時獲得結算獎勵。"
+    Text = "本賽季獲勝一場即可在賽季結束時獲得結算獎勵"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {
     Text = "暫無記錄"
-  },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "本賽季參與一場即可進入「賽季排行」。"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {
     Text = "預組模式"
@@ -5208,6 +5458,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "對弈頭銜"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "本賽季參與一場即可進入「賽季排行」"
   },
   PanelText_UI_Pvp_Popup_Victory_Text_C_Fail_Content = {Text = "失敗"},
   PanelText_UI_Pvp_Popup_Victory_Text_C_Red_Content = {
@@ -5260,6 +5513,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "快速編隊"
   },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {
+    Text = "全部請離"
+  },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {Text = "複製"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Done_Content = {
     Text = "已關注我"
@@ -5274,6 +5530,10 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Tip_Comment_Text_C_Save_Content = {Text = "刪除"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "評論詳情"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {Text = "確定"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {
+    Text = "回合選擇"
   },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {
     Text = "額外贈送"
@@ -5301,7 +5561,7 @@ local Text_PanelText = readonly({
     Text = "總計消耗"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "可以選擇移除無需購買的物品"
+    Text = "可以選擇需要購買的物品"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "購買確認"
@@ -5351,7 +5611,7 @@ local Text_PanelText = readonly({
     Text = "聯繫客服"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "*累計可獲得300銀芯結晶+3000銀芯"
+    Text = "*累計可獲得「銀芯」×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "今天已領取"
@@ -5363,7 +5623,7 @@ local Text_PanelText = readonly({
     Text = "月相觀測"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Buttom_Tips_Content = {
-    Text = "每檔首充額外贈送等量「源液」、僅限一次"
+    Text = "每檔首充額外贈送等量「源液」，僅限一次"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Buy_Content = {Text = "購買"},
   PanelText_UI_Recharge_Panel_Main_Text_C_Double_Content = {Text = "額外"},
@@ -5404,7 +5664,7 @@ local Text_PanelText = readonly({
     Text = "鞘內補給"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "*累積可獲得「銀芯」× 300 +「銀芯」× 6000"
+    Text = "*累計可獲得「銀芯」×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {
     Text = "彌薩格商店"
@@ -5786,7 +6046,7 @@ local Text_PanelText = readonly({
     Text = "暫無契合的助戰喚醒體，建議調整「篩選喚醒體」"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content = {
-    Text = "可使用與你互相關注守密人的助戰喚醒體出戰"
+    Text = "可使用與你互相關注的守密人的助戰喚醒體出戰"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Title_Content = {
     Text = "選擇助戰"

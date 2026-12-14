@@ -9355,7 +9355,7 @@ local Bonus = readonly({
     ID = 143755,
     CnID = "倍卡@太岁活动代币倍卡1",
     BaseSortID = 153,
-    BonusItem = 143937,
+    BonusItem = 152693,
     Awaker = 143941,
     PotencyBonusRatio = {
       20,
@@ -9435,7 +9435,7 @@ local Bonus = readonly({
     ID = 143759,
     CnID = "倍卡@太岁活动代币倍卡2",
     BaseSortID = 154,
-    BonusItem = 143937,
+    BonusItem = 152693,
     Weapon = 144225,
     RefineBonusRatio = {
       20,
@@ -9474,12 +9474,12 @@ local Bonus = readonly({
       0
     }
   },
-  [143756] = {
-    ID = 143756,
-    CnID = "倍卡@太岁活动代币倍卡3",
+  [148579] = {
+    ID = 148579,
+    CnID = "倍卡@负誓·奥吉尔活动代币倍卡1",
     BaseSortID = 155,
-    BonusItem = 143938,
-    Awaker = 143941,
+    BonusItem = 148640,
+    Awaker = 148578,
     PotencyBonusRatio = {
       20,
       30,
@@ -9516,7 +9516,7 @@ local Bonus = readonly({
       0,
       0
     },
-    Weapon = 143939,
+    Weapon = 148660,
     RefineBonusRatio = {
       20,
       30,
@@ -9554,12 +9554,12 @@ local Bonus = readonly({
       0
     }
   },
-  [143757] = {
-    ID = 143757,
-    CnID = "倍卡@太岁活动代币倍卡4",
+  [148580] = {
+    ID = 148580,
+    CnID = "倍卡@负誓·奥吉尔活动代币倍卡2",
     BaseSortID = 156,
-    BonusItem = 143938,
-    Weapon = 144225,
+    BonusItem = 148640,
+    Weapon = 148665,
     RefineBonusRatio = {
       20,
       30,
@@ -9597,12 +9597,12 @@ local Bonus = readonly({
       0
     }
   },
-  [143760] = {
-    ID = 143760,
-    CnID = "倍卡@太岁活动代币倍卡5",
+  [151578] = {
+    ID = 151578,
+    CnID = "倍卡@薇薇安活动代币倍卡1",
     BaseSortID = 157,
-    BonusItem = 143940,
-    Awaker = 143941,
+    BonusItem = 151700,
+    Awaker = 151844,
     PotencyBonusRatio = {
       20,
       30,
@@ -9639,7 +9639,7 @@ local Bonus = readonly({
       0,
       0
     },
-    Weapon = 143939,
+    Weapon = 151737,
     RefineBonusRatio = {
       20,
       30,
@@ -9677,12 +9677,12 @@ local Bonus = readonly({
       0
     }
   },
-  [143758] = {
-    ID = 143758,
-    CnID = "倍卡@太岁活动代币倍卡6",
+  [151574] = {
+    ID = 151574,
+    CnID = "倍卡@薇薇安活动代币倍卡2",
     BaseSortID = 158,
-    BonusItem = 143940,
-    Weapon = 144225,
+    BonusItem = 151700,
+    Weapon = 151763,
     RefineBonusRatio = {
       20,
       30,
@@ -9720,12 +9720,12 @@ local Bonus = readonly({
       0
     }
   },
-  [146869] = {
-    ID = 146869,
-    CnID = "倍卡@本源奥吉尔活动代币倍卡1",
+  [151577] = {
+    ID = 151577,
+    CnID = "倍卡@薇薇安活动代币倍卡3",
     BaseSortID = 159,
-    BonusItem = 146872,
-    Awaker = 94451,
+    BonusItem = 151734,
+    Awaker = 151844,
     PotencyBonusRatio = {
       20,
       30,
@@ -9762,7 +9762,7 @@ local Bonus = readonly({
       0,
       0
     },
-    Weapon = 94449,
+    Weapon = 151737,
     RefineBonusRatio = {
       20,
       30,
@@ -9800,12 +9800,258 @@ local Bonus = readonly({
       0
     }
   },
-  [146870] = {
-    ID = 146870,
-    CnID = "倍卡@本源奥吉尔活动代币倍卡2",
+  [151573] = {
+    ID = 151573,
+    CnID = "倍卡@薇薇安活动代币倍卡4",
     BaseSortID = 160,
-    BonusItem = 146872,
-    Weapon = 94447,
+    BonusItem = 151734,
+    Weapon = 151763,
+    RefineBonusRatio = {
+      20,
+      30,
+      40,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    },
+    AssistRefineBonusRatio = {
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    }
+  },
+  [151576] = {
+    ID = 151576,
+    CnID = "倍卡@薇薇安活动代币倍卡5",
+    BaseSortID = 161,
+    BonusItem = 151713,
+    Awaker = 151844,
+    PotencyBonusRatio = {
+      20,
+      30,
+      40,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    },
+    AssistPotencyBonusRatio = {
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    },
+    Weapon = 151737,
+    RefineBonusRatio = {
+      20,
+      30,
+      40,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    },
+    AssistRefineBonusRatio = {
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    }
+  },
+  [151575] = {
+    ID = 151575,
+    CnID = "倍卡@薇薇安活动代币倍卡6",
+    BaseSortID = 162,
+    BonusItem = 151713,
+    Weapon = 151763,
+    RefineBonusRatio = {
+      20,
+      30,
+      40,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    },
+    AssistRefineBonusRatio = {
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    }
+  },
+  [153722] = {
+    ID = 153722,
+    CnID = "倍卡@神王·图鲁活动代币倍卡1",
+    BaseSortID = 163,
+    BonusItem = 153963,
+    Awaker = 153811,
+    PotencyBonusRatio = {
+      20,
+      30,
+      40,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    },
+    AssistPotencyBonusRatio = {
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    },
+    Weapon = 153747,
+    RefineBonusRatio = {
+      20,
+      30,
+      40,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    },
+    AssistRefineBonusRatio = {
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    }
+  },
+  [153721] = {
+    ID = 153721,
+    CnID = "倍卡@神王·图鲁活动代币倍卡2",
+    BaseSortID = 164,
+    BonusItem = 153963,
+    Weapon = 153745,
     RefineBonusRatio = {
       20,
       30,

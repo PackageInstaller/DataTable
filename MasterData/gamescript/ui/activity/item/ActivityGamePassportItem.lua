@@ -48,16 +48,13 @@ function ActivityGamePassportItem:CreateTaskItems(taskId, gameObjList, isPlus)
           return not TaskDataUtils.IsTaskDoneByTaskId(taskId)
         end,
         isGotFunc = function()
-          do return TaskDataUtils.TaskFinshAndGetedAward end
-          return TaskDataUtils.TaskFinshAndGetedAward, taskId
+          return TaskDataUtils.TaskFinshAndGetedAward(taskId)
         end,
         isShowRing = function()
-          do return self.IsTaskRewardCanGet, self, taskId end
-          return self.IsTaskRewardCanGet, self, taskId, isPlus
+          return self:IsTaskRewardCanGet(taskId, isPlus)
         end,
         redFunc = function()
-          do return self.IsTaskRewardCanGet, self, taskId end
-          return self.IsTaskRewardCanGet, self, taskId, isPlus
+          return self:IsTaskRewardCanGet(taskId, isPlus)
         end,
         isolateStreamerMaterialForRectMask = true
       }
@@ -70,8 +67,7 @@ function ActivityGamePassportItem:IsTaskRewardCanGet(taskId, isPlus)
   if isPlus and not self.isBoughtPlus then
     return
   end
-  do return TaskDataUtils.IsTaskCanReward end
-  return TaskDataUtils.IsTaskCanReward, taskId
+  return TaskDataUtils.IsTaskCanReward(taskId)
 end
 
 function ActivityGamePassportItem:_ReqReqOnGainAllPrize()
@@ -83,8 +79,7 @@ function ActivityGamePassportItem:_ReqReqOnGainAllPrize()
 end
 
 function ActivityGamePassportItem:_CheckEnergyIsOverMax()
-  do return ActivityDataUtils.CheckPassportPassportTaskListEnergyIsOverMax, self.activityTid end
-  return ActivityDataUtils.CheckPassportPassportTaskListEnergyIsOverMax, self.activityTid, self.isBoughtPlus
+  return ActivityDataUtils.CheckPassportPassportTaskListEnergyIsOverMax(self.activityTid, self.isBoughtPlus)
 end
 
 function ActivityGamePassportItem:ClickItem(taskId, itemId, itemCount, isPlus)

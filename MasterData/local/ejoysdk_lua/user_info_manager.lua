@@ -471,8 +471,7 @@ end
 function M.get_encrypt_aegis_info()
   local aegis_info = M.get_aegis_info()
   local ac = get_aegis_lua()
-  do return ac.encrpt_aegis_data end
-  return ac.encrpt_aegis_data, aegis_info
+  return ac.encrpt_aegis_data(aegis_info)
 end
 
 function M.set_aegis_info(aegis_info)

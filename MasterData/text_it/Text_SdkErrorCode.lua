@@ -147,22 +147,22 @@ local Text_SdkErrorCode = readonly({
     Text = "Errore di connessione di rete. Prova a riavviare il gioco o a controllare la tua rete."
   },
   SdkErrorCode_68158_Content = {
-    Text = "Rete occupata. Riprova più tardi."
+    Text = "Rete occupata, riprova più tardi."
   },
   SdkErrorCode_68159_Content = {
     Text = "Errore di download file. Controlla lo spazio di archiviazione disponibile sul tuo dispositivo."
   },
   SdkErrorCode_68170_Content = {
-    Text = "Rete occupata. Riprova più tardi."
+    Text = "Rete occupata, riprova più tardi."
   },
   SdkErrorCode_68173_Content = {
-    Text = "Rete occupata. Riprova più tardi."
+    Text = "Rete occupata, riprova più tardi."
   },
   SdkErrorCode_68174_Content = {
-    Text = "Rete occupata. Riprova più tardi."
+    Text = "Rete occupata, riprova più tardi."
   },
   SdkErrorCode_68175_Content = {
-    Text = "Rete occupata. Riprova più tardi."
+    Text = "Rete occupata, riprova più tardi."
   },
   SdkErrorCode_68176_Content = {
     Text = "Nessuna connessione di rete. Controlla la tua connessione."
@@ -207,7 +207,7 @@ local Text_SdkErrorCode = readonly({
     Text = "Connessione di rete scarsa. Controlla la tua rete e riprova."
   },
   SdkErrorCode_68248_Content = {
-    Text = "Rete occupata. Riprova più tardi."
+    Text = "Rete occupata, riprova più tardi."
   },
   SdkErrorCode_68250_Content = {
     Text = "Errore di download file. Controlla lo spazio di archiviazione disponibile sul tuo dispositivo."

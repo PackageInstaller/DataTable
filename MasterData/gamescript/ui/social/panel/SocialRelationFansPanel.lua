@@ -76,13 +76,11 @@ function SocialRelationFansPanel:_OnBindFollowNum()
   local binder, _ = self.binder, self.model
   binder:BindToText(self.ui.Text_NewNum, function()
     local myPlayerData = SocialDataUtils.GetMyPlayer()
-    do return LT.Text end
-    return LT.Text, myPlayerData.newFansNum
+    return LT.Text(myPlayerData.newFansNum)
   end)
   binder:BindToText(self.ui.Text_Num, function()
     local myPlayerData = SocialDataUtils.GetMyPlayer()
-    do return LT.Text end
-    return LT.Text, myPlayerData.followerNum
+    return LT.Text(myPlayerData.followerNum)
   end)
   binder:BindToVisible(self.ui.Group_Num, function()
     local myPlayerData = SocialDataUtils.GetMyPlayer()

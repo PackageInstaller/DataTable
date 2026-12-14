@@ -692,87 +692,6 @@ local Text_StageGroup = readonly({
   StageGroup_146257_TypeText = {
     Text = "การสืบสวน"
   },
-  StageGroup_146787_Desc = {
-    Text = "คนรุ่นก่อนที่ผ่านไปแล้ว ไม่มีใครจดจำ คนรุ่นหลังที่จะมาถึง คนภายหลังก็ไม่จดจำเช่นกัน.\nการยึดติดกับสิ่งที่สูญสลายไปแล้วนั้นดั่งการจับลม ดังนั้นข้าจึงเกลียดชังชีวิต."
-  },
-  StageGroup_146787_Name = {
-    Text = "เรื่องเล่าห้าวัน"
-  },
-  StageGroup_146787_TypeText = {
-    Text = "การล่องเรือในจิตสำนึก"
-  },
-  StageGroup_146788_Name = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146788_TypeText = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146789_Name = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146789_TypeText = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146790_Name = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146790_TypeText = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146791_Name = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146791_TypeText = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146792_Desc = {
-    Text = "คนรุ่นก่อนที่ผ่านไปแล้ว ไม่มีใครจดจำ คนรุ่นหลังที่จะมาถึง คนภายหลังก็ไม่จดจำเช่นกัน.\nการยึดติดกับสิ่งที่สูญสลายไปแล้วนั้นดั่งการจับลม ดังนั้นข้าจึงเกลียดชังชีวิต."
-  },
-  StageGroup_146792_Name = {
-    Text = "เรื่องเล่าห้าวัน"
-  },
-  StageGroup_146792_TypeText = {
-    Text = "การล่องเรือในจิตสำนึก"
-  },
-  StageGroup_146793_Name = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146793_TypeText = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146794_Name = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146794_TypeText = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146795_Desc = {
-    Text = "คนรุ่นก่อนที่ผ่านไปแล้ว ไม่มีใครจดจำ คนรุ่นหลังที่จะมาถึง คนภายหลังก็ไม่จดจำเช่นกัน.\nการยึดติดกับสิ่งที่สูญสลายไปแล้วนั้นดั่งการจับลม ดังนั้นข้าจึงเกลียดชังชีวิต."
-  },
-  StageGroup_146795_Name = {
-    Text = "เรื่องเล่าห้าวัน"
-  },
-  StageGroup_146795_TypeText = {
-    Text = "การล่องเรือในจิตสำนึก"
-  },
-  StageGroup_146796_Name = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146796_TypeText = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146797_Name = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146797_TypeText = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146798_Name = {
-    Text = "ข้อความชั่วคราว"
-  },
-  StageGroup_146798_TypeText = {
-    Text = "ข้อความชั่วคราว"
-  },
   StageGroup_147362_Name = {
     Text = "ข้อความชั่วคราว"
   },
@@ -848,6 +767,198 @@ local Text_StageGroup = readonly({
   StageGroup_147780_TypeText = {
     Text = "รถไฟความสุขที่วิ่งอย่างรวดเร็ว"
   },
+  StageGroup_148848_Name = {
+    Text = "ที่นั่งอันตราย"
+  },
+  StageGroup_148848_TypeText = {
+    Text = "การเดินทางตามหาจอกศักดิ์สิทธิ์"
+  },
+  StageGroup_148849_Name = {
+    Text = "จาริกสู่ความเคียดแค้น"
+  },
+  StageGroup_148849_TypeText = {
+    Text = "การเดินทางตามหาจอกศักดิ์สิทธิ์"
+  },
+  StageGroup_148850_Name = {
+    Text = "อัศวินไร้รูป"
+  },
+  StageGroup_148850_TypeText = {
+    Text = "การเดินทางตามหาจอกศักดิ์สิทธิ์"
+  },
+  StageGroup_148851_Desc = {
+    Text = "คนรุ่นก่อนที่ผ่านไปแล้ว ไม่มีใครจดจำ คนรุ่นหลังที่จะมาถึง คนภายหลังก็ไม่จดจำเช่นกัน.\nการยึดติดกับสิ่งที่สูญสลายไปแล้วนั้นดั่งการจับลม ดังนั้นข้าจึงเกลียดชังชีวิต."
+  },
+  StageGroup_148851_Name = {
+    Text = "นิทานห้าทิวา"
+  },
+  StageGroup_148851_TypeText = {
+    Text = "การล่องเรือในจิตสำนึก"
+  },
+  StageGroup_148852_Name = {
+    Text = "สุดปลายแดนรกร้าง"
+  },
+  StageGroup_148852_TypeText = {
+    Text = "การเดินทางตามหาจอกศักดิ์สิทธิ์"
+  },
+  StageGroup_148853_Name = {
+    Text = "นัดหมายที่มิได้ไป"
+  },
+  StageGroup_148853_TypeText = {
+    Text = "การเดินทางตามหาจอกศักดิ์สิทธิ์"
+  },
+  StageGroup_148854_Name = {
+    Text = "หวนคืนสู่แสงสว่าง"
+  },
+  StageGroup_148854_TypeText = {
+    Text = "การเดินทางตามหาจอกศักดิ์สิทธิ์"
+  },
+  StageGroup_148855_Desc = {
+    Text = "คนรุ่นก่อนที่ผ่านไปแล้ว ไม่มีใครจดจำ คนรุ่นหลังที่จะมาถึง คนภายหลังก็ไม่จดจำเช่นกัน.\nการยึดติดกับสิ่งที่สูญสลายไปแล้วนั้นดั่งการจับลม ดังนั้นข้าจึงเกลียดชังชีวิต."
+  },
+  StageGroup_148855_Name = {
+    Text = "นิทานห้าทิวา"
+  },
+  StageGroup_148855_TypeText = {
+    Text = "การล่องเรือในจิตสำนึก"
+  },
+  StageGroup_148856_Name = {
+    Text = "ซากกระดูกหลังสงคราม"
+  },
+  StageGroup_148856_TypeText = {
+    Text = "การเดินทางตามหาจอกศักดิ์สิทธิ์"
+  },
+  StageGroup_148857_Desc = {
+    Text = "คนรุ่นก่อนที่ผ่านไปแล้ว ไม่มีใครจดจำ คนรุ่นหลังที่จะมาถึง คนภายหลังก็ไม่จดจำเช่นกัน.\nการยึดติดกับสิ่งที่สูญสลายไปแล้วนั้นดั่งการจับลม ดังนั้นข้าจึงเกลียดชังชีวิต."
+  },
+  StageGroup_148857_Name = {
+    Text = "นิทานห้าทิวา"
+  },
+  StageGroup_148857_TypeText = {
+    Text = "การล่องเรือในจิตสำนึก"
+  },
+  StageGroup_148858_Name = {
+    Text = "หอคอยทมิฬ"
+  },
+  StageGroup_148858_TypeText = {
+    Text = "การเดินทางตามหาจอกศักดิ์สิทธิ์"
+  },
+  StageGroup_148859_Name = {
+    Text = "การล่อลวงของเงาพราย"
+  },
+  StageGroup_148859_TypeText = {
+    Text = "การเดินทางตามหาจอกศักดิ์สิทธิ์"
+  },
+  StageGroup_151447_Desc = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_151447_Name = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_151447_TypeText = {
+    Text = "การสืบสวนยาก"
+  },
+  StageGroup_151448_Desc = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_151448_Name = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_151448_TypeText = {
+    Text = "การสืบสวน"
+  },
+  StageGroup_151834_Name = {
+    Text = "รุ่งอรุณมาเยือน"
+  },
+  StageGroup_151834_TypeText = {
+    Text = "คืนปริศนาฆาตกรรม"
+  },
+  StageGroup_151835_Name = {
+    Text = "แม่มด"
+  },
+  StageGroup_151835_TypeText = {
+    Text = "คืนปริศนาฆาตกรรม"
+  },
+  StageGroup_151836_Name = {
+    Text = "นักล่า"
+  },
+  StageGroup_151836_TypeText = {
+    Text = "คืนปริศนาฆาตกรรม"
+  },
+  StageGroup_151837_Desc = {
+    Text = "เราทุกคนต่างรู้ว่าตอนจบของเรื่องเป็นอย่างไร งั้นมาเริ่มกันใหม่ตั้งแต่ต้นเถอะ.\nนานมาแล้ว นกกาเหว่าตัวหนึ่งลืมตาขึ้นในรังนกกระจอก."
+  },
+  StageGroup_151837_Name = {
+    Text = "บันทึกของเจ้าหญิง"
+  },
+  StageGroup_151837_TypeText = {
+    Text = "การล่องเรือในจิตสำนึก"
+  },
+  StageGroup_151838_Name = {
+    Text = "ฆาตกร"
+  },
+  StageGroup_151838_TypeText = {
+    Text = "คืนปริศนาฆาตกรรม"
+  },
+  StageGroup_151839_Name = {
+    Text = "ทำนาย"
+  },
+  StageGroup_151839_TypeText = {
+    Text = "คืนปริศนาฆาตกรรม"
+  },
+  StageGroup_151840_Name = {
+    Text = "อารักขา"
+  },
+  StageGroup_151840_TypeText = {
+    Text = "คืนปริศนาฆาตกรรม"
+  },
+  StageGroup_151841_Name = {
+    Text = "ราตรีเยี่ยมเยือน ดวงตาเลือนหลับ"
+  },
+  StageGroup_151841_TypeText = {
+    Text = "คืนปริศนาฆาตกรรม"
+  },
+  StageGroup_152734_Name = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_152734_TypeText = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_152735_Name = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_152735_TypeText = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_153806_Name = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_153806_TypeText = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_153807_Name = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_153807_TypeText = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_153808_Name = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_153808_TypeText = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_153809_Name = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_153809_TypeText = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_153810_Name = {
+    Text = "ข้อความชั่วคราว"
+  },
+  StageGroup_153810_TypeText = {
+    Text = "ข้อความชั่วคราว"
+  },
   StageGroup_15868_Desc = {
     Text = "รูปเคารพที่พังทลายกำลังเฝ้ามองเหล่าไพร่พลของตน\nมองพวกเขาดำรงชีวิต แพร่พันธุ์ ห้ำหั่นกันเอง...ก่อนจะหลงลืมตนโดยสมบูรณ์\nรูปเคารพที่พังทลายกำลังโหยหาเหล่าไพร่พลของตน"
   },
@@ -897,7 +1008,7 @@ local Text_StageGroup = readonly({
     Text = "มิติเงาตกค้าง"
   },
   StageGroup_15873_Desc = {
-    Text = "ลอนดีเนี่ยนเป็นที่รู้จักจากอารยธรรมอุตสาหกรรมที่เจริญรุ่งเรือง รวมถึงหมอกสีเทานำ้หนักที่ปกคลุมเมือง\nหมอกนั้นปกคลุมทั่วทุกแห่ง สำหรับผู้คนที่เดินผ่านไปมา หมอกนี้เป็นเพียงความไม่สะดวกเล็กน้อย"
+    Text = "ลอนดีเนี่ยนมีชื่อเสียงจากอารยธรรมอุตสาหกรรมอันรุ่งโรจน์ ตลอดจนหมอกหนาสีเทาตะกั่วที่ปกคลุมทั่วทั้งเมือง\nหมอกมีอยู่ทุกหนทุกแห่ง สำหรับคนเดินถนนแล้ว มันเป็นเพียงความไม่สะดวกโดยบังเอิญและไร้ความหมายเสียมากกว่า"
   },
   StageGroup_15873_Name = {
     Text = "เมืองหมอกประหลาด"
@@ -1776,7 +1887,7 @@ local Text_StageGroup = readonly({
     Text = "การล่องเรือในจิตสำนึก"
   },
   StageGroup_20305_Desc = {
-    Text = "（ข้อความชั่วคราว）"
+    Text = "(ข้อความชั่วคราว)"
   },
   StageGroup_20305_Name = {
     Text = "สนามจำลอง"
@@ -3805,7 +3916,7 @@ local Text_StageGroup = readonly({
     Text = "พระองค์ทรงฝันไปอย่างยาวนาน.\nพระองค์ทรงฝันเห็นเทพเจ้าและดวงดาว ทรงฝันเห็นฝุ่นละอองพัฒนาเป็นอารยธรรม และอารยธรรมกลายเป็นฝุ่นละออง.\nพระองค์ทรงฝันเห็นความเกลียดชังและความรัก ทรงฝันเห็นความสุขและความหวาดกลัว.\nพระองค์ทรงตื่นขึ้นจากความฝัน ทุกสิ่งในความฝันไม่เคยมีอยู่จริง."
   },
   StageGroup_67785_Name = {
-    Text = "เมื่อความฝันอันยาวนานถึงจุดสิ้นสุด"
+    Text = "เมื่อห้วงฝันอันยาวนานสิ้นสุดลง"
   },
   StageGroup_67785_TypeText = {
     Text = "การสืบสวนยาก"
@@ -3814,7 +3925,7 @@ local Text_StageGroup = readonly({
     Text = "พระองค์ทรงฝันไปอย่างยาวนาน.\nพระองค์ทรงฝันเห็นเทพเจ้าและดวงดาว ทรงฝันเห็นฝุ่นละอองพัฒนาเป็นอารยธรรม และอารยธรรมกลายเป็นฝุ่นละออง.\nพระองค์ทรงฝันเห็นความเกลียดชังและความรัก ทรงฝันเห็นความสุขและความหวาดกลัว.\nพระองค์ทรงตื่นขึ้นจากความฝัน ทุกสิ่งในความฝันไม่เคยมีอยู่จริง."
   },
   StageGroup_67786_Name = {
-    Text = "เมื่อความฝันอันยาวนานถึงจุดสิ้นสุด"
+    Text = "เมื่อห้วงฝันอันยาวนานสิ้นสุดลง"
   },
   StageGroup_67786_TypeText = {
     Text = "การสืบสวน"
@@ -3823,7 +3934,7 @@ local Text_StageGroup = readonly({
     Text = "พระองค์ทรงฝันไปอย่างยาวนาน.\nพระองค์ทรงฝันเห็นเทพเจ้าและดวงดาว ทรงฝันเห็นฝุ่นละอองพัฒนาเป็นอารยธรรม และอารยธรรมกลายเป็นฝุ่นละออง.\nพระองค์ทรงฝันเห็นความเกลียดชังและความรัก ทรงฝันเห็นความสุขและความหวาดกลัว.\nพระองค์ทรงตื่นขึ้นจากความฝัน ทุกสิ่งในความฝันไม่เคยมีอยู่จริง."
   },
   StageGroup_67787_Name = {
-    Text = "เมื่อความฝันอันยาวนานถึงจุดสิ้นสุด"
+    Text = "เมื่อห้วงฝันอันยาวนานสิ้นสุดลง"
   },
   StageGroup_67787_TypeText = {
     Text = "การสืบสวนบ้าคลั่ง"
@@ -5665,7 +5776,7 @@ local Text_StageGroup = readonly({
     Text = "กระแสน้ำที่แปรปรวน"
   },
   StageGroup_81765_Name = {
-    Text = "การจ้องมองของช้างศักดิ์สิทธิ์"
+    Text = "สายตาของรูปเคารพ"
   },
   StageGroup_81765_TypeText = {
     Text = "กระแสน้ำที่แปรปรวน"
@@ -5701,241 +5812,241 @@ local Text_StageGroup = readonly({
     Text = "กระแสน้ำที่แปรปรวน"
   },
   StageGroup_83339_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83339_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83340_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83340_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83341_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83341_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83342_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83342_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83343_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83343_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83344_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83344_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83345_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83345_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83346_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83346_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83347_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83347_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83348_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83348_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83349_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83349_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83350_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83350_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83351_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83351_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83352_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83352_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83353_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83353_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83354_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83354_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83355_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83355_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83356_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83356_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83357_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83357_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83358_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83358_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83359_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83359_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83360_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83360_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83361_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83361_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83362_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83362_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83363_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83363_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83364_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83364_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83365_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83365_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83366_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83366_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83367_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83367_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83368_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83368_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83369_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83369_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83370_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83370_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83371_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83371_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83372_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83372_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83373_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83373_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83374_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83374_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83375_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83375_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83376_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83376_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83377_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83377_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83378_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83378_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
@@ -6061,661 +6172,661 @@ local Text_StageGroup = readonly({
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83399_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83399_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83400_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83400_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83401_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83401_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83402_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83402_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83403_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83403_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83404_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83404_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83405_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83405_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83406_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83406_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83407_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83407_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83408_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83408_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83409_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83409_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83410_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83410_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83411_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83411_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83412_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83412_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83413_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83413_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83414_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83414_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83415_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83415_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83416_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83416_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83417_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83417_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83418_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83418_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83419_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83419_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83420_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83420_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83421_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83421_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83422_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83422_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83423_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83423_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83424_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83424_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83425_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83425_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83426_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83426_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83427_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83427_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83428_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83428_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83429_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83429_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83430_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83430_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83431_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83431_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83432_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83432_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83433_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83433_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83434_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83434_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83435_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83435_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83436_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83436_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83437_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83437_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83438_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83438_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83439_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83439_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83440_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83440_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83441_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83441_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83442_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83442_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83443_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83443_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83444_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83444_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83445_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83445_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83446_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83446_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83447_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83447_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83448_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83448_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83449_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83449_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83450_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83450_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83451_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83451_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83452_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83452_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83453_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83453_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83454_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83454_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83455_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83455_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83456_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83456_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83457_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83457_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83458_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83458_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83459_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83459_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83460_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83460_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83461_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83461_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83462_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83462_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83463_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83463_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83464_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83464_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83465_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83465_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83466_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83466_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83467_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83467_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83468_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83468_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83469_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83469_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83470_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83470_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83471_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83471_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83472_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83472_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83473_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83473_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83474_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83474_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83475_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83475_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83476_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83476_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83477_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83477_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83478_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83478_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83479_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83479_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83480_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83480_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83481_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83481_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83482_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83482_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83483_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83483_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83484_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83484_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83485_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83485_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83486_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83486_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83487_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83487_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83488_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83488_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83489_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83489_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83490_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83490_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83491_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83491_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83492_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83492_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83493_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83493_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83494_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83494_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83495_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83495_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83496_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83496_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83497_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83497_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83498_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83498_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83499_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83499_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83500_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83500_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83501_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83501_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83502_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83502_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83503_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83503_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83504_Name = {
-    Text = "ระลอกที่ 4"
+    Text = "เขตหวงห้ามที่ 4"
   },
   StageGroup_83504_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83505_Name = {
-    Text = "ระลอกที่ 5"
+    Text = "เขตหวงห้ามที่ 5"
   },
   StageGroup_83505_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83506_Name = {
-    Text = "ระลอกที่ 1"
+    Text = "เขตหวงห้ามที่ 1"
   },
   StageGroup_83506_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83507_Name = {
-    Text = "ระลอกที่ 2"
+    Text = "เขตหวงห้ามที่ 2"
   },
   StageGroup_83507_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
   },
   StageGroup_83508_Name = {
-    Text = "ระลอกที่ 3"
+    Text = "เขตหวงห้ามที่ 3"
   },
   StageGroup_83508_TypeText = {
     Text = "จัดทีม-เขตหวงห้ามภัยพิบัติย่อยสลาย"
@@ -6907,31 +7018,31 @@ local Text_StageGroup = readonly({
     Text = "แรงบันดาลใจติดเชื้อ"
   },
   StageGroup_96828_TypeText = {
-    Text = "ข้อความชั่วคราว"
+    Text = "ม้วนภาพจากต่างโลก"
   },
   StageGroup_96829_Name = {
     Text = "การหยุดพักจากการเฉลิมฉลอง"
   },
   StageGroup_96829_TypeText = {
-    Text = "ข้อความชั่วคราว"
+    Text = "ม้วนภาพจากต่างโลก"
   },
   StageGroup_96830_Name = {
     Text = "กองซ้อนฝันร้าย"
   },
   StageGroup_96830_TypeText = {
-    Text = "ข้อความชั่วคราว"
+    Text = "ม้วนภาพจากต่างโลก"
   },
   StageGroup_96832_Name = {
     Text = "จิตวิญญาณของเส้นสายในโปรดปราน"
   },
   StageGroup_96832_TypeText = {
-    Text = "ข้อความชั่วคราว"
+    Text = "ม้วนภาพจากต่างโลก"
   },
   StageGroup_96833_Name = {
     Text = "การเต้นรำของวัวทอง"
   },
   StageGroup_96833_TypeText = {
-    Text = "ข้อความชั่วคราว"
+    Text = "ม้วนภาพจากต่างโลก"
   },
   StageGroup_96834_Desc = {
     Text = "เส้นที่บ้าคลั่ง โครงสร้างที่วุ่นวาย สีที่ดุร้าย ภาพที่บ้า...\nภาพในภาพหรือไม่? จริงหรือเสมือน? ไม่มีใครต้องการที่จะรู้คำตอบจริงๆ.\nสัตว์ต่าง ๆ เพียงต้องการงานฉลอง"
@@ -6946,13 +7057,13 @@ local Text_StageGroup = readonly({
     Text = "การเปลี่ยนแปลงจากนรก"
   },
   StageGroup_96836_TypeText = {
-    Text = "ข้อความชั่วคราว"
+    Text = "ม้วนภาพจากต่างโลก"
   },
   StageGroup_96837_Name = {
     Text = "สีแดงไหลทั่ว"
   },
   StageGroup_96837_TypeText = {
-    Text = "ข้อความชั่วคราว"
+    Text = "ม้วนภาพจากต่างโลก"
   },
   StageGroup_97664_Name = {
     Text = "วันแรก"

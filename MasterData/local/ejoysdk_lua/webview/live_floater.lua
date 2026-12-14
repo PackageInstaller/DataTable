@@ -70,16 +70,7 @@ function Live.create(url, frame, params)
       publish_live_event(Live.LIVE_EVENT_MAP[event])
     end
   end
-  do return FLOATER.create, url, frame end
-  return FLOATER.create, url, frame, params, nil, nil, params.callbacks[event], params.callbacks, function(...)
-    if event == FLOATER.Event.PAGE_LOAD_FINISHED or event == FLOATER.Event.SHOW then
-      override_mute()
-    end
-    if origin_cb then
-      origin_cb(...)
-    end
-    publish_live_event(Live.LIVE_EVENT_MAP[event])
-  end
+  return FLOATER.create(url, frame, params)
 end
 
 function Live.mute()

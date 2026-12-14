@@ -239,11 +239,9 @@ function BattleCardServer:GetFixedCost()
   if self:IsXCost() then
     return nil
   end
-  do return bc.GetActiveCardFixedCost end
-  return bc.GetActiveCardFixedCost, function(propertyName)
-    do return self.GetProperty, self end
-    return self.GetProperty, self, propertyName
-  end
+  return bc.GetActiveCardFixedCost(function(propertyName)
+    return self:GetProperty(propertyName)
+  end)
 end
 
 function BattleCardServer:GetCostDelta()
@@ -308,13 +306,11 @@ function BattleCardServer:GetBaseCost()
     return bc.VariableCostSentinel
   end
   local originCost = self:GetProperty(BP.card_origin_cost) or 0
-  do return math.max, 0 end
-  return math.max, 0, originCost + self:GetCostDelta(), self
+  return math.max(0, originCost + self:GetCostDelta())
 end
 
 function BattleCardServer:GetCurCost()
-  do return self.GetBaseCost end
-  return self.GetBaseCost, self
+  return self:GetBaseCost()
 end
 
 function BattleCardServer:GetHandKeeperCost()
@@ -329,8 +325,7 @@ function BattleCardServer:GetHandKeeperCost()
   if not player or not player.GetKeeperSkillCost then
     return 0
   end
-  do return player.GetKeeperSkillCost end
-  return player.GetKeeperSkillCost, player
+  return player:GetKeeperSkillCost()
 end
 
 function BattleCardServer:SetupHandKeeperData(handKeeperSkillParam, castRoleUid)
@@ -412,8 +407,7 @@ function BattleCardServer:UpdateCardArgs()
 end
 
 function BattleCardServer:GetVariableCostMode()
-  do return BattleUtilServer.ParseVariableCost, self:GetCfgCost() end
-  return BattleUtilServer.ParseVariableCost, self:GetCfgCost()
+  return BattleUtilServer.ParseVariableCost(self:GetCfgCost())
 end
 
 function BattleCardServer:IsXCost()
@@ -428,8 +422,7 @@ function BattleCardServer:ResolveVariableConsumeCost(energy)
     return energy
   end
   if mode == bc.VariableCostMode.Limit then
-    do return math.min, limit end
-    return math.min, limit, energy
+    return math.min(limit, energy)
   end
   return nil
 end
@@ -458,8 +451,7 @@ function BattleCardServer:GetNeedBreakThroughAndPotency(btConfig)
     return 0
   end
   local breakSkillLevel, potencyLevel = awaker:GetBreakSkillAndPotencyLevel()
-  do return BattleUtilServer.GetMatchTQ, btConfig, breakSkillLevel end
-  return BattleUtilServer.GetMatchTQ, btConfig, breakSkillLevel, potencyLevel
+  return BattleUtilServer.GetMatchTQ(btConfig, breakSkillLevel, potencyLevel)
 end
 
 function BattleCardServer:GetBreakAndPotency()
@@ -473,8 +465,7 @@ end
 
 function BattleCardServer:GetCfgCost()
   local breakSkillLevel, potencyLevel = self:GetBreakAndPotency()
-  do return BattleUtilServer.GetTQText, self.configData.Cost, breakSkillLevel end
-  return BattleUtilServer.GetTQText, self.configData.Cost, breakSkillLevel, potencyLevel
+  return BattleUtilServer.GetTQText(self.configData.Cost, breakSkillLevel, potencyLevel)
 end
 
 function BattleCardServer:CardTypeMatch(cardTypes)
@@ -537,16 +528,14 @@ function BattleCardServer:GetCmdId()
       skillConfigId = self:GetID(),
       skillLevel = self.level
     }
-    do return self.battleEngine.GetValByCondList, self.battleEngine, ctorData, (self:GetID()) end
-    return self.battleEngine.GetValByCondList, self.battleEngine, ctorData, self:GetID(), "CmdList"
+    return self.battleEngine:GetValByCondList(ctorData, self:GetID(), "CmdList")
   end
   local breakSkillLevel, potencyLevel = self:GetBreakAndPotency()
   local ret = BattleUtilServer.GetTQText(self.configData.CmdList, breakSkillLevel, potencyLevel)
   if not ret then
     return
   end
-  do return tonumber end
-  return tonumber, ret, potencyLevel
+  return tonumber(ret)
 end
 
 function BattleCardServer:GetPreCmdId()
@@ -555,8 +544,7 @@ function BattleCardServer:GetPreCmdId()
   if not ret then
     return
   end
-  do return tonumber end
-  return tonumber, ret, potencyLevel
+  return tonumber(ret)
 end
 
 function BattleCardServer:IsCmdCard()
@@ -580,8 +568,7 @@ function BattleCardServer:GetUseCost()
   if baseCost == bc.VariableCostSentinel then
     return bc.VariableCostSentinel
   end
-  do return math.max, 0 end
-  return math.max, 0, baseCost + self:GetCostHarmonize(), self
+  return math.max(0, baseCost + self:GetCostHarmonize())
 end
 
 function BattleCardServer:ResetAllowIgnoreCost()
@@ -898,15 +885,13 @@ function BattleCardServer:GetOwnerAwaker()
     return self.specialOwner
   end
   if self.configData.AwakerID then
-    do return self.battleEngine.roleMgr.GetAwakerByTid, self.battleEngine.roleMgr, self.configData.AwakerID end
-    return self.battleEngine.roleMgr.GetAwakerByTid, self.battleEngine.roleMgr, self.configData.AwakerID, self.camp
+    return self.battleEngine.roleMgr:GetAwakerByTid(self.configData.AwakerID, self.camp)
   end
 end
 
 function BattleCardServer:GetOriginOwner()
   if self.configData.AwakerID then
-    do return self.battleEngine.roleMgr.GetAwakerByTid, self.battleEngine.roleMgr, self.configData.AwakerID end
-    return self.battleEngine.roleMgr.GetAwakerByTid, self.battleEngine.roleMgr, self.configData.AwakerID, self.camp
+    return self.battleEngine.roleMgr:GetAwakerByTid(self.configData.AwakerID, self.camp)
   end
 end
 
@@ -961,8 +946,7 @@ function BattleCardServer:GetSkillTarget()
   if not self.cmdServer then
     return
   end
-  do return self.cmdServer.GetUpperTargets end
-  return self.cmdServer.GetUpperTargets, self.cmdServer
+  return self.cmdServer:GetUpperTargets()
 end
 
 function BattleCardServer:ClearDamageTargets()
@@ -973,33 +957,27 @@ function BattleCardServer:GetBattleLogName()
   local name = self.cmdServer:GetSkillConfigTQText("Name") or "无名称"
   name = name:match("%|(.*)") or name
   local str = "[卡牌-%s(%s)-%s]"
-  do return string.format, str, self.configData.CnID, name end
-  return string.format, str, self.configData.CnID, name, self.uid
+  return string.format(str, self.configData.CnID, name, self.uid)
 end
 
 function BattleCardServer:GetProperty(propertyName)
-  do return self.property.GetProperty, self.property end
-  return self.property.GetProperty, self.property, propertyName
+  return self.property:GetProperty(propertyName)
 end
 
 function BattleCardServer:ChangeProperty(propertyName, value, extraData)
-  do return self.property.ChangeProperty, self.property, propertyName, value end
-  return self.property.ChangeProperty, self.property, propertyName, value, extraData
+  return self.property:ChangeProperty(propertyName, value, extraData)
 end
 
 function BattleCardServer:AddProperty(propertyName, value, extraData)
-  do return self.property.AddProperty, self.property, propertyName, value end
-  return self.property.AddProperty, self.property, propertyName, value, extraData
+  return self.property:AddProperty(propertyName, value, extraData)
 end
 
 function BattleCardServer:SubProperty(propertyName, value, extraData)
-  do return self.property.SubProperty, self.property, propertyName, value end
-  return self.property.SubProperty, self.property, propertyName, value, extraData
+  return self.property:SubProperty(propertyName, value, extraData)
 end
 
 function BattleCardServer:SetProperty(...)
-  do return self.property.SetProperty, self.property, ... end
-  return self.property.SetProperty, self.property, ...
+  return self.property:SetProperty(...)
 end
 
 function BattleCardServer:GetCardCmdServer()
@@ -1048,15 +1026,13 @@ function BattleCardServer:GetCfgCmdTarget()
   local skillId = self:GetID()
   local skillLevel = self.level
   local breakSkillLevel, potencyLevel = self:GetBreakAndPotency()
-  do return self.battleEngine.GetSkillTargetType, self.battleEngine, castRoleUid, skillId, skillLevel, breakSkillLevel end
-  return self.battleEngine.GetSkillTargetType, self.battleEngine, castRoleUid, skillId, skillLevel, breakSkillLevel, potencyLevel
+  return self.battleEngine:GetSkillTargetType(castRoleUid, skillId, skillLevel, breakSkillLevel, potencyLevel)
 end
 
 function BattleCardServer:GetCmdTarget()
   local banTargetChange = self:GetProperty(BP.card_ban_target_change)
   if banTargetChange and banTargetChange > 0 then
-    do return self.GetCfgCmdTarget end
-    return self.GetCfgCmdTarget, self, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return self:GetCfgCmdTarget()
   end
   for cardType, propertyList in pairs(bc.CardTargetChange) do
     if self:CardTypeMatch(cardType) then
@@ -1068,13 +1044,11 @@ function BattleCardServer:GetCmdTarget()
       end
     end
   end
-  do return self.GetCfgCmdTarget end
-  return self.GetCfgCmdTarget, self, pairs(bc.CardTargetChange)
+  return self:GetCfgCmdTarget()
 end
 
 function BattleCardServer:GetPlayer()
-  do return self.owner.GetPlayer end
-  return self.owner.GetPlayer, self.owner
+  return self.owner:GetPlayer()
 end
 
 return BattleCardServer

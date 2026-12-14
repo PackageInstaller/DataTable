@@ -24,12 +24,10 @@ function PvpSettleDataItem:OnBind(binder)
     return itemCfg.Icon
   end)
   binder:BindToText(self.ui.Text_Description, function()
-    do return LT.Text end
-    return LT.Text, itemCfg.Name
+    return LT.Text(itemCfg.Name)
   end)
   binder:BindToText(self.ui.Text_Obtain, function()
-    do return string.format, "+%s" end
-    return string.format, "+%s", self.totalNum
+    return string.format("+%s", self.totalNum)
   end)
   binder:BindToVisible(self.ui.Group_Tab_Double, function()
     return false

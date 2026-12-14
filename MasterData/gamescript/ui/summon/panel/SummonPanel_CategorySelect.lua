@@ -48,8 +48,7 @@ function SummonPanel_CategorySelect:GetCategorySelectDesc(poolId, desc1)
   if SummonDataUtils.HasConfirmedSelection(poolId) then
     return desc1 or ""
   end
-  do return LT.Text end
-  return LT.Text, "SummonType_17SummonDesc2"
+  return LT.Text("SummonType_17SummonDesc2")
 end
 
 function SummonPanel_CategorySelect:GetTypeDesc(poolId, showText)
@@ -57,8 +56,7 @@ function SummonPanel_CategorySelect:GetTypeDesc(poolId, showText)
     return showText
   end
   local selectNum = SummonCategorySelectDataUtils.GetSelectNum(poolId)
-  do return LT.Textf, "SummonType_17SummonDesc1" end
-  return LT.Textf, "SummonType_17SummonDesc1", selectNum
+  return LT.Textf("SummonType_17SummonDesc1", selectNum)
 end
 
 return SummonPanel_CategorySelect

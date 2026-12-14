@@ -305,8 +305,7 @@ function BattleCardMgrServerPVP:GenerateDrawDeck(camp)
 end
 
 function BattleCardMgrServerPVP:GetMaxHandDeckNum(camp)
-  do return self.GetMaxDeckNum, self, bc.CardDeck.HandDeck end
-  return self.GetMaxDeckNum, self, bc.CardDeck.HandDeck, camp
+  return self:GetMaxDeckNum(bc.CardDeck.HandDeck, camp)
 end
 
 function BattleCardMgrServerPVP:GetMaxDeckNum(cardDeck, camp)
@@ -459,8 +458,7 @@ function BattleCardMgrServerPVP:ClearCardShuffleTag(camp)
 end
 
 function BattleCardMgrServerPVP:GetCardByUid(uid)
-  do return self.battleEngine.GetObj, self.battleEngine end
-  return self.battleEngine.GetObj, self.battleEngine, uid
+  return self.battleEngine:GetObj(uid)
 end
 
 function BattleCardMgrServerPVP:SetCurUseCard(card, castRoleUid)

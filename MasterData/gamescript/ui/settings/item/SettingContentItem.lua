@@ -14,12 +14,10 @@ function SettingContentItem:OnBind(binder)
   self.binder = binder
   self:InitBaseUIElement()
   binder:BindToText(self.ui.Text_Num, function()
-    do return LT.Text end
-    return LT.Text, ""
+    return LT.Text("")
   end)
   binder:BindToText(self.ui.Text_Drop_Tips, function()
-    do return LT.Text end
-    return LT.Text, ""
+    return LT.Text("")
   end)
   binder:BindToSliderMaxValue(self.ui.Slider_Date, function()
     return 10

@@ -57,12 +57,10 @@ local function observeable_init(obj, computed, path, callback_info)
       return #_obj
     end,
     __pairs = function(t)
-      do return pairs end
-      return pairs, _obj
+      return pairs(_obj)
     end,
     __ipairs = function(t)
-      do return ipairs end
-      return ipairs, _obj
+      return ipairs(_obj)
     end,
     __newindex = function(t, k, v)
       local old = _obj[k]
@@ -95,8 +93,7 @@ local function observeable_init(obj, computed, path, callback_info)
         if not computed[k] then
           error("找不到属性：" .. k)
         end
-        do return computed[k] end
-        return computed[k], obj, k
+        return computed[k](obj)
       else
         return v
       end
@@ -240,8 +237,7 @@ local function new(data, computed)
         if is_computed_bind then
           compiled = compile_template(pathOrFn)
         else
-          do return observe.watchPath, observe, pathOrFn end
-          return observe.watchPath, observe, pathOrFn, callback, nil, nil, nil, nil
+          return observe:watchPath(pathOrFn, callback)
         end
       end
     end
@@ -324,8 +320,7 @@ local function new(data, computed)
   end
   
   function observe:raw(tbl)
-    do return to_ordinary_table end
-    return to_ordinary_table, tbl
+    return to_ordinary_table(tbl)
   end
   
   return observe

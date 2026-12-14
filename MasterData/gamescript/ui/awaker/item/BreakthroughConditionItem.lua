@@ -12,8 +12,7 @@ function BreakthroughConditionItem:OnBind(binder)
     return result and CommonDefine.ColorType.Light or CommonDefine.ColorType.Normal
   end)
   binder:BindToText(self.ui.Text_Special1, function()
-    do return TaskDataUtils.GetTaskDesc end
-    return TaskDataUtils.GetTaskDesc, self.taskId
+    return TaskDataUtils.GetTaskDesc(self.taskId)
   end)
   binder:BindToRaw(function(_, finish)
     self.ui.Image_Icon_Hook_1:SetActive(finish)
@@ -21,8 +20,7 @@ function BreakthroughConditionItem:OnBind(binder)
     local showLocation = TaskDataUtils.GetConfig(self.taskId).JumpTo ~= nil
     self.ui.Image_Location:SetActive(showLocation and not finish)
   end, function()
-    do return TaskDataUtils.IsTaskDoneByTaskId end
-    return TaskDataUtils.IsTaskDoneByTaskId, self.taskId
+    return TaskDataUtils.IsTaskDoneByTaskId(self.taskId)
   end)
   binder:BindButtonClick(self.ui.Image_Location, System.fn(self, self.JumpFunction))
 end

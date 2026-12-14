@@ -125,12 +125,10 @@ function MainCopyStageDetailPanel:BindCoinComp()
   self.binder:BindToVisible(self.ui.Coin_1, System.fn(self, self._IsItemCostVisible))
   self.binder:BindToImage(self.ui.Image_Icon, function()
     if not self.withoutOpenItem and self:_IsUnlockItemVisible() then
-      do return self.model.GetUnlockItemIcon, self.model end
-      return self.model.GetUnlockItemIcon, self.model, self.model.stageTid
+      return self.model:GetUnlockItemIcon(self.model.stageTid)
     end
     local energyTid = CommonDefine.CurrencyType.Energy
-    do return ItemDataUtils.GetIcon end
-    return ItemDataUtils.GetIcon, energyTid
+    return ItemDataUtils.GetIcon(energyTid)
   end)
 end
 
@@ -157,26 +155,22 @@ end
 
 function MainCopyStageDetailPanel:_SetStageNumber()
   local stageTid = self.model.stageTid
-  do return self.model.GetStageNumber, self.model end
-  return self.model.GetStageNumber, self.model, stageTid
+  return self.model:GetStageNumber(stageTid)
 end
 
 function MainCopyStageDetailPanel:_SetStageName()
   local stageTid = self.model.stageTid
-  do return self.model.GetStageName, self.model end
-  return self.model.GetStageName, self.model, stageTid
+  return self.model:GetStageName(stageTid)
 end
 
 function MainCopyStageDetailPanel:_SetStageDesc()
   local stageTid = self.model.stageTid
-  do return self.model.GetStageDesc, self.model end
-  return self.model.GetStageDesc, self.model, stageTid
+  return self.model:GetStageDesc(stageTid)
 end
 
 function MainCopyStageDetailPanel:_SetRecommandLevel()
   local stageTid = self.model.stageTid
-  do return self.model.GetRecommandLevel, self.model end
-  return self.model.GetRecommandLevel, self.model, stageTid
+  return self.model:GetRecommandLevel(stageTid)
 end
 
 function MainCopyStageDetailPanel:_SetAchieveCount()
@@ -189,8 +183,7 @@ function MainCopyStageDetailPanel:_SetAchieveCount()
   end
   local achieveCount = self.model:GetAchieveCount(stageData)
   local maxCount = self.model:GetMaxAchieveCount(stageData.stageID)
-  do return LT.Textf, "StageAchievementButton", achieveCount end
-  return LT.Textf, "StageAchievementButton", achieveCount, maxCount
+  return LT.Textf("StageAchievementButton", achieveCount, maxCount)
 end
 
 function MainCopyStageDetailPanel:_SetTreasureCount()
@@ -201,22 +194,19 @@ function MainCopyStageDetailPanel:_SetTreasureCount()
   local cfgNodeCount = #hideNodeList
   local stageData = self.model.stageList[self.model.currStageIndex]
   local currNum = stageData and 1 == stageData.hiddenAward and 1 or 0
-  do return LT.Textf, "StageHideRewardsButton", currNum end
-  return LT.Textf, "StageHideRewardsButton", currNum, cfgNodeCount
+  return LT.Textf("StageHideRewardsButton", currNum, cfgNodeCount)
 end
 
 function MainCopyStageDetailPanel:_SetCost()
   if self.hasSubplotActivity then
     return 0
   end
-  do return self._SetCfgCost end
-  return self._SetCfgCost, self
+  return self:_SetCfgCost()
 end
 
 function MainCopyStageDetailPanel:_SetCfgCost()
   if not self.withoutOpenItem and self:_IsUnlockItemVisible() then
-    do return self.model.GetUnlockItemCost, self.model end
-    return self.model.GetUnlockItemCost, self.model, self.model.stageTid
+    return self.model:GetUnlockItemCost(self.model.stageTid)
   end
   if not self.model:HasEnergyCost(self.model.stageTid) then
     return 0
@@ -227,18 +217,15 @@ end
 
 function MainCopyStageDetailPanel:_SetStageBg()
   local stageTid = self.model.stageTid
-  do return self.model.GetStageBgImage, self.model end
-  return self.model.GetStageBgImage, self.model, stageTid
+  return self.model:GetStageBgImage(stageTid)
 end
 
 function MainCopyStageDetailPanel:_SetCostIcon()
   if not self.withoutOpenItem and self:_IsUnlockItemVisible() then
-    do return self.model.GetUnlockItemIcon, self.model end
-    return self.model.GetUnlockItemIcon, self.model, self.model.stageTid
+    return self.model:GetUnlockItemIcon(self.model.stageTid)
   end
   local energyTid = CommonDefine.CurrencyType.Energy
-  do return ItemDataUtils.GetIcon end
-  return ItemDataUtils.GetIcon, energyTid
+  return ItemDataUtils.GetIcon(energyTid)
 end
 
 function MainCopyStageDetailPanel:BindStarsVisible()
@@ -264,8 +251,7 @@ function MainCopyStageDetailPanel:_UpdateSchoolIcon(itemBinder, go, index)
   local schoolTid = self.recommandSchoolTids[index]
   
   local function _SetSchoolIcon()
-    do return self.model.GetSchoolIcon, self.model end
-    return self.model.GetSchoolIcon, self.model, schoolTid
+    return self.model:GetSchoolIcon(schoolTid)
   end
   
   local Image_Icon = go:GetComponent(typeof(Image))
@@ -368,15 +354,13 @@ function MainCopyStageDetailPanel:_IsBtnTreasureVisible()
   if 0 == currNum then
     return false
   end
-  do return self.model.HasHideNode, self.model end
-  return self.model.HasHideNode, self.model, stageTid
+  return self.model:HasHideNode(stageTid)
 end
 
 function MainCopyStageDetailPanel:_IsMonsterVisible()
   local stageTid = self.model.stageTid
   if not self.isStoryReviewMode and self.model:IsHaveMap(stageTid) then
-    do return self.model.HasMonster, self.model end
-    return self.model.HasMonster, self.model, stageTid
+    return self.model:HasMonster(stageTid)
   end
   return false
 end
@@ -398,14 +382,12 @@ end
 
 function MainCopyStageDetailPanel:_IsRecommandSchoolVisible()
   local stageTid = self.model.stageTid
-  do return self.model.HasRecommandSchool, self.model end
-  return self.model.HasRecommandSchool, self.model, stageTid
+  return self.model:HasRecommandSchool(stageTid)
 end
 
 function MainCopyStageDetailPanel:_IsRecommandLevelVisible()
   local stageTid = self.model.stageTid
-  do return self.model.HasRecommandLevel, self.model end
-  return self.model.HasRecommandLevel, self.model, stageTid
+  return self.model:HasRecommandLevel(stageTid)
 end
 
 function MainCopyStageDetailPanel:_IsRecommandVisible()
@@ -453,16 +435,14 @@ function MainCopyStageDetailPanel:_IsPrevStageLocked()
   if not self.model.currStageIndex then
     return
   end
-  do return self._IsStageLocked, self end
-  return self._IsStageLocked, self, self.model.currStageIndex - 1
+  return self:_IsStageLocked(self.model.currStageIndex - 1)
 end
 
 function MainCopyStageDetailPanel:_IsNextStageLocked()
   if not self.model.currStageIndex then
     return
   end
-  do return self._IsStageLocked, self end
-  return self._IsStageLocked, self, self.model.currStageIndex + 1
+  return self:_IsStageLocked(self.model.currStageIndex + 1)
 end
 
 function MainCopyStageDetailPanel:_IsStoryStage()
@@ -570,18 +550,15 @@ function MainCopyStageDetailPanel:_OnClickMask()
 end
 
 function MainCopyStageDetailPanel:_GetChallengeBtnText()
-  do return LT.Text end
-  return LT.Text, self.model:IsHaveMap(self.model.stageTid) and "MainLinesChallenge" or "MainLinesInvestigation", self.model, self.model.stageTid
+  return LT.Text(self.model:IsHaveMap(self.model.stageTid) and "MainLinesChallenge" or "MainLinesInvestigation")
 end
 
 function MainCopyStageDetailPanel:_GetUnlockBtnText()
-  do return LT.Text end
-  return LT.Text, "UniversalUnlockButton"
+  return LT.Text("UniversalUnlockButton")
 end
 
 function MainCopyStageDetailPanel:_GetCancelBtnText()
-  do return LT.Text end
-  return LT.Text, "UniversalCancelButton"
+  return LT.Text("UniversalCancelButton")
 end
 
 function MainCopyStageDetailPanel:_GetChallengeBtnState()

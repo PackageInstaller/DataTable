@@ -64,8 +64,7 @@ function AvgStoryManager:GetDelayTime(storyId, chatId)
   local Sequence = info and info.Sequence or ""
   local delayPattern = "DelayShow%((.-)%)"
   local delay = string.match(Sequence, delayPattern)
-  do return tonumber end
-  return tonumber, delay
+  return tonumber(delay)
 end
 
 function AvgStoryManager:StartPlayTimeline(storyId, chatId, delayTime)
@@ -322,8 +321,7 @@ function AvgStoryManager:SaveRecoverStoryId(storyId)
 end
 
 function AvgStoryManager:GetRecoverStoryId()
-  do return MobileFileDataManager.Instance.GetPlayerFileValue, MobileFileDataManager.Instance end
-  return MobileFileDataManager.Instance.GetPlayerFileValue, MobileFileDataManager.Instance, CommonDefine.LocalSaveKey.RecoverStoryId
+  return MobileFileDataManager.Instance:GetPlayerFileValue(CommonDefine.LocalSaveKey.RecoverStoryId)
 end
 
 function AvgStoryManager:IsAvgBubble(storyId, chatId)
@@ -404,14 +402,22 @@ function AvgStoryManager:GetOptionChain(storyId)
   return optionChain
 end
 
+function AvgStoryManager:SetSuppressExitAudio(suppress)
+  self._suppressExitAudio = suppress and true or nil
+end
+
 function AvgStoryManager:StopStory()
   self:StopAvgBubble()
   if not self:IsPlaying() then
     return
   end
-  local playerData = DataCenter.playerData.DRole
-  if not playerData or playerData.name ~= "default" then
-    AudioManager.Instance:PostSoundEvent("AVG_EXIT_AUDIO_UNICTRL")
+  if self._suppressExitAudio then
+    AudioManager.Instance:PostSoundEvent("Stop_Avg_Audio")
+  else
+    local playerData = DataCenter.playerData.DRole
+    if not playerData or playerData.name ~= "default" then
+      AudioManager.Instance:PostSoundEvent("AVG_EXIT_AUDIO_UNICTRL")
+    end
   end
   EventMgr.Instance.ToHideStory:Dispatch()
 end

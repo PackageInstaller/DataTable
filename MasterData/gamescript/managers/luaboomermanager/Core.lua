@@ -14,8 +14,7 @@ if nil == __DISTILLER then
         package.loaded[id] = func(__DISTILLER.require) or true
         return package.loaded[id]
       end
-      do return __DISTILLER.__nativeRequire end
-      return __DISTILLER.__nativeRequire, id, func(__DISTILLER.require) or true, __DISTILLER.require, id
+      return __DISTILLER.__nativeRequire(id)
     end,
     define = function(self, id, factory)
       assert(type(id) == "string", "invalid id:" .. tostring(id))
@@ -67,8 +66,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.FileViewManager.M6FileViewImpl", funct
   
   function M.getFile(filePath)
     local file_handler = io.open(filePath, "rb")
-    do return file_handler.read, file_handler end
-    return file_handler.read, file_handler, "*a"
+    return file_handler:read("*a")
   end
   
   return M
@@ -90,8 +88,7 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketBase", function(require)
           if not sock then
             return false
           end
-          do return sock.check_async_connect end
-          return sock.check_async_connect, sock
+          return sock:check_async_connect()
         end,
         send = function(data)
           local n, err = sock:send(data)
@@ -134,8 +131,7 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketBase", function(require)
   
   function M.is_connect_ready()
     if nil ~= fd then
-      do return fd.check_async_connect end
-      return fd.check_async_connect, fd
+      return fd:check_async_connect()
     end
     return nil
   end
@@ -260,8 +256,7 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketLevent", function(require)
     if not fd then
       return nil
     end
-    do return fd.send, fd end
-    return fd.send, fd, data
+    return fd:send(data)
   end
   
   return M
@@ -276,8 +271,7 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketM1", function(require)
   
   function M.is_connect_ready()
     if nil ~= fd then
-      do return fd.check_async_connect end
-      return fd.check_async_connect, fd
+      return fd:check_async_connect()
     end
     return nil
   end
@@ -346,8 +340,7 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketM1", function(require)
     if not fd then
       return nil
     end
-    do return fd.send, fd end
-    return fd.send, fd, data
+    return fd:send(data)
   end
   
   return M
@@ -481,8 +474,7 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketXlua", function(require)
     if not sock then
       return nil
     end
-    do return sock.send, sock end
-    return sock.send, sock, data
+    return sock:send(data)
   end
   
   function M.update(delta_time)
@@ -514,8 +506,7 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketS3", function(require)
   
   function M.is_connect_ready()
     if nil ~= fd then
-      do return fd.check_async_connect end
-      return fd.check_async_connect, fd
+      return fd:check_async_connect()
     end
     return nil
   end
@@ -551,8 +542,7 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketS3", function(require)
     if not fd then
       return nil
     end
-    do return fd.send, fd end
-    return fd.send, fd, data
+    return fd:send(data)
   end
   
   return M
@@ -576,8 +566,7 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketUnityCs", function(require)
   end
   
   function M.is_connect_ready()
-    do return end
-    return cs_net.IsConnectReady, nil
+    return cs_net.IsConnectReady()
   end
   
   function M.initSocket()
@@ -593,8 +582,7 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketUnityCs", function(require)
   end
   
   function M.getLocalPort()
-    do return end
-    return cs_net.GetLocalPort, nil
+    return cs_net.GetLocalPort()
   end
   
   function M.close()
@@ -603,13 +591,11 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketUnityCs", function(require)
   end
   
   function M.recv(len)
-    do return cs_net.Recv end
-    return cs_net.Recv, len
+    return cs_net.Recv(len)
   end
   
   function M.send(data)
-    do return cs_net.Send end
-    return cs_net.Send, data
+    return cs_net.Send(data)
   end
   
   return M
@@ -623,20 +609,17 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketK1", function(require)
   function super.recv(len)
     local data = cs_net.Recv(len)
     if data then
-      do return Slua.ToString end
-      return Slua.ToString, data
+      return Slua.ToString(data)
     end
     return nil
   end
   
   function super.send(data)
-    do return cs_net.Send, Slua.ToBytes(data) end
-    return cs_net.Send, Slua.ToBytes(data)
+    return cs_net.Send(Slua.ToBytes(data))
   end
   
   function super.connect(ip, port)
-    do return orginConnect, ip, tonumber(port) end
-    return orginConnect, ip, tonumber(port)
+    return orginConnect(ip, tonumber(port))
   end
   
   return super
@@ -737,8 +720,7 @@ __DISTILLER:define("LuaBoomer.Util.StringUtil", function(require)
     end
     local pos, arr = 0, {}
     for st, sp in function()
-      do return string.find, input, delimiter, pos end
-      return string.find, input, delimiter, pos, true
+      return string.find(input, delimiter, pos, true)
     end, nil, nil, nil do
       table.insert(arr, string.sub(input, pos, st - 1))
       pos = sp + 1
@@ -777,13 +759,11 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
   isObject.__index = isObject
   
   function OBJDEF:newArray(tbl)
-    do return setmetatable, tbl or {} end
-    return setmetatable, tbl or {}, isArray
+    return setmetatable(tbl or {}, isArray)
   end
   
   function OBJDEF:newObject(tbl)
-    do return setmetatable, tbl or {} end
-    return setmetatable, tbl or {}, isObject
+    return setmetatable(tbl or {}, isObject)
   end
   
   local function getnum(op)
@@ -795,8 +775,7 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
       return T.S
     end,
     __unm = function(op)
-      do return getnum end
-      return getnum, op
+      return getnum(op)
     end,
     __concat = function(op1, op2)
       return tostring(op1) .. tostring(op2)
@@ -835,15 +814,13 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
     if getmetatable(item) == isNumber then
       return item
     elseif type(item) == "table" and type(item.S) == "string" and type(item.N) == "number" then
-      do return setmetatable, item end
-      return setmetatable, item, isNumber, nil
+      return setmetatable(item, isNumber)
     else
       local holder = {
         S = tostring(item),
         N = tonumber(item)
       }
-      do return setmetatable, holder end
-      return setmetatable, holder, isNumber
+      return setmetatable(holder, isNumber)
     end
   end
   
@@ -851,8 +828,7 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
     if type(item) == "table" and type(item.S) == "string" then
       return item.S
     else
-      do return tostring end
-      return tostring, item
+      return tostring(item)
     end
   end
   
@@ -860,20 +836,17 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
     if type(item) == "table" and type(item.N) == "number" then
       return item.N
     else
-      do return tonumber end
-      return tonumber, item
+      return tonumber(item)
     end
   end
   
   local function unicode_codepoint_as_utf8(codepoint)
     if codepoint <= 127 then
-      do return string.char end
-      return string.char, codepoint, nil, nil, nil, nil, nil, nil, nil, nil
+      return string.char(codepoint)
     elseif codepoint <= 2047 then
       local highpart = math.floor(codepoint / 64)
       local lowpart = codepoint - 64 * highpart
-      do return string.char, 192 + highpart end
-      return string.char, 192 + highpart, 128 + lowpart, nil, nil, nil, nil, nil
+      return string.char(192 + highpart, 128 + lowpart)
     elseif codepoint <= 65535 then
       local highpart = math.floor(codepoint / 4096)
       local remainder = codepoint - 4096 * highpart
@@ -885,8 +858,7 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
       if 224 == highpart and midpart < 160 or 237 == highpart and midpart > 159 or 240 == highpart and midpart < 144 or 244 == highpart and midpart > 143 then
         return "?"
       else
-        do return string.char, highpart, midpart end
-        return string.char, highpart, midpart, lowpart, nil, nil
+        return string.char(highpart, midpart, lowpart)
       end
     else
       local highpart = math.floor(codepoint / 262144)
@@ -895,8 +867,7 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
       remainder = remainder - 4096 * midA
       local midB = math.floor(remainder / 64)
       local lowpart = remainder - 64 * midB
-      do return string.char, 240 + highpart, 128 + midA, 128 + midB end
-      return string.char, 240 + highpart, 128 + midA, 128 + midB, 128 + lowpart
+      return string.char(240 + highpart, 128 + midA, 128 + midB, 128 + lowpart)
     end
   end
   
@@ -1086,17 +1057,13 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
       self:onDecodeError("unexpected end of string", text, nil, options.etc)
     end
     if text:find("^\"", start) then
-      do return grok_string, self, text, start end
-      return grok_string, self, text, start, options.etc, options.etc
+      return grok_string(self, text, start, options.etc)
     elseif text:find("^[-0123456789 ]", start) then
-      do return grok_number, self, text, start end
-      return grok_number, self, text, start, options, options.etc
+      return grok_number(self, text, start, options)
     elseif text:find("^%{", start) then
-      do return grok_object, self, text, start end
-      return grok_object, self, text, start, options, options.etc
+      return grok_object(self, text, start, options)
     elseif text:find("^%[", start) then
-      do return grok_array, self, text, start end
-      return grok_array, self, text, start, options, options.etc
+      return grok_array(self, text, start, options)
     elseif text:find("^true", start) then
       return true, start + 4
     elseif text:find("^false", start) then
@@ -1181,8 +1148,7 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
     elseif "\\" == c then
       return "\\\\"
     else
-      do return string.format, "\\u%04x", c:byte() end
-      return string.format, "\\u%04x", c:byte()
+      return string.format("\\u%04x", c:byte())
     end
   end
   
@@ -1258,8 +1224,7 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
     if nil == value or not for_key and options and options.null and value == options.null then
       return "null"
     elseif type(value) == "string" then
-      do return json_string_literal, value end
-      return json_string_literal, value, options, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      return json_string_literal(value, options)
     elseif type(value) == "number" then
       if value ~= value then
         return "null"
@@ -1268,17 +1233,14 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
       elseif value <= -math.huge then
         return "-1e+9999"
       else
-        do return tostring end
-        return tostring, value, options, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+        return tostring(value)
       end
     elseif type(value) == "boolean" then
-      do return tostring end
-      return tostring, value, options, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      return tostring(value)
     elseif type(value) ~= "table" then
       self:onEncodeError("can't convert " .. type(value) .. " to JSON", etc)
     elseif getmetatable(value) == isNumber then
-      do return tostring end
-      return tostring, value, "can't convert " .. type(value) .. " to JSON", etc, " to JSON", nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      return tostring(value)
     else
       local T = value
       if type(options) ~= "table" then
@@ -1360,8 +1322,7 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
     if type(options) ~= "table" then
       options = {}
     end
-    do return encode_value, self, value, {}, etc end
-    return encode_value, self, value, {}, etc, options
+    return encode_value(self, value, {}, etc, options)
   end
   
   function OBJDEF:encode_pretty(value, etc, options)
@@ -1371,8 +1332,7 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
     if type(options) ~= "table" then
       options = default_pretty_options
     end
-    do return encode_value, self, value, {}, etc end
-    return encode_value, self, value, {}, etc, options
+    return encode_value(self, value, {}, etc, options)
   end
   
   function OBJDEF.__tostring()
@@ -1388,12 +1348,10 @@ __DISTILLER:define("LuaBoomer.Util.Json", function(require)
         new[key] = val
       end
     end
-    do return setmetatable, new end
-    return setmetatable, new, OBJDEF, pairs(args)
+    return setmetatable(new, OBJDEF)
   end
   
-  do return OBJDEF.new end
-  return OBJDEF.new, OBJDEF
+  return OBJDEF:new()
 end)
 __DISTILLER:define("LuaBoomer.Util.JsonUtil", function(require)
   local JSON = require("LuaBoomer.Util.Json")
@@ -1408,8 +1366,7 @@ __DISTILLER:define("LuaBoomer.Util.JsonUtil", function(require)
   
   local function valueFormat(v)
     if type(v) ~= "string" and type(v) ~= "number" and type(v) ~= "boolean" and type(v) ~= "table" then
-      do return tostring end
-      return tostring, v
+      return tostring(v)
     end
     return v
   end
@@ -1535,16 +1492,13 @@ __DISTILLER:define("LuaBoomer.Util.JsonUtil", function(require)
       return result
     end,
     clone = function(t)
-      do return cloneTable end
-      return cloneTable, t
+      return cloneTable(t)
     end,
     concat = function(t1, t2)
-      do return tableConcat, t1 end
-      return tableConcat, t1, t2
+      return tableConcat(t1, t2)
     end,
     tableDecode = function(t)
-      do return mydecode end
-      return mydecode, t
+      return mydecode(t)
     end
   }
   return json
@@ -1893,8 +1847,7 @@ __DISTILLER:define("LuaBoomer.NetworkModule.LbNet", function(require)
   end
   
   function M.getLocalPort()
-    do return end
-    return socket_impl.getLocalPort, nil
+    return socket_impl.getLocalPort()
   end
   
   function M.manuallyDisconnect()
@@ -1941,8 +1894,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.RemoteModuleMgr", function(require)
     local env = setmetatable(data, {
       __index = _G
     })
-    do return load, script, "luaboomerRemoteModule", "bt" end
-    return load, script, "luaboomerRemoteModule", "bt", env
+    return load(script, "luaboomerRemoteModule", "bt", env)
   end
   
   function M.onReceiveBlock(block, flag)
@@ -2135,24 +2087,17 @@ __DISTILLER:define("LuaBoomer.Util.uuid", function(require)
   
   function M.seed()
     if package.loaded.socket and package.loaded.socket.gettime then
-      do return M.randomseed end
-      return M.randomseed, package.loaded.socket.gettime() * 10000
+      return M.randomseed(package.loaded.socket.gettime() * 10000)
     else
-      do return M.randomseed, os.time() end
-      return M.randomseed, os.time()
+      return M.randomseed(os.time())
     end
   end
   
-  do return setmetatable, M end
-  return setmetatable, M, {
+  return setmetatable(M, {
     __call = function(self, hwaddr)
-      do return self.new end
-      return self.new, hwaddr
+      return self.new(hwaddr)
     end
-  }, function(self, hwaddr)
-    do return self.new end
-    return self.new, hwaddr
-  end
+  })
 end)
 __DISTILLER:define("LuaBoomer.LocalModule.ServerCmdModule", function(require)
   local M = {}
@@ -2164,8 +2109,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ServerCmdModule", function(require)
   
   local function genId()
     uuid.seed()
-    do return end
-    return uuid, nil
+    return uuid()
   end
   
   function M.httpRequest(method, data, api)
@@ -2216,8 +2160,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.TimeMgr", function(require)
     while timer.next_time <= time and not timer.__deleted do
       timer.loop_count = timer.loop_count + 1
       xpcall(function()
-        do return timer.obj[timer.func_name] end
-        return timer.obj[timer.func_name], timer
+        return timer.obj[timer.func_name](timer)
       end, debug.traceback)
       if timer.__deleted then
         M:remove(timer)
@@ -2857,8 +2800,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.LogViewModule", function(require)
     elseif as_key then
       return "[" .. tostring(self) .. "]"
     else
-      do return tostring end
-      return tostring, self, "]", table.concat(pieces), "}", pairs(self)
+      return tostring(self)
     end
   end
   
@@ -2949,8 +2891,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.LogViewModule", function(require)
         table.insert(output, curNode.hasMoreKey and " ...}" or "}")
       end
     end
-    do return table.concat end
-    return table.concat, output, curNode.origin, curNode.curIndex, true, table.insert, output, curNode.hasMoreKey and " ...}" or "}", nil, keyArray[i][1], keyArray[i][2], curTable[curkey], type(curValue), table.insert, output, curNode.hasMoreKey and " ...}" or "}", tostring(curValue), "'", curNode.curDepth + 1
+    return table.concat(output)
   end
   
   local function send_specific_print(...)
@@ -3133,8 +3074,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.LogViewModule", function(require)
           origin_err_handler(...)
         }
         simple_log_lock = prev_simple_log_lock
-        do return table.unpack end
-        return table.unpack, return_table
+        return table.unpack(return_table)
       end
       
       global.err_handler = new_err_handler
@@ -3327,8 +3267,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.HookModule", function(require)
       hookCount = 0
     }
     self.__index = self
-    do return setmetatable, obj end
-    return setmetatable, obj, self
+    return setmetatable(obj, self)
   end
   
   function M:Instance()
@@ -3825,8 +3764,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.NetProfileModule", function(require)
   end
   
   local function loadLuaProfileCLib()
-    do return require end
-    return require, "LuaProfile"
+    return require("LuaProfile")
   end
   
   function M.init(conf)
@@ -4007,8 +3945,7 @@ __DISTILLER:define("LuaBoomer.Util.Json4lua", function(require)
         return "\"" .. encodeString(obj) .. "\""
       end
       if "boolean" == obj_type then
-        do return tostring end
-        return tostring, obj, "\"", nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+        return tostring(obj)
       end
       if "number" == obj_type then
         assert(isRegularNumber(obj), "numeric values Inf and NaN are unsupported")
@@ -4082,8 +4019,7 @@ __DISTILLER:define("LuaBoomer.Util.Json4lua", function(require)
         read_ahead(state, startPos)
       end
       local idx = startPos - state.disp
-      do return string_sub, state.part, idx end
-      return string_sub, state.part, idx, idx + length - 1
+      return string_sub(state.part, idx, idx + length - 1)
     end
     
     local function skip_until_word(state, startPos, word)
@@ -4141,24 +4077,21 @@ __DISTILLER:define("LuaBoomer.Util.Json4lua", function(require)
           traverse.callback(traverse.path, "object", object, startPos, endPos - 1)
           return false, endPos
         end
-        do return decode_scanObject, state, startPos end
-        return decode_scanObject, state, startPos, traverse, "object", object, startPos, endPos - 1
+        return decode_scanObject(state, startPos, traverse)
       elseif "[" == curChar and not decode_key then
         if traverse and traverse.callback(traverse.path, "array", nil, startPos, nil) then
           local array, endPos = decode_scanArray(state, startPos)
           traverse.callback(traverse.path, "array", array, startPos, endPos - 1)
           return false, endPos
         end
-        do return decode_scanArray, state, startPos end
-        return decode_scanArray, state, startPos, traverse, "array", array, startPos, endPos - 1
+        return decode_scanArray(state, startPos, traverse)
       elseif "\"" == curChar then
         value, nextPos = decode_scanString(state, startPos)
         if traverse then
           traverse.callback(traverse.path, "string", value, startPos, nextPos - 1)
         end
       elseif decode_key then
-        do return decode_scanIdentifier, state end
-        return decode_scanIdentifier, state, startPos, value, startPos, nextPos - 1, startPos, endPos - 1
+        return decode_scanIdentifier(state, startPos)
       elseif string_find(curChar, "^[%d%-]") then
         value, nextPos = decode_scanNumber(state, startPos)
         if traverse then
@@ -4378,10 +4311,9 @@ __DISTILLER:define("LuaBoomer.Util.Json4lua", function(require)
       if "number" == type(s) then
         s = "integer" == math_type(s) and tostring(s) or string_format("%.f", s)
       end
-      do return string_gsub, s, "." end
-      return string_gsub, s, ".", function(c)
+      return string_gsub(s, ".", function(c)
         return escapeList[c] or c:byte() < 32 and string_format("\\u%04X", c:byte())
-      end
+      end)
     end
     
     function isArray(t)
@@ -4463,13 +4395,11 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.S6ProtoTestModuleV2", functi
   end
   
   local function s6_msg_encode(msg)
-    do return Lz4.compress, msg_pack(msg) end
-    return Lz4.compress, msg_pack(msg)
+    return Lz4.compress(msg_pack(msg))
   end
   
   local function s6_msg_decode(msg)
-    do return msg_unpack, Lz4.decompress(msg) end
-    return msg_unpack, Lz4.decompress(msg)
+    return msg_unpack(Lz4.decompress(msg))
   end
   
   local send_by_remote = false
@@ -6141,8 +6071,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.S3ProtoTestModule", function
       callClosure.call = origin_call
       
       function hook_network_mt.__index.call(...)
-        do return callClosure.call, ... end
-        return callClosure.call, ...
+        return callClosure.call(...)
       end
       
       override_register(callClosure, "call", new_call, origin_call)
@@ -6160,8 +6089,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.S3ProtoTestModule", function
         end
         conn.v_client = v_client
         self.v_conn = conn
-        do return origin_update, ... end
-        return origin_update, ...
+        return origin_update(...)
       end
       
       override_register(hook_network_mt.__index, "update", new_update, origin_update)
@@ -6523,8 +6451,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.M6ProtoTestModule", function
           proto_module.addRequest(p_request)
         end
       end
-      do return origin_call, ... end
-      return origin_call, ...
+      return origin_call(...)
     end
     
     override_register(hook_network, "call", new_call, origin_call)
@@ -6575,8 +6502,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.M6ProtoTestModule", function
           proto_module.addRequest(p_request)
         end
       end
-      do return origin_invoke, ... end
-      return origin_invoke, ...
+      return origin_invoke(...)
     end
     
     override_register(hook_network, "invoke", new_invoke, origin_invoke)
@@ -6670,8 +6596,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.M6ProtoTestModule", function
         msg_source = "CallControlRpc",
         msg_params = {name, params}
       }
-      do return origin_callControlRpc, ... end
-      return origin_callControlRpc, ...
+      return origin_callControlRpc(...)
     end
     
     override_register(connection, "CallControlRpc", new_callControlRpc, origin_callControlRpc)
@@ -6704,8 +6629,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.M6ProtoTestModule", function
           ent_id
         }
       }
-      do return origin_callEntityMsg, ... end
-      return origin_callEntityMsg, ...
+      return origin_callEntityMsg(...)
     end
     
     override_register(connection, "CallEntityMsg", new_callEntityMsg, origin_callEntityMsg)
@@ -7282,8 +7206,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.K2ProtoTestModule", function
         end
         proto_module.addRequest(p_request)
       end
-      do return origin_call, ... end
-      return origin_call, ...
+      return origin_call(...)
     end
     
     override_register(network, "call", new_call, origin_call)
@@ -7312,8 +7235,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.K2ProtoTestModule", function
       if proto_module then
         proto_module.addRequest(p_request)
       end
-      do return origin_time_out_call, ... end
-      return origin_time_out_call, ...
+      return origin_time_out_call(...)
     end
     
     override_register(network, "time_out_call", new_time_out_call, origin_time_out_call)
@@ -7343,8 +7265,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.K2ProtoTestModule", function
       if proto_module then
         proto_module.addRequest(p_request)
       end
-      do return origin_invoke, ... end
-      return origin_invoke, ...
+      return origin_invoke(...)
     end
     
     override_register(network, "invoke", new_invoke, origin_invoke)
@@ -7593,8 +7514,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.Z1ProtoTestModule", function
         end
         proto_module.addRequest(p_request)
       end
-      do return origin_call, ... end
-      return origin_call, ...
+      return origin_call(...)
     end
     
     override_register(network, "call", new_call, origin_call)
@@ -7628,8 +7548,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.Z1ProtoTestModule", function
       if proto_module then
         proto_module.addRequest(p_request)
       end
-      do return origin_invoke, ... end
-      return origin_invoke, ...
+      return origin_invoke(...)
     end
     
     override_register(network, "invoke", new_invoke, origin_invoke)
@@ -7707,8 +7626,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.Z1ProtoTestModule", function
         network_do_init()
         rpcMgr_mt.Connect = origin_rpcMgr_connect
       end
-      do return table.unpack end
-      return table.unpack, result_table
+      return table.unpack(result_table)
     end
     
     rpcMgr_mt.Connect = new_rpcMgr_connect
@@ -7931,8 +7849,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.Q6ProtoTestModule", function
             proto_module.addRequest(p_request)
           end
         end
-        do return origin_call, ... end
-        return origin_call, ...
+        return origin_call(...)
       end
       
       override_register(network_mt, "call", new_call, origin_call)
@@ -7958,8 +7875,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.Q6ProtoTestModule", function
             proto_module.addRequest(p_request)
           end
         end
-        do return origin_send, ... end
-        return origin_send, ...
+        return origin_send(...)
       end
       
       override_register(network_mt, "send", new_send, origin_send)
@@ -8021,8 +7937,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.Q6ProtoTestModule", function
             proto_module.addResponse(p_response)
           end
         end
-        do return origin_dispatch_response, ... end
-        return origin_dispatch_response, ...
+        return origin_dispatch_response(...)
       end
       
       override_register(network_mt, "dispatch_response", new_dispatch_response, origin_dispatch_response)
@@ -8233,8 +8148,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.X30ProtoTestModuleV2", funct
       return "1"
     end
     n = n + 1
-    do return tostring end
-    return tostring, n
+    return tostring(n)
   end
   
   local function do_init()
@@ -8270,8 +8184,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.X30ProtoTestModuleV2", funct
             proto_module.addRequest(p_request)
           end
         end
-        do return origin_doSendRequest, ... end
-        return origin_doSendRequest, ...
+        return origin_doSendRequest(...)
       end
       
       override_register(network, "doSendRequest", new_doSendRequest, origin_doSendRequest)
@@ -8297,8 +8210,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.X30ProtoTestModuleV2", funct
         if proto_module then
           proto_module.addNotify(p_notify)
         end
-        do return old_dispatchReq, ... end
-        return old_dispatchReq, ...
+        return old_dispatchReq(...)
       end
       
       override_register(network, "_dispatchReq", new_dispatchReq, old_dispatchReq)
@@ -8331,18 +8243,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.X30ProtoTestModuleV2", funct
             end
           end
         end
-        do return table.unpack end
-        return table.unpack, return_value, call.msg:headerget("session"), data, {
-          target_host = nil,
-          response = response,
-          session_id = session,
-          timestamp = TimeUtil.time(),
-          origin_dispatch_data = {
-            "RESPONSE",
-            session,
-            response
-          }
-        }, proto_module.addResponse, p_response, session, response
+        return table.unpack(return_value)
       end
       
       override_register(srpc_obj, "_handle_response", new_handle_response, old_handle_response)
@@ -8561,8 +8462,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.M9ProtoTestModule", function
           end
           proto_module.addRequest(p_request)
         end
-        do return origin_command_request, ... end
-        return origin_command_request, ...
+        return origin_command_request(...)
       end
       
       override_register(__worker, "_command_request", new_command_request, origin_command_request)
@@ -8592,8 +8492,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.M9ProtoTestModule", function
             proto_module.addResponse(p_response)
           end
         end
-        do return origin_command_response_callback, ... end
-        return origin_command_response_callback, ...
+        return origin_command_response_callback(...)
       end
       
       override_register(ViewDiff, "command_response_callback", new_command_response_callback, origin_command_response_callback)
@@ -8620,8 +8519,7 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.M9ProtoTestModule", function
         if proto_module then
           proto_module.addNotify(p_notify)
         end
-        do return origin_command_request_callback, ... end
-        return origin_command_request_callback, ...
+        return origin_command_request_callback(...)
       end
       
       override_register(ViewDiff, "command_request_callback", new_command_request_callback, origin_command_request_callback)
@@ -8854,20 +8752,16 @@ __DISTILLER:define("LuaBoomer.LocalModule.ProtoTest.ProtoTestModule", function(r
   
   function M.encode(obj)
     if config.project == "S3" or config.project == "m2" or config.project == "M6" then
-      do return Json4lua.encode end
-      return Json4lua.encode, obj, nil
+      return Json4lua.encode(obj)
     end
-    do return JsonUtil.encode, obj end
-    return JsonUtil.encode, obj, true
+    return JsonUtil.encode(obj, true)
   end
   
   function M.decode(obj)
     if config.project == "S3" or config.project == "m2" or config.project == "M6" then
-      do return Json4lua.decode end
-      return Json4lua.decode, obj, nil
+      return Json4lua.decode(obj)
     end
-    do return JsonUtil.decode, obj end
-    return JsonUtil.decode, obj, true
+    return JsonUtil.decode(obj, true)
   end
   
   function M.addRequest(request)
@@ -9575,8 +9469,7 @@ __DISTILLER:define("LuaBoomer.NetworkModule.SocketBaseLsc", function(require)
     if not fd then
       return nil
     end
-    do return fd.send, fd end
-    return fd.send, fd, data
+    return fd:send(data)
   end
   
   function M.update(delta_time)
@@ -9749,8 +9642,7 @@ __DISTILLER:define("LuaBoomer.Core", function(require)
   
   function M.getLocalPort()
     if network_core then
-      do return end
-      return network_core.getLocalPort, nil
+      return network_core.getLocalPort()
     end
   end
   
@@ -9759,8 +9651,7 @@ __DISTILLER:define("LuaBoomer.Core", function(require)
   end
   
   function M.isModuleOn(module_name)
-    do return local_mgr.isModuleOn end
-    return local_mgr.isModuleOn, module_name
+    return local_mgr.isModuleOn(module_name)
   end
   
   function M.moduleSwitch(module_name, state, module_conf)
@@ -9778,8 +9669,7 @@ __DISTILLER:define("LuaBoomer.Core", function(require)
   end
   
   function M.getDeviceInfo()
-    do return end
-    return network_core.getDeviceInfo, nil
+    return network_core.getDeviceInfo()
   end
   
   function M.getProject()
@@ -9920,8 +9810,7 @@ __DISTILLER:define("build.lua_distilled", function(require)
   require("LuaBoomer.LocalModule.FpsModule")
   require("LuaBoomer.LocalModule.LuaFlameGraph.LuaFlameModule")
   require("LuaBoomer.NetworkModule.SocketBaseLsc")
-  do return require end
-  return require, "LuaBoomer.Core"
+  return require("LuaBoomer.Core")
 end)
 local core = __DISTILLER.require("LuaBoomer.Core")
 core.loader = __DISTILLER

@@ -51,5 +51,4 @@ end
 local function onSetup(_, _)
 end
 
-do return Vue.model("CommonilluStrateModel", modelState):views(modelView):actions(modelAction).setup, (Vue.model("CommonilluStrateModel", modelState):views(modelView):actions(modelAction)) end
-return Vue.model("CommonilluStrateModel", modelState):views(modelView):actions(modelAction).setup, Vue.model("CommonilluStrateModel", modelState):views(modelView):actions(modelAction), onSetup
+return Vue.model("CommonilluStrateModel", modelState):views(modelView):actions(modelAction):setup(onSetup)

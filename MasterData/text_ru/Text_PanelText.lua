@@ -320,6 +320,10 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Announcement_Item_Title_Text_New_Info_Content = {Text = "Новый"},
   PanelText_UI_Awaker_Button_Addition_Text_C_Tips_Content = {Text = "Бонус"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {Text = "Выбор"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Using_Content = {
+    Text = "Использование"
+  },
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {
     Text = "Свойства"
   },
@@ -531,6 +535,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {
     Text = "Свойства"
   },
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "Внешний вид карты"
+  },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
     Text = "Вы достигли максимального уровня"
   },
@@ -648,6 +655,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {
     Text = "Улучшение"
   },
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "Рекомендуемые характеристики"
+  },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "Детали пакта"
   },
@@ -661,6 +671,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Select_Content = {
     Text = "Повседневная жизнь"
+  },
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "Скачать аудио"
   },
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Normal_Content = {
     Text = "Фазовая игра"
@@ -853,13 +866,16 @@ local Text_PanelText = readonly({
     Text = "Можешь посмотреть в другом месте"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "Ковенанты, экипированные другими Пробуждёнными или находящиеся в Отряде/схеме/Поддержке, автоматически снимаются"
+    Text = "Ковенанты, экипированные в Отряде, схемах Ковенанта или Поддержке, будут автоматически сняты после Слияния."
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "Подтвердить Слияние следующего Ковенанта?"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "Подтверждение соединения"
+  },
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "Внешний вид карты"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {Text = "Нужно"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Cancel_Name_Content = {
@@ -869,7 +885,7 @@ local Text_PanelText = readonly({
     Text = "Подтвердить"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Tip_Content = {
-    Text = "Недостаточно материалов для выполнения запроса. Использовать следующие материалы для补足?"
+    Text = "Недостаточно материалов для выполнения запроса. Использовать следующие материалы для восполнения?"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Title_Content = {
     Text = "Подсказка заполнения"
@@ -1055,6 +1071,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Empty_Content = {
     Text = "Нажмите для транскрипции, чтобы получить новые дополнительные характеристики"
   },
+  PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Exchange_Content = {
+    Text = "Настройки обмена"
+  },
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Foundation_Content = {
     Text = "Исходное дополнительное свойство"
   },
@@ -1124,6 +1143,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Deplete_Content = {
     Text = "Потребляемые материалы"
+  },
+  PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Exchange_Content = {
+    Text = "Настройки обмена"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Fast_Content = {
     Text = "Быстро положить"
@@ -1577,6 +1599,30 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Screening_Content = {
     Text = "Не напоминать сегодня"
   },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {
+    Text = "Сложный"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content = {
+    Text = "Обычный"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {
+    Text = "Одним кликом получить"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "Уровневые достижения"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {
+    Text = "Сложный"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content = {
+    Text = "Обычный"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {
+    Text = "Одним кликом получить"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "Накопительные награды"
+  },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Bright_Content = {Text = "Гриф"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Content = {Text = "Гриф"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Begone_Content = {
@@ -1646,8 +1692,14 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
     Text = "Награда предпросмотр"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {
+    Text = "Сложный"
+  },
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {
     Text = "Запись"
+  },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content = {
+    Text = "Обычный"
   },
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {
     Text = "Одним кликом получить"
@@ -1674,7 +1726,7 @@ local Text_PanelText = readonly({
     Text = "Призыв"
   },
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {
-    Text = "Просто"
+    Text = "Обычный"
   },
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {
     Text = "Не достигнуто"
@@ -1698,7 +1750,10 @@ local Text_PanelText = readonly({
     Text = "Следите за обновлениями"
   },
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
-    Text = "Завершить"
+    Text = "Обычный прогресс"
+  },
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {
+    Text = "Сложный прогресс"
   },
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Chaoter_Content = {
     Text = "Сонный пейзаж"
@@ -2153,6 +2208,16 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "Подтверждение использования предмета"
   },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Cancel_Content = {Text = "Выход"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {
+    Text = "Подтвердить"
+  },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "Скачивание ресурсов"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "Скачивание ресурсов"
+  },
   PanelText_UI_Common_Popup_Tip_01_Text_C_Screening_Content = {
     Text = "Больше не показывать сегодня"
   },
@@ -2206,8 +2271,17 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
     Text = "Свайпните вверх или вниз, чтобы просмотреть больше наград"
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "Введение способности"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {
+    Text = "Перейти к пробуждению"
+  },
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {
     Text = "Перейти к оценке"
+  },
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "Привязать аккаунт"
   },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "Особая благодарность"
@@ -2637,6 +2711,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "Вознаграждение за задание"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {
+    Text = "Рейтинг подписок"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {
+    Text = "Рейтинг подписок"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Info_Content = {
     Text = "Информация о Хранителе тайн"
   },
@@ -2649,6 +2729,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Rank_Content = {Text = "Ранг"},
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {
     Text = "Воспроизведение записи"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "Сезонный рейтинг"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "Сезонный рейтинг"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {
     Text = "Очки спецподготовки"
@@ -2697,6 +2783,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {
     Text = "Диапазон рангов"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {
+    Text = "Рейтинг подписок"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {
+    Text = "Рейтинг подписок"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "Текущая награда"
@@ -2772,6 +2864,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {
     Text = "Диапазон рангов"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {
+    Text = "Рейтинг подписок"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {
+    Text = "Рейтинг подписок"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
     Text = "Расследование титула"
@@ -2885,6 +2983,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "Количество звёзд в этом уровне составляет"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "Звёздный рейтинг за этот Уровень получен"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {
+    Text = "Не достигнуто"
   },
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {
     Text = "Не достигнуто"
@@ -4257,6 +4361,36 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "Объяснение мероприятия"
   },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = "Говорят, лишь чистейший сердцем способен отыскать легендарный золотой кубок.\nИ тогда чародей скрылся во тьме ночи, шепча из тени.\nВорвись в овечье стадо и рази, пронзи око ветряного великана. Ступай, ступай.\nЭто путешествие с неведомым исходом, порождённое отчаянием и бессмыслицей. Кровь, огонь и стоны тянутся позади, простираясь вдаль."
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {
+    Text = "Резонанс"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "Путешествие в поисках Святого Грааля"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "Режим игры доступен ограниченное время"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "Путешествие в поисках Святого Грааля"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "Ограниченный свободный доступ"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "Погружение в сознание"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "Награда за достижения"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "Рюкзак странствующего торговца"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "Ежели угаснет величие"
+  },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = "Гулкий звук звучит на конце его посоха.\nВ глубоком сне, до финальной главы уничтожения."
   },
@@ -5522,6 +5656,36 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "Множественное исцеление·Воспроизведение"
   },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = "Садитесь, дорогие друзья, Кровавая Луна зовёт.\nЗовёт на тихую резню, на безмолвную гибель."
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {
+    Text = "Резонанс"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {
+    Text = "Детективная ночь"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "Режим игры доступен ограниченное время"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {
+    Text = "Детективная ночь"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "Ограниченный свободный доступ"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "Погружение в сознание"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "Награда за достижения"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {
+    Text = "Котёл снадобий"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "И никого не стало"
+  },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = "Исару, Город в озере, считается родиной Ванды.\nНа этот раз ты пересечешь врата сновидения и окажешься у древних башен, полных язычков колоколов.."
   },
@@ -5716,6 +5880,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
     Text = "Описание пробуждающего тела"
   },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {
+    Text = "Оставшийся"
+  },
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "Материалы собраны"
   },
@@ -5746,20 +5913,59 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Choose_Content = {
     Text = "Нажмите, чтобы выбрать Пробуждённого"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content = {
+    Text = "Универсальные материалы"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {
     Text = "Детали"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "Не заменяемый"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {
     Text = "Талант"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "Материалы собраны"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "Материалы для повышения уровня"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {
     Text = "Уровень"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content = {
+    Text = "Материалы для улучшения"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_More_Content = {
     Text = "Дополнительные улучшения"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "Пока нет рекомендаций"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
     Text = "Выберите Пробуждённого"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "Можно выбрать другого Пробуждённого для просмотра"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "Можно выбрать другого Пробуждённого для просмотра"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "Рекомендуемый Отряд"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "Рекомендуемый Мистик"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {
+    Text = "Рекомендуемое Колесо Судьбы"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {
+    Text = "Сводка развития"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content = {
+    Text = "Материала для навыков"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Skill_Content = {
     Text = "Умение"
@@ -5769,6 +5975,15 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Time_Content = {
     Text = "Можешь посмотреть в другом месте"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "Мистическое слияние"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "Рекомендуемый Мистик"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {
+    Text = "Рекомендуемое Колесо Судьбы"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {
     Text = "Перейти"
@@ -5822,8 +6037,33 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
     Text = "Фазовая партия – Режим ротации"
   },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content = {Text = "Всё"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {
+    Text = "Ограниченное время"
+  },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {
+    Text = "Постоянный"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "Ежедневные тренировки"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {
+    Text = "Одним кликом получить"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "Еженедельные тренировки"
+  },
   PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {
     Text = "Перейти"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {
+    Text = "Архивирование завершено"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "Награды за оставшийся незавершённый контент"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {
+    Text = "Исследование"
   },
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {
     Text = "Перейти"
@@ -6284,6 +6524,9 @@ local Text_PanelText = readonly({
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
     Text = "Нажмите, чтобы изменить позиции пробуждённых тел"
   },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "Выйти из наблюдения"
+  },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_My_Content = {
     Text = "Готово!"
   },
@@ -6291,6 +6534,9 @@ local Text_PanelText = readonly({
     Text = "Готово!"
   },
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {Text = "Выбор"},
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "Выйти из наблюдения"
+  },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "Выбор полученных наград"
   },
@@ -6338,7 +6584,7 @@ local Text_PanelText = readonly({
     Text = "Тройная награда\nза базовую активность"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
-    Text = "Раунд битвы  \nОткат"
+    Text = "Ретроспекция боя\nБез ограничений по количеству"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = "Фазовая ловушка\nПолная игра с картами"
@@ -6626,6 +6872,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {
     Text = "Победы"
   },
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {
+    Text = "Наблюдение"
+  },
   PanelText_UI_Pvp_Panel_Battle_Text_High_Content = {
     Text = "Сдаться"
   },
@@ -6735,6 +6984,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
     Text = "Доступно определенными способами"
   },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "Разрешить наблюдение"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {
     Text = "Награда за победу"
   },
@@ -6799,6 +7051,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Main_1_Text_C_RotationMode_Score_Content = {Text = "Очки"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {
     Text = "Правила"
+  },
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {
+    Text = "Зрители-однокурсники"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Speed_Content = {
     Text = "Точный подбор"
@@ -6928,6 +7183,40 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "Победная серия"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "Общая динамика"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {
+    Text = "Информация"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {
+    Text = "Нет записей"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "Динамика в готовых колодах"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content = {Text = "Ранг"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "Динамика в режиме «Разброс»"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {
+    Text = "Правила"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "* означает, что за последние 4 недели как минимум за одну неделю было мало данных по этому объекту. Статистика может быть нестабильной, используйте её с осторожностью."
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "Текущая частота использования"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "Историческая частота использования"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "Текущий процент побед"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "Исторический процент побед"
   },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {
     Text = "Озарение"
@@ -7061,6 +7350,21 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {
     Text = "Победа"
   },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {
+    Text = "Наблюдение"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {
+    Text = "Нет данных"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content = {
+    Text = "Можешь посмотреть в другом месте"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content = {
+    Text = "обновить"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {
+    Text = "Фазовая игра"
+  },
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "Максимальное количество очков в истории"
   },
@@ -7082,6 +7386,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {
     Text = "Награда за рейтинг"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {
+    Text = "Рейтинг подписок"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {
+    Text = "Рейтинг подписок"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {
     Text = "Награда"
   },
@@ -7096,13 +7406,10 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Grade_Content = {Text = "Ранг"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content = {
-    Text = "Победа в одном матче в этом сезоне позволит получить награду по итогам сезона."
+    Text = "Победа в одном матче в этом сезоне позволит получить награду за итоги сезона по его окончании."
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {
     Text = "Нет записей"
-  },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "Участие в одном матче в этом сезоне позволит вам войти в «Рейтинг сезона»."
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {
     Text = "Режим предварительной сборки"
@@ -7121,6 +7428,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "Звание в сражении"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "Участвуйте хотя бы в одном матче в этом сезоне, чтобы попасть в «Рейтинг сезона»"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_Time_Content = {
     Text = "Можешь посмотреть в другом месте"
@@ -7183,6 +7493,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "Быстрая группировка"
   },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {
+    Text = "Удалить всех"
+  },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {
     Text = "Копировать"
   },
@@ -7203,6 +7516,15 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "Подробности комментария"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content = {
+    Text = "Отмена"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {
+    Text = "Подтвердить"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {
+    Text = "Выбор раунда"
   },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {
     Text = "Дополнительный Подарок"
@@ -7248,7 +7570,7 @@ local Text_PanelText = readonly({
     Text = "Итоговое потребление"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "Можно выбрать и удалить ненужные предметы, которые не нужно покупать"
+    Text = "Можно выбрать предметы для покупки"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "Подтверждение покупки"
@@ -7315,7 +7637,7 @@ local Text_PanelText = readonly({
     Text = "Свяжитесь с службой поддержки клиентов"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "*Всего можно получить 300 кристаллов сердечника из серебра + 3000 сердечников из серебра"
+    Text = "*Всего можно получить «Серебро» ×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "Сегодняшний бонус уже получен"
@@ -7395,7 +7717,7 @@ local Text_PanelText = readonly({
     Text = "Пополнение в футляре"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "*итого можно получить «Серебро» × 300 + «Серебро» × 6000"
+    Text = "*Всего можно получить «Серебро» ×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {
     Text = "Магазин Мисаг"
@@ -7969,7 +8291,7 @@ local Text_PanelText = readonly({
     Text = "Пока нет подходящего пробуждающего тела для помощи в бою, рекомендуется изменить «Фильтр пробуждающих тел»"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content = {
-    Text = "Можно использовать пробуждающее тело Хранителя тайн, с которым у вас взаимное внимание, для совместного боя"
+    Text = "Можно использовать в бою Пробуждённых поддержки от Хранителей со взаимной подпиской"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Title_Content = {
     Text = "Выберите помощника в бою"

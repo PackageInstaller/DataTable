@@ -56,8 +56,11 @@ function AwakerTrinketExtModel:ResetByAwakerData(awakerData, awakerTeamDatas, te
 end
 
 function AwakerTrinketExtModel:_CopyAwakerTrinkets(trinkets)
-  do return TrinketModel.CopyAwakerTrinkets end
-  return TrinketModel.CopyAwakerTrinkets, trinkets
+  return TrinketModel.CopyAwakerTrinkets(trinkets)
+end
+
+function AwakerTrinketExtModel:ClearAwakerSession()
+  self.awakerData = nil
 end
 
 function AwakerTrinketExtModel:SetCurTrinketChoosenType(trinketChoosenType)
@@ -162,11 +165,9 @@ function AwakerTrinketExtModel:GetCurShowTrinkets()
   local curChoosenType = self:GetCurTrinketChoosenType()
   local isSingleTrinket = curChoosenType == TrinketChoosenType.SingleTrinket
   if isSingleTrinket then
-    do return self.GetCurAwakerTrinketsUidList end
-    return self.GetCurAwakerTrinketsUidList, self
+    return self:GetCurAwakerTrinketsUidList()
   else
-    do return self.GetCurChoosenPlanTrinkets end
-    return self.GetCurChoosenPlanTrinkets, self
+    return self:GetCurChoosenPlanTrinkets()
   end
 end
 
@@ -198,16 +199,14 @@ function AwakerTrinketExtModel:GetBoundTrinketUidByPart(partType)
 end
 
 function AwakerTrinketExtModel:GetCurPartBoundTrinketUid()
-  do return self.GetBoundTrinketUidByPart, self end
-  return self.GetBoundTrinketUidByPart, self, self.partType
+  return self:GetBoundTrinketUidByPart(self.partType)
 end
 
 function AwakerTrinketExtModel:_GetListExemptUid()
   if table.next(AwakerDataUtils.GetMockAwakerMap()) then
     return nil
   end
-  do return self.GetCurPartBoundTrinketUid end
-  return self.GetCurPartBoundTrinketUid, self
+  return self:GetCurPartBoundTrinketUid()
 end
 
 function AwakerTrinketExtModel:_PlaceAwakerEquipTrinketToFirstPos()
@@ -235,8 +234,7 @@ function AwakerTrinketExtModel:IsAwakerEquipAnyTrinkets()
   if not self.curAwakerTrinkets then
     return false
   end
-  do return TrinketModel.Instance.ExistsAnyTrinkets, TrinketModel.Instance end
-  return TrinketModel.Instance.ExistsAnyTrinkets, TrinketModel.Instance, self.curAwakerTrinkets
+  return TrinketModel.Instance:ExistsAnyTrinkets(self.curAwakerTrinkets)
 end
 
 function AwakerTrinketExtModel:IsAwakerEquipAnyRealTrinkets()
@@ -279,8 +277,7 @@ function AwakerTrinketExtModel:GetDisplayTrinketMapWithBound(awakerTid, trinketU
 end
 
 function AwakerTrinketExtModel:GetCurAwakerTrinketsDisplayMap()
-  do return self.GetDisplayTrinketMapWithBound, self, self:GetCurAwakerTid(), self:GetCurAwakerTrinketsUidList() end
-  return self.GetDisplayTrinketMapWithBound, self, self:GetCurAwakerTid(), self:GetCurAwakerTrinketsUidList()
+  return self:GetDisplayTrinketMapWithBound(self:GetCurAwakerTid(), self:GetCurAwakerTrinketsUidList())
 end
 
 function AwakerTrinketExtModel:StripBoundTrinkets(trinkets)
@@ -583,8 +580,7 @@ function AwakerTrinketExtModel:GetTrinketPlanIcon(planId)
   local planData = self:GetTrinketPlanData(planId)
   if TrinketModel.Instance:IsSuitGatherAll(planData.trinkets) then
     local trinket = ItemDataUtils.GetItemByUid(planData.trinkets[1])
-    do return AwakerTrinketDataUtils.GetSuitIcon end
-    return AwakerTrinketDataUtils.GetSuitIcon, trinket.suitId
+    return AwakerTrinketDataUtils.GetSuitIcon(trinket.suitId)
   end
 end
 
@@ -623,8 +619,7 @@ end
 
 function AwakerTrinketExtModel:GetCurChoosenPlanTrinkets()
   local curChooseSuitPlanId = self:GetChooseSuitPlanId()
-  do return self.GetPlanTrinkets, self end
-  return self.GetPlanTrinkets, self, curChooseSuitPlanId
+  return self:GetPlanTrinkets(curChooseSuitPlanId)
 end
 
 function AwakerTrinketExtModel:UpdateAwakerTrinketSuitPlan(planData)
@@ -734,8 +729,7 @@ function AwakerTrinketExtModel:IsEquipingPlan(planId)
 end
 
 function AwakerTrinketExtModel:GetCurEquipingPlanId()
-  do return self.GetPlanIdByTrinkets, self end
-  return self.GetPlanIdByTrinkets, self, self.curAwakerTrinkets
+  return self:GetPlanIdByTrinkets(self.curAwakerTrinkets)
 end
 
 function AwakerTrinketExtModel:GetTrinketPlanOwnerTid(planId)
@@ -752,8 +746,7 @@ function AwakerTrinketExtModel:GetTrinketPlanOwnerTid(planId)
     else
       local eqPlanId = self:GetPlanIdByTrinkets(trinkets)
       if eqPlanId == planId then
-        do return self.teamModel.GetTeamAwakerTidBySlot, self.teamModel end
-        return self.teamModel.GetTeamAwakerTidBySlot, self.teamModel, i
+        return self.teamModel:GetTeamAwakerTidBySlot(i)
       end
     end
   end
@@ -927,14 +920,12 @@ function AwakerTrinketExtModel:GetSlotBoundTrinkets(teamModel, slotIndex)
   if not assistAwaker then
     return nil
   end
-  do return AwakerTrinketDataUtils.GetSnapshotBoundTrinkets end
-  return AwakerTrinketDataUtils.GetSnapshotBoundTrinkets, assistAwaker
+  return AwakerTrinketDataUtils.GetSnapshotBoundTrinkets(assistAwaker)
 end
 
 function AwakerTrinketExtModel:CollectSlotBindContributions(teamModel, slotIndex)
   local trinkets = self:CollectTrinketItemsFromTeamSlot(teamModel, slotIndex)
-  do return AwakerTrinketDataUtils.CollectBindBonusMainContributions, trinkets, self:GetSlotBoundTrinkets(teamModel, slotIndex) end
-  return AwakerTrinketDataUtils.CollectBindBonusMainContributions, trinkets, self:GetSlotBoundTrinkets(teamModel, slotIndex)
+  return AwakerTrinketDataUtils.CollectBindBonusMainContributions(trinkets, self:GetSlotBoundTrinkets(teamModel, slotIndex))
 end
 
 function AwakerTrinketExtModel:CalTrinketAttrsFromTeamSlot(teamModel, slotIndex, equipsAttrs)

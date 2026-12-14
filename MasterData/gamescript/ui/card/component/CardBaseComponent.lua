@@ -48,15 +48,18 @@ function CardBaseComponent:GetCardTypeCfg()
       end
     end
   end
-  do return CardDataUtils.GetCardTypeCfg end
-  return CardDataUtils.GetCardTypeCfg, self.configId.value, pairs(cardTypeCfg)
+  return CardDataUtils.GetCardTypeCfg(self.configId.value)
 end
 
 function CardBaseComponent:_GetCardFaceAwakerData(awakerTid)
   if self.awakerData then
-    return self.awakerData
+    return self.awakerData, FavorabilityVisualUtils.IsOtherPlayerAwakerData(self.awakerData)
   end
-  return CopyAwakerDataUtils.GetBattleAwakerData(awakerTid) or AwakerDataUtils.GetAwakerData(awakerTid)
+  local battleData = CopyAwakerDataUtils.GetBattleAwakerData(awakerTid)
+  if battleData then
+    return battleData, FavorabilityVisualUtils.IsOtherPlayerAwakerData(battleData)
+  end
+  return AwakerDataUtils.GetAwakerData(awakerTid), false
 end
 
 function CardBaseComponent:OnBind(binder)
@@ -127,8 +130,7 @@ function CardBaseComponent:OnBind(binder)
         return textEmptyStr
       end
       if tonumber(cost) then
-        do return math.max, (tonumber(cost)) end
-        return math.max, tonumber(cost), 0, nil, nil, nil
+        return math.max(tonumber(cost), 0)
       else
         return cost
       end
@@ -148,27 +150,40 @@ function CardBaseComponent:OnBind(binder)
         skillId = self.configId.value
       }
       local cmdParser = BattleCmdParserClient(parserEnv)
-      do return cmdParser.GetValueByCmd, cmdParser end
-      return cmdParser.GetValueByCmd, cmdParser, costCfg
+      return cmdParser:GetValueByCmd(costCfg)
     end
-    do return CardDataUtils.GetCardCostWithState, (tonumber(costCfg)) end
-    return CardDataUtils.GetCardCostWithState, tonumber(costCfg), self.uid.value, BattleCmdParserClient(parserEnv), cmdParser.GetValueByCmd, cmdParser, costCfg
+    return CardDataUtils.GetCardCostWithState(tonumber(costCfg), self.uid.value)
   end)
   binder:BindToImageSync(self.ui.Image_NameBg, function()
     if not self:CheckConfigValid() then
       return ""
     end
-    local cardCfg = CardDataUtils.GetCardConfig(self.configId.value)
-    local awakerTid = cardCfg and cardCfg.AwakerID
-    if awakerTid and FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, self:_GetCardFaceAwakerData(awakerTid)) then
-      local cardTypeCfg = CardDataUtils.GetCardTypeCfg(self.configId.value)
-      local favorRes = FavorabilityVisualUtils.GetPremiumCardFaceRes(awakerTid, cardTypeCfg and cardTypeCfg.CnID)
-      if favorRes then
-        return favorRes
+    local awakerTid
+    if bg and bg.battleRender then
+      local card = bg.battleRender.cardMgr:GetCardByUid(self.uid.value)
+      if card and card.configData then
+        awakerTid = card.configData.AwakerID
+        local owner = card.ownerUid and bg.battleDataCenter:GetAwakerDataModel(card.ownerUid)
+        if awakerTid and owner and owner.tid and owner.tid ~= awakerTid then
+          awakerTid = owner.tid
+        end
       end
     end
-    do return CardDataUtils.GetIconFrame end
-    return CardDataUtils.GetIconFrame, self.configId.value, awakerTid, cardTypeCfg and cardTypeCfg.CnID, self:_GetCardFaceAwakerData(awakerTid)
+    if not awakerTid then
+      local cardCfg = CardDataUtils.GetCardConfig(self.configId.value)
+      awakerTid = cardCfg and cardCfg.AwakerID
+    end
+    if awakerTid then
+      local awakerData, isOtherPlayer = self:_GetCardFaceAwakerData(awakerTid)
+      if FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, awakerData, isOtherPlayer) then
+        local cardTypeCfg = CardDataUtils.GetCardTypeCfg(self.configId.value)
+        local favorRes = FavorabilityVisualUtils.GetPremiumCardFaceRes(awakerTid, cardTypeCfg and cardTypeCfg.CnID)
+        if favorRes then
+          return favorRes
+        end
+      end
+    end
+    return CardDataUtils.GetIconFrame(self.configId.value)
   end)
   binder:BindToImageSync(self.ui.Image_Icon, function()
     if not self:CheckConfigValid() then
@@ -179,14 +194,9 @@ function CardBaseComponent:OnBind(binder)
       local cardUid = self.uid.value
       local card = bg.battleRender.cardMgr:GetCardByUid(cardUid)
       if card then
-        local ownerUid = card.ownerUid
-        local owner = bg.battleDataCenter:GetAwakerDataModel(ownerUid)
-        if owner.tid ~= card.configData.AwakerID then
-          local awakerCfg = DT.AwakerConfig[owner.tid]
-          if awakerCfg and awakerCfg.PVPCardIcon then
-            do return bg.battleDataCenter.ReplaceSkinPath, bg.battleDataCenter, awakerCfg.PVPCardIcon end
-            return bg.battleDataCenter.ReplaceSkinPath, bg.battleDataCenter, awakerCfg.PVPCardIcon, owner.uid
-          end
+        local mismatchIcon = BattleSkillUtils.GetOwnerMismatchPVPCardIcon(card.configData, card.ownerUid)
+        if mismatchIcon then
+          return mismatchIcon
         end
       end
     end
@@ -207,15 +217,14 @@ function CardBaseComponent:OnBind(binder)
         return false
       end
       local awakerTid = cardCfg.AwakerID
-      do return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerTid, self:_GetCardFaceAwakerData(awakerTid) end
-      return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerTid, self:_GetCardFaceAwakerData(awakerTid)
+      local awakerData, isOtherPlayer = self:_GetCardFaceAwakerData(awakerTid)
+      return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, awakerData, isOtherPlayer)
     end)
     binder:BindToImageSync(self.ui.Image_CardFaceBorder, function()
       local cardCfg = CardDataUtils.GetCardConfig(self.configId.value)
       local awakerTid = cardCfg and cardCfg.AwakerID
       local cardTypeCfg = CardDataUtils.GetCardTypeCfg(self.configId.value)
-      do return FavorabilityVisualUtils.GetPremiumCardFaceRes, awakerTid end
-      return FavorabilityVisualUtils.GetPremiumCardFaceRes, awakerTid, cardTypeCfg and cardTypeCfg.CnID
+      return FavorabilityVisualUtils.GetPremiumCardFaceRes(awakerTid, cardTypeCfg and cardTypeCfg.CnID)
     end)
   end
   binder:BindToRaw(function(cbinder, lastRuneId)
@@ -262,7 +271,7 @@ function CardBaseComponent:BindCardName()
       end
       self.binder:SetText(self.ui.Text_Name, name, nil, nil, {OpenConfuseText = isConfuse})
       if self.ui.Text_Name then
-        local comp = AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_Name)
+        local comp = AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_Name, 0, 0, 0, nil, true, true)
         if comp and self.ui.Btn_Mask then
           comp:SetBtn(self.ui.Btn_Mask)
         end
@@ -292,22 +301,18 @@ function CardBaseComponent:GetCardName()
       local skillId = cardCfg.ID
       local cardType = cardCfg.Type
       if table.contains(cardType, "Card_KeeperSkill") and not ItemDataUtils.IsPlayerHasKeeperSkill(skillId) then
-        do return LT.Text end
-        return LT.Text, cardCfg.UnknownName, "Card_KeeperSkill", nil, nil, nil, nil, nil
+        return LT.Text(cardCfg.UnknownName)
       end
       local awakerData = CardDataUtils.GetCardAwakerData(self.uid.value, cardCfg)
       local breakSkillLevel, potencyLevel = CardDataUtils.GetCardSkillBreakLevels(awakerData)
-      do return BattleSkillUtils.GetSkillName, cardCfg, breakSkillLevel, potencyLevel end
-      return BattleSkillUtils.GetSkillName, cardCfg, breakSkillLevel, potencyLevel, {awaker = awakerData, card = card}
+      return BattleSkillUtils.GetSkillName(cardCfg, breakSkillLevel, potencyLevel, {awaker = awakerData, card = card})
     end
   end
   local cardCfg = CardDataUtils.GetCardConfig(self.configId.value)
   if table.contains(cardCfg.Type, "Card_KeeperSkill") and not ItemDataUtils.IsPlayerHasKeeperSkill(self.configId.value) then
-    do return LT.Text end
-    return LT.Text, cardCfg.UnknownName, "Card_KeeperSkill", CardDataUtils.GetCardSkillBreakLevels(awakerData)
+    return LT.Text(cardCfg.UnknownName)
   end
-  do return CardDataUtils.GetCardName, self.configId.value end
-  return CardDataUtils.GetCardName, self.configId.value, self.uid.value, CardDataUtils.GetCardSkillBreakLevels(awakerData)
+  return CardDataUtils.GetCardName(self.configId.value, self.uid.value)
 end
 
 function CardBaseComponent:GetCardDesc()

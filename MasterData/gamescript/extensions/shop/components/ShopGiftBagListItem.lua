@@ -156,8 +156,7 @@ function ShopGiftBagListItem:_ClearTimer()
 end
 
 function ShopGiftBagListItem:IsLock()
-  do return MainShopDataUtils.GetShopItemLockedReason end
-  return MainShopDataUtils.GetShopItemLockedReason, self.data.tid
+  return MainShopDataUtils.GetShopItemLockedReason(self.data.tid)
 end
 
 function ShopGiftBagListItem:_OnClick()

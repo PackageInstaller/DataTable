@@ -33,8 +33,7 @@ function CopyMainModel:GetFeatureId(difficulty)
 end
 
 function CopyMainModel:GetCurFeatureId()
-  do return self.GetFeatureId, self end
-  return self.GetFeatureId, self, self.curDifficulty
+  return self:GetFeatureId(self.curDifficulty)
 end
 
 function CopyMainModel:CheckMainChapterDifficultyModeUnlocked(difficulty, alerted)

@@ -28,14 +28,12 @@ function DBGActorIconItem:OnBind(binder)
     if not config then
       return ""
     end
-    do return LT.Text end
-    return LT.Text, config.Title
+    return LT.Text(config.Title)
   end)
   binder:BindToText(self.ui.Text_Fight, function()
     local fighting = self.data.fighting or 0
     local fightingTitle = LT.Text("CombatEffectiveness")
-    do return string.format, "%s %s", fightingTitle end
-    return string.format, "%s %s", fightingTitle, fighting
+    return string.format("%s %s", fightingTitle, fighting)
   end)
 end
 

@@ -40,12 +40,10 @@ function WeaponRefineTipItem:OnBind(binder)
     return name
   end)
   binder:BindToText(self.ui.Text_Type, function()
-    do return self.model.GetSubTypeName end
-    return self.model.GetSubTypeName, self.model
+    return self.model:GetSubTypeName()
   end)
   binder:BindToText(self.ui.Text_Weapon_Level, function()
-    do return LT.Textf, "WeaponRefineLevel", self.model:GetWeaponlevel() end
-    return LT.Textf, "WeaponRefineLevel", self.model:GetWeaponlevel()
+    return LT.Textf("WeaponRefineLevel", self.model:GetWeaponlevel())
   end)
   binder:BindToRaw(function(_, value)
     local groupStarTransform = self.ui.Group_Stars.transform
@@ -58,8 +56,7 @@ function WeaponRefineTipItem:OnBind(binder)
       end
     end
   end, function()
-    do return self.model.GetWeaponlevel end
-    return self.model.GetWeaponlevel, self.model
+    return self.model:GetWeaponlevel()
   end)
   binder:BindToRaw(function(_, value)
     if "" == value then
@@ -69,8 +66,7 @@ function WeaponRefineTipItem:OnBind(binder)
     self.ui.Text_Weapon_Desc_1:SetActive(true)
     binder:SetText(self.ui.Text_Weapon_Desc_1, value)
   end, function()
-    do return self.model.GetStateDesc end
-    return self.model.GetStateDesc, self.model
+    return self.model:GetStateDesc()
   end)
   binder:BindToRaw(function(_, value)
     if "" == value then
@@ -80,20 +76,16 @@ function WeaponRefineTipItem:OnBind(binder)
     self.ui.Text_Weapon_Desc_2:SetActive(true)
     binder:SetText(self.ui.Text_Weapon_Desc_2, value)
   end, function()
-    do return self.model.GetExclusiveDesc end
-    return self.model.GetExclusiveDesc, self.model
+    return self.model:GetExclusiveDesc()
   end)
   binder:BindToText(self.ui.Text_Story, function()
-    do return self.model.GetStory end
-    return self.model.GetStory, self.model
+    return self.model:GetStory()
   end)
   binder:BindToText(self.ui.Text_Main_Property, function()
-    do return self.model.GetWeaponAttrName end
-    return self.model.GetWeaponAttrName, self.model
+    return self.model:GetWeaponAttrName()
   end)
   binder:BindToText(self.ui.Textt_Main_Property_Count, function()
-    do return self.model.GetWeapponAttrValue end
-    return self.model.GetWeapponAttrValue, self.model
+    return self.model:GetWeapponAttrValue()
   end)
 end
 

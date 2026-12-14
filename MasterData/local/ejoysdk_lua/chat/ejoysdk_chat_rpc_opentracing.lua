@@ -41,8 +41,7 @@ function RPC.set_span_dep(span, span_buz)
 end
 
 function RPC.opentracing_enable()
-  do return end
-  return E.HTTP.opentracing_enable, nil
+  return E.HTTP.opentracing_enable()
 end
 
 function RPC.start_rpc_span(method, cmd, params, chat_trace_id)

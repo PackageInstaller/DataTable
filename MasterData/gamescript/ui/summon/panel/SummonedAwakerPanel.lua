@@ -243,8 +243,7 @@ function SummonedAwakerPanel:BindFirstResummon()
     end
     self.binder:SetActive(self.ui.Btn_Confirm, isFirstResummon)
   end, function()
-    do return SummonDataUtils.IsFirstResummon end
-    return SummonDataUtils.IsFirstResummon, self.poolId
+    return SummonDataUtils.IsFirstResummon(self.poolId)
   end)
   self.binder:BindZ1Button(self.ui.Btn_Again, function()
     if self.summonModel then
@@ -301,24 +300,20 @@ function SummonedAwakerPanel:BindNormalSummonAgain()
   end)
   self.binder:BindToImage(self.ui.Image_Awaker_Icon_2, function()
     local costTid = SummonDataUtils.Get10TimesPrice(self.poolId)
-    do return ItemDataUtils.GetSmallIcon end
-    return ItemDataUtils.GetSmallIcon, costTid
+    return ItemDataUtils.GetSmallIcon(costTid)
   end)
   self.binder:BindToText(self.ui.Text_Awaker_Ten, function()
     local _, count = SummonDataUtils.Get10TimesPrice(self.poolId)
-    do return ItemNumUtils.GetStr end
-    return ItemNumUtils.GetStr, count or 5
+    return ItemNumUtils.GetStr(count or 5)
   end)
   self.binder:BindToText(self.ui.Text_ReSummon, function()
-    do return LT.Text end
-    return LT.Text, "Summon_DrawTenTimes_Btn"
+    return LT.Text("Summon_DrawTenTimes_Btn")
   end)
   self.binder:BindToText(self.ui.Text_Multi_Tips, function()
     local poolCfg = SummonDataUtils.GetSummonConfig(self.poolId)
     local poolData = SummonDataUtils.GetPoolData(self.poolId)
     if poolCfg.Type == CommonDefine.SummonPoolType.OpenServerPool then
-      do return LT.Textf, "Summon_Times_Left" end
-      return LT.Textf, "Summon_Times_Left", poolData and poolData.summonTimes or 0
+      return LT.Textf("Summon_Times_Left", poolData and poolData.summonTimes or 0)
     end
     return ""
   end)

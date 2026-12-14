@@ -59,8 +59,7 @@ function BattleRoleFloatTextUI:BindPVEEnergy(binder)
       self:PushFloatingText(bc.FloatingTextType.SlowText, text)
     end
   end, function()
-    do return self.roleData.GetProperty, self.roleData end
-    return self.roleData.GetProperty, self.roleData, BP.energy
+    return self.roleData:GetProperty(BP.energy)
   end)
 end
 

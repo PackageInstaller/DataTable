@@ -38,6 +38,10 @@ function ActivityTurntableComp:ReqTurntableData()
 end
 
 function ActivityTurntableComp:OnClickLottery()
+  if self:_IsActivityExpired() then
+    Logger.Warn("OnClickLottery 活动已过期, activityTid =", self.activityTid)
+    return
+  end
   local costId = self:GetCostId()
   local ownNum = ItemDataUtils.GetItemNum(costId)
   if ownNum < self:GetCostPrice() then
@@ -79,11 +83,9 @@ function ActivityTurntableComp:BindLotteryBtn(index)
     local costId = self:GetCostId()
     local ownNum = ItemDataUtils.GetItemNum(costId)
     if ownNum < self:GetCostPrice() then
-      do return string.color, (ItemNumUtils.GetStr(self:GetCostPrice())) end
-      return string.color, ItemNumUtils.GetStr(self:GetCostPrice()), "#9D0006", self:GetCostPrice()
+      return string.color(ItemNumUtils.GetStr(self:GetCostPrice()), "#9D0006")
     else
-      do return ItemNumUtils.GetStr, self:GetCostPrice() end
-      return ItemNumUtils.GetStr, self:GetCostPrice()
+      return ItemNumUtils.GetStr(self:GetCostPrice())
     end
   end)
   self.binder:BindToVisible(self.ui.Group_Cost, function()
@@ -93,11 +95,16 @@ function ActivityTurntableComp:BindLotteryBtn(index)
     return self:GetCostPrice() < 1
   end)
   self.binder:BindToVisible(self.ui.Btn_Lottery, function()
+    if self:_IsActivityExpired() then
+      return false
+    end
     return not TurntableDataUtils.IsPoolEmpty(self.currentTurntableTid)
   end)
   self.binder:BindToVisible(self.ui.Btn_Lottery_Null, function()
-    do return TurntableDataUtils.IsPoolEmpty end
-    return TurntableDataUtils.IsPoolEmpty, self.currentTurntableTid
+    if self:_IsActivityExpired() then
+      return false
+    end
+    return TurntableDataUtils.IsPoolEmpty(self.currentTurntableTid)
   end)
 end
 
@@ -152,38 +159,49 @@ function ActivityTurntableComp:BindCoin()
   CurrencyDefine.AddBuyFunc(costId, TurntableDataUtils.ShowSkinTicketBuyPanel)
   table.insert(showMoneyGroup, cd.CurrencyType.PayMoney)
   self.binder:BindComponent(CommonCurrencyGroupItem(self.ui.UI_Common_Item_Coin_Group, showMoneyGroup))
+  self.binder:BindToVisible(self.ui.UI_Common_Item_Coin_Group, function()
+    return not self:_IsActivityExpired()
+  end)
 end
 
 function ActivityTurntableComp:BindFirstPrize()
   local skinTid, dropItemId = self:GetSkinTid()
   self.binder:BindComponent(ActivitySkinItem(self.ui.UI_Awaker_Item_Skin, skinTid))
   self.binder:BindToVisible(self.ui.Group_Get, function()
-    do return TurntableDataUtils.IsGot, self.currentTurntableTid end
-    return TurntableDataUtils.IsGot, self.currentTurntableTid, dropItemId
+    return TurntableDataUtils.IsGot(self.currentTurntableTid, dropItemId)
   end)
+  if self.ui.Group_OwnTip then
+    self.ui.Group_OwnTip:SetActive(true)
+    if self.ui.Text_OwnTip then
+      self.binder:SetText(self.ui.Text_OwnTip, LT.Text("SkinTurntableActivityOwnedTip"))
+      AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_OwnTip, 0, 0, 0, nil, true, true)
+    end
+    self.binder:BindToVisible(self.ui.Group_OwnTip, function()
+      return AwakerSkinUtils.IsOwnSkin(skinTid) and not TurntableDataUtils.IsGot(self.currentTurntableTid, dropItemId)
+    end)
+  end
   self.binder:BindToText(self.ui.Text_FirstPrizeInfo, function()
-    do return LT.Text end
-    return LT.Text, "PrizeNum1"
+    return LT.Text("PrizeNum1")
   end)
   self.binder:BindToText(self.ui.Text_C_Tip, function()
     local isGot = TurntableDataUtils.IsGot(self.currentTurntableTid, dropItemId)
     if isGot then
-      do return LT.Text end
-      return LT.Text, "SkinTurntableActivityDesc3", nil, nil, nil, nil, nil, nil, nil, nil
+      return LT.Text("SkinTurntableActivityDesc3")
     end
     local data = TurntableDataUtils.GetTurntableData(self.currentTurntableTid)
     local turnNum = data.turnNum or 0
     local dropCfg = TurntableDataUtils.GetDropCfgItems(self.currentTurntableTid, dropItemId)
     local startDropAfter = dropCfg.StartDropAfter or 0
     if turnNum < startDropAfter - 1 then
-      do return LT.Textf, "SkinTurntableActivityDesc1" end
-      return LT.Textf, "SkinTurntableActivityDesc1", startDropAfter - turnNum - 1, nil, nil, nil
+      return LT.Textf("SkinTurntableActivityDesc1", startDropAfter - turnNum - 1)
     end
     local curRate = TurntableDataUtils.GetDropItemCurRate(self.currentTurntableTid, dropItemId)
-    do return LT.Textf, "SkinTurntableActivityDesc2", string.format("%.2f%%", curRate * 100) end
-    return LT.Textf, "SkinTurntableActivityDesc2", string.format("%.2f%%", curRate * 100)
+    return LT.Textf("SkinTurntableActivityDesc2", string.format("%.2f%%", curRate * 100))
   end)
   self.binder:BindToVisible(self.ui.Text_C_Tip, function()
+    if TurntableDataUtils.IsPoolEmpty(self.currentTurntableTid) then
+      return false
+    end
     local isGot = TurntableDataUtils.IsGot(self.currentTurntableTid, dropItemId)
     if isGot then
       return true
@@ -268,6 +286,15 @@ function ActivityTurntableComp:_BindBgImage()
   end
 end
 
+function ActivityTurntableComp:_IsActivityExpired()
+  local endTime = self.activityData and self.activityData.endTime or 0
+  if endTime <= 0 then
+    return false
+  end
+  local now = TimeUtils.GetFixedTimestamp(TimeUtils.GetServerTime())
+  return endTime <= now
+end
+
 function ActivityTurntableComp:GetTurntableTid()
   assert(self.activityConfig.ActivityPara1[1] and DT.Turntable[self.activityConfig.ActivityPara1[1]], string.format("活动%s转盘id ActivityPara1 = %s配置错误:", self.activityTid, self.activityConfig.ActivityPara1[1]))
   return self.activityConfig.ActivityPara1[1]
@@ -284,18 +311,15 @@ function ActivityTurntableComp:GetSkinTid()
 end
 
 function ActivityTurntableComp:GetDropMap()
-  do return TurntableDataUtils.GetDropMap end
-  return TurntableDataUtils.GetDropMap, self.currentTurntableTid
+  return TurntableDataUtils.GetDropMap(self.currentTurntableTid)
 end
 
 function ActivityTurntableComp:GetCostId()
-  do return TurntableDataUtils.GetCostId end
-  return TurntableDataUtils.GetCostId, self.currentTurntableTid
+  return TurntableDataUtils.GetCostId(self.currentTurntableTid)
 end
 
 function ActivityTurntableComp:GetCostPrice()
-  do return TurntableDataUtils.GetCostPrice end
-  return TurntableDataUtils.GetCostPrice, self.currentTurntableTid
+  return TurntableDataUtils.GetCostPrice(self.currentTurntableTid)
 end
 
 function ActivityTurntableComp:IsLotteryEmpty()
@@ -321,6 +345,12 @@ function ActivityTurntableComp:_TimerFixedUpdate()
     else
       timeText = LT.Text("ActivityTimeExpired")
       self:_ClearTimer()
+      self.binder:SetActive(self.ui.Btn_Lottery, false)
+      self.binder:SetActive(self.ui.Btn_Lottery_Null, false)
+      self.binder:SetActive(self.ui.UI_Common_Item_Coin_Group, false)
+      if UIManager.Instance:GetWindow(Urls.ItemBuyPanel) then
+        UIManager.Instance:CloseByUrl(Urls.ItemBuyPanel)
+      end
     end
   end
   self.binder:SetText(self.ui.Text_Time, timeText)

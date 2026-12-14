@@ -717,13 +717,11 @@ local Text_AvgRole = readonly({
   AvgRole_1243_RoleName = {
     Text = "Các binh sĩ"
   },
-  AvgRole_1244_RoleName = {
-    Text = "Helot: Xích Máu"
-  },
+  AvgRole_1244_RoleName = {Text = "\"Hiro\""},
   AvgRole_1244_Sign = {
     Text = "Để tôi yên"
   },
-  AvgRole_1245_RoleName = {Text = "Ramona"},
+  AvgRole_1245_RoleName = {Text = "\"Ramona\""},
   AvgRole_1245_Sign = {
     Text = "Mong được gặp bạn."
   },
@@ -2353,7 +2351,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1992_RoleName = {Text = "Kathigu-ra"},
   AvgRole_1992_Sign = {
-    Text = "「Người tín đồ của “N” có thể miễn phí dựa trên địa chỉ của mình."
+    Text = "\"Người tín đồ của “N” có thể miễn phí dựa trên địa chỉ của mình."
   },
   AvgRole_1993_RoleName = {Text = "Uvhash"},
   AvgRole_1994_RoleName = {Text = "???"},
@@ -2508,7 +2506,7 @@ local Text_AvgRole = readonly({
   AvgRole_2067_RoleName = {Text = "Tân binh"},
   AvgRole_2068_RoleName = {Text = "Pollux"},
   AvgRole_2069_RoleName = {Text = "Pollux"},
-  AvgRole_2100_RoleName = {Text = "Murphy"},
+  AvgRole_2100_RoleName = {Text = "\"Muphí\""},
   AvgRole_2100_Sign = {
     Text = "Làm thế nào để mua hết tất cả các phiên bản giới hạn?"
   },
@@ -2615,6 +2613,9 @@ local Text_AvgRole = readonly({
   },
   AvgRole_2212_RoleName = {
     Text = "<Yellow:???>"
+  },
+  AvgRole_2213_RoleName = {
+    Text = "<Yellow:\"%player%\">"
   },
   AvgRole_2214_RoleName = {Text = "???"},
   AvgRole_2215_RoleName = {
@@ -3008,7 +3009,7 @@ local Text_AvgRole = readonly({
   AvgRole_2396_RoleName = {Text = "Pontus"},
   AvgRole_2397_RoleName = {Text = "Lotan"},
   AvgRole_2398_RoleName = {
-    Text = "Người đàn ông mặc bộ vest邋遢"
+    Text = "Người đàn ông mặc bộ vest luộm thuộm"
   },
   AvgRole_2399_RoleName = {
     Text = "Người chăn gia súc chua ngoa"
@@ -3055,52 +3056,59 @@ local Text_AvgRole = readonly({
     Text = "Tiếng vọng từ đáy hồ"
   },
   AvgRole_2419_RoleName = {Text = "Castor"},
-  AvgRole_2420_RoleName = {Text = "Ogier"},
-  AvgRole_2421_RoleName = {Text = "???"},
-  AvgRole_2422_RoleName = {
-    Text = "Mục sư đạo đức giả"
+  AvgRole_2420_RoleName = {Text = "\"Orci\""},
+  AvgRole_2420_Sign = {
+    Text = "Nếu có nhiệm vụ được giao, xin hãy liên hệ trực tiếp."
+  },
+  AvgRole_2421_RoleName = {Text = "\"Orci\""},
+  AvgRole_2421_Tittle = {
+    Text = "Kỵ sĩ của bạn"
+  },
+  AvgRole_2422_RoleName = {Text = "???"},
+  AvgRole_2422_Tittle = {
+    Text = "Kỵ sĩ của bạn"
   },
   AvgRole_2423_RoleName = {
-    Text = "Dân làng ngu muội"
+    Text = "Mục sư đạo đức giả"
   },
   AvgRole_2424_RoleName = {
     Text = "Dân làng ngu muội"
   },
   AvgRole_2425_RoleName = {
-    Text = "Nữ tu hiền lành"
+    Text = "Dân làng ngu muội"
   },
   AvgRole_2426_RoleName = {
-    Text = "Chủ trang viên điên loạn"
+    Text = "Dân làng ngu muội"
   },
   AvgRole_2427_RoleName = {
-    Text = "Lính canh tuần tra"
+    Text = "Nữ tu hiền lành"
   },
   AvgRole_2428_RoleName = {
-    Text = "Người trông coi nghĩa địa"
+    Text = "Chủ trang viên điên loạn"
   },
   AvgRole_2429_RoleName = {
-    Text = "Lính canh hấp hối"
+    Text = "Lính canh tuần tra"
   },
   AvgRole_2430_RoleName = {
-    Text = "Lãnh chúa trọng bệnh"
+    Text = "Người trông coi nghĩa địa"
   },
   AvgRole_2431_RoleName = {
-    Text = "Thiếu nữ chất phác"
+    Text = "Lính canh hấp hối"
   },
   AvgRole_2432_RoleName = {
-    Text = "Thợ cạo phẫu thuật ít lời"
+    Text = "Lãnh chúa trọng bệnh"
   },
   AvgRole_2433_RoleName = {
-    Text = "Dân làng hoảng loạn"
+    Text = "Thiếu nữ chất phác"
   },
   AvgRole_2434_RoleName = {
-    Text = "Dân làng kinh hoàng"
+    Text = "Thợ cạo phẫu thuật ít lời"
   },
   AvgRole_2435_RoleName = {
-    Text = "Bội Thệ·Orci"
+    Text = "Dân làng hoảng loạn"
   },
   AvgRole_2436_RoleName = {
-    Text = "Dân làng ngu muội"
+    Text = "Dân làng kinh hoàng"
   },
   AvgRole_2437_RoleName = {
     Text = "Thợ Rèn Kinh Hãi"
@@ -3113,6 +3121,70 @@ local Text_AvgRole = readonly({
   },
   AvgRole_2440_RoleName = {
     Text = "quái vật"
+  },
+  AvgRole_2441_RoleName = {
+    Text = "Giọng nói lười biếng"
+  },
+  AvgRole_2442_RoleName = {
+    Text = "Giọng nói cay nghiệt"
+  },
+  AvgRole_2442_Tittle = {Text = "Tiên tri"},
+  AvgRole_2443_RoleName = {
+    Text = "Ủy viên hội nghị thẩm tra"
+  },
+  AvgRole_2444_RoleName = {
+    Text = "Đại công tước @1"
+  },
+  AvgRole_2445_RoleName = {
+    Text = "Đứa trẻ nhút nhát"
+  },
+  AvgRole_2446_RoleName = {
+    Text = "Người đàn ông sầu muộn"
+  },
+  AvgRole_2447_RoleName = {
+    Text = "Người phụ nữ phẫn nộ"
+  },
+  AvgRole_2448_RoleName = {
+    Text = "Những người thì thầm to nhỏ"
+  },
+  AvgRole_2449_RoleName = {Text = "Zweir"},
+  AvgRole_2450_RoleName = {Text = "Samue"},
+  AvgRole_2451_RoleName = {
+    Text = "Zweir và Samue"
+  },
+  AvgRole_2452_RoleName = {
+    Text = "Các thị nữ"
+  },
+  AvgRole_2453_RoleName = {Text = "???"},
+  AvgRole_2454_RoleName = {Text = "???"},
+  AvgRole_2455_RoleName = {Text = "???"},
+  AvgRole_2456_RoleName = {Text = "???"},
+  AvgRole_2457_RoleName = {
+    Text = "Giọng nữ dịu dàng"
+  },
+  AvgRole_2458_RoleName = {
+    Text = "Công tước phu nhân @2"
+  },
+  AvgRole_2459_RoleName = {Text = "???"},
+  AvgRole_2460_RoleName = {Text = "Trinh sát"},
+  AvgRole_2461_RoleName = {Text = "Sĩ quan"},
+  AvgRole_2462_RoleName = {Text = "Gulu Gulu"},
+  AvgRole_2462_Tittle = {
+    Text = "Mũ Sống Bình Thường"
+  },
+  AvgRole_2463_Tittle = {Text = "Tiên tri"},
+  AvgRole_2464_RoleName = {Text = "Vivian"},
+  AvgRole_2465_RoleName = {Text = "Vivian"},
+  AvgRole_2466_RoleName = {Text = "???"},
+  AvgRole_2466_Sign = {
+    Text = "Kỵ sĩ của bạn"
+  },
+  AvgRole_2467_RoleName = {
+    Text = "Người Bà Lo Lắng"
+  },
+  AvgRole_2468_RoleName = {Text = "Vivian"},
+  AvgRole_2468_Sign = {
+    Text = "Đang ngủ, xin đừng làm phiền."
   },
   AvgRole_7777001_RoleName = {Text = "Murphy"},
   AvgRole_8001_RoleName = {Text = "???"},

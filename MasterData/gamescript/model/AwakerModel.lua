@@ -158,8 +158,7 @@ local function createAwakerModelViews(model)
   end
   
   function views:HasOwnedSelectAwaker()
-    do return self.HasOwnedAwaker, self end
-    return self.HasOwnedAwaker, self, self.selectAwakerId
+    return self:HasOwnedAwaker(self.selectAwakerId)
   end
   
   function views:IsMockOrOtherPlayer()
@@ -175,8 +174,7 @@ local function createAwakerModelViews(model)
     if not tid then
       return false
     end
-    do return AwakerDataUtils.HasOwnedAwaker end
-    return AwakerDataUtils.HasOwnedAwaker, tid
+    return AwakerDataUtils.HasOwnedAwaker(tid)
   end
   
   function views:GetIsDark(tid)
@@ -226,18 +224,15 @@ local function createAwakerModelViews(model)
   end
   
   function views:GetLittleIcon(tid)
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, tid
+    return AwakerDataUtils.GetLittleIcon(tid)
   end
   
   function views:GetLittleIcon(tid)
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, tid
+    return AwakerDataUtils.GetLittleIcon(tid)
   end
   
   function views:GetSortTypeName(sortType)
-    do return AwakerDataUtils.GetSortTypeTitle end
-    return AwakerDataUtils.GetSortTypeTitle, sortType
+    return AwakerDataUtils.GetSortTypeTitle(sortType)
   end
   
   function views:GetSortTypeTagContent(sortType, awakerTid)
@@ -248,8 +243,7 @@ local function createAwakerModelViews(model)
     if not awaker then
       return
     end
-    do return AwakerDataUtils.GetSortTypeTagContent, sortType end
-    return AwakerDataUtils.GetSortTypeTagContent, sortType, awaker
+    return AwakerDataUtils.GetSortTypeTagContent(sortType, awaker)
   end
   
   function views:GetSortOrderName(order)
@@ -260,13 +254,11 @@ local function createAwakerModelViews(model)
     if order == CommonDefine.SortOrder.Descend then
       key = "ActorString_Sort_Descend"
     end
-    do return LT.Text end
-    return LT.Text, key
+    return LT.Text(key)
   end
   
   function views:GetAwakerName(tid)
-    do return AwakerDataUtils.GetAwakerName end
-    return AwakerDataUtils.GetAwakerName, tid
+    return AwakerDataUtils.GetAwakerName(tid)
   end
   
   function views:GetAwakerTitle(tid)
@@ -317,18 +309,12 @@ local function createAwakerModelViews(model)
     if not awaker then
       return 0
     end
-    if not self:HasOwnedAwaker(awaker.tid) then
-      return 0
-    end
     return awaker.like or 0
   end
   
   function views:GetAwakerLikeExpRate(tid)
     local awaker = AwakerDataUtils.GetAwakerData(tid)
     if not awaker then
-      return 0
-    end
-    if not self:HasOwnedAwaker(awaker.tid) then
       return 0
     end
     local cfg = DT.AwakerFavorability[tid]
@@ -354,9 +340,6 @@ local function createAwakerModelViews(model)
     if not awaker then
       return 0
     end
-    if not self:HasOwnedAwaker(awaker.tid) then
-      return 0
-    end
     return awaker.likeLevel
   end
   
@@ -369,8 +352,7 @@ local function createAwakerModelViews(model)
   end
   
   function views:GetAwakerType(tid)
-    do return AwakerDataUtils.GetAwakerType end
-    return AwakerDataUtils.GetAwakerType, tid
+    return AwakerDataUtils.GetAwakerType(tid)
   end
   
   function views:GetAwakerExp(tid)
@@ -386,8 +368,7 @@ local function createAwakerModelViews(model)
     if not awaker then
       return 0
     end
-    do return AwakerDataUtils.GetAwakerCurrLevelLimit end
-    return AwakerDataUtils.GetAwakerCurrLevelLimit, awaker
+    return AwakerDataUtils.GetAwakerCurrLevelLimit(awaker)
   end
   
   function views:GetAwakerNextLevelLimit(tid)
@@ -395,13 +376,11 @@ local function createAwakerModelViews(model)
     if not awaker then
       return 0
     end
-    do return AwakerDataUtils.GetAwakerNextBreakthroughLevelLimit end
-    return AwakerDataUtils.GetAwakerNextBreakthroughLevelLimit, awaker
+    return AwakerDataUtils.GetAwakerNextBreakthroughLevelLimit(awaker)
   end
   
   function views:GetAwakerReachLevelLimit(tid)
-    do return AwakerDataUtils.IsAwakerReachLevelLimit end
-    return AwakerDataUtils.IsAwakerReachLevelLimit, tid
+    return AwakerDataUtils.IsAwakerReachLevelLimit(tid)
   end
   
   function views:GetAwakerCurrBreakthroughStar(tid)
@@ -490,13 +469,11 @@ local function createAwakerModelViews(model)
   end
   
   function views:GetAwakerNextBreakthroughStarCostMtrlEnough(tid)
-    do return AwakerDataUtils.NextBreakthroughMaterialEnough end
-    return AwakerDataUtils.NextBreakthroughMaterialEnough, tid
+    return AwakerDataUtils.NextBreakthroughMaterialEnough(tid)
   end
   
   function views:GetAwakerNextBreakthroughStarCostGoldEnough(tid)
-    do return AwakerDataUtils.NextBreakthroughGoldEnough end
-    return AwakerDataUtils.NextBreakthroughGoldEnough, tid
+    return AwakerDataUtils.NextBreakthroughGoldEnough(tid)
   end
   
   function views:GetAwakerCurrBreakthroughStarAttrChange(tid)
@@ -581,13 +558,11 @@ local function createAwakerModelViews(model)
     if not awaker then
       return CommonDefine.AwakerBreakThrough.RewardUnavailable
     end
-    do return AwakerDataUtils.GetBreakthroughRewardReceiveState, awaker end
-    return AwakerDataUtils.GetBreakthroughRewardReceiveState, awaker, star
+    return AwakerDataUtils.GetBreakthroughRewardReceiveState(awaker, star)
   end
   
   function views:GetResNeedReducePreviewResult(originValue, effectType, funcModule)
-    do return TalentDataUtils.GetResouceReduceResult, originValue, effectType end
-    return TalentDataUtils.GetResouceReduceResult, originValue, effectType, funcModule
+    return TalentDataUtils.GetResouceReduceResult(originValue, effectType, funcModule)
   end
   
   function views:GetShowOriginBtn()

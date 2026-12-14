@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Voice = readonly({
   Voice_100335_AwakerVoiceContent = {
-    Text = "なあ、守秘者。大学の墓地に連れてってくれないか？あそこに眠る偉大な魂と触れ合えば、とびきりのインスピレーションが湧いてきそうなんだ。分かってる、もう死体を掘り出して観察したりしないからさ……約束する。"
+    Text = "シークレットキーパー、学院の墓地にはいつ見学に行けますか？あそこに眠る偉大なる魂なら、きっと私に並外れたインスピレーションをもたらしてくれるはずです！ご安心ください、もう死体を掘り起こして間近で観察したりしないと約束しますから……"
   },
   Voice_100335_AwakerVoiceTitle = {
     Text = "雑談・モデルについて"
@@ -703,7 +703,7 @@ local Text_Voice = readonly({
     Text = "調査開始"
   },
   Voice_123776_AwakerVoiceContent = {
-    Text = "（期待を込めて）ねえねえ、守秘者！今、光が見えなかった！？今度こそイケるんじゃない！？……（懐かしそうに）調査団のみんなはどうしてるんだろ。（軽い文句）あたしの仕事、全部ほったらかしにされてたりして。残業は御免だよ……"
+    Text = "ねえねえ、守秘者！今、光が見えなかった！？今度こそイケるんじゃない！？……調査団のみんなはどうしてるんだろ。あたしの仕事、全部ほったらかしにされてたりして。残業は御免だよ……"
   },
   Voice_123776_AwakerVoiceTitle = {
     Text = "霊知啓発・会得"
@@ -800,7 +800,7 @@ local Text_Voice = readonly({
   Voice_123790_AwakerVoiceTitle = {
     Text = "雑談・ミサゴ大学について"
   },
-  Voice_123791_AwakerVoiceContent = {Text = "(痛呼)"},
+  Voice_123791_AwakerVoiceContent = {Text = "うぁっ"},
   Voice_123791_AwakerVoiceTitle = {
     Text = "被ダメージ・四"
   },
@@ -816,7 +816,9 @@ local Text_Voice = readonly({
   Voice_123793_AwakerVoiceTitle = {
     Text = "調査成功"
   },
-  Voice_123794_AwakerVoiceContent = {Text = "(痛呼)"},
+  Voice_123794_AwakerVoiceContent = {
+    Text = "くぅ……"
+  },
   Voice_123794_AwakerVoiceTitle = {
     Text = "被ダメージ・二"
   },
@@ -1121,7 +1123,7 @@ local Text_Voice = readonly({
     Text = "同調率レベル2で解放"
   },
   Voice_126977_AwakerVoiceContent = {
-    Text = "あなた様はこの不夢郷でいったい何を捜しにこられたのかしら？"
+    Text = "あなた様はこの不夢郷でいったい何を探しにこられたのかしら？"
   },
   Voice_126977_AwakerVoiceTitle = {
     Text = "スキル・二"
@@ -2041,7 +2043,7 @@ local Text_Voice = readonly({
   Voice_139900_AwakerVoiceContent = {
     Text = "こんにちは！……でいいのかな？\nわたしは沙耶。えぇと、よろしくねー。"
   },
-  Voice_139900_AwakerVoiceTitle = {Text = "覚醒"},
+  Voice_139900_AwakerVoiceTitle = {Text = "召喚"},
   Voice_139901_AwakerVoiceContent = {
     Text = "タンポポって花があるよね。種を風に乗せて飛ばすやつ。綿毛の種は風に運ばれて、故郷から遠く遠く離れて、もしかしたら草木なんか一本も生えてない砂漠に落ちちゃうかもしれない。そんなとき、たった一粒のその種は何を思うのかな……"
   },
@@ -2151,7 +2153,7 @@ local Text_Voice = readonly({
     Text = "被ダメージ・五"
   },
   Voice_143501_AwakerVoiceContent = {
-    Text = "残念だね、気が変わったときは、どこで私を見つければいいかわかっているだろう。"
+    Text = "残念だ。だが、考えが変わったら教えてくれ。私がどこでいるかは知っているだろう。"
   },
   Voice_143501_AwakerVoiceTitle = {
     Text = "霊知啓発・開花"
@@ -2160,13 +2162,13 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル15で解放"
   },
   Voice_143502_AwakerVoiceContent = {
-    Text = "くそっ…………"
+    Text = "くそっ……"
   },
   Voice_143502_AwakerVoiceTitle = {
     Text = "被ダメージ・二"
   },
   Voice_143503_AwakerVoiceContent = {
-    Text = "皮膚、筋肉、神経、骨格、それらはすべて再構築され、再び健康で完全な状態となり、再び活力を取り戻す。"
+    Text = "皮膚、筋肉、神経、骨。全身が再構築されていく。蘇った健康な肉体に、再び活力がみなぎるのを感じる。"
   },
   Voice_143503_AwakerVoiceTitle = {
     Text = "霊知啓発・凝視"
@@ -2175,63 +2177,65 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル2で解放"
   },
   Voice_143504_AwakerVoiceContent = {
-    Text = "海の前に、破壊できない敵など存在しない！"
+    Text = "海を前にして、倒せない敵はいない！"
   },
   Voice_143504_AwakerVoiceTitle = {
     Text = "極限解放"
   },
   Voice_143505_AwakerVoiceContent = {
-    Text = "宴会、狩り、庇護？\nあなたが祈るなら、最も古い海水があなたに私の名を告げるだろう。\n我こそは深淵の主、ポントス。"
+    Text = "宴、狩り、庇護？\n祈りを捧げれば、最古の海が私の名を告げであろう。\nそう、我が名は深淵の主、ポントスだ。"
   },
-  Voice_143505_AwakerVoiceTitle = {Text = "覚醒"},
+  Voice_143505_AwakerVoiceTitle = {Text = "召喚"},
   Voice_143506_AwakerVoiceContent = {
-    Text = "ふふ、エポヤンスでの時を懐かしんでいるのかい…………\nそれはこの身体の中にある、いつでもあなたの帰りを歓迎しているよ。"
+    Text = "ふふ、エポヤンスで過ごした時間が懐かしくなったのか？\nエポヤンスはこの身体の中にある。いつでも帰っておいで。"
   },
   Voice_143506_AwakerVoiceTitle = {
     Text = "雑談・接触"
   },
   Voice_143507_AwakerVoiceContent = {
-    Text = "私はそうしなかったけれど、もしいつかあなたの耳の中に海水と翼のはためく音が聞こえても、心配しないで。正常なことだから。"
+    Text = "私は何もしていないが、もし耳元で波の音や鳥の羽ばたく音が聞こえだしてもいつかあなたの耳の中に海水と翼のはためく音が聞こえても、気にすることはない。普通のことだ。"
   },
   Voice_143507_AwakerVoiceTitle = {
     Text = "昇格・三"
   },
   Voice_143508_AwakerVoiceContent = {
-    Text = "あなたの感覚を捧げよ、永遠に深淵の中で反省し続けるがいい！"
+    Text = "五官を捧げ、永遠に深淵の中で反省するがいい。"
   },
   Voice_143508_AwakerVoiceTitle = {
     Text = "スキル・一"
   },
   Voice_143509_AwakerVoiceContent = {
-    Text = "私は活気ある若者が好きだが、残念なことに、ミサゴは狂宴への管制が厳しすぎて、まともな狩り場すら一つもない。\nしかも、その中には、堂々と表を歩き回り、教授などという肩書きまで掲げているあの汚らわしいものがいる。"
+    Text = "元気のある若者は大好きだ。だが、ミサゴは楽しむことへの制約が厳しすぎて、まともな狩猟場さえない。\nおまけに、教授などというくだらない肩書きをひけらかすような輩がうろついている。"
   },
   Voice_143509_AwakerVoiceTitle = {
-    Text = "雑談·ミサゴ大学について"
+    Text = "雑談・ミサゴ大学について"
   },
-  Voice_143510_AwakerVoiceContent = {Text = "ふっ！"},
+  Voice_143510_AwakerVoiceContent = {
+    Text = "ぐはっ！"
+  },
   Voice_143510_AwakerVoiceTitle = {
-    Text = "被撃·一"
+    Text = "被ダメージ・一"
   },
   Voice_143511_AwakerVoiceContent = {
-    Text = "これだけのことをしてやったのに、もう一度おじさんと呼んでさえくれないとは、まったく頭が痛いね。"
+    Text = "ここまでしてやったのに、おじさんとも呼んでくれないのか？頭が痛いよ。"
   },
   Voice_143511_AwakerVoiceTitle = {
-    Text = "雑談·守秘者について"
+    Text = "雑談・守秘者について"
   },
   Voice_143513_AwakerVoiceContent = {
-    Text = "焦ることはない、海の最深部のダークが必ずあなたたちを捕食するだろう。"
+    Text = "焦る必要はない。いずれ海の奥底の暗闇がお前たちを呑み込むだろう。"
   },
   Voice_143513_AwakerVoiceTitle = {
     Text = "調査中止"
   },
   Voice_143514_AwakerVoiceContent = {
-    Text = "跪け、エポヤンスの糧となれ。"
+    Text = "跪き、エポヤンスの肥やしとなれ。"
   },
   Voice_143514_AwakerVoiceTitle = {
     Text = "特殊スキル・三"
   },
   Voice_143515_AwakerVoiceContent = {
-    Text = "私を選んだその存在については…………友好的でもあり、悪辣でもあると言うほかない。\nどこに落とすかは全くの気まぐれで、必ず危険から救い出してくれるが、その場所がまた別の危険かどうかは、今回の「旅程」が考えることではない。\nなんと面白い、なんと予測しがたいことか、私はこの伝統を受け継ごうかと考えている。"
+    Text = "私を選んだあの存在について言えるのは……ただ慈悲深くも恐ろしいということ。\nどこへ落とされるかは気分次第。窮地から救い出してくれるのは確かだが、そこがまた別の窮地であるかどうかは、今の「旅」で考えることではない。\nなんと興味深く、予測不能なことか。この伝統を私も引き継ごうと思っている。"
   },
   Voice_143515_AwakerVoiceTitle = {
     Text = "同調率・四"
@@ -2240,35 +2244,37 @@ local Text_Voice = readonly({
     Text = "同調率レベル8達成で解放"
   },
   Voice_143516_AwakerVoiceContent = {
-    Text = "私とエポヤンスの間には特別な繋がりがある。むしろ、私こそがエポヤンスであり、エポヤンスは私によって維持され、私の身体を通じて存在している。"
+    Text = "私とエポヤンスは特別な関係にある。むしろ、私自身がエポヤンスであり、エポヤンスは私に依存し、私の身体を通して存在しているというべきかな。"
   },
   Voice_143516_AwakerVoiceTitle = {
-    Text = "雑談：エポヤンスについて"
+    Text = "雑談・エポヤンスについて"
   },
   Voice_143517_AwakerVoiceContent = {
-    Text = "頭を上げ、その喉を晒せ。"
+    Text = "頭を上げて、その喉を突き出せ。"
   },
   Voice_143517_AwakerVoiceTitle = {
     Text = "スキル・二"
   },
   Voice_143518_AwakerVoiceContent = {
-    Text = "記録を消し、存在を抹消する。どこか馴染み深い…………私の言いたいことはわかるだろう、源は違えど、祂らは常に光なき場所から生まれ出るようだ。"
+    Text = "記録を消し去り、存在を抹消する。覚えがあるな…………私の言いたいことが分かるかな。起源こそ違えど、奴らはいつも光の届かぬ場所から這い出してくるようだ。"
   },
   Voice_143518_AwakerVoiceTitle = {
-    Text = "雑談·危機について"
+    Text = "雑談・危機について"
   },
   Voice_143519_AwakerVoiceContent = {
-    Text = "貴様らは愚かにも私の威厳を侵すべきではなかった。"
+    Text = "愚か者め、私の威厳を侵害しようとするとは。"
   },
   Voice_143519_AwakerVoiceTitle = {
     Text = "調査成功"
   },
-  Voice_143520_AwakerVoiceContent = {Text = "弱い！"},
+  Voice_143520_AwakerVoiceContent = {
+    Text = "弱すぎる。"
+  },
   Voice_143520_AwakerVoiceTitle = {
     Text = "防御・二"
   },
   Voice_143521_AwakerVoiceContent = {
-    Text = "エポヤンスでは、狂宴は決して止まらない。そしてエポヤンスの敵もまた、永遠に安らぎを得ることはない。"
+    Text = "エポヤンスの宴は永遠に終わらない。エポヤンスの敵に安らぎが訪れることも永遠にない。"
   },
   Voice_143521_AwakerVoiceTitle = {
     Text = "霊知啓発・遠望"
@@ -2277,7 +2283,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル1で解放"
   },
   Voice_143522_AwakerVoiceContent = {
-    Text = "ああ、あなたの戦慄は私にも伝わってくるが、それは全く不要なことだよ、若い友よ。\n平凡さと消耗されることへの恐怖を受け入れて、私を見なさい——あなたには常に別の選択肢があると、わかるはずだ。"
+    Text = "ああ、君の震えは痛いほど伝わってくるよ。だがその必要はない。平凡であることやただ過ぎゆく時間への恐怖を受け入れるのだ。そして、私をご覧——他にも選択肢があることに気づくはずだ。"
   },
   Voice_143522_AwakerVoiceTitle = {
     Text = "霊知啓発・会得"
@@ -2286,13 +2292,13 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル7で解放"
   },
   Voice_143523_AwakerVoiceContent = {
-    Text = "そうだ、あの災厄が彼の直接の指示ではなく、遊びの途中の偶然に過ぎないことはわかっている。だがそれは明らかに、私が彼を殺したいという気持ちをさらに強めるだけだ。\nあの黒い霧は一人でいないようにするべきだし、私に捕まらないようにすることだ。"
+    Text = "ああ、分かっている。あの災厄は彼が直接指示したものではなく、楽しみの中のちょっとした偶然に過ぎなかったのだ。だがそれゆえに、よりいっそう彼を殺してやりたい。\nあの黒い霧め。せいぜい一人にならないよう気をつけるんだな。そして、私の手に捕らわれないよう祈っているがいい。"
   },
   Voice_143523_AwakerVoiceTitle = {
-    Text = "雑談·嫌いなもの"
+    Text = "雑談・嫌いなもの"
   },
   Voice_143524_AwakerVoiceContent = {
-    Text = "あのぬめぬめした魚人たちは私の友ではなく、敵だ。意外かい？海はもともと彼らのものではないのだから。"
+    Text = "あのぬるぬるとした魚人は私の友人ではない。むしろ敵だ。意外か？海は本来、奴らのものではない。"
   },
   Voice_143524_AwakerVoiceTitle = {
     Text = "同調率・一"
@@ -2301,19 +2307,19 @@ local Text_Voice = readonly({
     Text = "同調率レベル2達成で解放"
   },
   Voice_143525_AwakerVoiceContent = {
-    Text = "永遠に、ここに留まれ！"
+    Text = "永遠にここに留まれ！"
   },
   Voice_143525_AwakerVoiceTitle = {
-    Text = "知恵の覚醒"
+    Text = "霊知覚醒"
   },
   Voice_143526_AwakerVoiceContent = {
-    Text = "準備はいいか、獲物たちよ！"
+    Text = "覚悟はいいか、獲物ども！"
   },
   Voice_143526_AwakerVoiceTitle = {
     Text = "調査開始"
   },
   Voice_143527_AwakerVoiceContent = {
-    Text = "霊性が新たな躯体を生み出し、躯体には取るに足らない知識が詰め込まれ、そしてあの美しく生き生きとした個体たちは永遠に一か所に集い続ける。\n私が言ったことを覚えているか、海の最深部はすべてを受け入れ…………すべてを留め置く。"
+    Text = "霊性が新たな肉体を生み出し、その肉体には取るに足らない知性が注入される。そして、その美しく健康な肉体は一つの場所に集まる。\n私が言ったことを覚えているかな。海の奥底はすべてを受け入れる……そしてすべてをそこに留める。"
   },
   Voice_143527_AwakerVoiceTitle = {
     Text = "霊知啓発・深思"
@@ -2322,19 +2328,19 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル3で解放"
   },
   Voice_143528_AwakerVoiceContent = {
-    Text = "魇よ、祂らを食い止めろ。"
+    Text = "夜魘、防御せよ。"
   },
   Voice_143528_AwakerVoiceTitle = {
     Text = "防御・一"
   },
   Voice_143529_AwakerVoiceContent = {
-    Text = "この小さな子たちがあなたを食い尽くさなければいいけどね。わかるでしょう、大家族を養うのは確かに簡単なことじゃない。"
+    Text = "こいつらのせいで君が食べ物に困らないことを祈るよ。大家族を養うのは簡単なことじゃないからね。"
   },
   Voice_143529_AwakerVoiceTitle = {
     Text = "昇格・二"
   },
   Voice_143530_AwakerVoiceContent = {
-    Text = "遥か遠い昔、陸地がまだ海に浮かび上がる前、この星はある特別な霊性を目覚めさせた。強大で、威厳があり、覗き見ることのできない存在を。\n祂らは敵意とも友好とも定義できず、人類はかつての無数の生き物と同様、祂らにとって取るに足らない存在であり、塵のように払われることもあれば、領土とともに守られることもある。"
+    Text = "遥か昔、大地が海から浮上するよりも前、この星にはある特別な霊性が誕生していた。それは強く、威めしく、決して窺い知ることのできない存在だった。\n敵とも味方とも定義しえないそれらにとって、人類は過去の数多の生物と同様に取るに足らない存在であり、灰のように吹き飛ばされることもあれば、領土とともに守られることもあった。"
   },
   Voice_143530_AwakerVoiceTitle = {
     Text = "同調率・二"
@@ -2343,7 +2349,7 @@ local Text_Voice = readonly({
     Text = "同調率レベル4達成で解放"
   },
   Voice_143531_AwakerVoiceContent = {
-    Text = "老いだけが、あなたが独りで向き合わなければならない冒険、最良の友にして最も手強い敵だ。エポヤンスの灯りがそれを追い払ってくれる…………ただ些細な記憶に過ぎない、それらに縛られる必要はない。"
+    Text = "老いは君が独りで立ち向かわなければならない冒険であり、親友であり、厄介な敵でもある。だが、エポヤンスの光はそれを消し去ってくれる……君は、そんなくだらない記憶に縛りつけられる必要などないのだ。"
   },
   Voice_143531_AwakerVoiceTitle = {
     Text = "霊知啓発・構築"
@@ -2352,13 +2358,13 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル11で解放"
   },
   Voice_143532_AwakerVoiceContent = {
-    Text = "逃げるという幻想は捨てるがいい。"
+    Text = "逃げられるという幻想は捨てろ。"
   },
   Voice_143532_AwakerVoiceTitle = {
     Text = "特殊スキル・一"
   },
   Voice_143533_AwakerVoiceContent = {
-    Text = "あなたは灰白の粉末と化すだろう。"
+    Text = "灰色の塵になるがいい。"
   },
   Voice_143533_AwakerVoiceTitle = {
     Text = "狂気解放"
@@ -2366,25 +2372,25 @@ local Text_Voice = readonly({
   Voice_143534_AwakerVoiceContent = {Text = "ふん！"},
   Voice_143534_AwakerVoiceTitle = {Text = "攻撃"},
   Voice_143535_AwakerVoiceContent = {
-    Text = "賢い判断だね、坊や。外来のモンスターの信者はいつも愚かで、死体を海に投げ込む。それは贈り物とは言えないだろう？"
+    Text = "君はとても賢いね。外来のモンスターの信者は遺体を海に投げ捨てる馬鹿ばかりだ。そんなもの贈り物にならないというのね。"
   },
   Voice_143535_AwakerVoiceTitle = {
     Text = "昇格・一"
   },
   Voice_143536_AwakerVoiceContent = {
-    Text = "あなたはもう目をつけられた。"
+    Text = "狙いはもうお前に定められている。"
   },
   Voice_143536_AwakerVoiceTitle = {
     Text = "特殊スキル・二"
   },
   Voice_143537_AwakerVoiceContent = {
-    Text = "認めたくはないが、ごくごく稀に、老いとは時間がもたらす唯一のものではなく、ただの象徴に過ぎないと感じることがある。\nだから、私はそれが私の上に存在することを許している。もちろん――外見だけに限った話だが。"
+    Text = "認めたくはないが、ごくたまに思うことがある。老いとは、時間がもたらす唯一のものではなく一一象徴なのではないかと。\nゆえに、それが己の身に訪れることも許そうと思う。もちろん――見た目に限っての話だがね。"
   },
   Voice_143537_AwakerVoiceTitle = {
-    Text = "雑談·好きなもの"
+    Text = "雑談・好きなもの"
   },
   Voice_143539_AwakerVoiceContent = {
-    Text = "祈りは有効だよ、想像してみなさい——虫があなたの前でレオ文字を並べたとしても、あなたはその虫の訴えに応じることを少しは考えるだろう。"
+    Text = "祈りは効果的だ。想像してみるがいい——虫が君の目の前で自分たちの体を使ってレオ文字を作ったら、その願いを叶えてやりたいと思うだろう。"
   },
   Voice_143539_AwakerVoiceTitle = {
     Text = "同調率・三"
@@ -2393,7 +2399,7 @@ local Text_Voice = readonly({
     Text = "同調率レベル6達成で解放"
   },
   Voice_143540_AwakerVoiceContent = {
-    Text = "はははは、さあ、そのかおもじはやめなさい、坊や。\nそれはただ、いわゆる「旧き神々」が従うべき伝統に過ぎない。あなたに関しては、いかなる代償も条件も必要ない、私は永遠にあなたの味方だ。"
+    Text = "はははは、なんて顔をしているんだ君は。\nそれはいわゆる「旧い神」が守るべき伝統であり、君に関しては何の代価も条件も必要ない。私は永遠に君の味方だ。"
   },
   Voice_143540_AwakerVoiceTitle = {
     Text = "同調率・五"
@@ -2402,19 +2408,19 @@ local Text_Voice = readonly({
     Text = "同調率レベル10達成で解放"
   },
   Voice_143554_AwakerVoiceContent = {
-    Text = "ふん、外来のモンスターと結託した小モンスターめ。\nよりにもよって、私と彼を同じ神壇に並べる愚か者がいるとは、まったく侮辱もいいところだ！"
+    Text = "ふん、外来のモンスターと手を組むちっぽけな奴め。\nしかも、私とそいつを同じ祭壇に奉るなど、完全な侮辱だ。"
   },
   Voice_143554_AwakerVoiceTitle = {
-    Text = "雑談：トゥルーについて"
+    Text = "雑談・トゥルーについて"
   },
   Voice_143554_UnlockDesc = {
     Text = "覚醒体「トゥルー」獲得で解放"
   },
   Voice_143555_AwakerVoiceContent = {
-    Text = "敵の敵は友、機会があれば、宿敵が最も気に入っているおもちゃを奪い取るという良い取引をするのも吝かではない。"
+    Text = "敵の敵は味方。機会があれば、宿敵の一番お気に入りのおもちゃを奪うという取引をしてやっても構わないぞ。"
   },
   Voice_143555_AwakerVoiceTitle = {
-    Text = "雑談：ライカーについて"
+    Text = "雑談・ライカーについて"
   },
   Voice_143555_UnlockDesc = {
     Text = "覚醒体「ライカー」獲得で解放"
@@ -2435,7 +2441,7 @@ local Text_Voice = readonly({
     Text = "意志を貫けん奴は嫌いだ。そういうのは往々にして弱さの表れだからな。だが、お前は例外だ。これまで我は、多くの物を背負った者は、遠くまで進むことはできんと考えていた。しかし、お前の歩く道は、我ですら驚かずにはいられん……もしかすると、自分とは違う道を歩む者だからこそ、育て上げ、挑むに値するのかもしれんな。そうだろう、「好敵手」よ！"
   },
   Voice_146160_AwakerVoiceTitle = {
-    Text = "雑談·守秘者について"
+    Text = "雑談・守秘者について"
   },
   Voice_146161_AwakerVoiceContent = {
     Text = "星天を泳ぐ鯨よ、すべてを吞み込め！"
@@ -2473,13 +2479,13 @@ local Text_Voice = readonly({
     Text = "この世界が消えようと、我の知ったことではない。だが我が力を追い求める道を邪魔することは許さん。"
   },
   Voice_146167_AwakerVoiceTitle = {
-    Text = "雑談·危機について"
+    Text = "雑談・危機について"
   },
   Voice_146168_AwakerVoiceContent = {
     Text = "定められた滅亡の到来を前に、あらゆる存在の意義を疑い始めるとは……そのように子どもじみたつまらん論争に付き合う気はない。滅亡など気に留めるな。記憶に残す必要もない。力こそがこの世の意義であろうが。"
   },
   Voice_146168_AwakerVoiceTitle = {
-    Text = "雑談：溶融・ドールについて"
+    Text = "雑談・溶融・ドールについて"
   },
   Voice_146168_UnlockDesc = {
     Text = "覚醒体「溶壊・ドール」獲得で解放"
@@ -2487,7 +2493,7 @@ local Text_Voice = readonly({
   Voice_146169_AwakerVoiceContent = {
     Text = "お前の目に、この世界のものではない意志を見た。純粋ではないが、強靭な意志だ。さあ！証明してみせろ！お前はどんな力と欲望によって、我の前に立っているのだ！"
   },
-  Voice_146169_AwakerVoiceTitle = {Text = "覚醒"},
+  Voice_146169_AwakerVoiceTitle = {Text = "召喚"},
   Voice_146170_AwakerVoiceContent = {Text = "ハッ！"},
   Voice_146170_AwakerVoiceTitle = {
     Text = "攻撃・一"
@@ -2520,13 +2526,13 @@ local Text_Voice = readonly({
     Text = "弱者、臆病者、夢見るバカどもが溢れ返っている偽物の理想郷だ。だが、そんなことはどうでもいい。我はここで最高に滾らせてくれる敵に出会うことができた。それだけで十分だ。"
   },
   Voice_146174_AwakerVoiceTitle = {
-    Text = "雑談·ミサゴ大学について"
+    Text = "雑談・ミサゴ大学について"
   },
   Voice_146175_AwakerVoiceContent = {
     Text = "強大な力を持っていながら、恐怖に罪悪感、疲労に屈し、自らの才を果てのない夢の中に閉じ込めるとは。実にもったいない。"
   },
   Voice_146175_AwakerVoiceTitle = {
-    Text = "雑談：トゥルーについて"
+    Text = "雑談・トゥルーについて"
   },
   Voice_146175_UnlockDesc = {
     Text = "覚醒体「トゥルー」獲得で解放"
@@ -2556,7 +2562,7 @@ local Text_Voice = readonly({
     Text = "……痛快だ。"
   },
   Voice_146179_AwakerVoiceTitle = {
-    Text = "被撃·一"
+    Text = "被ダメージ・一"
   },
   Voice_146180_AwakerVoiceContent = {
     Text = "我は長きにわたり星の海を漂いながら、己の強さを勘違いした連中をこの手で深淵に送り込んできた。お前には特別な何かがある。だが我と共に歩きたいのなら、まずは堂々と前を見ろ。臆病な同行者など、我にはいらぬ。"
@@ -2571,19 +2577,19 @@ local Text_Voice = readonly({
     Text = "勇敢な者、臆病な者、強き者、弱き者……フッ！いや、相手がどんな人間かなど、どうでもいい。実力さえあれば、我は最高の気分になれる。"
   },
   Voice_146181_AwakerVoiceTitle = {
-    Text = "雑談·好きなもの"
+    Text = "雑談・好きなもの"
   },
   Voice_146182_AwakerVoiceContent = {
     Text = "弱さ。この世界には吐き気がするものが無数にあるが、中でも罪深いのが弱さだ。誰もが剣を持ってこの世界に生まれ落ちる。手を抜くこと、敗北を思い描きながら避けられぬ戦場に立つなど絶対に許されん。それは相手への、そして己自身への侮辱に他ならぬ。"
   },
   Voice_146182_AwakerVoiceTitle = {
-    Text = "雑談·嫌いなもの"
+    Text = "雑談・嫌いなもの"
   },
   Voice_146183_AwakerVoiceContent = {
     Text = "朽ち果てし星の骸よ、目覚めよ——"
   },
   Voice_146183_AwakerVoiceTitle = {
-    Text = "知恵の覚醒"
+    Text = "霊知覚醒"
   },
   Voice_146184_AwakerVoiceContent = {
     Text = "フッ……心躍るいい相手だった。次はもう、手加減せんぞ。"
@@ -2681,7 +2687,7 @@ local Text_Voice = readonly({
     Text = "真の力とは、復讐やガーディアンとは無縁のものだ。力はただ力であり、もう一人の私はこの道理を「真に」理解したことがなかった。それこそが、彼女が十分に強くなれなかった根源だ。"
   },
   Voice_146198_AwakerVoiceTitle = {
-    Text = "雑談：ロータンについて"
+    Text = "雑談・ロータンについて"
   },
   Voice_146198_UnlockDesc = {
     Text = "覚醒体「ロータン」獲得で解放"
@@ -2869,7 +2875,7 @@ local Text_Voice = readonly({
   Voice_147516_AwakerVoiceContent = {
     Text = "——……、いかがでしょうか。歌声はお気に召しましたか？"
   },
-  Voice_147516_AwakerVoiceTitle = {Text = "覚醒"},
+  Voice_147516_AwakerVoiceTitle = {Text = "召喚"},
   Voice_147517_AwakerVoiceContent = {
     Text = "おやすみ"
   },
@@ -2980,13 +2986,13 @@ local Text_Voice = readonly({
     Text = "覚醒体「ファイント」獲得で解放"
   },
   Voice_149667_AwakerVoiceContent = {
-    Text = "ん？気になる？教母の宝庫は、むやみに外の人に見せるわけにはいかないわよ。中にぎっしり詰まっているものを知りたければ、今すぐフェアリー教派に入ってみたら、ふふ？"
+    Text = "ん？興味ある？残念ながら、このマザーの宝物庫はよその人が自由に見られる場所じゃないんだよ。中に何がぎっしり詰まってるのか知りたいなら、妖精教に入っちゃう？"
   },
   Voice_149667_AwakerVoiceTitle = {
     Text = "雑談・接触"
   },
   Voice_149668_AwakerVoiceContent = {
-    Text = "カラブの結論が信じられない？うぅ、やっぱり誤魔化すのは難しいわね……実は私は@1公国のボエモン六世の庶子で、名を隠して人間界に流れ着いたの、敵軍の追跡から逃れるために仙女と偽っていたのよ……一番大切な秘密まで話したのに、信じてくれないの？"
+    Text = "カラブちゃんの話が信じられないっていうの？うぅ、やっぱり人を騙すのって難しいね……実はあたし、@1公国のボエモン六世の隠し子なんだけど、敵軍の追っ手から逃げるために妖精のふりをしてるの……こ～んな大事な秘密を話したんだから、もう信じてくれるよね？"
   },
   Voice_149668_AwakerVoiceTitle = {
     Text = "同調率・三"
@@ -2995,19 +3001,19 @@ local Text_Voice = readonly({
     Text = "同調率レベル6達成で解放"
   },
   Voice_149669_AwakerVoiceContent = {
-    Text = "いたたた〜"
+    Text = "いった～い！"
   },
   Voice_149669_AwakerVoiceTitle = {
-    Text = "被撃·一"
+    Text = "秘ダメージ・一"
   },
   Voice_149670_AwakerVoiceContent = {
-    Text = "飴を食べすぎ？いいえいいえ、これが教母の笑顔を保つ秘訣なのよ、虫歯ごときで止めるわけにはいかないでしょ？〜〜"
+    Text = "キャンディ食べすぎだって？違うってば、これはマザーが笑顔を絶やさないための秘訣なんだよ。虫歯ごときで止められるわけないでしょう～？"
   },
   Voice_149670_AwakerVoiceTitle = {
-    Text = "雑談·好きなもの"
+    Text = "雑談・好きなもの"
   },
   Voice_149671_AwakerVoiceContent = {
-    Text = "さあ、この仙女の傍においでなさい。何ですって？みんなで一緒に供物を分け合って食べる？……まあ、それがミサゴの決まりなら……私は……もちろん何も反対意見なんてないわよ、さあ、みんなで賑やかにしましょう！"
+    Text = "さあ、この妖精の隣にいらっしゃい。え？みんなでお供え物を分けて食べるの？……まあ、それがミサゴ大学の決まりだったら……あたしは……べ、別に反対なんてしないけど……じゃあ、みんなで楽しくやろうよ！"
   },
   Voice_149671_AwakerVoiceTitle = {
     Text = "霊知啓発・開花"
@@ -3016,25 +3022,25 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル15で解放"
   },
   Voice_149672_AwakerVoiceContent = {
-    Text = "あらあら、なんて敬虔な子羊ちゃんなの。"
+    Text = "まあ、本当に信心深い子羊ちゃんなんだから。"
   },
   Voice_149672_AwakerVoiceTitle = {
     Text = "昇格・一"
   },
   Voice_149673_AwakerVoiceContent = {
-    Text = "もう少しだけ、妖精が祝福してあげるわよ？"
+    Text = "もうちょっとだけ。そしたら、妖精が祝福してあげるよ？"
   },
   Voice_149673_AwakerVoiceTitle = {
     Text = "昇格・二"
   },
   Voice_149674_AwakerVoiceContent = {
-    Text = "あなたたちはまだまだね〜"
+    Text = "まだまだ甘いね～"
   },
   Voice_149674_AwakerVoiceTitle = {
     Text = "スキル・二"
   },
   Voice_149676_AwakerVoiceContent = {
-    Text = "今回の礼拝の儀式は、いつもよりずっと盛大で、捧げ物の数も多くなければなりません……あら、もちろん人柱なんかじゃないわよ、私は心優しい仙女ですもの、人を傷つけるようなことはしないわ〜"
+    Text = "今回の儀式は昔よりも盛大で、お供え物もたくさんあったね……ああ、もちろん生贄なんていらないから。あたしは心優しい妖精なんだから、誰かを傷つけたりなんかしないんだからね～"
   },
   Voice_149676_AwakerVoiceTitle = {
     Text = "霊知啓発・深思"
@@ -3043,7 +3049,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル3で解放"
   },
   Voice_149677_AwakerVoiceContent = {
-    Text = "シークレットキーパー、カラブの本音を聞く準備はできていますか？\nカラブがどこから来たかなんて、全然重要じゃないわ。大切なのは、あなたが天が私に与えてくれた最も尊い贈り物だということ、カラブは永遠に、永遠にあなたという貴人の傍にいると決めたのよ。\nこれも追跡をやめさせるための策略の一部だと思う？ふふ、どう思う？\nとにかく、本音を話したご褒美に、リンゴ味のグミをひとつくれる？"
+    Text = "守秘者、本当の話を聞く準備はできた？\nあたしの素性なんて、そんなものどうでもいいの。大事なのは、守秘者は神様からもらった一番の贈り物だってこと。あたし、ずっと、ず～っと守秘者の傍にいるって決めたんだ。\nこれも、これ以上詮索されないための芝居だって思ってる？えへへ、どうでしょう？\nじゃあ、本当のことを話したご褒美にリンゴ味のグミを一つくれる？"
   },
   Voice_149677_AwakerVoiceTitle = {
     Text = "同調率・五"
@@ -3051,24 +3057,26 @@ local Text_Voice = readonly({
   Voice_149677_UnlockDesc = {
     Text = "同調率レベル10達成で解放"
   },
-  Voice_149678_AwakerVoiceContent = {Text = "ふふ〜"},
+  Voice_149678_AwakerVoiceContent = {
+    Text = "えへへ～"
+  },
   Voice_149678_AwakerVoiceTitle = {
     Text = "攻撃・一"
   },
   Voice_149680_AwakerVoiceContent = {
-    Text = "大丈夫よ、次は妖精を守ることに集中すれば、失敗しないわ〜"
+    Text = "大丈夫、次はちゃ～んとあたしを守ってくれれば、失敗なんてしないから。"
   },
   Voice_149680_AwakerVoiceTitle = {
     Text = "調査中止"
   },
   Voice_149682_AwakerVoiceContent = {
-    Text = "騙そうとしても無駄よ！"
+    Text = "その手には乗らないんだから！"
   },
   Voice_149682_AwakerVoiceTitle = {
     Text = "防御・一"
   },
   Voice_149683_AwakerVoiceContent = {
-    Text = "うわあ、こんなにたくさんの貢ぎ物が……こほん、ふふん、よくやったわ、褒めてあげる！さあ、仙女が仙女のキスをプレゼントしてあげる！何を考えてるの、もちろんおでこにするのよ！"
+    Text = "え、こんなにたくさんお供え物が……こほん。ふふん、よくやったね。これはご褒美をあげなきゃ！さあ、妖精のキスを授けるわよ！え、何考えてるの。もちろんおでこに決まってるでしょ！"
   },
   Voice_149683_AwakerVoiceTitle = {
     Text = "霊知啓発・会得"
@@ -3077,7 +3085,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル7で解放"
   },
   Voice_149684_AwakerVoiceContent = {
-    Text = "信者の皆様のご奉納に感謝いたします！心優しい教母が神殿にあなたの純金像を建立してさしあげましょう。あらまあ、その像があなたの凛々しく美しい姿を表現できるよう、もう少し集め直さなければなりませんわね〜"
+    Text = "みんな、お供え物をありがとう！心優しいマザーがお礼に神殿に君の純金の像を建ててあげる。ああ、その気高く美しい姿を立派に再現するには、まだもう少し集めないといけないね～"
   },
   Voice_149684_AwakerVoiceTitle = {
     Text = "霊知啓発・構築"
@@ -3086,13 +3094,13 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル11で解放"
   },
   Voice_149685_AwakerVoiceContent = {
-    Text = "あなた？……あなたは私たちの教会のまだ悟りを開いていない一員よ、カラブは忍耐強く、あなたが世界の真理に気づく日を待ちましょう。その時には、教主に肉体と忠誠と財産を捧げることを忘れずにね、ふふ。"
+    Text = "君？君は……まだ悟りを開いていない教団の一員かな。あたしは君は世界の真理を理解する日をちゃ～んと待っててあげる。その時は、教主様に身も心もお財布もちゃんと捧げるんだよ？えへへ。"
   },
   Voice_149685_AwakerVoiceTitle = {
-    Text = "雑談·守秘者について"
+    Text = "雑談・守秘者について"
   },
   Voice_149686_AwakerVoiceContent = {
-    Text = "リストのものが……もう全部揃ったの？ミサゴの財力は底知れないわね……知っていたら私は……んん？何をぶつぶつ言ってるの？ただロード・デクスターの気前の良さに感謝していただけよ、ふふ〜"
+    Text = "リストに書いてあるもの……もう全部集めちゃったの？ミサゴってどれだけお金を持ってるの……もっと早く知ってたら、あたしもうちょっと……え？いやいや何でもない、ただ、デクスター卿の太っ腹さに感謝してただけ、えへへ〜"
   },
   Voice_149686_AwakerVoiceTitle = {
     Text = "霊知啓発・凝視"
@@ -3104,14 +3112,14 @@ local Text_Voice = readonly({
     Text = "一番嫌いなもの？もちろん契約を守らない魔法使いたちよ。こっそり教えてあげるけど、実はすべての魔法使いは大嘘つきで、彼らが言う予言や呪いはみんなあなたを一文無しにするためのものなの！対策は……あなたのお金に仙女の祝福を受けさせればいいだけよ！"
   },
   Voice_149687_AwakerVoiceTitle = {
-    Text = "雑談·嫌いなもの"
+    Text = "雑談・嫌いなもの"
   },
   Voice_149688_AwakerVoiceContent = {
-    Text = "はじめまして、遠方からやってきた蒼白の妖精よ。興味があったら聞いてみる？妖精の祝福は会費のランクによって強さが違うのよ、ふふ〜"
+    Text = "初めまして。あたし、遠いところからきた蒼白の妖精なの。ちょ～っと気になるでしょ？妖精の加護はお布施の額に応じて効き目が変わるからね〜、えへへっ"
   },
-  Voice_149688_AwakerVoiceTitle = {Text = "覚醒"},
+  Voice_149688_AwakerVoiceTitle = {Text = "召喚"},
   Voice_149689_AwakerVoiceContent = {
-    Text = "これまでの礼拝の儀式では、七度の礼拝と三度の宣誓の流れのほかに、信者たちが私のために新しい神殿を特別に建て、豊かな供物を捧げてくれていたわ。これがリストよ！"
+    Text = "昔の儀式では、七度の礼拝と三度の宣誓だけじゃなくて、信者たちは私のために新しい神殿を建てて、たっぷりのお供え物まで捧げてくれたんだよ。ほら、これがリストよ！"
   },
   Voice_149689_AwakerVoiceTitle = {
     Text = "霊知啓発・遠望"
@@ -3120,13 +3128,13 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル1で解放"
   },
   Voice_149690_AwakerVoiceContent = {
-    Text = "さあ、手放したいものを全部深い雪の中に埋めてしまいましょう……"
+    Text = "さあ、断ち切りたい未練はすべて深い雪の底へ沈めなさい……"
   },
   Voice_149690_AwakerVoiceTitle = {
     Text = "狂気解放"
   },
   Voice_149691_AwakerVoiceContent = {
-    Text = "私の出自を調べているそうね、ふふ、それは教母の秘密よ。でも、どうしても調べたいなら、フェアリー教派に私が自ら書いた伝記が保管されているわ。シルバーコア十万枚を納めれば閲覧できるの、試してみる？"
+    Text = "あたしの素性を探っているんでしょう？えへへ、それはこのマザーのひ・み・つ。でも、どうしても知りたいなら、妖精教にはあたしが自ら書いた伝記があるの。シルバーコアを十万納めてくれれば読ませてあげるけど、どうする？"
   },
   Voice_149691_AwakerVoiceTitle = {
     Text = "同調率・一"
@@ -3135,31 +3143,31 @@ local Text_Voice = readonly({
     Text = "同調率レベル2達成で解放"
   },
   Voice_149692_AwakerVoiceContent = {
-    Text = "いいわね、ここにはとても可愛い子供たちと、呆れるほど気前のいい生活補助があるわ。彼らのおかげで、いずれ東方へ向かう旅費を貯められそう……"
+    Text = "いいんじゃない？ここって可愛い子がたくさんいるし、驚くほど気前のいい生活支援まであるんだよ。このままなら、東へ行く旅費もそのうち貯まっちゃいそう。"
   },
   Voice_149692_AwakerVoiceTitle = {
-    Text = "雑談·ミサゴ大学について"
+    Text = "雑談・ミサゴ大学について"
   },
   Voice_149693_AwakerVoiceContent = {
-    Text = "教母への礼拝を忘れずにね、ふふ。"
+    Text = "ちゃんとマザーを拝むんだよ、えへへ。"
   },
   Voice_149693_AwakerVoiceTitle = {
-    Text = "知恵の覚醒"
+    Text = "霊知覚醒"
   },
   Voice_149694_AwakerVoiceContent = {
-    Text = "ごめんなさいね、仙女の領地はとても神聖なの、変な狼人はお断りよ……空気に嘘の匂いがするとか何とか、鼻がおかしくなっただけじゃないの？"
+    Text = "申し訳ないんだけど、妖精の領域って、とっても神聖なんだよね。だから怪しい狼さんはお断りなの……え？嘘の匂いがするって？いやぁ、鼻がおかしくなっただけじゃない？"
   },
   Voice_149694_AwakerVoiceTitle = {
-    Text = "雑談：ライカーについて"
+    Text = "雑談・ライカーについて"
   },
   Voice_149694_UnlockDesc = {
     Text = "覚醒体「ライカー」獲得で解放"
   },
   Voice_149695_AwakerVoiceContent = {
-    Text = "あら、偽物の仙女だって言う人がいるのね……バレちゃったわ、ふふ。あなたは気にしないわよね？"
+    Text = "え、あたしが偽物の妖精だっていう人がいるの？……バレちゃったかぁ、えへへ。でもそんなことくらい、気にしないよね、ね？"
   },
   Voice_149695_AwakerVoiceTitle = {
-    Text = "雑談·噂について"
+    Text = "雑談・噂について"
   },
   Voice_149696_AwakerVoiceContent = {
     Text = "んむ、おいし〜"
@@ -3168,19 +3176,19 @@ local Text_Voice = readonly({
     Text = "昇格・三"
   },
   Voice_149697_AwakerVoiceContent = {
-    Text = "安心して〜"
+    Text = "大丈夫よ～"
   },
   Voice_149697_AwakerVoiceTitle = {
     Text = "防御・二"
   },
   Voice_149698_AwakerVoiceContent = {
-    Text = "道を踏み外した子羊たちよ、この妖精がその罪を洗い清めてあげるわ、ふふ〜"
+    Text = "迷える子羊たちよ、汝らの罪を清めよう、ふふふ〜"
   },
   Voice_149698_AwakerVoiceTitle = {
     Text = "調査成功"
   },
   Voice_149699_AwakerVoiceContent = {
-    Text = "まだ諦めないの？じゃあ、カラブが直接教えてあげましょう。実はカラブは東方の雲を突く高い雪山の女神ウモパティの娘なの……ん、その女神には息子が二人いるだけで娘はいないって？神明に関する記録にはいつも欠けている部分があるものよ。"
+    Text = "ええ、まだ諦めてなかったの？しょうがないなぁ、カラブちゃんが直々に教えてあげる。実はあたしって東のすっごく高い雪山を治める女神ウマーパティの娘なんだ……え、ウマーパティには息子しかいない？あーでも神さまについての記録って、結構抜けがあったりするものでしょう？"
   },
   Voice_149699_AwakerVoiceTitle = {
     Text = "同調率・二"
@@ -3189,13 +3197,13 @@ local Text_Voice = readonly({
     Text = "同調率レベル4達成で解放"
   },
   Voice_149700_AwakerVoiceContent = {
-    Text = "じゃじゃーん〜妖精の光輝があなたに降り注いだわ、さあ行って！"
+    Text = "じゃじゃーん〜妖精の輝きが君を照らしてるよ、行っけー！"
   },
   Voice_149700_AwakerVoiceTitle = {
     Text = "調査開始"
   },
   Voice_149701_AwakerVoiceContent = {
-    Text = "もういいから調べるのをやめてよ、ね？この失礼な行為をおとなしく止めてくれたお礼に、一番大切な飴を半分こっそり分けてあげる。東征軍の戦場では、甘い飴なんて貴重なものなのよ。"
+    Text = "もう調べるのやめよう、ね？その失礼なことを止めてくれたら、特別に一番大切なキャンディを半分こしてあげる。十字軍の戦場じゃ、甘～いキャンディってすっごく貴重なんだから。"
   },
   Voice_149701_AwakerVoiceTitle = {
     Text = "同調率・四"
@@ -3204,41 +3212,603 @@ local Text_Voice = readonly({
     Text = "同調率レベル8達成で解放"
   },
   Voice_149702_AwakerVoiceContent = {
-    Text = "カラブの祝福は世の中のあらゆる病を癒せるわ、もちろんこの黒い疫病も癒せる……もちろん本当よ、あなたが十分に敬虔で、十分にカラブを信頼すればいいだけよ、ふふ。"
+    Text = "カラブちゃんの祝福は、世の中のどんな病気だって治せちゃうんだよ。もちろん、この黒い伝染病も……本当だって。でもでも、ちゃ～んと信仰心があって、あたしを信じてくれないとだめだけど、えへへ。"
   },
   Voice_149702_AwakerVoiceTitle = {
-    Text = "雑談·危機について"
+    Text = "雑談・危機について"
   },
-  Voice_149703_AwakerVoiceContent = {Text = "嫌い！"},
+  Voice_149703_AwakerVoiceContent = {
+    Text = "うるさい！"
+  },
   Voice_149703_AwakerVoiceTitle = {
     Text = "被ダメージ・二"
   },
   Voice_149704_AwakerVoiceContent = {
-    Text = "妖精の光輝〜"
+    Text = "妖精の輝き～"
   },
   Voice_149704_AwakerVoiceTitle = {
     Text = "スキル・一"
   },
   Voice_149705_AwakerVoiceContent = {
-    Text = "七度の礼拝、三度の宣誓、それらを捧げて妖精の赦しを得なさい！"
+    Text = "七度の礼拝、三度の宣誓、それをもって妖精の赦しを賜るがよい！"
   },
   Voice_149705_AwakerVoiceTitle = {
     Text = "極限解放"
   },
   Voice_150079_AwakerVoiceContent = {
-    Text = "感じろ！"
+    Text = "味わえ！"
   },
   Voice_150079_AwakerVoiceTitle = {
     Text = "攻撃・二"
   },
   Voice_150104_AwakerVoiceContent = {
-    Text = "あら、オジールはどうしてあなたを通したの？全員を止めるって約束したじゃない？あなたは彼の主君……？頼りにならない子ね、本当に困るわ、この集会のために私がどれだけ準備に力を注いだか。いっそ……受け取った供物を五分五分で分けるから、今回は見逃してくれない？"
+    Text = "え、どうやってここに？オジールには誰も入れないように言っていたんだけど。オジールの主人なんですって？頼りない子供って、本当に困ったものね。今回の集会のためにがんばって準備してきたのに……では、受け取ったお布施は五分五分でどうでしょう？今回は、大目に見てくれない？"
   },
   Voice_150104_AwakerVoiceTitle = {
-    Text = "雑談：オジールについて"
+    Text = "雑談・オジールについて"
   },
   Voice_150104_UnlockDesc = {
     Text = "覚醒体「オジール」獲得で解放"
+  },
+  Voice_150442_AwakerVoiceContent = {
+    Text = "私が援護する。"
+  },
+  Voice_150442_AwakerVoiceTitle = {
+    Text = "防御・二"
+  },
+  Voice_150443_AwakerVoiceContent = {
+    Text = "私の身に纏わりつく力と酷似している、それどころか一層邪悪だ……これこそが、あなたが対峙してきた存在なのですか？"
+  },
+  Voice_150443_AwakerVoiceTitle = {
+    Text = "雑談·危機について"
+  },
+  Voice_150444_AwakerVoiceContent = {
+    Text = "一度起きてしまった破壊は、決して元には戻らないとよくわかっています。いわゆる贖罪も、所詮は自分を慰めるだけ。ですが、それでも……お待ちください、主君。頭を撫でないでください。"
+  },
+  Voice_150444_AwakerVoiceTitle = {
+    Text = "同調率・四"
+  },
+  Voice_150444_UnlockDesc = {
+    Text = "同調率レベル8達成で解放"
+  },
+  Voice_150445_AwakerVoiceContent = {
+    Text = "定形なきものは、万物へと化す。"
+  },
+  Voice_150445_AwakerVoiceTitle = {
+    Text = "知恵の覚醒"
+  },
+  Voice_150446_AwakerVoiceContent = {
+    Text = "当然の勝利だ。"
+  },
+  Voice_150446_AwakerVoiceTitle = {
+    Text = "調査成功"
+  },
+  Voice_150448_AwakerVoiceContent = {
+    Text = "この程度か。"
+  },
+  Voice_150448_AwakerVoiceTitle = {
+    Text = "被撃·一"
+  },
+  Voice_150449_AwakerVoiceContent = {
+    Text = "また……守れなかった……"
+  },
+  Voice_150449_AwakerVoiceTitle = {
+    Text = "調査中止"
+  },
+  Voice_150450_AwakerVoiceContent = {
+    Text = "あの方は今も私の耳元で囁き、罪なき人々に槍先を向けるよう迫ってきます……大丈夫です。あなたの信頼を支えに、抗えると信じています。"
+  },
+  Voice_150450_AwakerVoiceTitle = {
+    Text = "霊知啓発・構築"
+  },
+  Voice_150450_UnlockDesc = {
+    Text = "霊知啓発レベル11で解放"
+  },
+  Voice_150451_AwakerVoiceContent = {
+    Text = "無形の力が渦巻いている……思ったよりも制御が難しい。"
+  },
+  Voice_150451_AwakerVoiceTitle = {
+    Text = "霊知啓発・遠望"
+  },
+  Voice_150451_UnlockDesc = {
+    Text = "霊知啓発レベル1で解放"
+  },
+  Voice_150452_AwakerVoiceContent = {
+    Text = "私の後ろに。"
+  },
+  Voice_150452_AwakerVoiceTitle = {
+    Text = "調査開始"
+  },
+  Voice_150453_AwakerVoiceContent = {
+    Text = "弱く無能で、意志が弱く、罪なき人々を傷つける人間が嫌いです……そう、かつての私です。これほど多くの罪を犯した自分を、心の底から憎んでいます。"
+  },
+  Voice_150453_AwakerVoiceTitle = {
+    Text = "雑談·嫌いなもの"
+  },
+  Voice_150454_AwakerVoiceContent = {
+    Text = "近寄らせはしない。"
+  },
+  Voice_150454_AwakerVoiceTitle = {
+    Text = "スキル·一·暗湧一"
+  },
+  Voice_150455_AwakerVoiceContent = {
+    Text = "触らないでください！……いえ、申し訳ありません。あなたを傷つけてしまうのではと心配で。"
+  },
+  Voice_150455_AwakerVoiceTitle = {
+    Text = "雑談・接触"
+  },
+  Voice_150456_AwakerVoiceContent = {
+    Text = "確固たる信念を持つ者だけが、この恐るべき力を御せるのだと理解しています。私は意識の深淵で、奴と長きにわたりせめぎ合ってきました。"
+  },
+  Voice_150456_AwakerVoiceTitle = {
+    Text = "霊知啓発・深思"
+  },
+  Voice_150456_UnlockDesc = {
+    Text = "霊知啓発レベル3で解放"
+  },
+  Voice_150457_AwakerVoiceContent = {
+    Text = "微力でありながらも純真な希望を抱き続け、どこまでも潔白であること。それこそが「騎士」のあるべき姿であり、私にはもう、あのような者になる機会は残されていないのでしょう。"
+  },
+  Voice_150457_AwakerVoiceTitle = {
+    Text = "雑談・オジールについて"
+  },
+  Voice_150457_UnlockDesc = {
+    Text = "覚醒体「オジール」獲得で解放"
+  },
+  Voice_150458_AwakerVoiceContent = {
+    Text = "無形へ……還れ！"
+  },
+  Voice_150458_AwakerVoiceTitle = {
+    Text = "スキル・二"
+  },
+  Voice_150459_AwakerVoiceContent = {
+    Text = "消え去れ。"
+  },
+  Voice_150459_AwakerVoiceTitle = {
+    Text = "攻撃・一"
+  },
+  Voice_150460_AwakerVoiceContent = {
+    Text = "あの方の騒めきが、ずいぶんと和らいだようです。もしかして……あなたがいてくださるからでしょうか？"
+  },
+  Voice_150460_AwakerVoiceTitle = {
+    Text = "霊知啓発・会得"
+  },
+  Voice_150460_UnlockDesc = {
+    Text = "霊知啓発レベル7で解放"
+  },
+  Voice_150461_AwakerVoiceContent = {
+    Text = "何かご命令でしょうか？ 特にないようでしたら、見回りに行ってまいります。"
+  },
+  Voice_150461_AwakerVoiceTitle = {
+    Text = "同調率・一"
+  },
+  Voice_150461_UnlockDesc = {
+    Text = "同調率レベル2達成で解放"
+  },
+  Voice_150462_AwakerVoiceContent = {
+    Text = "夕暮れ時の炊事の煙、雨上がりの草原、人々の幸せそうな笑顔……そのすべてが平和を物語っています。私が愛するものです。それを守るためなら、すべてを捧げます。"
+  },
+  Voice_150462_AwakerVoiceTitle = {
+    Text = "雑談·好きなもの"
+  },
+  Voice_150463_AwakerVoiceContent = {
+    Text = "体内の力が、かつてないほど強くなっているのを感じます。それなのに、あの苦しめる声は聞こえなくなりました。きっとあなたがそばにいて、何度も励ましてくださるから、私の意志があの声に抗えるほど強くなったのでしょう。\n……ありがとうございます、主君。"
+  },
+  Voice_150463_AwakerVoiceTitle = {
+    Text = "霊知啓発・開花"
+  },
+  Voice_150463_UnlockDesc = {
+    Text = "霊知啓発レベル15で解放"
+  },
+  Voice_150464_AwakerVoiceContent = {
+    Text = "私の体の黒泥が気になるのですか？\nあの方は私の力の根幹であり、絶望の源でもあります。騒がしくはありますが、形を自在に変えられるので、戦闘ではなかなか便利です。槍や盾に変えることが多いですね。かつて誰かが、この二つの武器の使い方を丁寧に教えてくれたので……えっ？触ってみたいのですか？だめです、とても危険です。"
+  },
+  Voice_150464_AwakerVoiceTitle = {
+    Text = "同調率・二"
+  },
+  Voice_150464_UnlockDesc = {
+    Text = "同調率レベル4達成で解放"
+  },
+  Voice_150465_AwakerVoiceContent = {
+    Text = "ミサゴ……美しく、平和な国のようですね。かつて私にも、そんな故郷がありました。今では記録すら残っていませんが。"
+  },
+  Voice_150465_AwakerVoiceTitle = {
+    Text = "雑談·ミサゴ大学について"
+  },
+  Voice_150466_AwakerVoiceContent = {
+    Text = "もし差し支えなければ、シークレットキーパーとしての経験をお聞かせ願えますか？ いえ、物語を聞きたいわけではありません。そこから学びを得たいのです。なにせ、「守護」において、あなたは紛れもない我が先達なのですから。"
+  },
+  Voice_150466_AwakerVoiceTitle = {
+    Text = "同調率・三"
+  },
+  Voice_150466_UnlockDesc = {
+    Text = "同調率レベル6達成で解放"
+  },
+  Voice_150467_AwakerVoiceContent = {
+    Text = "誰かを守ることなど望みもしませんでしたし、いつの日か罪を償えるなどと思い上がりもしませんでした。ですが、あなたが私にその可能性を与えてくださったのです。「オジール」にとって、あなたこそが今の私の、存在意義だと言えます。"
+  },
+  Voice_150467_AwakerVoiceTitle = {
+    Text = "雑談·守秘者について"
+  },
+  Voice_150468_AwakerVoiceContent = {
+    Text = "静かにしろ！……申し訳ありません、力が増すにつれ、あの悪魔もますます活発になっているのです。"
+  },
+  Voice_150468_AwakerVoiceTitle = {
+    Text = "昇格・二"
+  },
+  Voice_150469_AwakerVoiceContent = {
+    Text = "泥よ、防壁の形を成し、ここに聳え立て！"
+  },
+  Voice_150469_AwakerVoiceTitle = {
+    Text = "極限解放"
+  },
+  Voice_150470_AwakerVoiceContent = {
+    Text = "問題ない。"
+  },
+  Voice_150470_AwakerVoiceTitle = {
+    Text = "被ダメージ・二"
+  },
+  Voice_150471_AwakerVoiceContent = {
+    Text = "名誉、正義、忠誠……美徳と呼ぶに足るものはすべて、この手で葬ってしまいました。あなたが召喚したのは、光を胸に抱く騎士などではなく、無能な罪人にすぎません。それでも、この朽ちた身であなたを全力でお守りいたします。どうかご命令を――まだ私を信じてくださるのなら。"
+  },
+  Voice_150471_AwakerVoiceTitle = {Text = "召喚"},
+  Voice_150472_AwakerVoiceContent = {
+    Text = "フン……"
+  },
+  Voice_150472_AwakerVoiceTitle = {
+    Text = "防御・一"
+  },
+  Voice_150473_AwakerVoiceContent = {
+    Text = "本当に私を昇格させるのですか？……わかりました。ありがとうございます。"
+  },
+  Voice_150473_AwakerVoiceTitle = {
+    Text = "昇格・一"
+  },
+  Voice_150474_AwakerVoiceContent = {
+    Text = "喰らえ……滅ぼせ……くっ、邪魔をするな！今度こそ、お前の好きにはさせない。"
+  },
+  Voice_150474_AwakerVoiceTitle = {
+    Text = "霊知啓発・凝視"
+  },
+  Voice_150474_UnlockDesc = {
+    Text = "霊知啓発レベル2で解放"
+  },
+  Voice_150475_AwakerVoiceContent = {
+    Text = "正直に申し上げます、主君。災厄に全力で立ち向かい、世界を守るあなたを見ていると、心のどこかで羨ましく思ってしまいます。私もあなたの力になれたら……そうですか、許してくださるのですね。\nそれなら……あなたの旅が終わりを迎えるまで、どうかあなたのそばにいさせてください。あなたただ一人の騎士として、この残された命をすべて捧げ、あらゆる障害を取り除いてみせます。"
+  },
+  Voice_150475_AwakerVoiceTitle = {
+    Text = "同調率・五"
+  },
+  Voice_150475_UnlockDesc = {
+    Text = "同調率レベル10達成で解放"
+  },
+  Voice_150477_AwakerVoiceContent = {
+    Text = "この身を以て、堅牢なる城壁となさん。"
+  },
+  Voice_150477_AwakerVoiceTitle = {
+    Text = "狂気解放"
+  },
+  Voice_150478_AwakerVoiceContent = {
+    Text = "他言無用じゃ。"
+  },
+  Voice_150478_AwakerVoiceTitle = {
+    Text = "攻撃・二"
+  },
+  Voice_150479_AwakerVoiceContent = {
+    Text = "この力があれば、もっと多くの人を守れる……"
+  },
+  Voice_150479_AwakerVoiceTitle = {
+    Text = "昇格・三"
+  },
+  Voice_152209_AwakerVoiceContent = {Text = "貫け！"},
+  Voice_152209_AwakerVoiceTitle = {
+    Text = "スキル·一·暗湧三"
+  },
+  Voice_152211_AwakerVoiceContent = {
+    Text = "この身を以て、堅牢なる城壁となさん。"
+  },
+  Voice_152211_AwakerVoiceTitle = {
+    Text = "狂気解放・二"
+  },
+  Voice_152212_AwakerVoiceContent = {Text = "ふん！"},
+  Voice_152212_AwakerVoiceTitle = {
+    Text = "スキル·一·暗湧二"
+  },
+  Voice_152214_AwakerVoiceContent = {
+    Text = "無形へ……還れ！"
+  },
+  Voice_152214_AwakerVoiceTitle = {
+    Text = "スキル・二"
+  },
+  Voice_152216_AwakerVoiceContent = {
+    Text = "泥よ、防壁の形を成し、ここに聳え立て！"
+  },
+  Voice_152216_AwakerVoiceTitle = {
+    Text = "極限解放・二"
+  },
+  Voice_152465_AwakerVoiceContent = {
+    Text = "血鎖・ヘロットさんの力は、彼女の強い憎悪から生じているようです。ですが私から見れば、憎悪の念は一度燃え上がれば広がり続け、すべてを呑み込み、最終的にはより多くのものを失わせるだけに思えます。"
+  },
+  Voice_152465_AwakerVoiceTitle = {
+    Text = "世間話：血鎖・ヘロットについて"
+  },
+  Voice_152465_UnlockDesc = {
+    Text = "覚醒体「血ノ鎖・ヘロット」獲得で解放"
+  },
+  Voice_152466_AwakerVoiceContent = {
+    Text = "たとえかつて私が大切にしていたものがすべて消え去ろうとも、私は最後まで他者を守り抜きます。少なくとも、もう後悔を抱えたまま死にたくはありません。"
+  },
+  Voice_152466_AwakerVoiceTitle = {
+    Text = "世間話：大切なものについて"
+  },
+  Voice_154125_AwakerVoiceContent = {
+    Text = "理屈から言えば、一人の人間があなたの親友であり、祖先であり、主人であり、帽子でもあるなんてことはありえない。でも、あなたはそれをやってのけた。\nああ、「主人」って呼び方はちょっと大げさかな？でも最近の絵本ではすごく流行ってるみたいだよ？あなたは魔女の姫の主人なんだから、あちこちで言いふらしなよ。感謝はしなくていいよ。"
+  },
+  Voice_154125_AwakerVoiceTitle = {
+    Text = "雑談·守秘者について"
+  },
+  Voice_154126_AwakerVoiceContent = {
+    Text = "悲観主義者？まさか。知識にも未知にも、強い興味があるよ。無鉄砲で、身の程知らずな者たちには、この世で最も恐ろしい知識を伝えてあげたい。"
+  },
+  Voice_154126_AwakerVoiceTitle = {
+    Text = "霊知啓発・深思"
+  },
+  Voice_154126_UnlockDesc = {
+    Text = "霊知啓発レベル3で解放"
+  },
+  Voice_154127_AwakerVoiceContent = {
+    Text = "部屋で遊べて、私が動かなくていいゲームに、本に、おやつ。もちろん、私がいちばん好きなものは、あなたならわかるでしょう。\nミリアムが本気で自分の神を敬って、眠ることを第一の信仰にするというのなら、リモリアに入ることを真剣に考えてもいいわ。\n冗談じゃないのよ！"
+  },
+  Voice_154127_AwakerVoiceTitle = {
+    Text = "雑談·好きなもの"
+  },
+  Voice_154128_AwakerVoiceContent = {
+    Text = "ううん！"
+  },
+  Voice_154128_AwakerVoiceTitle = {
+    Text = "被撃·一"
+  },
+  Voice_154129_AwakerVoiceContent = {
+    Text = "眠り……意味があるのは眠りだけ。さあ眠りなさい。夢のない安らかな眠りは、こんなにも甘美。夢にも危険は潜んでいるけれど、群星の間にある計り知れない危険に比べれば、夢の中の危険など取るに足らない――あいつらに見つからなければね。"
+  },
+  Voice_154129_AwakerVoiceTitle = {
+    Text = "霊知啓発・凝視"
+  },
+  Voice_154129_UnlockDesc = {
+    Text = "霊知啓発レベル2で解放"
+  },
+  Voice_154130_AwakerVoiceContent = {
+    Text = "いったいどうしてなの、凡人たちの頭の中には何が詰まってるの、シークレットキーパー？みんな本当に面倒よね？いつも勝手なことばかりして、愛を口実に、必要もないことをいろいろ勝手にやる。まったく理解できない！遊び相手が必要なときだけ現れて、終わったらさっさと立ち去る、ってわけにはいかないの？"
+  },
+  Voice_154130_AwakerVoiceTitle = {
+    Text = "同調率・三"
+  },
+  Voice_154130_UnlockDesc = {
+    Text = "同調率レベル6達成で解放"
+  },
+  Voice_154132_AwakerVoiceContent = {
+    Text = "あなたには聞こえるんでしょう？あなたが私に与えてくれた力のおかげで、あなたがどんな存在なのか、そして生まれ持った立場とはまったく違う場所に立っていることがわかった。私たちは同類なの。"
+  },
+  Voice_154132_AwakerVoiceTitle = {
+    Text = "霊知啓発・構築"
+  },
+  Voice_154132_UnlockDesc = {
+    Text = "霊知啓発レベル11で解放"
+  },
+  Voice_154133_AwakerVoiceContent = {
+    Text = "消えな。"
+  },
+  Voice_154133_AwakerVoiceTitle = {
+    Text = "攻撃・一"
+  },
+  Voice_154134_AwakerVoiceContent = {
+    Text = "魔女の怒りを受けてみなさい！"
+  },
+  Voice_154134_AwakerVoiceTitle = {
+    Text = "特殊スキル・一"
+  },
+  Voice_154135_AwakerVoiceContent = {
+    Text = "何と交換してほしい？@2を作ってあげてもいいし、@2を煮込んであげてもいいよ。それどころか……おっと、見つかっちゃった。\n新作小説で覚えたんだ。こういうセリフを口にすると、ワクワクしない？"
+  },
+  Voice_154135_AwakerVoiceTitle = {
+    Text = "昇格・三"
+  },
+  Voice_154136_AwakerVoiceContent = {
+    Text = "弱すぎるよ。"
+  },
+  Voice_154136_AwakerVoiceTitle = {
+    Text = "防御・一"
+  },
+  Voice_154138_AwakerVoiceContent = {
+    Text = "ふぁ〜あ、ほかに用がないなら、もう寝るね。"
+  },
+  Voice_154138_AwakerVoiceTitle = {
+    Text = "調査成功"
+  },
+  Voice_154139_AwakerVoiceContent = {
+    Text = "姫様の民に手出しはさせない！"
+  },
+  Voice_154139_AwakerVoiceTitle = {
+    Text = "狂気解放"
+  },
+  Voice_154140_AwakerVoiceContent = {
+    Text = "もう、もう、こんなものをくれなくたって、必要なときには手伝ってあげるよ。"
+  },
+  Voice_154140_AwakerVoiceTitle = {
+    Text = "昇格・二"
+  },
+  Voice_154141_AwakerVoiceContent = {
+    Text = "ゴミね。"
+  },
+  Voice_154141_AwakerVoiceTitle = {
+    Text = "防御・二"
+  },
+  Voice_154142_AwakerVoiceContent = {
+    Text = "いろんな知識を教えてあげる……帽子に知識で負けるなんて、嫌でしょう？"
+  },
+  Voice_154142_AwakerVoiceTitle = {
+    Text = "昇格・一"
+  },
+  Voice_154143_AwakerVoiceContent = {
+    Text = "もう、うるさい！お前たち全員、ヒキガエルに変えてやる！"
+  },
+  Voice_154143_AwakerVoiceTitle = {
+    Text = "調査中止"
+  },
+  Voice_154144_AwakerVoiceContent = {
+    Text = "ええ、私は本当に幸運だった。父と母は最後の瞬間まで、王国と名誉のために国を守るという願いを叶えた。臣民たち、特に子どもたちは生き延びた。だから私は一度も後悔していないし、もう一度やり直すとしても、同じ選択をするわ。\nええと、水が沸く前にベラドンナをもう何口か噛んで痛みを和らげておくのを忘れないこと……その点は別かもしれないけど。"
+  },
+  Voice_154144_AwakerVoiceTitle = {
+    Text = "同調率・二"
+  },
+  Voice_154144_UnlockDesc = {
+    Text = "同調率レベル4達成で解放"
+  },
+  Voice_154145_AwakerVoiceContent = {
+    Text = "ガブル、あいつらを毒殺して！"
+  },
+  Voice_154145_AwakerVoiceTitle = {
+    Text = "スキル・一"
+  },
+  Voice_154146_AwakerVoiceContent = {
+    Text = "この世界のすべては、時間も空間も、物理的な意味でのあらゆる概念も超越した一つの卵から生まれた、という話を聞いたことある？それは循環を繰り返し、万物は同時に存在しながら、常に唯一無二なんだって。\n私はあなた、ガブルはあなた、あなたは私。私たちはみんな、ガブルという名の帽子になれるの。"
+  },
+  Voice_154146_AwakerVoiceTitle = {
+    Text = "雑談：ガブルについて"
+  },
+  Voice_154147_AwakerVoiceContent = {
+    Text = "お母さんに、魔女にちょっかいを出しちゃいけないって教わらなかったの？"
+  },
+  Voice_154147_AwakerVoiceTitle = {
+    Text = "調査開始"
+  },
+  Voice_154148_AwakerVoiceContent = {Text = "や！"},
+  Voice_154148_AwakerVoiceTitle = {
+    Text = "被ダメージ・二"
+  },
+  Voice_154149_AwakerVoiceContent = {
+    Text = "もう、そんな目で見ないで。わかった、認めるわ。ただ強がっていただけ。あなたならわかってくれるでしょう？私たちはとてもよく似ているもの。人ならざる存在である私たちが、愚かで愛らしい人間たちにいいように振り回されて、彼らの生死のためにあれこれ手を尽くすんだから。"
+  },
+  Voice_154149_AwakerVoiceTitle = {
+    Text = "同調率・四"
+  },
+  Voice_154149_UnlockDesc = {
+    Text = "同調率レベル8達成で解放"
+  },
+  Voice_154150_AwakerVoiceContent = {
+    Text = "帰り道のない星空へ堕ちるがいい！"
+  },
+  Voice_154150_AwakerVoiceTitle = {
+    Text = "極限解放"
+  },
+  Voice_154151_AwakerVoiceContent = {
+    Text = "最後の臣民たちを守るためにそれを利用したけれど、私の国もそれによって滅びた。残念ね。あの方が授けてくれた知識の中にさえ、この災厄を防ぐ方法はなかった。"
+  },
+  Voice_154151_AwakerVoiceTitle = {
+    Text = "雑談·危機について"
+  },
+  Voice_154152_AwakerVoiceContent = {
+    Text = "考えたことはある？無知は、大いなる恐怖と現実の間にかけられた、魅惑的で必要なヴェールなのかもしれないって。\nでも、それを自ら剥がした者だけが、残酷な現実が訪れたとき、あのかわいくて愚かなものたちに、貴重な生き延びる機会を少しでも与えられる。"
+  },
+  Voice_154152_AwakerVoiceTitle = {
+    Text = "霊知啓発・会得"
+  },
+  Voice_154152_UnlockDesc = {
+    Text = "霊知啓発レベル7で解放"
+  },
+  Voice_154153_AwakerVoiceContent = {
+    Text = "「大声で汚い言葉をひとつ」。\n本当に……最悪。\n本当に、最高ね。\nこれでいいわ、シークレットキーパー。頭を悩ませて、心を砕きましょう。私の力を存分に使って、私の知るすべての知識を利用して。無意味なことばかりの中で、意味あるもののために、私たちのすべてを捧げましょう。"
+  },
+  Voice_154153_AwakerVoiceTitle = {
+    Text = "同調率・五"
+  },
+  Voice_154153_UnlockDesc = {
+    Text = "同調率レベル10達成で解放"
+  },
+  Voice_154154_AwakerVoiceContent = {
+    Text = "ここには王国も臣民もお姫様もいないわ、わーい！それに、素敵なシルバーコア通信や超便利なデリバリーもあるし、外出するときに八本の歯を見せた笑顔をずっと保って、老臣たちのため息まじりの小言を聞かなくて済むのよ！"
+  },
+  Voice_154154_AwakerVoiceTitle = {
+    Text = "雑談·ミサゴ大学について"
+  },
+  Voice_154155_AwakerVoiceContent = {
+    Text = "死になさい。"
+  },
+  Voice_154155_AwakerVoiceTitle = {
+    Text = "攻撃・二"
+  },
+  Voice_154156_AwakerVoiceContent = {
+    Text = "足掻いても時間の無駄だ。"
+  },
+  Voice_154156_AwakerVoiceTitle = {
+    Text = "スキル・二"
+  },
+  Voice_154157_AwakerVoiceContent = {
+    Text = "群星には秘密が満ちている。それらはあまりにも広大で、あまりにも恐ろしく、個人の営みや世界を探ろうとする試みなど、あまりに無意味なものに思える。"
+  },
+  Voice_154157_AwakerVoiceTitle = {
+    Text = "霊知啓発・遠望"
+  },
+  Voice_154157_UnlockDesc = {
+    Text = "霊知啓発レベル1で解放"
+  },
+  Voice_154158_AwakerVoiceContent = {
+    Text = "心配しないで。未知とあなたが愛する現実の間に立ち、至高の力に抗うとき、あなたは決してひとりじゃない。\n強大な魔女も、ちっぽけな魔女も、凡人から愛とは何かを知ったお姫様も、ずっとあなたのそばにいるわ。"
+  },
+  Voice_154158_AwakerVoiceTitle = {
+    Text = "霊知啓発・開花"
+  },
+  Voice_154158_UnlockDesc = {
+    Text = "霊知啓発レベル15で解放"
+  },
+  Voice_154159_AwakerVoiceContent = {
+    Text = "もう一度、寝落ちしかけてるところを起こしたら、本当に帽子にあなたを噛ませるからね。冗談じゃないわよ。"
+  },
+  Voice_154159_AwakerVoiceTitle = {
+    Text = "雑談・接触"
+  },
+  Voice_154160_AwakerVoiceContent = {
+    Text = "えっ？もう起きる時間？ふぁ〜あ……眠い……"
+  },
+  Voice_154160_AwakerVoiceTitle = {Text = "召喚"},
+  Voice_154161_AwakerVoiceContent = {
+    Text = "知ってる？いちばん最初の記憶の中で、私は恐怖を感じなかったの。悲しみも、喜びも、怒りも……何もね。\n心の奥底には、ただ空っぽな場所があるだけ。何もかもが面倒に感じられた。ひとりで過ごして、もっと知識を得て、長い時間考えごとをしていたかった。\n私は人の皮をかぶった異物なのかもしれない。でもそんな異物の私が、幸運にも恵まれた。父も母も、弟も妹たちも、愛をどんな深い井戸に投げ込むのかなんて気にしなかった……そして実際、その井戸は満たされたの。"
+  },
+  Voice_154161_AwakerVoiceTitle = {
+    Text = "同調率・一"
+  },
+  Voice_154161_UnlockDesc = {
+    Text = "同調率レベル2達成で解放"
+  },
+  Voice_154162_AwakerVoiceContent = {
+    Text = "雑魚は退場しな。"
+  },
+  Voice_154162_AwakerVoiceTitle = {
+    Text = "知恵の覚醒"
+  },
+  Voice_154163_AwakerVoiceContent = {
+    Text = "いいえ、サロンやお茶会になんて絶対に参加しないわ。ここには恐ろしい集まりが多すぎるもの。それに、みんながお姫様という肩書きのせいで、私をコレクションドールみたいに客席へ飾ろうとしてるんじゃないかって、かなり疑ってるの。"
+  },
+  Voice_154163_AwakerVoiceTitle = {
+    Text = "雑談·嫌いなもの"
+  },
+  Voice_154175_AwakerVoiceContent = {
+    Text = "あなたと同じく眠るのが好きで、あなたより早く目覚めて、試す時間もたっぷりあった覚醒体がいるって、本当に助かるわ。彼がどれだけすごくて素敵な睡眠のアドバイスをくれたか、想像もつかないでしょうね。"
+  },
+  Voice_154175_AwakerVoiceTitle = {
+    Text = "雑談・トゥルーについて"
+  },
+  Voice_154175_UnlockDesc = {
+    Text = "覚醒体「トゥルー」獲得で解放"
+  },
+  Voice_154176_AwakerVoiceContent = {
+    Text = "いつか彼に謝る機会を作らなくちゃ。当時は魔法薬の効き目があんなに遅いとは思わなかったの。せめて彼だけは生き延びて、もしかしたら何人か救えるかもしれないと思っていたのに……あんなに熱くて優しい心を持っていたんだもの。"
+  },
+  Voice_154176_AwakerVoiceTitle = {
+    Text = "雑談：負誓・オジールについて"
+  },
+  Voice_154176_UnlockDesc = {
+    Text = "啓醒体「負誓・オジール」を獲得後に解放"
   },
   Voice_22276_AwakerVoiceContent = {
     Text = "さっさと終わらせてかーえろ。"
@@ -3495,7 +4065,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル11達成で解放"
   },
   Voice_4925_AwakerVoiceContent = {
-    Text = "準備ができたわ。指示をお願いね、旦那様。"
+    Text = "私たち……準備ができたわ。指示をお願いね、シークレットキーパー。"
   },
   Voice_4925_AwakerVoiceTitle = {
     Text = "霊知啓発・開花"
@@ -3504,7 +4074,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル15達成で解放"
   },
   Voice_4926_AwakerVoiceContent = {
-    Text = "旦那様、あなたはとても親切な方ね。でも残念だけど、私はお返しすらまともにできない、ただの出来損ないなの……"
+    Text = "旦那様、あなたは本当にお優しい方ね。でも残念ながら、お返しできるものは何もないの。私はただの役立たずだから……"
   },
   Voice_4926_AwakerVoiceTitle = {
     Text = "霊知啓発・深思"
@@ -3513,7 +4083,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル3達成で解放"
   },
   Voice_4927_AwakerVoiceContent = {
-    Text = "……あと少しで、「彼女たち」から離れることができるの？"
+    Text = "……もう一歩進めば、「彼女たち」と完全に切り離されるの？"
   },
   Voice_4927_AwakerVoiceTitle = {
     Text = "霊知啓発・会得"
@@ -3522,7 +4092,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル7達成で解放"
   },
   Voice_4928_AwakerVoiceContent = {
-    Text = "あれ、まだ生きてるわ……本当に私の臓器を取ったり、実験体にするわけじゃないの？"
+    Text = "あれ、私まだ生きてる……本当に私の臓器を盗んだり、実験台にしたりしないの？"
   },
   Voice_4928_AwakerVoiceTitle = {
     Text = "霊知啓発・凝視"
@@ -3723,7 +4293,7 @@ local Text_Voice = readonly({
     Text = "スキル・躁狂・二"
   },
   Voice_4959_AwakerVoiceContent = {
-    Text = "ごめんなさい……"
+    Text = "ごめんなさい……こんなことしたくなかったの……"
   },
   Voice_4959_AwakerVoiceTitle = {
     Text = "スキル・抑鬱・二"
@@ -3935,7 +4505,7 @@ local Text_Voice = readonly({
     Text = "スキル・二"
   },
   Voice_4990_AwakerVoiceContent = {
-    Text = "ああ……もっと強くして。そう、もっと……"
+    Text = "うん……強く、もっと強くして。そう、こんな感じに……"
   },
   Voice_4990_AwakerVoiceTitle = {
     Text = "雑談・接触"
@@ -4435,7 +5005,7 @@ local Text_Voice = readonly({
     Text = "同調率レベル2で解放"
   },
   Voice_5065_AwakerVoiceContent = {
-    Text = "おもしれーな……力を手に入れた俺は、お前をズタズタに引き裂くかもしれないぜ、怖くねぇのか？"
+    Text = "面白いな……力を得た俺がお前をズタズタに引き裂いて、魚の餌にするかもしれないってのに、怖くないのか？"
   },
   Voice_5065_AwakerVoiceTitle = {
     Text = "昇格・一"
@@ -4481,7 +5051,7 @@ local Text_Voice = readonly({
   },
   Voice_5072_AwakerVoiceTitle = {Text = "召喚"},
   Voice_5073_AwakerVoiceContent = {
-    Text = "好きに触れ。これはコロシアムにいた頃の傷、男の勲章だ！"
+    Text = "好きに触れ……これは当時コロシアムで負った傷跡、男の勲章だ！"
   },
   Voice_5073_AwakerVoiceTitle = {
     Text = "雑談・接触"
@@ -5234,13 +5804,13 @@ local Text_Voice = readonly({
   },
   Voice_5171_AwakerVoiceTitle = {Text = "召喚"},
   Voice_5172_AwakerVoiceContent = {
-    Text = "たこ焼き、たこの煮込み、たこの鉄板焼き……一部の奴からみれば、俺様は神を冒涜してるのかもしれねぇが、たこは本当にうまいぜ！はははははは！"
+    Text = "俺はたこ焼き、たこの煮付け、たこの鉄板焼きが好きなんだ……一部の連中は、俺が神を冒涜していると思っているらしいが、すまないな、たこはあまりにも美味すぎるんだよ、ははははは！"
   },
   Voice_5172_AwakerVoiceTitle = {
     Text = "雑談・好きなもの"
   },
   Voice_5173_AwakerVoiceContent = {
-    Text = "俺はなんだ？虫けらでも星々でもない、俺は……ユウハシュだ！殺したい……殺させろ……！"
+    Text = "虫けら。群星。俺は……ユウハシュだ！殺す……殺させろ！"
   },
   Voice_5173_AwakerVoiceTitle = {
     Text = "霊知啓発・開花"
@@ -5249,7 +5819,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル15達成で解放"
   },
   Voice_5174_AwakerVoiceContent = {
-    Text = "深紅の胴体、脈打つ触手、胸元の貪欲な口……くくく、誰かの喉を引き裂きたくて待ちきれないな！"
+    Text = "深紅の胴体、脈打つ触手、絶えず開閉する口器……いいぞ、いいぞ！もう誰かの喉を引き裂くのが待ちきれないな！"
   },
   Voice_5174_AwakerVoiceTitle = {
     Text = "霊知啓発・構築"
@@ -5258,7 +5828,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル11達成で解放"
   },
   Voice_5175_AwakerVoiceContent = {
-    Text = "ははははは、これはたまらないな！もうちょっとやってくれよ……二倍、いや十倍はくれ！"
+    Text = "ははははは、これがまさにこの感覚だ！もっとくれ……二倍じゃない、十倍の量をよこせ！"
   },
   Voice_5175_AwakerVoiceTitle = {
     Text = "霊知啓発・会得"
@@ -5273,7 +5843,7 @@ local Text_Voice = readonly({
     Text = "霊知覚醒"
   },
   Voice_5177_AwakerVoiceContent = {
-    Text = "この奇妙な感覚、悪くないな……ウィザードのベラドンナよりしびれるぜ。"
+    Text = "この奇妙な感覚、悪くないな……レヴァントの魔術師のベラドンナより効くぜ。"
   },
   Voice_5177_AwakerVoiceTitle = {
     Text = "霊知啓発・凝視"
@@ -5300,7 +5870,7 @@ local Text_Voice = readonly({
     Text = "同調率レベル4で解放"
   },
   Voice_5180_AwakerVoiceContent = {
-    Text = "お前の目には、野望と欲望の烈火がメラメラと燃え上がってやがる。やっぱりお前と俺は同類だな！"
+    Text = "お前の双眼に、きらめく輝きが見える……それは野心と欲望の烈火だ。凡人よ、己を知れ！俺たちこそ同類なのだ！"
   },
   Voice_5180_AwakerVoiceTitle = {
     Text = "同調率・三"
@@ -5478,7 +6048,7 @@ local Text_Voice = readonly({
     Text = "同調率レベル10で解放"
   },
   Voice_5205_AwakerVoiceContent = {
-    Text = "わあ！カレンに期待してくれて、ありがとうございます！カレンなんてただの卑しい侍女ですのに……"
+    Text = "わあ！ご主人様に目をかけていただけて……カレンなんてただの卑しい侍女ですのに……"
   },
   Voice_5205_AwakerVoiceTitle = {
     Text = "霊知啓発・遠望"
@@ -5731,7 +6301,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル11達成で解放"
   },
   Voice_5245_AwakerVoiceContent = {
-    Text = "感謝を示すために……私の痛みの奥深くに、あなたの寝殿を築くよ。"
+    Text = "感謝の印に……私の痛みの奥底に、あなたのための秘密の祭壇を築くね。"
   },
   Voice_5245_AwakerVoiceTitle = {
     Text = "霊知啓発・開花"
@@ -6022,7 +6592,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル15達成で解放"
   },
   Voice_5285_AwakerVoiceContent = {
-    Text = "カレンの視力が上がりましたよ……！ご主人様、また髪をとかすのを忘れましたね？"
+    Text = "カレンの観察眼が上がりましたよ……！ご主人様、また髪をとかすのを忘れましたね？"
   },
   Voice_5285_AwakerVoiceTitle = {
     Text = "霊知啓発・深思"
@@ -7142,7 +7712,7 @@ local Text_Voice = readonly({
     Text = "雑談・パーツについて"
   },
   Voice_5454_AwakerVoiceContent = {
-    Text = "ふふ、閃きが次から次へと……"
+    Text = "閃きが次から次へと……"
   },
   Voice_5454_AwakerVoiceTitle = {
     Text = "昇格・三"
@@ -7725,7 +8295,7 @@ local Text_Voice = readonly({
     Text = "調査中止"
   },
   Voice_5517_AwakerVoiceContent = {
-    Text = "あっ！今何時ですか！すみませんご主人様……うっかり居眠りをしてしまいました……"
+    Text = "あっ！今何時ですか！すみませんご主人様……カレン、仕事中に居眠りなんていけませんでした！でも本当に眠くて……"
   },
   Voice_5517_AwakerVoiceTitle = {
     Text = "雑談・接触"
@@ -7985,7 +8555,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル1達成で解放"
   },
   Voice_5555_AwakerVoiceContent = {
-    Text = "死にかけた人の血は、ドロドロしてるの。首をちょっと切れば、赤い線から暖かい血が溢れ出して、喉に流れ込んでくる……ふふ、おいしい。"
+    Text = "死にゆく人の血は、ぬるりとした液体なの。首筋をほんの少し切るだけで、歯の隙間を伝って、暖かい細い筋となって、少しずつお腹の中へ流れ込んでくる……ふふ、美味しい。"
   },
   Voice_5555_AwakerVoiceTitle = {
     Text = "雑談・血液について"
@@ -8563,7 +9133,7 @@ local Text_Voice = readonly({
     Text = "雑談・守秘者について1"
   },
   Voice_56319_AwakerVoiceContent = {
-    Text = "咲き誇る花は美しいですが、散る前の輝きであることが、悲しくてなりません。けれどわたくしは、どれだけ悲しくとも花のために足を止めましょう。悲しみを恐れて目を逸らせば、花が哀しみますから。"
+    Text = "花が咲き誇る姿がどれほど美しくても、散りゆく姿は同じくらい悲しいものです。けれど、何度悲しもうと、私はどうしても立ち止まり、花々に哀悼を捧げずにはいられません。痛みを恐れて見ないふりをしてしまったら、その花たちは、どれほど悲しむことでしょう……"
   },
   Voice_56319_AwakerVoiceTitle = {
     Text = "雑談・苦痛について"
@@ -9231,7 +9801,7 @@ local Text_Voice = readonly({
     Text = "防御・一"
   },
   Voice_5716_AwakerVoiceContent = {
-    Text = "くぅ……"
+    Text = "うぅ……"
   },
   Voice_5716_AwakerVoiceTitle = {
     Text = "防御・一"
@@ -9459,7 +10029,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル2達成で解放"
   },
   Voice_5755_AwakerVoiceContent = {
-    Text = "あんたは大事な下僕だ。あんたたちの言葉でいうなら、友達、仲間、同志とも呼ぶようだけど……まあ大した違いはないさ。"
+    Text = "あんたは大事な下僕だ。あんたたちが友達、仲間、同志と呼ぶものも知っている……まあ、好きに呼ぶといいさ。"
   },
   Voice_5755_AwakerVoiceTitle = {
     Text = "雑談・守秘者について"
@@ -10220,7 +10790,7 @@ local Text_Voice = readonly({
     Text = "雑談・好きなもの"
   },
   Voice_5842_AwakerVoiceContent = {
-    Text = "故郷を追い出されて海をさすらう経験は……一度で十分だ。"
+    Text = "故郷を追い出されて、海をさまよう味は……一度味わえば十分だ。"
   },
   Voice_5842_AwakerVoiceTitle = {
     Text = "調査中止"
@@ -11193,7 +11763,7 @@ local Text_Voice = readonly({
     Text = "スキル・一"
   },
   Voice_5991_AwakerVoiceContent = {
-    Text = "パンディアは……こんなのを調教と呼ぶのかい？ぷははは……笑わせてくれるじゃないか。人間は本当にお優しいねぇ。何をやっても、あたしには子どものごっこ遊びに見えるよ。"
+    Text = "パンディアは……こんなのを調教と呼ぶのかい？ははは……少し笑わせてもらうよ。人間はやっぱりお優しすぎるねぇ。何をやっても、ままごとみたいに見えるよ。"
   },
   Voice_5991_AwakerVoiceTitle = {
     Text = "雑談・パンディアについて"
@@ -11234,7 +11804,7 @@ local Text_Voice = readonly({
     Text = "被ダメージ・一"
   },
   Voice_5998_AwakerVoiceContent = {
-    Text = "石材、ノミ、そして日向にアイリスがあれば……あなたにすべてを創ってあげるわ。"
+    Text = "石材が少しと、ノミが二本、そして日向で育った アイリスが三束あれば……あなたにすべてを創ってあげるわ。"
   },
   Voice_5998_AwakerVoiceTitle = {
     Text = "霊知啓発・深思"
@@ -11381,7 +11951,7 @@ local Text_Voice = readonly({
     Text = "調査中止"
   },
   Voice_6022_AwakerVoiceContent = {
-    Text = "俺様の筋肉に震えな。こいつはお前の首を切り落とす準備が出来てるぜ。"
+    Text = "この筋肉に震えろ……こいつはお前の頭をかち割るために、いつでも準備できてるぞ。"
   },
   Voice_6022_AwakerVoiceTitle = {
     Text = "雑談・接触"
@@ -12381,7 +12951,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル1達成で解放"
   },
   Voice_6124_AwakerVoiceContent = {
-    Text = "ん……なかなかいい力加減だよ。"
+    Text = "ん……力加減がちょうどいいね、マッサージの腕もなかなかじゃないか〜"
   },
   Voice_6124_AwakerVoiceTitle = {
     Text = "雑談・接触"
@@ -12435,7 +13005,7 @@ local Text_Voice = readonly({
     Text = "同調率レベル10で解放"
   },
   Voice_6132_AwakerVoiceContent = {
-    Text = "毎日夜中まで働いて、機織り、洗濯、掃除、子守、そしてごみ拾いまで……お金のためならどんなこともしてきたわ。あのときは、生きていくのに必死だったの。\nでも今は、新鮮な食べ物があって、暖かいベッドがあって、あなたのような優しい旦那様がいる……こんな幸せが私に訪れるなんて……"
+    Text = "毎日夜中まで働いて、機織り、洗濯、掃除、子守、そしてごみ拾いまで……お金のためならどんなこともしてきたわ。あのときは、生きていくのに必死だったの。\nでも今は、新鮮な食べ物があって、暖かいベッドがあって、あなたのような優しい旦那様もいる……こんな幸せ、夢にも思わなかったわ……"
   },
   Voice_6132_AwakerVoiceTitle = {
     Text = "同調率・四"
@@ -13017,7 +13587,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル11達成で解放"
   },
   Voice_6220_AwakerVoiceContent = {
-    Text = "あたしは見たの……それは井戸の下から暗闇をよじ登ってきて、肉塊に無数の目が浮かべ、あたしを見つめて、迷宮の神と呼んだわ。"
+    Text = "あたしは見たの……それが井戸の底の闇からよじ登ってきて、肉の卵から無数の目が浮かび上がるのを。それらはあたしを見つめ、迷宮の神と呼んだわ。"
   },
   Voice_6220_AwakerVoiceTitle = {
     Text = "霊知啓発・開花"
@@ -13361,7 +13931,7 @@ local Text_Voice = readonly({
     Text = "調査成功"
   },
   Voice_6274_AwakerVoiceContent = {
-    Text = "スラム街から来た泥棒がいるらしいですね。しかもまるまる太った鼠も連れているとか……ふふふ、それじゃあご主人様のために、汚いものを根絶やしにいたしましょう！"
+    Text = "スラム街から来た泥棒がいるらしいですね。しかもまるまる太った鼠も連れているとか……ふふふ、天に代わって道を正し、ご主人様の災いを取り除いて差し上げましょう！"
   },
   Voice_6274_AwakerVoiceTitle = {
     Text = "雑談・ジェンキンについて"
@@ -13707,7 +14277,7 @@ local Text_Voice = readonly({
     Text = "スキル・二"
   },
   Voice_6329_AwakerVoiceContent = {
-    Text = "融蝕液を直接飲んだことはあるか？あの黒い粘液は、蛇みたいに心臓にまとわりつくんだ……そしてドカンと体が炸裂する。気分は悪ぃが、一番手っ取り早い死に方だ。"
+    Text = "融触液を直接体に流し込んだことはあるか？あの黒い粘液はまるで毒蛇のようにお前の心臓まで絡みつき、そして……ドカン！お前の体は温かい液体の塊となって爆ぜるんだ。気持ち悪いが、よく効くぞ。"
   },
   Voice_6329_AwakerVoiceTitle = {
     Text = "雑談・融蝕について"
@@ -13740,7 +14310,7 @@ local Text_Voice = readonly({
     Text = "調査開始"
   },
   Voice_6334_AwakerVoiceContent = {
-    Text = "また目の下のクマがひどくなってるね……どうしてわざわざ苦労するんだい？あたしのように、もっと楽しいことに時間を使いなよ。"
+    Text = "また目の下のクマがひどくなってるね……どうしてそんなに無理をするんだい？あたしみたいに、暇な時間を楽しむことを覚えなよ。"
   },
   Voice_6334_AwakerVoiceTitle = {
     Text = "霊知啓発・凝視"
@@ -14456,7 +15026,7 @@ local Text_Voice = readonly({
     Text = "同調率レベル6で解放"
   },
   Voice_6438_AwakerVoiceContent = {
-    Text = "私の秘密を一つ教えるね……本当は血が嫌いなの、色も匂いも大っ嫌い。でも私は、血がないと生きていけない。\n血を飲んでは吐きそうになる……そんな自分も嫌い。"
+    Text = "私の秘密を教えてあげる……本当は血が嫌いなの。色も、匂いも嫌い。でも、血がないと生きられないの。\n血を喉に流し込んで、またすべて吐き出してしまう……そんな自分が大嫌い。"
   },
   Voice_6438_AwakerVoiceTitle = {
     Text = "同調率・二"
@@ -14546,7 +15116,7 @@ local Text_Voice = readonly({
     Text = "スキル・躁狂・一"
   },
   Voice_6451_AwakerVoiceContent = {
-    Text = "もうやめて……"
+    Text = "やめて……"
   },
   Voice_6451_AwakerVoiceTitle = {
     Text = "スキル・抑鬱・一"
@@ -14705,7 +15275,7 @@ local Text_Voice = readonly({
     Text = "雑談・好きなもの"
   },
   Voice_6470_AwakerVoiceContent = {
-    Text = "ピックマンと面白いインスタレーションを作っていて、脱構築や抽象･表象主義について議論しようって……あら、オレッタ？どうして倒れているの？"
+    Text = "ピックマンと面白いインスタレーションを作っていて、視覚的プリミティヴィズムを脱構築し、抽象表象主義を再構築する方法を探っているの……あら、オレッタ？どうして倒れているの？"
   },
   Voice_6470_AwakerVoiceTitle = {
     Text = "雑談・オレッタについて"
@@ -15104,7 +15674,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル1達成で解放"
   },
   Voice_6532_AwakerVoiceContent = {
-    Text = "お前、人材を見抜く眼があるな。"
+    Text = "いいな……お前には人を見抜く慧眼があるようだ。"
   },
   Voice_6532_AwakerVoiceTitle = {
     Text = "霊知啓発・遠望"
@@ -15113,7 +15683,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル1達成で解放"
   },
   Voice_6533_AwakerVoiceContent = {
-    Text = "カレンの故郷は、湖の真ん中にある石造りの町で、とっても美しいんですよ！\n十三夜になると、みんな炎の中で静かに踊って、祭祀を行うんです……\n実はカレン、初めて大学に来た頃、毎晩ホームシックでこっそり泣いていたんです。でも今は、新しい家で新しい家族ができて、とっても幸せなんです！"
+    Text = "カレンの故郷は、湖の真ん中にある石造りの町で、とっても美しいんですよ！\n十三夜になると、みんな炎の中で静かに踊って、祭祀を行うんです……\n実はカレン、初めて大学に来た頃、毎晩ホームシックでこっそり泣いていたんです。でも今は、新しい家で新しい家族ができて、すべてが良くなったんです！"
   },
   Voice_6533_AwakerVoiceTitle = {
     Text = "同調率・五"
@@ -15400,7 +15970,7 @@ local Text_Voice = readonly({
     Text = "雑談・ミサゴ大学について"
   },
   Voice_6576_AwakerVoiceContent = {
-    Text = "変な感じよ……私ってもうじき死ぬの？いや、助けて、死ぬなんていや！！！"
+    Text = "変な感じ……私、もうすぐ死ぬの？いや、助けて！いやよ！！！"
   },
   Voice_6576_AwakerVoiceTitle = {
     Text = "霊知啓発・遠望"
@@ -15545,7 +16115,7 @@ local Text_Voice = readonly({
     Text = "調査中止"
   },
   Voice_6601_AwakerVoiceContent = {
-    Text = "いや……"
+    Text = "やめて！"
   },
   Voice_6601_AwakerVoiceTitle = {
     Text = "防御・抑鬱"
@@ -15557,7 +16127,7 @@ local Text_Voice = readonly({
     Text = "防御・躁狂"
   },
   Voice_6603_AwakerVoiceContent = {
-    Text = "レーア？誰のことだ？ああ、俺に殴って欲しいと頼んだ女か？くく、面白い奴だった……ここは思ったほど退屈じゃあなさそうだ。"
+    Text = "レーアだと？ああ、俺に殴ってくれと頼んできたあの女か。ははっ、面白い……ここもそれほど退屈じゃなさそうだな。"
   },
   Voice_6603_AwakerVoiceTitle = {
     Text = "雑談・レーアについて"
@@ -16034,7 +16604,7 @@ local Text_Voice = readonly({
     Text = "雑談・融蝕について"
   },
   Voice_6680_AwakerVoiceContent = {
-    Text = "千年を経て、ようやく待ちわびたときがやってきた……俺様こそが、ペリシテ人唯一の主宰だ！"
+    Text = "千年にわたり潜み続けた待ち望んだ時が、ついに訪れた……俺こそがペリシテ人唯一の主宰だ！"
   },
   Voice_6680_AwakerVoiceTitle = {
     Text = "霊知啓発・開花"
@@ -17524,7 +18094,7 @@ local Text_Voice = readonly({
     Text = "極限解放・二"
   },
   Voice_90336_AwakerVoiceContent = {
-    Text = "あの本に出会う前から、我ら既に外の世界に想いを馳せぬ日はなし。湖中の孤島、暗紅の塀の彼方に何あるかを。されど、ポリュクスの苦しむ時、我は一瞬とも抗う念い起こさなかった。彼に比べ、我はあまりにも臆病で、不器用だった。"
+    Text = "あの写本に出会う前から、俺たちは外の世界に想いを馳せていた。湖に浮かぶ孤島、その赤黒い塀の向こうには何があるのかと。だが、ポリュクスの苦しんでいた時でさえ、俺は抗うことを考えもしなかった。弟よりも臆病で、不器用で、本当に情けない兄だった。"
   },
   Voice_90336_AwakerVoiceTitle = {
     Text = "霊知啓発・会得"
@@ -17643,7 +18213,7 @@ local Text_Voice = readonly({
     Text = "攻撃・二"
   },
   Voice_90354_AwakerVoiceContent = {
-    Text = "見たことのないもの、したことのないことが山ほどあった。荒れ果てた深緑の湖水でもよい、永遠に晴れぬ濃霧でもよい、今我らを囚われることはない。海原、都市、牧場……あの手写本に記されていた場所、ぜひ見て回りたい。もちろんポリュクスと君と共にね。"
+    Text = "まだ見ぬもの、まだ知らぬことが山ほどある。荒れ果てた深緑の湖水も、永遠に晴れぬ濃霧も、もう俺たちを囚えることはない。海原、都市、田園……あの写本に書かれていた場所、いつか見て回ろうと思う。もちろんポリュクスと君と共に。"
   },
   Voice_90354_AwakerVoiceTitle = {
     Text = "霊知啓発・構築"
@@ -17734,7 +18304,7 @@ local Text_Voice = readonly({
     Text = "雑談・好きなもの"
   },
   Voice_90367_AwakerVoiceContent = {
-    Text = "あの頃、我らは日々アルビノや守灯人の教えの下、神学を学んでいた。当時、我が最大の願いは、いつか経文が改訂され、短く少なくなることだった。そうすれば、暗誦に目を回して、厳格なる守灯人に叱責されることもないだろうからな。"
+    Text = "あの頃、俺たちは日々アルビノや守灯人の教えの下、神学を学んでいた。当時、俺が最も望んでいたのは、いつか経典が改訂されて短くなることだった。そうすれば、暗誦を間違えて守灯人に叱責されることもないだろう、とな。"
   },
   Voice_90367_AwakerVoiceTitle = {
     Text = "霊知啓発・凝視"
@@ -17749,7 +18319,7 @@ local Text_Voice = readonly({
     Text = "昇格・三"
   },
   Voice_90369_AwakerVoiceContent = {
-    Text = "この翼はとうとう、豊かに成長した。あんなに丈夫で、力強かったな。今なら君とポリュクスを同時に乗せて飛べる。空を目指す時は、どうぞ我を呼んでくだされ。"
+    Text = "この翼はようやく十分に成長した。とても丈夫で、力強い。今なら君とポリュクスを同時に運べるだろう。空を飛びたい時は、いつでも呼んでくれ。"
   },
   Voice_90369_AwakerVoiceTitle = {
     Text = "霊知啓発・開花"
@@ -17904,7 +18474,7 @@ local Text_Voice = readonly({
     Text = "調査成功"
   },
   Voice_95065_AwakerVoiceContent = {
-    Text = "過ぎし罪は既に犯され、逃るべからず。我は提灯の過ちを正し、迷える者を正しき道へと導かん。我が罪を背負わせたまえ。然る後、この光に応え、汝の召しに従い、真の聖子の道を歩まん。"
+    Text = "犯した罪から逃れることはできぬ。我は提灯協会の過ちを正そう。迷える者を導き、そのすべての罪を我が背に背負うのだ。今こそ、我は誓おうぞ。そなたの導きに応え、御子の歩むべき真の道へ、必ず辿り着くと。"
   },
   Voice_95065_AwakerVoiceTitle = {
     Text = "霊知啓発・構築"
@@ -17931,7 +18501,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル2達成で解放"
   },
   Voice_95068_AwakerVoiceContent = {
-    Text = "聞けば彼女もかつては聖女なりしとか。されどこの無礼なる振る舞い、横暴なる言行……何と？一句の祈祷文も誦せず？この無信仰なる様は、その神すら汗顔の至りならん。"
+    Text = "彼の者も、かつは聖女の座にあったと聞く。だが、あの粗野な振る舞い、横暴なる言葉はいったい……なんと？彼女は一句の祈祷文すら諳んじぬのか？それほどまでに信仰を見せぬとは、彼女の神はまさに紅顔の至りであろう。"
   },
   Voice_95068_AwakerVoiceTitle = {
     Text = "雑談・マーフィーについて"
@@ -17955,7 +18525,7 @@ local Text_Voice = readonly({
     Text = "同調率レベル10で解放"
   },
   Voice_95071_AwakerVoiceContent = {
-    Text = "枷を戴き、闇に浴しつつ、かの光へと歩みゆく、揺るぎなく歩みゆく……これこそ汝の我に告げんとする言葉なるか？"
+    Text = "枷に囚われ、闇に浴しつつも、かの光へと歩めと……それこそが、我への神託であろうか？"
   },
   Voice_95071_AwakerVoiceTitle = {
     Text = "霊知啓発・会得"
@@ -18100,7 +18670,7 @@ local Text_Voice = readonly({
     Text = "雑談・接触"
   },
   Voice_95092_AwakerVoiceContent = {
-    Text = "我を照らしたまえ、迷途の導き手よ！ 汝の光により、見るべき全てを見きわめたり……この呪われし体をもって、過ぎし全てを浄め、来るべき全てをこの光の下に浴せん！"
+    Text = "我を照らしたまえ、聖なる導き手よ！ そなたの光を受け、我はすべてを見極めた……この呪われし肉体をもって、あらゆる罪業を払い清め、すべてをこの光のもとに捧げん！"
   },
   Voice_95092_AwakerVoiceTitle = {
     Text = "霊知啓発・開花"
@@ -18175,7 +18745,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発レベル11達成で解放"
   },
   Voice_95399_AwakerVoiceContent = {
-    Text = "来て、守秘者、もう少し近くに座って。今はちょっと距離がありすぎる。\n知っている？初めてあなたに会ったとき、いつかあなたの前で「残酷」と「冷酷」と呼ばれる殻を脱ぎ捨てることができるとは思わなかった。ちょっと滑稽だよね、名を馳せた爆燃の主が、心を打ち明けられる家族を渇望しているなんて。\n約束して、もしその日、あなたが耐えられなくなったら……心の中で私の名を呼んで、私はあなたを連れて、私の国へ行くから。これで全ての到来を遅らせることができるけれど、せめて最後の瞬間には、私の腕の中で、しっかりと休むことができるだろう。"
+    Text = "こちらへ来て、シークレットキーパー、もう少し近くに座って。今はちょっと距離がありすぎるでしょう。\n知っている？初めてあなたに会ったとき、いつかあなたの前で「残酷」と「冷酷」と呼ばれる殻を脱ぎ捨てることができるとは思わなかった。ちょっと滑稽だよね、名を馳せた爆燃の主が、心を打ち明けられる家族を渇望しているなんて。\n約束して、もしその日、あなたが耐えられなくなったら……心の中で私の名を呼んで、私はあなたを連れて、私の国へ行くから。これで全ての到来を遅らせることができるけれど、せめて最後の瞬間には、私の腕の中で、しっかりと休むことができるだろう。"
   },
   Voice_95399_AwakerVoiceTitle = {
     Text = "同調率・五"
@@ -18423,7 +18993,7 @@ local Text_Voice = readonly({
     Text = "霊知啓発"
   },
   Voice_96364_AwakerVoiceContent = {
-    Text = "興味が湧いてきましたか？さあ、親愛なるゲスト様、バンケットの主賓として、わたくしと一緒に亡霊たちの残した繊細なアフターテイストを味わいましょう。"
+    Text = "興味が湧いてきましたか？さあ、親愛なるお客様、バンケットの主賓として、わたくしとともに亡者たちの繊細なアフターテイストを味わいましょう。"
   },
   Voice_96364_AwakerVoiceTitle = {
     Text = "霊知啓発・開花"
@@ -18616,7 +19186,7 @@ local Text_Voice = readonly({
     Text = "極限解放"
   },
   Voice_96392_AwakerVoiceContent = {
-    Text = "部位によってキュイジーヌは変わります。内臓は塩漬け、足の腱は煮込み、脂の多い部分は熟成発酵、特別な食感を持つ部位は炒めや焼き、ときにはアスピックにします。すべては食材の持ち味を引き出すための敬意なのです。"
+    Text = "部位によってキュイジーヌは変わります。内臓は塩漬け、足の腱は煮込み、脂の多い部分は熟成させ、食感の良い部位は香ばしく焼き、ときにはゼリー状に固めます。食材の持ち味を引き出す、それがわたくしの敬意なのです。"
   },
   Voice_96392_AwakerVoiceTitle = {
     Text = "霊知啓発・会得"
@@ -18631,7 +19201,7 @@ local Text_Voice = readonly({
     Text = "攻撃・二"
   },
   Voice_96394_AwakerVoiceContent = {
-    Text = "プレゼンテーションにもこだわります。酸味と甘み、歯ごたえと柔らかさ、爽やかさと濃厚さ、繊細さと素朴さ。対照的な味わいが重なり合い、口に入れ、噛みしめ、余韻を味わうたびに変化します。これこそが、真のグルメの楽しみです。"
+    Text = "料理の組み合わせにもこだわりたいですね。酸味と甘み、歯ごたえと柔らかさ、あっさりとこってり、対照的な味わいが重なり合い、ひと口ごと、ひと噛みごとに異なる表情を見せる。それこそが、真のガストロノミーなのです。"
   },
   Voice_96394_AwakerVoiceTitle = {
     Text = "霊知啓発・構築"
@@ -18652,7 +19222,7 @@ local Text_Voice = readonly({
     Text = "調査中止"
   },
   Voice_96397_AwakerVoiceContent = {
-    Text = "わたくしは野蛮な怪物ではありません。死を味わうのは、厳かで優雅な儀式なのです。敬意を持って対話し、一つ一つの食材の個性を理解しなければなりません。"
+    Text = "わたくしは血肉を貪る怪物ではありません。死を味わうのは、厳かで優雅な儀式。敬意を持って語らい、その食材の個性を知らねばなりません。"
   },
   Voice_96397_AwakerVoiceTitle = {
     Text = "霊知啓発・凝視"
@@ -18667,7 +19237,7 @@ local Text_Voice = readonly({
     Text = "雑談・好きなもの"
   },
   Voice_96399_AwakerVoiceContent = {
-    Text = "どんなパルファムも、人体の自然なアロマにはかないません。アロマを嗅ぎ分け、その人を知る。これほどエクスタティックな喜びはないでしょう。"
+    Text = "どのようなパフュームも、人の身が放つ自然のアロマにはかないません。アロマを嗅ぎ、その人を知る。なんと奥深く美しいひとときでしょう。"
   },
   Voice_96399_AwakerVoiceTitle = {
     Text = "霊知啓発・深思"

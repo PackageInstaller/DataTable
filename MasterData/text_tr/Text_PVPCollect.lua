@@ -29,9 +29,7 @@ local Text_PVPCollect = readonly({
   PVPCollect_132237_UnknownName = {
     Text = "Yeni Dünya İçin"
   },
-  PVPCollect_141356_UnknownName = {
-    Text = "İçi Boş İnsan"
-  },
+  PVPCollect_141356_UnknownName = {Text = "Boş Olan"},
   PVPCollect_145480_UnknownName = {
     Text = "Cetus'u Yutan Fırtına"
   },
@@ -41,8 +39,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
-  PVPCollect_149734_UnknownName = {
+  PVPCollect_152050_UnknownName = {
     Text = "Kalıcı Yeni Bölüm"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "Gece Doğumlu Kötülük"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
   PVPCollect_18229_UnknownName = {
     Text = "Funus Aeternum"

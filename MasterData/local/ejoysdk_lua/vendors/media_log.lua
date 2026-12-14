@@ -33,8 +33,7 @@ local function pack_event(event_name, seq, ext)
   local row_data_md5 = string.upper(md5.sumhexa(row_data))
   local check = string.sub(row_data_md5, 1, 2)
   local pack = compat_string.pack("<Bc16s1s1s1s1I4Bs1c2", LOG_PROTOCOL_VER, seq, package_name, account_id, dev_id, event_name, timestamp, LOG_EXT_TYPE, ext_str, check)
-  do return _ejoysdk_crypt.base64encode end
-  return _ejoysdk_crypt.base64encode, pack, seq, package_name, account_id, dev_id, event_name, timestamp, LOG_EXT_TYPE, ext_str, check
+  return _ejoysdk_crypt.base64encode(pack)
 end
 
 local function commit_event_to_medias(event_name, params, opt)

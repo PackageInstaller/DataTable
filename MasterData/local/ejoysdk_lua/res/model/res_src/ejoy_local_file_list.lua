@@ -80,8 +80,7 @@ function M:get_info(file_name)
 end
 
 function M:get_file_list()
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, self._data._content
+  return UTIL.deepcopy(self._data._content)
 end
 
 function M:update_file_list(list)

@@ -9,6 +9,7 @@ local Tweening = CS.DG.Tweening
 local TrailRenderer = CS.UnityEngine.TrailRenderer
 local Quaternion = CS.UnityEngine.Quaternion
 local Application = CS.UnityEngine.Application
+local PointerEventData = CS.UnityEngine.EventSystems.PointerEventData
 local ENEMY_CARD_RATE = 0.6
 local BattlePanelCardUI, Super = System.NewComponent("BattlePanelCardUI")
 
@@ -55,6 +56,8 @@ function BattlePanelCardUI:OnBind(binder)
     binder:BindEvent(EventMgr.Instance.SettingShortCut, System.fn(self, self._OnSettingShortCut))
     binder:BindEvent(EventMgr.Instance.TouchEndEvent, System.fn(self, self._OnTouchEndEvent))
     binder:BindEvent(EventMgr.Instance.BattleEndTurnClicked, System.fn(self, self._OnBattleEndTurnCancelPreview))
+    binder:BindEvent(EventMgr.Instance.GamepadInfoPressed, System.fn(self, self._OnGamepadInfo))
+    binder:BindEvent(EventMgr.Instance.GamepadCancel, System.fn(self, self._OnGamepadCancel))
   end
   bg.battleRender.eventMgr:RegisterEvent(BattleRenderEvent.SelectCardEffect, self.OnSelectCardEffect, self)
   bg.battleRender.eventMgr:RegisterEvent(BattleRenderEvent.SelectMoveCardResult, self.OnSelectMoveCardResult, self)
@@ -80,6 +83,11 @@ end
 
 function BattlePanelCardUI:_OnTouchEndEvent()
   self:PutBackPreviewCard()
+  if self.checkCard and self.checkCardState == CommonDefine.CardCheck.Display then
+    AudioManager.Instance:PostSoundEvent("Audio_UI_Poker_Show_Card_Withdraw")
+    self:CheckCardInit(nil)
+    self:ResetSiblingIndex()
+  end
 end
 
 function BattlePanelCardUI:_OnBattleEndTurnCancelPreview(camp)
@@ -166,8 +174,11 @@ function BattlePanelCardUI:_OnShortCutLeftOrRight(targetHandIdx, keyName)
 end
 
 function BattlePanelCardUI:GetNewCardItem()
-  do return self.battleCardPool.Get, self.battleCardPool, self.binder, self.uiDelegate:GetCardContent() end
-  return self.battleCardPool.Get, self.battleCardPool, self.binder, self.uiDelegate:GetCardContent()
+  local cardItem = self.battleCardPool:Get(self.binder, self.uiDelegate:GetCardContent())
+  if cardItem and cardItem.ui and not IsNil(cardItem.ui.uiNode) then
+    cardItem.ui.uiNode:SetActive(true)
+  end
+  return cardItem
 end
 
 function BattlePanelCardUI:InitCardDeckBtn()
@@ -247,14 +258,9 @@ function BattlePanelCardUI:CreateCardPool()
   local isMyCamp = self:IsMyCamp()
   local cardCls = isMyCamp and BattleCardItem or BattleCardBackItem
   local cardRes = isMyCamp and Item_Battle_Card_1Resource or Item_Battle_Card_Back_1Resource
-  do return Pool.CreateWithCreator, cardCls, 0, function(b, parent)
-    do return b.BindNewComponent, b, parent, cardCls, cardRes, nil, nil end
-    return b.BindNewComponent, b, parent, cardCls, cardRes, nil, nil, self.myCamp
-  end, self.binder, self.uiDelegate:GetCardContent() end
-  return Pool.CreateWithCreator, cardCls, 0, function(b, parent)
-    do return b.BindNewComponent, b, parent, cardCls, cardRes, nil, nil end
-    return b.BindNewComponent, b, parent, cardCls, cardRes, nil, nil, self.myCamp
-  end, self.binder, self.uiDelegate:GetCardContent()
+  return Pool.CreateWithCreator(cardCls, 0, function(b, parent)
+    return b:BindNewComponent(parent, cardCls, cardRes, nil, nil, self.myCamp)
+  end, self.binder, self.uiDelegate:GetCardContent())
 end
 
 function BattlePanelCardUI:InitHandCard()
@@ -373,8 +379,7 @@ function BattlePanelCardUI:OnCardChangeDeck(cards, oldDeck, newDeck, _, reason, 
       end
       return self._changeCardDeckList
     end, function()
-      do return bg.battlePanel.GetUIVisible end
-      return bg.battlePanel.GetUIVisible, bg.battlePanel
+      return bg.battlePanel:GetUIVisible()
     end)
   end
   local isLeaveHand = self:IsLeaveHandDeckChange(oldDeck, newDeck)
@@ -479,9 +484,7 @@ function BattlePanelCardUI:SetCardAnimState(cardItem, animState, ...)
   if IsNil(cardItem.rootRectTransform) and bg.isReplay then
     local cardData = cardItem.card and cardItem.card.value
     local cardUid = cardData and cardData.uid or cardItem:GetUid()
-    if cardItem.binder then
-      cardItem.binder:teardown()
-    end
+    self.cardLifecycle:DestroyCardItemNoPool(cardItem)
     if cardUid then
       cardItem = self:GetCardItemByUid(cardUid, true)
     end
@@ -539,8 +542,7 @@ function BattlePanelCardUI:OnReceiveCardInteract(cardUid, animState)
 end
 
 function BattlePanelCardUI:IsInAnimState(cardItem, animState)
-  do return cardItem.IsInState, cardItem end
-  return cardItem.IsInState, cardItem, animState
+  return cardItem:IsInState(animState)
 end
 
 function BattlePanelCardUI:RebuildCardItemCache()
@@ -620,8 +622,7 @@ function BattlePanelCardUI:ClearDetachAnimCardItem(cardItem)
 end
 
 function BattlePanelCardUI:IsOrphanPoolCardItem(cardItem)
-  do return self.cardLifecycle.IsOrphan, self.cardLifecycle end
-  return self.cardLifecycle.IsOrphan, self.cardLifecycle, cardItem
+  return self.cardLifecycle:IsOrphan(cardItem)
 end
 
 function BattlePanelCardUI:TryRecycleOrphanPoolCardByUid(cardUid)
@@ -629,23 +630,19 @@ function BattlePanelCardUI:TryRecycleOrphanPoolCardByUid(cardUid)
 end
 
 function BattlePanelCardUI:GetCardItemInPoolByUid(cardUid)
-  do return self.cardLifecycle.GetInPoolByUid, self.cardLifecycle end
-  return self.cardLifecycle.GetInPoolByUid, self.cardLifecycle, cardUid
+  return self.cardLifecycle:GetInPoolByUid(cardUid)
 end
 
 function BattlePanelCardUI:FindCardItemByUid(cardUid)
-  do return self.cardLifecycle.FindByUid, self.cardLifecycle end
-  return self.cardLifecycle.FindByUid, self.cardLifecycle, cardUid
+  return self.cardLifecycle:FindByUid(cardUid)
 end
 
 function BattlePanelCardUI:IsCardItemInMap(cardItem)
-  do return self.cardLifecycle.IsInMap, self.cardLifecycle end
-  return self.cardLifecycle.IsInMap, self.cardLifecycle, cardItem
+  return self.cardLifecycle:IsInMap(cardItem)
 end
 
 function BattlePanelCardUI:IsHandReturnAnimState(animState)
-  do return self.cardLifecycle.IsHandReturnAnim, self.cardLifecycle end
-  return self.cardLifecycle.IsHandReturnAnim, self.cardLifecycle, animState
+  return self.cardLifecycle:IsHandReturnAnim(animState)
 end
 
 function BattlePanelCardUI:ClearPutbackCardItemByUid(cardUid)
@@ -734,23 +731,27 @@ function BattlePanelCardUI:CheckResetHandCard()
   local removeCards = {}
   for cardData, cardItem in pairs(self.cardItemMap) do
     if not self:IsUsingCardItem(cardItem) then
-      local uid = cardItem.card.value and cardItem.card.value.uid
-      local isInNoState = not cardItem:IsInAnyAnimState()
-      local isSelectInit = cardData.deck == bc.CardDeck.SelectInitDeck
-      if isSelectInit then
-        return
-      end
-      if uid then
-        if not handCardMap[uid] then
-          if not bg.isReplay or not cardItem:IsInAnyAnimState() then
-            table.insert(removeCards, cardData)
-          end
-        elseif isInNoState and not isNeedRelayout and cardItem:GetHandIndex() then
-          local pos = self.sector:GetSectionPoint(cardItem:GetHandIndex())
-          local curPos = cardItem:GetPos()
-          local deltaX = pos.x - curPos.x
-          if deltaX > 0.01 or deltaX < -0.01 then
-            isNeedRelayout = true
+      if IsNil(cardItem.rootRectTransform) then
+        table.insert(removeCards, cardData)
+      else
+        local uid = cardItem.card.value and cardItem.card.value.uid
+        local isInNoState = not cardItem:IsInAnyAnimState()
+        local isSelectInit = cardData.deck == bc.CardDeck.SelectInitDeck
+        if isSelectInit then
+          return
+        end
+        if uid then
+          if not handCardMap[uid] then
+            if not bg.isReplay or not cardItem:IsInAnyAnimState() then
+              table.insert(removeCards, cardData)
+            end
+          elseif isInNoState and not isNeedRelayout and cardItem:GetHandIndex() then
+            local pos = self.sector:GetSectionPoint(cardItem:GetHandIndex())
+            local curPos = cardItem:GetPos()
+            local deltaX = pos.x - curPos.x
+            if deltaX > 0.01 or deltaX < -0.01 then
+              isNeedRelayout = true
+            end
           end
         end
       end
@@ -1087,8 +1088,7 @@ function BattlePanelCardUI:AddNewCard(cards, deckSnapshot)
       end
       return self._newCardList
     end, function()
-      do return bg.battlePanel.GetUIVisible end
-      return bg.battlePanel.GetUIVisible, bg.battlePanel
+      return bg.battlePanel:GetUIVisible()
     end)
   end
   if bg.battlePanel:GetUIVisible() then
@@ -1236,23 +1236,34 @@ function BattlePanelCardUI:CardFlyToDrawDeck(card, cardItem, deck)
   if not destGo then
     return
   end
+  if not cardItem or IsNil(cardItem.rootRectTransform) then
+    return
+  end
   local cardTransform = cardItem.rootRectTransform
   local destWorldPos = destGo.transform.position
   local destLocalPos = cardTransform.parent:InverseTransformPoint(destWorldPos)
   self.insertingCards = self.insertingCards or {}
+  for i = #self.insertingCards, 1, -1 do
+    local staleCard = self.insertingCards[i]
+    if not staleCard or IsNil(staleCard.rootRectTransform) then
+      table.remove(self.insertingCards, i)
+    end
+  end
   table.insert(self.insertingCards, cardItem)
   local insertingCount = #self.insertingCards
   local startX = -insertingCount * cardWidth / 2 + cardWidth / 2
   for index, insertCard in ipairs(self.insertingCards) do
     local transForm = insertCard.rootRectTransform
-    local cardX = startX + (index - 1) * cardWidth
-    if index == #self.insertingCards then
-      transForm.localPosition = Vector3(cardX, 600, 0)
-    elseif not insertCard._isMiddle then
-      if insertCard._shiftXTween then
-        insertCard._shiftXTween:Kill()
+    if not IsNil(transForm) then
+      local cardX = startX + (index - 1) * cardWidth
+      if index == #self.insertingCards then
+        transForm.localPosition = Vector3(cardX, 600, 0)
+      elseif not insertCard._isMiddle then
+        if insertCard._shiftXTween then
+          insertCard._shiftXTween:Kill()
+        end
+        insertCard._shiftXTween = transForm:DOLocalMoveX(cardX, 0.2)
       end
-      insertCard._shiftXTween = transForm:DOLocalMoveX(cardX, 0.2)
     end
   end
   if bg.isPVE then
@@ -1733,6 +1744,7 @@ function BattlePanelCardUI:OnSelectCards(data)
   properties.desc = data.desc and LT.Textf(data.desc, selectNum)
   properties.cancelable = data.cancelable
   properties.enchantTid = data.enchantTid
+  properties.skillConfigId = data.skillConfigId
   self.opMode.value = rc.OpMode.Inspect
   properties.callback = onSelectComplete
   self:PutBackPreviewCard()
@@ -1845,11 +1857,32 @@ function BattlePanelCardUI:ResetCheckCard(isPutBack)
 end
 
 function BattlePanelCardUI:CheckCardInit(cardItem)
+  if not cardItem and self.checkCard and self.checkCardState == CommonDefine.CardCheck.Display then
+    self:ForceRestoreDisplayHandCard(self.checkCard)
+  end
   self:SetCheckCard(cardItem)
   self.checkCardState = CommonDefine.CardCheck.None
   if not cardItem then
     self:HideCardDetail()
   end
+end
+
+function BattlePanelCardUI:ForceRestoreDisplayHandCard(cardItem)
+  if not cardItem or self:IsUsingCardItem(cardItem) then
+    return
+  end
+  if cardItem.canvasGroup and not IsNil(cardItem.canvasGroup) then
+    DOTween.Kill(cardItem.canvasGroup)
+    cardItem.canvasGroup.alpha = 1
+  end
+  if cardItem.HideCannotReason then
+    cardItem:HideCannotReason()
+  end
+  if cardItem.RestoreCardBaseVisible then
+    cardItem:RestoreCardBaseVisible()
+  end
+  self:SetCardAnimState(cardItem, CommonDefine.CardAnim.CardDisplayBack)
+  self:ResetSiblingIndex()
 end
 
 function BattlePanelCardUI:CheckCardDisplay(cardItem)
@@ -2049,6 +2082,26 @@ function BattlePanelCardUI:OnTouchCanceled(cardItem)
   self:PutbackCard(cardItem, true, true)
 end
 
+function BattlePanelCardUI:_GetGamepadPointerData(screenPos)
+  if not self._gamepadPointerData then
+    self._gamepadPointerData = PointerEventData(CS.UnityEngine.EventSystems.EventSystem.current)
+  end
+  self._gamepadPointerData.position = screenPos
+  return self._gamepadPointerData
+end
+
+function BattlePanelCardUI:_OnGamepadInfo(screenPos)
+  local pointerData = self:_GetGamepadPointerData(screenPos)
+  local cardItem = self:GetPointerCardItem(pointerData)
+  if cardItem then
+    self:CheckCardDisplay(cardItem)
+  end
+end
+
+function BattlePanelCardUI:_OnGamepadCancel()
+  self:CancelActiveCardDrag()
+end
+
 function BattlePanelCardUI:GetLocalTouchPoint(position)
   local localPos = ScreenToLocalPos(position, self.deckRectTransform, self.deckRectTransform)
   return localPos
@@ -2091,8 +2144,7 @@ function BattlePanelCardUI:GetCardPosAndAngle(uid)
 end
 
 function BattlePanelCardUI:GetCardPosByAngle(angle)
-  do return self.sector.GetPointByAngle, self.sector end
-  return self.sector.GetPointByAngle, self.sector, angle
+  return self.sector:GetPointByAngle(angle)
 end
 
 function BattlePanelCardUI:GetCardItemByUid(cardUid, createIfNone)
@@ -2202,6 +2254,7 @@ function BattlePanelCardUI:OnUnbind()
   end
   self._cachedCardFlyUidMap = nil
   self.battleCardPool:Clear()
+  VirtualCursorManager.Instance:Hide()
   Super.OnUnbind(self)
   bg.SendBattleEvent(rc.BattleEvent.BattleUIClose, self.__name)
 end

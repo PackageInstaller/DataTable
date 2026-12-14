@@ -85,13 +85,11 @@ function State:CheckTransition(input)
 end
 
 function State:ToString()
-  do return self.Identifier.ToString end
-  return self.Identifier.ToString, self.Identifier
+  return self.Identifier:ToString()
 end
 
 function State:State(state)
-  do return self.OwnerFsm.AddOrGetState, self.OwnerFsm end
-  return self.OwnerFsm.AddOrGetState, self.OwnerFsm, state
+  return self.OwnerFsm:AddOrGetState(state)
 end
 
 function State:OnStateChanged(e)
@@ -100,8 +98,7 @@ function State:OnStateChanged(e)
 end
 
 function State:TransitionTo(state)
-  do return self.AddOrGetTransition, self end
-  return self.AddOrGetTransition, self, state
+  return self:AddOrGetTransition(state)
 end
 
 function State:OnEnter(enter)

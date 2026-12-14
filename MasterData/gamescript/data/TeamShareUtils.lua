@@ -65,8 +65,7 @@ function TeamShareUtils.IsValidCode(code)
 end
 
 function TeamShareUtils.IsMultipleCode(code)
-  do return table.indexof, MultipleStrTable end
-  return table.indexof, MultipleStrTable, code
+  return table.indexof(MultipleStrTable, code)
 end
 
 function TeamShareUtils.Test()

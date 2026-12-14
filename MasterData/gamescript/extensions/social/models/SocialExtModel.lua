@@ -19,8 +19,7 @@ function SocialExtModel:OnReset()
 end
 
 function SocialExtModel:GetRankTypeLevelScore(data)
-  do return string.format, "%s / %s", (LT.Textf("Team_AwakerLevel", data.level or "")) end
-  return string.format, "%s / %s", LT.Textf("Team_AwakerLevel", data.level or ""), data.exp or "", data.level or ""
+  return string.format("%s / %s", LT.Textf("Team_AwakerLevel", data.level or ""), data.exp or "")
 end
 
 function SocialExtModel:GetAwakerLikeRankTid()
@@ -36,8 +35,7 @@ end
 
 function SocialExtModel:GetRankList(rankType, isFriendRank)
   local serverRankType = self:GetReqRankType(rankType, isFriendRank)
-  do return RankModel.Instance.GetRankListData, RankModel.Instance end
-  return RankModel.Instance.GetRankListData, RankModel.Instance, serverRankType
+  return RankModel.Instance:GetRankListData(serverRankType)
 end
 
 function SocialExtModel:GetRankTypeList()

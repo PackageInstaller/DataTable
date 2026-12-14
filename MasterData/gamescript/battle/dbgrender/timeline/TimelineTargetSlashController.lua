@@ -142,8 +142,7 @@ function TimelineTargetSlashController:_GetTransformPath(tf, maxDepth)
     t = t.parent
     depth = depth - 1
   end
-  do return table.concat, parts end
-  return table.concat, parts, "/", t.name or "nil"
+  return table.concat(parts, "/")
 end
 
 function TimelineTargetSlashController:_ComputeRootOffsetFromBodyChild(target)
@@ -504,8 +503,7 @@ function TimelineTargetSlashController:_ComputePhaseSignature(targets)
     table.insert(parts, string.format("%s:%d", tostring(uid), rid))
   end
   table.sort(parts)
-  do return string.format, "%s|%d|%s", sceneKey, rCount, table.concat(parts, ",") end
-  return string.format, "%s|%d|%s", sceneKey, rCount, table.concat(parts, ",")
+  return string.format("%s|%d|%s", sceneKey, rCount, table.concat(parts, ","))
 end
 
 function TimelineTargetSlashController:_ParseParam(param)

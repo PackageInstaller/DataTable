@@ -11,8 +11,7 @@ function BattleTimeline.Preload(assetPath, poolRoot)
 end
 
 function BattleTimeline.Get(assetPath)
-  do return Pool.GetWithTag, BattleTimeline, assetPath end
-  return Pool.GetWithTag, BattleTimeline, assetPath, bg.battleScene.factoryLayer
+  return Pool.GetWithTag(BattleTimeline, assetPath, bg.battleScene.factoryLayer)
 end
 
 function BattleTimeline.Clear(assetPath)

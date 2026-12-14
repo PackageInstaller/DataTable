@@ -309,6 +309,12 @@ function UICompItemDetailTipsItemBase:_SetAttr(uiName, uiValue, attr)
   end
 end
 
+local function _PropEntryResource(go)
+  local ui = UI_Awaker_Item_EntryResource(go)
+  ui.Image_Rec_Attr = UI_Team_Item_Prop_DetailResource(go).Image_Rec_Attr
+  return ui
+end
+
 function UICompItemDetailTipsItemBase:_AddTrinkAttrComp(obj, attr, isMainAttr)
   if not obj then
     return
@@ -335,10 +341,16 @@ function UICompItemDetailTipsItemBase:_AddTrinkAttrComp(obj, attr, isMainAttr)
   local itemData = {
     showAttr = showAttr,
     clientAttr = attr,
-    resourceCls = UI_Awaker_Item_EntryResource,
+    resourceCls = _PropEntryResource,
     useDefaultIcon = true,
     useOriginDemical = true
   }
+  local recAwakerTid = TrinketBindModel.Instance:GetCurAwakerTid()
+  if 0 == recAwakerTid then
+    recAwakerTid = AwakerTrinketExtModel.Instance:GetCurAwakerTid()
+  end
+  local recAttrTidMap = AwakerTrinketDataUtils.GetRecommendAttrTidMap(recAwakerTid)
+  itemData.showRecAttr = recAttrTidMap[attr.tid] == true
   if self.itemData.level and isMainAttr then
     itemData.level = "+" .. self.itemData.level
   end
@@ -395,7 +407,11 @@ function UICompItemDetailTipsItemBase:_RefreshBase()
   self:SetImage(self.ui.Image_Icon, BagItemDetailsModel.Instance:GetItemIcon(self.itemData))
   self:SetText(self.ui.Text_Name, ItemDataUtils.GetItemName(self.itemData.tid))
   self:SetText(self.ui.Text_Type, ItemDataUtils.GetItemSubTypeName(self.itemData.tid))
-  self:SetText(self.ui.Text_Possess, LT.Textf("CommonTipsOwnedText", ItemDataUtils.GetItemNum(self.itemData.tid) or 0))
+  local possessText = ""
+  if self.itemType ~= ItemType.Weapon then
+    possessText = LT.Textf("CommonTipsOwnedText", UICurrencyUtils.FormatTradeNum(ItemDataUtils.GetItemNum(self.itemData.tid) or 0))
+  end
+  self:SetText(self.ui.Text_Possess, possessText)
   local textColor = ItemDataUtils.IsBoundTrinketTips(self.itemData.uid) and "#000000" or "#ffffff"
   self:SetTextColorByHtml(self.ui.Text_Name, textColor)
   self:SetTextColorByHtml(self.ui.Text_Type, textColor)

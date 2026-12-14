@@ -1,5 +1,4 @@
-do return Vue.reactive end
-return Vue.reactive, {
+return Vue.reactive({
   loginAddress = "",
   loginPort = 0,
   serverName = "",
@@ -11,4 +10,4 @@ return Vue.reactive, {
   roleId = 0,
   actorLoginResponse = {},
   rpcRequest = false
-}, {}
+})

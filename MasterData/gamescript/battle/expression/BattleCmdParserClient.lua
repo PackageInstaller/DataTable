@@ -87,8 +87,7 @@ function BattleCmdParserClient:__GetValueByCmd(cmdStr)
     cmdStr = cmdStr or "nil"
     
     function cmdFunc()
-      do return (LoadFuncUtils.GetFunc(cmdStr)) end
-      return LoadFuncUtils.GetFunc(cmdStr), fenv
+      return LoadFuncUtils.GetFunc(cmdStr)(fenv)
     end
     
     if not cmdFunc then
@@ -137,8 +136,7 @@ function BattleCmdParserClient:GetValueListByCmd(cmdStr)
     setmetatable(fenv, mt)
     
     function cmdFunc()
-      do return (LoadFuncUtils.GetFunc(cmdStr)) end
-      return LoadFuncUtils.GetFunc(cmdStr), fenv
+      return LoadFuncUtils.GetFunc(cmdStr)(fenv)
     end
     
     assert(cmdFunc, string.format("语法错误:%s", cmdStr))
@@ -173,33 +171,26 @@ function BattleCmdParserClient:EnvMetaFunc(_, key)
   end
   local apiCfg = DT.BattleApi[key]
   if apiCfg.ApiType == bc.ApiType.TARGET then
-    do return self.GenerateTargetsExp, self end
-    return self.GenerateTargetsExp, self, key, nil
+    return self:GenerateTargetsExp(key)
   elseif apiCfg.ApiType == bc.ApiType.FORMULA then
     local formulaStr = apiCfg.Data
-    do return self.GetValueByCmd, self end
-    return self.GetValueByCmd, self, formulaStr
+    return self:GetValueByCmd(formulaStr)
   elseif apiCfg.ApiType == bc.ApiType.CMD_MEMBER then
-    do return self.GetMemberValue, self end
-    return self.GetMemberValue, self, key, formulaStr
+    return self:GetMemberValue(key)
   elseif apiCfg.ApiType == bc.ApiType.CARD then
-    do return self.GenerateTargetsExp, self end
-    return self.GenerateTargetsExp, self, key, formulaStr
+    return self:GenerateTargetsExp(key)
   elseif apiCfg.ApiType == bc.ApiType.GLOBAL_FUNC then
-    do return System.fn, self end
-    return System.fn, self, self[key], formulaStr
+    return System.fn(self, self[key])
   elseif apiCfg.ApiType == bc.ApiType.FUNC then
-    do return System.fn, self end
-    return System.fn, self, self[key], formulaStr
+    return System.fn(self, self[key])
   elseif apiCfg.ApiType == bc.ApiType.GLOBAL_VALUE then
-    do return self.GetGlobalValue, self end
-    return self.GetGlobalValue, self, key, formulaStr
+    return self:GetGlobalValue(key)
   elseif apiCfg.ApiType == bc.ApiType.STASTICS then
-    do return self.GenerateStasticsExp, self end
-    return self.GenerateStasticsExp, self, key, formulaStr
+    return self:GenerateStasticsExp(key)
   elseif apiCfg.ApiType == bc.ApiType.CARD_DECK then
-    do return self.GenerateCardDeckExp, self end
-    return self.GenerateCardDeckExp, self, key, formulaStr
+    return self:GenerateCardDeckExp(key)
+  elseif apiCfg.ApiType == bc.ApiType.FUNC_ATTR or apiCfg.ApiType == bc.ApiType.ATTR or apiCfg.ApiType == bc.ApiType.AWAKER_ATTR or apiCfg.ApiType == bc.ApiType.STATS_ATTR or apiCfg.ApiType == bc.ApiType.CARD_ATTR then
+    return key
   else
     Logger.Warn("GetCmdValue failed: " .. key .. apiCfg.ApiType)
     return key
@@ -220,8 +211,7 @@ local function GetAvgAttr(attrName)
     return totalValue
   end
   if WorldStageManager.Instance:IsInStage() then
-    do return WorldStageManager.Instance.GetAwakerAvgAttr, WorldStageManager.Instance end
-    return WorldStageManager.Instance.GetAwakerAvgAttr, WorldStageManager.Instance, attrName, totalValue / #awakerList, ipairs(awakerList)
+    return WorldStageManager.Instance:GetAwakerAvgAttr(attrName)
   end
 end
 
@@ -250,8 +240,7 @@ local GlobalValueFunc = {
     if not bg.battleRender then
       return 0
     end
-    do return bg.battleRender.boutMgr.GetBoutNum end
-    return bg.battleRender.boutMgr.GetBoutNum, bg.battleRender.boutMgr
+    return bg.battleRender.boutMgr:GetBoutNum()
   end,
   MonsterNum = function(parser)
     if not bg.battleScene then
@@ -272,8 +261,7 @@ local GlobalValueFunc = {
   end,
   TeamLevel = function(parser)
     if not bg.battleScene then
-      do return end
-      return TeamDataUtils.GetCurTeamLevel, nil, nil, nil, nil, nil, nil, nil, nil
+      return TeamDataUtils.GetCurTeamLevel()
     end
     local awakerList = bg.battleScene:GetPlayerAwakerList()
     local lv = 0
@@ -289,8 +277,7 @@ local GlobalValueFunc = {
     if not bg.battleRender then
       return 0
     end
-    do return bg.battleRender.boutMgr.GetIsExtraBout end
-    return bg.battleRender.boutMgr.GetIsExtraBout, bg.battleRender.boutMgr
+    return bg.battleRender.boutMgr:GetIsExtraBout()
   end,
   money = function(parser)
     if not bg.battleDataCenter or not bg.battleDataCenter.playerDataModel then
@@ -314,34 +301,27 @@ local GlobalValueFunc = {
       return totalAtk
     end
     if WorldStageManager.Instance:IsInStage() then
-      do return WorldStageManager.Instance.GetTeamAtk end
-      return WorldStageManager.Instance.GetTeamAtk, WorldStageManager.Instance, math.ceil(totalAtk / #awakerList), totalAtk / #awakerList, ipairs(awakerList)
+      return WorldStageManager.Instance:GetTeamAtk()
     end
-    do return end
-    return TeamDataUtils.GetCurTeamAtk, WorldStageManager.Instance, math.ceil(totalAtk / #awakerList), totalAtk / #awakerList, ipairs(awakerList)
+    return TeamDataUtils.GetCurTeamAtk()
   end,
   AvgCrit = function(parser)
-    do return GetAvgAttr end
-    return GetAvgAttr, BP.crit
+    return GetAvgAttr(BP.crit)
   end,
   AvgCritDamage = function(parser)
-    do return GetAvgAttr end
-    return GetAvgAttr, BP.crit_damage
+    return GetAvgAttr(BP.crit_damage)
   end,
   AvgDefence = function(parser)
-    do return GetAvgAttr end
-    return GetAvgAttr, BP.def
+    return GetAvgAttr(BP.def)
   end,
   AvgPhysique = function(parser)
-    do return GetAvgAttr end
-    return GetAvgAttr, BP.physique
+    return GetAvgAttr(BP.physique)
   end,
   BoutNum = function(parser)
     if not bg.battleRender then
       return 0
     end
-    do return bg.battleRender.boutMgr.GetBoutNum end
-    return bg.battleRender.boutMgr.GetBoutNum, bg.battleRender.boutMgr
+    return bg.battleRender.boutMgr:GetBoutNum()
   end,
   TeamOccMaster = function(parser)
     if bg.battleScene then
@@ -359,11 +339,9 @@ local GlobalValueFunc = {
       return totalAtk
     end
     if WorldStageManager.Instance:IsInStage() then
-      do return WorldStageManager.Instance.GetAwakerAvgAttr, WorldStageManager.Instance end
-      return WorldStageManager.Instance.GetAwakerAvgAttr, WorldStageManager.Instance, BP.occupation_master, totalAtk / #awakerList, ipairs(awakerList)
+      return WorldStageManager.Instance:GetAwakerAvgAttr(BP.occupation_master)
     end
-    do return end
-    return TeamDataUtils.GetTeamOccMaster, WorldStageManager.Instance, BP.occupation_master, totalAtk / #awakerList, ipairs(awakerList)
+    return TeamDataUtils.GetTeamOccMaster()
   end,
   StageStar = function(parser)
     return 0
@@ -372,8 +350,7 @@ local GlobalValueFunc = {
     if not bg.battleRender then
       return
     end
-    do return bg.battleRender.boutMgr.GetCamp end
-    return bg.battleRender.boutMgr.GetCamp, bg.battleRender.boutMgr
+    return bg.battleRender.boutMgr:GetCamp()
   end,
   CurrentCmdTargetCount = function(parser)
     return 0
@@ -388,8 +365,7 @@ local GlobalValueFunc = {
     return bg.battleScene ~= nil
   end,
   GetAwakerByID = function(parser, awakerTid)
-    do return parser.GetAwakerByID, parser end
-    return parser.GetAwakerByID, parser, awakerTid
+    return parser:GetAwakerByID(awakerTid)
   end
 }
 
@@ -414,15 +390,13 @@ function BattleCmdParserClient:GetGlobalValue(key)
     end
   end
   if GlobalValueFunc[key] then
-    do return GlobalValueFunc[key] end
-    return GlobalValueFunc[key], self, self, self.state.stateParams[argIndex], string.replace(key, "StateArg", "", true)
+    return GlobalValueFunc[key](self)
   end
 end
 
 local TargetFunc = {
   PlayerRole = function(parser)
-    do return parser.GetPlayerRole end
-    return parser.GetPlayerRole, parser
+    return parser:GetPlayerRole()
   end,
   CmdCaster = function(parser)
     local target = parser:GetAwaker() or parser:GetPlayerRole()
@@ -432,23 +406,19 @@ local TargetFunc = {
     return parser:GetAwaker() or parser:GetPlayerRole()
   end,
   CurCard = function(parser)
-    do return parser.GetCard end
-    return parser.GetCard, parser
+    return parser:GetCard()
   end,
   OwnerCard = function(parser)
-    do return parser.GetCard end
-    return parser.GetCard, parser
+    return parser:GetCard()
   end,
   CurCaster = function(parser)
     return parser:GetAwaker() or parser:GetPlayerRole()
   end,
   StateOwner = function(parser)
-    do return parser.GetStateOwner end
-    return parser.GetStateOwner, parser
+    return parser:GetStateOwner()
   end,
   StateCaster = function(parser)
-    do return parser.GetStateCaster end
-    return parser.GetStateCaster, parser
+    return parser:GetStateCaster()
   end
 }
 
@@ -456,30 +426,26 @@ function BattleCmdParserClient:GetStateOwner()
   local state = self.parserEnv.state
   if not state then
     if self.parserEnv.card then
-      do return self.GetCard, self end
-      return self.GetCard, self, self.parserEnv.card, nil, nil, nil, nil
+      return self:GetCard(self.parserEnv.card)
     end
     local skillConfig = DT.Skill[self.parserEnv.skillId]
     if not skillConfig then
       return
     end
     if string.find(skillConfig.Type[1], "Card") then
-      do return self.VirtualObj, self end
-      return self.VirtualObj, self, {
+      return self:VirtualObj({
         awaker = self:GetAwaker()
-      }, self:GetAwaker(), self, nil
+      })
     end
     return self:GetAwaker() or self:GetPlayerRole()
   end
   if bg.battleScene then
     local ownerUid = state.ownerUid
     if state.stateType == bc.StateType.Awaker or state.stateType == bc.StateType.Role then
-      do return bg.battleDataCenter.GetRoleDataModel, bg.battleDataCenter end
-      return bg.battleDataCenter.GetRoleDataModel, bg.battleDataCenter, ownerUid, self:GetAwaker(), self, nil
+      return bg.battleDataCenter:GetRoleDataModel(ownerUid)
     end
     if state.stateType == bc.StateType.Card then
-      do return bg.battleRender.cardMgr.GetCardByUid, bg.battleRender.cardMgr end
-      return bg.battleRender.cardMgr.GetCardByUid, bg.battleRender.cardMgr, ownerUid, self:GetAwaker(), self, nil
+      return bg.battleRender.cardMgr:GetCardByUid(ownerUid)
     end
   elseif state.ownerData then
     local ownerUid = state.ownerData.uid
@@ -492,27 +458,23 @@ function BattleCmdParserClient:GetStateOwner()
     end
     if "Awaker" == ownerType then
       local awakerData = CopyAwakerDataUtils.GetBattleAwakerData(ownerTid)
-      do return self.GetAwaker, self end
-      return self.GetAwaker, self, awakerData
+      return self:GetAwaker(awakerData)
     end
     if "PlayerRole" == ownerType then
-      do return self.GetPlayerRole end
-      return self.GetPlayerRole, self, self, awakerData
+      return self:GetPlayerRole()
     end
   else
     if self.parserEnv.card then
-      do return self.GetCard, self end
-      return self.GetCard, self, self.parserEnv.card, self.GetPlayerRole, self, self, awakerData
+      return self:GetCard(self.parserEnv.card)
     end
     local skillConfig = DT.Skill[self.parserEnv.skillId]
     if not skillConfig then
       return
     end
     if string.find(skillConfig.Type[1], "Card") then
-      do return self.VirtualObj, self end
-      return self.VirtualObj, self, {
+      return self:VirtualObj({
         awaker = self:GetAwaker()
-      }, self:GetAwaker(), self, awakerData
+      })
     end
     return self:GetAwaker() or self:GetPlayerRole()
   end
@@ -524,8 +486,7 @@ function BattleCmdParserClient:GetStateCaster()
     if not state then
       return
     end
-    do return bg.battleDataCenter.GetRoleDataModel, bg.battleDataCenter end
-    return bg.battleDataCenter.GetRoleDataModel, bg.battleDataCenter, state.castRoleUid, nil
+    return bg.battleDataCenter:GetRoleDataModel(state.castRoleUid)
   else
     local stateData = self.parserEnv.state
     if not stateData then
@@ -535,19 +496,16 @@ function BattleCmdParserClient:GetStateCaster()
     if not awaker then
       self:GetPlayerRole()
     end
-    do return self.GetAwaker, self end
-    return self.GetAwaker, self, awaker
+    return self:GetAwaker(awaker)
   end
 end
 
 function BattleCmdParserClient:GenerateTargets(targetType)
   if TargetFunc[targetType] then
-    do return TargetFunc[targetType] end
-    return TargetFunc[targetType], self, nil
+    return TargetFunc[targetType](self)
   end
   Logger.Warn("GenerateTargets failed: " .. targetType)
-  do return self.GetAwaker end
-  return self.GetAwaker, self, targetType
+  return self:GetAwaker()
 end
 
 function BattleCmdParserClient:GenerateTargetsExp(targetType)
@@ -589,8 +547,7 @@ function BattleCmdParserClient:VirtualObj(obj, exFunc, attrFunc)
             return 0
           end
           if attrFunc and attrFunc[propertyName] then
-            do return end
-            return attrFunc[propertyName]
+            return attrFunc[propertyName]()
           end
           return obj.attrs[propertyName] or 0
         end
@@ -599,21 +556,18 @@ function BattleCmdParserClient:VirtualObj(obj, exFunc, attrFunc)
         if obj[key] then
           return obj[key]
         end
-        do return self.GetAwaker end
-        return self.GetAwaker, self
+        return self:GetAwaker()
       end
       if exFunc and exFunc[key] then
         return exFunc[key]
       end
       if attrFunc and attrFunc[key] then
-        do return end
-        return attrFunc[key], self
+        return attrFunc[key]()
       end
       return obj[key]
     end
   }
-  do return setmetatable, {} end
-  return setmetatable, {}, getter
+  return setmetatable({}, getter)
 end
 
 function BattleCmdParserClient:GetAwaker(originAwaker)
@@ -699,17 +653,14 @@ end
 function BattleCmdParserClient:GetAwakerByID(awakerTid)
   if bg.battleDataCenter then
     local awaker = bg.battleDataCenter:GetAwakerDataModelByCfgId(awakerTid)
-    do return BattleTargetExpClient, self end
-    return BattleTargetExpClient, self, {awaker}, awaker
+    return BattleTargetExpClient(self, {awaker})
   end
-  do return BattleTargetExpClient, self end
-  return BattleTargetExpClient, self, {}, {awaker}, awaker
+  return BattleTargetExpClient(self, {})
 end
 
 function BattleCmdParserClient:GetPlayerRole()
   if bg.battleDataCenter then
-    do return bg.battleDataCenter.GetPlayerRoleDataModel end
-    return bg.battleDataCenter.GetPlayerRoleDataModel, bg.battleDataCenter, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return bg.battleDataCenter:GetPlayerRoleDataModel()
   end
   local playerInfo = DataCenter.playerData.DRole
   local exFunc = {
@@ -719,24 +670,19 @@ function BattleCmdParserClient:GetPlayerRole()
   }
   local attrFunc = {
     TeamAtk = function()
-      do return GlobalValueFunc.TeamAtk end
-      return GlobalValueFunc.TeamAtk, self
+      return GlobalValueFunc.TeamAtk(self)
     end,
     AvgPhysique = function()
-      do return GlobalValueFunc.AvgPhysique end
-      return GlobalValueFunc.AvgPhysique, self
+      return GlobalValueFunc.AvgPhysique(self)
     end,
     AvgDefence = function()
-      do return GlobalValueFunc.AvgDefence end
-      return GlobalValueFunc.AvgDefence, self
+      return GlobalValueFunc.AvgDefence(self)
     end,
     AvgCrit = function()
-      do return GlobalValueFunc.AvgCrit end
-      return GlobalValueFunc.AvgCrit, self
+      return GlobalValueFunc.AvgCrit(self)
     end,
     AvgCritDamage = function()
-      do return GlobalValueFunc.AvgCritDamage end
-      return GlobalValueFunc.AvgCritDamage, self
+      return GlobalValueFunc.AvgCritDamage(self)
     end
   }
   local stageData = WorldStageManager.Instance:GetCurStageData()
@@ -753,8 +699,7 @@ function BattleCmdParserClient:GetPlayerRole()
   end
   
   function exFunc.GetStateLayer(_, stateId)
-    do return StateDataUtils.GetLayer end
-    return StateDataUtils.GetLayer, stateId
+    return StateDataUtils.GetPlayerStateLayer(stateId)
   end
   
   local originPlayer = self:VirtualObj(playerInfo, exFunc, attrFunc)
@@ -764,8 +709,7 @@ end
 function BattleCmdParserClient:GetSkillType()
   local card = self:GetCard()
   if card and card.GetType then
-    do return card.GetType end
-    return card.GetType, card, nil
+    return card:GetType()
   end
   return self:GetSkillConfigTQList("Type") or {}
 end
@@ -775,8 +719,7 @@ function BattleCmdParserClient:IsCardTypeMatch(card, cardTypes)
     return false
   end
   if card.CardTypeMatch then
-    do return card.CardTypeMatch, card end
-    return card.CardTypeMatch, card, cardTypes, nil, nil, nil, nil, nil, nil, nil
+    return card:CardTypeMatch(cardTypes)
   end
   local curTypes
   if card.GetType then
@@ -811,7 +754,27 @@ function BattleCmdParserClient:ShouldSkipNewChaosKeeperskillForStateTag()
   return env.isTrigger or env.noDirectCmd
 end
 
+function BattleCmdParserClient:IsKeeperSkill()
+  local skillTypes = self:GetSkillType() or {}
+  if 0 == #skillTypes then
+    local skillId = self.parserEnv and self.parserEnv.skillId
+    local skillCfg = skillId and DT.Skill[skillId]
+    if skillCfg and skillCfg.Type then
+      skillTypes = BattleUtilServer.GetTQList(skillCfg.Type, 0, 0) or {}
+    end
+  end
+  for _, skillType in ipairs(skillTypes) do
+    if skillType == bc.SkillType.Keeper_Skill or skillType == bc.SkillType.Card_KeeperSkill then
+      return true
+    end
+  end
+  return false
+end
+
 function BattleCmdParserClient:GetNewChaosKeeperskillParams()
+  if not self:IsKeeperSkill() then
+    return 0, 0, 0
+  end
   local player = self:GetPlayerRole()
   if not player then
     return 0, 0, 0
@@ -819,12 +782,6 @@ function BattleCmdParserClient:GetNewChaosKeeperskillParams()
   local is_chaos_type2 = player:GetProperty(BP.is_chaos_type2) or 0
   if 0 == is_chaos_type2 then
     return 0, 0, 0
-  end
-  local skillTypes = self:GetSkillType()
-  for _, skillType in ipairs(skillTypes) do
-    if skillType == bc.SkillType.Card_Potion then
-      return 0, 0, is_chaos_type2
-    end
   end
   local keeperskillAtkPer = player:GetProperty(BP.keeperskill_atk_per) or 0
   local keeperskillDefPer = player:GetProperty(BP.keeperskill_def_per) or 0
@@ -843,8 +800,7 @@ function BattleCmdParserClient:GetUnitFromExp(targetExp)
   if not targetExp.GetTarget then
     return nil
   end
-  do return targetExp.GetTarget end
-  return targetExp.GetTarget, targetExp
+  return targetExp:GetTarget()
 end
 
 function BattleCmdParserClient:GetTargetBeDmgPerMul(target, skillTypes, card)
@@ -892,8 +848,7 @@ function BattleCmdParserClient:GetCurCmdShowDamage(value, paraPlusName, casterEx
     return 0
   end
   local mul = self:GetTargetBeDmgPerMul(target, self:GetSkillType(), self:GetCard())
-  do return math.max, (math.ceil(showDamage * mul)) end
-  return math.max, math.ceil(showDamage * mul), 1, self:GetCard()
+  return math.max(math.ceil(showDamage * mul), 1)
 end
 
 function BattleCmdParserClient:__GetShowDamage(value, paraPlusName)
@@ -1038,8 +993,22 @@ function BattleCmdParserClient:__GetShowDamage(value, paraPlusName)
     keeperskill_atk_per = keeperskillAtkPer,
     is_chaos_type2 = is_chaos_type2
   }
-  do return BattleUtilServer.ShowDamageFormula end
-  return BattleUtilServer.ShowDamageFormula, data, BP.strikecard_damage_plus
+  return BattleUtilServer.ShowDamageFormula(data)
+end
+
+function BattleCmdParserClient:__GetShowFixedDamage(value)
+  local caster = self:GetAwaker() or self:GetPlayerRole()
+  if not caster then
+    return value
+  end
+  local outsidePer = 0
+  local insidePer = 0
+  if not caster.IsRoleType or caster:IsRoleType(bc.RoleType.Awaker, bc.RoleType.Monster) then
+    outsidePer = caster:GetProperty(BP.o_fixedDamage_per) or 0
+    insidePer = caster:GetProperty(BP.i_fixedDamage_per) or 0
+  end
+  local result = value * (1 + outsidePer / 100) * (1 + insidePer / 100)
+  return math.ceil(result - BattleUtilServer.FLOAT_ERROR)
 end
 
 function BattleCmdParserClient:__GetShowBlock(value, paraPlusName)
@@ -1124,8 +1093,7 @@ function BattleCmdParserClient:__GetShowBlock(value, paraPlusName)
     keeperskill_def_per = keeperskillDefPer,
     is_chaos_type2 = is_chaos_type2
   }
-  do return BattleUtilServer.ShowBlockFormula end
-  return BattleUtilServer.ShowBlockFormula, data, caster, BP.awaker_ulti_block_per
+  return BattleUtilServer.ShowBlockFormula(data)
 end
 
 function BattleCmdParserClient:__GetShowHeal(value, paraPlusName)
@@ -1207,8 +1175,7 @@ function BattleCmdParserClient:__GetShowHeal(value, paraPlusName)
     keeperskill_def_per = keeperskillDefPer,
     is_chaos_type2 = is_chaos_type2
   }
-  do return BattleUtilServer.ShowHealFormula end
-  return BattleUtilServer.ShowHealFormula, data, caster, BP.awaker_ulti_heal_per, ipairs(bc.SkillType2HealPer[skillType] or {})
+  return BattleUtilServer.ShowHealFormula(data)
 end
 
 function BattleCmdParserClient:__GetShowUltiEnergy(value)
@@ -1255,8 +1222,7 @@ function BattleCmdParserClient:__GetShowUltiEnergy(value)
     awakerUltiEnergyPlus2 = awakerUltiEnergyPlus2,
     cardUltiEnergyPlus = cardUltiEnergyPlus
   }
-  do return BattleUtilServer.ShowUltiEnergyFormula end
-  return BattleUtilServer.ShowUltiEnergyFormula, data, ipairs(skillTypes)
+  return BattleUtilServer.ShowUltiEnergyFormula(data)
 end
 
 function BattleCmdParserClient:__GetShowPoison(value)
@@ -1298,11 +1264,7 @@ function BattleCmdParserClient:__GetShowPoison(value)
       return v
     end
   })
-  do return BattleUtilServer.PoisonFormula end
-  return BattleUtilServer.PoisonFormula, env, function(t, key)
-    local v = caster:GetProperty(BP[key])
-    return v
-  end, BP.awaker_ulti_state_layer_per_poison
+  return BattleUtilServer.PoisonFormula(env)
 end
 
 function BattleCmdParserClient:__GetShowCounterattack(value)
@@ -1344,11 +1306,7 @@ function BattleCmdParserClient:__GetShowCounterattack(value)
       return v
     end
   })
-  do return BattleUtilServer.CounterattackFormula end
-  return BattleUtilServer.CounterattackFormula, env, function(t, key)
-    local v = caster:GetProperty(BP[key])
-    return v
-  end, BP.awaker_ulti_state_layer_per_counterattack, "awaker_ulti_state_layer_per_counterattack"
+  return BattleUtilServer.CounterattackFormula(env)
 end
 
 function BattleCmdParserClient:__GetShowExhaustion(value)
@@ -1388,11 +1346,7 @@ function BattleCmdParserClient:__GetShowExhaustion(value)
       return v
     end
   })
-  do return BattleUtilServer.ExhaustionFormula end
-  return BattleUtilServer.ExhaustionFormula, env, function(t, key)
-    local v = caster:GetProperty(BP[key])
-    return v
-  end, caster, BP.awaker_ulti_state_layer_per_exhaustion
+  return BattleUtilServer.ExhaustionFormula(env)
 end
 
 function BattleCmdParserClient:__GetShowPower(value)
@@ -1442,11 +1396,7 @@ function BattleCmdParserClient:__GetShowPower(value)
       return v
     end
   })
-  do return BattleUtilServer.PowerFormula end
-  return BattleUtilServer.PowerFormula, env, function(t, key)
-    local v = caster:GetProperty(BP[key])
-    return v
-  end, BP.awaker_ulti_state_layer_per_power
+  return BattleUtilServer.PowerFormula(env)
 end
 
 function BattleCmdParserClient:__GetShowFateCut(value)
@@ -1490,11 +1440,7 @@ function BattleCmdParserClient:__GetShowFateCut(value)
       return v
     end
   })
-  do return BattleUtilServer.CutFormula end
-  return BattleUtilServer.CutFormula, env, function(t, key)
-    local v = caster:GetProperty(BP[key])
-    return v
-  end, bc.SkillType.Card_Skill, bc.SkillType.Card_Defend, bc.SkillType.Card_Extend, bc.SkillType.Card_Strike, BP.awaker_ulti_fixed_state_layer_per_fatecut, "awaker_ulti_fixed_state_layer_per_fatecut"
+  return BattleUtilServer.CutFormula(env)
 end
 
 function BattleCmdParserClient:__GetShowTentaclePower(value)
@@ -1567,11 +1513,7 @@ function BattleCmdParserClient:__GetShowTentaclePower(value)
       return v
     end
   })
-  do return BattleUtilServer.TentacleShowFormula end
-  return BattleUtilServer.TentacleShowFormula, env, function(t, key)
-    local v = caster:GetProperty(BP[key])
-    return v
-  end, BP.awaker_ulti_state_layer_per_TentaclePower, "awaker_ulti_state_layer_per_TentaclePower"
+  return BattleUtilServer.TentacleShowFormula(env)
 end
 
 function BattleCmdParserClient:__GetShowBleed(value)
@@ -1593,26 +1535,19 @@ function BattleCmdParserClient:__GetShowBleed(value)
       return v
     end
   })
-  do return BattleUtilServer.BleedFormula end
-  return BattleUtilServer.BleedFormula, env, function(t, key)
-    local v = caster:GetProperty(BP[key])
-    return v
-  end
+  return BattleUtilServer.BleedFormula(env)
 end
 
 function BattleCmdParserClient:GetAccountPower()
-  do return self.__GetAccountLevelArgByAccoutLevel, self end
-  return self.__GetAccountLevelArgByAccoutLevel, self, "AccountPower"
+  return self:__GetAccountLevelArgByAccoutLevel("AccountPower")
 end
 
 function BattleCmdParserClient:GetAccountDamagePower()
-  do return self.__GetAccountLevelArgByAccoutLevel, self end
-  return self.__GetAccountLevelArgByAccoutLevel, self, "AccountDamagePower"
+  return self:__GetAccountLevelArgByAccoutLevel("AccountDamagePower")
 end
 
 function BattleCmdParserClient:GetSilverKey()
-  do return end
-  return KeeperSkillUtils.GetOwnedSkillCount
+  return KeeperSkillUtils.GetOwnedSkillCount()
 end
 
 function BattleCmdParserClient:Archivenotch()
@@ -1629,23 +1564,19 @@ function BattleCmdParserClient:Archivenotch()
     return 0
   end
   local silverKey = self:GetSilverKey() or 0
-  do return math.min, silverKey end
-  return math.min, silverKey, 50
+  return math.min(silverKey, 50)
 end
 
 function BattleCmdParserClient:GetAccountStageGrow()
-  do return self.__GetAccountLevelArgByAccoutLevel, self end
-  return self.__GetAccountLevelArgByAccoutLevel, self, "StageGrow"
+  return self:__GetAccountLevelArgByAccoutLevel("StageGrow")
 end
 
 function BattleCmdParserClient:GetAccountMethysisPower()
-  do return self.__GetAccountLevelArgByAccoutLevel, self end
-  return self.__GetAccountLevelArgByAccoutLevel, self, "AccountMethysisPower"
+  return self:__GetAccountLevelArgByAccoutLevel("AccountMethysisPower")
 end
 
 function BattleCmdParserClient:GetAccountLevelArgByAccoutLevel(name)
-  do return self.__GetAccountLevelArgByAccoutLevel, self end
-  return self.__GetAccountLevelArgByAccoutLevel, self, name
+  return self:__GetAccountLevelArgByAccoutLevel(name)
 end
 
 function BattleCmdParserClient:__GetAccountLevelArgByAccoutLevel(name)
@@ -1681,8 +1612,38 @@ function BattleCmdParserClient:__GetAccountLevelArgByAccoutLevel(name)
 end
 
 function BattleCmdParserClient:GetAwakerLevelArgByStageLevel(name)
-  do return self.__GetAwakerLevelArgByStageLevel, self end
-  return self.__GetAwakerLevelArgByStageLevel, self, name
+  return self:__GetAwakerLevelArgByStageLevel(name)
+end
+
+local MaxAwakerUpgradeLevel
+
+local function GetMaxAwakerUpgradeLevel()
+  if MaxAwakerUpgradeLevel then
+    return MaxAwakerUpgradeLevel
+  end
+  local max = 0
+  for k in pairs(DT.AwakerUpgrade or {}) do
+    if type(k) == "number" and k > max then
+      max = k
+    end
+  end
+  MaxAwakerUpgradeLevel = max
+  return max
+end
+
+local function GetAwakerUpgradeCfg(level)
+  if not level or level <= 0 then
+    return nil
+  end
+  local cfg = DT.AwakerUpgrade[level]
+  if cfg then
+    return cfg
+  end
+  local maxLevel = GetMaxAwakerUpgradeLevel()
+  if level > maxLevel and maxLevel > 0 then
+    return DT.AwakerUpgrade[maxLevel]
+  end
+  return nil
 end
 
 function BattleCmdParserClient:__GetOutSideStageData()
@@ -1710,7 +1671,7 @@ function BattleCmdParserClient:__GetAwakerLevelArgByStageLevel(name)
     local difficultyCfg = DT.StageDifficulty[difficultyId]
     stageLevel = difficultyCfg and difficultyCfg[StageLevelKey] or stageLevel
   end
-  local cfg = DT.AwakerUpgrade[stageLevel]
+  local cfg = GetAwakerUpgradeCfg(stageLevel)
   if not cfg then
     return 0
   end
@@ -1718,33 +1679,27 @@ function BattleCmdParserClient:__GetAwakerLevelArgByStageLevel(name)
 end
 
 function BattleCmdParserClient:GetStagePower()
-  do return self.__GetAwakerLevelArgByStageLevel, self end
-  return self.__GetAwakerLevelArgByStageLevel, self, "StagePower"
+  return self:__GetAwakerLevelArgByStageLevel("StagePower")
 end
 
 function BattleCmdParserClient:GetStageAtkPower()
-  do return self.__GetAwakerLevelArgByStageLevel, self end
-  return self.__GetAwakerLevelArgByStageLevel, self, "StageAtkPower"
+  return self:__GetAwakerLevelArgByStageLevel("StageAtkPower")
 end
 
 function BattleCmdParserClient:GetStageHpPower()
-  do return self.__GetAwakerLevelArgByStageLevel, self end
-  return self.__GetAwakerLevelArgByStageLevel, self, "StageHpPower"
+  return self:__GetAwakerLevelArgByStageLevel("StageHpPower")
 end
 
 function BattleCmdParserClient:GetStageDefPower()
-  do return self.__GetAwakerLevelArgByStageLevel, self end
-  return self.__GetAwakerLevelArgByStageLevel, self, "StageDefPower"
+  return self:__GetAwakerLevelArgByStageLevel("StageDefPower")
 end
 
 function BattleCmdParserClient:GetResonanceLevel(resonaceId)
-  do return ResonanceDataUtils.GetResonanceLevel end
-  return ResonanceDataUtils.GetResonanceLevel, resonaceId
+  return ResonanceDataUtils.GetResonanceLevel(resonaceId)
 end
 
 function BattleCmdParserClient:GetTeamSkillMultiplier()
-  do return self.__GetAwakerLevelArgByAwakerAvgLevel, self end
-  return self.__GetAwakerLevelArgByAwakerAvgLevel, self, "SkillMultiplier"
+  return self:__GetAwakerLevelArgByAwakerAvgLevel("SkillMultiplier")
 end
 
 function BattleCmdParserClient:GetAwakerNormalUltiCost(awakerId)
@@ -1783,13 +1738,12 @@ function BattleCmdParserClient:GetAwakerNormalUltiCost(awakerId)
 end
 
 function BattleCmdParserClient:GetAwakerLevelArgByAwakerAvgLevel(name)
-  do return self.__GetAwakerLevelArgByAwakerAvgLevel, self end
-  return self.__GetAwakerLevelArgByAwakerAvgLevel, self, name
+  return self:__GetAwakerLevelArgByAwakerAvgLevel(name)
 end
 
 function BattleCmdParserClient:__GetAwakerLevelArgByAwakerAvgLevel(name)
   local level = AttrUtils.GetAwakersAccountLvBattleCurve(DataCenter.teamData.Team.awakerTids) or 1
-  local cfg = DT.AwakerUpgrade[level]
+  local cfg = GetAwakerUpgradeCfg(level)
   if not cfg then
     return 0
   end
@@ -1817,7 +1771,7 @@ function BattleCmdParserClient:GetAwakerLevelPower()
     return 0
   end
   local level = self.awakerData.level
-  local cfg = DT.AwakerUpgrade[level]
+  local cfg = GetAwakerUpgradeCfg(level)
   if not cfg then
     return 0
   end
@@ -1825,18 +1779,16 @@ function BattleCmdParserClient:GetAwakerLevelPower()
 end
 
 function BattleCmdParserClient:GetTeamSkillMultiplier()
-  do return self.__GetAwakerLevelArgByAwakerAvgLevel, self end
-  return self.__GetAwakerLevelArgByAwakerAvgLevel, self, "SkillMultiplier"
+  return self:__GetAwakerLevelArgByAwakerAvgLevel("SkillMultiplier")
 end
 
 function BattleCmdParserClient:GetAwakerLevelArgByAwakerAvgLevel(name)
-  do return self.__GetAwakerLevelArgByAwakerAvgLevel, self end
-  return self.__GetAwakerLevelArgByAwakerAvgLevel, self, name
+  return self:__GetAwakerLevelArgByAwakerAvgLevel(name)
 end
 
 function BattleCmdParserClient:__GetAwakerLevelArgByAwakerAvgLevel(name)
   local level = TeamDataUtils.GetCurTeamLevel()
-  local cfg = DT.AwakerUpgrade[level]
+  local cfg = GetAwakerUpgradeCfg(level)
   if not cfg then
     return 0
   end
@@ -1859,8 +1811,7 @@ function BattleCmdParserClient:__GetAttackTimes(value)
     damagetimes_plus = caster:GetProperty(BP.damagetimes_plus),
     damagetimes_per = caster:GetProperty(BP.damagetimes_per)
   }
-  do return BattleUtilServer.AttackTimesFormula end
-  return BattleUtilServer.AttackTimesFormula, data, BP.damagetimes_per
+  return BattleUtilServer.AttackTimesFormula(data)
 end
 
 function BattleCmdParserClient:SetParserEnv(key, value)
@@ -1885,8 +1836,7 @@ function BattleCmdParserClient:GetAwakerList(campTag, aliveTag)
       end
     end
   end
-  do return BattleTargetExpClient, self end
-  return BattleTargetExpClient, self, targets, ipairs(roleList)
+  return BattleTargetExpClient(self, targets)
 end
 
 function BattleCmdParserClient:GetAwakerCountBySchool(schoolType)
@@ -1902,8 +1852,7 @@ function BattleCmdParserClient:GetAwakerCountBySchool(schoolType)
 end
 
 function BattleCmdParserClient:Random(l, r)
-  do return math.random, l end
-  return math.random, l, r
+  return math.random(l, r)
 end
 
 return BattleCmdParserClient

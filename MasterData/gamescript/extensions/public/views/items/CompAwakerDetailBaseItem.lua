@@ -67,7 +67,7 @@ function CompAwakerDetailBaseItem:_InitAwakerUIElement()
   end
   self:SetText(self.ui.Text_Skill_01, levelDesc)
   if self.ui.Image_AwakerFavor then
-    local showFavor = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, awakerData)
+    local showFavor = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, awakerData, FavorabilityVisualUtils.IsOtherPlayerAwakerData(awakerData))
     self:SetActive(self.ui.Image_AwakerFavor, showFavor)
   end
 end
@@ -115,7 +115,7 @@ function CompAwakerDetailBaseItem:_InitTrinketUIElement()
         return
       end
       if table.next(self.data.trinketDatas) then
-        UIManager.Instance:Reopen(Urls.TrinketGroupDetailTipsView, self.data.trinketDatas)
+        UIManager.Instance:Reopen(Urls.TrinketGroupDetailTipsView, self.data.trinketDatas, AwakerTrinketDataUtils.GetSnapshotBoundTrinkets(self.data.awakerData))
       end
     end
   }

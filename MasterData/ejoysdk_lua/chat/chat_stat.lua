@@ -126,8 +126,7 @@ end
 
 local function on_connect_check_duration_end(socket_id)
   local duration_key = get_connect_duration_key(socket_id)
-  do return on_duration_cache_end end
-  return on_duration_cache_end, duration_key
+  return on_duration_cache_end(duration_key)
 end
 
 local function on_rpc_check_duration_begin(cmd, session)
@@ -137,8 +136,7 @@ end
 
 local function on_rpc_check_duration_end(cmd, session)
   local duration_key = get_rpc_duration_key(cmd, session)
-  do return on_duration_cache_end end
-  return on_duration_cache_end, duration_key
+  return on_duration_cache_end(duration_key)
 end
 
 function M.stat_connect_start(socket_id)

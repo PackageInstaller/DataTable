@@ -41,8 +41,7 @@ function ActivitySignReceiveMouchetteComp:_OnBindReceiveCount()
     end
     self.ui.Text_Task:SetActive(false)
   end, function()
-    do return self._GetCanReceiveAwakeNum end
-    return self._GetCanReceiveAwakeNum, self
+    return self:_GetCanReceiveAwakeNum()
   end)
 end
 

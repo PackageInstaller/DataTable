@@ -17,8 +17,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "斗兽场祭祀台"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "游商的背包"
+  },
+  ShopType_152467_ShopName = {
     Text = "临时文本"
+  },
+  ShopType_153909_ShopName = {
+    Text = "斗兽场祭祀台"
   },
   ShopType_18651_ShopName = {
     Text = "融珠兑换"

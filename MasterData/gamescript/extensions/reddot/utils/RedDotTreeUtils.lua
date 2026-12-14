@@ -151,6 +151,18 @@ function RedDotTreeUtils.GetGuideNoteSidebarRedDotTree(args)
   local rst = RedDotSequenceFlow(DynamicRedDotID.GuideNoteSidebarTab, "密境手记侧栏页签")
   if moduleType then
     rst:AddChild(RedDotGuideNoteSidebarWork(moduleType))
+    if moduleType == GuideNoteDefine.ModuleType.DailyActivity then
+      rst:AddChild(RedDotGuideNoteSidebarWork(GuideNoteDefine.ModuleType.WeeklyActivity))
+    end
+  end
+  return rst
+end
+
+function RedDotTreeUtils.GetGuideNoteSubTabRedDotTree(args)
+  local moduleType = args and args.moduleType
+  local rst = RedDotSequenceFlow(DynamicRedDotID.GuideNoteSubTab, "密境手记任务面板二级tab")
+  if moduleType then
+    rst:AddChild(RedDotGuideNoteSidebarWork(moduleType))
   end
   return rst
 end
@@ -314,6 +326,30 @@ function RedDotTreeUtils.GetDynamicFuncNewRedDotTree(func)
   return rst
 end
 
+function RedDotTreeUtils.GetPvpCareerLevelRewardRedDotTree(args)
+  local rst = RedDotOrFlow(DynamicRedDotID.PvpCareerLevelReward, "PVP生涯等级奖励红点")
+  rst:AddChild(RedDotPvpCareerLevelWork(args))
+  return rst
+end
+
+function RedDotTreeUtils.GetSummonRealmsRedDotTree(args)
+  local rst = RedDotOrFlow(DynamicRedDotID.SummonRealmsEntry, "召唤界域入口红点")
+  rst:AddChild(RedDotSummonRealmsWork(args))
+  return rst
+end
+
+function RedDotTreeUtils.GetSummonPoolListItemRedDotTree(args)
+  local rst = RedDotOrFlow(DynamicRedDotID.SummonPoolListItem, "召唤卡池列表项红点")
+  rst:AddChild(RedDotSummonPoolListItemWork(args))
+  return rst
+end
+
+function RedDotTreeUtils.GetSummonPoolGroupItemRedDotTree(args)
+  local rst = RedDotOrFlow(DynamicRedDotID.SummonPoolGroupItemRed, "召唤卡池组项红点")
+  rst:AddChild(RedDotSummonPoolGroupItemWork(args))
+  return rst
+end
+
 function RedDotTreeUtils.GetMainStageGroupDiffcultyTree(redDotId, difficulty, stageChapterName)
   stageChapterName = stageChapterName and stageChapterName or cd.StageChapterName.StageChapterMorimens
   local rst = RedDotOrFlow(redDotId, "主线章节难度红点")
@@ -330,20 +366,17 @@ end
 
 function RedDotTreeUtils.GetMainStageGroupSimpleRedDotTree(args)
   local stageChapterName = args and args.stageChapterName or cd.StageChapterName.StageChapterMorimens
-  do return RedDotTreeUtils.GetMainStageGroupDiffcultyTree, DynamicRedDotID.MainStageGroupSimpleRedDotEntry, Difficulty.Normal end
-  return RedDotTreeUtils.GetMainStageGroupDiffcultyTree, DynamicRedDotID.MainStageGroupSimpleRedDotEntry, Difficulty.Normal, stageChapterName
+  return RedDotTreeUtils.GetMainStageGroupDiffcultyTree(DynamicRedDotID.MainStageGroupSimpleRedDotEntry, Difficulty.Normal, stageChapterName)
 end
 
 function RedDotTreeUtils.GetMainStageGroupHardRedDotTree(args)
   local stageChapterName = args and args.stageChapterName or cd.StageChapterName.StageChapterMorimens
-  do return RedDotTreeUtils.GetMainStageGroupDiffcultyTree, DynamicRedDotID.MainStageGroupHardRedDotEntry, Difficulty.Hard end
-  return RedDotTreeUtils.GetMainStageGroupDiffcultyTree, DynamicRedDotID.MainStageGroupHardRedDotEntry, Difficulty.Hard, stageChapterName
+  return RedDotTreeUtils.GetMainStageGroupDiffcultyTree(DynamicRedDotID.MainStageGroupHardRedDotEntry, Difficulty.Hard, stageChapterName)
 end
 
 function RedDotTreeUtils.GetMainStageGroupNightmareRedDotTree(args)
   local stageChapterName = args and args.stageChapterName or cd.StageChapterName.StageChapterMorimens
-  do return RedDotTreeUtils.GetMainStageGroupDiffcultyTree, DynamicRedDotID.MainStageGroupNorNightmareRedDotEntry, Difficulty.Super end
-  return RedDotTreeUtils.GetMainStageGroupDiffcultyTree, DynamicRedDotID.MainStageGroupNorNightmareRedDotEntry, Difficulty.Super, stageChapterName
+  return RedDotTreeUtils.GetMainStageGroupDiffcultyTree(DynamicRedDotID.MainStageGroupNorNightmareRedDotEntry, Difficulty.Super, stageChapterName)
 end
 
 function RedDotTreeUtils.GetStageGroupRememberRedDotTree()
@@ -359,9 +392,10 @@ function RedDotTreeUtils.GetStageGroupRedDotTree(args)
   local groupData = CopyMainModel.Instance:GetGroupData(args.stageGroupTid)
   if groupData and groupData.stageList then
     for _, stageData in ipairs(groupData.stageList) do
-      local groupTree = RedDotTreeUtils.GetStageNewRedDotTree({
+      local stageNewArgs = {
         stageTid = stageData.stageID
-      })
+      }
+      local groupTree = args.onlySelfStageNew and RedDotTreeUtils.GetChapterStageNewRedDotTree(stageNewArgs) or RedDotTreeUtils.GetStageNewRedDotTree(stageNewArgs)
       stageGroupTree:AddChild(groupTree)
     end
   end
@@ -400,18 +434,61 @@ end
 
 function RedDotTreeUtils.GetStageGroupStarsProgRedDotTree(args)
   local rst = RedDotOrFlow(DynamicRedDotID.StageGroupGetAwardRedDot, "关卡组星级奖励")
-  rst:AddChild(RedDotStageGroupStarsProgTreeWork(args))
+  local groupIds = RedDotTreeUtils._GetStarsOrAchieveGroupIds(args)
+  for _, groupId in ipairs(groupIds) do
+    rst:AddChild(RedDotStageGroupStarsProgTreeWork({stageGroupTid = groupId}))
+  end
   return rst
 end
 
 function RedDotTreeUtils.GetStageGroupArchivementRedDotTree(args)
   local rst = RedDotOrFlow(DynamicRedDotID.StageGroupGetAwardRedDot, "关卡组成就")
-  rst:AddChild(RedDotStageGroupAchievementTreeWork(args))
+  local groupIds = RedDotTreeUtils._GetStarsOrAchieveGroupIds(args)
+  for _, groupId in ipairs(groupIds) do
+    rst:AddChild(RedDotStageGroupAchievementTreeWork({stageGroupTid = groupId}))
+  end
   return rst
+end
+
+function RedDotTreeUtils._GetStarsOrAchieveGroupIds(args)
+  if not args or not args.stageGroupTid then
+    return {}
+  end
+  if args.mergeRelatedAward then
+    local normalGroupId = CopyDataUtils.GetMainCopyNormalGroupId(args.stageGroupTid) or args.stageGroupTid
+    return CopyDataUtils.GetMainCopyAwardRedGroupIds(normalGroupId)
+  end
+  return {
+    args.stageGroupTid
+  }
 end
 
 function RedDotTreeUtils.GetStageNewRedDotTree(args)
   local rst = RedDotOrFlow(ServerRedDotID.StageNewRedDot, "新关卡")
+  rst:AddChild(RedDotStageNewTreeWork(args))
+  local stageTid = args and args.stageTid
+  if stageTid then
+    local stageCfg = DT.Stage[stageTid]
+    local curDifficulty = stageCfg and CopyDataUtils.GetMainCopyDifficultyByGroupId(stageCfg.BelongGroup)
+    local difficulties = {
+      CommonDefine.Difficulty.Normal,
+      CommonDefine.Difficulty.Hard,
+      CommonDefine.Difficulty.Super
+    }
+    for _, difficulty in ipairs(difficulties) do
+      if difficulty ~= curDifficulty then
+        local relatedId = CopyDataUtils.GetRelatedMainCopyStageId(stageTid, difficulty)
+        if relatedId and relatedId ~= stageTid then
+          rst:AddChild(RedDotStageNewTreeWork({stageTid = relatedId}))
+        end
+      end
+    end
+  end
+  return rst
+end
+
+function RedDotTreeUtils.GetChapterStageNewRedDotTree(args)
+  local rst = RedDotOrFlow(DynamicRedDotID.ChapterStageNewRedDot, "章节关卡项新")
   rst:AddChild(RedDotStageNewTreeWork(args))
   return rst
 end
@@ -469,12 +546,10 @@ end
 function RedDotTreeUtils.GetArtCollectionCGTabRedDotTree(args)
   local rst = RedDotOrFlow(DynamicRedDotID.ArtCollectionCGTab, "CG图鉴Toggle红点")
   rst:AddChild(RedDotDefaultRedWork(function()
-    do return RedPointDataUtils.NewCollectionReward end
-    return RedPointDataUtils.NewCollectionReward, args.rewardType
+    return RedPointDataUtils.NewCollectionReward(args.rewardType)
   end))
   rst:AddChild(RedDotDefaultNewWork(function()
-    do return RedPointDataUtils.IsShowCollectionFeature, args.feature, args.page end
-    return RedPointDataUtils.IsShowCollectionFeature, args.feature, args.page, true
+    return RedPointDataUtils.IsShowCollectionFeature(args.feature, args.page, true)
   end))
   return rst
 end
@@ -506,8 +581,7 @@ end
 function RedDotTreeUtils.GetTutorialMainTabRedDotTree(args)
   local rst = RedDotSequenceFlow(DynamicRedDotID.TutorialMainTabRedDot, "教程页签红点")
   rst:AddChild(RedDotDefaultRedWork(function()
-    do return TutorialMainModel.Instance.HasTabReceiveRed, TutorialMainModel.Instance end
-    return TutorialMainModel.Instance.HasTabReceiveRed, TutorialMainModel.Instance, args.tabType
+    return TutorialMainModel.Instance:HasTabReceiveRed(args.tabType)
   end))
   return rst
 end
@@ -515,8 +589,7 @@ end
 function RedDotTreeUtils.GetTutorialMainItemRedDotTree(args)
   local rst = RedDotSequenceFlow(DynamicRedDotID.TutorialMainItemRedDot, "教程列表项红点")
   rst:AddChild(RedDotDefaultRedWork(function()
-    do return TutorialMainModel.Instance.HasItemReceiveRed, TutorialMainModel.Instance end
-    return TutorialMainModel.Instance.HasItemReceiveRed, TutorialMainModel.Instance, args.tid
+    return TutorialMainModel.Instance:HasItemReceiveRed(args.tid)
   end))
   return rst
 end
@@ -524,8 +597,7 @@ end
 function RedDotTreeUtils.GetTutorialMainNextPageRedDotTree(args)
   local rst = RedDotSequenceFlow(DynamicRedDotID.TutorialMainNextPageRedDot, "教程下一页红点")
   rst:AddChild(RedDotDefaultRedWork(function()
-    do return TutorialMainModel.Instance.HasItemReceiveRed, TutorialMainModel.Instance end
-    return TutorialMainModel.Instance.HasItemReceiveRed, TutorialMainModel.Instance, args.tid
+    return TutorialMainModel.Instance:HasItemReceiveRed(args.tid)
   end))
   return rst
 end
@@ -533,8 +605,7 @@ end
 function RedDotTreeUtils.GetTreasureMailEntryRedDotTree()
   local rst = RedDotOrFlow(RedDotID.TreasureMailEntry, "珍藏邮箱入口红点")
   rst:AddChild(RedDotDefaultRedWork(function()
-    do return MailModel.Instance.HasTreasureRed end
-    return MailModel.Instance.HasTreasureRed, MailModel.Instance
+    return MailModel.Instance:HasTreasureRed()
   end))
   return rst
 end

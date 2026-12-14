@@ -84,8 +84,7 @@ end
 function M.sync_call(fn_name, ...)
   local func = _ejoysdk[fn_name]
   if nil ~= func then
-    do return func, ... end
-    return func, ...
+    return func(...)
   end
   return nil
 end
@@ -428,13 +427,11 @@ M.WebView = WebView
 
 function WebView.open(url, injection, option, on_js_callback, on_close_callback)
   local EWB = require("ejoysdk_lua.ejoysdk_webview_manager")
-  do return EWB.add_webview, url, injection, option, on_js_callback end
-  return EWB.add_webview, url, injection, option, on_js_callback, on_close_callback
+  return EWB.add_webview(url, injection, option, on_js_callback, on_close_callback)
 end
 
 function WebView.close()
-  do return end
-  return _ejoysdk.webview_close, nil
+  return _ejoysdk.webview_close()
 end
 
 function WebView.remove_cache(url)
@@ -469,22 +466,19 @@ end
 function WebView.show(params)
   params = params or {}
   local parmasString = JSON.encode({type = ACT_WEBVIEW_SHOW, data = params})
-  do return M.sync_call, SYNC_WEBVIEW_OPERATOR end
-  return M.sync_call, SYNC_WEBVIEW_OPERATOR, parmasString
+  return M.sync_call(SYNC_WEBVIEW_OPERATOR, parmasString)
 end
 
 function WebView.hide(params)
   params = params or {}
   local parmasString = JSON.encode({type = ACT_WEBVIEW_HIDE, data = params})
-  do return M.sync_call, SYNC_WEBVIEW_OPERATOR end
-  return M.sync_call, SYNC_WEBVIEW_OPERATOR, parmasString
+  return M.sync_call(SYNC_WEBVIEW_OPERATOR, parmasString)
 end
 
 function WebView.remove_hide_cache(params)
   params = params or {}
   local parmasString = JSON.encode({type = ACT_WEBVIEW_REMOVE_HIDE_CACHE, data = params})
-  do return M.sync_call, SYNC_WEBVIEW_OPERATOR end
-  return M.sync_call, SYNC_WEBVIEW_OPERATOR, parmasString
+  return M.sync_call(SYNC_WEBVIEW_OPERATOR, parmasString)
 end
 
 function WebView.update_toolbar(toolbar_config)
@@ -505,8 +499,7 @@ function WebView.capture(callback)
 end
 
 function WebView.is_opened()
-  do return end
-  return _ejoysdk.webview_is_opened, nil
+  return _ejoysdk.webview_is_opened()
 end
 
 function WebView.is_opened_async(cb)
@@ -565,10 +558,9 @@ function M.get_last_openurl_data()
   local last_openurl_data_json = M.sync_call("get_last_openurl_data")
   local last_openurl_data = JSON.safe_decode(last_openurl_data_json)
   if last_openurl_data and last_openurl_data.value and next(last_openurl_data.value) then
-    do return UTILS.deepcopy end
-    return UTILS.deepcopy, {
+    return UTILS.deepcopy({
       last_openurl_data.value
-    }, last_openurl_data.value
+    })
   else
     return {}
   end
@@ -751,13 +743,11 @@ function Toast.show(message, option)
   if option then
     optionString = JSON.encode(option)
   end
-  do return _ejoysdk.toast_open, message or "" end
-  return _ejoysdk.toast_open, message or "", optionString
+  return _ejoysdk.toast_open(message or "", optionString)
 end
 
 function Toast.hide()
-  do return _ejoysdk.toast_open, "" end
-  return _ejoysdk.toast_open, "", "{}"
+  return _ejoysdk.toast_open("", "{}")
 end
 
 local Loading = {}
@@ -773,31 +763,26 @@ function Loading.show()
 end
 
 function Loading.dismiss()
-  do return M.async_call end
-  return M.async_call, "loading_dismiss"
+  return M.async_call("loading_dismiss")
 end
 
 local Sysinfo = {}
 M.Sysinfo = Sysinfo
 
 function Sysinfo.idfa()
-  do return end
-  return _ejoysdk.sysinfo_idfa, nil
+  return _ejoysdk.sysinfo_idfa()
 end
 
 function Sysinfo.device_id()
-  do return end
-  return Sysinfo.idfa, nil
+  return Sysinfo.idfa()
 end
 
 function Sysinfo.idfv()
-  do return end
-  return _ejoysdk.sysinfo_idfv, nil
+  return _ejoysdk.sysinfo_idfv()
 end
 
 function Sysinfo.uuid()
-  do return end
-  return Sysinfo.idfv, nil
+  return Sysinfo.idfv()
 end
 
 local keychain_group_share_name
@@ -864,8 +849,7 @@ end
 
 function Sysinfo.country()
   if _ejoysdk.sysinfo_country then
-    do return end
-    return _ejoysdk.sysinfo_country, nil
+    return _ejoysdk.sysinfo_country()
   else
     return ""
   end
@@ -895,8 +879,7 @@ end
 
 function Sysinfo.time_zone()
   if _ejoysdk.sysinfo_time_zone then
-    do return end
-    return _ejoysdk.sysinfo_time_zone, nil
+    return _ejoysdk.sysinfo_time_zone()
   else
     return ""
   end
@@ -907,8 +890,7 @@ function Sysinfo.set_audio_category(category)
 end
 
 function Sysinfo.get_audio_category()
-  do return end
-  return _ejoysdk.sysinfo_audio_category, nil
+  return _ejoysdk.sysinfo_audio_category()
 end
 
 function Sysinfo.set_audio_options(category, mode, options, _fore_active)
@@ -918,13 +900,11 @@ function Sysinfo.set_audio_options(category, mode, options, _fore_active)
 end
 
 function Sysinfo.open_url(url)
-  do return _ejoysdk.sysinfo_open_url end
-  return _ejoysdk.sysinfo_open_url, url
+  return _ejoysdk.sysinfo_open_url(url)
 end
 
 function Sysinfo.can_open_url(url)
-  do return M.sync_call, "can_open_url" end
-  return M.sync_call, "can_open_url", url
+  return M.sync_call("can_open_url", url)
 end
 
 function Sysinfo.async_can_open_url(url, cb)
@@ -934,8 +914,7 @@ function Sysinfo.async_can_open_url(url, cb)
 end
 
 function Sysinfo.battery()
-  do return end
-  return _ejoysdk.sysinfo_battery, nil
+  return _ejoysdk.sysinfo_battery()
 end
 
 function Sysinfo.battery_v2(cb)
@@ -946,13 +925,11 @@ function Sysinfo.battery_ext(_filter, _cb)
 end
 
 function Sysinfo.launch_battery()
-  do return end
-  return _ejoysdk.sysinfo_launch_battery, nil
+  return _ejoysdk.sysinfo_launch_battery()
 end
 
 function Sysinfo.network_type()
-  do return end
-  return _ejoysdk.sysinfo_network_type, nil
+  return _ejoysdk.sysinfo_network_type()
 end
 
 function Sysinfo.network_type_cache()
@@ -995,18 +972,15 @@ function Sysinfo.app_name()
 end
 
 function Sysinfo.app_version_code()
-  do return end
-  return _ejoysdk.sysinfo_app_version_code, nil
+  return _ejoysdk.sysinfo_app_version_code()
 end
 
 function Sysinfo.app_version_name()
-  do return end
-  return _ejoysdk.sysinfo_app_version_name, nil
+  return _ejoysdk.sysinfo_app_version_name()
 end
 
 function Sysinfo.device_with_android_id()
-  do return end
-  return M.Sysinfo.utdid, nil
+  return M.Sysinfo.utdid()
 end
 
 function Sysinfo.is_passive_mode()
@@ -1038,8 +1012,7 @@ function Sysinfo.hw_machine()
 end
 
 function Sysinfo.get_storage_info()
-  do return M.sync_call end
-  return M.sync_call, "get_storage_info"
+  return M.sync_call("get_storage_info")
 end
 
 function Sysinfo.async_get_storage_info(cb)
@@ -1071,8 +1044,7 @@ function Sysinfo.async_storage(cb)
 end
 
 function Sysinfo.os_version()
-  do return end
-  return _ejoysdk.sysinfo_os_version, nil
+  return _ejoysdk.sysinfo_os_version()
 end
 
 function Sysinfo.install_time()
@@ -1101,13 +1073,11 @@ function Sysinfo.content_size(cb)
 end
 
 function Sysinfo.model()
-  do return end
-  return _ejoysdk.sysinfo_model, nil
+  return _ejoysdk.sysinfo_model()
 end
 
 function Sysinfo.machine()
-  do return end
-  return _ejoysdk.sysinfo_machine, nil
+  return _ejoysdk.sysinfo_machine()
 end
 
 function Sysinfo.brand()
@@ -1115,8 +1085,7 @@ function Sysinfo.brand()
 end
 
 function Sysinfo.package_name()
-  do return end
-  return _ejoysdk.sysinfo_bundleid, nil
+  return _ejoysdk.sysinfo_bundleid()
 end
 
 function Sysinfo.package_type()
@@ -1124,18 +1093,15 @@ function Sysinfo.package_type()
 end
 
 function Sysinfo.screen()
-  do return end
-  return _ejoysdk.sysinfo_screen_size, nil
+  return _ejoysdk.sysinfo_screen_size()
 end
 
 function Sysinfo.is_jailbroken()
-  do return end
-  return _ejoysdk.sysinfo_is_jailbroken, nil
+  return _ejoysdk.sysinfo_is_jailbroken()
 end
 
 function Sysinfo.device_name()
-  do return end
-  return _ejoysdk.sysinfo_device_name, nil
+  return _ejoysdk.sysinfo_device_name()
 end
 
 function Sysinfo.launch_time()
@@ -1154,8 +1120,7 @@ function Sysinfo.run_time_async(_cb)
 end
 
 function Sysinfo.mobile_info()
-  do return end
-  return _ejoysdk.sysinfo_mobile_info, nil
+  return _ejoysdk.sysinfo_mobile_info()
 end
 
 function Sysinfo.mobile_info_async(cb)
@@ -1164,22 +1129,19 @@ end
 
 function Sysinfo.is_vpn_connected()
   if _ejoysdk.is_vpn_connected then
-    do return end
-    return _ejoysdk.is_vpn_connected, nil
+    return _ejoysdk.is_vpn_connected()
   else
     return false
   end
 end
 
 function Sysinfo.get_boot_time()
-  do return end
-  return _ejoysdk.sysinfo_get_boot_time, nil
+  return _ejoysdk.sysinfo_get_boot_time()
 end
 
 function Sysinfo.is_app_install(query_scheme)
   if _ejoysdk.can_open_url then
-    do return _ejoysdk.can_open_url end
-    return _ejoysdk.can_open_url, query_scheme
+    return _ejoysdk.can_open_url(query_scheme)
   else
     return false
   end
@@ -1194,13 +1156,11 @@ function Sysinfo.can_resolve_activity(_package_name, _package_activity_name)
 end
 
 function Sysinfo.get_install_time()
-  do return end
-  return _ejoysdk.sysinfo_get_install_time, nil
+  return _ejoysdk.sysinfo_get_install_time()
 end
 
 function Sysinfo.device_idfv()
-  do return end
-  return _ejoysdk.sysinfo_device_idfv, nil
+  return _ejoysdk.sysinfo_device_idfv()
 end
 
 local ejoyExtInfoStr
@@ -1308,8 +1268,7 @@ function Sysinfo.cpu_monitor_enable()
 end
 
 function Sysinfo.memory()
-  do return M.sync_call end
-  return M.sync_call, "sysinfo_total_memory"
+  return M.sync_call("sysinfo_total_memory")
 end
 
 function Sysinfo.memory_info()
@@ -1397,13 +1356,11 @@ function Sysinfo.get_cpu_max_freq()
 end
 
 function Sysinfo.get_cpu_cores_count()
-  do return M.sync_call end
-  return M.sync_call, "sysinfo_cores_count"
+  return M.sync_call("sysinfo_cores_count")
 end
 
 function Sysinfo.sysinfo_ios_app_on_mac()
-  do return M.sync_call end
-  return M.sync_call, "sysinfo_ios_app_on_mac"
+  return M.sync_call("sysinfo_ios_app_on_mac")
 end
 
 function Sysinfo.get_gpu_info(cb)
@@ -1478,8 +1435,7 @@ function Sysinfo.stop_listen_audio_mute()
 end
 
 function Sysinfo.is_audio_mute_listen_open()
-  do return M.sync_call end
-  return M.sync_call, "is_audio_mute_listen_open"
+  return M.sync_call("is_audio_mute_listen_open")
 end
 
 function Sysinfo.get_screen_refresh_rate(cb)
@@ -1511,8 +1467,7 @@ function Sysinfo.get_device_system()
 end
 
 function Sysinfo.get_device_system_version()
-  do return end
-  return Sysinfo.os_version, nil
+  return Sysinfo.os_version()
 end
 
 function Sysinfo.restart_self()
@@ -1639,8 +1594,7 @@ function _FileCompat.writefile(filename, filedata, append, is_b64)
   if not file then
     _ejoysdk.log("writefile error!!! path = " .. tostring(file_path))
     _ejoysdk.log("error = " .. tostring(error))
-    do return _FileCompat.writefile_fullpath, file_path, filedata end
-    return _FileCompat.writefile_fullpath, file_path, filedata, append_value
+    return _FileCompat.writefile_fullpath(file_path, filedata, append_value)
   end
   file:write(filedata)
   file:close()
@@ -1750,8 +1704,7 @@ end
 _FileCompat.sep = "/"
 
 function _FileCompat.join(path)
-  do return table.concat, path end
-  return table.concat, path, _FileCompat.sep
+  return table.concat(path, _FileCompat.sep)
 end
 
 function _FileCompat.dirname(path)
@@ -1760,8 +1713,7 @@ function _FileCompat.dirname(path)
 end
 
 function _FileCompat.process_rename(src_fullpath, dst_fullpath)
-  do return LUA_FILE.rename, src_fullpath end
-  return LUA_FILE.rename, src_fullpath, dst_fullpath
+  return LUA_FILE.rename(src_fullpath, dst_fullpath)
 end
 
 function _FileCompat.process_batch_rename(map, cb)
@@ -1880,8 +1832,7 @@ function _FileCompat.file_md5(_path)
 end
 
 function _FileCompat.process_md5(file_path)
-  do return _FileCompat.file_md5 end
-  return _FileCompat.file_md5, file_path
+  return _FileCompat.file_md5(file_path)
 end
 
 function _FileCompat.process_batch_md5(file_list, cb)
@@ -2124,18 +2075,7 @@ function HTTP.submit_download_list(list, file_ext, opts, submit_cb, single_cb, s
     list_data = list_str
     _ejoysdk.log("submit_download_list use list cnt:" .. tostring(submit_cnt))
   end
-  do return M.async_call, "submit_download_list", function(ret, code, msg)
-    local code2, msg2
-    if false == ret then
-      code2 = code
-      msg2 = msg
-    end
-    _ejoysdk.log("submit_download_list ret:" .. tostring(ret) .. ", code:" .. tostring(code2) .. ", msg:" .. tostring(msg2))
-    if submit_cb and type(ret) == "boolean" then
-      submit_cb(ret, code2, msg2)
-    end
-  end end
-  return M.async_call, "submit_download_list", function(ret, code, msg)
+  return M.async_call("submit_download_list", function(ret, code, msg)
     local code2, msg2
     if false == ret then
       code2 = code
@@ -2150,9 +2090,7 @@ function HTTP.submit_download_list(list, file_ext, opts, submit_cb, single_cb, s
     file = file_path,
     file_ext = file_ext,
     opts = opts
-  }, function(...)
-    single_header_cb(item_task_id, ...)
-  end
+  })
 end
 
 function HTTP.update_download_priority(task_id_priority_map, cb)
@@ -2318,8 +2256,7 @@ function Media.delete(opt, cb)
 end
 
 function Media.get_record_dir()
-  do return end
-  return _ejoysdk.media_record_dir, nil
+  return _ejoysdk.media_record_dir()
 end
 
 function Media.is_support()
@@ -2512,8 +2449,7 @@ local Sdkinfo = {}
 M.Sdkinfo = Sdkinfo
 
 function Sdkinfo.getSDKVersionName(sdkName)
-  do return M.sync_call, "sdkinfo_get_version_name" end
-  return M.sync_call, "sdkinfo_get_version_name", sdkName
+  return M.sync_call("sdkinfo_get_version_name", sdkName)
 end
 
 function M.qrcode_scan(cb)
@@ -2780,8 +2716,7 @@ function M.is_vibrate_support()
 end
 
 function M.set_app_orientation(orientation)
-  do return M.sync_call, "set_app_orientation" end
-  return M.sync_call, "set_app_orientation", orientation
+  return M.sync_call("set_app_orientation", orientation)
 end
 
 function M.support_webview()
@@ -2793,13 +2728,11 @@ function M.disable_embed_webview()
 end
 
 function M.scroll_log_file(file_name)
-  do return M.sync_call, "scroll_log_file" end
-  return M.sync_call, "scroll_log_file", file_name or ""
+  return M.sync_call("scroll_log_file", file_name or "")
 end
 
 function M.flush_log()
-  do return M.sync_call end
-  return M.sync_call, "flush_log"
+  return M.sync_call("flush_log")
 end
 
 function M.is_log_file_support()

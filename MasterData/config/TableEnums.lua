@@ -115,7 +115,8 @@ local M = {
   },
   Stage_SkipPlot = {
     ["强制播放"] = 0,
-    ["强制忽略"] = 1
+    ["强制忽略"] = 1,
+    ["首通后强制跳过"] = 3
   },
   AwakerPotency_EffectType = {
     ["属性提升"] = "Attr_Promote",
@@ -210,6 +211,11 @@ local M = {
   BattleConfig_SkipPlot = {
     ["强制播放"] = 0,
     ["强制忽略"] = 1
+  },
+  BattleAudioDict_BattleType = {
+    ["小怪"] = "Common",
+    ["精英"] = "Elite",
+    ["首领"] = "Boss"
   },
   State_Owner = {
     ["持有方"] = "StateOwner",

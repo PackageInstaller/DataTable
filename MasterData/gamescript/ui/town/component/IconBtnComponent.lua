@@ -41,8 +41,7 @@ function IconBtnComponent:OnBind(binder)
       end
     end, function()
       if self.redDat then
-        do return RedPointDataUtils.ShowRedPointStateByList end
-        return RedPointDataUtils.ShowRedPointStateByList, DataCenter.redPointData.awaker
+        return RedPointDataUtils.ShowRedPointStateByList(DataCenter.redPointData.awaker)
       end
     end)
   end

@@ -22,8 +22,7 @@ function ActivityShopComp:OnBind(binder)
 end
 
 function ActivityShopComp:_GetBgImage()
-  do return ActivityDataUtils.GetBgImage end
-  return ActivityDataUtils.GetBgImage, self.activityTid
+  return ActivityDataUtils.GetBgImage(self.activityTid)
 end
 
 function ActivityShopComp:_OnBindShopEntry(binder)
@@ -35,14 +34,13 @@ function ActivityShopComp:_OnBindShopEntry(binder)
   self.ui.Btn_Shop:SetActive(true)
   binder:SetImage(self.ui.Image_Currency_01, ItemDataUtils.GetItemIcon(showCurrencyTid))
   binder:BindToText(self.ui.Text_Currency_01, function()
-    do return LT.Text, ItemDataUtils.GetItemNum(showCurrencyTid) end
-    return LT.Text, ItemDataUtils.GetItemNum(showCurrencyTid)
+    return UICurrencyUtils.FormatTopBarCurrencyNum(showCurrencyTid, ItemDataUtils.GetItemNum(showCurrencyTid))
   end)
   binder:BindComponent(UICompRedDotNewVue(self.ui.Red_Shop, RedDotDefine.DynamicRedDotID.ActivityShopEntry, {
     activityTid = self.model.activityTid
   }))
   binder:BindZ1Button(self.ui.Btn_Shop, function()
-    ShopController.Instance:OpenActivityShopView(self.model.activityTid)
+    MainShopController.Instance:OpenActivityShopView(self.model.activityTid)
   end)
 end
 
@@ -139,8 +137,7 @@ function ActivityShopComp:_GetCountDownShow(idx)
     return ""
   end
   local d, h, m = TimeUtils.ConvertTime(countDown)
-  do return LT.Textf, "ActivityTaskGroupOpenCountDownFormat", d, h end
-  return LT.Textf, "ActivityTaskGroupOpenCountDownFormat", d, h, m
+  return LT.Textf("ActivityTaskGroupOpenCountDownFormat", d, h, m)
 end
 
 function ActivityShopComp:OnUnbind()

@@ -58,11 +58,9 @@ function M.isTaobaoInstalled()
   local os = _ejoysdk.os()
   if sdk_infos and sdk_infos[VENDOR_NAME] then
     if "android" == os then
-      do return E.Sysinfo.is_app_install end
-      return E.Sysinfo.is_app_install, "com.taobao.taobao"
+      return E.Sysinfo.is_app_install("com.taobao.taobao")
     elseif "ios" == os then
-      do return E.Sysinfo.is_app_install end
-      return E.Sysinfo.is_app_install, "tbopen:"
+      return E.Sysinfo.is_app_install("tbopen:")
     end
   end
   return false

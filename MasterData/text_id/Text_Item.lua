@@ -717,7 +717,7 @@ Dapat diperoleh dari hadiah penyelesaian pertama level "Atas Nama Patung Lilin".
     Text = "Kepada sahabat tercinta"
   },
   Item_10079_StoryDesc = {
-    Text = "\"Tanpa terasa, kamu sudah pergi begitu lama. \n\nAku masih sering kembali ke hari itu dalam mimpi, rasa sakit di lengan kiri karena luka tembak, halusinasi akibat kehilangan darah, dan kejaran gerombolan tikus yang beringas… \nDi tengah kekacauan itu, kamu muncul mengenakan seragam Mythag, membawaku melarikan diri dari kastil tua yang sudah dipenuhi dengan firasat buruk. \n\nDi akhir mimpi itu, kamu berdiri di samping tempat tidur, memperingatkanku bahwa bagi seorang Penyelidik, kematian selalu menghantui. \nAku sudah tidak bisa membedakan apakah itu kenyataan atau hanya khayalanku. \nSetiap kali seperti ini, aku akan menyentuh lengan kiriku; jika aku bisa merasakan permukaan logam dingin yang halus, maka itulah kenyataan. \n\nNamun, dalam lebih banyak mimpi, aku hanya mencengkeram kehampaan.\""
+    Text = "\"Tanpa disadari, kamu sudah pergi begitu lama.\n\nAku masih sering kembali ke hari itu di dalam mimpi: rasa sakit dari luka tembak di lengan kiri, halusinasi dan kebingungan akibat kehilangan darah, kejaran kawanan tikus yang mengamuk…\nDi tengah kekacauan itu, kamu yang mengenakan seragam sekolah Mythag muncul, membawaku melarikan diri dari kastel kuno yang sudah lama dipenuhi firasat buruk itu.\n\nDi akhir mimpi itu, kamu berdiri di depan ranjang rumah sakit dan memperingatkanku bahwa bagi Penyelidik, kematian selalu membayangi bagai bayangan.\nAku sudah tidak bisa menilai lagi apakah itu kenyataan atau halusinasiku.\nSetiap kali saat seperti ini tiba, aku akan menyentuh lengan kiriku. Jika aku bisa menyentuh permukaan logam yang dingin dan elok itu, maka itulah kenyataan.\n\nNamun di lebih banyak mimpi, aku hanya menggenggam kehampaan.\""
   },
   Item_10080_Desc = {
     Text = "Roda takdir dengan atribut Ketahanan."
@@ -1058,9 +1058,9 @@ Fosil anggrek laut berkepala tinggi. Digunakan untuk meningkatkan level keteramp
   },
   Item_116523_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116523_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1069,7 +1069,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116524_Name = {
     Text = "Pengakuan Dosa"
@@ -1078,16 +1078,16 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116525_Name = {
     Text = "Pengakuan Dosa"
   },
   Item_116526_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116526_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1102,7 +1102,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116528_Name = {
     Text = "Menghormati"
@@ -1111,16 +1111,16 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116529_Name = {
     Text = "Menghormati"
   },
   Item_116530_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116530_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1129,7 +1129,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116531_Name = {
     Text = "Menghormati"
@@ -1138,16 +1138,16 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116532_Name = {
     Text = "Pengakuan Dosa dan Persembahan"
   },
   Item_116533_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116533_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1156,7 +1156,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116534_Name = {
     Text = "Menghormati"
@@ -1165,25 +1165,25 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116535_Name = {
     Text = "Pengakuan Dosa dan Ritual"
   },
   Item_116536_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116536_Name = {
     Text = "Kesetiaan Persembahan"
   },
   Item_116537_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116537_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1192,7 +1192,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116538_Name = {
     Text = "Pengakuan Dosa"
@@ -1201,7 +1201,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116539_Name = {
     Text = "Pengakuan Dosa"
@@ -1210,7 +1210,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116540_Name = {
     Text = "Pengakuan Dosa"
@@ -1219,25 +1219,25 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116541_Name = {
     Text = "Pengakuan Dosa"
   },
   Item_116542_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116542_Name = {
     Text = "Kesetiaan Persembahan"
   },
   Item_116543_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116543_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1246,25 +1246,25 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116544_Name = {
     Text = "Menghormati"
   },
   Item_116545_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116545_Name = {
     Text = "Kesetiaan Persembahan"
   },
   Item_116546_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116546_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1277,9 +1277,9 @@ Minimal jatuh {s1} buah]]
   },
   Item_116548_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116548_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1288,25 +1288,25 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116549_Name = {
     Text = "Pengakuan Dosa"
   },
   Item_116550_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116550_Name = {
     Text = "Kesetiaan Persembahan"
   },
   Item_116551_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116551_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1315,7 +1315,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116552_Name = {
     Text = "Pengakuan Dosa"
@@ -1324,7 +1324,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116553_Name = {
     Text = "Menghormati"
@@ -1333,7 +1333,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116554_Name = {
     Text = "Pengakuan Dosa dan Ritual"
@@ -1342,16 +1342,16 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116555_Name = {
     Text = "Pengakuan Dosa dan Ritual"
   },
   Item_116556_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116556_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1360,16 +1360,16 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116557_Name = {
     Text = "Pengakuan Dosa"
   },
   Item_116558_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116558_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1382,9 +1382,9 @@ Minimal jatuh {s1} buah]]
   },
   Item_116560_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116560_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1393,34 +1393,34 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116561_Name = {
     Text = "Pengakuan Dosa"
   },
   Item_116562_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116562_Name = {
     Text = "Kesetiaan Persembahan"
   },
   Item_116563_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116563_Name = {
     Text = "Kesetiaan Persembahan"
   },
   Item_116564_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116564_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1429,7 +1429,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116565_Name = {
     Text = "Menghormati"
@@ -1438,7 +1438,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116566_Name = {
     Text = "Menghormati"
@@ -1447,7 +1447,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116567_Name = {
     Text = "Pengakuan Dosa dan Ritual"
@@ -1456,16 +1456,16 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116568_Name = {
     Text = "Menghormati"
   },
   Item_116569_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116569_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1474,7 +1474,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116570_Name = {
     Text = "Pengakuan Dosa"
@@ -1483,7 +1483,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116571_Name = {
     Text = "Menghormati"
@@ -1492,16 +1492,16 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116572_Name = {
     Text = "Menghormati"
   },
   Item_116573_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116573_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1510,7 +1510,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116574_Name = {
     Text = "Menghormati"
@@ -1519,7 +1519,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116575_Name = {
     Text = "Pengakuan Dosa dan Ritual"
@@ -1528,16 +1528,16 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116576_Name = {
     Text = "Menghormati"
   },
   Item_116577_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116577_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1546,7 +1546,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116578_Name = {
     Text = "Pengakuan Dosa"
@@ -1555,7 +1555,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116579_Name = {
     Text = "Menghormati"
@@ -1564,7 +1564,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116580_Name = {
     Text = "Menghormati"
@@ -1573,7 +1573,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116581_Name = {
     Text = "Menghormati"
@@ -1582,7 +1582,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116582_Name = {
     Text = "Pengakuan Dosa dan Persembahan"
@@ -1591,7 +1591,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116583_Name = {
     Text = "Menghormati"
@@ -1600,25 +1600,25 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116584_Name = {
     Text = "Pengakuan Dosa"
   },
   Item_116585_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116585_Name = {
     Text = "Kesetiaan Persembahan"
   },
   Item_116586_Desc = {
     Text = [[
-Bukti kesetiaan kepada Pemegang Lampu, wahai orang benar yang murni, nyalakanlah jiwa cahayamu!
+Bukti yang diperlukan atas kesetiaan kepada Pemegang Lampu, wahai orang benar yang suci, nyalakanlah jiwa cahayamu!
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116586_Name = {
     Text = "Kesetiaan Persembahan"
@@ -1627,7 +1627,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116587_Name = {
     Text = "Menghormati"
@@ -1636,7 +1636,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116588_Name = {
     Text = "Pengakuan Dosa dan Upacara"
@@ -1645,7 +1645,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116589_Name = {
     Text = "Pengakuan Dosa dan Ritual"
@@ -1654,7 +1654,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116590_Name = {
     Text = "Menghormati"
@@ -1663,7 +1663,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116591_Name = {
     Text = "Pengakuan Dosa dan Ritual"
@@ -1672,7 +1672,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menyambut Berkah. Bagaimana cara menghapus dosa? Biarkan ia mengalir keluar dari darah.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116592_Name = {
     Text = "Pengakuan dosa dan Ritual"
@@ -1681,7 +1681,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116593_Name = {
     Text = "Menghormati"
@@ -1690,7 +1690,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116594_Name = {
     Text = "Menghormati"
@@ -1699,7 +1699,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116595_Name = {
     Text = "Menghormati"
@@ -1708,7 +1708,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116596_Name = {
     Text = "Menghormati"
@@ -1717,7 +1717,7 @@ Minimal jatuh {s1} buah]]
     Text = [[
 Bukti yang diperlukan untuk menghadap Anak Suci, tunjukkan tekadmu yang merindukan cahaya kepada Anak Suci.
 
-Minimal jatuh {s1} buah]]
+Minimal drop {s1} buah]]
   },
   Item_116597_Name = {
     Text = "Menghormati"
@@ -1953,7 +1953,7 @@ Mendapatkan pakaian ilusi"perayaan nafsu jahat"setelah membuka kunci.
     Text = "Pesta nafsu"
   },
   Item_119690_Desc = {
-    Text = "Pah dah... pah dah...\nSebagai pemburu terbaik dari Yalan, aku sudah terbiasa dengan berbagai lingkungan yang buruk—gurun, hutan hujan, rawa, bahkan di dalam perut raksasa yang penuh dengan asam lambung, tidak ada yang bisa mengguncangkan ketenanganku.\nTetapi entah kenapa, ketika aku merasakan cairan lengket di tubuhku, aku tetap merasa tidak nyaman dan menggoyangkan tubuhku, seolah ini adalah sesuatu yang tidak boleh disentuh oleh manusia.\n \"Anak yang baik... anak yang baik...\"\nApakah aku telah berubah menjadi bayi? Sekarang tidak bisa dipastikan, tetapi yang pasti, tubuhku mengalami perubahan.\nAda sepasang tangan hangat yang mengangkatku dengan lembut, masuk ke dalam pelukan yang mengasuh di belakangku, sementara keinginan yang penuh melilitku, namun hangat seperti air ketuban sehingga membuatku merasa nyaman.\nAku mencoba beberapa kali, akhirnya bisa membuka mata, tetapi pemandangan menakutkan di depanku membuatku secara tidak sadar menggeliat, mencoba membenamkan seluruh tubuhku ke dalam payudara yang penuh.\nItu adalah tanduk yang terjalin dengan tentakel yang berputar, rahang raksasa yang membelah kepalaku secara vertikal, lendir hijau yang terus menetes, aku belum pernah melihat monster menakutkan seperti ini... Aku ingin mengalihkan pandangan, tetapi aku menemukan bahwa aku seolah terpesona, hanya bisa menatap benda cacat di depanku.\nMereka juga menatapku dengan tatapan yang tak teralihkan, aku dengan mudah membaca keinginan mereka terhadap tubuhku dari tatapan itu.\nTapi mengapa... dalam tatapan gila itu, terdapat harapan yang begitu murni?\n \"Anak yang baik... jangan takut...\"\nSuara lembut seperti seorang ibu menggema di telingaku, ada perasaan telapak tangan yang hangat menyentuh seluruh tubuhku, dalam sekejap jiwaku tiba-tiba menjadi tenang, seolah orang di belakangku benar-benar ibuku, dan aku saat ini berada di pelabuhan yang paling aman.\nMeskipun akalku mengatakan bahwa ini tidak mungkin, aku tetap bersikap manja dan menggesekkan diriku pada... tunggu... menggesekkan? Mengatur rambut?\nKetika menyadari sesuatu, aku mencoba menyentuh diriku sendiri, tetapi yang ada di hadapanku bukanlah tanganku yang penuh luka, melainkan kaki domba yang hitam legam.\nAh... ternyata begitu... ternyata inilah penampilan asliku, inilah yang diberikan ibuku...\nKetika aku menyadari hal itu, semua yang tersembunyi di dalam darahku muncul dalam sekejap di hadapku, aku mengerti siapa diriku, misiku, dan... keinginan yang tidak bisa dibendung.\n \"Roar——————!!\"\nAku tidak sabar melompat dari pelukan ibuku, mengeluarkan raungan yang menggelegar, menerobos ke dalam kerumunan saudara-saudaraku.\nAku harus melaksanakan tanggung jawabku, aku harus menjalankan kehendak ibuku.\n\n \"Roar——————————！！！！！！\"\nDengan kehadiranku, semua saudara-saudaraku mengeluarkan raungan penuh semangat bersamaan, suara raungan itu mengguncang langit dan bumi, mengumumkan pembukaan pesta.\nKami menjilat, kami menghimpun, kami menggunakan tentakel besar untuk masuk ke setiap sudut satu sama lain, kemudian saling menggigit dan membiarkan daging dan darah kami bercampur.\nKami berlari ke luar, tanpa pandang bulu menelan semua di depan kami, kami adalah keturunan yang tidak menguntungkan yang diturunkan oleh Bunda ketamakan, karakter utama dari pesta dosa ini.\nTak perlu menahan keinginan kami sendiri, kami telah menghapus cangkang duniawi kami, kami akan menelan dengan bebas, berkembang biak dengan bebas, melepaskan keinginan mulia yang diwariskan dari ibu kami.\nIni adalah pesta yang didedikasikan untuk ibu, kami akan mengubah dunia ini menjadi daging kotor dan darah, menyerahkannya kepada Ibu yang maha tinggi!\n\nThais berdiri di tengah pesta, mendengarkan jeritan dunia yang ditelan.\n \"Tepat seperti itu.\"\nMelihat keturunan yang telah sepenuhnya terjun ke dalam pesta, ibu yang penuh kasih menunjukkan kegilaan yang paling mendalam.\n \"Pergilah, pergi, tidak perlu lagi menyamar dengan benda yang rapuh itu, tunjukkan kepada dunia siapa diri kalian yang sebenarnya!\"\nKain tipis bergetar di udara bersama langkah tarian, mengungkapkan warna madu yang samar.\n \"Kalian adalah utusan yang primordial, kalian tidak perlu pengakuan dari siapapun, kalian tidak perlu lagi menahan keinginanmu yang tidak diakui oleh dunia!\"\nIni adalah tarian yang tidak akan berhenti, ini adalah pesta dosa yang tidak akan berhenti.\n \"Ubah dunia ini, jadikan semuanya saudara dan saudari kalian!\""
+    Text = "Tetes… tetes…\nSebagai pemburu terbaik di Alan, aku sudah lama terbiasa dengan berbagai lingkungan keras—padang pasir, hutan hujan, rawa, bahkan perut binatang raksasa yang penuh dengan asam lambung tidak akan membuatku goyah sedikit pun.\nNamun entah mengapa, saat aku merasakan cairan kental di tubuhku ini, aku masih menggigil tidak nyaman, seolah-olah ini adalah makhluk terkutuk yang sama sekali tidak boleh disentuh oleh manusia.\n\"Anak baik… anak baik…\"\nAku berubah menjadi seorang bayi? Saat ini belum yakin, tetapi yang pasti, tubuhku telah mengalami suatu perubahan.\nSepasang tangan hangat mengangkatku dengan lembut, menenggelamkanku ke dalam pelukan pengasuh di belakangku, sementara gelombang hasrat yang meluap menyelimutiku, namun hangat seperti air ketuban yang menenangkanku.\nAku mencoba beberapa kali dan akhirnya membuka mataku, tetapi pemandangan yang membawa Ketakutan di hadapanku membuatku tanpa sadar menggeliatkan tubuh, berusaha menenggelamkan seluruh badanku ke dalam payudara yang montok.\nItu adalah tanduk dengan tentakel Distortion yang saling bersilangan, mulut raksasa yang membelah kepala secara membujur, cairan lendir hijau yang terus menetes, aku belum pernah melihat monster horor seperti ini… Aku tadinya ingin mengalihkan pandangan, tetapi menyadari diriku seperti kerasukan, hanya bisa menatap tanpa berkedip pada makhluk cacat di depanku.\nMereka juga menatapku tanpa berkedip, aku dengan mudah membaca dari tatapan mereka tentang dambaan mereka terhadap tubuhku.\nTapi mengapa… di dalam tatapan Kegilaan itu, justru ada penantian yang begitu Murni?\n\"Anak manis… jangan takut…\"\nKata-kata selembut seorang ibu terdengar di telingaku, itu adalah sensasi telapak tangan hangat yang membelai seluruh tubuhku, pada saat ini perasaanku mendadak menjadi tenang, seolah-olah orang di belakangku benar-benar ibuku, dan saat ini aku sedang berada di pelabuhan paling aman.\nMeskipun akal sehatku mengatakan ini mustahil, aku tetap dengan manja menggesekkan diriku ke arahnya saat dia membantuku menyisir bulu… tunggu… menyisir bulu?\nMenyadari sesuatu, aku mencoba menyentuh diriku sendiri, tetapi mendapati bahwa yang ada di depan mata bukanlah sepasang tanganku yang penuh luka, melainkan sebuah kuku kambing yang hitam legam.\nAh… begitu rupanya… ternyata inilah wujud asliku yang sebenarnya, inilah yang dianugerahkan ibu kepadaku…\nSaat aku menyadari hal ini, segala sesuatu yang terkubur di bagian terdalam dari garis darahku seketika melayang di depan mataku, aku memahami identitasku, misiku, serta… hasratku yang tidak dapat di-Inhibisi.\n\"Roaaar—!!\"\nAku melompat turun dari pelukan ibu tanpa sabar, mengeluarkan raungan memekakkan telinga, dan menerjang ke tengah saudara-saudari.\nAku harus memenuhi tugasku, aku harus menjalankan kehendak ibu.\n\n\"Roaaar—!!!!!!\"\nSeiring bergabungnya diriku, semua saudara-saudari secara bersamaan melontarkan raungan liar penuh Keseruan, raungan ini mengguncang langit dan bumi, mengumumkan dimulainya perjamuan.\nKami menjilat, kami membelit, kami menggunakan tentakel tebal untuk merasuk ke setiap sudut lawan, lalu saling Gigit, membiarkan Caro satu sama lain melebur bersama.\nKami berlari keluar, melakukan Devour tanpa pandang bulu terhadap semua yang ada di depan mata, kami adalah keturunan terkutuk yang diturunkan oleh Ibu Hasrat Liar, tokoh utama satu-satunya di perjamuan laknat ini.\nTidak perlu menahan hasrat sendiri, kita telah menanggalkan cangkang fana kita, kita akan bebas melakukan Devour, bebas berkembang biak, bebas melepaskan hasrat tertinggi yang diwarisi dari ibu.\nIni adalah perjamuan yang dipersembahkan untuk ibu, kita akan mengubah dunia ini menjadi Caro yang tercemar dan kotor, mempersembahkannya kepada ibu yang tertinggi!\n\nThais berdiri di tengah perjamuan, mendengarkan ratapan dunia yang sedang di-Devour.\n\"Benar, tepat seperti itu.\"\nMelihat keturunan yang telah sepenuhnya masuk ke dalam karnaval, ibu yang penuh kasih memperlihatkan Kegilaan yang paling hakiki.\n\"Pergilah, pergilah, tidak perlu lagi menyamar dengan benda Fragile itu, tunjukkanlah wujud sejati kalian kepada dunia!\"\nKain kasa tipis melayang di udara mengikuti langkah tarian, menampakkan kilasan warna madu yang samar-samar.\n\"Kalian adalah rasul Awal, kalian tidak butuh pengakuan dari siapa pun, kalian tidak perlu lagi menekan hasrat kalian yang tidak diakui oleh dunia sekuler!\"\nIni adalah tarian yang takkan pernah usai, ini adalah perjamuan laknat yang takkan pernah berakhir.\n\"Pergilah dan jadikan seluruh dunia ini menjadi saudara-saudari kalian!\""
   },
   Item_119690_Name = {
     Text = "Pesta nafsu"
@@ -2176,7 +2176,7 @@ Mendapatkan pakaian ilusi "Upacara Pemakaman Cium Paku" setelah dibuka.
     Text = "Keceriaan dalam Kotak"
   },
   Item_122106_StoryDesc = {
-    Text = "\"Orang yang berpuasa sepanjang hari, semoga hadiah ini dapat menghangatkan jiwamu, semoga kasih sayang Bapa memeluk rasa sakit di hatimu dan membawakanmu mimpi indah.\"\n Malam embun perak akan segera berakhir, cahaya lilin redup. Setelah lama menanggalkan papan batu yang berat, Salvador melepas jubahnya yang megah dan berganti dengan pakaian wol merah yang hangat. Untuk Festival Musim Dingin besok, ia pergi ke toko kecil di Dafudale untuk menyiapkan kejutan bagi para siswa misa. \n\"Ini adalah hadiah terakhir…\"\n Salvador duduk diam di kursi tua di sudut kampus, tanpa sadar terjatuh ke dalam mimpi karena kelelahan. \n Itu adalah mimpi yang manis. Kotak hadiah di kakinya entah bagaimana terbuka diam-diam—empat kue jahe tiba-tiba melompat keluar, mata yang dihiasi gula berkilau cerah, aroma kayu manis dan cengkeh berputar dalam udara dingin. \n Aroma tersebut membangkitkan kenangan yang terpendam, seolah ia kembali ke koridor gereja masa kecilnya, di mana toffee yang meleleh mengirimkan sinyal manis di ujung lidahnya. Berkat-berkat yang terinfeksi oleh penderitaan dan wabah kini perlahan bangkit kembali dengan tarian waltz yang manis ini. \n……\n Sementara itu, empat sosok yang diam-diam mendekati Salvador yang terjebak dalam mimpinya. \n\"Tuan… apakah Tuan akan menganggap kami sebagai anak-anak nakal…\"\n\"Hoohoo—Oreta terlalu penasaran! Ayo buka~ satu, dua… wow, banyak sekali kue jahe!\"\n\"Kamu, kamu… sudah menyebut namanya, bagaimana jika… mereka membenci kita…!\"\n\"Hehe, kami tidak berniat mencuri loh! Semuanya karena Brown!\"\n Salvador mendengar para kue jahe berceloteh, merasakan satu kue jahe melompat ke pahanya, napas kayu manis menyentuh punggung tangannya yang penuh keriput. \n Tidak, ini bukan kue jahe dalam mimpi, melainkan anak-anak nakal di dunia nyata. Salvador bisa membayangkan betapa bahagianya wajah anak-anak saat mereka diam-diam membuka kotak hadiah. Untuk momen indah, bahagia, dan damai ini, ia rela menanggung semua penderitaan. \n\"Oh… jenggotku, apakah ini mengikat jenggot dan rambutku?\"\n Salvador berpura-pura masih tidur, membiarkan anak-anak melanjutkan \"aksi rahasia\" yang menyenangkan ini."
+    Text = "\"Wahai orang yang seumur hidup bersusah payah, semoga hadiah ini dapat menghangatkan jiwamu, semoga kasih sayang Dewa Bapa menghibur rasa sakitmu, dan membawamu mimpi yang indah.\"\nMalam Berembun Perak hampir berlalu, nyala lilin pun meredup. Setelah lama melepaskan lembaran batu yang berat, Salvador menanggalkan jubah panjangnya yang khidmat dan berganti dengan pakaian beludru merah yang hangat. Demi Festival Penyeberangan Musim Dingin esok hari, ia sengaja pergi ke toko kecil Daffodil untuk menyiapkan kejutan bagi para murid Mythag.\n\"Ini adalah hadiah terakhir…\"\nSalvador duduk diam di kursi tua di sudut kampus, dan tanpa sadar terlelap karena kelelahan.\nItu adalah mimpi yang indah. Kotak hadiah di kakinya entah mengapa terbuka perlahan — empat buah manusia jahe melompat keluar, mata yang dihiasi glasir gula bersinar terang, aroma kayu manis dan cengkeh berputar-putar di udara yang dingin.\nAroma itu membangkitkan kenangan yang telah lama tersimpan, seolah ia kembali ke serambi gereja masa kecilnya, permen karamel yang meleleh menyampaikan sinyal manis di ujung lidah. Berkah-berkah yang telah ternodai oleh rasa sakit dan wabah, kini perlahan bangkit kembali bersama waltz yang manis ini.\n……\nPada saat yang sama, empat sosok yang berjalan mengendap-endap perlahan mendekati Salvador yang sedang terlelap.\n\"Tuan… apakah Tuan akan menganggap kita anak-anak nakal…\"\n\"Huu huu — Aurita sangat penasaran! Cepat buka~ satu, dua… wah, banyak sekali manusia jahe!\"\n\"Kamu, kamu… sudah menyebut nama, bagaimana kalau… mereka akan membenci kita…!\"\n\"Hehe, kita sama sekali tidak berniat mencuri lho! Itu semua ulah Cokelat!\"\nSalvador mendengar manusia-manusia jahe kecil itu bercakap-cakap dengan riuh, merasakan seekor manusia jahe melompat ke atas lututnya, napas beraroma kayu manis berhembus di punggung tangannya yang penuh kerutan.\nTidak, bukan manusia jahe dalam mimpi, melainkan anak-anak nakal dalam kenyataan. Salvador dapat membayangkan senyum bahagia yang terpancar di wajah anak-anak itu saat mereka diam-diam membuka kotak hadiah. Demi keindahan, kebahagiaan, dan ketenangan sesaat ini, ia rela menanggung segala penderitaan.\n\"Oh… jenggotku, apakah ini sedang mengikat jenggot dan rambut menjadi simpul?\"\nSalvador berpura-pura masih tertidur, membiarkan anak-anak itu melanjutkan \"misi rahasia\" yang menyenangkan ini."
   },
   Item_122107_Desc = {
     Text = "Roda takdir fungsional yang mendapatkan peningkatan setelah melakukan hitungan mundur."
@@ -3861,9 +3861,9 @@ Departemen Logistik telah mengeluarkan izin khusus kepada Penjaga yang menyelesa
   },
   Item_126491_Desc = {
     Text = [[
-Dapat diperoleh di "Koleksi Negara Kuno".
-"Tidak perlu lagi khawatir tentang hal-hal kecil. 
- Semua angan-angan dan gairah akan selamanya terikat pada sosok yang tak terkatakan di bawah kipas itu."]]
+Dapat diperoleh di "Aneka Catatan Kerajaan Kuno".
+"Tidak perlu lagi merisaukan urusan sepele.
+Semua angan indah dan gairah, akan terikat selamanya pada wujud tak terkatakan di balik pintu itu."]]
   },
   Item_126491_Name = {
     Text = "Bentuk Asli di Dalam Kipas"
@@ -3958,8 +3958,16 @@ Dapat diperoleh di "Koleksi Negara Kuno".
   Item_127027_StoryDesc = {
     Text = "Tugas semester periode ke-35"
   },
+  Item_127028_Desc = {
+    Text = [[
+Diperoleh setelah membeli "Proyek Inti" di "Proyek Semester".
+"Perangko edisi terbatas yang diterbitkan di lingkungan internal Mythag, bergambar wajah seorang gadis yang manis. Mungkin dia sendiri juga akan menyukai Hadiah seperti ini?"]]
+  },
   Item_127028_Name = {
     Text = "Koleksi Perangko: Murphy"
+  },
+  Item_127028_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-39"
   },
   Item_127029_Desc = {
     Text = "\"Hanya dengan berlatih secara konsisten, kita bisa menjadi lebih kuat!\""
@@ -4358,14 +4366,14 @@ Di Kerajaan Kuno Panlong, setiap anak menantikan kedatangan Perayaan Tahun Baru.
   },
   Item_129143_Desc = {
     Text = [[
-Partikel emosi yang berdispersi di kereta Kesukacitaan, saat disentuh seolah terdengar tawa kecil "N".
-Digunakan untuk meningkatkan resonansi Penjaga dalam "Kereta Ekspres Kesukacitaan yang Melaju Kencang".]]
+Partikel emosi yang tersebar di kereta Kesukacitaan. Saat disentuh, seolah terdengar tawa kecil "N".
+Digunakan untuk meningkatkan Resonansi Penjaga di "Kereta Ekspres Kesukacitaan".]]
   },
   Item_129143_Name = {
     Text = "Hati yang Mengabadikan"
   },
   Item_129498_Desc = {
-    Text = "Ketika poin VIP mencapai nilai tertentu, tingkat \"Spesifikasi Ruang Elegan\" akan meningkat. Dapat diperoleh di \"Kereta Kesukacitaan yang Melaju Kencang\"."
+    Text = "Saat poin VIP mencapai nilai tertentu, Tingkat \"Standar Ruang Elegan\" akan meningkat. Bisa diperoleh di \"Kereta Ekspres Kesukacitaan\"."
   },
   Item_129498_Name = {Text = "Poin VIP"},
   Item_129499_Desc = {
@@ -5224,34 +5232,16 @@ Itu adalah kesadaran yang hilang dari kehendak kuno. Mythag menginspirasi kesada
     Text = "Dikonversi saat mendapatkan Saye secara berulang, digunakan untuk mengaktifkan Mencerahkan Saye."
   },
   Item_130225_Name = {Text = "Saya"},
-  Item_130363_Desc = {
-    Text = "Setelah mendapatkan Pembangun \"Satogua\", akan terbuka"
-  },
-  Item_130363_Name = {Text = "Tsathoggua"},
-  Item_130364_Desc = {
+  Item_130542_Desc = {
     Text = [[
-Itu adalah kesadaran yang hilang dari kehendak kuno. Mythag menginspirasi kesadaran Awakener melalui ritual misterius, dan Awakener yang terinspirasi akan secara permanen meningkatkan kemampuan mental. 
- Diperoleh kembali saat mengonversi untuk mendapatkan Satogua, digunakan untuk mengaktifkan Mencerahkan Satogua.]]
-  },
-  Item_130364_Name = {
-    Text = "Serpihan·Satogua"
-  },
-  Item_130364_StoryDesc = {
-    Text = "Dikonversi saat mendapatkan Satogua secara berulang, digunakan untuk mengaktifkan Mencerahkan Satogua."
-  },
-  Item_130366_Name = {Text = "Tsathoggua"},
-  Item_130367_Name = {Text = "Tsathoggua"},
-  Item_130468_Desc = {
-    Text = "Roda takdir dengan level pengisian kunci perak."
-  },
-  Item_130468_Name = {
-    Text = "Satogua SR (teks sementara)"
-  },
-  Item_130468_StoryDesc = {
-    Text = "Satogua SR (teks sementara)"
+Dapat diperoleh setelah membeli "Topik Inti" di "Topik Semester".
+"Aku pasti akan tampil dengan penampilan terbaik, tidak mengecewakan harapan Tuanku!"]]
   },
   Item_130542_Name = {
     Text = "Mythag: Ogier"
+  },
+  Item_130542_StoryDesc = {
+    Text = "Tugas Semester Periode 38"
   },
   Item_130543_Desc = {
     Text = [[
@@ -5286,8 +5276,14 @@ Dapat diperoleh setelah membeli"Tugas Inti"di"Tugas Semester".
   Item_130545_StoryDesc = {
     Text = "Tugas Semester Edisi ke-32"
   },
+  Item_130546_Desc = {
+    Text = "Diperoleh setelah membeli \"Proyek Inti\" di \"Proyek Semester\".\n\"Aku belum pernah mengikuti kegiatan semacam ini… Memang pengalaman yang sangat baru bagiku.\""
+  },
   Item_130546_Name = {
     Text = "Mythag: Alva"
+  },
+  Item_130546_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-40"
   },
   Item_130547_Desc = {
     Text = "Dapat diperoleh setelah membeli \"Topik Inti\" di \"Tugas semester\".\n\"Itu... aku, \"kami\" bisa memainkan banyak karakter — jika kamu membutuhkannya.\""
@@ -6197,8 +6193,16 @@ Dapat diperoleh setelah membeli"Tugas Inti"di"Tugas Semester".
   Item_132451_StoryDesc = {
     Text = "Tugas Semester Edisi ke-33"
   },
+  Item_132452_Desc = {
+    Text = [[
+Diperoleh setelah membeli "Proyek Inti" di "Proyek Semester".
+"Melihat dirimu, aku jadi mendapat banyak Ilham. Menyenangkan sekali."]]
+  },
   Item_132452_Name = {
     Text = "Kemarin yang tidak pudar: Sanga"
+  },
+  Item_132452_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-39"
   },
   Item_132453_Desc = {
     Text = [[
@@ -6341,6 +6345,9 @@ Dapat diperoleh setelah membeli "Tugas Inti" di "Tugas Semester".
   Item_133404_Name = {
     Text = "Drama Selingan Misage: Garen"
   },
+  Item_133404_StoryDesc = {
+    Text = "Tugas Semester Periode 38"
+  },
   Item_133405_Name = {
     Text = "Drama Selingan Misage: Tavi"
   },
@@ -6437,9 +6444,11 @@ Lalu mekarlah, dengan kebahagiaan kita, warnai dunia ini.]]
   },
   Item_140193_Desc = {
     Text = [[
-Cairan sumber kemurnian tinggi yang diekstrak dari plasma fusi-erosi, sangat berharga. Dapat dimurnikan dan meluruh menjadi Inti Perak.
+Senyawa cair yang diekstrak dari D-lendir, sangat berharga. Dapat disuling, meluruh menjadi Perak.
 
-Saat mengonsumsi "Cairan Sumber", "Cairan Sumber" yang diperoleh dari hadiah akan dikurangi terlebih dahulu.]]
+Saat mengonsumsi "Senyawa Cair", "Senyawa Cair" yang diberikan sebagai hadiah akan dikurangi terlebih dahulu.
+Ekstraksi: {s1}
+Hadiah: {s2}]]
   },
   Item_140193_Name = {
     Text = "Perak utama"
@@ -6481,7 +6490,7 @@ Saat mengonsumsi "Cairan Sumber", "Cairan Sumber" yang diperoleh dari hadiah aka
     Text = "Saya·Dandelion"
   },
   Item_140206_Desc = {
-    Text = "Dapat diperoleh setelah membeli \"Mata Kuliah Inti\" di \"Tugas Semester\".\n\"Perangko edisi terbatas yang diterbitkan secara internal oleh Mithraig, pada permukaannya tercetak sebuah ｳ粘ﾎ鬱ｦ爨k稠7ﾑ齉ﾍ?ｴﾅ(ﾘ！… Pada permukaannya tercetak seorang gadis cantik berambut hijau.\""
+    Text = "Dapat diperoleh setelah membeli \"Mata Kuliah Inti\" di \"Tugas Semester\".\n\"Perangko edisi terbatas yang diterbitkan secara internal oleh Mithraig, pada permukaannya tercetak sebuah ｳlengketﾎðｦψkental7ﾑæﾍ?ｴﾅ(ﾘ！… Pada permukaannya tercetak seorang gadis cantik berambut hijau.\""
   },
   Item_140206_Name = {
     Text = "Perangko Koleksi: Saya"
@@ -7090,7 +7099,19 @@ Minimal jatuh {s1} buah]]
     Text = "Sangkar Tahanan Hidup"
   },
   Item_141205_StoryDesc = {
-    Text = "Jika keinginan benar-benar bisa terwujud, Pontos berharap perpisahan bisa menyapa terlebih dahulu sebelum tiba.\nKedua orang tuanya menghilang tanpa suara. Pada suatu sore yang tenang, kakak perempuannya Leisa membayar sebuah becak, lalu datanglah monster besi panjang yang kala itu belum ia kenal, di tengah bau solar dan suara gemuruh, ia tiba di kota kecil tepi laut itu.\nMengenai ke mana perginya orang tua mereka, Leisa tidak mengucapkan sepatah kata pun. Setelah pertengkaran hebat, ia berlari masuk ke pelabuhan yang dipenuhi aroma asin.\nPara nelayan bermata terlalu lebar sedang menjual ikan-ikan berbentuk aneh yang berasal dari jurang yang mustahil dijangkau manusia.\n\"Hei, menjauh, ikan-ikan ini mungkin terkena kutukan seperti makhluk yang menangkapnya.\"\nSeorang pejalan kaki berbicara pelan, tak ada yang ingin melihat pemuda tampan yang baru tiba ini terseret ke dalam masalah.\nIa tersenyum kepada orang itu seperti biasanya, namun Tatapannya tanpa sadar jatuh pada umpan pancing yang suram dan membusuk itu. Mulutnya yang terbuka lebar dipenuhi gigi tajam — jelek, Distortion, mencolok — dan suara dalam imajinasinya menceritakan kehidupan benda mati itu.\nDi dasar laut yang gelap gulita tanpa cahaya, ia menggoda, melakukan Karnivori, menggunakan segala cara. Tubuhnya adalah sebuah Sangkar yang kokoh, mengurung anak-anaknya, kekasihnya, musuhnya, dan mangsanya.\nHal-hal indah dalam hidupnya seharusnya berlalu sekejap, namun ia menahan mereka semua. Mereka berdiam dalam tubuhnya sebagai wadah, saling berdekatan erat, tidak pernah Pemisahan.\nPontos menggelengkan kepalanya dengan keras, memandang sekeliling dengan panik di tengah suara bising yang tajam di telinganya.\nSuara itu menghilang seperti ombak surut. Ia menganggap semuanya sebagai lamunan sesaat, mengejek diri sendiri dalam hati karena terlalu sensitif.\nLalu tanpa sadar ia jatuh ke dalam Takdir yang telah ditetapkan."
+    Text = [[
+Jika sebuah permohonan benar-benar bisa terwujud, Pontos berharap perpisahan bisa memberi salam sebelum tiba.
+Orang tuanya menghilang tanpa suara. Di suatu sore yang tenang, sang kakak perempuan, Leisa, membayar untuk menyewa sebuah becak, lalu sebuah monster besi panjang yang belum dia kenal saat itu; di tengah aroma solar dan suara gemuruh, dia tiba di kota kecil tepi laut itu.
+Mengenai keberadaan orang tua mereka, Leisa tidak membocorkan sepatah kata pun. Setelah pertengkaran hebat, dia berlari menuju pelabuhan yang dipenuhi aroma asin dan amis.
+Orang-orang laut dengan jarak mata yang terlalu lebar sedang menjual ikan-ikan berbentuk aneh yang berasal dari jurang laut dalam yang mustahil dijangkau oleh tenaga manusia.
+"Hei, menjauhlah, ikan-ikan ini mungkin terkena kutukan sama seperti makhluk-makhluk yang menangkapnya."
+Orang-orang yang lewat merendahkan suara mereka, tak ada yang ingin melihat pemuda rupawan yang baru tiba ini terseret ke dalam masalah.
+Dia tersenyum pada orang itu karena kebiasaan, tetapi pandangannya tanpa sadar tertuju pada umpan tiruan yang suram dan membusuk itu. Mulutnya yang menganga lebar dipenuhi gigi-gigi tajam, tampak jelek, terpelintir, dan mencolok. Suatu suara dalam khayalannya menceritakan kisah hidup benda mati ini.
+Di dasar laut yang suram dan tanpa cahaya, ia memikat, menjarah, dan menghalalkan segala cara. Tubuhnya adalah sangkar kokoh yang mengurung keturunan, kekasih, musuh, dan mangsanya.
+Hal-hal indah dalam hidupnya seharusnya berlalu begitu cepat, tetapi ia mempertahankan mereka semua; mereka menjadikan tubuhnya sebagai wadah, saling terikat erat, tak terpisahkan selamanya.
+Pontos menggelengkan kepalanya kuat-kuat, dengan panik menoleh ke sekeliling di tengah suara bising melengking di telinganya.
+Suara itu lenyap bagai air pasang yang surut. Dia menganggap semuanya hanya lamunan sesaat, dan menertawakan kegugupan dirinya di dalam hati.
+Lalu, tanpa ia sadari, ia terjerumus ke dalam takdir yang telah ditentukan.]]
   },
   Item_141206_Desc = {
     Text = [[
@@ -7912,25 +7933,7 @@ Diperoleh dengan menyelesaikan tugas yang ditentukan dalam acara "Migrasi Komuni
     Text = "Tugas semester periode ke-35"
   },
   Item_143936_Name = {Text = "Taisui"},
-  Item_143937_Desc = {
-    Text = "Teks sementara"
-  },
-  Item_143937_Name = {
-    Text = "Teks sementara"
-  },
-  Item_143938_Desc = {
-    Text = "Teks sementara"
-  },
-  Item_143938_Name = {
-    Text = "Teks sementara"
-  },
   Item_143939_Name = {
-    Text = "Teks sementara"
-  },
-  Item_143940_Desc = {
-    Text = "Teks sementara"
-  },
-  Item_143940_Name = {
     Text = "Teks sementara"
   },
   Item_144225_Desc = {
@@ -7942,541 +7945,10 @@ Diperoleh dengan menyelesaikan tugas yang ditentukan dalam acara "Migrasi Komuni
   Item_144225_StoryDesc = {
     Text = "Taisui SR (Teks Sementara)"
   },
-  Item_144226_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144226_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144227_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144227_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144228_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144228_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144229_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144229_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144230_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144230_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144231_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144231_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144232_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144232_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144233_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144233_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144234_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144234_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144235_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144235_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144236_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144236_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144237_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144237_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144238_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144238_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144239_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144239_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144240_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144240_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144241_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144241_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144242_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144242_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144243_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144243_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144244_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144244_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144245_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144245_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144246_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144246_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144247_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144247_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144248_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144248_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144249_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144249_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144250_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144250_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144251_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144251_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144252_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144252_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144253_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144253_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144254_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144254_Name = {
-    Text = "Teks sementara"
-  },
   Item_144255_Desc = {
     Text = "Terbuka setelah mendapatkan Awakener \"Taisui\""
   },
   Item_144255_Name = {Text = "Taisui"},
-  Item_144256_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144256_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144257_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144257_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144258_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144258_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144259_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144259_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144260_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144260_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144261_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144261_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144262_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144262_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144263_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144263_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144264_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144264_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144265_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144265_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144266_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144266_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144267_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144267_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144268_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144268_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144269_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144269_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144270_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144270_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144271_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144271_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144272_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144272_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144273_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144273_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144274_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144274_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144275_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144275_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144276_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144276_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144277_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144277_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144278_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144278_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144279_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144279_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144280_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144280_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144281_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144281_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144282_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144282_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144283_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144283_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144284_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144284_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144285_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144285_Name = {
-    Text = "Teks sementara"
-  },
   Item_144286_Desc = {
     Text = [[
 Itulah kesadaran jiwa yang hilang dari kehendak kuno. Mythag membangkitkan kesadaran jiwa Awakener melalui ritual misterius, dan Awakener yang tercerahkan akan meningkatkan kemampuan mentalnya secara permanen.
@@ -8487,123 +7959,6 @@ Diperoleh melalui konversi saat mendapatkan Taisui secara berulang, digunakan un
   },
   Item_144286_StoryDesc = {
     Text = "Diperoleh melalui konversi saat mendapatkan Taisui secara berulang, digunakan untuk mengaktifkan Mencerahkan Taisui."
-  },
-  Item_144287_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144287_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144288_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144288_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144289_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144289_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144290_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144290_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144291_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144291_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144292_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144292_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144293_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144293_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144294_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144294_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144295_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144295_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144296_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144296_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144297_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144297_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144298_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144298_Name = {
-    Text = "Teks sementara"
-  },
-  Item_144299_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_144299_Name = {
-    Text = "Teks sementara"
   },
   Item_144346_Desc = {
     Text = "Teks sementara"
@@ -8668,8 +8023,16 @@ Dapat diperoleh setelah membeli "Topik Inti" di "Tugas semester".
   Item_144521_StoryDesc = {
     Text = "Tugas semester periode ke-36"
   },
+  Item_144522_Desc = {
+    Text = [[
+Dapat diperoleh setelah membeli "Topik Inti" di "Topik Semester".
+"Prangko edisi terbatas yang diterbitkan secara internal oleh Mythag, seolah memohon kepada setiap kolektor yang mendapatkannya untuk menggoresnya, merobeknya."]]
+  },
   Item_144522_Name = {
     Text = "Koleksi Perangko: Leigh"
+  },
+  Item_144522_StoryDesc = {
+    Text = "Tugas Semester Periode 38"
   },
   Item_144523_Name = {
     Text = "Koleksi Perangko: Uvhash"
@@ -8684,7 +8047,7 @@ Dapat diperoleh setelah membeli "Topik Inti" di "Tugas semester".
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1620]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145273_Name = {
     Text = "Persembahan Berdarah"
@@ -8693,7 +8056,7 @@ Minimal menjatuhkan 1620]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1848]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145274_Name = {
     Text = "Persembahan Berdarah"
@@ -8702,7 +8065,7 @@ Minimal menjatuhkan 1848]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1440 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145275_Name = {
     Text = "Persembahan Berdarah"
@@ -8733,7 +8096,7 @@ Medan perang yang tak pernah berhenti adalah satu-satunya Rumah mereka.]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1512 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145278_Name = {
     Text = "Persembahan Berdarah"
@@ -8742,7 +8105,7 @@ Minimal menjatuhkan 1512 buah]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1680]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145279_Name = {
     Text = "Persembahan Berdarah"
@@ -8751,7 +8114,7 @@ Minimal menjatuhkan 1680]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1248 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145280_Name = {
     Text = "Persembahan Berdarah"
@@ -8772,7 +8135,7 @@ Badai hancur berkeping-keping. Badai tidak pernah berbalik.]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 960 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145282_Name = {
     Text = "Persembahan Berdarah"
@@ -8781,7 +8144,7 @@ Minimal menjatuhkan 960 buah]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1728]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145283_Name = {
     Text = "Persembahan Berdarah"
@@ -8790,7 +8153,7 @@ Minimal menjatuhkan 1728]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1320]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145284_Name = {
     Text = "Persembahan Berdarah"
@@ -8799,7 +8162,7 @@ Minimal menjatuhkan 1320]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1452]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145285_Name = {
     Text = "Persembahan Berdarah"
@@ -8808,7 +8171,7 @@ Minimal menjatuhkan 1452]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1080 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145286_Name = {
     Text = "Persembahan Berdarah"
@@ -8817,7 +8180,7 @@ Minimal menjatuhkan 1080 buah]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1560]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145287_Name = {
     Text = "Persembahan Berdarah"
@@ -8826,7 +8189,7 @@ Minimal menjatuhkan 1560]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1152 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145288_Name = {
     Text = "Persembahan Berdarah"
@@ -8835,7 +8198,7 @@ Minimal menjatuhkan 1152 buah]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 2016]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145289_Name = {
     Text = "Persembahan Berdarah"
@@ -8855,7 +8218,7 @@ Diperoleh melalui konversi saat mendapatkan Lotan: Cetarchon secara berulang, di
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1440 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145291_Name = {
     Text = "Persembahan Berdarah"
@@ -8864,7 +8227,7 @@ Minimal menjatuhkan 1440 buah]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1056 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145292_Name = {
     Text = "Persembahan Berdarah"
@@ -8873,7 +8236,7 @@ Minimal menjatuhkan 1056 buah]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1320]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145293_Name = {
     Text = "Persembahan Berdarah"
@@ -8885,7 +8248,7 @@ Minimal menjatuhkan 1320]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1188 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145295_Name = {
     Text = "Persembahan Berdarah"
@@ -8894,7 +8257,7 @@ Minimal menjatuhkan 1188 buah]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1200]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145296_Name = {
     Text = "Persembahan Berdarah"
@@ -8903,7 +8266,7 @@ Minimal menjatuhkan 1200]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1716]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145297_Name = {
     Text = "Persembahan Berdarah"
@@ -8912,7 +8275,7 @@ Minimal menjatuhkan 1716]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1872]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145298_Name = {
     Text = "Persembahan Berdarah"
@@ -8921,7 +8284,7 @@ Minimal menjatuhkan 1872]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1440 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145299_Name = {
     Text = "Persembahan Berdarah"
@@ -8965,7 +8328,7 @@ Diperoleh dengan menyelesaikan Pencapaian dalam acara "Permainan Leviathan".
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 2160]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145302_Name = {
     Text = "Persembahan Berdarah"
@@ -8974,7 +8337,7 @@ Minimal menjatuhkan 2160]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1404 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145303_Name = {
     Text = "Persembahan Berdarah"
@@ -8983,7 +8346,7 @@ Minimal menjatuhkan 1404 buah]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1980]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145304_Name = {
     Text = "Persembahan Berdarah"
@@ -8992,7 +8355,7 @@ Minimal menjatuhkan 1980]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1800]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145305_Name = {
     Text = "Persembahan Berdarah"
@@ -9001,7 +8364,7 @@ Minimal menjatuhkan 1800]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1296 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145306_Name = {
     Text = "Persembahan Berdarah"
@@ -9010,7 +8373,7 @@ Minimal menjatuhkan 1296 buah]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1344 buah]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145307_Name = {
     Text = "Persembahan Berdarah"
@@ -9019,7 +8382,7 @@ Minimal menjatuhkan 1344 buah]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1584]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145308_Name = {
     Text = "Persembahan Berdarah"
@@ -9028,7 +8391,7 @@ Minimal menjatuhkan 1584]]
     Text = [[
 Leviathan akan merasa senang dengan ambisi dan kedinginanmu, peserta yang terkasih.
 
-Minimal menjatuhkan 1584]]
+Minimal menjatuhkan {s1} buah]]
   },
   Item_145309_Name = {
     Text = "Persembahan Berdarah"
@@ -9089,519 +8452,6 @@ Departemen Logistik telah mengeluarkan izin khusus kepada Penjaga yang menyelesa
   },
   Item_146539_Name = {
     Text = "Bonus Perjalanan Penyelidikan·Bab Bintang VI"
-  },
-  Item_146668_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146668_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146669_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146669_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146670_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146670_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146671_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146671_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146672_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146672_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146673_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146673_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146674_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146674_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146675_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146675_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146676_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146676_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146677_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146677_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146678_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146678_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146679_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146679_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146680_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146680_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146681_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146681_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146682_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146682_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146683_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146683_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146684_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146684_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146685_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146685_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146686_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146686_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146687_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146687_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146688_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146688_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146689_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146689_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146690_Desc = {
-    Text = "Teks sementara"
-  },
-  Item_146690_Name = {
-    Text = "Atas nama Kunci Perak: Genesis Ogier"
-  },
-  Item_146690_StoryDesc = {
-    Text = "Aktivitas gameplay Genesis Ogier"
-  },
-  Item_146691_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146691_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146692_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146692_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146693_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146693_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146694_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146694_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146695_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146695_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146696_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146696_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146697_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146697_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146698_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146698_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146699_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146699_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146700_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146700_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146701_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146701_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146702_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146702_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146703_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146703_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146704_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146704_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146705_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146705_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146706_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146706_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146707_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146707_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146708_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146708_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146709_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146709_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146710_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146710_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146711_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146711_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146712_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146712_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146713_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146713_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146714_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146714_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146715_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146715_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146716_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146716_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146717_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146717_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146718_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146718_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146719_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146719_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146720_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146720_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146721_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146721_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146722_Desc = {
-    Text = [[
-Sementara
-
-Minimal menjatuhkan {s1} buah]]
-  },
-  Item_146722_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146872_Desc = {
-    Text = "Teks sementara"
-  },
-  Item_146872_Name = {
-    Text = "Teks sementara"
-  },
-  Item_146947_Desc = {
-    Text = [[
-Setelah mencatat Posse ini, kamu dapat memilih Posse Skill: "Babak Baru yang Abadi" saat menyusun tim.
-
-Tak peduli bagaimana hari kemarin, ketika Matahari terbit kembali, baliklah cerita ke halaman berikutnya, itu akan menjadi babak yang sepenuhnya baru.]]
-  },
-  Item_146947_Name = {
-    Text = "Babak Baru Permanent"
-  },
-  Item_146947_StoryDesc = {
-    Text = "Tak peduli apa yang terjadi kemarin, ketika matahari terbit kembali, baliklah halaman cerita ke halaman berikutnya, karena itu akan menjadi babak yang baru."
   },
   Item_147220_Desc = {
     Text = [[
@@ -10345,7 +9195,9 @@ Setelah mencatat Posse ini, dapat memilih Posse Skill: "Teks Sementara" saat men
     Text = "Waktu luang"
   },
   Item_148403_Desc = {
-    Text = "Ini adalah bukti hubunganmu dengan Awakener \"彼此为我\".\nDiperoleh saat Affiniti Awakener mencapai Lv20, akan otomatis terpasang dan ditampilkan pada kartu Awakener tersebut."
+    Text = [[
+Ini adalah bukti hubunganmu dengan Awakener "Perkumpulan Suci".
+Diperoleh saat Affiniti Awakener mencapai Lv20, akan otomatis terpasang dan ditampilkan pada kartu Awakener tersebut.]]
   },
   Item_148403_Name = {
     Text = "<Italic:Scintilla>"
@@ -10371,6 +9223,2495 @@ Setelah mencatat Posse ini, dapat memilih Posse Skill: "Teks Sementara" saat men
   },
   Item_148484_Name = {
     Text = "Helaian Bulu Onyx"
+  },
+  Item_148637_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148637_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148638_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148638_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148639_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148639_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148640_Desc = {
+    Text = "Lencana tanda jasa yang tersembunyi di bagian terdalam zirah pelindung. Sebagai peninggalan dari sebuah kerajaan yang telah tiada, nilainya yang dulu kini telah sepenuhnya sirna, dan hanya bisa berakhir di dalam kantong pedagang yang penuh keserakahan."
+  },
+  Item_148640_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148641_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148641_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148642_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148642_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148643_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148643_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148644_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148644_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148645_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148645_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148646_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148646_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148647_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148647_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148648_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148648_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148649_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148649_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148650_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148650_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148651_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148651_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148652_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148652_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148653_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148653_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148654_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148654_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148655_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148655_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148656_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148656_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148657_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148657_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148658_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148658_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148659_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148659_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148660_Desc = {
+    Text = "Mampu meningkatkan Perisai dan kekuatan yang diberikan oleh \"Exalt\" Pemakai, serta memberikan lebih banyak Perisai dan kekuatan saat menggunakan \"Pertahanan\"."
+  },
+  Item_148660_Name = {
+    Text = "Menuju Sang Surya"
+  },
+  Item_148660_StoryDesc = {
+    Text = "\"Pakailah karangan bunga ini, inilah upacara penghargaanmu, ksatria kecilku yang terkasih.\"\nSaat bunga daisy bermekaran di seluruh padang, selalu ada prajurit malas yang berdalih menjaga, mengajak sang pemuda berkeliaran di sini.\nPerhiasan yang dianyam dari bunga paling umum di Kadipaten Aquitaine, diletakkan perlahan di atas rambut keemasan itu.\n\"Tuan, mungkin… kita seharusnya berlatih?\"\nSang pemuda berkata demikian, namun dengan patuh meluruskan karangan bunga putih bersih itu.\nTanaman kecil ini selalu bermandikan cahaya, dan di negeri sang pemuda, ia pun menjadi lambang harapan.\n\nSaat membuka mata kembali, gambaran-gambaran cerah itu sudah tidak ada lagi.\nKuda perang meringkik, musuh menyerbu dengan meremehkan, di tengah ribuan pasukan, ia hanya seorang diri.\nLalu, keributan yang memekakkan telinga tiba-tiba berhenti—\nAir pasang hitam mengalir masuk ke dalam jiwanya.\nMenyusul kemudian terdengar suara robekan tombak yang menembus daging, gemuruh darah yang mengalir, dan ratapan musuh.\nRasa hina di wajah-wajah itu lenyap tanpa bekas, digantikan oleh ketakutan dan kemunduran yang melanda dari segala penjuru.\nSementara sang pemuda hanya secara mekanis mengangkat tangan, menusuk, mencabut, lalu mengangkat kembali.\nHingga prajurit terakhir pun roboh.\nDebu dan asap menelan banyak wajah, sisa-sisa penakluk dan yang ditaklukkan menumpuk di tanah, tak lagi dapat dibedakan.\n\nBayangan melilit punggungnya, mengejek: \"Teruskan saja. Jatuhkan tombakmu, sekali lagi.\"\n\"Antara pelindung dan penghancur, sejatinya hanya ada satu garis tipis. Kini, kau telah membuat pilihanmu.\"\n\nKegelapan menutupi langit, darah meresap ke dalam bumi.\nIa memandang ke padang jauh di sana — hanya dalam semalam yang singkat, tempat itu selamanya kehilangan warna masa lalunya.\nAngin menerpa ujung pakaian sang pemuda, juga menyapu padang rumput yang masih tersisa itu.\nDi tengah keheningan malam, di sudut yang bahkan iblis pun tidak mengetahuinya, seberkas putih bersih yang nyaris tak terlihat masih tertinggal di sudut matanya.\nItulah bunga daisy terakhir di negeri ini, tumbuh diam-diam di tempat yang tak seorang pun pedulikan.\nMeski telah ternoda warna merah, batangnya membungkuk, namun ia belum juga roboh."
+  },
+  Item_148661_Name = {
+    Text = "Ogier: Oathbound"
+  },
+  Item_148662_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148662_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148663_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148663_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148664_Desc = {
+    Text = "Itu adalah kesadaran spiritual yang hilang dari kehendak kuno. Mythag mencerahkan kesadaran spiritual Awakener melalui ritual misterius, dan Awakener yang tercerahkan akan meningkatkan kemampuan mentalnya secara permanen.\nDiperoleh dari konversi saat mendapatkan Pengingkar Sumpah · Ogier secara berulang, digunakan untuk mengaktifkan Mencerahkan dari Pengingkar Sumpah · Ogier."
+  },
+  Item_148664_Name = {
+    Text = "Serpihan · Pengemban Sumpah · Ogier"
+  },
+  Item_148664_StoryDesc = {
+    Text = "Diperoleh melalui konversi saat memperoleh Pengemban Sumpah·Ogier berulang kali, digunakan untuk mengaktifkan Mencerahkan milik Pengemban Sumpah·Ogier."
+  },
+  Item_148665_Desc = {
+    Text = "Roda takdir dengan atribut Crit. Rate."
+  },
+  Item_148665_Name = {
+    Text = "Dibayangi Masa Lalu"
+  },
+  Item_148665_StoryDesc = {
+    Text = [[
+Wabah yang tak dikenal melahap kota dan desa, orang-orang yang gemar berperang membunuh dengan leluasa di tengah kekacauan, simfoni besi dan darah mendidih dalam kegilaan.
+Karena rasa takut, atau memanfaatkan rasa takut.
+Rasa takut adalah musuh yang tak kasat mata, musuh yang kuno, musuh yang mematikan.
+Ia adalah seorang ksatria yang tidak layak, ia kalah melawan rasa takut.
+
+Namun sumpah yang pernah diucapkan dengan sungguh-sungguh masih bergema di telinganya, tahun demi tahun, melewati tanah air yang telah lama menjadi kehampaan.
+"Aku akan memperlakukan kaum lemah dengan belas kasih, aku akan menghadapi musuh yang kuat dengan keberanian."
+Malam menyembunyikan jejak para pelaku kejahatan, arus jeritan dan tangisan menenggelamkan jalan-jalan, orang banyak bagaikan kawanan domba yang panik.
+"Aku akan melawan orang jahat tanpa sisa, aku akan berperang demi mereka yang tidak mampu berperang."
+Ujung tombak berlumuran darah, perisai perak berkarat, bayangan tersenyum puas, kawanan gagak berputar di atas kepala, ada kilatan iblis di dalam bola mata.
+"Aku akan membantu mereka yang membutuhkan bantuanku."
+"Dia, dia datang." Orang-orang berbisik pelan, rasa takut memelintir wajah mereka, "Monster berongga, hantu pembalas dendam, kembali dari lubuk kematian, hendak menyeret musuh-musuhnya ke dalam rawa hitam kebencian."
+Dia. Ia tidak pernah lupa, ia tidak pernah melupakan.
+
+Mengapa harus bertahan? Jika segala sesuatu pada akhirnya akan musnah, bahkan kemuliaan dan keyakinan sekalipun.
+Mengapa harus mundur? Karena bagaimanapun takdir mengolok-olok, manusia hanya bisa berlutut dan pasrah.
+Apakah hanya demi setia pada kesetiaan, mengabdi pada pengabdian?
+Ksatria terakhir Kadipaten itu bertanya dengan sia-sia, jiwanya sama gersangnya dengan raganya yang hancur, sisa-sisa kotoran rasa takut mengalir bebas, berkumpul menjadi lautan kehancuran.
+Namun rongga dada yang kosong itu tetap membisu, jawaban yang hilang masih belum diketahui rimbanya.]]
+  },
+  Item_148666_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148666_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148667_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148667_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148668_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148668_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148669_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148669_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148670_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148670_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148671_Desc = {
+    Text = [[
+Setelah mencatat Posse ini, Posse Skill "Lembaran Baru" dapat dipilih saat menyusun tim.
+
+Apa pun yang terjadi kemarin, saat Matahari terbit kembali, bukalah cerita ke halaman berikutnya. Maka, bab yang sama sekali baru pun dimulai.]]
+  },
+  Item_148671_Name = {
+    Text = "Lembaran Baru"
+  },
+  Item_148671_StoryDesc = {
+    Text = "Tak peduli apa yang terjadi kemarin, ketika matahari terbit kembali, baliklah halaman cerita ke halaman berikutnya, karena itu akan menjadi babak yang baru."
+  },
+  Item_148672_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148672_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148673_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148673_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148674_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148674_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148675_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148675_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148676_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148676_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148677_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148677_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148678_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148678_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148679_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148679_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148680_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148680_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148681_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148681_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148682_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148682_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148683_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148683_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148684_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148684_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148685_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148685_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148686_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148686_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148687_Desc = {
+    Text = [[
+Diperoleh dengan menyelesaikan pencapaian dalam event "Kala Kejayaan Memudar".
+"Lumpur hitam ini... benar-benar tidak bisa dibersihkan, bagaimana pun caranya."]]
+  },
+  Item_148687_Name = {
+    Text = "Atas nama Kunci Perak: Pengemban Sumpah · Ogier"
+  },
+  Item_148687_StoryDesc = {
+    Text = "Event Gameplay Pengemban Sumpah·Ogier"
+  },
+  Item_148688_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148688_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148689_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148689_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148690_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148690_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148691_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148691_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148692_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148692_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148693_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148693_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148694_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148694_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148695_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148695_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148696_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148696_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_148697_Desc = {
+    Text = "Terbuka setelah mendapatkan Awakener \"Ogier: Oathbound\""
+  },
+  Item_148697_Name = {
+    Text = "Ogier: Oathbound"
+  },
+  Item_148698_Desc = {
+    Text = [[
+Lencana tanda kehormatan yang tersembunyi jauh di dalam jubah zirah, sebagai peninggalan dari kerajaan yang telah runtuh, nilainya yang dulu kini telah lenyap sepenuhnya, dan hanya bisa berakhir di dalam kantong pedagang penuh Keserakahan.
+
+Setidaknya menjatuhkan {s1} buah]]
+  },
+  Item_148698_Name = {
+    Text = "Lencana Kuno"
+  },
+  Item_150480_Name = {Text = "Mawar"},
+  Item_150810_Desc = {
+    Text = "\"Kapan anak-anak ini akan tumbuh dewasa...\""
+  },
+  Item_150810_EmojiName = {
+    Text = "Merawat Bunga"
+  },
+  Item_150810_Name = {
+    Text = "Salvador · Merawat Bunga"
+  },
+  Item_150810_StoryDesc = {
+    Text = "Tugas Semester Periode 38"
+  },
+  Item_150811_Desc = {
+    Text = "\"Huhuhu, tolong jangan bertarung lagi!\""
+  },
+  Item_150811_EmojiName = {
+    Text = "Jangan Berkelahi"
+  },
+  Item_150811_Name = {
+    Text = "Penjaga · Jangan Berkelahi"
+  },
+  Item_150811_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-39"
+  },
+  Item_150812_Desc = {
+    Text = "\"Kau berani menentangku yang memiliki Pedang Mythag?\""
+  },
+  Item_150812_EmojiName = {Text = "Wibawa"},
+  Item_150812_Name = {
+    Text = "Penjaga - Wanita·Wibawa"
+  },
+  Item_150812_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-40"
+  },
+  Item_150813_Desc = {
+    Text = "\"Tornado menghancurkan permainan fase!\""
+  },
+  Item_150813_EmojiName = {Text = "Tornado"},
+  Item_150813_Name = {
+    Text = "Mouchette·Tornado"
+  },
+  Item_150813_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-40"
+  },
+  Item_150814_Desc = {
+    Text = "\"Kau berani menentangku yang memiliki Pedang Mythag?\""
+  },
+  Item_150814_EmojiName = {Text = "Wibawa"},
+  Item_150814_Name = {
+    Text = "Penjaga - Laki-laki·Wibawa"
+  },
+  Item_150814_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-40"
+  },
+  Item_150815_Desc = {
+    Text = "\"Ini keterlaluan, harus segera dilaporkan.\""
+  },
+  Item_150815_EmojiName = {Text = "Foto"},
+  Item_150815_Name = {
+    Text = "Hanna · Memotret"
+  },
+  Item_150815_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-39"
+  },
+  Item_150816_Desc = {
+    Text = "\"Hmm… aku mendengarkan…\""
+  },
+  Item_150816_EmojiName = {Text = "\"Bekerja\""},
+  Item_150816_Name = {
+    Text = "Tulu·\"Bekerja\""
+  },
+  Item_150817_Desc = {
+    Text = "\"Huhuhu, tolong jangan bertarung lagi!\""
+  },
+  Item_150817_EmojiName = {
+    Text = "Jangan Berkelahi"
+  },
+  Item_150817_Name = {
+    Text = "Penjaga - Laki-laki · Jangan Berkelahi"
+  },
+  Item_150817_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-39"
+  },
+  Item_150818_Desc = {
+    Text = "\"Mari kita lihat nasibmu hari ini.\""
+  },
+  Item_150818_EmojiName = {Text = "Ramalan"},
+  Item_150818_Name = {
+    Text = "Arachne·Ramalan"
+  },
+  Item_150818_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-40"
+  },
+  Item_150819_Desc = {
+    Text = "\"Coba tebak apa yang kau lupakan?\""
+  },
+  Item_150819_EmojiName = {
+    Text = "Kabar Buruk"
+  },
+  Item_150819_Name = {
+    Text = "\"24\" · Kabar Buruk"
+  },
+  Item_150819_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-39"
+  },
+  Item_150820_Desc = {
+    Text = "\"Menjauhlah dariku…\""
+  },
+  Item_150820_EmojiName = {
+    Text = "Membenci secara tidak adil"
+  },
+  Item_150820_Name = {
+    Text = "Xu · Jijik"
+  },
+  Item_150820_StoryDesc = {
+    Text = "Tugas Semester Periode 38"
+  },
+  Item_150821_Desc = {
+    Text = "\"Huhuhu, tolong jangan bertarung lagi!\""
+  },
+  Item_150821_EmojiName = {
+    Text = "Jangan Berkelahi"
+  },
+  Item_150821_Name = {
+    Text = "Penjaga - Wanita · Jangan Berkelahi"
+  },
+  Item_150821_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-39"
+  },
+  Item_150822_Desc = {
+    Text = "\"Kau berani menentangku yang memiliki Pedang Mythag?\""
+  },
+  Item_150822_EmojiName = {Text = "Wibawa"},
+  Item_150822_Name = {
+    Text = "Penjaga · Wibawa"
+  },
+  Item_150822_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-40"
+  },
+  Item_150823_Desc = {
+    Text = "\"Baiklah, paham, begitu rupanya~\""
+  },
+  Item_150823_EmojiName = {Text = "Wawancara"},
+  Item_150823_Name = {
+    Text = "Hanna·Wawancara"
+  },
+  Item_150824_Desc = {
+    Text = "\"Apa yang sedang Tuan lakukan?\""
+  },
+  Item_150824_EmojiName = {Text = "Mengintip"},
+  Item_150824_Name = {
+    Text = "Lily·Mengintip"
+  },
+  Item_150825_Desc = {
+    Text = "\"Apa kau sadar apa yang sedang kau katakan?\""
+  },
+  Item_150825_EmojiName = {Text = "Bingung"},
+  Item_150825_Name = {
+    Text = "Doll · Bingung"
+  },
+  Item_150825_StoryDesc = {
+    Text = "Tugas Semester Periode 38"
+  },
+  Item_150826_Desc = {
+    Text = "\"Tunggu, ini adalah…\""
+  },
+  Item_150826_EmojiName = {Text = "Temuan"},
+  Item_150826_Name = {
+    Text = "William·Temuan"
+  },
+  Item_150827_Desc = {
+    Text = "\"Aku akan selalu mengawasimu…\""
+  },
+  Item_150827_EmojiName = {Text = "Tatapan"},
+  Item_150827_Name = {
+    Text = "Touva Wave·Tatapan"
+  },
+  Item_151259_Desc = {
+    Text = "Roda takdir serbaguna yang saat di-play dapat memperoleh Arithmetica, saat disimpan di tangan mengumpulkan sumber daya pemulihan HP dan Aliemus, serta menyediakan satu kali Kebangkitan."
+  },
+  Item_151259_Name = {
+    Text = "Dari kegelapan ke kegelapan"
+  },
+  Item_151259_StoryDesc = {
+    Text = [[
+Wahai orang yang tertidur dalam kegelapan, dengarkanlah panggilanku.
+
+Dunia tempat kau pernah hidup telah diserang oleh kegelapan bernama kelupaan, dan jejak keberadaanmu sedang ditelan serta dihapus oleh kekacauan yang hening.
+
+Baik di masa lalu yang teramat jauh, masa lampau saat daratan belum tercipta, maupun di saat yang begitu dekat, dalam kurun waktu lebih dari tiga ratus tahun setelah Air Bah Besar, arus pasang hitam merambah ke mana-mana tanpa terkecuali. Jiwamu telah dibasuh oleh air pasang hitam, menyisakan tetesan-tetesan perak yang berkilau.
+
+Itulah cahaya yang menuntun jalan di depan.
+
+Kami berdoa memohon kebangkitanmu, memohon hubunganmu dengan para perintis, memohon agar pancaran cahaya jiwamu menempa fondasi perjalanan peradaban, melampaui kegelapan dan akhirnya mencapai keabadian.
+
+Semoga Kunci Perak menuntun kita.]]
+  },
+  Item_151262_Desc = {
+    Text = "Setelah terbuka, selesaikan semua misi \"Terlahir dalam Malam\" untuk mendapatkan hadiah tambahan berikut"
+  },
+  Item_151262_Name = {
+    Text = "Terlahir Dalam Kegelapan"
+  },
+  Item_151334_Desc = {
+    Text = "Setelah pembelian, dapat menerima semua hadiah tepat waktu"
+  },
+  Item_151334_Name = {
+    Text = "Jam Penyihir Licik"
+  },
+  Item_151337_Desc = {
+    Text = [[
+Dapat diperoleh di "Operasi Malam Penyihir".
+"Ruang dan waktu adalah gelembung-gelembung bulat yang sangat kecil. Dilarang menusuk gelembung kecil yang ditiup oleh Dewa Katak@2 ini, atau racun penyihir akan memberimu pelajaran."]]
+  },
+  Item_151337_Name = {
+    Text = "Dilarang Mengetuk Pintu"
+  },
+  Item_151337_StoryDesc = {
+    Text = "Event Pre-order Versi V2.6.2"
+  },
+  Item_151409_Desc = {
+    Text = [[
+Teks Sementara.
+Digunakan untuk meningkatkan Resonansi Penjaga dalam Peristiwa Investigasi "Teks Sementara".]]
+  },
+  Item_151409_Name = {
+    Text = "Teks sementara"
+  },
+  Item_151695_Desc = {
+    Text = [[
+Setelah mencatat Posse ini, kamu dapat memilih Posse Skill: "Kejahatan Malam" saat menyusun tim.
+Dia akan mengeluarkan tawa cekikikan aneh setelah malam tiba. Katanya, cinta adalah racun yang membuat usus orang bolong.]]
+  },
+  Item_151695_Name = {
+    Text = "Kejahatan Malam"
+  },
+  Item_151695_StoryDesc = {
+    Text = "Ia akan mengeluarkan tawa cekikikan aneh setelah malam tiba. Ia berkata, cinta adalah racun yang membuat usus berlubang dan perut hancur."
+  },
+  Item_151696_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151696_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151697_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151697_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151698_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151698_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151699_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151699_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151700_Desc = {
+    Text = "Sebuah token penanda untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak Hitam yang seram dan mengerikan. Setelah dituduh, kamu bisa tewas bersama karakter lain. Mungkin."
+  },
+  Item_151700_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151701_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151701_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151702_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151702_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151703_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151703_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151704_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151704_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151705_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151705_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151706_Desc = {
+    Text = "Terbuka setelah memperoleh Awakener \"Vivian\""
+  },
+  Item_151706_Name = {Text = "Vivian"},
+  Item_151707_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151707_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151708_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151708_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151709_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151709_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151710_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151710_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151711_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151711_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151712_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151712_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151713_Desc = {
+    Text = "Sebuah token penanda untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu bisa menjalin ikatan hati dengan karakter lain, yang kemudian akan mati bunuh diri demi dirimu. Mungkin."
+  },
+  Item_151713_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151714_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151714_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151715_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151715_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151716_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151716_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151717_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151717_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151718_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151718_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151719_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151719_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151720_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151720_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151721_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151721_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151722_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151722_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151723_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151723_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151724_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151724_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151725_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151725_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151726_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151726_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151727_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151727_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151728_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151728_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151729_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151729_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151730_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151730_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151731_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151731_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151732_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151732_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151733_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151733_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151734_Desc = {
+    Text = "Sebuah token penanda untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak Putih yang kejam dan bengis. Kamu bisa memilih untuk tewas bersama karakter lain. Mungkin."
+  },
+  Item_151734_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151735_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151735_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151736_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151736_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151737_Desc = {
+    Text = "Meningkatkan efek pemulihan tetap dari Corrosion dan Exalt yang ditimbulkan Pemakai, serta memberikan banyak Temporary STR saat Pemakai melepaskan Exalt."
+  },
+  Item_151737_Name = {
+    Text = "Teka-Teki Penujum"
+  },
+  Item_151737_StoryDesc = {
+    Text = "Vivian bukan bagian dari kelompok ini. Sejak dulu dia sudah tahu itu. Pikiran mereka terlalu lamban, dan terlalu banyak hal yang mereka khawatirkan. Mungkin dia bisa menangani hubungan yang begitu rumit, tetapi semua itu adalah hal yang paling, paling, paling tidak penting.\nSesekali, gagasan-gagasan aneh muncul di benaknya: dunia adalah kuali raksasa, dan segala sesuatu yang lain adalah bahan untuk meracik ramuan. Semua itu akan menyuling kehormatan, membekukan sejarah, meramu cinta, hingga pada akhirnya, setelah waktu yang panjang, menghasilkan kepahitan abadi.\nJika tidak, mengapa semua hal yang menyenangkan berbahaya, sementara untuk mendapatkan imbalan yang indah, orang harus melalui kesukaran yang tak terbayangkan?\nDi dunia ini, hanya tidur yang manis dan dapat dipercaya, ganjaran termudah bagi semua makhluk hidup.\nJadi, saat kuil memilihnya, dia sama sekali tidak terkejut.\nDia begitu enggan berurusan dengan manusia, sudah sewajarnya dia menggunakan kekuatan-Nya untuk menciptakan buah yang pahit.\nRamuan atau racun. Pilih salah satu, lalu sekali seumur hidup, kau bisa memilih yang satunya lagi.\n\"Kesempatan ini hanya datang sekali seumur hidup, lho.\"\n\"Penujum\" yang bersembunyi dalam bayangan terkekeh-kekeh.\n—Dia memilih ramuan.\n\"Penujum\" yang terpaksa berbagi kekuatan dengannya melompat ke pelukannya, lalu berkoak-koak marah.\n\"Kau menipuku! Dasar penipu bermuka dua! Dengan sifat muram yang kau tunjukkan diam-diam, seharusnya kau memilih racun tanpa ragu, mengarungi jalan terlarang seumur hidup, menjadi penyihir mengerikan yang ditakuti semua orang, lalu tanpa sengaja menemukan penebusan jiwa, tergerak oleh perasaan mendalam, dan akhirnya menggunakan kesempatan sekali seumur hidup ini untuk meracik ramuan demi menyelamatkan orang.\"\n\"Lalu aku akan memberitahumu bahwa kesempatan ini palsu, dan membiarkan kau serta Dia mati dalam keputusasaan. Seharusnya memang begitu!\"\n\"Jadi, sebenarnya, apa pun pilihanku, aku hanya bisa meracik racun?\"\n\"Tentu tidak. Ini kontrak sungguhan, bahkan aku pun tak bisa melanggarnya.\"\n\"Kalau begitu… jadi sebenarnya, aku juga tidak punya kesempatan untuk meracik racun?\"\n\"Penujum\" tak menjawab. Oh, tentu Dia masih punya kesempatan: orang yang sepanjang hidupnya meracik ramuan, saat akhirnya memutuskan untuk mengentalkan sedikit kepahitan.\nItu pasti akan menjadi sebotol racun yang luar biasa."
+  },
+  Item_151738_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151738_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151739_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151739_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151740_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151740_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151741_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151741_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151742_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151742_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151743_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151743_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151744_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151744_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151745_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151745_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151746_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151746_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151747_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151747_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151748_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151748_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151749_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151749_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151750_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151750_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151751_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151751_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151752_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151752_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151753_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151753_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151754_Desc = {
+    Text = [[
+Itu adalah kesadaran spiritual yang hilang dari kehendak kuno. Mythag mencerahkan kesadaran spiritual Awakener melalui ritual misterius, dan Awakener yang tercerahkan akan meningkatkan kemampuan mentalnya secara permanen.
+Diperoleh dari konversi saat mendapatkan Vivian secara berulang, digunakan untuk mengaktifkan Mencerahkan dari Vivian.]]
+  },
+  Item_151754_Name = {
+    Text = "Serpihan · Vivian"
+  },
+  Item_151754_StoryDesc = {
+    Text = "Diperoleh melalui konversi saat memperoleh Vivian berulang kali, digunakan untuk mengaktifkan Mencerahkan milik Vivian."
+  },
+  Item_151755_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151755_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151756_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151756_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151757_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151757_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151758_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151758_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151759_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151759_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151760_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151760_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151761_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151761_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151762_Desc = {
+    Text = [[
+Diraih dengan menyelesaikan pencapaian dalam acara "Kemudian, Tiada Yang Tersisa".
+"Tidak ada urusan duniawi, senangnya. Aku langsung tidur saja."]]
+  },
+  Item_151762_Name = {
+    Text = "Atas nama Kunci Perak: Vivian"
+  },
+  Item_151762_StoryDesc = {
+    Text = "Event Gameplay Vivian"
+  },
+  Item_151763_Desc = {
+    Text = "Roda takdir dengan atribut Crit. Rate."
+  },
+  Item_151763_Name = {
+    Text = "Dia dan Lubang Pohonnya"
+  },
+  Item_151763_StoryDesc = {
+    Text = "Zvil tidak menyukai Vivian, mulai dari namanya yang tidak pantas, kenyataan bahwa dia lahir beberapa tahun lebih dulu darinya, belum lagi sifat bermuka dua yang sangat dibencinya.\nZvil tak habis pikir bagaimana dia bisa memiliki kakak seperti itu. Meski sesekali Zvil mendengar Vivian menggerutu dan mengeluh di kamarnya setelah bersosialisasi dengan intens, hampir sepanjang waktu Vivian bersikap begitu, begitu ramah dan lembut kepada semua orang, kecuali dirinya.\n\"Zvil—adikku tersayang.\"\nZvil meronta sekuat tenaga, seperti laba-laba pelompat bodoh yang mengacungkan kaki-kakinya, saat Vivian mengangkatnya keluar dari lubang pohon dengan satu tangan. Wajahnya memerah karena malu sekaligus marah, lalu dia memalingkan muka dan menjerit kepada Vivian.\n\"Aku tidak akan pernah ikut kelas-kelas yang sulit dimengerti itu lagi! Tak satu kata pun! Lagi pula, kau yang paling tua dan paling pintar. Pada akhirnya aku hanya akan menghabiskan hidup di wilayah kecilku, mencari lubang pohon reyot, lalu makan, bermain lumpur, dan tidur. Jadi, kenapa tidak mulai dari sekarang saja?\"\n\"Karena kau tidak boleh marah hanya karena belum mempelajari sebanyak yang kupelajari di usiamu. Kau juga tidak boleh merebut cita-citaku.\"\nZvil membelalakkan matanya.\n\"Masuk ke lubang pohon itu rencanaku. Sejak umur 4 tahun kau sudah tertarik pada peraturan pajak dan undang-undang. Berapa banyak uang pakaianmu yang diam-diam kau gunakan setiap tahun untuk membantu rakyat jelata? Kau benar-benar menyayangi mereka, sedangkan aku benar-benar muak pada mereka.\"\n\"Tentu saja, jangan kira aku akan memihakmu. Kalau kau menginginkan mahkota yang beratnya bukan main itu… setiap orang dari kalian harus membaca buku dan menanggung penderitaan dalam jumlah yang sama.\"\n\"Tapi aku akan berusaha sekuat tenaga mengajarkan semua yang kupelajari kepada kalian, melindungi dan membantu kalian, sampai Ayah dan Ibu membutuhkan kalian untuk menduduki takhta, dan orang yang paling pantas di antara kalian siap untuk melakukannya.\"\n\"Saat hari itu tiba, aku akan puas, lalu bergegas masuk ke lubang pohonku tanpa berhenti sedetik pun dan tak akan keluar lagi. Setelah itu, kalian harus rutin meletakkan semua yang kubutuhkan di mulut lubang, lalu pergi sejauh-jauhnya.\"\n…\nBertahun-tahun kemudian, Zvil yang telah meninggalkan tanah kelahirannya akhirnya mendirikan kembali sebuah negara kecil bersama rakyatnya, negara yang tak tercatat dalam buku mana pun.\nSesekali, pada sore hari di musim gugur, dia memandangi lubang pohon di hutan dengan tatapan kosong.\nDia selalu merasa telah melupakan sesuatu. Tentu saja, kekuatan hitam itu membuat semua orang melupakan negara tersebut, juga setiap orang yang tertinggal di istana itu.\nDia melupakan seorang putri bernama Vivian.\nVivian adalah putri terburuk di seluruh dunia.\nDia cerdas, anggun, dan sopan.\nVivian adalah putri terbaik di seluruh dunia.\nDia kasar, malas, dan bertindak semaunya.\nVivian merebus dirinya sendiri menjadi sepanci sup."
+  },
+  Item_151764_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151764_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151765_Name = {Text = "Vivian"},
+  Item_151766_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151766_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151767_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151767_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151768_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151768_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151769_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151769_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151770_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151770_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151771_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151771_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151772_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151772_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_151773_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Jelita Katak yang memesona. Pada malam hari, kamu dapat saling jatuh cinta dengan seorang karakter lain, yang akan mati demi cintanya padamu. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151773_Name = {
+    Text = "Token Putri Katak"
+  },
+  Item_151774_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151774_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151775_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak putih yang kejam dan lalim. Kamu dapat memilih seorang karakter lain untuk tewas bersama. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151775_Name = {
+    Text = "Token Katak Putih"
+  },
+  Item_151776_Desc = {
+    Text = [[
+Sebuah penanda yang dapat digunakan untuk mengetahui kemampuanmu dalam pertarungan. Kamu adalah Raja Katak hitam yang horor dan menyeramkan. Setelah dituduh, kamu dapat tewas bersama seorang karakter lain. Mungkin.
+
+Minimal dijatuhkan sebanyak {s1} buah]]
+  },
+  Item_151776_Name = {
+    Text = "Token Katak Galak"
+  },
+  Item_152378_Desc = {
+    Text = [[
+Setelah mencatat Posse ini, Anda dapat memilih Posse Skill: "Teks Sementara" saat mengatur formasi.
+
+Teks Sementara]]
+  },
+  Item_152378_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152378_StoryDesc = {
+    Text = "Teks sementara"
+  },
+  Item_152379_Desc = {
+    Text = [[
+Dapat diperoleh dalam "Teks sementara".
+"Teks sementara"]]
+  },
+  Item_152379_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152379_StoryDesc = {
+    Text = "Aktivitas pembelian versi V2.7"
+  },
+  Item_152380_Desc = {
+    Text = "Setelah pembelian, dapat menerima semua hadiah tepat waktu"
+  },
+  Item_152380_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152665_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152665_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152666_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152666_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152667_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152667_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152668_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152668_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152669_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152669_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152670_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152670_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152671_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152671_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152672_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152672_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152673_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152673_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152674_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152674_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152675_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152675_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152676_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152676_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152677_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152677_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152678_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152678_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152679_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152679_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152680_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152680_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152681_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152681_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152682_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152682_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152683_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152683_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152684_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152684_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152685_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152685_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152686_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152686_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152687_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152687_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152688_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152688_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152689_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152689_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152690_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152690_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152691_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152691_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152692_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152692_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152693_Desc = {
+    Text = "Teks sementara"
+  },
+  Item_152693_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152694_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152694_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152695_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152695_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152696_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152696_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152697_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152697_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152698_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152698_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152699_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152699_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152700_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152700_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152701_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152701_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152702_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152702_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152703_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152703_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152704_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152704_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152705_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152705_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152706_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152706_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152707_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152707_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152708_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152708_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152709_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152709_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152710_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152710_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152711_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152711_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152712_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152712_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152713_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152713_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152714_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152714_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152715_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152715_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152716_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152716_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152717_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152717_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152718_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152718_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152719_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_152719_Name = {
+    Text = "Teks sementara"
+  },
+  Item_152843_Name = {
+    Text = "Kemarin yang tidak pudar:Wanda"
+  },
+  Item_152844_Name = {
+    Text = "Kemarin yang tidak pudar:Arachne"
+  },
+  Item_152845_Name = {
+    Text = "Kemarin yang tidak pudar:Winkle"
+  },
+  Item_152846_Name = {
+    Text = "Kemarin yang tidak pudar:Daffodil"
+  },
+  Item_152847_Name = {
+    Text = "Kemarin yang tidak pudar:Jenkin"
+  },
+  Item_152848_Name = {
+    Text = "Kemarin yang tidak pudar: Clementine"
+  },
+  Item_152849_Name = {
+    Text = "Kemarin yang tidak pudar:Erica"
+  },
+  Item_152850_Name = {
+    Text = "Kemarin yang tidak pudar: Castor"
+  },
+  Item_152851_Name = {
+    Text = "Kemarin yang tidak pudar:Horla"
+  },
+  Item_152852_Desc = {
+    Text = [[
+Diperoleh setelah membeli "Proyek Inti" di "Proyek Semester".
+"Semuanya, perhatikan panjiku dan ikuti arahanku!"]]
+  },
+  Item_152852_Name = {
+    Text = "Kemarin yang tidak pudar:Corposant"
+  },
+  Item_152852_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-40"
+  },
+  Item_152853_Desc = {
+    Text = "Diperoleh setelah membeli \"Proyek Inti\" di \"Proyek Semester\".\n\"Berkali-kali, kamu ingin mengajak bicara gadis di tiang kapal itu, tetapi pada akhirnya tak pernah mendapat jawaban. Dia selalu diam-diam memandang jauh ke cakrawala. Mungkin dia mengenang masa lalu, mungkin juga sedang merenung—apa sebenarnya arti sebuah harapan.\""
+  },
+  Item_152853_Name = {
+    Text = "Kemarin yang tidak pudar:Celeste"
+  },
+  Item_152853_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-39"
+  },
+  Item_152854_Name = {
+    Text = "Kemarin yang tidak pudar:Casiah"
+  },
+  Item_152855_Name = {
+    Text = "Kemarin yang tidak pudar: Hameln"
+  },
+  Item_152856_Desc = {
+    Text = "Diperoleh setelah membeli \"Proyek Inti\" di \"Proyek Semester\".\n\"Ah—aku sedang melatih suara. Dengan begitu, aku bisa selalu berada dalam kondisi terbaik dan siap bernyanyi kapan saja.\""
+  },
+  Item_152856_Name = {
+    Text = "Kemarin yang tidak pudar:Tinct"
+  },
+  Item_152857_Desc = {
+    Text = [[
+Diperoleh setelah membeli "Proyek Inti" di "Proyek Semester".
+"Mau melihat tarian baru yang kususun?"]]
+  },
+  Item_152857_Name = {
+    Text = "Kemarin yang tidak pudar:Liz"
+  },
+  Item_152857_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-41"
+  },
+  Item_152859_Name = {
+    Text = "Koleksi Perangko: Aurita"
+  },
+  Item_152860_Name = {
+    Text = "Koleksi Perangko: Faros"
+  },
+  Item_152861_Name = {
+    Text = "Koleksi Perangko: Goliath"
+  },
+  Item_152862_Name = {
+    Text = "Koleksi Perangko: Celeste"
+  },
+  Item_152863_Name = {
+    Text = "Koleksi Perangko: Sanga"
+  },
+  Item_152864_Desc = {
+    Text = "Diperoleh setelah membeli \"Proyek Inti\" di \"Proyek Semester\".\n\"Perangko edisi terbatas yang diterbitkan di lingkungan internal Mythag. Sayangnya, selembar kertas tipis seperti ini tak akan mengalami perubahan tertentu—misalnya, menumbuhkan insang yang lebih lengkap.\""
+  },
+  Item_152864_Name = {
+    Text = "Koleksi Perangko: Caecus"
+  },
+  Item_152864_StoryDesc = {
+    Text = "Topik Tugas Semester Edisi ke-40"
+  },
+  Item_152865_Name = {
+    Text = "Koleksi Perangko: Miryam"
+  },
+  Item_152909_Desc = {
+    Text = "\"Semua masukan yang Anda berikan sudah saya catat. Akan segera saya sampaikan ke bagian administrasi Universitas mythag!\""
+  },
+  Item_152909_Name = {
+    Text = "Hanna·Catatan Wawancara"
+  },
+  Item_152909_StoryDesc = {
+    Text = "Penautan Discord"
+  },
+  Item_152951_Desc = {
+    Text = "Setelah dibuka, selesaikan semua misi \"Menyelami Pikiran\" untuk mendapatkan hadiah tambahan berikut"
+  },
+  Item_152951_Name = {
+    Text = "Pembedah Jiwa"
+  },
+  Item_152952_Desc = {
+    Text = "Roda takdir taktis yang memancing musuh untuk menyerang demi memperoleh bonus Kartu, lalu mengumpulkan spesimen mereka untuk dijadikan Posse."
+  },
+  Item_152952_Name = {
+    Text = "Klinik Imago"
+  },
+  Item_152952_StoryDesc = {
+    Text = "Hujan dan malam menyelimuti kota Londinium. Seorang detektif rendahan yang biasa-biasa saja mengetuk pintu kamar ini. Dia diperintahkan untuk menyelidiki seorang tersangka, tetapi hanya dalam sekejap mata, dia sudah duduk di sisi meja.\nCahaya lampu yang temaram menyinari dinding, meninggalkan bayangan serangga dengan tentakel yang bergerak-gerak.\n\"Dokter, tahu tidak? Sebenarnya aku sama sekali tak ingin menjalankan tugas ini… tapi aku tetap datang. Demi diriku sendiri, bukan demi orang lain yang brengsek itu… Ya, pasti begitu!\"\nSerbuk fosfor berjatuhan, berkilauan dalam cahaya, bak serpihan jiwa, atau remah biskuit yang penuh gula.\n\"Atasanku yang bajingan itu bilang pekerjaan kali ini mudah. Dia selalu bilang begitu. Terakhir kali dia berkata begitu, rekanku tewas; sebelumnya lagi, dua tulang rusukku patah!\"\nKupu-kupu itu mengepakkan sayap, menari naik turun, sebab ia ingin mencurahkan isi hati, ingin melepaskan diri, ingin terbebas.\n\"Haha, aku sudah menginterogasi begitu banyak tersangka yang mengaku punya alasan tersendiri. Mereka mengeluh, membentakku, memohon agar dimaafkan, tapi siapa yang tahu penderitaanku? Dokter, aku tahu kau punya kemampuan luar biasa. Kumohon, dengarkan aku lebih lama lagi—\"\nPrak. Saat ia terbang paling tinggi, bilah tak kasatmata menembus sayapnya. Ia pun berubah menjadi keabadian, menjadi karya seni paling langka di tempat ini, dalam momen seindah itu—bernama \"Penderitaan Seseorang\". Tak ada kolektor yang akan melewatkannya.\nClementine hanya tersenyum dan mendengarkan. Pasien yang terus bicara itu tak tahu bahwa pikiran-pikiran yang terpendam di lubuk hatinya, atau yang bahkan tak pernah muncul sekalipun, telah dikuras habis.\nSama seperti dia tak tahu bahwa ekspresi wajahnya yang terdistorsi dan teriakannya yang putus asa kini dibekukan dalam waktu, untuk dinikmati dan dikenang berulang kali oleh orang di hadapannya.\n…\n\"Benar-benar waktu yang menyenangkan. Kalau rekan-rekanmu juga punya penderitaan serupa, suruh saja mereka datang menemuiku.\" \nHari itu, sebuah spesimen kupu-kupu baru yang istimewa ditambahkan ke klinik psikologi Clementine. Namun, itu bukan yang terakhir. Lemari pajangan yang dipahat dengan teliti masih memiliki banyak ruang untuk diisi lebih banyak lagi—\nSang pemburu duduk di sisi meja, matanya setengah terpejam dengan puas. Dia sudah lama ingin mencicipi penderitaan ini. Tanpa perlu sengaja memancing, orang-orang akan selalu membawa sendiri perasaan semanis madu ke hadapannya, bahkan melupakan sepenuhnya tujuan awal mereka datang ke sini.\nHujan masih turun, menyamarkan banyak suara yang tak biasa. Namun, bunyi nyaring kepompong serangga yang merekah dan dengung yang memanggil kekacauan akan selalu terdengar tepat pada waktunya. Di atas seluruh kota, keduanya berpadu menjadi simfoni yang hanya menjadi miliknya dan kaumnya. Setiap spesimen adalah lagu yang melantunkan penderitaan."
+  },
+  Item_153731_Desc = {
+    Text = "Terbuka setelah memperoleh Awakener \"Tulu: Sovereign\"."
+  },
+  Item_153731_Name = {
+    Text = "Tulu: Sovereign"
+  },
+  Item_153732_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153732_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153733_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153733_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153734_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153734_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153735_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153735_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153736_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153736_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153737_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153737_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153738_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153738_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153739_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153739_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153740_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153740_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153741_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153741_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153742_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153742_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153743_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153743_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153744_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153744_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153745_Desc = {
+    Text = "Roda takdir dengan level pengisian kunci perak."
+  },
+  Item_153745_Name = {
+    Text = "Tulu: SovereignSR(Teks Sementara)"
+  },
+  Item_153745_StoryDesc = {
+    Text = "Tulu: SovereignSR(Teks Sementara)"
+  },
+  Item_153746_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153746_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153747_Name = {
+    Text = "Tulu: Sovereign"
+  },
+  Item_153748_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153748_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153749_Desc = {
+    Text = "Teks sementara"
+  },
+  Item_153749_Name = {
+    Text = "Atas nama Kunci Perak:Tulu: Sovereign"
+  },
+  Item_153749_StoryDesc = {
+    Text = "Event gameplay Tulu: Sovereign"
+  },
+  Item_153750_Name = {
+    Text = "Tulu: Sovereign"
+  },
+  Item_153751_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153751_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153752_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153752_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153753_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153753_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153754_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153754_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153755_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153755_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153756_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153756_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153757_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153757_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153758_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153758_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153759_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153759_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153760_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153760_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153761_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153761_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153762_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153762_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153763_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153763_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153764_Desc = {
+    Text = [[
+Itu adalah kesadaran spiritual yang hilang dari kehendak kuno. Mythag membangkitkan kesadaran spiritual para Awakener melalui ritual misterius. Awakener yang mendapat pencerahan akan meningkatkan kemampuan mentalnya secara permanen.
+Diperoleh dengan mengonversi duplikat Tulu: Sovereign, digunakan untuk mengaktifkan Mencerahkan Tulu: Sovereign.]]
+  },
+  Item_153764_Name = {
+    Text = "Serpihan·Tulu: Sovereign"
+  },
+  Item_153764_StoryDesc = {
+    Text = "Diperoleh melalui konversi saat mendapatkan duplikat Tulu: Sovereign. Digunakan untuk mengaktifkan Mencerahkan Tulu: Sovereign."
+  },
+  Item_153765_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153765_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153766_Desc = {
+    Text = [[
+Sementara
+
+Minimal menjatuhkan {s1} buah]]
+  },
+  Item_153766_Name = {
+    Text = "Teks sementara"
+  },
+  Item_153963_Desc = {
+    Text = "Teks sementara"
+  },
+  Item_153963_Name = {
+    Text = "Teks sementara"
+  },
+  Item_154106_Name = {
+    Text = "Teks sementara"
+  },
+  Item_154122_Desc = {
+    Text = "Permen perayaan yang sengaja dibuat dalam bentuk labu, di dalamnya terdapat campuran berbagai isian, konon ada kesempatan untuk mencicipi rasa yang sangat aneh."
+  },
+  Item_154122_Name = {
+    Text = "Permen Labu Rasa Aneh"
   },
   Item_20124_Name = {Text = "Foto umum"},
   Item_20468_Name = {Text = "Kasus"},
@@ -10838,9 +12179,9 @@ Inspirasi lenyap dalam sekejap, seperti meteor yang melintas di langit malam. Be
   },
   Item_34724_Desc = {
     Text = [[
-Partikel emosi yang berdispersi di lokasi syuting sementara, saat disentuh seolah terdengar tawa riang anak-anak.
-Digunakan untuk meningkatkan resonansi Penjaga dalam mode aktivitas "Misteri Naskah" dan catatan penugasan "Keajaiban Cerita".
-Dapat diperoleh melalui hadiah pencapaian dalam aktivitas terbatas "Keajaiban Cerita".]]
+Partikel emosi yang mengalami dispersi di lokasi syuting sementara, saat disentuh seolah-olah terdengar tawa santai anak-anak.
+Digunakan untuk meningkatkan Resonansi Penjaga dalam gameplay event "Mitos Naskah" dan Catatan Dispatch "Sihir Cerita".
+Dapat diperoleh dengan menyelesaikan pencapaian di event terbatas "Sihir Cerita".]]
   },
   Item_34724_Name = {
     Text = "Hatinya Penampilan"
@@ -11273,9 +12614,9 @@ Simpan perangkat baru dengan inti perak belum murni untuk membuka catatan misi k
   },
   Item_36889_Desc = {
     Text = [[
-Partikel emosi yang ber-Dispersi di Cambrian, saat disentuh seolah tercium aroma anggur merah dan abu yang terbakar.
-Digunakan untuk meningkatkan resonansi Penjaga dalam mode aktivitas "Kota di Danau".
-Dapat diperoleh melalui hadiah pencapaian dalam aktivitas terbatas "Pesta Pembakaran Massal".]]
+Partikel emosi yang mengalami dispersi di Cambrian, saat disentuh seolah-olah tercium aroma anggur merah dan abu yang terbakar.
+Digunakan untuk meningkatkan Resonansi Penjaga dalam gameplay event "Kota di Tengah Danau".
+Dapat diperoleh dengan menyelesaikan pencapaian di event terbatas "Pesta yang Terbakar".]]
   },
   Item_36889_Name = {
     Text = "Hati Kesenangan"
@@ -12250,9 +13591,9 @@ Kekacauan yang terbatas waktunya, untuk menyimpan kristal yang berkembang biak s
   },
   Item_44174_Desc = {
     Text = [[
-Partikel emosi yang berdispersi di dalam Gereja, saat disentuh seolah terdengar doa dan bisikan seseorang.
-Digunakan untuk meningkatkan resonansi Penjaga dalam mode aktivitas "Jalan Gereja" dan catatan penugasan "Warna darah".
-Dapat diperoleh melalui hadiah pencapaian dalam aktivitas terbatas "Gembala Jiwa".]]
+Partikel emosi yang mengalami dispersi di dalam Gereja, saat disentuh seolah-olah terdengar doa dan Bisikan seseorang.
+Digunakan untuk meningkatkan Resonansi Penjaga dalam gameplay event "Jalan Gereja" dan Catatan Dispatch "Warna darah".
+Dapat diperoleh dengan menyelesaikan pencapaian di event terbatas "Gembala Jiwa".]]
   },
   Item_44174_Name = {
     Text = "Hati Penitensi"
@@ -13924,9 +15265,9 @@ Pegunungan gletser yang sangat dingin melahap prajurit yang gagah dan binatang b
   },
   Item_47304_Desc = {
     Text = [[
-Partikel emosi yang berdispersi di Museum lilin, saat disentuh seolah terlihat air mata, pita merah, dan Londinium dalam kabut.
-Digunakan untuk meningkatkan resonansi Penjaga dalam mode aktivitas "Kode Memori" dan catatan penugasan "Pembelahan yang Tenang".
-Dapat diperoleh melalui hadiah pencapaian dalam aktivitas terbatas "Penyembuhan Ganda".]]
+Partikel emosi yang mengalami dispersi di Museum lilin, saat disentuh seolah-olah melihat air mata, pita merah, dan Londinium dalam kabut.
+Digunakan untuk meningkatkan Resonansi Penjaga dalam gameplay event "Pengodean Memori" dan Catatan Dispatch "Pembelahan Hening".
+Dapat diperoleh dengan menyelesaikan pencapaian di event terbatas "Penyembuhan Ganda".]]
   },
   Item_47304_Name = {
     Text = "Hati yang terbelah"
@@ -14016,7 +15357,9 @@ Jika satu kali perawatan tidak ada efek, apa yang harus dilakukan? Coba lagi sat
     Text = "Terapi Konsolidasi Disosiasi"
   },
   Item_48115_Desc = {
-    Text = "Jangan pernah mempertanyakan Bapa, 《Geometri Dasar》, dan resep Dokter. \n Ramuan untuk menjaga kesehatan fisik dan mental Penjaga, tersedia secara terbatas selama periode \"Penyembuhan Ganda\"."
+    Text = [[
+Jangan pernah mempertanyakan Bapa, "Geometri Dasar", dan resep Dokter. 
+ Ramuan untuk menjaga kesehatan fisik dan mental Penjaga, tersedia secara terbatas selama periode "Penyembuhan Ganda".]]
   },
   Item_48115_Name = {
     Text = "Program Pemulihan Disosiasi"
@@ -15235,9 +16578,9 @@ Item yang digunakan untuk pertukaran di "Altar erin".
   },
   Item_52069_Desc = {
     Text = [[
-Partikel emosi yang ber-Dispersi di Lemuria, saat disentuh seolah dapat mendengar Doa dan tangisan seseorang.
-Digunakan untuk meningkatkan resonansi Penjaga dalam mode aktivitas "Kelahiran Negara Dewa".
-Dapat diperoleh melalui hadiah pencapaian dalam aktivitas terbatas "Pengorbanan jurang".]]
+Partikel emosi yang mengalami dispersi di Lemuria, saat disentuh seolah-olah terdengar Doa dan ratapan seseorang.
+Digunakan untuk meningkatkan Resonansi Penjaga dalam gameplay event "Kelahiran Negara Dewa".
+Dapat diperoleh dengan menyelesaikan pencapaian di event terbatas "Pengorbanan jurang".]]
   },
   Item_52069_Name = {
     Text = "Hati yang Beriman"
@@ -16908,7 +18251,7 @@ Dia pernah bertanya seribu kali di tengah malam, mengapa dia harus menanggung pe
     Text = "Pemesanan Awal di Steam"
   },
   Item_54472_Desc = {
-    Text = "\"Ah ah… permukaan laut hari ini juga begitu menyilaukan… apa? Kau bilang itu adalah pantulan cahaya yang kuhasilkan?\""
+    Text = "Diperoleh setelah membeli \"Proyek Inti\" di \"Proyek Semester\".\n\"Ah… Laut hari ini juga begitu berkilau… Apa katamu, itu pantulan cahaya yang kupancarkan?\""
   },
   Item_54472_Name = {
     Text = "Dengan nama Kunci Perak: Faros"
@@ -17300,17 +18643,17 @@ Puisi yang ditemukan di abu taman, digunakan untuk pertukaran inventaris di "Tam
   },
   Item_55129_Desc = {
     Text = [[
-Api telah padam, Abu sisa berserakan di mana-mana, di tempat yang dulu dipenuhi mawar.
-Digunakan untuk meningkatkan resonansi Penjaga dalam mode aktivitas "Kenangan Taman" dan catatan penugasan "Tempat Tinggal Mawar".
-Dapat diperoleh melalui hadiah pencapaian dalam aktivitas terbatas "Sebelum Layunya di Musim Semi".]]
+Api telah padam, Abu sisa yang memenuhi tanah jatuh di tempat yang pernah dipenuhi mawar bermekaran.
+Digunakan untuk meningkatkan Resonansi Penjaga dalam gameplay event "Masa Lalu Taman" dan Catatan Dispatch "Kediaman Mawar".
+Dapat diperoleh dengan menyelesaikan pencapaian di event terbatas "Sebelum Layunya Musim Semi".]]
   },
   Item_55129_Name = {Text = "Hati Abu"},
   Item_55246_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 570 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55246_Name = {
     Text = "Puisi Penyesalan"
@@ -17320,7 +18663,7 @@ Setidaknya jatuh 570 buah]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 570 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55247_Name = {
     Text = "Puisi Bahagia"
@@ -17330,67 +18673,67 @@ Paling tidak jatuh 570 buah]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 461 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55248_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55249_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 518]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55249_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55250_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 726]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55250_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55251_Desc = {
     Text = [[
-Ungkapan bunga untuk penyesalan adalah Platycodon. 
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran inventaris di "Taman Platycodon". 
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya terjatuh 720 buah.]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55251_Name = {
     Text = "Puisi Penyesalan"
   },
   Item_55252_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 674]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55252_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55253_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 461 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55253_Name = {
     Text = "Puisi Penyesalan"
   },
   Item_55254_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 726 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55254_Name = {
     Text = "Puisi Penyesalan"
@@ -17400,127 +18743,127 @@ Setidaknya jatuh 726 buah]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 518 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55255_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55256_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 518]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55256_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55257_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 422 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55257_Name = {
     Text = "Puisi Penyesalan"
   },
   Item_55258_Desc = {
     Text = [[
-Kegembiraan adalah bahasa bunga mawar.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran inventaris di "Taman mawar".
+Kegembiraan adalah bahasa mawar.
+Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Setidaknya jatuh 720 buah.]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55258_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55259_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 518 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55259_Name = {
     Text = "Puisi Penyesalan"
   },
   Item_55260_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 461]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55260_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55261_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 576 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55261_Name = {
     Text = "Puisi Penyesalan"
   },
   Item_55262_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 576 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55262_Name = {
     Text = "Puisi Penyesalan"
   },
   Item_55263_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 576]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55263_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55264_Desc = {
     Text = [[
-Ungkapan bunga untuk penyesalan adalah Platycodon. 
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran inventaris di "Taman Platycodon". 
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya terjatuh 720 buah.]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55264_Name = {
     Text = "Puisi Penyesalan"
   },
   Item_55265_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 538]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55265_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55266_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 384]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55266_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55267_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 674 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55267_Name = {
     Text = "Puisi Penyesalan"
@@ -17530,7 +18873,7 @@ Setidaknya jatuh 674 buah]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 726 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55268_Name = {
     Text = "Puisi Bahagia"
@@ -17540,27 +18883,27 @@ Paling tidak jatuh 726 buah]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 518 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55269_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55270_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 726 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55270_Name = {
     Text = "Puisi Penyesalan"
   },
   Item_55271_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 674]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55271_Name = {
     Text = "puisi penuh kecemasan"
@@ -17570,47 +18913,47 @@ Setidaknya menjatuhkan 674]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 384 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55272_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55273_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 922]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55273_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55274_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 422]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55274_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55275_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 538 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55275_Name = {
     Text = "Puisi Penyesalan"
   },
   Item_55276_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 1290]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55276_Name = {
     Text = "puisi penuh kecemasan"
@@ -17620,37 +18963,37 @@ Setidaknya menjatuhkan 1290]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 499 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55277_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55278_Desc = {
     Text = [[
-Kesedihan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran inventaris di "Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya jatuh 720 buah.]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55278_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55279_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 499 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55279_Name = {
     Text = "Puisi Penyesalan"
   },
   Item_55280_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 570 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55280_Name = {
     Text = "Puisi Penyesalan"
@@ -17660,7 +19003,7 @@ Setidaknya jatuh 570 buah]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 538 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55281_Name = {
     Text = "Puisi Bahagia"
@@ -17670,17 +19013,17 @@ Paling tidak jatuh 538 buah]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 576 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55282_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55283_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 518 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55283_Name = {
     Text = "Puisi Penyesalan"
@@ -17690,7 +19033,7 @@ Setidaknya jatuh 518 buah]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 576 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55284_Name = {
     Text = "Puisi Bahagia"
@@ -17700,17 +19043,17 @@ Paling tidak jatuh 576 buah]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 576 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55285_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55286_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 384 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55286_Name = {
     Text = "Puisi Penyesalan"
@@ -17720,27 +19063,27 @@ Setidaknya jatuh 384 buah]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 570 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55287_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55288_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 576]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55288_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55289_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 576 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55289_Name = {
     Text = "Puisi Penyesalan"
@@ -17750,57 +19093,57 @@ Setidaknya jatuh 576 buah]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 674 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55290_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55291_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 570]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55291_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55292_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 1106]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55292_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55293_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 570]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55293_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55294_Desc = {
     Text = [[
-Kesedihan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran inventaris di "Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya jatuh 720 buah.]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55294_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55295_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 576]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55295_Name = {
     Text = "puisi penuh kecemasan"
@@ -17810,17 +19153,17 @@ Setidaknya menjatuhkan 576]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 726 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55296_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55297_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 499]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55297_Name = {
     Text = "puisi penuh kecemasan"
@@ -17830,37 +19173,37 @@ Setidaknya menjatuhkan 499]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 674 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55298_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55299_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 1198]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55299_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55300_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 726]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55300_Name = {
     Text = "puisi penuh kecemasan"
   },
   Item_55301_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 1382]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55301_Name = {
     Text = "puisi penuh kecemasan"
@@ -17870,37 +19213,37 @@ Setidaknya menjatuhkan 1382]]
 Kegembiraan adalah bahasa mawar.
 Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Paling tidak jatuh 422 buah]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55302_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55303_Desc = {
     Text = [[
-Penyesalan adalah bahasa bunga dari Kertanjali.
-Puisi yang ditemukan di dalam abu taman, digunakan untuk menukar inventaris di "Kebun Kertanjali".
+Penyesalan adalah makna bunga balon.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Bunga Balon".
 
-Setidaknya jatuh 674 buah]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55303_Name = {
     Text = "Puisi Penyesalan"
   },
   Item_55304_Desc = {
     Text = [[
-Kegembiraan adalah bahasa bunga mawar.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran inventaris di "Taman mawar".
+Kegembiraan adalah bahasa mawar.
+Puisi yang ditemukan di abu taman, digunakan untuk melakukan pertukaran di "Taman mawar".
 
-Setidaknya jatuh 720 buah.]]
+Paling tidak jatuh {s1} buah]]
   },
   Item_55304_Name = {
     Text = "Puisi Bahagia"
   },
   Item_55305_Desc = {
     Text = [[
-Keresahan adalah bahasa bunga iris.
-Puisi yang ditemukan di abu taman, digunakan untuk pertukaran bahan di"Taman iris".
+Kerinduan adalah makna bunga iris.
+Puisi yang ditemukan di antara abu taman ini dapat digunakan untuk menukar barang di "Kebun Iris".
 
-Setidaknya menjatuhkan 1014]]
+Minimal dijatuhkan sebanyak {s1} buah]]
   },
   Item_55305_Name = {
     Text = "puisi penuh kecemasan"
@@ -17973,7 +19316,9 @@ Jika satu kali perawatan tidak ada efek, apa yang harus dilakukan? Coba lagi sat
     Text = "Terapi Konsolidasi Disosiasi"
   },
   Item_55896_Desc = {
-    Text = "Jangan pernah mempertanyakan Bapa, 《Geometri Dasar》, dan resep Dokter. \n Ramuan untuk menjaga kesehatan fisik dan mental Penjaga, tersedia secara terbatas selama periode \"Penyembuhan Ganda\"."
+    Text = [[
+Jangan pernah mempertanyakan Bapa, "Geometri Dasar", dan resep Dokter. 
+ Ramuan untuk menjaga kesehatan fisik dan mental Penjaga, tersedia secara terbatas selama periode "Penyembuhan Ganda".]]
   },
   Item_55896_Name = {
     Text = "Program Pemulihan Disosiasi"
@@ -18237,9 +19582,9 @@ Kuncup bunga baru yang muncul di puncak gunung Elworth, digunakan untuk pertukar
   },
   Item_56493_Desc = {
     Text = [[
-Partikel emosi yang berdispersi di pegunungan bersalju Elworth. Saat disentuh seolah terdengar suara Gigit dan menelan dari binatang buas.
-Digunakan untuk meningkatkan resonansi Penjaga dalam mode aktivitas "Mulut Raksasa Pegunungan" dan catatan penugasan "Orang yang Kembali ke Elworth".
-Dapat diperoleh melalui hadiah pencapaian dalam aktivitas terbatas "Saat Peleburan Salju di Gunung".]]
+Partikel emosi yang mengalami dispersi di Pegunungan Salju Elworth. Saat disentuh seolah-olah terdengar suara Gigit dan menelan dari binatang buas.
+Digunakan untuk meningkatkan Resonansi Penjaga dalam gameplay event "Mulut Raksasa Pegunungan" dan Catatan Dispatch "Orang yang Kembali ke Elworth".
+Dapat diperoleh dengan menyelesaikan pencapaian di event terbatas "Saat Peleburan Gunung Salju".]]
   },
   Item_56493_Name = {
     Text = "Hati Pemakan"
@@ -21314,190 +22659,190 @@ Namun, ketika kabut kematian menyelimuti, ia akhirnya kembali ke bentuk aslinya.
   },
   Item_61941_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61941_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61942_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61942_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61943_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61943_Name = {Text = "Bunga Beku"},
   Item_61944_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61944_Name = {Text = "Bunga Beku"},
   Item_61945_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61945_Name = {Text = "Bunga Beku"},
   Item_61946_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61946_Name = {Text = "Bunga Beku"},
   Item_61947_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61947_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61948_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61948_Name = {Text = "Bunga Beku"},
   Item_61949_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61949_Name = {Text = "Bunga Beku"},
   Item_61950_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61950_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61951_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61951_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61952_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61952_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61953_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61953_Name = {Text = "Bunga Beku"},
   Item_61954_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61954_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61955_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61955_Name = {Text = "Bunga Beku"},
   Item_61956_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61956_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61957_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61957_Name = {Text = "Bunga Beku"},
   Item_61958_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61958_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61959_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61959_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61960_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61960_Name = {Text = "Bunga Beku"},
   Item_61961_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61961_Name = {
     Text = "Bunga Muda Berembun Perak"
@@ -21514,230 +22859,230 @@ Minimal jatuh {s1} buah]]
   },
   Item_61963_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61963_Name = {Text = "Bunga Beku"},
   Item_61964_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61964_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61965_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61965_Name = {Text = "Bunga Beku"},
   Item_61966_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61966_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61967_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61967_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61968_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61968_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61969_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61969_Name = {Text = "Bunga Beku"},
   Item_61970_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Matahari memberikan warna oranye kuning padanya, merayakan kehidupan yang tak kenal menyerah terlahir di sini.
+Kuncup yang baru muncul dari puncak Elworth, digunakan untuk menukar persediaan dalam "Harapan Kebangkitan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya {s1} buah jatuh]]
   },
   Item_61970_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61971_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61971_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61972_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61972_Name = {Text = "Bunga Beku"},
   Item_61973_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61973_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61974_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61974_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61975_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61975_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61976_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61976_Name = {Text = "Bunga Beku"},
   Item_61977_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61977_Name = {Text = "Bunga Beku"},
   Item_61978_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61978_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61979_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61979_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61980_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61980_Name = {Text = "Bunga Beku"},
   Item_61981_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61981_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61982_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61982_Name = {Text = "Bunga Beku"},
   Item_61983_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61983_Name = {Text = "Bunga Beku"},
   Item_61984_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61984_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61985_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61985_Name = {Text = "Bunga Beku"},
   Item_61986_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61986_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61987_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61987_Name = {
     Text = "Bunga Matahari Kecil"
@@ -21754,84 +23099,84 @@ Minimal jatuh {s1} buah]]
   },
   Item_61989_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61989_Name = {Text = "Bunga Beku"},
   Item_61990_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61990_Name = {Text = "Bunga Beku"},
   Item_61991_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61991_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61992_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Matahari memberikan warna oranye kuning padanya, merayakan kehidupan yang tak kenal menyerah terlahir di sini.
+Kuncup yang baru muncul dari puncak Elworth, digunakan untuk menukar persediaan dalam "Harapan Kebangkitan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya {s1} buah jatuh]]
   },
   Item_61992_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61993_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61993_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61994_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61994_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_61995_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61995_Name = {
     Text = "Bunga Muda Berembun Perak"
   },
   Item_61996_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_61996_Name = {Text = "Bunga Beku"},
   Item_61997_Desc = {
     Text = [[
-Cahaya bulan melapisinya dengan putih perak, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Niat Bertarung Pembalasan Dendam".
+Sinar bulan melapisi dengan warna perak, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Semangat balas dendam" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61997_Name = {
     Text = "Bunga Muda Berembun Perak"
@@ -21848,20 +23193,20 @@ Minimal jatuh {s1} buah]]
   },
   Item_61999_Desc = {
     Text = [[
-Sinar matahari melapisinya dengan kuning jingga, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Harapan Kelahiran Kembali".
+Sinar matahari melapisi dengan warna oranye, merayakan kehidupan yang tak tertundukkan lahir di sini.
+Tunas baru dari puncak Elworth digunakan dalam "Harapan kebangkitan" untuk pertukaran inventaris.
 
-Minimal jatuh {s1} buah]]
+Paling tidak jatuh sebanyak {s1} buah]]
   },
   Item_61999_Name = {
     Text = "Bunga Matahari Kecil"
   },
   Item_62000_Desc = {
     Text = [[
-Salju melapisinya dengan biru pucat, merayakan kelahiran HP yang tak tergoyahkan di sini.
-Kuncup bunga yang baru lahir dari puncak gunung Elworth, digunakan untuk menukar sumber daya dalam "Ambisi yang Devour".
+Salju dan es melapisinya dengan cahaya kebiruan untuk merayakan kehidupan tak terkalahkan yang lahir di sini.
+Tunas baru yang lahir dari puncak Gunung Elworth, digunakan untuk pertukaran inventaris dalam "Ambisi Menelan".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_62000_Name = {Text = "Bunga Beku"},
   Item_65615_Desc = {
@@ -23458,15 +24803,6 @@ Tidak tahu apakah itu untuk mendorong Narsis, topi ini, seperti yang dijanjikan 
 "Ini topi yang sangat bagus, aku pasti akan menjaganya dengan baik."
 Bunga hitam-ungu yang indah akhirnya mekar di kepala pemilik barunya.]]
   },
-  Item_68688_Desc = {
-    Text = "Roda takdir dengan level pengisian kunci perak."
-  },
-  Item_68688_Name = {
-    Text = "Genesis Tulu SR (teks sementara)"
-  },
-  Item_68688_StoryDesc = {
-    Text = "Genesis Tulu SR (teks sementara)"
-  },
   Item_68689_Desc = {
     Text = "Roda takdir dengan level pengisian kunci perak."
   },
@@ -24448,7 +25784,9 @@ Wadah yang memancarkan cahaya keemasan, cairan emas terus mengalir di tepi wadah
     Text = "Hadiah dari aliran emas"
   },
   Item_69892_Desc = {
-    Text = "Jangan pernah mempertanyakan Bapa, 《Geometri Dasar》, dan resep Dokter. \n Ramuan untuk menjaga kesehatan fisik dan mental Penjaga, tersedia secara terbatas selama periode \"Penyembuhan Ganda\"."
+    Text = [[
+Jangan pernah mempertanyakan Bapa, "Geometri Dasar", dan resep Dokter. 
+ Ramuan untuk menjaga kesehatan fisik dan mental Penjaga, tersedia secara terbatas selama periode "Penyembuhan Ganda".]]
   },
   Item_69892_Name = {
     Text = "Program Pemulihan Disosiasi"
@@ -24689,80 +26027,80 @@ Dia memilih mahkota itu, dan mahkota itu juga memilihnya.
   },
   Item_71393_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71393_Name = {
     Text = "Bagian Boneka"
   },
   Item_71394_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71394_Name = {
     Text = "Bagian Boneka"
   },
   Item_71395_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang diperlukan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71395_Name = {
     Text = "Bagian Boneka"
   },
   Item_71396_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71396_Name = {
     Text = "Bagian Boneka"
   },
   Item_71397_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71397_Name = {
     Text = "Bagian Boneka"
   },
   Item_71398_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71398_Name = {
     Text = "Bagian Boneka"
   },
   Item_71399_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71399_Name = {
     Text = "Bagian Boneka"
   },
   Item_71400_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di eranya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71400_Name = {
     Text = "Bagian Boneka"
@@ -24779,260 +26117,260 @@ Minimal jatuh {s1} buah]]
   },
   Item_71402_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71402_Name = {
     Text = "Bagian Boneka"
   },
   Item_71403_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71403_Name = {
     Text = "Bagian Boneka"
   },
   Item_71404_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71404_Name = {
     Text = "Bagian Boneka"
   },
   Item_71405_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Jatuhkan setidaknya {s1} buah.]]
   },
   Item_71405_Name = {
     Text = "Bagian Boneka"
   },
   Item_71406_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71406_Name = {
     Text = "Bagian Boneka"
   },
   Item_71407_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71407_Name = {
     Text = "Bagian Boneka"
   },
   Item_71408_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71408_Name = {
     Text = "Bagian Boneka"
   },
   Item_71409_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71409_Name = {
     Text = "Bagian Boneka"
   },
   Item_71410_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71410_Name = {
     Text = "Bagian Boneka"
   },
   Item_71411_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di eranya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71411_Name = {
     Text = "Bagian Boneka"
   },
   Item_71412_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di eranya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71412_Name = {
     Text = "Bagian Boneka"
   },
   Item_71413_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71413_Name = {
     Text = "Bagian Boneka"
   },
   Item_71414_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di eranya, dapat memetabolisme bagian-bagian lama dari Boneka. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71414_Name = {
     Text = "Bagian Boneka"
   },
   Item_71415_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di eranya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71415_Name = {
     Text = "Bagian Boneka"
   },
   Item_71416_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71416_Name = {
     Text = "Bagian Boneka"
   },
   Item_71417_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Jatuhkan setidaknya {s1} buah.]]
   },
   Item_71417_Name = {
     Text = "Bagian Boneka"
   },
   Item_71418_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71418_Name = {
     Text = "Bagian Boneka"
   },
   Item_71419_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71419_Name = {
     Text = "Bagian Boneka"
   },
   Item_71420_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di eranya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71420_Name = {
     Text = "Bagian Boneka"
   },
   Item_71421_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71421_Name = {
     Text = "Bagian Boneka"
   },
   Item_71422_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71422_Name = {
     Text = "Bagian Boneka"
   },
   Item_71423_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71423_Name = {
     Text = "Bagian Boneka"
   },
   Item_71424_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di eranya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71424_Name = {
     Text = "Bagian Boneka"
   },
   Item_71425_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71425_Name = {
     Text = "Bagian Boneka"
   },
   Item_71426_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71426_Name = {
     Text = "Bagian Boneka"
   },
   Item_71427_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di eranya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71427_Name = {
     Text = "Bagian Boneka"
@@ -25049,140 +26387,140 @@ Minimal jatuh {s1} buah]]
   },
   Item_71429_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71429_Name = {
     Text = "Bagian Boneka"
   },
   Item_71430_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang diperlukan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71430_Name = {
     Text = "Bagian Boneka"
   },
   Item_71431_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Jatuhkan setidaknya {s1} buah.]]
   },
   Item_71431_Name = {
     Text = "Bagian Boneka"
   },
   Item_71432_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71432_Name = {
     Text = "Bagian Boneka"
   },
   Item_71433_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71433_Name = {
     Text = "Bagian Boneka"
   },
   Item_71434_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71434_Name = {
     Text = "Bagian Boneka"
   },
   Item_71435_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71435_Name = {
     Text = "Bagian Boneka"
   },
   Item_71436_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Jatuhkan setidaknya {s1} buah.]]
   },
   Item_71436_Name = {
     Text = "Bagian Boneka"
   },
   Item_71437_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di eranya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71437_Name = {
     Text = "Bagian Boneka"
   },
   Item_71438_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di eranya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71438_Name = {
     Text = "Bagian Boneka"
   },
   Item_71439_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71439_Name = {
     Text = "Bagian Boneka"
   },
   Item_71440_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang diperlukan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71440_Name = {
     Text = "Bagian Boneka"
   },
   Item_71441_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang diperlukan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71441_Name = {
     Text = "Bagian Boneka"
   },
   Item_71442_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_71442_Name = {
     Text = "Bagian Boneka"
@@ -25199,20 +26537,20 @@ Minimal jatuh {s1} buah]]
   },
   Item_71444_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan di eranya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71444_Name = {
     Text = "Bagian Boneka"
   },
   Item_71445_Desc = {
     Text = [[
-Roda gigi presisi yang mewakili teknologi mutakhir zamannya, dapat menggantikan bagian-bagian usang dari boneka.
-Komponen roda gigi yang digunakan Doll untuk memperbaiki tubuhnya. Digunakan untuk menukar barang yang dibutuhkan di toko.
+Gigi presisi yang mewakili teknologi terdepan pada masanya, dapat memetabolisme bagian-bagian Boneka yang sudah usang. 
+Gear yang digunakan oleh Boneka untuk memperbaiki Tubuh. Digunakan untuk Pertukaran Inventaris yang dibutuhkan di toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_71445_Name = {
     Text = "Bagian Boneka"
@@ -25622,7 +26960,7 @@ Selesaikan pencapaian dalam acara "Terkubur Dalam Memori".
   },
   Item_72870_EmojiName = {Text = "Terluka"},
   Item_72870_Name = {
-    Text = "Mythag Tidak Senang: Caecus·Terluka"
+    Text = "Caecus·Terluka"
   },
   Item_72870_StoryDesc = {
     Text = "Catatan Kursus Edisi ke-19"
@@ -26297,7 +27635,9 @@ Dapat diperoleh setelah membeli "Kursus Inti" di "Catatan Kursus".
     Text = "Kupon Koleksi Penampilan Eksklusif"
   },
   Item_72937_Desc = {
-    Text = "\"Berita, berita, di mana ada berita besar?\""
+    Text = [[
+Diperoleh setelah membeli "Proyek Inti" di "Proyek Semester".
+"Berita, berita! Di mana ada berita besar?"]]
   },
   Item_72937_Name = {
     Text = "Atas nama Kunci Perak: Hanna"
@@ -26664,20 +28004,20 @@ Minimal jatuh {s1} buah]]
   },
   Item_75780_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang seolah-olah direndam dalam lumpur berdarah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus. 
+Sepertinya ini bisa mendapatkan simpati pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_75780_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
   },
   Item_75781_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergesekan, mungkin itu hanya perasaanmu. 
+Sepertinya bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah.]]
   },
   Item_75781_Name = {
     Text = "Skull Binatang Pucat"
@@ -26738,10 +28078,10 @@ Minimal jatuh {s1} buah]]
   },
   Item_75788_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergesekan, mungkin hanya ilusi belaka. 
+Sepertinya bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah.]]
   },
   Item_75788_Name = {
     Text = "Skull Binatang Pucat"
@@ -26758,10 +28098,10 @@ Minimal jatuh {s1} buah]]
   },
   Item_75790_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang seolah-olah direndam dalam lumpur berdarah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus. 
+Sepertinya ini bisa mendapatkan perhatian pemilik toko tersebut. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah.]]
   },
   Item_75790_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
@@ -26778,30 +28118,30 @@ Minimal jatuh {s1} buah]]
   },
   Item_75792_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang seolah-olah direndam dalam lumpur berdarah, warna merah tua yang membandel telah menyerap ke dalam tulang dan tidak dapat dihapus. 
+Sepertinya ini bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_75792_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
   },
   Item_75793_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergesekan, mungkin hanya ilusi belaka. 
+Sepertinya bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah.]]
   },
   Item_75793_Name = {
     Text = "Skull Binatang Pucat"
   },
   Item_75794_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang seolah-olah direndam dalam lumpur berdarah, warna merah tua yang membandel telah menyerap ke dalam tulang dan tidak bisa dihapus. 
+Sepertinya ini bisa mendapatkan perhatian baik dari pemilik toko tersebut. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_75794_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
@@ -26818,40 +28158,40 @@ Minimal jatuh {s1} buah]]
   },
   Item_75796_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang direndam dalam lumpur berdarah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus. 
+Sepertinya ini bisa mendapatkan perhatian baik dari pemilik toko. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya akan jatuh {s1} buah.]]
   },
   Item_75796_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
   },
   Item_75797_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang seolah-olah direndam dalam lumpur berdarah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus. 
+Sepertinya ini bisa mendapatkan perhatian pemilik toko tersebut. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah.]]
   },
   Item_75797_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
   },
   Item_75798_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang terendam dalam lumpur berdarah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus. 
+Sepertinya ini bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah.]]
   },
   Item_75798_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
   },
   Item_75799_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang liar yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergemeretak, mungkin hanya ilusi belaka. 
+Sepertinya bisa mendapatkan perhatian positif dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya akan jatuh {s1} buah.]]
   },
   Item_75799_Name = {
     Text = "Skull Binatang Pucat"
@@ -26868,10 +28208,10 @@ Minimal jatuh {s1} buah]]
   },
   Item_75801_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergesekan, mungkin itu hanya perasaanmu. 
+Sepertinya bisa mendapatkan simpati pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah.]]
   },
   Item_75801_Name = {
     Text = "Skull Binatang Pucat"
@@ -26888,10 +28228,10 @@ Minimal jatuh {s1} buah]]
   },
   Item_75803_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang seolah-olah direndam dalam lumpur berdarah, warna merah tua yang membandel telah menyerap ke dalam tulang dan tidak bisa dihapus. 
+Sepertinya ini bisa mendapatkan perhatian baik dari pemilik toko tersebut. 
 
-Minimal jatuh {s1} buah]]
+Minimal jatuh {s1} buah.]]
   },
   Item_75803_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
@@ -26908,10 +28248,10 @@ Minimal jatuh {s1} buah]]
   },
   Item_75805_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang liar yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergemeretak, mungkin itu hanya perasaanmu. 
+Sepertinya bisa mendapatkan perhatian positif dari pemilik toko tersebut. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya akan jatuh {s1} buah.]]
   },
   Item_75805_Name = {
     Text = "Skull Binatang Pucat"
@@ -26928,10 +28268,10 @@ Minimal jatuh {s1} buah]]
   },
   Item_75807_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergemeretak, mungkin hanya ilusi belaka. 
+Sepertinya dapat memenangkan perhatian pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah.]]
   },
   Item_75807_Name = {
     Text = "Skull Binatang Pucat"
@@ -26958,20 +28298,20 @@ Minimal jatuh {s1} buah]]
   },
   Item_75810_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergemeretak, mungkin hanya ilusi belaka. 
+ Sepertinya bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+ Minimal jatuh sebanyak {s1} buah.]]
   },
   Item_75810_Name = {
     Text = "Skull Binatang Pucat"
   },
   Item_75811_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergemeretak, mungkin hanya ilusi belaka. 
+Sepertinya dapat memenangkan perhatian pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah.]]
   },
   Item_75811_Name = {
     Text = "Skull Binatang Pucat"
@@ -27008,20 +28348,20 @@ Minimal jatuh {s1} buah]]
   },
   Item_75815_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergemeretak, mungkin hanya perasaanmu saja. 
+Sepertinya bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah.]]
   },
   Item_75815_Name = {
     Text = "Skull Binatang Pucat"
   },
   Item_75816_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang seolah-olah direndam dalam lumpur berdarah, warna merah tua yang membandel telah menyerap ke dalam tulang dan tidak dapat dihapus. 
+Sepertinya ini bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_75816_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
@@ -27088,10 +28428,10 @@ Minimal jatuh {s1} buah]]
   },
   Item_75823_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang seolah-olah direndam dalam lumpur berdarah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus. 
+Sepertinya ini bisa mendapatkan perhatian pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jumlah jatuhnya adalah {s1} buah.]]
   },
   Item_75823_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
@@ -27108,20 +28448,20 @@ Minimal jatuh {s1} buah]]
   },
   Item_75825_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang liar yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergemeretak, mungkin itu hanya perasaanmu. 
+Sepertinya bisa mendapatkan simpati pemilik toko tersebut. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah.]]
   },
   Item_75825_Name = {
     Text = "Skull Binatang Pucat"
   },
   Item_75826_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergemeretak, mungkin hanya ilusi belaka. 
+ Sepertinya bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+ Minimal jatuh sebanyak {s1} buah.]]
   },
   Item_75826_Name = {
     Text = "Skull Binatang Pucat"
@@ -27138,10 +28478,10 @@ Minimal jatuh {s1} buah]]
   },
   Item_75828_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang liar yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergemeretak, mungkin itu hanya perasaanmu. 
+Sepertinya bisa mendapatkan simpati pemilik toko tersebut. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah.]]
   },
   Item_75828_Name = {
     Text = "Skull Binatang Pucat"
@@ -27168,30 +28508,30 @@ Minimal jatuh {s1} buah]]
   },
   Item_75831_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang seolah-olah direndam dalam lumpur berdarah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus. 
+Sepertinya ini bisa mendapatkan perhatian pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jumlah jatuhnya adalah {s1} buah.]]
   },
   Item_75831_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
   },
   Item_75832_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang liar yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergemeretak, mungkin hanya ilusi belaka. 
+ Sepertinya bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+ Minimal menjatuhkan {s1} buah.]]
   },
   Item_75832_Name = {
     Text = "Skull Binatang Pucat"
   },
   Item_75833_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang liar yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergemeretak, mungkin hanya ilusi belaka. 
+ Sepertinya bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+ Minimal menjatuhkan {s1} buah.]]
   },
   Item_75833_Name = {
     Text = "Skull Binatang Pucat"
@@ -27228,20 +28568,20 @@ Minimal jatuh {s1} buah]]
   },
   Item_75837_Desc = {
     Text = [[
-Tengkorak binatang yang kering dan pucat, sesekali mengeluarkan bunyi gemeretak seperti suara gigi beradu, mungkin itu hanya ilusimu.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang liar yang kering dan pucat, sesekali mengeluarkan suara seperti gigi bergemeretak, mungkin itu hanya perasaanmu saja.
+Sepertinya bisa mendapatkan simpati pemilik toko tersebut.
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah.]]
   },
   Item_75837_Name = {
     Text = "Skull Binatang Pucat"
   },
   Item_75838_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang direndam dalam lumpur berdarah, warna merah tua yang membandel telah menembus ke dalam tulang dan tidak dapat dihapus. 
+Sepertinya ini bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah.]]
   },
   Item_75838_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
@@ -27258,10 +28598,10 @@ Minimal jatuh {s1} buah]]
   },
   Item_75840_Desc = {
     Text = [[
-Tengkorak binatang yang seolah terendam dalam lumpur darah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus.
-Seperti bisa memenangkan hati pemilik toko itu.
+Tengkorak binatang yang terendam dalam lumpur berdarah, warna merah tua yang membandel telah meresap ke dalam tulang dan tidak bisa dihapus. 
+Sepertinya bisa mendapatkan perhatian baik dari pemilik toko itu. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah.]]
   },
   Item_75840_Name = {
     Text = "Tulang Belakang Binatang Merah Marun"
@@ -27394,7 +28734,7 @@ Mengalihkan saat mendapatkan Lantigos secara berulang, untuk mengaktifkan Mencer
     Text = "Paradoks Realisme"
   },
   Item_77877_StoryDesc = {
-    Text = "Dia melihat menara gereja meleleh seperti lilin, menetes di sayap putih bersih pastor. Patung santo di kaca patri membusuk dengan kecepatan tinggi menjadi tengkorak, kemudian dalam sekejap mundur menjadi bayi. Bentuk geometris tajam dan bulat melafalkan dari mulut para penganut, memenuhi seluruh aula.\nDia melihat ruang stasiun kereta api terlipat berulang kali menjadi ruang non-Euclidean, dengan platform jauh di kejauhan namun dekat, sementara pintu masuk pemeriksaan yang dekat sangat jauh. Jam di aula berputar berlawanan arah jarum jam, kerumunan seperti tulang kering melangkah mundur seolah ditarik garis tak terlihat, asap ungu pekat mengalir dari langit ke cerobong kereta.\nDia melihat 'Kosong' di hutan menjadi bentuk nyata, pohon, batu, dan sulur hanya garis tepi setengah transparan yang menggambarkan 'Kosong'. Bulu angsa adalah mosaik warna yang terus berubah, di mana mereka berenang, danau membeku menjadi kaca berwarna setengah transparan. Di bawah bangku pasangan yang berpelukan, bayangan cerah berwarna oranye mencoba menggigit pergelangan kaki pemiliknya.\nDia melihat not-not di aula opera menabrak penonton seperti hujan, dia melihat kuburan bergetar perlahan, seperti kulit monster besar yang bernapas……\nDia melihat banyak sekali. Dia memberi tahu ibunya, gurunya, temannya tentang apa yang dilihatnya, dia melukis apa yang dilihatnya. Dia ingin membawa dunia yang dilihatnya ke depan orang-orang, tetapi orang-orang di sekitarnya semakin sedikit, satu dunia semakin jauh darinya.\nNamun mengapa? Dia hanya mencatat apa yang dia lihat. Pikman tidak bisa memahami itu.\nPikman yang sedih berdiri di depan cermin. Dia melihat seekor ghoul tersenyum lebar dengan gigi tajam ke arahnya.\n\"Tidak ada yang lebih penting daripada melihat yang nyata. Kegilaan, Kekacauan, Serakah…… Ingin melihatnya, Pikman?\"\nPikman yang tercerahkan tersenyum padanya, melangkah ke dalam cermin itu.\nDia hanya ingin menyaksikan kebangkitan yang paling ekstrem dari kegilaan yang nyata, dan dengan setia menggambarkannya di atas kanvasnya.\nDia bukan manusia, dan bukan juga ghoul.\nDia hanyalah pelukis realis Pikman."
+    Text = "Dia melihat menara gereja meleleh seperti lilin, menetes ke sayap putih sang pastur. Gambar orang suci di kaca patri membusuk dengan sangat cepat menjadi tengkorak, lalu dalam sekejap mundur kembali menjadi bayi. Bentuk-bentuk geometris tajam dan membulat dilantunkan dari mulut para umat, menumpuk memenuhi seluruh aula.\nDia melihat ruang stasiun kereta terlipat berulang kali menjadi ruang non-Euclidean; peron di kejauhan tampak begitu dekat di depan mata, sedangkan gerbang tiket di dekatnya terasa tak terjangkau. Jam dinding di aula berputar berlawanan arah jarum jam, kerumunan orang yang menyerupai tulang kering berjalan mundur seolah ditarik oleh benang-benang tak terlihat, dan kabut tebal sewarna violet melayang dari awan ke dalam cerobong asap kereta api.\nDia melihat \"kehampaan\" di hutan memadat menjadi wujud nyata, di mana pepohonan, bebatuan, dan tanaman merambat hanyalah garis luar semi-transparan yang digambar oleh batas \"kehampaan\" tersebut. Bulu-bulu angsa berupa petak-petak warna mosaik yang terus berubah; di mana pun mereka berenang lewat, air danau membeku menjadi kaca berwarna semi-transparan. Di bawah bangku tempat pasangan bersandar mesra, sesosok bayangan berwarna jingga terang sedang mencoba menggerogoti pergelangan kaki tuannya.\nDia melihat not-not musik di gedung opera menghujani bangku penonton, dia melihat pemakaman berombak lembut bagaikan permukaan kulit monster raksasa yang sedang bernapas……\nDia melihat banyak hal, teramat banyak. Dia menceritakan apa yang dilihatnya kepada ibu, guru, dan teman-temannya; dia melukiskan apa yang dilihatnya ke dalam lukisan. Dia ingin membawa dunia di matanya ke hadapan orang-orang, namun orang di sekitarnya semakin berkurang, dan satu dunia semakin menjauh darinya.\nNamun mengapa bisa begitu? Dia hanya mencatat apa yang dilihatnya. Pickman memikirkannya berkali-kali namun tetap tak bisa mengerti.\nPickman yang bersedih berdiri di depan cermin. Dia melihat seekor ghoul menyeringai padanya dengan mulut penuh taring tajam.\n\"Tidak ada yang lebih penting daripada menyaksikan kenyataan. Kegilaan, kekacauan, keserakahan… mau pergi melihatnya, Pickman?\"\nPickman yang telah tercerahkan tersenyum padanya, lalu melangkah memasuki cermin itu.\nDia hanya ingin menyaksikan sendiri kenyataan gila yang paling ekstrem, dan melukiskannya dengan setia di atas kanvasnya.\nDia bukan manusia, bukan pula ghoul.\nDia hanyalah Sang Pelukis realis, Pickman."
   },
   Item_77879_Name = {Text = "Pollux"},
   Item_77880_Name = {Text = "Caraboo"},
@@ -27642,38 +28982,6 @@ Dikonversi saat mendapatkan Afrgomon secara berulang, digunakan untuk mengaktifk
   Item_78732_Name = {
     Text = "Nyanyian Serangga Gelombang Gelap·Pemesanan Terbatas Waktu"
   },
-  Item_78758_Desc = {
-    Text = [[
-Itu adalah kesadaran yang hilang dari kehendak kuno. Mythag menginspirasi kesadaran Awakener melalui ritual misterius, dan Awakener yang terinspirasi akan memperkuat kemampuan rohnya secara permanen.
-Dikonversi saat mendapatkan Pemilik Tidur Genesis, digunakan untuk mengaktifkan Mencerahkan Pemilik Tidur Genesis.]]
-  },
-  Item_78758_Name = {
-    Text = "Serpihan·Genesis Sang Penguasa yang Tertidur"
-  },
-  Item_78758_StoryDesc = {
-    Text = "Dikonversi saat mendapatkan pemilik Genesis yang sedang tidur lagi, digunakan untuk mengaktifkan Mencerahkan pemilik Genesis yang sedang tidur."
-  },
-  Item_78759_Name = {
-    Text = "Pemilik Tidur Genesis"
-  },
-  Item_78760_Desc = {
-    Text = "Teks sementara"
-  },
-  Item_78760_Name = {
-    Text = "Dengan nama Kunci Perak: Penguasa Genesis yang Tidur"
-  },
-  Item_78760_StoryDesc = {
-    Text = "Kegiatan Permainan Tuan Genesis yang Tidur"
-  },
-  Item_78761_Desc = {
-    Text = "Setelah mendapatkan Pembangun \"Genesis Tidur Dalam\", akan terbuka."
-  },
-  Item_78761_Name = {
-    Text = "Pemilik Tidur Genesis"
-  },
-  Item_78762_Name = {
-    Text = "Pemilik Tidur Genesis"
-  },
   Item_78774_Desc = {
     Text = "Dapat secara signifikan meningkatkan Energi Kunci yang dihasilkan oleh pemilik, kerusakan yang disebabkan oleh ledakan kemarahan, dan perisai. Dengan perubahan sikap Tentakel, dapat memperoleh banyak kemarahan dan meningkatkan kerusakan yang diterima oleh musuh."
   },
@@ -27838,18 +29146,18 @@ Semua kebingungan, kekosongan, dan kesendirian, tertutup di bawah topeng, seolah
   },
   Item_78885_StoryDesc = {
     Text = [[
-Matahari memancarkan lebih dari 300 triliun joule energi setiap detik, dan sepermiliar dari energi tersebut akan datang dalam bentuk cahaya dan panas, menempuh jarak lebih dari 14,7 miliar meter, menyerang Bumi dari luar angkasa. 
- Energi ini memenuhi kebutuhan semua makhluk hidup di Bumi, memungkinkan semua spesies dalam tiga domain yang kompleks, besar, dan kacau ini untuk berkembang biak dan berevolusi dengan lancar. 
+Matahari memancarkan lebih dari 300 triliun joule energi per detik, miliaran bagiannya akan datang dalam bentuk cahaya dan panas, menempuh jarak lebih dari 14,7 miliar meter, meluncur dari luar angkasa ke bumi.
+Energi ini memenuhi kebutuhan semua makhluk di bumi, memungkinkan semua spesies dalam tiga dimensi yang kompleks, besar, dan kacau untuk berkembang dan berevolusi dengan lancar.
 
- "Ini adalah kebenaran dunia, tidak ada yang bisa mengubahnya."
- Dia terus mengingatkan dirinya sendiri untuk menjaga stabilitas mentalnya. 
- "Tapi mengapa... begitu panas, begitu terang."
- Karena benda dari 14,7 miliar meter itu perlahan-lahan mengisi pupilnya. 
- Cahaya dan panas menyebar dari pupilnya, membakar setiap inci tubuhnya yang berharga. 
- "Saya mengerti, saya mengerti, saya mengerti mengapa cahaya baru sampai ke Bumi setelah 8 menit 20 detik."
- "Karena kita tidak bisa membayar, harga untuk menghadapi cahaya yang bersinar."
- Ketika dia menerima segalanya, dia mulai tertawa terbahak-bahak. 
- "Ternyata saya lebih dekat dengan Matahari daripada Icarus."]]
+ "Ini adalah kebenaran dunia, tidak ada situasi yang akan mengubahnya."
+Dia terus mengingatkan dirinya sendiri untuk menjaga stabilitas mental.
+ "Tapi kenapa... sepanas ini, secerah ini."
+Karena benda dari jarak 14,7 miliar meter itu perlahan mengisi pupil matanya.
+Cahaya dan panas menyebar dari pupilnya, membakar setiap inci tubuhnya yang megah.
+ "Saya mengerti, saya mengerti mengapa cahaya baru datang ke planet ini setelah 8 menit dan 20 detik."
+ "Karena kita tidak dapat membayar harga untuk menghadapi cahaya."
+Ketika dia menerima segalanya, dia mulai tertawa terbahak-bahak.
+ "Ternyata saya lebih dekat dengan matahari dibandingkan Icarus."]]
   },
   Item_79294_Name = {Text = "Giliranku"},
   Item_79412_Desc = {
@@ -27891,270 +29199,270 @@ Di alam semesta tanpa batas, kau adalah kompas bintang. Ketika bintang-bintang k
   },
   Item_79609_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79609_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79610_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79610_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79611_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79611_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79612_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79612_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79613_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79613_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79614_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79614_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79615_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79615_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79616_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79616_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79617_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79617_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79618_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79618_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79619_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79619_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79620_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79620_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79621_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79621_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79622_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79622_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79623_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79623_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79624_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79624_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79625_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79625_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79626_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79626_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79627_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79627_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79628_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79628_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79629_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79629_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79630_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79630_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79631_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79631_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79632_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79632_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79633_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79633_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79634_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79634_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79635_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79635_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79636_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79636_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79637_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79637_Name = {
     Text = "Laporan Diagnostik"
   },
   Item_79638_Desc = {
     Text = [[
-Laporan diagnosis dengan kolom nama yang sengaja dihapus, mencatat berbagai masalah yang dialami pasien. Mungkin Clementine bersedia menikmati kelezatan yang tersusun dari kenangan-kenangan ini. Digunakan untuk menukar barang di toko.
+Laporan diagnosis yang sengaja dicorat-coret di area nama, menjelaskan berbagai masalah yang dialami pasien, mungkin Clementine ingin mencicipi cita rasa yang terbuat dari memori ini. Digunakan untuk pertukaran inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} item]]
   },
   Item_79638_Name = {
     Text = "Laporan Diagnostik"
@@ -28213,486 +29521,486 @@ Departemen Logistik telah mengeluarkan izin khusus kepada Penjaga yang menyelesa
   },
   Item_81701_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81701_Name = {
     Text = "Bendera sinyal"
   },
   Item_81702_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81702_Name = {
     Text = "Bendera sinyal"
   },
   Item_81703_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81703_Name = {
     Text = "Bendera sinyal"
   },
   Item_81704_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81704_Name = {
     Text = "Bendera sinyal"
   },
   Item_81705_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81705_Name = {
     Text = "Bendera sinyal"
   },
   Item_81706_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81706_Name = {
     Text = "Bendera sinyal"
   },
   Item_81707_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81707_Name = {
     Text = "Bendera sinyal"
   },
   Item_81708_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81708_Name = {
     Text = "Bendera sinyal"
   },
   Item_81709_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81709_Name = {
     Text = "Bendera sinyal"
   },
   Item_81710_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81710_Name = {
     Text = "Bendera sinyal"
   },
   Item_81711_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81711_Name = {
     Text = "Bendera sinyal"
   },
   Item_81712_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81712_Name = {
     Text = "Bendera sinyal"
   },
   Item_81713_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81713_Name = {
     Text = "Bendera sinyal"
   },
   Item_81714_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81714_Name = {
     Text = "Bendera sinyal"
   },
   Item_81715_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81715_Name = {
     Text = "Bendera sinyal"
   },
   Item_81716_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81716_Name = {
     Text = "Bendera sinyal"
   },
   Item_81717_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81717_Name = {
     Text = "Bendera sinyal"
   },
   Item_81718_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81718_Name = {
     Text = "Bendera sinyal"
   },
   Item_81719_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81719_Name = {
     Text = "Bendera sinyal"
   },
   Item_81720_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81720_Name = {
     Text = "Bendera sinyal"
   },
   Item_81721_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81721_Name = {
     Text = "Bendera sinyal"
   },
   Item_81722_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81722_Name = {
     Text = "Bendera sinyal"
   },
   Item_81723_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81723_Name = {
     Text = "Bendera sinyal"
   },
   Item_81724_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81724_Name = {
     Text = "Bendera sinyal"
   },
   Item_81725_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81725_Name = {
     Text = "Bendera sinyal"
   },
   Item_81726_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81726_Name = {
     Text = "Bendera sinyal"
   },
   Item_81727_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81727_Name = {
     Text = "Bendera sinyal"
   },
   Item_81728_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81728_Name = {
     Text = "Bendera sinyal"
   },
   Item_81729_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81729_Name = {
     Text = "Bendera sinyal"
   },
   Item_81730_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81730_Name = {
     Text = "Bendera sinyal"
   },
   Item_81731_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81731_Name = {
     Text = "Bendera sinyal"
   },
   Item_81732_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81732_Name = {
     Text = "Bendera sinyal"
   },
   Item_81733_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81733_Name = {
     Text = "Bendera sinyal"
   },
   Item_81734_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81734_Name = {
     Text = "Bendera sinyal"
   },
   Item_81735_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81735_Name = {
     Text = "Bendera sinyal"
   },
   Item_81736_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81736_Name = {
     Text = "Bendera sinyal"
   },
   Item_81737_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81737_Name = {
     Text = "Bendera sinyal"
   },
   Item_81738_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81738_Name = {
     Text = "Bendera sinyal"
   },
   Item_81739_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81739_Name = {
     Text = "Bendera sinyal"
   },
   Item_81740_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81740_Name = {
     Text = "Bendera sinyal"
   },
   Item_81741_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81741_Name = {
     Text = "Bendera sinyal"
   },
   Item_81742_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81742_Name = {
     Text = "Bendera sinyal"
   },
   Item_81743_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81743_Name = {
     Text = "Bendera sinyal"
   },
   Item_81744_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81744_Name = {
     Text = "Bendera sinyal"
   },
   Item_81745_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81745_Name = {
     Text = "Bendera sinyal"
   },
   Item_81746_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81746_Name = {
     Text = "Bendera sinyal"
   },
   Item_81747_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81747_Name = {
     Text = "Bendera sinyal"
   },
   Item_81748_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81748_Name = {
     Text = "Bendera sinyal"
   },
   Item_81749_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81749_Name = {
     Text = "Bendera sinyal"
   },
   Item_81750_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81750_Name = {
     Text = "Bendera sinyal"
   },
   Item_81751_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81751_Name = {
     Text = "Bendera sinyal"
   },
   Item_81752_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81752_Name = {
     Text = "Bendera sinyal"
   },
   Item_81753_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81753_Name = {
     Text = "Bendera sinyal"
   },
   Item_81754_Desc = {
     Text = [[
-Bendera sinyal yang bermakna "Navigator sedang berada di kapal ini", mungkin Corposant akan mengoleksinya. Digunakan untuk menukar barang di toko.
+Bendera sinyal yang berarti "Navigator berada di kapal ini", mungkin Koper Santi akan mengumpulkannya. Digunakan untuk bertukar inventaris di toko.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_81754_Name = {
     Text = "Bendera sinyal"
@@ -29492,7 +30800,18 @@ Minimal jatuh {s1} buah]]
     Text = "Pelatihan Intensif Rekan"
   },
   Item_89652_StoryDesc = {
-    Text = "Bahkan tanpa ingatan tentang kehidupan sebelumnya, dari ototmu yang tidak terlalu berkembang, bisa terlihat bahwa kamu pasti bukan tipe orang yang menyukai olahraga atau kekerasan sebelumnya.  \nKamu benar-benar tidak mengerti mengapa standar pertempuran untuk penyelidik yang ditetapkan oleh Mythag adalah begitu tinggi dan begitu serba bisa.  \nBukankah fokus seorang penyelidik terletak pada kata \"penyelidikan\", pada kecerdasan, logika yang tajam, dan sedikit keberuntungan yang tepat?  \nSetiap kali Ramona menarikmu dari tempat tidur di asrama tepat waktu, memaksamu berdiri di lapangan yang kosong menghadapi gelombang demi gelombang serangan, kamu sangat merindukan pelajaran logika dari Profesor Dahl yang penuh dengan sarkasme. Meski pun setumpuk tugas dan lembar ujian paling membuat stres, itu jauh lebih lembut daripada rasa sakit yang datang dari dipukul dan jatuh berkali-kali selama pelatihan pertempuran.  \nUntuk yang ke-19 kali, kamu kehilangan keseimbangan karena rapier yang telah memblokir semua jalur gerakmu. Kamu jatuh terduduk di tanah dengan punggung, merasakan seluruh tubuhmu hampir hancur berkeping-keping.  \nSambil terengah-engah, kamu menyeka keringat di dahimu dengan kecewa, dan berkata bahwa kamu tidak akan bangun lagi.  \nRamona tidak menunjukkan ekspresi terkejut. Dia memutar rapier dengan pola bunga pedang yang indah sebelum menyimpannya ke dalam sarung, lalu melangkah dengan suara ketukan tumit yang jelas menuju ke arahmu. Kamu menutup mata, bertekad untuk siap menerima semua kritik dan hujatan.  \nYang tak terduga, tidak ada pukulan atau umpatan datang. Tiga detik kemudian, kamu membuka mata dan hanya melihat wajah yang tersenyum lembut mendekat ke arahmu.  \nRamona sedikit membungkuk dan mengulurkan satu tangan yang terbungkus sarung tangan putih bersih ke arahmu.  \n「Sebenarnya kamu sudah berusaha keras, aku tahu. Tetapi yang harus kita hadapi selalu adalah ketakutan serta bahaya yang tidak diketahui, bahkan aku pun bisa kehilangan kendali dalam beberapa saat tertentu.」  \n「Anggap saja ini untuk membuatku lebih tenang, ayo coba sekali lagi, partner.」"
+    Text = [[
+Bahkan tanpa ingatan tentang kehidupan sebelumnya, dari ototmu yang tidak terlalu berkembang, bisa terlihat bahwa kamu pasti bukan tipe orang yang menyukai olahraga atau kekerasan sebelumnya.  
+Kamu benar-benar tidak mengerti mengapa standar pertempuran untuk penyelidik yang ditetapkan oleh Mythag adalah begitu tinggi dan begitu serba bisa.  
+Bukankah fokus seorang penyelidik terletak pada kata "penyelidikan", pada kecerdasan, logika yang tajam, dan sedikit keberuntungan yang tepat?  
+Setiap kali Ramona menarikmu dari tempat tidur di asrama tepat waktu, memaksamu berdiri di lapangan yang kosong menghadapi gelombang demi gelombang serangan, kamu sangat merindukan pelajaran logika dari Profesor Dahl yang penuh dengan sarkasme. Meski pun setumpuk tugas dan lembar ujian paling membuat stres, itu jauh lebih lembut daripada rasa sakit yang datang dari dipukul dan jatuh berkali-kali selama pelatihan pertempuran.  
+Untuk yang ke-19 kali, kamu kehilangan keseimbangan karena rapier yang telah memblokir semua jalur gerakmu. Kamu jatuh terduduk di tanah dengan punggung, merasakan seluruh tubuhmu hampir hancur berkeping-keping.  
+Sambil terengah-engah, kamu menyeka keringat di dahimu dengan kecewa, dan berkata bahwa kamu tidak akan bangun lagi.  
+Ramona tidak menunjukkan ekspresi terkejut. Dia memutar rapier dengan pola bunga pedang yang indah sebelum menyimpannya ke dalam sarung, lalu melangkah dengan suara ketukan tumit yang jelas menuju ke arahmu. Kamu menutup mata, bertekad untuk siap menerima semua kritik dan hujatan.  
+Yang tak terduga, tidak ada pukulan atau umpatan datang. Tiga detik kemudian, kamu membuka mata dan hanya melihat wajah yang tersenyum lembut mendekat ke arahmu.  
+Ramona sedikit membungkuk dan mengulurkan satu tangan yang terbungkus sarung tangan putih bersih ke arahmu.  
+"Sebenarnya kamu sudah berusaha keras, aku tahu. Tetapi yang harus kita hadapi selalu adalah ketakutan serta bahaya yang tidak diketahui, bahkan aku pun bisa kehilangan kendali dalam beberapa saat tertentu."  
+"Anggap saja ini untuk membuatku lebih tenang, ayo coba sekali lagi, partner."]]
   },
   Item_89842_Desc = {
     Text = "Sebuah kupon yang muncul entah kapan, ketika disentuh muncul ilusi misterius di depan mata. Dapat digunakan untuk menukarkan pakaian fantasi sederhana di\"Pemesanan Pakaian Fantasi\"."
@@ -29706,17 +31025,6 @@ Namun sang penenun abadi itu telah lama menuliskan masa depan setiap orang, mene
   Item_90857_StoryDesc = {
     Text = "Aktivitas pembelian versi V2.5"
   },
-  Item_90858_Desc = {
-    Text = [[
-Dapat diperoleh dalam "Teks sementara".
-"Teks sementara"]]
-  },
-  Item_90858_Name = {
-    Text = "Teks sementara"
-  },
-  Item_90858_StoryDesc = {
-    Text = "Aktivitas pembelian versi V2.7"
-  },
   Item_90859_Desc = {
     Text = "Dapat diperoleh dalam \"Pergerakan Lautan Dalam·Catatan Perjalanan Terbatas\".\n \"Ketika kemuliaan dari rongga dada menyinari dunia, Ibu Dewa di atas altar meneteskan air mata terakhirnya sebagai manusia.\""
   },
@@ -29749,12 +31057,6 @@ Dapat diperoleh di "Kreasi Seribu Harapan".
   Item_90912_Name = {
     Text = "Gerakan Janin Lautan Dalam·Perjalanan Terbatas"
   },
-  Item_90913_Desc = {
-    Text = "Setelah pembelian, dapat menerima semua hadiah tepat waktu"
-  },
-  Item_90913_Name = {
-    Text = "Teks sementara"
-  },
   Item_90914_Desc = {
     Text = "Setelah pembelian, dapat menerima semua hadiah tepat waktu"
   },
@@ -29769,27 +31071,27 @@ Dapat diperoleh di "Kreasi Seribu Harapan".
   },
   Item_90954_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90954_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90955_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90955_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90956_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90956_Name = {
     Text = "Daging panggang lezat dari Leo"
@@ -29802,243 +31104,243 @@ Minimal jatuh {s1} buah]]
   },
   Item_90958_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90958_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90959_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90959_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90960_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90960_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90961_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90961_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90962_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90962_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90963_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90963_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90964_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90964_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90965_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90965_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90966_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90966_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90967_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90967_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90968_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90968_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90969_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90969_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90970_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90970_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90971_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90971_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90972_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90972_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90973_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90973_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90974_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90974_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90975_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90975_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90976_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90976_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90977_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90977_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90978_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90978_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90979_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90979_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90980_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90980_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90981_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90981_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90982_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, bawa paha daging yang disiram saus dan rempah-rempah itu, ketika tuan budak yang baik hati selesai menikmatinya, mungkin dia akan memberimu tulang yang tersisa. Digunakan untuk Pertukaran Inventaris di "Persembahan Hadiah".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_90982_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90983_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90983_Name = {
     Text = "Daging panggang lezat dari Leo"
   },
   Item_90984_Desc = {
     Text = [[
-Ayo, hidangkanlah potongan daging keemasan yang dilumuri saus dan rempah-rempah itu, setelah sang tuan yang dermawan selesai menyantapnya, mungkin ia masih akan menghadiahkan sisa-sisa tulangnya untukmu. Digunakan untuk menukar barang di "Persembahan Upeti".
+Ayo, sajikan steak emas yang dituangkan saus dan bumbu itu, ketika tuan yang baik hati selesai menikmatinya, mungkin dia akan memberikan tulang yang tersisa kepadamu. Digunakan untuk menukar inventaris di "Persembahan Hormat".
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh sebanyak {s1} buah]]
   },
   Item_90984_Name = {
     Text = "Daging panggang lezat dari Leo"
@@ -30128,22 +31430,7 @@ Dikunci setelah mendapatkan pakaian ilusi "Mahkota Darah".
     Text = "Uvhash·Mahkota Darah"
   },
   Item_91765_Desc = {
-    Text = [[
-Berapa lama pun waktu berlalu, dia tidak akan lupa era itu, era kehormatan para gladiator.
-"Uvhash..."
-Awalnya, tuan budak yang membelinya dengan harga tinggi harus mengumumkan namanya kepada orang-orang, tetapi setelah dia membunuh semua lawannya, mengambil organ dalam musuhnya dengan tangan kosong, dan menghisap darah mereka, seluruh arena menjadi gegap gempita karena dia.
-"Si Haus Darah" "Iblis" "Penguasa Arena"...
-Julukan untuknya terus berubah, sementara lawannya terus bertambah kuat.
-Anak-anak, orang tua, wanita, pria, bahkan harimau dan singa, semuanya pernah menjadi lawannya, dan semuanya dikalahkannya
-Dia tidak tertarik pada jeritan kekalahan lawannya, apalagi mengingat kata-kata terakhir yang membosankan seperti "Mengapa kamu bertempur?"
-Dia hanya terus mengulangi satu hal sederhana: pembunuhan.
-Selama dia masih hidup, masih berdiri di arena, dia adalah raja tak bermahkota di sana.
-Dan hal yang sederhana ini memberinya segalanya.
-Orang-orang memanggil namanya, dengan suara yang cukup untuk mengguncang arena terbesar di Roma. Tapi dia mencemooh.
-Orang-orang menghamburkan uang untuknya, emas yang cukup untuk menutupi permukaan arena yang dipenuhi kerikil dan darah. Tapi dia tidak peduli.
-Suara itu, uang itu, suka dan mengidolakan itu, bagi dia semua adalah hal menjijikkan yang menjengkelkan, hanya darah hangat yang bisa disentuh, hanya pembunuhan yang nyata.
-Karena yang dia rindukan, selalu satu hal sederhana:
-Saya datang, saya melihat, dan saya membunuh.]]
+    Text = "Tak peduli berapa banyak tahun yang telah berlalu, dia tidak akan pernah melupakan era itu, era kejayaan milik Gladiator.\n\"Uvhash…\"\nAwalnya, majikan budak yang membelinya dengan harga mahal masih perlu mengumumkan namanya kepada orang-orang, tetapi setelah dia membantai semua lawannya, merobek isi perut musuh dengan tangan kosong, dan mengeringkan darah mereka, seluruh Colosseum bersorak histeris untuknya.\n\"Si Bloodlust\", \"Iblis\", \"Tiran Colosseum\"…\nPanggilan orang-orang untuknya terus berubah, dan di saat yang sama, lawan-lawannya juga terus menjadi lebih kuat.\nAnak-anak, orang tua, wanita, pria, bahkan harimau dan singa, semuanya pernah menjadi lawannya, dan satu per satu dikalahkan olehnya.\nDia tidak tertarik pada ratapan mereka yang kalah, apalagi mengingat kata-kata sekarat yang membosankan seperti \"Untuk apa kau bertarung?\".\nDia hanya terus mengulangi satu hal sederhana: pembantaian.\nSelama dia masih hidup dan masih berdiri di arena pertarungan, dialah raja tanpa mahkota di sini.\nDan hal sederhana seperti itu telah memberinya segalanya.\nSuara Panggilan orang-orang atas namanya membangkitkan gemuruh yang cukup untuk mengguncang Colosseum terbesar di Roma. Namun dia mencibirnya.\nOrang-orang menghamburkan banyak uang untuknya, koin emas yang dilemparkan cukup untuk melapisi lantai arena pertarungan yang penuh pasir dan darah. Namun dia tidak memedulikannya.\nSuara-suara itu, kekayaan itu, rasa suka dan pemujaan itu, di matanya hanyalah hal-hal menjijikkan yang memuakkan; hanya darah hangat yang bisa disentuh, hanya pembantaian yang nyata.\nKarena apa yang dia dambakan selalu berupa satu hal sederhana:\nAku datang, aku melihat, aku membantai."
   },
   Item_91765_Name = {
     Text = "Diadema Terkuat dalam Darah"
@@ -30163,22 +31450,7 @@ Dikunci setelah mendapatkan pakaian ilusi "Kontrak Pucat".
     Text = "Agrippa·Kontrak Pucat"
   },
   Item_94417_Desc = {
-    Text = [[
-Berapa lama pun waktu berlalu, dia tidak akan lupa era itu, era kehormatan para gladiator.
-"Uvhash..."
-Awalnya, tuan budak yang membelinya dengan harga tinggi harus mengumumkan namanya kepada orang-orang, tetapi setelah dia membunuh semua lawannya, mengambil organ dalam musuhnya dengan tangan kosong, dan menghisap darah mereka, seluruh arena menjadi gegap gempita karena dia.
-"Si Haus Darah" "Iblis" "Penguasa Arena"...
-Julukan untuknya terus berubah, sementara lawannya terus bertambah kuat.
-Anak-anak, orang tua, wanita, pria, bahkan harimau dan singa, semuanya pernah menjadi lawannya, dan semuanya dikalahkannya
-Dia tidak tertarik pada jeritan kekalahan lawannya, apalagi mengingat kata-kata terakhir yang membosankan seperti "Mengapa kamu bertempur?"
-Dia hanya terus mengulangi satu hal sederhana: pembunuhan.
-Selama dia masih hidup, masih berdiri di arena, dia adalah raja tak bermahkota di sana.
-Dan hal yang sederhana ini memberinya segalanya.
-Orang-orang memanggil namanya, dengan suara yang cukup untuk mengguncang arena terbesar di Roma. Tapi dia mencemooh.
-Orang-orang menghamburkan uang untuknya, emas yang cukup untuk menutupi permukaan arena yang dipenuhi kerikil dan darah. Tapi dia tidak peduli.
-Suara itu, uang itu, suka dan mengidolakan itu, bagi dia semua adalah hal menjijikkan yang menjengkelkan, hanya darah hangat yang bisa disentuh, hanya pembunuhan yang nyata.
-Karena yang dia rindukan, selalu satu hal sederhana:
-Saya datang, saya melihat, dan saya membunuh.]]
+    Text = "Tak peduli berapa banyak tahun yang telah berlalu, dia tidak akan pernah melupakan era itu, era kejayaan milik Gladiator.\n\"Uvhash…\"\nAwalnya, majikan budak yang membelinya dengan harga mahal masih perlu mengumumkan namanya kepada orang-orang, tetapi setelah dia membantai semua lawannya, merobek isi perut musuh dengan tangan kosong, dan mengeringkan darah mereka, seluruh Colosseum bersorak histeris untuknya.\n\"Si Bloodlust\", \"Iblis\", \"Tiran Colosseum\"…\nPanggilan orang-orang untuknya terus berubah, dan di saat yang sama, lawan-lawannya juga terus menjadi lebih kuat.\nAnak-anak, orang tua, wanita, pria, bahkan harimau dan singa, semuanya pernah menjadi lawannya, dan satu per satu dikalahkan olehnya.\nDia tidak tertarik pada ratapan mereka yang kalah, apalagi mengingat kata-kata sekarat yang membosankan seperti \"Untuk apa kau bertarung?\".\nDia hanya terus mengulangi satu hal sederhana: pembantaian.\nSelama dia masih hidup dan masih berdiri di arena pertarungan, dialah raja tanpa mahkota di sini.\nDan hal sederhana seperti itu telah memberinya segalanya.\nSuara Panggilan orang-orang atas namanya membangkitkan gemuruh yang cukup untuk mengguncang Colosseum terbesar di Roma. Namun dia mencibirnya.\nOrang-orang menghamburkan banyak uang untuknya, koin emas yang dilemparkan cukup untuk melapisi lantai arena pertarungan yang penuh pasir dan darah. Namun dia tidak memedulikannya.\nSuara-suara itu, kekayaan itu, rasa suka dan pemujaan itu, di matanya hanyalah hal-hal menjijikkan yang memuakkan; hanya darah hangat yang bisa disentuh, hanya pembantaian yang nyata.\nKarena apa yang dia dambakan selalu berupa satu hal sederhana:\nAku datang, aku melihat, aku membantai."
   },
   Item_94417_Name = {
     Text = "Diadema Terkuat dalam Darah"
@@ -30204,12 +31476,6 @@ Mengalihkan saat mendapatkan Moxia, untuk mengaktifkan pencerahan Moxia.]]
   Item_94441_StoryDesc = {
     Text = "Mengalihkan saat mendapatkan Moxia, untuk mengaktifkan pencerahan Moxia."
   },
-  Item_94442_Desc = {
-    Text = "Dikunci setelah mendapatkan Pembangun \"Genesis Ogier\""
-  },
-  Item_94442_Name = {
-    Text = "Genesis Ogier"
-  },
   Item_94443_Desc = {
     Text = "Roda takdir dengan atribut Ketahanan."
   },
@@ -30220,48 +31486,6 @@ Mengalihkan saat mendapatkan Moxia, untuk mengaktifkan pencerahan Moxia.]]
     Text = "\"Dengan akal sehat sebagai lentera, kabut kehidupan dapat diusir.\"\nDahulu kala, Moyasha pernah mendengar kata-kata seperti itu.\nMungkin itu komentar spontan dari teknisi Thoreau Company saat mengkalibrasi lampu pengusir kabut? Atau mungkin candaan dari orang yang lewat saat ia mengunjungi restoran Fillingen?\nMoyasha sudah lupa, yang bisa ia ingat dengan jelas hanyalah senyum sosial yang biasa ia pasang saat mendengar kata-kata itu, dan ejekan yang tersembunyi di balik senyuman tersebut.\n\"Lentera? Ha, barang kuno macam apa itu, sekarang orang-orang pakai senter.\"\nBukan berarti ia tidak tahu itu hanya kiasan, ia hanya enggan untuk memahaminya.\nKarena suatu hari nanti, ia akan mati. Dan setelah kematian, akal sehat apa, kabut apa, semua tidak akan ada lagi—ia akan sepenuhnya terbebas dari dunia ini.\nIni adalah deduksi yang logis dan tak terelakkan. Yang perlu ia lakukan hanyalah menikmati proses sebelum \"kepastian\" itu tiba.\nTapi tak pernah ada yang memberitahunya bahwa \"kepastian\" juga bisa menemui \"ketidakterdugaan.\"\nKabut yang serupa, kesulitan yang serupa, tapi di sini tidak ada lampu pengusir kabut, tidak ada tim investigasi, tidak ada apa pun yang ia kenal. Kapaknya bisa memotong monster dunia, tapi tidak bisa memotong kabut yang terbentuk dari kesepian dan kebingungannya sendiri.\nBisakah ia kembali? Akankah ia kembali? Kapan sebenarnya ia bisa kembali…\nSatu demi satu pertanyaan muncul dari dalam hatinya, seperti air dalam yang tak terlihat, perlahan menelan jiwanya. Pada saat ini, satu-satunya, seluruh pemikiran dalam hatinya adalah—\nTetap waras.\nJangan gila! Jangan gila! Jangan gila!\nBaik menghadapi kabut dunia itu, kabut dunia ini, maupun kabut dalam hatinya sendiri.\nDemi, kembali lagi."
   },
   Item_94444_Name = {Text = "Mouchette"},
-  Item_94445_Desc = {
-    Text = [[
-Itu adalah kesadaran yang hilang dari kehendak kuno. Mythag menginspirasi kesadaran pembangun melalui ritual misterius, dan pembangun yang terinspirasi akan memperkuat kemampuan rohnya secara permanen.
-Mengalihkan saat mendapatkan Ogier sumber, untuk mengaktifkan pencerahan Ogier sumber.]]
-  },
-  Item_94445_Name = {
-    Text = "Serpihan·Sumber Ogier"
-  },
-  Item_94445_StoryDesc = {
-    Text = "Mengalihkan saat mendapatkan Ogier sumber, untuk mengaktifkan pencerahan Ogier sumber."
-  },
-  Item_94446_Name = {
-    Text = "Sumpah Palsu·Ogier"
-  },
-  Item_94447_Desc = {
-    Text = "Roda takdir dengan atribut Crit. Rate."
-  },
-  Item_94447_Name = {
-    Text = "Masa Lalu Selalu Mengikuti"
-  },
-  Item_94447_StoryDesc = {
-    Text = [[
-Wabah yang tak dikenal melahap kota dan desa, orang-orang yang gemar berperang membunuh dengan leluasa di tengah kekacauan, simfoni besi dan darah mendidih dalam kegilaan.
-Karena rasa takut, atau memanfaatkan rasa takut.
-Rasa takut adalah musuh yang tak kasat mata, musuh yang kuno, musuh yang mematikan.
-Ia adalah seorang ksatria yang tidak layak, ia kalah melawan rasa takut.
-
-Namun sumpah yang pernah diucapkan dengan sungguh-sungguh masih bergema di telinganya, tahun demi tahun, melewati tanah air yang telah lama menjadi kehampaan.
-"Aku akan memperlakukan kaum lemah dengan belas kasih, aku akan menghadapi musuh yang kuat dengan keberanian."
-Malam menyembunyikan jejak para pelaku kejahatan, arus jeritan dan tangisan menenggelamkan jalan-jalan, orang banyak bagaikan kawanan domba yang panik.
-"Aku akan melawan orang jahat tanpa sisa, aku akan berperang demi mereka yang tidak mampu berperang."
-Ujung tombak berlumuran darah, perisai perak berkarat, bayangan tersenyum puas, kawanan gagak berputar di atas kepala, ada kilatan iblis di dalam bola mata.
-"Aku akan membantu mereka yang membutuhkan bantuanku."
-"Dia, dia datang." Orang-orang berbisik pelan, rasa takut memelintir wajah mereka, "Monster berongga, hantu pembalas dendam, kembali dari lubuk kematian, hendak menyeret musuh-musuhnya ke dalam rawa hitam kebencian."
-Dia. Ia tidak pernah lupa, ia tidak pernah melupakan.
-
-Mengapa harus bertahan? Jika segala sesuatu pada akhirnya akan musnah, bahkan kemuliaan dan keyakinan sekalipun.
-Mengapa harus mundur? Karena bagaimanapun takdir mengolok-olok, manusia hanya bisa berlutut dan pasrah.
-Apakah hanya demi setia pada kesetiaan, mengabdi pada pengabdian?
-Ksatria terakhir Kadipaten itu bertanya dengan sia-sia, jiwanya sama gersangnya dengan raganya yang hancur, sisa-sisa kotoran rasa takut mengalir bebas, berkumpul menjadi lautan kehancuran.
-Namun rongga dada yang kosong itu tetap membisu, jawaban yang hilang masih belum diketahui rimbanya.]]
-  },
   Item_94448_Desc = {
     Text = "Dapat meningkatkan kerusakan dasar yang dihasilkan oleh pemakai dari \"Ledakan Kegilaan\" dan \"Pengejaran\", serta seiring penggunaan kartu Serangan, terus meningkatkan kerusakan yang dihasilkan oleh Serangan pemakai."
   },
@@ -30270,15 +31494,6 @@ Namun rongga dada yang kosong itu tetap membisu, jawaban yang hilang masih belum
   },
   Item_94448_StoryDesc = {
     Text = "\"Ketika sebuah dunia menuju akhir, kesenangan seperti apa yang akan terjadi?\"\nMosha tidak tahu, tetapi dia menantikannya. \nAntisipasi ini berbeda dari sebelumnya, kali ini bukan sekadar kesenangan kecil dengan beberapa artefak kuno, tetapi penelitian dan penyelidikan yang diukur dengan skala satu dunia. Dan dalam penelitian dan penyelidikan ini, yang paling penting dan inti adalah satu orang—\nPenjaga Mythag. \n\"Aku akan menyelamatkan dunia ini...\"\n\"Dunia ini tidak akan menuju nasib kehancuran...\"\nOrang yang memiliki cita-cita dan memikul tanggung jawab atas kebangkitan dan kehancuran dunia ini membuat janji. Sebagai respons, Mosha tahu bahwa dia seharusnya menunjukkan ekspresi terharu, ini adalah etiket sosial yang disepakati dalam masyarakat manusia. \nTetapi dia tidak ingin berpura-pura lagi, atau bisa dibilang, setelah melihat Penjaga menghadapi @4 secara langsung, dengan mengorbankan dirinya untuk menyelamatkan satu dunia, dia merasa tidak perlu berpura-pura di hadapan seseorang yang telah mengalami kengerian semesta. \n\"Pura-pura\" adalah aturan permainan dalam masyarakat manusia, sopan tetapi membosankan, sementara semesta... semesta itu nyata dan langsung—\nEntah bertahan hidup, atau hancur. \nJadi, jawabannya kepada Penjaga juga nyata dan langsung. \n\"Aku tidak peduli apakah dunia ini akan diselamatkan, atau dihancurkan... Daripada itu, aku lebih penasaran padamu.\" \nAku penasaran apakah kamu dapat mewujudkan cita-citamu, atau akan hancur dalam perjalanan mengejar cita-cita itu. \nAku juga penasaran apakah dunia ini akan menjawab harapanmu, atau tidak dapat dihindari menuju kehancuran. \nApa pun itu, akan menjadi kesenangan yang megah dan langka. \nAku akan selalu menantikan hari itu...\nDengan mataku, kapakku, menunggu."
-  },
-  Item_94449_Desc = {
-    Text = "Mampu meningkatkan Perisai dan kekuatan yang diberikan oleh \"Exalt\" Pemakai, serta memberikan lebih banyak Perisai dan kekuatan saat menggunakan \"Pertahanan\"."
-  },
-  Item_94449_Name = {
-    Text = "Dan Bunga Daisy Masih Pemekaran"
-  },
-  Item_94449_StoryDesc = {
-    Text = "\"Pakailah karangan bunga ini, inilah upacara penghargaanmu, ksatria kecilku yang terkasih.\"\nSaat bunga daisy bermekaran di seluruh padang, selalu ada prajurit malas yang berdalih menjaga, mengajak sang pemuda berkeliaran di sini.\nPerhiasan yang dianyam dari bunga paling umum di Kadipaten Aquitaine, diletakkan perlahan di atas rambut keemasan itu.\n\"Tuan, mungkin… kita seharusnya berlatih?\"\nSang pemuda berkata demikian, namun dengan patuh meluruskan karangan bunga putih bersih itu.\nTanaman kecil ini selalu bermandikan cahaya, dan di negeri sang pemuda, ia pun menjadi lambang harapan.\n\nSaat membuka mata kembali, gambaran-gambaran cerah itu sudah tidak ada lagi.\nKuda perang meringkik, musuh menyerbu dengan meremehkan, di tengah ribuan pasukan, ia hanya seorang diri.\nLalu, keributan yang memekakkan telinga tiba-tiba berhenti—\nAir pasang hitam mengalir masuk ke dalam jiwanya.\nMenyusul kemudian terdengar suara robekan tombak yang menembus daging, gemuruh darah yang mengalir, dan ratapan musuh.\nRasa hina di wajah-wajah itu lenyap tanpa bekas, digantikan oleh ketakutan dan kemunduran yang melanda dari segala penjuru.\nSementara sang pemuda hanya secara mekanis mengangkat tangan, menusuk, mencabut, lalu mengangkat kembali.\nHingga prajurit terakhir pun roboh.\nDebu dan asap menelan banyak wajah, sisa-sisa penakluk dan yang ditaklukkan menumpuk di tanah, tak lagi dapat dibedakan.\n\nBayangan melilit punggungnya, mengejek: \"Teruskan saja. Jatuhkan tombakmu, sekali lagi.\"\n\"Antara pelindung dan penghancur, sejatinya hanya ada satu garis tipis. Kini, kau telah membuat pilihanmu.\"\n\nKegelapan menutupi langit, darah meresap ke dalam bumi.\nIa memandang ke padang jauh di sana — hanya dalam semalam yang singkat, tempat itu selamanya kehilangan warna masa lalunya.\nAngin menerpa ujung pakaian sang pemuda, juga menyapu padang rumput yang masih tersisa itu.\nDi tengah keheningan malam, di sudut yang bahkan iblis pun tidak mengetahuinya, seberkas putih bersih yang nyaris tak terlihat masih tertinggal di sudut matanya.\nItulah bunga daisy terakhir di negeri ini, tumbuh diam-diam di tempat yang tak seorang pun pedulikan.\nMeski telah ternoda warna merah, batangnya membungkuk, namun ia belum juga roboh."
   },
   Item_94559_Desc = {
     Text = [[
@@ -30359,45 +31574,45 @@ Untuk kelangsungan hidup manusia.
   },
   Item_95105_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95105_Name = {
     Text = "Segel Kematian"
   },
   Item_95106_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95106_Name = {
     Text = "Segel Kematian"
   },
   Item_95107_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru berwarna amber milik Kaitigula, api yang menyala akan menyertai peluru yang ditembakkan ke medan perang. Memberikannya kepada Kaitigula bisa mendapatkan beberapa imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95107_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95108_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95108_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95109_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95109_Name = {
     Text = "Cap Kekayaan"
@@ -30413,81 +31628,81 @@ Digunakan untuk mengangkat pembangun di alam laut dalam.]]
   },
   Item_95110_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95110_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95111_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95111_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95112_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95112_Name = {
     Text = "Segel Kematian"
   },
   Item_95113_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95113_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95114_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95114_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95115_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95115_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95116_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95116_Name = {
     Text = "Segel Kematian"
   },
   Item_95117_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95117_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95118_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95118_Name = {
     Text = "Tanda dari Perang"
@@ -30514,81 +31729,81 @@ Digunakan untuk meningkatkan level keterampilan Pembangun di Alam ultra.]]
   },
   Item_95121_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95121_Name = {
     Text = "Segel Kematian"
   },
   Item_95122_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95122_Name = {
     Text = "Segel Kematian"
   },
   Item_95123_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95123_Name = {
     Text = "Segel Kematian"
   },
   Item_95124_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95124_Name = {
     Text = "Segel Kematian"
   },
   Item_95125_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95125_Name = {
     Text = "Segel Kematian"
   },
   Item_95126_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95126_Name = {
     Text = "Segel Kematian"
   },
   Item_95127_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95127_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95128_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru berwarna amber milik Kaitigula, api yang menyala akan menyertai peluru yang ditembakkan ke medan perang. Memberikannya kepada Kaitigula bisa mendapatkan beberapa imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95128_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95129_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95129_Name = {
     Text = "Cap Kekayaan"
@@ -30601,90 +31816,90 @@ Minimal jatuh {s1} buah]]
   },
   Item_95130_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95130_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95131_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95131_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95132_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95132_Name = {
     Text = "Segel Kematian"
   },
   Item_95133_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95133_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95134_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95134_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95135_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95135_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95136_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95136_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95137_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95137_Name = {
     Text = "Segel Kematian"
   },
   Item_95138_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95138_Name = {
     Text = "Segel Kematian"
   },
   Item_95139_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95139_Name = {
     Text = "Tanda dari Perang"
@@ -30700,90 +31915,90 @@ Minimal jatuh {s1} buah]]
   },
   Item_95140_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95140_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95141_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95141_Name = {
     Text = "Segel Kematian"
   },
   Item_95142_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95142_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95143_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95143_Name = {
     Text = "Segel Kematian"
   },
   Item_95144_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95144_Name = {
     Text = "Segel Kematian"
   },
   Item_95145_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95145_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95146_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95146_Name = {
     Text = "Segel Kematian"
   },
   Item_95147_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95147_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95148_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95148_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95149_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95149_Name = {
     Text = "Tanda dari Perang"
@@ -30794,90 +32009,90 @@ Minimal jatuh {s1} buah]]
   Item_9514_Name = {Text = "Karen"},
   Item_95150_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95150_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95151_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95151_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95152_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95152_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95153_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95153_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95154_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95154_Name = {
     Text = "Segel Kematian"
   },
   Item_95155_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95155_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95156_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95156_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95157_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95157_Name = {
     Text = "Segel Kematian"
   },
   Item_95158_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95158_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95159_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru berwarna amber milik Kaitigula, api yang menyala akan menyertai peluru yang ditembakkan ke medan perang. Memberikannya kepada Kaitigula bisa mendapatkan beberapa imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95159_Name = {
     Text = "Tanda dari Perang"
@@ -30893,81 +32108,81 @@ Minimal jatuh {s1} buah]]
   },
   Item_95160_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95160_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95161_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95161_Name = {
     Text = "Segel Kematian"
   },
   Item_95162_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95162_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95163_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95163_Name = {
     Text = "Segel Kematian"
   },
   Item_95164_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95164_Name = {
     Text = "Segel Kematian"
   },
   Item_95165_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95165_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95166_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95166_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95167_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru berwarna amber milik Kaitigula, api yang menyala akan menyertai peluru yang ditembakkan ke medan perang. Memberikannya kepada Kaitigula bisa mendapatkan beberapa imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95167_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95168_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95168_Name = {
     Text = "Cap Kekayaan"
@@ -30989,90 +32204,90 @@ Minimal jatuh {s1} buah]]
   },
   Item_95170_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95170_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95171_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95171_Name = {
     Text = "Segel Kematian"
   },
   Item_95172_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95172_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95173_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95173_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95174_Desc = {
     Text = [[
-Peluru berwarna kuning amber yang mewakili Katyugula, nyala api yang dahsyat akan menyertai peluru saat meluncur ke medan perang. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Mewakili peluru amber dari Katiegura, nyala api yang hebat akan menyertai peluru saat mendarat di medan perang. Memberikannya kepada Katiegura dapat menukarkan beberapa hadiah.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_95174_Name = {
     Text = "Tanda dari Perang"
   },
   Item_95175_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95175_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95176_Desc = {
     Text = [[
-Bayangan abu-abu membungkus peluru ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terelakkan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Bayangan abu-abu membungkus amunisi ini dengan erat, kemunculannya melambangkan darah dan kematian yang tak terhindarkan. Serahkannya kepada Kaitigura untuk mendapatkan imbalan.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95176_Name = {
     Text = "Segel Kematian"
   },
   Item_95177_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95177_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95178_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95178_Name = {
     Text = "Cap Kekayaan"
   },
   Item_95179_Desc = {
     Text = [[
-Peluru yang bersinar dengan cahaya keemasan, sering digunakan untuk menandai komisi yang berkaitan dengan kekayaan. Serahkan kepada Katyugula untuk mendapatkan beberapa hadiah.
+Peluru bersinar dengan cahaya emas, sering digunakan untuk menandai tugas terkait kekayaan. Serahkan kepada Kiti Gura untuk mendapatkan beberapa hadiah. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95179_Name = {
     Text = "Cap Kekayaan"
@@ -31580,63 +32795,63 @@ Digunakan sebagai material untuk mendidik pembangun di alam ultra.]]
   },
   Item_95667_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Penguasa Kota Makam tidak suka melihat mayat dinodai, bahkan bagian tubuh yang tersisa ini pun tidak diizinkan. Mungkin Anda bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1}]]
   },
   Item_95667_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95668_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95668_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95669_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95669_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95670_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95670_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95671_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95671_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95672_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95672_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95673_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95673_Name = {
     Text = "Tulang Tangan Busuk"
@@ -31656,18 +32871,18 @@ Minimal jatuh {s1} buah]]
   Item_95675_Name = {Text = "Doresain"},
   Item_95676_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Penguasa Kota Makam tidak suka melihat mayat dinodai, bahkan bagian tubuh yang tersisa ini pun tidak diizinkan. Mungkin Anda bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1}]]
   },
   Item_95676_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95677_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95677_Name = {
     Text = "Tulang Tangan Busuk"
@@ -31680,9 +32895,9 @@ Minimal jatuh {s1} buah]]
   },
   Item_95679_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Penguasa Kota Makam tidak suka melihat mayat dinodai, bahkan bagian tubuh yang tersisa ini pun tidak diizinkan. Mungkin Anda bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1}]]
   },
   Item_95679_Name = {
     Text = "Tulang Tangan Busuk"
@@ -31693,63 +32908,63 @@ Minimal jatuh {s1} buah]]
   Item_9567_Name = {Text = "Perak"},
   Item_95680_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95680_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95681_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95681_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95682_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Penguasa Kota Makam tidak suka melihat mayat dinodai, bahkan bagian tubuh yang tersisa ini pun tidak diizinkan. Mungkin Anda bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1}]]
   },
   Item_95682_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95683_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95683_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95684_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95684_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95685_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95685_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95686_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Penguasa Kota Makam tidak suka melihat mayat dinodai, bahkan bagian tubuh yang tersisa ini pun tidak diizinkan. Mungkin Anda bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1}]]
   },
   Item_95686_Name = {
     Text = "Tulang Tangan Busuk"
@@ -31757,18 +32972,18 @@ Minimal jatuh {s1} buah]]
   Item_95687_Name = {Text = "Doresain"},
   Item_95688_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Penguasa Kota Makam tidak suka melihat mayat dinodai, bahkan bagian tubuh yang tersisa ini pun tidak diizinkan. Mungkin Anda bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1}]]
   },
   Item_95688_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95689_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95689_Name = {
     Text = "Tulang Tangan Busuk"
@@ -31807,63 +33022,63 @@ Malam ini, kita mengukur keabadian dengan tulang rusuk orang tercinta.]]
   },
   Item_95692_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95692_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95693_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95693_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95694_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95694_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95695_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Penguasa Kota Makam tidak suka melihat mayat dinodai, bahkan bagian tubuh yang tersisa ini pun tidak diizinkan. Mungkin Anda bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1}]]
   },
   Item_95695_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95696_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95696_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95697_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95697_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95698_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95698_Name = {
     Text = "Tulang Tangan Busuk"
@@ -31911,36 +33126,36 @@ Diperoleh setelah menyelesaikan pencapaian dalam acara"Estetika Kematian".
   },
   Item_95701_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Penguasa Kota Makam tidak suka melihat mayat dinodai, bahkan bagian tubuh yang tersisa ini pun tidak diizinkan. Mungkin Anda bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1}]]
   },
   Item_95701_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95702_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95702_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95703_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Penguasa Kota Makam tidak suka melihat mayat dinodai, bahkan bagian tubuh yang tersisa ini pun tidak diizinkan. Mungkin Anda bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1}]]
   },
   Item_95703_Name = {
     Text = "Tulang Tangan Busuk"
   },
   Item_95704_Desc = {
     Text = [[
-Penguasa Nekropolis tidak suka melihat orang mati di-Profanasi, bahkan sisa-sisa anggota tubuh ini pun tidak boleh. Mungkin bisa digunakan untuk mendapatkan hadiah yang bagus di restoran.
+Pemilik Kota Makam tidak suka melihat mayat dihina, bahkan potongan tubuh yang tersisa pun tidak diperbolehkan. Mungkin bisa menukarnya dengan hadiah yang bagus di restoran.
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1}]]
   },
   Item_95704_Name = {
     Text = "Tulang Tangan Busuk"
@@ -31952,7 +33167,7 @@ Minimal jatuh {s1} buah]]
     Text = "Syair Terakhir"
   },
   Item_9570_StoryDesc = {
-    Text = "Ketika dia membuka matanya dari rumah kaca, api besar telah melahap seluruh taman dan telah sampai di depan dirinya.\nPintu rumah kaca terkunci dari luar, dan aroma alkohol serta lemak mengisi udara. Dia memanggil nama Klet hingga suaranya serak karena asap, satu-satunya jawaban yang diterimanya hanyalah desisan api.\nDia merasa bersyukur. Untunglah Klet sudah keluar, jika tidak dia akan berada dalam bahaya karena api sebesar ini.\nDia merasa sedih. Di saat-saat terakhir hidupnya, dia tidak bisa melihat teman dekatnya untuk terakhir kalinya. Ketika Klet kembali dan melihat taman yang terbakar dan dirinya, dia pasti akan sangat sedih, kan?\nDia merasa menyesal. Hidup mereka sudah mulai membaik, tetapi api ini akan mengakhiri semuanya.\nTerbakar. Rumah terbakar. Langit terbakar. Daun terbakar. Kelopak bunga terbakar. Adegan-adegan yang dialami taman berputar di depan matanya: dia membawanya ke taman, dia memberikan mawar kepadanya, dia membawa roti lembut yang dia buat dengan tenaga seharian. Mereka bermain-main, berlari-lari, berbaring di bawah sinar matahari yang tenang, membayangkan hari ketika mereka bisa tinggal di kamar Nyonya Bangsawan.\nTerbakar. Masa lalu terbakar. Masa depan terbakar. Taman, dengan semua cerita dan perasaan, terbakar secara liar.\nAir mata mengalir dari wajahnya dan segera hilang di bawah panas api.\nDia merasa indah. Dalam puisi, rasa sakit dan penyesalan adalah keindahan. Dia mencari ke mana-mana dan menemukan kertas dan pena yang hampir sepenuhnya dimakan api.\nRasa syukur, cinta, ketidakrelahan, berkah, keindahan. Dia ingin meninggalkan semua yang paling indah ini untuk Klet.\n\"……Untuk Klet. Horla, di dalam api.\"\nDi akhir kertas puisi, dia meninggalkan tanda tangan terakhirnya.\nSeratus meter jauhnya, di jalan berlawanan taman, Klet sepertinya merasakan sesuatu. Dia mengangkat kepalanya, cahaya api yang menyilaukan menyinari wajahnya.\nAir mata mengalir dari wajahnya dan segera hilang di bawah panas api."
+    Text = "Saat dia membuka matanya di dalam rumah kaca, api besar telah menyapu seluruh taman dan tiba di hadapannya.\nPintu rumah kaca terkunci dari luar, udara dipenuhi aroma tajam alkohol dan minyak. Dia memanggil nama Colette dengan keras hingga suaranya serak tersedak asap, namun satu-satunya yang menanggapi hanyalah deru kobaran api.\nDia merasa lega. Untunglah Colette sedang pergi ke luar, jika tidak, di tengah kobaran api sebesar ini, dia pun akan berada dalam bahaya.\nDia merasa sedih. Di saat-saat terakhir hidupnya, dia tidak bisa melihat sahabat karibnya untuk terakhir kali. Saat Colette kembali dan melihat taman yang terbakar habis beserta dirinya, dia pasti akan sangat sedih, bukan?\nDia merasa menyesal. Hidup mereka baru saja mulai membaik, tetapi api ini akan memberi titik akhir bagi mereka.\nTerbakar. Rumah terbakar. Langit terbakar. Dedaunan terbakar. Kelopak bunga terbakar. Berbagai adegan yang pernah dialami di taman terpapar dan bergulir di depan matanya: dia membawanya ke taman, dia mengulurkan mawar untuknya, dia membawa roti lembut berkat kerja kerasnya seharian. Mereka bercanda ria, berkejaran, berbaring di bawah sinar matahari yang tenang, membayangkan hari ketika mereka bisa tinggal di kamar sang countess.\nTerbakar. Masa lalu terbakar. Masa depan terbakar. Taman itu, bersama semua kisah dan semua perasaannya, terbakar dengan liarnya.\nAir mata menetes di wajahnya, dan di bawah panasnya kobaran api, air mata itu segera mengering lenyap.\nDia merasakan keindahan. Dalam puisi, rasa sakit dan penyesalan adalah sesuatu yang indah. Dia mencari ke sana kemari, menemukan kertas dan pena yang hampir habis terkikis api.\nRasa syukur, kerinduan mendalam, keengganan berpisah, doa restu, keindahan. Dia ingin mempersembahkan semua hal terindah untuk Colette.\n\"…Untuk Colette. Horla, dari dalam api.\"\nDi akhir lembaran puisi, dia meninggalkan tanda tangan terakhirnya.\nSeratus meter jauhnya, di jalan di seberang taman, Colette seolah merasakan sesuatu. Dia mendongak, kobaran api yang dahsyat terpantul di wajahnya.\nAir mata menetes di wajahnya, dan di bawah panasnya kobaran api, air mata itu segera mengering lenyap."
   },
   Item_9571_Desc = {
     Text = [[
@@ -32024,7 +33239,7 @@ Formulasi misterius yang dikembangkan oleh Nona Winkle, membantu Penyelidik untu
     Text = "Lahir Dalam Bayangan"
   },
   Item_9581_StoryDesc = {
-    Text = "Ibu. Ibu.\nMurphy telah kehilangan sebagian besar ingatannya yang terkait dengannya.\nOrang-orang mengatakan bahwa ibu yang sekarat melindunginya, darahnya tersedak di tenggorokannya.\nKemudian orang-orang maju, dengan kasar memisahkan mereka.\nPada saat itu, Murphy melihat wajah ibunya. Wajah itu tampak gila, tetapi sangat cantik.\nSetelah diingat, dia memiliki \"ibu\" baru.\nLembut, berhati-hati, dia memenuhi semua permintaan Murphy yang tidak masuk akal, tetapi menjaga jarak yang tidak terlalu dekat.\nKetika Murphy berpikir hubungan mereka akan selalu seperti ini, sama seperti ekspresi Miryam yang tidak pernah berubah, dia diangkat tinggi di atas Takhta yang hitam legam, melihat \"telur\" yang bersinar dengan cahaya fosfor di dalam mimpinya.\nIa bersinar di malam gelap, seperti mata, juga seperti bintang. Suara melankolis mengelilingi tempat suci:\n<Italic:Dari @1 putrinya, @1 dewa telah turun @1……>\nDia diberikan misi besar yang berhubungan dan tidak berhubungan dengannya: menjadi ibu yang menghidupkan kembali para dewa.\nSungguh aneh. Dia bahkan belum mengerti apa itu ibu, apa itu putri, tetapi harus mulai belajar menjadi \"ibu\".\nMurphy teringat wajah indah yang gila itu, teringat rasa manis dan pahit di ujung lidahnya.\nOrang yang cantik itu tidak ingin aku jatuh ke dalam kubur seperti ini, bukan?"
+    Text = "Ibu. Ibu.\nMurphy sudah lama kehilangan sebagian besar ingatan tentang itu.\nAda yang bilang, ibunya yang sekarat melindunginya, darah tersedak masuk ke tenggorokannya.\nLalu orang-orang menerobos maju, memisahkan mereka dengan kasar.\nTepat pada saat itu, Murphy melihat wajah ibunya. Wajah itu tampak liar dan kalap, tetapi sangat cantik.\nSetelah mulai mengingat hal-hal di sekitarnya, dia memiliki seorang \"ibu\" baru.\nLembut, berhati-hati, dia memenuhi semua permintaan Murphy yang tak masuk akal, namun tetap menjaga jarak yang tidak terlalu jauh maupun terlalu dekat.\nSaat Murphy mengira hubungan mereka akan selalu seperti ini, sama seperti ekspresi Miryam yang tak pernah berubah, dia diangkat tinggi-tinggi ke atas takhta hitam pekat, dan dalam mimpinya melihat \"telur\" yang memancarkan pendar fosfor.\nBenda itu berkilauan di tengah malam gelap, seperti mata, sekaligus seperti bintang. Nyanyian samar mengalun mengelilingi tempat suci:\n<Italic:Dari @1 putrinya, dewa @1 turun ke @1……>\nDia diberi sebuah misi agung yang berhubungan sekaligus tidak berhubungan dengannya: menjadi ibu yang membangkitkan dewa kembali.\nAneh sekali. Dia bahkan belum memahami apa itu ibu, apa itu anak perempuan, tetapi sudah harus mulai belajar menjadi seorang \"ibu\".\nMurphy teringat wajah cantik yang kalap itu, teringat rasa manis bercampur pahit di ujung lidahnya.\nOrang cantik itu tidak ingin aku jatuh ke liang lahad seperti ini, bukan?"
   },
   Item_9582_Desc = {
     Text = "Atribut utama secara acak memperoleh 1 dari penguasaan Alam, tingkat pengisian ulang Aliemus, drop Segil hitam, dan isi ulang kunci perak."
@@ -32587,7 +33802,7 @@ Digunakan untuk mengangkat pembangun di alam laut dalam.]]
     Text = "Matinya Ny. Coral"
   },
   Item_9642_StoryDesc = {
-    Text = "Dia tidak pernah bermimpi. \n\n Sang pemahat patung muda percaya pada rasionalitas dan keteraturan mutlak, seperti karyanya yang dingin. \n Sejak melihatnya untuk pertama kali, dia terpikat. \n Lembut, murni — itu adalah bahan pewarna yang sempurna. \n Dia sibuk di bawah sinar bulan, membawa lendir hitam dari pemakaman umum kembali ke studionya. \n\n Seminggu kemudian, patung yang bernama《@2》dipamerkan di pameran. \n Malam itu, dia mendengar suara ombak dari jauh. \n Dia bermimpi untuk pertama kalinya. \n Di bawah cahaya pagi yang tenang, istana bawah laut yang dipenuhi debu tertidur lelap. \n Dia melintasi semak-semak karang putih, napasnya dipenuhi dengan aroma kesepian dan pelupaan. \n\n Setelah bangun, jari-jarinya melengkung, menghitam, dan akhirnya tumbuh karang putih. \n Dia mencium berulang kali, merasakan bisikan dari zaman kuno, dari banyak makhluk. \n Itu adalah fosil yang benar-benar lembut. \n Dia tertawa canggung — rupanya inilah yang disebut bermimpi. \n Dia mengurung dirinya di studio, mulai berkarya tanpa pamrih. \n Cetakan, patung tanah liat, mewarnai... \n Kaos, teratur. Anorganik, organik. \n\n Dia akan selamanya bermimpi."
+    Text = "Dia tidak pernah bermimpi. \n\n Sang pemahat patung muda percaya pada rasionalitas dan keteraturan mutlak, seperti karyanya yang dingin. \n Sejak melihatnya untuk pertama kali, dia terpikat. \n Lembut, murni — itu adalah bahan pewarna yang sempurna. \n Dia sibuk di bawah sinar bulan, membawa lendir hitam dari pemakaman umum kembali ke studionya. \n\n Seminggu kemudian, patung yang bernama\"@2\"dipamerkan di pameran. \n Malam itu, dia mendengar suara ombak dari jauh. \n Dia bermimpi untuk pertama kalinya. \n Di bawah cahaya pagi yang tenang, istana bawah laut yang dipenuhi debu tertidur lelap. \n Dia melintasi semak-semak karang putih, napasnya dipenuhi dengan aroma kesepian dan pelupaan. \n\n Setelah bangun, jari-jarinya melengkung, menghitam, dan akhirnya tumbuh karang putih. \n Dia mencium berulang kali, merasakan bisikan dari zaman kuno, dari banyak makhluk. \n Itu adalah fosil yang benar-benar lembut. \n Dia tertawa canggung — rupanya inilah yang disebut bermimpi. \n Dia mengurung dirinya di studio, mulai berkarya tanpa pamrih. \n Cetakan, patung tanah liat, mewarnai... \n Kaos, teratur. Anorganik, organik. \n\n Dia akan selamanya bermimpi."
   },
   Item_9643_Desc = {
     Text = "Kristal kubus yang terbentuk dari kekuatan roh Penjaga senior yang aktif, dapat ditukar dengan material berharga di toko kecil Narsis."
@@ -32795,6 +34010,9 @@ Kulit kepompong yang tertinggal. Digunakan untuk meningkatkan level keterampilan
   },
   Item_9663_StoryDesc = {
     Text = "Nikmati pesta dengan sepenuh hati, di tengah nyanyian."
+  },
+  Item_96640_Desc = {
+    Text = "Mason baru-baru ini mendapatkan sebuah payung kertas minyak.\nItu adalah salah satu dari sekian suvenir yang dibawa kembali oleh Penyelidik yang pulang dari menjalankan misi di negeri-negeri timur. Rangka payung bambu yang ramping menopang tudung payung merah terang dengan kelenturan yang luar biasa.\nDia sempat khawatir kerajinan tangan yang Fragile seperti itu hanya bisa digunakan untuk dipajang, tetapi ketika dia dengan hati-hati berjalan ke dalam tirai hujan sambil memegang payung, dia mendapati tidak ada satu tetes air hujan pun yang merembes ke permukaan kertas tipis yang tampak bisa robek hanya dengan sekali tusuk jari itu. Dalam aroma minyak yang lembut, dia berdiri di bawah lingkaran cahaya merah yang samar, merasakan pesona yang belum pernah ada sebelumnya terhadap keindahan timur.\nSetelah menerima pemberitahuan bahwa Mythag akan mengadakan jamuan makan malam terbuka musim gugur, Mason segera teringat akan payung kertas minyak itu. Dia ingin membuat gaun pesta yang serasi dengannya, memegang payung itu dan berjalan menyusuri jalan setapak di kampus.\nDia pernah menjadi pekerja Tekstil wanita terbaik di Londinium; meskipun belum pernah melihat busana timur, dia mengikuti deskripsi minim dari buku yang dipinjam dari perpustakaan, mengandalkan imajinasinya di bawah lampu meja untuk Potong dan menjahit dengan teliti.\nRenda, manik-manik, keliman gaun yang menyapu lantai, serta lengan baju panjang khas busana timur. Dia menjahit hiasan-hiasan yang dianggapnya paling indah ke dalam gaun pesta ini, lalu secara khusus menambahkan tepian rok merah dan lapisan dalam lengan baju.\n\"Dengan begini pasti cocok dengan payung itu, kan.\"\nMason berdiri di samping manekin, mengamati baik-baik gaun kasa putih bersih yang dia ciptakan ini, lalu tiba-tiba memegangi kepalanya.\n\"Orang bodoh rendahan sepertimu, pantas mengenakan gaun yang begitu murni ini?\"\n\"Tidak, jangan sentuh itu… ah!\"\nKepribadian yang penuh kedengkian mendadak muncul, empat lengan saling bergulat dan mencabik dengan menyakitkan dalam kekacauan—teriakan, bergulingan, cipratan darah yang berceceran.\n\"Hahaha, tidak cukup! Masih belum cukup merah! Seharusnya menjadi semerah payung itu!\"\nBeberapa menit, atau mungkin beberapa jam kemudian, ketika Mason terbangun dengan kepala pusing dari lantai kamarnya, sudut lengan dan keliman gaun pesta itu sudah berlumuran darahnya sendiri.\nDia mencuci tangannya yang gemetar hingga bersih, lalu bersusah payah mencoba mengucek keliman gaun yang tebal itu, hanya untuk melihat noda darah yang membandel menyebar menjadi warna merah muda yang lebih luas.\n\"Tapi, besok malam jamuan sudah akan dimulai…\"\nMenyadari sudah terlambat untuk membuatnya kembali, Mason mematung di tempat, meneteskan air mata karena dirinya yang tidak berguna sekali lagi membawa masalah.\n\"Kakak, apa gaunmu sudah selesai? Lihat siapa yang kubawa! Aigis bilang dia juga ingin belajar membuat pakaian bersamamu… Kakak?\"\nMenarik temannya yang pemalu, Jenkin yang membuka pintu dengan riang gembira tiba-tiba terdiam, kedua anak itu berdiri mematung di ambang pintu dalam kebingungan, menatap Mason yang buru-buru menyeka air matanya.\nDi tengah penjelasannya yang berpura-pura santai, anak-anak saling bertukar pandang dalam diam.\n\"Tidak apa-apa, Kakak masih punya gaun cantik lainnya, yang ini lain kali… lain kali saja dipakainya.\"\nAigis, yang tampak jauh lebih sedih daripada Mason, membelai renda-renda yang dijahit dengan cermat itu, wajahnya mendadak memerah, dan dia dengan cemas mencengkeram lengan baju Mason erat-erat.\n\"Saat Aigis dan Jenkin dalam perjalanan ke sini tadi, ada seorang kakak pelukis berambut putih yang sedang duduk di hutan mapel melukis daun mapel. Bisakah kita mengajaknya ke sini untuk melukis di gaun ini? Noda-noda ini… warna merah ini pasti juga bisa berubah menjadi daun mapel yang indah!\"\nDi tengah teriakan Jenkin yang melebarkan matanya dan berteriak \"Jenius!\", hidung Mason terasa perih menahan haru, lalu sambil tersenyum dia memeluk erat kedua adik perempuannya yang terbaik ke dalam dekapannya.\nMalam berikutnya, di antara dedaunan merah yang melayang di angkasa, di bawah naungan payung merah, keliman gaun putih bersih yang bergoyang itu juga dipenuhi oleh guguran daun mapel yang merah menyala."
   },
   Item_96640_Name = {
     Text = "Daun maple jatuh seperti darah"
@@ -33121,45 +34339,45 @@ Sekarang tidak ada yang berani menggunakannya untuk meramal nasib baik atau buru
   },
   Item_96985_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pikman mengembalikan warna ke aslinya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_96985_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_96986_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli cat dalam jumlah besar untuk melukis jiwa dengan gila. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_96986_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_96987_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman mengembalikan warna ke bentuk aslinya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya menjatuhkan {s1} buah]]
   },
   Item_96987_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_96988_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pikman membuat warna kembali ke asalnya. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_96988_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_96989_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pikman membeli cat dalam jumlah besar, melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_96989_Name = {
     Text = "Dampak Kegilaan"
@@ -33174,90 +34392,90 @@ Dokumen yang mencatat karakter misterius, digunakan sebagai material untuk Mendi
   },
   Item_96990_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, dihiasi di kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_96990_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_96991_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman mengembalikan warna ke bentuk aslinya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya menjatuhkan {s1} buah]]
   },
   Item_96991_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_96992_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Pigman membeli banyak pigmen, menghias kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_96992_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_96993_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli cat dalam jumlah besar, melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_96993_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_96994_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli cat dalam jumlah besar, untuk melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_96994_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_96995_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pikman mengembalikan warna ke keasliannya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_96995_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_96996_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_96996_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_96997_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_96997_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_96998_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Cat yang dibeli dalam jumlah besar oleh Pikman, melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_96998_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_96999_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman mengembalikan warna ke aslinya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_96999_Name = {
     Text = "Pewarnaan Nyata"
@@ -33267,90 +34485,90 @@ Minimal jatuh {s1} buah]]
   },
   Item_97000_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, dihias dengan mimpi di atas kanvas. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97000_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97001_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli cat dalam jumlah besar, untuk melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya menjatuhkan {s1} buah]]
   },
   Item_97001_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97002_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Pigman membeli pigmen dalam jumlah besar, menghias kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97002_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97003_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pikman membeli cat dalam jumlah besar, melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97003_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97004_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman mengembalikan warna ke asalnya. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97004_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97005_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, dihiasi di kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97005_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97006_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang banyak dibeli oleh Pikman menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97006_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97007_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli cat dalam jumlah besar untuk melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97007_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97008_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, menghiasi kanvas dengan ilusi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97008_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97009_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pikman mengembalikan warna ke aslinya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97009_Name = {
     Text = "Pewarnaan Nyata"
@@ -33366,90 +34584,90 @@ Minimal jatuh {s1} buah]]
   },
   Item_97010_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pikman membeli cat dalam jumlah besar, melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97010_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97011_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli cat dalam jumlah besar, untuk melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97011_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97012_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli banyak cat untuk melukis jiwa dengan gila. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97012_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97013_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman mengembalikan warna ke aslinya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97013_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97014_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli cat dalam jumlah besar untuk melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97014_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97015_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman mengembalikan warna ke aslinya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97015_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97016_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97016_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97017_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97017_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97018_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Pigmen yang dibeli dalam jumlah besar oleh Pickman, dihiasi dengan mimpi di atas kanvas. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97018_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97019_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli cat dalam jumlah besar, melukis jiwa dengan gila. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97019_Name = {
     Text = "Dampak Kegilaan"
@@ -33465,90 +34683,90 @@ Digunakan sebagai material untuk mendidik Pembangun di alam ultra.]]
   },
   Item_97020_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pikman mengembalikan warna ke aslinya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97020_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97021_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pikman membeli cat dalam jumlah besar, melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97021_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97022_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman mengembalikan warna ke aslinya. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97022_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97023_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pikman membuat warna kembali ke asalnya. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97023_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97024_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman mengembalikan warna ke sifat aslinya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97024_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97025_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli cat dalam jumlah besar, melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97025_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97026_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97026_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97027_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli secara besar-besaran oleh Pickman mengembalikan warna ke keasliannya. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97027_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97028_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Pigman membeli cat dalam jumlah besar, menghias kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah]]
   },
   Item_97028_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97029_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman membuat warna kembali ke asalnya. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97029_Name = {
     Text = "Pewarnaan Nyata"
@@ -33568,90 +34786,90 @@ Kokon Gadis VI]]
   },
   Item_97030_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Pigman membeli banyak cat, menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97030_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97031_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pikman mengembalikan warna ke keaslian. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97031_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97032_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli cat dalam jumlah besar, melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97032_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97033_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pikman membeli cat dalam jumlah besar, melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97033_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97034_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Cat yang dibeli Pikman dalam jumlah besar, dicat dengan gila untuk jiwa. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97034_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97035_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Pigmen yang dibeli dalam jumlah besar oleh Pikman, menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97035_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97036_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Cat yang dibeli Pikman dalam jumlah besar, digunakan untuk melukis jiwa dengan gila. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jumlah yang dijatuhkan adalah {s1}]]
   },
   Item_97036_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97037_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman mengembalikan warna ke keaslian. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97037_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97038_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97038_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97039_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pikman membeli cat dalam jumlah besar, melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97039_Name = {
     Text = "Dampak Kegilaan"
@@ -33668,90 +34886,90 @@ Menurut Dexter, seorang siswa pra-kuliah dari sistem Bangun yang berpartisipasi 
   },
   Item_97040_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman mengembalikan warna ke asalnya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97040_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97041_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pikman mengembalikan warna ke keasliannya. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97041_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97042_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman mengembalikan warna ke asalnya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97042_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97043_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97043_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97044_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Pigman membeli cat dalam jumlah besar, menghias kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya menjatuhkan {s1} buah]]
   },
   Item_97044_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97045_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Cat yang dibeli Pikman dalam jumlah besar, digunakan untuk melukis jiwa dengan gila. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jumlah yang dijatuhkan adalah {s1}]]
   },
   Item_97045_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97046_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pikman mengembalikan warna ke keasliannya. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97046_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97047_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman menghiasi kanvas dengan ilusi mimpi. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97047_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97048_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman menghiasi kanvas dengan ilusi mimpi. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97048_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97049_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli cat dalam jumlah besar untuk melukis jiwa dengan gila. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97049_Name = {
     Text = "Dampak Kegilaan"
@@ -33770,63 +34988,63 @@ Senar waktu terputus satu per satu, tuts piano yang mengalir pun hancur berkepin
   },
   Item_97050_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang banyak dibeli oleh Pikman menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97050_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97051_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97051_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97052_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, menghiasi kanvas dengan mimpi.
+Cat yang dibeli dalam jumlah besar oleh Pikman, menghiasi kanvas dengan mimpi. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya menjatuhkan {s1} buah]]
   },
   Item_97052_Name = {
     Text = "Pewarnaan Mimpi"
   },
   Item_97053_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pikman mengembalikan warna ke keasliannya. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97053_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97054_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Cat yang dibeli dalam jumlah besar oleh Pikman, dicorat-coret dengan gila untuk jiwa. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97054_Name = {
     Text = "Dampak Kegilaan"
   },
   Item_97055_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, mengembalikan warna ke wujud aslinya.
+Cat yang dibeli dalam jumlah besar oleh Pickman mengembalikan warna ke aslinya. 
 
-Minimal jatuh {s1} buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97055_Name = {
     Text = "Pewarnaan Nyata"
   },
   Item_97056_Desc = {
     Text = [[
-Cat yang dibeli Pickman dalam jumlah besar, melukis jiwa dengan kegilaan.
+Pigman membeli cat dalam jumlah besar, untuk melukis jiwa dengan kegilaan. 
 
-Minimal jatuh {s1} buah]]
+ Setidaknya jatuh {s1} buah]]
   },
   Item_97056_Name = {
     Text = "Dampak Kegilaan"
@@ -34738,7 +35956,7 @@ Dapat diperoleh setelah membeli "Topik Inti" di "Catatan Kursus".
     Text = "Foto Profil Sedang: Tawil"
   },
   Item_97405_Desc = {
-    Text = "……\"Menuju petir dan badai, maju!\""
+    Text = "\"Menuju petir dan badai, serbu!\""
   },
   Item_97405_EmojiName = {Text = "Maju"},
   Item_97405_Name = {
@@ -35899,45 +37117,45 @@ Permen yang disukai anak-anak. Digunakan untuk meningkatkan level Keterampilan P
   },
   Item_97775_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1800 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97775_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97776_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 2520 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97776_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97777_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 2340 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97777_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97778_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1800 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97778_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97779_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 2142 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97779_Name = {
     Text = "Cinderamata Kerang Pantai"
@@ -35955,81 +37173,81 @@ Dapat dikonversi saat mendapatkan Salvador, digunakan untuk mengaktifkan Mencera
   },
   Item_97780_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1800 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97780_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97781_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1620 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97781_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97782_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 2259 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97782_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97783_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1557 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97783_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97784_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1440 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97784_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97785_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1485 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97785_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97786_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1656 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97786_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97787_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1350 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97787_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97788_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1890 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97788_Name = {
     Text = "Cinderamata Kerang Pantai"
@@ -36050,90 +37268,90 @@ Kancing logam hitam pekat. Digunakan untuk meningkatkan level Keterampilan pemba
   },
   Item_97790_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 2304 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97790_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97791_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 2700 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97791_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97792_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1323 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97792_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97793_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1980 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97793_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97794_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 2106 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97794_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97795_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1683 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97795_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97796_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1647 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97796_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97797_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1809 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97797_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97798_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1200 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97798_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97799_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 2025 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97799_Name = {
     Text = "Cinderamata Kerang Pantai"
@@ -36148,54 +37366,54 @@ Benda tanah liat patung lilin yang belum selesai. Digunakan untuk meningkatkan l
   },
   Item_97800_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1980 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97800_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97801_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1953 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97801_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97802_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1503 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97802_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97803_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 2160 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97803_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97804_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari alam bawah sadar kolektif entitas kebangkitan Misag yang terhanyut di lautan memori, setiap kerang unik dan menyimpan kenangan indah yang pecah dalam mimpi ilusi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 1755 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97804_Name = {
     Text = "Cinderamata Kerang Pantai"
   },
   Item_97805_Desc = {
     Text = [[
-Kerang pantai yang terwujud dari kesadaran kolektif Entitas Kebangkitan Misagar yang terhanyut di lautan ingatan, setiap kerang unik dan menyimpan kenangan indah yang hancur dalam mimpi.
+Kerang pantai yang terwujud dari lautan kenangan akibat alam bawah sadar kolektif para Awakener Mythag; masing-masing unik, menyimpan kenangan indah yang hancur dalam mimpi.
 
-Setidaknya jatuh 2475 buah]]
+Setidaknya jatuh {s1} buah]]
   },
   Item_97805_Name = {
     Text = "Cinderamata Kerang Pantai"
@@ -37027,7 +38245,7 @@ Digunakan untuk mengangkat pembangun di alam laut dalam.]]
     Text = "Sumpah Ksatria"
   },
   Item_9873_StoryDesc = {
-    Text = "Ketika dia ditunjuk oleh adipati besar untuk menjadi ksatria, dia baru saja menyaksikan tujuh musim di dunia. \n\nCandaan spontan adipati besar untuk menggoda anak kecil itu ternyata dianggap serius oleh semua orang. \nPara ksatria melatih kemampuan memanah dan berkuda, dayang-dayang mengajarkan tata krama, dan sang putri juga mempercayai serta bergantung pada ksatria kecil ini. \n\nBerjalan di padang tinggi Aquitaine dan ngarai, sang ksatria muda menuntun kuda sang putri. Sang putri terbaring lemah di atas punggung kuda, kegelapan tak terlihat sedang melahap tubuhnya. \n\n\"Putri, kita tidak bisa maju lebih jauh lagi.\"\nMelewati ngarai ini, menyeberangi sungai ini, berarti meninggalkan tanah yang membesarkan mereka. \nApi perang berkobar di luar sana, musuh dengan rakus mengincar tanah subur di seberang. \nDengan penghalang alami sebagai pembatas, sepetak tanah kecil ini masih bisa bertahan hidup, menjaga martabat \"negara\". \nDi ujung ngarai ini, mereka menyaksikan kehancuran dan penderitaan di sisi lain. \nDoa dan ratapan orang-orang tak bersalah jatuh ke sungai, menjadi bagian dari syair para pemenang. \n\nTidak peduli seberapa besar suatu negara, ia akan tetap terlibat dalam sejarah tanpa dapat dicegah. \n\nMusuh memotong tangan muda yang polos, dia tak lagi bisa mengangkat tombak dan perisai. \nMusuh menghancurkan lutut rapuhnya, membuatnya hanya bisa menyaksikan pasukan besi menghancurkan pintu istana. \nSang ksatria berusaha menggigit kaki kuda musuh, namun tetap tak bisa menghentikan kebrutalan mereka. \n\nLalu, untuk pertama kalinya dia melihat \"wabah hitam\"yang disebutkan sang putri. \n\nBanjir cairan hitam menyembur keluar dari pintu istana, melewati pelindung kaki pasukan besi, namun tak seorang pun berhenti karenanya. \n\"Wabah hitam\"yang bergelora masuk ke hidung dan mulut, menyumbat paru-paru, namun dia tetap tidak ingin jatuh di sini. \nLalu, suara yang sangat familiar langsung terdengar di benaknya. \n\"Kamu sudah melakukan cukup banyak… ksatriaku yang paling setia.\"\n\nAkhirnya, yang tersisa di depan mata hanyalah kekosongan."
+    Text = "Saat ditunjuk oleh sang adipati agung untuk menjadi ksatria, dia baru menyaksikan tujuh kali empat musim di dunia ini. \n\nCandaan sang adipati agung yang sekadar menggoda anak kecil pada suatu saat yang spontan, justru dianggap sungguh-sungguh oleh semua orang.\nPara ksatria melatih ilmu bela diri berkuda dan memanahnya, dayang istana mengajarinya tata krama, dan sang putri pun mempercayai serta mengandalkan ksatria cilik ini.\n\nBerjalan santai di dataran tinggi terbuka antara Aquitaine dan ngarai, sang ksatria muda menuntun kuda sang putri. Sang putri terbaring lemas menelungkup di punggung kuda, kegelapan yang tak kasat mata sedang melahap tubuhnya.\n\n\"Tuan Putri, kita tidak bisa maju lebih jauh lagi.\"\nMenyeberangi ngarai ini dan melintasi sungai ini berarti meninggalkan tanah air yang membesarkan mereka.\nApi perang berkobar di luar sana, musuh menatap rakus ke arah tanah yang subur ini dari seberang sungai.\nBerkat pemisah jurang alami yang curam, tanah kecil ini mampu bertahan hidup dengan susah payah, mempertahankan martabat sebuah \"negara\".\nDi sisi ngarai ini, mereka menyaksikan kehancuran dan kepedihan di seberang sana.\nDoa dan ratapan orang-orang tak bersalah tenggelam ke dalam sungai, menjadi bagian dari syair kemenangan para pemenang.\n\nSebesar apa pun sebuah kerajaan, ia takkan mampu menolak terseret ke dalam pusaran sejarah.\n\nMusuh memotong tangan mudanya, membuatnya tak lagi mampu mengangkat tombak dan perisai.\nMusuh meremukkan kedua lututnya yang rapuh, membuatnya hanya bisa menyaksikan tanpa daya saat kavaleri berbaju zirah mendobrak gerbang istana peristirahatan.\nSang ksatria berjuang menggigit kaki kuda perang musuh, namun tetap tak mampu menghentikan kebrutalan musuh.\n\nLalu, untuk pertama kalinya dia melihat apa yang disebut sang putri sebagai \"Wabah Hitam\".\n\nCairan hitam bagaikan air bah meluap keluar dari gerbang istana, merendam pelindung kaki kavaleri berbaju zirah, namun tak seorang pun berhenti karenanya.\n\"Wabah Hitam\" yang bergejolak masuk ke dalam mulut dan hidungnya, mencekik paru-parunya, namun dia masih belum ingin tumbang di sini.\nLalu kemudian, suara yang amat familier itu terdengar langsung di benaknya.\n\"Kau sudah berbuat cukup… ksatria tersetiaku.\"\n\nPada akhirnya, yang tersisa di depan matanya hanyalah kekosongan putih."
   },
   Item_9874_Desc = {
     Text = "Set: \nKelinci Terkutuk Ⅰ\nKelinci Terkutuk Ⅱ\nKelinci Terkutuk Ⅲ\nKelinci Terkutuk Ⅳ\nKelinci Terkutuk Ⅴ\nKelinci Terkutuk Ⅵ"

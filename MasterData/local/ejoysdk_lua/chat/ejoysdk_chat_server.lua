@@ -98,8 +98,7 @@ function M.get_conn_status()
   if nil == CHAT_SOCKET then
     return nil
   else
-    do return CHAT_SOCKET.get_status end
-    return CHAT_SOCKET.get_status, CHAT_SOCKET
+    return CHAT_SOCKET:get_status()
   end
 end
 

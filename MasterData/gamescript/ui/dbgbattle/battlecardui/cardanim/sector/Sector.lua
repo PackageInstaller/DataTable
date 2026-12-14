@@ -31,8 +31,7 @@ end
 
 function Sector:GetSectionPoint(sectionIndex)
   local angle = self:GetSectionAngle(sectionIndex)
-  do return self.GetPointByAngle, self end
-  return self.GetPointByAngle, self, angle
+  return self:GetPointByAngle(angle)
 end
 
 function Sector:GetSectionIndexByPoint(pos)
@@ -60,8 +59,7 @@ function Sector:GetSectionAngle(sectionIndex)
 end
 
 function Sector:GetSectionPointByAngle(angle)
-  do return self.GetPointByAngle, self end
-  return self.GetPointByAngle, self, angle
+  return self:GetPointByAngle(angle)
 end
 
 function Sector:GetPointByAngle(angle)

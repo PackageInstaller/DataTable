@@ -55,8 +55,7 @@ function ResonanceGroupComp:BindProgress()
         return curLevel
       end
       local totalLevel = ResonanceDataUtils.GetResonanceGroupMaxLevel(self.resonanceGroupId)
-      do return string.format, "%s/%s", curLevel end
-      return string.format, "%s/%s", curLevel, totalLevel
+      return string.format("%s/%s", curLevel, totalLevel)
     end)
   end
   if self.textTotalGo then
@@ -66,8 +65,7 @@ function ResonanceGroupComp:BindProgress()
         return totalLevel
       end
       local curLevel = ResonanceDataUtils.GetResonanceGroupTotalLevel(self.resonanceGroupId)
-      do return string.format, "%s/%s", curLevel end
-      return string.format, "%s/%s", curLevel, totalLevel
+      return string.format("%s/%s", curLevel, totalLevel)
     end)
   end
 end

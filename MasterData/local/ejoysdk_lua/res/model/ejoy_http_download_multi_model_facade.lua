@@ -12,8 +12,7 @@ M.LOG_LEVEL = ERB.INNER_LOG_LEVEL
 M.DOWNLOAD_PRIORITY = DMT.DOWNLOAD_PRIORITY
 
 function M:create_task(file_list, file_ext, opts, download_state_listener, download_progress_listener)
-  do return self.create_task_impl, self, file_list, file_ext, opts, download_state_listener end
-  return self.create_task_impl, self, file_list, file_ext, opts, download_state_listener, download_progress_listener
+  return self:create_task_impl(file_list, file_ext, opts, download_state_listener, download_progress_listener)
 end
 
 function M:update_download_config(config)
@@ -29,8 +28,7 @@ function M:remove_download_by_tag(tag_name, cb)
 end
 
 function M:get_download_state_by_tag(tag_name)
-  do return self.get_download_state_by_tag_impl, self end
-  return self.get_download_state_by_tag_impl, self, tag_name
+  return self:get_download_state_by_tag_impl(tag_name)
 end
 
 return M

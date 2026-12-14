@@ -42,6 +42,7 @@ end
 
 function ItemUseView:RegisterNotifications()
   self:RegisterLocalNotify(NotifyId.OnItemUseStateChanged, self._RefreshAll, self)
+  self:RegisterLocalNotify(NotifyId.OnBagItemDataChanged, self._RefreshAll, self)
 end
 
 function ItemUseView:RegisterEvents()
@@ -74,8 +75,7 @@ function ItemUseView:OnEnterView()
 end
 
 function ItemUseView:_CalcEnergyMaxUseCount()
-  do return math.floor end
-  return math.floor, ItemDataUtils.GetItemNum(self._itemId) / ItemDataUtils.GetMinUseCount(self._itemId), ItemDataUtils.GetMinUseCount(self._itemId), self._itemId
+  return math.floor(ItemDataUtils.GetItemNum(self._itemId) / ItemDataUtils.GetMinUseCount(self._itemId))
 end
 
 function ItemUseView:OnExitView()
@@ -86,19 +86,16 @@ function ItemUseView:OnExitView()
 end
 
 function ItemUseView:_GetItemConfig()
-  do return ItemDataUtils.GetItemConfig, tonumber(self._itemId) end
-  return ItemDataUtils.GetItemConfig, tonumber(self._itemId)
+  return ItemDataUtils.GetItemConfig(tonumber(self._itemId))
 end
 
 function ItemUseView:_GetItemOwnedText()
-  local num = ItemDataUtils.GetItemNum(self._itemId)
+  local num = UICurrencyUtils.FormatTradeNum(ItemDataUtils.GetItemNum(self._itemId))
   local minUseCount = ItemDataUtils.GetMinUseCount(self._itemId)
   if minUseCount > 1 then
-    do return LT.Textf, "Event_ItemOwnCnt" end
-    return LT.Textf, "Event_ItemOwnCnt", num .. "/" .. minUseCount, "/", minUseCount
+    return LT.Textf("Event_ItemOwnCnt", num .. "/" .. minUseCount)
   end
-  do return LT.Textf, "Event_ItemOwnCnt" end
-  return LT.Textf, "Event_ItemOwnCnt", num, "/", minUseCount
+  return LT.Textf("Event_ItemOwnCnt", num)
 end
 
 function ItemUseView:_GetCurrencyItemId()
@@ -157,10 +154,16 @@ function ItemUseView:_RefreshQuantityArea()
   if ItemDataUtils.GetMinUseCount(self._itemId) > 1 then
     titleKey = "ItemUseTimes"
   end
+  if self._itemId == CommonDefine.CurrencyType.SeniorMoney then
+    titleKey = "ReplenishEnergy_PayViewCountTip"
+  end
   self:SetText(self.ui.Text_Group_Buy_Title, LT.Text(titleKey))
   self:SetText(self.ui.Text_Min, LT.Text(MINBUYCOUNT))
   self:SetText(self.ui.Text_Max, LT.Text(maxUseCount))
   self:SetText(self.ui.Text_Quantity, LT.Text(addNum))
+  if self.ui.Text_PayCount then
+    self:SetActive(self.ui.Text_PayCount, false)
+  end
 end
 
 function ItemUseView:_InitCurrencyGroup()

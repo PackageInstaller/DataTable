@@ -162,8 +162,7 @@ function PvPTeamSingleBuildPanel:_BuildSingleSelectItemData(tid)
   local itemCfg = PvpCollectCfgUtils.GetItemCfgByCollectTid(tid)
   
   local function nameFunc()
-    do return PvpCollectCfgUtils.GetCollectionName end
-    return PvpCollectCfgUtils.GetCollectionName, tid
+    return PvpCollectCfgUtils.GetCollectionName(tid)
   end
   
   local function mainIconFunc()
@@ -174,8 +173,7 @@ function PvPTeamSingleBuildPanel:_BuildSingleSelectItemData(tid)
     end
     local awakerTid = PvpCollectCfgUtils.GetAwakerTidByCollectTid(tid)
     if awakerTid then
-      do return AwakerDataUtils.GetAwakerBust end
-      return AwakerDataUtils.GetAwakerBust, awakerTid
+      return AwakerDataUtils.GetAwakerBust(awakerTid)
     end
     return collectCfg.CollectImage
   end
@@ -185,13 +183,11 @@ function PvPTeamSingleBuildPanel:_BuildSingleSelectItemData(tid)
   end
   
   local function isMultiChooseFunc()
-    do return table.contains, model.mainModel.type2GroupMap[itemCfg.Type] end
-    return table.contains, model.mainModel.type2GroupMap[itemCfg.Type], tid
+    return table.contains(model.mainModel.type2GroupMap[itemCfg.Type], tid)
   end
   
   local function isConflictFunc()
-    do return self._CheckConflict, self end
-    return self._CheckConflict, self, tid
+    return self:_CheckConflict(tid)
   end
   
   local function clickFunc()
@@ -203,8 +199,7 @@ function PvPTeamSingleBuildPanel:_BuildSingleSelectItemData(tid)
   end
   
   local function nameFrameIconFunc()
-    do return PVPCollectionDataUtils.GetCollectionNameFrameImage end
-    return PVPCollectionDataUtils.GetCollectionNameFrameImage, tid
+    return PVPCollectionDataUtils.GetCollectionNameFrameImage(tid)
   end
   
   local function showNotOwnedIconFunc()
@@ -222,8 +217,7 @@ function PvPTeamSingleBuildPanel:_BuildSingleSelectItemData(tid)
     showNotOwnedIconFunc = showNotOwnedIconFunc,
     isMultiChooseFunc = isMultiChooseFunc,
     isUnlockByBattlePassFunc = function()
-      do return PVPCollectionDataUtils.IsUnlockByBattlePass end
-      return PVPCollectionDataUtils.IsUnlockByBattlePass, tid
+      return PVPCollectionDataUtils.IsUnlockByBattlePass(tid)
     end
   }
 end
@@ -245,14 +239,11 @@ function PvPTeamSingleBuildPanel:OnBindButton()
   end, function()
     local oriTid = mainModel.type2GroupMap[model.type][model.buildIdx]
     if 0 == oriTid then
-      do return LT.Text end
-      return LT.Text, "Formation_SelectRole_Sure_Btn2"
+      return LT.Text("Formation_SelectRole_Sure_Btn2")
     elseif oriTid == model.curSelectTid then
-      do return LT.Text end
-      return LT.Text, "Formation_SelectRole_Sure_Btn1"
+      return LT.Text("Formation_SelectRole_Sure_Btn1")
     end
-    do return LT.Text end
-    return LT.Text, "Formation_SelectRole_Sure_Btn3"
+    return LT.Text("Formation_SelectRole_Sure_Btn3")
   end)
 end
 
@@ -273,8 +264,7 @@ function PvPTeamSingleBuildPanel:OnBindAwakerImage()
       childBinder:BindComponent(AwakerPortraitComp(self.ui.Container_Awaker_Body, nil, resNum, nil, portraitAlign))
     end
   end, function()
-    do return self.GetAwakerResNum end
-    return self.GetAwakerResNum, self
+    return self:GetAwakerResNum()
   end)
 end
 
@@ -289,8 +279,7 @@ function PvPTeamSingleBuildPanel:_CheckConflict(collectionTid)
   if table.contains(self.model.mainModel.awakerGroup, collectionTid) then
     return false
   end
-  do return PvPTeamBuildDataUtils.CheckPositionConflict, collectionTid end
-  return PvPTeamBuildDataUtils.CheckPositionConflict, collectionTid, self.model.curChosenPosTids
+  return PvPTeamBuildDataUtils.CheckPositionConflict(collectionTid, self.model.curChosenPosTids)
 end
 
 function PvPTeamSingleBuildPanel:SaveTeamBuilding()

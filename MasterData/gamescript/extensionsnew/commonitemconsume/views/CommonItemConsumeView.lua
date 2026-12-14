@@ -1,10 +1,7 @@
 local CommonItemConsumeView, Super = NewClass("CommonItemConsumeView", BaseView)
 CommonItemConsumeView.uiResCls = UI_Common_Popup_ConsumeResource
 local ITEM_SCALE = 0.7
-local T_ScrollRect = typeof(CS.UnityEngine.UI.ScrollRect)
-local T_HorizontalLayoutGroup = typeof(CS.UnityEngine.UI.HorizontalLayoutGroup)
 local T_RectTransform = typeof(CS.UnityEngine.RectTransform)
-local GameObject = CS.UnityEngine.GameObject
 
 function CommonItemConsumeView:ctor(data)
   Super.ctor(self)
@@ -13,7 +10,6 @@ function CommonItemConsumeView:ctor(data)
   self._closeCallback = data.closeCallback
   self._backExpandFunc = nil
   self._prevBackExpandFunc = nil
-  self._itemComps = {}
 end
 
 function CommonItemConsumeView:OnBuildView()
@@ -58,7 +54,6 @@ function CommonItemConsumeView:OnExitView()
   end
   self._prevBackExpandFunc = nil
   self._backExpandFunc = nil
-  self._itemComps = nil
   if self._closeCallback then
     self._closeCallback()
     self._closeCallback = nil
@@ -71,62 +66,13 @@ function CommonItemConsumeView:_CreateItemTableView()
   if not cellTemplate then
     return
   end
-  if #itemList < 7 then
-    self:_CreateDirectItems(itemList, cellTemplate)
-  else
-    self:_CreateTableViewItems(itemList, cellTemplate)
-  end
-end
-
-function CommonItemConsumeView:_CreateDirectItems(itemList, cellTemplate)
-  local scrollRect = self.ui.ScrollView:GetComponent(T_ScrollRect)
-  local contentNode = scrollRect and scrollRect.content
-  if not contentNode then
-    return
-  end
-  local contentTransform = contentNode.transform
-  local tableView = self.ui.ScrollView:GetComponent(typeof(CS.UITableview))
-  if tableView then
-    tableView.enabled = false
-  end
-  for i, itemData in ipairs(itemList) do
-    local go = GameObject.Instantiate(cellTemplate, contentTransform)
-    go.name = "Item_" .. i
-    go:SetActive(true)
-    local itemUi = UI_Common_Item_WuPin_Type1Resource(go)
-    self:SetImage(itemUi.Icon_Article, ItemDataUtils.GetItemIcon(itemData.itemId))
-    local itemCfg = DT.Item[itemData.itemId]
-    if itemCfg then
-      local qualityFrame = ItemDataUtils.GetCommonItemBottomQualityFrame(itemCfg, itemUi.Image_Bg_Black)
-      if qualityFrame then
-        self:SetImage(itemUi.Image_Quality, qualityFrame)
-      end
-    end
-    local haveNum = ItemDataUtils.GetItemNum(itemData.itemId)
-    local needNum = itemData.itemNum or 1
-    local numText
-    if haveNum < needNum then
-      numText = string.format("<color=#FA3A50>%s</color>/%s", haveNum, needNum)
-    else
-      numText = string.format("%s/%s", haveNum, needNum)
-    end
-    self:SetText(itemUi.Text_Article_Number, numText)
-  end
-  local contentLayout = contentNode:GetComponent(T_HorizontalLayoutGroup)
-  if contentLayout then
-    contentLayout.enabled = true
-  end
-  local contentRt = contentNode:GetComponent(T_RectTransform)
-  if contentRt then
-    local sd = contentRt.sizeDelta
-    contentRt.sizeDelta = CS.UnityEngine.Vector2(1083, sd.y)
-  end
+  self:_CreateTableViewItems(itemList, cellTemplate)
 end
 
 function CommonItemConsumeView:_CreateTableViewItems(itemList, cellTemplate)
   local cellRt = cellTemplate:GetComponent(T_RectTransform)
-  local cellW = cellRt and cellRt.sizeDelta.x / ITEM_SCALE or 100
-  local cellH = cellRt and cellRt.sizeDelta.y / ITEM_SCALE or 100
+  local cellW = cellRt and cellRt.sizeDelta.x * ITEM_SCALE or 156
+  local cellH = cellRt and cellRt.sizeDelta.y * ITEM_SCALE or 190
   self._itemTableView = self:CreateTableview(self.ui.ScrollView, function()
     return #itemList
   end, function(view, idx)
@@ -155,13 +101,24 @@ function CommonItemConsumeView:_CreateTableViewItems(itemList, cellTemplate)
       numText = string.format("%s/%s", haveNum, needNum)
     end
     self:SetText(itemUi.Text_Article_Number, numText)
+    self:SetLongPressButtonIntervalTime(itemUi.Btn_Click, tonumber(DT.GetConstant("Role_Press_Time")))
+    
+    local function clickCb()
+      ItemDataUtils.ShowItemDetailTips(self.binder, gameObj, nil, itemData.itemId, true)
+    end
+    
+    self:AddShortPressButtonListener(itemUi.Btn_Click, clickCb)
     return cell
   end, function()
     return cellW, cellH
-  end, function()
-    self._itemComps = {}
   end)
   if self._itemTableView then
+    function self._itemTableView.reloadFinishCallback()
+      self._itemTableView.reloadFinishCallback = nil
+      
+      self:CenterTableviewContentIfNeeded(self.ui.ScrollView, self._itemTableView, #itemList, cellW)
+    end
+    
     self._itemTableView:ReloadData()
   end
 end

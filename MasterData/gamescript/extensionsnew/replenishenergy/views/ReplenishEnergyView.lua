@@ -119,8 +119,7 @@ function ReplenishEnergyView:_RefreshText()
   self:SetText(self.ui.Text_Auto, tips)
   local frequencyDesc = self.model:GetFrequencyDesc()
   self:SetText(self.ui.Text_Frequency, frequencyDesc)
-  local promptDesc = self.model:GetPromptDesc()
-  self:SetText(self.ui.Text_Prompt, promptDesc)
+  self:SetActive(self.ui.Text_Prompt, false)
   local confirmDesc = self:_GetConfirmDesc()
   self:SetText(self.ui.Text_Name, confirmDesc)
 end
@@ -174,8 +173,7 @@ end
 function ReplenishEnergyView:_GetConfirmDesc()
   local tid = self.model:GetCurSelectCfgId()
   local exchangeType = self.model:GetExchangeDescType(tid)
-  do return self.model.GetComfirmDescByExchangeType, self.model end
-  return self.model.GetComfirmDescByExchangeType, self.model, exchangeType
+  return self.model:GetComfirmDescByExchangeType(exchangeType)
 end
 
 return ReplenishEnergyView

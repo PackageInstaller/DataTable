@@ -70,32 +70,28 @@ local function mobile_upgrade(history)
   local account = {}
   account.login_type = ACCOUNT_TYPE_V2.MOBILE
   account.thirdparty_type = ACCOUNT_TYPE_V2.MOBILE
-  do return common_upgrade, history end
-  return common_upgrade, history, account
+  return common_upgrade(history, account)
 end
 
 local function alipay_upgrade(history)
   local account = {}
   account.login_type = ACCOUNT_TYPE_V2.ALIPAY
   account.thirdparty_type = ACCOUNT_TYPE_V2.ALIPAY
-  do return common_upgrade, history end
-  return common_upgrade, history, account
+  return common_upgrade(history, account)
 end
 
 local function one_key_upgrade(history)
   local account = {}
   account.login_type = ACCOUNT_TYPE_V2.SIM_LOGIN
   account.thirdparty_type = ACCOUNT_TYPE_V2.SIM_LOGIN
-  do return common_upgrade, history end
-  return common_upgrade, history, account
+  return common_upgrade(history, account)
 end
 
 local function taobao_upgrade(history)
   local account = {}
   account.login_type = ACCOUNT_TYPE_V2.TAOBAO
   account.thirdparty_type = ACCOUNT_TYPE_V2.TAOBAO
-  do return common_upgrade, history end
-  return common_upgrade, history, account
+  return common_upgrade(history, account)
 end
 
 M.upgrade_map = {

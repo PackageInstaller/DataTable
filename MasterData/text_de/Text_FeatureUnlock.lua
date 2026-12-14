@@ -36,10 +36,7 @@ local Text_FeatureUnlock = readonly({
     Text = "“Ermittlungsaktion“Sternekapitel Kapitel 4 · Schwierig"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "Nach Abschluss von “Ermittlungseinsatz: Sternekapitel“ Kapitel 3·Schwierig und Kapitel 4·Normal freigeschaltet"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Ermittlungseinsatz“Paradies“·Schwierigkeit: Hart freigeschaltet>"
+    Text = "Nach Abschluss von “Ermittlungseinsatz: Sternekapitel“ Kapitel 3·Normal freigeschaltet"
   },
   FeatureUnlock_120989_LockTip = {
     Text = "Noch nicht verfügbar"
@@ -57,7 +54,7 @@ local Text_FeatureUnlock = readonly({
     Text = "<Posse: Abschluss „Ermittlung“ 2-9·Normal nach Freischaltung>"
   },
   FeatureUnlock_123278_LockTip = {
-    Text = "Schaltet nach Abschluss von \"Die Taufe von Silber und Blut\" frei: Normal"
+    Text = "Schließe „Die Taufe von Silber und Blut\"·Normal ab, um freizuschalten"
   },
   FeatureUnlock_123279_LockTip = {
     Text = "Noch nicht verfügbar"
@@ -65,29 +62,24 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_125344_LockTip = {
     Text = "<Posse: Abschluss „Ermittlung“ 2-9·Normal nach Freischaltung>"
   },
-  FeatureUnlock_125345_FeatureName = {
-    Text = "Xu Ereignis"
-  },
+  FeatureUnlock_125345_FeatureName = {Text = "Xu-Event"},
   FeatureUnlock_126274_FeatureName = {
     Text = "Arachne-Event"
   },
   FeatureUnlock_126363_FeatureName = {
-    Text = "„Ermittlung“ Astralherrschaft Kapitel 5"
+    Text = "„Ermittlungsaktion\"Sternekapitel Kapitel 5"
   },
   FeatureUnlock_126363_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von „Ermittlung“ Astral Reign Kapitel 4: Normal"
+    Text = "Nach Abschluss von „Ermittlungseinsatz: Sternekapitel\" Kapitel 4·Normal freigeschaltet"
   },
   FeatureUnlock_126363_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Ermittlungseinsatz „Wenn die Sterne richtig stehen·Schicksalsweber-Theater\" freigeschaltet>\n\n<FeatureUnlockDesc:Durch die Tür der Sonnenfinsternis bist du in die vertraute Stadt zurückgekehrt, und das alles ist nur eine maßgeschneiderte Bühne...>"
   },
   FeatureUnlock_126364_FeatureName = {
-    Text = "„Ermittlung“ Astrale Herrschaft Kapitel 5: Hart"
+    Text = "„Ermittlungsaktion\"Sternekapitel Kapitel 5 · Schwierig"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von „Ermittlung“ Astral Reign Kapitel 4: Schwer und Kapitel 5: Normal"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Ermittlungseinsatz „Schicksalsweber-Theater\"·Schwierigkeitsgrad freigeschaltet>"
+    Text = "Nach Abschluss von „Ermittlungseinsatz: Sternekapitel\" Kapitel 4·Normal freigeschaltet"
   },
   FeatureUnlock_128099_FeatureName = {Text = "Arcade"},
   FeatureUnlock_128099_LockTip = {
@@ -181,22 +173,7 @@ local Text_FeatureUnlock = readonly({
     Text = "„Ermittlungseinsatz\" Sternekapitel Kapitel 6 ·Schwierig"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "Wird freigeschaltet nach Abschluss von „Ermittlungseinsatz\" Sternekapitel Kapitel 5 · Schwierig und Kapitel 6·Normal"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Ermittlungseinsatz „Wenn der Berg speist\"·Schwierig-Schwierigkeitsgrad wurde freigeschaltet>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "Wird freigeschaltet nach Abschluss von „Fünf-Tage-Geschichten“·Normal"
-  },
-  FeatureUnlock_147084_LockTip = {
-    Text = "Noch nicht verfügbar"
-  },
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse: Abschluss „Ermittlung“ 2-9·Normal nach Freischaltung>"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "Ursprung Ogier Aktivität"
+    Text = "Wird freigeschaltet nach Abschluss von „Ermittlungseinsatz\" Sternekapitel Kapitel 5·Normal"
   },
   FeatureUnlock_147392_LockTip = {
     Text = "<Posse: Abschluss „Ermittlung“ 2-9·Normal nach Freischaltung>"
@@ -230,6 +207,48 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_148488_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Paktfusion freigeschaltet>\n\n<FeatureUnlockDesc:Misaq hat aus alten Schriften eine Fusionsformel entschlüsselt, um Pakte in Geisteskerne einzuschreiben, die die Verstärkungseffekte von Pakten erheblich steigern kann. Probiere es aus.\nFusioniere einen Pakt mit einem Erwecker, um zusätzliche Boni auf primäre Attribute zu erhalten.>"
+  },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "Event: Eidbrecher · Ogier"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "Wird freigeschaltet nach Abschluss von „Fünf-Tage-Geschichten“·Normal"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse: Abschluss „Ermittlung“ 2-9·Normal nach Freischaltung>"
+  },
+  FeatureUnlock_148883_LockTip = {
+    Text = "Noch nicht verfügbar"
+  },
+  FeatureUnlock_151449_FeatureName = {
+    Text = "„Ermittlungseinsatz\" Gestirne – Kapitel 7"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "Astral Reign Kapitel 9: Normal abgeschlossen"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:Ermittlungseinsatz „Wenn die Gestirne richtig stehen · Platzhaltertext\" wurde freigeschaltet>\n\n<FeatureUnlockDesc:Platzhaltertext>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "„Ermittlungseinsatz\" Gestirne – Kapitel 7 · Schwer"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "Astral Reign Kapitel 9: Normal abgeschlossen"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "Event: Vivian"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse: Abschluss „Ermittlung“ 2-9·Normal nach Freischaltung>"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "Taisui-Event"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse: Abschluss „Ermittlung“ 2-9·Normal nach Freischaltung>"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "Tulu: Herrscher-Event"
   },
   FeatureUnlock_16955_FeatureName = {
     Text = "Materialherstellung"
@@ -383,7 +402,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Reichsbeherrschung"
   },
   FeatureUnlock_16981_LockTip = {
-    Text = "Schließe \"Ermittlung\" 1-5·Normal um freizuschalte"
+    Text = "Wird nach Abschluss von Handlung 1-5 · Normal freigeschaltet"
   },
   FeatureUnlock_16982_FeatureName = {
     Text = "Wachsfiguren-Geheimnis"
@@ -421,7 +440,7 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_16988_FeatureName = {Text = "Wurmhöhle"},
   FeatureUnlock_16988_LockTip = {
-    Text = "Ermittlungsstufe 20 freigeschaltet"
+    Text = "Schutzherr Level 20"
   },
   FeatureUnlock_16989_FeatureName = {
     Text = "“Ermittlungsoperation“ Kapitel 2 · verrückt"
@@ -468,13 +487,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Ruinen von Pohnpei"
   },
   FeatureUnlock_16998_LockTip = {
-    Text = "Ermittlungsstufe 20 freigeschaltet"
+    Text = "Schutzherr Level 20"
   },
   FeatureUnlock_17000_FeatureName = {
     Text = "Wachstumsprotokoll"
   },
   FeatureUnlock_17000_LockTip = {
-    Text = "Schließe \"Ermittlung\" 1-5·Normal um freizuschalte"
+    Text = "Wird nach Abschluss von Handlung 1-5 · Normal freigeschaltet"
   },
   FeatureUnlock_17001_FeatureName = {
     Text = "Wahnsinnstraining (in Entwicklung)"
@@ -490,16 +509,13 @@ local Text_FeatureUnlock = readonly({
     Text = "“Ermittlungsoperation“ Kapitel 4 · hart"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "Abgeschlossen „Operation“ Kapitel 3·hart und Kapitel 4·normal zur Freischaltung"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operation „Stille“ · Schwierigkeit: Hart freigeschaltet>"
+    Text = "Abgeschlossen „Operation“ Kapitel 3·hart zur Freischaltung"
   },
   FeatureUnlock_17004_FeatureName = {
     Text = "Schwarzschild-Kehle"
   },
   FeatureUnlock_17004_LockTip = {
-    Text = "Ermittlungsstufe 20 freigeschaltet"
+    Text = "Schutzherr Level 20"
   },
   FeatureUnlock_17005_FeatureName = {
     Text = "Zwischenspiel (in Entwicklung)"
@@ -517,7 +533,9 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17007_LockTip = {
     Text = "Wird nach Abschluss von \"Forschung\" 1-13: Normal freigeschaltet"
   },
-  FeatureUnlock_17008_FeatureName = {Text = "Lehrplan"},
+  FeatureUnlock_17008_FeatureName = {
+    Text = "Themenprotokoll"
+  },
   FeatureUnlock_17008_LockTip = {
     Text = "„Ermittlungsoperation“ 1-11 · Normal nach Abschluss freigeschaltet"
   },
@@ -571,7 +589,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Wird nach Abschluss von \"Forschung\" 1-13: Normal freigeschaltet"
   },
   FeatureUnlock_17017_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Auflösung Ruinen: Upgrade-Materialien freigeschaltet>\n\n<FeatureUnlockDesc:Bilder von Überresten aus verschiedenen Reichen sind in den Auflösungsruinen aufgetaucht. Halte sie schriftlich fest, bevor sie sich zerstreuen.>"
+    Text = "<FeatureUnlockTitle:Fusionsruine: Aufwertungsmaterialien sind nun freigeschaltet>\n\n<FeatureUnlockDesc:In der Fusionsruine erscheinen die Überreste der Bilder aus verschiedenen Reichen, halte sie in Dokumenten fest, bevor sie zerfallen.>"
   },
   FeatureUnlock_17018_FeatureName = {Text = "Erwachen"},
   FeatureUnlock_17019_LockTip = {
@@ -606,10 +624,7 @@ local Text_FeatureUnlock = readonly({
     Text = "“Ermittlungsoperation“ Kapitel 2 · hart"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "„Ermittlungsoperation“ 1-8 · hart nach Abschluss freigeschaltet"
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Ermittlungseinsatz “Im Namen der Wachsfigur“ · Schwierigkeit: Schwierig freigeschaltet>"
+    Text = "Abgeschlossen „Operation“ Kapitel 1·hart zur Freischaltung"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "Forschungslevel 35 freigeschaltet"
@@ -649,10 +664,10 @@ local Text_FeatureUnlock = readonly({
     Text = "Chaos-Cluster"
   },
   FeatureUnlock_17035_LockTip = {
-    Text = "Ermittlungsstufe 20 freigeschaltet"
+    Text = "Schutzherr Level 20"
   },
   FeatureUnlock_17035_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Auflösung Ruinen: Fertigkeitsmaterialien freigeschaltet>\n\n<FeatureUnlockDesc:Müde von alltäglichen Prüfungen, wirst du diesmal in die Tiefen des Bewusstseins jenseits der Äonen eintauchen...\nNutze die Eigenschaften der Bereiche, um die benötigten Materialien für die Fertigkeitsaufwertungen der Erwecker leicht zu erhalten.>"
+    Text = "<FeatureUnlockTitle:Auflösungsruinen: Fähigkeitsmaterialien freigeschaltet>\n\n<FeatureUnlockDesc:Tauche ein in das Bewusstsein jenseits der Äonen...\nNutze die Eigenschaften der Reiche, um Materialien für die Verbesserung der Erwachungskörper Fähigkeit zu erhalten.>"
   },
   FeatureUnlock_17036_FeatureName = {Text = "Event"},
   FeatureUnlock_17036_LockTip = {
@@ -671,10 +686,7 @@ local Text_FeatureUnlock = readonly({
     Text = "“Ermittlungsoperation“ Kapitel 5 · hart"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "Abgeschlossen „Operation“ Kapitel 4·hart und Kapitel 5·normal zur Freischaltung"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operation „Sturm Auge“ · Schwierigkeit: Hart freigeschaltet>"
+    Text = "Abgeschlossen „Operation“ Kapitel 4·hart zur Freischaltung"
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "Chor der Heiligen Frucht"
@@ -712,10 +724,7 @@ local Text_FeatureUnlock = readonly({
     Text = "“Ermittlungsoperation“ Kapitel 3 · hart"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "Nach Abschluss von „Operation“ 3-5·hart und Kapitel 2·schwer freigeschaltet"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operation „Vorsicht vor Hunden“ · Schwierigkeit: Hart freigeschaltet>"
+    Text = "Abgeschlossen „Operation“ Kapitel 2·hart zur Freischaltung"
   },
   FeatureUnlock_17045_FeatureName = {
     Text = "Schicksalsrad zerlegen"
@@ -727,7 +736,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Missionsbericht"
   },
   FeatureUnlock_17046_LockTip = {
-    Text = "Schließe \"Ermittlung\" 1-5·Normal um freizuschalte"
+    Text = "Wird nach Abschluss von Handlung 1-5 · Normal freigeschaltet"
   },
   FeatureUnlock_17047_FeatureName = {
     Text = "Chaotische Überreste"
@@ -773,7 +782,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Abgeschlossen „Operation“ 3-2·hart zur Freischaltung"
   },
   FeatureUnlock_17054_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Traphase jetzt freigeschaltet>\n\n<FeatureUnlockDesc:Wenn verschiedene Silberphasen beginnen zu interagieren und sich zu verflechten, bestimmen sie einen einzigen Sieger.\nDieser Modus ist eine zusätzliche Spielmechanik, die vom Spiel bereitgestellt wird. Im Streben nach einer interessanteren und ausgewogeneren Spielumgebung können die Verfügbarkeit von Karten und das gesamte Gameplay in jeder Saison erheblich verändert werden. Bitte investieren Sie Ressourcen in diesen Modus mit Vorsicht.>"
+    Text = "<FeatureUnlockTitle:Phasenduell ist jetzt freigeschaltet>\n\n<FeatureUnlockDesc:Wenn Silberkern-Phasen beginnen, miteinander zu interagieren, wird es einen einzigen Sieger geben.\nDieser Modus ist ein zusätzliches Spielangebot: Das Gameplay kann sich saisonal ändern.\nBitte sei vorsichtig, wenn du Ressourcen investierst.>"
   },
   FeatureUnlock_17055_FeatureName = {
     Text = "Materialtausch"
@@ -793,7 +802,7 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_17058_FeatureName = {Text = "Erfolge"},
   FeatureUnlock_17058_LockTip = {
-    Text = "Schließe \"Ermittlung\" 1-5·Normal um freizuschalte"
+    Text = "Wird nach Abschluss von Handlung 1-5 · Normal freigeschaltet"
   },
   FeatureUnlock_17059_LockTip = {
     Text = "„Ermittlungsoperation“ 1-2 · Normal nach Abschluss freigeschaltet"
@@ -847,9 +856,6 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17068_FeatureName = {
     Text = "“Ermittlungsoperation“ Kapitel 1 · hart"
   },
-  FeatureUnlock_17068_LockTip = {
-    Text = "Abgeschlossen „Operation“ 3-5·hart zur Freischaltung"
-  },
   FeatureUnlock_17069_FeatureName = {
     Text = "“Ermittlungsoperation“·hart"
   },
@@ -863,10 +869,7 @@ local Text_FeatureUnlock = readonly({
     Text = "“Ermittlungsoperation“ Kapitel 6 · hart"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "Abgeschlossen „Operation“ Kapitel 5·schwer und Kapitel 6·hart zur Freischaltung"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operation „Verzerrte Sterne“ · Schwierigkeit: Hart freigeschaltet>"
+    Text = "Abgeschlossen „Operation“ Kapitel 5·hart zur Freischaltung"
   },
   FeatureUnlock_17071_FeatureName = {
     Text = "Dunkles Meerboot"
@@ -891,7 +894,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Ermittlungsstufe 15 freigeschaltet, zweites Schicksalsrad ausrüstbar"
   },
   FeatureUnlock_17074_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Zweites Rad des Schicksals freigeschaltet>\n\n<FeatureUnlockDesc:Statte Erwecker im Rad-Interface mit einem zweiten Rad aus. Maximal ein SSR-Rad pro Erwecker. \nStrategische Kombinationen können die Fähigkeiten der Erwecker erheblich verbessern.>"
+    Text = "<FeatureUnlockTitle:Zweites Schicksalsrad freigeschaltet>\n\n<FeatureUnlockDesc:Rüste Erweckten ein zweites Schicksalsrad aus.\nEin Erweckter kann maximal 1 SSR-Schicksalsrad ausrüsten.\nEine sinnvolle Kombination kann die Fähigkeiten erheblich verbessern.>"
   },
   FeatureUnlock_17075_FeatureName = {Text = "Senden"},
   FeatureUnlock_17075_LockTip = {
@@ -1127,10 +1130,7 @@ local Text_FeatureUnlock = readonly({
     Text = "“Ermittlungsoperation“ Kapitel 7 · hart"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "Abgeschlossen „Operation“ Kapitel 6·hart und Kapitel 7·normal zur Freischaltung"
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operation „Fluss der Begierde“ · Schwierigkeit: Hart freigeschaltet>"
+    Text = "Abgeschlossen „Operation“ Kapitel 6·hart zur Freischaltung"
   },
   FeatureUnlock_48922_FeatureName = {
     Text = "“Ermittlungsoperation“ Kapitel 7 · verrückt"
@@ -1360,19 +1360,13 @@ local Text_FeatureUnlock = readonly({
     Text = "“Ermittlungsaktion“Finalkapitel·hart"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "Abgeschlossen „Operation“ Kapitel 8·schwer und Kapitel 9·hart zur Freischaltung"
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operation „Am Ende der langen Träume“ · Schwierigkeit: Hart freigeschaltet>"
+    Text = "Abgeschlossen „Operation“ Kapitel 8·hart zur Freischaltung"
   },
   FeatureUnlock_58911_FeatureName = {
     Text = "“Ermittlungsoperation“ Kapitel 8 · hart"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "Abgeschlossen „Operation“ Kapitel 7·schwer und Kapitel 8·normal zur Freischaltung"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operation „Finale Symphonie“ · Schwierigkeit: Hart freigeschaltet>"
+    Text = "Abgeschlossen „Operation“ Kapitel 7·hart zur Freischaltung"
   },
   FeatureUnlock_58912_FeatureName = {
     Text = "“Ermittlungsoperation“ Kapitel 8 · verrückt"
@@ -1411,9 +1405,6 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_68887_FeatureName = {
     Text = "Clementine-Aktivität"
-  },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "Genesis Tulu-Aktivität"
   },
   FeatureUnlock_68889_FeatureName = {
     Text = "Tulu-Aktivität"
@@ -1459,10 +1450,7 @@ local Text_FeatureUnlock = readonly({
     Text = "«Ermittlungsaktion» Sternenkapitel Kapitel 1 · Schwierigkeitsgrad"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "Nach Abschluss von „Operation: Sternenkapitel“ Kapitel 1·Normal freigeschaltet"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Schwierigkeitsgrad der Ermittlungsmission „Rückkehr nach Nebelstadt“ wurde freigeschaltet>"
+    Text = "Abgeschlossen „Operation“ Kapitel 9·hart zur Freischaltung"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "Murphy-Reprint-Event"
@@ -1517,10 +1505,7 @@ local Text_FeatureUnlock = readonly({
     Text = "«Ermittlungsaktion» Sternenkapitel Kapitel 2 · Schwierigkeitsgrad"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "Schließe Kapitel 1·schwer und Kapitel 2·normal von „Operation Sternenkapitel“ ab, um es freizuschalten"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Untersuchungsaktion „Metamorphose“ · Schwierigkeitsgrad aktiviert>"
+    Text = "Nach Abschluss von „Operation: Sternenkapitel“ Kapitel 1·Normal freigeschaltet"
   },
   FeatureUnlock_80318_FeatureName = {
     Text = "“Ermittlungsoperation» Sternenkapitel Kapitel 2"
@@ -1572,10 +1557,7 @@ local Text_FeatureUnlock = readonly({
     Text = "«Ermittlungsaktion» Sternenkapitel Kapitel 3 · Schwierigkeitsgrad"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "Nach Abschluss von „Operation: Sternenkapitel“ Kapitel 2 · Schwer und Kapitel 3 · Normal freigeschaltet"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Untersuchungsaktion „Vollschmaus“ · Schwierigkeitsgrad „Hart“ wurde freigeschaltet>"
+    Text = "Abgeschlossen „Operation“ Sternenkapitel Kapitel 2·hart zur Freischaltung"
   },
   FeatureUnlock_91238_LockTip = {
     Text = "<Posse: Abschluss „Ermittlung“ 2-9·Normal nach Freischaltung>"

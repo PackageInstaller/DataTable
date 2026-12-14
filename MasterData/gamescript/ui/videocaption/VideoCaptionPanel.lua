@@ -227,8 +227,7 @@ function VideoCaptionPanel:GetTime(timeStr)
     local hour = tonumber(timeList[#timeList - 2])
     return hour * 3600 + minute * 60 + second
   else
-    do return tonumber end
-    return tonumber, timeStr, tonumber(timeList[#timeList - 1]), tonumber(timeList[#timeList - 2]), hour * 3600 + minute * 60 + second, minute * 60
+    return tonumber(timeStr)
   end
 end
 

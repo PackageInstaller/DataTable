@@ -13,6 +13,15 @@ function VideoPreparedQueue:OpenMedia(videoUrl, gameVideoPlayer)
     gameVideoPlayer:StartPrepared(videoUrl)
     return
   end
+  if self.currPreparingPlayer and self.currPreparingPlayer.player == gameVideoPlayer and self.currPreparingPlayer.videoUrl == videoUrl then
+    return
+  end
+  for i = 1, #self.toPreparedList do
+    local item = self.toPreparedList[i]
+    if item.player == gameVideoPlayer and item.videoUrl == videoUrl then
+      return
+    end
+  end
   local prepareItem = {}
   prepareItem.videoUrl = videoUrl
   prepareItem.player = gameVideoPlayer
@@ -26,13 +35,10 @@ end
 function VideoPreparedQueue:CloseMedia(gameVideoPlayer)
   if self.currPreparingPlayer and gameVideoPlayer == self.currPreparingPlayer.player then
     self.currPreparingPlayer = nil
-    return
   end
-  for i = 1, #self.toPreparedList do
-    local player = self.toPreparedList[i].player
-    if player == gameVideoPlayer then
+  for i = #self.toPreparedList, 1, -1 do
+    if self.toPreparedList[i].player == gameVideoPlayer then
       table.remove(self.toPreparedList, i)
-      break
     end
   end
 end

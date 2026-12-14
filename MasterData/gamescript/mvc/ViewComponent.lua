@@ -111,8 +111,7 @@ end
 
 function ViewComponent:BindTimer(duration, repeatTimes, repeatCallback, finishCallback)
   if self.view then
-    do return self.view.BindTimer, self.view, duration, repeatTimes, repeatCallback end
-    return self.view.BindTimer, self.view, duration, repeatTimes, repeatCallback, finishCallback
+    return self.view:BindTimer(duration, repeatTimes, repeatCallback, finishCallback)
   end
 end
 
@@ -148,22 +147,19 @@ end
 
 function ViewComponent:GetTextComp(owner)
   if self.view then
-    do return self.view.GetTextComp, self.view end
-    return self.view.GetTextComp, self.view, owner
+    return self.view:GetTextComp(owner)
   end
 end
 
 function ViewComponent:GetColorStr(wordEffectKey)
   if self.view then
-    do return self.view.GetColorStr, self.view end
-    return self.view.GetColorStr, self.view, wordEffectKey
+    return self.view:GetColorStr(wordEffectKey)
   end
 end
 
 function ViewComponent:GetColorText(text, wordEffectKey)
   if self.view then
-    do return self.view.GetColorText, self.view, text end
-    return self.view.GetColorText, self.view, text, wordEffectKey
+    return self.view:GetColorText(text, wordEffectKey)
   end
 end
 
@@ -241,15 +237,13 @@ end
 
 function ViewComponent:AddCanvasGroupOnce(owner)
   if self.view then
-    do return self.view.AddCanvasGroupOnce, self.view end
-    return self.view.AddCanvasGroupOnce, self.view, owner
+    return self.view:AddCanvasGroupOnce(owner)
   end
 end
 
 function ViewComponent:DotweenProcessAlpha(owner, alpha, time)
   if self.view then
-    do return self.view.DotweenProcessAlpha, self.view, owner, alpha end
-    return self.view.DotweenProcessAlpha, self.view, owner, alpha, time
+    return self.view:DotweenProcessAlpha(owner, alpha, time)
   end
 end
 
@@ -267,29 +261,25 @@ end
 
 function ViewComponent:DotweenTo(getter, setter, endValue, duration)
   if self.view then
-    do return self.view.DotweenTo, self.view, getter, setter, endValue end
-    return self.view.DotweenTo, self.view, getter, setter, endValue, duration
+    return self.view:DotweenTo(getter, setter, endValue, duration)
   end
 end
 
 function ViewComponent:AddComponentOnce(owner, compType)
   if self.view then
-    do return self.view.AddComponentOnce, self.view, owner end
-    return self.view.AddComponentOnce, self.view, owner, compType
+    return self.view:AddComponentOnce(owner, compType)
   end
 end
 
 function ViewComponent:LoadAsset(path, assetType)
   if self.view then
-    do return self.view.LoadAsset, self.view, path end
-    return self.view.LoadAsset, self.view, path, assetType
+    return self.view:LoadAsset(path, assetType)
   end
 end
 
 function ViewComponent:LoadAssetAsync(path, callback)
   if self.view then
-    do return self.view.LoadAssetAsync, self.view, path end
-    return self.view.LoadAssetAsync, self.view, path, callback
+    return self.view:LoadAssetAsync(path, callback)
   end
 end
 
@@ -322,15 +312,13 @@ end
 
 function ViewComponent:AddInputValueChangeListener(owner, onChange)
   if self.view then
-    do return self.view.AddInputValueChangeListener, self.view, owner end
-    return self.view.AddInputValueChangeListener, self.view, owner, onChange
+    return self.view:AddInputValueChangeListener(owner, onChange)
   end
 end
 
 function ViewComponent:SetInputText(owner, txt)
   if self.view then
-    do return self.view.SetInputText, self.view, owner end
-    return self.view.SetInputText, self.view, owner, txt
+    return self.view:SetInputText(owner, txt)
   end
 end
 
@@ -348,8 +336,7 @@ end
 
 function ViewComponent:PlayEffect(effPath, owner, offsetX, offsetY, loop)
   if self.view then
-    do return self.view.PlayEffect, self.view, effPath, owner, offsetX, offsetY end
-    return self.view.PlayEffect, self.view, effPath, owner, offsetX, offsetY, loop
+    return self.view:PlayEffect(effPath, owner, offsetX, offsetY, loop)
   end
 end
 
@@ -367,8 +354,7 @@ end
 
 function ViewComponent:GetButton(owner)
   if self.view then
-    do return self.view.GetButton, self.view end
-    return self.view.GetButton, self.view, owner
+    return self.view:GetButton(owner)
   end
 end
 
@@ -476,8 +462,7 @@ end
 
 function ViewComponent:GetDropdownValue(owner)
   if self.view then
-    do return self.view.GetDropdownValue, self.view end
-    return self.view.GetDropdownValue, self.view, owner
+    return self.view:GetDropdownValue(owner)
   end
 end
 
@@ -501,59 +486,51 @@ end
 
 function ViewComponent:GetSliderValue(owner)
   if self.view then
-    do return self.view.GetSliderValue, self.view end
-    return self.view.GetSliderValue, self.view, owner
+    return self.view:GetSliderValue(owner)
   end
 end
 
 function ViewComponent:AddViewComponent(gameObject, viewComponentCls, ...)
   if self.view then
-    do return self.viewCompsMgr.AddViewComponent, self.viewCompsMgr, gameObject, viewComponentCls, ... end
-    return self.viewCompsMgr.AddViewComponent, self.viewCompsMgr, gameObject, viewComponentCls, ...
+    return self.viewCompsMgr:AddViewComponent(gameObject, viewComponentCls, ...)
   end
 end
 
 function ViewComponent:AddViewComponentOnce(gameObject, viewComponentCls, ...)
   if self.view then
-    do return self.viewCompsMgr.AddViewComponentOnce, self.viewCompsMgr, gameObject, viewComponentCls, ... end
-    return self.viewCompsMgr.AddViewComponentOnce, self.viewCompsMgr, gameObject, viewComponentCls, ...
+    return self.viewCompsMgr:AddViewComponentOnce(gameObject, viewComponentCls, ...)
   end
 end
 
 function ViewComponent:RemoveViewComponentOnce(gameObject, viewComponentCls)
   if self.view then
-    do return self.viewCompsMgr.RemoveViewComponentOnce, self.viewCompsMgr, gameObject end
-    return self.viewCompsMgr.RemoveViewComponentOnce, self.viewCompsMgr, gameObject, viewComponentCls
+    return self.viewCompsMgr:RemoveViewComponentOnce(gameObject, viewComponentCls)
   end
 end
 
 function ViewComponent:GetViewComponent(gameObject, viewComponentCls)
   if self.view then
-    do return self.viewCompsMgr.GetViewComponent, self.viewCompsMgr, gameObject end
-    return self.viewCompsMgr.GetViewComponent, self.viewCompsMgr, gameObject, viewComponentCls
+    return self.viewCompsMgr:GetViewComponent(gameObject, viewComponentCls)
   end
 end
 
 function ViewComponent:FindChild(go, childName)
   if self.view then
-    do return self.view.FindChild, self.view, go end
-    return self.view.FindChild, self.view, go, childName
+    return self.view:FindChild(go, childName)
   end
   return nil
 end
 
 function ViewComponent:FindChildComponent(go, childName, comp)
   if self.view then
-    do return self.view.FindChildComponent, self.view, go, childName end
-    return self.view.FindChildComponent, self.view, go, childName, comp
+    return self.view:FindChildComponent(go, childName, comp)
   end
   return nil
 end
 
 function ViewComponent:FindChildRecursively(root, childName)
   if self.view then
-    do return self.view.FindChildRecursively, self.view, root end
-    return self.view.FindChildRecursively, self.view, root, childName
+    return self.view:FindChildRecursively(root, childName)
   end
   return nil
 end
@@ -662,22 +639,19 @@ end
 
 function ViewComponent:CreateTableview(owner, numberCellsInTableview, tableCellAtIndex, tableCellSizeForIndex, cleaner)
   if self.view then
-    do return self.view.CreateTableview, self.view, owner, numberCellsInTableview, tableCellAtIndex, tableCellSizeForIndex end
-    return self.view.CreateTableview, self.view, owner, numberCellsInTableview, tableCellAtIndex, tableCellSizeForIndex, cleaner
+    return self.view:CreateTableview(owner, numberCellsInTableview, tableCellAtIndex, tableCellSizeForIndex, cleaner)
   end
 end
 
 function ViewComponent:PlayTableViewFadeInAnim(listGo)
   if self.view then
-    do return self.view.PlayTableViewFadeInAnim, self.view end
-    return self.view.PlayTableViewFadeInAnim, self.view, listGo
+    return self.view:PlayTableViewFadeInAnim(listGo)
   end
 end
 
 function ViewComponent:PushCommand(handler, handlerObj, repeatable, ...)
   if self.view then
-    do return self.view.PushCommand, self.view, handler, handlerObj, repeatable, ... end
-    return self.view.PushCommand, self.view, handler, handlerObj, repeatable, ...
+    return self.view:PushCommand(handler, handlerObj, repeatable, ...)
   end
 end
 
@@ -689,8 +663,7 @@ end
 
 function ViewComponent:ReserveChildren(transform, num)
   if self.view then
-    do return self.view.ReserveChildren, self.view, transform end
-    return self.view.ReserveChildren, self.view, transform, num
+    return self.view:ReserveChildren(transform, num)
   end
   return 0
 end

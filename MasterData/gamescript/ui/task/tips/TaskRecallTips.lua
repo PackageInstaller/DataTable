@@ -32,16 +32,13 @@ function TaskRecallTips:OnBind(binder)
   }
   binder:BindComponent(CommonPopupConfirmTips(self.ui.UI_Common_Popup_Tips_Confirm_S, commonPopupConfirmTipsData))
   binder:BindToText(self.ui.Text_Tips, function()
-    do return LT.Text end
-    return LT.Text, "Task_Dispatch_Callback_Desc1"
+    return LT.Text("Task_Dispatch_Callback_Desc1")
   end)
   binder:BindToText(self.ui.Text_Tips2, function()
-    do return LT.Text end
-    return LT.Text, "Task_Dispatch_Callback_Desc2"
+    return LT.Text("Task_Dispatch_Callback_Desc2")
   end)
   binder:BindToText(self.ui.Text_Tips3, function()
-    do return LT.Text end
-    return LT.Text, "Task_Dispatch_Callback_Desc3"
+    return LT.Text("Task_Dispatch_Callback_Desc3")
   end)
   
   local function inValidAwakerTid(awakerTid)

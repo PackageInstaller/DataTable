@@ -182,12 +182,10 @@ function BackTrackSelectPanel:BindAwakerList()
         return awakerData.tid == self.model:GetCurAwakerId()
       end,
       wrongBgFunc = function()
-        do return TaskDataUtils.AwakerInTask end
-        return TaskDataUtils.AwakerInTask, awakerData.tid
+        return TaskDataUtils.AwakerInTask(awakerData.tid)
       end,
       showPotencyInfoFunc = function()
-        do return AwakerDataUtils.HasOwnedAwaker end
-        return AwakerDataUtils.HasOwnedAwaker, awakerData.tid
+        return AwakerDataUtils.HasOwnedAwaker(awakerData.tid)
       end
     }
     childBinder:BindComponent(CommonAwakerListItem(obj, itemData))

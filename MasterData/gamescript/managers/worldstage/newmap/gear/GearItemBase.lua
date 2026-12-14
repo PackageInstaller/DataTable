@@ -216,7 +216,7 @@ function GearItemBase:OnDispose()
   EventMgr.Instance.CloseUIPanel:RemoveEvent(System.fn(self, self.OnCloseUIPanel))
   local model = self:GetModel()
   if model and model:IsGearEventPanelOpen(self:GetUid()) then
-    UIManager.Instance:CloseByUrl(Urls.WorldStageEventPanel)
+    UIManager.Instance:CloseByUrl(Urls.WorldStageEventView)
     self:AfterTrigger()
   end
 end
@@ -301,7 +301,7 @@ function GearItemBase:OnTrigger(svrData)
 end
 
 function GearItemBase:ShowMonitorOption(okFunc)
-  local panel = UIManager.Instance:Show(Urls.WorldStageEventPanel, self:GetData())
+  local panel = UIManager.Instance:Show(Urls.WorldStageEventView, self:GetData())
   local eventId = self:GetMoniterdEffect()
   local eventData = {
     data = {eventId = eventId}
@@ -316,8 +316,7 @@ function GearItemBase:ShowMonitorOption(okFunc)
 end
 
 function GearItemBase:GetMoniterdEffect()
-  do return self.GetChoasEffectByType, self end
-  return self.GetChoasEffectByType, self, 2
+  return self:GetChoasEffectByType(2)
 end
 
 function GearItemBase:GetChoasEffect()
@@ -354,13 +353,11 @@ end
 
 function GearItemBase:GetGearTypeName()
   if self:GetIsChoas() then
-    do return LT.Text end
-    return LT.Text, "MapNodeChaosName", nil
+    return LT.Text("MapNodeChaosName")
   end
   local nodeTypeCfg = self:GetNodeTypeConfig()
   if nodeTypeCfg and nodeTypeCfg.HexIcon and nodeTypeCfg.Name then
-    do return LT.Text end
-    return LT.Text, nodeTypeCfg.Name
+    return LT.Text(nodeTypeCfg.Name)
   end
   return ""
 end
@@ -402,11 +399,9 @@ end
 function GearItemBase:GetIconPath()
   local nodeTypeCfg = self:GetNodeTypeConfig()
   if nodeTypeCfg and nodeTypeCfg.HexIcon and self:GetIsChoas() then
-    do return table.unpack, DT.GetOriginalConstant("MapNodeChaosPic", {}) end
-    return table.unpack, DT.GetOriginalConstant("MapNodeChaosPic", {})
+    return table.unpack(DT.GetOriginalConstant("MapNodeChaosPic", {}))
   end
-  do return table.unpack end
-  return table.unpack, nodeTypeCfg and nodeTypeCfg.HexIcon or {}, DT.GetOriginalConstant("MapNodeChaosPic", {})
+  return table.unpack(nodeTypeCfg and nodeTypeCfg.HexIcon or {})
 end
 
 function GearItemBase:GetNameStr()
@@ -424,8 +419,7 @@ function GearItemBase:IsInMist()
   if not mistMgr then
     return false
   end
-  do return mistMgr.IsInMist, mistMgr, self:GetGridPos() end
-  return mistMgr.IsInMist, mistMgr, self:GetGridPos()
+  return mistMgr:IsInMist(self:GetGridPos())
 end
 
 function GearItemBase:OpenEventPanel(userData, callBack)
@@ -668,27 +662,20 @@ local GearTypeToFile = {
 
 function GearItemBase.Create(gearType, data, mgr)
   if gearType >= CommonDefine.GearItemType.LittleMonster and gearType <= CommonDefine.GearItemType.EliteMonster then
-    do return GearItemMonster, data end
-    return GearItemMonster, data, mgr
+    return GearItemMonster(data, mgr)
   elseif gearType == CommonDefine.GearItemType.Boss then
-    do return GearItemBoss, data end
-    return GearItemBoss, data, mgr
+    return GearItemBoss(data, mgr)
   elseif gearType == CommonDefine.GearItemType.Shop or gearType == CommonDefine.GearItemType.RelicShop or gearType == CommonDefine.GearItemType.EnchantShop or gearType == CommonDefine.GearItemType.CustomizeRelicShop or gearType == CommonDefine.GearItemType.CustomizeEnchantShop then
-    do return GearItemShop, data end
-    return GearItemShop, data, mgr
+    return GearItemShop(data, mgr)
   elseif gearType == CommonDefine.GearItemType.SpecialShop then
-    do return GearItemSpecialShop, data end
-    return GearItemSpecialShop, data, mgr
+    return GearItemSpecialShop(data, mgr)
   elseif gearType == CommonDefine.GearItemType.Treasure or gearType == CommonDefine.GearItemType.BoxDrop or gearType == CommonDefine.GearItemType.StoneDrop or gearType == CommonDefine.GearItemType.Relic then
-    do return GearItemTreasure, data end
-    return GearItemTreasure, data, mgr
+    return GearItemTreasure(data, mgr)
   elseif GearTypeToFile[gearType] then
-    do return require("GameScript.Managers.WorldStage.NewMap.Gear." .. GearTypeToFile[gearType]), data end
-    return require("GameScript.Managers.WorldStage.NewMap.Gear." .. GearTypeToFile[gearType]), data, mgr
+    return require("GameScript.Managers.WorldStage.NewMap.Gear." .. GearTypeToFile[gearType])(data, mgr)
   end
   Logger.Warn("GearItemBase.Create, do not find type")
-  do return GearItemBase, data end
-  return GearItemBase, data, mgr
+  return GearItemBase(data, mgr)
 end
 
 return GearItemBase

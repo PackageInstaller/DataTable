@@ -28,8 +28,7 @@ function ChristmasOptionGiftItem:_CreateItemTableView()
   self._itemTableView = self:CreateTableview(self.ui.ItemView, function()
     return #self.data.dropDataList
   end, function(view, index)
-    do return self._FillItem, self, view end
-    return self._FillItem, self, view, index
+    return self:_FillItem(view, index)
   end, function()
     return w, h
   end)

@@ -122,6 +122,9 @@ local Text_CommonID = readonly({
   CommonID_Card_Imagery_Desc = {
     Text = "สัญลักษณ์"
   },
+  CommonID_Card_Inscription_Desc = {
+    Text = "การ์ดจารึก"
+  },
   CommonID_Card_KeeperSkill_Desc = {
     Text = "บัตรกุญแจลับ"
   },
@@ -130,6 +133,9 @@ local Text_CommonID = readonly({
   },
   CommonID_Card_Skill_Desc = {
     Text = "การ์ดทักษะ"
+  },
+  CommonID_Card_StarSign_Desc = {
+    Text = "การ์ดดวงดาว"
   },
   CommonID_Card_State_Desc = {
     Text = "การ์ดสถานะ"
@@ -490,6 +496,9 @@ local Text_CommonID = readonly({
   CommonID_MessagePush_Desc = {
     Text = "การส่งข้อความอัตโนมัติ"
   },
+  CommonID_Message_Desc = {
+    Text = "ข้อความ"
+  },
   CommonID_Middle_Desc = {
     Text = "กลาง"
   },
@@ -612,6 +621,9 @@ local Text_CommonID = readonly({
   },
   CommonID_StageDropAdd_Desc = {
     Text = "ดันเจี้ยนเพิ่มผลผลิต"
+  },
+  CommonID_StageGroupAllClear_Desc = {
+    Text = "เงื่อนไขการทำภารกิจให้สำเร็จ: ผ่านด่านในช่วงที่กำหนดของบทที่ระบุ หากไม่ได้ระบุด่านไว้ หมายถึงผ่านด่านทั้งกลุ่มด่าน\nพารามิเตอร์ 1: ID กลุ่มด่าน\nพารามิเตอร์ 2: ด่าน.Sequence"
   },
   CommonID_Switch_Desc = {
     Text = "สวิตช์"

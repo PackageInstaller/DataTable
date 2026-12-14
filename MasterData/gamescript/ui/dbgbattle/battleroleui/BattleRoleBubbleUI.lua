@@ -24,8 +24,7 @@ function BattleRoleBubbleUI:OnBindBubble(binder, battleRole)
   binder:BindToRaw(function(_, v, o)
     self:ShowBubble(v)
   end, function()
-    do return battleRole.GetBubbleInfo end
-    return battleRole.GetBubbleInfo, battleRole
+    return battleRole:GetBubbleInfo()
   end)
   binder:BindEvent(EventMgr.Instance.ShowAwakerBubble, System.fn(self, self.ShowAwakerVoiceBubble))
 end

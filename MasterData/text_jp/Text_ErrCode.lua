@@ -71,6 +71,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_BATTLE_CREATE_FAILED_Desc = {
     Text = "バトルの作成に失敗しました"
   },
+  ErrCode_ERR_BATTLE_FINISH_Desc = {
+    Text = "戦闘終了済み"
+  },
   ErrCode_ERR_BP_BUYLEVEL_NOT_ENOUGH_Desc = {
     Text = "通行証レベル購入に必要な通貨が不足しています"
   },
@@ -141,7 +144,7 @@ local Text_ErrCode = readonly({
     Text = "未発見のステージチャレンジのストーリーライン任務"
   },
   ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc = {
-    Text = "幻夢の深奥ステージデータ更新中です。しばらくしてから再試行してください。"
+    Text = "幻夢深潜ステージデータ更新中です。しばらくしてから再度お試しください。"
   },
   ErrCode_ERR_CHALLENGE_TASK_FINISH_Desc = {
     Text = "挑戦任務が完了しているため、再度報酬を受け取れません"
@@ -395,6 +398,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_IN_COPIES_Desc = {
     Text = "ステージ状態エラー、再ログインしてください"
   },
+  ErrCode_ERR_IN_PVP_WATCH_Desc = {
+    Text = "すでに観戦中です"
+  },
   ErrCode_ERR_ITEM_BAG_FULL_Desc = {
     Text = "バックパックが満杯です"
   },
@@ -504,6 +510,12 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_NOT_HAVE_ITEM_Desc = {
     Text = "このアイテムはありません"
   },
+  ErrCode_ERR_NOT_IN_PVP_Desc = {
+    Text = "相手はすでにPVPから退出しています"
+  },
+  ErrCode_ERR_NOT_IN_PVP_WATCH_Desc = {
+    Text = "すでに観戦していません"
+  },
   ErrCode_ERR_NOT_MOVE_Desc = {
     Text = "移動不可"
   },
@@ -514,7 +526,7 @@ local Text_ErrCode = readonly({
     Text = "報酬の条件を満たしていないため、受け取れない"
   },
   ErrCode_ERR_NO_AWAKER_DETAIL_Desc = {
-    Text = "プロフィールを更新中です。しばらくしてから再度ご確認ください。"
+    Text = "プロフィール更新中です。しばらくしてから再度ご確認ください。"
   },
   ErrCode_ERR_NO_FRIEND_GAME_Desc = {
     Text = "現在進行中のフレンドマッチはありません"
@@ -848,6 +860,15 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_VERSION_TOO_OLD_Desc = {
     Text = "バージョンが一致しません。最新のクライアントを更新してください。\n更新済みの場合は、メンテナンスが完了するまでお待ちください。"
+  },
+  ErrCode_ERR_WATCH_FULL_Desc = {
+    Text = "相手の観戦人数が上限に達しています"
+  },
+  ErrCode_ERR_WATCH_HIDE_Desc = {
+    Text = "相手は観戦をオフにしています"
+  },
+  ErrCode_ERR_WATCH_KICKED_Desc = {
+    Text = "この試合の観戦から退出させられました。再度参加することはできません"
   },
   ErrCode_FAILED_Desc = {Text = "失敗"},
   ErrCode_IS_CREATE_ROLE_Desc = {

@@ -187,8 +187,7 @@ function TutorialDataUtils.GetConfigByTid(tid)
       if not rawget(tbl, key) then
         return rawget(tbl, "data_list")[1][key]
       end
-      do return rawget, tbl end
-      return rawget, tbl, key
+      return rawget(tbl, key)
     end
   }
   setmetatable(cfg, mt)

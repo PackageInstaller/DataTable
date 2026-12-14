@@ -7,23 +7,40 @@ function MainCopyDataUtils.ResetAll()
   DataCenter.MainCopyData.stageChapter2Groups = {}
 end
 
+local function _IsWeeklyStageGroup(groupId)
+  local groupCfg = DT.StageGroup[groupId]
+  local groupType = groupCfg and groupCfg.Type
+  return groupType == StageGroupType.WeekBoss or groupType == StageGroupType.WeeklyCopy or groupType == StageGroupType.WeeklyCopy2
+end
+
 function MainCopyDataUtils.InitServerPlots(plots, hardPlots, crazyPlots)
   local allPlots = MainCopyDataUtils.InitOtherDataByCfg()
+  local coveredGroupIds = {}
   for _, v in ipairs(plots) do
     local plot = table.deepclone(v)
     allPlots[v.stageGroupID] = plot
+    coveredGroupIds[v.stageGroupID] = true
   end
   for _, v in ipairs(hardPlots) do
     local plot = table.deepclone(v)
     allPlots[v.stageGroupID] = plot
+    coveredGroupIds[v.stageGroupID] = true
   end
   if crazyPlots then
     for _, v in ipairs(crazyPlots) do
       local plot = table.deepclone(v)
       allPlots[v.stageGroupID] = plot
+      coveredGroupIds[v.stageGroupID] = true
     end
   end
   DataCenter.MainCopyData.allPlots = allPlots
+  local copyData = DataCenter.copyData
+  for groupId in pairs(copyData.stageInfo) do
+    if not coveredGroupIds[groupId] and not _IsWeeklyStageGroup(groupId) then
+      copyData.stageInfo[groupId] = nil
+      copyData.data[groupId] = nil
+    end
+  end
   MainCopyDataUtils:InitCfgTotalStar()
 end
 
@@ -79,11 +96,11 @@ function MainCopyDataUtils.OpenMainCopyAchievementTips(stageGroupId)
   UIManager.Instance:Reopen(Urls.CopyStageAchievementView, stageGroupId)
 end
 
-function MainCopyDataUtils.OpenMainCopyChapterPanel(stageGroupId, stageData, noShowDetail, model)
+function MainCopyDataUtils.OpenMainCopyChapterPanel(stageGroupId, stageData, noShowDetail, difficulty)
   if UIManager.Instance:GetWindow(Urls.CopyStageDetailView) then
     UIManager.Instance:CloseByUrl(Urls.CopyStageDetailView)
   end
-  UIManager.Instance:Reopen(Urls.MainCopyChapterPanel, stageGroupId, stageData, noShowDetail, model)
+  CopyChapterController.Instance:OnOpenCopyChapterView(stageGroupId, stageData, noShowDetail, difficulty)
 end
 
 function MainCopyDataUtils.UpdateStageData(data)
@@ -138,6 +155,81 @@ function MainCopyDataUtils.GetStageList(stageGroupId)
     return stageList
   end
   return {}
+end
+
+function MainCopyDataUtils.GetNextStageDataInGroup(stageGroupId, afterSeq)
+  local nextStageId, nextSeq
+  for _, cfg in pairs(DT.Stage) do
+    if cfg.BelongGroup == stageGroupId and cfg.Sequence and afterSeq < cfg.Sequence and (not nextSeq or nextSeq > cfg.Sequence) then
+      nextSeq = cfg.Sequence
+      nextStageId = cfg.ID
+    end
+  end
+  if not nextStageId then
+    return
+  end
+  local stageData = MainCopyDataUtils.GetStageData(nextStageId)
+  if stageData then
+    return stageData
+  end
+  return {
+    star = 0,
+    unlocked = false,
+    hiddenAward = 0,
+    firstRewardDraw = false,
+    stageID = nextStageId
+  }
+end
+
+function MainCopyDataUtils.GetFirstLockedStageData(stageGroupId, lastUnlockedStageData)
+  local afterSeq = 0
+  if lastUnlockedStageData then
+    local lastCfg = DT.Stage[lastUnlockedStageData.stageID]
+    afterSeq = lastCfg and lastCfg.Sequence or 0
+  end
+  local nextStageData = MainCopyDataUtils.GetNextStageDataInGroup(stageGroupId, afterSeq)
+  if nextStageData and not nextStageData.unlocked then
+    return nextStageData
+  end
+end
+
+function MainCopyDataUtils.IsMainCopyStoryStage(stageId)
+  local stageCfg = DT.Stage[stageId]
+  return nil ~= stageCfg and nil == stageCfg.Map
+end
+
+function MainCopyDataUtils.ShouldAppendHardErosionLockedStage(hardStageGroupId)
+  local hardUnlocked = MainCopyDataUtils.GetStageList(hardStageGroupId)
+  if 0 == #hardUnlocked then
+    return true
+  end
+  local normalGroupId = CopyDataUtils.GetMainCopyNormalGroupId(hardStageGroupId)
+  if not normalGroupId then
+    return false
+  end
+  local normalUnlocked = MainCopyDataUtils.GetStageList(normalGroupId)
+  local lastNormal = normalUnlocked[#normalUnlocked]
+  if not lastNormal then
+    return false
+  end
+  return MainCopyDataUtils.IsMainCopyStoryStage(lastNormal.stageID)
+end
+
+function MainCopyDataUtils.GetChapterEntryStageList(stageGroupId)
+  local stageList = MainCopyDataUtils.GetStageList(stageGroupId)
+  local difficulty = CopyDataUtils.GetMainCopyDifficultyByGroupId(stageGroupId)
+  if difficulty ~= CommonDefine.Difficulty.Hard and difficulty ~= CommonDefine.Difficulty.Super then
+    return stageList
+  end
+  if not MainCopyDataUtils.ShouldAppendHardErosionLockedStage(stageGroupId) then
+    return stageList
+  end
+  local lastStage = stageList[#stageList]
+  local firstLocked = MainCopyDataUtils.GetFirstLockedStageData(stageGroupId, lastStage)
+  if firstLocked then
+    table.insert(stageList, firstLocked)
+  end
+  return stageList
 end
 
 function MainCopyDataUtils.GetAchieveState(stageData, achieveId)
@@ -320,6 +412,56 @@ function MainCopyDataUtils.IsStageDataFirstFinish(stageId)
   return stageData and stageData.firstRewardDraw or false
 end
 
+function MainCopyDataUtils.IsStageCleared(stageId)
+  local stageData = MainCopyDataUtils.GetStageData(stageId)
+  if not stageData then
+    return false
+  end
+  if stageData.firstRewardDraw then
+    return true
+  end
+  return (stageData.star or 0) > 0
+end
+
+function MainCopyDataUtils.GetNormalMapStoryNodes(normalStageId)
+  local stageCfg = DT.Stage[normalStageId] or DT.StageDifficulty[normalStageId]
+  local mapId = stageCfg and stageCfg.Map and stageCfg.Map[1]
+  local mapCfg = mapId and DT.Map[mapId]
+  local dataList = mapCfg and mapCfg.data_list
+  if not dataList then
+    return nil
+  end
+  local storyNodes = {}
+  for y, rowData in ipairs(dataList) do
+    for key, rowNodeList in pairs(rowData) do
+      if string.contains(key, "Xaxis") then
+        local x = tonumber(string.match(key, "Xaxis(%d+)"))
+        if x then
+          for _, entry in ipairs(rowNodeList) do
+            local nodeId = entry
+            if type(entry) == "table" then
+              nodeId = entry[1]
+            end
+            local nodeCfg = nodeId and DT.MapNode[nodeId]
+            local nodeTypeCfg = nodeCfg and DT.MapNodeType[nodeCfg.NodeType]
+            if nodeTypeCfg and nodeTypeCfg.TypeEffect == CommonDefine.GearItemType.Story then
+              table.insert(storyNodes, {
+                nodeId = nodeId,
+                x = x,
+                y = y
+              })
+            end
+          end
+        end
+      end
+    end
+  end
+  if 0 == #storyNodes then
+    return nil
+  end
+  return storyNodes
+end
+
 function MainCopyDataUtils.IsPlayChapterFinishPlay(stageId)
   local stageGroupId = MainCopyDataUtils.GetStageGroupID(stageId)
   local specialFinalShow = DT.GetOriginalConstant("StageFinalShow")
@@ -496,8 +638,7 @@ function MainCopyDataUtils.IsShowMainCopyNew()
       table.insert(redReturnGroup, RedPointDataUtils.IsShowStageGroupRedPoint(stageGroupId))
     end
   end
-  do return RedPointDataUtils.PickHighWeightRedData end
-  return RedPointDataUtils.PickHighWeightRedData, redReturnGroup, pairs(allPlots)
+  return RedPointDataUtils.PickHighWeightRedData(redReturnGroup)
 end
 
 function MainCopyDataUtils.GetStageGroupTidsByStageChatperName(stageChapterName)
@@ -547,8 +688,7 @@ function MainCopyDataUtils.IsShowMainCopyChapterNew(stageChapterName)
       table.insert(redReturnGroup, RedPointDataUtils.IsShowStageGroupRedPoint(stageGroupId))
     end
   end
-  do return RedPointDataUtils.PickHighWeightRedData end
-  return RedPointDataUtils.PickHighWeightRedData, redReturnGroup, pairs(allPlots)
+  return RedPointDataUtils.PickHighWeightRedData(redReturnGroup)
 end
 
 function MainCopyDataUtils.IsShowStageGroupNew(stageGroupID)
@@ -639,8 +779,7 @@ function MainCopyDataUtils.GetEnchantGroups(stageTid)
 end
 
 function MainCopyDataUtils._IsNodeKey(key)
-  do return string.contains, key end
-  return string.contains, key, "Xaxis"
+  return string.contains(key, "Xaxis")
 end
 
 return MainCopyDataUtils

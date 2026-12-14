@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_AwakerSkin = readonly({
   AwakerSkin_116876_Name = {
-    Text = "夢のような休日"
+    Text = "幻夢の休日"
   },
   AwakerSkin_119691_Name = {
     Text = "背徳の狂宴"
@@ -27,7 +27,7 @@ local Text_AwakerSkin = readonly({
     Text = "旋舞人形"
   },
   AwakerSkin_89961_Name = {
-    Text = "淑女の奇妙な嗜み"
+    Text = "淑女の奇妙な愉しみ"
   },
   AwakerSkin_89962_Name = {
     Text = "救世の神言"

@@ -10,12 +10,10 @@ end
 function AwakerStoryLockItem:OnBind(binder)
   binder:BindButtonClick(self.ui.Btn_Story, System.fn(self, self.OnTodoFunc))
   binder:BindToText(self.ui.Text_Story, function()
-    do return LT.Text end
-    return LT.Text, self.desc
+    return LT.Text(self.desc)
   end)
   binder:BindToText(self.ui.Text_Story_Lock, function()
-    do return LT.Text end
-    return LT.Text, self.desc
+    return LT.Text(self.desc)
   end)
   binder:BindToVisible(self.ui.Group_Lock, function()
     return not self.unlock

@@ -15,8 +15,7 @@ function CommonEnchantItem:OnBind(binder)
 end
 
 function CommonEnchantItem:_GetEnchantIcon()
-  do return EnchantDataUtils.GetEnchantIcon end
-  return EnchantDataUtils.GetEnchantIcon, self.tid.value
+  return EnchantDataUtils.GetEnchantIcon(self.tid.value)
 end
 
 function CommonEnchantItem:_OnClick()
@@ -27,8 +26,7 @@ end
 
 function CommonEnchantItem:_OnSelect()
   if self.selectFunc then
-    do return end
-    return self.selectFunc
+    return self.selectFunc()
   end
 end
 

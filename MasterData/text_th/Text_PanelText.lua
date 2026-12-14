@@ -332,6 +332,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Button_Addition_Text_C_Tips_Content = {
     Text = "ตัวคูณ"
   },
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {
+    Text = "เลือก"
+  },
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Using_Content = {
+    Text = "ใช้งานอยู่"
+  },
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {
     Text = "คุณสมบัติ"
   },
@@ -553,6 +559,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {
     Text = "คุณสมบัติ"
   },
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "รูปลักษณ์การ์ด"
+  },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
     Text = "ถึงขีดจำกัดแล้ว"
   },
@@ -676,6 +685,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {
     Text = "อัปเกรด"
   },
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "ค่าสถานะที่แนะนำ"
+  },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "ข้อมูลพิธีศักดิ์สิทธิ์"
   },
@@ -693,6 +705,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Select_Content = {
     Text = "ภารกิจประจำวัน"
+  },
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "ดาวน์โหลดไฟล์เสียง"
   },
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Normal_Content = {
     Text = "การเล่นหมากรุกเฟส"
@@ -893,13 +908,16 @@ local Text_PanelText = readonly({
     Text = "ไปหาที่อื่นดูก่อนดีกว่า"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "พันธสัญญาที่ถูกสวมใส่โดยผู้ปลุกตื่นคนอื่นหรือมีอยู่ในกองทัพ/แผน/ผู้ช่วยรบ จะถูกถอดออกโดยอัตโนมัติ"
+    Text = "พันธสัญญาที่สวมใส่อยู่ในกองทัพ, แผนพันธสัญญา หรือผู้ช่วยรบ จะถูกถอดออกโดยอัตโนมัติหลังรวมกัน"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "ยืนยันการรวมกันพันธสัญญาต่อไปนี้？"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "ยืนยันการรวม"
+  },
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "รูปลักษณ์การ์ด"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {
     Text = "ต้องการ"
@@ -1627,6 +1645,26 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Screening_Content = {
     Text = "ไม่แจ้งเตือนอีกในวันนี้"
   },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {Text = "ยาก"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content = {
+    Text = "ธรรมดา"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {
+    Text = "รับทันที"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "ความสำเร็จของด่าน"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {Text = "ยาก"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content = {
+    Text = "ธรรมดา"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {
+    Text = "รับทันที"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "รางวัลสะสม"
+  },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Bright_Content = {
     Text = "ตราประทับ"
   },
@@ -1702,8 +1740,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
     Text = "ตัวอย่างรางวัล"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {Text = "ยาก"},
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {
     Text = "บันทึก"
+  },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content = {
+    Text = "ธรรมดา"
   },
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {
     Text = "รับทันที"
@@ -1726,7 +1768,7 @@ local Text_PanelText = readonly({
     Text = "การรำลึกถึง"
   },
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {
-    Text = "ง่าย"
+    Text = "ธรรมดา"
   },
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {
     Text = "ยังไม่ผ่าน"
@@ -1750,7 +1792,10 @@ local Text_PanelText = readonly({
     Text = "โปรดรอคอย"
   },
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
-    Text = "เสร็จสมบูรณ์"
+    Text = "ความคืบหน้าระดับปกติ"
+  },
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {
+    Text = "ความคืบหน้าระดับยาก"
   },
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Chaoter_Content = {
     Text = "มุมมองแห่งความฝัน"
@@ -2197,6 +2242,16 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "ยืนยันการใช้ไอเทม"
   },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Cancel_Content = {Text = "ออก"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {
+    Text = "ยืนยัน"
+  },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "ดาวน์โหลดทรัพยากร"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "ดาวน์โหลดทรัพยากร"
+  },
   PanelText_UI_Common_Popup_Tip_01_Text_C_Screening_Content = {
     Text = "ไม่แจ้งเตือนอีกในวันนี้"
   },
@@ -2254,8 +2309,17 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
     Text = "เลื่อนขึ้นลงเพื่อดูของรางวัลอื่นๆ"
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "คำอธิบายความสามารถ"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {
+    Text = "ไปปลุก"
+  },
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {
     Text = "ให้คะแนน"
+  },
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "ผูกบัญชี"
   },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "ขอขอบคุณอย่างเป็นพิเศษ"
@@ -2687,6 +2751,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "ค่าตอบแทนภารกิจ"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {
+    Text = "อันดับที่ติดตาม"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {
+    Text = "อันดับที่ติดตาม"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Info_Content = {
     Text = "ข้อมูลผู้พิทักษ์"
   },
@@ -2701,6 +2771,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {
     Text = "การบันทึกย้อนหลัง"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "อันดับฤดูกาล"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "อันดับฤดูกาล"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {
     Text = "ค่าฝึกฝน"
@@ -2749,6 +2825,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {
     Text = "ช่วงอันดับ"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {
+    Text = "อันดับที่ติดตาม"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {
+    Text = "อันดับที่ติดตาม"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "รางวัลปัจจุบัน"
@@ -2830,6 +2912,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {
     Text = "ช่วงอันดับ"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {
+    Text = "อันดับที่ติดตาม"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {
+    Text = "อันดับที่ติดตาม"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
     Text = "ตำแหน่งสอบสวน"
@@ -2947,6 +3035,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "จำนวนดาวที่ได้รับในด่านนี้"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "คะแนนดาวของด่านนี้ครบ"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {
+    Text = "ยังไม่ผ่าน"
   },
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {
     Text = "ยังไม่ผ่าน"
@@ -4075,7 +4169,7 @@ local Text_PanelText = readonly({
     Text = "ตัวอย่างรางวัล"
   },
   PanelText_UI_Events_Panel_Caraboo_StageGroup_Text_C_Introduction_Content = {
-    Text = "♪~~♫~~♪~~♫~~♪~~♫~~\nใต้เชิงเขาหิมะ ไกด์ทุกคนจดจำ และเด็กทุกคนร้องเพลงถ่ายทอดกัน. นั่นคือ化身แห่งเจตจำนงของเทือกเขาหิมะอันสูงตระหง่าน นั่นคือเทพธิดาผู้เมตตา อุมาปติ.\nพลังศักดิ์สิทธิ์ของพระนางกระจัดกระจายสู่โลกมนุษย์ สมบัติของพระนางหาไม่พบ ใกล้แค่เอื้อมแต่กลับสูญหายไร้ร่องรอย. จงละทิ้งบางสิ่ง จงยึดมั่นในบางสิ่ง.\nผู้ใดที่ไม่บริสุทธิ์ใจต่อตัวตนที่แท้จริงของเทพธิดา จะถูกฝังอยู่ในเทือกเขาหิมะชั่วนิรันดร์ พร้อมกับเทือกเขาหิมะที่ดับสูญ."
+    Text = "♪~~♫~~♪~~♫~~♪~~♫~~\nใต้เชิงเขาหิมะ ไกด์ทุกคนจดจำ และเด็กทุกคนร้องเพลงถ่ายทอดกัน. นั่นคือร่างอวตารแห่งเจตจำนงของเทือกเขาหิมะอันสูงตระหง่าน นั่นคือเทพธิดาผู้เมตตา อุมาปติ.\nพลังศักดิ์สิทธิ์ของพระนางกระจัดกระจายสู่โลกมนุษย์ สมบัติของพระนางหาไม่พบ ใกล้แค่เอื้อมแต่กลับสูญหายไร้ร่องรอย. จงละทิ้งบางสิ่ง จงยึดมั่นในบางสิ่ง.\nผู้ใดที่ไม่บริสุทธิ์ใจต่อตัวตนที่แท้จริงของเทพธิดา จะถูกฝังอยู่ในเทือกเขาหิมะชั่วนิรันดร์ พร้อมกับเทือกเขาหิมะที่ดับสูญ."
   },
   PanelText_UI_Events_Panel_Caraboo_StageGroup_Text_C_Resonance_Content = {
     Text = "การสะท้อน"
@@ -4323,6 +4417,36 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "รายละเอียดกิจกรรม"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = "ผู้คนต่างกล่าวขานว่า มีเพียงผู้ที่บริสุทธิ์ที่สุดเท่านั้นจึงจะค้นพบจอกทองคำในตำนาน\nดังนั้นจอมเวทจึงซ่อนกายในรัตติกาล เอ่ยกระซิบมาจากในเงามืด\nจงพุ่งเข้าไปเข่นฆ่าในฝูงแกะ แทงทะลุดวงตาของยักษ์กังหันลม ไปสิ ไปเลย\nนี่คือการเดินทางที่ไม่อาจล่วงรู้จุดจบ กำเนิดขึ้นจากความสิ้นหวังและความไร้ความหมายทั้งปวง เปลวเพลิงโลหิตและเสียงคร่ำครวญแผ่ขยายจากเบื้องหลัง จวบจนสุดแดนไกล"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {
+    Text = "การสะท้อน"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "การเดินทางตามหาจอกศักดิ์สิทธิ์"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "โหมดการเล่นเปิดชั่วคราว"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "การเดินทางตามหาจอกศักดิ์สิทธิ์"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "การเข้าถึงฟรีจำกัด"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "การล่องเรือในจิตสำนึก"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "รางวัลความสำเร็จ"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "กระเป๋าของพ่อค้าพเนจร"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "หากเกียรติยศเลือนหาย"
   },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = "เสียงดังกึกก้อง ดังขึ้นที่ปลายไม้ของเขาที่กำลังล่องลอยอยู่.\nจมอยู่ในห้วงฝันอันยาวนาน จนกระทั่งถึงจุดจบแห่งล่มสลาย。"
@@ -4940,13 +5064,13 @@ local Text_PanelText = readonly({
     Text = "การสะท้อน"
   },
   PanelText_UI_Events_Panel_Pickman_StageGroup_Text_C_Title_Content = {
-    Text = "ข้อความชั่วคราว"
+    Text = "ม้วนภาพจากต่างโลก"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_ChallengeTip_Content = {
     Text = "โหมดการเล่นเปิดชั่วคราว"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_Challenge_Content = {
-    Text = "ข้อความชั่วคราว"
+    Text = "ม้วนภาพจากต่างโลก"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_RecordTip_Content = {
     Text = "การเข้าถึงฟรีจำกัด"
@@ -4964,7 +5088,7 @@ local Text_PanelText = readonly({
     Text = "ห้องทำงานของพิกแมน"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_Topic_Content = {
-    Text = "ข้อความชั่วคราว"
+    Text = "ด้านมืดของผืนผ้าใบ"
   },
   PanelText_UI_Events_Panel_Pollux_StageGroup_Text_C_Introduction_Content = {
     Text = "ความเกลียดชังและความรัก ความอบอุ่นและความเจ็บปวด สิ่งที่เคยมีและสิ่งที่พลาดไป ล้วนแล้วแต่พันกันยุ่งเหยิงไม่อาจแยกออกได้ \n ให้เราปล่อยให้เลือดเนื้อที่เหมือนกันไหลเวียนเถอะ มันจะรวมตัวกันที่จุดหนึ่ง สร้างเป็นชะตากรรมที่ไม่อาจแยกจากกันของเรา。"
@@ -5593,6 +5717,36 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "การรักษาหลายครั้ง·Remastered"
   },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = "นั่งประจำที่เถิด เพื่อนรักทั้งหลาย ดวงจันทร์เลือดกำลังเรียกหา\nเรียกหาการสังหารอันเงียบสงัด การดับสูญอันไร้เสียง"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {
+    Text = "การสะท้อน"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {
+    Text = "คืนปริศนาฆาตกรรม"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "โหมดการเล่นเปิดชั่วคราว"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {
+    Text = "คืนปริศนาฆาตกรรม"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "การเข้าถึงฟรีจำกัด"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "การล่องเรือในจิตสำนึก"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "รางวัลความสำเร็จ"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {
+    Text = "หม้อต้มยาเวทมนตร์"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "และราตรีนี้ก็ไร้ผู้รอดชีวิต"
+  },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = "อิซาราว์ เมืองในทะเลสาบ ซึ่งกล่าวกันว่าเป็นบ้านเกิดของวานด้า。\nครั้งนี้คุณจะเดินผ่านประตูแห่งความฝันไปยังกลุ่มหอคอยโบราณที่เต็มไปด้วยเสียงระฆัง..."
   },
@@ -5789,6 +5943,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
     Text = "คำอธิบาย: ร่างกายที่ตื่น"
   },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {
+    Text = "เหลืออยู่"
+  },
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "วัสดุครบแล้ว"
   },
@@ -5817,20 +5974,59 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Choose_Content = {
     Text = "แตะเพื่อเลือกผู้ตื่นรู้"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content = {
+    Text = "วัสดุทั่วไป"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {
     Text = "รายละเอียด"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "ไม่สามารถเปลี่ยนได้"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {
     Text = "พรสวรรค์"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "วัสดุครบแล้ว"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "วัสดุเพิ่มระดับ"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {
     Text = "ระดับ"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content = {
+    Text = "วัตถุดิบเพิ่มพลัง"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_More_Content = {
     Text = "เพิ่มพลังเพิ่มเติม"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "ยังไม่มีคำแนะนำ"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
     Text = "เลือกผู้ตื่นรู้หนึ่งคน"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "เปลี่ยนไปดูผู้ปลุกตื่นอื่นได้"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "เปลี่ยนไปดูผู้ปลุกตื่นอื่นได้"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "กองทัพแนะนำ"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "มิสติกแนะนำ"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {
+    Text = "วงล้อมชีวิตแนะนำ"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {
+    Text = "ภาพรวมการพัฒนา"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content = {
+    Text = "วัสดุสำหรับทักษะ"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Skill_Content = {
     Text = "ทักษะ"
@@ -5840,6 +6036,15 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Time_Content = {
     Text = "ไปหาที่อื่นดูก่อนดีกว่า"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "การรวมพันธสัญญา"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "มิสติกแนะนำ"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {
+    Text = "วงล้อมชีวิตแนะนำ"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {
     Text = "ไปที่.."
@@ -5901,8 +6106,35 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
     Text = "เฟสแมตช์ – โหมดเวียนเลือก"
   },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content = {
+    Text = "ทั้งหมด"
+  },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {
+    Text = "จำกัดเวลา"
+  },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {
+    Text = "ถาวร"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "การฝึกประจำวัน"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {
+    Text = "รับทันที"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "การฝึกประจำสัปดาห์"
+  },
   PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {
     Text = "ไปที่.."
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {
+    Text = "เก็บถาวรเสร็จสิ้นแล้ว"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "รางวัลคงเหลือจากเนื้อหาที่ยังไม่เสร็จสิ้น"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {
+    Text = "การสอบสวนดำเนินการ"
   },
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {
     Text = "ไปที่.."
@@ -6363,6 +6595,9 @@ local Text_PanelText = readonly({
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
     Text = "คลิกเพื่อเปลี่ยนตำแหน่งของผู้ปลุกเสก"
   },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "ออกจากโหมดชมการต่อสู้"
+  },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_My_Content = {
     Text = "เตรียมพร้อมแล้ว!"
   },
@@ -6371,6 +6606,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {
     Text = "เลือกแล้ว"
+  },
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "ออกจากโหมดชมการต่อสู้"
   },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "โปรดเลือกรางวัลที่ได้รับ"
@@ -6421,7 +6659,7 @@ local Text_PanelText = readonly({
     Text = "แอคทีฟพื้นฐาน\nรางวัลสามเท่า"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
-    Text = "รอบการต่อสู้\nย้อนกลับ"
+    Text = "ย้อนกลับการต่อสู้\nไม่จำกัดครั้ง"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = "การเล่นการ์ดเฟส\nเล่นการ์ดทั้งหมด"
@@ -6706,6 +6944,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {
     Text = "จำนวนชัยชนะ"
   },
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {
+    Text = "ชมการต่อสู้"
+  },
   PanelText_UI_Pvp_Panel_Battle_Text_High_Content = {
     Text = "ยอมแพ้"
   },
@@ -6813,6 +7054,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
     Text = "สามารถรับได้ผ่านวิธีพิเศษ"
   },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "อนุญาตให้เข้าชม"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {
     Text = "รางวัลชัยชนะ"
   },
@@ -6876,6 +7120,9 @@ local Text_PanelText = readonly({
     Text = "คะแนน"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {Text = "กฎ"},
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {
+    Text = "ชมการแข่งขันของศิษย์เก่า"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Speed_Content = {
     Text = "จับคู่แม่นยำ"
   },
@@ -7021,6 +7268,40 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "โบนัสชัยต่อเนื่อง"
   },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "แนวโน้มรวม"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {
+    Text = "ข้อมูล"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {
+    Text = "ไม่มีบันทึก"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "แนวโน้มเตรียมกลุ่ม"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content = {
+    Text = "อันดับ"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "แนวโน้มเลือกวงล้อ"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {Text = "กฎ"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "*หมายความว่าตัวอย่างข้อมูลของรายการนี้ในอย่างน้อยหนึ่งสัปดาห์ภายใน 4 สัปดาห์ที่ผ่านมามีจำนวนน้อย ข้อมูลอาจไม่เสถียร โปรดใช้ประกอบการพิจารณาอย่างระมัดระวัง"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "อัตราการลงสนามปัจจุบัน"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "อัตราการลงสนามย้อนหลัง"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "อัตราชนะปัจจุบัน"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "อัตราชนะย้อนหลัง"
+  },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {
     Text = "การตื่นพลัง"
   },
@@ -7153,6 +7434,21 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {
     Text = "การต่อสู้ชนะ"
   },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {
+    Text = "ชมการต่อสู้"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {
+    Text = "ไม่มีข้อมูลในขณะนี้"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content = {
+    Text = "ไปหาที่อื่นดูก่อนดีกว่า"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content = {
+    Text = "รีเฟรช"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {
+    Text = "การเล่นหมากรุกเฟส"
+  },
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "คะแนนสูงสุดตลอดกาลในการแข่งขัน："
   },
@@ -7174,6 +7470,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {
     Text = "ของขวัญอันดับ"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {
+    Text = "อันดับที่ติดตาม"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {
+    Text = "อันดับที่ติดตาม"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {
     Text = "รางวัล"
   },
@@ -7190,13 +7492,10 @@ local Text_PanelText = readonly({
     Text = "อันดับ"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content = {
-    Text = "ชนะในฤดูกาลนี้หนึ่งครั้ง จะได้รับรางวัลรวมเมื่อสิ้นสุดฤดูกาล"
+    Text = "ชนะหนึ่งครั้งในฤดูกาลนี้ ก็จะได้รับรางวัลสรุปผลเมื่อสิ้นสุดฤดูกาล"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {
     Text = "ไม่มีบันทึก"
-  },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "ฤดูกาลนี้เข้าร่วมหนึ่งครั้งก็สามารถเข้าสู่「อันดับฤดูกาล」ได้"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {
     Text = "โหมดการเตรียมทีม"
@@ -7215,6 +7514,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "ชื่อตำแหน่งการเล่นหมากรุก"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "เข้าร่วมการแข่งขันในฤดูกาลนี้ 1 ครั้ง ก็จะเข้าสู่「อันดับประจำฤดูกาล」ได้"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_Time_Content = {
     Text = "ไปหาที่อื่นดูก่อนดีกว่า"
@@ -7276,6 +7578,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "จัดทีมด่วน"
   },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {
+    Text = "เชิญผู้ชมทั้งหมดออก"
+  },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {
     Text = "คัดลอก"
   },
@@ -7296,6 +7601,15 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "รายละเอียดความคิดเห็น"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content = {
+    Text = "ยกเลิก"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {
+    Text = "ตกลง"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {
+    Text = "เลือกรอบ"
   },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {
     Text = "ของแถมพิเศษ"
@@ -7341,7 +7655,7 @@ local Text_PanelText = readonly({
     Text = "รวมการใช้"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "สามารถเลือกยกเลิกสินค้าที่ไม่ต้องการซื้อในตอนนี้ได้"
+    Text = "สามารถเลือกสินค้าที่ต้องการซื้อได้"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "ยืนยันการซื้อ"
@@ -7408,7 +7722,7 @@ local Text_PanelText = readonly({
     Text = "ติดต่อฝ่ายบริการลูกค้า"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "*สะสมได้ทั้งหมด 300 เงินใจผลึก + 3000 เงินใจ"
+    Text = "*สะสมได้ทั้งหมด 「เงินใจ」 ×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "วันนี้ได้รับเรียบร้อยแล้ว"
@@ -7490,7 +7804,7 @@ local Text_PanelText = readonly({
     Text = "การเติมmunitionในฝาปิด"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "*สะสมได้ทั้งหมด「เงินใจ」× 300 +「เงินใจ」× 6000"
+    Text = "*สะสมได้ทั้งหมด 「เงินใจ」 ×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {
     Text = "ร้านมิซากะ"
@@ -8048,7 +8362,7 @@ local Text_PanelText = readonly({
     Text = "ชั่วคราวยังไม่มีร่างตื่นผู้ช่วยรบที่เหมาะสม แนะนำให้ปรับ「คัดกรองร่างตื่น」"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content = {
-    Text = "สามารถใช้ร่างกายที่ตื่นขึ้นของผู้พิทักษ์ที่ติดตามกันและกันเพื่อช่วยเหลือในการต่อสู้ได้"
+    Text = "สามารถใช้ผู้ปลุกตื่นผู้ช่วยรบของผู้รักษาความลับที่คุณติดตามซึ่งกันและกันออกรบได้"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Title_Content = {
     Text = "เลือกผู้ช่วยรบ"

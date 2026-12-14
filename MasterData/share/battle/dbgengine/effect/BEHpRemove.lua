@@ -13,8 +13,7 @@ function BEHpRemove:DoEffect()
   self.totalEffectTimes = math.ceil(self.params[2] or 1)
   self.totalEffectTimes = math.max(1, self.totalEffectTimes)
   self.leftEffectTimes = self.totalEffectTimes
-  do return self.DoMultiEffect end
-  return self.DoMultiEffect, self, self.totalEffectTimes
+  return self:DoMultiEffect()
 end
 
 function BEHpRemove:__DoMultiEffect()

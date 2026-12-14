@@ -58,7 +58,7 @@ function ActivityAwakerTopicComp:BindShopItem()
   end
   self:BindCoin(showMoneyGroup)
   self.binder:BindZ1Button(self.ui.Btn_Shop, function()
-    ShopController.Instance:OpenActivityShopView(self.activityTid)
+    MainShopController.Instance:OpenActivityShopView(self.activityTid)
   end)
   local groupRedDot = FindChild(self.ui.Red_Shop, "Group_RedDot")
   if groupRedDot then
@@ -122,8 +122,7 @@ function ActivityAwakerTopicComp:BindCoin(showMoneyGroup)
       local moneyItemCfg = showMoneyId and ItemDataUtils.GetItemConfig(showMoneyId)
       if moneyItemCfg and imageGo and numTextGo then
         self.binder:BindToText(numTextGo, function()
-          do return ItemDataUtils.GetItemNum end
-          return ItemDataUtils.GetItemNum, showMoneyId
+          return UICurrencyUtils.FormatTopBarCurrencyNum(showMoneyId, ItemDataUtils.GetItemNum(showMoneyId))
         end)
         self.binder:SetImageSync(imageGo, ItemDataUtils.GetIcon(showMoneyId))
       end
@@ -154,8 +153,7 @@ function ActivityAwakerTopicComp:BindAchievementProgress()
   self.binder:BindToText(self.ui.Text_AchieveProgress, function()
     local taskList = self.activityData.taskList
     local percent = self:GetTaskProgressPercent(taskList, parentTaskList)
-    do return string.format, "%s%%" end
-    return string.format, "%s%%", percent
+    return string.format("%s%%", percent)
   end)
   self.binder:BindComponent(NewRedCom(self.ui.Red_Achieve)):BindActivityTask(self.activityData)
 end

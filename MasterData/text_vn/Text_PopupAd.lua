@@ -668,15 +668,6 @@ local Text_PopupAd = readonly({
   PopupAd_124056_TitleText = {
     Text = "\"Tam Tương Hành Sinh\" Thức tỉnh giới hạn"
   },
-  PopupAd_124057_DescriptionText = {
-    Text = "·Tham gia hoạt động có thể nhận được:\nBánh xe định mệnh SR giới hạn sự kiện \"Lời gọi của sâu biển\", hình đại diện giới hạn sự kiện \"Nhân danh Chìa khóa bạc: Miryam\". Cùng nhiều phần thưởng như\"Bạc\",\"Lõi thuần khiết\",\"Lõi chiếu sáng\"!"
-  },
-  PopupAd_124057_SubTitleText = {
-    Text = "Tổng quan hoạt động"
-  },
-  PopupAd_124057_TitleText = {
-    Text = "\"Hiến tế vực thẳm·Tái hiện\" sự kiện có thời hạn"
-  },
   PopupAd_124058_SubTitleText = {
     Text = "Đặc điểm lối chơi"
   },
@@ -834,7 +825,7 @@ local Text_PopupAd = readonly({
     Text = "Tổng quan hoạt động"
   },
   PopupAd_129807_TitleText = {
-    Text = "「Sự kiện có thời hạn「Những mảnh ánh sáng đầu năm」」"
+    Text = "\"Sự kiện có thời hạn\"Những mảnh ánh sáng đầu năm\"\""
   },
   PopupAd_131001_SubTitleText = {
     Text = "Đặc điểm lối chơi"
@@ -933,7 +924,7 @@ local Text_PopupAd = readonly({
     Text = "\"Bộ trang phục ảo bạc\" nội dung mới đã lên sóng"
   },
   PopupAd_133274_DescriptionText = {
-    Text = "·Tham gia hoạt động có thể nhận được:\n \"Lõi Vô Cấu\",\"Lõi Lưu Minh\",\"Mảnh Hiền Thạch\",\"Nghịch Thái Ngưng Tinh\" và các phần thưởng khác!\nTrong thời gian hoạt động, Dị Mộng Thị Giới \"Ký Sự Chinh Phục Bếp\"được mở khóa miễn phí. Sau khi hoàn thành, bạn sẽ nhận được Chìa Lệnh \"Quyết Tâm Săn Mồi\"."
+    Text = "·Tham gia hoạt động có thể nhận:\nPhần thưởng như \"Hạt Nhân Sạch Will\", \"Lõi Lưu Minh\", \"Phân mảnh đá hiền\", \"Tinh thể mịn\"!\nTrong thời gian hoạt động, Thế giới Mộng Ảo \"Ký sự chinh phục nhà bếp\" mở khóa miễn phí. Sau khi Hoàn thành, có thể nhận Mật lệnh \"Quyết tâm săn mồi\"."
   },
   PopupAd_133274_SubTitleText = {
     Text = "Tổng quan hoạt động"
@@ -1095,7 +1086,7 @@ local Text_PopupAd = readonly({
     Text = "\"Tiễn Biệt Lâu Đài Châu Lâu\" Hành Trình Giới Hạn"
   },
   PopupAd_96001_DescriptionText = {
-    Text = "Trong thời gian sự kiện, đăng nhập tích lũy 7 ngày có thể nhận được「Lõi Lưu Minh」×10, ngày thứ 7 có thể nhận thêm hình đại diện giới hạn「Bóng chuyền『Đại tướng』」.\nTrong thời gian sự kiện, Thế giới Mộng Ảo「Tạm biệt Xứ sở Bao giờ cũng không」mở khóa miễn phí. Sau khi hoàn thành, bạn sẽ nhận được mật lệnh hoàn toàn mới「Khoảnh khắc mùa hè được định hình - Kỷ niệm giữa mùa hè」."
+    Text = "Trong thời gian hoạt động, đăng nhập tích lũy 7 ngày có thể nhận \"Lõi Lưu Minh\" ×10, ngày thứ 7 có thể nhận thêm avatar đối chiến Giới hạn \"Bóng Chuyền 'Đại Tướng'\".\nTrong thời gian hoạt động, Thế giới Mộng Ảo \"Tạm biệt Xứ sở Bao giờ cũng không\" mở khóa miễn phí. Sau khi Hoàn thành, có thể nhận Mật lệnh mới \"Khoảnh khắc mùa hè được định hình - Kỷ niệm giữa mùa hè\"."
   },
   PopupAd_96001_SubTitleText = {
     Text = "Tổng quan hoạt động"
@@ -1104,7 +1095,7 @@ local Text_PopupAd = readonly({
     Text = "Hoạt động mới mở"
   },
   PopupAd_96046_DescriptionText = {
-    Text = "· Có thể thức tỉnh tất cả SSR người đánh thức và SSR bánh xe định mệnh của \"Quên Lãng Chương\".！\n· SSR nhận được thông qua thức tỉnh chắc chắn là SSR giới hạn người đánh thức hoặc bánh xe định mệnh giới hạn của \"Quên Lãng Chương\".\n· Nếu 2 lần thức tỉnh liên tiếp không nhận được SSR là người đánh thức, lần thức tỉnh tiếp theo chắc chắn sẽ nhận được SSR là người đánh thức!"
+    Text = "·Có thể hoán tỉnh tất cả Thể thức tỉnh SSR và vòng mệnh SSR của \"Bài Quên\"!\n·SSR nhận được thông qua hoán tỉnh chắc chắn là Thể thức tỉnh SSR Giới hạn hoặc vòng mệnh SSR Giới hạn của \"Bài Quên\".\n·Nếu SSR nhận được sau 2 lần hoán tỉnh liên tiếp không phải là Thể thức tỉnh, thì SSR nhận được ở lần hoán tỉnh tiếp theo chắc chắn là Thể thức tỉnh!"
   },
   PopupAd_96046_SubTitleText = {
     Text = "Giới thiệu về thức tỉnh"
@@ -1224,7 +1215,7 @@ local Text_PopupAd = readonly({
     Text = "\"Tam Tương Hành Sinh\" Thức tỉnh giới hạn"
   },
   PopupAd_97969_DescriptionText = {
-    Text = "· Tham gia hoạt động có thể nhận được:\n \"Lõi thuần khiết\",\"Lõi phát sáng\",\"Mảnh đá hiền\",\"Ngọc mô phỏng\" và các phần thưởng khác!\nTrong thời gian hoạt động, Thế giới mộng mơ \"Tạm biệt, Vĩnh Hằng\" mở khóa miễn phí. Sau khi hoàn thành, có thể nhận mới \"Nhóm người: Giấc mơ thoáng chốc\"."
+    Text = "·Tham gia hoạt động có thể nhận:\nPhần thưởng như \"Hạt Nhân Sạch Will\", \"Lõi Lưu Minh\", \"Phân mảnh đá hiền\", \"Tinh thể mịn\"!\nTrong thời gian hoạt động, Thế giới Mộng Ảo \"Tạm biệt, Xứ Sở Vĩnh Hằng\" mở khóa miễn phí. Sau khi Hoàn thành, có thể nhận Mật lệnh mới \"Mộng đẹp một khoảnh khắc\"."
   },
   PopupAd_97969_SubTitleText = {
     Text = "Tổng quan hoạt động"

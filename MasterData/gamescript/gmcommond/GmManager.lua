@@ -168,77 +168,115 @@ function GmManager.GenSendParam(gmconfig, arg1, arg2, arg3, arg4, arg5, arg6, ar
   return param
 end
 
+GmManager.JumpNodeGmCmds = {OnJumpToBoss = true, OnJumpToNode = true}
+
+function GmManager.BuildGmCommandEvent(id, gmconfig, param, arg1, arg2, arg3, arg4, arg5, arg6, arg7)
+  gmconfig = gmconfig or {}
+  local sendName = gmconfig.sendName
+  local clientFuncName = gmconfig.clientFuncName
+  local cmd = sendName
+  if not cmd or "" == cmd then
+    cmd = clientFuncName
+  end
+  return {
+    id = id,
+    cmd = cmd,
+    sendName = sendName,
+    clientFuncName = clientFuncName,
+    funcName = gmconfig.callbackName or clientFuncName or sendName,
+    param = param,
+    arg1 = arg1,
+    arg2 = arg2,
+    arg3 = arg3,
+    arg4 = arg4,
+    arg5 = arg5,
+    arg6 = arg6,
+    arg7 = arg7,
+    config = gmconfig
+  }
+end
+
 function GmManager.TriggerGm(id, arg1, arg2, arg3, arg4, arg5, arg6, arg7)
   Logger.Debug("TriggerGm id=%s arg=[%s, %s, %s, %s, %s] ", id, arg1, arg2, arg3, arg4, arg5)
   local gmAllConfig = GmClientUtils.GetGmConfig()
   local gmconfig = gmAllConfig[id]
+  if not gmconfig then
+    return
+  end
+  local param
   if gmconfig.sendName and gmconfig.sendName ~= "" then
-    local param = GmManager.GenSendParam(gmconfig, arg1, arg2, arg3, arg4, arg5, arg6, arg7)
+    param = GmManager.GenSendParam(gmconfig, arg1, arg2, arg3, arg4, arg5, arg6, arg7)
     if not param then
       return
     end
+  end
+  local gmEvt = GmManager.BuildGmCommandEvent(id, gmconfig, param, arg1, arg2, arg3, arg4, arg5, arg6, arg7)
+  EventMgr.Instance.GmCommandPre:Dispatch(gmEvt)
+  if gmconfig.sendName and gmconfig.sendName ~= "" then
+    local skipServerSend = false
     if 1 == id and bg.battleRender ~= nil then
       if not DT.Skill[tonumber(arg1)] then
         Alert.ShowStr("卡牌" .. arg1 .. "不存在")
-        return
+      else
+        bg.battleRender:SendCommand(BattleCommand.lg_GM, {
+          gm = bc.BattleGMType.NewHandCard,
+          configId = tonumber(arg1),
+          number = tonumber(arg2)
+        })
       end
-      bg.battleRender:SendCommand(BattleCommand.lg_GM, {
-        gm = bc.BattleGMType.NewHandCard,
-        configId = tonumber(arg1),
-        number = tonumber(arg2)
-      })
-      return
-    end
-    if 2 == id and bg.battleRender ~= nil then
+      skipServerSend = true
+    elseif 2 == id and bg.battleRender ~= nil then
       if not DT.RelicConfig[tonumber(arg1)] then
         Alert.ShowStr("造物" .. arg1 .. "不存在")
-        return
+      else
+        bg.battleRender:SendCommand(BattleCommand.lg_GM, {
+          gm = bc.BattleGMType.AddRelic,
+          configId = tonumber(arg1)
+        })
       end
-      bg.battleRender:SendCommand(BattleCommand.lg_GM, {
-        gm = bc.BattleGMType.AddRelic,
-        configId = tonumber(arg1)
-      })
-      return
-    end
-    if gmconfig.sendName == "OnRemoveRelic" and bg.battleRender ~= nil then
+      skipServerSend = true
+    elseif gmconfig.sendName == "OnRemoveRelic" and bg.battleRender ~= nil then
       if not DT.RelicConfig[tonumber(arg1)] then
         Alert.ShowStr("造物" .. arg1 .. "不存在")
-        return
+      else
+        bg.battleRender:SendCommand(BattleCommand.lg_GM, {
+          gm = bc.BattleGMType.RemoveRelic,
+          configId = tonumber(arg1)
+        })
       end
-      bg.battleRender:SendCommand(BattleCommand.lg_GM, {
-        gm = bc.BattleGMType.RemoveRelic,
-        configId = tonumber(arg1)
-      })
-      return
+      skipServerSend = true
     end
-    if gmconfig.sendName == "jump_novicer" then
-      FrameWaiter.OnNextFrame(function()
-        ProtoManager.Instance:ReqServer("GameRequest", "SetPlayerNameAndGender", function(data)
-          DataCenter.playerData.DRole.name = data.name
-          DataCenter.playerData.DRole.gender = data.gender
-          DataCenter.playerData.DRole.icon = data.icon
-          local data = DataCenter.introductionData.introData
-          if data then
-            data.step = 9999
-          end
-          SceneMgr.Instance:EnterTown()
-        end, nil, PlayerDataUtils.GetAccountName(), 1)
-      end)
-    end
-    if gmconfig.callbackName and "" ~= gmconfig.callbackName then
-      ProtoManager.Instance:ReqServer("GmRequest", "OnGmCommand", function(data, code)
-        GmManager.Instance:OnCallbackHandle(id, param, data, code)
-      end, function(data, code)
-        GmManager.Instance:OnCallbackHandle(id, param, data, code)
-      end, gmconfig.sendName, param)
-    else
-      if gmconfig.ID == 174 then
+    if not skipServerSend then
+      if gmconfig.sendName == "jump_novicer" then
+        FrameWaiter.OnNextFrame(function()
+          ProtoManager.Instance:ReqServer("GameRequest", "SetPlayerNameAndGender", function(data)
+            DataCenter.playerData.DRole.name = data.name
+            DataCenter.playerData.DRole.gender = data.gender
+            DataCenter.playerData.DRole.icon = data.icon
+            local data = DataCenter.introductionData.introData
+            if data then
+              data.step = 9999
+            end
+            SceneMgr.Instance:EnterTown()
+          end, nil, PlayerDataUtils.GetAccountName(), 1)
+        end)
       end
-      ProtoManager.Instance.GmRequest:OnGmCommandBySend(gmconfig.sendName, param)
+      if gmconfig.callbackName and "" ~= gmconfig.callbackName then
+        ProtoManager.Instance:ReqServer("GmRequest", "OnGmCommand", function(data, code)
+          GmManager.Instance:OnCallbackHandle(id, param, data, code)
+        end, function(data, code)
+          GmManager.Instance:OnCallbackHandle(id, param, data, code)
+        end, gmconfig.sendName, param)
+      else
+        if gmconfig.ID == 174 then
+        end
+        ProtoManager.Instance.GmRequest:OnGmCommandBySend(gmconfig.sendName, param)
+      end
     end
   else
     GmManager.TriggerGm_Client(id, arg1, arg2, arg3, arg4, arg5, arg6, arg7, gmconfig)
   end
+  EventMgr.Instance.GmCommandAfter:Dispatch(gmEvt)
 end
 
 function GmManager.TriggerGm_Client(id, arg1, arg2, arg3, arg4, arg5, arg6, arg7, gmconfig)
@@ -937,14 +975,60 @@ function GmManager:GetGmHasCopyAb()
 end
 
 function GmManager:GetClientGitBranch()
-  if not CS.Z1Client.LuaBehaviour.Instance or not CS.Z1Client.LuaBehaviour.Instance.useGitLuaDir then
-    return ""
+  if self._cachedClientGitBranch ~= nil then
+    return self._cachedClientGitBranch
   end
-  local branchName = CS.Z1_Git.GetGitBranchName()
-  return branchName
+  self._cachedClientGitBranch = ""
+  if not CS.Z1Client.LuaBehaviour.Instance or not CS.Z1Client.LuaBehaviour.Instance.useGitLuaDir then
+    return self._cachedClientGitBranch
+  end
+  local ok, branch = pcall(function()
+    local Path = CS.System.IO.Path
+    local File = CS.System.IO.File
+    local Directory = CS.System.IO.Directory
+    local projectRoot = Path.GetDirectoryName(CS.UnityEngine.Application.dataPath)
+    local luaGitPath = Path.Combine(projectRoot, "LuaClientGit")
+    local gitPath = Path.Combine(luaGitPath, ".git")
+    local headPath
+    if Directory.Exists(gitPath) then
+      headPath = Path.Combine(gitPath, "HEAD")
+    elseif File.Exists(gitPath) then
+      local gitDirContent = File.ReadAllText(gitPath)
+      local gitDir = tostring(gitDirContent or ""):match("gitdir:%s*(%S+)")
+      if gitDir and "" ~= gitDir then
+        headPath = Path.Combine(gitDir, "HEAD")
+      end
+    end
+    if not headPath or not File.Exists(headPath) then
+      return ""
+    end
+    local headContent = tostring(File.ReadAllText(headPath) or ""):gsub("%s+$", "")
+    local refBranch = headContent:match("ref:%s*refs/heads/(.+)$")
+    if refBranch and "" ~= refBranch then
+      return refBranch
+    end
+    if "" ~= headContent then
+      return string.sub(headContent, 1, 9)
+    end
+    return ""
+  end)
+  if ok and branch and "" ~= branch then
+    self._cachedClientGitBranch = branch
+  end
+  return self._cachedClientGitBranch
 end
 
 function GmManager:OnGmNotice(data)
+  if not data or not GmManager.JumpNodeGmCmds[data.cmd] then
+    return
+  end
+  local MapOneLineManager = require("Managers.WorldStage.NewMap.Manager.MapOneLineManager")
+  if data.err ~= nil and 1 ~= data.err then
+    MapOneLineManager.ResumeAfterGmJumpFailed()
+    return
+  end
+  local jumpData = data.data or {}
+  MapOneLineManager.HandleGmJumpNotice(jumpData.x)
 end
 
 return GmManager

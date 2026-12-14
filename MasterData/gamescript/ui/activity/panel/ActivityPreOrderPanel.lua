@@ -52,8 +52,7 @@ function ActivityPreOrderPanel:BindBuyInfo()
     return leftTime > 0
   end)
   self.binder:BindToVisible(self.ui.Image_Purchased, function()
-    do return self.IsBought end
-    return self.IsBought, self
+    return self:IsBought()
   end)
   local shopItemId = self.activityConfig.ActivityPara4 and self.activityConfig.ActivityPara4[2]
   local shopItemCfg = shopItemId and DT.Shop[shopItemId]
@@ -106,8 +105,7 @@ function ActivityPreOrderPanel:OnBtnBuy()
 end
 
 function ActivityPreOrderPanel:IsBuyPassport()
-  do return self.IsBought end
-  return self.IsBought, self
+  return self:IsBought()
 end
 
 function ActivityPreOrderPanel:GetShopTidAndConfig()
@@ -186,8 +184,7 @@ function ActivityPreOrderPanel:GetAllRewards()
     local cfg1 = a.itemCfg
     local cfg2 = b.itemCfg
     if not ItemDataUtils.IsSameQuality(cfg1, cfg2) then
-      do return ItemDataUtils.IsSeniorQuality, cfg1 end
-      return ItemDataUtils.IsSeniorQuality, cfg1, cfg2
+      return ItemDataUtils.IsSeniorQuality(cfg1, cfg2)
     end
     return cfg1.BaseSortID < cfg2.BaseSortID
   end)
@@ -240,8 +237,7 @@ end
 
 function ActivityPreOrderPanel:GetTaskLimitTimeList()
   local actCfg = ActivityDataUtils.GetConfig(self.activityTid)
-  do return string.split, actCfg.ActivityPara2 or "" end
-  return string.split, actCfg.ActivityPara2 or "", ","
+  return string.split(actCfg.ActivityPara2 or "", ",")
 end
 
 function ActivityPreOrderPanel:CreateTaskTableView()
@@ -347,8 +343,7 @@ function ActivityPreOrderPanel:GetBookingTimeStr()
   local now = TimeUtils.GetServerTime()
   if bookingTime and bookingTime > now then
     local leftBookingTime = bookingTime - now
-    do return TimeUtils.format2Hour end
-    return TimeUtils.format2Hour, leftBookingTime
+    return TimeUtils.format2Hour(leftBookingTime)
   end
 end
 

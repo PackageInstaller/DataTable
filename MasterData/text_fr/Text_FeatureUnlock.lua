@@ -12,7 +12,7 @@ local Text_FeatureUnlock = readonly({
     Text = "<Posse:Débloqué après avoir terminé l'« Adieu, Neverland »·normal>"
   },
   FeatureUnlock_116599_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_116600_FeatureName = {
     Text = "Activité de Pollux"
@@ -36,10 +36,7 @@ local Text_FeatureUnlock = readonly({
     Text = "«Opération d'enquête» - Chapitre 4 · Étoile · Difficile"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "Débloqué après avoir terminé « Mission d'enquête » du Chapitre des Étoiles 3·Difficile et Chapitre 4·Normal"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Action d'enquête « Paradis »· Difficulté difficile désormais ouverte>"
+    Text = "Débloqué après avoir terminé « Mission d'enquête » Chapitre des Étoiles 3·Normal"
   },
   FeatureUnlock_120989_LockTip = {
     Text = "Non disponible pour l'instant"
@@ -54,40 +51,37 @@ local Text_FeatureUnlock = readonly({
     Text = "Activité Mouchette"
   },
   FeatureUnlock_122564_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_123278_LockTip = {
-    Text = "Débloqué après avoir terminé \"Le baptême d'argent et de sang\" : Normal"
+    Text = "Terminer le baptême de l'argent et du sang · Normal pour déverrouiller"
   },
   FeatureUnlock_123279_LockTip = {
     Text = "Non disponible pour l'instant"
   },
   FeatureUnlock_125344_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_125345_FeatureName = {
-    Text = "Événement Xu"
+    Text = "Xu activité"
   },
   FeatureUnlock_126274_FeatureName = {
     Text = "Événement Arachne"
   },
   FeatureUnlock_126363_FeatureName = {
-    Text = "\"Investigation\" Règne astral Chapitre 5"
+    Text = "«Mission d'enquête» Chapitre des Étoiles 5"
   },
   FeatureUnlock_126363_LockTip = {
-    Text = "Débloqué après avoir terminé \"Investigation\" Étoile Règne Chapitre 4 : Normal"
+    Text = "Terminer la « Mission d'enquête » Chapitre des Étoiles, chapitre 4 · Normal pour déverrouiller"
   },
   FeatureUnlock_126363_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Mission d'enquête «L'heure de la position correcte des étoiles · Théâtre du Destin» est maintenant débloquée>\n\n<FeatureUnlockDesc:À travers la porte des jours sombres, tu es revenu dans cette ville familière, et tout cela n'est qu'une scène personnalisée...>"
   },
   FeatureUnlock_126364_FeatureName = {
-    Text = "\"Opération d'investigation\" Chapitre 5 : Étoile · difficile"
+    Text = "«Mission d'enquête» Chapitre des Étoiles 5 · Difficile"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "Débloqué après avoir terminé « Enquête » Étoile Règne Chapitre 4 : Difficile et Chapitre 5 : Normal"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Mission d'enquête «Théâtre du Destin» · La difficulté difficile est maintenant débloquée>"
+    Text = "Terminer la « Mission d'enquête » Chapitre des Étoiles, chapitre 4 · Normal pour déverrouiller"
   },
   FeatureUnlock_128099_FeatureName = {Text = "Arcade"},
   FeatureUnlock_128099_LockTip = {
@@ -97,19 +91,19 @@ local Text_FeatureUnlock = readonly({
     Text = "Train de plaisir rapide"
   },
   FeatureUnlock_129507_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_129645_LockTip = {
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 1-2·Normal"
   },
   FeatureUnlock_130172_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_130173_FeatureName = {
     Text = "Activité de Shaye"
   },
   FeatureUnlock_130899_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_130900_FeatureName = {
     Text = "Événement Mosk"
@@ -151,7 +145,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Activité Pontos"
   },
   FeatureUnlock_141301_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_141798_FeatureName = {
     Text = "Activité Caraboo"
@@ -166,7 +160,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Lotan : Cétarque Événement"
   },
   FeatureUnlock_145362_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_146356_FeatureName = {
     Text = "«Mission d'enquête» Chapitre des Étoiles Chapitre 6"
@@ -181,25 +175,10 @@ local Text_FeatureUnlock = readonly({
     Text = "«Mission d'enquête» Chapitre des Étoiles Chapitre 6 · Difficile"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "Débloqué après avoir terminé «Mission d'enquête» Chapitre des Étoiles Chapitre 5 · Difficile et Chapitre 6 · Normal"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Mission d'enquête «Quand la Montagne Festoie» · Difficile est débloquée>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "Se débloque après avoir complété « Cinq Jours de Contes »·Normal"
-  },
-  FeatureUnlock_147084_LockTip = {
-    Text = "Non disponible pour l'instant"
-  },
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "Activité Origine Ogier"
+    Text = "Débloqué après avoir terminé «Mission d'enquête» Chapitre des Étoiles Chapitre 5 · Normal"
   },
   FeatureUnlock_147392_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_147393_LockTip = {
     Text = "Non disponible pour l'instant"
@@ -231,6 +210,48 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_148488_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Fusion de Pacte Débloquée>\n\n<FeatureUnlockDesc:Mizag a déchiffré dans des textes anciens une formule de fusion permettant d'inscrire des pactes dans les noyaux spirituels, capable d'amplifier considérablement les effets des pactes. Essayez-la.\nFusionnez un pacte avec un Éveilleur pour obtenir des bonus supplémentaires aux attributs principaux.>"
   },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "Événement de Porteur de serment · Ogier"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "Se débloque après avoir complété « Cinq Jours de Contes »·Normal"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
+  },
+  FeatureUnlock_148883_LockTip = {
+    Text = "Non disponible pour l'instant"
+  },
+  FeatureUnlock_151449_FeatureName = {
+    Text = "« Mission d'enquête » Arc des étoiles - Chapitre 7"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "Terminer le chapitre 9 du Règne astral : Normal"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:La mission d'enquête « L'Heure où les étoiles s'alignent · Texte temporaire » est désormais disponible.>\n\n<FeatureUnlockDesc:Texte temporaire>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "« Mission d'enquête » Arc des étoiles - Chapitre 7 · Difficile"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "Terminer le chapitre 9 du Règne astral : Normal"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "Événement de Viviane"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "Événement Taisui"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "Événement Tulu : Dieu-Roi"
+  },
   FeatureUnlock_16955_FeatureName = {
     Text = "Synthèse de matériaux"
   },
@@ -247,19 +268,19 @@ local Text_FeatureUnlock = readonly({
     Text = "Terminer Prologue Débloqué"
   },
   FeatureUnlock_16958_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 2"
+    Text = "«Opération d'investigation» Chapitre 2"
   },
   FeatureUnlock_16958_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 1 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 1·Normal"
   },
   FeatureUnlock_16958_UnlockDesc = {
     Text = "<FeatureUnlockTitle: Action d'investigation « Au nom de la sculpture de cire » désormais ouverte>\n\n<FeatureUnlockDesc: Suivant les indices fournis par Jenkin, vous décidez de vous rendre au 44, rue Southwark, pour découvrir la vérité derrière la sculpture de cire…>"
   },
   FeatureUnlock_16959_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 3"
+    Text = "«Opération d'investigation» Chapitre 3"
   },
   FeatureUnlock_16959_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 2 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 2·Normal"
   },
   FeatureUnlock_16959_UnlockDesc = {
     Text = "<FeatureUnlockTitle: Mission d'enquête « Attention, chien méchant » désormais ouverte>\n\n<FeatureUnlockDesc: En suivant les rumeurs sur le chien des enfers « Cerbère », les enquêteurs de Mizag arrivent dans le village de Rai, en périphérie de Londinium, pour découvrir les secrets derrière les disparitions…>"
@@ -268,7 +289,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Ville Étrange"
   },
   FeatureUnlock_16960_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 3 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 3·Normal"
   },
   FeatureUnlock_16961_FeatureName = {
     Text = "Voyage ultra : fissure de rotation"
@@ -292,7 +313,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Chaîne de ténèbres"
   },
   FeatureUnlock_16964_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 3 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 3·Normal"
   },
   FeatureUnlock_16965_FeatureName = {
     Text = "Dissolution du pacte secret"
@@ -314,7 +335,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Montagnes du Désordre"
   },
   FeatureUnlock_16969_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 4 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 4·Normal"
   },
   FeatureUnlock_16970_FeatureName = {
     Text = "Royaume sans lumière"
@@ -326,7 +347,7 @@ local Text_FeatureUnlock = readonly({
     Text = "<FeatureUnlockTitle: Royaume sombre ouvert>\n\n<FeatureUnlockDesc: Cherchez la vérité dans l'obscurité.\nLe gardien peut envoyer des équipes de différents royaumes défier pour obtenir des récompenses généreuses.>"
   },
   FeatureUnlock_16971_FeatureName = {
-    Text = "\"Opération Investigation\" Chapitre 5 · Folie"
+    Text = "«Opération d'investigation» Chapitre 5 · folie"
   },
   FeatureUnlock_16971_LockTip = {Text = "À suivre"},
   FeatureUnlock_16971_UnlockDesc = {
@@ -342,17 +363,17 @@ local Text_FeatureUnlock = readonly({
     Text = "<FeatureUnlockTitle:Plongée dans l'illusion maintenant ouverte>\n\n<FeatureUnlockDesc:C'est un ancien rêve des hautes entités.\nPendant l'infiltration, le gardien du secret doit surmonter la pression élevée de la résonance négative. Chaque jour, différents défis attendent d'être relevés.>"
   },
   FeatureUnlock_16973_FeatureName = {
-    Text = "\"Opération Investigation\" Chapitre 3 · Folie"
+    Text = "«Opération d'investigation» Chapitre 3 · folie"
   },
   FeatureUnlock_16973_LockTip = {Text = "À suivre"},
   FeatureUnlock_16973_UnlockDesc = {
     Text = "<FeatureUnlockTitle: Action d'investigation « Attention aux chiens »· Difficulté folie désormais ouverte>"
   },
   FeatureUnlock_16977_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 4"
+    Text = "«Opération d'investigation» Chapitre 4"
   },
   FeatureUnlock_16977_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 3 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 3·Normal"
   },
   FeatureUnlock_16977_UnlockDesc = {
     Text = "<FeatureUnlockTitle: Action d'investigation « Au silence » désormais ouverte>\n\n<FeatureUnlockDesc: L'institut de santé mentale de Rahi ne sera pas un foyer heureux. Pour lever le voile de l'illusion, l'enquêteur doit y plonger profondément…>"
@@ -361,13 +382,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Musée Hanté"
   },
   FeatureUnlock_16978_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 2 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 2·Normal"
   },
   FeatureUnlock_16979_FeatureName = {
-    Text = "\"Opération Investigation\" Chapitre 5"
+    Text = "«Opération d'investigation» Chapitre 5"
   },
   FeatureUnlock_16979_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 4 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 4·Normal"
   },
   FeatureUnlock_16979_UnlockDesc = {
     Text = "<FeatureUnlockTitle:L'enquête opération \"L'œil de la tempête\" est ouverte>\n\n<FeatureUnlockDesc:Un bateau inconnu, une jeune fille inconnue, un ennemi inconnu. Flottant en mer, ce qui attend les enquêteurs est une lutte contre le destin…>"
@@ -385,7 +406,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Maîtrise de Royaume"
   },
   FeatureUnlock_16981_LockTip = {
-    Text = "Complète \"Investigation\" 1-5·Normal pour débloquer"
+    Text = "Débloqué après avoir terminé Scénario principal 1-5 : Normal"
   },
   FeatureUnlock_16982_FeatureName = {
     Text = "Le secret des cires"
@@ -394,13 +415,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 3-10·Normal"
   },
   FeatureUnlock_16983_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_16984_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 6"
+    Text = "«Opération d'investigation» Chapitre 6"
   },
   FeatureUnlock_16984_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 5 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 5·Normal"
   },
   FeatureUnlock_16984_UnlockDesc = {
     Text = "<FeatureUnlockTitle: Action d'investigation « Étoiles tordues » désormais ouverte>\n\n<FeatureUnlockDesc: Le Sonaniel est l'île crétoise mobile, portant l'espoir de tous d'atteindre l'autre rive et la liberté…>"
@@ -415,7 +436,7 @@ local Text_FeatureUnlock = readonly({
     Text = "<FeatureUnlockTitle: Tabou des écritures désormais ouvert>\n\n<FeatureUnlockDesc: À l'époque des ténèbres, ces symboles étaient interdits de transcription.\nRemontez aux racines du tabou et obtenez davantage de ensembles de pacte.>"
   },
   FeatureUnlock_16986_FeatureName = {
-    Text = "\"Opération Investigation\" Chapitre 6 · Folie"
+    Text = "«Opération d'investigation» Chapitre 6 · folie"
   },
   FeatureUnlock_16986_LockTip = {Text = "À suivre"},
   FeatureUnlock_16986_UnlockDesc = {
@@ -425,10 +446,10 @@ local Text_FeatureUnlock = readonly({
     Text = "Repaire des vers"
   },
   FeatureUnlock_16988_LockTip = {
-    Text = "Niveau d'enquête 20 débloqué"
+    Text = "Niveau de Gardien 20"
   },
   FeatureUnlock_16989_FeatureName = {
-    Text = "\"Opération Investigation\" Chapitre 2 · Folie"
+    Text = "«Opération d'investigation» Chapitre 2 · folie"
   },
   FeatureUnlock_16989_LockTip = {Text = "À suivre"},
   FeatureUnlock_16989_UnlockDesc = {
@@ -460,25 +481,25 @@ local Text_FeatureUnlock = readonly({
     Text = "Cité de la Brume Étrange"
   },
   FeatureUnlock_16994_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 1 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 1·Normal"
   },
   FeatureUnlock_16996_FeatureName = {
     Text = "Poigne pieuse"
   },
   FeatureUnlock_16996_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 5 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 5·Normal"
   },
   FeatureUnlock_16998_FeatureName = {
     Text = "Ruines de Ponape"
   },
   FeatureUnlock_16998_LockTip = {
-    Text = "Niveau d'enquête 20 débloqué"
+    Text = "Niveau de Gardien 20"
   },
   FeatureUnlock_17000_FeatureName = {
     Text = ": Journal de croissance"
   },
   FeatureUnlock_17000_LockTip = {
-    Text = "Complète \"Investigation\" 1-5·Normal pour débloquer"
+    Text = "Débloqué après avoir terminé Scénario principal 1-5 : Normal"
   },
   FeatureUnlock_17001_FeatureName = {
     Text = "Entraînement intensif de folie (en développement)"
@@ -491,19 +512,16 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 1-2·Normal"
   },
   FeatureUnlock_17003_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 4 · Difficile"
+    Text = "«Opération d'investigation» Chapitre 4 · difficile"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "Débloqué après avoir terminé « Opération d'enquête » Chapitre 3·Difficile et Chapitre 4·Normal"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Action d'investigation « Au silence »· Difficulté difficile désormais ouverte>"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 3·Normal"
   },
   FeatureUnlock_17004_FeatureName = {
     Text = "Gorge de Schwarzschild"
   },
   FeatureUnlock_17004_LockTip = {
-    Text = "Niveau d'enquête 20 débloqué"
+    Text = "Niveau de Gardien 20"
   },
   FeatureUnlock_17005_FeatureName = {
     Text = "Interlude (en développement)"
@@ -521,7 +539,9 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17007_LockTip = {
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 1-13·Normal"
   },
-  FeatureUnlock_17008_FeatureName = {Text = "Curriculum"},
+  FeatureUnlock_17008_FeatureName = {
+    Text = "Registre des sujets"
+  },
   FeatureUnlock_17008_LockTip = {
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 1-11·Normal"
   },
@@ -535,13 +555,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 2-4·Normal"
   },
   FeatureUnlock_17010_LockTip = {
-    Text = "Débloqué après avoir terminé \"Ombres de la Ville de Pluie\" · Normal"
+    Text = "Débloqué après avoir terminé «Ombres de la ville de pluie»·Normal"
   },
   FeatureUnlock_17011_FeatureName = {
     Text = "Ombre hors des limites"
   },
   FeatureUnlock_17011_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 4 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 4·Normal"
   },
   FeatureUnlock_17012_FeatureName = {
     Text = "Bibliothèque"
@@ -577,7 +597,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 1-13·Normal"
   },
   FeatureUnlock_17017_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Ruines de dissolution : Matériaux d'amélioration débloqués>\n\n<FeatureUnlockDesc:Des images de vestiges provenant de divers Royaumes sont apparues dans les Ruines de dissolution. Enregistrez-les par écrit avant qu'elles ne se dispersent.>"
+    Text = "<FeatureUnlockTitle:Ruines de la Fusion : Matériaux de promotion débloqués>\n\n<FeatureUnlockDesc:Des images résiduelles des royaumes émergent dans les Ruines de la Fusion, enregistrez-les dans les écrits avant qu'elles ne se dispersent.>"
   },
   FeatureUnlock_17018_FeatureName = {
     Text = "Dégagement"
@@ -613,13 +633,10 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 2-12·Normal"
   },
   FeatureUnlock_17025_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 2 · Difficile"
+    Text = "«Opération d'investigation» Chapitre 2 · difficile"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération d'enquête\" 1-8·Difficile"
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Action d'investigation « Au nom de la sculpture de cire »· Difficulté difficile désormais ouverte>"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 1·Normal"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "Niveau d'enquête 35 débloqué"
@@ -649,7 +666,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Mer de Tempête"
   },
   FeatureUnlock_17033_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 6 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 6·Normal"
   },
   FeatureUnlock_17034_FeatureName = {
     Text = "Boîte aux lettres"
@@ -661,10 +678,10 @@ local Text_FeatureUnlock = readonly({
     Text = "Essaim chaotique"
   },
   FeatureUnlock_17035_LockTip = {
-    Text = "Niveau d'enquête 20 débloqué"
+    Text = "Niveau de Gardien 20"
   },
   FeatureUnlock_17035_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Dissolution Ruins : Matériaux de compétence débloqués>\n\n<FeatureUnlockDesc:Fatigué des épreuves banales, cette fois vous plongerez dans les profondeurs de la conscience au-delà des éons...\nUtilisez les caractéristiques des royaumes pour obtenir facilement les matériaux nécessaires à l'amélioration des compétences des Éveilleurs.>"
+    Text = "<FeatureUnlockTitle:Ruines de la Fusion : Matériaux de Compétences Débloqués>\n\n<FeatureUnlockDesc:Plongez au plus profond de la conscience qui transcende les âges...\nUtilisez les caractéristiques du Royaume pour obtenir les matériaux d'amélioration des Compétences de Corps Éveillé.>"
   },
   FeatureUnlock_17036_FeatureName = {Text = "Activité"},
   FeatureUnlock_17036_LockTip = {
@@ -680,19 +697,16 @@ local Text_FeatureUnlock = readonly({
     Text = "Terminer Prologue pour débloquer"
   },
   FeatureUnlock_17038_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 5 · Difficile"
+    Text = "«Opération d'investigation» Chapitre 5 · difficile"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "Débloqué après avoir terminé « Opération d'enquête » Chapitre 4·Difficile et Chapitre 5·Normal"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:L'enquête opération \"L'œil de la tempête\"·difficulté difficile est ouverte>"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 4·Normal"
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "Chant de l'Enfant Divin"
   },
   FeatureUnlock_17039_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 6 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 6·Normal"
   },
   FeatureUnlock_17040_FeatureName = {Text = "Archives"},
   FeatureUnlock_17040_LockTip = {
@@ -719,13 +733,10 @@ local Text_FeatureUnlock = readonly({
     Text = "<FeatureUnlockTitle:La fonction de transcription de la concordance est désormais ouverte>\n\n<FeatureUnlockDesc:Les scribes du Moyen Âge ont été condamnés à mort pour avoir transcrit des concordances, heureusement, vous vivez maintenant à une époque civilisée.\nLe gardien du secret peut choisir les types et les valeurs des attributs secondaires à modifier lors du renforcement de la concordance.\nLa transcription n'affecte ni les types ni les valeurs des attributs principaux de la concordance.>"
   },
   FeatureUnlock_17044_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 3 · Difficile"
+    Text = "«Opération d'investigation» Chapitre 3 · difficile"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "Débloqué après avoir terminé «Opération d'enquête» 3-5·Normal et Chapitre 2·Difficile"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Action d'investigation « Attention aux chiens »· Difficulté difficile désormais ouverte>"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 2·Normal"
   },
   FeatureUnlock_17045_FeatureName = {
     Text = "Démontage de la roulette du destin"
@@ -737,7 +748,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Rapport de mission"
   },
   FeatureUnlock_17046_LockTip = {
-    Text = "Complète \"Investigation\" 1-5·Normal pour débloquer"
+    Text = "Débloqué après avoir terminé Scénario principal 1-5 : Normal"
   },
   FeatureUnlock_17047_FeatureName = {
     Text = "Résidu trouble"
@@ -770,7 +781,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Complétez la mare de carne - Fissure VIII pour déverrouiller"
   },
   FeatureUnlock_17052_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_17053_FeatureName = {
     Text = "Échange de phase"
@@ -785,7 +796,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 3-2·Normal"
   },
   FeatureUnlock_17054_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Phase de Piégeage Maintenant Déverrouillée>\n\n<FeatureUnlockDesc:Lorsque différentes phases d'argent commencent à interagir et à s'entrelacer, elles détermineront un seul vainqueur.\nCe mode est une fonctionnalité de jeu supplémentaire fournie par le jeu. Dans la quête d'un environnement de jeu plus intéressant et équilibré, la disponibilité des cartes et l'expérience de jeu globale peuvent subir des changements significatifs chaque saison. Veuillez investir des ressources dans ce mode avec prudence.>"
+    Text = "<FeatureUnlockTitle:Échecs de Phase maintenant disponible>\n\n<FeatureUnlockDesc:Lorsque les différentes phases de l'Argent commencent à interagir, elles détermineront un unique vainqueur.\nCe mode est un ajout au jeu : les mécaniques peuvent changer chaque saison.\nVeuillez investir des ressources dans ce mode avec prudence.>"
   },
   FeatureUnlock_17055_FeatureName = {
     Text = "Échange de matériaux"
@@ -794,18 +805,18 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 3-10·Normal"
   },
   FeatureUnlock_17056_FeatureName = {
-    Text = "\"Opération Investigation\" · Folie"
+    Text = "«Opération d'investigation» · folie"
   },
   FeatureUnlock_17056_LockTip = {Text = "À suivre"},
   FeatureUnlock_17056_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:\"Opération d'Investigation\" · Difficulté Folie débloquée>"
+    Text = "<FeatureUnlockTitle:«opération d'investigation»· difficulté de folie débloquée>"
   },
   FeatureUnlock_17057_LockTip = {
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 1-2·Normal"
   },
   FeatureUnlock_17058_FeatureName = {Text = ": Succès"},
   FeatureUnlock_17058_LockTip = {
-    Text = "Complète \"Investigation\" 1-5·Normal pour débloquer"
+    Text = "Débloqué après avoir terminé Scénario principal 1-5 : Normal"
   },
   FeatureUnlock_17059_LockTip = {
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 1-2·Normal"
@@ -835,7 +846,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 2-4·Normal"
   },
   FeatureUnlock_17064_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 1"
+    Text = "«Opération d'investigation» Chapitre 1"
   },
   FeatureUnlock_17065_FeatureName = {
     Text = "Héritage des profondeurs · Interstice"
@@ -844,7 +855,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 2-4·Normal"
   },
   FeatureUnlock_17066_FeatureName = {
-    Text = "\"Opération Investigation\" Chapitre 4 · Folie"
+    Text = "«Opération d'investigation» Chapitre 4 · folie"
   },
   FeatureUnlock_17066_LockTip = {Text = "À suivre"},
   FeatureUnlock_17066_UnlockDesc = {
@@ -857,34 +868,28 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 2-4·Normal"
   },
   FeatureUnlock_17068_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 1 · Difficile"
-  },
-  FeatureUnlock_17068_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération d'enquête\" 3-5·Normal"
+    Text = "«Opération d'investigation» Chapitre 1 · difficile"
   },
   FeatureUnlock_17069_FeatureName = {
-    Text = "\"Opération Investigation\" · Difficile"
+    Text = "«Opération d'investigation» · difficile"
   },
   FeatureUnlock_17069_LockTip = {
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 3-5·Normal"
   },
   FeatureUnlock_17069_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:\"Opération d'Investigation\" · Difficulté Difficile débloquée>"
+    Text = "<FeatureUnlockTitle: «opération d'investigation»· difficulté difficile débloquée>"
   },
   FeatureUnlock_17070_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 6 · Difficile"
+    Text = "«Opération d'investigation» Chapitre 6 · difficile"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "Débloqué après avoir terminé « Opération d'enquête » chapitre 5·Difficile et chapitre 6·Normal"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Action d'investigation « Étoiles tordues »· Difficulté difficile désormais ouverte>"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 5·Normal"
   },
   FeatureUnlock_17071_FeatureName = {
     Text = "Bateau des Mers Sombres"
   },
   FeatureUnlock_17071_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 5 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 5·Normal"
   },
   FeatureUnlock_17072_FeatureName = {
     Text = "Larmes de poupée"
@@ -893,7 +898,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 3-10·Normal"
   },
   FeatureUnlock_17073_FeatureName = {
-    Text = "\"Opération Investigation\" Chapitre 1 · Folie"
+    Text = "«Opération d'investigation» Chapitre 1 · folie"
   },
   FeatureUnlock_17073_LockTip = {Text = "À suivre"},
   FeatureUnlock_17074_FeatureName = {
@@ -903,7 +908,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Niveau d'enquête 15 débloqué, deuxième roue de destin équipée"
   },
   FeatureUnlock_17074_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Deuxième Roue du Destin Débloquée>\n\n<FeatureUnlockDesc:Équipez une deuxième Roue aux Éveilleurs dans l'interface de la Roue. Maximum une Roue de rareté SSR par Éveilleur. \nDes combinaisons stratégiques peuvent grandement améliorer les capacités des Éveilleurs.>"
+    Text = "<FeatureUnlockTitle:Deuxième Roue du Destin Débloquée>\n\n<FeatureUnlockDesc:Équipez une deuxième Roue du Destin pour les Corps éveillés.\nUn Corps éveillé ne peut équiper qu'une seule Roue du Destin de rareté SSR.\nUne combinaison stratégique peut considérablement améliorer les capacités.>"
   },
   FeatureUnlock_17075_FeatureName = {Text = "Envoyer"},
   FeatureUnlock_17075_LockTip = {
@@ -913,19 +918,19 @@ local Text_FeatureUnlock = readonly({
     Text = "<FeatureUnlockTitle:Mission de déploiement débloquée>\n\n<FeatureUnlockDesc:Petites missions entre les enquêtes et les cours.\nDéployez des éveillés pour obtenir des cœurs d'argent et divers matériaux.>"
   },
   FeatureUnlock_20225_LockTip = {
-    Text = "Débloquer après avoir terminé \"Mort de la Sculpture\"·Normal"
+    Text = "Débloqué après avoir terminé «La mort de la sculpture»·Normal"
   },
   FeatureUnlock_20226_LockTip = {
     Text = "Non disponible pour l'instant"
   },
   FeatureUnlock_20227_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_20455_LockTip = {
-    Text = "Débloqué après avoir terminé \"Le Souhait du Chevalier\" · Normal"
+    Text = "Débloqué après avoir terminé «Le souhait du chevalier»·Normal"
   },
   FeatureUnlock_20456_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_20457_LockTip = {
     Text = "Non disponible pour l'instant"
@@ -937,7 +942,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Non disponible pour l'instant"
   },
   FeatureUnlock_20460_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_20461_LockTip = {
     Text = "Débloqué après avoir terminé \"Seigneur pâle\"·Normal"
@@ -946,7 +951,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Non disponible pour l'instant"
   },
   FeatureUnlock_20463_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_20785_FeatureName = {
     Text = "Échange d'enquête"
@@ -1003,7 +1008,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Non disponible pour l'instant"
   },
   FeatureUnlock_23701_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_24502_LockTip = {
     Text = "Débloqué après avoir terminé \"Louange des roses\"·Normal"
@@ -1012,7 +1017,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Non disponible pour l'instant"
   },
   FeatureUnlock_24504_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_25070_LockTip = {
     Text = "Débloqué après avoir terminé \"À un pas\"·Normal"
@@ -1021,7 +1026,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Non disponible pour l'instant"
   },
   FeatureUnlock_25072_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_25256_FeatureName = {
     Text = "Zone Interdite de Catastrophe de Fusion"
@@ -1039,7 +1044,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Opération d'enquête\" 1-10 ·Normal"
   },
   FeatureUnlock_36165_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_36166_LockTip = {
     Text = "Débloqué après avoir terminé \"Comme d'habitude\"·Normal"
@@ -1054,7 +1059,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Fête brûlante\"·Normal"
   },
   FeatureUnlock_36630_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_38850_FeatureName = {
     Text = "La Boîte aux Trésors de Wanda"
@@ -1072,7 +1077,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Chute du géant\"·Normal"
   },
   FeatureUnlock_43520_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_44550_FeatureName = {Text = "Salvador"},
   FeatureUnlock_44568_LockTip = {
@@ -1082,25 +1087,25 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Couleur du sang\"·Normal"
   },
   FeatureUnlock_44570_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_44700_LockTip = {
-    Text = "Déverrouillé après avoir terminé \"Tuer par Jalousie\" dans le \"Dossier Spécial : La Couleur du Sang\""
+    Text = "Dans «Dossier spécial : La couleur du sang», déverrouillez après avoir terminé «Tuer par jalousie»"
   },
   FeatureUnlock_44701_LockTip = {
-    Text = "Déverrouillé après avoir terminé \"Rassasier la Faim\" dans le \"Dossier Spécial : La Couleur du Sang\""
+    Text = "Dans «Dossier spécial : La couleur du sang», déverrouillez après avoir terminé «Remplir l'estomac affamé»"
   },
   FeatureUnlock_44702_LockTip = {
-    Text = "Déverrouillé après avoir terminé \"Symbole Sanglant\" dans le \"Dossier Spécial : La Couleur du Sang\""
+    Text = "Dans «Dossier spécial : La couleur du sang», déverrouillez après avoir terminé «Le symbole sanglant»"
   },
   FeatureUnlock_44703_LockTip = {
-    Text = "Déverrouillé après avoir terminé \"Purification des Péchés\" dans le \"Dossier Spécial : La Couleur du Sang\""
+    Text = "Dans «Dossier spécial : La couleur du sang», déverrouillez après avoir terminé «Purifier le péché»"
   },
   FeatureUnlock_44704_LockTip = {
-    Text = "Déverrouillé après avoir terminé \"Enflammer l'Espoir Blanc\" dans le \"Dossier Spécial : La Couleur du Sang\""
+    Text = "Dans «Dossier spécial : La couleur du sang», déverrouillez après avoir terminé «Allumer l'espoir blanc»"
   },
   FeatureUnlock_46186_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_46187_LockTip = {
     Text = "Compléter \"Fission tranquille\"·normal et déverrouiller"
@@ -1127,25 +1132,22 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé « conte d'ombre » dans « dossier spécial : fission de tranquillité »"
   },
   FeatureUnlock_48920_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 7"
+    Text = "«Opération d'investigation» Chapitre 7"
   },
   FeatureUnlock_48920_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 6 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 6·Normal"
   },
   FeatureUnlock_48920_UnlockDesc = {
     Text = "<FeatureUnlockTitle: Action d'investigation « Rivière du désir » désormais ouverte>\n\n<FeatureUnlockDesc: La rivière sacrée de Karage, dans le nord de l'Elmwashi, nourrit le passé et l'avenir des peuples nomades Aralan…>"
   },
   FeatureUnlock_48921_FeatureName = {
-    Text = "\"Opération d'Investigation\" Chapitre 7 · Difficile"
+    Text = "«Opération d'investigation» Chapitre 7 · difficile"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "Débloquer après avoir terminé \"Opération\" Chapitre 6 · Difficile et Chapitre 7 · Normal"
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Action d'investigation « Rivière du désir »· Difficulté difficile désormais ouverte>"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 6·Normal"
   },
   FeatureUnlock_48922_FeatureName = {
-    Text = "\"Opération Investigation\" Chapitre 7 · Folie"
+    Text = "«Opération d'investigation» Chapitre 7 · folie"
   },
   FeatureUnlock_48922_LockTip = {Text = "À suivre"},
   FeatureUnlock_48922_UnlockDesc = {
@@ -1155,13 +1157,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Restes du désert de sable"
   },
   FeatureUnlock_49170_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 7 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 7·Normal"
   },
   FeatureUnlock_49171_FeatureName = {
     Text = "Mur des sables désolés"
   },
   FeatureUnlock_49171_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 7 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 7·Normal"
   },
   FeatureUnlock_49205_FeatureName = {
     Text = "Essai de l'éveillé"
@@ -1252,7 +1254,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Fureur de procréation"
   },
   FeatureUnlock_49567_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" 7-3 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»7-3·Normal"
   },
   FeatureUnlock_49567_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Ferveur de reproduction débloquée>\n\n<FeatureUnlockDesc:Sous l'influence de forces mystérieuses, les éveillés sont en état de \"Ferveur de reproduction\"... Soyez prudents, gardiens !>"
@@ -1264,31 +1266,31 @@ local Text_FeatureUnlock = readonly({
     Text = "Histoire magie·copie lumière"
   },
   FeatureUnlock_51256_LockTip = {
-    Text = "Débloqué après avoir complété \"Le Pouvoir d'Andy Johnson\" dans le \"Registre Spécial : La Magie des Histoires\""
+    Text = "Dans «Dossier spécial : La magie des histoires», déverrouillez après avoir terminé «La force d'Andy Johnson»"
   },
   FeatureUnlock_51257_LockTip = {
-    Text = "Débloqué après avoir complété \"À la Recherche des Histoires\" dans le \"Registre Spécial : La Magie des Histoires\""
+    Text = "Dans «Dossier spécial : La magie des histoires», déverrouillez après avoir terminé «À la recherche de l'histoire»"
   },
   FeatureUnlock_51258_LockTip = {
-    Text = "Débloquer après avoir terminé \"Générosité du Marchand\" dans \"Dossier de Tâche : Magie de l'Histoire\""
+    Text = "Dans «Dossier spécial : La magie des histoires», déverrouillez après avoir terminé «La générosité du marchand»"
   },
   FeatureUnlock_51259_LockTip = {
-    Text = "Débloqué après avoir complété \"La Personne la Plus Rappelée\" dans le \"Registre Spécial : La Magie des Histoires\""
+    Text = "Dans «Dossier spécial : La magie des histoires», déverrouillez après avoir terminé «La personne la plus nostalgique»"
   },
   FeatureUnlock_51260_LockTip = {
-    Text = "Débloquer après avoir terminé \"Meilleure Fleur\" dans \"Dossier de Tâche : La Magie des Histoires\""
+    Text = "Dans «Dossier spécial : La magie des histoires», déverrouillez après avoir terminé «La meilleure fleur»"
   },
   FeatureUnlock_51261_LockTip = {
-    Text = "Débloqué après avoir complété \"La Plus Parfaite Fin\" dans le \"Registre Spécial : La Magie des Histoires\""
+    Text = "Dans «Dossier spécial : La magie des histoires», déverrouillez après avoir terminé «La fin parfaite»"
   },
   FeatureUnlock_51262_LockTip = {
-    Text = "Débloquer après avoir terminé \"La Plus Grande Illusion\" dans \"Dossier de Tâche : Magie de l'Histoire\""
+    Text = "Dans «Dossier spécial : La magie des histoires», déverrouillez après avoir terminé «La plus grande illusion»"
   },
   FeatureUnlock_51263_LockTip = {
-    Text = "Débloqué après avoir complété \"La Plus Parfaite Fin\" dans le \"Registre Spécial : La Magie des Histoires\""
+    Text = "Dans «Dossier spécial : La magie des histoires», déverrouillez après avoir terminé «La fin parfaite»"
   },
   FeatureUnlock_51264_LockTip = {
-    Text = "Débloqué après avoir complété \"La Plus Parfaite Fin\" dans le \"Registre Spécial : La Magie des Histoires\""
+    Text = "Dans «Dossier spécial : La magie des histoires», déverrouillez après avoir terminé «La fin parfaite»"
   },
   FeatureUnlock_51757_FeatureName = {
     Text = "Monde des Rêves Étranges"
@@ -1297,7 +1299,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Terminer Prologue pour débloquer"
   },
   FeatureUnlock_51759_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_54118_FeatureName = {
     Text = "Avec le livre de la rose"
@@ -1306,7 +1308,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Avant que le jardin ne se fane"
   },
   FeatureUnlock_55458_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_55459_LockTip = {
     Text = "Débloqué après avoir terminé \"Demeure des roses\"·Normal"
@@ -1321,7 +1323,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Bonne chasse !\"·Normal"
   },
   FeatureUnlock_57709_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_57710_LockTip = {
     Text = "Non disponible pour l'instant"
@@ -1330,7 +1332,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Débloqué après avoir terminé \"Retour à Elworth\"·Normal"
   },
   FeatureUnlock_57714_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_58025_FeatureName = {
     Text = "Murphy s'étira"
@@ -1363,43 +1365,37 @@ local Text_FeatureUnlock = readonly({
     Text = "Événement de réplique 24"
   },
   FeatureUnlock_58907_FeatureName = {
-    Text = "\"Opération Investigation\" Chapitre 8"
+    Text = "«Opération d'investigation» Chapitre 8"
   },
   FeatureUnlock_58907_LockTip = {
-    Text = "Débloqué après avoir terminé \"Opération Investigation\" Chapitre 7 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 7·Normal"
   },
   FeatureUnlock_58907_UnlockDesc = {
     Text = "<FeatureUnlockTitle: Action d'investigation « Symphonie finale » désormais ouverte>\n\n<FeatureUnlockDesc: Entrez. Asseyez-vous en silence. Attendez. Désirez.\nLa baguette se lève délicatement. Êtes-vous prêt à écouter les secrets les plus profonds de cet univers ? >"
   },
   FeatureUnlock_58908_FeatureName = {
-    Text = "\"Opération\" Finale"
+    Text = "«Opération d'enquête» dernier chapitre"
   },
   FeatureUnlock_58908_LockTip = {
-    Text = "Débloquer après avoir terminé \"Opération\" Chapitre 8 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 8·Normal"
   },
   FeatureUnlock_58908_UnlockDesc = {
     Text = "<FeatureUnlockTitle: Mission d'enquête « Rêve long accompli » désormais ouverte>\n\n<FeatureUnlockDesc: Il a fait un long rêve. \nIl a rêvé de dieux et d'étoiles, de poussières évoluant en civilisation, puis redevenant poussières. \nIl a rêvé de haine et d'amour, de plaisir et de peur. \nIl s'est réveillé de son rêve. Tout dans le rêve n'a jamais existé.>"
   },
   FeatureUnlock_58909_FeatureName = {
-    Text = "\"Opération\" Finale · Difficile"
+    Text = "«Opération d'enquête» dernier chapitre · difficile"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "Compléter le Chapitre 8 de l'« Opération » en difficulté Difficile et le Chapitre 9 en difficulté Normale pour débloquer"
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Action d'investigation « Au crépuscule des rêves »· Difficulté difficile désormais ouverte>"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 8·Normal"
   },
   FeatureUnlock_58911_FeatureName = {
-    Text = "\"Opération Investigation\" Chapitre 8 · Difficile"
+    Text = "«Opération d'investigation» Chapitre 8 · difficile"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "Débloqué après avoir terminé « Opération d'enquête » Chapitre 7·Difficile et Chapitre 8·Normal"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Action d'investigation « Symphonie finale »· Difficulté difficile désormais ouverte>"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 7·Normal"
   },
   FeatureUnlock_58912_FeatureName = {
-    Text = "\"Opération Investigation\" Chapitre 8 · Folie"
+    Text = "«Opération d'investigation» Chapitre 8 · folie"
   },
   FeatureUnlock_58912_LockTip = {Text = "À suivre"},
   FeatureUnlock_58912_UnlockDesc = {
@@ -1409,16 +1405,16 @@ local Text_FeatureUnlock = readonly({
     Text = "Fissure primordiale"
   },
   FeatureUnlock_58913_LockTip = {
-    Text = "Débloquer après avoir terminé \"Opération\" Chapitre 8 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 8·Normal"
   },
   FeatureUnlock_58914_FeatureName = {
     Text = "Marée du Bassin Noir"
   },
   FeatureUnlock_58914_LockTip = {
-    Text = "Débloquer après avoir terminé \"Opération\" Chapitre 8 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 8·Normal"
   },
   FeatureUnlock_58915_FeatureName = {
-    Text = "\"Opération\" Finale · Folie"
+    Text = "«Opération d'enquête» dernier chapitre · folie"
   },
   FeatureUnlock_58915_LockTip = {Text = "À suivre"},
   FeatureUnlock_58915_UnlockDesc = {
@@ -1435,9 +1431,6 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_68887_FeatureName = {
     Text = "Activité Clémentine"
-  },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "Événement Genèse Tulu"
   },
   FeatureUnlock_68889_FeatureName = {
     Text = "Événement Tulu"
@@ -1462,13 +1455,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Pas de collection associée"
   },
   FeatureUnlock_71851_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_72031_FeatureName = {
     Text = "«Opération d'investigation» - Chapitre 1 · Étoile"
   },
   FeatureUnlock_72031_LockTip = {
-    Text = "Débloquer après avoir terminé \"Opération\" Chapitre 9 · Normal"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 9·Normal"
   },
   FeatureUnlock_72031_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Action d'investigation « L'heure des étoiles en position droite · Brouillard sur la ville » est ouverte>\n\n<FeatureUnlockDesc:La poussière s'agite entre chaque respiration, le soleil fané peine à percer>"
@@ -1483,10 +1476,7 @@ local Text_FeatureUnlock = readonly({
     Text = "«Opération d'investigation» - Chapitre 1 · Étoile · Difficile"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "Débloqué après avoir terminé « Opération d'enquête » Épisode 1·Normal de la série « Étoiles »"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Action d'investigation « Retour à la Cité brumeuse »· Difficulté difficile désormais ouverte>"
+    Text = "Débloqué après avoir terminé «Opération d'enquête»Chapitre 9·Normal"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "Événement spécial Murphy"
@@ -1498,13 +1488,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Non disponible pour l'instant"
   },
   FeatureUnlock_74241_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_74337_FeatureName = {
     Text = "Inversion de l'activité du tour"
   },
   FeatureUnlock_74341_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_74348_FeatureName = {
     Text = "Événement de réplique de Salvador"
@@ -1543,10 +1533,7 @@ local Text_FeatureUnlock = readonly({
     Text = "«Opération d'investigation» - Chapitre 2 · Étoile · difficulté élevée"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "Débloqué après avoir terminé « Opération d'enquête » du récit « Étoiles » Chapitre 1·Difficile et Chapitre 2·Normal"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Action d'investigation « Métamorphose »· Difficulté difficile désormais ouverte>"
+    Text = "Débloqué après avoir terminé « Opération d'enquête » Épisode 1·Normal de la série « Étoiles »"
   },
   FeatureUnlock_80318_FeatureName = {
     Text = "«Opération d'investigation» - Chapitre 2 · Étoile"
@@ -1564,10 +1551,10 @@ local Text_FeatureUnlock = readonly({
     Text = "Activité Kepsante"
   },
   FeatureUnlock_84356_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_88941_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_88942_FeatureName = {
     Text = "Activité Castor"
@@ -1600,13 +1587,10 @@ local Text_FeatureUnlock = readonly({
     Text = "«Opération d'investigation» - Chapitre 3 · Étoile · difficulté"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "Débloqué après avoir terminé « Opération d'enquête » de la série « Étoiles » Chapitre 2·Difficile et Chapitre 3·Normal"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Action d'investigation « Banquet »· Difficulté difficile désormais ouverte>"
+    Text = "Débloqué après avoir terminé « Opération d'enquête » du récit « Étoiles » Chapitre 2·Normal"
   },
   FeatureUnlock_91238_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_91239_FeatureName = {
     Text = "Activité de Rome"
@@ -1615,16 +1599,16 @@ local Text_FeatureUnlock = readonly({
     Text = "Événement spécial de l'été - Première partie"
   },
   FeatureUnlock_94857_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_95783_FeatureName = {
     Text = "Événement Dulcain"
   },
   FeatureUnlock_97143_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_97144_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_97145_FeatureName = {
     Text = "Événement Kattygala"
@@ -1636,7 +1620,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Événement de la Genèse Dame des fonds marins"
   },
   FeatureUnlock_97894_LockTip = {
-    Text = "<Posse:Débloqué après avoir terminé l’「opération」2-9·normal>"
+    Text = "<Posse:Débloqué après avoir terminé l’« opération »2-9·normal>"
   },
   FeatureUnlock_97895_FeatureName = {
     Text = "Deuxième partie de l'événement estival spécial"

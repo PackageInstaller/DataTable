@@ -199,10 +199,10 @@ local Text_ItemGets = readonly({
     Text = "“Ermittlungsoperation“Sternekapitel Kapitel 4"
   },
   ItemGets_120498_Desc = {
-    Text = "\"Multidimensionaler Verbindung\" Die Taufe von Silber und Blut"
+    Text = "„Multidimensionale Verbindung\"Die Taufe von Silber und Blut"
   },
   ItemGets_120499_Desc = {
-    Text = "Klarer multidimensionaler Verbindung - Die Taufe von Silber und Blut"
+    Text = "Abgeschlossen der multidimensionalen Verbindung - Die Taufe von Silber und Blut"
   },
   ItemGets_120992_Desc = {
     Text = "Abschluss von Spezialeinsatzprotokoll - Sternenmelodie"
@@ -215,74 +215,72 @@ local Text_ItemGets = readonly({
     Text = "Mouchette probiert aus"
   },
   ItemGets_123347_Desc = {Text = "Ryker-Test"},
-  ItemGets_125369_Desc = {
-    Text = "Xu Prüfung"
-  },
+  ItemGets_125369_Desc = {Text = "Xu-Demo"},
   ItemGets_125874_Desc = {
-    Text = "„24“ Chaos-Test"
+    Text = "„24\"Chaos-Demo"
   },
   ItemGets_125877_Desc = {
-    Text = "Hauptquest erster Abschluss - Astral Reign Kapitel 5"
+    Text = "Hauptquest erster Abschluss - Sternekapitel Kapitel 5"
   },
   ItemGets_126367_Desc = {
-    Text = "Astral Reign: Normal 5-6"
+    Text = "Normaler Sternekapitel 5-6"
   },
   ItemGets_126368_Desc = {
-    Text = "Astral Reign: Normal 5-1"
+    Text = "Normaler Sternekapitel 5-1"
   },
   ItemGets_126369_Desc = {
-    Text = "Astral Reign: Normal 5-9"
+    Text = "Normaler Sternekapitel 5-9"
   },
   ItemGets_126370_Desc = {
-    Text = "„Ermittlung“ Astralherrschaft Kapitel 5"
+    Text = "„Ermittlungsaktion\"Sternekapitel Kapitel 5"
   },
   ItemGets_126371_Desc = {
-    Text = "Astral Reign: Normal 5-2"
+    Text = "Normaler Sternekapitel 5-2"
   },
   ItemGets_126372_Desc = {
-    Text = "Astral Reign: Normal 5-12"
+    Text = "Normaler Sternekapitel 5-12"
   },
   ItemGets_126373_Desc = {
-    Text = "Astral Reign: Normal 5-14"
+    Text = "Normaler Sternekapitel 5-14"
   },
   ItemGets_126374_Desc = {
-    Text = "Astral Reign: Normal 5-8"
+    Text = "Normaler Sternekapitel 5-8"
   },
   ItemGets_126375_Desc = {
-    Text = "Astrale Herrschaft: Normal 5-15"
+    Text = "Normaler Sternekapitel 5-15"
   },
   ItemGets_126376_Desc = {
-    Text = "Astral Herrschaft: Normal 5-16"
+    Text = "Normaler Sternekapitel 5-16"
   },
   ItemGets_126377_Desc = {
-    Text = "Astrale Herrschaft: Normal 5-3"
+    Text = "Normaler Sternekapitel 5-3"
   },
   ItemGets_126378_Desc = {
-    Text = "Astral Reign: Normal 5-5"
+    Text = "Normaler Sternekapitel 5-5"
   },
   ItemGets_126379_Desc = {
-    Text = "Astral Reign: Normal 5-11"
+    Text = "Normaler Sternekapitel 5-11"
   },
   ItemGets_126380_Desc = {
-    Text = "Astrale Herrschaft: Normal 5-13"
+    Text = "Normaler Sternekapitel 5-13"
   },
   ItemGets_126381_Desc = {
-    Text = "Astrale Herrschaft: Normal 5-10"
+    Text = "Normaler Sternekapitel 5-10"
   },
   ItemGets_126382_Desc = {
-    Text = "Schwieriger Modus erster Abschluss - Astral Reign Kapitel 5"
+    Text = "Hauptlinie Schwierig Erstauflauf - Sternekapitel Kapitel 5"
   },
   ItemGets_126383_Desc = {
-    Text = "Astral Reign: Normal 5-7"
+    Text = "Normaler Sternekapitel 5-7"
   },
   ItemGets_126384_Desc = {
-    Text = "Astral Reign: Normal 5-4"
+    Text = "Normaler Sternekapitel 5-4"
   },
   ItemGets_127177_Desc = {
-    Text = "„Psyche Deepdive“ Flüstern hinter dem Ventilator"
+    Text = "„Bewusstseinsdrift\"Nachtgespräch unter dem Fächer"
   },
   ItemGets_127178_Desc = {
-    Text = "Löschen Sie Psyche Deepdive - Flüstern hinter dem Ventilator"
+    Text = "Abgeschlossen Bewusstseinsdrift - Nachtgespräch unter dem Fächer"
   },
   ItemGets_128102_Desc = {
     Text = "Rasender Freude-Express"
@@ -374,9 +372,6 @@ local Text_ItemGets = readonly({
   ItemGets_146380_Desc = {
     Text = "normaler Sternenkapitel 6-6"
   },
-  ItemGets_146982_Desc = {
-    Text = "Abgeschlossen Bewusstseinsdrift - Temporärer Text"
-  },
   ItemGets_147550_Desc = {
     Text = "Abgeschlossen Bewusstseinsdrift - Temporärer Text"
   },
@@ -386,80 +381,143 @@ local Text_ItemGets = readonly({
   ItemGets_147803_Desc = {
     Text = "Zerlege „Seelenrückverfolgungssplitter“"
   },
+  ItemGets_148891_Desc = {
+    Text = "Abgeschlossen: Bewusstseinstauchgang – Pentameron"
+  },
+  ItemGets_151451_Desc = {
+    Text = "Normaler Sternenkapitel 7–2"
+  },
+  ItemGets_151452_Desc = {
+    Text = "Normaler Sternenkapitel 7–6"
+  },
+  ItemGets_151453_Desc = {
+    Text = "Normaler Sternenkapitel 7–12"
+  },
+  ItemGets_151454_Desc = {
+    Text = "Normaler Sternenkapitel 7–13"
+  },
+  ItemGets_151455_Desc = {
+    Text = "Normaler Sternenkapitel 7–7"
+  },
+  ItemGets_151456_Desc = {
+    Text = "Normaler Sternenkapitel 7–9"
+  },
+  ItemGets_151457_Desc = {
+    Text = "Normaler Sternenkapitel 7–17"
+  },
+  ItemGets_151458_Desc = {
+    Text = "Erstauflauf der Hauptlinie – Sternenkapitel Kapitel 7"
+  },
+  ItemGets_151459_Desc = {
+    Text = "Normaler Sternenkapitel 7–5"
+  },
+  ItemGets_151460_Desc = {
+    Text = "Normaler Sternenkapitel 7–14"
+  },
+  ItemGets_151461_Desc = {
+    Text = "Normaler Sternenkapitel 7–16"
+  },
+  ItemGets_151462_Desc = {
+    Text = "Normaler Sternenkapitel 7–10"
+  },
+  ItemGets_151463_Desc = {
+    Text = "Normaler Sternenkapitel 7–8"
+  },
+  ItemGets_151464_Desc = {
+    Text = "Normaler Sternenkapitel 7–3"
+  },
+  ItemGets_151465_Desc = {
+    Text = "Normaler Sternenkapitel 7–15"
+  },
+  ItemGets_151466_Desc = {
+    Text = "Normaler Sternenkapitel 7–4"
+  },
+  ItemGets_151467_Desc = {
+    Text = "Normaler Sternenkapitel 7–11"
+  },
+  ItemGets_151468_Desc = {
+    Text = "Normaler Sternenkapitel 7–1"
+  },
+  ItemGets_151853_Desc = {
+    Text = "Tiefenblick in die Psyche: Die Tagebücher einer Prinzessin"
+  },
+  ItemGets_154062_Desc = {
+    Text = "Discord-Konto verbinden"
+  },
   ItemGets_17853_Desc = {
     Text = "Rosenskript-Jagd"
   },
   ItemGets_17854_Desc = {
-    Text = "Main Story Normal 5-14"
+    Text = "Hauptquest normal 5-14"
   },
   ItemGets_17855_Desc = {
-    Text = "Hauptgeschichte erste Klärung"
+    Text = "Hauptquest erster Abschluss"
   },
   ItemGets_17856_Desc = {
     Text = "Chaos-Cluster"
   },
   ItemGets_17857_Desc = {
-    Text = "Hauptgeschichte Sternebewertung - Kapitel 6"
+    Text = "Hauptquest Sternebewertung - Kapitel 6"
   },
   ItemGets_17858_Desc = {
-    Text = "Erwecker Rad des Schicksals"
+    Text = "Erweckter Körper Schicksalsrad"
   },
   ItemGets_17859_Desc = {
     Text = "Materialherstellung"
   },
   ItemGets_17860_Desc = {
-    Text = "Erwecker Bündnis"
+    Text = "Wachkörper Bündnis"
   },
   ItemGets_17861_Desc = {
-    Text = "Hauptgeschichte Sternebewertung - Kapitel 1"
+    Text = "Hauptquest Sternebewertung - Kapitel 1"
   },
   ItemGets_17862_Desc = {
-    Text = "Hauptquest Normal 2-1"
+    Text = "Hauptquest normal 2-1"
   },
   ItemGets_17863_Desc = {
-    Text = "Main Story Normal 2-2"
+    Text = "Hauptquest normal 2-2"
   },
   ItemGets_17864_Desc = {
-    Text = "Hauptquest Normal 2-3"
+    Text = "Hauptquest normal 2-3"
   },
   ItemGets_17865_Desc = {
-    Text = "Hauptquest Normal 2-4"
+    Text = "Hauptquest normal 2-4"
   },
   ItemGets_17866_Desc = {
-    Text = "Hauptgeschichten-Erfolge"
+    Text = "Hauptquest Stufenleistung"
   },
   ItemGets_17867_Desc = {
-    Text = "Main Story Normal 2-6"
+    Text = "Hauptquest normal 2-6"
   },
   ItemGets_17868_Desc = {
-    Text = "Main Story Normal 2-7"
+    Text = "Hauptquest normal 2-7"
   },
   ItemGets_17869_Desc = {
-    Text = "Hauptquest Normal 2-8"
+    Text = "Hauptquest normal 2-8"
   },
   ItemGets_17870_Desc = {
-    Text = "Hauptquest Normal 2-9"
+    Text = "Hauptquest normal 2-9"
   },
   ItemGets_17871_Desc = {
-    Text = "Hauptgeschichte Normal 1-1"
+    Text = "Hauptquest normal 1-1"
   },
   ItemGets_17872_Desc = {
-    Text = "Hauptquest Normal 1-7"
+    Text = "Hauptquest normal 1-7"
   },
   ItemGets_17873_Desc = {
-    Text = "Hauptquest Normal 1-6"
+    Text = "Hauptquest normal 1-6"
   },
   ItemGets_17874_Desc = {
-    Text = "Hauptquest Normal 1-5"
+    Text = "Hauptquest normal 1-5"
   },
   ItemGets_17875_Desc = {
-    Text = "Main Story Normal 1-4"
+    Text = "Hauptquest normal 1-4"
   },
   ItemGets_17876_Desc = {
     Text = "Materialherstellung"
   },
   ItemGets_17877_Desc = {
-    Text = "Hauptquest Erste Vollbringung - Kapitel 1"
+    Text = "Hauptquest erster Abschluss - Kapitel 1"
   },
   ItemGets_17879_Desc = {
     Text = "Tiefseetauchen Austausch"
@@ -468,25 +526,25 @@ local Text_ItemGets = readonly({
     Text = "Hauptquest Normal 6-8"
   },
   ItemGets_17881_Desc = {
-    Text = "Hauptgeschichte Normal 6-9"
+    Text = "Hauptquest Normal 6-9"
   },
   ItemGets_17882_Desc = {
-    Text = "Main Story Normal 6-4"
+    Text = "Hauptquest Normal 6-4"
   },
   ItemGets_17883_Desc = {
-    Text = "Main Story Normal 6-5"
+    Text = "Hauptquest Normal 6-5"
   },
   ItemGets_17884_Desc = {
-    Text = "Main Story Normal 6-6"
+    Text = "Hauptquest Normal 6-6"
   },
   ItemGets_17885_Desc = {
-    Text = "Hauptgeschichte Normal 6-7"
+    Text = "Hauptquest Normal 6-7"
   },
   ItemGets_17886_Desc = {
-    Text = "Main Story Normal 6-1"
+    Text = "Hauptquest Normal 6-1"
   },
   ItemGets_17887_Desc = {
-    Text = "Main Story Normal 6-2"
+    Text = "Hauptquest Normal 6-2"
   },
   ItemGets_17888_Desc = {
     Text = "Hauptquest Normal 6-3"
@@ -495,22 +553,22 @@ local Text_ItemGets = readonly({
     Text = "Schicksalsrad zerlegen"
   },
   ItemGets_17890_Desc = {
-    Text = "Hauptquest Erste Vollbringung - Kapitel 4"
+    Text = "Hauptquest erster Abschluss - Kapitel 4"
   },
   ItemGets_17891_Desc = {
     Text = "Materialherstellung"
   },
   ItemGets_17892_Desc = {
-    Text = "Hauptgeschichte Sternebewertung"
+    Text = "Hauptquest Sternebewertung"
   },
   ItemGets_17893_Desc = {
-    Text = "Hauptquest Erste Vollbringung - Kapitel 6"
+    Text = "Hauptquest erster Abschluss - Kapitel 6"
   },
   ItemGets_17894_Desc = {
     Text = "Puppentränen"
   },
   ItemGets_17895_Desc = {
-    Text = "Hauptgeschichte Sternebewertung - Kapitel 2"
+    Text = "Hauptquest Sternebewertung - Kapitel 2"
   },
   ItemGets_17896_Desc = {Text = "Wurmhöhle"},
   ItemGets_17897_Desc = {
@@ -523,49 +581,49 @@ local Text_ItemGets = readonly({
     Text = "Sedimentation umtauschen"
   },
   ItemGets_17900_Desc = {
-    Text = "Hauptquest Schwer 3-10"
+    Text = "Hauptquest Schwierigkeit 3-10"
   },
   ItemGets_17901_Desc = {
-    Text = "Hauptquest Normal 5-13"
+    Text = "Hauptquest normal 5-13"
   },
   ItemGets_17902_Desc = {
-    Text = "Main Story Normal 5-12"
+    Text = "Hauptquest normal 5-12"
   },
   ItemGets_17903_Desc = {
-    Text = "Hauptquest Normal 5-11"
+    Text = "Hauptquest normal 5-11"
   },
   ItemGets_17904_Desc = {
-    Text = "Main Story Normal 5-10"
+    Text = "Hauptquest normal 5-10"
   },
   ItemGets_17905_Desc = {
-    Text = "Main Story Normal 4-10"
+    Text = "Hauptquest normal 4-10"
   },
   ItemGets_17906_Desc = {
-    Text = "Hauptquest Normal 4-11"
+    Text = "Hauptquest normal 4-11"
   },
   ItemGets_17907_Desc = {
-    Text = "Main Story Normal 4-12"
+    Text = "Hauptquest normal 4-12"
   },
   ItemGets_17908_Desc = {
-    Text = "Main Story Normal 4-13"
+    Text = "Hauptquest normal 4-13"
   },
   ItemGets_17909_Desc = {
-    Text = "Main Story Normal 4-14"
+    Text = "Hauptquest normal 4-14"
   },
   ItemGets_17910_Desc = {
-    Text = "Hauptquest Normal 4-15"
+    Text = "Hauptquest normal 4-15"
   },
   ItemGets_17911_Desc = {
-    Text = "Hauptquest Normal 4-16"
+    Text = "Hauptquest normal 4-16"
   },
   ItemGets_17912_Desc = {
-    Text = "Main Story Normal 6-12"
+    Text = "Hauptquest Normal 6-12"
   },
   ItemGets_17913_Desc = {
-    Text = "Main Story Normal 6-10"
+    Text = "Hauptquest Normal 6-10"
   },
   ItemGets_17914_Desc = {
-    Text = "Main Story Normal 6-11"
+    Text = "Hauptquest Normal 6-11"
   },
   ItemGets_17915_Desc = {
     Text = "Materialherstellung"
@@ -574,55 +632,55 @@ local Text_ItemGets = readonly({
     Text = "Wachsfiguren-Geheimnis"
   },
   ItemGets_17917_Desc = {
-    Text = "Main Story Normal 4-2"
+    Text = "Hauptquest normal 4-2"
   },
   ItemGets_17918_Desc = {
-    Text = "Main Story Normal 4-3"
+    Text = "Hauptquest normal 4-3"
   },
   ItemGets_17919_Desc = {
-    Text = "Main Story Normal 4-1"
+    Text = "Hauptquest normal 4-1"
   },
   ItemGets_17920_Desc = {
-    Text = "Hauptquest Normal 4-6"
+    Text = "Hauptquest normal 4-6"
   },
   ItemGets_17921_Desc = {
     Text = "Kosmische Überreste"
   },
   ItemGets_17922_Desc = {
-    Text = "Main Story Normal 4-4"
+    Text = "Hauptquest normal 4-4"
   },
   ItemGets_17923_Desc = {
-    Text = "Main Story Normal 4-5"
+    Text = "Hauptquest normal 4-5"
   },
   ItemGets_17924_Desc = {
-    Text = "Hauptgeschichte Schwer 4-12"
+    Text = "Hauptquest Schwierigkeit 4-12"
   },
   ItemGets_17925_Desc = {
-    Text = "Main Story Normal 4-8"
+    Text = "Hauptquest normal 4-8"
   },
   ItemGets_17926_Desc = {
-    Text = "Main Story Normal 4-9"
+    Text = "Hauptquest normal 4-9"
   },
   ItemGets_17927_Desc = {
     Text = "Trankanrührung"
   },
   ItemGets_17928_Desc = {
-    Text = "Hauptquest Normal 1-13"
+    Text = "Hauptquest normal 1-13"
   },
   ItemGets_17929_Desc = {
-    Text = "Main Story Normal 1-12"
+    Text = "Hauptquest normal 1-12"
   },
   ItemGets_17930_Desc = {
-    Text = "Hauptquest Normal 1-11"
+    Text = "Hauptquest normal 1-11"
   },
   ItemGets_17931_Desc = {
-    Text = "Hauptquest Normal 1-10"
+    Text = "Hauptquest normal 1-10"
   },
   ItemGets_17932_Desc = {
     Text = "Materialherstellung"
   },
   ItemGets_17933_Desc = {
-    Text = "Main Story Normal 1-14"
+    Text = "Hauptquest normal 1-14"
   },
   ItemGets_17935_Desc = {
     Text = "Materialherstellung"
@@ -630,9 +688,11 @@ local Text_ItemGets = readonly({
   ItemGets_17936_Desc = {
     Text = "Notizen: Missionsberichte"
   },
-  ItemGets_17937_Desc = {Text = "Lehrplan"},
+  ItemGets_17937_Desc = {
+    Text = "Themenprotokoll"
+  },
   ItemGets_17938_Desc = {
-    Text = "Hauptgeschichte Sternebewertung - Kapitel 3"
+    Text = "Hauptquest Sternebewertung - Kapitel 3"
   },
   ItemGets_17939_Desc = {
     Text = "Materialherstellung"
@@ -656,67 +716,67 @@ local Text_ItemGets = readonly({
     Text = "Erweckter Körper Upgrade"
   },
   ItemGets_17947_Desc = {
-    Text = "Hauptquest Schwer 1-8"
+    Text = "Hauptquest Schwierigkeit 1-8"
   },
   ItemGets_17948_Desc = {
-    Text = "Hauptquest Normal 3-9"
+    Text = "Hauptquest normal 3-9"
   },
   ItemGets_17949_Desc = {
-    Text = "Main Story Normal 3-8"
+    Text = "Hauptquest normal 3-8"
   },
   ItemGets_17950_Desc = {
-    Text = "Hauptquest Normal 3-5"
+    Text = "Hauptquest normal 3-5"
   },
   ItemGets_17951_Desc = {
-    Text = "Hauptquest Normal 3-4"
+    Text = "Hauptquest normal 3-4"
   },
   ItemGets_17952_Desc = {
-    Text = "Main Story Normal 3-7"
+    Text = "Hauptquest normal 3-7"
   },
   ItemGets_17953_Desc = {
-    Text = "Hauptquest Normal 3-6"
+    Text = "Hauptquest normal 3-6"
   },
   ItemGets_17954_Desc = {
-    Text = "Hauptgeschichte Normal 3-1"
+    Text = "Hauptquest normal 3-1"
   },
   ItemGets_17955_Desc = {
-    Text = "Hauptquest Normal 3-3"
+    Text = "Hauptquest normal 3-3"
   },
   ItemGets_17956_Desc = {
-    Text = "Hauptquest Normal 3-2"
+    Text = "Hauptquest normal 3-2"
   },
   ItemGets_17957_Desc = {
-    Text = "Erwecker Fähigkeit Aufstieg"
+    Text = "Wachkörper Fähigkeit aufsteigen"
   },
   ItemGets_17958_Desc = {
-    Text = "Erster Abschluss der Hauptquest - Kapitel 5"
+    Text = "Hauptquest erster Abschluss - Kapitel 5"
   },
   ItemGets_17959_Desc = {
     Text = "Materialherstellung"
   },
   ItemGets_17960_Desc = {
-    Text = "Hauptquest Normal 2-5"
+    Text = "Hauptquest normal 2-5"
   },
   ItemGets_17961_Desc = {
-    Text = "Main Story Normal 4-7"
+    Text = "Hauptquest normal 4-7"
   },
   ItemGets_17962_Desc = {
-    Text = "Hauptgeschichte Sternebewertung - Kapitel 5"
+    Text = "Hauptquest Sternebewertung - Kapitel 5"
   },
   ItemGets_17963_Desc = {
-    Text = "Hauptquest Normal 3-11"
+    Text = "Hauptquest normal 3-11"
   },
   ItemGets_17964_Desc = {
-    Text = "Hauptquest Normal 3-10"
+    Text = "Hauptquest normal 3-10"
   },
   ItemGets_17965_Desc = {
-    Text = "Main Story Normal 3-13"
+    Text = "Hauptquest normal 3-13"
   },
   ItemGets_17966_Desc = {
-    Text = "Main Story Normal 3-12"
+    Text = "Hauptquest normal 3-12"
   },
   ItemGets_17968_Desc = {
-    Text = "Hauptquest Normal 3-14"
+    Text = "Hauptquest normal 3-14"
   },
   ItemGets_17969_Desc = {
     Text = "Quellflüssigkeitsextraktion"
@@ -746,49 +806,49 @@ local Text_ItemGets = readonly({
     Text = "Frommheitsgriff"
   },
   ItemGets_17978_Desc = {
-    Text = "Hauptquest Normal 1-9"
+    Text = "Hauptquest normal 1-9"
   },
   ItemGets_17979_Desc = {
-    Text = "Hauptquest Erste Vollbringung - Kapitel 2"
+    Text = "Hauptquest erster Abschluss - Kapitel 2"
   },
   ItemGets_17980_Desc = {
-    Text = "Main Story Normal 1-8"
+    Text = "Hauptquest normal 1-8"
   },
   ItemGets_17981_Desc = {
-    Text = "Hauptgeschichte Normal 2-12"
+    Text = "Hauptquest normal 2-12"
   },
   ItemGets_17982_Desc = {
-    Text = "Main Story Normal 2-13"
+    Text = "Hauptquest normal 2-13"
   },
   ItemGets_17983_Desc = {
-    Text = "Aufgabenbelohnunge"
+    Text = "Einsatzbelohnung"
   },
   ItemGets_17984_Desc = {
-    Text = "Hauptquest Normal 2-11"
+    Text = "Hauptquest normal 2-11"
   },
   ItemGets_17985_Desc = {
-    Text = "Main Story Normal 2-16"
+    Text = "Hauptquest normal 2-16"
   },
   ItemGets_17986_Desc = {
-    Text = "Main Story Normal 2-10"
+    Text = "Hauptquest normal 2-10"
   },
   ItemGets_17987_Desc = {
-    Text = "Main Story Normal 2-14"
+    Text = "Hauptquest normal 2-14"
   },
   ItemGets_17988_Desc = {
-    Text = "Hauptquest Sternbewertung - Kapitel 4"
+    Text = "Hauptquest Sternebewertung - Kapitel 4"
   },
   ItemGets_17989_Desc = {
     Text = "Materialherstellung"
   },
   ItemGets_17990_Desc = {
-    Text = "Hauptquest Erste Vollbringung - Kapitel 3"
+    Text = "Hauptquest erster Abschluss - Kapitel 3"
   },
   ItemGets_17991_Desc = {
     Text = "Materialherstellung"
   },
   ItemGets_17992_Desc = {
-    Text = "Hauptquest Normal 1-3"
+    Text = "Hauptquest normal 1-3"
   },
   ItemGets_17993_Desc = {
     Text = "Materialherstellung"
@@ -800,10 +860,10 @@ local Text_ItemGets = readonly({
     Text = "Bündnis Zersetzung"
   },
   ItemGets_17996_Desc = {
-    Text = "Hauptquest Normal 1-2"
+    Text = "Hauptquest normal 1-2"
   },
   ItemGets_17997_Desc = {
-    Text = "Main Story Normal 2-15"
+    Text = "Hauptquest normal 2-15"
   },
   ItemGets_17998_Desc = {
     Text = "Ruinen von Pohnpei"
@@ -822,40 +882,40 @@ local Text_ItemGets = readonly({
     Text = "Materialherstellung"
   },
   ItemGets_18004_Desc = {
-    Text = "Main Story Normal 5-7"
+    Text = "Hauptquest Normal 5-7"
   },
   ItemGets_18005_Desc = {
-    Text = "Main Story Normal 5-6"
+    Text = "Hauptquest Normal 5-6"
   },
   ItemGets_18006_Desc = {
-    Text = "Main Story Normal 5-5"
+    Text = "Hauptquest Normal 5-5"
   },
   ItemGets_18007_Desc = {
-    Text = "Main Story Normal 5-4"
+    Text = "Hauptquest Normal 5-4"
   },
   ItemGets_18008_Desc = {
-    Text = "Hauptquest Normal 5-3"
+    Text = "Hauptquest normal 5-3"
   },
   ItemGets_18009_Desc = {
-    Text = "Main Story Normal 5-2"
+    Text = "Hauptquest normal 5-2"
   },
   ItemGets_18010_Desc = {
-    Text = "Main Story Normal 5-1"
+    Text = "Hauptquest normal 5-1"
   },
   ItemGets_18011_Desc = {
     Text = "Schatten jenseits der Grenze"
   },
   ItemGets_18012_Desc = {
-    Text = "Main Story Normal 5-9"
+    Text = "Hauptquest Normal 5-9"
   },
   ItemGets_18013_Desc = {
-    Text = "Main Story Normal 5-8"
+    Text = "Hauptquest Normal 5-8"
   },
   ItemGets_18014_Desc = {
     Text = "Materialherstellung"
   },
   ItemGets_18016_Desc = {
-    Text = "Hauptgeschichte Schwer 2-11"
+    Text = "Hauptquest Schwierigkeit 2-11"
   },
   ItemGets_18017_Desc = {
     Text = "Organische Überreste"
@@ -863,7 +923,9 @@ local Text_ItemGets = readonly({
   ItemGets_18018_Desc = {
     Text = "Abgründige Überreste"
   },
-  ItemGets_19950_Desc = {Text = "Caro-Sumpf"},
+  ItemGets_19950_Desc = {
+    Text = "Fleischsumpf"
+  },
   ItemGets_19951_Desc = {
     Text = "Chaosdomäne"
   },
@@ -876,18 +938,24 @@ local Text_ItemGets = readonly({
   ItemGets_19954_Desc = {
     Text = "Chaosdomäne"
   },
-  ItemGets_19955_Desc = {Text = "Caro-Sumpf"},
+  ItemGets_19955_Desc = {
+    Text = "Fleischsumpf"
+  },
   ItemGets_19956_Desc = {
     Text = "Chaosdomäne"
   },
   ItemGets_19957_Desc = {
     Text = "Aequor-Erbe"
   },
-  ItemGets_19958_Desc = {Text = "Caro-Sumpf"},
+  ItemGets_19958_Desc = {
+    Text = "Fleischsumpf"
+  },
   ItemGets_19959_Desc = {
     Text = "Chaosdomäne"
   },
-  ItemGets_19960_Desc = {Text = "Caro-Sumpf"},
+  ItemGets_19960_Desc = {
+    Text = "Fleischsumpf"
+  },
   ItemGets_19961_Desc = {
     Text = "Hyperdimensional Reise"
   },
@@ -926,7 +994,7 @@ local Text_ItemGets = readonly({
     Text = "Tägliche Übungen"
   },
   ItemGets_21708_Desc = {
-    Text = "Hauptgeschichte Stufe 3 Sterne"
+    Text = "Hauptquest Stufe 3 Sterne"
   },
   ItemGets_21724_Desc = {Text = "Ermittlung"},
   ItemGets_22694_Desc = {
@@ -960,10 +1028,10 @@ local Text_ItemGets = readonly({
     Text = "Fusionskatastrophe Sperrzone"
   },
   ItemGets_35498_Desc = {
-    Text = "SSR Erwacher Fragment Überlauf"
+    Text = "SSR-Erweckungsfragmente überschüssig"
   },
   ItemGets_35499_Desc = {
-    Text = "SSR Rad des Schicksals demontieren"
+    Text = "SSR-Lebensrad zerlegen"
   },
   ItemGets_36121_Desc = {
     Text = "Hauptquest Schwierigkeit erster Abschluss - Kapitel 6"
@@ -982,7 +1050,7 @@ local Text_ItemGets = readonly({
     Text = "Wöchentliche Prüfung"
   },
   ItemGets_48940_Desc = {
-    Text = "Hauptgeschichte Erster Abschluss - Kapitel 7"
+    Text = "Hauptquest erster Abschluss - Kapitel 7"
   },
   ItemGets_49172_Desc = {
     Text = "Hauptquest Schwierigkeit erster Abschluss - Kapitel 7"
@@ -997,203 +1065,203 @@ local Text_ItemGets = readonly({
     Text = "Materialtausch"
   },
   ItemGets_51649_Desc = {
-    Text = "Hauptgeschichte Normal 7-19"
+    Text = "Hauptquest Normal 7-19"
   },
   ItemGets_51650_Desc = {
-    Text = "Hauptgeschichte Normal 7-18"
+    Text = "Hauptquest Normal 7-18"
   },
   ItemGets_51651_Desc = {
-    Text = "Hauptgeschichte Normal 7-15"
+    Text = "Hauptquest Normal 7-15"
   },
   ItemGets_51652_Desc = {
-    Text = "Hauptgeschichte Normal 7-14"
+    Text = "Hauptquest Normal 7-14"
   },
   ItemGets_51653_Desc = {
-    Text = "Hauptgeschichte Normal 7-17"
+    Text = "Hauptquest Normal 7-17"
   },
   ItemGets_51654_Desc = {
-    Text = "Hauptgeschichte Normal 7-16"
+    Text = "Hauptquest Normal 7-16"
   },
   ItemGets_51655_Desc = {
     Text = "Hauptquest Normal 7-11"
   },
   ItemGets_51656_Desc = {
-    Text = "Hauptgeschichte Normal 7-10"
+    Text = "Hauptquest Normal 7-10"
   },
   ItemGets_51657_Desc = {
-    Text = "Hauptgeschichte Normal 7-13"
+    Text = "Hauptquest Normal 7-13"
   },
   ItemGets_51658_Desc = {
-    Text = "Hauptgeschichte Normal 7-12"
+    Text = "Hauptquest Normal 7-12"
   },
   ItemGets_51660_Desc = {
-    Text = "Main Story Normal 6-14"
+    Text = "Hauptquest Normal 6-14"
   },
   ItemGets_51661_Desc = {
-    Text = "Main Story Normal 6-15"
+    Text = "Hauptquest Normal 6-15"
   },
   ItemGets_51662_Desc = {
-    Text = "Main Story Normal 6-13"
+    Text = "Hauptquest Normal 6-13"
   },
   ItemGets_51663_Desc = {
     Text = "Hauptquest Normal 7-9"
   },
   ItemGets_51664_Desc = {
-    Text = "Hauptgeschichte Normal 7-8"
+    Text = "Hauptquest Normal 7-8"
   },
   ItemGets_51665_Desc = {
-    Text = "Hauptgeschichte Normal 7-1"
+    Text = "Hauptquest Normal 7-1"
   },
   ItemGets_51666_Desc = {
-    Text = "Hauptgeschichte Normal 7-3"
+    Text = "Hauptquest Normal 7-3"
   },
   ItemGets_51667_Desc = {
-    Text = "Hauptgeschichte Normal 7-2"
+    Text = "Hauptquest Normal 7-2"
   },
   ItemGets_51668_Desc = {
-    Text = "Hauptgeschichte Normal 7-5"
+    Text = "Hauptquest Normal 7-5"
   },
   ItemGets_51669_Desc = {
-    Text = "Hauptgeschichte Normal 7-4"
+    Text = "Hauptquest Normal 7-4"
   },
   ItemGets_51670_Desc = {
     Text = "Hauptquest Normal 7-7"
   },
   ItemGets_51671_Desc = {
-    Text = "Hauptgeschichte Normal 7-6"
+    Text = "Hauptquest Normal 7-6"
   },
   ItemGets_51672_Desc = {
-    Text = "Vollständige Das Umherirren - Wunsch des Ritters"
+    Text = "Durchspielen des Wanderns - Wunsch des Ritters"
   },
   ItemGets_51673_Desc = {
-    Text = "Abschluss Aufgabenaufzeichnung - Tribut an die Rose"
+    Text = "Abschluss von Spezialeinsatzprotokoll: Rosenhymne"
   },
   ItemGets_51674_Desc = {
-    Text = "Vollständige Das Herumirren - Blut und Sand"
+    Text = "Durchspielen des Wanderns - Blut und Sand"
   },
   ItemGets_51675_Desc = {
-    Text = "Mission Protokoll - Die Farbe des Blutes"
+    Text = "Abschluss von Spezialeinsatzprotokoll: Farbe des Blutes"
   },
   ItemGets_51676_Desc = {
-    Text = "Vollständige Das Herumirren - Einen Schritt entfernt"
+    Text = "Durchspielen des Wanderns - Ein Schritt davon entfernt"
   },
   ItemGets_51677_Desc = {
-    Text = "Vollständige Das Herumirren - Verdrehter Kern"
+    Text = "Durchspielen des Wanderns - Verzerrter Kern"
   },
   ItemGets_51678_Desc = {
-    Text = "Vollständige Das Herumirren - Skulpturiert wie ein Lied"
+    Text = "Durchspielen des Wanderns - Wie ein gesungenes Kunstwerk"
   },
   ItemGets_51679_Desc = {
-    Text = "Mission Abschlussprotokoll - Ruhige Spaltung"
+    Text = "Abschluss von Spezialeinsatzprotokoll: Stille Spaltung"
   },
   ItemGets_51680_Desc = {
-    Text = "Vollständige Das Herumirren: Fall des Riesen"
+    Text = "Durchspielen des Wanderns - Fall der Riesen"
   },
   ItemGets_51681_Desc = {
-    Text = "Vollständige Das Herumirren - Alles wie gewohnt"
+    Text = "Durchspielen des Wanderns - Alles wie gewohnt"
   },
   ItemGets_51682_Desc = {
-    Text = "Spezielle Aufgabenaufzeichnung - Schatten der Regenstadt"
+    Text = "Abschluss von Spezialeinsatzprotokoll: Schatten der Regenstadt"
   },
   ItemGets_51683_Desc = {
-    Text = "Vollständige Das Herumirren - Blasser Nachkomme"
+    Text = "Durchspielen des Wanderns - Blasse Nachkommen"
   },
   ItemGets_51684_Desc = {
-    Text = "Abschlussprotokoll der Mission - Die Magie des Geschichtenerzählens"
+    Text = "Abschluss von Spezialeinsatzprotokoll: Magie der Geschichte"
   },
   ItemGets_51685_Desc = {
-    Text = "Vollständige Das Herumirren - Das brennende Fest"
+    Text = "Durchspielen des Wanderns - Brennendes Festmahl"
   },
   ItemGets_51704_Desc = {
-    Text = "Hauptgeschichte Normal 7-0"
+    Text = "Hauptquest Normal 7-0"
   },
   ItemGets_52064_Desc = {
-    Text = "Vollständig die Traumlandschaft - Entweihung"
+    Text = "Durchspielen der Traumlandschaft - Entweihung"
   },
   ItemGets_54068_Desc = {
     Text = "Erwachte Testversion"
   },
   ItemGets_54374_Desc = {Text = "Alumni"},
   ItemGets_56211_Desc = {
-    Text = "Aufgabenabschlussrekord - Roses Wohnsitz"
+    Text = "Abschluss von Spezialeinsatzprotokoll: Rosenresidenz"
   },
   ItemGets_58023_Desc = {
-    Text = "Vollständige Besondere Aufzeichnung: Viel Spaß beim Jagen!"
+    Text = "Abschluss von Spezialeinsatzprotokoll: Fröhliche Jagd!"
   },
   ItemGets_58024_Desc = {
-    Text = "Abschlussprotokoll der Mission - Der Rückkehrer von Elworth"
+    Text = "Durchspielen der Sonderoperation - Rückkehr des Elworth"
   },
   ItemGets_59085_Desc = {
-    Text = "Hauptgeschichte Erste Freischaltung - Kapitel 8"
+    Text = "Hauptquest erster Abschluss - Kapitel 8"
   },
   ItemGets_59086_Desc = {
-    Text = "Hauptgeschichte Normal 8-8"
+    Text = "Hauptquest Normal 8-8"
   },
   ItemGets_59087_Desc = {
-    Text = "Hauptgeschichte Normal 8-9"
+    Text = "Hauptquest Normal 8-9"
   },
   ItemGets_59088_Desc = {
-    Text = "Hauptgeschichte Normal 8-6"
+    Text = "Hauptquest Normal 8-6"
   },
   ItemGets_59089_Desc = {
-    Text = "Hauptgeschichte Normal 8-7"
+    Text = "Hauptquest Normal 8-7"
   },
   ItemGets_59090_Desc = {
-    Text = "Hauptgeschichte Normal 8-4"
+    Text = "Hauptquest Normal 8-4"
   },
   ItemGets_59091_Desc = {
-    Text = "Hauptgeschichte Normal 8-5"
+    Text = "Hauptquest Normal 8-5"
   },
   ItemGets_59092_Desc = {
-    Text = "Hauptgeschichte Normal 8-2"
+    Text = "Hauptquest Normal 8-2"
   },
   ItemGets_59093_Desc = {
-    Text = "Hauptgeschichte Normal 8-3"
+    Text = "Hauptquest Normal 8-3"
   },
   ItemGets_59094_Desc = {
-    Text = "Hauptgeschichte Normal 8-1"
+    Text = "Hauptquest Normal 8-1"
   },
   ItemGets_59095_Desc = {
     Text = "Hauptquest Schwierigkeit erster Abschluss - Kapitel 8"
   },
   ItemGets_59096_Desc = {
-    Text = "Hauptgeschichte Normal 8-10"
+    Text = "Hauptquest Normal 8-10"
   },
   ItemGets_59097_Desc = {
     Text = "Materialherstellung"
   },
   ItemGets_59098_Desc = {
-    Text = "Hauptgeschichte Normal 8-12"
+    Text = "Hauptquest Normal 8-12"
   },
   ItemGets_59099_Desc = {
-    Text = "Hauptgeschichte Normal 8-13"
+    Text = "Hauptquest Normal 8-13"
   },
   ItemGets_59100_Desc = {
     Text = "Schwarze Flut"
   },
   ItemGets_59101_Desc = {
-    Text = "Hauptgeschichte Normal 8-11"
+    Text = "Hauptquest Normal 8-11"
   },
   ItemGets_62349_Desc = {
     Text = "Hauptquest Normal 8-14"
   },
   ItemGets_66023_Desc = {
-    Text = "Hauptgeschichte Normal 9-3"
+    Text = "Hauptquest Normal 9-3"
   },
   ItemGets_66024_Desc = {
-    Text = "Hauptgeschichte Normal 9-2"
+    Text = "Hauptquest Normal 9-2"
   },
   ItemGets_66025_Desc = {
-    Text = "Hauptgeschichte Normal 9-1"
+    Text = "Hauptquest Normal 9-1"
   },
   ItemGets_66026_Desc = {
-    Text = "Hauptgeschichte Normal 9-5"
+    Text = "Hauptquest Normal 9-5"
   },
   ItemGets_66027_Desc = {
-    Text = "Hauptgeschichte Normal 9-4"
+    Text = "Hauptquest Normal 9-4"
   },
   ItemGets_67104_Desc = {
-    Text = "Hauptquest Erste Vollbringung - Letztes Kapitel"
+    Text = "Hauptquest Abschluss - Letztes Kapitel"
   },
   ItemGets_67401_Desc = {
     Text = "Hauptquest Schwierigkeit - Letztes Kapitel (Erster Abschluss)"

@@ -12,7 +12,7 @@ local Text_FeatureUnlock = readonly({
     Text = "<Posse:\"দেখা হবে, নেভারল্যান্ড\" সম্পন্ন করার পর আনলক হয়েছে: নরমাল>"
   },
   FeatureUnlock_116599_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_116600_FeatureName = {
     Text = "পলাক্স ইভেন্ট"
@@ -24,7 +24,7 @@ local Text_FeatureUnlock = readonly({
     Text = "প্রস্তাবনা সম্পন্ন করো"
   },
   FeatureUnlock_120493_FeatureName = {
-    Text = "\"তদন্ত\" নাক্ষত্রিক অধ্যায় অধ্যায় ৪"
+    Text = "মূল কাহিনি: নাক্ষত্রিক অধ্যায় অধ্যায় 4"
   },
   FeatureUnlock_120493_LockTip = {
     Text = "আনলক করতে নাক্ষত্রিক অধ্যায় অধ্যায় 3: নরমাল ক্লিয়ার করো"
@@ -36,10 +36,7 @@ local Text_FeatureUnlock = readonly({
     Text = "মূল কাহিনি: নাক্ষত্রিক অধ্যায় অধ্যায় 4: কঠিন"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "নাক্ষত্রিক অধ্যায় অধ্যায় 3: কঠিন এবং অধ্যায় 4: নরমাল ক্লিয়ার করে আনলক করুন"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:মেইন গল্প নাক্ষত্রিক অধ্যায়: প্যারাডাইস কঠিন মোড আনলক হয়েছে>"
+    Text = "আনলক করতে নাক্ষত্রিক অধ্যায় অধ্যায় 3: নরমাল ক্লিয়ার করো"
   },
   FeatureUnlock_120989_LockTip = {
     Text = "এখনও সংগ্রহযোগ্য নয়"
@@ -54,7 +51,7 @@ local Text_FeatureUnlock = readonly({
     Text = "মুশেট ইভেন্ট"
   },
   FeatureUnlock_122564_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_123278_LockTip = {
     Text = "「সিলভার আর রক্তের বাপ্তিস্ম」 নরমাল সম্পন্ন করলে আনলক হবে"
@@ -63,7 +60,7 @@ local Text_FeatureUnlock = readonly({
     Text = "এখনও সংগ্রহযোগ্য নয়"
   },
   FeatureUnlock_125344_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_125345_FeatureName = {
     Text = "জু ইভেন্ট"
@@ -72,7 +69,7 @@ local Text_FeatureUnlock = readonly({
     Text = "অ্যারাকনি ইভেন্ট"
   },
   FeatureUnlock_126363_FeatureName = {
-    Text = "\"তদন্ত\" নাক্ষত্রিক অধ্যায় অধ্যায় ৫"
+    Text = "নাক্ষত্রিক অধ্যায় অধ্যায় 5"
   },
   FeatureUnlock_126363_LockTip = {
     Text = "নাক্ষত্রিক অধ্যায় অধ্যায় 4: নরমাল সম্পন্ন করো"
@@ -84,10 +81,7 @@ local Text_FeatureUnlock = readonly({
     Text = "নাক্ষত্রিক অধ্যায় অধ্যায় 5: হার্ড"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "নাক্ষত্রিক অধ্যায় অধ্যায় 4: হার্ড এবং অধ্যায় 5: নরমাল সম্পন্ন করো"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:অনুসন্ধান অভিযান \"ভাগ্যবুনন মঞ্চ\" · কঠিন মোড উন্মুক্ত হয়েছে>"
+    Text = "নাক্ষত্রিক অধ্যায় অধ্যায় 4: নরমাল সম্পন্ন করো"
   },
   FeatureUnlock_128099_FeatureName = {
     Text = "স্মৃতি গ্যালারি"
@@ -99,19 +93,19 @@ local Text_FeatureUnlock = readonly({
     Text = "উন্মত্ত আকাশগামী রেল"
   },
   FeatureUnlock_129507_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_129645_LockTip = {
     Text = "মূল গল্প 1-2: নরমাল সম্পন্ন করার পর আনলক হবে"
   },
   FeatureUnlock_130172_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_130173_FeatureName = {
     Text = "সায়া ইভেন্ট"
   },
   FeatureUnlock_130899_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_130900_FeatureName = {
     Text = "ভর্টিস ইভেন্ট"
@@ -120,7 +114,7 @@ local Text_FeatureUnlock = readonly({
     Text = "গোপন প্রশিক্ষণ কক্ষ"
   },
   FeatureUnlock_133714_LockTip = {
-    Text = "প্রধান গল্প ১-১১: সাধারণ সম্পন্ন করলে উন্মুক্ত হবে"
+    Text = "প্রধান গল্প 1-11: সাধারণ সম্পন্ন করলে উন্মুক্ত হবে"
   },
   FeatureUnlock_133714_UnlockDesc = {
     Text = "<FeatureUnlockTitle:গোপন প্রশিক্ষণ কক্ষ উন্মুক্ত হয়েছে>\n\n<FeatureUnlockDesc:তদন্তকারীদের সর্বদা সতর্ক অবস্থায় রাখতে, এটি মিসাগের নির্ধারিত দৈনিক মৌলিক প্রশিক্ষণ।>"
@@ -129,13 +123,13 @@ local Text_FeatureUnlock = readonly({
     Text = "সাপ্তাহিক প্রশিক্ষণ"
   },
   FeatureUnlock_134019_LockTip = {
-    Text = "প্রধান গল্প ১-১১: সাধারণ সম্পন্ন করলে উন্মুক্ত হবে"
+    Text = "প্রধান গল্প 1-11: সাধারণ সম্পন্ন করলে উন্মুক্ত হবে"
   },
   FeatureUnlock_134020_FeatureName = {
     Text = "দৈনিক প্রশিক্ষণ"
   },
   FeatureUnlock_134020_LockTip = {
-    Text = "প্রধান গল্প ১-১১: সাধারণ সম্পন্ন করলে উন্মুক্ত হবে"
+    Text = "প্রধান গল্প 1-11: সাধারণ সম্পন্ন করলে উন্মুক্ত হবে"
   },
   FeatureUnlock_140304_LockTip = {
     Text = "「বিস্মৃত প্রেমের বীজ」·সাধারণ সম্পন্ন করার পর আনলক হবে"
@@ -147,13 +141,13 @@ local Text_FeatureUnlock = readonly({
     Text = "নিষিদ্ধ পরীক্ষা"
   },
   FeatureUnlock_140473_LockTip = {
-    Text = "প্রধান গল্প ১-১১: সাধারণ সম্পন্ন করলে উন্মুক্ত হবে"
+    Text = "প্রধান গল্প 1-11: সাধারণ সম্পন্ন করলে উন্মুক্ত হবে"
   },
   FeatureUnlock_141300_FeatureName = {
     Text = "পন্টোস ইভেন্ট"
   },
   FeatureUnlock_141301_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_141798_FeatureName = {
     Text = "কারাবু ইভেন্ট"
@@ -168,7 +162,7 @@ local Text_FeatureUnlock = readonly({
     Text = "ক্ষয়·রোটান ইভেন্ট"
   },
   FeatureUnlock_145362_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_146356_FeatureName = {
     Text = "「অভিযান」নক্ষত্র অধ্যায় ৬ষ্ঠ অধ্যায়"
@@ -183,31 +177,16 @@ local Text_FeatureUnlock = readonly({
     Text = "「অভিযান」নক্ষত্র অধ্যায় ৬ষ্ঠ অধ্যায় ·কঠিন"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "「অভিযান」নক্ষত্র অধ্যায় ৫ম অধ্যায় · কঠিন এবং ৬ষ্ঠ অধ্যায়·সাধারণ সম্পন্ন করার পরে আনলক হবে"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:অভিযান「পর্বত ভোজ」·কঠিন কঠিনতা চালু হয়েছে>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "「পাঁচ দিনের গল্প」·সাধারণ সম্পন্ন করার পর আনলক হবে"
-  },
-  FeatureUnlock_147084_LockTip = {
-    Text = "এখনও সংগ্রহযোগ্য নয়"
-  },
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "জেনেসিস ওজিয়ার ইভেন্ট"
+    Text = "「অভিযান」নক্ষত্র অধ্যায় ৫ম অধ্যায়·সাধারণ সম্পন্ন করার পরে আনলক হবে"
   },
   FeatureUnlock_147392_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_147393_LockTip = {
     Text = "এখনও সংগ্রহযোগ্য নয়"
   },
   FeatureUnlock_147394_LockTip = {
-    Text = "「临时文本」·সাধারণ সম্পন্ন করার পর আনলক হবে"
+    Text = "「অস্থায়ী পাঠ্য」·সাধারণ সম্পন্ন করার পর আনলক হবে"
   },
   FeatureUnlock_147395_FeatureName = {
     Text = "মুশিং·টিংকেট ইভেন্ট"
@@ -232,6 +211,48 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_148488_UnlockDesc = {
     Text = "<FeatureUnlockTitle:গোপন চুক্তি সংযোজন চালু হয়েছে>\n\n<FeatureUnlockDesc:মিথাগ প্রাচীন গ্রন্থে গোপন চুক্তিকে আত্মার কোরে খোদাই করার সংযোজন পদ্ধতি উদ্ধার করেছে, যা গোপন চুক্তির বর্ধন প্রভাবকে উল্লেখযোগ্যভাবে বৃদ্ধি করতে পারে। অনুগ্রহ করে এটি ব্যবহার করে দেখুন।\nগোপন চুক্তিকে জাগরণকারীর সাথে সংযুক্ত করুন এবং মূল বৈশিষ্ট্যে অতিরিক্ত বোনাস অর্জন করুন।>"
+  },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "শপথবাহী·ওজিয়ার ইভেন্ট"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "「পাঁচ দিনের গল্প」·সাধারণ সম্পন্ন করার পর আনলক হবে"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
+  },
+  FeatureUnlock_148883_LockTip = {
+    Text = "এখনও সংগ্রহযোগ্য নয়"
+  },
+  FeatureUnlock_151449_FeatureName = {
+    Text = "「অভিযান」 নক্ষত্র পর্ব অধ্যায় 7"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "「অভিযান」 নক্ষত্র পর্ব অধ্যায় 6·সাধারণ সম্পন্ন করার পর আনলক হবে"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:অভিযান 「নক্ষত্র সারিবদ্ধতার মুহূর্ত·অস্থায়ী টেক্সট」 উন্মুক্ত হয়েছে>\n\n<FeatureUnlockDesc:অস্থায়ী টেক্সট>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "「অভিযান」 নক্ষত্র পর্ব অধ্যায় 7 ·কঠিন"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "「অভিযান」 নক্ষত্র পর্ব অধ্যায় 6·সাধারণ সম্পন্ন করার পর আনলক হবে"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "ভিভিয়ান ইভেন্ট"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "তাই সুই ইভেন্ট"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "তুলু: দেবরাজ ইভেন্ট"
   },
   FeatureUnlock_16955_FeatureName = {
     Text = "উপাদান সংশ্লেষণ"
@@ -402,7 +423,7 @@ local Text_FeatureUnlock = readonly({
     Text = "মূল গল্প 3-10: নরমাল সম্পন্ন করার পর আনলক হবে"
   },
   FeatureUnlock_16983_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_16984_FeatureName = {
     Text = "তদন্ত অধ্যায় 6"
@@ -510,10 +531,7 @@ local Text_FeatureUnlock = readonly({
     Text = "তদন্ত অধ্যায় 4: কঠিন"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "মূল গল্প অধ্যায় 3: কঠিন এবং অধ্যায় 4: নরমাল সম্পূর্ণ করলে আনলক হবে"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:তদন্ত \"নীরবতার রাজ্যে\": হার্ড আনলক>"
+    Text = "মূল গল্প অধ্যায় 3: নরমাল সম্পূর্ণ করলে আনলক হবে"
   },
   FeatureUnlock_17004_FeatureName = {
     Text = "শোয়ার্জশিল্ড থ্রোট"
@@ -540,10 +558,10 @@ local Text_FeatureUnlock = readonly({
     Text = "মূল গল্প 1-13: নরমাল সম্পন্ন করার পর আনলক হবে"
   },
   FeatureUnlock_17008_FeatureName = {
-    Text = "কারিকুলাম"
+    Text = "সেমিস্টার কোর্সওয়ার্ক"
   },
   FeatureUnlock_17008_LockTip = {
-    Text = "প্রধান গল্প ১-১১: সাধারণ সম্পন্ন করলে উন্মুক্ত হবে"
+    Text = "প্রধান গল্প 1-11: সাধারণ সম্পন্ন করলে উন্মুক্ত হবে"
   },
   FeatureUnlock_17008_UnlockDesc = {
     Text = "<FeatureUnlockTitle:সেমিস্টার কোর্সওয়ার্ক এখন উন্মুক্ত হয়েছে>\n\n<FeatureUnlockDesc:কেউই পড়াশোনার চাপ থেকে রেহাই পায় না, গোপনরক্ষকদেরও সেমিস্টার ফাইনাল পরীক্ষা আছে।\nগোপন প্রশিক্ষণ কক্ষের দৈনিক ও সাপ্তাহিক প্রশিক্ষণ সম্পন্ন করে কোর্সওয়ার্ক লেভেল বাড়াও এবং আরও পুরস্কার আনলক করো।>"
@@ -640,10 +658,7 @@ local Text_FeatureUnlock = readonly({
     Text = "তদন্ত অধ্যায় 2: কঠিন"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "「তদন্ত」 1-8: হার্ড সম্পন্ন করার পর আনলক হবে"
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:তদন্ত \"মোমের প্রতিকৃতির নামে\": হার্ড আনলক>"
+    Text = "মূল গল্প অধ্যায় 1: নরমাল সম্পন্ন করলে আনলক হবে"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "রক্ষক স্তর 35-এ পৌঁছান"
@@ -691,7 +706,7 @@ local Text_FeatureUnlock = readonly({
     Text = "<FeatureUnlockTitle:ডিজলিউশন ধ্বংসাবশেষ: স্কিল উপকরণ আনলক>\n\n<FeatureUnlockDesc:যুগের অতীত চেতনার অতল গহ্বরে ডুব দিন...\nরিয়ালমের বৈশিষ্ট্য ব্যবহার করে জাগরণকারী স্কিলের উন্নয়ন অর্জনের উপকরণ সংগ্রহ করুন।>"
   },
   FeatureUnlock_17036_FeatureName = {
-    Text = "ইভেন্ট"
+    Text = "পুরস্কার"
   },
   FeatureUnlock_17036_LockTip = {
     Text = "মূল গল্প 1-2: নরমাল সম্পন্ন করার পর আনলক হবে"
@@ -709,10 +724,7 @@ local Text_FeatureUnlock = readonly({
     Text = "তদন্ত অধ্যায় 5: কঠিন"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "মূল গল্প অধ্যায় 4: কঠিন এবং অধ্যায় 5: নরমাল সম্পূর্ণ করলে আনলক হবে"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:তদন্ত \"ঝড়ের চক্ষু\": কঠিন আনলক হয়েছে>"
+    Text = "মূল গল্প অধ্যায় 4: নরমাল সম্পূর্ণ করলে আনলক হবে"
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "দিব্য ভ্রূণের স্তোত্র"
@@ -754,10 +766,7 @@ local Text_FeatureUnlock = readonly({
     Text = "তদন্ত অধ্যায় 3: কঠিন"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "「তদন্ত」 3-5: নরমাল এবং অধ্যায় 2: হার্ড সম্পন্ন করার পর আনলক হবে"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:তদন্ত \"নরককুকুরের হুঁশিয়ারি\": হার্ড আনলক>"
+    Text = "মূল গল্প অধ্যায় 2: নরমাল সম্পন্ন করলে আনলক হবে"
   },
   FeatureUnlock_17045_FeatureName = {
     Text = "চক্র বিয়োজন"
@@ -802,19 +811,19 @@ local Text_FeatureUnlock = readonly({
     Text = "আনলক করতে কারোর জলাভূমি: ফাটল VIII সম্পন্ন করুন"
   },
   FeatureUnlock_17052_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_17053_FeatureName = {
     Text = "ট্র্যাফেজ বিনিময়"
   },
   FeatureUnlock_17053_LockTip = {
-    Text = "\"তদন্ত অভিযান\" ৩-২ · নরমাল সম্পন্ন করার পর আনলক হবে"
+    Text = "প্রধান গল্প 3-2: সাধারণ সম্পন্ন করার পর আনলক হবে।"
   },
   FeatureUnlock_17054_FeatureName = {
     Text = "ট্র্যাফেজ"
   },
   FeatureUnlock_17054_LockTip = {
-    Text = "\"তদন্ত অভিযান\" ৩-২ · নরমাল সম্পন্ন করার পর আনলক হবে"
+    Text = "প্রধান গল্প 3-2: সাধারণ সম্পন্ন করার পর আনলক হবে।"
   },
   FeatureUnlock_17054_UnlockDesc = {
     Text = "<FeatureUnlockTitle:ট্র্যাফেজ সংগ্রহযোগ্য>\n\n<FeatureUnlockDesc:যখন সিলভার পর্যায়গুলো পরস্পরের সঙ্গে মেশে, একটিই বিজয়ী উদ্ভাসন ঘটে।\nবোনাস গেমপ্লে ফিচার: মেকানিক্স ঋতুভেদে বদলাতে পারে।\nসম্পদ বিনিয়োগের আগে ভালো করে ভেবে দেখো।>"
@@ -897,9 +906,6 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17068_FeatureName = {
     Text = "তদন্ত অধ্যায় 1: কঠিন"
   },
-  FeatureUnlock_17068_LockTip = {
-    Text = "মূল গল্প 3-5: নরমাল সম্পন্ন করার পর আনলক হবে"
-  },
   FeatureUnlock_17069_FeatureName = {
     Text = "তদন্ত: কঠিন মোড"
   },
@@ -913,10 +919,7 @@ local Text_FeatureUnlock = readonly({
     Text = "তদন্ত অধ্যায় 6: কঠিন"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "মূল গল্প অধ্যায় 5: কঠিন এবং অধ্যায় 6: নরমাল সম্পূর্ণ করলে আনলক হবে"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:তদন্ত \"বিকৃত তারকারাজি\": হার্ড আনলক>"
+    Text = "মূল গল্প অধ্যায় 5: নরমাল সম্পূর্ণ করলে আনলক হবে"
   },
   FeatureUnlock_17071_FeatureName = {
     Text = "অন্ধকার সাগরের তরী"
@@ -961,13 +964,13 @@ local Text_FeatureUnlock = readonly({
     Text = "এখনও সংগ্রহযোগ্য নয়"
   },
   FeatureUnlock_20227_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_20455_LockTip = {
     Text = "「দ্য নাইট'স উইশ」 সম্পন্ন করলে আনলক হবে: নরমাল"
   },
   FeatureUnlock_20456_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_20457_LockTip = {
     Text = "এখনও সংগ্রহযোগ্য নয়"
@@ -979,7 +982,7 @@ local Text_FeatureUnlock = readonly({
     Text = "এখনও সংগ্রহযোগ্য নয়"
   },
   FeatureUnlock_20460_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_20461_LockTip = {
     Text = "「ফ্যাকাশে প্রভু」: নরমাল সম্পন্ন করার পর আনলক হবে"
@@ -988,7 +991,7 @@ local Text_FeatureUnlock = readonly({
     Text = "এখনও সংগ্রহযোগ্য নয়"
   },
   FeatureUnlock_20463_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_20785_FeatureName = {
     Text = "ব্যাজ"
@@ -1045,7 +1048,7 @@ local Text_FeatureUnlock = readonly({
     Text = "এখনও সংগ্রহযোগ্য নয়"
   },
   FeatureUnlock_23701_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_24502_LockTip = {
     Text = "「গোলাপের প্রশস্তি」 সম্পন্ন করলে আনলক হবে: নরমাল"
@@ -1054,7 +1057,7 @@ local Text_FeatureUnlock = readonly({
     Text = "এখনও সংগ্রহযোগ্য নয়"
   },
   FeatureUnlock_24504_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_25070_LockTip = {
     Text = "「এক পা দূরে」: নরমাল সম্পন্ন করার পর আনলক হবে"
@@ -1063,7 +1066,7 @@ local Text_FeatureUnlock = readonly({
     Text = "এখনও সংগ্রহযোগ্য নয়"
   },
   FeatureUnlock_25072_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_25256_FeatureName = {
     Text = "ডি-ইফেক্ট জোন"
@@ -1081,7 +1084,7 @@ local Text_FeatureUnlock = readonly({
     Text = "মূল গল্প 1-10: নরমাল সম্পন্ন করার পর আনলক হবে"
   },
   FeatureUnlock_36165_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_36166_LockTip = {
     Text = "「ইডেম ওমনিয়া」: নরমাল সম্পন্ন করার পর আনলক হবে"
@@ -1096,7 +1099,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「শিখার ভোজ」 সম্পন্ন করলে আনলক হবে: নরমাল"
   },
   FeatureUnlock_36630_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_38850_FeatureName = {
     Text = "ওয়ান্ডার সংগ্রহ ভাণ্ডার"
@@ -1114,7 +1117,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「দৈত্যের পতন」 সম্পন্ন করলে আনলক হবে: নরমাল"
   },
   FeatureUnlock_43520_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_44550_FeatureName = {
     Text = "সালভাদোর"
@@ -1126,7 +1129,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「রক্তের রঙ」 সম্পন্ন করলে আনলক হবে: নরমাল"
   },
   FeatureUnlock_44570_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_44700_LockTip = {
     Text = "「বিশেষ অপস: রক্তের রঙ」-এ 「ঈর্ষার জন্য হত্যা」 ক্লিয়ার করুন"
@@ -1144,7 +1147,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「বিশেষ অপস: রক্তের রঙ」-এ 「সাদা আকাঙ্ক্ষা প্রজ্বলিত করো」 ক্লিয়ার করুন"
   },
   FeatureUnlock_46186_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_46187_LockTip = {
     Text = "「প্রশান্ত বিভাজন」: নরমাল সম্পন্ন করার পর আনলক হবে"
@@ -1183,10 +1186,7 @@ local Text_FeatureUnlock = readonly({
     Text = "তদন্ত অধ্যায় 7: কঠিন"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "মূল গল্প অধ্যায় 6: কঠিন এবং অধ্যায় 7: নরমাল সম্পূর্ণ করলে আনলক হবে"
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:তদন্ত \"কামনার স্রোত\": হার্ড আনলক>"
+    Text = "মূল গল্প অধ্যায় 6: নরমাল সম্পূর্ণ করলে আনলক হবে"
   },
   FeatureUnlock_48922_FeatureName = {
     Text = "তদন্ত অধ্যায় 7·উন্মাদনা"
@@ -1239,7 +1239,9 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_49301_LockTip = {
     Text = "এখনও কোনো সম্পর্কিত সংগ্রহ নেই"
   },
-  FeatureUnlock_49302_FeatureName = {Text = "ছবি"},
+  FeatureUnlock_49302_FeatureName = {
+    Text = "মিডিয়া"
+  },
   FeatureUnlock_49302_LockTip = {
     Text = "এখনও কোনো সম্পর্কিত সংগ্রহ নেই"
   },
@@ -1250,7 +1252,7 @@ local Text_FeatureUnlock = readonly({
     Text = "এখনও কোনো সম্পর্কিত সংগ্রহ নেই"
   },
   FeatureUnlock_49304_FeatureName = {
-    Text = "চরিত্র"
+    Text = "চরিত্রসমূহ"
   },
   FeatureUnlock_49304_LockTip = {
     Text = "এখনও কোনো সম্পর্কিত সংগ্রহ নেই"
@@ -1349,7 +1351,7 @@ local Text_FeatureUnlock = readonly({
     Text = "প্রধান গল্প প্রস্তাবনা সম্পন্ন করলে উন্মুক্ত হবে"
   },
   FeatureUnlock_51759_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_54118_FeatureName = {
     Text = "গোলাপের কাছে পত্র"
@@ -1358,7 +1360,7 @@ local Text_FeatureUnlock = readonly({
     Text = "বসন্ত ঝরে যাওয়ার আগে"
   },
   FeatureUnlock_55458_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_55459_LockTip = {
     Text = "「গোলাপের আবাস」: নরমাল সম্পন্ন করার পর আনলক হবে"
@@ -1373,7 +1375,7 @@ local Text_FeatureUnlock = readonly({
     Text = "আনলক করতে 「শুভ শিকার!」: নরমাল সম্পন্ন করুন"
   },
   FeatureUnlock_57709_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_57710_LockTip = {
     Text = "এখনও সংগ্রহযোগ্য নয়"
@@ -1382,7 +1384,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「এলওয়ার্থের প্রত্যাগত」 সম্পন্ন করলে আনলক হবে: নরমাল"
   },
   FeatureUnlock_57714_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_58025_FeatureName = {
     Text = "মার্ফি ইভেন্ট"
@@ -1436,19 +1438,13 @@ local Text_FeatureUnlock = readonly({
     Text = "তদন্ত অন্তিম: কঠিন"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "মূল গল্প অধ্যায় 8: কঠিন এবং অধ্যায় 9: নরমাল সম্পূর্ণ করলে আনলক হবে"
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:তদন্ত \"দীর্ঘ স্বপ্নের সমাপ্তি\": হার্ড আনলক>"
+    Text = "মূল গল্প অধ্যায় 8: নরমাল সম্পূর্ণ করলে আনলক হবে"
   },
   FeatureUnlock_58911_FeatureName = {
     Text = "তদন্ত অধ্যায় 8: কঠিন"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "মূল গল্প অধ্যায় 7: কঠিন এবং অধ্যায় 8: নরমাল সম্পূর্ণ করলে আনলক হবে"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:মেইন গল্প “Last Symphony”: হার্ড আনলকড>"
+    Text = "মূল গল্প অধ্যায় 7: নরমাল সম্পূর্ণ করলে আনলক হবে"
   },
   FeatureUnlock_58912_FeatureName = {
     Text = "তদন্ত অধ্যায় 8·উন্মাদনা"
@@ -1492,9 +1488,6 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_68887_FeatureName = {
     Text = "ক্লেমেন্টাইন ইভেন্ট"
   },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "জেনেসিস তুলু ইভেন্ট"
-  },
   FeatureUnlock_68889_FeatureName = {
     Text = "তুলু ইভেন্ট"
   },
@@ -1514,13 +1507,13 @@ local Text_FeatureUnlock = readonly({
     Text = "অনিক্সিয়ার গহ্বর ইভেন্ট"
   },
   FeatureUnlock_70556_FeatureName = {
-    Text = "ইভেন্ট"
+    Text = "পুরস্কার"
   },
   FeatureUnlock_70556_LockTip = {
     Text = "এখনও কোনো সম্পর্কিত সংগ্রহ নেই"
   },
   FeatureUnlock_71851_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_72031_FeatureName = {
     Text = "নাক্ষত্রিক অধ্যায় 1"
@@ -1541,10 +1534,7 @@ local Text_FeatureUnlock = readonly({
     Text = "নাক্ষত্রিক অধ্যায় 1: কঠিন"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "নাক্ষত্রিক অধ্যায় অধ্যায় 1: নরমাল সম্পূর্ণ করলে আনলক হবে"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:তদন্ত \"কুয়াশা নগরে প্রত্যাবর্তন\": হার্ড আনলক>"
+    Text = "মূল গল্প অধ্যায় 9: নরমাল সম্পূর্ণ করলে আনলক হবে"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "মার্ফি পুনরায় চালু ইভেন্ট"
@@ -1556,13 +1546,13 @@ local Text_FeatureUnlock = readonly({
     Text = "এখনও সংগ্রহযোগ্য নয়"
   },
   FeatureUnlock_74241_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_74337_FeatureName = {
     Text = "\"আমার পালা\" ইভেন্ট"
   },
   FeatureUnlock_74341_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_74348_FeatureName = {
     Text = "সালভাদোর পুনরায় চালু ইভেন্ট"
@@ -1601,10 +1591,7 @@ local Text_FeatureUnlock = readonly({
     Text = "নাক্ষত্রিক অধ্যায় 2: কঠিন"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "নাক্ষত্রিক অধ্যায় অধ্যায় 1: কঠিন এবং অধ্যায় 2: নরমাল সম্পূর্ণ করলে আনলক হবে"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:মূল গল্প \"রূপান্তর\": হার্ড মোড আনলক হয়েছে>"
+    Text = "নাক্ষত্রিক অধ্যায় অধ্যায় 1: নরমাল সম্পূর্ণ করলে আনলক হবে"
   },
   FeatureUnlock_80318_FeatureName = {
     Text = "নাক্ষত্রিক অধ্যায় 2"
@@ -1622,10 +1609,10 @@ local Text_FeatureUnlock = readonly({
     Text = "করপোস্যান্ট ইভেন্ট"
   },
   FeatureUnlock_84356_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_88941_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_88942_FeatureName = {
     Text = "ক্যাস্টর ইভেন্ট"
@@ -1658,13 +1645,10 @@ local Text_FeatureUnlock = readonly({
     Text = "মূল গল্প নাক্ষত্রিক অধ্যায়: অধ্যায় 3: কঠিন"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "নাক্ষত্রিক অধ্যায় অধ্যায় 2: কঠিন এবং অধ্যায় 3: নরমাল সম্পূর্ণ করলে আনলক হবে"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:তদন্ত \"অস্থিভোজ উৎসব\": হার্ড মোড উন্মুক্ত>"
+    Text = "নাক্ষত্রিক অধ্যায় অধ্যায় 3: নরমাল সম্পূর্ণ করলে আনলক হবে"
   },
   FeatureUnlock_91238_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_91239_FeatureName = {
     Text = "রোমান ইভেন্ট"
@@ -1673,16 +1657,16 @@ local Text_FeatureUnlock = readonly({
     Text = "গ্রীষ্মকালীন বিশেষ ইভেন্ট পর্ব 1"
   },
   FeatureUnlock_94857_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_95783_FeatureName = {
     Text = "ডোরেসেইন ইভেন্ট"
   },
   FeatureUnlock_97143_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_97144_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_97145_FeatureName = {
     Text = "কাথিগু-রা ইভেন্ট"
@@ -1694,7 +1678,7 @@ local Text_FeatureUnlock = readonly({
     Text = "মার্ফি: ফক্সবর্ন ইভেন্ট"
   },
   FeatureUnlock_97894_LockTip = {
-    Text = "<Posse:মেইন গল্প ১-২ সম্পন্ন করলে আনলক হবে: নরমাল>"
+    Text = "<Posse:মেইন গল্প 1-2 সম্পন্ন করলে আনলক হবে: নরমাল>"
   },
   FeatureUnlock_97895_FeatureName = {
     Text = "গ্রীষ্মকালীন বিশেষ ইভেন্ট: পার্ট 2"

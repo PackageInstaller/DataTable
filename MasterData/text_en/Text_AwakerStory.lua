@@ -53,14 +53,14 @@ He dedicates all his life and passion to painting. His expectations rarely recei
     Text = "Affinity Level 3"
   },
   AwakerStory_11158_Content = {
-    Text = "Time: @1@2, A.F. 299\nLocation: Lab UG-C03, @2@1, @4, Londinium.\n\nParticipants: @1, @2, @4, @3\nTest Subject: W\nSubject Profile:\nThe subject's biological form is that of an adult human female, born on June 18, A.F. 280; origin unknown. While en route to her studies at @2 University, the original host succumbed to an illness and passed away. Subsequently, the extraterrestrial spiritual entity known as @1 occupied and reanimated the vessel, resuming the host's former life.\n\n@1 possesses the abilities of spiritual migration and replacement and can visually perceive Dissolution. Although human bodies cannot perceive Dissolution, the inherent abilities of @1’s species allowed the subject to perceive its presence on a spiritual level. Therefore, when the subject first observed Dissolution 2 years and 8 months ago, she attempted spiritual migration to avoid further degradation.\n\nWhile @1 retains the capacity to perceive Dissolution, the subject remains unable to sever its influence, and all attempts at spiritual migration have failed. After multiple futile attempts, the subject proactively contacted @3 University, requesting to be converted into an Awakener, which directly led to this experiment.\n\n—Excerpt from <Italic:Experiment Record: The Feasibility of In-Vivo Silver Core Extraction>"
+    Text = "Time: @1@2, A.F. 299\nLocation: Lab UG-C03, @2@1, @4, Londinium.\n\nParticipants: @1, @2, @4, @3\nTest Subject: W\nSubject Profile:\nThe subject's biological form is that of an adult human female, born on June 18, A.F. 280; origin unknown. While en route to her studies at @2 University, the original host succumbed to an illness and passed away. Subsequently, the extraterrestrial spiritual entity known as @1 occupied and reanimated the vessel, resuming the host's former life.\n\n@1 possesses the abilities of spiritual migration and replacement and can visually perceive Dissolution. Although human bodies cannot perceive Dissolution, the inherent abilities of @1's species allowed the subject to perceive its presence on a spiritual level. Therefore, when the subject first observed Dissolution 2 years and 8 months ago, she attempted spiritual migration to avoid further degradation.\n\nWhile @1 retains the capacity to perceive Dissolution, the subject remains unable to sever its influence, and all attempts at spiritual migration have failed. After multiple futile attempts, the subject proactively contacted @3 University, requesting to be converted into an Awakener, which directly led to this experiment.\n\n—Excerpt from <Italic:Experiment Record: The Feasibility of In-Vivo Silver Core Extraction>"
   },
   AwakerStory_11158_Title = {Text = "Story: I"},
   AwakerStory_11158_UnlockDesc = {
     Text = "Affinity Level 3"
   },
   AwakerStory_11159_Content = {
-    Text = "A tinkling sweet laugh echoes hollowly, and a petite figure appears in dim candlelight. She is both the fear and desire of the condemned, the dew and poison for the dying, bringing sweet pain and romantic madness. The \"snap\" from her ever-present whip on the skin is an evil symphony playing in the darkness."
+    Text = "Sweet laughter like a silver bell rings hollow, and a small body takes shape in the failing candlelight. She is the terror and the longing of the guilty, sweet rain and poisoned wine to the dying, bringing sweet pain and romantic madness. The crack of the whip that never leaves her hand, landing on bare flesh, is the wicked music of the dark."
   },
   AwakerStory_11159_Title = {
     Text = "Basic Information"
@@ -99,7 +99,7 @@ Tinct is unwilling to cater to these wishes; such enthusiasm only stirs up memor
     Text = "Affinity Level 9"
   },
   AwakerStory_11163_Content = {
-    Text = "The unenlightened are pitiful, for they cannot comprehend the true essence of immortality. Worldly conflicts are meaningless, as they are but shallow diversions in the grand scheme of things.\n\nI have gazed upon it, I have tasted it, and I have long understood my purpose.\n\nBut, oh, how cruel is fate! Why did you... not choose your most loyal Priest once more?\n\n—It must be that you are bestowing upon me a trial, testing my faith. In the farthest reaches from my homeland, in moments devoid of your grace, my faith has endured through millennia, unwavering.\n\nI could not be the one to welcome your rebirth, but I have prepared everything for it. I will seek out a new eternal realm for you... The mix of resentment and honor weighs heavily upon me, and I must bear this responsibility alone...\n\nForgive my ugly jealousy. As long as I can once again witness your majesty, as long as I can rebuild your kingdom, I am willing to do anything."
+    Text = "Those who have never been called are pitiable, for they cannot grasp what immortality truly means. Worldly strife is meaningless, a shallow diversion along the way.\nI have looked upon it. I have tasted it. I have long known what this body is for.\nAnd yet, and yet... how cruel fate is! Why did You... not choose Your most faithful priestess again?\n—No. You are setting me a trial. You are testing my faith. In the place furthest from my homeland, in all the hours without Your grace, my faith has passed through ten thousand years and never changed.\nI was not the one who welcomed Your rebirth, but I have prepared everything for it. I will find You another eternal realm... The bitterness and the honor are both mine, and I must carry this duty alone...\nForgive my ugly envy. If I may look upon Your majesty once more, if I may raise Your kingdom again, there is nothing I would not do."
   },
   AwakerStory_11163_Title = {Text = "Story: IV"},
   AwakerStory_11163_UnlockDesc = {
@@ -115,7 +115,7 @@ Tinct is unwilling to cater to these wishes; such enthusiasm only stirs up memor
     Text = "Awakener Level 1"
   },
   AwakerStory_11165_Content = {
-    Text = "Used flasks must be cleaned to look as good as new, tables burnt in experiments polished until they shine, and scales recalibrated every three days. Her fervor and respect for science and the mysteries of the world set high standards for everyone and everything around her.\n\nOf course, these standards also apply to herself—after all, not everyone can calmly embrace death and willingly become an Awakener."
+    Text = "Flasks must be washed until they look new. A bench scorched in an experiment must be sanded until it shines. The balance is recalibrated every third day. Her zeal and reverence for science, for the secrets of the world, make her expect as much from everyone and everything around her.\nHerself included, of course—after all, not everyone can embrace death calmly and ask to be made an Awakener."
   },
   AwakerStory_11165_Title = {
     Text = "Basic Information"
@@ -163,12 +163,9 @@ Her soft voice resounded, delicate and fragile like an easily shattered dream.]]
   },
   AwakerStory_11169_Content = {
     Text = [[
-Every word and action embodies loyalty, every move reflects virtue.
-
-Although "knowing propriety and righteousness, being strict with oneself" is deeply engraved in the soul, this virtuous knight undoubtedly still bears the appearance of a child.
-
-But please do not worry, even if the price is eternal demise, Ogier will spare no effort to fulfill his lord's commands.
-
+Every word he speaks is an act of loyalty; every move he makes, an act of virtue.
+Though courtesy, honor, and self-discipline are carved deep into his soul, this Virtue Knight still wears the face of a child.
+But there's no need to worry. Even if the price is being erased forever, Ogier will give everything he has to carry out his lord's orders.
 May that day never come.]]
   },
   AwakerStory_11169_Title = {
@@ -208,45 +205,21 @@ None know what he witnessed during his long sleep, but they should be grateful f
     Text = "Awakener Level 1"
   },
   AwakerStory_11173_Content = {
-    Text = [[
-After the @3@1 Event, Ryker became a special advisor at Mythag University.
-
-Ryker is a competent advisor. From the mysterious disappearance of professors or inexplicable damage to instruments, to trivial matters such as searching for cats and dogs, Ryker can patiently and swiftly deliver satisfactory results.
-
-Soon, due to his unique appearance, dignified and elegant demeanor, and helpful habits, Ryker became an idol figure beloved by countless young men and women in Mythag.
-
-Professor Dexter once lamented, "The spotlight has been stolen by the youth."
-
-But as he gradually became integrated into the campus, everyone noticed that Ryker's time in front of people began to decrease.
-
-Meanwhile, in a certain abandoned basement of Mythag, the sound of dice rolling began to occur frequently.]]
+    Text = "After the @3@1 incident, Ryker took a post as special advisor to Mythag University.\nHe is good at the job. Professors vanishing without explanation, instruments breaking for no reason, or something as small as a missing cat or dog—Ryker handles all of it patiently, quickly, and to everyone's satisfaction.\nBetween his striking looks, his polished manners, and his habit of helping anyone who asks, he soon became the idol of half the young men and women at Mythag.\nProfessor Dexter once sighed, \"The young ones take all the limelight these days.\"\nBut the more he settled into campus life, the less anyone saw of him.\nAround the same time, the rattle of dice began drifting up from a certain abandoned basement at Mythag, night after night."
   },
   AwakerStory_11173_Title = {Text = "Story: II"},
   AwakerStory_11173_UnlockDesc = {
     Text = "Affinity Level 5"
   },
   AwakerStory_11174_Content = {
-    Text = [[
-Those who meet her for the first time have no desire to approach or communicate, as their survival instincts fervently warn them to stay away.
-
-She is completely mad, or rather, a wild beast through and through.
-
-If given the choice again, she might prefer to be a beast rather than endure everything as a human.
-
-She trusts no one, and when her scarlet eyes gaze upon you, what you see is not suspicion but indifference and murderous intent.
-
-She has long since scorned suspicion, seeing all people as equally base.
-
-If you need advice on dealing with her, do not attempt to tame a true beast, for it is anything but docile. At the slightest opportunity, her claws and fangs will pierce your throat.
-
-Leave her presence before she focuses on you, and pray that her next prey is not you.]]
+    Text = "No one who meets her for the first time thinks of coming closer or saying a word; instinct screams at them to get away.\nShe is utterly mad—or rather, a beast, wholly and completely.\nGiven the choice again, she would probably rather be a beast than live through what she lived through as a person.\nShe trusts no one. When those crimson eyes turn on you, there is no suspicion in them, only indifference and the intent to kill.\nSuspicion is beneath her now. Everyone is equally vile in her eyes.\nIf you want one piece of advice for dealing with her, it is this: never try to tame a real beast. There is nothing tame in her, and at the first opening, her claws and fangs will go straight through your throat.\nRun before she notices you, and pray her next prey is someone else."
   },
   AwakerStory_11174_Title = {Text = "Story: II"},
   AwakerStory_11174_UnlockDesc = {
     Text = "Affinity Level 5"
   },
   AwakerStory_11175_Content = {
-    Text = "Let’s dance! Dance a merry dance, dance a wild dance! Laugh along with her, and stoke the atmosphere to fever pitch.\n\nAnd then—it's time for the star to take the stage.\n\nThere, where the spotlights converge, the mad magician has already slipped her hand into her top hat. As for what she will pull from that endless void—be it a cascade of colorful ribbons, a flock of white doves taking flight, or the razor-sharp claws of some dreadful monster... I'm afraid only she can tell."
+    Text = "Let's dance! Dance a merry dance, dance a wild dance! Laugh along with her, and stoke the atmosphere to fever pitch.\n\nAnd then—it's time for the star to take the stage.\n\nThere, where the spotlights converge, the mad magician has already slipped her hand into her top hat. As for what she will pull from that endless void—be it a cascade of colorful ribbons, a flock of white doves taking flight, or the razor-sharp claws of some dreadful monster... I'm afraid only she can tell."
   },
   AwakerStory_11175_Title = {
     Text = "Basic Information"
@@ -255,18 +228,11 @@ Leave her presence before she focuses on you, and pray that her next prey is not
     Text = "Awakener Level 1"
   },
   AwakerStory_11176_Content = {
-    Text = [[
-This is a souvenir Professor Dexter brought back from the Febvre Coast.
-
-The mild ocean climate of Febvre is very pleasant. The century-old Sevada Sanatorium is located by the seashore, attracting countless vacationers each year.
-
-In this glass bottle, wrapped in seaweed, are some translucent powders. It is neither a message left by shipwreck survivors nor a local sand art piece. Professor Dexter has noticed that the bottle contains silver essence powder, meaning it houses a spirit.
-
-He said he bought it from a local fisherman who hesitantly narrated recent strange encounters. A few days ago, early in the morning, the fisherman encountered an unusual fish swarm while fishing. It was neither the breeding season nor the wintering season, yet the swarm lingered. When the heavy nets were pulled up, they found a strange bottle. The fisherman, curious but uneasy, feared the bottle might bring bad luck or a curse. After this, no fish were caught in this area for several days.]]
+    Text = "It is a souvenir Professor Dexter brought back from a trip to the Febvre coast.\nFebvre has a mild, humid sea climate, and the century-old Sevada Sanatorium sits right on the shore; every year, countless travelers choose to spend their holidays there.\nInside this glass bottle, water-stained and tangled with seaweed, lies a little clear powder. It is not a message in a bottle from some shipwreck, nor one of the local sand trinkets. Professor Dexter noticed it at once: the bottle holds Silvercore powder—in other words, a will lodged inside it.\nHe says he bought it from a local fisherman, who told him, evasively, about the strange things that had been happening lately. A few days earlier, heading out at dawn, the fisherman ran into an odd swarm of fish. It was neither spawning season nor wintering season, and still the shoal gathered in one place and would not leave. When he hauled the heavy net up, he found a strange bottle in it. He thought it a curiosity, and at the same time felt faintly uneasy, as if the thing might curse him with bad luck. For days afterward, not a single fish could be caught in those waters."
   },
   AwakerStory_11176_Title = {Text = "Story: I"},
   AwakerStory_11176_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11177_Content = {
     Text = "Arithmetic: Zero points. Aurita even scored 2 points.\n\nEnglish: Failing. It took a long time to understand the difference between \"shift\" and \"bullshit.\"\n\n......\n\nHistory: Failing. Claimed Caligula was the most outstanding Roman emperor because he built many arenas.\n\nDanger Rating: C. Shows a degree of aggression when interacting with other Awakeners. Not a serious threat; no special attention needed.\n\nNotes: This individual has almost no self-care abilities (another victim poisoned by slavery), requires constant attention, and must not be allowed to use snowflake cream as a dental cleaner again.\n\n—Excerpt from A.F. 313, \"Mythag Annual Student Profile.\""
@@ -284,16 +250,15 @@ He said he bought it from a local fisherman who hesitantly narrated recent stran
   },
   AwakerStory_11179_Content = {
     Text = [[
-"Horla, from today onward, I will treasure all your poems. In the future, I'll trade my flowers for your poems!"
-
-"Colette, you will definitely come back to save me...right?"]]
+"Horla, from today on, I'll keep every poem you write, safe and sound. And from now on, I'll trade you my flowers for your poems!"
+"Colette, you'll come back for me... won't you?"]]
   },
   AwakerStory_11179_Title = {Text = "Story: IV"},
   AwakerStory_11179_UnlockDesc = {
     Text = "Affinity Level 9"
   },
   AwakerStory_11180_Content = {
-    Text = "Yesterday at 6 PM, room CB-101, located in the basement of the Prince Building at Mythag University, was damaged by unknown individuals. The reinforced door was severely damaged, and there were black lightning-like scorch marks on both the interior and exterior walls, leaving the scene in disarray.\n\n\"Instantaneous super strong currents can lead to such markings, \" Dr. Adams from the Electrical Engineering department commented on the scorch marks on the wall, \"This requires an enormous voltage. If it were an ordinary device, it would be quite large and hard to conceal. But if it were silver... anything is possible.\"\n\nGiven that silver is under strict supervision within the awakening department, it is hard to imagine someone could use silver privately without detection, thus more attention turns to the Awakeners who possess silver energy.\n\n\"I would say, it was definitely her,\" a student from the awakening department who wished to remain anonymous told the reporter. When asked specifically who it was, he appeared somewhat nervous, \"It's 'her', the one known as 'Tick-Tock'! Haven't you heard the continuous current sound from her body? Whenever I think of electricity, I think of her, no doubt about it.\" \n\nMany students expressed similar suspicions. However, this Awakener, who acted like a mechanical puppet with a strange smile, was not without support; several investigators publicly backed Erica and urged everyone to focus on facts and evidence, warning against causing harm to others due to personal biases.\n\nIn response, Dr. Sokolova, the deputy head of the awakening department, declined to comment. The incident is still under further investigation.\n\n— Excerpt from \"Mythag Daily\", \"Initial Investigation of the CB-101 Room Explosion Incident\""
+    Text = "At 18:00 yesterday, room CB-101 in the basement of the Prince Building at Mythag University was vandalized by unknown parties. The reinforced door was badly damaged, black lightning-shaped scorch marks were left across the walls both inside and out, and the room itself was in ruins.\n\"A momentary surge of current can leave marks like these,\" said Dr. Adams of the electrical engineering department of the scorching on the walls. \"It would take an enormous voltage. An ordinary apparatus capable of that would be huge—far too big to hide. But with a Silvercore... anything is possible.\"\nSince Silvercores are kept year-round under the strict guard of the Awakening Studies Department, it is hard to imagine anyone using one privately without being noticed. And so attention has turned instead to the Awakeners, who carry Silvercore energy inside their own bodies.\n\"If you ask me, she did it, no question,\" one Awakening Studies student told this paper on condition of anonymity. Asked who exactly he meant, he grew nervous. \"You know—her. The one they call the Tick-Tock Man! Haven't you heard that current running through her body, on and on? I hear 'current' and I think of her. Has to be her.\"\nPlenty of students voiced similar suspicions. But the Awakener who moves like a clockwork doll and wears that uncanny smile is not without allies: several Investigators have publicly stood up for Erica, urging everyone to keep to the facts and the evidence, and not to harm others over personal prejudice.\nDr. Sokolova, acting head of the Awakening Studies Department, declined to comment. The investigation is ongoing.\n—Excerpted from the Mythag Daily, \"A First Look at the CB-101 Explosion\""
   },
   AwakerStory_11180_Title = {Text = "Story: II"},
   AwakerStory_11180_UnlockDesc = {
@@ -313,9 +278,8 @@ She always arrogantly refers to herself as the "Divine Mother," coldly and hosti
   },
   AwakerStory_11182_Content = {
     Text = [[
-Genius and madness are separated by a fine line. Once the brightest genius of Mythag, her downfall was like a collapsing building, leaving only the most deranged fiend crawling out from the ruins of reason.
-
-She routinely donned the cloak of science, pouring life, humanity, love, and destruction into the crucible, concocting a poison to annihilate the world.]]
+Genius and madness are a hair apart. She was once the brightest mind Mythag had, and her fall came like a great tower coming down; out of the rubble of all that reason crawled nothing but a raving fiend.
+She still puts on the vestments of science as she always did, pouring life, humanity, love, and ruin into the crucible, cooking up a poison to destroy the world.]]
   },
   AwakerStory_11182_Title = {
     Text = "Basic Information"
@@ -335,17 +299,14 @@ She routinely donned the cloak of science, pouring life, humanity, love, and des
   },
   AwakerStory_11184_Title = {Text = "Story: I"},
   AwakerStory_11184_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11185_Content = {
     Text = [[
-Draped in black, Miryam's emaciated body was concealed beneath her robes.
-
-Silent, she bore a countenance of devout sorrow, much like the Virgin in a mural, exuding endless mystery.
-
-She poured her entire being into waiting for a special moment.
-
-It is almost here; the appointed day draws near.]]
+Black veils, and beneath the robes Miryam's body, worn down to the bone.
+She makes no sound. Devotion and grief are woven together in her face, like a Madonna in a mural, heavy with a mystery no one can read.
+Everything she has, she pours into waiting for one particular moment.
+It is close now. The appointed day is almost here...]]
   },
   AwakerStory_11185_Title = {
     Text = "Basic Information"
@@ -386,14 +347,14 @@ Thus the God's apostle answers his prayer, leading him into the sanctum of etern
     Text = "Affinity Level 7"
   },
   AwakerStory_11188_Content = {
-    Text = "She had an enviable birth: an orphan raised as the sole heir—how fortunate.\n\nShe had remarkable wisdom: speaking at one, debating at two, beginning her enlightenment at three.\n\nShe had admirable talent: a photographic memory and mastery of the sword. At an incredibly young age, she passed Mythag University's rigorous preparatory courses with full marks.\n\nShe had companions she could rely on, with whom she could venture into darkness and the unknown.\n\n<Italic:She had...>"
+    Text = "She was born into a fate others envied: an orphan raised as the sole heir—how fortunate.\nShe had a mind that startled everyone: speaking at one, arguing at two, and starting on the world itself at three.\nShe had talent that drew admiration: nothing she read was ever forgotten, and every sword she lifted became technique. At an unbelievably young age, she passed Mythag University's brutal preparatory program with perfect marks.\nShe had comrades she could trust at her back, comrades who would walk into the dark and the unknown beside her.\n<Italic:She had...>"
   },
   AwakerStory_11188_Title = {Text = "Story: III"},
   AwakerStory_11188_UnlockDesc = {
     Text = "Affinity Level 7"
   },
   AwakerStory_11189_Content = {
-    Text = "Doll's joining is the only highlight of Mythag University in the eyes of the outside world.\n\nCountless scholars lament that even a prodigy cannot escape the shackles of the mundane—she actually chose to be enrolled by an obscure university for wealth, tainted by the smell of copper.\n\nWhile the outside world condemns her self-degradation, Doll has obtained something more precious than gold at Mythag University.\n\nShe has crossed the boundaries of material science, touching the veil of reality, beneath which lies something she would give her life to pursue.\n\nResearching the dangers of \"silver chip technology\" is no less perilous than dancing on the edge of a blade, and Doll has become the most earnest, diligent, and excellent dancer.\n\nWhen the D-mark appears, the scientific dancer does not cease her movement; instead, she spins within the limited time, either sedimenting or crystallizing her unique dance steps.\n\nUntil the D-phenomenon severely injures her physical body, spreading to her mind and eroding her rationality.\n\nEven so, she remains far from the center of truth.\n\nThus, the flame of life has dimmed, leaving the brilliant star of knowledge with this farewell: \"Awake me before the world forgets me.\""
+    Text = "Doll's arrival was the one moment of glory Mythag University ever had in the eyes of the outside world.\nScholars everywhere lamented that even a talent sent from heaven could not escape worldly chains—that she had let some nobody university buy her for money, and taken on the stink of coin.\nWhile the world tore into her for supposedly selling herself, Doll was getting something at Mythag worth more than gold.\nShe was allowed past the border of material science, close enough to touch the veil over reality, and beneath that veil lay what she would give her life to reach.\nResearching Silvercore Technology is no safer than dancing on a knife's edge, and Doll became its most serious, most tireless, most gifted dancer.\nWhen the D-Mark appeared, the dancer did not stop. She used what time she had left to keep turning, letting her own steps settle and crystallize.\nUntil the Dissolution Phenomenon wrecked her body, reached her mind, and ate into her reason.\nEven then, she was still far too distant from the center of the truth.\nAnd so that star, its flame of life gone dim and its hunger for knowledge still blinding, left these words behind: \"Awaken me, before the world forgets me.\""
   },
   AwakerStory_11189_Title = {Text = "Story: III"},
   AwakerStory_11189_UnlockDesc = {
@@ -421,19 +382,21 @@ His patience is unending, never tiring; Anyone may find acceptance and warmth wi
     Text = "Affinity Level 5"
   },
   AwakerStory_11193_Content = {
-    Text = "At this point, discussing \"my own life\" with me may be asking too much.\n\nI have grown accustomed to dissipating into the high skies and concealing myself among the stars.\n\nThe person the onlookers are gazing at is not me; I am not the one being played with like a music box, nor the one drifting through the desolate starry sky. That is merely a tool selling its voice for survival, a walking corpse wandering in search of Faint. Only by believing that others' value far surpasses my own can I find meaning in all this effort.\n\nSo, at this point, please don't make me notice myself anymore.\n\n\"But, dear sister, don't dwell on those memories that have already passed.\n\nOpen your eyes and take a look—your one-of-a-kind song has already resounded throughout the universe.\""
+    Text = [[
+At this point, asking me about "a life of my own" may be asking too much.
+I have grown used to dissolving beyond the sky, hiding away in the sea of stars.
+It is not me the spectators watch. It is not me they toy with like a music box. It is not me drifting through that barren starlight. That is a tool that sells its voice to make a living, a corpse walking on in search of Faint. Only by believing that others are worth more than I am can I believe any of it was worth the cost.
+So, at this point, please don't make me notice myself again.
+
+"But little sister, stop drowning in a past that is already past.
+Open your eyes and look. That voice of yours, the only one like it, is ringing all the way across the universe now."]]
   },
   AwakerStory_11193_Title = {Text = "Story: IV"},
   AwakerStory_11193_UnlockDesc = {
     Text = "Affinity Level 9"
   },
   AwakerStory_11195_Content = {
-    Text = [[
-Alva is very satisfied with her prosthetic limb.
-
-"After that battle, I never imagined I would stand again. It's an honor to have the chance to fight for justice once more."
-
-As for the low moans coming from the dormitory at midnight, just consider them non-existent when the new sun rises above the horizon.]]
+    Text = "Alva is very happy with her prosthetic.\n\"After that battle, I never expected to stand again. Getting another chance to fight for what's right is an honor.\"\nAs for the low moans that come from her room at midnight—once the sun clears the horizon, let them be as if they never happened."
   },
   AwakerStory_11195_Title = {
     Text = "Basic Information"
@@ -442,33 +405,21 @@ As for the low moans coming from the dormitory at midnight, just consider them n
     Text = "Awakener Level 1"
   },
   AwakerStory_11196_Content = {
-    Text = [[
-Miryam led a simple, ascetic life on campus: solitude, contemplation, silent prayer, cleaning, and labor, repeating daily.
-
-She was indifferent to others' awe, caution, discussions, and curiosity. In the campus far from her homeland, she seemed to have found a new form of spiritual practice.
-
-In fact, she didn't mind conversations. If you were willing to spare some time, she would narrate the greatness of that immortal deity, the distant prehistoric civilizations, and the eternal kingdom ruled by the wise young king. Every time she spoke of it, her eyes would reveal a compassion that the listener could not grasp.
-
-Notably, Miryam showed unusual devotion and respect for Tulu, despite Tulu's indifferent attitude.
-
-If it became necessary to negotiate with Miryam, seeking Tulu's help might bring about a favorable change in the situation.]]
+    Text = "Miryam leads a plain, ascetic life on campus. Solitude, contemplation, silent prayer, cleaning, labor—the same round, day after day.\nThe awe and wariness of others, the gossip, the curiosity: she meets it all with indifference. On a campus far from her homeland, she seems to have found a new form of spiritual discipline.\nIn truth, she does not mind talking at all. Spare her a little of your time and she will tell you of the greatness of that immortal god, of the distant civilization that stood before history and the eternal kingdom its wise young king ruled. Whenever she speaks of it, her eyes fill with a pity her listeners have never seen before.\nWorth noting: Miryam holds an unusual devotion and reverence toward Tulu, though Tulu has never treated her as anything special.\nIf you ever need to negotiate with Miryam, asking Tulu for help may turn things in your favor."
   },
   AwakerStory_11196_Title = {Text = "Story: II"},
   AwakerStory_11196_UnlockDesc = {
     Text = "Affinity Level 5"
   },
   AwakerStory_11197_Content = {
-    Text = "Three months after being Awakened, Investigators and Keepers threw a party for Nautila. Not to celebrate her arrival, but to celebrate that she finally remembered the name \"Mythag University.\"\n\nAlthough she forgot it again the next day, parties can always be held again. Who knows? Maybe in another three months, she will truly remember.\n\nIt's hard to say whether Nautila's goldfish-like memory is a side effect of Dissolution or a result of Silver deficiency. However, short-term memory loss isn't entirely a bad thing. For a diligent mechanic, forgetting which screw was tightened means tightening them all over again—ensuring the equipment maintained by her is more durable.\n\nDoll really likes her for it; after all, not everyone has the skill to make machinery last for a decade with just one repair."
+    Text = "Three months after she was Awakened, the Investigators and the Keeper threw Nautila a party—not to celebrate her arrival, but to celebrate her finally remembering the name of Mythag University.\nShe forgot it again the next day, but a party can always be held twice. Who knows—give her another three months and it may actually stick.\nNobody can say whether Nautila's goldfish memory is an aftereffect of Dissolution or the result of a damaged Silvercore. Short-term memory isn't all bad, though. For a mechanic who takes her work seriously, forgetting which screw she has already tightened means tightening every screw again—and again, and again. Machines that pass through Nautila's hands tend to come out sturdier than the rest, and to last far longer.\nDoll adores her for it. Not everyone can do a repair job that holds for ten years."
   },
   AwakerStory_11197_Title = {Text = "Story: II"},
   AwakerStory_11197_UnlockDesc = {
     Text = "Affinity Level 5"
   },
   AwakerStory_11198_Content = {
-    Text = [[
-Doll conducted extensive research on her but found no components in her torso, limbs, head, or pelvis that support vocalization. How she speaks remains one of Mythag's many mysteries.
-
-In most cases, she communicates normally with others, but sometimes, the mysterious vocal component seems to have a mind of its own, uttering chilling and eerie words that send shivers down one's spine.]]
+    Text = "Doll once studied her in exhaustive detail, but nowhere—not the torso, not the limbs, not the skull, not the pelvic cavity—was there any part capable of producing sound. How she speaks at all has become one of Mythag's countless unsolved mysteries.\nMost of the time she can hold an ordinary conversation. Now and then, though, that mysterious voice seems to have a will of its own, and what it says makes the skin crawl and the blood run cold."
   },
   AwakerStory_11198_Title = {
     Text = "Basic Information"
@@ -477,7 +428,7 @@ In most cases, she communicates normally with others, but sometimes, the mysteri
     Text = "Awakener Level 1"
   },
   AwakerStory_11199_Content = {
-    Text = "Hannah: Do you remember what happened before your disassembly?\n\nErica: The automaton's behavior began to spiral out of control, consciousness experienced fractures, and during those fractures, it would destroy everything. Everything would perish beneath the currents and flames.\n\nHannah: Erica?\n\nErica: ...\n\nHannah: I can't be that lucky to encounter the \"Tick-Tock Effect,\" right... Erica?\n\nErica: The head component is operational again; I apologize for the inconvenience earlier.\n\nAs I just mentioned, the automaton recognized its increasing threat to humans, and because it still regarded itself as human at that time, it was in great pain.\n\nHannah: You mentioned protection before; does that mean protecting humans?\n\nErica: Yes, the automaton hoped to protect.\n\nHannah: Then why didn't you tell me that just now?\n\nErica: ...\n\nHannah: Do I need to change the question?\n\nErica: No. I am no longer burdened by emotions and can answer.\n\nUpon realizing its own danger, the automaton attempted to short-circuit its body before the consciousness fragmentation to minimize self-inflicted damage.\n\nIn the end, the protection failed, and the human friend died.\n\nThe automaton felt sadness, regret, and despair.\n\nThe automaton self-destructed to ensure it would cause no more destruction, and then the Silver was recovered by Mythag University, creating me, Erica, body number EA307881.\n\n—Excerpt from a recording by Hannah Piszley titled \"0711, Tick-Tock Person Exclusive Interview\""
+    Text = "Hannah: Do you remember what happened before you were taken apart?\nErica: The automaton's behavior began to go out of control, gaps appeared in its consciousness, and during those gaps it would destroy everything everything everything will be buried under current and flame\nHannah: Erica?\nErica: ...\nHannah: I can't be lucky enough to run into the \"Tick-Tock Man Effect\" myself... Erica?\nErica: Head module back online. My apologies for the interruption.\nAs I was saying, the automaton noticed that the threat it posed to humans was steadily growing, and since it still regarded itself as human at the time, this caused it great pain.\nHannah: When you said \"protect\" earlier, did you mean protecting humans?\nErica: The automaton wished to protect. Yes.\nHannah: Then why didn't you tell me that just now?\nErica: ...\nHannah: Do you want me to ask something else?\nErica: No. I am no longer troubled by emotion. I can answer.\nOnce it recognized the danger it posed, the automaton tried to short-circuit its body before each lapse in consciousness, to reduce the chance of the body causing destruction on its own.\nThe protection failed in the end. The human friend died.\nThe automaton felt sorrow, regret, despair.\nThe automaton self-destructed to ensure it would cause no further destruction. The Silvercore was then recovered by Mythag University and used to make me: Erica, chassis number EA307881.\n—Excerpt from Hannah Peaslee's recording, \"0711: An Interview with the Tick-Tock Man\""
   },
   AwakerStory_11199_Title = {Text = "Story: IV"},
   AwakerStory_11199_UnlockDesc = {
@@ -492,15 +443,11 @@ In most cases, she communicates normally with others, but sometimes, the mysteri
   },
   AwakerStory_11201_Content = {
     Text = [[
-"Be wary of Pandia. Her danger is not reflected by her appearance. She's a demon."
-
-These are the heartfelt words of countless investigators, born from bitter experience.
-
-Pandia often creates sweet traps, luring other researchers or Awakeners into master-slave Contracts, then mercilessly manipulating their emotions and Souls.
-
-Conversations with Pandia always end fruitlessly. She insists that she is merely spreading joy with her new lovers, and the Contracts are voluntary. After all, she also lets her slaves taste the sweet fruits.
-
-However, there is someone at the school who can counter Pandia. Whenever Sorel passes by Pandia's dormitory, Pandia falls silent, no matter the topic. Rumor has it that Pandia once suffered a major setback while trying to beguile Sorel, but the truth remains a mystery.]]
+"Watch out for Pandia. She is nothing like she looks. She's a demon."
+That warning was paid for in the blood and tears of a long line of Investigators.
+Pandia is forever laying sweet traps, coaxing researchers and Awakeners into master-and-servant contracts, then wringing out their feelings and their souls for her own amusement.
+Talking to Pandia gets nowhere. She insists she only makes, shares, and scatters the seeds of pleasure with each new lover, and that every contract was signed willingly on both sides. After all, she lets her slaves taste the sweet fruit too.
+Still, there is one thing at the school Pandia cannot face. Whenever Sorel passes her dormitory door, Pandia falls abruptly silent, no matter what she was talking about a moment before. Rumor says Pandia once took a bad beating while trying to seduce Sorel, but what actually happened remains a mystery.]]
   },
   AwakerStory_11201_Title = {Text = "Story: II"},
   AwakerStory_11201_UnlockDesc = {
@@ -511,10 +458,10 @@ However, there is someone at the school who can counter Pandia. Whenever Sorel p
   },
   AwakerStory_11202_Title = {Text = "Story: I"},
   AwakerStory_11202_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11203_Content = {
-    Text = "Before the flames of history consumed everything, Agrippa was Capua's crown jewel.\n\nReckless and unrestrained, she fiercely whipped the silent gladiators; she loathed being stared at, as it exposed her inner vulnerability. But when it came to training slaves, Agrippa was an expert. Perhaps you'd be interested in the twenty different whips in her bedroom—specially prepared for you."
+    Text = "Until the fury of history burned everything away, Agrippa was the brightest jewel in Capua.\nShe does as she likes, and her whip always comes down hard on the silent gladiators. She hates being looked at straight on—it lays bare the weakness underneath. But when it comes to breaking in a slave, Agrippa is a professional. Perhaps you'd care to inspect the twenty whips of assorted design in her bedroom. She had them prepared especially for you."
   },
   AwakerStory_11203_Title = {
     Text = "Basic Information"
@@ -523,7 +470,7 @@ However, there is someone at the school who can counter Pandia. Whenever Sorel p
     Text = "Awakener Level 1"
   },
   AwakerStory_11204_Content = {
-    Text = "Soft black hair, full cheeks, eyes as bright as gemstones, and rosy lips—from childhood, Karen had always enjoyed special favor due to her natural beauty. By the time she reached adulthood, the gifts and flowers bestowed upon her by men daily could pile into a small mountain at her doorstep. Thus, she was not at all surprised when the palace steward announced she would be brought to the royal court to be trained as a noble handmaiden to the King. Was this not only right? She was born to be envied, born to be extraordinary, and born to be the center of attention.\n\nYet, beauty was the most common currency within the palace walls. No matter how breathtaking a flower from a small town might be, it appeared ordinary and rustic in such a place. Her appearance could no longer buy her special treatment; even the opportunity she craved most—to serve in the Great Hall during the Centennial Feast—was snatched away by another girl.\n\nWhy? Whatever that girl possessed, Karen possessed as well. Why was it not her?\n\nThen, her eyes fell upon the silver ornaments hanging from the other girl’s ears, and she understood.\n\nOn the day of the banquet, she drowned the girl in the lake and donned the silver-white earrings herself. Just as she had envisioned, she became the most radiant among the handmaidens, even earning the privilege of serving at the King’s side. The gazes of envy and jealousy from those around her filled her with an exquisite thrill—yes, yes, this was how it was meant to be. This was the happiest day of her life.\n\nShortly thereafter, she met her end within the emerald mist that swallowed the entire royal city."
+    Text = "Soft black hair, full cheeks, eyes as bright as gemstones, and rosy lips—from childhood, Karen had always enjoyed special favor due to her natural beauty. By the time she reached adulthood, the gifts and flowers bestowed upon her by men daily could pile into a small mountain at her doorstep. Thus, she was not at all surprised when the palace steward announced she would be brought to the royal court to be trained as a noble handmaiden to the King. Was this not only right? She was born to be envied, born to be extraordinary, and born to be the center of attention.\n\nYet, beauty was the most common currency within the palace walls. No matter how breathtaking a flower from a small town might be, it appeared ordinary and rustic in such a place. Her appearance could no longer buy her special treatment; even the opportunity she craved most—to serve in the Great Hall during the Centennial Feast—was snatched away by another girl.\n\nWhy? Whatever that girl possessed, Karen possessed as well. Why was it not her?\n\nThen, her eyes fell upon the silver ornaments hanging from the other girl's ears, and she understood.\n\nOn the day of the banquet, she drowned the girl in the lake and donned the silver-white earrings herself. Just as she had envisioned, she became the most radiant among the handmaidens, even earning the privilege of serving at the King's side. The gazes of envy and jealousy from those around her filled her with an exquisite thrill—yes, yes, this was how it was meant to be. This was the happiest day of her life.\n\nShortly thereafter, she met her end within the emerald mist that swallowed the entire royal city."
   },
   AwakerStory_11204_Title = {Text = "Story: III"},
   AwakerStory_11204_UnlockDesc = {
@@ -531,22 +478,18 @@ However, there is someone at the school who can counter Pandia. Whenever Sorel p
   },
   AwakerStory_11205_Content = {
     Text = [[
-Dreams are projections of memories, reflections of daily life, and a summation of human existence.
-
-Since childhood, Ramona has often had the same dream.
-
-Immersed in warm, turbid water, she felt an intimate connection with something unknown, while hollow and monotonous drumbeats rippled through the water.
-
-Upon waking, she always felt an emptiness, as if something had been taken away or erased from her life.
-
-But to avoid worrying her father and troubling her already busy teachers, Ramona swallowed the questions that nearly escaped her throat and returned to her daily routine.]]
+Dreams are memory thrown back at us, daily life in miniature, the sum of a person.
+Since she was small, Ramona has had the same dream again and again.
+She floats in warm, clouded water, pressed close to something unknown, while a hollow, monotonous drumbeat sends ripple after ripple through the water.
+When she wakes, there is always a hollow somewhere inside her, as if something had been taken out of her life and erased.
+But to keep her father from looking worried, to keep from adding one more burden to her already overworked teachers, Ramona swallows the questions clawing up her throat and goes back to ordinary days.]]
   },
   AwakerStory_11205_Title = {Text = "Story: III"},
   AwakerStory_11205_UnlockDesc = {
     Text = "Affinity Level 7"
   },
   AwakerStory_11206_Content = {
-    Text = "Her life's experiences seemed crafted to bring her suffering. Kindness, tolerance, compassion, trust—all the tender aspects of her humanity were torn away, discarded along with gory flesh. \n\nThe word \"forgiveness\" was absent from her vocabulary; only the blood and hatred of others could resolve her own. \n\nBlood for blood, the fairest law revered by both warriors and slaves. \n\nA volcano that had simmered for a thousand years erupted in one night, and a hand crawled out of the underworld onto human soil. \n\nIt was a vengeful spirit, seeking to flood the world with rivers of crimson."
+    Text = "Everything she met in this world seemed arranged to hurt her. Kindness, forbearance, pity, trust—every soft thing was cut out of her and thrown away, still trailing raw flesh.\nForgiveness was never in her vocabulary. Blood and hatred can be answered with only one thing: someone else's blood and hatred.\nBlood for blood—the fairest law there is, and one that warriors and slaves alike hold to.\nA volcano silent for a thousand years erupted in a single night. A hand reached up out of the underworld and hauled itself onto the soil of the living.\nA vengeful spirit, come to run rivers of red through the world of men."
   },
   AwakerStory_11206_Title = {Text = "Story: IV"},
   AwakerStory_11206_UnlockDesc = {
@@ -580,16 +523,7 @@ But to avoid worrying her father and troubling her already busy teachers, Ramona
     Text = "Complete Chapter 4 \"In Silence\" on Normal difficulty"
   },
   AwakerStory_11208_Content = {
-    Text = [[
-It seems that Horla possesses a peculiar magic, drawing teachers and students who yearn for poetry and beauty to her side involuntarily.
-
-Horla doesn't like to publish her poems, but the students of Mythag still manage to catch glimpses of her verses. The lines flowing from her pen often sweep across the campus in no time.
-
-As the morning dew rises, someone softly recites her lines under the bell tower; at dusk, Nymphaea sits on a bench in Myda Square, flipping through her collection; after nightfall, students gather in the auditorium to rehearse the chapters she wrote.
-
-However, even when graciously invited, Horla rarely pays attention to these activities, let alone participate in them personally. The mournful tone of those words and tearful occasions often leave her feeling lost.
-
-"Have I spread new sorrow again?"]]
+    Text = "There is a strange magic about Horla. Anyone at the university with a love of poetry and beauty is drawn to her without meaning to be, and gathers wherever she is.\nShe does not like to publish her poems, but the students of Mythag still find ways to get hold of a line here, a fragment there. Whatever comes off her pen sweeps the campus within days.\nAt first light someone recites her words softly beneath the bell tower; at dusk Nymphaea sits on a bench in Mythag Square, turning the pages of her collection; after nightfall students crowd into the auditorium to rehearse the verses she wrote.\nYet however warmly she is invited, Horla rarely spares these gatherings a look, let alone attends one. The mournful recitations, the occasions that end in tears—they leave her at a loss.\n\"Have I spread more sorrow again?\""
   },
   AwakerStory_11208_Title = {Text = "Story: II"},
   AwakerStory_11208_UnlockDesc = {
@@ -597,33 +531,19 @@ However, even when graciously invited, Horla rarely pays attention to these acti
   },
   AwakerStory_11209_Content = {
     Text = [[
-When Ramona first appeared on campus, it stirred up a huge commotion.
-
-At Mythag University, where Awakeners walked everywhere and peculiar people were common, having silver hair and heterochromia was not noteworthy. What made Ramona the topic of conversation was her identity as the "professor's daughter." 
-
-Everyone crowded outside the mathematics department's office, hoping to catch a glimpse of Miss Dexter. There were so many people that the professor had to seek help from Miss Lotan to disperse the crowd. 
-
-Once Ramona grew a bit older, and the professor finally felt comfortable letting her run around campus, those students who were sent away by Lotan found opportunities to speak to her. 
-
-"What kind of person is the Noble Lady? Sorry, that character doesn't exist yet. I'm an orphan; my father kindly adopted me." 
-
-To escape the entanglement, the little girl calmly revealed the truth, leaving everyone in guilt as she gracefully walked away.]]
+Ramona's first appearance on campus caused an uproar.
+At Mythag University, where Awakeners wander the halls and oddities are everywhere, silver hair and mismatched eyes were hardly worth a second look. What made Ramona the talk of the school was that she was the professor's daughter.
+Everyone crowded outside the mathematics department office, hoping for a glimpse of the young Miss Dexter. There were so many of them that the professor finally had to call on Miss Lotan before the crowd grudgingly broke up.
+Once Ramona was a little older and the professor was finally willing to let her roam the campus on her own, the students Lotan had chased off got their chance to talk to her after all.
+"What is Lady Dexter like? I'm afraid no such person exists yet. I'm an orphan. My father was kind enough to take me in."
+To be rid of them, the little girl stated the facts without flinching, then strolled off while they stood there feeling guilty.]]
   },
   AwakerStory_11209_Title = {Text = "Story: I"},
   AwakerStory_11209_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11210_Content = {
-    Text = [[
-It was... a dazzling daylight and heat wave, an ecstasy of indulgent revelry.
-
-Cheers roared like waves, the warriors bathed in blood and glory in the arena.
-
-The girl returned home reluctantly, still wielding her whip, mercilessly striking the dazed gladiator in front of her.
-
-This was her battlefield.
-
-There were no thrilling duels, no flowers or applause. The tall warriors were the gentlest reindeer; all her curses and fury dissolved into the dark void, leaving not even a whisper of wind.]]
+    Text = "It was... blinding light and waves of heat, an orgy of pleasure with nothing held back.\nThe cheering hummed in her ears like surf, and down in the arena the fighters bathed in blood and glory.\nThe girl went home sullen and did what she always did: raised the whip and brought it down without mercy on the dull-faced gladiator in front of her.\n\nThis was her arena.\n\nNo exhilarating duel, no flowers, no applause. The towering champions were the tamest of deer, and every curse, all her rage, was swallowed into a dark hollow that gave nothing back—not even a breath of wind."
   },
   AwakerStory_11210_Title = {Text = "Story: IV"},
   AwakerStory_11210_UnlockDesc = {
@@ -655,14 +575,14 @@ The model of the resonating Silver has also been identified.]]
   },
   AwakerStory_11215_Title = {Text = "Story: I"},
   AwakerStory_11215_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11216_Content = {
     Text = "Awakener ID: MA-C06\nDanger Level: A\nSpecial Containment Procedures: MA-C06 is currently housed in Awakener Observation Room 7 with dim lighting. Fearing mind control by @3, MA-C06 refuses to sleep, only provided with a chair.\n\nDue to good behavior and friendly attitude, MA-C06 is allowed to use the greenhouse and explore parts of the campus with an Investigator escort.\n\n—\"Awakener Containment FileMA-C06\""
   },
   AwakerStory_11216_Title = {Text = "Story: I"},
   AwakerStory_11216_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11217_Content = {
     Text = [[
@@ -695,13 +615,10 @@ Her life is never short of "surprises".
   },
   AwakerStory_11219_Content = {
     Text = [[
-When occupying Ramona's body, "Ramona" has never walked through the campus.
-
-Lotan's boldness, Ogier's shy loyalty, William's calm composure, Doll's strict seriousness... No one remembers these moments more than she does.
-
-But she always kept in mind: these beautiful things no longer belong to her.
-
-Now, she needs to focus entirely on protecting another destined person... This is also to protect another precarious world and another innocent version of herself.]]
+While she holds Ramona's body, "Ramona" never walks the campus.
+Lotan's bold generosity, Ogier's shy loyalty, William's cool composure, Doll's exacting rigor... no one keeps those moments closer than she does.
+But she never forgets: none of it belongs to her anymore.
+The woman she is now must give every scrap of her attention to guarding another person marked by fate... and through that, another world teetering on the edge, another innocent version of herself.]]
   },
   AwakerStory_11219_Title = {Text = "Story: IV"},
   AwakerStory_11219_UnlockDesc = {
@@ -715,7 +632,7 @@ Now, she needs to focus entirely on protecting another destined person... This i
     Text = "Affinity Level 5"
   },
   AwakerStory_11221_Content = {
-    Text = "A new star of science and knowledge rises in an ordinary worker's family.\n\nMost of Doll's childhood was filled with the sounds of cylinder throbs and gear operations.\n\nBut a love for machinery was not enough to support the girl in climbing the rugged and steep mountain of science.\n\nWhat led her onto the path of knowledge was a plague.\n\nAn unknown madness raged through the city; hospitals were overcrowded, the morgue was overwhelmed, and everyone was on edge.\n\n\"The city's graveyards aren't enough—dig up grandma or burn mom, you have to choose one.\"\n\nThus, Doll watched her mother disappear into the flames.\n\nUnlike others who were cremated, among the fragments and ashes she once called \"mother,\" there flowed a shimmering silver mass.\n\n\"I want to know if I can see her again.\"\n\n\"I want to know if her kind soul is inside that.\"\n\n\"I want to know if that silver substance is the genesis of life, if it is the essence of the soul.\"\n\n\"I want to know if everything in this world has a common starting point.\"\n\nBefore getting the answers, Doll will not bow to the D-phenomenon."
+    Text = "A new star of science and knowledge rose out of an ordinary working-class family.\nMost of Doll's childhood was filled with the pulse of cylinders and the turning of gears.\nBut a love of machines was never going to carry a girl up the harsh slopes of science.\nWhat set her on the path of knowledge was a plague.\nAn unknown madness tore through the city. Hospitals overflowed, morgues buckled, and no one felt safe.\n\"There isn't enough ground in the whole city. Dig up Grandma or burn Mother—you have to pick one.\"\nAnd so Doll watched her mother disappear into the fire.\nUnlike the others burned that day, the handful of bone fragments and ash she had once called \"mother\" held something more: a shimmering silver mass, still flowing.\n\"I want to know whether I can ever see her again.\"\n\"I want to know whether her kind soul is somewhere inside that.\"\n\"I want to know whether that silver is the origin of life, the essence of the soul.\"\n\"I want to know whether everything in this world begins from the same point.\"\nUntil she has her answers, Doll will not bow to the Dissolution Phenomenon."
   },
   AwakerStory_11221_Title = {Text = "Story: IV"},
   AwakerStory_11221_UnlockDesc = {
@@ -764,39 +681,21 @@ After all, this is the nourishment a rose truly needs to bloom.]]
     Text = "Awakener Level 1"
   },
   AwakerStory_11225_Content = {
-    Text = "Under the care and tutelage of that lady, she grew into someone kind and gentle, like a true noblewoman. Yet a single act of unwitting kindness toward a Slave was all it took for her \"parents\" to cast her aside without mercy.\n\nThe Spartans had never accepted her, and all her own kin despised her to the bone.\n\nIn an instant, she became a traitor in Everyone's eyes, stripped of any place where she could belong.\n\nIn that prison, every person radiated a thick malice, like some contagious plague—even though none of them had ever met before.\n\nThe endless torment in that sunless hell felt like eternity. She grew neurotically terrified of anyone approaching, unable to sleep each night. Only when she occasionally Fainted could she close her eyes in peace—yet upon opening them, she would plunge once more into an endless nightmare.\n\nWhat had she done wrong? How had everything come to this?\n\nHer Resentment drifted aimlessly with nowhere to settle, unable to untangle the logic of Fate.\n\nWas it because she was guilty?\n\nBut if she was guilty, then the guilt of Everyone else was tenfold.\n\nThat hatred accumulated day by day into bitter fury, and the endless Anger Burning through her Blood night after night finally, one day, incinerated the cage that held her.\n\nThe chains that had been Entwined around her for years now coiled around one screaming throat after another. Over the years, the chains had long since merged with her body—they fit her hands perfectly. Gripping those blood-soaked chains, she hunted down one filthy soul after another.\n\nRed, red, warm red, reeking red.\n\nSee? She knew it all along—not a single soul among them was pure."
+    Text = "Under that lady's care and teaching she grew up kind and gentle, every inch a noblewoman's daughter. Then, for a single thoughtless kindness shown to a slave, her \"parents\" cast her out without a second thought.\nThe Spartans had never accepted her, and her own people hated her to the marrow.\nOvernight she was a traitor to everyone, with no place left in the world that was hers.\nIn the prison, malice came off every one of them, thick as a contagion—and not one of them had ever met another before.\nThe torment in that lightless place felt eternal. She came to dread anyone drawing near, and sleep never came; only when she blacked out could her eyes close in peace, and opening them dropped her straight back into the nightmare.\nWhat had she done wrong? How had it all come to this?\nHer resentment had nowhere to settle, and she could find no logic in her fate.\nWas it because she was guilty?\nBut if she was guilty, then everyone else was ten times guiltier.\nHatred piled up day after day into rancor, and rage burned through her blood night and day until, at last, it burned away the cage that held her.\nThe chains that had bound her for years now wound around one screaming throat after another. They had long since become part of her body, and they served beautifully. Blood-slick chain in hand, she went hunting filthy souls, one by one.\nRed. Red. Warm red, reeking red.\nSee? She had always known. Not one soul among them was clean."
   },
   AwakerStory_11225_Title = {Text = "Story: III"},
   AwakerStory_11225_UnlockDesc = {
     Text = "Affinity Level 7"
   },
   AwakerStory_11226_Content = {
-    Text = [[
-She knows everything.
-
-She knows the bell tower rings in emergencies, that the Eridanus meteor shower will return in ten years, and that she possesses a unique power.
-
-She knows nothing.
-
-She doesn't know the secret spice in the cafeteria's curry recipe, how to calculate the radius of a planet after its annihilation, or the direction her future will take.
-
-She finds it hard to let go of everything around her, yet cannot resist the path her intuition reveals.
-
-On the journey toward truth and normalcy, Ramona needs steadfast companions to help her secure the road back to everyday life.]]
+    Text = "She knows everything.\nShe knows the bell tower rings when there's an emergency, that the Eridanids will come again in ten years, that a different kind of power runs in her blood.\nShe knows nothing.\nShe doesn't know the secret spice in the cafeteria curry, or how to calculate a planet's radius after annihilation, or where her own future is being pulled.\nShe can't bear to give up anything around her, and she can't resist the road her instincts point down.\nOn the way toward truth, Ramona needs steady company—someone to hold open the road back to ordinary days."
   },
   AwakerStory_11226_Title = {Text = "Story: IV"},
   AwakerStory_11226_UnlockDesc = {
     Text = "Affinity Level 9"
   },
   AwakerStory_11227_Content = {
-    Text = [[
-If only she had not awakened, those who are lost in the abyss should not gaze directly at the dazzling sun wheel.  
-
-She should be a numb experiment material, someone buried by this world, and should not possess the perception of pain or the desire to be loved.  
-
-Her mother's lingering attachment created the tragedy of her life, while Lily is still caught in the confusion of "whether to obey the arrangement of the world."  
-
-Perhaps one day, she will find the answer from someone who defies fate]]
+    Text = "Better if she had never woken at all. Those who have sunk into the abyss were never meant to open their eyes to the blazing sun.\nShe was supposed to be numb experimental material, someone the world had already buried—no capacity for pain, no hunger to be loved.\nHer mother could not let her go, and that made a tragedy of her entire life. Lily is still lost in the same question: whether she ought to submit to what the world has arranged for her.\nPerhaps one day someone who defies fate will give her the answer."
   },
   AwakerStory_11227_Title = {Text = "Story: IV"},
   AwakerStory_11227_UnlockDesc = {
@@ -806,21 +705,21 @@ Perhaps one day, she will find the answer from someone who defies fate]]
     Text = "Complete Chapter 4 \"In Silence\" on Normal difficulty"
   },
   AwakerStory_11228_Content = {
-    Text = "I seem to be involved in some supernatural event, recording all my findings here...\n\nWe were finishing our archaeology at Evrotas when I woke up and found the rest of the team had vanished, and the town looked like it reverted to a thousand years ago overnight.\n\nAncient ruins had risen, restoring the town to its original state, including countless residents turned to skeletons.\n\nExcitement, shock, and fear gripped my mind. Despite having seen countless skeletons, I tremble at the sight before me. Anyone experiencing this would be even more terrified.\n\nEveryone in this town seemed to have been brutally massacred by one person. Skeletons lay in the streets, in houses. The town gate is inexplicably tightly closed, and bodies trying to escape but brutally killed piled up by the gate, forming a small hill of bones.\n\nI found no exceptions, men, women, old people, children... so many were killed by a massive blunt weapon, their bodies or heads smashed. Staring at the dry bones, I almost saw the blood flowing.\n\nWhat happened here?\n\n...\n\nI searched aimlessly, found no clues until I entered the prison.\n\nThe sight there was particularly gruesome, the perpetrator destroyed the entire prison in great anger. The walls had twisted, brownish words, seeming to be written in blood by someone dying, I carefully distinguished, it seemed to read \"evil spirit\".\n\nEvil spirit? Does this refer to the killer, or did the town truly experience some supernatural event?\n\nIndeed, slaughtering the entire town alone is unimaginable, only a true ghost could ruthlessly take so many lives.\n\nAfter leaving the prison, the town seemed to have subtly changed, I could smell a faint bloody scent.\n\nWhile I sought a way out, the sudden sound of chains echoed through the town, as if someone was dragging something heavy forward.\n\nEvil spirit! It's the evil spirit... it's after me! I ran desperately, but the horrifying chain sound followed me everywhere.\n\nI was exhausted, hid under a table in a home, locked the door, but the chain sound still chased me. I heard it coming closer...\n\nI wish this were just a dream, that everything would disappear when I wake up, wait... the sound seems to be gone, maybe the spirit has left?\n\n...\n\nResearcher Note: The normal handwriting ends here, only three twisted words remain, roughly deciphered as:\nThe door opened\n—Excerpt from a deceased archaeologist's diary in the Evrotas Archaeological Team"
+    Text = "I seem to have fallen into something supernatural. I will set down everything I find here...\nWe were wrapping up the last of the excavation at Evrotas. I woke to find every other member of the team gone, and the town itself thrown back a thousand years overnight.\nBuildings that collapsed ages ago stand whole again, the place restored exactly as it once was—down to the countless residents, all of them bones now.\nExcitement, shock, and terror seized me at once. I have seen more bones than I can count, and still I cannot stop shaking at the sight. Anyone else in my place would be far more frightened than I am.\nEvery soul in this town appears to have been butchered by a single killer. Bones sprawl across the streets and lie heaped inside the houses. The town gate is shut fast, for reasons I cannot explain, and the ground before it is choked with those who tried to flee and were cut down anyway—a small hill built of bone.\nThere are no exceptions. Men, women, the old, children... all of them broken, bodies or skulls smashed in by some enormous blunt weapon. Standing over these dried bones, for a moment I could see the blood running through the whole town.\nWhat happened here?\n...\nI searched everywhere, dazed, and found nothing—until I entered the town prison.\nThe carnage here is worse than anywhere else. Whoever did this tore the place apart in a towering rage. There is writing on one wall, dry and brown and twisted, as though someone dying had scrawled an accusation in blood. I studied it carefully. I believe it reads: evil spirit.\nAn evil spirit? Does that name the killer, or did this town truly suffer something supernatural?\nOne person slaughtering an entire town is beyond belief. Perhaps only a real demon could reap so many lives so cruelly.\nAfter I left the prison, something about the town had subtly changed. I keep catching the smell of blood, faint, then gone, then faint again.\nAs I searched for a way out, chains rang through the town without warning, as if something heavy were being dragged along behind them.\nThe evil spirit! It's the evil spirit... it has found me! I ran until my lungs burned, but wherever I went, that awful dragging of chains followed.\nI cannot run anymore. I am under a table in someone's house with the door locked, and still the chains come after me. I can hear it. It is getting closer...\nI want so badly for this to be a dream, for all of it to be gone the moment I wake. Wait... the sound has stopped. Perhaps it has left?\n...\nResearcher's note: The legible handwriting ends here. All that remains are three final words, badly distorted. Our best reading of them is:\nThe door opened\n—Excerpt from the diary of a deceased member of the Evrotas archaeological team"
   },
   AwakerStory_11228_Title = {Text = "Story: I"},
   AwakerStory_11228_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11229_Content = {
-    Text = "Even when the gladiators burned the training ground and hung her parents' heads high on the wall, Agrippa couldn't believe it—how could these lowly, meek slaves have such audacity?\n\nIn Rome, there were two kinds of people: those who enslave and those who are enslaved.\n\nAgrippa was fortunate. She was the daughter of the largest gladiator training ground owner in Capua. She roamed freely, fearing nothing, doing as she pleased.\n\nBut now, she's like a frightened rabbit, cowering in the basement, with the revelry outside seeming like Hell.\n\nSlave rebellion. Such a foreign term. Agrippa is only fifteen; there's so much in this world she doesn't understand.\n\nIn the shadows, she sees a pair of red glowing eyes. It's Uvhash, the greatest money-maker in the training ground, locked underground due to its danger.\n\nThey never got along, and no one knows what they discussed that night. After the bloody night of flames, Agrippa was found dead in the dark depths, completely alone. She wasn't killed by slaves—someone drained her blood entirely.\n\nOf course, her head was eventually severed too, hung next to her parents', facing Rome."
+    Text = "Even as the gladiators burned the training grounds to the ground and hung her parents' heads on the high wall, Agrippa could not believe it—where would these low, docile slaves find that kind of nerve?\nIn Rome there were only two sorts of people: those who enslaved, and those who were enslaved.\nAgrippa had been lucky. She was the daughter of the man who owned the largest gladiator school in Capua. She was cruel, arrogant, untouchable; there was nothing she did not dare do, nothing she could not do.\nAnd now she was a panicked rabbit huddled in the corner of the cellar, and the revelry outside sounded no different from hell.\nA slave revolt. What a strange phrase. Agrippa was only fifteen. There was still far too much in the world she did not understand.\nIn the shadows she saw a pair of eyes glowing red. That was Uvhash, the school's greatest earner, kept chained underground for years because he was too dangerous.\nThe two of them had never gotten along, and no one knows what they said to each other that night. When the bloody, fire-lit night was over, Agrippa was found dead deep in the dark, no one beside her. The slaves had not killed her—something had drained her blood, and not a drop was left.\nHer head came off in the end, of course. They hung it beside her parents', all of them streaming in the wind, turned toward Rome."
   },
   AwakerStory_11229_Title = {Text = "Story: III"},
   AwakerStory_11229_UnlockDesc = {
     Text = "Affinity Level 7"
   },
   AwakerStory_11230_Content = {
-    Text = "Hannah: In your view, is there any difference between the automaton you once were and the you now?\n\nErica: The former me retained \"emotions.\" \n\nHannah: What kind of emotions specifically, if you are willing to share?\n\nErica: I'm sorry, I don't understand your question.\n\nHannah: Uh, that is, if you feel this question is too personal, you don't have to answer.\n\nErica: I cannot perceive \"willingness or not,\" I'm very sorry.\n\nHannah: Then... could you tell me what your emotions were at that time?\n\nErica: The corporeal me survived the explosion: happiness, information.\n\nRealizing my spirit was transferred and preserved onto the automaton: nervousness, excitement.\n\nNoticing consciousness gradually slipping out of control and a strong desire for destruction arising: nervousness, fear, protection.\n\nHannah: Protection?\n\nErica: I'm very sorry, detailed information has been lost.\n\nHannah: Then let's change the question; this is something our readers wish to know as well. Why do you not have emotions now? What happened?\n\nErica: For unknown reasons, I was unable to restore sanity through the spirit link. The university took necessary measures to suppress all emotions with Silver devices, reducing aggressiveness and danger while retaining intelligence and utility.\n\n—Excerpt from \"Mythag Daily,\" \"Awakeners' Faculty Interview: Tick-Tock Person\""
+    Text = "Hannah: As you see it, is there any difference between you as an automaton and you now?\nErica: That version of me retained \"emotion.\"\nHannah: What sort of emotions, exactly—if you're willing to share?\nErica: I'm sorry. I do not understand the question.\nHannah: Uh, I mean—if the question feels too personal, you don't have to answer.\nErica: I cannot perceive \"willingness.\" My apologies.\nHannah: Then... please tell me what you felt at the time?\nErica: Flesh-and-blood self survived an explosion: happiness, delight.\nDiscovery that my mind had been transferred to and stored in a mechanical doll: tension, excitement.\nDiscovery that my consciousness was slipping out of control, together with a strong urge to destroy: tension, fear, protection.\nHannah: Protection?\nErica: I am very sorry. The detailed record has been lost.\nHannah: A different question, then—one all our readers want answered. Why do you have no emotions now? What happened?\nErica: Sanity could not be restored through the Spiritual Link, for reasons unknown. The university took the necessary measures: all emotion suppressed by Silvercore-assisted apparatus. Aggression and danger reduced. Intelligence retained. Usability retained.\n—Excerpted from the Mythag Daily, \"Awakener Faculty Interview: The Tick-Tock Man\""
   },
   AwakerStory_11230_Title = {Text = "Story: III"},
   AwakerStory_11230_UnlockDesc = {
@@ -834,16 +733,7 @@ Perhaps one day, she will find the answer from someone who defies fate]]
     Text = "Affinity Level 3"
   },
   AwakerStory_11232_Content = {
-    Text = [[
-Fearful of light, fearful of gaze, fearful of love, fearful of embrace.
-
-Desiring light, desiring gaze, desiring love, desiring embrace.
-
-If only I could avoid harming others, if only I wouldn't trouble others, if only I were as smart as Tiuog, if only I were as brave as Jenkin...
-
-Then I wouldn't be scorched by the blazing sun, nor despised by others, right?
-
-With unfounded worries, the doll cautiously reached out its pale, almost translucent hand from the shadow into the sunlight.]]
+    Text = "Afraid of light, afraid of being looked at, afraid of love, afraid of being held.\nLonging for light, longing to be looked at, longing for love, longing to be held.\nIf only she could not hurt anyone. If only she were no trouble to anyone. If only she were clever, like T'yog. If only she were brave, like Jenkin. If only she were like—\nThen the sun would not burn her, and no one would find her loathsome. Wouldn't that be so?\nAnd so the doll, carrying worries that can never come true, reaches a small hand, pale to the point of transparency, out of the shadow toward the edge of the light."
   },
   AwakerStory_11232_Title = {Text = "Story: IV"},
   AwakerStory_11232_UnlockDesc = {
@@ -916,16 +806,7 @@ Like a white bird with snapped wings flaking from the sky.]]
     Text = "Complete Chapter 2 \"Waxen Legacy\" on Normal difficulty"
   },
   AwakerStory_11239_Content = {
-    Text = [[
-"O sinners, this is the abyss of Desire, the bottom of Hell. The black hound roars here, the stench spreads here, and the death knell tolls here. You have gathered here due to your indulgent desires and cruel actions, and what awaits you is suffering and death."
-
-Pandia once served in Newgate Prison, the most oppressive, gloomy, and sunless filthy corner of Londinium. Once bloodied heavy criminals were shackled and stripped of their dignity, kneeling to her in the Maze-like cell area, kissing her leather boots, humbly calling themselves her servants.
-
-Whenever a new execution took place, she would summon new death row inmates, asking them to appreciate their own demise. As the executed squirmed in the hemp rope, she liked to sit high up, watching the worst of the worst tremble in fear and desperation.
-
-But there was also a "Hell Cat" who observed that Pandia came to the iron gate of Newgate Prison countless times, tiptoeing to gaze outside London, as if waiting for a visitor from afar.
-
-"In fact, I too can only be, a part of the miserable dark and damp dungeon that I can never escape."]]
+    Text = "\"You who have sinned—this is the abyss of appetite, the floor of hell. Here the black hounds howl, here the stench spreads, here the death bell tolls. Your reckless desires and your cruelties have brought you together in this place, and what waits for you is suffering and death.\"\nPandia once worked at Newgate Prison, the most oppressive, the grimmest, the most sunless filthy corner of all Londinium. Men whose hands had been red with blood were put in irons and stripped of their dignity; in the maze of the cell blocks they knelt and begged her, kissed her boots, and humbly called themselves her servants.\nEach time a new hanging was set, she would send for the condemned so they could admire the road's end. While the man on the rope twisted and died, she liked to sit up high and watch the worst of them shiver with fear and despair.\nBut the \"cats of hell\" also saw her come to Newgate's iron gate, again and again, standing on tiptoe to peer out past the walls of Londinium, as though waiting for a visitor from somewhere far away.\n\"The truth is, I'm only one more of those prisoners who will never get out of this dark, damp, miserable dungeon.\""
   },
   AwakerStory_11239_Title = {Text = "Story: III"},
   AwakerStory_11239_UnlockDesc = {
@@ -958,18 +839,16 @@ Due to the unharmful nature of the ghost ship itself, Mythag University decide t
   },
   AwakerStory_11242_Content = {
     Text = [[
-"Ramona" shows great restraint in appearing. As she mentioned, she only manifests in this world when called by the Keeper.
-
-She always comes and goes swiftly, seemingly not wanting to engage further with our world beyond battle.
-
-Is it fear of the nightmares that plague her? Or fear of longing for the things she has lost... We cannot know.]]
+"Ramona" is very restrained about showing herself. As she said, she borrows Ramona's body to step into this world only when the Keeper calls her.
+She comes and goes in a hurry; apart from battle, she seems to want nothing more to do with our world.
+Is she afraid of the nightmares that keep hold of her? Or afraid of growing attached to what she has already lost... We have no way of knowing.]]
   },
   AwakerStory_11242_Title = {Text = "Story: II"},
   AwakerStory_11242_UnlockDesc = {
     Text = "Affinity Level 5"
   },
   AwakerStory_11243_Content = {
-    Text = "A.F. 1@2/@1/@1 10:31 AM, the police received a report of multiple bloodstains discovered within @1@1 Manor. Detective Belford immediately headed to the scene, began an investigation, and found an unidentified bluish-green slime within the bloodstains.\n\n13:44, Detective Belford submitted the report, and the Mystia Treaty Committee promptly took over the case.\n\n14:25, the seventh response team of the committee arrived at the manor, controlled the related personnel, and sealed off the site. Based on the situation at the scene, the team leader speculated that there were at least five victims within the manor, and multiple instances of D-phenomenon were observed.\n\n18:00, investigators from Mythag University arrived at the scene, confirmed the existence of the D-phenomenon, and entered the manor with the Awakener for cleanup and investigation.\n\n23:11, the cleanup of the manor was completed. Investigators discovered a large number of mystical documents and ritual materials in the basement and study's secret room, and found an incomplete Awakener. The Awakener identified herself as \"Maid Karen,\" the chief maid of @3 Duke. When discovered, the Awakener was dressed in a maid's uniform, adorned with various styles of jewelry, and was working very hard to clean the basement. This Awakener had a human form, bluish-green skin, and semi-transparent adhesive-like extremities, suspected to be an incomplete or erroneously summoned product. The slime secreted from her matched in texture and color with the substance found on the severed limbs.\n\nThe investigators questioned her, and Maid Karen admitted to @1 facts and expressed that everything was to gain her master's attention. Upon learning that @3 Duke would be arrested, she murmured, \"Then where is my new master?\" and then disassembled into gel, leaving behind a Silver.\n\n01:37, the team leader of the seventh response team interrogated the related personnel and detained @1@1 Manor's owner, @3 Duke, according to the \"Treaty.\" \n\n03:09, investigators returned to Mythag University and logged the K-033 Silver into the database.\n\n—\"Incident Report of @1@1 Manor\""
+    Text = "A.F. 1@2/@1/@1 10:31 AM, the police received a report of multiple bloodstains discovered within @1@1 Manor. Detective Belford immediately headed to the scene, began an investigation, and found an unidentified bluish-green slime within the bloodstains.\n\n13:44, Detective Belford submitted the report, and the Mystia Treaty Committee promptly took over the case.\n\n14:25, the seventh response team of the committee arrived at the manor, controlled the related personnel, and sealed off the site. Based on the situation at the scene, the team leader speculated that there were at least five victims within the manor, and multiple instances of D-Phenomenon were observed.\n\n18:00, investigators from Mythag University arrived at the scene, confirmed the existence of the D-phenomenon, and entered the manor with the Awakener for cleanup and investigation.\n\n23:11, the cleanup of the manor was completed. Investigators discovered a large number of mystical documents and ritual materials in the basement and study's secret room, and found an incomplete Awakener. The Awakener identified herself as \"Maid Karen,\" the chief maid of Duke @3. When discovered, the Awakener was dressed in a maid's uniform, adorned with various styles of jewelry, and was working very hard to clean the basement. This Awakener had a human form, bluish-green skin, and semi-transparent adhesive-like extremities, suspected to be an incomplete or erroneously summoned product. The slime secreted from her matched in texture and color with the substance found on the severed limbs.\n\nThe investigators questioned her, and Maid Karen admitted to @1 facts and expressed that everything was to gain her master's attention. Upon learning that Duke @3 would be arrested, she murmured, \"Then where is my new master?\" and then disassembled into gel, leaving behind a Silver.\n\n01:37, the team leader of the seventh response team interrogated the related personnel and detained @1@1 Manor's owner, Duke @3, according to the \"Treaty.\" \n\n03:09, investigators returned to Mythag University and logged the K-033 Silver into the database.\n\n—\"Incident Report of @1@1 Manor\""
   },
   AwakerStory_11243_Title = {Text = "Story: I"},
   AwakerStory_11243_UnlockDesc = {
@@ -980,7 +859,7 @@ Is it fear of the nightmares that plague her? Or fear of longing for the things 
   },
   AwakerStory_11244_Title = {Text = "Story: I"},
   AwakerStory_11244_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11245_Content = {
     Text = [[
@@ -1015,7 +894,7 @@ Sylvia's voice was gentle and warm, while Aigis's sounded like a mosquito's whim
     Text = "Affinity Level 7"
   },
   AwakerStory_11247_Content = {
-    Text = "She was born before recorded human history, in an ancient civilization that can no longer be verified.\n\nThere, the people from the stars built glorious realms and temples dedicated to immortal gods. She grew up immersed in faith, devout from a young age, determined to become an apostle of the gods.\n\nHowever, divine callings are not easily attained; she yearned for miracles and wonders but never witnessed any.\n\nIt was not until Tulu ascended to the throne that she finally rose to the position of high priestess—an unforgettable moment filled with profound ecstasy and joy that shook her very spirit.\n\nShe finally witnessed a miracle and understood the truth: this young king was the embodiment of the immortal she had longed for.\n\nYears later, a catastrophic flood destroyed their civilization. She heard the final prophecy about immortality from Tulu and returned to the temple to pray until her last breath.\n\nAfter countless ages, new humans repopulated the land, and the events of prehistory were forgotten.\n\nThus, Miryam's trials had only just begun."
+    Text = "She was born before human history was written, in an old civilization no record can confirm today.\nThere, the children of the stars raised glorious kingdoms and temples to an immortal god. She grew up inside that faith, devout from childhood, set on becoming an apostle of the divine.\nBut a god's calling is not so easily won. She hungered for miracles and visions, and not once did she see them.\nNot until Tulu took the throne, and her diligence at last lifted her to High Priestess—the moment she would never forget, when a deep, reeling joy flooded her soul and set her spirit trembling.\nAt last she had seen a miracle; at last she understood the truth of it. This young king was the very thing she had hungered for: the immortal made flesh among mortals.\nYears later the great flood came and drowned the civilization. She heard from Tulu the last prophecy of the immortal, then returned to the temple and prayed until the final moment.\nAges came and went, seas turned to land, a new humanity spread across the earth, and no one remembered anything from before.\nAnd from there, Miryam's trial had only just begun."
   },
   AwakerStory_11247_Title = {Text = "Story: III"},
   AwakerStory_11247_UnlockDesc = {
@@ -1029,7 +908,18 @@ Sylvia's voice was gentle and warm, while Aigis's sounded like a mosquito's whim
     Text = "Affinity Level 9"
   },
   AwakerStory_11249_Content = {
-    Text = "Ryker is known as the \"Lucky Detective\" by his detective friends.\n\nAs the name suggests, he is a lucky person: whenever he places a bet, he wins ten times the stake; whenever he guesses, he chooses the right answer.\n\nThe \"Lucky Detective\" doesn't have to be an actual detective; he‘s solved many cases by chance alone, so he was embraced on this path.\n\nHe doesn't solve cases by deduction, relying on luck instead. Just a tour around the crime scene and he stumbles upon the culprit; just walking along the road, he picks up key evidence.\n\nWith such good fortune, he's lived out a smooth twenty-five years.\n\nHe never worries about yesterday, nor frets about tomorrow."
+    Text = [[
+Ryker is known as the "Lucky Detective" by his detective friends.
+
+As the name suggests, he is a lucky person: whenever he places a bet, he wins ten times the stake; whenever he guesses, he chooses the right answer.
+
+The "Lucky Detective" doesn't have to be an actual detective; he's solved many cases by chance alone, so he was embraced on this path.
+
+He doesn't solve cases by deduction, relying on luck instead. Just a tour around the crime scene and he stumbles upon the culprit; just walking along the road, he picks up key evidence.
+
+With such good fortune, he's lived out a smooth twenty-five years.
+
+He never worries about yesterday, nor frets about tomorrow.]]
   },
   AwakerStory_11249_Title = {
     Text = "Basic Information"
@@ -1046,17 +936,12 @@ Sylvia's voice was gentle and warm, while Aigis's sounded like a mosquito's whim
   },
   AwakerStory_11252_Content = {
     Text = [[
-Since the day she entered the prison, her memories have been stained with blood. 
-
-The once mundane and warm recollections now feel like false dreams, blurred and cracked, turning into sharp Fragments embedded in her Caro. 
-
-She can no longer recall the gentle embrace or caring faces; only eternal hatred and Question remain in her heart. 
-
-Pain, humiliation, Betrayal... What caused all this suffering? 
-
-She asks herself daily, but until freedom arrives, no one answers. 
-
-So, she decides to seek the answers herself, interrogating every dirty heart torn from their screaming chests.]]
+Her memory has been steeped in blood since the day she was taken to prison. 
+Whatever was ordinary and warm before feels like a lying dream now, blurred and split apart, driven into her flesh as so many sharp pieces. 
+She can't recall the gentle arms or the worried face anymore; all that stays in her is hatred, and a question, and no end to either. 
+Pain, humiliation, betrayal... what was any of it for? 
+She asked, day after day, and no one ever answered, right up to the day freedom came. 
+So she will find the answer herself: she will put the question to every filthy heart, one at a time, tearing it from the wailing, screaming chest that holds it.]]
   },
   AwakerStory_11252_Title = {
     Text = "Basic Information"
@@ -1088,10 +973,10 @@ During the "Hellhound" incident in Lai Town No. L-776, her mother, Francis Oswoo
   },
   AwakerStory_11254_Title = {Text = "Story: I"},
   AwakerStory_11254_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11255_Content = {
-    Text = "Wanda is smart, rich, and beautiful. As she says, she lives for pleasure. She turns men into her slaves and places her moonlit, cold feet on their backs. The crowned Venus, she is the embodiment of evil and dreams; in this dark shadow, her slender figure shines."
+    Text = "Wanda is clever, rich, and beautiful, and as she says herself, she lives to enjoy herself. She makes men her slaves, then sets her feet, cold as moonlight, on their backs. Venus in her laurel crown, she is evil and reverie made flesh, and in all this darkness she alone, tall and slender, shines."
   },
   AwakerStory_11255_Title = {
     Text = "Basic Information"
@@ -1100,23 +985,14 @@ During the "Hellhound" incident in Lai Town No. L-776, her mother, Francis Oswoo
     Text = "Awakener Level 1"
   },
   AwakerStory_11256_Content = {
-    Text = "When trying to query records of Lily Oswood, Erica triggered 81 error alerts. As someone who was once forgotten by the world, Lily's birth records and medical history have turned into a handful of black sludge.\n\nBut we can still observe her silver shape through special instruments: delicate twists, resembling strands of intertwined hair—more accurately, like a child's lanugo.\n\nIt is particularly noteworthy that Lily always expresses a special attachment to linkers, and perhaps identifying herself as \"mother\" rather than calling herself a \"companion\" or \"master\" may help to bridge a quicker relationship with her"
+    Text = "When Erica tried to pull the records on Lily Oswood, she returned eighty-one error alerts. Lily was forgotten by the world once; her birth certificate and her medical files have all rotted into a handful of black silt.\nWe can still observe the shape of her Silvercore with specialized instruments: fine and curling, like several strands of hair twisted together—more precisely, like an infant's downy hair.\nOne point deserves particular attention. Lily always shows an unusual attachment to her Linker. Presenting yourself as her \"mother,\" rather than as a \"companion\" or a \"master,\" will likely bring you close to her much faster."
   },
   AwakerStory_11256_Title = {Text = "Story: I"},
   AwakerStory_11256_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11257_Content = {
-    Text = [[
-At the age of ten, Ramona became a regular at the university training grounds. Daring to accept training from the Black-clad Swordsman despite being human, she earned the admiration of many investigators.
-
-After officially beginning her prerequisite courses, her eidetic memory, perfect test scores, and elegant yet deadly swordsmanship elevated her status at Mythag. Discipline and excellence became her defining traits.
-
-However, many were puzzled as to why, despite her outstanding abilities, Ramona never received solo missions. Having been admitted early, she spent a full five years in prerequisite courses, watching cohort after cohort of investigators enter the world of mysticism.
-
-What was she waiting for? What mission had been entrusted to her?
-
-The answer came when the new Keeper enrolled.]]
+    Text = "From the age of ten, Ramona was a fixture at the university training grounds. A human girl willing to take instruction from the black-clad swordsman—plenty of Investigators admired her for that alone.\nOnce she formally began the preparatory courses, her flawless memory, her perfect papers, and her elegant, lethal swordsmanship pushed her standing at Mythag higher and higher. Discipline and excellence became her other names.\nWhat puzzled so many was that for all her brilliance, Ramona was never cleared to take a mission on her own. Admitted early, she spent a full five years in preparatory courses, watching class after class of Investigators leave for the world of the occult.\nWhat was she waiting for? What purpose had been laid on her?\nThe question was answered when the new Keeper enrolled."
   },
   AwakerStory_11257_Title = {Text = "Story: II"},
   AwakerStory_11257_UnlockDesc = {
@@ -1134,25 +1010,18 @@ The answer came when the new Keeper enrolled.]]
   },
   AwakerStory_11259_Title = {Text = "Story: I"},
   AwakerStory_11259_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11260_Content = {
     Text = [[
-When the mountaineer reaches the peak of Elworth.
-
-When the competitor lifts the world's number one trophy.
-
-When the devout listens to the Revelation in dreams.
-
-When victory comes too easily, the accompanying satisfaction may turn into bland inertia.
-
-Looking around, there are no opponents, no fun at all.
-
-On the surface, Ryker yearns for an exhilarating game, craving the heart-pounding moment after an ALL-IN, desiring the surge of adrenaline.
-
-"There is no need to say those things. Only I understand you. What you truly desire is simply failure.
-
-Let me grant you the sweetest failure."]]
+When the climber reaches the summit of Elworth.
+When the champion lifts the trophy that names him first in the world.
+When the devout hears revelation in his sleep.
+When victory comes too easily, the satisfaction that follows dulls into ordinary habit.
+He looks around and finds no rival left, and no pleasure either.
+On the surface, Ryker craves the high-stakes game, the heart leaping into his throat after an ALL-IN, the moment adrenaline breaks loose.
+"Spare me the speech. I'm the only one who understands you. All you crave is losing.
+So let me grant you the sweetest defeat of all."]]
   },
   AwakerStory_11260_Title = {Text = "Story: IV"},
   AwakerStory_11260_UnlockDesc = {
@@ -1178,20 +1047,17 @@ Having tasted the bitterness of betrayal herself, she would never turn her sword
   },
   AwakerStory_11262_Content = {
     Text = [[
-The aftereffects of incomplete awakening, coupled with the psychological impact of switching Links, have caused significant regression in Lily's character and mentality. Her silence on campus is evident to all.
-
-Apart from staying close to the Keeper and Awakener Lotan, Lily is rarely seen alone around the campus. She doesn't attend classes nor join other Awakeners in their games. When not in battle, she quietly awaits orders in her dorm.
-
-Lily's room window faces the Silver Key Tomb at the back of the campus. As the sun sets, she stands by the window, staring blankly at the tomb bathed in faint yellow light.
-
-The Silver Key-shaped tombstones cast long shadows in the setting sun, and Lily stands in silence, just like the tombstones outside.]]
+The aftereffects of an incomplete Awakening, along with the psychological shock of being handed to a new Linker, have left Lily's personality and mind noticeably regressed. Everyone on campus has noticed how little she speaks.
+Apart from trailing after the Keeper and the Awakener Lotan, Lily is almost never seen around the university on her own. She doesn't come to class, and she doesn't join the younger Awakeners' games. When she isn't deployed, she simply waits in her dorm, quietly, for orders.
+Her window looks straight out onto the Keygrave behind the campus. At sunset she stands there, staring out at the graves under that dull yellow light.
+The silver-key headstones draw long, thin shadows in the low sun, and Lily at the window is every bit as silent as they are.]]
   },
   AwakerStory_11262_Title = {Text = "Story: II"},
   AwakerStory_11262_UnlockDesc = {
     Text = "Affinity Level 5"
   },
   AwakerStory_11263_Content = {
-    Text = "This is a city of flowers and poetry, where a lingering love poem is equivalent to a freshly cut rose and can be exchanged for a week's food for a family of three. The emergence of a masterpiece also signifies that a talented poet will rise to fame.\n\nThat person used to be a gardener who spent her days with fertilizer and dead branches, relishing the flattery and admiration brought by elegant verses. She no longer tended to gardening matters, even locking the greenhouse and forbidding anyone from entering the flower room.\n\nWhen asked by others, she would only reply that there was \"Inspiration\" hidden in the greenhouse.\n\nThey were born insignificant, the children of noble retainers. With the establishment of the Constante Federation, the old nobles were purged, and they lost their place to stay.\n\nThat was a maid who grew up accompanying the young lady but showed her talent for writing early on — but how could a servant read poetry?\n\nSurrounded by an ever-changing environment, the talent for poetry could not provide the girl with survival capabilities. Everything made the girl even more out of place and more melancholic and sad.\n\nUntil the gardener extended her hand — that hand, cut by thorns, bestowed upon her a garden. In this tiny kingdom, they spent the happiest time of their lives.\n\nThe peaceful life began to change with a poem received from the gardener.\n\nHer friend's talent was so moving that she wanted more people to see this poem dedicated to a friend.\n\nThe shy and melancholic friend was unwilling to sign, so the gardener signed her name in the signature place — \"If published, it would also be convenient for them to send reward money.\"\n\nThe gardener's change also started from the first draft fee.\n\nShe could not understand why she suddenly went from protector to burden.\n\nShe could not understand why her friend could effortlessly gain all the love and praise, while her own hard work was defenseless before talent.\n\nBlinded by desire and jealousy, she began to use her friend's trust to deceive her creations. The deceitful behavior could not be turned back. The seed was buried in the gardener's heart from the beginning, and as the reputation of the talented poet spread, it began to sprout, blooming into a bud during a street interview — the fervent fans asked the gardener questions about those secret and lingering emotions in the poems, which the gardener could not read and was soaked in sweat, hurriedly leaving the scene. Returning to the flower room late at night, faced with her friend's concerned gaze, the panicking flowers bloomed at that moment.\n\nAfter a fire shocking Cité, the talented poet announced her retreat, disappearing with the wealth and fame she earned in a short time."
+    Text = "This is a city of flowers and poetry. Here a tender love poem is worth a bunch of freshly cut roses—or a week's bread for a family of three. And when a masterpiece appears out of nowhere, it means some genius poet is about to be famous.\nShe had once been a gardener, her days spent among fertilizer and dead cuttings. Now she savored the flattery and adoration her elegant verses brought her. She gave up the garden entirely, even locked the greenhouse and let no one set foot inside it.\nWhen people asked, all she would say was that her \"inspiration\" was kept in there.\nThey were born to nothing, the children of servants loyal to the nobility. When the Constante Federation was founded and the old aristocracy was purged, they lost their place in the world along with it.\nOne of them had been a lady's maid, raised at her mistress's side, and she showed a gift for words very early—but what business did a servant have with poetry?\nThe world around them was changing by the day, and a talent for verse could not keep a girl alive. All of it left her more out of place, more melancholy, more sorrowful.\nThen the gardener held out her hand—that hand torn open by thorns—and gave her a garden. In that tiny kingdom the two of them spent the happiest days of their lives.\nThe quiet life began to change with a poem the gardener received.\nHer friend's talent was so moving. She wanted more people to see this poem written for her.\nThe shy, melancholy friend refused to sign it, so the gardener put her own name at the bottom—\"If it gets published, they'll need a name to send the money to.\"\nThe gardener began to change with that first payment.\nShe could not understand how she had gone, so suddenly, from protector to burden.\nShe could not understand why her friend collected all the love and all the praise without effort, while her own labor counted for nothing against such talent.\nHer head clouded by wanting and envy, she began using her friend's trust to coax the poems out of her. There was no going back from a lie like that. The seed had been in the gardener's heart from the beginning; it sprouted as the genius poet's name spread, and it budded at a street interview—devoted admirers pressed her about the secret, aching feelings hidden in the verses, and the gardener, who could not read the poems at all, broke into a sweat and fled. Late that night she came back to the greenhouse, and there, under her friend's worried look, the flower of panic opened.\nAfter a fire that shocked all of Cité, the genius poet announced she would write no more, and vanished with the wealth and fame she had won in so little time."
   },
   AwakerStory_11263_Title = {Text = "Story: III"},
   AwakerStory_11263_UnlockDesc = {
@@ -1214,7 +1080,7 @@ The Silvercore was later sealed by the Awakener Department, numbered 6291-S-S-01
     Text = "Affinity Level 3"
   },
   AwakerStory_11265_Content = {
-    Text = "After being Awakened, we finally learned what kind of life Murphy led in the Order.\n\nShe spends a lot of time on her appearance before going out, always carrying a parasol. Afternoon tea is at 4 PM, accompanied by milk tea and strawberry jam scones. Maintaining cleanliness and elegance, living like a lady—this is her destiny, and she insists on living as such no matter where she is.\n\n(Note from the Archivist: I think her grabbing beef pudding with her hands is far from ladylike...)\n\nEven without servants to command, she lives exactly as she wishes, which is somewhat comforting.\n\nDue to a certain Event, she rarely interacts with Awakeners Miriam and Goliath, often ignoring them. She displays a complex expression when meeting Awakener Tulu.\n\nTalking about the past makes her irritable. Perhaps she just needs more time to heal."
+    Text = "Now that she has been Awakened, we finally know what sort of life Murphy led in the Order.\nA parasol always in hand, and a great deal of time spent on her appearance before she will step outside. Afternoon tea at four, milk tea with scones and strawberry jam. Neat, elegant—a lady's calling, as she sees it, and wherever she happens to be, she insists on living like one.\n(Archivist's note: I'd argue the way she grabs beef suet pudding in her bare hands is not especially ladylike...)\nThere are no servants left for her to order about now, yet she still lives exactly as she wishes, and that is genuinely good to see.\nBecause of what happened, she has almost nothing to do with the Awakeners Miryam and Goliath—she will look straight through them on purpose. When she meets the Awakener Tulu, her face becomes very difficult to read.\nBring up the past and her temper turns foul. Perhaps she still needs a little time to settle."
   },
   AwakerStory_11265_Title = {Text = "Story: II"},
   AwakerStory_11265_UnlockDesc = {
@@ -1233,7 +1099,7 @@ The words of the Our Father are forever engraved onto the Tablet, and through th
     Text = "Awakener Level 1"
   },
   AwakerStory_11267_Content = {
-    Text = "He always wandered by the lakeside with a gloomy expression. Gradually, the students began to refer to the lakeside as \"the Territory of the Sullen Half-Fish Man\". Thus, he came every day like a lord, solemnly inspecting his domain. When he dove into the lake bottom, the swirling bubbles gently enveloped him; underwater, the jeers from the shore seemed to fade into obscurity."
+    Text = "He is always scowling, always drifting along the lakeshore alone. Bit by bit the students have taken to calling that stretch of water \"the gloomy half-Deep One's territory.\" So he comes every day and patrols it, solemn as any lord. When he throws himself in, the churning bubbles wrap around him gently; down there, the jeering from the bank is hard to make out."
   },
   AwakerStory_11267_Title = {
     Text = "Basic Information"
@@ -1256,10 +1122,7 @@ Her final torched gaze before being beheaded by the hero, must have been cling t
     Text = "Affinity Level 7"
   },
   AwakerStory_11269_Content = {
-    Text = [[
-She seems to be constantly circling around the motorcycle named "Phantasm": tightening a screw here, adjusting a pipe there... It's an endless project, and although many believe she has done the best repairs, she still immerses herself in it day after day. 
-
-The reason lies in that vague feeling of "something is still missing".]]
+    Text = "She always seems to be circling that motorcycle of hers, the \"Phantom\"—a screw tightened here, a line adjusted there. The work has no end to it. Plenty of people tell her the repairs could not possibly be better, and still she buries herself in it, day after day.\nThe reason is a feeling she cannot account for: that something is still missing."
   },
   AwakerStory_11269_Title = {
     Text = "Basic Information"
@@ -1289,16 +1152,7 @@ The reason lies in that vague feeling of "something is still missing".]]
     Text = "Affinity Level 5"
   },
   AwakerStory_11273_Content = {
-    Text = [[
-All meaning dissipates like sand, the world's false curtain fades in her eyes, and everything returns to the most primordial darkness.  
-
-In this final performance on the pitch-black stage, the dancer of science still dances with all her might.  
-
-She no longer cares about being slowly devoured by dissolution, as the ending of the play was written from the very beginning.  
-
-As in the past, she will unreservedly dedicate the power of genius to the world in a manner closest to the truth.  
-
-If you ask her gently, she will insist that she still holds love for humanity and the world; she wants to end all suffering in the world and bring people back to their true, original home.]]
+    Text = "All meaning scatters like sand, the world's false curtain falls away before her eyes, and everything returns to the first darkness.  \nIn the last performance on that lightless stage, the dancer of science goes on dancing with everything she has.  \nShe no longer minds that Dissolution is slowly eating her, because the ending of the piece was written before it began.  \nAs always, she will give the world every ounce of her genius, by the method that comes closest to truth.  \nPress her a little and she will insist she still loves humanity and the world—that she means to end all suffering here, and bring people home to where they truly began."
   },
   AwakerStory_11273_Title = {Text = "Story: IV"},
   AwakerStory_11273_UnlockDesc = {
@@ -1309,7 +1163,7 @@ If you ask her gently, she will insist that she still holds love for humanity an
   },
   AwakerStory_11274_Title = {Text = "Story: I"},
   AwakerStory_11274_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11275_Content = {
     Text = [[
@@ -1363,18 +1217,7 @@ Miss Peaslee also notices this. Once she said to me half-jokingly, "Hey, don't y
     Text = "Awakener Level 1"
   },
   AwakerStory_11278_Content = {
-    Text = [[
-Caecus despised humans, even as a child. 
-
-Once, he saved a drowning little girl but was accused by other children of being a monster; he tried to keep his distance, yet they chased him, shouting "stinky frogman." 
-
-During those gloomy years, the only glimmer of hope for him came from Uncle Oren's letters. His vast knowledge contained endless tales of monsters that captivated young Caecus. However, the happiness was fleeting, as Uncle Oren inexplicably vanished a few years later.
-
-At the age of 16, Caecus returned to visit his grandfather and accidentally discovered Oren's manuscript. He finally understood the noble meaning hidden within the twisted patterns on his body.
-
-Hmph, humanity is ultimately a lowly species.
-
-From then on, he no longer succumbed to pessimism but patiently waited for the day destiny would arrive.]]
+    Text = "Caecus hated humans. He hated them even as a child.\nHe once pulled a drowning little girl out of the water, and the other children called him a monster for it. When he kept well away from them, they chased him down shouting \"stinking frogman.\"\n\nIn all those bleak years, the one thing he had to look forward to was a letter from Uncle Orne. Orne's learning was vast, and it came with an endless supply of ghost stories that left little Caecus spellbound. It did not last. A few years on, Uncle Orne simply vanished.\nThen, at sixteen, Caecus went back to visit his grandfather's house and happened upon Orne's manuscripts. At last he understood the noble meaning hidden in the twisted markings on his skin.\nHah. Humans. Lowly creatures in the end, all of them.\nAfter that he stopped despairing. He waited instead—waited for the day his destiny would come for him."
   },
   AwakerStory_11278_Title = {Text = "Story: III"},
   AwakerStory_11278_UnlockDesc = {
@@ -1382,26 +1225,20 @@ From then on, he no longer succumbed to pessimism but patiently waited for the d
   },
   AwakerStory_11279_Content = {
     Text = [[
-Few people in school remember that the boy was once called the "Death Knight". 
-
-Only at midnight does the scenery of that day transform into a nightmare, infiltrating the boy's dreams.
-
-The dissoluted bodies invading the campus, the collapsed bell tower, the barely surviving "Keeper". 
-
-"Don't cry, Ogier, it's not your fault..." 
-
-The iron cavalry invading the home, the tilted palace, the black blood flowing from the princess's fingers.
-
-"Don't sacrifice yourself for me, Ogier, you've done enough already..." 
-
-The grains of memory entwined with pain wash over the boy's spirit.]]
+Hardly anyone at the school still remembers that the boy was once called the "Death Knight."
+Only at midnight does that day come back as a nightmare and creep into his dreams.
+The Dissolutes overrunning the campus. The bell tower coming down. The "Keeper," barely breathing.
+"Don't cry, Ogier. This isn't your fault..."
+The cavalry overrunning his homeland. The palace in ruins. Black blood running from the princess's fingers.
+"Don't throw your life away for me, Ogier. You've done more than enough..."
+The grit of memory carries pain with it, and it scours the boy's soul.]]
   },
   AwakerStory_11279_Title = {Text = "Story: III"},
   AwakerStory_11279_UnlockDesc = {
     Text = "Affinity Level 7"
   },
   AwakerStory_11280_Content = {
-    Text = "Some Awakeners struggle to adapt to their new vessels and lives, while others embrace the change, pivoting eagerly into their second life.\n\nTulu belongs to neither category. Never has any Awakener displayed such blatant, naked indifference toward the modern world.\n\nHis aptitude is peerless; perhaps he has already peered through the veil of current crises and global shifts. Yet, he prefers to lose himself in the depths of sleep.\n\nDespite having no desire for fame, he has become a figure of renown among both humans and Awakeners at the university. Researchers scrutinize his every move, churning out paper after paper on his behavior. The Departments of Archaeology and Astronomy frequently send invitations to academic symposia, almost always requesting him by name.\n\nTulu's influence among his fellow Awakeners is equally profound: Murphy grows sullen at the mere sight of him; Goliath seems perpetually locked in a silent, private rivalry with him; and Miriam treats his every word as divine law.\n\nTo all of this, he maintains a singular lack of affect—harboring no expectations, making no demands. He grants the occasional request only as the whim strikes him; otherwise, he remains unreachable."
+    Text = "Some Awakeners struggle to adapt to their new vessels and lives, while others embrace the change, pivoting eagerly into their second life.\n\nTulu belongs to neither category. Never has any Awakener displayed such blatant, naked indifference toward the modern world.\n\nHis aptitude is peerless; perhaps he has already peered through the veil of current crises and global shifts. Yet, he prefers to lose himself in the depths of sleep.\n\nDespite having no desire for fame, he has become a figure of renown among both humans and Awakeners at the university. Researchers scrutinize his every move, churning out paper after paper on his behavior. The Departments of Archaeology and Astronomy frequently send invitations to academic symposia, almost always requesting him by name.\n\nTulu's influence among his fellow Awakeners is equally profound: Murphy grows sullen at the mere sight of him; Goliath seems perpetually locked in a silent, private rivalry with him; and Miryam treats his every word as divine law.\n\nTo all of this, he maintains a singular lack of affect—harboring no expectations, making no demands. He grants the occasional request only as the whim strikes him; otherwise, he remains unreachable."
   },
   AwakerStory_11280_Title = {Text = "Story: II"},
   AwakerStory_11280_UnlockDesc = {
@@ -1443,13 +1280,10 @@ The maid blinked her amber eyes. She had many more beautiful wishes, but she cou
   },
   AwakerStory_11283_Content = {
     Text = [[
-She calculated the speed of her sword, the angle to avoid attacks.
-
-She calculated the feasibility of escape plans and the probability of the world moving toward the future.
-
-Until the very end, she never stopped calculating.
-
-Just as she never stopped walking this desolate path.]]
+She calculated the speed of a sword stroke, the angle that would carry her clear of a blow.
+She calculated whether an escape plan could work, and the odds that the world still had a future to reach.
+Right to the very end, she never gave up the arithmetic.
+Just as she never gave up walking that road where no one else walked.]]
   },
   AwakerStory_11283_Title = {
     Text = "Basic Information"
@@ -1471,7 +1305,7 @@ Just as she never stopped walking this desolate path.]]
   },
   AwakerStory_11285_Title = {Text = "Story: I"},
   AwakerStory_11285_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11286_Content = {
     Text = [[
@@ -1491,13 +1325,10 @@ On November 9, two Silvers were unearthed at the site, which were later taken ba
   },
   AwakerStory_11287_Content = {
     Text = [[
-On her first day at Mythag, Wanda was severely accused of "arbitrarily trampling on others".
-
-According to a student who wished to remain anonymous, he just happened to pass by the library and accidentally made eye contact with Wanda, and was then thrown to the ground. @2 was put on @3 (the student refused to disclose more details).
-
-The process of Damage took no more than five minutes, and the situation was severe and appalling.
-
-The Mythag Disciplinary Committee (hereinafter referred to as MDC) expressed high concern and deep sympathy regarding this matter. A specialized task force has been established to conduct thorough ideological and behavioral reform for Wanda, in order to help her quickly integrate into campus life.]]
+On her very first day at Mythag, Wanda faced grave charges of "trampling others at will."
+According to a student who wished to remain anonymous, he was simply passing the library when he happened to meet Wanda's eyes. He was then thrown to the ground, @2 and fitted with @3 (the student declined to give further details).
+The whole ordeal lasted less than five minutes from start to finish. The conduct was vicious and appalling.
+The Mythag Disciplinary Committee (hereafter the MDC) regards this matter with the utmost seriousness and extends its deepest sympathy. A special task force has now been formed, and Wanda will undergo continued and thorough correction of both attitude and behavior, so as to help her adjust to campus life as soon as possible.]]
   },
   AwakerStory_11287_Title = {Text = "Story: II"},
   AwakerStory_11287_UnlockDesc = {
@@ -1525,18 +1356,18 @@ But perhaps this is the arrogance befitting one born with the planet itself. As 
     Text = "Awakener Level 1"
   },
   AwakerStory_11290_Content = {
-    Text = "Whenever night falls, Nautila will burrow into the storeroom with her mother, pick up various tools, and piece together a unicycle called Phantasm.  \n\n\"Why not just buy one directly?\" the young girl looked up and asked her mother, who was holding the tools, \"Then we could go out and adventure right away.\"  \n\nHer mother held her hand, teaching her how to weld metal quickly and well while saying:  \n\"Machines, like people, each have different temperaments and personalities. Only those who truly understand us can spend longer time with us.\"  \n\n\"Like friends?\"  \n\n\"Except that machines are made by us—that's right, like friends.\"  \n\nThe huge wheels must be sturdy, and the engine must be durable, because once they set off, they won't easily turn back. They want to travel the world together and complete a grand adventure.  \n\nIllness took her mother away, leaving behind a workshop full of tools but void of life. Nautila held the unfinished Phantasm, determined to complete her and her mother's dream with this cold friend.  \n\nUntil the last journey."
+    Text = "When night fell, Nautila and her mother would slip into the storeroom, take up their tools, and work on the monowheel they were piecing together from saved-up parts: the Phantom.\n\"Why don't we just buy one?\" she asked as a child, looking up at her mother and her tools. \"Then we could leave on our adventure right now.\"\nHer mother took her hand and, while teaching her how to lay down a fast, clean weld, said:\n\"Machines are like people. Every one of them has its own temper, its own character. Only the ones that truly understand us will stay with us for the long road.\"\n\"Like friends?\"\n\"Apart from the part where we build them—yes. Like friends.\"\nThe great wheel had to be strong and the engine had to last, because once they set out, they would not turn back easily. They were going to cross the whole world together, on one enormous adventure.\nIllness took her mother and left behind a repair shop full of tools and empty of everything else. Nautila held the unfinished Phantasm and swore she would finish her mother's dream and her own, with this cold friend at her side.\nUntil the last voyage."
   },
   AwakerStory_11290_Title = {Text = "Story: III"},
   AwakerStory_11290_UnlockDesc = {
     Text = "Affinity Level 7"
   },
   AwakerStory_11291_Content = {
-    Text = "Year 3@2 Summer, legends of sea monsters spread across the Irian Isles.\n\nFishermen claimed to have spotted a five-story-tall cephalopod near the shore. Its skin was deep crimson, with black concentric rings on its tentacles.\n\nI heard this rumor while verifying suspected D-phenomenon in Mianland with Senior Johansen. The next day, the senior set sail for the Irian Isles, and I wrote this report in the Amirante Ocean.\n\nOn the third day of sailing, vast fish carcasses appeared: mackerel, flounder, dolphins, and even a pregnant sperm whale—I swear! Old sailors blamed oxygen depletion caused by overbreeding, but I felt like we were missing something...\n\nOn the eighth day of sailing, my seasickness worsened, and severe nausea made it nearly impossible to eat. Despite nearing the Irian Isles, Johansen insisted on returning@3... I didn't understand, but I trusted the senior.\n\n—Bale Columbus \"Year 3@2 Summer Internship Report\""
+    Text = "In the summer of 3@2 A.F., stories of a sea monster began going around Niugini Island.\nFishermen claimed they had sighted a cephalopod some five stories tall in the coastal waters. Deep red all over, with black concentric rings along its tentacles.\nWhen the rumor reached me, Johansen and I were verifying a suspected Dissolution Phenomenon in the Medan region. The next day he had a ship ready for Niugini Island. I am writing this report in the middle of the Amirante Ocean.\nDay three of the voyage: dead fish across the surface in great drifts—mackerel, flounder, dolphins. I swear there was a pregnant sperm whale among them. The old hands all say overbreeding starves the water of oxygen and that is what kills them, but I can't shake the feeling that we are missing something...\nDay eight: my seasickness is far worse, and the nausea is bad enough that I can hardly eat. We were close to Niugini Island, but Johansen insisted we turn back @3... I don't understand it, but I have chosen to trust him.\n—Bell Columbus, \"Internship Report, Summer of 3@2 A.F.\""
   },
   AwakerStory_11291_Title = {Text = "Story: I"},
   AwakerStory_11291_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11292_Content = {
     Text = [[
@@ -1559,12 +1390,7 @@ But the original "Murphy" is truly gone forever. The girl who once, with a burst
     Text = "Affinity Level 7"
   },
   AwakerStory_11293_Content = {
-    Text = [[
-I love the sea. Febvre's sea. The Prussian blue sea. The sea with warm, moist breezes. The sea that looks like a painting from the sanatorium's window. The sea with returning sails. The sea nurturing countless lives like a mother.
-
-Now, I've finally returned to the tranquil sea, back to before birth, back to being enveloped in my mother's amniotic fluid. The currents gather the unfortunate Fragments, piecing me together among bones and coral. The deep-sea fish swim past, listening to the laments of fate's suffering.
-
-Mother, if I could be born again, would I be happier?]]
+    Text = "I love the sea. The sea at Febvre. The Prussian-blue sea. The sea that sends up a warm, damp wind. The sea that looks like an oil painting through the window frames of the sanatorium. The sea that carries the sails home. The sea that mothers countless lives.\nNow, at last, I have come back into the quiet water—back to before I was born, back into the womb, wrapped in my mother's waters. The currents gather up the unlucky pieces and put me together again among white bones and coral. Fish of the deep swim through me, listening to those sighs about fate and suffering.\nMother—if I could be born into the world one more time, could I be a little happier?"
   },
   AwakerStory_11293_Title = {Text = "Story: IV"},
   AwakerStory_11293_UnlockDesc = {
@@ -1582,14 +1408,14 @@ Mother, if I could be born again, would I be happier?]]
   },
   AwakerStory_11295_Title = {Text = "Story: I"},
   AwakerStory_11295_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11296_Content = {
     Text = "A.F.18@1/@1/@2 Infantry Regiment, the Kingdom of Remouahe, Port Alexandria\nThe situation in Port Alexandria is stabilizing. The 3rd and 4th battalions, along with three companies of musketeers, have crossed the canal to proceed to @4 for the next stage of operations. Now only the 1st battalion and a company of musketeers remain in Port Alexandria.\n\nA squad encountered rebels during a patrol and quickly dealt with them. They brought back an interesting trinket that looks like silver but is heavier. I've stored it in the safe; the commander will like this gift.\n\n.....\n\nDay 13 of the garrison, soldiers from various companies are showing abnormal behavior, including but not limited to attacking comrades, officers, destroying inventory, and military equipment. These soldiers, along with the earlier madmen, are now under my direct supervision in confinement.\n\nTheir eyes are bloodshot, and they drool, looking more like pitiful animals than soldiers. Madness is spreading here; I'm worried it will become a plague.\n\n.....\n\nDay 30 of the garrison.\n\nTo date, 370 soldiers have shown mad behavior. After 20 days of severe hysteria, 331 of them developed limb numbness and paralysis. Their aggression remains strong; two military doctors were bitten while trying to treat them.\n\nThe madness continues to spread. I've reported the situation, hoping for swift action.\n\n.....\n\nThe Committee took over the Alexandria garrison for 10 days; people still fall into madness, my brothers one after another. Why are only we suffering this damned plague? Why are the locals fine? Why do the rebels who hassle us remain unaffected?\n\nMy head hurts more and more, and the doctors are helpless—they fell into madness before me and became those biting monsters.\n\nI fear I will also go mad.\n\nThey say we have to wait for the Mythag University people. Damn them, we fought for our country, we shouldn't be treated this way.\n\n.....\n\nI know now, I finally know. It's a vengeful spirit within that piece of silver, seeking revenge on all who invaded this land. That one-legged woman wants us to leave, wants us all gone, to return everything here to its original owners. Yes, yes, it should be this way, we never should've come, never started this war, I @1@3@4@2@1@2@3\n— Excerpt from the \"@2 Infantry Regiment 1st Battalion Acting Commander's Log\""
   },
   AwakerStory_11296_Title = {Text = "Story: I"},
   AwakerStory_11296_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11297_Content = {
     Text = "She was not born thirsting for blood. Once, she basked in warmth as fervent and fleeting as a night-blooming epiphyllum. Betrayal and imprisonment fanned the flames of her defiance; the fire of vengeance soon scorched Maysia. Steeped in endless resentment, she has since shuttered her heart to all..."
@@ -1601,7 +1427,7 @@ Mother, if I could be born again, would I be happier?]]
     Text = "Awakener Level 1"
   },
   AwakerStory_11298_Content = {
-    Text = "Due to the fact that the Genesis Awakener, formerly known as the \"Brain in a jar,\" has a history of breaking free from the S355 restrainer, it has been relocated by Dean Czort and placed in a new special dissolution restrainer.\n\nThis restrainer is located deep within the Black Pool. To ensure that there are no other instruments or items within a 30-meter radius of the restrainer, the Black Pool monitoring team has arranged for at least one patrol every 60 minutes.\n\nDuring monitoring, it has been noted that this Awakener remains conscious and almost never engages in sleep activities. The Awakener once attempted to narrate to the patrol members about its previous illegal Silver chip modification experiments, and a team member fell into madness after brief communication.\n\nCurrently, all patrol teams consist of three members, who are strictly prohibited from making contact or conversing with the Awakener and must wear soundproof earmuffs throughout the patrol.\n\n......\n\nThe confidentiality restriction level of this Awakener has reached the highest level of Awakener management. No one informed of the details is allowed to disclose information about this Awakener inside or outside of Mythag, and without the dean's approval and personal escort, visits are prohibited.\n\n— Excerpted from \"Mythag Black Pool Monitoring Team Report Records\""
+    Text = "As this Genesis Awakener, formerly the \"Brain in a Vat,\" has a history of breaking free of the S355 restraint unit, Director Czort has carried out its transfer into a new type of specialized Dissolution restraint unit.\nThe unit is located deep in the Black Pool. No other instrument or object is to be present within a thirty-meter radius of it, and the Black Pool monitoring team is to run inspection rounds at least once every sixty minutes.\nMonitoring shows that the Awakener remains conscious at all times and has almost never been observed to sleep. She has attempted to tell patrol members about the illegal Silvercore modification experiments she previously conducted; one team member fell into madness after a brief exchange with her.\nAll patrol teams now consist of three members. Contact or conversation with the Awakener is strictly forbidden, and soundproof ear protection must be worn for the full duration of the round.\n...\nThis Awakener's confidentiality classification has been raised to the highest level of Awakener custody. No one with knowledge of her may disclose any information about her within Mythag or outside it, and no one may visit without the Director's approval and personal escort.\n—Excerpt from the Mythag Black Pool Monitoring Team Report Log"
   },
   AwakerStory_11298_Title = {Text = "Story: II"},
   AwakerStory_11298_UnlockDesc = {
@@ -1629,9 +1455,8 @@ If even a single drop of blood escapes the black encroachment, They shall once m
   },
   AwakerStory_11300_Content = {
     Text = [[
-Rose's spike pierces the poetry page, leaving transparent bloodstains. The scent of alcohol fills the air, and colorless flames spread everywhere.
-
-In that blaze, Horla holds the last poem, silently marking the end of the concealed genius poet's path.]]
+A rose thorn tears the page of the poem and leaves a colorless smear of blood. The smell of alcohol drifts and lingers; invisible flames spread in every direction.
+Inside that fire, Horla holds the last canto in her hands, writing a silent footnote to the end of the genius poet who hid herself away in the greenhouse.]]
   },
   AwakerStory_11300_Title = {
     Text = "Basic Information"
@@ -1640,7 +1465,14 @@ In that blaze, Horla holds the last poem, silently marking the end of the concea
     Text = "Awakener Level 1"
   },
   AwakerStory_11301_Content = {
-    Text = "Her teenage years were spent in a military camp. \n\nLike all children raised in military camps, she firmly believes in the glory of the legion and regards it as her life. Her world is simple: what the commander acknowledges is right, and what the commander forbids is wrong. \n\n\"Swing your sword towards the enemy; we will grant true freedom to this land; strike down the invading army; do not feel sympathy for them; current sacrifices are all for future stability and prosperity.\"\n\nShe trained under such slogans and entered the battlefield with them. After a desperate rescue mission, she received an injured leg and the title of a war hero. From then on, she retired with medals and became a new recruit instructor, completely unaware of how this injured leg would reveal a new world to her. \n\nHumbled by her injury, Alva angrily left the army. Once on the streets, she truly discovered how the commander's glorious speeches were nothing but lies—liberation was merely a pretext for invasion, and people in foreign lands suffered greatly. \n\nThis was not her ideal nation; this was not a radiant future without blood and tears. \n\nThus, she raised the blade of atonement against her former comrades and vowed to fight for true justice."
+    Text = [[
+She spent her girlhood in an army camp.
+Like every child raised among soldiers, she believed in the glory of the legion without question and made it her whole life. Her world was simple: what the commander approved was right, and what the commander forbade was wrong.
+"Turn your swords on the enemy, and we will give this land its true freedom. Cut down the armies that march against us, and spare them no pity. What we sacrifice now buys the peace and prosperity of tomorrow."
+She trained on those words, and she went to war on them. One desperate rescue left her with a ruined leg and the title of war hero. Decorated, she was pulled back from the front to train recruits, with no idea what that ruined leg was about to show her about the world.
+When her maimed leg was made a thing to sneer at, Alva left the army in a fury. Only out on the streets did she see what the commander's shining speeches had really been: liberation was a pretext for invasion, and in those foreign lands people were being torn apart.
+This was not the country she had dreamed of. This was not the bright future without blood or tears.
+So she raised an atoning blade against her old comrades, and swore to fight for justice that was real.]]
   },
   AwakerStory_11301_Title = {Text = "Story: III"},
   AwakerStory_11301_UnlockDesc = {
@@ -1679,14 +1511,14 @@ The auction house refused to disclose the true identity of the buyer, but rumors
     Text = "Affinity Level 3"
   },
   AwakerStory_11305_Content = {
-    Text = "The arrogance of disregarding others is merely an empty show of force. Beneath that elegant dress lies a rebellious heart known only to herself.\n\nTrapped in a beautiful cage crafted by sacred narratives, Murphy understands better than anyone the hypocrisy of humans and gods: the gaze of the congregation upon her is nothing but fear and pity, and the care shown by her \"nurturers\" is merely for a sacrificial offering. The end goal of her mission will not be glory, but her own death — she already knows the outcome. How could she be lost in the distant kingdom painted by doctrines?\n\nThe plans for deification, the revival of the old king, so many unrealistic expectations placed upon her — yet no one has ever cared whether she is willing to accept a doomed fate for an uncertain future.\n\nThe canary does not wish to remain forever trapped in a cage; thus it flaps its wings toward the thorny fence. Determined to wager her life to break free from the shackles of destiny, she must now decide the direction of her flight herself.\n\n\"My name is Murphy... don't think you can order me around! I know what I should do and what I shouldn't do.\""
+    Text = "The haughtiness, the way she looks through everyone, is only armor, and bluff at that. Under the fine dress is a rebel's heart no one knows about.\nShut inside a lovely cage built out of sacred storytelling, Murphy knows better than anyone how false people are, and how false gods are. When the faithful look at her, there is nothing in their eyes but fear and pity; what her \"Caregiver\" calls love is the care one gives an offering. Her mission ends not in glory but in her own death—she knows the ending, so how could she lose herself in the distant kingdom the doctrine paints?\nThe plan to manufacture a god, the return of the old king, so many impossible hopes heaped upon her—and not once did anyone ask whether she was willing to die for a future no one could promise.\nThe canary will not spend her whole life in the cage, so she beats her wings at the thorn hedge. Having wagered her life on breaking free of fate, she means to choose the direction of her flight herself.\n\"My name is Murphy... and don't imagine you can give me orders! I know perfectly well what I should do and what I shouldn't.\""
   },
   AwakerStory_11305_Title = {Text = "Story: IV"},
   AwakerStory_11305_UnlockDesc = {
     Text = "Affinity Level 9"
   },
   AwakerStory_11305_UnlockDesc_1 = {
-    Text = "Complete Chapter 5 \"Eye of the Storm\" in the normal mode of the main storyline."
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\": Normal"
   },
   AwakerStory_11306_Content = {
     Text = "An ocean spirit who once faced demise in solitude has found a miraculous second life on land.\n\nWhether naturally optimistic or choosing to forget to escape suffering, her guileless innocence exudes an irresistible charm that draws people to her side—perhaps this is a subtle ploy of hers to expand her \"circle of friends.\""
@@ -1722,17 +1554,12 @@ Dear Tinct... perhaps this is what I, as the firstborn child, should do for you.
   },
   AwakerStory_11309_Content = {
     Text = [[
-"Unforgiving Critiques", "Low-scoring Test Papers", "Substandard Research Reports"
-
-During Doll's decades of teaching career, few students obtained certificates from her. Most students were driven away by her overly harsh attitude and turned to other professors. Over time, Professor Doll's notorious reputation spread among the students.
-
-But there are still students who believe she uses these standards to select "disciples". Only those with the strongest will deserve to hold the key to open the door of truth and follow her to unveil the reality of the world.
-
-Supported by such a belief, even though the possibility of graduating under Doll is minuscule, applications for mentorship under Doll still continuously flood her office.
-
-Sometimes, Ramona, who was temporarily called to review the applications, couldn't help but think that if the students believed this way, it wouldn't be so bad.
-
-In Ramona's view, she merely held the standard of awakeners to demand human students, nothing more]]
+"Comments with no mercy in them." "Failing papers." "Research reports that don't pass."
+In decades of teaching, Doll has signed off on graduation certificates for a handful of students at most. Most give up in the face of her impossible standards and transfer to another professor, and over the years Professor Doll's reputation has spread accordingly.
+Still, some students believe the standard is how she picks her disciples: only the most iron-willed deserve to hold the key to the door of truth and walk beside her as she lifts the veil off the world.
+So even though the odds of graduating under her are almost nothing, applications to study with Doll keep flying into her office.
+Sometimes, when Ramona is pulled in to help read through them, she can't help thinking it isn't such a bad thing that the students believe that.
+As far as Ramona can tell, Doll simply holds human students to the standards of an Awakener. Nothing more.]]
   },
   AwakerStory_11309_Title = {Text = "Story: II"},
   AwakerStory_11309_UnlockDesc = {
@@ -1772,7 +1599,7 @@ For in life, your name had already conquered Rome.>]]
     Text = "Awakener Level 1"
   },
   AwakerStory_11313_Content = {
-    Text = "@1, A.F.@2\nDear Lord Cavendish,\n\nPlease forgive me. I took the liberty of asking Butler Frey to bring me ink and paper. I am struggling to maintain my last shred of sanity and dignity as I write this letter. Since I fell ill with this horrible disease, I haven’t been able to see Mother, Bobby, or you. Missing you all is enough to drive me crazy.\n\nI have been locked in this basement for... 353 days? I don't know. Maybe 326 days.\n\nIt's freezing here, and everything smells like it's rotting. My wounds are oozing black slime, and the rats have gnawed them beyond recognition. But it's okay. Pain is a good thing; it keeps my mind clear.\n\n\"An evil vampire,\" \"a disgrace to the family\"... locking me away was undoubtedly a wise decision. My soul has long been controlled by the devil. As I write this letter, I have just drained the blood of a deceased homeless man. Butler Frey said you had people find him on the street. Although the blood tasted a bit spoiled, I'm still glad to know that you care about me.\n\nAlso... could you give me a blanket? I have no clothes to cover myself now, and winter in Londinium is just too cold.\n\nEven now, I still really miss the time when we were kids, spending our holidays together at Whelton House.\n\nYour sincere sister,\nLeigh\n—Excerpt from <Italic: The Cansington Vampire Incident—Case Summary: Evidence C-601>"
+    Text = "@1, A.F.@2\nDear Lord Cavendish,\n\nPlease forgive me. I took the liberty of asking Butler Frey to bring me ink and paper. I am struggling to maintain my last shred of sanity and dignity as I write this letter. Since I fell ill with this horrible disease, I haven't been able to see Mother, Bobby, or you. Missing you all is enough to drive me crazy.\n\nI have been locked in this basement for... 353 days? I don't know. Maybe 326 days.\n\nIt's freezing here, and everything smells like it's rotting. My wounds are oozing black slime, and the rats have gnawed them beyond recognition. But it's okay. Pain is a good thing; it keeps my mind clear.\n\n\"An evil vampire,\" \"a disgrace to the family\"... locking me away was undoubtedly a wise decision. My soul has long been controlled by the devil. As I write this letter, I have just drained the blood of a deceased homeless man. Butler Frey said you had people find him on the street. Although the blood tasted a bit spoiled, I'm still glad to know that you care about me.\n\nAlso... could you give me a blanket? I have no clothes to cover myself now, and winter in Londinium is just too cold.\n\nEven now, I still really miss the time when we were kids, spending our holidays together at Whelton House.\n\nYour sincere sister,\nLeigh\n—Excerpt from <Italic: The Cansington Vampire Incident—Case Summary: Evidence C-601>"
   },
   AwakerStory_11313_Title = {Text = "Story: III"},
   AwakerStory_11313_UnlockDesc = {
@@ -1792,27 +1619,10 @@ According to historical records, when the fire broke out at the second theater i
   },
   AwakerStory_11314_Title = {Text = "Story: I"},
   AwakerStory_11314_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11315_Content = {
-    Text = [[
-One step, then another, I slowly walked into the water. The nurse at the sanatorium never allowed me to go this far. I hope a patient who will soon be unable to afford the sanatorium's fees doesn't cause her too much blame.
-
-The sunset's afterglow reflected on the sea. Waves approached gently, lifting my skirt softly. The seawater's body temperature felt warm like a mother's embrace.
-
-My body had never felt as light as it did at this moment; a desolate volcano lay within my chest, and now only the sea breeze remained there.
-
-"Let's go home."
-
-I heard the sea calling me in my parents' voices. They went to the other side of the sea to raise money for my treatment. If I hadn't been given such an unfortunate body, they wouldn't have had to struggle so much. If only I could vanish quietly into the sea on a moonlit night... I had thought this countless times, but thinking of my parents' sorrowful faces, I could only give up.
-
-But one day, on a moonlit night, the ship my parents were on quietly disappeared into the sea.
-
-"Let's go home."
-
-I used all my strength to quicken my pace. The sea always calmly accepts all the suffering souls, and for me, the place where my parents are is the eternal refuge.
-
-When the darkness descends from all sides, I was finally able to breathe freely for the first time in my life]]
+    Text = "One step, then another, I walk slowly into the water. The nurses at the sanatorium never let me come this far. I hope the escape of a patient who will soon be unable to pay her fees does not earn her too much blame.\nThe last of the sunset lies on the sea. The tide comes in and lifts the hem of my dress, gently. The water is warm—warm as a mother's arms.\nMy body has never felt this light. There is a burnt-out volcano in my chest, and nothing moves in it now but the sea wind.\n\"Come home.\"\nI hear the sea calling me in my parents' voices. They went to the far side of the ocean to earn the money for my treatment. If I had not been born with this unfortunate body, they would never have had to work so hard. If I could vanish into the sea some moonlit night, without a sound... I thought about it countless times, but the thought of their grieving faces always stopped me.\nThen one day, on a moonlit night, the ship my parents were on vanished into the sea without a sound.\n\"Come home.\"\nI put every bit of strength I have into walking faster. The sea has always taken in every suffering soul without complaint, and for me, wherever my parents are is home forever.\nWhen the night closes in from every side, I breathe freely for the first time in my life."
   },
   AwakerStory_11315_Title = {Text = "Story: III"},
   AwakerStory_11315_UnlockDesc = {
@@ -1830,13 +1640,12 @@ When the darkness descends from all sides, I was finally able to breathe freely 
   },
   AwakerStory_11317_Title = {Text = "Story: I"},
   AwakerStory_11317_UnlockDesc = {
-    Text = "Affinity Level 4"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11318_Content = {
     Text = [[
-Do not approach, do not touch, do not look directly, do not pity; there are beings in this world that are meant to dwell alone in the darkness.
-
-Though it is not her intention, if you gaze affectionately into her eyes because of her frail figure, timid voice, or childlike clothing, you will fall into eternal stillness and silence.]]
+Do not come close. Do not touch. Do not look at her directly. Do not pity her. Perhaps some creatures were only ever meant to live alone in the dark.
+It is not what she wants. But if her frail body, her timid voice, her childish clothes move you to look tenderly into her eyes, you will fall into stillness and silence forever.]]
   },
   AwakerStory_11318_Title = {
     Text = "Basic Information"
@@ -1893,47 +1702,21 @@ The newly appointed Keeper witnessed it all, silently praying that her next move
     Text = "Affinity Level 9"
   },
   AwakerStory_11324_Content = {
-    Text = [[
-"Indulgence and lust lead to eternal fire as a warning..."
-
-For 23 days, the monk stood outside her gate, reciting monotonous scriptures.
-
-Wanda had him tied up and brought in.
-
-The monk said, 'Why worry about suffering? Where the Lord's spirit is, there is freedom.'
-She stripped him.
-
-The monk said, 'Why worry about clothes? The lilies of the field neither spin nor bow.'
-She severed his limbs.
-
-The monk said, 'Why worry about blood? All flesh dies.'
-Wanda laughed, 'I will not only make you bleed, but also turn you into my slave, forever.'
-'Why?' the monk lifted his head, 'Shouldn't you show mercy to your companion as I showed mercy to you?'
-Wanda studied the monk. His eyes were as blue as the clear sky.
-
-She gouged out his eyes.
-
-Unable to bear the torture, the monk eventually died. The local parish feared her wealth and power, and no one dared to accuse her.
-
-Before dying, the monk said, '@2 is near, you should...'
-Years passed, and Wanda had long forgotten the monk's face and name, only remembering his eyes. On the night she was about to be devoured by @2, she recalled the monk's unfinished words.
-
-'@2 is near, you should...'
-In her blurred consciousness, she speculated on the monk's last words, but found nothing."]]
+    Text = "\"They who give themselves to fornication and lust shall suffer the punishment of eternal fire, as an example to all...\"\nFor twenty-three days the monk stood outside her gate, reciting his dreary scripture.\nWanda had him bound and brought in.\nThe monk said, \"Why be anxious over suffering? Where the spirit of the Lord is, there is freedom.\"\nShe stripped off his clothes.\nThe monk said, \"Why be anxious over clothing? The lilies of the field neither spin nor bow their heads.\"\nShe cut off his limbs.\nThe monk said, \"Why be anxious over blood? Of all that is flesh, nothing lives forever.\"\nWanda laughed. \"I shall not merely make thee bleed. I shall make thee my slave, for life after life.\"\n\"Why?\" The monk lifted his head. \"Should you not have mercy on your fellow, as I have had mercy on you?\"\nWanda studied him. His eyes were very blue, the blue of a clear sky.\nShe gouged them out.\nThe monk died in the end, unable to endure the torture. The local parish feared her money and her power, and not one soul dared accuse her.\nBefore he died the monk said, \"@2 is near. You should—\"\nYears went by. Wanda had long forgotten the monk's face and his name; only his eyes stayed with her. On the night she was about to be devoured by @2, that unfinished sentence came back to her.\n\"@2 is near. You should—\"\nHer mind clouding over, she tried to guess how it ended, and found nothing."
   },
   AwakerStory_11324_Title = {Text = "Story: IV"},
   AwakerStory_11324_UnlockDesc = {
     Text = "Affinity Level 9"
   },
   AwakerStory_11325_Content = {
-    Text = "\"You bear a noble mission, the hope of His return to the world.\"\n\n\"Be good, obey... When He wakes again, everyone will dwell in the eternal realm.\"\n\nThe secret girl, whose birth could not be revealed, became the high priest's treasure for some reason. The once-neglected infant transformed into the saint linked to destiny and a mysterious civilization.\n\nThe ascetic mother raised her; worship and adoration surrounded her. Whatever she desired, someone would offer without hesitation.\n\nHad the D-phenomenon not occurred, had the vessel of God not weakened, she would have simply succeeded the high priest, leading the followers in an orderly manner.\n\nYet, everything she gained came at a heavy price—a fate she never wished for, predestined to end inescapably.\n\nTo become the Mother of God, bearing the prophesied child—the glory of the saint demanded her willing sacrifice of body and life.\n\nThe day a second heart began beating in her chest, her soul turned into a surging torrent, destined to vanish with time."
+    Text = "\"You are a being charged with a glorious mission. You are the hope of Its return to this world.\"\n\"Be a good girl. Do as you're told... When It wakes again, every one of us will live in an undying kingdom.\"\nA hidden daughter whose very birth could not be made public became, for reasons of their own, the treasure of the Sea-Treading High Priest. A pitiful infant no one had cared about was transformed into a Divine Maiden whose fate was bound to a mysterious civilization.\nThe ascetic Holy Mother raised her with her own hands. Offering and worship surrounded her from her earliest years, and anything she wanted, someone would present to her with both hands.\nHad the Dissolution Phenomenon never appeared, had the vessel of the \"god\" never begun to fail, she would simply have taken up the High Priest's mantle in time and stood above the faithful, exactly as arranged.\nBut one day everything she had been given came to collect: a fate she had never once wished for had long since decided an ending she could not refuse.\nTo be the mother of a god, to bear the child of prophecy—the Divine Maiden's glorious sacrifice meant nothing more than handing over her body and her life, gladly.\nFrom the day a second heart began beating in her chest, her soul was a river in flood, bound to be lost in time."
   },
   AwakerStory_11325_Title = {Text = "Story: III"},
   AwakerStory_11325_UnlockDesc = {
     Text = "Affinity Level 7"
   },
   AwakerStory_11325_UnlockDesc_1 = {
-    Text = "Complete Chapter 5 \"Eye of the Storm\" in the normal mode of the main storyline."
+    Text = "Clear Faded Legacy Chapter 5 \"Eye of the Storm\": Normal"
   },
   AwakerStory_11326_Content = {
     Text = [[
@@ -2013,7 +1796,7 @@ The university has then prohibited Faros from accessing any ocean-related materi
   },
   AwakerStory_11333_Title = {Text = "Story: I"},
   AwakerStory_11333_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11334_Content = {
     Text = "The name @2 appears time and again upon the pages of history.\n\nPriestess. Mother. Queen. Sorceress. Too many titles have been attached to this name, leaving scholars unable to determine which one truly defines the Awakener we know today.\n\nThais herself does not hesitate to share her past with us—all of it is her, yet none of it is entirely her.\n\n\"It was she who was born of noble blood.\"\n\nThais was always the most radiant girl in the temple. As the child of the High Priest, she moved with a fluid grace and carried the gentle warmth of moonlight.\n\n\"It was she who knelt before the Tree.\"\n\nThais was the vibrant leaf on the \"Tree\"; her devotion had earned her the blessings of It.\n\n\"It was she who was bled dry.\"\n\nWhen cataclysm struck and the pillars of civilization crumbled, the ancient, ignorant civilization chose her—their most exceptional daughter.\n\n\"It was she whose veins now pulse with crimson sap.\"\n\nThe \"Tree\" revered by all made its own choice. Its branches took root within her, granting her a near-eternal life.\n\n\"But it was not she who wished to destroy civilization.\"\n\nThe annihilation of the world was never what Thais desired.\n\n\"But Miss Thais, what do you truly desire?\"\n\n\"My dear, didn't we agree? When our bond bears fruit, you will have your answer.\""
@@ -2023,32 +1806,7 @@ The university has then prohibited Faros from accessing any ocean-related materi
     Text = "Affinity Level 7"
   },
   AwakerStory_11335_Content = {
-    Text = [[
-Alva had doubted her righteousness, but those bewildered days and nights brought her profound enlightenment.
-
-Illusions are tangible.
-
-The initial starting point never changed; the justice she fights for is not an organization turned aggressor, not an individual shouting slogans, but a genuine existence within her beliefs.
-
-All life, all innocence, all dreams, aspirations, and beautiful yearnings can easily turn to ash under gunfire.
-
-What is lost in war will never return, like hellish demons devouring all goodness.
-
-Thus, those who start wars for selfish desires must also taste the ashes of destruction. There will be true heroes, with noble intentions, selflessly fighting for the bright future of all.
-
-This is the value called justice.
-
-......
-
-Wrong, then correct it.
-
-Make the sacrifices worthwhile, make this phantom pain of severed legs and limbs worthwhile.
-
-If there is anything unfortunate destroyed, reclaim it with these new prosthetics.
-
-Those small and fragile things will never lose their shine.
-
-Everything is for that truly bloodless, tearless utopia.]]
+    Text = "It isn't that Alva never doubted her own justice—but those dazed days and nights left her with perfect clarity.\nWhat seems unreal is real.\nWhere she began has never changed. The justice she fights for was never an organization that became an invader, never some man shouting slogans. It stands, plain and upright, inside her own conviction.\n\nEvery life, every innocence, every dream and ambition and small bright hope turns to ash the moment the guns open up.\nWhat war takes never comes back; it gnaws through everything good like a devil out of hell.\nSo those who start wars to feed their own appetites must taste that same annihilation. There will be true heroes, carrying a greater cause, fighting selflessly for a future bright enough for everyone.\nThat is what justice is worth.\n...\n\nWhat's wrong gets corrected.\nThe sacrifices have to be worth something. These severed legs and the phantom ache of what's missing have to be worth something.\nWhatever was destroyed, she will take back with these new limbs.\nThe small, fragile things will never lose their light.\nAll of it for the utopia that truly holds no blood and no tears."
   },
   AwakerStory_11335_Title = {Text = "Story: IV"},
   AwakerStory_11335_UnlockDesc = {
@@ -2082,10 +1840,10 @@ In every unseen corner of the world, its seeds have quietly taken root.]]
   },
   AwakerStory_11337_Title = {Text = "Story: I"},
   AwakerStory_11337_UnlockDesc = {
-    Text = "Affinity Level 5"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11338_Content = {
-    Text = "\"Master, whip me.\"\n\nThe fire of desire burned in her eyes that should have dried up, melting wax dripping like tears.\n\nThirst, pain, curses, filth—all the humiliation she craved, all the pleasures she offered, finally arrived upon her in this moment."
+    Text = "\"Master, whip me.\"\nDesire burns in eyes that ought to be long dry, and melted wax slides down like tears.\nHunger, pain, curses, filth—every humiliation she begged for, every pleasure she handed out—all of it comes home to her at last."
   },
   AwakerStory_11338_Title = {Text = "Story: IV"},
   AwakerStory_11338_UnlockDesc = {
@@ -2108,7 +1866,7 @@ When her home planet collapse into the void, she is compelled to embrace the hop
     Text = "Awakener Level 1"
   },
   AwakerStory_11340_Content = {
-    Text = "This projected body remains in the form of a girl who passed away prematurely. With tattered clothes, pale skin, and eyes filled with shadows of the past, it silently tells of a history entwined with illness and suffering."
+    Text = "The body this will projects still keeps the shape of a girl who died too young. Rotting hems, pale skin, eyes clouded with the shade of a former life—without a word, they tell of a past tangled up in sickness and suffering."
   },
   AwakerStory_11340_Title = {
     Text = "Basic Information"
@@ -2117,7 +1875,7 @@ When her home planet collapse into the void, she is compelled to embrace the hop
     Text = "Awakener Level 1"
   },
   AwakerStory_11341_Content = {
-    Text = "Since the @2 incident, Caecus has reconciled with us and become an external member of the Awakening system. His understanding of @1 knowledge is merely superficial, yet he is eager to showcase and share it. \n\n In front of people like Tulu, Miryam, and Goliath, he is filled with humility, but he casts a gloomy and unfriendly gaze toward other races—especially humans. Researchers who have read the files understand his paranoia, but some hot-tempered Awakeners cannot tolerate it. This tense atmosphere often requires Sylvia to mediate and diffuse the situation, and a trust relationship has gradually developed between Caecus and Sylvia. \n\n Under Sylvia's guidance, Caecus has awakened the \"tolerance of higher races,\" avoiding provocations from others without comment. \n\n \"That child often recalls his human mother with warmth. It is said that a mother is the benchmark for a child's understanding of the world, and his hostility toward humans is essentially acquired. So, he just lacks some guidance and care,\" Sylvia wrote in her psychological counseling records."
+    Text = "Since the @2 incident, Caecus has made his peace with us and joined the Awakened Studies program as an outside auxiliary. His grasp of @1 is fragmentary at best, yet he is only too glad to display it and share it.\nAround Tulu, Miryam, Goliath and their like he is nothing but humble; every other race—humans above all—gets a dark, unfriendly look. The researchers who have read his file understand where the bitterness comes from, but some of the hotter-tempered Awakeners have no patience for it. It usually falls to Sylvia to step in and talk everyone down, and a certain trust has grown up between her and Caecus along the way.\nUnder her guidance, Caecus has discovered a new virtue: \"the forbearance of a higher race.\" He now lets provocations pass without a word.\n\"That child talks about his human mother often, and always fondly. They say a mother is the yardstick a child measures the world by—his hostility toward humans wasn't born in him, it was taught to him. So really, all he's short of is a little guidance and a little care.\" So Sylvia wrote in her counseling notes."
   },
   AwakerStory_11341_Title = {Text = "Story: II"},
   AwakerStory_11341_UnlockDesc = {
@@ -2125,13 +1883,11 @@ When her home planet collapse into the void, she is compelled to embrace the hop
   },
   AwakerStory_11342_Content = {
     Text = [[
-The Awakener's file manager has transferred her file to the student administration several times, but she has repeatedly sent it back herself, burying it under a mountain of documents.
+The keeper of the Awakener records has moved her file to the Student Administration Office more than once, and every time she has carried it back herself, to be buried again under the mountains of paperwork.
+"Just leave it here. It'll have to go over eventually."
+Her voice is as calm as ever. Her eyes are not.
 
-"Just leave it here. It will eventually need to be delivered."
-
-Her tone remains as calm as ever, but her gaze flickers unpredictably.
-
-What monumental emotions lie beneath this calm?]]
+What kind of storm is she keeping under all that calm?]]
   },
   AwakerStory_11342_Title = {
     Text = "Basic Information"
@@ -2140,30 +1896,14 @@ What monumental emotions lie beneath this calm?]]
     Text = "Awakener Level 1"
   },
   AwakerStory_11343_Content = {
-    Text = [[
-"If it's your first time carrying out an investigation mission, go find little Ogier to accompany you!" 
-
-In response to the anxiety of new investigators, experienced seniors always offer this advice. Ogier's popularity among students is evident from this. 
-
-Although his old-fashioned personality occasionally causes minor incidents, they support each other and lift one another up. Ogier always achieves the most harmonious rhythm with the investigators. In recent years, having Ogier accompany new investigators on their first missions has become a consensus among everyone at the school. Jokes like "Ogier prepares a cloak for female investigators" and "Ogier blushes when he sees legs" have also spread among the students. 
-
-The title of "Death Knight" has gradually been forgotten, drowned in trust and warmth, leaving only a tiny thorn embedded in the young boy's heart.]]
+    Text = "\"If it's your first investigation, take little Ogier with you!\"\nThat's the advice the veterans always give a nervous new Investigator, which says plenty about how well liked Ogier is among students and faculty alike.\nHis stiff, old-fashioned manners cause the occasional incident, but he and his Investigator always end up finding the same rhythm, each holding the other up. In recent years it has become something everyone at the school simply agrees on: a rookie's first mission should be Ogier's mission too. Jokes about him make the rounds among the students—\"Ogier brings a cloak for the female Investigators,\" \"Ogier blushes at the sight of a bare leg.\"\nThe name \"Death Knight\" is fading from memory, buried under trust and warmth. All that's left is one small thorn, lodged in the boy's heart."
   },
   AwakerStory_11343_Title = {Text = "Story: II"},
   AwakerStory_11343_UnlockDesc = {
     Text = "Affinity Level 5"
   },
   AwakerStory_11344_Content = {
-    Text = [[
-On a clear morning twelve years ago, in the eastern district of Londinium, a baby girl tightly wrapped in a scarf appeared at the door of the poorhouse. This was not uncommon in the paranoid eastern district, but what angered young Sarah was that, in the harsh winter, the heartless abandoner had also wrapped the baby girl's mouth and nose in the scarf. Moreover, this baby girl neither cried nor made a fuss; if not for those clear and bright eyes blinking a few times under the impact, Sarah would have almost thought she was dead.
-
-Just as Sarah thought she would become another "sister" to a well-behaved child, the then-director sent this child, for the price of one Leo Fang, to the tailor of the eastern district market.
-
-"We can't afford to raise that child. Becoming a tailor's daughter, although she will suffer a bit, at least she can learn a skill."
-
-What can a child not even two months old know about "skills"?
-
-Feeling her empty stomach, Sarah did not refute the director's decision.]]
+    Text = "On a morning twelve years ago, in the East District of Londinium, an infant girl bundled in layer upon layer of scarf appeared at the door of the Workhouse. In the East District, where everyone was busy saving their own skin, that was hardly rare. What enraged young Sarah was that in the bite of that winter, whoever abandoned the child had been cruel enough to wrap the scarf over her mouth and nose as well. And the baby neither cried nor fussed. If those clear, bright eyes hadn't blinked a few times when Sarah patted her, Sarah would have taken her for dead.\nJust as Sarah was resigning herself to becoming yet another well-behaved child's \"big sister,\" the director at the time handed the baby to a tailor in the East District market for one Leonian Florin.\n\"We can't afford to feed that child. As a tailor's daughter she'll have a hard time of it, but at least she'll learn a trade.\"\nA trade—for a child not two months old?\nSarah felt her empty stomach and said nothing against the director's decision."
   },
   AwakerStory_11344_Title = {Text = "Story: III"},
   AwakerStory_11344_UnlockDesc = {
@@ -2178,23 +1918,15 @@ Feeling her empty stomach, Sarah did not refute the director's decision.]]
   },
   AwakerStory_11346_Content = {
     Text = [[
-At the onset of the terrible plague, Wanda ordered the castle gates to be welded shut, retreating into a life of complete isolation and indulgence.
-
-There were jesters jesting and poets reciting spontaneously. There were musicians playing, as well as food and wine.
-
-All joy and peace resided within the castle, while the outside was a world shrouded in @2 darkness.
-
-Just as the area outside the walls became a wasteland, Wanda held an exceptionally luxurious masquerade for her hundreds of followers.
-
-It was a three-day, three-night extravagant and debauched revelry. As the midnight bell tolled on the third day, some guests went completely mad, while others turned into puddles of black goo. Wanda's face cracked like porcelain, black @2 oozing from the seams of her mask.
-
-Frightened followers huddled next to Wanda, trembling, but she remained calm.
-
-With a whip, she commanded those who had gone completely mad to continue drinking and playing music without pause.
-
-The bizarre masquerade ended on the fourth morning, and the opulent hall was filled with black @2 sludge and red blood.
-
-No one knew what had transpired here.]]
+When that terrible plague came, Wanda had the castle gates welded shut with iron and settled into a life of pleasure, sealed off from the world entirely.
+There were clowns to crack jokes and poets to improvise verse. There were musicians, there was fine food and wine.
+Every joy and every safety lay inside the castle. Outside the castle lay a dark world that had been @2.
+Just as the land beyond the walls became wholly dead, Wanda threw an extravagantly lavish masquerade for her several hundred followers.
+It was three days and three nights of gorgeous, dissolute revelry. When midnight struck on the third day, some of the guests went utterly mad and others melted into puddles of black slime. Wanda's face cracked like porcelain, and black @2 ran out through the seams of her mask.
+Her terrified followers huddled against her, shaking. She was perfectly calm.
+One crack of her whip, and she ordered the ones who had gone completely mad to be @2, while the rest were to keep drinking and playing, without pause.
+The lurid ball ended at dawn on the fourth day, the splendid hall awash with black @2 and red blood.
+No one knows what happened in that place.]]
   },
   AwakerStory_11346_Title = {Text = "Story: III"},
   AwakerStory_11346_UnlockDesc = {
@@ -2210,7 +1942,7 @@ This Silver weighs about 2.1 grams, is slender and smooth, resembling a teardrop
   },
   AwakerStory_11347_Title = {Text = "Story: I"},
   AwakerStory_11347_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11347_UnlockDesc_1 = {
     Text = "Complete Chapter 1 \"East District's Enigma\": Normal"
@@ -2235,7 +1967,7 @@ After being awakened, Murphy: Fauxborn frequently has a dream of escaping. In th
 
 In Mythag, Murphy: Fauxborn acts like a younger version of her "Nurturer." She wears white mourning clothes year-round, rarely laughs or speaks lightly with others. Only when the conversation turns to her preference for sweets does a crack appear in her flawless, saintly facade.
 
-<Italic:(Archivist's Annotation: I hope next time she wishes to enjoy cupcakes, she will ask for it immediately, rather than leaving a note requesting delivery to her room after everyone's afternoon tea has ended.)
+<Italic:(Archivist's Annotation: I hope next time she wishes to enjoy cupcakes, she will ask for it immediately, rather than leaving a note requesting delivery to her room after everyone's afternoon tea has ended.)>
 
 She maintains a distance from any Awakener with relation to the Seafarers. Unlike her other-world counterpart, she never deliberately avoids contact with them; however, the frozen, emotionless expression and thinly veiled hostility in her sarcasm subconsciously drive away those who don't want a confrontation.]]
   },
@@ -2244,36 +1976,7 @@ She maintains a distance from any Awakener with relation to the Seafarers. Unlik
     Text = "Affinity Level 5"
   },
   AwakerStory_11351_Content = {
-    Text = [[
-At the age of twenty-five, Ryker encountered a strange suspect while investigating a murder case in a locked room.
-
-After obtaining an absolutely complete chain of evidence, the suspect mysteriously vanished from the police station, with the handcuffs still intact. Of course, this was the responsibility of the on-duty police, but Ryker still received his reward.
-
-Ryker took this reward and traveled overseas for a vacation. He then encountered the fleeing suspect by a stall. The suspect was placing bets, and upon seeing Ryker, remained unfazed, merely inviting him to join the game and promising that if Ryker won, he would willingly surrender.
-
-Ryker didn't win a single round.
-
-He lost his pipe, lost his tie, lost his hat, and lost his trench coat.
-
-When he was completely naked, the suspect returned all his clothes to him, stating that those stakes were too small. Without hesitation, Ryker asked what the suspect wanted to bet on and readily agreed when the other proposed wagering an arm.
-
-After several additional stakes, the suspect pulled out a revolver. Facing a life-or-death gamble, Ryker picked up the gun without hesitation and aimed it at his temple.
-
-After a gunshot, Ryker collapsed. The suspect summoned back his undead to mock his ignorance. However, Ryker's first words were, "What are we betting on next?"
-
-His arrogance finally piqued the demon's interest. The suspect, whose true name was "N@2@3," decided to let the wager continue.
-
-"N" produced three top hats and told him to make the "best choice" that would allow him to restore his body.
-
-Ryker chose a hat, and "N" opened one that was empty, asking if he wanted to change his choice. Ryker shook his head.
-
-- Don't you understand probability?
-
-- I just believe in my luck.
-
-"N" revealed the third top hat, which was also empty. Finally, he lifted Ryker's hat, and inside was a mass of strange black mist. The mist surged toward Ryker, transforming into a bizarre beastly form. "N" replaced him with the body that had already been wagered.
-
-- For one with the keen sense of a beast, isn't this incarnation a perfect match? So, this is the "best choice"!]]
+    Text = "At twenty-five, while working a locked-room murder, Ryker ran into a very strange suspect.\nThe chain of evidence was absolutely airtight. Then the suspect, cuffed at the police station, simply vanished—the handcuffs left without a scratch. That was the duty officer's problem, of course; Ryker collected his fee all the same.\nHe spent that fee crossing an ocean for a holiday, and there, beside a street stall, he ran into his fugitive. The man was running a game of chance, and the sight of Ryker didn't hurry him in the slightest. He only invited Ryker to sit in, promising that if Ryker won, he would come quietly.\n\nRyker never won a single round.\n\nHe lost his pipe. He lost his tie. He lost his hat. He lost his coat.\nStripped bare, he had all of it handed back to him: the stakes, said the suspect, were too small. Ryker asked at once what the man would rather play for, and when the answer was an arm, he agreed without blinking.\n\nSeveral raises later, the man produced a revolver. Life against death—Ryker picked up the gun and set it against his temple without a moment's pause.\nA shot rang out and Ryker went down. The suspect called his spirit back from the dead, meaning to mock him for his ignorance. Instead, Ryker's first words were, \"So what are we betting next?\"\n\nHis sheer arrogance finally caught the demon's interest. The suspect, whose true name was \"N@2@3,\" decided the game could go on.\n\n\"N\" set out three top hats and told him to make the \"best choice\" among them—the one that would give him his body back.\nRyker picked a hat. \"N\" lifted another, empty, and asked if he cared to change his mind. Ryker shook his head.\n\n—Don't you understand probability?\n—I just trust my luck.\n\n\"N\" lifted the third hat. Empty as well. At last he lifted Ryker's hat, and inside was a churning knot of black mist. It surged at Ryker and took shape as the limbs of some impossible beast. \"N\" gave him the body of that avatar in place of the one he had already wagered away.\n\n—A man with the nose of a beast—doesn't this avatar suit you perfectly? So you see, that was the \"best choice\"!"
   },
   AwakerStory_11351_Title = {Text = "Story: III"},
   AwakerStory_11351_UnlockDesc = {
@@ -2314,10 +2017,10 @@ Ryker chose a hat, and "N" opened one that was empty, asking if he wanted to cha
   },
   AwakerStory_11356_Title = {Text = "Story: I"},
   AwakerStory_11356_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11357_Content = {
-    Text = "As someone at the forefront of Dissolution research, Doll has long been acutely aware of the encroaching footsteps of annihilation steadily pursuing her from behind. Moreover, she is all too familiar with the concept of Dissolution itself. \n\nThrough her relentless yet often fruitless pursuit of truth, Doll gradually comes to realize that human bodies may possess an inherent blindness—those bound to reality can never perceive the scenery of the other shore, no matter how hard they try. \n\nSo, as the black sludge dissolves the body, will it also guide the soul to the true other shore? \n\nShe sits silently alongside the ancient tablets' maxims, allowing Dissolution to erode her mind. Regardless of what lies at the end of this path, she can no longer turn back. \n\nFortunate yet unfortunate, she has wagered her very existence for the chance to enter the inner side of the world. In an instant, reality, illusion, and destruction simultaneously engulf her. \n\nIn the blink of an eye, she witnesses everything in the universe—the essence of Dissolution, the truth of the world—all that she has yearned for in life is here. \n\nAll scientific beliefs and rational convictions dissolve into bubbles, and the once-unshakable spiritual barrier crumbles abruptly. \n\nThe genius known as Doll has vanished; what remains now is merely a vessel occupied by nothingness."
+    Text = "As someone working at the very front of Dissolution research, Doll always knew perfectly well that the footsteps of annihilation were closing in behind her—and when it came to being dissolved, she knew the subject better than anyone. \nHer search for the truth advanced and failed, advanced and failed, until she slowly came to suspect that the human body was blind by its very nature: no one who belonged to reality could ever see what lay on the far shore, however hard they tried. \nThen, as the black sludge unmade the body, might it also lead the soul to that far shore? \nShe sat in silence with the maxims on those ancient stone tablets and let Dissolution eat into her brain vat. Whatever waited at the end of the road, there was no turning back now. \nFortunate and unfortunate at once: she staked her own existence and won her way to the inside of the world—and in that instant, truth, void, and ruin drowned her all together. \nIn a single blink she witnessed everything the universe held: the nature of Dissolution, the truth of the world. Everything she had wanted all her life was there for the taking. \nEvery article of scientific faith, every rational conviction, burst like a bubble. The iron wall of her mind collapsed all at once. \nThe genius called Doll was already gone. What stood there now was only a living husk with the void inside it."
   },
   AwakerStory_11357_Title = {Text = "Story: III"},
   AwakerStory_11357_UnlockDesc = {
@@ -2352,36 +2055,25 @@ His past already wreathed in dust, his war still longing for final triumph. The 
     Text = "Affinity Level 9"
   },
   AwakerStory_11360_Content = {
-    Text = [[
-Haven't you had such dreams? Suddenly inheriting a massive fortune, suddenly gaining immense power... enough to trample those who once disdained and hurt us.
-
-Then, at the moment you wake up, faced with relentless reality, you fall deeper into despair.
-
-But my dream is true, my fate has arrived.
-
-Know this: you are the weak ones.
-
-Can physical frailty and a wilting soul not uphold a noble bloodline? No, that's impossible, because the name Oren is our family's pride and symbol. Endowed with the bloodline and name, I am no longer that bullied freak; I am someone with noble blood.
-
-So... please... stop looking at me with those suffocating eyes...]]
+    Text = "You must have had this dream too. A fortune drops into your hands out of nowhere, or some absolute power does—enough to grind everyone who ever sneered at us, everyone who ever hurt us, under your heel.\nAnd then you wake, and reality is still there, endless, and you sink one layer deeper into despair.\nBut my dream was real. My destiny came for me.\n\nDon't you see? You are the weak ones.\n\nA frail body and a withered soul can't carry noble blood? No. That simply isn't possible. The name Orne is the glory and the emblem of our @2. Granted that blood and that name, I am no longer the freak anyone could humiliate—I am a @1, with noble blood in my veins.\n\nSo... please... stop looking at me that way. I can't breathe when you look at me that way..."
   },
   AwakerStory_11360_Title = {Text = "Story: IV"},
   AwakerStory_11360_UnlockDesc = {
     Text = "Affinity Level 9"
   },
   AwakerStory_11361_Content = {
-    Text = "Hannah: Ms. Alva, you've been at Mythag University for quite a while. You're very popular; some girls even handed me love letters for you! Want me to read them?\n\nAlva: That's really... cough, I mean, thank you everyone? But wasn't I here to share my day?\n\nHannah: Didn't know the instructor had such a cute side! I might hide outside campus after this interview publishes, to avoid jealous girls! So, back to the point, can you share a day of the charming instructor's life?\n\nAlva: I'm afraid you'll be disappointed; my day is ordinary. I get up at 4 AM for exercises to adapt my leg to activity.\n\nAt 6 AM I go to the cafeteria. Though I don't need to eat as an Awakener, it's a habit.\n\n8-12 AM, I guide investigators in combat, sometimes extra training for Keepers. Afternoon training adjusts with the schedule, sometimes at 1 PM, sometimes at 3 PM.\n\nWeekly, I go to Nautila for prosthetic tuning. Though she forgets things, she does good work; every maintenance lessens my pain.\n\nHannah: What do you do for fun?\n\nAlva: Fun... an unfamiliar concept to me. Recently, I went to the beach with Aurita and the others; spending time with these innocent kids relaxes me. Swimming also benefits physical strength. Back when I was a recruit, my instructor—\nHannah: That's all for today! For more of Alva's stories, stay tuned for the next \"Mythag Daily Share\"!\n\n—Excerpt from Mythag Daily's \"Special Interview Column: Mythag Daily Share\""
+    Text = "Hannah: Ms. Alva, you've been with Mythag University for quite some time now. The students adore you—a good many girls have pushed love letters at me to pass along. Shall I read them out?\nAlva: That's really... ahem. I mean, thank you, everyone? But wasn't I here to talk about my day?\nHannah: Who knew our instructor had such an adorable side! I may have to hide off campus once this runs, or the jealous girls will corner me. All right, back on topic. Would you tell our readers what a day in the life of Mythag's most charming instructor looks like?\nAlva: I'm afraid I'll disappoint you. My day is very ordinary. I'm up at four to train, so the leg gets used to moving.\nAt six I go to the dining hall. An Awakener's body doesn't need food, but I still... call it a habit.\nFrom eight to noon I drill the investigators in combat technique, and sometimes I put the Keeper through extra work. Afternoon training shifts with the class schedule—some days it starts at one, some days at three.\nOnce a week I find time to go see Nautila and have her tune the prosthetic. She forgets things easily, but her work is excellent. After every service, the pain eases a great deal.\nHannah: And what do you do for fun?\nAlva: Fun... that's honestly a bit of a foreign concept to me. Though lately I've gone down to the sea with Aurita and the others. Being around kids that uncomplicated always leaves me relaxed. And swimming does wonders for physical conditioning. Back when I was a recruit, my drill instructor—\nHannah: And that's all we have room for today! If you want to hear more about Ms. Alva's past, keep an eye out for the next issue of \"Daily Life in Mythag\"!\n—Excerpted from \"Daily Life in Mythag,\" a special interview column in the Mythag Daily"
   },
   AwakerStory_11361_Title = {Text = "Story: II"},
   AwakerStory_11361_UnlockDesc = {
     Text = "Affinity Level 5"
   },
   AwakerStory_11362_Content = {
-    Text = "Before the full truth came to light, no one had ever suspected that Doll could be the true culprit behind that string of sensational incidents.\n\nAfter all, her presence on the Mythag and Dissolution front lines had always stood like a pillar of strength, a beacon atop a tower—a rock-solid source of reassurance in everyone's hearts.\n\nWhen countless shining stars of humanity's night sky were shattered and scattered by Dissolution, this once-unwavering beacon of humanity was finally, cruelly, extinguished—transformed into a shadowy agent born of the same Darkness she once opposed.\n\nTornadoes, floods, earthquakes… inefficient murder clearly didn't suit a genius's plans. With intellect undiminished by even a fraction, she retrofitted the very Silver Technology she had once taken such pride in into lethal weapons for \"moving the world,\" delivering gift after gift of Destruction to places beyond Mythag's sight.\n\nWhen she was finally captured, her puppet body could no longer be precisely controlled by her corroded mind. That face, once calm as still water, was now rife with twisted, eerie Emotes—as though merely meeting her gaze would plunge one into the abyss of Madness.\n\nEveryone unanimously chose to ignore her occasionally muddled murmurings, even though they may have truly revealed the truth of the world.\n\nFor her fate had proven once again that humanity is, in the end, a species that needs meaning to survive."
+    Text = "Until the whole truth came out, no one had ever suspected that Doll was the one behind that string of appalling disasters.\nInside Mythag and out on the Dissolution front, she had always been the mainstay, the lamp at the top of the tower—the one thing everyone believed would never move.\nAs one star after another in humanity's night sky was broken and scattered by Dissolution, that unwavering lamp was cruelly snuffed out as well, and became a hand in the shadows, working with the same darkness it had once held back.\nTornadoes, floods, great earthquakes... crude murder was far too inefficient for a genius's plans. With her intellect not diminished by a single degree, she remade the Silver Technology she had once been so proud of into lethal instruments for \"moving the world,\" and sent one gift of ruin after another into places Mythag's eyes could not reach.\nBy the time she was captured, her corroded brain could no longer control the doll's body with any precision. The face that had once been calm as still water was full of twisted, uncanny expression, as though meeting her eyes would be enough to drop a person into madness.\nWithout ever agreeing on it, everyone chose to ignore her occasional blurred muttering, even though it may truly have given away the truth of the world.\nBecause what happened to her had proven once again that human beings, in the end, cannot live without meaning."
   },
   AwakerStory_11362_Title = {Text = "Story: I"},
   AwakerStory_11362_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11363_Content = {
     Text = [[
@@ -2424,11 +2116,11 @@ Mind her docility, a mere temporarily disguise. Her king's throne calls to her, 
     Text = "Affinity Level 9"
   },
   AwakerStory_11367_Content = {
-    Text = "Doll is an indispensable figure at Mythag University and in the entire academic community. \n\nAmong the Awakeners managed by the school, Doll is neither the most stable in gnostic index nor the strongest in combat abilities, but she is certainly the calmest and most rational one. \n\nFor some Awakeners who were once human, the initial phase of \"being reborn\" is often accompanied by confusion, panic, and agitation. However, Doll seems unaffected by such \"growing pains.\" \n\nOn the second day after being awakened, she returned to the laboratory and compiled a technical manual that integrates outer domain knowledge and human wisdom within a year. \n\nCurrently, Doll spends half her time innovating \"silver chip technology\" and the other half \"cleaning up the mess for stupid students.\" \n\n— By the way, based on the influence of h-dim existence, Doll employed an unknown language in writing that \"Technical Manual,\" and the translation work is being orderly conducted during her leisure time"
+    Text = "Doll is indispensable to Mythag University, and to the field at large.\nOf all the Awakeners in the school's care, she has neither the steadiest Gnosis Index nor the greatest strength in a fight, but she is without question the calmest and most rational of them.\nFor Awakeners who were once human, the first stretch after \"coming back\" usually brings confusion, panic, and mania. Doll seems to have skipped that adjustment entirely.\nOn her second day awake she was back in the laboratory, and within a year she had compiled a technical manual that brought together outer-realm knowledge and human learning.\nThese days Doll spends half her time advancing Silvercore Technology and the other half \"cleaning up after idiot students.\"\n—Incidentally, under the influence of a higher-dimensional presence, Doll wrote that Technical Manual in some unknown language. The translation is proceeding in an orderly fashion, in whatever spare time she has."
   },
   AwakerStory_11367_Title = {Text = "Story: I"},
   AwakerStory_11367_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11368_Content = {
     Text = [[
@@ -2448,11 +2140,11 @@ Rather than letting others' hypocrisy fabricate an illusion, she would rather de
     Text = "Affinity Level 9"
   },
   AwakerStory_11368_UnlockDesc_1 = {
-    Text = "Clear Main Story Astral Reign: Chapter 4 Normal"
+    Text = "Clear Astral Reign Chapter 4 \"Paradise\": Normal"
   },
   AwakerStory_11369_Content = {
     Text = [[
-On April 2, A.F.3@2, a temple remain in the Ashdod region was vandalized.
+On April 2, A.F. 3@2, a temple remain in the Ashdod region was vandalized.
 
 As the only one who had university education, I, a mere visitor, was invited by the regional administrator to participate in the architectural assessment of the ruins. Haha, I should never let them know that my "university" isn't quite what it seems.
 
@@ -2533,14 +2225,14 @@ As Sorel sobbed with her face buried in her hands, the messenger capable of stir
     Text = "Affinity Level 7"
   },
   AwakerStory_11375_Content = {
-    Text = "— How can this not be his fault? What he has done is far from enough.\n\nWith such extreme self-blame, Ogier executes his tasks at twice the frequency of other Awakeners, burying \"Death\" under universally praised \"Virtue\".\n\nThe excessive work and the words of gratitude from young Investigators seem to wash away the pain etched into the Soul.\n\nChronic ailments are pushed into the Shadows of the heart, emitting a rotting smell, secretly leading the knight towards the deep black mire.\n\n\"Sorry? Hello?\"\n\nSomeone came to Ogier with a ray of sunshine, or a gust of wind.\n\n\"Senior said Ogier will join me and Ramona to carry out my initial Investigation task, right?\"\n\nHe couldn't protect the princess for a second time, but Heaven gave him another chance to protect the \"Keeper\".\n\n\"My name is Ogier, and it is an honor to form a Contract with you. I will guard your Life with my Soul. Today's vow will be remembered forever.\""
+    Text = "—How could it not be his fault? What he did was nowhere near enough.\nDriven by that self-reproach, Ogier takes on twice as many missions as any other Awakener, burying \"death\" under the \"virtue\" everyone praises him for.\nThe endless work, the grateful words of young Investigators—they almost seem to wash the grief out of his soul.\nBut the sickness is only crowded deeper into the shadows of his heart, where They fester and stink, quietly drawing the knight toward a black mire.\n\"Um, sorry? Hello?\"\nSomeone comes up to Ogier like a shaft of sunlight, or a breath of wind.\n\"The seniors said Ogier would be coming with me and Ramona on my first investigation. Is that right?\"\nHe cannot protect the princess a second time—but he has been given another chance to protect a \"Keeper.\"\n\"My name is Ogier. It is my honor to be bound to you by contract. I will guard your life with my soul. I swear it today, and I will never forget it.\""
   },
   AwakerStory_11375_Title = {Text = "Story: IV"},
   AwakerStory_11375_UnlockDesc = {
     Text = "Affinity Level 9"
   },
   AwakerStory_11376_Content = {
-    Text = "\"Tired of the mundane parks? Bored with dull animal exhibitions? Then come to Casiah's Magical Carnival! For kids who love animals, there are tenor-singing lions, ballet-dancing flamingos, acrobatic elephants, and the world's one and only donkey tamer! For couples looking to rekindle the spark, try our unique Live-Horse Carousel for a rare romantic experience! And for the brave souls who crave genuine thrills in their lives, we dare you to challenge the Mirror Maze, hand-designed by the carnival's very own mistress! If you manage to take away those 41 mischievous visitors who never came out, you can win great prizes!\n\nBesides these exclusive entertainment facilities, Magician Casiah will usher you into a spectacular world of revelry, featuring sawing-in-half illusions, human vanishings, extreme escapes, and more magic! Lucky audience members may even be invited on stage to experience Master Casiah's exquisitely refined cutting techniques up close and personal. Guaranteed to shatter your perception of reality and render your ordinary daily life utterly flavorless! And best of all? Every last bit of it is absolutely free—FREE! Your joy is all the reward Master Casiah could ever ask for!\n\nTo all at the Mythag—Master Casiah will be waiting for you this weekend on the open ground behind the cafeteria. Don't you dare miss it!\n\nNote: Once entering the carnival, attendees must fully experience it; mid-way exits are not allowed. Those with low stress tolerance or fragile mental and cardiac conditions should enter with extreme caution.\n\nThe carnival is not responsible for any symptoms such as loss of appetite, missing limbs, lost eyes, or abdominal ruptures that occur afterward.\"\n\n—<Italic:Grand Opening: Master Casiah’s Magical Carnival!>"
+    Text = "\"Tired of the mundane parks? Bored with dull animal exhibitions? Then come to Casiah's Magical Carnival! For kids who love animals, there are tenor-singing lions, ballet-dancing flamingos, acrobatic elephants, and the world's one and only donkey tamer! For couples looking to rekindle the spark, try our unique Live-Horse Carousel for a rare romantic experience! And for the brave souls who crave genuine thrills in their lives, we dare you to challenge the Mirror Maze, hand-designed by the carnival's very own mistress! If you manage to take away those 41 mischievous visitors who never came out, you can win great prizes!\n\nBesides these exclusive entertainment facilities, Magician Casiah will usher you into a spectacular world of revelry, featuring sawing-in-half illusions, human vanishings, extreme escapes, and more magic! Lucky audience members may even be invited on stage to experience Master Casiah's exquisitely refined cutting techniques up close and personal. Guaranteed to shatter your perception of reality and render your ordinary daily life utterly flavorless! And best of all? Every last bit of it is absolutely free—FREE! Your joy is all the reward Master Casiah could ever ask for!\n\nTo all at the Mythag—Master Casiah will be waiting for you this weekend on the open ground behind the cafeteria. Don't you dare miss it!\n\nNote: Once entering the carnival, attendees must fully experience it; mid-way exits are not allowed. Those with low stress tolerance or fragile mental and cardiac conditions should enter with extreme caution.\n\nThe carnival is not responsible for any symptoms such as loss of appetite, missing limbs, lost eyes, or abdominal ruptures that occur afterward.\"\n\n—<Italic:Grand Opening: Master Casiah's Magical Carnival!>"
   },
   AwakerStory_11376_Title = {Text = "Story: II"},
   AwakerStory_11376_UnlockDesc = {
@@ -2551,7 +2243,7 @@ As Sorel sobbed with her face buried in her hands, the messenger capable of stir
   },
   AwakerStory_11377_Title = {Text = "Story: I"},
   AwakerStory_11377_UnlockDesc = {
-    Text = "Affinity Level 6"
+    Text = "Affinity Level 3"
   },
   AwakerStory_11378_Content = {
     Text = "The lady who deigned to lower herself took her hand, promising to give her all the love in the world.\n\nShe believed in the lady's gentleness and the master's indulgence, trusted every smile and every hug, unaware that in their eyes, she was merely a pet—something to be discarded the moment it posed any threat.\n\nThey were the ones who cast her into a cage, shattering her trust to pieces. But neither the warden's whip nor the torment from her own people hurt as much as the betrayal from her loved ones.\n\nHate, such hate! She hated them for using lies to win her genuine heart, hated them for using her life to create this painful farce. If trusting others led to this, then she would forever rely on no one but herself.\n\nHer trust is reserved for herself alone."
@@ -2595,7 +2287,7 @@ As Sorel sobbed with her face buried in her hands, the messenger capable of stir
     Text = "Basic Information"
   },
   AwakerStory_123304_UnlockDesc = {
-    Text = "Awakener has reached level 1"
+    Text = "Awakener Level 1"
   },
   AwakerStory_126929_Content = {
     Text = "Xu appeared on campus just as naturally as she once drifted through palaces, royal tents, and various societies in the Far East. No one can say for certain when she first appeared.\n\nTo all who meet her, she feels instinctively familiar—a long-lost friend, or perhaps a cherished lover—even if they have never shared a single moment of their lives.\n\nOnly a rare few among the Awakeners maintain a preternatural wariness of her. Or, more accurately, only those of exceptional power can detect the anomaly: Xu, clinging and pervasive like a mist, seeping into their memories.\n\n The Mythag Administration once debated whether she required strict containment, even considering the development of specialized countermeasures. Yet, Xu dissolved these anxieties with a series of clandestine deals and a single promise:\n\n\"My intentions do not lie with these little ones.\""
@@ -2665,7 +2357,7 @@ Long-time isolation kept her from understanding loneliness. Yet on that ship, sh
   },
   AwakerStory_129598_Title = {Text = "Story: I"},
   AwakerStory_129598_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_129599_Content = {
     Text = "Language barriers? Not a problem—gestures work just fine. Uncontrollable power? At this school, that's par for the course. A few days in the lab usually resolve the issue.\n\nWith her beaming smile and a personality so blunt it borders on feral, Vortice quickly wins over the other Awakeners. Sure, she often wreaks havoc because she forgets what she's capable of (spare a thought for that fountain, rebuilt three times by now). But come on—she doesn't mean it!\n\n...Probably."
@@ -2700,21 +2392,21 @@ Long-time isolation kept her from understanding loneliness. Yet on that ship, sh
     Text = "Affinity Level 7"
   },
   AwakerStory_134317_Content = {
-    Text = "The curtain had not yet fully risen when the stage lights cascaded down like a relentless tide.\n\nThe audience of Mythag held their breath, waiting for the hero of fate to take the stage.\n\nThe stage was small—so small it could barely accommodate the heavy tread of Oedipus. Yet, as the boy in the school uniform raised his hand, his voice pierced the silence of that modest stage, his opening line falling like a divine oracle: <Italic:\"It is I, the wretched man, doomed to slay my father and wed my mother.\">\n...\n\n<Italic:\"What law of the mighty gods have I transgressed?\n\n Why look to the heavens any more, tormented as I am?\n\n Whom to call, what comrades now? Just think, my reverence only brands me for irreverence!\" >\n\nSo questioned the young Antigone, challenging the injustice of divine law.\n\n...\n\nIn the castle of Denmark, Hamlet paced in contemplation. <Italic:\"To be, or not to be, that is the question: Whether 'tis nobler in the mind to suffer the slings and arrows of outrageous fortune, or to take arms against a sea of troubles, and by opposing end them?\">\n...\n\nBefore the high bench, John Proctor slowly lifted his head and declared his answer: <Italic:\"Because I am not worth the dust on the feet of them that hang! How may I live without my name?\">\n...\n\nThose words concerning fate had coalesced into today’s performance.\n\nArachne stood in the wings, her fingers digging unconsciously into her palms.\n\nThe tears shed in empathy for the characters, the thunderous applause at the final curtain call...\n\nAs she took in the myriad of faces in the audience, she suddenly felt that her heart—whose beating she had long ceased to regard—had finally found its rhythm.\n\nAt this very moment, her voice, her very existence, was etched into the vast current of fate. She was no longer a mere witness to destinies; she was now the unfolding lines of a brand-new script. Audience, performer, playwright—their fates had become inextricably bound through this living drama...\n\nThe triumph of the heart, it turned out, was this quiet—and this deafening."
+    Text = "The curtain had not yet fully risen when the stage lights cascaded down like a relentless tide.\n\nThe audience of Mythag held their breath, waiting for the hero of fate to take the stage.\n\nThe stage was small—so small it could barely accommodate the heavy tread of Oedipus. Yet, as the boy in the school uniform raised his hand, his voice pierced the silence of that modest stage, his opening line falling like a divine oracle: <Italic:\"It is I, the wretched man, doomed to slay my father and wed my mother.\">\n...\n\n<Italic:\"What law of the mighty gods have I transgressed?\n\n Why look to the heavens any more, tormented as I am?\n\n Whom to call, what comrades now? Just think, my reverence only brands me for irreverence!\" >\n\nSo questioned the young Antigone, challenging the injustice of divine law.\n\n...\n\nIn the castle of Denmark, Hamlet paced in contemplation. <Italic:\"To be, or not to be, that is the question: Whether 'tis nobler in the mind to suffer the slings and arrows of outrageous fortune, or to take arms against a sea of troubles, and by opposing end them?\">\n...\n\nBefore the high bench, John Proctor slowly lifted his head and declared his answer: <Italic:\"Because I am not worth the dust on the feet of them that hang! How may I live without my name?\">\n...\n\nThose words concerning fate had coalesced into today's performance.\n\nArachne stood in the wings, her fingers digging unconsciously into her palms.\n\nThe tears shed in empathy for the characters, the thunderous applause at the final curtain call...\n\nAs she took in the myriad of faces in the audience, she suddenly felt that her heart—whose beating she had long ceased to regard—had finally found its rhythm.\n\nAt this very moment, her voice, her very existence, was etched into the vast current of fate. She was no longer a mere witness to destinies; she was now the unfolding lines of a brand-new script. Audience, performer, playwright—their fates had become inextricably bound through this living drama...\n\nThe triumph of the heart, it turned out, was this quiet—and this deafening."
   },
   AwakerStory_134317_Title = {Text = "Story: II"},
   AwakerStory_134317_UnlockDesc = {
     Text = "Affinity Level 5"
   },
   AwakerStory_134318_Content = {
-    Text = "As the Weaver of the Web of Fate, Arachne governed the threads of countless lives, with past and future flowing through her hands. Yet, she harbored a hobby that bordered on the frivolous. \n\nShe loved the theater. Not for the twisting plot or the well-turned phrase: those were already etched into her mind. As the creator of the script, she knew every turn of the story and every line of the actors by heart. \n\nYet, time and again, she stepped into the theater. \n\nWhat she truly craved was the immersive sense of \"presence\"—the feeling of truly being there. \n\nWhen the curtain rises and the audience sinks into darkness, the stage becomes the only true world. In that moment, time is no longer a river running in a single direction, but an enactment within a confined space—past, present, and future overlap here. Everything ceases to be a script upon a page and becomes a tremor of life unfolding in the living present. \n\nAnd she, at last, is no longer the exile gazing at the threads she can never touch. \n\nInside the theater, she can briefly seal away her memories. She can step onto the stage as the girl gasping out her final words, or sit among the crowd, granting the actors their freedom. Casting off the prophet’s burden, she allows herself to simply tremble, weep, and hold her breath at every stirring pulse of the performance. Not as a seer, but as a living soul—adopting the posture of the ignorant, breathing in sync with the characters, shattered by a single line. Even knowing the end is written, even knowing the tragedy is foreordained. This illusion allows her a fleeting escape from her sentence as an eternal spectator. \n\nNo longer exiled from fate, but welcomed into it—even for a single instant, even as a phantom. \n\nThis small indulgence was already the most luxurious grace fate could bestow upon Arachne."
+    Text = "As the Weaver of the Web of Fate, Arachne governed the threads of countless lives, with past and future flowing through her hands. Yet, she harbored a hobby that bordered on the frivolous. \n\nShe loved the theater. Not for the twisting plot or the well-turned phrase: those were already etched into her mind. As the creator of the script, she knew every turn of the story and every line of the actors by heart. \n\nYet, time and again, she stepped into the theater. \n\nWhat she truly craved was the immersive sense of \"presence\"—the feeling of truly being there. \n\nWhen the curtain rises and the audience sinks into darkness, the stage becomes the only true world. In that moment, time is no longer a river running in a single direction, but an enactment within a confined space—past, present, and future overlap here. Everything ceases to be a script upon a page and becomes a tremor of life unfolding in the living present. \n\nAnd she, at last, is no longer the exile gazing at the threads she can never touch. \n\nInside the theater, she can briefly seal away her memories. She can step onto the stage as the girl gasping out her final words, or sit among the crowd, granting the actors their freedom. Casting off the prophet's burden, she allows herself to simply tremble, weep, and hold her breath at every stirring pulse of the performance. Not as a seer, but as a living soul—adopting the posture of the ignorant, breathing in sync with the characters, shattered by a single line. Even knowing the end is written, even knowing the tragedy is foreordained. This illusion allows her a fleeting escape from her sentence as an eternal spectator. \n\nNo longer exiled from fate, but welcomed into it—even for a single instant, even as a phantom. \n\nThis small indulgence was already the most luxurious grace fate could bestow upon Arachne."
   },
   AwakerStory_134318_Title = {Text = "Story: IV"},
   AwakerStory_134318_UnlockDesc = {
     Text = "Affinity Level 9"
   },
   AwakerStory_134319_Content = {
-    Text = "In the late autumn of A.F. 3@7, I traveled to the \"Theater of Fate\" in the old district to audition for a mezzo-soprano position.\t\n\nI arrived at 4:17 PM. The sky was gloomy, yet no rain fell. The main entrance was unlocked, and the auditorium stood empty; there was no sign of any interviewers.\t\n\nYet at the center of the stage, a puppet show was unfolding—there was no puppeteer, no music, only several pale humanoid marionettes dancing in silence. Their movements were unnervingly precise, and the faint clicking of their joints as they turned was spine-chilling. As for the strings... those threads descending from the dome seemed alive; they trembled slightly, tightening and slackening as if keeping time with an invisible rhythm.\t\n\nJust as I turned to leave, a woman’s voice drifted down from Box Five.\t\n\n<Italic:\"Welcome, Christine.\">\n\nThe voice was neither young nor old; it sounded like an echo seeping through dust-laden silk curtains sealed for centuries—eerie and terrifying.\t\n\nA cold shiver ran through me. I hadn't even introduced myself; how did she know my name? And these puppets...\t\n\nI bolted for the exit, but just as my hand reached for the handle, countless spiders swarmed from the darkness. Their eyes glimmered with ghostly light as they spewed out silvery threads, attempting to block my escape. More horrifying still, the spiders began to speak in human voices, chanting over and over: <Italic:\"Sing, my angel... sing for me...\">\n\nI screamed. I tore at the webs. I ran with all my might. Somehow, I managed to escape.\n\n...\n\nSince then, I could not bear the thought of any gaze cast down from VIP Box Five, and so I requested that the opera house have the box sealed.\t\n\nAnd yet... now, whenever I stand beneath the spotlight and sing, I feel the faint tug of strings at the tips of my brow.\t\n\nHave I, too, become a puppet manipulated by invisible strings? I dare not think on it further.\n\n—Excerpt from <Italic:The Memoirs of Christine, the Singer>"
+    Text = "In the late autumn of A.F. 3@7, I traveled to the \"Theater of Fate\" in the old district to audition for a mezzo-soprano position.\t\n\nI arrived at 4:17 PM. The sky was gloomy, yet no rain fell. The main entrance was unlocked, and the auditorium stood empty; there was no sign of any interviewers.\t\n\nYet at the center of the stage, a puppet show was unfolding—there was no puppeteer, no music, only several pale humanoid marionettes dancing in silence. Their movements were unnervingly precise, and the faint clicking of their joints as they turned was spine-chilling. As for the strings... those threads descending from the dome seemed alive; they trembled slightly, tightening and slackening as if keeping time with an invisible rhythm.\t\n\nJust as I turned to leave, a woman's voice drifted down from Box Five.\t\n\n<Italic:\"Welcome, Christine.\">\n\nThe voice was neither young nor old; it sounded like an echo seeping through dust-laden silk curtains sealed for centuries—eerie and terrifying.\t\n\nA cold shiver ran through me. I hadn't even introduced myself; how did she know my name? And these puppets...\t\n\nI bolted for the exit, but just as my hand reached for the handle, countless spiders swarmed from the darkness. Their eyes glimmered with ghostly light as they spewed out silvery threads, attempting to block my escape. More horrifying still, the spiders began to speak in human voices, chanting over and over: <Italic:\"Sing, my angel... sing for me...\">\n\nI screamed. I tore at the webs. I ran with all my might. Somehow, I managed to escape.\n\n...\n\nSince then, I could not bear the thought of any gaze cast down from VIP Box Five, and so I requested that the opera house have the box sealed.\t\n\nAnd yet... now, whenever I stand beneath the spotlight and sing, I feel the faint tug of strings at the tips of my brow.\t\n\nHave I, too, become a puppet manipulated by invisible strings? I dare not think on it further.\n\n—Excerpt from <Italic:The Memoirs of Christine, the Singer>"
   },
   AwakerStory_134319_Title = {Text = "Story: I"},
   AwakerStory_134319_UnlockDesc = {
@@ -2737,7 +2429,7 @@ Reach out your hand. Take hold of her. Love will break through the surface, and 
   },
   AwakerStory_139858_Title = {Text = "Story: I"},
   AwakerStory_139858_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_139859_Content = {
     Text = "What exactly is Saya? The key to that answer lies somewhere far beyond reach.\n\n<Italic:\"The creature known as Saya manifested in this universe by no coincidence. It is the result of an instinct hardwired into her biology. What that instinct points toward is the ultimate purpose of all life: reproduction. She and her kind are capable of crossing the walls between dimensions, scattering their seeds across the void...\"\n\n\"...It is theorized that Saya, as an individual, may be an exception even among her own kind. Humanity is a species that has used its intellect to override its instincts. Could that same flaw have been inherited by Saya? In the course of absorbing human ways, the contradictions between emotion and instinct may have dismantled Saya's reproductive drive...\"\n\n\"—One day, the blessing of what is called love will find her. The white-hot agape will burn within her, and she will be free to wander the world as her true self, restored to her former radiance.\">\n\nShould we judge her by morality? Or by the authenticity of her love?\n\nPerhaps none of it has an answer. Carrying with her the unanswerable questions of another world, Saya arrived in this universe by accident, where none of <Italic:that> has happened yet. Led by the answers living in her memories, she moves forward, toward the far shore of what she has forgotten.\n\nShe waits for the day the dandelion blooms."
@@ -2761,7 +2453,7 @@ Reach out your hand. Take hold of her. Love will break through the surface, and 
     Text = "Affinity Level 9"
   },
   AwakerStory_142869_Content = {
-    Text = "Pontos spent a long time tracing the cause of Leisha’s death. She had endured far too many grueling battles and claimed far too many glorious victories—perhaps by poison, perhaps by some obscure sorcery; surely there had to be a reason, a reason for her to fall before such a feeble sea monster.\nIt was only much, much later, when a single strand of silver appeared in the hair of a human companion who had never joined Ebwynnos, that the truth finally dawned on him.\nThe waning stamina, the slowing responses, the unspoken but palpable longing for a peaceful, settled life... it was all so familiar.\nAnd all at once, Pontos understood the name of the enemy that had eluded him all this time: \"Aging.\"\nIt's the reason for Leisha's seclusion, her defeat, and the ruin of everything he might have lived for—it was something so commonplace, yet utterly inexorable.\nBut it mattered no longer. His own destruction had come early, and the power he gained in exchange was more than satisfactory.\nNo matter what unfathomable entity he must serve, whatever the price he must pay, the ravages of time shall never befall Ebwynnos again."
+    Text = "Pontos spent a long time tracing the cause of Leisha's death. She had endured far too many grueling battles and claimed far too many glorious victories—perhaps by poison, perhaps by some obscure sorcery; surely there had to be a reason, a reason for her to fall before such a feeble sea monster.\nIt was only much, much later, when a single strand of silver appeared in the hair of a human companion who had never joined Ebwynnos, that the truth finally dawned on him.\nThe waning stamina, the slowing responses, the unspoken but palpable longing for a peaceful, settled life... it was all so familiar.\nAnd all at once, Pontos understood the name of the enemy that had eluded him all this time: \"Aging.\"\nIt's the reason for Leisha's seclusion, her defeat, and the ruin of everything he might have lived for—it was something so commonplace, yet utterly inexorable.\nBut it mattered no longer. His own destruction had come early, and the power he gained in exchange was more than satisfactory.\nNo matter what unfathomable entity he must serve, whatever the price he must pay, the ravages of time shall never befall Ebwynnos again."
   },
   AwakerStory_142869_Title = {Text = "Story: III"},
   AwakerStory_142869_UnlockDesc = {
@@ -2775,7 +2467,7 @@ Reach out your hand. Take hold of her. Love will break through the surface, and 
     Text = "Affinity Level 9"
   },
   AwakerStory_142871_Content = {
-    Text = "Most faculty and students at Mythag are more than happy to seek Pontos’s aid during field missions, and he never hesitates to lend a helping hand.\nGenerous, genial, and dependable—even though he is clearly at serious odds with certain members of Mythag, this Awakener leaves a staggeringly positive first impression.\nHowever, while Pontos has agreed with Mythag to stop expanding the \"population\" of Ebwynnos, a flood of migration applications have poured into the Administration Office following several field operations that ended in \"unconventional ways.\"\nWhile Sylvia conducts group counseling for the applicants, the administration has hastily added two new field regulations:\n1. Except in extreme emergencies, seeking aid from Pontos is strictly prohibited.\n2. Except in extreme circumstances, entry into Ebwynnos is strictly prohibited."
+    Text = "Most faculty and students at Mythag are more than happy to seek Pontos's aid during field missions, and he never hesitates to lend a helping hand.\nGenerous, genial, and dependable—even though he is clearly at serious odds with certain members of Mythag, this Awakener leaves a staggeringly positive first impression.\nHowever, while Pontos has agreed with Mythag to stop expanding the \"population\" of Ebwynnos, a flood of migration applications have poured into the Administration Office following several field operations that ended in \"unconventional ways.\"\nWhile Sylvia conducts group counseling for the applicants, the administration has hastily added two new field regulations:\n1. Except in extreme emergencies, seeking aid from Pontos is strictly prohibited.\n2. Except in extreme circumstances, entry into Ebwynnos is strictly prohibited."
   },
   AwakerStory_142871_Title = {Text = "Story: II"},
   AwakerStory_142871_UnlockDesc = {
@@ -2795,7 +2487,7 @@ Reach out your hand. Take hold of her. Love will break through the surface, and 
   },
   AwakerStory_142873_Title = {Text = "Story: I"},
   AwakerStory_142873_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_146395_Content = {
     Text = "No matter which dimension she's from, Lotan has little use for words—Lotan: Cetarchon even less so. Words mean nothing to her. Strength itself is the ultimate eloquence.\nBeneath a regal, unhurried composure lies her truest hunger, burning in heterochromatic eyes like dying stars—she is an ancient force risen from the abyss of the universe, a bone blade forged in the wrath of chaos. To her, all things fall into two categories: those worthy of a fight, and those not.\nCarved from the bones of the Astral Cetus, her twin blades hunger endlessly—just like her own unquenchable thirst for the zenith of strength."
@@ -2843,14 +2535,14 @@ Looking at the deep gouges carved into the walls, the huge craters left on the g
     Text = "Affinity Level 3"
   },
   AwakerStory_147418_Content = {
-    Text = "The farm located in the western hills of Jinbote City has now turned into a wasteland, with no one living there anymore.\n\nOn June 15, Year 2, a meteorite fell here. Several weeks later, the ecosystem in the meteorite impact area began to mutate: plants grew wildly and bore strange fruits; animals mutated, and an entire family of residents went mad and died mysteriously.\n\nMythag investigators carried out a thorough search locally and eventually discovered a Silver emitting unusual colors at the bottom of a well. According to the investigator who handled it at the time, the colors of the Silver were \"pure, flowing colors that differed from any known color in the spectrum.\"\n\n—Excerpt from \"Mythag University Silver Storage Records\""
+    Text = "The farmstead in the western hills of Kimbolt City is a desert now, and no one lives there anymore.\nOn June 15, @2, a meteorite fell on the site. Within weeks the ecology around the impact zone began to change: plants grew rampantly and bore misshapen fruit, animals mutated, and one resident family went mad to the last member and died under inexplicable circumstances.\nMythag Investigators combed the area and eventually recovered, from the bottom of a well, a Silvercore giving off a strange color. The Investigator who handled it recalled that the color was \"pure, flowing in every direction, and not quite like anything in the known spectrum.\"\n\n—From the Mythag University Silver Core Storage Records"
   },
   AwakerStory_147418_Title = {Text = "Story: I"},
   AwakerStory_147418_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_147419_Content = {
-    Text = "1. Avoid direct eye contact with D03, or she'll rush at 20 yards per second asking for help to find her sister.\n\n2. She constantly emits heat; I once saw a daffodil in her hand wither rapidly. Oh, what a nightmare for environmentalists!\n\n3. She really glows at night! So bright! With D03 around, Mythag truly doesn't need streetlights. My eyes can't handle it!\n\n4. I accidentally touched D03's arm in the cafeteria—I swear it wasn't on purpose! The sensation was strange... If I had to describe it, it felt like touching malt syrup, goat cheese, and apple pudding... Ugh, now I'm hungry.\n\n5. I heard that the Shadow Choir once invited D03 to join, but they kicked her out as fast as possible. It's understandable—human vocal cords have their limits, and I can empathize with their shock.\n\n—Excerpt from Hannah's \"Awakener Observation NotesD03\""
+    Text = "1. Avoid direct eye contact with D03, or she'll rush at 20 yards per second asking for help to find her sister.\n2. She constantly emits heat; I once saw a daffodil in her hand wither rapidly. Oh, what a nightmare for environmentalists!\n3. She really glows at night! So bright! With D03 around, Mythag truly doesn't need streetlights. My eyes can't handle it!\n4. I accidentally touched D03's arm in the cafeteria—I swear it wasn't on purpose! The sensation was strange... If I had to describe it, it felt like touching malt syrup, goat cheese, and apple pudding... Ugh, now I'm hungry.\n5. I heard that the Shadow Choir once invited D03 to join, but they kicked her out as fast as possible. It's understandable—human vocal cords have their limits, and I can empathize with their shock.\n\n—Excerpt from Hannah's \"Awakener Observation Notes·D03\""
   },
   AwakerStory_147419_Title = {Text = "Story: II"},
   AwakerStory_147419_UnlockDesc = {
@@ -2858,14 +2550,10 @@ Looking at the deep gouges carved into the walls, the huge craters left on the g
   },
   AwakerStory_147420_Content = {
     Text = [[
-Her singing moved countless people on her home planet.
-
+Her singing moved countless people of the Desolate.
 On sleepless nights, children drifted into dreams to the sound of her songs.
-
 In the drizzling rain, wanderers sighed as they listened to her melodies.
-
 In the winds of lost love, lovers shed their final tears to her voice.
-
 Now, her audience has turned to the wind, leaving behind unfinished stories...]]
   },
   AwakerStory_147420_Title = {
@@ -2875,25 +2563,14 @@ Now, her audience has turned to the wind, leaving behind unfinished stories...]]
     Text = "Awakener Level 1"
   },
   AwakerStory_147421_Content = {
-    Text = "\"Sing! The song is a gentle breeze\nSoaring beyond the clouds, crossing the stars\nThe world no longer concerns me.\"\n\n—From the album \"Color of the Stars\" overture\n\nOnce a famous singer on the wasteland star.\n\nWhen the disaster struck, she gave her ticket to her manager because she \"could not part from her sister.\"\n\nShe watched the ship of nobles leave leisurely. The once-opened glamorous door now completely shut. All that remained were the desert, her sister, and countless compatriots.\n\nThey silently listened to the countdown to death.\n\nTen years, twenty years, a hundred years... Tinct soothed everyone with her singing.\n\nUntil her throat bled, she couldn't change the reality of her sister and compatriots dying one by one.\n\nSinger Tinct walked alone in the white desert, often imagining her sister still alive.\n\nThey embraced each other as before, watching the stars fall piece by piece, remnants of warships burning quietly.\n\nShe never stopped singing. Even with a hoarse voice, devouring all nearby life with each breath.\n\nThe singer just sang numbly, day by day.\n\nAs long as she sang, \"the world no longer concerned her.\""
+    Text = "\"Sing! The song is a gentle breeze\nSoaring beyond the clouds, crossing the stars\nThe world no longer concerns me.\"\n—From the album \"Colors of the Stars\" overture\n\nOnce a famous singer on the wasteland star.\nWhen the Clades struck, she gave her ticket to her manager because she \"could not part from her sister.\"\nShe watched the ship of nobles leave leisurely. The once-opened glamorous door now completely shut. All that remained were the desert, her sister, and countless compatriots.\nThey silently listened to the countdown to death.\n\nTen years, twenty years, a hundred years... Tinct soothed everyone with her singing.\nUntil her throat bled, she couldn't change the reality of her sister and compatriots dying one by one.\n\nSinger Tinct walked alone in the white desert, often imagining her sister still alive.\nThey embraced each other as before, watching the stars fall piece by piece, remnants of warships burning quietly.\nShe never stopped singing. Even with a hoarse voice, devouring all nearby life with each breath.\nThe singer just sang numbly, day by day.\nAs long as she sang, \"the world no longer concerned her.\""
   },
   AwakerStory_147421_Title = {Text = "Story: III"},
   AwakerStory_147421_UnlockDesc = {
     Text = "Affinity Level 7"
   },
   AwakerStory_147422_Content = {
-    Text = [[
-"When one constantly reminisces about the past, it means they've grown old."
-
-If this saying holds true, Tinct would be as ancient as the stars revolving for eons.
-
-Her mind knows neither the present nor the future, only the endlessly prolonged and repeatedly looping past.
-
-She once saw golden fireworks rise like a tsunami, unfurling their wings in the cosmic river;
-She once saw tens of thousands of different faces concealed in darkness, wildly dancing to her melody;
-She once saw the heavens calling to her, surrounding her, revealing their eternal splendor.
-
-Yet, her eyes remain fixed on this land of suffering.]]
+    Text = "\"When someone is always looking back, it means they have grown old.\"\nBy that old saying, Tinct must be as ancient as a star that has turned through the heavens for ten thousand years.\nThere is no present in her mind, and no future—only the past, stretched out to no purpose, looping over and over again.\n\nShe has seen golden fireworks rise like a tidal wave and unfurl their wings across the river of stars;\nshe has seen tens of thousands of faces hidden in the dark, dancing wildly to her melody;\nshe has seen the heavens call to her, circle her, and show her their eternal glory.\nAnd still her eyes are fixed on this suffering earth."
   },
   AwakerStory_147422_Title = {Text = "Story: IV"},
   AwakerStory_147422_UnlockDesc = {
@@ -2904,7 +2581,7 @@ Yet, her eyes remain fixed on this land of suffering.]]
   },
   AwakerStory_148397_Title = {Text = "Story: I"},
   AwakerStory_148397_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_148398_Content = {
     Text = "Caraboo was still a child when the Crusades were at their height. Alone and with no one to turn to, she resolved to travel east to the Principality of Antioch to seek out her aunt's family. Word had it that the new lands of the East stood for freedom and dreams, that even someone without a penny to their name could carve out a way there. Her Aunt Rosa had even started up a farm and was doing quite well for herself. Caraboo had been close with Aunt Rosa in her early childhood, and she made up her mind to save enough for the fare to Antioch.\n\nCaraboo drifted through the city's slums, a girl with no connections, scraping by on stealing, swindling, cheating, and conning; whatever innocence she once had was worn away completely. In time, she crossed paths with a wizard named Evagh, who made her a promise: work with him, and they'd split the offerings of his followers thirty-seventy—enough for her to save her travel fare east, and plenty left over to buy heaps of her beloved candy. And so the two formed a con artist duo, with Caraboo enshrined as a little fairy godmother in a makeshift rural temple, while Evagh gathered followers in her name as her high priest.\n\nAs Caraboo's fame in the region grew, she found herself no longer content with the current split, and threatened to walk out on the partnership, forcing Evagh to flip the arrangement into a seventy-thirty split in her favor. Now finally with the upper hand, Caraboo lived at her leisure as a false godmother, until she discovered that Evagh had been embezzling her offerings all along, secretly taking three wives and fathering four sons behind her back. Faced with this betrayal, Caraboo showed no anger. She told Evagh, in the tenderest of tones, that she had long known heading east was nothing but an empty, distant dream, that money was of no use to her, and it would be better left in his hands; her only wish was to share a meal with Evagh's family, and together discuss their future ventures in fraud.\n\nDelighted to find that Caraboo had finally come to her senses, Evagh happily extended the invitation for her to attend the banquet. As dinner drew near its end, Caraboo's expression suddenly changed, and at a single word from her, the nearby villagers—her loyal believers—came storming in, wielding farming tools and kitchenware, beating the wizard's household of eight half to death, while everything of value in the house was swept clean away. \"You're still too green to fool me\"—Caraboo departed in satisfaction, not yet noticing the small black triangle upon her own forehead..."
@@ -2938,42 +2615,147 @@ But bear this in mind: never let her dainty frame and pitiful eyes stir compassi
   AwakerStory_148401_UnlockDesc = {
     Text = "Affinity Level 9"
   },
-  AwakerStory_148994_Content = {
-    Text = "Though his form remains unchanged, anyone can tell at a glance the difference between him and the small knight they once knew.\nThe once-clear eyes no longer shine, the white garments are stained with filth, and he always keeps a deliberate distance from everyone.\nBut there is no need for fear — beneath that terrible black mire, the heart you know still beats, faithful and just.\nThough he once lost his way, he ultimately reclaimed those knightly vows.\nHe will continue to fight — against the other voice within him, and against all that would harm what he holds dear."
+  AwakerStory_148576_Content = {
+    Text = "Though their frames are the same, the difference between this boy and the familiar little knight is plain to see.\nThe light has left his eyes; his white garments are sullied. More telling still, he keeps to himself, pointedly maintaining a distance from all living souls.\nBut there is no need to fear. Beneath that horrific slime beats the heart you once knew—one that still pulses for loyalty and justice.\nThough his oaths were once forsaken, he has at last reclaimed his creed.\nHe will continue his struggle—against the other voice echoing within him, and against any force that threatens what he holds dear."
   },
-  AwakerStory_148994_Title = {
+  AwakerStory_148576_Title = {
     Text = "Basic Information"
   },
-  AwakerStory_148994_UnlockDesc = {
+  AwakerStory_148576_UnlockDesc = {
     Text = "Awakener Level 1"
   },
-  AwakerStory_149051_Content = {
-    Text = "A paranormal incident once shook the entire Mythag campus. The following is an interview transcript compiled by campus journalist Hannah:\n\"In the dead of night, there were rustling sounds in the library... I didn't dare look. But the next morning, I found every book inside had been arranged perfectly — even neater than I could have done myself!\" — School librarian\n\"Haven't you noticed the campus has been a lot cleaner lately? Is there some ghost that tidies up the trash at night?\" — A practical studies teacher\n\"When I'm out on missions, I always feel like someone is following me... Sometimes I hear the sounds of fierce combat, and when I turn around, all that's left is a pile of dissolved monster remains.\" — A rookie Investigator\nA few bold students spontaneously formed an investigation team, trading a night's sleep for answers.\nThe one responsible for it all admitted to their \"crimes\" and sincerely apologized for causing panic. Yet when faced with the gratitude that followed, he seemed rather flustered. In his own words, \"I just can't sit still.\"\nOn this matter, school counselor Sylvia offered her diagnosis: \"As a genuinely kind-hearted child, he carries far too much guilt over the past. Over time, it has become a deep-rooted sense of unworthiness — the overly direct goodwill of others actually makes him more uncomfortable.\"\nThe incident quietly came to a close, yet the legend of the \"invisible ghost\" spread from that day on. Teachers and students all tacitly refrained from revealing his identity. Gradually, however, everyone came to understand that this \"ghost\" simply wanted to help.\nEveryone seemed to know: for this boy who wished not to be seen, the best expression of gratitude was to let this secret remain his alone."
+  AwakerStory_152041_Content = {
+    Text = "Dear readers, this is an afterword, but more so, it is my confession.\nTo finish this old-fashioned chivalric novel, I spent a fortune at auction to acquire that mysterious helmet, one said to belong to no kingdom known to history. And thanks to it, as you can see, inspiration flooded me; I felt as if I truly saw a vast and ancient battlefield, with armored knights crossing blades. Relying on these wondrous hallucinations, I completed what I consider my finest work.\nBut I never expected that this antique, even as it granted me inspiration, harbored a terrifying demon within.\nReaders, try to imagine a voice—chaotic, unrelenting, droning day and night. Now imagine your limbs acting on their own, your mind blacking out again and again. No, it's not blacking out; it's more like your will detaching from your body. You know exactly what you are doing, but you can only watch... yet that was undoubtedly my body.\nJust last night, as I finished the final page, I heard It again.\nAnd then—God, I cannot bear to recall those scenes—\nI have committed an unforgivable sin. The newspapers will tell you before this book does...\nIt—again—It is starting again—\n<Italic:(handwriting grows crooked)>\nNo no no no no no no no, I can't—not again—\n...\n\n<Italic:(handwriting steadies)>\nSurprisingly, It stopped—as if something was weighing It down. I don't know what it was, but I am grateful for its struggle.\nPerhaps God is giving me one last chance, sparing me from becoming a devil entirely.\n\nMy pistol is loaded.\nMay God forgive me.\n\n—Excerpt from the afterword of <Italic:The Shadowless Knight>, the final work of writer Clark Zeiros"
   },
-  AwakerStory_149051_Title = {Text = "Story: II"},
-  AwakerStory_149051_UnlockDesc = {
-    Text = "Affinity Level 5"
+  AwakerStory_152041_Title = {Text = "Story: I"},
+  AwakerStory_152041_UnlockDesc = {
+    Text = "Affinity Level 3"
   },
-  AwakerStory_149052_Content = {
-    Text = "Dear readers, this is an afterword — and my confession.\nTo complete this old-fashioned classical knight novel, I spent a fortune at auction to obtain a mysterious helmet, one said to belong to no nation with any recorded history. As you can see, thanks to it, my inspiration flowed ceaselessly; I felt as though I truly beheld a vast and sweeping ancient battlefield, where armored knights clashed blade against blade. Relying on these wondrous visions, I completed what I consider my most perfect work.\nYet I never imagined that this antique, while granting me inspiration, concealed within it a terrifying demon.\nReaders, try to imagine: a voice — chaotic, unceasing, day and night without rest. Then imagine your limbs beginning to move beyond your control, your consciousness fragmenting again and again — no, not fragmenting, more like your will departing your body. You are aware of everything you are doing, yet can only watch... but that is unmistakably my body.\nJust last night, the moment I finished this novel, I heard It again.\nAnd then — damn it, I have no wish to recall those images —\nI committed an unforgivable sin. The newspapers will tell you before this book ever does...\nIt — is here again, starting again —\n(handwriting becomes erratic)\nNo no no no no no no no, I cannot —\n......\n\n(handwriting becomes clear again)\nAstonishingly, It has stopped — as though something is holding It down. I do not know what that is, but I am grateful for its resistance.\nPerhaps God is granting me one final chance, so that I do not fall utterly into damnation.\n\nMy gun is already loaded.\nMay God forgive me.\n\n\n— Excerpted from the afterword of \"The Shadowless Knight,\" the final work of author Clark Zilos"
+  AwakerStory_152042_Content = {
+    Text = "The pitch-black sludge, the symbol of his sin, still roils within him, scheming to seize control of this body again. He must constantly cling to that fragile thread of will to keep from losing the battle.\nAnd what he has found anew for himself—what is worth defending—has become the sole anchor tethering his sanity.\nHe can never return to his homeland, but Mythag has become his new castle.\nHe can no longer guard his princess, but fate will bring new encounters.\nWhere none can bear witness, the boy drops to one knee, one hand pressed against his cold chest, and declares to his absent lord:\n<Italic:\"I shall obey your command, my lord. Though my life burns to ash, though my soul is bled dry... I shall guard you and your world forever.\">\n<Italic:\"This... is the oath... I bear once more.\">"
   },
-  AwakerStory_149052_Title = {Text = "Story: I"},
-  AwakerStory_149052_UnlockDesc = {
-    Text = "Awakener Level 3"
-  },
-  AwakerStory_149064_Content = {
-    Text = "The deep black mire that embodies sin still churns within him, desperate to seize control of this body once more. He must constantly grip that fragile thread, lest he be overcome.\nAnd what he has found anew — something worth defending — has become the sole anchor keeping his sanity intact.\nHe can no longer return to his homeland, but Mythag has become his new castle.\nHe can no longer protect his princess, but fate will still create new encounters.\nIn a place where no one bears witness, the young man kneels on one knee, one hand placed over his cold chest, and makes his declaration to a liege lord who is not present.\n\"I will faithfully follow your commands, and protect you and your world forever — even if it burns away my life, even if it drains my very soul.\"\n\"...This is the vow I have taken up once more.\""
-  },
-  AwakerStory_149064_Title = {Text = "Story: IV"},
-  AwakerStory_149064_UnlockDesc = {
+  AwakerStory_152042_Title = {Text = "Story: IV"},
+  AwakerStory_152042_UnlockDesc = {
     Text = "Affinity Level 9"
   },
-  AwakerStory_149065_Content = {
-    Text = "He too had once set out on a journey, just as the bedtime fairy tales described.\nYet he was no knight singing the praises of justice, and no princess awaiting rescue existed in this world any longer.\nWhat he slew were not fearsome evil dragons, but many fleeing, wailing, unarmed civilians.\n\"The young knight slew the wicked sorcerer, routed the stubborn enemy forces, burned the monster's fortress to the ground...\nHe was brave, he was mighty, undefeated in every battle. Along this road with no end in sight, he left behind only a long, trailing streak of blood.\"\nIf there existed in this world a bard who could not tell dream from reality, they would surely dress up this experience in just such a manner.\nBut the protagonist of this story was in truth clear-eyed — those eyes never once reflected anything false.\nHe knew: his spear had pierced through an old man's chest, the black mire had swallowed soldiers who had already surrendered, and a delicate little house belonging to some family had turned to ash in his wake... all because these things were connected to those who had taken what he was sworn to protect.\nHe knew: he had never been inside a fairy tale. Those romantic illusions had died completely along with his homeland. Perhaps he had grown up in that moment, or perhaps he was still an immature child.\nUntil at last he came to his senses, and in the act of giving his life for strangers he had never met, he suddenly saw — within his own tears — a phantom that should never have existed.\n\"Ogier, I am deeply disappointed in you. You are a knight in name only — the most unworthy knight of all.\"\nThe face of the \"princess\" seemed veiled in gauze, yet her voice was unnervingly clear, sharper than any blade in the world, carving into his heart.\nThis cruel phantom remains a nightmare that torments him to this day, and did not fade with his death.\nHe will live for eternity in the remorse of having broken his vow."
+  AwakerStory_152043_Content = {
+    Text = "He too once set out on a journey, just like the heroes in bedtime stories.\nBut he was no knight of justice, and there was no longer any princess left in the world to be saved.\nHe slew not fearsome dragons, but many unarmed civilians, wailing and fleeing in terror.\n<Italic:\"The young knight slew the wicked wizard, routed the stubborn enemy forces, and razed the monsters' fortress to the ground... He was brave, mighty, invincible. Down that endless road, he left nothing but a long, trailing streak of blood.\">\nWere there a bard who couldn't tell dreams from reality, he would surely spin the tale like that.\nBut the protagonist was lucid; those eyes had never reflected anything false.\nHe knew his spear had pierced an old man's chest. He knew the black slime had devoured the soldiers long since surrendered. He knew a family's little cottage had turned to ash as he passed... all because they were connected to those who took what he once guarded.\nHe knew he had never lived in any fairy tale; those romantic illusions had died along with his homeland. Perhaps he grew up in that moment. Perhaps he was a child still.\nIt wasn't until he finally came to his senses, giving his life for complete strangers, that he saw a phantom in his tears—a phantom that should not exist.\n<Italic:\"Ogier, I am deeply disappointed in you. You are a knight in name only, the most unworthy of all.\">\nThe \"princess's\" face seemed veiled in sheer silk, but her voice was crystal clear, sharper than any blade in the world, gouging his heart.\nThis cruel hallucination torments him still, a nightmare that did not fade with death.\nHe will spend eternity drowning in the remorse of a broken oath."
   },
-  AwakerStory_149065_Title = {Text = "Story: III"},
-  AwakerStory_149065_UnlockDesc = {
+  AwakerStory_152043_Title = {Text = "Story: III"},
+  AwakerStory_152043_UnlockDesc = {
     Text = "Affinity Level 7"
+  },
+  AwakerStory_152044_Content = {
+    Text = "Mythag once had a haunting that put the whole school on edge. Below is the interview transcript compiled by campus reporter Hannah:\n\"Late at night, I heard rustling in the stacks... I didn't dare look. But the next morning, I found all the books shelved perfectly, better than I could have done it myself!\" —School Librarian\n\"Don't you think the campus has been much cleaner lately? Could there be a ghost picking up the trash at night?\" —A Fieldwork Instructor\n\"On missions, I always feel like I'm being followed... Sometimes I hear fierce fighting, but when I turn around, there are only the remains of Dissoluted monsters all over the ground.\" —A Rookie Investigator\nA few bold students formed an investigation squad, trading one night's sleep for the truth.\nThe culprit confessed to his \"crimes\" and sincerely apologized for causing panic. Yet when the thanks began to pour in, he seemed rather ill at ease. In his own words, \"I just like to keep my hands busy.\"\nWhen asked, the school counselor, Sylvia, offered her diagnosis: \"He's a good boy, kind by nature—but he carries too much guilt over the past. Over time, it turned into a deep-rooted sense of unworthiness—kindness offered too plainly only makes it harder for him.\"\nThis incident blew over quietly, but the legend of the \"Formless Ghost\" spread in its wake. By unspoken agreement, the faculty and students said nothing of who he was. In time, everyone came to understand that this \"ghost\" simply wanted to help.\nEveryone seemed to sense that for a boy who doesn't want to be seen, the best thanks is to let this secret remain his alone."
+  },
+  AwakerStory_152044_Title = {Text = "Story: II"},
+  AwakerStory_152044_UnlockDesc = {
+    Text = "Affinity Level 5"
+  },
+  AwakerStory_154108_Content = {
+    Text = "Vivian's laboratory in Mythag has moved several times.\n\nAt first, Mythag built it \"to the standards of a princess's palace,\" as an exact life-size replica of the home she had lived in during her former life.\n\nHowever, that enormously expensive laboratory was flattened by a single potion explosion. The cause was that Vivian had been feeling lazy while mixing her ingredients and had asked the Seer to prepare the raw materials.\n\nClearly, it was too much to ask of a Seer who was, give or take, an amphibian, to tell apart \"blood-red wood with a regular spiral grain\" and \"orange-red wood with a fine, hair-like grain,\" or \"cyan potion with a flowing shimmer\" and \"jade potion with a scaly sheen,\" or \"white combustible metal\" and \"silver mutable metal,“ especially when none of them were moving.\n\nIn any case, Vivian's laboratories got smaller, and smaller, and smaller, until they were so small that if she fell asleep slumped over the workbench, she might kick over a cauldron by accident.\n\nYes, that is exactly how the last lab accident happened.\n\nBut Vivian always quietly tidied up the disaster, then started on the day's potions as if nothing had happened.\n\nAfter all, if you never cause other people any trouble, it's much easier to refuse the trouble they try to cause you. This is one of Vivian's guiding principles in life."
+  },
+  AwakerStory_154108_Title = {Text = "Story: II"},
+  AwakerStory_154108_UnlockDesc = {
+    Text = "Affinity Level 5"
+  },
+  AwakerStory_154109_Content = {
+    Text = [[
+If we had to describe Vivian with a single sound, it would be <Italic:gubble>.
+
+The potion boiling in the cauldron goes <Italic:gubble-gubble>. The steam rising off the bath goes <Italic:gubble-gubble>. The toad's belly swells and goes <Italic:gubble-gubble> as it breathes out.
+
+And there she sits in the middle of all that lazy <Italic:gubble-gubble>, gubbling away and blowing bubbles of her own.
+
+As if tomorrow will never come.]]
+  },
+  AwakerStory_154109_Title = {
+    Text = "Basic Information"
+  },
+  AwakerStory_154109_UnlockDesc = {
+    Text = "Awakener Level 1"
+  },
+  AwakerStory_154110_Content = {
+    Text = [[
+Princess. Noble. Witch. Apothecary. Weirdo.
+
+None of the roles she had been given or the labels stuck on her meant much to Vivian. If she had her way, everything would simply 'take its natural course.'
+
+In other words: whatever.
+
+But stories always take sudden turns, and somehow she had ended up at the center of the conflict.
+
+When your opponent has backed you into a corner in a game, what do you do?
+
+Some people fight to the bitter end. Some wave the white flag. Some scramble for every last point.
+
+She chose to flip the board]]
+  },
+  AwakerStory_154110_Title = {Text = "Story: IV"},
+  AwakerStory_154110_UnlockDesc = {
+    Text = "Affinity Level 9"
+  },
+  AwakerStory_154111_Content = {
+    Text = [[
+February 22, A.D. @2. Vivian's tenth birthday. She had been born late in the Grand Duke's life, and the whole duchy had blessed her arrival. Every year on this day, the entire nation celebrated her birthday. She had long since grown used to the ritual.
+
+This year's celebration was grander than ever. She stood at the top of the bell tower, showering joy and hope on all her subjects. The cannons fired, bursting into thousands of colorful streamers that drifted down with the winter snow.
+
+That was how it should have gone.
+
+But that day, amid the roaring crowds, Vivian saw an omen. The falling snow blanketed every street, and then the snow and the streamers melted into a sludge of black and red that oozed slowly through the castle, the manors, and every lane and alley.
+
+She knew the red was the blood of knights. And the black...?
+
+The black was plague.
+
+Plague came to the remote duchy, and people said the cursed witch princess had brought the black misfortune with her.
+
+So they would offer the wicked witch princess to the temple. Rumors said it was home to terrible beasts, man-eating monsters, and an evil Seer.
+
+Yet Vivian went into the temple and failed to be eaten. Instead, the Seer gave her a potion, one that could be brewed only once in a lifetime.
+
+The world feared her more than ever, and hated her more than ever.
+
+Until enemy soldiers broke through the castle's defenses. Until the family and knights she had once loved and trusted fell before her in pools of their own blood.
+
+Only then did that mysterious potion, coveted and feared by all the world, reveal its true power for the first time.
+
+She was the last princess of the duchy, the Grand Duke's most beloved daughter, and a cursed orphan.
+
+She was the Witch Princess. She was Vivian.]]
+  },
+  AwakerStory_154111_Title = {Text = "Story: III"},
+  AwakerStory_154111_UnlockDesc = {
+    Text = "Affinity Level 7"
+  },
+  AwakerStory_154112_Content = {
+    Text = [[
+Mythag University, Institute of Metallurgy and Materials Science, @2 Branch
+
+Report No.: AWU-M-1923-014
+
+Classification: Internal Use Only; For Circulation Among Research Committee Members
+
+Subject: Preliminary Study of the Anomalous Chemical Inertness of an Excavated Silver Core
+
+Date of Report: November 4, @1
+
+Sample Origin: Submitted for analysis by an excavation team working at a site in @2. Sample No. EX-B-7.
+
+Abstract: This interim briefing is submitted to the Research Committee. It concerns inertness tests carried out by the Institute's Department of Chemical Analysis and Department of Metallurgy on a silver core recovered from the ruins of a burned palace, together with preliminary conclusions. It is offered for internal discussion and as a reference for the direction of further experiments.
+
+...The sample was immersed in concentrated sulfuric acid (specific gravity 1.84) for forty-eight hours. It was then treated with a strong alkaline solution and fired in the Institute's newly installed electric furnace at temperatures exceeding one thousand degrees. The loss of mass, as measured by precision balance, came to less than one part in ten thousand... Spectroscopic examination produced spectral lines that matched none of the reference plates held by the Institute. The sample's vibrational frequency fell far below the range the instruments are calibrated to detect...
+
+Most disquieting of all, the excavation team reports that every timber beam and pillar at the site burned to ash and charcoal, and much of the pottery shattered and vitrified in the heat. The silver core alone was recovered intact, its surface showing no trace whatsoever of corrosion or oxide scale... Dr. Kingston admitted during the meeting that the phenomenon lies beyond anything his twenty years of scholarship can explain. Microscopic examination by the Institute likewise found no damage to the crystal grains...
+
+The Committee members received these results with mixed reactions. Dean Weize Bai ordered the sample sealed at once and additional staff assigned to verify the findings, so as to rule out instrument error or experimental oversight... However, three independent retests produced closely matching results. Colleagues throughout the Institute are astonished, and fear that current metallurgical theory may indeed have gaps...
+
+Further experimental plans and detailed data are provided in Appendices II through V and are not reproduced in this briefing.]]
+  },
+  AwakerStory_154112_Title = {Text = "Story: I"},
+  AwakerStory_154112_UnlockDesc = {
+    Text = "Affinity Level 3"
   },
   AwakerStory_60980_Content = {
     Text = "At first glance, Hameln always reminded you of a kind of Eastern porcelain—white, luxurious, with graceful curves and a wave-like gentle sheen, yet somewhat cold to the touch.\n\nBeneath that respectable, meticulous exterior lies a soul of extreme, empty purity. His entire life revolved around a single thought, like a machine programmed with one command, devoid of all other responses.\n\nTo him, everything was merely a sequence of musical notes.\n\nPlay, play, endlessly play."
@@ -2982,7 +2764,7 @@ But bear this in mind: never let her dainty frame and pitiful eyes stir compassi
     Text = "Basic Information"
   },
   AwakerStory_60980_UnlockDesc = {
-    Text = "Awakener has reached level 1"
+    Text = "Awakener Level 1"
   },
   AwakerStory_60981_Content = {
     Text = [[
@@ -3100,14 +2882,14 @@ Until They perceived a glimmer of change emanating from "It" within the drifting
     Text = "Awakener Level 1"
   },
   AwakerStory_76412_Content = {
-    Text = "I do not believe Robert would commit suicide by gunshot. No, I do not believe it.\n\nHe received a medal for bravery and solved many difficult murder cases; he is a determined veteran agent. Most importantly, he was about to get married, and the girl loved him back, so there must be a conspiracy here! Someone murdered him and staged it as a suicide scene!\n\nWhoever the murderer is, I will find him and make him pay. This is something I must do as a brother and an agent.\n\n...\n\nThe scene had no clues, so I had to return to my hometown, which was the last place Robert visited before his suicide. After many inquiries, I learned that he had entered deep into the mountains.\n\nAs for why he went there, I suspect it has something to do with local traditions: the first child in every family is taken to the mountains during their coming-of-age ceremony.\n\nSince my parents moved away from here when we were young, Robert never practiced this tradition. I think it was the sense of responsibility before starting a family that awakened his adherence to tradition.\n\nRegardless, I need to take a trip to the deep mountains. After finishing this entry, I’ll set off immediately.\n\n...\n\nA grand structure was carved out in the mountains, I do not know which era it belongs to, I can't tell. I only know that cruel rituals have been continuously conducted here, with dismembered limbs and larvae... I can't write anymore.\n\n...\n\nThese larvae... no, those are not my grandparents, not my ancestors... I cannot have the bloodline of a monster. Ah—\n\n...\n\n...I was discovered by the monsters conducting the rituals; they want to turn me into a monster too!\n\n...\n\nIf someone reads this diary, kill me, immediately...@2\n\n...\n\nPraise the great @2, hiss @2... Praise blind folly @4... hssss... @1 hiss...\n\n—Excerpt from the diary of the late involved agent @3, with omissions"
+    Text = "I don't believe Robert put a gun in his mouth. No. I don't believe it.\nHe was decorated for valor. He closed murder cases nobody else could crack. He was a veteran agent with an iron will. And he was getting married soon—the two of them loved each other. So there has to be something behind this. Someone killed him and dressed it up as a suicide.\nWhoever did it, I will find them, and I will make them pay. I owe him that as his brother, and as an agent.\n...\nThe scene gave me nothing, so I came back to our hometown—the last place Robert went before he died. After asking around, I learned he had gone up into the mountains.\nAs for why, I suspect it has to do with the local custom: every family's firstborn is taken into the mountains by their parents for the coming-of-age rite.\nOur parents moved away when we were still children, so Robert never went through it. I think the weight of starting a family of his own woke some old sense of obligation in him.\nEither way, I'm going up there. I set out the moment I finish writing this.\n...\nThere is a vast structure cut into the mountain. I can't tell what age it belongs to. I can't tell anything about it. All I know is that the rituals here have never once stopped. The severed limbs, the pupae—ugh. I can't write any more.\n...\nThese pupae... no. No. That isn't my grandmother, my grandfather, the people my family came from... I can't have a monster's blood in me. Aaah—\n...\n...The monsters at the ritual have found me. They mean to make me one of them!\n...\nIf anyone finds this, kill me. Now, right now...@2\n...\nPraise be to great @2, hssss @2... praise the blind and idiot @4... hss hss hss... @1 hssss...\n—Excerpted, with omissions, from the diary of the late Agent @3"
   },
   AwakerStory_76412_Title = {Text = "Story: I"},
   AwakerStory_76412_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_76413_Content = {
-    Text = "<Thank you, Clementine, I feel much better. You really are the person who understands me best in this world.>\n\n When entering and exiting Clementine's counseling room, the Keeper often hears such voices. Regardless of how those patients and Awakeners were before they entered, they emerge light-footed and beaming with smiles.\n\n There was even a time when the Keeper saw Clementine providing psychological counseling to a stray cat that accidentally wandered into the consultation room.\n\n The results are apparent; everyone who has undergone counseling has praised Clementine, rapidly spreading her influence. However, this also brought troubles —\n\n \"Good afternoon, Keeper.\"  \n\nClementine appeared with a smile on your path, and you weren't surprised; her continuously ringing communicator had already said it all. Those patients who trusted her unconditionally have become her eyes and ears, helping her achieve various goals, whether directly or indirectly.\n\n \"I think that even if you wanted to become the mayor of this city, those who received counseling would unconditionally help you achieve that.\"  \n\nFacing the Keeper's joke, Clementine smiled nonchalantly.\n\n \"I'm not interested in any of that.\"  \n\nYes, Clementine is not interested in those things. Thankfully, she is not.\n\n Otherwise, the dark secrets poured out during psychological counseling would be enough to disturb this city.\n\n \"Right now, I just want to explore the secrets deep within your heart, Keeper.\"\n"
+    Text = "\"Thank you, Clementine. I feel so much better. You understand me better than anyone in the world.\"\nThe Keeper hears something like that almost every time they pass Clementine's counseling room. However the patients and Awakeners look going in, they come out light on their feet and smiling.\nOnce, walking by, the Keeper even caught her counseling a stray cat that had wandered in by mistake.\nThe results speak for themselves. Everyone who sits down with her comes away singing her praises, and her influence spreads fast. It also brings complications—\n\"Good afternoon, Keeper.\"\nClementine is waiting with a smile on the one road you have to take, and you aren't surprised. That communicator of hers, ringing and ringing, says everything. Her patients trust her completely, and somewhere along the way they became her eyes and ears, helping her get what she wants, one way or another.\n\"I'd wager that if you decided to run this city, your patients would hand you the mayor's chair without asking a single question.\"\nClementine only smiles the joke away.\n\"None of that interests me.\"\nAnd it truly doesn't. Which is a mercy.\nOtherwise the dark little things confessed in that room would be enough to tear the city apart.\n\"For now, the only secrets I want are the ones buried deepest in you, Keeper.\""
   },
   AwakerStory_76413_Title = {Text = "Story: II"},
   AwakerStory_76413_UnlockDesc = {
@@ -3115,29 +2897,21 @@ Until They perceived a glimmer of change emanating from "It" within the drifting
   },
   AwakerStory_76414_Content = {
     Text = [[
-At first, some trivial pain could satisfy her. 
-
-Then, her craving for sweetness led her to embrace more and more malice during psychological guidance. 
-
-This malice surged like a river, flooding one after another island of the soul. 
-
-But it was not enough. Far from it. 
-
-Only with the awakening of that ancient long dream, will the entire world turn into a sea of pain, bringing ultimate joy. 
-
-So, she was excited, she prayed, she waited. 
-
-When everything merged into chaos, she would bow her head, joyfully savoring the most extreme lament of the world. 
-
-Even if this sea of pain would drown her.
-]]
+At first the smallest scraps of suffering were enough for her.
+Then the craving for something sweeter began to seep into her sessions, a little more malice folded in each time.
+It gathered like a river and broke its banks, and it drowned one island of a mind after another.
+And still it wasn't enough. Nowhere near enough.
+Only when that ancient dream wakes will the whole world become an ocean of pain, and the joy of it be complete.
+So she burns, she prays, she waits.
+When everything falls into chaos, she will bow her head and savor the purest grief this world can offer.
+Even if that ocean drowns her too.]]
   },
   AwakerStory_76414_Title = {Text = "Story: IV"},
   AwakerStory_76414_UnlockDesc = {
     Text = "Affinity Level 9"
   },
   AwakerStory_76415_Content = {
-    Text = "Everyone wears different masks of personality, and she chose the one that most numbs the heart —\n\nShe smiles gently, saying every expression and every word so soothing, making the patients who come for psychological counseling genuinely feel they have met their soulmate and guide in this life.\nThat is enough.\n\nThe doomed moth needs not to know the ending, only to follow her guidance.\n\nIn that seemingly warm redemption, the flames consume, no turning back.\n"
+    Text = "Everyone wears a mask; she chose the one that numbs the heart best—\n\nShe smiles gently, she speaks gently, and every look and every word lands exactly where it needs to, until the patients who come to her for counseling believe with all their hearts that they have found the one person who understands them, the one who will show them the way.\nThat is enough.\n\nA moth doomed to burn does not need to know how it ends. It only needs to keep following where she leads.\n\nAnd inside that warmth that looks so much like salvation, the fire takes hold, and there is no turning back.\n"
   },
   AwakerStory_76415_Title = {
     Text = "Basic Information"
@@ -3146,25 +2920,7 @@ Even if this sea of pain would drown her.
     Text = "Awakener Level 1"
   },
   AwakerStory_76416_Content = {
-    Text = [[
-In fact, the true Clementine had already died the moment the Passing Great Will became a parasite.
-
-What broke free from that altar full of flesh and blood was a newborn with a great essence, far surpassing human life.
-
-New life, old memories. The body nurtured by this planet, the soul born from the depths of the universe.
-
-Such a contradictory existence puzzled Clementine, but soon, the hunger from the Soul left her unable to think.
-
-Human food is so bland; only painful memories are somewhat palatable. And the more torment and despair those memories carry, the sweeter and more delicious they taste.
-
-In that moment, she finally understood her way of survival.
-
-"Speak to me, whether it be pain or despair, show it all to me."
-
-She sat behind her desk, gazing maliciously at the patient who came for consultation, her expression filled with tenderness, enough to disarm anyone.
-
-That was the disguise and mask of insect hunting.
-]]
+    Text = "The truth is that the real Clementine died the instant that great, long-dead will took her as its host.\nWhat broke from the cocoon on that altar of blood and torn flesh was something newborn—great in essence, far beyond any human life.\nA new life with old memories. A body grown on this planet, a soul born in the depths of the universe.\nThe contradiction bewildered her, but not for long. The hunger in that soul soon left no room for thought.\nHuman food was tasteless. Only memories of suffering went down at all, and the more torment and despair they held, the sweeter they were.\nThat was the moment she understood how she was meant to live.\n\"Tell me. The pain, the despair—show me all of it.\"\nShe sat behind her desk, watching each patient with pure malice, her face so gentle that anyone would lower their guard.\nCamouflage. The mask an insect wears when it hunts."
   },
   AwakerStory_76416_Title = {Text = "Story: III"},
   AwakerStory_76416_UnlockDesc = {
@@ -3230,7 +2986,7 @@ Those already matured wings, capable of stirring up a storm, are now retracted i
   },
   AwakerStory_81617_Title = {Text = "Story: I"},
   AwakerStory_81617_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_81618_Content = {
     Text = "Corposant's daily schedule is very fixed; you just need to be at a specific place at a specific time to find her.\n\nGenerally speaking, Corposant gets up at 6:00, takes a cold bath, and does exercises. 7:00 is breakfast time, and besides oatmeal and pickled fish, a large amount of caffeine supplements is also required.\n\nFrom 9:00 to 12:00, it is Corposant's study time; she will revise nautical charts or calibrate equipment during this period. When the class bell rings, Corposant will come outdoors, waving a flag as a traffic officer, which greatly alleviates the road congestion during lunch.\n\nCorposant's lunch time depends on the \"traffic conditions, \" but no later than 12: 30. After a short break, at 14:00, Corposant will appear at the seaside on time, observing wind direction and weather. At this point, attention should be paid to the movements of Corposant, Faros, and Celeste, to avoid them \"commandeering\" the museum model ships or luring passersby out to sea.\n\nDinner time is at 19:00. To numb her sleep cycle, completely destroyed by long-term sailing, Corposant needs to consume a large amount of alcohol and sleep-inducing tinctures. Only in this way can she successfully fall asleep at 22:00; otherwise, she will force herself to stay awake to deal with possible \"accidents\" during the voyage.\n\nConsequently, situations resulting from this include, but are not limited to, the phenomenon of St. Elmo's fire going out of control, leading to the entire area shining like daylight, or abnormal, uncontrolled area voltage, machinery running erratically, fires, etc.\n\n<Red:Note, during this time absolutely do not let Erica and Corposant come into contact with each other!>\n\nFinally, a criticism notification:\n\nAfter Corposant's arrival, Winkle made several attempts to extract and study @2 at Corposant's chest as a light source. A verbal criticism has been issued; if any abnormalities are found, be sure to inform the Keeper in time.\n\n—Keeper %player%"
@@ -3258,7 +3014,7 @@ Those already matured wings, capable of stirring up a storm, are now retracted i
   },
   AwakerStory_95007_Title = {Text = "Story: I"},
   AwakerStory_95007_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_95008_Content = {
     Text = "(Small text at the beginning of the file)\n\nDamn it, how did you find this file? I clearly forbade anyone from accessing it... Well, since you're able to see this file, it means your clearance is far above mine, which indicates you're one of Them, so naturally I have no authority to stop you from knowing these things.\n\nHowever, please keep in mind, this file should not exist anywhere. The following content is not any formal investigation, but rather an unofficial product composed by myself through secondary inferences based on certain real situations.\n\nI must seriously remind you that the process of compiling this file contains a large amount of investigative methods that cannot be described in detail, subjective assumptions from personal thinking, and even acts of accepting bribes from investigated subjects. If you are not bothered by my aforementioned actions, please continue reading. I guarantee with my reputation that the following content is undeniably authentic.\n\n■Subject Number: ■■■■-A■■-SSS\n■Awakener Codename: Lord of Combustion\n\"Honestly, I don't really like fighting.\"\n\nI was quite surprised to hear such an answer, considering in all the reports, investigators would use words like \"madness,\" \"joy,\" and \"elation\" when describing her in combat.\n\nI originally thought her attitude toward fighting was \"not initiating, not hating, not refusing,\" never expecting her to actually feel disgusted by the act itself.\n\nAs the conversation continued deeper, I gradually began to understand certain things. When I asked if I could record these words, Kathigu-Ra generously gave me permission to do so.\n\n\"You must understand, for most people in this world, simply being alive is already a luxury.\"\n\nI expressed agreement with this statement. Although most people I've encountered live comfortable lives—I could even go to the biggest opera house in Lentienni anytime I wanted—I clearly know the hidden truth of this world, and how many people are carrying burdens behind my comfortable life.\n\n\"Therefore, in many cases, intense fighting spirit is the price you pay to stay alive.\"\n\n\"We don't get to choose how we live. Once you step into the mud, it's nearly impossible to pull yourself out again.\"\n\nI originally wanted to argue against this viewpoint, but upon carefully recalling several cases, I found they were all people who could hardly be considered ordinary. As for those nameless nobodies, they mostly only exist within the memoirs of others.\n\n\"Perhaps some naive person might say, if that's the case, then why not just not do it from the beginning? That idea sounds good. I once carved it onto a certain tombstone to commemorate someone who strictly followed that principle.\"\n\n\"To protect everyone in this cruel world, I must appear strong and mad enough to make the ever-present malice hesitate.\"\n\n\"Of course, those emotions I display during battle are not fake. I truly enjoy the sensations battle brings me.\"\n\n\"It might be a bit hard to understand, but it's like how you might enjoy the content of your job, but not the act of working itself.\"\n\nUpon hearing this explanation, I immediately understood her meaning. Indeed, I really enjoy prying into others' privacy to satisfy my own guilty curiosity, but that doesn't mean I enjoy having to drag myself out of bed at eight o'clock every morning and follow orders to stay somewhere the entire day.\n\n\"When I was first abandoned, I was just like many other girls—lost, hesitant, and clueless.\"\n\n\"I hoped to receive help from others, but the world gave me nothing but countless betrayals and pains.\"\n\n\"Gradually, I began using cruelty and madness to forge armor against malice, adapting to everything in this world like drinking poison to quench thirst.\"\n\n\"Until finally, they melted within the ceaseless flames, merging with my flesh and blood.\"\n\nAs if to prove her words just now, Kathigu-Ra suddenly gave me an extremely cruel, evil, and mad smile, so much that I spilled the pale yellow liquid in my cup all over myself.\n\nOh, maybe it's a good thing, because this way, if I ever lose muscle control and accidentally spill something, I can naturally explain it as just the drink I spilled earlier.\n\nIn the end, Kathigu-Ra never directly answered my question, but I think my previous judgment was correct—she simply shouldn't exist within DIOL.\n\n—Recorder Karapolis Trak\n\n\"My original wish was simply to have a home.\"\n\n\"A home without betrayal, without pain, filled with laughter and joy.\"\n\n\"Unfortunately, I didn't understand until that day.\"\n\n\"This was the most luxurious delusion in this cruel world.\"\n\n—Kathigu-Ra"
@@ -3292,13 +3048,10 @@ After all, when she truly opens fire, the barrels hold no gunpowder at all.]]
   },
   AwakerStory_95094_Content = {
     Text = [[
-His entire life was lived under manipulated strings, and the script written long ago was a laughable lie that made him constantly lose, forget, and miss out. 
-
- When he was young, what he desired most was to freely flap his wings and see the world beyond that lake. 
-
- It wasn't until he lost everything for this wish that he could no longer regard such a light and carefree life as his ultimate dream. 
-
- Endless rage ignited that pitch-black heart, and the pain and hatred he repressed like blood needed to be washed away with the deaths of those false believers.]]
+His entire life was lived under manipulating strings; that script written long ago was a laughable lie that forced him to constantly lose, forget, and miss out.
+When he was young, what he desired most was to freely flap his wings and see the world beyond that lake.
+It wasn't until he lost everything to fulfill this wish that he could no longer regard such a light and carefree life as his ultimate dream.
+Endless rage ignited that pitch-black heart, and the pain and hatred he repressed into his blood needed to be washed away with the deaths of those false believers.]]
   },
   AwakerStory_95094_Title = {Text = "Story: IV"},
   AwakerStory_95094_UnlockDesc = {
@@ -3307,34 +3060,31 @@ His entire life was lived under manipulated strings, and the script written long
   AwakerStory_95095_Content = {
     Text = [[
 Considering the potential relationship between Pollux's "Sacred Heart" and the Church of the Lightbearers' divine ritual, Mythag formed a research team to conduct a series of inspections and experiments on the heart.
-
- To Pollux's regret, the "Sacred Heart" had entirely replaced his original heart's function, becoming integrated into his body, making direct removal or replacement impossible.
-
-During observational experiments, researchers discovered that the "Sacred Heart," which resembles an eye pupil, often exhibited subtle tremors and rotations independent of Pollux's will, much like a real eye.
-
-However, light source testing proved the "Sacred Heart" did not possess visual functions. Instead, this activity appeared to be sensitivity to other living beings or objects. In comparative trials with varied items, proximity to items related to dissolution and the silver core triggered the heart's activity more easily.
-
-Its activity was particularly pronounced in front of Dissolutes and Awakeners. After Pollux actively used the "Sacred Heart's" power, the physical and chemical properties of ordinary items remained unchanged. However, when directed at dissoluted items and creatures, a remarkable expansion of dissolution occurred. Living organisms visibly in the early stages of dissolution rapidly accelerated towards the late stages. The more severe the dissolution originally suffered by the organisms, the faster this spread occurred.
-
-In experiments with strict protective measures on Awakeners, the subjects reported a sense of approaching dark danger when faced with the "Sacred Heart's" power, prompting the experiment to be quickly halted.
-
-After a stern explanation from the school, Pollux promised not to use his power against Awakeners. Due to Pollux's cooperation and excellent self-control, Mythag did not impose mandatory controlling items on him, but instead arranged regular health checks and power training.
-
-It is said that after hearing the experimental results, Awakener Winkle almost fainted screaming and posted notices prohibiting Pollux from approaching on the doors of her laboratory and dormitory. The school repeatedly tried to persuade her to no avail, and Pollux graciously stated that he would respect Winkle's wishes.]]
+To Pollux's dismay, the "Sacred Heart" had entirely replaced his original heart's function, becoming integrated into his body, making direct removal or replacement impossible.
+During observational experiments, researchers discovered that the "Sacred Heart," which resembles a pupil, often exhibited subtle tremors and rotations independent of Pollux's will, much like a real eye.
+However, light source testing proved the "Sacred Heart" did not possess visual functions. Instead, the activity appeared to be sensitivity to other living beings or objects. In comparative trials with various items, proximity to items related to Dissolution and the Silver Core triggered the heart's activity more easily.
+Its activity was particularly pronounced near Dissoluted creatures and Awakeners. When Pollux actively used the "Sacred Heart's" power, the physical and chemical properties of ordinary items remained unchanged. However, when directed at Dissoluted items and creatures, a remarkable expansion of Dissolution occurred. Living organisms visibly in the early stages of Dissolution rapidly accelerated towards the late stages. The more severe the Dissolution originally suffered by the organisms, the faster this spread occurred.
+In experiments with strict protective measures on Awakeners, the subjects reported a sense of approaching darkness and danger when faced with the "Sacred Heart's" power, prompting the experiment to be quickly halted.
+After a stern explanation from the school, Pollux promised not to use the power against Awakeners. Due to Pollux's cooperation and excellent self-control, Mythag did not impose mandatory controlling items on him, but instead arranged regular health checks and power training.
+Apparently, after hearing of the experimental results, Awakener Winkle almost fainted from screaming before posted notices prohibiting Pollux from approaching on the doors of her laboratory and dormitory. The school repeatedly tried to persuade her to no avail, and Pollux graciously stated that he would respect Winkle's wishes.]]
   },
   AwakerStory_95095_Title = {Text = "Story: I"},
   AwakerStory_95095_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_95096_Content = {
-    Text = "In the original design of the God of Fate, Pollux was probably never meant to be born.\n\nInitially, only Castor had been successfully created in the artificial Twin Divi experiment. Just as this single, clueless embryo was to be disposed of, Pollux struggled and twisted himself free from his brother's flesh. He absorbed his life force, yet in doing so, he also saved it—from that moment on, their flesh, souls, and fates were irrevocably intertwined.\n\nIn the monotonous routine of the church's teaching, their lives and destinies were identical. But with the start of the \"Holy Transformation\" ritual, the pain and ruthless torment awakened something within Pollux—a defiance of his ordained fate as a Divus. The two children committed the boldest act of their lives: they sketched a world map from an outdated book and escaped from one false world to another imagined one.\n\nAfter the fragile, fleeting beautiful dream shattered, the cruel punishment that followed did not crush their souls, yet that merciless fork in fate had already driven them apart.\n\nJuliette ordered the two to be separated and \"re-educated.\" Castor, submerged in the pool of sin, remained unaware that the tortures they had imagined were never inflicted upon Pollux. Instead, with an air of near mercy, Juliette ended the physical punishment and soon released Pollux from the dark room's confinement, steering him instead toward intense and rigorous theological teachings.\n\nPollux's unyielding doubts transformed into a deep-seated unease and fear under Juliette's utterly calm gaze; she must have mastered a method of control he could not resist, to appear so completely at ease.\n\nHe struggled, he disguised himself, and he never gave up. It seemed he did so many things... but what, in the end, had he truly accomplished? In the mirror, only the soul of a stranger remained, dutifully wearing the crown of the Divus.\n\nHe, and all their shared memories, had been completely forgotten."
+    Text = "In the original design of the God of Fate, Pollux was probably never meant to be born.\nInitially, only Castor had been successfully created in the artificial Twin Divi experiment. Just as this single, clueless embryo was to be disposed of, Pollux struggled and twisted himself free from his brother's flesh. He absorbed his life force, yet in doing so, he also saved it—from that moment on, their flesh, souls, and fates were irrevocably intertwined.\nIn the monotonous routine of the church's teaching, their lives and destinies were identical. But with the start of the \"Holy Transformation\" ritual, the pain and ruthless torment awakened something within Pollux—a defiance of his ordained fate as a Divus. The two children committed the boldest act of their lives: they sketched a world map from an outdated book and escaped from one false world to another imagined one.\nAfter that fragile, fleeting beautiful dream shattered, the cruel punishment that followed did not crush their souls, yet that merciless fork in fate had already driven them apart.\nJuliette ordered the two to be separated and \"re-educated.\" Castor, submerged in the pool of sin, remained unaware that the tortures they had imagined were never inflicted upon Pollux. Instead, with a decision nearing mercy, Juliette ended the physical punishment and soon released Pollux from the dark room's confinement, steering him instead toward intense and rigorous theological education.\nPollux's unyielding doubts transformed into a deep-seated unease and fear under Juliette's utterly calm gaze; she must have mastered a method of control he could not resist, to appear so completely at ease.\nHe struggled, he disguised himself, and he never gave up. It seemed he did so many things... but what, in the end, had he truly accomplished? In the mirror, only the soul of a stranger remained, dutifully wearing the crown of the Divus.\nHe, and all their shared memories, had been completely forgotten."
   },
   AwakerStory_95096_Title = {Text = "Story: III"},
   AwakerStory_95096_UnlockDesc = {
     Text = "Affinity Level 7"
   },
   AwakerStory_95097_Content = {
-    Text = "He is flesh born from a twisted existence—stitched together from cut skin, a hollow chest cavity, a tainted heart, and invisible chains.\n\nHe is placed upon a pedestal, worshipped at the feet, said to possess a pure soul.\n\nWhat, then, is he? Lost in countless dreams, he asks in confusion; and among the dark-green lake waters and the empty fog, only his own voice echoes back in lonely reply."
+    Text = [[
+He is flesh born from a twisted existence, made up of cut and resewn skin, an empty chest cavity, a tainted heart, and invisible chains.
+He is placed on a pedestal; people worship at his feet and claim he possesses a pure soul.
+
+What exactly is he? Lost in countless dreams, he asks in confusion; among the dark green lake water and the empty fog, only his voice echoes in loneliness.]]
   },
   AwakerStory_95097_Title = {
     Text = "Basic Information"
@@ -3343,7 +3093,7 @@ It is said that after hearing the experimental results, Awakener Winkle almost f
     Text = "Awakener Level 1"
   },
   AwakerStory_95098_Content = {
-    Text = "Compared to Castor's active and studious attitude, Pollux's approach to the world is one of quiet vigilance.\n\nHe observes, he thinks, he doubts. It was his meticulous consideration and caution that once enabled their successful escape from the church's heavy control. From a young age, he learned to gauge the intentions of others, to lie, and to hide his true thoughts behind a disarming smile. Even with his intimately close brother, he would subconsciously use a relaxed demeanor to soothe and reassure.\n\n\"It's okay.\"\n\n\"It will be alright.\"\n\nBeneath the shadow of a giant, the weak must exhaust every means to grasp a single glimmer of hope.\n\nHaving endured a long period of forced forgetting and deception, he now tolerates no danger or mistakes. Even after heeding Thais's advice and coming to Mythag, he remained profoundly vigilant for a long time.\n\nTo other Awakeners, Pollux appears as a quiet, patient, and friendly individual who often offers a gentle smile. But seasoned elders who see him can only sigh at the profound difference between the two brothers.\n\nAccording to Thais, even in her presence, Pollux will intentionally or unintentionally position himself between her and Castor—since reclaiming his memory, he no longer wishes for Castor to always be his sole protector.\n\nJenkin once earnestly complained to the Keeper about Pollux's duality, claiming that when she \"accidentally\" picked up an item belonging to Castor, she witnessed his expression turn terrifying in an instant. \"His usual good temper must be fake! He's the type who would eat children in private!\"\n\nHowever, after witnessing the Keeper's true power, Pollux's attitude underwent a complete transformation. He claims to have learned the truth of the world from that great soul and has now taken the Keeper as his new, unwavering faith."
+    Text = "Compared to Castor's eager and studious attitude, Pollux's approach to the world is one of quiet vigilance.\nHe observes, he thinks, he doubts. It was his meticulous consideration and caution that once enabled their successful escape from the church's heavy control. From a young age, he learned to gauge the intentions of others, to lie, and to hide his true thoughts behind a disarming smile. Even with his intimately close brother, he would subconsciously use a relaxed demeanor to soothe and reassure.\n\"It's okay.\"\n\"It will be alright.\"\nBeneath the shadow of a giant, the weak must exhaust every means to grasp a single glimmer of hope.\nHaving endured a long period of forced amnesia and deception, he is now more intolerable of danger or mistakes. Even after heeding Thais's advice and coming to Mythag, he remained profoundly vigilant for a long time.\nTo other awakeners, Pollux appears as a quiet, patient, and friendly individual who often offers a gentle smile. But seasoned elders who see him can only sigh at the profound difference between the two brothers.\nAccording to Thais, even in her presence, Pollux will intentionally or unintentionally position himself between her and Castor—since reclaiming his memory, he no longer wishes for Castor to always be his protector.\nJenkin once earnestly complained to the Keeper about Pollux's duality, claiming that when she \"accidentally\" picked up an item belonging to Castor, she witnessed his expression turn terrifying in an instant. \"His usual good temper must be fake! He's the type who would eat children in private!\"\nHowever, after witnessing the Keeper's true power, Pollux's attitude underwent a complete transformation. He claims to have learned the truth of the world from that great soul and has now taken the Keeper as his new, unwavering faith."
   },
   AwakerStory_95098_Title = {Text = "Story: II"},
   AwakerStory_95098_UnlockDesc = {
@@ -3377,7 +3127,7 @@ It is said that after hearing the experimental results, Awakener Winkle almost f
   },
   AwakerStory_96421_Title = {Text = "Story: I"},
   AwakerStory_96421_UnlockDesc = {
-    Text = "Awakener Level 3"
+    Text = "Affinity Level 3"
   },
   AwakerStory_96422_Content = {
     Text = "He had once believed that his entire life existed for the pursuit of ultimate deliciousness.\n\nThe duties of a crown prince, the estrangement from loved ones, the weight of moral teachings... He had cast all this pain aside in his relentless quest for culinary perfection.\n\nFrom prince to monarch, from mortal to divine, his hunger never waned. He mastered every cooking technique, could detect the most fleeting nuance in every corpse's flavor profile.\n\nHe attained everything he desired, yet after each ephemeral moment of satisfaction, that hollow feeling remained - like a flavor just beyond his palate's reach.\n\nIt wasn't until he consumed Celina's corpse and glimpsed her lingering soul that understanding came.\n\nThe stories etched in flesh before death's arrival, the unfinished yearnings that clung to bones - these were the missing ingredients he'd been chasing, the true essence he'd been tasting without realizing.\n\n\"Eating is remembrance; every feast a reunion between departed and living\" —these are the words carved into Necrovia's throne. He will grant those who seek his protection remembrance and eternal rest."

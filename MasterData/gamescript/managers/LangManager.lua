@@ -220,10 +220,16 @@ function LangManager:GetEmptyFontNames()
 end
 
 function LangManager:OnDestroy()
-  if self.fontResMap then
-    for k, _ in pairs(self.fontResMap) do
-      self.fontResMap[k] = nil
-    end
+  self:ClearFontResMap()
+end
+
+function LangManager:ClearFontResMap()
+  if not self.fontResMap then
+    self.fontResMap = {}
+    return
+  end
+  for k, _ in pairs(self.fontResMap) do
+    self.fontResMap[k] = nil
   end
 end
 

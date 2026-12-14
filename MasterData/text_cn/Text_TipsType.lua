@@ -401,7 +401,7 @@ local Text_TipsType = readonly({
     Text = "建筑已存在不能再次建设"
   },
   TipsType_10103_Desc = {
-    Text = "升级/建设所需要的的道具不足"
+    Text = "升级/建设所需要的道具不足"
   },
   TipsType_10104_Desc = {
     Text = "位置已存在唤醒体,无法入驻"
@@ -491,10 +491,10 @@ local Text_TipsType = readonly({
     Text = "修复完成"
   },
   TipsType_10133_Desc = {
-    Text = "GM 添加道具根据道具名【\"..arg1..\"】没有找到对应的道具"
+    Text = "GM 添加道具根据道具名【{s1}】没有找到对应的道具"
   },
   TipsType_10134_Desc = {
-    Text = "事件【\"..arg1..\"】不存在"
+    Text = "事件【{s1}】不存在"
   },
   TipsType_10135_Desc = {
     Text = "当前：按{s1}"
@@ -611,7 +611,7 @@ local Text_TipsType = readonly({
     Text = "变化成功"
   },
   TipsType_10173_Desc = {
-    Text = "已复制到剪切板"
+    Text = "已复制到剪贴板"
   },
   TipsType_10174_Desc = {
     Text = "已成功获得指令卡"
@@ -902,7 +902,7 @@ local Text_TipsType = readonly({
   },
   TipsType_10271_Desc = {Text = "确认"},
   TipsType_10272_Desc = {
-    Text = "服务器尚未开放，请稍后再试。"
+    Text = "服务器尚未开放，请稍候再试。"
   },
   TipsType_10273_Desc = {
     Text = "操作成功"
@@ -1734,7 +1734,7 @@ local Text_TipsType = readonly({
     Text = "当前已拥有该造物，无法重复获取"
   },
   TipsType_10558_Desc = {
-    Text = "即将获得系统剪切板中的内容并进行<Positive:【粘贴】>，\n是否确认？"
+    Text = "即将获得系统剪贴板中的内容并进行<Positive:【粘贴】>，\n是否确认？"
   },
   TipsType_10558_LeftBtnDesc = {Text = "取消"},
   TipsType_10558_RightBtnDesc = {Text = "确认"},
@@ -1764,7 +1764,7 @@ local Text_TipsType = readonly({
     Text = "银芯通讯异常，请检查网络并重试({s1})"
   },
   TipsType_10566_Desc = {
-    Text = "银芯通讯异常，请稍后重试({s1})"
+    Text = "银芯通讯异常，请稍候重试({s1})"
   },
   TipsType_10567_Desc = {
     Text = "获取服务器信息失败！{s1}"
@@ -1972,7 +1972,7 @@ local Text_TipsType = readonly({
   TipsType_10626_RightBtnDesc = {Text = "确认"},
   TipsType_10626_Title = {Text = "提示"},
   TipsType_10628_Desc = {
-    Text = "新的名字不可与当前重复"
+    Text = "更改名称不能与当前名称一致"
   },
   TipsType_10629_Desc = {
     Text = "请输入{s1}~{s2}个字符"
@@ -2127,7 +2127,7 @@ local Text_TipsType = readonly({
     Text = "已切换为2倍速"
   },
   TipsType_10722_Desc = {
-    Text = "校园入口拥堵中，请稍后重试"
+    Text = "校园入口拥堵中，请稍候重试"
   },
   TipsType_10723_Desc = {
     Text = "保存成功"
@@ -2193,7 +2193,7 @@ local Text_TipsType = readonly({
     Text = "生日日期有误，无法设置"
   },
   TipsType_10746_Desc = {
-    Text = "已复制到剪切板"
+    Text = "已复制到剪贴板"
   },
   TipsType_10747_Desc = {
     Text = "点赞成功"
@@ -2294,7 +2294,7 @@ local Text_TipsType = readonly({
     Text = "今日代理已完成，不可重复代理"
   },
   TipsType_10821_Desc = {
-    Text = "当前暂无物资，请稍后再来"
+    Text = "当前暂无物资，请稍候再来"
   },
   TipsType_10822_Desc = {
     Text = "活动已结束"
@@ -3709,7 +3709,7 @@ local Text_TipsType = readonly({
   },
   TipsType_20187_LeftBtnDesc = {Text = "确认"},
   TipsType_20188_Desc = {
-    Text = "存储空间不足，需要预留至少{s1}存储空间，否则运行时可能导致资源丢失，是否继续下载新？"
+    Text = "存储空间不足，需要预留至少{s1}存储空间，否则运行时可能导致资源丢失，是否继续下载新资源？"
   },
   TipsType_20188_LeftBtnDesc = {Text = "取消"},
   TipsType_20188_RightBtnDesc = {Text = "确认"},
@@ -3895,7 +3895,7 @@ local Text_TipsType = readonly({
   },
   TipsType_20221_LeftBtnDesc = {Text = "确认"},
   TipsType_20222_Desc = {
-    Text = "存储空间不足，需要预留至少{s1}存储空间，否则运行时可能导致资源丢失，是否继续下载新？"
+    Text = "存储空间不足，需要预留至少{s1}存储空间，否则运行时可能导致资源丢失，是否继续下载新资源？"
   },
   TipsType_20222_LeftBtnDesc = {Text = "取消"},
   TipsType_20222_RightBtnDesc = {Text = "确认"},
@@ -4104,7 +4104,7 @@ local Text_TipsType = readonly({
     Text = "邀请确认"
   },
   TipsType_20353_Desc = {
-    Text = "邀请码已复制至剪切板。"
+    Text = "邀请码已复制至剪贴板。"
   },
   TipsType_20354_Desc = {
     Text = "您已是对方的邀请人。"
@@ -4285,6 +4285,14 @@ local Text_TipsType = readonly({
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "使用确认"
   },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = "解锁核心课题，可在本期课题持续期间进行不限次战斗回溯。\n是否前往解锁？"
+  },
+  TipsType_BacktrackJumptoPassportTips_LeftBtnDesc = {Text = "取消"},
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {Text = "确认"},
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "时序逆行"
+  },
   TipsType_BattleCreateFail_Desc = {
     Text = "战斗创建失败"
   },
@@ -4385,7 +4393,7 @@ local Text_TipsType = readonly({
     Text = "已取消收藏"
   },
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "是否消耗「蔷薇金券」× {s1} 进行购买？"
+    Text = "是否消耗「{s1}」× {s2} 进行购买？"
   },
   TipsType_CoinBulkBuyConfirm_LeftBtnDesc = {Text = "取消"},
   TipsType_CoinBulkBuyConfirm_RightBtnDesc = {Text = "确认"},
@@ -4421,6 +4429,13 @@ local Text_TipsType = readonly({
   TipsType_FilterMaxAwakerCountTips_Desc = {
     Text = "最多选择 {s1} 名唤醒体进行筛选"
   },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = "银钥感知到致命危机，是否启用应急灵知体？\n<Blue:（首次复活不消耗应急灵知体）>"
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {Text = "确认"},
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "复活确认"
+  },
   TipsType_FollowBackConfirm_Desc = {
     Text = "确定对当前页的 <color=#5EF2FF>{s1}</color> 名追随者进行关注？\n\n<color=#96947F>当前关注 </color>{s2}<color=#A0A0A0>/{s3}\n超出上限之后将无法关注</color>"
   },
@@ -4436,6 +4451,13 @@ local Text_TipsType = readonly({
   TipsType_FrenziedOmenUpgradeConfirm_RightBtnDesc = {Text = "确认"},
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "强化确认"
+  },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = "检测到有新版本，请及时更新：\n{s1}\n(可在GM中关闭)"
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {Text = "确认"},
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "版本信息"
   },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
     Text = "此操作将消耗大量资源，适合想将唤醒体的能力培养到极限的情况，确认强化「内在灵格」吗？"
@@ -4462,6 +4484,9 @@ local Text_TipsType = readonly({
   TipsType_LimitAwakerEnlightenmentOverflowTips_RightBtnDesc = {Text = "继续"},
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "确认选择"
+  },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "完成{s1}关卡「{s2}」后解锁。"
   },
   TipsType_MainResetBG_Desc = {
     Text = "是否需要将宿舍的背景<Blue:「画面」>与<Blue:「音乐」>恢复到默认？"
@@ -4496,10 +4521,10 @@ local Text_TipsType = readonly({
     Text = "调查失败"
   },
   TipsType_PVEReplayErrorTips_Desc = {
-    Text = "获取战斗回放错误，请稍后重试"
+    Text = "获取战斗回放错误，请稍候重试"
   },
   TipsType_PVEReplayMaxRounds_Desc = {
-    Text = "回放已达到25回合的最大限制，\n回放结束。"
+    Text = "回放已达到 {s1} 回合的最大限制，\n回放结束。"
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {Text = "确认"},
   TipsType_PVEReplayMaxRounds_Title = {
@@ -4521,10 +4546,10 @@ local Text_TipsType = readonly({
     Text = "战斗回放中不可进行操作"
   },
   TipsType_PVETeamShareCodeCopyTips_Desc = {
-    Text = "已复制到剪切板"
+    Text = "已复制到剪贴板"
   },
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "未能正确识别到剪切板内有 <color=#5EF2FF>调查行动</color> 编队"
+    Text = "未能正确识别到剪贴板内有 <color=#5EF2FF>调查行动</color> 编队"
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = "是否确认保存该编队码对应的队伍配置？\n未持有该配置的部分将会被空置。"
@@ -4560,7 +4585,7 @@ local Text_TipsType = readonly({
     Text = "投降确认"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "未能正确识别到剪切板内有 <color=#5EF2FF>相位对弈</color> 编队"
+    Text = "未能正确识别到剪贴板内有 <color=#5EF2FF>相位对弈</color> 编队"
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "是否需要拉黑这位守密人？"
@@ -4594,13 +4619,13 @@ local Text_TipsType = readonly({
     Text = "「基础活性离子」\n·解锁后，本期课题持续期间在「日常试训」的「基础活性离子」累积奖励中获得的「现实起点」、「无垢之芯」、「经验」、「银芯」提升至 3 倍。购买「核心课题」后会补发本期已领取的「基础活性离子」累积奖励的额外倍率部分。"
   },
   TipsType_PassportHoistTips2_Desc = {
-    Text = "「时序逆行」\n·可在战斗中返回经历过的回合。\n·可返回至战斗的前 25 回合中的任意一个回合。\n·重新挑战后依然可以使用逆行功能回到之前的回合。"
+    Text = "「时序逆行」\n·守密人每日有 5 次「时序逆行」机会。\n·解锁核心课题后，可<color=#5EF2FF>不限次</color>使用「时序逆行」。\n·「时序逆行」可在战斗中回溯至战斗经历的任意一个回合。\n·重新挑战后依然可以使用时序逆行功能回到之前的回合。"
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = "「相位对弈」\n·解锁后，本期课题持续期间可使用「相位对弈」全部卡牌。"
   },
   TipsType_Password_CopiedTips_Desc = {
-    Text = " <color=#5EF2FF>相位值</color> 已复制到剪切板"
+    Text = " <color=#5EF2FF>相位值</color> 已复制到剪贴板"
   },
   TipsType_PayMoneyBuyConfirmDescDetail_Desc = {
     Text = "是否消耗<Blue:「源液」× {s1} >购买？\n\n<size=30><color=#ACBFCA>消耗「源液」时，优先扣除赠送的「源液」。\n（提取：{s2}，赠送：{s3}）</color></size>"
@@ -4629,6 +4654,28 @@ local Text_TipsType = readonly({
   TipsType_PvpHideCommentConfirm_Title = {Text = "隐藏"},
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "检测到网络异常，匹配中断。"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "是否恢复其所有评论？"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc = {Text = "否"},
+  TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc = {Text = "是"},
+  TipsType_PvpRecoverHideCommentConfirm_Title = {
+    Text = "恢复隐藏"
+  },
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "互相关注才能进行观战"
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "您已被请离本场观战"
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {Text = "确认"},
+  TipsType_PvpSpectateNotKickTip_Title = {Text = "提示"},
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "对方目前不在相位对弈，无法观战"
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "该守密人未开启观战"
   },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = "尚在战斗中，是否继续之前的战斗？ \n「疾驰的欢愉专列」赛季已更新。继续挑战可完成最新赛季任务，但无法进入「贵宾名录」。"
@@ -4684,7 +4731,7 @@ local Text_TipsType = readonly({
     Text = "超过了选定数量"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "该榜单数据尚未加载完成，请稍后重新打开界面。"
+    Text = "该榜单数据尚未加载完成，请稍候重新打开界面。"
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {Text = "确认"},
   TipsType_ServerRankDataLoading_Title = {
@@ -4700,6 +4747,16 @@ local Text_TipsType = readonly({
   },
   TipsType_SocialRecordHideTips_Desc = {
     Text = "战斗记录被隐藏"
+  },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "这样的难度对守密人而言已毫无悬念，困难难度设有专属奖励，是否想要尝试挑战？"
+  },
+  TipsType_StageOverkillTips_LeftBtnDesc = {
+    Text = "下次一定"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {Text = "确认"},
+  TipsType_StageOverkillTips_Title = {
+    Text = "游刃有余"
   },
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "请在 Steam「设置-游戏中」及本游戏「属性-通用」中开启「在游戏中启用 Steam 叠加界面」，完成后重新启动游戏再次尝试。"
@@ -4743,6 +4800,16 @@ local Text_TipsType = readonly({
     Text = "仍要调查"
   },
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
+    Text = "调查确认"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "为确保最佳剧情体验，建议完成以下调查关卡。"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_LeftBtnDesc = {Text = "退出"},
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "仍要调查"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
     Text = "调查确认"
   },
   TipsType_SummonFailureTips_Desc = {
@@ -4864,7 +4931,7 @@ local Text_TipsType = readonly({
     Text = "析离确认"
   },
   TipsType_TryAgainLaterTips_Desc = {
-    Text = "该 <color=#5EF2FF>相位值</color> 正在被使用，请稍后再试"
+    Text = "该 <color=#5EF2FF>相位值</color> 正在被使用，请稍候再试"
   },
   TipsType_WaitOppositeSideAccept_Desc = {
     Text = "正在等待\n{s1}\n接受 <Blue:{s2}>的邀请"

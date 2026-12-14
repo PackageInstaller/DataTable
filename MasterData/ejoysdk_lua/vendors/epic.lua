@@ -51,8 +51,7 @@ end
 
 local function get_notify_url()
   local ejoy_pay = require("ejoysdk_lua.vendors.ejoy_pay")
-  do return end
-  return ejoy_pay.get_notify_url
+  return ejoy_pay.get_notify_url()
 end
 
 local function notify_server_for_deliver_product(body, trade_id, cb)
@@ -731,8 +730,7 @@ function M.get_epic_language()
 end
 
 function M.get_language()
-  do return end
-  return M.get_epic_language, nil
+  return M.get_epic_language()
 end
 
 function M.is_support_channel_sdk()
@@ -749,8 +747,7 @@ function M.is_support_channel_sdk()
 end
 
 function M.is_support_epic_sdk()
-  do return end
-  return M.is_support_channel_sdk, nil
+  return M.is_support_channel_sdk()
 end
 
 function M.can_auto_login()
@@ -761,16 +758,14 @@ function M.can_auto_login()
 end
 
 function M.need_sdk_login()
-  do return end
-  return M.is_support_channel_sdk, nil
+  return M.is_support_channel_sdk()
 end
 
 function M.check_token(_outsource, _info)
 end
 
 function M.merge_info(info, pinfo)
-  do return M.merge_helper, info end
-  return M.merge_helper, info, pinfo
+  return M.merge_helper(info, pinfo)
 end
 
 function M.simple_token()

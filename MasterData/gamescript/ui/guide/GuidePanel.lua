@@ -21,16 +21,13 @@ function GuidePanel:OnBind(binder)
   self.guideWidth = rect.width
   self.guideHeight = rect.height
   binder:BindToText(self.ui.Text_Desc, function()
-    do return model.GetGuideContent end
-    return model.GetGuideContent, model
+    return model:GetGuideContent()
   end)
   binder:BindToImage(self.ui.Icon_Article, function()
-    do return model.GetHeadIcon end
-    return model.GetHeadIcon, model
+    return model:GetHeadIcon()
   end)
   binder:BindToText(self.ui.Text_Name, function()
-    do return model.GetGuideName end
-    return model.GetGuideName, model
+    return model:GetGuideName()
   end)
   binder:BindToVisible(self.ui.Group_Name, function()
     local cfg = model:GetGuideCfg()
@@ -63,8 +60,7 @@ function GuidePanel:OnBind(binder)
       end)
     end
   end, function()
-    do return model.GetGuideCfg end
-    return model.GetGuideCfg, model
+    return model:GetGuideCfg()
   end)
   binder:BindToRaw(function(_, guidePos)
     if not guidePos then
@@ -92,8 +88,7 @@ function GuidePanel:BindGuidePos()
     self:SetGuideTipPos(guidePos)
   end, function()
     local cfg = self.model:GetGuideCfg()
-    do return self.GetGuidePos, self, cfg.GuideGameObj end
-    return self.GetGuidePos, self, cfg.GuideGameObj, cfg.GuidePos
+    return self:GetGuidePos(cfg.GuideGameObj, cfg.GuidePos)
   end)
 end
 
@@ -103,8 +98,7 @@ function GuidePanel:BindFocusRect()
   end, function()
     local cfg = self.model:GetGuideCfg()
     if cfg.IsFocus then
-      do return self.GetGameObjRect, self end
-      return self.GetGameObjRect, self, cfg.GuideGameObj
+      return self:GetGameObjRect(cfg.GuideGameObj)
     end
   end)
 end
@@ -134,8 +128,7 @@ function GuidePanel:GetGuidePos(guideGameObjName, guidePos)
     return
   end
   if string.find(guidePos, ",", 0, true) then
-    do return self.GetGuideScreenPos, self end
-    return self.GetGuideScreenPos, self, guidePos, 0, true, nil, nil, nil
+    return self:GetGuideScreenPos(guidePos)
   end
   if guideGameObjName then
     local rect = self:GetGameObjRect(guideGameObjName)

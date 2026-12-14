@@ -720,7 +720,7 @@ local LanguageConfig = readonly({
   },
   Shop_Now_Num_Goods_Str = {
     ID = "Shop_Now_Num_Goods_Str",
-    CN = "LanguageConfig_Shop_Now_Num_Goods_Str_CN|持有数：{s1}"
+    CN = "LanguageConfig_Shop_Now_Num_Goods_Str_CN|已拥有：{s1}"
   },
   Shop_Buy_Lack_Money = {
     ID = "Shop_Buy_Lack_Money",
@@ -1086,7 +1086,7 @@ local LanguageConfig = readonly({
   },
   Server_Warn_10 = {
     ID = "Server_Warn_10",
-    CN = "LanguageConfig_Server_Warn_10_CN|未找到对应密境"
+    CN = "LanguageConfig_Server_Warn_10_CN|未找到对应秘境"
   },
   Server_Warn_11 = {
     ID = "Server_Warn_11",
@@ -1094,7 +1094,7 @@ local LanguageConfig = readonly({
   },
   Server_Warn_12 = {
     ID = "Server_Warn_12",
-    CN = "LanguageConfig_Server_Warn_12_CN|密境事件配置类型填写错误"
+    CN = "LanguageConfig_Server_Warn_12_CN|秘境事件配置类型填写错误"
   },
   Server_Warn_13 = {
     ID = "Server_Warn_13",
@@ -2626,7 +2626,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   DailyChallengeTips = {
     ID = "DailyChallengeTips",
-    CN = "LanguageConfig_DailyChallengeTips_CN|幕间演习：所有唤醒体等级、技能等级、调整为 1 级，造物的强度与守密人调查等级为 1 时的强度一致。"
+    CN = "LanguageConfig_DailyChallengeTips_CN|幕间演习：所有唤醒体等级、技能等级调整为 1 级，造物的强度与守密人调查等级为 1 时的强度一致。"
   },
   TrinketStrengthentTips = {
     ID = "TrinketStrengthentTips",
@@ -2814,7 +2814,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   Card_Select_Get_Tipslaxiang = {
     ID = "Card_Select_Get_Tipslaxiang",
-    CN = "LanguageConfig_Card_Select_Get_Tipslaxiang_CN|选择 1 张手牌，使其算力消耗变为 0，"
+    CN = "LanguageConfig_Card_Select_Get_Tipslaxiang_CN|选择 1 张手牌，使其算力消耗变为 0。"
   },
   Card_Select_Get_Tipszhuiyi = {
     ID = "Card_Select_Get_Tipszhuiyi",
@@ -2863,6 +2863,10 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   Card_Select_Get_Tipslamengna7 = {
     ID = "Card_Select_Get_Tipslamengna7",
     CN = "LanguageConfig_Card_Select_Get_Tipslamengna7_CN|选择 1 张卡牌，将其临时复制置入手中并使其算力消耗-1。"
+  },
+  Card_Select_Get_TipsMingWen = {
+    ID = "Card_Select_Get_TipsMingWen",
+    CN = "LanguageConfig_Card_Select_Get_TipsMingWen_CN|选择 1 张「铭文法则」置入手中，并为其赋予「保留」，使其消耗变为 0。"
   },
   Card_Select_Get_Tips1 = {
     ID = "Card_Select_Get_Tips1",
@@ -3043,6 +3047,10 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   Card_Select_Get_Tipszhiyuan = {
     ID = "Card_Select_Get_Tipszhiyuan",
     CN = "LanguageConfig_Card_Select_Get_Tipszhiyuan_CN|选择 1 张支援卡加入手中。"
+  },
+  Card_Select_Get_Tipslianyao = {
+    ID = "Card_Select_Get_Tipslianyao",
+    CN = "LanguageConfig_Card_Select_Get_Tipslianyao_CN|选择 1 种材料置入「魔药坩埚」。"
   },
   RedRelicTypeName = {
     ID = "RedRelicTypeName",
@@ -3420,7 +3428,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   QuantityHeld = {
     ID = "QuantityHeld",
-    CN = "LanguageConfig_QuantityHeld_CN|持有数量：{s1}"
+    CN = "LanguageConfig_QuantityHeld_CN|已拥有：{s1}"
   },
   AboutToCompose = {
     ID = "AboutToCompose",
@@ -3816,7 +3824,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   RedemptionTips_10607 = {
     ID = "RedemptionTips_10607",
-    CN = "LanguageConfig_RedemptionTips_10607_CN|系统繁忙，请稍后重试。"
+    CN = "LanguageConfig_RedemptionTips_10607_CN|系统繁忙，请稍候重试。"
   },
   RedemptionTips_10610 = {
     ID = "RedemptionTips_10610",
@@ -3856,11 +3864,11 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   RedemptionTips_200 = {
     ID = "RedemptionTips_200",
-    CN = "LanguageConfig_RedemptionTips_200_CN|兑换成功！请稍后前往信箱中查收。"
+    CN = "LanguageConfig_RedemptionTips_200_CN|兑换成功！请稍候前往信箱中查收。"
   },
   RedemptionTips_429 = {
     ID = "RedemptionTips_429",
-    CN = "LanguageConfig_RedemptionTips_429_CN|您的操作过于频繁，请稍后再试。"
+    CN = "LanguageConfig_RedemptionTips_429_CN|您的操作过于频繁，请稍候再试。"
   },
   RedemptionTips_other = {
     ID = "RedemptionTips_other",
@@ -4214,6 +4222,10 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
     ID = "Resonance_Group_Desc_x6",
     CN = "LanguageConfig_Resonance_Group_Desc_x6_CN|临时文本，星辰章六共鸣功能描述。"
   },
+  Resonance_Group_Desc_x7 = {
+    ID = "Resonance_Group_Desc_x7",
+    CN = "LanguageConfig_Resonance_Group_Desc_x7_CN|临时文本，星辰章七共鸣功能描述。"
+  },
   Resonance_Group_Desc_Lily = {
     ID = "Resonance_Group_Desc_Lily",
     CN = "LanguageConfig_Resonance_Group_Desc_Lily_CN|在共鸣事件「制片人的迷思」处，选项「求助合伙人」可以获得高级刻印 3 选 1 。"
@@ -4240,7 +4252,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   Resonance_Group_Desc_D05EX = {
     ID = "Resonance_Group_Desc_D05EX",
-    CN = "LanguageConfig_Resonance_Group_Desc_D05EX_CN|获得初始造物「科考团」：初始拥有 30 科考团人数。战斗开始时，将 5 张「猜疑」置入牌库中。「猜疑」：打出后将选择消耗不同的科考团人数，获得不同效果。\n\\n在探索的过程中，将不断的面临「猜疑」的抉择，科考团人员的损失，触发联络处后，还有机会获得救援，最后安全撤离时，根据剩余科考团人数获得「救难勋章」，撤离人数越多「救难勋章」越强大。"
+    CN = "LanguageConfig_Resonance_Group_Desc_D05EX_CN|获得初始造物「科考团」：初始拥有 30 科考团人数。战斗开始时，将 5 张「猜疑」置入牌库中。「猜疑」：打出后将选择消耗不同的科考团人数，获得不同效果。\n\\n在探索的过程中，将不断面临「猜疑」的抉择，科考团人员的损失，触发联络处后，还有机会获得救援，最后安全撤离时，根据剩余科考团人数获得「救难勋章」，撤离人数越多「救难勋章」越强大。"
   },
   Resonance_Group_Desc_Railway = {
     ID = "Resonance_Group_Desc_Railway",
@@ -4268,14 +4280,14 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   ReplenishEnergy_ExchangeDesc2 = {
     ID = "ReplenishEnergy_ExchangeDesc2",
-    CN = "LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN|消耗 <Blue:「银芯」× {s1}>，获得「灵啡肽」× <Blue:{s2}>，今日剩余获取次数：<Blue:{s3}>"
+    CN = "LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN|消耗 <Blue:「银芯」× {s1}>，获得「灵啡肽」× <Blue:{s2}>"
   },
   ReplenishEnergy_ExchangeSubDesc1 = {
     ID = "ReplenishEnergy_ExchangeSubDesc1"
   },
   ReplenishEnergy_ExchangeSubDesc2 = {
     ID = "ReplenishEnergy_ExchangeSubDesc2",
-    CN = "LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN|单日补充次数越多，所需「银芯」越多"
+    CN = "LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN|今日剩余获取次数：<Blue:{s1}>"
   },
   ReplenishEnergy_Comfirm1 = {
     ID = "ReplenishEnergy_Comfirm1",
@@ -4284,6 +4296,18 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   ReplenishEnergy_Comfirm2 = {
     ID = "ReplenishEnergy_Comfirm2",
     CN = "LanguageConfig_ReplenishEnergy_Comfirm2_CN|兑换"
+  },
+  ReplenishEnergy_PayCountLimit = {
+    ID = "ReplenishEnergy_PayCountLimit",
+    CN = "LanguageConfig_ReplenishEnergy_PayCountLimit_CN|今日购买次数已达上限"
+  },
+  ReplenishEnergy_PayViewTitle = {
+    ID = "ReplenishEnergy_PayViewTitle",
+    CN = "LanguageConfig_ReplenishEnergy_PayViewTitle_CN|快捷兑换"
+  },
+  ReplenishEnergy_PayViewCountTip = {
+    ID = "ReplenishEnergy_PayViewCountTip",
+    CN = "LanguageConfig_ReplenishEnergy_PayViewCountTip_CN|兑换次数"
   },
   Event_ItemUseTitle = {
     ID = "Event_ItemUseTitle",
@@ -4307,7 +4331,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   Event_ItemOwnCnt = {
     ID = "Event_ItemOwnCnt",
-    CN = "LanguageConfig_Event_ItemOwnCnt_CN|持有数：{s1}"
+    CN = "LanguageConfig_Event_ItemOwnCnt_CN|已拥有：{s1}"
   },
   BattlePassLeftTimeMore = {
     ID = "BattlePassLeftTimeMore",
@@ -4339,7 +4363,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   BPRuleTxt = {
     ID = "BPRuleTxt",
-    CN = "LanguageConfig_BPRuleTxt_CN|<Title:【课题类别】>\n·每期课题中，基础课题默认解锁获取，守密人还可通过解锁高阶课题，获取更丰厚的奖励。\n·通常每期课题会持续 28 天，有时候弥萨格会开启持续时间更短的特殊课题，特殊课题期间获取到的课题经验都会翻倍，助力守密人更快完成当期课题！\n \n·持续 28 天的课题：\n  ·解锁「高阶课题」需要「源液」×680，可立即获得 「银芯」×680。\n  ·解锁「核心课题」需要「源液」×1280，可立即获得「银芯」×1460。\n  ·将「高级课题」升级为「核心课题」需要「源液」×780，可立即获得「银芯」×780。\n \n·特殊课题：\n  ·课题期间获得的「课题经验」翻倍。\n  ·解锁「高阶课题」需要「源液」×680，可立即获得 「银芯」×680。\n  ·解锁「核心课题」需要「源液」×980，可立即获得「银芯」×1070。\n  ·将「高级课题」升级为「核心课题」需要「源液」×390，可立即获得「银芯」×390。\n\n<Title:【核心课题特权】>\n·解锁「核心课题」后，可以在本期课题持续期间获得特权。\n·在「日常试训」的「基础活性离子」累积奖励中获得的「现实起点」、「无垢之芯」、「经验」、「银芯」提升至 3 倍。购买「核心课题」后会补发本期已领取的「基础活性离子」累积奖励的额外倍率部分。\n·可以在战斗中使用「时序逆行」返回经历过的回合。\n·可以在「相位对弈」中限时解锁所有卡牌。\n\n<Title:【课题等级】>\n·守密人可通过完成密境课室的日常试训和周常试训来获取课题经验，提高课题等级，获取丰厚奖励。\n·「日常试训」将在9点刷新，「周常试训」将在每周一9点(GMT+8)刷新。\n·课题等级达到50级后，每提升1级，可获得1份额外奖励。"
+    CN = "LanguageConfig_BPRuleTxt_CN|<Title:【课题类别】>\n·每期课题中，基础课题默认解锁获取，守密人还可通过解锁高阶课题，获取更丰厚的奖励。\n·通常每期课题会持续 28 天，有时候弥萨格会开启持续时间更短的特殊课题，特殊课题期间获取到的课题经验都会翻倍，助力守密人更快完成当期课题！\n \n·持续 28 天的课题：\n  ·解锁「高阶课题」需要「源液」×680，可立即获得 「银芯」×680。\n  ·解锁「核心课题」需要「源液」×1280，可立即获得「银芯」×1460。\n  ·将「高阶课题」升级为「核心课题」需要「源液」×780，可立即获得「银芯」×780。\n \n·特殊课题：\n  ·课题期间获得的「课题经验」翻倍。\n  ·解锁「高阶课题」需要「源液」×680，可立即获得 「银芯」×680。\n  ·解锁「核心课题」需要「源液」×980，可立即获得「银芯」×1070。\n  ·将「高阶课题」升级为「核心课题」需要「源液」×390，可立即获得「银芯」×390。\n\n<Title:【核心课题特权】>\n·解锁「核心课题」后，可以在本期课题持续期间获得特权。\n·在「日常试训」的「基础活性离子」累积奖励中获得的「现实起点」、「无垢之芯」、「经验」、「银芯」提升至 3 倍。购买「核心课题」后会补发本期已领取的「基础活性离子」累积奖励的额外倍率部分。\n·可以在战斗中不限次使用「时序逆行」返回经历过的回合。\n·可以在「相位对弈」中限时解锁所有卡牌。\n\n<Title:【课题等级】>\n·守密人可通过完成密境课室的日常试训和周常试训来获取课题经验，提高课题等级，获取丰厚奖励。\n·「日常试训」将在9点刷新，「周常试训」将在每周一9点(GMT+8)刷新。\n·课题等级达到50级后，每提升1级，可获得1份额外奖励。"
   },
   BPAwardTab = {
     ID = "BPAwardTab",
@@ -4767,7 +4791,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   LevelSuppression_Description_Detail = {
     ID = "LevelSuppression_Description_Detail",
-    CN = "LanguageConfig_LevelSuppression_Description_Detail_CN|·推荐等级主要为守密人提供本次调查难度的参考标准，若队伍平均等级或守密人调查等级低于推荐等级，进行的调查时可能会遇到较大的挑战。"
+    CN = "LanguageConfig_LevelSuppression_Description_Detail_CN|·推荐等级主要为守密人提供本次调查难度的参考标准，若队伍平均等级或守密人调查等级低于推荐等级，进行调查时可能会遇到较大的挑战。"
   },
   RecClass_Description_Title = {
     ID = "RecClass_Description_Title",
@@ -5099,11 +5123,11 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   DailyChallengeInstructions = {
     ID = "DailyChallengeInstructions",
-    CN = "LanguageConfig_DailyChallengeInstructions_CN|<Title:【幻梦深潜】>\n·初始造物、关卡造物会在每周一9点(GMT+8)时发生变化。\n·每次挑战都会随机进入一个挑战场景。\n<Title:【深潜经验】>\n·若「守密人等级」与关卡的推荐等级相近，则挑战胜利即可完成深潜成就，获得「深潜经验」。\n   ·「挑战征程」：当挑战难度的「推荐等级」高于 「守密人等级」- 40 级 时，可获得基础深潜经验。\n   ·「超越征程」：当挑战难度的「推荐等级」高于 「守密人等级」- 20 级 时，可再额外获得一份基础深潜经验。\n<Title:【深潜等级】>\n·当深潜经验达到一定值时，深潜等级提升。每升一级都可以获得丰富的奖励。\n<Title:【赛季更新】>\n·一般情况下，赛季每 28 天重置。\n·调查结束会获得调查评分，每赛季会记录本赛季最高的调查评分用作当赛季排行，可重复调查以提高评分。当与其他守密人的调查评分相同时，将会视为同一名次。\n·赛季结束时会结算本赛季排名，并通过邮件发送本赛季排名奖励。守密人可以通过点击「排行榜」-「排行奖励」中查看排行奖励。\n·每个赛季均会有赛季任务，完成赛季任务即可获得丰富的奖励。赛季任务会在赛季结束时重置。\n<Title:【每赛季强化唤醒体】>\n·每赛季的每个界域会有两名随机唤醒体在本赛季的幻梦深潜行动中变得躁狂，因此其体质、攻击力、防御力提高50%。\n<Title:【调查评分】>\n·调查结束会用当前关卡的难度基础分跟完成的评分项进行结算，挑战越高难度时难度基础分越高。\n·下面是具体评分项。\n1、「时序沙漏」：初始回合为 50，每剩余 1 回合额外获得 20 分。\n2、「深渊呼唤」：使用 1/2 名强化唤醒体时出战时，获得 250 / 500 分。\n3、「幻境援救」：每使用 1 次应急灵知体，调查评分降低 20% ，多次触发多次乘算。\n4、「拓梦先驱」：每日首次游玩 获得 500 分。"
+    CN = "LanguageConfig_DailyChallengeInstructions_CN|<Title:【幻梦深潜】>\n·初始造物、关卡造物会在每周一9点(GMT+8)时发生变化。\n·每次挑战都会随机进入一个挑战场景。\n<Title:【深潜经验】>\n·若「守密人等级」与关卡的推荐等级相近，则挑战胜利即可完成深潜成就，获得「深潜经验」。\n   ·「挑战征程」：当挑战难度的「推荐等级」高于 「守密人等级」- 40 级 时，可获得基础深潜经验。\n   ·「超越征程」：当挑战难度的「推荐等级」高于 「守密人等级」- 20 级 时，可再额外获得一份基础深潜经验。\n<Title:【深潜等级】>\n·当深潜经验达到一定值时，深潜等级提升。每升一级都可以获得丰富的奖励。\n<Title:【赛季更新】>\n·一般情况下，赛季每 28 天重置。\n·调查结束会获得调查评分，每赛季会记录本赛季最高的调查评分用作当赛季排行，可重复调查以提高评分。当与其他守密人的调查评分相同时，将会视为同一名次。\n·赛季结束时会结算本赛季排名，并通过邮件发送本赛季排名奖励。守密人可以通过点击「排行榜」-「排行奖励」中查看排行奖励。\n·每个赛季均会有赛季任务，完成赛季任务即可获得丰富的奖励。赛季任务会在赛季结束时重置。\n<Title:【每赛季强化唤醒体】>\n·每赛季的每个界域会有两名随机唤醒体在本赛季的幻梦深潜行动中变得躁狂，因此其体质、攻击力、防御力提高50%。\n<Title:【调查评分】>\n·调查结束会用当前关卡的难度基础分跟完成的评分项进行结算，挑战越高难度时难度基础分越高。\n·下面是具体评分项。\n1、「时序沙漏」：初始回合为 50，每剩余 1 回合额外获得 20 分。\n2、「深渊呼唤」：使用 1/2 名强化唤醒体出战时，获得 250 / 500 分。\n3、「幻境援救」：每使用 1 次应急灵知体，调查评分降低 20% ，多次触发多次乘算。\n4、「拓梦先驱」：每日首次游玩 获得 500 分。"
   },
   DailyChallengeInstructionsV2 = {
     ID = "DailyChallengeInstructionsV2",
-    CN = "LanguageConfig_DailyChallengeInstructionsV2_CN|<Title:【幻梦深潜】>\n·初始造物、关卡造物会在每周一9点(GMT+8)时发生变化。\n·每次挑战都会随机进入一个挑战场景。\n<Title:【深潜经验】>\n·若「守密人等级」与关卡的推荐等级相近，则挑战胜利即可完成深潜成就，获得「深潜经验」。\n   ·「挑战征程」：当挑战难度的「推荐等级」高于 「守密人等级」- 40 级 时，可获得基础深潜经验。\n   ·「超越征程」：当挑战难度的「推荐等级」高于 「守密人等级」- 20 级 时，可再额外获得一份基础深潜经验。\n<Title:【深潜等级】>\n·当深潜经验达到一定值时，深潜等级提升。每升一级都可以获得丰富的奖励。\n<Title:【赛季更新】>\n·一般情况下，赛季每 28 天重置。\n·调查结束会获得调查评分，每赛季会记录本赛季最高的调查评分用作当赛季排行，可重复调查以提高评分。当与其他守密人的调查评分相同时，将会视为同一名次。\n·赛季结束时会结算本赛季排名，并通过邮件发送本赛季排名奖励。守密人可以通过点击「排行榜」-「排行奖励」中查看排行奖励。\n·每个赛季均会有赛季任务，完成赛季任务即可获得丰富的奖励。赛季任务会在赛季结束时重置。\n<Title:【每赛季强化唤醒体】>\n·每赛季的每个界域会有两名随机唤醒体在本赛季的幻梦深潜行动中变得躁狂，因此其体质、攻击力、防御力提高50%。\n<Title:【调查评分】>\n·调查结束会用当前关卡的难度基础分跟完成的评分项进行结算，挑战越高难度时难度基础分越高。\n·下面是具体评分项。\n1、「时序沙漏」：初始回合为 50，每剩余 1 回合额外获得 20 分。\n2、「深渊呼唤」：使用 1 / 2 / 3 / 4 名强化唤醒体时出战时，获得 250 / 500 /750 / 1000 分。\n3、「幻境援救」：每使用 1 次应急灵知体，调查评分降低 20% ，多次触发多次乘算。\n4、「拓梦先驱」：每日首次游玩 获得 500 分。"
+    CN = "LanguageConfig_DailyChallengeInstructionsV2_CN|<Title:【幻梦深潜】>\n·初始造物、关卡造物会在每周一9点(GMT+8)时发生变化。\n·每次挑战都会随机进入一个挑战场景。\n<Title:【深潜经验】>\n·若「守密人等级」与关卡的推荐等级相近，则挑战胜利即可完成深潜成就，获得「深潜经验」。\n   ·「挑战征程」：当挑战难度的「推荐等级」高于 「守密人等级」- 40 级 时，可获得基础深潜经验。\n   ·「超越征程」：当挑战难度的「推荐等级」高于 「守密人等级」- 20 级 时，可再额外获得一份基础深潜经验。\n<Title:【深潜等级】>\n·当深潜经验达到一定值时，深潜等级提升。每升一级都可以获得丰富的奖励。\n<Title:【赛季更新】>\n·一般情况下，赛季每 28 天重置。\n·调查结束会获得调查评分，每赛季会记录本赛季最高的调查评分用作当赛季排行，可重复调查以提高评分。当与其他守密人的调查评分相同时，将会视为同一名次。\n·赛季结束时会结算本赛季排名，并通过邮件发送本赛季排名奖励。守密人可以通过点击「排行榜」-「排行奖励」中查看排行奖励。\n·每个赛季均会有赛季任务，完成赛季任务即可获得丰富的奖励。赛季任务会在赛季结束时重置。\n<Title:【每赛季强化唤醒体】>\n·每赛季的每个界域会有两名随机唤醒体在本赛季的幻梦深潜行动中变得躁狂，因此其体质、攻击力、防御力提高50%。\n<Title:【调查评分】>\n·调查结束会用当前关卡的难度基础分跟完成的评分项进行结算，挑战越高难度时难度基础分越高。\n·下面是具体评分项。\n1、「时序沙漏」：初始回合为 50，每剩余 1 回合额外获得 20 分。\n2、「深渊呼唤」：使用 1 / 2 / 3 / 4 名强化唤醒体出战时，获得 250 / 500 /750 / 1000 分。\n3、「幻境援救」：每使用 1 次应急灵知体，调查评分降低 20% ，多次触发多次乘算。\n4、「拓梦先驱」：每日首次游玩 获得 500 分。"
   },
   DailyChallengeInstructionsExample = {
     ID = "DailyChallengeInstructionsExample",
@@ -5203,7 +5227,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   CommonTipsOwnedText = {
     ID = "CommonTipsOwnedText",
-    CN = "LanguageConfig_CommonTipsOwnedText_CN|当前拥有：{s1}"
+    CN = "LanguageConfig_CommonTipsOwnedText_CN|已拥有：{s1}"
   },
   GetAchievementPopTipsText = {
     ID = "GetAchievementPopTipsText",
@@ -5681,6 +5705,14 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
     ID = "SocializeOnLineState_PVP",
     CN = "LanguageConfig_SocializeOnLineState_PVP_CN|正在相位对弈…"
   },
+  SocializeOnLineState_PVPPreBuilt = {
+    ID = "SocializeOnLineState_PVPPreBuilt",
+    CN = "LanguageConfig_SocializeOnLineState_PVPPreBuilt_CN|正在相位对弈预组模式…"
+  },
+  SocializeOnLineState_PVPDraft = {
+    ID = "SocializeOnLineState_PVPDraft",
+    CN = "LanguageConfig_SocializeOnLineState_PVPDraft_CN|正在相位对弈轮选模式…"
+  },
   SocializeAdmireTime_Day = {
     ID = "SocializeAdmireTime_Day",
     CN = "LanguageConfig_SocializeAdmireTime_Day_CN|{s1} 天前点赞了你"
@@ -6131,7 +6163,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   RepairTipsContent = {
     ID = "RepairTipsContent",
-    CN = "LanguageConfig_RepairTipsContent_CN|修复功能将删除所有已下载的游戏资源，点选确认后将重新下载。\n建议仅发生在游戏无法正常进行、闪退等问题时使用此功能。\n确认是否清除资源？"
+    CN = "LanguageConfig_RepairTipsContent_CN|修复功能将删除所有已下载的游戏资源，点选确认后将重新下载。\n建议仅在游戏无法正常进行、闪退等情况下使用此功能。\n确认是否清除资源？"
   },
   DevelopVersionShowText = {
     ID = "DevelopVersionShowText",
@@ -6630,7 +6662,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   TrinketFilterMainAttrTitle = {
     ID = "TrinketFilterMainAttrTitle",
-    CN = "LanguageConfig_TrinketFilterMainAttrTitle_CN|主属性：(主属性受位置影响)"
+    CN = "LanguageConfig_TrinketFilterMainAttrTitle_CN|主属性"
   },
   TrinketFilterSubAttrTitle = {
     ID = "TrinketFilterSubAttrTitle",
@@ -6638,7 +6670,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   risk_error_msg_maliciousEnv = {
     ID = "risk_error_msg_maliciousEnv",
-    CN = "LanguageConfig_risk_error_msg_maliciousEnv_CN|设备或网络环境异常，请稍后再试。"
+    CN = "LanguageConfig_risk_error_msg_maliciousEnv_CN|设备或网络环境异常，请稍候再试。"
   },
   risk_error_msg_freqControl = {
     ID = "risk_error_msg_freqControl",
@@ -6646,7 +6678,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   risk_error_msg_requestLimit = {
     ID = "risk_error_msg_requestLimit",
-    CN = "LanguageConfig_risk_error_msg_requestLimit_CN|系统繁忙，请稍后再试。"
+    CN = "LanguageConfig_risk_error_msg_requestLimit_CN|系统繁忙，请稍候再试。"
   },
   risk_error_msg_maliciousAction = {
     ID = "risk_error_msg_maliciousAction",
@@ -7105,7 +7137,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   AwakerAssistRule = {
     ID = "AwakerAssistRule",
-    CN = "LanguageConfig_AwakerAssistRule_CN|·在进行融蚀之墟、禁忌纂录、幻梦深潜、超验存在等玩法时，可以选择使用1名已互相关注守密人的助战唤醒体进行出战。\n·助战唤醒体需满足当前编队的界域限制，不符合条件的助战唤醒体无法上场，守密人可以返回调整编队后再进行上场。\n·部分活动可能会有额外的特殊助战规则，请查看该活动的「活动说明」进行详细了解。"
+    CN = "LanguageConfig_AwakerAssistRule_CN|·在进行融蚀之墟、禁忌纂录、幻梦深潜、超验存在等玩法时，可以选择使用1名已互相关注的守密人的助战唤醒体进行出战。\n·助战唤醒体需满足当前编队的界域限制，不符合条件的助战唤醒体无法上场，守密人可以返回调整编队后再进行上场。\n·部分活动可能会有额外的特殊助战规则，请查看该活动的「活动说明」进行详细了解。"
   },
   TotalNumWins = {
     ID = "TotalNumWins",
@@ -7198,6 +7230,14 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
     ID = "BacktrackCannotSkipTips",
     CN = "LanguageConfig_BacktrackCannotSkipTips_CN|正在调查中，无法进行跳转。"
   },
+  BacktrackDailyFreeTimesTips = {
+    ID = "BacktrackDailyFreeTimesTips",
+    CN = "LanguageConfig_BacktrackDailyFreeTimesTips_CN|每日免费次数 {s1}/{s2}"
+  },
+  BacktrackMoreTimesBtn = {
+    ID = "BacktrackMoreTimesBtn",
+    CN = "LanguageConfig_BacktrackMoreTimesBtn_CN|更多次数"
+  },
   AbyssChallengeAwakerAssistRuleTitle = {
     ID = "AbyssChallengeAwakerAssistRuleTitle",
     CN = "LanguageConfig_AbyssChallengeAwakerAssistRuleTitle_CN|助战说明"
@@ -7228,7 +7268,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   AbyssChallengeTipsV2 = {
     ID = "AbyssChallengeTipsV2",
-    CN = "LanguageConfig_AbyssChallengeTipsV2_CN|<Title:「融灾禁区」>\n·融灾禁区是一个难度较高的玩法系统。守密人需要灵活搭配多个挑战队伍，尽可能地获取更多的特训值，从而获得更多的奖励。\n\n<Title:「禁区基础规则」>\n·融灾禁区共分为 5 个波次，每个波次中包含难度等级不同的关卡。\n·通关关卡后，可以获得对应数量的特训值，具体可在关卡详情界面中查看。\n·当特训值达到指定要求后，除了可以领取「银芯」和「黑色贡物」外，还可以获得珍稀物资「原初灵核」「精粹原初灵核」！它是产自弥萨格地底黑池的神秘灵核，能帮助唤醒体提升等级上限，最多提升至 90 级！\n·「融灾禁区」会周期性更新关卡内容和奖励，一般情况下，每 14 天更新一次。当期时间结束后，上一期仍在进行中的挑战将立即结束，未领取的奖励将无法获取，守密人记得及时完成和领取喔~\n\n<Title:「禁区特殊规则」>\n·在融灾禁区中有其独特的限制法则：同一唤醒体和钥令、同名命轮无法重复上场，守密人可以根据初始造物、怪物和推荐等级，灵活选择本次挑战的队伍。\n·完成挑战后，若守密人发现有更好的搭配方案，可以使用「重置」功能将对应关卡的挑战队伍进行重置，重置后唤醒体、钥令和命轮都可以重新上场，但通过该关卡获得的特训值也会扣除（不影响奖励状态）。\n·在「融灾禁区」中可以使用 1 次助战，助战唤醒体与命轮不会受到限制法则的影响；重置带有助战唤醒体的挑战队伍时，也会返回 1 次助战次数。\n·挑战过程中可使用「应急灵知体」协助通关，每次使用需要花费 3 个「应急灵知体」。使用后完成的挑战与特训值将被特殊标记，可正常领取特训奖励，但不计入排行榜。\n\n<Title:「额外挑战」>\n·通关任一关卡后，即可解锁该关卡的「额外挑战」，迎接更高难度的考验。\n·额外挑战需要单独编成挑战队伍，且同样受到限制法则影响：同一唤醒体和钥令、同名命轮无法重复上场，助战次数与普通挑战共享（全玩法共 1 次）。\n·通关额外挑战可获得 5 点特训值，计入本期特训值总额，助力领取更多奖励、提升排行榜名次。\n·可使用「重置」功能单独重置额外挑战队伍或普通挑战队伍。\n·若在额外通关后重置普通挑战队伍，额外挑战队伍将转为新的普通挑战队伍，额外挑战进度清空，并扣除额外通关特训值。\n\n<Title:「排行榜」>\n·现在可以查看本期和上期的特训值排行榜，以及其他守密人在融灾禁区中的通关信息，为守密人提供参考情报。\n·排行榜会展示达到本期最高特训值时的特训值与通关信息，重置不会影响排名，也不会影响通关编队信息展示。\n·请注意，使用「应急灵知体」通关挑战获得的特训值将被特殊标记且不会计入排行榜。"
+    CN = "LanguageConfig_AbyssChallengeTipsV2_CN|<Title:「融灾禁区」>\n·融灾禁区是一个难度较高的玩法系统。守密人需要灵活搭配多个挑战队伍，尽可能地获取更多的特训值，从而获得更多的奖励。\n\n<Title:「禁区基础规则」>\n·融灾禁区共分为 5 个波次，每个波次中包含难度等级不同的关卡。\n·通关关卡后，可以获得对应数量的特训值，具体可在关卡详情界面中查看。\n·当特训值达到指定要求后，除了可以领取「银芯」和「黑色贡物」外，还可以获得珍稀物资「灵核碎片」「原初灵核」「精粹灵核碎片」！它是产自弥萨格地底黑池的神秘灵核，能帮助唤醒体提升等级上限，最多提升至 90 级！\n·「融灾禁区」会周期性更新关卡内容和奖励，一般情况下，每 14 天更新一次。当期时间结束后，上一期仍在进行中的挑战将立即结束，未领取的奖励将无法获取，守密人记得及时完成和领取喔~\n\n<Title:「禁区特殊规则」>\n·在融灾禁区中有其独特的限制法则：同一唤醒体和钥令、同名命轮无法重复上场，守密人可以根据初始造物、怪物和推荐等级，灵活选择本次挑战的队伍。\n·完成挑战后，若守密人发现有更好的搭配方案，可以使用「重置」功能将对应关卡的挑战队伍进行重置，重置后唤醒体、钥令和命轮都可以重新上场，但通过该关卡获得的特训值也会扣除（不影响奖励状态）。\n·在「融灾禁区」中可以使用 1 次助战，助战唤醒体与命轮不会受到限制法则的影响；重置带有助战唤醒体的挑战队伍时，也会返回 1 次助战次数。\n·挑战过程中可使用「应急灵知体」协助通关，每次使用需要花费 3 个「应急灵知体」。使用后完成的挑战与特训值将被特殊标记，可正常领取特训奖励，但不计入排行榜。\n\n<Title:「额外挑战」>\n·通关任一关卡后，即可解锁该关卡的「额外挑战」，迎接更高难度的考验。\n·额外挑战需要单独编成挑战队伍，且同样受到限制法则影响：同一唤醒体和钥令、同名命轮无法重复上场，助战次数与普通挑战共享（全玩法共 1 次）。\n·通关额外挑战可获得 5 点特训值，计入本期特训值总额，助力领取更多奖励、提升排行榜名次。\n·可使用「重置」功能单独重置额外挑战队伍或普通挑战队伍。\n·若在额外通关后重置普通挑战队伍，额外挑战队伍将转为新的普通挑战队伍，额外挑战进度清空，并扣除额外通关特训值。\n\n<Title:「排行榜」>\n·现在可以查看本期和上期的特训值排行榜，以及其他守密人在融灾禁区中的通关信息，为守密人提供参考情报。\n·排行榜会展示达到本期最高特训值时的特训值与通关信息，重置不会影响排名，也不会影响通关编队信息展示。\n·请注意，使用「应急灵知体」通关挑战获得的特训值将被特殊标记且不会计入排行榜。"
   },
   AbyssChallengePerfectPass = {
     ID = "AbyssChallengePerfectPass",
@@ -7966,6 +8006,14 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
     ID = "BonusRuleContent_CarabooActivity",
     CN = "LanguageConfig_BonusRuleContent_CarabooActivity_CN|1、守密人拥有特定唤醒体或命轮（不要求上阵）可以使「乌摩钵蒂的宝物」关卡任务报酬中的「红苹果」「金苹果」「糖苹果」获得额外的掉落加成，具体加成如下：\n·唤醒体「卡拉布」：启灵0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命轮「蜜果的谎言」：叠位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命轮「恬美真相」：叠位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同唤醒体或命轮的「活动加成」以叠加的方式结算。"
   },
+  BonusRuleContent_GenesisOgierActivity = {
+    ID = "BonusRuleContent_GenesisOgierActivity",
+    CN = "LanguageConfig_BonusRuleContent_GenesisOgierActivity_CN|1、守密人拥有特定唤醒体或命轮（不要求上阵）可以使「追寻圣杯之旅」关卡任务报酬中的「旧日勋徽」获得额外的掉落加成，具体加成如下：\n·唤醒体「负誓·奥吉尔」：启灵0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命轮「向阳而生」：叠位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命轮「往日如影随形」：叠位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同唤醒体或命轮的「活动加成」以叠加的方式结算。"
+  },
+  BonusRuleContent_VivianActivity = {
+    ID = "BonusRuleContent_VivianActivity",
+    CN = "LanguageConfig_BonusRuleContent_VivianActivity_CN|1、守密人拥有特定唤醒体或命轮（不要求上阵）可以使「月黑风高杀人夜」关卡任务报酬中的「黑蟾蜍王指示物」、「白蟾蜍王指示物」、「蟾蜍美人指示物」获得额外的掉落加成，具体加成如下：\n·唤醒体「薇薇安」：启灵0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命轮「先知的难题」：叠位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命轮「她和她的树洞」：叠位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同唤醒体或命轮的「活动加成」以叠加的方式结算。"
+  },
   BonusRuleContent_TaisuiActivity = {
     ID = "BonusRuleContent_TaisuiActivity",
     CN = "LanguageConfig_BonusRuleContent_TaisuiActivity_CN|1、守密人拥有特定唤醒体或命轮（不要求上阵）可以使「临时文本」关卡任务报酬中的「临时文本」获得额外的掉落加成，具体加成如下：\n·唤醒体「太岁」：启灵0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命轮「临时文本」：叠位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命轮「临时文本」：叠位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同唤醒体或命轮的「活动加成」以叠加的方式结算。"
@@ -7973,6 +8021,10 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   BonusRuleContent_GenesisTinctActivity = {
     ID = "BonusRuleContent_GenesisTinctActivity",
     CN = "LanguageConfig_BonusRuleContent_GenesisTinctActivity_CN|1、守密人拥有特定唤醒体或命轮（不要求上阵）可以使「临时文本」关卡任务报酬中的「临时文本」、「临时文本」、「临时文本」获得额外的掉落加成，具体加成如下：\n·唤醒体「暮星·汀克特」：启灵0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命轮「临时文本」：叠位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命轮「临时文本」：叠位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同唤醒体或命轮的「活动加成」以叠加的方式结算。"
+  },
+  BonusRuleContent_TuluGodkingActivity = {
+    ID = "BonusRuleContent_TuluGodkingActivity",
+    CN = "LanguageConfig_BonusRuleContent_TuluGodkingActivity_CN|1、守密人拥有特定唤醒体或命轮（不要求上阵）可以使「临时文本」关卡任务报酬中的「临时文本」获得额外的掉落加成，具体加成如下：\n·唤醒体「神王·图鲁」：启灵0/1/2/3及以上，加成20%/30%/40%/50%。\n·SSR命轮「临时文本」：叠位0/1/2/3及以上，加成20%/30%/40%/50%。\n·SR命轮「临时文本」：叠位0/1/2/3及以上，加成20%/30%/40%/50%。\n2、不同唤醒体或命轮的「活动加成」以叠加的方式结算。"
   },
   Card_Select_Get_Tips_ShiWen = {
     ID = "Card_Select_Get_Tips_ShiWen",
@@ -8240,27 +8292,27 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   LotteryPhoneticDialogue61 = {
     ID = "LotteryPhoneticDialogue61",
-    CN = "LanguageConfig_LotteryPhoneticDialogue61_CN|临时文本"
+    CN = "LanguageConfig_LotteryPhoneticDialogue61_CN|桀桀桀桀，就你这样的弱者，也妄想染指万能魔药？"
   },
   LotteryPhoneticDialogue62 = {
     ID = "LotteryPhoneticDialogue62",
-    CN = "LanguageConfig_LotteryPhoneticDialogue62_CN|临时文本"
+    CN = "LanguageConfig_LotteryPhoneticDialogue62_CN|什么？！魔药被夺走了？这不可能！你回来！"
   },
   LotteryPhoneticDialogue63 = {
     ID = "LotteryPhoneticDialogue63",
-    CN = "LanguageConfig_LotteryPhoneticDialogue63_CN|临时文本"
+    CN = "LanguageConfig_LotteryPhoneticDialogue63_CN|没关系的，即便偶然踏上歧路，那注定的苹果岛，有朝一日一定能抵达。"
   },
   LotteryPhoneticDialogue64 = {
     ID = "LotteryPhoneticDialogue64",
-    CN = "LanguageConfig_LotteryPhoneticDialogue64_CN|临时文本"
+    CN = "LanguageConfig_LotteryPhoneticDialogue64_CN|我就知道你能做到。"
   },
   LotteryPhoneticDialogue65 = {
     ID = "LotteryPhoneticDialogue65",
-    CN = "LanguageConfig_LotteryPhoneticDialogue65_CN|临时文本"
+    CN = "LanguageConfig_LotteryPhoneticDialogue65_CN|呼啊——还没抽中吗？快一点吧，我要去休息了。"
   },
   LotteryPhoneticDialogue66 = {
     ID = "LotteryPhoneticDialogue66",
-    CN = "LanguageConfig_LotteryPhoneticDialogue66_CN|临时文本"
+    CN = "LanguageConfig_LotteryPhoneticDialogue66_CN|嗯嗯，知道了。你想要的都给你。"
   },
   LotteryCoreRewardLabel = {
     ID = "LotteryCoreRewardLabel",
@@ -8388,7 +8440,11 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   ShopName_ActivityShop20 = {
     ID = "ShopName_ActivityShop20",
-    CN = "LanguageConfig_ShopName_ActivityShop20_CN|临时文本"
+    CN = "LanguageConfig_ShopName_ActivityShop20_CN|游商的背包"
+  },
+  ShopName_ActivityShop21 = {
+    ID = "ShopName_ActivityShop21",
+    CN = "LanguageConfig_ShopName_ActivityShop21_CN|临时文本"
   },
   ShopName_ReturnCoinShop = {
     ID = "ShopName_ReturnCoinShop",
@@ -8912,7 +8968,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   DataTransmissionTips = {
     ID = "DataTransmissionTips",
-    CN = "LanguageConfig_DataTransmissionTips_CN|数据传输中，请稍后"
+    CN = "LanguageConfig_DataTransmissionTips_CN|数据传输中，请稍候"
   },
   PvpMatchCanceling = {
     ID = "PvpMatchCanceling",
@@ -9024,7 +9080,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   AlchemyDecomposeTrinketRuleContent = {
     ID = "AlchemyDecomposeTrinketRuleContent",
-    CN = "LanguageConfig_AlchemyDecomposeTrinketRuleContent_CN|1、守密人可以在此进行密契分解，分解后将不可恢复，请守密人谨慎选择。\n2、若本次选择要分解的命轮中包含已强化的密契，分解时需要守密人完成答题才可分解。\n3、当前在任意「编队」或「密契方案」或「助战唤醒体」中使用的密契，不可分解。"
+    CN = "LanguageConfig_AlchemyDecomposeTrinketRuleContent_CN|1、守密人可以在此进行密契分解，分解后将不可恢复，请守密人谨慎选择。\n2、若本次选择要分解的命轮中包含已强化的命轮，分解时需要守密人完成答题才可分解。\n3、当前在任意「编队」或「密契方案」或「助战唤醒体」中使用的密契，不可分解。"
   },
   AlchemyDecomposeItemRuleContent = {
     ID = "AlchemyDecomposeItemRuleContent",
@@ -9085,6 +9141,14 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   PVPAttentionBtnUnClickableStateTips = {
     ID = "PVPAttentionBtnUnClickableStateTips",
     CN = "LanguageConfig_PVPAttentionBtnUnClickableStateTips_CN|已经关注对手啦"
+  },
+  PVPSpectateGoodBtnUnClickableStateTips = {
+    ID = "PVPSpectateGoodBtnUnClickableStateTips",
+    CN = "LanguageConfig_PVPSpectateGoodBtnUnClickableStateTips_CN|已经点赞过选手啦"
+  },
+  PVPSpectateAttentionBtnUnClickableStateTips = {
+    ID = "PVPSpectateAttentionBtnUnClickableStateTips",
+    CN = "LanguageConfig_PVPSpectateAttentionBtnUnClickableStateTips_CN|已经关注选手啦"
   },
   DisasterReliefKuroshioTipsDesc = {
     ID = "DisasterReliefKuroshioTipsDesc",
@@ -10236,7 +10300,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   WorldstageShopRelicStrength = {
     ID = "WorldstageShopRelicStrength",
-    CN = "LanguageConfig_WorldstageShopRelicStrength_CN|花费黑印将白银造物强化为黄金，每次强化花费黑印都会提高。"
+    CN = "LanguageConfig_WorldstageShopRelicStrength_CN|花费黑印将白银造物强化为黄金，每次强化花费的黑印都会提高。"
   },
   ContainOneSchool = {
     ID = "ContainOneSchool",
@@ -10428,7 +10492,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   PVPTraning_ResetCooldown = {
     ID = "PVPTraning_ResetCooldown",
-    CN = "LanguageConfig_PVPTraning_ResetCooldown_CN|重置功能冷却中，请稍后再试"
+    CN = "LanguageConfig_PVPTraning_ResetCooldown_CN|重置功能冷却中，请稍候再试"
   },
   Card_Select_Discard_Tips2 = {
     ID = "Card_Select_Discard_Tips2",
@@ -10758,6 +10822,10 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
     ID = "SkinTurntableActivityDesc3",
     CN = "LanguageConfig_SkinTurntableActivityDesc3_CN|继续抽取以获得剩余奖品"
   },
+  SkinTurntableActivityOwnedTip = {
+    ID = "SkinTurntableActivityOwnedTip",
+    CN = "LanguageConfig_SkinTurntableActivityOwnedTip_CN|已拥有「糖果劫案」，再次获得将转换为「灵魂回溯之芯」×1"
+  },
   ShenGuoShangFu_01 = {
     ID = "ShenGuoShangFu_01",
     CN = "LanguageConfig_ShenGuoShangFu_01_CN|击杀所有海怪后，会出现最终的敌人!"
@@ -10828,7 +10896,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   InGameDownloadChecking = {
     ID = "InGameDownloadChecking",
-    CN = "LanguageConfig_InGameDownloadChecking_CN|正在校验资源，请稍后…{s1}%"
+    CN = "LanguageConfig_InGameDownloadChecking_CN|正在校验资源，请稍候…{s1}%"
   },
   DownloadStorageSpaceTips = {
     ID = "DownloadStorageSpaceTips",
@@ -11368,7 +11436,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   PasswordBattleRuleTips = {
     ID = "PasswordBattleRuleTips",
-    CN = "LanguageConfig_PasswordBattleRuleTips_CN|·密码对战：在创建对战后，可以通过在 社交媒体 或 通讯软件中发布 <color=#5EF2FF>相位值</color> 对群体发起邀请，其他守密人可以通过输入 <color=#5EF2FF>相位值</color> 加入你的对战，由于同时只能与一个人发起对战，因此对战名额先到先得，成功开启对战后其他应邀的守密人将被拒绝。\n·拒绝对战：若遇到不想与其对战的守密人创建者也可拒绝与其对战，拒绝过多会出现拉黑提示，可通过拉黑操作阻止其加入你的对战，直至解除拉黑。"
+    CN = "LanguageConfig_PasswordBattleRuleTips_CN|·密码对战：在创建对战后，可以通过在 社交媒体 或 通讯软件中发布 <color=#5EF2FF>相位值</color> 对群体发起邀请，其他守密人可以通过输入 <color=#5EF2FF>相位值</color> 加入你的对战，由于同时只能与一个人发起对战，因此对战名额先到先得，成功开启对战后其他应邀的守密人将被拒绝。\n·拒绝对战：若遇到不想与其对战的守密人，创建者也可拒绝与其对战，拒绝过多会出现拉黑提示，可通过拉黑操作阻止其加入你的对战，直至解除拉黑。"
   },
   PasswordBattleQueueButton = {
     ID = "PasswordBattleQueueButton",
@@ -11774,11 +11842,11 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   Card_Select_Get_Unit4BossBuff = {
     ID = "Card_Select_Get_Unit4BossBuff",
-    CN = "LanguageConfig_Card_Select_Get_Unit4BossBuff_CN|选择获得 1 枚「圣象赐福」"
+    CN = "LanguageConfig_Card_Select_Get_Unit4BossBuff_CN|选择获得 1 枚「圣像赐福」"
   },
   Card_Select_Get_Unit4BossDeBuff = {
     ID = "Card_Select_Get_Unit4BossDeBuff",
-    CN = "LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN|选择 1 枚「圣象赐福」，将其反转为「诅咒」"
+    CN = "LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN|选择 1 枚「圣像赐福」，将其反转为「诅咒」"
   },
   ["2ndAnniversaryTitleText"] = {
     ID = "2ndAnniversaryTitleText",
@@ -12266,7 +12334,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   SDKLogining = {
     ID = "SDKLogining",
-    CN = "LanguageConfig_SDKLogining_CN|「用户中心」登录中，请稍后。"
+    CN = "LanguageConfig_SDKLogining_CN|「用户中心」登录中，请稍候。"
   },
   GamePassportTitle = {
     ID = "GamePassportTitle",
@@ -12646,7 +12714,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   GuideNote_Title2 = {
     ID = "GuideNote_Title2",
-    CN = "LanguageConfig_GuideNote_Title2_CN|日常试训"
+    CN = "LanguageConfig_GuideNote_Title2_CN|试训任务"
   },
   GuideNote_Title3 = {
     ID = "GuideNote_Title3",
@@ -12690,7 +12758,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   GuideNote_CrazyOmen = {
     ID = "GuideNote_CrazyOmen",
-    CN = "LanguageConfig_GuideNote_CrazyOmen_CN|疯狂预兆升级条件"
+    CN = "LanguageConfig_GuideNote_CrazyOmen_CN|【疯狂预兆】\n唤醒体天赋之一。提升后，唤醒体在每次调查开始时会获得更多初始狂气\n升级条件："
   },
   GuideNote_Format = {
     ID = "GuideNote_Format",
@@ -12732,7 +12800,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   GuideNote_Rules_Description3 = {
     ID = "GuideNote_Rules_Description3",
-    CN = "LanguageConfig_GuideNote_Rules_Description3_CN|<Title:强化密仪>\n·选择一名唤醒体，可以查看其所需的材料以及推荐佩戴的密契，其所需材料根据当前已有材料和当前可到达的极限所计算。"
+    CN = "LanguageConfig_GuideNote_Rules_Description3_CN|<Title:强化密仪>\n·选择一名唤醒体，可以查看其所需的材料、推荐编队以及推荐佩戴的命轮、密契，其所需材料根据当前已有材料和当前可到达的极限所计算。"
   },
   GuideNote_Rules_Description4 = {
     ID = "GuideNote_Rules_Description4"
@@ -12993,7 +13061,7 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   },
   FinalBoss_Tips1 = {
     ID = "FinalBoss_Tips1",
-    CN = "LanguageConfig_FinalBoss_Tips1_CN|全知的神明亦有不可抵御之物。使用钥令会导致让祂的意图切换，调整策略可以更有效的攻克！"
+    CN = "LanguageConfig_FinalBoss_Tips1_CN|全知的神明亦有不可抵御之物。使用钥令会导致祂的意图切换，调整策略可以更有效的攻克！"
   },
   FinalBoss_Tips2 = {
     ID = "FinalBoss_Tips2",
@@ -13094,6 +13162,10 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   AwakerSelectPreviewDetailTips = {
     ID = "AwakerSelectPreviewDetailTips",
     CN = "LanguageConfig_AwakerSelectPreviewDetailTips_CN|点击唤醒体查看详情"
+  },
+  DeathResistPercent = {
+    ID = "DeathResistPercent",
+    CN = "LanguageConfig_DeathResistPercent_CN|{s1}%%"
   },
   chaotype2_teamskill_name = {
     ID = "chaotype2_teamskill_name",
@@ -13409,6 +13481,214 @@ LanguageConfig_SummonAwakerFragment_CN|{s1}
   FavorSettleShowSourceTabAssist = {
     ID = "FavorSettleShowSourceTabAssist",
     CN = "LanguageConfig_FavorSettleShowSourceTabAssist_CN|助战加成"
+  },
+  GMNowVersionShow = {
+    ID = "GMNowVersionShow",
+    CN = "LanguageConfig_GMNowVersionShow_CN|{s1}版本： <color=#75ecff>{s2}</color>（{s3}）"
+  },
+  GMNowVersionShowDirty = {
+    ID = "GMNowVersionShowDirty",
+    CN = "LanguageConfig_GMNowVersionShowDirty_CN|（非最新）"
+  },
+  Monster_NewUnit6_N_Bless = {
+    ID = "Monster_NewUnit6_N_Bless",
+    CN = "LanguageConfig_Monster_NewUnit6_N_Bless_CN|「欢愉」的赐福，和骗子仙女的可不一样。"
+  },
+  Monster_NewUnit6_EndBoss_Bubble1 = {
+    ID = "Monster_NewUnit6_EndBoss_Bubble1",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Bubble1_CN|献上礼拜，献上宣誓……你们将葬身洪流！"
+  },
+  Monster_NewUnit6_EndBoss_Bubble2 = {
+    ID = "Monster_NewUnit6_EndBoss_Bubble2",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Bubble2_CN|宝物……都是我的……我的力量！"
+  },
+  Monster_NewUnit6_EndBoss_Bubble3 = {
+    ID = "Monster_NewUnit6_EndBoss_Bubble3",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Bubble3_CN|让我好好咀嚼你！"
+  },
+  Monster_NewUnit6_EndBoss_Bubble4 = {
+    ID = "Monster_NewUnit6_EndBoss_Bubble4",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Bubble4_CN|在我的腹中反省吧！"
+  },
+  Monster_NewUnit6_EndBoss_Bubble5 = {
+    ID = "Monster_NewUnit6_EndBoss_Bubble5",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Bubble5_CN|我的血肉，我的宝物，我的力量！！还给我，全部还给我！！"
+  },
+  Monster_NewUnit6_EndBoss_Broken1 = {
+    ID = "Monster_NewUnit6_EndBoss_Broken1",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Broken1_CN|恶魔之钥 严重损毁！"
+  },
+  Monster_NewUnit6_EndBoss_Broken2 = {
+    ID = "Monster_NewUnit6_EndBoss_Broken2",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Broken2_CN|公正之羽 严重损毁！"
+  },
+  Monster_NewUnit6_EndBoss_Broken3 = {
+    ID = "Monster_NewUnit6_EndBoss_Broken3",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Broken3_CN|必灭之眼 严重损毁！"
+  },
+  Monster_NewUnit6_EndBoss_Broken4 = {
+    ID = "Monster_NewUnit6_EndBoss_Broken4",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Broken4_CN|命运之丝 严重损毁！"
+  },
+  Monster_NewUnit6_EndBoss_Broken5 = {
+    ID = "Monster_NewUnit6_EndBoss_Broken5",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Broken5_CN|预见之镜 严重损毁！"
+  },
+  Monster_NewUnit6_EndBoss_Hurt1 = {
+    ID = "Monster_NewUnit6_EndBoss_Hurt1",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Hurt1_CN|恶魔之钥 受损！"
+  },
+  Monster_NewUnit6_EndBoss_Hurt2 = {
+    ID = "Monster_NewUnit6_EndBoss_Hurt2",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Hurt2_CN|公正之羽 受损！"
+  },
+  Monster_NewUnit6_EndBoss_Hurt3 = {
+    ID = "Monster_NewUnit6_EndBoss_Hurt3",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Hurt3_CN|必灭之眼 受损！"
+  },
+  Monster_NewUnit6_EndBoss_Hurt4 = {
+    ID = "Monster_NewUnit6_EndBoss_Hurt4",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Hurt4_CN|命运之丝 受损！"
+  },
+  Monster_NewUnit6_EndBoss_Hurt5 = {
+    ID = "Monster_NewUnit6_EndBoss_Hurt5",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Hurt5_CN|预见之镜 受损！"
+  },
+  Monster_NewUnit6_EndBoss_Name = {
+    ID = "Monster_NewUnit6_EndBoss_Name",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Name_CN|鲁@1·夏科@3"
+  },
+  Monster_NewUnit6_EndBoss_Tips1 = {
+    ID = "Monster_NewUnit6_EndBoss_Tips1",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Tips1_CN|敌人展开了极快的突袭！格挡敌人伤害来避免敌人积蓄力量吧！"
+  },
+  Monster_NewUnit6_EndBoss_Tips2 = {
+    ID = "Monster_NewUnit6_EndBoss_Tips2",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Tips2_CN|敌人夺取了强大宝物的力量！破坏宝物来稳住局势！"
+  },
+  Monster_NewUnit6_EndBoss_Tips3 = {
+    ID = "Monster_NewUnit6_EndBoss_Tips3",
+    CN = "LanguageConfig_Monster_NewUnit6_EndBoss_Tips3_CN|「引诱之果」的效果已被移除，但刺骨的寒冷也在弥漫…尽快终结这场战斗！"
+  },
+  Card_Select_Get_Unit7Resonance = {
+    ID = "Card_Select_Get_Unit7Resonance",
+    CN = "LanguageConfig_Card_Select_Get_Unit7Resonance_CN|消耗铭刻，选择召集一个势力。"
+  },
+  PvpRecoverHideBtnText = {
+    ID = "PvpRecoverHideBtnText",
+    CN = "LanguageConfig_PvpRecoverHideBtnText_CN|恢复"
+  },
+  StageMadnessDifficultTipsTitle = {
+    ID = "StageMadnessDifficultTipsTitle",
+    CN = "LanguageConfig_StageMadnessDifficultTipsTitle_CN|警告"
+  },
+  StageMadnessDifficultTipsContent = {
+    ID = "StageMadnessDifficultTipsContent",
+    CN = "LanguageConfig_StageMadnessDifficultTipsContent_CN|前路危机四伏，潜藏着人类难以匹敌之物\n准备万全，谨慎做出每一个抉择\n向那些勇于挑战黑暗与未知的人们致敬\n愿银钥指引前路"
+  },
+  Card_Select_Exhaust = {
+    ID = "Card_Select_Exhaust",
+    CN = "LanguageConfig_Card_Select_Exhaust_CN|请选择卡牌作为原料，投入坩埚"
+  },
+  PvpSpectateWaitTitle = {
+    ID = "PvpSpectateWaitTitle",
+    CN = "LanguageConfig_PvpSpectateWaitTitle_CN|观战"
+  },
+  PvpSpectateWaitTip = {
+    ID = "PvpSpectateWaitTip",
+    CN = "LanguageConfig_PvpSpectateWaitTip_CN|正在进入观赛…"
+  },
+  PvpSpectateExitBtn = {
+    ID = "PvpSpectateExitBtn",
+    CN = "LanguageConfig_PvpSpectateExitBtn_CN|退出观战"
+  },
+  PvpSpectateWatchingTip = {
+    ID = "PvpSpectateWatchingTip",
+    CN = "LanguageConfig_PvpSpectateWatchingTip_CN|观战中"
+  },
+  GuideNote_RecTeam_Text_Rec = {
+    ID = "GuideNote_RecTeam_Text_Rec",
+    CN = "LanguageConfig_GuideNote_RecTeam_Text_Rec_CN|参考编队"
+  },
+  GuideNote_RecTeam_Text_Rec_DailyChallenge = {
+    ID = "GuideNote_RecTeam_Text_Rec_DailyChallenge",
+    CN = "LanguageConfig_GuideNote_RecTeam_Text_Rec_DailyChallenge_CN|幻梦深潜使用率高"
+  },
+  GuideNote_RecTeam_Text_Rec_Abyss = {
+    ID = "GuideNote_RecTeam_Text_Rec_Abyss",
+    CN = "LanguageConfig_GuideNote_RecTeam_Text_Rec_Abyss_CN|融灾禁区使用率高"
+  },
+  GuideNote_ResExploration_Tag_First = {
+    ID = "GuideNote_ResExploration_Tag_First",
+    CN = "LanguageConfig_GuideNote_ResExploration_Tag_First_CN|首通"
+  },
+  GuideNote_ResExploration_Tag_Hide = {
+    ID = "GuideNote_ResExploration_Tag_Hide",
+    CN = "LanguageConfig_GuideNote_ResExploration_Tag_Hide_CN|隐藏"
+  },
+  GuideNote_ResExploration_Tag_Perfect = {
+    ID = "GuideNote_ResExploration_Tag_Perfect",
+    CN = "LanguageConfig_GuideNote_ResExploration_Tag_Perfect_CN|三星"
+  },
+  GuideNote_ResExploration_Tag_Achieve = {
+    ID = "GuideNote_ResExploration_Tag_Achieve",
+    CN = "LanguageConfig_GuideNote_ResExploration_Tag_Achieve_CN|成就"
+  },
+  GuideNote_ResSummary_Achievement = {
+    ID = "GuideNote_ResSummary_Achievement",
+    CN = "LanguageConfig_GuideNote_ResSummary_Achievement_CN|成就奖励"
+  },
+  GuideNote_ResSummary_Shop = {
+    ID = "GuideNote_ResSummary_Shop",
+    CN = "LanguageConfig_GuideNote_ResSummary_Shop_CN|商店兑换"
+  },
+  GuideNote_Recommend_Attributes = {
+    ID = "GuideNote_Recommend_Attributes",
+    CN = "LanguageConfig_GuideNote_Recommend_Attributes_CN|推荐属性："
+  },
+  Monster_NewUnit7_Nefraea_Tips1 = {
+    ID = "Monster_NewUnit7_Nefraea_Tips1",
+    CN = "LanguageConfig_Monster_NewUnit7_Nefraea_Tips1_CN|当心！未能格挡的伤害会附带命运裁断！"
+  },
+  Monster_NewUnit7_Nefraea_Bubble1 = {
+    ID = "Monster_NewUnit7_Nefraea_Bubble1",
+    CN = "LanguageConfig_Monster_NewUnit7_Nefraea_Bubble1_CN|无人能逃过命运的裁断——命运本身，也不例外。"
+  },
+  Monster_NewUnit7_Nefraea_Bubble2 = {
+    ID = "Monster_NewUnit7_Nefraea_Bubble2",
+    CN = "LanguageConfig_Monster_NewUnit7_Nefraea_Bubble2_CN|来吧，孩子们，牵起丝线——让这场盛大的悲剧开演！"
+  },
+  GuideNote_ResSummary_Infinity = {
+    ID = "GuideNote_ResSummary_Infinity",
+    CN = "LanguageConfig_GuideNote_ResSummary_Infinity_CN|无限"
+  },
+  CurrencyUnitWan = {
+    ID = "CurrencyUnitWan",
+    CN = "LanguageConfig_CurrencyUnitWan_CN|万"
+  },
+  CurrencyUnitYi = {
+    ID = "CurrencyUnitYi",
+    CN = "LanguageConfig_CurrencyUnitYi_CN|亿"
+  },
+  GuideNote_ResExploration_MainCopy = {
+    ID = "GuideNote_ResExploration_MainCopy",
+    CN = "LanguageConfig_GuideNote_ResExploration_MainCopy_CN|调查"
+  },
+  CurrencyUnitK = {
+    ID = "CurrencyUnitK",
+    CN = "LanguageConfig_CurrencyUnitK_CN|K"
+  },
+  CurrencyUnitM = {
+    ID = "CurrencyUnitM",
+    CN = "LanguageConfig_CurrencyUnitM_CN|M"
+  },
+  CurrencyUnitB = {
+    ID = "CurrencyUnitB",
+    CN = "LanguageConfig_CurrencyUnitB_CN|B"
+  },
+  TagRemaining = {
+    ID = "TagRemaining",
+    CN = "LanguageConfig_TagRemaining_CN|剩余"
   }
 })
 return LanguageConfig

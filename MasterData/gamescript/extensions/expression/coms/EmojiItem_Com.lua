@@ -26,8 +26,7 @@ end
 function EmojiItem_Com:UpdateRed()
   self:AddViewComponentOnce(self.ui.Com_RedDot_Daily, UICompRedDot, nil, nil, function()
     if self.data.uid ~= nil then
-      do return RedPointDataUtils.IsEmojiNew end
-      return RedPointDataUtils.IsEmojiNew, self.data.uid
+      return RedPointDataUtils.IsEmojiNew(self.data.uid)
     else
       return false
     end

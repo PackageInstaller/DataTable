@@ -41,8 +41,7 @@ function RailWayMO:GetRecommendLevel()
 end
 
 function RailWayMO:GetMaxProgress()
-  do return StageCfgUtils.GetMapBossEliteRailWayExp end
-  return StageCfgUtils.GetMapBossEliteRailWayExp, self.stageTid
+  return StageCfgUtils.GetMapBossEliteRailWayExp(self.stageTid)
 end
 
 return RailWayMO

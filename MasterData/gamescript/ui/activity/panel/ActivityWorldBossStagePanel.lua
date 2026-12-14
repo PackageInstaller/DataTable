@@ -14,8 +14,7 @@ function ActivityWorldBossStagePanel:_GetUIResCls()
 end
 
 function ActivityWorldBossStagePanel:GetStageTaskMap()
-  do return ActivityCfgUtils.GetStageTaskMap end
-  return ActivityCfgUtils.GetStageTaskMap, self.activityTid
+  return ActivityCfgUtils.GetStageTaskMap(self.activityTid)
 end
 
 function ActivityWorldBossStagePanel:OnBind(binder)
@@ -38,27 +37,23 @@ function ActivityWorldBossStagePanel:BindChallengeCount()
     if 0 ~= lmtCount then
       local countText = string.format("%d/%d", winCount, lmtCount)
       if lmtCount <= winCount then
-        do return LT.Textf, "DeepSeaInvasionDefensiveActiviityTips4", string.color(countText, "#FF0000") end
-        return LT.Textf, "DeepSeaInvasionDefensiveActiviityTips4", string.color(countText, "#FF0000")
+        return LT.Textf("DeepSeaInvasionDefensiveActiviityTips4", string.color(countText, "#FF0000"))
       else
-        do return LT.Textf, "DeepSeaInvasionDefensiveActiviityTips4" end
-        return LT.Textf, "DeepSeaInvasionDefensiveActiviityTips4", countText, string.color(countText, "#FF0000")
+        return LT.Textf("DeepSeaInvasionDefensiveActiviityTips4", countText)
       end
     end
   end)
   self.binder:BindToTextColorOld(self.ui.Text_Progress, function()
     local winCount, lmtCount = CopyDataUtils.GetStageGroupDailyWinCount(stageGroupId)
     if 0 ~= lmtCount and lmtCount <= winCount then
-      do return ColorUtils.GetColorHexCode, "UXWarning" end
-      return ColorUtils.GetColorHexCode, "UXWarning", cd.ColorType.Dark
+      return ColorUtils.GetColorHexCode("UXWarning", cd.ColorType.Dark)
     end
   end)
   if 0 == limitCount then
     self.binder:BindToRaw(function(binder, _, _)
       self:ShowProgress()
     end, function()
-      do return self.GetProgress end
-      return self.GetProgress, self
+      return self:GetProgress()
     end)
   end
 end

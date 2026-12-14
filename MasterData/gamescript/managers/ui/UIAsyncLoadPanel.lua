@@ -24,6 +24,10 @@ function UIAsyncLoadPanel:IsOpened()
   return self.___isOpened
 end
 
+function UIAsyncLoadPanel:IsLoading()
+  return self.___isOpened and self.panelInstance == nil
+end
+
 function UIAsyncLoadPanel:GetGameObject()
   return self.___gameObject
 end
@@ -39,11 +43,11 @@ function UIAsyncLoadPanel:Open(...)
 end
 
 function UIAsyncLoadPanel:_Open(...)
-  local uiCfg = UIAsyncUrls[self.___url]
   WaitingView.Instance:Show(self, WaitingView.Flag_LoadingView)
   self.___openParams = {
     ...
   }
+  self.panelInstance = nil
   self.___isOpened = true
   local uiCls = require("GameScript." .. self.___url)
   if not self.___isTempResourcedLoaded and uiCls.GetTempDependenciesResources then

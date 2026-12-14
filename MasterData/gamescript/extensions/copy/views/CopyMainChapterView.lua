@@ -379,8 +379,7 @@ function CopyMainChapterView:_GetCopyItemCls(stageGroupId)
 end
 
 function CopyMainChapterView:IsPrologueStageGroup(stageGroupId)
-  do return CopyDataUtils.IsPrologue end
-  return CopyDataUtils.IsPrologue, stageGroupId
+  return CopyDataUtils.IsPrologue(stageGroupId)
 end
 
 function CopyMainChapterView:_SetSelectGroupItemToCenter()

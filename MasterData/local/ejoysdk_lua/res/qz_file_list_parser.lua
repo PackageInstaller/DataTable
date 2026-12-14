@@ -108,8 +108,7 @@ local function get_default_file_list(cache_key)
     return qz_file_list_info.file_list
   end
   if qz_file_list_info.type == QZ_FILE_LIST_TYPE.GROUP then
-    do return get_group_file_list, cache_key end
-    return get_group_file_list, cache_key, "default"
+    return get_group_file_list(cache_key, "default")
   end
 end
 
@@ -121,8 +120,7 @@ function M.get_group_file_list(namespace, res_key, local_version, version, group
     return
   end
   if not groups or 0 == #groups or 1 == #groups and "default" == groups[1] then
-    do return get_default_file_list end
-    return get_default_file_list, cache_key, "get_group_file_list failed, file_list_cache is nil for namespace:" .. tostring(namespace) .. ", res_key:" .. tostring(res_key) .. ", local_version:" .. tostring(local_version) .. ", version:" .. tostring(version), tostring(namespace), ", res_key:", tostring(res_key), ", local_version:", tostring(local_version), ", version:", tostring(version), version, nil, nil, nil, nil
+    return get_default_file_list(cache_key)
   else
     local list_map = {}
     for _, group_name in ipairs(groups) do
@@ -177,17 +175,14 @@ function M.get_file_list(namespace, res_key, local_version, version, is_total)
   E.LOG.debug(TAG, "get file list, cache key is " .. tostring(cache_key) .. ", local_version:" .. tostring(local_version) .. ", version: " .. tostring(version) .. ", is_total: " .. tostring(is_total))
   if is_total then
     E.LOG.debug(TAG, "res_key is " .. tostring(real_res_key) .. ", get total file list")
-    do return get_total_file_list end
-    return get_total_file_list, cache_key, "res_key is " .. tostring(real_res_key) .. ", get total file list", tostring(real_res_key), ", get total file list", tostring(local_version), ", version: ", tostring(version), ", is_total: ", tostring(is_total), is_total
+    return get_total_file_list(cache_key)
   end
   if is_group_key then
     E.LOG.debug(TAG, "is group_key, res_key is " .. tostring(real_res_key) .. ", group_name is " .. tostring(group_name))
-    do return get_group_file_list, cache_key end
-    return get_group_file_list, cache_key, group_name, tostring(real_res_key), ", group_name is ", tostring(group_name), group_name, tostring(version), ", is_total: ", tostring(is_total), is_total
+    return get_group_file_list(cache_key, group_name)
   else
     E.LOG.debug(TAG, "not group_key, res_key is " .. tostring(real_res_key) .. ", cache_key is " .. tostring(cache_key))
-    do return get_default_file_list end
-    return get_default_file_list, cache_key, "not group_key, res_key is " .. tostring(real_res_key) .. ", cache_key is " .. tostring(cache_key), tostring(real_res_key), ", cache_key is ", tostring(cache_key), cache_key, tostring(version), ", is_total: ", tostring(is_total), is_total
+    return get_default_file_list(cache_key)
   end
 end
 
@@ -210,8 +205,7 @@ function M.get_file_list_cache(namespace, res_key, local_version, target_version
       return nil
     end
   end
-  do return M.get_file_list, namespace, res_key, local_version, target_version end
-  return M.get_file_list, namespace, res_key, local_version, target_version, is_total, tostring(index_info_file_cache_path), index_info_file_cache_path, target_version, list_content
+  return M.get_file_list(namespace, res_key, local_version, target_version, is_total)
 end
 
 function M.get_file_list_type(namespace, res_key, version)

@@ -1,11 +1,14 @@
 local AbyssChallengeView, Super = NewClass("AbyssChallengeView", BaseView)
 AbyssChallengeView.uiResCls = UI_Dungeous_Panel_Molten_OptimizedResource
 local TYPEOF_RectTransform = typeof(CS.UnityEngine.RectTransform)
+local AddClipToPlay = AnimatorUtils.AddClipToPlay
 
 function AbyssChallengeView:ctor(data)
   Super.ctor(self)
   self.data = data
   self.model = AbyssExtChallengeModel.Instance
+  self._isMadness = false
+  self._isNightmare = false
 end
 
 function AbyssChallengeView:OnBuildView()
@@ -15,6 +18,7 @@ end
 
 function AbyssChallengeView:OnEnterView()
   Super.OnEnterView(self)
+  self.uiAnimController = self.ui.uiNode:GetComponent(typeof(CS.Z1Client.UIAnimationController))
   self.model:UpdateData(self.data)
   self:_RefreshStageList()
   local firstSelectStageTid = self:_GetFirstSelectStageTid()
@@ -64,6 +68,7 @@ function AbyssChallengeView:_RefreshStageDetailUI()
     self:SetText(self.ui.Text_Cost_Num, showScore)
     self:SetText(self.ui.Text_Title, CopyDataUtils.GetStageGroupName(self.data.stageGroupTid))
     self:SetImage(self.ui.Image_D_Bg, stageConfig.Backgrand)
+    self:_RefreshDifficultyMask(curStageTid)
   end
   self:AddViewComponentOnce(self.ui.UI_Common_Melt_Disaster, UICompStageInitialStateBtn, curStageTid)
   self:_SetEmptyTeamShow()
@@ -73,6 +78,45 @@ function AbyssChallengeView:_RefreshStageDetailUI()
   self:_RefreshResetBtnShow()
   self:_RefreshExtraInfo()
   self:_RefreshRevivalMark()
+end
+
+function AbyssChallengeView:_RefreshDifficultyMask(curStageTid)
+  local level = CopyDataUtils.GetMadnessLevel(curStageTid)
+  local isMadness = level == CommonDefine.MadnessLevel.Madness
+  local isNightmare = level == CommonDefine.MadnessLevel.Nightmare
+  if isMadness == self._isMadness and isNightmare == self._isNightmare then
+    return
+  end
+  local clipsToPlay = ""
+  if isMadness ~= self._isMadness then
+    clipsToPlay = AddClipToPlay(clipsToPlay, isMadness and "UI_Dungeous_Panel_Molten_Nightmare_Open" or "UI_Dungeous_Panel_Molten_Nightmare_Close")
+  end
+  if isNightmare ~= self._isNightmare then
+    clipsToPlay = AddClipToPlay(clipsToPlay, isNightmare and "UI_Dungeous_Panel_Molten_Difficulty_Open" or "UI_Dungeous_Panel_Molten_Difficulty_Close")
+  end
+  self._isMadness = isMadness
+  self._isNightmare = isNightmare
+  if isMadness then
+    self:SetActive(self.ui.bg_Nightmare, true)
+  end
+  if isNightmare then
+    self:SetActive(self.ui.bg_Difficulty, true)
+  end
+  if not self.uiAnimController or "" == clipsToPlay then
+    self:SetActive(self.ui.bg_Nightmare, isMadness)
+    self:SetActive(self.ui.bg_Difficulty, isNightmare)
+    return
+  end
+  self.uiAnimController:ClearCompleteCb()
+  self.uiAnimController:StopPlayableGraph()
+  self.uiAnimController:PlayMultiState(clipsToPlay, function()
+    if not self._isMadness then
+      self:SetActive(self.ui.bg_Nightmare, false)
+    end
+    if not self._isNightmare then
+      self:SetActive(self.ui.bg_Difficulty, false)
+    end
+  end)
 end
 
 function AbyssChallengeView:_RefreshExtraInfo()
@@ -157,8 +201,7 @@ function AbyssChallengeView:_CreateRelicTableView()
     end
     return #self.initRelicList
   end, function(view, index)
-    do return self._RelicCellAtIndex, self, view end
-    return self._RelicCellAtIndex, self, view, index
+    return self:_RelicCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -189,8 +232,7 @@ function AbyssChallengeView:_CreateMonsterTableView()
     end
     return #self.monsterTidList
   end, function(view, index)
-    do return self._MonsterCellAtIndex, self, view end
-    return self._MonsterCellAtIndex, self, view, index
+    return self:_MonsterCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -234,8 +276,7 @@ function AbyssChallengeView:_CreatePassedAwakerTableView()
     end
     return #self.passedAwakerDataList
   end, function(view, index)
-    do return self._AwakerCellAtIndex, self, view, index end
-    return self._AwakerCellAtIndex, self, view, index, false
+    return self:_AwakerCellAtIndex(view, index, false)
   end, function()
     return width, height
   end)
@@ -250,8 +291,7 @@ function AbyssChallengeView:_CreateExtraAwakerTableView()
     end
     return #self.extraAwakerDataList
   end, function(view, index)
-    do return self._AwakerCellAtIndex, self, view, index end
-    return self._AwakerCellAtIndex, self, view, index, true
+    return self:_AwakerCellAtIndex(view, index, true)
   end, function()
     return width, height
   end)
@@ -316,8 +356,7 @@ function AbyssChallengeView:_CreateStageTableView()
     end
     return #self.stageList
   end, function(view, index)
-    do return self._StageCellAtIndex, self, view end
-    return self._StageCellAtIndex, self, view, index
+    return self:_StageCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -469,7 +508,7 @@ function AbyssChallengeView:OnClickClose()
 end
 
 function AbyssChallengeView:_OnClickCreation()
-  UIManager.Instance:Reopen(Urls.MainCopyRelicGroupPanel, self.model:GetCurSelectStageTid())
+  UIManager.Instance:Reopen(Urls.CopyRelicGroupView, self.model:GetCurSelectStageTid())
 end
 
 function AbyssChallengeView:_OnClickStageInitialState()

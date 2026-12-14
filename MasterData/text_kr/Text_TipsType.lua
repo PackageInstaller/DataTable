@@ -103,16 +103,16 @@ local Text_TipsType = readonly({
     Text = "캐릭터 데이터 오류"
   },
   TipsType_10006_Desc = {
-    Text = "깨어남체 데이터를 찾을 수 없습니다."
+    Text = "각성체 데이터를 찾을 수 없습니다."
   },
   TipsType_10007_Desc = {
-    Text = "깨어남체가 최대 레벨에 도달했습니다."
+    Text = "각성체가 최대 레벨에 도달했습니다."
   },
   TipsType_10008_Desc = {
     Text = "과제 점수가 부족합니다."
   },
   TipsType_10009_Desc = {
-    Text = "깨어남체가 최대 레벨에 도달하지 않아 영혼 깨어남을 활성화할 수 없습니다."
+    Text = "각성체가 최대 레벨에 도달하지 않아 영혼 각성을 활성화할 수 없습니다."
   },
   TipsType_100100_Desc = {
     Text = "현재 최신 버전 업데이트가 존재합니다. 자동 업데이트가 되지 않을 경우, Steam을 재시작한 후 업데이트를 확인해 주세요."
@@ -122,7 +122,7 @@ local Text_TipsType = readonly({
     Text = "업데이트 알림"
   },
   TipsType_10010_Desc = {
-    Text = "영혼 깨어남 완료"
+    Text = "영혼 각성 완료"
   },
   TipsType_10011_Desc = {
     Text = "현재 생성된 캐릭터가 없습니다."
@@ -296,25 +296,25 @@ local Text_TipsType = readonly({
     Text = "공명 입자가 부족합니다."
   },
   TipsType_10068_Desc = {
-    Text = "영혼 깨어남이 완료되었으니 \n다시 영혼 깨어남을 활성화할 수 없습니다."
+    Text = "영혼 각성이 완료되었으니 \n다시 영혼 각성을 활성화할 수 없습니다."
   },
   TipsType_10069_Desc = {
-    Text = "영혼 깨어남에 필요한 재료가 부족합니다."
+    Text = "영혼 각성에 필요한 재료가 부족합니다."
   },
   TipsType_10070_Desc = {
-    Text = "깨어남체 업그레이드에 필요한 재료가 부족합니다"
+    Text = "각성체 업그레이드에 필요한 재료가 부족합니다"
   },
   TipsType_10071_Desc = {
-    Text = "깨어남체 업그레이드에 필요한 금권이 부족합니다."
+    Text = "각성체 업그레이드에 필요한 금권이 부족합니다."
   },
   TipsType_10072_Desc = {
-    Text = "깨어남체 업그레이드에 필요한 금권이 부족합니다."
+    Text = "각성체 업그레이드에 필요한 금권이 부족합니다."
   },
   TipsType_10073_Desc = {
-    Text = "깨어남체 스킬이 없습니다."
+    Text = "각성체 스킬이 없습니다."
   },
   TipsType_10074_Desc = {
-    Text = "깨어남체 스킬이 아직 해제되지 않았습니다."
+    Text = "각성체 스킬이 아직 해제되지 않았습니다."
   },
   TipsType_10075_Desc = {
     Text = "소환에 필요한 ‘은심’이 부족합니다."
@@ -341,10 +341,10 @@ local Text_TipsType = readonly({
     Text = "화폐가 부족하여 업그레이드할 수 없습니다."
   },
   TipsType_10083_Desc = {
-    Text = "깨어남체 연결률이 최대 레벨에 도달했습니다."
+    Text = "각성체 연결률이 최대 레벨에 도달했습니다."
   },
   TipsType_10084_Desc = {
-    Text = "해당 깨어남체는 동원 정신이 부족합니다."
+    Text = "해당 각성체는 동원 정신이 부족합니다."
   },
   TipsType_10085_Desc = {
     Text = "업그레이드 경로에 캐릭터 ID가 설정되지 않았습니다."
@@ -404,7 +404,7 @@ local Text_TipsType = readonly({
     Text = "업그레이드/건축에 필요한 아이템이 부족합니다."
   },
   TipsType_10104_Desc = {
-    Text = "해당 위치에 이미 깨어남체가 있어, 입주할 수 없습니다."
+    Text = "해당 위치에 이미 각성체가 있어, 입주할 수 없습니다."
   },
   TipsType_10105_Desc = {
     Text = "아이템 합성에 필요한 다른 아이템이 부족합니다."
@@ -416,7 +416,7 @@ local Text_TipsType = readonly({
     Text = "합성 아이템이 해제되지 않았습니다."
   },
   TipsType_10108_Desc = {
-    Text = "서버 연결 실타래패, 네트워크를 확인한 후 다시 시도해 주세요"
+    Text = "서버 연결 실패, 네트워크를 확인한 후 다시 시도해 주세요"
   },
   TipsType_10109_Desc = {
     Text = "해당 캠프의 기능은 이미 선택되어 있어, 다시 선택할 수 없습니다."
@@ -431,10 +431,10 @@ local Text_TipsType = readonly({
     Text = "전용 카드는 변화가 없어서 전환할 수 없습니다."
   },
   TipsType_10113_Desc = {
-    Text = "전용 카드 전환 실타래패했습니다."
+    Text = "전용 카드 전환 실패했습니다."
   },
   TipsType_10114_Desc = {
-    Text = "깨어남체 {s1} 획득"
+    Text = "각성체 {s1} 획득"
   },
   TipsType_10115_Desc = {
     Text = "중복으로 획득한 {s1}이(가) {s2}{s3}(으)로 전환되었습니다."
@@ -470,7 +470,7 @@ local Text_TipsType = readonly({
     Text = "건물 Tid {s1}에 관련 설정이 없는지 확인하세요."
   },
   TipsType_10126_Desc = {
-    Text = "건물 Tid {s1}의 실타래제 등급은 {s2}이며, 설정된 등급은 {s3}입니다."
+    Text = "건물 Tid {s1}의 실제 등급은 {s2}이며, 설정된 등급은 {s3}입니다."
   },
   TipsType_10127_Desc = {
     Text = "건물 유형 설정을 찾을 수 없습니다."
@@ -485,16 +485,16 @@ local Text_TipsType = readonly({
     Text = "제거 성공"
   },
   TipsType_10131_Desc = {
-    Text = "‘메노핀’ × {s1} 추가 성공"
+    Text = "「린피테이프」× {s1} 추가 성공"
   },
   TipsType_10132_Desc = {
     Text = "수리 완료"
   },
   TipsType_10133_Desc = {
-    Text = "GM 아이템 추가 시 아이템 이름 [\"..arg1..\"]에 해당하는 아이템을 찾을 수 없습니다."
+    Text = "GM 아이템 추가: 아이템명 【{s1}】에 해당하는 아이템을 찾지 못했습니다."
   },
   TipsType_10134_Desc = {
-    Text = "이벤트 [“..arg1..”]가 존재하지 않습니다."
+    Text = "이벤트 【{s1}】이(가) 존재하지 않습니다."
   },
   TipsType_10135_Desc = {
     Text = "현재: {s1}을 누르세요."
@@ -509,7 +509,7 @@ local Text_TipsType = readonly({
     Text = "서버 시간 수정 성공"
   },
   TipsType_10139_Desc = {
-    Text = "서버 시간 조정 실타래패"
+    Text = "서버 시간 조정 실패"
   },
   TipsType_10140_Desc = {
     Text = "건물 총 수: 17\n이 임시 버전에서는 일부 건물만 사용할 수 있습니다"
@@ -570,7 +570,7 @@ local Text_TipsType = readonly({
     Text = "행동력 부족"
   },
   TipsType_10160_Desc = {
-    Text = "해당하는 깨어남체가 없습니다."
+    Text = "해당하는 각성체가 없습니다."
   },
   TipsType_10161_Desc = {
     Text = "남은 횟수가 부족합니다."
@@ -609,7 +609,7 @@ local Text_TipsType = readonly({
     Text = "변화 성공"
   },
   TipsType_10173_Desc = {
-    Text = "클립보드에 복사되었습니다."
+    Text = "대결이 클립보드에 복사되었습니다."
   },
   TipsType_10174_Desc = {
     Text = "명령 카드를 획득했습니다."
@@ -715,7 +715,7 @@ local Text_TipsType = readonly({
     Text = "영혼의 닻이 부족하여, 강화할 수 없습니다."
   },
   TipsType_10209_Desc = {
-    Text = "{s1}가 {s2} 레벨에 도달해야 영혼 깨어남을 수행할 수 있습니다."
+    Text = "{s1}가 {s2} 레벨에 도달해야 영혼 각성을 수행할 수 있습니다."
   },
   TipsType_10210_Desc = {
     Text = "‘{s1}’ 부족"
@@ -739,10 +739,10 @@ local Text_TipsType = readonly({
     Text = "영지 약제가 증가했습니다."
   },
   TipsType_10217_Desc = {
-    Text = "영혼 깨어남 최대치에 도달했습니다."
+    Text = "영혼 각성 최대치에 도달했습니다."
   },
   TipsType_10218_Desc = {
-    Text = "업그레이드 실타래패"
+    Text = "업그레이드 실패"
   },
   TipsType_10219_Desc = {
     Text = "아이템이 부족하여 업그레이드할 수 없습니다."
@@ -773,7 +773,7 @@ local Text_TipsType = readonly({
     Text = "영혼의 닻이 부족하여, 강화할 수 없습니다."
   },
   TipsType_10230_Desc = {
-    Text = "해당 영역의 깨어남체를 보유하지 않아 선택할 수 없습니다."
+    Text = "해당 영역의 각성체를 보유하지 않아 선택할 수 없습니다."
   },
   TipsType_10231_Desc = {
     Text = "파티 편성"
@@ -897,7 +897,7 @@ local Text_TipsType = readonly({
   },
   TipsType_10271_Desc = {Text = "확인"},
   TipsType_10272_Desc = {
-    Text = "서버가 아직 열리지 않았습니다. 나중에 다시 시도해 주세요."
+    Text = "서버가 아직 오픈되지 않았습니다. 잠시 후 다시 시도해 주세요."
   },
   TipsType_10273_Desc = {
     Text = "조작 성공"
@@ -1005,7 +1005,7 @@ local Text_TipsType = readonly({
     Text = "(HP가 <Negative:10%%> 감소합니다.)"
   },
   TipsType_10308_Desc = {
-    Text = "매 턴 종료 시, 현재 보호 스택 수와 동일한 <BuffTipBlock:실타래드> 값을 획득합니다. 피해를 받을 때마다 보호가 <BuffTip:1>스택 감소합니다."
+    Text = "매 턴 종료 시, 현재 보호 스택 수와 동일한 <BuffTipBlock:실드> 값을 획득합니다. 피해를 받을 때마다 보호가 <BuffTip:1>스택 감소합니다."
   },
   TipsType_10309_Desc = {
     Text = "다중 보호"
@@ -1023,17 +1023,17 @@ local Text_TipsType = readonly({
     Text = "동일한 레벨의 전용 카드를 선택하여 전환해 주세요."
   },
   TipsType_10314_Desc = {
-    Text = "깨어남체 영혼 깨어남이 2급 달성 시 해당 방향 해제"
+    Text = "각성체 영혼 각성이 2급 달성 시 해당 방향 해제"
   },
   TipsType_10315_Desc = {
-    Text = "깨어남체 영혼 깨어남이 3급 달성 시 해당 방향 해제"
+    Text = "각성체 영혼 각성이 3급 달성 시 해당 방향 해제"
   },
   TipsType_10316_Desc = {Text = "현재"},
   TipsType_10317_Desc = {
-    Text = "모든 깨어남체의 스킬이 잠겨 있어 충전할 수 없습니다."
+    Text = "모든 각성체의 스킬이 잠겨 있어 충전할 수 없습니다."
   },
   TipsType_10318_Desc = {
-    Text = "모든 깨어남체 스킬의 에너지가 가득 찼습니다."
+    Text = "모든 각성체 스킬의 에너지가 가득 찼습니다."
   },
   TipsType_10319_Desc = {Text = "사용됨"},
   TipsType_10320_Desc = {
@@ -1065,13 +1065,13 @@ local Text_TipsType = readonly({
     Text = "현재 HP 최대치가 최대 HP의 50% 미만입니다. 주의하시기 바랍니다."
   },
   TipsType_10330_Desc = {
-    Text = "깨어남체의 존재를 유지하는 에너지입니다. 피해를 받으면 HP가 줄어들고, HP가 0이 되면 조사가 실타래패합니다."
+    Text = "각성체의 존재를 유지하는 에너지입니다. 피해를 받으면 HP가 줄어들고, HP가 0이 되면 조사가 실패합니다."
   },
   TipsType_10331_Desc = {
-    Text = "깨어남체의 공격 강도를 나타냅니다. 힘이 강할수록 명령 카드를 사용 시 적에게 입히는 피해가 증가합니다."
+    Text = "각성체의 공격 강도를 나타냅니다. 힘이 강할수록 명령 카드를 사용 시 적에게 입히는 피해가 증가합니다."
   },
   TipsType_10332_Desc = {
-    Text = "깨어남체의 방어 능력을 나타냅니다. 경계가 높을수록 명령 카드 사용 시 획득하는 실타래드가 많아집니다."
+    Text = "각성체의 방어 능력을 나타냅니다. 경계가 높을수록 명령 카드 사용 시 획득하는 실드가 많아집니다."
   },
   TipsType_10333_Desc = {
     Text = "아무 곳이나 클릭하여 계속하기"
@@ -1101,7 +1101,7 @@ local Text_TipsType = readonly({
     Text = "<Positive:호감도:>"
   },
   TipsType_10342_Desc = {
-    Text = "깨어남체와의 감정적 연결을 나타냅니다. 호감도가 깊어지면 깨어남체를 더욱 깊이 이해할 수 있습니다."
+    Text = "각성체와의 감정적 연결을 나타냅니다. 호감도가 깊어지면 각성체를 더욱 깊이 이해할 수 있습니다."
   },
   TipsType_10343_Desc = {
     Text = "<Positive:현재 레벨:> {s1}"
@@ -1119,7 +1119,7 @@ local Text_TipsType = readonly({
     Text = "<Positive:카드 세트 레벨:>"
   },
   TipsType_10348_Desc = {
-    Text = "해당 영역의 지정된 수의 깨어남체가 특정 호감도 등급에 도달하면 기본 카드 세트를 업그레이드할 수 있습니다."
+    Text = "해당 영역의 지정된 수의 각성체가 특정 호감도 등급에 도달하면 기본 카드 세트를 업그레이드할 수 있습니다."
   },
   TipsType_10349_Desc = {
     Text = "<Positive:업그레이드 내용:>"
@@ -1143,7 +1143,7 @@ local Text_TipsType = readonly({
     Text = "배척도가 {s1}에 도달했습니다. 비경이 당신을 지켜보고 있습니다."
   },
   TipsType_10356_Desc = {
-    Text = "영혼 깨어남 1"
+    Text = "영혼 각성 1"
   },
   TipsType_10357_Desc = {
     Text = "해당 스킬 숙달"
@@ -1252,10 +1252,10 @@ local Text_TipsType = readonly({
     Text = "이번 전투에서 스태미나 {s1}을(를) 소모합니다."
   },
   TipsType_10393_Desc = {
-    Text = "깨어남체 에너지가 가득 차서 더 이상 강화할 수 없습니다."
+    Text = "각성체 에너지가 가득 차서 더 이상 강화할 수 없습니다."
   },
   TipsType_10394_Desc = {
-    Text = "모든 깨어남체의 에너지가 상승되었습니다."
+    Text = "모든 각성체의 에너지가 상승되었습니다."
   },
   TipsType_10395_Desc = {
     Text = "‘눈’을 사용하여 해제해야 합니다."
@@ -1264,7 +1264,7 @@ local Text_TipsType = readonly({
     Text = "성공적으로 각인되었습니다."
   },
   TipsType_10397_Desc = {
-    Text = "{s1} 깨어남체가 배치되었습니다. 파티에 {s2} 영역 특성이 부여됩니다."
+    Text = "{s1} 각성체가 배치되었습니다. 파티에 {s2} 영역 특성이 부여됩니다."
   },
   TipsType_10398_Desc = {
     Text = "파티는 중립이 되며 어떠한 영역 특성도 가지지 않습니다."
@@ -1282,7 +1282,7 @@ local Text_TipsType = readonly({
     Text = "{s1}을(를) 획득하셨습니다"
   },
   TipsType_10406_Desc = {
-    Text = "배치한 깨어남체가 최대 수량에 도달했습니다."
+    Text = "배치한 각성체가 최대 수량에 도달했습니다."
   },
   TipsType_10407_Desc = {
     Text = "해당 황금탑은 도전할 수 없습니다."
@@ -1291,10 +1291,10 @@ local Text_TipsType = readonly({
     Text = "해당 황금탑은 아직 해제되지 않았습니다. - 지정된 조사 던전을 완료해 주세요."
   },
   TipsType_10409_Desc = {
-    Text = "출전시킬 깨어남체를 선택해 주세요."
+    Text = "출전시킬 각성체를 선택해 주세요."
   },
   TipsType_10410_Desc = {
-    Text = "깨어남체가 파견 미션을 열심히 수행 중입니다. 나중에 다시 와서 수령해 주세요."
+    Text = "각성체가 파견 미션을 열심히 수행 중입니다. 나중에 다시 와서 수령해 주세요."
   },
   TipsType_10411_Desc = {
     Text = "장미 금권 {s1} 개 수령 완료"
@@ -1315,7 +1315,7 @@ local Text_TipsType = readonly({
     Text = "도전할 상대가 없습니다."
   },
   TipsType_10417_Desc = {
-    Text = "배치할 깨어남체를 선택하세요."
+    Text = "배치할 각성체를 선택하세요."
   },
   TipsType_10418_Desc = {
     Text = "영지 약제가 부족하여 레벨을 상승시킬 수 없습니다."
@@ -1324,7 +1324,7 @@ local Text_TipsType = readonly({
     Text = "최대 레벨에 도달했습니다"
   },
   TipsType_10420_Desc = {
-    Text = "깨어남체 미개방"
+    Text = "각성체 미개방"
   },
   TipsType_10421_Desc = {
     Text = "즐겨찾기 해제 성공"
@@ -1363,7 +1363,7 @@ local Text_TipsType = readonly({
     Text = "증표 구매 횟수가 부족합니다."
   },
   TipsType_10433_Desc = {
-    Text = "영혼 깨어남 등급이 최대치에 도달했습니다."
+    Text = "영혼 각성 등급이 최대치에 도달했습니다."
   },
   TipsType_10434_Desc = {
     Text = "「{s1}」이(가) 부족합니다"
@@ -1387,13 +1387,13 @@ local Text_TipsType = readonly({
     Text = "오늘 ‘메노핀’ 구매 가능 횟수를 초과했습니다."
   },
   TipsType_10441_Desc = {
-    Text = "깨어남체 파편이 부족합니다."
+    Text = "각성체 파편이 부족합니다."
   },
   TipsType_10442_Desc = {
-    Text = "영혼 깨어남점이 활성화되었습니다."
+    Text = "영혼 각성점이 활성화되었습니다."
   },
   TipsType_10443_Desc = {
-    Text = "영혼 깨어남점이 활성화되지 않았습니다."
+    Text = "영혼 각성점이 활성화되지 않았습니다."
   },
   TipsType_10444_Desc = {
     Text = "‘메노핀’ × {s1} 구매 성공"
@@ -1417,7 +1417,7 @@ local Text_TipsType = readonly({
     Text = "스킬 레벨이 최대치에 도달했습니다."
   },
   TipsType_10451_Desc = {
-    Text = "깨어남체 승격 등급이 부족합니다."
+    Text = "각성체 승격 등급이 부족합니다."
   },
   TipsType_10452_Desc = {
     Text = "스킬 업그레이드 재료가 부족합니다."
@@ -1435,7 +1435,7 @@ local Text_TipsType = readonly({
     Text = "테스트 버전에서는 각 충전 항목에 대해 최대 1회만 충전 가능합니다."
   },
   TipsType_10457_Desc = {
-    Text = "해당 깨어남체 본원 강림이 쿨다운 중입니다. 다음 턴에 발동하세요."
+    Text = "해당 각성체 본원 강림이 쿨다운 중입니다. 다음 턴에 발동하세요."
   },
   TipsType_10458_Desc = {
     Text = "충전 설정표에 해당하는 설정이 없습니다."
@@ -1567,10 +1567,10 @@ local Text_TipsType = readonly({
     Text = "도전 미개방"
   },
   TipsType_10502_Desc = {
-    Text = "현재 깨어남체는 {s1}의 다른 스테이지에서 도전했으므로 다시 출전할 수 없습니다."
+    Text = "현재 각성체는 {s1}의 다른 스테이지에서 도전했으므로 다시 출전할 수 없습니다."
   },
   TipsType_10503_Desc = {
-    Text = "배치된 깨어남체가 4명 미만이어서 도전할 수 없습니다."
+    Text = "배치된 각성체가 4명 미만이어서 도전할 수 없습니다."
   },
   TipsType_10504_Desc = {
     Text = "조사 작전 3-7 완료 시 해제"
@@ -1627,28 +1627,28 @@ local Text_TipsType = readonly({
     Text = "파티 이름의 길이는 8자를 초과할 수 없습니다."
   },
   TipsType_10522_Desc = {
-    Text = "파티 내 깨어남체 수가 {s1}개 부족하여 조사를 진행할 수 없습니다."
+    Text = "파티 내 각성체 수가 {s1}개 부족하여 조사를 진행할 수 없습니다."
   },
   TipsType_10523_Desc = {
-    Text = "해당 깨어남체는 이미 무광의 영역 해당 층의 다른 비경에서 전투에 참여했습니다."
+    Text = "해당 각성체는 이미 무광의 영역 해당 층의 다른 비경에서 전투에 참여했습니다."
   },
   TipsType_10524_Desc = {
-    Text = "파티에 이미 두 개의 다른 영역의 깨어남체가 존재합니다. 다른 영역의 깨어남체를 선택할 수 없습니다."
+    Text = "파티에 이미 두 개의 다른 영역의 각성체가 존재합니다. 다른 영역의 각성체를 선택할 수 없습니다."
   },
   TipsType_10525_Desc = {
-    Text = "깨어남체를 하나 선택해 주세요."
+    Text = "각성체를 하나 선택해 주세요."
   },
   TipsType_10526_Desc = {
-    Text = "더 이상 깨어남체를 선택할 수 없습니다"
+    Text = "더 이상 각성체를 선택할 수 없습니다"
   },
   TipsType_10527_Desc = {
-    Text = "육성 주의: 환몽 심잠에서는, 깨어남체의 레벨 및 스킬 레벨이 모두 레벨1로 조정됩니다."
+    Text = "육성 주의: 환몽 심잠에서는, 각성체의 레벨 및 스킬 레벨이 모두 레벨1로 조정됩니다."
   },
   TipsType_10528_Desc = {
     Text = "파티 이름은 비어 있을 수 없습니다."
   },
   TipsType_10529_Desc = {
-    Text = "파티에 지친 깨어남체가 있어 더 이상 전투를 진행할 수 없습니다."
+    Text = "파티에 지친 각성체가 있어 더 이상 전투를 진행할 수 없습니다."
   },
   TipsType_10530_Desc = {
     Text = "우편함 내 첨부 아이템을 모두 수령하였습니다."
@@ -1717,7 +1717,7 @@ local Text_TipsType = readonly({
     Text = "{s1}의 레벨과 스킬 레벨이 영지 증폭기에서 제공하는 레벨을 초과했습니다. 사용할 수 없습니다."
   },
   TipsType_10552_Desc = {
-    Text = "깨어남체 레벨과 스킬 레벨이 영지 증폭기에서 제공하는 레벨을 초과했습니다. 사용할 수 없습니다."
+    Text = "각성체 레벨과 스킬 레벨이 영지 증폭기에서 제공하는 레벨을 초과했습니다. 사용할 수 없습니다."
   },
   TipsType_10553_Desc = {
     Text = "기대해 주세요."
@@ -1735,7 +1735,7 @@ local Text_TipsType = readonly({
     Text = "이미 해당 유물을 보유 중입니다. 중복으로 획득할 수 없습니다."
   },
   TipsType_10558_Desc = {
-    Text = "시스템 클립보드의 내용을 가져와 <긍정: [붙여넣기]>를 진행합니다. 계속하시겠습니까?"
+    Text = "시스템 클립보드의 내용을 가져와 <Positive:【붙여넣기】>합니다.\n진행하시겠습니까?"
   },
   TipsType_10558_LeftBtnDesc = {Text = "취소"},
   TipsType_10558_RightBtnDesc = {Text = "확인"},
@@ -1765,10 +1765,10 @@ local Text_TipsType = readonly({
     Text = "은심 통신에 문제가 발생했습니다. 네트워크를 확인하고 다시 시도해 주세요. ({s1})"
   },
   TipsType_10566_Desc = {
-    Text = "은심 통신에 이상이 있습니다. 잠시 후 다시 시도해 주세요. ({s1})"
+    Text = "은심 통신 이상, 잠시 후 다시 시도해 주세요({s1})"
   },
   TipsType_10567_Desc = {
-    Text = "서버 정보 로딩 실타래패! {s1}"
+    Text = "서버 정보 로딩 실패! {s1}"
   },
   TipsType_10568_Desc = {
     Text = "먼저 서버를 선택해 주세요."
@@ -1790,13 +1790,13 @@ local Text_TipsType = readonly({
     Text = "업그레이드 성공"
   },
   TipsType_10575_Desc = {
-    Text = "해당 깨어남체 교체 불가"
+    Text = "해당 각성체 교체 불가"
   },
   TipsType_10576_Desc = {
     Text = "해당 위치 배치 불가"
   },
   TipsType_10577_Desc = {
-    Text = "깨어남체 수가 부족하여 도전이 불가능합니다"
+    Text = "각성체 수가 부족하여 도전이 불가능합니다"
   },
   TipsType_10578_Desc = {
     Text = "다음 스테이지 미개방"
@@ -1856,7 +1856,7 @@ local Text_TipsType = readonly({
     Text = "특성 활성화"
   },
   TipsType_10596_Desc = {
-    Text = "해당 깨어남체를 아직 보유하고 있지 않습니다."
+    Text = "해당 각성체를 아직 보유하고 있지 않습니다."
   },
   TipsType_10597_Desc = {
     Text = "강화할 수 있는 명륜이 없습니다."
@@ -1973,7 +1973,7 @@ local Text_TipsType = readonly({
   TipsType_10626_RightBtnDesc = {Text = "확인"},
   TipsType_10626_Title = {Text = "알림"},
   TipsType_10628_Desc = {
-    Text = "새 이름은 현재 이름과 중복될 수 없습니다."
+    Text = "변경할 이름은 현재 이름과 같을 수 없습니다."
   },
   TipsType_10629_Desc = {
     Text = "{s1}~{s2}개의 문자를 입력하세요."
@@ -2018,7 +2018,7 @@ local Text_TipsType = readonly({
     Text = "비어 있는 비밀 계약 슬롯이 없습니다. 장비를 해제한 후 다시 시도해 주세요."
   },
   TipsType_10640_Desc = {
-    Text = "해당 깨어남체에 장착한 비밀 계약을 모두 해제하시겠습니까?"
+    Text = "해당 각성체에 장착한 비밀 계약을 모두 해제하시겠습니까?"
   },
   TipsType_10640_LeftBtnDesc = {Text = "취소"},
   TipsType_10640_RightBtnDesc = {Text = "확인"},
@@ -2056,7 +2056,7 @@ local Text_TipsType = readonly({
     Text = "현재 파견 가능한 수량이 최대치에 도달했습니다."
   },
   TipsType_10650_Desc = {
-    Text = "현재 해제된 SSR 깨어남체가 없습니다."
+    Text = "현재 해제된 SSR 각성체가 없습니다."
   },
   TipsType_10651_Desc = {
     Text = "일정 수량에 도달해야 사용할 수 있습니다."
@@ -2071,7 +2071,7 @@ local Text_TipsType = readonly({
     Text = "장착한 SSR 명륜의 추가 중첩가 12에 도달하면, SSR 명륜을 동시에 2개 장착할 수 있습니다."
   },
   TipsType_10703_Desc = {
-    Text = "깨어남체에 이미 동일한 명륜이 장착되어 있어 장착할 수 없습니다."
+    Text = "각성체에 이미 동일한 명륜이 장착되어 있어 장착할 수 없습니다."
   },
   TipsType_10704_Desc = {
     Text = "비밀 계약 레벨이 최대치에 도달했습니다."
@@ -2086,7 +2086,7 @@ local Text_TipsType = readonly({
     Text = "전승 재료 부족"
   },
   TipsType_10708_Desc = {
-    Text = "깨어남체 승격 {s1}단계 후 오픈"
+    Text = "각성체 승격 {s1}단계 후 오픈"
   },
   TipsType_10709_Desc = {
     Text = "「{s1}」이(가) 부족합니다"
@@ -2126,13 +2126,13 @@ local Text_TipsType = readonly({
     Text = "2배속으로 전환되었습니다."
   },
   TipsType_10722_Desc = {
-    Text = "대학 입구가 혼잡합니다. 잠시 후 다시 시도해 주세요."
+    Text = "캠퍼스 입구가 혼잡합니다. 잠시 후 다시 시도해 주세요."
   },
   TipsType_10723_Desc = {
     Text = "저장 성공"
   },
   TipsType_10724_Desc = {
-    Text = "저장에 실타래패했습니다. 앨범 권한이 없거나 저장 공간이 부족합니다."
+    Text = "저장에 실패했습니다. 앨범 권한이 없거나 저장 공간이 부족합니다."
   },
   TipsType_10725_Desc = {
     Text = "재료가 부족합니다."
@@ -2141,7 +2141,7 @@ local Text_TipsType = readonly({
     Text = "카드를 선택하세요."
   },
   TipsType_10727_Desc = {
-    Text = "해당 깨어남체는 비활성화되었습니다."
+    Text = "해당 각성체는 비활성화되었습니다."
   },
   TipsType_10728_Desc = {
     Text = "본원 형태는 파견할 수 없습니다. 다시 선택해 주세요."
@@ -2153,7 +2153,7 @@ local Text_TipsType = readonly({
     Text = "신규 버전이 출시되었습니다, 원활한 미사그 생활을 위해 재접속하여 업데이트를 받아주세요."
   },
   TipsType_10738_Desc = {
-    Text = "현재 읽을 수 있는 튜토리얼이 없습니다."
+    Text = "현재 수강이 가능한 강의가 존재하지 않습니다."
   },
   TipsType_10739_Desc = {
     Text = "{s1}이(가) {s2}에서 이미 도전을 완료하여, 다시 출전할 수 없습니다."
@@ -2192,22 +2192,22 @@ local Text_TipsType = readonly({
     Text = "생일 날짜가 잘못되어, 설정할 수 없습니다."
   },
   TipsType_10746_Desc = {
-    Text = "클립보드에 복사되었습니다."
+    Text = "대결이 클립보드에 복사되었습니다."
   },
   TipsType_10747_Desc = {
     Text = "좋아요 성공"
   },
   TipsType_10748_Desc = {
-    Text = "{s1}은(는) 이미 서포트 깨어남체입니다."
+    Text = "{s1}은(는) 이미 서포트 각성체입니다."
   },
   TipsType_10749_Desc = {
-    Text = "서포트 깨어남체는 비어 있을 수 없습니다."
+    Text = "서포트 각성체는 비어 있을 수 없습니다."
   },
   TipsType_10750_Desc = {
     Text = "오늘 이미 이 수호자에게 좋아요를 눌렀습니다."
   },
   TipsType_10751_Desc = {
-    Text = "최대 4명의 깨어남체를 전시할 수 있습니다."
+    Text = "최대 4명의 각성체를 전시할 수 있습니다."
   },
   TipsType_10752_Desc = {
     Text = "영역이 요구 사항을 충족하지 않아 출전할 수 없습니다."
@@ -2231,10 +2231,10 @@ local Text_TipsType = readonly({
     Text = "파티 영역이 조건에 맞지 않습니다"
   },
   TipsType_10761_Desc = {
-    Text = "본원 형태 깨어남체는 일반 형태와 동시에 출전할 수 없습니다."
+    Text = "본원 형태 각성체는 일반 형태와 동시에 출전할 수 없습니다."
   },
   TipsType_10762_Desc = {
-    Text = "본원 형태 깨어남체는 일반 형태와 동시에 표시할 수 없습니다."
+    Text = "본원 형태 각성체는 일반 형태와 동시에 표시할 수 없습니다."
   },
   TipsType_10799_Desc = {
     Text = "현재<Blue:{s1}>의 비밀 계약 6세트 효과가 <Blue:파티 단독>의 제한으로 적용되지 않았습니다. 비밀 계약을 재조정한 후 조사를 다시 진행해 주시기 바랍니다.\n조사를 계속 진행하겠습니까?"
@@ -2286,22 +2286,22 @@ local Text_TipsType = readonly({
   TipsType_10813_LeftBtnDesc = {Text = "취소"},
   TipsType_10813_RightBtnDesc = {Text = "확인"},
   TipsType_10814_Desc = {
-    Text = "이번 조사에 배치된 깨어남체가 파티 요구 사항을 충족하지 않습니다."
+    Text = "이번 조사에 배치된 각성체가 파티 요구 사항을 충족하지 않습니다."
   },
   TipsType_10815_Desc = {
-    Text = "현재 깨어남체는 스토리의 특별한 디자인으로 인해, 세부 정보를 확인할 수 없습니다."
+    Text = "현재 각성체는 스토리의 특별한 디자인으로 인해, 세부 정보를 확인할 수 없습니다."
   },
   TipsType_10816_Desc = {
     Text = "‘대리 증표’ 부족"
   },
   TipsType_10817_Desc = {
-    Text = "현재 결산 기록이 없습니다. 먼저 ‘도전’을 완료하고, 다음 날 9:00에 결산 후 다시 실타래행해 주세요."
+    Text = "현재 결산 기록이 없습니다. 먼저 ‘도전’을 완료하고, 다음 날 9:00에 결산 후 다시 실행해 주세요."
   },
   TipsType_10818_Desc = {
     Text = "오늘의 대리가 완료되어 더 이상 반복할 수 없습니다."
   },
   TipsType_10821_Desc = {
-    Text = "현재 획득 가능한 아이템이 없습니다. 잠시 후에 다시 확인해 주세요."
+    Text = "현재 물자가 없습니다. 잠시 후 다시 찾아와 주세요."
   },
   TipsType_10822_Desc = {
     Text = "이벤트가 종료되었습니다."
@@ -2328,7 +2328,7 @@ local Text_TipsType = readonly({
     Text = "초기화 성공"
   },
   TipsType_10830_Desc = {
-    Text = "파티에 출전할 수 없는 깨어남체가 있어 조사를 시작할 수 없습니다."
+    Text = "파티에 출전할 수 없는 각성체가 있어 조사를 시작할 수 없습니다."
   },
   TipsType_10831_Desc = {
     Text = "파티에 동일한 명륜이 포함되어 있어 디-이펙트 존에 진입할 수 없습니다."
@@ -2340,31 +2340,31 @@ local Text_TipsType = readonly({
     Text = "파티에 장착할 수 없는 명륜이 있어 조사를 시작할 수 없습니다."
   },
   TipsType_10834_Desc = {
-    Text = "서포트 깨어남체에는 명륜을 장착할 수 없습니다."
+    Text = "서포트 각성체에는 명륜을 장착할 수 없습니다."
   },
   TipsType_10835_Desc = {
-    Text = "서포트 깨어남체에는 비밀 계약을 장착할 수 없습니다."
+    Text = "서포트 각성체에는 비밀 계약을 장착할 수 없습니다."
   },
   TipsType_10836_Desc = {
-    Text = "스토리 사전 설정 깨어남체에는 명륜을 장착할 수 없습니다."
+    Text = "스토리 사전 설정 각성체에는 명륜을 장착할 수 없습니다."
   },
   TipsType_10837_Desc = {
-    Text = "스토리 사전 설정 깨어남체에는 비밀 계약을 장착할 수 없습니다."
+    Text = "스토리 사전 설정 각성체에는 비밀 계약을 장착할 수 없습니다."
   },
   TipsType_10838_Desc = {
-    Text = "이모티콘 프리셋의 이모티콘 개수가 최대치에 도달했습니다."
+    Text = "감정 표현 프리셋에 등록된 감정 표현 개수가 최대치에 도달했습니다."
   },
   TipsType_10839_Desc = {
-    Text = "이모티콘이 사용되었습니다. 이모티콘 프리셋에 있는 이모티콘을 클릭하면 해제됩니다."
+    Text = "감정 표현이 사용되었습니다. 감정 표현 프리셋에 있는 감정 표현을 클릭하면 해제됩니다."
   },
   TipsType_10840_Desc = {
-    Text = "이모티콘 너무 빨리 보냈습니다."
+    Text = "감정 표현을 너무 빨리 보냈습니다."
   },
   TipsType_10841_Desc = {
-    Text = "이모티콘 프리셋은 비어 있을 수 없습니다."
+    Text = "감정 표현 프리셋을 비워둘 수는 없습니다."
   },
   TipsType_10842_Desc = {
-    Text = "이모티콘 프리셋이 업데이트되었습니다."
+    Text = "감정 표현 프리셋이 업데이트되었습니다."
   },
   TipsType_10843_Desc = {
     Text = "해당 항목은 아직 해제되지 않았습니다"
@@ -2385,11 +2385,11 @@ local Text_TipsType = readonly({
     Text = "「조사 작전」 1-15·보통 완료 시 「꿈의 회상」 모드를 해제할 수 있습니다."
   },
   TipsType_10906_Desc = {
-    Text = "「현실타래의 기점」이 부족합니다"
+    Text = "「현실의 기점」이 부족합니다"
   },
   TipsType_10907_Desc = {Text = "해제됨"},
   TipsType_10908_Desc = {
-    Text = "{s1}영혼 깨어남 레벨이 가득 찼습니다. 계속 수령하면 <TipsHighlightText:‘정제된 노시스 조각’× 2>, <TipsHighlightText:‘노시스 조각’× 6>, <TipsHighlightText:‘원초의 침전’× 250>으로 전환됩니다. 소환하시겠습니까?"
+    Text = "{s1}영혼 각성 레벨이 가득 찼습니다. 계속 수령하면 <TipsHighlightText:‘정제된 노시스 조각’× 2>, <TipsHighlightText:‘원초의 침전’× 250>으로 전환됩니다. 소환하시겠습니까?"
   },
   TipsType_10908_LeftBtnDesc = {Text = "취소"},
   TipsType_10908_RightBtnDesc = {Text = "확인"},
@@ -2487,26 +2487,26 @@ local Text_TipsType = readonly({
     Text = "연결 끊김 알림"
   },
   TipsType_20005_Desc = {
-    Text = "동기화 실타래패, 다시 시도하시겠습니까?"
+    Text = "동기화 실패, 다시 시도하시겠습니까?"
   },
   TipsType_20005_LeftBtnDesc = {Text = "취소"},
   TipsType_20005_RightBtnDesc = {Text = "확인"},
   TipsType_20005_Title = {
-    Text = "동기화 실타래패"
+    Text = "동기화 실패"
   },
   TipsType_20006_Desc = {
-    Text = "동기화에 실타래패했습니다. 잠시 후 로그인 화면으로 돌아갑니다."
+    Text = "동기화에 실패했습니다. 잠시 후 로그인 화면으로 돌아갑니다."
   },
   TipsType_20006_RightBtnDesc = {Text = "확인"},
   TipsType_20006_Title = {
-    Text = "동기화 실타래패"
+    Text = "동기화 실패"
   },
   TipsType_20007_Desc = {
-    Text = "동기화에 실타래패했습니다. 잠시 후 로그인 화면으로 돌아갑니다."
+    Text = "동기화에 실패했습니다. 잠시 후 로그인 화면으로 돌아갑니다."
   },
   TipsType_20007_RightBtnDesc = {Text = "확인"},
   TipsType_20007_Title = {
-    Text = "동기화 실타래패"
+    Text = "동기화 실패"
   },
   TipsType_20008_Desc = {
     Text = "이번 조사는 <Positive:{s1}> 스태미나를 소모합니다. 정말 끝내시겠습니까?"
@@ -2517,7 +2517,7 @@ local Text_TipsType = readonly({
     Text = "탐사 종료"
   },
   TipsType_20009_Desc = {
-    Text = "새로고침 시 각인과 유물이 갱신되지만, 깨어남체 깨어남과 명령 카드 판매 횟수는 초기화되지 않습니다. 새로고침하시겠습니까?"
+    Text = "새로고침 시 각인과 유물이 갱신되지만, 각성체 각성과 명령 카드 판매 횟수는 초기화되지 않습니다. 새로고침하시겠습니까?"
   },
   TipsType_20009_LeftBtnDesc = {Text = "취소"},
   TipsType_20009_RightBtnDesc = {Text = "확인"},
@@ -2525,12 +2525,12 @@ local Text_TipsType = readonly({
     Text = "새로고침 확인"
   },
   TipsType_20010_Desc = {
-    Text = "해당 영역의 깨어남체가 부족합니다. 파티를 계속 생성하시겠습니까?"
+    Text = "해당 영역의 각성체가 부족합니다. 파티를 계속 생성하시겠습니까?"
   },
   TipsType_20010_LeftBtnDesc = {Text = "취소"},
   TipsType_20010_RightBtnDesc = {Text = "확인"},
   TipsType_20011_Desc = {
-    Text = "선택된 깨어남체가 없어 편성이 유지되지 않습니다."
+    Text = "선택된 각성체가 없어 편성이 유지되지 않습니다."
   },
   TipsType_20011_LeftBtnDesc = {
     Text = "나가기 확인"
@@ -2539,7 +2539,7 @@ local Text_TipsType = readonly({
     Text = "편성 계속하기"
   },
   TipsType_20012_Desc = {
-    Text = "깨어남체가 선택되지 않았습니다"
+    Text = "각성체가 선택되지 않았습니다"
   },
   TipsType_20012_RightBtnDesc = {Text = "확인"},
   TipsType_20013_Desc = {
@@ -2679,7 +2679,7 @@ local Text_TipsType = readonly({
   TipsType_20038_LeftBtnDesc = {Text = "취소"},
   TipsType_20038_RightBtnDesc = {Text = "확인"},
   TipsType_20039_Desc = {
-    Text = "확인 시 이번 조사는 실타래패로 처리되며, 이후 조사 보상을 획득할 수 없습니다. 조사를 종료하시겠습니까?"
+    Text = "확인 시 이번 조사는 실패로 처리되며, 이후 조사 보상을 획득할 수 없습니다. 조사를 종료하시겠습니까?"
   },
   TipsType_20039_LeftBtnDesc = {Text = "취소"},
   TipsType_20039_RightBtnDesc = {Text = "확인"},
@@ -2687,7 +2687,7 @@ local Text_TipsType = readonly({
     Text = "조사 나가기"
   },
   TipsType_20040_Desc = {
-    Text = "<WeaponEffect_Num:현재 조사를 포기하려면 「메노핀」 {s1}개가 소모됩니다.> 확인 후 이번 조사는 실타래패로 처리되며, 이후의 조사 보상을 받을 수 없습니다. 조사를 종료하시겠습니까?"
+    Text = "<WeaponEffect_Num:현재 조사를 포기하려면 「메노핀」 {s1}개가 소모됩니다.> 확인 후 이번 조사는 실패로 처리되며, 이후의 조사 보상을 받을 수 없습니다. 조사를 종료하시겠습니까?"
   },
   TipsType_20040_LeftBtnDesc = {Text = "취소"},
   TipsType_20040_RightBtnDesc = {Text = "확인"},
@@ -2813,7 +2813,7 @@ local Text_TipsType = readonly({
     Text = "도전 확인"
   },
   TipsType_20055_Desc = {
-    Text = "초기화하면 현재 스테이지의 진행도가 0으로 돌아가고, 깨어남체 출전 기록도 함께 삭제됩니다. 초기화하시겠습니까?"
+    Text = "초기화하면 현재 스테이지의 진행도가 0으로 돌아가고, 각성체 출전 기록도 함께 삭제됩니다. 초기화하시겠습니까?"
   },
   TipsType_20055_LeftBtnDesc = {Text = "취소"},
   TipsType_20055_RightBtnDesc = {Text = "확인"},
@@ -2821,7 +2821,7 @@ local Text_TipsType = readonly({
     Text = "초기화 확인"
   },
   TipsType_20056_Desc = {
-    Text = "도전에 성공하면, 현재 편성된 4명의 깨어남체는 {s1}의 다른 스테이지에 출전할 수 없게 됩니다. 도전 확인하시겠습니까?"
+    Text = "도전에 성공하면, 현재 편성된 4명의 각성체는 {s1}의 다른 스테이지에 출전할 수 없게 됩니다. 도전 확인하시겠습니까?"
   },
   TipsType_20056_LeftBtnDesc = {Text = "취소"},
   TipsType_20056_RightBtnDesc = {Text = "확인"},
@@ -2837,7 +2837,7 @@ local Text_TipsType = readonly({
     Text = "편성 확인"
   },
   TipsType_20058_Desc = {
-    Text = "현재 스테이지는 이미 완료되었습니다. 다시 도전하려면 진행도를 0성으로 초기화해야 하며, 이때 깨어남체 출전 기록도 함께 삭제됩니다. 초기화하시겠습니까?"
+    Text = "현재 스테이지는 이미 완료되었습니다. 다시 도전하려면 진행도를 0성으로 초기화해야 하며, 이때 각성체 출전 기록도 함께 삭제됩니다. 초기화하시겠습니까?"
   },
   TipsType_20058_LeftBtnDesc = {Text = "취소"},
   TipsType_20058_RightBtnDesc = {Text = "확인"},
@@ -2845,7 +2845,7 @@ local Text_TipsType = readonly({
     Text = "초기화 확인"
   },
   TipsType_20059_Desc = {
-    Text = "현재 파티의 깨어남체가 4명 미만으로 전투에 진입할 수 없습니다."
+    Text = "현재 파티의 각성체가 4명 미만으로 전투에 진입할 수 없습니다."
   },
   TipsType_20059_Title = {
     Text = "파티 편성 저장하기"
@@ -2854,7 +2854,7 @@ local Text_TipsType = readonly({
     Text = "결과를 확인 시 다시 소환할 수 없습니다."
   },
   TipsType_20060_Desc = {
-    Text = "이번 소환 결과를 선택하시겠습니까? (이번 소환에서 얻은 모든 깨어남체와 명륜을 획득하게 됩니다.)"
+    Text = "이번 소환 결과를 선택하시겠습니까? (이번 소환에서 얻은 모든 각성체와 명륜을 획득하게 됩니다.)"
   },
   TipsType_20060_LeftBtnDesc = {Text = "취소"},
   TipsType_20060_RightBtnDesc = {Text = "확인"},
@@ -2921,7 +2921,7 @@ local Text_TipsType = readonly({
     Text = "재인쇄 확인"
   },
   TipsType_20068_Desc = {
-    Text = "모든 깨어남체가 전투 능력을 완전히 상실타래했습니다.\n\n유일한 수호자 님.\n이제 무엇을 선택하시겠습니까?"
+    Text = "모든 각성체가 전투 능력을 완전히 상실했습니다.\n\n유일한 수호자 님.\n이제 무엇을 선택하시겠습니까?"
   },
   TipsType_20068_LeftBtnDesc = {
     Text = "전투 다시 하기"
@@ -2930,10 +2930,10 @@ local Text_TipsType = readonly({
     Text = "잠시 후퇴하기"
   },
   TipsType_20068_Title = {
-    Text = "조사 실타래패"
+    Text = "조사 실패"
   },
   TipsType_20069_Desc = {
-    Text = "선택한 깨어남체의 광기가 이미 최대치에 도달했습니다. 그래도 해당 깨어남체를 선택하시겠습니까?"
+    Text = "선택한 각성체의 광기가 이미 최대치에 도달했습니다. 그래도 해당 각성체를 선택하시겠습니까?"
   },
   TipsType_20069_LeftBtnDesc = {Text = "취소"},
   TipsType_20069_RightBtnDesc = {Text = "확인"},
@@ -2941,7 +2941,7 @@ local Text_TipsType = readonly({
     Text = "선택 확정"
   },
   TipsType_20070_Desc = {
-    Text = "{s1}을(를) 사용하시겠습니까?\n레벨 또는 스킬이 강화된 깨어남체의 강화 자원은 반환되지 않습니다."
+    Text = "{s1}을(를) 사용하시겠습니까?\n레벨 또는 스킬이 강화된 각성체의 강화 자원은 반환되지 않습니다."
   },
   TipsType_20070_LeftBtnDesc = {Text = "취소"},
   TipsType_20070_RightBtnDesc = {Text = "확인"},
@@ -2949,7 +2949,7 @@ local Text_TipsType = readonly({
     Text = "증폭 확인"
   },
   TipsType_20071_Desc = {
-    Text = "수호자의 조사 등급 제한으로 인해 깨어남체 레벨이 {s1}로 상승합니다. 부족한 강화 재료는 반환되지 않습니다. 계속하시겠습니까?"
+    Text = "수호자의 조사 등급 제한으로 인해 각성체 레벨이 {s1}로 상승합니다. 부족한 강화 재료는 반환되지 않습니다. 계속하시겠습니까?"
   },
   TipsType_20071_LeftBtnDesc = {Text = "취소"},
   TipsType_20071_RightBtnDesc = {Text = "확인"},
@@ -3037,7 +3037,7 @@ local Text_TipsType = readonly({
     Text = "부활 확인"
   },
   TipsType_20081_Desc = {
-    Text = "게임 초기화에 실타래패했습니다. {s1}"
+    Text = "게임 초기화에 실패했습니다. {s1}"
   },
   TipsType_20081_RightBtnDesc = {Text = "확인"},
   TipsType_20081_Title = {
@@ -3058,7 +3058,7 @@ local Text_TipsType = readonly({
     Text = "소모 확인"
   },
   TipsType_20084_Desc = {
-    Text = "파티의 평균 레벨이 스테이지 추천 레벨보다 낮아, 출전하는 깨어남체의 속성이 약화됩니다. 조사하시겠습니까?"
+    Text = "파티의 평균 레벨이 스테이지 추천 레벨보다 낮아, 출전하는 각성체의 속성이 약화됩니다. 조사하시겠습니까?"
   },
   TipsType_20084_LeftBtnDesc = {
     Text = "강화하러 가기"
@@ -3091,7 +3091,7 @@ local Text_TipsType = readonly({
     Text = "활성화 확인"
   },
   TipsType_20088_Desc = {
-    Text = "수령할 시 「메노핀」이 초과되어, 초과하는 부분 {s1}은(는) 획득할 수 없습니다. 계속 수령하시겠습니까?"
+    Text = "수령할 시 「린피테이프」가 초과되어, 초과된 부분 {s1}개 이상으로는 획득할 수 없습니다. 계속 수령하시겠습니까?"
   },
   TipsType_20088_LeftBtnDesc = {Text = "취소"},
   TipsType_20088_RightBtnDesc = {Text = "확인"},
@@ -3127,7 +3127,7 @@ local Text_TipsType = readonly({
     Text = "정리 알림"
   },
   TipsType_20092_Desc = {
-    Text = "현재 깨어남체에 장착한 명륜을 모두 해제하시겠습니까?"
+    Text = "현재 각성체에 장착한 명륜을 모두 해제하시겠습니까?"
   },
   TipsType_20092_LeftBtnDesc = {Text = "취소"},
   TipsType_20092_RightBtnDesc = {Text = "확인"},
@@ -3167,7 +3167,7 @@ local Text_TipsType = readonly({
     Text = "업그레이드 확인"
   },
   TipsType_20097_Desc = {
-    Text = "해당 깨어남체의 영혼 깨어남치가 가득 찼습니다.\n선택 시 「영핵 조각」 × 3 및 「영핵 조각」 × 1만 획득할 수 있습니다."
+    Text = "해당 각성체의 영혼 각성치가 가득 찼습니다.\n선택 시 「영핵 조각」 × 3 및 「영핵 조각」 × 1만 획득할 수 있습니다."
   },
   TipsType_20097_LeftBtnDesc = {Text = "취소"},
   TipsType_20097_RightBtnDesc = {Text = "계속"},
@@ -3228,7 +3228,7 @@ local Text_TipsType = readonly({
     Text = "이벤트 혜택"
   },
   TipsType_20105_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20105_LeftBtnDesc = {Text = "나가기"},
   TipsType_20105_RightBtnDesc = {
@@ -3276,7 +3276,7 @@ local Text_TipsType = readonly({
     Text = "생일 확인"
   },
   TipsType_20111_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20111_LeftBtnDesc = {Text = "나가기"},
   TipsType_20111_RightBtnDesc = {
@@ -3286,7 +3286,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_20112_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20112_LeftBtnDesc = {Text = "나가기"},
   TipsType_20112_RightBtnDesc = {
@@ -3312,10 +3312,10 @@ local Text_TipsType = readonly({
     Text = "리셋 선택"
   },
   TipsType_201151_Desc = {
-    Text = "현재 깨어남체은 영혼 깨어남이 없기 때문에, 영혼 깨어남 리셋이 필요하지 않습니다."
+    Text = "현재 각성체은 영혼 각성이 없기 때문에, 영혼 각성 리셋이 필요하지 않습니다."
   },
   TipsType_20115_Desc = {
-    Text = "현재 깨어남체는 아무런 육성을 거치지 않았으므로, 육성 리셋이 필요하지 않습니다."
+    Text = "현재 각성체는 아무런 육성을 거치지 않았으므로, 육성 리셋이 필요하지 않습니다."
   },
   TipsType_20116_Desc = {
     Text = "<WeaponEffect_Num:{s1}>의 초기화를 시작했습니다.\n즉시 이동하여 리셋을 진행하시겠습니까?"
@@ -3326,7 +3326,7 @@ local Text_TipsType = readonly({
     Text = "오픈 성공"
   },
   TipsType_20117_Desc = {
-    Text = "깨어남체의 업그레이드, 승격, 스킬, 특성 및 영지 심화 상태를 리셋하고, 소모된 자원을 반환합니다.\n<WeaponEffect_Num:{s1}>의 육성 리셋을 진행하시겠습니까?"
+    Text = "각성체의 업그레이드, 승격, 스킬, 특성 및 영지 심화 상태를 리셋하고, 소모된 자원을 반환합니다.\n<WeaponEffect_Num:{s1}>의 육성 리셋을 진행하시겠습니까?"
   },
   TipsType_20117_LeftBtnDesc = {Text = "취소"},
   TipsType_20117_RightBtnDesc = {Text = "확인"},
@@ -3334,23 +3334,23 @@ local Text_TipsType = readonly({
     Text = "육성 리셋"
   },
   TipsType_20118_Desc = {
-    Text = "깨어남체의 영혼 깨어남 등급을 초기화하고, 영혼 깨어남 소비를 반환합니다.\n<WeaponEffect_Num:{s1}>에 대한 영혼 깨어남 리셋을 진행하시겠습니까?"
+    Text = "각성체의 영혼 각성 등급을 초기화하고, 영혼 각성 소비를 반환합니다.\n<WeaponEffect_Num:{s1}>에 대한 영혼 각성 리셋을 진행하시겠습니까?"
   },
   TipsType_20118_LeftBtnDesc = {Text = "취소"},
   TipsType_20118_RightBtnDesc = {Text = "확인"},
   TipsType_20118_Title = {
-    Text = "영혼 깨어남 리셋"
+    Text = "영혼 각성 리셋"
   },
   TipsType_20119_Desc = {
-    Text = "깨어남체의 업그레이드, 승급, 스킬, 개방, 특성, 영지 심화 상태를 초기화하고, 소모된 자원을 반환합니다.\n깨어남체를 검은 연못으로 되돌립니다.\n<WeaponEffect_Num:{s1}>를 검은 연못으로 회귀하시겠습니까?"
+    Text = "각성체의 업그레이드, 승급, 스킬, 계령, 특성, 영지 심화 상태를 초기화하고, 소모된 자원을 반환합니다.\n각성체를 블랙풀로 되돌립니다.\n<WeaponEffect_Num:{s1}>을(를) 블랙풀로 회귀하시겠습니까?"
   },
   TipsType_20119_LeftBtnDesc = {Text = "취소"},
   TipsType_20119_RightBtnDesc = {Text = "확인"},
   TipsType_20119_Title = {
-    Text = "검은 연못 회귀"
+    Text = "블랙풀 반환"
   },
   TipsType_20120_Desc = {
-    Text = "특수 깨어남체는 회귀시킬 수 없습니다"
+    Text = "특수 각성체는 회귀시킬 수 없습니다"
   },
   TipsType_20121_Desc = {
     Text = "명륜의 중첩 상태를 초기화하고, 모든 중첩 소모를 반환합니다.\n<WeaponEffect_Num:{s1}>의 중첩을 리셋을 하시겠습니까?"
@@ -3361,15 +3361,15 @@ local Text_TipsType = readonly({
     Text = "중첩 리셋"
   },
   TipsType_20122_Desc = {
-    Text = "명륜의 중첩 상태를 초기화하고, 모든 중첩 소비를 반환하며 명륜을 검은 연못으로 되돌립니다.\n<WeaponEffect_Num:{s1}>의 검은 연못 회귀를 진행하시겠습니까?"
+    Text = "명륜의 중첩 상태를 초기화하고, 모든 중첩 소비를 반환하며 명륜을 블랙풀로 되돌립니다.\n<WeaponEffect_Num:{s1}>을(를) 블랙풀로 회귀하시겠습니까?"
   },
   TipsType_20122_LeftBtnDesc = {Text = "취소"},
   TipsType_20122_RightBtnDesc = {Text = "확인"},
   TipsType_20122_Title = {
-    Text = "검은 연못 회귀"
+    Text = "블랙풀 반환"
   },
   TipsType_20123_Desc = {
-    Text = "도전을 완료한 후, 해당 파티의 깨어남체, 명륜, 열쇠 지령은 다른 디-이펙트 존에서 사용할 수 없게 됩니다. 계속하시겠습니까?"
+    Text = "도전을 완료한 후, 해당 파티의 각성체, 명륜, 열쇠 지령은 다른 융재금지구역에서 사용할 수 없게 됩니다. 계속 진행하시겠습니까?"
   },
   TipsType_20123_LeftBtnDesc = {Text = "취소"},
   TipsType_20123_RightBtnDesc = {Text = "확인"},
@@ -3377,7 +3377,7 @@ local Text_TipsType = readonly({
     Text = "도전 확인"
   },
   TipsType_20124_Desc = {
-    Text = "초기화 후, 현재 조사 파티의 깨어남체, 명륜, 열쇠 지령이 다시 사용 가능하지만, 해당 스테이지에서 획득한 특훈 점수가 차감됩니다. 보상 상태에는 영향이 없습니다. 초기화하시겠습니까?"
+    Text = "초기화 후, 현재 조사 파티의 각성체, 명륜, 열쇠 지령이 다시 사용 가능하지만, 해당 스테이지에서 획득한 특훈 점수가 차감됩니다. 보상 상태에는 영향이 없습니다. 초기화하시겠습니까?"
   },
   TipsType_20124_LeftBtnDesc = {Text = "취소"},
   TipsType_20124_RightBtnDesc = {Text = "확인"},
@@ -3388,13 +3388,13 @@ local Text_TipsType = readonly({
     Text = "현재 명륜 중첩 등급이 0이므로, 중첩 리셋이 필요하지 않습니다."
   },
   TipsType_20126_Desc = {
-    Text = "현재 깨어남체가 파견 중입니다. 소환한 후 리셋 또는 리턴을 진행해 주세요."
+    Text = "현재 각성체가 파견 중입니다. 소환한 후 리셋 또는 리턴을 진행해 주세요."
   },
   TipsType_20127_Desc = {
     Text = "현재 명륜이 잠겨 있습니다. 먼저 잠금을 해제하고 반환해 주세요."
   },
   TipsType_20128_Desc = {
-    Text = "{s1}는 이미 완료된 스테이지입니다. 초기화를 해야만 도전할 수 있습니다. 초기화하시겠습니까?\n(초기화 후, 조사 파티의 깨어남체, 명륜, 열쇠 지령을 다시 사용할 수 있게 되지만, 해당 스테이지에서 획득한 특훈 점수가 차감됩니다.)"
+    Text = "{s1}는 이미 완료된 스테이지입니다. 초기화를 해야만 도전할 수 있습니다. 초기화하시겠습니까?\n(초기화 후, 조사 파티의 각성체, 명륜, 열쇠 지령을 다시 사용할 수 있게 되지만, 해당 스테이지에서 획득한 특훈 점수가 차감됩니다.)"
   },
   TipsType_20128_LeftBtnDesc = {Text = "취소"},
   TipsType_20128_RightBtnDesc = {Text = "확인"},
@@ -3402,7 +3402,7 @@ local Text_TipsType = readonly({
     Text = "초기화 확인"
   },
   TipsType_20129_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20129_LeftBtnDesc = {Text = "나가기"},
   TipsType_20129_RightBtnDesc = {
@@ -3412,7 +3412,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_20130_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20130_LeftBtnDesc = {Text = "나가기"},
   TipsType_20130_RightBtnDesc = {
@@ -3422,7 +3422,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_20131_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20131_LeftBtnDesc = {Text = "나가기"},
   TipsType_20131_RightBtnDesc = {
@@ -3450,7 +3450,7 @@ local Text_TipsType = readonly({
     Text = "영지 심화"
   },
   TipsType_20134_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20134_LeftBtnDesc = {Text = "종료"},
   TipsType_20134_RightBtnDesc = {
@@ -3528,7 +3528,7 @@ local Text_TipsType = readonly({
     Text = "활성화 확인"
   },
   TipsType_20153_Desc = {
-    Text = "초기화 후, ‘특수 아이템’과 ‘일반 아이템’의 남은 수량이 최대치로 초기화됩니다. \n {s1}번째 이후, ‘특수 아이템’은 더 이상 초기화되지 않습니다. \n 확인하시겠습니까?"
+    Text = "초기화 후, 「특수 아이템」과 「일반 아이템」의 상한이 갱신됩니다.\n{s1}번째 초기화 후에는 「특수 아이템」은 더 이상 상한으로 갱신되지 않습니다.\n갱신하시겠습니까?"
   },
   TipsType_20153_LeftBtnDesc = {Text = "취소"},
   TipsType_20153_RightBtnDesc = {Text = "확인"},
@@ -3536,7 +3536,7 @@ local Text_TipsType = readonly({
     Text = "초기화 확인"
   },
   TipsType_20154_Desc = {
-    Text = "초기화 후, ‘특수 아이템’과 ‘일반 아이템’의 남은 수량이 최대치로 초기화됩니다. \n {s1}번째 이후, ‘특수 아이템’은 더 이상 초기화되지 않습니다. \n 현재 <Blue:‘일반 아이템’>이 남아 있습니다. 계속하시겠습니까?"
+    Text = "초기화 후, ‘특수 아이템’과 ‘일반 아이템’의 남은 수량이 최대치로 초기화됩니다. \n 3번째 이후, ‘특수 아이템’은 더 이상 초기화되지 않습니다. \n 현재 <Blue:‘일반 아이템’>이 남아 있습니다. 계속하시겠습니까?"
   },
   TipsType_20154_LeftBtnDesc = {Text = "취소"},
   TipsType_20154_RightBtnDesc = {Text = "확인"},
@@ -3552,7 +3552,7 @@ local Text_TipsType = readonly({
     Text = "중첩 확인"
   },
   TipsType_20156_Desc = {
-    Text = "<TipsHighlightText: ‘현실타래의 기점’ × 1>을 소모하여 해제하시겠습니까?\n(욕망의 파도 이벤트 기간 동안 해제에 필요한 「현실타래의 기점」 이 {s1}개에서 {s2}개로 감소합니다.)"
+    Text = "<TipsHighlightText: ‘현실의 기점’ × 1>을 소모하여 해제하시겠습니까?\n(욕망의 파도 이벤트 기간 동안 해제에 필요한 「현실의 기점」 이 {s1}개에서 {s2}개로 감소합니다.)"
   },
   TipsType_20156_LeftBtnDesc = {Text = "취소"},
   TipsType_20156_RightBtnDesc = {Text = "확인"},
@@ -3560,7 +3560,7 @@ local Text_TipsType = readonly({
     Text = "해제 확인"
   },
   TipsType_20157_Desc = {
-    Text = "<TipsHighlightText:‘현실타래의 기점’ × {s1}>을 소모하여 해제하시겠습니까?"
+    Text = "<TipsHighlightText:‘현실의 기점’ × {s1}>을 소모하여 해제하시겠습니까?"
   },
   TipsType_20157_LeftBtnDesc = {Text = "취소"},
   TipsType_20157_RightBtnDesc = {Text = "확인"},
@@ -3595,7 +3595,7 @@ local Text_TipsType = readonly({
     Text = "변환 알림"
   },
   TipsType_20162_Desc = {
-    Text = "깨어남체의 업그레이드, 승격, 스킬, 특성 및 영지 심화 상태를 리셋하고, 소모된 자원을 반환합니다.\n<WeaponEffect_Num:{s1}>의 육성 리셋을 진행하시겠습니까?"
+    Text = "각성체의 업그레이드, 승격, 스킬, 특성 및 영지 심화 상태를 리셋하고, 소모된 자원을 반환합니다.\n<WeaponEffect_Num:{s1}>의 육성 리셋을 진행하시겠습니까?"
   },
   TipsType_20162_LeftBtnDesc = {Text = "취소"},
   TipsType_20162_RightBtnDesc = {Text = "확인"},
@@ -3603,23 +3603,23 @@ local Text_TipsType = readonly({
     Text = "육성 리셋"
   },
   TipsType_20163_Desc = {
-    Text = "깨어남체의 영혼 깨어남 상태를 초기화하고, 소모된 자원을 반환합니다.\n<WeaponEffect_Num:{s1}>의 육성 리셋을 진행하시겠습니까?"
+    Text = "각성체의 영혼 각성 상태를 초기화하고, 소모된 자원을 반환합니다.\n<WeaponEffect_Num:{s1}>의 육성 리셋을 진행하시겠습니까?"
   },
   TipsType_20163_LeftBtnDesc = {Text = "취소"},
   TipsType_20163_RightBtnDesc = {Text = "확인"},
   TipsType_20163_Title = {
-    Text = "영혼 깨어남 리셋"
+    Text = "영혼 각성 리셋"
   },
   TipsType_20164_Desc = {
-    Text = "깨어남체의 업그레이드, 승격, 스킬, 특성, 영혼 깨어남 및 영지 심화 상태를 초기화하고, 해당 소모 자원이 반환되며, 깨어남체는 검은 연못으로 복귀됩니다.\n<WeaponEffect_Num:{s1}>을 검은 연못으로 초기화하시겠습니까?"
+    Text = "각성체의 업그레이드, 승급, 스킬, 계령, 특성, 영지 심화 상태를 초기화하고, 소모된 자원을 반환합니다.\n각성체를 블랙풀로 되돌립니다.\n<WeaponEffect_Num:{s1}>을(를) 블랙풀로 회귀하시겠습니까?"
   },
   TipsType_20164_LeftBtnDesc = {Text = "취소"},
   TipsType_20164_RightBtnDesc = {Text = "확인"},
   TipsType_20164_Title = {
-    Text = "검은 연못 회귀"
+    Text = "블랙풀 반환"
   },
   TipsType_20165_Desc = {
-    Text = "<WeaponEffect_Num:{s1}>은(는) 특별한 깨어남체로, 레벨, 승격, 스킬, 특성 및 영지 심화 상태만 리셋을 할 수 있습니다. <Red:영혼 깨어남 육성은 리셋을 할 수 없습니다.> <WeaponEffect_Num:{s1}>을(를) 선택하여 리셋을 진행하시겠습니까?\n리셋 후에는 원상복구가 불가능하니, 신중하게 확인해주세요."
+    Text = "<WeaponEffect_Num:{s1}>은(는) 특별한 각성체로, 레벨, 승격, 스킬, 특성 및 영지 심화 상태만 리셋을 할 수 있습니다. <Red:영혼 각성 육성은 리셋을 할 수 없습니다.> <WeaponEffect_Num:{s1}>을(를) 선택하여 리셋을 진행하시겠습니까?\n리셋 후에는 원상복구가 불가능하니, 신중하게 확인해주세요."
   },
   TipsType_20165_LeftBtnDesc = {Text = "취소"},
   TipsType_20165_RightBtnDesc = {Text = "확인"},
@@ -3627,19 +3627,19 @@ local Text_TipsType = readonly({
     Text = "리셋 선택"
   },
   TipsType_20166_Desc = {
-    Text = "특수 깨어남체는 영혼 깨어남 리셋을 진행할 수 없습니다."
+    Text = "특수 각성체는 영혼 각성 리셋을 진행할 수 없습니다."
   },
   TipsType_20167_Desc = {
     Text = "이번 리셋에서 이미 ‘육성 리셋’을 진행했습니다. 다음 리셋에서 ‘육성 리셋’을 다시 진행할 수 있습니다."
   },
   TipsType_20168_Desc = {
-    Text = "이번 리셋에서 이미 ‘영혼 깨어남 리셋’을 진행했습니다. 다음 리셋에서 ‘영혼 깨어남 리셋’을 다시 진행할 수 있습니다."
+    Text = "이번 리셋에서 이미 ‘영혼 각성 리셋’을 진행했습니다. 다음 리셋에서 ‘영혼 각성 리셋’을 다시 진행할 수 있습니다."
   },
   TipsType_20169_BottomDesc = {
     Text = "<Blue:주의: 선택 후, 이번 이벤트는 변경할 수 없습니다!>"
   },
   TipsType_20169_Desc = {
-    Text = "깨어남체 <OrangeQuality:「{s1}」> 및 추천 명륜 <OrangeQuality:「{s2}」>을(를) 이번 이벤트의 선택적 UP으로 설정하시겠습니까?"
+    Text = "각성체 <OrangeQuality:「{s1}」> 및 추천 명륜 <OrangeQuality:「{s2}」>을(를) 이번 이벤트의 선택적 UP으로 설정하시겠습니까?"
   },
   TipsType_20169_LeftBtnDesc = {Text = "취소"},
   TipsType_20169_RightBtnDesc = {Text = "확인"},
@@ -3656,7 +3656,7 @@ local Text_TipsType = readonly({
     Text = "이제 「페이즈 체스」로 이동할 수 있습니다!"
   },
   TipsType_20174_Desc = {
-    Text = "이제 「조사·어려움」으로 이동할 수 있습니다!"
+    Text = "이제 「조사 작전·어려움」으로 이동할 수 있습니다!"
   },
   TipsType_20175_Desc = {
     Text = "이제 「초월적 존재」로 이동할 수 있습니다!"
@@ -3671,13 +3671,13 @@ local Text_TipsType = readonly({
     Text = "이제 「두 번째 명륜」을 장착할 수 있습니다!"
   },
   TipsType_20179_Desc = {
-    Text = "이제 「혼돈의 구역」으로 이동할 수 있습니다."
+    Text = "이제 「혼돈의 구역」으로 이동할 수 있습니다!"
   },
   TipsType_20180_Desc = {
-    Text = "이제 「금지된 기록」으로 이동할 수 있습니다."
+    Text = "이제 「금지된 기록」으로 이동할 수 있습니다!"
   },
   TipsType_20181_Desc = {
-    Text = "이제 「비밀 계약 강화」로 이동할 수 있습니다."
+    Text = "이제 「비밀계약 강화」로 이동할 수 있습니다!"
   },
   TipsType_20182_Desc = {
     Text = "이제 「비밀계약 전사」로 이동할 수 있습니다!"
@@ -3686,7 +3686,7 @@ local Text_TipsType = readonly({
     Text = "해당 이벤트는 종료되었습니다."
   },
   TipsType_20184_Desc = {
-    Text = "이제 「수첩」으로 이동할 수 있습니다."
+    Text = "이제부터 「안내서」를 펼칠 수 있습니다!"
   },
   TipsType_20185_Desc = {
     Text = "이 스테이지의 모든 스토리를 건너뛰시겠습니까?"
@@ -3697,7 +3697,7 @@ local Text_TipsType = readonly({
     Text = "건너뛰기"
   },
   TipsType_20186_Desc = {
-    Text = "게임 실타래행에 필요한 데이터를 다운로드합니다.\n계속하시겠습니까?\n\n* 데이터 네트워크 사용 시 데이터 통화료가 부과될 수 있습니다."
+    Text = "게임 실행에 필요한 데이터를 다운로드합니다.\n계속하시겠습니까?\n\n* 데이터 네트워크 사용 시 데이터 통화료가 부과될 수 있습니다."
   },
   TipsType_20186_LeftBtnDesc = {Text = "취소"},
   TipsType_20186_RightBtnDesc = {Text = "확인"},
@@ -3706,12 +3706,12 @@ local Text_TipsType = readonly({
   },
   TipsType_20187_LeftBtnDesc = {Text = "확인"},
   TipsType_20188_Desc = {
-    Text = "저장 공간이 부족합니다. 최소 {s1}의 저장 공간을 확보해야 하며, 그렇지 않으면 실타래행 시 리소스가 손실타래될 수 있습니다. 그래도 계속 다운로드하시겠습니까?"
+    Text = "저장 공간이 부족합니다. 최소 {s1}의 저장 공간을 확보해야 하며, 그렇지 않으면 실행 중 리소스 유실이 발생할 수 있습니다. 새 리소스를 계속 다운로드하시겠습니까?"
   },
   TipsType_20188_LeftBtnDesc = {Text = "취소"},
   TipsType_20188_RightBtnDesc = {Text = "확인"},
   TipsType_20189_Desc = {
-    Text = "리소스 다운로드 실타래패, 다시 시도하시겠습니까?"
+    Text = "리소스 다운로드 실패, 다시 시도하시겠습니까?"
   },
   TipsType_20189_LeftBtnDesc = {Text = "취소"},
   TipsType_20189_RightBtnDesc = {Text = "확인"},
@@ -3828,7 +3828,7 @@ local Text_TipsType = readonly({
     Text = "미션이 만료되었습니다."
   },
   TipsType_20210_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20210_LeftBtnDesc = {Text = "나가기"},
   TipsType_20210_RightBtnDesc = {
@@ -3860,12 +3860,12 @@ local Text_TipsType = readonly({
     Text = "중첩 리셋"
   },
   TipsType_20215_Desc = {
-    Text = "명륜의 중첩돌파를 초기화하고 모든 소모 자원을 반환하며, 명륜을 검은 연못으로 회수합니다.\n<WeaponEffect_Num:{s1}>이(가) 편성에서 초월인과를 발동했으며, 리턴 후에 편성에서 자동으로 제거됩니다.\n<WeaponEffect_Num:{s1}>을(를) 검은 연못 리턴을 하시겠습니까?"
+    Text = "명륜의 중첩돌파를 초기화하고 모든 소모 자원을 반환하며, 명륜을 블랙풀로 되돌립니다\n<WeaponEffect_Num:{s1}>이(가) 편성에서 인과 초과를 발동했으며, 회귀 후에는 편성에서 자동으로 제거됩니다.\n<WeaponEffect_Num:{s1}>을(를) 블랙풀로 회귀하시겠습니까?"
   },
   TipsType_20215_LeftBtnDesc = {Text = "취소"},
   TipsType_20215_RightBtnDesc = {Text = "확인"},
   TipsType_20215_Title = {
-    Text = "검은 연못 회귀"
+    Text = "블랙풀 반환"
   },
   TipsType_20216_Desc = {
     Text = "<Blue:「{s1}」× {s2} >을(를) 소모하여 구매하시겠습니까?"
@@ -3879,10 +3879,10 @@ local Text_TipsType = readonly({
     Text = "{s1}은(는) {s2} 후에 오픈됩니다."
   },
   TipsType_20218_Desc = {
-    Text = "이번 조사에서 사전 선택한 깨어남체는 직접 참전 불가하며, 해당하는 깨어남체로만 교체 가능합니다."
+    Text = "이번 조사에서 사전 선택한 각성체는 직접 참전 불가하며, 해당하는 각성체로만 교체 가능합니다."
   },
   TipsType_20219_Desc = {
-    Text = "이미 동일한 깨어남체가 배치되어 중복 선택할 수 없습니다."
+    Text = "이미 동일한 각성체가 배치되어 중복 선택할 수 없습니다."
   },
   TipsType_20220_Desc = {
     Text = "현재 Wi-Fi를 사용하고 있지 않은 것으로 감지되었습니다. 다운로드는 많은 데이터를 소모합니다. 다운로드를 계속하시겠습니까?\n리소스 크기: {s1}\n계속하시겠습니까?"
@@ -3896,12 +3896,12 @@ local Text_TipsType = readonly({
   },
   TipsType_20221_LeftBtnDesc = {Text = "확인"},
   TipsType_20222_Desc = {
-    Text = "저장 공간이 부족합니다. 최소 {s1}의 저장 공간을 확보해야 하며, 그렇지 않으면 실타래행 시 리소스가 손실타래될 수 있습니다. 그래도 계속 다운로드하시겠습니까?"
+    Text = "저장 공간이 부족합니다. 최소 {s1}의 저장 공간을 확보해야 하며, 그렇지 않으면 실행 중 리소스 유실이 발생할 수 있습니다. 새 리소스를 계속 다운로드하시겠습니까?"
   },
   TipsType_20222_LeftBtnDesc = {Text = "취소"},
   TipsType_20222_RightBtnDesc = {Text = "확인"},
   TipsType_20223_Desc = {
-    Text = "리소스 다운로드 실타래패, 다시 시도하시겠습니까?"
+    Text = "리소스 다운로드 실패, 다시 시도하시겠습니까?"
   },
   TipsType_20223_LeftBtnDesc = {Text = "취소"},
   TipsType_20223_RightBtnDesc = {Text = "확인"},
@@ -3921,7 +3921,7 @@ local Text_TipsType = readonly({
     Text = "추가 도전"
   },
   TipsType_20226_Desc = {
-    Text = "초기화 후, 추가 도전 파티의 깨어남체, 열쇠 지령, 명륜을 다시 사용할 수 있지만, 해당 스테이지에서 추가로 완료해서 얻은 특훈 값이 차감됩니다(보상 상태에는 영향을 미치지 않음). 초기화하시겠습니까?"
+    Text = "초기화 후, 추가 도전 파티의 각성체, 열쇠 지령, 명륜을 다시 사용할 수 있지만, 해당 스테이지에서 추가로 완료해서 얻은 특훈 값이 차감됩니다(보상 상태에는 영향을 미치지 않음). 초기화하시겠습니까?"
   },
   TipsType_20226_LeftBtnDesc = {Text = "취소"},
   TipsType_20226_RightBtnDesc = {Text = "확인"},
@@ -3929,7 +3929,7 @@ local Text_TipsType = readonly({
     Text = "초기화 확인"
   },
   TipsType_20227_Desc = {
-    Text = "초기화 후, 현재 조사 파티의 깨어남체, 열쇠와 명륜을 다시 사용할 수 있으며, 추가 도전 파티가 현재 조사 파티를 대체합니다. 하지만 해당 스테이지에서 추가로 획득한 특훈 값은 차감됩니다(보상 상태에는 영향을 미치지 않음). 초기화하시겠습니까?"
+    Text = "초기화 후, 현재 조사 파티의 각성체, 열쇠와 명륜을 다시 사용할 수 있으며, 추가 도전 파티가 현재 조사 파티를 대체합니다. 하지만 해당 스테이지에서 추가로 획득한 특훈 값은 차감됩니다(보상 상태에는 영향을 미치지 않음). 초기화하시겠습니까?"
   },
   TipsType_20227_LeftBtnDesc = {Text = "취소"},
   TipsType_20227_RightBtnDesc = {Text = "확인"},
@@ -3948,7 +3948,7 @@ local Text_TipsType = readonly({
     Text = "구매 확인"
   },
   TipsType_20230_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20230_LeftBtnDesc = {Text = "종료"},
   TipsType_20230_RightBtnDesc = {
@@ -3958,7 +3958,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_20231_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20231_LeftBtnDesc = {Text = "종료"},
   TipsType_20231_RightBtnDesc = {
@@ -3968,7 +3968,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_20232_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20232_LeftBtnDesc = {Text = "종료"},
   TipsType_20232_RightBtnDesc = {
@@ -3989,7 +3989,7 @@ local Text_TipsType = readonly({
     Text = "이 스테이지에서는 지정된 열쇠 지령만 장착할 수 있으며, 교체는 불가능합니다."
   },
   TipsType_20235_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20235_LeftBtnDesc = {Text = "종료"},
   TipsType_20235_RightBtnDesc = {
@@ -3999,7 +3999,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_20236_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20236_LeftBtnDesc = {Text = "종료"},
   TipsType_20236_RightBtnDesc = {
@@ -4009,7 +4009,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_20237_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20237_LeftBtnDesc = {Text = "종료"},
   TipsType_20237_RightBtnDesc = {
@@ -4019,7 +4019,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_20238_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20238_LeftBtnDesc = {Text = "종료"},
   TipsType_20238_RightBtnDesc = {
@@ -4029,7 +4029,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_20239_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20239_LeftBtnDesc = {Text = "종료"},
   TipsType_20239_RightBtnDesc = {
@@ -4052,7 +4052,7 @@ local Text_TipsType = readonly({
     Text = "구매 확인"
   },
   TipsType_20250_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20250_LeftBtnDesc = {Text = "종료"},
   TipsType_20250_RightBtnDesc = {
@@ -4062,7 +4062,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_20251_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20251_LeftBtnDesc = {Text = "종료"},
   TipsType_20251_RightBtnDesc = {
@@ -4072,7 +4072,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_20252_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_20252_LeftBtnDesc = {Text = "종료"},
   TipsType_20252_RightBtnDesc = {
@@ -4085,7 +4085,7 @@ local Text_TipsType = readonly({
     Text = "‘천면인장’이 부족할 때의 대체 설정이 저장되었습니다."
   },
   TipsType_20300_Desc = {
-    Text = "이미 {s1} 포지션 깨어남체가 존재하여, 같은 편성에서 동일 포지션의 깨어남체를 사용할 수 없습니다."
+    Text = "이미 {s1} 포지션 각성체가 존재하여, 같은 편성에서 동일 포지션의 각성체를 사용할 수 없습니다."
   },
   TipsType_20301_Desc = {
     Text = "이제 「정기 훈련 미션」으로 이동할 수 있습니다!"
@@ -4116,7 +4116,7 @@ local Text_TipsType = readonly({
     Text = "자신의 초대 코드는 입력할 수 없습니다. 다른 수호자의 코드를 구해보세요."
   },
   TipsType_20356_Desc = {
-    Text = "플레이 시 프롤로그 스토리와 튜토리얼을 다시 경험할 수 있습니다!\n단, 플레이 중 스테이지의 모든 보상은 데모 버전으로, 실타래제로 획득할 수 없습니다.\n진행하시겠습니까?"
+    Text = "플레이 시 프롤로그 스토리와 튜토리얼을 다시 경험할 수 있습니다!\n단, 플레이 중 스테이지의 모든 보상은 데모 버전으로, 실제로 획득할 수 없습니다.\n진행하시겠습니까?"
   },
   TipsType_20356_LeftBtnDesc = {Text = "취소"},
   TipsType_20356_RightBtnDesc = {Text = "확인"},
@@ -4221,7 +4221,7 @@ local Text_TipsType = readonly({
     Text = "파견 레벨"
   },
   TipsType_40004_Desc = {
-    Text = "매 턴마다 사용하는 첫 번째 명령 카드의 임시 복사본이 초차원 공간으로 진입합니다. \n초차원 공간이 최대 수용량에 도달하면, 추가 초차원 턴 1회를 획득하며 실타래드를 유지합니다.\n 영역 숙련 효과: 턴 시작 시 일정 확률로 ‘영감’ 카드 1장을 손패에 추가합니다."
+    Text = "매 턴마다 사용하는 첫 번째 명령 카드의 임시 복사본이 초차원 공간으로 진입합니다. \n초차원 공간이 최대 수용량에 도달하면, 추가 초차원 턴 1회를 획득하며 실드를 유지합니다.\n 영역 숙련 효과: 턴 시작 시 일정 확률로 ‘영감’ 카드 1장을 손패에 추가합니다."
   },
   TipsType_40004_Title = {
     Text = "초차원 공간"
@@ -4241,7 +4241,7 @@ local Text_TipsType = readonly({
     Text = "숨겨진 자원"
   },
   TipsType_40008_Desc = {
-    Text = "전투 중 치명적인 위기 상황에서 발동할 수 있으며, 발동 시 1개를 소모합니다. 수호자의 HP와 깨어남체의 광기를 최대치로 회복시키며, 매일 오전 10시(한국 시간 기준)에 자동으로 1개를 획득합니다."
+    Text = "전투 중 치명적인 위기 상황에서 발동할 수 있으며, 발동 시 1개를 소모합니다. 수호자의 HP와 각성체의 광기를 최대치로 회복시키며, 매일 오전 10시(한국 시간 기준)에 자동으로 1개를 획득합니다."
   },
   TipsType_40008_Title = {
     Text = "응급 영지체"
@@ -4256,7 +4256,7 @@ local Text_TipsType = readonly({
   TipsType_AbyssChallengeResetTips_RightBtnDesc = {Text = "확인"},
   TipsType_AbyssChallengeResetTips_Title = {Text = "힌트"},
   TipsType_AbyssChallengeRevivalTips_Desc = {
-    Text = "은열쇠가 치명적인 위기를 감지했습니다. 응급 영지체를 사용하시겠습니까?\n(소생 시 응급 영지체 {s1}개를 소모하며, 응급 영지체는 매일 9시에 1개 자동 획득됩니다)"
+    Text = "은열쇠가 치명적인 위기를 감지했습니다. 응급 영지체를 사용하시겠습니까?\n(소생 시 응급 영지체 {s1}개를 소모하며, 응급 영지체는 매일 10시(한국 시간 기준)에 자동으로 1개를 획득합니다)"
   },
   TipsType_AbyssChallengeRevivalTips_LeftBtnDesc = {Text = "취소"},
   TipsType_AbyssChallengeRevivalTips_RightBtnDesc = {Text = "확인"},
@@ -4281,24 +4281,40 @@ local Text_TipsType = readonly({
     Text = "「장미 금권」이 부족하여 현재 보유한 「영지 비약」을 사용할 수 없습니다. 「장미 금권」을 보충한 후 다시 시도해 주세요."
   },
   TipsType_AwakerNotOpenTips_Desc = {
-    Text = "깨어남체가 아직 해제되지 않았습니다, 기대해 주세요."
+    Text = "각성체가 아직 해제되지 않았습니다, 기대해 주세요."
   },
   TipsType_AwakerRandomChestConfirm_Desc = {
-    Text = "<Blue:{s1}>을(를) 소비하여 <Blue:랜덤> 깨어남체 1개를 획득하시겠습니까?"
+    Text = "<Blue:{s1}>을(를) 소비하여 <Blue:랜덤> 각성체 1개를 획득하시겠습니까?"
   },
   TipsType_AwakerRandomChestConfirm_LeftBtnDesc = {Text = "취소"},
   TipsType_AwakerRandomChestConfirm_RightBtnDesc = {Text = "확인"},
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "사용 확인"
   },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = "핵심 과제를 해금하면 이번 시즌 과제 기간 동안 전투 되돌리기를 무제한으로 사용할 수 있습니다.\n지금 해금하러 이동하시겠습니까?"
+  },
+  TipsType_BacktrackJumptoPassportTips_LeftBtnDesc = {Text = "취소"},
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {Text = "확인"},
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "시간 역행"
+  },
+  TipsType_BacktrackNoActionTips_Desc = {
+    Text = "이번 턴에는 아직 아무 행동도 하지 않았습니다.\n되돌리기를 확인하시겠습니까?"
+  },
+  TipsType_BacktrackNoActionTips_LeftBtnDesc = {Text = "취소"},
+  TipsType_BacktrackNoActionTips_RightBtnDesc = {Text = "확인"},
+  TipsType_BacktrackNoActionTips_Title = {
+    Text = "시간 역행"
+  },
   TipsType_BattleCreateFail_Desc = {
-    Text = "전투 생성 실타래패"
+    Text = "전투 생성 실패"
   },
   TipsType_BattlePassAllCompleteTips_Desc = {
     Text = "현재 수밀기행을 모두 완료했습니다."
   },
   TipsType_BestExperienceTips_Chapter3_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_BestExperienceTips_Chapter3_LeftBtnDesc = {Text = "종료"},
   TipsType_BestExperienceTips_Chapter3_RightBtnDesc = {
@@ -4308,7 +4324,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_BestExperienceTips_Chapter7_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_BestExperienceTips_Chapter7_LeftBtnDesc = {Text = "종료"},
   TipsType_BestExperienceTips_Chapter7_RightBtnDesc = {
@@ -4318,7 +4334,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_BestExperienceTips_Chapter8_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_BestExperienceTips_Chapter8_LeftBtnDesc = {Text = "종료"},
   TipsType_BestExperienceTips_Chapter8_RightBtnDesc = {
@@ -4328,7 +4344,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_BestExperienceTips_ChapterS2_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_BestExperienceTips_ChapterS2_LeftBtnDesc = {Text = "종료"},
   TipsType_BestExperienceTips_ChapterS2_RightBtnDesc = {
@@ -4338,7 +4354,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_BestExperienceTips_ChapterS3_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_BestExperienceTips_ChapterS3_LeftBtnDesc = {Text = "종료"},
   TipsType_BestExperienceTips_ChapterS3_RightBtnDesc = {
@@ -4348,7 +4364,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_BestExperienceTips_ChapterS4_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_BestExperienceTips_ChapterS4_LeftBtnDesc = {Text = "종료"},
   TipsType_BestExperienceTips_ChapterS4_RightBtnDesc = {
@@ -4358,7 +4374,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_BestExperienceTips_ChapterS5_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_BestExperienceTips_ChapterS5_LeftBtnDesc = {Text = "종료"},
   TipsType_BestExperienceTips_ChapterS5_RightBtnDesc = {
@@ -4368,7 +4384,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_BestExperienceTips_MainStoryS1_6_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_BestExperienceTips_MainStoryS1_6_LeftBtnDesc = {Text = "종료"},
   TipsType_BestExperienceTips_MainStoryS1_6_RightBtnDesc = {
@@ -4378,7 +4394,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_BestExperienceTips_TwoAnniversarySubStage_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_BestExperienceTips_TwoAnniversarySubStage_LeftBtnDesc = {Text = "종료"},
   TipsType_BestExperienceTips_TwoAnniversarySubStage_RightBtnDesc = {
@@ -4391,7 +4407,7 @@ local Text_TipsType = readonly({
     Text = "즐겨찾기가 취소되었습니다."
   },
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "「장미 금권」× {s1}을 소모하여 구매하시겠습니까?"
+    Text = "「{s1}」× {s2}을(를) 소모하여 구매하시겠습니까?"
   },
   TipsType_CoinBulkBuyConfirm_LeftBtnDesc = {Text = "취소"},
   TipsType_CoinBulkBuyConfirm_RightBtnDesc = {Text = "확인"},
@@ -4405,7 +4421,7 @@ local Text_TipsType = readonly({
     Text = "자주 사용하는 조력 수호자가 최대치에 도달했습니다. 주 이용 조력 목록을 조정해 주세요."
   },
   TipsType_DiskIsFullOrViolation_Desc = {
-    Text = "파일 쓰기에 실타래패하였습니다. 디바이스 내 남은 저장 공간이 충분한지 확인해 주세요."
+    Text = "파일 쓰기에 실패하였습니다. 디바이스 내 남은 저장 공간이 충분한지 확인해 주세요."
   },
   TipsType_DiskIsFullOrViolation_RightBtnDesc = {Text = "확인"},
   TipsType_DiskSpaceNotEnough_Desc = {
@@ -4425,7 +4441,14 @@ local Text_TipsType = readonly({
     Text = "<color=#5EF2FF>페이즈 값</color>을 입력해 주세요."
   },
   TipsType_FilterMaxAwakerCountTips_Desc = {
-    Text = "최대 {s1}명의 깨어남체를 선택하여 필터링할 수 있습니다"
+    Text = "최대 {s1}명의 각성체를 선택하여 필터링할 수 있습니다"
+  },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = "은열쇠가 치명적인 위기를 감지했습니다. 응급 영지체를 가동하시겠습니까?\n<Blue:(최초 소생 시 응급 영지체가 소모되지 않습니다)>"
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {Text = "확인"},
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "부활 확인"
   },
   TipsType_FollowBackConfirm_Desc = {
     Text = "현재 페이지의 <color=#5EF2FF>{s1}</color>명의 팔로워를 팔로우하시겠습니까? \n\n<color=#96947F>팔로우 </color>{s2}<color=#A0A0A0>/{s3}\n한도를 초과하면 더 이상은 팔로우할 수 없습니다.</color>"
@@ -4436,15 +4459,22 @@ local Text_TipsType = readonly({
     Text = "맞팔로우 확인"
   },
   TipsType_FrenziedOmenUpgradeConfirm_Desc = {
-    Text = "이 작업은 대량의 자원을 소모하며, 깨어남체의 능력을 극한까지 키우고 싶을 때 적합합니다. 「광기의 징조」 강화를 확인하시겠습니까?"
+    Text = "이 작업은 대량의 자원을 소모하며, 각성체의 능력을 극한까지 키우고 싶을 때 적합합니다. 「광기의 징조」 강화를 확인하시겠습니까?"
   },
   TipsType_FrenziedOmenUpgradeConfirm_LeftBtnDesc = {Text = "취소"},
   TipsType_FrenziedOmenUpgradeConfirm_RightBtnDesc = {Text = "확인"},
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "강화 확인"
   },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = "새로운 버전이 감지되었습니다. 신속히 업데이트해 주세요:\n{s1}\n(GM에서 비활성화 가능)"
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {Text = "확인"},
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "버전 정보"
+  },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
-    Text = "해당 작업은 대량의 자원을 소모하며, 깨어남체의 능력을 극한까지 키우고 싶을 때 적합합니다. 「내재 영격」 강화를 확인하시겠습니까?"
+    Text = "해당 작업은 대량의 자원을 소모하며, 각성체의 능력을 극한까지 키우고 싶을 때 적합합니다. 「내재 영격」 강화를 확인하시겠습니까?"
   },
   TipsType_GnosticPotentialUpgradeConfirm_LeftBtnDesc = {Text = "취소"},
   TipsType_GnosticPotentialUpgradeConfirm_RightBtnDesc = {Text = "확인"},
@@ -4460,12 +4490,15 @@ local Text_TipsType = readonly({
     Text = "텍스트 식별 리소스 다운로드 중이니, 잠시 후에 다시 시도해 주세요."
   },
   TipsType_LimitAwakerEnlightenmentOverflowTips_Desc = {
-    Text = "해당 깨어남체의 영혼 깨어남이 가득 찼습니다.\n선택 시 ‘노시스 조각’× 6 및 ‘정제된 노시스 조각’× 2만 획득합니다."
+    Text = "해당 각성체의 영혼 각성이 가득 찼습니다.\n선택 시 ‘노시스 조각’× 6 및 ‘정제된 노시스 조각’× 2만 획득합니다."
   },
   TipsType_LimitAwakerEnlightenmentOverflowTips_LeftBtnDesc = {Text = "취소"},
   TipsType_LimitAwakerEnlightenmentOverflowTips_RightBtnDesc = {Text = "계속"},
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "확인 선택"
+  },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "{s1} 스테이지 「{s2}」 완료 시 해금."
   },
   TipsType_MainResetBG_Desc = {
     Text = "기숙사의 배경 <Blue:「화면」>과<Blue:「음악」>을 기본값으로 복원하시겠습니까?"
@@ -4488,20 +4521,20 @@ local Text_TipsType = readonly({
     Text = "상대방이 <Blue:{s1}>의 초대를 거절했습니다. 모드를 다시 선택하세요."
   },
   TipsType_PVEExceedMaxRoundsTips_Desc = {
-    Text = "전투 라운드 수가 상한에 도달했습니다\n\n유일한 수호자여\n이제 어떤 선택을 하시겠습니까?"
+    Text = "전투 턴 수가 한계에 도달했습니다.\n\n유일한 수호자 님,\n이제 어떠한 선택을 하시겠습니까?"
   },
   TipsType_PVEExceedMaxRoundsTips_LeftBtnDesc = {Text = "재전투"},
   TipsType_PVEExceedMaxRoundsTips_RightBtnDesc = {
     Text = "잠시 후퇴하기"
   },
   TipsType_PVEExceedMaxRoundsTips_Title = {
-    Text = "조사 실타래패"
+    Text = "조사 실패"
   },
   TipsType_PVEReplayErrorTips_Desc = {
-    Text = "전투 재생 오류가 발생했습니다. 나중에 다시 시도해 주세요."
+    Text = "전투 리플레이 획득 오류입니다. 잠시 후 다시 시도해 주세요."
   },
   TipsType_PVEReplayMaxRounds_Desc = {
-    Text = "리플레이가 턴 25개 중 최대 한도에 도달했습니다.\n리플레이를 종료합니다."
+    Text = "리플레이가 턴 {s1}개 중 최대 한도에 도달했습니다.\n리플레이를 종료합니다."
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {Text = "확인"},
   TipsType_PVEReplayMaxRounds_Title = {
@@ -4523,10 +4556,10 @@ local Text_TipsType = readonly({
     Text = "전투 리플레이 중에는 조작이 불가능합니다."
   },
   TipsType_PVETeamShareCodeCopyTips_Desc = {
-    Text = "클립보드에 복사되었습니다."
+    Text = "대결이 클립보드에 복사되었습니다."
   },
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "클립보드에서 <color=#5EF2FF>조사 작전</color> 편성이 올바르게 인식되지 않았습니다."
+    Text = "클립보드에서 <color=#5EF2FF>조사 행동</color> 편대를 올바르게 인식하지 못했습니다."
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = "해당 편성 코드에 대한 파티 구성을 저장하시겠습니까?\n해당 구성을 보유하지 않은 부분은 비어 있게 됩니다."
@@ -4537,17 +4570,17 @@ local Text_TipsType = readonly({
     Text = "저장 확인"
   },
   TipsType_PVETeamShareCodeSpecialTeamAssignTips_Desc = {
-    Text = "해당 파티에는 프리셋 깨어남체가 포함되어 있어 편성 코드를 복사하거나 가져올 수 없습니다."
+    Text = "해당 파티에는 프리셋 각성체가 포함되어 있어 편성 코드를 복사하거나 가져올 수 없습니다."
   },
   TipsType_PVPExceedMaxRoundsTips_Loser_Desc = {
-    Text = "대국이 라운드 상한에 도달했습니다. 선공 측이 대국을 종결하지 못하여 패배로 판정됩니다."
+    Text = "체스 턴이 한계에 도달했습니다. 선공 측이 체스를 종결하지 못하여 패배로 판정됩니다."
   },
   TipsType_PVPExceedMaxRoundsTips_Loser_RightBtnDesc = {Text = "확인"},
   TipsType_PVPExceedMaxRoundsTips_Loser_Title = {
     Text = "대전 종료"
   },
   TipsType_PVPExceedMaxRoundsTips_Winner_Desc = {
-    Text = "대국이 라운드 상한에 도달했습니다. 후공 측이 최후까지 성공적으로 버텨내어 승리로 판정됩니다."
+    Text = "체스 턴이 한계에 도달했습니다. 후공 측이 마지막까지 성공적으로 버텨내어 승리로 판정됩니다."
   },
   TipsType_PVPExceedMaxRoundsTips_Winner_RightBtnDesc = {Text = "확인"},
   TipsType_PVPExceedMaxRoundsTips_Winner_Title = {
@@ -4562,7 +4595,7 @@ local Text_TipsType = readonly({
     Text = "항복 확인"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "클립보드에서 <color=#5EF2FF>페이즈 체스</color> 편성 데이터를 읽어 오는 데 실타래패했습니다."
+    Text = "클립보드에서 <color=#5EF2FF>위상 대전</color> 편대를 올바르게 인식하지 못했습니다."
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "해당 수호자를 차단하시겠습니까?"
@@ -4593,16 +4626,16 @@ local Text_TipsType = readonly({
     Text = "상대방이 대전 요청을 거절했습니다."
   },
   TipsType_PassportHoistTips1_Desc = {
-    Text = "「기초 활성 이온」\n·해제 후, 이번 기간 코어 과제 지속 기간 동안 「일상 시험 훈련」의 「기초 활성 이온」 누적 보상에서 획득하는 「현실타래의 기점」, 「무구의 은핵」, 「경험」, 「은심」이 3배로 증가합니다. 「코어 과제」 구매 후 이번 기간에 이미 수령한 「기초 활성 이온」 누적 보상의 추가 배율 부분이 소급 지급됩니다."
+    Text = "「기초 활성 이온」\n·해제 후, 이번 기간 코어 과제 지속 기간 동안 「일상 시험 훈련」의 「기초 활성 이온」 누적 보상에서 획득하는 「현실의 기점」, 「무구의 은핵」, 「경험」, 「은심」이 3배로 증가합니다. 「코어 과제」 구매 후 이번 기간에 이미 수령한 「기초 활성 이온」 누적 보상의 추가 배율 부분이 소급 지급됩니다."
   },
   TipsType_PassportHoistTips2_Desc = {
-    Text = "「시간 역행」\n·전투 중 경험한 턴으로 돌아갈 수 있습니다.\n·전투의 앞선 25턴 중 아무 턴으로 돌아갈 수 있습니다.\n·다시 도전한 후에도 역행 기능을 사용하여 이전 턴으로 돌아갈 수 있습니다."
+    Text = "「시간 역행」\n·수호자는 매일 5회 「시간 역행」 기회를 얻습니다.\n·핵심 과제를 해금하면 <color=#5EF2FF>무제한</color>으로 「시간 역행」을 사용할 수 있습니다.\n·「시간 역행」으로 전투 중 경험한 임의의 턴으로 돌아갈 수 있습니다.\n·다시 도전한 후에도 역행 기능을 사용하여 이전 턴으로 돌아갈 수 있습니다."
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = "「페이즈 체스」\n·해제 후, 이번 과제 시즌 지속 기간 동안 「페이즈 체스」의 모든 카드를 사용할 수 있습니다."
   },
   TipsType_Password_CopiedTips_Desc = {
-    Text = "<color=#5EF2FF>페이즈 값</color>이 클립보드에 복사되었습니다."
+    Text = "<color=#5EF2FF>위상값</color>이(가) 클립보드에 복사되었습니다."
   },
   TipsType_PayMoneyBuyConfirmDescDetail_Desc = {
     Text = "<Blue:「원액」 × {s1} >을(를) 소비하여 구매하시겠습니까?\n\n<size=30><color=#ACBFCA>「원액」 소비 시, 증정된 「원액」을 우선 차감합니다.\n(추출: {s2}, 증정: {s3})</color></size>"
@@ -4631,6 +4664,28 @@ local Text_TipsType = readonly({
   TipsType_PvpHideCommentConfirm_Title = {Text = "숨기기"},
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "네트워크 오류가 감지되어 매칭이 잠시 중단되었습니다."
+  },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "해당 사용자의 모든 댓글을 복원하시겠습니까?"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc = {Text = "아니요"},
+  TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc = {Text = "네"},
+  TipsType_PvpRecoverHideCommentConfirm_Title = {
+    Text = "숨김 해제"
+  },
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "서로 팔로우해야 관전할 수 있습니다"
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "이번 관전에서 퇴장당하셨습니다"
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {Text = "확인"},
+  TipsType_PvpSpectateNotKickTip_Title = {Text = "힌트"},
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "상대방이 현재 상전 대결 중이 아니므로 관전할 수 없습니다"
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "해당 수호자는 관전을 열지 않았습니다"
   },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = "전투 중입니다. 이전 전투를 계속하시겠습니까? \n「질주하는 환희 특급」 시즌이 업데이트되었습니다. 계속 도전하면 최신 시즌 임무를 완료할 수 있지만, 「귀빈 명단」에는 입장할 수 없습니다."
@@ -4680,13 +4735,13 @@ local Text_TipsType = readonly({
     Text = "리플레이 정보는 비어 있을 수 없습니다."
   },
   TipsType_SchoolConflictTips_Desc = {
-    Text = "파티 내 깨어남체에 영역 충돌이 발생했습니다. 조정해 주세요."
+    Text = "파티 내 각성체에 영역 충돌이 발생했습니다. 조정해 주세요."
   },
   TipsType_SelectedAwakensAndCardsExceedLimit_Desc = {
     Text = "선택한 수량을 초과했습니다"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "해당 랭킹 데이터가 아직 로딩되지 않았습니다. 잠시 후 다시 화면을 열어 주세요."
+    Text = "해당 랭킹 데이터가 아직 로드되지 않았습니다. 잠시 후 화면을 다시 열어주세요."
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {Text = "확인"},
   TipsType_ServerRankDataLoading_Title = {
@@ -4703,6 +4758,16 @@ local Text_TipsType = readonly({
   TipsType_SocialRecordHideTips_Desc = {
     Text = "전투 기록이 숨겨져 있습니다"
   },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "해당 난이도는 작전을 수행하기에 너무 쉬운 난이도입니다. 어려움 난이도에는 전용 보상이 준비되어 있으니, 도전해 보시겠습니까?"
+  },
+  TipsType_StageOverkillTips_LeftBtnDesc = {
+    Text = "다음 기회에"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {Text = "확인"},
+  TipsType_StageOverkillTips_Title = {
+    Text = "난이도 주의"
+  },
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "Steam에서 「설정-게임 중」 및 본 게임 「속성-일반」에서 「게임 중 Steam 오버레이 활성화」를 켠 후 게임을 재시작하여 다시 시도해 보세요."
   },
@@ -4716,7 +4781,7 @@ local Text_TipsType = readonly({
     Text = "로그인 오류"
   },
   TipsType_SubBestExperienceTips_Chapter3_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_SubBestExperienceTips_Chapter3_LeftBtnDesc = {Text = "종료"},
   TipsType_SubBestExperienceTips_Chapter3_RightBtnDesc = {
@@ -4726,7 +4791,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_SubBestExperienceTips_Chapter5_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_SubBestExperienceTips_Chapter5_LeftBtnDesc = {Text = "종료"},
   TipsType_SubBestExperienceTips_Chapter5_RightBtnDesc = {
@@ -4736,7 +4801,7 @@ local Text_TipsType = readonly({
     Text = "조사 확인"
   },
   TipsType_SubBestExperienceTips_ChapterS2_Desc = {
-    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실타래 것을 권장합니다."
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
   },
   TipsType_SubBestExperienceTips_ChapterS2_LeftBtnDesc = {Text = "종료"},
   TipsType_SubBestExperienceTips_ChapterS2_RightBtnDesc = {
@@ -4745,8 +4810,18 @@ local Text_TipsType = readonly({
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
     Text = "조사 확인"
   },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "최상의 스토리 경험을 위해 아래 조사 스테이지를 먼저 완료하실 것을 권장합니다."
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_LeftBtnDesc = {Text = "종료"},
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "조사해야 함"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
+    Text = "조사 확인"
+  },
   TipsType_SummonFailureTips_Desc = {
-    Text = "깨어남 소모 재료 정보가 변경되었습니다. 다시 깨어남해 주세요."
+    Text = "각성 소모 재료 정보가 변경되었습니다. 다시 각성해 주세요."
   },
   TipsType_SummonPriorityNotEnoughTips_Desc = {
     Text = "<Blue:「{s2}」>이(가) {s1}개 부족합니다. <Blue:「{s4}」×{s3} >로 대체하여 소모하시겠습니까?"
@@ -4760,7 +4835,7 @@ local Text_TipsType = readonly({
     Text = "<Blue:주의 사항: 선택 후, 이번 이벤트 동안은 변경할 수 없습니다!>"
   },
   TipsType_SummonType_14SelectConfirm_Desc = {
-    Text = "깨어남체 <OrangeQuality:「{s1}」, 「{s2}」, 「{s3}」, 「{s4}」>을(를) 이번 이벤트 획득률 향상 깨어남체로 지정하시겠습니까?"
+    Text = "각성체 <OrangeQuality:「{s1}」, 「{s2}」, 「{s3}」, 「{s4}」>을(를) 이번 이벤트 획득률 향상 각성체로 지정하시겠습니까?"
   },
   TipsType_SummonType_14SelectConfirm_LeftBtnDesc = {Text = "취소"},
   TipsType_SummonType_14SelectConfirm_RightBtnDesc = {Text = "확인"},
@@ -4802,10 +4877,10 @@ local Text_TipsType = readonly({
     Text = "자동 전사 확인"
   },
   TipsType_TrinketBagFullTips_Desc = {
-    Text = "비밀 계약 가방이 가득 찼습니다"
+    Text = "비밀계약 보관함이 이미 가득찼습니다."
   },
   TipsType_TrinketBatchUnbindTips_Desc = {
-    Text = "모든 비밀 계약을 분리하시겠습니까?"
+    Text = "모든 비밀계약을 분리하시겠습니까?"
   },
   TipsType_TrinketBatchUnbindTips_LeftBtnDesc = {Text = "취소"},
   TipsType_TrinketBatchUnbindTips_RightBtnDesc = {Text = "확인"},
@@ -4813,10 +4888,10 @@ local Text_TipsType = readonly({
     Text = "분리 확인"
   },
   TipsType_TrinketBindSaveTips_Desc = {
-    Text = "결합된 비밀 계약이 존재하여 방안으로 저장할 수 없습니다!"
+    Text = "결합된 비밀계약이 존재해 방안으로 저장할 수 없습니다!"
   },
   TipsType_TrinketBindTips_Desc = {
-    Text = "다음 비밀 계약을 결합하시겠습니까? 다른 각성체에 장착되어 있거나 편성/방안/지원전에 존재하는 비밀 계약은 자동으로 해제됩니다."
+    Text = "다음 비밀계약을 결합하시겠습니까? 다른 각성체에 장착되어 있거나 편성/방안/조력에 존재하는 비밀계약은 자동으로 해제됩니다."
   },
   TipsType_TrinketBindTips_LeftBtnDesc = {Text = "취소"},
   TipsType_TrinketBindTips_RightBtnDesc = {Text = "확인"},
@@ -4832,7 +4907,7 @@ local Text_TipsType = readonly({
     Text = "결합 변경 확인"
   },
   TipsType_TrinketHighLevelBatchUnbindTips_Desc = {
-    Text = "모든 밀계를 분해하시겠습니까?\n\n<color=#9BA3A2><size=30>선택한 재료에 +12 밀계 부품이 포함되어 있습니다.</size></color>"
+    Text = "모든 비밀계약을 분해하시겠습니까?\n\n<color=#9BA3A2><size=30>선택한 재료에 +12 비밀계약 부품이 포함되어 있습니다.</size></color>"
   },
   TipsType_TrinketHighLevelBatchUnbindTips_LeftBtnDesc = {Text = "취소"},
   TipsType_TrinketHighLevelBatchUnbindTips_RightBtnDesc = {Text = "확인"},
@@ -4840,7 +4915,7 @@ local Text_TipsType = readonly({
     Text = "분리 확인"
   },
   TipsType_TrinketHighLevelChangeBindTips_Desc = {
-    Text = "결합을 변경하시겠습니까?\n\n<color=#9BA3A2><size=30>선택한 소재 중 +12 비밀 계약 부품이 포함되어 있습니다.</size></color>"
+    Text = "결합을 변경하시겠습니까?\n\n<color=#9BA3A2><size=30>선택한 소재 중 +12 비밀계약 부품이 포함되어 있습니다.</size></color>"
   },
   TipsType_TrinketHighLevelChangeBindTips_LeftBtnDesc = {Text = "취소"},
   TipsType_TrinketHighLevelChangeBindTips_RightBtnDesc = {Text = "확인"},
@@ -4848,7 +4923,7 @@ local Text_TipsType = readonly({
     Text = "결합 변경 확인"
   },
   TipsType_TrinketHighLevelUnbindTips_Desc = {
-    Text = "해당 비밀 계약을 분리하시겠습니까?\n\n<color=#9BA3A2><size=30>선택한 소재 중 +12 비밀 계약 부품이 포함되어 있습니다.</size></color>"
+    Text = "해당 비밀계약을 분리하시겠습니까?\n\n<color=#9BA3A2><size=30>선택한 소재 중 +12 비밀계약 부품이 포함되어 있습니다.</size></color>"
   },
   TipsType_TrinketHighLevelUnbindTips_LeftBtnDesc = {Text = "취소"},
   TipsType_TrinketHighLevelUnbindTips_RightBtnDesc = {Text = "확인"},
@@ -4856,7 +4931,7 @@ local Text_TipsType = readonly({
     Text = "분리 확인"
   },
   TipsType_TrinketUnbindTips_Desc = {
-    Text = "해당 비밀 계약을 분리하시겠습니까?"
+    Text = "해당 비밀계약을 분리하시겠습니까?"
   },
   TipsType_TrinketUnbindTips_LeftBtnDesc = {Text = "취소"},
   TipsType_TrinketUnbindTips_RightBtnDesc = {Text = "확인"},
@@ -4864,7 +4939,7 @@ local Text_TipsType = readonly({
     Text = "분리 확인"
   },
   TipsType_TryAgainLaterTips_Desc = {
-    Text = "해당 <color=#5EF2FF>페이즈 값</color>이 사용 중입니다. 잠시 후 다시 시도하세요."
+    Text = "해당 <color=#5EF2FF>위상값</color>을(를) 사용 중입니다. 잠시 후 다시 시도해 주세요."
   },
   TipsType_WaitOppositeSideAccept_Desc = {
     Text = "<Blue:{s2}>의 초대를 수락하기를 기다리는 중\n{s1}\n입니다."

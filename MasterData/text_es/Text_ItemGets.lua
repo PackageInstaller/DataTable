@@ -376,9 +376,6 @@ local Text_ItemGets = readonly({
   ItemGets_146380_Desc = {
     Text = "Capítulo de las Estrellas ordinario 6-6"
   },
-  ItemGets_146982_Desc = {
-    Text = "Pasar Inmersión en la conciencia - Texto temporal"
-  },
   ItemGets_147550_Desc = {
     Text = "Pasar Inmersión en la conciencia - Texto temporal"
   },
@@ -388,131 +385,194 @@ local Text_ItemGets = readonly({
   ItemGets_147803_Desc = {
     Text = "Desmantelar \"Fragmento de Retroceso del Alma\""
   },
+  ItemGets_148891_Desc = {
+    Text = "Pasar Inmersión en la conciencia–Pentamerón"
+  },
+  ItemGets_151451_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–2"
+  },
+  ItemGets_151452_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–6"
+  },
+  ItemGets_151453_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–12"
+  },
+  ItemGets_151454_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–13"
+  },
+  ItemGets_151455_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–7"
+  },
+  ItemGets_151456_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–9"
+  },
+  ItemGets_151457_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–17"
+  },
+  ItemGets_151458_Desc = {
+    Text = "Primera vez completando la etapa de la trama principal–Capítulo de las Estrellas capítulo 7"
+  },
+  ItemGets_151459_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–5"
+  },
+  ItemGets_151460_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–14"
+  },
+  ItemGets_151461_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–16"
+  },
+  ItemGets_151462_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–10"
+  },
+  ItemGets_151463_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–8"
+  },
+  ItemGets_151464_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–3"
+  },
+  ItemGets_151465_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–15"
+  },
+  ItemGets_151466_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–4"
+  },
+  ItemGets_151467_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–11"
+  },
+  ItemGets_151468_Desc = {
+    Text = "Capítulo de las Estrellas ordinario 7–1"
+  },
+  ItemGets_151853_Desc = {
+    Text = "Inmersión profunda en la psique: Los diarios de una princesa"
+  },
+  ItemGets_154062_Desc = {
+    Text = "Vincular cuenta de Discord"
+  },
   ItemGets_17853_Desc = {
     Text = "Búsqueda de cupones de oro"
   },
   ItemGets_17854_Desc = {
-    Text = "Historia Principal Normal 5-14"
+    Text = "Principal normal 5-14"
   },
   ItemGets_17855_Desc = {
-    Text = "Primera finalización de la historia principal"
+    Text = "Primera vez en nivel principal"
   },
   ItemGets_17856_Desc = {
     Text = "Cluster caótico"
   },
   ItemGets_17857_Desc = {
-    Text = "Historia Principal Clasificación de Estrellas - Capítulo 6"
+    Text = "Puntuación de estrellas principal - Capítulo 6"
   },
   ItemGets_17858_Desc = {
-    Text = "Rueda de Destino del Despertador"
+    Text = "Rueda del destino del despertado"
   },
   ItemGets_17859_Desc = {
     Text = "Síntesis de materiales"
   },
   ItemGets_17860_Desc = {
-    Text = "Pacto del Despertador"
+    Text = "Pacto del despertador"
   },
   ItemGets_17861_Desc = {
-    Text = "Historia Principal Clasificación de Estrellas - Capítulo 1"
+    Text = "Puntuación de estrellas principal - Capítulo 1"
   },
   ItemGets_17862_Desc = {
-    Text = "Misión principal normal 2-1"
+    Text = "Principal normal 2-1"
   },
   ItemGets_17863_Desc = {
-    Text = "Historia Principal Normal 2-2"
+    Text = "Principal normal 2-2"
   },
   ItemGets_17864_Desc = {
-    Text = "Misión principal normal 2-3"
+    Text = "Principal normal 2-3"
   },
   ItemGets_17865_Desc = {
-    Text = "Misión principal normal 2-4"
+    Text = "Principal normal 2-4"
   },
   ItemGets_17866_Desc = {
-    Text = "Logros de la Historia Principal"
+    Text = "Logro de nivel principal"
   },
   ItemGets_17867_Desc = {
-    Text = "Historia Principal Normal 2-6"
+    Text = "Principal normal 2-6"
   },
   ItemGets_17868_Desc = {
-    Text = "Historia Principal Normal 2-7"
+    Text = "Principal normal 2-7"
   },
   ItemGets_17869_Desc = {
-    Text = "Misión principal normal 2-8"
+    Text = "Principal normal 2-8"
   },
   ItemGets_17870_Desc = {
-    Text = "Misión principal normal 2-9"
+    Text = "Principal normal 2-9"
   },
   ItemGets_17871_Desc = {
-    Text = "Historia Principal Normal 1-1"
+    Text = "Principal normal 1-1"
   },
   ItemGets_17872_Desc = {
-    Text = "Misión principal normal 1-7"
+    Text = "Principal normal 1-7"
   },
   ItemGets_17873_Desc = {
-    Text = "Misión principal normal 1-6"
+    Text = "Principal normal 1-6"
   },
   ItemGets_17874_Desc = {
-    Text = "Misión principal normal 1-5"
+    Text = "Principal normal 1-5"
   },
   ItemGets_17875_Desc = {
-    Text = "Historia Principal Normal 1-4"
+    Text = "Principal normal 1-4"
   },
   ItemGets_17876_Desc = {
     Text = "Síntesis de materiales"
   },
   ItemGets_17877_Desc = {
-    Text = "Primera finalización de la misión principal - Capítulo 1"
+    Text = "Primera vez en nivel principal - Capítulo 1"
   },
   ItemGets_17879_Desc = {
     Text = "Intercambio de inmersión profunda"
   },
   ItemGets_17880_Desc = {
-    Text = "Misión Principal Normal 6-8"
+    Text = "Historia principal normal 6-8"
   },
   ItemGets_17881_Desc = {
-    Text = "Historia Principal Normal 6-9"
+    Text = "Historia principal normal 6-9"
   },
   ItemGets_17882_Desc = {
-    Text = "Historia Principal Normal 6-4"
+    Text = "Historia principal normal 6-4"
   },
   ItemGets_17883_Desc = {
-    Text = "Historia Principal Normal 6-5"
+    Text = "Historia principal normal 6-5"
   },
   ItemGets_17884_Desc = {
-    Text = "Historia Principal Normal 6-6"
+    Text = "Historia principal normal 6-6"
   },
   ItemGets_17885_Desc = {
-    Text = "Historia Principal Normal 6-7"
+    Text = "Historia principal normal 6-7"
   },
   ItemGets_17886_Desc = {
-    Text = "Historia Principal Normal 6-1"
+    Text = "Historia principal normal 6-1"
   },
   ItemGets_17887_Desc = {
-    Text = "Historia Principal Normal 6-2"
+    Text = "Historia principal normal 6-2"
   },
   ItemGets_17888_Desc = {
-    Text = "Misión Principal Normal 6-3"
+    Text = "Historia principal normal 6-3"
   },
   ItemGets_17889_Desc = {
     Text = "Descomposición de la rueda del destino"
   },
   ItemGets_17890_Desc = {
-    Text = "Primera finalización de la misión principal - Capítulo 4"
+    Text = "Primera vez en nivel principal - Capítulo 4"
   },
   ItemGets_17891_Desc = {
     Text = "Síntesis de materiales"
   },
   ItemGets_17892_Desc = {
-    Text = "Clasificación de la Historia Principal"
+    Text = "Puntuación de estrellas principal"
   },
   ItemGets_17893_Desc = {
-    Text = "Primera finalización de la misión principal - Capítulo 6"
+    Text = "Primera vez en nivel principal - Capítulo 6"
   },
   ItemGets_17894_Desc = {
     Text = "Lágrimas de muñeca"
   },
   ItemGets_17895_Desc = {
-    Text = "Historia Principal Clasificación de Estrellas - Capítulo 2"
+    Text = "Puntuación de estrellas principal - Capítulo 2"
   },
   ItemGets_17896_Desc = {
     Text = "Nido de gusanos"
@@ -527,49 +587,49 @@ local Text_ItemGets = readonly({
     Text = "Intercambio de sedimentación"
   },
   ItemGets_17900_Desc = {
-    Text = "Misión Principal Difícil 3-10"
+    Text = "Principal difícil 3-10"
   },
   ItemGets_17901_Desc = {
-    Text = "Misión Principal Normal 5-13"
+    Text = "Principal normal 5-13"
   },
   ItemGets_17902_Desc = {
-    Text = "Historia Principal Normal 5-12"
+    Text = "Principal normal 5-12"
   },
   ItemGets_17903_Desc = {
-    Text = "Misión Principal Normal 5-11"
+    Text = "Principal normal 5-11"
   },
   ItemGets_17904_Desc = {
-    Text = "Historia Principal Normal 5-10"
+    Text = "Principal normal 5-10"
   },
   ItemGets_17905_Desc = {
-    Text = "Historia Principal Normal 4-10"
+    Text = "Principal normal 4-10"
   },
   ItemGets_17906_Desc = {
-    Text = "Misión Principal Normal 4-11"
+    Text = "Principal normal 4-11"
   },
   ItemGets_17907_Desc = {
-    Text = "Historia Principal Normal 4-12"
+    Text = "Principal normal 4-12"
   },
   ItemGets_17908_Desc = {
-    Text = "Historia Principal Normal 4-13"
+    Text = "Principal normal 4-13"
   },
   ItemGets_17909_Desc = {
-    Text = "Historia Principal Normal 4-14"
+    Text = "Principal normal 4-14"
   },
   ItemGets_17910_Desc = {
-    Text = "Misión Principal Normal 4-15"
+    Text = "Principal normal 4-15"
   },
   ItemGets_17911_Desc = {
-    Text = "Misión Principal Normal 4-16"
+    Text = "Principal normal 4-16"
   },
   ItemGets_17912_Desc = {
-    Text = "Historia Principal Normal 6-12"
+    Text = "Historia principal normal 6-12"
   },
   ItemGets_17913_Desc = {
-    Text = "Historia Principal Normal 6-10"
+    Text = "Historia principal normal 6-10"
   },
   ItemGets_17914_Desc = {
-    Text = "Historia Principal Normal 6-11"
+    Text = "Historia principal normal 6-11"
   },
   ItemGets_17915_Desc = {
     Text = "Síntesis de materiales"
@@ -578,55 +638,55 @@ local Text_ItemGets = readonly({
     Text = "El secreto de las figuras de cera"
   },
   ItemGets_17917_Desc = {
-    Text = "Historia Principal Normal 4-2"
+    Text = "Principal normal 4-2"
   },
   ItemGets_17918_Desc = {
-    Text = "Historia Principal Normal 4-3"
+    Text = "Principal normal 4-3"
   },
   ItemGets_17919_Desc = {
-    Text = "Historia Principal Normal 4-1"
+    Text = "Principal normal 4-1"
   },
   ItemGets_17920_Desc = {
-    Text = "Misión Principal Normal 4-6"
+    Text = "Principal normal 4-6"
   },
   ItemGets_17921_Desc = {
     Text = "Residuo dimensional"
   },
   ItemGets_17922_Desc = {
-    Text = "Historia Principal Normal 4-4"
+    Text = "Principal normal 4-4"
   },
   ItemGets_17923_Desc = {
-    Text = "Historia Principal Normal 4-5"
+    Text = "Principal normal 4-5"
   },
   ItemGets_17924_Desc = {
-    Text = "Historia Principal Difícil 4-12"
+    Text = "Principal difícil 4-12"
   },
   ItemGets_17925_Desc = {
-    Text = "Historia Principal Normal 4-8"
+    Text = "Principal normal 4-8"
   },
   ItemGets_17926_Desc = {
-    Text = "Historia Principal Normal 4-9"
+    Text = "Principal normal 4-9"
   },
   ItemGets_17927_Desc = {
     Text = "Preparación y afilado"
   },
   ItemGets_17928_Desc = {
-    Text = "Misión principal normal 1-13"
+    Text = "Principal normal 1-13"
   },
   ItemGets_17929_Desc = {
-    Text = "Historia Principal Normal 1-12"
+    Text = "Principal normal 1-12"
   },
   ItemGets_17930_Desc = {
-    Text = "Misión principal normal 1-11"
+    Text = "Principal normal 1-11"
   },
   ItemGets_17931_Desc = {
-    Text = "Misión principal normal 1-10"
+    Text = "Principal normal 1-10"
   },
   ItemGets_17932_Desc = {
     Text = "Síntesis de materiales"
   },
   ItemGets_17933_Desc = {
-    Text = "Historia Principal Normal 1-14"
+    Text = "Principal normal 1-14"
   },
   ItemGets_17935_Desc = {
     Text = "Síntesis de materiales"
@@ -634,9 +694,11 @@ local Text_ItemGets = readonly({
   ItemGets_17936_Desc = {
     Text = "Notas: Informes de misión"
   },
-  ItemGets_17937_Desc = {Text = "Curriculum"},
+  ItemGets_17937_Desc = {
+    Text = "Registro de temas"
+  },
   ItemGets_17938_Desc = {
-    Text = "Clasificación de la Historia Principal - Capítulo 3"
+    Text = "Puntuación de estrellas principal - Capítulo 3"
   },
   ItemGets_17939_Desc = {
     Text = "Síntesis de materiales"
@@ -660,67 +722,67 @@ local Text_ItemGets = readonly({
     Text = "Mejora del despertado"
   },
   ItemGets_17947_Desc = {
-    Text = "Misión Principal Difícil 1-8"
+    Text = "Principal difícil 1-8"
   },
   ItemGets_17948_Desc = {
-    Text = "Misión Principal Normal 3-9"
+    Text = "Principal normal 3-9"
   },
   ItemGets_17949_Desc = {
-    Text = "Historia Principal Normal 3-8"
+    Text = "Principal normal 3-8"
   },
   ItemGets_17950_Desc = {
-    Text = "Misión Principal Normal 3-5"
+    Text = "Principal normal 3-5"
   },
   ItemGets_17951_Desc = {
-    Text = "Misión Principal Normal 3-4"
+    Text = "Principal normal 3-4"
   },
   ItemGets_17952_Desc = {
-    Text = "Historia Principal Normal 3-7"
+    Text = "Principal normal 3-7"
   },
   ItemGets_17953_Desc = {
-    Text = "Misión Principal Normal 3-6"
+    Text = "Principal normal 3-6"
   },
   ItemGets_17954_Desc = {
-    Text = "Historia Principal Normal 3-1"
+    Text = "Principal normal 3-1"
   },
   ItemGets_17955_Desc = {
-    Text = "Misión Principal Normal 3-3"
+    Text = "Principal normal 3-3"
   },
   ItemGets_17956_Desc = {
-    Text = "Misión Principal Normal 3-2"
+    Text = "Principal normal 3-2"
   },
   ItemGets_17957_Desc = {
-    Text = "Actualización de Habilidad de Despertador"
+    Text = "Mejora de habilidades del despertador"
   },
   ItemGets_17958_Desc = {
-    Text = "Primera Finalización de la Misión Principal - Capítulo 5"
+    Text = "Primera vez en nivel principal - Capítulo 5"
   },
   ItemGets_17959_Desc = {
     Text = "Síntesis de materiales"
   },
   ItemGets_17960_Desc = {
-    Text = "Misión principal normal 2-5"
+    Text = "Principal normal 2-5"
   },
   ItemGets_17961_Desc = {
-    Text = "Historia Principal Normal 4-7"
+    Text = "Principal normal 4-7"
   },
   ItemGets_17962_Desc = {
-    Text = "Clasificación de la Historia Principal - Capítulo 5"
+    Text = "Puntuación de estrellas principal - Capítulo 5"
   },
   ItemGets_17963_Desc = {
-    Text = "Misión Principal Normal 3-11"
+    Text = "Principal normal 3-11"
   },
   ItemGets_17964_Desc = {
-    Text = "Misión Principal Normal 3-10"
+    Text = "Principal normal 3-10"
   },
   ItemGets_17965_Desc = {
-    Text = "Historia Principal Normal 3-13"
+    Text = "Principal normal 3-13"
   },
   ItemGets_17966_Desc = {
-    Text = "Historia Principal Normal 3-12"
+    Text = "Principal normal 3-12"
   },
   ItemGets_17968_Desc = {
-    Text = "Misión Principal Normal 3-14"
+    Text = "Principal normal 3-14"
   },
   ItemGets_17969_Desc = {
     Text = "Extracción de líquido fuente"
@@ -750,49 +812,49 @@ local Text_ItemGets = readonly({
     Text = "Grieta piadosa"
   },
   ItemGets_17978_Desc = {
-    Text = "Misión principal normal 1-9"
+    Text = "Principal normal 1-9"
   },
   ItemGets_17979_Desc = {
-    Text = "Primera finalización de la misión principal - Capítulo 2"
+    Text = "Primera vez en nivel principal - Capítulo 2"
   },
   ItemGets_17980_Desc = {
-    Text = "Historia Principal Normal 1-8"
+    Text = "Principal normal 1-8"
   },
   ItemGets_17981_Desc = {
-    Text = "Historia Principal Normal 2-12"
+    Text = "Principal normal 2-12"
   },
   ItemGets_17982_Desc = {
-    Text = "Historia Principal Normal 2-13"
+    Text = "Principal normal 2-13"
   },
   ItemGets_17983_Desc = {
-    Text = "Recompensas de Asignació"
+    Text = "Recompensa de despacho"
   },
   ItemGets_17984_Desc = {
-    Text = "Misión principal normal 2-11"
+    Text = "Principal normal 2-11"
   },
   ItemGets_17985_Desc = {
-    Text = "Historia Principal Normal 2-16"
+    Text = "Principal normal 2-16"
   },
   ItemGets_17986_Desc = {
-    Text = "Historia Principal Normal 2-10"
+    Text = "Principal normal 2-10"
   },
   ItemGets_17987_Desc = {
-    Text = "Historia Principal Normal 2-14"
+    Text = "Principal normal 2-14"
   },
   ItemGets_17988_Desc = {
-    Text = "Clasificación Estelar de Misión Principal - Capítulo 4"
+    Text = "Puntuación de estrellas principal - Capítulo 4"
   },
   ItemGets_17989_Desc = {
     Text = "Síntesis de materiales"
   },
   ItemGets_17990_Desc = {
-    Text = "Primera finalización de la misión principal - Capítulo 3"
+    Text = "Primera vez en nivel principal - Capítulo 3"
   },
   ItemGets_17991_Desc = {
     Text = "Síntesis de materiales"
   },
   ItemGets_17992_Desc = {
-    Text = "Misión principal normal 1-3"
+    Text = "Principal normal 1-3"
   },
   ItemGets_17993_Desc = {
     Text = "Síntesis de materiales"
@@ -804,10 +866,10 @@ local Text_ItemGets = readonly({
     Text = "Descomposición del pacto"
   },
   ItemGets_17996_Desc = {
-    Text = "Misión principal normal 1-2"
+    Text = "Principal normal 1-2"
   },
   ItemGets_17997_Desc = {
-    Text = "Historia Principal Normal 2-15"
+    Text = "Principal normal 2-15"
   },
   ItemGets_17998_Desc = {
     Text = "Ruinas de Ponape"
@@ -826,40 +888,40 @@ local Text_ItemGets = readonly({
     Text = "Síntesis de materiales"
   },
   ItemGets_18004_Desc = {
-    Text = "Historia Principal Normal 5-7"
+    Text = "Historia principal normal 5-7"
   },
   ItemGets_18005_Desc = {
-    Text = "Historia Principal Normal 5-6"
+    Text = "Historia principal normal 5-6"
   },
   ItemGets_18006_Desc = {
-    Text = "Historia Principal Normal 5-5"
+    Text = "Historia principal normal 5-5"
   },
   ItemGets_18007_Desc = {
-    Text = "Historia Principal Normal 5-4"
+    Text = "Historia principal normal 5-4"
   },
   ItemGets_18008_Desc = {
-    Text = "Misión Principal Normal 5-3"
+    Text = "Principal normal 5-3"
   },
   ItemGets_18009_Desc = {
-    Text = "Historia Principal Normal 5-2"
+    Text = "Principal normal 5-2"
   },
   ItemGets_18010_Desc = {
-    Text = "Historia Principal Normal 5-1"
+    Text = "Principal normal 5-1"
   },
   ItemGets_18011_Desc = {
     Text = "Sombra más allá de los límites"
   },
   ItemGets_18012_Desc = {
-    Text = "Historia Principal Normal 5-9"
+    Text = "Historia principal normal 5-9"
   },
   ItemGets_18013_Desc = {
-    Text = "Historia Principal Normal 5-8"
+    Text = "Historia principal normal 5-8"
   },
   ItemGets_18014_Desc = {
     Text = "Síntesis de materiales"
   },
   ItemGets_18016_Desc = {
-    Text = "Historia Principal Difícil 2-11"
+    Text = "Principal difícil 2-11"
   },
   ItemGets_18017_Desc = {
     Text = "Residuo orgánico"
@@ -868,37 +930,37 @@ local Text_ItemGets = readonly({
     Text = "Residuo de las Abejas"
   },
   ItemGets_19950_Desc = {
-    Text = "Pantano Caro"
+    Text = "Pantano de carne"
   },
   ItemGets_19951_Desc = {
     Text = "Dominio del Caos"
   },
   ItemGets_19952_Desc = {
-    Text = "Aequor legado"
+    Text = "Herencia del océano"
   },
   ItemGets_19953_Desc = {
-    Text = "Aequor legado"
+    Text = "Herencia del océano"
   },
   ItemGets_19954_Desc = {
     Text = "Dominio del Caos"
   },
   ItemGets_19955_Desc = {
-    Text = "Pantano Caro"
+    Text = "Pantano de carne"
   },
   ItemGets_19956_Desc = {
     Text = "Dominio del Caos"
   },
   ItemGets_19957_Desc = {
-    Text = "Aequor legado"
+    Text = "Herencia del océano"
   },
   ItemGets_19958_Desc = {
-    Text = "Pantano Caro"
+    Text = "Pantano de carne"
   },
   ItemGets_19959_Desc = {
     Text = "Dominio del Caos"
   },
   ItemGets_19960_Desc = {
-    Text = "Pantano Caro"
+    Text = "Pantano de carne"
   },
   ItemGets_19961_Desc = {
     Text = "Viaje Hiperspacial"
@@ -910,7 +972,7 @@ local Text_ItemGets = readonly({
     Text = "Viaje Hiperspacial"
   },
   ItemGets_19964_Desc = {
-    Text = "Aequor legado"
+    Text = "Herencia del océano"
   },
   ItemGets_19965_Desc = {
     Text = "Viaje Hiperspacial"
@@ -940,7 +1002,7 @@ local Text_ItemGets = readonly({
     Text = "Ejercicios diarios"
   },
   ItemGets_21708_Desc = {
-    Text = "Estrellas de Historia Principal Nivel 3"
+    Text = "Nivel principal tres estrellas"
   },
   ItemGets_21724_Desc = {
     Text = "Investigación"
@@ -971,13 +1033,13 @@ local Text_ItemGets = readonly({
     Text = "Primera vez en nivel principal - Capítulo 3"
   },
   ItemGets_25257_Desc = {
-    Text = "Zona D-efecto"
+    Text = "Zona de Desastre"
   },
   ItemGets_35498_Desc = {
-    Text = "Fragmento de Desbordamiento de Despertar SSR"
+    Text = "Fragmentos sobrantes de despertar SSR"
   },
   ItemGets_35499_Desc = {
-    Text = "Desmontar la Rueda del Destino SSR"
+    Text = "Descomponer rueda de destino SSR"
   },
   ItemGets_36121_Desc = {
     Text = "Primera vez en dificultad principal - Capítulo 6"
@@ -996,7 +1058,7 @@ local Text_ItemGets = readonly({
     Text = "Pruebas semanales"
   },
   ItemGets_48940_Desc = {
-    Text = "Primera Compleción de Historia Principal - Capítulo 7"
+    Text = "Primera vez en nivel principal - Capítulo 7"
   },
   ItemGets_49172_Desc = {
     Text = "Primera vez en dificultad principal - Capítulo 7"
@@ -1011,230 +1073,230 @@ local Text_ItemGets = readonly({
     Text = "Intercambio de materiales"
   },
   ItemGets_51649_Desc = {
-    Text = "Historia Principal Normal 7-19"
+    Text = "Historia principal normal 7-19"
   },
   ItemGets_51650_Desc = {
-    Text = "Historia Principal Normal 7-18"
+    Text = "Historia principal normal 7-18"
   },
   ItemGets_51651_Desc = {
-    Text = "Historia Principal Normal 7-15"
+    Text = "Historia principal normal 7-15"
   },
   ItemGets_51652_Desc = {
-    Text = "Historia Principal Normal 7-14"
+    Text = "Historia principal normal 7-14"
   },
   ItemGets_51653_Desc = {
-    Text = "Historia Principal Normal 7-17"
+    Text = "Historia principal normal 7-17"
   },
   ItemGets_51654_Desc = {
-    Text = "Historia Principal Normal 7-16"
+    Text = "Historia principal normal 7-16"
   },
   ItemGets_51655_Desc = {
-    Text = "Misión Principal Normal 7-11"
+    Text = "Historia principal normal 7-11"
   },
   ItemGets_51656_Desc = {
-    Text = "Historia Principal Normal 7-10"
+    Text = "Historia principal normal 7-10"
   },
   ItemGets_51657_Desc = {
-    Text = "Historia Principal Normal 7-13"
+    Text = "Historia principal normal 7-13"
   },
   ItemGets_51658_Desc = {
-    Text = "Historia Principal Normal 7-12"
+    Text = "Historia principal normal 7-12"
   },
   ItemGets_51660_Desc = {
-    Text = "Historia Principal Normal 6-14"
+    Text = "Historia principal normal 6-14"
   },
   ItemGets_51661_Desc = {
-    Text = "Historia Principal Normal 6-15"
+    Text = "Historia principal normal 6-15"
   },
   ItemGets_51662_Desc = {
-    Text = "Historia Principal Normal 6-13"
+    Text = "Historia principal normal 6-13"
   },
   ItemGets_51663_Desc = {
-    Text = "Misión Principal Normal 7-9"
+    Text = "Historia principal normal 7-9"
   },
   ItemGets_51664_Desc = {
-    Text = "Historia Principal Normal 7-8"
+    Text = "Historia principal normal 7-8"
   },
   ItemGets_51665_Desc = {
-    Text = "Historia Principal Normal 7-1"
+    Text = "Historia principal normal 7-1"
   },
   ItemGets_51666_Desc = {
-    Text = "Historia Principal Normal 7-3"
+    Text = "Historia principal normal 7-3"
   },
   ItemGets_51667_Desc = {
-    Text = "Historia Principal Normal 7-2"
+    Text = "Historia principal normal 7-2"
   },
   ItemGets_51668_Desc = {
-    Text = "Historia Principal Normal 7-5"
+    Text = "Historia principal normal 7-5"
   },
   ItemGets_51669_Desc = {
-    Text = "Historia Principal Normal 7-4"
+    Text = "Historia principal normal 7-4"
   },
   ItemGets_51670_Desc = {
-    Text = "Misión Principal Normal 7-7"
+    Text = "Historia principal normal 7-7"
   },
   ItemGets_51671_Desc = {
-    Text = "Historia Principal Normal 7-6"
+    Text = "Historia principal normal 7-6"
   },
   ItemGets_51672_Desc = {
-    Text = "Completa El Errante-Deseo del Caballero"
+    Text = "Completar el errante - Deseo del caballero"
   },
   ItemGets_51673_Desc = {
-    Text = "Registro de Tarea de Clearance - Tributo a la Rosa"
+    Text = "Completa Registro de Despacho: Alabanza de Rosas"
   },
   ItemGets_51674_Desc = {
-    Text = "Complete La Deriva - Sangre y Arena"
+    Text = "Completar el errante - Sangre y arena"
   },
   ItemGets_51675_Desc = {
-    Text = "Registro de misión - El color de la sangre"
+    Text = "Completa Registro de Despacho: Color de Sangre"
   },
   ItemGets_51676_Desc = {
-    Text = "Complete La Deriva - Un Paso Atrás"
+    Text = "Completar el errante - Un paso más cerca"
   },
   ItemGets_51677_Desc = {
-    Text = "Complete La Deriva - Núcleo Torcido"
+    Text = "Completar el errante - Núcleo distorsionado"
   },
   ItemGets_51678_Desc = {
-    Text = "Complete La Deriva - Esculpido como una Canción"
+    Text = "Completar el errante - Tallado como una canción"
   },
   ItemGets_51679_Desc = {
-    Text = "Registro de finalización de misión - Fisión tranquila"
+    Text = "Completa Registro de Despacho: Fisión Tranquila"
   },
   ItemGets_51680_Desc = {
-    Text = "Complete La Deriva: Caída del Gigante"
+    Text = "Completar el errante - Caída de los gigantes"
   },
   ItemGets_51681_Desc = {
-    Text = "Complete La Deriva - Todo como de costumbre"
+    Text = "Completar el errante - Todo como de costumbre"
   },
   ItemGets_51682_Desc = {
-    Text = "Registro de Tareas Especiales - Sombras de la Ciudad Lluvia"
+    Text = "Completa Registro de Despacho: Sombra de la Lluvia"
   },
   ItemGets_51683_Desc = {
-    Text = "Complete La Deriva - Descendiente Pálido"
+    Text = "Completar el errante - Descendencia pálida"
   },
   ItemGets_51684_Desc = {
-    Text = "Registro de finalización de la misión - La magia de contar historias"
+    Text = "Completa Registro de Despacho: Magia de Cuentos"
   },
   ItemGets_51685_Desc = {
-    Text = "Complete La Deriva - La Fiesta Ardiente"
+    Text = "Completar el errante - Banquete ardiendo"
   },
   ItemGets_51704_Desc = {
-    Text = "Historia Principal Normal 7-0"
+    Text = "Historia principal normal 7-0"
   },
   ItemGets_52064_Desc = {
-    Text = "Completar el Paisaje onírico - Profanació"
+    Text = "Completar el paisaje onírico - Profanación"
   },
   ItemGets_54068_Desc = {
     Text = "Prueba del Despertado"
   },
   ItemGets_54374_Desc = {Text = "Alumnos"},
   ItemGets_56211_Desc = {
-    Text = "Registro de Compleción de Tarea - Morada de Rose"
+    Text = "Completa Registro de Despacho: Refugio de Rosas"
   },
   ItemGets_58023_Desc = {
-    Text = "Completa el Registro Especial: ¡Feliz Caza!"
+    Text = "Completa Registro de Despacho: ¡Buena Caza!"
   },
   ItemGets_58024_Desc = {
-    Text = "Registro de finalización de la misión - El regresado de Elworth"
+    Text = "Superar el registro especial - el regreso de elworth"
   },
   ItemGets_59085_Desc = {
-    Text = "Primera finalización de la historia principal - Capítulo 8"
+    Text = "Primera vez en nivel principal - Capítulo 8"
   },
   ItemGets_59086_Desc = {
-    Text = "Historia Principal Normal 8-8"
+    Text = "Historia principal normal 8-8"
   },
   ItemGets_59087_Desc = {
-    Text = "Historia Principal Normal 8-9"
+    Text = "Historia principal normal 8-9"
   },
   ItemGets_59088_Desc = {
-    Text = "Historia Principal Normal 8-6"
+    Text = "Historia principal normal 8-6"
   },
   ItemGets_59089_Desc = {
-    Text = "Historia Principal Normal 8-7"
+    Text = "Historia principal normal 8-7"
   },
   ItemGets_59090_Desc = {
-    Text = "Historia Principal Normal 8-4"
+    Text = "Historia principal normal 8-4"
   },
   ItemGets_59091_Desc = {
-    Text = "Historia Principal Normal 8-5"
+    Text = "Historia principal normal 8-5"
   },
   ItemGets_59092_Desc = {
-    Text = "Historia Principal Normal 8-2"
+    Text = "Historia principal normal 8-2"
   },
   ItemGets_59093_Desc = {
-    Text = "Historia Principal Normal 8-3"
+    Text = "Historia principal normal 8-3"
   },
   ItemGets_59094_Desc = {
-    Text = "Historia Principal Normal 8-1"
+    Text = "Historia principal normal 8-1"
   },
   ItemGets_59095_Desc = {
     Text = "Primera vez en dificultad principal - Capítulo 8"
   },
   ItemGets_59096_Desc = {
-    Text = "Historia Principal Normal 8-10"
+    Text = "Historia principal normal 8-10"
   },
   ItemGets_59097_Desc = {
     Text = "Síntesis de materiales"
   },
   ItemGets_59098_Desc = {
-    Text = "Historia Principal Normal 8-12"
+    Text = "Historia principal normal 8-12"
   },
   ItemGets_59099_Desc = {
-    Text = "Historia Principal Normal 8-13"
+    Text = "Historia principal normal 8-13"
   },
   ItemGets_59100_Desc = {
     Text = "Marea del Pozo Negro"
   },
   ItemGets_59101_Desc = {
-    Text = "Historia Principal Normal 8-11"
+    Text = "Historia principal normal 8-11"
   },
   ItemGets_62349_Desc = {
-    Text = "Misión Principal Normal 8-14"
+    Text = "Historia principal normal 8-14"
   },
   ItemGets_66023_Desc = {
-    Text = "Historia Principal Normal 9-3"
+    Text = "Historia principal normal 9-3"
   },
   ItemGets_66024_Desc = {
-    Text = "Historia Principal Normal 9-2"
+    Text = "Historia principal normal 9-2"
   },
   ItemGets_66025_Desc = {
-    Text = "Historia Principal Normal 9-1"
+    Text = "Historia principal normal 9-1"
   },
   ItemGets_66026_Desc = {
-    Text = "Historia Principal Normal 9-5"
+    Text = "Historia principal normal 9-5"
   },
   ItemGets_66027_Desc = {
-    Text = "Historia Principal Normal 9-4"
+    Text = "Historia principal normal 9-4"
   },
   ItemGets_67104_Desc = {
-    Text = "Primera finalización de la misión principal - Capítulo Final"
+    Text = "Primera pasada del capítulo final de la línea principal"
   },
   ItemGets_67401_Desc = {
     Text = "Primera vez en dificil del capítulo final de la línea principal"
   },
   ItemGets_68284_Desc = {
-    Text = "Misión Principal Normal 9-13"
+    Text = "Historia Normal 9-13"
   },
   ItemGets_68285_Desc = {
-    Text = "Misión Principal Normal 9-12"
+    Text = "Historia Normal 9-12"
   },
   ItemGets_68286_Desc = {
-    Text = "Misión Principal Normal 9-11"
+    Text = "Historia Normal 9-11"
   },
   ItemGets_68287_Desc = {
-    Text = "Misión Principal Normal 9-10"
+    Text = "Historia Normal 9-10"
   },
   ItemGets_68288_Desc = {
-    Text = "Misión Principal Normal 9-7"
+    Text = "Historia Normal 9-7"
   },
   ItemGets_68289_Desc = {
-    Text = "Misión Principal Normal 9-6"
+    Text = "Historia Normal 9-6"
   },
   ItemGets_68290_Desc = {
-    Text = "Misión Principal Normal 9-9"
+    Text = "Historia Normal 9-9"
   },
   ItemGets_68291_Desc = {
-    Text = "Misión Principal Normal 9-8"
+    Text = "Historia Normal 9-8"
   },
   ItemGets_71857_Desc = {
     Text = "Completar el errante - Día de la coronación"

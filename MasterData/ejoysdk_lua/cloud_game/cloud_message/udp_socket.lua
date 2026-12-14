@@ -24,8 +24,7 @@ function M.create(addr, port, handlers)
   instance.handlers = handlers
   instance.next_try_connect_time = 0
   instance.connect_time = 0
-  do return setmetatable, instance end
-  return setmetatable, instance, {__index = M}, M
+  return setmetatable(instance, {__index = M})
 end
 
 function M:connect()

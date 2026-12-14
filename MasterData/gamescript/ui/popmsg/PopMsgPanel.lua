@@ -13,8 +13,7 @@ function PopMsgPanel:OnBind(binder)
   binder:LoadAllLangFont(self.ui.Text_Msg)
   self.animator = self.ui.uiNode:GetComponent(typeof(CS.UnityEngine.Animator))
   binder:BindToText(self.ui.Text_Msg, function()
-    do return LT.Text, self.text end
-    return LT.Text, self.text, true
+    return LT.Text(self.text, true)
   end)
   local showTime = self.durtion and self.durtion or CS.Framework.UIUtilTool.GetClipTimeByName(self.animator, "UA_CommonTips")
   binder:BindTimer(showTime, 0, nil, function()

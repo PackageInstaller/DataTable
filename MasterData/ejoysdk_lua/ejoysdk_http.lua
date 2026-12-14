@@ -255,8 +255,7 @@ function M.post(url, params, content_type, body, cb, opts)
     local resp = (...)
     local status = tonumber((resp or {}).status)
     if nil == status or status >= 200 and status < 300 or nil == host_map_config then
-      do return cb_wrapper, ... end
-      return cb_wrapper, ...
+      return cb_wrapper(...)
     end
     local retry_url = get_http_retry_url(url, status)
     if retry_url then
@@ -282,12 +281,10 @@ function M.post(url, params, content_type, body, cb, opts)
   end
   
   if switch_states.enable_http_dns then
-    do return HttpDns.post, url, params, content_type, body end
-    return HttpDns.post, url, params, content_type, body, cb_inner_log_wrapper, M.opentracing_enable()
+    return HttpDns.post(url, params, content_type, body, cb_inner_log_wrapper)
   else
     local HTTP_Adapter = require("ejoysdk_lua.ejoysdk_http_adapter")
-    do return HTTP_Adapter.http_post_adapter_security, url, params, content_type, body end
-    return HTTP_Adapter.http_post_adapter_security, url, params, content_type, body, cb_inner_log_wrapper
+    return HTTP_Adapter.http_post_adapter_security(url, params, content_type, body, cb_inner_log_wrapper)
   end
 end
 
@@ -354,8 +351,7 @@ function M.get(url, params, cb, opts)
     local resp = (...)
     local status = tonumber((resp or {}).status)
     if nil == status or status >= 200 and status < 300 or nil == host_map_config then
-      do return cb_wrapper, ... end
-      return cb_wrapper, ...
+      return cb_wrapper(...)
     end
     local retry_url = get_http_retry_url(url, status)
     if retry_url then
@@ -381,12 +377,10 @@ function M.get(url, params, cb, opts)
   end
   
   if switch_states.enable_http_dns then
-    do return HttpDns.get, url, params end
-    return HttpDns.get, url, params, cb_inner_log_wrapper, http_retry_callback_wrapper, E.system_clock(), M.opentracing_enable()
+    return HttpDns.get(url, params, cb_inner_log_wrapper)
   else
     local HTTP_Adapter = require("ejoysdk_lua.ejoysdk_http_adapter")
-    do return HTTP_Adapter.http_get_adapter_security, url, params end
-    return HTTP_Adapter.http_get_adapter_security, url, params, cb_inner_log_wrapper, E.system_clock(), M.opentracing_enable()
+    return HTTP_Adapter.http_get_adapter_security(url, params, cb_inner_log_wrapper)
   end
 end
 
@@ -415,8 +409,7 @@ function M.check_and_update_headers(headers)
 end
 
 function M.body_tostring(body, content_type)
-  do return HTTP.body_tostring, body end
-  return HTTP.body_tostring, body, content_type
+  return HTTP.body_tostring(body, content_type)
 end
 
 return M

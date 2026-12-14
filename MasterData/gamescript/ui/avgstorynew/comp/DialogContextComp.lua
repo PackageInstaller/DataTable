@@ -38,6 +38,14 @@ function DialogContextComp:SetDialogText()
   if self.ui.Image_Next_Icon then
     self.ui.Image_Next_Icon:SetActive(false)
   end
+  local language = DataCenter.gameData.CurrTextLanguage
+  self.contentTmpComp.fontSize = table.contains({
+    "CN",
+    "TW",
+    "JP",
+    "KR"
+  }, language) and 30 or 24
+  self.contentTmpComp.lineSpacing = 0
   local content = StrUtils.ReplaceAvgContent(dialogInfo.Content, false)
   self.isTextToErrCode = string.find(content, "<Change>", 0, true)
   content = string.replace(content, "<Change>", "", true)
@@ -48,6 +56,13 @@ function DialogContextComp:SetDialogText()
     self.ui.Text_Content:SetActive(true)
     self.shakeTmp:CheckShakeRange()
   end
+  local padding = 10
+  local minHeight = 135
+  local preHeight = self.contentTmpComp.preferredHeight
+  local parentTrans = self.contentTmpComp.transform.parent
+  local sizeParent = parentTrans.sizeDelta
+  sizeParent.y = math.max(minHeight, preHeight + padding * 2)
+  parentTrans.sizeDelta = sizeParent
   self.contentTmpComp:ForceMeshUpdate()
   local textInfo = self.contentTmpComp.textInfo
   local maxCharacterNum = textInfo and textInfo.characterCount or 0
@@ -93,7 +108,7 @@ function DialogContextComp:GetScale()
 end
 
 function DialogContextComp:IsPrinting()
-  return self.compTMPTypewriter and self.compTMPTypewriter.enabled and not self.compTMPTypewriter:IsDone()
+  return self.compTMPTypewriter and self.compTMPTypewriter.enabled
 end
 
 function DialogContextComp:IsWaitToRead()

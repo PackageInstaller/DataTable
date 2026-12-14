@@ -9,23 +9,19 @@ local function createMainCopyMonsterDetailModelViews(data)
   local views = {}
   
   function views:GetMonsterName()
-    do return CopyDataUtils.GetMonsterName end
-    return CopyDataUtils.GetMonsterName, data.monsterTid
+    return CopyDataUtils.GetMonsterName(data.monsterTid)
   end
   
   function views:GetMonsterIntro()
-    do return CopyDataUtils.GetMonsterDesc end
-    return CopyDataUtils.GetMonsterDesc, data.monsterTid
+    return CopyDataUtils.GetMonsterDesc(data.monsterTid)
   end
   
   function views:HasTypeName()
-    do return CopyDataUtils.HasMonsterTypeName end
-    return CopyDataUtils.HasMonsterTypeName, data.monsterTid
+    return CopyDataUtils.HasMonsterTypeName(data.monsterTid)
   end
   
   function views:GetMonsterTypeName()
-    do return CopyDataUtils.GetMonsterTypeName end
-    return CopyDataUtils.GetMonsterTypeName, data.monsterTid
+    return CopyDataUtils.GetMonsterTypeName(data.monsterTid)
   end
   
   return views

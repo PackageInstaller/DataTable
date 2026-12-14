@@ -31,15 +31,13 @@ function GuideNotePermTrainingRewardItemHelper.BuildSeasonTaskRewardItemData(vie
       if not seasonTaskId then
         return false
       end
-      do return TaskDataUtils.TaskFinshAndGetedAward end
-      return TaskDataUtils.TaskFinshAndGetedAward, seasonTaskId
+      return TaskDataUtils.TaskFinshAndGetedAward(seasonTaskId)
     end,
     isShowRing = function()
       if not seasonTaskId then
         return false
       end
-      do return TaskDataUtils.IsTaskCanReward end
-      return TaskDataUtils.IsTaskCanReward, seasonTaskId
+      return TaskDataUtils.IsTaskCanReward(seasonTaskId)
     end
   }
 end

@@ -59,20 +59,16 @@ function FreeChoiceChestDataModel:_BuildItemInfos()
   if self._isAwakerChest then
     self._itemInfos = self:_CreateItemInfo(dropId, function(dropItemCfg)
       local awakerTid = dropItemCfg.SpParam[1]
-      do return AwakerDataUtils.HasOwnedAwaker end
-      return AwakerDataUtils.HasOwnedAwaker, awakerTid
+      return AwakerDataUtils.HasOwnedAwaker(awakerTid)
     end, function(itemCfg, dropIdx)
-      do return self._CreateAwakerInfo, self, itemCfg end
-      return self._CreateAwakerInfo, self, itemCfg, dropIdx
+      return self:_CreateAwakerInfo(itemCfg, dropIdx)
     end)
     self:_SortAwakerItemInfos()
   elseif self._isWeaponChest then
     self._itemInfos = self:_CreateItemInfo(dropId, function(dropItemCfg)
-      do return ItemDataUtils.GetItemByTid end
-      return ItemDataUtils.GetItemByTid, dropItemCfg.ID
+      return ItemDataUtils.GetItemByTid(dropItemCfg.ID)
     end, function(itemCfg, dropIdx)
-      do return self._CreateWeaponInfo, self, itemCfg end
-      return self._CreateWeaponInfo, self, itemCfg, dropIdx
+      return self:_CreateWeaponInfo(itemCfg, dropIdx)
     end)
     self:_SortWeaponItemInfos()
   else

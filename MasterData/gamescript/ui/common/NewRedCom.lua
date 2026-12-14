@@ -59,8 +59,7 @@ function NewRedCom:BindResonanceGroupId(resonanceGroupId, isNewTag, activityId)
   ResonanceDataUtils.ReqResonanceData(resonanceGroupId, function()
     RedPointDataUtils.UpdateMainStageResonance(resonanceGroupId)
     self:_InsertRedFunc(isNewTag, "BindResonanceGroupId", function()
-      do return RedPointDataUtils.IsMainStageResonanceShow, resonanceGroupId, nil end
-      return RedPointDataUtils.IsMainStageResonanceShow, resonanceGroupId, nil, activityId
+      return RedPointDataUtils.IsMainStageResonanceShow(resonanceGroupId, nil, activityId)
     end)
   end)
   return self
@@ -68,8 +67,7 @@ end
 
 function NewRedCom:BindAvgCommunicate(isNewTag)
   self:_InsertRedFunc(isNewTag, "BindAvgCommmunicate", function()
-    do return end
-    return AwakerChatDataUtils.IsHaveUnreadDialog, nil
+    return AwakerChatDataUtils.IsHaveUnreadDialog()
   end)
   return self
 end

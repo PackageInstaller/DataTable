@@ -48,11 +48,10 @@ local function default_target(params)
       __index = mod.default_params
     })
   end
-  do return mod.new, "log" end
-  return mod.new, "log", {
+  return mod.new("log", {
     format = params.format,
     color = params.color
-  }, params.color
+  })
 end
 
 function buffer.new(_, params)
@@ -62,8 +61,7 @@ function buffer.new(_, params)
   obj.buffer = Queue.create()
   obj.flush_level = params.flush_level
   obj.target = default_target(params)
-  do return setmetatable, obj end
-  return setmetatable, obj, buffer
+  return setmetatable(obj, buffer)
 end
 
 return buffer

@@ -41,15 +41,13 @@ function BattleUnitAwaker:OnAfterInit_PVP()
 end
 
 function BattleUnitAwaker:HasHpBar()
-  do return self.battleEngine.IsPVP end
-  return self.battleEngine.IsPVP, self.battleEngine
+  return self.battleEngine:IsPVP()
 end
 
 function BattleUnitAwaker:GetBattleLogName()
   local cfg = self.battleEngine.battleDT.AwakerConfig[self.tid]
   local name = cfg.Name:match("%|(.*)")
-  do return string.format, "[阵营%s-%s(%s)]", self.camp, cfg.CnID end
-  return string.format, "[阵营%s-%s(%s)]", self.camp, cfg.CnID, name
+  return string.format("[阵营%s-%s(%s)]", self.camp, cfg.CnID, name)
 end
 
 function BattleUnitAwaker:GetSkillIdAndLevel()
@@ -73,8 +71,7 @@ function BattleUnitAwaker:GainPassiveUltiEnergy()
   local extraData = {
     castRoleUid = player.uid
   }
-  do return self.GainUltiEnergy, self, passUltiEnergy end
-  return self.GainUltiEnergy, self, passUltiEnergy, extraData
+  return self:GainUltiEnergy(passUltiEnergy, extraData)
 end
 
 function BattleUnitAwaker:GetUltiCost()
@@ -87,8 +84,7 @@ function BattleUnitAwaker:GetUltiCost()
   local costPer = self:GetProperty(BP.ulti_energy_cost_per) or 0
   local costFlat = self:GetProperty(BP.ulti_energy_cost_flat) or 0
   local cost = baseCost * (1 + costPer / 100) + costFlat
-  do return math.floor end
-  return math.floor, cost + 0.5
+  return math.floor(cost + 0.5)
 end
 
 function BattleUnitAwaker:GainUltiEnergy(value, extraData)
@@ -149,13 +145,11 @@ function BattleUnitAwaker:GetID()
 end
 
 function BattleUnitAwaker:PreCheckDeathEvent()
-  do return self.battleEngine.IsPVP end
-  return self.battleEngine.IsPVP, self.battleEngine
+  return self.battleEngine:IsPVP()
 end
 
 function BattleUnitAwaker:NeedAfterPhase()
-  do return self.battleEngine.IsPVP end
-  return self.battleEngine.IsPVP, self.battleEngine
+  return self.battleEngine:IsPVP()
 end
 
 function BattleUnitAwaker:OnAfterCreateSkillPhase(eventData)
@@ -294,8 +288,7 @@ function BattleUnitAwaker:GetPotencyPower()
 end
 
 function BattleUnitAwaker:GetPlayer()
-  do return self.battleEngine.roleMgr.GetPlayer, self.battleEngine.roleMgr end
-  return self.battleEngine.roleMgr.GetPlayer, self.battleEngine.roleMgr, self.camp
+  return self.battleEngine.roleMgr:GetPlayer(self.camp)
 end
 
 function BattleUnitAwaker:GetBreakSkillAndPotencyLevel()
@@ -307,8 +300,7 @@ function BattleUnitAwaker:GetLikeLevel()
 end
 
 function BattleUnitAwaker:OnSnapShot()
-  do return Super.OnSnapShot end
-  return Super.OnSnapShot, self
+  return Super.OnSnapShot(self)
 end
 
 function BattleUnitAwaker:OnRecover(snapshotData)

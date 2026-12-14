@@ -112,7 +112,7 @@ local Text_ItemTag = readonly({
     Text = "Marco de avatar"
   },
   ItemTag_74095_Name = {
-    Text = "Aptitud de materiales de塑灵"
+    Text = "Material de aptitud de Forja de Alma"
   },
   ItemTag_74297_Name = {
     Text = "Material de habilidad de alto nivel"

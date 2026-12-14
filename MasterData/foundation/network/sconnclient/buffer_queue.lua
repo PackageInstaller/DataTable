@@ -14,8 +14,7 @@ local endian_fmt = {little = "<", big = ">"}
 local function pack_data(data, header_len, endian)
   local len = #data
   local fmt = endian_fmt[endian] .. "I" .. header_len .. "c" .. len
-  do return string.pack, fmt, len end
-  return string.pack, fmt, len, data
+  return string.pack(fmt, len, data)
 end
 
 local function insert_free_list(self, block)
@@ -35,8 +34,7 @@ local function get_block(self)
     self.v_free_list_count = count - 1
     return block
   else
-    do return end
-    return _new_block, count - 1
+    return _new_block()
   end
 end
 
@@ -112,8 +110,7 @@ function mt:look(nbytes)
       buff[index] = value
       head = head.next
     end
-    do return table.concat, buff, "", 1 end
-    return table.concat, buff, "", 1, index, 1, sub
+    return table.concat(buff, "", 1, index)
   end
   return false
 end
@@ -177,8 +174,7 @@ function mt:pop_block(header_len, endian)
     local len = string.unpack(fmt, header)
     if self.v_size >= len + header_len then
       self:pop(header_len)
-      do return self.pop, self end
-      return self.pop, self, len
+      return self:pop(len)
     end
   end
   return false

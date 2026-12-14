@@ -57,7 +57,6 @@ function PvpPasswordController:OnSyncPasswordData(roomData)
   if roomData.errCode then
     self:DealErrCode(roomData.errCode)
   end
-  local preRoomData = PvpPasswordModel.Instance:GetRoomData() or {}
   PvpPasswordModel.Instance:SetRoomData(roomData)
   EventMgr.Instance.PvpRoomSyncData:Dispatch(roomData)
   if PvpPasswordModel.Instance:GetRoomLeftTime() <= 0 then
@@ -65,7 +64,7 @@ function PvpPasswordController:OnSyncPasswordData(roomData)
     self:ReqCancelMatching()
     return
   end
-  if self._loginRoomData then
+  if self._loginRoomData and not UIManager.Instance:GetWindow(Urls.MainPanelPVP) then
     UIManager.Instance:Reopen(Urls.MainPanelPVP)
   end
   local status = roomData.status
@@ -159,7 +158,7 @@ function PvpPasswordController:RejectPasswordGame(uid)
     local isBanned = SocialDataUtils.IsBanned(uid)
     if rejectCount >= 3 and not isBanned then
       Alert.Show("PVP_PasswordBattle_BlockTips", nil, function()
-        SocialDataUtils.Ban(uid, function(data)
+        SocialDataUtils.Ban(uid, function(_banData)
         end)
       end)
     end
@@ -232,9 +231,7 @@ end
 
 function PvpPasswordController:ShowRoleListView()
   local pvpRoomData = PvpPasswordModel.Instance:GetRoomData()
-  local playerList = pvpRoomData.playerList or {}
   local ownerUid = pvpRoomData.creator
-  local selfUid = PlayerDataUtils.GetPlayerUid()
   local isOwner = ownerUid == PlayerDataUtils.GetPlayerUid()
   if not PvpPasswordModel.Instance:IsInRoom() then
     UIManager.Instance:CloseByUrl(Urls.PvpPasswordRoleListView)

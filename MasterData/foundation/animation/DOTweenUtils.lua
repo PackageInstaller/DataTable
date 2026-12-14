@@ -6,8 +6,7 @@ function DOTweenUtils.Init()
   
   function CS.DG.Tweening.DOTween.Sequence(target)
     assert(target, "ERROR: DOTween.Sequence必须传入target参数（Lua对象），以便最终通过KillAllTweensByTarget关闭该Target对象关联的所有Tween动画")
-    do return oldSequenceFunc().SetId, (oldSequenceFunc()) end
-    return oldSequenceFunc().SetId, oldSequenceFunc(), target
+    return oldSequenceFunc():SetId(target)
   end
   
   local oldToFunc = CS.DG.Tweening.DOTween.To
@@ -15,8 +14,7 @@ function DOTweenUtils.Init()
   
   function CS.DG.Tweening.DOTween.To(getter, setter, endValue, duration, target)
     assert(target, "ERROR: DOTween.To必须传入target参数（Lua对象），以便最终通过KillAllTweensByTarget关闭该Target对象关联的所有Tween动画")
-    do return oldToFunc(getter, setter, endValue, duration).SetId, (oldToFunc(getter, setter, endValue, duration)) end
-    return oldToFunc(getter, setter, endValue, duration).SetId, oldToFunc(getter, setter, endValue, duration), target, endValue, duration
+    return oldToFunc(getter, setter, endValue, duration):SetId(target)
   end
 end
 

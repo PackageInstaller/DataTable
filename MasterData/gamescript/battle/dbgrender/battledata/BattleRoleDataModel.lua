@@ -20,30 +20,24 @@ local function createBattleRoleDataModelViews(_)
       return self.properties[property]
     end
     if "TeamAtk" == property then
-      do return self.GetTeamAtk end
-      return self.GetTeamAtk, self, nil, nil, nil
+      return self:GetTeamAtk()
     end
     if "AvgPhysique" == property then
-      do return self.GetAvgAttr, self end
-      return self.GetAvgAttr, self, BP.physique, nil, nil
+      return self:GetAvgAttr(BP.physique)
     end
     if "AvgDefence" == property then
-      do return self.GetAvgAttr, self end
-      return self.GetAvgAttr, self, BP.def, nil, nil
+      return self:GetAvgAttr(BP.def)
     end
     if "AvgCrit" == property then
-      do return self.GetAvgAttr, self end
-      return self.GetAvgAttr, self, BP.crit, nil, nil
+      return self:GetAvgAttr(BP.crit)
     end
     if "AvgCritDamage" == property then
-      do return self.GetAvgAttr, self end
-      return self.GetAvgAttr, self, BP.crit_damage, nil, nil
+      return self:GetAvgAttr(BP.crit_damage)
     end
     local firstAwakerUid = self.firstAwakerUid
     if firstAwakerUid then
       local awakerData = bg.battleDataCenter:GetAwakerDataModel(firstAwakerUid)
-      do return awakerData.GetProperty, awakerData end
-      return awakerData.GetProperty, awakerData, property
+      return awakerData:GetProperty(property)
     end
     return 0
   end
@@ -111,13 +105,11 @@ local function createBattleRoleDataModelViews(_)
   end
   
   function views:GetHp()
-    do return self.GetProperty, self end
-    return self.GetProperty, self, bc.RoleProperty.hp
+    return self:GetProperty(bc.RoleProperty.hp)
   end
   
   function views:GetMaxHp()
-    do return self.GetProperty, self end
-    return self.GetProperty, self, bc.RoleProperty.max_hp
+    return self:GetProperty(bc.RoleProperty.max_hp)
   end
   
   function views:GetMonsterLifeNum()
@@ -128,10 +120,17 @@ local function createBattleRoleDataModelViews(_)
     return self.hpNum or 1
   end
   
+  function views:GetMiniIcon()
+    if self.showMiniIcon then
+      return self.showMiniIcon
+    end
+    local configData = self.configData
+    return configData and configData.MiniIcon
+  end
+  
   function views:GetRoleName(withLevel)
     if self.showName then
-      do return LT.Text end
-      return LT.Text, self.showName, nil, nil, nil, nil, nil, nil, nil, nil
+      return LT.Text(self.showName)
     end
     if self.roleType == bc.RoleType.Monster then
       local configData = self.configData
@@ -139,19 +138,16 @@ local function createBattleRoleDataModelViews(_)
       local affixList = self.affixList or {}
       local affixStr = bg.battleDataCenter:GetAffixStr(affixList)
       if withLevel then
-        do return string.format, "%s%s Lv.%d", affixStr, roleName, self:GetTeamAverageLevel() end
-        return string.format, "%s%s Lv.%d", affixStr, roleName, self:GetTeamAverageLevel()
+        return string.format("%s%s Lv.%d", affixStr, roleName, self:GetTeamAverageLevel())
       end
       return affixStr .. roleName
     else
-      do return LT.Text end
-      return LT.Text, self.configData.Name, {}, bg.battleDataCenter:GetAffixStr(affixList), affixStr .. roleName, roleName, affixStr, roleName, self:GetTeamAverageLevel()
+      return LT.Text(self.configData.Name)
     end
   end
   
   function views:GetBlock()
-    do return self.GetProperty, self end
-    return self.GetProperty, self, bc.RoleProperty.block
+    return self:GetProperty(bc.RoleProperty.block)
   end
   
   function views:GetDamageStr(damageInfo)
@@ -232,8 +228,7 @@ local function createBattleRoleDataModelViews(_)
     if self.schoolSpecialArgs[bc.BattleProperty.tentacle_dmg_show] then
       return self.schoolSpecialArgs[bc.BattleProperty.tentacle_dmg_show]
     end
-    do return self.GetTentacleDmg end
-    return self.GetTentacleDmg, self
+    return self:GetTentacleDmg()
   end
   
   function views:GetTentacleDmg()
@@ -276,8 +271,7 @@ local function createBattleRoleDataModelViews(_)
     if v <= 0 then
       v = 1
     end
-    do return math.ceil end
-    return math.ceil, v, ipairs(awakerList)
+    return math.ceil(v)
   end
   
   function views:GetBossTentacleDmg()
@@ -296,8 +290,7 @@ local function createBattleRoleDataModelViews(_)
     if v <= 0 then
       v = 1
     end
-    do return math.ceil end
-    return math.ceil, v, 0, 0, 0, 0, bg.battleScene:GetPlayerRole(), 0, v * (1 - weakPer / 100) * (1 + targetVulnPer / 100) * (1 + insideDmgPer / 100) * (1 + insideDmgPer1 / 100) * (1 + insideDmgPer2 / 100) * (1 + insideDmgPer3 / 100), 1 + tentacleDmgPer / 100
+    return math.ceil(v)
   end
   
   function views:GetTentacleFixedCount()
@@ -311,8 +304,7 @@ local function createBattleRoleDataModelViews(_)
     local permanent = self:GetProperty(bc.BattleProperty.permanent_max_tentacle_count) or 0
     local limit = battle + permanent
     if limit <= 0 then
-      do return self.GetTentacleFixedCount end
-      return self.GetTentacleFixedCount, self
+      return self:GetTentacleFixedCount()
     end
     return limit
   end
@@ -344,8 +336,7 @@ local function createBattleRoleDataModelViews(_)
   end
   
   function views:IsSchool(schoolId)
-    do return bg.battleDataCenter.IsSchool, bg.battleDataCenter end
-    return bg.battleDataCenter.IsSchool, bg.battleDataCenter, schoolId
+    return bg.battleDataCenter:IsSchool(schoolId)
   end
   
   function views:GetSchoolConfigId()
@@ -475,6 +466,9 @@ local function createBattleRoleDataModelActions(data)
     self.motion = roleData.motion
     self.boutTentacleSwitched = roleData.boutTentacleSwitched
     self:UpdateHpNum(roleData.hpNum)
+    if roleData.miniIcon then
+      self:SetShowMiniIcon(roleData.miniIcon)
+    end
   end
   
   function actions:UpdateSchoolSpecialArgs(schoolSpecialArgs)
@@ -645,6 +639,10 @@ local function createBattleRoleDataModelActions(data)
     self.showName = showName
   end
   
+  function actions:SetShowMiniIcon(miniIcon)
+    self.showMiniIcon = miniIcon
+  end
+  
   return actions
 end
 
@@ -673,8 +671,7 @@ local function BindBlockToState(binder, model)
       end
     end
   end, function()
-    do return model.GetBlock end
-    return model.GetBlock, model
+    return model:GetBlock()
   end)
 end
 

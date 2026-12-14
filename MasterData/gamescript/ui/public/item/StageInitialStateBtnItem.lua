@@ -9,8 +9,7 @@ end
 
 function StageInitialStateBtnItem:OnBind(binder)
   binder:BindToText(self.ui.Text_Suppress, function()
-    do return LT.Text, StageInitialStateModel.Instance:GetStageInitStateText(self.getStageIdFunc()) end
-    return LT.Text, StageInitialStateModel.Instance:GetStageInitStateText(self.getStageIdFunc())
+    return LT.Text(StageInitialStateModel.Instance:GetStageInitStateText(self.getStageIdFunc()))
   end)
   binder:BindZ1Button(self.ui.UI_Common_Btn_Question, function()
     if self.onClick then
@@ -35,8 +34,7 @@ function StageInitialStateBtnItem:OnBind(binder)
     c_binder:SetImage(self.ui.Image_Feedback, btnIconPath)
   end, function()
     if self.getStageIdFunc then
-      do return end
-      return self.getStageIdFunc, nil
+      return self.getStageIdFunc()
     end
   end)
 end

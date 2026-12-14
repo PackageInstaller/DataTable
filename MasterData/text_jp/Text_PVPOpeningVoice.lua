@@ -51,7 +51,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "お褒めに与り光栄です。\nただの公正な取引ですわ。"
   },
   PVPOpeningVoice_100016_AwakerVoiceContent = {
-    Text = "恐れを知らない奴隷？\n調教しがいがあるね。"
+    Text = "恐れを知らぬ奴隷か？いいね、調教のしがいがある。"
   },
   PVPOpeningVoice_100017_AwakerVoiceContent = {
     Text = "信者に欲望を捨てさせる。\n本当につまらない信仰ね。"
@@ -423,7 +423,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "灰に……還りなさい……"
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "ノーチラス号！全速前進！"
+    Text = "ファントム号！全速前進！"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
     Text = "1度目は罰。2度目は死。\n愚かな従者は嫌いだよ。"
@@ -1146,6 +1146,72 @@ local Text_PVPOpeningVoice = readonly({
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "さて、食べやすそうな小さなお菓子はどれかしら……？"
   },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "神王トゥルー用の一時的テキスト"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_154173_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
+  PVPOpeningVoice_154174_AwakerVoiceContent = {
+    Text = "一時的なテキスト"
+  },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "枝踏んでバレちゃった……"
   },
@@ -1711,7 +1777,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "目撃せよ、この真実の光景を——"
   },
   PVPOpeningVoice_99927_AwakerVoiceContent = {
-    Text = "夜鶯の薔薇への恋の詩を\nどうか聴いてください！"
+    Text = "この夜鶯が薔薇に捧げる愛の詩をお聞きください！"
   },
   PVPOpeningVoice_99928_AwakerVoiceContent = {
     Text = "了解です！\nアルバ教官！"

@@ -37,8 +37,7 @@ function BattleAwakerHeadPanel:GetItemWorldPosition(awakerClient)
     end
   end
   local distance = CS.Framework.UIUtilTool.GetDistancesFromNearPlane(bg.mainCamera, awakerClient.rootNode.transform.position)
-  do return CS.Framework.UIUtilTool.ConvertUIWorldPosToScene, item.ui.uiNode.transform.position, distance, bg.mainCamera end
-  return CS.Framework.UIUtilTool.ConvertUIWorldPosToScene, item.ui.uiNode.transform.position, distance, bg.mainCamera, bg.uiCamera, v.ultiSkill.awakerUid, awakerClient.uid
+  return CS.Framework.UIUtilTool.ConvertUIWorldPosToScene(item.ui.uiNode.transform.position, distance, bg.mainCamera, bg.uiCamera)
 end
 
 function BattleAwakerHeadPanel:GetItemUIWorldPosition(awakerClient)

@@ -153,8 +153,7 @@ local function queueJob(job)
       job = setmetatable({id = INFINITE}, {
         __call = function(self, ...)
           has[fn] = nil
-          do return fn, ... end
-          return fn, ...
+          return fn(...)
         end
       })
       has[fn] = job

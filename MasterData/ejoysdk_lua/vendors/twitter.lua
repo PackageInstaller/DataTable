@@ -178,8 +178,7 @@ function TWITTER.can_auto_login()
 end
 
 function TWITTER.merge_info(info, pinfo)
-  do return TWITTER.merge_helper, info end
-  return TWITTER.merge_helper, info, pinfo
+  return TWITTER.merge_helper(info, pinfo)
 end
 
 function TWITTER.simple_token()
@@ -225,11 +224,9 @@ end
 
 function TWITTER.is_share_support()
   if E.Sysinfo.os() == "android" then
-    do return E.Sysinfo.is_app_install end
-    return E.Sysinfo.is_app_install, android_package_name
+    return E.Sysinfo.is_app_install(android_package_name)
   elseif E.Sysinfo.os() == "ios" then
-    do return E.Sysinfo.can_open_url end
-    return E.Sysinfo.can_open_url, "twitter://"
+    return E.Sysinfo.can_open_url("twitter://")
   else
     return false
   end

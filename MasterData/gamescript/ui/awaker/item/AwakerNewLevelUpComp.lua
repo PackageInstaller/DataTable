@@ -60,16 +60,17 @@ function AwakerNewLevelUpComp:BindButton()
         return
       end
       local sceneType = SceneMgr.Instance:GetSceneType()
+      local needSwitchToDetail = self.levelUpModel.isMaxLevel
       UIManager.Instance:InsertUIQueue(sceneType, true, Urls.AwakerCommonUpSuccessPanel, LT.Text("Awaker_LevelUp_Success"), currLv, newLv, improveList, tid, function()
+        if needSwitchToDetail then
+          self.awakerModel:SetAwakerPage(CommonDefine.AwakerPage.Detail)
+        end
         for _, v in pairs(svrData.backItems) do
           v.changedNum = v.num
         end
         local title = LT.Text("ItemGain_String_LevelUpGet_CHN")
         ItemDataUtils.ShowRewardPanel(title, "", svrData.backItems)
       end)
-      if self.levelUpModel.isMaxLevel then
-        self.awakerModel:SetAwakerPage(CommonDefine.AwakerPage.Detail)
-      end
       local backBtn = GuidePanelUtils.GetNodeGo("UI_Awaker_Panel_Main(Clone).UI_Common_Btn_Back3.Image_Icon")
       if backBtn then
         NewbieGuideManager.Instance:RegisterNewbieGo("GuideGo_AwakerLvUpBackBtn", backBtn, Urls.AwakerBasePanel)
@@ -95,8 +96,7 @@ end
 function AwakerNewLevelUpComp:BindAttrScroll()
   local binder = self.binder
   binder:BindToCircularListView(self.ui.ScrollView_AttrAdd, function()
-    do return self.levelUpModel.GetImproveAttrList end
-    return self.levelUpModel.GetImproveAttrList, self.levelUpModel
+    return self.levelUpModel:GetImproveAttrList()
   end, function(itemBinder, obj, index)
     local list = self.levelUpModel:GetImproveAttrList()
     local data = list[index]
@@ -107,8 +107,7 @@ end
 function AwakerNewLevelUpComp:BindMaterialScroll()
   local binder = self.binder
   binder:BindToCircularListView(self.ui.ScrollView, function()
-    do return self.levelUpModel.GetExpItemSlotDatas end
-    return self.levelUpModel.GetExpItemSlotDatas, self.levelUpModel
+    return self.levelUpModel:GetExpItemSlotDatas()
   end, function(itemBinder, obj, index)
     local function onClick(itemTid, relativeNode)
       if not self:_IsShowingTips(itemTid) then
@@ -140,8 +139,7 @@ function AwakerNewLevelUpComp:BindCost()
     com:UpdateNow(need)
     com:UpdateOriValue(oriStr)
   end, function()
-    do return self.levelUpModel.GetTotalCurrencyCost end
-    return self.levelUpModel.GetTotalCurrencyCost, self.levelUpModel
+    return self.levelUpModel:GetTotalCurrencyCost()
   end)
   binder:BindToText(self.ui.Text_Addition, function()
   end)
@@ -150,7 +148,7 @@ end
 function AwakerNewLevelUpComp:BindCurrency()
   local binder = self.binder
   local currencyList = DT.GetOriginalConstant("GeneralCultivationNeedCurreny")
-  binder:BindComponent(CommonCurrencyGroupItem(self.ui.UI_Common_Item_Coin_Group, currencyList, false, true))
+  binder:BindComponent(CommonCurrencyGroupItem(self.ui.UI_Common_Item_Coin_Group, currencyList, false, true, nil, "trade"))
 end
 
 function AwakerNewLevelUpComp:BindAboutAwaker()
@@ -163,8 +161,7 @@ function AwakerNewLevelUpComp:BindAboutAwaker()
   end)
   binder:BindToText(self.ui.Text_Awaker_Name, function()
     local tid = self:GetAwakerId()
-    do return AwakerDataUtils.GetAwakerName end
-    return AwakerDataUtils.GetAwakerName, tid
+    return AwakerDataUtils.GetAwakerName(tid)
   end)
 end
 
@@ -182,8 +179,7 @@ end
 function AwakerNewLevelUpComp:BindAboutExp()
   local binder = self.binder
   binder:BindToText(self.ui.Text_Number_Old, function()
-    do return LT.Textf, "RoleInterfaceSort_Str_Level" end
-    return LT.Textf, "RoleInterfaceSort_Str_Level", self.levelUpModel.level
+    return LT.Textf("RoleInterfaceSort_Str_Level", self.levelUpModel.level)
   end)
   binder:BindToText(self.ui.Text_Number_New, function()
     if self.levelUpModel.hasReqLevelUp then
@@ -199,8 +195,7 @@ function AwakerNewLevelUpComp:BindAboutExp()
   end)
   binder:BindToText(self.ui.Text_Experience, function()
     if self.levelUpModel.canMaxLevel then
-      do return LT.Text end
-      return LT.Text, "Max", nil, nil, nil, nil, nil
+      return LT.Text("Max")
     else
       local formatStr = "{s1}/{s2}"
       local leftExp, singleLvNeed = self:GetExpShowParams()
@@ -219,18 +214,15 @@ function AwakerNewLevelUpComp:BindAboutExp()
 end
 
 function AwakerNewLevelUpComp:GetAwakerId()
-  do return self.levelUpModel.GetSelectAwakerId end
-  return self.levelUpModel.GetSelectAwakerId, self.levelUpModel
+  return self.levelUpModel:GetSelectAwakerId()
 end
 
 function AwakerNewLevelUpComp:GetBaseTypeAwakerId()
-  do return self.levelUpModel.GetBaseTypeAwakerId end
-  return self.levelUpModel.GetBaseTypeAwakerId, self.levelUpModel
+  return self.levelUpModel:GetBaseTypeAwakerId()
 end
 
 function AwakerNewLevelUpComp:GetTargetLv()
-  do return self.levelUpModel.GetTargetLevel end
-  return self.levelUpModel.GetTargetLevel, self.levelUpModel
+  return self.levelUpModel:GetTargetLevel()
 end
 
 function AwakerNewLevelUpComp:Clear()

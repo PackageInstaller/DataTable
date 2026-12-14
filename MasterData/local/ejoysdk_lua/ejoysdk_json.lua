@@ -32,8 +32,7 @@ end
 
 local function encodeWithOptionFunction(json_, opts, ...)
   if M.is_cjson and opts and opts.encode_all_empty_array then
-    do return cjsonEncodeEmptyTableAsArray, json_, ... end
-    return cjsonEncodeEmptyTableAsArray, json_, ...
+    return cjsonEncodeEmptyTableAsArray(json_, ...)
   end
   local ok, result = pcall(JSON.encode, json_, ...)
   if ok then
@@ -47,9 +46,7 @@ local is_lua51 = _VERSION == "Lua 5.1"
 if is_lua51 then
   function encodeWithOptionFunction(json_, opts, ...)
     if M.is_cjson and opts and (opts.encode_empty_array or opts.encode_all_empty_array) then
-      do return cjsonEncodeEmptyTableAsArray, json_, ... end
-      
-      return cjsonEncodeEmptyTableAsArray, json_, ...
+      return cjsonEncodeEmptyTableAsArray(json_, ...)
     end
     local ok, result = pcall(JSON.encode, json_, ...)
     if ok then

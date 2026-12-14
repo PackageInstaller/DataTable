@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Écho avancé>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "Après avoir joué, fait perdre à tous les ennemis [Arg1] points de <PowerIconKeywords:Force> temporaire"
+    Text = "Lorsqu'elle est jouée, inflige [Arg1] <ExhaustionIconKeywords:Force réduite> temp. à tous les ennemis."
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:Épuisement>"
@@ -153,7 +153,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Faiblesse>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "Après avoir joué, fait perdre à tous les ennemis [Arg1] points de <PowerIconKeywords:Force> temporaire"
+    Text = "Lorsqu'elle est jouée, inflige [Arg1] <ExhaustionIconKeywords:Force réduite> temp. à tous les ennemis."
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:Épuisement avancé>"
@@ -243,37 +243,37 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Gestation>"
   },
   EnchantConfig_59530_Desc = {
-    Text = "Jouez-le puis défaussez toutes les autres cartes sauf cet éveilleur, en gagnant 5 cartes aléatoires non-éveilleuses ; cela ne prend effet qu'une seule fois par bataille."
+    Text = "Après utilisation, défaussez toutes les cartes en main qui n'appartiennent pas à cet Éveilleur. Gagnez 5 cartes aléatoires non-Éveilleur. Prend effet une fois par combat."
   },
   EnchantConfig_59530_Name = {
     Text = "<OrangeQuality:Logique du plaisir>"
   },
   EnchantConfig_59531_Desc = {
-    Text = "Jouez-le puis tirez 2 cartes, leur coût arithmétique réduit le coût réel pour les cartes d'empreinte ; cela ne prend effet qu'une seule fois par bataille."
+    Text = "Coût en arithmetica de la carte d'impression +1. Après avoir joué, piochez 3 cartes, réduisez leur coût en arithmetica à celui de la carte d'impression, les impressions échouent dans ce combat"
   },
   EnchantConfig_59531_Name = {
     Text = "<OrangeQuality:Logique de la connaissance>"
   },
   EnchantConfig_59532_Desc = {
-    Text = "En jouant, gagnez 3 <RetainIconKeywords:Retain> supplémentaires et <DepleteIconKeywords:Exhaust> copie de base, efficace une seule fois par bataille."
+    Text = "Après avoir joué, gagnez 3 copies de base avec <RetainIconKeywords:Garder> et <DepleteIconKeywords:Consommer> attachés. Prend effet une fois par combat."
   },
   EnchantConfig_59532_Name = {
     Text = "<OrangeQuality:Principe de reproduction>"
   },
   EnchantConfig_67415_Desc = {
-    Text = "Jouez-le puis défaussez toutes les autres cartes sauf cet éveilleur, en gagnant 5 cartes aléatoires non-éveilleuses ; cela ne prend effet qu'une seule fois par bataille."
+    Text = "Après utilisation, défaussez toutes les cartes en main qui n'appartiennent pas à cet Éveilleur. Gagnez 5 cartes aléatoires non-Éveilleur. Prend effet une fois par combat."
   },
   EnchantConfig_67415_Name = {
-    Text = "<RedQuality:Adv. Lex Volis>"
+    Text = "<RedQuality:Principes du Plaisir Avancé>"
   },
   EnchantConfig_67416_Desc = {
-    Text = "Jouez-le puis tirez 4 cartes, leur coût arithmétique réduit le coût réel pour les cartes d'empreinte ; cela ne prend effet qu'une seule fois par bataille."
+    Text = "Coût en arithmetica de la carte d'impression +1. Après avoir joué, piochez 5 cartes, réduisez leur coût en arithmetica à celui de la carte d'impression, les impressions échouent dans ce combat"
   },
   EnchantConfig_67416_Name = {
-    Text = "<RedQuality:Adv. Lex Nous>"
+    Text = "<RedQuality:Principe de la Connaissance Avancée>"
   },
   EnchantConfig_67417_Desc = {
-    Text = "En jouant, gagnez 3 coût arithmétique -1 et ajoutez <RetainIconKeywords:Retain> et <DepleteIconKeywords:Exhaust> copie de base, efficace une seule fois par bataille."
+    Text = "Après avoir joué, obtenez 3 réductions de Coût d'Arithmetica –1 et ajoutez <RetainIconKeywords:Garder> et <DepleteIconKeywords:Épuiser> en tant que copies de base, effectif une seule fois par combat."
   },
   EnchantConfig_67417_Name = {
     Text = "<RedQuality::Principe de haute reproduction>"

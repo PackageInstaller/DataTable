@@ -43,15 +43,13 @@ function AwakerBreakthroughSuccessPanel:OnBind(binder)
     end
   end, function()
     local tid = self.model.selectAwakerId
-    do return self.model.GetAwakerCurrBreakthroughStar, self.model end
-    return self.model.GetAwakerCurrBreakthroughStar, self.model, tid
+    return self.model:GetAwakerCurrBreakthroughStar(tid)
   end)
   binder:BindToText(self.ui.Text_Lv, function()
     local tid = self.model.selectAwakerId
     local level = self.model:GetAwakerLevel(tid)
     local currLevelLimit = self.model:GetAwakerCurrLevelLimit(tid)
-    do return string.format, "Lv.%s/%s", level end
-    return string.format, "Lv.%s/%s", level, currLevelLimit
+    return string.format("Lv.%s/%s", level, currLevelLimit)
   end)
   binder:BindToVisible(self.ui.SkillRoot, function()
     local awakerTid = self.model.selectAwakerId
@@ -72,8 +70,7 @@ function AwakerBreakthroughSuccessPanel:OnBind(binder)
   end)
   binder:BindToCircularListView(self.ui.ScrollView_AttrAdd, function()
     local awakerTid = self.model.selectAwakerId
-    do return self.model.GetAwakerCurrBreakthroughStarAttrChange, self.model end
-    return self.model.GetAwakerCurrBreakthroughStarAttrChange, self.model, awakerTid
+    return self.model:GetAwakerCurrBreakthroughStarAttrChange(awakerTid)
   end, function(itemBinder, obj, index)
     local awakerTid = self.model.selectAwakerId
     local attrChangeList = self.model:GetAwakerCurrBreakthroughStarAttrChange(awakerTid)

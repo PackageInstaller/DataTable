@@ -1,8 +1,7 @@
 local GuideConditionUtils = System.NewClass("GuideConditionUtils")
 
 function GuideConditionUtils.ResonanceUpgradedCompleted()
-  do return end
-  return ResonanceDataUtils.IsResonanceUpgraded, nil
+  return ResonanceDataUtils.IsResonanceUpgraded()
 end
 
 function GuideConditionUtils.AwakerUpgradedCompleted()

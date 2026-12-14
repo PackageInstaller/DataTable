@@ -8,8 +8,7 @@ function ResonanceDataUtils.ResetAll()
 end
 
 function ResonanceDataUtils.GetReonanceGroupIdByStageGroupId(stageGroupId)
-  do return CopyDataUtils.GetResonanceGroupId end
-  return CopyDataUtils.GetResonanceGroupId, stageGroupId
+  return CopyDataUtils.GetResonanceGroupId(stageGroupId)
 end
 
 function ResonanceDataUtils.GetStageGroupIdsByResonanceGroupId(resonanceGroupId)
@@ -42,13 +41,16 @@ function ResonanceDataUtils.GetResonanceGroupConfig()
   if not group2resonancesConfigs then
     group2resonancesConfigs = {}
     for resonanceId, resonanceInfo in pairs(DT.Resonance) do
-      local belongGroup = resonanceInfo.data_list[1].BelongGroup
-      local groupChaters = group2resonancesConfigs[belongGroup]
-      if not groupChaters then
-        groupChaters = {}
-        group2resonancesConfigs[belongGroup] = groupChaters
+      local firstData = resonanceInfo.data_list and resonanceInfo.data_list[1]
+      if firstData then
+        local belongGroup = firstData.BelongGroup
+        local groupChaters = group2resonancesConfigs[belongGroup]
+        if not groupChaters then
+          groupChaters = {}
+          group2resonancesConfigs[belongGroup] = groupChaters
+        end
+        table.insert(groupChaters, resonanceInfo)
       end
-      table.insert(groupChaters, resonanceInfo)
     end
     for k, v in pairs(group2resonancesConfigs) do
       table.sort(v, function(a, b)
@@ -104,7 +106,10 @@ function ResonanceDataUtils.ReqResonanceData(resonanceGroupId, callback)
     ProtoManager.Instance:ReqServer("GameRequest", "OnTalentList", function(resonanceData)
       local resourcedCfgs = ResonanceDataUtils.GetResonanceConfigByGroupId(resonanceGroupId)
       ResonanceDataUtils.UpdateResonances(resonanceData)
-      ResonanceDataUtils.ActiveFirstResonance(resourcedCfgs[1].ID)
+      local firstCfg = resourcedCfgs[1]
+      if firstCfg then
+        ResonanceDataUtils.ActiveFirstResonance(firstCfg.ID)
+      end
       DataCenter.resonanceData.requestingRroupedResonances[resonanceGroupId] = false
       ResonanceDataUtils.UpdateResonancesGroupData(resonanceGroupId)
       RedPointDataUtils.UpdateMainStageResonance(resonanceGroupId)
@@ -163,8 +168,11 @@ function ResonanceDataUtils.GetResonanceName(tid)
     return ""
   end
   local lv = math.max(1, ResonanceDataUtils.GetResonanceLevel(tid))
-  do return LT.Text end
-  return LT.Text, resonanceConfig.data_list[lv].Name, ResonanceDataUtils.GetResonanceLevel(tid)
+  local lvCfg = resonanceConfig.data_list and resonanceConfig.data_list[lv]
+  if not lvCfg then
+    return ""
+  end
+  return LT.Text(lvCfg.Name)
 end
 
 function ResonanceDataUtils.GetResonanceDesc(tid)
@@ -173,20 +181,19 @@ function ResonanceDataUtils.GetResonanceDesc(tid)
   if not resonanceConfig or not resonanceConfig.data_list[lv] then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, resonanceConfig.data_list[lv].Desc
+  return LT.Text(resonanceConfig.data_list[lv].Desc)
 end
 
 function ResonanceDataUtils.GetResonanceBelongGroup(tid)
-  local resonanceConfig = DT.Resonance[tid]
-  return resonanceConfig.data_list[1].BelongGroup
+  return ResonanceCfgUtils.GetCfgField("BelongGroup", tid, 1)
 end
 
 function ResonanceDataUtils.GetPreResonanceIds(configId)
   local ret = {}
   local resonanceConfig = DT.Resonance[configId]
-  if resonanceConfig and resonanceConfig.data_list[1].PreResonance and #resonanceConfig.data_list[1].PreResonance > 0 then
-    for _, tid in ipairs(resonanceConfig.data_list[1].PreResonance) do
+  local firstData = resonanceConfig and resonanceConfig.data_list and resonanceConfig.data_list[1]
+  if firstData and firstData.PreResonance and #firstData.PreResonance > 0 then
+    for _, tid in ipairs(firstData.PreResonance) do
       table.insert(ret, tid)
     end
   end
@@ -195,10 +202,15 @@ function ResonanceDataUtils.GetPreResonanceIds(configId)
     if resonance.isDefaultActiveResonace then
       return ret
     end
+    if not firstData then
+      return ret
+    end
     local resonanceCfgs = ResonanceDataUtils.GetResonanceGroupConfig()
-    local belongGroup = resonanceConfig.data_list[1].BelongGroup
+    local belongGroup = firstData.BelongGroup
     local groupChaters = resonanceCfgs[belongGroup]
-    table.insert(ret, groupChaters[1].ID)
+    if groupChaters and groupChaters[1] then
+      table.insert(ret, groupChaters[1].ID)
+    end
   end
   return ret
 end
@@ -208,18 +220,19 @@ function ResonanceDataUtils.IsAllPreResonanceActive(tid)
   if not cfg then
     return false
   end
-  local data = cfg.data_list[1]
+  local data = cfg.data_list and cfg.data_list[1]
+  if not data then
+    return false
+  end
   if data.ConsumeType then
-    do return TaskDataUtils.IsTaskDoneByTaskId end
-    return TaskDataUtils.IsTaskDoneByTaskId, data.ConsumeType, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return TaskDataUtils.IsTaskDoneByTaskId(data.ConsumeType)
   end
   if not data.PreResonance or not table.next(data.PreResonance) then
     return true
   end
   local preResonanceGroup = data.PreResonance
   if 1 == #preResonanceGroup then
-    do return ResonanceDataUtils.IsResonanceActive end
-    return ResonanceDataUtils.IsResonanceActive, preResonanceGroup[1], nil, nil, nil, nil, nil, nil, nil, nil
+    return ResonanceDataUtils.IsResonanceActive(preResonanceGroup[1])
   end
   local unlockCommon = data.UnlockCommon or CommonDefine.ResonanceUnlockType.Or
   if unlockCommon == CommonDefine.ResonanceUnlockType.Or then
@@ -264,8 +277,7 @@ function ResonanceDataUtils.IsResonanceActive(tid)
 end
 
 function ResonanceDataUtils.IsResonanceUnLocked(tid)
-  do return ResonanceDataUtils.IsAllPreResonanceActive end
-  return ResonanceDataUtils.IsAllPreResonanceActive, tid
+  return ResonanceDataUtils.IsAllPreResonanceActive(tid)
 end
 
 function ResonanceDataUtils.GetResonance(tid)
@@ -385,13 +397,11 @@ function ResonanceDataUtils.IsResonanceUpgradeable(tid, noUseExtra)
   if ResonanceDataUtils.IsResonanceArriveMaxLevel(tid) then
     return false
   end
-  do return ResonanceDataUtils.IsResonanceUpgradeMaterialEnough, tid end
-  return ResonanceDataUtils.IsResonanceUpgradeMaterialEnough, tid, noUseExtra
+  return ResonanceDataUtils.IsResonanceUpgradeMaterialEnough(tid, noUseExtra)
 end
 
 function ResonanceDataUtils.IsResonanceShowRed(tid)
-  do return ResonanceDataUtils.IsResonanceUpgradeable, tid end
-  return ResonanceDataUtils.IsResonanceUpgradeable, tid, true
+  return ResonanceDataUtils.IsResonanceUpgradeable(tid, true)
 end
 
 function ResonanceDataUtils.GetResonanceGroupBasicConsumeMaterial(resonanceGroup)
@@ -419,7 +429,8 @@ function ResonanceDataUtils.GetResonanceGroupAllConsumeMaterials(resonanceGroup,
   local resonancesGroupData = ResonanceDataUtils.GeteResonancesGroupData(resonanceGroup) or {}
   for i = 1, #resonancesGroupData do
     local resonanceCfg = DT.Resonance[resonancesGroupData[i].resonanceId]
-    local resonantConversion = resonanceCfg and resonanceCfg.data_list[1].ResonantConversion or nil
+    local firstData = resonanceCfg and resonanceCfg.data_list and resonanceCfg.data_list[1]
+    local resonantConversion = firstData and firstData.ResonantConversion or nil
     if resonantConversion and resonantConversion[1] and not table.contains(materialsList, resonantConversion[1]) then
       table.insert(materialsList, resonantConversion[1])
     end

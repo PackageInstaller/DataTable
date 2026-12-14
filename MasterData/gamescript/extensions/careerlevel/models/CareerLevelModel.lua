@@ -60,8 +60,7 @@ function CareerLevelModel:GetCareerLevel(careerLevelType)
   if not careerLevelMO then
     return 0
   end
-  do return careerLevelMO.GetLevel end
-  return careerLevelMO.GetLevel, careerLevelMO
+  return careerLevelMO:GetLevel()
 end
 
 function CareerLevelModel:GetCareerLevelProgress(careerLevelType)
@@ -102,8 +101,7 @@ function CareerLevelModel:IsCareerLevelGoted(careerLevelType, level)
   if not careerLevelMO then
     return false
   end
-  do return careerLevelMO.IsGoted, careerLevelMO end
-  return careerLevelMO.IsGoted, careerLevelMO, level
+  return careerLevelMO:IsGoted(level)
 end
 
 function CareerLevelModel:IsCareerLevelCanReceive(careerLevelType, level)
@@ -111,8 +109,7 @@ function CareerLevelModel:IsCareerLevelCanReceive(careerLevelType, level)
   if not careerLevelMO then
     return false
   end
-  do return careerLevelMO.IsCanReceive, careerLevelMO end
-  return careerLevelMO.IsCanReceive, careerLevelMO, level
+  return careerLevelMO:IsCanReceive(level)
 end
 
 function CareerLevelModel:IsCareerCanReceive(careerLevelType)
@@ -120,8 +117,7 @@ function CareerLevelModel:IsCareerCanReceive(careerLevelType)
   if not careerLevelMO then
     return false
   end
-  do return careerLevelMO.IsCanReceive end
-  return careerLevelMO.IsCanReceive, careerLevelMO
+  return careerLevelMO:IsCanReceive()
 end
 
 function CareerLevelModel:IsMaxLevel(careerLevelType)

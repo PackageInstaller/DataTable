@@ -89,6 +89,7 @@ local Text_CommonID = readonly({
   CommonID_Card_Defend_Desc = {Text = "防禦卡"},
   CommonID_Card_Developing_Desc = {Text = "開發中"},
   CommonID_Card_Fraud_Desc = {Text = "欺詐"},
+  CommonID_Card_Inscription_Desc = {Text = "銘文卡"},
   CommonID_Card_KeeperSkill_Desc = {Text = "鑰令卡"},
   CommonID_Card_Potion_Desc = {Text = "藥水卡"},
   CommonID_Card_State_Desc = {Text = "狀態卡"},
@@ -447,6 +448,9 @@ local Text_CommonID = readonly({
   },
   CommonID_StageDropAdd_Desc = {
     Text = "副本增加產出"
+  },
+  CommonID_StageGroupAllClear_Desc = {
+    Text = "任務完成條件：指定章節的某個範圍內的關卡通關，若未指定關卡則代表整個關卡組通關\n參數1：關卡組ID\n參數2：關卡.Sequence"
   },
   CommonID_Switch_Desc = {Text = "開關"},
   CommonID_System_Desc = {Text = "系統"},

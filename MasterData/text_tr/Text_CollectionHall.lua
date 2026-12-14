@@ -10,7 +10,7 @@ local Text_CollectionHall = readonly({
     Text = "Ölümsüz Gündönümü"
   },
   CollectionHall_100442_Desc = {
-    Text = "Varlıklı bir insan tüccar ailesine doğmuş, ancak damarlarında bir gulyabaninin kanı akıyordu. Bu ikili miras ona eşsiz bir yetenek bahşetti—sıradan insanların göremediği bir dünyayı algılama yetisi. Göz kamaştırıcı, büyüleyici renklerle boyanmış çılgın ve absürt bir dünya.\nPickman, tereddüt etmeden gördüğü her şeyi fırçasıyla kaydetmeyi seçti. Kendini tamamen işine verdi, becerilerini o denli biledi ki sanatı eşsiz bir düzeye ulaştı.\nAna akım estetik anlayışı Pickman'ı tamamen reddetti; kimse onun çılgın vizyonlarını kabul edemedi. Bu yalnızlık onu sık sık üzse de asla teslim olmadı.\nSonunda Pickman, Çözünme'yi kucakladı ve içindeki gulyabani kanını tamamen uyandırdı. İnsan dünyasını geride bırakarak gulyabanilerin kraliyet şehrine yolculuk etti. Bir gün, gerçek dünyanın fantastik ve çıldırtıcı ihtişamını herkese gösterecekti."
+    Text = "<Title:Giriş>\nVarlıklı bir insan tüccar ailesine doğmuş, ancak damarlarında bir gulyabaninin kanı akıyordu. Bu ikili miras ona eşsiz bir yetenek bahşetti—sıradan insanların göremediği bir dünyayı algılama yetisi. Göz kamaştırıcı, büyüleyici renklerle boyanmış çılgın ve absürt bir dünya.\nPickman, tereddüt etmeden gördüğü her şeyi fırçasıyla kaydetmeyi seçti. Kendini tamamen işine verdi, becerilerini o denli biledi ki sanatı eşsiz bir düzeye ulaştı.\nAna akım estetik anlayışı Pickman'ı tamamen reddetti; kimse onun çılgın vizyonlarını kabul edemedi. Bu yalnızlık onu sık sık üzse de asla teslim olmadı.\nSonunda Pickman, Çözünme'yi kucakladı ve içindeki gulyabani kanını tamamen uyandırdı. İnsan dünyasını geride bırakarak gulyabanilerin kraliyet şehrine yolculuk etti. Bir gün, gerçek dünyanın fantastik ve çıldırtıcı ihtişamını herkese gösterecekti."
   },
   CollectionHall_100442_LockTip = {
     Text = "\"Pickman\"i Uyandır"
@@ -20,7 +20,7 @@ local Text_CollectionHall = readonly({
     Text = "Kaygılar sönsün, yorgunluk dumanla birlikte savrulup gitsin.\nBurada, ısıtan alevlerin yanı başında, biraz soluklanalım."
   },
   CollectionHall_100458_LockTip = {
-    Text = "\"Ölümsüz Gündönümü\" Rüya Dalışını Tamamla"
+    Text = "Gezinti \"Sönmeyen Keder\"i Temizle"
   },
   CollectionHall_100458_Title = {
     Text = "Kamp Ateşi Dinlenmesi"
@@ -29,7 +29,7 @@ local Text_CollectionHall = readonly({
     Text = "Yan, yan, sana ait olan her şey alevlerde tüketilsin.\nSonra, hudutsuz ateşin içinde, senin ve bu dünyanın cenazesi başlasın!"
   },
   CollectionHall_100459_LockTip = {
-    Text = "\"Ölümsüz Gündönümü\" Rüya Dalışını Tamamla"
+    Text = "Gezinti \"Sönmeyen Keder\"i Temizle"
   },
   CollectionHall_100459_Title = {
     Text = "Alevler İçinde Cenaze"
@@ -38,7 +38,7 @@ local Text_CollectionHall = readonly({
     Text = "\"Herkesi, ne pahasına olursa olsun, eve getirmeye yemin ettim.\nBu yüzden, benliğimin her zerresini yakacağım...\n...ve yıldızların karmasal ateşiyle bu sahte, pis ve kaotik dünyayı arındıracağım!\nBenim adımla, Kathigu-Ra!\nŞimdi şafağı getiriyorum!\""
   },
   CollectionHall_100460_LockTip = {
-    Text = "\"Ölümsüz Gündönümü\" Rüya Dalışını Tamamla"
+    Text = "Gezinti \"Sönmeyen Keder\"i Temizle"
   },
   CollectionHall_100460_Title = {
     Text = "Her Şeyi Yakan Şafak"
@@ -47,7 +47,7 @@ local Text_CollectionHall = readonly({
     Text = "Kaleydoskop çılgınlığında kudurmuş bir girdap: veba ve cesetlerin o tatlı çürümesi, kutsal kokuları.\nMahvolmuşların denizi boyunca, kadehini kaldırır ve ona kadeh kaldırırsın:\nMadem ölüm kaçınılmaz, öyleyse seve seve onun kucaklayışına vals edelim; dansın son adımında, cehennemin bekleyen çeneleri arasına birlikte düşeceğiz."
   },
   CollectionHall_100461_LockTip = {
-    Text = "\"Alevlerin Şöleni\" Psişe Derin Dalışı’nı Zor zorlukta Tamamlandı"
+    Text = "Gezinti \"Alevlerin Şöleni\"ni Zor zorlukta Temizle"
   },
   CollectionHall_100461_Title = {
     Text = "Şarap, Çiçekler ve Görkemli Ölüm"
@@ -56,7 +56,7 @@ local Text_CollectionHall = readonly({
     Text = "Çok, çok uzun zaman önce, o evrenin yegâne hükümdarıydı ve görünen her şey onun hükümranlığına boyun eğerdi.\nÇok, çok uzun zaman sonra, onun gözleri yalnızca sonsuz tozu gördü ve avuçlarında kalan tek şey ıssızlık ve sessizlikti."
   },
   CollectionHall_100462_LockTip = {
-    Text = "Psyche Derin Dalışı \"Alevlerin Şöleni\"ni tamamla"
+    Text = "Gezinti \"Alevlerin Şöleni\"ni Temizle"
   },
   CollectionHall_100462_Title = {
     Text = "Issızlığın Kraliçesi"
@@ -65,7 +65,7 @@ local Text_CollectionHall = readonly({
     Text = "O vahşi, zorba ve değişken.\nO lütufkâr, bilge ve hikmetle taşan.\nÇürümüş bir despot, ama kuzuların da muhafızı; sevgiyi bahşeder, ölümü de o getirir.\nBu topraklar üzerindeki her canlı, ayaklarının dibinde diz çökmeli, adını huşu içinde fısıldamalı.\nKraliçe’nin balosunda kendini boğ, sonra onunla birlikte ebedî kara alevlere doğru in."
   },
   CollectionHall_100463_LockTip = {
-    Text = "Psyche Derin Dalışı \"Alevlerin Şöleni\"ni tamamla"
+    Text = "Gezinti \"Alevlerin Şöleni\"ni Temizle"
   },
   CollectionHall_100463_Title = {
     Text = "Ölüme Ziyafet"
@@ -74,7 +74,7 @@ local Text_CollectionHall = readonly({
     Text = "Son bir tek eylem kaldıysa sona varmadan önce, diye düşünür, bırak bu bir dans olsun.\nBırak en tatlı şarabı içeyim, baharatlı etle ziyafet çekeyim ve dünya altın bir sayıklamaya çözünene dek döneyim.\nEn azından bunu talep eder: Dünya sona erdiğinde, onun gözlerindeki son yansıma titrek bir altın sis olsun."
   },
   CollectionHall_100464_LockTip = {
-    Text = "\"Alevlerin Şöleni\" Psişe Derin Dalışı’nı Zor zorlukta Tamamlandı"
+    Text = "Gezinti \"Alevlerin Şöleni\"ni Zor zorlukta Temizle"
   },
   CollectionHall_100464_Title = {
     Text = "Vebanın Maskesi"
@@ -83,7 +83,7 @@ local Text_CollectionHall = readonly({
     Text = "Wanda, görkemli geçmişini gölde yansırken görürdü.\nAnıları sahte düşlere solmaktaydı: sonsuz harabelerin ortasında oturan kendisini, ona ait olan her şeyin hayaletler gibi çözünüşünü seyrederken görürdü.\nVe o düş bile çözünmenin eşiğine geldiğinde, flüt çalan elçi siste belirir, onu ölü ruhun fitil yoluna doğru yönlendirir."
   },
   CollectionHall_100465_LockTip = {
-    Text = "Psyche Derin Dalışı \"Alevlerin Şöleni\"ni tamamla"
+    Text = "Gezinti \"Alevlerin Şöleni\"ni Temizle"
   },
   CollectionHall_100465_Title = {
     Text = "Göldeki Yansıma"
@@ -92,7 +92,7 @@ local Text_CollectionHall = readonly({
     Text = "Ebedî yıldızlardan, daima yanan Varlık bir kez daha Gözlerini açar ve ölümsüz kudretini bu bulanık, kirlenmiş, ama yine de güzelce masmavi dünyaya döker: dört milyar yıl önce gökyüzünü yutan güneş ilk kez üzerine indiğinde olduğu kadar ışıl ışıl mavi bir gezegene."
   },
   CollectionHall_100466_LockTip = {
-    Text = "\"Ölümsüz Gündönümü\" Rüya Dalışını Tamamla"
+    Text = "Gezinti \"Sönmeyen Keder\"i Temizle"
   },
   CollectionHall_100466_Title = {
     Text = "Dört Milyar Yıllık Kavuşma"
@@ -126,7 +126,7 @@ local Text_CollectionHall = readonly({
     Text = "Hafızanın ve geçmişin ötesinde sürüklenir; ölümle hayatın tortusundan süzülerek, sessizlik içinde seninle yeniden birleşmeye gelir."
   },
   CollectionHall_117958_LockTip = {
-    Text = "Aşama 7-19’u Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   CollectionHall_117958_Title = {
     Text = "Tabutun İçinde Kavuşma"
@@ -153,7 +153,7 @@ local Text_CollectionHall = readonly({
     Text = "Ye, Avery! Bak, Avery!\nDelilikle gerçeklik arasında, renkten ve sanattan kurulmuş bir köprü!\nSadece biz buradayız. Sadece biz gerçeği görebiliriz!"
   },
   CollectionHall_117961_LockTip = {
-    Text = "Tamamlandı Zihin Derin Dalışı \"Çarpık Dünya Tablosu\""
+    Text = "\"Korkunç Tuval\" Gezintisini tamamla"
   },
   CollectionHall_117961_Title = {
     Text = "Hoş geldin, Avery!"
@@ -169,7 +169,7 @@ local Text_CollectionHall = readonly({
     Text = "Bu yeri terk edip Öte Tarafa Doğru gitmeye karar verdi.\nOna veda et, ama Onu unutma.\nO seni hatırlatacak, O seni izleyecek: o deli, o dâhi ressam ve gece göğünde asılı duran ay."
   },
   CollectionHall_117963_LockTip = {
-    Text = "Tamamlandı Zihin Derin Dalışı \"Çarpık Dünya Tablosu\""
+    Text = "\"Korkunç Tuval\" Gezintisini tamamla"
   },
   CollectionHall_117963_Title = {
     Text = "Öte Tarafa Doğru"
@@ -178,7 +178,7 @@ local Text_CollectionHall = readonly({
     Text = "Şarkı söyleyin! Dans edin! Bal ve süt ateş ışığında birbirine karışırken, Son yaklaşmakta.\nAyaklarınızla tırmanın, kollarınızı birbirine dolayın, birbirinizin boynunu öpün—Çoğal, Türe! Çünkü Ana Ağaç’ın koruması altında, soyumuzdan bir kalıntı nüsha bir gün merhamet bulacak!"
   },
   CollectionHall_117964_LockTip = {
-    Text = "Aşama 7-19’u Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   CollectionHall_117964_Title = {
     Text = "Çoğal, Türe!"
@@ -187,7 +187,7 @@ local Text_CollectionHall = readonly({
     Text = "Bizi yen. Bizi bitir. Ve sonra, bizi kurtar."
   },
   CollectionHall_117965_LockTip = {
-    Text = "Zor Aşama 8-10’u Tamamla"
+    Text = "Zor Sahne 8-10'u Tamamla"
   },
   CollectionHall_117965_Title = {
     Text = "Kader Yaklaşıyor"
@@ -205,7 +205,7 @@ local Text_CollectionHall = readonly({
     Text = "Kraliçe'nin bedeni aşınmış, Aram halkı sarı kumlara sürgün edilmiştir.\nZaman, aralıklardan, ölü ruh tarafından, yüzlerce yıl Aram'ı etkileyememiş olan kaderi tanıklar."
   },
   CollectionHall_117967_LockTip = {
-    Text = "Zor Aşama 7-12’yi Tamamla"
+    Text = "Zor Sahne 7-12'yi Tamamla"
   },
   CollectionHall_117967_Title = {
     Text = "Yüzyılların Tanıklığı"
@@ -214,7 +214,7 @@ local Text_CollectionHall = readonly({
     Text = "O tarif edilemez, karşı konulamaz, kör varlık.\nYüzeye çıktı, yarı uyanmış hâlde, korkunç ve muazzam tahakkümünü açığa vurdu."
   },
   CollectionHall_117969_LockTip = {
-    Text = "Zor Aşama 8-10’u Tamamla"
+    Text = "Zor Sahne 8-10'u Tamamla"
   },
   CollectionHall_117969_Title = {
     Text = "Yüce Otorite"
@@ -223,7 +223,7 @@ local Text_CollectionHall = readonly({
     Text = "Sessizlik. İlerle. Önsöz çoktan başladı.\nSeni yazgılı, yüce ve nihai son perdeye kadar ben götüreceğim."
   },
   CollectionHall_117970_LockTip = {
-    Text = "Aşama 8-14’ü Tamamla"
+    Text = "Sahne 8-14'ü Tamamla"
   },
   CollectionHall_117970_Title = {
     Text = "Muhteşem Ezgi"
@@ -259,7 +259,7 @@ local Text_CollectionHall = readonly({
     Text = "Eski kraliçe, unutulmuş kraliçe, hâlâ sınırsız bir yalnızlıkta bekler.\nYıkımdan sonra, kanının ve tohumunun yeni bir dünyaya taşınacağı günü bekler."
   },
   CollectionHall_117974_LockTip = {
-    Text = "Aşama 7-19’u Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   CollectionHall_117974_Title = {
     Text = "Çarpık Bereket Tohumu"
@@ -313,14 +313,14 @@ local Text_CollectionHall = readonly({
     Text = "Bal döküldü, onurlu konuklar geldi. Lütfen, Remouahe’ye yeni tohumlar getirin! Lütfen, arzuyla mayalanmış tutkuda kendinizi kaybedin!"
   },
   CollectionHall_117980_LockTip = {
-    Text = "Aşama 7-19’u Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   CollectionHall_117980_Title = {Text = "Tutku Anı"},
   CollectionHall_117981_Desc = {
     Text = "Zaman, hayat, hiçlik, kader.\nTüm o karanlık düşler, o muğlak gerçeklikler, aynı şekilde bir sele karışır; iz bırakmadan silinir, ileriye doğru akar, denize doğru yol alır."
   },
   CollectionHall_117981_LockTip = {
-    Text = "Zor Aşama 7-12’yi Tamamla"
+    Text = "Zor Sahne 7-12'yi Tamamla"
   },
   CollectionHall_117981_Title = {
     Text = "Denize Doğru"
@@ -329,7 +329,7 @@ local Text_CollectionHall = readonly({
     Text = "Kuma basar, siyah halkalar yaratır. Seni önder, seni tutar; çoraktan fışkıran her şeyi sana emanet eder.\nBu gece, ay büyük ve meçhul bir sırrı gizler. Tek bir dansla sorularını yanıtlar ve seni daha büyük bir muammayla baş başa bırakır."
   },
   CollectionHall_117982_LockTip = {
-    Text = "Aşama 7-19’u Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   CollectionHall_117982_Title = {
     Text = "Gümüş Kumların Dansı"
@@ -347,7 +347,7 @@ local Text_CollectionHall = readonly({
     Text = "Uğursuz alametler ve tatlı ezgiler, onun varışıyla iç içe geçti. Ne denli anlaşılmazsa, o kadar: Senin dostun da olabilir, düşmanın da."
   },
   CollectionHall_117984_LockTip = {
-    Text = "Aşama 8-14’ü Tamamla"
+    Text = "Sahne 8-14'ü Tamamla"
   },
   CollectionHall_117984_Title = {
     Text = "Kaderin Prelüdü"
@@ -356,7 +356,7 @@ local Text_CollectionHall = readonly({
     Text = "Her bir notayı yakala ve doğru tempoda darbe indir.\nDikkat et, tetikte ol. Titiz şefin önünde yapılacak en ufak bir hata bile seni mutlak yıkıma sürükler."
   },
   CollectionHall_117985_LockTip = {
-    Text = "Aşama 8-14’ü Tamamla"
+    Text = "Sahne 8-14'ü Tamamla"
   },
   CollectionHall_117985_Title = {Text = "Ritmi Koru"},
   CollectionHall_117986_Desc = {
@@ -381,7 +381,7 @@ local Text_CollectionHall = readonly({
     Text = "Ne müzikte ustasın ne de bulmaca çözmeyi seversin.\nAma o seni senfonisine işler, sakince ve zarafetle, bilmecesini esrarengiz bir küstahlıkla sunar."
   },
   CollectionHall_117988_LockTip = {
-    Text = "Aşama 8-14’ü Tamamla"
+    Text = "Sahne 8-14'ü Tamamla"
   },
   CollectionHall_117988_Title = {
     Text = "Orkestra Şefinin Bilmecesi"
@@ -426,7 +426,7 @@ local Text_CollectionHall = readonly({
     Text = "Ani bir ziyaret, düşünceli bir ziyaret, neşeli bir ziyaret.\nBenzerler, ama benzemezler, dostlar.\nAh, dost, dost! Herkesin bir dosta ihtiyacı var. Sana ne sunabilirim, sevgili dostum?"
   },
   CollectionHall_117993_LockTip = {
-    Text = "Tamamlandı Zihin Derin Dalışı \"Çarpık Dünya Tablosu\""
+    Text = "\"Korkunç Tuval\" Gezintisini tamamla"
   },
   CollectionHall_117993_Title = {
     Text = "Birbirine Benzemeyen Dostlar"
@@ -444,7 +444,7 @@ local Text_CollectionHall = readonly({
     Text = "Aram halkı büyük çölü aşarak yolculuk etti. Burada doğdular, burada büyüdüler ve burada serpilip burada yok olmaya yazgılılar."
   },
   CollectionHall_117995_LockTip = {
-    Text = "Aşama 7-19’u Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   CollectionHall_117995_Title = {
     Text = "Bereketin Sonu"
@@ -453,7 +453,7 @@ local Text_CollectionHall = readonly({
     Text = "İyi çocuk, sevgili yavrum, Kutsal Nehir ölü doğmuş çığlıklarını dindirsin, nazik akıntıları solup giden ruhunu sarmalasın."
   },
   CollectionHall_117996_LockTip = {
-    Text = "Aşama 7-19’u Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   CollectionHall_117996_Title = {
     Text = "Kutsal Nehre İade Edildi"
@@ -471,7 +471,7 @@ local Text_CollectionHall = readonly({
     Text = "Tuhaf olan, sanatçının ilhamını besler, büyür de büyür. Ressam, gerçeği renklerle söküp dağıtır; delilik ve takıntı, kaotik çizgilerde çiçek açar."
   },
   CollectionHall_117998_LockTip = {
-    Text = "Tamamlandı Zihin Derin Dalışı \"Çarpık Dünya Tablosu\""
+    Text = "\"Korkunç Tuval\" Gezintisini tamamla"
   },
   CollectionHall_117998_Title = {
     Text = "Sınır Sanatı"
@@ -489,7 +489,7 @@ local Text_CollectionHall = readonly({
     Text = "Ressam nihayet dehşet verici sanatını bulmuştu. Tuvali geri çekti ve içine dalmadan önce, dostunu, renklerin kaotik bir patlamasıyla vahşi bir yolculuğa davet etti."
   },
   CollectionHall_118000_LockTip = {
-    Text = "Tamamlandı Zihin Derin Dalışı \"Çarpık Dünya Tablosu\""
+    Text = "\"Korkunç Tuval\" Gezintisini tamamla"
   },
   CollectionHall_118000_Title = {
     Text = "Bir Ressamın Çılgın Macerası"
@@ -498,14 +498,14 @@ local Text_CollectionHall = readonly({
     Text = "Onlar kan bağlarını, kardeşleri, sevgilileri ve can dostlarını kucaklar; kendilerini, karanlık ve tatlı bir dirilişte çözünmeye sunarlar.\nKemikleri Ana Ağaç'a döner, etleri Kutsal Nehir'e akar."
   },
   CollectionHall_118001_LockTip = {
-    Text = "Zor Aşama 7-12’yi Tamamla"
+    Text = "Zor Sahne 7-12'yi Tamamla"
   },
   CollectionHall_118001_Title = {Text = "Anne"},
   CollectionHall_118002_Desc = {
     Text = "Yakıcı güneş can çekişiyor; rüzgâr, kum ve tozdan bir gelgit gibi, yakında onu söndürecek.\nBatmakta olan güneş, gökle kumun sınır çizgisine doğru alçalıyor."
   },
   CollectionHall_118002_LockTip = {
-    Text = "Aşama 7-19’u Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   CollectionHall_118002_Title = {
     Text = "Sarı Kumlara Düşüş"
@@ -523,7 +523,7 @@ local Text_CollectionHall = readonly({
     Text = "Kanımızın kökenini geri almanın yolu sayısız hayatla döşelidir. Ona karşı haykır! Kaçınılmaz yıkıma diren! Soyumuzu Aram’a geri döndür!"
   },
   CollectionHall_118004_LockTip = {
-    Text = "Aşama 7-19’u Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   CollectionHall_118004_Title = {
     Text = "Fırtına Duvarı"
@@ -532,7 +532,7 @@ local Text_CollectionHall = readonly({
     Text = "Bu gerçek, bu bir karabasan, bu gölge yüzü, bu bir rüya.\nDeliyle dâhi sırayla fısıldıyor. Eğil, daha da yaklaş—gözlerini kaçırma."
   },
   CollectionHall_118005_LockTip = {
-    Text = "Tamamlandı Zihin Derin Dalışı \"Çarpık Dünya Tablosu\""
+    Text = "\"Korkunç Tuval\" Gezintisini tamamla"
   },
   CollectionHall_118005_Title = {
     Text = "Sayıklamaya Adım"
@@ -568,7 +568,7 @@ local Text_CollectionHall = readonly({
     Text = "Daha yakın, o ölü tanrı, son nefes; efsanevi ama bilinmeyen bir geçmiş, donmuş ve kayıtsızca resmedilmiş bir gidiş."
   },
   CollectionHall_118009_LockTip = {
-    Text = "Zor Aşama 7-12’yi Tamamla"
+    Text = "Zor Sahne 7-12'yi Tamamla"
   },
   CollectionHall_118009_Title = {
     Text = "Öncünün Çan Sesi"
@@ -577,7 +577,7 @@ local Text_CollectionHall = readonly({
     Text = "Onun dudaklarından dökülenler ya ilahi kehanetti ya da kraliyet fermanı, ya göksel bir lütuf ya da bencillikti.\nAğaç ruhu kuklayla aynı titreşime girdi, ona boşlukta ebedi bir yalnızlık vaat etti."
   },
   CollectionHall_118010_LockTip = {
-    Text = "Zor Aşama 7-12’yi Tamamla"
+    Text = "Zor Sahne 7-12'yi Tamamla"
   },
   CollectionHall_118010_Title = {
     Text = "Sessiz Kehanet"
@@ -586,7 +586,7 @@ local Text_CollectionHall = readonly({
     Text = "Onun suretini unuttum, adını unuttum.\nAma bencilliğimi bırakacağım, bir gümüş karıncaya dönüşmeye razıyım, O'nun dönüşünü bekleyeceğim, O'nun yeniden yükselişini bekleyeceğim.\nOnun beni kucaklamasını bekleyeceğim, o iç çekişi inkâr etmesini bekleyeceğim."
   },
   CollectionHall_118011_LockTip = {
-    Text = "Zor Aşama 7-12’yi Tamamla"
+    Text = "Zor Sahne 7-12'yi Tamamla"
   },
   CollectionHall_118011_Title = {
     Text = "Göçenler İçin"
@@ -604,7 +604,7 @@ local Text_CollectionHall = readonly({
     Text = "Onun geçmişini kimse hatırlamaz. Fısıltılarını kimse bilmez.\nKaderinde yazılı olana yaklaşır; nefesi seninkiyle sarmaş dolaş olur, suretleriniz tek bir gölgeye dönüşür.\nBaşını eğ. Boynunu sun."
   },
   CollectionHall_118013_LockTip = {
-    Text = "Aşama 7-19’u Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   CollectionHall_118013_Title = {
     Text = "Boynunu Sunuyor"
@@ -613,14 +613,14 @@ local Text_CollectionHall = readonly({
     Text = "Gözlerini kapa ve dudaklarının öpücüğü parmak uçlarına düşsün.\nÇünkü sana öylesine derin bir adanmışlıkla bağlı ki. Uzun yolculuk seni yorabilir, ama asla tereddüt ettiremez."
   },
   CollectionHall_118014_LockTip = {
-    Text = "Aşama 7-19’u Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   CollectionHall_118014_Title = {Text = "Göz"},
   CollectionHall_118015_Desc = {
     Text = "İnsanlar sık sık alacakaranlıkta dalar ve suskunluğa gömülür—azalan güneş için, cılız güzel zamanlar için."
   },
   CollectionHall_118015_LockTip = {
-    Text = "Aşama 8-14’ü Tamamla"
+    Text = "Sahne 8-14'ü Tamamla"
   },
   CollectionHall_118015_Title = {
     Text = "Alacakaranlıkta"
@@ -636,6 +636,15 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_118559_Title = {
     Text = "Sanal-Gerçek İletişim"
+  },
+  CollectionHall_118561_Desc = {
+    Text = "Kanlı bir ayın altında, gece yarısı ormanında geçen ve Cadıların, Kâhinlerin bulunduğu bir hikâyede neden hâlâ Şerif seçimi yapılması gerektiğini birilerinin anlaması, daha nice yüzyıllar sürebilir."
+  },
+  CollectionHall_118561_LockTip = {
+    Text = "Şu etkinlikte açılır: \"Ve Sonra Hiçbiri Kalmadı\""
+  },
+  CollectionHall_118561_Title = {
+    Text = "<OrangeQuality:Polis Rozeti>"
   },
   CollectionHall_118563_LockTip = {
     Text = "Şurada açılır: Bölüm 4-10"
@@ -711,7 +720,7 @@ local Text_CollectionHall = readonly({
     Text = "<OrangeQuality:Kurtuluş Kandili>"
   },
   CollectionHall_118578_Desc = {
-    Text = "Fantazma’yı oyuna sok."
+    Text = "Rüyaların derinliklerine."
   },
   CollectionHall_118578_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -764,6 +773,15 @@ local Text_CollectionHall = readonly({
   CollectionHall_118586_Title = {
     Text = "<OrangeQuality:Boyutsal Görüntü>"
   },
+  CollectionHall_118589_Desc = {
+    Text = "Kral tarafından bahşedilen, altın yaldızlı bir şövalyelik sembolü.\nYine de sadece bir yaver olduğu için ona yalnızca bir çift gümüş mahmuz verildi. Altın yaldızlı vaade gelince... o umut çoktan kesilip atılmıştı."
+  },
+  CollectionHall_118589_LockTip = {
+    Text = "\"İhtişam Solarsa\" etkinliğinde açılır"
+  },
+  CollectionHall_118589_Title = {
+    Text = "<OrangeQuality:Tören Mahmuzu>"
+  },
   CollectionHall_118592_LockTip = {
     Text = "Şurada açılır: Bölüm 7-11"
   },
@@ -789,7 +807,7 @@ local Text_CollectionHall = readonly({
     Text = "<RedQuality:Feryat Çanı>"
   },
   CollectionHall_118597_Desc = {
-    Text = "\"Bu buhurdan, Lemurya’nın işçiliği taklit edilerek yapıldı; her gece huzurla uyumana yardım etsin. Miryam’dan.\""
+    Text = "\"Bu buhurdan, Lemurya’nın işçiliği taklit edilerek yapıldı; her gece huzurla uyumana yardım etsin. \nMiryam’dan.\""
   },
   CollectionHall_118597_LockTip = {
     Text = "Açılır: Etkinlik \"Kutsal Doğumun Ayini\""
@@ -958,7 +976,7 @@ local Text_CollectionHall = readonly({
     Text = "<OrangeQuality:Balina Kemiği Zırhı>"
   },
   CollectionHall_118628_Desc = {
-    Text = "Görüş Alanı’nda, “sanat”ın doğuşuna tanıklık edeceğiz."
+    Text = "Görümde, \"sanat\"ın doğuşuna tanıklık edeceğiz."
   },
   CollectionHall_118628_LockTip = {
     Text = "Açılır: Etkinlik \"Tuvalin Karanlık Yüzü\""
@@ -1034,7 +1052,7 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_121154_Title = {Text = "Cennet"},
   CollectionHall_121341_Desc = {
-    Text = "\"Prenses\" rolünü tamamen benimsemiştir: artık o \"İlahi Ana\"dır, Denizci Tarikatı'nın kilit varlığı olan \"İlahi Cenin\"i beslemekle görevlendirilmiştir. \nBir zamanlar çaresizce özgürlük arayan bir kızdı; Mythag'ın Murphy'si tarafından belgelenen aynı kaçış yolculuğuna Sona-nyl gemisiyle çıkmıştı. \nAncak iyiliksever koruyuculardan yoksun bir dünyada kader, genç kuğunun asil boynunu acımasızca kırdı. \nÇarpık soy bağı onu soluk aldırmadan sardı; bedeninin ölümü bile kaçış sunamadı. Kendini tekrar tekrar \"Ben asil İlahi Ana'yım\" demeye zorlar; bu ifadeyi yalnızca bir öz telkin ve ikna aracı olarak kullanır. \nGeriye yalnızca itaat kalır, yalnızca boyun eğme zorunluluğu. Sahte kehanetin önünde eğilmek, absürt kadere teslim olmak. Ancak o zaman, varlığının sonsuz acılığından isteksizce tatlı, geçici bir hayal kırıntısının tadını çıkarabilir."
+    Text = "<Title:Giriş>\n\"Prenses\" rolünü tamamen benimsemiştir: artık o \"İlahi Ana\"dır, Denizci Tarikatı'nın kilit varlığı olan \"İlahi Cenin\"i beslemekle görevlendirilmiştir. \nBir zamanlar çaresizce özgürlük arayan bir kızdı; Mythag'ın Murphy'si tarafından belgelenen aynı kaçış yolculuğuna Sona-nyl gemisiyle çıkmıştı. \nAncak iyiliksever koruyuculardan yoksun bir dünyada kader, genç kuğunun asil boynunu acımasızca kırdı. \nÇarpık soy bağı onu soluk aldırmadan sardı; bedeninin ölümü bile kaçış sunamadı. Kendini tekrar tekrar \"Ben asil İlahi Ana'yım\" demeye zorlar; bu ifadeyi yalnızca bir öz telkin ve ikna aracı olarak kullanır. \nGeriye yalnızca itaat kalır, yalnızca boyun eğme zorunluluğu. Sahte kehanetin önünde eğilmek, absürt kadere teslim olmak. Ancak o zaman, varlığının sonsuz acılığından isteksizce tatlı, geçici bir hayal kırıntısının tadını çıkarabilir."
   },
   CollectionHall_121341_LockTip = {
     Text = "\"Murphy: Sahte Doğumlu\"yu uyandır"
@@ -1055,7 +1073,7 @@ local Text_CollectionHall = readonly({
     Text = "Çok, çok uzun bir zaman sonra, nihayet İkiz Kuşlar üzerine bir balad söylenir.\nBu, dirilişle gelen kurtuluşun, birbirine bağlanmış ikiz ruhların hikâyesidir."
   },
   CollectionHall_121382_LockTip = {
-    Text = "Düş Diyarı \"Göklerin Ötesinde·Bölüm II\"yi Tamamla"
+    Text = "Düş Diyarı \"Göklerin Ötesinde: Bölüm II\"yi Temizle"
   },
   CollectionHall_121382_Title = {
     Text = "Kanatsız Kuşların Türküsü"
@@ -1064,7 +1082,7 @@ local Text_CollectionHall = readonly({
     Text = "Delikanlı, gelip geçici olana biçilen bedeli ödedi.\nŞimdi, yalnızca sessiz asa ona yoldaşlık ediyor.\nGenç kral uykuya dalacak ve düşlerinde, dünyanın sonuyla yüz yüze gelecek."
   },
   CollectionHall_121383_LockTip = {
-    Text = "Psyche Derin Dalışı \"Taç Giyme Günü\"nü tamamla"
+    Text = "Gezinti \"Taç Giyme Günü\"nü Temizle"
   },
   CollectionHall_121383_Title = {
     Text = "Sınırsız Keder Diyarı"
@@ -1073,7 +1091,7 @@ local Text_CollectionHall = readonly({
     Text = "Seni sarıyorlar, sana tapıyorlar, sana eşlik ediyorlar.\nYaratıcı’ya doğru yelken açıyorlar."
   },
   CollectionHall_121384_LockTip = {
-    Text = "Aşama 9-11’i Tamamla"
+    Text = "Solmuş Miras Finali 9-11'i Temizle"
   },
   CollectionHall_121384_Title = {
     Text = "Yaratıcı Tanrıya Yelken Aç"
@@ -1082,7 +1100,7 @@ local Text_CollectionHall = readonly({
     Text = "Bu, yıkımdan yeniden doğan bir çift kanattır; özgürlük uğruna kurbanla takas edilmiştir.\nKaderin kehaneti yerine gelmiştir. Acı bir pişmanlıkla, kan borçlarının kanla ödeneceğine yemin eder."
   },
   CollectionHall_121385_LockTip = {
-    Text = "Düş Diyarı \"Göklerin Ötesinde·Bölüm II\"yi Tamamla"
+    Text = "Düş Diyarı \"Göklerin Ötesinde: Bölüm II\"yi Temizle"
   },
   CollectionHall_121385_Title = {
     Text = "Fırtına Yükseldiğinde"
@@ -1091,7 +1109,7 @@ local Text_CollectionHall = readonly({
     Text = "Saçma ve kaotik rüyanın en başından beri, Kaderleriyle yüzleşmeye yazgılıydılar.\nYine de fazlasıyla şey yaşadılar ve fazlasıyla şey tanımladılar.\nİnsan aklının saklayabileceği azamî sağduyuyla, kendi kökenlerine bakmaya karar verdiler: Yüce İrade’ye."
   },
   CollectionHall_121386_LockTip = {
-    Text = "Aşama 9-11’i Tamamla"
+    Text = "Solmuş Miras Finali 9-11'i Temizle"
   },
   CollectionHall_121386_Title = {
     Text = "Kökenin Kader Savaşı"
@@ -1100,7 +1118,7 @@ local Text_CollectionHall = readonly({
     Text = "Kazanmak, yitirmek, koparmak, Feda Etmek.\nKahraman, bedelin son kırıntısına kadar ödedi ve gizli hazineyi koruma Yetkileri, Onların karşılığı oldu."
   },
   CollectionHall_121387_LockTip = {
-    Text = "Aşama 9-13’ü Tamamla"
+    Text = "Sahne 9-13'ü Tamamla"
   },
   CollectionHall_121387_Title = {
     Text = "Bebeksiz Göz"
@@ -1109,7 +1127,7 @@ local Text_CollectionHall = readonly({
     Text = "Tacını kendi başına koydu; tahtla kendi bileklerini prangaya vurdu.\nBu, kısa ve aldatıcı bir sıcaklıktı; bu, bozulmaya yazgılı geçmiş bir görkemdi."
   },
   CollectionHall_121388_LockTip = {
-    Text = "Psyche Derin Dalışı \"Taç Giyme Günü\"nü tamamla"
+    Text = "Gezinti \"Taç Giyme Günü\"nü Temizle"
   },
   CollectionHall_121388_Title = {
     Text = "Genç Kralın Yalnız Yolculuğu"
@@ -1127,7 +1145,7 @@ local Text_CollectionHall = readonly({
     Text = "Hiçbir tamamlanmış efsane, düşmandan dosta dönüşenler olmadan var olamaz."
   },
   CollectionHall_121390_LockTip = {
-    Text = "Zor Aşama 9-10’u Tamamla"
+    Text = "Solmuş Miras Finali'nin İlk 10 Sahnesini Zor'da Temizle"
   },
   CollectionHall_121390_Title = {
     Text = "Düşmanlar, Dostlar"
@@ -1136,13 +1154,13 @@ local Text_CollectionHall = readonly({
     Text = "Bundan böyle, Mythag’ın sayısız öğrencisi ve âlimi arasında bir Koruyucu olarak duracaksın."
   },
   CollectionHall_121391_LockTip = {
-    Text = "Zor Aşama 9-11’i Tamamla"
+    Text = "Zor Sahne 9-11'i Tamamla"
   },
   CollectionHall_121392_Desc = {
     Text = "Biz, ebediyet içinde gelip geçen anlar, azgın bir selde savrulan kum taneleri olabiliriz.\nYine de bizim kıymetli ebediyetimiz bu sıradan dünyadadır; çünkü dünya ne kadar çılgın ve kaotik olursa olsun—\ninsan onuru, aklın parıltısı üzerine inşa edilecektir."
   },
   CollectionHall_121392_LockTip = {
-    Text = "Aşama 9-11’i Tamamla"
+    Text = "Solmuş Miras Finali 9-11'i Temizle"
   },
   CollectionHall_121392_Title = {
     Text = "Ebedi İlahi"
@@ -1151,7 +1169,7 @@ local Text_CollectionHall = readonly({
     Text = "Maceracılar, masallara başaşağı daldılar; her masal aynıydı, içlerinde canavarlar, şeytanlar, periler ve ötesinde bilinmeyen yaratıklar vardı.\nAma masalın sonunda, o uçucu özgürlüğün ve ele avuca sığmaz özlemlerin ardında, taşımaya mahkûm olduğu sahte bir yürek yatıyor."
   },
   CollectionHall_121393_LockTip = {
-    Text = "Düş Diyarı \"Göklerin Ötesinde·Bölüm II\"yi Tamamla"
+    Text = "Düş Diyarı \"Göklerin Ötesinde: Bölüm II\"yi Temizle"
   },
   CollectionHall_121393_Title = {
     Text = "Yıldızlara Doğru"
@@ -1187,7 +1205,7 @@ local Text_CollectionHall = readonly({
     Text = "Lütfen adımı çağır, beni unutulmaya mahkûm edecek şafak doğmadan önce."
   },
   CollectionHall_121397_LockTip = {
-    Text = "Zor Aşama 9-11’i Tamamla"
+    Text = "Zor Sahne 9-11'i Tamamla"
   },
   CollectionHall_121397_Title = {
     Text = "Ex Oblivione @2"
@@ -1205,7 +1223,7 @@ local Text_CollectionHall = readonly({
     Text = "Geleceğin gelenleri, ağır bir lütfun yükü altında, şu dipnotla karşılaşacak:\nKahramanın tacından kaçan, kahraman oldu; dostlarını yüreğinde saklayan, birinden gayrı hepsini yitirdi."
   },
   CollectionHall_121399_LockTip = {
-    Text = "Psyche Derin Dalışı \"Taç Giyme Günü\"nü tamamla"
+    Text = "Gezinti \"Taç Giyme Günü\"nü Temizle"
   },
   CollectionHall_121399_Title = {
     Text = "Yalnız Yürüyeceğim"
@@ -1214,7 +1232,7 @@ local Text_CollectionHall = readonly({
     Text = "Rab’den kopmak, Rab’bin önünde durmak, Rab’be meydan okumak.\nHikâyeni kimse bilmez, ama anın dünya ile birlikte sonsuza dek tahammül edecektir."
   },
   CollectionHall_121400_LockTip = {
-    Text = "Aşama 9-13’ü Tamamla"
+    Text = "Sahne 9-13'ü Tamamla"
   },
   CollectionHall_121400_Title = {
     Text = "Kör Ahmak Tanrı"
@@ -1223,7 +1241,7 @@ local Text_CollectionHall = readonly({
     Text = "Her şey anlamını yitirir, ve böylece burada durursun.\nGeçmişte olup biten her şey, senin tarafından tanımlandığı hâliyle, burada durmanın tüm anlamını oluşturur."
   },
   CollectionHall_121401_LockTip = {
-    Text = "Aşama 9-13’ü Tamamla"
+    Text = "Sahne 9-13'ü Tamamla"
   },
   CollectionHall_121401_Title = {
     Text = "Varoluşçuluk"
@@ -1232,7 +1250,7 @@ local Text_CollectionHall = readonly({
     Text = "Bu, Onlara giden fitil yolu; bu, Onlardan uzaklaşan fitil yolu.\nHer şey ayrılmak, bitmek, başlamak üzeredir.\nKapı’nın önündeki siluet, Gümüş Anahtar’ın seni eve götüreceği o uzun bekleyişe çoktan başlamıştır."
   },
   CollectionHall_121402_LockTip = {
-    Text = "Aşama 9-13’ü Tamamla"
+    Text = "Sahne 9-13'ü Tamamla"
   },
   CollectionHall_121402_Title = {
     Text = "Onlara Giden Fitil Yolu"
@@ -1241,7 +1259,7 @@ local Text_CollectionHall = readonly({
     Text = "Onların olasılık iplikleri ayrıldı, birleşti ve Saçılma’ya uğradı.\nTa ki biricik kurtarıcı gelene, ta ki nihayet biricik Son Perde’ye adım atana dek."
   },
   CollectionHall_121403_LockTip = {
-    Text = "Zor Aşama 9-10’u Tamamla"
+    Text = "Solmuş Miras Finali'nin İlk 11 Sahnesini Zor'da Temizle"
   },
   CollectionHall_121403_Title = {
     Text = "Tek Gerçek Son"
@@ -1250,7 +1268,7 @@ local Text_CollectionHall = readonly({
     Text = "Genç kral anlaşmayı kabul etti.\n“Ülkem emin ve sağ salim olacak,” dedi."
   },
   CollectionHall_121404_LockTip = {
-    Text = "Psyche Derin Dalışı \"Taç Giyme Günü\"nü tamamla"
+    Text = "Gezinti \"Taç Giyme Günü\"nü Temizle"
   },
   CollectionHall_121404_Title = {Text = "Taç Giyme"},
   CollectionHall_121405_Desc = {
@@ -1266,7 +1284,7 @@ local Text_CollectionHall = readonly({
     Text = "Yaratıcı sana O'nun Bakışı’nı yöneltti, sen ise O'nun gözünü delici bir darbeyle deldin."
   },
   CollectionHall_121406_LockTip = {
-    Text = "Aşama 9-13’ü Tamamla"
+    Text = "Sahne 9-13'ü Tamamla"
   },
   CollectionHall_121406_Title = {
     Text = "Sonun Bakışı"
@@ -1275,7 +1293,7 @@ local Text_CollectionHall = readonly({
     Text = "Savaşçı. İntikamcı. Köle. Efendi. Tüccar.\nAynı duruş mu? Farklı duruşlar mı? Aynı duruş."
   },
   CollectionHall_121407_LockTip = {
-    Text = "Aşama 9-11’i Tamamla"
+    Text = "Solmuş Miras Finali 9-11'i Temizle"
   },
   CollectionHall_121407_Title = {
     Text = "Çoklu Evren Savaş Şarkısı"
@@ -1284,7 +1302,7 @@ local Text_CollectionHall = readonly({
     Text = "Büyük bir şey için savaşmadığını biliyorsun.\nDers kırmak için, ödev için, tatlılar için, arkadaşlar için, ocağın sıcaklığı için, boş boş oyalanan saatler için.\nSen sadece sıradan bir insansın, sıradan bir gün uğruna ölen biri."
   },
   CollectionHall_121408_LockTip = {
-    Text = "Zor Aşama 9-11’i Tamamla"
+    Text = "Zor Sahne 9-11'i Tamamla"
   },
   CollectionHall_121408_Title = {
     Text = "Sıradan Bir Günün Şehidi"
@@ -1293,7 +1311,7 @@ local Text_CollectionHall = readonly({
     Text = "Hayvanlar, tüm yüksek hayvanlar, kaçınılmaz biçimde toplumsal davranışlar tarafından yönetilir.\nO ise, arzusu uyarınca, kendi ayaklarıyla ölüme yürür ve Gerçek’i parçalara ayırır.\nÇılgın, eşsiz bir dâhi; umudu andıran o arsenik tarafından yutulan tüm şuurlu varlıkları kurtuluşa erdirmek için, Yıkım’ı kendi elleriyle getirmeyi tercih eder."
   },
   CollectionHall_121409_LockTip = {
-    Text = "Aşama 9-13’ü Tamamla"
+    Text = "Sahne 9-13'ü Tamamla"
   },
   CollectionHall_121409_Title = {
     Text = "Topluluk Davranışının Sökümü"
@@ -1302,14 +1320,14 @@ local Text_CollectionHall = readonly({
     Text = "Bitimsiz bir acı su akışı, Yüce göklerden O’nun tarafından gönderildi; toplandı, birleşti;\nta ki, etimizle kanımız sarmalanmadan önce geçmeye yazgılı olduğumuz ırmağı oluşturana dek."
   },
   CollectionHall_121410_LockTip = {
-    Text = "Düş Diyarı \"Göklerin Ötesinde·Bölüm II\"yi Tamamla"
+    Text = "Düş Diyarı \"Göklerin Ötesinde: Bölüm II\"yi Temizle"
   },
   CollectionHall_121410_Title = {Text = "Acı Nehir"},
   CollectionHall_121411_Desc = {
     Text = "Onlar, kavuşma umuduyla vedalaştılar.\nZira bu Sevgili’dir; çünkü Sevgili’nin ölümü yazgılı değildir."
   },
   CollectionHall_121411_LockTip = {
-    Text = "Aşama 9-11’i Tamamla"
+    Text = "Solmuş Miras Finali 9-11'i Temizle"
   },
   CollectionHall_121411_Title = {
     Text = "Sevgilinin Ölümü"
@@ -1318,7 +1336,7 @@ local Text_CollectionHall = readonly({
     Text = "Bir mola ver, nefesini toparla.\nKonu kıyamet bile olsa, herkesin aynı anda böylesine üç görkemli eğitmenle yüzleşme şansı olmaz."
   },
   CollectionHall_121412_LockTip = {
-    Text = "Aşama 9-13’ü Tamamla"
+    Text = "Sahne 9-13'ü Tamamla"
   },
   CollectionHall_121412_Title = {Text = "Ara Fasıl"},
   CollectionHall_121413_Desc = {
@@ -1334,7 +1352,7 @@ local Text_CollectionHall = readonly({
     Text = "Delilik, Yıkım’ın önsözü, düzenli dünyanın derinlerine sinmiş mantığıdır.\nO yok mu olacak? Dünya mı yok olacak?\nKimse bilmiyor.\nFakat Yaratıcı’nın huzurunda delilik, Hem Onların hem de dünyanın Topraktan Yeniden Doğuş’unu filizlendiriyor."
   },
   CollectionHall_121414_LockTip = {
-    Text = "Aşama 9-11’i Tamamla"
+    Text = "Solmuş Miras Finali 9-11'i Temizle"
   },
   CollectionHall_121414_Title = {
     Text = "Delilik Fügü"
@@ -1343,16 +1361,14 @@ local Text_CollectionHall = readonly({
     Text = "Dünyadaki en mantıksız şey nedir?\nO. Onun bir amacı yoktur, kin tutmaz, iyiyi kötüyü ayırt etmez.\nSadece, uyandığında, düşte doğmuş her şeyi toza ve küle çevirmek ister."
   },
   CollectionHall_121415_LockTip = {
-    Text = "Aşama 9-13’ü Tamamla"
+    Text = "Sahne 9-13'ü Tamamla"
   },
-  CollectionHall_121415_Title = {
-    Text = "Yere Çalma"
-  },
+  CollectionHall_121415_Title = {Text = "Toz Et"},
   CollectionHall_121416_Desc = {
     Text = "O eşsiz Parça olarak, tanrı olmak basittir.\nPeki, bedeli nedir?"
   },
   CollectionHall_121416_LockTip = {
-    Text = "Aşama 9-13’ü Tamamla"
+    Text = "Sahne 9-13'ü Tamamla"
   },
   CollectionHall_121416_Title = {
     Text = "İlahlığa Yükseliş"
@@ -1361,7 +1377,7 @@ local Text_CollectionHall = readonly({
     Text = "İnsan uygarlığının uzun serüveni boyunca sayısız şey inşa ettik.\nVarlık ve ruh; hayatta kalma, sevgi, çatışma ve savaş vardır.\nYine de bunların hepsi, Yaratıcı’nın düşündeki önemsiz bir gürültüden ve bizim çözmekte ihmalkâr davrandığımız kurgusal bir toplamdan ibarettir."
   },
   CollectionHall_121417_LockTip = {
-    Text = "Aşama 9-13’ü Tamamla"
+    Text = "Sahne 9-13'ü Tamamla"
   },
   CollectionHall_121417_Title = {
     Text = "Kurgusal Derleme"
@@ -1370,7 +1386,7 @@ local Text_CollectionHall = readonly({
     Text = "Mythag tarihinin en korkak Koruyucusu, mutlak bir saadet içinde öldü."
   },
   CollectionHall_121418_LockTip = {
-    Text = "Zor Aşama 9-11’i Tamamla"
+    Text = "Zor Sahne 9-11'i Tamamla"
   },
   CollectionHall_121418_Title = {
     Text = "Kahraman Kaçmaya Karar Verdi"
@@ -1398,7 +1414,7 @@ local Text_CollectionHall = readonly({
     Text = "Olmaması gereken bir bebekle ya da bir hatadan doğmuş bir tanrıyla bile ikinci bir karşılaşma ihtimali vardır."
   },
   CollectionHall_124124_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124124_Title = {
     Text = "İkinci Karşılaşma"
@@ -1407,7 +1423,7 @@ local Text_CollectionHall = readonly({
     Text = "Ah... demek bundan bile beter bir son var."
   },
   CollectionHall_124125_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124125_Title = {
     Text = "Onun, Onunkinin ve Onunkinin Ölümü"
@@ -1416,21 +1432,21 @@ local Text_CollectionHall = readonly({
     Text = "Işıltısının doruğunda çekip gitmiş bir yoldaşı nasıl tarif edersin?\nOnun parlaklığından söz etme. Kolunun soğuk metalini anlat; ardından kalan sedir kokusunu anlat."
   },
   CollectionHall_124126_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124126_Title = {Text = "Sedir"},
   CollectionHall_124127_Desc = {
     Text = "Yolculuğunun sonunda birisi seni bekliyor. Bunu yüreğinin derinliklerinde biliyorsun.\nAma hâlâ Kaçış yok. Bir kez daha yüksekliklerden düşüyorsun."
   },
   CollectionHall_124127_LockTip = {
-    Text = "Yıldız Bölümü 4-10: Zor tamamlandıktan sonra açılır"
+    Text = "Yıldız Hükümranlığı 4-10'u Zor'da Temizle"
   },
   CollectionHall_124127_Title = {Text = "Düşüş"},
   CollectionHall_124128_Desc = {
     Text = "Çocuk Anne’ye ait değil. “O” kararını verdi: Herkes burada kalmalı.\nOnun sonsuza dek süren, tatlı Paradise’ında kalmalı."
   },
   CollectionHall_124128_LockTip = {
-    Text = "Yıldız Bölümü 4-10: Zor tamamlandıktan sonra açılır"
+    Text = "Yıldız Hükümranlığı 4-10'u Zor'da Temizle"
   },
   CollectionHall_124128_Title = {
     Text = "Tatlı Paradise"
@@ -1439,7 +1455,7 @@ local Text_CollectionHall = readonly({
     Text = "Çok geç kaldın. Onun bu hâli kaçış yolunu bulamadı.\nParçalara ayrılıp yutuldu; sahte bir göbek bağına bağlı, çaresizce tek başına kaldı."
   },
   CollectionHall_124129_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124129_Title = {
     Text = "Sahte Göbek Bağı"
@@ -1448,7 +1464,7 @@ local Text_CollectionHall = readonly({
     Text = "3,14159@2, 3,141592@3, 3,14159265@4...\nKarda sonsuz bir daire, acımasız, bitmek bilmeyen bir Pi."
   },
   CollectionHall_124130_LockTip = {
-    Text = "Yıldız Bölümü 4-10: Zor tamamlandıktan sonra açılır"
+    Text = "Yıldız Hükümranlığı 4-10'u Zor'da Temizle"
   },
   CollectionHall_124130_Title = {
     Text = "\"3.14159@4\""
@@ -1457,7 +1473,7 @@ local Text_CollectionHall = readonly({
     Text = "Yine çok geç kaldın. Oyalanma. Daha hızlı, daha da hızlı.\nBir sonraki sona doğru acele et."
   },
   CollectionHall_124131_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124131_Title = {
     Text = "Olası Sonlardan Biri"
@@ -1466,7 +1482,7 @@ local Text_CollectionHall = readonly({
     Text = "Kucaklayış’ıma gel, sevgili bebeğim, sevgili... babam, kaderim."
   },
   CollectionHall_124132_LockTip = {
-    Text = "Yıldız Bölümü 4-10: Zor tamamlandıktan sonra açılır"
+    Text = "Yıldız Hükümranlığı 4-10'u Zor'da Temizle"
   },
   CollectionHall_124132_Title = {
     Text = "Onun Kızının Karanlık Rahminde"
@@ -1475,7 +1491,7 @@ local Text_CollectionHall = readonly({
     Text = "Gökyüzü aydınlanmak üzere. Hadi düne veda edelim.\nDünün acısına, saçmalığına ve Şaşkınlık’ına veda edelim ve her birimizin kendi yoluna gittiği, daha aydınlık bir yarına Hoş Geldin diyelim."
   },
   CollectionHall_124133_LockTip = {
-    Text = "Yıldız Bölümü 4-10: Zor tamamlandıktan sonra açılır"
+    Text = "Yıldız Hükümranlığı 4-10'u Zor'da Temizle"
   },
   CollectionHall_124133_Title = {
     Text = "Şafakta Veda"
@@ -1484,7 +1500,7 @@ local Text_CollectionHall = readonly({
     Text = "Onunla gerçeklik arasında, onunla Düş arasında küçük bir Karakter Kalkanı yükseltilmiş:\nUn, yumurta, limon, bal, şeker, kabartma tozu ve tereyağından pişirilmiş bir kalkan."
   },
   CollectionHall_124134_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124134_Title = {
     Text = "Hamur Karakter Kalkanı"
@@ -1493,7 +1509,7 @@ local Text_CollectionHall = readonly({
     Text = "Dünya her zamanki gibi dönüyor: çocuk anneye muhtaçtır; çocuk anneye yalan söyler."
   },
   CollectionHall_124135_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124135_Title = {
     Text = "Yalan Anlatıcısının Teli"
@@ -1502,7 +1518,7 @@ local Text_CollectionHall = readonly({
     Text = "Tanrı’nın Doğuş’undan yedinci gün.\nTanrı, ey tanrı...\nSen gülünç bir hata, sahte bir yalandan ibaretsin."
   },
   CollectionHall_124136_LockTip = {
-    Text = "Yıldız Bölümü 4-10: Zor tamamlandıktan sonra açılır"
+    Text = "Yıldız Hükümranlığı 4-10'u Zor'da Temizle"
   },
   CollectionHall_124136_Title = {
     Text = "Çürüyen Tanrı"
@@ -1511,7 +1527,7 @@ local Text_CollectionHall = readonly({
     Text = "Sus şimdi, sus, denizden doğan sevgilim. Siyah ay karanlık kundak beşiğine ışığını düşürsün; milyar yıllık hafif uykunu sonsuz bir düşe batır."
   },
   CollectionHall_124137_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124137_Title = {
     Text = "Kara Ay Işığı"
@@ -1520,7 +1536,7 @@ local Text_CollectionHall = readonly({
     Text = "Koşalım. İki balık suya sıçrar.\nBir anlığına her şeyi bir kenara bırakır, dünyadan kaçıp yan yana sürgüne savrulmaya çalışırlar."
   },
   CollectionHall_124138_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124138_Title = {
     Text = "Gizli Sürgün"
@@ -1529,7 +1545,7 @@ local Text_CollectionHall = readonly({
     Text = "Baba bir Kız Evlat doğurur. Kız Evlat sonra Babasını rahmine düşürür.\nDüş, tersyüz oluş—onun içine düştüğü, döngüsel ve durmaksızın yinelenen kader."
   },
   CollectionHall_124139_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124139_Title = {
     Text = "Her Yana Yayılmış Yalanların Gebeliği"
@@ -1538,7 +1554,7 @@ local Text_CollectionHall = readonly({
     Text = "Ölüm ve Pain’den daha korkunç olan nedir?\nSenin için bu zor bir Soru değil."
   },
   CollectionHall_124140_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124140_Title = {
     Text = "Köken’e Dönüş"
@@ -1547,14 +1563,14 @@ local Text_CollectionHall = readonly({
     Text = "O ve O’nun her birinin kendine özgü bir adanmışlığı var; O ve O’nun her biri kendi isyanını ve sadakatini taşıyor.\nO, devasa bir yalan ördü; O ve O ve O ve O, hep birlikte rollerini oynamayı seçtiler.\nYurt. Herkes birlikte tatlı, ayrılmaz bir yurt kurdu."
   },
   CollectionHall_124141_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124141_Title = {Text = "Ev"},
   CollectionHall_124142_Desc = {
     Text = "Denizden yükselen İlahi Diyar’ın adını çağıralım—Lemuria, Lemuria."
   },
   CollectionHall_124142_LockTip = {
-    Text = "Yıldız Bölümü 4-16 Tamamlandıktan sonra Kilit açılır"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   CollectionHall_124142_Title = {Text = "Lemuria"},
   CollectionHall_124224_LockTip = {
@@ -1570,7 +1586,7 @@ local Text_CollectionHall = readonly({
     Text = "Ölümsüz Açlık Kemikleri"
   },
   CollectionHall_124397_Desc = {
-    Text = "Yıllar sonra, secdeye kapanmış Denizciler’e karşı dururken, Murphy: Sahte Doğumlu, \"Anne\" nin ona mavi halkalı ahtapotun hikâyesini anlattığı o uzak öğleden sonrayı hatırlayacaktı.\n\nKavanozdaki kalıntı yumuşak ve göz kamaştırıcıydı; suyun içinde yüzen tuhaf, uhrevi bir mavi, genç halini istemsizce yakına çekmeye çağırıyordu.\n\nBu sırada Miryam, başını okşuyor, inkârı mümkün olmayan bir güçle onu kamaradaki loş köşeye bakmaya zorluyordu—orada, tüm zehri çekilip alınmışçasına solgun bir boşluk sunan, yere yığılmış bir Denizci’nin cansız bedeni yatıyordu.\n\n\"Unutma, denizde en sakin ve en ölümcül olan, çoğu zaman en güzel olandır.\"\n\nCam kavanozdan yansıyan soğuk ışık, onun merhametli siluetini aydınlatıyor, Murphy: Sahte Doğumlu’nun içine güzelliğe sarılı bir korku işliyordu.\n\n\nZaman, yıldızların ritmiyle sessizce akıp gitti ve Murphy: Sahte Doğumlu her zamanki kadar dikbaşlı kaldı, ama susmayı ve gözlemlemeyi öğrendi.\n\n\"Lemuria, Lemuria...\"\n\nTa ki, sunağın üzerinde, o genellikle sakin ve yumuşak yüz yavaş yavaş Delilik’le lekelenene dek; işte o zaman Miryam’ı aslında hiç tanımamış olduğunu fark etti.\n\nBaşını okşayan el, o şefkatli anne, İlahi Diyar’ın düşmanlarına en sert Cezalandırma’yı da indirebilirdi.\n\nO anda, hafızasının derinliklerine Mühürlü korku kabarıp yüzeye çıktı ve sonunda soğuk bir idrake kristalleşti—\nşefkati, yalnızca bir Dokunaç kılıfıydı ve o güzel mavi halka, yumuşak bir dış görünüşten dönüştüğü haliyle, insanın kaderini kanla mühürleyebilen zehrin ta kendisiydi.\n\n\nBugüne dek, gelip geçen bir tanrılık, Murphy: Sahte Doğumlu’yu taçlandırdı.\n\nAşağıda sürünen Denizciler’e baktı, Miryam’ın bakışındaki o saçma umut Parıltısı’yla göz göze geldi; sanki yeniden, cam kavanozun önünde o güzel yaratığa bakan küçük, titreyen halini görüyordu."
+    Text = "Uzun yıllar sonra, dua ederek yere kapanan denizcilerle yüzleşirken, Murphy: Sahte Doğumlu, \"Anne\"nin ona mavi halkalı ahtapotun hikâyesini anlattığı o uzak öğleden sonrayı hatırlayacaktı.\n\nKavanozun içindeki kalıntı yumuşak ve göz alıcıydı; suda yüzen tuhaf, ruhani bir mavi, genç benliğini istemsizce yaklaşmaya cezbediyordu.\n\nBu sırada Miryam başını okşuyor, reddedilemez bir güçle onu kamara'nın loş köşesine bakmaya zorluyordu—orada bir denizcinin cansız bedeni yerde yığılmış yatıyordu, tüm zehri boşaltılmış gibi solgun bir boşluk sergiliyordu.\n\n\"Unutma, okyanustaki en sakin ve en ölümcül olan, çoğu zaman en güzel olandır.\"\n\nCam kavanozdan yansıyan soğuk ışık, onun şefkatli siluetini aydınlatıyordu ve Murphy: Sahte Doğumlu güzelliğe sarılmış bir korku hissetti.\n\n\nZaman, yıldızların ritmiyle sessizce aktı ve Murphy: Sahte Doğumlu her zamanki gibi inatçı kaldı, ama sessiz olmayı ve gözlemlemeyi öğrendi.\n\n\"Lemurya, Lemurya...\"\n\nTa ki sunağın üzerinde, o genellikle sakin ve nazik yüz yavaş yavaş çılgınlıkla lekelendi, sonunda Miryam'ı hiçbir zaman gerçekten tanımadığını fark etti.\n\nBaşını okşayan el, nazik annesi, Tanrı'nın Diyarı'nın düşmanlarına en sert cezayı da verebilirdi.\n\nO anda, hafızasının derinliklerinde mühürlenmiş korku fışkırdı ve sonunda soğuk bir farkındalığa dönüştü—\nonun nezaketi yalnızca dokunaçın bir kılığıydı ve nazik bir dıştan dönüşen güzel mavi halka, kanla kaderi mühürleyebilecek zehrin ta kendisiydi.\n\n\nBugüne dek, gelip geçici tanrı Murphy: Sahte Doğumlu'yu taçlandırdı.\n\nSürünen denizcilere yukarıdan baktı, Miryam'ın bakışlarındaki absürt umut pırıltısıyla karşılaştı; sanki bir zamanlar cam kavanozun önünde güzel yaratığa bakan, titreyen küçük benliğini bir kez daha gördü."
   },
   CollectionHall_124397_Title = {
     Text = "Mavi Halka Zehri"
@@ -1599,6 +1615,12 @@ local Text_CollectionHall = readonly({
   CollectionHall_124407_Title = {
     Text = "Rota Fortunae"
   },
+  CollectionHall_124409_Desc = {
+    Text = "Zvil, Vivian'ı hiç sevmezdi. Ablasının her şeyinden nefret ederdi; sıkıcı adından, birkaç yıl önce doğma cüretini göstermiş olmasından, hele o tiksinç, iki yüzlü kişiliğinden.\n\nZvil, nasıl olup da onun gibi bir ablayla kaldığını anlayamıyordu. Zaman zaman, özellikle de çok yorucu bir sosyalleşme seansından sonra, Vivian'ın yatak odasının kapısının arkasından homurdandığını, söylenip durduğunu duyardı. Ama Vivian çoğu zaman herkese karşı çok ama çok nazik ve şefkatliydi. Zvil dışında herkese.\n\n\"Zvil, canım küçük kız kardeşim.\"\n\nVivian onu tek eliyle ağaç kovuğundan çekip çıkardı. Zvil, hayatında birkaç kötü tercih yapmış bir zıplayan örümcek gibi çırpındı; elindeki bütün bacaklarını itiraz etmek için sallıyordu. Utanç ve öfkeden kıpkırmızı kesilmiş hâlde dönüp çığlık attı.\n\n\"O sıkıcı derslere bir daha asla gitmeyeceğim! Bir kelime daha duymak istemiyorum! Zaten en büyük ve en zekimiz sensin. Ben de küçücük bir tımarın birinde, sefil bir ağaç kovuğunda yaşayıp ömrümü yemek yiyerek, çamurda oynayarak ve uyuyarak geçireceğim. O hâlde neden hemen başlamayayım?\"\n\n\"Yaşın gereği benim senin yaşındayken öğrendiğim kadarını öğrenmedin diye öfke nöbeti geçiremezsin. Hele hayatımdaki en büyük tutkuyu çalmana hiç izin veremem.\"\n\nZvil'in gözleri faltaşı gibi açıldı.\n\n\"Ağaç kovuğuna saklanma planı BENİM. Sen dört yaşından beri vergi fermanlarına ve yasalara hayransın. Her yıl giysi harçlığının ne kadarını gizlice sıradan halka harcıyorsun? Onları gerçekten seviyorsun. Ben ise onlara gerçekten katlanamıyorum.\"\n\n\"Bir de kayırmacılık yapacağımı sanma. Kardeşlerim şu gülünç derecede ağır tacı istiyorsa... her biriniz aynı sayıda kitabı çiğneyip yutacak, aynı miktarda sefalete katlanacaksınız.\"\n\n\"Ama elimden gelen her şeyi yapacağım. Bildiğim her şeyi size öğreteceğim. Annemle babamın tahtta birinizi istemesi ve en iyinizin buna hazır olması gereken güne kadar sizi koruyup destekleyeceğim.\"\n\n\"O gün geldiğinde de hiç duraksamadan, mutluluktan havalara uçarak ağaç kovuğuma koşacağım ve bir daha asla dışarı çıkmayacağım. Hepiniz ihtiyaç duyduğum her şeyi düzenli aralıklarla girişe bırakıp sonra da olabildiğince uzağa gideceksiniz.\"\n\n...\n\nYıllar sonra, anavatanından çok uzakta, Zvil ve halkı hiçbir kitapta yer almayan küçük, yeni bir ülke kurdu.\n\nSonbahar öğleden sonralarında bazen bir ağaç kovuğuna dalgın dalgın bakar, düşüncelere dalardı.\n\nBir şeyi unuttuğunu hep hissederdi. Elbette unutmuştu. O kara güç, herkese o ülkeyi ve sarayda kalan herkesi unutturmuştu.\n\nVivian adında bir prensesi unutmuştu.\n\nVivian dünyanın en kötü prensesiydi. Zekiydi, zarifti ve nazikti.\n\nVivian dünyanın en iyi prensesiydi. Kaba, tembel ve canının istediğini yapan biriydi.\n\nVivian kendini bir çorba tenceresinde kaynatıp tüketti."
+  },
+  CollectionHall_124409_Title = {
+    Text = "O ve Ağaç Deliği"
+  },
   CollectionHall_124410_Desc = {
     Text = "Ye ye ye ye...\nBüyülenmeden doğan sanrılar.\nParçala parçala parçala parçala...\nUçurumun tutarsız mırıltıları.\nYık! Yık!! YIK!!! YIK!!!!\nDurdurulamaz, dizginsiz bir delilik.\n \"Girdap aç.\"\nKız, hâlâ kan damlayan et parçalarına tıkındı. Ne kadar yerse yesin, karnındaki boşluk silinmeyi reddediyordu.\n \"Girdap susuz.\"\nKız, ağır kokulu, çürümüş deniz suyunu kana kana içti. Ne kadar içerse içsin, boğazındaki kavurucu kuruluk dinmiyordu.\n \"Girdap uykulu.\"\nKız, uyanık kalmak için kendini dövdü. Ne kadar uzun uyursa uyusun, zihnindeki yorgunluk bir türlü dağılmıyordu.\nZira ancak saf yıkım, içindeki Şey’i yatıştırabilir.\n \"Ama... Girdap HAYIR diyor!\"\nKız, kaderin siren çağrısına karşı geldi. Kendini, asla çıkaramayacağı özel çelikten bir kafese—kendi zindanına—mühürledi.\nKendini yıkılmaz bir hapishaneye dönüştürdü; kendi varlığını, derinliklerden gelen deliliği zincire vuracak Zincirler kıldı.\n \"Girdap, kötü şeyi kilitle!\"\nVe böylece, AF 1■■ yılında ortaya çıkan ve sayısız can alan büyük girdap Moskstraumen, AF 31■ yılının sonunda mutlak bir sessizliğe gömüldü."
   },
@@ -1623,8 +1645,14 @@ local Text_CollectionHall = readonly({
   CollectionHall_124415_Title = {
     Text = "Sakin Hakikat"
   },
+  CollectionHall_124418_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  CollectionHall_124418_Title = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
   CollectionHall_124844_Desc = {
-    Text = "Temurahn'dan gelen gizemli bir kız. Kendi anlatımına göre, bir zamanlar sıradan bir üniversite öğrencisiymiş; ta ki \"kadersel bir romantik karşılaşma\" onu A.U.G.E.—<Italic:Tanımlanamayan Büyük Acil Durum Ajansı>'nın öncü gücü rolüne sürükleyene kadar.\nAstral Şafak Tarikatı'nın \"Sis Felaketi\" sırasında Mouchette beklenmedik bir şekilde Kadath diyarına çağrıldı. Orada, Gümüş ve Kan'dan oluşan kutsal bir ritüel aracılığıyla derin bir vaftiz geçirdi—insani sınırlarını aşarak bir Uyandırıcı'ya dönüştü ve nihayetinde \"Sis Felaketi\"ni sona erdirdi.\nGerçekten ait olmadığı bir dünyaya dalmış bir gezgin olarak kalsa da, Mouchette eve dönüş yolunu aramaya devam ediyor. Yine de bu diyarın değişen gelgitleri onu büyülemeye devam ediyor; \"dünyanın sonu\"na tanıklık etme arzusuyla hareket ediyor."
+    Text = "<Title:Giriş>\nTemurahn'dan gelen gizemli bir kız. Kendi anlatımına göre, bir zamanlar sıradan bir üniversite öğrencisiymiş; ta ki \"kadersel bir romantik karşılaşma\" onu A.U.G.E.—<Italic:Tanımlanamayan Büyük Acil Durum Ajansı>'nın öncü gücü rolüne sürükleyene kadar.\nAstral Şafak Tarikatı'nın \"Sis Felaketi\" sırasında Mouchette beklenmedik bir şekilde Kadath diyarına çağrıldı. Orada, Gümüş ve Kan'dan oluşan kutsal bir ritüel aracılığıyla derin bir vaftiz geçirdi—insani sınırlarını aşarak bir Uyandırıcı'ya dönüştü ve nihayetinde \"Sis Felaketi\"ni sona erdirdi.\nGerçekten ait olmadığı bir dünyaya dalmış bir gezgin olarak kalsa da, Mouchette eve dönüş yolunu aramaya devam ediyor. Yine de bu diyarın değişen gelgitleri onu büyülemeye devam ediyor; \"dünyanın sonu\"na tanıklık etme arzusuyla hareket ediyor."
   },
   CollectionHall_124844_LockTip = {
     Text = "\"Mouchette\" Uyanışı"
@@ -1685,7 +1713,7 @@ local Text_CollectionHall = readonly({
     Text = "Siste Topraktan Yeniden Doğuş"
   },
   CollectionHall_126475_Desc = {
-    Text = "Zalim bir dünyada, tek bir ruh bir anda kül olup gidebilir.\nBu yüzden başkalarına sığınırız: aileye, aşka ve hafızaya.\nBu bağlar, bizi ayakta tutan sessiz bir güç hâline gelir—bu dünyada biraz daha uzun yanmamıza izin veren."
+    Text = "Acımasız bir dünyada, tek bir ruh bir anda yanıp kül olabilir.\nBu yüzden yardım için başkalarına bakarız: aileye, aşka ve anılara.\nBu bağlar, yola devam etmemizi sağlayan sessiz bir güce dönüşür—bu dünyada biraz daha uzun süre yanmamıza izin verir."
   },
   CollectionHall_126475_LockTip = {
     Text = "Çok Boyutlu Bağlantı \"Gümüş ve Kanın Vaftizi\"ni Tamamlandı"
@@ -1718,14 +1746,14 @@ local Text_CollectionHall = readonly({
     Text = "Gece-Çığırtkanının Ninnisi"
   },
   CollectionHall_126989_Desc = {
-    Text = "Gerçek kökeni artık doğrulanamaz; bu kadim \"tanrıça\"ya ait en eski ve en parçalı kayıtlar binlerce yıl öncesine dayanır.\nOnu gören hiçbir iki çift göz aynı şeyi görmez. Hafızayı iz bırakmadan değiştirir, kendisine bakanların zihinlerine kendi imgesini öyle ustaca işler ki, sonunda ona bakanlar onun var olan tek önemli şey olduğuna inanır.\nDiğer Uyandırıcıların çoğunun aksine, insani duygu ve hislerden neredeyse tamamen yoksundur.\nO bir düşünce, çılgın bir heves, süzülen sisin bir kıpırtısıdır. Kimilerine göre Xu; kimilerine göre Liu, Li, Qian ya da Zhang'dır. Vecdin içinden doğmuştur ve Kargaşa'dan türeyen sonsuz hazzın peşindedir.\nYine de tamamen kavranılamaz değildir. Gözde gördüklerine—ona en büyük zevki yaşatanlara—gerçek adından bir parça gösterebilir; geri kalanlar gibi değişmeyen, solmayan bir isim:\n\nQiān Shàn Xuán Nǚ, <Italic:\"Bin Yelpazenin Obsidyen Hanımefendisi\">."
+    Text = "<Title:Giriş>\nGerçek kökeni artık doğrulanamaz; bu kadim \"tanrıça\"ya ait en eski ve en parçalı kayıtlar binlerce yıl öncesine dayanır.\nOnu gören hiçbir iki çift göz aynı şeyi görmez. Hafızayı iz bırakmadan değiştirir, kendisine bakanların zihinlerine kendi imgesini öyle ustaca işler ki, sonunda ona bakanlar onun var olan tek önemli şey olduğuna inanır.\nDiğer Uyandırıcıların çoğunun aksine, insani duygu ve hislerden neredeyse tamamen yoksundur.\nO bir düşünce, çılgın bir heves, süzülen sisin bir kıpırtısıdır. Kimilerine göre Xu; kimilerine göre Liu, Li, Qian ya da Zhang'dır. Vecdin içinden doğmuştur ve Kargaşa'dan türeyen sonsuz hazzın peşindedir.\nYine de tamamen kavranılamaz değildir. Gözde gördüklerine—ona en büyük zevki yaşatanlara—gerçek adından bir parça gösterebilir; geri kalanlar gibi değişmeyen, solmayan bir isim:\n\nQiān Shàn Xuán Nǚ, <Italic:\"Bin Yelpazenin Obsidyen Hanımefendisi\">."
   },
   CollectionHall_126989_LockTip = {
     Text = "\"Xu\"yu Uyandırdıktan sonra kilidi açılır"
   },
   CollectionHall_126989_Title = {Text = "Xu"},
   CollectionHall_127110_Desc = {
-    Text = "Büyük kılıç uzundu ve ağırdı, yeterince güçle bir insanı ortadan ikiye biçecek kudrete sahipti.\n\nHançer hafif ve çevikti, saklaması kolaydı, ani bir saldırı için kusursuzdu.\n\nEğri kılıç zarif bir yay gibi kıvrılıyordu; bıçağı keskindi, kolayca ete saplanıp derin bir yarık açıyordu.\n\nAteşli silah hızlı ve buyurgandı, arbalet ise sessiz ve süratliydi; çeşitli metal parçalar ışıkta soğuk soğuk parlıyordu. On yaşındaki Ramona, silahlarla dolu duvarın önünde duruyor, yüzünde yaşına hiç uymayan bir olgunluk ve ciddiyet taşıyordu.\n\n“Hangisini istiyorsun?” Bakıcısının—hayır, onu büyüten babasının—sesi arkadan geldi: “Birini seçtiğinde, sana bir öğretmen bulmana yardım edeceğim.”\n\nHangisi? Büyük kılıcın ağırlığı hem avantaj hem dezavantajdı; hançer uzun menzilli silahlarla baş edemezdi; eğri kılıç, her ne kadar uzun olsa da, daima gereksiz yere çok fazla hasar verirdi; ateşli silahlar fazlasıyla gürültülüydü ve arbaletlerin cephanesi kolayca tükenirdi.\n\nMythag’ın talim alanını onca gün gözlemledikten sonra, iki dövüşçünün zayıflıklarını bir bakışta seçebildiğini ve saldırı rotalarını neredeyse içgüdüsel olarak planlayabildiğini biliyordu. Normalde bolca deneyim gerektiren şeyler, onun için bir saniyede çıkarılabiliyordu. Hayır, onun ihtiyacı olan daha hassas bir şeydi: en az güçle en büyük hasarı verebilecek bir silah.\n\nKız bir süre düşündü, kenardan bir tabure çekip üzerine çıktı ve yükseğe asılı duran rapire uzandı.\n\nUzun, zarif, atik ve hafifti; hedefi tam isabetle yaralayabiliyordu—evet, işte bu, tüm beklentilerini karşılıyordu."
+    Text = "Büyük kılıç uzundu ve ağırdı, yeterince güçle bir insanı ortadan ikiye biçecek kudrete sahipti.\n\nHançer hafif ve çevikti, saklaması kolaydı, ani bir saldırı için kusursuzdu.\n\nEğri kılıç zarif bir yay gibi kıvrılıyordu; bıçağı keskindi, kolayca ete saplanıp derin bir yarık açıyordu.\n\nAteşli silah hızlı ve buyurgandı, arbalet ise sessiz ve süratliydi; çeşitli metal parçalar ışıkta soğuk soğuk parlıyordu. On yaşındaki Ramona, silahlarla dolu duvarın önünde duruyor, yüzünde yaşına hiç uymayan bir olgunluk ve ciddiyet taşıyordu.\n\n \"Hangisini istiyorsun?\" Bakıcısının—hayır, onu büyüten babasının—sesi arkadan geldi: \"Birini seçtiğinde, sana bir öğretmen bulmana yardım edeceğim.\"\n\nHangisi? Büyük kılıcın ağırlığı hem avantaj hem dezavantajdı; hançer uzun menzilli silahlarla baş edemezdi; eğri kılıç, her ne kadar uzun olsa da, daima gereksiz yere çok fazla hasar verirdi; ateşli silahlar fazlasıyla gürültülüydü ve arbaletlerin cephanesi kolayca tükenirdi.\n\nMythag’ın talim alanını onca gün gözlemledikten sonra, iki dövüşçünün zayıflıklarını bir bakışta seçebildiğini ve saldırı rotalarını neredeyse içgüdüsel olarak planlayabildiğini biliyordu. Normalde bolca deneyim gerektiren şeyler, onun için bir saniyede çıkarılabiliyordu. Hayır, onun ihtiyacı olan daha hassas bir şeydi: en az güçle en büyük hasarı verebilecek bir silah.\n\nKız bir süre düşündü, kenardan bir tabure çekip üzerine çıktı ve yükseğe asılı duran rapire uzandı.\n\nUzun, zarif, atik ve hafifti; hedefi tam isabetle yaralayabiliyordu—evet, işte bu, tüm beklentilerini karşılıyordu."
   },
   CollectionHall_127110_Title = {
     Text = "Zamanı Geri Sarma"
@@ -1743,7 +1771,7 @@ local Text_CollectionHall = readonly({
     Text = "Acıyı Aşmak"
   },
   CollectionHall_127113_Desc = {
-    Text = "Yüce kule, gök gürültüsünü andıran bir uğultuyla çöktü; farklı ırklardan, farklı zamanlardan bilginlerin kaleme aldığı kitaplar dört bir yana saçıldı. Bir an içinde, her bir kitabı ve her bir tuğlayı, türlü boyutlarda siyah üçgenler kapladı; hızla tek bir kütlede birleşip dışarı doğru yayılmaya başladılar.\nDüzenli sokaklar boyunca, kara bir balçık lav gibi akarken insanlar çığlıklar atıp ağlıyor, bu dehşet verici felaketten kaçmaya çalışıyordu. Birçoğu kaçmak için ulaşım araçlarını kullanmaya kalktı, ama kargaşada binalara ya da kaza yapmış diğer araçlara çarpıp paramparça oldular; daha niceleri, hazırlıksız yakalanmıştı, balçıktan kaçarken kendileri kadar dehşete kapılmış başkaları tarafından yere devrildiler ve sonunda balçık tarafından özümsendiler. Çocuklar sokaklarda avaz avaz ağlıyor, birkaç genç ise, ölümü bu şekilde atlatabilecekleri yanılgısıyla, binaların Kalıntı Beden’lerinde saklanıyordu.\n“Hiç uyarı yoktu, neden, neden!”\n“Neden kimse bizi uyarmadı!”\n“@1, bu bir Çözünme! Yardım edin!”\n“Çabuk, bilinç transferini başlatın! Tek çare bu—ah!”\n“@2, çabuk, cihazı kullan!” dedi bir ses, “Biz sana zaman kazandıracağız!”\n“Hayır! Ben—”\n“Biz çoktan @1 olduk, ama sen, senin hâlâ umudun var.” diye yanıtladı Yumuşak Ses, “Hayatta kal, @2, hayatta kal. Sonra—”\n\nWinkle aniden uyandı; gözleri birden açıldı ve kendini, kitap yığınlarıyla ve kahve lekeli birkaç kupayla çevrili halde buldu. Yakındaki kara tahtada, türlü boyutlarda notlar ve hatırlatmalar, bir de yalnızca kısmen tamamlanmış bir denklem vardı. Dağınık odada, köşelere, ortaya ve yanında durduğu büyük cihazın yanına yerleştirilmiş lambalar, tüm ofisi göz kamaştırıcı bir parlaklıkla aydınlatıyordu.\nBir süre sessiz kaldı; bedenini konumlandırma cihazının içine daha da kıvırarak, yarım kalmış Hesaplama’ya devam etti."
+    Text = "Yüce kule, gök gürültüsünü andıran bir uğultuyla çöktü; farklı ırklardan, farklı zamanlardan bilginlerin kaleme aldığı kitaplar dört bir yana saçıldı. Bir an içinde, her bir kitabı ve her bir tuğlayı, türlü boyutlarda siyah üçgenler kapladı; hızla tek bir kütlede birleşip dışarı doğru yayılmaya başladılar.\nDüzenli sokaklar boyunca, kara bir balçık lav gibi akarken insanlar çığlıklar atıp ağlıyor, bu dehşet verici felaketten kaçmaya çalışıyordu. Birçoğu kaçmak için ulaşım araçlarını kullanmaya kalktı, ama kargaşada binalara ya da kaza yapmış diğer araçlara çarpıp paramparça oldular; daha niceleri, hazırlıksız yakalanmıştı, balçıktan kaçarken kendileri kadar dehşete kapılmış başkaları tarafından yere devrildiler ve sonunda balçık tarafından özümsendiler. Çocuklar sokaklarda avaz avaz ağlıyor, birkaç genç ise, ölümü bu şekilde atlatabilecekleri yanılgısıyla, binaların Kalıntı Beden’lerinde saklanıyordu.\n \"Hiç uyarı yoktu, neden, neden!\"\n \"Neden kimse bizi uyarmadı!\"\n \"@1, bu bir Çözünme! Yardım edin!\"\n \"Çabuk, bilinç transferini başlatın! Tek çare bu—ah!\"\n \"@2, çabuk, cihazı kullan!\" dedi bir ses, \"Biz sana zaman kazandıracağız!\"\n \"Hayır! Ben—\"\n \"Biz çoktan @1 olduk, ama sen, senin hâlâ umudun var.\" diye yanıtladı Yumuşak Ses, \"Hayatta kal, @2, hayatta kal. Sonra—\"\n\nWinkle aniden uyandı; gözleri birden açıldı ve kendini, kitap yığınlarıyla ve kahve lekeli birkaç kupayla çevrili halde buldu. Yakındaki kara tahtada, türlü boyutlarda notlar ve hatırlatmalar, bir de yalnızca kısmen tamamlanmış bir denklem vardı. Dağınık odada, köşelere, ortaya ve yanında durduğu büyük cihazın yanına yerleştirilmiş lambalar, tüm ofisi göz kamaştırıcı bir parlaklıkla aydınlatıyordu.\nBir süre sessiz kaldı; bedenini konumlandırma cihazının içine daha da kıvırarak, yarım kalmış Hesaplama’ya devam etti."
   },
   CollectionHall_127113_Title = {
     Text = "Hesaplanamaz Etken"
@@ -1761,7 +1789,7 @@ local Text_CollectionHall = readonly({
     Text = "Keder Yüzgeci"
   },
   CollectionHall_127116_Desc = {
-    Text = "“İnsanlar gelgitle doğar, çekilmesiyle ölür.”\nBu, Nymphaea’nın memleketinde kuşaktan kuşağa aktarılan bir efsanedir.\n\nSevada’nın kasabalıları ölümden korkmaz; onlar için hayatın filizlenip solması, tıpkı gelgitin yükselip alçalması gibi, doğanın bir parçasıdır.\nMavi gökyüzünü, okyanusu, martı sürülerini ve sabah güneşinde açan calla zambaklarını severler.\nBuhardan, demir raylardan ve insan müdahalesinin izini fazlaca taşıyan her şeyden nefret ederler—hayata doğrudan müdahale de bu nefretin içindedir.\nBirinin hayatını kısaltmak, Sevadalıların gözünde kabul edilemezdir.\n\nNymphaea tipik bir Sevadalı değildir.\nÖrneğin, her zaman gemi enkazlarının havasına çekilir.\nÖlü bir gemi enkazı sayısız canlının yuvasıdır: balıklar, su bitkileri, türlü kabuklular...\nBurada hayat ve ölüm gizemli ve kutsal bir biçimde iç içe geçer.\nNymphaea, sanki son derece görkemli bir katedrale adım atar gibi, sükûnetle enkaza yaklaşır.\n\nBabası onu dinlenmesi için gezilere götürdüğü yıllarda, Nymphaea beş perdelik bir oyun izlemişti.\nO oyunun içeriği hafızasından çoktan silinmiştir; galiba kadim bir imparatorun hayatını anlatıyordu.\nİmparator, kuzeye ve güneye seferlerle dolu, karmakarışık bir hayat sürmüş, sonunda utanç verici bir komployla can vermişti.\nNymphaea bir cümleyi hatırlar:\n<Italic:Korkaklar, ölümlerinden önce birçok kez ölür; yiğitler ölümü yalnızca bir kez tadar.>\n\nYıllar sonra, Nymphaea soğuk deniz suyuna adım attığında, içini kavuran yaşama özlemiyle kıvranırken, o cümle zihninde süzülür:\n“Yiğitler ölümü yalnızca bir kez tadar...”\nBöylece gözyaşlarını siler, anne babasına son bir kez veda eder ve kalbindeki gemi enkazına doğru yürümeyi sürdürür.\nKendi savaşçısı olacaktır."
+    Text = "\"İnsanlar gelgitle doğar, çekilmesiyle ölür.\"\nBu, Nymphaea’nın memleketinde kuşaktan kuşağa aktarılan bir efsanedir.\n\nSevada’nın kasabalıları ölümden korkmaz; onlar için hayatın filizlenip solması, tıpkı gelgitin yükselip alçalması gibi, doğanın bir parçasıdır.\nMavi gökyüzünü, okyanusu, martı sürülerini ve sabah güneşinde açan calla zambaklarını severler.\nBuhardan, demir raylardan ve insan müdahalesinin izini fazlaca taşıyan her şeyden nefret ederler—hayata doğrudan müdahale de bu nefretin içindedir.\nBirinin hayatını kısaltmak, Sevadalıların gözünde kabul edilemezdir.\n\nNymphaea tipik bir Sevadalı değildir.\nÖrneğin, her zaman gemi enkazlarının havasına çekilir.\nÖlü bir gemi enkazı sayısız canlının yuvasıdır: balıklar, su bitkileri, türlü kabuklular...\nBurada hayat ve ölüm gizemli ve kutsal bir biçimde iç içe geçer.\nNymphaea, sanki son derece görkemli bir katedrale adım atar gibi, sükûnetle enkaza yaklaşır.\n\nBabası onu dinlenmesi için gezilere götürdüğü yıllarda, Nymphaea beş perdelik bir oyun izlemişti.\nO oyunun içeriği hafızasından çoktan silinmiştir; galiba kadim bir imparatorun hayatını anlatıyordu.\nİmparator, kuzeye ve güneye seferlerle dolu, karmakarışık bir hayat sürmüş, sonunda utanç verici bir komployla can vermişti.\nNymphaea bir cümleyi hatırlar:\n<Italic:Korkaklar, ölümlerinden önce birçok kez ölür; yiğitler ölümü yalnızca bir kez tadar.>\n\nYıllar sonra, Nymphaea soğuk deniz suyuna adım attığında, içini kavuran yaşama özlemiyle kıvranırken, o cümle zihninde süzülür:\n \"Yiğitler ölümü yalnızca bir kez tadar...\"\nBöylece gözyaşlarını siler, anne babasına son bir kez veda eder ve kalbindeki gemi enkazına doğru yürümeyi sürdürür.\nKendi savaşçısı olacaktır."
   },
   CollectionHall_127116_Title = {
     Text = "Çürümenin Armağanı"
@@ -1785,13 +1813,13 @@ local Text_CollectionHall = readonly({
     Text = "Göksel Canavar"
   },
   CollectionHall_127120_Desc = {
-    Text = "Dük onu şövalye ilan ettiğinde, çocuk dört mevsimin yalnızca yedi döngüsüne tanıklık etmişti.\n\nDük’ün bu jesti, keyfi bir şakadan doğmuş olsa da, saray yemini ciddiye aldı. Kıdemli şövalyeler ona at sırtında ok atmayı öğrettiler, hizmetkârlar görgü kurallarının inceliklerini ezberlettiler ve hepsinden öte, Prenses genç koruyucusuna mutlak güvenini bahşetti.\n\nAequidan’ın vahşi yaylalarında ve derin boğaza doğru gezinirken, genç şövalye Prenses’in atını dizginlerinden çekiyordu. Prenses, eyerin üzerine güçsüzce uzanmıştı; içten içe, bedenini yavaşça yutan gizli bir karanlık vardı.\n\n \"Prenses, daha ileri gidemeyiz,\" diye fısıldadı.\n\nBoğazı ve ötesindeki nehri geçmek, kendilerini besleyen toprağı terk etmek demekti. Sınırlarının ötesinde savaş hüküm sürüyor, düşman verimli topraklarına aç, yırtıcı bir bakışla göz dikiyordu. Yalnızca o büyük uçurum, bu küçük dünyanın \"ulus\" denebilecek onurunu korumasına izin vererek, barışlarını bugüne dek muhafaza etmişti.\n\nGüvenli kayalıklardan, suyun ötesindekilerin çöküşünü izlemişlerdi. Masumların yakarışları nehirde boğulmuş, yalnızca galiplerin şiirlerine trajik bir ölçü olarak karışmaya mahkûm olmuştu.\n\nAma ne kadar büyük olursa olsun, hiçbir ulus tarihin akıntısından gerçekten kaçamaz.\n\nDüşman sonunda geldi. Şövalyenin narin ellerini kestiler; bir daha mızrak ya da Karakter Kalkanı kaldıramasın diye. Kırılgan dizlerini parçaladılar; böylece, süvarilerin sarayın kapılarını kırıp geçişini çaresiz bir acıyla seyretmeye zorladılar. O hâlde bile şövalye, düşmanın savaş atlarının bacaklarını dişleriyle ısırarak, onların vahşetini durdurmak için umutsuz ve nafile bir çaba gösterdi.\n\nSonra, ilk kez, Prenses’in sözünü ettiği \"kara veba\" yı gördü.\n\nSaray kapılarından kara bir sıvı seli fışkırdı. Süvarilerin tozluklarını aştı, ama istilacılar sendelemedi. \"Kara veba\" yükseldi, şövalyenin ağzını ve burnunu doldurup ciğerlerini boğdu; yine de teslim olma dürtüsüne direnmeye çalıştı.\n\nSonra, zihninin odalarında, tanıdık ve yumuşak bir ses yankılandı: \"Yeterince yaptın... en sadık şövalyem.\"\n\nSonunda, geriye yalnızca uçsuz bucaksız, sessiz bir boşluk kaldı."
+    Text = "Dük onu şövalye ilan ettiğinde, çocuk henüz dört mevsimin yalnızca yedi döngüsüne şahit olmuştu.\n\nDük'ün bu hamlesi kaprisli bir şakadan doğmuş olsa da saray bu yemini ciddiye aldı. Kıdemli şövalyeler onun at üstünde okçuluk becerilerini biledi, görevliler ona görgü kurallarının inceliklerini öğretti ve Prenses —herkesten çok— genç koruyucusuna sonsuz bir güven duydu.\n\nAequidan'ın vahşi yaylalarından geçip derin kanyona doğru ilerlerken, genç şövalye Prenses'in atını dizginlerinden tutarak yönlendiriyordu. Prenses, gizli bir karanlığın bedenini içeriden yavaşça tüketmesiyle eyerin üstünde halsizce uzanıyordu.\n\n\"Prenses, daha ileri gidemeyiz,\" diye fısıldadı.\n\nKanyonu ve ötesindeki nehri aşmak, onları besleyip büyüten topraklardan vazgeçmek demekti. Sınırlarının ötesinde savaş tüm şiddetiyle sürüyordu; düşman, onların bereketli topraklarını aç ve yırtıcı bakışlarla izliyordu. Barışlarını yalnızca bu büyük uçurum korumuş, dünyanın bu küçük parçasının bir \"ulus\" onurunu muhafaza etmesini sağlamıştı.\n\nUçurumların güvenliğinden, suyun öte yakasındakilerin çöküşünü izlemişlerdi. Masumların yakarışları nehirde boğulmuş, ancak galiplerin şiirlerine trajik birer mısra olmaya mahkûm kalmıştı.\n\nFakat bir ulus ne kadar ulu olursa olsun, hiçbiri tarihin akıntısından gerçekten kaçamaz.\n\nSonunda düşman geldi. Bir daha asla mızrak ya da kalkan kaldıramasın diye şövalyenin körpe ellerini kestiler. Süvariler saray kapılarını kırıp geçerken onu çaresiz bir ızdırap içinde izlemeye mahkûm etmek için narin dizlerini ezdiler. Şövalye o halde bile çırpındı, onların vahşetini durdurmak için nafile ve umutsuz bir çabayla düşmanın savaş atlarının bacaklarını ısırdı.\n\nİşte o an, Prenses'in uyardığı \"kara veba\"yı ilk kez gördü.\n\nSaray kapılarından koyu renkli bir sıvı seli fışkırdı. Süvarilerin dizliklerinin üzerinden aştı, yine de istilacılar geri adım atmadı. \"Kara veba\" yükseldi, şövalyenin ağzını ve burnunu doldurarak ciğerlerini tıkadı, ancak o boyun eğme dürtüsüyle savaştı.\n\nSonra, zihninin derinliklerinde tanıdık —şefkatli ve bildik— bir ses yankılandı: \"Yeterince çabaladın... en sadık şövalyem.\"\n\nSonunda, geriye yalnızca uçsuz bucaksız, sessiz bir boşluk kaldı."
   },
   CollectionHall_127120_Title = {
-    Text = "Bir Şövalyenin Yemini"
+    Text = "Şövalye Kalbi"
   },
   CollectionHall_127121_Desc = {
-    Text = "Onlar, insanlığın bilinmeyen yaratığa dair hayal gücünden doğarlar, ama çoğu zaman tasavvur edildiği gibi histeriye kapılmış, tırmalayan varlıklar değildirler.\n\nOnlar akıllıdır; sakindirler.\n\nGelecek için gelirler, varoluş için gelirler.\n\nOnlar, en alışılmadık, en akıl almaz mucizelerdir.\n\nBaşlangıçta, sesleri böcek cıvıltısı gibiydi. Ama düşüncelerini bütünüyle kavradıktan sonra, o ses sustu.\n\nYine de sonrasında, o sesin efendileri, onun verdiği her kararı etkilemeye çalıştı.\n\nİlk yılı bir <Awakener> olarak geçerken, kafasının içindeki seslerle birlikte yaşamayı öğrendi.\n\nBilinç derinliklerine daldı, bütünün bir parçası oldu, ihtiyaç duyduğu bilgi ve Bilgi’yi kapıp sonunda güvenle ayrılarak gerçeğe geri döndü.\n\nAynı şeyi, bu bedene “Kara Veba” geldiğinde de yaptı.\n\nAmacı, bedeni bilgi, hafıza ve ruhtan ayırmak, beyni ölümsüz bir varlık hâline getirmekti.\n\nAmeliyattan sonra, neredeyse canlı ve harikulade bir uykuya dalacaktı—ama yalnızca birkaç saniye içinde düşünceleri yeniden işlemeye başladı.\n\nBiçimi, gücü ve simetrinin kaosunu aşan o mutlak Yıkım’a yaklaştığını açıkça biliyordu."
+    Text = "Onlar, insanlığın bilinmeyen yaratığa dair hayal gücünden doğarlar, ama çoğu zaman tasavvur edildiği gibi histeriye kapılmış, tırmalayan varlıklar değildirler.\n\nOnlar akıllıdır; sakindirler.\n\nGelecek için gelirler, varoluş için gelirler.\n\nOnlar, en alışılmadık, en akıl almaz mucizelerdir.\n\nBaşlangıçta, sesleri böcek cıvıltısı gibiydi. Ama düşüncelerini bütünüyle kavradıktan sonra, o ses sustu.\n\nYine de sonrasında, o sesin efendileri, onun verdiği her kararı etkilemeye çalıştı.\n\nİlk yılı bir Awakener olarak geçerken, kafasının içindeki seslerle birlikte yaşamayı öğrendi.\n\nBilinç derinliklerine daldı, bütünün bir parçası oldu, ihtiyaç duyduğu bilgi ve Bilgi’yi kapıp sonunda güvenle ayrılarak gerçeğe geri döndü.\n\nAynı şeyi, bu bedene \"Kara Veba\" geldiğinde de yaptı.\n\nAmacı, bedeni bilgi, hafıza ve ruhtan ayırmak, beyni ölümsüz bir varlık hâline getirmekti.\n\nAmeliyattan sonra, neredeyse canlı ve harikulade bir uykuya dalacaktı—ama yalnızca birkaç saniye içinde düşünceleri yeniden işlemeye başladı.\n\nBiçimi, gücü ve simetrinin kaosunu aşan o mutlak Yıkım’a yaklaştığını açıkça biliyordu."
   },
   CollectionHall_127121_Title = {
     Text = "Ölümsüz Yükseliş"
@@ -1857,19 +1885,19 @@ local Text_CollectionHall = readonly({
     Text = "Boş Kalan Pişmanlıklar"
   },
   CollectionHall_127132_Desc = {
-    Text = "Kasvetli bulutlar Londinium’u sarmış, ay ışığını boğmuştu. Gece yarısı çanları çalmış, göğe uzanan bacalar hâlâ kızgın siyah duman ve buhar kusmaya devam ediyordu. Rüzgârdaki tozlara bulanan kar taneleri, yere değmeden önce donuk bir griye bulanıyor; süzülerek sokak lambasının üzerine konuyor, ışığın sıcaklığıyla neredeyse anında eriyip yanından geçen kızın üzerine damlıyordu.\nKız kahverengi bir elbise giymişti; bol kolları özensizce sıvanmış, incecik kollarını açığa çıkarıyordu. Koşar adım ilerlemeye çabalıyor, arada bir kollarını çekiştiriyor, öndeki kadına yetişmek için elinden geleni yapıyordu.\nKadın kıza yan gözle bakıp dilini şaklattı: “Çabuk ol, yavaş yürüyorsun diye gitmeyeceksin sanma.”\n“Peki, peki, anne,” kız nefes nefese kadının yanına koştu, “Özür dilerim, anne.”\n“Anne deme bana!” Kadın kızın kolunu yakalayıp onu daha hızlı sürükledi, “Sen kan emici bir paçavradan ibaretsin, sen olmasaydın ben bu sefil yere düşmezdim.”\n“Özür...”\n“Kes sesini, işe yaramaz şey.” Kadının tırnakları kızın koluna gömülüp derin bir çizgi bıraktı, “Sana söylüyorum, bundan sonra Kıskaç senin yuvan, sakın beni bulmaya çıkmayı aklından bile geçirme; ölsem de seni görmek istemem, anladın mı?”\n“B-ben anladım.” Kız başını eğdi, ayakkabılarının ucuna düşen gözyaşları Tablet yolunun pis çamurunda kayboldu. Uzakta fabrika paydos düdüğünü çalıyor, bir sokak kedisi aralıktan fırlayıp geçiyor, incecik sesi ikisinin Ayak Sesleri arasında yutuluyordu. Köşeyi döndüler, nem kokusu yayan asılı çamaşırlarla dolu bir avlunun önünden geçip sonunda metal kapılı bir binanın önünde durdular.\n“Sen burada bekle,” kadının sesi çok sakindi, hatta içinde hafif bir kayıtsızlık taşıyordu, “Şafak sökerken içeridekiler dışarı çıkacak. Seni içeri alacaklar.\nBeni takip etme, yoksa seni öldürür müyüm görürsün.”\nKadın arkasını dönüp gitti; aynı derecede ince, hafif kambur silueti hızla Karanlıkta kayboldu. Kız çaresizce ellerini sıktı, kadının kaybolduğu yere bakarak, gözyaşlarını koluyla sildi.\nArkasında loş bir ışık belirdi, demir kapının ve kendi bedeninin gölgesini uzattı. Bir el kızın omzuna kondu, onu irkiltti.\n“Zavallı çocuk, neden burada tek başınasın?” Yeni Arkadaş, rahibe cübbesine benzer bir giysi giymiş Genç Kadın’dı, “Gel, Rahibe Sarah seni içeri götürsün. Çok uzun sürmeyecek, üşümeyeceksin.”"
+    Text = "Kasvetli bulutlar Londinium’u sarmış, ay ışığını boğmuştu. Gece yarısı çanları çalmış, göğe uzanan bacalar hâlâ kızgın siyah duman ve buhar kusmaya devam ediyordu. Rüzgârdaki tozlara bulanan kar taneleri, yere değmeden önce donuk bir griye bulanıyor; süzülerek sokak lambasının üzerine konuyor, ışığın sıcaklığıyla neredeyse anında eriyip yanından geçen kızın üzerine damlıyordu.\nKız kahverengi bir elbise giymişti; bol kolları özensizce sıvanmış, incecik kollarını açığa çıkarıyordu. Koşar adım ilerlemeye çabalıyor, arada bir kollarını çekiştiriyor, öndeki kadına yetişmek için elinden geleni yapıyordu.\nKadın kıza yan gözle bakıp dilini şaklattı: \"Çabuk ol, yavaş yürüyorsun diye gitmeyeceksin sanma.\"\n \"Peki, peki, anne,\" kız nefes nefese kadının yanına koştu, \"Özür dilerim, anne.\"\n \"Anne deme bana!\" Kadın kızın kolunu yakalayıp onu daha hızlı sürükledi, \"Sen kan emici bir paçavradan ibaretsin, sen olmasaydın ben bu sefil yere düşmezdim.\"\n \"Özür...\"\n \"Kes sesini, işe yaramaz şey.\" Kadının tırnakları kızın koluna gömülüp derin bir çizgi bıraktı, \"Sana söylüyorum, bundan sonra Kıskaç senin yuvan, sakın beni bulmaya çıkmayı aklından bile geçirme; ölsem de seni görmek istemem, anladın mı?\"\n \"B-ben anladım.\" Kız başını eğdi, ayakkabılarının ucuna düşen gözyaşları Tablet yolunun pis çamurunda kayboldu. Uzakta fabrika paydos düdüğünü çalıyor, bir sokak kedisi aralıktan fırlayıp geçiyor, incecik sesi ikisinin Ayak Sesleri arasında yutuluyordu. Köşeyi döndüler, nem kokusu yayan asılı çamaşırlarla dolu bir avlunun önünden geçip sonunda metal kapılı bir binanın önünde durdular.\n \"Sen burada bekle,\" kadının sesi çok sakindi, hatta içinde hafif bir kayıtsızlık taşıyordu, \"Şafak sökerken içeridekiler dışarı çıkacak. Seni içeri alacaklar.\nBeni takip etme, yoksa seni öldürür müyüm görürsün.\"\nKadın arkasını dönüp gitti; aynı derecede ince, hafif kambur silueti hızla Karanlıkta kayboldu. Kız çaresizce ellerini sıktı, kadının kaybolduğu yere bakarak, gözyaşlarını koluyla sildi.\nArkasında loş bir ışık belirdi, demir kapının ve kendi bedeninin gölgesini uzattı. Bir el kızın omzuna kondu, onu irkiltti.\n \"Zavallı çocuk, neden burada tek başınasın?\" Yeni Arkadaş, rahibe cübbesine benzer bir giysi giymiş Genç Kadın’dı, \"Gel, Rahibe Sarah seni içeri götürsün. Çok uzun sürmeyecek, üşümeyeceksin.\""
   },
   CollectionHall_127132_Title = {
     Text = "Kışın Ağıtı"
   },
   CollectionHall_127133_Desc = {
-    Text = "“Başyapıtım mı? Hımm—bu kadar meraklısın ha? Pekâlâ, pekâlâ, ne de olsa bu bir VVIP’in ricası. Ama sıradan bir anlatım, usta bir sihirbaz olarak unvanıma yakışmaz; o hâlde sana bunu görkemli bir gösteriyle sunmama izin ver!\nGelin, gelin, lütfen VIP bölümüne buyurun. Para ve ihanetle dolu, gerilimli büyülü anı gösterisi başlamak üzere!”\n-------\nParmaklarını şaklatmasıyla birlikte ışıklar yandı ve Casiah’nın sihirli şapkası havada süzülmeye başladı. Sarı ağzı açılıp kapanıyor, içinden şaşırtıcı biçimde Casiah’nın sesi yükseliyordu.\n“Çok da uzak olmayan bir zamanda, çok da uzak olmayan bir yerde, tavşanların, palyaçoların, aslanların ve fillerin olduğu bir sirk varmış—”\nŞapka sallanırken içinden bir tavşan, bir palyaço, bir aslan ve bir fil yuvarlanıp döküldü. Davul vuruşları gitgide daha telaşlı hâle geldi, top sesleri eşlik etti. Gösterişli tiyatro kostümü içinde Casiah, şapkanın içinden belirdi ve onu kendi başına geçirdi.\n“Ve en önemlisi, yetenekli ve doğuştan kabiliyetli bir sihirbaz çırağı varmış!”\n-------\nÇırağın büyümesi alkışlarla karşılandı, hatta gösterişli giyimli bir yatırımcıyı bile cezbetti. Ne tuhaftır ki, yatırımcı onlara katıldığından beri tavşanlar, palyaçolar, aslanlar, filler... birçok insan ve hayvan teker teker ortadan kayboldu. Sahne gözle görülür biçimde boşaldı, ama çırak sanki hiçbir şeyin farkında değilmiş gibi eski rutinini tekrarlamayı sürdürdü—ta ki yatırımcı ona bir kadeh şarap uzatana kadar.\nÇırak şarabı içti, bayıldı ve sahne bir anda karanlığa gömüldü. Karanlığın içinden belli belirsiz iç çekişler süzüldü.\n“İlk kez o zaman pişmanlığın ne olduğunu anladım.”\n-------\n“Ama pişmanlık yeter mi? Bağışçının ağladığında ne hissettiğini, seyircinin güldüğünde ne hissettiğini bilmek istiyorum. Daha fazlasını bilmek istiyorum, çok daha fazlasını. İşte o anda—\nGözlerimi açtım.”\nHavada kâğıt konfetiler patladı, Parça’lar süzülerek aşağı indi. Casiah aniden sahnenin ortasında belirdi. Şapkasının kenarına tıkladı ve Silindir Şapka genişçe açılarak göz kamaştırıcı bir ışık saçtı.\n“Gözlerimi açtım ve fark ettim ki tüm duygular ışıktır, hepsi sihirli şapkamda saklanabilir.\nŞimdi, lütfen gevşe, sevgili VIP’im. Sıradaki bölüm hiç acıtmayacak—sadece biraz uyuşmana, hayata karşı biraz kayıtsızlaşmana neden olacak…”"
+    Text = "\"Başyapıtım mı? Hımm—bu kadar meraklısın ha? Pekâlâ, pekâlâ, ne de olsa bu bir VVIP’in ricası. Ama sıradan bir anlatım, usta bir sihirbaz olarak unvanıma yakışmaz; o hâlde sana bunu görkemli bir gösteriyle sunmama izin ver!\nGelin, gelin, lütfen VIP bölümüne buyurun. Para ve ihanetle dolu, gerilimli büyülü anı gösterisi başlamak üzere!\"\n-------\nParmaklarını şaklatmasıyla birlikte ışıklar yandı ve Casiah’nın sihirli şapkası havada süzülmeye başladı. Sarı ağzı açılıp kapanıyor, içinden şaşırtıcı biçimde Casiah’nın sesi yükseliyordu.\n \"Çok da uzak olmayan bir zamanda, çok da uzak olmayan bir yerde, tavşanların, palyaçoların, aslanların ve fillerin olduğu bir sirk varmış—\"\nŞapka sallanırken içinden bir tavşan, bir palyaço, bir aslan ve bir fil yuvarlanıp döküldü. Davul vuruşları gitgide daha telaşlı hâle geldi, top sesleri eşlik etti. Gösterişli tiyatro kostümü içinde Casiah, şapkanın içinden belirdi ve onu kendi başına geçirdi.\n \"Ve en önemlisi, yetenekli ve doğuştan kabiliyetli bir sihirbaz çırağı varmış!\"\n-------\nÇırağın büyümesi alkışlarla karşılandı, hatta gösterişli giyimli bir yatırımcıyı bile cezbetti. Ne tuhaftır ki, yatırımcı onlara katıldığından beri tavşanlar, palyaçolar, aslanlar, filler... birçok insan ve hayvan teker teker ortadan kayboldu. Sahne gözle görülür biçimde boşaldı, ama çırak sanki hiçbir şeyin farkında değilmiş gibi eski rutinini tekrarlamayı sürdürdü—ta ki yatırımcı ona bir kadeh şarap uzatana kadar.\nÇırak şarabı içti, bayıldı ve sahne bir anda karanlığa gömüldü. Karanlığın içinden belli belirsiz iç çekişler süzüldü.\n \"İlk kez o zaman pişmanlığın ne olduğunu anladım.\"\n-------\n \"Ama pişmanlık yeter mi? Bağışçının ağladığında ne hissettiğini, seyircinin güldüğünde ne hissettiğini bilmek istiyorum. Daha fazlasını bilmek istiyorum, çok daha fazlasını. İşte o anda—\nGözlerimi açtım.\"\nHavada kâğıt konfetiler patladı, Parça’lar süzülerek aşağı indi. Casiah aniden sahnenin ortasında belirdi. Şapkasının kenarına tıkladı ve Silindir Şapka genişçe açılarak göz kamaştırıcı bir ışık saçtı.\n \"Gözlerimi açtım ve fark ettim ki tüm duygular ışıktır, hepsi sihirli şapkamda saklanabilir.\nŞimdi, lütfen gevşe, sevgili VIP’im. Sıradaki bölüm hiç acıtmayacak—sadece biraz uyuşmana, hayata karşı biraz kayıtsızlaşmana neden olacak...\""
   },
   CollectionHall_127133_Title = {
     Text = "Mutlu Sihir Gösterisi"
   },
   CollectionHall_127134_Desc = {
-    Text = "Clementine güçlü bir çocuk değildi; tuhaf bir hastalığa yakalanıp acı ve yaklaşan ölüm tarafından işkenceye uğradığında, gecenin en ölü saatlerinde sessizce ağlayarak uyanırdı.\nVe her sabah, o sessiz ağlayışların ardından, başucunda bir “Hediye” belirirdi.\nİhtişamla paketlenmiş birkaç parça şekerleme, modaya uygun saç tokaları ve sevimli pelüş ayıcıklar...\nAma en derin iz bırakan, bir koza numunesiydi.\nO zamanlar ağır hastaydı, yataktan kalkamıyor, ışığın delip geçtiği kozanın içindeki hayata bakmak için numuneyi güçlükle kaldırabiliyordu.\nO hayat uyuyordu, ama o hayat ebediyete erişmişti.\nOysa kendisi gerçek ölüme yaklaşıyordu.\nBunu düşündükçe, gözyaşları sessizce döküldü. Ama bir çift el, gözyaşlarını sildi.\n“Ağlama, Clementine. Bir gün sen de bu kozalar gibi yeniden doğacaksın.”\n“Sana yeni bir hayat vereceğim.”\nBabası hiç yalan söylemezdi, en azından ona karşı, bu yüzden Clementine sözlerinden zerre kadar şüphe duymadı.\nBabaya güveniyordu; bu yüzden o müphem, kutsal-dışı dağa girdiğinde tereddüt etmedi, etini eriten o dayanılmaz acıya katlandığında da tek bir şikâyette bulunmadı.\nÇünkü bütün bunların, yeniden doğuş için ödenmesi gereken bedel ve zorunlu süreç olduğuna inanıyordu.\nTüm acı ve umutsuzluk sona erdiğinde, iyileşecek, “ev” denen yere dönecek ve tek ailesiyle yeniden kavuşacaktı."
+    Text = "Clementine güçlü bir çocuk değildi; tuhaf bir hastalığa yakalanıp acı ve yaklaşan ölüm tarafından işkenceye uğradığında, gecenin en ölü saatlerinde sessizce ağlayarak uyanırdı.\nVe her sabah, o sessiz ağlayışların ardından, başucunda bir \"Hediye\" belirirdi.\nİhtişamla paketlenmiş birkaç parça şekerleme, modaya uygun saç tokaları ve sevimli pelüş ayıcıklar...\nAma en derin iz bırakan, bir koza numunesiydi.\nO zamanlar ağır hastaydı, yataktan kalkamıyor, ışığın delip geçtiği kozanın içindeki hayata bakmak için numuneyi güçlükle kaldırabiliyordu.\nO hayat uyuyordu, ama o hayat ebediyete erişmişti.\nOysa kendisi gerçek ölüme yaklaşıyordu.\nBunu düşündükçe, gözyaşları sessizce döküldü. Ama bir çift el, gözyaşlarını sildi.\n \"Ağlama, Clementine. Bir gün sen de bu kozalar gibi yeniden doğacaksın.\"\n \"Sana yeni bir hayat vereceğim.\"\nBabası hiç yalan söylemezdi, en azından ona karşı, bu yüzden Clementine sözlerinden zerre kadar şüphe duymadı.\nBabaya güveniyordu; bu yüzden o müphem, kutsal-dışı dağa girdiğinde tereddüt etmedi, etini eriten o dayanılmaz acıya katlandığında da tek bir şikâyette bulunmadı.\nÇünkü bütün bunların, yeniden doğuş için ödenmesi gereken bedel ve zorunlu süreç olduğuna inanıyordu.\nTüm acı ve umutsuzluk sona erdiğinde, iyileşecek, \"ev\" denen yere dönecek ve tek ailesiyle yeniden kavuşacaktı."
   },
   CollectionHall_127134_Title = {
     Text = "Örtülü Acı"
@@ -1881,7 +1909,7 @@ local Text_CollectionHall = readonly({
     Text = "Bayan Mercan'ın Ölümü"
   },
   CollectionHall_127136_Desc = {
-    Text = "Anne. Anne.\nMurphy onunla ilgili anılarının çoğunu yitirmiştir.\nSöylenene göre, ölmekte olan annesi, boğazında kan tıkanırken onu korumuştur.\nSonra insanlar öne atılıp onları hoyratça ayırmışlardır.\nO anda Murphy annesinin yüzünü görmüştür. O yüz çılgına dönmüş, ama çok güzeldir.\nHatırlamaya başladıktan sonra, onun yeni bir “anne”si olmuştur.\nNazik ve temkinli, Murphy’nin tüm mantıksız isteklerini yerine getirirken ne fazla yakın ne fazla uzak bir mesafeyi koruyan biri.\nMurphy, ilişkilerinin Miryam’ın değişmeyen ifadesi gibi sonsuza dek böyle süreceğini sanırken, karanlık Taht’ın üzerine yüksekçe kaldırılmış ve düşlerinde parıldayan “Yumurta”yı görmüştür.\nKaranlık gecede, bir göz ya da yıldız gibi ışıldamaktadır. Eterik ezgiler mabedi sarmıştır:\n<Italic:Kızının @1’nden, Tanrı @1 iner...>\nOna, hem onunla ilgili hem de ondan bağımsız büyük bir görev verilmiştir: Tanrı’yı yeniden hayata döndürecek anne olmak.\nNe tuhaf. Hâlâ bir annenin ne olduğunu, bir kızın ne olduğunu bilmezken “anne” olmayı öğrenmeye başlamalıdır.\nMurphy o çılgın, güzel yüzü ve dilindeki tatlı ama acı tadı hatırladı.\nO güzel insan, benim böylece mezara yuvarlanmamı istemez, değil mi?"
+    Text = "Anne. Anne.\nMurphy ona dair anılarının çoğunu kaybetti.\nÖlmekte olan annesinin, boğazında kan düğümlenirken onu koruduğu söylenir.\nSonra insanlar öne atılıp onları kabaca birbirinden ayırdı.\nO anda Murphy annesinin yüzünü gördü. O yüz çılgına dönmüştü ama çok güzeldi.\nBir şeyleri hatırlamaya başladıktan sonra, yeni bir \"anne\"si oldu.\nNazik ve temkinliydi; Murphy'nin tüm makul olmayan isteklerini yerine getirirken ne çok uzak ne de çok yakın bir mesafeyi korurdu.\nTam da Murphy, Miryam'ın hiç değişmeyen ifadesi gibi ilişkilerinin sonsuza dek böyle süreceğini düşünürken, karanlık Taht'ın üzerine kaldırıldı ve rüyalarında parıldayan \"Yumurta\"yı gördü.\nKaranlık gecede bir göz ya da bir yıldız gibi parıldıyordu. Ruhani şarkılar sığınağı sarmıştı:\n<Italic:Kızının @1 içinden, Tanrı iner @1...>\nKendisine, hem onunla ilgili hem de onunla ilgisiz ulu bir görev verildi: Tanrı'yı yeniden hayata döndüren anne olmak.\nNe tuhaf. Bir annenin ne olduğunu, bir kız evladın ne olduğunu hâlâ anlamış değil ama bir \"anne\" olmayı öğrenmeye başlamak zorunda.\nMurphy o çılgına dönmüş, güzel yüzü ve dilindeki o tatlı ama acı tadı hatırladı.\nO güzel insan bu şekilde mezara girmemi istemezdi, değil mi?"
   },
   CollectionHall_127136_Title = {
     Text = "Örtülü Doğuş"
@@ -1893,7 +1921,7 @@ local Text_CollectionHall = readonly({
     Text = "Kraliçenin Fermanı"
   },
   CollectionHall_127138_Desc = {
-    Text = "“Ey ömrünü Tövbe içinde yürüyerek geçiren, bu armağan ruhunu ısıtsın, Babanın sevgisi ıstırabını dindirsin ve sana tatlı, huzurlu düşler getirsin.”\n\nGümüş kırağıyla örtülü gece sona yaklaşırken mum ışığı titreyip sönükleşti.\nUzun zamandır ilk kez, Salvador ağır taş levhaları bir kenara koydu.\nO ciddi, sade cüppelerini çıkarıp sıcak, koyu kırmızı kadifeden bir kıyafet giydi.\nYaklaşan Gündönümü Geçidi’ne hazırlık için, Mythag öğrencilerine bayram sürprizleri hazırlamak üzere Nergis’in dükkânına uğramıştı.\n\n“Bu da son hediye kutusu...”\nSalvador kampüsün bir köşesindeki eski bir sandalyeye sessizce çöktü.\nYorgunluk sonunda onu alt etti ve farkında olmadan Derin Uyku’ya daldı.\nTatlı bir düştü bu.\nAyaklarının dibindeki hediye kutusu gizemli bir şekilde açıldı—dört zencefilli kurabiye kız dışarı fırladı, şekerlemeli gözleri pırıl pırıl parlıyordu.\nTarçın ve karanfil kokuları soğuk havada bir halka çizerek döndü.\nO koku, çoktan gömülmüş Anıları yerinden oynattı.\nKendini yeniden Çocukluk yıllarının katedral avlularında buldu; dilinde eriyen şeker, sessiz tatlılık sinyalleri gönderiyordu.\nBir zamanlar acı ve vebayla lekelenmiş tüm \"Kutsama\"lar şimdi usulca uyanıyor, bu şekerli valsin ritmine yumuşakça dönerek eşlik ediyordu.\n\nBu sırada, dört yaramaz küçük siluet uyuyan Salvador’a doğru süzüldü.\n“Usta... Usta bizi yaramaz sanır mı...?”\n“Hehe... Aurita’nın merakı çooook fena kabardı! Çabuk, aç şunu! Bir, iki... vay, ne kadar çok zencefilli kurabiye!”\n“Şey, şey... adını yüksek sesle söyledin...! Ya... insanlar bizden nefret ederse...!”\n“O zaman suçu Brown’a atarız! Biz iyi kızlarız! Hiçbir şey yapmadık ki!”\n\nSalvador, küçük zencefilli kurabiye kızların gevezeliklerini duydu ve onlardan birinin kucağına zıplayıp buruşuk eline değen belirgin tarçın kokusunu hissetti.\nBunların düşlerinin hayalet şekerlemeleri değil, gerçeğin yaramaz Çocuklar’ı olduğunu yumuşak bir irkilişle fark etti.\nHediye kutusunu gizlice açarken yüzlerinde beliren o mutlu, ışıl ışıl ifadeleri kolayca gözünde canlandırabiliyordu.\nBu güzellik, mutluluk ve huzur anı uğruna, her türlü acıya katlanmaya razıydı.\n\n“Ah... sakalım... onu saçlarıma mı bağlıyorlar?”\n\nSalvador, derin uykudaymış gibi yapmayı sürdürdü, çocukların neşeli “gizli görevlerine” devam etmelerine izin verdi."
+    Text = "\"Ey ömür boyu kefaretle yürüyen sen, bu armağan ruhunu ısıtsın, Baba'nın sevgisi acını dindirsin ve sana tatlı, huzurlu rüyalar getirsin.\"\n\nGümüş kırağılı gece sonuna yaklaşıyor, mum ışığı titrek ve sönük yanıyordu.\nSalvador, uzun zamandır ilk kez ağır taş tabletleri bir kenara bıraktı.\nVakur ve sade cüppesini çıkarıp sıcacık, kırmızı kadife bir kıyafet giydi.\nYaklaşan Gündönümü Geçidi hazırlıkları için Nergis'in dükkanına uğramış, Mythag öğrencilerine tatil sürprizleri hazırlamıştı.\n\n\"Bu son hediye kutusu...\"\nSalvador, kampüsün bir köşesindeki eski bir sandalyeye sessizce oturdu.\nYorgunluk sonunda onu ele geçirdi ve farkında olmadan derin bir uykuya daldı.\nTatlı bir rüyaydı.\nAyaklarının dibindeki hediye kutusu gizemli bir şekilde açıldı — dört zencefilli kız fırladı dışarı, üzerlerindeki şeker noktaları gözleri parlak parlak ışıldıyordu.\nTarçın ve karanfil kokusu soğuk havada döne döne süzüldü.\nO koku, uzun süredir gömülü kalmış anıları uyandırdı.\nKendini bir kez daha çocukluğunun katedral koridorlarında buldu; dilinde eriyen şekerlemenin sessiz tatlılık sinyalleri gönderdiğini hissetti.\nAcı ve veba tarafından lekelenmiş tüm bereketler, bu şekerli valsın ritmiyle usulca uyanıp yavaşça döndü.\n\nBu sırada, dört yaramaz küçük figür uyuyan Salvador'a doğru süzüldü.\n\"Usta... Usta bizi yaramaz mı sanır...?\"\n\"Hehe... Aurita çok, çok merak ediyor! Çabuk, aç şunu! Bir, iki... vay be, ne kadar çok zencefilli kurabiye!\"\n\"Sen, sen adını yüksek sesle söyledin...! Ya... insanlar bizden nefret ederse...!\"\n\"O zaman suçu Brown'a atarız! Biz iyi kızlarız! Hiçbir şey yapmadık!\"\n\nSalvador, küçük zencefilli kızların gevezeliğini duydu ve içlerinden birinin kucağına atladığını hissetti; buruşuk eline tarçının kendine özgü kokusu değdi.\nBunların rüyasının hayali tatlıları değil, gerçekliğin yaramaz çocukları olduğunu hafif bir sarsıntıyla fark etti.\nHediye kutusunu gizlice açarken mutlu, ışıl ışıl yüzlerini kolayca hayal edebiliyordu.\nBu güzellik, mutluluk ve huzur anı için her türlü acıya katlanmaya razıydı.\n\n\"Oh... sakalım, onu saçıma mı bağlıyorlar?\"\n\nSalvador derin uykuda uyuyormuş gibi yapmaya devam etti ve çocukların neşeli \"gizli görevlerini\" sürdürmelerine izin verdi."
   },
   CollectionHall_127138_Title = {
     Text = "Kutudaki Çocuk Neşesi"
@@ -1911,13 +1939,13 @@ local Text_CollectionHall = readonly({
     Text = "Boyun Eğmeyen İrade"
   },
   CollectionHall_127141_Desc = {
-    Text = "Tarih, daima galiplerin tek taraflı anlatısı olmuştur; Bereket Ana Ağacı yok olmuş, uluslar yıkılmış, geçmişe dair her şey sessizce değişmektedir.\nŞiirdeki Kişi, Ninova güzeline dair öyküyü söylerken yolcular kamp ateşinin etrafında toplanıp kulak kesilir.\n\n“Gümüş çölü aşarak, yabancı güzellik Ninova’ya girdi.\nSamanyolu’nun suları omuzlarından süzüldü, gözlerinden Sina incileri döküldü.\nAltın gözbebeklerinde, başka bir diyarın geçmişine bakıyordu.\nBal rengi teninin üzerine, Ninova’nın geleceği kazınmıştı.”\n\nPeki sonra? Bu güzellik kraliçe mi oldu?\nYaşlı Şiirdeki Kişi, yeditelikli lavtasının tellerini tıngırdatır, uzun bir iç çekiş bırakır.\n\n“O bir uyku ilacıdır, tüm varlıkları büyüsünün altına sokar.\nO bir zehirdir, kralların ve vezirlerin ciğerlerine işler.\nO bir tufandır, kimsesin ondan kaçışı yoktur.\nO kara vebanın habercisidir, hastalık, karabasanlar, ölüm ve Ninova’nın sonunu getirir.”\n\nLavta henüz masaya bırakılmadan, masalardan birinden bir siluet doğrulur, meyhanedekilerin dikkatini üzerine çeker.\nO kişinin ince parmakları, şarap için birkaç madeni parayı kaydırır, altın ve gümüş yuvarlanıp şıngırdar.\nNereye gitse bakışlar peşinden gelir, ışıklar titreşir.\n\n“Zaman uçup gidiyor... ama önemi yok, O bu saçma sözlere karşılık vermeyecek.\nBir gün, siz de O’nun merhametini ve cömertliğini anlayacaksınız... tıpkı benim gibi...”\nMeyhanenin yıpranmış küçük kapısını iter; sanki bir mücevher kutusunu açar gibi, ay ışığı çıplak omuzlarına düşer, göz alıcı bir parıltı yansıtır.\nAy ışığına bulanmış güzellik, gerçekten de bal kadar tatlı bir tene sahiptir."
+    Text = "Tarih, daima galiplerin tek taraflı anlatısı olmuştur; Bereket Ana Ağacı yok olmuş, uluslar yıkılmış, geçmişe dair her şey sessizce değişmektedir.\nŞiirdeki Kişi, Ninova güzeline dair öyküyü söylerken yolcular kamp ateşinin etrafında toplanıp kulak kesilir.\n\n \"Gümüş çölü aşarak, yabancı güzellik Ninova’ya girdi.\nSamanyolu’nun suları omuzlarından süzüldü, gözlerinden Sina incileri döküldü.\nAltın gözbebeklerinde, başka bir diyarın geçmişine bakıyordu.\nBal rengi teninin üzerine, Ninova’nın geleceği kazınmıştı.\"\n\nPeki sonra? Bu güzellik kraliçe mi oldu?\nYaşlı Şiirdeki Kişi, yeditelikli lavtasının tellerini tıngırdatır, uzun bir iç çekiş bırakır.\n\n \"O bir uyku ilacıdır, tüm varlıkları büyüsünün altına sokar.\nO bir zehirdir, kralların ve vezirlerin ciğerlerine işler.\nO bir tufandır, kimsesin ondan kaçışı yoktur.\nO kara vebanın habercisidir, hastalık, karabasanlar, ölüm ve Ninova’nın sonunu getirir.\"\n\nLavta henüz masaya bırakılmadan, masalardan birinden bir siluet doğrulur, meyhanedekilerin dikkatini üzerine çeker.\nO kişinin ince parmakları, şarap için birkaç madeni parayı kaydırır, altın ve gümüş yuvarlanıp şıngırdar.\nNereye gitse bakışlar peşinden gelir, ışıklar titreşir.\n\n \"Zaman uçup gidiyor... ama önemi yok, O bu saçma sözlere karşılık vermeyecek.\nBir gün, siz de O’nun merhametini ve cömertliğini anlayacaksınız... tıpkı benim gibi...\"\nMeyhanenin yıpranmış küçük kapısını iter; sanki bir mücevher kutusunu açar gibi, ay ışığı çıplak omuzlarına düşer, göz alıcı bir parıltı yansıtır.\nAy ışığına bulanmış güzellik, gerçekten de bal kadar tatlı bir tene sahiptir."
   },
   CollectionHall_127141_Title = {
     Text = "Merhametli Beslenme"
   },
   CollectionHall_127142_Desc = {
-    Text = "Serayı açtığında, ateş çoktan bütün bahçeyi yutmuş, alevler tam önüne kadar gelmişti.\nSeranın kapısı dışarıdan Kilitliydi, havayı yoğun bir alkol ve yağ kokusu dolduruyordu. Colette’in adını kısılmış sesine, dumanla yırtılmış boğazına rağmen avaz avaz haykırdı; ona karşılık veren tek şey alevlerin uğultusuydu.\nRahatlama hissetti. Neyse ki Colette dışarı çıkmıştı; yoksa bu kadar büyük bir yangında o da tehlikede olurdu.\nHüzün hissetti. Hayatının son anlarında, en yakın arkadaşını son bir kez bile göremeyecekti. Colette geri dönüp yanmış bahçeyi ve onu gördüğünde, mutlaka çok üzülecekti, değil mi?\nPişmanlık hissetti. Hayatları yeni yeni düzelmeye başlamıştı, ama bu yangın her şeye son verecekti.\nYanıyor. Ev yanıyor. Gökyüzü yanıyor. Yapraklar yanıyor. Taç yaprakları yanıyor. Bahçede yaşanan sahneler gözlerinin önünden akıp geçiyor: onu bahçeye getirdiği an, ona bir gül uzattığı an, gün boyu çalışmanın ardından ona yumuşacık ekmek getirdiği an. Birlikte şakalaştılar, koştular, dingin güneş ışığının altında uzanıp bir gün Kontes’in odasına taşınacakları günü hayal ettiler.\nYanıyor. Geçmiş yanıyor. Gelecek yanıyor. Bahçe, tüm hikâyeleri ve duygularıyla birlikte alev alev yanıyor.\nGözyaşları yüzünden süzülüp, kavurucu alevlerin altında hızla yok oldu.\nGüzellik hissetti. Şiirde, acı ve pişmanlık güzeldir. Etrafına bakındı ve alevlerce neredeyse tamamen yutulmuş kâğıt ve kalemi buldu.\nŞükran, sevgi, kopamayış, Lütuf, güzellik. Bu en güzel her şeyi Colette’e bırakmak istedi.\n“...Colette’e. Horla, ateşin içinde.”\nŞiirin sonunda, son imzasını attı.\nYüz metre ötede, bahçenin karşısındaki yolda Colette bir şeyler hissetmiş gibi irkildi. Başını kaldırdı, şiddetli alevler yüzüne yansıyordu.\nGözyaşları yüzünden süzülüp, kavurucu alevlerin altında hızla yok oldu."
+    Text = "Seralarda gözlerini açtığında yangın tüm bahçeyi çoktan sarmış, tam önüne kadar gelmişti.\nSeranın kapısı dışarıdan kilitliydi; havayı keskin bir alkol ve yağ kokusu doldurmuştu. Dumandan sesi kısılana dek avazı çıktığı kadar Colette'in adını haykırdı; ona cevap veren tek şey alevlerin kükreyişi oldu.\nİçi rahatladı. Neyse ki Colette dışarı çıkmıştı; aksi takdirde böylesine büyük bir yangında o da tehlikede olurdu.\nHüzünlendi. Hayatının son anlarında en yakın arkadaşını son bir kez göremiyordu. Colette geri dönüp küle dönmüş bahçeyi ve kendisini gördüğünde şüphesiz çok üzülecekti, değil mi?\nPişmanlık duydu. Hayatları tam da daha iyiye gidiyordu ama bu yangın her şeye son verecekti.\nYanıyor. Ev yanıyor. Gökyüzü yanıyor. Yapraklar yanıyor. Çiçek yaprakları yanıyor. Bahçede yaşanan sahneler gözlerinin önünden akıp geçiyordu: Onu bahçeye getirmişti, ona bir gül uzatmıştı, bir günlük meşakkatin ardından ona yumuşak ekmek getirmişti. Şakalaşmış, birbirlerini kovalamış, huzurlu güneş ışığının altında uzanarak Kontes'in odasına taşınacakları günün hayalini kurmuşlardı.\nYanıyor. Geçmiş yanıyor. Gelecek yanıyor. Bahçe; tüm hikâyeleri ve duygularıyla birlikte cayır cayır yanıyor.\nYanaklarından süzülen gözyaşları, kavurucu alevlerin altında çabucak yok oldu.\nGüzelliği hissetti. Şiirde acı ve pişmanlık güzeldir. Etrafına bakındı ve alevlerin neredeyse tamamen yuttuğu kâğıt ile kalemi buldu.\nMinnet, sevgi, ayrılma hüznü, lütuf, güzellik. Bu en güzel her şeyi Colette'e bırakmak istiyordu.\n\"...Colette'e. Horla, ateşler içinde.\"\nŞiirin sonuna son imzasını attı.\nYüz metre ötede, bahçenin karşısındaki yolda Colette bir şey hissetmiş gibiydi. Başını kaldırdı, azgın alevler yüzüne yansıyordu.\nYanaklarından süzülen gözyaşları, kavurucu alevlerin altında çabucak yok oldu."
   },
   CollectionHall_127142_Title = {Text = "Son Dize"},
   CollectionHall_127143_Desc = {
@@ -1961,13 +1989,13 @@ local Text_CollectionHall = readonly({
     Text = "Obur'un Masalı"
   },
   CollectionHall_127150_Desc = {
-    Text = "Erivinyalılar, yeşil bir gölün yanı başındaki gri taş şehirde yaşarlar.\n\nGölün bir adı yoktur; Erivinyalıların hafızası olduğundan beri burada var olmuştur.\nSöylenene göre, gölün derinliklerinde, kötü bir kocakarı mühürlüdür.\nKendisi göl kadar eskidir; yaratılışın şafağında kaba saba biçimde şekillendirilmiş, dehşet verici bir varlık.\nSaf ve ürkek Erivinyalılar bu kocakarından korkar, onu yatıştırmaya çalışırlar ki gölün dibinde sessizce kalmaya devam etsin.\n\n“Ne yapmalıyız?”\n“Evet, ne yapmalıyız?”\n“Öyleyse dans edelim! Dans her zaman iyidir, ne de olsa.”\n\nBöylece, her dolunayda Erivinyalılar göl kıyısında toplanır, kâğıttan bir kuklanın önünde zarafetle dans ederler.\nO anlarda, ay parlak, yıldızlar seyrekken, her şey sakindir.\n\nYüzlerce yıl sonra, Erivinyalılar tarihlerini unutur, masallarını unutur, kuklalarını unutur.\nTaş şehrin bininci yıl kutlamasında, kahkahalara boğulup nefis şaraplar içerler.\nGürültülü sesler göle savrulur; tıpkı suya atılan taşlar gibi, gölün merkezinden sonsuz halkalar halinde yayılır, sonunda derinliklere ulaşır.\nBöylece bir dolunayda, Erivinyalılar işitme sınırlarının ötesindeki sesleri duyar, görüş alanlarının ötesindeki ayı ve alevleri görürler.\nVe onlar da Sessizlik’in bir parçası hâline gelirler.\n\nSonsuz uzamın içindeki bu sınırsız Sessizlik, Erivinyalıları dehşete boğar.\nMeczup kâhinler gibi kımıldamadan oturmaya zorlanırlar; önlerinde yeni bir kabilenin coşkuyla gülüp içtiğini, geliş gidişlerinin döngüler hâlinde sürüp gittiğini seyrederler.\nBöylece evren sonsuza dek genişlemeyi sürdürecek, galaksiler birbirinden daha da uzaklaşacak ve her şey yok olup gidecektir.\nİşler böyledir.\nErivinyalıların bu konuda kendilerini yalnız hissedip hissetmemeleri ise hiçbir önem taşımaz."
+    Text = "Erivinyalılar, yeşil bir gölün yanı başındaki gri taş şehirde yaşarlar.\n\nGölün bir adı yoktur; Erivinyalıların hafızası olduğundan beri burada var olmuştur.\nSöylenene göre, gölün derinliklerinde, kötü bir kocakarı mühürlüdür.\nKendisi göl kadar eskidir; yaratılışın şafağında kaba saba biçimde şekillendirilmiş, dehşet verici bir varlık.\nSaf ve ürkek Erivinyalılar bu kocakarından korkar, onu yatıştırmaya çalışırlar ki gölün dibinde sessizce kalmaya devam etsin.\n\n \"Ne yapmalıyız?\"\n \"Evet, ne yapmalıyız?\"\n \"Öyleyse dans edelim! Dans her zaman iyidir, ne de olsa.\"\n\nBöylece, her dolunayda Erivinyalılar göl kıyısında toplanır, kâğıttan bir kuklanın önünde zarafetle dans ederler.\nO anlarda, ay parlak, yıldızlar seyrekken, her şey sakindir.\n\nYüzlerce yıl sonra, Erivinyalılar tarihlerini unutur, masallarını unutur, kuklalarını unutur.\nTaş şehrin bininci yıl kutlamasında, kahkahalara boğulup nefis şaraplar içerler.\nGürültülü sesler göle savrulur; tıpkı suya atılan taşlar gibi, gölün merkezinden sonsuz halkalar halinde yayılır, sonunda derinliklere ulaşır.\nBöylece bir dolunayda, Erivinyalılar işitme sınırlarının ötesindeki sesleri duyar, görüş alanlarının ötesindeki ayı ve alevleri görürler.\nVe onlar da Sessizlik’in bir parçası hâline gelirler.\n\nSonsuz uzamın içindeki bu sınırsız Sessizlik, Erivinyalıları dehşete boğar.\nMeczup kâhinler gibi kımıldamadan oturmaya zorlanırlar; önlerinde yeni bir kabilenin coşkuyla gülüp içtiğini, geliş gidişlerinin döngüler hâlinde sürüp gittiğini seyrederler.\nBöylece evren sonsuza dek genişlemeyi sürdürecek, galaksiler birbirinden daha da uzaklaşacak ve her şey yok olup gidecektir.\nİşler böyledir.\nErivinyalıların bu konuda kendilerini yalnız hissedip hissetmemeleri ise hiçbir önem taşımaz."
   },
   CollectionHall_127150_Title = {
     Text = "Sessiz Şölen"
   },
   CollectionHall_127151_Desc = {
-    Text = "Kız, gözlerini açtığında kendini karanlığın içinde bulur.\n“Hey!” diye bağırır, “Orada kimse var mı?”\nSesi, görünür sınırları olmayan boşlukta titreyip sönerek yankılanır; derin bir nefes alıp yeniden bağırır: “Abla, Brown, Westie!”\n“Orada kimse var mı—”\nÖncekinden daha gür bir soru uzaklara savrulur ve yavaşça geri döner. Uzaklardan yankıya kapılıp gelen birkaç tutam mavimsi ışık belirir; sayısız, havada asılı, toz benzeri parçacıktan oluşmuş, havada yılanlar gibi kıvrılarak, dalgalar gibi yükselip alçalan ışıklar. Kesintisiz bir ışık akıntısı, kıpırtısız duran kızın yanından geçer, kısa sürede tüm âlemi bir yıldız denizine çevirir; küçücük parçacıklar kızın parmaklarının ve saçlarının arasından kayıp gider, hiçbir iz bırakmaz.\n“Bu da ne...?”\nIşıl ışıl toz, etrafında hafifçe dalgalanır, ama hiçbir karşılık vermez.\n“Balmumu Müzesi’ni hatırlıyorum, ablamı hatırlıyorum, ben... galiba öldüm. Burası cennet mi?” Etrafına bakınır, “Neden burada bir tane bile melek yok? Burası cehennem olamaz ya!”\nSesi kulağının dibine düşer ve bu kez, yankı bile geri dönmez.\nİçinin en derininden, açıklanamaz bir yalnızlık duygusu yükselir; dalgınlığın içinde, sanki ablasıyla ve Brown’la tanışmadan önceki günlerine dönmüş gibi hisseder. Karanlık lağımdan yayılan pis koku her yana siner; üşümektedir, açtır, ama gidememektedir, çünkü biri onu aşağı itmiş ve kanalın üstüne kocaman bir varil bastırmıştır.\nYüzüne bir tokat atar ve öne doğru bir adım atar.\nToz, önünde yarılır, ardından arkasında yeniden toplanır. Bacağını kaldırır, indirir, kaldırır, indirir. Yürür de yürür; ne kadar zamandır yürüdüğünü, ne kadar yol aldığını bilmeden. Önünde yine toz ve karanlık vardır; arkasında ise, geldiği yön de, yürüdüğü yol da artık hiçbir iz bırakmamıştır — ta ki —\n“Uyanış başarılı, Jenkin, Jenkin, beni duyabiliyor musun?”"
+    Text = "Kız, gözlerini açtığında kendini karanlığın içinde bulur.\n \"Hey!\" diye bağırır, \"Orada kimse var mı?\"\nSesi, görünür sınırları olmayan boşlukta titreyip sönerek yankılanır; derin bir nefes alıp yeniden bağırır: \"Abla, Brown, Westie!\"\n \"Orada kimse var mı—\"\nÖncekinden daha gür bir soru uzaklara savrulur ve yavaşça geri döner. Uzaklardan yankıya kapılıp gelen birkaç tutam mavimsi ışık belirir; sayısız, havada asılı, toz benzeri parçacıktan oluşmuş, havada yılanlar gibi kıvrılarak, dalgalar gibi yükselip alçalan ışıklar. Kesintisiz bir ışık akıntısı, kıpırtısız duran kızın yanından geçer, kısa sürede tüm âlemi bir yıldız denizine çevirir; küçücük parçacıklar kızın parmaklarının ve saçlarının arasından kayıp gider, hiçbir iz bırakmaz.\n \"Bu da ne...?\"\nIşıl ışıl toz, etrafında hafifçe dalgalanır, ama hiçbir karşılık vermez.\n \"Balmumu Müzesi’ni hatırlıyorum, ablamı hatırlıyorum, ben... galiba öldüm. Burası cennet mi?\" Etrafına bakınır, \"Neden burada bir tane bile melek yok? Burası cehennem olamaz ya!\"\nSesi kulağının dibine düşer ve bu kez, yankı bile geri dönmez.\nİçinin en derininden, açıklanamaz bir yalnızlık duygusu yükselir; dalgınlığın içinde, sanki ablasıyla ve Brown’la tanışmadan önceki günlerine dönmüş gibi hisseder. Karanlık lağımdan yayılan pis koku her yana siner; üşümektedir, açtır, ama gidememektedir, çünkü biri onu aşağı itmiş ve kanalın üstüne kocaman bir varil bastırmıştır.\nYüzüne bir tokat atar ve öne doğru bir adım atar.\nToz, önünde yarılır, ardından arkasında yeniden toplanır. Bacağını kaldırır, indirir, kaldırır, indirir. Yürür de yürür; ne kadar zamandır yürüdüğünü, ne kadar yol aldığını bilmeden. Önünde yine toz ve karanlık vardır; arkasında ise, geldiği yön de, yürüdüğü yol da artık hiçbir iz bırakmamıştır — ta ki —\n \"Uyanış başarılı, Jenkin, Jenkin, beni duyabiliyor musun?\""
   },
   CollectionHall_127151_Title = {
     Text = "Terk Edilmiş Yol"
@@ -1979,7 +2007,7 @@ local Text_CollectionHall = readonly({
     Text = "Kutsal Söz Tabletleri"
   },
   CollectionHall_127153_Desc = {
-    Text = "Her şeyi bilen kral odur, Lemuria’nın yüce hükümdarı.\nLapis lazuli tahtıdır, altın tacı. Asa olarak ruhları taşır ve zirvede dinlenir.\nTanrılara hizmet eden rahipler ona da hizmet eder, önünde diz çökerler,\nsadık tebaası ve mümin kulları.\n\nGeceleri tanrılar ay ışığını gönderir, onu ebedî saraya davet eder,\nruhların sofrasını paylaşır, ona ilahî bilgelik bahşederler.\nSonsuz düşler, ona her şeyin başlangıcını ve zamanın sonunu seyrettirir.\nŞunu öğrenmiştir: Tüm başlangıçlar kaostan doğar; tanrılar uyandı ve karanlıkta yüzen saraylar inşa etti.\nŞunu öğrenmiştir: Zamanın sonu Karanlık’tır ve her şey kaosa geri döner.\n\nKralların kralı, tanrıların sevgilisi,\nKim seninle boy ölçüşebilir?\nKim rüyalarda senin gibi hükmeder, senin haşmetini kuşanır?\nAsil tanrı-kral, genç egemenlik,\nDerin uyu.\nTebaan ve takipçilerin, tanrıların kehanetini geri getirerek dönüşünü sabırla bekleyecek.\nNereidlerin saygıdeğer hükümdarı, uçurumun efendisi,\nAdını çağıralım ve bize koruma bahşet,\nTulu, Tulu."
+    Text = "Her şeyi bilen kraldır o, Lemuria’nın yüce hükümdarı.\n\nLapis lazuli onun tahtıdır, altın tacıdır. Ruhlar asasıdır, ve o zirvede dinlenir.\n\nTanrılara hizmet eden rahipler ona da hizmet eder, önünde diz çökerler,\n\nsadık tebaası ve mümin kulları.\n\n\nGeceleri, tanrılar ay ışığını gönderir, onu ebedi saraya davet eder,\n\norada ruhların sofrasını paylaşır, ona ilahi hikmeti bahşederler.\n\nSonsuz düşler, ona her şeyin başlangıcını ve zamanın sonunu seyrettirir.\n\nŞunu öğrenmiştir: Tüm başlangıçlar kaostan doğar; tanrılar uyandı ve karanlıkta yüzen saraylar inşa etti.\n\nŞunu öğrenmiştir: Zamanın sonu Karanlık’tır, ve her şey kaosa geri döner.\n\n\nKralların kralı, tanrıların sevgilisi,\n\nKim seninle boy ölçüşebilir?\n\nKim rüyalarda senin gibi buyurur, senin haşmetini kuşanır?\n\nAsil tanrı-kral, genç egemenlik,\n\nHuzurla uyu.\n\nTebaan ve takipçilerin, tanrıların kehanetini geri getireceğin Dönüş’ünü sabırla bekleyecek.\n\nSaygıdeğer Nereid hükümdarı, uçurumun efendisi,\n\nİzninle adını çağıralım ve bize koruma bahşet,\n\nTulu, Tulu."
   },
   CollectionHall_127153_Title = {
     Text = "Tanrı Kralın İlahisi"
@@ -1997,13 +2025,13 @@ local Text_CollectionHall = readonly({
     Text = "Dindarın Gücü"
   },
   CollectionHall_127156_Desc = {
-    Text = "Aurita doğduğunda, büyük taşkının şehir üzerindeki etkisi tamamen silinmişti, fakat ücra kasabalarda insanlar hâlâ hayatta kalma mücadelesi veriyordu.\n\nTaşkın, insanların denizden ve nehirlerden korkmaya başlamasına neden olmuştu; gidebilenler çoktan gitmiş, bu küçük Balık Tutma köyünde kalanlar ise çoğunlukla başka yerde tutunması güç kadınlar ve Çocuklar olmuştu.\nBu donuk ve sessiz yerde Aurita, tek Çocuktu.\n\nBüyükannesinin anlattığı masallara inatla inanıyordu—anne babasının denize geri döndüğüne, Aurita’nın büyümesini beklediklerine. Bir kez büyüdüğünde, yeniden kavuşacak, yine mutlu bir aile olacaklardı.\n\nHenüz konuşamıyorken, sanki bir zamanlar sıcak bir Kucaklayış içinde uyumuş gibi hissederdi; ama Aurita artık anne babasına dair pek çok şeyi hatırlayamıyordu.\nYine de, sessizlik içinde büyüyen bir Çocuk olarak Aurita “yalnızlık” ya da “ıssızlık” nedir bilmez; onun kendine ait bir arkadaş topluluğu vardır.\n\nTaşkından dehşete kapılan yetişkinlerin aksine, Aurita denizden hiç korkmamıştır.\nOkyanus Kralı’nın Gizli Diyar sakini olarak, elbette denizle dost olmak zorundadır.\nAurita “yerlilerle” oynamayı öğrenir.\nMidyelerin hareket edişini taklit eder, dans eder; palyaço balıklarından, deniz çayırlarının arasından süzülmeyi öğrenir.\nBir deri sırtlı deniz kaplumbağasının kabuğuna uzanır, dalgalarla birlikte karadan uzaklaşır.\nDenizde, ay ışığına bulanmış halde, bir denizanası sürüsüyle oynar.\n\nO, neşedir; o, hayal gücüdür; o, bir peridir.\n\nO, bir düştür.\n"
+    Text = "Aurita doğduğunda, büyük taşkının şehir üzerindeki etkisi tamamen silinmişti, fakat ücra kasabalarda insanlar hâlâ hayatta kalma mücadelesi veriyordu.\n\nTaşkın, insanların denizden ve nehirlerden korkmaya başlamasına neden olmuştu; gidebilenler çoktan gitmiş, bu küçük Balık Tutma köyünde kalanlar ise çoğunlukla başka yerde tutunması güç kadınlar ve Çocuklar olmuştu.\nBu donuk ve sessiz yerde Aurita, tek Çocuktu.\n\nBüyükannesinin anlattığı masallara inatla inanıyordu—anne babasının denize geri döndüğüne, Aurita’nın büyümesini beklediklerine. Bir kez büyüdüğünde, yeniden kavuşacak, yine mutlu bir aile olacaklardı.\n\nHenüz konuşamıyorken, sanki bir zamanlar sıcak bir Kucaklayış içinde uyumuş gibi hissederdi; ama Aurita artık anne babasına dair pek çok şeyi hatırlayamıyordu.\nYine de, sessizlik içinde büyüyen bir Çocuk olarak Aurita \"yalnızlık\" ya da \"ıssızlık\" nedir bilmez; onun kendine ait bir arkadaş topluluğu vardır.\n\nTaşkından dehşete kapılan yetişkinlerin aksine, Aurita denizden hiç korkmamıştır.\nOkyanus Kralı’nın Gizli Diyar sakini olarak, elbette denizle dost olmak zorundadır.\nAurita \"yerlilerle\" oynamayı öğrenir.\nMidyelerin hareket edişini taklit eder, dans eder; palyaço balıklarından, deniz çayırlarının arasından süzülmeyi öğrenir.\nBir deri sırtlı deniz kaplumbağasının kabuğuna uzanır, dalgalarla birlikte karadan uzaklaşır.\nDenizde, ay ışığına bulanmış halde, bir denizanası sürüsüyle oynar.\n\nO, neşedir; o, hayal gücüdür; o, bir peridir.\n\nO, bir düştür.\n"
   },
   CollectionHall_127156_Title = {
     Text = "Deniz Rüyası"
   },
   CollectionHall_127157_Desc = {
-    Text = "Gösterişli bir elbise, altın ve gümüş mücevherler ve bir tüy yelpaze takınmış taşralı bir köy kızı, gizlice seçkinlerin dünyasına sızıyor...\nBundan daha yakışıksız bir şey olamaz. Aşağı tabakadan birinin saflarımıza izinsiz girmesi düpedüz rezalettir...!\nDerim ki, statülerini gösteren zorunlu kimlik rozetleri olmalı ki, kendilerini bizimle karıştırmasınlar.\n—Dük Philip Harold\n\nLondinium’da yaşıyorsanız, sözde “Sorel Etkisi”ne mutlaka aşinasınızdır.\nHâlâ kıyafetlerinizin satılmayacağından mı endişe ediyorsunuz? Lady Sorel’in lütfunu kazanmak için biraz bağlantınız olması için dua etseniz iyi edersiniz — evet, saçma sapan derecede gülünç bir domuz-kuyruğu tüllü şapka bile Lady Sorel’in başına kondu mu, kapış kapış satılır.\nO, yeni çağın pop ikonudur.\n—“Lady Sorel’in Şöhret Testi”, Hanımefendi Rehberi\n\nAçık, berrak bir yaz gecesiydi.\nMermer döşeli terasta birlikte oturmuş, yıllanmış asil botrytis şarabı yudumluyor, şiiri ve dünya barışını tartışıyorduk.\nVe sonra bir şey oldu @4\nSadede mi geleyim? Hım, affedersiniz...\nKısacası, bu kadın beni üç bin Leo Fang, Soreland’de iki mülk ve içten bir kalpten etti!\n—İsminin açıklanmasını istemeyen, kalbi kırık bir vikont"
+    Text = "Gösterişli bir elbise, altın ve gümüş mücevherler ve bir tüy yelpaze takınmış taşralı bir köy kızı, gizlice seçkinlerin dünyasına sızıyor...\nBundan daha yakışıksız bir şey olamaz. Aşağı tabakadan birinin saflarımıza izinsiz girmesi düpedüz rezalettir...!\nDerim ki, statülerini gösteren zorunlu kimlik rozetleri olmalı ki, kendilerini bizimle karıştırmasınlar.\n—Dük Philip Harold\n\nLondinium’da yaşıyorsanız, sözde \"Sorel Etkisi\" ne mutlaka aşinasınızdır.\nHâlâ kıyafetlerinizin satılmayacağından mı endişe ediyorsunuz? Lady Sorel’in lütfunu kazanmak için biraz bağlantınız olması için dua etseniz iyi edersiniz — evet, saçma sapan derecede gülünç bir domuz-kuyruğu tüllü şapka bile Lady Sorel’in başına kondu mu, kapış kapış satılır.\nO, yeni çağın pop ikonudur.\n—\"Lady Sorel’in Şöhret Testi\", Hanımefendi Rehberi\n\nAçık, berrak bir yaz gecesiydi.\nMermer döşeli terasta birlikte oturmuş, yıllanmış asil botrytis şarabı yudumluyor, şiiri ve dünya barışını tartışıyorduk.\nVe sonra bir şey oldu @4\nSadede mi geleyim? Hım, affedersiniz...\nKısacası, bu kadın beni üç bin Leo Fang, Soreland’de iki mülk ve içten bir kalpten etti!\n—İsminin açıklanmasını istemeyen, kalbi kırık bir vikont"
   },
   CollectionHall_127157_Title = {
     Text = "Gül Adına"
@@ -2045,7 +2073,7 @@ local Text_CollectionHall = readonly({
     Text = "Sağanağın Ortasında"
   },
   CollectionHall_127164_Desc = {
-    Text = "Kahraman nihayet görkemli yolculuğunu tamamladığında ve insanlar resimli kitabın son sayfasını kapatıp uykuya daldığında.\n\nUzun gece çökerken, Helot’un hikâyesi başlar.\n\nUzun sahil şeridi boyunca kuzeye doğru ilerler; dereleri aşar, Sıradağlar’a tırmanır ve buz kesmiş diyarın sınırına varır.\nHelot’un nereye gitse barış ve refah getirdiği o sarsıcı isyandan bu yana yıllar geçmiştir. Kölelerle efendiler arasında narin bir denge korunmuş, şiddetli isyan fikri sakil ve gülünç görünür olmuştur.\nOna Soru soruldu, alaya alındı ve sonunda unutuldu.\nAma kendini asla savunmadı.\n\nSavaşçı Helot, rüzgâr gibi geldi ve gitti; Mare Internum’un kalbine özgürlük tohumlarını ekti. Beş yıl, on yıl, yüz yıl...\nBir gün, toprağı yarıp Serpilecekler.\n\nBu Spartalı celladın nereye gömüldüğünü kimse bilmez; yine de Eski Dostu Epaminondas’ın kalıntılarıyla ilgilendiği söylenir.\nYıllar sonra, yaseminlerle örtülü bir çimenlik tümseğin yanından geçersen, üzerinde küçük bir mezar taşı görebilirsin; üzerinde şöyle yazar:\n\nBu çimenlerin altında bir savaşçı yatar, ya da daha doğrusu,\nBir zamanlar bir savaşçıydı.\nO, yaşlı Perikles’in kızı ve Tilos’un gururudur.\nOzan Thracius, savaş kudretini övmüştür.\nVe kara saçlı Spartalılar, onun başarılarını daha iyi bilirdi."
+    Text = "Kahraman nihayet o büyük yolculuğunu tamamladığında ve insanlar resimli kitabın son sayfasını kapatıp uykuya daldığında.\n\nUzun gece çökerken, Helot'un hikâyesi başlar.\n\nUzun sahil şeridi boyunca kuzeye doğru seyahat eder; dereleri aşar, dağları tırmanır ve sonunda dondurucu toprakların sınırına ulaşır.\nHelot'un gittiği her yere barış ve refah getirdiği o sarsıcı isyanın üzerinden yıllar geçmiştir. Köleler ile efendiler arasında hassas bir denge kurulmuş, bu da şiddetli isyanları yersiz ve saçma göstermiştir.\nSorgulandı, alay edildi ve sonunda unutuldu.\nFakat kendini hiçbir zaman savunmadı.\n\nSavaşçı Helot rüzgâr gibi gelip geçti, özgürlük tohumlarını Kıtalar Arası Deniz'in kalbine ekti. Beş yıl, on yıl, yüz yıl...\nBir gün toprağı yarıp yeşerecekler.\n\nEski dostu Epaminondas'ın naaşıyla ilgilendiği söylense de, bu Spartalı katilinin nereye defnedildiğini kimse bilmez.\nYıllar sonra, yaseminlerle kaplı çimenli bir tepecikten geçerseniz, üzerinde şunların yazdığı küçük bir mezar taşı görebilirsiniz:\n\nBu çimlerin altında bir savaşçı yatıyor, ya da daha doğrusu,\nO bir zamanlar bir savaşçıydı.\nİhtiyar Perikles'in kızı ve Tilos'un gururudur.\nŞair Thracius onun savaştaki maharetini övdü.\nVe kara saçlı Spartalılar onun başarılarını daha iyi bilirdi."
   },
   CollectionHall_127164_Title = {
     Text = "Çözülen Zincirler"
@@ -2069,7 +2097,7 @@ local Text_CollectionHall = readonly({
     Text = "Yutulmuş Ninni"
   },
   CollectionHall_127168_Desc = {
-    Text = "Kilise kulesinin bir mum gibi eriyip, rahibin saf beyaz kanatlarına damladığını gördü.\nVitraylardaki azizlerin hızla çürüyüp iskeletlere dönüştüğünü, ardından bir anda bebeklere gerilediğini gördü.\nKeskin ve yumuşak geometrik şekiller, müminlerin ağızlarından okunuyor, tüm salonu dolduruyordu.\n\nTren istasyonunun mekânının, tekrar tekrar katlanarak Öklid-dışı bir uzaya dönüştüğünü gördü; uzak peron elini uzatsa değecek kadar yakınken, hemen yanındaki bilet gişesi imkânsız bir uzaklıktaydı.\nSalondaki saat, sayaç yönünün tersine dönüyor, kemikli kalabalık görünmez iplerle çekiliyormuşçasına geriye doğru yürüyordu; bulutlardan yükselen koyu menekşe duman, trenin ağzına doğru süzülüyordu.\n\nOrmandaki \"boşluğun\"şekle büründüğünü gördü; ağaçlar, kayalar ve sarmaşıklar, yalnızca o \"boşluğun\"çizdiği yarı saydam silueti sınırlandıran çizgilerdi.\nKuğunun kanatları sürekli değişen mozaik renklerle titreşiyor, yüzdüğü yerde göl suyu yarı saydam vitraylara katılaşıyordu.\nSarılmış çiftlerin oturduğu bankın altında, canlı turuncu-sarı bir gölge, sahibinin bileğini kemirmeye çalışıyordu.\n\nOpera salonunun notalarının, yağmur damlaları gibi seyircilerin üzerine vurduğunu, mezarlığın ise nefes alan dev bir canavarın derisi gibi yumuşakça yükselip alçaldığını gördü...\n\nÇok şey gördü, o kadar çok.\nGördüklerini annesine, öğretmenlerine, arkadaşlarına anlattı; gördüklerini resimlerine döktü.\nGördüğü dünyayı insanların önüne getirmek istedi, ama etrafındaki insanların sayısı azaldı, ve bir dünya ondan gitgide daha uzağa sürüklendi.\n\nAma neden?\nO sadece gördüklerini kaydetmişti.\nPickman bunu anlayamıyordu.\n\nÜzgün Pickman aynanın karşısına geçti.\nOna, keskin dişlerle sırıtan bir gulyabani baktı.\n\n \"Gerçeğe tanıklık etmekten daha önemli hiçbir şey yok. Delilik, kaos, açgözlülük...\nGörmek istiyor musun, Pickman?\"\n\nAydınlanma yaşamış Pickman ona gülümsedi ve aynanın içine adım attı.\n\nTek istediği, gerçekliğin en uç deliliğine kendi gözleriyle tanık olmak ve onu tuvaline sadakatle aktarmaktı.\n\nNe insandı ne de gulyabani.\n\nO sadece Pickman’dı, gerçekçi ressam."
+    Text = "Kilise kulesinin bir mum gibi eridiğini, rahibin bembeyaz kanatlarının üzerine damladığını gördü.\nVitraydaki azizler büyük bir hızla çürüyüp iskelete dönüştü, ardından anında bebeklik hallerine geriledi.\nİnananların ağızlarından dökülen keskin ve yumuşak geometrik şekiller tüm salonu doldurdu.\n\nTren istasyonunun mekânının defalarca Öklid dışı bir uzaya katlandığını, uzaktaki peronun hemen yanı başında olduğunu, yakındaki bilet turnikesinin ise imkânsız derecede uzakta kaldığını gördü.\nSalondaki saat saatin tersi yönünde dönüyor, kemikli kalabalık görünmez iplerle çekiliyormuş gibi geriye doğru yürüyor ve bulutlardan trenin ağzına doğru koyu mor bir duman süzülüyordu.\n\nOrmandaki \"hiçliğin\" şekil aldığını, ağaçların, kayaların ve sarmaşıkların yalnızca \"hiçlik\" tarafından çizilen yarı saydam siluetin hatlarını belirlediğini gördü.\nKuğunun tüyleri sürekli mozaik renkler değiştiriyor ve yüzdükleri yerde göl suyu yarı saydam vitraya dönüşerek katılaşıyordu.\nÇiftlerin sarıldığı bankın altında, canlı turuncu-sarı bir gölge sahibinin ayak bileğini kemirmeye çalışıyordu.\n\nOpera salonundaki notaların seyircilerin üzerine yağmur damlaları gibi yağdığını gördü ve mezarlığın nefes alan devasa bir canavarın derisi gibi hafifçe yükselip alçaldığını gördü...\n\nÇok şey gördü, haddinden fazla şey. Gördüklerini annesine, öğretmenlerine ve arkadaşlarına anlattı; gördüklerini sanat eserlerine resmetti.\nGördüğü dünyayı insanların önüne sermek istedi ama etrafındaki insanların sayısı azaldı ve bir dünya ondan daha da uzaklaştı.\n\nFakat neden böyleydi? O yalnızca gördüklerini kaydetmişti.\nPickman anlayamıyordu.\n\nKederli Pickman aynanın karşısında durdu.\nSivri, dişli çenesiyle kendisine sırıtan bir hortlak gördü.\n\n\"Gerçeğe şahit olmaktan daha önemli hiçbir şey yoktur. Delilik, kaos, açgözlülük...\nGörmek istiyor musun, Pickman?\"\n\nAydınlanmış Pickman ona gülümsedi ve aynanın içine adım attı.\n\nO sadece gerçekliğin en uç deliliğine kendi gözleriyle şahit olmak ve bunu tuvaline sadakatle aktarmak istiyordu.\n\nO ne insandır ne de hortlak.\n\nO sadece Pickman'dir, realist ressam."
   },
   CollectionHall_127168_Title = {
     Text = "Gerçekçilik Paradoksu"
@@ -2093,7 +2121,7 @@ local Text_CollectionHall = readonly({
     Text = "Panlong İmparatorluğu"
   },
   CollectionHall_129601_Desc = {
-    Text = "Uzak, tenha bir adada yaşayan neşeli ve son derece enerjik bir kız.\t\nCanlı kişiliği ve doğuştan gelen canavar gücü nedeniyle, birçok kişi onunla ilk tanıştığında aşırı coşkulu samimiyetine alışmakta zorlanır. Ancak onunla biraz vakit geçirirlerse, aslında sadece başkalarına mümkün olduğunca yardım etmek istediğini fark ederler.\t\nBazen yardım etme yöntemleri... alışılmadıktır, ama sonuçlara bakılırsa çoğu zaman sorunları çözmeyi başarır—herhalde?\t\nKısıtlamaları kaldırıldığında gücünün kontrolünü kaybeder ve laboratuvarda sık sık patlamalara neden olur.\t\nDüzgün bir eğitim almamış olması nedeniyle Vortice, kendini anlatabilmek için çoğu zaman uzun süre el kol hareketleri yapmak zorunda kalır. Tabii ki karşısındakilerin aynı şekilde jest yapmasına gerek yoktur—olağanüstü sezgisi genellikle bu boşluğu gayet iyi doldurur.\t\nNautila ve Koruyucu ile çok yakındır. Kendisinin söylediğine göre, üçü bir zamanlar birlikte maceraya çıkmak için bir anlaşma yapmıştır. Ancak Nautila bunu hiç hatırlamaz, Koruyucu ise o deneyim hakkında tek kelime etmeyi reddeder.\t\nAra sıra yanında Mythag şapkası takan bir deniz samuru görülebilir. Ona \"Coalsie II\" der. Bu samur her ortaya çıktığında, yapılması gereken bazı görevler gizemli bir şekilde iz bırakmadan ortadan kaybolur."
+    Text = "<Title:Giriş>\nUzak, tenha bir adada yaşayan neşeli ve son derece enerjik bir kız.\t\nCanlı kişiliği ve doğuştan gelen canavar gücü nedeniyle, birçok kişi onunla ilk tanıştığında aşırı coşkulu samimiyetine alışmakta zorlanır. Ancak onunla biraz vakit geçirirlerse, aslında sadece başkalarına mümkün olduğunca yardım etmek istediğini fark ederler.\t\nBazen yardım etme yöntemleri... alışılmadıktır, ama sonuçlara bakılırsa çoğu zaman sorunları çözmeyi başarır—herhalde?\t\nKısıtlamaları kaldırıldığında gücünün kontrolünü kaybeder ve laboratuvarda sık sık patlamalara neden olur.\t\nDüzgün bir eğitim almamış olması nedeniyle Vortice, kendini anlatabilmek için çoğu zaman uzun süre el kol hareketleri yapmak zorunda kalır. Tabii ki karşısındakilerin aynı şekilde jest yapmasına gerek yoktur—olağanüstü sezgisi genellikle bu boşluğu gayet iyi doldurur.\t\nNautila ve Koruyucu ile çok yakındır. Kendisinin söylediğine göre, üçü bir zamanlar birlikte maceraya çıkmak için bir anlaşma yapmıştır. Ancak Nautila bunu hiç hatırlamaz, Koruyucu ise o deneyim hakkında tek kelime etmeyi reddeder.\t\nAra sıra yanında Mythag şapkası takan bir deniz samuru görülebilir. Ona \"Coalsie II\" der. Bu samur her ortaya çıktığında, yapılması gereken bazı görevler gizemli bir şekilde iz bırakmadan ortadan kaybolur."
   },
   CollectionHall_129601_LockTip = {
     Text = "\"Vortice\" yi Uyandır"
@@ -2133,7 +2161,7 @@ local Text_CollectionHall = readonly({
     Text = "Arachne, bilinen bir beyhudeliğin gölgesinde çalışıp duruyordu.\nGün be gün çıkrığı çevirdi; o uçsuz bucaksız, zamansız ağa insanların sevinçlerini ve kederlerini, imparatorlukların şanını ve yıkımını, şiirin ve aşkın geçici kıvılcımını dokudu.\nUstalıkla işledi—titiz, ölçülü ve nazik.\n\"Sapkın\" iplikleri ayıkladı, \"doğru\" olanları kurtardı. Böylece nesil nesil çürümeden filizlendi; uygarlık uygarlık küllerin arasından doğarak kendini yeniden yazdı.\nAma bir zamanlar dokumacılığın tutuşturduğu sevinç, kemiklerine işlemiş yorgunluk ve son kalan şefkatinin tamamı—hepsi çoktan solmuş, emeğinin durmak bilmeyen dönüşü altında un ufak olmuştu.\nKendi kırılganlığını kesip atmıştı. Geriye yalnızca irade kaldı; berrak ve soğuk—ki her kararı görevden doğsun, asla zaaftan değil.\nAncak asıl trajedi, emeğin kendisinde değil, onun kendi acımasız berraklığında yatıyordu. Biliyordu ki ne kadar sadakatle onarıp dokusa da, dünya eninde sonunda sessiz boşluğun çekimine yenik düşecekti.\nUygarlıklar, kaçınılmaz ve yaklaşan gelgitin önündeki kumdan kalelerden ibaretti.\nAdanmışlığı, boş bir tiyatro için sahnelenen görkemli bir gösteriydi; hiçbir şeyin ve hiç kimsenin asla karşılık vermeyeceği bir nöbet.\n\"Kader bizi çoktan sonsuz yalnızlığa mahkûm etti—neden bu denli acımasız bir cezaya katlanmalıyız?\"\n\"Parçala, yok et… ve bu eziyetten kurtulursun…\"\nGözlerini indirdi, o başıbozuk düşünceleri usulca budadı, sonra bir kez daha işine eğildi: dokumak, ayakta tutmak, acı çekmek, katlanmak...\nTüm beyhude mücadeleler ve tüm çözümsüz kaderler çoktan bu ağa dokunmuştu.\nVe orada, ağın tam merkezinde, kendini gördü."
   },
   CollectionHall_130221_Title = {
-    Text = "Ebedi Örülen Ağ"
+    Text = "Ebedi Örgü"
   },
   CollectionHall_131000_LockTip = {
     Text = "Etkinliği Tamamla: \"Moskstraumen’in Çağrısı: Vortice ve Deniz\""
@@ -2157,7 +2185,7 @@ local Text_CollectionHall = readonly({
     Text = "Bir düşüneyim... bugün size hangi hikâyeyi eğirsem?\nAh, buldum. Küçük hanımlara ve beyefendilere bir masal...\n<Italic:\"Gece yarısı çanı vururken suçunu anma sakın, yoksa incittiğin ruhlar başlar tırmanmaya yakını.\">"
   },
   CollectionHall_131664_LockTip = {
-    Text = "Kişilik Derinleşmesi’ni Tamamlandı: \"Yelpazenin Ardındaki Fısıltılar\""
+    Text = "Gezinti’yi Temizle: \"Yelpazenin Ardındaki Fısıltılar\""
   },
   CollectionHall_131664_Title = {
     Text = "Rüyasız Diyar'dan Tuhaf Öyküler"
@@ -2166,7 +2194,7 @@ local Text_CollectionHall = readonly({
     Text = "Eğer gece yarısı söyleşisinde bir Tilki ile bir Ruh’a rastlarsan: yüzünü ört, kulaklarını kapa ve onlara saygılı bir mesafeden bak."
   },
   CollectionHall_131665_LockTip = {
-    Text = "Kişilik Derinleşmesi’ni Tamamlandı: \"Yelpazenin Ardındaki Fısıltılar\""
+    Text = "Gezinti’yi Temizle: \"Yelpazenin Ardındaki Fısıltılar\""
   },
   CollectionHall_131665_Title = {
     Text = "Tilki ile Hayaletin Söyleşisi"
@@ -2175,7 +2203,7 @@ local Text_CollectionHall = readonly({
     Text = "Hikâyemize devam edelim: o beyefendi, başsız bir sinek gibi bocalarken, kendi sonunu bile bilmiyordu. Yapılacak tek şey vardı: onu... saygılarını sunması için Fengdu’ya bırakmak ve ölülerin makamı olan Luo Dağı’nda dinlenmeye göndermek."
   },
   CollectionHall_131666_LockTip = {
-    Text = "Kişilik Derinleşmesi’ni Tamamlandı: \"Yelpazenin Ardındaki Fısıltılar\""
+    Text = "Gezinti’yi Temizle: \"Yelpazenin Ardındaki Fısıltılar\""
   },
   CollectionHall_131666_Title = {
     Text = "Luo Dağı'na"
@@ -2184,7 +2212,7 @@ local Text_CollectionHall = readonly({
     Text = "Uğurlu saat yaklaşıyor. Tabutu mühürlerinden arındır, kefeni kaldır—ve büyük dirilişe tanık ol."
   },
   CollectionHall_131667_LockTip = {
-    Text = "Kişilik Derinleşmesi’ni Tamamlandı: \"Yelpazenin Ardındaki Fısıltılar\""
+    Text = "Gezinti’yi Temizle: \"Yelpazenin Ardındaki Fısıltılar\""
   },
   CollectionHall_131667_Title = {
     Text = "Ruhun Dönüşü"
@@ -2193,7 +2221,7 @@ local Text_CollectionHall = readonly({
     Text = "Eski ve tuhaf, tuhaf ve eski! Ölü eş, gece yarısı küfünden sürünerek gelir.\nO vefasız zampara, ne cüretkâr, ne zalim—Onu da atarız kazana, kaynaya kaynaya erisin.\nŞekilsiz Tanrıçamız duyar onun çığlığını, Yüzünü yüzer, onu Tükenme’ye sürer!\nGöğsünü yarar, kemiğini alırız; Hanımımızın tahtının önüne sereriz."
   },
   CollectionHall_131668_LockTip = {
-    Text = "Kişilik Derinleşmesi’ni Tamamlandı: \"Yelpazenin Ardındaki Fısıltılar\""
+    Text = "Gezinti’yi Temizle: \"Yelpazenin Ardındaki Fısıltılar\""
   },
   CollectionHall_131668_Title = {
     Text = "Obsidyen Anaerkil"
@@ -2202,7 +2230,7 @@ local Text_CollectionHall = readonly({
     Text = "En fazla, sen kesersin ve o boğazlar; Sarı Pınarlar’a yazgılı bir âşıklar çifti. \nSükûnet, sükûnet—bırak ağıtların dinlensin."
   },
   CollectionHall_131669_LockTip = {
-    Text = "Kişilik Derinleşmesi’ni Tamamlandı: \"Yelpazenin Ardındaki Fısıltılar\""
+    Text = "Gezinti’yi Temizle: \"Yelpazenin Ardındaki Fısıltılar\""
   },
   CollectionHall_131669_Title = {
     Text = "İnci Çiği"
@@ -2211,14 +2239,14 @@ local Text_CollectionHall = readonly({
     Text = "Yatma vaktindeki hikâyeyi sevdin mi, küçük Yasemin’im?"
   },
   CollectionHall_131670_LockTip = {
-    Text = "Kişilik Derinleşmesi’ni Tamamlandı: \"Yelpazenin Ardındaki Fısıltılar\""
+    Text = "Gezinti’yi Temizle: \"Yelpazenin Ardındaki Fısıltılar\""
   },
   CollectionHall_131670_Title = {Text = "Ah!"},
   CollectionHall_131671_Desc = {
     Text = "Bu dünyadaki en ince şeyler asla sağlam değildir. Her şey acılık, her şey keder... derin bir can sıkıntısının ebediyeti."
   },
   CollectionHall_131671_LockTip = {
-    Text = "Kişilik Derinleşmesi’ni Tamamlandı: \"Yelpazenin Ardındaki Fısıltılar\""
+    Text = "Gezinti’yi Temizle: \"Yelpazenin Ardındaki Fısıltılar\""
   },
   CollectionHall_131671_Title = {
     Text = "Camın Ağıdı"
@@ -2227,12 +2255,14 @@ local Text_CollectionHall = readonly({
     Text = "O. <Italic:O.> O. O. O. <Italic:O.> <Italic:O.> <Italic:O.> <Italic:O.> O. O. Anne. <Italic:Muma.> Güzel gözler. Anne. Anne. Anne. <Italic:Muma.> <Italic:Muma.> <Italic:Muma.> Anne. A@3ne. O. <Italic:O.> <Italic:O.> O. @2e. O@1. O@1. @3"
   },
   CollectionHall_131672_LockTip = {
-    Text = "Kişilik Derinleşmesi’ni Tamamlandı: \"Yelpazenin Ardındaki Fısıltılar\""
+    Text = "Gezinti’yi Temizle: \"Yelpazenin Ardındaki Fısıltılar\""
   },
   CollectionHall_131672_Title = {
     Text = "Onun @2 Gözü@1"
   },
-  CollectionHall_131790_Title = {Text = "İhtiras"},
+  CollectionHall_131790_Title = {
+    Text = "Kıyı Artık Yok"
+  },
   CollectionHall_132222_Desc = {
     Text = "Dilek gerçekten yerine gelseydi, Pontos ayrılığın gelmeden önce bir selam vermesini isterdi.\nAnnesi ve babası sessiz sedasız ortadan kayboldu; sakin bir öğleden sonra, ablası Leisha bir insan çekişli araba tuttu, ardından uzun uzun, o zamanlar henüz tanımadığı demir canavar geldi; dizel kokusu ve gürültü içinde o küçük kıyı kasabasına ulaştı.\nEbeveynlerinin nereye gittiğine dair Leisha tek kelime etmedi; şiddetli bir tartışmanın ardından Pontos, tuzlu ve balık kokan limana daldı.\nGözleri çok geniş aralıklı deniz halkı, insan gücünün ulaşamayacağı derinliklerden gelen tuhaf şekilli balıklar satıyordu.\n\"Hey, uzak dur, bu balıklar onları yakalayan şeyler gibi Lanet'e bulaşmış olabilir.\"\nYoldan geçenler sesini kıstı; kimse bu yeni gelen yakışıklı genci çamura batırmak istemiyordu.\nPontos alışkanlıkla karşısındakine güldümsedi; ama gözleri farkında olmadan o kasvetli ve çürümüş yapay yeme takıldı — ağzı sonuna kadar açık, keskin dişlerle dolu, çirkin, Bükülmüş, gösterişli; hayalindeki bir ses bu ölü nesnenin tüm yaşamını anlattı.\nKaranlık, ışıksız denizin dibinde o baştan çıkarır, yağma eder, her yolu mubah sayardı; bedeni sağlam bir kafesti, yavrularını, sevdiklerini, düşmanlarını ve avlarını içinde hapsederdi.\nYaşamındaki güzel şeyler bir an içinde geçip gitmesi gerekirken, o hepsini tutmuştu; onlar bedenini taşıyıcı olarak kullanır, birbirine sıkıca sarılır, asla Ayrılık yaşamazlardı.\nPontos başını şiddetle silkti; kulağında çınlayan keskin uğultu içinde dehşetle etrafa baktı.\nSes gelgit gibi çekildi; her şeyi bir anlık dalgınlık olarak değerlendirdi, kendi sinirliğiyle içinden alay etti.\nSonra farkında olmadan belirlenen Kader'in içine düştü."
   },
@@ -2255,7 +2285,7 @@ local Text_CollectionHall = readonly({
     Text = "Girdabın çekirdeği soğuk, sessiz ve yalnızdır. \nIşığın bile delemediği karanlık bir gelgittir."
   },
   CollectionHall_133768_LockTip = {
-    Text = "Psişe Derindalışı Tamamlama \"Artık Kıyı Yok\""
+    Text = "Zihin Derin Dalışı \"Artık Kıyı Yok\"u Tamamla"
   },
   CollectionHall_133768_Title = {
     Text = "Girdaptaki Karanlık Gelgitler"
@@ -2264,14 +2294,14 @@ local Text_CollectionHall = readonly({
     Text = "Batıyor. Batıyor. Batıyor.\nZifiri karanlık girdabın içine batıyor.\nBunun bedeli olarak, bir daha asla tek bir kril bile yutamayacak."
   },
   CollectionHall_133769_LockTip = {
-    Text = "Psişe Derindalışı Tamamlama \"Artık Kıyı Yok\""
+    Text = "Zihin Derin Dalışı \"Artık Kıyı Yok\"u Tamamla"
   },
   CollectionHall_133769_Title = {Text = "Batış"},
   CollectionHall_133770_Desc = {
     Text = "Merhaba yolcular!\nBahar Festivali yaklaşıyor! Bu neşeli kavuşma ve yeni başlangıçlar mevsiminde, tüm ekibimiz uzun yolculuklarla eve dönen yorgun gezginlere en içten dileklerini sunuyor:\n\nSize mutlu bir Bahar Festivali, neşeli aile buluşmaları, hızlı bir yolculuk ve en iyisi dileriz! <(￣︶￣)↗[GO!]"
   },
   CollectionHall_133770_LockTip = {
-    Text = "Özel Görev Kayıtları \"Bahar Festivali Ekspresi\"ni Tamamlandı"
+    Text = "Özel Görev Kayıtları \"Bahar Festivali Ekspresi\"ni Temizle"
   },
   CollectionHall_133770_Title = {
     Text = "Telaşlı · Gökyüzü Rayı"
@@ -2280,7 +2310,7 @@ local Text_CollectionHall = readonly({
     Text = "Değerli yolcularımız, üzülerek bildiririz ki kondüktörün ruh hali nedeniyle bu ekspres, burada planlanmamış bir durak yapacaktır. Karşılıklı katliam sona erdiğinde kesin kalkış saati anons sistemi üzerinden duyurulacaktır.\nBu durak süresince klima, aydınlatma ve tuvaletler tam kapasite hizmet vermeye devam edecektir. Katliam ihtiyaçlarınıza göre bunları kendi takdirinizde kullanabilirsiniz; tehlikede olmama durumundan kaçınmak adına.\nNeticede neşeli ekspresi'nin tek görevi tüm yolcularımıza kahkaha getirmektir! ~(￣▽￣~)(~￣▽￣)~"
   },
   CollectionHall_133771_LockTip = {
-    Text = "Özel Görev Kayıtları \"Bahar Festivali Ekspresi\"ni Tamamlandı"
+    Text = "Özel Görev Kayıtları \"Bahar Festivali Ekspresi\"ni Temizle"
   },
   CollectionHall_133771_Title = {
     Text = "Acil Durak!"
@@ -2289,7 +2319,7 @@ local Text_CollectionHall = readonly({
     Text = "Dikkatinizi rica ederiz: Bir sonraki istasyon Panlong İmparatorluğu'dur. Panlong'da inecek yolcuların <Italic:Ne Güzel Bir Yasemin Çiçeği> için ses tekniklerini tazelemiş olmaları şiddetle tavsiye edilir.\nÇünkü... nasıl olsa bu trenden hiç inemeyeceksiniz ki~ φ(≧ω≦*)♪"
   },
   CollectionHall_133772_LockTip = {
-    Text = "Özel Görev Kayıtları \"Bahar Festivali Ekspresi\"ni Tamamlandı"
+    Text = "Özel Görev Kayıtları \"Bahar Festivali Ekspresi\"ni Temizle"
   },
   CollectionHall_133772_Title = {
     Text = "<Italic:Ne Güzel Bir Yasemin Çiçeği>"
@@ -2298,7 +2328,7 @@ local Text_CollectionHall = readonly({
     Text = "Işık denize batar, maviden daha derin bir maviyi aydınlatır."
   },
   CollectionHall_133773_LockTip = {
-    Text = "Psişe Derindalışı Tamamlama \"Artık Kıyı Yok\""
+    Text = "Zihin Derin Dalışı \"Artık Kıyı Yok\"u Tamamla"
   },
   CollectionHall_133773_Title = {
     Text = "Mavi ve Daha Derin Mavi"
@@ -2333,7 +2363,7 @@ local Text_CollectionHall = readonly({
     Text = "Bulutsuların arasında yürüyorsun, meteorların birer birer düşüşüne tanıklık ediyorsun.\nBazıları kızgın, bazıları göz kamaştırıcı, bazıları buz gibi soğuk, bazıları solgun — vedalaşmaya fırsat bile kalmadan, uzun kuyruklarını sürükleyerek gökyüzünden birer birer solup gidiyorlar.\nKülleri avuçlarına alıyorsun, var oluşun izlerini yüreğine kazımak istiyorsun.\nAma o görüntüler sonunda parmaklarının arasından, giderek seyrekleşen hafızandan süzülüp sonsuz uzay-zamana dağılıyor.\nMeğer sen de sayısız yıldız yağmurunun içindeki bir tanesiymiş sin.\nAma durmayacaksın. Yürümeye devam edeceksin, uzun sönüşün içinden geçerek, bir sonraki çağa dek.\nGökyüzü yıldızlarla dolana dek."
   },
   CollectionHall_140337_Title = {
-    Text = "Yıldızlara Doğru"
+    Text = "Ex Stellaris"
   },
   CollectionHall_140428_LockTip = {
     Text = "Soruşturma Operasyonu Yıldız Hükümranlığı 5-1'de açılabilir"
@@ -2385,7 +2415,7 @@ local Text_CollectionHall = readonly({
     Text = "Çoklu Evren Bağlantısı \"Unutulmuş Aşk Tohumları\"nı Temizle"
   },
   CollectionHall_142156_Title = {
-    Text = "忘却の彼方"
+    Text = "忘却の彼方(Unutuş Şarkısı-いとうかなこ Ver.)"
   },
   CollectionHall_142157_Desc = {
     Text = "Anılar Göz Kırpar ve iç içe geçer, sonun gerçekliği belirsizleşir.\nAma bu gerçekten önemli mi?\nNe de olsa, her hikâye sevgiyle başlamak zorunda değildir; ama hepsi ölümle son bulacaktır."
@@ -2480,7 +2510,7 @@ local Text_CollectionHall = readonly({
     Text = "Yas çanları çalmaya başladı, hain en Delilik dolu gösteriyi sunuyor.\nSayısız iplikler, nasıl bir son dokuyacak —\nSen karar ver."
   },
   CollectionHall_143468_LockTip = {
-    Text = "Operasyon·Zor Yıldız Hükümranlığı 5-11'i tamamlayarak kilidi aç"
+    Text = "Yıldız Hükümranlığı 5-11'i Zor'da Tamamla"
   },
   CollectionHall_143468_Title = {
     Text = "Birlikte Örülen Son"
@@ -2489,7 +2519,7 @@ local Text_CollectionHall = readonly({
     Text = "Gel hadi, gel hadi, Herkes seni bekliyor.\nUzun koridorlardan geç, ebedi sahneye adım at.\nSen bu oyunun tek başrolü değil misin?"
   },
   CollectionHall_143469_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143469_Title = {
     Text = "Sonsuz Sarmal"
@@ -2498,7 +2528,7 @@ local Text_CollectionHall = readonly({
     Text = "Hep birlikte şarkı söylediler, her biri üzerine düşeni yaptı.\nAma hepsi Ona'ydı.\nBu, Ona'ya ait, hiç Perde Kapanmayan tek kişilik oyundu."
   },
   CollectionHall_143470_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143470_Title = {
     Text = "Tek Kişilik Oyun"
@@ -2507,7 +2537,7 @@ local Text_CollectionHall = readonly({
     Text = "Act I: İplik Eğirme\nAct II: Ölçme\nAct III: Kesme\nBöyle sürüp gider, böyle sürüp gider......"
   },
   CollectionHall_143471_LockTip = {
-    Text = "Operasyon·Zor Yıldız Hükümranlığı 5-11'i tamamlayarak kilidi aç"
+    Text = "Yıldız Hükümranlığı 5-11'i Zor'da Tamamla"
   },
   CollectionHall_143471_Title = {
     Text = "Üç Perdelik Oyun"
@@ -2516,7 +2546,7 @@ local Text_CollectionHall = readonly({
     Text = "Sıradan bir sokak köşesinde ateş açan Şevkli bir gençten ibaretti.\nEn azından o an, Herkes böyle düşünüyordu."
   },
   CollectionHall_143472_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143472_Title = {
     Text = "Savaş Ateşinin [Önsöz]ü"
@@ -2525,7 +2555,7 @@ local Text_CollectionHall = readonly({
     Text = "Gıcır, gıcır.\nKader, çarkın durmaksızın dönüyor.\nYoksulluğu da gücü de buz gibi Çözülüşe uğratıyorsun.\nKendini örtüyor, yüzünü gizliyorsun,\nAma yine de bana parlıyorsun......"
   },
   CollectionHall_143473_LockTip = {
-    Text = "Operasyon·Zor Yıldız Hükümranlığı 5-11'i tamamlayarak kilidi aç"
+    Text = "Yıldız Hükümranlığı 5-11'i Zor'da Tamamla"
   },
   CollectionHall_143473_Title = {
     Text = "Kader, Ne Kadar Acımasızsın"
@@ -2534,7 +2564,7 @@ local Text_CollectionHall = readonly({
     Text = "Elveda, son melodinin içinde.\nElveda, Kaderin bakışları altında.\nHikâyenin kahramanı, yeni bir yolculuğa adım atacak."
   },
   CollectionHall_143474_LockTip = {
-    Text = "Operasyon·Zor Yıldız Hükümranlığı 5-11'i tamamlayarak kilidi aç"
+    Text = "Yıldız Hükümranlığı 5-11'i Zor'da Tamamla"
   },
   CollectionHall_143474_Title = {
     Text = "Ve Ben Hâlâ Şarkı Söylüyorum"
@@ -2543,7 +2573,7 @@ local Text_CollectionHall = readonly({
     Text = "Sevgilim, hadi içkinin verdiği neşeyle bir dans daha yapalım."
   },
   CollectionHall_143475_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143475_Title = {
     Text = "Sarhoş Lezzet Balosu"
@@ -2552,7 +2582,7 @@ local Text_CollectionHall = readonly({
     Text = "Seyirciler ayrılık için gözyaşı döküyor, Kavuşma için de gözyaşı döküyor.\nSahnenin ortasındaki mahkumlar da birbirleri için alkış sunmalı."
   },
   CollectionHall_143476_LockTip = {
-    Text = "Operasyon·Zor Yıldız Hükümranlığı 5-11'i tamamlayarak kilidi aç"
+    Text = "Yıldız Hükümranlığı 5-11'i Zor'da Tamamla"
   },
   CollectionHall_143476_Title = {
     Text = "Mahkum Perde İndiriyor"
@@ -2561,7 +2591,7 @@ local Text_CollectionHall = readonly({
     Text = "İnsanlar bir savaşı Bir Silahın Çığlığı'na bağlamayı sever.\nAma Kader güler; bu, tüm insanlığın kendini kandırmasıdır."
   },
   CollectionHall_143477_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143477_Title = {
     Text = "Kelebek Kanat Çırparken"
@@ -2570,7 +2600,7 @@ local Text_CollectionHall = readonly({
     Text = "Epilogu olmayan bir gösteri tamamlanmış sayılmaz.\nDiyalogları biraz değiştir, dekoru ayarla, oyuncuları değiştir — her geri dönüş, yepyeni bir perde."
   },
   CollectionHall_143478_LockTip = {
-    Text = "Operasyon·Zor Yıldız Hükümranlığı 5-11'i tamamlayarak kilidi aç"
+    Text = "Yıldız Hükümranlığı 5-11'i Zor'da Tamamla"
   },
   CollectionHall_143478_Title = {
     Text = "Geri Dönüş Varyasyonu"
@@ -2579,7 +2609,7 @@ local Text_CollectionHall = readonly({
     Text = "Kalem beyaz kâğıt üzerinde uçar, sözcüklerin peşinden koşar; sözcükler ise çoktan belirlenmiş sona uzanır.\nHepsi, her kitabı açmandan önce gerçekleşmişti."
   },
   CollectionHall_143479_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143479_Title = {
     Text = "Belirlenecek Olan, Belirlenmiş Olan"
@@ -2588,14 +2618,14 @@ local Text_CollectionHall = readonly({
     Text = "Biraz acı likör, 20 ml tatlı vermut, biraz sherry şarabı, buz doldurup karıştırın — bu hem nefis bir aperatif, hem de beş yüz kez sahnelenen bir oyundur."
   },
   CollectionHall_143480_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143480_Title = {Text = "Adonis"},
   CollectionHall_143481_Desc = {
     Text = "Kaderi palyaço olarak görürsen, Kader seni köleleştiremez.\nO'nu hiç dinmeyen kahkahalarla karşıla, birlikte O'nun adını çağıralım —\nHaz."
   },
   CollectionHall_143481_LockTip = {
-    Text = "Operasyon·Zor Yıldız Hükümranlığı 5-11'i tamamlayarak kilidi aç"
+    Text = "Yıldız Hükümranlığı 5-11'i Zor'da Tamamla"
   },
   CollectionHall_143481_Title = {
     Text = "Soytarının Gelişi"
@@ -2604,7 +2634,7 @@ local Text_CollectionHall = readonly({
     Text = "\"Senden nefret ediyorum, kendi Kozana girip mahkum olduğun için nefret ediyorum, Çaresiz kaldığın için nefret ediyorum, kendini terk ettiğin için nefret ediyorum.\"\n\"......Ama bu nefret beni de yakıyor, çünkü, seni de seviyorum.\""
   },
   CollectionHall_143482_LockTip = {
-    Text = "Operasyon·Zor Yıldız Hükümranlığı 5-11'i tamamlayarak kilidi aç"
+    Text = "Yıldız Hükümranlığı 5-11'i Zor'da Tamamla"
   },
   CollectionHall_143482_Title = {
     Text = "İntikam Ruhunun Ağıtı"
@@ -2613,7 +2643,7 @@ local Text_CollectionHall = readonly({
     Text = "Dünya sana sayısız seçenek sunar, ama hepsi aynı noktada birleşir — adı Yıkım, adı son."
   },
   CollectionHall_143483_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143483_Title = {
     Text = "Dünyanın Kopyası"
@@ -2622,7 +2652,7 @@ local Text_CollectionHall = readonly({
     Text = "Perde iner kalkar, oyunlar değişir, o hâlâ tiyatroda — o hem oyun yazarı, hem Seyirciler, hem de oyuncudur.\nEy kaderin hanımefendisi, bu kadar zalimsin, sonsuza dek sessizsin, peki neden gözyaşı döküyorsun?"
   },
   CollectionHall_143484_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143484_Title = {
     Text = "Kader Tarafından Örülmüş Oyun"
@@ -2631,7 +2661,7 @@ local Text_CollectionHall = readonly({
     Text = "Eğer Yıkım eninde sonunda kaçınılmazsa, Kader'in ağını yırtmak gerçek Kefaret'i getirir mi?\nHiç kimse yanıt veremez, hiçbir tanrı yanıt veremez.\nAma en azından, sonsuz acılar da beraberinde yok olacak."
   },
   CollectionHall_143485_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143485_Title = {
     Text = "Tanrıya Meydan Okuyan Gösteri"
@@ -2640,7 +2670,7 @@ local Text_CollectionHall = readonly({
     Text = "Dünyada yürüyen, son derece gerçek ve özgür görünen o yüzler, sahnenin sabit aksesuarlarından başka bir şey değildir.\nHer hareket, her eylem, Kader'in ipleriyle yönlendirilir."
   },
   CollectionHall_143486_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143486_Title = {
     Text = "Tüm Varlıkların İpleri"
@@ -2649,7 +2679,7 @@ local Text_CollectionHall = readonly({
     Text = "Rüya bittikten sonra her şey yok olacak, tamamen Unutuş'a gömülecek — konak, çiçek bahçesi, türküler, tablolar......\nO, var olmayan bir Bahar'dı."
   },
   CollectionHall_143487_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143487_Title = {
     Text = "Baharı Örgüleyen Hayal"
@@ -2658,7 +2688,7 @@ local Text_CollectionHall = readonly({
     Text = "Yaylılar Xu Xu yükselir, Hizmetçi ilahi söyler.\nPerde arkasındaki kişi sahneye çıkar, sana reverans yapar ve seni bu belirlenmiş kaderin tanığı olmaya davet eder."
   },
   CollectionHall_143488_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143488_Title = {
     Text = "Kara Peçesini Kaldır"
@@ -2667,7 +2697,7 @@ local Text_CollectionHall = readonly({
     Text = "Bu, bir ömürde yalnızca bir kez sergilenebilecek bir doğaçlama danstır.\nAma farketmez; Tahnit olmak suretiyle sonsuza dek donup kalma şerefine erişecek."
   },
   CollectionHall_143489_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143489_Title = {
     Text = "Dans Tiyatrosu: \"Kuğunun Ölümü\""
@@ -2676,7 +2706,7 @@ local Text_CollectionHall = readonly({
     Text = "Perde açılır, saçma karakterler birbiri ardına sahneye çıkar.\nOnlar şarkı söyler, onlar dans eder; Kader çökmeden önce, sonuç çoktan yazılmış olsa da, oyunu sahneye taşımakta kararlıdırlar."
   },
   CollectionHall_143490_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143490_Title = {
     Text = "Perde Açılışının İkili Şarkısı"
@@ -2685,7 +2715,7 @@ local Text_CollectionHall = readonly({
     Text = "Her şeyin doğru yolda ilerlemesi için, bazı şeylerin ayıklanması ve bir kenara bırakılması gerekir.\nSeçilmemiş varlıkların tamamı kapkaranlık bir uçuruma düşer; onların feryatları ve Azarlamaları sonunda kimse tarafından duyulmaz."
   },
   CollectionHall_143491_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143491_Title = {
     Text = "Terk Edilmiş \"Ben\""
@@ -2694,7 +2724,7 @@ local Text_CollectionHall = readonly({
     Text = "Böyle ölmek ne güzel. diye düşündü Ona."
   },
   CollectionHall_143492_LockTip = {
-    Text = "Operasyon Yıldız Hükümranlığı 5-16'yı tamamlayarak aç"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   CollectionHall_143492_Title = {
     Text = "En Güzel Bedel"
@@ -2733,7 +2763,7 @@ local Text_CollectionHall = readonly({
     Text = "Güneş gelgitin altına kaymış, son ışık ipliği onun ardında örtülmüştür.\nŞafak ve alacakaranlık bir sonraki nefeste yer değiştirecek ve o buradaki her şeyi olduğu gibi tutacak."
   },
   CollectionHall_144450_LockTip = {
-    Text = "\"Ebwynnos Evermore\" Gezintisini Zor zorlukta tamamla"
+    Text = "\"Ebwynnos Evermore\" Gezintisini Zor zorlukta temizle"
   },
   CollectionHall_144450_Title = {
     Text = "Batan Güneş"
@@ -2758,7 +2788,7 @@ local Text_CollectionHall = readonly({
     Text = "Sığ balıklar için denizi terk etmek, yalnızca boğulmayı bilmek demektir."
   },
   CollectionHall_144453_LockTip = {
-    Text = "\"Ebwynnos Evermore\" Gezintisini Zor zorlukta tamamla"
+    Text = "\"Ebwynnos Evermore\" Gezintisini Zor zorlukta temizle"
   },
   CollectionHall_144453_Title = {
     Text = "Denizde Mahsur"
@@ -2776,7 +2806,7 @@ local Text_CollectionHall = readonly({
     Text = "Bu geçici dans, zamanın ırmağında ebedi olsun.\nGelecek Bahar Festivali gecesi, ay ışığının altında yeniden buluşacağız.\n*<Italic:Baba ve kız... ne kadar dokunaklı>. (ノへ￣、)"
   },
   CollectionHall_144476_LockTip = {
-    Text = "Özel Görev Kayıtları \"Bahar Festivali Ekspresi\"ni Tamamlandı"
+    Text = "Özel Görev Kayıtları \"Bahar Festivali Ekspresi\"ni Temizle"
   },
   CollectionHall_144476_Title = {
     Text = "Bahar Festivali Havai Fişekleri"
@@ -2794,7 +2824,7 @@ local Text_CollectionHall = readonly({
     Text = "Göksel Yıkım"
   },
   CollectionHall_146400_Desc = {
-    Text = "Astral Cetus'un ilkel öfkesini bastıramayan kadim tanrı, ruhunu bedeninden ayırdı. Böylece O'nun iradesi çorak topraklara düştü ve Lotan: Cetarchon adında bir savaşçı olarak bedenleşti.\nDoğası gereği savaşçı olan o, mutlak gücü aramanın tek içgüdüsü ve onuru olduğuna inanırdı. Astral Cetus'un sınavına girdi ve O'nunla bir pakt kurdu. Ardından gücünün zirvesinde, kendi ustasını büyük kılıcıyla devirdi ve yıldız yutan devin gücünü kendine mal etti.\nKeskin balina kemikleri bedenini deldi; karanlık kemik zırh onu sardı. Bir zamanlar evreni yansıtan o gözler artık yalnızca düşmanlarına yönelik soğuk bir bakış taşıyor.\nYıkımdan zevk almaz; anlamsız katliama tenezzül etmez. Yalnızca daha heyecan verici düşmanlar ve giderek büyüyen bir güç arzular.\nEn saf savaşçı, yıldızlı evrende güçlülerin gölgelerini avlar — ta ki hepsi onun kılıcının altında yere düşene ve her yol sonuna kadar yürünene dek."
+    Text = "<Title:Giriş>\nAstral Cetus'un ilkel öfkesini bastıramayan kadim tanrı, ruhunu bedeninden ayırdı. Böylece O'nun iradesi çorak topraklara düştü ve Lotan: Cetarchon adında bir savaşçı olarak bedenleşti.\nDoğası gereği savaşçı olan o, mutlak gücü aramanın tek içgüdüsü ve onuru olduğuna inanırdı. Astral Cetus'un sınavına girdi ve O'nunla bir pakt kurdu. Ardından gücünün zirvesinde, kendi ustasını büyük kılıcıyla devirdi ve yıldız yutan devin gücünü kendine mal etti.\nKeskin balina kemikleri bedenini deldi; karanlık kemik zırh onu sardı. Bir zamanlar evreni yansıtan o gözler artık yalnızca düşmanlarına yönelik soğuk bir bakış taşıyor.\nYıkımdan zevk almaz; anlamsız katliama tenezzül etmez. Yalnızca daha heyecan verici düşmanlar ve giderek büyüyen bir güç arzular.\nEn saf savaşçı, yıldızlı evrende güçlülerin gölgelerini avlar — ta ki hepsi onun kılıcının altında yere düşene ve her yol sonuna kadar yürünene dek."
   },
   CollectionHall_146400_LockTip = {
     Text = "Gezinti: \"Cetus Düşene Dek\" Temizle"
@@ -2804,12 +2834,6 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_146412_Title = {
     Text = "Cetus Düşene Dek"
-  },
-  CollectionHall_146867_LockTip = {
-    Text = "Süreli etkinlik \"Geçici Metin\" bölümünün herhangi bir aşamasını tamamlayın"
-  },
-  CollectionHall_146867_Title = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
   CollectionHall_147491_LockTip = {
     Text = "Süreli etkinlik \"Geçici Metin\" bölümünün herhangi bir aşamasını tamamlayın"
@@ -2897,7 +2921,7 @@ local Text_CollectionHall = readonly({
     Text = "Ruh Senkronizasyonu"
   },
   CollectionHall_148140_Desc = {
-    Text = "Kemiğe işleyen rüzgarın estiği karlı bir gecede, yalınayak bir kız ruhunu Beyaz Solucan'a sundu.\nEğer bu kadar değersiz bir şey, başkalarının ömür boyu boşuna özlem duyduğu mutluluğu satın alabiliyorsa, tereddüt edecek hiçbir şey yoktu.\nO günden itibaren ıssız dünyada beyaz bir gölge gibi sürüklendi; yalanlardan tapınaklar ördü, şekerlerden nimetler dövdü, bunları kendisini besleyen adaklarla takas etti.\nO ve Solucan, birbirlerine en uygun çiftti.\nTa ki dağın zirvesinden bir haber gelene dek; her dileği yerine getirebilecek kutsal bir mekânı tüm dünyaya ilan eden bir haber.\nKibrit çakıldı.\nBununla birlikte, karla kaplı dağın tamamını eritecekti."
+    Text = "<Title:Giriş>\nKemiğe işleyen rüzgarın estiği karlı bir gecede, yalınayak bir kız ruhunu Beyaz Solucan'a sundu.\nEğer bu kadar değersiz bir şey, başkalarının ömür boyu boşuna özlem duyduğu mutluluğu satın alabiliyorsa, tereddüt edecek hiçbir şey yoktu.\nO günden itibaren ıssız dünyada beyaz bir gölge gibi sürüklendi; yalanlardan tapınaklar ördü, şekerlerden nimetler dövdü, bunları kendisini besleyen adaklarla takas etti.\nO ve Solucan, birbirlerine en uygun çiftti.\nTa ki dağın zirvesinden bir haber gelene dek; her dileği yerine getirebilecek kutsal bir mekânı tüm dünyaya ilan eden bir haber.\nKibrit çakıldı.\nBununla birlikte, karla kaplı dağın tamamını eritecekti."
   },
   CollectionHall_148140_LockTip = {
     Text = "Yay 2 Bölüm 6'yı Temizle \"Dağ Ziyafet Kurduğunda\""
@@ -2907,14 +2931,23 @@ local Text_CollectionHall = readonly({
   CollectionHall_148163_Title = {
     Text = "Dağ Ziyafet Kurduğunda"
   },
+  CollectionHall_148958_LockTip = {
+    Text = "Etkinliği Temizle: \"İhtişam Solarsa: Kâse Arayışı\""
+  },
+  CollectionHall_148958_Title = {
+    Text = "İhtişam Solarsa: Kâse Arayışı"
+  },
   CollectionHall_149045_Desc = {
     Text = "\"Çelengi tak başına, bu senin madalya töreni, sevgili küçük şövalyem.\"\nPapatyalar ovayı kapladığında, tembel askerler koruma bahanesiyle genci yanlarına alıp buralarda dolaşırdı.\nAkuiten Dükalığı'nın en yaygın çiçeklerinden örülmüş süs, altın saçların üzerine usulca bırakıldı.\n\"Efendim, belki... antrenman yapmalıyız?\"\nGenç böyle dedi, ama itaatkârca beyaz çelengi düzeltti.\nBu küçük bitki, her zaman ışığın içinde yıkanırdı; gencin ülkesinde de umudun simgesiydi.\nGözlerini yeniden açtığında, o parlak görüntüler artık yoktu.\nSavaş atları kişniyordu, düşmanlar küçümseyerek üzerine yığıldı; binlerce asker arasında o yalnız başınaydı.\nSonra, kulakları tırmalayan gürültü aniden kesildi —\nKara bir dalga ruhuna doldu.\nArdından gelen ses, mızrağın eti yırtmasının sesi, kanın fışkırmasının sesi, düşmanların feryatlarının sesiydi.\nO yüzlerdeki küçümseme silinip gitmişti, yerini her yanı kaplayan korku ve geri çekilme almıştı.\nGenç ise mekanik bir şekilde elini kaldırdı, sapladı, çekti, yeniden kaldırdı.\nTa ki son asker yere düşene kadar.\nDuman sayısız yüzü örttü; fatihlerin ve fethedilenlerin kalıntıları yerde yığıldı, artık aralarında hiçbir fark yoktu.\nGölge sırtına yapıştı, alay ederek fısıldadı: \"Devam et. Mızrağını indir, bir kez daha.\"\n\"Koruyucu ile yıkıcı arasında zaten yalnızca ince bir çizgi vardır. Artık seçimini yaptın.\"\nKaranlık gökyüzünü örttü, kan toprağa işledi.\nUzaktaki kırlara baktı — yalnızca kısa bir gecede, orası sonsuza dek eski renklerini yitirmişti.\nRüzgâr gencin elbisesinin eteklerini kaldırdı, şans eseri kalan o çimen parçasının üzerinden de geçti.\nSessiz gecenin içinde, şeytanın bile bilmediği bir köşede, gözlerinin derinliğinde fark edilmesi güç bir saf beyazlık hâlâ duruyordu.\nBu, o ülkenin son papatyasıydı; kimsenin umursamadığı bir yerde sessizce büyüyordu.\nKırmızıya bulanmış, sapı bükülmüş olsa da henüz yere düşmemişti."
   },
   CollectionHall_149045_Title = {
-    Text = "Köken: Ogier"
+    Text = "Daima Güneşe Doğru"
+  },
+  CollectionHall_149758_Title = {
+    Text = "Beş Günlük Hikaye"
   },
   CollectionHall_149759_Desc = {
-    Text = "<Title:Giriş>"
+    Text = "<Title:Giriş>\nOgier, yaşı ve gücünün ülkeyi koruyan bir şövalye olmaya henüz yetmediğini nihayet kabul etti.\nBu dünyada o çok önemli desteği alamamıştı.\nBöylece prensesin iknasıyla babasının topraklarına dönüp sıradan bir soylu delikanlı gibi yaşadı.\n\nSavaş alevleri yükseldiğinde, şövalye kimliğini bir türlü geride bırakamayan Ogier saraya koştu fakat artık çok geçti.\nPrenses en acımasız şekilde canına kıymıştı; tanıdık yoldaşlarından hiçbiri hayatta kalamadı—son ana kadar mevzilerini korumuşlardı.\nDüşman birlikleri çoktan harabeye dönmüş saraya dalıp her yeri yağmalamak istediğinde, öfkesine ve kederine engel olamayarak bedenini o baştan çıkarıcı karanlık güce teslim etmeyi seçti.\nDüşmanlar düzenlerini yeniden kurmaya vakit bulamadan hepsi onun ellerinde can verdi ancak intikamın ardından delikanlı en ufak bir huzur bile hissetmedi.\n\nZifiri karanlık bir gölge bedenini ele geçirdi, ruhunu lekeledi ve o sersemlemiş günlerde pek çok hata yaptı.\n\n—Katletmek, yok etmek, yeminine aykırı ne varsa yapmak... Ta ki bir güneş ışığı onu sonsuz boşluktan uyandırana dek.\n\nBelki de pişman olmak için henüz çok geç değildir.\nMızrağını ve kalkanını yeniden kuşanıp erdemi korumak için savaşma şansı hâlâ var."
   },
   CollectionHall_149759_LockTip = {
     Text = "Uyandırma \"Yemini İnkar Eden·Ogier\" sonrası açılır"
@@ -2934,6 +2967,312 @@ local Text_CollectionHall = readonly({
   CollectionHall_149928_Title = {
     Text = "Karlı Bir Gece"
   },
+  CollectionHall_150428_Desc = {
+    Text = "Vivian bu insanların arasında kendine ait bir yeri olmadığını biliyordu; bunu daha küçücük yaşta anlamıştı. Onların zihinleri fazla yavaş çalışıyor, gereğinden çok fazla şeyi dert ediyorlardı. Kimin kiminle akraba olduğu, bu hafta kimin kiminle konuşmadığı gibi bütün o karmaşık işleri muhtemelen idare edebilirdi ama bunlar dünyadaki en, EN önemsiz şeylerdi.\n\nArada bir, aklına tuhaf bir fikir düşerdi. Dünya kocaman bir kazandı, geri kalan her şey de bir iksirin malzemesiydi. Damıtınca şeref elde ederdin. Dondurunca tarih. İyice karıştırınca aşk. Ve en sonunda, çok uzun zaman sonra, demlediğin şey sonsuz bir acı olurdu.\n\nYoksa neden keyif veren her şey zararlı, elde etmeye değer her ödül de hayal edilemeyecek kadar büyük zahmet gerektiriyor olsun ki?\n\nDünyadaki tek tatlı, güvenilir şey uykuydu; her canlının kazanabileceği en kolay asgari ücret.\n\nBu yüzden Aequidan'ın kadim kutsal tapınağı tarafından seçildiğinde zerre kadar şaşırmadı.\n\nİnsanlarla uğraşmaktan o kadar nefret ediyordu ki Kâhin'in gücünü kullanıp sefalet pişirmesi elbette beklenecek bir şeydi.\n\nİksir ya da Zehir. Bir taraf seç. Sonra, hayatında bir kez, ötekini seçebilirsin.\n\n\"Biliyorsun, bu hayatta bir kez sunulan bir fırsat.\"\n\nKâhin gölgelerin içinden guruldayarak kıkırdadı.\n\nİksir'i seçti.\n\nArtık gücünü onunla paylaşmak zorunda olan Kâhin, öfkeyle vıraklayarak kollarına atıldı.\n\n\"Beni kandırdın! Seni iki yüzlü küçük sahtekâr! İçinde sakladığın o kasvetli yanınla hiç düşünmeden zehri seçmeliydin! Bütün hayatını yasak yollarda gitgide daha derinlere dalarak geçirecek, adı duyulunca insanların kaçıştığı bir cadı olacak, sonra da ruhunu kurtarabilecek tek kişiyle karşılaşıp derinden etkilenecek ve sonunda hayatında bir kez kullanabileceğin fırsatı değerlendirip bir iksir hazırlayarak onu kurtaracaktın.\"\n\n\"Sonra da fırsatın sahte olduğunu söyleyip ikinizi de umutsuzluk içinde ölüme terk edecektim. Olması gereken buydu!\"\n\n\"Yani hangi tarafı seçsem de yalnızca zehir mi hazırlayabilecektim?\"\n\n\"Elbette hayır. Bu gerçek bir anlaşma. Ben bile bozamam.\"\n\n\"Öyleyse... bu, zehir hazırlamak için de gerçekten tek bir şansım olmadığı anlamına mı geliyor?\"\n\nKâhin hiçbir şey söylemedi. Neyse, fırsat hâlâ vardı. Bütün hayatını iksirler hazırlayarak geçirmiş biri, sonunda tek bir damla acıyı damıtmaya karar verdiğinde...\n\nAh, kesinlikle muhteşem bir zehir olurdu."
+  },
+  CollectionHall_150428_Title = {
+    Text = "Kahinin Bilmecesi"
+  },
+  CollectionHall_150831_Desc = {
+    Text = "<Title:Giriş>\nNaraka—Sanskrit dilinde \"Cehennem\" anlamına gelen bir isim.\nSakin, güvenilir ve olağanüstü bir dayanıklılığa sahip olan o, bir zamanlar derin bir güven duyulan bir Sherpa rehberiydi.\nBelirli bir Vekil'in, sıradan ölümlülerin erişemeyeceği efsanevi bir başarıyı gerçekleştirerek insan dünyasının mutlak zirvesine ulaşmasını sağlayan ayaklar onun ayaklarıydı.\nKaotik iblisler ya da yüce göklerin tanrılarıyla kıyaslandığında, doğumu mütevazı, varlığı önemsiz ve zayıflığı göz ardı edilebilir düzeydedir. Bu yüzden, iblislerin var olmadığı bir dünyada bile, kimse onun en derin dileklerini hiç duymamıştır."
+  },
+  CollectionHall_150831_LockTip = {
+    Text = "Yay 2 Bölüm 6'yı Temizle \"Dağ Ziyafet Kurduğunda\""
+  },
+  CollectionHall_150831_Title = {Text = "Naraka"},
+  CollectionHall_150832_Desc = {
+    Text = "<Title:Giriş>\nDağcı kocasıyla birlikte sayısız tehlikeli zirveye tırmanan sıradan bir arkeolog. Nazik ve düşünceli olan sıcaklığı, kış gecesinde bir fincan sıcak çikolata gibi, sayısız yorgun yolcunun kalbini ve ellerini ısıtırdı.\nKocası Everest'in zirvesine ulaşma arayışında kaybolunun ardından, keder sisinde yitip giden sayısız boş gün ve geceye katlandı. Yine de sonunda sevgilisinin kalıntılarını almak için son bir yolculuğa çıkma kararlılığını buldu.\nTarihi anlıyor, cesareti anlıyor, sevgiyi anlıyor ve ne zaman durması gerektiğinin bilgeliğini anlıyor. Hayatının son durağı, kendisi için verdiği bir seçimdir.\nBu yönüyle tanrıları geride bırakmıştır."
+  },
+  CollectionHall_150832_LockTip = {
+    Text = "Yay 2 Bölüm 6'yı Temizle \"Dağ Ziyafet Kurduğunda\""
+  },
+  CollectionHall_150832_Title = {Text = "Evelyn"},
+  CollectionHall_151261_Desc = {
+    Text = "Ey karanlıkta uyuyan, çağrımı duy.\nBir zamanlar bildiğin dünya, Unutuluş denen bir karanlığın kuşatması altında. Sessiz kaos, varlığının her bir izini yutuyor.\nUzak geçmişten, henüz karalar doğmadan öncesinden şu ana kadar—\nBüyük Tufan'dan bu yana geçen üç asrı aşkın süre boyunca, kara dalga her yere ulaştı ve hiçbir şeyi es geçmedi.\nRuhunun üzerinden akıp geçiyor, geride gümüşten parıldayan damlalar bırakıyor.\nOnlar, yol gösteren ışıktır.\nUyanışın için, yol gösterenlerle kurduğun bağ için dua ediyoruz.\nRuhunun ışıltısının medeniyetin temeli olmasını diliyoruz—karanlığın ötesinde ölümsüzlüğe kadar dayanan bir temel.\nGümüş Anahtar bize yol göstersin."
+  },
+  CollectionHall_151261_Title = {
+    Text = "Karanlıktan da karanlık"
+  },
+  CollectionHall_151907_LockTip = {
+    Text = "Etkinliği Temizle: \"Ve Sonra Hiçbiri Kalmadı: Cinayet Gizemi Gecesi\""
+  },
+  CollectionHall_151907_Title = {
+    Text = "Cinayet Gizemi Gecesi"
+  },
+  CollectionHall_151959_LockTip = {
+    Text = "Gezinti: Pentameron'daki herhangi bir aşamayı temizle"
+  },
+  CollectionHall_151959_Title = {
+    Text = "Yolunu Şaşırmış Koyun"
+  },
+  CollectionHall_152145_Desc = {
+    Text = "Tavşanlar vahşi yaratıklardır. Sevimli görünüşlerinin ardında hırçın bir mizaç yatar.\nNe yazık ki çok az insan yakından temas etmeden önce bunu fark eder."
+  },
+  CollectionHall_152145_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı Zor zorluk seviyesinde tamamla"
+  },
+  CollectionHall_152145_Title = {
+    Text = "Tavşan Deliği"
+  },
+  CollectionHall_152146_Desc = {
+    Text = "Şşşt. Onu ürkütme.\nBu dar ve kısacık zaman dilimi, bu bitmek bilmeyen uzun gecede tutunabileceğimiz yegâne şey."
+  },
+  CollectionHall_152146_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152146_Title = {
+    Text = "Gece Sohbeti"
+  },
+  CollectionHall_152147_Desc = {
+    Text = "Evren binlerce, on binlerce yıldan çok daha fazlası; Kimsesiz binlerce, on binlerce fersahtan çok daha ötesi.\nİki farklı dünyadaki iki kadın, parlak bir ayı andıran göl yüzeyinin ardından uzaktan uzağa karşılıklı şarkı söylüyor."
+  },
+  CollectionHall_152147_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152147_Title = {
+    Text = "Kozmik Düet"
+  },
+  CollectionHall_152148_Desc = {
+    Text = "Güven bir lanettir; uzatılan o elin dostane bir tokalaşmayla mı yoksa temkinli bir bıçak ağzıyla mı karşılanacağını asla bilemezsin."
+  },
+  CollectionHall_152148_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152148_Title = {
+    Text = "Güven Laneti"
+  },
+  CollectionHall_152149_Desc = {
+    Text = "Bıçak elinde tutulduğunda sana özgürlük kazanma gücü verir;\nBal dudağa sürüldüğünde ise tek başına hayatta kalma yöntemindir.\nHayatın hangi evresinde olursan ol, \"kıdemli\"nin öğütlerini unutma."
+  },
+  CollectionHall_152149_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı Zor zorluk seviyesinde tamamla"
+  },
+  CollectionHall_152149_Title = {
+    Text = "Bıçak ve Bal"
+  },
+  CollectionHall_152150_Desc = {
+    Text = "Dünyadaki saadet asla binbir zirvenin tepesinde değil; küçük bir pencerenin ardında, ailenin bir arada olmasındadır."
+  },
+  CollectionHall_152150_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152150_Title = {
+    Text = "Eksiksiz Saadet"
+  },
+  CollectionHall_152151_Desc = {
+    Text = "Dua bayrakları tipi ve fırtınada dalgalanıyor; yolcuların dilekleri, ardıç dallarının yanan ince dumanlarıyla birlikte karlı dağın zirvesine yükseliyor.\nKarlı Dağ Tanrıçası tüm saygısızları bağışlasın."
+  },
+  CollectionHall_152151_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152151_Title = {
+    Text = "Dalgalanan Dua Bayrakları"
+  },
+  CollectionHall_152152_Desc = {
+    Text = "İlk günahtan doğanlar, sakın o nehri geçmeyin.\nKaynağa doğru, akıntıya karşı gittiğimizde, hepimiz aynı masum cennet diyarında dünyaya geldik."
+  },
+  CollectionHall_152152_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152152_Title = {
+    Text = "Masumiyet Tüyü"
+  },
+  CollectionHall_152153_Desc = {
+    Text = "Gel, yalnız yolcu.\nO karlı diyarın binbir zirvesinin tepesinde, tüm dilekleri gerçekleştiren, şefkatiyle tüm gelenlerin endişesini ve arzusunu yatıştıran bir tanrıça var.\nTereddüt etme, sessiz yolcu.\nEğer koca bir rüya eninde sonunda dağılıp gidecekse, gel birlikte dünyayı sırılsıklam eden o gümüş yağmura dönüşelim."
+  },
+  CollectionHall_152153_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152153_Title = {
+    Text = "Karlı Zirvelerin Tacı"
+  },
+  CollectionHall_152154_Desc = {
+    Text = "Yalanlar ile yalanlar arasında ne fark vardır? Küçük solucan bunu ayırt edemez.\nNe de olsa, tavanından sızan suların şöminesindeki ateşi durmadan söndürdüğü o buz gibi evde, ona hiç kimse dilin yazılı olmayan kurallarını öğretmemişti."
+  },
+  CollectionHall_152154_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152154_Title = {
+    Text = "Yazılı Olmayan Kurallar"
+  },
+  CollectionHall_152155_Desc = {
+    Text = "Küçük peri zıplaya zıplaya tüm seyircilerin odak noktasına geçti: Tüm dileklerin gerçekleşmesini istiyorsanız, periyi takip edin!"
+  },
+  CollectionHall_152155_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152155_Title = {
+    Text = "Peri Bildirgesi"
+  },
+  CollectionHall_152156_Desc = {
+    Text = "Ansızın kopan kar fırtınası, dağın reddini gösteriyordu.\nDağ içini döktüğünde doğaya saygı duy, yoksa kudretini gözler önüne serecektir."
+  },
+  CollectionHall_152156_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152156_Title = {
+    Text = "Dağın Reddi"
+  },
+  CollectionHall_152157_Desc = {
+    Text = "Şakır şakır— şakır şakır—\nNe kadar hoş bir ses!\nBöylece şakır şakır kapkaranlık yerin dibine yağıyor, herkesin kalbinin derinliklerine de işliyor."
+  },
+  CollectionHall_152157_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152157_Title = {
+    Text = "Altın Yağmuru"
+  },
+  CollectionHall_152158_Desc = {
+    Text = "Hilal gökte asılı duruyor, mukadder an gelip çatmak üzere.\nO'nun bedenini yarıp açın, kalbi ve ciğerleri bir sele dönüşsün de bu sallantıdaki dünyayı sular altında bıraksın."
+  },
+  CollectionHall_152158_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı Zor zorluk seviyesinde tamamla"
+  },
+  CollectionHall_152158_Title = {
+    Text = "Gökteki Hilal"
+  },
+  CollectionHall_152159_Desc = {
+    Text = "Baştan çıkarıcının söylediği sözler doğru mu, yalan mı? En iyisi sorgulamamak.\nEğer ayırt etmekte ısrar edersen, onun tuzağına düşersin."
+  },
+  CollectionHall_152159_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152159_Title = {
+    Text = "Sahte Gerçek Olduğunda"
+  },
+  CollectionHall_152160_Desc = {
+    Text = "Yalanlar paramparça olup dağıldığında, rüyalar küle ve dumana dönüştüğünde…\nO havada uçuşan közler, bir zamanlar var olduğumuzun tek kanıtıdır."
+  },
+  CollectionHall_152160_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı Zor zorluk seviyesinde tamamla"
+  },
+  CollectionHall_152160_Title = {
+    Text = "Bir Yalanın Külleri"
+  },
+  CollectionHall_152161_Desc = {
+    Text = "İnsanoğlu nafile bir tırmanışa neden bu denli can atar ki? O bomboş sivri zirvede tırmanıcıları peş peşe kendine çeken ne var acaba?\nBelki de bu, yalnızca zirveye ayak basıldığı anda açığa çıkacaktır."
+  },
+  CollectionHall_152161_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152161_Title = {Text = "Zirve Anı"},
+  CollectionHall_152162_Desc = {
+    Text = "Yedi ibadet, üç yemin.\nBugünden itibaren ruhun dağa aittir, kalp atışların dağla aynı frekansta atacaktır.\nArtık kendine ait hiçbir şeye sahip olamazsın.\nTek bir düşünce bile olsa."
+  },
+  CollectionHall_152162_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı Zor zorluk seviyesinde tamamla"
+  },
+  CollectionHall_152162_Title = {
+    Text = "Yedinci Rit"
+  },
+  CollectionHall_152163_Desc = {
+    Text = "Ey rüzgâr, ne olur sevgilimin çağrısını getirme. Karşı konulamaz bir ayartı, dizginlenemez bir arayış, kaçışı olmayan bir tuzaktır o.\nEy rüzgâr, ne olur sevgilimin sesini alıp götürme. Bırak kulaklarımda yankılansın yine, bir saniye olsun, bir an olsun. Burada sonsuza dek yaşamaya razıyım."
+  },
+  CollectionHall_152163_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
+  },
+  CollectionHall_152163_Title = {
+    Text = "Fısıldayan Rüzgâr"
+  },
+  CollectionHall_152164_Desc = {
+    Text = "I-1021 numaralı kod, ölülere ait bir sayı.\nMythag Kütüphanesi'nde tarihin yeni bir sayfası açılıp tüy kalemle notlar düşüldüğü her an, bazı isimler eski kayıtlardan sessizce silinip gitmektedir."
+  },
+  CollectionHall_152164_LockTip = {
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı Zor zorluk seviyesinde tamamla"
+  },
+  CollectionHall_152164_Title = {Text = "No. I-1021"},
+  CollectionHall_152782_LockTip = {
+    Text = "Süreli etkinlik \"Geçici Metin\" bölümünün herhangi bir aşamasını tamamlayın"
+  },
+  CollectionHall_152782_Title = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  CollectionHall_152977_Desc = {
+    Text = "Yağmur perdesi ve gece, Londinium kentini birlikte sarıp sarmalarken, her yerde rastlanabilecek sıradan bir alt tabaka dedektifi bu odanın kapısını çaldı. Şüpheliyi soruşturmakla görevlendirilmişti ama daha gözünü kırpıp açacak kadar kısa bir anda kendini masanın yanında otururken buldu.\nLoş sarı ışık duvara vuruyor, titreşen dokunaçlara sahip böcek gölgeleri bırakıyordu.\n\"Doktor, biliyor musun? Aslında bu görevi yerine getirmek hiç istemiyordum… Ama yine de geldim; kendim için, o lanet olası başkaları için değil… Evet, kesinlikle böyle!\"\nFosfor tozu dökülüp ışıkta parıldıyordu; ruhun kırıntıları gibiydi, belki de şekere bulanmış bisküvi kırıntıları.\n\"Amirim denen o alçak, bu işin kolay olduğunu söyledi. Her seferinde aynısını söylüyor. Bunu en son söylediğinde ortağım öldü; bir önceki seferdeyse iki kaburgam kırıldı!\"\nKelebek, anlatma, içini dökme ve kurtulma arzusu içinde, bir aşağı bir yukarı kanat çırparak dans ediyordu.\n\"Hahaha, dertleri olduğunu söyleyen o kadar çok şüpheliyi sorguladım ki… Bana dert yandılar, öfkeyle bağırdılar, affedilmeleri için yalvardılar; peki benim çektiğim acıyı kim biliyor? Doktor, ne kadar kudretli olduğunu biliyorum. Ne olur, beni biraz daha dinle—\"\nPat. En yükseğe uçtuğu sırada görünmez bir bıçak kanatlarını deldi; o da ebediyete dönüştü. Böylesine güzel bir anda, buranın en nadide sanat eseri oldu—\"Birinin Çilesi\" adını taşıyordu; hiçbir koleksiyoncu onu kaçırmak istemezdi.\nClementine yalnızca gülümsüyor, dinliyordu. Durmaksızın konuşan hasta, kalbinin derinliklerine gömülmüş ya da belki de hiç aklına gelmemiş düşüncelerinin çoktan son damlasına kadar çekilip alındığını bilmiyordu.\nTıpkı şu anda yüzünün aldığı çarpık ifadeyle attığı çaresiz çığlıkların dondurulup bir tabloya dönüştürüldüğünü ve karşısındaki kişinin onları tekrar tekrar seyredip tadını çıkardığını bilmediği gibi.\n…\n\"Ne hoş vakit geçirdik. Meslektaşlarının da benzer dertleri varsa, onları da bana gönderebilirsin.\" \nO gün Clementine'in psikoloji kliniğine yeni ve özel bir Kelebek Örneği eklendi; ama sonuncusu olmayacaktı. Özenle işlenmiş teşhir dolabında daha nicelerine, çok daha nicelerine yer vardı—\nAvcı masanın yanında oturuyor, gözlerini doyumla kısarak bakıyordu. Bu acının tadına uzun zamandır bakmak istiyordu. Onları bilerek baştan çıkarmasına gerek yoktu; insanlar bal kadar tatlı duygularını hep kendi elleriyle onun önüne getiriyor, hatta buraya ilk geliş amaçlarını tümüyle unutuyorlardı.\nYağmur hâlâ yağıyor, alışılmadık nice sesi bastırıyordu; ama böceğin kozasından çıkışındaki o berrak çıtırtı ve kaosu çağıran vızıltı mutlaka duyulacaktı. Tüm şehrin üzerinde, yalnızca ona ve soydaşlarına ait bir senfoniye dönüşerek yankılanacaktı. Her bir örnek, acıyı terennüm eden bir şarkıydı."
+  },
+  CollectionHall_152977_Title = {
+    Text = "Imago'nun Kliniği"
+  },
+  CollectionHall_153697_Desc = {
+    Text = "Bak—şövalye alevlerin arasından ilerleyerek geliyor. \nSeni uçurumdan kurtaracak; güneşin hiç batmadığı o uzak kıyıya götürecek. \nPrensesim."
+  },
+  CollectionHall_153697_LockTip = {
+    Text = "\"The Pentameron\" Gezintisini tamamla"
+  },
+  CollectionHall_153697_Title = {
+    Text = "Alevlerin İçinden"
+  },
+  CollectionHall_153698_Desc = {
+    Text = "Kutsal Kâse'yi birlikte bulalım. Elma Adası'nı birlikte bulalım. \nNereye gidersek gidelim, şövalye prensesini hep koruyacak, değil mi?"
+  },
+  CollectionHall_153698_LockTip = {
+    Text = "\"The Pentameron\" Gezintisini tamamla"
+  },
+  CollectionHall_153698_Title = {
+    Text = "Elma Adası Sözü"
+  },
+  CollectionHall_153699_Desc = {
+    Text = "İlk güneş ışını. Taptaze bir filiz. Dalların üzerindeki çiy. Cadı Prenses kılıcını—kurumuş bir dalı—onun omzuna koyup henüz tamamlanmamış bir yaşamı şövalye ilan eder. Bugün, şafağa yemin eder."
+  },
+  CollectionHall_153699_LockTip = {
+    Text = "\"The Pentameron\" Gezintisini tamamla"
+  },
+  CollectionHall_153699_Title = {
+    Text = "Şafağa Yemin"
+  },
+  CollectionHall_153700_Desc = {
+    Text = "Geçmişte kalan her şey, dünle birlikte öldü. Bir zamanlar korumaya yemin ettiği prenses bu dünyadan silinip gitti. Şövalye olmanın geriye ne anlamı kaldı? Meğer—göklerden... alevlerin içinden başka bir prenses düşecekmiş."
+  },
+  CollectionHall_153700_LockTip = {
+    Text = "\"The Pentameron\" Gezintisini tamamla"
+  },
+  CollectionHall_153700_Title = {Text = "Eski Yemin"},
+  CollectionHall_153701_Desc = {
+    Text = "Yeminini burada eder, burada sözünü verir—\nDünyanın ötesine yolculuk edecek ve sonsuza dek nöbet tutacaktır. Güneşin doğduğu yeni bir Elma Adası'nda."
+  },
+  CollectionHall_153701_LockTip = {
+    Text = "\"The Pentameron\" Gezintisini tamamla"
+  },
+  CollectionHall_153701_Title = {
+    Text = "Güneşin Doğduğu Yer"
+  },
+  CollectionHall_153702_Desc = {
+    Text = "Taşkın suları barajı aşıp ebedî huzurun saklı adasını sular altında bırakıyor. Ama umutsuzluğa kapılmayın. Çünkü perilerin yarına doğru ilerleme azmini hiçbir şey yok edemez."
+  },
+  CollectionHall_153702_LockTip = {
+    Text = "\"The Pentameron\" Gezintisini tamamla: Zor"
+  },
+  CollectionHall_153702_Title = {
+    Text = "Yarına Doğru"
+  },
+  CollectionHall_153910_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  CollectionHall_153910_Title = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  CollectionHall_153911_LockTip = {
+    Text = "Süreli etkinlik \"Geçici Metin\" bölümünün herhangi bir aşamasını tamamlayın"
+  },
+  CollectionHall_153911_Title = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  CollectionHall_153967_Title = {
+    Text = "Bir Prensesin Günlükleri"
+  },
+  CollectionHall_153970_Desc = {
+    Text = "<Title:Giriş>\nVivian, Aequidan Büyük Dükü'nün en büyük kızıydı ve bütün sarayın düşkün sevgisiyle büyümüştü.\nLanetli bir cadı damgası vurulup kimsenin geri dönmediği tapınağa gönderilen Vivian, tapınağın başrahibesi olmaya mahkûm edildi. Gözden kaybolup gitmek yerine Kâhin'den iksir hazırlama sanatını öğrendi\nMasa oyunlarının kurallarını inceler, iksir tariflerini didik didik eder; günlerin akıp gitmesine izin verirken yüzeyin altında karanlık akıntılar girdap gibi döner.\nVivian çevresindeki ince değişimlere hiç dikkat etmez. Zaten ailesiyle hiçbir zaman yakın olmamıştı. Bu dünyada bir yerlerde herkes hâlâ var olduğu, hayatta ve güvende olduğu sürece hiçbir şeyi değiştirmesine gerek yokmuş gibi görünür.\nBu dünyada bir yerlerde hepsi hâlâ hayatta ve güvende olduğu sürece.\nPeki ya, sadece varsayalım, o sıcacık, turuncu tonlu anı bir gün açgözlü haydutlar, acımasız bir salgın ya da zalim bir ordunun demir çizmeleri tarafından paramparça edilirse...\nİşte o zaman, iyiyi de kötüyü de boğacak sonsuz bir kara gelgit uğruna sahip olduğu her şeyden vazgeçmek umurunda olmazdı."
+  },
+  CollectionHall_153970_LockTip = {
+    Text = "\"Vivian\"ı Uyandır"
+  },
+  CollectionHall_153970_Title = {Text = "Vivian"},
+  CollectionHall_154226_LockTip = {
+    Text = "Gezinti içindeki herhangi bir aşamayı temizle: \"Bir Prensesin Günlükleri\""
+  },
+  CollectionHall_154226_Title = {
+    Text = "Essex Yazışmaları"
+  },
   CollectionHall_48609_LockTip = {
     Text = "Şurada açılır: Bölüm 1-8"
   },
@@ -2945,7 +3284,7 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_48611_Title = {Text = "Boyut"},
   CollectionHall_48612_Desc = {
-    Text = "<Title:Tanım ve Özellikler>\nBir maddenin özel bir Çözünme geçirdiği fenomen. \nBirkaç istisna dışında, çoğu insan D-fenomen’i çıplak gözle gözlemleyemez. \nÇözünme ilerledikçe, etkilenenlerin varlığı; yaşam izleri, yazılı kayıtlar ve onlarla ilgili Anılar da dahil olmak üzere silinir. \nDünya tarafından unutulacaklardır.\n\n<Title:Bulaşma>\nBulaşma yolu bilinmiyor. \nÇözünme’nin ortaya çıkışı ve kayboluşu rastgele ve öngörülemez görünür. Yalnızca özel ritüeller veya kalıntılar gibi belirli yöntemlerle yayılabilir.\n\n<Title:Müdahale>\nYalnızca Gümüş ve onun ürünleri müdahale edebilir ve İyileştirme sağlayabilir. \nEtkilenenlerin çoğu, Çözünme’ye son derece yatkındır ve tam dağılma gerçekleşmeden önce Gümüş Ürünler ile müdahale edilebilir. \nAz sayıdaki birey ise Direnç sergiler; ancak geri döndürülemez zihinsel hasar görür ve bu hasar Gümüş Ürünler ile bile onarılamaz. Bu vakalar için etkili müdahale yöntemleri hâlâ keşfedilememiştir."
+    Text = "<Title:Tanım ve Özellikler>\nBir maddenin özel bir Çözünmeye uğradığı bir fenomen.\nBirkaç kişi hariç çoğu insan, D-Fenomenini çıplak gözle gözlemleyemez.\nÇözünme ilerledikçe, etkilenenlerin varlığı; yaşam izleri, yazılı kayıtlar ve ilgili anılar dahil olmak üzere silinir.\nDünya tarafından unutulurlar.\n\n<Title:Bulaşma>\nBulaşma yolu bilinmemektedir.\nÇözünmenin ortaya çıkışı ve yok oluşu rastgele ve öngörülemez görünmektedir. Yalnızca özel ritüeller veya kalıntılar gibi belirli yöntemlerle yayılabilir.\n\n<Title:Müdahale>\nYalnızca Gümüş ve ürünleri müdahale edebilir ve iyileşme sağlayabilir.\nEtkilenen bireylerin çoğu Çözünmeye karşı oldukça duyarlıdır ve tamamen parçalanmadan önce Gümüş Ürünleri ile müdahale edilebilir.\nAz sayıda birey direnç gösterse de, Gümüş Ürünleri ile bile geri döndürülemeyen kalıcı zihinsel hasara uğrar. Bu vakalar için etkili müdahale yöntemleri henüz keşfedilmemiştir."
   },
   CollectionHall_48612_Title = {Text = "Çözünme"},
   CollectionHall_48614_Title = {Text = "Kapı"},
@@ -2971,7 +3310,9 @@ local Text_CollectionHall = readonly({
   CollectionHall_48622_LockTip = {
     Text = "Şurada açılır: Bölüm 1-2"
   },
-  CollectionHall_48622_Title = {Text = "Kavşak"},
+  CollectionHall_48622_Title = {
+    Text = "Temas Noktası"
+  },
   CollectionHall_48623_Title = {
     Text = "Mythag Üniversitesi"
   },
@@ -3007,7 +3348,7 @@ local Text_CollectionHall = readonly({
     Text = "<WhiteQuality:İsimsiz Uzuv>"
   },
   CollectionHall_48631_Desc = {
-    Text = "Bu küçük Sarı Salyangoz, kusursuz ve lekesiz bir kökene sahip, asil bir soydan gelir."
+    Text = "Bu küçük Sarı Salyangoz, kusursuz ve lekesiz bir Köken’e sahip, soylu bir geçmişten gelir."
   },
   CollectionHall_48631_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -3016,14 +3357,14 @@ local Text_CollectionHall = readonly({
     Text = "<WhiteQuality:Sarı Salyangoz>"
   },
   CollectionHall_48635_Desc = {
-    Text = "Mythag Üniversitesi'nin mevcut yöneticisi ve Crowley MacKinnon'ın eski öğrencisi; Herbert'ın hemen altında görev yapmaktadır.\nHerbert'ın akıl hocalarını öldürmesine sessizce tanık olmuş ve o günden bu yana merhum eğitmenin yerine üniversite işlerini yönetmektedir.\nAcımasız bir verimlilik tutkunu—asla geç kalmaz, bakım süresini en aza indirmek için saçlarını kısa keser.\nSavaş yüzünden harap olmuş Elke'den Leo Krallığı'na kaçak olarak getirilmiş olup, sağ işaret parmağının hareketsizliği toplama kampı vahşetinin kalıcı bir kanıtı olarak durmaktadır."
+    Text = "<Title:Giriş>\nMythag Üniversitesi'nin mevcut yöneticisi ve Crowley MacKinnon'ın eski öğrencisi; Herbert'ın hemen altında görev yapmaktadır.\nHerbert'ın akıl hocalarını öldürmesine sessizce tanık olmuş ve o günden bu yana merhum eğitmenin yerine üniversite işlerini yönetmektedir.\nAcımasız bir verimlilik tutkunu—asla geç kalmaz, bakım süresini en aza indirmek için saçlarını kısa keser.\nSavaş yüzünden harap olmuş Elke'den Leo Krallığı'na kaçak olarak getirilmiş olup, sağ işaret parmağının hareketsizliği toplama kampı vahşetinin kalıcı bir kanıtı olarak durmaktadır."
   },
   CollectionHall_48635_LockTip = {
     Text = "Prolog'u Tamamla"
   },
   CollectionHall_48635_Title = {Text = "Czort"},
   CollectionHall_48636_Desc = {
-    Text = "Ward Philips ve Khlarcus ile birlikte Mythag Koleji'ni kuran üç kurucudan biri; bu kurum ileride Mythag Üniversitesi olacaktır.\nİlk Uyandırıcı ve Uyandırıcı teknolojisinin yaratıcısı olarak yüzyıllardır Kara Havuz'u korumuştur. Yüzünü çok az kişi görmüştür, bu da onu üniversitenin en iyi saklanan sırlarından biri yapmaktadır.\n\"Şşş... @2 ile şansını deneme.\""
+    Text = "<Title:Giriş>\nWard Philips ve Khlarcus ile birlikte Mythag Koleji'ni kuran üç kurucudan biri; bu kurum ileride Mythag Üniversitesi olacaktır.\nİlk Uyandırıcı ve Uyandırıcı teknolojisinin yaratıcısı olarak yüzyıllardır Kara Havuz'u korumuştur. Yüzünü çok az kişi görmüştür, bu da onu üniversitenin en iyi saklanan sırlarından biri yapmaktadır.\n\"Şşş... @2 ile şansını deneme.\""
   },
   CollectionHall_48636_LockTip = {
     Text = "Prolog'u Tamamla"
@@ -3090,7 +3431,7 @@ local Text_CollectionHall = readonly({
     Text = "Veri Hayattır"
   },
   CollectionHall_48970_Desc = {
-    Text = "Mythag’de asla kışkırtmaman gereken kişi, eğer Doll ikinci sıradaysa, elbette Bayan Sylvia’dır.\n\nMythag’deki tek psikolog olarak bu esrarengiz kadın, yalnızca görevlerden Travma almış Müfettişleri teskin etmekle kalmaz, aynı zamanda Uyananların çalkantılı duygularını da yatıştırır.\nUyananlardan korkmaz; aksine, onlarla zihinsel düzlemde yüzleşir—ne kudretli bir figür.\n\nMerakla körüklenmiş ve gereken saygıdan yoksun bazı birinci sınıflar, bir gece geç vakitte Bayan Sylvia’nın kliniğine gizlice sızdılar.\n\nSonra, bilinci yitirdiler.\nErtesi sabah, zonklayan baş ağrılarıyla ama eşi benzeri görülmemiş bir zihin açıklığı içinde kampüs meydanında uyandılar.\n\nCeplerinden düşmüş bir notu birileri yerden aldı:\n\n“Psikolojik danışmanlığa ihtiyacınız varsa, lütfen önceden Bayan Erica’dan randevu alın—\nSylvia”"
+    Text = "Mythag’de asla kışkırtmaman gereken kişi, eğer Doll ikinci sıradaysa, elbette Bayan Sylvia’dır.\n\nMythag’deki tek psikolog olarak bu esrarengiz kadın, yalnızca görevlerden Travma almış Müfettişleri teskin etmekle kalmaz, aynı zamanda Uyananların çalkantılı duygularını da yatıştırır.\nUyananlardan korkmaz; aksine, onlarla zihinsel düzlemde yüzleşir—ne kudretli bir figür.\n\nMerakla körüklenmiş ve gereken saygıdan yoksun bazı birinci sınıflar, bir gece geç vakitte Bayan Sylvia’nın kliniğine gizlice sızdılar.\n\nSonra, bilinci yitirdiler.\nErtesi sabah, zonklayan baş ağrılarıyla ama eşi benzeri görülmemiş bir zihin açıklığı içinde kampüs meydanında uyandılar.\n\nCeplerinden düşmüş bir notu birileri yerden aldı:\n\n \"Psikolojik danışmanlığa ihtiyacınız varsa, lütfen önceden Bayan Erica’dan randevu alın—\nSylvia\""
   },
   CollectionHall_48970_Title = {Text = "Ruh Kalesi"},
   CollectionHall_48971_Desc = {
@@ -3459,7 +3800,7 @@ local Text_CollectionHall = readonly({
     Text = "Uyandırıcı Bilişsel İlerleme"
   },
   CollectionHall_49761_Desc = {
-    Text = "<Title:Genel Bakış>\nBazı Uyandırılmışlar, yetenekler ve fiziksel anomaliler bakımından yüksek derecede tutarlılık sergiler. Araştırmacılar bu nedenle, uyandırma süreci sırasında bazı bilinmeyen varlıkların Uyandırılmışların ruhlarını etkilemiş (bazılarının deyimiyle kirletmiş) olabileceğini, onlara muazzam bir Güç bahşettiğini öne sürmektedir.\nŞu anda Araştırmacılar, Uyandırılmışların varlığını etkilemiş olan bu Güç’e “Genesis” adını vermektedir.\n\n<Title:Genesis Uyandırılmış>\nGenesis Uyandırılmışlar, adını taşıyan Uyandırılmışların “bir başka benliği”dir.\nBenzer özellikler paylaşsalar da tamamen farklı yaşam deneyimlerine sahiptirler; kişilikleri, hobileri, davranışları ve hatta Güçleri, “Genesis”in izlerini çok daha belirgin biçimde taşır.\nGenesis Uyandırılmışlara ilişkin kayıtlar son derece sınırlıdır ve Mythag, bu olgunun nedenleri hakkında pek az şey bilmektedir. Bazı Araştırmacılar, Genesis Uyandırılmışların ortaya çıkışına dayanarak “paralel dünyaların” varlığına dair bir kuram öne sürüp geliştirmektedir; ancak bu kuram henüz yayımlanmamış ya da daha ileri araştırmalara konu edilmemiştir."
+    Text = "<Title:Genel Bakış>\nBazı Uyandırılmışlar, yetenekler ve fiziksel anomaliler bakımından yüksek derecede tutarlılık sergiler. Araştırmacılar bu nedenle, uyandırma süreci sırasında bazı bilinmeyen varlıkların Uyandırılmışların ruhlarını etkilemiş(bazılarının deyimiyle kirletmiş) olabileceğini, onlara muazzam bir Güç bahşettiğini öne sürmektedir.\nŞu anda Araştırmacılar, Uyandırılmışların varlığını etkilemiş olan bu Güç’e \"Genesis\" adını vermektedir.\n\n<Title:Genesis Uyandırılmış>\nGenesis Uyandırılmışlar, adını taşıyan Uyandırılmışların \"bir başka benliği\" dir.\nBenzer özellikler paylaşsalar da tamamen farklı yaşam deneyimlerine sahiptirler; kişilikleri, hobileri, davranışları ve hatta Güçleri, \"Genesis\" in izlerini çok daha belirgin biçimde taşır.\nGenesis Uyandırılmışlara ilişkin kayıtlar son derece sınırlıdır ve Mythag, bu olgunun nedenleri hakkında pek az şey bilmektedir. Bazı Araştırmacılar, Genesis Uyandırılmışların ortaya çıkışına dayanarak \"paralel dünyaların\" varlığına dair bir kuram öne sürüp geliştirmektedir; ancak bu kuram henüz yayımlanmamış ya da daha ileri araştırmalara konu edilmemiştir."
   },
   CollectionHall_49761_Title = {
     Text = "Yaratılış"
@@ -3471,7 +3812,7 @@ local Text_CollectionHall = readonly({
     Text = "Uyandırıcı Yapısı"
   },
   CollectionHall_49763_Desc = {
-    Text = "<Title:Günlük Yaşam>\nUyandırılmışlar, Mythag Üniversitesi bünyesindeki personelle aynı haklardan yararlanır. Kampüs tesislerini kullanma ve soruşturma ödülleri alma hakkına sahiptirler.\nEşleştikleri Müfettişlerin sahada görevi olmadığında, Uyandırılmışlar kampüste serbestçe dolaşabilir. Çoğu Uyandırılmış, geçmişteki hobilerini ve alışkanlıklarını takip ederek yapmak istedikleri şeyleri arar; bazıları ise sınıflara girip içinde bulunulan çağı öğrenmeyi ya da Müfettişlerle sosyalleşmeyi seçer.\nBirkaç özel durum dışında, Uyandırılmışların genellikle yemek yemesi ya da uyuması gerekmez. Ancak Uyandırılmışlar bu faaliyetlerde bulunmak isterse, bunun herhangi bir olumsuz etkisi olmaz.\n\n<Title:Çatışma>\nSavaş komutası ile Bağlantıları sürdürme arasındaki enerji tüketimini dengelemek için Mythag Üniversitesi, “Gnosis Aktarıcısı” adlı özel bir cihaz geliştirmiştir.\nSaha çantasına yerleştirilen “Gnosis Aktarıcısı”, Uyandırılmışların Yeteneklerini kart biçimine aktarabilir ve böylece Uyandırılmışların komuta edilmesini mümkün kılar."
+    Text = "<Title:Günlük Yaşam>\nUyandırılmışlar, Mythag Üniversitesi bünyesindeki personelle aynı haklardan yararlanır. Kampüs tesislerini kullanma ve soruşturma ödülleri alma hakkına sahiptirler.\nEşleştikleri Müfettişlerin sahada görevi olmadığında, Uyandırılmışlar kampüste serbestçe dolaşabilir. Çoğu Uyandırılmış, geçmişteki hobilerini ve alışkanlıklarını takip ederek yapmak istedikleri şeyleri arar; bazıları ise sınıflara girip içinde bulunulan çağı öğrenmeyi ya da Müfettişlerle sosyalleşmeyi seçer.\nBirkaç özel durum dışında, Uyandırılmışların genellikle yemek yemesi ya da uyuması gerekmez. Ancak Uyandırılmışlar bu faaliyetlerde bulunmak isterse, bunun herhangi bir olumsuz etkisi olmaz.\n\n<Title:Çatışma>\nSavaş komutası ile Bağlantıları sürdürme arasındaki enerji tüketimini dengelemek için Mythag Üniversitesi, \"Gnosis Aktarıcısı\" adlı özel bir cihaz geliştirmiştir.\nSaha çantasına yerleştirilen \"Gnosis Aktarıcısı\", Uyandırılmışların Yeteneklerini kart biçimine aktarabilir ve böylece Uyandırılmışların komuta edilmesini mümkün kılar."
   },
   CollectionHall_49763_Title = {
     Text = "Uyandırıcı Davranışı"
@@ -3553,14 +3894,14 @@ local Text_CollectionHall = readonly({
     Text = "Bilinemez Varlık"
   },
   CollectionHall_51374_Desc = {
-    Text = "Asil, toplumsal aktivist ve Mythag'ın en gizemli eğitmeni.\nBu ıslah olmuş çapkın, bir zamanlar hem sosyetenin hem de yeraltı dünyasının içinde itibar kazanırken küçük suçlara bulaşıyordu. Kültistler ailesini yok ettikten sonra hayatta kalan tek kişi o oldu—ayrıntıları yalnızca kendisi biliyor.\nRamona'nın üvey babası olmasına rağmen, onun kökenlerini konuşmayı reddediyor.\nGençliğinde her dersten kalmış, ancak Mythag profesörü olmuş biri. Karizmatik ve geleneklere bağlı olmayan, ama romantik dedikodularda göze çarpacak şekilde adı geçmeyen biri. Kısacası, çelişkilerle dolu bir adam."
+    Text = "<Title:Giriş>\nAsil, toplumsal aktivist ve Mythag'ın en gizemli eğitmeni.\nBu ıslah olmuş çapkın, bir zamanlar hem sosyetenin hem de yeraltı dünyasının içinde itibar kazanırken küçük suçlara bulaşıyordu. Kültistler ailesini yok ettikten sonra hayatta kalan tek kişi o oldu—ayrıntıları yalnızca kendisi biliyor.\nRamona'nın üvey babası olmasına rağmen, onun kökenlerini konuşmayı reddediyor.\nGençliğinde her dersten kalmış, ancak Mythag profesörü olmuş biri. Karizmatik ve geleneklere bağlı olmayan, ama romantik dedikodularda göze çarpacak şekilde adı geçmeyen biri. Kısacası, çelişkilerle dolu bir adam."
   },
   CollectionHall_51374_LockTip = {
     Text = "Prolog'u Tamamla"
   },
   CollectionHall_51374_Title = {Text = "Dexter"},
   CollectionHall_51375_Desc = {
-    Text = "Dexter'ın evlat edindiği kızı ve Koruyucu'nun en güvenilir ortağı.\nMythag'ın ders salonlarında dolaşarak büyüyen bu genç kadın, D-fenomen ve Uyandırıcı teknolojisi hakkında ansiklopedik bir bilgiye sahiptir.\nBir zamanlar biyolojik anne babasını özlese de, Dexter'ın bakımı ve fakültenin rehberliği altında artık Mythag'ı gerçek evi olarak görmektedir.\nSakin mantığı ve ölçülü nezaketi, onu Mythag'ın tuhaf karakterleri arasında şaşırtıcı derecede normal kılar. İfadesindeki sürekli soğukluk mu? Yalnızca bir dahinin yorgunluğu."
+    Text = "<Title:Giriş>\nDexter'ın evlat edindiği kızı ve Koruyucu'nun en güvenilir ortağı.\nMythag'ın ders salonlarında dolaşarak büyüyen bu genç kadın, D-fenomen ve Uyandırıcı teknolojisi hakkında ansiklopedik bir bilgiye sahiptir.\nBir zamanlar biyolojik anne babasını özlese de, Dexter'ın bakımı ve fakültenin rehberliği altında artık Mythag'ı gerçek evi olarak görmektedir.\nSakin mantığı ve ölçülü nezaketi, onu Mythag'ın tuhaf karakterleri arasında şaşırtıcı derecede normal kılar. İfadesindeki sürekli soğukluk mu? Yalnızca bir dahinin yorgunluğu."
   },
   CollectionHall_51375_LockTip = {
     Text = "\"Ramona\"yı Uyandır"
@@ -3604,7 +3945,7 @@ local Text_CollectionHall = readonly({
     Text = "Şurada açılır: Bölüm 1-11"
   },
   CollectionHall_51393_Title = {
-    Text = "Tek Yönlü Geçit"
+    Text = "Tek Yönlü Yol"
   },
   CollectionHall_51394_LockTip = {
     Text = "Şurada açılır: Bölüm 4-1"
@@ -3670,7 +4011,7 @@ local Text_CollectionHall = readonly({
     Text = "Şurada açılır: Bölüm 6-1"
   },
   CollectionHall_51404_Title = {
-    Text = "Solgun Yelkenler"
+    Text = "Saf Beyaz Yelkenler"
   },
   CollectionHall_51405_LockTip = {
     Text = "Şurada açılır: Bölüm 5-5"
@@ -3713,18 +4054,20 @@ local Text_CollectionHall = readonly({
   CollectionHall_51412_LockTip = {
     Text = "Kilitli açılır: Etkinlik \"Alevlerin Şöleni\""
   },
-  CollectionHall_51412_Title = {Text = "Vekil Kodu"},
+  CollectionHall_51412_Title = {
+    Text = "Gizli Tarikat"
+  },
   CollectionHall_51413_LockTip = {
     Text = "Şurada açılır: Özel Harekat \"Hikayelerin Büyüsü\" - \"Andy Johnson'ın Gücü\""
   },
   CollectionHall_51413_Title = {
-    Text = "Producer's Myth"
+    Text = "Yapımcının Efsanesi"
   },
   CollectionHall_51414_LockTip = {
     Text = "Şurada açılır: Bölüm 8-4"
   },
   CollectionHall_51414_Title = {
-    Text = "İblis Kondüktör"
+    Text = "İblis Şef"
   },
   CollectionHall_51415_LockTip = {
     Text = "Şurada açılır: Bölüm 7-15"
@@ -3932,7 +4275,7 @@ local Text_CollectionHall = readonly({
     Text = "Şurada açılır: Bölüm 1-2"
   },
   CollectionHall_51450_Title = {
-    Text = "İyi Niyetin Hediyesi"
+    Text = "Nezaket Hediyesi"
   },
   CollectionHall_51451_LockTip = {
     Text = "Şurada açılır: Bölüm 3-13"
@@ -4020,7 +4363,7 @@ local Text_CollectionHall = readonly({
     Text = "<WhiteQuality:Sinyal Aktarıcı>"
   },
   CollectionHall_51463_Desc = {
-    Text = "“Korkma, bu sadece bir düş.”"
+    Text = "\"Korkma, bu sadece bir düş.\""
   },
   CollectionHall_51463_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -4308,7 +4651,7 @@ local Text_CollectionHall = readonly({
     Text = "<RedQuality:Alfonso'nun Eseri>"
   },
   CollectionHall_51496_Desc = {
-    Text = "“Ah hayır, cep saati durdu.”"
+    Text = "\"Ah hayır, cep saati durdu.\""
   },
   CollectionHall_51496_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -4398,7 +4741,7 @@ local Text_CollectionHall = readonly({
     Text = "<OrangeQuality:Geçmişin Yadigârı>"
   },
   CollectionHall_51506_Desc = {
-    Text = "Dexter’ın malikanesinde pek çok koleksiyon vardır. Kırılmadan önce, küçük müzik kutusu Bayan Dexter’ın en sevdiği oyuncaktı.\nZaman geçti; Bayan Dexter onu yeniden bulduğunda dişlileri gevşemiş, melodisi falsoluymuş, ama dönmeye hâlâ devam ediyordu."
+    Text = "Dexter’ın malikanesinde birçok koleksiyon vardır. Kırılmadan önce, Küçük Müzik Kutusu Bayan Dexter’ın en sevdiği oyuncaktı.\nZaman geçti, Bayan Dexter onu yeniden bulduğunda dişlileri gevşemiş, müziği falsoluymuş, ama yine de dönmeye devam ediyordu."
   },
   CollectionHall_51506_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -4515,7 +4858,7 @@ local Text_CollectionHall = readonly({
     Text = "<WhiteQuality:Eski Çapa>"
   },
   CollectionHall_51519_Desc = {
-    Text = "İki “kalp” birbirine sokulmuş"
+    Text = "İki \"kalp\" birbirine sokulmuş"
   },
   CollectionHall_51519_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -4686,7 +5029,7 @@ local Text_CollectionHall = readonly({
     Text = "<OrangeQuality:Bilgi Çarkı>"
   },
   CollectionHall_51538_Desc = {
-    Text = "Kendi kendini sakatlayarak topraktan yeniden doğuş"
+    Text = "Kendi kendini sakatlayarak yeniden doğuş"
   },
   CollectionHall_51538_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -4911,7 +5254,7 @@ local Text_CollectionHall = readonly({
     Text = "<WhiteQuality:Solgun Fotoğraf>"
   },
   CollectionHall_51563_Desc = {
-    Text = "Issız varoşlarda, yalnız bir kulübede bir telefon çalar.\n“Karanlık... hısss... sonsuz... tıslayan... karanlık...”"
+    Text = "Issız varoşlarda, yalnız bir kulübede bir telefon çalar.\n \"Karanlık... hısss... sonsuz... tıslayan... karanlık...\""
   },
   CollectionHall_51563_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -4920,7 +5263,7 @@ local Text_CollectionHall = readonly({
     Text = "<OrangeQuality:Uçurum Bağı>"
   },
   CollectionHall_51564_Desc = {
-    Text = "Taşınabilir Umut"
+    Text = "Taşınabilir Umut."
   },
   CollectionHall_51564_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -4929,7 +5272,7 @@ local Text_CollectionHall = readonly({
     Text = "<OrangeQuality:Prototip Batarya>"
   },
   CollectionHall_51565_Desc = {
-    Text = "“Tarihi değiştirdi.”"
+    Text = "\"Tarihi değiştirdi.\""
   },
   CollectionHall_51565_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -4947,7 +5290,7 @@ local Text_CollectionHall = readonly({
     Text = "<WhiteQuality:İkiz Bebekler>"
   },
   CollectionHall_51567_Desc = {
-    Text = "“Sana her şeyi veririm, ne istersen, lütfen onu bırak.”"
+    Text = "\"Sana her şeyi veririm, ne istersen, lütfen onu bırak.\""
   },
   CollectionHall_51567_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -4956,7 +5299,7 @@ local Text_CollectionHall = readonly({
     Text = "<WhiteQuality:Anne Heykeli>"
   },
   CollectionHall_51568_Desc = {
-    Text = "“Sana her şeyi veririm, ne olursa olsun. Lütfen beni bağışla.”"
+    Text = "\"Sana her şeyi veririm, ne olursa olsun. Lütfen beni bağışla.\""
   },
   CollectionHall_51568_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -5091,7 +5434,7 @@ local Text_CollectionHall = readonly({
     Text = "<OrangeQuality:Uzay Sapma Cihazı>"
   },
   CollectionHall_51583_Desc = {
-    Text = "Çarpık bir gölgeyi yansıtır."
+    Text = "It reflects a twisted shadow."
   },
   CollectionHall_51583_LockTip = {
     Text = "Açılır: Soruşturma"
@@ -5351,77 +5694,77 @@ local Text_CollectionHall = readonly({
     Text = "Şiir Dünyası"
   },
   CollectionHall_57597_Desc = {
-    Text = "Londinium Bölgesi'nin mevcut Piskoposu ve önceki piskopos tarafından kazara Uyandırılmış bir Uyandırıcı.\nTüm-Baba'ya bağlı bir mümin olan o, hayatı boyunca Tüm-Baba'nın öğretileriyle yaşadı; tüm canlılara şefkat ve hoşgörüyle yaklaştı ve halk arasında büyük saygı kazandı—bazı inananlar ona \"Londinium'un Azizi\" bile dedi.\nİronik bir şekilde, tüm canlılara gösterdiği bu şefkat ve merhamet, ona bir insan olarak hayatına mal oldu.\nÖlümünden önce Çözünme'yi tedavi etmeye çalıştı; piskoposluğundaki \"hastaların\" acılarını hafifletmek ve ömürlerini uzatmak için kendi bedenini Yaşam Tabletleri'ne feda etti. Ölümünden sonra Tablet ortadan kayboldu—ta ki o, bir Uyandırıcı olarak yeniden ayağa kalkana dek.\nKumaş ve bandajların altına gizlenmiş gözleri ruhların parıltısını algılayabilir; bu nedenle Koruyucu'yu gördüğünde emin oldu: Koruyucu, Tüm-Baba'nın müjdelediği, karanlığın eşiğindeki bu dünyayı kurtarmaya mukadder Solgun Elçi'dir."
+    Text = "<Title:Giriş>\nLondinium Bölgesi'nin mevcut Piskoposu ve önceki piskopos tarafından kazara Uyandırılmış bir Uyandırıcı.\nTüm-Baba'ya bağlı bir mümin olan o, hayatı boyunca Tüm-Baba'nın öğretileriyle yaşadı; tüm canlılara şefkat ve hoşgörüyle yaklaştı ve halk arasında büyük saygı kazandı—bazı inananlar ona \"Londinium'un Azizi\" bile dedi.\nİronik bir şekilde, tüm canlılara gösterdiği bu şefkat ve merhamet, ona bir insan olarak hayatına mal oldu.\nÖlümünden önce Çözünme'yi tedavi etmeye çalıştı; piskoposluğundaki \"hastaların\" acılarını hafifletmek ve ömürlerini uzatmak için kendi bedenini Yaşam Tabletleri'ne feda etti. Ölümünden sonra Tablet ortadan kayboldu—ta ki o, bir Uyandırıcı olarak yeniden ayağa kalkana dek.\nKumaş ve bandajların altına gizlenmiş gözleri ruhların parıltısını algılayabilir; bu nedenle Koruyucu'yu gördüğünde emin oldu: Koruyucu, Tüm-Baba'nın müjdelediği, karanlığın eşiğindeki bu dünyayı kurtarmaya mukadder Solgun Elçi'dir."
   },
   CollectionHall_57597_LockTip = {
     Text = "Özel Operasyonları Tamamla: \"Kanın Rengi\""
   },
   CollectionHall_57597_Title = {Text = "Salvador"},
   CollectionHall_57598_Desc = {
-    Text = "Tarih öncesi Lemurya uygarlığının en genç kralı.\nDoğuştan yetenekli olan kral, günde yirmi saatten fazla uyur ve uyanıkken her zaman yorgun görünürdü.\nZaman zaman tanrıların duygularını hisseden ve çeşitli zaman ve mekânlardan parçalar gören kral, tapılır, saygı görür ve kral olarak onurlandırılırdı.\nGenç kral umursamazdı. Yalnızca tanrıların vahiy ve kehanetlerinden edilgen bir şekilde kaçınırdı.\nSonunda Lemurya'nın yıkım kaderini önceden gördü, ancak bunu nasıl değiştireceğini bilemedi ve bu yüzden sessiz kaldı.\nTa ki felaketin vurduğu ve insanların umutsuzluğa düştüğü güne kadar. Tebaasının beklentilerini karşılamak için sahte bir kehanet uydurdu.\nÖlümsüz Kral'a ve onun dünyaya dönüşüne dair bir kehanet.\nSonunda eski dünya sel sularına gömüldü. Okyanuslar tarlalara dönüştü ve yeni insanlık bir kez daha topraklar üzerinde çoğaldı; tarih öncesi çağı hatırlayan kimse kalmadı.\nBelki de dikkatsizce söylediği kehanetin sürekli olarak taklit edileceğini hiç beklemiyordu.\nSonuçta inancın gücünü hafife almıştı."
+    Text = "<Title:Giriş>\nTarih öncesi Lemurya uygarlığının en genç kralı.\nDoğuştan yetenekli olan kral, günde yirmi saatten fazla uyur ve uyanıkken her zaman yorgun görünürdü.\nZaman zaman tanrıların duygularını hisseden ve çeşitli zaman ve mekânlardan parçalar gören kral, tapılır, saygı görür ve kral olarak onurlandırılırdı.\nGenç kral umursamazdı. Yalnızca tanrıların vahiy ve kehanetlerinden edilgen bir şekilde kaçınırdı.\nSonunda Lemurya'nın yıkım kaderini önceden gördü, ancak bunu nasıl değiştireceğini bilemedi ve bu yüzden sessiz kaldı.\nTa ki felaketin vurduğu ve insanların umutsuzluğa düştüğü güne kadar. Tebaasının beklentilerini karşılamak için sahte bir kehanet uydurdu.\nÖlümsüz Kral'a ve onun dünyaya dönüşüne dair bir kehanet.\nSonunda eski dünya sel sularına gömüldü. Okyanuslar tarlalara dönüştü ve yeni insanlık bir kez daha topraklar üzerinde çoğaldı; tarih öncesi çağı hatırlayan kimse kalmadı.\nBelki de dikkatsizce söylediği kehanetin sürekli olarak taklit edileceğini hiç beklemiyordu.\nSonuçta inancın gücünü hafife almıştı."
   },
   CollectionHall_57598_LockTip = {
     Text = "\"Tulu\"yu Uyandır"
   },
   CollectionHall_57598_Title = {Text = "Tulu"},
   CollectionHall_57599_Desc = {
-    Text = "Aram'ın dışarıdan gelen bir elçisi, Rüya Vahyi'ni takiben Remouahe'ye geldiğini iddia ediyor.\nFırtına Duvarı'nın dışında uzun süredir bekleyen bir grup Aram'a liderlik eden bu kişi, Aram'ın kutsal Ana Ağacı'nı yeniden canlandırma olasılığını arıyor.\nAslında Fener Kilisesi'ne bağlı. Ebedi şefkatli gülümsemesinin ardındaki gizli gerçeği henüz kimse bilmiyor; belki yolculuk devam ettikçe bir ipucu yakalanabilir."
+    Text = "<Title:Giriş>\nAram'ın dışarıdan gelen bir elçisi, Rüya Vahyi'ni takiben Remouahe'ye geldiğini iddia ediyor.\nFırtına Duvarı'nın dışında uzun süredir bekleyen bir grup Aram'a liderlik eden bu kişi, Aram'ın kutsal Ana Ağacı'nı yeniden canlandırma olasılığını arıyor.\nAslında Fener Kilisesi'ne bağlı. Ebedi şefkatli gülümsemesinin ardındaki gizli gerçeği henüz kimse bilmiyor; belki yolculuk devam ettikçe bir ipucu yakalanabilir."
   },
   CollectionHall_57599_LockTip = {
     Text = "Bölüm 7'yi Tamamla: \"Arzu Akıntısı\""
   },
   CollectionHall_57599_Title = {Text = "Juliette"},
   CollectionHall_57600_Desc = {
-    Text = "Tarih öncesi Lemurya uygarlığında yaşayan ailesi, bütünüyle dindar ruhani uygulayıcılardı.\nÇocukluğundan itibaren özenle ruhani eğitimini sürdürdü ve büyüdüğünde hayalini gerçekleştirerek başkentin Tapınağı'na rahip olarak girdi.\nBir mucize özlüyordu, ruhani deneyimler arzuluyordu, ama bunlar asla gelmedi.\nTulu tahta çıktığında, onun yanında hizmet eden Baş Rahibe oldu.\nYeni kralı ilk gördüğünde, dayanılmaz bir baş dönmesi ve sevinç hissetti; o an anladı—o, özlemini çektiği ilahi varlığın cisimleşmiş haliydi.\nEvet. Var oluşunun anlamı bu genç krala hizmet etmekti.\nTufan kıtayı ve Lemurya uygarlığını denizin altına gömdüğünde bile, bu inancından asla sapmadı."
+    Text = "<Title:Giriş>\nTarih öncesi Lemurya uygarlığında yaşayan ailesi, bütünüyle dindar ruhani uygulayıcılardı.\nÇocukluğundan itibaren özenle ruhani eğitimini sürdürdü ve büyüdüğünde hayalini gerçekleştirerek başkentin Tapınağı'na rahip olarak girdi.\nBir mucize özlüyordu, ruhani deneyimler arzuluyordu, ama bunlar asla gelmedi.\nTulu tahta çıktığında, onun yanında hizmet eden Baş Rahibe oldu.\nYeni kralı ilk gördüğünde, dayanılmaz bir baş dönmesi ve sevinç hissetti; o an anladı—o, özlemini çektiği ilahi varlığın cisimleşmiş haliydi.\nEvet. Var oluşunun anlamı bu genç krala hizmet etmekti.\nTufan kıtayı ve Lemurya uygarlığını denizin altına gömdüğünde bile, bu inancından asla sapmadı."
   },
   CollectionHall_57600_LockTip = {
     Text = "Düşdiyarı'nı Tamamla: \"Nâmahrem Kıl\""
   },
   CollectionHall_57600_Title = {Text = "Miryam"},
   CollectionHall_57601_Desc = {
-    Text = "Tohumları boyutlar arasındaki sınırlara saçmak—ve sonra, aşk uğruna, türünün yerine getirmek için doğduğu üreme zorunluluğunu terk etmek.\n\nSaya bu evrene tesadüfen sürüklendi; yıldızlar arası bir gezgin olan Tinktur'un keşfettiği bir Gümüş Çekirdek'ten uyandı. Kaybolmuş ve arayan Saya, ıssız bir gezegende oyalandı—ta ki Mythag'ın Koruyucusu ile karşılaşana dek. Keşifler ve derin sohbetler aracılığıyla, birbirinden tamamen farklı iki varlık, aşkın ne anlama geldiği sorusuna aynı cevabı buldu.\n\nHatıralar bulanıklaşabilir. Hatıralar solabilir. Ama önemli olanlarla bir kez kurulan bağ, onu yeniden bulacaktır. Unutuşla dolu bir dünyada, ıstırabına sımsıkı tutunuyor—aşk dediği o şeye."
+    Text = "<Title:Giriş>\nTohumları boyutlar arasındaki sınırlara saçmak—ve sonra, aşk uğruna, türünün yerine getirmek için doğduğu üreme zorunluluğunu terk etmek.\n\nSaya bu evrene tesadüfen sürüklendi; yıldızlar arası bir gezgin olan Tinktur'un keşfettiği bir Gümüş Çekirdek'ten uyandı. Kaybolmuş ve arayan Saya, ıssız bir gezegende oyalandı—ta ki Mythag'ın Koruyucusu ile karşılaşana dek. Keşifler ve derin sohbetler aracılığıyla, birbirinden tamamen farklı iki varlık, aşkın ne anlama geldiği sorusuna aynı cevabı buldu.\n\nHatıralar bulanıklaşabilir. Hatıralar solabilir. Ama önemli olanlarla bir kez kurulan bağ, onu yeniden bulacaktır. Unutuşla dolu bir dünyada, ıstırabına sımsıkı tutunuyor—aşk dediği o şeye."
   },
   CollectionHall_57601_LockTip = {
     Text = "\"Saya\"yı uyandırdıktan sonra açılır"
   },
-  CollectionHall_57601_Title = {Text = "Shaye"},
+  CollectionHall_57601_Title = {Text = "Saya"},
   CollectionHall_57602_Desc = {
-    Text = "Kadim efsanelere göre dünyada iki büyük canavar vardır; biri uçsuz bucaksız derinliklerde, diğeri ise Cennet Bahçesi'nin doğusunda yaşar.\nBu iki canavar ancak zamanın sonuna gelindiğinde buluşabilir ve yaşam döngüsü karşılığında Hayatın Anası Tiamat'a kurban olarak sunulurlar.\nLotan, efsanenin ardında gizlenen \"Canavar\"dır.\nO, gezegenin doğal bir ürünüdür ve efsaneden farklı olarak hem Derin Suların hem de Cennet Bahçesi'nin Ruhunun ta kendisidir.\nO, saf Kaos gücüdür; vahşi, özgür bir ruhtur ve tanımlanmamış bir düzendir.\nSemptom: Yıkım ve Hükümranlık, dünyanın ona bahşettiği güçlerdir; bu iki zıt içgüdü Lotan'ın içinde çarpışır. Onu parçalayacak kadar güçlü olan bu kuvvetleri dengelemek için, yıkım arzusunu savaş yoluyla serbest bırakması gerekir.\nLotan'a Gezegen tarafından tarihi koruma görevi verilmiştir. Onun \"işi\", Gezegen'in iradesini takip ederek, Gezegen'in kaderini etkileyen kişileri ortadan kaldırmak ve yenmektir—ancak bu tür bireyler bin yıllar boyunca nadiren ortaya çıkar.\nGörevinin gelmesini beklerken geçen sonsuz ve sıkıcı sürede, Lotan bir rakibin ortaya çıkmasını arzular.\nBu nedenle bir zamanlar gözlerini Lemurya'nın genç kralına dikmiş, hatta düşen yıldızlar felaketini bile çağırmıştır.\nAncak bunların hiçbiri onun coşkun savaş iradesini azaltamamıştır; yeniden dirilişiyle birlikte bu irade yalnızca daha da güçlenmiştir."
+    Text = "<Title:Giriş>\nKadim efsanelere göre dünyada iki büyük canavar vardır; biri uçsuz bucaksız derinliklerde, diğeri ise Cennet Bahçesi'nin doğusunda yaşar.\nBu iki canavar ancak zamanın sonuna gelindiğinde buluşabilir ve yaşam döngüsü karşılığında Hayatın Anası Tiamat'a kurban olarak sunulurlar.\nLotan, efsanenin ardında gizlenen \"Canavar\"dır.\nO, gezegenin doğal bir ürünüdür ve efsaneden farklı olarak hem Derin Suların hem de Cennet Bahçesi'nin Ruhunun ta kendisidir.\nO, saf Kaos gücüdür; vahşi, özgür bir ruhtur ve tanımlanmamış bir düzendir.\nSemptom: Yıkım ve Hükümranlık, dünyanın ona bahşettiği güçlerdir; bu iki zıt içgüdü Lotan'ın içinde çarpışır. Onu parçalayacak kadar güçlü olan bu kuvvetleri dengelemek için, yıkım arzusunu savaş yoluyla serbest bırakması gerekir.\nLotan'a Gezegen tarafından tarihi koruma görevi verilmiştir. Onun \"işi\", Gezegen'in iradesini takip ederek, Gezegen'in kaderini etkileyen kişileri ortadan kaldırmak ve yenmektir—ancak bu tür bireyler bin yıllar boyunca nadiren ortaya çıkar.\nGörevinin gelmesini beklerken geçen sonsuz ve sıkıcı sürede, Lotan bir rakibin ortaya çıkmasını arzular.\nBu nedenle bir zamanlar gözlerini Lemurya'nın genç kralına dikmiş, hatta düşen yıldızlar felaketini bile çağırmıştır.\nAncak bunların hiçbiri onun coşkun savaş iradesini azaltamamıştır; yeniden dirilişiyle birlikte bu irade yalnızca daha da güçlenmiştir."
   },
   CollectionHall_57602_LockTip = {
     Text = "\"Lotan\"ı Uyandır"
   },
   CollectionHall_57602_Title = {Text = "Lotan"},
   CollectionHall_57603_Desc = {
-    Text = "Bir zamanlar Necrovia'nın veliaht prensi olan Doresain, şimdi ölümün tanrısı, Gulyabanilerin Kralı olarak saygı görmektedir.\nBilge ve adil bir genç adam olmasına rağmen, benzersiz \"zevki\" —nekrofaji— nedeniyle kraliyet ailesi tarafından şüpheyle karşılanıyordu.\nTahttan çekilmesinden önceki gece, kral Doresain'i zehirledi. Bedeni parçalanıp yutulurken, bilinci tapınakta muhafaza edilen varlıkla birleşti ve kendi etinin tadına bakmasına olanak tanıdı.\nO şaşırtıcı tatlılık, o günden beri rüyalarına musallat olmuştur.\nYemek yemeyi romantik bir sanat olarak görür; yalnızca ilkel bir açlığı gidermek değil, unutulmuş olanı anma eylemi olarak.\nÇözünme her şeyi yok eder, geçmişin rüzgârla birlikte solmasına izin verir.\nAma Doresain tüm canlıların efsanelerine ve sıradanlığına tanıklık edecek, onların kanını ve etini hatıralarında sonsuza dek koruyacaktır."
+    Text = "<Title:Giriş>\nBir zamanlar Necrovia'nın veliaht prensi olan Doresain, şimdi ölümün tanrısı, Gulyabanilerin Kralı olarak saygı görmektedir.\nBilge ve adil bir genç adam olmasına rağmen, benzersiz \"zevki\" —nekrofaji— nedeniyle kraliyet ailesi tarafından şüpheyle karşılanıyordu.\nTahttan çekilmesinden önceki gece, kral Doresain'i zehirledi. Bedeni parçalanıp yutulurken, bilinci tapınakta muhafaza edilen varlıkla birleşti ve kendi etinin tadına bakmasına olanak tanıdı.\nO şaşırtıcı tatlılık, o günden beri rüyalarına musallat olmuştur.\nYemek yemeyi romantik bir sanat olarak görür; yalnızca ilkel bir açlığı gidermek değil, unutulmuş olanı anma eylemi olarak.\nÇözünme her şeyi yok eder, geçmişin rüzgârla birlikte solmasına izin verir.\nAma Doresain tüm canlıların efsanelerine ve sıradanlığına tanıklık edecek, onların kanını ve etini hatıralarında sonsuza dek koruyacaktır."
   },
   CollectionHall_57603_LockTip = {
     Text = "\"Doresain\"i Uyandır"
   },
   CollectionHall_57603_Title = {Text = "Doresain"},
   CollectionHall_57604_Desc = {
-    Text = "Bir zamanlar bir bölgeye hükmeden bir kraliçeydi.\nAna dünyasının Çözünme tarafından yok edilmesinin ardından, devasa bir göktaşının üzerinde Cambrian Kanyonu'na düştüğü söylenir.\nHayvancılık yönetimi, arazi toplulaştırma ve risk yatırım yönetimi konularında uzmandır.\nHer seyahat ettiğinde, arkasında devasa bir ölümsüz hizmetkâr alayı yürür.\nBiri ayak taburesi olarak hizmet eder, iki ozan eğlence sunar ve dördü araba sürücüsü olarak görev yapar...\nBu manzarayı gören Papa bile mütevazı maiyetinden utanç duyardı."
+    Text = "<Title:Giriş>\nBir zamanlar bir bölgeye hükmeden bir kraliçeydi.\nAna dünyasının Çözünme tarafından yok edilmesinin ardından, devasa bir göktaşının üzerinde Cambrian Kanyonu'na düştüğü söylenir.\nHayvancılık yönetimi, arazi toplulaştırma ve risk yatırım yönetimi konularında uzmandır.\nHer seyahat ettiğinde, arkasında devasa bir ölümsüz hizmetkâr alayı yürür.\nBiri ayak taburesi olarak hizmet eder, iki ozan eğlence sunar ve dördü araba sürücüsü olarak görev yapar...\nBu manzarayı gören Papa bile mütevazı maiyetinden utanç duyardı."
   },
   CollectionHall_57604_LockTip = {
     Text = "Psişe Derindalışını Tamamla: \"Alevlerin Şöleni\""
   },
   CollectionHall_57604_Title = {Text = "Wanda"},
   CollectionHall_57605_Desc = {
-    Text = "Tinktur'un kız kardeşi, paylaştıkları rahimde büyümesini engelleyen tehlikeli bir \"Yetenek\" ile doğmuştur.\nUğursuzluk getirdiği gerekçesiyle bebekken Sürgün edilmiş, yalnızca Tinktur'un fedakârlıkları sayesinde hayatta kalmıştır—üst sınıftan kaynak toplayıp çoğunu Faint'in bakımına vermiştir.\nFelaket vurduğunda, Tinktur kaçış \"biletlerini\" güvence altına aldı—ancak ayrılış anında Faint ilk isyanını sahneye koydu:\nRahimden çıkarak, Tinktur kendisine ayrılan kurtuluşu almadığı takdirde Herkesin yaşam enerjisini tüketeceğini tehdit etti.\n\"Kusurlu\" doğasından duyduğu öz nefretle boğuşarak bodrumlarda ve karanlık köşelerde saklanır.\nYemek konusundaki seçiciliği bile çocuklukta kendini aç bırakma girişimlerinden kaynaklanır—Tinktur'un omuzlarından bir yük daha az."
+    Text = "<Title:Giriş>\nTinktur'un kız kardeşi, paylaştıkları rahimdeki gelişimini engelleyen tehlikeli bir \"Yetenek\" ile doğdu.\nUğursuzluk getirdiği gerekçesiyle henüz bir bebekken sürgün edildi ve yalnızca Tinktur'un fedakarlıkları sayesinde hayatta kaldı; Tinktur üst sınıftan kaynak toplarken çoğunu Faint'in bakımına harcıyordu.\nFelaket baş gösterdiğinde Tinktur kaçış \"biletlerini\" temin etti; ancak ayrılış anında Faint ilk isyanını başlattı:\nRahimden çıktı ve Tinktur onun için hazırlanan kurtuluşu kabul etmedikçe Herkesin yaşam enerjisini tüketmekle tehdit etti.\n\"Kusurlu\" doğası yüzünden kendinden nefret eden Faint, bodrum katlarında ve karanlık köşelerde saklanır.\nYemek seçmesi bile, çocukluğunda kendini aç bırakma girişimlerinden kaynaklanmaktadır; böylece Tinktur'un taşıması gereken bir yük daha az olacaktı."
   },
   CollectionHall_57605_LockTip = {
     Text = "\"Faint\"i Uyandır"
   },
   CollectionHall_57605_Title = {Text = "Soluk"},
   CollectionHall_57606_Desc = {
-    Text = "Kathigu-Ra, çöl bölgesinde doğmuş bir yetimdir. Henüz genç bir kızken, benzer trajik kaderleri paylaşan pek çok yerel çocuğu himayesine almıştı.\nBu çocuklara hayatta kalma mücadelelerinde önderlik etmek için, onları kötü niyetli tehlikelerden koruyacak sahte bir dış görünüşü titizlikle inşa etti.\nBirçokları için o, zalimliğin ve çılgınlığın vücut bulmuş halidir.\nHer çatışmada, silahının önünde durmaya cüret edenlere en azgın tutkuyla ve en acımasız yöntemlerle karşılık verir.\nZamanla, bölgedeki henüz dili bile dönmeyen bebekler bile bilir oldu ki, o sonsuz kum denizinin üzerinde kehribar renginde bir azrail vardır.\nN ile girdiği bir hesaplaşmada, beklendiği üzere o oyunu kaybetti ve böylece her şeyini yitirdi.\nAma N bile onun uzun süredir Yıldızlar arasından bir Kadim tarafından izlendiğini bilmiyordu.\nKaderinde yazılı ölümü deneyimledikten sonra, O'nun gücünü ve O'nun kendisi için belirlediği görevi usulünce devraldı.\nOnun içinde Yıldızlar arasından gelen bir varlık barınır; o, çoktan Onlardan biri olabilecek kapasiteye ulaşmıştır.\nO kaçınılmaz son an geldiğinde, her şeyi bir kenara bırakacak ve bir kez daha en yüce göklere dönecek, ilk ve son sığınak olacaktır."
+    Text = "<Title:Giriş>\nKathigu-Ra, çöl bölgesinde doğmuş bir yetimdir. Henüz genç bir kızken bile, benzer trajik kaderleri paylaşan birçok yerel çocuğu yanına almıştı.\nBu çocuklara hayatta kalma mücadelelerinde önderlik etmek için, onları kötü niyetli zararlardan koruyacak sahte bir dış görünüşü titizlikle inşa etti.\nBirçoklarına göre o, zalimliğin ve deliliğin somutlaşmış haliydi.\nHerhangi bir çatışmada, silahının karşısına dikilmeye cüret edenlere en çılgınca tutku ve en acımasız yöntemlerle karşılık verir.\nZamanla, bölgenin henüz konuşmayı bilmeyen bebekleri bile sonsuz kum denizinin üzerinde kehribar rengi bir azrailin var olduğunu öğrendi.\nN ile olan bir yüzleşmede, şaşırtıcı olmayan bir şekilde o oyunu kaybetti ve böylece her şeyini yitirdi.\nFakat N bile, onun yıldızlar arasındaki bir Kadim Varlık tarafından uzun zamandır izlendiğini bilmiyordu.\nKaderindeki ölümü tecrübe ettikten sonra, O'nun gücünü ve O'nun kendisi için belirlediği görevi layıkıyla devraldı.\nİçinde Yıldızlar arasından gelen bir varlık barınır; uzun zamandır Onlardan biri olma yetisine sahiptir.\nO son an kaçınılmaz olarak geldiğinde, her şeyi bir kenara bırakıp en yüksek göklere bir kez daha dönecek, ilk ve son sığınak olacaktır."
   },
   CollectionHall_57606_LockTip = {
     Text = "Psişe Derindalışını Tamamla: \"Ölümsüz Gündönümü\""
   },
   CollectionHall_57606_Title = {Text = "Kathigu-Ra"},
   CollectionHall_57607_Desc = {
-    Text = "Doll: Cehennem bir zamanlar Mythag'ın gurur kaynağıydı. Çözünme'ye karşı sürdürülen uzun savaşta, Çözünme'nin bedeni aşındırırken aynı zamanda hakikate giden bir yol açtığını fark etti.\nÜzerinde gizemli kelimeler kazılı kadim bir tabletle tesadüfen temas ettikten sonra, bu karanlık ve sınırsız yolda yürümeye karar verdi; doll bedenini değiştirerek ömrünü uzatma şansından vazgeçti ve Çözünme'nin beyin muhafazasını aşındırmasına izin verdi.\nSonunda istediğini elde etti, Çözünme'nin doğasına dair derin bir kavrayış kazandı; ancak bunun bedeli tamamen yok oluş ve unutuluş oldu.\nBir zamanlar herkese yol gösteren fener gibi inancı ve aklı yok olduğunda, Doll: Cehennem okulun öğretim üyeleri ve öğrencilerinin göremediği yerlerde yıkım saçmaya başladı. Birkaç ölümcül olaya \"yardım\" ettikten sonra Mythag tarafından keşfedildi ve en üst düzey gözetim ve baskı altına alındı.\nYine de çökmekte olan mankenin ardında, bir dahinin ölümsüz ruhu hâlâ dünyanın ötesindeki çok daha derin ve karanlık bir şeyle rezonansa giriyormuş gibi görünüyordu."
+    Text = "<Title:Giriş>\nDoll: Cehennem bir zamanlar Mythag'ın gurur kaynağıydı. Çözünme'ye karşı sürdürülen uzun savaşta, Çözünme'nin bedeni aşındırırken aynı zamanda hakikate giden bir yol açtığını fark etti.\nÜzerinde gizemli kelimeler kazılı kadim bir tabletle tesadüfen temas ettikten sonra, bu karanlık ve sınırsız yolda yürümeye karar verdi; doll bedenini değiştirerek ömrünü uzatma şansından vazgeçti ve Çözünme'nin beyin muhafazasını aşındırmasına izin verdi.\nSonunda istediğini elde etti, Çözünme'nin doğasına dair derin bir kavrayış kazandı; ancak bunun bedeli tamamen yok oluş ve unutuluş oldu.\nBir zamanlar herkese yol gösteren fener gibi inancı ve aklı yok olduğunda, Doll: Cehennem okulun öğretim üyeleri ve öğrencilerinin göremediği yerlerde yıkım saçmaya başladı. Birkaç ölümcül olaya \"yardım\" ettikten sonra Mythag tarafından keşfedildi ve en üst düzey gözetim ve baskı altına alındı.\nYine de çökmekte olan mankenin ardında, bir dahinin ölümsüz ruhu hâlâ dünyanın ötesindeki çok daha derin ve karanlık bir şeyle rezonansa giriyormuş gibi görünüyordu."
   },
   CollectionHall_57607_LockTip = {
     Text = "\"Doll: Cehennem\"i Uyandır"
@@ -5430,42 +5773,42 @@ local Text_CollectionHall = readonly({
     Text = "Doll: Cehennem"
   },
   CollectionHall_57608_Desc = {
-    Text = "Yalnızca güzelliğiyle yoksulluktan sosyetenin zirvesine yükselen bir şarkıcı.\nFelaket vurduğunda, merhamet ve iyilikler ona son kaçış \"biletini\" kazandırdı—herkes onu kendisi için saklayacağını düşünse de, gizlice kız kardeşi Faint için ayırmıştı.\nSon anda Faint isyan etti. Doğaüstü gücüyle, Tinktur o koltuğa oturmadığı takdirde koruyucu beşiklerinden ayrılmakla tehdit etti—gezegen yok olurken kız kardeşini hayatta kalmaya zorladı.\n\nUyanış, ezici bir suçluluk duygusu getirdi. Tinktur artık Faint'in hayatta kaldığına... ya da bir şekilde yeniden dirildiğine inanıyor.\nSaplantılı bir şekilde onu arıyor; bu arayışta ne masraftan ne de tehlikeden kaçınıyor."
+    Text = "<Title:Giriş>\nYalnızca güzelliğiyle yoksulluktan sosyetenin zirvesine yükselen bir şarkıcı.\nFelaket vurduğunda, merhamet ve iyilikler ona son kaçış \"biletini\" kazandırdı—herkes onu kendisi için saklayacağını düşünse de, gizlice kız kardeşi Faint için ayırmıştı.\nSon anda Faint isyan etti. Doğaüstü gücüyle, Tinktur o koltuğa oturmadığı takdirde koruyucu beşiklerinden ayrılmakla tehdit etti—gezegen yok olurken kız kardeşini hayatta kalmaya zorladı.\n\nUyanış, ezici bir suçluluk duygusu getirdi. Tinktur artık Faint'in hayatta kaldığına... ya da bir şekilde yeniden dirildiğine inanıyor.\nSaplantılı bir şekilde onu arıyor; bu arayışta ne masraftan ne de tehlikeden kaçınıyor."
   },
   CollectionHall_57608_LockTip = {
     Text = "\"Tinct\"i Uyandır"
   },
   CollectionHall_57608_Title = {Text = "Tinktur"},
   CollectionHall_57609_Desc = {
-    Text = "\"Mythag'ın Beyni\" olarak bilinen dahi bir akademisyen ve Mythag'ın dış danışmanlarından biri. 14 yaşında kabul edildi ve Alistair'in yaşam destek sistemlerinde devrim yarattı.\nSaha çalışması sırasında Çözünme'ye yakalandıktan sonra, son günlerini 80 sayfalık bir Uyanış kılavuzu hazırlayarak geçirdi.\nTakipçileri kılavuzun talimatlarına uyarak Gümüş'ünü Uyandırma Cihazı'na yerleştirdi ve \"Doll'un Uyandırıcı versiyonunu\" yarattı.\n\nKendini sessiz sedasız Uyandırdı: giyindi, laboratuvara yürüdü ve araştırmasına kaldığı yerden devam etti.\nDahilik, görünüşe göre ölüm tarafından bile kesintiye uğratılamaz."
+    Text = "<Title:Giriş>\n\"Mythag'ın Beyni\" olarak bilinen dahi bir akademisyen ve Mythag'ın dış danışmanlarından biri. 14 yaşında kabul edildi ve Alistair'in yaşam destek sistemlerinde devrim yarattı.\nSaha çalışması sırasında Çözünme'ye yakalandıktan sonra, son günlerini 80 sayfalık bir Uyanış kılavuzu hazırlayarak geçirdi.\nTakipçileri kılavuzun talimatlarına uyarak Gümüş'ünü Uyandırma Cihazı'na yerleştirdi ve \"Doll'un Uyandırıcı versiyonunu\" yarattı.\n\nKendini sessiz sedasız Uyandırdı: giyindi, laboratuvara yürüdü ve araştırmasına kaldığı yerden devam etti.\nDahilik, görünüşe göre ölüm tarafından bile kesintiye uğratılamaz."
   },
   CollectionHall_57609_LockTip = {
     Text = "\"Doll\"u Uyandır"
   },
   CollectionHall_57609_Title = {Text = "Bebek"},
   CollectionHall_57610_Desc = {
-    Text = "Çözünme tarafından yutulmuş dünyasından, ölü bir insanın bedenine girerek kaçan bir ruh varlığı.\nÇözünme bu yeni bedeni de enfekte ettiğinde, tuzağa düştü—özü çürüyen ete bağlandı.\nPanik onu Mythag'a sürükledi; burada ırkının bilgisini Uyandırıcı dönüşümü karşılığında takas etti.\nŞimdi mekanik ve ruhani enerji üzerine araştırma yapıyor; karanlıktan ve uykudan kaçınıyor—Çözünme'yi doğrudan incelemekten çok korkuyor."
+    Text = "<Title:Giriş>\nÇözünme tarafından yutulmuş dünyasından, ölü bir insanın bedenine girerek kaçan bir ruh varlığı.\nÇözünme bu yeni bedeni de enfekte ettiğinde, tuzağa düştü—özü çürüyen ete bağlandı.\nPanik onu Mythag'a sürükledi; burada ırkının bilgisini Uyandırıcı dönüşümü karşılığında takas etti.\nŞimdi mekanik ve ruhani enerji üzerine araştırma yapıyor; karanlıktan ve uykudan kaçınıyor—Çözünme'yi doğrudan incelemekten çok korkuyor."
   },
   CollectionHall_57610_LockTip = {
     Text = "\"Winkle\"ı Uyandır"
   },
   CollectionHall_57610_Title = {Text = "Winkle"},
   CollectionHall_57611_Desc = {
-    Text = "Astral düzlemin gri denizlerinde oluşmuş ruhani bir varlık.\nBinlerce yıl sürüklendikten sonra, psişik gezginleri takip ederek Toprak'a geldi; arzuları tattı ve bilgeliklerini özümsemek için Derin Denizi'nde kafalar biriktirdi.\nOn altı yüzyıl önce, bir Uyandırıcı'yı ele geçirdiğinde ve ardından onun başı kesildiğinde, gerçek doğası ortaya çıktı—ihtiyaçtan çok eğlence için avlanan bir ruh paraziti. Nergis Dükkanı'nın asıl Dükkâncısı onu ehlileştirdi ve öyle gerçek bir bağ kurdu ki, canavar onun ölümünü arzular hale geldi—yüzünü, dükkanını, mirasını devralmak için.\nŞimdi Nergis Dükkanı'nı usulünce işletiyor; kafaları yalnızca okült sözleşmelerle alıyor, yalnızlığını müşteri sohbetleriyle dindirirken sevdiğinin şehrini koruyor."
+    Text = "<Title:Giriş>\nAstral düzlemin gri denizlerinde oluşmuş ruhani bir varlık.\nBinlerce yıl sürüklendikten sonra, psişik gezginleri takip ederek Toprak'a geldi; arzuları tattı ve bilgeliklerini özümsemek için Derin Denizi'nde kafalar biriktirdi.\nOn altı yüzyıl önce, bir Uyandırıcı'yı ele geçirdiğinde ve ardından onun başı kesildiğinde, gerçek doğası ortaya çıktı—ihtiyaçtan çok eğlence için avlanan bir ruh paraziti. Nergis Dükkanı'nın asıl Dükkâncısı onu ehlileştirdi ve öyle gerçek bir bağ kurdu ki, canavar onun ölümünü arzular hale geldi—yüzünü, dükkanını, mirasını devralmak için.\nŞimdi Nergis Dükkanı'nı usulünce işletiyor; kafaları yalnızca okült sözleşmelerle alıyor, yalnızlığını müşteri sohbetleriyle dindirirken sevdiğinin şehrini koruyor."
   },
   CollectionHall_57611_LockTip = {
     Text = "Özel Görev Kayıtlarını Tamamla: \"Yağmur Kasabasının Hayaleti\""
   },
   CollectionHall_57611_Title = {Text = "Nergis"},
   CollectionHall_57612_Desc = {
-    Text = "Hayattayken gezici bir sihirbazdı.\nBir sirkte büyümüş, hayatı pek çok \"dışlanmış\"la doluydu—hırsızlar, kaçaklar, yetimler, engelliler ve biçimsizler...\nCasiah da onların arasındaydı—duygu ya da empati kapasitesinden yoksun doğmuştu.\nBir ayrılmış sapkın olduktan sonra bile izleyicileri büyülemeye devam eden olağanüstü bir performansçıydı. \"Harikalar diyarı\" gösterileri seyircileri içi boşalmış hissettiriyor, hayatlarını grileştiriyordu; ta ki birçoğu intiharı seçene dek.\nPerdenin ardında, onların umutsuzluğundan hasat edilen tatlı duygusal özü yudumluyordu.\nGösterinin bedeli mi? Yalnızca sürdürülebilir beslenme."
+    Text = "<Title:Giriş>\nHayattayken gezici bir sihirbazdı.\nBir sirkte büyümüş, hayatı pek çok \"dışlanmış\"la doluydu—hırsızlar, kaçaklar, yetimler, engelliler ve biçimsizler...\nCasiah da onların arasındaydı—duygu ya da empati kapasitesinden yoksun doğmuştu.\nBir ayrılmış sapkın olduktan sonra bile izleyicileri büyülemeye devam eden olağanüstü bir performansçıydı. \"Harikalar diyarı\" gösterileri seyircileri içi boşalmış hissettiriyor, hayatlarını grileştiriyordu; ta ki birçoğu intiharı seçene dek.\nPerdenin ardında, onların umutsuzluğundan hasat edilen tatlı duygusal özü yudumluyordu.\nGösterinin bedeli mi? Yalnızca sürdürülebilir beslenme."
   },
   CollectionHall_57612_LockTip = {
     Text = "\"Casiah\"ı Uyandır"
   },
   CollectionHall_57612_Title = {Text = "Casiah"},
   CollectionHall_57613_Desc = {
-    Text = "Bir zaman çizelgesi anomalisi. Alternatif bir boyuttan gelen Ramona'nın başka bir olasılığı.\nKriz sırasında, Koruyucu'nun güvenliğini sağlamak için Uyandırıcı güçlerine teslim oldu.\n@2'in bilinci onun içinde varlığını sürdürüyor, hâkimiyet için savaşıyor ve onu bitmeyen bir ıstıraba maruz bırakıyor.\nKusursuz görünümünü koruyorMükemmel saçlar, düzenli rutinler—ancak gizlice dalıp gitme anları ve ani ses değişimleriyle mücadele ediyor.\nEndişelenmeyin: farklı yollardan doğmuş olsa da, her eylemi Koruyucu'ya ve dünyanın huzuruna hizmet eder."
+    Text = "<Title:Giriş>\nBir zaman çizelgesi anomalisi. Alternatif bir boyuttan gelen Ramona'nın başka bir olasılığı.\nKriz sırasında, Koruyucu'nun güvenliğini sağlamak için Uyandırıcı güçlerine teslim oldu.\n@2'in bilinci onun içinde varlığını sürdürüyor, hâkimiyet için savaşıyor ve onu bitmeyen bir ıstıraba maruz bırakıyor.\nKusursuz görünümünü koruyorMükemmel saçlar, düzenli rutinler—ancak gizlice dalıp gitme anları ve ani ses değişimleriyle mücadele ediyor.\nEndişelenmeyin: farklı yollardan doğmuş olsa da, her eylemi Koruyucu'ya ve dünyanın huzuruna hizmet eder."
   },
   CollectionHall_57613_LockTip = {
     Text = "Psişe Derindalışını Tamamla: \"Bir Adım Uzakta\""
@@ -5474,14 +5817,14 @@ local Text_CollectionHall = readonly({
     Text = "Ramona: Zaman Aşınmışı"
   },
   CollectionHall_57614_Desc = {
-    Text = "Şiirin ve güllerin diyarında doğdu; o, şiirin ruhudur.\nRuh, kelimelerle örülmüş düşlerde dolaşır; her güneş ışığının açışına sevinir, her çiçeğin solmasına ağlar.\nDüşünür, kederle dolar, başka bir ruhun yoldaşlığını özler.\nSonra, çiçeklerle bezeli bir avluda genç bir bahçıvan onun önüne bir gül koydu.\nVe o kızardı, gülümsedi, çiçeği nazikçe aldı.\n\"Sonunda, artık yalnız değilim.\"\nO an, buna yürekten inandı."
+    Text = "<Title:Giriş>\nŞiirin ve güllerin diyarında doğdu; o, şiirin ruhudur.\nRuh, kelimelerle örülmüş düşlerde dolaşır; her güneş ışığının açışına sevinir, her çiçeğin solmasına ağlar.\nDüşünür, kederle dolar, başka bir ruhun yoldaşlığını özler.\nSonra, çiçeklerle bezeli bir avluda genç bir bahçıvan onun önüne bir gül koydu.\nVe o kızardı, gülümsedi, çiçeği nazikçe aldı.\n\"Sonunda, artık yalnız değilim.\"\nO an, buna yürekten inandı."
   },
   CollectionHall_57614_LockTip = {
     Text = "Özel Operasyonları Tamamla: \"Rose'un Meskeni\""
   },
   CollectionHall_57614_Title = {Text = "Horla"},
   CollectionHall_57615_Desc = {
-    Text = "Kadim çağlardan bu yana Aram halkının tek kraliçesi.\nÇocukken Kutsal Ağaç'ın elçisi olarak saygı görür, Aram kralının fermanlarını iletirdi. İlk isyan eyleminin ardından kurban olarak Aram halkının Kutsal Nehir'ine atıldı, ancak ağacın iradesini Uyandırdı.\nBedeni ağacın özsuyu ile birleşti, kanı ağacın kökleri boyunca aktı. O Ana Ağaç'tır ve Ana Ağaç da odur.\nAncak Çözünme'nin gücü Aram halkının soy çizgisini kirletti ve o, Ana Ağaç'ın yerine yozlaşmayı kendi bedeniyle taşımayı gönüllü olarak kabul etti; Aram halkı için bir umut kırıntısı aradı.\nArtık Aram halkı tarihin akıntılarında kaybolduğuna göre, yalnızca Ana Ağaç'ın yükselişi ve çöküşü, onunla bağlı hikayelerin sessiz tanığı olarak kalmaktadır."
+    Text = "<Title:Giriş>\nKadim çağlardan bu yana Aram halkının tek kraliçesi.\nÇocukken Kutsal Ağaç'ın elçisi olarak saygı görür, Aram kralının fermanlarını iletirdi. İlk isyan eyleminin ardından kurban olarak Aram halkının Kutsal Nehir'ine atıldı, ancak ağacın iradesini Uyandırdı.\nBedeni ağacın özsuyu ile birleşti, kanı ağacın kökleri boyunca aktı. O Ana Ağaç'tır ve Ana Ağaç da odur.\nAncak Çözünme'nin gücü Aram halkının soy çizgisini kirletti ve o, Ana Ağaç'ın yerine yozlaşmayı kendi bedeniyle taşımayı gönüllü olarak kabul etti; Aram halkı için bir umut kırıntısı aradı.\nArtık Aram halkı tarihin akıntılarında kaybolduğuna göre, yalnızca Ana Ağaç'ın yükselişi ve çöküşü, onunla bağlı hikayelerin sessiz tanığı olarak kalmaktadır."
   },
   CollectionHall_57615_LockTip = {
     Text = "\"Thais\"i Uyandır"
@@ -5491,7 +5834,7 @@ local Text_CollectionHall = readonly({
     Text = "Yıldızların Arasında"
   },
   CollectionHall_57617_Desc = {
-    Text = "Mythag Üniversitesi'nin ruh sağlığı uzmanı, Müfettişlerin psikolojik ihtiyaçlarıyla ilgilenir.\nYumuşak tavırları ve nezaketiyle sevilmesine rağmen, bazı üyeler onu görünce içgüdüsel bir korku duyar.\nBelki çayındaki tanımlanamayan otlardan, belki de kimsenin onu gülümsemedeki hâlinden başka bir şekilde görmemiş olmasından—her ne olursa olsun, etkisi insanın iliğini dondurur."
+    Text = "<Title:Giriş>\nMythag Üniversitesi'nin ruh sağlığı uzmanı, Müfettişlerin psikolojik ihtiyaçlarıyla ilgilenir.\nYumuşak tavırları ve nezaketiyle sevilmesine rağmen, bazı üyeler onu görünce içgüdüsel bir korku duyar.\nBelki çayındaki tanımlanamayan otlardan, belki de kimsenin onu gülümsemedeki hâlinden başka bir şekilde görmemiş olmasından—her ne olursa olsun, etkisi insanın iliğini dondurur."
   },
   CollectionHall_57617_LockTip = {
     Text = "Prolog'u Tamamla"
@@ -5506,70 +5849,70 @@ local Text_CollectionHall = readonly({
     Text = "Yabancılar"
   },
   CollectionHall_57621_Desc = {
-    Text = "William, Mythag'da kıdemli bir araştırmacıdır ve genç Koruyucular tarafından derin bir saygıyla karşılanır. Bir zamanlar, adını bile anmaya cesaret edemediği nedenlerle, kampüs duvarlarının ötesine adım atmaktan çok korkuyordu; kendini araştırmalara gömüyor, istihbarat grubunda sessizce görev yapıyordu. Ancak arkadaşının ölümünden sonra her şey değişti. Eski alışkanlıklarını terk etti ve kendini ön saflara attı—arkadaşının bir zamanlar yaptığını yaparak, sanki onun yarım kalan işini onun adına tamamlıyormuş gibi.\nŞimdi William, hafızanın yavaş aşınmasına karşı kırılgan bir tılsım olarak, kırık bir Gümüş Anahtar'ı her an yanında taşıyor."
+    Text = "<Title:Giriş>\nWilliam, Mythag'da kıdemli bir araştırmacıdır ve genç Koruyucular tarafından derin bir saygıyla karşılanır. Bir zamanlar, adını bile anmaya cesaret edemediği nedenlerle, kampüs duvarlarının ötesine adım atmaktan çok korkuyordu; kendini araştırmalara gömüyor, istihbarat grubunda sessizce görev yapıyordu. Ancak arkadaşının ölümünden sonra her şey değişti. Eski alışkanlıklarını terk etti ve kendini ön saflara attı—arkadaşının bir zamanlar yaptığını yaparak, sanki onun yarım kalan işini onun adına tamamlıyormuş gibi.\nŞimdi William, hafızanın yavaş aşınmasına karşı kırılgan bir tılsım olarak, kırık bir Gümüş Anahtar'ı her an yanında taşıyor."
   },
   CollectionHall_57621_LockTip = {
     Text = "Prolog'u Tamamla"
   },
   CollectionHall_57621_Title = {Text = "William"},
   CollectionHall_57622_Desc = {
-    Text = "Cité'den bir bahçıvan, Horla'nın çocukluk can dostu.\nHorla en çaresiz olduğunda, Colette ona bir bahçeyle en unutulmaz mutlu anları yaşattı.\nHorla'nın yeteneği kök salmaya başladığında, Colette alevli bir yangınla onun servetini, şöhretini ve hayatını elinden aldı.\nHerbert ile iş birliği yaparak Horla'nın Şiiri'ni kullanıp Şiir Dünyası'nı yarattı. Belki arkadaşını anmak için, belki kontrolü ele geçirmek için. Kimse bilmiyor.\nColette her zaman o güzel dizeler arasında anladığı tek şeyin arzu olduğunu iddia etmiştir.\nBundan acı çekiyor. Bununla gurur duyuyor."
+    Text = "<Title:Giriş>\nCité'den bir bahçıvan, Horla'nın çocukluk can dostu.\nHorla en çaresiz olduğunda, Colette ona bir bahçeyle en unutulmaz mutlu anları yaşattı.\nHorla'nın yeteneği kök salmaya başladığında, Colette alevli bir yangınla onun servetini, şöhretini ve hayatını elinden aldı.\nHerbert ile iş birliği yaparak Horla'nın Şiiri'ni kullanıp Şiir Dünyası'nı yarattı. Belki arkadaşını anmak için, belki kontrolü ele geçirmek için. Kimse bilmiyor.\nColette her zaman o güzel dizeler arasında anladığı tek şeyin arzu olduğunu iddia etmiştir.\nBundan acı çekiyor. Bununla gurur duyuyor."
   },
   CollectionHall_57622_LockTip = {
     Text = "Özel Operasyonları Tamamla: \"Rose'un Meskeni\""
   },
   CollectionHall_57622_Title = {Text = "Colette"},
   CollectionHall_57623_Desc = {
-    Text = "Miryam bir zamanlar iki Deborah ile karşılaştı: biri Lemurya'nın rahibesiydi, diğeri Ornn ailesinin hizmetçisi. Biri onun can dostuydu, diğeri de onun can dostuydu.\nOn binlerce yılla ayrılmış iki çağ, iki farklı birey, ama aynı isim, aynı yüz, aynı iyilik. Nadir bir tesadüftü ve Miryam için aynı zamanda kutsal bir işaretti.\nMiryam her iki Deborah'ın kaderlerine tanık oldu: biri Lemurya ile birlikte denizin altına battı, diğeri kendi eliyle sunağa gönderildi, karnı yarılıp öldürüldü.\nTanrı'nın Diyarı hakkındaki bu büyük anlatıda, Deborah'ın hikâyesi yalnızca iki kısa, kıpkırmızı dipnottur."
+    Text = "<Title:Giriş>\nMiryam bir zamanlar iki Deborah ile karşılaştı: biri Lemurya'nın rahibesiydi, diğeri Ornn ailesinin hizmetçisi. Biri onun can dostuydu, diğeri de onun can dostuydu.\nOn binlerce yılla ayrılmış iki çağ, iki farklı birey, ama aynı isim, aynı yüz, aynı iyilik. Nadir bir tesadüftü ve Miryam için aynı zamanda kutsal bir işaretti.\nMiryam her iki Deborah'ın kaderlerine tanık oldu: biri Lemurya ile birlikte denizin altına battı, diğeri kendi eliyle sunağa gönderildi, karnı yarılıp öldürüldü.\nTanrı'nın Diyarı hakkındaki bu büyük anlatıda, Deborah'ın hikâyesi yalnızca iki kısa, kıpkırmızı dipnottur."
   },
   CollectionHall_57623_LockTip = {
     Text = "Düşdiyarı'nı Tamamla: \"Nâmahrem Kıl\""
   },
   CollectionHall_57623_Title = {Text = "Deborah"},
   CollectionHall_57624_Desc = {
-    Text = "Mythag Üniversitesi'nin en iyi bilgi simsarı ve okulun Dedektif Derneği üyesi.\nEşsiz bilgi toplama ve araştırma yeteneklerine sahip olup Londinium genelinde mütevazı bir ün kazanmıştır.\nAslen Aglo Cumhuriyeti'nden olan genç kadın, aile koşulları nedeniyle Londinium'a geldi ve elindeki Mythag sırlarını kullanarak başarıyla kayıt yaptırdı.\nNeşeli gülümsemesine aldanmayın—Mythag hakkındaki bilgisi çoğu insanın fark ettiğinden çok daha derindir."
+    Text = "<Title:Giriş>\nMythag Üniversitesi'nin en iyi bilgi simsarı ve okulun Dedektif Derneği üyesi.\nEşsiz bilgi toplama ve araştırma yeteneklerine sahip olup Londinium genelinde mütevazı bir ün kazanmıştır.\nAslen Aglo Cumhuriyeti'nden olan genç kadın, aile koşulları nedeniyle Londinium'a geldi ve elindeki Mythag sırlarını kullanarak başarıyla kayıt yaptırdı.\nNeşeli gülümsemesine aldanmayın—Mythag hakkındaki bilgisi çoğu insanın fark ettiğinden çok daha derindir."
   },
   CollectionHall_57624_LockTip = {
     Text = "Bölüm 1'i Tamamla: \"Doğu Bölge'nin Muamması\""
   },
   CollectionHall_57624_Title = {Text = "Hannah"},
   CollectionHall_57625_Desc = {
-    Text = "Green Vakfı'nın eski araştırmacısı, Lai Hastanesi'nin müdürü.\nKocası ve kızı öldükten sonra, kızını diriltmenin bir yolunu aramak için her yeri dolaşıyor.\nUzun arayış sürecinde kızının yüzünü unuttu, ayrıca bir zamanlar onu ayakta tutan sevgiyi ve sıcaklığı da unuttu.\nSadece acının kendisini hatırlıyordu."
+    Text = "<Title:Giriş>\nGreen Vakfı'nın eski araştırmacısı, Lai Hastanesi'nin müdürü.\nKocası ve kızı öldükten sonra, kızını diriltmenin bir yolunu aramak için her yeri dolaşıyor.\nUzun arayış sürecinde kızının yüzünü unuttu, ayrıca bir zamanlar onu ayakta tutan sevgiyi ve sıcaklığı da unuttu.\nSadece acının kendisini hatırlıyordu."
   },
   CollectionHall_57625_LockTip = {
     Text = "Bölüm 4'ü Tamamla: \"Sessizliğin Hüküm Sürdüğü Yerde\""
   },
   CollectionHall_57625_Title = {Text = "Francis"},
   CollectionHall_57626_Desc = {
-    Text = "Sona-Nyl adlı geminin kaptanı.\nMemleketi Çözünmüş Beden'e uğrayarak insanların hafızasından silindi, ancak yalnızca o her şeyi hatırlıyor. Bu yüzden insanlar ona deli diyor.\nSahil kasabası, aile, kardeşler... bunların hepsi delinin umutsuzca geri kazanmaya çalıştığı geçmişin parçaları.\nMiryam ile bir anlaşma yaptı: onun ihtiyaç duyduğu kargoyu taşıması karşılığında, uzun süredir uykuda olan bir Hafızayı Uyandırmasına yardım edecekti.\nVe böylece, nazik Rüzgâr ve beyaz kuşlarla çevrili Bakire'yi gördü.\n\"Benim adım Celeste. Bana ihtiyacın olduğu sürece burada kalacağım.\"\nO, bir zamanlar gerçek olan bir vatanın izi, çocukluğunda yaşlılardan duyduğu bir peri masalıydı.\nDemek doğruymuş, diye düşündü. Özlenen o geçmiş anılar gerçekten gerçekmiş."
+    Text = "<Title:Giriş>\nSona-Nyl adlı geminin kaptanı.\nMemleketi Çözünmüş Beden'e uğrayarak insanların hafızasından silindi, ancak yalnızca o her şeyi hatırlıyor. Bu yüzden insanlar ona deli diyor.\nSahil kasabası, aile, kardeşler... bunların hepsi delinin umutsuzca geri kazanmaya çalıştığı geçmişin parçaları.\nMiryam ile bir anlaşma yaptı: onun ihtiyaç duyduğu kargoyu taşıması karşılığında, uzun süredir uykuda olan bir Hafızayı Uyandırmasına yardım edecekti.\nVe böylece, nazik Rüzgâr ve beyaz kuşlarla çevrili Bakire'yi gördü.\n\"Benim adım Celeste. Bana ihtiyacın olduğu sürece burada kalacağım.\"\nO, bir zamanlar gerçek olan bir vatanın izi, çocukluğunda yaşlılardan duyduğu bir peri masalıydı.\nDemek doğruymuş, diye düşündü. Özlenen o geçmiş anılar gerçekten gerçekmiş."
   },
   CollectionHall_57626_LockTip = {
     Text = "Bölüm 6'yı Tamamla: \"Çarpık Yıldızlar\""
   },
   CollectionHall_57626_Title = {Text = "Elton"},
   CollectionHall_57627_Desc = {
-    Text = "Londinium'daki Londinium Ulu Baba'nın Ebedi Lütufları Kilisesi'nin bir yöneticisi; Piskopos'a ve diğer din adamlarına Kilise'nin günlük işleyişini sürdürmede yardımcı olmakla sorumlu.\nBabasının ölümünden sonra, yetenekli ablası aile işini devraldı ve orta düzeyde başarılı bir tüccar oldu—her şey çok yolunda gidiyordu—ta ki o titizlikle kurgulanmış dolandırıcılığa kadar.\nBir gecede anne ve üç kızı hiçbir şeyleri kalmadan ortada kaldı. Ama sorun yoktu; Londinium Piskoposu yardım elini uzatmıştı ve ailesi yanında olduğu sürece hiçbir zorluktan korkmuyordu.\nSonra ablası öldü.\nAnnesi, kederden yıkılarak umutsuzluğa düştü ve hayatını kaybetti.\nBu sırada, ata evini ele geçiren o yüzsüz adam sanat salonları düzenliyor ve zevküsefaya dalıyordu.\nŞaşkınlık, öfke, inanamama... sayısız duygu göğsünde birikti, onu Küllü İskelet'e dönüştürecek bir nefrete dönüştü. Ama böyle hissetmemeliydi—Piskopos, geçmişe bağlı olanların asla ilerleyemeyeceğini ve yalnızca affın özgürlük getirebileceğini söylemişti.\nYapamadı.\n\n\"Kendini katlanmaya zorlama,\" kendine Bayan Fener diyen kadın ona fısıldadı, nazikçe ikna ederek, \"Affetmek göz yummaktır. Haklı olanlar haklarını almalı, kötüler—kötüler de hak ettikleri şekilde cezalandırılmalı.\"\nVe böylece o hanımefendinin elinden aynayı aldı ve Yargı ritüelini başlattı."
+    Text = "<Title:Giriş>\nLondinium'daki Londinium Ulu Baba'nın Ebedi Lütufları Kilisesi'nin bir yöneticisi; Piskopos'a ve diğer din adamlarına Kilise'nin günlük işleyişini sürdürmede yardımcı olmakla sorumlu.\nBabasının ölümünden sonra, yetenekli ablası aile işini devraldı ve orta düzeyde başarılı bir tüccar oldu—her şey çok yolunda gidiyordu—ta ki o titizlikle kurgulanmış dolandırıcılığa kadar.\nBir gecede anne ve üç kızı hiçbir şeyleri kalmadan ortada kaldı. Ama sorun yoktu; Londinium Piskoposu yardım elini uzatmıştı ve ailesi yanında olduğu sürece hiçbir zorluktan korkmuyordu.\nSonra ablası öldü.\nAnnesi, kederden yıkılarak umutsuzluğa düştü ve hayatını kaybetti.\nBu sırada, ata evini ele geçiren o yüzsüz adam sanat salonları düzenliyor ve zevküsefaya dalıyordu.\nŞaşkınlık, öfke, inanamama... sayısız duygu göğsünde birikti, onu Küllü İskelet'e dönüştürecek bir nefrete dönüştü. Ama böyle hissetmemeliydi—Piskopos, geçmişe bağlı olanların asla ilerleyemeyeceğini ve yalnızca affın özgürlük getirebileceğini söylemişti.\nYapamadı.\n\n\"Kendini katlanmaya zorlama,\" kendine Bayan Fener diyen kadın ona fısıldadı, nazikçe ikna ederek, \"Affetmek göz yummaktır. Haklı olanlar haklarını almalı, kötüler—kötüler de hak ettikleri şekilde cezalandırılmalı.\"\nVe böylece o hanımefendinin elinden aynayı aldı ve Yargı ritüelini başlattı."
   },
   CollectionHall_57627_LockTip = {
     Text = "Özel Operasyonları Tamamla: \"Kanın Rengi\""
   },
   CollectionHall_57627_Title = {Text = "Sophia"},
   CollectionHall_57628_Desc = {
-    Text = "Kökeni bilinmeyen bir köle, bir zamanlar Golyat'ın ardından kabilenin lideri olmuştu.\n8 yaşında efendisini öldürdü ve bir tahta varilin içine saklanarak Perizitlerin adasına kadar sürüklendi.\nAşağı bir soy taşır—zayıf, bayağı ve hırslı.\nİktidara geçtikten bir ay içinde başı kesildi; hükümdarlık süresi, diğer liderlerle kıyaslandığında 13. sırada yer aldı.\nPerizit lideri olmak, herkesin emekliliğe kadar sürdürebileceği bir makam değildir."
+    Text = "<Title:Giriş>\nKökeni bilinmeyen bir köle, bir zamanlar Golyat'ın ardından kabilenin lideri olmuştu.\n8 yaşında efendisini öldürdü ve bir tahta varilin içine saklanarak Perizitlerin adasına kadar sürüklendi.\nAşağı bir soy taşır—zayıf, bayağı ve hırslı.\nİktidara geçtikten bir ay içinde başı kesildi; hükümdarlık süresi, diğer liderlerle kıyaslandığında 13. sırada yer aldı.\nPerizit lideri olmak, herkesin emekliliğe kadar sürdürebileceği bir makam değildir."
   },
   CollectionHall_57628_LockTip = {
     Text = "Psişe Derindalışını Tamamla: \"Bir Devin Düşüşü\""
   },
   CollectionHall_57628_Title = {Text = "Iglenn"},
   CollectionHall_57629_Desc = {
-    Text = "Bir zamanlar ebedi krallığın aktarma istasyonuydu; diyar ile dış dünya arasındaki geçidi kontrol ediyor, kaybolmuş tebaayı yuvaya geri yönlendirmekle görevlendiriliyordu.\nKrallık uykuya daldığında ve sürekli olarak deniz girdabının derinliklerine battığında, Faros anavatanıyla olan bağını yitirdi.\nArtık ne başkentle iletişim kurabiliyordu ne de uçsuz bucaksız okyanusta herhangi bir iz bulabiliyordu.\nDenizdeki bir deniz feneri olup eve giden yolu aydınlatamamak—ne büyük bir ironi.\nUzun ve yalnız çağlar boyunca yavaş yavaş delirdi ve işlevini yitirdi; tarih boyunca birçok deniz felaketine yol açtı, ta ki gücünü tüketmesinin ardından kadim bir kahraman tarafından yenilene dek.\nSonraki araştırmalar bazı bilginleri, Atlantis'in batışına Faros'un çılgınlığının neden olduğunu öne sürmeye bile yöneltti.\nHer şey yalnızca varsayımdan ibaret. Bugüne dek, bu fanatik inananın geçmişi bir sır olarak kalmaya devam ediyor."
+    Text = "<Title:Giriş>\nBir zamanlar ebedi krallığın aktarma istasyonuydu; diyar ile dış dünya arasındaki geçidi kontrol ediyor, kaybolmuş tebaayı yuvaya geri yönlendirmekle görevlendiriliyordu.\nKrallık uykuya daldığında ve sürekli olarak deniz girdabının derinliklerine battığında, Faros anavatanıyla olan bağını yitirdi.\nArtık ne başkentle iletişim kurabiliyordu ne de uçsuz bucaksız okyanusta herhangi bir iz bulabiliyordu.\nDenizdeki bir deniz feneri olup eve giden yolu aydınlatamamak—ne büyük bir ironi.\nUzun ve yalnız çağlar boyunca yavaş yavaş delirdi ve işlevini yitirdi; tarih boyunca birçok deniz felaketine yol açtı, ta ki gücünü tüketmesinin ardından kadim bir kahraman tarafından yenilene dek.\nSonraki araştırmalar bazı bilginleri, Atlantis'in batışına Faros'un çılgınlığının neden olduğunu öne sürmeye bile yöneltti.\nHer şey yalnızca varsayımdan ibaret. Bugüne dek, bu fanatik inananın geçmişi bir sır olarak kalmaya devam ediyor."
   },
   CollectionHall_57629_LockTip = {
     Text = "\"Faros\"u Uyandır"
   },
   CollectionHall_57629_Title = {Text = "Faros"},
   CollectionHall_57630_Desc = {
-    Text = "Bir dükalığın küçük bir soylu ailesinin oğluydu. Soyluluk içine doğmuş olsa da babası hiçbir şey başaramamıştı ve geleceği son derece sıradan bir hayata mahkûm görünüyordu.\nBu durum, bir Noel ziyafetinde babasının onu Dük ile tanıştırmasıyla değişti. Aynı yaştaki hasta Prenses'e gösterdiği özenli ilgi Dük'ün dikkatini çekti ve Dük, bir şaka anında onu dükalığın aday şövalyesi ilan ederek şövalye tarikatıyla resmi eğitiminin başlamasını sağladı.\nSavaş geldiğinde, dükalığın zayıf ordusu istilacı süvarilere karşı koyamadı. Kıyametin ortasında, Ogier Prenses'i koruyacak son \"şövalye\" oldu.\nKendisi için hâlâ fazla uzun olan bir mızrağı sımsıkı kavrayarak, Prenses'in özel odasının önünde sonsuza dek dikildi."
+    Text = "<Title:Giriş>\nBir dükalığın küçük bir soylu ailesinin oğluydu. Soyluluk içine doğmuş olsa da babası hiçbir şey başaramamıştı ve geleceği son derece sıradan bir hayata mahkûm görünüyordu.\nBu durum, bir Noel ziyafetinde babasının onu Dük ile tanıştırmasıyla değişti. Aynı yaştaki hasta Prenses'e gösterdiği özenli ilgi Dük'ün dikkatini çekti ve Dük, bir şaka anında onu dükalığın aday şövalyesi ilan ederek şövalye tarikatıyla resmi eğitiminin başlamasını sağladı.\nSavaş geldiğinde, dükalığın zayıf ordusu istilacı süvarilere karşı koyamadı. Kıyametin ortasında, Ogier Prenses'i koruyacak son \"şövalye\" oldu.\nKendisi için hâlâ fazla uzun olan bir mızrağı sımsıkı kavrayarak, Prenses'in özel odasının önünde sonsuza dek dikildi."
   },
   CollectionHall_57630_LockTip = {
     Text = "Psişe Derindalışını Tamamla: \"Bir Şövalyenin Dileği\""
@@ -5583,7 +5926,7 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_57631_Title = {Text = "Liz"},
   CollectionHall_57632_Desc = {
-    Text = "Köleleştirilmiş, evlat edinilmiş, terk edilmiş... Bu noktaya kadar hikâye, başka bir zaman çizgisindeki Helot'unkinden farklı değil. Yine de aynı kandan gelen, ayrışmış kurumuş bir dal sonunda sulanmış.\nGerçek Cehennem, ancak zindana düştüğünde başladı. Dehşet içinde keşfetti ki köle efendisine karşı aynı nefreti paylaşması gereken kendi halkı, artık ona da nefret besliyordu—belki de daha şiddetli bir şekilde.\nGün be gün, sonsuz bir azap ve acıya gömüldü. Kaderin bir armağanı, faiziyle birlikte ruhunu tamamen ezdi.\nBaşlangıçta köle efendisine yönelen nefreti, herkese duyulan bir nefrete dönüştü ve karşılığında herkes tarafından nefret edilerek var olma yerini yitirdi.\nÇözünme yoluyla zindandan kaçtığında, delilik kalbini tamamen ele geçirmişti. Aniden elde ettiği güce sımsıkı sarılarak, sınırsız kinini hevesle serbest bıraktı.\nO gece, tüm şehir kızıl kan yağmuruyla yıkandı. Kırmızı nehrin içinde dikilirken, başını geriye atıp kahkahalarla güldü."
+    Text = "<Title:Giriş>\nKöleleştirilmiş, evlat edinilmiş, terk edilmiş... Bu noktaya kadar hikâye, başka bir zaman çizgisindeki Helot'unkinden farklı değil. Yine de aynı kandan gelen, ayrışmış kurumuş bir dal sonunda sulanmış.\nGerçek Cehennem, ancak zindana düştüğünde başladı. Dehşet içinde keşfetti ki köle efendisine karşı aynı nefreti paylaşması gereken kendi halkı, artık ona da nefret besliyordu—belki de daha şiddetli bir şekilde.\nGün be gün, sonsuz bir azap ve acıya gömüldü. Kaderin bir armağanı, faiziyle birlikte ruhunu tamamen ezdi.\nBaşlangıçta köle efendisine yönelen nefreti, herkese duyulan bir nefrete dönüştü ve karşılığında herkes tarafından nefret edilerek var olma yerini yitirdi.\nÇözünme yoluyla zindandan kaçtığında, delilik kalbini tamamen ele geçirmişti. Aniden elde ettiği güce sımsıkı sarılarak, sınırsız kinini hevesle serbest bıraktı.\nO gece, tüm şehir kızıl kan yağmuruyla yıkandı. Kırmızı nehrin içinde dikilirken, başını geriye atıp kahkahalarla güldü."
   },
   CollectionHall_57632_LockTip = {
     Text = "\"Helot: Catena\"yı Uyandır"
@@ -5592,21 +5935,21 @@ local Text_CollectionHall = readonly({
     Text = "Helot: catena"
   },
   CollectionHall_57633_Desc = {
-    Text = "Heykeltıraşlar'ın kurucusu ve lideri.\nÇocukluk döneminde geçirdiği spinal menenjit onu evde eğitim almaya mahkûm etti; burada ilk kez bedenin sınırlarını düşünmeye başladı. Mythag'da akıl hocası, araştırma odağını keşfetmesine —ve istemeden kendi rahatsızlığını tedavi etmesine— yardımcı oldu.\nSürekli yüzündeki sıcak gülümsemenin ardında tam bir duygusal kopukluk yatıyor.\nDağınık saçları çalışma alanının kaosunu yansıtıyor, ancak bir istisna var: Crowley'nin arşivlenmiş belgeleri, masasının çekmecesinde titizlikle düzenlenmiş halde duruyor —Herbert'ın şimdiye kadar üstlendiği en düzenli proje."
+    Text = "<Title:Giriş>\nHeykeltıraşlar'ın kurucusu ve lideri.\nÇocukluk döneminde geçirdiği spinal menenjit onu evde eğitim almaya mahkûm etti; burada ilk kez bedenin sınırlarını düşünmeye başladı. Mythag'da akıl hocası, araştırma odağını keşfetmesine —ve istemeden kendi rahatsızlığını tedavi etmesine— yardımcı oldu.\nSürekli yüzündeki sıcak gülümsemenin ardında tam bir duygusal kopukluk yatıyor.\nDağınık saçları çalışma alanının kaosunu yansıtıyor, ancak bir istisna var: Crowley'nin arşivlenmiş belgeleri, masasının çekmecesinde titizlikle düzenlenmiş halde duruyor —Herbert'ın şimdiye kadar üstlendiği en düzenli proje."
   },
   CollectionHall_57633_LockTip = {
     Text = "Bölüm 1'i Tamamla: \"Doğu Bölge'nin Muamması\""
   },
   CollectionHall_57633_Title = {Text = "Herbert"},
   CollectionHall_57634_Desc = {
-    Text = "Perizitlerin gözünde gelmiş geçmiş en yiğit lider.\nDevasa yapılı ve güçlü kuvvetli olan bu adam, iktidara yükseldikten sadece birkaç yıl sonra Perizitleri çevre kabileleri silip süpürmeye yönlendirdi ve bugüne dek yenilmeden kaldı.\nÖvgüler ve takdirler arasında şöhreti büyüdü, ancak halkının uyarılarını görmezden geldi ve düşmanını küçümseme hatasına düştü.\nKüçük bir hata, Perizitlerin ezici yenilgisine yol açtı. Böylece cezasını gönüllü olarak kabul etti ve tek takipçisiyle birlikte denizde sürgüne gitti.\nKin, isteksizlik... Bu aşağılayıcı an sonsuza dek hatırlanacak. Kendisine ait olan her şeyi geri almak için kırılgan boynunu \"Cadı\"ya sunmayı bile göze alırdı.\nÇoktan kanlı intikam yoluna adım attı."
+    Text = "<Title:Giriş>\nPerizitlerin gözünde gelmiş geçmiş en yiğit lider.\nDevasa yapılı ve güçlü kuvvetli olan bu adam, iktidara yükseldikten sadece birkaç yıl sonra Perizitleri çevre kabileleri silip süpürmeye yönlendirdi ve bugüne dek yenilmeden kaldı.\nÖvgüler ve takdirler arasında şöhreti büyüdü, ancak halkının uyarılarını görmezden geldi ve düşmanını küçümseme hatasına düştü.\nKüçük bir hata, Perizitlerin ezici yenilgisine yol açtı. Böylece cezasını gönüllü olarak kabul etti ve tek takipçisiyle birlikte denizde sürgüne gitti.\nKin, isteksizlik... Bu aşağılayıcı an sonsuza dek hatırlanacak. Kendisine ait olan her şeyi geri almak için kırılgan boynunu \"Cadı\"ya sunmayı bile göze alırdı.\nÇoktan kanlı intikam yoluna adım attı."
   },
   CollectionHall_57634_LockTip = {
     Text = "Psişe Derindalışını Tamamla: \"Bir Devin Düşüşü\""
   },
   CollectionHall_57634_Title = {Text = "Golyat"},
   CollectionHall_57635_Desc = {
-    Text = "Bir zamanlar sıradan bir köleydi; çocukluk çağındaki zekası ve güzelliği trajik kaderini mühürlemiş gibiydi.\nAncak beklenmedik bir talih, Naip ailesinin vefat eden kızının yerini almasına olanak tanıdı; itaatkâr bir evlat edinilmiş kız oldu ve artık kimse ona bir köle gözüyle bakmadı.\nEvden çok küçük yaşta ayrılmıştı ve yıllarca birlikte yaşamak, o nazik hanımefendiyi gerçek annesi olarak görmesini sağladı—ta ki kazara eski akrabalarına yardım eli uzatana kadar. Köleler arasındaki ittifaklardan derinden nefret eden Naip, onu derhal bir kenara attı.\nKader acımasızca değişmeyen yüzünü gösterdi; bir gecede mahkûm oldu ve ergenlik çağı boyunca kafesinde nefret mayaladı.\nHapishanede Çözünme patlak verdiğinde, kara sıvının zincirlerini aşındırabildiğini keşfetti ve böylece intikam tanrıçası sonunda hücresinden ayrıldı. Döndüğünde, Naip'in başını aldı ve Tyria halkına tam özgürlüğü getirdi.\nHayatının geri kalanını eski köle sahiplerini avlayarak geçirdi; ta ki övgü ilahileriyle bezenmiş isimsiz bir mezara dönüşene dek."
+    Text = "<Title:Giriş>\nBir zamanlar sıradan bir köleydi; çocukluk çağındaki zekası ve güzelliği trajik kaderini mühürlemiş gibiydi.\nAncak beklenmedik bir talih, Naip ailesinin vefat eden kızının yerini almasına olanak tanıdı; itaatkâr bir evlat edinilmiş kız oldu ve artık kimse ona bir köle gözüyle bakmadı.\nEvden çok küçük yaşta ayrılmıştı ve yıllarca birlikte yaşamak, o nazik hanımefendiyi gerçek annesi olarak görmesini sağladı—ta ki kazara eski akrabalarına yardım eli uzatana kadar. Köleler arasındaki ittifaklardan derinden nefret eden Naip, onu derhal bir kenara attı.\nKader acımasızca değişmeyen yüzünü gösterdi; bir gecede mahkûm oldu ve ergenlik çağı boyunca kafesinde nefret mayaladı.\nHapishanede Çözünme patlak verdiğinde, kara sıvının zincirlerini aşındırabildiğini keşfetti ve böylece intikam tanrıçası sonunda hücresinden ayrıldı. Döndüğünde, Naip'in başını aldı ve Tyria halkına tam özgürlüğü getirdi.\nHayatının geri kalanını eski köle sahiplerini avlayarak geçirdi; ta ki övgü ilahileriyle bezenmiş isimsiz bir mezara dönüşene dek."
   },
   CollectionHall_57635_LockTip = {
     Text = "\"Helot\"u Uyandır"
@@ -5616,56 +5959,56 @@ local Text_CollectionHall = readonly({
     Text = "Karanlık Sakinleri"
   },
   CollectionHall_57637_Desc = {
-    Text = "Döneminin çoğunlukla savaş alanında sağlıkçı olarak görev yapan kadınlarının aksine, o yaşamında yiğit bir savaşçıydı ve bundan büyük gurur duyardı.\nAnavatan topraklarının kutsal olduğuna ve diğer toprakların fethedilmesinin dünyaya daha iyi bir gelecek getireceğine yürekten inanıyordu.\nŞiddetli bir çarpışmada, genç bir acemi askeri kurtarırken ağır yaralandı. Güçlükle hayatta kaldı, ancak kalıcı bir topallıkla baş başa bırakıldı. Ülkesine hizmet etmeye kararlı olan kadın orduda kalmaya devam etti; ön cepheyi bırakarak acemi askerlerin eğitmeni oldu.\nZamanla, \"sakat\" bir eğitmene sahip olmaktan rahatsız olan kibirli acemiler, birlikler arasında hakkında dedikodu yapmaya başladı.\nBunu fark ettiğinde, kurtardığı o acemi askerin —artık bir binbaşı olan— karşısına çıkmaya çalıştı. Ancak o asker bile diğerleri gibi yaralı bacağıyla alay etti.\nAşağılanan kadın, öfke içinde ordudan ayrıldı.\nOrdunun ve savaş alanının ötesinde, sonunda dünyanın tüm gerçekliğini gördü: kendi halkları tarafından ihanete uğrayan \"savaş kahramanları\" ve bir zamanlar gurur duyduğu \"kurtuluş\"un yerel halka yalnızca sömürge ve acı getirdiğini anladı.\nİnançları paramparça oldu. O günden sonra, kendini tamamen gerçek kurtuluşa adadı; şiddetli bir adalet duygusu ve gerçekten \"doğru\" olanı yapma suçluluğuyla hareket etti.\nNe yazık ki yaralı bacağındaki enfeksiyon hiçbir zaman iyileşmedi ve kefaretini tamamlayamadan acı içinde hayatını kaybetti.\nBir kez daha Uyandırıldıktan ve Thais'in iyiliğinden etkilendikten sonra, Aram Kabilesi'nin dayanması ve hayatta kalması için her zaman elinden gelenin en iyisini yapmıştır."
+    Text = "<Title:Giriş>\nDöneminin çoğunlukla savaş alanında sağlıkçı olarak görev yapan kadınlarının aksine, o yaşamında yiğit bir savaşçıydı ve bundan büyük gurur duyardı.\nAnavatan topraklarının kutsal olduğuna ve diğer toprakların fethedilmesinin dünyaya daha iyi bir gelecek getireceğine yürekten inanıyordu.\nŞiddetli bir çarpışmada, genç bir acemi askeri kurtarırken ağır yaralandı. Güçlükle hayatta kaldı, ancak kalıcı bir topallıkla baş başa bırakıldı. Ülkesine hizmet etmeye kararlı olan kadın orduda kalmaya devam etti; ön cepheyi bırakarak acemi askerlerin eğitmeni oldu.\nZamanla, \"sakat\" bir eğitmene sahip olmaktan rahatsız olan kibirli acemiler, birlikler arasında hakkında dedikodu yapmaya başladı.\nBunu fark ettiğinde, kurtardığı o acemi askerin —artık bir binbaşı olan— karşısına çıkmaya çalıştı. Ancak o asker bile diğerleri gibi yaralı bacağıyla alay etti.\nAşağılanan kadın, öfke içinde ordudan ayrıldı.\nOrdunun ve savaş alanının ötesinde, sonunda dünyanın tüm gerçekliğini gördü: kendi halkları tarafından ihanete uğrayan \"savaş kahramanları\" ve bir zamanlar gurur duyduğu \"kurtuluş\"un yerel halka yalnızca sömürge ve acı getirdiğini anladı.\nİnançları paramparça oldu. O günden sonra, kendini tamamen gerçek kurtuluşa adadı; şiddetli bir adalet duygusu ve gerçekten \"doğru\" olanı yapma suçluluğuyla hareket etti.\nNe yazık ki yaralı bacağındaki enfeksiyon hiçbir zaman iyileşmedi ve kefaretini tamamlayamadan acı içinde hayatını kaybetti.\nBir kez daha Uyandırıldıktan ve Thais'in iyiliğinden etkilendikten sonra, Aram Kabilesi'nin dayanması ve hayatta kalması için her zaman elinden gelenin en iyisini yapmıştır."
   },
   CollectionHall_57637_LockTip = {
     Text = "\"Alva\"yı Uyandır"
   },
   CollectionHall_57637_Title = {Text = "Alva"},
   CollectionHall_57638_Desc = {
-    Text = "Bir zamanlar kadim Roma golemi, yıldız gladyatör ve hayatta kalan son savaşçı.\nİmparator Caligula'nın çılgın iradesini yerine getirmek için yaratıldı; imparatorun tüm siyasi rakiplerini ortadan kaldırdı: amcasını, kardeşini, kız kardeşini...\nGenç imparator, akrabalarının cesetlerinden oluşan dağın önünde diz çöktü, kollarını havaya kaldırdı; hem ağlıyor hem gülüyordu.\nUvhash şaşkına döndü: golem ağlayabiliyordu, gülebiliyordu, ama gözyaşları yağmur gibi akarken kahkaha atamıyordu.\nSonra, zorba imparator idam edildi. İdamından önce Uvhash'a sarıldı.\nAma hiçbir şey söylemedi.\nEfendisiz kalan silah, sonsuza dek dolaştı—ta ki yeni bir efendi bulana kadar.\nYine de insanlık onu şaşırtmaya devam ediyor."
+    Text = "<Title:Giriş>\nBir zamanlar kadim Roma golemi, yıldız gladyatör ve hayatta kalan son savaşçı.\nİmparator Caligula'nın çılgın iradesini yerine getirmek için yaratıldı; imparatorun tüm siyasi rakiplerini ortadan kaldırdı: amcasını, kardeşini, kız kardeşini...\nGenç imparator, akrabalarının cesetlerinden oluşan dağın önünde diz çöktü, kollarını havaya kaldırdı; hem ağlıyor hem gülüyordu.\nUvhash şaşkına döndü: golem ağlayabiliyordu, gülebiliyordu, ama gözyaşları yağmur gibi akarken kahkaha atamıyordu.\nSonra, zorba imparator idam edildi. İdamından önce Uvhash'a sarıldı.\nAma hiçbir şey söylemedi.\nEfendisiz kalan silah, sonsuza dek dolaştı—ta ki yeni bir efendi bulana kadar.\nYine de insanlık onu şaşırtmaya devam ediyor."
   },
   CollectionHall_57638_LockTip = {
     Text = "Psişe Derin Dalışı'nı Tamamla: \"Kan ve Kum\""
   },
   CollectionHall_57638_Title = {Text = "Uvhash"},
   CollectionHall_57639_Desc = {
-    Text = "\"Londinium'un en göz kamaştırıcı Taç Mücevheri\" olarak bilinen her sözü ve her hareketi, sayısız gözün odağında.\nBir zamanlar en kötücül tanrıyla bir sözleşme imzaladı, ardından kendi \"ölümü\" aracılığıyla yeniden doğdu.\nKimliğine dair insanların sonu gelmeyen spekülasyonları var.\nSosyetik, metres, tüccar, politikacı, moda kraliçesi...\nGizli gerçeği çoktan bulanıklaştı.\nYa da belki de bu sürekli değişen doğası, tam da onun gerçek benliğidir?"
+    Text = "<Title:Giriş>\n\"Londinium'un en göz kamaştırıcı Taç Mücevheri\" olarak bilinen her sözü ve her hareketi, sayısız gözün odağında.\nBir zamanlar en kötücül tanrıyla bir sözleşme imzaladı, ardından kendi \"ölümü\" aracılığıyla yeniden doğdu.\nKimliğine dair insanların sonu gelmeyen spekülasyonları var.\nSosyetik, metres, tüccar, politikacı, moda kraliçesi...\nGizli gerçeği çoktan bulanıklaştı.\nYa da belki de bu sürekli değişen doğası, tam da onun gerçek benliğidir?"
   },
   CollectionHall_57639_LockTip = {
     Text = "Özel Görev Kayıtlarını Tamamla: \"Güle Övgü\""
   },
   CollectionHall_57639_Title = {Text = "Sorel"},
   CollectionHall_57640_Desc = {
-    Text = "Eskiden antik Roma'nın soylu kadınlarından biriydi, babası bir gladyatör eğitim kampı işletiyordu.\nEtrafındaki güçlü gladyatör kölelere güvenerek Capua'da ortalığı kasıp kavuruyor ve kibirle davranıyordu.\nİronik bir şekilde, sonunda en çok hor gördüğü köleden kendisini öldürmesini dilemek zorunda kaldı.\nDaha da ironik olanı, bir Uyandırıcı olduktan sonra, talihsiz bir şekilde Mythag'da o \"Köle\" ile yeniden karşılaştı.\nŞaşırtıcı olmayan bir şekilde, onları bekleyen sahne sıcak ve şefkatli olmaktan çok uzaktı."
+    Text = "<Title:Giriş>\nEskiden antik Roma'nın soylu kadınlarından biriydi, babası bir gladyatör eğitim kampı işletiyordu.\nEtrafındaki güçlü gladyatör kölelere güvenerek Capua'da ortalığı kasıp kavuruyor ve kibirle davranıyordu.\nİronik bir şekilde, sonunda en çok hor gördüğü köleden kendisini öldürmesini dilemek zorunda kaldı.\nDaha da ironik olanı, bir Uyandırıcı olduktan sonra, talihsiz bir şekilde Mythag'da o \"Köle\" ile yeniden karşılaştı.\nŞaşırtıcı olmayan bir şekilde, onları bekleyen sahne sıcak ve şefkatli olmaktan çok uzaktı."
   },
   CollectionHall_57640_LockTip = {
     Text = "Psişe Derin Dalışı'nı Tamamla: \"Solgun Torun\""
   },
   CollectionHall_57640_Title = {Text = "Agrippa"},
   CollectionHall_57641_Desc = {
-    Text = "Denizcilerin cahil gelenekleriyle şekillenen bir gemi azizesi olan o, gerçekte yoksul ailesi tarafından satılmış bir kızdan ibarettir; yolculuğu korumak için her gün direğe bağlanırdı.\nÖzgürlükten ve seçimden yoksun bir hayat onu ne hüzünlü ne de neşeli bıraktı; neredeyse benlikten yoksun kaldı ve gemi onun en tanıdık sığınağı oldu.\nGüçsüz varlığına rağmen insanlar güzel dileklerini ona yüklediler. Mürettebatla konuşması yasaklanan kız, dalgın dalgın bakmaya alıştı; bakışlarını yalnızca en güçlü özlemler ve direğin yanında süzülen martılar çekerdi.\nSonunda, koruması gereken gemi Çözünme'ye kurban gidip ağır kayıplar verildiğinde, öfkeli insanlar onu boğularak ölüme mahkûm etti."
+    Text = "<Title:Giriş>\nDenizcilerin cahil gelenekleriyle şekillenen bir gemi azizesi olan o, gerçekte yoksul ailesi tarafından satılmış bir kızdan ibarettir; yolculuğu korumak için her gün direğe bağlanırdı.\nÖzgürlükten ve seçimden yoksun bir hayat onu ne hüzünlü ne de neşeli bıraktı; neredeyse benlikten yoksun kaldı ve gemi onun en tanıdık sığınağı oldu.\nGüçsüz varlığına rağmen insanlar güzel dileklerini ona yüklediler. Mürettebatla konuşması yasaklanan kız, dalgın dalgın bakmaya alıştı; bakışlarını yalnızca en güçlü özlemler ve direğin yanında süzülen martılar çekerdi.\nSonunda, koruması gereken gemi Çözünme'ye kurban gidip ağır kayıplar verildiğinde, öfkeli insanlar onu boğularak ölüme mahkûm etti."
   },
   CollectionHall_57641_LockTip = {
     Text = "\"Celeste\"i Uyandır"
   },
   CollectionHall_57641_Title = {Text = "Celeste"},
   CollectionHall_57642_Desc = {
-    Text = "Cité'den bir heykeltıraş.\nSöylenenlere göre prestijli bir aileden doğmuş, ancak sanat uğruna ailesiyle bağlarını kopararak ünlü usta heykeltıraş August'un yanında eğitim görmek için tek başına Cité'ye gelmiş.\nUmutsuzlukla sınır komşusu olacak denli olağanüstü bir yeteneğe sahip, ama sanat tarihinin kayıtlarında tek bir söz bile bırakmamış.\nBir Uyandırıcı olduktan sonra heykel ve oyma sanatına dair yeni bir kavrayış kazanmış ve herkesin bildiği türden bir \"deli sanatçıya\" dönüşmüş.\nArtık Koruyucu'yu taze bir ilham kaynağı olarak görüyor; Koruyucu'ya yönelen bakışlarında her zaman hafif bir ürkütücü şefkat izi taşıyor.\nAh, bu saf ve katıksız bir bakış — sevilen bir malzemeyi değerlendiren birinin bakışı."
+    Text = "<Title:Giriş>\nCité'den bir heykeltıraş.\nSöylenenlere göre prestijli bir aileden doğmuş, ancak sanat uğruna ailesiyle bağlarını kopararak ünlü usta heykeltıraş August'un yanında eğitim görmek için tek başına Cité'ye gelmiş.\nUmutsuzlukla sınır komşusu olacak denli olağanüstü bir yeteneğe sahip, ama sanat tarihinin kayıtlarında tek bir söz bile bırakmamış.\nBir Uyandırıcı olduktan sonra heykel ve oyma sanatına dair yeni bir kavrayış kazanmış ve herkesin bildiği türden bir \"deli sanatçıya\" dönüşmüş.\nArtık Koruyucu'yu taze bir ilham kaynağı olarak görüyor; Koruyucu'ya yönelen bakışlarında her zaman hafif bir ürkütücü şefkat izi taşıyor.\nAh, bu saf ve katıksız bir bakış — sevilen bir malzemeyi değerlendiren birinin bakışı."
   },
   CollectionHall_57642_LockTip = {
     Text = "Psişe Derin Dalışı'nı Tamamla: \"Şarkı Gibi Yontma\""
   },
   CollectionHall_57642_Title = {Text = "Sanga"},
   CollectionHall_57643_Desc = {
-    Text = "Bir zamanlar kadim Ahamenişler Hanedanlığı'nın hizmetçisiydi.\nYüzyıllık Şölen'de konuklara hizmet etmek için seçilemeyince, arkadaşını göle atıp boğdu ve onun yerini aldı.\nSonunda şölen sırasında korkunç yeşil bir canavara dönüştü.\nKeskin bir zekâya ve çevik bir bedene sahiptir; kalabalığın arasında süzülürken aynı anda on tabak taşıyabilir.\nMutfak anlayışı, çağdaş yemek kültüründen ciddi biçimde kopuktur.\nAra sıra canavara dönüşmesinin cinayetin cezası olup olmadığını merak eder.\nAma hiçbir zaman ders çıkarmaz, çabucak hiçbir şey olmamış gibi davranır.\nNe de olsa, Erivan halkının tarihten çıkardığı tek ders şudur:\nErivan halkı asla ders çıkarmaz."
+    Text = "<Title:Giriş>\nBir zamanlar kadim Ahamenişler Hanedanlığı'nın hizmetçisiydi.\nYüzyıllık Şölen'de konuklara hizmet etmek için seçilemeyince, arkadaşını göle atıp boğdu ve onun yerini aldı.\nSonunda şölen sırasında korkunç yeşil bir canavara dönüştü.\nKeskin bir zekâya ve çevik bir bedene sahiptir; kalabalığın arasında süzülürken aynı anda on tabak taşıyabilir.\nMutfak anlayışı, çağdaş yemek kültüründen ciddi biçimde kopuktur.\nAra sıra canavara dönüşmesinin cinayetin cezası olup olmadığını merak eder.\nAma hiçbir zaman ders çıkarmaz, çabucak hiçbir şey olmamış gibi davranır.\nNe de olsa, Erivan halkının tarihten çıkardığı tek ders şudur:\nErivan halkı asla ders çıkarmaz."
   },
   CollectionHall_57643_LockTip = {
     Text = "\"Karen\"i Uyandır"
   },
   CollectionHall_57643_Title = {Text = "Karen"},
   CollectionHall_57644_Desc = {
-    Text = "@2 bölgesinde görev yapan gardiyan. Mahkumlara eziyet etmekten büyük zevk alır.\nÜstleri ona üç yıl sonra Londinium'a geri transfer edileceğini vaat etmişti, ancak D-fenomen'in kötüleşmesi ve Ley Hatlarındaki değişimler nedeniyle bu ücra diyarda unutulup gitti.\nPandia cesaretini yitirmedi. Geri çağrılacağı günü bekleyerek harabelerde kararlılıkla kalmaya devam etti.\nSon mahkum da ölene kadar bekledi ve adada kalan tek canlı o oldu.\nMahkumu olmayan bir gardiyan ile bir mahkum arasında ne fark vardır ki?\nPandia bu soruyu düşünmeyi reddetti. Geri çağrılacağı günü beklemeye devam etti."
+    Text = "<Title:Giriş>\n@2 bölgesinde görev yapan gardiyan. Mahkumlara eziyet etmekten büyük zevk alır.\nÜstleri ona üç yıl sonra Londinium'a geri transfer edileceğini vaat etmişti, ancak D-fenomen'in kötüleşmesi ve Ley Hatlarındaki değişimler nedeniyle bu ücra diyarda unutulup gitti.\nPandia cesaretini yitirmedi. Geri çağrılacağı günü bekleyerek harabelerde kararlılıkla kalmaya devam etti.\nSon mahkum da ölene kadar bekledi ve adada kalan tek canlı o oldu.\nMahkumu olmayan bir gardiyan ile bir mahkum arasında ne fark vardır ki?\nPandia bu soruyu düşünmeyi reddetti. Geri çağrılacağı günü beklemeye devam etti."
   },
   CollectionHall_57644_LockTip = {
     Text = "\"Pandia\"yı Uyandır"
@@ -5675,126 +6018,126 @@ local Text_CollectionHall = readonly({
     Text = "Devrin Ötesinde"
   },
   CollectionHall_57646_Desc = {
-    Text = "Francis'in \"evcil hayvanı.\"\nBaşlangıçta \"Lisa\" adında canlı bir Bakire olan Koum, Heykeltıraşlar tarafından Çarpıtılmış bir insan-hayvan meleziyle dönüştürülmüş ve daha sonra Lily tarafından sahiplenilerek geçici olarak akıl hastanesinde yaşamıştır.\nİnsan görünümünü ve konuşma yeteneğini kaybetmesine rağmen Koum, Lisa'nın zihninin bir kısmını korumakta olup basit fiziksel hareketlerle niyetini aktarabilmektedir.\nKendi seçimini yapmıştır."
+    Text = "<Title:Giriş>\nFrancis'in \"evcil hayvanı.\"\nBaşlangıçta \"Lisa\" adında canlı bir Bakire olan Koum, Heykeltıraşlar tarafından Çarpıtılmış bir insan-hayvan meleziyle dönüştürülmüş ve daha sonra Lily tarafından sahiplenilerek geçici olarak akıl hastanesinde yaşamıştır.\nİnsan görünümünü ve konuşma yeteneğini kaybetmesine rağmen Koum, Lisa'nın zihninin bir kısmını korumakta olup basit fiziksel hareketlerle niyetini aktarabilmektedir.\nKendi seçimini yapmıştır."
   },
   CollectionHall_57646_LockTip = {
     Text = "Bölüm 4'ü Tamamla: \"Sessizliğin Hüküm Sürdüğü Yerde\""
   },
   CollectionHall_57646_Title = {Text = "Koum"},
   CollectionHall_57647_Desc = {
-    Text = "Gizemli bir eczacı, şu anda Heykeltıraşlar'ın bilimsel danışmanı olarak görev yapmaktadır.\nAnnesinin, Büyük Yılan Tanrı'nın soyunu taşımak için seçilmiş bir köylü kadın olduğu söylenir.\nAnnesinden albinizmi ve yumuşak huyunu miras almıştır, bu da onu Herbert'ın gerçekten güvendiği tek dost yapmıştır.\nAnatomi, aromatik hidrokarbonlar ve yanan belladonna kokusuna tutkuyla bağlıdır.\nÜretken bir yazar olup en çok toksikolojinin kutsal kitabı olarak anılan \"Materia Medica\" adlı eseriyle tanınır.\nÇeşitli zehirlere uzun süreli maruz kalması, nefesini bile son derece zehirli hale getirmiştir. Uzak durun—bu son uyarınız."
+    Text = "<Title:Giriş>\nGizemli bir eczacı, şu anda Heykeltıraşlar'ın bilimsel danışmanı olarak görev yapmaktadır.\nAnnesinin, Büyük Yılan Tanrı'nın soyunu taşımak için seçilmiş bir köylü kadın olduğu söylenir.\nAnnesinden albinizmi ve yumuşak huyunu miras almıştır, bu da onu Herbert'ın gerçekten güvendiği tek dost yapmıştır.\nAnatomi, aromatik hidrokarbonlar ve yanan belladonna kokusuna tutkuyla bağlıdır.\nÜretken bir yazar olup en çok toksikolojinin kutsal kitabı olarak anılan \"Materia Medica\" adlı eseriyle tanınır.\nÇeşitli zehirlere uzun süreli maruz kalması, nefesini bile son derece zehirli hale getirmiştir. Uzak durun—bu son uyarınız."
   },
   CollectionHall_57647_LockTip = {
     Text = "Bölüm 2'yi Tamamla: \"Balmumu Mirası\""
   },
   CollectionHall_57647_Title = {Text = "Albin"},
   CollectionHall_57648_Desc = {
-    Text = "Ward Philips'in himayesindeki kişi ve Mythag'ın ilk Koruyucusu.\nÇoğu kişinin bilmediği gizli yeraltı odalarında yaşar; olağanüstü ruhani güç ve ezoterik yöntemlerle varlığını sürdürerek Mythag'ı korur.\nKoruyucu'nun yaklaşan büyük altüst oluşlarda kilit bir rol oynayacağına ikna olmuş hâlde, onlara danışmanlığına eşi görülmemiş bir erişim hakkı tanır: hem yeteneklerini beslemek hem de her hareketlerini gözlemlemek için."
+    Text = "<Title:Giriş>\nWard Philips'in himayesindeki kişi ve Mythag'ın ilk Koruyucusu.\nÇoğu kişinin bilmediği gizli yeraltı odalarında yaşar; olağanüstü ruhani güç ve ezoterik yöntemlerle varlığını sürdürerek Mythag'ı korur.\nKoruyucu'nun yaklaşan büyük altüst oluşlarda kilit bir rol oynayacağına ikna olmuş hâlde, onlara danışmanlığına eşi görülmemiş bir erişim hakkı tanır: hem yeteneklerini beslemek hem de her hareketlerini gözlemlemek için."
   },
   CollectionHall_57648_LockTip = {
     Text = "Bölüm 2'yi Tamamla: \"Balmumu Mirası\""
   },
   CollectionHall_57648_Title = {Text = "Alistair"},
   CollectionHall_57649_Desc = {
-    Text = "Zayıf bir Denizci soy hattıyla doğmuş, kadim Ornn Hanedanı'ndan gelen bir insan. Bu aile bir zamanlar, bazı üyelerinin yetişkinliğe eriştikten sonra yavaş yavaş korkunç canavarlara dönüştüğü ve nihayetinde acı içinde öldüğü bir hastalıktan muzdaripti; babası, mutasyona dayanamayarak onun doğumundan kısa süre sonra intihar etti.\nAnnesinin küçümsemesi ve akranlarının zorbalığı altında büyüyerek karanlık ve içine kapanık bir kişilik geliştirdi.\nOn altı yaşında, amcasının geride kalan el yazmalarında ailenin soylu soy hattına dair belirsiz atıflar keşfettiğinde, manevi bir zafer duygusu edindi; her gününü bir gün aşkın bir güç kazanacağını hayal ederek geçirdi, başkalarının zalimliğini seçilmiş bir kişi için kaçınılmaz sınavlar olarak yorumladı ve onların bir gün ayaklarına kapanacağı günü sabırsızlıkla bekledi.\nYetişkinliğe eriştiğinde, başkalaşımı geçirmek için bir mağaraya saklandı, ancak insan ile balık arasında yarı yolda takılıp kaldı ve annesi tarafından çığlıklarla kovularak eve dönemedi.\nSonunda, çaresizlik içinde akrabalarını aramak için denize atladı, ancak yeterince gelişmemiş solungaçları yüzünden boğularak öldü."
+    Text = "<Title:Giriş>\nZayıf bir Denizci soy hattıyla doğmuş, kadim Ornn Hanedanı'ndan gelen bir insan. Bu aile bir zamanlar, bazı üyelerinin yetişkinliğe eriştikten sonra yavaş yavaş korkunç canavarlara dönüştüğü ve nihayetinde acı içinde öldüğü bir hastalıktan muzdaripti; babası, mutasyona dayanamayarak onun doğumundan kısa süre sonra intihar etti.\nAnnesinin küçümsemesi ve akranlarının zorbalığı altında büyüyerek karanlık ve içine kapanık bir kişilik geliştirdi.\nOn altı yaşında, amcasının geride kalan el yazmalarında ailenin soylu soy hattına dair belirsiz atıflar keşfettiğinde, manevi bir zafer duygusu edindi; her gününü bir gün aşkın bir güç kazanacağını hayal ederek geçirdi, başkalarının zalimliğini seçilmiş bir kişi için kaçınılmaz sınavlar olarak yorumladı ve onların bir gün ayaklarına kapanacağı günü sabırsızlıkla bekledi.\nYetişkinliğe eriştiğinde, başkalaşımı geçirmek için bir mağaraya saklandı, ancak insan ile balık arasında yarı yolda takılıp kaldı ve annesi tarafından çığlıklarla kovularak eve dönemedi.\nSonunda, çaresizlik içinde akrabalarını aramak için denize atladı, ancak yeterince gelişmemiş solungaçları yüzünden boğularak öldü."
   },
   CollectionHall_57649_LockTip = {
     Text = "\"Caecus\"u Uyandır"
   },
   CollectionHall_57649_Title = {Text = "Caecus"},
   CollectionHall_57650_Desc = {
-    Text = "Krallığın en köklü Cavendish ailesinden gelen, bir zamanlar anne babasının gözbebeği olan Taç Mücevheri, ne yazık ki Çözünme hastalığına yakalandı.\nÜç yıl boyunca yeraltında kilitli kalan kızın Kan Şöleni'ne olan açlığı her geçen gün daha da arttı.\nAğabeyi bu yüzden adamlarına Doğu Bölgesi'ni taratarak başıboş evsizleri ve sokak kadınlarını bulup kız kardeşinin günlük \"yiyeceği\" olarak kullanmalarını emretti.\nBir süreliğine şehrin her yanına panik yayıldı ve polis teşkilatı topyekûn bir operasyon başlatarak sonunda kardeşleri tutukladı.\nBöylece Londinium şehrini sarsan \"Vampir Olayı\" nihayet sona erdi."
+    Text = "<Title:Giriş>\nKrallığın en köklü Cavendish ailesinden gelen, bir zamanlar anne babasının gözbebeği olan Taç Mücevheri, ne yazık ki Çözünme hastalığına yakalandı.\nÜç yıl boyunca yeraltında kilitli kalan kızın Kan Şöleni'ne olan açlığı her geçen gün daha da arttı.\nAğabeyi bu yüzden adamlarına Doğu Bölgesi'ni taratarak başıboş evsizleri ve sokak kadınlarını bulup kız kardeşinin günlük \"yiyeceği\" olarak kullanmalarını emretti.\nBir süreliğine şehrin her yanına panik yayıldı ve polis teşkilatı topyekûn bir operasyon başlatarak sonunda kardeşleri tutukladı.\nBöylece Londinium şehrini sarsan \"Vampir Olayı\" nihayet sona erdi."
   },
   CollectionHall_57650_LockTip = {
     Text = "\"Leigh\"i Uyandır"
   },
   CollectionHall_57650_Title = {Text = "Leigh"},
   CollectionHall_57651_Desc = {
-    Text = "Londinium'un Doğu Bölgesi'nden bir tekstil işçisi.\nÇözünme ile enfekte olmuş, Heykeltıraşlar tarafından kaçırılmış ve bir balmumu heykeline dönüştürülmüştür.\n\"24\" hem onun deney numarası hem de teşhis edilen kişiliklerinin başlangıç sayısıdır.\nBu rapor yazılırken, kişiliklerinin sayısı artmaya devam etmektedir.\nZaman verildiğinde, \"24\"lerden oluşan krallık nüfus bakımından şüphesiz büyüyecektir."
+    Text = "<Title:Giriş>\nLondinium'un Doğu Bölgesi'nden bir tekstil işçisi.\nÇözünme ile enfekte olmuş, Heykeltıraşlar tarafından kaçırılmış ve bir balmumu heykeline dönüştürülmüştür.\n\"24\" hem onun deney numarası hem de teşhis edilen kişiliklerinin başlangıç sayısıdır.\nBu rapor yazılırken, kişiliklerinin sayısı artmaya devam etmektedir.\nZaman verildiğinde, \"24\"lerden oluşan krallık nüfus bakımından şüphesiz büyüyecektir."
   },
   CollectionHall_57651_LockTip = {
     Text = "Özel Operasyonları Tamamla: \"Dingin Bölünme\""
   },
   CollectionHall_57651_Title = {Text = "\"24\""},
   CollectionHall_57652_Desc = {
-    Text = "Babasıyla birlikte Çözünme'ye yakalandı ve ailesinin çektiği acılar arasında itaatkârca tedaviye katlandı.\nHem kocasını hem kızını kaybettikten sonra annesinin kişiliği büyük ölçüde değişti. Elworth'ta bir keşif sırasında tesadüfen bir Fener Kilisesi ritüeline rastladı ve farkında olmadan Lily'yi Uyandırdı. Anormal Uyanış nedeniyle Lily, boş bakışlı bir oyuncak bebeğe dönüştü ve yalnızca kendisine komut verildiğinde tepki veriyordu.\nÇözünme yüzünden Lily'nin görünüşüne dair hafızasını kaybeden annesi, Uyandırılmış Lily'yi bir Canavar olarak gördü ve gerçek kızının Dirilişi için sürekli deneyler yaptı.\nSonunda Koruyucu'yu takip ederek Mythag'a geldi, Koruyucu'ya \"Anne\" diye seslenerek ona derinden bağlandı."
+    Text = "<Title:Giriş>\nBabasıyla birlikte Çözünme'ye yakalandı ve ailesinin çektiği acılar arasında itaatkârca tedaviye katlandı.\nHem kocasını hem kızını kaybettikten sonra annesinin kişiliği büyük ölçüde değişti. Elworth'ta bir keşif sırasında tesadüfen bir Fener Kilisesi ritüeline rastladı ve farkında olmadan Lily'yi Uyandırdı. Anormal Uyanış nedeniyle Lily, boş bakışlı bir oyuncak bebeğe dönüştü ve yalnızca kendisine komut verildiğinde tepki veriyordu.\nÇözünme yüzünden Lily'nin görünüşüne dair hafızasını kaybeden annesi, Uyandırılmış Lily'yi bir Canavar olarak gördü ve gerçek kızının Dirilişi için sürekli deneyler yaptı.\nSonunda Koruyucu'yu takip ederek Mythag'a geldi, Koruyucu'ya \"Anne\" diye seslenerek ona derinden bağlandı."
   },
   CollectionHall_57652_LockTip = {
     Text = "Özel Operasyonları Tamamla: \"Hikâyelerin Büyüsü\""
   },
   CollectionHall_57652_Title = {Text = "Zambak"},
   CollectionHall_57653_Desc = {
-    Text = "Rogers'in balmumu bebeği.\nVagondaki o gürültücü çocuklar gibi, o da şımarık bir serseri.\nGüvendiği tek şey gri-yeşil gözleri—\"Bay Balmumu Heykeli\"nin Rogers'a bıraktığı tek şey.\nBir keresinde \"24\"'ün Yapay Alanı'nda karşı konulamaz bir güçle karşılaştı ve dümdüz bir George parçasına dönüştürüldü; bu da Rogers'ın öfkesini alevlendirmeyi başardı."
+    Text = "<Title:Giriş>\nRogers'in balmumu bebeği.\nVagondaki o gürültücü çocuklar gibi, o da şımarık bir serseri.\nGüvendiği tek şey gri-yeşil gözleri—\"Bay Balmumu Heykeli\"nin Rogers'a bıraktığı tek şey.\nBir keresinde \"24\"'ün Yapay Alanı'nda karşı konulamaz bir güçle karşılaştı ve dümdüz bir George parçasına dönüştürüldü; bu da Rogers'ın öfkesini alevlendirmeyi başardı."
   },
   CollectionHall_57653_LockTip = {
     Text = "Bölüm 2'yi Tamamla: \"Balmumu Mirası\""
   },
   CollectionHall_57653_Title = {Text = "George"},
   CollectionHall_57654_Desc = {
-    Text = "Lilian'ın Atölyesi'nden bir yetim ve Jenkin'in en yakın arkadaşı.\nBir zamanlar Heykeltıraşlar Derneği'nin insan deneyi konusu olan ve diğer yetimlerin Kehribar Renkli Ölümü'ne tanıklık eden bu kız, hayatta kalması ve sessiz kalması nedeniyle büyük bir suçluluk duygusu hisseder.\nSonunda saat kulesinden atlayarak kendini acıdan kurtardı.\nHer zaman kollarında, \"Bobo\" adını verdiği bir oyuncak ayı taşır.\nHediye'yi, küçük etekleri ve altın şekerleri sever.\nKaranlıktan korkar, yalnızca \"Bobo\"yu tutarak uyumaya cesaret edebilir. Ona bir ninni söyleyebilirsen, Kız sana sonsuza dek minnettar olacak, seni sevecek.\nTıpkı Jenkin'in bir zamanlar onun için yaptığı gibi."
+    Text = "<Title:Giriş>\nLilian'ın Atölyesi'nden bir yetim ve Jenkin'in en yakın arkadaşı.\nBir zamanlar Heykeltıraşlar Derneği'nin insan deneyi konusu olan ve diğer yetimlerin Kehribar Renkli Ölümü'ne tanıklık eden bu kız, hayatta kalması ve sessiz kalması nedeniyle büyük bir suçluluk duygusu hisseder.\nSonunda saat kulesinden atlayarak kendini acıdan kurtardı.\nHer zaman kollarında, \"Bobo\" adını verdiği bir oyuncak ayı taşır.\nHediye'yi, küçük etekleri ve altın şekerleri sever.\nKaranlıktan korkar, yalnızca \"Bobo\"yu tutarak uyumaya cesaret edebilir. Ona bir ninni söyleyebilirsen, Kız sana sonsuza dek minnettar olacak, seni sevecek.\nTıpkı Jenkin'in bir zamanlar onun için yaptığı gibi."
   },
   CollectionHall_57654_LockTip = {
     Text = "\"Aigis\"i Uyandır"
   },
   CollectionHall_57654_Title = {Text = "Aigis"},
   CollectionHall_57716_Desc = {
-    Text = "Başlangıçta otomatonlar yaratmaya takıntılı bir araştırmacıydı ve Nergis'ten Gümüş tabanlı bir güç ünitesi aldı.\nAraştırmacı arkadaşının güç ünitesine göz dikmesi yüzünden defalarca tartıştılar ve sonunda şiddetli bir öfke nöbeti sırasında laboratuvarda patlamaya neden oldular. Otomatonun bedeninde dehşet içinde uyandığında korkunç bir gerçeği fark etti: cansız otomatonun içinde, kendisiyle birlikte başka bir bilinç daha vardı.\nKimse hangi inancın onu yanan yıkıntılardan arkadaşını kurtarmaya yönelttiğini ya da hangi inancın onu şehrin dışına götürdüğünü bilmiyor. Bu meçhul mekanik dahi dünyadan kayboldu; geride yalnızca patlamayla ilgili bir haber, yere saçılmış parçalar ve hayatta kalan tek bir Gümüş bıraktı.\nOndan nasıl bir varlık Uyandırıldı?"
+    Text = "<Title:Giriş>\nBaşlangıçta otomatonlar yaratmaya takıntılı bir araştırmacıydı ve Nergis'ten Gümüş tabanlı bir güç ünitesi aldı.\nAraştırmacı arkadaşının güç ünitesine göz dikmesi yüzünden defalarca tartıştılar ve sonunda şiddetli bir öfke nöbeti sırasında laboratuvarda patlamaya neden oldular. Otomatonun bedeninde dehşet içinde uyandığında korkunç bir gerçeği fark etti: cansız otomatonun içinde, kendisiyle birlikte başka bir bilinç daha vardı.\nKimse hangi inancın onu yanan yıkıntılardan arkadaşını kurtarmaya yönelttiğini ya da hangi inancın onu şehrin dışına götürdüğünü bilmiyor. Bu meçhul mekanik dahi dünyadan kayboldu; geride yalnızca patlamayla ilgili bir haber, yere saçılmış parçalar ve hayatta kalan tek bir Gümüş bıraktı.\nOndan nasıl bir varlık Uyandırıldı?"
   },
   CollectionHall_57716_LockTip = {
     Text = "Psişe Derin Dalışı'nı Tamamla: \"Bükülmüş Çekirdek\""
   },
   CollectionHall_57716_Title = {Text = "Erica"},
   CollectionHall_57717_Desc = {
-    Text = "@2'ın dünyada insan kılığında dolaşan elçisi.\nGeleceği, inancı ya da idealleri olmayan, arzu ve kaosla beslenen saf bir iblis.\nSözleşmeleri imzalayanları her zaman lanete sürükler—hiçbir boşluk yoktur, hiçbir avukat O'nu alt edemez.\nBazen bir çocuğun yüzünü takınır, ancak kimse bunu masumiyet sanmaz.\nNe de olsa, gerçek dehşetin canavarca bir çehreye ihtiyacı yoktur."
+    Text = "<Title:Giriş>\n@2'ın dünyada insan kılığında dolaşan elçisi.\nGeleceği, inancı ya da idealleri olmayan, arzu ve kaosla beslenen saf bir iblis.\nSözleşmeleri imzalayanları her zaman lanete sürükler—hiçbir boşluk yoktur, hiçbir avukat O'nu alt edemez.\nBazen bir çocuğun yüzünü takınır, ancak kimse bunu masumiyet sanmaz.\nNe de olsa, gerçek dehşetin canavarca bir çehreye ihtiyacı yoktur."
   },
   CollectionHall_57717_LockTip = {
     Text = "Özel Görev Kayıtlarını Tamamla: \"Güle Övgü\""
   },
   CollectionHall_57717_Title = {Text = "\"N\""},
   CollectionHall_57718_Desc = {
-    Text = "Epilepsi, histeri ve anksiyeteye bağlı uykusuzluk konusunda uzmanlaşmış bir psikiyatrist.\nHipnoz teknikleriyle hastaların en derin sırlarını ortaya çıkarır—tesadüf eseri, danışanları her zaman son derece \"sanatsal\" intiharlarla hayatlarına son verir.\nÜnlü müşteri portföyü sayesinde \"Londinium'un sır bekçisi\" lakabını almıştır ve yetkililer müdahale etmeden önce her seferinde kimliğini yeniden icat eder.\nRogers onun uzun süreli hastalarından biriydi; bazıları onun hastalıklı sanat anlayışının bu kadının etkisinden kaynaklandığını düşünüyor."
+    Text = "<Title:Giriş>\nEpilepsi, histeri ve anksiyeteye bağlı uykusuzluk konusunda uzmanlaşmış bir psikiyatrist.\nHipnoz teknikleriyle hastaların en derin sırlarını ortaya çıkarır—tesadüf eseri, danışanları her zaman son derece \"sanatsal\" intiharlarla hayatlarına son verir.\nÜnlü müşteri portföyü sayesinde \"Londinium'un sır bekçisi\" lakabını almıştır ve yetkililer müdahale etmeden önce her seferinde kimliğini yeniden icat eder.\nRogers onun uzun süreli hastalarından biriydi; bazıları onun hastalıklı sanat anlayışının bu kadının etkisinden kaynaklandığını düşünüyor."
   },
   CollectionHall_57718_LockTip = {
     Text = "Bölüm 1'i Tamamla: \"Doğu Bölge'nin Muamması\""
   },
   CollectionHall_57718_Title = {Text = "Clementine"},
   CollectionHall_57719_Desc = {
-    Text = "Rogers, mükemmelliğe adanmış bir balmumu heykeltıraşı ve Rogers Balmumu Müzesi'nin mevcut müdürü.\nÇocukken kekemeliği yüzünden dışlanmış ve \"o kadar fakir ki elinde paradan başka bir şey kalmamış\" diye alay edilmiştir.\nYüksek rütbeli bir baba, zihinsel olarak dengesiz bir anne ve tüm ülkeyi sarsan o adam kaçırma davası...\nBu trajik koşulların birleşik ağırlığı altında Rogers, beklentileri karşılayarak annesini geride bırakmış ve Scarborough'nun en büyük delisi olmuştur.\nHeykeltıraşlar arasında hanımlar tarafından en çok sevilen üye—sanat konusu açılmadığı sürece son derece duygusal dengeye sahip bir beyefendi."
+    Text = "<Title:Giriş>\nRogers, mükemmelliğe adanmış bir balmumu heykeltıraşı ve Rogers Balmumu Müzesi'nin mevcut müdürü.\nÇocukken kekemeliği yüzünden dışlanmış ve \"o kadar fakir ki elinde paradan başka bir şey kalmamış\" diye alay edilmiştir.\nYüksek rütbeli bir baba, zihinsel olarak dengesiz bir anne ve tüm ülkeyi sarsan o adam kaçırma davası...\nBu trajik koşulların birleşik ağırlığı altında Rogers, beklentileri karşılayarak annesini geride bırakmış ve Scarborough'nun en büyük delisi olmuştur.\nHeykeltıraşlar arasında hanımlar tarafından en çok sevilen üye—sanat konusu açılmadığı sürece son derece duygusal dengeye sahip bir beyefendi."
   },
   CollectionHall_57719_LockTip = {
     Text = "Bölüm 2'yi Tamamla: \"Balmumu Mirası\""
   },
   CollectionHall_57719_Title = {Text = "Rogers"},
   CollectionHall_57720_Desc = {
-    Text = "Nautila'nın annesi, becerisi ve uygun fiyatlarıyla her yerde aranan olağanüstü bir tamirciydi.\nSekiz yaşındayken babası denize açıldı ve bir daha geri dönmedi. O günden sonra annesiyle birlikte tamir atölyesini birlikte yürüttüler, birbirlerine tutunarak yaşadılar. Biriktirdikleri hurda parçaları kullanarak tek tekerlekli bir motosiklet yapmaya çalıştı; bir gün annesinin uzun süredir taşıdığı hayali gerçekleştirip birlikte binmeyi hayal ediyordu.\nOn üç yaşındayken annesi hastalıktan hayatını kaybetti. Daha fazla parça elde edip motosikleti tamamlamak için yüksek ücretli bir gemiye eşlik etme görevini kabul etti.\nDönüş yolculuğunda gemi fırtınaya yakalanıp akıntıya kapıldı. Tek dalgıç kıyafetini arkadaşına verdi ve annesinin Nautilus kolyesini tutarak Çözünme sularında hayatını kaybetti. Yalnızca enkazı ve gümüş çekirdeği okyanus akıntılarında sürüklenerek sonsuz bir yolculuğa çıktı."
+    Text = "<Title:Giriş>\nNautila'nın annesi, becerisi ve uygun fiyatlarıyla her yerde aranan olağanüstü bir tamirciydi.\nSekiz yaşındayken babası denize açıldı ve bir daha geri dönmedi. O günden sonra annesiyle birlikte tamir atölyesini birlikte yürüttüler, birbirlerine tutunarak yaşadılar. Biriktirdikleri hurda parçaları kullanarak tek tekerlekli bir motosiklet yapmaya çalıştı; bir gün annesinin uzun süredir taşıdığı hayali gerçekleştirip birlikte binmeyi hayal ediyordu.\nOn üç yaşındayken annesi hastalıktan hayatını kaybetti. Daha fazla parça elde edip motosikleti tamamlamak için yüksek ücretli bir gemiye eşlik etme görevini kabul etti.\nDönüş yolculuğunda gemi fırtınaya yakalanıp akıntıya kapıldı. Tek dalgıç kıyafetini arkadaşına verdi ve annesinin Nautilus kolyesini tutarak Çözünme sularında hayatını kaybetti. Yalnızca enkazı ve gümüş çekirdeği okyanus akıntılarında sürüklenerek sonsuz bir yolculuğa çıktı."
   },
   CollectionHall_57720_LockTip = {
     Text = "\"Nautila\"yı Uyandır"
   },
   CollectionHall_57720_Title = {Text = "Nautila"},
   CollectionHall_58148_Desc = {
-    Text = "Derin Deniz Baş Rahibesi tarafından büyütülen küçük bir prenses, \"Kutsal Bakire\" olarak saygı görür.\nÇocukluğundan beri şımartılarak lüks içinde yetiştirilmiş, gerçek bir hanımefendidir. Elindeki küçük şemsiye yalnızca narin cildini korumakla kalmaz, aynı zamanda tüm kirlilikleri ve uğursuz şeyleri de uzak tutar.\nKendisinin bir \"uğursuzluk\" ürünü olduğunu derinlerde bilse de—doğası doğa yasalarına aykırı, \"Ana\" olmaya ve kehanetteki çocuğu dünyaya getirmeye yazgılı olduğunu bilse de.\nBitmeyen pastalar, en son moda elbiseler, etrafında dönen sayısız hizmetkâr... Bu bolluk ve maddi konfor dünyasında dolaşırken, içindeki korkuyu ve huzursuzluğu kilitli tutar.\nBu girişim sonunda başarısızlığa uğrar, çünkü özgür bir kalp hiçbir uzlaşmayı kabul etmez."
+    Text = "<Title:Giriş>\nDerin Deniz Baş Rahibesi tarafından büyütülen küçük bir prenses, \"Kutsal Bakire\" olarak saygı görür.\nÇocukluğundan beri şımartılarak lüks içinde yetiştirilmiş, gerçek bir hanımefendidir. Elindeki küçük şemsiye yalnızca narin cildini korumakla kalmaz, aynı zamanda tüm kirlilikleri ve uğursuz şeyleri de uzak tutar.\nKendisinin bir \"uğursuzluk\" ürünü olduğunu derinlerde bilse de—doğası doğa yasalarına aykırı, \"Ana\" olmaya ve kehanetteki çocuğu dünyaya getirmeye yazgılı olduğunu bilse de.\nBitmeyen pastalar, en son moda elbiseler, etrafında dönen sayısız hizmetkâr... Bu bolluk ve maddi konfor dünyasında dolaşırken, içindeki korkuyu ve huzursuzluğu kilitli tutar.\nBu girişim sonunda başarısızlığa uğrar, çünkü özgür bir kalp hiçbir uzlaşmayı kabul etmez."
   },
   CollectionHall_58148_LockTip = {
     Text = "\"Murphy\"yi Uyandır"
   },
   CollectionHall_58148_Title = {Text = "Murphy"},
   CollectionHall_59454_Desc = {
-    Text = "Kıyıdaki bir balıkçı köyünden küçük bir kız. Ailesi uzak mesafe balıkçı gemilerinde çalışan mürettebat üyeleriydi, bu yüzden büyükannesiyle birlikte yaşıyordu. Büyükannesinin uydurduğu masala saf bir şekilde inanıyordu—ailelerinin Atlantis'in torunları olduğuna ve uslu uslu büyüyüp çok arkadaş edindiği sürece, o arkadaşların denizin altındaki vatanlarına dönmesine yardım edeceğine.\nBüyükannesi vefat ettikten sonra, bir akvaryum sahibi balık toplamaya geldiğinde onu neşeli ve canlı bir rehber olarak işe aldı; böylece şanslı bir şekilde renkli bir çocukluk geçirme fırsatı buldu.\nÇözünme'den muzdarip kirlenmiş balıklar tüm akvaryumu bulaştırdığında, akvaryum iflas ilan etmek zorunda kaldı. İşini kaybettikten sonra, bir şişeye kapatılmış en sevdiği denizanasını alarak uzak köyüne döndü. Ancak kısa süre sonra Çözünme onu ve ardından tüm köyü kemirdi...\nUyandırıldıktan sonra hafızası parçalı ve karmakarışık hale geldi. Kendisinin \"Derin Deniz İnsanları\" olarak adlandırılanlardan biri olduğuna kesinlikle inanıyor ve yorulmak bilmeden arkadaşlarına davetiye uzatarak onları su altındaki vatanını ziyaret etmeye çağırıyor."
+    Text = "<Title:Giriş>\nKıyıdaki bir balıkçı köyünden küçük bir kız. Ailesi uzak mesafe balıkçı gemilerinde çalışan mürettebat üyeleriydi, bu yüzden büyükannesiyle birlikte yaşıyordu. Büyükannesinin uydurduğu masala saf bir şekilde inanıyordu—ailelerinin Atlantis'in torunları olduğuna ve uslu uslu büyüyüp çok arkadaş edindiği sürece, o arkadaşların denizin altındaki vatanlarına dönmesine yardım edeceğine.\nBüyükannesi vefat ettikten sonra, bir akvaryum sahibi balık toplamaya geldiğinde onu neşeli ve canlı bir rehber olarak işe aldı; böylece şanslı bir şekilde renkli bir çocukluk geçirme fırsatı buldu.\nÇözünme'den muzdarip kirlenmiş balıklar tüm akvaryumu bulaştırdığında, akvaryum iflas ilan etmek zorunda kaldı. İşini kaybettikten sonra, bir şişeye kapatılmış en sevdiği denizanasını alarak uzak köyüne döndü. Ancak kısa süre sonra Çözünme onu ve ardından tüm köyü kemirdi...\nUyandırıldıktan sonra hafızası parçalı ve karmakarışık hale geldi. Kendisinin \"Derin Deniz İnsanları\" olarak adlandırılanlardan biri olduğuna kesinlikle inanıyor ve yorulmak bilmeden arkadaşlarına davetiye uzatarak onları su altındaki vatanını ziyaret etmeye çağırıyor."
   },
   CollectionHall_59454_LockTip = {
     Text = "Psişe Derindalışını Tamamla: \"Her Şey Aynı\""
   },
   CollectionHall_59454_Title = {Text = "Aurita"},
   CollectionHall_59455_Desc = {
-    Text = "\"Mutlak şansa\" sahip olduğu söylenen bir adam.\nBöyle bir yetenekle kumarbaz olmak kaçınılmazdı.\nYine de oldukça yetenekli bir dedektifti.\nÜstelik, kazançlarını mümkün olan en hızlı şekilde har vurup harman savurabildiğinden her zaman beş parasızdı.\nÇelişkili, karmaşık. Bu adam hakkındaki değerlendirmemizin tamamı budur.\nKader tanrıçası onu kayırdı, gizemli \"N\" onu kayırdı, hatta en cimri taverna sahibi bile ona indirim yapmaya razıydı.\nHerkes onu kayırıyordu, ama o hiç durmadı—bunun yerine yeni bir macera dolu oyun turuna atıldı.\nO yalnızca bilinmeyeni kayırıyordu."
+    Text = "<Title:Giriş>\n\"Mutlak şansa\" sahip olduğu söylenen bir adam.\nBöyle bir yetenekle kumarbaz olmak kaçınılmazdı.\nYine de oldukça yetenekli bir dedektifti.\nÜstelik, kazançlarını mümkün olan en hızlı şekilde har vurup harman savurabildiğinden her zaman beş parasızdı.\nÇelişkili, karmaşık. Bu adam hakkındaki değerlendirmemizin tamamı budur.\nKader tanrıçası onu kayırdı, gizemli \"N\" onu kayırdı, hatta en cimri taverna sahibi bile ona indirim yapmaya razıydı.\nHerkes onu kayırıyordu, ama o hiç durmadı—bunun yerine yeni bir macera dolu oyun turuna atıldı.\nO yalnızca bilinmeyeni kayırıyordu."
   },
   CollectionHall_59455_LockTip = {
     Text = "Özel Görev Kayıtlarını Tamamla: \"İyi Avlar!\""
   },
   CollectionHall_59455_Title = {Text = "Ryker"},
   CollectionHall_59456_Desc = {
-    Text = "Çökmekte olan soylu bir ailenin çocuğu olarak dünyaya gelen kız, doğuştan ağır astım hastası olmasına rağmen anne babasından bol bol sevgi ve ilgi görmüştü.\nHastalığı yüzünden eve hapsolmuş ve sık sık intihar düşüncelerine kapılmıştı. Anne babası moralini düzeltmek için onu nadir görülen uzun bir yolculuğa çıkardı, ancak beklenmedik bir şekilde Çözünme hastalığına yakalandı.\nEve döndüklerinde, suçluluk duygusuna kapılan anne babası onu bir sanatoryuma gönderdi; kendileri ise tedavi masraflarını karşılamak ve dünyada bir çare aramak için denizlere açıldı.\nÇözünme ilerledikçe ölüm arzusu güçlendi, ancak anne babasını üzmekten duyduğu suçlulukla yüklenerek ölüm ve kurtuluş özlemini bastırmaya devam etti.\nAnne babasının onu ziyarete gelirken bir gemi kazasında boğularak hayatını kaybettiği haberini aldıktan sonra, dünyada artık hiçbir bağı kalmadığından, gece sessizce sanatoryumdan ayrılarak adım adım denizin derinliklerine yürüdü.\nDeniz suyu başını örttüğü an, üçgen D-İzi'nden damlayan siyah sıvı dağıldı ve uzun süredir acı çeken bedeni tarif edilemez bir rahatlık hissetti—bu, özgürce nefes alabildiği ilk ve tek andı."
+    Text = "<Title:Giriş>\nÇökmekte olan soylu bir ailenin çocuğu olarak dünyaya gelen kız, doğuştan ağır astım hastası olmasına rağmen anne babasından bol bol sevgi ve ilgi görmüştü.\nHastalığı yüzünden eve hapsolmuş ve sık sık intihar düşüncelerine kapılmıştı. Anne babası moralini düzeltmek için onu nadir görülen uzun bir yolculuğa çıkardı, ancak beklenmedik bir şekilde Çözünme hastalığına yakalandı.\nEve döndüklerinde, suçluluk duygusuna kapılan anne babası onu bir sanatoryuma gönderdi; kendileri ise tedavi masraflarını karşılamak ve dünyada bir çare aramak için denizlere açıldı.\nÇözünme ilerledikçe ölüm arzusu güçlendi, ancak anne babasını üzmekten duyduğu suçlulukla yüklenerek ölüm ve kurtuluş özlemini bastırmaya devam etti.\nAnne babasının onu ziyarete gelirken bir gemi kazasında boğularak hayatını kaybettiği haberini aldıktan sonra, dünyada artık hiçbir bağı kalmadığından, gece sessizce sanatoryumdan ayrılarak adım adım denizin derinliklerine yürüdü.\nDeniz suyu başını örttüğü an, üçgen D-İzi'nden damlayan siyah sıvı dağıldı ve uzun süredir acı çeken bedeni tarif edilemez bir rahatlık hissetti—bu, özgürce nefes alabildiği ilk ve tek andı."
   },
   CollectionHall_59456_LockTip = {
     Text = "\"Nymphaea\"yı Uyandır"
@@ -5810,7 +6153,7 @@ local Text_CollectionHall = readonly({
     Text = "08 Son Senfoni"
   },
   CollectionHall_62184_Desc = {
-    Text = "Gençliğine rağmen dünya çapında ün kazanmış şef ve müzisyen.\nKamuoyu Hameln'in kökenlerini bilmese de Komite, konser mekanlarının Işık Taşıyıcı Kilisesi'nin faaliyetleriyle şüpheli bir şekilde örtüştüğünü fark etti.\nSoruşturma sürerken Kilise, Mythag'a saldırdı—ve istilayı yöneten Hameln'di.\nOnun gerçek sahnesi hiçbir zaman konser salonu olmamıştı."
+    Text = "<Title:Giriş>\nGençliğine rağmen dünya çapında ün kazanmış şef ve müzisyen.\nKamuoyu Hameln'in kökenlerini bilmese de Komite, konser mekanlarının Işık Taşıyıcı Kilisesi'nin faaliyetleriyle şüpheli bir şekilde örtüştüğünü fark etti.\nSoruşturma sürerken Kilise, Mythag'a saldırdı—ve istilayı yöneten Hameln'di.\nOnun gerçek sahnesi hiçbir zaman konser salonu olmamıştı."
   },
   CollectionHall_62184_LockTip = {
     Text = "Ana Hikâye 8. Bölüm \"Son Senfoni\" Tamamlandıktan sonra açılır"
@@ -5820,7 +6163,7 @@ local Text_CollectionHall = readonly({
     Text = "Elworth'ün Geri Döneni"
   },
   CollectionHall_65509_Desc = {
-    Text = "Doğu Londinium'dan bir sokak çocuğu ve aynı zamanda \"24\"ün küçük kız kardeşi.\nÜç benzersiz beceriye sahiptir: çalmak, tartışmak ve başı belaya girdiğinde hemen kaçmak.\nKimse onu alt edemez.\nHa, bir de yanından hiç ayrılmayan \"Brown\" adında küçük bir faresi var.\nBrown olgun ve ağırbaşlıdır, Jenkin'in kişiliğini mükemmel şekilde tamamlar.\nBu yüzden, Londinium'un Doğu Bölgesi'nde açlıktan kıvranan insanların fare pişirdiği trajik vakalar olsa da, Jenkin böyle bir düşünceye asla kapılmamıştır."
+    Text = "<Title:Giriş>\nDoğu Londinium'dan bir sokak çocuğu ve aynı zamanda \"24\"ün küçük kız kardeşi.\nÜç benzersiz beceriye sahiptir: çalmak, tartışmak ve başı belaya girdiğinde hemen kaçmak.\nKimse onu alt edemez.\nHa, bir de yanından hiç ayrılmayan \"Brown\" adında küçük bir faresi var.\nBrown olgun ve ağırbaşlıdır, Jenkin'in kişiliğini mükemmel şekilde tamamlar.\nBu yüzden, Londinium'un Doğu Bölgesi'nde açlıktan kıvranan insanların fare pişirdiği trajik vakalar olsa da, Jenkin böyle bir düşünceye asla kapılmamıştır."
   },
   CollectionHall_65509_LockTip = {
     Text = "Bölüm 2'yi Tamamla: \"Balmumu Mirası\""
@@ -5921,7 +6264,7 @@ local Text_CollectionHall = readonly({
     Text = "Bahar Solmadan Önce: Bahçe Hatıraları"
   },
   CollectionHall_70839_Desc = {
-    Text = "Dalkavukluk, küçüklük, ikiyüzlülük. Lilian Çalışma Evi'nin müdiresi, Londinium'un sosyal arenasında mütevazı bir dilenci rolünü oynayan beceriksiz bir aktris gibiydi.\nYorulmak bilmeden koşturuyor, ünlülerden kırıntı paralar dilenmek için beceriksiz dalkavukluklar kullanıyor, Çalışma Evi'ni ayakta tutmak için mücadele ediyordu. Hakaretleri ve alayları tek başına yutuyor, Çalışma Evi'nin Çocuklarını nazik şarkılarla uyutuyordu.\nLondinium onları terk etmişti, ama Lilyan Çalışma Evi etmemişti. Sarah hazırdı, bu çocukları korumak ve Londinium'un sisi ile soğuk rüzgârlarından sağ çıkmalarına yardım etmek için elinden gelen her şeyi yapmaya kararlıydı.\nAma mütevazı hayali başarısız oldu. O ve Çocuklar, Heykeltıraşların komplosunda hayatlarını kaybetti. Heykeltıraşlar için o ve değer verdiği Çocuklar, görkemli yapılarının altındaki kum taneciklerinden ibaretti—değerden yoksun, güzellikten mahrum. Hayatları hiçbir anlam taşımıyordu; ölümleri anılmaya bile değmezdi.\nKendini tamamen yaktı. Alev çabucak söndü, geriye yalnızca Londinium'un her zamanki gibi acımasızca soğuk buz gibi rüzgârı kaldı."
+    Text = "<Title:Giriş>\nDalkavukluk, küçüklük, ikiyüzlülük. Lilian Çalışma Evi'nin müdiresi, Londinium'un sosyal arenasında mütevazı bir dilenci rolünü oynayan beceriksiz bir aktris gibiydi.\nYorulmak bilmeden koşturuyor, ünlülerden kırıntı paralar dilenmek için beceriksiz dalkavukluklar kullanıyor, Çalışma Evi'ni ayakta tutmak için mücadele ediyordu. Hakaretleri ve alayları tek başına yutuyor, Çalışma Evi'nin Çocuklarını nazik şarkılarla uyutuyordu.\nLondinium onları terk etmişti, ama Lilyan Çalışma Evi etmemişti. Sarah hazırdı, bu çocukları korumak ve Londinium'un sisi ile soğuk rüzgârlarından sağ çıkmalarına yardım etmek için elinden gelen her şeyi yapmaya kararlıydı.\nAma mütevazı hayali başarısız oldu. O ve Çocuklar, Heykeltıraşların komplosunda hayatlarını kaybetti. Heykeltıraşlar için o ve değer verdiği Çocuklar, görkemli yapılarının altındaki kum taneciklerinden ibaretti—değerden yoksun, güzellikten mahrum. Hayatları hiçbir anlam taşımıyordu; ölümleri anılmaya bile değmezdi.\nKendini tamamen yaktı. Alev çabucak söndü, geriye yalnızca Londinium'un her zamanki gibi acımasızca soğuk buz gibi rüzgârı kaldı."
   },
   CollectionHall_70839_LockTip = {
     Text = "Bölüm 1'i Tamamla"
@@ -6036,7 +6379,7 @@ local Text_CollectionHall = readonly({
     Text = "Zifiri siyah, zamandan mürekkep kalın bir sıvı, gerçekliği ve algıyı aşındırır. Onun hikâyesinin aktığı yerde, hafıza ve varlık hiçliğe döner."
   },
   CollectionHall_71017_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71017_Title = {
     Text = "Kara Gelgit'in İstila Diyarı"
@@ -6045,7 +6388,7 @@ local Text_CollectionHall = readonly({
     Text = "Unutulmuş yıldızlar gibi saçılmış gizemli hakikatler, Mythag öğrencilerine seslenir, onları adım adım keşfe çağırır."
   },
   CollectionHall_71018_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71018_Title = {
     Text = "Mahrumların Odysseia’sı"
@@ -6054,14 +6397,14 @@ local Text_CollectionHall = readonly({
     Text = "Dar yollarda yiğitlerin yolu kesiştiğinde, cesur olan galip gelir."
   },
   CollectionHall_71019_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71019_Title = {Text = "Yüzleşme"},
   CollectionHall_71020_Desc = {
     Text = "Yüzyılda bir gelen bir Mythag Koruyucusu olarak görevin, Doğu Bölge sokaklarında Çocuklar’a okul öncesi eğitim vermek değildir."
   },
   CollectionHall_71020_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71020_Title = {
     Text = "Sokaklardaki Çatışma"
@@ -6070,7 +6413,7 @@ local Text_CollectionHall = readonly({
     Text = "Yoğun sisin içinde sıkışıp kalanlar yalnızca Mythag’ın Müfettişleri değildir."
   },
   CollectionHall_71021_LockTip = {
-    Text = "Aşama 1-15’i Tamamla"
+    Text = "Sahne 1-15'i Tamamla"
   },
   CollectionHall_71021_Title = {
     Text = "Gece ve Sis Perdesi"
@@ -6079,7 +6422,7 @@ local Text_CollectionHall = readonly({
     Text = "Çatışmaya yakalanmış, deliliğe yakalanmış. Bırak huzursuz ruh, ateşli feryadını döksün."
   },
   CollectionHall_71022_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71022_Title = {
     Text = "Tırmanış"
@@ -6088,7 +6431,7 @@ local Text_CollectionHall = readonly({
     Text = "Yaklaş, yaklaş, yaklaş."
   },
   CollectionHall_71023_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71023_Title = {
     Text = "Bastırılamaz"
@@ -6097,7 +6440,7 @@ local Text_CollectionHall = readonly({
     Text = "Bu bir boşalma, bir kurtuluş, azgın bir savaş çığlığı, kaosun içinde hapsolmuş bir delilik canavarıdır."
   },
   CollectionHall_71024_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71024_Title = {
     Text = "Delilik Darbe İndirir"
@@ -6106,7 +6449,7 @@ local Text_CollectionHall = readonly({
     Text = "Sıkıntıların içinde sadece bir dakika daha dayan; bir sonraki saniye senin zaferin olacak."
   },
   CollectionHall_71025_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71025_Title = {
     Text = "Çeliğin İradesi"
@@ -6115,7 +6458,7 @@ local Text_CollectionHall = readonly({
     Text = "Londinium’un sisi yoğun ve ağırdır, yıl boyunca dağılmadan asılı kalır."
   },
   CollectionHall_71026_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71026_Title = {Text = "Sisli Gece"},
   CollectionHall_71027_Desc = {
@@ -6128,7 +6471,7 @@ local Text_CollectionHall = readonly({
     Text = "Balmumu Müzesi’nin üç kuralı vardır: Birincisi, balmumu heykellere dokunmayın; ikincisi, örtülerini kaldırmayın; üçüncüsü, Balmumu Müzesi’ne kan damlatmayın. Ne yaparsanız yapın, lütfen, sakın ama sakın, bu kuralları çiğnemeyin."
   },
   CollectionHall_71028_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71028_Title = {
     Text = "Balmumu Suretler Evi"
@@ -6137,7 +6480,7 @@ local Text_CollectionHall = readonly({
     Text = "Düşü andıran gecede, kadim zamanlardan bir varlık uyanır. Nefesi taşma noktasına gelir, hafif bir soluk verişi bile yeri sarsmaya yeter."
   },
   CollectionHall_71029_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71029_Title = {
     Text = "Ebedi Düşler"
@@ -6146,7 +6489,7 @@ local Text_CollectionHall = readonly({
     Text = "Çevre yavaş yavaş kararıp akıl ışıkla birlikte sessizce sönmeye başladığında, umudun mumu titrer ve zayıflar. Şaşkınlık içinde tek başıma dolaşırım."
   },
   CollectionHall_71030_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71030_Title = {
     Text = "Gölgeye Hapsedilmiş"
@@ -6155,7 +6498,7 @@ local Text_CollectionHall = readonly({
     Text = "Gölgelerde bir şey pusuda bekler, hayaletimsi yeşil gözü bir anlığına parlar."
   },
   CollectionHall_71031_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71031_Title = {
     Text = "Karanlık Darbe İndirir"
@@ -6164,7 +6507,7 @@ local Text_CollectionHall = readonly({
     Text = "Sakin kal, tetikte kal, düşünceli kal."
   },
   CollectionHall_71032_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71032_Title = {
     Text = "Sakin Teemmül"
@@ -6173,7 +6516,7 @@ local Text_CollectionHall = readonly({
     Text = "Çelik, sanayinin iskeletidir; buhar ise teknolojinin nefesi. Tükenmek bilmeyen buhar, çağın ciğerlerinde yanar."
   },
   CollectionHall_71033_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71033_Title = {
     Text = "Buhar Makinesi"
@@ -6182,7 +6525,7 @@ local Text_CollectionHall = readonly({
     Text = "Sessiz olması gereken bir gecede, çeliğin kükreyişini işit."
   },
   CollectionHall_71034_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71034_Title = {
     Text = "Huzursuz Çelik"
@@ -6191,7 +6534,7 @@ local Text_CollectionHall = readonly({
     Text = "Yıldızlı nehir akar, uçsuz bucaksız gece sınırsızdır. Ulu denizin yankıları, hayalet akıntılar kabarır."
   },
   CollectionHall_71035_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71035_Title = {
     Text = "Yıldızların Kâbusu"
@@ -6200,7 +6543,7 @@ local Text_CollectionHall = readonly({
     Text = "Ölüm Yıldızı şimdi başının üzerinde parlıyor."
   },
   CollectionHall_71036_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71036_Title = {
     Text = "Yaklaşan Mahvoluş"
@@ -6209,7 +6552,7 @@ local Text_CollectionHall = readonly({
     Text = "Yola çıkmadan önce, öğrenciler uzak bir geleceği Anahtar Mezar’a gömmüştü. Sarsılmaz bir kararlılıkla ölümün yükselen dalgalarıyla yüzleştiler."
   },
   CollectionHall_71037_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71037_Title = {
     Text = "Kararlı Adanmışlık"
@@ -6218,7 +6561,7 @@ local Text_CollectionHall = readonly({
     Text = "Bebekler bebeklerin elini tutar. Birlikte dans ederler ve iyi arkadaştırlar."
   },
   CollectionHall_71038_LockTip = {
-    Text = "Aşama 1-15’i Tamamla"
+    Text = "Sahne 1-15'i Tamamla"
   },
   CollectionHall_71038_Title = {
     Text = "Kuklanın Dansı"
@@ -6227,14 +6570,14 @@ local Text_CollectionHall = readonly({
     Text = "Saat kulesinin tavan penceresini itip açmayı ve arkadaşlarıyla birlikte başını kaldırıp yumuşak, parlak aya bakmayı sever."
   },
   CollectionHall_71039_LockTip = {
-    Text = "Aşama 1-15’i Tamamla"
+    Text = "Sahne 1-15'i Tamamla"
   },
   CollectionHall_71039_Title = {Text = "Puslu Ay"},
   CollectionHall_71040_Desc = {
     Text = "Yaşlı Charlie’nin tombul, sevgili tekiri..."
   },
   CollectionHall_71040_LockTip = {
-    Text = "Aşama 1-15’i Tamamla"
+    Text = "Sahne 1-15'i Tamamla"
   },
   CollectionHall_71040_Title = {
     Text = "İhtiyar Charlie ve Tekir Kedisi"
@@ -6243,7 +6586,7 @@ local Text_CollectionHall = readonly({
     Text = "Ameliyat masasından kaçabilir misin, Yoksullar Evi’nden kaçabilir misin? Yoğun sisten kaç, yoksul Doğu Bölge’den kaç. Çocuklar için artık kaçacak yer yok."
   },
   CollectionHall_71041_LockTip = {
-    Text = "Zor Aşama 1-8’i Tamamla"
+    Text = "Zor Sahne 1-8'i Tamamla"
   },
   CollectionHall_71041_Title = {
     Text = "Koş, Koş, Koş"
@@ -6252,7 +6595,7 @@ local Text_CollectionHall = readonly({
     Text = "Sis giderek yoğunlaşıyor. Ah, boğucu sis."
   },
   CollectionHall_71042_LockTip = {
-    Text = "Aşama 1-15’i Tamamla"
+    Text = "Sahne 1-15'i Tamamla"
   },
   CollectionHall_71042_Title = {
     Text = "Ağır Bir Sis"
@@ -6261,7 +6604,7 @@ local Text_CollectionHall = readonly({
     Text = "O günden beri, onun gözleri yalnızca gökyüzüne bakabilir, düşüncelerini ise yalnızca ayla paylaşabilir."
   },
   CollectionHall_71043_LockTip = {
-    Text = "Aşama 1-15’i Tamamla"
+    Text = "Sahne 1-15'i Tamamla"
   },
   CollectionHall_71043_Title = {
     Text = "Aklından Neler Geçiyor"
@@ -6270,14 +6613,14 @@ local Text_CollectionHall = readonly({
     Text = "Yoksullar Evi’nde gece yarısı, ansızın çöken yoğun sisin içinde Gözlemciler kızıl gözlerini açar."
   },
   CollectionHall_71044_LockTip = {
-    Text = "Aşama 1-15’i Tamamla"
+    Text = "Sahne 1-15'i Tamamla"
   },
   CollectionHall_71044_Title = {Text = "Sisli An"},
   CollectionHall_71045_Desc = {
     Text = "Kâğıdın üzerine altın bir kelebek çizilmiştir; buruşmuş kenarları özenle düzeltilip bastırılmıştır. Üstelik hafif bir şeker tadı taşır."
   },
   CollectionHall_71045_LockTip = {
-    Text = "Zor Aşama 1-8’i Tamamla"
+    Text = "Zor Sahne 1-8'i Tamamla"
   },
   CollectionHall_71045_Title = {
     Text = "Sarma Kâğıdı"
@@ -6286,7 +6629,7 @@ local Text_CollectionHall = readonly({
     Text = "Şişkin, tuhaf kuş, saat kulesinin çatısında kanatlarını açar; ulaşılamaz güneşe varma çabasıyla yere çakılır."
   },
   CollectionHall_71046_LockTip = {
-    Text = "Zor Aşama 1-8’i Tamamla"
+    Text = "Zor Sahne 1-8'i Tamamla"
   },
   CollectionHall_71046_Title = {
     Text = "Kanat Açacağım"
@@ -6295,7 +6638,7 @@ local Text_CollectionHall = readonly({
     Text = "Çılgınca dans ediyorlar, yüksek sesle şarkı söylüyorlar, et ve kana açlar ve çoktan dirildiler."
   },
   CollectionHall_71047_LockTip = {
-    Text = "Zor Aşama 2-11’i Tamamla"
+    Text = "Zor Sahne 2-11'i Tamamla"
   },
   CollectionHall_71047_Title = {
     Text = "Bükülmüş Erime"
@@ -6304,7 +6647,7 @@ local Text_CollectionHall = readonly({
     Text = "Küçük bir bedene sığdırılmış büyük bir kararlılık. Özgürlüğünü ve umudunu taşıyarak ileriye koş."
   },
   CollectionHall_71048_LockTip = {
-    Text = "Zor Aşama 2-11’i Tamamla"
+    Text = "Zor Sahne 2-11'i Tamamla"
   },
   CollectionHall_71048_Title = {
     Text = "Farenin Cesareti"
@@ -6313,7 +6656,7 @@ local Text_CollectionHall = readonly({
     Text = "Onların narin tenleri, çevik gözleri ve ışıldayan gülümsemeleri var. Hoş geldin, hoş geldin, yeni dostlar."
   },
   CollectionHall_71049_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71049_Title = {
     Text = "Balmumu Müzesi'nde Bir Gece"
@@ -6322,7 +6665,7 @@ local Text_CollectionHall = readonly({
     Text = "Müzede Balmumu Heykel Grubu’nun ara sıra yer değiştirmesi normal bir fenomendir. Eğer Ayak Sesleri duyarsanız, lütfen derhal arkanıza dönün; eğer sırtınıza birinin bastırdığını hissederseniz, sakın ama sakın arkanıza bakmayın."
   },
   CollectionHall_71050_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71050_Title = {
     Text = "Donmuş Yüzler"
@@ -6331,7 +6674,7 @@ local Text_CollectionHall = readonly({
     Text = "Mum ışığı titreşir, kırbaçlar şaklar. Pandia’nın partisine hoş geldin. Lütfen oyunun ritmine uy ve tatlı ödüllerin kucaklayışına bırak kendini."
   },
   CollectionHall_71051_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71051_Title = {
     Text = "Tatlı Küçük Oyun"
@@ -6340,7 +6683,7 @@ local Text_CollectionHall = readonly({
     Text = "Kımıldama! Üzerine en güzel gülümsemeyi çizeyim."
   },
   CollectionHall_71052_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71052_Title = {
     Text = "Heykeltıraş"
@@ -6349,7 +6692,7 @@ local Text_CollectionHall = readonly({
     Text = "Kabin boş, seni bekliyor."
   },
   CollectionHall_71053_LockTip = {
-    Text = "Zor Aşama 2-11’i Tamamla"
+    Text = "Zor Sahne 2-11'i Tamamla"
   },
   CollectionHall_71053_Title = {
     Text = "Balmumu Sessizliği"
@@ -6358,7 +6701,7 @@ local Text_CollectionHall = readonly({
     Text = "Bir zamanlar uşaktılar, sıradan halktılar, hatta asillerdi. Eskiden birbirlerine yabancıydılar, ama şimdi el ele yürüyor, neşeli komediyi birlikte sahneliyorlar."
   },
   CollectionHall_71054_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71054_Title = {
     Text = "Senaryo oyna"
@@ -6367,14 +6710,14 @@ local Text_CollectionHall = readonly({
     Text = "Balmumu Heykel’in içinden sürünerek çıkanlar: güzel bir hanım, korku içindeki bir hanım, ürkek bir hanım ve çılgın bir hanım. Yanlış anlamayın—hepsi aynı hanım."
   },
   CollectionHall_71055_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71055_Title = {Text = "Bayan 24"},
   CollectionHall_71056_Desc = {
     Text = "O tek adım, onun asla aşamayacağı, aşılamaz bir uçurumdur."
   },
   CollectionHall_71056_LockTip = {
-    Text = "Psyche Derin Dalışı \"Bir Adım Uzakta\"yı tamamla"
+    Text = "Gezinti \"Bir Adım Kaldı\"yı temizle"
   },
   CollectionHall_71056_Title = {
     Text = "Bir Adım Ötede"
@@ -6383,7 +6726,7 @@ local Text_CollectionHall = readonly({
     Text = "Baskınları orman yangını kadar hızlı, bıçakları inkâr edilemez derecede keskindir."
   },
   CollectionHall_71057_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71057_Title = {
     Text = "Süratli İlerleyiş"
@@ -6482,7 +6825,7 @@ local Text_CollectionHall = readonly({
     Text = "Komut akışının ortasında serilmiş, savaşın gelip geçici kararlarında zafere ulaşıyor."
   },
   CollectionHall_71068_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71068_Title = {
     Text = "Son Direniş"
@@ -6491,7 +6834,7 @@ local Text_CollectionHall = readonly({
     Text = "Dışarıdan gelen manyetik akımlar, mevcut safhanın düşüncelerine müdahale ediyor."
   },
   CollectionHall_71069_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71069_Title = {
     Text = "Gerçekliğin Tuzakfazı"
@@ -6500,14 +6843,14 @@ local Text_CollectionHall = readonly({
     Text = "Tedarik bol; seçiminizi sabırsızlıkla bekliyoruz."
   },
   CollectionHall_71070_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71070_Title = {Text = "Mola Anı"},
   CollectionHall_71071_Desc = {
     Text = "Dipsiz uçurum, çenesini yırtarcasına açar, arayıcının akıl sağlığını bir göz kırpımında yutar."
   },
   CollectionHall_71071_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71071_Title = {
     Text = "En Derin Dehşetler"
@@ -6516,7 +6859,7 @@ local Text_CollectionHall = readonly({
     Text = "Bu, dikey çizgilerden kurulmuş ışıksız bir dünyadır; inatçı kâşifler, hassas aletler kullanarak zifiri karanlık suları yarar ve Kapının Ardındaki gölgelere göz atar."
   },
   CollectionHall_71072_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71072_Title = {
     Text = "En Karanlık Gölge"
@@ -6525,14 +6868,14 @@ local Text_CollectionHall = readonly({
     Text = "Kadim Rüya, ziyaretçilerin savaşma niyeti yüzünden titredi, ürperdi ve çöktü."
   },
   CollectionHall_71073_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71073_Title = {Text = "Dağılma"},
   CollectionHall_71074_Desc = {
     Text = "Düşler, gerçekliğin kaplarıdır ve Onun uzun rüyası, Mythag'ın dünyanın sırlarına göz atması için bir geçittir.\nAyinle inşa edilmiş fantazmanın içine dal ve derin rüyanın gizemlerini keşfet."
   },
   CollectionHall_71074_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71074_Title = {
     Text = "Bir Rüyanın Derinliklerinde"
@@ -6541,7 +6884,7 @@ local Text_CollectionHall = readonly({
     Text = "Mythag Müfettişi'nin projektörü, Çözünme harabelerinin tozuna nüfuz edemez, fakat keşif ve toplama yolu durmayacaktır.\nBu, Çözünme'nin varışından beri insanlığın son umududur."
   },
   CollectionHall_71075_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71075_Title = {
     Text = "Küller ve Toz"
@@ -6550,7 +6893,7 @@ local Text_CollectionHall = readonly({
     Text = "İnsanlığın küçük çabaları, hassas mikrometreler ile durmaksızın yanan ispirto lambaları arasında akar."
   },
   CollectionHall_71076_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71076_Title = {
     Text = "Bir Arayıcının Yolu"
@@ -6568,7 +6911,7 @@ local Text_CollectionHall = readonly({
     Text = "Belirsiz şafağın yeni uyanmış yıldızında, zorlukla kazanılmış zaferi kutlayın."
   },
   CollectionHall_71078_LockTip = {
-    Text = "Aşama 2-16’yı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   CollectionHall_71078_Title = {
     Text = "Yükselen Bir Yıldız"
@@ -6656,7 +6999,7 @@ local Text_CollectionHall = readonly({
     Text = "Bir rüyanın başlangıcı her zaman aynı yerde vuku bulur."
   },
   CollectionHall_71088_LockTip = {
-    Text = "Psyche Derin Dalışı \"Bir Adım Uzakta\"yı tamamla"
+    Text = "Gezinti \"Bir Adım Kaldı\"yı temizle"
   },
   CollectionHall_71088_Title = {
     Text = "Rüya Döngü"
@@ -6665,14 +7008,14 @@ local Text_CollectionHall = readonly({
     Text = "Kaçıncı döngü bu oldu? Saymayı çoktan unuttu. Öyleyse, bininci kez diyelim."
   },
   CollectionHall_71089_LockTip = {
-    Text = "Psyche Derin Dalışı \"Bir Adım Uzakta\"yı tamamla"
+    Text = "Gezinti \"Bir Adım Kaldı\"yı temizle"
   },
   CollectionHall_71089_Title = {Text = "1000. Veda"},
   CollectionHall_71090_Desc = {
     Text = "Güneş ışığı aşağı süzülür, hafif bir esinti fısıldar. Huzurlu ve ağırkanlı, Mythag’ın öğleden sonraları günbegün akıp gider."
   },
   CollectionHall_71090_LockTip = {
-    Text = "Psyche Derin Dalışı \"Bir Adım Uzakta\"yı tamamla"
+    Text = "Gezinti \"Bir Adım Kaldı\"yı temizle"
   },
   CollectionHall_71090_Title = {
     Text = "Sakin Bir Kampüs"
@@ -6681,16 +7024,16 @@ local Text_CollectionHall = readonly({
     Text = "Burası onun limanı, ama yuvası olamaz. O dünyayı kurtarmak için, eninde sonunda kendi uçurumuna adım atacak."
   },
   CollectionHall_71091_LockTip = {
-    Text = "\"Bir Adım Uzakta\" Psişe Derin Dalışı'nı Zor zorlukta Tamamla"
+    Text = "Zor zorlukta \"Bir Adım Kaldı\" Gezintiyi temizle"
   },
   CollectionHall_71091_Title = {
     Text = "Bir Kez Daha Uçuruma"
   },
   CollectionHall_71092_Desc = {
-    Text = "Bu duyguları ifade etmekte hiç iyi olmadı."
+    Text = "Bu duyguları ifade etmekte hiçbir zaman iyi olmamıştı."
   },
   CollectionHall_71092_LockTip = {
-    Text = "Psyche Derin Dalışı \"Bir Adım Uzakta\"yı tamamla"
+    Text = "Gezinti \"Bir Adım Kaldı\"yı temizle"
   },
   CollectionHall_71092_Title = {
     Text = "Durgun Su Derin Akar"
@@ -6699,7 +7042,7 @@ local Text_CollectionHall = readonly({
     Text = "Saatin akrep ve yelkovanı asla kesişmeseydi, sonsuza dek kalabilir miydim?"
   },
   CollectionHall_71093_LockTip = {
-    Text = "\"Bir Adım Uzakta\" Psişe Derin Dalışı'nı Zor zorlukta Tamamla"
+    Text = "Zor zorlukta \"Bir Adım Kaldı\" Gezintiyi temizle"
   },
   CollectionHall_71093_Title = {
     Text = "Ulaşılmamış Son Durak"
@@ -6741,7 +7084,9 @@ local Text_CollectionHall = readonly({
   CollectionHall_78803_LockTip = {
     Text = "Etkinliği Tamamla: \"Faz Tersine Çevirme: Sıra Bende\""
   },
-  CollectionHall_78803_Title = {Text = "Sıram"},
+  CollectionHall_78803_Title = {
+    Text = "Sıra Bende!"
+  },
   CollectionHall_80175_LockTip = {
     Text = "Etkinliği Tamamla: \"Hafızanın Altına Gömülü: Korku Terapisi\""
   },
@@ -6791,14 +7136,14 @@ local Text_CollectionHall = readonly({
     Text = "Şapkalarımızı en sevgili dostlarımız için çıkarırız: düşkün olanlar, yiğit olanlar, büyükler ve küçükler.\nOnlara en derin ağıtlarımızı ve en yüce saygımızı sunarız."
   },
   CollectionHall_89341_LockTip = {
-    Text = "Yıldız Bölümü 2-18’i Tamamla"
+    Text = "Yıldız Hükümranlığı 2-18'i Tamamla"
   },
   CollectionHall_89341_Title = {Text = "Sessiz Yas"},
   CollectionHall_89342_Desc = {
     Text = "Sabır, ihtiyat; gözlerini kamaştıran ışıkların seni kör etmesine izin verme."
   },
   CollectionHall_89342_LockTip = {
-    Text = "Aşama 5-15’i Tamamla"
+    Text = "Sahne 5-15'i Tamamla"
   },
   CollectionHall_89342_Title = {
     Text = "Tüyler Ürperten Işığın Peçesi"
@@ -6816,7 +7161,7 @@ local Text_CollectionHall = readonly({
     Text = "Kayıt, yapışkan boğazını yırtarak isteksiz çığlıklar söküyor dışarı."
   },
   CollectionHall_89344_LockTip = {
-    Text = "Yıldız Bölümü 1-14’ü Tamamla"
+    Text = "Yıldız Hükümranlığı 1-14'ü Tamamla"
   },
   CollectionHall_89344_Title = {
     Text = "Yivli Ağıt"
@@ -6834,7 +7179,7 @@ local Text_CollectionHall = readonly({
     Text = "Canavarları bağlayan zincirler paramparça oldu ve ne öldürülebilen ne de kaçabilen avcı geldi."
   },
   CollectionHall_89346_LockTip = {
-    Text = "Aşama 4-16’yı Tamamla"
+    Text = "Sahne 4-16'yı Tamamla"
   },
   CollectionHall_89346_Title = {
     Text = "Boyutları Yararak Gelen"
@@ -6850,7 +7195,7 @@ local Text_CollectionHall = readonly({
     Text = "Güzel! Bereketli! İdeal yurt, Lemuria!\nGüçlü! Dayanıklı! İlahi Egemenlik’in koruması altındaki Lemuria!\nYüce! Yüce! Ebedî ülke, Lemuria!"
   },
   CollectionHall_89348_LockTip = {
-    Text = "Zor Aşama 5-10’u Tamamla"
+    Text = "Zor Sahne 5-10'u Tamamla"
   },
   CollectionHall_89348_Title = {
     Text = "Ebedi Krallık"
@@ -6859,7 +7204,7 @@ local Text_CollectionHall = readonly({
     Text = "Terk edilme ve İhanet, yüksek mevkilerde olanlar arasında olağandır; son ışık ve sıcaklık sen olmayasın diye, sırtını onlara dönme."
   },
   CollectionHall_89349_LockTip = {
-    Text = "Zor Aşama 3-10’u Tamamla"
+    Text = "Zor Sahne 3-10'u Tamamla"
   },
   CollectionHall_89349_Title = {
     Text = "Terk Edilmiş Olanlar"
@@ -6868,7 +7213,7 @@ local Text_CollectionHall = readonly({
     Text = "Ruhu arkanda, ve şu anda tek duvar yalnızca sensin; kaderin güçsüzlüğü seni sıkıca kavrar, o sonu değiştiremezsin.\nKara Gelgit tarafından yutulduğu o sonu."
   },
   CollectionHall_89350_LockTip = {
-    Text = "Psyche Derin Dalışı \"Bükülmüş Çekirdek\"i tamamla"
+    Text = "Gezinti \"Bükülmüş Çekirdek\"i Temizle"
   },
   CollectionHall_89350_Title = {
     Text = "Yalnız Kurtarma"
@@ -6877,7 +7222,7 @@ local Text_CollectionHall = readonly({
     Text = "Bir fısıltı kulağında kıvrılır, bitmeyen bir suskunlukta mırıldanır.\nSözleri yakalamak için kendini zorlarsın—ama aynı ses kafatasının içinden yankılanmaya başladığında fark edersin: bu, milyonlarca böceğin kanadıdır, kusursuz, mahrem bir uyumla çarpar: Fzzzt—fzzzt—eve dön, eve dön."
   },
   CollectionHall_89351_LockTip = {
-    Text = "Yıldız Bölümü 2-18’i Tamamla"
+    Text = "Yıldız Hükümranlığı 2-18'i Tamamla"
   },
   CollectionHall_89351_Title = {
     Text = "Milyon Kanadın Fısıltısı"
@@ -6886,7 +7231,7 @@ local Text_CollectionHall = readonly({
     Text = "Hayatın kritik anlarında, sanki daima ince bir çise eşlik ediyormuş gibi gelir.\nO ince yağmurun içinde bu Anılara veda et, acı şarabı kalbinin derinliklerine göm, elindeki Gümüş Anahtar’ı kavra ve yeni bir yolculuğa adım at.\nGümüş Anahtar Bize Yol Göstersin."
   },
   CollectionHall_89352_LockTip = {
-    Text = "Zor Yıldız Bölümü 1-10’u Tamamla"
+    Text = "Zor Yıldız Hükümranlığı 1-10'u Tamamla"
   },
   CollectionHall_89352_Title = {
     Text = "Mistral Veda"
@@ -6895,7 +7240,7 @@ local Text_CollectionHall = readonly({
     Text = "Sıcak bahar güneşi, rüya gibi saray, savrulan elbiseler, kahkahalarla dolu balo ve güzel, nazik prenses.\nŞövalyelerin korumak istediği her şey bunlardır."
   },
   CollectionHall_89353_LockTip = {
-    Text = "Psyche Derin Dalışı \"Şövalyenin Dileği\"ni tamamla"
+    Text = "Gezinti \"Bir Şövalyenin Dileği\"ni Temizle"
   },
   CollectionHall_89353_Title = {
     Text = "Saraylı Bahar Ziyafeti"
@@ -6904,7 +7249,7 @@ local Text_CollectionHall = readonly({
     Text = "Kan, katliam, değişim... sonsuz sarı kumların altında, zaman nehrinin içinde, acımasız ve sıradan bir tarih gömülüdür."
   },
   CollectionHall_89354_LockTip = {
-    Text = "Zor zorlukta \"Solgun Torun\" Psişe Derin Dalışı'nı Tamamla"
+    Text = "Zor zorlukta \"Solgun Torun\" Gezintiyi temizle"
   },
   CollectionHall_89354_Title = {
     Text = "Kumların Altında"
@@ -6913,23 +7258,23 @@ local Text_CollectionHall = readonly({
     Text = "Nasıl karşılık vereceğini bilemediğinde, sadece sevimli davran, ah hey~"
   },
   CollectionHall_89355_LockTip = {
-    Text = "Aşama 3-14’ü Tamamla"
+    Text = "Sahne 3-14'ü Tamamla"
   },
   CollectionHall_89355_Title = {Text = "Ehe!"},
   CollectionHall_89356_Desc = {
     Text = "Stratejik geri çekilme utanç verici olabilir, ama faydalıdır."
   },
   CollectionHall_89356_LockTip = {
-    Text = "Psyche Derin Dalışı \"Solgun Torun\"u tamamla"
+    Text = "Gezinti \"Solgun Torun\"u temizle"
   },
   CollectionHall_89356_Title = {
     Text = "Labirentten Kaçış"
   },
   CollectionHall_89357_Desc = {
-    Text = "Uçurumda açan bembeyaz çiçek, herkesin önünde dimdik duruyor.\n“Öyle olsa bile, o hâlâ benim tek annem.”\n“Annemi bana geri ver!”"
+    Text = "Uçurumda açan bembeyaz çiçek, herkesin önünde dimdik duruyor.\n \"Öyle olsa bile, o hâlâ benim tek annem.\"\n \"Annemi bana geri ver!\""
   },
   CollectionHall_89357_LockTip = {
-    Text = "Zor Aşama 4-12’yi Tamamla"
+    Text = "Zor Sahne 4-12'yi Tamamla"
   },
   CollectionHall_89357_Title = {
     Text = "Acı Tatlı Çiçeklenme"
@@ -6938,7 +7283,7 @@ local Text_CollectionHall = readonly({
     Text = "Soğuk, yaşayan bir makineye dönüşmeden önce, bir zamanlar capcanlı bir ruha sahipti."
   },
   CollectionHall_89358_LockTip = {
-    Text = "Psyche Derin Dalışı \"Bükülmüş Çekirdek\"i tamamla"
+    Text = "Gezinti \"Bükülmüş Çekirdek\"i Temizle"
   },
   CollectionHall_89358_Title = {
     Text = "Saat Mekanizmalı Kalp"
@@ -6947,7 +7292,7 @@ local Text_CollectionHall = readonly({
     Text = "Üzerinde tek bir Elbise olan kız, karların üzerinde yürüyordu, sıcak bir Kucaklayışa özlem duyuyordu."
   },
   CollectionHall_89359_LockTip = {
-    Text = "Aşama 3-14’ü Tamamla"
+    Text = "Sahne 3-14'ü Tamamla"
   },
   CollectionHall_89359_Title = {
     Text = "Yalnız Kar Hizmetçisi"
@@ -6956,23 +7301,23 @@ local Text_CollectionHall = readonly({
     Text = "Sakinler sıcakkanlı ve coşkuludur, konuklarla iç içe kaynaşırlar."
   },
   CollectionHall_89360_LockTip = {
-    Text = "Aşama 3-14’ü Tamamla"
+    Text = "Sahne 3-14'ü Tamamla"
   },
   CollectionHall_89360_Title = {
-    Text = "“Misafirperver” Sakinler"
+    Text = "\"Misafirperver\" Sakinler"
   },
   CollectionHall_89361_Desc = {
-    Text = "Gökler, bizi O’nun krallığına götürmesi için yüce Tanrıça’yı bahşetti.\n“Efendimiz” övülsün!"
+    Text = "Gökler, bizi O’nun krallığına götürmesi için yüce Tanrıça’yı bahşetti.\n \"Efendimiz\"övülsün!"
   },
   CollectionHall_89361_LockTip = {
-    Text = "Aşama 5-15’i Tamamla"
+    Text = "Sahne 5-15'i Tamamla"
   },
   CollectionHall_89361_Title = {Text = "İlahi Ana"},
   CollectionHall_89362_Desc = {
     Text = "Sadık ve cesur köpekler kendi eğitim programlarını kendileri düzenler; tüm ağıtları ve yorgunluğu yatıştırmak içinse senden gelecek tek bir teşvik bakışı yeter."
   },
   CollectionHall_89362_LockTip = {
-    Text = "Psyche Derin Dalışı \"Şövalyenin Dileği\"ni tamamla"
+    Text = "Gezinti \"Bir Şövalyenin Dileği\"ni Temizle"
   },
   CollectionHall_89362_Title = {
     Text = "Yavrular ve Yaverler Üzerine"
@@ -6981,7 +7326,7 @@ local Text_CollectionHall = readonly({
     Text = "Boyu mızrağından kısa kalan genç şövalye, prensesine ettiği her yemine sadık kaldı."
   },
   CollectionHall_89363_LockTip = {
-    Text = "Psyche Derin Dalışı \"Şövalyenin Dileği\"ni tamamla"
+    Text = "Gezinti \"Bir Şövalyenin Dileği\"ni Temizle"
   },
   CollectionHall_89363_Title = {
     Text = "Sarsılmaz Yemin"
@@ -6990,7 +7335,7 @@ local Text_CollectionHall = readonly({
     Text = "Bir yolculuk gemisi. Hepsini nereye götürecek? Yüksek serenin tepesine tünemiş, bembeyaz Mübarek Bakire şarkı söyler.\nAçgözlülüklerini, sanrılarını, çırpınışlarını ve ihanetlerini umursamaz.\nKaderin tersine döndüğünü söyleyen ezgiler söylemez; yalnızca yaşlı Kaptan’ın dönüşünü söyler."
   },
   CollectionHall_89364_LockTip = {
-    Text = "Aşama 5-15’i Tamamla"
+    Text = "Sahne 5-15'i Tamamla"
   },
   CollectionHall_89364_Title = {
     Text = "Parçalanmış Gelgitlerin Hayalet Gemisi"
@@ -6999,7 +7344,7 @@ local Text_CollectionHall = readonly({
     Text = "Yardım edin... biri... lütfen kurtarın beni..."
   },
   CollectionHall_89365_LockTip = {
-    Text = "Zor Aşama 3-10’u Tamamla"
+    Text = "Zor Sahne 3-10'u Tamamla"
   },
   CollectionHall_89365_Title = {
     Text = "Evsiz Bir Çocuk"
@@ -7017,7 +7362,7 @@ local Text_CollectionHall = readonly({
     Text = "Gelgitler yükselir, Çığlık yankılanır, acı Anılar kabarır, kızın Ruh’unu paramparça eder. Onun Gözleri’nden süzülen siyah yaşlar, sessiz yardım çığlıklarıdır."
   },
   CollectionHall_89367_LockTip = {
-    Text = "Zor Aşama 3-10’u Tamamla"
+    Text = "Zor Sahne 3-10'u Tamamla"
   },
   CollectionHall_89367_Title = {
     Text = "Acı Anılar"
@@ -7026,7 +7371,7 @@ local Text_CollectionHall = readonly({
     Text = "Nasıl yazarsa yazsın, günlüğün üzerinde yalnızca siyah Kalıntı Nüsha’lar bırakabiliyordu."
   },
   CollectionHall_89368_LockTip = {
-    Text = "Aşama 4-16’yı Tamamla"
+    Text = "Sahne 4-16'yı Tamamla"
   },
   CollectionHall_89368_Title = {
     Text = "Düşmeyen Kar"
@@ -7035,7 +7380,7 @@ local Text_CollectionHall = readonly({
     Text = "Ay ışığı gece göğüne dökülüyor, dalgalar ebedî fısıltılar fısıldıyor ve benekli dev çark ağır ağır ilerliyor.\nSisli güvertede tek başına duruyor, muğlak noktürnler dokuyorsun."
   },
   CollectionHall_89369_LockTip = {
-    Text = "Aşama 5-15’i Tamamla"
+    Text = "Sahne 5-15'i Tamamla"
   },
   CollectionHall_89369_Title = {
     Text = "Sonsuz Uzun Yolculuk"
@@ -7044,7 +7389,7 @@ local Text_CollectionHall = readonly({
     Text = "Bu mezar taşları nefes alıyor. Her yumurta bir mezar yazısı taşır.\nGözlerinde umutla, saygıyla adım attılar sıkıca kümelenmiş odacıklara."
   },
   CollectionHall_89370_LockTip = {
-    Text = "Yıldız Bölümü 2-18’i Tamamla"
+    Text = "Yıldız Hükümranlığı 2-18'i Tamamla"
   },
   CollectionHall_89370_Title = {
     Text = "Yapışkan Mezar Taşları"
@@ -7053,7 +7398,7 @@ local Text_CollectionHall = readonly({
     Text = "Zarif bir koku, sayısız Ödüller… ama Bayan Nergis’in biçtiği bedeli kaç kişi ödeyebilir?"
   },
   CollectionHall_89371_LockTip = {
-    Text = "Aşama 3-14’ü Tamamla"
+    Text = "Sahne 3-14'ü Tamamla"
   },
   CollectionHall_89371_Title = {
     Text = "Nergis’in Kulübesi"
@@ -7062,7 +7407,7 @@ local Text_CollectionHall = readonly({
     Text = "Sıcak eller kızın başını usulca okşadı, çalkantılı yüreğini yatıştırdı."
   },
   CollectionHall_89372_LockTip = {
-    Text = "Aşama 3-14’ü Tamamla"
+    Text = "Sahne 3-14'ü Tamamla"
   },
   CollectionHall_89372_Title = {
     Text = "Endişelenme, Buradayım"
@@ -7071,7 +7416,7 @@ local Text_CollectionHall = readonly({
     Text = "Zaman uluyor, zaman kükürüyor, zaman üç kez başarısız olanları kovalıyor. Kaçmaya çalışma, çünkü son çoktan yazıldı."
   },
   CollectionHall_89373_LockTip = {
-    Text = "Zor Aşama 4-12’yi Tamamla"
+    Text = "Zor Sahne 4-12'yi Tamamla"
   },
   CollectionHall_89373_Title = {
     Text = "Sebep ve Sonucun Canavarı"
@@ -7087,7 +7432,7 @@ local Text_CollectionHall = readonly({
     Text = "Konumlar ve iradeler çarpıştığında, insan çoğu zaman yalnızca kendi ilkelerine inanır.\nÇoğu kişi için inandıkları şey, tek gerçek adalettir."
   },
   CollectionHall_89375_LockTip = {
-    Text = "Aşama 4-16’yı Tamamla"
+    Text = "Sahne 4-16'yı Tamamla"
   },
   CollectionHall_89375_Title = {
     Text = "Karşıt Adalet"
@@ -7096,7 +7441,7 @@ local Text_CollectionHall = readonly({
     Text = "Karşılaşma çok erken geldi, gerçek çok geç kaldı; acımasız gerçeklikle paramparça olan ruh, yavaş yavaş iyileşiyor onun küçük ellerinde.\nRüzgâr ve kar içinde birbirini kovalayan ikisi, sonunda zamanı aşan bir yarıkta kucaklaşıp ağlıyor."
   },
   CollectionHall_89376_LockTip = {
-    Text = "Aşama 4-16’yı Tamamla"
+    Text = "Sahne 4-16'yı Tamamla"
   },
   CollectionHall_89376_Title = {
     Text = "Beklenmedik Kavuşma"
@@ -7105,7 +7450,7 @@ local Text_CollectionHall = readonly({
     Text = "Bir hanımefendi olarak, insan her zaman zarafetini korumalı!\nElbette, demek istediğim şu ki, bir hanımefendinin yaptığı her şey zariftir!"
   },
   CollectionHall_89377_LockTip = {
-    Text = "Aşama 5-15’i Tamamla"
+    Text = "Sahne 5-15'i Tamamla"
   },
   CollectionHall_89377_Title = {
     Text = "Uçurumun Leydisi"
@@ -7114,16 +7459,16 @@ local Text_CollectionHall = readonly({
     Text = "Sıcak ocak her konuğu karşılar. Ama sakın unutma, gecenin azgın köpekleri vardır; dışarı çıkma."
   },
   CollectionHall_89378_LockTip = {
-    Text = "Aşama 3-14’ü Tamamla"
+    Text = "Sahne 3-14'ü Tamamla"
   },
   CollectionHall_89378_Title = {
     Text = "Karla Örtülü Bir Kasaba"
   },
   CollectionHall_89379_Desc = {
-    Text = "Zamanı bile hapsedebilen bu kapının ardında, bir annenin sevgili kızını korumak için verdiği son seçim yatıyor.\n“Seni seviyorum, Lily.”"
+    Text = "Zamanı bile hapsedebilen bu kapının ardında, bir annenin sevgili kızını korumak için verdiği son seçim yatıyor.\n \"Seni seviyorum, Lily.\""
   },
   CollectionHall_89379_LockTip = {
-    Text = "Zor Aşama 4-12’yi Tamamla"
+    Text = "Zor Sahne 4-12'yi Tamamla"
   },
   CollectionHall_89379_Title = {
     Text = "Ebedî Zindan"
@@ -7132,7 +7477,7 @@ local Text_CollectionHall = readonly({
     Text = "Av, bir kaçak, katılaşmış bir anne sevgisi ve yaşamla ölümün ötesine uzanan bir kucaklayış."
   },
   CollectionHall_89380_LockTip = {
-    Text = "Aşama 4-16’yı Tamamla"
+    Text = "Sahne 4-16'yı Tamamla"
   },
   CollectionHall_89380_Title = {
     Text = "Paramparça Zihin Akıl Hastanesi"
@@ -7148,7 +7493,7 @@ local Text_CollectionHall = readonly({
     Text = "O vakit, anne masal anlatırken sayfaları çeviriyordu çocuğuna.\nÖğleden sonranın sıcaklığı, zamanı aşarak bu dar mekâna süzülüyordu."
   },
   CollectionHall_89382_LockTip = {
-    Text = "Aşama 4-16’yı Tamamla"
+    Text = "Sahne 4-16'yı Tamamla"
   },
   CollectionHall_89382_Title = {
     Text = "Öğleden Sonra Masalı"
@@ -7157,7 +7502,7 @@ local Text_CollectionHall = readonly({
     Text = "Sönmekte olan kor yığınının altında hâlâ bir hayatın yandığına inanmak için insan kendine ne yalanlar söylemeli?\nO, kara kozada ve koyu kırmızının içinde hafif uykuya dalmış, rüyalar arasından uzak takımyıldızlara bakar.\n“Çok soğuk,” diye mırıldanır, “ama sıcaklığım nereye gitti?”"
   },
   CollectionHall_89383_LockTip = {
-    Text = "Yıldız Bölümü 2-18’i Tamamla"
+    Text = "Yıldız Hükümranlığı 2-18'i Tamamla"
   },
   CollectionHall_89383_Title = {
     Text = "Kül Rengi Varsayım"
@@ -7166,7 +7511,7 @@ local Text_CollectionHall = readonly({
     Text = "Yüksek sesle söyle, yüksek sesle söyle!\nEriyip akmış makinelerin tüm evrende yankılanmasına izin ver; Sonsuz Karanlık adı verilen sona methiyeler düzsünler!"
   },
   CollectionHall_89384_LockTip = {
-    Text = "Zor Yıldız Bölümü 1-10’u Tamamla"
+    Text = "Zor Yıldız Hükümranlığı 1-10'u Tamamla"
   },
   CollectionHall_89384_Title = {
     Text = "Yanığın Kodu"
@@ -7175,7 +7520,7 @@ local Text_CollectionHall = readonly({
     Text = "Kan ve et etrafa saçılır, keskin Bıçak’lar çılgınca Dans eder, Canavarlar anlaşılmaz sözlerle yüksek sesle şarkı söyler. Kuduran beyinde kalan tek düşünce—onu yakala, ne pahasına olursa olsun, onu yakala."
   },
   CollectionHall_89385_LockTip = {
-    Text = "Zor Aşama 3-10’u Tamamla"
+    Text = "Zor Sahne 3-10'u Tamamla"
   },
   CollectionHall_89385_Title = {
     Text = "Takıntılı Delilik"
@@ -7188,7 +7533,7 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_89386_Title = {Text = "Kan Ayı"},
   CollectionHall_89387_Desc = {
-    Text = "Merhametli Baba, Kemik Etimi yakacağım, ruhumu kül edeceğim, “solgun alev”e tutuşturucu olmak için.\nLütfen bütün acıyı benim üzerime yükle ki, o kaybolmuş Çocuklar yollarına devam edebilsin."
+    Text = "Merhametli Baba, Kemik Etimi yakacağım, ruhumu kül edeceğim, \"solgun alev\" e tutuşturucu olmak için.\nLütfen bütün acıyı benim üzerime yükle ki, o kaybolmuş Çocuklar yollarına devam edebilsin."
   },
   CollectionHall_89387_LockTip = {
     Text = "Zor zorlukta \"Kan’ın Ana Rengi\" özel kaydını tamamla."
@@ -7209,7 +7554,7 @@ local Text_CollectionHall = readonly({
     Text = "Bana söz verdiniz, hepiniz bana söz verdiniz.\nEğer Lemuria’yı kurtaramazsam, öyleyse hep birlikte gidelim ve onunla birlikte gömülelim!"
   },
   CollectionHall_89389_LockTip = {
-    Text = "Zor Aşama 5-10’u Tamamla"
+    Text = "Zor Sahne 5-10'u Tamamla"
   },
   CollectionHall_89389_Title = {
     Text = "Sanrıların Yargıcı"
@@ -7227,7 +7572,7 @@ local Text_CollectionHall = readonly({
     Text = "Çöken notalar dans ediyor, çökmüş gerçeklik kükreyerek haykırıyor.\nRüyanın kolları bile buraya ulaşamıyor."
   },
   CollectionHall_89391_LockTip = {
-    Text = "Yıldız Bölümü 1-14’ü Tamamla"
+    Text = "Yıldız Hükümranlığı 1-14'ü Tamamla"
   },
   CollectionHall_89391_Title = {
     Text = "Çökmüş Bir Partita"
@@ -7236,7 +7581,7 @@ local Text_CollectionHall = readonly({
     Text = "Uçurumun Leydisi, iradesini yerine getirmeye ve erişilmez özgürlüğün peşine düşmeye kararlı."
   },
   CollectionHall_89392_LockTip = {
-    Text = "Zor Aşama 5-10’u Tamamla"
+    Text = "Zor Sahne 5-10'u Tamamla"
   },
   CollectionHall_89392_Title = {
     Text = "Kehanete Başkaldırı"
@@ -7245,7 +7590,7 @@ local Text_CollectionHall = readonly({
     Text = "Seni geri götüreceğim, \"efendi\" yle yeniden buluşmaya, ancak böylece..."
   },
   CollectionHall_89393_LockTip = {
-    Text = "Aşama 3-14’ü Tamamla"
+    Text = "Sahne 3-14'ü Tamamla"
   },
   CollectionHall_89393_Title = {
     Text = "Kanda Akraba"
@@ -7254,7 +7599,7 @@ local Text_CollectionHall = readonly({
     Text = "Düşmanın bir değil, çok. Birbirine bağlı ruhlardan oluşan bir koro; çeken, direnen, çağıran.\nYararsız benliğini bırak. O kör, inatçı zihnin, hiç yalnızlık bilmemiş kolektife katılsın."
   },
   CollectionHall_89394_LockTip = {
-    Text = "Zor Yıldız Bölümü 2-12’yi Tamamla"
+    Text = "Zor Yıldız Hükümranlığı 2-12'yi Tamamla"
   },
   CollectionHall_89394_Title = {
     Text = "Kovan İradesi"
@@ -7272,7 +7617,7 @@ local Text_CollectionHall = readonly({
     Text = "Elimi tut. Hafızadan koparılmış, hiç solmayan çiçeği kabul et.\nGeriye bakma. En sonunda, parıldayan gümüş geçidin önüne varacağız."
   },
   CollectionHall_89396_LockTip = {
-    Text = "Yıldız Bölümü 2-18’i Tamamla"
+    Text = "Yıldız Hükümranlığı 2-18'i Tamamla"
   },
   CollectionHall_89396_Title = {
     Text = "İçerideki Çekim"
@@ -7281,7 +7626,7 @@ local Text_CollectionHall = readonly({
     Text = "Burada üretilen şeyler sıradan endüstriyel ürünler değildir."
   },
   CollectionHall_89397_LockTip = {
-    Text = "Yıldız Bölümü 1-14’ü Tamamla"
+    Text = "Yıldız Hükümranlığı 1-14'ü Tamamla"
   },
   CollectionHall_89397_Title = {
     Text = "Zihnin Dökümhanesi"
@@ -7290,7 +7635,7 @@ local Text_CollectionHall = readonly({
     Text = "Uzak gökteki kara kıyamet, göklerde açılmış bir delik gibi.\nO, açığa vurulmamış topraklardan bir totemdir."
   },
   CollectionHall_89398_LockTip = {
-    Text = "Yıldız Bölümü 1-14’ü Tamamla"
+    Text = "Yıldız Hükümranlığı 1-14'ü Tamamla"
   },
   CollectionHall_89398_Title = {
     Text = "Tutulma Glifi"
@@ -7299,7 +7644,7 @@ local Text_CollectionHall = readonly({
     Text = "Gri sis, kara güneşi örtüyor; toz, ağız ve burnu dolduruyor.\nAğzından nefes alma—umut, bundan çok önce gömüldü."
   },
   CollectionHall_89399_LockTip = {
-    Text = "Yıldız Bölümü 1-14’ü Tamamla"
+    Text = "Yıldız Hükümranlığı 1-14'ü Tamamla"
   },
   CollectionHall_89399_Title = {
     Text = "Boğucu İs"
@@ -7308,7 +7653,7 @@ local Text_CollectionHall = readonly({
     Text = "Kafatası boşluğunu aç ve sayısız beyin kazanıyla birlikte titreş.\nYanıt, belki de onların içinde saklıdır."
   },
   CollectionHall_89400_LockTip = {
-    Text = "Zor Yıldız Bölümü 1-10’u Tamamla"
+    Text = "Zor Yıldız Hükümranlığı 1-10'u Tamamla"
   },
   CollectionHall_89400_Title = {
     Text = "Kafatası Rezonansı"
@@ -7317,7 +7662,7 @@ local Text_CollectionHall = readonly({
     Text = "Kış, cadı, çocuklar ve hiç dinmeyen bir kar."
   },
   CollectionHall_89401_LockTip = {
-    Text = "Aşama 3-14’ü Tamamla"
+    Text = "Sahne 3-14'ü Tamamla"
   },
   CollectionHall_89401_Title = {
     Text = "Gölgebataklığı’nın Kış Uykusu"
@@ -7326,7 +7671,7 @@ local Text_CollectionHall = readonly({
     Text = "Tuhaf fısıltılar havada yankılanıyor, kara sümüksü sıvı sunuları yutarken, kadim çağlardan Tanrı’nın dönüşünü bekliyor."
   },
   CollectionHall_89402_LockTip = {
-    Text = "Aşama 4-16’yı Tamamla"
+    Text = "Sahne 4-16'yı Tamamla"
   },
   CollectionHall_89402_Title = {
     Text = "Kutup Sunak"
@@ -7344,7 +7689,7 @@ local Text_CollectionHall = readonly({
     Text = "Tren aniden durdu ve İkiz Doğum, kan izinin kokusunu takip ederek geldi."
   },
   CollectionHall_89404_LockTip = {
-    Text = "Aşama 3-14’ü Tamamla"
+    Text = "Sahne 3-14'ü Tamamla"
   },
   CollectionHall_89404_Title = {
     Text = "Ani Bir Fren"
@@ -7353,7 +7698,7 @@ local Text_CollectionHall = readonly({
     Text = "Ey Efendim, Kehanet’i izleyip on bin yıl bekledim, yine de neden gelecek hâlâ bu kadar uzak?\nDua etmeyi sürdürmeliyim, ama bağışla beni, artık bekleyemiyorum."
   },
   CollectionHall_89405_LockTip = {
-    Text = "Aşama 5-15’i Tamamla"
+    Text = "Sahne 5-15'i Tamamla"
   },
   CollectionHall_89405_Title = {
     Text = "Bir Milyon Saygı Duruşu"
@@ -7362,7 +7707,7 @@ local Text_CollectionHall = readonly({
     Text = "Aşağılık hırsız, kralın gücünü çalıp yüce Ayin’i engellemeye kalkıştı.\nSaygısız sahtekâr, bunun bedelini ölümle ödemeli!"
   },
   CollectionHall_89406_LockTip = {
-    Text = "Zor Aşama 5-10’u Tamamla"
+    Text = "Zor Sahne 5-10'u Tamamla"
   },
   CollectionHall_89406_Title = {
     Text = "Kutsal Karşıtı Yemin"
@@ -7371,7 +7716,7 @@ local Text_CollectionHall = readonly({
     Text = "Yoğun, güneşsiz sisin içinde, tek başıma bilinmeyen bir yola yürüyorum.\nO siste toz, kan ve alev topladım—ve onlarla, yalnızların, kaybolmuşların, yas tutanların gözyaşlarını dindirdim.\nYine de korkmadan yürürüm; çünkü ebedî güneş hâlâ beni gözetler."
   },
   CollectionHall_89407_LockTip = {
-    Text = "Yıldız Bölümü 2-18’i Tamamla"
+    Text = "Yıldız Hükümranlığı 2-18'i Tamamla"
   },
   CollectionHall_89407_Title = {
     Text = "Gereken Yolu Yürürüm"
@@ -7380,7 +7725,7 @@ local Text_CollectionHall = readonly({
     Text = "Çocukların hepsi şu kuralı duymuştur: Güneş’e doğrudan bakma. O düşmüş olsa bile, bu kural hâlâ ihlal edilemezdir."
   },
   CollectionHall_89408_LockTip = {
-    Text = "Yıldız Bölümü 1-14’ü Tamamla"
+    Text = "Yıldız Hükümranlığı 1-14'ü Tamamla"
   },
   CollectionHall_89408_Title = {
     Text = "Kara Güneşin Şafağı"
@@ -7389,7 +7734,7 @@ local Text_CollectionHall = readonly({
     Text = "Doktor Clementine’in özel sanatoryumuna hoş geldin. Doktorun rehberliğini izle, zihnindeki acıyı serbest bırak ve nihai iyileşmeye doğru ilerle."
   },
   CollectionHall_89409_LockTip = {
-    Text = "Yıldız Bölümü 2-18’i Tamamla"
+    Text = "Yıldız Hükümranlığı 2-18'i Tamamla"
   },
   CollectionHall_89409_Title = {
     Text = "Sayısız Kovandan Rüya"
@@ -7398,7 +7743,7 @@ local Text_CollectionHall = readonly({
     Text = "Geçmiş ihtişam çoktan geçti, hafızada yalnızca harabeler kaldı."
   },
   CollectionHall_89410_LockTip = {
-    Text = "Psyche Derin Dalışı \"Solgun Torun\"u tamamla"
+    Text = "Gezinti \"Solgun Torun\"u temizle"
   },
   CollectionHall_89410_Title = {
     Text = "Geçmişin Parıltısı"
@@ -7407,7 +7752,7 @@ local Text_CollectionHall = readonly({
     Text = "Uçuruma battın. Cebinden onun son mesajı süzülüp uçtu—ve sonsuz karanlığın içinde, tek bir ışık titreşimi kendini açığa vurdu."
   },
   CollectionHall_89411_LockTip = {
-    Text = "Zor Yıldız Bölümü 2-12’yi Tamamla"
+    Text = "Zor Yıldız Hükümranlığı 2-12'yi Tamamla"
   },
   CollectionHall_89411_Title = {
     Text = "Koza Kırılışı"
@@ -7416,7 +7761,7 @@ local Text_CollectionHall = readonly({
     Text = "Bir zamanlar önünde duran, şimdi arkandan gelir.\nYine de inanırsın: varınla yoğunla koşarsan, zamanın bittiği yerde seni bekleyen, o tanıdık, sıcak eller olacaktır."
   },
   CollectionHall_89412_LockTip = {
-    Text = "Zor Yıldız Bölümü 2-12’yi Tamamla"
+    Text = "Zor Yıldız Hükümranlığı 2-12'yi Tamamla"
   },
   CollectionHall_89412_Title = {
     Text = "Tutan Seçim"
@@ -7425,7 +7770,7 @@ local Text_CollectionHall = readonly({
     Text = "Metrodaki Saldırı talihsiz olsa da, kızın merakını giderecek tam yerinde bir “son gösteri”dir."
   },
   CollectionHall_89413_LockTip = {
-    Text = "Aşama 3-14’ü Tamamla"
+    Text = "Sahne 3-14'ü Tamamla"
   },
   CollectionHall_89413_Title = {
     Text = "Tünel Macerası"
@@ -7434,7 +7779,7 @@ local Text_CollectionHall = readonly({
     Text = "Kahramanlar ve prenses gece göğünün altında koşar, ayaklarının altındaki çakıl taşları yaşam sevincini anlatır.\nBin yıl boyunca mühürlü kalmış o kalp, bir kayan yıldızın geçişiyle birlikte yavaşça atmaya başlar."
   },
   CollectionHall_89414_LockTip = {
-    Text = "Zor zorlukta \"Solgun Torun\" Psişe Derin Dalışı'nı Tamamla"
+    Text = "Zor zorlukta \"Solgun Torun\" Gezintiyi temizle"
   },
   CollectionHall_89414_Title = {
     Text = "İki Kişilik Göktaşı Yağmuru"
@@ -7443,14 +7788,14 @@ local Text_CollectionHall = readonly({
     Text = "Konuşmana gerek yok. Sen vardığın anda, en hakiki yardım seni bulacak.\nGülümseyen bir Rehber elini uzattı—seni, kendi ruhunun çalılıklarına, şimdiye dek bakmaya cesaret ettiğinden daha derinlere götürecek."
   },
   CollectionHall_89415_LockTip = {
-    Text = "Yıldız Bölümü 2-18’i Tamamla"
+    Text = "Yıldız Hükümranlığı 2-18'i Tamamla"
   },
   CollectionHall_89415_Title = {Text = "Zihin"},
   CollectionHall_89416_Desc = {
     Text = "Sabahın ilk ışığı Labirent’e sızdığında, bin yıllık hafif uykusundan uyanan Örümceklerin Prensesi, son Adep’tini karşıladı."
   },
   CollectionHall_89416_LockTip = {
-    Text = "Psyche Derin Dalışı \"Solgun Torun\"u tamamla"
+    Text = "Gezinti \"Solgun Torun\"u temizle"
   },
   CollectionHall_89416_Title = {
     Text = "Cambrian Şafağı"
@@ -7459,7 +7804,7 @@ local Text_CollectionHall = readonly({
     Text = "Bir dahinin düşünce süreci daima biraz dolambaçlı, girift ve farklıdır; ama onu sevimli kılan da tam olarak bu değil midir?"
   },
   CollectionHall_89417_LockTip = {
-    Text = "Psyche Derin Dalışı \"Bükülmüş Çekirdek\"i tamamla"
+    Text = "Gezinti \"Bükülmüş Çekirdek\"i Temizle"
   },
   CollectionHall_89417_Title = {
     Text = "Dahinin Fahi̇ş Hatası"
@@ -7468,7 +7813,7 @@ local Text_CollectionHall = readonly({
     Text = "Gel, benimle bir oyun oyna; merak etme, o kadar da tehlikeli değil, sadece sıkıcı zamanı geçirmek için."
   },
   CollectionHall_89418_LockTip = {
-    Text = "Psyche Derin Dalışı \"Solgun Torun\"u tamamla"
+    Text = "Gezinti \"Solgun Torun\"u temizle"
   },
   CollectionHall_89418_Title = {
     Text = "Sıkıcı Bir Oyun"
@@ -7477,7 +7822,7 @@ local Text_CollectionHall = readonly({
     Text = "Göksel çekim altında bir perdeye örülen o fantazmatik gelgit, dalgaların üzerinde yürüyen tekinsiz varlıkların ayakları altında çiğneniyor."
   },
   CollectionHall_89419_LockTip = {
-    Text = "Aşama 5-15’i Tamamla"
+    Text = "Sahne 5-15'i Tamamla"
   },
   CollectionHall_89419_Title = {
     Text = "Eterik Deniz Gelgitleri"
@@ -7486,13 +7831,13 @@ local Text_CollectionHall = readonly({
     Text = "Efendi yücedir, Efendi’nin Otorite’si hudutsuzdur, Efendi görkem içinde, tek başına, krallığına tepeden bakarak oturur."
   },
   CollectionHall_89420_LockTip = {
-    Text = "Aşama 5-15’i Tamamla"
+    Text = "Sahne 5-15'i Tamamla"
   },
   CollectionHall_89420_Title = {
     Text = "Uçurumdaki Kral"
   },
   CollectionHall_89706_Desc = {
-    Text = "Kökeni bilinmeyen bir yetim olan Corposant, hatırlayabildiği en eski günlerden beri mürettebat üyeleri tarafından büyütüldü ve bir gemide yaşadı.\nBu deneyim sayesinde Corposant, çocukluğundan beri Derin Deniz'e karşı derin bir özlem ve merak beslemiştir.\nBüyüdüğünde, doğal olarak Derin Deniz ve gemilerle ilgili bir meslek seçti—kılavuz kaptan.\nO günden itibaren, Derin Deniz'i seven bu genç kız, yıldızlarla kaplı bir gökyüzünün altında gemilere rehberlik ederek sonsuza dek dalgaların üzerinde sürüklenecekti.\nO denizde, gemide \"doğdu\".\nDenizde, gemisinde \"ölmekten\" de korkmaz.\nKaderi böyle yaşamaktır."
+    Text = "<Title:Giriş>\nKökeni bilinmeyen bir yetim olan Corposant, hatırlayabildiği en eski günlerden beri mürettebat üyeleri tarafından büyütüldü ve bir gemide yaşadı.\nBu deneyim sayesinde Corposant, çocukluğundan beri Derin Deniz'e karşı derin bir özlem ve merak beslemiştir.\nBüyüdüğünde, doğal olarak Derin Deniz ve gemilerle ilgili bir meslek seçti—kılavuz kaptan.\nO günden itibaren, Derin Deniz'i seven bu genç kız, yıldızlarla kaplı bir gökyüzünün altında gemilere rehberlik ederek sonsuza dek dalgaların üzerinde sürüklenecekti.\nO denizde, gemide \"doğdu\".\nDenizde, gemisinde \"ölmekten\" de korkmaz.\nKaderi böyle yaşamaktır."
   },
   CollectionHall_89706_LockTip = {
     Text = "\"Corposant\"ı Uyandır"
@@ -7502,7 +7847,7 @@ local Text_CollectionHall = readonly({
     Text = "Kıyım, nefret, delilik ve acı; savaş alanında bunlar hiç eksik olmaz. Canavarın poker masasında hayatını ortaya koyarken, sebep olacağı kızıl girdabın nasıl olacağını düşünmelisin."
   },
   CollectionHall_89968_LockTip = {
-    Text = "Psyche Derin Dalışı \"Kan ve Kum\"u tamamla"
+    Text = "Gezinti \"Kan ve Kum\"u Temizle"
   },
   CollectionHall_89968_Title = {
     Text = "Kızıl Tuzak"
@@ -7511,7 +7856,7 @@ local Text_CollectionHall = readonly({
     Text = "Efsaneye göre, seyrüseferci ölümünden sonra direğin tepesinde mavi-beyaz bir parıltıya dönüşür ve geminin yolculuğuna rehberlik etmeyi sürdürür.\nO, hayatını direğin en tepesinde tutuşturduğunda, acaba dönüşün umut dolu fitil yolunu görebildi mi?"
   },
   CollectionHall_89969_LockTip = {
-    Text = "\"Son Seyrüsefer\" bilinç sürüklenmesini Tamamla"
+    Text = "Gezinti \"Son Dümencilik\"i Temizle"
   },
   CollectionHall_89969_Title = {
     Text = "St. Elmo'nun Ateşi"
@@ -7538,7 +7883,7 @@ local Text_CollectionHall = readonly({
     Text = "Eğer bu dünya karanlığa gömüldüyse, o zaman ben son meşale olacağım.\nEğer kalabalık içinde artık adalet yoksa, o zaman en zayıfın sesi ben olacağım."
   },
   CollectionHall_89972_LockTip = {
-    Text = "\"Son Seyrüsefer\" bilinç sürüklenmesini Tamamla"
+    Text = "Gezinti \"Son Dümencilik\"i Temizle"
   },
   CollectionHall_89972_Title = {
     Text = "Sonsuz Gecede Bir Fener"
@@ -7556,7 +7901,7 @@ local Text_CollectionHall = readonly({
     Text = "Hey ho, hey ho, kaldırın çapayı, açın yelkenleri, çözün son halatı.\nSeyrüsefercimiz direğe tırmandı, rengârenk bayrak göğe yükseldi.\nYelken aç, yelken aç, onun işaret ettiği yöne doğru yelken açacağız!"
   },
   CollectionHall_89974_LockTip = {
-    Text = "\"Son Seyrüsefer\" bilinç sürüklenmesini Tamamla"
+    Text = "Gezinti \"Son Dümencilik\"i Temizle"
   },
   CollectionHall_89974_Title = {
     Text = "Denizcinin Günlüğü"
@@ -7565,16 +7910,16 @@ local Text_CollectionHall = readonly({
     Text = "Her sefere çıktığında, en taze iradeyle hazırlanır.\nNesiller boyunca aktarılan şarkı, bir rüyanın içindeki ninni gibi davranır, ruhunu usulca kucaklar.\nParlak sancaklar rüzgârda dalgalanır; bedeni Sur Çöküşü’ne uğrayıp çürüse ya da Derin Deniz’e gömülse bile, ruhu mutlaka gemisinin üzerinde dimdik duracak, yıldızlara ve denize doğru Ebedi Işık’ı gönderecektir."
   },
   CollectionHall_89975_LockTip = {
-    Text = "\"Son Seyrüsefer\" bilinç sürüklenmesini Tamamla"
+    Text = "Gezinti \"Son Dümencilik\"i Temizle"
   },
   CollectionHall_89975_Title = {
-    Text = "Denizcinin Ağıtı"
+    Text = "Denizcinin Ağıdı"
   },
   CollectionHall_89976_Desc = {
     Text = "Çölde rüzgâr ve kum, acımasız konuklardır; dönen toz, yaşayanların ağız ve burunlarını doldurur, adsız ölüleri gömer.\nYalnızca et arzulayan yaban hayvanları, tatlı ziyafeti bulmak için rüzgârda ince ince arayışa çıkar."
   },
   CollectionHall_89976_LockTip = {
-    Text = "Psyche Derin Dalışı \"Kan ve Kum\"u tamamla"
+    Text = "Gezinti \"Kan ve Kum\"u Temizle"
   },
   CollectionHall_89976_Title = {
     Text = "Sarı Kumların Yaban Hayvanı"
@@ -7583,7 +7928,7 @@ local Text_CollectionHall = readonly({
     Text = "Çöl güneşi hiçbirine benzemez—solgun, yakıcı ve azgın; asla yumuşak bir yüzünü göstermez. Yalnızca kavurucu ışığını bilen bir canavar, anlattığın o ılık baharı hayal bile edemez. Öyleyse git, git ve onun için o yumuşak güneşi bul."
   },
   CollectionHall_89977_LockTip = {
-    Text = "Psyche Derin Dalışı \"Kan ve Kum\"u tamamla"
+    Text = "Gezinti \"Kan ve Kum\"u Temizle"
   },
   CollectionHall_89977_Title = {
     Text = "Dönüşsüz Kan ve Kum"
@@ -7619,7 +7964,7 @@ local Text_CollectionHall = readonly({
     Text = "Göklerin Ötesinde·Bölüm I"
   },
   CollectionHall_90416_Desc = {
-    Text = "Fener Kilisesi tarafından yetiştirilen bir dizi deneyden biri; ikiz olarak doğduğu için çöp yığınına atılmaktan şans eseri kurtulmuştur.\nÇocukluğundan itibaren küçük kardeşi Pollux ile birlikte Divus olarak yetiştirilmiş, sıkı bir disipline tabi tutulmuş ve sürekli olarak Fener Kilisesi'nin teolojisiyle beyin yıkamasına maruz kalmıştır. Dış dünyayla tek teması, bir mümin tarafından sunulmuş güzelce işlenmiş, ağır bir el yazmasıydı.\nGençliğinde, kardeşi Kilise tarafından acımasız bir dönüşüm ritüeline tabi tutulduktan sonra, ikisi özgürlük arayışıyla birlikte kaçmaya karar vermiş, ancak kısa sürede tekrar yakalanmışlardır.\n\"Günah Havuzu\" olarak bilinen Çözünme havuzuna batırılmış ve yaralarını iyileştirmek için Günah Silme Ayini uygulanarak uzun süreli işkenceye maruz kalmıştır.\nSonunda Juliette dışında herkes tarafından —Pollux dahil— unutulmuş ve kardeşiyle ilişkisi gerginleşmiştir.\nO günden beri uykuda kalmış, dışarıdan Kilise'ye itaat eder gibi görünürken kardeşiyle birlikte tekrar kaçma takıntısından asla vazgeçmemiş ve özgürlüğünü yeniden kazanmak için sabırla başka bir fırsatı beklemiştir."
+    Text = "<Title:Giriş>\nİkiz olarak doğmaları sayesinde çöplüğe atılmaktan şans eseri kurtulan ve Işık Taşıyıcılar Kilisesi tarafından yetiştirilen bir dizi denekten biri.\nÇocukluğundan itibaren erkek kardeşi Pollux ile birlikte bir Divus olarak yetiştirildi, katı bir disiplinden geçti ve sürekli Işık Taşıyıcı teolojisiyle beyni yıkandı. Dış dünyayla tek teması, bir inanan tarafından sunulan güzelce işlenmiş, ağır bir el yazmasıydı.\nGençliğinde, erkek kardeşi Kilise tarafından acımasız bir dönüşüm ritüeline maruz kaldıktan sonra, ikisi özgürlük arayışıyla birlikte kaçmaya karar verdiler ancak kısa sürede yeniden yakalandılar.\n\"Günah Havuzu\" olarak bilinen Çözünme havuzuna daldırıldı; burada yaralarını iyileştirmek için Günah Silme Ayini uygulandı ve uzun süreli işkencelere katlandı.\nSonunda, Juliette hariç herkes tarafından—Pollux dahil—unutuldu ve kardeşiyle olan ilişkisi gerginleşti.\nO zamandan beri uykuda kaldı; dışarıdan Kilise'ye itaat ediyormuş gibi görünürken kardeşiyle tekrar kaçma takıntısından asla vazgeçmedi, özgürlüğünü yeniden kazanmak için sabırla başka bir fırsat bekledi."
   },
   CollectionHall_90416_LockTip = {
     Text = "\"Castor\"u Uyandır"
@@ -7632,7 +7977,7 @@ local Text_CollectionHall = readonly({
     Text = "Büyük Fetih: Kutsal Av"
   },
   CollectionHall_94553_Desc = {
-    Text = "Pollux, Fener Kilisesi tarafından ilahi bir enkarnasyon ritüeli için yaratılan yapay ikiz deney deneklerinden biriydi. Başarısız kabul edilip acımasızca imha edilmek üzereyken, Pollux mucizevi bir şekilde kardeşinin etinden ve kanından ayrılarak doğdu.\nYaşama duyulan bu şiddetli, çaresiz bağlılık bir lütuf değildi. Yalnızca kaderlerini kısa süren bir trajediden çok daha uzun süren bir trajediye dönüştürdü.\nBelki de ikiz doğalarının gizemi yüzünden, ten rengi ve kişiliği kardeşininkilerin tam zıttıydı. Daha canlı ve zeki ikiz olarak, sıkı doktrinlerine meydan okuyan yaramaz davranışlarda bulunurdu; tıpkı normal bir ailedeki yaramaz bir çocuk gibi—ta ki ilahi bir kap olarak seçilip düzenli, acı verici ve kanlı \"İlahi Dönüşüm\" ritüellerine maruz kalana kadar.\nIstırap dolu ve umutsuz kadere dayanamayarak kardeşiyle yalvardı ve plan kurdu. Birkaç yıl boyunca gizli bir şifre kullanarak kaçışlarını planladılar ve sonunda sayısız engeli aştılar.\nAncak özgürlükleri kısa sürdü. Kısa süre sonra Kilise'nin takipçileri tarafından yakalandılar. Juliette, özgürlük kanatlarının kesilmesini emretti ve aşırı beyin yıkamaya maruz bırakıldı. Bu sonunda kardeşini tamamen unutmasına ve bunun yerine saygı duyulan bir figür, bir Divus olmanın hissinden zevk almasına yol açtı.\nİkinci kaçışının ardından Pollux, kardeşinin ölümü ve enkarnasyon ritüelinin etkileri sayesinde anılarını geri kazandı. \"Kutsal Kalbi\" nefret ve öfkeyle tutuştu ve hayatını yeni bir rotaya koydu: Fener Kilisesi ile yüzleşmek ve onu yok etmek."
+    Text = "<Title:Giriş>\nPollux, Fener Kilisesi tarafından ilahi bir enkarnasyon ritüeli için yaratılan yapay ikiz deney deneklerinden biriydi. Başarısız kabul edilip acımasızca imha edilmek üzereyken, Pollux mucizevi bir şekilde kardeşinin etinden ve kanından ayrılarak doğdu.\nYaşama duyulan bu şiddetli, çaresiz bağlılık bir lütuf değildi. Yalnızca kaderlerini kısa süren bir trajediden çok daha uzun süren bir trajediye dönüştürdü.\nBelki de ikiz doğalarının gizemi yüzünden, ten rengi ve kişiliği kardeşininkilerin tam zıttıydı. Daha canlı ve zeki ikiz olarak, sıkı doktrinlerine meydan okuyan yaramaz davranışlarda bulunurdu; tıpkı normal bir ailedeki yaramaz bir çocuk gibi—ta ki ilahi bir kap olarak seçilip düzenli, acı verici ve kanlı \"İlahi Dönüşüm\" ritüellerine maruz kalana kadar.\nIstırap dolu ve umutsuz kadere dayanamayarak kardeşiyle yalvardı ve plan kurdu. Birkaç yıl boyunca gizli bir şifre kullanarak kaçışlarını planladılar ve sonunda sayısız engeli aştılar.\nAncak özgürlükleri kısa sürdü. Kısa süre sonra Kilise'nin takipçileri tarafından yakalandılar. Juliette, özgürlük kanatlarının kesilmesini emretti ve aşırı beyin yıkamaya maruz bırakıldı. Bu sonunda kardeşini tamamen unutmasına ve bunun yerine saygı duyulan bir figür, bir Divus olmanın hissinden zevk almasına yol açtı.\nİkinci kaçışının ardından Pollux, kardeşinin ölümü ve enkarnasyon ritüelinin etkileri sayesinde anılarını geri kazandı. \"Kutsal Kalbi\" nefret ve öfkeyle tutuştu ve hayatını yeni bir rotaya koydu: Fener Kilisesi ile yüzleşmek ve onu yok etmek."
   },
   CollectionHall_94553_LockTip = {
     Text = "Düş Diyarı \"Ufkun Ötesi: II\"yi temizle"
@@ -7687,7 +8032,7 @@ local Text_CollectionHall = readonly({
     Text = "Beyaz mercan dalları, kemik soluklu bir görkemin sarayını doğuran, göğe uzanan kulelere bükülür.\nBiçimsiz sütunlarının arasında, prizmatik balıklar sonsuz danslarını örer.\nBedenin batar. Ruhun yüzer.\nNefesini isteyerek teslim edersin, boğula boğula… Onunla birlikte bu sedefli sayıklamanın içinde boğula boğula.\nBu, okyanusun mucizesidir. Bu, senin sıcak, mavi Beyaz Kuş Diyarı’ndır."
   },
   CollectionHall_95441_LockTip = {
-    Text = "Psyche Derin Dalışı \"Şarkı Gibi Yontma\"yı tamamla"
+    Text = "Gezinti \"Melodik Yontu\"yu Temizle"
   },
   CollectionHall_95441_Title = {
     Text = "Alabaster Saray"
@@ -7696,7 +8041,7 @@ local Text_CollectionHall = readonly({
     Text = "Çın çın——Küçük tren hareket ediyor!\nBırakın arkadaşlarımı acısız, neşeli masalların ebedî krallığına götüreyim."
   },
   CollectionHall_95442_LockTip = {
-    Text = "Psyche Derin Dalışı \"Her Şey Aynı\"yı tamamla"
+    Text = "Gezinti \"Eadem Omnia\"yı temizle"
   },
   CollectionHall_95442_Title = {
     Text = "Çocuksu Sayıklama"
@@ -7730,7 +8075,7 @@ local Text_CollectionHall = readonly({
     Text = "<Italic:\"Oh? Şimdi... farklı görünüyorsun.\">\nBakışın mı parladı? Hareketlerin mi canlandı? Yoksa bu vasat kabuk yeni bir ruhu mu ağırladı?"
   },
   CollectionHall_95446_LockTip = {
-    Text = "Psyche Derin Dalışı \"Şarkı Gibi Yontma\"yı tamamla"
+    Text = "Gezinti \"Melodik Yontu\"yu Temizle"
   },
   CollectionHall_95446_Title = {
     Text = "Ruh Aktarımı"
@@ -7757,7 +8102,7 @@ local Text_CollectionHall = readonly({
     Text = "Seni eve götüreceğine söz vermişti. Birlikte.\n—Ebedi bir surette, mucizelerin ve güzelliğin o sessiz diyarına."
   },
   CollectionHall_95449_LockTip = {
-    Text = "Psyche Derin Dalışı \"Şarkı Gibi Yontma\"yı tamamla"
+    Text = "Gezinti \"Melodik Yontu\"yu Temizle"
   },
   CollectionHall_95449_Title = {
     Text = "Mercanlaştırma Sanatı"
@@ -7784,7 +8129,7 @@ local Text_CollectionHall = readonly({
     Text = "Okyanus çağrımı duydu ve seni böylece yanıma getirdi.\nO günden sonra, konuştuk, oynadık, özgürce sevindik, dünyanın en iyi dostları olmaya yazgılıydık.\nBu çözünme ve ölümcül sessizlikle dolu şehirde."
   },
   CollectionHall_95452_LockTip = {
-    Text = "Psyche Derin Dalışı \"Her Şey Aynı\"yı tamamla"
+    Text = "Gezinti \"Eadem Omnia\"yı temizle"
   },
   CollectionHall_95452_Title = {
     Text = "Hepimiz Arkadaş Olalım!"
@@ -7802,7 +8147,7 @@ local Text_CollectionHall = readonly({
     Text = "Paramparça ruhunun içindeki o boşluk, ancak en masum masallarla doldurulabilir. Bir gün, acıya veda edecek ve peri masallarının neşeli yurduna geri dönecek."
   },
   CollectionHall_95454_LockTip = {
-    Text = "Psyche Derin Dalışı \"Her Şey Aynı\"yı tamamla"
+    Text = "Gezinti \"Eadem Omnia\"yı temizle"
   },
   CollectionHall_95454_Title = {
     Text = "Masum Dehşet Masalı"
@@ -7884,7 +8229,7 @@ local Text_CollectionHall = readonly({
     Text = "Kutsal çiğneyiciler, dünyayı yutacak bir Felaket dalgası serbest bırakır, ama yalnız kral kükreyen dalgayla tek başına yüzleşir.\nSaçları rüzgârda savrulur; kemikleri ve kanı, ağırbaşlı bir beyanname gibidir. Alaycı bir gülümsemeyle kendini ölüme ve aya sunar.\nO anda deniz Dondurma’ya uğrar; dolunayın altında baş aşağı asılı duran bir buzul hâline gelir. Her şey susar ve krallığına yeniden sükûnet iner."
   },
   CollectionHall_98636_LockTip = {
-    Text = "Zor Yıldız Bölümü 3-10’u Tamamla"
+    Text = "Zor Yıldız Hükümranlığı 3-10'u Tamamla"
   },
   CollectionHall_98636_Title = {
     Text = "Dolunay Kurbanı"
@@ -7893,7 +8238,7 @@ local Text_CollectionHall = readonly({
     Text = "Ölüyü pişirmek, ağırbaşlı bir sanattır.\nYemek bıçağı ve spatulayla, yarım kalmış son vasiyetleri sorar; su ve ateşle, son dilekleri yerine getirir.\nHer anı—sıkıntılı, acı verici, buruk—parlak ve mis kokulu bir yemeğe dönüşür; tadılsın, saklansın diye."
   },
   CollectionHall_98637_LockTip = {
-    Text = "Yıldız Bölümü 3-11’i Tamamla"
+    Text = "Yıldız Hükümranlığı 3-11'i Tamamla"
   },
   CollectionHall_98637_Title = {
     Text = "Necrovia'nın Efendisi"
@@ -7902,7 +8247,7 @@ local Text_CollectionHall = readonly({
     Text = "Bebek çığlık atar, ister, öfkelenir.\nEvrenin merkezidir. Tüm oluşların yazgı yasasıdır.\nBakışının eriştiği her şey hizmet etmeli, itaat etmeli ya da tüketilmelidir."
   },
   CollectionHall_98638_LockTip = {
-    Text = "Zor Aşama 6-10’u Tamamla"
+    Text = "Zor Sahne 6-10'u Tamamla"
   },
   CollectionHall_98638_Title = {
     Text = "Bir Tanrının Doğuşu"
@@ -7911,7 +8256,7 @@ local Text_CollectionHall = readonly({
     Text = "Her bir ölümü topladığında, tırpanını acımasızca savurmaz.\nEllerinin bir zamanlar sıcak, yüreğinin yumuşak ve merhamet dolu olduğunu hatırlarsın.\nBir ruhun kederini içine çekerken, onunla birlikte ağlar.\nKökleşmiş nefreti tartarken, onun yerine Yargı’yı infaz eder.\nNecrovia'nın Efendisi'nin adıyla ağır bir yemin etti: ölümü kirleten herkes buz gibi, yoğun sise karışıp yok olacak."
   },
   CollectionHall_98639_LockTip = {
-    Text = "Yıldız Bölümü 3-11’i Tamamla"
+    Text = "Yıldız Hükümranlığı 3-11'i Tamamla"
   },
   CollectionHall_98639_Title = {
     Text = "Ölümün Merhameti"
@@ -7920,7 +8265,7 @@ local Text_CollectionHall = readonly({
     Text = "Etin tatlı lezzeti, kopan tendonların dokusu—bunlar onun en tanıdık ve asla unutamadığı Anılar’dır.\nNecrovia Şehri’nin, yaşayanların gücüyle değil, ölülerin Kurban oluşuyla ayakta kaldığını çoktan anlamıştır.\nBoğazından bir yudum daha Kızıl aşağı süzülür. Gözlerini kapar, her bir eşsiz kokuyu dikkatle tadar, her ruhun tadını hafızasına Damga’lar. Böylece sevdikleri ve halkı, bedeninin içinde ebedi yaşama kavuşur.\nBirlikte olmaları vaat edilmiştir, sonsuza dek."
   },
   CollectionHall_98640_LockTip = {
-    Text = "Zor Yıldız Bölümü 3-10’u Tamamla"
+    Text = "Zor Yıldız Hükümranlığı 3-10'u Tamamla"
   },
   CollectionHall_98640_Title = {
     Text = "Kanlı Söz"
@@ -7929,7 +8274,7 @@ local Text_CollectionHall = readonly({
     Text = "Kurban Bıçağı ay ışığında aç, parıldayarak titreşir.\nOnu kendi boğazına bastırır; bu bir teslimiyet değil, bildiği tek yolla özgür iradesini kanıtlama çabasıdır."
   },
   CollectionHall_98641_LockTip = {
-    Text = "Aşama 6-15’i Tamamla"
+    Text = "Sahne 6-15'i Tamamla"
   },
   CollectionHall_98641_Title = {
     Text = "Soğuk Ay Işığı"
@@ -7938,7 +8283,7 @@ local Text_CollectionHall = readonly({
     Text = "Halkına savaşmayı, öldürmeyi, hayatta kalmayı öğretmişti. Ama onlara kaçmayı asla öğretmedi. Ne üstün sayılardan, ne de ölümün kendisinden.\nBu yüzden kaçmayacaktı.\nBıraksınlar, gelsinler de başını almaya çalışsınlar!\nBiliyordu: Güç, peşine düşenleri yutar. Ve o bununla çoktan barışmıştı."
   },
   CollectionHall_98642_LockTip = {
-    Text = "Psyche Derin Dalışı \"Bir Devin Düşüşü\"nü tamamla"
+    Text = "Gezinti \"Bir Devin Düşüşü\"nü Temizle"
   },
   CollectionHall_98642_Title = {
     Text = "Hiçbir Mezar Bende Dehşet Uyandırmaz"
@@ -7947,7 +8292,7 @@ local Text_CollectionHall = readonly({
     Text = "Çıtır, çıtır.\nYeni doğan tanrı sırıtır; müminlerinin adanmışlığını, müminlerin kendileriyle birlikte açgözlülükle tadına vara vara yer."
   },
   CollectionHall_98643_LockTip = {
-    Text = "Aşama 6-15’i Tamamla"
+    Text = "Sahne 6-15'i Tamamla"
   },
   CollectionHall_98643_Title = {
     Text = "İlk Beslenme"
@@ -7956,7 +8301,7 @@ local Text_CollectionHall = readonly({
     Text = "Kendi halkı ona sırt çevirdi; düşmüş bir savaş beyi sürgüne atıldı. Ama Filistin tarihinin en kudretli hükümdarı, Yıkılmaz iradeye sahip bir dev, onlara katliamla karşılık verdi.\nBitmek bilmeyen çığlıkların ortasında, kılıcı kana doymak bilmedi; savaş öğüdünü paramparça cesetlere kazıdı: zorba, acımasız, vahşi, gaddar.\nMerhametin burada yeri yoktu.\nOnlar, onun güce dönüş yolunda yalnızca gerekli basamak taşlarıydı."
   },
   CollectionHall_98644_LockTip = {
-    Text = "Psyche Derin Dalışı \"Bir Devin Düşüşü\"nü tamamla"
+    Text = "Gezinti \"Bir Devin Düşüşü\"nü Temizle"
   },
   CollectionHall_98644_Title = {
     Text = "Gerekli Kıyım"
@@ -7965,14 +8310,14 @@ local Text_CollectionHall = readonly({
     Text = "Elton arkasını dönüp uzaklaştığında, bir anlığına yeniden o çocuktur; gökle uçsuz bucaksız mavi denizin birleştiği ufka bakan, her düşe yetecek kadar büyük bir dünyaya bakan çocuk.\nAma artık gerçekleşmiş düşlerin şeklini biliyor. Artık o beyaz kuş diyarına geri götürecek bir harita taşıyor."
   },
   CollectionHall_98645_LockTip = {
-    Text = "Zor Aşama 6-10’u Tamamla"
+    Text = "Zor Sahne 6-10'u Tamamla"
   },
   CollectionHall_98645_Title = {Text = "Anayurt"},
   CollectionHall_98646_Desc = {
     Text = "Zaman geldi, gümüş ay göğe asıldı.\nÇabuk, soğuk parmak uçlarını kaldır ve dans ettir; bu gece bu şöleni kutluyoruz.\nO yolculuğunun sonuna vardı ve biz ona midelerimizle bir cenaze sunuyoruz.\nBir lokma sana, bir lokma bana; bugünden sonra, anılarımızda sonsuza dek yaşayacak."
   },
   CollectionHall_98646_LockTip = {
-    Text = "Yıldız Bölümü 3-11’i Tamamla"
+    Text = "Yıldız Hükümranlığı 3-11'i Tamamla"
   },
   CollectionHall_98646_Title = {
     Text = "Ağıtın Ritmi"
@@ -7981,7 +8326,7 @@ local Text_CollectionHall = readonly({
     Text = "Eğer mucizelerin bir şekli olsaydı, dua için kenetlenen parmaklarının kıvrımı olurdu.\nEğer ilahi olan bir yüz taksaydı, o yüz onunkisi olurdu: insanı boğan durgun bir göl kadar dingin."
   },
   CollectionHall_98647_LockTip = {
-    Text = "Aşama 6-15’i Tamamla"
+    Text = "Sahne 6-15'i Tamamla"
   },
   CollectionHall_98647_Title = {
     Text = "Kutsanmış Bakire"
@@ -7990,7 +8335,7 @@ local Text_CollectionHall = readonly({
     Text = "Sevin, dostum♪\nAy ışığının altında, kemikler sessizce çiçek açar♪\nSevgilim gümüş bir tabakta kıpırtısız yatar♪\nTüm konuklar geldi♪Şarkı söyle! Dans et! Şimdi takdis ediyoruz!♪\nAsla cesetler için yas tutma♪Asla ölüler için dua etme♪\nAnıları ellerimde♪gözyaşları dişlerimde♪\nHaydi yutalım ruhunu, ne de tatlı etini♪\nBu ölümcül şölenimizde, sevdiklerin buluştuğu yerde♪"
   },
   CollectionHall_98648_LockTip = {
-    Text = "Yıldız Bölümü 3-11’i Tamamla"
+    Text = "Yıldız Hükümranlığı 3-11'i Tamamla"
   },
   CollectionHall_98648_Title = {
     Text = "Gulyabanilerin Şarkısı"
@@ -7999,7 +8344,7 @@ local Text_CollectionHall = readonly({
     Text = "Onun gücünden korktular. Ona taptılar.\nZalimliğinden nefret ettiler. Adını lanetlediler.\nVe düştüğünde, onu bir başarısızlıkla taçlandırdılar; tarihten silinecek sıradan bir sürgün daha.\nAma korkakların gürültüsünün hiçbir anlamı yok. Devin bakışları yalnızca gücün üzerinde oyalanır.\nŞimdi, unutulmuş gelgitlerin sürgün edilmiş çoraklığında, son nefesini ortaya koyuyor—ne intikam için, ne de şan için, ama kan Akıtma’ya değecek tek şey için: mutlak Hükümranlık."
   },
   CollectionHall_98649_LockTip = {
-    Text = "Psyche Derin Dalışı \"Bir Devin Düşüşü\"nü tamamla"
+    Text = "Gezinti \"Bir Devin Düşüşü\"nü Temizle"
   },
   CollectionHall_98649_Title = {
     Text = "Hesap Günü"
@@ -8008,7 +8353,7 @@ local Text_CollectionHall = readonly({
     Text = "Onu hatırlıyor.\nFırtınada kucağına aldığı çocuğu, vicdanıyla birlikte Uçurum’a verdiği çocuğu—beyaz kuşların süzüldüğü bir yurt düşü uğruna.\nArtık düş gerçek.\nArtık borcun vadesi doldu."
   },
   CollectionHall_98650_LockTip = {
-    Text = "Aşama 6-15’i Tamamla"
+    Text = "Sahne 6-15'i Tamamla"
   },
   CollectionHall_98650_Title = {
     Text = "Ödenesi Borç"
@@ -8017,7 +8362,7 @@ local Text_CollectionHall = readonly({
     Text = "Ayrılık ve ölüm, bu dünyanın kaçınılmaz gerçekleridir.\nSayısız Kurban’dan sıyrılıp belirsiz bir yolda yürümeye devam etsen de, kalbinde hafif bir Ağıt asılı kalır. Fakat ölüleriyle birlikte yaşayan bir halkı ve ölümü yumuşak, ebedi bir Kucaklayışa dönüştüren krallarını gördükten sonra, artık Bilinmeyen Yaratık’tan korkmuyorsun.\nDoresain’den bir veda armağanı olan mor bir Unutmabana'ya, omzuna doğru süzülür.\nArtık biliyorsun ki, ne olursa olsun, eve dönüş yolculuğun yalnız bir yolculuk olmayacak."
   },
   CollectionHall_98651_LockTip = {
-    Text = "Zor Yıldız Bölümü 3-10’u Tamamla"
+    Text = "Zor Yıldız Hükümranlığı 3-10'u Tamamla"
   },
   CollectionHall_98651_Title = {
     Text = "Ondan Unutmabana'ya"
@@ -8026,7 +8371,7 @@ local Text_CollectionHall = readonly({
     Text = "\"Dostun, kralın ve bu ebedî dinlenme yerinin efendisi olarak sana yalvarıyorum—uyan! Sevdiğin Beyaz Kuş Diyarına dön! Soydaşlarımızın huzurunu bozan bu istilacıları sonsuza dek sürgün et!\""
   },
   CollectionHall_98652_LockTip = {
-    Text = "Yıldız Bölümü 3-11’i Tamamla"
+    Text = "Yıldız Hükümranlığı 3-11'i Tamamla"
   },
   CollectionHall_98652_Title = {
     Text = "Ruhların Gazabı"
@@ -8035,7 +8380,7 @@ local Text_CollectionHall = readonly({
     Text = "O ve O bir arada var olamazdı. Bir hançerle, ikisinin ikiz yüreklerine “hayır”ını sapladı; kana kazınmış bir cevap."
   },
   CollectionHall_98653_LockTip = {
-    Text = "Aşama 6-15’i Tamamla"
+    Text = "Sahne 6-15'i Tamamla"
   },
   CollectionHall_98653_Title = {
     Text = "İlahi Doğum Günü"
@@ -8044,7 +8389,7 @@ local Text_CollectionHall = readonly({
     Text = "Asla hayal etmemiştin ki, ghoul kralıyla sohbetin bir dansla başlayacaktı.\nSert bir atılım, oyalanan bir yoklama, saldırı ve savunma, çatışma ve geri çekiliş... Giysilerinin kıvrımları içinde gizli bir düelloya giriştiniz.\nSon selamla birlikte alışveriş zarafetle son buldu. Uzun, leylak rengi saçları usulca döküldü ve sisli gözlerinde pırıldayan neşeli bir gülümseme gördün.\nBir dakika... Az önce oyuna mı getirildin?"
   },
   CollectionHall_98654_LockTip = {
-    Text = "Yıldız Bölümü 3-11’i Tamamla"
+    Text = "Yıldız Hükümranlığı 3-11'i Tamamla"
   },
   CollectionHall_98654_Title = {
     Text = "Salon Tangosu"
@@ -8053,7 +8398,7 @@ local Text_CollectionHall = readonly({
     Text = "Senin gördüğün en dehşet verici, en küstah şölen, onlar için en şefkatli kavuşmaydı."
   },
   CollectionHall_98655_LockTip = {
-    Text = "Yıldız Bölümü 3-11’i Tamamla"
+    Text = "Yıldız Hükümranlığı 3-11'i Tamamla"
   },
   CollectionHall_98655_Title = {
     Text = "Son Dinlenme ve Toparlanma Sığınağı"
@@ -8062,7 +8407,7 @@ local Text_CollectionHall = readonly({
     Text = "Yıldızlar umursamaz. Kayıtsız yörüngelerinde dönerler; alttaki hayatlar ise toza çöküp yeniden yükselir, sonra bir kez daha çöker."
   },
   CollectionHall_98656_LockTip = {
-    Text = "Aşama 6-15’i Tamamla"
+    Text = "Sahne 6-15'i Tamamla"
   },
   CollectionHall_98656_Title = {
     Text = "Çarpık Yıldızlar"
@@ -8167,7 +8512,7 @@ local Text_CollectionHall = readonly({
     Text = "Yaklaşan Güneş"
   },
   CollectionHall_99673_Desc = {
-    Text = "“Yeterince kusursuz değil, bu gece on kez daha çalış. Yeteneklerin vasat; orkestraya girmek istiyorsan daha çok çalışmalısın, anladın mı?”\n“Evet, baba.”\nNasıl bir icra, kusursuz sayılabilirdi?\nEllerini durmaksızın uçuruyor, tek bir hataya bile izin vermiyordu.\nDikkatini dağıtan düşüncelerini azarlıyor, vasatlığından tiksiniyordu.\nSayısız nota onu çevrelemişti; gün be gün, hayatındaki her şey müziğin etrafında dönüyordu.\nNeyse ki her gün kusursuza biraz daha yaklaşıyor, rüyalarında yolun sonundaki ışığa bakıyor, ama sanki asla ona erişemeyecekmiş gibi hissediyordu.\nMükemmelliğe duyduğu açlık ruhuna kazınmıştı, oysa herkes böyle hissetmeye razı değildi.\n“Hazretleri’ne ve dünyaya en kusursuz müziği sunmak, orkestranın görevi değil midir?”\nMemnuniyetsizliğini gizleyen yüzlere baktı; sanki eski benliğini küçümsüyorlardı.\nBaba, saray orkestrası dedikleri, bundan ibaret.\nBir zamanlar yücelttiği hedefi bir kenara attı ve inatçı bir şekilde mükemmelliğin peşinden giden Fitil Yolu’nda yürümeye devam etti.\nOnlara uzanmak için ellerini durduramıyordu; tıpkı geçmişteki benliğinin elini durduramadığı gibi.\nHer gün, durmaksızın çalıyordu.\nMüzik onun hayatıydı.\nMüzikten başka hiçbir şeyi yoktu."
+    Text = "\"Yeterince kusursuz değil, bu gece on kez daha çalış. Yeteneklerin vasat; orkestraya girmek istiyorsan daha çok çalışmalısın, anladın mı?\"\n \"Evet, baba.\"\nNasıl bir icra, kusursuz sayılabilirdi?\nEllerini durmaksızın uçuruyor, tek bir hataya bile izin vermiyordu.\nDikkatini dağıtan düşüncelerini azarlıyor, vasatlığından tiksiniyordu.\nSayısız nota onu çevrelemişti; gün be gün, hayatındaki her şey müziğin etrafında dönüyordu.\nNeyse ki her gün kusursuza biraz daha yaklaşıyor, rüyalarında yolun sonundaki ışığa bakıyor, ama sanki asla ona erişemeyecekmiş gibi hissediyordu.\nMükemmelliğe duyduğu açlık ruhuna kazınmıştı, oysa herkes böyle hissetmeye razı değildi.\n \"Hazretleri’ne ve dünyaya en kusursuz müziği sunmak, orkestranın görevi değil midir?\"\nMemnuniyetsizliğini gizleyen yüzlere baktı; sanki eski benliğini küçümsüyorlardı.\nBaba, saray orkestrası dedikleri, bundan ibaret.\nBir zamanlar yücelttiği hedefi bir kenara attı ve inatçı bir şekilde mükemmelliğin peşinden giden Fitil Yolu’nda yürümeye devam etti.\nOnlara uzanmak için ellerini durduramıyordu; tıpkı geçmişteki benliğinin elini durduramadığı gibi.\nHer gün, durmaksızın çalıyordu.\nMüzik onun hayatıydı.\nMüzikten başka hiçbir şeyi yoktu."
   },
   CollectionHall_99673_Title = {
     Text = "Bitmeyen Performans"
@@ -8185,7 +8530,7 @@ local Text_CollectionHall = readonly({
     Text = "Isarawu'nun Bakışı"
   },
   CollectionHall_99678_Desc = {
-    Text = "Şiirleri Cité’de ün kazandığından beri, arkadaşları ona çiçek getirme konusunda daha da gayretli olmuştu.\n“Bu kadar çiçeğe gerek yok, Colette. Bu sadece fazlasıyla israf.”\nBugünün gülleri, dünkülerle, ondan öncekilerle ve daha da öncekilerle birlikte yığılı duruyordu. Eski çiçekler, sıkışıklıktan çürümeye bile başlamıştı.\n“Nasıl israf olur? Daha önce anlaşmıştık, çiçeklerimi senin şiirlerinle değiştireceğiz.”\nColette başını salladı, ona biraz da mahcup bir bakışla baktı.\nEvet, çiçekleri şiirlerle değiştirmek—anlaşmaları buydu. Bir şeylerin değişmiş olduğunu hissedebiliyordu ama daha fazlasını düşünmek istemiyordu.\nGece gündüz şiir yazmayı sürdürdü. Bir zamanlar dizeleri kaleminden kendiliğinden dökülürdü, oysa şimdi yazısı biraz zahmetli hale gelmişti.\nArkadaşlarının çiçek getirirken yüzlerindeki ifadeler gitgide daha yabancı gelmeye başlamıştı. Odasını dolduran, hızla çürüyen güllere bakarken ve çürümüş kokularını içine çekerken, içten içe pişmanlık ve hüzün duyuyordu.\nAma kalemini hiç durdurmadı.\n“Bu topraktan biten çiçeklerle sana giysi ve yiyecek alacağım. Bir gün, yukarıdaki o evi bile satın alacağım!”\n“Herkesin doğuştan yapması gereken bir şey vardır. Ben bu bahçe için, o ev için çalışmak üzere doğdum... ve sen, sen de şiir yazmak için doğdun.”\n“Sana inanıyorum, Horla! Bugünden itibaren bütün şiirlerini saklayacağım. Gelecekte çiçeklerimi senin şiirlerinle değiştireceğim!”\nÇiçekler ve Şiir, birbirlerine verdikleri sözlerdir.\nKalemi asla durmayacak."
+    Text = "Şiirleri Cité’de ün kazandığından beri, arkadaşları ona çiçek getirme konusunda daha da gayretli olmuştu.\n \"Bu kadar çiçeğe gerek yok, Colette. Bu sadece fazlasıyla israf.\"\nBugünün gülleri, dünkülerle, ondan öncekilerle ve daha da öncekilerle birlikte yığılı duruyordu. Eski çiçekler, sıkışıklıktan çürümeye bile başlamıştı.\n \"Nasıl israf olur? Daha önce anlaşmıştık, çiçeklerimi senin şiirlerinle değiştireceğiz.\"\nColette başını salladı, ona biraz da mahcup bir bakışla baktı.\nEvet, çiçekleri şiirlerle değiştirmek—anlaşmaları buydu. Bir şeylerin değişmiş olduğunu hissedebiliyordu ama daha fazlasını düşünmek istemiyordu.\nGece gündüz şiir yazmayı sürdürdü. Bir zamanlar dizeleri kaleminden kendiliğinden dökülürdü, oysa şimdi yazısı biraz zahmetli hale gelmişti.\nArkadaşlarının çiçek getirirken yüzlerindeki ifadeler gitgide daha yabancı gelmeye başlamıştı. Odasını dolduran, hızla çürüyen güllere bakarken ve çürümüş kokularını içine çekerken, içten içe pişmanlık ve hüzün duyuyordu.\nAma kalemini hiç durdurmadı.\n \"Bu topraktan biten çiçeklerle sana giysi ve yiyecek alacağım. Bir gün, yukarıdaki o evi bile satın alacağım!\"\n \"Herkesin doğuştan yapması gereken bir şey vardır. Ben bu bahçe için, o ev için çalışmak üzere doğdum... ve sen, sen de şiir yazmak için doğdun.\"\n \"Sana inanıyorum, Horla! Bugünden itibaren bütün şiirlerini saklayacağım. Gelecekte çiçeklerimi senin şiirlerinle değiştireceğim!\"\nÇiçekler ve Şiir, birbirlerine verdikleri sözlerdir.\nKalemi asla durmayacak."
   },
   CollectionHall_99678_Title = {
     Text = "Geçmişin Çiçekleri ve Şiirleri"

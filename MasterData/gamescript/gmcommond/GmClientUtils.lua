@@ -498,8 +498,7 @@ function GmClientUtils.GmHideBattleUIAfterUseSkill()
       [BattleCommand.lg_SwitchOceanModel] = true
     }
     if not useSkillMsgIds[msgId] then
-      do return bg.battleRender._preSendCommand, bg.battleRender, msgId end
-      return bg.battleRender._preSendCommand, bg.battleRender, msgId, msgData, nil, nil, nil, nil
+      return bg.battleRender:_preSendCommand(msgId, msgData)
     end
     local tipsId = 20002
     local desc = "点击确定后，将隐藏战斗界面， 2秒后释放技能"
@@ -797,11 +796,17 @@ local num2LangCodeMap = {
 
 function GmClientUtils.GMSwitchLanguage(targetLangId)
   targetLangId = tonumber(targetLangId)
-  if targetLangId and num2LangCodeMap[targetLangId] then
-    Main.DisableNextTick()
-    SettingManager.Instance:SetTextLanguage(num2LangCodeMap[targetLangId])
-    ApplicationUtils.ExitGame()
+  local langCode = targetLangId and num2LangCodeMap[targetLangId]
+  if not langCode then
+    return
   end
+  if ApplicationUtils.is_editor_mode() then
+    SettingManager.Instance:SwitchTextLanguageRuntime(langCode, true)
+    return
+  end
+  Main.DisableNextTick()
+  SettingManager.Instance:SetTextLanguage(langCode)
+  ApplicationUtils.ExitGame()
 end
 
 function GmClientUtils.GMHidePlayerInfo()
@@ -867,6 +872,44 @@ function GmClientUtils.GmSeamlessReLogin()
   LoginMgr.Instance:SeamlessReLogin(function()
     print("模拟SeamlessReLogin")
   end)
+end
+
+function GmClientUtils.GmReproInBattleReconnectMissingModel()
+  local Repro = require("Battle.DbgRender.Debug.InBattleReconnectRepro")
+  local result = Repro.Run({destroyModels = true})
+  Logger.Error("[GM] InBattleReconnectRepro", table.tostring(result))
+  if result.reproduced then
+    Alert.ShowStr("已复现：重连后模型未重建（血条还在、小人没了）。详见日志 InBattleReconnectRepro")
+  else
+    Alert.ShowStr(result.reason or "复现未跑起来")
+  end
+end
+
+function GmClientUtils.GmReproDeadMonsterUiResidual()
+  local Repro = require("Battle.DbgRender.Debug.DeadMonsterUiResidualRepro")
+  local result = Repro.Run()
+  Logger.Error("[GM] DeadMonsterUiResidualRepro", table.tostring(result))
+  if result.reproduced then
+    Alert.ShowStr("已复现：同场重连后死怪 UI 残留。详见日志 DeadMonsterUiResidualRepro")
+  else
+    Alert.ShowStr(result.reason or "复现未跑起来")
+  end
+end
+
+function GmClientUtils.GmReproDeadMonsterUIResidual()
+  local Repro = require("Battle.DbgRender.Debug.DeadMonsterUIRepro")
+  local syncResult = Repro.Run(function(asyncResult)
+    Logger.Error("[GM] DeadMonsterUIRepro", table.tostring(asyncResult))
+    if asyncResult.reproduced then
+      Alert.ShowStr("已复现：" .. asyncResult.reason)
+    else
+      Alert.ShowStr(asyncResult.reason or "复现未跑起来")
+    end
+  end)
+  if not syncResult.ok and syncResult.reason ~= "" then
+    Logger.Error("[GM] DeadMonsterUIRepro", syncResult.reason)
+    Alert.ShowStr(syncResult.reason)
+  end
 end
 
 function GmClientUtils.GmOpenAvgLog()
@@ -1073,9 +1116,34 @@ function GmClientUtils.GmPlayLocalReplay(fileName)
   GmClientUtils.GmPlayLocalReplayByPath("BattleReplay/" .. name)
 end
 
+function GmClientUtils.GmSeekBattleReplayBout(boutNumber)
+  local replayPlayer = bg and bg.replayPlayer
+  if not replayPlayer then
+    Alert.ShowStr("当前不在战斗录像回放中")
+    return
+  end
+  boutNumber = tonumber(boutNumber)
+  if not boutNumber then
+    local boutList = replayPlayer:GetSeekableBoutList()
+    local curBout = replayPlayer:GetCurSeekBout()
+    Alert.ShowStr(string.format("请输入回合数。当前 %s，可跳转: %s", tostring(curBout), table.concat(boutList, ",")))
+    return
+  end
+  replayPlayer:SeekToBout(boutNumber)
+end
+
 function GmClientUtils.GmPlayBattleRecord()
+  local JSON = require("ejoysdk_lua.libs.lunajson")
   local text = CS.Framework.AssetLoadUtil.OnReadGameFile("battle_record.json")
+  if not text or "" == text then
+    Alert.ShowStr("未找到 LocalData/battle_record.json，请先在战斗中开启录制")
+    return
+  end
   local data = JSON.decode(text)
+  if not data then
+    Alert.ShowStr("battle_record.json 解析失败")
+    return
+  end
   local record = MobileFileDataManager.Instance:TranslateToLuaTable(data)
   if record.battleData then
     local battleMgr = BattleManager.Instance
@@ -1108,8 +1176,7 @@ function GmClientUtils.GmTestBattleRecord()
   E.HTTP.get("http://s3-report-test.oss-cn-shenzhen.aliyuncs.com/BattleReplay_d665c0de-707a-3838-8fe5-4c10c75aefa8.json", {}, function(resp)
     print("--------------record", resp.body)
     if resp.status ~= 200 then
-      do return Logger.Error, "http code %s" end
-      return Logger.Error, "http code %s", resp.status, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      return Logger.Error("http code %s", resp.status)
     end
     local content = resp.body
     local test = JSON.decode(content)
@@ -1462,7 +1529,7 @@ function GmClientUtils.GmOpenDungeonEvent(eventId)
     tid = 0,
     uid = 0
   }
-  local panel = UIManager.Instance:Reopen(Urls.WorldStageEventPanel, gearData)
+  local panel = UIManager.Instance:Reopen(Urls.WorldStageEventView, gearData)
   panel:SetCallFunc(function(index, selectedEventId)
     Logger.Info("[GM] 选择事件选项 eventId:%s, index:%s", tostring(selectedEventId), tostring(index))
     local newEventCfg = DT.Event[selectedEventId]
@@ -1472,7 +1539,7 @@ function GmClientUtils.GmOpenDungeonEvent(eventId)
       gearData.data.eventId = newEventId
       panel:RefreshDataByEventData(gearData)
     else
-      UIManager.Instance:CloseByUrl(Urls.WorldStageEventPanel)
+      UIManager.Instance:CloseByUrl(Urls.WorldStageEventView)
     end
   end)
 end
@@ -1579,25 +1646,22 @@ function GmClientUtils.GmOneKeyPassLinearCopy()
     return
   end
   local closeUrls = {
-    Urls.WorldStageEnterPanel,
+    Urls.WorldStageEnterView,
     Urls.AlertConfirm2Panel,
-    Urls.WorldStageRelicSelectPanel,
-    Urls.WorldStageRelicThreeSelectPanel,
-    Urls.WorldStageRelicShowPanel,
-    Urls.WorldStageSelectSingleCardPanel,
-    Urls.WorldStageCardSelectPanel,
-    Urls.WorldStageBattleRewardPanel,
-    Urls.WorldStageCardFlyPanel,
+    Urls.WorldStageRelicSelectView,
+    Urls.WorldStageRelicThreeSelectView,
+    Urls.WorldStageRelicShowView,
+    Urls.WorldStageSelectSingleCardView,
+    Urls.WorldStageCardSelectView,
+    Urls.WorldStageBattleRewardView,
+    Urls.WorldStageCardFlyView,
     Urls.CardFeatureInfoPanel,
-    Urls.WorldStageNewShopPanel,
+    Urls.WorldStageNewShopView,
     Urls.CopySpecialShopView,
-    Urls.WorldStageAwakerSelectPanel,
-    Urls.DbgMainCopyAwakerSelectionPanel,
-    Urls.WorldStageCurseCardPanel,
-    Urls.WorldStageRemoveCardConfirm,
-    Urls.WorldStageShopCardPanel,
-    Urls.WorldStageShopConfirmPanel,
-    Urls.WorldStageEventPanel
+    Urls.WorldStageCopyAwakerSelectionView,
+    Urls.WorldStageShopCardView,
+    Urls.WorldStageShopConfirmView,
+    Urls.WorldStageEventView
   }
   for _, url in ipairs(closeUrls) do
     if url then
@@ -1684,6 +1748,15 @@ end
 
 function GmClientUtils.GMOpenNetworkProfiler()
   UIManager.Instance:Reopen(Urls.NetworkProfilerView)
+end
+
+function GmClientUtils.GmQueryVersionData()
+  GmVersionDataUtils.CheckVersionMatch(true)
+end
+
+function GmClientUtils.GmQueryVersionDataToggle()
+  local enabled = GmVersionDataUtils.ToggleReminder()
+  Alert.ShowStr("版本定时提醒已" .. (enabled and "开启" or "关闭"))
 end
 
 function GmClientUtils.CollectWordsEffectTags(str)
@@ -1854,7 +1927,68 @@ function GmClientUtils.GmOpenTrinketUnbind(awakerTid, pos)
   UIManager.Instance:Reopen(Urls.TrinketAwakerUnBindView, awakerTid, nil)
 end
 
+function GmClientUtils.GmEmojiRichTextSelfTest()
+  pcall(function()
+    ReloadModule("EmojiTextUtils")
+  end)
+  local realTids = {}
+  for tid, cfg in pairs(DT.Item or {}) do
+    if cfg.Type == CommonDefine.ItemType.Special and cfg.SubType == CommonDefine.ItemSubType.Emoji then
+      table.insert(realTids, tid)
+      if #realTids >= 3 then
+        break
+      end
+    end
+  end
+  Logger.Info("[GmEmojiRichTextSelfTest] 扫到真实表情 tid: " .. table.concat(realTids, ","))
+  local origGetConstant = DT.GetConstant
+  local hooked = false
+  local switchVal = origGetConstant("EmojiRichTextEnable")
+  if true ~= switchVal and 1 ~= switchVal then
+    function DT.GetConstant(key, ...)
+      if "EmojiRichTextEnable" == key then
+        return 1
+      end
+      return origGetConstant(key, ...)
+    end
+    
+    hooked = true
+  end
+  local testContent = "你好<emoji:46795>世界<emoji:99999999>伪造<emoji:abc>畍形<color=#FF0000>红字</color>"
+  if #realTids > 0 then
+    testContent = string.format("你好<emoji:%d>世界<emoji:%d>伪造<emoji:%d><emoji:abc>畍形<color=#FF0000>红字</color>", realTids[1], realTids[2] or realTids[1], realTids[3] or realTids[1])
+  end
+  Logger.Info("[GmEmojiRichTextSelfTest] 原文: " .. testContent)
+  Logger.Info("[GmEmojiRichTextSelfTest] IsEnabled: " .. tostring(EmojiTextUtils.IsEnabled()))
+  local segments = EmojiTextUtils.ParseSegments(testContent)
+  for i, seg in ipairs(segments) do
+    Logger.Info(string.format("[GmEmojiRichTextSelfTest] 片段%d: type=%s text=%s tid=%s valid=%s", i, tostring(seg.type), tostring(seg.text), tostring(seg.tid), tostring(seg.valid)))
+  end
+  local richText = EmojiTextUtils.ConvertToRichText(testContent)
+  Logger.Info("[GmEmojiRichTextSelfTest] ConvertToRichText: " .. tostring(richText))
+  Logger.Info("[GmEmojiRichTextSelfTest] GetContentCharLen: " .. tostring(EmojiTextUtils.GetContentCharLen(testContent)))
+  local cleaned, strippedCount = EmojiTextUtils.Sanitize(testContent)
+  Logger.Info(string.format("[GmEmojiRichTextSelfTest] Sanitize: 剥离%d处 结果=%s", strippedCount, tostring(cleaned)))
+  if hooked then
+    DT.GetConstant = origGetConstant
+  end
+  local preview = string.format("基线组(应显示数字图标):\n<sprite=\"Number1\" index=0><sprite=\"Number2\" index=10>\n转换组:\n%s", richText)
+  Alert.ShowStr(preview)
+end
+
+function GmClientUtils.GmClearChargeData()
+  local chargeData = MainShopDataUtils.GetChargeData()
+  if chargeData then
+    for key in pairs(chargeData) do
+      chargeData[key] = nil
+    end
+  end
+  ChargeModel.Instance:OnChargeDataChange()
+  Logger.Info("GmClearChargeData: 双倍充值数据已置空")
+end
+
 function GmClientUtils.RegisterClient()
+  GmClientUtils.AddClientDynamicGmCommand("置空双倍充值数据", "GmClearChargeData")
   GmClientUtils.AddClientDynamicGmCommand("剧情表情验证", "GmAvgPortrait")
   GmClientUtils.AddClientDynamicGmCommand("唤醒立绘验证", "GmAwakerPortrait")
   GmClientUtils.AddClientDynamicGmCommand("战斗立绘验证", "GmBattlePortrait")
@@ -1868,6 +2002,9 @@ function GmClientUtils.RegisterClient()
   GmClientUtils.AddClientDynamicGmCommand("典藏馆音乐", "GmOpenOST")
   GmClientUtils.AddClientDynamicGmCommand("开启proto日志", "GmOpenProtoLog")
   GmClientUtils.AddClientDynamicGmCommand("SeamlessReLogin", "GmSeamlessReLogin")
+  GmClientUtils.AddBattleDynamicGmCommand("复现战斗中重连丢模型", "GmReproInBattleReconnectMissingModel")
+  GmClientUtils.AddBattleDynamicGmCommand("复现战斗中死怪UI残留", "GmReproDeadMonsterUIResidual")
+  GmClientUtils.AddBattleDynamicGmCommand("复现重连死怪UI残留", "GmReproDeadMonsterUiResidual")
   GmClientUtils.AddClientDynamicGmCommand("StartBattle", "GmGetBattleData")
   GmClientUtils.AddClientDynamicGmCommand("StopBattle", "GmStopBattle")
   GmClientUtils.AddClientDynamicGmCommand("OnLowMemory", "GmOnLowMemory")
@@ -1901,6 +2038,9 @@ function GmClientUtils.RegisterClient()
   GmClientUtils.AddClientDynamicGmCommand("播放本地录像", "GmPlayLocalReplay", {"filePath"}, {
     "录像文件路径"
   }, {"string"})
+  GmClientUtils.AddBattleDynamicGmCommand("录像跳转回合", "GmSeekBattleReplayBout", {"boutNumber"}, {
+    "目标回合数"
+  }, {"number"})
   GmClientUtils.AddClientDynamicGmCommand("保存秘境统计缓存", "GmSaveCurrentCopyBattleStatistics")
   GmClientUtils.AddClientDynamicGmCommand("打开秘境统计缓存", "GmOpenCopyBattleStatisticsFromSavedWorldExit")
   GmClientUtils.AddClientDynamicGmCommand("进入热更下载页", "GmEnterPatchDownloadPage")
@@ -1915,6 +2055,7 @@ function GmClientUtils.RegisterClient()
     "唤醒体id",
     "栏位(留空或0=一键解绑)"
   }, {"number", "number"})
+  GmClientUtils.AddClientDynamicGmCommand("表情富文本自测", "GmEmojiRichTextSelfTest")
   GmClientUtils.AddBattleDynamicGmCommand("战斗界面显隐", "GmBattlePanelSwitchVisible")
   GmClientUtils.AddBattleDynamicGmCommand("隐藏全部战斗界面", "GmHideAllBattleUI")
   GmClientUtils.AddBattleDynamicGmCommand("释放技能后隐藏界面", "GmHideBattleUIAfterUseSkill")

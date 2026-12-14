@@ -12,6 +12,7 @@ function ShareSummonController:OnCloseShareSummonView(clickShared)
   if clickShared and canReq then
     self:ReqShareReward(function(_)
       DataCenter.gameData.ShareRewardFinish = true
+      EventMgr.Instance.OnShareRewardFinish:Dispatch()
     end)
   end
 end

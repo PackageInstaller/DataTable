@@ -108,8 +108,7 @@ function ShopViewBase:_CreateShopTypeTableView()
     end
     return #self.shopTypeList
   end, function(view, index)
-    do return self._ShopTypeCellAtIndex, self, view end
-    return self._ShopTypeCellAtIndex, self, view, index
+    return self:_ShopTypeCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -169,8 +168,7 @@ function ShopViewBase:_CreateGoodsTableView()
     end
     return #self.goodsList
   end, function(view, index)
-    do return self._GoodsCellAtIndex, self, view end
-    return self._GoodsCellAtIndex, self, view, index
+    return self:_GoodsCellAtIndex(view, index)
   end)
 end
 
@@ -260,8 +258,7 @@ function ShopViewBase:_RefreshView()
 end
 
 function ShopViewBase:_GetShopTitle()
-  do return LT.Text end
-  return LT.Text, "ShopNameDefault"
+  return LT.Text("ShopNameDefault")
 end
 
 function ShopViewBase:_GetShopBg()
@@ -336,8 +333,7 @@ function ShopViewBase:_OnItemChanged(items)
 end
 
 function ShopViewBase:_GetGoodsList(shopTypeTid, needCalc)
-  do return ShopExtModel.Instance.GetGoodsList, ShopExtModel.Instance, shopTypeTid end
-  return ShopExtModel.Instance.GetGoodsList, ShopExtModel.Instance, shopTypeTid, needCalc
+  return ShopExtModel.Instance:GetGoodsList(shopTypeTid, needCalc)
 end
 
 function ShopViewBase:_GetCurrencyList()

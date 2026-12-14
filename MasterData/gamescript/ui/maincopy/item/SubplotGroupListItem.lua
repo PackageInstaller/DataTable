@@ -26,11 +26,9 @@ end
 
 function SubplotGroupListItem:_GetUIResource(uiNode, isLargeSubplot)
   if isLargeSubplot then
-    do return UI_Chapter_Panel_Main2_ItemBranchResource end
-    return UI_Chapter_Panel_Main2_ItemBranchResource, uiNode
+    return UI_Chapter_Panel_Main2_ItemBranchResource(uiNode)
   end
-  do return UI_Chapter_Panel_Main2_SmallBranchResource end
-  return UI_Chapter_Panel_Main2_SmallBranchResource, uiNode
+  return UI_Chapter_Panel_Main2_SmallBranchResource(uiNode)
 end
 
 function SubplotGroupListItem:_BindLargeSubplotGroupListItem(binder)
@@ -76,8 +74,7 @@ function SubplotGroupListItem:_GetAwakerName()
   if not config or not config.RelatedAwaker then
     return
   end
-  do return AwakerDataUtils.GetAwakerName end
-  return AwakerDataUtils.GetAwakerName, config.RelatedAwaker
+  return AwakerDataUtils.GetAwakerName(config.RelatedAwaker)
 end
 
 function SubplotGroupListItem:_GetAwakerSchoolIcon()
@@ -89,8 +86,7 @@ function SubplotGroupListItem:_GetAwakerSchoolIcon()
   if not awakerConfig then
     return
   end
-  do return AwakerDataUtils.GetSchoolIcon end
-  return AwakerDataUtils.GetSchoolIcon, awakerConfig.School
+  return AwakerDataUtils.GetSchoolIcon(awakerConfig.School)
 end
 
 function SubplotGroupListItem:_IsGroupLock()
@@ -121,8 +117,7 @@ function SubplotGroupListItem:_IsActivityFreeLock()
   if hasUseUnlockItem then
     return false
   end
-  do return ActivityManager.Instance.HasOpeningSubplotActivity, ActivityManager.Instance end
-  return ActivityManager.Instance.HasOpeningSubplotActivity, ActivityManager.Instance, self.groupTid
+  return ActivityManager.Instance:HasOpeningSubplotActivity(self.groupTid)
 end
 
 function SubplotGroupListItem:_OnShowFinish()
@@ -210,8 +205,7 @@ function SubplotGroupListItem:_GetUnlockConditionDesc()
   end
   local isFeatureLocked = CopyDataUtils.IsStageGroupFeatureLocked(self.groupTid)
   if isFeatureLocked then
-    do return PlayerDataUtils.GetFeatureLogicUnlockTips, feature end
-    return PlayerDataUtils.GetFeatureLogicUnlockTips, feature, self.groupTid, nil, nil
+    return PlayerDataUtils.GetFeatureLogicUnlockTips(feature, self.groupTid)
   end
   local needUnlockItem = CopyDataUtils.IsStageGroupNeedUnlockItem(self.groupTid)
   if not needUnlockItem then
@@ -219,23 +213,20 @@ function SubplotGroupListItem:_GetUnlockConditionDesc()
   end
   local hasOpenningSubplotActivity = ActivityManager.Instance:HasOpeningSubplotActivity(self.groupTid)
   if hasOpenningSubplotActivity then
-    do return LT.Text end
-    return LT.Text, "SubplotFreeTips", nil
+    return LT.Text("SubplotFreeTips")
   end
   local hasUseUnlockItem = CopyDataUtils.IsStageGroupUseUnlockItem(self.groupTid)
   if hasUseUnlockItem then
     return
   end
-  do return LT.Text end
-  return LT.Text, "Unlockable"
+  return LT.Text("Unlockable")
 end
 
 function SubplotGroupListItem:_GetGroupCoverImage()
   if not self.groupTid then
     return
   end
-  do return self.model.GetStageGroupCoverImage, self.model end
-  return self.model.GetStageGroupCoverImage, self.model, self.groupTid
+  return self.model:GetStageGroupCoverImage(self.groupTid)
 end
 
 function SubplotGroupListItem:_GetBackgroundImage()
@@ -252,16 +243,14 @@ function SubplotGroupListItem:_GetBackgroundImage()
   if not schoolTid then
     return
   end
-  do return AwakerDataUtils.GetSchoolSubplotCover end
-  return AwakerDataUtils.GetSchoolSubplotCover, schoolTid
+  return AwakerDataUtils.GetSchoolSubplotCover(schoolTid)
 end
 
 function SubplotGroupListItem:_GetGroupName()
   if not self.groupTid then
     return
   end
-  do return self.model.GetStageGroupName, self.model end
-  return self.model.GetStageGroupName, self.model, self.groupTid
+  return self.model:GetStageGroupName(self.groupTid)
 end
 
 function SubplotGroupListItem:_RedFunc()

@@ -5,6 +5,9 @@ local Text_CardType = readonly({
   CardType_146032_TypeName = {
     Text = "การฉ้อโกง"
   },
+  CardType_153132_TypeName = {
+    Text = "โหราศาสตร์"
+  },
   CardType_18627_TypeName = {
     Text = "วิญญาณตื่นรู้"
   },

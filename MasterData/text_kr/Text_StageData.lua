@@ -16,7 +16,7 @@ local Text_StageData = readonly({
   },
   StageData_51630_Name = {Text = "남은 HP"},
   StageData_51631_Name = {
-    Text = "단일 턴 최대 산출력 소비"
+    Text = "단일 턴 최대 행동력 소비"
   },
   StageData_51632_Name = {
     Text = "최종전 턴 수"

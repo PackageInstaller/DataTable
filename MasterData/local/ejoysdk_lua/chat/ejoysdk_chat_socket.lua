@@ -46,8 +46,7 @@ function M:run()
 end
 
 function M:get_server()
-  do return utils.deepcopy end
-  return utils.deepcopy, self.server or {}
+  return utils.deepcopy(self.server or {})
 end
 
 function M:close()

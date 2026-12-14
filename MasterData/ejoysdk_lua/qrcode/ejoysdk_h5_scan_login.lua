@@ -57,8 +57,7 @@ local function get_airline_center_url(api)
   local is_overseas = E.CONFIG.get_config(E.CONFIG.KEY.MULTI_REGIONS_ENABLED)
   if is_overseas then
     local OFFICIAL = require("ejoysdk_lua.vendors.official")
-    do return OFFICIAL.get_api_url end
-    return OFFICIAL.get_api_url, api, nil, nil, nil, nil
+    return OFFICIAL.get_api_url(api)
   end
   local AIRLINE_V2_CONFIG = require("ejoysdk_lua.airline_v2.airline_v2_config")
   local host = AIRLINE_V2_CONFIG.get_airline_h5_url_host()

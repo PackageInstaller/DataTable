@@ -23,8 +23,7 @@ function TaskDelegateItem:OnBind(binder)
     if not self.taskCfg.Name then
       Logger.Warn(string.format("任务id:%s 没有配置Name", self.taskData.tid))
     end
-    do return LT.Text end
-    return LT.Text, self.taskCfg.Name, string.format("任务id:%s 没有配置Name", self.taskData.tid)
+    return LT.Text(self.taskCfg.Name)
   end)
   binder:BindToTextColor(self.ui.Text_Title, function()
     return self.taskData.lock and CommonDefine.ColorType.Dark or CommonDefine.ColorType.Light

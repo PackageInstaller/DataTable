@@ -271,8 +271,7 @@ function SummonedAwakerItem:NeedShowAwakerClip()
 end
 
 function SummonedAwakerItem:NeedAutoDecomposeClip()
-  do return self.GetAutoDecomposedCoin end
-  return self.GetAutoDecomposedCoin, self
+  return self:GetAutoDecomposedCoin()
 end
 
 function SummonedAwakerItem:NeedShowAutoRefine()

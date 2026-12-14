@@ -13,8 +13,7 @@ function RelicIconComponentWithSuperscript:OnBind(binder)
   binder:BindToRaw(function(_, stageId)
     self.stageId = stageId
   end, function()
-    do return self.model.GetSelectedLevelID end
-    return self.model.GetSelectedLevelID, self.model
+    return self.model:GetSelectedLevelID()
   end)
 end
 

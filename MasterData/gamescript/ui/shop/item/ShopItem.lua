@@ -59,15 +59,12 @@ function ShopItem:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Type, function()
     if self.type == CommonDefine.WorldStageShopItemType.Relic then
-      do return LT.Text end
-      return LT.Text, "StoreGoodsTypeRelic"
+      return LT.Text("StoreGoodsTypeRelic")
     end
     if self.type == CommonDefine.WorldStageShopItemType.Enchant then
-      do return LT.Text end
-      return LT.Text, "StoreGoodsTypeEnchantment"
+      return LT.Text("StoreGoodsTypeEnchantment")
     end
-    do return LT.Text end
-    return LT.Text, "StoreGoodsTypeItem"
+    return LT.Text("StoreGoodsTypeItem")
   end)
   binder:BindToImage(self.ui.Icon, function()
     if self.tid.value <= 0 then
@@ -104,8 +101,7 @@ function ShopItem:OnBind(binder)
     if config.Quality == "White" then
       return "#000000"
     end
-    do return string.format end
-    return string.format, "#" .. DT.ItemQuality[config.Quality].ItemNameColor, DT.ItemQuality[config.Quality].ItemNameColor, config.Quality
+    return string.format("#" .. DT.ItemQuality[config.Quality].ItemNameColor)
   end)
   binder:BindToText(self.ui.Text_Article_Number, function()
     local item = ShopDataUtils.GetShopItem(self.uid.value)
@@ -120,8 +116,7 @@ function ShopItem:OnBind(binder)
       return ""
     end
     if self.type == CommonDefine.WorldStageShopItemType.Relic then
-      do return RelicDataUtils.GetRelicDesc end
-      return RelicDataUtils.GetRelicDesc, self.tid.value
+      return RelicDataUtils.GetRelicDesc(self.tid.value)
     end
     if self.type == CommonDefine.WorldStageShopItemType.Enchant then
       return DT.EnchantConfig[self.tid.value].Desc or ""

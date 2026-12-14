@@ -3,57 +3,57 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_MonsterConfig = readonly({
   MonsterConfig_117855_Desc = {
-    Text = "Uma mutação ocorre sob a influência do ritual, espalhando a desgraça do jovem peixe."
+    Text = "Peixe Jovem deformado por ritual, espalhando infortúnio e calamidade."
   },
   MonsterConfig_117855_MonsterName = {
-    Text = "Doomscale fry"
+    Text = "Peixe Jovem Amaldiçoado"
   },
   MonsterConfig_117856_Desc = {
-    Text = "Uma mutação ocorre sob a influência do ritual, herdando a linhagem manchada do jovem peixe."
+    Text = "Peixe Jovem corrompido por ritual, herdando linhagens contaminadas."
   },
   MonsterConfig_117856_MonsterName = {
-    Text = "Fritura de Sangue Fétido"
+    Text = "Peixe Jovem de Sangue Impuro"
   },
   MonsterConfig_117857_Desc = {
-    Text = "Uma mutação ocorre sob a influência do ritual, o jovem peixe está totalmente apodrecido e podre."
+    Text = "Peixe Jovem mutado pela influência do ritual, agora apodrecido e deteriorado."
   },
   MonsterConfig_117857_MonsterName = {
-    Text = "Fry de Blightfin"
+    Text = "Peixe Jovem Corrompido"
   },
   MonsterConfig_117858_Desc = {
-    Text = "Fry putrescente se reúne, formando uma maré de peixes podres e em decomposição."
+    Text = "Peixes Jovens pútridos se agrupam, um enxame fétido de decomposição."
   },
   MonsterConfig_117858_MonsterName = {
-    Text = "Cardume de Blightfin"
+    Text = "Maré de Peixes em Decomposição"
   },
   MonsterConfig_117859_Desc = {
-    Text = "Os filhotes de sangue corrompido se reúnem para formar uma maré de peixes imunda e profanada."
+    Text = "Peixes Jovens de sangue contaminado se reúnem, formando uma maré profana de imundície."
   },
   MonsterConfig_117859_MonsterName = {
-    Text = "Enxame de Sangue Fétido"
+    Text = "Maré de Peixes de Sangue Impuro"
   },
   MonsterConfig_117860_Desc = {
-    Text = "Peixes jovens amaldiçoados se reúnem, formando uma onda de peixes que espalha desastre."
+    Text = "Peixes Jovens amaldiçoados convergem, uma onda cataclísmica de perdição."
   },
   MonsterConfig_117860_MonsterName = {
-    Text = "Enxame de Doomscale"
+    Text = "Maré de Peixes Malditos"
   },
   MonsterConfig_118019_Desc = {
-    Text = "Congregação ordinária da igreja dos portadores da luz, que veio aqui longe de casa devido à sua fé."
+    Text = "Devotos comuns do Santuário dos Portadores de Luz, que deixaram seus lares pela fé."
   },
   MonsterConfig_118019_MonsterName = {
-    Text = "Crente da lanterna"
+    Text = "Crença da lanterna"
   },
   MonsterConfig_118020_Desc = {
-    Text = "Não importa qual identidade tinha antes, agora é apenas um item ritual aguardando o \"mensageiro\" possuí-lo."
+    Text = "O que quer que tenha sido um dia, agora não passa de um receptáculo aguardando o \"Mensageiro Divino\"."
   },
   MonsterConfig_118020_MonsterName = {
     Text = "\"Sacrifício\""
   },
   MonsterConfig_118021_Desc = {
-    Text = "Uma existência distorcida criada pelo \"sumo sacerdote\", fraca em poder e comumente encontrada."
+    Text = "Uma criação deformada da Alta Sacerdotisa, fraca e comum."
   },
-  MonsterConfig_118021_MonsterName = {Text = "O pregador"},
+  MonsterConfig_118021_MonsterName = {Text = "Pregador"},
   MonsterConfig_118022_Desc = {
     Text = "\"Que a lanterna permaneça acesa...\""
   },
@@ -61,40 +61,38 @@ local Text_MonsterConfig = readonly({
     Text = "\"Guardião da Lanterna\""
   },
   MonsterConfig_118023_Desc = {
-    Text = "Uma existência distorcida criada pelo \"sumo sacerdote\", movida por sua lealdade absoluta ao \"sumo sacerdote\"."
+    Text = "Um ser grotesco criado pela Alta Sacerdotisa, movido por lealdade absoluta."
   },
-  MonsterConfig_118023_MonsterName = {
-    Text = "O escolhido"
-  },
+  MonsterConfig_118023_MonsterName = {Text = "Escolhido"},
   MonsterConfig_118024_Desc = {
-    Text = "Uma existência distorcida criada pelo \"sumo sacerdote\", poderosa e confiável pelo \"sumo sacerdote\"."
+    Text = "Uma entidade distorcida forjada pela Alta Sacerdotisa, poderosa e profundamente confiável."
   },
   MonsterConfig_118024_MonsterName = {
     Text = "\"Sacerdote Bendito\""
   },
   MonsterConfig_118025_Desc = {
-    Text = "Servos que mudam de forma para se aproximar da vontade da \"Mãe Deusa\" estão dispostos a dar tudo pela \"Mãe Deusa\""
+    Text = "Um servo que altera sua forma para se alinhar à vontade da \"Mãe Divina\", sacrificando tudo por ela."
   },
   MonsterConfig_118025_MonsterName = {
     Text = "Mordomo pessoal"
   },
   MonsterConfig_118026_Desc = {
-    Text = "Servos que mudam de forma para se aproximar da vontade da \"Mãe Deusa\" têm o dever de garantir que o decreto da \"Mãe Deusa\" seja transmitido e executado"
+    Text = "Um servo refeito para incorporar a vontade da \"Mãe Divina\", encarregado de garantir que seus comandos sejam cumpridos."
   },
   MonsterConfig_118026_MonsterName = {
     Text = "\"Apóstolo do Édito\""
   },
   MonsterConfig_118027_Desc = {
-    Text = "Servos que mudam de forma para se aproximar da vontade da \"Mãe Deusa\" se orgulham de sua missão"
+    Text = "Um servo que remodela a si mesmo para melhor servir à vontade da \"Mãe Divina\", orgulhoso de sua missão."
   },
   MonsterConfig_118027_MonsterName = {
-    Text = "Servo comum"
+    Text = "Servo Comum"
   },
   MonsterConfig_118028_Desc = {
-    Text = "Este sonho eventualmente colapsará, mas tudo bem, ele sempre reiniciará."
+    Text = "Este sonho se despedaçará, mas não importa—ele sempre recomeçará."
   },
   MonsterConfig_118028_MonsterName = {
-    Text = "\"véu do paraíso\""
+    Text = "\"Cortina do Paraíso\""
   },
   MonsterConfig_118029_Desc = {
     Text = "\"Eu não sou a primeira matriz a ser sacrificada, nem serei a última... mas eu quero viver!\""
@@ -103,13 +101,13 @@ local Text_MonsterConfig = readonly({
     Text = "\"Senhora das profundezas\""
   },
   MonsterConfig_118030_Desc = {
-    Text = "Aqueles que acreditam que \"a mecha que queima a si mesma certamente obterá redenção\" são devotados e destemidos devido à sua fé."
+    Text = "Crentes em \"o pavio que arde será redimido\", destemidos através da devoção."
   },
   MonsterConfig_118030_MonsterName = {
-    Text = "Devoto da lanterna"
+    Text = "Devoto da Lanterna"
   },
   MonsterConfig_118031_Desc = {
-    Text = "Neste momento, suas ações não são impulsionadas pela loucura causada pela dimensão espiritual, mas pela mais devota fé em Deus."
+    Text = "Neste momento, ela age não por loucura, mas pela fé mais profunda."
   },
   MonsterConfig_118031_MonsterName = {
     Text = "\"Apóstolo do Mar\""
@@ -121,31 +119,31 @@ local Text_MonsterConfig = readonly({
     Text = "\"Mãe Divina do Mar\""
   },
   MonsterConfig_118033_Desc = {
-    Text = "Não importa qual identidade tinha antes, agora é apenas um item ritual aguardando o \"mensageiro\" possuí-lo."
+    Text = "O que quer que tenha sido um dia, agora não passa de um receptáculo aguardando o \"Mensageiro Divino\"."
   },
   MonsterConfig_118033_MonsterName = {
     Text = "\"Sacrifício\""
   },
   MonsterConfig_118644_Desc = {
-    Text = "Peixes jovens amaldiçoados se reúnem, formando uma onda de peixes que espalha desastre."
+    Text = "Peixes Jovens amaldiçoados convergem, uma onda cataclísmica de perdição."
   },
   MonsterConfig_118644_MonsterName = {
-    Text = "Enxame de Doomscale"
+    Text = "Maré de Peixes Malditos"
   },
   MonsterConfig_118645_Desc = {
-    Text = "Fry putrescente se reúne, formando uma maré de peixes podres e em decomposição."
+    Text = "Peixes Jovens pútridos se agrupam, um enxame fétido de decomposição."
   },
   MonsterConfig_118645_MonsterName = {
-    Text = "Cardume de Blightfin"
+    Text = "Maré de Peixes em Decomposição"
   },
   MonsterConfig_118646_Desc = {
-    Text = "Os filhotes de sangue corrompido se reúnem para formar uma maré de peixes imunda e profanada."
+    Text = "Peixes Jovens de sangue contaminado se reúnem, formando uma maré profana de imundície."
   },
   MonsterConfig_118646_MonsterName = {
-    Text = "Enxame de Sangue Fétido"
+    Text = "Maré de Peixes de Sangue Impuro"
   },
   MonsterConfig_118647_Desc = {
-    Text = "A patética falha. Sua casca fraca não é suficiente para suportar o poder do \"Mensageiro de Deus\""
+    Text = "Um fracasso lamentável—sua frágil casca não suporta o poder do \"Mensageiro Divino\"."
   },
   MonsterConfig_118647_MonsterName = {
     Text = "\"Mensageiro Divino?\""
@@ -328,7 +326,7 @@ local Text_MonsterConfig = readonly({
     Text = "A menina de outro mundo convocada pelo \"Clube do Amanhecer das Estrelas\", cuja aparência adorável esconde uma loucura que os mortais têm dificuldade em compreender."
   },
   MonsterConfig_122412_MonsterName = {
-    Text = "\"Selado 'Amanhecer'\""
+    Text = "\"Fera Assustadora na Névoa\""
   },
   MonsterConfig_122781_Desc = {
     Text = "Toda a heresia retorna ao primordial. Baixem suas cabeças. Acreditem Nele. Adorem-NO."
@@ -373,36 +371,36 @@ local Text_MonsterConfig = readonly({
     Text = "\"Fenda das Estrelas·Olhar de Lágrimas\""
   },
   MonsterConfig_123647_Desc = {
-    Text = "Uma cantora entre as estrelas, mas sua bela voz só se eleva para embalar sua irmã ao sono."
+    Text = "A cantora entre as estrelas, mas sua bela voz só se eleva para embalar o sono de sua irmã."
   },
-  MonsterConfig_123647_MonsterName = {Text = "\"Cantar\""},
+  MonsterConfig_123647_MonsterName = {Text = "\"Cantora\""},
   MonsterConfig_124068_Desc = {
     Text = "A \"desgraça\" que pode arruinar inúmeras vidas, estou disposto a sacrificar tudo pela felicidade da minha irmã."
   },
   MonsterConfig_124068_MonsterName = {
-    Text = "\"Broto Estelar\""
+    Text = "\"Broto Nascido nas Estrelas\""
   },
   MonsterConfig_124837_Desc = {
-    Text = "Uma cantora entre as estrelas, mas sua bela voz só se eleva para embalar sua irmã ao sono."
+    Text = "A cantora entre as estrelas, mas sua bela voz só se eleva para embalar o sono de sua irmã."
   },
-  MonsterConfig_124837_MonsterName = {Text = "\"Cantar\""},
+  MonsterConfig_124837_MonsterName = {Text = "\"Cantora\""},
   MonsterConfig_124838_Desc = {
     Text = "A \"desgraça\" que pode arruinar inúmeras vidas, estou disposto a sacrificar tudo pela felicidade da minha irmã."
   },
   MonsterConfig_124838_MonsterName = {
-    Text = "\"Broto Estelar\""
+    Text = "\"Broto Nascido nas Estrelas\""
   },
   MonsterConfig_125901_Desc = {
-    Text = "Guardião do Portão Supremo, uma existência além do tempo e espaço, um símbolo de sabedoria absoluta."
+    Text = "O Guardião da Porta do Extremo, uma existência além do tempo e espaço, símbolo do conhecimento absoluto."
   },
   MonsterConfig_125901_MonsterName = {
-    Text = "\"Chave do Portão\""
+    Text = "\"Chave da porta\""
   },
   MonsterConfig_126444_Desc = {
-    Text = "O amor pelo balé, a reverência pela arte... A dançarina expressará tudo isso através da queima de chamas esmeralda contaminadas."
+    Text = "O amor pelo balé, a reverência pela arte... O dançarino expressará tudo isso através da queima das chamas verdes ensujadas."
   },
   MonsterConfig_126444_MonsterName = {
-    Text = "\"Bailarina do Fogo Funesto\""
+    Text = "\"Dançarino de Chama Azul\""
   },
   MonsterConfig_127225_Desc = {
     Text = "Um cão vadio que ficou agitado devido à corrosão, seus ataques são rápidos e contínuos, difíceis de defender"
@@ -414,7 +412,7 @@ local Text_MonsterConfig = readonly({
     Text = "Uma retrocedente que percorre os onténs infindáveis, seus olhos velados refletem uma eternidade que ainda não se concretizou."
   },
   MonsterConfig_127245_MonsterName = {
-    Text = "\"O Perceptador\""
+    Text = "\"Percebedor\""
   },
   MonsterConfig_127695_Desc = {
     Text = "Fragmentos de um destino partido lançados no Abismo, coalescidos em formas aracnídeas pela vontade de Nefru-Re."
@@ -465,7 +463,7 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_128223_Desc = {
     Text = "No Abismo, não há nada para ser cortado. Ela aguarda ao lado de sua senhora enlouquecida, esperando o dia em que poderá cortar o destino com as próprias mãos."
   },
-  MonsterConfig_128223_MonsterName = {Text = "Tailor"},
+  MonsterConfig_128223_MonsterName = {Text = "Alfaiate"},
   MonsterConfig_128224_Desc = {
     Text = "Uma serva que caiu no Abismo, ainda mantendo a postura de serva, repetindo no vazio agonizante os gestos de limpar, organizar e sorrir, servindo a um palco que há muito deixou de existir."
   },
@@ -547,7 +545,7 @@ local Text_MonsterConfig = readonly({
     Text = "\"Devota Primordial\""
   },
   MonsterConfig_129787_Desc = {
-    Text = "Ela é evasiva, intimamente familiarizada com cada beco do Distrito Leste; ela é a \"Rogue\"."
+    Text = "Ela era furtiva, conhecia cada rua e beco do distrito leste, ela era a \"Corredora\""
   },
   MonsterConfig_129787_MonsterName = {
     Text = "\"Corredor furtivo\""
@@ -569,7 +567,7 @@ local Text_MonsterConfig = readonly({
     Text = "\"Afogado nas profundezas\""
   },
   MonsterConfig_129791_Desc = {
-    Text = "\"Derrote-os, acalme-os. Mesmo que você vislumbre meu fantasma, valerá a pena.\""
+    Text = "\"Derrote-os, acalme-os, mesmo que você vislumbre meu fantasma, que seja assim.\""
   },
   MonsterConfig_129791_MonsterName = {
     Text = "\"Sopro da Fertilidade\""
@@ -593,9 +591,9 @@ local Text_MonsterConfig = readonly({
     Text = "\"Lâmina Imaginária\""
   },
   MonsterConfig_129795_Desc = {
-    Text = "Eu lhe mostrarei a verdade deste mundo..."
+    Text = "Vou te mostrar a verdade deste mundo..."
   },
-  MonsterConfig_129795_MonsterName = {Text = "\"O Pintor\""},
+  MonsterConfig_129795_MonsterName = {Text = "\"Artista\""},
   MonsterConfig_129796_Desc = {
     Text = "A estranha garota Lily que enlouqueceu por sussurros"
   },
@@ -681,22 +679,22 @@ local Text_MonsterConfig = readonly({
     Text = "Enxame de Aranhas Gélidas"
   },
   MonsterConfig_131421_Desc = {
-    Text = "Imitam o caminhar das aranhas gélidas, mas não possuem fios aos quais se agarrar. Servas sem senhora, servindo a um futuro que já foi apagado."
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "Enxame Aracnídeo Abissal"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "Enxames de aranhas gélidas, partículas da Teia do Destino. Aquilo que se forma pela convergência de inúmeros corpos aracnídeos é o próprio destino."
   },
-  MonsterConfig_131422_MonsterName = {
+  MonsterConfig_131421_MonsterName = {
     Text = "Enxame de Aranhas Gélidas"
   },
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131422_Desc = {
     Text = "Imitam o caminhar das aranhas gélidas, mas não possuem fios aos quais se agarrar. Servas sem senhora, servindo a um futuro que já foi apagado."
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "Enxame Aracnídeo Abissal"
+  },
+  MonsterConfig_131423_Desc = {
+    Text = "Enxames de aranhas gélidas, partículas da Teia do Destino. Aquilo que se forma pela convergência de inúmeros corpos aracnídeos é o próprio destino."
+  },
+  MonsterConfig_131423_MonsterName = {
+    Text = "Enxame de Aranhas Gélidas"
   },
   MonsterConfig_131424_Desc = {
     Text = "Enxames de aranhas gélidas, partículas da Teia do Destino. Aquilo que se forma pela convergência de inúmeros corpos aracnídeos é o próprio destino."
@@ -705,10 +703,10 @@ local Text_MonsterConfig = readonly({
     Text = "Enxame de Aranhas Gélidas"
   },
   MonsterConfig_131425_Desc = {
-    Text = "Enxames de aranhas gélidas, partículas da Teia do Destino. Aquilo que se forma pela convergência de inúmeros corpos aracnídeos é o próprio destino."
+    Text = "Imitam o caminhar das aranhas gélidas, mas não possuem fios aos quais se agarrar. Servas sem senhora, servindo a um futuro que já foi apagado."
   },
   MonsterConfig_131425_MonsterName = {
-    Text = "Enxame de Aranhas Gélidas"
+    Text = "Enxame Aracnídeo Abissal"
   },
   MonsterConfig_131426_Desc = {
     Text = "Imitam o caminhar das aranhas gélidas, mas não possuem fios aos quais se agarrar. Servas sem senhora, servindo a um futuro que já foi apagado."
@@ -729,16 +727,16 @@ local Text_MonsterConfig = readonly({
     Text = "Enxame Aracnídeo Abissal"
   },
   MonsterConfig_131429_Desc = {
-    Text = "Imitam o caminhar das aranhas gélidas, mas não possuem fios aos quais se agarrar. Servas sem senhora, servindo a um futuro que já foi apagado."
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "Enxame Aracnídeo Abissal"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "Enxames de aranhas gélidas, partículas da Teia do Destino. Aquilo que se forma pela convergência de inúmeros corpos aracnídeos é o próprio destino."
   },
-  MonsterConfig_131430_MonsterName = {
+  MonsterConfig_131429_MonsterName = {
     Text = "Enxame de Aranhas Gélidas"
+  },
+  MonsterConfig_131430_Desc = {
+    Text = "Imitam o caminhar das aranhas gélidas, mas não possuem fios aos quais se agarrar. Servas sem senhora, servindo a um futuro que já foi apagado."
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "Enxame Aracnídeo Abissal"
   },
   MonsterConfig_131431_Desc = {
     Text = "Imitam o caminhar das aranhas gélidas, mas não possuem fios aos quais se agarrar. Servas sem senhora, servindo a um futuro que já foi apagado."
@@ -747,13 +745,13 @@ local Text_MonsterConfig = readonly({
     Text = "Enxame Aracnídeo Abissal"
   },
   MonsterConfig_131440_Desc = {
-    Text = "O núcleo da Aranha Fria, que absorve as Cinzas da Dimensão espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
+    Text = "O núcleo da Aranha Fria, que absorve as Dimensão Cinzas espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
   },
   MonsterConfig_131440_MonsterName = {
     Text = "Matriz Enredada"
   },
   MonsterConfig_131441_Desc = {
-    Text = "O núcleo da Aranha Fria, que absorve as Cinzas da Dimensão espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
+    Text = "O núcleo da Aranha Fria, que absorve as Dimensão Cinzas espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
   },
   MonsterConfig_131441_MonsterName = {
     Text = "Matriz Fragmentada"
@@ -777,13 +775,13 @@ local Text_MonsterConfig = readonly({
     Text = "Caçador de Crânios sem Cabeça"
   },
   MonsterConfig_131445_Desc = {
-    Text = "O núcleo da Aranha Fria, que absorve as Cinzas da Dimensão espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
+    Text = "O núcleo da Aranha Fria, que absorve as Dimensão Cinzas espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
   },
   MonsterConfig_131445_MonsterName = {
     Text = "Matriz Enredada"
   },
   MonsterConfig_131446_Desc = {
-    Text = "O núcleo da Aranha Fria, que absorve as Cinzas da Dimensão espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
+    Text = "O núcleo da Aranha Fria, que absorve as Dimensão Cinzas espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
   },
   MonsterConfig_131446_MonsterName = {
     Text = "Matriz Fragmentada"
@@ -795,58 +793,58 @@ local Text_MonsterConfig = readonly({
     Text = "\"Tecelão da Cortina\""
   },
   MonsterConfig_131448_Desc = {
-    Text = "O núcleo da Aranha Fria, que absorve as Cinzas da Dimensão espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
+    Text = "O núcleo da Aranha Fria, que absorve as Dimensão Cinzas espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
   },
   MonsterConfig_131448_MonsterName = {
     Text = "Matriz Enredada"
   },
   MonsterConfig_131449_Desc = {
-    Text = "O núcleo da Aranha Fria, que absorve as Cinzas da Dimensão espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
+    Text = "O núcleo da Aranha Fria, que absorve as Dimensão Cinzas espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
   },
   MonsterConfig_131449_MonsterName = {
     Text = "Matriz Fragmentada"
   },
   MonsterConfig_131629_Desc = {
-    Text = "O núcleo da Aranha Fria, que absorve as Cinzas da Dimensão espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
+    Text = "O núcleo da Aranha Fria, que absorve as Dimensão Cinzas espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
   },
   MonsterConfig_131629_MonsterName = {
     Text = "Matriz Enredada"
   },
   MonsterConfig_131630_Desc = {
-    Text = "O núcleo da Aranha Fria, que absorve as Cinzas da Dimensão espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
+    Text = "O núcleo da Aranha Fria, que absorve as Dimensão Cinzas espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
   },
   MonsterConfig_131630_MonsterName = {
     Text = "Matriz Fragmentada"
   },
   MonsterConfig_131631_Desc = {
-    Text = "O núcleo da Aranha Fria, que absorve as Cinzas da Dimensão espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
+    Text = "O núcleo da Aranha Fria, que absorve as Dimensão Cinzas espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
   },
   MonsterConfig_131631_MonsterName = {
     Text = "Matriz Enredada"
   },
   MonsterConfig_131632_Desc = {
-    Text = "O núcleo da Aranha Fria, que absorve as Cinzas da Dimensão espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
+    Text = "O núcleo da Aranha Fria, que absorve as Dimensão Cinzas espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
   },
   MonsterConfig_131632_MonsterName = {
     Text = "Matriz Fragmentada"
   },
   MonsterConfig_131633_Desc = {
-    Text = "O núcleo da Aranha Fria, que absorve as Cinzas da Dimensão espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
+    Text = "O núcleo da Aranha Fria, que absorve as Dimensão Cinzas espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
   },
   MonsterConfig_131633_MonsterName = {
     Text = "Matriz Fragmentada"
   },
   MonsterConfig_131634_Desc = {
-    Text = "O núcleo da Aranha Fria, que absorve as Cinzas da Dimensão espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
+    Text = "O núcleo da Aranha Fria, que absorve as Dimensão Cinzas espalhadas ao redor como um ponto de ancoragem, produz novos indivíduos de Aranha Fria. Arachne ocasionalmente concede a ela um fio do destino completo — esta é a maior dádiva que uma Aranha Fria pode alcançar."
   },
   MonsterConfig_131634_MonsterName = {
     Text = "Matriz Enredada"
   },
   MonsterConfig_131822_Desc = {
-    Text = "Guardião do Portão Supremo, uma existência além do tempo e espaço, um símbolo de sabedoria absoluta."
+    Text = "O Guardião da Porta do Extremo, uma existência além do tempo e espaço, símbolo do conhecimento absoluto."
   },
   MonsterConfig_131822_MonsterName = {
-    Text = "\"Chave do Portão\""
+    Text = "\"Chave da porta\""
   },
   MonsterConfig_131839_Desc = {
     Text = "Imitam o caminhar das aranhas gélidas, mas não possuem fios aos quais se agarrar. Servas sem senhora, servindo a um futuro que já foi apagado."
@@ -897,7 +895,7 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_131885_Desc = {
     Text = "No Abismo, não há nada para ser cortado. Ela aguarda ao lado de sua senhora enlouquecida, esperando o dia em que poderá cortar o destino com as próprias mãos."
   },
-  MonsterConfig_131885_MonsterName = {Text = "Tailor"},
+  MonsterConfig_131885_MonsterName = {Text = "Alfaiate"},
   MonsterConfig_131886_Desc = {
     Text = "Uma serva que caiu no Abismo, ainda mantendo a postura de serva, repetindo no vazio agonizante os gestos de limpar, organizar e sorrir, servindo a um palco que há muito deixou de existir."
   },
@@ -1189,7 +1187,7 @@ local Text_MonsterConfig = readonly({
     Text = "\"Lâmina cirúrgica\""
   },
   MonsterConfig_14001_Desc = {
-    Text = "Ela é evasiva, intimamente familiarizada com cada beco do Distrito Leste; ela é a \"Rogue\"."
+    Text = "Ela era furtiva, conhecia cada rua e beco do distrito leste, ela era a \"Corredora\""
   },
   MonsterConfig_14001_MonsterName = {
     Text = "\"Corredor furtivo\" Jenkin"
@@ -1531,7 +1529,7 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_14062_MonsterName = {Text = "\"Desculpe\""},
   MonsterConfig_14063_Desc = {
-    Text = "Ela é evasiva, intimamente familiarizada com cada beco do Distrito Leste; ela é a \"Rogue\"."
+    Text = "Ela era furtiva, conhecia cada rua e beco do distrito leste, ela era a \"Corredora\""
   },
   MonsterConfig_14063_MonsterName = {
     Text = "\"Corredor furtivo\""
@@ -1697,13 +1695,13 @@ local Text_MonsterConfig = readonly({
     Text = "\"Memórias distantes\""
   },
   MonsterConfig_14091_Desc = {
-    Text = "Os metamorfos escolheram este corpo, antigo e constante. Cuidado com seus ataques parasitas"
+    Text = "Os Metamorfos escolheram esta forma—antiga e duradoura. Cuidado com o Ataque Parasita deles."
   },
   MonsterConfig_14091_MonsterName = {
     Text = "Criatura marinha"
   },
   MonsterConfig_14092_Desc = {
-    Text = "Os metamorfos escolheram este corpo, ágil e resistente. Cuidado com seus ataques parasitas"
+    Text = "Os Metamorfos escolheram esta forma—flexível e resiliente. Cuidado com o Ataque Parasita deles."
   },
   MonsterConfig_14092_MonsterName = {
     Text = "Criatura marinha"
@@ -1863,9 +1861,9 @@ local Text_MonsterConfig = readonly({
     Text = "\"Ceifador de Almas\""
   },
   MonsterConfig_148509_Desc = {
-    Text = "Uma cantora entre as estrelas, mas sua bela voz só se eleva para embalar sua irmã ao sono."
+    Text = "A cantora entre as estrelas, mas sua bela voz só se eleva para embalar o sono de sua irmã."
   },
-  MonsterConfig_148509_MonsterName = {Text = "\"Cantar\""},
+  MonsterConfig_148509_MonsterName = {Text = "\"Cantora\""},
   MonsterConfig_149048_Desc = {
     Text = "Obcecado pela verdade que contemplou, sepultado pela verdade que proferiu."
   },
@@ -2020,8 +2018,90 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "A Matilha de Hati"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "\"O Verme Colossal\""
+  MonsterConfig_150109_Desc = {
+    Text = "Ele é o desejo. Ele é a gula. Ele é a ganância.\nEle é a montanha."
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "\"Verme da Montanha\""
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "Monstro de Erosão do Recipiente"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "Monstro de Erosão do Recipiente"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "Monstro de Erosão da Planta B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "Monstro de Erosão da Planta A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "Monstro de Erosão da Planta de Elite"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "Líder Monstro de Erosão da Planta"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "Monstro de Erosão da Planta A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "Monstro de Erosão da Planta B"
+  },
+  MonsterConfig_153213_MonsterName = {Text = "Nefraea"},
+  MonsterConfig_153987_MonsterName = {
+    Text = "Texto temporário de preenchimento"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "Texto temporário de preenchimento"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "Texto temporário de preenchimento"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "Texto temporário"
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "Texto temporário de preenchimento"
   },
   MonsterConfig_20789_Desc = {
     Text = "Os alunos de Mythag corroídos pela lama de dissolução têm uma aparência miserável"
@@ -2080,7 +2160,7 @@ local Text_MonsterConfig = readonly({
     Text = "Variante Hipermutante do Mar Profundo"
   },
   MonsterConfig_22201_Desc = {
-    Text = "O \"Buraco Dimensional\" influenciado pelo poder de Aequor, após muito pensamento, Czort ainda decidiu dar-lhe um nome esplêndido."
+    Text = "O \"Buraco Dimensional\" afetado pelo poder do mar profundo, após muita consideração, Herlet decidiu dar-lhe um nome grandioso"
   },
   MonsterConfig_22201_MonsterName = {
     Text = "\"Estrela do Mar\""
@@ -2168,7 +2248,7 @@ local Text_MonsterConfig = readonly({
     Text = "\"Grande Mágico Houdini\""
   },
   MonsterConfig_24176_Desc = {
-    Text = "Um dos clones de \"N\". Ele toca flauta desajeitadamente."
+    Text = "Uma das cópias de \"N\". Ele toca a flauta desajeitadamente"
   },
   MonsterConfig_24176_MonsterName = {Text = "Cego"},
   MonsterConfig_24248_Desc = {
@@ -2196,11 +2276,11 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_24592_MonsterName = {Text = "\"N\""},
   MonsterConfig_24643_Desc = {
-    Text = "Uma das avatares de \"N\". Ela dança lentamente"
+    Text = "Uma das cópias de \"N\". Ele dança lentamente"
   },
   MonsterConfig_24643_MonsterName = {Text = "Chaos"},
   MonsterConfig_24644_Desc = {
-    Text = "Um dos clones de \"N\". Ele absurdamente recita poesia."
+    Text = "Uma das cópias de \"N\". Ele recita poesia absurdamente"
   },
   MonsterConfig_24644_MonsterName = {Text = "Mistmaker"},
   MonsterConfig_24742_Desc = {
@@ -2404,7 +2484,7 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_43794_MonsterName = {Text = "\"Nefru-Re\""},
   MonsterConfig_44177_Desc = {
-    Text = "Ectype do Desejo, a fonte do Rio Sagrado, o núcleo sanguíneo eterno e único de Aram, é conhecido como—\"A Árvore Mãe\"."
+    Text = "O corpo do desejo, a fonte do rio sagrado, o núcleo do sangue eterno e único de Aran, cujo nome é —\"árvore mãe\""
   },
   MonsterConfig_44177_MonsterName = {
     Text = "\"Árvore Mãe da Fertilidade\""
@@ -2656,13 +2736,13 @@ local Text_MonsterConfig = readonly({
     Text = "Flor de Ganância"
   },
   MonsterConfig_54465_Desc = {
-    Text = "\"Em nosso humilde reino, eu suportarei todos os espinhos por você.\""
+    Text = "\"Em nosso pequeno reino, eu suportarei todos os espinhos por você\""
   },
   MonsterConfig_54465_MonsterName = {
     Text = "Servente Espinhoso"
   },
   MonsterConfig_54466_Desc = {
-    Text = "\"Em nosso humilde reino, eu suportarei todos os espinhos por você.\""
+    Text = "\"Em nosso pequeno reino, eu suportarei todos os espinhos por você\""
   },
   MonsterConfig_54466_MonsterName = {
     Text = "Servente Espinhoso"
@@ -2686,7 +2766,7 @@ local Text_MonsterConfig = readonly({
     Text = "Personagem do poema"
   },
   MonsterConfig_56170_Desc = {
-    Text = "\"Cara Condessa, meu anseio passado. Agora, você é minha guardiã leal. Por favor, recite um poema para ela, você não se importa?\""
+    Text = "\"Querida Condessa, meu antigo desejo. Agora, você é minha fiel guarda. Dedique a ela um poema por mim.\""
   },
   MonsterConfig_56170_MonsterName = {Text = "Condessa"},
   MonsterConfig_56172_Desc = {
@@ -2698,7 +2778,7 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_56173_MonsterName = {Text = "Sedento"},
   MonsterConfig_56424_Desc = {
-    Text = "\"Derrote-nos. Mate-nos. Então, salve-nos.\""
+    Text = "\"Derrote-nos. Mate-nos. E então, salve-nos.\""
   },
   MonsterConfig_56424_MonsterName = {
     Text = "\"Conflito de Gêmeos\""
@@ -2812,7 +2892,7 @@ local Text_MonsterConfig = readonly({
     Text = "Agente Avançado"
   },
   MonsterConfig_60092_Desc = {
-    Text = "\"Derrote-os, acalme-os. Mesmo que você vislumbre meu fantasma, valerá a pena.\""
+    Text = "\"Derrote-os, acalme-os, mesmo que você vislumbre meu fantasma, que seja assim.\""
   },
   MonsterConfig_60092_MonsterName = {
     Text = "\"Sopro da Fertilidade\""
@@ -3358,7 +3438,7 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_81366_MonsterName = {Text = "Metamorfo"},
   MonsterConfig_84437_Desc = {
-    Text = "Calculando, planejando, acenando a bandeira. Ela vai cumprir sua missão a todo custo!"
+    Text = "Ela calcula, planeja e ergue o estandarte. Ela completará sua missão, não importa o custo."
   },
   MonsterConfig_84437_MonsterName = {Text = "\"Luz Fria\""},
   MonsterConfig_89528_Desc = {
@@ -3490,7 +3570,7 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_96656_MonsterName = {Text = "Seguidor"},
   MonsterConfig_96657_Desc = {
-    Text = "\"Cara Condessa, meu anseio passado. Agora, você é minha guardiã leal. Por favor, recite um poema para ela, você não se importa?\""
+    Text = "\"Querida Condessa, meu antigo desejo. Agora, você é minha fiel guarda. Dedique a ela um poema por mim.\""
   },
   MonsterConfig_96657_MonsterName = {Text = "Condessa"},
   MonsterConfig_96658_Desc = {
@@ -3528,8 +3608,8 @@ local Text_MonsterConfig = readonly({
     Text = "\"Aranha do Labirinto\""
   },
   MonsterConfig_99114_Desc = {
-    Text = "Eu lhe mostrarei a verdade deste mundo..."
+    Text = "Vou te mostrar a verdade deste mundo..."
   },
-  MonsterConfig_99114_MonsterName = {Text = "\"O Pintor\""}
+  MonsterConfig_99114_MonsterName = {Text = "\"Artista\""}
 })
 return Text_MonsterConfig

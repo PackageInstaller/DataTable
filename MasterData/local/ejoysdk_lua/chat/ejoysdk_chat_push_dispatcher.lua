@@ -181,8 +181,7 @@ function M.is_message_for_module(module_name, header)
   if "friend" == module_name then
     return start_with(method, "friend") or start_with(method, "favor") or start_with(method, "follow")
   elseif "mail" == module_name then
-    do return start_with, method end
-    return start_with, method, "mail"
+    return start_with(method, "mail")
   end
   return false
 end

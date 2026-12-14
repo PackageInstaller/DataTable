@@ -3,10 +3,10 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_StageData = readonly({
   StageData_51626_Name = {
-    Text = "Maximum Comptoir"
+    Text = "Comptoir maximal"
   },
   StageData_51627_Name = {
-    Text = "Dégâts maximaux par tour"
+    Text = "Dégâts maximum par tour"
   },
   StageData_51628_Name = {
     Text = "Nombre de déclenchements de la résistance à la mort"
@@ -15,10 +15,10 @@ local Text_StageData = readonly({
     Text = "Poison maximal"
   },
   StageData_51630_Name = {
-    Text = "Dernière vie restante"
+    Text = "Vie restante finale"
   },
   StageData_51631_Name = {
-    Text = "Max Épuiser Arithmetica par tour"
+    Text = "Consommation maximale d'arithmetica par tour"
   },
   StageData_51632_Name = {
     Text = "Nombre de tours dans la bataille finale"
@@ -27,34 +27,34 @@ local Text_StageData = readonly({
     Text = "Utilisations restantes de l'entité de connaissance d'urgence"
   },
   StageData_51634_Desc = {
-    Text = "Tous les types de cartes seront comptés."
+    Text = "Tous les types de cartes sont comptabilisés"
   },
   StageData_51634_Name = {
-    Text = "Total de cartes jouées"
+    Text = ": Nombre total de cartes jouées"
   },
   StageData_51635_Desc = {
-    Text = "Tous les types de cartes seront comptés."
+    Text = "Tous les types de cartes sont comptabilisés"
   },
   StageData_51635_Name = {
-    Text = "Maximum nombre de cartes jouables par tour"
+    Text = "Nombre maximum de cartes jouées par tour"
   },
   StageData_51636_Name = {
-    Text = "Épuisement Total d'Arithmetica"
+    Text = "Consommation de puissance totale"
   },
   StageData_59164_Desc = {
-    Text = "Nombre total de tours de bataille"
+    Text = "Nombre total de tours de toutes les batailles"
   },
   StageData_59164_Name = {
     Text = "Nombre total de tours"
   },
   StageData_59165_Desc = {
-    Text = "Valeur maximale de dégâts de tentacule unique pour notre côté dans toutes les batailles"
+    Text = "La valeur maximale des dégâts d'un tentacule de notre côté dans tous les combats"
   },
   StageData_59165_Name = {
-    Text = "Dégâts Maximal de Tentacule"
+    Text = "Dégâts de tentacule maximum"
   },
   StageData_59166_Desc = {
-    Text = "Valeur de force maximale de notre côté dans toutes les batailles"
+    Text = "La valeur maximale de la puissance de notre côté dans tous les combats"
   },
   StageData_59166_Name = {
     Text = "Force maximale"

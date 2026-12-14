@@ -30,8 +30,7 @@ local function createWeaponRefineViews(data)
     if self.weaponConfig == nil then
       return ""
     end
-    do return LT.Text end
-    return LT.Text, self.weaponConfig.Name
+    return LT.Text(self.weaponConfig.Name)
   end
   
   function views:IsLevelMax()
@@ -45,8 +44,7 @@ local function createWeaponRefineViews(data)
   end
   
   function views:GetBackTrackEndTime()
-    do return end
-    return BackTrackDataUtils.GetEndTime
+    return BackTrackDataUtils.GetEndTime()
   end
   
   function views:IsCostMoney()
@@ -69,11 +67,9 @@ local function createWeaponRefineViews(data)
   
   function views:GetMonenyDesc()
     if self:IsMoneyEnough() then
-      do return self.GetMoneyCost end
-      return self.GetMoneyCost, self, nil, nil
+      return self:GetMoneyCost()
     else
-      do return string.format, "<Color4:%d>", self:GetMoneyCost() end
-      return string.format, "<Color4:%d>", self:GetMoneyCost()
+      return string.format("<Color4:%d>", self:GetMoneyCost())
     end
   end
   
@@ -101,21 +97,18 @@ local function createWeaponRefineViews(data)
     if self.weapon == nil then
       return ""
     end
-    do return SkillUtils.GetWeaponStateDesc, self.weapon.tid end
-    return SkillUtils.GetWeaponStateDesc, self.weapon.tid, self.weapon.level or 0
+    return SkillUtils.GetWeaponStateDesc(self.weapon.tid, self.weapon.level or 0)
   end
   
   function views:GetLevelDesc(level)
     if self.weapon == nil or nil == level then
       return ""
     end
-    do return SkillUtils.GetWeaponStateDesc, self.weapon.tid end
-    return SkillUtils.GetWeaponStateDesc, self.weapon.tid, level
+    return SkillUtils.GetWeaponStateDesc(self.weapon.tid, level)
   end
   
   function views:GetShowTipMaterial()
-    do return ItemDataUtils.GetItemByUid end
-    return ItemDataUtils.GetItemByUid, self.awakerWeaponModel.showTipUid
+    return ItemDataUtils.GetItemByUid(self.awakerWeaponModel.showTipUid)
   end
   
   function views:GetNextLevelDesc()
@@ -123,8 +116,7 @@ local function createWeaponRefineViews(data)
       return ""
     end
     local level = self.weapon.level or 0
-    do return SkillUtils.GetWeaponStateDesc, self.weapon.tid end
-    return SkillUtils.GetWeaponStateDesc, self.weapon.tid, level + 1
+    return SkillUtils.GetWeaponStateDesc(self.weapon.tid, level + 1)
   end
   
   function views:CanBeRefined()
@@ -132,8 +124,7 @@ local function createWeaponRefineViews(data)
     if 0 == #materialGroup then
       return false
     end
-    do return self.IsMoneySufficient end
-    return self.IsMoneySufficient, self
+    return self:IsMoneySufficient()
   end
   
   function views:GetAwakerWeaponModel()
@@ -185,12 +176,10 @@ local function createWeaponRefineActions(data)
       end
     end
     table.sort(weaponList, function(a, b)
-      do return ItemDataUtils.CommonItemSortFunc, a end
-      return ItemDataUtils.CommonItemSortFunc, a, b
+      return ItemDataUtils.CommonItemSortFunc(a, b)
     end)
     table.sort(advanceList, function(a, b)
-      do return ItemDataUtils.CommonItemSortFunc, a end
-      return ItemDataUtils.CommonItemSortFunc, a, b
+      return ItemDataUtils.CommonItemSortFunc(a, b)
     end)
   end
   

@@ -10,8 +10,7 @@ function BattleStatsExpClient:ctor(cmdParser, statsType)
 end
 
 function BattleStatsExpClient:GetStatsType()
-  do return rawget, self end
-  return rawget, self, "statsType"
+  return rawget(self, "statsType")
 end
 
 function BattleStatsExpClient:GetAttr(attrName)
@@ -29,8 +28,7 @@ function BattleStatsExpClient:GetAttr(attrName)
   if "CurCmdStats" == statsType then
     return 0
   end
-  do return bg.battleRender.statsMgr.GetStats, bg.battleRender.statsMgr, self.statsType end
-  return bg.battleRender.statsMgr.GetStats, bg.battleRender.statsMgr, self.statsType, attrName
+  return bg.battleRender.statsMgr:GetStats(self.statsType, attrName)
 end
 
 function BattleStatsExpClient:GetUsedCountOfCardByConfigId(cardConfigId)
@@ -52,8 +50,7 @@ function BattleStatsExpClient:GetUsedCountOfCardByConfigId(cardConfigId)
   if "CurCmdStats" == statsType then
     return 0
   end
-  do return bg.battleRender.statsMgr.GetUsedCountOfCardByConfigId, bg.battleRender.statsMgr, self.type end
-  return bg.battleRender.statsMgr.GetUsedCountOfCardByConfigId, bg.battleRender.statsMgr, self.type, cardConfigId
+  return bg.battleRender.statsMgr:GetUsedCountOfCardByConfigId(self.type, cardConfigId)
 end
 
 return BattleStatsExpClient

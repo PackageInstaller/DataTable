@@ -178,8 +178,7 @@ end
 function RailWayMainView:_IsSelectRailWayPlaying()
   local railWayMO = RailWayModel.Instance:GetRailWayMOByDifficult(self._selectDifficult)
   local stageTid = railWayMO:GetStageTid()
-  do return RailWayModel.Instance.IsRailWayPlaying, RailWayModel.Instance end
-  return RailWayModel.Instance.IsRailWayPlaying, RailWayModel.Instance, stageTid
+  return RailWayModel.Instance:IsRailWayPlaying(stageTid)
 end
 
 function RailWayMainView:_RefreshView()
@@ -310,12 +309,10 @@ function RailWayMainView:_RefreshResonanceProgress()
   self.binder:BindToText(self.ui.Text_Resonance_Progress, function()
     local curLevel = ResonanceDataUtils.GetResonanceGroupTotalLevel(resonanceGroupId)
     local totalLevel = ResonanceDataUtils.GetResonanceGroupMaxLevel(resonanceGroupId)
-    do return string.format, "%s/%s", curLevel end
-    return string.format, "%s/%s", curLevel, totalLevel
+    return string.format("%s/%s", curLevel, totalLevel)
   end)
   self:AddViewComponentOnce(self.ui.Red_Resonance, UICompRedDot, CommonDefine.RedDotType.Dot, nil, function()
-    do return RedPointDataUtils.IsMainStageResonanceShow end
-    return RedPointDataUtils.IsMainStageResonanceShow, resonanceGroupId
+    return RedPointDataUtils.IsMainStageResonanceShow(resonanceGroupId)
   end)
 end
 

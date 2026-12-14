@@ -48,16 +48,16 @@ function TrinketConversionEntry:BindEntry(binder, attrsData)
     if not tid or 0 == tid then
       return ""
     end
-    do return LT.Text end
-    return LT.Text, DT.ActorAttrType[tid].Text
+    return LT.Text(DT.ActorAttrType[tid].Text)
   end)
   binder:BindToText(self.ui.Text_Value, function()
-    do return AwakerTrinketDataUtils.GetAttrFmtString end
-    return AwakerTrinketDataUtils.GetAttrFmtString, attrsData
+    return AwakerTrinketDataUtils.GetAttrFmtString(attrsData)
   end)
   binder:BindToText(self.ui.Text_Level, function()
-    do return AwakerTrinketDataUtils.GetTrinketSubAttrLevel end
-    return AwakerTrinketDataUtils.GetTrinketSubAttrLevel, attrsData
+    return AwakerTrinketDataUtils.GetTrinketSubAttrLevel(attrsData)
+  end)
+  binder:BindToVisible(self.ui.Image_Rec_Attr, function()
+    return self.strengthenModel:GetRecAttrTidMap()[attrsData.tid] == true
   end)
   binder:BindToRaw(function(_, to)
     local Image_Slider = self.ui.Image_Slider:GetComponent(typeof(CS.UnityEngine.UI.Slider))
@@ -103,8 +103,7 @@ function TrinketConversionEntry:BindEntry(binder, attrsData)
       end
     end
   end, function()
-    do return self.strengthenModel.IsConversionAttrLocked, self.strengthenModel end
-    return self.strengthenModel.IsConversionAttrLocked, self.strengthenModel, attrsData.uid
+    return self.strengthenModel:IsConversionAttrLocked(attrsData.uid)
   end)
   binder:BindToVisible(self.ui.UI_Common_Btn_Lock, function()
     return not self.isConversion

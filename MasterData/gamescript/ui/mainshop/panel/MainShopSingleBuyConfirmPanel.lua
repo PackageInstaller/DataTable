@@ -75,8 +75,7 @@ end
 
 function MainShopSingleBuyConfirmPanel:BindVisible()
   self.binder:BindToVisible(self.ui.Group_No_Money, function()
-    do return self.GetGroupNoMoneyVisiable end
-    return self.GetGroupNoMoneyVisiable, self
+    return self:GetGroupNoMoneyVisiable()
   end)
   self.binder:BindToVisible(self.ui.Group_Buy, function()
     local enoughMoney = self.cost <= ItemDataUtils.GetItemNum(self.viewData.itemId)
@@ -102,15 +101,13 @@ function MainShopSingleBuyConfirmPanel:BindVisible()
     if not self.viewData.shopItemData.tid then
       return false
     end
-    do return self.GetSellOutGroupVisiable end
-    return self.GetSellOutGroupVisiable, self
+    return self:GetSellOutGroupVisiable()
   end)
   self.binder:BindToVisible(self.ui.Group_NotUnlocked, function()
     if self:GetSellOutGroupVisiable() then
       return false
     end
-    do return MainShopDataUtils.GetShopItemLockedReason end
-    return MainShopDataUtils.GetShopItemLockedReason, self.viewData.shopItemData.tid
+    return MainShopDataUtils.GetShopItemLockedReason(self.viewData.shopItemData.tid)
   end)
   
   local function AddValue_Equal_MaxCnt()
@@ -176,8 +173,7 @@ function MainShopSingleBuyConfirmPanel:BindRaw()
     binder:SetText(self.ui.Text_SellOut, str)
   end, function()
     local tid = self.viewData.shopItemData.tid
-    do return MainShopDataUtils.GetShopItemLockedReason end
-    return MainShopDataUtils.GetShopItemLockedReason, tid
+    return MainShopDataUtils.GetShopItemLockedReason(tid)
   end)
   binder:SetText(self.ui.Text_NotUnlocked, LT.Text("MainShopSingleBuyConfirmPanel_Lock"))
 end
@@ -191,20 +187,16 @@ function MainShopSingleBuyConfirmPanel:GetSellOutContent()
   local sellout = self:IsSellOut()
   local owned = MainShopDataUtils.IsPlayerAvatarOwned(self.viewData.shopItemData)
   if lock then
-    do return LT.Text end
-    return LT.Text, "MainShopSingleBuyConfirmPanel_Lock", nil, nil, nil
+    return LT.Text("MainShopSingleBuyConfirmPanel_Lock")
   elseif ShopCfgUtils.IsLimitByMaxPotency(self.viewData) then
     local itemTid = self.viewData.shopItemData.itemList[1]
     local isAwakerChip = ItemDataUtils.IsAwakerChip(itemTid)
     local textKey = isAwakerChip and "MaxPotencyAwakerShopTips" or "MaxLevelWeaponShopTips"
-    do return LT.Text end
-    return LT.Text, textKey
+    return LT.Text(textKey)
   elseif sellout then
-    do return LT.Text end
-    return LT.Text, "MainShopSingleBuyConfirmPanel_SellOut", "MaxLevelWeaponShopTips", LT.Text, textKey
+    return LT.Text("MainShopSingleBuyConfirmPanel_SellOut")
   elseif owned then
-    do return LT.Text end
-    return LT.Text, "Owned", "MaxLevelWeaponShopTips", LT.Text, textKey
+    return LT.Text("Owned")
   end
   return ""
 end
@@ -275,12 +267,10 @@ function MainShopSingleBuyConfirmPanel:BindText()
     self.ui.Text_Group_Buy_Residue:SetActive(false)
   else
     binder:BindToText(self.ui.Text_Group_No_Money_Residue, function()
-      do return LT.Textf, "Shop_Buy_Str_BuyLimit" end
-      return LT.Textf, "Shop_Buy_Str_BuyLimit", self.remainCount.value
+      return LT.Textf("Shop_Buy_Str_BuyLimit", self.remainCount.value)
     end)
     binder:BindToText(self.ui.Text_Group_Buy_Residue, function()
-      do return LT.Textf, "Shop_Buy_Str_BuyLimit" end
-      return LT.Textf, "Shop_Buy_Str_BuyLimit", self.remainCount.value
+      return LT.Textf("Shop_Buy_Str_BuyLimit", self.remainCount.value)
     end)
   end
   local showOwnTxtTypeGroup = DT.GetOriginalConstant("ItemTipsNum")
@@ -297,37 +287,30 @@ function MainShopSingleBuyConfirmPanel:BindText()
     return cfg.Desc or ""
   end)
   binder:BindToText(self.ui.Text_Group_No_Money_Title, function()
-    do return LT.Text end
-    return LT.Text, "ShopExchangeQuantity"
+    return LT.Text("ShopExchangeQuantity")
   end)
   binder:BindToText(self.ui.Text_Group_Buy_Title, function()
-    do return LT.Text end
-    return LT.Text, "ShopExchangeQuantity"
+    return LT.Text("ShopExchangeQuantity")
   end)
   binder:BindToText(self.ui.Text_Min, function()
-    do return LT.Text end
-    return LT.Text, MINBUYCOUNT
+    return LT.Text(MINBUYCOUNT)
   end)
   binder:BindToText(self.ui.Text_Max, function()
-    do return LT.Text end
-    return LT.Text, self.maxBuyCount
+    return LT.Text(self.maxBuyCount)
   end)
   binder:BindToText(self.ui.Text_Item_Num, function()
     if 1 == self.viewData.shopItemData.num then
       return ""
     else
-      do return LT.Text, ItemNumUtils.GetStr(self.viewData.shopItemData.num) end
-      return LT.Text, ItemNumUtils.GetStr(self.viewData.shopItemData.num)
+      return LT.Text(ItemNumUtils.GetStr(self.viewData.shopItemData.num))
     end
   end)
   binder:BindToText(self.ui.Text_Quantity, function()
-    do return LT.Text end
-    return LT.Text, self.addNum.value
+    return LT.Text(self.addNum.value)
   end)
   binder:BindToText(self.ui.Text_Price, function()
     local cnt = self.addNum.value > 0 and self.addNum.value or 1
-    do return LT.Text end
-    return LT.Text, self.viewData.shopItemData.price * cnt
+    return LT.Text(self.viewData.shopItemData.price * cnt)
   end)
   binder:BindToTextColor(self.ui.Text_Price, function()
     local ret = CommonDefine.ColorType.Light
@@ -409,8 +392,7 @@ function MainShopSingleBuyConfirmPanel:_DoConfirmBuy(isJumpCheckWeaponLv)
     if buyItemid == energyItemId then
       local energyItemNum = PlayerDataUtils.GetEnergyRestoreNum(DataCenter.playerData.DRole.level)
       if energyItemNum > 0 then
-        do return GetEnergyCheckUtils.EnergyIsOverMax end
-        return GetEnergyCheckUtils.EnergyIsOverMax, energyItemNum
+        return GetEnergyCheckUtils.EnergyIsOverMax(energyItemNum)
       else
         return false
       end
@@ -509,8 +491,7 @@ function MainShopSingleBuyConfirmPanel:GetMaxBuyCount()
     buyMaxNum = math.min(buyMaxNum, DT.GetConstant("UnLockExtraSSRWeaponLv") + 1 - allRefineLevel)
   end
   local haveMoney = ItemDataUtils.GetItemNum(self.viewData.itemId)
-  do return math.min, (math.floor(haveMoney / price)) end
-  return math.min, math.floor(haveMoney / price), buyMaxNum, "UnLockExtraSSRWeaponLv"
+  return math.min(math.floor(haveMoney / price), buyMaxNum)
 end
 
 function MainShopSingleBuyConfirmPanel:BindCurrency()
@@ -520,15 +501,13 @@ end
 
 function MainShopSingleBuyConfirmPanel:_GetCommonShowStr()
   local tipCfg = DT.TipsType[10711]
-  do return LT.Text end
-  return LT.Text, tipCfg.Desc
+  return LT.Text(tipCfg.Desc)
 end
 
 function MainShopSingleBuyConfirmPanel:_GetSpecificItemNotEnoughShowStr()
   local shopCfgId = self.viewData.shopItemData.tid
   local shopItemCfg = shopCfgId and DT.Shop[shopCfgId] or {}
-  do return MainShopDataUtils.GetHaveSpecificItemLockStr end
-  return MainShopDataUtils.GetHaveSpecificItemLockStr, shopItemCfg
+  return MainShopDataUtils.GetHaveSpecificItemLockStr(shopItemCfg)
 end
 
 function MainShopSingleBuyConfirmPanel:BuyLimitCnt()

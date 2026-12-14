@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Lead = readonly({
   Lead_1_DefaultName = {
-    Text = "실타래베스터"
+    Text = "실베스터"
   },
   Lead_1_brotherorsister1 = {
     Text = "형(오빠)"

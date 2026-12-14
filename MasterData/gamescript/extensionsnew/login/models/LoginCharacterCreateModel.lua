@@ -19,8 +19,7 @@ function LoginCharacterCreateModel:GetNameLength()
   if type(inputstr) ~= "string" then
     return 0
   end
-  do return StrUtils.GetCharLen end
-  return StrUtils.GetCharLen, inputstr
+  return StrUtils.GetCharLen(inputstr)
 end
 
 function LoginCharacterCreateModel:GetNameStr()

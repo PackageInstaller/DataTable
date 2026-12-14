@@ -7,8 +7,7 @@ function string_buffer.new()
   local obj = {
     buf = {}
   }
-  do return setmetatable, obj end
-  return setmetatable, obj, string_buffer
+  return setmetatable(obj, string_buffer)
 end
 
 function string_buffer:append(rune)
@@ -16,13 +15,11 @@ function string_buffer:append(rune)
 end
 
 function string_buffer:to_string()
-  do return table.concat, self.buf end
-  return table.concat, self.buf, ""
+  return table.concat(self.buf, "")
 end
 
 function M.new_string_buffer()
-  do return end
-  return string_buffer.new, nil
+  return string_buffer.new()
 end
 
 local magic_chars = "^$()%.[]*+-?"
@@ -47,8 +44,7 @@ function M.truncate(str, max_length)
   end
   local fixed_max_length = math.ceil(max_length)
   if type(str) == "string" and fixed_max_length < #str then
-    do return string.sub, str, 1 end
-    return string.sub, str, 1, fixed_max_length
+    return string.sub(str, 1, fixed_max_length)
   end
   return str
 end

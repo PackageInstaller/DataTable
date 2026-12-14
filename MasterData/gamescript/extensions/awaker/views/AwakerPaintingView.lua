@@ -296,8 +296,7 @@ function AwakerPaintingView:_OnPaintingHorizontal(withAnim)
   end
   if withAnim then
     DOTween.To(function()
-      do return self._GetRotation end
-      return self._GetRotation, self
+      return self:_GetRotation()
     end, function(newV)
       TransformUtil.SetRotation(self.contentTf, 0, 0, newV)
     end, 0, OrientaionChangedDuration, self)

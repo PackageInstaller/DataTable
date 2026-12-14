@@ -14,18 +14,15 @@ function LimitTimeGiftItem:OnBind(binder)
   self:SetItems(self.taskId)
   self:SetShopItemAndPrice()
   binder:BindToVisible(self.ui.Btn_Buy, function()
-    do return self.IsShowBuyBtn end
-    return self.IsShowBuyBtn, self
+    return self:IsShowBuyBtn()
   end)
   binder:BindButtonClick(self.ui.Btn_Buy, System.fn(self, self.OnBtnBuy))
   binder:BindToVisible(self.ui.Btn_Recieve, function()
-    do return self.IsShowReceive end
-    return self.IsShowReceive, self
+    return self:IsShowReceive()
   end)
   binder:BindZ1Button(self.ui.Btn_Recieve, System.fn(self, self.OnBtnRecieve), System.fn(self, self.GetBtnRecieveState))
   binder:BindToVisible(self.ui.Image_Soldout, function()
-    do return self.IsSoldout end
-    return self.IsSoldout, self
+    return self:IsSoldout()
   end)
   binder:BindToRaw(function()
     binder:SetActive(self.ui.Image_Dark, TaskDataUtils.GetTaskPrice(self.taskId) == nil)
@@ -35,20 +32,16 @@ function LimitTimeGiftItem:OnBind(binder)
     binder:SetActive(self.ui.Bright_Bg, not self:IsSoldout())
     binder:SetActive(self.ui.Bright_Open, self:IsSoldout())
   end, function()
-    do return self.IsSoldout end
-    return self.IsSoldout, self
+    return self:IsSoldout()
   end)
   binder:BindToVisible(self.ui.Image_CurRecieve, function()
-    do return TaskDataUtils.TaskFinshAndGetedAward end
-    return TaskDataUtils.TaskFinshAndGetedAward, self.taskId
+    return TaskDataUtils.TaskFinshAndGetedAward(self.taskId)
   end)
   binder:BindToVisible(self.ui.Image_NextRecieve, function()
     if self.nextTaskId then
-      do return TaskDataUtils.TaskFinshAndGetedAward end
-      return TaskDataUtils.TaskFinshAndGetedAward, self.nextTaskId
+      return TaskDataUtils.TaskFinshAndGetedAward(self.nextTaskId)
     end
-    do return TaskDataUtils.TaskFinshAndGetedAward end
-    return TaskDataUtils.TaskFinshAndGetedAward, self.taskId
+    return TaskDataUtils.TaskFinshAndGetedAward(self.taskId)
   end)
 end
 
@@ -63,8 +56,7 @@ function LimitTimeGiftItem:IsShowBuyBtn()
 end
 
 function LimitTimeGiftItem:IsSoldout()
-  do return TaskDataUtils.TaskFinshAndGetedAward end
-  return TaskDataUtils.TaskFinshAndGetedAward, self.taskId
+  return TaskDataUtils.TaskFinshAndGetedAward(self.taskId)
 end
 
 function LimitTimeGiftItem:IsShowReceive()
@@ -95,8 +87,7 @@ function LimitTimeGiftItem:IsPreTaskCompleteAndGot()
   if not self.preTaskId then
     return true
   end
-  do return TaskDataUtils.TaskFinshAndGetedAward end
-  return TaskDataUtils.TaskFinshAndGetedAward, self.preTaskId
+  return TaskDataUtils.TaskFinshAndGetedAward(self.preTaskId)
 end
 
 function LimitTimeGiftItem:GetBtnRecieveState()

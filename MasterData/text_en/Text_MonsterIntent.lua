@@ -32,7 +32,7 @@ local Text_MonsterIntent = readonly({
   },
   ["MonsterIntent_怪物意图人面犬重攻击_Name"] = {Text = "Strike"},
   ["MonsterIntent_怪物意图人面犬重攻击_TipId"] = {
-    Text = "Will deal {s1} DMG to team."
+    Text = "Deals {s1} DMG to allies."
   },
   ["MonsterIntent_怪物意图削弱_Name"] = {Text = "Weaken"},
   ["MonsterIntent_怪物意图削弱_TipId"] = {
@@ -60,7 +60,7 @@ local Text_MonsterIntent = readonly({
   },
   ["MonsterIntent_怪物意图攻击_Name"] = {Text = "Strike"},
   ["MonsterIntent_怪物意图攻击_TipId"] = {
-    Text = "Will deal {s1} DMG to team."
+    Text = "Deals {s1} DMG to allies."
   },
   ["MonsterIntent_怪物意图攻击和削弱_Name"] = {
     Text = "Strike&Weaken"
@@ -108,9 +108,9 @@ local Text_MonsterIntent = readonly({
   },
   ["MonsterIntent_怪物意图重攻击_Name"] = {Text = "Strike"},
   ["MonsterIntent_怪物意图重攻击_TipId"] = {
-    Text = "Will deal {s1} DMG to team."
+    Text = "Deals {s1} DMG to allies."
   },
-  ["MonsterIntent_怪物意图防御_Name"] = {Text = "Defense"},
+  ["MonsterIntent_怪物意图防御_Name"] = {Text = "DEF"},
   ["MonsterIntent_怪物意图防御_TipId"] = {
     Text = "Enemy will gain Shield."
   },

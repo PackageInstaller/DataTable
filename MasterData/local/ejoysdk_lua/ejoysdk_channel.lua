@@ -21,19 +21,16 @@ end
 
 function Channel:push(...)
   local msg = C.pack(...)
-  do return C.push, self._out end
-  return C.push, self._out, msg
+  return C.push(self._out, msg)
 end
 
 function Channel:pop()
   local msg = C.pop(self._in)
-  do return C.unpack_remove end
-  return C.unpack_remove, msg
+  return C.unpack_remove(msg)
 end
 
 function Channel:pedding()
-  do return C.len end
-  return C.len, self._in
+  return C.len(self._in)
 end
 
 function Channel:get_entry()

@@ -31,8 +31,7 @@ function CommonillustrateView:_EstimateIsLarge()
 end
 
 function CommonillustrateView:_GetUIResCls()
-  do return UIManager.GetUIResObj end
-  return UIManager.GetUIResObj, self:_EstimateIsLarge() and PrefabLarge or self.uiResCls, self
+  return UIManager.GetUIResObj(self:_EstimateIsLarge() and PrefabLarge or self.uiResCls)
 end
 
 function CommonillustrateView:RegisterNotifications()

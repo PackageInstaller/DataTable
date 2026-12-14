@@ -77,6 +77,13 @@ local Text_Charge = readonly({
   Charge_140509_Name = {
     Text = "Triple Lucky Bag Warden hk"
   },
+  Charge_153709_Name = {
+    Text = "Special Potion Supply"
+  },
+  Charge_153710_Name = {
+    Text = "Formless One's Gift Card"
+  },
+  Charge_153711_Name = {Text = "Rose Scrip"},
   Charge_18362_Name = {
     Text = "Moonphase Vigil"
   },

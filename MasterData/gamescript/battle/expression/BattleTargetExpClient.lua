@@ -1,4 +1,35 @@
+local BP = bc.BattleProperty
 local BattleTargetExpClient, Super = System.NewClass("BattleTargetExpClient", BaseExpression)
+local MaxAwakerUpgradeLevel
+
+local function GetMaxAwakerUpgradeLevel()
+  if MaxAwakerUpgradeLevel then
+    return MaxAwakerUpgradeLevel
+  end
+  local max = 0
+  for k in pairs(DT.AwakerUpgrade or {}) do
+    if type(k) == "number" and k > max then
+      max = k
+    end
+  end
+  MaxAwakerUpgradeLevel = max
+  return max
+end
+
+local function GetAwakerUpgradeCfg(level)
+  if not level or level <= 0 then
+    return nil
+  end
+  local cfg = DT.AwakerUpgrade[level]
+  if cfg then
+    return cfg
+  end
+  local maxLevel = GetMaxAwakerUpgradeLevel()
+  if level > maxLevel and maxLevel > 0 then
+    return DT.AwakerUpgrade[maxLevel]
+  end
+  return nil
+end
 
 function BattleTargetExpClient:ctor(cmdParser, targets)
   Super.ctor(self)
@@ -21,8 +52,20 @@ end
 
 function BattleTargetExpClient:GetTarget()
   local targets = rawget(self, "targets")
-  do return self.NormalizeTarget, self end
-  return self.NormalizeTarget, self, targets[1]
+  return self:NormalizeTarget(targets[1])
+end
+
+function BattleTargetExpClient:GetTargetPropertyValue(target, propertyName)
+  if not target or not propertyName then
+    return 0
+  end
+  if target.GetProperty then
+    return target:GetProperty(propertyName) or 0
+  end
+  if target.attrs then
+    return target.attrs[propertyName] or 0
+  end
+  return 0
 end
 
 function BattleTargetExpClient:GetAttr(attrName)
@@ -32,8 +75,7 @@ function BattleTargetExpClient:GetAttr(attrName)
     if cmdOwner and self.cmdParser and self.cmdParser.GetAwaker then
       cmdOwner = self.cmdParser:GetAwaker(cmdOwner)
     end
-    do return BattleTargetExpClient, self.cmdParser end
-    return BattleTargetExpClient, self.cmdParser, {cmdOwner}, cmdOwner
+    return BattleTargetExpClient(self.cmdParser, {cmdOwner})
   end
   if not target then
     return 0
@@ -58,21 +100,22 @@ function BattleTargetExpClient:GetAttr(attrName)
       end
       return 0
     end
-    do return target.GetSchoolConfigId end
-    return target.GetSchoolConfigId, target, bc.BattleCamp.Camp1, {cmdOwner}, cmdOwner
+    return target:GetSchoolConfigId()
   end
   if "tentacle_dmg" == attrName and target.GetTentacleDmg then
-    do return target.GetTentacleDmg end
-    return target.GetTentacleDmg, target, bc.BattleCamp.Camp1, {cmdOwner}, cmdOwner
+    return target:GetTentacleDmg()
   end
-  local attrValue = 0
-  if target.GetProperty then
-    return target:GetProperty(attrName) or 0
+  if "AtkForce" == attrName then
+    local atk = self:GetTargetPropertyValue(target, BP.atk)
+    local atkPer = self:GetTargetPropertyValue(target, BP.atk_per)
+    return math.ceil(atk * (1 + atkPer / 100))
   end
-  if target.attrs then
-    return target.attrs[attrName] or 0
+  if "DefForce" == attrName then
+    local def = self:GetTargetPropertyValue(target, BP.def)
+    local defPer = self:GetTargetPropertyValue(target, BP.def_per)
+    return math.ceil(def * (1 + defPer / 100))
   end
-  return attrValue
+  return self:GetTargetPropertyValue(target, attrName)
 end
 
 function BattleTargetExpClient:GetBreakLevel()
@@ -106,6 +149,7 @@ function BattleTargetExpClient:GetStateLayer(stateId)
   local target = self:GetTarget()
   local layer = 0
   if target and type(target) == "table" then
+    local isPlayer = target.IsRoleType and target:IsRoleType(bc.RoleType.Player) or target.roleType == bc.RoleType.Player
     if bg.battleScene then
       local stateList = bg.battleDataCenter.stateData:GetStateListByOwner(target.uid or 0)
       for _, state in ipairs(stateList) do
@@ -114,8 +158,18 @@ function BattleTargetExpClient:GetStateLayer(stateId)
           break
         end
       end
+    elseif isPlayer then
+      if target.GetStateLayer then
+        layer = target:GetStateLayer(stateId)
+      else
+        layer = StateDataUtils.GetPlayerStateLayer(stateId)
+      end
     elseif WorldStageManager.Instance:IsInStage() then
-      layer = StateDataUtils.GetLayer(stateId)
+      if target.uid then
+        layer = StateDataUtils.GetLayerByOwner(stateId, target.uid)
+      else
+        layer = StateDataUtils.GetLayer(stateId)
+      end
     elseif target.uid then
       layer = StateDataUtils.GetLayerByOwner(stateId, target.uid)
     else
@@ -139,6 +193,7 @@ function BattleTargetExpClient:GetStateParam(stateId, index)
   if type(target) ~= "table" then
     return 0
   end
+  local isPlayer = target.IsRoleType and target:IsRoleType(bc.RoleType.Player) or target.roleType == bc.RoleType.Player
   if bg.battleScene then
     local stateList = bg.battleDataCenter.stateData:GetStateListByOwner(target.uid or 0)
     for _, state in ipairs(stateList) do
@@ -148,9 +203,11 @@ function BattleTargetExpClient:GetStateParam(stateId, index)
     end
     return 0
   end
+  if isPlayer then
+    return StateDataUtils.GetPlayerStateParam(stateId, index)
+  end
   if target.uid then
-    do return StateDataUtils.GetStateParamByOwner, stateId, index end
-    return StateDataUtils.GetStateParamByOwner, stateId, index, target.uid, ipairs(stateList)
+    return StateDataUtils.GetStateParamByOwner(stateId, index, target.uid)
   end
   for _, state in ipairs(DataCenter.stateData.stateList) do
     if state.stateId == stateId then
@@ -165,8 +222,8 @@ function BattleTargetExpClient:GetAwakerSkillMultiplier()
   if not target then
     return 0
   end
-  local DT = bg.DT
-  return DT.AwakerUpgrade[target.level].SkillMultiplier or 0
+  local cfg = GetAwakerUpgradeCfg(target.level)
+  return cfg and cfg.SkillMultiplier or 0
 end
 
 return BattleTargetExpClient

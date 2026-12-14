@@ -163,8 +163,7 @@ function ShowRewardView:_CreateRewardListView()
   self._rewardListView = self:CreateTableview(self.ui.ScrollView_Reward, function()
     return #self._displayRewards
   end, function(view, idx)
-    do return self._OnRewardCellAtIndex, self, view end
-    return self._OnRewardCellAtIndex, self, view, idx
+    return self:_OnRewardCellAtIndex(view, idx)
   end, nil, nil)
 end
 

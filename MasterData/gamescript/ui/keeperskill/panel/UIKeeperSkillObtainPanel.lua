@@ -32,16 +32,13 @@ function UIKeeperSkillObtainPanel:OnBind(binder)
     self:Close()
   end)
   binder:BindToImage(self.ui.Image_Crystal, function()
-    do return KeeperSkillUtils.GetDisplayImage end
-    return KeeperSkillUtils.GetDisplayImage, self.keeperSkillId
+    return KeeperSkillUtils.GetDisplayImage(self.keeperSkillId)
   end)
   self.binder:BindToText(self.ui.Text_Title, function()
-    do return KeeperSkillUtils.GetSkillName end
-    return KeeperSkillUtils.GetSkillName, self.keeperSkillId
+    return KeeperSkillUtils.GetSkillName(self.keeperSkillId)
   end)
   self.binder:BindToText(self.ui.Text_Desc_1, function()
-    do return KeeperSkillUtils.GetKeeperSkillDesc end
-    return KeeperSkillUtils.GetKeeperSkillDesc, self.keeperSkillId
+    return KeeperSkillUtils.GetKeeperSkillDesc(self.keeperSkillId)
   end, false, function()
     self.ui.Group_Keyword:SetActive(not self.ui.Group_Keyword.activeSelf)
     if self.ui.Group_Keyword.activeSelf and not self.KeyWordComp then
@@ -51,8 +48,7 @@ function UIKeeperSkillObtainPanel:OnBind(binder)
     end
   end)
   self.binder:BindToImage(self.ui.Image_Icon, function()
-    do return KeeperSkillUtils.GetSkillIcon end
-    return KeeperSkillUtils.GetSkillIcon, self.keeperSkillId
+    return KeeperSkillUtils.GetSkillIcon(self.keeperSkillId)
   end)
   self.binder:BindTimer(1, 0, nil, function()
     local height = StrUtils.SetPreferredHeight(self.ui.Text_Desc_1)

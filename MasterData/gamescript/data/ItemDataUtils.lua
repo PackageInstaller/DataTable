@@ -220,17 +220,33 @@ end
 
 function ItemDataUtils.SyncWeaponAutoRefine(items)
   local uid2levelMap = {}
-  for i, item in ipairs(items) do
+  local uid2attrsMap = {}
+  for _, item in ipairs(items) do
     if item.reason == REASON_WEAPON_AUTO_REFINE and item.targetUid then
+      local level = item.targetLevel or 0
       local preLevel = uid2levelMap[item.targetUid] or 0
-      uid2levelMap[item.targetUid] = math.max(preLevel, item.targetLevel or 0)
+      if level >= preLevel then
+        uid2levelMap[item.targetUid] = level
+        if type(item.attrs) == "table" and next(item.attrs) then
+          uid2attrsMap[item.targetUid] = item.attrs
+        end
+      end
     end
   end
+  local notifyMap = {}
   for uid, level in pairs(uid2levelMap) do
     local itemData = ItemDataUtils.GetItemByUid(uid)
     if itemData then
       itemData.level = level
+      local attrs = uid2attrsMap[uid]
+      if attrs then
+        itemData.attrs = table.deepclone(attrs)
+      end
+      notifyMap[uid] = itemData.tid
     end
+  end
+  for uid, tid in pairs(notifyMap) do
+    GlobalDispatcher:Dispatch(NotifyId.OnBagItemDataChanged, uid, tid)
   end
 end
 
@@ -353,8 +369,7 @@ end
 function ItemDataUtils.GetBagItemByTid(tid)
   local uids = ItemDataUtils.GetItemUidMap(tid)
   if table.next(uids or {}) then
-    do return ItemDataUtils.GetItemByUid, table.next(uids) end
-    return ItemDataUtils.GetItemByUid, table.next(uids)
+    return ItemDataUtils.GetItemByUid(table.next(uids))
   end
 end
 
@@ -380,20 +395,30 @@ function ItemDataUtils.GetBagItemNum(tid)
 end
 
 function ItemDataUtils.GetItemNum(tid, excludeBound)
+  if not tid then
+    return 0
+  end
   if bg.IsInBattle() and not bg.isReplay and tid == RevivalItemIdTid then
-    do return math.max, (bg.battleRender.lives or 1) - 1 end
-    return math.max, (bg.battleRender.lives or 1) - 1, 0
+    return math.max((bg.battleRender.lives or 1) - 1, 0)
   end
-  if not excludeBound and ItemDataUtils.IsPayMoneyType(tid) then
-    do return end
-    return ItemDataUtils.GetPayMoneyTotalNum, tid, 0
+  if not excludeBound then
+    if ItemDataUtils.IsPayMoneyType(tid) then
+      return ItemDataUtils.GetPayMoneyTotalNum()
+    end
+    local itemCfg = ItemDataUtils.GetItemConfig(tid)
+    if itemCfg and itemCfg.Type == ItemType.Weapon then
+      return ItemDataUtils.GetWeaponAllRefineLevelByTid(tid)
+    end
   end
-  do return ItemDispatchManager.Instance.GetItemCount, ItemDispatchManager.Instance end
-  return ItemDispatchManager.Instance.GetItemCount, ItemDispatchManager.Instance, tid
+  return ItemDispatchManager.Instance:GetItemCount(tid)
 end
 
 function ItemDataUtils.IsPayMoneyType(tid)
   return tid == CommonDefine.CurrencyType.PayMoney
+end
+
+function ItemDataUtils.IsPayMoneyOrFreePayMoneyType(tid)
+  return tid == CommonDefine.CurrencyType.PayMoney or tid == CommonDefine.CurrencyType.FreePayMoney
 end
 
 function ItemDataUtils.GetPayMoneyTotalNum()
@@ -522,8 +547,7 @@ function ItemDataUtils.IsMaxLevelSSRWeapon(uid)
   if weaponData.level < UnLockExtraSSRWeaponLv then
     return false
   end
-  do return ItemDataUtils.IsSSRWeaponByUid end
-  return ItemDataUtils.IsSSRWeaponByUid, uid
+  return ItemDataUtils.IsSSRWeaponByUid(uid)
 end
 
 function ItemDataUtils.GetWeaponAllRefineLevelByTid(tid)
@@ -569,24 +593,20 @@ function ItemDataUtils.GetItemByTid(tid)
   if tid <= 0 then
     return nil
   end
-  do return ItemDispatchManager.Instance.GetItemByTid, ItemDispatchManager.Instance end
-  return ItemDispatchManager.Instance.GetItemByTid, ItemDispatchManager.Instance, tid
+  return ItemDispatchManager.Instance:GetItemByTid(tid)
 end
 
 function ItemDataUtils.GetItemName(itemId)
-  do return ItemDispatchManager.Instance.GetItemName, ItemDispatchManager.Instance end
-  return ItemDispatchManager.Instance.GetItemName, ItemDispatchManager.Instance, itemId
+  return ItemDispatchManager.Instance:GetItemName(itemId)
 end
 
 function ItemDataUtils.GetReviveItemName()
   local reviveItemId = DT.GetConstant("RevivalItemId")
-  do return ItemDataUtils.GetItemName end
-  return ItemDataUtils.GetItemName, reviveItemId
+  return ItemDataUtils.GetItemName(reviveItemId)
 end
 
 function ItemDataUtils.GetRichItemName(itemId, appendStr, isUnderLine)
-  do return ItemDispatchManager.Instance.GetRichItemName, ItemDispatchManager.Instance, itemId, appendStr end
-  return ItemDispatchManager.Instance.GetRichItemName, ItemDispatchManager.Instance, itemId, appendStr, isUnderLine
+  return ItemDispatchManager.Instance:GetRichItemName(itemId, appendStr, isUnderLine)
 end
 
 function ItemDataUtils.OnClickItemUse(uid)
@@ -693,8 +713,7 @@ function ItemDataUtils.AddShowRewards(rewards)
     local isExtraItemA = a.extraOrigin and 1 or 0
     local isExtraItemB = b.extraOrigin and 1 or 0
     if isExtraItemA == isExtraItemB then
-      do return ItemDataUtils.CommonItemSortFunc, a end
-      return ItemDataUtils.CommonItemSortFunc, a, b
+      return ItemDataUtils.CommonItemSortFunc(a, b)
     end
     return isExtraItemA < isExtraItemB
   end
@@ -1247,8 +1266,7 @@ function ItemDataUtils.GetKeeperSkillName(tid)
   local config = ItemDataUtils.GetItemConfig(tid)
   local skillId = config.SpParam and config.SpParam[1]
   skillId = skillId or config.PVPSkill and config.PVPSkill[1]
-  do return KeeperSkillUtils.GetSkillName end
-  return KeeperSkillUtils.GetSkillName, skillId
+  return KeeperSkillUtils.GetSkillName(skillId)
 end
 
 function ItemDataUtils.GetKeeperSkillDesc(tid)
@@ -1355,11 +1373,9 @@ end
 
 function ItemDataUtils.GetItemLevel(uid, type)
   if type == CommonDefine.ItemType.Weapon then
-    do return ItemDataUtils.GetWeaponLevel end
-    return ItemDataUtils.GetWeaponLevel, uid
+    return ItemDataUtils.GetWeaponLevel(uid)
   elseif type == CommonDefine.ItemType.Trinket then
-    do return ItemDataUtils.GetTrinketLevel end
-    return ItemDataUtils.GetTrinketLevel, uid
+    return ItemDataUtils.GetTrinketLevel(uid)
   end
   return 0
 end
@@ -1408,8 +1424,7 @@ function ItemDataUtils.GetWeaponAttrName(tid)
   end
   local attrId = config.SpParam[1]
   local attrConfig = DT.ActorAttrType[attrId]
-  do return LT.Text end
-  return LT.Text, attrConfig.Text
+  return LT.Text(attrConfig.Text)
 end
 
 function ItemDataUtils.GetWeaponAttrValue(tid)
@@ -1622,10 +1637,12 @@ function ItemDataUtils.GetAwakerTidByItemTid(tid)
     return
   end
   local config = ItemDataUtils.GetItemConfig(tid)
-  assert(nil ~= config, "config is nil:" .. tid)
+  if not config then
+    Logger.Warn("ItemDataUtils.GetAwakerTidByItemTid config is nil, tid=" .. tostring(tid))
+    return
+  end
   if config.Type == CommonDefine.ItemType.SkinItem then
-    do return AwakerSkinUtils.GetAwakerTidBySkin end
-    return AwakerSkinUtils.GetAwakerTidBySkin, tid, "config is nil:" .. tid, tid
+    return AwakerSkinUtils.GetAwakerTidBySkin(tid)
   end
   if config.Type ~= CommonDefine.ItemType.AwakerItem and config.SubType ~= CommonDefine.ItemSubType.AwakerChip then
     return
@@ -1635,7 +1652,10 @@ end
 
 function ItemDataUtils.GetTrinketInfoByItemTid(tid)
   local config = ItemDataUtils.GetItemConfig(tid)
-  assert(nil ~= config, "config is nil:" .. tid)
+  if not config then
+    Logger.Warn("ItemDataUtils.GetTrinketInfoByItemTid config is nil, tid=" .. tostring(tid))
+    return
+  end
   if config.Type ~= CommonDefine.ItemType.Trinket then
     return
   end
@@ -1675,14 +1695,12 @@ end
 
 function ItemDataUtils.GetItemDesc(itemTid)
   itemTid = ItemDataUtils.GetGenderDifferenceRealItem(itemTid)
-  do return ItemDispatchManager.Instance.GetItemDesc, ItemDispatchManager.Instance end
-  return ItemDispatchManager.Instance.GetItemDesc, ItemDispatchManager.Instance, itemTid
+  return ItemDispatchManager.Instance:GetItemDesc(itemTid)
 end
 
 function ItemDataUtils.GetItemIcon(itemTid)
   itemTid = ItemDataUtils.GetGenderDifferenceRealItem(itemTid)
-  do return ItemDispatchManager.Instance.GetItemIcon, ItemDispatchManager.Instance end
-  return ItemDispatchManager.Instance.GetItemIcon, ItemDispatchManager.Instance, itemTid
+  return ItemDispatchManager.Instance:GetItemIcon(itemTid)
 end
 
 function ItemDataUtils.GetAvatarIcon(itemTid)
@@ -1692,8 +1710,7 @@ function ItemDataUtils.GetAvatarIcon(itemTid)
       itemTid = replacementTid
     end
   end
-  do return ItemDispatchManager.Instance.GetItemIcon, ItemDispatchManager.Instance end
-  return ItemDispatchManager.Instance.GetItemIcon, ItemDispatchManager.Instance, itemTid
+  return ItemDispatchManager.Instance:GetItemIcon(itemTid)
 end
 
 local Gender2ParamIdxMap = {
@@ -1715,13 +1732,12 @@ function ItemDataUtils.GetItemNumText(needNum, currNum)
   if not needNum or not currNum then
     return ""
   end
-  local currNumText = currNum
+  local currNumText = UICurrencyUtils.FormatTradeNum(currNum)
   local notEnough = currNum < needNum
   if notEnough then
-    currNumText = string.format("<Color4:%d>", currNum)
+    currNumText = string.format("<Color4:%s>", currNumText)
   end
-  do return string.format, "%s/%s", currNumText end
-  return string.format, "%s/%s", currNumText, needNum
+  return string.format("%s/%s", currNumText, UICurrencyUtils.FormatTradeNum(needNum))
 end
 
 function ItemDataUtils.GetItemSubTypeName(tid)
@@ -1746,13 +1762,11 @@ function ItemDataUtils.GetItemTypeByUid(uid)
   if not tid then
     return nil
   end
-  do return ItemDataUtils.GetItemType end
-  return ItemDataUtils.GetItemType, tid
+  return ItemDataUtils.GetItemType(tid)
 end
 
 function ItemDataUtils.GetQuality(tid)
-  do return ItemDataUtils.GetItemConfigByField, "Quality" end
-  return ItemDataUtils.GetItemConfigByField, "Quality", tid
+  return ItemDataUtils.GetItemConfigByField("Quality", tid)
 end
 
 function ItemDataUtils.GetQualitySortValue(tid)
@@ -1809,8 +1823,8 @@ function ItemDataUtils.GetAwakerChipRemainOwnedNum(tid)
     return 0
   end
   local awakerChipTid
-  if itemSubType == ItemSubType.AwakerChip then
-    awakerChipTid = itemTid
+  if itemCfg.SubType == ItemSubType.AwakerChip then
+    awakerChipTid = tid
   else
     awakerChipTid = DT.AwakerConfig[awakerTid].AwakerSpecialItem
   end
@@ -1818,8 +1832,7 @@ function ItemDataUtils.GetAwakerChipRemainOwnedNum(tid)
   local awakerChipNum = ItemDataUtils.GetItemNum(awakerChipTid)
   local awakerPotencyLevel = awakerData and AwakerDataUtils.GetAwakerPotencyIndex(awakerTid, awakerData.potency) or 0
   local chipMaxOwnedNum = DT.GetConstant("AwakerChipMaxOwnedNum")
-  do return math.max, chipMaxOwnedNum - (awakerChipNum + awakerPotencyLevel) end
-  return math.max, chipMaxOwnedNum - (awakerChipNum + awakerPotencyLevel), 0
+  return math.max(chipMaxOwnedNum - (awakerChipNum + awakerPotencyLevel), 0)
 end
 
 function ItemDataUtils.IsItemsForChoose(tid)
@@ -1853,7 +1866,7 @@ function ItemDataUtils.GetWeaponCountInfo()
   local cnt = 0
   for _, item in pairs(DT.Item) do
     if item.Type == CommonDefine.ItemType.Weapon then
-      local num = ItemDataUtils.GetItemNum(item.ID)
+      local num = ItemDataUtils.GetItemNum(item.ID, true)
       info[item.ID] = num
       cnt = cnt + num
     end
@@ -1864,11 +1877,9 @@ end
 function ItemDataUtils.GetWeaponOwnedDisplayText(tid)
   local refineSum = ItemDataUtils.GetWeaponAllRefineLevelByTid(tid)
   if refineSum <= 0 then
-    do return LT.Text end
-    return LT.Text, "NotOwned", nil
+    return LT.Text("NotOwned")
   end
-  do return LT.Textf, "OwnedCount" end
-  return LT.Textf, "OwnedCount", refineSum
+  return LT.Textf("OwnedCount", refineSum)
 end
 
 function ItemDataUtils.GetTrinketCount()
@@ -1880,7 +1891,8 @@ function ItemDataUtils.GetTrinketCount()
   for _, v in pairs(targetDataGroup) do
     if v then
       local config = DT.Item[v.tid]
-      if config.Type == ItemType.Trinket then
+      if config.Type ~= ItemType.Trinket or AwakerDataUtils.IsTrinketBoundByAnyAwaker(v.uid) then
+      else
         local item = ItemDataUtils.GetItemByUid(v.uid)
         if item then
           cnt = cnt + item.num
@@ -2069,8 +2081,7 @@ function ItemDataUtils.IsPlayerHasKeeperSkill(skillId)
     if nil == itemId or not table.contains(DT.Skill[skillId].Type, "Card_KeeperSkill") then
       return
     end
-    do return ItemDataUtils.GetItemByTid end
-    return ItemDataUtils.GetItemByTid, itemId, "Card_KeeperSkill"
+    return ItemDataUtils.GetItemByTid(itemId)
   end
 end
 
@@ -2105,8 +2116,7 @@ end
 
 function ItemDataUtils.GetStageGroupUnlockItemName()
   local unlockItemTid = DT.GetConstant("KeysItemIndex")
-  do return ItemDataUtils.GetItemName end
-  return ItemDataUtils.GetItemName, unlockItemTid
+  return ItemDataUtils.GetItemName(unlockItemTid)
 end
 
 function ItemDataUtils.GetWeaponQualityLarge(weaponUid)
@@ -2128,15 +2138,12 @@ function ItemDataUtils.GetWeaponSecondaryAttr(weaponUid)
   if weaponUid and 0 ~= weaponUid then
     local weapon = ItemDataUtils.GetItemByUid(weaponUid)
     if weapon then
-      do return ItemDataUtils.GetWeaponSecAttr end
-      return ItemDataUtils.GetWeaponSecAttr, weapon
+      return ItemDataUtils.GetWeaponSecAttr(weapon)
     else
-      do return ItemDataUtils.GetWeaponSecAttr end
-      return ItemDataUtils.GetWeaponSecAttr, {}
+      return ItemDataUtils.GetWeaponSecAttr({})
     end
   else
-    do return ItemDataUtils.GetWeaponSecAttr end
-    return ItemDataUtils.GetWeaponSecAttr, {}, {}
+    return ItemDataUtils.GetWeaponSecAttr({})
   end
 end
 
@@ -2147,8 +2154,7 @@ function ItemDataUtils.GetLockTips(slotType)
   elseif slotType == CommonDefine.WeaponSlotType.Secondary then
     tips = PlayerDataUtils.GetFeatureLogicUnlockTips(CommonDefine.FeatureId.SecondaryWeapon, 0)
   end
-  do return LT.Text end
-  return LT.Text, tips, 0
+  return LT.Text(tips)
 end
 
 local commonSummonItemTid = DT.GetConstant("CommonSummonItemTid")

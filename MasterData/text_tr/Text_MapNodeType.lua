@@ -41,6 +41,12 @@ local Text_MapNodeType = readonly({
   MapNodeType_149067_Name = {
     Text = "Gökyüzü Serabi"
   },
+  MapNodeType_151501_Desc = {
+    Text = "Gümüş Anahtar seni buraya kadar getirdi. Bu yerde var olanla birlikte titreş."
+  },
+  MapNodeType_151501_Name = {
+    Text = "Gökyüzü Serabi"
+  },
   MapNodeType_18391_Desc = {
     Text = "Tehlike mi fırsat mı, seçim senin."
   },
@@ -62,7 +68,9 @@ local Text_MapNodeType = readonly({
   MapNodeType_18395_Desc = {
     Text = "Bir karşılaşma, bir kriz ya da bir hafıza."
   },
-  MapNodeType_18395_Name = {Text = "Hikâye"},
+  MapNodeType_18395_Name = {
+    Text = "Olay Örgüsü"
+  },
   MapNodeType_18396_Desc = {
     Text = "Sonunda, en güçlü düşman. Bu soruşturmayı sonlandırmak için onu alt et."
   },
@@ -78,7 +86,9 @@ local Text_MapNodeType = readonly({
   MapNodeType_18398_Desc = {
     Text = "Tetiklendiğinde Mythag Üniversitesi’nden yardım al, HP’yi yenile."
   },
-  MapNodeType_18398_Name = {Text = "Kavşak"},
+  MapNodeType_18398_Name = {
+    Text = "Temas Noktası"
+  },
   MapNodeType_18399_Desc = {
     Text = "Gümüş Anahtar seni buraya kadar getirdi. Bu yerde var olanla birlikte titreş."
   },
@@ -131,7 +141,7 @@ local Text_MapNodeType = readonly({
     Text = "Dengesiz bir Tek Yönlü Geçit; içine girildiğinde, çıkıştan Dönüş yoktur."
   },
   MapNodeType_18408_Name = {
-    Text = "Tek Yönlü Geçit"
+    Text = "Tek Yönlü Yol"
   },
   MapNodeType_18409_Desc = {
     Text = "Test Kristal Küre"
@@ -158,7 +168,9 @@ local Text_MapNodeType = readonly({
   MapNodeType_18413_Desc = {
     Text = "Mythag Üniversitesi'nden yardım almak için tetikle: Can yenile veya bir Uyandıran'ı Uyandır."
   },
-  MapNodeType_18413_Name = {Text = "Kavşak"},
+  MapNodeType_18413_Name = {
+    Text = "Temas Noktası"
+  },
   MapNodeType_18414_Desc = {
     Text = "Kara Mühürlerini alıp karşılığında sana güç sunan esrarengiz bir varlığın bulunduğu D-İzi Mağazası'na gir."
   },
@@ -237,7 +249,7 @@ local Text_MapNodeType = readonly({
     Text = "Gümüş Anahtar seni buraya kadar getirdi. Bu yerde var olanla birlikte titreş."
   },
   MapNodeType_18429_Name = {
-    Text = "İyi Niyetin Hediyesi"
+    Text = "Nezaket Hediyesi"
   },
   MapNodeType_18430_Desc = {
     Text = "Özel dükkân düğümünü test et. Bunu görüyorsan resmî bir aşamada değilsin."
@@ -263,18 +275,20 @@ local Text_MapNodeType = readonly({
     Text = "Gümüş Anahtar seni buraya kadar getirdi. Bu yerde var olanla birlikte titreş."
   },
   MapNodeType_35056_Name = {
-    Text = "Producer's Myth"
+    Text = "Yapımcının Efsanesi"
   },
   MapNodeType_35889_Desc = {
     Text = "Gümüş Anahtar seni buraya kadar getirdi. Bu yerde var olanla birlikte titreş."
   },
   MapNodeType_35889_Name = {
-    Text = "Solgun Yelkenler"
+    Text = "Saf Beyaz Yelkenler"
   },
   MapNodeType_37987_Desc = {
     Text = "Gümüş Anahtar seni buraya kadar getirdi. Bu yerde var olanla birlikte titreş."
   },
-  MapNodeType_37987_Name = {Text = "Vekil Kodu"},
+  MapNodeType_37987_Name = {
+    Text = "Gizli Tarikat"
+  },
   MapNodeType_38711_Desc = {
     Text = "Kara Mühürlerini alıp karşılığında sana güç sunan esrarengiz bir varlığın bulunduğu D-İzi Mağazası'na gir."
   },
@@ -365,7 +379,7 @@ local Text_MapNodeType = readonly({
     Text = "Her türlü engelden yoksun bu bölge, Komite’nin gözetimine bütünüyle açıktır."
   },
   MapNodeType_57740_Name = {
-    Text = "Gözetleme Noktası"
+    Text = "Gözetim Noktası"
   },
   MapNodeType_57741_Desc = {
     Text = "Komite’nin muhafızları gevşek; belki de bu, kullanılabilir bir yol olabilir?"
@@ -377,7 +391,7 @@ local Text_MapNodeType = readonly({
     Text = "Juliette'in infazcıları tükenmek bilmiyor. Bir başka Komite Ajanı timi yolunu kesiyor."
   },
   MapNodeType_57742_Name = {
-    Text = "Komite'nin Ajanı"
+    Text = "Komite Ajanları"
   },
   MapNodeType_59662_Desc = {
     Text = "Gümüş Anahtar seni buraya kadar getirdi. Bu yerde var olanla birlikte titreş."

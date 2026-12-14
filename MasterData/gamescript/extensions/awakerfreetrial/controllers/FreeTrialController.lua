@@ -19,8 +19,7 @@ function FreeTrialController:GetSchoolGoupsData()
 end
 
 function FreeTrialController:GetAwakerByStageId(stageId)
-  do return CopyDataUtils.GetAwakerByStageId end
-  return CopyDataUtils.GetAwakerByStageId, stageId
+  return CopyDataUtils.GetAwakerByStageId(stageId)
 end
 
 function FreeTrialController:GetPrizeList(stageId)
@@ -110,8 +109,7 @@ function FreeTrialController:TrialStageHasAward(stageId)
   if not unlocked then
     return false
   end
-  do return RedPointDataUtils.TrialStageHasAward end
-  return RedPointDataUtils.TrialStageHasAward, stageId
+  return RedPointDataUtils.TrialStageHasAward(stageId)
 end
 
 function FreeTrialController:HasAwardInStageIdList(stageIdList)

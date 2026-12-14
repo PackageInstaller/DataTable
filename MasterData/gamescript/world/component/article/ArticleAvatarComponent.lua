@@ -27,8 +27,7 @@ function ArticleAvatarComponent:GetTriggerGameObject()
 end
 
 function ArticleAvatarComponent:FindGameObject(name)
-  do return UIRootMgr.FindChild, self.transform end
-  return UIRootMgr.FindChild, self.transform, name
+  return UIRootMgr.FindChild(self.transform, name)
 end
 
 function ArticleAvatarComponent:OnDestroy()

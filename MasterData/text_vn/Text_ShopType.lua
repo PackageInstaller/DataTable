@@ -27,8 +27,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "Bàn Tế Lễ Đấu Trường"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "Túi Của Thương Nhân Du Hành"
+  },
+  ShopType_152467_ShopName = {
     Text = "Văn bản tạm thời"
+  },
+  ShopType_153909_ShopName = {
+    Text = "Bàn Tế Lễ Đấu Trường"
   },
   ShopType_18651_ShopName = {
     Text = "Đổi Dung Châu"

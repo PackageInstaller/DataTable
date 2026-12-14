@@ -3,19 +3,7 @@ local table = _ENV.table
 local string = _ENV.string
 local RectTransform = CS.UnityEngine.RectTransform
 local Vector2 = CS.UnityEngine.Vector2
-local TYPEOF_ScrollRect = typeof(CS.UnityEngine.UI.ScrollRect)
 local TYPEOF_TMP_Text = typeof(CS.TMPro.TMP_Text)
-local TYPEOF_UITableview = typeof(CS.UITableview)
-local TYPEOF_UITableGrid = typeof(CS.UITableGrid)
-local TYPEOF_CircularScrollView = typeof(CS.UICircularScrollView.CircularScrollView)
-local TYPEOF_GridLayoutGroup = typeof(CS.UnityEngine.UI.GridLayoutGroup)
-local TYPEOF_VerticalLayoutGroup = typeof(CS.UnityEngine.UI.VerticalLayoutGroup)
-local TYPEOF_HorizontalLayoutGroup = typeof(CS.UnityEngine.UI.HorizontalLayoutGroup)
-local GridConstraint = CS.UnityEngine.UI.GridLayoutGroup.Constraint
-local CircularFadeInAnimType = CS.UICircularScrollView.FadeInAnimType
-local TableFadeInAnimType = CS.UITableview.FadeInAnimType
-local TopLeftAnchor = Vector2(0, 1)
-local BottomLeftAnchor = Vector2(0, 0)
 local UIUtils = System.NewClass("UIUtils")
 
 local function SubStringGetByteCount(str, index)
@@ -125,11 +113,9 @@ local function SubStringUTF8(str, startIndex, endIndex)
     endIndex = SubStringGetTotalIndex(str) + endIndex + 1
   end
   if nil == endIndex then
-    do return string.sub, str, SubStringGetTrueIndex(str, startIndex) end
-    return string.sub, str, SubStringGetTrueIndex(str, startIndex)
+    return string.sub(str, SubStringGetTrueIndex(str, startIndex))
   else
-    do return string.sub, str, (SubStringGetTrueIndex(str, startIndex)) end
-    return string.sub, str, SubStringGetTrueIndex(str, startIndex), SubStringGetTrueIndex(str, endIndex + 1) - 1, str, endIndex + 1
+    return string.sub(str, SubStringGetTrueIndex(str, startIndex), SubStringGetTrueIndex(str, endIndex + 1) - 1)
   end
 end
 
@@ -163,8 +149,7 @@ function UIUtils.GetRootPosition(parentNode)
   local localPos = CS.Framework.UIUtilTool.ConvertUIWorldPosToLocalPos(parentNodePos, CS.UnityEngine.GameObject.Find("UIRoot").transform, require("Managers.CameraManager"):GetUICamera())
   local rootSize = parentTf.sizeDelta
   local Pivot = parentTf.pivot
-  do return CS.UnityEngine.Vector2, localPos.x - Pivot.x * rootSize.x end
-  return CS.UnityEngine.Vector2, localPos.x - Pivot.x * rootSize.x, localPos.y + (1 - Pivot.y) * rootSize.y, (1 - Pivot.y) * rootSize.y, rootSize.y
+  return CS.UnityEngine.Vector2(localPos.x - Pivot.x * rootSize.x, localPos.y + (1 - Pivot.y) * rootSize.y)
 end
 
 function UIUtils.RemoveCloneName(go)
@@ -253,133 +238,6 @@ function UIUtils.SetWeaponStar(binder, fourStarGameObjs, level)
   binder:SetText(star4UI.Text_Attribute, level >= 3 and level - 3 or "")
 end
 
-function UIUtils.ReplaceCircularListWithTable(scrollViewGo, dequeueCellGo)
-  if IsNil(scrollViewGo) then
-    return nil
-  end
-  local circularScrollView = scrollViewGo:GetComponent(TYPEOF_CircularScrollView)
-  if not circularScrollView or IsNil(circularScrollView.itemGameObject) then
-    return nil
-  end
-  local cellTemplate = circularScrollView.itemGameObject
-  circularScrollView:RecycleObjs()
-  circularScrollView:ResetCallback()
-  circularScrollView.enabled = false
-  local scrollRect = scrollViewGo:GetComponent(TYPEOF_ScrollRect)
-  if scrollRect then
-    scrollRect.onValueChanged:RemoveAllListeners()
-    scrollRect.enabled = true
-  end
-  local anchor = scrollRect and scrollRect.horizontal and BottomLeftAnchor or TopLeftAnchor
-  local cellRect = cellTemplate:GetComponent(typeof(RectTransform))
-  if cellRect then
-    cellRect.anchorMin = anchor
-    cellRect.anchorMax = anchor
-    cellRect.pivot = anchor
-  end
-  local dequeueCellRect
-  if dequeueCellGo and not IsNil(dequeueCellGo) then
-    dequeueCellRect = dequeueCellGo:GetComponent(typeof(RectTransform))
-    if dequeueCellRect then
-      dequeueCellRect.anchorMin = anchor
-      dequeueCellRect.anchorMax = anchor
-      dequeueCellRect.pivot = anchor
-    end
-  end
-  local content = scrollRect and scrollRect.content
-  if content then
-    local contentWidth = content.rect.width
-    local contentHeight = content.rect.height
-    content.anchorMin = anchor
-    content.anchorMax = anchor
-    content.pivot = anchor
-    content.sizeDelta = Vector2(contentWidth, contentHeight)
-    content.anchoredPosition = Vector2.zero
-  end
-  local gridLayout = content and content:GetComponent(TYPEOF_GridLayoutGroup)
-  if gridLayout then
-    local itemWidth = gridLayout.cellSize.x
-    local itemHeight = gridLayout.cellSize.y
-    local spacingX = gridLayout.spacing.x
-    local spacingY = gridLayout.spacing.y
-    local colNum = math.floor(scrollViewGo.transform.rect.width / (itemWidth + spacingX))
-    if gridLayout.constraint == GridConstraint.FixedColumnCount then
-      colNum = gridLayout.constraintCount
-    elseif scrollViewGo.transform.rect.width >= itemWidth * (colNum + 1) + spacingX * colNum then
-      colNum = colNum + 1
-    end
-    if colNum < 1 then
-      colNum = 1
-    end
-    local tableGrid = scrollViewGo:GetComponent(TYPEOF_UITableGrid) or AddComponentOnce(scrollViewGo, TYPEOF_UITableGrid)
-    tableGrid.gridWidth = itemWidth
-    tableGrid.gridHeight = itemHeight
-    tableGrid.numRowsOrCols = colNum
-    tableGrid.cellSpacing = Vector2(spacingX, spacingY)
-    tableGrid.cellOffset = Vector2(gridLayout.padding.left, 0)
-    tableGrid.forceAnchorPoint = false
-    tableGrid.useAnchorPosition = true
-    gridLayout.enabled = false
-  else
-    local tableView = scrollViewGo:GetComponent(TYPEOF_UITableview) or AddComponentOnce(scrollViewGo, TYPEOF_UITableview)
-    tableView.forceAnchorPoint = false
-    tableView.useAnchorPosition = true
-    if content then
-      local vlg = content:GetComponent(TYPEOF_VerticalLayoutGroup)
-      if vlg then
-        tableView.cellSpacing = Vector2(0, vlg.spacing or 0)
-        tableView.cellOffset = Vector2(vlg.padding and vlg.padding.left or 0, vlg.padding and vlg.padding.top or 0)
-        vlg.enabled = false
-      end
-      local hlg = content:GetComponent(TYPEOF_HorizontalLayoutGroup)
-      if hlg then
-        if not vlg then
-          tableView.cellSpacing = Vector2(hlg.spacing or 0, 0)
-          local padTop = hlg.padding and hlg.padding.top or 0
-          local cellHeightRect = dequeueCellRect or cellRect
-          local offsetY = 0
-          if cellHeightRect then
-            offsetY = content.sizeDelta.y - cellHeightRect.sizeDelta.y - padTop
-            if offsetY < 0 then
-              offsetY = 0
-            end
-          end
-          tableView.cellOffset = Vector2(hlg.padding and hlg.padding.left or 0, offsetY)
-        end
-        hlg.enabled = false
-      end
-    end
-    if circularScrollView.fadeInAnimName and circularScrollView.fadeInAnimName ~= "" then
-      tableView.fadeInAnimName = circularScrollView.fadeInAnimName
-      if circularScrollView.fadeInAnimType == CircularFadeInAnimType.NotFixed then
-        tableView.fadeInAnimType = TableFadeInAnimType.NotFixed
-      else
-        tableView.fadeInAnimType = TableFadeInAnimType.Fixed
-      end
-      tableView.fadeInInterval = circularScrollView.fadeInInterval
-      if circularScrollView.fadeInIntervalArr then
-        tableView.fadeInIntervalArr = circularScrollView.fadeInIntervalArr
-      end
-    end
-  end
-  return cellTemplate
-end
-
-function UIUtils.DestroyRuntimeTableComponent(scrollViewGo)
-  if IsNil(scrollViewGo) then
-    return
-  end
-  local tableGrid = scrollViewGo:GetComponent(TYPEOF_UITableGrid)
-  if tableGrid then
-    CS.UnityEngine.Object.Destroy(tableGrid)
-    return
-  end
-  local tableView = scrollViewGo:GetComponent(TYPEOF_UITableview)
-  if tableView then
-    CS.UnityEngine.Object.Destroy(tableView)
-  end
-end
-
 function UIUtils.AutoSetScrollToTextHeight(scrollOrContentGo, tmpTextGo)
   local contentGo
   local scrollRect = scrollOrContentGo:GetComponent(TYPEOF_ScrollRect)
@@ -461,8 +319,7 @@ function UIUtils.BindBoundTrinketIconWithLight(binder, imageObj, getTrinketDataF
     if not trinket then
       return
     end
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, trinket.tid
+    return ItemDataUtils.GetItemIcon(trinket.tid)
   end)
   return lightComp
 end

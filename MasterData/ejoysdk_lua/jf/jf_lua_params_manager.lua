@@ -54,8 +54,7 @@ end
 
 function M.get_brand()
   if M.is_field_in_white_list("brand") then
-    do return end
-    return E.Sysinfo.brand, "brand"
+    return E.Sysinfo.brand()
   else
     return ""
   end
@@ -63,8 +62,7 @@ end
 
 function M.get_model()
   if M.is_field_in_white_list("model") then
-    do return end
-    return E.Sysinfo.model, "model"
+    return E.Sysinfo.model()
   else
     return ""
   end
@@ -72,8 +70,7 @@ end
 
 function M.get_os_version()
   if M.is_field_in_white_list("fr") then
-    do return end
-    return E.Sysinfo.os_version, "fr"
+    return E.Sysinfo.os_version()
   else
     return ""
   end
@@ -81,8 +78,7 @@ end
 
 function M.get_cpu_model()
   if M.is_field_in_white_list("cpu") then
-    do return end
-    return E.Sysinfo.get_cpu_model, "cpu"
+    return E.Sysinfo.get_cpu_model()
   else
     return ""
   end
@@ -98,8 +94,7 @@ end
 
 function M.get_country()
   if M.is_field_in_white_list("country") then
-    do return end
-    return E.Sysinfo.country, "country"
+    return E.Sysinfo.country()
   else
     return ""
   end

@@ -29,8 +29,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "แท่นบูชาในสนามประลอง"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "กระเป๋าของพ่อค้าพเนจร"
+  },
+  ShopType_152467_ShopName = {
     Text = "ข้อความชั่วคราว"
+  },
+  ShopType_153909_ShopName = {
+    Text = "แท่นบูชาในสนามประลอง"
   },
   ShopType_18651_ShopName = {
     Text = "แลกไข่มุกหลอมรวม"

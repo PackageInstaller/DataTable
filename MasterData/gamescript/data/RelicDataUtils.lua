@@ -57,6 +57,23 @@ function RelicDataUtils.RemoveRelic(relicUid)
   end
 end
 
+function RelicDataUtils.AddRelicKey(relicData)
+  local stageData = WorldStageManager.Instance:GetCurStageData()
+  if not stageData then
+    return
+  end
+  if not stageData.specialItemBag then
+    stageData.specialItemBag = {}
+  end
+  table.insert(stageData.specialItemBag, {
+    tid = relicData.tid,
+    uid = relicData.uid
+  })
+  if WorldStageMainModel.Instance then
+    WorldStageMainModel.Instance:OnRelicKeyChanged()
+  end
+end
+
 function RelicDataUtils.GetAllRelicTids()
   local list = {}
   for _, data in pairs(DataCenter.relicData.CurActivedRelicDatas) do
@@ -176,7 +193,7 @@ function RelicDataUtils.GetRelicUidByTid(tid)
 end
 
 function RelicDataUtils.ShowGainRelicDetailPanel(relics, callback, confirmFunc, giveUpFunc, loadEndCb, forbidCntTip)
-  UIManager.Instance:Reopen(Urls.WorldStageShopConfirmPanel, relics, callback, confirmFunc, giveUpFunc, loadEndCb, forbidCntTip)
+  UIManager.Instance:Reopen(Urls.WorldStageShopConfirmView, relics, callback, confirmFunc, giveUpFunc, loadEndCb, forbidCntTip)
 end
 
 function RelicDataUtils.AddBattleShowRelicCDList(config)
@@ -188,8 +205,7 @@ function RelicDataUtils.GetBattleShowRelicCDList()
 end
 
 function RelicDataUtils.PopBattleShowRelicCD()
-  do return table.remove end
-  return table.remove, DataCenter.relicData.BattleShowRelicCDList
+  return table.remove(DataCenter.relicData.BattleShowRelicCDList)
 end
 
 function RelicDataUtils.IsBattleShowRelicCDEmpty()
@@ -201,8 +217,7 @@ function RelicDataUtils.GetRelicQulityIcon(tid)
   if not config then
     return
   end
-  do return RelicDataUtils.GetRelicQulityAsset end
-  return RelicDataUtils.GetRelicQulityAsset, config.Quality
+  return RelicDataUtils.GetRelicQulityAsset(config.Quality)
 end
 
 function RelicDataUtils.GetRelicQulityAsset(quality)
@@ -281,8 +296,7 @@ function RelicDataUtils.GetRelicName(tid)
   if not config then
     return
   end
-  do return LT.Text end
-  return LT.Text, config.Name
+  return LT.Text(config.Name)
 end
 
 function RelicDataUtils.GetTypeName(tid)
@@ -291,8 +305,7 @@ function RelicDataUtils.GetTypeName(tid)
     return ""
   end
   local langKey = config.Quality .. RELIC_TYPE_LANG_SUFFIX
-  do return LT.Text end
-  return LT.Text, langKey
+  return LT.Text(langKey)
 end
 
 function RelicDataUtils.GetRelicIcon(tid)
@@ -386,8 +399,7 @@ function RelicDataUtils.GetStoryDesc(tid)
   if not config or not config.StoryDesc then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, config.StoryDesc
+  return LT.Text(config.StoryDesc)
 end
 
 function RelicDataUtils.GetRelicSortValue(quality)
@@ -463,8 +475,7 @@ function RelicDataUtils.GetRelicGroupName(group)
     return
   end
   local langKey = RELIC_GROUP_LANG_PREFIX .. group
-  do return LT.Text end
-  return LT.Text, langKey
+  return LT.Text(langKey)
 end
 
 function RelicDataUtils.SortRelics(relicList)
@@ -491,8 +502,7 @@ function RelicDataUtils.GetStrengthRelictList()
 end
 
 function RelicDataUtils.CheckRelicCanUpgrade(relicTid)
-  do return RelicCfgUtils.GetCfgField, "RelicUpgrade" end
-  return RelicCfgUtils.GetCfgField, "RelicUpgrade", relicTid
+  return RelicCfgUtils.GetCfgField("RelicUpgrade", relicTid)
 end
 
 return RelicDataUtils

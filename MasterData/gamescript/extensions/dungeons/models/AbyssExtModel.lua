@@ -1,9 +1,15 @@
 local AbyssExtModel, Super = NewClass("AbyssExtModel", BaseModel)
 local CONST_ABYSS_SCORE_OLD = "AbyssChallengeScore"
 local CONST_ABYSS_REWARD_OLD = "AbyssChallengeScoreReward"
-local CONST_ABYSS_SCORE_NEW = "AbyssChallengeScoreV260"
-local CONST_ABYSS_REWARD_NEW = "AbyssChallengeScoreRewardV260"
-local CONST_SWITCH_TIME = "AbyssChallengeV260Ts"
+local CONST_ABYSS_SCORE_V260 = "AbyssChallengeScoreV260"
+local CONST_ABYSS_REWARD_V260 = "AbyssChallengeScoreRewardV260"
+local CONST_SWITCH_TIME_V260 = "AbyssChallengeV260Ts"
+local CONST_ABYSS_SCORE_V261 = "AbyssChallengeScoreV261"
+local CONST_ABYSS_REWARD_V261 = "AbyssChallengeScoreRewardV261"
+local CONST_SWITCH_TIME_V261 = "AbyssChallengeV261Ts"
+local ABYSS_REWARD_VERSION_OLD = "OLD"
+local ABYSS_REWARD_VERSION_V260 = "V260"
+local ABYSS_REWARD_VERSION_V261 = "V261"
 AbyssExtModel.TestForceRevivalMark = false
 
 function AbyssExtModel:IsAbyssRevivalFeatureEnabled()
@@ -23,38 +29,50 @@ function AbyssExtModel:OnReset()
   self.Rank_Req_Interval = 10
 end
 
-function AbyssExtModel:_IsUseV260RewardConfig()
-  do return self.IsUseV260RewardConfigForActivity, self, self:GetCurrActivityTid() end
-  return self.IsUseV260RewardConfigForActivity, self, self:GetCurrActivityTid()
+function AbyssExtModel:_GetAbyssRewardConfigVersion(activityTid)
+  if not activityTid then
+    return ABYSS_REWARD_VERSION_OLD
+  end
+  local currActivityTid = self:GetCurrActivityTid()
+  if activityTid == currActivityTid and self.abyssData and self.abyssData.isNewScoreRewardRule ~= nil and not self.abyssData.isNewScoreRewardRule then
+    return ABYSS_REWARD_VERSION_OLD
+  end
+  local activityConfig = ActivityDataUtils.GetConfig(activityTid)
+  local activityStartTime = activityConfig and activityConfig.ActivityStartTime or 0
+  local switchTimeV261 = DT.GetOriginalConstant(CONST_SWITCH_TIME_V261)
+  if switchTimeV261 and switchTimeV261 > 0 and activityStartTime >= switchTimeV261 then
+    return ABYSS_REWARD_VERSION_V261
+  end
+  local switchTimeV260 = DT.GetOriginalConstant(CONST_SWITCH_TIME_V260)
+  if switchTimeV260 and switchTimeV260 > 0 and activityStartTime >= switchTimeV260 then
+    return ABYSS_REWARD_VERSION_V260
+  end
+  return ABYSS_REWARD_VERSION_OLD
 end
 
 function AbyssExtModel:IsUseV260RewardConfigForActivity(activityTid)
-  if not activityTid then
-    return false
-  end
-  local currActivityTid = self:GetCurrActivityTid()
-  if activityTid == currActivityTid and self.abyssData and self.abyssData.isNewScoreRewardRule ~= nil then
-    return self.abyssData.isNewScoreRewardRule
-  end
-  local activityConfig = ActivityDataUtils.GetConfig(activityTid)
-  local switchTime = DT.GetOriginalConstant(CONST_SWITCH_TIME)
-  if switchTime and switchTime > 0 then
-    local activityStartTime = activityConfig and activityConfig.ActivityStartTime or 0
-    return switchTime <= activityStartTime
-  end
-  return false
+  local version = self:_GetAbyssRewardConfigVersion(activityTid)
+  return version == ABYSS_REWARD_VERSION_V260 or version == ABYSS_REWARD_VERSION_V261
 end
 
 function AbyssExtModel:_GetAbyssScoreConfig()
-  if self:_IsUseV260RewardConfig() then
-    return DT.GetOriginalConstant(CONST_ABYSS_SCORE_NEW) or {}
+  local version = self:_GetAbyssRewardConfigVersion(self:GetCurrActivityTid())
+  if version == ABYSS_REWARD_VERSION_V261 then
+    return DT.GetOriginalConstant(CONST_ABYSS_SCORE_V261) or {}
+  end
+  if version == ABYSS_REWARD_VERSION_V260 then
+    return DT.GetOriginalConstant(CONST_ABYSS_SCORE_V260) or {}
   end
   return DT.GetOriginalConstant(CONST_ABYSS_SCORE_OLD) or {}
 end
 
 function AbyssExtModel:_GetAbyssRewardConfig()
-  if self:_IsUseV260RewardConfig() then
-    return DT.GetOriginalConstant(CONST_ABYSS_REWARD_NEW) or {}
+  local version = self:_GetAbyssRewardConfigVersion(self:GetCurrActivityTid())
+  if version == ABYSS_REWARD_VERSION_V261 then
+    return DT.GetOriginalConstant(CONST_ABYSS_REWARD_V261) or {}
+  end
+  if version == ABYSS_REWARD_VERSION_V260 then
+    return DT.GetOriginalConstant(CONST_ABYSS_REWARD_V260) or {}
   end
   return DT.GetOriginalConstant(CONST_ABYSS_REWARD_OLD) or {}
 end
@@ -376,9 +394,9 @@ function AbyssExtModel:GetStartIndex(rankKey)
   return self.rankStartIndexMap[rankKey] or 1
 end
 
-function AbyssExtModel:GetRankList(activityTid)
-  do return RankModel.Instance.GetRankListData, RankModel.Instance, RankDefine.RankType.AbyssChallenge end
-  return RankModel.Instance.GetRankListData, RankModel.Instance, RankDefine.RankType.AbyssChallenge, activityTid
+function AbyssExtModel:GetRankList(activityTid, rankType)
+  rankType = rankType or RankDefine.RankType.AbyssChallenge
+  return RankModel.Instance:GetRankListData(rankType, activityTid)
 end
 
 function AbyssExtModel:GetSeasonOptionList(activityTid)

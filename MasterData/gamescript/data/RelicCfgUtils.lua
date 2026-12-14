@@ -17,8 +17,7 @@ end
 
 function RelicCfgUtils.GetRelicBgImage(relicTid)
   local quality = RelicCfgUtils.GetCfgField("Quality", relicTid)
-  do return ItemQualityCfgUtils.GetCfgField, "RelicEdgeFrame" end
-  return ItemQualityCfgUtils.GetCfgField, "RelicEdgeFrame", quality
+  return ItemQualityCfgUtils.GetCfgField("RelicEdgeFrame", quality)
 end
 
 return RelicCfgUtils

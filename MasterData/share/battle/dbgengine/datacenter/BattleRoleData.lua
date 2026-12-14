@@ -7,6 +7,7 @@ function BattleRoleData.Create(roleData)
     fsmState = bc.AwakerFsmState.Idle,
     lives = roleData.lives or 1,
     respawnedNum = 0,
+    usedFirstFreeRespawn = false,
     playerId = roleData.playerId,
     gender = roleData.gender,
     curSkin = roleData.curSkin,

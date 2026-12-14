@@ -31,17 +31,14 @@ end
 function ActivityKarenComp:_BindRewardEntry()
   local coinTid = self.activityConfig.ActivityPara3[1]
   self.binder:BindToImage(self.ui.Image_Currency_01, function()
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, coinTid
+    return ItemDataUtils.GetItemIcon(coinTid)
   end)
   self.binder:BindToText(self.ui.Text_Currency_01, function()
-    do return ItemDataUtils.GetItemNum end
-    return ItemDataUtils.GetItemNum, coinTid
+    return UICurrencyUtils.FormatTopBarCurrencyNum(coinTid, ItemDataUtils.GetItemNum(coinTid))
   end)
   self.binder:BindButtonClick(self.ui.Btn_Reward, System.fn(self, self._OnClickBtnReward))
   self.binder:BindToVisible(self.ui.Red_Shop, function()
-    do return end
-    return RedPointDataUtils.GetActivityKarenRewardEntryRed, nil
+    return RedPointDataUtils.GetActivityKarenRewardEntryRed()
   end)
 end
 
@@ -60,8 +57,7 @@ function ActivityKarenComp:_BindTaskEntry()
   end)
   self.binder:BindButtonClick(self.ui.Btn_Task, System.fn(self, self._OnClickBtnTask))
   self.binder:BindToVisible(self.ui.Red_Task, function()
-    do return end
-    return RedPointDataUtils.GetActivityKarenTaskEntryRed, nil
+    return RedPointDataUtils.GetActivityKarenTaskEntryRed()
   end)
 end
 
@@ -82,8 +78,7 @@ function ActivityKarenComp:_BindSignEntry()
   end)
   self.binder:BindButtonClick(self.ui.Btn_Sign, System.fn(self, self._OnClickBtnSign))
   self.binder:BindToVisible(self.ui.Red_Sign, function()
-    do return end
-    return RedPointDataUtils.GetActivityKarenSignEntryRed, nil
+    return RedPointDataUtils.GetActivityKarenSignEntryRed()
   end)
 end
 
@@ -118,8 +113,7 @@ function ActivityKarenComp:BindAchievementProgress()
   self.binder:BindToText(self.ui.Text_AchieveProgress, function()
     local taskList = self.activityData.taskList
     local percent = self:GetTaskProgressPercent(taskList, parentTaskList)
-    do return string.format, "%s%%" end
-    return string.format, "%s%%", percent
+    return string.format("%s%%", percent)
   end)
   self.binder:BindComponent(NewRedCom(self.ui.Red_Achieve)):BindActivityTask(self.activityData)
 end
@@ -143,8 +137,7 @@ end
 
 function ActivityKarenComp:_RedFunc()
   local shopTypeList = ShopExtModel.Instance:GetShopTypeListByActivityTid(self.activityTid)
-  do return RedPointDataUtils.GetShopRedByShopTypes end
-  return RedPointDataUtils.GetShopRedByShopTypes, shopTypeList
+  return RedPointDataUtils.GetShopRedByShopTypes(shopTypeList)
 end
 
 function ActivityKarenComp:PlayTimeline(timelinePath)

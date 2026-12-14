@@ -33,6 +33,7 @@ CommonRes.RedPoint_Dot = "UI/UI_Common/UI_Common_Prefab/RedPoint_Dot.prefab"
 CommonRes.RedPoint_Num = "UI/UI_Common/UI_Common_Prefab/RedPoint_Num.prefab"
 CommonRes.RedPoint_New = "UI/UI_Common/UI_Common_Prefab/RedPoint_New.prefab"
 CommonRes.RedPoint_Gm = "UI/UI_Common/UI_Common_Prefab/RedPoint_Gm.prefab"
+CommonRes.TransparentImage = "UIResources/UIBigImages/UI_Large/UI_Summon_D_ImgPanel_BG_Transparent.png"
 CommonRes.BasicAssetList = {
   "Packages/com.unity.render-pipelines.universal/Runtime/Materials/ParticlesUnlit.mat",
   "UIResources/AtlasSource/UI_Common_Image/BlackBackground.png",

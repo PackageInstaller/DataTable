@@ -5,7 +5,7 @@ local Text_ItemGets = readonly({
   ItemGets_100584_Desc = {
     Text = "Paesaggio Onirico: Arrivederci, Terra di Mai"
   },
-  ItemGets_116329_Desc = {Text = "Evento"},
+  ItemGets_116329_Desc = {Text = "Ricompense"},
   ItemGets_116337_Desc = {
     Text = "Storia principale Normale 1-15"
   },
@@ -376,9 +376,6 @@ local Text_ItemGets = readonly({
   ItemGets_146380_Desc = {
     Text = "Regno astrale: Normale 6-6"
   },
-  ItemGets_146982_Desc = {
-    Text = "Completa L'errante - Testo Temporaneo"
-  },
   ItemGets_147550_Desc = {
     Text = "Completa L'errante - Testo Temporaneo"
   },
@@ -387,6 +384,69 @@ local Text_ItemGets = readonly({
   },
   ItemGets_147803_Desc = {
     Text = "Smantella \"Frammento Riavvolgi Anima\""
+  },
+  ItemGets_148891_Desc = {
+    Text = "Azzera Immersione nella coscienza - Pentamerone"
+  },
+  ItemGets_151451_Desc = {
+    Text = "Regno astrale: Normale 7-2"
+  },
+  ItemGets_151452_Desc = {
+    Text = "Regno astrale: Normale 7-6"
+  },
+  ItemGets_151453_Desc = {
+    Text = "Regno astrale: Normale 7-12"
+  },
+  ItemGets_151454_Desc = {
+    Text = "Regno astrale: Normale 7-13"
+  },
+  ItemGets_151455_Desc = {
+    Text = "Regno astrale: Normale 7-7"
+  },
+  ItemGets_151456_Desc = {
+    Text = "Regno astrale: Normale 7-9"
+  },
+  ItemGets_151457_Desc = {
+    Text = "Regno astrale: Normale 7-17"
+  },
+  ItemGets_151458_Desc = {
+    Text = "Prima completamento Storia principale - Regno astrale Capitolo 7"
+  },
+  ItemGets_151459_Desc = {
+    Text = "Regno astrale: Normale 7-5"
+  },
+  ItemGets_151460_Desc = {
+    Text = "Regno astrale: Normale 7-14"
+  },
+  ItemGets_151461_Desc = {
+    Text = "Regno astrale: Normale 7-16"
+  },
+  ItemGets_151462_Desc = {
+    Text = "Regno astrale: Normale 7-10"
+  },
+  ItemGets_151463_Desc = {
+    Text = "Regno astrale: Normale 7-8"
+  },
+  ItemGets_151464_Desc = {
+    Text = "Regno astrale: Normale 7-3"
+  },
+  ItemGets_151465_Desc = {
+    Text = "Regno astrale: Normale 7-15"
+  },
+  ItemGets_151466_Desc = {
+    Text = "Regno astrale: Normale 7-4"
+  },
+  ItemGets_151467_Desc = {
+    Text = "Regno astrale: Normale 7-11"
+  },
+  ItemGets_151468_Desc = {
+    Text = "Regno astrale: Normale 7-1"
+  },
+  ItemGets_151853_Desc = {
+    Text = "Analisi approfondita della psiche: I diari di una principessa"
+  },
+  ItemGets_154062_Desc = {
+    Text = "Collega l'account Discord"
   },
   ItemGets_17853_Desc = {
     Text = "Caccia ai buoni rosa"
@@ -492,7 +552,7 @@ local Text_ItemGets = readonly({
     Text = "Storia Principale Normale 6-3"
   },
   ItemGets_17889_Desc = {
-    Text = "Smantella Ruota"
+    Text = "Smantellamento Ruote"
   },
   ItemGets_17890_Desc = {
     Text = "Prima vittoria Storia principale: Capitolo 4"
@@ -630,7 +690,9 @@ local Text_ItemGets = readonly({
   ItemGets_17936_Desc = {
     Text = "Manuale: Rapporti di missione"
   },
-  ItemGets_17937_Desc = {Text = "Curriculum"},
+  ItemGets_17937_Desc = {
+    Text = "Registro del Corso"
+  },
   ItemGets_17938_Desc = {
     Text = "Valutazione Stelle Storia principale: Capitolo 3"
   },
@@ -928,7 +990,7 @@ local Text_ItemGets = readonly({
   },
   ItemGets_21724_Desc = {Text = "Indagine"},
   ItemGets_22694_Desc = {
-    Text = "Reame Senza Luce"
+    Text = "Regno oscuro"
   },
   ItemGets_22695_Desc = {Text = "Interludio"},
   ItemGets_22696_Desc = {
@@ -968,7 +1030,7 @@ local Text_ItemGets = readonly({
     Text = "Dominio Arcano"
   },
   ItemGets_38852_Desc = {
-    Text = "Camera del Tesoro di Wanda"
+    Text = "Lo scrigno dei tesori di Wanda"
   },
   ItemGets_38853_Desc = {
     Text = "Città nel Lago"

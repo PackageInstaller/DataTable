@@ -28,25 +28,20 @@ function ItemBuyPanel:OnBind(binder)
   self.binder:BindComponent(CommonCurrencyGroupItem(self.ui.Group_Coin, self.cointList, true))
   self:BindButton()
   binder:BindToText(self.ui.Text_Min, function()
-    do return LT.Text, math.min(MINBUYCOUNT, self.maxBuyCount) end
-    return LT.Text, math.min(MINBUYCOUNT, self.maxBuyCount)
+    return LT.Text(math.min(MINBUYCOUNT, self.maxBuyCount))
   end)
   binder:BindToText(self.ui.Text_Max, function()
-    do return LT.Text end
-    return LT.Text, self.maxBuyCount
+    return LT.Text(self.maxBuyCount)
   end)
   binder:BindToText(self.ui.Text_Quantity, function()
-    do return LT.Text end
-    return LT.Text, self.addNum.value
+    return LT.Text(self.addNum.value)
   end)
   binder:SetText(self.ui.Text_Item_Num, "")
   binder:BindToText(self.ui.Text_Group_No_Money_Title, function()
-    do return LT.Text end
-    return LT.Text, "ShopExchangeQuantity"
+    return LT.Text("ShopExchangeQuantity")
   end)
   binder:BindToText(self.ui.Text_Group_Buy_Title, function()
-    do return LT.Text end
-    return LT.Text, "ShopExchangeQuantity"
+    return LT.Text("ShopExchangeQuantity")
   end)
   self:BindSlider()
   self.ui.Text_Group_Buy_Residue:SetActive(false)
@@ -78,8 +73,7 @@ function ItemBuyPanel:BindBuyItem()
   }))
   self.binder:SetText(self.ui.Text_Describe, cfg.Desc)
   self.binder:BindToText(self.ui.Text_Have, function()
-    do return LT.Textf, "Shop_Now_Num_Goods_Str", ItemDataUtils.GetItemNum(self.buyTid) end
-    return LT.Textf, "Shop_Now_Num_Goods_Str", ItemDataUtils.GetItemNum(self.buyTid)
+    return LT.Textf("Shop_Now_Num_Goods_Str", ItemDataUtils.GetItemNum(self.buyTid))
   end)
 end
 
@@ -87,8 +81,7 @@ function ItemBuyPanel:BindCostItem()
   self.binder:SetImage(self.ui.Image_Icon, ItemDataUtils.GetIcon(self.costTid))
   self.binder:BindToText(self.ui.Text_Price, function()
     local cnt = self.addNum.value > 0 and self.addNum.value or 1
-    do return LT.Text end
-    return LT.Text, self.costNum * cnt
+    return LT.Text(self.costNum * cnt)
   end)
   self.binder:BindToTextColor(self.ui.Text_Price, function()
     local cnt = self.addNum.value > 0 and self.addNum.value or 1
@@ -136,8 +129,7 @@ function ItemBuyPanel:BindSlider()
     if 1 == self.maxBuyCount then
       return MINBUYCOUNT - 1
     end
-    do return math.min, MINBUYCOUNT end
-    return math.min, MINBUYCOUNT, self.maxBuyCount
+    return math.min(MINBUYCOUNT, self.maxBuyCount)
   end)
   self.binder:SetSliderCurValue(self.ui.Slider_Buy, math.min(MINBUYCOUNT, self.maxBuyCount))
 end

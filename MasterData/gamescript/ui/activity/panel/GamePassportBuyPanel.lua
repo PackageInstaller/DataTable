@@ -15,12 +15,10 @@ end
 function GamePassportBuyPanel:OnBind(binder)
   self.binder = binder
   binder:BindZ1Button(self.ui.Btn_Cancel, System.fn(self, self.Close), nil, function()
-    do return LT.Text end
-    return LT.Text, "UniversalCancelButton"
+    return LT.Text("UniversalCancelButton")
   end)
   binder:BindZ1Button(self.ui.Btn_Confirm, System.fn(self, self.OnBtnConfirm), nil, function()
-    do return LT.Text end
-    return LT.Text, "Shop_Buy_Btn"
+    return LT.Text("Shop_Buy_Btn")
   end)
   binder:SetText(self.ui.Text_C_Title, LT.Text("Shop_Confirm_Buy_Str_Title"))
   binder:SetText(self.ui.Text_Prompt, self.desc)
@@ -44,8 +42,7 @@ function GamePassportBuyPanel:OnBind(binder)
   binder:SetImage(self.ui.Image_Cost_Currency, costIcon)
   binder:SetActive(self.ui.Image_Cost_Currency, not string.isempty(costIcon))
   binder:BindToText(self.ui.Text_Cost_Num, function()
-    do return self._GetCostNumText end
-    return self._GetCostNumText, self
+    return self:_GetCostNumText()
   end)
   self:ShowDisplayItems(self.rewards)
 end
@@ -80,8 +77,7 @@ end
 function GamePassportBuyPanel:_GetCostNumText()
   local chargeCfg = ShopDataUtils.GetChargeCfgById(self.costItemOrChargeId)
   if chargeCfg then
-    do return ShopDataUtils.GetChargePriceStr end
-    return ShopDataUtils.GetChargePriceStr, self.costItemOrChargeId, nil, nil, nil, nil, nil, nil
+    return ShopDataUtils.GetChargePriceStr(self.costItemOrChargeId)
   end
   local costNum = self.costNum
   local haveNum = ItemDataUtils.GetItemNum(self.costItemOrChargeId)
@@ -100,7 +96,7 @@ function GamePassportBuyPanel:OnBtnConfirm()
     local haveNum = ItemDataUtils.GetPayMoneyTotalNum()
     if haveNum < self.costNum then
       Alert.Show(10635, nil, function()
-        UIManager.Instance:Reopen(Urls.ChargeMainPanel)
+        ChargeController.Instance:OpenChargeView()
       end)
       return
     end

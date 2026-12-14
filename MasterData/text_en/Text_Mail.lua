@@ -315,7 +315,7 @@ Do not send me gifts again next year. Especially no birthday dinners.
     Text = "Dear Keeper:\n\nDid you know? A few days ago, a mysterious lady suddenly visited Mythag. She was wearing a dazzling black form-fitting gown that I had never seen before—I asked Jenkin and Mason, and they had never seen such a beautiful dress either.\nHow can I describe it? The gown seemed to be woven from the most beautiful long hair, soft, light, and elegant, with a surface that flowed with a unique water-like sheen...\nSeeing my curiosity, Jenkin bravely asked the mysterious lady about it, and she smiled, saying the material of the dress was silk from the East, woven from threads produced by a larva called \"silkworm,\" and the style is called \"qipao\"... Then, she gifted Aigis a large roll—she said it was called \"a roll\" of the same \"silk\"...\nThe \"silk\" is too precious, so I followed the pattern she provided and sewed a \"hebao\" for each of my friends. At this year's birthday party, I will make more \"hebao\" for everyone... Keeper, would you like to join us if you have time?\nIf you are too busy, I will have Brown deliver the hebao to your dormitory.\n\nAigis"
   },
   Mail_123548_Name = {
-    Text = "Mysterious Lady..."
+    Text = "Mysterious Lady"
   },
   Mail_123548_Sender = {Text = "Aigis"},
   Mail_123549_Desc = {
@@ -346,17 +346,6 @@ Helot]]
     Text = "WANT SOMEONE DEAD?"
   },
   Mail_123644_Sender = {Text = "Helot"},
-  Mail_124059_Desc = {
-    Text = [[
-Dear Keeper:
-The "Abyss Sacrifice: Rerun" event has ended. The remaining "Sacrificial Tears," "Sacrificial Blood," and "Sacrificial Marrow" will be converted at a rate of "Rose Scrip* 40" per item. Please remember to check your rewards.]]
-  },
-  Mail_124059_Name = {
-    Text = "Abyss Sacrifice Currency Converted"
-  },
-  Mail_124059_Sender = {
-    Text = "Mythag University Committee"
-  },
   Mail_124290_Desc = {
     Text = [[
 Keeper:
@@ -562,13 +551,18 @@ Pandia]]
   Mail_124306_Desc = {
     Text = [[
 Keeper,
-Benefactor, today is my birthday. On this special day, I want to share my recent updates with you: under the guidance of Lord Goliath and Ms. Lotan, it seems that I am... increasingly able to tap into the power within my bloodline. It no longer lies dormant, but instead, with each practice, it thrums and surges within my body, gradually being unleashed. 
 
-I can't say exactly when I will complete my final metamorphosis and become a purer Aequor descendant. Maybe tomorrow, maybe next week, maybe next month... But please know that no matter how long this process takes or how many trials lie ahead, I have always... kept your encouraging words close to my heart. I will continue to work hard. 
+Today is my birthday, and I wanted to mark it by sharing some news with you.
 
-There's one more thing I must apologize for; I just learned from the Mythag postal service that sending cash with the mail incurs an additional fee of 2 dollars. 
-To make up for last year's share, I will withdraw some from my reserves. They are hard-earned for me, but a successor of the Aequor bloodline comes with a promise that must be fulfilled. 
+Under the guidance of Lord Goliath and Ms. Lotan, I have begun to reach the power in my bloodline. It no longer sleeps. Each time I practice, I feel it stir and surge beneath my skin, a little more awake than the time before.
 
+I cannot say when my final metamorphosis will come, or when I will at last become a truer child of the sea. Perhaps tomorrow. Perhaps next month. But however long it takes, and whatever trials lie between here and there, I have kept your words of encouragement close to my heart. I will not stop working.
+
+There is one more matter, and I must apologize for it. The Mythag postal service has just informed me that sending cash by mail carries an additional fee of two dollars. I did not know this last year, which means my share arrived short.
+
+I have enclosed the difference, drawn from my reserves. It was not easy to earn. But a descendant of my bloodline keeps their promises, down to the last coin.
+
+With gratitude,
 Caecus]]
   },
   Mail_124306_Name = {
@@ -586,7 +580,7 @@ Although she has reserved all the limited editions from every cake shop in Londi
 I've already secretly arranged with the chef at <Italic:that bakery> to take the best one off the menu.
 Hmph, today I'm going to let that guy know that some things can't be achieved just by money.
 At that time, we'll quietly sneak in through the back door, open the triple-locked iron box, and get the best of the limited editions.
-As for the reward, I'll give you <Del:a piece>, half of the cake!
+As for the reward, I'll give you a piece, half of the cake!
 Tonight at eleven, I'll be waiting for you in the room, you must, absolutely must come! Do you understand?!
 It must be kept secret, otherwise, if the news leaks and she finds out our whereabouts, everything will be ruined!
 
@@ -743,7 +737,7 @@ Doll]]
   },
   Mail_124770_Sender = {Text = "Doll"},
   Mail_124771_Desc = {
-    Text = "Mythag's puppy:\n\nThis year, you are also trapped in those repetitive daily routines—getting into trouble, saving the world, making friends, learning new knowledge, and continuing to fabricate an illusion of normalcy.\nIt turns out that even if you were to take your brain out of your body and detach your intellect from one dimension to another, it wouldn't affect your absurdly amusing running around and busyness.\nIt's really busy and noisy, dear little puppy.\nYou don't believe those facts; you insist on prolonging their suffering, dragging out the process of extinction a bit longer. What is your purpose? Are you really pretending to be foolish, or can humans truly be this foolish? Even though I have indeed dissected the cortical layers of your brain, these remain a mystery to me.\nCongratulations, you have truly shaken me; I actually begin to doubt—if observing you brings me such immense joy, can everything still be deemed meaningless?\nJust like those meaningless things you excel at, pray meaninglessly, it doesn't matter who the object of your prayer is.\nI pray that you can always confine me, little puppy, so that both you and I can find some joy in this meaningless world.\n\n\"Doll\""
+    Text = "Mythag's puppy:\n\nThis year, you are also trapped in those repetitive daily routines—getting into trouble, saving the world, making friends, learning new knowledge, and continuing to fabricate an illusion of normalcy.\nIt turns out that even if you were to take your brain out of your body and detach your intellect from one dimension to another, it wouldn't affect your absurdly amusing running around and busyness.\nIt's really busy and noisy, dear little puppy.\nYou don't believe those facts; you insist on prolonging their suffering, dragging out the process of extinction a bit longer. What is your purpose? Are you really pretending to be foolish, or can humans truly be this foolish? Even though I have indeed dissected the cortical stacks of your brain, these remain a mystery to me.\nCongratulations, you have truly shaken me; I actually begin to doubt—if observing you brings me such immense joy, can everything still be deemed meaningless?\nJust like those meaningless things you excel at, pray meaninglessly, it doesn't matter who the object of your prayer is.\nI pray that you can always confine me, little puppy, so that both you and I can find some joy in this meaningless world.\n\n\"Doll\""
   },
   Mail_124771_Name = {Text = "Pray..."},
   Mail_124771_Sender = {
@@ -813,7 +807,7 @@ H]]
     Text = "You will regret it..."
   },
   Mail_124775_Sender = {
-    Text = "Helot: catena"
+    Text = "Helot: Catena"
   },
   Mail_124776_Desc = {
     Text = [[
@@ -999,14 +993,14 @@ Erica]]
   },
   Mail_129637_Sender = {Text = "\"Ramona\""},
   Mail_129806_Desc = {
-    Text = "Dear Keeper,\n\nThe lanterns are lit in the Shencheng estate. I wonder where you are at this moment, and who is by your side?\n\nIt is the beginning of the year—the most important day in the Panlong Empire, a festival to celebrate reunion and rebirth. I have experienced this day many times, yet I never grow weary of it. Winter has passed, and all things grow. People are full of such hope; they long to be like this land—to cast aside all the stains of yesterday and embrace a new beginning.\n\nOf course, old wounds and desires are not so easily discarded. \"Parting with the old, welcoming the new\"—what a beautiful wish... Perhaps the pain will grow back, and the desires will never truly vanish, but tonight, at least for tonight, people will raise their glasses. They celebrate a new world, and a new self.\n\nThus, at the junction of the old year and the new, people greet the transition with fireworks.\n\nAmong all things interesting, fireworks are my favorite. Everyone watches them; they watch them burn, rise, and bloom, looking up as if toward a god—beholding that fleeting, incomparable brilliance.\n\nHave you noticed? When gazing at fireworks, everyone’s heart is clean. They forget hatred, they forget suffering, and they forget every filth and misery. Every heart becomes a tranquil lake, and upon that pristine surface, there is only the beautiful reflection of the fire.\n\nHush... do not ask what comes after the fireworks. Rebirth may be a luxury, but do not let that cause you to disregard the blooming.\n\nAmidst all the world's ugliness, fireworks are the purest of things. Tonight, I wish to gift my share of them to you.\n\nLift your head, and do not blink. Watch those brilliant stars rise, and as the fireworks bloom, welcome a new version of yourself, Keeper.\n\n\"Qian Shan\""
+    Text = "Dear Keeper,\n\nThe lanterns are lit in the Shencheng estate. I wonder where you are at this moment, and who is by your side?\n\nIt is the beginning of the year—the most important day in the Panlong Empire, a festival to celebrate reunion and rebirth. I have experienced this day many times, yet I never grow weary of it. Winter has passed, and all things grow. People are full of such hope; they long to be like this land—to cast aside all the stains of yesterday and embrace a new beginning.\n\nOf course, old wounds and desires are not so easily discarded. \"Parting with the old, welcoming the new\"—what a beautiful wish... Perhaps the pain will grow back, and the desires will never truly vanish, but tonight, at least for tonight, people will raise their glasses. They celebrate a new world, and a new self.\n\nThus, at the junction of the old year and the new, people greet the transition with fireworks.\n\nAmong all things interesting, fireworks are my favorite. Everyone watches them; they watch them burn, rise, and bloom, looking up as if toward a god—beholding that fleeting, incomparable brilliance.\n\nHave you noticed? When gazing at fireworks, everyone's heart is clean. They forget hatred, they forget suffering, and they forget every filth and misery. Every heart becomes a tranquil lake, and upon that pristine surface, there is only the beautiful reflection of the fire.\n\nHush... do not ask what comes after the fireworks. Rebirth may be a luxury, but do not let that cause you to disregard the blooming.\n\nAmidst all the world's ugliness, fireworks are the purest of things. Tonight, I wish to gift my share of them to you.\n\nLift your head, and do not blink. Watch those brilliant stars rise, and as the fireworks bloom, welcome a new version of yourself, Keeper.\n\n\"Qian Shan\""
   },
   Mail_129806_Name = {
     Text = "Fireworks..."
   },
   Mail_129806_Sender = {Text = "Xu"},
   Mail_130223_Desc = {
-    Text = "Dear Keeper:\n\"Inverted Rebirth\" has Ended. The remaining \"Pale Scale Dust\", \"Red Scale Dust\", and \"Shiny Scale Dust\" in the Keeper's possession have been converted at a rate of Rose Scrip × 40 per piece. Please remember to check your inbox."
+    Text = "Dear Keeper:\n\"Inverted Rebirth\" has ended. The remaining \"Pale Scale Dust\", \"Red Scale Dust\", and \"Shiny Scale Dust\" in the Keeper's possession have been converted at a rate of Rose Scrip × 40 per piece. Please remember to check your inbox."
   },
   Mail_130223_Name = {
     Text = "Scale Dust Reclamation"
@@ -1126,7 +1120,7 @@ The "The Great Conquering: Rerun" event has ended. The remaining "Leonian Barbec
     Text = "Mythag University Committee"
   },
   Mail_133703_Desc = {
-    Text = "Dear Keeper:\nThe current {s1} Version has ended. Your remaining \"Ethereal Core\" have been automatically converted into \"Pure Core\" at a 1:1 ratio. A total of \"Pure Core\" × {s1} have been converted. Please remember to check your rewards."
+    Text = "Dear Keeper:\nThe current {s1} Version has ended. Your remaining \"Ethereal Core\" have been automatically converted into \"Pure Core\" at a 1:1 ratio. A total of \"Pure Core\" × {s2} have been converted. Please remember to check your rewards."
   },
   Mail_133703_Name = {
     Text = "\"Ethereal Core\" Conversion Notice"
@@ -1169,7 +1163,7 @@ The current {s1} Version is coming to an end. Please make sure to use your remai
   },
   Mail_134068_Sender = {Text = "Saya"},
   Mail_139809_Desc = {
-    Text = "Dear Keeper:\n        Thank you for your support and recognition of [Ere Oblivion's Dawn.] To provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey. As a token of our appreciation, we have prepared Silver × 200 as a reward, Claimable: upon completing the survey. The survey deadline is May 16 at 9:00. Please be sure to fill it out in time.\n        <SurveyLink:[Click here to fill out the survey]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely make Mythag University better and better!\n        — May the Silver Key light your path."
+    Text = "Dear Keeper:\n        Thank you for your support and recognition of \"Morimens.\" To provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey. As a token of our appreciation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the survey. The survey deadline is May 16 at 9:00. Please be sure to fill it out in time.\n        <SurveyLink:[Click here to fill out the survey]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely make Mythag University better and better!\n        — May the Silver Key light your path."
   },
   Mail_139809_Name = {
     Text = "Version Experience Survey V2.5.0"
@@ -1178,7 +1172,7 @@ The current {s1} Version is coming to an end. Please make sure to use your remai
     Text = "Mythag Affairs Office"
   },
   Mail_139927_Desc = {
-    Text = "Dear Keeper:\nThe \"Invisible Symphony: Rerun\" event has Ended. Your remaining \"Aria's Peak\" have been converted at a rate of 40 × Rose Scrip each. Please collect them."
+    Text = "Dear Keeper:\nThe \"Invisible Symphony: Rerun\" event has ended. Your remaining \"Aria's Peak\" have been converted at a rate of 40 × Rose Scrip each. Please collect them."
   },
   Mail_139927_Name = {
     Text = "Aria's Peak Converted"
@@ -1187,7 +1181,7 @@ The current {s1} Version is coming to an end. Please make sure to use your remai
     Text = "Mythag University Committee"
   },
   Mail_140084_Desc = {
-    Text = "Dear Keeper:\nThe \"A Million Suns Descend: Rerun\" event has Ended. The Remaining \"\"Seal\" of Wealth\", \"\"Seal\" of Bloodfeast\", and \"\"Seal\" of War\" in your possession will be converted at a rate of Rose Scrip × 40 per piece. Please remember to check your inbox."
+    Text = "Dear Keeper:\nThe \"A Million Suns Descend: Rerun\" event has ended. The remaining \"Seal of Wealth\", \"Seal of Bloodfeast\", and \"Seal of War\" in your possession will be converted at a rate of Rose Scrip × 40 per piece. Please remember to check your inbox."
   },
   Mail_140084_Name = {
     Text = "Bullet Recovery"
@@ -1218,7 +1212,7 @@ The "Til the Snow Melts: Rerun" event has concluded. The remaining event currenc
     Text = "Mythag University Committee"
   },
   Mail_140751_Desc = {
-    Text = "Dear Keeper:\nThe \"Before Spring Fades: Rerun\" event has Ended. The Remaining \"Poems of Joy\", \"Poems of Sorrow\", and \"Poems of Regret\" in your possession will be converted at a rate of Rose Scrip × 40 per piece. Please check your inbox."
+    Text = "Dear Keeper:\nThe \"Before Spring Fades: Rerun\" event has ended. The remaining \"Poems of Joy\", \"Poems of Sorrow\", and \"Poems of Regret\" in your possession will be converted at a rate of Rose Scrip × 40 per piece. Please check your inbox."
   },
   Mail_140751_Name = {
     Text = "Poem Converted"
@@ -1236,7 +1230,7 @@ The "Til the Snow Melts: Rerun" event has concluded. The remaining event currenc
     Text = "Mythag University Committee"
   },
   Mail_141470_Desc = {
-    Text = "Dear Keeper:\nThe \"Mirrored Prisoner: Rerun\" event has Ended. The Remaining \"Common Sense Textbook\", \"Mathematics Textbook\", and \"Literature Textbook\" in your possession will be converted at a rate of Rose Scrip × 40 per piece. Please remember to check your inbox."
+    Text = "Dear Keeper:\nThe \"Mirrored Prisoner: Rerun\" event has ended. The remaining \"General Studies Textbook\", \"Mathematics Textbook\", and \"Literature Textbook\" in your possession will be converted at a rate of Rose Scrip × 40 per piece. Please remember to check your inbox."
   },
   Mail_141470_Name = {
     Text = "Mirrored Prisoner Currency Converted"
@@ -1266,7 +1260,7 @@ Tonight, a story known to no other awaits your arrival.
 Arachne]]
   },
   Mail_141507_Name = {
-    Text = "A Hidden Story"
+    Text = "A Hidden Story..."
   },
   Mail_141507_Sender = {Text = "Arachne"},
   Mail_141833_Desc = {
@@ -1279,7 +1273,7 @@ Arachne]]
     Text = "Mythag University Committee"
   },
   Mail_141957_Desc = {
-    Text = "Dear Keeper:\n        Thank you for your support and recognition of [Morimens]. In order to provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey questionnaire. As a token of our appreciation for your cooperation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the questionnaire. The questionnaire closes at 9:00 on February 15. Please make sure to fill it out in time.\n        <SurveyLink:[Click here to fill out]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely help make Mythag University better and better!\n        — May the Silver Key light your path."
+    Text = "Dear Keeper:\n        Thank you for your support and recognition of \"Morimens\". In order to provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey questionnaire. As a token of our appreciation for your cooperation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the questionnaire. The questionnaire closes at 9:00 on February 15. Please make sure to fill it out in time.\n        <SurveyLink:[Click here to fill out]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely help make Mythag University better and better!\n        — May the Silver Key light your path."
   },
   Mail_141957_Name = {
     Text = "Version Experience Survey V2.7.2"
@@ -1288,7 +1282,7 @@ Arachne]]
     Text = "Mythag Affairs Office"
   },
   Mail_141958_Desc = {
-    Text = "Dear Keeper:\n        Thank you for your support and recognition of [Morimens]. In order to provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey questionnaire. As a token of our appreciation for your cooperation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the questionnaire. The questionnaire closes at 9:00 on December 21. Please make sure to fill it out in time.\n        <SurveyLink:[Click here to fill out]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely help make Mythag University better and better!\n        — May the Silver Key light your path."
+    Text = "Dear Keeper:\n        Thank you for your support and recognition of \"Morimens\". In order to provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey questionnaire. As a token of our appreciation for your cooperation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the questionnaire. The questionnaire closes at 9:00 on December 21. Please make sure to fill it out in time.\n        <SurveyLink:[Click here to fill out]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely help make Mythag University better and better!\n        — May the Silver Key light your path."
   },
   Mail_141958_Name = {
     Text = "Version Experience Survey V2.7.0"
@@ -1297,7 +1291,7 @@ Arachne]]
     Text = "Mythag Affairs Office"
   },
   Mail_141959_Desc = {
-    Text = "Dear Keeper:\n        Thank you for your support and recognition of [Morimens]. In order to provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey questionnaire. As a token of our appreciation for your cooperation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the questionnaire. The questionnaire closes at 9:00 on January 18. Please make sure to fill it out in time.\n        <SurveyLink:[Click here to fill out]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely help make Mythag University better and better!\n        — May the Silver Key light your path."
+    Text = "Dear Keeper:\n        Thank you for your support and recognition of \"Morimens\". In order to provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey questionnaire. As a token of our appreciation for your cooperation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the questionnaire. The questionnaire closes at 9:00 on January 18. Please make sure to fill it out in time.\n        <SurveyLink:[Click here to fill out]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely help make Mythag University better and better!\n        — May the Silver Key light your path."
   },
   Mail_141959_Name = {
     Text = "Version Experience Survey V2.7.1"
@@ -1306,7 +1300,7 @@ Arachne]]
     Text = "Mythag Affairs Office"
   },
   Mail_141960_Desc = {
-    Text = "Dear Keeper:\n        Thank you for your support and recognition of [Morimens]. In order to provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey questionnaire. As a token of our appreciation for your cooperation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the questionnaire. The questionnaire closes at 9:00 on March 15. Please make sure to fill it out in time.\n        <SurveyLink:[Click here to fill out]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely help make Mythag University better and better!\n        — May the Silver Key light your path."
+    Text = "Dear Keeper:\n        Thank you for your support and recognition of \"Morimens\". In order to provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey questionnaire. As a token of our appreciation for your cooperation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the questionnaire. The questionnaire closes at 9:00 on March 15. Please make sure to fill it out in time.\n        <SurveyLink:[Click here to fill out]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely help make Mythag University better and better!\n        — May the Silver Key light your path."
   },
   Mail_141960_Name = {
     Text = "Version Experience Survey V2.7.3"
@@ -1315,7 +1309,7 @@ Arachne]]
     Text = "Mythag Affairs Office"
   },
   Mail_141961_Desc = {
-    Text = "Dear Keeper:\n        Thank you for your support and recognition of [Morimens]. In order to provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey questionnaire. As a token of our appreciation for your cooperation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the questionnaire. The questionnaire closes at 9:00 on April 12. Please make sure to fill it out in time.\n        <SurveyLink:[Click here to fill out]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely help make Mythag University better and better!\n        — May the Silver Key light your path."
+    Text = "Dear Keeper:\n        Thank you for your support and recognition of \"Morimens\". In order to provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey questionnaire. As a token of our appreciation for your cooperation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the questionnaire. The questionnaire closes at 9:00 on April 12. Please make sure to fill it out in time.\n        <SurveyLink:[Click here to fill out]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely help make Mythag University better and better!\n        — May the Silver Key light your path."
   },
   Mail_141961_Name = {
     Text = "Version Experience Survey V2.7.4"
@@ -1324,7 +1318,7 @@ Arachne]]
     Text = "Mythag Affairs Office"
   },
   Mail_141962_Desc = {
-    Text = "Dear Keeper:\n        Thank you for your support and recognition of [Morimens]. In order to provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey questionnaire. As a token of our appreciation for your cooperation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the questionnaire. The questionnaire closes at 9:00 on May 10. Please make sure to fill it out in time.\n        <SurveyLink:[Click here to fill out]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely help make Mythag University better and better!\n        — May the Silver Key light your path."
+    Text = "Dear Keeper:\n        Thank you for your support and recognition of \"Morimens\". In order to provide Keepers with a better gaming experience at Mythag University, we sincerely invite you to fill out the following experience survey questionnaire. As a token of our appreciation for your cooperation, we have prepared Silver × 200 as a reward, which can be claimed upon completing the questionnaire. The questionnaire closes at 9:00 on May 10. Please make sure to fill it out in time.\n        <SurveyLink:[Click here to fill out]>\n        We will carefully consider every Keeper's suggestions, and your feedback will surely help make Mythag University better and better!\n        — May the Silver Key light your path."
   },
   Mail_141962_Name = {
     Text = "Version Experience Survey V2.7.5"
@@ -1342,7 +1336,9 @@ Arachne]]
     Text = "Your Dear \"Uncle\""
   },
   Mail_143935_Desc = {
-    Text = "Dear Keeper:\nThe \"Suggested Translation\" event has Ended. The Keeper's Remaining \"Suggested Translation,\" \"Suggested Translation,\" and \"Suggested Translation\" have been converted at a rate of 40 × \"Rose Scrip\" per piece. Please remember to collect them."
+    Text = [[
+Dear Keeper:
+The "Temporary Text" event has Ended. Any remaining "Temporary Text" held by the Keeper has been converted at a rate of 40 Rose Scrip per item. Please remember to check your mail.]]
   },
   Mail_143935_Name = {
     Text = "Suggested Translation Reclamation"
@@ -1366,24 +1362,6 @@ Arachne]]
     Text = "Seaside Shells Recover"
   },
   Mail_145468_Sender = {
-    Text = "Mythag University Committee"
-  },
-  Mail_146401_Desc = {
-    Text = "Calendars are a tedious invention. No day differs from another—today included.\nBy your calendar, today is the day I was born. Though \"born\" is hardly the right word for me. I am a shard torn from chaos, a blade forged and honed through countless battles. No womb created me; I was shaped by every opponent who ever crossed swords with me. And you—\nyou are the most vital of them all.\nYour kind holds days like this dear. Feasts, gifts, well-wishes—I need none of them.\nI need only a battle.\nYou've done remarkable things, these past days. But I know what you've shown is far from your limit.\nAt dusk today, the training grounds. Bring your weapon; I'll be waiting. Forget win or lose, live or die. The unreserved clash of our blades is the only gift I desire.\nShow me what a fragment of @4 is truly capable of.\nI think you'll surprise me, my \"opponent.\""
-  },
-  Mail_146401_Name = {
-    Text = "My Only Expectation"
-  },
-  Mail_146401_Sender = {
-    Text = "Lotan: Cetarchon"
-  },
-  Mail_146873_Desc = {
-    Text = "Dear Keeper:\nThe \"Suggested Translation\" event has Ended. The Keeper's Remaining \"Suggested Translation,\" \"Suggested Translation,\" and \"Suggested Translation\" have been converted at a rate of 40 × \"Rose Scrip\" per piece. Please remember to collect them."
-  },
-  Mail_146873_Name = {
-    Text = "Suggested Translation Reclamation"
-  },
-  Mail_146873_Sender = {
     Text = "Mythag University Committee"
   },
   Mail_147081_Desc = {
@@ -1510,18 +1488,27 @@ Dear Keeper:
         To address this, in the current V2.6.2 update, we have retroactively completed the Clear progress for the "New King" Stage for Keepers who had already Cleared the subsequent Stages after "New King" prior to the update, and have simultaneously issued the corresponding first-Clear rewards. Please check your inbox.]]
   },
   Mail_148514_Name = {
-    Text = "\"Desecrate\" Progress补齐"
+    Text = "\"Desecrate\" Progress Completion"
   },
   Mail_148514_Sender = {
     Text = "Mythag University Committee"
   },
   Mail_148515_Desc = {
-    Text = "Dear Keeper:\n\nTa-da~ Surprised, aren't you? This is this fairy's first birthday in Mythag, and so——\nWould you believe it! No promotional emails, no worship Invitations, not even a doomsday Prophecy~\nBut don't be disappointed — this fairy has of course prepared something far more precious and wonderful for the most special of devotees.\nAs an Omniscient and Omnipotent fairy godmother, it goes without saying that I can anticipate all those perfectly understandable doubts and reservations. While that does make this fairy feel just a little sad, for the sake of spreading the blessings of our faith, minor Sacrifices are always unavoidable.\nSo, please take a step back and think it over — give it a try! There's nothing to lose, and what if it's real? Right?\nThis is a once-a-year opportunity that simply cannot be missed, no matter what~\nNo Sacrifice required, no promises or exchanges needed — all you have to do is join the fairy godmother for a sweet afternoon tea, and you shall discover just how much sincere affection lies buried beneath the ice and snow.\nIsn't that a tempting proposition?\nNote: Please be sure to bring sufficient Leonian Florin to cover the bill — at least 10, 100, or 1000 — the more the merrier.\n\nAwaiting you at that shop we both know,\nCaraboo"
+    Text = "Dear Keeper:\n\nTa-daa~ Surprised? It's my first birthday in Mythag, so—believe it or not—there are no promotional emails, no invitations to worship, not even a doomsday prophecy~\nBut don't be disappointed! Of course I've prepared something much better, much more precious, for my most special believer.\nAs your all-knowing and all-powerful fairy godmother, I can naturally foresee your perfectly understandable doubts and suspicions. They do hurt my feelings a little... but a few small sacrifices are inevitable when spreading the blessings of our Holy Order.\nSo, look at it this way: You have nothing to lose, so why not just give it a try? What if it's all true? Right?\nThis offer comes around only once a year. You wouldn't want to miss it, now would you~?\nNo offerings, no promises, no bargains—all you have to do is join your fairy godmother for a sweet afternoon tea, and you'll discover just how much heartfelt affection for you lies buried beneath the ice and snow.\nNow, doesn't that sound tempting?\nNote: Be sure to bring sufficient Leonian Florins to cover the bill—at least 10, no, 100... better make it 1000. The more the merrier.\n\nWaiting for you at that little shop we both know,\nCaraboo"
   },
   Mail_148515_Name = {
     Text = "☆☆☆Super Bonus Mail☆☆☆"
   },
   Mail_148515_Sender = {Text = "Caraboo"},
+  Mail_148959_Desc = {
+    Text = "Dear Keeper:\nThe \"Should Glory Fade\" event has ended. The remaining Medal of Old have been converted at a rate of \"Rose Scrip\" × 40 each. Please remember to check your rewards."
+  },
+  Mail_148959_Name = {
+    Text = "Medal of Old Conversion"
+  },
+  Mail_148959_Sender = {
+    Text = "Mythag University Committee"
+  },
   Mail_149949_Desc = {
     Text = "This letter has circulated ten thousand times through the realms of the living and the dead. DO NOT DELETE IT!\n\nOn the fifteenth night of the seventh month, the ghost gate yawns wide, the cold wind rises, and the wandering souls come home.\nI am ███ of Hu City in the ancient Empire of Panlong—Yizhi Yè, Zhizha artisan, folder of paper effigies and burnt offerings for the dead, at your service!\n\nBy the decree of the Zhongyuan Ghost Festival, bearing the soul-summoning talisman-writ, I lay this curse upon you tonight. Whoever lays eyes on these words: your soul shall be entered into the register, your name is already inked upon the ledger.\n\nAnd if it is not passed on to fifty souls of the living world before the Hour of Zi, when the night turns to midnight, you shall most certainly—\n\n...your documents shall corrupt one breath before they save...\n...your boba tea shall forever come three pearls short...\n...your Silver Core Communicator shall sit at 1% battery for all eternity—charge it as you may, it shall never fill...\n\nBe a good child and do as you're told: the curse shall unbind itself, the talisman shall burn itself to ash, no vengeful spirit shall trail your heels, and your lamp of life shall burn on and on.\n\nFORWARD IT!! RIGHT NOW!!!"
   },
@@ -1530,13 +1517,117 @@ Dear Keeper:
   },
   Mail_149949_Sender = {Text = "Yizhi Yè"},
   Mail_149985_Desc = {
-    Text = "My Liege,\n\nI hope this sudden letter does not come across as presumptuous. Yet there are certain thoughts I can only confide in you.\nLast night, I had a dream for the first time in a long while. In it, I returned to my childhood home. Everything felt so familiar — my father's gentle, warm hands, the folk songs the maidservant hummed while sweeping, and that white pony that belonged to me... I had thought them long since lost in the mire of memory, yet seeing them again in the dream, they were just as warm as ever.\nWhen I awoke, I saw Mythag's teachers and students chatting idly as they passed by outside the window — so peaceful and serene that, for a moment, I felt the scene was no different from the one in my dream. I also noticed that the invisible presence that clings to me had been unusually quiet since this morning. Could it be that one truly does encounter a stroke of luck on their birthday?\nIf that is indeed the case, perhaps I may allow myself to be a little greedy today......\nI know people often make wishes on their birthdays, as a hope for the year ahead. I long ago stopped daring to hope for anyone's birthday wishes, yet there is one thing I truly wish to have the chance to receive.\nJust as you have entrusted me with your confidence, I will keep nothing from you. So please allow me to share my wish with you:\nIf you have a mission to assign next time, please appoint me as your Escort and let me accompany you.\nNo matter what, I hope that whenever you need help most, I will always be the first to stand before you — to be your most steadfast Shield.\nThis is the wish I make for this year.\n\nOgier"
+    Text = "My lord,\n\nPlease forgive this sudden letter. I hope it doesn't seem too forward of me, but there are thoughts I can share with no one but you.\nLast night, for the first time in a very long while, I had a dream. I found myself back at my old home. Everything was so dear and familiar: my father's broad and gentle hand, the rustic ballads the maid hummed as she swept, and my little white pony... I thought I'd lost all of them to the mire of the past. Seeing them again in the dream filled me with such warmth.\nWhen I woke, I saw the teachers and students of Mythag passing by my window, chatting casually. The scene was so peaceful and lovely that, for a moment, it felt no different from my dream. I also noticed that the formless thing clinging to me has been unusually quiet since dawn. It made me wonder... does a birthday really bring a little good fortune?\nIf that's true, perhaps I can be just a little greedy this once...\nI know people often make wishes on their birthday for the year ahead. I've long felt unworthy of anyone's good wishes; yet there is one thing I find myself longing to ask for.\nJust as you have placed your trust in me, my lord, I will hold nothing back from you. So please allow me to share my wish:\nThe next time you have a mission, please let me accompany you as your guard.\nNo matter what, I wish always to be the first to stand before you whenever you need help—to be your most steadfast shield.\nThis is the wish I make for the year ahead.\n\nOgier"
   },
   Mail_149985_Name = {
-    Text = "A Birthday Wish…"
+    Text = "Birthday Wish..."
   },
   Mail_149985_Sender = {
-    Text = "Oath-Breaker·Ogier"
+    Text = "Ogier: Oathbound"
+  },
+  Mail_151333_Desc = {
+    Text = "Dear Keeper:\nThe \"The Great Pumpkin's Call: Rerun\" event has ended. The remaining lottery items, \"Spooky Pumpkin Candy,\" will be converted at a rate of \"Gifted Silver Prime × 60\" for each item. Please check your rewards, Keeper."
+  },
+  Mail_151333_Name = {
+    Text = "Spooky Pumpkin Candy Recovery"
+  },
+  Mail_151333_Sender = {
+    Text = "Mythag University Committee"
+  },
+  Mail_151486_Desc = {
+    Text = [[
+Dear Keeper,
+The "Abyss Sacrifice: Rerun" event has ended. The remaining "Sacrificial Tears," "Sacrificial Blood," and "Sacrificial Marrow" will be converted at a rate of "Rose Scrip * 40" per item. Please remember to check your rewards.]]
+  },
+  Mail_151486_Name = {
+    Text = "Abyss Sacrifice Currency Converted"
+  },
+  Mail_151486_Sender = {
+    Text = "Mythag University Committee"
+  },
+  Mail_151908_Desc = {
+    Text = [[
+Dear Keeper:
+The "And Then There Were None" event has ended. The remaining "Dire Toad Token," "Pale Toad Token," and "Toad Belle Token" will be converted at a rate of one for "Rose Scrip *40." Please remember to check your rewards.]]
+  },
+  Mail_151908_Name = {
+    Text = "Toad Token Recovery"
+  },
+  Mail_151908_Sender = {
+    Text = "Mythag University Committee"
+  },
+  Mail_152217_Desc = {
+    Text = "My dearest Little Jasmine,\nThe full moon has come round again. In my homeland, no other moon of the year is quite like this one.\nThe people of the Panlong Empire believe the moon is at its fullest on this night. However far they may have wandered, they make the long journey home to their families.\nIt was once a truly wondrous land. They listened to the wind, to the rain, to every omen of the heavens. They believed all things had spirits. In their tales, a blooming peony, an ancient painting turned immortal, a serpent that had lived for tens of thousands of years would cross the vast divides of heaven and earth to come and whisper words of love to them.\nThe people of Panlong would never accept that their beloved was nowhere to be found. They would search the heavens above and the underworld below; they would seek immortality or rebirth; they would become butterflies, or pairs of mandarin ducks, or trees growing slowly into each other's embrace—they would do anything to stay together forever.\nI could never quite understand such longing in the past—<Italic:So bright the moon... yet even at its fullest, it must wane.>\nThe loveliest thing about the moon is that, at its fullest, it is already on the verge of waning. Without parting, there would be no joy in reunion. It is the long pain of separation that makes those brief moments together so very sweet.\nNew lovers or old—people are all so tiresomely alike in the end.\nWithout suffering, what would make love precious?\nAnd yet, what I wish for now is... <Italic:So bright the moon... just as it shone this time last year.>\nLovers, family, dearest friends—in the Panlong Empire, we insist on never parting from those we love, through life after life, for all eternity. That is simply how we are.\nAnd so I took up my pen to write you this blessing. As for what, exactly, I am wishing for...\nHee...\nLittle Jasmine, you have always been the cleverest of all. Surely you can read between the lines?\nBut don't fret. There is no need to trouble the myriad gods and Buddhas of the East, or whatever savior you have in the West. I shall see to it myself that my Little Jasmine and I are never parted, through this life and every life to come.\nP.S.\nThe pastries in these foreign lands always taste a bit odd. Tonight, in Dreamless Land, I shall bring my Little Jasmine some... more interesting treats.\n\"Qian Shan\""
+  },
+  Mail_152217_Name = {
+    Text = "On This Festive Occasion..."
+  },
+  Mail_152217_Sender = {
+    Text = "\"Qian Shan\""
+  },
+  Mail_152221_Desc = {
+    Text = [[
+Candy candy candy candy candy!
+Bloop-bloop~ Today is All Saints' Day! Candy! For Aurita!
+Trick or treat! Bloop-bloop~
+Hurry hurry, give all the sweets to Aurita~
+Or Aurita will stay right beside you, blowing bubbles nonstop: Bloop-bloop~ Bloop-bloop~
+Pleeease pleeease pretty pleeease~]]
+  },
+  Mail_152221_Name = {
+    Text = "Trick or... or..."
+  },
+  Mail_152221_Sender = {Text = "Aurita"},
+  Mail_152222_Desc = {
+    Text = [[
+Today is the Solstice Passage.
+I know that on this day, you mortals gather with your families by the hearth to share hot soup and sweet treats.
+What a touching little scene! Why, I am almost moved...
+Alas, as my last few husbands all met untimely ends, such domestic warmth is rather difficult for me to arrange.
+I hereby invite you to spend the Solstice Passage with me at my castle.
+If you are concerned that accepting my invitation might slight your other friends, there is no need for alarm. I have already had Ramona, William, and the others "invited" as well. They are, at this very moment, comfortably settled in the banquet hall.
+As for whether they came willingly... heh, a trifling matter, hardly worth discussing.
+The wine has been warmed, the feast prepared, and there are forty-five minutes until dinner begins.
+Forty-four.
+It would be terribly rude to keep me waiting.]]
+  },
+  Mail_152222_Name = {
+    Text = "A Mysterious Invitation..."
+  },
+  Mail_152222_Sender = {Text = "Wanda"},
+  Mail_152323_Desc = {
+    Text = "Keeper:\n\nDeep within the Mythag library, I discovered an ancient alchemical treatise written in archaic script, which records dozens of potion recipes I have never seen before.\nOne of them can bewitch the mind, causing those who ingest it to develop an intense love for one another—the very reason behind the legendary tragedy of Tristan and Isolde.\nThe notes on the recipe state that there is a risk of inhalation during brewing, which will trigger the corresponding effect for a brief period.\nEven for a fleeting moment, I have no desire to hold hands and gaze starry-eyed at that Prophet instructor, or I would be haunted by such an embarrassing scene every single day for the rest of my life.\nTherefore, consider it a birthday gift to me and come be my assistant. I'll be waiting for you in the cauldron.\n\nVivian"
+  },
+  Mail_152323_Name = {
+    Text = "Potion Plan..."
+  },
+  Mail_152323_Sender = {Text = "Vivian"},
+  Mail_152324_Desc = {
+    Text = "Keeper:\n\nLong, long ago, on this day every year, the entire principality would hold celebrations to honor the festival of the Princess. As a mere child, I sat atop a towering float, listening to the cheers of my subjects. Their words brimmed with ardent adoration and extravagant praise, much of which hardly suited who I was as a little child.\nBack then, I even felt weary—tired of responding to that flattery, tired of living up to the entire realm's expectations of their princess.\nLooking back now, how arrogant I was, even taking this unprompted adoration for granted as something inherently mine.\nUntil rumors of the Witch Princess's curse began brewing throughout the realm. Love turned to fear, praise became curses, and war and death reduced the principality to scorched earth.\nOnly then did I realize that it was never something I inherently deserved, but rather sprang from the unspent goodwill of the people.\nSo, the birthday ceremony that everyone at Mythag prepared for me, recreating the moments from my memory, must also be a manifestation of such goodwill.\nIf possible, I hope you will join this parade of goodwill as well. For moments of fleeting joy like this, once missed, will never come again.\n\nVivian"
+  },
+  Mail_152324_Name = {Text = "Parade..."},
+  Mail_152324_Sender = {Text = "Vivian"},
+  Mail_153045_Desc = {
+    Text = [[
+Dear Keeper:
+The "Dark Side of the Canvas: Rerun" event has ended. The remaining "Paint of Truth," "Paint of Dreams," and "Paint of Madness" will be converted at a rate of "Rose Scrip* 40" per item. Please remember to check your rewards.]]
+  },
+  Mail_153045_Name = {
+    Text = "Dye Recovery"
+  },
+  Mail_153045_Sender = {
+    Text = "Mythag University Committee"
+  },
+  Mail_153913_Desc = {
+    Text = [[
+Dear Keeper:
+The "Temporary Text" event has Ended. Any remaining "Temporary Text" held by the Keeper has been converted at a rate of 40 Rose Scrip per item. Please remember to check your mail.]]
+  },
+  Mail_153913_Name = {
+    Text = "Suggested Translation Reclamation"
+  },
+  Mail_153913_Sender = {
+    Text = "Mythag University Committee"
   },
   Mail_18019_Desc = {
     Text = [[
@@ -2025,7 +2116,7 @@ Lily]]
   Mail_25147_Desc = {
     Text = [[
 Dear Keeper,
-       In the V1.1.0 update, the Phantasmal Dive weekly point rewards have been replaced with new "Weekly Trial". To ensure fairness, we will compensate those who had unlocked "Phantasmal Dive" but had not claimed all the weekly point rewards and logged in before 5:00 AM on January 15th with the unclaimed weekly point rewards. Please check.]]
+In the V1.1.0 update, the Phantasmal Dive weekly point rewards have been replaced with new "Weekly Trial". To ensure fairness, we will compensate those who had unlocked "Phantasmal Dive" but had not claimed all the weekly point rewards and logged in before 5:00 AM on January 15th with the unclaimed weekly point rewards. Please check.]]
   },
   Mail_25147_Name = {
     Text = "V1.1.0 Phantasmal Dive Weekly Score Reward Compensation"
@@ -2036,7 +2127,7 @@ Dear Keeper,
   Mail_25148_Desc = {
     Text = [[
 Dear Keeper,
-       In the V1.1.0 update, the "Weekly Reward" for Traphase (beta) has been removed and replaced with "Weekly Trial," which shares the same progress and rewards as Phantasmal Dive's "Weekly Trial". In the spirit of fairness, we will compensate Keepers who had already unlocked "Traphase (beta)" but haven't completed or claimed this week's "Weekly Reward," and logged into the game before January 15th, 5:00 AM (UTC+8), with 1,000 D-Jewels. Please check your rewards.]]
+In the V1.1.0 update, the "Weekly Reward" for Traphase (beta) has been removed and replaced with "Weekly Trial," which shares the same progress and rewards as Phantasmal Dive's "Weekly Trial". In the spirit of fairness, we will compensate Keepers who had already unlocked "Traphase (beta)" but haven't completed or claimed this week's "Weekly Reward," and logged into the game before January 15th, 5:00 AM (UTC+8), with 1,000 D-Jewels. Please check your rewards.]]
   },
   Mail_25148_Name = {
     Text = "V1.1.0 Traphase Weekly Rewards Compensation"
@@ -2077,7 +2168,7 @@ I await your answer in the Land of Nonexistence.
     Text = "Day of Birth..."
   },
   Mail_35231_Desc = {
-    Text = "Dear Keeper,\nThank you for your support and recognition of Morimens. To provide a better gaming experience for Keepers at Mythag University, we invite you to fill out the following experience survey. As a token of our appreciation, we have prepared [Silver*200] as a reward, which you can claim upon completing the survey.\n<SurveyLink:[Click here to fill it out]>\nWe will take every Keeper's suggestion seriously, and your feedback will surely make Mythag University better and better!\n—May the Silver key guide your way."
+    Text = "Dear Keeper,\nThank you for your support and recognition of \"Morimens\". To provide a better gaming experience at Mythag University, we cordially invite you to complete the following experience survey. As a token of appreciation, we've prepared [Silver*200] as a reward, which you can claim upon completion.\n<SurveyLink:[Click here to fill it out]>\nWe value every Keeper's input and will seriously consider all suggestions - your feedback will surely help make Mythag University even better!\n—May the Silver key guide your way."
   },
   Mail_35231_Name = {
     Text = "Version Experience Survey V1.1 Pt.1"
@@ -2169,7 +2260,7 @@ I await your answer in the Land of Nonexistence.
   Mail_36865_Desc = {
     Text = [[
 Dear Keeper,
-       In the V1.2.4 update, we have adjusted the rewards for the "Phantasmal Dive" Weekly Trial and will no longer include "D-Jewels," "Mimetic Crystals," and "Rose Scrip" as rewards. To uphold fairness, we will compensate Keepers who had unlocked "Phantasmal Dive" prior to the update but have not fully claimed this week's trial rewards with the original unclaimed "D-Jewels," "Mimetic Crystals," and "Rose Scrip". This compensation will be available to those who log in before March 11th at 5:00. Please check your rewards.]]
+In the V1.2.4 update, we have adjusted the rewards for the "Phantasmal Dive" Weekly Trial and will no longer include "D-Jewels," "Mimetic Crystals," and "Rose Scrip" as rewards. To uphold fairness, we will compensate Keepers who had unlocked "Phantasmal Dive" prior to the update but have not fully claimed this week's trial rewards with the original unclaimed "D-Jewels," "Mimetic Crystals," and "Rose Scrip". This compensation will be available to those who log in before March 11th at 5:00. Please check your rewards.]]
   },
   Mail_36865_Name = {
     Text = "V1.2.4 Weekly Trial Reward Adjustment Compensation"
@@ -2180,7 +2271,7 @@ Dear Keeper,
   Mail_36866_Desc = {
     Text = [[
 Dear Keeper,
-       In the V1.2.4 update, clearing the "Psyche Deepdive" stages "Blood and Sand," "Twisted Core," and "The Knight's Wish" in Normal mode unlocks new Posse: "Roaring Blood and Sand," "Ephemeral Eternity," and "The Final Vow." For Keepers who had completed these chapters in Normal mode prior to the update, we will issue the corresponding Posse as compensation. Please check your rewards.]]
+In the V1.2.4 update, clearing the "Psyche Deepdive" stages "Blood and Sand," "Twisted Core," and "The Knight's Wish" in Normal mode unlocks new Posse: "Roaring Blood and Sand," "Ephemeral Eternity," and "The Final Vow." For Keepers who had completed these chapters in Normal mode prior to the update, we will issue the corresponding Posse as compensation. Please check your rewards.]]
   },
   Mail_36866_Name = {
     Text = "V1.2.4 Psyche Deepdive Posse Reissue"
@@ -2213,7 +2304,7 @@ Based on the highest difficulty cleared in "Phantasmal Dive" yesterday, you will
   Mail_39293_Desc = {
     Text = [[
 Dear Keeper,
-       In V1.2.7 update, completing the Psyche Deepdive "Melodic Sculpting," "Pale Descendant," and "One Step Away" in Normal mode unlocks new Posse: "Bone-Chilling Embrace," "Lakeside Glimpse," and "Gateway of Retrospection". For Keepers who completed these chapters in Normal mode before the update, we will compensate with the corresponding Posse. Please check your rewards.]]
+In the V1.2.7 update, completing the Psyche Deepdive "Melodic Sculpting," "Pale Descendant," and "One Step Away" in Normal mode unlocks new Posse: "Bone-Chilling Embrace," "Lakeside Glimpse," and "Gateway of Retrospection". For Keepers who completed these chapters in Normal mode before the update, we will compensate with the corresponding Posse. Please check your rewards.]]
   },
   Mail_39293_Name = {
     Text = "V1.2.7 Psyche Deepdive Posse Reissue"
@@ -2282,7 +2373,7 @@ You performed fieldwork during yesterday's Phantasmal Dive with the investigatio
   Mail_44831_Desc = {
     Text = [[
 Dear Keeper,
-       In the V1.3.0 update, clearing the Special Ops "Phantom of the Rainy Town," "Tribute to the Rose," and "The Magic of Stories" in Normal mode unlocks new Posse: "Truth Behind Grey Mist," "Victory of Roses," and "Midsummer Vision". For Keepers who had completed these chapters in Normal mode prior to the update, we will issue the corresponding Posse as compensation. Please check your rewards.]]
+In the V1.3.0 update, clearing the Special Ops "Phantom of the Rainy Town," "Tribute to the Rose," and "The Magic of Stories" in Normal mode unlocks new Posse: "Truth Behind Grey Mist," "Victory of Roses," and "Midsummer Vision". For Keepers who had completed these chapters in Normal mode prior to the update, we will issue the corresponding Posse as compensation. Please check your rewards.]]
   },
   Mail_44831_Name = {
     Text = "V1.3.0 Special Ops Posse Reissue"
@@ -2627,7 +2718,7 @@ The "Feast of Flames: Rerun" event has ended. The remaining "Original Tibia," "T
   Mail_61155_Desc = {
     Text = [[
 Dear Keeper,
-The "Manifold Healing: Rerun" event has ended. We will retrieve the remaining event currency "Memory Puzzle" at the exchange rate of "Rose Scrip *40" per unit. Please remember to check your rewards.]]
+The "Manifold Healing: Rerun" event has ended. We will retrieve the remaining event currency "Memory Puzzle" at the exchange rate of 40 Rose Scrips per unit. Please remember to check your rewards.]]
   },
   Mail_61155_Name = {
     Text = "Memory Puzzle Converted"
@@ -3081,7 +3172,7 @@ Ramona]]
   Mail_68923_Sender = {Text = "Wanda"},
   Mail_68924_Desc = {
     Text = [[
-<Del:West-Whelp><Del:Kelper>Keeper,
+<Del:West-Whelp>KelperKeeper,
 I originally didn't plan to write such mushy stuff again, but Aigis kept nagging me about some commemorative significance, insisting that I write this letter to you.
 For Aigis's sake, I'll reluctantly say a few words. Well, it's been a year since I've been here. Overall, I'm satisfied with the school's accommodation and food, but the bedsheets in the dormitory are really too slippery, making it hard for me to get used to sleeping. Don't you think only coarse cotton sheets are comfortable to sleep on?
 If I had to nitpick, it's that the cuisine in the cafeteria is too healthy. Although I feel full after eating, I always feel there's no flavor in my mouth, which is completely incomparable to street food!
@@ -3689,7 +3780,7 @@ The 1.5th Anniversary event has concluded. Your remaining Basic Skin Voucher (Ph
   Mail_90231_Desc = {
     Text = [[
 Dear Keeper,
-The "Mirrored Prisoner" event has ended. Any remaining "Common Sense Textbooks," "Mathematics Textbooks," and "Literature Textbooks" in a Keeper's possession will now be converted at a rate of 1 item = 40 Rose Scrips. Please remember to check your collection.]]
+The "Mirrored Prisoner" event has ended. Any remaining "General Studies Textbooks," "Mathematics Textbooks," and "Literature Textbooks" in a Keeper's possession will now be converted at a rate of 1 item = 40 Rose Scrips. Please remember to check your collection.]]
   },
   Mail_90231_Name = {
     Text = "Mirrored Prisoner Currency Converted"
@@ -3699,8 +3790,8 @@ The "Mirrored Prisoner" event has ended. Any remaining "Common Sense Textbooks,"
   },
   Mail_91725_Desc = {
     Text = [[
-Dear Keeper:
-The "Abyss Sacrifice: Rerun" event has ended. The remaining "Sacrificial Tears," "Sacrificial Blood," and "Sacrificial Marrow" will be converted at a rate of "Rose Scrip* 40" per item. Please remember to check your rewards.]]
+Dear Keeper,
+The "Abyss Sacrifice: Rerun" event has ended. The remaining "Sacrificial Tears," "Sacrificial Blood," and "Sacrificial Marrow" will be converted at a rate of "Rose Scrip * 40" per item. Please remember to check your rewards.]]
   },
   Mail_91725_Name = {
     Text = "Abyss Sacrifice Currency Converted"

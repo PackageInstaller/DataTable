@@ -15321,8 +15321,8 @@ local AwakerSkillUpgrade = readonly({
       })
     })
   },
-  [94451] = {
-    ID = 94451,
+  [148578] = {
+    ID = 148578,
     data_list = readonly({
       readonly({
         SkillLevel = 1,
@@ -15833,8 +15833,8 @@ local AwakerSkillUpgrade = readonly({
       })
     })
   },
-  [130384] = {
-    ID = 130384,
+  [151844] = {
+    ID = 151844,
     data_list = readonly({
       readonly({
         SkillLevel = 1,
@@ -16089,8 +16089,8 @@ local AwakerSkillUpgrade = readonly({
       })
     })
   },
-  [78754] = {
-    ID = 78754,
+  [153811] = {
+    ID = 153811,
     data_list = readonly({
       readonly({
         SkillLevel = 1,

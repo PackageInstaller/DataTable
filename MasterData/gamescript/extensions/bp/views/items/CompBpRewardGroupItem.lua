@@ -92,8 +92,7 @@ function CompBpRewardGroupItem:_InitCommonReward()
               local energyItemId = DT.GetConstant("EnergyItemTid")
               local energyItemNum = bpRewardData.tid == energyItemId and bpRewardData.num or 0
               if energyItemNum > 0 then
-                do return GetEnergyCheckUtils.EnergyIsOverMax end
-                return GetEnergyCheckUtils.EnergyIsOverMax, energyItemNum
+                return GetEnergyCheckUtils.EnergyIsOverMax(energyItemNum)
               else
                 return false
               end
@@ -119,8 +118,7 @@ function CompBpRewardGroupItem:_InitCommonReward()
 end
 
 function CompBpRewardGroupItem:_GetState(bpRewardData)
-  do return BattlePassDataUtils.GetRewardItemState, bpRewardData.unlockLevel, bpRewardData.bpRewardType end
-  return BattlePassDataUtils.GetRewardItemState, bpRewardData.unlockLevel, bpRewardData.bpRewardType, bpRewardData.tid
+  return BattlePassDataUtils.GetRewardItemState(bpRewardData.unlockLevel, bpRewardData.bpRewardType, bpRewardData.tid)
 end
 
 function CompBpRewardGroupItem:_GetShowLevel()
@@ -129,12 +127,10 @@ end
 
 function CompBpRewardGroupItem:_GetTextGrade()
   if self:_CheckIsExtraReward() then
-    do return LT.Text end
-    return LT.Text, "BPExtraLvAwardTxt", nil, nil
+    return LT.Text("BPExtraLvAwardTxt")
   end
   local showVal = self:_GetShowLevel()
-  do return string.format, (LT.Text("BattlePassLevel")) end
-  return string.format, LT.Text("BattlePassLevel"), showVal
+  return string.format(LT.Text("BattlePassLevel"), showVal)
 end
 
 function CompBpRewardGroupItem:_GetImageFinishVisiable()

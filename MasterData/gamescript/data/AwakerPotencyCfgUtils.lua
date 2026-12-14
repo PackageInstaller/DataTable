@@ -16,8 +16,7 @@ function AwakerPotencyCfgUtils.GetCfgField(field, potencyTid)
 end
 
 function AwakerPotencyCfgUtils.IsMaxPotency(potencyTid)
-  do return AwakerPotencyCfgUtils.GetCfgField, "IfMaxPotency" end
-  return AwakerPotencyCfgUtils.GetCfgField, "IfMaxPotency", potencyTid
+  return AwakerPotencyCfgUtils.GetCfgField("IfMaxPotency", potencyTid)
 end
 
 local AwakerTid2PotencyTidsDict = {}

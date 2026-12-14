@@ -6,7 +6,7 @@ local Text_ErrCode = readonly({
     Text = "কমান্ড বিদ্যমান নেই"
   },
   ErrCode_ERR_ACTIVITY_FINISH_Desc = {
-    Text = "ইভেন্টটি সমাপ্ত হয়েছে।"
+    Text = "ইভেন্ট শেষ হয়েছে"
   },
   ErrCode_ERR_ACTIVITY_LOGINDAILY_Desc = {
     Text = "লগইন দিনের সংখ্যা অপর্যাপ্ত, পুরস্কার গ্রহণ করা সম্ভব নয়"
@@ -45,7 +45,7 @@ local Text_ErrCode = readonly({
     Text = "দক্ষতা উন্নয়ন অর্জনের শর্ত পূরণ হয়নি"
   },
   ErrCode_ERR_AWAKER_NOT_BREAKLEVEL_Desc = {
-    Text = "জাগ্রতের এডিফাই স্তর অপর্যাপ্ত"
+    Text = "স্তর অপর্যাপ্ত"
   },
   ErrCode_ERR_AWAKER_START_DROP_DATE_Desc = {
     Text = "জাগরণকারী এখনো সংগ্রহযোগ্য নয়"
@@ -70,6 +70,9 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_BATTLE_CREATE_FAILED_Desc = {
     Text = "যুদ্ধ তৈরি ব্যর্থ হয়েছে"
+  },
+  ErrCode_ERR_BATTLE_FINISH_Desc = {
+    Text = "যুদ্ধ সমাপ্ত"
   },
   ErrCode_ERR_BP_BUYLEVEL_NOT_ENOUGH_Desc = {
     Text = "পাস স্তর ক্রয়ের জন্য পর্যাপ্ত মুদ্রা নেই"
@@ -141,7 +144,7 @@ local Text_ErrCode = readonly({
     Text = "ইনস্ট্যান্স চ্যালেঞ্জের জন্য কোনো গল্প-কোয়েস্ট খুঁজে পাওয়া যায়নি"
   },
   ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc = {
-    Text = "মায়াবী অবগাহন আপডেট হচ্ছে। পরে আবার চেষ্টা করুন।"
+    Text = "মায়াবী অবগাহন স্তরের ডেটা আপডেট করা হচ্ছে, অনুগ্রহ করে কিছুক্ষণ পর আবার চেষ্টা করুন。"
   },
   ErrCode_ERR_CHALLENGE_TASK_FINISH_Desc = {
     Text = "চ্যালেঞ্জ সম্পন্ন। পুরস্কার পুনরায় গ্রহণ করা যাবে না।"
@@ -348,7 +351,7 @@ local Text_ErrCode = readonly({
     Text = "তোমার বর্তমান HP অত্যন্ত কম, তুমি এখন দুর্বলতা অবস্থায় আছো"
   },
   ErrCode_ERR_GAMECOPY_MOPPING_LOCK_Desc = {
-    Text = "অন্বেষণ স্তর ২-এ নাগাল পেলে আনলক হবে"
+    Text = "অন্বেষণ স্তর 2-এ নাগাল পেলে আনলক হবে"
   },
   ErrCode_ERR_GAMECOPY_NOF_FINISH_Desc = {
     Text = "একটি অনুসন্ধান সম্পন্ন করার পর তুমি সঙ্গে সঙ্গে আবার অনুসন্ধান করতে পারবে।"
@@ -394,6 +397,9 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_IN_COPIES_Desc = {
     Text = "ইনস্ট্যান্সের অবস্থা ত্রুটিপূর্ণ, অনুগ্রহ করে আবার লগ ইন করুন"
+  },
+  ErrCode_ERR_IN_PVP_WATCH_Desc = {
+    Text = "আপনি ইতিমধ্যেই দর্শক হিসেবে দেখছেন"
   },
   ErrCode_ERR_ITEM_BAG_FULL_Desc = {
     Text = "সামগ্রী পূর্ণ"
@@ -506,6 +512,12 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_NOT_HAVE_ITEM_Desc = {
     Text = "আইটেমের মালিকানা নেই"
   },
+  ErrCode_ERR_NOT_IN_PVP_Desc = {
+    Text = "প্রতিপক্ষ PVP থেকে বেরিয়ে গেছে"
+  },
+  ErrCode_ERR_NOT_IN_PVP_WATCH_Desc = {
+    Text = "আপনি আর দর্শক মোডে নেই"
+  },
   ErrCode_ERR_NOT_MOVE_Desc = {
     Text = "সরানো সম্ভব নয়"
   },
@@ -516,7 +528,7 @@ local Text_ErrCode = readonly({
     Text = "পুরস্কারের শর্ত পূরণ হয়নি। দাবি করা সম্ভব নয়।"
   },
   ErrCode_ERR_NO_AWAKER_DETAIL_Desc = {
-    Text = "প্রোফাইল আপডেট হচ্ছে, পরে ফিরে এসে দেখুন"
+    Text = "ব্যক্তিগত তথ্য আপডেট করা হচ্ছে, অনুগ্রহ করে কিছুক্ষণ পর আবার দেখুন。"
   },
   ErrCode_ERR_NO_FRIEND_GAME_Desc = {
     Text = "কোনো প্রগতি-মান প্রীতি ম্যাচ নেই"
@@ -801,7 +813,7 @@ local Text_ErrCode = readonly({
     Text = "দলের নাম কেবল চীনা বা ইংরেজি অক্ষরই ধারণ করতে পারবে"
   },
   ErrCode_ERR_TEAM_NAME_TOO_LONG_Desc = {
-    Text = "দলের নামের দৈর্ঘ্য ৮ অক্ষরের বেশি হতে পারবে না"
+    Text = "দলের নামের দৈর্ঘ্য 8 অক্ষরের বেশি হতে পারবে না"
   },
   ErrCode_ERR_TEAM_NEED_4_AWAKER_Desc = {
     Text = "দলে 4 জন জাগরণকারী প্রয়োজন"
@@ -850,6 +862,15 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_VERSION_TOO_OLD_Desc = {
     Text = "ভার্সন মিলছে না, অনুগ্রহ করে আপডেট করো। আপডেট করা থাকলে, ক্যাম্পাস রক্ষণাবেক্ষণ শেষ হওয়া পর্যন্ত অপেক্ষা করো।"
+  },
+  ErrCode_ERR_WATCH_FULL_Desc = {
+    Text = "প্রতিপক্ষের দর্শকসংখ্যা পূর্ণ"
+  },
+  ErrCode_ERR_WATCH_HIDE_Desc = {
+    Text = "প্রতিপক্ষ দর্শক মোড বন্ধ করে দিয়েছে"
+  },
+  ErrCode_ERR_WATCH_KICKED_Desc = {
+    Text = "আপনাকে এই ম্যাচের দর্শক তালিকা থেকে সরিয়ে দেওয়া হয়েছে। আপনি আবার যোগ দিতে পারবেন না"
   },
   ErrCode_FAILED_Desc = {
     Text = "ব্যর্থতা"

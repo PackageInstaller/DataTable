@@ -27,10 +27,10 @@ local Text_RelicConfig = readonly({
     Text = "変身の日がお前の死期だ。"
   },
   RelicConfig_100400_BattleDesc = {
-    Text = "ターン終了時、ライフを[Arg1]回復する。"
+    Text = "ターン終了時、ライフを[Heal:Arg1]回復する。"
   },
   RelicConfig_100400_Desc = {
-    Text = "ターン終了時、ライフを[Arg1]回復する。"
+    Text = "ターン終了時、ライフを[Heal:Arg1]回復する。"
   },
   RelicConfig_100400_Name = {
     Text = "<OrangeQuality:創造の遺物「恩恵の血+」>"
@@ -99,10 +99,10 @@ local Text_RelicConfig = readonly({
     Text = "変身の日がお前の死期だ。"
   },
   RelicConfig_100407_BattleDesc = {
-    Text = "ダメージを与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>を獲得する。最大15回まで発動する。"
+    Text = "アクティブダメージを与えるたびに一時的<PowerIconKeywords:筋力>を[Arg1]獲得する。各ターン最大15回まで発動可能。"
   },
   RelicConfig_100407_Desc = {
-    Text = "ダメージを与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>を獲得する。最大15回まで発動する。"
+    Text = "アクティブダメージを与えるたびに一時的<PowerIconKeywords:筋力>を[Arg1]獲得する。各ターン最大15回まで発動可能。"
   },
   RelicConfig_100407_Name = {
     Text = "<WhiteQuality:創造の遺物「縞瑪瑙」>"
@@ -135,10 +135,10 @@ local Text_RelicConfig = readonly({
     Text = "純粋な悪から生まれたもの、それが彼の望みではないとしても。"
   },
   RelicConfig_100410_BattleDesc = {
-    Text = "ダメージを与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>を獲得する。最大15回まで発動する。"
+    Text = "アクティブダメージを与えるたびに一時的<PowerIconKeywords:筋力>を[Arg1]獲得する。各ターン最大15回まで発動可能。"
   },
   RelicConfig_100410_Desc = {
-    Text = "ダメージを与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>を獲得する。最大15回まで発動する。"
+    Text = "アクティブダメージを与えるたびに一時的<PowerIconKeywords:筋力>を[Arg1]獲得する。各ターン最大15回まで発動可能。"
   },
   RelicConfig_100410_Name = {
     Text = "<OrangeQuality:創造の遺物「縞瑪瑙+」>"
@@ -159,10 +159,10 @@ local Text_RelicConfig = readonly({
     Text = "夜の笑い声の中、カヌーの影が湖面を滑っていた。"
   },
   RelicConfig_100412_BattleDesc = {
-    Text = "ターン終了時、ライフを[Arg1]回復する。"
+    Text = "ターン終了時、ライフを[Heal:Arg1]回復する。"
   },
   RelicConfig_100412_Desc = {
-    Text = "ターン終了時、ライフを[Arg1]回復する。"
+    Text = "ターン終了時、ライフを[Heal:Arg1]回復する。"
   },
   RelicConfig_100412_Name = {
     Text = "<WhiteQuality:創造の遺物「恩恵の血」>"
@@ -285,10 +285,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:「純銀の帰路・狂気」>"
   },
   RelicConfig_121691_BattleDesc = {
-    Text = "すべての覚醒体の狂気解放の最終ダメージが100%増加し、各覚醒体が狂気解放を発動した後、その500%の基本狂気のキーエネルギーを獲得し、すべての覚醒体の基本狂気が20ポイント減少し、最大で5回まで減少する。"
+    Text = "すべての覚醒体の狂気解放の最終ダメージが100％上昇。覚醒体が狂気解放を発動するたび、その基礎狂気の500％のキーエネルギーを獲得し、すべての覚醒体の基礎狂気が20低下する（最大5回まで低下）。"
   },
   RelicConfig_121691_Desc = {
-    Text = "すべての覚醒体の狂気解放の最終ダメージが100%増加し、各覚醒体が狂気解放を発動した後、その500%の基本狂気のキーエネルギーを獲得し、すべての覚醒体の基本狂気が20ポイント減少し、最大で5回まで減少する。"
+    Text = "すべての覚醒体の狂気解放の最終ダメージが100％上昇。覚醒体が狂気解放を発動するたび、その基礎狂気の500％のキーエネルギーを獲得し、すべての覚醒体の基礎狂気が20低下する（最大5回まで低下）。"
   },
   RelicConfig_121691_Name = {
     Text = "<OrangeQuality:「純銀の帰途・恐怖」>"
@@ -312,10 +312,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:「純銀の帰途・刺骨」>"
   },
   RelicConfig_121694_BattleDesc = {
-    Text = "すべての覚醒体は毎ターン最初の「コマンドカード」で25の狂気を獲得し、<DerivativeCardKeywords_4:啓示>を1枚手札に追加する。「狂気解放」を4回発動した後、すべての覚醒体の<Seal:封印>状態を解除し、すべての覚醒体が50の狂気を獲得する。"
+    Text = "すべての覚醒体は各ターン最初に「指令カード」を発射した時、狂気を25獲得し、<DerivativeCardKeywords_4:啓示>1枚を手札に加える。「狂気解放」を4回発動するたび、すべての覚醒体の<Seal:封印>ステータスを解除し、すべての覚醒体に狂気を50獲得させる。"
   },
   RelicConfig_121694_Desc = {
-    Text = "すべての覚醒体は毎ターン最初の「コマンドカード」で25の狂気を獲得し、<DerivativeCardKeywords_4:啓示>を1枚手札に追加する。「狂気解放」を4回発動した後、すべての覚醒体の<Seal:封印>状態を解除し、すべての覚醒体が50の狂気を獲得する。"
+    Text = "すべての覚醒体は各ターン最初に「指令カード」を発射した時、狂気を25獲得し、<DerivativeCardKeywords_4:啓示>1枚を手札に加える。「狂気解放」を4回発動するたび、すべての覚醒体の<Seal:封印>ステータスを解除し、すべての覚醒体に狂気を50獲得させる。"
   },
   RelicConfig_121694_Name = {
     Text = "<OrangeQuality:「純銀の帰路・幻想」>"
@@ -366,10 +366,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:悪夢の表象>"
   },
   RelicConfig_122629_BattleDesc = {
-    Text = "山札の覚醒体のカード枚数が2倍になる。カードを使用後、手札がこのターンで初めて[Arg1]枚未満になった場合、カードを[Arg2]枚引く。"
+    Text = "ドロー山にある覚醒体カードが2倍になる。カードを発射後、このターン中に手札の数が初めて [Arg1] 未満になった場合、カードを [Arg2] 枚ドローする。"
   },
   RelicConfig_122629_Desc = {
-    Text = "山札の覚醒体のカード枚数が2倍になる。カードを使用後、手札がこのターンで初めて[Arg1]枚未満になった場合、カードを[Arg2]枚引く。"
+    Text = "ドロー山にある覚醒体カードが2倍になる。カードを発射後、このターン中に手札の数が初めて [Arg1] 未満になった場合、カードを [Arg2] 枚ドローする。"
   },
   RelicConfig_122629_Name = {
     Text = "<OrangeQuality:ハッピーレコード>"
@@ -396,13 +396,13 @@ local Text_RelicConfig = readonly({
     Text = "異界の霧に混じる反響は、歪み、狂気、そして疑うことのできない真実へと通じている。"
   },
   RelicConfig_123724_BattleDesc = {
-    Text = "ターン開始時、モカは[Arg1]ポイントの狂気を獲得し、消費0のモカの一時的な「打撃」を1枚生成する。「ドラマチックな出会い」を発動するたびに、「輝く☆竜巻」がこの戦闘で与える基礎ダメージと打撃ダメージアップの効果が[Arg2]％増加する。"
+    Text = "ターン開始時、ムシェットは[Arg1]狂気を獲得し、行動力消費0のムシェットの一時的な「攻撃」を1枚生成する。「運命的な出会い」を発動するたびに、「シャイニング☆トルネード」がこの戦闘で与える基礎ダメージと攻撃のダメージ増加効果が[Arg2]%増加する。"
   },
   RelicConfig_123724_Desc = {
-    Text = "ターン開始時、モカは[Arg1]ポイントの狂気を獲得し、消費0のモカの一時的な「打撃」を1枚生成する。「ドラマチックな出会い」を発動するたびに、「輝く☆竜巻」がこの戦闘で与える基礎ダメージと打撃ダメージアップの効果が[Arg2]％増加する。"
+    Text = "ターン開始時、ムシェットは[Arg1]狂気を獲得し、行動力消費0のムシェットの一時的な「攻撃」を1枚生成する。「運命的な出会い」を発動するたびに、「シャイニング☆トルネード」がこの戦闘で与える基礎ダメージと攻撃のダメージ増加効果が[Arg2]%増加する。"
   },
   RelicConfig_123724_Name = {
-    Text = "<OrangeQuality:次元影像・モシャ>"
+    Text = "<OrangeQuality:次元影像・ムシェット>"
   },
   RelicConfig_125488_BattleDesc = {
     Text = "すべての覚醒体は毎ターン最初に指令カードを使用する際、[Arg1]の狂気を獲得する。1ターン内に異なる覚醒体に属する指令カードを4枚使用した後、すべての敵に味方の最大ライフの[Arg2]%の<IntoxicationIconKeywords:毒>を付与する。"
@@ -414,13 +414,13 @@ local Text_RelicConfig = readonly({
     Text = "妾の風格"
   },
   RelicConfig_125489_BattleDesc = {
-    Text = "ターン開始時、徐は[Arg1]の狂気を獲得し、すべての敵に1層の<WitherKeywords:酔い痴れ>を付与する。毎ターン発射される最初の徐の指令カードは必ず「共鳴」効果を発動する。"
+    Text = "ターン開始時、徐は[Arg1]狂気を獲得し、すべての敵に1点の<WitherKeywords:陶酔>を付与する。毎ターン初めて使用する徐の指令カードは必ず「共鳴」効果を発動する。"
   },
   RelicConfig_125489_Desc = {
-    Text = "ターン開始時、徐は[Arg1]の狂気を獲得し、すべての敵に1層の<WitherKeywords:酔い痴れ>を付与する。毎ターン発射される最初の徐の指令カードは必ず「共鳴」効果を発動する。"
+    Text = "ターン開始時、徐は[Arg1]狂気を獲得し、すべての敵に1点の<WitherKeywords:陶酔>を付与する。毎ターン初めて使用する徐の指令カードは必ず「共鳴」効果を発動する。"
   },
   RelicConfig_125489_Name = {
-    Text = "<OrangeQuality:次元イメージ・徐>"
+    Text = "<OrangeQuality:次元影像・徐>"
   },
   RelicConfig_126673_BattleDesc = {
     Text = "手札上限＋3。毎ターン発射した最初の3枚の非派生指令カードを記録し、3ターン後のターン開始時にその行動力消費を-1にし、<DepleteIconKeywords:消費>の複製を手札に加える。"
@@ -471,13 +471,13 @@ local Text_RelicConfig = readonly({
     Text = "だめだ！カメラが壊れちゃった！ちょっと修理してみる…………起動した！でもなんだか変な感じがする…………"
   },
   RelicConfig_131079_BattleDesc = {
-    Text = "ターン開始時にモスクは[Arg1]の狂気を獲得します。毎ターン最初に発射される「蓄力！」または「装填！」は2回効果を発揮します。"
+    Text = "ターン開始時、モスは[Arg1]狂気を獲得する。毎ターン初めて使用する「チャージ！」または「リロード！」は効果を2回発揮する。"
   },
   RelicConfig_131079_Desc = {
-    Text = "ターン開始時にモスクは[Arg1]の狂気を獲得します。毎ターン最初に発射される「蓄力！」または「装填！」は2回効果を発揮します。"
+    Text = "ターン開始時、モスは[Arg1]狂気を獲得する。毎ターン初めて使用する「チャージ！」または「リロード！」は効果を2回発揮する。"
   },
   RelicConfig_131079_Name = {
-    Text = "<OrangeQuality:次元イメージ・モスク>"
+    Text = "<OrangeQuality:次元影像・モス>"
   },
   RelicConfig_131080_BattleDesc = {
     Text = "最初の3ターン開始時に、毎ターン「カワウソのジレンマ」を1回発動する。5ターン目の開始時に、すべての「カワウソのジレンマ」のデバフ効果を解除し、「<DerivativeCardKeywords_135:二世の衝撃！」>を獲得する。"
@@ -534,10 +534,10 @@ local Text_RelicConfig = readonly({
     Text = "蝋人形師：医者の助手、葬儀業者のパトロン、墓虫の恩人。"
   },
   RelicConfig_13742_BattleDesc = {
-    Text = "クリティカルダメージ+50%。3回目の攻撃は必ずクリティカルになる。"
+    Text = "クリティカルダメージ+50％。アクティブダメージまたは触腕ダメージを3回与えるごとに、必ずクリティカルになる。"
   },
   RelicConfig_13742_Desc = {
-    Text = "クリティカルダメージ+50%。3回目の攻撃は必ずクリティカルになる。"
+    Text = "クリティカルダメージ+50％。アクティブダメージまたは触腕ダメージを3回与えるごとに、必ずクリティカルになる。"
   },
   RelicConfig_13742_Name = {
     Text = "<OrangeQuality:時の振り子「瞑想」>"
@@ -627,7 +627,7 @@ local Text_RelicConfig = readonly({
     Text = "クリティカル率が25%増加し、毎ターン初めて与えるダメージが2倍になる。"
   },
   RelicConfig_13751_Desc = {
-    Text = "クリティカル率が25%増加し、毎ターン初めて与えるダメージが2倍になる。"
+    Text = "クリティカル率が25％上昇し、毎ターン初めて与えるアクティブダメージまたは触腕ダメージが2倍になる。"
   },
   RelicConfig_13751_Name = {
     Text = "<OrangeQuality:時の振り子「深化」>"
@@ -657,10 +657,10 @@ local Text_RelicConfig = readonly({
     Text = "内容を補充する必要がある遺物。"
   },
   RelicConfig_13754_BattleDesc = {
-    Text = "与える5回目のダメージは必ずクリティカルになる。"
+    Text = "自身が与えるアクティブダメージまたは触腕ダメージは、5回ごとに必ずクリティカルになる。"
   },
   RelicConfig_13754_Desc = {
-    Text = "与える5回目のダメージは必ずクリティカルになる。"
+    Text = "自身が与えるアクティブダメージまたは触腕ダメージは、5回ごとに必ずクリティカルになる。"
   },
   RelicConfig_13754_Name = {
     Text = "<WhiteQuality:視力矯正器>"
@@ -810,10 +810,10 @@ local Text_RelicConfig = readonly({
     Text = "次の問題：10人の僧侶が6つのパンを分けると、1人いくつもらえる？"
   },
   RelicConfig_13768_BattleDesc = {
-    Text = "最大行動力が2増加する。「攻撃」または「防御」使用後、対応する覚醒体が5狂気を獲得する。「狂気解放」発動後、対応する覚醒体の<DepleteIconKeywords:除外>と<NothingnessIconKeywords:虚無>が付与された「攻撃」を1枚獲得し、「キーオーダー」発動後、ランダムに<DepleteIconKeywords:除外>と<NothingnessIconKeywords:虚無>が付与された「防御」を1枚獲得する。"
+    Text = "最大行動力が2増加する。「攻撃」または「防御」使用後、対応する覚醒体が5狂気を獲得する。「狂気解放」発動後、対応する覚醒体の除外と虚無が付与された「攻撃」を1枚獲得し、「キーオーダー」発動後、ランダムに除外と虚無が付与された「防御」を1枚獲得する。"
   },
   RelicConfig_13768_Desc = {
-    Text = "最大行動力が2増加する。「攻撃」または「防御」使用後、対応する覚醒体が5狂気を獲得する。「狂気解放」発動後、対応する覚醒体の<DepleteIconKeywords:除外>と<NothingnessIconKeywords:虚無>が付与された「攻撃」を1枚獲得し、「キーオーダー」発動後、ランダムに<DepleteIconKeywords:除外>と<NothingnessIconKeywords:虚無>が付与された「防御」を1枚獲得する。"
+    Text = "最大行動力が2増加する。「攻撃」または「防御」使用後、対応する覚醒体が5狂気を獲得する。「狂気解放」発動後、対応する覚醒体の除外と虚無が付与された「攻撃」を1枚獲得し、「キーオーダー」発動後、ランダムに除外と虚無が付与された「防御」を1枚獲得する。"
   },
   RelicConfig_13768_Name = {
     Text = "<OrangeQuality:時の振り子「翼」>"
@@ -1330,7 +1330,7 @@ local Text_RelicConfig = readonly({
     Text = "戦闘開始時、すべての敵が[Arg1]点の<RetaliateIconKeywords:反撃>を獲得する。ダメージを与えるたび、狂気が最も低い覚醒体が6点の狂気を獲得する。"
   },
   RelicConfig_13816_Desc = {
-    Text = "戦闘開始時、すべての敵が[Arg1]点の<RetaliateIconKeywords:反撃>を獲得する。ダメージを与えるたび、狂気が最も低い覚醒体が6点の狂気を獲得する。"
+    Text = "戦闘開始時、すべての敵が [Arg1] の<RetaliateIconKeywords:カウンター>を獲得する。アクティブダメージまたは触腕ダメージを与えるたびに、狂気が最も低い覚醒体が狂気を6獲得する。"
   },
   RelicConfig_13816_Name = {
     Text = "<RedQuality:☆哀鳴の鈴☆>"
@@ -1520,10 +1520,10 @@ local Text_RelicConfig = readonly({
     Text = "「あら、懐中時計が止まった」"
   },
   RelicConfig_13833_BattleDesc = {
-    Text = "ダメージを1回与えるたび、対象に[Arg1]層の<IntoxicationIconKeywords:中毒>を付与する。この戦闘内で発動回数が累計25回に達すると、全体の敵の<IntoxicationIconKeywords:中毒>を即座に発動する。"
+    Text = "アクティブダメージまたは触腕ダメージを1回与えるごとに、ターゲットに<IntoxicationIconKeywords:毒>を [Arg1] スタック付与する。この戦闘中に発動回数が累計25回に達した場合、直ちに敵全体の<IntoxicationIconKeywords:毒>を発動させる。"
   },
   RelicConfig_13833_Desc = {
-    Text = "ダメージを1回与えるたび、対象に[Arg1]層の<IntoxicationIconKeywords:中毒>を付与する。この戦闘内で発動回数が累計25回に達すると、全体の敵の<IntoxicationIconKeywords:中毒>を即座に発動する。"
+    Text = "アクティブダメージまたは触腕ダメージを1回与えるごとに、ターゲットに<IntoxicationIconKeywords:毒>を [Arg1] スタック付与する。この戦闘中に発動回数が累計25回に達した場合、直ちに敵全体の<IntoxicationIconKeywords:毒>を発動させる。"
   },
   RelicConfig_13833_Name = {
     Text = "<OrangeQuality:☆埃をかぶったミシン☆>"
@@ -1604,10 +1604,10 @@ local Text_RelicConfig = readonly({
     Text = "「怖がらないで、ただの手品だよ」"
   },
   RelicConfig_13840_BattleDesc = {
-    Text = "3ターンごとにすべての敵に1層の<WeaknessIconKeywords:虚弱>を付与する。<WeaknessIconKeywords:虚弱>状態の敵にダメージを与えた後、[Arg1]点の一時的な<PowerIconKeywords:力量>を獲得する。毎ターン最大3回まで発動する。"
+    Text = "3ターンごとにすべての敵に<WeaknessIconKeywords:虚弱>を1スタック付与する。<WeaknessIconKeywords:虚弱>状態の敵にアクティブダメージを与えた後、一時的な<PowerIconKeywords:筋力>を [Arg1] 獲得する（各ターン最大3回まで発動）。"
   },
   RelicConfig_13840_Desc = {
-    Text = "3ターンごとにすべての敵に1層の<WeaknessIconKeywords:虚弱>を付与する。<WeaknessIconKeywords:虚弱>状態の敵にダメージを与えた後、[Arg1]点の一時的な<PowerIconKeywords:力量>を獲得する。毎ターン最大3回まで発動する。"
+    Text = "3ターンごとにすべての敵に<WeaknessIconKeywords:虚弱>を1スタック付与する。<WeaknessIconKeywords:虚弱>状態の敵にアクティブダメージを与えた後、一時的な<PowerIconKeywords:筋力>を [Arg1] 獲得する（各ターン最大3回まで発動）。"
   },
   RelicConfig_13840_Name = {
     Text = "<WhiteQuality:悪童>"
@@ -1652,10 +1652,10 @@ local Text_RelicConfig = readonly({
     Text = "狂気の芸術家が残した最後の作品。彼の恐怖の表情が見えると言われている。"
   },
   RelicConfig_13845_BattleDesc = {
-    Text = "最後の1の行動力を使い果たすと、2点の行動力を獲得。1ターンに最大2回まで発動。"
+    Text = "最後の1行動力を使い果たした時、行動力を2獲得する（各ターン最大2回まで発動）。"
   },
   RelicConfig_13845_Desc = {
-    Text = "最後の1の行動力を使い果たすと、2点の行動力を獲得。1ターンに最大2回まで発動。"
+    Text = "最後の1行動力を使い果たした時、行動力を2獲得する（各ターン最大2回まで発動）。"
   },
   RelicConfig_13845_Name = {
     Text = "<OrangeQuality:☆銀白の演算器☆>"
@@ -1697,22 +1697,16 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時の振り子「不浄」>"
   },
   RelicConfig_13849_BattleDesc = {
-    Text = "毎ターン3回目のダメージを与えた後、[Arg1]点のシールドを獲得する。毎ターン6回目のダメージを与えた後、[Arg2]点の<PowerIconKeywords:力>を獲得する。"
+    Text = "各ターンで3回目のアクティブダメージまたは触腕ダメージを与えた後、[Arg1] のシールドを獲得する。各ターンで6回目のアクティブダメージまたは触腕ダメージを与えた後、[Arg2] の<PowerIconKeywords:筋力>を獲得する。"
   },
   RelicConfig_13849_Desc = {
-    Text = "毎ターン3回目のダメージを与えた後、[Arg1]点のシールドを獲得する。毎ターン6回目のダメージを与えた後、[Arg2]点の<PowerIconKeywords:力>を獲得する。"
+    Text = "各ターンで3回目のアクティブダメージまたは触腕ダメージを与えた後、[Arg1] のシールドを獲得する。各ターンで6回目のアクティブダメージまたは触腕ダメージを与えた後、[Arg2] の<PowerIconKeywords:筋力>を獲得する。"
   },
   RelicConfig_13849_Name = {
     Text = "<WhiteQuality:非常口>"
   },
   RelicConfig_13849_StoryDesc = {
     Text = "どうやら彼も逃げられなかったようだ。"
-  },
-  RelicConfig_13851_BattleDesc = {
-    Text = "<DevouredIconKeywords:捕食>を1回行うたびに、すべての敵から[Arg1]点の一時的な<PowerIconKeywords:力>を奪う。"
-  },
-  RelicConfig_13851_Desc = {
-    Text = "<DevouredIconKeywords:捕食>を1回行うたびに、すべての敵から[Arg1]点の一時的な<PowerIconKeywords:力>を奪う。"
   },
   RelicConfig_13851_Name = {
     Text = "<OrangeQuality:スリの名人>"
@@ -1733,10 +1727,10 @@ local Text_RelicConfig = readonly({
     Text = "楽しんでください、でも食べないでください。"
   },
   RelicConfig_13853_BattleDesc = {
-    Text = "ダメージを与えるたびに[Arg1]点の一時的な<RetaliateIconKeywords:反撃>を獲得する。毎ターン最大5回まで発動し、5回目の発動時に<DerivativeCardKeywords_4:「霊感」>を1枚山札に加える。"
+    Text = "アクティブダメージまたは触腕ダメージを与えるたびに一時的な<RetaliateIconKeywords:カウンター>を [Arg1] 獲得する（各ターン最大5回まで発動）。5回目の発動時、<DerivativeCardKeywords_4:「啓示」>1枚をドロー山に置く。"
   },
   RelicConfig_13853_Desc = {
-    Text = "ダメージを与えるたびに[Arg1]点の一時的な<RetaliateIconKeywords:反撃>を獲得する。毎ターン最大5回まで発動し、5回目の発動時に<DerivativeCardKeywords_4:「霊感」>を1枚山札に加える。"
+    Text = "アクティブダメージまたは触腕ダメージを与えるたびに一時的な<RetaliateIconKeywords:カウンター>を [Arg1] 獲得する（各ターン最大5回まで発動）。5回目の発動時、<DerivativeCardKeywords_4:「啓示」>1枚をドロー山に置く。"
   },
   RelicConfig_13853_Name = {
     Text = "<WhiteQuality:遺失の祭祀刀>"
@@ -1841,10 +1835,10 @@ local Text_RelicConfig = readonly({
     Text = "思い切り笑え！"
   },
   RelicConfig_13862_BattleDesc = {
-    Text = "入手後、永久に[Arg1]<PowerIconKeywords:力量>を失う。ダメージを与えるたび、[Arg2]点のライフを回復する。毎ターン最大6回まで発動。"
+    Text = "獲得後、永久に [Arg1] <ExhaustionIconKeywords:力> を失う。アクティブまたは触腕ダメージを与えるたび、ライフを [Arg2] 点回復する。毎ターン最大6回まで発動。"
   },
   RelicConfig_13862_Desc = {
-    Text = "入手後、永久に[Arg1]<PowerIconKeywords:力量>を失う。ダメージを与えるたび、[Arg2]点のライフを回復する。毎ターン最大6回まで発動。"
+    Text = "獲得後、永久に [Arg1] <ExhaustionIconKeywords:力> を失う。アクティブまたは触腕ダメージを与えるたび、ライフを [Arg2] 点回復する。毎ターン最大6回まで発動。"
   },
   RelicConfig_13862_Name = {
     Text = "<RedQuality:ヤツメウナギのキス>"
@@ -1889,10 +1883,10 @@ local Text_RelicConfig = readonly({
     Text = "有名なバイオリニスト、エリック・エイクシュタインのバイオリン。\n今では、もう演奏することはできない。"
   },
   RelicConfig_13866_BattleDesc = {
-    Text = "3ターンごとにすべての敵に1層の<VulnerabilityIconKeywords:易傷>を付与する。<VulnerabilityIconKeywords:易傷>状態の敵にダメージを与えた後、対象の一時的な<PowerIconKeywords:力量>を[Arg1]点減少させる。毎ターン最大3回まで発動する。"
+    Text = "3ターンごとにすべての敵に<VulnerabilityIconKeywords:易傷>を1スタック付与する。<VulnerabilityIconKeywords:易傷>状態の敵にアクティブダメージを与えた後、その敵の一時的な<ExhaustionIconKeywords:筋力>を [Arg1] 失わせる（各ターン最大3回まで発動）。"
   },
   RelicConfig_13866_Desc = {
-    Text = "3ターンごとにすべての敵に1層の<VulnerabilityIconKeywords:易傷>を付与する。<VulnerabilityIconKeywords:易傷>状態の敵にダメージを与えた後、対象の一時的な<PowerIconKeywords:力量>を[Arg1]点減少させる。毎ターン最大3回まで発動する。"
+    Text = "3ターンごとにすべての敵に<VulnerabilityIconKeywords:易傷>を1スタック付与する。<VulnerabilityIconKeywords:易傷>状態の敵にアクティブダメージを与えた後、その敵の一時的な<ExhaustionIconKeywords:筋力>を [Arg1] 失わせる（各ターン最大3回まで発動）。"
   },
   RelicConfig_13866_Name = {
     Text = "<WhiteQuality:春の祭り>"
@@ -2234,10 +2228,10 @@ local Text_RelicConfig = readonly({
     Text = "白い鏡面"
   },
   RelicConfig_13898_BattleDesc = {
-    Text = "覚醒済みの覚醒体1体につき<ProficientInRealmsIconKeywords:界域知識>が35増加する。<ExaltIconKeywords:霊知覚醒>使用後、その覚醒体の指令カードをランダムに2枚獲得し、<DepleteIconKeywords:除外>を付与する。"
+    Text = "覚醒済みの覚醒体1体につき<ProficientInRealmsIconKeywords:界域知識>が35増加する。<ExaltIconKeywords:霊知覚醒>使用後、その覚醒体の指令カードをランダムに2枚獲得し、除外を付与する。"
   },
   RelicConfig_13898_Desc = {
-    Text = "覚醒済みの覚醒体1体につき<ProficientInRealmsIconKeywords:界域知識>が35増加する。<ExaltIconKeywords:霊知覚醒>使用後、その覚醒体の指令カードをランダムに2枚獲得し、<DepleteIconKeywords:除外>を付与する。"
+    Text = "覚醒済みの覚醒体1体につき<ProficientInRealmsIconKeywords:界域知識>が35増加する。<ExaltIconKeywords:霊知覚醒>使用後、その覚醒体の指令カードをランダムに2枚獲得し、除外を付与する。"
   },
   RelicConfig_13898_Name = {
     Text = "<OrangeQuality:主の神託>"
@@ -2432,10 +2426,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時の振り子「潜行」>"
   },
   RelicConfig_13917_BattleDesc = {
-    Text = "敵の行動予測が攻撃の場合、ダメージを与えた後、[Arg1]点の<PowerIconKeywords:力>を一時的に減少させる。そうでない場合、ダメージの25%の<BleedingIconKeywords:出血>を付与。毎ターンに最大6回まで発動可能。"
+    Text = "敵の行動予測が攻撃の場合、ダメージを与えた後、[Arg1]点の<ExhaustionIconKeywords:力>を一時的に減少させる。そうでない場合、ダメージの25%の<BleedingIconKeywords:出血>を付与。毎ターンに最大6回まで発動可能。"
   },
   RelicConfig_13917_Desc = {
-    Text = "敵の行動予測が攻撃の場合、ダメージを与えた後、[Arg1]点の<PowerIconKeywords:力>を一時的に減少させる。そうでない場合、ダメージの25%の<BleedingIconKeywords:出血>を付与。毎ターンに最大6回まで発動可能。"
+    Text = "敵の行動予測が攻撃の場合、ダメージを与えた後、[Arg1]点の<ExhaustionIconKeywords:力>を一時的に減少させる。そうでない場合、ダメージの25%の<BleedingIconKeywords:出血>を付与。毎ターンに最大6回まで発動可能。"
   },
   RelicConfig_13917_Name = {
     Text = "<WhiteQuality:異形の心>"
@@ -2444,10 +2438,10 @@ local Text_RelicConfig = readonly({
     Text = "寄り添う2つの「心臓」"
   },
   RelicConfig_13918_BattleDesc = {
-    Text = "ダメージを与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>を獲得し、最大3回まで累積する。点数が上限に達した時、効果が2倍になる。"
+    Text = "アクティブダメージを与えるたびに、一時的な<PowerIconKeywords:筋力>を [Arg1] 獲得する（最大3回までスタック）。スタック数が最大になると効果が2倍になる。"
   },
   RelicConfig_13918_Desc = {
-    Text = "ダメージを与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>を獲得し、最大3回まで累積する。点数が上限に達した時、効果が2倍になる。"
+    Text = "アクティブダメージを与えるたびに、一時的な<PowerIconKeywords:筋力>を [Arg1] 獲得する（最大3回までスタック）。スタック数が最大になると効果が2倍になる。"
   },
   RelicConfig_13918_Name = {
     Text = "<WhiteQuality:縞瑪瑙>"
@@ -2471,7 +2465,7 @@ local Text_RelicConfig = readonly({
     Text = "付与する<WeaknessIconKeywords:倦怠>効果が5%増加する。<WeaknessIconKeywords:倦怠>を付与した時、対象から[Arg1]点の<PowerIconKeywords:力>を一時的に奪う。"
   },
   RelicConfig_13920_Desc = {
-    Text = "与える虚弱効果が5%増加する。<WeaknessIconKeywords:虚弱>を付与した時、対象から[Arg1]点の<PowerIconKeywords:力量>を一時的に奪取する。"
+    Text = "付与する<WeaknessIconKeywords:倦怠>効果が5%増加する。<WeaknessIconKeywords:倦怠>を付与した時、対象から[Arg1]点の<PowerIconKeywords:力>を一時的に奪う。"
   },
   RelicConfig_13920_Name = {
     Text = "<WhiteQuality:色褪せた写真>"
@@ -2504,19 +2498,19 @@ local Text_RelicConfig = readonly({
     Text = "徐々に溶けていく。"
   },
   RelicConfig_13923_BattleDesc = {
-    Text = "ダメージを1回与えるたび、[Arg1]点のシールドを獲得する。ターン開始時に残りシールドが3点あるごとに、1点の一時的な<PowerIconKeywords:力>と触腕ダメージを獲得する。"
+    Text = "アクティブダメージまたは触腕ダメージを1回与えるごとに、[Arg1] のシールドを獲得する。ターン開始時、シールドの残り3ごとに、一時的な<PowerIconKeywords:筋力>と触腕ダメージを1獲得する。"
   },
   RelicConfig_13923_Desc = {
-    Text = "ダメージを1回与えるたび、[Arg1]点のシールドを獲得する。ターン開始時に残りシールドが3点あるごとに、1点の一時的な<PowerIconKeywords:力>と触腕ダメージを獲得する。"
+    Text = "アクティブダメージまたは触腕ダメージを1回与えるごとに、[Arg1] のシールドを獲得する。ターン開始時、シールドの残り3ごとに、一時的な<PowerIconKeywords:筋力>と触腕ダメージを1獲得する。"
   },
   RelicConfig_13923_Name = {
     Text = "<OrangeQuality:時の振り子「秘密」>"
   },
   RelicConfig_13924_BattleDesc = {
-    Text = "<TransitionIconKeywords:跳躍>効果を発動するたびに、すべての敵から[Arg1]点の一時的な<PowerIconKeywords:力>を奪う。敵が1体のみの場合、追加で[Arg2]点の一時的な<PowerIconKeywords:力>を奪う。"
+    Text = "<TransitionIconKeywords:跳躍>効果を発動するたび、すべての敵から [Arg1] 点の一時的な<PowerIconKeywords:力>を盗む。敵が1体のみの場合、追加で [Arg2] 点の一時的な<PowerIconKeywords:力>を盗む。"
   },
   RelicConfig_13924_Desc = {
-    Text = "<TransitionIconKeywords:跳躍>効果を発動するたびに、すべての敵から[Arg1]点の一時的な<PowerIconKeywords:力>を奪う。敵が1体のみの場合、追加で[Arg2]点の一時的な<PowerIconKeywords:力>を奪う。"
+    Text = "<TransitionIconKeywords:跳躍>効果を発動するたび、すべての敵から [Arg1] 点の一時的な<PowerIconKeywords:力>を盗む。敵が1体のみの場合、追加で [Arg2] 点の一時的な<PowerIconKeywords:力>を盗む。"
   },
   RelicConfig_13924_Name = {
     Text = "<OrangeQuality:空間屈折装置>"
@@ -2721,13 +2715,13 @@ local Text_RelicConfig = readonly({
     Text = "刺さないように気をつけて。"
   },
   RelicConfig_139929_BattleDesc = {
-    Text = "ターン開始時、沙耶は[Arg1]の狂気を獲得する。沙耶の狂気爆発で100ポイントの狂気を消費するごとに、ランダムな生成された「スキル」1枚を追加で1回発動させる。"
+    Text = "ターン開始時、沙耶は[Arg1]狂気を獲得する。沙耶の狂気解放で100狂気を消費するごとに、ランダムな「スキル」1枚が追加で1回発動する。"
   },
   RelicConfig_139929_Desc = {
-    Text = "ターン開始時、沙耶は[Arg1]の狂気を獲得する。沙耶の狂気爆発で100ポイントの狂気を消費するごとに、ランダムな生成された「スキル」1枚を追加で1回発動させる。"
+    Text = "ターン開始時、沙耶は[Arg1]狂気を獲得する。沙耶の狂気解放で100狂気を消費するごとに、ランダムな「スキル」1枚が追加で1回発動する。"
   },
   RelicConfig_139929_Name = {
-    Text = "<OrangeQuality:次元映像·沙耶>"
+    Text = "<OrangeQuality:次元映像・沙耶>"
   },
   RelicConfig_140276_BattleDesc = {
     Text = "<OrangeQuality:背水>：ターン開始時、最大HPを1％失うごとに一時最終ダメージが5％上昇する。前のターンで死亡抵抗が発動していた場合、この効果が倍になる。\n<RedQuality:至高>：全ての敵の最大HPが300％上昇する。"
@@ -2805,22 +2799,22 @@ local Text_RelicConfig = readonly({
     Text = "徒労者は変化を恐れ、物事が制御を超えることを恐れ、最も深いところで、ヒステリックに失うことを恐れている。\n 彼は何度も何度も哨笛を吹き鳴らし、哨笛によってすべてを支配しようとしたが、何ひとつ留めることができなかった。"
   },
   RelicConfig_143665_BattleDesc = {
-    Text = "ターン開始時にポントスが [Arg1] 狂気を獲得する。拾得後の次の戦闘開始時、永続「囚魘」を3枚生成する。「囚魘」を発射するとポントスが3点の狂気を獲得する。"
+    Text = "ターン開始時、ポントスは[Arg1]狂気を獲得する。取得後、次の戦闘開始時、「夜魘」を3枚獲得する。「夜魘」を使用した後、ポントスは3狂気を獲得する。"
   },
   RelicConfig_143665_Desc = {
-    Text = "ターン開始時にポントスが [Arg1] 狂気を獲得する。拾得後の次の戦闘開始時、永続「囚魘」を3枚生成する。「囚魘」を発射するとポントスが3点の狂気を獲得する。"
+    Text = "ターン開始時、ポントスは[Arg1]狂気を獲得する。取得後、次の戦闘開始時、「夜魘」を3枚獲得する。「夜魘」を使用した後、ポントスは3狂気を獲得する。"
   },
   RelicConfig_143665_Name = {
-    Text = "<OrangeQuality:次元映像·ポントス>"
+    Text = "<OrangeQuality:次元映像・ポントス>"
   },
   RelicConfig_145438_BattleDesc = {
-    Text = "ターン開始時に蝕滅・ロータンが [Arg1] 点の狂気を獲得し、「断界の剣」により次のターン開始時に「冥刀の追撃」追撃を放す：全ての敵に蝕滅・ロータンの攻撃力400％のダメージを与える。このダメージは今回の「断界の剣」が「大剣・鯨堕」を通じて獲得したダメージボーナスを享受し、「打撃」とみなす。"
+    Text = "ターン開始時、蝕滅・ロータンがは[Arg1]狂気を獲得し、「断界の剣」を発動した次のターン開始時に「冥刀の追撃」を発動し、すべての敵に蝕滅・ロータンの攻撃力の400％のダメージを与える。このダメージは、今回発動した「断界の剣」が「大剣・鯨堕」で獲得したダメージボーナスを獲得し、「攻撃」として扱う。"
   },
   RelicConfig_145438_Desc = {
-    Text = "ターン開始時に蝕滅・ロータンが [Arg1] 点の狂気を獲得し、「断界の剣」により次のターン開始時に「冥刀の追撃」追撃を放す：全ての敵に蝕滅・ロータンの攻撃力400％のダメージを与える。このダメージは今回の「断界の剣」が「大剣・鯨堕」を通じて獲得したダメージボーナスを享受し、「打撃」とみなす。"
+    Text = "ターン開始時、蝕滅・ロータンがは[Arg1]狂気を獲得し、「断界の剣」を発動した次のターン開始時に「冥刀の追撃」を発動し、すべての敵に蝕滅・ロータンの攻撃力の400％のダメージを与える。このダメージは、今回発動した「断界の剣」が「大剣・鯨堕」で獲得したダメージボーナスを獲得し、「攻撃」として扱う。"
   },
   RelicConfig_145438_Name = {
-    Text = "<OrangeQuality:次元影像·蝕滅・ロータン>"
+    Text = "<OrangeQuality:次元影像・蝕滅・ロータン>"
   },
   RelicConfig_146128_BattleDesc = {
     Text = "手札上限 +1。戦闘開始時または「<DerivativeCardKeywords_157:剣の骨>」を発射した後、「<DerivativeCardKeywords_155:狂の骨>」1枚を手札に加え、「<DerivativeCardKeywords_156:傷の骨>」1枚をドロー山にシャッフルする。同じターン中に「<DerivativeCardKeywords_155:狂の骨>」と「<DerivativeCardKeywords_156:傷の骨>」を両方発射した場合、この2枚を合成して「<DerivativeCardKeywords_157:剣の骨>」として手札に加える。"
@@ -2835,10 +2829,10 @@ local Text_RelicConfig = readonly({
     Text = "リヴァイアサンの骸骨が選ばれし者を守護し、無敵にして不死不滅たらしめる。"
   },
   RelicConfig_147547_BattleDesc = {
-    Text = "ターン開始時、カーシアは[Arg1]狂気を獲得する。カードを1枚引くたびに、カーシアは[Arg2]狂気を獲得する。カーシアが狂気解放する際、すべての敵は[Arg3]点の力を失う。"
+    Text = "ターン開始時、カーシアは[Arg1]狂気を獲得する。カードを1枚引くたび、カーシアは[Arg2]狂気を獲得する。カーシアが狂気解放を発動した時、すべての敵から[Arg3]点の力を減少させる。"
   },
   RelicConfig_147547_Desc = {
-    Text = "ターン開始時、カーシアは[Arg1]狂気を獲得する。カードを1枚引くたびに、カーシアは[Arg2]狂気を獲得する。カーシアが狂気解放する際、すべての敵は[Arg3]点の力を失う。"
+    Text = "ターン開始時、カーシアは[Arg1]狂気を獲得する。カードを1枚引くたび、カーシアは[Arg2]狂気を獲得する。カーシアが狂気解放を発動した時、すべての敵から[Arg3]点の力を減少させる。"
   },
   RelicConfig_147547_Name = {
     Text = "<OrangeQuality:次元影像・カーシア>"
@@ -2856,13 +2850,13 @@ local Text_RelicConfig = readonly({
     Text = "甘くて貴重……なの？"
   },
   RelicConfig_148525_BattleDesc = {
-    Text = "ターン開始時に負誓·オジールは[Arg1]点の狂気を獲得し、「暗涌」はドロー数を減少させなくなる。"
+    Text = "ターン開始時、負誓・オジールは狂気を[Arg1]獲得し、「暗流」によってドロー数が減少しなくなる。「暗流」と「自責」の上限が5に上昇する。"
   },
   RelicConfig_148525_Desc = {
-    Text = "ターン開始時に負誓·オジールは[Arg1]点の狂気を獲得し、「暗涌」はドロー数を減少させなくなる。"
+    Text = "ターン開始時、負誓・オジールは狂気を[Arg1]獲得し、「暗流」によってドロー数が減少しなくなる。「暗流」と「自責」の上限が5に上昇する。"
   },
   RelicConfig_148525_Name = {
-    Text = "<OrangeQuality:次元影像·負誓·オジール>"
+    Text = "<OrangeQuality:次元映像・負誓・オジール>"
   },
   RelicConfig_149665_BattleDesc = {
     Text = "現在の環境を「氷原」とみなす。\n終北大陸：ドロー段階後、手札の中で行動力が最も高い凍結していない指令カード 2 枚に 1 層の<SlowIconKeywords:遅延>・<RetainIconKeywords:保留>を付与する。いずれかの指令カードが 3 層以上の<SlowIconKeywords:遅延>を持つ場合、その<SlowIconKeywords:遅延>と本戦闘中に付与された<RetainIconKeywords:保留>を除去して「凍結」させ、25 層の<TempPowerKeywords2:強化>を付加する。"
@@ -2876,11 +2870,63 @@ local Text_RelicConfig = readonly({
   RelicConfig_149665_StoryDesc = {
     Text = "それは寒さをもたらすのではない。\nただ大地に思い起こさせるのだ、冬は去っていなかったと。"
   },
+  RelicConfig_150663_BattleDesc = {
+    Text = "探索開始時につくりもの上限+1、現在の環境を「氷原」とみなす。"
+  },
+  RelicConfig_150663_Desc = {
+    Text = "探索開始時につくりもの上限+1、現在の環境を「氷原」とみなす。"
+  },
+  RelicConfig_150663_Name = {
+    Text = "<OrangeQuality:氷原晶核>"
+  },
+  RelicConfig_150663_StoryDesc = {
+    Text = "それは寒さをもたらすのではない。\nただ大地に思い起こさせるのだ、冬は去っていなかったと。"
+  },
+  RelicConfig_151981_BattleDesc = {
+    Text = "手札上限+1。戦闘開始時、<DerivativeCardKeywords_164:「大釜」>を1枚手札に加える。ターン開始時、手札に<DerivativeCardKeywords_164:「大釜」>を保有している場合、手札からカードを1枚消費して<DerivativeCardKeywords_164:「大釜」>に入れることができる。調合条件を満たすと、<DerivativeCardKeywords_164:「大釜」>は<DerivativeCardKeywords_165:「魔法の薬」>に変化する。"
+  },
+  RelicConfig_151981_Desc = {
+    Text = "手札上限+1。戦闘開始時、<DerivativeCardKeywords_164:「大釜」>を1枚手札に加える。ターン開始時、手札に<DerivativeCardKeywords_164:「大釜」>を保有している場合、手札からカードを1枚消費して<DerivativeCardKeywords_164:「大釜」>に入れることができる。調合条件を満たすと、<DerivativeCardKeywords_164:「大釜」>は<DerivativeCardKeywords_165:「魔法の薬」>に変化する。"
+  },
+  RelicConfig_151981_Name = {
+    Text = "警察バッジ"
+  },
+  RelicConfig_151981_StoryDesc = {
+    Text = "千年経っても、ブラッドムーンの下の真夜中の森を舞台に、魔女と預言者が登場する物語で、なぜ保安官を選挙で選ぶ必要があるのか、誰にも理解できない。"
+  },
+  RelicConfig_152074_BattleDesc = {
+    Text = "ターン開始時および狂気解放の発動後、「<Genesis_Ogier_Tips_1:疾走>」を 1 層獲得する。キーオーダーを 2 回発動するたび、「<Genesis_Ogier_Tips_1:疾走>」を「<Genesis_Ogier_Tips_2:突撃>」に転換する。「<Genesis_Ogier_Tips_2:突撃>」が初めて 16 層に達した時、「<Genesis_Ogier_Tips_2:突撃>」を取り除き、「<Genesis_Ogier_Tips_3:栄光へと突き進む>」を獲得する。"
+  },
+  RelicConfig_152074_Desc = {
+    Text = "ターン開始時および狂気解放の発動後、「<Genesis_Ogier_Tips_1:疾走>」を 1 層獲得する。キーオーダーを 2 回発動するたび、「<Genesis_Ogier_Tips_1:疾走>」を「<Genesis_Ogier_Tips_2:突撃>」に転換する。「<Genesis_Ogier_Tips_2:突撃>」が初めて 16 層に達した時、「<Genesis_Ogier_Tips_2:突撃>」を取り除き、「<Genesis_Ogier_Tips_3:栄光へと突き進む>」を獲得する。"
+  },
+  RelicConfig_152074_Name = {Text = "儀式槍"},
+  RelicConfig_152074_StoryDesc = {
+    Text = "騎士の象徴であり、王直々に授けられ、金メッキが施される。だが見習い騎士である彼が手にできたのは一対の銀製品のみ――金メッキが施される可能性など、とうの昔に完全に断たれていた。"
+  },
+  RelicConfig_152481_BattleDesc = {
+    Text = "ターン開始時、ヴィヴィアンは狂気を[Arg1]点獲得する。<LianyaoKeywords:調合>の回数上限が3から5に増加する。戦闘開始時、<LianyaoKeywords:調合>を1回行い、<DerivativeCardKeywords_166:魔法の薬の大釜>のカウントダウンを-3する。"
+  },
+  RelicConfig_152481_Desc = {
+    Text = "ターン開始時、ヴィヴィアンは狂気を[Arg1]点獲得する。<LianyaoKeywords:調合>の回数上限が3から5に増加する。戦闘開始時、<LianyaoKeywords:調合>を1回行い、<DerivativeCardKeywords_166:魔法の薬の大釜>のカウントダウンを-3する。"
+  },
+  RelicConfig_152481_Name = {
+    Text = "<OrangeQuality:次元影像·ヴィヴィアン>"
+  },
+  RelicConfig_153931_BattleDesc = {
+    Text = "ターン開始時、マーフィーは[Arg1]狂気を獲得する。マーフィーの「攻撃」と「防御」は、[Arg2]%の「献上」を一時的な触腕ダメージに変換できるが、毎ターン最大1回まで発動する。"
+  },
+  RelicConfig_153931_Desc = {
+    Text = "ターン開始時、マーフィーは[Arg1]狂気を獲得する。マーフィーの「攻撃」と「防御」は、[Arg2]%の「献上」を一時的な触腕ダメージに変換できるが、毎ターン最大1回まで発動する。"
+  },
+  RelicConfig_153931_Name = {
+    Text = "<OrangeQuality:次元影像・マーフィー>"
+  },
   RelicConfig_20164_BattleDesc = {
-    Text = "ダメージを1回与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>を獲得し、最大5層まで累積する。層数が上限に達した時、[Arg1]点の<PowerIconKeywords:力>を獲得する。"
+    Text = "アクティブダメージまたは触腕ダメージを1回与えるごとに、一時的な<PowerIconKeywords:筋力>を [Arg1] 獲得する（最大5スタック）。スタック数が最大になると、[Arg1] の<PowerIconKeywords:筋力>を獲得する。"
   },
   RelicConfig_20164_Desc = {
-    Text = "ダメージを1回与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>を獲得し、最大5層まで累積する。層数が上限に達した時、[Arg1]点の<PowerIconKeywords:力>を獲得する。"
+    Text = "アクティブダメージまたは触腕ダメージを1回与えるごとに、一時的な<PowerIconKeywords:筋力>を [Arg1] 獲得する（最大5スタック）。スタック数が最大になると、[Arg1] の<PowerIconKeywords:筋力>を獲得する。"
   },
   RelicConfig_20164_Name = {
     Text = "<OrangeQuality:時の振り子「不眠」>"
@@ -2991,10 +3037,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時の振り子「迷子」>"
   },
   RelicConfig_20175_BattleDesc = {
-    Text = "与える<WeaknessIconKeywords:倦怠>効果が8％増加し、<VulnerabilityIconKeywords:軟化>効果が25％増加する。<WeaknessIconKeywords:倦怠>または<VulnerabilityIconKeywords:軟化>を付与した時、対象の[Arg1]点の<PowerIconKeywords:力>を一時的に奪う。"
+    Text = "<WeaknessIconKeywords:倦怠>または<VulnerabilityIconKeywords:軟化>を付与した時、対象の[Arg1]点の<PowerIconKeywords:力>を一時的に奪う。"
   },
   RelicConfig_20175_Desc = {
-    Text = "与える<WeaknessIconKeywords:倦怠>効果が8％増加し、<VulnerabilityIconKeywords:軟化>効果が25％増加する。<WeaknessIconKeywords:倦怠>または<VulnerabilityIconKeywords:軟化>を付与した時、対象の[Arg1]点の<PowerIconKeywords:力>を一時的に奪う。"
+    Text = "<WeaknessIconKeywords:倦怠>または<VulnerabilityIconKeywords:軟化>を付与した時、対象の[Arg1]点の<PowerIconKeywords:力>を一時的に奪う。"
   },
   RelicConfig_20175_Name = {
     Text = "<OrangeQuality:色褪せた写真+>"
@@ -3018,7 +3064,7 @@ local Text_RelicConfig = readonly({
     Text = "入手後死亡抵抗が2倍になる。ダメージを与えた後、対象にダメージの50%相当の<BleedingIconKeywords:出血>を付与する。死亡抵抗を1回発動するたび、すべての敵の出血が1回発動する。"
   },
   RelicConfig_20177_Desc = {
-    Text = "入手後死亡抵抗が2倍になる。ダメージを与えた後、対象にダメージの50%相当の<BleedingIconKeywords:出血>を付与する。死亡抵抗を1回発動するたび、すべての敵の出血が1回発動する。"
+    Text = "獲得時、デスレジスタンスが2倍になる。アクティブダメージまたは触腕ダメージを与えた後、さらにターゲットへダメージの50％に等しい<BleedingIconKeywords:出血>を付与する。デスレジスタンスが1回発動するごとに、敵全体の出血が直ちに1回発動する。"
   },
   RelicConfig_20177_Name = {
     Text = "<OrangeQuality:時の振り子「復活」>"
@@ -3048,19 +3094,19 @@ local Text_RelicConfig = readonly({
     Text = "有名なバイオリニストの最後の演奏を録音したレコード。\nそれ以来、火をもたらす。"
   },
   RelicConfig_23688_BattleDesc = {
-    Text = "<DevouredIconKeywords:捕食>を1回発動するたび、30点の<EmbryoFusionIconKeywords:胚胎融合>と[Arg1]点の<PowerIconKeywords:力>を獲得する。1ターン中に2回発動した場合、行動力を1点獲得し、カードを1枚引く。1ターン中に3回発動した場合、2点の行動力を獲得し、カードを2枚引く。"
+    Text = "捕食を1回発動するたび、30点の<EmbryoFusionIconKeywords:胚胎融合>と[Arg1]点の<PowerIconKeywords:力>を獲得する。1ターン中に2回発動した場合、行動力を1点獲得し、カードを1枚引く。1ターン中に3回発動した場合、2点の行動力を獲得し、カードを2枚引く。"
   },
   RelicConfig_23688_Desc = {
-    Text = "<DevouredIconKeywords:捕食>を1回発動するたび、30点の<EmbryoFusionIconKeywords:胚胎融合>と[Arg1]点の<PowerIconKeywords:力>を獲得する。1ターン中に2回発動した場合、行動力を1点獲得し、カードを1枚引く。1ターン中に3回発動した場合、2点の行動力を獲得し、カードを2枚引く。"
+    Text = "捕食を1回発動するたび、30点の<EmbryoFusionIconKeywords:胚胎融合>と[Arg1]点の<PowerIconKeywords:力>を獲得する。1ターン中に2回発動した場合、行動力を1点獲得し、カードを1枚引く。1ターン中に3回発動した場合、2点の行動力を獲得し、カードを2枚引く。"
   },
   RelicConfig_23688_Name = {
     Text = "<OrangeQuality:時の振り子「逆襲」>"
   },
   RelicConfig_23689_BattleDesc = {
-    Text = "入手後、すべての覚醒体が30狂気を獲得する。「狂気解放」を1回発動するたび、カウントが1点増加する。「キーオーダー」を発動した後、[Arg1]点の一時的な警戒、[Arg2]点の一時的な<PowerIconKeywords:力>を獲得し、すべての覚醒体が6狂気を獲得し、すべてのカウントを消費し、1カウントにつき効果が追加で1回発動する。"
+    Text = "獲得時、すべての覚醒体が狂気を30獲得する。狂気解放を1回発動するごとにカウントが1増加する。キーオーダーを発動後、[Arg1] の一時警戒、[Arg2] の一時的<PowerIconKeywords:筋力>を獲得し、すべての覚醒体が狂気を6獲得する。すべてのカウントを消費し、1カウントにつき1回追加で発動する。"
   },
   RelicConfig_23689_Desc = {
-    Text = "入手後、すべての覚醒体が30狂気を獲得する。「狂気解放」を1回発動するたび、カウントが1点増加する。「キーオーダー」を発動した後、[Arg1]点の一時的な警戒、[Arg2]点の一時的な<PowerIconKeywords:力>を獲得し、すべての覚醒体が6狂気を獲得し、すべてのカウントを消費し、1カウントにつき効果が追加で1回発動する。"
+    Text = "獲得時、すべての覚醒体が狂気を30獲得する。狂気解放を1回発動するごとにカウントが1増加する。キーオーダーを発動後、[Arg1] の一時警戒、[Arg2] の一時的<PowerIconKeywords:筋力>を獲得し、すべての覚醒体が狂気を6獲得する。すべてのカウントを消費し、1カウントにつき1回追加で発動する。"
   },
   RelicConfig_23689_Name = {
     Text = "<OrangeQuality:時の振り子「蓄力」>"
@@ -3075,19 +3121,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時の振り子「隙間」>"
   },
   RelicConfig_23691_BattleDesc = {
-    Text = "ダメージを5回与えるたび、ライフを[Arg1]点回復する。ライフを1回失うたび、触腕ダメージ+[Arg2]、失ったライフが[Arg3]点を超えた場合、すべての触腕を1回触発する。"
+    Text = "アクティブダメージまたは触腕ダメージを5回与えるごとに、ライフを [Arg1] 回復する。ライフを1回失うごとに、触腕ダメージ+[Arg2]。失ったライフが最大ライフの10％を超えた場合、すべての触手を1回励起する。"
   },
   RelicConfig_23691_Desc = {
-    Text = "ダメージを5回与えるたび、ライフを[Arg1]点回復する。ライフを1回失うたび、触腕ダメージ+[Arg2]、失ったライフが最大ライフの10%を超えた場合、すべての触腕を1回触発する。"
+    Text = "アクティブダメージまたは触腕ダメージを5回与えるごとに、ライフを [Arg1] 回復する。ライフを1回失うごとに、触腕ダメージ+[Arg2]。失ったライフが最大ライフの10％を超えた場合、すべての触手を1回励起する。"
   },
   RelicConfig_23691_Name = {
     Text = "<OrangeQuality:時の振り子「潮流」>"
   },
   RelicConfig_35135_BattleDesc = {
-    Text = "ダメージを1回与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>と[Arg2]点の一時的な触腕ダメージを獲得し、毎ターン最大12回まで発動する。1ターン内に4回ダメージを与えた場合、すべての敵に1点の軟化を付与し[Arg3]点のシールドを獲得し、8回ダメージを与えた場合、すべての敵に1点の倦怠を付与しライフを[Arg3]点回復する。"
+    Text = "アクティブダメージまたは触腕ダメージを1回与えるごとに、一時的な<PowerIconKeywords:筋力>を [Arg1] 、一時的な触腕ダメージを [Arg2] 獲得する（各ターン最大12回まで発動）。1ターン内に4回ダメージを与えた場合、敵全体に易傷を1スタック付与し、[Arg3] のシールドを獲得する。8回ダメージを与えた場合、敵全体に虚弱を1スタック付与し、ライフを [Arg3] 回復する。"
   },
   RelicConfig_35135_Desc = {
-    Text = "ダメージを1回与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>と[Arg2]点の一時的な触腕ダメージを獲得し、毎ターン最大12回まで発動する。1ターン内に4回ダメージを与えた場合、すべての敵に1点の軟化を付与し[Arg3]点のシールドを獲得し、8回ダメージを与えた場合、すべての敵に1点の倦怠を付与しライフを[Arg3]点回復する。"
+    Text = "アクティブダメージまたは触腕ダメージを1回与えるごとに、一時的な<PowerIconKeywords:筋力>を [Arg1] 、一時的な触腕ダメージを [Arg2] 獲得する（各ターン最大12回まで発動）。1ターン内に4回ダメージを与えた場合、敵全体に易傷を1スタック付与し、[Arg3] のシールドを獲得する。8回ダメージを与えた場合、敵全体に虚弱を1スタック付与し、ライフを [Arg3] 回復する。"
   },
   RelicConfig_35135_Name = {
     Text = "<OrangeQuality:時の振り子「夢中」>"
@@ -3120,10 +3166,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時の振り子「蔓延」>"
   },
   RelicConfig_35139_BattleDesc = {
-    Text = "入手後チームのダメージ強化が30%増加する。与える4回目のダメージは必ずクリティカルになり、かつクリティカルダメージが50%増加し、そのダメージで撃破した場合、5黒章を獲得する。"
+    Text = "獲得時、チームのダメージ強化が30％増加する。アクティブダメージまたは触腕ダメージを4回与えるごとに必ずクリティカルになり、クリティカルダメージが50％上昇する。そのダメージでキルした場合、ブラックスタンプを5獲得する。"
   },
   RelicConfig_35139_Desc = {
-    Text = "入手後チームのダメージ強化が30%増加する。与える4回目のダメージは必ずクリティカルになり、かつクリティカルダメージが50%増加し、そのダメージで撃破した場合、5黒章を獲得する。"
+    Text = "獲得時、チームのダメージ強化が30％増加する。アクティブダメージまたは触腕ダメージを4回与えるごとに必ずクリティカルになり、クリティカルダメージが50％上昇する。そのダメージでキルした場合、ブラックスタンプを5獲得する。"
   },
   RelicConfig_35139_Name = {
     Text = "<OrangeQuality:時の振り子「終焉」>"
@@ -3147,10 +3193,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時の振り子「不眠」>"
   },
   RelicConfig_39302_BattleDesc = {
-    Text = "ダメージを4回与えるたび、<DerivativeCardKeywords_4:「啓示」>を1枚山札のランダムな位置に追加し、毎ターン最大3回まで発動する。「狂気解放」発動後、山札のすべての<DerivativeCardKeywords_4:「啓示」>を使用し、除外する。"
+    Text = "アクティブダメージまたは触腕ダメージを4回与えるたび、<DerivativeCardKeywords_4:「啓示」>1枚をドロー山にシャッフルする。各ターン最大3回まで発動可能。狂気解放を発動した後、デッキ内のすべての<DerivativeCardKeywords_4:「啓示」>を発射して消費する。"
   },
   RelicConfig_39302_Desc = {
-    Text = "ダメージを4回与えるたび、<DerivativeCardKeywords_4:「啓示」>を1枚山札のランダムな位置に追加し、毎ターン最大3回まで発動する。「狂気解放」発動後、山札のすべての<DerivativeCardKeywords_4:「啓示」>を使用し、除外する。"
+    Text = "アクティブダメージまたは触腕ダメージを4回与えるたび、<DerivativeCardKeywords_4:「啓示」>1枚をドロー山にシャッフルする。各ターン最大3回まで発動可能。狂気解放を発動した後、デッキ内のすべての<DerivativeCardKeywords_4:「啓示」>を発射して消費する。"
   },
   RelicConfig_39302_Name = {
     Text = "<OrangeQuality:時の振り子「夢迷」>"
@@ -3237,10 +3283,10 @@ local Text_RelicConfig = readonly({
     Text = "絡みつく、共生、群れ；恐怖、未知、制御。"
   },
   RelicConfig_44598_BattleDesc = {
-    Text = "「狂気解放」発動後、現在のライフの12%を失い、すべての敵から[Arg1]点の一時的な<PowerIconKeywords:力量>を奪う。敵が1体のみの場合、さらに[Arg2]点の一時的な<PowerIconKeywords:力量>を追加で奪う。"
+    Text = "「狂気解放」発動後、現在のライフの12%を失い、すべての敵から [Arg1] 点の一時的な<PowerIconKeywords:力>を盗む。敵が1体のみの場合、追加で [Arg2] 点の一時的な<PowerIconKeywords:力>を盗む。"
   },
   RelicConfig_44598_Desc = {
-    Text = "「狂気解放」発動後、現在のライフの12%を失い、すべての敵から[Arg1]点の一時的な<PowerIconKeywords:力量>を奪う。敵が1体のみの場合、さらに[Arg2]点の一時的な<PowerIconKeywords:力量>を追加で奪う。"
+    Text = "「狂気解放」発動後、現在のライフの12%を失い、すべての敵から [Arg1] 点の一時的な<PowerIconKeywords:力>を盗む。敵が1体のみの場合、追加で [Arg2] 点の一時的な<PowerIconKeywords:力>を盗む。"
   },
   RelicConfig_44598_Name = {
     Text = "<RedQuality:罪悪・不運の儀式鳥>"
@@ -3261,10 +3307,10 @@ local Text_RelicConfig = readonly({
     Text = "貪欲者は他人を物として扱い、他人の苦しみから自分の楽しみを獲得。"
   },
   RelicConfig_44608_BattleDesc = {
-    Text = "入手後、永久に[Arg1]<PowerIconKeywords:力量>を失う。ダメージを与えるたび、[Arg2]点のライフを回復する。毎ターン最大6回まで発動。"
+    Text = "獲得後、永久に [Arg1] <ExhaustionIconKeywords:力> を失う。アクティブまたは触腕ダメージを与えるたび、ライフを [Arg2] 点回復する。毎ターン最大6回まで発動。"
   },
   RelicConfig_44608_Desc = {
-    Text = "入手後、永久に[Arg1]<PowerIconKeywords:力量>を失う。ダメージを与えるたび、[Arg2]点のライフを回復する。毎ターン最大6回まで発動。"
+    Text = "獲得後、永久に [Arg1] <ExhaustionIconKeywords:力> を失う。アクティブまたは触腕ダメージを与えるたび、ライフを [Arg2] 点回復する。毎ターン最大6回まで発動。"
   },
   RelicConfig_44608_Name = {
     Text = "<RedQuality:罪悪・ヤツメウナギのキス>"
@@ -3321,10 +3367,10 @@ local Text_RelicConfig = readonly({
     Text = "父なる神の救いが痛みを消した。"
   },
   RelicConfig_44658_BattleDesc = {
-    Text = "狂気解放を発動後、[Arg1]点の一時的な力を獲得し、すべての敵から[Arg1]点の一時的な<PowerIconKeywords:力>を奪う。敵が1体のみの場合、追加で[Arg2]点の一時的な<PowerIconKeywords:力>を奪う。"
+    Text = "「狂気解放」発動後、一時的な力を [Arg1] 点獲得し、すべての敵から [Arg1] 点の一時的な<PowerIconKeywords:力>を盗む。敵が1体のみの場合、追加で [Arg2] 点の一時的な<PowerIconKeywords:力>を盗む。"
   },
   RelicConfig_44658_Desc = {
-    Text = "狂気解放を発動後、[Arg1]点の一時的な力を獲得し、すべての敵から[Arg1]点の一時的な<PowerIconKeywords:力>を奪う。敵が1体のみの場合、追加で[Arg2]点の一時的な<PowerIconKeywords:力>を奪う。"
+    Text = "「狂気解放」発動後、一時的な力を [Arg1] 点獲得し、すべての敵から [Arg1] 点の一時的な<PowerIconKeywords:力>を盗む。敵が1体のみの場合、追加で [Arg2] 点の一時的な<PowerIconKeywords:力>を盗む。"
   },
   RelicConfig_44658_Name = {
     Text = "<OrangeQuality:祝福・不運の儀式鳥>"
@@ -3381,10 +3427,10 @@ local Text_RelicConfig = readonly({
     Text = "すべての欲望を捨てた。"
   },
   RelicConfig_44664_BattleDesc = {
-    Text = "入手後、永久的に[Arg1]<PowerIconKeywords:力>を獲得する。ダメージを与えるたびに、ライフを[Arg2]点回復する。毎ターン最大6回まで発動する。"
+    Text = "獲得時、永続的に[Arg1] <PowerIconKeywords:筋力>を獲得する。アクティブダメージまたは触腕ダメージを与えるたび、ライフを[Arg2]回復する。各ターン最大6回まで発動可能。"
   },
   RelicConfig_44664_Desc = {
-    Text = "入手後、永久的に[Arg1]<PowerIconKeywords:力>を獲得する。ダメージを与えるたびに、ライフを[Arg2]点回復する。毎ターン最大6回まで発動する。"
+    Text = "獲得時、永続的に[Arg1] <PowerIconKeywords:筋力>を獲得する。アクティブダメージまたは触腕ダメージを与えるたび、ライフを[Arg2]回復する。各ターン最大6回まで発動可能。"
   },
   RelicConfig_44664_Name = {
     Text = "<OrangeQuality:祝福・ヤツメウナギのキス>"
@@ -3444,25 +3490,25 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時の振り子「均衡」>"
   },
   RelicConfig_50489_BattleDesc = {
-    Text = "クリティカル率とクリティカルダメージが100%増加する。ダメージを1回与えるたびに、すべての覚醒体のクリティカル率とクリティカルダメージが10%減少し、最大50%まで減少する。ダメージを1回与えるたびに、このターン中に与える毒と反撃が10%増加し、最大50%まで増加する。"
+    Text = "クリティカル率、クリティカルダメージが100％上昇。アクティブダメージまたは触腕ダメージを1回与えるたび、このターン中すべての覚醒体のクリティカル率とクリティカルダメージが10％低下し、与える毒とカウンターが10％上昇する（最大5回までスタック可能）。"
   },
   RelicConfig_50489_Desc = {
-    Text = "クリティカル率、クリティカルダメージが100%増加する。ダメージ/触腕ダメージを1回与えるたび、このターンすべての覚醒体のクリティカル率とクリティカルダメージが10%減少する。最大50%減少。与える毒と反撃が10%増加する。最大50%増加。"
+    Text = "クリティカル率、クリティカルダメージが100％上昇。アクティブダメージまたは触腕ダメージを1回与えるたび、このターン中すべての覚醒体のクリティカル率とクリティカルダメージが10％低下し、与える毒とカウンターが10％上昇する（最大5回までスタック可能）。"
   },
   RelicConfig_50489_Name = {
     Text = "<OrangeQuality:時の振り子「移動」>"
   },
   RelicConfig_51686_BattleDesc = {
-    Text = "前のカードと覚醒体が異なる指令カードを1枚使用するたび、その覚醒体は3狂気を獲得し、「活性」を1点蓄積する。10点蓄積した時、すべての「活性」をクリアし、すべての覚醒体の、行動力消費が1減少し<DepleteIconKeywords:除外>を持つランダムな指令カードをそれぞれ1枚手札に追加する。1ターンに1回のみ有効。"
+    Text = "前のカードと覚醒体が異なる指令カードを1枚使用するたび、その覚醒体は3狂気を獲得し、「活性」を1点蓄積する。10点蓄積した時、すべての「活性」をクリアし、すべての覚醒体の、行動力消費が1減少し除外を持つランダムな指令カードをそれぞれ1枚手札に追加する。1ターンに1回のみ有効。"
   },
   RelicConfig_51686_Desc = {
-    Text = "前のカードと覚醒体が異なる指令カードを1枚使用するたび、その覚醒体は3狂気を獲得し、「活性」を1点蓄積する。10点蓄積した時、すべての「活性」をクリアし、すべての覚醒体の、行動力消費が1減少し<DepleteIconKeywords:除外>を持つランダムな指令カードをそれぞれ1枚手札に追加する。1ターンに1回のみ有効。"
+    Text = "前のカードと覚醒体が異なる指令カードを1枚使用するたび、その覚醒体は3狂気を獲得し、「活性」を1点蓄積する。10点蓄積した時、すべての「活性」をクリアし、すべての覚醒体の、行動力消費が1減少し除外を持つランダムな指令カードをそれぞれ1枚手札に追加する。1ターンに1回のみ有効。"
   },
   RelicConfig_51686_Name = {
     Text = "<OrangeQuality:時の振り子「進化」>"
   },
   RelicConfig_51687_BattleDesc = {
-    Text = "「攻撃」「防御」以外の指令カードを使用した後、このカードが派生カードでない場合、対応する覚醒体は15狂気を獲得し、毎ターン最大5回まで発動する。毎ターン1回目の発動時、使用したカードを手札に戻す。"
+    Text = "「攻撃」「防御」以外の指令カードを使用した後、そのカードが派生カードでない場合、対応する覚醒体は15狂気を獲得し、毎ターン最大5回まで発動する。毎ターン1回目の発動時、使用したカードを手札に戻す。"
   },
   RelicConfig_51687_Desc = {
     Text = "「攻撃」「防御」以外の指令カードを使用した後、そのカードが派生カードでない場合、対応する覚醒体は15狂気を獲得し、毎ターン最大5回まで発動する。毎ターン1回目の発動時、使用したカードを手札に戻す。"
@@ -4578,10 +4624,10 @@ local Text_RelicConfig = readonly({
     Text = "「あら、懐中時計が止まった」"
   },
   RelicConfig_70727_BattleDesc = {
-    Text = "ターン終了時、ライフを[Arg1]回復する。"
+    Text = "ターン終了時、ライフを[Heal:Arg1]回復する。"
   },
   RelicConfig_70727_Desc = {
-    Text = "ターン終了時、ライフを[Arg1]回復する。"
+    Text = "ターン終了時、ライフを[Heal:Arg1]回復する。"
   },
   RelicConfig_70727_Name = {
     Text = "<OrangeQuality:恩恵の血+>"
@@ -4590,10 +4636,10 @@ local Text_RelicConfig = readonly({
     Text = "それは甘く芳醇で、バラの香りがする。"
   },
   RelicConfig_70728_BattleDesc = {
-    Text = "「静海」姿勢を使用した後、すべての敵から[Arg1]点の一時的な<ExhaustionIconKeywords:力>を減少させ、クールダウン3ターン。"
+    Text = "静海モードを使用し、すべての敵から[Arg1]点の<ExhaustionIconKeywords:力>を一時的に減少させる、クールダウン3ターン。"
   },
   RelicConfig_70728_Desc = {
-    Text = "「静海」姿勢を使用した後、すべての敵から[Arg1]点の一時的な<ExhaustionIconKeywords:力>を減少させ、クールダウン3ターン。"
+    Text = "静海モードを使用し、すべての敵から[Arg1]点の<ExhaustionIconKeywords:力>を一時的に減少させる、クールダウン3ターン。"
   },
   RelicConfig_70728_Name = {
     Text = "<OrangeQuality:名無しの肢体+>"
@@ -4674,10 +4720,10 @@ local Text_RelicConfig = readonly({
     Text = "運命の終焉。"
   },
   RelicConfig_70736_BattleDesc = {
-    Text = "「静海」姿勢を使用した後、すべての敵から[Arg1]点の一時的な<ExhaustionIconKeywords:力>を減少させ、クールダウン3ターン。"
+    Text = "静海モードを使用し、すべての敵から[Arg1]点の<ExhaustionIconKeywords:力>を一時的に減少させる、クールダウン3ターン。"
   },
   RelicConfig_70736_Desc = {
-    Text = "「静海」姿勢を使用した後、すべての敵から[Arg1]点の一時的な<ExhaustionIconKeywords:力>を減少させ、クールダウン3ターン。"
+    Text = "静海モードを使用し、すべての敵から[Arg1]点の<ExhaustionIconKeywords:力>を一時的に減少させる、クールダウン3ターン。"
   },
   RelicConfig_70736_Name = {
     Text = "<WhiteQuality:名無しの肢体>"
@@ -4698,10 +4744,10 @@ local Text_RelicConfig = readonly({
     Text = "「怖がらないで、ただの手品だよ」"
   },
   RelicConfig_70738_BattleDesc = {
-    Text = "ターン終了時、ライフを[Arg1]回復する。"
+    Text = "ターン終了時、ライフを[Heal:Arg1]回復する。"
   },
   RelicConfig_70738_Desc = {
-    Text = "ターン終了時、ライフを[Arg1]回復する。"
+    Text = "ターン終了時、ライフを[Heal:Arg1]回復する。"
   },
   RelicConfig_70738_Name = {
     Text = "<WhiteQuality:恩恵の血>"
@@ -4896,10 +4942,10 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:血染めの小石>"
   },
   RelicConfig_70755_BattleDesc = {
-    Text = "ダメージを与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>を獲得し、毎ターン最大15回まで発動する。"
+    Text = "アクティブダメージまたは触腕ダメージを与えるたびに一時的<PowerIconKeywords:筋力>を[Arg1]獲得する。各ターン最大15回まで発動可能。"
   },
   RelicConfig_70755_Desc = {
-    Text = "ダメージを与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>を獲得し、毎ターン最大15回まで発動する。"
+    Text = "アクティブダメージまたは触腕ダメージを与えるたびに一時的<PowerIconKeywords:筋力>を[Arg1]獲得する。各ターン最大15回まで発動可能。"
   },
   RelicConfig_70755_Name = {
     Text = "<OrangeQuality:縞瑪瑙+>"
@@ -5016,10 +5062,10 @@ local Text_RelicConfig = readonly({
     Text = "刃が曲がった短剣。祭祀儀式に使われることが多い。"
   },
   RelicConfig_70765_BattleDesc = {
-    Text = "ダメージを与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>を獲得し、毎ターン最大15回まで発動する。"
+    Text = "アクティブダメージまたは触腕ダメージを与えるたびに一時的<PowerIconKeywords:筋力>を[Arg1]獲得する。各ターン最大15回まで発動可能。"
   },
   RelicConfig_70765_Desc = {
-    Text = "ダメージを与えるたび、[Arg1]点の一時的な<PowerIconKeywords:力>を獲得し、毎ターン最大15回まで発動する。"
+    Text = "アクティブダメージまたは触腕ダメージを与えるたびに一時的<PowerIconKeywords:筋力>を[Arg1]獲得する。各ターン最大15回まで発動可能。"
   },
   RelicConfig_70765_Name = {
     Text = "<WhiteQuality:縞瑪瑙>"
@@ -5109,10 +5155,10 @@ local Text_RelicConfig = readonly({
     Text = "ミサゴ大学の校章が刻まれた革財布。\n中は今空っぽで、何も入っていない。"
   },
   RelicConfig_70774_BattleDesc = {
-    Text = "毎ターン最初の5回のダメージが[Arg1]%増加する。"
+    Text = "各ターン、最初の5回に与えるアクティブダメージまたは触腕ダメージが[Arg1]％上昇。"
   },
   RelicConfig_70774_Desc = {
-    Text = "毎ターン最初の5回のダメージが[Arg1]%増加する。"
+    Text = "各ターン、最初の5回に与えるアクティブダメージまたは触腕ダメージが[Arg1]％上昇。"
   },
   RelicConfig_70774_Name = {
     Text = "<WhiteQuality:視力矯正器>"
@@ -5205,10 +5251,10 @@ local Text_RelicConfig = readonly({
     Text = "解剖医の目に映るのは、美しい女性ではなく——骨、病の神経、炎症を起こした筋肉と組織だけ。"
   },
   RelicConfig_70783_BattleDesc = {
-    Text = "毎ターン最初の5回のダメージが[Arg1]%増加する。"
+    Text = "各ターン、最初の5回に与えるアクティブダメージまたは触腕ダメージが[Arg1]％上昇。"
   },
   RelicConfig_70783_Desc = {
-    Text = "毎ターン最初の5回のダメージが[Arg1]%増加する。"
+    Text = "各ターン、最初の5回に与えるアクティブダメージまたは触腕ダメージが[Arg1]％上昇。"
   },
   RelicConfig_70783_Name = {
     Text = "<OrangeQuality:視力矯正器+>"
@@ -5490,7 +5536,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:次元影像・ティンクト>"
   },
   RelicConfig_71233_BattleDesc = {
-    Text = "ターン開始時、ナウティラは[Arg1]狂気を獲得する。ナウティラの「狂気解放」後、現在のシールドの[Arg2]%に等しい<RetaliateIconKeywords:反撃>と遅延シールドを獲得する。毎ターン最大1回まで発動する。"
+    Text = "ターン開始時、ナウティラは[Arg1]狂気を獲得する。ナウティラの「狂気解放」後、現在のシールドの[Arg2]%に等しい反撃と遅延シールドを獲得する。毎ターン最大1回まで発動する。"
   },
   RelicConfig_71233_Desc = {
     Text = "ターン開始時、ナウティラは[Arg1]狂気を獲得する。ナウティラが「狂気解放」を発動した後、現在のシールドの[Arg2]%に等しい反撃と遅延シールドを獲得する。毎ターン最大1回まで発動する。"
@@ -5499,10 +5545,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:次元影像・ナウティラ>"
   },
   RelicConfig_71234_BattleDesc = {
-    Text = "ターン開始時、溶壊・ドールは[Arg1]狂気を獲得する。溶融・ドールが狂気解放後、[Arg2]狂気を消費するたびに他の覚醒体は1狂気を獲得する。"
+    Text = "ターン開始時、溶壊・ドールは[Arg1]狂気を獲得する。溶融・ドールが狂気解放を発動した後、[Arg2]狂気を消費するたびに他の覚醒体は1狂気を獲得する。"
   },
   RelicConfig_71234_Desc = {
-    Text = "ターン開始時、熔解・ドールは[Arg1]狂気を獲得する。熔解・ドールが「狂気解放」を発動した後、消費した狂気[Arg2]点ごとに、他の覚醒体は1狂気を獲得する。"
+    Text = "ターン開始時、溶壊・ドールは[Arg1]狂気を獲得する。溶融・ドールが狂気解放を発動した後、[Arg2]狂気を消費するたびに他の覚醒体は1狂気を獲得する。"
   },
   RelicConfig_71234_Name = {
     Text = "<OrangeQuality:次元影像・溶壊・ドール>"
@@ -5562,7 +5608,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:次元影像・リッツ>"
   },
   RelicConfig_71241_BattleDesc = {
-    Text = "ターン開始時、血ノ鎖・ヘロットは[Arg1]狂気を獲得。血ノ鎖・ヘロットのアクティブダメージに[Arg2]%の出血を追加し、敵を倒すと、他の敵に過剰ダメージに等しい<BleedingIconKeywords:出血>を付与。"
+    Text = "ターン開始時、血ノ鎖・ヘロットは[Arg1]狂気を獲得。血ノ鎖・ヘロットのアクティブダメージに[Arg2]%の出血を追加し、敵を倒すと、他の敵に過剰ダメージに等しい出血を付与。"
   },
   RelicConfig_71241_Desc = {
     Text = "ターン開始時、血鎖・ヘロットは[Arg1]狂気を獲得する。血鎖・ヘロットのアクティブダメージは[Arg2]%の出血を付与し、敵を撃破した場合、他のすべての敵に過剰ダメージと同量の出血を付与する。"
@@ -5670,10 +5716,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:次元影像・トゥルー>"
   },
   RelicConfig_71253_BattleDesc = {
-    Text = "ターン開始時、ファイントは[Arg1]狂気を獲得する。ファイントが与えるシールド、<RetaliateIconKeywords:反撃>、ライフ回復を[Arg2]%増加させる。死亡抵抗が発動するたびに、この効果をこの探索中に[Arg3]%増加させる、最大[Arg4]回まで発動する。"
+    Text = "ターン開始時、ファイントは[Arg1]狂気を獲得する。ファイントが与えるシールド、反撃、ライフ回復を[Arg2]%増加させる。死亡抵抗が発動するたびに、この効果をこの探索中に[Arg3]%増加させる、最大[Arg4]回まで発動する。"
   },
   RelicConfig_71253_Desc = {
-    Text = "ターン開始時、ファイントは[Arg1]狂気を獲得する。ファイントが与えるシールド、<RetaliateIconKeywords:反撃>、ライフ回復を[Arg2]%増加させる。死亡抵抗が発動するたびに、この効果をこの探索中に[Arg3]%増加させる、最大[Arg4]回まで発動する。"
+    Text = "ターン開始時、ファイントは[Arg1]狂気を獲得する。ファイントが与えるシールド、反撃、ライフ回復を[Arg2]%増加させる。死亡抵抗が発動するたびに、この効果をこの探索中に[Arg3]%増加させる、最大[Arg4]回まで発動する。"
   },
   RelicConfig_71253_Name = {
     Text = "<OrangeQuality:次元影像・ファイント>"
@@ -5733,10 +5779,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:次元影像・アイギス>"
   },
   RelicConfig_71260_BattleDesc = {
-    Text = "ターン開始時、タイスは[Arg1]狂気を獲得する。タイスが1ターン内に[Arg2]枚の指令カードを使用した後、<DerivativeCardKeywords_10:聖純の子>を1枚と[Arg3]点の一時的な力を獲得する、[Arg4]ターンのクールダウン。"
+    Text = "ターン開始時、タイスは[Arg1]狂気を獲得する。タイスが1ターン内に[Arg2]枚の指令カードを使用した後、聖純の子を1枚と[Arg3]点の一時的な力を獲得する、[Arg4]ターンのクールダウン。"
   },
   RelicConfig_71260_Desc = {
-    Text = "ターン開始時、タイスは[Arg1]狂気を獲得する。タイスが1ターン内に[Arg2]枚の指令カードを使用した後、<DerivativeCardKeywords_10:聖純の子>を1枚と[Arg3]点の一時的な力を獲得する、[Arg4]ターンのクールダウン。"
+    Text = "ターン開始時、タイスは[Arg1]狂気を獲得する。タイスが1ターン内に[Arg2]枚の指令カードを使用した後、聖純の子を1枚と[Arg3]点の一時的な力を獲得する、[Arg4]ターンのクールダウン。"
   },
   RelicConfig_71260_Name = {
     Text = "<OrangeQuality:次元影像・タイス>"
@@ -5841,10 +5887,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:猫の宝物>"
   },
   RelicConfig_72226_BattleDesc = {
-    Text = "手札上限+1。ターン開始時、現在研究を行っていない場合、未実施の研究項目を1つ選択し、研究完了後、溶壊・ドールの対応する研究成果を獲得する。研究を3つ完了した時、「虚無終結」を手札に追加し、この遺物は無効になる。"
+    Text = "手札の上限+1。ターン開始時、現在研究を行っていない場合、未実施の研究項目を1つ選択し、研究完了後、溶壊・ドールの対応する研究成果を獲得する。研究を3つ完了した時、「虚無終結」を手札に追加し、この遺物は無効になる。"
   },
   RelicConfig_72226_Desc = {
-    Text = "手札上限+1。ターン開始時、現在研究を行っていない場合、未実施の研究項目を1つ選択し、研究完了後、溶壊・ドールの対応する研究成果を獲得する。研究を3つ完了した時、「虚無終結」を手札に追加し、この遺物は無効になる。"
+    Text = "手札の上限+1。ターン開始時、現在研究を行っていない場合、未実施の研究項目を1つ選択し、研究完了後、溶壊・ドールの対応する研究成果を獲得する。研究を3つ完了した時、「虚無終結」を手札に追加し、この遺物は無効になる。"
   },
   RelicConfig_72226_Name = {
     Text = "終末の研究原稿"
@@ -6006,10 +6052,10 @@ local Text_RelicConfig = readonly({
     Text = "苦痛を楽しめ。"
   },
   RelicConfig_79408_BattleDesc = {
-    Text = "手札の上限+2、ドロー数+2。開始時の「清明の記憶」は5点で、マークされたカードを使用すると「清明の記憶」の点数が変化する。「清明の記憶」が5点未満の場合、1点減少するごとに最終ダメージ+10％、シールドとライフ回復が5％減少する。「清明の記憶」が5点以上の場合、1点増加するごとにシールドとライフ回復が5％増加し、最終ダメージ-10％。"
+    Text = "手札の上限+2、ドロー数+2。「清明の記憶」の初期値は5点、印の付いたカードを使用すると「清明の記憶」が変化する。「清明の記憶」が5点未満の場合、1点低くなるごとに最終ダメージ+10％、シールドとライフ回復が5％減少する。「清明の記憶」が5点より高い場合、1点高くなるごとにシールドとライフ回復が5％増加し、最終ダメージ-10％。"
   },
   RelicConfig_79408_Desc = {
-    Text = "手札の上限+2、ドロー数+2。開始時の「清明の記憶」は5点で、マークされたカードを使用すると「清明の記憶」の点数が変化する。「清明の記憶」が5点未満の場合、1点減少するごとに最終ダメージ+10％、シールドとライフ回復が5％減少する。「清明の記憶」が5点以上の場合、1点増加するごとにシールドとライフ回復が5％増加し、最終ダメージ-10％。"
+    Text = "手札の上限+2、ドロー数+2。「清明の記憶」の初期値は5点、印の付いたカードを使用すると「清明の記憶」が変化する。「清明の記憶」が5点未満の場合、1点低くなるごとに最終ダメージ+10％、シールドとライフ回復が5％減少する。「清明の記憶」が5点より高い場合、1点高くなるごとにシールドとライフ回復が5％増加し、最終ダメージ-10％。"
   },
   RelicConfig_79408_Name = {
     Text = "「記憶」と「夢」"
@@ -6075,13 +6121,13 @@ local Text_RelicConfig = readonly({
     Text = "混沌は形を持たず、実体もなく、万物の中へ溶け込んでいる。"
   },
   RelicConfig_83606_BattleDesc = {
-    Text = "手札の上限+1 。ターン開始時に「航海士の選択」がない場合、手札に追加する。\nボスが初期最大体力の10%を失うたび、「出航」を1点獲得し、上限は10点。「出航」は「荒波の船出」の効果を増加させる。\n自身が初期最大体力の10%を失うたび、「停泊」を1点獲得し、上限は10点。「停泊」は「休息の寄港」の効果を高める。"
+    Text = "手札の上限+1 。ターン開始時、「航海士の選択」がない場合、「航海士の選択」を手札に追加する。\nボスが初期最大ライフの10%を失うたび、自身は「出帆」を1点獲得する。上限は10点。「出帆」は「波を裂く船出」の効果を強化する。\n自身が初期最大ライフの10%を失うたび、「投錨」を1点獲得する。上限は10点。「投錨」は「岸辺の小休止」の効果をkyoukasuru 。"
   },
   RelicConfig_83606_Desc = {
-    Text = "手札の上限+1 。ターン開始時に「航海士の選択」がない場合、手札に追加する。\nボスが初期最大体力の10%を失うたび、「出航」を1点獲得し、上限は10点。「出航」は「荒波の船出」の効果を増加させる。\n自身が初期最大体力の10%を失うたび、「停泊」を1点獲得し、上限は10点。「停泊」は「休息の寄港」の効果を高める。"
+    Text = "手札の上限+1 。ターン開始時、「航海士の選択」がない場合、「航海士の選択」を手札に追加する。\nボスが初期最大ライフの10%を失うたび、自身は「出帆」を1点獲得する。上限は10点。「出帆」は「波を裂く船出」の効果を強化する。\n自身が初期最大ライフの10%を失うたび、「投錨」を1点獲得する。上限は10点。「投錨」は「岸辺の小休止」の効果をkyoukasuru 。"
   },
   RelicConfig_83606_Name = {
-    Text = "エラスムスの導き"
+    Text = "エラスムスの指針"
   },
   RelicConfig_83606_StoryDesc = {
     Text = "閃く雷光が進むべき道を示す。"
@@ -6096,10 +6142,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:次元影像・アグリッパ>"
   },
   RelicConfig_84113_BattleDesc = {
-    Text = "ターン開始時にカラブは [Arg1] 狂気を獲得する。カラブが<FaxianKeywords:発見> <DerivativeCardKeywords_152:「しゅくふく」>するたびに追加選択肢が 1 つ出現し、狂気解放は同量のダメージの<Corrosion:侵蝕>を与える。"
+    Text = "ターン開始時にカラブは [Arg1] 狂気を獲得する。カラブが<FaxianKeywords:発見> <DerivativeCardKeywords_152:「しゅくふく」>するたびに追加の選択肢が1つ現れ、狂気解放が1回ダメージを与えるごとに、狂気解放後に対象へ同量のダメージの<Corrosion:侵蝕>を付与する。"
   },
   RelicConfig_84113_Desc = {
-    Text = "ターン開始時にカラブは [Arg1] 狂気を獲得する。カラブが<FaxianKeywords:発見> <DerivativeCardKeywords_152:「しゅくふく」>するたびに追加選択肢が 1 つ出現し、狂気解放は同量のダメージの<Corrosion:侵蝕>を与える。"
+    Text = "ターン開始時にカラブは [Arg1] 狂気を獲得する。カラブが<FaxianKeywords:発見> <DerivativeCardKeywords_152:「しゅくふく」>するたびに追加の選択肢が1つ現れ、狂気解放が1回ダメージを与えるごとに、狂気解放後に対象へ同量のダメージの<Corrosion:侵蝕>を付与する。"
   },
   RelicConfig_84113_Name = {
     Text = "<OrangeQuality:次元影像·カラブ>"
@@ -6140,20 +6186,11 @@ local Text_RelicConfig = readonly({
   RelicConfig_84118_Name = {
     Text = "<OrangeQuality:次元影像・カーシア>"
   },
-  RelicConfig_84119_BattleDesc = {
-    Text = "ターン開始時、マーフィーは[Arg1]狂気を獲得する。マーフィーの「攻撃」と「防御」は、[Arg2]%の「供儀」を一時的な触腕ダメージに変換し、毎ターン最大1回まで発動する。"
-  },
-  RelicConfig_84119_Desc = {
-    Text = "ターン開始時、マーフィーは[Arg1]狂気を獲得する。マーフィーの「攻撃」と「防御」は、[Arg2]%の「供儀」を一時的な触腕ダメージに変換し、毎ターン最大1回まで発動する。"
-  },
-  RelicConfig_84119_Name = {
-    Text = "<OrangeQuality:次元影像・マーフィー>"
-  },
   RelicConfig_84121_BattleDesc = {
-    Text = "ターン開始時、アラクネは[Arg1]狂気を獲得する。「打撃」と「防御」を使用した後、即座に「無限の糸」追撃を1回発動する。この効果はそれぞれ各ターンで最大1回まで有効。"
+    Text = "ターン開始時、アラクネは[Arg1]狂気を獲得する。「攻撃」と「防御」を使用後、即座に「無限の糸」の追撃を1回発動する。毎ターン最大1回まで発動。"
   },
   RelicConfig_84121_Desc = {
-    Text = "ターン開始時、アラクネは[Arg1]狂気を獲得する。「打撃」と「防御」を使用した後、即座に「無限の糸」追撃を1回発動する。この効果はそれぞれ各ターンで最大1回まで有効。"
+    Text = "ターン開始時、アラクネは[Arg1]狂気を獲得する。「攻撃」と「防御」を使用後、即座に「無限の糸」の追撃を1回発動する。毎ターン最大1回まで発動。"
   },
   RelicConfig_84121_Name = {
     Text = "<OrangeQuality:次元影像・アラクネ>"
@@ -6204,10 +6241,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:次元影像・カストル>"
   },
   RelicConfig_84127_BattleDesc = {
-    Text = "ターン開始時、コーパサントは[Arg1]狂気を獲得し、1本の一時的な触腕を獲得する。死亡抵抗を発動するたび、コーパサントは[Arg2]狂気を獲得し、消費が付与された行動力消費0の「戒めの雷」1枚を手札に追加する。"
+    Text = "ターン開始時、コーパサントは[Arg1]狂気を獲得し、1本の一時的な触腕を獲得する。死亡抵抗を発動するたび、コーパサントは[Arg2]狂気を獲得し、除外が付与された行動力消費0の「制裁の雷」を1枚手札に追加する。"
   },
   RelicConfig_84127_Desc = {
-    Text = "ターン開始時、コーパサントは[Arg1]狂気を獲得し、1本の一時的な触腕を獲得する。死亡抵抗を発動するたび、コーパサントは[Arg2]狂気を獲得し、消費が付与された行動力消費0の「戒めの雷」1枚を手札に追加する。"
+    Text = "ターン開始時、コーパサントは[Arg1]狂気を獲得し、1本の一時的な触腕を獲得する。死亡抵抗を発動するたび、コーパサントは[Arg2]狂気を獲得し、除外が付与された行動力消費0の「制裁の雷」を1枚手札に追加する。"
   },
   RelicConfig_84127_Name = {
     Text = "<OrangeQuality:次元影像・コーパサント>"
@@ -6306,7 +6343,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:アルフォンソの器>"
   },
   RelicConfig_95975_BattleDesc = {
-    Text = "手札の上限+1。\nターン開始時に「魂の捕食」がない場合、手札に追加する。「満腹」が10に達すると、「記憶の共鳴」に変化する。"
+    Text = "手札の上限+1。\nターン開始時に<DerivativeCardKeywords_111:「魂の捕食」>がない場合、手札に追加する。「満腹」が10に達すると、<DerivativeCardKeywords_112:「記憶の共鳴」>に変化する。"
   },
   RelicConfig_95975_Desc = {
     Text = "手札の上限+1。\nターン開始時に「魂の捕食」がない場合、手札に追加する。「満腹」が10に達すると、「記憶の共鳴」に変化する。"
@@ -6435,7 +6472,7 @@ local Text_RelicConfig = readonly({
     Text = "数値化された想い。"
   },
   RelicConfig_98370_BattleDesc = {
-    Text = "戦闘開始時、すべての敵に[Arg1]点の<WeaknessIconKeywords:虚弱>と<VulnerabilityIconKeywords:弱体>を付与する。「湮滅」使用後もこの効果が発動し、クールダウン3ターン。"
+    Text = "戦闘開始時、すべての敵に[Arg1]点の虚弱と弱体を付与する。「湮滅」使用後もこの効果が発動し、クールダウン3ターン。"
   },
   RelicConfig_98370_Desc = {
     Text = "戦闘開始時、すべての敵に[Arg1]点の<WeaknessIconKeywords:虚弱>と<VulnerabilityIconKeywords:弱体>を付与する。「湮滅」使用後もこの効果が発動し、クールダウン3ターン。"
@@ -6483,7 +6520,7 @@ local Text_RelicConfig = readonly({
     Text = "一瞬の美を永遠に留める。"
   },
   RelicConfig_98374_BattleDesc = {
-    Text = "毎ターン初めて「キーオーダー」を発動した後、すべての敵に[Arg1]点の<IntoxicationIconKeywords:毒>を付与し、 [Arg2]点の<RetaliateIconKeywords:反撃>を獲得する。"
+    Text = "毎ターン初めて「キーオーダー」を発動した後、すべての敵に[Arg1]点の毒を付与し、 [Arg2]点の反撃を獲得する。"
   },
   RelicConfig_98374_Desc = {
     Text = "毎ターン初めて「キーオーダー」を発動した後、すべての敵に[Arg1]点の<IntoxicationIconKeywords:毒>を付与し、 [Arg2]点の<RetaliateIconKeywords:反撃>を獲得する。"
@@ -6495,10 +6532,10 @@ local Text_RelicConfig = readonly({
     Text = "君の願いに応える。"
   },
   RelicConfig_98375_BattleDesc = {
-    Text = "ターン終了時にキーエネルギーが上限に達している場合、[Arg1]キーエネルギーを消費して<DerivativeCardKeywords_129:「シルバーキーの微光」>を1枚手札に追加する。"
+    Text = "ターン終了時にキーエネルギーが上限に達している場合、[Arg1]キーエネルギーを消費して<DerivativeCardKeywords_67:「シルバーキーの微光」>を1枚手札に追加する。"
   },
   RelicConfig_98375_Desc = {
-    Text = "ターン終了時にキーエネルギーが上限に達している場合、[Arg1]キーエネルギーを消費して<DerivativeCardKeywords_129:「シルバーキーの微光」>を1枚手札に追加する。"
+    Text = "ターン終了時にキーエネルギーが上限に達している場合、[Arg1]キーエネルギーを消費して<DerivativeCardKeywords_67:「シルバーキーの微光」>を1枚手札に追加する。"
   },
   RelicConfig_98375_Name = {
     Text = "<OrangeQuality:黄昏の中で+>"
@@ -6531,7 +6568,7 @@ local Text_RelicConfig = readonly({
     Text = "「光は七色で構成されている」"
   },
   RelicConfig_98378_BattleDesc = {
-    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。ダメージを受けた後、[Arg2]点の<RetaliateIconKeywords:反撃> を獲得し、毎ターン最大3回まで発動可能。"
+    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。ダメージを受けた後、[Arg2]点の反撃 を獲得し、毎ターン最大3回まで発動可能。"
   },
   RelicConfig_98378_Desc = {
     Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。ダメージを受けた後、[Arg2]点の<RetaliateIconKeywords:反撃> を獲得し、毎ターン最大3回まで発動可能。"
@@ -6615,7 +6652,7 @@ local Text_RelicConfig = readonly({
     Text = "次第に消えていく。"
   },
   RelicConfig_98385_BattleDesc = {
-    Text = "毎ターン初めて「キーオーダー」を発動した後、すべての敵に[Arg1]点の<IntoxicationIconKeywords:毒>を付与し、 [Arg2]点の<RetaliateIconKeywords:反撃>を獲得する。"
+    Text = "毎ターン初めて「キーオーダー」を発動した後、すべての敵に[Arg1]点の毒を付与し、 [Arg2]点の反撃を獲得する。"
   },
   RelicConfig_98385_Desc = {
     Text = "毎ターン初めて「キーオーダー」を発動した後、すべての敵に[Arg1]点の<IntoxicationIconKeywords:毒>を付与し、 [Arg2]点の<RetaliateIconKeywords:反撃>を獲得する。"
@@ -6639,7 +6676,7 @@ local Text_RelicConfig = readonly({
     Text = "医者の象徴である重い手提げ箱。\n開けるのは本物の医者とは限らない。"
   },
   RelicConfig_98387_BattleDesc = {
-    Text = "戦闘開始時、すべての敵に[Arg1]点の<WeaknessIconKeywords:虚弱>と<VulnerabilityIconKeywords:弱体>を付与する。「湮滅」使用後もこの効果が発動し、クールダウン3ターン。"
+    Text = "戦闘開始時、すべての敵に[Arg1]点の虚弱と弱体を付与する。「湮滅」使用後もこの効果が発動し、クールダウン3ターン。"
   },
   RelicConfig_98387_Desc = {
     Text = "戦闘開始時、すべての敵に[Arg1]点の<WeaknessIconKeywords:虚弱>と<VulnerabilityIconKeywords:弱体>を付与する。「湮滅」使用後もこの効果が発動し、クールダウン3ターン。"
@@ -6675,7 +6712,7 @@ local Text_RelicConfig = readonly({
     Text = "黒か白か、どっちだと思う？"
   },
   RelicConfig_98390_BattleDesc = {
-    Text = "カードを1枚引くか捨てるごとに、[Arg1]点の一時的<PowerIconKeywords:力>を獲得する。毎ターン最大で15回まで発動可能。"
+    Text = "カードを1枚引くか捨てるごとに、[Arg1]点の一時的力を獲得する。毎ターン最大で15回まで発動可能。"
   },
   RelicConfig_98390_Desc = {
     Text = "カードを1枚引くか捨てるごとに、[Arg1]点の一時的<PowerIconKeywords:力>を獲得する。毎ターン最大で15回まで発動可能。"
@@ -6711,10 +6748,10 @@ local Text_RelicConfig = readonly({
     Text = "成分不明の薬品。\n著名なバイオリニストのエリックが特に愛用していたという。"
   },
   RelicConfig_98393_BattleDesc = {
-    Text = "すべての覚醒体が毎ターン初めて使用する「指令カード」は、[Arg1]キーエネルギーを獲得する。"
+    Text = "すべての覚醒体は、各ターン最初に「指令カード」を発射した時、キーエネルギーを[Arg1]獲得する。"
   },
   RelicConfig_98393_Desc = {
-    Text = "すべての覚醒体が毎ターン初めて使用する「指令カード」は、[Arg1]キーエネルギーを獲得する。"
+    Text = "すべての覚醒体は、各ターン最初に「指令カード」を発射した時、キーエネルギーを[Arg1]獲得する。"
   },
   RelicConfig_98393_Name = {
     Text = "<WhiteQuality:口達者>"
@@ -6723,10 +6760,10 @@ local Text_RelicConfig = readonly({
     Text = "口が立つのは商人だけとは限らない。敬虔な信者も同じだ。"
   },
   RelicConfig_98394_BattleDesc = {
-    Text = "毎ターン初めて「キーオーダー」を発動した後、消費したキーエネルギーの[Arg1]%を返還する。"
+    Text = "各ターン最初の「キーオーダー」は、消費したキーエネルギーの[Arg1]％が返還される。"
   },
   RelicConfig_98394_Desc = {
-    Text = "毎ターン初めて「キーオーダー」を発動した後、消費したキーエネルギーの[Arg1]%を返還する。"
+    Text = "各ターン最初の「キーオーダー」は、消費したキーエネルギーの[Arg1]％が返還される。"
   },
   RelicConfig_98394_Name = {
     Text = "<WhiteQuality:幸運な兎の足>"
@@ -6735,7 +6772,7 @@ local Text_RelicConfig = readonly({
     Text = "兎にとっては、そうでもない。"
   },
   RelicConfig_98395_BattleDesc = {
-    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。アクティブダメージを与えた後、すべての敵に[Arg2]点の <IntoxicationIconKeywords:毒> を付与し、毎ターン最大5回まで発動可能。"
+    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。アクティブダメージを与えた後、すべての敵に[Arg2]点の 毒 を付与し、毎ターン最大5回まで発動可能。"
   },
   RelicConfig_98395_Desc = {
     Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。アクティブダメージを与えた後、すべての敵に[Arg2]点の <IntoxicationIconKeywords:毒> を付与し、毎ターン最大5回まで発動可能。"
@@ -6795,10 +6832,10 @@ local Text_RelicConfig = readonly({
     Text = "人類が発明した中で最悪の発明の一つだ。"
   },
   RelicConfig_98400_BattleDesc = {
-    Text = "カードを1枚引くか捨てるごとに、[Arg1]点の一時的<PowerIconKeywords:力>を獲得する。毎ターン最大で15回まで発動可能。"
+    Text = "カードを1枚引くか捨てるごとに、[Arg1]点の一時的力を獲得する。毎ターン最大で15回まで発動可能。"
   },
   RelicConfig_98400_Desc = {
-    Text = "カードを1枚引くか捨てるごとに、[Arg1]点の一時的<PowerIconKeywords:力>を獲得する。毎ターン最大で15回まで発動可能。"
+    Text = "カードを1枚引くか捨てるごとに、[Arg1]点の一时的<PowerIconKeywords:力>を獲得する。毎ターン最大で15回まで発動可能。"
   },
   RelicConfig_98400_Name = {
     Text = "<OrangeQuality:静寂の序曲+>"
@@ -6807,7 +6844,7 @@ local Text_RelicConfig = readonly({
     Text = "著名なバイオリニスト、エリック・エックシュタインのバイオリン。\n今や、二度と奏でられることはない。"
   },
   RelicConfig_98401_BattleDesc = {
-    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて<RetaliateIconKeywords:反撃>を獲得した後、 [Arg2]点の行動力を獲得する。"
+    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて反撃を獲得した後、 [Arg2]点の行動力を獲得する。"
   },
   RelicConfig_98401_Desc = {
     Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて<RetaliateIconKeywords:反撃>を獲得した後、 [Arg2]点の行動力を獲得する。"
@@ -6831,7 +6868,7 @@ local Text_RelicConfig = readonly({
     Text = "夢は星の海！"
   },
   RelicConfig_98403_BattleDesc = {
-    Text = "戦闘開始時、[Arg1]点の<PowerIconKeywords:力> を獲得する。「除外」が付与されたカードを使用するごとに、 [Arg2]点の一時的な<PowerIconKeywords:力>を獲得し、毎ターン最大10回まで発動可能。"
+    Text = "戦闘開始時、[Arg1]点の力 を獲得する。「除外」が付与されたカードを使用するごとに、 [Arg2]点の一時的な力を獲得し、毎ターン最大10回まで発動可能。"
   },
   RelicConfig_98403_Desc = {
     Text = "戦闘開始時、[Arg1]点の<PowerIconKeywords:力> を獲得する。「除外」が付与されたカードを使用するごとに、 [Arg2]点の一時的な<PowerIconKeywords:力>を獲得し、毎ターン最大10回まで発動可能。"
@@ -6855,10 +6892,10 @@ local Text_RelicConfig = readonly({
     Text = "一瞬の美を永遠に留める。"
   },
   RelicConfig_98405_BattleDesc = {
-    Text = "すべての覚醒体が毎ターン初めて使用する「指令カード」は、[Arg1]キーエネルギーを獲得する。"
+    Text = "すべての覚醒体は、各ターン最初に「指令カード」を発射した時、キーエネルギーを[Arg1]獲得する。"
   },
   RelicConfig_98405_Desc = {
-    Text = "すべての覚醒体が毎ターン初めて使用する「指令カード」は、[Arg1]キーエネルギーを獲得する。"
+    Text = "すべての覚醒体は、各ターン最初に「指令カード」を発射した時、キーエネルギーを[Arg1]獲得する。"
   },
   RelicConfig_98405_Name = {
     Text = "<OrangeQuality:口達者+>"
@@ -6879,10 +6916,10 @@ local Text_RelicConfig = readonly({
     Text = "大工は妻のために生き生きとした木偶を作りました。それは彼らの息子の代わりに、彼女の腹の中で眠るのです。"
   },
   RelicConfig_98407_BattleDesc = {
-    Text = "毎ターン初めて「キーオーダー」を発動した後、消費したキーエネルギーの[Arg1]%を返還する。"
+    Text = "各ターン最初の「キーオーダー」は、消費したキーエネルギーの[Arg1]％が返還される。"
   },
   RelicConfig_98407_Desc = {
-    Text = "毎ターン初めて「キーオーダー」を発動した後、消費したキーエネルギーの[Arg1]%を返還する。"
+    Text = "各ターン最初の「キーオーダー」は、消費したキーエネルギーの[Arg1]％が返還される。"
   },
   RelicConfig_98407_Name = {
     Text = "<OrangeQuality:幸運な兎の足+>"
@@ -6951,7 +6988,7 @@ local Text_RelicConfig = readonly({
     Text = "星々の間を彷徨う。"
   },
   RelicConfig_98413_BattleDesc = {
-    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。ダメージを受けた後、[Arg2]点の<RetaliateIconKeywords:反撃> を獲得し、毎ターン最大3回まで発動可能。"
+    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。ダメージを受けた後、[Arg2]点の反撃 を獲得し、毎ターン最大3回まで発動可能。"
   },
   RelicConfig_98413_Desc = {
     Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。ダメージを受けた後、[Arg2]点の<RetaliateIconKeywords:反撃> を獲得し、毎ターン最大3回まで発動可能。"
@@ -6987,7 +7024,7 @@ local Text_RelicConfig = readonly({
     Text = "光の届かぬ場所で咲く。"
   },
   RelicConfig_98416_BattleDesc = {
-    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて<RetaliateIconKeywords:反撃>を獲得した後、 [Arg2]点の行動力を獲得する。"
+    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて反撃を獲得した後、 [Arg2]点の行動力を獲得する。"
   },
   RelicConfig_98416_Desc = {
     Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて<RetaliateIconKeywords:反撃>を獲得した後、 [Arg2]点の行動力を獲得する。"
@@ -7011,7 +7048,7 @@ local Text_RelicConfig = readonly({
     Text = "存分にお楽しみください。ただし、食べられません。"
   },
   RelicConfig_98418_BattleDesc = {
-    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて<IntoxicationIconKeywords:毒>を付与した後、カードを[Arg2]枚引く。"
+    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて毒を付与した後、カードを[Arg2]枚引く。"
   },
   RelicConfig_98418_Desc = {
     Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて<IntoxicationIconKeywords:毒>を付与した後、カードを[Arg2]枚引く。"
@@ -7071,7 +7108,7 @@ local Text_RelicConfig = readonly({
     Text = "もはや公正の象徴ではない。"
   },
   RelicConfig_98423_BattleDesc = {
-    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。アクティブダメージを与えた後、すべての敵に[Arg2]点の <IntoxicationIconKeywords:毒> を付与し、毎ターン最大5回まで発動可能。"
+    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。アクティブダメージを与えた後、すべての敵に[Arg2]点の 毒 を付与し、毎ターン最大5回まで発動可能。"
   },
   RelicConfig_98423_Desc = {
     Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。アクティブダメージを与えた後、すべての敵に[Arg2]点の <IntoxicationIconKeywords:毒> を付与し、毎ターン最大5回まで発動可能。"
@@ -7083,7 +7120,7 @@ local Text_RelicConfig = readonly({
     Text = "許されない信仰。"
   },
   RelicConfig_98424_BattleDesc = {
-    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて<IntoxicationIconKeywords:毒>を付与した後、カードを[Arg2]枚引く。"
+    Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて毒を付与した後、カードを[Arg2]枚引く。"
   },
   RelicConfig_98424_Desc = {
     Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて<IntoxicationIconKeywords:毒>を付与した後、カードを[Arg2]枚引く。"
@@ -7095,7 +7132,7 @@ local Text_RelicConfig = readonly({
     Text = "では問題です。10人の僧侶で6個のパンを分け合うと、それぞれどのくらい貰えるでしょうか？"
   },
   RelicConfig_98425_BattleDesc = {
-    Text = "戦闘開始時、[Arg1]点の<PowerIconKeywords:力> を獲得する。「除外」が付与されたカードを使用するごとに、 [Arg2]点の一時的な<PowerIconKeywords:力>を獲得し、毎ターン最大10回まで発動可能。"
+    Text = "戦闘開始時、[Arg1]点の力 を獲得する。「除外」が付与されたカードを使用するごとに、 [Arg2]点の一時的な力を獲得し、毎ターン最大10回まで発動可能。"
   },
   RelicConfig_98425_Desc = {
     Text = "戦闘開始時、[Arg1]点の<PowerIconKeywords:力> を獲得する。「除外」が付与されたカードを使用するごとに、 [Arg2]点の一時的な<PowerIconKeywords:力>を獲得し、毎ターン最大10回まで発動可能。"

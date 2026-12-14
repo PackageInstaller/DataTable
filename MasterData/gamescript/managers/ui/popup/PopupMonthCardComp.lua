@@ -32,8 +32,7 @@ end
 
 function PopupMonthCardComp:_ShowMonthCardReceiveRewardsPanel(monthCardModel)
   local expiredTimestamp = monthCardModel:GetExpiredTimestamp()
-  self._safeCheckUrl = Urls.MainShopMonthCardRewardPanel
-  UIManager.Instance:Reopen(Urls.MainShopMonthCardRewardPanel, expiredTimestamp, function()
+  UIManager.Instance:Reopen(Urls.MainShopMonthCardRewardView, expiredTimestamp, function()
     monthCardModel:ReceiveRewards(function()
       local itemInfo = monthCardModel:GetItemInfo()
       local dailyItemTid = itemInfo.dailyItem.tid
@@ -48,7 +47,7 @@ function PopupMonthCardComp:_ShowMonthCardReceiveRewardsPanel(monthCardModel)
 end
 
 function PopupMonthCardComp:OnPanelClose(url)
-  if url == Urls.MainShopMonthCardRewardPanel then
+  if url == Urls.MainShopMonthCardRewardView then
     self:SetBusy(false)
   end
 end

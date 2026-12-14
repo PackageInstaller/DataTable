@@ -68,8 +68,7 @@ function CardBlessingUse:_Delay(seconds, callback)
 end
 
 function CardBlessingUse:_MsToSec(ms)
-  do return math.max, 0 end
-  return math.max, 0, (tonumber(ms) or 0) / 1000, ms
+  return math.max(0, (tonumber(ms) or 0) / 1000)
 end
 
 function CardBlessingUse:_GetSfxDuration(sfxId)

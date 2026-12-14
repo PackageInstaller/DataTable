@@ -1,13 +1,11 @@
 local UICompPvpDraftAdjustItemAwaker, Super = NewViewComponent("UICompPvpDraftAdjustItemAwaker", UICompPvpDraftAdjustItemBase)
 
 function UICompPvpDraftAdjustItemAwaker:_GetCollectImage()
-  do return PvpCollectCfgUtils.GetCollectAwakerCollectImage end
-  return PvpCollectCfgUtils.GetCollectAwakerCollectImage, self._collectionTid
+  return PvpCollectCfgUtils.GetCollectAwakerCollectImage(self._collectionTid)
 end
 
 function UICompPvpDraftAdjustItemAwaker:_GetAwakerTid()
-  do return PvpCollectCfgUtils.GetCollectAwakerTid end
-  return PvpCollectCfgUtils.GetCollectAwakerTid, self._collectionTid
+  return PvpCollectCfgUtils.GetCollectAwakerTid(self._collectionTid)
 end
 
 function UICompPvpDraftAdjustItemAwaker:_RefreshQualityBg()

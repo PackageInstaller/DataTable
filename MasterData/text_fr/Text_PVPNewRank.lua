@@ -3,14 +3,22 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_PVPNewRank = readonly({
   PVPNewRank_121221_Name = {
-    Text = "Légendaire"
+    Text = "Légende de phase"
   },
-  PVPNewRank_46157_Name = {Text = "Veteran"},
+  PVPNewRank_46157_Name = {
+    Text = "Élite de phase"
+  },
   PVPNewRank_46158_Name = {
-    Text = "Grandmaster"
+    Text = "Maître d'échecs"
   },
-  PVPNewRank_46159_Name = {Text = "Dominator"},
-  PVPNewRank_46160_Name = {Text = "Novice"},
-  PVPNewRank_46161_Name = {Text = "Adept"}
+  PVPNewRank_46159_Name = {
+    Text = "Dominateur de phase"
+  },
+  PVPNewRank_46160_Name = {
+    Text = "Débutant de phase"
+  },
+  PVPNewRank_46161_Name = {
+    Text = "Apprenti d'échecs"
+  }
 })
 return Text_PVPNewRank

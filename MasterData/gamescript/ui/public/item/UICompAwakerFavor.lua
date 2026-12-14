@@ -42,22 +42,7 @@ function UICompAwakerFavor:OnBind(binder)
         awakerList = settleData.myAwakers
       end
     end
-    self.binder:BindToCircularListView(self.ui.ScrollView_Awaker, function()
-      return awakerList
-    end, function(_, go, index)
-      local itemUi = UI_Common_Item_WuPin_Type2Resource(go)
-      local awakerTid
-      if self.isPvp then
-        local statsData = awakerList[index]
-        awakerTid = PvpCollectCfgUtils.GetAwakerTidByCollectTid(statsData.awakers.tid)
-      else
-        awakerTid = awakerList[index]
-      end
-      local icon = AwakerDataUtils.GetLittleIcon(awakerTid)
-      self.binder:SetImage(itemUi.Icon_Common, icon)
-      self.uiTweenList = {}
-      self:_OnBindAwakerLike(itemUi, awakerTid, index)
-    end)
+    self:_CreateAwakerTable(awakerList)
   end
   self.ui.Btn_Favor_Detail:SetActive(nil ~= favorScore and nil ~= table.next(favorScore))
   if favorScore and table.next(favorScore) then
@@ -70,6 +55,38 @@ function UICompAwakerFavor:OnBind(binder)
       })
     end)
   end
+end
+
+function UICompAwakerFavor:_CreateAwakerTable(awakerList)
+  self._awakerList = awakerList
+  local cellTrans = self.ui.WuPin_Type.transform
+  local width, height = cellTrans.sizeDelta.x, cellTrans.sizeDelta.y
+  self._tableView = self:CreateTableview(self.ui.ScrollView_Awaker, function()
+    return #self._awakerList
+  end, function(tableView, index)
+    local cell = tableView:DequeueCell()
+    cell = cell or tableView:AddChild(self.ui.WuPin_Type)
+    self:_RefreshAwakerCell(cell.gameObject, index)
+    return cell
+  end, function()
+    return width, height
+  end)
+  self._tableView:ReloadData()
+end
+
+function UICompAwakerFavor:_RefreshAwakerCell(cellGo, index)
+  local itemUi = UI_Common_Item_WuPin_Type2Resource(cellGo)
+  local awakerTid
+  if self.isPvp then
+    local statsData = self._awakerList[index]
+    awakerTid = PvpCollectCfgUtils.GetAwakerTidByCollectTid(statsData.awakers.tid)
+  else
+    awakerTid = self._awakerList[index]
+  end
+  local icon = AwakerDataUtils.GetLittleIcon(awakerTid)
+  self.binder:SetImage(itemUi.Icon_Common, icon)
+  self.uiTweenList = {}
+  self:_OnBindAwakerLike(itemUi, awakerTid, index)
 end
 
 function UICompAwakerFavor:_GetAwakerTidsInOrder()
@@ -211,7 +228,7 @@ function UICompAwakerFavor:_OnBindAwakerLike(itemUi, awakerTid, index)
     imgProgress.fillAmount = awakerData.like / expLimit
   end
   if itemUi.Image_AwakerFavor_Max then
-    local showFavor = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, awakerData)
+    local showFavor = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, awakerData, FavorabilityVisualUtils.IsOtherPlayerAwakerData(awakerData))
     self.binder:SetActive(itemUi.Image_AwakerFavor_Max, showFavor)
   end
 end
@@ -234,6 +251,9 @@ function UICompAwakerFavor:OnUnbind()
     end
     self.uiTweenList = nil
   end
+  self._tableView = nil
+  self._awakerList = nil
+  Super.OnUnbind(self)
 end
 
 return UICompAwakerFavor

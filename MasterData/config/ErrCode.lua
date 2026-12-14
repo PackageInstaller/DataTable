@@ -154,7 +154,7 @@ local ErrCode = readonly({
   ERR_CHALLENGE_NOT_IN_STAGEGROUP = {
     Key = "ERR_CHALLENGE_NOT_IN_STAGEGROUP",
     Data = 10056,
-    Desc = "ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc|幻梦深潜关卡数据更新中，请稍后重试。"
+    Desc = "ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc|幻梦深潜关卡数据更新中，请稍候重试。"
   },
   ERR_EVENT_FINISH = {
     Key = "ERR_EVENT_FINISH",
@@ -754,7 +754,7 @@ local ErrCode = readonly({
   ERR_FACTORY_UPGRADE_ITEMS = {
     Key = "ERR_FACTORY_UPGRADE_ITEMS",
     Data = 11854,
-    Desc = "ErrCode_ERR_FACTORY_UPGRADE_ITEMS_Desc|升级/建设所需要的的道具不足"
+    Desc = "ErrCode_ERR_FACTORY_UPGRADE_ITEMS_Desc|升级/建设所需要的道具不足"
   },
   ERR_FACTORY_HAVE_ACTOR = {
     Key = "ERR_FACTORY_HAVE_ACTOR",
@@ -1229,7 +1229,7 @@ local ErrCode = readonly({
   ERR_NO_AWAKER_DETAIL = {
     Key = "ERR_NO_AWAKER_DETAIL",
     Data = 13604,
-    Desc = "ErrCode_ERR_NO_AWAKER_DETAIL_Desc|个人资料更新中，请稍后再查看。"
+    Desc = "ErrCode_ERR_NO_AWAKER_DETAIL_Desc|个人资料更新中，请稍候再查看。"
   },
   ERR_NO_TRINKET = {
     Key = "ERR_NO_TRINKET",
@@ -1430,6 +1430,41 @@ local ErrCode = readonly({
     Key = "ERR_NOTE_LENGTH_SHORT",
     Data = 13714,
     Desc = "ErrCode_ERR_NOTE_LENGTH_SHORT_Desc|输入字符过短"
+  },
+  ERR_BATTLE_FINISH = {
+    Key = "ERR_BATTLE_FINISH",
+    Data = 13715,
+    Desc = "ErrCode_ERR_BATTLE_FINISH_Desc|战斗已结束"
+  },
+  ERR_IN_PVP_WATCH = {
+    Key = "ERR_IN_PVP_WATCH",
+    Data = 13716,
+    Desc = "ErrCode_ERR_IN_PVP_WATCH_Desc|您已在观战中"
+  },
+  ERR_WATCH_HIDE = {
+    Key = "ERR_WATCH_HIDE",
+    Data = 13717,
+    Desc = "ErrCode_ERR_WATCH_HIDE_Desc|对方已关闭观战"
+  },
+  ERR_NOT_IN_PVP = {
+    Key = "ERR_NOT_IN_PVP",
+    Data = 13718,
+    Desc = "ErrCode_ERR_NOT_IN_PVP_Desc|对方已退出PVP"
+  },
+  ERR_WATCH_FULL = {
+    Key = "ERR_WATCH_FULL",
+    Data = 13719,
+    Desc = "ErrCode_ERR_WATCH_FULL_Desc|对方观战人数已满"
+  },
+  ERR_WATCH_KICKED = {
+    Key = "ERR_WATCH_KICKED",
+    Data = 13720,
+    Desc = "ErrCode_ERR_WATCH_KICKED_Desc|您已被移出本局观战，不可再次加入"
+  },
+  ERR_NOT_IN_PVP_WATCH = {
+    Key = "ERR_NOT_IN_PVP_WATCH",
+    Data = 13721,
+    Desc = "ErrCode_ERR_NOT_IN_PVP_WATCH_Desc|您已不在观战中"
   }
 })
 return ErrCode

@@ -21,8 +21,7 @@ function PVPCollectionPortraitItem:OnBind(binder)
   binder:BindToVisible(self.ui.Image_Key, System.fn(self, self._IsKeeperSkillIconShow))
   binder:BindToVisible(self.ui.Image_Mask, System.fn(self, self._IsCollectionLocked))
   binder:BindToVisible(self.ui.TemporaryUnLock, function()
-    do return PVPCollectionDataUtils.IsUnlockByBattlePass end
-    return PVPCollectionDataUtils.IsUnlockByBattlePass, self.collectTid
+    return PVPCollectionDataUtils.IsUnlockByBattlePass(self.collectTid)
   end)
   binder:BindButtonClick(self.ui.uiNode, System.fn(self, self._OnClick))
   self.autoAdaptionTextComp = AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_Name, 0, 0, 0, nil, true)
@@ -80,38 +79,32 @@ function PVPCollectionPortraitItem:_GetAwakerCollectionIcon()
   if not self:_IsAwakerIconShow() then
     return
   end
-  do return PVPCollectionDataUtils.GetCollectionPotrait end
-  return PVPCollectionDataUtils.GetCollectionPotrait, self.collectTid
+  return PVPCollectionDataUtils.GetCollectionPotrait(self.collectTid)
 end
 
 function PVPCollectionPortraitItem:_GetWeaponCollectionIcon()
   if not self:_IsWeaponIconShow() then
     return
   end
-  do return PVPCollectionDataUtils.GetCollectionPotrait end
-  return PVPCollectionDataUtils.GetCollectionPotrait, self.collectTid
+  return PVPCollectionDataUtils.GetCollectionPotrait(self.collectTid)
 end
 
 function PVPCollectionPortraitItem:_GetKeeperSkillCollectionIcon()
   if not self:_IsKeeperSkillIconShow() then
     return
   end
-  do return PVPCollectionDataUtils.GetCollectionPotrait end
-  return PVPCollectionDataUtils.GetCollectionPotrait, self.collectTid
+  return PVPCollectionDataUtils.GetCollectionPotrait(self.collectTid)
 end
 
 function PVPCollectionPortraitItem:_GetCollectionName()
   if self:_IsKeeperSkillIconShow() and self:_IsCollectionLocked() then
-    do return PvpCollectCfgUtils.GetKeeperSkillPosseUnknowDesc end
-    return PvpCollectCfgUtils.GetKeeperSkillPosseUnknowDesc, self.collectTid
+    return PvpCollectCfgUtils.GetKeeperSkillPosseUnknowDesc(self.collectTid)
   end
-  do return PvpCollectCfgUtils.GetCollectionName end
-  return PvpCollectCfgUtils.GetCollectionName, self.collectTid
+  return PvpCollectCfgUtils.GetCollectionName(self.collectTid)
 end
 
 function PVPCollectionPortraitItem:_GetColorFrame()
-  do return PVPCollectionDataUtils.GetCollectionNameFrameImage end
-  return PVPCollectionDataUtils.GetCollectionNameFrameImage, self.collectTid
+  return PVPCollectionDataUtils.GetCollectionNameFrameImage(self.collectTid)
 end
 
 function PVPCollectionPortraitItem:_IsAwakerIconShow()

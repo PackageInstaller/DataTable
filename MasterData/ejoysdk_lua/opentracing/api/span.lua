@@ -7,8 +7,7 @@ function M:_init(_tracer)
 end
 
 function M:context()
-  do return opentracing_span_context.New end
-  return opentracing_span_context.New, opentracing_span_context
+  return opentracing_span_context:New()
 end
 
 function M:tracer()

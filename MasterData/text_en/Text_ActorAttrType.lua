@@ -3,15 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_ActorAttrType = readonly({
   ActorAttrType_121209_AttributeDesc = {
-    Text = [[
-The Forbidden Lore Level (FL) starts equal to the Keeper Level (KL) and governs the strength of all three research depths. It is overridden and set to the average level of Awakeners and Keeper Level if that average is larger than KL.
-Somatic Research: <Blue:{s1}>
-Dictates how much Team HP is gained for every 100 points of the Awakener's CON stat.
-Esoteric Research: <Blue:{s2}>
-Dictates the power of STR Generation, Tentacle DMG, Shield, HP Recovery, and STR Reduction effects caused by Relics, Orisons, and Posses.
-Occult Research: <Blue:{s3}>
-Dictates the strength of Fixed Poison, Fixed Counter, Fixed DMG, and Fixed Bleed effects of Relics, Orisons, and Posses.
-]]
+    Text = "The Forbidden Lore Level (FL) starts equal to the Keeper Level (KL) and governs the strength of all three research depths. It is overridden and set to the average level of Awakeners and Keeper Level if that average is larger than KL.\nSomatic Research: <Blue:{s1}>\nDictates how much Team HP is gained for every 100 points of the Awakener's CON stat.\nEsoteric Research: <Blue:{s2}>\nDictates the power of STR Generation, Tentacle DMG, Shield Generation, HP Recovery, and STR▼ Infliction effects caused by Relics, Orisons, and Posses.\nOccult Research: <Blue:{s3}>\nDictates the strength of Fixed Poison, Fixed Counter, Fixed DMG, and Fixed Bleed effects of Relics, Orisons, and Posses.\n"
   },
   ActorAttrType_121209_Text = {
     Text = "Forbidden Lore"
@@ -39,9 +31,7 @@ Dictates the strength of Fixed Poison, Fixed Counter, Fixed DMG, and Fixed Bleed
   ActorAttrType_18111_Text = {
     Text = "Shield Taken % Adjust"
   },
-  ActorAttrType_18112_AttributeUpText = {
-    Text = "Defense +{s1}"
-  },
+  ActorAttrType_18112_AttributeUpText = {Text = "DEF+{s1}"},
   ActorAttrType_18112_Text = {Text = "Defense+"},
   ActorAttrType_18113_AttributeDesc = {
     Text = "Awakener's Aliemus Regen"
@@ -68,7 +58,7 @@ The higher your Keeper Level, the greater the impact of CON on the Max HP of the
   ActorAttrType_18116_AttributeDesc = {
     Text = [[
 The higher the CON, the higher the Max HP of the Awakener.
-The higher your Keeper Level, the stronger the effect of CON on the Max HP of the Awakener.]]
+The higher your Keeper Level, the greater the impact of CON on the Max HP of the Awakener.]]
   },
   ActorAttrType_18116_AttributeUpText = {Text = "CON+{s1}"},
   ActorAttrType_18116_Text = {Text = "CON+"},
@@ -185,7 +175,7 @@ For a team in the <Blue:Ultra> Realm, for every 1 point of Realm Mastery, at tur
     Text = "Keyflare Regen +{s1}"
   },
   ActorAttrType_18139_Text = {
-    Text = "Keyflare Regen Level"
+    Text = "Keyflare Regen Lv."
   },
   ActorAttrType_18140_Text = {
     Text = "Death Res. Count"
@@ -261,7 +251,7 @@ For a team in the <Blue:Ultra> Realm, for every 1 point of Realm Mastery, at tur
     Text = "Tentacle Limit"
   },
   ActorAttrType_18155_AttributeDesc = {
-    Text = "Increases Black Sigil drops by percentage"
+    Text = "Increases Black Sigils dropped after battles by percentage."
   },
   ActorAttrType_18155_AttributeUpText = {
     Text = "Sigil Yield +{s1}"
@@ -323,10 +313,10 @@ For a team in the <Blue:Ultra> Realm, for every 1 point of Realm Mastery, at tur
     Text = "Regenerate {s1} Aliemus after every Exalt. Extra Aliemus regen bonus reduces as this Attribute grows."
   },
   ActorAttrType_22207_AttributeUpText = {
-    Text = "Aliemus Regen Level +{s1}"
+    Text = "Aliemus Regen Lv. +{s1}"
   },
   ActorAttrType_22207_Text = {
-    Text = "Aliemus Regen Level"
+    Text = "Aliemus Regen Lv."
   },
   ActorAttrType_22214_Text = {
     Text = "Aliemus Regen"

@@ -13,9 +13,7 @@ local Text_CardType = readonly({
   CardType_18633_TypeName = {
     Text = "キーオーダー"
   },
-  CardType_18635_TypeName = {
-    Text = "運命の札"
-  },
+  CardType_18635_TypeName = {Text = "命輪"},
   CardType_21763_TypeName = {Text = "開発中"},
   CardType_25169_TypeName = {
     Text = "派生指令"

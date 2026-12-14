@@ -27,8 +27,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "Altar da Arena"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "Mochila do Mascate"
+  },
+  ShopType_152467_ShopName = {
     Text = "Texto temporário"
+  },
+  ShopType_153909_ShopName = {
+    Text = "Altar da Arena"
   },
   ShopType_18651_ShopName = {
     Text = "Troca de Imersão Profunda"

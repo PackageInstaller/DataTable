@@ -15,11 +15,9 @@ end
 local function can_open_zalo()
   E.LOG.debug(TAG, "can_open_zalo, os=" .. tostring(E.Sysinfo.os()))
   if E.Sysinfo.os() == "android" then
-    do return E.Sysinfo.is_app_install end
-    return E.Sysinfo.is_app_install, android_package_name, "can_open_zalo, os=" .. tostring(E.Sysinfo.os()), tostring(E.Sysinfo.os()), E.Sysinfo.os()
+    return E.Sysinfo.is_app_install(android_package_name)
   elseif E.Sysinfo.os() == "ios" then
-    do return E.Sysinfo.can_open_url end
-    return E.Sysinfo.can_open_url, "zaloshareext://", "can_open_zalo, os=" .. tostring(E.Sysinfo.os()), tostring(E.Sysinfo.os()), E.Sysinfo.os()
+    return E.Sysinfo.can_open_url("zaloshareext://")
   else
     return false
   end
@@ -110,8 +108,7 @@ local function share_image(param, cb)
 end
 
 function M.is_share_support()
-  do return end
-  return can_open_zalo, nil
+  return can_open_zalo()
 end
 
 function M.share(param, _chunk_data, cb)

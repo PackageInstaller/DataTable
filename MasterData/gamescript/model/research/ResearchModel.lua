@@ -40,5 +40,4 @@ end
 local function onSetup(_, _)
 end
 
-do return Vue.model("ResearchModel", modelState):views(modelView):actions(modelAction).setup, (Vue.model("ResearchModel", modelState):views(modelView):actions(modelAction)) end
-return Vue.model("ResearchModel", modelState):views(modelView):actions(modelAction).setup, Vue.model("ResearchModel", modelState):views(modelView):actions(modelAction), onSetup
+return Vue.model("ResearchModel", modelState):views(modelView):actions(modelAction):setup(onSetup)

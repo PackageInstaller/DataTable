@@ -3,18 +3,15 @@ local E = require("ejoysdk_lua.ejoysdk")
 local get_now = os.time
 
 function Time.now()
-  do return end
-  return get_now, nil
+  return get_now()
 end
 
 function Time.now_utc()
   local utc_ms = E.system_ms()
   if utc_ms and utc_ms > 0 then
-    do return math.floor end
-    return math.floor, utc_ms / 1000
+    return math.floor(utc_ms / 1000)
   end
-  do return end
-  return get_now, utc_ms / 1000
+  return get_now()
 end
 
 function Time.now_ms()
@@ -22,8 +19,7 @@ function Time.now_ms()
 end
 
 function Time.system_clock()
-  do return end
-  return E.system_clock, nil
+  return E.system_clock()
 end
 
 return Time

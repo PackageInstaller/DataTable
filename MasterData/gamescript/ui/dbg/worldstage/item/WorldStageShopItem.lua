@@ -64,12 +64,10 @@ function WorldStageShopItem:OnBind(binder)
       return DT.GetOriginalConstant("PhiloStone")[2]
     end)
     cbinder:BindToVisible(self.ui.Image_Mask, function()
-      do return self.HaveSell end
-      return self.HaveSell, self
+      return self:HaveSell()
     end)
   end, function()
-    do return ShopDataUtils.GetShopItem end
-    return ShopDataUtils.GetShopItem, self.uid
+    return ShopDataUtils.GetShopItem(self.uid)
   end)
 end
 
@@ -80,16 +78,13 @@ function WorldStageShopItem:GetMoneyText()
     local ShopEnchantAsGiftState = DT.GetConstant("ShopEnchantAsGift")
     local layer = StateDataUtils.GetLayer(ShopEnchantAsGiftState)
     if layer > 0 then
-      do return string.color, (LT.Text("ShopEnchantGiftText")) end
-      return string.color, LT.Text("ShopEnchantGiftText"), originColor
+      return string.color(LT.Text("ShopEnchantGiftText"), originColor)
     end
   end
   if have < math.abs(cost) then
-    do return string.color, cost end
-    return string.color, cost, notEnoughColor, LT.Text("ShopEnchantGiftText"), originColor
+    return string.color(cost, notEnoughColor)
   else
-    do return string.color, cost end
-    return string.color, cost, originColor, LT.Text("ShopEnchantGiftText"), originColor
+    return string.color(cost, originColor)
   end
   return cost
 end
@@ -111,8 +106,7 @@ function WorldStageShopItem:OnClick()
 end
 
 function WorldStageShopItem:HaveSell()
-  do return ShopDataUtils.CheckGoodsSoldOut end
-  return ShopDataUtils.CheckGoodsSoldOut, self.uid
+  return ShopDataUtils.CheckGoodsSoldOut(self.uid)
 end
 
 return WorldStageShopItem

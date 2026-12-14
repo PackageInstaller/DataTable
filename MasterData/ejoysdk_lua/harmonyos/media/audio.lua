@@ -43,13 +43,11 @@ local function check_recorder_permission(cb)
 end
 
 local function get_record_dir()
-  do return E.Path.join, (E.File.get_ext_file_dir()) end
-  return E.Path.join, E.File.get_ext_file_dir(), "records"
+  return E.Path.join(E.File.get_ext_file_dir(), "records")
 end
 
 function M.get_record_dir()
-  do return end
-  return get_record_dir, nil
+  return get_record_dir()
 end
 
 local function prepare_record(opts)

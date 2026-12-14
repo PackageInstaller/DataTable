@@ -17,6 +17,7 @@ function AwakerSkillComp:ctor(res, awakerModel)
     self.awakerModel = awakerModel
   end
   self.showNextLevelAttr = Vue.ref(false)
+  self.cardAppearanceBtnDirty = Vue.ref(0)
   self.skillHoverMap = {}
   self.skillHoverTimes = 0
 end
@@ -104,6 +105,9 @@ function AwakerSkillComp:OnBind(binder)
       return CommonDefine.Z1ButtonState.High
     end
   end)
+  binder:BindZ1Button(self.ui.Btn_CardAppearance, System.fn(self, self._OnClickCardAppearance))
+  binder:BindToVisible(self.ui.Btn_CardAppearance, System.fn(self, self._ShowCardAppearanceBtn))
+  binder:BindEvent(EventMgr.Instance.AwakerAttrChangeEvent, System.fn(self, self._OnAwakerAttrChange))
   binder:BindToRaw(function()
     self.isPreview.value = false
   end, function()
@@ -125,8 +129,7 @@ function AwakerSkillComp:OnBind(binder)
       comp:SetBtn(self.ui.Btn_Basis)
     end
   end, function()
-    do return self._GetUltiSkillDesc end
-    return self._GetUltiSkillDesc, self
+    return self:_GetUltiSkillDesc()
   end)
   self:_BindGroupsMove(binder)
   self:_BindCurrency(binder)
@@ -136,8 +139,7 @@ function AwakerSkillComp:OnBind(binder)
       StrUtils.SetPreferredHeight(self.ui.Text_Explain, 10)
     end)
   end, function()
-    do return self._GetSkillStory end
-    return self._GetSkillStory, self
+    return self:_GetSkillStory()
   end)
 end
 
@@ -224,8 +226,7 @@ function AwakerSkillComp:_EnableToUpgradeUtilSkill()
   if not self.ultiSkillData or not self.ultiSkillData.value then
     return
   end
-  do return AwakerDataUtils.IsSlotCanUpgrade, awakerData end
-  return AwakerDataUtils.IsSlotCanUpgrade, awakerData, self.ultiSkillData.value.slot
+  return AwakerDataUtils.IsSlotCanUpgrade(awakerData, self.ultiSkillData.value.slot)
 end
 
 function AwakerSkillComp:_IsSelectSlot()
@@ -244,16 +245,14 @@ function AwakerSkillComp:_ShowNotMaxLevelUI()
 end
 
 function AwakerSkillComp:_ShowSkillStory()
-  do return self._IsSelectSkillMaxLv end
-  return self._IsSelectSkillMaxLv, self
+  return self:_IsSelectSkillMaxLv()
 end
 
 function AwakerSkillComp:_IsSelectSkillMaxLv()
   if not self:_IsSelectSlot() then
     return
   end
-  do return self.skillModel.IsSkillLevelMax, self.skillModel end
-  return self.skillModel.IsSkillLevelMax, self.skillModel, self.skillModel.selectSlot
+  return self.skillModel:IsSkillLevelMax(self.skillModel.selectSlot)
 end
 
 function AwakerSkillComp:_IsCostListVisible()
@@ -339,8 +338,7 @@ function AwakerSkillComp:_GetAwakerName()
   if not self.awakerModel then
     return
   end
-  do return self.awakerModel.GetAwakerName, self.awakerModel end
-  return self.awakerModel.GetAwakerName, self.awakerModel, self.awakerModel.selectAwakerId
+  return self.awakerModel:GetAwakerName(self.awakerModel.selectAwakerId)
 end
 
 function AwakerSkillComp:_GetAwakerSchoolIcon()
@@ -363,8 +361,7 @@ function AwakerSkillComp:_GetSkillStory()
   if not self:_IsSelectSlot() then
     return
   end
-  do return self.skillModel.GetSkillStory, self.skillModel end
-  return self.skillModel.GetSkillStory, self.skillModel, self.skillModel.selectSlot
+  return self.skillModel:GetSkillStory(self.skillModel.selectSlot)
 end
 
 local function GetCostItemNumText(needNum, currNum, effectResultValue)
@@ -382,8 +379,7 @@ local function GetCostItemNumText(needNum, currNum, effectResultValue)
   if effectResultValue then
     needNum = LT.Textf("{s1} <color=#9A9A9A><Del:{s2}></color>", effectResultValue, needNum)
   end
-  do return LT.Textf, "{s1}/{s2}", currNumText end
-  return LT.Textf, "{s1}/{s2}", currNumText, needNum
+  return LT.Textf("{s1}/{s2}", currNumText, needNum)
 end
 
 function AwakerSkillComp:_OnUpdateCostItem(childBinder, go, index)
@@ -422,16 +418,14 @@ function AwakerSkillComp:_GetUltiSkillIcon()
   if not self.ultiSkillData or not self.ultiSkillData.value then
     return
   end
-  do return self.skillModel.GetSkillAwakerIcon, self.skillModel end
-  return self.skillModel.GetSkillAwakerIcon, self.skillModel, self.ultiSkillData.value.slot
+  return self.skillModel:GetSkillAwakerIcon(self.ultiSkillData.value.slot)
 end
 
 function AwakerSkillComp:_GetUltiSkillName()
   if not self.ultiSkillData or not self.ultiSkillData.value then
     return
   end
-  do return self.skillModel.GetSkillName, self.skillModel end
-  return self.skillModel.GetSkillName, self.skillModel, self.ultiSkillData.value.slot
+  return self.skillModel:GetSkillName(self.ultiSkillData.value.slot)
 end
 
 function AwakerSkillComp:_GetUltiSkillDesc()
@@ -453,11 +447,9 @@ function AwakerSkillComp:_GetUltiSkillDesc()
       level = maxLevel
     end
     local tid = self.ultiSkillData.value.tid
-    do return SkillUtils.GetAwakerSkillDesc, awakerData, tid end
-    return SkillUtils.GetAwakerSkillDesc, awakerData, tid, level
+    return SkillUtils.GetAwakerSkillDesc(awakerData, tid, level)
   end
-  do return self.skillModel.GetSkillDesc, self.skillModel, self.ultiSkillData.value.slot, nil end
-  return self.skillModel.GetSkillDesc, self.skillModel, self.ultiSkillData.value.slot, nil, self.isPreview.value, awakerData, tid, level
+  return self.skillModel:GetSkillDesc(self.ultiSkillData.value.slot, nil, self.isPreview.value)
 end
 
 function AwakerSkillComp:_GetUltiSkillCurLv()
@@ -466,8 +458,7 @@ function AwakerSkillComp:_GetUltiSkillCurLv()
   end
   if self.isPreview.value then
     local val = 6
-    do return LT.Textf, "MaxLvPreview_Txt" end
-    return LT.Textf, "MaxLvPreview_Txt", val
+    return LT.Textf("MaxLvPreview_Txt", val)
   end
   local level = self.skillModel:GetSkillLevel(self.ultiSkillData.value.slot)
   local isSelectUltiSkill = self.ultiSkillData.value.slot == self.skillModel.selectSlot
@@ -495,8 +486,7 @@ function AwakerSkillComp:_GetUltiSkillMaxLv()
   if not self.ultiSkillData or not self.ultiSkillData.value then
     return
   end
-  do return self.skillModel.GetMaxLevel, self.skillModel end
-  return self.skillModel.GetMaxLevel, self.skillModel, self.ultiSkillData.value.slot
+  return self.skillModel:GetMaxLevel(self.ultiSkillData.value.slot)
 end
 
 function AwakerSkillComp:_GetWarningTipsText()
@@ -504,8 +494,7 @@ function AwakerSkillComp:_GetWarningTipsText()
   local mode = self.skillModel.mode
   local level = self.skillModel:GetSkillLevel(slot, mode)
   if not AwakerDataUtils.CheckSkillLevelUpUnlockCondition(level, false) then
-    do return AwakerDataUtils.GetSkillLevelUplockConditionTips end
-    return AwakerDataUtils.GetSkillLevelUplockConditionTips, level, false
+    return AwakerDataUtils.GetSkillLevelUplockConditionTips(level)
   end
   local warningText = LT.Textf("AwakerSkillUpgradeTips", self.skillModel.needAwakerLevel)
   return warningText
@@ -575,7 +564,7 @@ end
 
 function AwakerSkillComp:_BindCurrency(binder)
   local currencyList = DT.GetOriginalConstant("GeneralCultivationNeedCurreny")
-  binder:BindComponent(CommonCurrencyGroupItem(self.ui.UI_Common_Item_Coin_Group, currencyList, false, true))
+  binder:BindComponent(CommonCurrencyGroupItem(self.ui.UI_Common_Item_Coin_Group, currencyList, false, true, nil, "trade"))
 end
 
 function AwakerSkillComp:_BindCost(binder)
@@ -796,11 +785,9 @@ function AwakerSkillComp:_GetLevelUpText()
   print("alc money skill", table.tostring(self.skillModel.levelUpNeedMoneyData))
   local costMoney = self.skillModel.levelUpNeedMoneyData and self.skillModel.levelUpNeedMoneyData.num or 0
   if self.skillModel.isItemEnoughForLevelUp or not ItemAlchemyUtils.OpenUpgradeViewWithItemList(self.skillModel.levelUpCostItems, true, costMoney) then
-    do return LT.Text end
-    return LT.Text, "RoleDetailsSkillLevelUp_Btn_Determine", true, costMoney
+    return LT.Text("RoleDetailsSkillLevelUp_Btn_Determine")
   else
-    do return LT.Text end
-    return LT.Text, "AwakerUpgradeMaterialCompose", true, costMoney
+    return LT.Text("AwakerUpgradeMaterialCompose")
   end
 end
 
@@ -841,6 +828,20 @@ function AwakerSkillComp:OpenSkillAffixPanel(ui, movePos)
     skillLevel = self.skillModel.targetLevel
   end
   UIManager.Instance:Reopen(Urls.AwakerSkillAffixPanel, skill.tid, awakerData, ui, skillLevel, movePos)
+end
+
+function AwakerSkillComp:_OnClickCardAppearance()
+  UIManager.Instance:CloseByUrl(Urls.AwakerSkillAffixPanel)
+  UIManager.Instance:Reopen(Urls.AwakerCardAppearanceView, self.awakerModel.selectAwakerId)
+end
+
+function AwakerSkillComp:_ShowCardAppearanceBtn()
+  local _ = self.cardAppearanceBtnDirty.value
+  return CardAppearanceDataUtils.IsUnlocked(self.awakerModel.selectAwakerId)
+end
+
+function AwakerSkillComp:_OnAwakerAttrChange()
+  self.cardAppearanceBtnDirty.value = self.cardAppearanceBtnDirty.value + 1
 end
 
 function AwakerSkillComp:OnClickHover()

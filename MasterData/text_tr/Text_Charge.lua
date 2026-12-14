@@ -77,6 +77,15 @@ local Text_Charge = readonly({
   Charge_140509_Name = {
     Text = "Üç Kat Şans Kesesi Savunma Tipi hk"
   },
+  Charge_153709_Name = {
+    Text = "Özel İksir Tedariki"
+  },
+  Charge_153710_Name = {
+    Text = "Biçimsiz Olanın Hediye Kartı"
+  },
+  Charge_153711_Name = {
+    Text = "Gül Senedi"
+  },
   Charge_18362_Name = {
     Text = "Ay Evresi Nöbeti"
   },

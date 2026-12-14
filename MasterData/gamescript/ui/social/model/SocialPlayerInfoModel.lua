@@ -68,8 +68,7 @@ local function createSocialPlayerInfoModelViews(data)
       Logger.Warn("[social] data exception:", self.playerInfoData, "facade:", self.playerInfoData and self.playerInfoData.facade)
       return {realName = "", nickName = ""}
     end
-    do return SocialDataUtils.GetPlayerNameAndNickName end
-    return SocialDataUtils.GetPlayerNameAndNickName, self.playerInfoData.facade, self.playerInfoData, "facade:", self.playerInfoData and self.playerInfoData.facade
+    return SocialDataUtils.GetPlayerNameAndNickName(self.playerInfoData.facade)
   end
   
   function views:GetUid()
@@ -94,8 +93,7 @@ local function createSocialPlayerInfoModelViews(data)
       return ""
     end
     if self:IsMaxPlayerLevel() then
-      do return LT.Text end
-      return LT.Text, "MaxLevel_Tips_Exp", self.playerInfoData, "facade:", self.playerInfoData and self.playerInfoData.facade
+      return LT.Text("MaxLevel_Tips_Exp")
     end
     return self.playerInfoData.facade.exp
   end
@@ -117,8 +115,7 @@ local function createSocialPlayerInfoModelViews(data)
     if self:IsMaxPlayerLevel() then
       return ""
     end
-    do return PlayerDataUtils.GetAccountUpgradeExp end
-    return PlayerDataUtils.GetAccountUpgradeExp, self.playerInfoData.facade.level, self.playerInfoData, "facade:", self.playerInfoData and self.playerInfoData.facade
+    return PlayerDataUtils.GetAccountUpgradeExp(self.playerInfoData.facade.level)
   end
   
   function views:GetExpPercent()
@@ -174,8 +171,7 @@ local function createSocialPlayerInfoModelViews(data)
     if not month or not day then
       return ""
     end
-    do return LT.Textf, "SocialSystemBirthday", month end
-    return LT.Textf, "SocialSystemBirthday", month, day
+    return LT.Textf("SocialSystemBirthday", month, day)
   end
   
   function views:GetNote()
@@ -188,11 +184,9 @@ local function createSocialPlayerInfoModelViews(data)
   
   function views:GetPlaceHolderText()
     if self.isMyInfo then
-      do return LT.Text end
-      return LT.Text, "SocialSystemIntroductionNotYetEdited"
+      return LT.Text("SocialSystemIntroductionNotYetEdited")
     else
-      do return LT.Text end
-      return LT.Text, "SocialSystemIntroductionNone"
+      return LT.Text("SocialSystemIntroductionNone")
     end
   end
   
@@ -255,8 +249,7 @@ local function createSocialPlayerInfoModelViews(data)
   end
   
   function views:HasAssistReward()
-    do return end
-    return SocialDataUtils.HasAssisReward
+    return SocialDataUtils.HasAssisReward()
   end
   
   function views:GetDisplayAwakers()
@@ -357,8 +350,7 @@ local function createSocialPlayerInfoModelViews(data)
             FriendMatchMgr.Instance:LaunchFriendGame(facade)
           end,
           checkUnlockFunc = function()
-            do return FriendMatchMgr.Instance.IsCanFriendGame, FriendMatchMgr.Instance end
-            return FriendMatchMgr.Instance.IsCanFriendGame, FriendMatchMgr.Instance, facade
+            return FriendMatchMgr.Instance:IsCanFriendGame(facade)
           end
         },
         {

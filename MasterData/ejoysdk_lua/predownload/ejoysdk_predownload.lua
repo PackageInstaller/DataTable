@@ -252,8 +252,7 @@ function M.is_confirmed_to_finish()
 end
 
 function M.is_finish_predownload()
-  do return end
-  return M.is_confirmed_to_finish, nil
+  return M.is_confirmed_to_finish()
 end
 
 function M.get_res_state()

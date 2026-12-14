@@ -18,8 +18,7 @@ end
 
 function ArtCollectionView:_RefreshCollectRate()
   self:AddViewComponentOnce(self.ui.Group_Collection, CollectionRewardCom, nil, function()
-    do return ArtCollectionController.Instance.GetAllCollectCnt end
-    return ArtCollectionController.Instance.GetAllCollectCnt, ArtCollectionController.Instance
+    return ArtCollectionController.Instance:GetAllCollectCnt()
   end)
 end
 

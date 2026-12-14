@@ -6,13 +6,13 @@ local Text_PopupAd = readonly({
     Text = "Gameplay Features"
   },
   PopupAd_100436_TitleText = {
-    Text = "Triune Verdant Limited-Time Awakening"
+    Text = "Triune Verdant: Limited-Time Awakening"
   },
   PopupAd_100437_SubTitleText = {
     Text = "Gameplay Features"
   },
   PopupAd_100437_TitleText = {
-    Text = "Sylvan Omen Limited-Time Awakening"
+    Text = "Sylvan Omen: Limited-Time Awakening"
   },
   PopupAd_100441_DescriptionText = {
     Text = [[
@@ -49,7 +49,7 @@ event-exclusive SR Wheel of Destiny "The Divus' Visage," event-exclusive avatar 
     Text = "\"Path of Atonement\" Limited-Time Awakening"
   },
   PopupAd_116785_DescriptionText = {
-    Text = "Complete all archive tasks to claim for free: \"Pure Core\"×20 and 4 Limited Commemorative WoD \"School Day\".*\nAfter purchasing \"Premium Archives,\" complete all archive tasks to additionally claim \"Luminous Core\"×20  and 12 Limited Commemorative WoD \"School Day\".*\n\"New Journey's Start\" is available for a limited time until 9:00 AM on November 3rd."
+    Text = "Complete all archive tasks to claim for free: \"Pure Core\"×20 and 4 Limited Commemorative WoD \"School Day\".*\nAfter purchasing \"Premium Archives,\" complete all archive tasks to additionally claim \"Luminous Core\"×20  and 12 Limited Commemorative WoD \"School Day\".*\nPlease note: the \"New Journey's Start\" is only available for a limited time and can no longer be purchased after November 3, 9:00."
   },
   PopupAd_116785_SubTitleText = {
     Text = "Event Summary"
@@ -326,7 +326,7 @@ Awakening 5 times guarantees 2 random limited SSR Awakeners of the corresponding
     Text = [[
 Complete all tasks to receive Luminous Core *200 for free!
 After purchasing Premium Archives, complete all archive tasks to receive an additional Luminous Core *200, Gnosis Primer *3, and Refined Gnosis Primer *1.
-Dawnbringer's Guidance purchase is time-limited; it will not be available for purchase after the deadline. Keepers should purchase it at their discretion before January 26 at 9:00 AM.]]
+Please note: the "Dawnbringer's Guidance" is only available for a limited time and can no longer be purchased after January 26, 9:00.]]
   },
   PopupAd_120454_SubTitleText = {
     Text = "Event Summary"
@@ -684,20 +684,20 @@ Exclusive SR Wheel of Destiny "Witch's Wide-brimmed Hat," Exclusive Avatar "By t
     Text = "Gameplay Features"
   },
   PopupAd_123154_TitleText = {
-    Text = "Triune Verdant Limited-Time Awakening"
+    Text = "Triune Verdant: Limited-Time Awakening"
   },
   PopupAd_123155_SubTitleText = {
     Text = "Gameplay Features"
   },
   PopupAd_123155_TitleText = {
-    Text = "Sylvan Omen Limited-Time Awakening"
+    Text = "Sylvan Omen: Limited-Time Awakening"
   },
   PopupAd_123394_DescriptionText = {
     Text = [[
 Keepers can claim rewards from the "Golden Goat's Dance" event after completing designated tasks. 
 The event will end on January 26 at 9:00 AM (GMT+8).
 After unlocking the "Premium Archives," additional rewards can be claimed upon completing tasks.
-Please note: The "Premium Chronicle" unlocked during this event is only valid for this event. Keepers are advised to spend wisely.]]
+Please note: "Premium Chronicle" unlocked in this event is only valid for this event.]]
   },
   PopupAd_123394_SubTitleText = {
     Text = "Event Summary"
@@ -710,7 +710,7 @@ Please note: The "Premium Chronicle" unlocked during this event is only valid fo
 Keepers can claim rewards in "Silver Frost Archives" after completing the designated archive tasks.
 The "Silver Frost Archives" will end on January 12th, 9:00 (GMT+8).
 After unlocking "Premium Archives," additional rewards can be claimed upon task completion.
-Please note: The "Premium Archives" unlocked during this event are only valid for this event. Keepers are advised to spend rationally.]]
+Please note: "Premium Archives" unlocked in this event is only valid for this event.]]
   },
   PopupAd_123395_SubTitleText = {
     Text = "Event Summary"
@@ -722,24 +722,13 @@ Please note: The "Premium Archives" unlocked during this event are only valid fo
     Text = "Gameplay Features"
   },
   PopupAd_124056_TitleText = {
-    Text = "Triune Verdant Limited-Time Awakening"
-  },
-  PopupAd_124057_DescriptionText = {
-    Text = [[
-Participating in the event can obtain:
-Limited SR Wheel of Destiny "Deep Sea's Call," limited avatar "By the Silver Key: Miryam". And rewards such as "Silver," "Pure Core," "Luminous Core"!]]
-  },
-  PopupAd_124057_SubTitleText = {
-    Text = "Event Summary"
-  },
-  PopupAd_124057_TitleText = {
-    Text = "\"Abyss Sacrifice: Rerun\" Limited-Time Event"
+    Text = "Triune Verdant: Limited-Time Awakening"
   },
   PopupAd_124058_SubTitleText = {
     Text = "Gameplay Features"
   },
   PopupAd_124058_TitleText = {
-    Text = "Sylvan Omen Limited-Time Awakening"
+    Text = "Sylvan Omen: Limited-Time Awakening"
   },
   PopupAd_124803_DescriptionText = {
     Text = [[
@@ -765,13 +754,13 @@ Event-exclusive avatar "My Turn: Cosmic Card," multiple event-exclusive emotes, 
     Text = "Gameplay Features"
   },
   PopupAd_124989_TitleText = {
-    Text = "Triune Verdant Limited-Time Awakening"
+    Text = "Triune Verdant: Limited-Time Awakening"
   },
   PopupAd_124990_SubTitleText = {
     Text = "Gameplay Features"
   },
   PopupAd_124990_TitleText = {
-    Text = "Sylvan Omen Limited-Time Awakening"
+    Text = "Sylvan Omen: Limited-Time Awakening"
   },
   PopupAd_125444_SubTitleText = {
     Text = "Gameplay Features"
@@ -822,7 +811,7 @@ Exclusive SR Wheel of Destiny "Magnolia's Lure," Exclusive Avatar "By the Silver
 Claim "Silver" *100 for free!
 After purchasing "Panlong Soliloquies," all gift packs can be claimed on time! Claim up to "Silver" *20000, "Luminous Core" *30, "Timeloop Copy," "Prototype Horizon," and more.
 Purchase Premium Archives before January 26 at 9:00 to additionally receive the exclusive avatar "Behind Her Fan" and "Formless One's Invitation" *10!
-"Panlong Soliloquies" Premium Archives is available for a limited time until February 23 at 9:00.]]
+Please note: the "Panlong Soliloquies" is only available for a limited time and can no longer be purchased after February 23, 9:00.]]
   },
   PopupAd_126520_SubTitleText = {
     Text = "Event Summary"
@@ -834,7 +823,7 @@ Purchase Premium Archives before January 26 at 9:00 to additionally receive the 
     Text = [[
 Claim "Silver" *100 for free!
 After purchasing "Panlong Soliloquies," all gift packs can be claimed on time! Claim up to "Silver" *20000, "Luminous Core" *30, "Timeloop Copy," "Prototype Horizon," and more.
-"Panlong Soliloquies" Premium Archives is available for a limited time until February 23 at 9:00.]]
+Please note: the "Panlong Soliloquies" is only available for a limited time and can no longer be purchased after February 23, 9:00.]]
   },
   PopupAd_126521_SubTitleText = {
     Text = "Event Summary"
@@ -951,7 +940,7 @@ Exclusive SR Wheel of Destiny "The Gaze of Isarawu," Exclusive Avatar "By the Si
     Text = "\"Feast of Flames: Rerun\" Limited-Time Event"
   },
   PopupAd_131173_DescriptionText = {
-    Text = "Every Keeper can claim \"Silver\" ×100 for free!\nAfter purchasing \"Conjugated Fates,\" you can claim all gift packs on schedule! Earn up to \"Silver\" ×20000, \"Luminous Core\" ×30, \"Timeloop Copy,\" \"Prototype Horizon,\" and more.\nThe purchase of \"Conjugated Fates\" is time-limited and cannot be bought after the deadline. Keepers, please make your purchase at your discretion before 9:00 on May 18."
+    Text = "Every Keeper can claim \"Silver\" ×100 for free!\nAfter purchasing \"Conjugated Fates,\" you can claim all gift packs on schedule! Earn up to \"Silver\" ×20000, \"Luminous Core\" ×30, \"Timeloop Copy,\" \"Prototype Horizon,\" and more.\nPlease note: the \"Conjugated Fates\" is only available for a limited time and can no longer be purchased after May 18, 9:00."
   },
   PopupAd_131173_SubTitleText = {
     Text = "Event Summary"
@@ -960,7 +949,7 @@ Exclusive SR Wheel of Destiny "The Gaze of Isarawu," Exclusive Avatar "By the Si
     Text = "\"Conjugated Fates\" Limited Archives"
   },
   PopupAd_131174_DescriptionText = {
-    Text = "Every Keeper can claim \"Silver\" ×100 for free!\nPurchase \"Conjugated Fates\" to claim all gift packs on schedule! Earn up to \"Silver\" ×20000, \"Luminous Core\" ×30, \"Timeloop Copy,\" \"Prototype Horizon,\" and more.\nPurchase before April 20 at 9:00 to also receive the exclusive avatar \"Moirae Weaver\" and \"Formless One's Invitation\" ×10!\n\"Conjugated Fates\" has a time-limited purchase window and will no longer be available after the deadline. Keepers are advised to purchase before May 18 at 9:00."
+    Text = "Every Keeper can claim \"Silver\" ×100 for free!\nPurchase \"Conjugated Fates\" to claim all gift packs on schedule! Earn up to \"Silver\" ×20000, \"Luminous Core\" ×30, \"Timeloop Copy,\" \"Prototype Horizon,\" and more.\nPurchase before April 20 at 9:00 to also receive the exclusive avatar \"Moirae Weaver\" and \"Formless One's Invitation\" ×10!\nPlease note: the \"Conjugated Fates\" is only available for a limited time and can no longer be purchased after May 18, 9:00."
   },
   PopupAd_131174_SubTitleText = {
     Text = "Event Summary"
@@ -980,7 +969,7 @@ If the SSR obtained this time is a Standard Awakener, the next SSR is guaranteed
     Text = "\"Moonless Guide\" Limited-Time Awakening"
   },
   PopupAd_131764_DescriptionText = {
-    Text = "Complete all Chronicle tasks to claim \"Pure Core\" ×25 and Wheel of Destiny \"Stakes of Wisdom\" ×4 for free.\nAfter purchasing \"Premium Archives,\" complete all Chronicle tasks to claim an additional Wheel of Destiny \"Stakes of Wisdom\" ×12 and \"Luminous Core\" ×25.\n\"Lucky Winner\" is available for a limited time and cannot be purchased after the deadline. Keepers, please make your purchase before April 6 at 9:00 (GMT+8)."
+    Text = "Complete all Chronicle tasks to claim \"Pure Core\" ×25 and Wheel of Destiny \"Stakes of Wisdom\" ×4 for free.\nAfter purchasing \"Premium Archives,\" complete all Chronicle tasks to claim an additional Wheel of Destiny \"Stakes of Wisdom\" ×12 and \"Luminous Core\" ×25.\nPlease note: the \"Lucky Winner\" is only available for a limited time and can no longer be purchased after April 6, 9:00 (GMT+8)."
   },
   PopupAd_131764_SubTitleText = {
     Text = "Event Summary"
@@ -992,13 +981,13 @@ If the SSR obtained this time is a Standard Awakener, the next SSR is guaranteed
     Text = "Gameplay Features"
   },
   PopupAd_132336_TitleText = {
-    Text = "Sylvan Omen Limited-Time Awakening"
+    Text = "Sylvan Omen: Limited-Time Awakening"
   },
   PopupAd_132337_SubTitleText = {
     Text = "Gameplay Features"
   },
   PopupAd_132337_TitleText = {
-    Text = "Triune Verdant Limited-Time Awakening"
+    Text = "Triune Verdant: Limited-Time Awakening"
   },
   PopupAd_132338_DescriptionText = {
     Text = [[
@@ -1018,12 +1007,12 @@ the event-limited SR Wheel of Destiny "Blue Stone Throne," the event-limited ava
     Text = "Event Summary"
   },
   PopupAd_132935_TitleText = {
-    Text = "\"Garment Ordering\" New Content Available"
+    Text = "New Free Awakener Skin Available"
   },
   PopupAd_133274_DescriptionText = {
     Text = [[
 Participating grants "Pure Core," "Ethereal Core," "Aetheric Shard," "Mimetic Crystal," and more.
-The Dreamscape "Culinary Domination" is unlocked for free during the event. Clear it to obtain the Posse "Voracious Resolve".]]
+The Dreamscape "Culinary Dominion" is unlocked for free during the event. Clear it to obtain the Posse "Voracious Resolve".]]
   },
   PopupAd_133274_SubTitleText = {
     Text = "Event Summary"
@@ -1032,7 +1021,7 @@ The Dreamscape "Culinary Domination" is unlocked for free during the event. Clea
     Text = "\"The Great Conquering: Rerun\" Limited-Time Event"
   },
   PopupAd_133701_DescriptionText = {
-    Text = "Completing all tasks grants \"Pure Core\" ×25 and Wheel of Destiny \"Private Afternoon\" ×4.\nPurchasing \"Premium Archives\" and completing all tasks grants an additional Wheel of Destiny \"Private Afternoon\" ×12 and \"Luminous Core\" ×25.\n\"L'Heure du Thé\" is a limited-time purchase and will not be available for purchase after May 18 at 9:00 (GMT+8)."
+    Text = "Please note: the \"Private Afternoon\" is only available for a limited time and can no longer be purchased after May 18, 9:00 (GMT+8)."
   },
   PopupAd_133701_SubTitleText = {
     Text = "Event Summary"
@@ -1069,7 +1058,7 @@ Event-Exclusive Avatar "By the Silver Key: Tulu"]]
     Text = "New Awakener Debut"
   },
   PopupAd_81456_DescriptionText = {
-    Text = "At the start of battle and when other Awakeners unleash Exalt, the wielder gains Aliemus. If the current Realm is \"Aequor,\" after the wielder unleashes Exalt, they gain Tentacle DMG equal to their ATK."
+    Text = "At battle start and when other Awakeners unleash Exalt, the wielder gains Aliemus. If the current Realm is \"Aequor,\" after the wielder unleashes Exalt, they gain Tentacle DMG equal to their ATK."
   },
   PopupAd_81456_SubTitleText = {
     Text = "Gameplay Features"
@@ -1168,10 +1157,10 @@ Participate in events to earn up to 2 Basic Skin Vouchers: 2nd Edition!]]
     Text = "Event Summary"
   },
   PopupAd_91772_TitleText = {
-    Text = "\"Garment Ordering\" New Content Available"
+    Text = "New Free Awakener Skin Available"
   },
   PopupAd_94535_DescriptionText = {
-    Text = "All Keepers can claim 100 Silver for free!\n\nPurchase \"Ossuary Antiphon: Limited Archives\" to claim all rewards: Up to 20,000 Silver, 30 Luminous Core, Timeloop Copy, Prototype Horizon, and more.\nPurchase before July 21 9:00 AM (GMT+8) to claim Exclusive Avatar: \"Evernight's Hunger\" and \"Nameless One's Invitation\" ×10!\nAvailable until: Aug 11 9:00 AM (GMT+8).\n\"Ossuary Antiphon: Limited Archives\" will expire after August 11, 9:00 (GMT+8)."
+    Text = "All Keepers can claim 100 Silver for free!\n\nPurchase \"Ossuary Antiphon: Limited Archives\" to claim all rewards: Up to 20,000 Silver, 30 Luminous Core, Timeloop Copy, Prototype Horizon, and more.\nPurchase before July 21 9:00 AM (GMT+8) to claim Exclusive Avatar: \"Evernight's Hunger\" and \"Nameless One's Invitation\" ×10!\nPlease note: the \"Ossuary Antiphon: Limited Archives\" is only available for a limited time and can no longer be purchased after August 11, 9:00 (GMT+8)."
   },
   PopupAd_94535_SubTitleText = {
     Text = "Event Summary"
@@ -1193,7 +1182,7 @@ Participate in events to earn up to 2 Basic Skin Vouchers: 2nd Edition!]]
 All Keepers can claim 100 Silver for free!
 
 Purchase "Ossuary Antiphon: Limited Archives" to claim all rewards: Up to 20,000 Silver, 30 Luminous Core, Timeloop Copy, Prototype Horizon, and more.
-Available until: Aug 18 9:00 AM (GMT+8).]]
+Please note: the "Ossuary Antiphon: Limited Archives" is only available for a limited time and can no longer be purchased after August 18, 9:00 (GMT+8).]]
   },
   PopupAd_94939_SubTitleText = {
     Text = "Event Summary"
@@ -1312,7 +1301,7 @@ Limited SR Wheel of Destiny "Impending Sun," Limited Avatar "By the Silver Key: 
     Text = [[
 Completing all Necrovia Archives tasks accumulates rewards of "Pure Core" *10 and "Silver" *800.
 Purchase Premium Archives and complete all Necrovia Archives tasks to claim: New Basic Skin "Doresain: Forget-Me-Not" *1, "Luminous Core" *20, and "Gnosis Fragment" *25.
-The "Necrovia Archives" is available for a limited time until August 18, 9:00.]]
+Please note: the "Necrovia Archives" is only available for a limited time and can no longer be purchased after August 18, 9:00.]]
   },
   PopupAd_97313_SubTitleText = {
     Text = "Event Summary"
@@ -1324,25 +1313,25 @@ The "Necrovia Archives" is available for a limited time until August 18, 9:00.]]
     Text = "Gameplay Features"
   },
   PopupAd_97325_TitleText = {
-    Text = "Sylvan Omen Limited-Time Awakening"
+    Text = "Sylvan Omen: Limited-Time Awakening"
   },
   PopupAd_97326_SubTitleText = {
     Text = "Gameplay Features"
   },
   PopupAd_97326_TitleText = {
-    Text = "Triune Verdant Limited-Time Awakening"
+    Text = "Triune Verdant: Limited-Time Awakening"
   },
   PopupAd_97734_SubTitleText = {
     Text = "Gameplay Features"
   },
   PopupAd_97734_TitleText = {
-    Text = "Sylvan Omen Limited-Time Awakening"
+    Text = "Sylvan Omen: Limited-Time Awakening"
   },
   PopupAd_97735_SubTitleText = {
     Text = "Gameplay Features"
   },
   PopupAd_97735_TitleText = {
-    Text = "Triune Verdant Limited-Time Awakening"
+    Text = "Triune Verdant: Limited-Time Awakening"
   },
   PopupAd_97969_DescriptionText = {
     Text = [[
@@ -1358,7 +1347,7 @@ During the event, the Dreamscape "See You, Neverland" will be unlocked for free.
     Text = [[
 Complete all archive tasks to receive a free reward of "Pure Core" *10 and "Silver" *800.
 After purchasing "Premium Archives," complete all archive tasks to receive an additional reward of the new outfit "Dreamy Vacation" from "Ramona: Timeworn," "Luminous Core" *30, and "Gnosis Fragment" *25.
-The purchase of "Dreamy Vacation" is time-limited and cannot be bought after the deadline. Please ensure to purchase it before October 20th at 9:00 AM.]]
+Please note: the "Dreamy Vacation" is only available for a limited time and can no longer be purchased after October 20, 9:00.]]
   },
   PopupAd_97982_SubTitleText = {
     Text = "Event Summary"
@@ -1370,7 +1359,7 @@ The purchase of "Dreamy Vacation" is time-limited and cannot be bought after the
     Text = [[
 Completing all journey tasks cumulatively grants a free "Pure Core"*20 and a limited edition commemorative Wheel of Destiny "Partner Training"*4.
  After purchasing "Premium Archives," completing all journey tasks cumulatively grants an additional "Luminous Core"*20 and a limited edition commemorative Wheel of Destiny "Partner Training"*12.
- The purchase of "Summer Archives" is time-limited, and it will no longer be available after the deadline. Keepers are advised to make their purchase before October 6th at 9:00 AM.]]
+ Please note: the "Summer Archives" is only available for a limited time and can no longer be purchased after October 6, 9:00.]]
   },
   PopupAd_97983_SubTitleText = {
     Text = "Event Summary"
@@ -1429,7 +1418,7 @@ If the SSR obtained in 2 consecutive awakenings is not a WoD, the next SSR obtai
     Text = [[
 Claim "Silver" *100 for free!
 After purchasing "Abyss Gestation: Limited Archives," you can claim all gift packs unlocked over time! Claim "Silver" *20000, "Luminous Core" *30, "Timeloop Copy," "Prototype Horizon," and more.
-"Abyss Gestation: Limited Archives" is only available until December 15 at 9:00.]]
+Please note: the "Abyss Gestation: Limited Archives" is only available for a limited time and can no longer be purchased after December 15, 9:00.]]
   },
   PopupAd_98152_SubTitleText = {
     Text = "Event Summary"
@@ -1442,7 +1431,7 @@ After purchasing "Abyss Gestation: Limited Archives," you can claim all gift pac
 Claim "Silver" *100 for free!
 After purchasing "Abyss Gestation: Limited Archives," you can claim all gift packs unlocked over time! Claim "Silver" *20000, "Luminous Core" *30, "Timeloop Copy," "Prototype Horizon," and more.
 Purchase before November 17 at 9:00 to additionally claim the exclusive avatar "Deep Sea Elegy" and "Formless One's Invitation" *10!
-"Abyss Gestation: Limited Archives" is only available until December 15 at 9:00.]]
+Please note: the "Abyss Gestation: Limited Archives" is only available for a limited time and can no longer be purchased after December 15, 9:00.]]
   },
   PopupAd_98153_SubTitleText = {
     Text = "Event Summary"
@@ -1451,7 +1440,7 @@ Purchase before November 17 at 9:00 to additionally claim the exclusive avatar "
     Text = "Limited Pre-Order: Abyss Gestation"
   },
   PopupAd_98280_DescriptionText = {
-    Text = "Complete all Archive Tasks to receive a total of 20 \"Pure Core\" and 850 \"Silver\" for free.\nAfter purchasing \"Premium Archives,\" complete all Archive Tasks to additionally receive Awakener Skin \"24: Crimson Kaede\" ×1, 20 \"Luminous Core,\" and 2980 \"Silver.\"\nPremium \"Crimson Heartwood\" is available for purchase for a limited time until March 23 at 9:00 (GMT+8)."
+    Text = "Complete all Archive Tasks to receive a total of 20 \"Pure Core\" and 850 \"Silver\" for free.\nAfter purchasing \"Premium Archives,\" complete all Archive Tasks to additionally receive Awakener Skin \"24: Crimson Kaede\" ×1, 20 \"Luminous Core,\" and 2980 \"Silver.\"\nPlease note: the \"Crimson Heartwood\" is only available for a limited time and can no longer be purchased after March 23, 9:00 (GMT+8)."
   },
   PopupAd_98280_SubTitleText = {
     Text = "Event Summary"

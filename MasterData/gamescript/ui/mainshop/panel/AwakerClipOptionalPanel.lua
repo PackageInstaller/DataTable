@@ -44,8 +44,7 @@ function AwakerClipOptionalPanel:OnBind(binder)
       ItemDataUtils.ShowItemDetailTips(binder, self.ui.Btn_Cancel, nil, itemInfo.tid)
     end
   end, nil, function()
-    do return LT.Text end
-    return LT.Text, "AwakerWeaponSelectDetail"
+    return LT.Text("AwakerWeaponSelectDetail")
   end)
   binder:BindZ1Button(self.ui.Btn_Receive, function()
     local itemInfo = self.chestModel.itemInfos[self.chestModel.currSelectedIdx]
@@ -63,8 +62,7 @@ function AwakerClipOptionalPanel:OnBind(binder)
       }, System.fn(self, self.ClosePanel))
     end, title, desc)
   end, nil, function()
-    do return LT.Text end
-    return LT.Text, "Common_Button_Confirm"
+    return LT.Text("Common_Button_Confirm")
   end)
 end
 

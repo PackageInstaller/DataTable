@@ -75,10 +75,10 @@ local Text_RelicConfig = readonly({
     Text = "Kalın ve sağlam bir kilit, anahtar olmadan açılması güç.\nElbette, usta bir hırsız için bunun hiçbir önemi yok."
   },
   RelicConfig_100405_BattleDesc = {
-    Text = "Alındığında, tüm düşmanlara [Arg1] yığın <WeaknessIconKeywords:Weakness> uygula. Tüm Uyananların verdiği Temel Hasar +[Arg2]%."
+    Text = "Alındığında tüm düşmanlara [Arg1] katman <WeaknessIconKeywords:Zayıflık> uygular. Tüm Uyandırıcıların verdiği Temel HSR [Arg2]% artar."
   },
   RelicConfig_100405_Desc = {
-    Text = "Alındığında, tüm düşmanlara [Arg1] yığın <WeaknessIconKeywords:Weakness> uygula. Tüm Uyananların verdiği Temel Hasar +[Arg2]%."
+    Text = "Alındığında tüm düşmanlara [Arg1] katman <WeaknessIconKeywords:Zayıflık> uygular. Tüm Uyandırıcıların verdiği Temel HSR [Arg2]% artar."
   },
   RelicConfig_100405_Name = {
     Text = "<WhiteQuality:Boyalı Kötücül Çocuk>"
@@ -99,10 +99,10 @@ local Text_RelicConfig = readonly({
     Text = "Dönüşüm günü, senin kıyametin olacak."
   },
   RelicConfig_100407_BattleDesc = {
-    Text = "Her Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:STR> kazan, tur başına en fazla 15 kez."
+    Text = "Her Aktif Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:GÜÇ> kazan, tur başına en fazla 15 kez."
   },
   RelicConfig_100407_Desc = {
-    Text = "Her Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:STR> kazan, tur başına en fazla 15 kez."
+    Text = "Her Aktif Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:GÜÇ> kazan, tur başına en fazla 15 kez."
   },
   RelicConfig_100407_Name = {
     Text = "<WhiteQuality:Boyalı Telkâri Akik>"
@@ -123,10 +123,10 @@ local Text_RelicConfig = readonly({
     Text = "Kalın ve sağlam bir kilit, anahtar olmadan açılması güç.\nElbette, usta bir hırsız için bunun hiçbir önemi yok."
   },
   RelicConfig_100409_BattleDesc = {
-    Text = "Alındığında, tüm düşmanlara [Arg1] yığın <WeaknessIconKeywords:Weakness> uygula. Tüm Uyananların verdiği Temel Hasar +[Arg2]%."
+    Text = "Alındığında tüm düşmanlara [Arg1] katman <WeaknessIconKeywords:Zayıflık> uygular. Tüm Uyandırıcıların verdiği Temel HSR [Arg2]% artar."
   },
   RelicConfig_100409_Desc = {
-    Text = "Alındığında, tüm düşmanlara [Arg1] yığın <WeaknessIconKeywords:Weakness> uygula. Tüm Uyananların verdiği Temel Hasar +[Arg2]%."
+    Text = "Alındığında tüm düşmanlara [Arg1] katman <WeaknessIconKeywords:Zayıflık> uygular. Tüm Uyandırıcıların verdiği Temel HSR [Arg2]% artar."
   },
   RelicConfig_100409_Name = {
     Text = "<OrangeQuality:Boyalı Kötücül Çocuk+>"
@@ -135,10 +135,10 @@ local Text_RelicConfig = readonly({
     Text = "Saf kötülükten doğdu, her ne kadar bu kendi iradesi olmasa da."
   },
   RelicConfig_100410_BattleDesc = {
-    Text = "Her Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:STR> kazan, tur başına en fazla 15 kez."
+    Text = "Her Aktif Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:GÜÇ> kazan, tur başına en fazla 15 kez."
   },
   RelicConfig_100410_Desc = {
-    Text = "Her Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:STR> kazan, tur başına en fazla 15 kez."
+    Text = "Her Aktif Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:GÜÇ> kazan, tur başına en fazla 15 kez."
   },
   RelicConfig_100410_Name = {
     Text = "<OrangeQuality:Boyalı Telkâri Akik+>"
@@ -243,7 +243,7 @@ local Text_RelicConfig = readonly({
     Text = "Pirinç Buhurdan"
   },
   RelicConfig_119371_StoryDesc = {
-    Text = "\"Bu buhurdan, Lemurya’nın işçiliği taklit edilerek yapıldı; her gece huzurla uyumana yardım etsin. Miryam’dan.\""
+    Text = "\"Bu buhurdan, Lemurya’nın işçiliği taklit edilerek yapıldı; her gece huzurla uyumana yardım etsin. \nMiryam’dan.\""
   },
   RelicConfig_120372_BattleDesc = {
     Text = "El Sınırı +[Arg1]. Her turun başında, [Arg2] \"<PVPDerivativeCardKeywords_11:Eşitsiz Takas>\" elde edilir."
@@ -291,10 +291,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:\"Gümüş Dönüş·Çılgınlık\">"
   },
   RelicConfig_121691_BattleDesc = {
-    Text = "Tüm Uyananların Yüceltme Final Hasarı +%100. Her Uyanan Yüceltme kullandığında, söz konusu Uyananın Temel Aliemus'unun %500'ü kadar Keyflare elde et ve tüm Uyananların Temel Aliemus'unu 5 kezle sınırlı olmak üzere 20 azalt."
+    Text = "Tüm Uyandırıcıların Taşkınlık Final Hasarı +%100. Taşkınlık her salındığında, Uyandırıcının Aliemus Üssü değerinin %500'üne eşit Keyflare elde et ve tüm Uyandırıcıların Aliemus Üssünü 20 azalt (en fazla 5 kez)."
   },
   RelicConfig_121691_Desc = {
-    Text = "Tüm Uyananların Yüceltme Final Hasarı +%100. Her Uyanan Yüceltme kullandığında, söz konusu Uyananın Temel Aliemus'unun %500'ü kadar Keyflare elde et ve tüm Uyananların Temel Aliemus'unu 5 kezle sınırlı olmak üzere 20 azalt."
+    Text = "Tüm Uyandırıcıların Taşkınlık Final Hasarı +%100. Taşkınlık her salındığında, Uyandırıcının Aliemus Üssü değerinin %500'üne eşit Keyflare elde et ve tüm Uyandırıcıların Aliemus Üssünü 20 azalt (en fazla 5 kez)."
   },
   RelicConfig_121691_Name = {
     Text = "<OrangeQuality:\"Gümüş Dönüş: Korku\">"
@@ -318,10 +318,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:\"Gümüş Dönüş: Zarar\">"
   },
   RelicConfig_121694_BattleDesc = {
-    Text = "Her turun başında, tüm Uyanış sahipleri 25 Aliemus kazanır ve Elleri’ne bir <DerivativeCardKeywords_4:Kavrayış> çeker. “Exalt” 4 kez serbest bırakıldıktan sonra, tüm Uyanış sahiplerinden <Seal:Mühürlü> durumu kaldır ve onlara 50 Aliemus ver."
+    Text = "Tur başında tüm Uyandırıcılar 25 Aliemus kazanır ve ellerine bir <DerivativeCardKeywords_4:Kavrayış> çeker. 4 kez \"Taşkınlık\" kullanıldıktan sonra tüm Uyandırıcılardan <Seal:Mühürlü> durumunu kaldırır ve onlara 50 Aliemus kazandırır."
   },
   RelicConfig_121694_Desc = {
-    Text = "Her turun başında, tüm Uyanış sahipleri 25 Aliemus kazanır ve Elleri’ne bir <DerivativeCardKeywords_4:Kavrayış> çeker. “Exalt” 4 kez serbest bırakıldıktan sonra, tüm Uyanış sahiplerinden <Seal:Mühürlü> durumu kaldır ve onlara 50 Aliemus ver."
+    Text = "Tur başında tüm Uyandırıcılar 25 Aliemus kazanır ve ellerine bir <DerivativeCardKeywords_4:Kavrayış> çeker. 4 kez \"Taşkınlık\" kullanıldıktan sonra tüm Uyandırıcılardan <Seal:Mühürlü> durumunu kaldırır ve onlara 50 Aliemus kazandırır."
   },
   RelicConfig_121694_Name = {
     Text = "<OrangeQuality:\"Gümüş Dönüş: Hile\">"
@@ -354,10 +354,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Gizemli Eldivenler>"
   },
   RelicConfig_122627_BattleDesc = {
-    Text = "Her tur oynanan ilk “Yetenek”in Hasarı, İyileştirmesi ve Karakter Kalkanı +[Arg1]%."
+    Text = "Her tur oynanan ilk \"Yetenek\" in Hasarı, İyileştirmesi ve Karakter Kalkanı +[Arg1]%."
   },
   RelicConfig_122627_Desc = {
-    Text = "Her tur oynanan ilk “Yetenek”in Hasarı, İyileştirmesi ve Karakter Kalkanı +[Arg1]%."
+    Text = "Her tur oynanan ilk \"Yetenek\" in Hasarı, İyileştirmesi ve Karakter Kalkanı +[Arg1]%."
   },
   RelicConfig_122627_Name = {
     Text = "<OrangeQuality:Kızıl Broş>"
@@ -372,10 +372,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Kâbus Tezahürü>"
   },
   RelicConfig_122629_BattleDesc = {
-    Text = "Çekme Desteğinde iki kat Uyanışçı kartı bulunur. Bir kart oynadıktan sonra, bu turda eldeki kart sayısı ilk kez [Arg1]’in altına düştüğünde [Arg2] kart çek."
+    Text = "Çekme Destesindeki Uyandırıcı kartlarının miktarı iki katına çıkar. Bir kart oynadıktan sonra, bu tur kart sayısı ilk kez [Arg1] altına düştüğünde [Arg2] <plural value=\"[Arg2]\" singular=\"kart\" plural=\"kart\"> çek."
   },
   RelicConfig_122629_Desc = {
-    Text = "Çekme Desteğinde iki kat Uyanışçı kartı bulunur. Bir kart oynadıktan sonra, bu turda eldeki kart sayısı ilk kez [Arg1]’in altına düştüğünde [Arg2] kart çek."
+    Text = "Çekme Destesindeki Uyandırıcı kartlarının miktarı iki katına çıkar. Bir kart oynadıktan sonra, bu tur kart sayısı ilk kez [Arg1] altına düştüğünde [Arg2] <plural value=\"[Arg2]\" singular=\"kart\" plural=\"kart\"> çek."
   },
   RelicConfig_122629_Name = {
     Text = "<OrangeQuality:Neşeli Plak>"
@@ -538,10 +538,10 @@ local Text_RelicConfig = readonly({
     Text = "Wax Heykeltıraş: Doktorun asistanı, cenazecinin hamisi ve mezar kurtlarının sağlayıcısı."
   },
   RelicConfig_13742_BattleDesc = {
-    Text = "Krit. Hasar +%50. Her üçüncü Saldırı mutlaka bir Kritik Vuruş olur."
+    Text = "Kritik Hasar +%50. Her üçüncü Aktif veya Dokunaç Hasarının Kritik Vuruş olması garantilenir."
   },
   RelicConfig_13742_Desc = {
-    Text = "Krit. Hasar +%50. Her üçüncü Saldırı mutlaka bir Kritik Vuruş olur."
+    Text = "Kritik Hasar +%50. Her üçüncü Aktif veya Dokunaç Hasarının Kritik Vuruş olması garantilenir."
   },
   RelicConfig_13742_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Meditasyon\">"
@@ -631,7 +631,7 @@ local Text_RelicConfig = readonly({
     Text = "Kritik Oranı +%25; her tur verilen ilk Hasar ikiye katlanır."
   },
   RelicConfig_13751_Desc = {
-    Text = "Kritik Oranı +%25; her tur verilen ilk Hasar ikiye katlanır."
+    Text = "Kritik Oranı +%25; her tur verilen ilk Aktif veya Dokunaç Hasarını ikiye katlar."
   },
   RelicConfig_13751_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Derinleştirme\">"
@@ -649,10 +649,10 @@ local Text_RelicConfig = readonly({
     Text = "Tatlı ve yumuşak; gül kokulu."
   },
   RelicConfig_13753_BattleDesc = {
-    Text = "Bu, hiçbir etkisi olmayan bir görev kutsal eşyasıdır."
+    Text = "Bu, hiçbir etkisi olmayan bir görev Kutsal Eşyasıdır."
   },
   RelicConfig_13753_Desc = {
-    Text = "Bu, hiçbir etkisi olmayan bir görev kutsal eşyasıdır."
+    Text = "Bu, hiçbir etkisi olmayan bir görev Kutsal Eşyasıdır."
   },
   RelicConfig_13753_Name = {
     Text = "Görev Kutsal Eşyası Testi"
@@ -661,10 +661,10 @@ local Text_RelicConfig = readonly({
     Text = "Ek içerik gerektiren bir Kutsal Eşya."
   },
   RelicConfig_13754_BattleDesc = {
-    Text = "Beşinci Saldırın her zaman Krit. Hasar verir."
+    Text = "Her 5. Aktif veya Dokunaç Hasarın her zaman Kritik Vuruş yapar."
   },
   RelicConfig_13754_Desc = {
-    Text = "Beşinci Saldırın her zaman Krit. Hasar verir."
+    Text = "Her 5. Aktif veya Dokunaç Hasarın her zaman Kritik Vuruş yapar."
   },
   RelicConfig_13754_Name = {
     Text = "<WhiteQuality:Görüş Düzeltici>"
@@ -721,10 +721,10 @@ local Text_RelicConfig = readonly({
     Text = "Bazıları bunun şeytanın kanı olduğunu söyler, ama neyse, bir dene!"
   },
   RelicConfig_13759_BattleDesc = {
-    Text = "Taşkınlığı serbest bırakırken, düşmanların verdiği her bir DMG örneği için [Arg1] yığın <IntoxicationIconKeywords:Poison> uygula."
+    Text = "Taşkınlık Serbest Bırakıldığında, düşmanların vereceği her Hasar için ona [Arg1] katman <IntoxicationIconKeywords:Zehir> uygulanır"
   },
   RelicConfig_13759_Desc = {
-    Text = "Taşkınlığı serbest bırakırken, düşmanların verdiği her bir DMG örneği için [Arg1] yığın <IntoxicationIconKeywords:Poison> uygula."
+    Text = "Taşkınlık Serbest Bırakıldığında, düşmanların vereceği her Hasar için ona [Arg1] katman <IntoxicationIconKeywords:Zehir> uygulanır"
   },
   RelicConfig_13759_Name = {
     Text = "<WhiteQuality:☆Radyum Çene Kemiği☆>"
@@ -775,7 +775,7 @@ local Text_RelicConfig = readonly({
     Text = "Savaşın başında [Arg1] Karakter Kalkanı kazan.\nEğer turun başında Karakter Kalkanın varsa, o tur Karakter Kalkanı ve İyileştirme Güçlendirmesi +%50 olur."
   },
   RelicConfig_13763_Name = {
-    Text = "Yabancılaşmış Bahçenin Muhafızı"
+    Text = "Mutated Garden Guardian"
   },
   RelicConfig_13764_BattleDesc = {
     Text = "Kalıcı olarak [Arg1] <PowerIconKeywords:STR> kazan."
@@ -889,10 +889,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Krono Sarkaç \"Göz\">"
   },
   RelicConfig_13775_BattleDesc = {
-    Text = "Alındığında, bir Komut Kartı seç ve ona “Doğuştan”, “Sakla” ve “Oynandığında 1 kart Çekme Destesi’nden çek” özelliklerini ver."
+    Text = "Alındığında, bir Komut Kartı seç ve ona \"Doğuştan\", \"Sakla\" ve \"Oynandığında 1 kart Çekme Destesi’nden çek\"özelliklerini ver."
   },
   RelicConfig_13775_Desc = {
-    Text = "Alındığında, bir Komut Kartı seç ve ona “Doğuştan”, “Sakla” ve “Oynandığında 1 kart Çekme Destesi’nden çek” özelliklerini ver."
+    Text = "Alındığında, bir Komut Kartı seç ve ona \"Doğuştan\", \"Sakla\" ve \"Oynandığında 1 kart Çekme Destesi’nden çek\"özelliklerini ver."
   },
   RelicConfig_13775_Name = {
     Text = "<WhiteQuality:Dosya>"
@@ -910,7 +910,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:Sarı Salyangoz>"
   },
   RelicConfig_13776_StoryDesc = {
-    Text = "Bu küçük Sarı Salyangoz, kusursuz ve lekesiz bir kökene sahip, asil bir soydan gelir."
+    Text = "Bu küçük Sarı Salyangoz, kusursuz ve lekesiz bir Köken’e sahip, soylu bir geçmişten gelir."
   },
   RelicConfig_13777_BattleDesc = {
     Text = "Tek sayılı turların sonunda, Arithmetica kalmışsa, bir sonraki tur fazladan 2 kart çek; çift sayılı turların sonunda, kart kalmışsa, bir sonraki tur fazladan 2 Arithmetica kazan."
@@ -1105,16 +1105,16 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Krono Sarkaç \"Ay\">"
   },
   RelicConfig_13794_BattleDesc = {
-    Text = "Tur bittikten sonra, tüm Uyananlar 5 Aliemus kazanır. Kalan her bir Arithmetica için, tüm Uyananlar fazladan 3 Aliemus kazanır."
+    Text = "Tur bittikten sonra, tüm Uyandırıcılar 5 Aliemus kazanır. Kalan her bir Arithmetica için, tüm Uyandırıcılar fazladan 3 Aliemus kazanır."
   },
   RelicConfig_13794_Desc = {
-    Text = "Tur bittikten sonra, tüm Uyananlar 5 Aliemus kazanır. Kalan her bir Arithmetica için, tüm Uyananlar fazladan 3 Aliemus kazanır."
+    Text = "Tur bittikten sonra, tüm Uyandırıcılar 5 Aliemus kazanır. Kalan her bir Arithmetica için, tüm Uyandırıcılar fazladan 3 Aliemus kazanır."
   },
   RelicConfig_13794_Name = {
     Text = "<OrangeQuality:Prototip Batarya>"
   },
   RelicConfig_13794_StoryDesc = {
-    Text = "Taşınabilir Umut"
+    Text = "Taşınabilir Umut."
   },
   RelicConfig_13795_BattleDesc = {
     Text = "Maksimum Arithmetica 1 artırıldı."
@@ -1240,7 +1240,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Uçurum Bağı>"
   },
   RelicConfig_13806_StoryDesc = {
-    Text = "Issız varoşlarda, yalnız bir kulübede bir telefon çalar.\n“Karanlık... hısss... sonsuz... tıslayan... karanlık...”"
+    Text = "Issız varoşlarda, yalnız bir kulübede bir telefon çalar.\n \"Karanlık... hısss... sonsuz... tıslayan... karanlık...\""
   },
   RelicConfig_13807_BattleDesc = {
     Text = "Savaş başlangıcında, <EmbryoFusionIconKeywords:Embriyo Füzyonu>+50. En az 50 Aliemus'a sahip her Uyandırıcı için, 1 ek kez etki eder."
@@ -1342,7 +1342,7 @@ local Text_RelicConfig = readonly({
     Text = "Savaşın başında, tüm düşmanlar [Arg1] <RetaliateIconKeywords:Sayaç> kazanır. Ne zaman Hasar verilse, en düşük Aliemus’a sahip Uyandıran 6 Aliemus kazanır."
   },
   RelicConfig_13816_Desc = {
-    Text = "Savaşın başında, tüm düşmanlar [Arg1] <RetaliateIconKeywords:Sayaç> kazanır. Ne zaman Hasar verilse, en düşük Aliemus’a sahip Uyandıran 6 Aliemus kazanır."
+    Text = "Savaş başlangıcında tüm düşmanlar [Arg1] <RetaliateIconKeywords:Karşı Saldırı> kazanır. Hasar her verildiğinde, en düşük Aliemus'a sahip Uyandırıcı 6 Aliemus kazanır."
   },
   RelicConfig_13816_Name = {
     Text = "<RedQuality:☆Feryat Çanı☆>"
@@ -1396,13 +1396,13 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:☆Günlük Bileşimi☆>"
   },
   RelicConfig_13820_StoryDesc = {
-    Text = "“Tatlı ve baştan çıkarıcı bir koku.”"
+    Text = "\"Tatlı ve baştan çıkarıcı bir koku.\""
   },
   RelicConfig_13821_BattleDesc = {
-    Text = "Bir Yücelik serbest bırakıldıktan sonra 1 kart çek. HP %25'in altındaysa, fazladan 1 kart daha çek."
+    Text = "Bir Taşkınlık serbest bırakıldıktan sonra 1 kart çek. HP %25'in altındaysa, fazladan 1 kart daha çek."
   },
   RelicConfig_13821_Desc = {
-    Text = "Bir Yücelik serbest bırakıldıktan sonra 1 kart çek. HP %25'in altındaysa, fazladan 1 kart daha çek."
+    Text = "Bir Taşkınlık serbest bırakıldıktan sonra 1 kart çek. HP %25'in altındaysa, fazladan 1 kart daha çek."
   },
   RelicConfig_13821_Name = {
     Text = "<OrangeQuality:Bilgi Çarkı>"
@@ -1532,13 +1532,13 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:Süpertelli Cep Saati>"
   },
   RelicConfig_13832_StoryDesc = {
-    Text = "“Ah hayır, cep saati durdu.”"
+    Text = "\"Ah hayır, cep saati durdu.\""
   },
   RelicConfig_13833_BattleDesc = {
-    Text = "Verilen her 1 Hasar örneği için, hedefe [Arg1] yığın <IntoxicationIconKeywords:Zehir> uygula. Bu savaştaki tetiklenme sayısı 25’e ulaştığında, tüm düşmanlar için derhal <IntoxicationIconKeywords:Zehir> tetiklenir."
+    Text = "Verilen her Aktif veya Dokunaç Hasarı için hedefe [Arg1] <plural value=\"[Arg1]\" singular=\"yığın\" plural=\"yığın\"> <IntoxicationIconKeywords:Zehir> uygula. Bu savaşta tetiklenme sayısı 25 sayısına ulaşırsa tüm düşmanlarda derhal <IntoxicationIconKeywords:Zehir> tetikle."
   },
   RelicConfig_13833_Desc = {
-    Text = "Verilen her 1 Hasar örneği için, hedefe [Arg1] yığın <IntoxicationIconKeywords:Zehir> uygula. Bu savaştaki tetiklenme sayısı 25’e ulaştığında, tüm düşmanlar için derhal <IntoxicationIconKeywords:Zehir> tetiklenir."
+    Text = "Verilen her Aktif veya Dokunaç Hasarı için hedefe [Arg1] <plural value=\"[Arg1]\" singular=\"yığın\" plural=\"yığın\"> <IntoxicationIconKeywords:Zehir> uygula. Bu savaşta tetiklenme sayısı 25 sayısına ulaşırsa tüm düşmanlarda derhal <IntoxicationIconKeywords:Zehir> tetikle."
   },
   RelicConfig_13833_Name = {
     Text = "<OrangeQuality:☆Tozlanmış Dokuma Tezgâhı☆>"
@@ -1616,13 +1616,13 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:☆Gizemli Eldivenler☆>"
   },
   RelicConfig_13839_StoryDesc = {
-    Text = "“Korkma, bu sadece bir düş.”"
+    Text = "\"Korkma, bu sadece bir düş.\""
   },
   RelicConfig_13840_BattleDesc = {
-    Text = "Her 3 turda bir, tüm düşmanlara 1 yığın <WeaknessIconKeywords:Zayıflık> ekle. <WeaknessIconKeywords:Zayıflık> sahibi bir düşmana Hasar verdikten sonra, tur başına en fazla 3 tetikleme olmak üzere [Arg1] Geçici <PowerIconKeywords:STR> kazan."
+    Text = "Her 3 turda bir, tüm düşmanlara 1 yığın <WeaknessIconKeywords:Zayıflık> ekle. <WeaknessIconKeywords:Zayıflık> etkisindeki bir düşmana Hasar verdikten sonra [Arg1] Geçici <PowerIconKeywords:STR> kazan (tur başına en fazla 3 tetiklenme)."
   },
   RelicConfig_13840_Desc = {
-    Text = "Her 3 turda bir, tüm düşmanlara 1 yığın <WeaknessIconKeywords:Semptom: Zayıflık> ekle. <WeaknessIconKeywords:Semptom: Zayıflık> etkisindeki bir düşmana Hasar verdikten sonra [Arg1] Geçici <PowerIconKeywords:GÜÇ> kazan, tur başına en fazla 3 kez tetiklenir."
+    Text = "Her 3 turda bir, tüm düşmanlara 1 yığın <WeaknessIconKeywords:Zayıflık> ekle. <WeaknessIconKeywords:Zayıflık> etkisindeki bir düşmana Hasar verdikten sonra [Arg1] Geçici <PowerIconKeywords:STR> kazan (tur başına en fazla 3 tetiklenme)."
   },
   RelicConfig_13840_Name = {
     Text = "<WhiteQuality:Kötücül Çocuk>"
@@ -1667,16 +1667,16 @@ local Text_RelicConfig = readonly({
     Text = "Akli dengesi bozulmuş bir sanatçının son eseri; korku içindeki çehresini açığa vurduğu söylenir."
   },
   RelicConfig_13845_BattleDesc = {
-    Text = "Son 1 Arithmetica'yı tükettiğinde, 2 Arithmetica kazan. Tur başına en fazla 2 kez tetiklenir."
+    Text = "Son 1 Arithmetica tüketildiğinde 2 Arithmetica kazan. Tur başına en fazla iki kez tetiklenir."
   },
   RelicConfig_13845_Desc = {
-    Text = "Son 1 Arithmetica'yı tükettiğinde, 2 Arithmetica kazan. Tur başına en fazla 2 kez tetiklenir."
+    Text = "Son 1 Arithmetica tüketildiğinde 2 Arithmetica kazan. Tur başına en fazla iki kez tetiklenir."
   },
   RelicConfig_13845_Name = {
     Text = "<OrangeQuality:☆Diferansiyel Motor☆>"
   },
   RelicConfig_13845_StoryDesc = {
-    Text = "“Tarihi değiştirdi.”"
+    Text = "\"Tarihi değiştirdi.\""
   },
   RelicConfig_13846_BattleDesc = {
     Text = "Her HP kaybettiğinde, Savaş başına en fazla 10 kez olmak üzere [Arg1] <PowerIconKeywords:STR> kazan. Yığınlar tam olduğunda, kaybedilen HP’nin %25’ini geri kazan."
@@ -1712,10 +1712,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Krono Sarkaç \"Kirli\">"
   },
   RelicConfig_13849_BattleDesc = {
-    Text = "Her tur verilen 3. Hasardan sonra [Arg1] Karakter Kalkanı kazan. Her tur verilen 6. Hasardan sonra [Arg2] <PowerIconKeywords:STR> kazan."
+    Text = "Her tur 3. kez Hasar verdikten sonra [Arg1] Kalkan kazan. Her tur 6. kez Hasar verdikten sonra [Arg2] <PowerIconKeywords:STR> kazan."
   },
   RelicConfig_13849_Desc = {
-    Text = "Her tur verilen 3. Hasardan sonra [Arg1] Karakter Kalkanı kazan. Her tur verilen 6. Hasardan sonra [Arg2] <PowerIconKeywords:STR> kazan."
+    Text = "Her tur 3. kez Hasar verdikten sonra [Arg1] Kalkan kazan. Her tur 6. kez Hasar verdikten sonra [Arg2] <PowerIconKeywords:STR> kazan."
   },
   RelicConfig_13849_Name = {
     Text = "<WhiteQuality:Güvenli Çıkış>"
@@ -1748,10 +1748,10 @@ local Text_RelicConfig = readonly({
     Text = "Eğlencesinin tadını çıkar, ama sakın yeme."
   },
   RelicConfig_13853_BattleDesc = {
-    Text = "Hasar verildiğinde [Arg1] Geçici <RetaliateIconKeywords:Karşı Saldırı> kazan. Bu tur başına en fazla 5 kez tetiklenebilir ve 5. kez tetiklendiğinde Çekme Destesi'ne bir <DerivativeCardKeywords_4:\"Kavrayış\"> koy."
+    Text = "Aktif veya Dokunaç Hasarı her verildiğinde [Arg1] Geçici <RetaliateIconKeywords:Karşı Saldırı> kazan (tur başına en fazla 5 kez tetiklenebilir). 5. kez tetiklendiğinde Çekme Destesine bir <DerivativeCardKeywords_4:\"Kavrayış\"> koy."
   },
   RelicConfig_13853_Desc = {
-    Text = "Hasar verildiğinde [Arg1] Geçici <RetaliateIconKeywords:Karşı Saldırı> kazan. Bu tur başına en fazla 5 kez tetiklenebilir ve 5. kez tetiklendiğinde Çekme Destesi'ne bir <DerivativeCardKeywords_4:\"Kavrayış\"> koy."
+    Text = "Aktif veya Dokunaç Hasarı her verildiğinde [Arg1] Geçici <RetaliateIconKeywords:Karşı Saldırı> kazan (tur başına en fazla 5 kez tetiklenebilir). 5. kez tetiklendiğinde Çekme Destesine bir <DerivativeCardKeywords_4:\"Kavrayış\"> koy."
   },
   RelicConfig_13853_Name = {
     Text = "<WhiteQuality:Ritüel Hançeri>"
@@ -1781,7 +1781,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Küçük Müzik Kutusu>"
   },
   RelicConfig_13855_StoryDesc = {
-    Text = "Dexter’ın malikanesinde pek çok koleksiyon vardır. Kırılmadan önce, küçük müzik kutusu Bayan Dexter’ın en sevdiği oyuncaktı.\nZaman geçti; Bayan Dexter onu yeniden bulduğunda dişlileri gevşemiş, melodisi falsoluymuş, ama dönmeye hâlâ devam ediyordu."
+    Text = "Dexter’ın malikanesinde birçok koleksiyon vardır. Kırılmadan önce, Küçük Müzik Kutusu Bayan Dexter’ın en sevdiği oyuncaktı.\nZaman geçti, Bayan Dexter onu yeniden bulduğunda dişlileri gevşemiş, müziği falsoluymuş, ama yine de dönmeye devam ediyordu."
   },
   RelicConfig_13856_BattleDesc = {
     Text = "Krit. Hasar %15 artar. \"Darbe\" Krit. Oranı %40 artar."
@@ -1808,10 +1808,10 @@ local Text_RelicConfig = readonly({
     Text = "Önünde uzanan tek yol, sapkın bir yanılsamadan ibaret."
   },
   RelicConfig_13858_BattleDesc = {
-    Text = "Her tur 1 fazladan kart çek ve 1 Arithmetica kazan."
+    Text = "Her Tur 1 ek kart çek, 1 Arithmetica kazan."
   },
   RelicConfig_13858_Desc = {
-    Text = "Her tur 1 fazladan kart çek ve 1 Arithmetica kazan."
+    Text = "Her Tur 1 ek kart çek, 1 Arithmetica kazan."
   },
   RelicConfig_13858_Name = {
     Text = "<OrangeQuality:☆Tatlı Anılar☆>"
@@ -1856,10 +1856,10 @@ local Text_RelicConfig = readonly({
     Text = "Gönlünce gül!"
   },
   RelicConfig_13862_BattleDesc = {
-    Text = "Alındığında, Kalıcı olarak [Arg1] <PowerIconKeywords:Kaba Güç> kaybedersin. Ne zaman Hasar verirsen, her seferinde [Arg2] CP iyileşirsin; tur başına en fazla 6 kez tetiklenir."
+    Text = "Alındığında kalıcı olarak [Arg1] <ExhaustionIconKeywords:GÜÇ> kaybettirir. Hasar verdiğinde [Arg2] Can iyileştir, tur başına en fazla 6 kez tetiklenir."
   },
   RelicConfig_13862_Desc = {
-    Text = "Alındığında, Kalıcı olarak [Arg1] <PowerIconKeywords:Kaba Güç> kaybedersin. Ne zaman Hasar verirsen, her seferinde [Arg2] CP iyileşirsin; tur başına en fazla 6 kez tetiklenir."
+    Text = "Alındığında kalıcı olarak [Arg1] <ExhaustionIconKeywords:GÜÇ> kaybettirir. Hasar verdiğinde [Arg2] Can iyileştir, tur başına en fazla 6 kez tetiklenir."
   },
   RelicConfig_13862_Name = {
     Text = "<RedQuality:Yedi Solungaçlı Öpücük>"
@@ -1904,10 +1904,10 @@ local Text_RelicConfig = readonly({
     Text = "Ünlü kemancı Eric Eckstein’ın kemanı.\nArtık çalınamaz."
   },
   RelicConfig_13866_BattleDesc = {
-    Text = "Her 3 turda bir, tüm düşmanlara 1 yığın <VulnerabilityIconKeywords:Savunmasız> ekle. Bir <VulnerabilityIconKeywords:Savunmasız> düşmana hasar verdikten sonra, onların Geçici <PowerIconKeywords:STR> değerini [Arg1] azalt; tur başına en fazla 3 kez tetiklenir."
+    Text = "Her 3 turda bir, tüm düşmanlara 1 yığın <VulnerabilityIconKeywords:Savunmasız> ekle. <VulnerabilityIconKeywords:Savunmasız> bir düşmana Hasar verdikten sonra, onun Geçici <ExhaustionIconKeywords:STR> değerini [Arg1] azalt (tur başına en fazla 3 tetiklenme)."
   },
   RelicConfig_13866_Desc = {
-    Text = "Her 3 turda bir, tüm düşmanlara 1 yığın <VulnerabilityIconKeywords:Savunmasız> ekle. Bir <VulnerabilityIconKeywords:Savunmasız> düşmana hasar verdikten sonra, onların Geçici <PowerIconKeywords:STR> değerini [Arg1] azalt; tur başına en fazla 3 kez tetiklenir."
+    Text = "Her 3 turda bir, tüm düşmanlara 1 yığın <VulnerabilityIconKeywords:Savunmasız> ekle. <VulnerabilityIconKeywords:Savunmasız> bir düşmana Hasar verdikten sonra, onun Geçici <ExhaustionIconKeywords:STR> değerini [Arg1] azalt (tur başına en fazla 3 tetiklenme)."
   },
   RelicConfig_13866_Name = {
     Text = "<WhiteQuality:Bahar Ayini>"
@@ -2072,7 +2072,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:Anne Heykeli>"
   },
   RelicConfig_13882_StoryDesc = {
-    Text = "“Sana her şeyi veririm, ne istersen, lütfen onu bırak.”"
+    Text = "\"Sana her şeyi veririm, ne istersen, lütfen onu bırak.\""
   },
   RelicConfig_13883_BattleDesc = {
     Text = "Bir Uyanışçı bir kez <DevouredIconKeywords:Devour> olduğunda, diğer Uyanışçılar 10 Aliemus kazanır."
@@ -2180,7 +2180,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Bükülme Cihazı>"
   },
   RelicConfig_13891_StoryDesc = {
-    Text = "Çarpık bir gölgeyi yansıtır."
+    Text = "It reflects a twisted shadow."
   },
   RelicConfig_13892_BattleDesc = {
     Text = "Bir görev kazan. Görevi tamamlayarak ödüller al. [Event Placeholder]"
@@ -2216,7 +2216,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:☆Kâbus Feneri☆>"
   },
   RelicConfig_13894_StoryDesc = {
-    Text = "Fantazma’yı oyuna sok."
+    Text = "Rüyaların derinliklerine."
   },
   RelicConfig_13895_BattleDesc = {
     Text = "Her HP kaybettiğinde, en az Aliemus’a sahip Uyandırıcı 10 Aliemus kazanır.\nHer 5. HP kaybedişinde, kaybedilen HP’nin %20’sini geri kazan."
@@ -2291,7 +2291,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Yılanın Kabuğu>"
   },
   RelicConfig_13901_StoryDesc = {
-    Text = "Kendi kendini sakatlayarak topraktan yeniden doğuş"
+    Text = "Kendi kendini sakatlayarak yeniden doğuş"
   },
   RelicConfig_13902_BattleDesc = {
     Text = "Tur başında, [Arg2] Kalkan kazan. Tur sonunda, rastgele bir düşmana mevcut Kalkanınızın [Arg1]%'sine eşit <FixedDamage:Saf Hasar> ver. Patron Savaşlarında hasar etkisi iki katına çıkar."
@@ -2372,10 +2372,10 @@ local Text_RelicConfig = readonly({
     Text = "Çürümüş ceset bir çığlık kopardı."
   },
   RelicConfig_13910_BattleDesc = {
-    Text = "Taşkınlıktan sonra, ilgili Uyandıran 10 Aliemus ve [Arg1] Karakter Kalkanı kazanır."
+    Text = "Taşkınlık serbest bırakıldıktan sonra, ilgili Uyandıran 10 Aliemus ve [Arg1] Karakter Kalkanı kazanır."
   },
   RelicConfig_13910_Desc = {
-    Text = "Taşkınlıktan sonra, ilgili Uyandıran 10 Aliemus ve [Arg1] Karakter Kalkanı kazanır."
+    Text = "Taşkınlık serbest bırakıldıktan sonra, ilgili Uyandıran 10 Aliemus ve [Arg1] Karakter Kalkanı kazanır."
   },
   RelicConfig_13910_Name = {
     Text = "<OrangeQuality:İsimsiz Tanrının Peçesi>"
@@ -2393,7 +2393,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:Adanmış Yürek>"
   },
   RelicConfig_13911_StoryDesc = {
-    Text = "“Sana her şeyi veririm, ne olursa olsun. Lütfen beni bağışla.”"
+    Text = "\"Sana her şeyi veririm, ne olursa olsun. Lütfen beni bağışla.\""
   },
   RelicConfig_13912_BattleDesc = {
     Text = "Tur sonunda, elde kalan her kart için, bir sonraki turun başında 1 Arithmetica kazan."
@@ -2447,22 +2447,22 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Krono Sarkaç \"Dalış\">"
   },
   RelicConfig_13917_BattleDesc = {
-    Text = "Düşmanın niyeti saldırmaksa, Hasar verdikten sonra onların <PowerIconKeywords:STR> değerini geçici olarak [Arg1] azalt. Aksi hâlde, verilen Hasarın %25’ine eşit <BleedingIconKeywords:Bleed> uygula; tur başına en fazla 6 kez tetiklenir."
+    Text = "Düşmanın niyeti saldırmaksa, Hasar verdikten sonra onların <ExhaustionIconKeywords:STR> değerini geçici olarak [Arg1] azalt. Aksi hâlde, verilen Hasarın %25’ine eşit <BleedingIconKeywords:Bleed> uygula; tur başına en fazla 6 kez tetiklenir."
   },
   RelicConfig_13917_Desc = {
-    Text = "Düşmanın niyeti saldırmaksa, Hasar verdikten sonra onların <PowerIconKeywords:STR> değerini geçici olarak [Arg1] azalt. Aksi hâlde, verilen Hasarın %25’ine eşit <BleedingIconKeywords:Bleed> uygula; tur başına en fazla 6 kez tetiklenir."
+    Text = "Düşmanın niyeti saldırmaksa, Hasar verdikten sonra onların <ExhaustionIconKeywords:STR> değerini geçici olarak [Arg1] azalt. Aksi hâlde, verilen Hasarın %25’ine eşit <BleedingIconKeywords:Bleed> uygula; tur başına en fazla 6 kez tetiklenir."
   },
   RelicConfig_13917_Name = {
     Text = "<WhiteQuality:Yabancı Kalp>"
   },
   RelicConfig_13917_StoryDesc = {
-    Text = "İki “kalp” birbirine sokulmuş"
+    Text = "İki \"kalp\" birbirine sokulmuş"
   },
   RelicConfig_13918_BattleDesc = {
-    Text = "Her Hasar verildiğinde, en fazla 3 kez olmak üzere [Arg1] Geçici <PowerIconKeywords:STR> kazan. Yığınlar maksimumdayken Etki ikiye katlanır."
+    Text = "Aktif veya Dokunaç Hasarı her verildiğinde en fazla 3 kez [Arg1] Geçici <PowerIconKeywords:STR> kazan. Maksimum yığına ulaşıldığında etki ikiye katlanır."
   },
   RelicConfig_13918_Desc = {
-    Text = "Her Hasar verildiğinde, en fazla 3 kez olmak üzere [Arg1] Geçici <PowerIconKeywords:STR> kazan. Yığınlar maksimumdayken Etki ikiye katlanır."
+    Text = "Aktif veya Dokunaç Hasarı her verildiğinde en fazla 3 kez [Arg1] Geçici <PowerIconKeywords:STR> kazan. Maksimum yığına ulaşıldığında etki ikiye katlanır."
   },
   RelicConfig_13918_Name = {
     Text = "<WhiteQuality:Telkâri Akik>"
@@ -2483,10 +2483,10 @@ local Text_RelicConfig = readonly({
     Text = "Düşündüğün ve gördüğün her şey birer düş."
   },
   RelicConfig_13920_BattleDesc = {
-    Text = "Verilen Zayıflık Etkisi %5 artar. <WeaknessIconKeywords:Zayıflık> uygularken, hedeften geçici olarak [Arg1] <PowerIconKeywords:STR> çal."
+    Text = "Weakness effect +5%. When applying <WeaknessIconKeywords:Weakness>, temporarily steal [Arg1] <PowerIconKeywords:STR> from the target."
   },
   RelicConfig_13920_Desc = {
-    Text = "Uygulanan Semptom: Zayıflık etkisi +%5. <WeaknessIconKeywords:Semptom: Zayıflık> uyguladığında, hedeften geçici olarak [Arg1] <PowerIconKeywords:GÜÇ> çal."
+    Text = "Weakness effect +5%. When applying <WeaknessIconKeywords:Weakness>, temporarily steal [Arg1] <PowerIconKeywords:STR> from the target."
   },
   RelicConfig_13920_Name = {
     Text = "<WhiteQuality:Solgun Fotoğraf>"
@@ -2519,10 +2519,10 @@ local Text_RelicConfig = readonly({
     Text = "Yavaş yavaş eriyip kayboluyor."
   },
   RelicConfig_13923_BattleDesc = {
-    Text = "Verilen her bir Hasar örneği için [Arg1] Kalkan kazan. Tur başında, kalan her 3 Kalkan için 1 Geçici <PowerIconKeywords:STR> ve Dokunaç Hasarı kazan."
+    Text = "Verilen her Aktif veya Dokunaç Hasarı örneği için [Arg1] Kalkan kazan. Tur başlangıcında, kalan her 3 Kalkan için 1 Geçici <PowerIconKeywords:STR> ve Dokunaç Hasarı kazan."
   },
   RelicConfig_13923_Desc = {
-    Text = "Verilen her bir Hasar örneği için [Arg1] Kalkan kazan. Tur başında, kalan her 3 Kalkan için 1 Geçici <PowerIconKeywords:STR> ve Dokunaç Hasarı kazan."
+    Text = "Verilen her Aktif veya Dokunaç Hasarı örneği için [Arg1] Kalkan kazan. Tur başlangıcında, kalan her 3 Kalkan için 1 Geçici <PowerIconKeywords:STR> ve Dokunaç Hasarı kazan."
   },
   RelicConfig_13923_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Gizem\">"
@@ -2813,10 +2813,10 @@ local Text_RelicConfig = readonly({
     Text = "<RedQuality:Boyut Sarkacı-Pusu>"
   },
   RelicConfig_140840_BattleDesc = {
-    Text = "Maksimum El Boyutu +1. Savaş başında ele 1 adet \"<DerivativeCardKeywords_148:驭魇>\" oluşturulur. Uyandırıcının \"Temel Saldırı\"sı oynanırken, \"<DerivativeCardKeywords_148:驭魇>\" Arithmetica Maliyeti -1 olur ve tüm düşmanlara [Arg1] Aşınma verir. Uyandırıcının \"Temel DEF\"i oynanırken, [Arg2] Güç kazanılır ve bir sonraki \"<DerivativeCardKeywords_148:驭魇>\" oynanışında Final Hasar Etkisi ve Güç [Arg3]% artar."
+    Text = "Maksimum El Boyutu +1. Savaş başında ele 1 adet \"<DerivativeCardKeywords_148:Kâbus Terbiyesi>\" oluşturulur. Uyandırıcının \"Temel Saldırı\"sı oynanırken, \"<DerivativeCardKeywords_148:Kâbus Terbiyesi>\" Arithmetica Maliyeti -1 olur ve tüm düşmanlara [Arg1] Aşınma verir. Uyandırıcının \"Temel DEF\"i oynanırken, [Arg2] Güç kazanılır ve bir sonraki \"<DerivativeCardKeywords_148:Kâbus Terbiyesi>\" oynanışında Final Hasar Etkisi ve Güç [Arg3]% artar."
   },
   RelicConfig_140840_Desc = {
-    Text = "Maksimum El Boyutu +1. Savaş başında ele 1 adet \"<DerivativeCardKeywords_148:驭魇>\" oluşturulur. Uyandırıcının \"Temel Saldırı\"sı oynanırken, \"<DerivativeCardKeywords_148:驭魇>\" Arithmetica Maliyeti -1 olur ve tüm düşmanlara [Arg1] Aşınma verir. Uyandırıcının \"Temel DEF\"i oynanırken, [Arg2] Güç kazanılır ve bir sonraki \"<DerivativeCardKeywords_148:驭魇>\" oynanışında Final Hasar Etkisi ve Güç [Arg3]% artar."
+    Text = "Maksimum El Boyutu +1. Savaş başında ele 1 adet \"<DerivativeCardKeywords_148:Kâbus Terbiyesi>\" oluşturulur. Uyandırıcının \"Temel Saldırı\"sı oynanırken, \"<DerivativeCardKeywords_148:Kâbus Terbiyesi>\" Arithmetica Maliyeti -1 olur ve tüm düşmanlara [Arg1] Aşınma verir. Uyandırıcının \"Temel DEF\"i oynanırken, [Arg2] Güç kazanılır ve bir sonraki \"<DerivativeCardKeywords_148:Kâbus Terbiyesi>\" oynanışında Final Hasar Etkisi ve Güç [Arg3]% artar."
   },
   RelicConfig_140840_Name = {
     Text = "Beyhude Çaba"
@@ -2876,10 +2876,10 @@ local Text_RelicConfig = readonly({
     Text = "Tatlı ve değerli... ya da öyle mi?"
   },
   RelicConfig_148525_BattleDesc = {
-    Text = "Tur başında, Yemin Bağlısı · Ogier [Arg1] Aliemus kazanır ve \"Karanlık Dalgalanma\" artık çekme sayısını azaltmaz."
+    Text = "Tur başında Ogier: Yeminli [Arg1] Aliemus kazanır. \"Dip Akıntısı\" artık kart çekmeyi azaltmaz. \"Dip Akıntısı\" ve \"Suçluluk\" maksimum yığını 5'e çıkarılır."
   },
   RelicConfig_148525_Desc = {
-    Text = "Tur başında, Yemin Bağlısı · Ogier [Arg1] Aliemus kazanır ve \"Karanlık Dalgalanma\" artık çekme sayısını azaltmaz."
+    Text = "Tur başında Ogier: Yeminli [Arg1] Aliemus kazanır. \"Dip Akıntısı\" artık kart çekmeyi azaltmaz. \"Dip Akıntısı\" ve \"Suçluluk\" maksimum yığını 5'e çıkarılır."
   },
   RelicConfig_148525_Name = {
     Text = "<OrangeQuality:Boyutsal İmge·Lanetli·Ogier>"
@@ -2896,11 +2896,65 @@ local Text_RelicConfig = readonly({
   RelicConfig_149665_StoryDesc = {
     Text = "Soğuğu getirmez.\nSadece toprağa kışın hiç gitmediğini hatırlatır."
   },
+  RelicConfig_150663_BattleDesc = {
+    Text = "Keşfin başında, Kalıntı Kapasitesi+1 ve mevcut ortam \"Buz Ovaları\" olarak değerlendirilir."
+  },
+  RelicConfig_150663_Desc = {
+    Text = "Keşfin başında, Kalıntı Kapasitesi+1 ve mevcut ortam \"Buz Ovaları\" olarak değerlendirilir."
+  },
+  RelicConfig_150663_Name = {
+    Text = "<OrangeQuality:Kristal Küre>"
+  },
+  RelicConfig_150663_StoryDesc = {
+    Text = "Soğuğu getirmez.\nSadece toprağa kışın hiç gitmediğini hatırlatır."
+  },
+  RelicConfig_151981_BattleDesc = {
+    Text = "Maksimum El Boyutu +1. Savaş başladığında eline 1 adet <DerivativeCardKeywords_164:\"Kazan\"> ekle. Tur başlangıcında elinde bir <DerivativeCardKeywords_164:\"Kazan\"> varsa, elinden 1 kartı Tüketip <DerivativeCardKeywords_164:\"Kazan\">'a koyabilirsin. Demleme koşulları sağlandığında <DerivativeCardKeywords_164:\"Kazan\"> bir <DerivativeCardKeywords_165:\"İksir\">'e dönüşür."
+  },
+  RelicConfig_151981_Desc = {
+    Text = "Maksimum El Boyutu +1. Savaş başladığında eline 1 adet <DerivativeCardKeywords_164:\"Kazan\"> ekle. Tur başlangıcında elinde bir <DerivativeCardKeywords_164:\"Kazan\"> varsa, elinden 1 kartı Tüketip <DerivativeCardKeywords_164:\"Kazan\">'a koyabilirsin. Demleme koşulları sağlandığında <DerivativeCardKeywords_164:\"Kazan\"> bir <DerivativeCardKeywords_165:\"İksir\">'e dönüşür."
+  },
+  RelicConfig_151981_Name = {
+    Text = "Polis Rozeti"
+  },
+  RelicConfig_151981_StoryDesc = {
+    Text = "Kanlı bir ayın altında, gece yarısı ormanında geçen ve Cadıların, Kâhinlerin bulunduğu bir hikâyede neden hâlâ Şerif seçimi yapılması gerektiğini birilerinin anlaması, daha nice yüzyıllar sürebilir."
+  },
+  RelicConfig_152074_BattleDesc = {
+    Text = "Tur başlangıcında ve Taşkınlık salındıktan sonra 1 yığın \"<Genesis_Ogier_Tips_1:Depar>\" kazan. Salınan her 2 Müfrezeden sonra \"<Genesis_Ogier_Tips_1:Depar>\" etkisini \"<Genesis_Ogier_Tips_2:Gözü Kara Hücum>\" etkisine dönüştür. \"<Genesis_Ogier_Tips_2:Gözü Kara Hücum>\" ilk kez 16 yığına ulaştığında \"<Genesis_Ogier_Tips_2:Gözü Kara Hücum>\" etkisini kaldır ve \"<Genesis_Ogier_Tips_3:Zafer Hücumu>\" kazan."
+  },
+  RelicConfig_152074_Desc = {
+    Text = "Tur başlangıcında ve Taşkınlık salındıktan sonra 1 yığın \"<Genesis_Ogier_Tips_1:Depar>\" kazan. Salınan her 2 Müfrezeden sonra \"<Genesis_Ogier_Tips_1:Depar>\" etkisini \"<Genesis_Ogier_Tips_2:Gözü Kara Hücum>\" etkisine dönüştür. \"<Genesis_Ogier_Tips_2:Gözü Kara Hücum>\" ilk kez 16 yığına ulaştığında \"<Genesis_Ogier_Tips_2:Gözü Kara Hücum>\" etkisini kaldır ve \"<Genesis_Ogier_Tips_3:Zafer Hücumu>\" kazan."
+  },
+  RelicConfig_152074_Name = {
+    Text = "Tören Mahmuzu"
+  },
+  RelicConfig_152074_StoryDesc = {
+    Text = "Kral tarafından bahşedilmiş, altın yaldızlı bir şövalyelik sembolü. Yine de yalnızca bir silahtar olduğundan, kendisine sadece bir çift gümüş mahmuz layık görülmüştü. Altın yaldızlı vaade gelince... o umut çoktan koparılmıştı."
+  },
+  RelicConfig_152481_BattleDesc = {
+    Text = "回合开始时Vivian获得 [Arg1] 点Aliemus。<LianyaoKeywords:İksir Harmanlama>次数上限由 3 提高为 5。战斗开始时进行 1 次<LianyaoKeywords:İksir Harmanlama>并使<DerivativeCardKeywords_166:İksir Kazan>倒计时 -3。"
+  },
+  RelicConfig_152481_Desc = {
+    Text = "回合开始时Vivian获得 [Arg1] 点Aliemus。<LianyaoKeywords:İksir Harmanlama>次数上限由 3 提高为 5。战斗开始时进行 1 次<LianyaoKeywords:İksir Harmanlama>并使<DerivativeCardKeywords_166:İksir Kazan>倒计时 -3。"
+  },
+  RelicConfig_152481_Name = {
+    Text = "<OrangeQuality:Boyutsal İmge: Vivian>"
+  },
+  RelicConfig_153931_BattleDesc = {
+    Text = "Tur başında Murphy [Arg1] Aliemus kazanır. Murphy’nin \"Saldırı\" ve \"Savunma\" sı, \"Kurban\"ın [Arg2]%’sini Geçici Dokunaç Hasarı’na dönüştürebilir, ancak tur başına yalnızca bir kez etkili olabilir."
+  },
+  RelicConfig_153931_Desc = {
+    Text = "Tur başında Murphy [Arg1] Aliemus kazanır. Murphy’nin \"Saldırı\" ve \"Savunma\" sı, \"Kurban\"ın [Arg2]%’sini Geçici Dokunaç Hasarı’na dönüştürebilir, ancak tur başına yalnızca bir kez etkili olabilir."
+  },
+  RelicConfig_153931_Name = {
+    Text = "<OrangeQuality:Boyutsal Görüntü: Murphy>"
+  },
   RelicConfig_20164_BattleDesc = {
-    Text = "Verilen her bir Hasar örneği için, en fazla 5 yığına kadar [Arg1] Geçici <PowerIconKeywords:STR> kazan.\nYığın sınırına ulaşıldığında, [Arg1] <PowerIconKeywords:STR> kazan."
+    Text = "Verilen her Aktif veya Dokunaç Hasarı örneği için 5 yığına kadar [Arg1] Geçici <PowerIconKeywords:STR> kazan. Yığın sınırına ulaşıldığında [Arg1] <PowerIconKeywords:STR> kazan."
   },
   RelicConfig_20164_Desc = {
-    Text = "Verilen her bir Hasar örneği için, en fazla 5 yığına kadar [Arg1] Geçici <PowerIconKeywords:STR> kazan.\nYığın sınırına ulaşıldığında, [Arg1] <PowerIconKeywords:STR> kazan."
+    Text = "Verilen her Aktif veya Dokunaç Hasarı örneği için 5 yığına kadar [Arg1] Geçici <PowerIconKeywords:STR> kazan. Yığın sınırına ulaşıldığında [Arg1] <PowerIconKeywords:STR> kazan."
   },
   RelicConfig_20164_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Uykusuz\">"
@@ -3038,7 +3092,7 @@ local Text_RelicConfig = readonly({
     Text = "Bu eşyayı almak Ölüm Direncini ikiye katlar. Hasar verdikten sonra, hedefe Hasarın %50’sine eşit <BleedingIconKeywords:Kan Akıtma> uygular. Ölüm Direnci her tetiklendiğinde, tüm düşmanlar anında 1 kez Kan Akıtma tetikler."
   },
   RelicConfig_20177_Desc = {
-    Text = "Bu eşyayı almak Ölüm Direncini ikiye katlar. Hasar verdikten sonra, hedefe Hasarın %50’sine eşit <BleedingIconKeywords:Kan Akıtma> uygular. Ölüm Direnci her tetiklendiğinde, tüm düşmanlar anında 1 kez Kan Akıtma tetikler."
+    Text = "Bu eşyayı ölümden sonra almak Direnci ikiye katlar. Aktif veya Dokunaç Hasarı verdikten sonra, verilen Hasarın %50'sine eşit miktarda <BleedingIconKeywords:Kanama> uygula. Direnç her tetiklendiğinde, tüm düşmanlar anında 1 kez Kanama tetikler."
   },
   RelicConfig_20177_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Canlanma\">"
@@ -3077,10 +3131,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Krono Sarkaç \"Geri Tepme\">"
   },
   RelicConfig_23689_BattleDesc = {
-    Text = "Alındığında tüm Uyananlara 30 Aliemus verir. Her Yüceltim salınımı Sayacı 1 artırır. Çeteyi saldıktan sonra, [Arg1] Geçici Alarm, [Arg2] Geçici <PowerIconKeywords:STR> kazanır ve tüm Uyananlar 6 Aliemus elde eder; bu işlem tüm Sayaç değerini tüketir ve her Sayaç puanı 1 ek kez etkili olur."
+    Text = "Alındığında tüm Uyandırıcılara 30 Aliemus kazandırır. Taşkınlık her salındığında Sayım 1 puan artar. Müfreze salındıktan sonra [Arg1] Geçici Alarm ve [Arg2] Geçici <PowerIconKeywords:GÜÇ> kazanılır, tüm Uyandırıcılar 6 Aliemus kazanır; tüm Sayım tüketilir ve her Sayım puanı 1 ek kez etkili olur."
   },
   RelicConfig_23689_Desc = {
-    Text = "Alındığında tüm Uyananlara 30 Aliemus verir. Her Yüceltim salınımı Sayacı 1 artırır. Çeteyi saldıktan sonra, [Arg1] Geçici Alarm, [Arg2] Geçici <PowerIconKeywords:STR> kazanır ve tüm Uyananlar 6 Aliemus elde eder; bu işlem tüm Sayaç değerini tüketir ve her Sayaç puanı 1 ek kez etkili olur."
+    Text = "Alındığında tüm Uyandırıcılara 30 Aliemus kazandırır. Taşkınlık her salındığında Sayım 1 puan artar. Müfreze salındıktan sonra [Arg1] Geçici Alarm ve [Arg2] Geçici <PowerIconKeywords:GÜÇ> kazanılır, tüm Uyandırıcılar 6 Aliemus kazanır; tüm Sayım tüketilir ve her Sayım puanı 1 ek kez etkili olur."
   },
   RelicConfig_23689_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Yığılma\">"
@@ -3095,19 +3149,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Krono Sarkaç \"Aralık\">"
   },
   RelicConfig_23691_BattleDesc = {
-    Text = "Verilen her 5 Hasar örneği için [Arg1] HP yenile. Kaybedilen her HP için Dokunaç Hasarı +[Arg2]. [Arg3] HP'den fazla kaybedilirse, tüm Dokunaçları bir kez tetikle."
+    Text = "Verilen her 5 Aktif veya Dokunaç Hasarı için [Arg1] Can yenile. Kaybedilen her Can puanı için Dokunaç Hasarı +[Arg2]. Kaybedilen Can Azami Can'ın %10'unu aşarsa tüm Dokunaçları bir kez tetikle."
   },
   RelicConfig_23691_Desc = {
-    Text = "Her 5 isabet için [Arg1] HP yenile. Kaybedilen her HP için Dokunaç Hasarı +[Arg2]. HP kaybı Maksimum HP'nin %10'unu aşarsa, tüm Dokunaçları bir kez tetikle."
+    Text = "Verilen her 5 Aktif veya Dokunaç Hasarı için [Arg1] Can yenile. Kaybedilen her Can puanı için Dokunaç Hasarı +[Arg2]. Kaybedilen Can Azami Can'ın %10'unu aşarsa tüm Dokunaçları bir kez tetikle."
   },
   RelicConfig_23691_Name = {
     Text = "<OrangeQuality:Krono Sarkaç\"Gelgit\">"
   },
   RelicConfig_35135_BattleDesc = {
-    Text = "Verilen her Hasar örneği için, en fazla tur başına 12 tetiklenmeyle, [Arg1] Geçici <PowerIconKeywords:GÜÇ> ve [Arg2] Geçici Dokunaç Hasarı kazan. Tek bir turda 4 Hasar örneği verilirse, tüm düşmanlara 1 yığın Savunmasız uygula ve [Arg3] Karakter Kalkanı kazan. Aynı turda 8 Hasar örneği verilirse, tüm düşmanlara 1 yığın Zayıflık uygula ve [Arg3] CP yenile."
+    Text = "Verilen her Aktif veya Dokunaç Hasarı için [Arg1] Geçici <PowerIconKeywords:GÜÇ> ve [Arg2] Geçici Dokunaç Hasarı kazan, tur başına en fazla 12 tetikleme. Tek bir turda 4 kez Hasar verilirse tüm düşmanlara 1 yığın Savunmasız uygula ve [Arg3] Kalkan kazan. Aynı turda 8 kez Hasar verilirse tüm düşmanlara 1 yığın Zayıflık uygula ve [Arg3] Can yenile."
   },
   RelicConfig_35135_Desc = {
-    Text = "Verilen her Hasar örneği için, en fazla tur başına 12 tetiklenmeyle, [Arg1] Geçici <PowerIconKeywords:GÜÇ> ve [Arg2] Geçici Dokunaç Hasarı kazan. Tek bir turda 4 Hasar örneği verilirse, tüm düşmanlara 1 yığın Savunmasız uygula ve [Arg3] Karakter Kalkanı kazan. Aynı turda 8 Hasar örneği verilirse, tüm düşmanlara 1 yığın Zayıflık uygula ve [Arg3] CP yenile."
+    Text = "Verilen her Aktif veya Dokunaç Hasarı için [Arg1] Geçici <PowerIconKeywords:GÜÇ> ve [Arg2] Geçici Dokunaç Hasarı kazan, tur başına en fazla 12 tetikleme. Tek bir turda 4 kez Hasar verilirse tüm düşmanlara 1 yığın Savunmasız uygula ve [Arg3] Kalkan kazan. Aynı turda 8 kez Hasar verilirse tüm düşmanlara 1 yığın Zayıflık uygula ve [Arg3] Can yenile."
   },
   RelicConfig_35135_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Trans\">"
@@ -3140,10 +3194,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Krono Sarkaç \"Çoğalma\">"
   },
   RelicConfig_35139_BattleDesc = {
-    Text = "Alındığında, takımın Hasar Güçlendirmesini %30 artır. Verilen her 4. Hasar örneği bir Kritik Vuruş olur ve Krit. Hasar %50 artar. Vuruş bir öldürmeyle sonuçlanırsa, 5 Kara Mühür kazan."
+    Text = "Alındığında takımın Hasar Güçlendirmesini %30 artırır. Verilen her 4. Aktif veya Dokunaç Hasarı Kritik Vuruş olur ve Kritik Hasar +%50 artar. Bu vuruş bir öldürmeyle sonuçlanırsa 5 Kara Mühür kazan."
   },
   RelicConfig_35139_Desc = {
-    Text = "Alındığında, takımın Hasar Güçlendirmesini %30 artır. Verilen her 4. Hasar örneği bir Kritik Vuruş olur ve Krit. Hasar %50 artar. Vuruş bir öldürmeyle sonuçlanırsa, 5 Kara Mühür kazan."
+    Text = "Alındığında takımın Hasar Güçlendirmesini %30 artırır. Verilen her 4. Aktif veya Dokunaç Hasarı Kritik Vuruş olur ve Kritik Hasar +%50 artar. Bu vuruş bir öldürmeyle sonuçlanırsa 5 Kara Mühür kazan."
   },
   RelicConfig_35139_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Son\">"
@@ -3167,10 +3221,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Krono Sarkaç \"Uykusuz\">"
   },
   RelicConfig_39302_BattleDesc = {
-    Text = "Verilen her 4 Hasar örneği için, tur başına en fazla 3 kez, Çekme Desteğine 1 <DerivativeCardKeywords_4:\"Kavrayış\"> Karıştır. Bir Yüce Güçten sonra, Çekme Desteğindeki tüm <DerivativeCardKeywords_4:\"Kavrayış\"> kartlarını oyna ve tüket."
+    Text = "Her 4 vuruşta Çekme Destesine 1 <DerivativeCardKeywords_4:\"Kavrayış\"> karıştır, tur başına en fazla 3 kez. Bir Taşkınlık sonrasında Çekme Destesindeki tüm <DerivativeCardKeywords_4:\"Kavrayış\"> kartlarını oyna ve Tüket."
   },
   RelicConfig_39302_Desc = {
-    Text = "Verilen her 4 Hasar örneği için, tur başına en fazla 3 kez, Çekme Desteğine 1 <DerivativeCardKeywords_4:\"Kavrayış\"> Karıştır. Bir Yüce Güçten sonra, Çekme Desteğindeki tüm <DerivativeCardKeywords_4:\"Kavrayış\"> kartlarını oyna ve tüket."
+    Text = "Her 4 vuruşta Çekme Destesine 1 <DerivativeCardKeywords_4:\"Kavrayış\"> karıştır, tur başına en fazla 3 kez. Bir Taşkınlık sonrasında Çekme Destesindeki tüm <DerivativeCardKeywords_4:\"Kavrayış\"> kartlarını oyna ve Tüket."
   },
   RelicConfig_39302_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Düş\">"
@@ -3281,10 +3335,10 @@ local Text_RelicConfig = readonly({
     Text = "Açgözlüler başkalarını birer nesne gibi görür, başkalarının ıstırabından haz devşirir."
   },
   RelicConfig_44608_BattleDesc = {
-    Text = "Alındığında, Kalıcı olarak [Arg1] <PowerIconKeywords:Kaba Güç> kaybedersin. Ne zaman Hasar verirsen, her seferinde [Arg2] CP iyileşirsin; tur başına en fazla 6 kez tetiklenir."
+    Text = "Alındığında kalıcı olarak [Arg1] <ExhaustionIconKeywords:GÜÇ> kaybettirir. Hasar verdiğinde [Arg2] Can iyileştir, tur başına en fazla 6 kez tetiklenir."
   },
   RelicConfig_44608_Desc = {
-    Text = "Alındığında, Kalıcı olarak [Arg1] <PowerIconKeywords:Kaba Güç> kaybedersin. Ne zaman Hasar verirsen, her seferinde [Arg2] CP iyileşirsin; tur başına en fazla 6 kez tetiklenir."
+    Text = "Alındığında kalıcı olarak [Arg1] <ExhaustionIconKeywords:GÜÇ> kaybettirir. Hasar verdiğinde [Arg2] Can iyileştir, tur başına en fazla 6 kez tetiklenir."
   },
   RelicConfig_44608_Name = {
     Text = "<RedQuality:Günahkâr· Yedi Solungaçlı Öpücük>"
@@ -3401,10 +3455,10 @@ local Text_RelicConfig = readonly({
     Text = "Tüm arzular terk edildi."
   },
   RelicConfig_44664_BattleDesc = {
-    Text = "Alındıktan sonra kalıcı olarak [Arg1] <PowerIconKeywords:STR> elde et. Hasar verildiğinde her seferinde [Arg2] CP iyileş; tur başına en fazla 6 kez tetiklenir."
+    Text = "Alındıktan sonra kalıcı olarak [Arg1] <PowerIconKeywords:GÜÇ> kazanılır. Aktif veya Dokunaç Hasarı verildiğinde [Arg2] Can iyileştir, tur başına en fazla 6 kez tetiklenir."
   },
   RelicConfig_44664_Desc = {
-    Text = "Alındıktan sonra kalıcı olarak [Arg1] <PowerIconKeywords:STR> elde et. Hasar verildiğinde her seferinde [Arg2] CP iyileş; tur başına en fazla 6 kez tetiklenir."
+    Text = "Alındıktan sonra kalıcı olarak [Arg1] <PowerIconKeywords:GÜÇ> kazanılır. Aktif veya Dokunaç Hasarı verildiğinde [Arg2] Can iyileştir, tur başına en fazla 6 kez tetiklenir."
   },
   RelicConfig_44664_Name = {
     Text = "<OrangeQuality:Kutsanmış· Yedi Solungaçlı Öpücük>"
@@ -3464,10 +3518,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Krono Sarkaç \"Denge\">"
   },
   RelicConfig_50489_BattleDesc = {
-    Text = "Krit. Oranı ve Krit. Hasar %100 artar. Verilen her bir Hasar örneği için, tüm Uyananların Krit. Oranı ve Krit. Hasarı %10 azalır, azalma en fazla %50’ye kadar çıkabilir. Verilen her bir Hasar örneği için, bu tur uygulanan Zehir ve Sayaç Hasarı %10 artar, artış en fazla %50’ye kadar çıkabilir."
+    Text = "Kritik Oranı ve Kritik Hasar +%100. Bu tur verilen her Aktif veya Dokunaç Hasarı için tüm Uyandırıcıların Kritik Oranı ve Kritik Hasarı -%10 azalır, verilen Zehir ve Karşı Saldırı Hasarı +%10 artar (en fazla 5 yığın)."
   },
   RelicConfig_50489_Desc = {
-    Text = "Krit. Oran ve Krit. Hasar +%100. Bu tur verilen her bir Hasar/Dokunaç Hasarı örneği için, tüm Uyananların Krit. Oranı ve Krit. Hasarı %10 azalır, en fazla %50’ye kadar. Zehir ve Sayaç hasarı +%10, en fazla %50’ye kadar."
+    Text = "Kritik Oranı ve Kritik Hasar +%100. Bu tur verilen her Aktif veya Dokunaç Hasarı için tüm Uyandırıcıların Kritik Oranı ve Kritik Hasarı -%10 azalır, verilen Zehir ve Karşı Saldırı Hasarı +%10 artar (en fazla 5 yığın)."
   },
   RelicConfig_50489_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Kabaran\">"
@@ -3482,7 +3536,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Krono Sarkaç \"Evrim\">"
   },
   RelicConfig_51687_BattleDesc = {
-    Text = "\"Darbe\" veya \"Savunma\" olmayan bir Komut Kartı oynadıktan sonra, eğer kart bir Türetilmiş Kart değilse, ilgili Uyanan 15 Aliemus kazanır; bu, Tur başına en fazla 5 kez tetiklenir. Her Turun ilk tetiklenişinde, oynanan kart ayrıca eline geri döner."
+    Text = "\"Saldırı\" veya \"Savunma\" olmayan bir Komut Kartı oynadıktan sonra, kart Türetilmiş Kart değilse, ilgili Uyandırıcı 15 Aliemus kazanır, tur başına en fazla 5 kez tetiklenir. Her turun ilk tetiklenmesinde, oynanan kart ayrıca eline geri döner."
   },
   RelicConfig_51687_Desc = {
     Text = "\"Saldırı\" veya \"Savunma\" olmayan bir Komut Kartı oynadıktan sonra, kart Türetilmiş Kart değilse, ilgili Uyandırıcı 15 Aliemus kazanır, tur başına en fazla 5 kez tetiklenir. Her turun ilk tetiklenmesinde, oynanan kart ayrıca eline geri döner."
@@ -3773,7 +3827,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Orkestra Şefi Batonu>"
   },
   RelicConfig_60723_StoryDesc = {
-    Text = "İncecik bir Orkestra Şefi Batonu, yine de bir levye’den daha büyük bir güç barındırır.\n\n Notaları yönetir, ruhu yönetir, kaderi yönetir."
+    Text = "İnce bir orkestra şefi batonuymuş gibi görünse de bir levyeden daha güçlü.\n\n Notaları yönetir, ruhu yönetir, kaderi yönetir."
   },
   RelicConfig_60724_BattleDesc = {
     Text = "Savaşın başında, \"Savunmasız\" Yakarışı ve \"Patlama\" Yakarışı ile bunların Gelişmiş sürümlerini elde et ve bir Kart üzerine yerleştirmek için bir Yakarış seç."
@@ -3887,7 +3941,7 @@ local Text_RelicConfig = readonly({
     Text = "[Arg1] Keşif Ekibi üyesiyle başla. Savaşın başında desteye 5 adet <DerivativeCardKeywords_73:Şüphe> karıştır."
   },
   RelicConfig_65376_Desc = {
-    Text = "[Arg1] Keşif Ekibi üyesiyle başla. Savaş başlangıcında, desteye 5 <DerivativeCardKeywords_73:Şüphe> karıştır."
+    Text = "[Arg1] Keşif Ekibi üyesiyle başla. Savaşın başında desteye 5 adet <DerivativeCardKeywords_73:Şüphe> karıştır."
   },
   RelicConfig_65376_Name = {
     Text = "<OrangeQuality:Keşif Ekibi>"
@@ -3905,7 +3959,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Kurtarma Madalyası: Platin>"
   },
   RelicConfig_65406_StoryDesc = {
-    Text = "Çabaların buna değdi; neredeyse tüm Keşif Ekibi’ni kurtardın. Hayatta kalanlar sana derin bir minnet duyuyor."
+    Text = "Çabaların buna değdi; araştırma ekibinin neredeyse tamamını kurtardın. Hayatta kalanlar sana derinden minnettar."
   },
   RelicConfig_65407_BattleDesc = {
     Text = "Tur başlangıcında [Arg1] <DerivativeCardKeywords_72:\"İnsanlığın Parıltısı\"> kazan.\n<D05EX_Relic:İnanılmaz bir mucize yarattın; felaketten sonra herkes hayatta kaldı ve sen büyük bir kahraman olarak selamlandın. Efsanen yakında tüm karlı dağda yayılacak.>"
@@ -3995,19 +4049,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Krono Sarkaç \"Hazine ε\">"
   },
   RelicConfig_66518_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tek numaralı turların başında bir Kalıntı Keşfet; en fazla 5 kez."
   },
   RelicConfig_66518_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tek numaralı turların başında bir Kalıntı Keşfet; en fazla 5 kez."
   },
   RelicConfig_66518_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Dilek β\">"
   },
   RelicConfig_66519_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tek numaralı turların başında bir Kalıntı Keşfet; en fazla 5 kez."
   },
   RelicConfig_66519_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tek numaralı turların başında bir Kalıntı Keşfet; en fazla 5 kez."
   },
   RelicConfig_66519_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Dilek α\">"
@@ -4097,82 +4151,82 @@ local Text_RelicConfig = readonly({
     Text = "Açgözlüler, hatalarını kalplerine oyar ve kendilerini geçmişlerinin kefaretine adarlar."
   },
   RelicConfig_67818_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67818_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67818_Name = {
     Text = "<OrangeQuality:\"Tüm Diyarların Kapısı ε\">"
   },
   RelicConfig_67819_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67819_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67819_Name = {
     Text = "<OrangeQuality:\"Tüm Diyarların Kapısı ζ\">"
   },
   RelicConfig_67820_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67820_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67820_Name = {
     Text = "<OrangeQuality:\"Tüm Diyarların Kapısı θ\">"
   },
   RelicConfig_67821_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67821_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67821_Name = {
     Text = "<OrangeQuality:\"Tüm Diyarların Kapısı γ\">"
   },
   RelicConfig_67822_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67822_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67822_Name = {
     Text = "<OrangeQuality:\"Tüm Diyarların Kapısı α\">"
   },
   RelicConfig_67823_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67823_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67823_Name = {
     Text = "<OrangeQuality:\"Tüm Diyarların Kapısıη\">"
   },
   RelicConfig_67824_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67824_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67824_Name = {
     Text = "<OrangeQuality:\"Tüm Diyarların Kapısıδ\">"
   },
   RelicConfig_67825_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67825_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67825_Name = {
     Text = "<OrangeQuality:\"Tüm Diyarların Kapısı β\">"
   },
   RelicConfig_67826_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67826_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "At battle start, Arithmetica Limit +1, Rouse all Awakeners. At turn start, randomly Discover a \"Relic\" or \"Support,\" up to 5 times."
   },
   RelicConfig_67826_Name = {
     Text = "<OrangeQuality:\"Tüm Diyarların Kapısı ι\">"
@@ -4253,28 +4307,28 @@ local Text_RelicConfig = readonly({
     Text = "Geçitten dışarı adım atarak, Yalnızca Doğru Olan Yola ayak basar."
   },
   RelicConfig_69319_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tek numaralı turların başında bir Kalıntı Keşfet; en fazla 5 kez."
   },
   RelicConfig_69319_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tek numaralı turların başında bir Kalıntı Keşfet; en fazla 5 kez."
   },
   RelicConfig_69319_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Dilek ε\">"
   },
   RelicConfig_69320_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tek numaralı turların başında bir Kalıntı Keşfet; en fazla 5 kez."
   },
   RelicConfig_69320_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tek numaralı turların başında bir Kalıntı Keşfet; en fazla 5 kez."
   },
   RelicConfig_69320_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Dilek γ\">"
   },
   RelicConfig_69321_BattleDesc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tek numaralı turların başında bir Kalıntı Keşfet; en fazla 5 kez."
   },
   RelicConfig_69321_Desc = {
-    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tur başında rastgele bir \"Kalıntı\" veya \"Destek\" Keşfet; en fazla 5 kez."
+    Text = "Savaşın başında Arithmetica Sınırı +1, tüm Uyananları Uyandır. Tek numaralı turların başında bir Kalıntı Keşfet; en fazla 5 kez."
   },
   RelicConfig_69321_Name = {
     Text = "<OrangeQuality:Krono Sarkaç \"Dilek δ\">"
@@ -4319,7 +4373,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:Prototip Batarya>"
   },
   RelicConfig_70701_StoryDesc = {
-    Text = "Taşınabilir Umut"
+    Text = "Taşınabilir Umut."
   },
   RelicConfig_70702_BattleDesc = {
     Text = "\"Exalt\" serbest bırakıldıktan sonra, [Arg1] Geçici <PowerIconKeywords:STR> kazan."
@@ -4346,10 +4400,10 @@ local Text_RelicConfig = readonly({
     Text = "Canlı dokuyu kesmeye uygun değil."
   },
   RelicConfig_70704_BattleDesc = {
-    Text = "Keyflare Uyanışı kullanarak tüm düşmanlara [Arg1] <IntoxicationIconKeywords:Zehir> uygula ve [Arg2] Keyflare kazan."
+    Text = "Use Keyflare Rouse to inflict [Arg1] <IntoxicationIconKeywords:Poison> on all enemies and gain [Arg2] Keyflare."
   },
   RelicConfig_70704_Desc = {
-    Text = "Keyflare Uyanışı kullanarak tüm düşmanlara [Arg1] <IntoxicationIconKeywords:Zehir> uygula ve [Arg2] Keyflare kazan."
+    Text = "Use Keyflare Rouse to inflict [Arg1] <IntoxicationIconKeywords:Poison> on all enemies and gain [Arg2] Keyflare."
   },
   RelicConfig_70704_Name = {
     Text = "<OrangeQuality:Şüpheli Merhem+>"
@@ -4370,10 +4424,10 @@ local Text_RelicConfig = readonly({
     Text = "O bir iblis değil, ama gerçekten de ölümlü âlemin ötesinden gelen fısıltıları taşır."
   },
   RelicConfig_70706_BattleDesc = {
-    Text = "<EmbryoFusionIconKeywords:Embriyo Füzyonu> Otomatik kazanç +[Arg1]%"
+    Text = "<EmbryoFusionIconKeywords:Embryo Fusion> Automatic gain +[Arg1]%."
   },
   RelicConfig_70706_Desc = {
-    Text = "<EmbryoFusionIconKeywords:Embriyo Füzyonu> Otomatik kazanç +[Arg1]%"
+    Text = "<EmbryoFusionIconKeywords:Embryo Fusion> Automatic gain +[Arg1]%."
   },
   RelicConfig_70706_Name = {
     Text = "<WhiteQuality:Veba Raporu>"
@@ -4511,7 +4565,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Prototip Batarya+>"
   },
   RelicConfig_70719_StoryDesc = {
-    Text = "Taşınabilir Umut"
+    Text = "Taşınabilir Umut."
   },
   RelicConfig_70720_BattleDesc = {
     Text = "Tur başında, HP %25’in altındaysa, [Arg1] Geçici <PowerIconKeywords:Güç> kazan."
@@ -4535,7 +4589,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:Diferansiyel Motor>"
   },
   RelicConfig_70721_StoryDesc = {
-    Text = "“Tarihi değiştirdi.”"
+    Text = "\"Tarihi değiştirdi.\""
   },
   RelicConfig_70722_BattleDesc = {
     Text = "Keyflare Uyanışı kullan ve [Arg1] <PowerIconKeywords:GÜÇ> ile [Arg2] Keyflare kazan."
@@ -4562,10 +4616,10 @@ local Text_RelicConfig = readonly({
     Text = "Kaderin akışı."
   },
   RelicConfig_70724_BattleDesc = {
-    Text = "Savaş başladığında [Arg1] <PowerIconKeywords:STR> elde et."
+    Text = "At battle start, gain [Arg1] <PowerIconKeywords:STR>."
   },
   RelicConfig_70724_Desc = {
-    Text = "Savaş başladığında [Arg1] <PowerIconKeywords:STR> elde et."
+    Text = "At battle start, gain [Arg1] <PowerIconKeywords:STR>."
   },
   RelicConfig_70724_Name = {
     Text = "<OrangeQuality:Kızıl Broş+>"
@@ -4574,10 +4628,10 @@ local Text_RelicConfig = readonly({
     Text = "Taze kırmızının bir izi sızıyor."
   },
   RelicConfig_70725_BattleDesc = {
-    Text = "Savaş başladıktan sonra, tüm düşmanlara [Arg1] yığın <WeaknessIconKeywords:Zayıflık> uygula; Reis Savaşlarında Etki iki katına çıkar. Tüm Uyandıranların Temel Hasarı +[Arg2]%."
+    Text = "Savaş başladıktan sonra, tüm düşmanlara [Arg1] <plural value=\"[Arg1]\" singular=\"yığın\" plural=\"yığın\"> <WeaknessIconKeywords:Zayıflık> uygula; Reis Savaşlarında Etki iki katına çıkar. Tüm Uyandıranların Temel Hasarı +[Arg2]%."
   },
   RelicConfig_70725_Desc = {
-    Text = "Savaş başladıktan sonra, tüm düşmanlara [Arg1] yığın <WeaknessIconKeywords:Zayıflık> uygula; Reis Savaşlarında Etki iki katına çıkar. Tüm Uyandıranların Temel Hasarı +[Arg2]%."
+    Text = "Savaş başladıktan sonra, tüm düşmanlara [Arg1] <plural value=\"[Arg1]\" singular=\"yığın\" plural=\"yığın\"> <WeaknessIconKeywords:Zayıflık> uygula; Reis Savaşlarında Etki iki katına çıkar. Tüm Uyandıranların Temel Hasarı +[Arg2]%."
   },
   RelicConfig_70725_Name = {
     Text = "<OrangeQuality:Kötücül Çocuk+>"
@@ -4595,7 +4649,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:Süpertelli Cep Saati>"
   },
   RelicConfig_70726_StoryDesc = {
-    Text = "“Ah hayır, cep saati durdu.”"
+    Text = "\"Ah hayır, cep saati durdu.\""
   },
   RelicConfig_70727_BattleDesc = {
     Text = "Tur sonunda [Heal:Arg1] HP yenile."
@@ -4622,10 +4676,10 @@ local Text_RelicConfig = readonly({
     Text = "Dikkat et, dikenine batma."
   },
   RelicConfig_70730_BattleDesc = {
-    Text = "Savaş başladığında [Arg1] <PowerIconKeywords:STR> elde et."
+    Text = "At battle start, gain [Arg1] <PowerIconKeywords:STR>."
   },
   RelicConfig_70730_Desc = {
-    Text = "Savaş başladığında [Arg1] <PowerIconKeywords:STR> elde et."
+    Text = "At battle start, gain [Arg1] <PowerIconKeywords:STR>."
   },
   RelicConfig_70730_Name = {
     Text = "<WhiteQuality:Kızıl Broş>"
@@ -4634,10 +4688,10 @@ local Text_RelicConfig = readonly({
     Text = "Taze kırmızının bir izi sızıyor."
   },
   RelicConfig_70731_BattleDesc = {
-    Text = "Bir düşman tarafından saldırıya uğrandığında, ona [Arg1] Sabit Hasar ver. Bu hasar %[Arg2] <RetaliateIconKeywords:Karşı Atak> bonusundan yararlanır. Her düşman bu efekti tur başına en fazla 1 kez tetikleyebilir."
+    Text = "Bir düşman tarafından saldırıya uğrandığında, ona [Arg1] <FixedDamage:Sabit Hasar> ver. Bu hasar %[Arg2] <RetaliateIconKeywords:Karşı Atak> bonusundan yararlanır. Her düşman bu efekti tur başına en fazla 1 kez tetikleyebilir."
   },
   RelicConfig_70731_Desc = {
-    Text = "Bir düşman tarafından saldırıya uğrandığında, takımın Maksimum canının [Arg3]%'sine eşit Sabit Hasar ver. Bu hasar %[Arg2] <RetaliateIconKeywords:Karşı Atak> bonusundan yararlanır. Her düşman bu efekti tur başına en fazla 1 kez tetikleyebilir."
+    Text = "Bir düşman tarafından saldırıya uğrandığında, takımın Maksimum canının [Arg3]%'sine eşit <FixedDamage:Sabit Hasar> ver. Bu hasar %[Arg2] <RetaliateIconKeywords:Karşı Atak> bonusundan yararlanır. Her düşman bu efekti tur başına en fazla 1 kez tetikleyebilir."
   },
   RelicConfig_70731_Name = {
     Text = "<OrangeQuality:Ritüel Hançeri+>"
@@ -4658,10 +4712,10 @@ local Text_RelicConfig = readonly({
     Text = "Ölçülebilir bir zaman dilimi."
   },
   RelicConfig_70733_BattleDesc = {
-    Text = "<EmbryoFusionIconKeywords:Embriyo Füzyonu> Otomatik kazanç +[Arg1]%"
+    Text = "<EmbryoFusionIconKeywords:Embryo Fusion> Automatic gain +[Arg1]%."
   },
   RelicConfig_70733_Desc = {
-    Text = "<EmbryoFusionIconKeywords:Embriyo Füzyonu> Otomatik kazanç +[Arg1]%"
+    Text = "<EmbryoFusionIconKeywords:Embryo Fusion> Automatic gain +[Arg1]%."
   },
   RelicConfig_70733_Name = {
     Text = "<OrangeQuality:Veba Raporu+>"
@@ -4715,7 +4769,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:Gizemli Eldivenler>"
   },
   RelicConfig_70737_StoryDesc = {
-    Text = "“Korkma, bu sadece bir düş.”"
+    Text = "\"Korkma, bu sadece bir düş.\""
   },
   RelicConfig_70738_BattleDesc = {
     Text = "Tur sonunda [Heal:Arg1] HP yenile."
@@ -4766,10 +4820,10 @@ local Text_RelicConfig = readonly({
     Text = "Seğirme de bir tür Canlılıktır."
   },
   RelicConfig_70742_BattleDesc = {
-    Text = "Savaş başında, Dokunaç Sınırı +[Arg1], [Arg2] Dokunaç kazan."
+    Text = "Savaş başında, Dokunaç Sınırı +[Arg1], [Arg2] <plural value=\"[Arg2]\" singular=\"Dokunaç\" plural=\"Dokunaç\"> kazan."
   },
   RelicConfig_70742_Desc = {
-    Text = "Savaş başında, Dokunaç Sınırı +[Arg1], [Arg2] Dokunaç kazan."
+    Text = "Savaş başında, Dokunaç Sınırı +[Arg1], [Arg2] <plural value=\"[Arg2]\" singular=\"Dokunaç\" plural=\"Dokunaç\"> kazan."
   },
   RelicConfig_70742_Name = {
     Text = "<WhiteQuality:Deniz İlahisi>"
@@ -4802,10 +4856,10 @@ local Text_RelicConfig = readonly({
     Text = "Sesi rüzgâra karışıp soldu."
   },
   RelicConfig_70745_BattleDesc = {
-    Text = "Savaşın başında [Arg1] <RetaliateIconKeywords:Counter> elde et. Reis Savaşlarında etkiler iki katına çıkar."
+    Text = "Gain [Arg1] <RetaliateIconKeywords:Counter> at the start of battle. Effects are doubled in Boss Battles."
   },
   RelicConfig_70745_Desc = {
-    Text = "Savaşın başında [Arg1] <RetaliateIconKeywords:Counter> elde et. Reis Savaşlarında etkiler iki katına çıkar."
+    Text = "Gain [Arg1] <RetaliateIconKeywords:Counter> at the start of battle. Effects are doubled in Boss Battles."
   },
   RelicConfig_70745_Name = {
     Text = "<OrangeQuality:Isırgan Yeleği+>"
@@ -4835,7 +4889,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Gizemli Eldivenler+>"
   },
   RelicConfig_70747_StoryDesc = {
-    Text = "“Korkma, bu sadece bir düş.”"
+    Text = "\"Korkma, bu sadece bir düş.\""
   },
   RelicConfig_70748_BattleDesc = {
     Text = "Keyflare Uyanışı kullandıktan sonra [Arg1] Karakter Kalkanı ve [Arg2] Keyflare kazan."
@@ -4922,10 +4976,10 @@ local Text_RelicConfig = readonly({
     Text = "Bir, İki, Üç, Dört, Beş."
   },
   RelicConfig_70755_BattleDesc = {
-    Text = "Her Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:STR> kazan, tur başına en fazla 15 kez."
+    Text = "Aktif Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:GÜÇ> kazan, tur başına en fazla 15 kez."
   },
   RelicConfig_70755_Desc = {
-    Text = "Her Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:STR> kazan, tur başına en fazla 15 kez."
+    Text = "Aktif Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:GÜÇ> kazan, tur başına en fazla 15 kez."
   },
   RelicConfig_70755_Name = {
     Text = "<OrangeQuality:Telkâri Akik+>"
@@ -4946,10 +5000,10 @@ local Text_RelicConfig = readonly({
     Text = "Mythag Üniversitesi tarafından Müfettişlere dağıtılan rozetler. Yalnızca taşıyanın kimliğini simgelemekle kalmaz, aynı zamanda uzaktan iletişim aracı olarak da hizmet ederler."
   },
   RelicConfig_70757_BattleDesc = {
-    Text = "Azgın Dalgalar duruşunu kullanarak tüm Dokunaç Saldırılarını düşmanlar üzerinde anında [Arg1] kez etkinleştir; 3 turluk bekleme süresi."
+    Text = "Azgın Dalgalar duruşunu kullanarak tüm Dokunaç Saldırılarını düşmanlar üzerinde anında [Arg1] <plural value=\"[Arg1]\" singular=\"kez\" plural=\"kez\"> etkinleştir; 3 turluk bekleme süresi."
   },
   RelicConfig_70757_Desc = {
-    Text = "Azgın Dalgalar duruşunu kullanarak tüm Dokunaç Saldırılarını düşmanlar üzerinde anında [Arg1] kez etkinleştir; 3 turluk bekleme süresi."
+    Text = "Azgın Dalgalar duruşunu kullanarak tüm Dokunaç Saldırılarını düşmanlar üzerinde anında [Arg1] <plural value=\"[Arg1]\" singular=\"kez\" plural=\"kez\"> etkinleştir; 3 turluk bekleme süresi."
   },
   RelicConfig_70757_Name = {
     Text = "<WhiteQuality:Lemuria'nın Hazzı>"
@@ -4970,10 +5024,10 @@ local Text_RelicConfig = readonly({
     Text = "Kaderin Sonu"
   },
   RelicConfig_70759_BattleDesc = {
-    Text = "Savaş başladıktan sonra, tüm düşmanlara [Arg1] yığın <WeaknessIconKeywords:Zayıflık> uygula; Reis Savaşlarında Etki iki katına çıkar. Tüm Uyandıranların Temel Hasarı +[Arg2]%."
+    Text = "Savaş başladıktan sonra, tüm düşmanlara [Arg1] <plural value=\"[Arg1]\" singular=\"yığın\" plural=\"yığın\"> <WeaknessIconKeywords:Zayıflık> uygula; Reis Savaşlarında Etki iki katına çıkar. Tüm Uyandıranların Temel Hasarı +[Arg2]%."
   },
   RelicConfig_70759_Desc = {
-    Text = "Savaş başladıktan sonra, tüm düşmanlara [Arg1] yığın <WeaknessIconKeywords:Zayıflık> uygula; Reis Savaşlarında Etki iki katına çıkar. Tüm Uyandıranların Temel Hasarı +[Arg2]%."
+    Text = "Savaş başladıktan sonra, tüm düşmanlara [Arg1] <plural value=\"[Arg1]\" singular=\"yığın\" plural=\"yığın\"> <WeaknessIconKeywords:Zayıflık> uygula; Reis Savaşlarında Etki iki katına çıkar. Tüm Uyandıranların Temel Hasarı +[Arg2]%."
   },
   RelicConfig_70759_Name = {
     Text = "<WhiteQuality:Kötücül Çocuk>"
@@ -4982,10 +5036,10 @@ local Text_RelicConfig = readonly({
     Text = "Saf kötülükten doğdu, her ne kadar bu kendi iradesi olmasa da."
   },
   RelicConfig_70760_BattleDesc = {
-    Text = "Savaşın başında tüm düşmanlara [Arg1] <IntoxicationIconKeywords:Zehir> uygula; Reis Savaşlarında bu etki iki katına çıkar."
+    Text = "At battle start, inflict [Arg1] <IntoxicationIconKeywords:Poison> to all enemies; the effect is doubled in Boss Battles."
   },
   RelicConfig_70760_Desc = {
-    Text = "Savaşın başında tüm düşmanlara [Arg1] <IntoxicationIconKeywords:Zehir> uygula; Reis Savaşlarında bu etki iki katına çıkar."
+    Text = "At battle start, inflict [Arg1] <IntoxicationIconKeywords:Poison> to all enemies; the effect is doubled in Boss Battles."
   },
   RelicConfig_70760_Name = {
     Text = "<WhiteQuality:Nörotoksin>"
@@ -5015,7 +5069,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Diferansiyel Motor+>"
   },
   RelicConfig_70762_StoryDesc = {
-    Text = "“Tarihi değiştirdi.”"
+    Text = "\"Tarihi değiştirdi.\""
   },
   RelicConfig_70763_BattleDesc = {
     Text = "\"Exalt\" serbest bırakıldıktan sonra, [Arg1] Geçici <PowerIconKeywords:STR> kazan."
@@ -5030,10 +5084,10 @@ local Text_RelicConfig = readonly({
     Text = "Kalın ve sağlam bir kilit, anahtar olmadan açılması güç.\nElbette, usta bir hırsız için bunun hiçbir önemi yok."
   },
   RelicConfig_70764_BattleDesc = {
-    Text = "Bir düşman tarafından saldırıya uğrandığında, ona [Arg1] Sabit Hasar ver. Bu hasar %[Arg2] <RetaliateIconKeywords:Karşı Atak> bonusundan yararlanır. Her düşman bu efekti tur başına en fazla 1 kez tetikleyebilir."
+    Text = "Bir düşman tarafından saldırıya uğrandığında, ona [Arg1] <FixedDamage:Sabit Hasar> ver. Bu hasar %[Arg2] <RetaliateIconKeywords:Karşı Atak> bonusundan yararlanır. Her düşman bu efekti tur başına en fazla 1 kez tetikleyebilir."
   },
   RelicConfig_70764_Desc = {
-    Text = "Bir düşman tarafından saldırıya uğrandığında, takımın Maksimum canının [Arg3]%'sine eşit Sabit Hasar ver. Bu hasar %[Arg2] <RetaliateIconKeywords:Karşı Atak> bonusundan yararlanır. Her düşman bu efekti tur başına en fazla 1 kez tetikleyebilir."
+    Text = "Bir düşman tarafından saldırıya uğrandığında, takımın Maksimum canının [Arg3]%'sine eşit <FixedDamage:Sabit Hasar> ver. Bu hasar %[Arg2] <RetaliateIconKeywords:Karşı Atak> bonusundan yararlanır. Her düşman bu efekti tur başına en fazla 1 kez tetikleyebilir."
   },
   RelicConfig_70764_Name = {
     Text = "<WhiteQuality:Ritüel Hançeri>"
@@ -5042,10 +5096,10 @@ local Text_RelicConfig = readonly({
     Text = "Eğri bıçaklı bir hançer; genellikle kurban ayinlerinde kullanılır."
   },
   RelicConfig_70765_BattleDesc = {
-    Text = "Her Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:STR> kazan, tur başına en fazla 15 kez."
+    Text = "Aktif Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:GÜÇ> kazan, tur başına en fazla 15 kez."
   },
   RelicConfig_70765_Desc = {
-    Text = "Her Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:STR> kazan, tur başına en fazla 15 kez."
+    Text = "Aktif Hasar verildiğinde [Arg1] Geçici <PowerIconKeywords:GÜÇ> kazan, tur başına en fazla 15 kez."
   },
   RelicConfig_70765_Name = {
     Text = "<WhiteQuality:Telkâri Akik>"
@@ -5138,10 +5192,10 @@ local Text_RelicConfig = readonly({
     Text = "Mythag Üniversitesi'nin arması işlenmiş deri bir cüzdan.\nArtık bomboş, içinde hiçbir şey yok."
   },
   RelicConfig_70774_BattleDesc = {
-    Text = "Her turdaki ilk beş Saldırının Hasarını [Arg1]% artır."
+    Text = "Her tur verilen ilk beş Aktif veya Dokunaç Hasarını %[Arg1] artır."
   },
   RelicConfig_70774_Desc = {
-    Text = "Her turdaki ilk beş Saldırının Hasarını [Arg1]% artır."
+    Text = "Her tur verilen ilk beş Aktif veya Dokunaç Hasarını %[Arg1] artır."
   },
   RelicConfig_70774_Name = {
     Text = "<WhiteQuality:Görüş Düzeltici>"
@@ -5150,10 +5204,10 @@ local Text_RelicConfig = readonly({
     Text = "Bir zamanlar biri onun aracılığıyla Gerçek’i keşfetti."
   },
   RelicConfig_70776_BattleDesc = {
-    Text = "Savaşın başında [Arg1] <RetaliateIconKeywords:Counter> elde et. Reis Savaşlarında etkiler iki katına çıkar."
+    Text = "Gain [Arg1] <RetaliateIconKeywords:Counter> at the start of battle. Effects are doubled in Boss Battles."
   },
   RelicConfig_70776_Desc = {
-    Text = "Savaşın başında [Arg1] <RetaliateIconKeywords:Counter> elde et. Reis Savaşlarında etkiler iki katına çıkar."
+    Text = "Gain [Arg1] <RetaliateIconKeywords:Counter> at the start of battle. Effects are doubled in Boss Battles."
   },
   RelicConfig_70776_Name = {
     Text = "<WhiteQuality:Isırgan Yelek>"
@@ -5174,10 +5228,10 @@ local Text_RelicConfig = readonly({
     Text = "Tanrılara doğrudan bakma."
   },
   RelicConfig_70778_BattleDesc = {
-    Text = "Savaşın başında tüm düşmanlara [Arg1] <IntoxicationIconKeywords:Zehir> uygula; Reis Savaşlarında bu etki iki katına çıkar."
+    Text = "At battle start, inflict [Arg1] <IntoxicationIconKeywords:Poison> to all enemies; the effect is doubled in Boss Battles."
   },
   RelicConfig_70778_Desc = {
-    Text = "Savaşın başında tüm düşmanlara [Arg1] <IntoxicationIconKeywords:Zehir> uygula; Reis Savaşlarında bu etki iki katına çıkar."
+    Text = "At battle start, inflict [Arg1] <IntoxicationIconKeywords:Poison> to all enemies; the effect is doubled in Boss Battles."
   },
   RelicConfig_70778_Name = {
     Text = "<OrangeQuality:Nörotoksin+>"
@@ -5186,10 +5240,10 @@ local Text_RelicConfig = readonly({
     Text = "Çek, Arıt."
   },
   RelicConfig_70779_BattleDesc = {
-    Text = "Keyflare Uyanışı kullanarak tüm düşmanlara [Arg1] <IntoxicationIconKeywords:Zehir> uygula ve [Arg2] Keyflare kazan."
+    Text = "Use Keyflare Rouse to inflict [Arg1] <IntoxicationIconKeywords:Poison> on all enemies and gain [Arg2] Keyflare."
   },
   RelicConfig_70779_Desc = {
-    Text = "Keyflare Uyanışı kullanarak tüm düşmanlara [Arg1] <IntoxicationIconKeywords:Zehir> uygula ve [Arg2] Keyflare kazan."
+    Text = "Use Keyflare Rouse to inflict [Arg1] <IntoxicationIconKeywords:Poison> on all enemies and gain [Arg2] Keyflare."
   },
   RelicConfig_70779_Name = {
     Text = "<WhiteQuality:Şüpheli Merhem>"
@@ -5234,10 +5288,10 @@ local Text_RelicConfig = readonly({
     Text = "Otopsi doktoru, hayatını hiç güzel bir kadın görmeden, yalnızca kemik yığınları, iltihaplı sinirler, kaslar ve hastalıkların yol açtığı dokularla geçirir."
   },
   RelicConfig_70783_BattleDesc = {
-    Text = "Her turdaki ilk beş Saldırının Hasarını [Arg1]% artır."
+    Text = "Her tur verilen ilk beş Aktif veya Dokunaç Hasarını %[Arg1] artır."
   },
   RelicConfig_70783_Desc = {
-    Text = "Her turdaki ilk beş Saldırının Hasarını [Arg1]% artır."
+    Text = "Her tur verilen ilk beş Aktif veya Dokunaç Hasarını %[Arg1] artır."
   },
   RelicConfig_70783_Name = {
     Text = "<OrangeQuality:Görüş Düzeltici+>"
@@ -5330,10 +5384,10 @@ local Text_RelicConfig = readonly({
     Text = "Hem bir saat mağazasında hem de bir böcek müzesinde bulunmuş bir cep saati.\nTufan’dan beri üniversitenin koleksiyonuna dâhil edilmiştir."
   },
   RelicConfig_70791_BattleDesc = {
-    Text = "Savaş başında, Dokunaç Sınırı +[Arg1], [Arg2] Dokunaç kazan."
+    Text = "Savaş başında, Dokunaç Sınırı +[Arg1], [Arg2] <plural value=\"[Arg2]\" singular=\"Dokunaç\" plural=\"Dokunaç\"> kazan."
   },
   RelicConfig_70791_Desc = {
-    Text = "Savaş başında, Dokunaç Sınırı +[Arg1], [Arg2] Dokunaç kazan."
+    Text = "Savaş başında, Dokunaç Sınırı +[Arg1], [Arg2] <plural value=\"[Arg2]\" singular=\"Dokunaç\" plural=\"Dokunaç\"> kazan."
   },
   RelicConfig_70791_Name = {
     Text = "<OrangeQuality:Deniz İlahisi+>"
@@ -5375,7 +5429,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Süpertelli Cep Saati+>"
   },
   RelicConfig_70794_StoryDesc = {
-    Text = "“Ah hayır, cep saati durdu.”"
+    Text = "\"Ah hayır, cep saati durdu.\""
   },
   RelicConfig_70795_BattleDesc = {
     Text = "Türetilmemiş bir Komut Kartı oynandıktan sonra, Çekme Desteğine Arithmetica Maliyeti 2 azaltılmış o karttan [Arg1] adet geçici kopya karıştır. Bekleme süresi: 3 tur."
@@ -5414,10 +5468,10 @@ local Text_RelicConfig = readonly({
     Text = "Seğirme de bir tür Canlılıktır."
   },
   RelicConfig_70798_BattleDesc = {
-    Text = "Azgın Dalgalar duruşunu kullanarak tüm Dokunaç Saldırılarını düşmanlar üzerinde anında [Arg1] kez etkinleştir; 3 turluk bekleme süresi."
+    Text = "Azgın Dalgalar duruşunu kullanarak tüm Dokunaç Saldırılarını düşmanlar üzerinde anında [Arg1] <plural value=\"[Arg1]\" singular=\"kez\" plural=\"kez\"> etkinleştir; 3 turluk bekleme süresi."
   },
   RelicConfig_70798_Desc = {
-    Text = "Azgın Dalgalar duruşunu kullanarak tüm Dokunaç Saldırılarını düşmanlar üzerinde anında [Arg1] kez etkinleştir; 3 turluk bekleme süresi."
+    Text = "Azgın Dalgalar duruşunu kullanarak tüm Dokunaç Saldırılarını düşmanlar üzerinde anında [Arg1] <plural value=\"[Arg1]\" singular=\"kez\" plural=\"kez\"> etkinleştir; 3 turluk bekleme süresi."
   },
   RelicConfig_70798_Name = {
     Text = "<OrangeQuality:Lemuria'nın Hazzı+>"
@@ -5567,10 +5621,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Boyutsal Görüntü: Wanda>"
   },
   RelicConfig_71238_BattleDesc = {
-    Text = "Tur başında Agrippa [Arg1] Aliemus kazanır. \"Gönülsüz Sadaka\" bu tur için Agrippa’nın Arithmetica Maliyeti’ni ayrıca [Arg2] azaltır; tur başına en fazla bir kez etkili olur."
+    Text = "At turn start, Agrippa gains [Arg1] Aliemus. \"Reluctant Alms\" also reduces Agrippa's Arithmetica Cost by [Arg2] for this turn, taking effect a maximum of once per turn."
   },
   RelicConfig_71238_Desc = {
-    Text = "Tur başında Agrippa [Arg1] Aliemus kazanır. \"Gönülsüz Sadaka\" bu tur için Agrippa’nın Arithmetica Maliyeti’ni ayrıca [Arg2] azaltır; tur başına en fazla bir kez etkili olur."
+    Text = "At turn start, Agrippa gains [Arg1] Aliemus. \"Reluctant Alms\" also reduces Agrippa's Arithmetica Cost by [Arg2] for this turn, taking effect a maximum of once per turn."
   },
   RelicConfig_71238_Name = {
     Text = "<OrangeQuality:Boyutsal Görüntü: Agrippa>"
@@ -5711,10 +5765,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Boyutsal Görüntü: Faint>"
   },
   RelicConfig_71254_BattleDesc = {
-    Text = "Tur başında Tawil [Arg1] Aliemus kazanır. Bir turda Tawil’in [Arg2] Komut Kartı oynanırsa, ele 1 adet <DerivativeCardKeywords_67:<DerivativeCardKeywords_67:\"Gümüş Anahtar Şafağı\">> ekle. Bekleme süresi: [Arg3] tur."
+    Text = "Tur başında Tawil [Arg1] Aliemus kazanır. Bir turda Tawil’in [Arg2] Komut Kartı oynanırsa, ele 1 adet <DerivativeCardKeywords_67:«Gümüş Anahtar Şafağı»> ekle. Bekleme süresi: [Arg3] tur."
   },
   RelicConfig_71254_Desc = {
-    Text = "Tur başında Tawil [Arg1] Aliemus kazanır. Bir turda Tawil’in [Arg2] Komut Kartı oynanırsa, ele 1 adet <DerivativeCardKeywords_67:<DerivativeCardKeywords_67:\"Gümüş Anahtar Şafağı\">> ekle. Bekleme süresi: [Arg3] tur."
+    Text = "Tur başında Tawil [Arg1] Aliemus kazanır. Bir turda Tawil’in [Arg2] Komut Kartı oynanırsa, ele 1 adet <DerivativeCardKeywords_67:«Gümüş Anahtar Şafağı»> ekle. Bekleme süresi: [Arg3] tur."
   },
   RelicConfig_71254_Name = {
     Text = "<OrangeQuality:Boyutsal Görüntü: Tawil>"
@@ -6059,10 +6113,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Boyutsal Görüntü: Clementine>"
   },
   RelicConfig_83509_BattleDesc = {
-    Text = "Keşfin başında Kalıntı Kapasitesi +1, ve \"Aequor\" Uyandıranı kendi \"Boyutsal Görüntü\"sünü kazanır. Takımdaki her \"Aequor\" Uyandıranı için Kalıntı Kapasitesi +1."
+    Text = "At the start of exploration, Relic Capacity +1, and the \"Aequor\" Awakener gains its \"Dimensional Image\". For each \"Aequor\" Awakener in the team, Relic Capacity +1."
   },
   RelicConfig_83509_Desc = {
-    Text = "Keşfin başında Kalıntı Kapasitesi +1, ve \"Aequor\" Uyandıranı kendi \"Boyutsal Görüntü\"sünü kazanır. Takımdaki her \"Aequor\" Uyandıranı için Kalıntı Kapasitesi +1."
+    Text = "At the start of exploration, Relic Capacity +1, and the \"Aequor\" Awakener gains its \"Dimensional Image\". For each \"Aequor\" Awakener in the team, Relic Capacity +1."
   },
   RelicConfig_83509_Name = {
     Text = "<OrangeQuality:\"Aequor Yüzüğü\">"
@@ -6071,10 +6125,10 @@ local Text_RelicConfig = readonly({
     Text = "Uçurumun okyanusunda uyuyanlar, dünyaya unutulmuş Otoriteyi göstermeye başlıyor."
   },
   RelicConfig_83510_BattleDesc = {
-    Text = "Keşfin başında Kalıntı Kapasitesi +1, ve \"Caro\" Uyandıranı kendi \"Boyutsal Görüntü\"sünü kazanır. Takımdaki her \"Caro\" Uyandıranı için Kalıntı Kapasitesi +1."
+    Text = "At the start of exploration, Relic Capacity +1, and the \"Caro\" Awakener gains its \"Dimensional Image\". For each \"Caro\" Awakener in the team, Relic Capacity +1."
   },
   RelicConfig_83510_Desc = {
-    Text = "Keşfin başında Kalıntı Kapasitesi +1, ve \"Caro\" Uyandıranı kendi \"Boyutsal Görüntü\"sünü kazanır. Takımdaki her \"Caro\" Uyandıranı için Kalıntı Kapasitesi +1."
+    Text = "At the start of exploration, Relic Capacity +1, and the \"Caro\" Awakener gains its \"Dimensional Image\". For each \"Caro\" Awakener in the team, Relic Capacity +1."
   },
   RelicConfig_83510_Name = {
     Text = "<OrangeQuality:\"Caro Yüzüğü\">"
@@ -6095,10 +6149,10 @@ local Text_RelicConfig = readonly({
     Text = "Sonsuz boyutlar üst üste bindi; işte bu anda, \"Ben\" sonsuzca tamamlandım."
   },
   RelicConfig_83512_BattleDesc = {
-    Text = "Keşfin başında Kalıntı Kapasitesi +1 olur ve \"Kaos\" Uyananı kendi \"Boyutsal Görüntü\" sünü kazanır. Takımdaki her \"Kaos\" Uyananı için Kalıntı Kapasitesi +1 artar."
+    Text = "At the start of exploration, Relic Capacity +1, and the \"Chaos\" Awakener gains its \"Dimensional Image\". For each \"Chaos\" Awakener in the team, Relic Capacity +1."
   },
   RelicConfig_83512_Desc = {
-    Text = "Keşfin başında Kalıntı Kapasitesi +1 olur ve \"Kaos\" Uyananı kendi \"Boyutsal Görüntü\" sünü kazanır. Takımdaki her \"Kaos\" Uyananı için Kalıntı Kapasitesi +1 artar."
+    Text = "At the start of exploration, Relic Capacity +1, and the \"Chaos\" Awakener gains its \"Dimensional Image\". For each \"Chaos\" Awakener in the team, Relic Capacity +1."
   },
   RelicConfig_83512_Name = {
     Text = "<OrangeQuality:\"Kaos Yüzüğü\">"
@@ -6119,19 +6173,19 @@ local Text_RelicConfig = readonly({
     Text = "Titreşen şimşek, ilerideki yönü gösterecek."
   },
   RelicConfig_84112_BattleDesc = {
-    Text = "Tur başında Agrippa [Arg1] Aliemus kazanır. \"Gönülsüz Sadaka\" bu tur için Agrippa’nın Arithmetica Maliyeti’ni ayrıca [Arg2] azaltır; tur başına en fazla bir kez etkili olur."
+    Text = "At turn start, Agrippa gains [Arg1] Aliemus. \"Reluctant Alms\" also reduces Agrippa's Arithmetica Cost by [Arg2] for this turn, taking effect a maximum of once per turn."
   },
   RelicConfig_84112_Desc = {
-    Text = "Tur başında Agrippa [Arg1] Aliemus kazanır. \"Gönülsüz Sadaka\" bu tur için Agrippa’nın Arithmetica Maliyeti’ni ayrıca [Arg2] azaltır; tur başına en fazla bir kez etkili olur."
+    Text = "At turn start, Agrippa gains [Arg1] Aliemus. \"Reluctant Alms\" also reduces Agrippa's Arithmetica Cost by [Arg2] for this turn, taking effect a maximum of once per turn."
   },
   RelicConfig_84112_Name = {
     Text = "<OrangeQuality:Boyutsal Görüntü: Agrippa>"
   },
   RelicConfig_84113_BattleDesc = {
-    Text = "Tur başında, Caraboo [Arg1] Aliemus kazanır. Caraboo'nun \"Bereket\" kartları <FaxianKeywords:Keşfedildiğinde> 1 fazladan seçenek sunar. Caraboo'nun Taşkınlığı, verilen hasar miktarına eşit Aşınma yığını uygular."
+    Text = "Tur başında, Caraboo [Arg1] Aliemus kazanır. Caraboo'nun <DerivativeCardKeywords_152:Bereket> kartları <FaxianKeywords:Keşfedildiğinde> 1 ek seçenek sunar. Taşkınlık tarafından verilen her hasar örneği için, Taşkınlık sona erdikten sonra verilen hasar kadar <Corrosion:Aşınma> yığını uygular."
   },
   RelicConfig_84113_Desc = {
-    Text = "Tur başında, Caraboo [Arg1] Aliemus kazanır. Caraboo'nun \"Bereket\" kartları <FaxianKeywords:Keşfedildiğinde> 1 fazladan seçenek sunar. Caraboo'nun Taşkınlığı, verilen hasar miktarına eşit Aşınma yığını uygular."
+    Text = "Tur başında, Caraboo [Arg1] Aliemus kazanır. Caraboo'nun <DerivativeCardKeywords_152:Bereket> kartları <FaxianKeywords:Keşfedildiğinde> 1 ek seçenek sunar. Taşkınlık tarafından verilen her hasar örneği için, Taşkınlık sona erdikten sonra verilen hasar kadar <Corrosion:Aşınma> yığını uygular."
   },
   RelicConfig_84113_Name = {
     Text = "<OrangeQuality:Boyutsal İmge: Caraboo>"
@@ -6171,15 +6225,6 @@ local Text_RelicConfig = readonly({
   },
   RelicConfig_84118_Name = {
     Text = "<OrangeQuality:Boyutsal Görüntü: Casiah>"
-  },
-  RelicConfig_84119_BattleDesc = {
-    Text = "Tur başında Murphy [Arg1] Aliemus kazanır. Murphy’nin \"Saldırı\" ve \"Savunma\" sı, \"Kurban\"ın [Arg2]%’sini Geçici Dokunaç Hasarı’na dönüştürebilir, ancak tur başına yalnızca bir kez etkili olabilir."
-  },
-  RelicConfig_84119_Desc = {
-    Text = "Tur başında Murphy [Arg1] Aliemus kazanır. Murphy’nin \"Saldırı\" ve \"Savunma\" sı, \"Kurban\"ın [Arg2]%’sini Geçici Dokunaç Hasarı’na dönüştürebilir, ancak tur başına yalnızca bir kez etkili olabilir."
-  },
-  RelicConfig_84119_Name = {
-    Text = "<OrangeQuality:Boyutsal Görüntü: Murphy>"
   },
   RelicConfig_84121_BattleDesc = {
     Text = "Tur başında Arachne [Arg1] Aliemus kazanır. \"Vuruş\" ve \"Savunma\", anında 1 kez \"Sonsuz Yumak\" Takibi serbest bırakır; her tur en fazla 1 kez etki eder."
@@ -6422,16 +6467,16 @@ local Text_RelicConfig = readonly({
     Text = "Bugün, dehşeti unutacağız, Pain’i unutacağız ve sadece karnavalın tadını çıkaracağız."
   },
   RelicConfig_98274_BattleDesc = {
-    Text = "El Limiti +1. Savaş başlangıcında \"<DerivativeCardKeywords_116:Palet>\" kazan. \nHer tur başlangıcında, 1 \"<PrimaryColor:Renk>\" kazan ve rastgele 2 Komut Kartı'na \"<ColorInkKeywords:Boyama>\" uygula. \"<ColorInkKeywords:Boyama>\" kartı oynamak sırayla 1 \"<PrimaryColor:Renk>\" kazandırır. \nOynanan \"<PrimaryColor:Renk>\" \"<DerivativeCardKeywords_116:Palet>\" üzerine kaydedilir. \"<DerivativeCardKeywords_116:Palet>\" üzerinde 2 farklı \"<PrimaryColor:Renk>\" kayıtlıysa, sürekli güçlendirmeler sağlar. \n\"<DerivativeCardKeywords_116:Palet>\" üzerinde 3 farklı \"<PrimaryColor:Renk>\" kayıtlıysa, tüm düşmanlara anında Maksimum can'ın %5'i kadar hasar ver ve \"<DerivativeCardKeywords_116:Palet>\"i temizle."
+    Text = "El Limiti +1. Savaş başlangıcında «<DerivativeCardKeywords_116:Palet>» kazan. \nHer tur başlangıcında, 1 «<PrimaryColor:Renk>» kazan ve rastgele 2 Komut Kartı'na «<ColorInkKeywords:Boyama>» uygula. «<ColorInkKeywords:Boyama>» kartı oynamak sırayla 1 «<PrimaryColor:Renk>» kazandırır. \nOynanan «<PrimaryColor:Renk>» «<DerivativeCardKeywords_116:Palet>» üzerine kaydedilir. «<DerivativeCardKeywords_116:Palet>» üzerinde 2 farklı «<PrimaryColor:Renk>» kayıtlıysa, sürekli güçlendirmeler sağlar. \nPalet üzerinde 3 farklı «<PrimaryColor:Renk>» kayıtlıysa, tüm düşmanlara anında Maksimum can'ın %5'i kadar hasar ver ve «<DerivativeCardKeywords_116:Palet>»i temizle."
   },
   RelicConfig_98274_Desc = {
-    Text = "El Limiti +1. Savaş başlangıcında \"<DerivativeCardKeywords_116:Palet>\" kazan. \nHer tur başlangıcında, 1 \"<PrimaryColor:Renk>\" kazan ve rastgele 2 Komut Kartı'na \"<ColorInkKeywords:Boyama>\" uygula. \"<ColorInkKeywords:Boyama>\" kartı oynamak sırayla 1 \"<PrimaryColor:Renk>\" kazandırır. \nOynanan \"<PrimaryColor:Renk>\" \"<DerivativeCardKeywords_116:Palet>\" üzerine kaydedilir. \"<DerivativeCardKeywords_116:Palet>\" üzerinde 2 farklı \"<PrimaryColor:Renk>\" kayıtlıysa, sürekli güçlendirmeler sağlar. \n\"<DerivativeCardKeywords_116:Palet>\" üzerinde 3 farklı \"<PrimaryColor:Renk>\" kayıtlıysa, tüm düşmanlara anında Maksimum can'ın %5'i kadar hasar ver ve \"<DerivativeCardKeywords_116:Palet>\"i temizle."
+    Text = "El Limiti +1. Savaş başlangıcında «<DerivativeCardKeywords_116:Palet>» kazan. \nHer tur başlangıcında, 1 «<PrimaryColor:Renk>» kazan ve rastgele 2 Komut Kartı'na «<ColorInkKeywords:Boyama>» uygula. «<ColorInkKeywords:Boyama>» kartı oynamak sırayla 1 «<PrimaryColor:Renk>» kazandırır. \nOynanan «<PrimaryColor:Renk>» «<DerivativeCardKeywords_116:Palet>» üzerine kaydedilir. «<DerivativeCardKeywords_116:Palet>» üzerinde 2 farklı «<PrimaryColor:Renk>» kayıtlıysa, sürekli güçlendirmeler sağlar. \nPalet üzerinde 3 farklı «<PrimaryColor:Renk>» kayıtlıysa, tüm düşmanlara anında Maksimum can'ın %5'i kadar hasar ver ve «<DerivativeCardKeywords_116:Palet>»i temizle."
   },
   RelicConfig_98274_Name = {
     Text = "Kehanet Paleti"
   },
   RelicConfig_98274_StoryDesc = {
-    Text = "Görüş Alanı’nda, “sanat”ın doğuşuna tanıklık edeceğiz."
+    Text = "Görümde, \"sanat\"ın doğuşuna tanıklık edeceğiz."
   },
   RelicConfig_98367_BattleDesc = {
     Text = "Tüm Uyanmışların HP İyileştirme ve Karakter Kalkanı temel Etkileri [Arg1]% artar."
@@ -6443,7 +6488,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:Yılanın Kabuğu>"
   },
   RelicConfig_98367_StoryDesc = {
-    Text = "Kendi kendini sakatlayarak topraktan yeniden doğuş"
+    Text = "Kendi kendini sakatlayarak yeniden doğuş"
   },
   RelicConfig_98368_BattleDesc = {
     Text = "Savaşın başında [Arg1]% Hasar Güçlendirmesi kazan. Farklı bir Uyandıran tarafından oynanan her Komut Kartı için fazladan [Arg1]% Geçici Hasar Güçlendirmesi kazan."
@@ -6551,7 +6596,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Yılanın Kabuğu+>"
   },
   RelicConfig_98376_StoryDesc = {
-    Text = "Kendi kendini sakatlayarak topraktan yeniden doğuş"
+    Text = "Kendi kendini sakatlayarak yeniden doğuş"
   },
   RelicConfig_98377_BattleDesc = {
     Text = "Bir kart Ultra Uzay’a her girdiğinde, bu kartın sahibine ait Çekme Desteği’nden [Arg1] Komut Kartı çek. Çekilemezse, bunun yerine eşit miktarda Arithmetica kazan. Bu etki tur başına en fazla 2 kez tetiklenebilir."
@@ -6635,13 +6680,13 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Sarı Salyangoz+>"
   },
   RelicConfig_98383_StoryDesc = {
-    Text = "Bu küçük Sarı Salyangoz, kusursuz ve lekesiz bir kökene sahip, asil bir soydan gelir."
+    Text = "Bu küçük Sarı Salyangoz, kusursuz ve lekesiz bir Köken’e sahip, soylu bir geçmişten gelir."
   },
   RelicConfig_98384_BattleDesc = {
-    Text = "Tüm Uyananlar [Arg1]% artırılmış Temel Hasar verir. Exalt’ı serbest bırakmadan önce, Exalt’ı serbest bırakan Uyanan’ın verdiği Temel Hasar geçici olarak [Arg2]% artar."
+    Text = "All Awakeners Base DMG +[Arg1]%. Immediately before unleashing Exalt, temporarily increase the Base DMG dealt by this Awakener by [Arg2]%."
   },
   RelicConfig_98384_Desc = {
-    Text = "Tüm Uyananlar [Arg1]% artırılmış Temel Hasar verir. Exalt’ı serbest bırakmadan önce, Exalt’ı serbest bırakan Uyanan’ın verdiği Temel Hasar geçici olarak [Arg2]% artar."
+    Text = "All Awakeners Base DMG +[Arg1]%. Immediately before unleashing Exalt, temporarily increase the Base DMG dealt by this Awakener by [Arg2]%."
   },
   RelicConfig_98384_Name = {
     Text = "<WhiteQuality:Unutulmuşların Kanı>"
@@ -6746,10 +6791,10 @@ local Text_RelicConfig = readonly({
     Text = "Bileşimi bilinmeyen ilaç.\nÜnlü kemancı Eric'in buna özel bir düşkünlüğü olduğu söylenir."
   },
   RelicConfig_98393_BattleDesc = {
-    Text = "Tüm Uyananlar, her turdaki ilk \"Komut Kartı\"ndan [Arg1] Keyflare kazanır."
+    Text = "Tüm Uyandırıcılar her turdaki ilk \"Komut Kartı\" ile [Arg1] Keyflare üretir."
   },
   RelicConfig_98393_Desc = {
-    Text = "Tüm Uyananlar, her turdaki ilk \"Komut Kartı\"ndan [Arg1] Keyflare kazanır."
+    Text = "Tüm Uyandırıcılar her turdaki ilk \"Komut Kartı\" ile [Arg1] Keyflare üretir."
   },
   RelicConfig_98393_Name = {
     Text = "<WhiteQuality:Tatlı Dil>"
@@ -6758,10 +6803,10 @@ local Text_RelicConfig = readonly({
     Text = "Sadece tüccarlar değil, inançlı olanlar da etkileyici konuşur."
   },
   RelicConfig_98394_BattleDesc = {
-    Text = "Her turdaki ilk \"Posse\", harcanan Keyflare’in [Arg1]%’ini iade eder."
+    Text = "Her turdaki ilk \"Müfreze\", harcanan Keyflare'in %[Arg1] kadarını iade eder."
   },
   RelicConfig_98394_Desc = {
-    Text = "Her turdaki ilk \"Posse\", harcanan Keyflare’in [Arg1]%’ini iade eder."
+    Text = "Her turdaki ilk \"Müfreze\", harcanan Keyflare'in %[Arg1] kadarını iade eder."
   },
   RelicConfig_98394_Name = {
     Text = "<WhiteQuality:Şanslı Tavşan Pençesi>"
@@ -6806,10 +6851,10 @@ local Text_RelicConfig = readonly({
     Text = "İnsanlık tarihindeki en uğursuz icatlardan biri."
   },
   RelicConfig_98398_BattleDesc = {
-    Text = "Savaşın başında tüm düşmanlar [Arg1] Geçici <ExhaustionIconKeywords:Strength> kaybeder. \"Kızıl Ocak\"ı kullanmak da bu Etkiyi tetikler, ancak 3 turluk bekleme süresi vardır."
+    Text = "Savaşın başında tüm düşmanlar [Arg1] Geçici <ExhaustionIconKeywords:STR> kaybeder. \"Kızıl Ocak\"ı kullanmak da bu Etkiyi tetikler, ancak 3 turluk bekleme süresi vardır."
   },
   RelicConfig_98398_Desc = {
-    Text = "Savaşın başında tüm düşmanlar [Arg1] Geçici <ExhaustionIconKeywords:Strength> kaybeder. \"Kızıl Ocak\"ı kullanmak da bu Etkiyi tetikler, ancak 3 turluk bekleme süresi vardır."
+    Text = "Savaşın başında tüm düşmanlar [Arg1] Geçici <ExhaustionIconKeywords:STR> kaybeder. \"Kızıl Ocak\"ı kullanmak da bu Etkiyi tetikler, ancak 3 turluk bekleme süresi vardır."
   },
   RelicConfig_98398_Name = {
     Text = "<OrangeQuality:Hayalet El+>"
@@ -6875,7 +6920,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Küçük Müzik Kutusu+>"
   },
   RelicConfig_98403_StoryDesc = {
-    Text = "Dexter’ın malikanesinde pek çok koleksiyon vardır. Kırılmadan önce, küçük müzik kutusu Bayan Dexter’ın en sevdiği oyuncaktı.\nZaman geçti; Bayan Dexter onu yeniden bulduğunda dişlileri gevşemiş, melodisi falsoluymuş, ama dönmeye hâlâ devam ediyordu."
+    Text = "Dexter’ın malikanesinde birçok koleksiyon vardır. Kırılmadan önce, Küçük Müzik Kutusu Bayan Dexter’ın en sevdiği oyuncaktı.\nZaman geçti, Bayan Dexter onu yeniden bulduğunda dişlileri gevşemiş, müziği falsoluymuş, ama yine de dönmeye devam ediyordu."
   },
   RelicConfig_98404_BattleDesc = {
     Text = "\"Yücelt\" serbest bırakıldığında [Arg1] Anahtar Alevi kazan."
@@ -6890,10 +6935,10 @@ local Text_RelicConfig = readonly({
     Text = "Gelip geçen anların güzelliğini sonsuza dek muhafaza et."
   },
   RelicConfig_98405_BattleDesc = {
-    Text = "Tüm Uyananlar, her turdaki ilk \"Komut Kartı\"ndan [Arg1] Keyflare kazanır."
+    Text = "Tüm Uyandırıcılar her turdaki ilk \"Komut Kartı\" ile [Arg1] Keyflare üretir."
   },
   RelicConfig_98405_Desc = {
-    Text = "Tüm Uyananlar, her turdaki ilk \"Komut Kartı\"ndan [Arg1] Keyflare kazanır."
+    Text = "Tüm Uyandırıcılar her turdaki ilk \"Komut Kartı\" ile [Arg1] Keyflare üretir."
   },
   RelicConfig_98405_Name = {
     Text = "<OrangeQuality:Tatlı Dil+>"
@@ -6914,10 +6959,10 @@ local Text_RelicConfig = readonly({
     Text = "Marangoz, karısı için, rahmindeki oğullarının yerini alacak, canlıymış gibi bir kukla yaptı."
   },
   RelicConfig_98407_BattleDesc = {
-    Text = "Her turdaki ilk \"Posse\", harcanan Keyflare’in [Arg1]%’ini iade eder."
+    Text = "Her turdaki ilk \"Müfreze\", harcanan Keyflare'in %[Arg1] kadarını iade eder."
   },
   RelicConfig_98407_Desc = {
-    Text = "Her turdaki ilk \"Posse\", harcanan Keyflare’in [Arg1]%’ini iade eder."
+    Text = "Her turdaki ilk \"Müfreze\", harcanan Keyflare'in %[Arg1] kadarını iade eder."
   },
   RelicConfig_98407_Name = {
     Text = "<OrangeQuality:Şanslı Tavşan Pençesi+>"
@@ -6938,10 +6983,10 @@ local Text_RelicConfig = readonly({
     Text = "Eğlencesinin tadını çıkar, ama sakın yeme."
   },
   RelicConfig_98409_BattleDesc = {
-    Text = "Savaşın başında tüm düşmanlar [Arg1] Geçici <ExhaustionIconKeywords:Strength> kaybeder. \"Kızıl Ocak\"ı kullanmak da bu Etkiyi tetikler, ancak 3 turluk bekleme süresi vardır."
+    Text = "Savaşın başında tüm düşmanlar [Arg1] Geçici <ExhaustionIconKeywords:STR> kaybeder. \"Kızıl Ocak\"ı kullanmak da bu Etkiyi tetikler, ancak 3 turluk bekleme süresi vardır."
   },
   RelicConfig_98409_Desc = {
-    Text = "Savaşın başında tüm düşmanlar [Arg1] Geçici <ExhaustionIconKeywords:Strength> kaybeder. \"Kızıl Ocak\"ı kullanmak da bu Etkiyi tetikler, ancak 3 turluk bekleme süresi vardır."
+    Text = "Savaşın başında tüm düşmanlar [Arg1] Geçici <ExhaustionIconKeywords:STR> kaybeder. \"Kızıl Ocak\"ı kullanmak da bu Etkiyi tetikler, ancak 3 turluk bekleme süresi vardır."
   },
   RelicConfig_98409_Name = {
     Text = "<WhiteQuality:Hayalet El>"
@@ -6998,10 +7043,10 @@ local Text_RelicConfig = readonly({
     Text = "Görünüşe bakılırsa o da dışarı çıkamamış."
   },
   RelicConfig_98414_BattleDesc = {
-    Text = "Tüm Uyananlar [Arg1]% artırılmış Temel Hasar verir. Exalt’ı serbest bırakmadan önce, Exalt’ı serbest bırakan Uyanan’ın verdiği Temel Hasar geçici olarak [Arg2]% artar."
+    Text = "All Awakeners Base DMG +[Arg1]%. Immediately before unleashing Exalt, temporarily increase the Base DMG dealt by this Awakener by [Arg2]%."
   },
   RelicConfig_98414_Desc = {
-    Text = "Tüm Uyananlar [Arg1]% artırılmış Temel Hasar verir. Exalt’ı serbest bırakmadan önce, Exalt’ı serbest bırakan Uyanan’ın verdiği Temel Hasar geçici olarak [Arg2]% artar."
+    Text = "All Awakeners Base DMG +[Arg1]%. Immediately before unleashing Exalt, temporarily increase the Base DMG dealt by this Awakener by [Arg2]%."
   },
   RelicConfig_98414_Name = {
     Text = "<OrangeQuality:Unutulmuşların Kanı+>"
@@ -7139,7 +7184,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:Küçük Müzik Kutusu>"
   },
   RelicConfig_98425_StoryDesc = {
-    Text = "Dexter’ın malikanesinde pek çok koleksiyon vardır. Kırılmadan önce, küçük müzik kutusu Bayan Dexter’ın en sevdiği oyuncaktı.\nZaman geçti; Bayan Dexter onu yeniden bulduğunda dişlileri gevşemiş, melodisi falsoluymuş, ama dönmeye hâlâ devam ediyordu."
+    Text = "Dexter’ın malikanesinde birçok koleksiyon vardır. Kırılmadan önce, Küçük Müzik Kutusu Bayan Dexter’ın en sevdiği oyuncaktı.\nZaman geçti, Bayan Dexter onu yeniden bulduğunda dişlileri gevşemiş, müziği falsoluymuş, ama yine de dönmeye devam ediyordu."
   },
   RelicConfig_98426_BattleDesc = {
     Text = "Her tur ilk \"Posse\" etkinleşmesi, tüm Dokunaç Saldırısı’nı düşmanlara karşı [Arg1] kez tetikler ve %50 Hasar verir."
@@ -7151,7 +7196,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:Sarı Salyangoz>"
   },
   RelicConfig_98426_StoryDesc = {
-    Text = "Bu küçük Sarı Salyangoz, kusursuz ve lekesiz bir kökene sahip, asil bir soydan gelir."
+    Text = "Bu küçük Sarı Salyangoz, kusursuz ve lekesiz bir Köken’e sahip, soylu bir geçmişten gelir."
   },
   RelicConfig_98427_BattleDesc = {
     Text = "Tur başında, YP %50’nin altındaysa, Geçici Hasar Güçlendirmesi +[Arg1]%. YP %25’in altındaysa, fazladan [Arg2] kart çek ve [Arg2] Arithmetica kazan."

@@ -134,8 +134,7 @@ function StatsReporter.New(data_type, type_name, api_name, report_size_counter, 
   if nil == obj then
     return nil
   end
-  do return setmetatable, obj end
-  return setmetatable, obj, StatsReporter, report_size_counter, report_failure_counter
+  return setmetatable(obj, StatsReporter)
 end
 
 local EventReporter = {
@@ -149,8 +148,7 @@ function EventReporter.New(data_type, type_name, api_name, report_size_counter, 
   if nil == obj then
     return nil
   end
-  do return setmetatable, obj end
-  return setmetatable, obj, EventReporter, report_size_counter, report_failure_counter
+  return setmetatable(obj, EventReporter)
 end
 
 local LogReporter = {
@@ -164,8 +162,7 @@ function LogReporter.New(data_type, type_name, api_name, report_size_counter, re
   if nil == obj then
     return nil
   end
-  do return setmetatable, obj end
-  return setmetatable, obj, LogReporter, report_size_counter, report_failure_counter
+  return setmetatable(obj, LogReporter)
 end
 
 local TraceReporter = {
@@ -179,8 +176,7 @@ function TraceReporter.New(data_type, type_name, api_name, report_size_counter, 
   if nil == obj then
     return nil
   end
-  do return setmetatable, obj end
-  return setmetatable, obj, TraceReporter, report_size_counter, report_failure_counter
+  return setmetatable(obj, TraceReporter)
 end
 
 local FileReporter = {
@@ -196,8 +192,7 @@ function FileReporter.New(data_type, type_name, api_name, report_size_counter, r
   if nil == obj then
     return nil
   end
-  do return setmetatable, obj end
-  return setmetatable, obj, FileReporter, report_size_counter, report_failure_counter
+  return setmetatable(obj, FileReporter)
 end
 
 local MAX_UPLOAD_TO_SERVER_FAIL_COUNTER = 8

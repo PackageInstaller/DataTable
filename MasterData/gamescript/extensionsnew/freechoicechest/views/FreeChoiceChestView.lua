@@ -97,8 +97,7 @@ function FreeChoiceChestView:_InitTableview()
   self.tableView = self:CreateTableview(self.ui.ScrollView, function()
     return #self._chestModel:GetItemInfos()
   end, function(view, idx)
-    do return self._ItemCellAtIndex, self, view end
-    return self._ItemCellAtIndex, self, view, idx
+    return self:_ItemCellAtIndex(view, idx)
   end)
   self.tableView:ReloadData()
 end

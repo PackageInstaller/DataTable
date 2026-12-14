@@ -18,20 +18,16 @@ function WorldStageDisplayListPanel:OnBind(binder)
     if data and displayItemUI then
       local displayModel = binder:createModel(WorldStageDisplayModel, data.cfgName, data.cfgId)
       binder:BindToText(displayItemUI.Text_Creation_Name, function()
-        do return displayModel.GetName end
-        return displayModel.GetName, displayModel
+        return displayModel:GetName()
       end)
       binder:BindToText(displayItemUI.Text_Creation_Creation, function()
-        do return displayModel.GetSubName end
-        return displayModel.GetSubName, displayModel
+        return displayModel:GetSubName()
       end)
       binder:BindToText(displayItemUI.Text_Creation_Desc, function()
-        do return displayModel.GetDescription end
-        return displayModel.GetDescription, displayModel
+        return displayModel:GetDescription()
       end)
       binder:BindToImage(displayItemUI.Image_Icon, function()
-        do return displayModel.GetDisplayIcon end
-        return displayModel.GetDisplayIcon, displayModel
+        return displayModel:GetDisplayIcon()
       end)
     end
   end

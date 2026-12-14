@@ -43,18 +43,15 @@ function M.publish_using_res_version(res_key, version)
 end
 
 function M.get_res_state(_res_key)
-  do return ERF.get_simple_res_state, m_namespace end
-  return ERF.get_simple_res_state, m_namespace, _res_key
+  return ERF.get_simple_res_state(m_namespace, _res_key)
 end
 
 function M.get_res_all_state_info(_res_key)
-  do return ERF.get_res_state, m_namespace end
-  return ERF.get_res_state, m_namespace, _res_key
+  return ERF.get_res_state(m_namespace, _res_key)
 end
 
 function M.static_get_using_res_config_path(res_key)
-  do return RTM.static_get_using_res_config_path, m_namespace end
-  return RTM.static_get_using_res_config_path, m_namespace, res_key
+  return RTM.static_get_using_res_config_path(m_namespace, res_key)
 end
 
 function M.update_res_download_strategy(res_key, strategy)

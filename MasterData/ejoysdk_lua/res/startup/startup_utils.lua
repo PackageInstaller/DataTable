@@ -83,8 +83,7 @@ end
 local function has_pkg_res_file_list(pkg_res_path)
   local RES_FILE_LIST = require("ejoysdk_lua.res.model.res_src.ejoy_local_file_list")
   local pkg_res_qz_local_file_list = RES_FILE_LIST.static_get_file_list(pkg_res_path, true)
-  do return pkg_res_qz_local_file_list.exists end
-  return pkg_res_qz_local_file_list.exists, pkg_res_qz_local_file_list
+  return pkg_res_qz_local_file_list:exists()
 end
 
 function M.can_reuse_res()

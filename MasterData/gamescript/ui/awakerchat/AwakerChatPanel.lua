@@ -261,15 +261,13 @@ function AwakerChatPanel:CreateContentTableView()
     self:SetContent(cell.gameObject, idx, contentData)
     return cell
   end, function(_, idx)
-    do return self.GetCellSize, self end
-    return self.GetCellSize, self, idx
+    return self:GetCellSize(idx)
   end)
 end
 
 function AwakerChatPanel:GetCellSize(idx)
   if self.cellSizeList[idx] then
-    do return table.unpack end
-    return table.unpack, self.cellSizeList[idx], nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return table.unpack(self.cellSizeList[idx])
   end
   if not self.calTextComp then
     self.calTextComp = self.binder:GetTextComp(self.ui.Text_CalHeight)
@@ -306,11 +304,7 @@ function AwakerChatPanel:GetCellSize(idx)
       textRealH + bgDeltaY
     }
   end
-  do return table.unpack end
-  return table.unpack, self.cellSizeList[idx], Text_Bg_DeltaX, Text_Bg_DeltaY, math.min(self._textCalWidth, self.calTextComp.preferredWidth), StrUtils.SetPreferredHeight(self.ui.Text_CalHeight), textRealW + bgDeltaX, self.cellSizeList, {
-    textWidth,
-    textRealH + bgDeltaY
-  }, textWidth, textRealH + bgDeltaY
+  return table.unpack(self.cellSizeList[idx])
 end
 
 function AwakerChatPanel:GetAwakerChatType(idx)

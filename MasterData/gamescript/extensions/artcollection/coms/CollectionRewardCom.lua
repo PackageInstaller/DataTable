@@ -51,8 +51,7 @@ function CollectionRewardCom:_RefreshRed()
     return
   end
   self:AddViewComponentOnce(self.ui.Red_Rewards, UICompRedDot, CommonDefine.RedDotType.Dot, nil, function()
-    do return RedPointDataUtils.NewCollectionReward end
-    return RedPointDataUtils.NewCollectionReward, self.rewardType
+    return RedPointDataUtils.NewCollectionReward(self.rewardType)
   end)
 end
 

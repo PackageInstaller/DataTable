@@ -19,8 +19,7 @@ function ActivityWorldBossComp:OnBind(binder)
   binder:BindToRaw(function(_, _, _)
     self:SetProgressText()
   end, function()
-    do return self.GetProgress end
-    return self.GetProgress, self
+    return self:GetProgress()
   end)
   self:BindActivitName()
   self:_SetActivityPlot()

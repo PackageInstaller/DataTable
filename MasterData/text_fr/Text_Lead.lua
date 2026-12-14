@@ -7,7 +7,7 @@ local Text_Lead = readonly({
   Lead_1_brotherorsister2 = {Text = "Frère"},
   Lead_1_heorshe = {Text = "Il"},
   Lead_1_himorher = {Text = "Il"},
-  Lead_1_hisorher = {Text = "Le sien"},
+  Lead_1_hisorher = {Text = "Son"},
   Lead_1_lordorlady = {
     Text = "Le jeune maître"
   },
@@ -21,7 +21,7 @@ local Text_Lead = readonly({
   },
   Lead_2_heorshe = {Text = "Elle"},
   Lead_2_himorher = {Text = "Elle"},
-  Lead_2_hisorher = {Text = "Elle"},
+  Lead_2_hisorher = {Text = "Son"},
   Lead_2_lordorlady = {
     Text = "Mademoiselle"
   },

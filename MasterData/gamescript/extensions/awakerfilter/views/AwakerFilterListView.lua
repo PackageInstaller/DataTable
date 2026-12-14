@@ -139,8 +139,7 @@ function AwakerFilterListView:_InitAwakerHeadTableview()
     return #self._awakerList
   end, function(view, index)
     local awakerTid = self._awakerList[index]
-    do return self._ItemCellAtIndex, self, view end
-    return self._ItemCellAtIndex, self, view, awakerTid
+    return self:_ItemCellAtIndex(view, awakerTid)
   end, function()
     return w, h
   end)

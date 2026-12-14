@@ -9,13 +9,13 @@ local Text_BattlePass = readonly({
     Text = "Traque de la prophétie"
   },
   BattlePass_18595_Name = {
-    Text = "Mesure de l'index gnostique"
+    Text = "Détermination de l'index gnostique"
   },
   BattlePass_18596_Name = {
-    Text = "Observations des Mers du Sud"
+    Text = "Notes d'observation de Nanyang"
   },
   BattlePass_18597_Name = {
-    Text = "Guide d'Observation des Clades"
+    Text = "Guide d'observation des clades"
   },
   BattlePass_18598_Name = {
     Text = "Traque de la prophétie"
@@ -24,7 +24,7 @@ local Text_BattlePass = readonly({
     Text = "Étude environnementale de l'œil de la tempête"
   },
   BattlePass_18600_Name = {
-    Text = "Culture de Matériaux Actifs"
+    Text = "Culture de Matière Active"
   },
   BattlePass_18601_Name = {
     Text = "Observation secrète du rêve"
@@ -42,7 +42,7 @@ local Text_BattlePass = readonly({
     Text = "Journal de l'expédition polaire"
   },
   BattlePass_54531_Name = {
-    Text = "Observations des Mers du Sud"
+    Text = "Notes d'observation de Nanyang"
   },
   BattlePass_54532_Name = {
     Text = "Traque de la prophétie"
@@ -51,13 +51,13 @@ local Text_BattlePass = readonly({
     Text = "Étude environnementale de l'œil de la tempête"
   },
   BattlePass_54534_Name = {
-    Text = "Guide d'Observation des Clades"
+    Text = "Guide d'observation des clades"
   },
   BattlePass_54535_Name = {
     Text = "Traque de la prophétie"
   },
   BattlePass_54536_Name = {
-    Text = "Observations des Mers du Sud"
+    Text = "Notes d'observation de Nanyang"
   },
   BattlePass_54537_Name = {
     Text = "Observation secrète du rêve"
@@ -66,13 +66,13 @@ local Text_BattlePass = readonly({
     Text = "Étude environnementale de l'œil de la tempête"
   },
   BattlePass_54539_Name = {
-    Text = "Mesure de l'index gnostique"
+    Text = "Détermination de l'index gnostique"
   },
   BattlePass_54540_Name = {
-    Text = "Mesure de l'index gnostique"
+    Text = "Détermination de l'index gnostique"
   },
   BattlePass_54541_Name = {
-    Text = "Culture de Matériaux Actifs"
+    Text = "Culture de Matière Active"
   },
   BattlePass_81130_Name = {
     Text = "Journal de l'expédition polaire"

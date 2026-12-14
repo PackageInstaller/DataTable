@@ -16,12 +16,10 @@ end
 function BattleHistoryItem:OnBind(binder)
   self.binder = binder
   binder:BindToImageSync(self.ui.Image_Icon, function()
-    do return self.GetRoleIcon end
-    return self.GetRoleIcon, self
+    return self:GetRoleIcon()
   end)
   binder:BindToVisible(self.ui.Image_Enemy, function()
-    do return self.IsEnemy end
-    return self.IsEnemy, self
+    return self:IsEnemy()
   end)
   binder:BindToVisible(self.ui.Image_Our, function()
     return not self:IsEnemy()
@@ -116,16 +114,10 @@ end
 
 function BattleHistoryItem:GetRoleIcon()
   if self.data.value.configId then
-    local ownerUid = self.data.value.ownerUid
-    local owner = bg.battleDataCenter:GetAwakerDataModel(ownerUid)
     local skillCfg = DT.Skill[self.data.value.configId] or {}
-    local awakerId = skillCfg.AwakerID
-    if owner.tid ~= awakerId then
-      local awakerCfg = DT.AwakerConfig[owner.tid]
-      if awakerCfg and awakerCfg.PVPCardIcon then
-        do return bg.battleDataCenter.ReplaceSkinPath, bg.battleDataCenter, awakerCfg.PVPCardIcon end
-        return bg.battleDataCenter.ReplaceSkinPath, bg.battleDataCenter, awakerCfg.PVPCardIcon, ownerUid
-      end
+    local mismatchIcon = BattleSkillUtils.GetOwnerMismatchPVPCardIcon(skillCfg, self.data.value.ownerUid)
+    if mismatchIcon then
+      return mismatchIcon
     end
   end
   local skillId = self.data.value.skillId or self.data.value.configId
@@ -135,15 +127,13 @@ function BattleHistoryItem:GetRoleIcon()
       if table.contains(skillCfg.Type, "Card_KeeperSkill") and not ItemDataUtils.IsPlayerHasKeeperSkill(skillCfg.ID) then
         return skillCfg.UnknownIcon
       end
-      do return bg.battleDataCenter.ReplaceSkinPath, bg.battleDataCenter, skillCfg.Icon end
-      return bg.battleDataCenter.ReplaceSkinPath, bg.battleDataCenter, skillCfg.Icon, self.data.value.ownerUid, bg.battleDataCenter, awakerCfg.PVPCardIcon, ownerUid
+      return bg.battleDataCenter:ReplaceSkinPath(skillCfg.Icon, self.data.value.ownerUid)
     end
   end
   local roleData = bg.battleDataCenter:GetRoleDataModel(self.data.value.roleUid)
   if roleData and roleData.tid then
     local littleIcon = AwakerDataUtils.GetLittleIcon(roleData.tid)
-    do return bg.battleDataCenter.ReplaceSkinPath, bg.battleDataCenter, littleIcon end
-    return bg.battleDataCenter.ReplaceSkinPath, bg.battleDataCenter, littleIcon, self.data.value.ownerUid, awakerCfg.PVPCardIcon, ownerUid
+    return bg.battleDataCenter:ReplaceSkinPath(littleIcon, self.data.value.ownerUid)
   end
 end
 

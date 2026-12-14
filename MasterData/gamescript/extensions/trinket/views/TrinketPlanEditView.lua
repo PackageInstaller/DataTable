@@ -168,8 +168,7 @@ function TrinketPlanEditView:OnTrinketFilterChanged()
 end
 
 function TrinketPlanEditView:_GetTrinkets()
-  do return EditTrinketSuitPlanModel.Instance.GetCurTrinkets end
-  return EditTrinketSuitPlanModel.Instance.GetCurTrinkets, EditTrinketSuitPlanModel.Instance
+  return EditTrinketSuitPlanModel.Instance:GetCurTrinkets()
 end
 
 function TrinketPlanEditView:_GetComparedTrinkets()
@@ -177,8 +176,7 @@ function TrinketPlanEditView:_GetComparedTrinkets()
 end
 
 function TrinketPlanEditView:_GetCurPartType()
-  do return EditTrinketSuitPlanModel.Instance.GetCurEditingPartType end
-  return EditTrinketSuitPlanModel.Instance.GetCurEditingPartType, EditTrinketSuitPlanModel.Instance
+  return EditTrinketSuitPlanModel.Instance:GetCurEditingPartType()
 end
 
 function TrinketPlanEditView:OnClickTrinketPartType(partType)
@@ -187,13 +185,11 @@ end
 
 function TrinketPlanEditView:_GetCurEquipTrinketUid()
   local curPartType = self:_GetCurPartType()
-  do return EditTrinketSuitPlanModel.Instance.GetEditTrinketUidOnPart, EditTrinketSuitPlanModel.Instance end
-  return EditTrinketSuitPlanModel.Instance.GetEditTrinketUidOnPart, EditTrinketSuitPlanModel.Instance, curPartType
+  return EditTrinketSuitPlanModel.Instance:GetEditTrinketUidOnPart(curPartType)
 end
 
 function TrinketEditViewBase:_GetCurChoosenTrinketUid()
-  do return EditTrinketSuitPlanModel.Instance.GetCurEditingChoosingTrinketUid end
-  return EditTrinketSuitPlanModel.Instance.GetCurEditingChoosingTrinketUid, EditTrinketSuitPlanModel.Instance
+  return EditTrinketSuitPlanModel.Instance:GetCurEditingChoosingTrinketUid()
 end
 
 return TrinketPlanEditView

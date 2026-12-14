@@ -103,8 +103,7 @@ function WorldStageTimeoutComp:CalWeekBossTimeout(createTime)
     minute = 0,
     second = 0
   }
-  do return TimeUtils.GetTimeFromServerDate end
-  return TimeUtils.GetTimeFromServerDate, timeoutDate
+  return TimeUtils.GetTimeFromServerDate(timeoutDate)
 end
 
 function WorldStageTimeoutComp:CalAbyssTimeout(createTime)

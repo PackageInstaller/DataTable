@@ -102,8 +102,7 @@ function BattleRecordMgrClient:GetRemainingPlayTime()
   if not last or not last.time then
     return 0
   end
-  do return math.max, 0 end
-  return math.max, 0, last.time - (self.recordTime or 0), self.recordTime or 0
+  return math.max(0, last.time - (self.recordTime or 0))
 end
 
 function BattleRecordMgrClient:IsHaveRecordType(frameList, recordType)
@@ -122,7 +121,29 @@ function BattleRecordMgrClient:IsHaveAttackRecord(frameList)
   end
 end
 
+local pureSyncRecordEvents = {
+  [BattleRenderEvent.MonsterIntention] = true,
+  [BattleRenderEvent.CardArgsChange] = true,
+  [BattleRenderEvent.SkillArgsChange] = true,
+  [BattleRenderEvent.SetCardHighlight] = true,
+  [BattleRenderEvent.UpdateSchoolArgs] = true,
+  [BattleRenderEvent.UpdateStateArgs] = true,
+  [BattleRenderEvent.SilverKeyAwakeArgsChange] = true,
+  [BattleRenderEvent.CommandResult] = true
+}
+
+function BattleRecordMgrClient:IsHaveActionRecord(frameList)
+  for _, frameData in ipairs(frameList or {}) do
+    if not pureSyncRecordEvents[frameData.eventId] then
+      return true
+    end
+  end
+end
+
 function BattleRecordMgrClient:PushRecordData(frameList)
+  for _, frameData in ipairs(frameList or {}) do
+    frameData.isDeleted = false
+  end
   self:CheckFirstTriggerRecord(frameList)
   self:SetRealData(frameList)
   table.insert(self.recordList, frameList)
@@ -313,7 +334,10 @@ function BattleRecordMgrClient:Tick(deltaTime)
       if bg.isPVP and not bg.battleDataCenter:IsMyCamp(curCamp) and self:IsHaveAttackRecord(self.curPlayRecordList) then
         self.recordTime = self.recordTime - (bg.DT.GetConstant("PVPSkillShowInterval") or 0.5)
       end
-      EventMgr.Instance.NewRecordSegment:Dispatch()
+      print("--------------------new record segment--------------------------------")
+      if self:IsHaveActionRecord(self.curPlayRecordList) then
+        EventMgr.Instance.NewRecordSegment:Dispatch()
+      end
     end
   end
   if not self.curPlayRecordList then
@@ -336,8 +360,7 @@ local function GetActionAwakerByFrame(frameData, eventId)
       return nil
     end
     if bg.isPVP then
-      do return role.GetRandomAwaker end
-      return role.GetRandomAwaker, role, nil, nil
+      return role:GetRandomAwaker()
     end
     local config = data.config
     return config and role:GetAwakerByUid(config.actionAwakerId) or nil
@@ -356,8 +379,7 @@ end
 
 local function IsFrameNeedWaitAwakerVisible(frameData, eventId)
   local awaker = GetActionAwakerByFrame(frameData, eventId)
-  do return IsAwakerHiddenForAction end
-  return IsAwakerHiddenForAction, awaker
+  return IsAwakerHiddenForAction(awaker)
 end
 
 function BattleRecordMgrClient:PlayCurRecordList(deltaTime)
@@ -410,9 +432,11 @@ function BattleRecordMgrClient:IsEventNeedWaiting(eventId, frameData)
   end
   if eventId == EventChangeFsm and frameData.data.newState == bc.AwakerFsmState.Attack then
     local moveBackAwaiter = "AwakerMoveBack" .. frameData.data.uid
+    local targetMarkAwaiter = "AwakerTargetMarkTimeline" .. frameData.data.uid
     if self:IsHaveAwaiterOf({
       AwakerExSkill = true,
       [moveBackAwaiter] = true,
+      [targetMarkAwaiter] = true,
       KeeperSkillTimeline = true
     }) then
       return true

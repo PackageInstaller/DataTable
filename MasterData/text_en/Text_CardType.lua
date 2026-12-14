@@ -3,6 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_CardType = readonly({
   CardType_146032_TypeName = {Text = "Fraud"},
+  CardType_153132_TypeName = {Text = "Asterism"},
   CardType_18627_TypeName = {Text = "Rouse"},
   CardType_18628_TypeName = {Text = "Command"},
   CardType_18629_TypeName = {Text = "Command"},

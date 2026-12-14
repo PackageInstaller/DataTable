@@ -22,8 +22,7 @@ function PvpTeamUnitItem:OnBind(binder)
     return not self:_ShowWithMask(self.collectionType)
   end)
   binder:BindToVisible(self.ui.Image_Mask, function()
-    do return self._ShowWithMask, self end
-    return self._ShowWithMask, self, self.collectionType
+    return self:_ShowWithMask(self.collectionType)
   end)
   local tmp = self.ui.Text_Name.gameObject:GetComponent(typeof(TMP_Text))
   local viewWidth = self.ui.ScrollView.gameObject.transform.sizeDelta.x
@@ -37,12 +36,9 @@ function PvpTeamUnitItem:OnBind(binder)
 end
 
 function PvpTeamUnitItem:_ShowWithMask(type)
-  do return table.contains, {
+  return table.contains({
     CommonDefine.PVPCollectionType.Weapon
-  } end
-  return table.contains, {
-    CommonDefine.PVPCollectionType.Weapon
-  }, type
+  }, type)
 end
 
 return PvpTeamUnitItem

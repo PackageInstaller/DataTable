@@ -915,13 +915,13 @@ local Text_AvgRole = readonly({
     Text = "เหล่าทหาร"
   },
   AvgRole_1244_RoleName = {
-    Text = "เฮลอต: ตรวนสีชาด"
+    Text = "「ชิโล」"
   },
   AvgRole_1244_Sign = {
     Text = "อย่ามายุ่งกับฉัน"
   },
   AvgRole_1245_RoleName = {
-    Text = "ราโมน่า"
+    Text = "「รามอน่า」"
   },
   AvgRole_1245_Sign = {
     Text = "รอพบคุณ."
@@ -3163,7 +3163,7 @@ local Text_AvgRole = readonly({
     Text = "โพลลักซ์"
   },
   AvgRole_2100_RoleName = {
-    Text = "เมอร์ฟี่"
+    Text = "「เมอร์ฟี่」"
   },
   AvgRole_2100_Sign = {
     Text = "จะซื้อลิมิเต็ดอิดิชั่นทั้งหมดได้อย่างไร?"
@@ -3802,53 +3802,62 @@ local Text_AvgRole = readonly({
     Text = "คาสเตอร์"
   },
   AvgRole_2420_RoleName = {
-    Text = "โอเกียร์"
+    Text = "「โอเกียร์」"
   },
-  AvgRole_2421_RoleName = {Text = "???"},
-  AvgRole_2422_RoleName = {
-    Text = "บาทหลวงหน้าซื่อใจคด"
+  AvgRole_2420_Sign = {
+    Text = "หากมีภารกิจมอบหมาย โปรดติดต่อโดยตรง."
+  },
+  AvgRole_2421_RoleName = {
+    Text = "「โอเกียร์」"
+  },
+  AvgRole_2421_Tittle = {
+    Text = "อัศวินของคุณ"
+  },
+  AvgRole_2422_RoleName = {Text = "???"},
+  AvgRole_2422_Tittle = {
+    Text = "อัศวินของคุณ"
   },
   AvgRole_2423_RoleName = {
-    Text = "ชาวบ้านผู้โง่เขลา"
+    Text = "บาทหลวงหน้าซื่อใจคด"
   },
   AvgRole_2424_RoleName = {
     Text = "ชาวบ้านผู้โง่เขลา"
   },
   AvgRole_2425_RoleName = {
-    Text = "แม่ชีผู้ใจดี"
+    Text = "ชาวบ้านผู้โง่เขลา"
   },
   AvgRole_2426_RoleName = {
-    Text = "เจ้าของคฤหาสน์ผู้วิกลจริต"
+    Text = "ชาวบ้านผู้โง่เขลา"
   },
   AvgRole_2427_RoleName = {
-    Text = "ทหารยามลาดตระเวน"
+    Text = "แม่ชีผู้ใจดี"
   },
   AvgRole_2428_RoleName = {
-    Text = "เจ้าหน้าที่สุสาน"
+    Text = "เจ้าของคฤหาสน์ผู้วิกลจริต"
   },
   AvgRole_2429_RoleName = {
-    Text = "ทหารยามใกล้ตาย"
+    Text = "ทหารยามลาดตระเวน"
   },
   AvgRole_2430_RoleName = {
-    Text = "ลอร์ดผู้ป่วยหนัก"
+    Text = "เจ้าหน้าที่สุสาน"
   },
   AvgRole_2431_RoleName = {
-    Text = "สาวน้อยผู้บริสุทธิ์"
+    Text = "ทหารยามใกล้ตาย"
   },
   AvgRole_2432_RoleName = {
-    Text = "ช่างตัดผมศัลยแพทย์ผู้เงียบขรึม"
+    Text = "ลอร์ดผู้ป่วยหนัก"
   },
   AvgRole_2433_RoleName = {
-    Text = "ชาวบ้านผู้ตื่นตระหนก"
+    Text = "สาวน้อยผู้บริสุทธิ์"
   },
   AvgRole_2434_RoleName = {
-    Text = "ชาวบ้านผู้หวาดกลัว"
+    Text = "ช่างตัดผมศัลยแพทย์ผู้เงียบขรึม"
   },
   AvgRole_2435_RoleName = {
-    Text = "ผู้ทรยศคำสาบาน·โอเกียร์"
+    Text = "ชาวบ้านผู้ตื่นตระหนก"
   },
   AvgRole_2436_RoleName = {
-    Text = "ชาวบ้านผู้โง่เขลา"
+    Text = "ชาวบ้านผู้หวาดกลัว"
   },
   AvgRole_2437_RoleName = {
     Text = "ช่างตีเหล็กผู้หวาดกลัว"
@@ -3861,6 +3870,88 @@ local Text_AvgRole = readonly({
   },
   AvgRole_2440_RoleName = {
     Text = "มอนสเตอร์"
+  },
+  AvgRole_2441_RoleName = {
+    Text = "เสียงเอื่อยเฉื่อย"
+  },
+  AvgRole_2442_RoleName = {
+    Text = "เสียงเหน็บแนม"
+  },
+  AvgRole_2442_Tittle = {
+    Text = "ผู้หยั่งรู้"
+  },
+  AvgRole_2443_RoleName = {
+    Text = "คณะกรรมตรวจสอบ"
+  },
+  AvgRole_2444_RoleName = {
+    Text = "แกรนด์ดยุก@1"
+  },
+  AvgRole_2445_RoleName = {
+    Text = "เด็กขี้กลัว"
+  },
+  AvgRole_2446_RoleName = {
+    Text = "ชายผู้กลัดกลุ้ม"
+  },
+  AvgRole_2447_RoleName = {
+    Text = "หญิงผู้โกรธเกรี้ยว"
+  },
+  AvgRole_2448_RoleName = {
+    Text = "ผู้คนที่กระซิบกระซาบ"
+  },
+  AvgRole_2449_RoleName = {
+    Text = "ซเวียร์"
+  },
+  AvgRole_2450_RoleName = {
+    Text = "เซมู"
+  },
+  AvgRole_2451_RoleName = {
+    Text = "ซเวียร์และเซมู"
+  },
+  AvgRole_2452_RoleName = {
+    Text = "เหล่าสาวใช้"
+  },
+  AvgRole_2453_RoleName = {Text = "???"},
+  AvgRole_2454_RoleName = {Text = "???"},
+  AvgRole_2455_RoleName = {Text = "???"},
+  AvgRole_2456_RoleName = {Text = "???"},
+  AvgRole_2457_RoleName = {
+    Text = "เสียงผู้หญิงอันอ่อนโยน"
+  },
+  AvgRole_2458_RoleName = {
+    Text = "ดัชเชส@2"
+  },
+  AvgRole_2459_RoleName = {Text = "???"},
+  AvgRole_2460_RoleName = {
+    Text = "ทหารสอดแนม"
+  },
+  AvgRole_2461_RoleName = {Text = "จ่า"},
+  AvgRole_2462_RoleName = {
+    Text = "กูลูกูลู"
+  },
+  AvgRole_2462_Tittle = {
+    Text = "หมวกมีชีวิตทั่วไป"
+  },
+  AvgRole_2463_Tittle = {
+    Text = "ผู้หยั่งรู้"
+  },
+  AvgRole_2464_RoleName = {
+    Text = "วิเวียน"
+  },
+  AvgRole_2465_RoleName = {
+    Text = "วิเวียน"
+  },
+  AvgRole_2466_RoleName = {Text = "???"},
+  AvgRole_2466_Sign = {
+    Text = "อัศวินของคุณ"
+  },
+  AvgRole_2467_RoleName = {
+    Text = "คุณยายผู้วิตกกังวล"
+  },
+  AvgRole_2468_RoleName = {
+    Text = "วิเวียน"
+  },
+  AvgRole_2468_Sign = {
+    Text = "กำลังนอนหลับ กรุณาอย่ารบกวน"
   },
   AvgRole_7777001_RoleName = {
     Text = "เมอร์ฟี่"

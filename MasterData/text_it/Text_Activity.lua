@@ -15,7 +15,7 @@ local Text_Activity = readonly({
     Text = "<Title:Regole dell'evento>\n Durante l'evento \"Vescovo dei Balsami\", i Custodi possono utilizzare la formazione preimpostata dal sistema che include Salvador per affrontare i livelli designati un numero illimitato di volte.\nDurante i livelli dell'evento, il Risvegliatore nella Formazione squadra non può essere modificato. \n<Title:Ricompense dell'evento>\n Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le ricompense di prova nell'interfaccia dell'evento."
   },
   Activity_116469_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_116470_ActivityName = {
     Text = "Notte Eterna del Giorno Perenne"
@@ -27,7 +27,7 @@ local Text_Activity = readonly({
     Text = "L'evento è terminato. Attualmente è disponibile solo il \"Rito di Benedizione\"."
   },
   Activity_116470_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute evento \"Oblazione d'Udienza\", \"Oblazione di Penitenza\" e \"Oblazione Devota\" attraverso la modalità a tempo limitato \"Sangue Amaro Condiviso\" e le \"Ricompense Obiettivi\". \"Oblazione d'Udienza\", \"Oblazione di Penitenza\" e \"Oblazione Devota\" possono essere utilizzate per acquistare oggetti nel \"Rito di Benedizione\", tra cui la Ruota del destino SR esclusiva dell'evento \"Il Volto del Divus\", Nucleo di Lumen, Nucleo Puro e altro ancora. \n2. Durante l'evento, \"Paesaggio Onirico: Oltre i cieli·Parte II\" sarà disponibile per Accesso libero limitato. Completare gli obiettivi dell'evento garantirà inoltre l'avatar esclusivo dell'evento \"In Nome della Chiave d'Argento: Pollux\"!\n\n<Title:Durata dell'Evento>\n1. 20 ottobre, 9:00 - 3 novembre, 9:00 (GMT+8), è possibile partecipare a tutte le modalità evento. \n2. 3 novembre, 9:00 - 10 novembre, 9:00 (GMT+8), è possibile partecipare solo al \"Rito di Benedizione\" e alle Ricompense Obiettivi. \n\n<Title:Sangue Amaro Condiviso>\n1. \"Sangue Amaro Condiviso\" è composto da 7 fasi, con 1 fase che si sblocca automaticamente ogni giorno. \n2. Ogni sfida consumerà 120 Menophin e il completamento con successo garantirà valuta evento. \n3. Dopo aver superato una fase, verrà sbloccata la funzione \"Rievoca\" per quella fase. Nota bene: l'utilizzo della funzione \"Rievoca\" non garantirà Affinità. \n4. Puoi utilizzare gli Alumni per aiutarti a superare le fasi più facilmente. \n\n<Title: Vortice di Ricordi>\n Dopo l'inizio dell'evento, riceverai automaticamente 60 \"Oblazione d'Udienza\" ogni ora, con un accumulo massimo di 25 ore. \n\n<Title:Rito di Benedizione>\n1. Il \"Rito di Benedizione\" dispone di tre negozi, con i seguenti orari di apertura:\n\"Abluzione della Carne\": Apre alle 9:00 del 20 ottobre.\n\"Contrizione dell'Anima\": Apre alle 9:00 del 21 ottobre.\n\"Estrazione dei Peccati\": Apre alle 9:00 del 22 ottobre. \n2. Ogni scambio consumerà 750 \"Oblazione d'Udienza\"/\"Oblazione di Penitenza\"/\"Oblazione Devota\", ottenendo casualmente cinque ricompense in oggetti dallo studio. \n3. Le ricompense in oggetti di ogni studio sono suddivise in \"Oggetti Speciali\" e \"Oggetti Comuni\". I reset possono ripristinare la quantità rimanente di \"Oggetti Speciali\" al limite massimo, con le seguenti regole specifiche: \n(1) Per i primi 2 reset: Quando non rimangono \"Oggetti Speciali\", il Custode può scegliere di effettuare un reset, che ripristinerà le quantità rimanenti di \"Oggetti Speciali\" e \"Oggetti Comuni\" al limite massimo; oppure continuare a scambiare. Quando non rimangono \"Oggetti Comuni\", è necessario effettuare un reset per continuare a scambiare. \n(2) Dal 3° reset in poi: Il reset può essere effettuato solo quando non rimangono \"Oggetti Comuni\". Il reset ripristinerà la quantità rimanente di \"Oggetti Comuni\" al limite massimo, e gli \"Oggetti Speciali\" non verranno più ripristinati. \n\n<Title:Bonus Evento>\n1. I Custodi che possiedono specifici Risvegliati o Ruote del destino (non è necessario che siano nella formazione) possono ottenere bonus di drop aggiuntivi per \"Oblazione d'Udienza\", \"Oblazione di Penitenza\" e \"Oblazione Devota\" dalle missioni in \"Sangue Amaro Condiviso\". I bonus specifici sono i seguenti:\nRisvegliato \"Pollux\": Illuminazione 0/1/2/3 e superiore, bonus 20%/30%/40%/50%.\nRuota del destino SSR \"Ballata del Cavaliere Distorto\": Ascensione 0/1/2/3 e superiore, bonus 20%/30%/40%/50%.\nRuota del destino SR \"Il Volto del Divus\": Ascensione 0/1/2/3 e superiore, bonus 20%/30%/40%/50%. \n2. I \"bonus evento\" di diversi Risvegliati o Ruote del destino verranno calcolati cumulativamente. \n3. Da notare che le ricompense per il primo completamento della sfida a Difficoltà Follia non saranno influenzate dai \"bonus evento\". \n\n<Title:Paesaggio Onirico>\n1. Durante l'evento, \"Paesaggio Onirico: Oltre i cieli·Parte II\" può essere sbloccato gratuitamente. \n2. Al termine dell'evento, i progressi dell'indagine di \"Paesaggio Onirico: Oltre i cieli·Parte II\" verranno conservati. Completare eventuali eventi d'indagine non terminati durante l'evento garantirà comunque ricompense d'indagine coerenti con il periodo dell'evento. Se \"Paesaggio Onirico: Oltre i cieli·Parte II\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato successivamente consumando \"Soglia della Realtà\" ×7. \n3. Indipendentemente dal fatto che sia avvenuto durante l'evento, completare \"Paesaggio Onirico: Oltre i cieli·Parte II\" garantirà \"Seguito: Sacro Cuore sanguinante\"."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute dell'evento \"Oblazione del Pubblico\", \"Oblazione Contrita\" e \"Oblazione Devota\" attraverso la modalità a tempo limitato \"Sangue Amaro Condiviso\" e le \"Ricompense obbiettivi\". \"Oblazione del Pubblico\", \"Oblazione Contrita\" e \"Oblazione Devota\" possono essere utilizzate per acquistare oggetti nel \"Rito di Benedizione\", inclusi la Ruota del destino SR esclusiva dell'evento \"Volto del Divus\", Nucleo Luminoso, Nucleo puro e molto altro.\n2. Durante l'evento, \"Paesaggio Onirico: Oltre i Cieli: Parte II\" sarà accessibile gratuitamente per un periodo limitato. Completando gli obiettivi dell'evento si otterrà anche l'avatar esclusivo dell'evento \"Con la Chiave d'Argento: Pollux\"!\n\n<Title:Durata dell'evento>\n1. Dal 20 ottobre alle 9:00 al 3 novembre alle 9:00 (GMT+8), è possibile partecipare a tutte le modalità di gioco dell'evento.\n2. Dal 3 novembre alle 9:00 al 10 novembre alle 9:00 (GMT+8), sarà possibile partecipare solo al \"Rito di Benedizione\" e alle Ricompense obbiettivi.\n\n<Title:Sangue Amaro Condiviso>\n1. \"Sangue Amaro Condiviso\" è composto da 7 livelli, con 1 livello che si sblocca automaticamente ogni giorno.\n2. Ciascuna sfida consumerà 120 Menofina e completare con successo la sfida ricompenserà con valuta dell'evento.\n3. Dopo aver superato un livello, verrà sbloccata la funzione \"Ricostituzione\" per quel livello. Attenzione: l'uso della funzione \"Ricostituzione\" non conferirà Affinità.\n4. Puoi usare il supporto degli Alumni per superare i livelli più facilmente.\n\n<Title: Vortice della Memoria>\n Dopo l'inizio dell'evento, riceverai automaticamente 60 \"Oblazione del Pubblico\" ogni ora, fino a un massimo accumulabile di 25 ore.\n\n<Title:Rito di Benedizione>\n1. Il \"Rito di Benedizione\" comprende tre negozi, con i seguenti orari di apertura:\n\"Abluzione della Carne\": apre alle 9:00 del 20 ottobre.\n\"Contrizione dell'Anima\": apre alle 9:00 del 21 ottobre.\n\"Esazione dei Peccati\": apre alle 9:00 del 22 ottobre.\n2. Ciascun riscatto consumerà 750 \"Oblazione del Pubblico\"/\"Oblazione Contrita\"/\"Oblazione Devota\", conferendo casualmente cinque ricompense oggetto dallo studio.\n3. Le ricompense oggetto di ciascuno studio sono suddivise in \"Oggetti Speciali\" e \"Oggetti comuni\". I ripristini possono riportare la quantità rimanente di \"Oggetti Speciali\" al limite massimo, secondo le seguenti regole specifiche:\n(1) Per i primi 2 ripristini: quando non rimangono più \"Oggetti Speciali\", il Custode può scegliere di ripristinare, riportando le quantità rimanenti sia degli \"Oggetti Speciali\" sia degli \"Oggetti comuni\" al limite massimo; oppure continuare a riscattare. Quando non rimangono più \"Oggetti comuni\", è necessario eseguire un ripristino per continuare a riscattare.\n(2) Dal 3º ripristino in poi: il ripristino può essere eseguito solo quando non rimangono più \"Oggetti comuni\". Il ripristino riporterà la quantità rimanente di \"Oggetti comuni\" al limite massimo, e gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title:Bonus dell'evento>\n1. I Custodi che possiedono specifici Risvegliatori o Ruote del destino (non è necessario schierarli nella formazione) possono ottenere bonus aggiuntivi di rilascio per \"Oblazione del Pubblico\", \"Oblazione Contrita\" e \"Oblazione Devota\" dalle missioni di \"Sangue Amaro Condiviso\". I bonus specifici sono i seguenti:\nRisvegliatore \"Pollux\": Illuminare 0/1/2/3 e oltre, bonus del 20%/30%/40%/50%.\nRuota del destino SSR \"Ballata del Cavaliere Distorto\": Ascensione 0/1/2/3 e oltre, bonus del 20%/30%/40%/50%.\nRuota del destino SR \"Volto del Divus\": Ascensione 0/1/2/3 e oltre, bonus del 20%/30%/40%/50%.\n2. I \"bonus dell'evento\" di diversi Risvegliatori o Ruote del destino saranno calcolati cumulativamente.\n3. Nello specifico, le ricompense per la prima sfida completata a Difficoltà Follia non saranno influenzate dai \"bonus dell'evento\".\n\n<Title:Paesaggio Onirico>\n1. Durante l'evento, \"Paesaggio Onirico: Oltre i Cieli: Parte II\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi di esplorazione di \"Paesaggio Onirico: Oltre i Cieli: Parte II\" saranno mantenuti. Completare eventuali eventi di esplorazione non terminati durante l'evento conferirà ricompense di esplorazione coerenti con quelle del periodo dell'evento. Se \"Paesaggio Onirico: Oltre i Cieli: Parte II\" non è stato sbloccato durante l'evento, sarà comunque possibile sbloccarlo al termine consumando \"Punto di partenza della realtà\" *7.\n3. Indipendentemente dal fatto che avvenga durante l'evento o meno, completare \"Paesaggio Onirico: Oltre i Cieli: Parte II\" conferirà \"Posse: Sacro Cuore Sanguinante\"."
   },
   Activity_116470_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -39,7 +39,7 @@ local Text_Activity = readonly({
     Text = "Regole dell'evento:\n1. I Custodi possono ottenere ricompense in \"Inizio di un nuovo viaggio\" dopo aver completato le missioni d'archivio designate.\n2. Dopo aver sbloccato gli \"Archivi Premium\", è possibile ottenere ricompense aggiuntive al completamento delle missioni.\n3. L'acquisto di questi \"Archivi Premium\" è a tempo limitato e non sarà più disponibile dopo la scadenza. I Custodi sono invitati a effettuare gli acquisti con giudizio entro il 3 novembre alle 9:00.\n4. Nota bene: gli \"Archivi Premium\" sbloccati durante questo evento sono validi solo per questo evento. Si consiglia ai Custodi di spendere in modo razionale."
   },
   Activity_116765_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_116818_ActivityName = {
     Text = "Contro il fato: II"
@@ -51,10 +51,10 @@ local Text_Activity = readonly({
     Text = "L'evento è terminato."
   },
   Activity_116818_ActivityTips = {
-    Text = "<Title: Contro il fato: II>\n\"Contro il fato: II\" presenta 7 stage non riaffrontabili che portano a un confronto diretto con la Visione Primordiale. Uno stage si apre in ciascuno dei primi due giorni, tre stage si aprono il terzo giorno e uno stage aggiuntivo si sblocca ogni giorno successivo.\nOgni volta che sconfiggi la Visione Primordiale Astrale corrispondente, riceverai una ricompensa.\nOgni tipo di Visione Primordiale Astrale possiede numerosi Avatar. Quando un tipo viene sconfitto da un Custode, il suo \"Conteggio residuo\" diminuisce di 1. Una volta che il Conteggio residuo raggiunge lo zero, quello stage si chiude definitivamente.\nOgni stage fornisce Reliquie diverse, che ti garantiscono potenti bonus.\nTutti gli stage richiedono un Assistente. Ogni Custode che segui può assisterti solo una volta durante l'intero evento. Utilizzare un Assistente aumenta la ricompensa finale di Affinità di un ulteriore 50% della ricompensa base.\nOgni Risvegliatore e RdD può essere schierato solo una volta al giorno.\nI Custodi devono aver completato l'Operazione 2-9 per partecipare a questo evento.\n\n<Title: Compensazione di livello>\n\"Contro il fato: II\" include un sistema di Compensazione di livello per garantire che tutti i Custodi possano combattere fianco a fianco!\nLe regole di compensazione sono le seguenti:\nNel team operativo, i corpi dei Risvegliatori sotto il livello 60 verranno compensati al Livello 60 per la sfida.\nI livelli delle abilità dei Risvegliatori sotto il 5 verranno compensati al Livello 5 per la sfida.\nI livelli del \"Presagio di Follia\" dei Risvegliatori sotto il 6 verranno compensati al Livello 6 per la sfida.\nI livelli dell'\"Attitudine Forgianima\" dei Risvegliatori sotto il 5 verranno compensati al Livello 5 per la sfida.\nSe il livello del tuo Custode è inferiore a 60, verrà compensato al Livello 60 per la sfida.\n\n<Title: Operazioni speciali>\n1. L'evento \"Operazioni speciali: Aria Celestiale\" può essere sbloccato gratuitamente durante il periodo dell'evento.\n2. Al termine dell'evento, i tuoi progressi nell'operazione \"Operazioni speciali: Aria Celestiale\" vengono conservati. Puoi ancora ottenere le ricompense dell'evento completando eventuali operazioni non terminate. Se non hai sbloccato le Operazioni speciali durante l'evento, devi prima completare \"Operazione- Regno Astrale- Capitolo Quattro\" e consumare 7 \"Punto di partenza della realtà\" per sbloccare \"Aria Celestiale.\"\n3. Sia durante l'evento che successivamente, completare \"Operazioni speciali: Aria Celestiale\" ti garantirà la \"Posse: Desiderio di riunione.\""
+    Text = "<Title:Contro il Fato: II>\n\"Contro il Fato: II\" include 7 livelli non risfidabili che affrontano direttamente la Visione Primordiale. Si apre un livello rispettivamente nei primi due giorni, tre livelli il terzo giorno e un livello aggiuntivo ogni giorno successivo.\nOgni volta che sconfiggi la Visione Primordiale Astrale corrispondente, riceverai una ricompensa.\nOgni tipo di Visione Primordiale Astrale possiede numerosi Avatar. Quando qualsiasi tipo viene sconfitto da un Custode, il suo \"Conteggio residuo\" diminuisce di 1. Quando il Conteggio residuo raggiunge lo zero, quel livello si chiude definitivamente.\nOgni livello fornisce diverse Reliquie, conferendoti potenti bonus.\nTutti i livelli richiedono un Supporto. Ciascun Custode che segui può aiutarti solo una volta durante l'intero evento. Usare un Supporto aumenta la ricompensa finale di Affinità di un ulteriore 50% rispetto alla ricompensa base.\nOgni Risvegliatore, WoD e Posse può essere schierato solo una volta al giorno.\nI Custodi devono aver completato l'Operazione 2-9 per partecipare a questo evento.\n\n<Title:Compensazione del Livello>\n\"Contro il Fato: II\" include un sistema di Compensazione del Livello per assicurare che tutti i Custodi possano combattere fianco a fianco!\nLe regole di compensazione sono le seguenti:\nNella squadra dell'operazione, i corpi dei Risvegliatori inferiori al livello 60 verranno compensati al Livello 60 per la sfida.\nI livelli delle abilità dei Risvegliatori inferiori a 5 verranno compensati al Livello 5 per la sfida.\nI livelli di \"Presagio di Follia\" dei Risvegliatori inferiori a 6 verranno compensati al Livello 6 per la sfida.\nI livelli di \"Attitudine Forgianima\" dei Risvegliatori inferiori a 5 verranno compensati al Livello 5 per la sfida.\nSe il tuo livello Custode è inferiore a 60, verrà compensato al Livello 60 per la sfida.\n\n<Title:Operazioni Speciali>\n1. L'evento \"Operazioni Speciali: Aria Celestiale\" può essere sbloccato gratuitamente durante il periodo dell'evento.\n2. Al termine dell'evento, i tuoi progressi nell'operazione per \"Operazioni Speciali: Aria Celestiale\" verranno mantenuti. Puoi ancora ottenere ricompense dell'evento completando gli Eventi d'Indagine incompiuti. Se non hai sbloccato le Operazioni Speciali durante l'evento, dovrai prima completare \"Operazione - Regno Astrale - Capitolo Quattro\" e consumare 7 \"Punto di partenza della realtà\" per sbloccare \"Aria Celestiale\".\n3. Sia durante l'evento che successivamente, completare \"Operazioni Speciali: Aria Celestiale\" ti conferirà la \"Posse: Desiderio di Riunione\"."
   },
   Activity_116818_BannerText = {
-    Text = "Evento a tempo limitato ora disponibile!"
+    Text = "Evento speciale a tempo limitato!"
   },
   Activity_117836_ActivityName = {
     Text = "Dama in Rosso"
@@ -92,6 +92,12 @@ local Text_Activity = readonly({
   Activity_119663_ActivityTips = {
     Text = "<Title:Regole dell'evento>\nDurante l'evento \"Soffio di Fertilità\", i Custodi possono utilizzare formazioni preimpostate dal sistema contenenti Thais per affrontare i livelli designati un numero illimitato di volte.\nDurante i livelli dell'evento, non è possibile apportare modifiche ai Risvegliatori nella formazione squadra.\n<Title:Ricompense dell'evento>\nDopo aver completato con successo la sfida di uno stage per la prima volta, è possibile riscuotere le ricompense di prova dall'interfaccia dell'evento."
   },
+  Activity_119664_ActivityName = {
+    Text = "Divus: La Piuma d'Onice"
+  },
+  Activity_119664_ActivityTips = {
+    Text = "<Title:Regole dell'evento>\nDurante l'evento \"Divus: La Piuma d'Onice\", i Custodi possono utilizzare la squadra preimpostata dal sistema contenente Castor per affrontare i livelli specificati un numero illimitato di volte.\nI Risvegliatori nella Formazione squadra non possono essere modificati durante i livelli dell'evento.\n<Title:Ricompense dell'evento>\nDopo aver completato la sfida di un livello per la prima volta, è possibile riscuotere una ricompensa demo nell'interfaccia dell'evento."
+  },
   Activity_119693_ActivityName = {
     Text = "Per la Chiave d'argento"
   },
@@ -102,7 +108,7 @@ local Text_Activity = readonly({
     Text = "<Title:Regole dell'evento>\nDurante l'evento, ogni Custode può selezionare 1 Risvegliatore tra 8 Risvegliatori SSR limitati dopo aver utilizzato la propria Abilità di posse 200 volte.\nL'elenco include: Doll: Inferno, Clementine, Corposant, Castor, Doresain, Kathigu-Ra, Pickman e Pollux.\nQuando un Custode seleziona un Risvegliatore che già possiede, le copie successive (dalla 2ª alla 16ª) verranno convertite in 1 Frammento di Risvegliatore e 50 Sedimento Radicale.\nDalla 17ª copia in poi, il Risvegliatore SSR limitato verrà convertito in 2 Frammenti di Gnosi Raffinati, 6 Frammenti di Gnosi e 250 Sedimento Radicale."
   },
   Activity_119693_BannerText = {
-    Text = "Risvegliatore in edizione limitata gratuito"
+    Text = "Risvegliatore Limitato Gratuito"
   },
   Activity_119694_ActivityName = {
     Text = "Guida del Portatore dell'Alba"
@@ -111,7 +117,7 @@ local Text_Activity = readonly({
     Text = "<Title:Regole dell'evento>\n1. I Custodi possono reclamare ricompense in \"Guida del Portatore dell'Alba\" dopo aver completato le missioni d'archivio designate.\n2. Dopo aver sbloccato gli \"Archivi Premium\", è possibile reclamare ricompense aggiuntive al completamento delle missioni.\n3. L'acquisto di questi \"Archivi Premium\" è a tempo limitato e non può essere effettuato dopo la scadenza. I Custodi sono invitati a effettuare gli acquisti con giudizio entro il 26 gennaio, ore 9:00.\n4. Nota bene: gli \"Archivi Premium\" sbloccati durante questo evento sono validi solo per questo evento. Si consiglia ai Custodi di spendere in modo razionale."
   },
   Activity_119694_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_119857_ActivityName = {
     Text = "Sovrano Dormiente"
@@ -149,13 +155,13 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "L'Evento è terminato. Attualmente, solo \"Il Cottage di Mouchette\" è disponibile."
   },
   Activity_122195_ActivityTips = {
-    Text = "<Title:Panoramica Evento>\n1. Durante l'evento, i Custodi potranno raccogliere le valute evento \"Visione della\"Nebbia\"\", \"Sogno della\"Nebbia\"\" ed \"Essenza della\"Nebbia\"\" attraverso la modalità a tempo limitato \"L'Io Perduto\" e le \"Ricompense Obiettivi\". \"Visione della\"Nebbia\"\", \"Sogno della\"Nebbia\"\" ed \"Essenza della\"Nebbia\"\" potranno essere utilizzate per acquistare oggetti ne \"Il Cottage di Mouchette\", tra cui la Ruota del destino SR esclusiva dell'evento \"Luce dell'Intelletto\", Nucleo di Lumen, Nucleo Puro e altro ancora. \n2. Durante l'evento, \"Connessione Multidimensionale: Battesimo d'Argento e Sangue\" sarà temporaneamente sbloccata gratuitamente. Completando gli obiettivi dell'evento riceverete inoltre l'Avatar esclusivo dell'evento \"In Nome della Chiave d'Argento: Mouchette\"!\n\n<Title:Durata Evento>\n1. 29 dicembre, 9:00 - 12 gennaio, 9:00 (GMT+8), tutte le modalità evento saranno accessibili. \n2. 12 gennaio, 9:00 - 19 gennaio, 9:00 (GMT+8), solo \"Il Cottage di Mouchette\" e le Ricompense Obiettivi saranno disponibili. \n\n<Title:L'Io Perduto>\n1. \"L'Io Perduto\" è composto da 7 fasi, con 1 fase che si sblocca automaticamente ogni giorno. \n2. Ogni sfida consumerà 120 Menophin, e il completamento con successo fornirà valuta evento. \n3. Al completamento di una fase, la funzione \"Rievocazione\" per quella fase verrà sbloccata. Nota bene: utilizzare la funzione \"Rievocazione\" non garantirà Affinità. \n4. È possibile utilizzare l'Assistenza Alumni per superare le fasi più facilmente. \n\n<Title:Il Cottage di Mouchette>\nNe \"Il Cottage di Mouchette\" sono presenti tre negozi, che apriranno nei seguenti orari: \n \"Deposito Materiali\": Apre alle 9:00 del 29 dicembre. \n \"Camera dei Sogni\": Apre alle 9:00 del 30 dicembre. \n \"Atelier dell'Essenza\": Apre alle 9:00 del 31 dicembre. \nÈ possibile selezionare gli oggetti per l'acquisto diretto nei negozi. \n\n<Title:Bonus Evento>\n1. I Custodi che possiedono specifici Risvegliati o Ruote del destino (non è necessario che siano schierati) potranno ottenere bonus aggiuntivi alle ricompense per \"Visione della\"Nebbia\"\", \"Sogno della\"Nebbia\"\" ed \"Essenza della\"Nebbia\"\" nelle missioni de \"L'Io Perduto\", con i seguenti bonus specifici: \n Risvegliato \"Mouchette\": Illuminazione 0/1/2/3 e superiore, bonus 20%/30%/40%/50%. \n Ruota del destino SSR \"Furia dell'Apocalisse\": Ascensione 0/1/2/3 e superiore, bonus 20%/30%/40%/50%. \n Ruota del destino SR \"Luce dell'Intelletto\": Ascensione 0/1/2/3 e superiore, bonus 20%/30%/40%/50%. \n2. I \"Bonus Evento\" di diversi Risvegliati o Ruote del destino vengono calcolati in modo cumulativo. \n3. Da notare che le ricompense per il primo completamento della Difficoltà Follia non saranno influenzate dai \"Bonus Evento\". \n\n<Title:Collegamento Multiversale>\n1. Durante l'evento, \"Collegamento Multiversale: Battesimo d'Argento e Sangue\" potrà essere sbloccato gratuitamente. \n2. Al termine dell'evento, i progressi dell'indagine per \"Collegamento Multiversale: Battesimo d'Argento e Sangue\" verranno conservati. Completare gli eventi d'indagine non terminati durante il periodo dell'evento fornirà comunque ricompense d'indagine coerenti con quelle dell'evento. Se \"Collegamento Multiversale: Battesimo d'Argento e Sangue\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato successivamente consumando \"Punto di partenza della realtà\" *3. \n3. Indipendentemente dal fatto che sia avvenuto durante l'evento, completare \"Collegamento Multiversale: Battesimo d'Argento e Sangue\" garantirà il \"Seguito: Dal Reame della Nebbia\"."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute dell'evento \"Conchiglia Nebbiosa\", \"Sogno Nebbioso\" ed \"Essenza Nebbiosa\" attraverso la modalità a tempo limitato \"Il Sé Perduto\" e le \"Ricompense obiettivi\". \"Conchiglia Nebbiosa\", \"Sogno Nebbioso\" ed \"Essenza Nebbiosa\" possono essere utilizzate per acquistare oggetti nel \"Cottage di Mouchette\", tra cui l'esclusiva Ruota del destino SR dell'evento \"Luce dell'Intelletto\", Nucleo Luminoso, Nucleo puro e altro ancora.\n2. Durante l'evento, \"Collegamento Multiverso: Battesimo d'Argento e Sangue\" sarà temporaneamente sbloccato gratuitamente. Completare gli obiettivi dell'evento ti ricompenserà anche con l'avatar esclusivo dell'evento \"Con la Chiave d'Argento: Mouchette\"!\n\n<Title:Durata dell'evento>\n1. Dal 29 dicembre alle 9:00 al 12 gennaio alle 9:00 (GMT+8), tutte le modalità dell'evento saranno accessibili.\n2. Dal 12 gennaio alle 9:00 al 19 gennaio alle 9:00 (GMT+8), saranno disponibili solo il \"Cottage di Mouchette\" e le Ricompense obiettivi.\n\n<Title:Il Sé Perduto>\n1. \"Il Sé Perduto\" comprende 7 livelli, con 1 livello che si sblocca automaticamente ogni giorno.\n2. Ogni sfida consumerà 120 Menofina e le sfide completate con successo conferiranno la valuta dell'evento.\n3. Al completamento di un livello, la funzione \"Ricostituzione\" per quel livello sarà sbloccata. Nota bene: l'utilizzo della funzione \"Ricostituzione\" non conferirà Affinità.\n4. Puoi usare il Supporto Alumni per aiutarti a superare i livelli più facilmente.\n\n<Title:Cottage di Mouchette>\nCi sono tre negozi nel \"Cottage di Mouchette\", che aprono nei seguenti orari:\n \"Cantina dei materiali\": apre alle 9:00 del 29 dicembre.\n \"Camera dei sogni\": apre alle 9:00 del 30 dicembre.\n \"Atelier dell'essenza\": apre alle 9:00 del 31 dicembre.\nPuoi selezionare gli oggetti per l'acquisto diretto nei negozi.\n\n<Title:Bonus evento>\n1. I Custodi in possesso di specifici Risvegliatori o Ruote del destino (non è necessario schierarli) possono ottenere bonus di ottenimento aggiuntivi per \"Conchiglia Nebbiosa\", \"Sogno Nebbioso\" ed \"Essenza Nebbiosa\" nelle missioni di livello di \"Il Sé Perduto\", con i seguenti bonus specifici:\n Risvegliatore \"Mouchette\": Illuminare 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%.\n Ruota del destino SSR \"Furia dell'Apocalisse\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%.\n Ruota del destino SR \"Luce dell'Intelletto\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%.\n2. I \"Bonus evento\" di diversi Risvegliatori o Ruote del destino sono calcolati in modo cumulativo.\n3. In particolare, le ricompense di primo completamento per le sfide a Difficoltà Follia non saranno influenzate dai \"Bonus evento\".\n\n<Title:Collegamento Multiverso>\n1. Durante l'evento, \"Collegamento Multiverso: Battesimo d'Argento e Sangue\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine per \"Collegamento Multiverso: Battesimo d'Argento e Sangue\" saranno conservati. Completare gli eventi d'indagine non terminati durante il periodo dell'evento conferirà comunque ricompense d'indagine coerenti con quelle dell'evento. Se \"Collegamento Multiverso: Battesimo d'Argento e Sangue\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato dopo l'evento consumando \"Punto di partenza della realtà\" *3.\n3. A prescindere che sia avvenuto durante l'evento o meno, completare \"Collegamento Multiverso: Battesimo d'Argento e Sangue\" conferirà la \"Posse: Dal Regno della Nebbia\"."
   },
   Activity_122195_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_122196_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_122520_ActivityName = {
     Text = "Fantasma della Città Piovosa: Replica"
@@ -167,16 +173,16 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "L'evento è terminato. Ora puoi partecipare solo al \"Forziere della Strega\"."
   },
   Activity_122520_ActivityTips = {
-    Text = "<Title:Panoramica Evento>\n1. Durante l'evento, i Custodi possono raccogliere la valuta evento attraverso la modalità a tempo limitato \"Bottega della Strega\" e le \"Ricompense Obiettivi.\" La valuta evento può essere scambiata nel \"Forziere della Strega\" per ricompense in oggetti, tra cui l'esclusiva Ruota del destino SR dell'evento \"Cappello a Tesa Larga della Strega\", Pietra filosofale, Nucleo Puro, Nucleo di Lumen e altro ancora.\n2. Durante l'evento, \"Registro Operazioni Speciali: Ombra della Città Piovosa\" sarà disponibile gratuitamente, e completando gli obiettivi dell'evento si otterrà anche l'avatar esclusivo dell'evento \"In Nome della Chiave d'Argento: \"Daffodil\"\"!\n\n<Title:Durata Evento>\n1. 12 gennaio, 9:00 - 26 gennaio, 9:00 (GMT+8), tutti i contenuti dell'evento sono disponibili per la partecipazione.\n2. 26 gennaio, 9:00 - 2 febbraio, 9:00 (GMT+8), solo il \"Forziere della Strega\" e le \"Ricompense Obiettivi\" rimarranno disponibili, mentre gli altri contenuti saranno terminati e non sarà possibile parteciparvi.\n\n<Title: Bottega della Strega>\n1. La \"Bottega della Strega\" è composta da 5 livelli, con un livello sbloccato automaticamente ogni 2 giorni.\n2. Ogni sfida consumerà 120 punti di Neuropeptide, e le sfide completate con successo ricompenseranno con valuta evento.\n3. Dopo aver completato un livello, la funzione \"Rievocazione\" per quel livello verrà sbloccata. Nota bene: utilizzando la funzione \"Rievocazione\" non si otterranno tassi di sincronizzazione.\n4. Puoi utilizzare l'Assistenza Alumni per aiutarti a completare i livelli più facilmente.\n\n<Title: Bonus Evento>\n1. I Custodi che possiedono specifici Risvegliatori o Ruote del destino (non è necessario che siano schierati) possono ricevere bonus aggiuntivi sui drop di \"Teschio di Bestia Pallida\", \"Teschio della Bestia Umbratile\" e \"Teschio di Bestia Cremisi\" nelle ricompense delle missioni della \"Bottega della Strega\", con i bonus specifici seguenti:\n Risvegliatore \"\"Daffodil\"\": Risveglio 0/1/2/3 e superiore, bonus 20%/30%/40%/50%\n Ruota SSR \"Collezione Più Preziosa\": Ascensione 0/1/2/3 e superiore, bonus 20%/30%/40%/50%\n Ruota SR \"Cappello a Tesa Larga della Strega\": Ascensione 0/1/2/3 e superiore, bonus 20%/30%/40%/50%\n2. I \"Bonus Evento\" di diversi Risvegliatori o Ruote del destino vengono calcolati in modo cumulativo.\n3. In particolare, le ricompense per il primo completamento della sfida a Difficoltà Frenesia non saranno influenzate dai \"Bonus Evento.\"\n\n<Title: Forziere della Strega>\n1. Esistono tre \"Forzieri della Strega\", con i seguenti orari di apertura:\n \"Merci Scacciapensieri\": 12 gennaio, 9:00 - 2 febbraio, 9:00.\n \"Tesori Sfarzosi\": 14 gennaio, 9:00 - 2 febbraio, 9:00.\n \"Curiosità da Collezione\": 16 gennaio, 9:00 - 2 febbraio, 9:00.\n2. Ogni scambio consumerà 750 \"Teschio di Bestia Pallida\"/\"Teschio della Bestia Umbratile\"/\"Teschio di Bestia Cremisi\", concedendo casualmente cinque ricompense in oggetti dal forziere.\n3. Le ricompense in oggetti di ogni forziere sono suddivise in \"Oggetti Speciali\" e \"Oggetti Comuni.\" Durante i ripristini, la quantità residua delle ricompense in oggetti specificati può essere ripristinata al limite massimo, con le regole specifiche seguenti:\n(1) Per i primi due ripristini: Quando non vi sono \"Oggetti Speciali\" residui, il Custode può scegliere di ripristinare. Dopo il ripristino, le quantità residue sia degli \"Oggetti Speciali\" che degli \"Oggetti Comuni\" verranno riportate al limite massimo; in alternativa, il Custode può scegliere di continuare a scambiare, e quando non vi saranno nemmeno \"Oggetti Comuni\" residui, sarà necessario effettuare un ripristino per continuare a scambiare.\n(2) A partire dal terzo ripristino: Il ripristino può essere effettuato solo quando non vi sono \"Oggetti Comuni\" residui, il che riporterà la quantità residua degli \"Oggetti Comuni\" al limite massimo, mentre gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title: Registro Operazioni Speciali>\n1. Durante l'evento, \"Registro Operazioni Speciali: Ombra della Città Piovosa\" sarà disponibile gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine per \"Registro Operazioni Speciali: Ombra della Città Piovosa\" verranno conservati. Se \"Registro Operazioni Speciali: Ombra della Città Piovosa\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato dopo la fine dell'evento consumando \"Punto di partenza della realtà\" *7.\n3. Indipendentemente dal periodo dell'evento, completare \"Registro Operazioni Speciali: Ombra della Città Piovosa\" concederà \"Chiave: Vera Sembianza della Nebbia Grigia.\""
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere la valuta dell'evento attraverso la modalità a tempo limitato \"Bottega della Strega\" e le \"Ricompense obiettivi\". La valuta dell'evento può essere scambiata nella \"Cripta della Strega\" con ricompense oggetto, tra cui l'esclusiva Ruota del destino SR dell'evento \"Cappello a tesa larga della strega\", Pietra filosofale, Nucleo puro, Nucleo Luminoso e altro ancora.\n2. Durante l'evento, \"Operazioni Speciali: Ombra di Città di Renny\" sarà disponibile gratuitamente, e completando gli obiettivi dell'evento riceverai anche l'avatar esclusivo dell'evento \"Con la Chiave d'Argento: Narciso\"!\n\n<Title:Durata dell'evento>\n1. Dal 12 gennaio alle 9:00 al 26 gennaio alle 9:00 (GMT+8), tutti i contenuti dell'evento sono disponibili per la partecipazione.\n2. Dal 26 gennaio alle 9:00 al 2 febbraio alle 9:00 (GMT+8), solo la \"Cripta della Strega\" e le \"Ricompense obiettivi\" rimarranno disponibili, mentre gli altri contenuti saranno terminati e non accessibili.\n\n<Title: Bottega della Strega>\n1. \"Bottega della Strega\" comprende 5 livelli, con un livello che si sblocca automaticamente ogni 2 giorni.\n2. Ogni sfida consumerà 120 punti di Neuropeptide e le sfide completate con successo conferiranno la valuta dell'evento.\n3. Dopo aver completato un livello, la funzione \"Ricostituzione\" per quel livello sarà sbloccata. Nota bene: l'utilizzo della funzione \"Ricostituzione\" non conferirà tassi di sincronizzazione.\n4. Puoi usare il Supporto Alumni per aiutarti a superare i livelli più facilmente.\n\n<Title: Bonus evento>\n1. I Custodi in possesso di specifici Risvegliatori o Ruote del destino (non è necessario schierarli) possono ricevere bonus di ottenimento aggiuntivi per le ricompense \"Teschio di Bestia Pallida\", \"Teschio di Bestia Ombrosa\" e \"Teschio di Bestia Cremisi\" nelle missioni di \"Bottega della Strega\", con i seguenti bonus specifici:\n Risvegliatore \"Narciso\": Risveglio 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%\n Ruota SSR \"Collezione più preziosa\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%\n Ruota SR \"Cappello a tesa larga della strega\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%\n2. I \"Bonus evento\" di diversi Risvegliatori o Ruote del destino sono calcolati in modo cumulativo.\n3. In particolare, le ricompense di primo completamento per la sfida a Difficoltà Frenesia non saranno influenzate dai \"Bonus evento\".\n\n<Title: Cripta della Strega>\n1. Ci sono tre \"Cripte della Strega\", con i seguenti orari di apertura:\n \"Merci scaccia-pensieri\": 12 gennaio, 9:00 - 2 febbraio, 9:00.\n \"Tesori splendidi\": 14 gennaio, 9:00 - 2 febbraio, 9:00.\n \"Curiosità da collezione\": 16 gennaio, 9:00 - 2 febbraio, 9:00.\n2. Ogni scambio consumerà 750 \"Teschio di Bestia Pallida\"/\"Teschio di Bestia Ombrosa\"/\"Teschio di Bestia Cremisi\", assegnando casualmente cinque ricompense oggetto dalla cripta.\n3. Le ricompense oggetto di ciascuna cripta sono suddivise in \"Oggetti Speciali\" e \"Oggetti comuni\". Durante i ripristini, la quantità rimanente delle ricompense degli oggetti specificati può essere ripristinata al limite massimo, con le seguenti regole specifiche:\n(1) Per i primi due ripristini: quando non rimangono più \"Oggetti Speciali\", il Custode può scegliere di ripristinare. Dopo il ripristino, le quantità rimanenti sia degli \"Oggetti Speciali\" che degli \"Oggetti comuni\" saranno ripristinate al limite massimo; in alternativa, il Custode può scegliere di continuare a scambiare, e quando non rimangono neanche \"Oggetti comuni\", sarà necessario effettuare un ripristino per continuare gli scambi.\n(2) A partire dal terzo ripristino: un ripristino può essere eseguito solo quando non rimangono più \"Oggetti comuni\", il che riporterà la quantità rimanente di \"Oggetti comuni\" al limite massimo, mentre gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title: Operazioni Speciali>\n1. Durante l'evento, \"Operazioni Speciali: Ombra di Città di Renny\" sarà disponibile gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine per \"Operazioni Speciali: Ombra di Città di Renny\" saranno conservati. Se \"Operazioni Speciali: Ombra di Città di Renny\" non è stata sbloccata durante l'evento, potrà comunque essere sbloccata dopo l'evento consumando \"Punto di partenza della realtà\" *7.\n3. Indipendentemente dal periodo dell'evento, completare \"Operazioni Speciali: Ombra di Città di Renny\" conferirà \"Chiave: Vero aspetto della nebbia grigia\"."
   },
   Activity_122520_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_122521_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_122803_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_122803_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Mouchette\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -196,7 +202,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
 Durante il periodo dell'evento, i Custodi possono ricevere le ricompense corrispondenti in "Grazia della Proliferazione" al completamento degli obiettivi designati.]]
   },
   Activity_122827_BannerText = {
-    Text = "Riscatta la skin gratuitamente!"
+    Text = "Ottieni la skin gratis!"
   },
   Activity_123150_ActivityName = {
     Text = "Cacciatrice di Teschi"
@@ -217,13 +223,13 @@ Durante il periodo dell'evento, i Custodi possono ricevere le ricompense corrisp
     Text = "<Title:Regole dell'evento>\nDurante l'evento \"Apostolo del mare\", i Custodi possono utilizzare squadre preimpostate dal sistema che includono Miryam per affrontare i livelli designati un numero illimitato di volte.\nDurante i livelli dell'evento, non è possibile apportare modifiche ai Risvegliatori nella formazione della squadra.\n<Title:Ricompense dell'evento>\nDopo aver completato con successo la sfida del livello per la prima volta, i giocatori possono riscattare le ricompense di prova nell'interfaccia dell'evento."
   },
   Activity_123322_ActivityName = {
-    Text = "Archivio Gelido d'Argento"
+    Text = "Archivi del Gelo d'Argento"
   },
   Activity_123322_ActivityTips = {
     Text = "<Title:Regole dell'Evento>\n1. I Custodi possono riscattare le ricompense in \"Archivi del Gelo d'Argento\" dopo aver completato le missioni archivio designate.\n2. Gli \"Archivi del Gelo d'Argento\" termineranno il 12 gennaio alle 15:00 (GMT+8).\n3. Dopo aver sbloccato gli \"Archivi Premium\", sarà possibile riscattare ricompense aggiuntive al completamento delle missioni.\n4. Nota bene: gli \"Archivi Premium\" sbloccati durante questo evento sono validi solo per questo evento. Si consiglia ai Custodi di spendere in modo razionale."
   },
   Activity_123322_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_123323_ActivityName = {
     Text = "Danza della Capra Dorata"
@@ -232,7 +238,7 @@ Durante il periodo dell'evento, i Custodi possono ricevere le ricompense corrisp
     Text = "<Title:Regole dell'Evento>\n1. I Custodi possono riscattare le ricompense in \"Danza della Capra Dorata\" dopo aver completato le missioni archivio designate.\n2. \"Danza della Capra Dorata\" terminerà il 26 gennaio alle 9:00 (GMT+8).\n3. Dopo aver sbloccato gli \"Archivi Premium\", potrai riscattare ricompense extra al completamento delle missioni.\n4. Nota bene: gli \"Archivi Premium\" sbloccati in questo evento sono validi solo durante questo evento. I Custodi sono invitati a spendere in modo oculato e razionale."
   },
   Activity_123323_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_124049_ActivityName = {
     Text = "Cervello Corrotto"
@@ -246,27 +252,8 @@ Durante il periodo dell'evento, i Custodi possono ricevere le ricompense corrisp
   Activity_124050_ActivityTips = {
     Text = "<Title:Regole dell'evento>\nDurante l'evento \"Apostolo del mare\", i Custodi possono utilizzare squadre preimpostate dal sistema che includono Miryam per affrontare i livelli designati un numero illimitato di volte.\nDurante i livelli dell'evento, non è possibile apportare modifiche ai Risvegliatori nella formazione della squadra.\n<Title:Ricompense dell'evento>\nDopo aver completato con successo la sfida del livello per la prima volta, i giocatori possono riscattare le ricompense di prova nell'interfaccia dell'evento."
   },
-  Activity_124051_ActivityName = {
-    Text = "Sacrificio Abissale: Replica"
-  },
-  Activity_124051_ActivityPlot = {
-    Text = [[
-Sul riflesso dell'oceano profondo, il sogno del suo Re si dissolve, e il Regno Divino decade.
-Ella emerge da sogni ancestrali, muovendo i passi tra le rovine di un futuro che crolla.
-Interroga l'Abisso, ma l'Abisso tace.
-Offre sacrifici all'Abisso, per udire soltanto la propria eco.]]
-  },
-  Activity_124051_ActivityStageEndContent = {
-    Text = "L'evento è terminato. Al momento è disponibile solo \"Risposta dall'Abisso\"."
-  },
-  Activity_124051_ActivityTips = {
-    Text = "<Title:Panoramica Evento>\n1. Durante il periodo dell'evento, i Custodi possono raccogliere valuta evento attraverso le modalità a tempo limitato \"Natività del Regno Divino\", \"Decreto del Sovrano\" e \"Ricompense Obiettivi\". La valuta evento può essere utilizzata in \"Risposta dell'Abisso\" per effettuare offerte e ottenere ricompense oggetto, inclusa la Ruota del destino SR a tempo limitato \"Chiamata del Mare Profondo\", Pietra Eterica, Nucleo Puro, Nucleo Luminoso e altro.\n2. Durante l'evento, \"Paesaggio Onirico: Profanazione\" sarà disponibile gratuitamente. Completando gli obiettivi dell'evento si otterrà anche l'avatar a tempo limitato \"In Nome della Chiave d'Argento: Miryam\"!\n\n<Title:Durata Evento>\n1. 9 marzo, 9:00 - 23 marzo, 9:00 (GMT+8), tutti i contenuti dell'evento sono disponibili per la partecipazione.\n2. 23 marzo, 9:00 - 30 marzo, 9:00 (GMT+8), solo \"Risposta dell'Abisso\" e \"Ricompense Obiettivi\" resteranno disponibili, gli altri contenuti saranno terminati e non sarà possibile parteciparvi.\n\n<Title: Natività del Regno Divino>\n1. \"Natività del Regno Divino\" è composta da 5 fasi, con 1 fase che si sblocca automaticamente ogni 2 giorni.\n2. Ogni sfida consumerà 120 Menophin, e il completamento con successo ricompenserà con valuta evento.\n3. Dopo aver superato una fase, la funzione \"Rievocazione\" per quella fase verrà sbloccata. Nota: l'uso della funzione \"Rievocazione\" non concede Affinità.\n4. È possibile utilizzare il supporto dell'Associazione Alumni e \"Rituale: Offerta Abissale\" per superare le fasi più facilmente.\n\n<Title: Bonus Sacrificale>\n1. I Custodi che possiedono specifici Risvegliati o Ruote del destino (non è necessario che siano in formazione) possono ottenere bonus di drop extra per \"Lacrime del Sacrificatore\", \"Sangue del Sacrificatore\" e \"Midollo del Sacrificatore\" nelle ricompense delle missioni delle fasi di \"Natività del Regno Divino\" (inclusa la Rievocazione), con i seguenti bonus:\nRisvegliato \"Miryam\": Illuminazione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%\nRuota del destino SSR \"Potere dei devoti\": Ascensione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%\nRuota del destino SR \"Chiamata del Mare Profondo\": Ascensione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%\n2. I \"Bonus Sacrificale\" di diversi Risvegliati o Ruote del destino si accumulano.\n3. In particolare, la ricompensa del primo completamento a Difficoltà Follia non sarà influenzata dal \"Bonus Sacrificale\".\n\n<Title: Risonanza: Offerta Abissale>\n1. I Custodi possono ottenere \"Cuore di Devozione\" completando gli obiettivi dell'evento.\n2. Consumando il \"Cuore di Devozione\" si attiva \"Risonanza: Offerta Abissale\", che concede i seguenti bonus:\n(1) Rende i Custodi più forti nella modalità evento \"Natività del Regno Divino\", facilitando le sfide.\n(2) Aumenta la valuta evento ottenuta dopo il completamento delle sfide di \"Natività del Regno Divino\".\n(3) Attiva la modalità evento \"Decreto del Sovrano\".\n\n<Title: Decreto del Sovrano>\nDopo aver attivato la risonanza \"Prova del Sacrificio\", si riceveranno automaticamente 60 \"Lacrime del Sacrificatore\" all'ora, con un accumulo massimo di 25 ore.\n\n<Title: Risposta dell'Abisso>\n1. \"Risposta dell'Abisso\" dispone di tre altari, con i seguenti orari di apertura:\n\"Altare delle Lacrime\": 9 marzo, 9:00 ~ 30 marzo, 9:00.\n\"Altare del Sangue\": 11 marzo, 9:00 ~ 30 marzo, 9:00.\n\"Altare delle Anime\": 13 marzo, 9:00 ~ 30 marzo, 9:00.\n2. Ogni offerta consumerà 750 \"Lacrime del Sacrificatore\"/\"Sangue del Sacrificatore\"/\"Midollo del Sacrificatore\", concedendo casualmente cinque ricompense oggetto dall'altare.\n3. Le ricompense oggetto di ogni altare sono suddivise in \"Oggetti Speciali\" e \"Oggetti Comuni\". Al ripristino, è possibile riportare la quantità residua delle ricompense oggetto designate al limite massimo, con le seguenti regole specifiche:\n(1) Per i primi 3 ripristini: Quando gli \"Oggetti Speciali\" non hanno più quantità residua, i Custodi possono scegliere di ripristinare, riportando le quantità residue di \"Oggetti Speciali\" e \"Oggetti Comuni\" al limite massimo; possono anche scegliere di continuare a offrire oggetti. Quando anche gli \"Oggetti Comuni\" non hanno più quantità residua, è necessario un ripristino per continuare a offrire oggetti.\n(2) Dal 4° ripristino in poi: Il ripristino può essere effettuato solo quando gli \"Oggetti Comuni\" non hanno più quantità residua, riportando la quantità residua degli \"Oggetti Comuni\" al limite massimo, mentre gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title: Paesaggio Onirico>\n1. Durante l'evento, \"Paesaggio Onirico: Profanazione\" sarà disponibile gratuitamente.\n2. Dopo la fine dell'evento, i progressi d'indagine di \"Paesaggio Onirico: Profanazione\" saranno conservati. Se \"Paesaggio Onirico: Profanazione\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato dopo l'evento consumando \"Soglia della Realtà\" *7.\n3. Indipendentemente dal periodo dell'evento, completare \"Paesaggio Onirico: Profanazione\" concederà \"Squadra: Festival delle maree\".\n\n<Title: Compensazione Replica>\n1. I Custodi che hanno precedentemente sbloccato \"Paesaggio Onirico: Profanazione\" riceveranno una compensazione di \"Lacrime del Sacrificatore\" *700 al momento del nuovo sblocco durante questo evento replica.\n2. I Custodi che hanno precedentemente ottenuto l'avatar a tempo limitato \"In Nome della Chiave d'Argento: Miryam\", ottenendolo nuovamente, lo vedranno convertito automaticamente in \"Invito dell'Informe\" *1.\n3. I Custodi che hanno precedentemente ottenuto il materiale di attivazione della risonanza \"Cuore di Devozione\", per ogni \"Cuore di Devozione\" aggiuntivo vedranno la conversione automatica in \"Certificato Rosa\" *5000.\n"
-  },
-  Activity_124051_BannerText = {
-    Text = "Evento a tempo limitato ora disponibile!"
-  },
   Activity_124052_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_124053_ActivityName = {
     Text = "Regina delle Spine"
@@ -274,9 +261,7 @@ Offre sacrifici all'Abisso, per udire soltanto la propria eco.]]
   Activity_124053_ActivityTips = {
     Text = "<Title:Regole dell'evento>\nDurante l'evento \"Regina delle Spine\", i Custodi possono utilizzare squadre preimpostate dal sistema che includono Wanda per affrontare i livelli designati un numero illimitato di volte.\nDurante i livelli dell'evento, non è possibile apportare modifiche ai Risvegliatori nella formazione della squadra.\n<Title:Ricompense dell'evento>\nDopo aver completato con successo la sfida del livello per la prima volta, i giocatori possono riscuotere le ricompense di prova nell'interfaccia dell'evento."
   },
-  Activity_124800_ActivityName = {
-    Text = "Il Mio Turno"
-  },
+  Activity_124800_ActivityName = {Text = "My Turn!"},
   Activity_124801_ActivityName = {
     Text = "Inversione di Fase"
   },
@@ -284,28 +269,28 @@ Offre sacrifici all'Abisso, per udire soltanto la propria eco.]]
     Text = "Voglio che tutti giochino a Carte Cosmiche!\nUn visitatore proveniente da un'altra linea temporale è entrato accidentalmente nello spazio Traphase, trasformandolo in qualcosa di radicalmente diverso da ciò che era.\nPer invertire nuovamente lo spazio, i Custodi di diverse linee temporali devono stabilire chi tra loro sia il più forte e sfidare questo visitatore."
   },
   Activity_124801_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\n1. Durante l'evento, i Custodi possono partecipare a \"Traphase\" per completare gli obiettivi nelle \"Ricompense Obiettivi\" e ottenere \"Ghiande Magiche.\"\n2. Le \"Ghiande Magiche\" possono essere utilizzate per riscattare abbondanti ricompense nelle \"Meraviglie del Round,\" tra cui l'avatar esclusivo dell'evento \"Il Mio Turno: Carta Cosmica,\" 10 emote esclusive dell'evento, oltre a \"Frammento di Sogno,\" \"Scintilla di Sogno\" e molto altro.\n3. Durante l'evento, \"Connessione Multidimensionale: Il Mio Turno\" sarà disponibile gratuitamente!\n4. Durante l'evento, i Custodi che hanno completato \"Connessione Multidimensionale: Il Mio Turno: Visitatore dall'Oltremondo\" vedranno lo sfondo di battaglia di \"Traphase\" temporaneamente sostituito con \"Il Mio Turno: Paesaggio Mentale.\"\n\n<Title: Ricompense Obiettivi>\n1. Le \"Ricompense Obiettivi\" includono \"Prova Arcana,\" \"Prova d'Onore\" e \"Prova della Soglia.\" I Custodi possono completare gli obiettivi per ottenere \"Ghiande Magiche.\"\n2. Negli obiettivi della \"Prova Arcana,\" ogni 3 Risvegliati nemici sconfitti si ottengono 10 \"Ghiande Magiche,\" fino a un massimo di 50 volte. Ogni 6 Esplosioni Aliemus scatenate si ottengono 10 \"Ghiande Magiche,\" fino a un massimo di 50 volte. Ogni 20 Carte giocate si ottengono 10 \"Ghiande Magiche,\" fino a un massimo di 50 volte.\n3. I Risvegliati, le Ruote del destino e le Squadre temporaneamente sbloccate tramite i Temi Fondamentali verranno conteggiati normalmente ai fini delle vittorie e delle carte giocate.\n\n<Title: Meraviglie del Round>\n1. I Custodi possono accumulare \"Ghiande Magiche\" per riscattare le ricompense corrispondenti. Accumulando 3.600 \"Ghiande Magiche\" si sbloccano tutte le ricompense principali, e accumulando 6.000 \"Ghiande Magiche\" si sbloccano tutte le ricompense!\n2. Completando \"Il Mio Turno: Visitatore dall'Oltremondo\" si sbloccano le ricompense per l'accumulo di 100–900 \"Ghiande Magiche,\" e completando \"Il Mio Turno: L'Istante che Riforgia il Cosmo\" si sbloccano le ricompense per l'accumulo di 1.000–6.000 \"Ghiande Magiche.\"\n\n<Title: Connessione Multidimensionale>\n1. Durante l'evento, \"Connessione Multidimensionale: Il Mio Turno\" sarà disponibile gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine di \"Connessione Multidimensionale: Il Mio Turno\" verranno conservati. Se \"Connessione Multidimensionale: Il Mio Turno\" non è stata sbloccata durante l'evento, potrà comunque essere sbloccata al termine dell'evento spendendo \"Confine della Realtà\" *3.\n3. Indipendentemente dal periodo dell'evento, completando \"Connessione Multidimensionale: Il Mio Turno\" si otterrà la ricompensa \"Squadra: Porta della Taverna.\"\n\n<Title:Durata dell'Evento>\nQuesto evento è disponibile esclusivamente dal 16 marzo alle 9:00 al 30 marzo alle 9:00 (GMT+8). L'evento termina dopo il 30 marzo alle 9:00 (GMT+8). Custodi, ricordatevi di riscattare le vostre ricompense nelle \"Meraviglie del Round\""
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono partecipare a \"Traphase\" per completare gli obiettivi in \"Ricompense degli Obiettivi\" e riscattare le \"Ghiande Magiche\".\n2. Le \"Ghiande Magiche\" possono essere utilizzate per riscattare abbondanti ricompense in \"Round Wonders\", tra cui l'avatar esclusivo dell'evento \"Tocca a Me: Carta Cosmica\", 10 emote esclusive dell'evento, nonché \"Frammento di Sogno\", \"Scintilla Onirica\" e altro ancora.\n3. Durante l'evento, \"Connessione Multidimensionale: Il Mio Turno\" sarà disponibile gratuitamente!\n4. Durante l'evento, per i Custodi che hanno completato \"Connessione Multidimensionale: Il Mio Turno: Visita dello Straniero\", lo sfondo di battaglia di \"Traphase\" sarà temporaneamente sostituito con \"Il Mio Turno: Mindscape\".\n\n<Title:Ricompense degli Obiettivi>\n1. \"Ricompense degli Obiettivi\" include \"Arcane Trial\", \"Honor Trial\" e \"Threshold Trial\". I Custodi possono completare gli obiettivi per riscattare le \"Ghiande Magiche\".\n2. Negli obiettivi di \"Arcane Trial\", ogni 3 Risvegliatori nemici sconfitti si ottengono 10 \"Ghiande Magiche\", fino a un massimo di 50 volte. Ogni 6 Esaltazioni scatenate si ottengono 10 \"Ghiande Magiche\", fino a un massimo di 50 volte. Ogni 20 Carte giocate si ottengono 10 \"Ghiande Magiche\", fino a un massimo di 50 volte.\n3. I Risvegliatori, le Ruote del destino e le Posse sbloccati temporaneamente tramite gli Argomenti Premium conteranno regolarmente ai fini dei conteggi delle vittorie e delle carte giocate.\n\n<Title:Round Wonders>\n1. I Custodi possono accumulare \"Ghiande Magiche\" per riscattare le ricompense corrispondenti. Accumulare 3.600 \"Ghiande Magiche\" sblocca tutte le ricompense principali, e accumulare 6.000 \"Ghiande Magiche\" sblocca tutte le ricompense!\n2. Completare \"Il Mio Turno: Visita dello Straniero\" sblocca le ricompense per l'accumulo di 100–900 \"Ghiande Magiche\", e completare \"Il Mio Turno: Cosmo Riforgiato\" sblocca le ricompense per l'accumulo di 1.000–6.000 \"Ghiande Magiche\".\n\n<Title:Connessione Multidimensionale>\n1. Durante l'evento, \"Connessione Multidimensionale: Il Mio Turno\" sarà disponibile gratuitamente.\n2. Al termine dell'evento, i progressi dell'operazione di \"Connessione Multidimensionale: Il Mio Turno\" verranno mantenuti. Se \"Connessione Multidimensionale: Il Mio Turno\" non è stato sbloccato durante l'evento, può comunque essere sbloccato dopo la fine dell'evento spendendo \"Punto di partenza della realtà\" *3.\n3. Indipendentemente dal fatto che avvenga o meno durante il periodo dell'evento, completare \"Connessione Multidimensionale: Il Mio Turno\" ricompenserà con la \"Posse: Apertura della Taverna\".\n\n<Title:Durata dell'evento>\nQuesto evento è disponibile solo dal 16 marzo alle 9:00 al 30 marzo alle 9:00 (GMT+8). L'evento termina dopo il 30 marzo alle 9:00 (GMT+8). Custodi, ricordatevi di riscattare le vostre ricompense in \"Round Wonders\"."
   },
   Activity_124801_BannerText = {
-    Text = "Evento a tempo limitato ora disponibile!"
+    Text = "Evento speciale a tempo limitato!"
   },
   Activity_124801_UnlockConditionExplanation = {
-    Text = "Si sblocca dopo aver completato \"Operazione Indagine\" 3-2 · Normale"
+    Text = "Clear Faded Legacy 3-2: Normal"
   },
   Activity_124834_ActivityName = {
     Text = "Incontro nella Nebbia"
   },
   Activity_124834_ActivityPlot = {
-    Text = "Morimens × Mist Sequence\nInvito Speciale Collaborazione\n\"Mi chiamo Mouchette, investigatrice di... Oh giusto, non sono più l'avanguardia di A.U.G.E. Lasciate che mi presenti di nuovo—sono Mouchette, solo una ragazza dolce e carina.\""
+    Text = "Morimens × Sequenza della Nebbia\nInvito Speciale Collaborazione\n\"Mi chiamo Mouchette, investigatrice di... Oh giusto, non sono più l'avanguardia di A.U.G.E. Lasciate che mi presenti di nuovo—sono Mouchette, solo una ragazza dolce e carina.\""
   },
   Activity_124834_ActivityTips = {
     Text = "<Title:Regole dell'evento>\nCompleta Eredità Sbiadita Cap. 1 \"Segreto orientale\" durante l'evento \"Incontro nella Nebbia\" per ottenere gratuitamente la nuova Risvegliatrice SSR Limitata \"Mouchette\"!\nDalla 2ª alla 16ª volta in cui si ottiene la stessa Risvegliatrice SSR, ciascuna verrà convertita in 1 Frammento di Risvegliatore corrispondente e 50 Sedimenti Radicali; a partire dalla 17ª volta in poi, la Risvegliatrice SSR limitata verrà convertita in 2 Frammenti di Gnosi Raffinati, 6 Frammenti di Gnosi e 250 Sedimenti Radicali."
   },
   Activity_124834_BannerText = {
-    Text = "Risvegliatore in edizione limitata gratuito"
+    Text = "Risvegliatore Limitato Gratuito"
   },
   Activity_124981_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_124982_ActivityName = {
     Text = "Paziente Dissociativo: Caos"
@@ -368,19 +353,19 @@ Offre sacrifici all'Abisso, per udire soltanto la propria eco.]]
     Text = "L'evento è terminato. Attualmente è disponibile solo \"Offerta Desolata\"."
   },
   Activity_125364_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\nDurante l'evento, i Custodi possono raccogliere la valuta evento \"Caramella allo Sciroppo di Pera\" attraverso la modalità a tempo limitato \"Matriarca d'Ossidiana\" e le \"Ricompense Obiettivi\". Le \"Caramelle allo Sciroppo di Pera\" possono essere scambiate per ricompense nell'\"Offerta Desolata\", tra cui la Ruota del destino SR esclusiva dell'evento \"Richiamo della Magnolia\", Nucleo di Lumen, Nucleo puro, Frammento di Pietra Eterica, Cristallo Mimetico e altro ancora.\n\n<Title:Matriarca d'Ossidiana>\n1. \"Matriarca d'Ossidiana\" è composta da 9 stage di materiali che possono essere affrontati direttamente in combattimento senza esplorazione, con uno stage che si sblocca ogni giorno.\n2. Ogni sfida consumerà 120 Menofina, e il completamento con successo fornirà materiali di potenziamento e valuta evento.\n3. Dopo aver completato uno stage, la funzione \"Rievocazione\" per quello stage verrà sbloccata. Nota bene: l'uso della funzione \"Rievocazione\" non concederà Affinità.\n4. È possibile utilizzare l'Assistenza degli Alumni per completare gli stage più facilmente.\n\n<Title:Bonus Evento>\n1. I Custodi che possiedono specifici Risvegliati o Ruote del destino (non è necessario che siano schierati) possono ottenere bonus aggiuntivi di drop per le \"Caramelle allo Sciroppo di Pera\" nelle missioni degli stage \"Matriarca d'Ossidiana\" (inclusa la Rievocazione). I bonus specifici sono i seguenti: \n Risvegliato \"Xu\": Illuminare 0/1/2/3 e oltre, bonus 20%/30%/40%/50%\n Ruota del destino SSR \"Rimpianti Vani\": Ascensione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%\n Ruota del destino SR \"Richiamo della Magnolia\": Ascensione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%\n2. I \"Bonus Evento\" di diversi Risvegliati o Ruote del destino verranno calcolati in modo additivo.\n3. Da notare che le ricompense del primo completamento della Difficoltà Follia non saranno influenzate dai suddetti bonus. \n\n<Title:Offerta Desolata>\n1. Ogni \"Offerta\" consumerà 750 \"Caramelle allo Sciroppo di Pera\" e concederà casualmente cinque ricompense oggetto dall'\"Offerta Desolata\". \n2. Le ricompense oggetto dell'\"Offerta Desolata\" sono suddivise in \"Oggetti Speciali\" e \"Oggetti Comuni\". Al momento del reset, la quantità rimanente delle ricompense degli Oggetti Speciali può essere ripristinata al limite, con le seguenti regole specifiche: \n(1) Per i primi 5 reset: quando non rimangono \"Oggetti Speciali\", i Custodi possono scegliere di effettuare il reset, che ripristinerà le quantità rimanenti di \"Oggetti Speciali\" e \"Oggetti Comuni\" al limite; i Custodi possono anche scegliere di continuare a scambiare, e quando non rimangono \"Oggetti Comuni\", sarà necessario effettuare un reset per continuare a scambiare. \n(2) A partire dal 6° reset: il reset può essere effettuato solo quando non rimangono \"Oggetti Comuni\", e il reset ripristinerà la quantità rimanente di \"Oggetti Comuni\" al limite, mentre gli \"Oggetti Speciali\" non verranno più ripristinati. \n\n<Title:Immersione nella Psiche>\n1. Durante l'evento, \"Sussurri Dietro il Ventaglio\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine di \"Sussurri Dietro il Ventaglio\" verranno conservati. Il completamento di qualsiasi evento d'indagine non terminato durante l'evento concederà comunque le stesse ricompense d'indagine previste durante l'evento. Se \"Sussurri Dietro il Ventaglio\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato dopo la fine dell'evento consumando \"Soglia della Realtà\"*3.\n3. Indipendentemente dal fatto che sia durante l'evento o meno, completare \"Immersione nella Psiche: Sussurri Dietro il Ventaglio\" vi concederà il \"Seguito: Echi del Maniero.\"\n\n<Title:Durata dell'Evento>\n1. 26 gennaio, 9:00 - 9 febbraio, 9:00 (GMT+8), tutti i contenuti della panoramica dell'evento sono disponibili per la partecipazione. \n2. 9 febbraio, 9:00 - 16 febbraio, 9:00 (GMT+8), rimarranno disponibili solo l'\"Offerta Desolata\" e le \"Ricompense Obiettivi\"; tutti gli altri contenuti saranno terminati e non più accessibili. \n3. Dopo il 16 febbraio, 9:00 (GMT+8), le \"Caramelle allo Sciroppo di Pera\" non scambiate verranno recuperate al tasso di 40 \"Buoni Rosa\". Controllate la vostra casella di posta per riscuoterli in tempo."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere la valuta dell'evento \"Caramella allo sciroppo di pera\" attraverso la modalità a tempo limitato \"Matriarca d'ossidiana\" e le \"Ricompense obiettivi\". \"Caramella allo sciroppo di pera\" può essere scambiata con ricompense in \"Offerta desolata\", tra cui l'esclusiva Ruota del destino SR dell'evento \"Richiamo della Magnolia\", Nucleo Luminoso, Nucleo puro, Frammento Eterico, Cristallo Mimetico e altro ancora.\n\n<Title:Matriarca d'ossidiana>\n1. \"Matriarca d'ossidiana\" è composta da 9 livelli di materiali che possono essere affrontati direttamente in battaglia senza esplorazione, con un livello che si apre ogni giorno.\n2. Ogni sfida consumerà 120 Menofina e le sfide completate con successo conferiranno materiali di coltivazione e valuta dell'evento.\n3. Dopo aver superato un livello, si sbloccherà la funzione \"Ricostituzione\" per quel livello. Nota bene: l'utilizzo della funzione \"Ricostituzione\" non conferirà Affinità.\n4. Puoi usare il Supporto Alumni per aiutarti a superare i livelli più facilmente.\n\n<Title:Bonus evento>\n1. I Custodi che possiedono specifici Risvegliatori o Ruote del destino (non è necessario schierarli) possono ottenere bonus di ottenimento aggiuntivi per \"Caramella allo sciroppo di pera\" nelle missioni di livello di \"Matriarca d'ossidiana\" (inclusa la Ricostituzione). I bonus specifici sono i seguenti:\n Risvegliatore \"Xu\": Illuminare 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%\n Ruota del destino SSR \"Rimpianti Vani\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%\n Ruota del destino SR \"Richiamo della Magnolia\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%\n2. I \"Bonus evento\" di diversi Risvegliatori o Ruote del destino saranno calcolati in modo cumulativo.\n3. In particolare, le ricompense della prima sfida completata a Difficoltà Follia non saranno influenzate dai suddetti bonus.\n\n<Title:Offerta desolata>\n1. Ogni \"Offerta\" consumerà 750 \"Caramella allo sciroppo di pera\" e conferirà casualmente cinque ricompense oggetto da \"Offerta desolata\".\n2. Le ricompense oggetto di \"Offerta desolata\" sono suddivise in \"Oggetti Speciali\" e \"Oggetti comuni\". Al momento del ripristino, la quantità rimanente delle ricompense degli oggetti speciali può essere ripristinata al limite massimo, con le seguenti regole specifiche:\n(1) Per i primi 5 ripristini: quando non rimangono più \"Oggetti Speciali\", i Custodi possono scegliere di ripristinare, reimpostando le quantità rimanenti di \"Oggetti Speciali\" e \"Oggetti comuni\" al limite massimo; i Custodi possono anche scegliere di continuare a scambiare, ma quando non ci sono più \"Oggetti comuni\", è obbligatorio effettuare un ripristino per continuare gli scambi.\n(2) A partire dal 6° ripristino: un ripristino può essere effettuato solo quando non rimangono più \"Oggetti comuni\", e il ripristino riporterà la quantità rimanente di \"Oggetti comuni\" al limite massimo, mentre gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title:L'errante>\n1. Durante l'evento, \"Sussurri dietro il ventaglio\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine per \"Sussurri dietro il ventaglio\" saranno conservati. Completare qualsiasi evento d'indagine non terminato durante l'evento conferirà comunque le stesse ricompense d'indagine del periodo dell'evento. Se \"Sussurri dietro il ventaglio\" non è stato sbloccato durante l'evento, può comunque essere sbloccato dopo la fine dell'evento consumando \"Punto di partenza della realtà\"*3.\n3. A prescindere che sia durante l'evento o meno, completare \"L'errante: Sussurri dietro il ventaglio\" ti conferirà la \"Posse: Echi del maniero\".\n\n<Title:Durata dell'evento>\n1. Dal 26 gennaio alle 9:00 al 9 febbraio alle 9:00 (GMT+8), tutti i contenuti della panoramica dell'evento sono disponibili per la partecipazione.\n2. Dal 9 febbraio alle 9:00 al 16 febbraio alle 9:00 (GMT+8), rimarranno disponibili solo \"Offerta desolata\" e le \"Ricompense obiettivi\", mentre tutti gli altri contenuti saranno terminati e non accessibili.\n3. Dopo il 16 febbraio alle 9:00 (GMT+8), le \"Caramella allo sciroppo di pera\" non scambiate saranno convertite al tasso di 40 \"Rosa dorata\". Controlla la casella di posta per riscattarle in tempo."
   },
   Activity_125364_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_125366_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_125366_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Xu\" può attivare\n<BlueQuality:Impulso della Psiche +4, Sblocco Sovraesaltazione>"
+    Text = "Dopo l'acquisto, \"Xu\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_125367_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_125368_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
@@ -415,7 +400,7 @@ Regole dell'evento:
 4. Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]]
   },
   Activity_126366_ActivityName = {
-    Text = "Offerta in Memoria del Pellegrinaggio: Capitolo Astrale V"
+    Text = "Pellegrinaggio dell'Eco: Regno Astrale V"
   },
   Activity_126366_ActivityPlot = {
     Text = "Memoria d'Illusione sigillata e archiviata, un viaggio registrato nel passato. Nei momenti del ricordo, non dimenticare di offrire il tuo reverente Tributo."
@@ -427,11 +412,7 @@ Regole dell'evento:
     Text = "<Title:Soliloqui di Panlong>\nQuesto evento Archivi include 8 pacchetti regalo; il primo pacchetto può essere riscattato gratuitamente.\nDopo aver acquistato \"Soliloqui di Panlong\", potrai riscattare immediatamente il 2° pacchetto e sbloccare i pacchetti dal 3° all'8° dopo specifici periodi di attesa.\nOttieni fino a \"Argento\" *20.000, \"Nucleo Luminoso\" *30, \"Maestro del Ciclo\", \"Orizzonte Prototipo\" e altro ancora. Acquista prima del 26 gennaio alle 9:00 per ricevere in aggiunta l'avatar esclusivo \"Dietro il Ventaglio\" e \"Invito del Senza Forma\" *10!\nGli acquisti effettuati dopo tale data non includeranno queste ricompense esclusive a tempo limitato. Dopo l'acquisto, la durata dell'archivio diventa permanente e si chiuderà solo il giorno dopo aver riscattato tutti i pacchetti regalo.\n\"Soliloqui di Panlong\" è disponibile per un tempo limitato; completa l'acquisto prima del 23 febbraio alle 9:00."
   },
   Activity_126492_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
-  },
-  Activity_127173_ActivityName = {Text = "Il Pittore"},
-  Activity_127173_ActivityTips = {
-    Text = "<Title:Regole dell'evento>\n Durante l'evento \"Il Pittore\", i Custodi possono utilizzare le formazioni preimpostate dal sistema che includono Pickman per affrontare i livelli designati un numero illimitato di volte.\n Durante i livelli dell'evento, non è possibile modificare i Risvegliatori nella Formazione squadra.\n<Title:Ricompense dell'evento>\n Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le ricompense di prova nell'interfaccia dell'evento."
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_129488_ActivityName = {
     Text = "Ferrovia Celeste Frenetica"
@@ -446,7 +427,7 @@ Regole dell'evento:
     Text = "Nuovo evento di gioco disponibile!"
   },
   Activity_129508_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_129509_ActivityName = {
     Text = "Frammenti Propizi"
@@ -473,7 +454,7 @@ Regole dell'evento:
     Text = "<Title:Regole dell'evento>\n Durante l'evento \"Vescovo dei Balsami\", i Custodi possono utilizzare la formazione preimpostata dal sistema che include Salvador per affrontare i livelli designati un numero illimitato di volte.\nDurante i livelli dell'evento, il Risvegliatore nella Formazione squadra non può essere modificato. \n<Title:Ricompense dell'evento>\n Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le ricompense di prova nell'interfaccia dell'evento."
   },
   Activity_130174_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_130175_ActivityName = {
     Text = "Rinascita sottosopra"
@@ -501,36 +482,6 @@ Durante l'esperienza degli Stadi dell'evento, i Risvegliatori nella Formazione s
 <Title:Ricompense dell'Evento>
 Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di prova possono essere riscattate nell'interfaccia dell'evento.]]
   },
-  Activity_130376_ActivityName = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Activity_130376_ActivityTips = {
-    Text = "<Title:Regole Evento>\nDurante l'evento \"Genesi: Sovrano\", i Custodi possono utilizzare squadre preimpostate dal sistema che includono Genesi: Sovrano per sperimentare i livelli designati un numero illimitato di volte.\nQuando si sperimentano i livelli dell'evento, non è possibile apportare modifiche ai Risvegliatori nella formazione della squadra.\n<Title:Ricompense Evento>\nDopo aver completato la sfida del livello per la prima volta, puoi riscuotere le ricompense dimostrative nell'interfaccia dell'evento."
-  },
-  Activity_130403_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
-  },
-  Activity_130403_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Genesi Ogier\" può attivare\n<BlueQuality:Impulso della Psiche +4, Sblocca Sovraesaltazione>"
-  },
-  Activity_130404_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
-  },
-  Activity_130404_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Tsathoggua\" può attivare\n<BlueQuality:Impulso psichico +4, sblocco Sovraesaltazione>"
-  },
-  Activity_130406_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale I"
-  },
-  Activity_130406_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Tsathoggua\" può attivare <BlueQuality:Illuminare 3>"
-  },
-  Activity_130407_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale I"
-  },
-  Activity_130407_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Genesi Ogier\" può attivare <BlueQuality:Illuminare 3>"
-  },
   Activity_130408_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
   },
@@ -538,13 +489,13 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "Dopo l'acquisto, \"Saya\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_130409_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_130409_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Saya\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_130921_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_130922_ActivityName = {
     Text = "Moskstraumen"
@@ -553,10 +504,10 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "<Title:Regole dell'evento>\nDurante l'evento \"Moskstraumen\", i Custodi possono utilizzare la formazione preimpostata dal sistema contenente Vortice per affrontare gli stage designati un numero illimitato di volte.\nDurante gli stage dell'evento, i Risvegliatori nella formazione non possono essere modificati.\n<Title:Ricompense dell'evento>\nDopo aver completato la sfida di uno stage per la prima volta, è possibile riscuotere le ricompense di prova nell'interfaccia dell'evento."
   },
   Activity_130923_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_130923_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Vortice\" può attivare\n<BlueQuality:Impulso della Psiche +4, Sblocca Sovraesaltazione>"
+    Text = "Dopo l'acquisto, \"Vortice\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_130924_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
@@ -574,7 +525,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "L'evento è terminato. Attualmente, solo \"Bottino di Vortice\" è disponibile."
   },
   Activity_130925_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute evento \"Conchiglia Uno\", \"Conchiglia Due\" e \"Conchiglia Tre\" attraverso le modalità a tempo limitato \"Vortice e il Mare\" e \"Obiettivi\". \"Conchiglia Uno\", \"Conchiglia Due\" e \"Conchiglia Tre\" possono essere utilizzate per acquistare oggetti nel \"Bottino di Vortice\", tra cui l'esclusiva Ruota del destino SR \"Follia Imprigionata\", Nucleo di Lumen, Nucleo Puro e altro.\n2. Durante l'evento, \"Immersione Psichica: Mai Più la Riva\" viene sbloccata temporaneamente e gratuitamente. Completa gli obiettivi dell'evento per ottenere anche l'avatar esclusivo \"In Nome della Chiave d'Argento: Vortice\"!\n\n<Title:Durata dell'Evento>\n1. 9 marzo, 9:00 - 6 aprile, 9:00 (GMT+8): Tutte le modalità evento sono disponibili.\n2. 6 aprile, 9:00 - 13 aprile, 9:00 (GMT+8): Solo il \"Bottino di Vortice\" e le Ricompense Obiettivi sono disponibili.\n\n<Title:Vortice e il Mare>\n1. \"Vortice e il Mare\" comprende 7 fasi, con 1 fase sbloccata automaticamente ogni giorno.\n2. Ogni sfida consuma 120 Menophin. Il completamento di una sfida ricompensa con valute evento.\n3. Dopo aver superato una fase, la funzione \"Rievocazione\" per quella fase viene sbloccata. Nota bene: l'Affinità non può essere ottenuta utilizzando la funzione \"Rievocazione\".\n4. Puoi utilizzare il Supporto degli Alumni per superare le fasi più facilmente.\n\n<Title: Bottino di Vortice>\n1. Il \"Bottino di Vortice\" dispone di tre negozi, con i seguenti orari di apertura:\n\"Tesoro Uno\": Apre alle 9:00 del 23 febbraio.\n\"Tesoro Due\": Apre alle 9:00 del 24 febbraio.\n\"Tesoro Tre\": Apre alle 9:00 del 25 febbraio.\n2. Ogni scambio consumerà 750 \"Conchiglia Uno\"/\"Conchiglia Due\"/\"Conchiglia Tre\" per ottenere casualmente cinque ricompense in oggetti dal \"Bottino di Vortice\".\n3. Le ricompense in oggetti di ogni \"Bottino di Vortice\" sono suddivise in due tipologie: \"Oggetti Speciali\" e \"Oggetti Comuni\". Durante un ripristino, la quantità residua delle ricompense in Oggetti Speciali può essere ripristinata al limite. Le regole specifiche sono le seguenti:\n(1) Primi 2 Ripristini: Quando gli \"Oggetti Speciali\" non hanno quantità residua, i Custodi possono scegliere di ripristinare, il che ripristinerà le quantità residue sia degli \"Oggetti Speciali\" che degli \"Oggetti Comuni\" al limite; oppure possono scegliere di continuare a scambiare. Quando anche gli \"Oggetti Comuni\" non hanno quantità residua, è necessario effettuare un ripristino per continuare a scambiare.\n(2) A partire dal 3° Ripristino: Il ripristino può essere effettuato solo quando gli \"Oggetti Comuni\" non hanno quantità residua. Il ripristino riporterà la quantità residua degli \"Oggetti Comuni\" al limite, mentre gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title:Bonus Evento>\n1. I Custodi che possiedono specifici Risvegliatori o Ruote del destino (non è necessario che siano schierati) possono ottenere bonus aggiuntivi sulle ricompense di \"Conchiglia Uno\", \"Conchiglia Due\" e \"Conchiglia Tre\" nelle missioni delle fasi del \"Bottino di Vortice\". I bonus specifici sono i seguenti:\nRisvegliatore \"Vortice\": Illuminazione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SSR \"L'Eden Lontano\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SR \"Follia Imprigionata\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n2. Il \"Bonus Evento\" di diversi Risvegliatori o Ruote del destino viene calcolato in modo cumulativo.\n3. In particolare, le ricompense per il primo completamento delle sfide a Difficoltà Follia non sono influenzate dal \"Bonus Evento\".\n\n<Title:Immersione Psichica>\n1. Durante l'evento, \"Immersione Psichica: Mai Più la Riva\" può essere sbloccata gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine di \"Immersione Psichica: Mai Più la Riva\" verranno conservati. Completare gli Evento d'Indagine non terminati durante l'evento garantirà comunque le stesse ricompense d'indagine previste durante l'evento. Se \"Immersione Psichica: Mai Più la Riva\" non è stata sbloccata durante l'evento, potrà comunque essere sbloccata al termine dell'evento consumando \"Soglia della Realtà\" *3.\n3. Indipendentemente dal fatto che ci si trovi nel periodo dell'evento, completare \"Immersione Psichica: Mai Più la Riva\" ricompenserà con \"Seguito: Innocenza Sommersa\"."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute dell'evento \"Conchiglia Uno\", \"Conchiglia Due\" e \"Conchiglia Tre\" attraverso la modalità a tempo limitato \"Vortice e il Mare\" e gli \"Obiettivi\". \"Conchiglia Uno\", \"Conchiglia Due\" e \"Conchiglia Tre\" possono essere utilizzate per acquistare oggetti nel \"Bottino di Vortice\", tra cui l'esclusiva Ruota del destino SR \"Follia Imprigionata\", Nucleo Luminoso, Nucleo puro e altro ancora.\n2. Durante l'evento, \"L'errante: Senza più sponde\" è temporaneamente sbloccato gratuitamente. Completa gli obiettivi dell'evento per ottenere anche l'avatar esclusivo \"Con la Chiave d'Argento: Vortice\"!\n\n<Title:Durata dell'evento>\n1. Dal 9 marzo alle 9:00 al 6 aprile alle 9:00 (GMT+8): tutte le modalità dell'evento sono disponibili.\n2. Dal 6 aprile alle 9:00 al 13 aprile alle 9:00 (GMT+8): sono disponibili solo il \"Bottino di Vortice\" e le Ricompense obiettivi.\n\n<Title:Vortice e il Mare>\n1. \"Vortice e il Mare\" comprende 7 livelli, con 1 livello che si sblocca automaticamente ogni giorno.\n2. Ogni sfida consuma 120 Menofina. Il completamento con successo di una sfida conferisce valute dell'evento.\n3. Dopo aver superato un livello, si sblocca la funzione \"Ricostituzione\" per quel livello. Nota bene: non è possibile ottenere Affinità quando si utilizza la funzione \"Ricostituzione\".\n4. Puoi usare il Supporto Alumni per superare i livelli più facilmente.\n\n<Title: Bottino di Vortice>\n1. Il \"Bottino di Vortice\" include tre negozi, con i seguenti orari di apertura:\n\"Tesoro Uno\": si apre alle 9:00 del 9 marzo.\n\"Tesoro Due\": si apre alle 9:00 del 10 marzo.\n\"Tesoro Tre\": si apre alle 9:00 dell'11 marzo.\n2. Ogni scambio consumerà 750 \"Conchiglia Uno\"/\"Conchiglia Due\"/\"Conchiglia Tre\" per ottenere casualmente cinque ricompense oggetto dal \"Bottino di Vortice\".\n3. Le ricompense oggetto in ciascun \"Bottino di Vortice\" sono divise in due tipi: \"Oggetti Speciali\" e \"Oggetti comuni\". Durante un ripristino, la quantità rimanente delle ricompense degli Oggetti Speciali può essere ripristinata al limite massimo. Le regole specifiche sono le seguenti:\n(1) Primi 2 ripristini: quando non rimangono più \"Oggetti Speciali\", i Custodi possono scegliere di ripristinare, reimpostando la quantità rimanente sia degli \"Oggetti Speciali\" che degli \"Oggetti comuni\" al limite massimo; oppure possono scegliere di continuare a scambiare. Quando si esauriscono anche gli \"Oggetti comuni\", è obbligatorio effettuare un ripristino per continuare gli scambi.\n(2) A partire dal 3° ripristino: è possibile effettuare un ripristino solo quando gli \"Oggetti comuni\" sono esauriti. Il ripristino riporterà la quantità rimanente degli \"Oggetti comuni\" al limite massimo, mentre gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title:Bonus evento>\n1. I Custodi che possiedono specifici Risvegliatori o Ruote del destino (non è necessario schierarli) possono ottenere bonus di ottenimento aggiuntivi per \"Conchiglia Uno\", \"Conchiglia Due\" e \"Conchiglia Tre\" nelle ricompense delle missioni di livello del \"Bottino di Vortice\". I bonus specifici sono i seguenti:\nRisvegliatore \"Vortice\": Illuminare 0/1/2/3 o superiore, bonus del 20%/30%/40%/50%.\nRuota del destino SSR \"L'Eden Lontano\": Ascensione 0/1/2/3 o superiore, bonus del 20%/30%/40%/50%.\nRuota del destino SR \"Follia Imprigionata\": Ascensione 0/1/2/3 o superiore, bonus del 20%/30%/40%/50%.\n2. I \"Bonus evento\" provenienti da diversi Risvegliatori o Ruote del destino si accumulano.\n3. In particolare, le ricompense di primo completamento per le sfide a Difficoltà Follia non sono influenzate dal \"Bonus evento\".\n\n<Title:L'errante>\n1. Durante l'evento, \"L'errante: Senza più sponde\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine di \"L'errante: Senza più sponde\" saranno conservati. Completare gli Eventi d'Indagine non portati a termine durante l'evento garantirà comunque le stesse ricompense d'indagine previste durante l'evento. Se \"L'errante: Senza più sponde\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato al termine dell'evento consumando \"Punto di partenza della realtà\" *3.\n3. A prescindere dal periodo dell'evento, completare \"L'errante: Senza più sponde\" conferirà \"Posse: Innocenza Sommersa\"."
   },
   Activity_130925_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -589,7 +540,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "L'evento è terminato. Al momento è disponibile solo \"Lo Scrigno del Tesoro di Wanda\"."
   },
   Activity_131090_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute evento \"Tibia Originaria\", \"Tornoceras\" e \"Rovine a Spirale\" attraverso le modalità a tempo limitato \"Banchetto di Fiamme\" e \"Ricompense Obiettivi\". Le valute evento possono essere utilizzate per acquistare oggetti nella \"Camera del Tesoro di Wanda\", tra cui l'esclusiva Ruota del destino SR \"Lo Sguardo di Isarawu\", Nucleo di Lumen, Nucleo Puro e altro.\n2. Durante l'evento, \"Immersione Psichica: Banchetto di Fiamme\" viene sbloccata temporaneamente e gratuitamente. Completa gli obiettivi dell'evento per ottenere anche l'avatar esclusivo \"In Nome della Chiave d'Argento: Wanda\"!\n\n<Title:Durata dell'Evento>\n1. 6 aprile, 9:00 - 20 aprile, 9:00 (GMT+8): Tutte le modalità evento sono disponibili.\n2. 20 aprile, 9:00 - 27 aprile, 9:00 (GMT+8): Solo la \"Camera del Tesoro di Wanda\" e le Ricompense Obiettivi sono disponibili.\n\n<Title:Città nel Lago>\n1. \"Città nel Lago\" comprende 7 fasi, con 1 fase sbloccata automaticamente ogni giorno.\n2. Ogni sfida consuma 120 Menophin. Il completamento di una sfida ricompensa con valute evento.\n3. Dopo aver superato una fase, la funzione \"Rievocazione\" per quella fase viene sbloccata. Nota bene: l'Affinità non può essere ottenuta utilizzando la funzione \"Rievocazione\".\n4. Puoi utilizzare il Supporto degli Alumni e \"Risonanza: Ordine Segreto\" per superare le fasi più facilmente.\n\n<Title:Bonus Tesoro>\n1. I Custodi che possiedono specifici Risvegliatori o Ruote del destino (non è necessario che siano schierati) possono ottenere bonus aggiuntivi sulle ricompense in valute evento nelle missioni delle fasi di \"Città nel Lago\". I bonus specifici sono i seguenti:\nRisvegliatore \"Wanda\": Illuminazione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SSR \"Editto della Regina\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SR \"Lo Sguardo di Isarawu\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n2. Il \"Bonus Tesoro\" di diversi Risvegliatori o Ruote del destino viene calcolato in modo cumulativo.\n3. In particolare, le ricompense per il primo completamento delle sfide a Difficoltà Follia non sono influenzate dal \"Bonus Tesoro\".\n\n<Title:Risonanza: Ordine Segreto>\n1. I Custodi possono ottenere \"Cuore Edonista\" completando gli obiettivi dell'evento.\n2. Consumare \"Cuore Edonista\" per attivare \"Risonanza: Ordine Segreto\" può rendere i Custodi più forti in \"Città nel Lago\", facilitando le sfide; può inoltre garantire ai Custodi valute evento aggiuntive al completamento delle fasi.\n\n<Title:Immersione Psichica>\n1. Durante l'evento, \"Banchetto di Fiamme\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine di \"Banchetto di Fiamme\" verranno conservati. Completare gli Evento d'Indagine non terminati durante l'evento garantirà comunque le stesse ricompense d'indagine previste durante l'evento. Se \"Banchetto di Fiamme\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato al termine dell'evento consumando \"Soglia della Realtà\" *3.\n3. Indipendentemente dal fatto che ci si trovi nel periodo dell'evento, completare \"Banchetto di Fiamme\" ricompenserà con \"Seguito: Banchetto della Decomposizione\".\n\n<Title:Compensazione per la Replica>\n1. I Custodi che hanno precedentemente sbloccato \"Immersione Psichica: Banchetto di Fiamme\" riceveranno un compenso di \"Tibia Originaria\" *300 al momento del nuovo sblocco durante questo evento replica.\n2. I Custodi che hanno precedentemente ottenuto l'avatar esclusivo \"In Nome della Chiave d'Argento: Wanda\" lo vedranno automaticamente convertito in 1 \"Invito dell'Informe\" al momento di un nuovo ottenimento.\n3. I Custodi che hanno precedentemente ottenuto il materiale di attivazione della Risonanza \"Cuore Edonista\" vedranno ogni \"Cuore Edonista\" in eccesso automaticamente convertito in \"Buono Rosa\" *5000."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute dell'evento \"Tibia originale\", \"Tornoceras\" e \"Rovine a Spirale\" tramite la modalità a tempo limitato \"Banchetto di Fiamme\" e le \"Ricompense degli Obiettivi\". Le valute dell'evento possono essere utilizzate per acquistare oggetti ne \"Lo scrigno dei tesori di Wanda\", inclusa l'esclusiva Ruota del destino SR \"Lo Sguardo di Isarawu\", Nucleo Luminoso, Nucleo puro e altro ancora.\n2. Durante l'evento, \"L'errante: Banchetto di Fiamme\" è temporaneamente sbloccato gratuitamente. Completa gli obiettivi dell'evento per ottenere anche l'esclusivo avatar \"Con la Chiave d'Argento: Wanda\"!\n\n<Title:Durata dell'evento>\n1. 23 marzo, 9:00 - 20 aprile, 9:00 (GMT+8): tutte le modalità dell'evento sono disponibili.\n2. 20 aprile, 9:00 - 27 aprile, 9:00 (GMT+8): sono disponibili solo \"Lo scrigno dei tesori di Wanda\" e le Ricompense degli Obiettivi.\n\n<Title:Città nel Lago>\n1. \"Città nel Lago\" ha 7 livelli, con 1 livello sbloccato automaticamente ogni giorno.\n2. Ogni sfida consuma 120 Menofina. Completare con successo una sfida ricompensa con le valute dell'evento.\n3. Dopo aver superato un livello, viene sbloccata la funzione \"Ricostituzione\" per quel livello. Nota bene: non è possibile ottenere Affinità quando si utilizza la funzione \"Ricostituzione\".\n4. Puoi usare il Supporto degli Alumni e \"Risonanza: Ordine Segreto\" per superare i livelli più facilmente.\n\n<Title:Bonus Tesoro>\n1. I Custodi che possiedono Risvegliatori o Ruote del destino specifici (non è necessario schierarli) possono ottenere bonus aggiuntivi sui drop delle valute dell'evento nelle ricompense delle missioni dei livelli di \"Città nel Lago\". I bonus specifici sono i seguenti:\nRisvegliatore \"Wanda\": Illuminare 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SSR \"Editto della Regina\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SR \"Lo Sguardo di Isarawu\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n2. Il \"Bonus Tesoro\" derivante da diversi Risvegliatori o Ruote del destino è calcolato in modo cumulativo.\n3. In particolare, le ricompense di primo completamento per le sfide a Difficoltà Follia non sono influenzate dal \"Bonus Tesoro\".\n\n<Title:Risonanza: Ordine Segreto>\n1. I Custodi possono ottenere \"Cuore dell'Edonismo\" completando gli obiettivi dell'evento.\n2. Consumare \"Cuore dell'Edonismo\" per attivare \"Risonanza: Ordine Segreto\" può rendere i Custodi più forti in \"Città nel Lago\", rendendo le sfide più semplici; può anche conferire ai Custodi valute dell'evento aggiuntive al completamento dei livelli.\n\n<Title:L'errante>\n1. Durante l'evento, \"Banchetto di Fiamme\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi dell'operazione di \"Banchetto di Fiamme\" verranno mantenuti. Completare gli Eventi d'Indagine non terminati durante l'evento conferirà comunque le stesse ricompense dell'operazione previste durante l'evento. Se \"Banchetto di Fiamme\" non è stato sbloccato durante l'evento, può comunque essere sbloccato dopo la fine dell'evento consumando \"Punto di partenza della realtà\" *3.\n3. Indipendentemente dal fatto che avvenga o meno durante il periodo dell'evento, completare \"Banchetto di Fiamme\" ricompenserà con la \"Posse: Banchetto della Decomposizione\".\n\n<Title:Compensazione della Replica>\n1. I Custodi che hanno sbloccato in precedenza \"L'errante: Banchetto di Fiamme\" riceveranno una compensazione di \"Tibia originale\" *300 sbloccandolo nuovamente durante questa replica dell'evento.\n2. I Custodi che hanno precedentemente ottenuto l'esclusivo avatar \"Con la Chiave d'Argento: Wanda\" lo vedranno automaticamente convertito in 1 \"Invito dell'Informe\" al momento del nuovo ottenimento.\n3. Per i Custodi che hanno precedentemente ottenuto il materiale di attivazione della Risonanza \"Cuore dell'Edonismo\", ogni \"Cuore dell'Edonismo\" extra verrà automaticamente convertito in \"Rosa dorata\" *5000."
   },
   Activity_131090_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -598,13 +549,13 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "Banchetto di Fiamme"
   },
   Activity_131370_ActivityName = {
-    Text = "Fortunato vincitore"
+    Text = "Vincitore Fortunato"
   },
   Activity_131370_ActivityTips = {
     Text = "<Title:Panoramica dell'Evento>\n1. Dopo aver completato le missioni Archivi designate, i Custodi possono riscattare le ricompense in \"Vincitore Fortunato\".\n2. \"Vincitore Fortunato\" terminerà il 6 aprile alle 9:00.\n3. Sblocca gli \"Archivi Premium\" per ottenere ricompense extra al completamento delle missioni.\n4. Nota bene: gli \"Archivi Premium\" sbloccati in questo evento sono validi solo per questo evento. Custodi, si prega di spendere in modo razionale."
   },
   Activity_131370_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_131849_ActivityName = {
     Text = "memoria eterna"
@@ -613,7 +564,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "<Title:memoria eterna>\n\nQuesti Archivi Limitati contengono 8 pacchetti regalo. Il primo pacchetto regalo può essere riscattato gratuitamente, mentre i pacchetti regalo dal 2 all'8 richiedono l'acquisto di \"memoria eterna\" prima di poter essere riscattati.\n\nDopo aver acquistato \"memoria eterna,\" le ricompense del 2° pacchetto regalo possono essere riscattate immediatamente; i pacchetti regalo successivi richiedono un certo tempo di attesa prima di poter essere riscattati.\n\nAcquistando \"memoria eterna\" prima delle 9:00 del 30 maggio si otterranno anche ricompense aggiuntive: avatar esclusivo \"Buon Appetito\" e \"Invito dell'Informe\" ×10! Acquistando dopo le 9:00 del 30 maggio non si otterranno più le ricompense esclusive a tempo limitato.\n\nNota bene: \"memoria eterna\" sarà disponibile per l'acquisto fino al 29 giugno, 9:00."
   },
   Activity_131849_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_132331_ActivityName = {
     Text = "Dama in Rosso"
@@ -622,7 +573,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "<Title:Regole dell'evento>\nDurante l'evento \"Dama in Rosso\", i Custodi possono utilizzare la formazione preimpostata dal sistema che include \"Sorel\" per affrontare gli Stage designati un numero illimitato di volte.\nDurante gli Stage dell'evento, i Risvegliatori nella formazione non possono essere modificati.\n<Title:Ricompense dell'evento>\nDopo aver completato la sfida di uno Stage per la prima volta, è possibile riscuotere le ricompense di prova nell'interfaccia dell'evento."
   },
   Activity_132332_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_132333_ActivityName = {
     Text = "Il Ritorno del Sovrano"
@@ -634,7 +585,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "L'evento è terminato. Attualmente è disponibile solo \"Abisso della Consapevolezza\"."
   },
   Activity_132333_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute evento \"Pensieri Esausti,\" \"Riflessioni Malinconiche\" e \"Pensieri Gioiosi\" attraverso la modalità a tempo limitato \"Sguardo del Mare Profondo\" e le \"Ricompense Obiettivi.\" Le valute evento possono essere utilizzate per acquistare oggetti nell'\"Epifania dell'Abisso,\" tra cui la Ruota del destino SR limitata dell'evento \"Trono di Pietra Azzurra,\" Nucleo di Lumen, Nucleo puro, Frammento di Pietra Eterica, Cristallo Mimetico e altro.\n2. Durante l'evento, completando gli obiettivi dell'evento è inoltre possibile ottenere l'avatar limitato dell'evento \"In Nome della Chiave d'Argento: Tulu,\" la Ruota del destino SR limitata dell'evento \"Trono di Pietra Azzurra,\" Argento e una grande quantità di valute evento!\n\n<Title:Durata dell'Evento>\n1. 6 aprile, 9:00 – 4 maggio, 9:00 (GMT+8): Tutte le modalità evento sono disponibili.\n2. 4 maggio, 9:00 – 11 maggio, 9:00 (GMT+8): Solo \"Epifania dell'Abisso\" e Ricompense Obiettivi sono disponibili.\n\n<Title:Sguardo del Mare Profondo>\n1. \"Sguardo del Mare Profondo\" comprende 5 fasi, con 1 fase sbloccata automaticamente ogni 2 giorni.\n2. Ogni tentativo di sfida consuma Menophin × 120. Completare con successo una sfida garantirà valute evento.\n3. Dopo aver superato una fase, la funzione \"Rievocazione\" per quella fase verrà sbloccata. Nota bene: l'Affinità non può essere ottenuta utilizzando la funzione \"Rievocazione.\"\n4. È possibile utilizzare il Supporto degli alumni per superare le fasi più facilmente.\n\n<Title:Bonus Contemplazione>\n1. Se un Custode possiede specifici Risvegliatori o Ruote del destino (non è necessario che siano schierati), le ricompense in valuta evento delle missioni di fase in \"Sguardo del Mare Profondo\" possono ricevere bonus di drop aggiuntivi. I bonus specifici sono i seguenti:\n·Risvegliatore \"Tulu\": Illuminare 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n·Ruota del destino SSR \"Inno al Sovrano\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n·Ruota del destino SR \"Trono di Pietra Azzurra\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n2. Il \"Bonus Contemplazione\" di diversi Risvegliatori o Ruote del destino viene calcolato in modo cumulativo.\n3. In particolare, le ricompense del primo completamento per la Difficoltà Follia non saranno influenzate dal \"Bonus Contemplazione.\"\n\n<Title: Epifania dell'Abisso>\n1. \"Epifania dell'Abisso\" è disponibile solo dal 6 aprile, 9:00 – 11 maggio, 9:00 (GMT+8).\n2. Dopo l'11 maggio, 9:00 (GMT+8), eventuali \"Pensieri Esausti,\" \"Riflessioni Malinconiche\" e \"Pensieri Gioiosi\" rimanenti non riscattati verranno convertiti al tasso di Buono Rosa × 40 per valuta e inviati tramite posta. Ricordatevi di controllare la vostra casella di posta.\n\n<Title:Immersione nella Psiche>\n1. Durante l'evento, \"Immersione nella Psiche: Giorno dell'Incoronazione\" può essere sbloccata gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine di \"Immersione nella Psiche: Giorno dell'Incoronazione\" verranno mantenuti. Completare eventuali Eventi d'Indagine non terminati durante l'evento garantirà comunque le stesse ricompense d'indagine previste durante l'evento. Se \"Immersione nella Psiche: Giorno dell'Incoronazione\" non è stata sbloccata durante l'evento, potrà comunque essere sbloccata al termine dell'evento consumando Soglia della Realtà × 3.\n3. Indipendentemente dal fatto che ci si trovi nel periodo dell'evento, completare \"Immersione nella Psiche: Giorno dell'Incoronazione\" garantirà la ricompensa \"Seguito: Benedizione delle Stelle.\"\n\n<Title:Compensazione per la Replica>\n1. I Custodi che hanno precedentemente sbloccato \"Immersione nella Psiche: Giorno dell'Incoronazione\" riceveranno Pensieri Esausti × 300 come compensazione quando la sbloccheranno nuovamente durante questo evento replica.\n2. I Custodi che hanno precedentemente ottenuto l'avatar limitato dell'evento \"In Nome della Chiave d'Argento: Tulu\" lo vedranno automaticamente convertito in Invito dell'Informe × 1 al momento di un nuovo ottenimento."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute dell'evento \"Pensieri Stanchi\", \"Riflessi Tristi\" e \"Riflessioni Gioiose\" tramite la modalità a tempo limitato \"Sguardo degli Abissi\" e le \"Ricompense degli Obiettivi\". Le valute dell'evento possono essere usate per acquistare oggetti in \"Epifania dell'Abisso\", inclusa la Ruota del destino SR a tiratura limitata \"Trono di Pietra Blu\", Nucleo Luminoso, Nucleo puro, Frammento Eterico, Cristallo Mimetico e altro ancora.\n2. Durante l'evento, completare gli obiettivi dell'evento può farti ottenere anche l'avatar a tiratura limitata \"Con la Chiave d'Argento: Tulu\", la Ruota del destino SR a tiratura limitata \"Trono di Pietra Blu\", Argento e una grande quantità di valute dell'evento!\n\n<Title:Durata dell'evento>\n1. 6 aprile, 9:00 – 4 maggio, 9:00 (GMT+8): tutte le modalità dell'evento sono disponibili.\n2. 4 maggio, 9:00 – 11 maggio, 9:00 (GMT+8): sono disponibili solo \"Epifania dell'Abisso\" e le Ricompense degli Obiettivi.\n\n<Title:Sguardo degli Abissi>\n1. \"Sguardo degli Abissi\" ha 5 livelli, con 1 livello sbloccato automaticamente ogni 2 giorni.\n2. Ogni tentativo di sfida consuma Menofina × 120. Completare con successo una sfida fa guadagnare le valute dell'evento.\n3. Dopo aver superato un livello, viene sbloccata la funzione \"Ricostituzione\" per quel livello. Nota bene: non è possibile ottenere Affinità quando si utilizza la funzione \"Ricostituzione\".\n4. Puoi usare il Supporto degli Alumni per superare i livelli più facilmente.\n\n<Title:Bonus Contemplazione>\n1. Se un Custode possiede specifici Risvegliatori o Ruote del destino (non è necessario schierarli), i drop delle valute dell'evento nelle ricompense delle missioni di livello di \"Sguardo degli Abissi\" possono ricevere bonus aggiuntivi. I bonus specifici sono i seguenti:\n: Risvegliatore \"Tulu\": Illuminare 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n: Ruota del destino SSR \"Inno al Sovrano\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n: Ruota del destino SR \"Trono di Pietra Blu\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n2. Il \"Bonus Contemplazione\" derivante da diversi Risvegliatori o Ruote del destino è calcolato in modo cumulativo.\n3. In particolare, le ricompense di primo completamento per le sfide a Difficoltà Follia non saranno influenzate dal \"Bonus Contemplazione\".\n\n<Title:Epifania dell'Abisso>\n1. \"Epifania dell'Abisso\" è disponibile solo dal 6 aprile alle 9:00 all'11 maggio alle 9:00 (GMT+8).\n2. Dopo l'11 maggio alle 9:00 (GMT+8), tutte le quantità residue non riscattate di \"Pensieri Stanchi\", \"Riflessi Tristi\" e \"Riflessioni Gioiose\" saranno convertite al tasso di Rosa dorata × 40 per valuta e inviate via posta. Ricordati di controllare la casella di posta.\n\n<Title:L'errante>\n1. Durante l'evento, \"L'errante: Giorno dell'incoronazione\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi dell'operazione di \"L'errante: Giorno dell'incoronazione\" verranno mantenuti. Completare qualsiasi Evento d'Indagine non terminato durante l'evento conferirà comunque le stesse ricompense dell'operazione previste durante l'evento. Se \"L'errante: Giorno dell'incoronazione\" non è stato sbloccato durante l'evento, può comunque essere sbloccato dopo la fine dell'evento consumando Punto di partenza della realtà × 3.\n3. Indipendentemente dal fatto che avvenga o meno durante il periodo dell'evento, completare \"L'errante: Giorno dell'incoronazione\" ti ricompenserà con la \"Posse: Benedizione delle Stelle\".\n\n<Title:Compensazione della Replica>\n1. I Custodi che hanno sbloccato in precedenza \"L'errante: Giorno dell'incoronazione\" riceveranno Pensieri Stanchi × 300 come compensazione sbloccandolo nuovamente durante questa replica dell'evento.\n2. Per i Custodi che hanno precedentemente ottenuto l'avatar a tiratura limitata \"Con la Chiave d'Argento: Tulu\", questo verrà automaticamente convertito in Invito dell'Informe × 1 al momento del nuovo ottenimento."
   },
   Activity_132333_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -658,7 +609,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "Regole dell'Evento:\n1. Dopo aver completato le missioni archivio designate, i Custodi possono riscattare le ricompense in \"Traduzione Suggerita\".\n2. Dopo aver sbloccato gli \"Archivi Premium\", il completamento delle missioni garantirà ricompense aggiuntive.\n3. Gli \"Archivi Premium\" di questo evento hanno una finestra di acquisto limitata. Non saranno più disponibili per l'acquisto dopo la scadenza. Si prega di acquistare a propria discrezione prima del 20 maggio alle 9:00.\n6. Nota bene: gli \"Archivi Premium\" sbloccati in questo evento sono validi solo per questo evento. Si prega di spendere in modo oculato."
   },
   Activity_132908_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_132934_ActivityName = {
     Text = "Con Nardo e Mirra"
@@ -667,10 +618,10 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "<Title:Introduzione>\n·Durante l'evento, i Custodi possono riscattare le ricompense corrispondenti in \"Con Nardo e Mirra\" dopo aver completato gli obiettivi designati."
   },
   Activity_132934_BannerText = {
-    Text = "Riscatta la skin gratuitamente!"
+    Text = "Ottieni la skin gratis!"
   },
   Activity_133271_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_133272_ActivityName = {
     Text = "La Grande Conquista: Replica"
@@ -694,10 +645,10 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "<Title:Regole dell'Evento>\n1. Dopo aver completato i compiti designati degli Archivi, i Custodi possono riscuotere le ricompense in \"L'Heure du Thé.\"\n2. \"L'Heure du Thé\" terminerà il 18 maggio alle 9:00.\n3. Sblocca gli \"Archivi Premium\" per riscuotere ricompense extra al completamento dei compiti.\n4. Nota bene: gli \"Archivi Premium\" sbloccati in questo evento sono validi solo per questo evento. Custodi, consumate in modo razionale."
   },
   Activity_133301_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_134393_ActivityName = {
-    Text = "Verso le Stelle"
+    Text = "Ex Stellaris"
   },
   Activity_134393_ActivityPlot = {
     Text = "Accedi ogni giorno per riscattare la Ruota del destino SSR commemorativa a tempo limitato \"Ex Stellaris,\" fino a un totale di 16!"
@@ -706,7 +657,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "<Title:Regole dell'Evento>\n·Durante l'evento, i Custodi possono accedere ogni giorno per riscattare la Ruota del destino SSR commemorativa a tempo limitato \"Alle stelle\" in \"Verso le Stelle,\" per un totale di 16 riscatti.\n·Le ricompense verranno sbloccate in sequenza in base agli accessi cumulativi del Custode. Le ricompense di accesso giornaliero verranno aggiornate alle 9:00 (GMT+8)."
   },
   Activity_134393_BannerText = {
-    Text = "AdM SSR in edizione limitata gratuita"
+    Text = "RdD SSR in edizione limitata gratis"
   },
   Activity_138582_ActivityName = {
     Text = "Corte dei Fiori"
@@ -715,7 +666,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "<Title:Regole Evento>\n1. Dopo aver completato le missioni degli archivi specificate, i Custodi possono riscuotere le ricompense in \"Corte dei Fiori.\"\n2. \"Corte dei Fiori\" terminerà il 15 giugno, 09:00.\n3. Dopo aver sbloccato gli \"Archivi Premium,\" è possibile riscuotere ricompense aggiuntive al completamento delle missioni.\n4. Nota bene: Gli \"Archivi Premium\" sbloccati in questo evento sono validi solo per questo evento. Si prega di spendere con saggezza a propria discrezione."
   },
   Activity_138582_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_139116_ActivityName = {
     Text = "Incontro Onirico"
@@ -745,10 +696,19 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "L'evento è terminato."
   },
   Activity_139591_ActivityTips = {
-    Text = "<Title: Miaobbligo!>\nMiaobbligo! presenta 7 stadi unici e non ripetibili che devono essere affrontati direttamente. Un nuovo stadio viene sbloccato ogni giorno.\nSconfiggere il corrispondente \"Gatto Nero Dimensionale\" in ogni sfida contribuisce al progresso dell'evento. Le ricompense possono essere riscattate tramite il \"Registro Catture Gatti\".\nOgni \"Gatto Nero Dimensionale\" ha numerosi duplicati: le sfide possono essere tentate un numero illimitato di volte durante l'evento e supportano la battaglia automatica.\nOgni stadio fornisce diverse Reliquie che concedono potenti bonus.\nTutti gli stadi richiedono un Custode di Supporto. Durante l'evento, ogni Custode seguito reciprocamente può fornirti Supporto solo una volta.\n\n\n<Title: Compensazione Livello>\nMiaobbligo! include un sistema di compensazione del Livello affinché tutti i Custodi possano combattere fianco a fianco!\nLe regole di compensazione sono le seguenti:\nI Risvegliatori nella tua squadra con Livello inferiore a 60 verranno compensati al Livello 60 per la durata della sfida.\nI Risvegliatori nella tua squadra con Livello abilità inferiore a 5 verranno compensati al Livello abilità 5 per la durata della sfida.\nI Risvegliatori nella tua squadra con Presagio di Follia inferiore al Livello 6 verranno compensati al Livello 6 per la durata della sfida.\nI Risvegliatori nella tua squadra con Attitudine Forgianima inferiore al Livello 5 verranno compensati al Livello 5 per la durata della sfida.\nI Custodi con Livello inferiore a 60 verranno compensati al Livello 60 per la durata della sfida.\n\n<Title: Registro Catture Gatti Neri>\nDurante l'evento, sconfiggere il corrispondente \"Gatto Nero Dimensionale\" accumula il progresso della missione, permettendo ai Custodi di riscattare le ricompense tramite il \"Registro Catture Gatti\". Il Registro è diviso in due sezioni: \"Registro Catture Personale\" e \"Registro Catture Campus\". Il \"Registro Catture Personale\" tiene traccia del progresso individuale di ogni Custode. Il \"Registro Catture Campus\" tiene traccia del progresso combinato di tutti i Custodi dell'intero campus.\n\n<Title: Classifiche Catture>\nDurante l'evento, i Custodi possono visualizzare la \"Classifica Custodi\" e la \"Classifica Supporto\" sotto \"Classifiche Catture\".\n\n<Title: Durata dell'Evento>\nI Custodi possono accedere alla pagina dell'evento e partecipare alla sfida prima delle 9:00 del 15 giugno (GMT+8). Nessun nuovo Custode sarà ammesso dopo tale orario. I Custodi che si sono già uniti possono continuare a partecipare se l'evento non si è ancora concluso.\nSe le \"Catture Totali\" vengono raggiunte prima delle 9:00 del 15 giugno (GMT+8), l'evento terminerà il 29 giugno alle 9:00 (GMT+8). Se le \"Catture Totali\" non vengono raggiunte entro tale data, l'evento terminerà 14 giorni dopo il raggiungimento delle \"Catture Totali\"."
+    Text = "<Title: Miaobbligo!>\nMiaobbligo! presenta 7 stadi unici e non ripetibili che devono essere affrontati direttamente. Un nuovo stadio viene sbloccato ogni giorno.\nSconfiggere il corrispondente \"Gatto Nero Dimensionale\" in ogni sfida contribuisce al progresso dell'evento. Le ricompense possono essere riscattate tramite il \"Registro Catture Gatti\".\nOgni \"Gatto Nero Dimensionale\" ha numerosi duplicati: le sfide possono essere tentate un numero illimitato di volte durante l'evento e supportano la battaglia automatica.\nOgni stadio fornisce diverse Reliquie che concedono potenti bonus.\nTutti gli stadi richiedono un Custode di Supporto. Durante l'evento, ogni Custode seguito reciprocamente può fornirti Supporto solo una volta.\n\n\n<Title: Compensazione Livello>\nMiaobbligo! include un sistema di compensazione del Livello affinché tutti i Custodi possano combattere fianco a fianco!\nLe regole di compensazione sono le seguenti:\nI Risvegliatori nella tua squadra con Livello inferiore a 60 verranno compensati al Livello 60 per la durata della sfida.\nI Risvegliatori nella tua squadra con Livello abilità inferiore a 5 verranno compensati al Livello abilità 5 per la durata della sfida.\nI Risvegliatori nella tua squadra con Presagio di Follia inferiore al Livello 6 verranno compensati al Livello 6 per la durata della sfida.\nI Risvegliatori nella tua squadra con Attitudine Forgianima inferiore al Livello 5 verranno compensati al Livello 5 per la durata della sfida.\nI Custodi con Livello inferiore a 60 verranno compensati al Livello 60 per la durata della sfida.\n\n<Title:Registro Catture Gatti Neri>\nDurante l'evento, sconfiggere il corrispondente \"Gatto Nero Dimensionale\" accumula il progresso della missione, permettendo ai Custodi di riscattare le ricompense tramite il \"Registro Catture Gatti\". Il Registro è diviso in due sezioni: \"Registro Catture Personale\" e \"Registro Catture Campus\". Il \"Registro Catture Personale\" tiene traccia del progresso individuale di ogni Custode. Il \"Registro Catture Campus\" tiene traccia del progresso combinato di tutti i Custodi dell'intero campus.\n\n<Title:Classifiche Catture>\nDurante l'evento, i Custodi possono visualizzare la \"Classifica Custodi\" e la \"Classifica Supporto\" sotto \"Classifiche Catture\".\n\n<Title:Durata dell'Evento>\nI Custodi possono accedere alla pagina dell'evento e partecipare alla sfida prima delle 9:00 del 15 giugno (GMT+8). Nessun nuovo Custode sarà ammesso dopo tale orario. I Custodi che si sono già uniti possono continuare a partecipare se l'evento non si è ancora concluso.\nSe le \"Catture Totali\" vengono raggiunte prima delle 9:00 del 15 giugno (GMT+8), l'evento terminerà il 29 giugno alle 9:00 (GMT+8). Se le \"Catture Totali\" non vengono raggiunte entro tale data, l'evento terminerà 14 giorni dopo il raggiungimento delle \"Catture Totali\"."
   },
   Activity_139591_BannerText = {
-    Text = "Evento a tempo limitato ora disponibile!"
+    Text = "Evento speciale a tempo limitato!"
+  },
+  Activity_139672_ActivityName = {
+    Text = "Il Richiamo della Grande Zucca: Replica"
+  },
+  Activity_139672_ActivityTips = {
+    Text = "<Title:Introduzione>\nL’inquietante luce delle candele, un vivace banchetto notturno: la piccola strega a caccia di dolci fa il suo grandioso ingresso circondata dai fantasmi!\n«Mani in alto! Voglio tutte le vostre caramelle mou, il cioccolato, le caramelle al latte, le gelatine alla frutta... Anzi, dammi tutte le caramelle che hai!»\n«Dici che lo zucchero filato è troppo appiccicoso da incartare? Ugh, dammelo e basta! Lo mangerò subito.»\n\n<Title:Regole dell’evento>\n1. Durante l’evento, partecipa alla Lotteria Skin usando le «Caramelle di Zucca Spettrale» per ottenere il costume a 4 stelle di Murphy, «Ladro di Caramelle»!\n2. La prima estrazione è gratuita! Ogni acquisto di «Caramelle di Zucca Spettrale» richiede «Argento primordiale» ×60. Dalla 2ª alla 10ª estrazione servono rispettivamente ×1/2/2/3/5/5/5/5/5 «Caramelle di Zucca Spettrale».\n3. Dalla 5ª estrazione in poi c’è la possibilità di ottenere una Skin Risvegliato a 4 stelle. La Skin è garantita entro 10 estrazioni.\n4. I Custodi che hanno già ottenuto il costume a 4 stelle «Ladro di Caramelle» riceveranno al suo posto il «Nucleo Riavvolgimento Anima».\n5. Al termine dell’evento, le «Caramelle di Zucca Spettrale» rimanenti verranno ritirate tramite posta e rimborsate al prezzo originale in Argento primordiale."
+  },
+  Activity_139672_BannerText = {
+    Text = "Lotteria skin a tempo limitato ora disponibile!"
   },
   Activity_139922_ActivityName = {
     Text = "Shaggai Ipnotico"
@@ -784,7 +744,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "<Title:Regole dell'evento>\nDurante l'evento \"Dama delle Profondità\", i Custodi possono utilizzare la squadra preimpostata dal sistema contenente Murphy per affrontare i livelli specificati un numero illimitato di volte.\nI Risvegliatori nella Formazione squadra non possono essere modificati durante i livelli dell'evento.\n<Title:Ricompense dell'evento>\nDopo aver completato la sfida di un livello per la prima volta, è possibile riscuotere una ricompensa demo nell'interfaccia dell'evento."
   },
   Activity_140080_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_140081_ActivityName = {
     Text = "La Fiamma Vivente"
@@ -802,7 +762,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "L'evento è terminato, attualmente è possibile partecipare solo a \"Fortezza Nascosta\""
   },
   Activity_140082_ActivityTips = {
-    Text = "<Title:Introduzione all'Evento>\n1, Durante l'evento, i Custodi possono raccogliere le valute dell'evento \"\" Sigillo \" della Ricchezza\",\"\" Sigillo \" della Morte\" e \"\" Sigillo \" della Guerra\" tramite le modalità a tempo limitato \"Caccia dei carbonizzati\",\"Il Falò Silenzioso\" e gli Obiettivi.\"\" Sigillo \" della Ricchezza\",\"\" Sigillo \" della Morte\" e \"\" Sigillo \" della Guerra\" possono essere utilizzati per acquistare oggetti in \"Una Base Nascosta\", inclusa la Ruota del destino SR limitata all'evento \"Sole Imminente\", Nucleo Luminoso, Nucleo puro e altro.\n2, Durante l'evento,\"Tormento Eterno\" sarà sbloccato gratuitamente a tempo limitato; completando gli Obiettivi dell'evento si potrà ottenere anche l'avatar limitato all'evento \"Con la Chiave d'Argento: Kathigu-Ra\"!\n\n<Title:Durata dell'Evento>\n1, Dal 7 settembre alle 9:00 al 5 ottobre alle 9:00(GMT+8), tutte le modalità dell'evento sono disponibili.\n2, Dal 5 ottobre alle 9:00 al 12 ottobre alle 9:00(GMT+8), sarà possibile partecipare solo a \"Una Base Nascosta\" e agli Obiettivi.\n\n<Title:Caccia dei carbonizzati>\n1,\"Caccia dei carbonizzati\" include 7 Stadi, uno sbloccato automaticamente ogni 1 giorno.\n2, Ogni sfida consumerà\"Menofina\" × 120; il successo nella sfida farà ottenere valuta dell'evento.\n3, Dopo aver Azzerate uno Stadio, si sblocca la funzione \"Ricostituzione\" per quello Stadio. Nota: quando si utilizza la funzione \"Ricostituzione\", non è possibile ottenere Affinità.\n4, Puoi utilizzare il Supporto dell'associazione alumni per superare i livelli più facilmente.\n\n<Title: Una Base Nascosta>\n\"Una Base Nascosta\" dispone di tre negozi, con i seguenti orari di apertura:\n·\"Camera del Tesoro\": apre il 7 settembre alle ore 9.\n·\"Sala Incarichi\": apre l'8 settembre alle ore 9.\n·\"Accampamento di Guerra\": apre il 9 settembre alle ore 9.\nAll'interno del negozio è possibile selezionare gli oggetti e acquistarli direttamente.\n\n<Title:Bonus Evento>\n1, Se i Custodi possiedono determinati Risvegliatori o Ruote del destino(non è richiesto che siano in squadra), i \"\" Sigillo \" della Ricchezza\",\"\" Sigillo \" della Morte\" e \"\" Sigillo \" della Guerra\" nelle ricompense delle missioni degli Stadi di \"Caccia dei carbonizzati\" riceveranno un bonus di drop aggiuntivo. I dettagli del bonus sono i seguenti:\n·Risvegliatore \"Kathigu-Ra\": Illuminare 0/1/2/3 e oltre, bonus 20%/30%/40%/50%.\n·Ruota del destino SSR \"Morte Color Ambra\": Ascensione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%.\n·Ruota del destino SR \"Sole Imminente\": Ascensione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%.\n2, Il \"Bonus Evento\" di diversi Risvegliatori o Ruote del destino viene calcolato in modo cumulativo.\n3, In particolare, le ricompense della prima vittoria in Difficoltà Follia non saranno influenzate dal \"Bonus Evento\".\n\n<Title: Il Falò Silenzioso>\n1, Ogni ora si ottengono automaticamente 60 \"\" Sigillo \" della Ricchezza\", con un massimo di accumulo di 25 ore.\n\n<Title:L'errante>\n1, Durante l'evento,\"Tormento Eterno\" può essere sbloccato gratuitamente.\n2, Al termine dell'evento, il progresso delle indagini di \"Tormento Eterno\" verrà conservato; completando gli Eventi d'Indagine non completati durante l'evento si potranno ottenere le stesse ricompense di indagine disponibili durante l'evento. Se \"Tormento Eterno\" non è stato sbloccato durante l'evento, sarà comunque possibile sbloccarlo dopo la fine dell'evento consumando \"Punto di partenza della realtà\" ×3.\n3, Indipendentemente dal fatto che si sia durante l'evento o meno, dopo aver Azzerate \"L'errante: Tormento Eterno\" si potrà ottenere \"Posse: Sole Immortale\"."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute dell'evento \"Sigillo\" della Ricchezza, \"Sigillo\" della Morte e \"Sigillo\" della Guerra tramite le modalità a tempo limitato \"Caccia dei carbonizzati\", \"Il Falò Silenzioso\" e gli Obiettivi. Il \"Sigillo\" della Ricchezza, il \"Sigillo\" della Morte e il \"Sigillo\" della Guerra possono essere usati per acquistare oggetti in \"Una Base Nascosta\", inclusa la Ruota del destino SR a tiratura limitata \"Sole Imminente\", Nucleo Luminoso, Nucleo puro e altro ancora.\n2. Durante l'evento, \"Tormento Eterno\" sarà sbloccato gratuitamente per un periodo limitato. Completa gli obiettivi dell'evento per ottenere anche l'avatar a tiratura limitata \"Con la Chiave d'Argento: Kathigu-Ra\"!\n\n<Title:Durata dell'evento>\n1. 7 settembre, 9:00 - 5 ottobre, 9:00 (GMT+8): tutte le modalità dell'evento sono disponibili.\n2. 5 ottobre, 9:00 - 12 ottobre, 9:00 (GMT+8): sono disponibili solo \"Una Base Nascosta\" e le Ricompense degli Obiettivi.\n\n<Title:Caccia dei carbonizzati>\n1. \"Caccia dei carbonizzati\" contiene 7 livelli, con 1 livello sbloccato automaticamente ogni giorno.\n2. Ogni sfida consumerà \"Menofina\" × 120, e una sfida completata con successo ricompenserà con la valuta dell'evento.\n3. Dopo aver completato un livello, viene sbloccata la funzione \"Ricostituzione\" per quel livello. Nota bene: non è possibile ottenere Affinità quando si utilizza la funzione \"Ricostituzione\".\n4. Puoi usare il Supporto degli Alumni per superare i livelli più facilmente.\n\n<Title:Una Base Nascosta>\n\"Una Base Nascosta\" ha tre negozi, con i seguenti orari di apertura:\n· \"Camera del Tesoro\": apre alle 9:00 del 7 settembre.\n· \"Sala Incarichi\": apre alle 9:00 dell'8 settembre.\n· \"Accampamento di Guerra\": apre alle 9:00 del 9 settembre.\nPuoi selezionare gli oggetti nel negozio per acquistarli direttamente.\n\n<Title:Bonus dell'evento>\n1. Se un Custode possiede specifici Risvegliatori o Ruote del destino (non è necessario schierarli), il \"Sigillo\" della Ricchezza, il \"Sigillo\" della Morte e il \"Sigillo\" della Guerra nelle ricompense delle missioni dei livelli di \"Caccia dei carbonizzati\" possono ricevere bonus aggiuntivi sui drop. I bonus specifici sono i seguenti:\n· Risvegliatore \"Kathigu-Ra\": Illuminare 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n· Ruota del destino SSR \"Morte Color Ambra\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n· Ruota del destino SR \"Sole Imminente\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n2. Il \"Bonus dell'evento\" derivante da diversi Risvegliatori o Ruote del destino è calcolato in modo cumulativo.\n3. In particolare, le ricompense di primo completamento per le sfide a Difficoltà Follia non saranno influenzate dal \"Bonus dell'evento\".\n\n<Title:Il Falò Silenzioso>\n1. Ottieni automaticamente 60 \"Sigilli\" della Ricchezza all'ora, con un accumulo massimo di 25 ore.\n\n<Title:L'errante>\n1. Durante l'evento, \"Tormento Eterno\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi dell'operazione di \"Tormento Eterno\" verranno mantenuti. Le ricompense dell'operazione coerenti con quelle dell'evento possono ancora essere ottenute completando gli eventi d'indagine che non erano stati completati durante l'evento. Se \"Tormento Eterno\" non è stato sbloccato durante l'evento, può comunque essere sbloccato dopo la fine dell'evento consumando \"Punto di partenza della realtà\" × 3.\n3. Indipendentemente dal fatto che avvenga o meno durante il periodo dell'evento, completare \"L'errante: Tormento Eterno\" ti ricompenserà con la \"Posse: Sole Immortale\"."
   },
   Activity_140082_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -814,7 +774,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "<Title:Introduzione>\n·Durante l'evento, dopo che il Custode ha estratto cumulativamente una quantità specificata di Primo Argento nell'\"Estrazione Primaria,\" le ricompense corrispondenti possono essere riscattate nel \"Flusso d'Infatuazione.\"\n·Nota bene: il Primo Argento regalato nell'\"Estrazione Primaria\" non verrà conteggiato nella quantità cumulativa di Primo Argento estratto per l'evento."
   },
   Activity_140188_BannerText = {
-    Text = "Evento a tempo limitato ora disponibile!"
+    Text = "Evento speciale a tempo limitato!"
   },
   Activity_140462_ActivityName = {
     Text = "Ouverture di Tutte le Cose"
@@ -823,7 +783,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "<Title:Introduzione>\n·Durante l'evento, dopo aver completato gli obiettivi specificati, i Custodi possono riscattare le ricompense corrispondenti in \"Ouverture della Natura.\""
   },
   Activity_140462_BannerText = {
-    Text = "Riscatta la skin gratuitamente!"
+    Text = "Ottieni la skin gratis!"
   },
   Activity_140760_ActivityName = {
     Text = "Divus: La Notte Bianca"
@@ -862,7 +822,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "Dopo l'acquisto, \"Pontos\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_141307_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_141307_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Pontos\" può attivare\n<BlueQuality:Ondata Psichica +4, sblocca Sovraesaltazione>"
@@ -872,12 +832,6 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
   },
   Activity_141308_ActivityTips = {
     Text = "<Title:Regole dell'Evento>\nDurante il periodo dell'evento \"Fonte del Baratro\", i Custodi possono utilizzare la formazione predefinita del sistema contenente Pontos per sperimentare gli Stadi designati un numero illimitato di volte.\nDurante l'esperienza degli Stadi dell'evento, non è possibile modificare i Risvegliatori nella Formazione squadra.\n<Title:Ricompense dell'Evento>\nDopo aver completato la sfida di uno Stadio per la prima volta, è possibile riscuotere le ricompense di prova nell'interfaccia dell'evento."
-  },
-  Activity_141460_ActivityName = {
-    Text = "Divus: La Piuma d'Onice"
-  },
-  Activity_141460_ActivityTips = {
-    Text = "<Title:Regole dell'evento>\nDurante l'evento \"Divus: La Piuma d'Onice\", i Custodi possono utilizzare la squadra preimpostata dal sistema contenente Castor per affrontare i livelli specificati un numero illimitato di volte.\nI Risvegliatori nella Formazione squadra non possono essere modificati durante i livelli dell'evento.\n<Title:Ricompense dell'evento>\nDopo aver completato la sfida di un livello per la prima volta, è possibile riscuotere una ricompensa demo nell'interfaccia dell'evento."
   },
   Activity_141462_ActivityName = {
     Text = "Sovrano Dormiente"
@@ -892,7 +846,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "<Title:Regole dell'evento>\nDurante l'evento \"Lady Qian Shan\", i Custodi possono utilizzare formazioni preimpostate dal sistema che includono Xu per affrontare gli stage designati un numero illimitato di volte. \nDurante gli stage dell'evento, i Risvegliatori nella formazione non possono essere modificati. \n<Title:Ricompense dell'evento>\nDopo aver completato con successo la sfida dello stage per la prima volta, è possibile riscuotere le ricompense di prova nell'interfaccia dell'evento."
   },
   Activity_141466_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_141467_ActivityName = {
     Text = "Prigioniero dello Specchio: Replica"
@@ -916,7 +870,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "<Title:Regole dell'Evento>\n1, Dopo aver completato le missioni degli Archivi designate, i Custodi possono riscuotere le ricompense nel \"Diario di Viaggio nel Reame Segreto\".\n2, Il \"Diario di Viaggio nel Reame Segreto\" terminerà il 27 luglio alle 09:00.\n3, Dopo aver sbloccato gli \"Archivi Premium\", completando le missioni si potranno riscuotere ricompense aggiuntive.\n4, Nota: gli \"Archivi Premium\" sbloccati in questo evento sono validi solo per questo evento. I Custodi sono pregati di valutare attentamente prima di acquistare."
   },
   Activity_141509_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_141533_ActivityName = {
     Text = "Ebwynnos Evermore"
@@ -934,7 +888,7 @@ Dopo aver completato una sfida di Stadio per la prima volta, le ricompense di pr
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_141534_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_141535_ActivityName = {
     Text = "Estate sotto il Sole Nero: Replica"
@@ -951,7 +905,7 @@ Sotto la luce del sole nero, dimentica tutto e affoga in questo sogno di carneva
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_141536_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_142866_ActivityName = {
     Text = "Deipara di Lemuria"
@@ -966,7 +920,7 @@ Sotto la luce del sole nero, dimentica tutto e affoga in questo sogno di carneva
     Text = "<Title:Regole dell'evento>\nDurante l'evento \"Cacciatrice di Teschi\", i Custodi possono utilizzare squadre preimpostate dal sistema che includono Daffodil per affrontare i livelli designati un numero illimitato di volte.\nDurante i livelli dell'evento, non è possibile apportare modifiche ai Risvegliatori nella formazione della squadra.\n<Title:Ricompense dell'evento>\nDopo aver completato con successo la sfida del livello per la prima volta, i giocatori possono riscuotere le ricompense di prova nell'interfaccia dell'evento."
   },
   Activity_143933_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_144359_ActivityName = {
     Text = "Testimone di Tutto"
@@ -975,7 +929,7 @@ Sotto la luce del sole nero, dimentica tutto e affoga in questo sogno di carneva
     Text = "<Title:Panoramica Evento>\n1. Dopo aver completato i compiti degli Archivi designati, i Custodi possono riscattare le ricompense in \"Testimone di Tutto\".\n2. \"Testimone di Tutto\" terminerà il 24 agosto alle ore 9:00.\n3. Sblocca gli \"Archivi Premium\" per riscattare ricompense extra al completamento dei compiti.\n4. Nota: gli \"Archivi Premium\" sbloccati in questo evento sono validi solo per questo evento. Custodi, consumate in modo razionale."
   },
   Activity_144359_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_145382_ActivityName = {
     Text = "Caduta della Balena"
@@ -995,7 +949,7 @@ Dopo aver completato la sfida della fase per la prima volta, puoi riscattare le 
     Text = "Dopo l'acquisto, \"Lotan: Cetarchon\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_145384_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_145384_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Lotan: Cetarchon\" può attivare\n<BlueQuality:Ondata Psichica +4, Sblocca Sovraesaltazione>"
@@ -1010,13 +964,13 @@ Dopo aver completato la sfida della fase per la prima volta, puoi riscattare le 
     Text = "L'evento è terminato. Attualmente è disponibile solo \"Testo Temporaneo\"."
   },
   Activity_145458_ActivityTips = {
-    Text = "<Title:Panoramica Evento>\nDurante l'evento, i Custodi possono raccogliere la valuta dell'evento \"Sacrificio Cremisi\" tramite il gameplay a tempo limitato \"Avidità e Sete di Sangue\" e gli \"Obiettivi\". Il \"Sacrificio Cremisi\" può essere scambiato con ricompense all'\"Altare dell'Arena\", tra cui la Ruota del destino SR esclusiva \"Osso della Fame Immortale\", Nucleo Luminoso, Nucleo puro, Frammento Eterico, Cristallo Mimetico e altro ancora.\n\n<Title:Avidità e Sete di Sangue>\n1. \"Avidità e Sete di Sangue\" contiene 5 fasi, con 1 fase sbloccata automaticamente ogni 2 giorni.\n2. Ogni sfida consuma 120 Menofina. Completare con successo una sfida premia la valuta dell'evento \"Sacrificio Cremisi\".\n3. Dopo aver superato una fase, la funzione \"Ricostituzione\" per quella fase viene sbloccata. Nota: l'Affinità non può essere ottenuta quando si utilizza la funzione \"Ricostituzione\".\n4. Puoi usare il Supporto Alumni per aiutarti a superare le fasi più facilmente.\n\n<Title:Bonus Evento>\n1. I Custodi che possiedono specifici Risvegliatori o Ruote del destino (non è necessario che siano schierati) possono ottenere bonus drop aggiuntivi per il \"Sacrificio Cremisi\" nelle ricompense delle missioni delle fasi di \"Avidità e Sete di Sangue\" (inclusa la Ricostituzione). I bonus specifici sono i seguenti:\nRisvegliatore \"Lotan: Cetarchon\": Illuminare 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SSR \"Cetus Occasus\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SR \"Osso della Fame Immortale\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n2. I \"Bonus Evento\" di diversi Risvegliatori o Ruote del destino vengono calcolati cumulativamente.\n3. In particolare, le ricompense per il primo completamento delle sfide in Difficoltà Follia non sono influenzate dai bonus di cui sopra.\n\n<Title:L'errante>\n1. Durante l'evento, \"L'errante: Finché il Ceto Non Cade\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi nell'operazione di \"L'errante: Finché il Ceto Non Cade\" verranno mantenuti. Completare gli Eventi d'Indagine non terminati durante l'evento fornirà comunque le stesse ricompense d'operazione del periodo dell'evento. Se \"L'errante: Finché il Ceto Non Cade\" non è stato sbloccato durante l'evento, può ancora essere sbloccato dopo la fine dell'evento consumando \"Punto di partenza della realtà\" ×3.\n3. Indipendentemente dal fatto che sia durante il periodo dell'evento o meno, completare \"L'errante: Finché il Ceto Non Cade\" premierà \"Posse: Tempesta Divoratrice di Cetus\".\n\n<Title:Durata Evento>\n1. 27 luglio, ore 9:00 - 24 agosto, ore 9:00 (GMT+8): tutti i contenuti della Panoramica Evento sono disponibili.\n2. 24 agosto, ore 9:00 - 31 agosto, ore 9:00 (GMT+8): sono disponibili solo l'\"Altare dell'Arena\" e le \"Ricompense Obiettivi\"; tutti gli altri contenuti sono terminati e non sono più accessibili.\n3. Dopo il 31 agosto, ore 9:00 (GMT+8), qualsiasi \"Sacrificio Cremisi\" rimanente non scambiato verrà convertito al tasso di 40 Rosa dorata per unità. Controllate la posta, Custodi."
+    Text = "<Title:Panoramica dell'evento>\nDurante l'evento, i Custodi possono raccogliere la valuta dell'evento \"Sacrificio Cremisi\" tramite la modalità a tempo limitato \"Avidità e Sete di Sangue\" e gli \"Obiettivi\". Il \"Sacrificio Cremisi\" può essere scambiato per ottenere ricompense presso l'\"Altare dell'Arena\", tra cui l'esclusiva Ruota del destino SR \"Osso della Fame Immortale\", Nucleo Luminoso, Nucleo puro, Frammento Eterico, Cristallo Mimetico e altro ancora.\n\n<Title:Avidità e Sete di Sangue>\n1. \"Avidità e Sete di Sangue\" contiene 5 livelli, con 1 livello sbloccato automaticamente ogni 2 giorni.\n2. Ciascuna sfida consuma 120 Menofina. Completare con successo una sfida ricompensa con la valuta dell'evento \"Sacrificio Cremisi\".\n3. Dopo aver superato un livello, si sblocca la funzione \"Ricostituzione\" per quel livello. Nota bene: non è possibile ottenere Affinità quando si utilizza la funzione \"Ricostituzione\".\n4. Puoi usare il Supporto degli Alumni per superare i livelli più facilmente.\n\n<Title:Bonus dell'evento>\n1. I Custodi che possiedono Risvegliatori o Ruote del destino specifici (non è necessario schierarli) possono ottenere bonus aggiuntivi sui drop di \"Sacrificio Cremisi\" nelle ricompense delle missioni di livello di \"Avidità e Sete di Sangue\" (inclusa la Ricostituzione). I bonus specifici sono i seguenti:\nRisvegliatore \"Lotan: Cetarchon\": Illuminare 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SSR \"Cetus Occasus\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SR \"Osso della Fame Immortale\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n2. I \"Bonus dell'evento\" derivanti da diversi Risvegliatori o Ruote del destino sono calcolati in modo cumulativo.\n3. In particolare, le ricompense di primo completamento per le sfide a Difficoltà Follia non sono influenzate dai bonus sopra citati.\n\n<Title:L'errante>\n1. Durante l'evento, \"L'errante: Finché il Ceto Non Cade\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi dell'operazione di \"L'errante: Finché il Ceto Non Cade\" verranno mantenuti. Completare gli Eventi d'Indagine non terminati durante l'evento conferirà comunque le stesse ricompense dell'operazione previste durante l'evento. Se \"L'errante: Finché il Ceto Non Cade\" non è stato sbloccato durante l'evento, può comunque essere sbloccato al termine dell'evento consumando \"Punto di partenza della realtà\" ×3.\n3. A prescindere dal fatto che avvenga durante il periodo dell'evento o meno, completare \"L'errante: Finché il Ceto Non Cade\" ricompenserà con la \"Posse: Tempesta Divoratrice di Cetus\".\n\n<Title:Durata dell'evento>\n1. 27 luglio, 9:00 - 24 agosto, 9:00 (GMT+8): tutti i contenuti della Panoramica dell'evento sono disponibili.\n2. 24 agosto, 9:00 - 31 agosto, 9:00 (GMT+8): rimangono disponibili solo l'\"Altare dell'Arena\" e le \"Ricompense degli Obiettivi\"; tutti gli altri contenuti sono terminati e non sono più accessibili.\n3. Dopo il 31 agosto alle 9:00 (GMT+8), qualsiasi quantità residua non scambiata di \"Sacrificio Cremisi\" verrà convertita a un tasso di 40 Rosa dorata per unità. Custodi, controllate la vostra casella di posta."
   },
   Activity_145458_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_145459_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_145465_ActivityName = {
     Text = "Se la Vita Fosse Normale: Replica"
@@ -1034,7 +988,7 @@ Dopo aver completato la sfida della fase per la prima volta, puoi riscattare le 
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_145466_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_145717_ActivityName = {
     Text = "Luna Nuova e Neve Profonda"
@@ -1068,21 +1022,6 @@ Regole Evento:
 3. Sblocca gli Archivi Premium per guadagnare ricompense extra al completamento dei compiti
 Nota: Gli Archivi Premium attivati hanno effetto solo in questo evento degli Archivi.]]
   },
-  Activity_146799_ActivityName = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Activity_146799_ActivityPlot = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Activity_146799_ActivityStageEndContent = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Activity_146799_ActivityTips = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Activity_146799_BannerText = {
-    Text = "Evento a tempo limitato ora disponibile!"
-  },
   Activity_147423_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
   },
@@ -1090,7 +1029,7 @@ Nota: Gli Archivi Premium attivati hanno effetto solo in questo evento degli Arc
     Text = "Dopo l'acquisto, \"Tinct: Vespera\" può attivare<BlueQuality:Illuminare 3>"
   },
   Activity_147424_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_147424_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Tinct: Vespera\" può attivare\n<BlueQuality:Approfondimento Personalità +4, sblocca Sovraesaltazione>"
@@ -1102,7 +1041,7 @@ Nota: Gli Archivi Premium attivati hanno effetto solo in questo evento degli Arc
     Text = "<Title:Regole Evento>\nDurante l'evento \"Genesi: Sovrano\", i Custodi possono utilizzare squadre preimpostate dal sistema che includono Genesi: Sovrano per sperimentare i livelli designati un numero illimitato di volte.\nQuando si sperimentano i livelli dell'evento, non è possibile apportare modifiche ai Risvegliatori nella formazione della squadra.\n<Title:Ricompense Evento>\nDopo aver completato la sfida del livello per la prima volta, puoi riscuotere le ricompense dimostrative nell'interfaccia dell'evento."
   },
   Activity_147426_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_148119_ActivityName = {
     Text = "Tempo Extrascolastico"
@@ -1116,13 +1055,202 @@ Nota: Gli Archivi Premium attivati hanno effetto solo in questo evento degli Arc
 4. Nota: Gli "Archivi Premium" sbloccati in questo evento sono validi solo per questo evento. Custodi, consumate in modo razionale.]]
   },
   Activity_148119_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
+  },
+  Activity_148887_ActivityName = {
+    Text = "Sblocco Gratuito Sottomissioni"
+  },
+  Activity_148888_ActivityName = {
+    Text = "Cofanetto Nucleo Spirito II"
+  },
+  Activity_148888_ActivityPlot = {
+    Text = "Dopo l'acquisto, \"Spergiuro·Ogier\" può attivare\n<BlueQuality:Approfondimento della personalità +4 e sbloccare Sovraesaltazione>"
   },
   Activity_148889_ActivityName = {
-    Text = "Genesi Ogier"
+    Text = "Cavaliere dell'ombra funesta"
   },
   Activity_148889_ActivityTips = {
-    Text = "<Title:Regole dell'evento>\n·Durante l'evento \"Genesi Ogier\", i Custodi possono utilizzare le squadre preimpostate dal sistema che includono Genesi Ogier per affrontare gli Stage designati un numero illimitato di volte.\n·Durante l'esperienza degli Stage dell'evento, i Risvegliatori nella Formazione squadra non possono essere modificati.\n<Title:Ricompense dell'evento>\n·Dopo aver completato la sfida di uno Stage per la prima volta, le ricompense di prova possono essere riscattate nella pagina dell'evento."
+    Text = "<Title:Regole dell'evento>\nDurante l'evento \"Cavaliere dell'Ombra Funesta\", i Custodi possono utilizzare una squadra preimpostata che include \"Ogier: Vincolato dal giuramento\" per provare la fase di prova infinite volte.\nDurante la fase di prova, la formazione della squadra non può essere modificata.\n<Title:Ricompense dell'evento>\nAl primo completamento della prova, le relative ricompense possono essere riscattate nell'interfaccia dell'evento."
+  },
+  Activity_148890_ActivityName = {
+    Text = "Cofanetto Nucleo Spirituale I"
+  },
+  Activity_148890_ActivityPlot = {
+    Text = "Dopo l'acquisto, \"Spergiuro·Ogier\" può attivare <BlueQuality:Illuminare 3>"
+  },
+  Activity_150852_ActivityName = {Text = "Il Pittore"},
+  Activity_150852_ActivityTips = {
+    Text = "<Title:Regole dell'evento>\n Durante l'evento \"Il Pittore\", i Custodi possono utilizzare le formazioni preimpostate dal sistema che includono Pickman per affrontare i livelli designati un numero illimitato di volte.\n Durante i livelli dell'evento, non è possibile modificare i Risvegliatori nella Formazione squadra.\n<Title:Ricompense dell'evento>\n Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le ricompense di prova nell'interfaccia dell'evento."
+  },
+  Activity_150860_ActivityName = {
+    Text = "Fiore di Melma"
+  },
+  Activity_150860_ActivityTips = {
+    Text = "<Title:Regole dell'evento>\nDurante l'evento \"Fiore di Melma\", i Custodi possono utilizzare squadre preimpostate dal sistema che includono Lily per affrontare i livelli designati un numero illimitato di volte.\nDurante i livelli dell'evento, non è possibile apportare modifiche ai Risvegliatori nella formazione della squadra.\n<Title:Ricompense dell'evento>\nDopo aver completato con successo la sfida del livello per la prima volta, i giocatori possono riscuotere le ricompense di prova nell'interfaccia dell'evento."
+  },
+  Activity_151263_ActivityName = {
+    Text = "Nato nell'oscurità"
+  },
+  Activity_151263_ActivityTips = {
+    Text = "<Title:Panoramica dell'evento>\n1. Dopo aver completato i compiti designati degli Archivi, i Custodi possono riscattare le ricompense in \"Nati nell'Oscurità\".\n2. \"Nati nell'Oscurità\" terminerà il 19 ottobre alle 9:00.\n3. Sblocca gli \"Archivi Premium\" per riscattare ricompense extra al completamento dei compiti.\n4. Attenzione: gli \"Archivi Premium\" sbloccati in questo evento sono validi solo per questo evento. Custodi, siete pregati di spendere responsabilmente."
+  },
+  Activity_151263_BannerText = {
+    Text = "Archivi Speciali a Tempo Limitato!"
+  },
+  Activity_151299_ActivityName = {
+    Text = "L'ora della strega furtiva"
+  },
+  Activity_151299_ActivityTips = {
+    Text = "<Title:L'Ora della Strega Furtiva>\nQuesto evento degli Archivi include 8 pacchi regalo; il primo pacco regalo può essere riscattato gratuitamente.\nDopo aver acquistato \"L'Ora della Strega Furtiva\", potrai riscattare immediatamente il 2° pacco regalo e sbloccare i pacchi 3-8 dopo determinati periodi di attesa.\nAcquista prima delle 9:00 del 19 ottobre per ricevere inoltre l'avatar esclusivo \"Non bussare\" e \"Invito dell'Informe\" ×10!\n\"L'Ora della Strega Furtiva\" è disponibile per un periodo limitato; completa l'acquisto prima delle 9:00 del 16 novembre. Dopo l'acquisto, il termine dell'evento degli Archivi verrà prorogato fino alle 9:00 del 23 novembre, concedendo ai Custodi più tempo per riscattare le ricompense!"
+  },
+  Activity_151299_BannerText = {
+    Text = "Archivi Speciali a Tempo Limitato!"
+  },
+  Activity_151848_ActivityName = {
+    Text = "La Strega Rospo"
+  },
+  Activity_151848_ActivityTips = {
+    Text = "<Title:Regole dell’evento>\nDurante l’evento «La Strega Rospo», i Custodi possono usare una squadra preimpostata che include Vivian per affrontare senza limiti il livello di prova.\nDurante il livello di prova non è possibile modificare la formazione della squadra.\n<Title:Ricompense dell’evento>\nDopo aver completato la prova per la prima volta, le ricompense della prova possono essere ritirate dall’interfaccia dell’evento."
+  },
+  Activity_151849_ActivityName = {
+    Text = "E poi non ne rimase nessuno"
+  },
+  Activity_151849_ActivityPlot = {
+    Text = "In una casetta sull’albero accogliente, una strega solitaria sonnecchia nel suo calderone. Nel caotico teatro della sua mente si sta svolgendo una pièce piuttosto insolita."
+  },
+  Activity_151849_ActivityStageEndContent = {
+    Text = "L’evento è terminato. Al momento è disponibile solo il «Calderone di Pozioni»."
+  },
+  Activity_151849_ActivityTips = {
+    Text = "<Title:Introduzione all'evento>\n1. Durante l'evento, i Custodi possono ottenere le valute dell'evento \"Gettone Rospo Crudele\", \"Gettone Rospo Pallido\" e \"Gettone Belle Rospo\" tramite la modalità a tempo \"Serata del mistero omicida\" e \"Obiettivi\", e scambiare oggetti nel \"Calderone di Pozioni\", tra cui la SR Ruota del destino limitata all'evento \"Lei e la cavità del suo albero\", il Nucleo Luminoso, il Nucleo puro e altri.\n2. Durante l'evento, \"L'errante: I diari di una principessa\" è sbloccabile gratuitamente per un tempo limitato; completando gli obiettivi dell'evento si potrà inoltre ottenere l'avatar esclusivo \"Con la Chiave d'Argento: Vivian\"!\n\n<Title:Orario dell'evento>\n1. Dal 19 ottobre alle ore 09:00 al 16 novembre alle ore 09:00 (GMT+8), tutte le modalità dell'evento sono disponibili.\n2. Dal 16 novembre alle ore 09:00 al 23 novembre alle ore 09:00, sono disponibili solo il \"Calderone di Pozioni\" e gli Obiettivi.\n\n<Title:Serata del mistero omicida>\n1. \"Serata del mistero omicida\" comprende 7 Stadi; ogni giorno ne viene aperto automaticamente 1.\n2. Ogni sfida consuma Menofina ×120; superando la sfida si ottengono valute dell'evento.\n3. Dopo aver azzerato uno Stadio, si sblocca la funzione \"Ricostituzione\" per quello Stadio. Nota: usando \"Ricostituzione\" non si ottiene Affinità.\n4. È possibile usare il Supporto degli Alumni per superare gli Stadi più facilmente.\n\n<Title:Calderone di Pozioni>\n1. Il \"Calderone di Pozioni\" ha tre negozi, con i seguenti orari di apertura:\n· \"Duello Mortale\": si apre il 19 ottobre alle ore 09:00.\n· \"Azzardo del Martire\": si apre il 20 ottobre alle ore 09:00.\n· \"Ballo Romantico\": si apre il 21 ottobre alle ore 09:00.\n2. Ogni \"Preparare pozione\" consuma Gettone Rospo Crudele / Gettone Rospo Pallido / Gettone Belle Rospo ×750 e fornisce in modo casuale cinque oggetti ricompensa del \"Calderone di Pozioni\".\n3. Le ricompense di ciascun Calderone di Pozioni sono divise in \"Oggetti Speciali\" e \"Oggetti comuni\". Il ripristino permette di riportare al massimo la quantità residua degli Oggetti Speciali; regole specifiche:\n（1）Primi 2 ripristini: quando gli \"Oggetti Speciali\" sono esauriti, il Custode può scegliere di ripristinare, il che riporta al massimo le quantità residue di \"Oggetti Speciali\" e \"Oggetti comuni\"; oppure può continuare a \"Preparare pozione\", e quando anche gli \"Oggetti comuni\" sono esauriti, bisogna ripristinare per continuare.\n（2）Dal 3° ripristino: si può ripristinare solo quando gli \"Oggetti comuni\" sono esauriti; il ripristino riporta al massimo solo gli \"Oggetti comuni\", e gli \"Oggetti Speciali\" non vengono più ripristinati.\n\n<Title:Bonus evento>\n1. Un Custode che possiede specifici Risvegliatori o Ruote del destino (non è richiesto che siano schierati) ottiene un bonus di drop aggiuntivo per Gettone Rospo Crudele, Gettone Rospo Pallido e Gettone Belle Rospo nelle ricompense degli Stadi di \"Serata del mistero omicida\", come segue:\n· Risvegliatore \"Vivian\": Illuminare 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n· SSR Ruota del destino \"L'enigma del veggente\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n· SR Ruota del destino \"Lei e la cavità del suo albero\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n2. I bonus di evento di diversi Risvegliatori o Ruote del destino si sommano.\n3. In particolare, le ricompense per il primo completamento della sfida a Difficoltà Follia non sono influenzate dal \"Bonus evento\".\n\n<Title:L'errante>\n1. Durante l'evento, \"I diari di una principessa\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi di indagine dei \"I diari di una principessa\" vengono conservati; completando gli Eventi d'Indagine non completati durante l'evento si possono ottenere le stesse ricompense d'indagine. Se \"I diari di una principessa\" non è stato sbloccato durante l'evento, dopo la fine si può comunque sbloccarlo consumando Punto di partenza della realtà ×3.\n3. Indipendentemente dal periodo dell'evento, completando \"L'errante: I diari di una principessa\" si ottiene la Posse \"Male Notturno\"."
+  },
+  Activity_151849_BannerText = {
+    Text = "Evento a tempo limitato ora disponibile!"
+  },
+  Activity_151850_ActivityName = {
+    Text = "Cofanetto Nucleo Spirituale I"
+  },
+  Activity_151850_ActivityPlot = {
+    Text = "Dopo l'acquisto, \"Vivian\" può attivare <BlueQuality:Illuminare 3>"
+  },
+  Activity_151851_ActivityName = {
+    Text = "Sblocco Gratuito Sottomissioni"
+  },
+  Activity_151852_ActivityName = {
+    Text = "Cofanetto Nucleo Spirito II"
+  },
+  Activity_151852_ActivityPlot = {
+    Text = "Dopo l'acquisto, \"Vivian\" può attivare\n<BlueQuality:Impeto psichico +4, Sblocca Sovraesaltazione>"
+  },
+  Activity_152045_ActivityName = {
+    Text = "Se la gloria svanisse"
+  },
+  Activity_152045_ActivityPlot = {
+    Text = "Nel corso dei secoli, innumerevoli poeti hanno cantato le lodi dei cavalieri, intessendo le loro storie in ballate oniriche.\nEppure ad alcuni, fin dall'inizio del loro viaggio, è stato negato il diritto stesso di sognare."
+  },
+  Activity_152045_ActivityStageEndContent = {
+    Text = "L'evento è terminato. Al momento è disponibile solo \"Peddler's Pack\"."
+  },
+  Activity_152045_ActivityTips = {
+    Text = "<Title:Panoramica dell'evento>\nDurante l'evento, i Custodi possono raccogliere la valuta dell'evento \"Medal of Old\" tramite le modalità a tempo limitato \"Quest for the Grail\" e \"Obiettivi\". \"Medal of Old\" può essere scambiata con generose ricompense nel \"Peddler's Pack\", tra cui l'esclusiva Ruota del destino SR dell'evento \"Shadowed by the Past\", \"Nucleo puro\", \"Nucleo Luminoso\", \"Frammento Eterico\", \"Cristallo Mimetico\" e altro ancora.\nDurante l'evento, completare le missioni in \"Obiettivi\" conferisce l'avatar esclusivo dell'evento \"Con la Chiave d'Argento: Ogier: Oathbound\", la Ruota del destino SR esclusiva dell'evento \"Shadowed by the Past\", Argento e una grande quantità della valuta dell'evento \"Medal of Old\".\n\n<Title:Durata dell'evento>\n21 settembre, 9:00 - 19 ottobre, 9:00 (GMT+8): tutti i contenuti dell'evento sono disponibili.\n19 ottobre, 9:00 - 26 ottobre, 9:00 (GMT+8): rimangono disponibili solo \"Peddler's Pack\" e \"Obiettivi\"; tutti gli altri contenuti sono terminati e non sono più accessibili.\n\n<Title:Quest for the Grail>\n\"Quest for the Grail\" contiene 9 livelli, con 1 livello sbloccato automaticamente ogni giorno.\nOgni sfida consuma 120 Menofina. Sfidare livelli diversi conferisce drop di materiali differenti, oltre alla valuta dell'evento \"Medal of Old\".\nI livelli in questo evento sono livelli di combattimento diretto per materiali, e possono essere sottoposti a Ricostituzione dopo il completamento! Ogni \"Ricostituzione\" consuma 120 Menofina.\nNota bene: non è possibile ottenere Affinità quando si utilizza la funzione \"Ricostituzione\".\n\n<Title:Bonus dell'evento>\nI Custodi che possiedono Risvegliatori o Ruote del destino specifici (non è necessario schierarli) possono ottenere bonus aggiuntivi sui drop di \"Medal of Old\" nelle ricompense delle missioni di livello di \"Quest for the Grail\" (inclusa la Ricostituzione). I bonus specifici sono i seguenti: Risvegliatore \"Ogier: Oathbound\": Illuminare 0/1/2/3 o superiore, bonus 20%/30%/40%/50%. Ruota del destino SSR \"Ever Sunward\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%. Ruota del destino SR \"Shadowed by the Past\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nI \"Bonus dell'evento\" derivanti da diversi Risvegliatori sono calcolati in modo cumulativo.\nIn particolare, le ricompense di primo completamento per le sfide a Difficoltà Follia non sono influenzate dal \"Bonus dell'evento\".\n\n<Title:Peddler's Pack>\nIl \"Peddler's Pack\" è disponibile solo dal 21 settembre alle 9:00 al 26 ottobre alle 9:00 (GMT+8).\nDopo il 26 ottobre alle 9:00 (GMT+8), le \"Medal of Old\" non scambiate rimanenti verranno convertite al tasso di 40 Rosa dorata per unità. Custodi, ricordatevi di controllare la vostra casella di posta."
+  },
+  Activity_152045_BannerText = {
+    Text = "Evento a tempo limitato ora disponibile!"
+  },
+  Activity_152381_ActivityName = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Activity_152381_ActivityTips = {
+    Text = "<Title: Testo temporaneo>\n· Questi Archivi Limitati includono 8 pacchetti. Il primo può essere riscattato gratuitamente, mentre per riscattare i pacchetti dal 2 all'8 è necessario acquistare \"Testo temporaneo\".\n· Dopo aver acquistato \"Testo temporaneo\", si può riscattare subito la ricompensa del secondo pacchetto; per quelli successivi bisogna attendere un determinato periodo di tempo.\n· Acquistando \"Testo temporaneo\" prima del 30 novembre alle 9:00 si ottengono anche ricompense extra: l'avatar esclusivo \"Testo temporaneo\" e 10 \"Inviti dell'Informe\"!\n· L'acquisto di \"Testo temporaneo\" è disponibile solo per un periodo limitato. Una volta scaduto, non sarà più possibile acquistarlo. I Custodi sono invitati ad acquistarlo entro il 4 gennaio alle 9:00. Dopo l'acquisto, la fine di questi Archivi Limitati sarà posticipata all'11 gennaio alle 9:00, dando a tutti i Custodi più tempo per riscattare le ricompense!"
+  },
+  Activity_152381_BannerText = {
+    Text = "Archivi Speciali a Tempo Limitato!"
+  },
+  Activity_152738_ActivityName = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Activity_152738_ActivityTips = {
+    Text = "<Title:Regole dell'evento>\n· Durante l'evento \"Testo temporaneo\", i Custodi possono usare la squadra preimpostata dal sistema che include Tai Sui per affrontare senza limiti gli Stadi designati.\n· Durante le sfide degli Stadi dell'evento non è possibile modificare i Risvegliatori nella Formazione squadra.\n<Title:Ricompense evento>\n· Dopo aver completato per la prima volta una sfida di uno Stadio, è possibile riscattare le ricompense di prova dalla schermata dell'evento."
+  },
+  Activity_152813_ActivityName = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Activity_152813_ActivityPlot = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Activity_152813_ActivityStageEndContent = {
+    Text = "L’evento è terminato. È ancora disponibile solo il «Negozio di Scambio dell’evento Taisui»."
+  },
+  Activity_152813_ActivityTips = {
+    Text = "<Title:Introduzione all'evento>\n1. Durante l'evento, i Custodi possono raccogliere la valuta evento \"Gettone evento Tai Sui\" partecipando alla modalità a tempo \"Modalità Evento Tai Sui\" e completando gli \"Obiettivi\". I \"Gettoni evento Tai Sui\" possono essere scambiati nel \"Negozio di Scambio evento Tai Sui\" per ottenere ricche ricompense, tra cui la Ruota del destino SR limitata dell'evento \"Ruota del destino SR Tai Sui\", il \"Nucleo puro\", il \"Nucleo Luminoso\", il \"Frammento Eterico\" e il \"Cristallo Mimetico\".\n2. Durante l'evento, completando gli incarichi degli \"Obiettivi\" si possono ottenere l'avatar limitato dell'evento \"Con la Chiave d'Argento: Tai Sui\", la Ruota del destino SR limitata dell'evento \"Ruota del destino SR Tai Sui\", Argento e una grande quantità di valuta evento \"Gettone evento Tai Sui\".\n\n<Title:Periodo dell'evento>\n1. Dal 25 gennaio alle 9:00 al 22 febbraio alle 9:00 (GMT+8): tutti i contenuti dell'evento sono disponibili.\n2. Dal 22 febbraio alle 9:00 al 1° marzo alle 9:00 (GMT+8): restano disponibili solo il \"Negozio di Scambio evento Tai Sui\" e gli \"Obiettivi\"; tutti gli altri contenuti sono terminati e non è più possibile parteciparvi.\n\n<Title: Testo temporaneo>\n1. L'ingresso degli Stadi dell'evento Tai Sui comprende 9 Stadi, di cui 1 viene sbloccato automaticamente ogni giorno.\n2. Ogni sfida consuma 120 \"Menofina\". Oltre a ottenere materiali diversi in base allo Stadio affrontato, si riceveranno anche \"Gettoni evento Tai Sui\".\n3. Gli Stadi di questo evento sono Stadi di raccolta materiali con combattimenti diretti. Dopo averli completati, è possibile avviare la Ricostituzione! Ogni Ricostituzione consuma 120 \"Menofina\".\n4. Attenzione: usando la funzione \"Ricostituzione\" non si ottiene Affinità.\n\n<Title: Bonus evento>\n1. Possedere determinati Risvegliatori o Ruote del destino (non è necessario schierarli) fornisce un bonus ai \"Gettoni evento Tai Sui\" ottenuti come ricompensa degli incarichi negli Stadi dell'evento Tai Sui (anche con la Ricostituzione). I bonus sono i seguenti:\n· Risvegliatore \"Tai Sui\": Illuminare 0/1/2/3 o superiore, bonus del 20%/30%/40%/50%\n· Ruota del destino SSR \"Arma esclusiva di Tai Sui\": Ascensione 0/1/2/3 o superiore, bonus del 20%/30%/40%/50%\n· Ruota del destino SR \"Ruota del destino SR Tai Sui\": Ascensione 0/1/2/3 o superiore, bonus del 20%/30%/40%/50%\n2. I \"Bonus evento\" forniti da Risvegliatori diversi si sommano.\n3. In particolare, il bonus evento non influisce sulle ricompense per il primo completamento delle sfide a Difficoltà Follia.\n\n<Title: Sacca del venditore ambulante>\n1. Il \"Negozio di Scambio evento Tai Sui\" sarà aperto solo dal 25 gennaio alle 9:00 al 1° marzo alle 9:00 (GMT+8).\n2. Dopo il 1° marzo alle 9:00 (GMT+8), i \"Gettoni evento Tai Sui\" non scambiati verranno recuperati al tasso di 40 \"Rose dorate\" per gettone. Custodi, controllate la posta."
+  },
+  Activity_152813_BannerText = {
+    Text = "Evento a tempo limitato ora disponibile!"
+  },
+  Activity_152953_ActivityName = {
+    Text = "Anatomista dell'Anima"
+  },
+  Activity_152953_ActivityTips = {
+    Text = "<Title:Regole dell'evento>\n1. Dopo aver completato le missioni d'Archivio designate, il Custode può ritirare le ricompense in \"Anatomista dell'Anima\".\n2. \"Anatomista dell'Anima\" terminerà il 16 novembre alle ore 9:00.\n3. Dopo aver sbloccato gli \"Archivi Premium\", completando le missioni si possono ricevere ricompense extra.\n4. Attenzione: gli \"Archivi Premium\" sbloccati durante questo evento sono validi solo per questo evento. I Custodi sono invitati a spendere con giudizio."
+  },
+  Activity_152953_BannerText = {
+    Text = "Archivi Speciali a Tempo Limitato!"
+  },
+  Activity_153012_ActivityName = {
+    Text = "Lato Oscuro della Tela: Replica"
+  },
+  Activity_153012_ActivityPlot = {
+    Text = "Un cataclisma di colori, una frenesia di forme.\nUna tela quasi familiare, macchiata di pennellate di sangue,\ndove sotto la spatola le anime tremano e sussurrano dal lato oscuro della tela.\nL'arte più reale e perfetta giace celata dietro il velo della follia,\npoiché solo squarciando quella caotica facciata si può intravedere il volto crudo e interiore del mondo."
+  },
+  Activity_153012_ActivityStageEndContent = {
+    Text = "L'evento è terminato. Attualmente, solo \"Lo Studio di Pickman\" è disponibile."
+  },
+  Activity_153012_ActivityTips = {
+    Text = "<Title:Panoramica dell’evento>\n1. Durante l’evento, i Custodi possono raccogliere le valute «Colore della Verità», «Colore dei Sogni» e «Colore della Follia» tramite le modalità a tempo limitato «Schizzo Bizzarro» e «Ricompense obiettivo». Queste valute possono essere usate per acquistare oggetti nello «Studio di Pickman», tra cui la Ruota del destino SR esclusiva dell’evento «Pennello Assetato», il Nucleo Luminoso, il Nucleo puro e altro ancora.\n2. Durante l’evento, «L’errante: Tela macabra» sarà disponibile gratuitamente per un periodo limitato. Completando gli obiettivi dell’evento si otterrà anche l’avatar esclusivo dell’evento «Con la Chiave d’Argento: Pickman»!\n\n<Title:Durata dell’evento>\n1. Dal 2 novembre alle 9:00 al 30 novembre alle 9:00 (GMT+8), tutte le modalità dell’evento saranno disponibili.\n2. Dal 30 novembre alle 9:00 al 7 dicembre alle 9:00 (GMT+8), saranno disponibili solo lo «Studio di Pickman» e le Ricompense obiettivo.\n\n<Title:Schizzo Bizzarro>\n1. «Schizzo Bizzarro» è composto da 7 livelli, con 1 livello sbloccato automaticamente ogni giorno.\n2. Ogni sfida consuma 120 Menofina e, se completata con successo, assegna valute dell’evento.\n3. Dopo aver superato un livello, si sblocca la funzione «Ricostituzione» per quel livello. Nota: usando la funzione «Ricostituzione» non si ottiene Affinità.\n4. Puoi avvalerti dell’assistenza degli Alumni per superare i livelli più facilmente.\n\n<Title:Studio di Pickman>\n1. Lo «Studio di Pickman» comprende tre negozi, disponibili nei seguenti orari:\n «Studio della Verità»: apre il 2 novembre alle 9:00.\n «Studio dei Sogni»: apre il 3 novembre alle 9:00.\n «Studio della Follia»: apre il 4 novembre alle 9:00.\n2. Ogni scambio consuma 750 «Colore della Verità»/«Colore dei Sogni»/«Colore della Follia» e assegna casualmente cinque ricompense oggetto dello studio.\n3. Le ricompense oggetto di ogni studio sono divise in «Oggetti Speciali» e «Oggetti normali». Durante i ripristini, la quantità rimanente delle ricompense oggetto speciali può essere riportata al limite massimo. Le regole specifiche sono le seguenti:\n(1) Per i primi due ripristini: quando non restano oggetti speciali, i Custodi possono scegliere di ripristinare, riportando al limite massimo le quantità rimanenti sia degli «Oggetti Speciali» sia degli «Oggetti normali»; possono anche scegliere di continuare a effettuare scambi. Quando non restano oggetti normali, è necessario effettuare un ripristino per continuare gli scambi.\n(2) Dal terzo ripristino in poi: è possibile ripristinare solo quando non restano oggetti normali. Il ripristino riporterà al limite massimo la quantità rimanente degli oggetti normali. Gli oggetti speciali non verranno più ripristinati.\n\n<Title:Bonus dell’evento>\n1. I Custodi in possesso di determinati Risvegliatori o Ruote del destino (non è necessario schierarli) possono ricevere bonus aggiuntivi alle ricompense di «Colore della Verità», «Colore dei Sogni» e «Colore della Follia» nelle ricompense missione di «Schizzo Bizzarro». I bonus specifici sono i seguenti:\n Risvegliatore «Pickman»: Illuminazione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n Ruota del destino SSR «Realismo Paradossale»: Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n Ruota del destino SR «Pennello Assetato»: Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n2. I «Bonus dell’evento» forniti da Risvegliatori o Ruote del destino diversi si sommano.\n3. Si noti che le ricompense per la prima sfida a Difficoltà Follia non sono influenzate dai «Bonus dell’evento».\n\n<Title:L’errante>\n1. Durante l’evento, «L’errante: Tela macabra» può essere sbloccato gratuitamente.\n2. Al termine dell’evento, i progressi dell’Operazione «L’errante: Tela macabra» verranno conservati. Completando gli Eventi d’Indagine non portati a termine durante l’evento si otterranno comunque le stesse ricompense d’indagine previste durante l’evento. Se «L’errante: Tela macabra» non è stato sbloccato durante l’evento, sarà possibile sbloccarlo anche dopo consumando «Punto di partenza della realtà» *3.\n3. A prescindere dal fatto che sia durante l’evento o meno, dopo aver completato «L’errante: Tela macabra» potrai ottenere «Posse: Tonalità del Vuoto»."
+  },
+  Activity_153012_BannerText = {
+    Text = "Evento a tempo limitato ora disponibile!"
+  },
+  Activity_153013_ActivityName = {
+    Text = "Sblocco Gratuito Sottomissioni"
+  },
+  Activity_153830_ActivityName = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Activity_153830_ActivityTips = {
+    Text = "<Title:Regole Evento>\nDurante l'evento \"Genesi: Sovrano\", i Custodi possono utilizzare squadre preimpostate dal sistema che includono Genesi: Sovrano per sperimentare i livelli designati un numero illimitato di volte.\nQuando si sperimentano i livelli dell'evento, non è possibile apportare modifiche ai Risvegliatori nella formazione della squadra.\n<Title:Ricompense Evento>\nDopo aver completato la sfida del livello per la prima volta, puoi riscuotere le ricompense dimostrative nell'interfaccia dell'evento."
+  },
+  Activity_153831_ActivityName = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Activity_153831_ActivityPlot = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Activity_153831_ActivityStageEndContent = {
+    Text = "L'evento è terminato. Attualmente è disponibile solo \"Testo Temporaneo\"."
+  },
+  Activity_153831_ActivityTips = {
+    Text = [[
+<Title:Riepilogo Evento>
+Testo Temporaneo]]
+  },
+  Activity_153831_BannerText = {
+    Text = "Evento a tempo limitato ora disponibile!"
+  },
+  Activity_153832_ActivityName = {
+    Text = "Cofanetto Nucleo Spirito II"
+  },
+  Activity_153832_ActivityPlot = {
+    Text = "Dopo l’acquisto, \"Tulu: Re Divino\" può attivare\n<BlueQuality:Impulso della Psiche +4>, sbloccando la Sovra-Esaltazione"
+  },
+  Activity_153833_ActivityName = {
+    Text = "Cofanetto Nucleo Spirituale I"
+  },
+  Activity_153833_ActivityPlot = {
+    Text = "Dopo l’acquisto, \"Tulu: Re Divino\" può attivare <BlueQuality:Illuminare 3>"
+  },
+  Activity_153980_ActivityName = {
+    Text = "Replica del Pacchetto"
   },
   Activity_15788_ActivityName = {
     Text = "Estetica dell'Alchimia"
@@ -1172,7 +1300,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento degli Arc
     Text = "Regole dell'evento:\nDopo che il Custode avrà completato le missioni designate, le ricompense potranno essere riscattate in \"Germoglio Stellare\"."
   },
   Activity_15818_ActivityName = {
-    Text = "Intagliatore (Scaduto)"
+    Text = "Scultrice (Scaduto)"
   },
   Activity_15818_ActivityTips = {
     Text = "Regole dell'evento:\nDopo che il Custode avrà completato le missioni designate, le ricompense potranno essere riscattate ne \"La Scultrice\"."
@@ -1303,7 +1431,7 @@ Regole dell'evento:
     Text = "<Title:Condizioni di partecipazione>\nLa partecipazione è disponibile dopo aver completato la modalità normale de L'errante \"Il desiderio del cavaliere\".\n<Title:Eventi d'indagine>\nDurante il periodo dell'evento, ogni giorno verrà lanciato un nuovo evento d'indagine in \"Discendente Pallido\". I Custodi possono sbloccare e condurre indagini senza consumare inventario, e completare gli eventi d'indagine garantirà ricompense come Nucleo puro, Distintivo d'investigazione ed Esperienza del Custode.\nAl termine dell'evento, i progressi dell'indagine in \"Discendente Pallido\" verranno conservati. I Custodi possono sbloccare le indagini bloccate ne L'errante consumando D-gemme, e completare gli eventi d'indagine non conclusi durante il periodo dell'evento garantirà ricompense coerenti con quelle disponibili durante l'evento.<Title:Ricompense a tempo limitato>\nDurante il periodo dell'evento saranno disponibili ricompense a tempo limitato. I Custodi possono ricevere le ricompense Lucchetto oscuro e Argento dopo aver completato la modalità normale di \"Discendente Pallido\" e i relativi eventi d'indagine! Le ricompense a tempo limitato sono disponibili solo durante l'evento e non possono essere completate o riscattate dopo la sua conclusione."
   },
   Activity_23693_UnlockConditionExplanation = {
-    Text = "Completa L'errante \"Il desiderio del cavaliere\" per sbloccare"
+    Text = "Azzera L'errante \"Il Desiderio di un Cavaliere\" per sbloccare"
   },
   Activity_23723_ActivityName = {
     Text = "La tempesta si avvicina"
@@ -2255,13 +2383,13 @@ Regole dell'evento:
   },
   Activity_25011_ActivityName = {Text = "A un passo"},
   Activity_25011_ActivityPlot = {
-    Text = "Fai un passo avanti e varchi la soglia di un altro tempo e spazio."
+    Text = "Fai un passo avanti e attraversi un altro tempo e spazio."
   },
   Activity_25011_ActivityTips = {
     Text = "<Title:Condizioni di partecipazione>\nCompleta L'errante \"Il desiderio del cavaliere\" in modalità Normale per partecipare.\n<Title:Evento Operazione>\nDurante il periodo dell'evento, ogni giorno verrà lanciato un nuovo evento operazione da \"A un passo\". I Custodi possono sbloccare e investigare senza consumare inventario. Dopo aver completato l'evento operazione, si possono ottenere ricompense come Nucleo puro, Distintivo d'investigazione ed Esperienza del Custode.\nAl termine dell'evento, i progressi dell'operazione di \"A un passo\" verranno conservati, e i Custodi potranno consumare D-gemme ne L'errante per sbloccare le operazioni non completate. Completare gli eventi operazione non completati durante il periodo dell'evento garantirà ricompense coerenti con quelle dell'evento.<Title:Ricompense a tempo limitato>\nLe ricompense a tempo limitato saranno disponibili durante l'evento. I Custodi possono ottenere Caramelle fortunate e Argento dopo aver superato \"A un passo\" in modalità Normale e completato i relativi eventi operazione! Le ricompense a tempo limitato sono disponibili solo durante il periodo dell'evento e non possono essere completate o riscattate dopo la fine dell'evento."
   },
   Activity_25011_UnlockConditionExplanation = {
-    Text = "Completa L'errante \"Il desiderio del cavaliere\" per sbloccare"
+    Text = "Azzera L'errante \"Il Desiderio di un Cavaliere\" per sbloccare"
   },
   Activity_25012_ActivityName = {
     Text = "Tributo alla Rosa"
@@ -2285,7 +2413,7 @@ Regole dell'evento:
     Text = "La Magia del Narrare"
   },
   Activity_34755_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\nDurante l'evento, la modalità \"Mistero Ordito\" sarà disponibile a tempo limitato, e \"Registro Operazioni Speciali: La Magia delle Storie\" verrà sbloccato gratuitamente!\n\n<Title:Mistero Ordito>\n\"Mistero Ordito\" contiene 9 livelli di difficoltà, consigliati per livelli da 30 a 70. I livelli di difficoltà superiori vengono sbloccati dopo aver completato quelli inferiori.\nOgni sfida richiede il consumo di Menophin *60, e il completamento di ogni fase farà guadagnare la valuta evento \"Ispirazione alla Deriva\". Maggiore è la difficoltà, più \"Ispirazione alla Deriva\" si può ottenere!\nL'\"Ispirazione alla Deriva\" può essere scambiata con una grande quantità di materiali di addestramento per Risvegliatori presso l'\"Emporio del Codice Arcano\", e può anche essere scambiata con la SR Ruota del destino esclusiva dell'evento \"Magia del 35mm\", che potrebbe essere riproposta o inclusa nei risvegli permanenti in futuro.\nDurante ogni sfida, oltre al boss, nemici, eventi e mappe possono variare, e più Reliquie possono apparire nei livelli!\nÈ possibile utilizzare l'assistenza degli Alumni in \"Mistero Ordito\".\n\n<Title:Risonanza e Obiettivi>\nConsumando \"Cuore della deduzione\" e attivando \"Risonanza: Password del Regista\", i Custodi possono diventare più forti in \"Mistero Ordito\", rendendo le sfide più facili.\nI Custodi possono ottenere \"Cuore della deduzione\" raggiungendo gli obiettivi dell'evento, e inoltre possono ricevere l'avatar esclusivo dell'evento \"In Nome della Chiave d'Argento: Lily\" attraverso questi obiettivi!\n\n<Title:Registro Operazioni Speciali>\nDurante l'evento, un nuovo evento d'indagine de \"La Magia delle Storie\" verrà rilasciato ogni giorno, e i Custodi possono sbloccare le indagini senza consumare risorse; al completamento dell'evento d'indagine, si otterranno ricompense come Nucleo Puro, Distintivi d'investigazione e ESP del Custode.\nAl termine dell'evento, i progressi d'indagine de \"La Magia delle Storie\" verranno conservati, e i Custodi possono utilizzare D-Jewel per sbloccare le indagini non ancora completate. Completare le indagini non terminate durante l'evento garantirà comunque le stesse ricompense previste durante l'evento.\nRicompense obiettivi a tempo limitato verranno rilasciate durante l'evento. I Custodi possono ricevere ricompense in Argento negli Obiettivi dell'Evento dopo aver completato la modalità regolare de \"La Magia delle Storie\" e gli eventi d'indagine! Le ricompense obiettivi saranno disponibili solo durante l'evento; non potranno essere completate o riscattate al termine dell'evento."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, la modalità di gioco \"Mistero del Copione\" sarà disponibile per un periodo limitato e il \"Registro Operazioni Speciali: La Magia delle Storie\" sarà sbloccato gratuitamente!\n\n<Title:Mistero del Copione>\n\"Mistero del Copione\" contiene 9 livelli di difficoltà, consigliati per i livelli da 30 a 70. I livelli di difficoltà più elevati si sbloccano dopo aver completato quelli inferiori.\nOgni sfida richiede il consumo di Menofina *60 e il completamento di ogni fase ti farà guadagnare la valuta dell'evento \"Ispirazione alla Deriva\". Più alta è la difficoltà, maggiore sarà l'\"Ispirazione alla Deriva\" ottenibile!\nL'\"Ispirazione alla Deriva\" può essere scambiata con una grande quantità di materiali di addestramento per Risvegliatori presso il \"Negozio di copioni magici\", e può anche essere scambiata con l'esclusiva Ruota del destino SR dell'evento \"Magia del 35mm\", che potrebbe essere riproposta o inclusa nei risvegli permanenti in futuro.\nDurante ciascuna sfida, oltre al boss, i nemici, gli eventi e le mappe possono variare, e nei livelli possono comparire più Reliquie!\nPuoi utilizzare l'assistenza degli Alumni in \"Mistero del Copione\".\n\n<Title:Risonanza e obiettivi>\nConsumando il \"Cuore della Deduzione\" e attivando la \"Risonanza: Password del Regista\", i Custodi possono diventare più forti in \"Mistero del Copione\", rendendo le sfide più facili.\nI Custodi possono ottenere il \"Cuore della Deduzione\" completando gli obiettivi dell'evento e, inoltre, tramite questi obiettivi possono anche ricevere l'avatar esclusivo dell'evento \"Con la Chiave d'Argento: Lily\"!\n\n<Title:Registro Operazioni Speciali>\nDurante l'evento, ogni giorno verrà rilasciato un nuovo evento d'operazione de \"La Magia delle Storie\", e i Custodi potranno sbloccare le Operazioni senza consumare risorse; al completamento dell'evento d'operazione si otterranno ricompense quali Nucleo puro, Distintivi d'investigazione ed Esperienza del Custode.\nAl termine dell'evento, i progressi d'operazione de \"La Magia delle Storie\" saranno conservati e i Custodi potranno usare D-gemme per sbloccare le Operazioni non ancora completate. Completare le Operazioni che non erano state terminate durante l'evento conferirà comunque le stesse ricompense previste durante l'evento.\nDurante l'evento saranno rilasciate ricompense degli obiettivi a tempo limitato. I Custodi possono ricevere ricompense in Argento negli Obiettivi dell'evento dopo aver completato la modalità normale de \"La Magia delle Storie\" e gli eventi d'operazione! Le ricompense degli obiettivi saranno disponibili solo durante l'evento; non potranno essere completate né riscattate al termine dell'evento.\n"
   },
   Activity_34764_ActivityName = {
     Text = "Abisso dissolto"
@@ -2507,7 +2635,7 @@ Regole dell'evento:
     Text = "<Title:Condizioni di partecipazione>\nCompleta L'errante \"Il desiderio del cavaliere\" in modalità Normale per partecipare.\n<Title:Evento Operazione>\nDurante il periodo dell'evento, i Custodi possono sbloccare e investigare senza consumare inventario. Dopo aver completato l'evento operazione, si possono ottenere ricompense come Nucleo puro, Distintivo d'investigazione ed Esperienza del Custode.\nAl termine dell'evento, i progressi dell'operazione di \"Tutto come al solito\" verranno conservati. I Custodi potranno consumare D-gemme ne L'errante per sbloccare le operazioni non completate. Completare gli eventi operazione non completati durante il periodo dell'evento garantirà ricompense coerenti con quelle dell'evento.<Title:Ricompense a tempo limitato>\nLe ricompense a tempo limitato saranno disponibili durante l'evento. I Custodi possono ottenere Catene d'ebano e Argento dopo aver superato \"Tutto come al solito\" in modalità Normale e completato i relativi eventi operazione! Le ricompense a tempo limitato sono disponibili solo durante il periodo dell'evento e non possono essere completate o riscattate dopo la fine dell'evento."
   },
   Activity_36841_UnlockConditionExplanation = {
-    Text = "Completa L'errante \"Il desiderio del cavaliere\" per sbloccare"
+    Text = "Azzera L'errante \"Il Desiderio di un Cavaliere\" per sbloccare"
   },
   Activity_36885_ActivityName = {
     Text = "Banchetto di Fiamme"
@@ -2530,7 +2658,7 @@ Regole dell'evento:
   Activity_38717_ActivityTips = {
     Text = [[
 <Title:Panoramica dell'evento>
-I Custodi possono ottenere la ricompensa di accesso giornaliero in "Rapporto ritorno a scuola" dopo aver effettuato l'accesso ogni giorno.
+I Custodi possono riscattare la ricompensa di accesso giornaliero in "Back to School Report" dopo aver effettuato l'accesso ogni giorno.
 Le ricompense verranno sbloccate in sequenza in base agli accessi cumulativi dei Custodi, e le ricompense di accesso giornaliero si aggiorneranno alle 9:00 (GMT+8).]]
   },
   Activity_38805_ActivityName = {
@@ -2540,7 +2668,7 @@ Le ricompense verranno sbloccate in sequenza in base agli accessi cumulativi dei
     Text = "Isarawu, la Città nel Lago, si dice sia la terra natale di Wanda.\nQuesta volta attraverserai il Portale dei Sogni per giungere alle antiche torri colme di lingue d'orologio..."
   },
   Activity_38805_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\nDurante l'evento, la modalità di gioco \"Banchetto di Fiamme\" è disponibile per un periodo limitato, e \"Immersione Psichica: Banchetto di Fiamme\" viene sbloccata gratuitamente!\n\n<Title:Città nel Lago>\n\"Città nel Lago\" contiene 7 livelli, con 1 livello che si apre ogni 2 giorni! I nemici e gli eventi in ogni livello possono cambiare casualmente.\nAttenzione: il tipo, la quantità e la proporzione dei materiali ricompensa dei livelli possono variare. I livelli aperti per primi presentano tipologie di materiali più semplici, mentre quelli successivi offrono tipologie più diversificate e quantità totali maggiori. Scegliete la vostra strategia di conseguenza!\nOgni livello include 7 gradi di difficoltà, con livelli raccomandati da 15 a 65. Tutte le difficoltà sono sbloccate per impostazione predefinita.\nOgni sfida consuma 120 Menofina. Le difficoltà più elevate offrono ricompense migliori, quindi scegliete la difficoltà più adatta a voi.\nI materiali ottenuti nei livelli possono essere scambiati nella \"Camera del Tesoro di Wanda\" per una grande quantità di materiali di crescita per i Risvegliatori, nonché per l'avatar esclusivo dell'evento \"In Nome della Chiave d'Argento: Wanda\".\nPotete utilizzare l'assistenza degli Alumni e \"Risonanza: Ordine Segreto\" per superare i livelli più facilmente.\n\n<Title:Risonanza e Obiettivi>\nConsumando \"Cuore Edonista\" per attivare \"Risonanza: Ordine Segreto\" è possibile rendere il Custode più forte nella \"Città nel Lago\" e facilitare le sfide; inoltre, al completamento dei livelli si otterrà valuta evento aggiuntiva.\nI Custodi possono ottenere \"Cuore Edonista\" completando gli obiettivi dell'evento o scambiandoli nella \"Camera del Tesoro di Wanda\".\n\n<Title:Immersione Psichica>\nDurante l'evento, \"Banchetto di Fiamme\" può essere sbloccato gratuitamente. Ogni giorno verrà rilasciato un nuovo evento d'indagine di \"Banchetto di Fiamme\", e il completamento di questi eventi garantisce ricompense come Nucleo puro, Distintivo d'investigazione ed EXP Custode.\nAl termine dell'evento, i progressi d'indagine in \"Banchetto di Fiamme\" verranno conservati. Completare gli eventi d'indagine non terminati dopo l'evento garantirà comunque le stesse ricompense previste durante l'evento. Se \"Banchetto di Fiamme\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato successivamente consumando 3 \"Soglia della Realtà\".\nDurante l'evento, saranno disponibili ricompense obiettivi a tempo limitato. I Custodi che completano gli eventi d'indagine in \"Banchetto di Fiamme\" potranno riscuotere ricompense d'Argento nelle Ricompense Obiettivi dell'Evento! Le ricompense obiettivi sono disponibili solo durante l'evento e non potranno essere completate o riscuote successivamente.\n"
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, la modalità di gioco \"Banchetto di Fiamme\" sarà disponibile per un periodo limitato e \"L'errante: Banchetto di Fiamme\" sarà sbloccato gratuitamente!\n\n<Title:Città nel Lago>\n\"Città nel Lago\" contiene 7 fasi, con 1 fase che si apre ogni 2 giorni! I nemici e gli eventi in ogni fase possono cambiare casualmente.\nAttenzione: il tipo, la quantità e il rapporto di combinazione dei materiali di ricompensa delle fasi possono variare. Le fasi aperte prima hanno tipi di materiali più semplici, mentre quelle successive offrono tipi più diversificati e quantità totali maggiori. Scegli la tua strategia di conseguenza!\nOgni fase include 7 livelli di difficoltà, con livelli consigliati che vanno da 15~65. Tutte le difficoltà sono sbloccate come impostazione predefinita.\nOgni sfida consuma 120 Menofina. Le difficoltà più elevate offrono ricompense migliori, quindi scegli la difficoltà più adatta a te.\nI materiali ottenuti nelle fasi possono essere scambiati ne \"Lo scrigno dei tesori di Wanda\" con una grande quantità di materiali di crescita per Risvegliatori, oltre che con l'avatar esclusivo dell'evento \"Con la Chiave d'Argento: Wanda\".\nPuoi utilizzare l'assistenza degli Alumni e la \"Risonanza: Ordine Segreto\" per superare le fasi più facilmente.\n\n<Title:Risonanza e obiettivi>\nConsumare il \"Cuore dell'Edonismo\" per attivare la \"Risonanza: Ordine Segreto\" può rendere il Custode più forte in \"Città nel Lago\" e facilitare le sfide; può inoltre conferire valuta dell'evento aggiuntiva al completamento delle fasi.\nI Custodi possono ottenere il \"Cuore dell'Edonismo\" completando gli obiettivi dell'evento o scambiandolo ne \"Lo scrigno dei tesori di Wanda\".\n\n<Title:L'errante>\nDurante l'evento, \"Banchetto di Fiamme\" può essere sbloccato gratuitamente. Ogni giorno verrà rilasciato un nuovo evento d'operazione di \"Banchetto di Fiamme\", e completando questi eventi si otterranno ricompense come Nucleo puro, Distintivo d'investigazione ed Esperienza del Custode.\nAl termine dell'evento, i progressi d'operazione in \"Banchetto di Fiamme\" saranno conservati. Completare gli eventi d'operazione incompiuti dopo l'evento conferirà comunque le stesse ricompense previste durante l'evento. Se \"Banchetto di Fiamme\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato dopo la sua conclusione consumando 3 \"Punti di partenza della realtà\".\nDurante l'evento saranno disponibili ricompense degli obiettivi a tempo limitato. I Custodi che completano gli eventi d'operazione in \"Banchetto di Fiamme\" possono riscattare le ricompense in Argento negli Obiettivi dell'evento! Le ricompense degli obiettivi sono disponibili solo durante l'evento e non potranno essere completate o riscattate in seguito.\n"
   },
   Activity_41378_ActivityName = {
     Text = "Addestramento Preventivo"
@@ -2637,7 +2765,7 @@ Regole dell'evento:
     Text = "<Title:Condizioni di partecipazione>\nCompleta L'errante \"Il desiderio del cavaliere\" in modalità Normale per partecipare.\n<Title:Evento Operazione>\nDurante il periodo dell'evento, i Custodi possono sbloccare e investigare senza consumare inventario. Dopo aver completato l'evento operazione, si possono ottenere ricompense come Nucleo puro, Distintivo d'investigazione ed Esperienza del Custode.\nAl termine dell'evento, lo stato di sblocco e i progressi dell'operazione di \"La caduta del gigante\" verranno conservati. Completare gli eventi operazione non completati durante il periodo dell'evento garantirà ricompense coerenti con quelle dell'evento; se non sbloccato durante il periodo dell'evento, potrà essere sbloccato dopo la fine dell'evento consumando Punto di partenza della realtà x3.<Title:Ricompense a tempo limitato>\nLe ricompense a tempo limitato saranno disponibili durante l'evento. I Custodi possono ottenere Cristallo dimensionale e Argento dopo aver superato \"La caduta del gigante\" in modalità Normale e completato i relativi eventi operazione! Le ricompense a tempo limitato sono disponibili solo durante il periodo dell'evento e non possono essere completate o riscattate dopo la fine dell'evento."
   },
   Activity_45664_UnlockConditionExplanation = {
-    Text = "Completa L'errante \"Il desiderio del cavaliere\" per sbloccare"
+    Text = "Azzera L'errante \"Il Desiderio di un Cavaliere\" per sbloccare"
   },
   Activity_46167_ActivityName = {
     Text = "Paziente Dissociativo: Caos"
@@ -2712,7 +2840,7 @@ Regole dell'evento:
     Text = "<Title:Panoramica>\nSe non fosse stato per la tua premurosa vigilanza, Mythag sarebbe potuto rimanere sepolto per sempre nella lunga notte. Ora abbiamo mantenuto la nostra promessa, superato le avversità e raggiunto il traguardo del mezzo anniversario. Per questo, il gatto della scuola ti presenterà un regalo speciale come segno di gratitudine per la tua compagnia in tutto questo tempo.\n\n<Title:Regole dell'evento>\nDurante l'evento, ogni Custode può scegliere 1 Risvegliatore tra 8 Risvegliatori SSR limitati, tra cui Tulu, Daffodil, Sorel, Lily, Murphy, Wanda, Salvador e \"24\".\nQuando un Custode seleziona un Risvegliatore già risvegliato, verrà convertito nel Frammento corrispondente*1 e Sedimento Radicale*50; se il livello di Illuminare del Risvegliatore corrispondente è al massimo, verrà convertito in Frammento di Gnosi*1 e Sedimento Radicale*150."
   },
   Activity_48825_BannerText = {
-    Text = "Risvegliatore in edizione limitata gratuito"
+    Text = "Risvegliatore Limitato Gratuito"
   },
   Activity_48826_ActivityName = {
     Text = "Notte polare e alba nascente"
@@ -2724,7 +2852,7 @@ Regole dell'evento:
     Text = "<Title:Introduzione>\nQuesta è una poesia dedicata ai giocatori, sugli ideali, sulla fede e sul tempo trascorso insieme. Possa il cuore sincero non smettere mai di battere, e possa la Chiave d'argento indicare la via da seguire.\n\n<Title:Regole dell'evento>\nDurante l'evento, i Custodi possono accedere ogni giorno per ricevere la Ruota del destino SSR limitata commemorativa \"Notte polare e alba nascente\" da \"Notte polare e alba nascente\", con un totale massimo di 16 riscossioni.\nLe ricompense verranno sbloccate in sequenza in base agli accessi giornalieri cumulativi dei Custodi, e le ricompense di accesso giornaliero si aggiorneranno alle 9:00 (GMT+8)."
   },
   Activity_48826_BannerText = {
-    Text = "AdM SSR in edizione limitata gratuita"
+    Text = "RdD SSR in edizione limitata gratis"
   },
   Activity_48827_ActivityName = {
     Text = "Argento nel Cappello"
@@ -2859,7 +2987,7 @@ Offre sacrifici all'Abisso, per udire soltanto la propria eco.]]
     Text = "L'evento è terminato. Al momento è disponibile solo \"Risposta dall'Abisso\"."
   },
   Activity_52040_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\n1. Durante l'evento, i Custodi potranno raccogliere valuta evento attraverso le modalità a tempo limitato \"Emersione del Reame Divino\", \"Decreto del Re\" e \"Ricompense Obiettivi\". La valuta evento potrà essere utilizzata nella \"Risposta Abissale\" per ottenere ricompense in oggetti, tra cui la Ruota del destino SR esclusiva dell'evento \"Richiamo degli Abissi\", Pietra filosofale, Nucleo puro e Nucleo di Lumen.\n2. \"Paesaggio Onirico: Profanazione\" sarà liberamente accessibile durante l'evento.\n\n<Title:Durata dell'Evento>\n1. Dalle 9:00 del 17 giugno alle 9:00 del 1° luglio (GMT+8), tutti i contenuti dell'evento saranno disponibili.\n2. Dalle 9:00 del 1° luglio alle 9:00 dell'8 luglio (GMT+8), solo \"Risposta Abissale\" e \"Ricompense Obiettivi\" saranno disponibili; gli altri contenuti saranno inaccessibili.\n\n<Title:Emersione del Reame Divino>\n1. \"Emersione del Reame Divino\" comprende 5 fasi, con lo sblocco di una ogni 2 giorni.\n2. Ogni sfida costa 120 Menophin, e le sfide superate garantiscono la valuta evento \"Lacrime del Sacrificatore\", \"Sangue del Sacrificatore\" e \"Midollo del Sacrificatore\". Per le ricompense doppie sono necessari 240 Menophin, e mentre le ricompense di missione raddoppiano, le ricompense di Affinità restano invariate.\n3. Dopo aver raggiunto il 100% delle \"Ricompense Obiettivi\", si sblocca la funzione \"Rievocazione\" per le fasi completate. Ogni \"Rievocazione\" utilizza 120 Menophin. Nota: nessuna Affinità viene ottenuta tramite la \"Rievocazione\".\n4. È possibile utilizzare l'aiuto degli Alumni e \"Risonanza: Cerimonia Abissale\" per assistere nel superamento delle fasi.\n\n<Title:Bonus Offerta>\n1. Alcuni Risvegliati o Ruote del destino (non è necessario che siano schierati) posseduti dai Custodi aumentano il tasso di ottenimento di \"Lacrime del Sacrificatore\", \"Sangue del Sacrificatore\" e \"Midollo del Sacrificatore\" in \"Emersione del Reame Divino\" (inclusa la rievocazione). I bonus sono:\nRisvegliata \"Miryam\": Illuminare 0/1/2/3+; Bonus 20%/30%/40%/50%\nRuota del destino SSR \"Potere Devoto\": Potenziare 0/1/2/3+; Bonus 20%/30%/40%/50%\nRuota del destino SR \"Richiamo degli Abissi\": Potenziare 0/1/2/3+; Bonus 20%/30%/40%/50%\n2. I bonus di diversi Risvegliati o Ruote del destino si accumulano.\n\n<Title:Risonanza: Cerimonia Abissale>\n1. I Custodi possono ottenere \"Cuore Devoto\" completando gli obiettivi dell'evento.\n2. Utilizzare \"Cuore Devoto\" per attivare \"Risonanza: Cerimonia Abissale\" garantisce i seguenti bonus:\n(1) Potenziare i Custodi in \"Emersione del Reame Divino\" per sfide più agevoli.\n(2) Aumentare la valuta evento ottenuta dalle sfide di \"Emersione del Reame Divino\".\n(3) Sbloccare la modalità evento \"Decreto del Re\".\n\n<Title:Decreto del Re>\nAttivare la risonanza \"Prova Sacrificale\" garantisce 60 \"Lacrime del Sacrificatore\" ogni ora, accumulabili fino a 25 ore.\n\n<Title:Risposta Abissale>\n1. \"Risposta Abissale\" presenta tre altari, sbloccabili come segue:\n\"Altare delle Lacrime\": Apertura alle 9:00 del 17 giugno.\n\"Altare del Sangue\": Apertura alle 9:00 del 19 giugno.\n\"Altare delle Anime\": Apertura alle 9:00 del 21 giugno.\n2. Ogni offerta consuma 500 \"Lacrime del Sacrificatore\"/\"Sangue del Sacrificatore\"/\"Midollo del Sacrificatore\" e garantisce cinque ricompense in oggetti casuali dall'altare.\n3. Le ricompense in oggetti di ogni altare sono suddivise in \"Benedizioni del Reame Divino\" e \"Ricompense Mondane\". Il ripristino può reintegrare le quantità specificate di oggetti:\n(1) Primi due ripristini: Quando le \"Benedizioni del Reame Divino\" sono esaurite, i Custodi possono scegliere di ripristinare, reintegrando le quantità di \"Benedizioni del Reame Divino\" e \"Ricompense Mondane\"; è consentito continuare le offerte fino all'esaurimento delle \"Ricompense Mondane\", dopodiché è necessario un ripristino per proseguire.\n(2) Dal terzo ripristino in poi: Solo le \"Ricompense Mondane\" vengono reintegrate al ripristino, le \"Benedizioni del Reame Divino\" no.\n\n<Title:Paesaggio Onirico>\n1. \"Paesaggio Onirico\" è un nuovo tipo di indagine, incentrato sulla rappresentazione testuale piuttosto che sulle tipiche sessioni narrative.\n2. In \"Paesaggio Onirico: Profanazione\", vi collegherete allo spirito di Miryam per leggere i suoi ricordi, assistendo alle sue lotte d'Infanzia a Lemuria, alla Confusione e ai tormenti dettati dalla fede, e al suo cammino per diventare salvatrice e Distruttore...\n3. \"Paesaggio Onirico: Profanazione\" sarà gratuito durante l'evento. Nuovi eventi verranno lanciati ogni 2 giorni, e il completamento garantirà Argento e la Ruota del destino SR esclusiva dell'evento \"Richiamo degli Abissi\" nelle Ricompense Obiettivi, disponibili solo durante l'evento.\n4. Al termine dell'evento, i progressi di \"Paesaggio Onirico: Profanazione\" verranno conservati. Se non sbloccato durante l'evento, potrà essere sbloccato successivamente utilizzando 7 \"Soglie della Realtà\".\n5. Indipendentemente dal periodo dell'evento, il completamento di \"Paesaggio Onirico: Profanazione\" garantisce un \"Seguito: Sacrificio Marino\".\n\n\n"
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere la valuta dell'evento attraverso le modalità a tempo limitato \"Emersione del Regno divino\", \"Decreto del Re\" e le \"Ricompense degli obiettivi\". La valuta dell'evento può essere utilizzata nella \"Risposta dell'Abisso\" per ottenere oggetti come ricompensa, tra cui l'esclusiva Ruota del destino SR dell'evento \"Richiamo del profondo\", la Pietra filosofale, il Nucleo puro e il Nucleo Luminoso.\n2. Durante l'evento, l'accesso a \"Paesaggio Onirico: Profanazione\" sarà completamente gratuito.\n\n<Title:Durata dell'evento>\n1. Dalle 9:00 del 17 giugno alle 9:00 del 1° luglio (GMT+8), tutti i contenuti dell'evento saranno disponibili.\n2. Dalle 9:00 del 1° luglio alle 9:00 dell'8 luglio (GMT+8), saranno disponibili solo la \"Risposta dell'Abisso\" e le \"Ricompense degli obiettivi\"; gli altri contenuti non saranno accessibili.\n\n<Title:Emersione del Regno divino>\n1. \"Emersione del Regno divino\" include 5 fasi, con una nuova fase che si sblocca ogni 2 giorni.\n2. Ogni sfida consuma 120 Menofina e completare con successo le sfide conferisce la valuta dell'evento \"Lacrime del Sacrificatore\", \"Sangue del Sacrificatore\" e \"Midollo del Sacrificatore\". Per raddoppiare le ricompense sono necessarie 240 Menofina; mentre le ricompense di missione raddoppiano, le ricompense di affinità rimangono invariate.\n3. Dopo aver completato al 100% le \"Ricompense degli obiettivi\", sbloccherai la funzione \"Rievocazione\" per le fasi superate. Ogni \"Rievocazione\" consuma 120 Menofina. Nota: non si ottiene affinità tramite la \"Rievocazione\".\n4. Puoi utilizzare l'aiuto degli Alumni e la \"Risonanza: Cerimonia abissale\" per facilitare il completamento delle fasi.\n\n<Title:Bonus offerta>\n1. Alcuni Risvegliatori o Ruote del destino (non è necessario schierarli) posseduti dai Custodi aumentano il tasso di ottenimento di \"Lacrime del Sacrificatore\", \"Sangue del Sacrificatore\" e \"Midollo del Sacrificatore\" in \"Emersione del Regno divino\" (inclusa la rievocazione). I bonus sono:\nRisvegliatore \"Miryam\": Illuminare 0/1/2/3+; Bonus 20%/30%/40%/50%\nRuota del destino SSR \"Potere devoto\": Potenziare 0/1/2/3+; Bonus 20%/30%/40%/50%\nRuota del destino SR \"Richiamo del profondo\": Potenziare 0/1/2/3+; Bonus 20%/30%/40%/50%\n2. I bonus provenienti da diversi Risvegliatori o Ruote del destino sono cumulabili.\n\n<Title:Risonanza: Cerimonia abissale>\n1. I Custodi possono ottenere il \"Cuore Devoto\" completando gli obiettivi dell'evento.\n2. Usare il \"Cuore Devoto\" per attivare la \"Risonanza: Cerimonia abissale\" conferisce i seguenti bonus:\n(1) Potenzia i Custodi in \"Emersione del Regno divino\" per facilitare le sfide.\n(2) Aumenta la valuta dell'evento ottenuta dalle sfide di \"Emersione del Regno divino\".\n(3) Sblocca la modalità di gioco dell'evento \"Decreto del Re\".\n\n<Title:Decreto del Re>\nL'attivazione della risonanza \"Prova del Sacrificio\" conferisce 60 \"Lacrime del Sacrificatore\" ogni ora, accumulabili fino a un massimo di 25 ore.\n\n<Title:Risposta dell'Abisso>\n1. La \"Risposta dell'Abisso\" presenta tre altari, che si sbloccano come segue:\n\"Altare delle Lacrime\": si apre alle 9:00 del 17 giugno.\n\"Altare del Sangue\": si apre alle 9:00 del 19 giugno.\n\"Altare delle Anime\": si apre alle 9:00 del 21 giugno.\n2. Ogni offerta consuma 500 \"Lacrime del Sacrificatore\"/\"Sangue del Sacrificatore\"/\"Midollo del Sacrificatore\" e conferisce cinque ricompense casuali dall'altare.\n3. Le ricompense di ciascun altare sono suddivise in \"Benedizioni del Regno divino\" e \"Ricompense ordinarie\". Reimposta permette di ripristinare le quantità di determinati oggetti:\n(1) Primi due ripristini: quando le \"Benedizioni del Regno divino\" sono esaurite, i Custodi possono scegliere di reimpostare, ripristinando le quantità di \"Benedizioni del Regno divino\" e \"Ricompense ordinarie\"; è possibile continuare a fare offerte finché non si esauriscono le \"Ricompense ordinarie\", dopodiché sarà necessario reimpostare per continuare a offrire.\n(2) Dal terzo ripristino in poi: al momento del ripristino vengono reintegrate solo le \"Ricompense ordinarie\", mentre le \"Benedizioni del Regno divino\" non lo sono.\n\n<Title:Paesaggio Onirico>\n1. \"Paesaggio Onirico\" è un nuovo tipo di operazione, che privilegia la narrazione testuale rispetto alle tipiche modalità di gioco della storia.\n2. In \"Paesaggio Onirico: Profanazione\", ti collegherai con lo spirito di Miryam per leggere i suoi ricordi, assistendo alle difficoltà della sua infanzia a Lemuria, ai suoi dubbi e alle sue lotte guidate dalla fede, e al suo cammino per diventare salvatrice e distruttrice...\n3. \"Paesaggio Onirico: Profanazione\" sarà gratuito durante l'evento. Nuovi eventi saranno disponibili ogni 2 giorni, e completarlo conferisce Argento e l'esclusiva Ruota del destino SR dell'evento \"Richiamo del profondo\" tra le ricompense degli obiettivi, disponibili solo durante l'evento.\n4. Al termine dell'evento, i progressi di \"Paesaggio Onirico: Profanazione\" saranno conservati. Se non sbloccato durante l'evento, potrà essere sbloccato dopo l'evento utilizzando 7 \"Punti di partenza della realtà\".\n5. Indipendentemente dal periodo dell'evento, completare \"Paesaggio Onirico: Profanazione\" conferisce un \"Posse: Sacrificio del Mare\".\n\n\n\n"
   },
   Activity_52040_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -2882,7 +3010,7 @@ Offre sacrifici all'Abisso, per udire soltanto la propria eco.]]
   Activity_53729_ActivityTips = {
     Text = [[
 <Title:Panoramica dell'evento>
-I Custodi possono ottenere la ricompensa di accesso giornaliero in "Rapporto ritorno a scuola" dopo aver effettuato l'accesso ogni giorno.
+I Custodi possono riscattare la ricompensa di accesso giornaliero in "Back to School Report" dopo aver effettuato l'accesso ogni giorno.
 Le ricompense verranno sbloccate in sequenza in base agli accessi cumulativi dei Custodi, e le ricompense di accesso giornaliero si aggiorneranno alle 9:00 (GMT+8).]]
   },
   Activity_53829_ActivityName = {
@@ -3088,7 +3216,7 @@ Offre sacrifici all'Abisso, per udire soltanto la propria eco.]]
     Text = "L'evento è terminato. Al momento è disponibile solo \"Risposta dall'Abisso\"."
   },
   Activity_56428_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\n1. Durante l'evento, i Custodi possono raccogliere valuta evento attraverso le modalità a tempo limitato \"Avvento del Reame Divino,\" \"Decreto del Re\" e \"Ricompense Obiettivi.\" La valuta evento può essere utilizzata nella \"Risposta Abissale\" per ottenere ricompense in oggetti, tra cui la Ruota del destino SR esclusiva dell'evento \"Richiamo degli Abissi,\" Pietra filosofale, Nucleo Puro e Nucleo di Lumen.\n2. Durante l'evento, il \"Paesaggio Onirico: Desecra\" sarà accessibile gratuitamente. Completando gli obiettivi dell'evento otterrai l'avatar esclusivo \"In Nome della Chiave d'Argento: Miryam\"!\n\n<Title:Durata dell'Evento>\n1. Dal 4 nov, 9:00 al 18 nov, 9:00 (GMT+8), tutti i contenuti dell'evento sono accessibili.\n2. Dal 18 nov, 9:00 al 25 nov, 9:00 (GMT+8), solo \"Risposta Abissale\" e \"Ricompense Obiettivi\" resteranno disponibili; gli altri contenuti termineranno.\n\n<Title:Avvento del Reame Divino>\n1. \"Avvento del Reame Divino\" include 5 stage, con uno sbloccato ogni 2 giorni.\n2. Ogni sfida consuma 120 Menophin; il successo garantisce valuta evento.\n3. Completare uno stage sblocca la funzione \"Replica\" per quello stage. Nota: usare la \"Replica\" non conferisce affinità.\n4. Usa gli aiuti degli Alumni e \"Risonanza: Rito Abissale\" per superare gli stage più facilmente.\n\n<Title:Bonus Sacrificali>\n1. Possedere determinati Risvegliati o Ruote del destino (non è necessario schierarli) garantisce drop aggiuntivi di \"Lacrime del Sacrificatore,\" \"Sangue del Sacrificatore\" e \"Midollo del Sacrificatore\" negli stage di \"Avvento del Reame Divino\" (repliche incluse). I bonus sono:\nRisvegliato \"Miryam\": Livello di Illuminazione 0/1/2/3+, bonus 20%/30%/40%/50%\nRuota del destino SSR \"Potenza Devota\": Livello di accumulo 0/1/2/3+, bonus 20%/30%/40%/50%\nRuota del destino SR \"Richiamo degli Abissi\": Livello di accumulo 0/1/2/3+, bonus 20%/30%/40%/50%\n2. I bonus di diversi Risvegliati o Ruote si cumulano.\n3. Le ricompense per il primo completamento della Difficoltà Follia non sono influenzate dai Bonus Sacrificali.\n\n<Title:Risonanza: Rito Abissale>\n1. Completa gli obiettivi dell'evento per ottenere \"Cuore della Devozione.\"\n2. Usa il \"Cuore della Devozione\" per attivare \"Risonanza: Rito Abissale,\" che offre:\n(1) Potenziamento dei Custodi in \"Avvento del Reame Divino\" per sfide più agevoli.\n(2) Aumento della valuta evento ottenuta dalle sfide di \"Avvento del Reame Divino.\"\n(3) Attivazione della modalità evento \"Decreto del Re.\"\n\n<Title:Decreto del Re>\nDopo aver attivato la Risonanza \"Prova del Sacrificio,\" ricevi automaticamente 60 \"Lacrime del Sacrificatore\" all'ora, accumulabili fino a 25 ore.\n\n<Title:Risposta Abissale>\n1. \"Risposta Abissale\" dispone di tre altari, con apertura come segue:\n\"Altare delle Lacrime\": 4 nov, 9:00 - 25 nov, 9:00.\n\"Altare del Sangue\": 6 nov, 9:00 - 25 nov, 9:00.\n\"Altare delle Anime\": 8 nov, 9:00 - 25 nov, 9:00.\n2. Ogni sacrificio consuma 1000 \"Lacrime del Sacrificatore\"/\"Sangue\"/\"Midollo,\" ricompensando casualmente cinque oggetti.\n3. Le ricompense si dividono in \"Oggetti Speciali\" e \"Oggetti Normali.\" Le regole di reset sono:\n(1) Primi 2 reset: quando gli \"Oggetti Speciali\" sono esauriti, i Custodi possono scegliere di resettare o continuare a sacrificare. Se gli \"Oggetti Normali\" sono esauriti, è necessario un reset per continuare.\n(2) Dal 3° reset in poi: il reset è possibile solo quando gli \"Oggetti Normali\" sono esauriti; gli \"Oggetti Speciali\" non verranno più resettati.\n\n<Title:Paesaggio Onirico>\n1. Durante l'evento, \"Paesaggio Onirico: Desecra\" è gratuito.\n2. Al termine dell'evento, i progressi di \"Paesaggio Onirico: Desecra\" vengono conservati. Sbloccabile con 7 \"Soglia della Realtà\" se non completato durante l'evento.\n3. Completare \"Paesaggio Onirico: Desecra\" in qualsiasi momento ricompensa con \"Squadra: Festival delle maree.\"\n\n<Title:Compensazione per Riemissione>\n1. I Custodi che hanno precedentemente sbloccato \"Paesaggio Onirico: Desecra\" riceveranno 700 \"Lacrime del Sacrificatore\" come compensazione per la riattivazione.\n2. I Custodi che possiedono già l'avatar evento \"In Nome della Chiave d'Argento: Miryam\" riceveranno 2000 \"Lacrime del Sacrificatore\" se ottenuto nuovamente.\n3. I \"Cuori della Devozione\" in eccesso da eventi precedenti verranno convertiti in 5000 \"Buoni Rosa\" ciascuno.\n"
+    Text = "<Title:Panoramica dell'evento>\n1. Durante il periodo dell'evento, i Custodi possono raccogliere la valuta dell'evento attraverso la modalità a tempo limitato \"Rinascita Divina\", \"Decreto del Sovrano\" e le \"Ricompense obiettivo\". La valuta dell'evento può essere usata ne \"L'Abisso Risponde\" per effettuare offerte e ottenere ricompense, tra cui la Ruota del destino SR a tempo limitato \"Chiamata del Mare Profondo\", Pietra filosofale, Nucleo puro, Nucleo Etereo e altro ancora.\n2. Durante l'evento, \"Paesaggio Onirico: Profanazione\" sarà disponibile gratuitamente. Completare gli obiettivi dell'evento conferirà inoltre l'avatar a tempo limitato \"Con la Chiave d'Argento: Miryam\"!\n\n<Title:Orario dell'evento>\n1. Dal 4 novembre alle 9:00 al 18 novembre alle 9:00 (GMT+8), tutti i contenuti dell'evento sono disponibili per la partecipazione.\n2. Dal 18 novembre alle 9:00 al 25 novembre alle 9:00 (GMT+8), rimarranno solo \"L'Abisso Risponde\" e le \"Ricompense obiettivo\"; gli altri contenuti saranno terminati e non sarà possibile parteciparvi.\n\n<Title:Rinascita Divina>\n1. \"Rinascita Divina\" è composta da 5 livelli, con 1 livello che si apre automaticamente ogni 2 giorni.\n2. Ciascuna sfida consumerà 120 Menofina, e le sfide completate con successo conferiranno valuta dell'evento.\n3. Dopo aver completato un livello, verrà sbloccata la funzione \"Ricostituzione\" per quel livello. Nota: l'uso della funzione \"Ricostituzione\" non conferirà Affinità.\n4. Puoi usare il supporto dell'Associazione degli Alumni e \"Risonanza: Offerta Abissale\" per completare i livelli più facilmente.\n\n<Title:Grazia Sacrificale>\n1. I Custodi con determinati Risvegliatori o Ruote del destino (non è necessario che siano nella formazione) possono ottenere bonus aggiuntivi di rilascio per \"Lacrime del Sacrificatore\", \"Sangue del Sacrificatore\" e \"Midollo del Sacrificatore\" nelle ricompense per le missioni di livello di \"Rinascita Divina\" (inclusa la Ricostituzione), con i seguenti bonus:\nRisvegliatore \"Miryam\": Illuminare 0/1/2/3 e superiore, bonus 20%/30%/40%/50%\nRuota del destino SSR \"Potere dei devoti\": Ascensione 0/1/2/3 e superiore, bonus 20%/30%/40%/50%\nRuota del destino SR \"Chiamata del Mare Profondo\": Ascensione 0/1/2/3 e superiore, bonus 20%/30%/40%/50%\n2. La \"Grazia Sacrificale\" di diversi Risvegliatori o Ruote del destino verrà calcolata cumulativamente.\n3. In particolare, la ricompensa per il primo completamento della sfida a Difficoltà Follia non sarà influenzata da \"Grazia Sacrificale\".\n\n<Title:Risonanza: Offerta Abissale>\n1. I Custodi possono ottenere \"Cuore della Devozione\" completando gli obiettivi dell'evento.\n2. Consumare \"Cuore della Devozione\" attiva \"Risonanza: Offerta Abissale\", permettendo di ottenere i seguenti benefici:\n(1) Rende i Custodi più forti nella modalità dell'evento \"Rinascita Divina\", rendendo le sfide più facili.\n(2) Aumenta la valuta dell'evento ottenuta dopo aver completato le sfide di \"Rinascita Divina\".\n(3) Attiva la modalità dell'evento \"Decreto del Sovrano\".\n\n<Title:Decreto del Sovrano>\nDopo aver attivato la risonanza \"Prova del Sacrificio\", riceverai automaticamente 60 \"Lacrime del Sacrificatore\" all'ora, con un accumulo massimo di 25 ore.\n\n<Title:L'Abisso Risponde>\n1. \"L'Abisso Risponde\" possiede tre altari, con i seguenti orari di apertura:\n\"Altare delle Lacrime\": 4 novembre alle 9:00 ~ 25 novembre alle 9:00.\n\"Altare del Sangue\": 6 novembre alle 9:00 ~ 25 novembre alle 9:00.\n\"Altare delle Anime\": 8 novembre alle 9:00 ~ 25 novembre alle 9:00.\n2. Ciascuna offerta consumerà 1000 \"Lacrime del Sacrificatore\"/\"Sangue del Sacrificatore\"/\"Midollo del Sacrificatore\", assegnando casualmente cinque ricompense dall'altare.\n3. Le ricompense di ciascun altare sono categorizzate in \"Oggetti Speciali\" e \"Oggetti comuni\". Al ripristino, puoi riportare la quantità rimanente delle ricompense designate al limite massimo, con le seguenti regole specifiche:\n(1) Per i primi 2 ripristini: Quando gli \"Oggetti Speciali\" non hanno più quantità disponibile, i Custodi possono scegliere di ripristinare, reimpostando le quantità rimanenti di \"Oggetti Speciali\" e \"Oggetti comuni\" al limite massimo; possono anche scegliere di continuare a offrire oggetti. Quando anche gli \"Oggetti comuni\" hanno esaurito la quantità rimanente, è necessario un ripristino per continuare a offrire oggetti.\n(2) A partire dal 3° ripristino: Un ripristino può essere eseguito solo quando gli \"Oggetti comuni\" non hanno più quantità disponibile, riportando la quantità rimanente degli \"Oggetti comuni\" al limite massimo, e gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title:Paesaggio Onirico>\n1. Durante l'evento, \"Paesaggio Onirico: Profanazione\" sarà disponibile gratuitamente.\n2. Al termine dell'evento, i progressi dell'operazione per \"Paesaggio Onirico: Profanazione\" saranno conservati. Se \"Paesaggio Onirico: Profanazione\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato dopo l'evento consumando \"Punto di partenza della realtà\" *7.\n3. Indipendentemente dal fatto che sia durante l'evento o meno, completare \"Paesaggio Onirico: Profanazione\" conferirà \"Posse: Festival delle maree\".\n\n<Title:Compensazione della replica>\n1. I Custodi che avevano precedentemente sbloccato \"Paesaggio Onirico: Profanazione\" riceveranno un compenso di \"Lacrime del Sacrificatore\" *700 sbloccandolo nuovamente durante questa replica dell'evento.\n2. Per i Custodi che avevano precedentemente ottenuto l'avatar a tempo limitato \"Con la Chiave d'Argento: Miryam\", riottenendolo verrà automaticamente convertito in \"Lacrime del Sacrificatore\" *2000.\n3. Per i Custodi che avevano precedentemente ottenuto il materiale di attivazione della risonanza \"Cuore della Devozione\", ciascun \"Cuore della Devozione\" aggiuntivo verrà automaticamente convertito in \"Rosa dorata\" *5000.\n"
   },
   Activity_56428_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -3210,7 +3338,7 @@ Una guida concepita per accendere l'intuizione e affinare l'intelletto degli inv
     Text = "L'evento è terminato. Al momento è disponibile solo \"Lo Scrigno del Tesoro di Wanda\"."
   },
   Activity_56436_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute evento \"Tibia Primordiale\", \"Tornoceras\" e \"Rovine a Spirale\" attraverso le modalità a tempo limitato \"Banchetto di Fiamme\" e \"Ricompense Obiettivi\". Queste valute possono essere utilizzate nella \"Camera del Tesoro di Wanda\" per acquistare oggetti, tra cui l'esclusiva Ruota del destino SR dell'evento \"Lo Sguardo di Isarawu\", Nucleo di Lumen, Nucleo Puro, ecc.\n2. Durante l'evento, \"Immersione Psichica: Banchetto di Fiamme\" avrà accesso libero limitato, e completare gli obiettivi dell'evento garantirà l'avatar esclusivo \"In Nome della Chiave d'Argento: Wanda\"!\n\n<Title:Durata dell'Evento>\n1. Dalle 9:00 del 23 settembre alle 9:00 del 7 ottobre (GMT+8), tutte le modalità evento saranno disponibili.\n2. Dalle 9:00 del 7 ottobre alle 9:00 del 14 ottobre (GMT+8), saranno accessibili solo la \"Camera del Tesoro di Wanda\" e le ricompense obiettivi.\n\n<Title:Città nel Lago>\n1. La \"Città nel Lago\" comprende 7 livelli; uno si sblocca automaticamente ogni giorno.\n2. Ogni sfida consuma 120 Menophin e, in caso di successo, garantisce valuta evento.\n3. Dopo aver superato un livello, si sblocca la funzione \"Rievocazione\" per quel livello. Nota: utilizzare \"Rievocazione\" non farà guadagnare Affinità.\n4. È possibile utilizzare il supporto degli Alumnis e \"Risonanza: Ordine Segreto\" per completare i livelli più facilmente.\n\n<Title:Bonus Prezioso>\n1. Possedere specifici Risvegliatori o Ruote del destino (non è necessario schierarli in battaglia) garantisce drop aggiuntivi di valuta evento nei livelli della \"Città nel Lago\", con i seguenti bonus specifici:\nRisvegliatore \"Wanda\": Livello di Illuminazione 0/1/2/3+, bonus del 20%/30%/40%/50%.\nRuota del destino SSR \"Editto della Regina\": Livelli di Ascensione 0/1/2/3+, bonus del 20%/30%/40%/50%.\nRuota del destino SR \"Lo Sguardo di Isarawu\": Livelli di Ascensione 0/1/2/3+, bonus del 20%/30%/40%/50%.\n2. I \"Bonus Preziosi\" di diversi Risvegliatori o Ruote del destino si accumulano nei calcoli.\n3. Nota: la ricompensa per il primo completamento alla Difficoltà Follia non è influenzata dai Bonus Preziosi.\n\n<Title:Risonanza: Ordine Segreto>\n1. I Custodi possono ottenere \"Cuore Edonista\" completando gli obiettivi dell'evento.\n2. Utilizzare il \"Cuore Edonista\" attiva \"Risonanza: Ordine Segreto\", rendendo i Custodi più forti e garantendo valuta evento aggiuntiva nella \"Città nel Lago\".\n\n<Title:Immersione Psichica>\n1. Durante l'evento, \"Banchetto di Fiamme\" sarà sbloccabile gratuitamente.\n2. Al termine dell'evento, i progressi nel \"Banchetto di Fiamme\" saranno conservati e gli eventi d'indagine non completati forniranno comunque le stesse ricompense. Se il \"Banchetto di Fiamme\" non viene sbloccato durante l'evento, sarà possibile accedervi in seguito consumando 3 \"Soglia della Realtà\".\n3. Il completamento del \"Banchetto di Fiamme\" garantisce \"Seguito: Banchetto della Decomposizione\" indipendentemente dal periodo dell'evento.\n\n<Title:Compensazione per la Replica>\n1. I Custodi che avevano precedentemente sbloccato \"Immersione Psichica: Banchetto di Fiamme\" riceveranno 300 \"Tibia Primordiale\" come compensazione se lo sbloccano nuovamente durante questa replica.\n2. Per l'avatar esclusivo dell'evento \"In Nome della Chiave d'Argento: Wanda\" già ottenuto in precedenza, i duplicati verranno convertiti in 2000 \"Tibia Primordiale\".\n3. Per il materiale di attivazione della risonanza \"Cuore Edonista\" già ottenuto in precedenza, ogni eccedenza verrà convertita in 5000 \"Certificato Rosa\".\n"
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere la valuta dell'evento \"Tibia Primordiale\", \"Tornoceras\" e \"Rovine a Spirale\" tramite la modalità a tempo limitato \"Banchetto di Fiamme\" e le \"Ricompense obiettivo\". Queste valute possono essere usate ne \"Lo scrigno dei tesori di Wanda\" per acquistare oggetti, tra cui la Ruota del destino SR esclusiva dell'evento \"Lo Sguardo di Isarawu\", Nucleo Luminoso, Nucleo puro, ecc.\n2. Durante l'evento, \"L'errante: Banchetto di Fiamme\" avrà accesso gratuito limitato, e completando gli obiettivi dell'evento si otterrà l'avatar esclusivo dell'evento \"Con la Chiave d'Argento: Wanda\"!\n\n<Title:Orario dell'evento>\n1. Dalle 9:00 del 23 settembre alle 9:00 del 7 ottobre (GMT+8), tutti i contenuti dell'evento sono disponibili.\n2. Dalle 9:00 del 7 ottobre alle 9:00 del 14 ottobre (GMT+8), saranno accessibili solo \"Lo scrigno dei tesori di Wanda\" e le ricompense obiettivo.\n\n<Title:Città nel Lago>\n1. Ci sono 7 livelli in \"Città nel Lago\", uno si sblocca automaticamente ogni giorno.\n2. Ciascuna sfida consuma 120 Menofina, e le sfide completate con successo conferiscono valuta dell'evento.\n3. Dopo aver superato un livello, si sblocca la funzione \"Ricostituzione\" per quel livello. Nota: l'uso di \"Ricostituzione\" non conferirà Affinità.\n4. Puoi usare il supporto degli Alumni e \"Risonanza: Ordine Segreto\" per facilitare il completamento dei livelli.\n\n<Title:Bonus Prezioso>\n1. Il possesso di specifici Risvegliatori o Ruote del destino (non richiesti in battaglia) garantisce rilasci aggiuntivi di valuta dell'evento nei livelli di \"Città nel Lago\", con i seguenti bonus specifici:\nRisvegliatore \"Wanda\": livelli di Illuminare 0/1/2/3+, bonus del 20%/30%/40%/50%.\nRuota del destino SSR \"Editto della Regina\": livelli di Ascensione 0/1/2/3+, bonus del 20%/30%/40%/50%.\nRuota del destino SR \"Lo Sguardo di Isarawu\": livelli di Ascensione 0/1/2/3+, bonus del 20%/30%/40%/50%.\n2. I \"Bonus Preziosi\" di diversi Risvegliatori o Ruote del destino si sommano nei calcoli.\n3. Nota: la ricompensa per il primo completamento a Difficoltà Follia non è influenzata dai Bonus Preziosi.\n\n<Title:Risonanza: Ordine Segreto>\n1. I Custodi possono ottenere \"Cuore dell'Edonismo\" completando gli obiettivi dell'evento.\n2. L'uso di \"Cuore dell'Edonismo\" attiva \"Risonanza: Ordine Segreto\", rendendo i Custodi più forti e conferendo valuta dell'evento extra in \"Città nel Lago\".\n\n<Title:L'errante>\n1. Durante l'evento, \"Banchetto di Fiamme\" sarà sbloccabile gratuitamente.\n2. Al termine dell'evento, i progressi in \"Banchetto di Fiamme\" saranno conservati, e gli eventi di operazione non completati forniranno comunque le stesse ricompense. Se \"Banchetto di Fiamme\" non viene sbloccato durante l'evento, vi si potrà accedere in seguito consumando 3 \"Punto di partenza della realtà\".\n3. Il completamento di \"Banchetto di Fiamme\" conferisce \"Posse: Banchetto della Decomposizione\", a prescindere dal periodo dell'evento.\n\n<Title:Compensazione della replica>\n1. I Custodi che avevano precedentemente sbloccato \"L'errante: Banchetto di Fiamme\" riceveranno 300 \"Tibia Primordiale\" come compensazione se sbloccato nuovamente durante questa replica.\n2. Per l'avatar esclusivo dell'evento ottenuto in precedenza \"Con la Chiave d'Argento: Wanda\", i duplicati si convertono in 2000 \"Tibia Primordiale\".\n3. Per il materiale di attivazione della risonanza ottenuto in precedenza \"Cuore dell'Edonismo\", ciascuna unità in eccesso si converte in 5000 \"Rosa dorata\".\n"
   },
   Activity_56436_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -3416,7 +3544,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "<Title:Introduzione>\nNon importa quanto il mondo possa capovolgersi, finché tutti custodiranno il proprio cuore d'argento puro e originale, la storia inevitabilmente tornerà a ripetersi, e nuova vita rinascerà sulla terra desolata.\n\n<Title:Regole dell'Evento>\nDurante l'evento, i Custodi possono accedere ogni giorno per ottenere la Ruota del destino SSR in edizione limitata \"Cuore d'Argento Puro\", per un totale di 16 riscossioni.\nLe ricompense verranno sbloccate in ordine in base agli accessi cumulativi dei Custodi, e le ricompense di accesso giornaliero si aggiorneranno alle 9:00 (GMT+8)"
   },
   Activity_61370_BannerText = {
-    Text = "AdM SSR in edizione limitata gratuita"
+    Text = "RdD SSR in edizione limitata gratis"
   },
   Activity_61371_ActivityName = {
     Text = "Preghiere delle Ali Esagonali"
@@ -3431,37 +3559,37 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Accedi per ottenere tantissimo Argento"
   },
   Activity_61482_ActivityName = {
-    Text = "Dono Commemorativo di Promozione V"
+    Text = "Regalo commemorativo promozione V"
   },
   Activity_61482_ActivityPlot = {
     Text = "La strada si estende lunga, avvolta nell'oscurità della Dissoluzione.\nLa luce della Chiave d'argento ci guiderà tutti."
   },
   Activity_61483_ActivityName = {
-    Text = "Dono Commemorativo di Promozione IV"
+    Text = "Regalo commemorativo promozione IV"
   },
   Activity_61483_ActivityPlot = {
     Text = "La strada si estende lunga, avvolta nell'oscurità della Dissoluzione.\nLa luce della Chiave d'argento ci guiderà tutti."
   },
   Activity_61484_ActivityName = {
-    Text = "Dono Commemorativo di Promozione VII"
+    Text = "Regalo commemorativo promozione VII"
   },
   Activity_61484_ActivityPlot = {
     Text = "La strada si estende lunga, avvolta nell'oscurità della Dissoluzione.\nLa luce della Chiave d'argento ci guiderà tutti."
   },
   Activity_61485_ActivityName = {
-    Text = "Dono Commemorativo di Promozione VI"
+    Text = "Regalo commemorativo promozione VI"
   },
   Activity_61485_ActivityPlot = {
     Text = "La strada si estende lunga, avvolta nell'oscurità della Dissoluzione.\nLa luce della Chiave d'argento ci guiderà tutti."
   },
   Activity_61486_ActivityName = {
-    Text = "Dono Commemorativo di Promozione I"
+    Text = "Regalo commemorativo promozione I"
   },
   Activity_61486_ActivityPlot = {
     Text = "La strada si estende lunga, avvolta nell'oscurità della Dissoluzione.\nLa luce della Chiave d'argento ci guiderà tutti."
   },
   Activity_61487_ActivityName = {
-    Text = "Dono Commemorativo di Promozione III"
+    Text = "Regalo commemorativo promozione III"
   },
   Activity_61487_ActivityPlot = {
     Text = "La strada si estende lunga, avvolta nell'oscurità della Dissoluzione.\nLa luce della Chiave d'argento ci guiderà tutti."
@@ -3473,7 +3601,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "La strada si estende lunga, avvolta nell'oscurità della Dissoluzione.\nLa luce della Chiave d'argento ci guiderà tutti."
   },
   Activity_61489_ActivityName = {
-    Text = "Dono Commemorativo di Promozione VIII"
+    Text = "Regalo commemorativo promozione VIII"
   },
   Activity_61489_ActivityPlot = {
     Text = "La strada si estende lunga, avvolta nell'oscurità della Dissoluzione.\nLa luce della Chiave d'argento ci guiderà tutti."
@@ -3485,7 +3613,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Rifornimenti per l'Operazione forniti dall'Ufficio Amministrativo Mythag. Raffinati da Alistair dai relitti della Pozza Nera."
   },
   Activity_61546_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61546_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Tulu\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3494,28 +3622,28 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61547_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Horla\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Horla\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61548_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61548_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Faros\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Faros\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61549_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61549_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Alva\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_61550_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61550_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Jenkin\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_61551_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61551_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Pandia\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3524,7 +3652,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61552_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Celeste\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Celeste\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61553_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
@@ -3536,10 +3664,10 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61554_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Faint\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Faint\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61555_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61555_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Tintura\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3554,10 +3682,10 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61557_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Salvador\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Salvador\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61558_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61558_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Salvador\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3566,10 +3694,10 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61559_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Thais\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Thais\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61560_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61560_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Lily\" può attivare\n<BlueQuality:Impulso Psiche +4>, sbloccando la Sovraesaltazione"
@@ -3584,22 +3712,22 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61562_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Lily\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Lily\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61563_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61563_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Sanga\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Sanga\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61564_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61564_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Daffodil\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Daffodil\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61565_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61565_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Nautila\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3608,13 +3736,13 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61566_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Karen\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Karen\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61567_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61567_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Alva\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Alva\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61568_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
@@ -3635,19 +3763,19 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Dopo l'acquisto, \"Caecus\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61571_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61571_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Winkle\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_61572_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61572_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Wanda\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_61573_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61573_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Golia\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3662,10 +3790,10 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61575_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Nymphaea\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Nymphaea\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61576_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61576_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Caecus\" può attivare\n<BlueQuality:Impulso Psiche +4>, sbloccando la Sovraesaltazione"
@@ -3674,16 +3802,16 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61577_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Miryam\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Miryam\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61578_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61578_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Ryker\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_61579_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61579_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Sanga\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3692,10 +3820,10 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61580_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Tintura\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Tintura\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61581_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61581_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Leigh\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3704,28 +3832,28 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61582_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Liz\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Liz\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61583_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61583_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Helot\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_61584_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61584_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Casiah\" può attivare\n<BlueQuality:Impulso Psiche +4, sbloccando la Sovraesaltazione>"
   },
   Activity_61585_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61585_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Faros\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_61586_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61586_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Agrippa\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3734,10 +3862,10 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61587_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Nautila\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Nautila\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61588_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61588_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Daffodil\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3749,13 +3877,13 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Dopo l'acquisto, \"Hameln\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61590_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61590_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Liz\" può attivare\n<BlueQuality:Impulso Psiche +4, sbloccando la Sovraesaltazione>"
   },
   Activity_61591_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61591_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Miryam\" può attivare\n<BlueQuality:Impulso Psiche +4>, sbloccando la Sovraesaltazione"
@@ -3764,10 +3892,10 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61592_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Wanda\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Wanda\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61593_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61593_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Karen\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3776,22 +3904,22 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61594_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Uvhash\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Uvhash\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61595_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61595_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Thais\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_61596_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61596_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Uvhash\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_61597_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61597_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Hameln\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3806,10 +3934,10 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61599_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Sorel\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Sorel\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61600_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61600_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Sorel\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3818,10 +3946,10 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61601_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Helot\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Helot\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61602_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61602_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Horla\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3833,7 +3961,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Dopo l'acquisto, \"Tawil\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61604_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61604_ActivityPlot = {
     Text = "Dopo l'acquisto, \"24\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3848,10 +3976,10 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61606_ActivityPlot = {
-    Text = "Dopo l'acquisto, «Pandia» potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Pandia\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61607_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61607_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Helot-catena\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3860,10 +3988,10 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61608_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Jenkin\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Jenkin\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61609_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61609_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Nymphaea\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3872,22 +4000,22 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_61610_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Winkle\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Winkle\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61611_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61611_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Faint\" può attivare\n<BlueQuality:Impulso Psiche +4, sbloccando la Sovraesaltazione>"
   },
   Activity_61612_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61612_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Murphy\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_61613_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61613_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Tawil\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -3899,7 +4027,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Dopo l'acquisto, \"Helot-catena\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_61615_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_61615_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Celeste\" può attivare:\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -4534,7 +4662,7 @@ Sono minuscole, fragili. Lottano per ricordare, fino alla morte]]
     Text = "<Title:Battaglia Cooperativa: Primordiale>\nLa \"Battaglia Cooperativa: Primordiale\" consiste in 7 livelli non ripetibili che sfidano direttamente la Visione del Primordiale. I primi 3 livelli si apriranno il primo giorno dell'evento, dopodiché 1 livello si aprirà ogni 3 giorni.\nOgni volta che supererai con successo la Visione del Primordiale corrispondente, riceverai la ricompensa relativa.\nOgni tipo di Visione del Primordiale possiede molteplici cloni. Ogni volta che un Custode supera con successo un certo tipo di Visione del Primordiale, il \"Conteggio Residui Mondiali\" di quel tipo diminuirà di 1. Quando tutti i cloni di quel tipo saranno sconfitti, il livello corrispondente si chiuderà e non potrà più essere affrontato.\nTutti i livelli sono influenzati dalla \"Marea-D del D-effetto regionale: Fine\", ma ogni livello fornirà diverse Reliquie \"Nucleo puro\", che ti conferiranno potenti bonus. Inoltre, ogni livello fornirà anche una Reliquia \"Occhio della Gnosi\", che garantirà a Tawil 120 Aliemus all'inizio della battaglia, aumentando tutti i Danni, gli Scudi e gli effetti di Cura causati da Tawil del 50%.\nTutti i livelli richiedono la scelta di un'assistenza. Durante l'intero evento, ogni Custode che segui reciprocamente potrà fornirti assistenza una sola volta. Grazie all'utilizzo dell'assistenza, la ricompensa effettiva di Affinità aumenterà di un ulteriore 50% rispetto alla ricompensa base.\nI Custodi devono completare almeno l'Operazione d'Indagine 2-9 per partecipare a questo evento.\n\n<Title:Operazione d'Indagine: Capitolo Finale>\nIl corpo principale di ogni Visione del Primordiale dovrà comunque essere sconfitto nelle Operazioni d'Indagine da 9-5 a 9-11. Questi livelli speciali non hanno obiettivi, né valutazioni a stelle, non permettono l'uso della Reliquia \"Occhio della Gnosi\" né dell'assistenza, e sono più difficili.\nDopo la conclusione dell'evento \"Battaglia Cooperativa: Primordiale\", i livelli successivi dell'\"Operazione d'Indagine: Capitolo Finale\" verranno sbloccati. Quando sconfiggerai collettivamente tutti i cloni delle varie Visioni del Primordiale insieme ad altri Custodi, potrai sbloccare in anticipo i livelli corrispondenti nelle Operazioni d'Indagine da 9-5 a 9-11."
   },
   Activity_66375_BannerText = {
-    Text = "Evento a tempo limitato ora disponibile!"
+    Text = "Evento speciale a tempo limitato!"
   },
   Activity_66908_ActivityName = {
     Text = "Soffio di Fertilità"
@@ -4582,7 +4710,7 @@ Ascolta le storie della primavera mai sfiorita, narrate sottovoce.]]
     Text = "L'evento è terminato. Attualmente, solo \"La Casa Fiorita di Colette\" è disponibile."
   },
   Activity_67721_ActivityTips = {
-    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere tre tipi di \"Poemi\" attraverso le modalità a tempo limitato \"Giardino dei Ricordi\", \"Bacio della Musa\" e \"Ricompense Obiettivi\". Questi Poemi possono essere scambiati nel \"Negozio di Fiori di Colette\" per ottenere ricompense, tra cui la Ruota del destino SR limitata \"Fiori e Poesie d'un Tempo\", Nucleo Purificato, Nucleo di Lumen, Frammento di Pietra Eterica, Cristallo Mimetico e altro.\n2. Durante l'evento, \"Operazioni Speciali: Dimora della Rosa\" sarà disponibile gratuitamente.\n\n<Title:Durata dell'evento>\n1. Dal 25 agosto alle 9:00 all'8 settembre alle 9:00 (GMT+8), tutti i contenuti dell'evento saranno disponibili.\n2. Dall'8 settembre alle 9:00 al 15 settembre alle 9:00 (GMT+8), solo il \"Negozio di Fiori di Colette\" e le \"Ricompense Obiettivi\" resteranno disponibili. Tutti gli altri contenuti non saranno più accessibili.\n\n<Title: Giardino dei Ricordi>\n1. Il \"Giardino dei Ricordi\" contiene 5 stage, con uno nuovo che si sblocca automaticamente ogni 2 giorni.\n2. Ogni sfida consuma 120 Menophin. Completare con successo una sfida ricompensa con le valute evento \"Poesie di Malinconia\", \"Poemi del Rimpianto\" e \"Poemi di Gioia\".\n3. Dopo aver completato uno stage, la funzione \"Rievocazione\" per quello stage si sblocca. Nota bene: l'uso della funzione \"Rievocazione\" non concede Affinità.\n4. È possibile utilizzare gli Alumni per assistenza e attivare \"Risonanza: Elegia del Giardino\" per facilitare il completamento degli stage.\n\n<Title: Bonus Poemi>\n1. Possedere specifici Risvegliatori o Ruote del destino (non è necessario schierarli) garantisce bonus alle ricompense di \"Poesie di Malinconia\", \"Poemi del Rimpianto\" e \"Poemi di Gioia\" (inclusa la Rievocazione) ottenute dagli stage del \"Giardino dei Ricordi\". I bonus sono i seguenti:\n Risvegliatore \"Horla\": Illuminazione 0/1/2/3+, Bonus 20%/30%/40%/50%\n Ruota del destino SSR \"L'Ultimo Verso\": Ascensione 0/1/2/3+, Bonus 20%/30%/40%/50%\n Ruota del destino SR \"Fiori e Poesie d'un Tempo\": Ascensione 0/1/2/3+, Bonus 20%/30%/40%/50%\n2. I Bonus Poemi di diversi Risvegliatori o Ruote del destino sono cumulabili.\n3. Nota speciale: le ricompense del primo completamento in difficoltà Mania non sono influenzate dai Bonus Poemi.\n\n<Title: Risonanza: Elegia del Giardino>\n1. I Custodi possono ottenere \"Cuore di Cenere\" completando gli obiettivi dell'evento.\n2. Consumare \"Cuore di Cenere\" per attivare \"Risonanza: Elegia del Giardino\" garantisce i seguenti bonus:\n(1) Rende i Custodi più forti nella modalità evento \"Giardino dei Ricordi\", facilitando le sfide.\n(2) Aumenta la quantità di valuta evento ottenuta dopo aver completato le sfide del \"Giardino dei Ricordi\".\n(3) Sblocca la modalità evento \"Bacio della Musa\".\n\n<Title: Bacio della Musa>\n Dopo aver attivato la Risonanza \"Ogni Cosa Fiorisce\", si ottengono automaticamente 60 \"Poesie di Malinconia\" all'ora, con un accumulo massimo di 25 ore.\n Dopo aver attivato la Risonanza \"Versi per Fiori\", il \"Bacio della Musa\" garantisce ulteriori 60 \"Poemi del Rimpianto\" all'ora.\n\n<Title: Negozio di Fiori di Colette>\n1. Il \"Negozio di Fiori di Colette\" contiene tre giardini, con i seguenti orari di sblocco:\n Giardino degli Iris: si sblocca il 25 agosto alle 9:00.\n Giardino dei Campanelli: si sblocca il 27 agosto alle 9:00.\n Giardino delle Rose: si sblocca il 29 agosto alle 9:00.\n2. Ogni scambio consuma 750 \"Poesie di Malinconia\"/\"Poemi del Rimpianto\"/\"Poemi di Gioia\", ricompensando casualmente uno dei cinque oggetti del giardino.\n3. Le ricompense di ogni giardino sono suddivise in \"Oggetti Speciali\" e \"Oggetti Comuni\". Al ripristino, la quantità residua degli Oggetti Speciali può essere riportata al massimo. Le regole specifiche sono le seguenti:\n(1) Primi 2 ripristini: quando non rimangono \"Oggetti Speciali\", i Custodi possono scegliere di ripristinare, riportando sia gli \"Oggetti Speciali\" che gli \"Oggetti Comuni\" alla quantità massima; oppure possono continuare a scambiare. Quando anche gli \"Oggetti Comuni\" si esauriscono, è necessario un ripristino per continuare gli scambi.\n(2) Dal 3° ripristino in poi: il ripristino può essere effettuato solo quando gli \"Oggetti Comuni\" si esauriscono. Il ripristino riporta la quantità residua degli \"Oggetti Comuni\" al massimo, ma gli \"Oggetti Speciali\" non verranno più ripristinati.\n4. Dopo il 15 settembre alle 9:00 (GMT+8), eventuali \"Poemi\" non scambiati verranno automaticamente convertiti in \"Buono Rosa*40\" a un tasso fisso. Si prega di controllare la posta nel gioco.\n\n<Title: Operazioni Speciali>\n1. Durante l'evento, \"Operazioni Speciali: Dimora della Rosa\" sarà disponibile gratuitamente. Nuovi eventi verranno rilasciati ogni 2 giorni. Completare \"Operazioni Speciali: Dimora della Rosa\" permette di ottenere ricompense come Argento e la Ruota del destino SR limitata \"Fiori e Poesie d'un Tempo\" tramite le Ricompense Obiettivi. Le Ricompense Obiettivi sono disponibili solo durante il periodo dell'evento e non possono essere completate o riscattate dopo la fine dell'evento.\n2. Dopo l'evento, i progressi dell'indagine di \"Operazioni Speciali: Dimora della Rosa\" verranno conservati. Se non avete sbloccato \"Operazioni Speciali: Dimora della Rosa\" durante l'evento, potrete comunque sbloccarla dopo l'evento consumando 7 \"Soglia della Realtà\".\n3. Indipendentemente dal fatto che l'evento sia in corso o meno, completare \"Operazioni Speciali: Dimora della Rosa\" garantisce la ricompensa \"Compagnia: Offerta di Primavera\"."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere tre tipi di \"Poemi\" attraverso le modalità a tempo limitato \"Giardino dei Ricordi\", \"Bacio della Musa\" e \"Ricompense Obiettivi\". Questi Poemi possono essere scambiati nel \"Negozio di Fiori di Colette\" per ottenere ricompense, tra cui la Ruota del destino SR limitata \"Fiori e Poesie d'un Tempo\", Nucleo Purificato, Nucleo di Lumen, Frammento di Pietra Eterica, Cristallo Mimetico e altro.\n2. Durante l'evento, \"Operazioni Speciali: Dimora della Rosa\" sarà disponibile gratuitamente.\n\n<Title:Durata dell'evento>\n1. Dal 25 agosto alle 9:00 all'8 settembre alle 9:00 (GMT+8), tutti i contenuti dell'evento saranno disponibili.\n2. Dall'8 settembre alle 9:00 al 15 settembre alle 9:00 (GMT+8), solo il \"Negozio di Fiori di Colette\" e le \"Ricompense Obiettivi\" resteranno disponibili. Tutti gli altri contenuti non saranno più accessibili.\n\n<Title: Giardino dei Ricordi>\n1. Il \"Giardino dei Ricordi\" contiene 5 stage, con uno nuovo che si sblocca automaticamente ogni 2 giorni.\n2. Ogni sfida consuma 120 Menophin. Completare con successo una sfida ricompensa con le valute evento \"Poesie di Malinconia\", \"Poemi del Rimpianto\" e \"Poemi di Gioia\".\n3. Dopo aver completato uno stage, la funzione \"Rievocazione\" per quello stage si sblocca. Nota bene: l'uso della funzione \"Rievocazione\" non concede Affinità.\n4. È possibile utilizzare gli Alumni per assistenza e attivare \"Risonanza: Elegia del Giardino\" per facilitare il completamento degli stage.\n\n<Title: Bonus Poemi>\n1. Possedere specifici Risvegliatori o Ruote del destino (non è necessario schierarli) garantisce bonus alle ricompense di \"Poesie di Malinconia\", \"Poemi del Rimpianto\" e \"Poemi di Gioia\" (inclusa la Rievocazione) ottenute dagli stage del \"Giardino dei Ricordi\". I bonus sono i seguenti:\n Risvegliatore \"Horla\": Illuminazione 0/1/2/3+, Bonus 20%/30%/40%/50%\n Ruota del destino SSR \"L'Ultimo Verso\": Ascensione 0/1/2/3+, Bonus 20%/30%/40%/50%\n Ruota del destino SR \"Fiori e Poesie d'un Tempo\": Ascensione 0/1/2/3+, Bonus 20%/30%/40%/50%\n2. I Bonus Poemi di diversi Risvegliatori o Ruote del destino sono cumulabili.\n3. Nota speciale: le ricompense del primo completamento in difficoltà Mania non sono influenzate dai Bonus Poemi.\n\n<Title:Risonanza: Elegia del Giardino>\n1. I Custodi possono ottenere \"Cuore di Cenere\" completando gli obiettivi dell'evento.\n2. Consumare \"Cuore di Cenere\" per attivare \"Risonanza: Elegia del Giardino\" garantisce i seguenti bonus:\n(1) Rende i Custodi più forti nella modalità evento \"Giardino dei Ricordi\", facilitando le sfide.\n(2) Aumenta la quantità di valuta evento ottenuta dopo aver completato le sfide del \"Giardino dei Ricordi\".\n(3) Sblocca la modalità evento \"Bacio della Musa\".\n\n<Title: Bacio della Musa>\n Dopo aver attivato la Risonanza \"Ogni Cosa Fiorisce\", si ottengono automaticamente 60 \"Poesie di Malinconia\" all'ora, con un accumulo massimo di 25 ore.\n Dopo aver attivato la Risonanza \"Versi per Fiori\", il \"Bacio della Musa\" garantisce ulteriori 60 \"Poemi del Rimpianto\" all'ora.\n\n<Title: Negozio di Fiori di Colette>\n1. Il \"Negozio di Fiori di Colette\" contiene tre giardini, con i seguenti orari di sblocco:\n Giardino degli Iris: si sblocca il 25 agosto alle 9:00.\n Giardino dei Campanelli: si sblocca il 27 agosto alle 9:00.\n Giardino delle Rose: si sblocca il 29 agosto alle 9:00.\n2. Ogni scambio consuma 750 \"Poesie di Malinconia\"/\"Poemi del Rimpianto\"/\"Poemi di Gioia\", ricompensando casualmente uno dei cinque oggetti del giardino.\n3. Le ricompense di ogni giardino sono suddivise in \"Oggetti Speciali\" e \"Oggetti Comuni\". Al ripristino, la quantità residua degli Oggetti Speciali può essere riportata al massimo. Le regole specifiche sono le seguenti:\n(1) Primi 2 ripristini: quando non rimangono \"Oggetti Speciali\", i Custodi possono scegliere di ripristinare, riportando sia gli \"Oggetti Speciali\" che gli \"Oggetti Comuni\" alla quantità massima; oppure possono continuare a scambiare. Quando anche gli \"Oggetti Comuni\" si esauriscono, è necessario un ripristino per continuare gli scambi.\n(2) Dal 3° ripristino in poi: il ripristino può essere effettuato solo quando gli \"Oggetti Comuni\" si esauriscono. Il ripristino riporta la quantità residua degli \"Oggetti Comuni\" al massimo, ma gli \"Oggetti Speciali\" non verranno più ripristinati.\n4. Dopo il 15 settembre alle 9:00 (GMT+8), eventuali \"Poemi\" non scambiati verranno automaticamente convertiti in \"Buono Rosa*40\" a un tasso fisso. Si prega di controllare la posta nel gioco.\n\n<Title: Operazioni Speciali>\n1. Durante l'evento, \"Operazioni Speciali: Dimora della Rosa\" sarà disponibile gratuitamente. Nuovi eventi verranno rilasciati ogni 2 giorni. Completare \"Operazioni Speciali: Dimora della Rosa\" permette di ottenere ricompense come Argento e la Ruota del destino SR limitata \"Fiori e Poesie d'un Tempo\" tramite le Ricompense Obiettivi. Le Ricompense Obiettivi sono disponibili solo durante il periodo dell'evento e non possono essere completate o riscattate dopo la fine dell'evento.\n2. Dopo l'evento, i progressi dell'indagine di \"Operazioni Speciali: Dimora della Rosa\" verranno conservati. Se non avete sbloccato \"Operazioni Speciali: Dimora della Rosa\" durante l'evento, potrete comunque sbloccarla dopo l'evento consumando 7 \"Soglia della Realtà\".\n3. Indipendentemente dal fatto che l'evento sia in corso o meno, completare \"Operazioni Speciali: Dimora della Rosa\" garantisce la ricompensa \"Compagnia: Offerta di Primavera\"."
   },
   Activity_67721_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -4618,16 +4746,16 @@ Ascolta le storie della primavera mai sfiorita, narrate sottovoce.]]
     Text = "L'evento è terminato. Attualmente è disponibile solo \"Allevamento del Desiderio\"."
   },
   Activity_67727_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\n1. Durante l'evento, i Custodi possono raccogliere la valuta evento \"Il seme madre\" attraverso le meccaniche a tempo limitato \"Desiderio Caotico\" e \"Ricompense Obiettivi.\" \"Il seme madre\" può essere scambiato con ricompense in \"Desiderio di Allevamento,\" tra cui l'esclusiva SR Ruota del destino dell'evento \"Bacio d'Addio,\" Nucleo di Lumen, Nucleo puro, Frammento di Pietra Eterica, Cristallo Mimetico, ecc.\n2. Durante l'evento, il requisito di partecipazione per \"Frenesia di Allevamento\" è ridotto al completamento di \"Indagine\" 2-9 Normale. Il requisito di Affinità per i Risvegliati non è necessario per sbloccare l'\"Evento Frenesia di Allevamento.\" Inoltre, il numero di \"Soglia della Realtà\" richiesti è stato ridotto a solo 1!\n3. L'arrivo di un potere misterioso sembra aiutarvi a formare legami più profondi con i Risvegliati. Durante l'evento, l'Affinità ottenuta con qualsiasi mezzo è raddoppiata!\n\n<Title:Desiderio Caotico>\n1. \"Desiderio Caotico\" include 10 livelli di materiali che non richiedono esplorazione, solo combattimento, con 1 livello che si sblocca ogni giorno.\n2. In questi livelli di materiali, risveglierete direttamente tutti i Risvegliati e otterrete Reliquie predefinite. Inoltre, dopo 6 turni, riceverete l'aiuto di Thais una volta.\n3. Ogni sfida consumerà 120 Menofina e il completamento con successo garantirà materiali di coltivazione e valuta evento.\n4. Al completamento di un livello, verrà sbloccata la funzione \"Rievocazione\" per quel livello. Nota bene: l'uso della funzione \"Rievocazione\" non garantirà Affinità.\n5. È possibile utilizzare il supporto degli Alumni per superare i livelli più facilmente.\n\n<Title:Bonus Avidità>\n1. I Custodi in possesso di specifici Risvegliati o Ruote del destino (non è necessario che siano in battaglia) possono ricevere un bonus aggiuntivo di drop de \"Il seme madre\" nelle ricompense dei livelli di \"Desiderio Caotico\" (inclusa la Rievocazione). I bonus specifici sono i seguenti:\nRisvegliato \"Thais\": Illuminare 0/1/2/3 e oltre, bonus 20%/30%/40%/50%\nSSR Ruota del destino \"Nutrimento Misericordioso\": Ascensione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%\nSR Ruota del destino \"Bacio d'Addio\": Ascensione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%\n2. Il \"Bonus Avidità\" di diversi Risvegliati o Ruote del destino viene calcolato in modo cumulativo.\n3. Nello specifico, le ricompense per il primo completamento delle sfide a Difficoltà Follia non sono influenzate dal bonus sopra indicato.\n\n<Title:Desiderio di Allevamento>\n1. Ogni \"Scambio di Semi\" consumerà 1000 \"Il seme madre,\" ottenendo casualmente cinque ricompense in oggetti da \"Desiderio di Allevamento.\"\n3. Le ricompense in oggetti di \"Desiderio di Allevamento\" si dividono in \"Oggetti Speciali\" e \"Oggetti Normali.\" Al ripristino, il numero rimanente di ricompense in Oggetti Speciali può essere ripristinato al limite, con le regole specifiche seguenti:\n(1) Per i primi 4 ripristini: quando non rimangono \"Oggetti Speciali,\" il Custode può scegliere di ripristinare. Il ripristino riporterà al limite il numero rimanente di \"Oggetti Speciali\" e \"Oggetti Normali.\" È anche possibile scegliere di continuare a scambiare. Quando non rimangono nemmeno \"Oggetti Normali,\" è necessario un ripristino per continuare a scambiare.\n(2) Dal 5° ripristino in poi: il ripristino può avvenire solo quando non rimangono \"Oggetti Normali.\" Il ripristino riporterà al limite il numero rimanente di \"Oggetti Normali,\" mentre gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title:Durata dell'Evento>\n1. Dal 16 dicembre, 9:00 al 30 dicembre, 9:00 (GMT+8), tutti i contenuti nella panoramica dell'evento sono disponibili per la partecipazione.\n2. Dal 30 dicembre, 9:00 al 6 gennaio, 9:00 (GMT+8), rimangono solo \"Desiderio di Allevamento\" e \"Ricompense Obiettivi\"; tutti gli altri contenuti si concludono e non è possibile parteciparvi.\n3. Dopo il 6 gennaio, 9:00 (GMT+8), tutti i \"Il seme madre\" rimanenti non scambiati verranno recuperati al tasso di conversione di \"Buoni Rosa*40\" per seme. Custodi, controllate la vostra posta."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere la valuta dell'evento \"Seme della Madre\" attraverso la modalità a tempo limitato \"Desiderio Caotico\" e le \"Ricompense obiettivo\". Il \"Seme della Madre\" può essere scambiato per ottenere ricompense in \"Desiderio di Allevamento\", tra cui la Ruota del destino SR esclusiva dell'evento \"Bacio d'Addio\", Nucleo Luminoso, Nucleo puro, Frammento Eterico, Cristallo Mimetico, ecc.\n2. Durante l'evento, il requisito di partecipazione per \"Frenesia di Allevamento\" è ridotto al completamento dell'\"Operazione\" 2-9 Normale. Non è necessario soddisfare il requisito di Affinità dei Risvegliatori per sbloccare l'\"Evento Frenesia di Allevamento\". Inoltre, la quantità di \"Punto di partenza della realtà\" richiesta è stata ridotta a solo 1!\n3. L'arrivo di un potere misterioso sembra aiutarti a creare legami più profondi con i Risvegliatori. Durante l'evento, l'Affinità ottenuta tramite tutti i metodi è raddoppiata!\n\n<Title:Desiderio Caotico>\n1. \"Desiderio Caotico\" include 10 livelli di materiali che non richiedono esplorazione, ma solo battaglie, con 1 livello che si sblocca ogni giorno.\n2. In questi livelli di materiali, otterrai direttamente il Risveglio di tutti i Risvegliatori e riceverai Reliquie preimpostate. Inoltre, dopo 6 turni, riceverai l'aiuto di Thais per una volta.\n3. Ciascuna sfida consumerà 120 Menofina, e le sfide completate con successo conferiranno materiali di potenziamento e valuta dell'evento.\n4. Dopo aver completato un livello, viene sbloccata la funzione \"Ricostituzione\" per quel livello. Nota: l'uso della funzione \"Ricostituzione\" non conferirà Affinità.\n5. Puoi usare il supporto degli Alumni per aiutarti a superare i livelli più facilmente.\n\n<Title:Bonus Cupidigia>\n1. I Custodi che possiedono determinati Risvegliatori o Ruote del destino (non è necessario schierarli in battaglia) possono ricevere un aumento di rilascio aggiuntivo di \"Seme della Madre\" nelle ricompense dei livelli di \"Desiderio Caotico\" (inclusa la Ricostituzione). I potenziamenti specifici sono i seguenti:\nRisvegliatore \"Thais\": Illuminare 0/1/2/3 e superiore, bonus 20%/30%/40%/50%\nRuota del destino SSR \"Nutrimento Misericordioso\": Ascensione 0/1/2/3 e superiore, bonus 20%/30%/40%/50%\nRuota del destino SR \"Bacio d'Addio\": Ascensione 0/1/2/3 e superiore, bonus 20%/30%/40%/50%\n2. Il \"Bonus Cupidigia\" di diversi Risvegliatori o Ruote del destino viene calcolato in modo cumulativo.\n3. Nello specifico, le ricompense della prima sfida a Difficoltà Follia non sono influenzate dal bonus sopra indicato.\n\n<Title:Desiderio di Allevamento>\n1. Ciascuno \"Scambio di Semi\" consumerà 1000 \"Seme della Madre\", conferendo casualmente cinque ricompense da \"Desiderio di Allevamento\".\n3. Le ricompense in \"Desiderio di Allevamento\" sono suddivise in \"Oggetti Speciali\" e \"Oggetti comuni\". Al momento del ripristino, la quantità rimanente delle ricompense degli Oggetti Speciali può essere riportata al limite massimo, secondo le seguenti regole:\n(1) Per i primi 4 ripristini: Quando non rimangono più \"Oggetti Speciali\", il Custode può scegliere di ripristinare. Il ripristino riporterà la quantità rimanente di \"Oggetti Speciali\" e \"Oggetti comuni\" al limite. Puoi anche scegliere di continuare a scambiare. Quando non rimangono neanche \"Oggetti comuni\", è necessario un ripristino per continuare gli scambi.\n(2) Dal 5° ripristino in poi: Un ripristino può avvenire solo quando non ci sono più \"Oggetti comuni\". Il ripristino riporterà la quantità rimanente di \"Oggetti comuni\" al limite, mentre gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title:Durata dell'evento>\n1. Dal 16 dicembre alle 9:00 al 30 dicembre alle 9:00 (GMT+8), tutti i contenuti della panoramica dell'evento sono disponibili per la partecipazione.\n2. Dal 30 dicembre alle 9:00 al 6 gennaio alle 9:00 (GMT+8), rimangono attivi solo \"Desiderio di Allevamento\" e le \"Ricompense obiettivo\"; tutti gli altri contenuti si concludono e non è possibile parteciparvi.\n3. Dopo il 6 gennaio alle 9:00 (GMT+8), qualsiasi \"Seme della Madre\" non scambiato verrà convertito al tasso di \"Rosa dorata*40\" per seme. Custodi, controllate la vostra posta."
   },
   Activity_67727_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_67728_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_67729_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_67731_ActivityName = {
     Text = "Banchetto di Fiamme: Replica"
@@ -4639,7 +4767,7 @@ Ascolta le storie della primavera mai sfiorita, narrate sottovoce.]]
     Text = "L'evento è terminato. Al momento è disponibile solo \"Lo Scrigno del Tesoro di Wanda\"."
   },
   Activity_67731_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute evento \"Tibia Primordiale\", \"Tornoceras\" e \"Rovine a Spirale\" attraverso le modalità a tempo limitato \"Banchetto di Fiamme\" e \"Ricompense Obiettivi\". Queste valute possono essere utilizzate nella \"Camera del Tesoro di Wanda\" per acquistare oggetti, tra cui l'esclusiva Ruota del destino SR dell'evento \"Lo Sguardo di Isarawu\", Nucleo di Lumen, Nucleo Puro, ecc.\n2. Durante l'evento, \"Immersione Psichica: Banchetto di Fiamme\" avrà accesso libero limitato, e completare gli obiettivi dell'evento garantirà l'avatar esclusivo \"In Nome della Chiave d'Argento: Wanda\"!\n\n<Title:Durata dell'Evento>\n1. Dalle 9:00 del 23 settembre alle 9:00 del 7 ottobre (GMT+8), tutte le modalità evento saranno disponibili.\n2. Dalle 9:00 del 7 ottobre alle 9:00 del 14 ottobre (GMT+8), saranno accessibili solo la \"Camera del Tesoro di Wanda\" e le ricompense obiettivi.\n\n<Title:Città nel Lago>\n1. La \"Città nel Lago\" comprende 7 livelli; uno si sblocca automaticamente ogni giorno.\n2. Ogni sfida consuma 120 Menophin e, in caso di successo, garantisce valuta evento.\n3. Dopo aver superato un livello, si sblocca la funzione \"Rievocazione\" per quel livello. Nota: utilizzare \"Rievocazione\" non farà guadagnare Affinità.\n4. È possibile utilizzare il supporto degli Alumnis e \"Risonanza: Ordine Segreto\" per completare i livelli più facilmente.\n\n<Title:Bonus Prezioso>\n1. Possedere specifici Risvegliatori o Ruote del destino (non è necessario schierarli in battaglia) garantisce drop aggiuntivi di valuta evento nei livelli della \"Città nel Lago\", con i seguenti bonus specifici:\nRisvegliatore \"Wanda\": Livello di Illuminazione 0/1/2/3+, bonus del 20%/30%/40%/50%.\nRuota del destino SSR \"Editto della Regina\": Livelli di Ascensione 0/1/2/3+, bonus del 20%/30%/40%/50%.\nRuota del destino SR \"Lo Sguardo di Isarawu\": Livelli di Ascensione 0/1/2/3+, bonus del 20%/30%/40%/50%.\n2. I \"Bonus Preziosi\" di diversi Risvegliatori o Ruote del destino si accumulano nei calcoli.\n3. Nota: la ricompensa per il primo completamento alla Difficoltà Follia non è influenzata dai Bonus Preziosi.\n\n<Title:Risonanza: Ordine Segreto>\n1. I Custodi possono ottenere \"Cuore Edonista\" completando gli obiettivi dell'evento.\n2. Utilizzare il \"Cuore Edonista\" attiva \"Risonanza: Ordine Segreto\", rendendo i Custodi più forti e garantendo valuta evento aggiuntiva nella \"Città nel Lago\".\n\n<Title:Immersione Psichica>\n1. Durante l'evento, \"Banchetto di Fiamme\" sarà sbloccabile gratuitamente.\n2. Al termine dell'evento, i progressi nel \"Banchetto di Fiamme\" saranno conservati e gli eventi d'indagine non completati forniranno comunque le stesse ricompense. Se il \"Banchetto di Fiamme\" non viene sbloccato durante l'evento, sarà possibile accedervi in seguito consumando 3 \"Soglia della Realtà\".\n3. Il completamento del \"Banchetto di Fiamme\" garantisce \"Seguito: Banchetto della Decomposizione\" indipendentemente dal periodo dell'evento.\n\n<Title:Compensazione per la Replica>\n1. I Custodi che avevano precedentemente sbloccato \"Immersione Psichica: Banchetto di Fiamme\" riceveranno 300 \"Tibia Primordiale\" come compensazione se lo sbloccano nuovamente durante questa replica.\n2. Per l'avatar esclusivo dell'evento \"In Nome della Chiave d'Argento: Wanda\" già ottenuto in precedenza, i duplicati verranno convertiti in 2000 \"Tibia Primordiale\".\n3. Per il materiale di attivazione della risonanza \"Cuore Edonista\" già ottenuto in precedenza, ogni eccedenza verrà convertita in 5000 \"Certificato Rosa\".\n"
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere la valuta dell'evento \"Tibia Primordiale\", \"Tornoceras\" e \"Rovine a Spirale\" tramite la modalità a tempo limitato \"Banchetto di Fiamme\" e le \"Ricompense obiettivo\". Queste valute possono essere usate ne \"Lo scrigno dei tesori di Wanda\" per acquistare oggetti, tra cui la Ruota del destino SR esclusiva dell'evento \"Lo Sguardo di Isarawu\", Nucleo Luminoso, Nucleo puro, ecc.\n2. Durante l'evento, \"L'errante: Banchetto di Fiamme\" avrà accesso gratuito limitato, e completando gli obiettivi dell'evento si otterrà l'avatar esclusivo dell'evento \"Con la Chiave d'Argento: Wanda\"!\n\n<Title:Orario dell'evento>\n1. Dalle 9:00 del 23 settembre alle 9:00 del 7 ottobre (GMT+8), tutti i contenuti dell'evento sono disponibili.\n2. Dalle 9:00 del 7 ottobre alle 9:00 del 14 ottobre (GMT+8), saranno accessibili solo \"Lo scrigno dei tesori di Wanda\" e le ricompense obiettivo.\n\n<Title:Città nel Lago>\n1. Ci sono 7 livelli in \"Città nel Lago\", uno si sblocca automaticamente ogni giorno.\n2. Ciascuna sfida consuma 120 Menofina, e le sfide completate con successo conferiscono valuta dell'evento.\n3. Dopo aver superato un livello, si sblocca la funzione \"Ricostituzione\" per quel livello. Nota: l'uso di \"Ricostituzione\" non conferirà Affinità.\n4. Puoi usare il supporto degli Alumni e \"Risonanza: Ordine Segreto\" per facilitare il completamento dei livelli.\n\n<Title:Bonus Prezioso>\n1. Il possesso di specifici Risvegliatori o Ruote del destino (non richiesti in battaglia) garantisce rilasci aggiuntivi di valuta dell'evento nei livelli di \"Città nel Lago\", con i seguenti bonus specifici:\nRisvegliatore \"Wanda\": livelli di Illuminare 0/1/2/3+, bonus del 20%/30%/40%/50%.\nRuota del destino SSR \"Editto della Regina\": livelli di Ascensione 0/1/2/3+, bonus del 20%/30%/40%/50%.\nRuota del destino SR \"Lo Sguardo di Isarawu\": livelli di Ascensione 0/1/2/3+, bonus del 20%/30%/40%/50%.\n2. I \"Bonus Preziosi\" di diversi Risvegliatori o Ruote del destino si sommano nei calcoli.\n3. Nota: la ricompensa per il primo completamento a Difficoltà Follia non è influenzata dai Bonus Preziosi.\n\n<Title:Risonanza: Ordine Segreto>\n1. I Custodi possono ottenere \"Cuore dell'Edonismo\" completando gli obiettivi dell'evento.\n2. L'uso di \"Cuore dell'Edonismo\" attiva \"Risonanza: Ordine Segreto\", rendendo i Custodi più forti e conferendo valuta dell'evento extra in \"Città nel Lago\".\n\n<Title:L'errante>\n1. Durante l'evento, \"Banchetto di Fiamme\" sarà sbloccabile gratuitamente.\n2. Al termine dell'evento, i progressi in \"Banchetto di Fiamme\" saranno conservati, e gli eventi di operazione non completati forniranno comunque le stesse ricompense. Se \"Banchetto di Fiamme\" non viene sbloccato durante l'evento, vi si potrà accedere in seguito consumando 3 \"Punto di partenza della realtà\".\n3. Il completamento di \"Banchetto di Fiamme\" conferisce \"Posse: Banchetto della Decomposizione\", a prescindere dal periodo dell'evento.\n\n<Title:Compensazione della replica>\n1. I Custodi che avevano precedentemente sbloccato \"L'errante: Banchetto di Fiamme\" riceveranno 300 \"Tibia Primordiale\" come compensazione se sbloccato nuovamente durante questa replica.\n2. Per l'avatar esclusivo dell'evento ottenuto in precedenza \"Con la Chiave d'Argento: Wanda\", i duplicati si convertono in 2000 \"Tibia Primordiale\".\n3. Per il materiale di attivazione della risonanza ottenuto in precedenza \"Cuore dell'Edonismo\", ciascuna unità in eccesso si converte in 5000 \"Rosa dorata\".\n"
   },
   Activity_67731_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -4675,7 +4803,7 @@ Offre sacrifici all'Abisso, per udire soltanto la propria eco.]]
     Text = "L'evento è terminato. Al momento è disponibile solo \"Risposta dall'Abisso\"."
   },
   Activity_67733_ActivityTips = {
-    Text = "<Title:Riepilogo dell'Evento>\n1. Durante l'evento, i Custodi possono raccogliere valuta evento tramite le modalità a tempo limitato \"Natività del Regno Divino\", \"Decreto del Sovrano\" e \"Ricompense Obiettivi\". La valuta evento può essere utilizzata in \"Risposta dell'Abisso\" per offrire sacrifici e ottenere ricompense in oggetti, inclusa la Ruota del destino SR esclusiva dell'evento \"Chiamata del Mare Profondo\", Frammento di Pietra Eterica, Nucleo Puro, Nucleo Luminoso e altro.\n2. Durante l'evento, \"Paesaggio Onirico: Profanazione\" sarà disponibile gratuitamente. Completando gli obiettivi dell'evento sarà inoltre possibile ottenere l'avatar esclusivo dell'evento \"In Nome della Chiave d'Argento: Miryam\"!\n\n<Title:Durata dell'Evento>\n1. 28 luglio 9:00 - 18 agosto 9:00 (GMT+8), tutti i contenuti dell'evento saranno disponibili.\n2. 18 agosto 9:00 - 25 agosto 9:00 (GMT+8), solo \"Risposta dell'Abisso\" e \"Ricompense Obiettivi\" resteranno disponibili. Tutti gli altri contenuti non saranno più accessibili.\n\n<Title:Natività del Regno Divino>\n1. \"Natività del Regno Divino\" è composta da 5 fasi, con una nuova fase sbloccata automaticamente ogni 2 giorni.\n2. Ogni sfida consuma 120 Menophin. Completare con successo una sfida garantisce valuta evento.\n3. Al completamento di una fase, viene sbloccata la funzione \"Rievocazione\". Nota: non si ottiene Affinità utilizzando la funzione \"Rievocazione\".\n4. È possibile utilizzare l'Assistenza degli Alumni e \"Risonanza: Festival delle maree\" per superare le fasi più facilmente.\n\n<Title:Bonus Sacrificale>\n1. Possedere specifici Risvegliatori o Ruote del destino (non è necessario schierarli) garantisce bonus aggiuntivi al tasso di ottenimento di \"Lacrime del Sacrificatore\", \"Sangue del Sacrificatore\" e \"Midollo del Sacrificatore\" dalle ricompense delle fasi di \"Natività del Regno Divino\" (inclusa la Rievocazione). I bonus specifici sono i seguenti:\nRisvegliatore \"Miryam\": Illuminazione a 0/1/2/3+, bonus 20%/30%/40%/50%\nRuota del destino SSR \"Potere dei devoti\": Ascensione a 0/1/2/3+, bonus 20%/30%/40%/50%\nRuota del destino SR \"Chiamata del Mare Profondo\": Ascensione a 0/1/2/3+, bonus 20%/30%/40%/50%\n2. Il \"Bonus Sacrificale\" di diversi Risvegliatori o Ruote del destino si accumula.\n3. Nota speciale: le ricompense del primo completamento della Difficoltà Follia non sono influenzate dal \"Bonus Sacrificale\".\n\n<Title:Risonanza: Festival delle maree>\n1. I Custodi possono ottenere \"Cuore di Devozione\" completando gli obiettivi dell'evento.\n2. Consumare \"Cuore di Devozione\" per attivare \"Risonanza: Festival delle maree\" garantisce i seguenti bonus:\n(1) Rende il Custode più forte nella modalità evento \"Natività del Regno Divino\", facilitando le sfide.\n(2) Aumenta la quantità di valuta evento ottenuta dopo aver completato le sfide di \"Natività del Regno Divino\".\n(3) Sblocca la modalità evento \"Decreto del Sovrano\".\n\n<Title:Bonus Sacrificale>\nDopo aver attivato la risonanza \"Prova del Sacrificio\", ottieni automaticamente 60 \"Lacrime del Sacrificatore\" all'ora, con un accumulo massimo di 25 ore.\n\n<Title:Risposta dell'Abisso>\n1. \"Risposta dell'Abisso\" presenta tre altari, con i seguenti orari di attivazione:\n\"Altare della Lacrima Cristallina\": 28 luglio 9:00 ~ 25 agosto 9:00.\n\"Altare Cremisi del Sangue\": 30 luglio 9:00 ~ 25 agosto 9:00.\n\"Altare del Midollo Spirituale\": 1 agosto 9:00 ~ 25 agosto 9:00.\n2. Ogni offerta consuma 1000 \"Lacrime del Sacrificatore\"/\"Sangue del Sacrificatore\"/\"Midollo del Sacrificatore\", garantendo casualmente una delle cinque ricompense in oggetti dall'altare.\n3. Le ricompense in oggetti di ciascun altare sono suddivise in \"Oggetti Speciali\" e \"Oggetti Comuni\". Il ripristino riporta la quantità residua delle ricompense specificate al massimo. Le regole specifiche sono le seguenti:\n(1) Primi 3 ripristini: Quando gli \"Oggetti Speciali\" non hanno quantità residua, il Custode può scegliere di ripristinare, riportando sia gli \"Oggetti Speciali\" sia gli \"Oggetti Comuni\" alla quantità massima residua; in alternativa, può continuare a offrire sacrifici. Quando anche gli \"Oggetti Comuni\" si esauriscono, è necessario un ripristino per continuare a offrire.\n(2) Dal 4° ripristino in poi: Il ripristino è possibile solo quando gli \"Oggetti Comuni\" si esauriscono. Il ripristino riporta gli \"Oggetti Comuni\" alla quantità massima, ma gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title:Paesaggio Onirico>\n1. Durante l'evento, \"Paesaggio Onirico: Profanazione\" sarà disponibile gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine di \"Paesaggio Onirico: Profanazione\" verranno conservati. Se \"Paesaggio Onirico: Profanazione\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato successivamente consumando 7 \"Soglia della Realtà\".\n3. Indipendentemente dal fatto che ci si trovi durante l'evento o meno, completare \"Paesaggio Onirico: Profanazione\" garantisce \"Compagnia: Festival delle maree\".\n\n<Title:Compensazione per la Replica>\n1. I Custodi che hanno precedentemente sbloccato \"Paesaggio Onirico: Profanazione\" riceveranno 700 \"Lacrime del Sacrificatore\" come compensazione al momento del nuovo sblocco durante questo evento replica.\n2. I Custodi che hanno precedentemente ottenuto l'avatar esclusivo dell'evento \"In Nome della Chiave d'Argento: Miryam\" vedranno le acquisizioni duplicate convertite automaticamente in 1 \"Invito dell'Informe\".\n3. I Custodi che hanno precedentemente ottenuto il materiale di attivazione della risonanza \"Cuore di Devozione\" vedranno ogni \"Cuore di Devozione\" aggiuntivo convertito automaticamente in 5000 \"Buoni Rosa\"."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante il periodo dell'evento, i Custodi possono raccogliere la valuta dell'evento attraverso le modalità a tempo limitato \"Rinascita Divina\", \"Decreto del Sovrano\" e le \"Ricompense obbiettivi\". La valuta dell'evento può essere usata in \"L'Abisso Risponde\" per compiere offerte e ottenere ricompense oggetto, tra cui la Ruota del destino SR a tempo limitato \"Chiamata del Mare Profondo\", Pietra filosofale, Nucleo puro, Nucleo Etereo e molto altro.\n2. Durante l'evento, \"Paesaggio Onirico: Profanazione\" sarà accessibile gratuitamente. Completando gli obiettivi dell'evento si otterrà anche l'avatar a tempo limitato \"Con la Chiave d'Argento: Miryam\"!\n\n<Title:Orario dell'evento>\n1. Dal 28 luglio alle 9:00 al 18 agosto alle 9:00 (GMT+8), è possibile partecipare a tutti i contenuti dell'evento.\n2. Dal 18 agosto alle 9:00 al 25 agosto alle 9:00 (GMT+8), rimarranno disponibili solo \"L'Abisso Risponde\" e le \"Ricompense obbiettivi\"; gli altri contenuti saranno terminati e non sarà più possibile parteciparvi.\n\n<Title: Rinascita Divina>\n1. \"Rinascita Divina\" è composta da 5 livelli, con 1 livello che si sblocca automaticamente ogni 2 giorni.\n2. Ciascuna sfida consumerà 120 Menofina e le sfide completate con successo ricompenseranno con valuta dell'evento.\n3. Dopo aver superato un livello, verrà sbloccata la funzione \"Ricostituzione\" per quel livello. Attenzione: l'uso della funzione \"Ricostituzione\" non conferirà Affinità.\n4. Puoi usare il supporto dell'Associazione Alumni e la \"Risonanza: Offerta dell'Abisso\" per superare i livelli più facilmente.\n\n<Title: Dono Sacrificale>\n1. I Custodi con specifici Risvegliatori o Ruote del destino (non è necessario schierarli nella formazione) possono ottenere bonus aggiuntivi di rilascio per \"Lacrime del Sacrificatore\", \"Sangue del Sacrificatore\" e \"Midollo del Sacrificatore\" nelle ricompense delle missioni di livello di \"Rinascita Divina\" (inclusa la Ricostituzione), con i seguenti bonus:\nRisvegliatore \"Miryam\": Illuminare 0/1/2/3 e oltre, bonus del 20%/30%/40%/50%\nRuota del destino SSR \"Potere dei devoti\": Ascensione 0/1/2/3 e oltre, bonus del 20%/30%/40%/50%\nRuota del destino SR \"Chiamata del Mare Profondo\": Ascensione 0/1/2/3 e oltre, bonus del 20%/30%/40%/50%\n2. I \"Doni Sacrificali\" di diversi Risvegliatori o Ruote del destino saranno calcolati cumulativamente.\n3. Nello specifico, la ricompensa per il primo completamento della Difficoltà Follia non sarà influenzata dal \"Dono Sacrificale\".\n\n<Title:Risonanza: Offerta dell'Abisso>\n1. I Custodi possono ottenere \"Cuore della Devozione\" completando gli obiettivi dell'evento.\n2. Consumare \"Cuore della Devozione\" attiva la \"Risonanza: Offerta dell'Abisso\", garantendo i seguenti bonus:\n(1) Rende i Custodi più forti nella modalità dell'evento \"Rinascita Divina\", rendendo le sfide più facili.\n(2) Aumenta la valuta dell'evento ottenuta dopo aver completato le sfide di \"Rinascita Divina\".\n(3) Attiva la modalità dell'evento \"Decreto del Sovrano\".\n\n<Title: Decreto del Sovrano>\nDopo aver attivato la risonanza \"Prova del Sacrificio\", riceverai automaticamente 60 \"Lacrime del Sacrificatore\" all'ora, fino a un massimo accumulabile di 25 ore.\n\n<Title: L'Abisso Risponde>\n1. \"L'Abisso Risponde\" comprende tre altari, con i seguenti orari di apertura:\n\"Altare delle Lacrime\": dal 28 luglio alle 9:00 al 25 agosto alle 9:00.\n\"Altare del Sangue\": dal 30 luglio alle 9:00 al 25 agosto alle 9:00.\n\"Altare delle Anime\": dal 1 agosto alle 9:00 al 25 agosto alle 9:00.\n2. Ciascuna offerta consumerà 1000 \"Lacrime del Sacrificatore\"/\"Sangue del Sacrificatore\"/\"Midollo del Sacrificatore\", conferendo casualmente cinque ricompense oggetto dall'altare.\n3. Le ricompense oggetto di ciascun altare sono suddivise in \"Oggetti Speciali\" e \"Oggetti comuni\". Al momento del ripristino, puoi ripristinare la quantità rimanente delle ricompense oggetto designate fino al limite massimo, secondo le seguenti regole specifiche:\n(1) Per i primi 2 ripristini: quando gli \"Oggetti Speciali\" non hanno più quantità rimanente, i Custodi possono scegliere di ripristinare, riportando le quantità rimanenti sia degli \"Oggetti Speciali\" sia degli \"Oggetti comuni\" al limite massimo; possono anche scegliere di continuare a offrire oggetti. Quando anche gli \"Oggetti comuni\" non hanno più quantità rimanente, è necessario un ripristino per continuare a offrire oggetti.\n(2) A partire dal 3º ripristino: il ripristino può essere effettuato solo quando gli \"Oggetti comuni\" non hanno più quantità rimanente, riportando la quantità rimanente degli \"Oggetti comuni\" al limite massimo, e gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title: Paesaggio Onirico>\n1. Durante l'evento, \"Paesaggio Onirico: Profanazione\" sarà disponibile gratuitamente.\n2. Al termine dell'evento, i progressi di esplorazione di \"Paesaggio Onirico: Profanazione\" saranno mantenuti. Se \"Paesaggio Onirico: Profanazione\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato al termine consumando \"Punto di partenza della realtà\" *7.\n3. Indipendentemente dal fatto che avvenga durante l'evento o meno, completare \"Paesaggio Onirico: Profanazione\" conferirà \"Posse: Festival delle maree\".\n\n<Title:Compensazione della replica>\n1. I Custodi che hanno precedentemente sbloccato \"Paesaggio Onirico: Profanazione\" riceveranno un compenso di \"Lacrime del Sacrificatore\" *700 quando lo sbloccheranno nuovamente durante questa replica dell'evento.\n2. Per i Custodi che hanno precedentemente ottenuto l'avatar a tempo limitato \"Con la Chiave d'Argento: Miryam\", ottenerlo di nuovo lo convertirà automaticamente in \"Invito dell'Informe\" *1.\n3. Per i Custodi che hanno precedentemente ottenuto il materiale di attivazione della risonanza \"Cuore della Devozione\", ciascun \"Cuore della Devozione\" aggiuntivo si convertirà automaticamente in \"Rosa dorata\" *5000.\n"
   },
   Activity_67733_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -4705,22 +4833,22 @@ Offre sacrifici all'Abisso, per udire soltanto la propria eco.]]
     Text = "L'evento è terminato. Attualmente è disponibile solo \"Allevamento del Desiderio\"."
   },
   Activity_67735_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\n1. Durante l'evento, i Custodi possono raccogliere la valuta evento \"Seme dell'Abbondanza\" attraverso le modalità a tempo limitato \"Desiderio Caotico\" e \"Ricompense Obiettivi\". Il \"Seme dell'Abbondanza\" può essere scambiato per ricompense nella \"Progenie della Lussuria\", tra cui la Ruota del destino SR esclusiva dell'evento \"Bacio d'Addio\", Nucleo di Lumen, Nucleo puro, Frammento di Pietra Eterica e Cristallo Mimetico, tra gli altri. \n2. Durante l'evento, i requisiti di partecipazione per la \"Frenesia Riproduttiva\" sono ridotti al completamento della Storia Principale: 1-2: Normale, e il requisito di affinità del Risvegliato non è necessario per sbloccare l'\"Evento Frenesia Riproduttiva\". Inoltre, il numero richiesto di \"Soglia della Realtà\" è ridotto a 1! \n3. Una forza misteriosa sembra aiutarvi a stabilire un legame più profondo con i Risvegliati, raddoppiando l'affinità ottenuta con qualsiasi mezzo durante l'evento! \n\n<Title:Desiderio Caotico>\n1. Il \"Desiderio Caotico\" consiste in 10 stage di materiali che non richiedono esplorazione e presentano combattimento diretto, con uno stage che si apre ogni giorno. \n2. In questi stage di materiali, tutti i Risvegliati saranno destati e dotati di Reliquie preimpostate. Inoltre, dopo 6 turni, riceverete assistenza da Thais una volta. \n3. Ogni sfida consumerà 120 Menophin, e le sfide superate forniranno materiali e valuta evento. \n4. Dopo aver completato uno stage, la funzione \"Rievoca\" per quello stage verrà sbloccata. Nota bene: l'utilizzo della funzione \"Rievoca\" non concederà affinità. \n5. Potete utilizzare il supporto per aiutarvi a completare gli stage più facilmente. \n\n<Title:Bonus Desiderio>\n1. I Custodi in possesso di specifici Risvegliati o Ruote del destino (non è necessario che siano schierati) possono ricevere bonus aggiuntivi di drop per il \"Seme dell'Abbondanza\" nelle ricompense dei compiti dello stage \"Desiderio Caotico\" (inclusa la rievocazione), con i bonus specifici indicati di seguito: \nRisvegliato \"Thais\": Illuminare 0/1/2/3 e superiore, bonus 20%/30%/40%/50% \nRuota del destino SSR \"Nutrimento Misericordioso\": Ascensione 0/1/2/3 e superiore, bonus 20%/30%/40%/50% \nRuota del destino SR \"Bacio d'Addio\": Ascensione 0/1/2/3 e superiore, bonus 20%/30%/40%/50% \n2. I \"Bonus Avidità\" di diversi Risvegliati o Ruote del destino vengono calcolati in modo additivo. \n3. Da notare che le ricompense della prima sfida della Difficoltà Follia non saranno influenzate dai bonus sopra indicati. \n\n<Title:Progenie della Lussuria>\n1. Ogni \"Scambio Seme\" consumerà 750 \"Seme dell'Abbondanza\" e concederà casualmente cinque ricompense oggetto dalla \"Progenie della Lussuria\". \n3. Le ricompense oggetto della \"Progenie della Lussuria\" sono suddivise in \"Oggetti Speciali\" e \"Oggetti Comuni\". Al ripristino, la quantità rimanente delle ricompense oggetti speciali può essere ripristinata al limite, con le regole specifiche indicate di seguito: \n(1) Per i primi 4 ripristini: Quando non rimangono \"Oggetti Speciali\", i Custodi possono scegliere di ripristinare, il che resetterà le quantità rimanenti di \"Oggetti Speciali\" e \"Oggetti Comuni\" al limite. Possono anche scegliere di continuare a scambiare; quando non rimangono \"Oggetti Comuni\", è necessario effettuare un ripristino per continuare a scambiare. \n(2) Dal 5° ripristino in poi: Il ripristino può essere effettuato solo quando non rimangono \"Oggetti Comuni\", il che resetterà le quantità rimanenti di \"Oggetti Comuni\" al limite; gli \"Oggetti Speciali\" non verranno ripristinati. \n\n<Title:Durata dell'Evento>\n1. 15 dicembre, 9:00 - 29 dicembre, 9:00 (GMT+8), è possibile partecipare a tutti i contenuti della panoramica dell'evento. \n2. 29 dicembre, 9:00 - 5 gennaio, 9:00 (GMT+8), rimarranno disponibili solo \"Progenie della Lussuria\" e \"Ricompense Obiettivi\", e gli altri contenuti non saranno più accessibili. \n3. Dopo il 5 gennaio, 9:00 (GMT+8), qualsiasi \"Seme dell'Abbondanza\" non scambiato verrà riciclato al tasso di \"Buono Rosa *40\" per scambio; controllate la posta per le notifiche."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere la valuta dell'evento \"Seme dell'Abbondanza\" attraverso la modalità a tempo limitato \"Desiderio Caotico\" e le \"Ricompense obiettivi\". \"Seme dell'Abbondanza\" può essere scambiato con ricompense in \"Progenie della Lussuria\", tra cui l'esclusiva Ruota del destino SR dell'evento \"Bacio d'Addio\", Nucleo Luminoso, Nucleo puro, Frammento Eterico, Cristallo Mimetico e altri.\n2. Durante l'evento, i requisiti di partecipazione per \"Frenesia Riproduttiva\" sono ridotti al completamento di Storia principale: 1-2: Normale, e il requisito di affinità del Risvegliatore non è necessario per sbloccare l'\"Evento Frenesia Riproduttiva\". Inoltre, il numero richiesto di \"Punto di partenza della realtà\" è ridotto a 1!\n3. Una forza misteriosa sembra aiutarti a stabilire un legame più profondo con i Risvegliatori, raddoppiando l'affinità ottenuta attraverso qualsiasi mezzo durante l'evento!\n\n<Title:Desiderio Caotico>\n1. \"Desiderio Caotico\" è composto da 10 livelli di materiali che non richiedono esplorazione e presentano combattimenti diretti, con un livello che si apre ogni giorno.\n2. In questi livelli di materiali, tutti i Risvegliatori saranno rinvigoriti ed equipaggiati con Reliquie preimpostate. Inoltre, dopo 6 turni, riceverai assistenza da Thais una volta.\n3. Ciascuna sfida consumerà 120 Menofina e le sfide completate con successo conferiranno materiali e valuta dell'evento.\n4. Dopo aver superato un livello, la funzione \"Ricostituzione\" per quel livello sarà sbloccata. Nota bene: l'utilizzo della funzione \"Ricostituzione\" non conferirà affinità.\n5. Puoi utilizzare il supporto per aiutarti a superare i livelli più facilmente.\n\n<Title:Bonus Desiderio>\n1. I Custodi con specifici Risvegliatori o Ruote del destino (non è necessario schierarli) possono ricevere bonus di ottenimento aggiuntivi per \"Seme dell'Abbondanza\" nelle ricompense delle missioni di livello di \"Desiderio Caotico\" (inclusa la ricostituzione), con i seguenti bonus specifici:\nRisvegliatore \"Thais\": Illuminare 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%\nRuota del destino SSR \"Nutrimento Misericordioso\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%\nRuota del destino SR \"Bacio d'Addio\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%\n2. I \"Bonus Bramosia\" di diversi Risvegliatori o Ruote del destino sono calcolati in modo additivo.\n3. In particolare, le ricompense per la sfida di primo completamento a Difficoltà Follia non saranno influenzate dai suddetti bonus.\n\n<Title:Progenie della Lussuria>\n1. Ogni \"Seme di Scambio\" consumerà 750 \"Seme dell'Abbondanza\" e conferirà casualmente cinque ricompense oggetto da \"Progenie della Lussuria\".\n3. Le ricompense oggetto di \"Progenie della Lussuria\" sono suddivise in \"Oggetti Speciali\" e \"Oggetti comuni\". Al momento del ripristino, la quantità rimanente delle ricompense degli oggetti speciali può essere reimpostata al limite massimo, con le seguenti regole specifiche:\n(1) Per i primi 4 ripristini: quando non rimangono più \"Oggetti Speciali\", i Custodi possono scegliere di ripristinare, reimpostando le quantità rimanenti sia degli \"Oggetti Speciali\" che degli \"Oggetti comuni\" al limite massimo. Possono anche scegliere di continuare a scambiare; quando non ci sono più \"Oggetti comuni\", è obbligatorio effettuare un ripristino per continuare gli scambi.\n(2) Per il 5° ripristino e successivi: è possibile effettuare un ripristino solo quando non rimangono più \"Oggetti comuni\", il che riporterà le quantità rimanenti di \"Oggetti comuni\" al limite massimo; gli \"Oggetti Speciali\" non verranno ripristinati.\n\n<Title:Durata dell'evento>\n1. Dal 15 dicembre alle 9:00 al 29 dicembre alle 9:00 (GMT+8), è possibile partecipare a tutti i contenuti della panoramica dell'evento.\n2. Dal 29 dicembre alle 9:00 al 5 gennaio alle 9:00 (GMT+8), rimarranno disponibili solo \"Progenie della Lussuria\" e le \"Ricompense obiettivi\", e gli altri contenuti non saranno più disponibili per la partecipazione.\n3. Dopo il 5 gennaio alle 9:00 (GMT+8), tutti i \"Seme dell'Abbondanza\" non scambiati saranno convertiti al tasso di \"Rosa dorata *40\" per ogni scambio; controlla la posta per le notifiche."
   },
   Activity_67735_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_67736_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_67737_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_67738_ActivityName = {
     Text = "Evento Affinità Raddoppiata"
   },
   Activity_67739_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_67741_ActivityName = {
     Text = "La Magia delle Storie: Replica"
@@ -4753,10 +4881,10 @@ Offre sacrifici all'Abisso, per udire soltanto la propria eco.]]
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_67743_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_67744_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_67744_ActivityPlot = {
     Text = "Signore e signori.\nLa dolce notte ha sollevato il suo sipario — preparate la vostra bevanda migliore.\nQuesta è una lunga storia. Concedeteci di narrarla con calma."
@@ -4795,10 +4923,10 @@ Offre sacrifici all'Abisso, per udire soltanto la propria eco.]]
     Text = "Si sblocca dopo aver completato la Storia Principale 2-9: Normale"
   },
   Activity_67748_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_67749_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_68349_ActivityName = {
     Text = "Oltre le Stelle: Pre-ordine a Tempo Limitato"
@@ -4817,23 +4945,6 @@ Offre sacrifici all'Abisso, per udire soltanto la propria eco.]]
   },
   Activity_68375_ActivityPlot = {
     Text = "Rimodellato dalla Tecnologia di chip d'argento, il suo Sguardo assume nuove forme per accompagnarti. In ogni momento dell'ultimo anno, è stato con te."
-  },
-  Activity_68404_ActivityName = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Activity_68404_ActivityPlot = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Activity_68404_ActivityStageEndContent = {
-    Text = "L'evento è terminato. Attualmente è disponibile solo \"Testo Temporaneo\"."
-  },
-  Activity_68404_ActivityTips = {
-    Text = [[
-<Title:Riepilogo Evento>
-Testo Temporaneo]]
-  },
-  Activity_68404_BannerText = {
-    Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_68405_ActivityName = {
     Text = "Il Ritorno del Sovrano"
@@ -4860,7 +4971,7 @@ Testo Temporaneo]]
     Text = "L'evento è terminato, attualmente è possibile partecipare solo alla \"Sala di Terapia Neurale\""
   },
   Activity_68406_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\nDurante l'evento, i Custodi possono raccogliere la valuta evento attraverso la modalità a tempo limitato \"Sollievo dalla Paura\" e le \"Ricompense Obiettivi\". La valuta evento può essere scambiata nella \"Sala di Terapia Neurale\" per ottenere ricompense in oggetti, tra cui la Ruota del destino SR esclusiva dell'evento \"Pendolo Ipnotico\", Pietra filosofale, Nucleo puro, Nucleo di Lumen e altro ancora.\n\n<Title:Durata dell'Evento>\n1. Dal 7 aprile ore 9:00 al 21 aprile ore 9:00 (GMT+8), tutti i contenuti dell'evento sono disponibili.\n2. Dal 21 aprile ore 9:00 al 28 aprile ore 9:00 (GMT+8), solo la \"Sala di Terapia Neurale\" e le \"Ricompense Obiettivi\" restano attive; tutti gli altri contenuti sono terminati e non più accessibili.\n\n<Title:Sollievo dalla Paura>\n1. \"Sollievo dalla Paura\" contiene 5 stage, con 1 stage che si sblocca automaticamente ogni 2 giorni.\n2. Ogni sfida consuma 120 Menofina. Il completamento con successo della sfida garantisce valuta evento.\n3. Al completamento di uno stage, la funzione \"Rievocazione\" per quello stage viene sbloccata. Nota bene: l'utilizzo della funzione \"Rievocazione\" non garantisce Affinità.\n4. È possibile utilizzare il Supporto dell'Associazione Alumni per completare gli stage più facilmente.\n\n<Title:Bonus Evento>\n1. I Custodi che possiedono specifici Risvegliati o Ruote del destino (non è necessario schierarli) possono ottenere bonus aggiuntivi alla raccolta di \"Rapporto Diagnostico\" nelle missioni degli stage di \"Sollievo dalla Paura\" (inclusa la Rievocazione). I bonus specifici sono i seguenti:\nRisvegliata \"Clementine\": Illuminare 0/1/2/3 e oltre, bonus 20%/30%/40%/50%\nRuota del destino SSR \"Angoscia Velata\": Grado di Ascensione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%\nRuota del destino SR \"Pendolo Ipnotico\": Grado di Ascensione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%\n2. I bonus di diversi Risvegliati o Ruote del destino si accumulano.\n3. In particolare, la ricompensa del primo completamento nella sfida a Difficoltà Follia non sarà influenzata dal \"Bonus Evento\".\n\n<Title:Sala di Terapia Neurale>\n1. Ogni \"Invia rapporto\" consuma 1.000 \"Rapporto Diagnostico\" e garantisce casualmente cinque ricompense in oggetti dalla \"Sala di Terapia Neurale\".\n2. Le ricompense in oggetti della \"Sala di Terapia Neurale\" sono suddivise in \"Oggetti Speciali\" e \"Oggetti Comuni\". Il ripristino consente di riportare la quantità residua delle ricompense in oggetti speciali al limite massimo. Le regole specifiche sono le seguenti:\n(1) Primi 5 ripristini: quando non restano \"Oggetti Speciali\", i Custodi possono scegliere di ripristinare, riportando la quantità residua di \"Oggetti Speciali\" e \"Oggetti Comuni\" al limite massimo; possono anche scegliere di continuare a scambiare, e quando non restano \"Oggetti Comuni\", sarà necessario un ripristino per continuare gli scambi.\n(2) Dal 6° ripristino in poi: il ripristino è consentito solo quando non restano \"Oggetti Comuni\", riportando la quantità residua di \"Oggetti Comuni\" al limite massimo; gli \"Oggetti Speciali\" non verranno ripristinati.\n3. Dopo il 28 aprile ore 9:00 (GMT+8), i \"Rapporto Diagnostico\" non riscattati verranno recuperati al tasso di ciascuno per \"Buono Rosa*40\". Custodi, assicuratevi di controllare la vostra posta."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere la valuta dell'evento attraverso la modalità a tempo limitato \"Sollievo dalla Paura\" e le \"Ricompense obbiettivi\". La valuta dell'evento può essere scambiata nella \"Sala di Terapia Neurale\" per ricompense oggetto, inclusa la Ruota del destino SR esclusiva dell'evento \"Pendolo Ipnotico\", Pietra filosofale, Nucleo puro, Nucleo Luminoso e molto altro.\n\n<Title:Durata dell'evento>\n1. Dal 7 aprile alle 9:00 al 21 aprile alle 9:00 (GMT+8), è possibile partecipare a tutti i contenuti dell'evento.\n2. Dal 21 aprile alle 9:00 al 28 aprile alle 9:00 (GMT+8), rimarranno disponibili solo la \"Sala di Terapia Neurale\" e le \"Ricompense obbiettivi\"; tutti gli altri contenuti saranno terminati e non saranno più accessibili.\n\n<Title:Sollievo dalla Paura>\n1. \"Sollievo dalla Paura\" contiene 5 livelli, con 1 livello che si sblocca automaticamente ogni 2 giorni.\n2. Ciascuna sfida consuma 120 Menofina e superare la sfida conferisce valuta dell'evento.\n3. Dopo aver superato un livello, viene sbloccata la funzione \"Ricostituzione\" per quel livello. Nota: l'uso della funzione \"Ricostituzione\" non conferisce Affinità.\n4. È possibile utilizzare il supporto dell'Associazione Alumni per aiutarti a superare i livelli più facilmente.\n\n<Title:Bonus dell'evento>\n1. I Custodi che possiedono specifici Risvegliatori o Ruote del destino (non è necessario schierarli) possono ottenere bonus aggiuntivi di rilascio per i \"Referti diagnostici\" nelle missioni di livello di \"Sollievo dalla Paura\" (inclusa la Ricostituzione). I bonus specifici sono i seguenti:\nRisvegliatore \"Clementine\": Illuminare 0/1/2/3 e oltre, bonus del 20%/30%/40%/50%\nRuota del destino SSR \"Angoscia Velata\": Grado di Ascensione 0/1/2/3 e oltre, bonus del 20%/30%/40%/50%\nRuota del destino SR \"Pendolo Ipnotico\": Grado di Ascensione 0/1/2/3 e oltre, bonus del 20%/30%/40%/50%\n2. I bonus dei diversi Risvegliatori o Ruote del destino nel \"Bonus dell'evento\" sono calcolati in modo cumulativo.\n3. In particolare, la ricompensa per il primo completamento della sfida a difficoltà Follia non sarà influenzata dal \"Bonus dell'evento\".\n\n<Title:Sala di Terapia Neurale>\n1. Ogni volta che si effettua \"Invia Rapporto\" vengono consumati 1.000 \"Referti diagnostici\" e vengono concesse casualmente cinque ricompense oggetto dalla \"Sala di Terapia Neurale\".\n2. Le ricompense oggetto nella \"Sala di Terapia Neurale\" sono suddivise in \"Oggetti Speciali\" e \"Oggetti normali\". Il ripristino consente di riportare la quantità rimanente di ricompense oggetto speciali al limite massimo. Le regole specifiche sono:\n(1) I primi 5 ripristini: quando non rimane alcuna quantità di \"Oggetti Speciali\", i Custodi possono scegliere di ripristinare, riportando la quantità rimanente di \"Oggetti Speciali\" e \"Oggetti normali\" al limite; possono anche scegliere di continuare a scambiare, e quando non rimane alcuna quantità di \"Oggetti normali\", è necessario un ripristino per continuare a scambiare.\n(2) Dal 6º ripristino in poi: i ripristini possono avvenire solo quando non rimane alcuna quantità di \"Oggetti normali\", riportando la quantità rimanente di \"Oggetti normali\" al limite; gli \"Oggetti Speciali\" non verranno ripristinati.\n3. Dopo il 28 aprile alle 9:00 (GMT+8), i \"Referti diagnostici\" rimasti non riscattati saranno convertiti al tasso di ciascuno per \"Rosa dorata*40\". Custodi, assicuratevi di controllare la vostra casella di posta."
   },
   Activity_68406_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -4909,7 +5020,7 @@ Testo Temporaneo]]
     Text = "L'evento è terminato. Ora puoi partecipare solo al \"Forziere della Strega\"."
   },
   Activity_68410_ActivityTips = {
-    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere valuta evento attraverso le modalità a tempo limitato \"Bottega della Strega\" e \"Ricompense Obiettivi\". La valuta evento può essere utilizzata nel \"Tesoro della Strega\" per ottenere ricompense, tra cui la Ruota del destino SR limitata \"Cappello a Tesa Larga della Strega\", Pietra filosofale, Nucleo Puro e Nucleo di Lumen.\n2. Durante l'evento, \"Rapporto Speciale: Ombra della Città Piovosa\" sarà aperto gratuitamente, e completare gli obiettivi dell'evento permetterà anche di ottenere l'avatar limitato \"In Nome della Chiave d'Argento: Daffodil\"!\n\n<Title:Durata dell'evento>\n1. Dalle 9:00 del 24 febbraio alle 9:00 del 10 marzo (GMT+8), tutti i contenuti dell'evento sono disponibili.\n2. Dalle 9:00 del 10 marzo alle 9:00 del 17 marzo (GMT+8), solo il \"Tesoro della Strega\" e le \"Ricompense Obiettivi\" restano disponibili; gli altri contenuti sono terminati e non più accessibili.\n\n<Title:Bottega della Strega>\n1. La \"Bottega della Strega\" contiene 5 livelli, con 1 che si apre automaticamente ogni 2 giorni.\n2. Ogni sfida consuma 120 Menophin, e il completamento con successo garantisce valuta evento.\n3. Dopo aver superato il livello, la funzione \"Rivisitazione\" per quel livello si sblocca. Nota bene: l'uso della funzione \"Rivisitazione\" non concede Affinità.\n4. È possibile utilizzare l'assistenza degli Alumni per facilitare il completamento dei livelli.\n\n<Title:Bonus dell'evento>\n1. I Custodi che possiedono specifici Risvegliatori o Ruote del destino (non è necessario schierarli) possono ottenere bonus aggiuntivi alle ricompense (inclusa la Rivisitazione) di \"Teschio di Bestia Pallida\", \"Teschio della Bestia Umbratile\" e \"Teschio di Bestia Cremisi\" nelle ricompense delle missioni della \"Bottega della Strega\". I bonus specifici sono i seguenti:\nRisvegliatore \"Daffodil\": Illuminazione 0/1/2/3 o superiore, bonus: 20%/30%/40%/50%\nRuota del destino SSR \"Collezione Più Preziosa\": Posizione Pila 0/1/2/3 o superiore, bonus: 20%/30%/40%/50%\nRuota del destino SR \"Cappello a Tesa Larga della Strega\": Posizione Pila 0/1/2/3 o superiore, bonus: 20%/30%/40%/50%\n2. I \"Bonus dell'evento\" di diversi Risvegliatori o Ruote del destino sono calcolati in modo cumulativo.\n3. Nello specifico, le ricompense del primo completamento delle sfide in Difficoltà Follia non saranno influenzate dai \"Bonus dell'evento\".\n\n<Title:Tesoro della Strega>\n1. Ci sono tre \"Tesori della Strega\", con i seguenti orari di apertura:\n\"Delizia di Solace\": dalle 9:00 del 24 febbraio alle 9:00 del 17 marzo.\n\"Segreti Grandiosi\": dalle 9:00 del 26 febbraio alle 9:00 del 17 marzo.\n\"Merci Preziose\": dalle 9:00 del 28 febbraio alle 9:00 del 17 marzo.\n2. Ogni scambio consuma 750 \"Teschio di Bestia Pallida\"/\"Teschio della Bestia Umbratile\"/\"Teschio di Bestia Cremisi\", ottenendo casualmente cinque ricompense dal tesoro.\n3. Le ricompense di ogni tesoro sono suddivise in \"Oggetti Speciali\" e \"Oggetti Comuni\", e il ripristino permette di riportare la quantità residua delle ricompense specificate al limite massimo. Le regole specifiche sono:\n(1) Per i primi 2 ripristini: quando gli \"Oggetti Speciali\" non hanno più quantità residua, i Custodi possono scegliere di ripristinare, riportando la quantità residua di \"Oggetti Speciali\" e \"Oggetti Comuni\" al limite; possono anche scegliere di continuare a scambiare. Quando anche gli \"Oggetti Comuni\" non hanno più quantità residua, è necessario un ripristino per continuare gli scambi.\n(2) Dal 3° ripristino in poi: il ripristino può avvenire solo quando gli \"Oggetti Comuni\" non hanno più quantità residua, e riporterà la quantità residua degli \"Oggetti Comuni\" al limite; gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title:Rapporto Speciale>\n1. Durante l'evento, \"Rapporto Speciale: Ombra della Città Piovosa\" sarà aperto gratuitamente.\n2. Dopo la fine dell'evento, i progressi dell'indagine di \"Rapporto Speciale: Ombra della Città Piovosa\" verranno conservati. Se non sbloccato durante l'evento, potrà comunque essere sbloccato dopo l'evento consumando \"Soglia della Realtà\"*7.\n3. Indipendentemente dal fatto che l'evento sia in corso o meno, completare \"Rapporto Speciale: Ombra della Città Piovosa\" garantirà sempre \"Compagnia: Vera Forma della Nebbia\"."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere valuta dell'evento attraverso la modalità a tempo limitato \"Bottega della Strega\" e le \"Ricompense obiettivo\". La valuta dell'evento può essere utilizzata nella \"Tesoreria della Strega\" per effettuare scambi e ottenere ricompense, tra cui la Ruota del destino SR limitata dell'evento \"Cappello a Tesa Larga della Strega\", Pietra filosofale, Nucleo puro e Nucleo Luminoso.\n2. Durante l'evento, \"Registro di dispaccio speciale: Ombra di Città di Renny\" sarà aperto gratuitamente, e completando gli obiettivi dell'attività potrai anche ottenere l'avatar limitato dell'evento \"Con la Chiave d'Argento: Narciso\"!\n\n<Title:Durata dell'evento>\n1. Dalle 9:00 del 24 febbraio alle 9:00 del 10 marzo (GMT+8), tutti i contenuti dell'evento sono disponibili per la partecipazione.\n2. Dalle 9:00 del 10 marzo alle 9:00 del 17 marzo (GMT+8), rimarranno disponibili solo la \"Tesoreria della Strega\" e le \"Ricompense obiettivo\"; gli altri contenuti saranno terminati e non disponibili.\n\n<Title:Bottega della Strega>\n1. La \"Bottega della Strega\" contiene 5 livelli, con 1 livello che si apre automaticamente ogni 2 giorni.\n2. Ciascuna sfida consuma 120 Menofina, e le sfide completate con successo conferiranno valuta dell'evento.\n3. Dopo aver completato il livello, viene sbloccata la funzione \"Rivisita\" per quel livello. Nota: l'uso della funzione \"Rivisita\" non conferisce Affinità.\n4. Puoi usare il supporto degli Alumni per completare i livelli più facilmente.\n\n<Title:Bonus dell'evento>\n1. I Custodi che possiedono determinati Risvegliatori o Ruote del destino (non è necessario schierarli) possono ottenere bonus aggiuntivi di rilascio (inclusa la Rivisita) per \"Teschio di Bestia Pallida\", \"Teschio di Bestia Ombrosa\" e \"Teschio di Bestia Cremisi\" nelle ricompense delle missioni della \"Bottega della Strega\". I bonus specifici sono i seguenti:\nRisvegliatore \"Narciso\": Illuminare 0/1/2/3 o superiore, bonus: 20%/30%/40%/50%\nRuota del destino SSR \"Collezione più preziosa\": Sovrapposizione 0/1/2/3 o superiore, bonus: 20%/30%/40%/50%\nRuota del destino SR \"Cappello a Tesa Larga della Strega\": Sovrapposizione 0/1/2/3 o superiore, bonus: 20%/30%/40%/50%\n2. I \"Bonus dell'evento\" di diversi Risvegliatori o Ruote del destino vengono calcolati in modo cumulativo.\n3. Nello specifico, le ricompense per il primo completamento delle sfide a Difficoltà Follia non saranno influenzate dai \"Bonus dell'evento\".\n\n<Title:Tesoreria della Strega>\n1. Ci sono tre \"Tesorerie della Strega\", che si aprono nei seguenti orari:\n\"Delizia del Conforto\": 24 febbraio alle 9:00 ~ 17 marzo alle 9:00.\n\"Segreti Grandiosi\": 26 febbraio alle 9:00 ~ 17 marzo alle 9:00.\n\"Merci Preziose\": 28 febbraio alle 9:00 ~ 17 marzo alle 9:00.\n2. Ciascuno scambio consuma 750 \"Teschio di Bestia Pallida\"/\"Teschio di Bestia Ombrosa\"/\"Teschio di Bestia Cremisi\", conferendo casualmente cinque ricompense dalla tesoreria.\n3. Le ricompense di ciascuna tesoreria sono divise in \"Oggetti Speciali\" e \"Oggetti comuni\", e il ripristino consente di riportare la quantità rimanente delle ricompense specificate al limite massimo. Le regole specifiche sono:\n(1) Per i primi 2 ripristini: Quando gli \"Oggetti Speciali\" non hanno più quantità rimanente, i Custodi possono scegliere di ripristinare, riportando la quantità rimanente di \"Oggetti Speciali\" e \"Oggetti comuni\" al limite; possono anche scegliere di continuare a scambiare. Quando anche gli \"Oggetti comuni\" hanno esaurito la quantità rimanente, è necessario ripristinare per continuare gli scambi.\n(2) Dal 3° ripristino in poi: Il ripristino può essere effettuato solo quando gli \"Oggetti comuni\" non hanno più quantità rimanente, e riporterà la quantità rimanente degli \"Oggetti comuni\" al limite; gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title:Registro di dispaccio speciale>\n1. Durante l'evento, \"Registro di dispaccio speciale: Ombra di Città di Renny\" sarà aperto gratuitamente.\n2. Al termine dell'evento, i progressi dell'operazione di \"Registro di dispaccio speciale: Ombra di Città di Renny\" saranno mantenuti. Se non è stato sbloccato durante l'evento, potrà comunque essere sbloccato dopo l'evento consumando \"Punto di partenza della realtà\"*7.\n3. Indipendentemente dal fatto che sia durante l'evento o meno, completare \"Registro di dispaccio speciale: Ombra di Città di Renny\" conferirà sempre \"Posse: Vera Forma della Nebbia\"."
   },
   Activity_68410_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -4941,10 +5052,10 @@ Testo Temporaneo]]
     Text = "<Title:Panoramica dell'Evento>\nL'evento di gioco \"Legge del Gatto Uzzah\" è disponibile per un tempo limitato! Durante l'evento, i Custodi possono malmenare i gatti del campus in \"Danza Caotica dei Gatti\" e ottenere grandi quantità di Argenti e Coupon Rosa!\n\n<Title:Durata dell'Evento>\n24 gennaio, 9:00 - 5 febbraio, 9:00 (GMT+8). Durante il periodo dell'evento, puoi partecipare ai livelli della \"Danza Caotica dei Gatti\" sbloccati ogni giorno. I livelli completati non possono essere rigiocati.\n\n<Title:Danza Caotica dei Gatti>\n1. \"Danza Caotica dei Gatti\" è composta da 12 livelli, con livelli differenti che si aprono ogni giorno. I livelli completati non possono essere rigiocati.\n2. Ogni sfida non consuma Menofina e, al completamento di un livello, riceverai Nuclei puri, Argenti e Coupon Rosa.\n3. L'assistenza degli Alumni non è disponibile in questi livelli.\n4. Nei livelli del giorno, ogni Risvegliato può partecipare solo una volta.\n5. I livelli di ogni giorno richiedono reami specifici per le sfide:\n24 gennaio: Reame del Caos\n25 gennaio: Reame Aequor\n26 gennaio: Reame Caro\n27 gennaio: Reame Ultra\n28 gennaio: Nessuna Restrizione\n29 gennaio: Nessuna Restrizione\n30 gennaio: Reame del Caos e Reame Aequor\n31 gennaio: Reame Caro e Reame Ultra\n1 febbraio: Reame del Caos e Reame Caro\n2 febbraio: Reame Aequor e Reame Ultra\n3 febbraio: Reame del Caos e Reame Ultra\n4 febbraio: Reame Caro e Reame Aequor"
   },
   Activity_70438_BannerText = {
-    Text = "Evento a tempo limitato ora disponibile!"
+    Text = "Evento speciale a tempo limitato!"
   },
   Activity_71095_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_71095_ActivityTips = {
     Text = "<Title:Condizioni di Partecipazione>\nCompletare \"Operazione d'Indagine\" 2-9 (Normale) per partecipare.\n<Title:Evento d'Indagine>\nDurante il periodo dell'evento, un nuovo Evento d'Indagine di \"Magia delle Storie\" verrà lanciato ogni giorno. I Custodi potranno sbloccare e indagare senza consumare inventario. Dopo aver completato l'Evento d'Indagine, si potranno ottenere ricompense come Nucleo puro, Distintivo d'investigazione e Esperienza del Custode.\nAl termine dell'evento, i progressi d'indagine di \"Magia delle Storie\" verranno conservati. I Custodi potranno consumare D-gemma nel Registro Speciale per sbloccare le indagini non completate. Completare gli eventi d'indagine non terminati durante il periodo dell'evento garantirà comunque ricompense coerenti con quelle dell'evento.<Title:Ricompense a Tempo Limitato>\nDurante l'evento saranno disponibili ricompense a tempo limitato. I Custodi potranno ottenere Nucleo puro, Pietra filosofale e Argento dopo aver completato \"Magia delle Storie\" (modalità Normale) e i relativi eventi d'indagine! Le ricompense a tempo limitato sono disponibili solo durante il periodo dell'evento e non potranno essere completate o riscattate al termine dello stesso."
@@ -5065,19 +5176,7 @@ Testo Temporaneo]]
     Text = "<Title:Regole dell'evento>\nDurante l'evento \"Dama delle Profondità\", i Custodi possono utilizzare la squadra preimpostata dal sistema contenente Murphy per affrontare i livelli specificati un numero illimitato di volte.\nI Risvegliatori nella Formazione squadra non possono essere modificati durante i livelli dell'evento.\n<Title:Ricompense dell'evento>\nDopo aver completato la sfida di un livello per la prima volta, è possibile riscuotere una ricompensa demo nell'interfaccia dell'evento."
   },
   Activity_71747_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
-  },
-  Activity_71956_ActivityName = {
-    Text = "Dono Commemorativo di Promozione X"
-  },
-  Activity_71956_ActivityPlot = {
-    Text = "La strada si estende lunga, avvolta nell'oscurità della Dissoluzione.\nLa luce della Chiave d'argento ci guiderà tutti."
-  },
-  Activity_71957_ActivityName = {
-    Text = "Dono Commemorativo di Promozione IX"
-  },
-  Activity_71957_ActivityPlot = {
-    Text = "La strada si estende lunga, avvolta nell'oscurità della Dissoluzione.\nLa luce della Chiave d'argento ci guiderà tutti."
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_71982_ActivityName = {
     Text = "Dono della Risonanza dell'Anima"
@@ -5098,16 +5197,16 @@ Testo Temporaneo]]
     Text = "Voglio che tutti giochino a Carte Cosmiche!\nUn visitatore proveniente da un'altra linea temporale è entrato accidentalmente nello spazio Traphase, trasformandolo in qualcosa di radicalmente diverso da ciò che era.\nPer invertire nuovamente lo spazio, i Custodi di diverse linee temporali devono stabilire chi tra loro sia il più forte e sfidare questo visitatore."
   },
   Activity_72101_ActivityTips = {
-    Text = "<Title:Panoramica Evento>\n1. Durante l'evento, i Custodi possono completare obiettivi nelle \"Ricompense Obiettivi\" partecipando a \"Traphase\" e ricevere \"Ghiande Magiche\".\n2. Le \"Ghiande Magiche\" possono essere riscattate per ricche ricompense nello \"Spettacolo del Turno\", tra cui l'avatar esclusivo dell'evento \"Turno inverso: Carta Universale\", 10 espressioni esclusive dell'evento, \"Frammento Residuo Infranto\", \"Frammento Residuo Stellare\", ecc.\n3. Durante l'evento, \"Multi-Link: Turno inverso\" sarà aperto gratuitamente!\n4. Durante l'evento, per i Custodi che hanno completato \"Multi-Link: Turno inverso: Visitatori da un Altro Mondo\", lo sfondo di battaglia per \"Traphase\" sarà temporaneamente sostituito con \"Turno inverso: Spazio Cosciente\".\n\n<Title:Ricompense Obiettivi>\n1. Le \"Ricompense Obiettivi\" includono obiettivi di vittoria \"Risveglio\", obiettivi di vittoria \"Ruota del destino\", obiettivi di vittoria \"Squadra\", obiettivi di gioco carte; i Custodi possono ricevere \"Ghiande Magiche\" completando gli obiettivi.\n2. In \"Traphase\", utilizzando Risvegliati di professioni diverse, ogni 25 carte giocate si otterranno 30 \"Ghiande Magiche\". L'obiettivo \"gioca carte\" di ciascuna professione può essere completato fino a 80 volte.\n3. Obiettivi \"Risveglio\": Ogni \"Risvegliato\" può ottenere 10 \"Ghiande Magiche\" al completamento di 1/3/6/10 vittorie in \"Traphase\".\n4. Obiettivi \"Ruota del destino\": Ogni \"Ruota del destino\" può ottenere 10 \"Ghiande Magiche\" al completamento di 1/3/6 vittorie in \"Traphase\".\n5. Obiettivi \"Squadra\": Ogni \"Squadra\" può ottenere 10 \"Ghiande Magiche\" al completamento di 1/3/6 vittorie in \"Traphase\".\n6. I \"Risvegliati\", le \"Ruote del destino\" e le \"Squadre\" sbloccati temporaneamente dai temi principali conteranno normalmente vittorie e carte giocate durante l'evento, ma le ricompense corrispondenti potranno essere riscattate solo dopo aver ottenuto il rispettivo \"Risvegliato\", \"Ruota del destino\", \"Squadra\".\n\n<Title:Spettacolo del Turno>\n1. I Custodi accumulano \"Ghiande Magiche\" per ricevere le ricompense corrispondenti; accumulando 2.500 \"Ghiande Magiche\" si ottengono tutte le ricompense principali, e accumulando 5.000 \"Ghiande Magiche\" è possibile riscattare tutte le ricompense!\n2. Dopo aver completato \"Turno inverso: Visitatori da un Altro Mondo\", le ricompense per l'accumulo di 100-900 \"Ghiande Magiche\" vengono sbloccate, e dopo aver completato \"Turno inverso: L'Istante dell'Inversione dell'Infinito\", le ricompense per l'accumulo di 1.000-5.000 \"Ghiande Magiche\" vengono sbloccate.\n\n<Title:Multi-Link>\n1. Durante l'evento, \"Multi-Link: Turno inverso\" sarà aperto gratuitamente.\n2. Durante l'evento, \"Turno inverso: Volontà Assoluta\" richiede l'accumulo di 1.000 \"Ghiande Magiche\" per essere sbloccato.\n3. Al termine dell'evento, i progressi dell'indagine di \"Multi-Link: Turno inverso\" verranno conservati. Se \"Multi-Link: Turno inverso\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato successivamente consumando \"Soglia della Realtà\" ×3.\n4. Indipendentemente dal fatto che sia durante l'evento o meno, completare \"Multi-Link: Turno inverso\" garantisce \"Squadra: Portale della Taverna\".\n\n<Title:Durata Evento>\nQuesto evento sarà aperto solo dal 18 marzo, ore 9:00 al 1° aprile, ore 9:00 (GMT+8). Dopo il 1° aprile, ore 9:00 (GMT+8), l'evento terminerà. Ricordatevi di riscattare le ricompense nello \"Spettacolo del Turno\" prima della fine dell'evento!"
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono completare gli obiettivi in \"Ricompense obiettivo\" partecipando a \"Traphase\" e ricevere \"Ghiande Magiche\".\n2. Le \"Ghiande Magiche\" possono essere scambiate per ricche ricompense in \"Spettacolo del turno\", tra cui l'avatar esclusivo dell'evento \"Inversione di turno: Carta Universale\", 10 emote esclusive dell'evento e \"Residuo Infranto\", \"Residuo Stellare\", ecc.\n3. Durante l'evento, \"Multi-Link: Inversione di turno\" sarà accessibile gratuitamente!\n4. Durante l'evento, per i Custodi che hanno completato \"Multi-Link: Inversione di turno: Visitatori da un altro mondo\", lo sfondo delle battaglie di \"Traphase\" sarà temporaneamente sostituito con \"Inversione di turno: Spazio Cosciente\".\n\n<Title:Ricompense obiettivo>\n1. \"Ricompense obiettivo\" include obiettivi di vittoria \"Risvegliatore\", obiettivi di vittoria \"Ruota del destino\", obiettivi di vittoria \"Posse\", obiettivi di carte giocate; i Custodi possono ricevere \"Ghiande Magiche\" completando gli obiettivi.\n2. In \"Traphase\", usa Risvegliatori di diverse professioni: ogni 25 carte giocate otterrai 30 \"Ghiande Magiche\". L'obiettivo \"gioca carte\" di ciascuna professione può essere completato fino a 80 volte.\n3. Obiettivi \"Risvegliatore\": ciascun \"Risvegliatore\" può ottenere 10 \"Ghiande Magiche\" al completamento di 1/3/6/10 vittorie in \"Traphase\".\n4. Obiettivi \"Ruota del destino\": ciascuna \"Ruota del destino\" può ottenere 10 \"Ghiande Magiche\" al completamento di 1/3/6 vittorie in \"Traphase\".\n5. Obiettivi \"Posse\": ciascuna \"Posse\" può ottenere 10 \"Ghiande Magiche\" al completamento di 1/3/6 vittorie in \"Traphase\".\n6. I \"Risvegliatori\", le \"Ruote del destino\" e le \"Posse\" sbloccati temporaneamente dai temi principali conteranno normalmente le vittorie e le carte giocate durante l'evento, ma le relative ricompense potranno essere riscattate solo dopo aver ottenuto il rispettivo \"Risvegliatore\", la \"Ruota del destino\" o la \"Posse\".\n\n<Title:Spettacolo del turno>\n1. I Custodi accumulano \"Ghiande Magiche\" per ricevere le relative ricompense; accumulando 2.500 \"Ghiande Magiche\" si ottengono tutte le ricompense principali, e accumulando 5.000 \"Ghiande Magiche\" è possibile riscattare tutte le ricompense!\n2. Dopo aver completato \"Inversione di turno: Visitatori da un altro mondo\", vengono sbloccate le ricompense per l'accumulo di 100-900 \"Ghiande Magiche\", e dopo aver completato \"Inversione di turno: Il Momento dell'Inversione dell'Infinito\", vengono sbloccate le ricompense per l'accumulo di 1.000-5.000 \"Ghiande Magiche\".\n\n<Title:Multi-Link>\n1. Durante l'evento, \"Multi-Link: Inversione di turno\" sarà aperto gratuitamente.\n2. Durante l'evento, \"Inversione di turno: Volontà Assoluta\" richiede l'accumulo di 1.000 \"Ghiande Magiche\" per essere sbloccato.\n3. Al termine dell'evento, i progressi dell'operazione di \"Multi-Link: Inversione di turno\" saranno mantenuti. Se \"Multi-Link: Inversione di turno\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato dopo l'evento consumando \"Punto di partenza della realtà\" *3.\n4. Indipendentemente dal fatto che sia durante l'evento o meno, completare \"Multi-Link: Inversione di turno\" conferisce \"Posse: Porta della Taverna\".\n\n<Title:Durata dell'evento>\nQuesto evento sarà disponibile solo dal 18 marzo alle 9:00 al 1° aprile alle 9:00 (GMT+8). Dopo il 1° aprile alle 9:00 (GMT+8), l'evento terminerà. Ricordati di riscattare le ricompense in \"Spettacolo del turno\" prima del termine dell'evento!"
   },
   Activity_72101_BannerText = {
-    Text = "Evento a tempo limitato ora disponibile!"
+    Text = "Evento speciale a tempo limitato!"
   },
   Activity_72101_UnlockConditionExplanation = {
-    Text = "Si sblocca dopo aver completato \"Operazione Indagine\" 3-2 · Normale"
+    Text = "Clear Faded Legacy 3-2: Normal"
   },
   Activity_73680_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_73680_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Doll: Inferno\" può attivare.\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -5139,9 +5238,7 @@ Testo Temporaneo]]
   Activity_74213_ActivityPlot = {
     Text = "Memoria d'Illusione sigillata e archiviata, un viaggio registrato nel passato. Nei momenti del ricordo, non dimenticare di offrire il tuo reverente Tributo."
   },
-  Activity_74340_ActivityName = {
-    Text = "Il Mio Turno"
-  },
+  Activity_74340_ActivityName = {Text = "My Turn!"},
   Activity_74364_ActivityName = {
     Text = "Manuale del Detective: Replica"
   },
@@ -5230,13 +5327,13 @@ Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le
     Text = "<Title:Regole dell'evento>\n Durante l'evento \"Il Pittore\", i Custodi possono utilizzare le formazioni preimpostate dal sistema che includono Pickman per affrontare i livelli designati un numero illimitato di volte.\n Durante i livelli dell'evento, non è possibile modificare i Risvegliatori nella Formazione squadra.\n<Title:Ricompense dell'evento>\n Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le ricompense di prova nell'interfaccia dell'evento."
   },
   Activity_78501_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78501_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Nephren-Ka\" può attivare\n<BlueQuality:Impulso psichico +4, sblocco Sovraesaltazione>"
   },
   Activity_78502_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78502_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Arachne\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -5248,7 +5345,7 @@ Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le
     Text = "Dopo l'acquisto, \"Corposant\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_78505_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78505_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Clementine\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -5263,7 +5360,7 @@ Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_78507_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Avvoltoio\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Vulture\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_78508_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
@@ -5278,7 +5375,7 @@ Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le
     Text = "Dopo l'acquisto, \"Pollux\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_78511_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78511_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Caraboo\" può attivare\n<BlueQuality:Impulso psichico +4, sblocco Sovraesaltazione>"
@@ -5287,16 +5384,16 @@ Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_78513_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Arachne\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Arachne\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_78514_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_78514_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Pickman\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Pickman\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_78515_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78515_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Pickman\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -5305,46 +5402,46 @@ Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_78516_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Clementine\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Clementine\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_78517_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78517_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Corposant\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_78518_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78518_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Vulture\" può attivare\n<BlueQuality:Impulso psichico +4, sblocco Sovraesaltazione>"
   },
   Activity_78519_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78519_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Shantak\" può attivare\n<BlueQuality:Impulso psichico +4, sblocco Sovraesaltazione>"
   },
   Activity_78521_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78521_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Pollux\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_78523_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78523_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Aforgomon\" può attivare\n<BlueQuality:Impulso psichico +4, sblocco Sovraesaltazione>"
   },
   Activity_78524_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78524_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Rhan-Tegoth\" può attivare\n<BlueQuality:Impulso psichico +4, sblocco Sovraesaltazione>"
   },
   Activity_78525_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78525_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Castor\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -5353,7 +5450,7 @@ Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_78526_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Kathigu-Ra\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Kathigu-Ra\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_78531_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
@@ -5371,7 +5468,7 @@ Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le
     Text = "Cofanetto Nucleo Spirituale I"
   },
   Activity_78533_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Castor\" potrà attivare <BlueQuality:Illuminare 3>"
+    Text = "Dopo l'acquisto, \"Castor\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_78534_ActivityName = {
     Text = "Cofanetto Nucleo Spirituale I"
@@ -5380,7 +5477,7 @@ Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le
     Text = "Dopo l'acquisto, \"Rhan-Tegoth\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_78536_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78536_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Kathigu-Ra\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -5409,24 +5506,6 @@ Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le
   Activity_78722_ActivityTips = {
     Text = "<Title:Canto d'Insetto della Marea Oscura: Pre-ordine a Tempo Limitato>\nQuesto evento di pre-ordine a tempo limitato include 8 pacchetti. Il primo pacchetto può essere riscattato gratuitamente, mentre i pacchetti dal 2° all'8° richiedono l'acquisto di \"Canto d'Insetto della Marea Oscura: Pre-ordine a Tempo Limitato\" per essere ricevuti.\nDopo aver acquistato \"Canto d'Insetto della Marea Oscura: Pre-ordine a Tempo Limitato\", potrai riscattare immediatamente la ricompensa del 2° pacchetto; i pacchetti successivi dovranno essere riscattati dopo un certo periodo di attesa.\nL'acquisto di \"Canto d'Insetto della Marea Oscura: Pre-ordine a Tempo Limitato\" è a tempo limitato e non sarà più disponibile dopo la scadenza. Si prega il Custode di completare l'acquisto prima del 7 aprile alle 9:00."
   },
-  Activity_78751_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale I"
-  },
-  Activity_78751_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Tulu: Re Divino\" può attivare <BlueQuality:Illuminare 3>"
-  },
-  Activity_78752_ActivityName = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Activity_78752_ActivityTips = {
-    Text = "<Title:Regole Evento>\nDurante l'evento \"Genesi: Sovrano\", i Custodi possono utilizzare squadre preimpostate dal sistema che includono Genesi: Sovrano per sperimentare i livelli designati un numero illimitato di volte.\nQuando si sperimentano i livelli dell'evento, non è possibile apportare modifiche ai Risvegliatori nella formazione della squadra.\n<Title:Ricompense Evento>\nDopo aver completato la sfida del livello per la prima volta, puoi riscuotere le ricompense dimostrative nell'interfaccia dell'evento."
-  },
-  Activity_78753_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
-  },
-  Activity_78753_ActivityPlot = {
-    Text = "Dopo l'acquisto, \"Tulu: Re Divino\" può attivare\n<BlueQuality:Impulso psichico +4, sblocco Sovraesaltazione>"
-  },
   Activity_78776_ActivityName = {
     Text = "Deipara di Lemuria"
   },
@@ -5440,13 +5519,13 @@ Dopo aver completato la sfida del livello per la prima volta, puoi riscuotere le
     Text = "Dopo l'acquisto, \"Murphy: Falsonata\" può attivare <BlueQuality:Illuminare 3>"
   },
   Activity_78778_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_78778_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Murphy: Falsonata\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
   },
   Activity_78790_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_78791_ActivityName = {
     Text = "Quando la Neve si Scioglie: Replica"
@@ -5526,7 +5605,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "<Title:Panoramica dell'evento>\n1. Durante il periodo dell'evento, i Custodi possono partecipare ai \"Progressi di Pulizia\" e ricevere \"Strumenti di Pulizia\".\n2. Dopo aver accumulato una certa quantità di \"Strumenti di Pulizia\", è possibile riscuotere ricche ricompense nell'\"Indennità di Spolveratura\", tra cui l'avatar esclusivo dell'evento \"Maestro delle Pulizie\", Argento, Nuclei puri e Frammenti di Pietra della Saggezza, ecc.\n\n<Title:Progressi di Pulizia>\n1. I \"Progressi di Pulizia\" includono diversi tipi di compiti di pulizia, e i Custodi possono guadagnare \"Strumenti di Pulizia\" completando i compiti di pulizia. C'è anche una ricompensa extra per aver completato tutti i tipi di compiti di pulizia ogni giorno!\n2. Durante il periodo dell'evento, ogni primo completamento con successo di un compito di pulizia attiverà trame nascoste.\n3. I \"Progressi di Pulizia\" si resettano ogni giorno alle 9:00 (GMT+8) durante il periodo dell'evento.\n\n<Title:Indennità di Spolveratura>\n1. I Custodi possono riscuotere le ricompense corrispondenti accumulando \"Strumenti di Pulizia\". Per ogni 1000 \"Strumenti di Pulizia\" accumulati, è possibile riscuotere sostanziose ricompense d'inventario, e accumulando 10000 \"Strumenti di Pulizia\" si otterrà l'avatar esclusivo \"Maestro delle Pulizie\" del Viaggio di Pulizia.\n\n<Title:Gratitudine di Karen>\nDurante il periodo dell'evento, puoi effettuare l'accesso giornaliero nella \"Gratitudine di Karen\" per ricevere i regali preparati per i Custodi da Karen!\n\n<Title:Durata dell'evento>\nQuesto evento è aperto solo dal 28 aprile, 9:00 al 12 maggio, 9:00 (GMT+8). Dopo il 12 maggio, 9:00 (GMT+8), l'evento terminerà. Ricordatevi, Custodi, di riscuotere le ricompense nell'\"Indennità di Spolveratura\"!"
   },
   Activity_81019_BannerText = {
-    Text = "Evento a tempo limitato ora disponibile!"
+    Text = "Evento speciale a tempo limitato!"
   },
   Activity_81178_ActivityName = {
     Text = "Ondeggiando nella tempesta"
@@ -5559,7 +5638,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "<Title:Marea Desolata>\n\"Marea Desolata\" è composta da 7 fasi: le prime 3 si aprono il primo giorno dell'evento e successivamente se ne sblocca 1 ogni 3 giorni. Ogni fase offre ricompense uniche e generose!\nOgni tipo di \"Marea Desolata\" contiene numerosi cluster. Quando un Custode completa con successo la sfida di un tipo di cluster, il conteggio dei cluster di quel tipo diminuisce di 1. Una volta eliminati tutti i cluster di un tipo, la fase corrispondente si chiuderà permanentemente.\nOgni Custode può respingere i cluster della \"Marea Desolata\" fino a 20 volte al giorno, con reset alle 9:00 (GMT+8) durante il periodo dell'evento.\nOgni fase fornisce diverse Reliquie che offrono potenziamenti potenti.\nL'assistenza deve essere selezionata per tutte le fasi. Durante l'intero evento, i Custodi che si seguono reciprocamente possono fornire assistenza una sola volta.\nI Custodi devono completare l'Operazione d'Indagine 2-9 per partecipare a questo evento.\n\n<Title:Compensazione Livello>\nL'evento \"Ombra che Spia il Regno Divino: Marea Desolata\" dispone di un sistema di compensazione livello per aiutare tutti i Custodi a resistere insieme all'invasione!\nLe regole di compensazione sono le seguenti:\nQualsiasi Risvegliato nella squadra d'indagine con livello inferiore a 60 verrà compensato al livello 60 durante questa sfida.\nQualsiasi Risvegliato nella squadra d'indagine con livello abilità inferiore a 5 verrà compensato al livello 5 durante questa sfida.\nQualsiasi Risvegliato nella squadra d'indagine con \"Presagio di Follia\" inferiore al livello 6 verrà compensato al livello 6 durante questa sfida.\nQualsiasi Risvegliato nella squadra d'indagine con \"Attitudine Forgianima\" inferiore al livello 5 verrà compensato al livello 5 durante questa sfida.\nSe il livello del Custode è inferiore a 60, verrà compensato al livello 60 durante questa sfida.\n\n<Title:Missioni a Tempo>\nDurante l'evento, respingere la Marea Desolata 30 volte completerà le missioni a tempo e ti ricompenserà con \"Voucher Skin Base (Fase 1)\" *1!\nDal 26 maggio, ore 9:00 al 9 giugno, ore 9:00 (GMT+8), è possibile utilizzare il \"Voucher Skin Base (Fase 1)\" nel \"Negozio: Ordine Costume\" per scambiarlo con skin base.\nScopri di più sui modi per ottenere il \"Voucher Skin Base (Fase 1)\" attraverso i canali della community e gli annunci."
   },
   Activity_81771_BannerText = {
-    Text = "Evento a tempo limitato ora disponibile!"
+    Text = "Evento speciale a tempo limitato!"
   },
   Activity_83305_ActivityName = {
     Text = "Abisso dissolto"
@@ -5670,9 +5749,9 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = [[
 Regole dell'evento:
 1. Riscatta le ricompense negli Archivi Ricorsivi completando le missioni designate.
-2. Le missioni sono raggruppate: un gruppo si sblocca ogni giorno dopo l'inizio dell'evento.
-3. Sbloccare gli Archivi del Pellegrinaggio garantisce ricompense aggiuntive per il completamento delle missioni.
-4. Nota: gli Archivi del Pellegrinaggio attivati hanno effetto solo in questo evento degli Archivi.]]
+2. Le missioni sono raggruppate e un gruppo si sblocca ogni giorno dopo l'inizio dell'evento.
+3. Sbloccare gli Archivi del Pellegrinaggio conferisce ricompense aggiuntive per il completamento delle missioni.
+4. Nota: gli Archivi del Pellegrinaggio attivati avranno effetto solo in questo singolo evento degli Archivi.]]
   },
   Activity_84176_ActivityName = {
     Text = "Codice dell'Uroboro"
@@ -5680,10 +5759,10 @@ Regole dell'evento:
   Activity_84176_ActivityTips = {
     Text = [[
 Regole dell'evento:
-1. Riscatta le ricompense nel Codice dell'Uroboro completando le missioni designate.
-2. Le missioni sono raggruppate: un gruppo si sblocca ogni giorno dopo l'inizio dell'evento.
-3. Sbloccare gli Archivi Premium garantisce ricompense aggiuntive per il completamento delle missioni.
-4. Nota: gli Archivi Premium attivati hanno effetto solo in questo evento degli Archivi.]]
+1. Riscatta le ricompense nel Codice dell'Ouroboros completando le missioni designate.
+2. Le missioni sono raggruppate e un gruppo si sblocca ogni giorno dopo l'inizio dell'evento.
+3. Sbloccare gli Archivi Premium conferisce ricompense aggiuntive per il completamento delle missioni.
+4. Nota: gli Archivi Premium attivati avranno effetto solo in questo singolo evento degli Archivi.]]
   },
   Activity_89008_ActivityName = {
     Text = "Guidati Attraverso le Dimensioni"
@@ -5707,10 +5786,10 @@ Regole dell'evento:
     Text = "<Title:Panoramica>\nIl mondo sta crollando. In un mondo simile, la disperazione è la norma, il dolore è la norma. Devo abituarmi. Ma... c'è ancora un calore dormiente nel mio cuore, pronto a erompere.\n\n<Title:Regole dell'Evento>\nDurante il periodo dell'evento, i Custodi possono ricevere la Ruota del destino SSR in edizione limitata \"Rinascita dalle Ceneri\" da \"Che la Speranza Fiorisca di Nuovo\" dopo aver effettuato l'accesso ogni giorno, per un totale di 16 riscossioni disponibili.\nLe ricompense verranno sbloccate in sequenza in base agli accessi cumulativi dei Custodi. Le ricompense di accesso giornaliero si aggiorneranno alle 9:00 (GMT+8)."
   },
   Activity_89576_BannerText = {
-    Text = "AdM SSR in edizione limitata gratuita"
+    Text = "RdD SSR in edizione limitata gratis"
   },
   Activity_89729_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_89730_ActivityName = {
     Text = "Prigioniero riflesso"
@@ -5758,16 +5837,7 @@ Regole Evento:
     Text = "<Title:Destini Coniugati>\nQuesti Archivi a tempo limitato contengono 8 pacchetti regalo. Il primo pacchetto regalo può essere riscattato gratuitamente, mentre i pacchetti 2–8 richiedono l'acquisto di \"Destini Coniugati\" prima di poter essere riscattati.\nDopo aver acquistato \"Destini Coniugati\", le ricompense del 2° pacchetto regalo potranno essere riscattate immediatamente; i pacchetti successivi richiederanno un certo periodo di attesa prima di poter essere riscattati.\nAcquistando \"Destini Coniugati\" prima delle 9:00 del 20 aprile si otterranno anche ricompense aggiuntive: l'avatar esclusivo \"Tessitrice delle Moire\" e \"Invito dell'Informe\" ×10! Acquistando dopo le 9:00 del 20 aprile non sarà più possibile ottenere le ricompense esclusive a tempo limitato.\nDopo l'acquisto, la durata di questi Archivi a tempo limitato diventerà permanente e l'evento si chiuderà il giorno successivo al riscatto di tutti i pacchetti regalo.\n\"Destini Coniugati\" sarà disponibile per l'acquisto fino alle 9:00 del 18 maggio."
   },
   Activity_90861_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
-  },
-  Activity_90862_ActivityName = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Activity_90862_ActivityTips = {
-    Text = "<Title: Testo Temporaneo>\n· Questo evento di preordine a tempo limitato include 8 pacchetti, il primo dei quali può essere riscattato gratuitamente, mentre i pacchetti 2-8 richiedono l'acquisto del \"Testo Temporaneo\" per essere riscattati.\n· Dopo aver acquistato il \"Testo Temporaneo\", la ricompensa del secondo pacchetto può essere riscattata immediatamente; i pacchetti successivi richiedono un certo tempo di attesa prima del riscatto.\n· L'acquisto del \"Testo Temporaneo\" è limitato nel tempo e non può essere effettuato dopo la scadenza. I Custodi dovrebbero considerare l'acquisto entro il 7 aprile alle 9:00."
-  },
-  Activity_90862_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_90863_ActivityName = {
     Text = "Arte dei Mille Desideri"
@@ -5776,7 +5846,7 @@ Regole Evento:
     Text = "<Title:Arte dei Mille Desideri>\nQuesto evento Archivi include 8 pacchetti regalo; il primo pacchetto regalo può essere riscattato gratuitamente.\nDopo aver acquistato \"Arte dei Mille Desideri\", puoi riscattare immediatamente il 2° pacchetto regalo e sbloccare i pacchetti dal 3° all'8° dopo specifici periodi di attesa.\nAcquista prima del 24 agosto alle ore 9:00 per ricevere in aggiunta l'avatar esclusivo \"Inganno in Movimento\" e \"Invito dell'Informe\" ×10!\nGli acquisti effettuati dopo questo orario non includeranno queste ricompense esclusive a tempo limitato. \"Arte dei Mille Desideri\" è disponibile per un periodo limitato; completa il tuo acquisto prima del 21 settembre alle ore 9:00. Dopo l'acquisto, la data di fine dell'evento Archivi verrà estesa al 28 settembre alle ore 9:00, dando a tutti i Custodi tutto il tempo necessario per riscattare le proprie ricompense!"
   },
   Activity_90863_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_90864_ActivityName = {
     Text = "Antifona dell'Ossario: Archivi a Tempo Limitato"
@@ -5791,7 +5861,7 @@ Regole Evento:
     Text = "<Title:Gestazione dell'Abisso: Archivi a Tempo Limitato>\nQuesti Archivi a Tempo Limitato contengono 8 pacchetti regalo. Il primo pacchetto è disponibile gratuitamente.\nI pacchetti dal 2° all'8° richiedono l'acquisto di \"Gestazione dell'Abisso: Archivi a Tempo Limitato\" per essere riscattati.\nUna volta acquistato, potrai riscattare immediatamente il 2° pacchetto. I pacchetti rimanenti potranno essere riscattati dopo specifici periodi di attesa.\nPer un bonus esclusivo, acquista prima delle 9:00 del 17 novembre per ricevere l'avatar \"Elegia degli Abissi\" e 10 oggetti \"Invito del Senza Forma\". Questa offerta è limitata e non sarà disponibile dopo la scadenza.\nNota bene: \"Gestazione dell'Abisso: Archivi a Tempo Limitato\" è disponibile solo per un tempo limitato e non potrà più essere acquistato dopo le 9:00 del 15 dicembre."
   },
   Activity_91026_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_91027_ActivityName = {
     Text = "La Grande Conquista"
@@ -5849,7 +5919,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "<Title:Regole dell'evento>\nDurante l'evento \"Apostolo del mare\", i Custodi possono utilizzare squadre preimpostate dal sistema che includono Miryam per affrontare i livelli designati un numero illimitato di volte.\nDurante i livelli dell'evento, non è possibile apportare modifiche ai Risvegliatori nella formazione della squadra.\n<Title:Ricompense dell'evento>\nDopo aver completato con successo la sfida del livello per la prima volta, i giocatori possono riscattare le ricompense di prova nell'interfaccia dell'evento."
   },
   Activity_94858_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_94859_ActivityName = {
     Text = "Archivi estivi"
@@ -5858,7 +5928,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento Archivi.]
     Text = "Regole dell'evento:\n1. Completa le missioni per ottenere ricompense negli \"Archivi estivi\".\n2. Dopo aver sbloccato gli \"Archivi Premium\", è possibile ottenere ricompense aggiuntive al completamento delle missioni.\n3. L'acquisto di questi \"Archivi Premium\" è a tempo limitato; non sarà più disponibile dopo la scadenza. I Custodi sono invitati a considerare l'acquisto entro il 6 ottobre alle 9:00.\n4. Nota bene: gli \"Archivi Premium\" sbloccati durante questo evento sono validi solo durante questo evento. I Custodi sono invitati a spendere con saggezza e razionalità."
   },
   Activity_94859_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_94860_ActivityName = {
     Text = "Estate sotto il Sole Nero"
@@ -5875,7 +5945,7 @@ Sotto la luce del sole nero, dimentica tutto e affoga in questo sogno di carneva
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_95190_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_95191_ActivityName = {
     Text = "Discesa di un Milione di Soli"
@@ -5887,7 +5957,7 @@ Sotto la luce del sole nero, dimentica tutto e affoga in questo sogno di carneva
     Text = "L'evento è terminato, attualmente è possibile partecipare solo a \"Fortezza Nascosta\""
   },
   Activity_95191_ActivityTips = {
-    Text = "<Title:Panoramica dell'evento>\n1. Durante il periodo dell'evento, i Custodi possono raccogliere le valute evento «Sigillo» della Ricchezza, «Sigillo» della Morte e «Sigillo» della Guerra attraverso le modalità a tempo limitato \"Caccia dei Carbonizzati,\" \"Il Falò Silenzioso\" e \"Ricompense Obiettivi.\" Queste valute possono essere utilizzate per acquistare oggetti nella \"Base Nascosta,\" tra cui la Ruota del destino SR esclusiva dell'evento \"Sole Incombente,\" Nucleo Luminoso, Nucleo Puro e altro.\n2. Durante il periodo dell'evento, \"Giorno eterno immortale\" sarà disponibile gratuitamente, e completando gli obiettivi dell'evento si otterrà anche l'avatar esclusivo dell'evento \"In Nome della Chiave d'Argento: Kathigu-Ra\"!\n\n<Title:Durata dell'evento>\n1. 18 agosto 9:00 - 1 settembre 9:00 (GMT+8), tutte le modalità evento disponibili.\n2. 1 settembre 9:00 - 8 settembre 9:00 (GMT+8), solo \"Base Nascosta\" e Ricompense Obiettivi disponibili.\n\n<Title:Caccia dei Carbonizzati>\n1. \"Caccia dei Carbonizzati\" contiene 7 livelli, con 1 livello sbloccato automaticamente ogni giorno.\n2. Ogni sfida consuma 120 Menophin, e il completamento con successo garantisce valuta evento.\n3. Al completamento di un livello, la funzione \"Rievocazione\" viene sbloccata. Nota bene: non si ottiene Affinità utilizzando la funzione \"Rievocazione.\"\n4. È possibile utilizzare l'assistenza degli Alumnis per facilitare il completamento.\n\n<Title>Base Nascosta>\nNella \"Base Nascosta\" sono presenti tre negozi, con i seguenti orari di apertura:\nCamera del Tesoro: apre alle 9:00 del 18 agosto.\nStanza degli Incarichi: apre alle 9:00 del 20 agosto.\nCampo di Guerra: apre alle 9:00 del 22 agosto.\nÈ possibile selezionare e acquistare direttamente gli oggetti nei negozi.\n\n<Title:Bonus evento>\n1. Possedere specifici Risvegliati o Ruote del destino (non è necessario schierarli) garantisce bonus aggiuntivi di «Sigillo» della Ricchezza, «Sigillo» della Morte e «Sigillo» della Guerra nelle ricompense dei livelli di \"Caccia dei Carbonizzati.\" I bonus specifici sono i seguenti:\nRisvegliato \"Kathigu-Ra\": Illuminazione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%.\nRuota del destino SSR \"Morte color ambra\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%.\nRuota del destino SR \"Sole Incombente\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%.\n2. I bonus di diversi Risvegliati o Ruote del destino si sommano.\n3. Nota speciale: le ricompense del primo completamento della Difficoltà Follia non sono influenzate dai bonus evento.\n\n<Title:Il Falò Silenzioso>\n1. Si ottengono automaticamente 60 «Sigillo» della Ricchezza ogni ora, con un accumulo massimo di 25 ore.\n\n<Title:Immersione Psichica>\n1. Durante l'evento, \"Giorno eterno immortale\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine di \"Giorno eterno immortale\" verranno conservati. Completare gli eventi d'indagine non terminati dopo l'evento garantirà le stesse ricompense d'indagine ottenibili durante l'evento. Se \"Giorno eterno immortale\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato consumando 3 Soglia della Realtà dopo l'evento.\n3. Indipendentemente dal fatto che sia durante l'evento o meno, completare \"Immersione Psichica: Giorno eterno immortale\" garantisce il \"Seguito: Sole Immortale.\""
+    Text = "<Title:Panoramica dell'evento>\n1. Durante il periodo dell'evento, i Custodi possono raccogliere le valute dell'evento \"Sigillo\" della Ricchezza, \"Sigillo\" della Morte e \"Sigillo\" della Guerra attraverso le modalità a tempo limitato \"Caccia dei carbonizzati\", \"Il Falò Silenzioso\" e le \"Ricompense obbiettivi\". Queste valute possono essere utilizzate per acquistare oggetti in \"Una Base Nascosta\", inclusi la Ruota del destino SR esclusiva dell'evento \"Sole Imminente\", Nucleo Luminoso, Nucleo puro e molto altro.\n2. Durante il periodo dell'evento, \"Tormento Eterno\" sarà accessibile gratuitamente e completando gli obiettivi dell'evento si otterrà anche l'avatar esclusivo dell'evento \"Con la Chiave d'Argento: Kathigu-Ra\"!\n\n<Title:Durata dell'evento>\n1. Dal 18 agosto alle 9:00 al 1 settembre alle 9:00 (GMT+8), tutte le modalità di gioco dell'evento sono disponibili.\n2. Dal 1 settembre alle 9:00 all'8 settembre alle 9:00 (GMT+8), saranno disponibili solo \"Una Base Nascosta\" e le Ricompense obbiettivi.\n\n<Title:Caccia dei carbonizzati>\n1. \"Caccia dei carbonizzati\" contiene 7 livelli, con 1 livello che si sblocca automaticamente ogni giorno.\n2. Ciascuna sfida consuma 120 Menofina e il completamento con successo conferisce valuta dell'evento.\n3. Dopo aver superato un livello, viene sbloccata la sua funzione \"Ricostituzione\". Attenzione: non si ottiene Affinità quando si usa la funzione \"Ricostituzione\".\n4. Puoi utilizzare gli Alumni per ricevere assistenza e rendere il completamento più semplice.\n\n<Title:Una Base Nascosta>\nCi sono tre negozi in \"Una Base Nascosta\", con i seguenti orari di apertura:\nCamera del Tesoro: apre alle 9:00 del 18 agosto.\nSala Incarichi: apre alle 9:00 del 20 agosto.\nAccampamento di Guerra: apre alle 9:00 del 22 agosto.\nPuoi selezionare e acquistare direttamente gli oggetti nei negozi.\n\n<Title:Bonus dell'evento>\n1. Possedere determinati Risvegliatori o Ruote del destino (non è necessario schierarli) conferisce bonus ai rilasci di \"Sigillo\" della Ricchezza, \"Sigillo\" della Morte e \"Sigillo\" della Guerra nelle ricompense dei livelli di \"Caccia dei carbonizzati\". I bonus specifici sono i seguenti:\nRisvegliatore \"Kathigu-Ra\": Illuminare 0/1/2/3 e oltre, conferisce un bonus del 20%/30%/40%/50%.\nRuota del destino SSR \"Morte Color Ambra\": Ascensione 0/1/2/3 e oltre, conferisce un bonus del 20%/30%/40%/50%.\nRuota del destino SR \"Sole Imminente\": Ascensione 0/1/2/3 e oltre, conferisce un bonus del 20%/30%/40%/50%.\n2. I bonus provenienti da diversi Risvegliatori o Ruote del destino si accumulano.\n3. Nota speciale: le ricompense per il primo completamento a difficoltà Follia non sono influenzate dai bonus dell'evento.\n\n<Title:Il Falò Silenzioso>\n1. Ottieni automaticamente 60 \"Sigillo\" della Ricchezza ogni ora, fino a un massimo accumulabile di 25 ore.\n\n<Title:L'errante>\n1. Durante l'evento, \"Tormento Eterno\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi di esplorazione di \"Tormento Eterno\" saranno mantenuti. Completare gli eventi di esplorazione non terminati dopo l'evento conferirà comunque le stesse ricompense di esplorazione previste durante l'evento. Se \"Tormento Eterno\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato consumando 3 Punto di partenza della realtà dopo l'evento.\n3. Indipendentemente dal fatto che avvenga durante l'evento o meno, completare \"L'errante: Tormento Eterno\" conferisce la \"Posse: Sole Immortale\"."
   },
   Activity_95191_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -5896,7 +5966,7 @@ Sotto la luce del sole nero, dimentica tutto e affoga in questo sogno di carneva
     Text = "Il Favore di Sua Maestà"
   },
   Activity_95492_ActivityPlot = {
-    Text = "Egli è il generoso, gentile e benevolo sovrano che governa il reame della morte. Benvenuto, straniero che ancora non è morto, la tua fragranza ha conquistato il suo Favore: accetta questa ricompensa, i cancelli di questo castello resteranno sempre aperti per te."
+    Text = "Egli è il sovrano generoso, gentile e benevolo che governa il regno dei morti. Benvenuto, straniero che ancora non è morto, la tua fragranza ha conquistato il suo favore. Accetta questa ricompensa: le porte di questo castello resteranno sempre aperte per te."
   },
   Activity_95492_ActivityTips = {
     Text = "<Title:Introduzione>\n1. Durante il periodo dell'evento, i Custodi possono accedere ogni giorno per ricevere la ricompensa di accesso giornaliero ne \"Il Favore di Sua Maestà\".\n2. Le ricompense verranno sbloccate in sequenza in base agli accessi cumulativi del Custode, e la ricompensa di accesso giornaliero si aggiornerà alle 9:00 (GMT+8).\n"
@@ -5932,7 +6002,7 @@ Sotto la luce del sole nero, dimentica tutto e affoga in questo sogno di carneva
     Text = "<Title:Regole dell'evento>\nDurante l'evento \"Signore di Necrovia\", i Custodi possono utilizzare una formazione preimpostata dal sistema che include Doresain per affrontare il livello designato un numero illimitato di volte.\nDurante i livelli dell'evento, non è possibile apportare modifiche ai Risvegliatori nella formazione.\n<Title:Ricompense dell'evento>\nAl primo completamento della sfida del livello, è possibile riscuotere le ricompense di prova nell'interfaccia dell'evento."
   },
   Activity_95980_ActivityName = {
-    Text = "Cofanetto Nucleo Spirituale II"
+    Text = "Cofanetto Nucleo Spirito II"
   },
   Activity_95980_ActivityPlot = {
     Text = "Dopo l'acquisto, \"Doresain\" può attivare\n<BlueQuality:Impulso Psiche +4, Sblocca Sovraesaltazione>"
@@ -5955,7 +6025,7 @@ Durante i livelli dell'evento, i Risvegliatori nella Formazione squadra non poss
     Text = "<Title:Regole dell'Evento>\n1. I Custodi possono riscattare le ricompense in \"Cuore Cremisi\" dopo aver completato le missioni designate.\n2. \"Cuore Cremisi\" terminerà il 23 marzo alle 21:00 (GMT+8).\n3. Dopo aver sbloccato gli \"Archivi Premium\", sarà possibile riscattare ricompense aggiuntive al completamento delle missioni.\n4. Nota bene: gli \"Archivi Premium\" sbloccati in questo evento sono validi solo per questo evento. Si consiglia ai Custodi di spendere in modo razionale."
   },
   Activity_96617_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_96838_ActivityName = {
     Text = "Il Lato Oscuro della Tela"
@@ -5967,13 +6037,13 @@ Durante i livelli dell'evento, i Risvegliatori nella Formazione squadra non poss
     Text = "L'evento è terminato. Attualmente, solo \"Lo Studio di Pickman\" è disponibile."
   },
   Activity_96838_ActivityTips = {
-    Text = "<Title:Panoramica dell'evento>\n1. Durante il periodo dell'evento, i Custodi possono raccogliere le valute evento \"Tintura della Verità,\" \"Tintura dei Sogni\" e \"Tintura della Follia\" attraverso la modalità a tempo limitato \"Schizzo Bizzarro\" e le \"Ricompense Obiettivi.\" \"Tintura della Verità,\" \"Tintura dei Sogni\" e \"Tintura della Follia\" possono essere utilizzate per acquistare oggetti ne \"Lo Studio di Pickman,\" tra cui la Ruota del destino SR esclusiva dell'evento \"Pennello Assetato,\" Nucleo Luminoso, Nucleo Puro e altro.\n2. Durante il periodo dell'evento, \"Immersione Psichica: Dipinto del Mondo Distorto\" è disponibile con Accesso libero limitato. Completando gli obiettivi dell'evento si otterrà anche l'avatar esclusivo dell'evento \"In Nome della Chiave d'Argento: Pickman\"!\n\n<Title:Durata dell'evento>\n1. 8 settembre, 9:00 - 22 settembre, 9:00 (GMT+8), tutte le modalità evento sono disponibili per la partecipazione.\n2. 22 settembre, 9:00 - 29 settembre, 9:00 (GMT+8), solo \"Lo Studio di Pickman\" e le Ricompense Obiettivi saranno disponibili.\n\n<Title:Schizzo Bizzarro>\n1. \"Schizzo Bizzarro\" è composto da 7 livelli, con 1 livello sbloccato automaticamente ogni giorno.\n2. Ogni sfida consuma 120 Menophin, e il completamento con successo garantisce valuta evento.\n3. Al completamento di un livello, la funzione \"Rievocazione\" per quel livello viene sbloccata. Nota bene: utilizzando la funzione \"Rievocazione\" non si otterrà Affinità.\n4. È possibile utilizzare l'assistenza degli Alumnis per facilitare il completamento dei livelli.\n\n<Title:Lo Studio di Pickman>\n1. \"Lo Studio di Pickman\" dispone di tre negozi, che aprono nei seguenti orari:\n \"Atelier della Verità\": apre alle 9:00 dell'8 settembre.\n \"Atelier dei Sogni\": apre alle 9:00 del 10 settembre.\n \"Atelier della Follia\": apre alle 9:00 del 12 settembre.\n2. Ogni scambio consuma 750 \"Tintura della Verità\"/\"Tintura dei Sogni\"/\"Tintura della Follia,\" garantendo casualmente cinque ricompense in oggetti dall'atelier.\n3. Le ricompense in oggetti di ogni atelier sono suddivise in \"Oggetti Speciali\" e \"Oggetti Normali.\" Durante i ripristini, la quantità residua delle ricompense in oggetti speciali può essere ripristinata al limite massimo, con le seguenti regole specifiche:\n(1) Per i primi due ripristini: quando non rimangono oggetti speciali, i Custodi possono scegliere di ripristinare, il che resetterà le quantità residue sia degli \"Oggetti Speciali\" che degli \"Oggetti Normali\" al limite massimo; possono anche scegliere di continuare a scambiare. Quando non rimangono oggetti normali, è necessario effettuare un ripristino per continuare a scambiare.\n(2) Dal terzo ripristino in poi: il ripristino può essere effettuato solo quando non rimangono oggetti normali, e resetterà le quantità residue degli oggetti normali al limite massimo. Gli oggetti speciali non verranno più ripristinati.\n\n<Title:Bonus evento>\n1. I Custodi che possiedono specifici Risvegliati o Ruote del destino (non è necessario schierarli) possono ricevere bonus aggiuntivi di \"Tintura della Verità,\" \"Tintura dei Sogni\" e \"Tintura della Follia\" nelle ricompense delle missioni di \"Schizzo Bizzarro.\" I bonus specifici sono i seguenti:\n Risvegliato \"Pickman\": Illuminazione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%.\n Ruota del destino SSR \"Paradosso del Realismo\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%.\n Ruota del destino SR \"Pennello Assetato\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%.\n2. I \"Bonus evento\" di diversi Risvegliati o Ruote del destino vengono calcolati in modo additivo.\n3. Da notare che le ricompense del primo completamento della Difficoltà Follia non saranno influenzate dai \"Bonus evento.\"\n\n<Title:Immersione Psichica>\n1. Durante il periodo dell'evento, \"Immersione Psichica: Dipinto del Mondo Distorto\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi d'indagine di \"Immersione Psichica: Dipinto del Mondo Distorto\" verranno conservati. Completare gli eventi d'indagine non terminati durante l'evento garantirà comunque ricompense d'indagine coerenti con quelle ottenibili durante l'evento. Se \"Immersione Psichica: Dipinto del Mondo Distorto\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato dopo l'evento consumando \"Soglia della Realtà\" *3.\n3. Indipendentemente dal fatto che sia durante l'evento o meno, dopo aver completato \"Immersione Psichica: Dipinto del Mondo Distorto,\" è possibile ottenere \"Seguito: Tonalità del Vuoto.\""
+    Text = "<Title:Panoramica dell'evento>\n1. Durante il periodo dell'evento, i Custodi possono raccogliere le valute dell'evento \"Colore della Verità\", \"Colore dei Sogni\" e \"Colore della Follia\" attraverso la modalità a tempo limitato \"Schizzo bizzarro\" e le \"Ricompense obbiettivi\". \"Colore della Verità\", \"Colore dei Sogni\" e \"Colore della Follia\" possono essere utilizzati per acquistare oggetti nello \"Studio di Pickman\", inclusi la Ruota del destino SR esclusiva dell'evento \"Pennello Assetato\", Nucleo Luminoso, Nucleo puro e molto altro.\n2. Durante il periodo dell'evento, \"L'errante: Tela macabra\" sarà accessibile gratuitamente per un periodo limitato. Completando gli obiettivi dell'evento si otterrà anche l'avatar esclusivo dell'evento \"Con la Chiave d'Argento: Pickman\"!\n\n<Title:Durata dell'evento>\n1. Dall'8 settembre alle 9:00 al 22 settembre alle 9:00 (GMT+8), è possibile partecipare a tutte le modalità di gioco dell'evento.\n2. Dal 22 settembre alle 9:00 al 29 settembre alle 9:00 (GMT+8), sarà possibile partecipare solo allo \"Studio di Pickman\" e alle Ricompense obbiettivi.\n\n<Title:Schizzo bizzarro>\n1. \"Schizzo bizzarro\" è composto da 7 livelli, con 1 livello che si sblocca automaticamente ogni giorno.\n2. Ciascuna sfida consumerà 120 Menofina e il completamento con successo delle sfide ricompenserà con valuta dell'evento.\n3. Dopo aver superato un livello, verrà sbloccata la funzione \"Ricostituzione\" per quel livello. Attenzione: l'uso della funzione \"Ricostituzione\" non conferirà Affinità.\n4. Puoi usare il supporto degli Alumni per superare i livelli più facilmente.\n\n<Title:Studio di Pickman>\n1. Lo \"Studio di Pickman\" comprende tre negozi, che aprono nei seguenti orari:\n \"Studio della Verità\": apre alle 9:00 dell'8 settembre.\n \"Studio dei Sogni\": apre alle 9:00 del 10 settembre.\n \"Studio della Follia\": apre alle 9:00 del 12 settembre.\n2. Ciascun riscatto consumerà 750 \"Colore della Verità\"/\"Colore dei Sogni\"/\"Colore della Follia\", conferendo casualmente cinque ricompense oggetto dallo studio.\n3. Le ricompense oggetto di ciascuno studio sono suddivise in \"Oggetti Speciali\" e \"Oggetti comuni\". Durante i ripristini, la quantità rimanente delle ricompense oggetto speciali può essere ripristinata al limite massimo, secondo le seguenti regole specifiche:\n(1) Per i primi due ripristini: quando non rimangono più oggetti speciali, i Custodi possono scegliere di ripristinare, riportando le quantità rimanenti sia degli \"Oggetti Speciali\" sia degli \"Oggetti comuni\" al limite massimo; possono anche scegliere di continuare a riscattare. Quando non rimangono più oggetti comuni, è necessario eseguire un ripristino per continuare a riscattare.\n(2) Dal terzo ripristino in poi: il ripristino può essere eseguito solo quando non rimangono più oggetti comuni, riportando le quantità rimanenti degli oggetti comuni al limite massimo. Gli oggetti speciali non verranno più ripristinati.\n\n<Title:Bonus dell'evento>\n1. I Custodi che possiedono specifici Risvegliatori o Ruote del destino (non è necessario schierarli) possono ricevere bonus di rilascio aggiuntivi per \"Colore della Verità\", \"Colore dei Sogni\" e \"Colore della Follia\" nelle ricompense delle missioni di \"Schizzo bizzarro\". I bonus specifici sono i seguenti:\n Risvegliatore \"Pickman\": Illuminare 0/1/2/3 e oltre, bonus del 20%/30%/40%/50%.\n Ruota del destino SSR \"Realismo Paradossale\": Ascensione 0/1/2/3 e oltre, bonus del 20%/30%/40%/50%.\n Ruota del destino SR \"Pennello Assetato\": Ascensione 0/1/2/3 e oltre, bonus del 20%/30%/40%/50%.\n2. I \"bonus dell'evento\" di diversi Risvegliatori o Ruote del destino sono calcolati in modo cumulativo.\n3. Nello specifico, le ricompense per il primo completamento della Difficoltà Follia non saranno influenzate dai \"bonus dell'evento\".\n\n<Title:L'errante>\n1. Durante il periodo dell'evento, \"L'errante: Tela macabra\" può essere sbloccato gratuitamente.\n2. Al termine dell'evento, i progressi di esplorazione di \"L'errante: Tela macabra\" saranno mantenuti. Completare eventi di esplorazione non terminati durante l'evento conferirà comunque ricompense di esplorazione coerenti con quelle dell'evento. Se \"L'errante: Tela macabra\" non è stato sbloccato durante l'evento, potrà comunque essere sbloccato al termine consumando \"Punto di partenza della realtà\" *3.\n3. Indipendentemente dal fatto che avvenga durante l'evento o meno, dopo aver completato \"L'errante: Tela macabra\", potrai ottenere \"Posse: Tonalità del Vuoto\"."
   },
   Activity_96838_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_96839_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_97190_ActivityName = {
     Text = "Archivi di Necrovia"
@@ -5987,7 +6057,7 @@ Regole dell'evento:
 Nota: gli Archivi Premium attivati hanno effetto solo in questo evento degli Archivi.]]
   },
   Activity_97190_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_97297_ActivityName = {
     Text = "Regina delle Spine"
@@ -6005,7 +6075,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento degli Arc
     Text = "L'evento è terminato e attualmente è possibile partecipare solo a \"I Sette Giorni della Creazione\""
   },
   Activity_97672_ActivityTips = {
-    Text = "<Title:Panoramica dell'Evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute evento \"Incenso Calmante\", \"Incenso Scacciaincubi\" e \"Incenso Acchiappasogni\" attraverso la modalità a tempo limitato \"Settimana della Teofania\" e le \"Ricompense Obiettivi\". \"Incenso Calmante\", \"Incenso Scacciaincubi\" e \"Incenso Acchiappasogni\" possono essere utilizzati per acquistare oggetti nell'\"Alcova della Madre Divina\", tra cui la Ruota del destino SR esclusiva dell'evento \"Tossina dell'Anello Blu\", Nucleo di Lumen, Nucleo puro e altro ancora. \n2. Completando gli obiettivi dell'evento si otterrà anche l'avatar esclusivo \"In Nome della Chiave d'Argento: Murphy: Falsonata\"!\n\n<Title:Durata dell'Evento>\n1. Dal 24 novembre, ore 9:00 al 15 dicembre, ore 9:00 (GMT+8), tutte le modalità evento sono disponibili. \n2. Dal 15 dicembre, ore 9:00 al 22 dicembre, ore 9:00 (GMT+8), solo l'\"Alcova della Madre Divina\" e le Ricompense Obiettivi sono disponibili. \n\n<Title:Settimana della Teofania>\n1. La \"Settimana della Teofania\" comprende 7 fasi, con 1 fase che si sblocca automaticamente ogni giorno. \n2. Ogni sfida consumerà 120 punti di Menofina, e il completamento con successo garantirà valuta evento. \n3. Dopo aver completato una fase, verrà sbloccata la funzione \"Rievocazione\" per quella fase. Nota: l'uso della funzione \"Rievocazione\" non farà guadagnare Affinità. \n4. È possibile utilizzare l'assistenza degli Alumni per completare le fasi più facilmente. \n\n<Title:Carnevale Profano>\n Dopo l'inizio dell'evento, riceverai automaticamente 60 \"Incenso Calmante\" ogni ora, fino a un accumulo massimo di 25 ore. \n\n<Title:Alcova della Madre Divina>\n1. L'\"Alcova della Madre Divina\" dispone di tre negozi con i seguenti orari di apertura:\n\"Sogno di Delizia\": apre alle 9:00 del 24 novembre.\n\"Sogno della Nascita Divina\": apre alle 9:00 del 25 novembre.\n\"Incubo della Disperazione\": apre alle 9:00 del 26 novembre. \n2. Ogni offerta consumerà 750 \"Incenso Calmante\"/\"Incenso Scacciaincubi\"/\"Incenso Acchiappasogni\", concedendo casualmente cinque ricompense dall'alcova. \n3. Le ricompense di ciascuna alcova si dividono in \"Oggetti Speciali\" e \"Oggetti Comuni\". Durante il ripristino, è possibile riportare la quantità residua delle ricompense speciali al limite. Le regole specifiche sono: \n(1) Per i primi 2 ripristini: quando non rimangono \"Oggetti Speciali\", i Custodi possono scegliere di effettuare un ripristino, riportando le quantità residue sia degli \"Oggetti Speciali\" sia degli \"Oggetti Comuni\" al limite. Possono anche scegliere di continuare a offrire, ma quando non rimangono nemmeno \"Oggetti Comuni\", sarà necessario un ripristino per continuare a offrire. \n(2) Dal 3° ripristino in poi: il ripristino può essere effettuato solo quando non rimangono \"Oggetti Comuni\", riportando le quantità residue degli \"Oggetti Comuni\" al limite. Gli \"Oggetti Speciali\" non verranno più ripristinati. \n\n<Title:Bonus Evento>\n1. I Custodi in possesso di specifici Risvegliatori o Ruote del destino (non è necessario che siano schierati) possono ottenere bonus aggiuntivi alla raccolta di \"Incenso Calmante\", \"Incenso Scacciaincubi\" e \"Incenso Acchiappasogni\" nelle ricompense delle missioni della \"Settimana della Teofania\". I bonus specifici sono i seguenti:\nRisvegliatore \"Murphy: Falsonata\": Illuminare 0/1/2/3 e oltre, bonus 20%/30%/40%/50%.\nRuota del destino SSR \"Uteri Somnia\": Ascensione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%.\nRuota del destino SR \"Tossina dell'Anello Blu\": Ascensione 0/1/2/3 e oltre, bonus 20%/30%/40%/50%. \n2. I \"Bonus Evento\" di diversi Risvegliatori o Ruote del destino vengono calcolati cumulativamente. \n3. Da notare che le ricompense per il primo completamento delle sfide in Difficoltà Follia non saranno influenzate dai \"Bonus Evento\"."
+    Text = "<Title:Panoramica dell'evento>\n1. Durante l'evento, i Custodi possono raccogliere le valute dell'evento \"Incenso Lenitivo\", \"Incenso Calmante\" e \"Incenso Onirico\" attraverso la modalità a tempo limitato \"Settimana della Teofania\" e le \"Ricompense obiettivi\". \"Incenso Lenitivo\", \"Incenso Calmante\" e \"Incenso Onirico\" possono essere utilizzati per acquistare oggetti nella \"Camera Sacra\", tra cui l'esclusiva Ruota del destino SR dell'evento \"Tossina degli Anelli Blu\", Nucleo Luminoso, Nucleo puro e altro ancora.\n2. Completare gli obiettivi dell'evento durante l'evento conferirà anche l'avatar esclusivo dell'evento \"Con la Chiave d'Argento: Murphy: Falsonata\"!\n\n<Title:Durata dell'evento>\n1. Dal 24 novembre alle 9:00 al 15 dicembre alle 9:00 (GMT+8), tutte le modalità dell'evento sono disponibili.\n2. Dal 15 dicembre alle 9:00 al 22 dicembre alle 9:00 (GMT+8), sono disponibili solo la \"Camera Sacra\" e le Ricompense obiettivi.\n\n<Title:Settimana della Teofania>\n1. \"Settimana della Teofania\" include 7 livelli, con 1 livello che si apre automaticamente ogni giorno.\n2. Ogni sfida consumerà 120 punti di Menofina e le sfide completate con successo faranno guadagnare valuta dell'evento.\n3. Dopo aver superato un livello, la funzione \"Ricostituzione\" per quel livello sarà sbloccata. Nota: l'utilizzo della funzione \"Ricostituzione\" non farà guadagnare Affinità.\n4. Puoi usare il supporto degli Alumni per aiutarti a superare i livelli più facilmente.\n\n<Title:Carnevale profano>\n Dopo l'inizio dell'evento, riceverai automaticamente 60 \"Incenso Lenitivo\" ogni ora, fino a un accumulo massimo di 25 ore.\n\n<Title:Camera Sacra>\n1. La \"Camera Sacra\" dispone di tre negozi con i seguenti orari di apertura:\n\"Sogno di Delizia\": apre alle 9:00 del 24 novembre.\n\"Sogno della Nascita Divina\": apre alle 9:00 del 25 novembre.\n\"Incubo della Disperazione\": apre alle 9:00 del 26 novembre.\n2. Ogni offerta consumerà 750 \"Incenso Lenitivo\"/\"Incenso Calmante\"/\"Incenso Onirico\", assegnando casualmente cinque ricompense oggetto dalla camera.\n3. Le ricompense oggetto di ciascuna camera sono suddivise in \"Oggetti Speciali\" e \"Oggetti comuni\". Al momento del ripristino, puoi ripristinare la quantità rimanente delle ricompense degli oggetti speciali al limite massimo. Le regole specifiche sono:\n(1) Per i primi 2 ripristini: quando non rimangono più \"Oggetti Speciali\", i Custodi possono scegliere di ripristinare, reimpostando le quantità rimanenti sia degli \"Oggetti Speciali\" che degli \"Oggetti comuni\" al limite massimo. Possono anche scegliere di continuare a offrire, ma quando non ci sono più \"Oggetti comuni\", è necessario un ripristino per continuare a offrire.\n(2) A partire dal 3° ripristino in poi: un ripristino può essere effettuato solo quando non rimangono più \"Oggetti comuni\", il che riporterà le quantità rimanenti di \"Oggetti comuni\" al limite massimo. Gli \"Oggetti Speciali\" non verranno più ripristinati.\n\n<Title:Bonus evento>\n1. I Custodi in possesso di specifici Risvegliatori o Ruote del destino (non è necessario schierarli) possono ottenere bonus di ottenimento aggiuntivi per \"Incenso Lenitivo\", \"Incenso Calmante\" e \"Incenso Onirico\" nelle ricompense delle missioni di livello di \"Settimana della Teofania\". I bonus specifici sono i seguenti:\nRisvegliatore \"Murphy: Falsonata\": Illuminare 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%.\nRuota del destino SSR \"Uteri Somnia\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%.\nRuota del destino SR \"Tossina degli Anelli Blu\": Ascensione 0/1/2/3 e superiore, bonus del 20%/30%/40%/50%.\n2. I \"Bonus evento\" di diversi Risvegliatori o Ruote del destino sono calcolati cumulativamente.\n3. In particolare, le ricompense di primo completamento per le sfide a Difficoltà Follia non saranno influenzate dai \"Bonus evento\"."
   },
   Activity_97672_BannerText = {
     Text = "Evento a tempo limitato ora disponibile!"
@@ -6026,7 +6096,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento degli Arc
     Text = "Evento a tempo limitato ora disponibile!"
   },
   Activity_97854_ActivityName = {
-    Text = "Sblocco gratuito missione secondaria"
+    Text = "Sblocco Gratuito Sottomissioni"
   },
   Activity_97950_ActivityName = {
     Text = "Archivi delle vacanze"
@@ -6038,13 +6108,13 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento degli Arc
     Text = "Regole dell'evento:\n1. Dopo che il Custode ha completato le missioni d'archivio designate, può ottenere ricompense negli \"Archivi delle vacanze\".\n2. Dopo aver sbloccato gli \"Archivi Premium\", è possibile ottenere ricompense aggiuntive al completamento delle missioni.\n3. Dopo aver sbloccato gli \"Archivi Premium\", è possibile ricevere un bonus del 100% aggiuntivo di \"Conchiglia marina\" nelle ricompense delle missioni della fase \"Novità sotto il Sole\" (inclusa la rievocazione).\n4. Da notare che le ricompense per il primo completamento a difficoltà Follia non saranno influenzate dal \"Bonus evento\".\n5. L'acquisto di questi \"Archivi Premium\" è a tempo limitato; non sarà più disponibile dopo la scadenza. I Custodi sono invitati a considerare l'acquisto entro il 20 ottobre alle 9:00.\n4. Nota bene: gli \"Archivi Premium\" sbloccati in questo evento sono validi solo durante questo evento."
   },
   Activity_97950_BannerText = {
-    Text = "Archivio Speciale Disponibile!"
+    Text = "Archivi Speciali a Tempo Limitato!"
   },
   Activity_97995_ActivityName = {
     Text = "Il Richiamo della Grande Zucca"
   },
   Activity_97995_ActivityTips = {
-    Text = "<Title:Introduzione>\nLuci di candela inquietanti, un vivace banchetto notturno, la piccola strega a caccia di dolcetti fa la sua grande entrata circondata da fantasmi!\n\"Mani in alto! Voglio tutte le vostre caramelle mou, il cioccolato, le caramelle al latte, le gommose alla frutta... Anzi, consegnatemi ogni singola caramella!\"\n\"Dite che lo zucchero filato è troppo disordinato da impacchettare? Uffa, datemelo! Lo mangio subito.\"\n\n<Title:Regole dell'Evento>\n1. Durante l'evento, partecipa alla Lotteria Skin con le \"Caramella di zucca bizzarra\" per ottenere il nuovissimo costume a 4 stelle di Murphy, \"Furto di Caramelle\"!\n2. La prima estrazione è gratuita! Ogni acquisto di \"Caramella di zucca bizzarra\" richiede \"Essenza di Silver Core\" ×60, e dalla 2ª alla 10ª estrazione sono necessarie rispettivamente \"Caramella di zucca bizzarra\" ×1/2/2/3/5/5/5/5/5.\n3. Dalla 5ª estrazione in poi, c'è la possibilità di ottenere la Skin Risvegliatore a 4 stelle. La Skin è garantita entro 10 estrazioni.\n4. Al termine dell'evento, le \"Caramella di zucca bizzarra\" rimanenti verranno raccolte tramite posta e rimborsate al prezzo originale in Essenza di Silver Core."
+    Text = "<Title:Panoramica>\nL’inquietante luce delle candele, un vivace banchetto notturno: la piccola strega a caccia di dolci fa il suo grandioso ingresso circondata dai fantasmi!\n«Mani in alto! Voglio tutte le vostre caramelle mou, il cioccolato, le caramelle al latte, le gelatine alla frutta... Anzi, dammi tutte le caramelle che hai!»\n«Dici che lo zucchero filato è troppo appiccicoso da incartare? Ugh, dammelo e basta! Lo mangerò subito.»\n\n<Title:Regole dell’evento>\n1. Durante l’evento, partecipa alla Lotteria Skin usando le «Caramelle di Zucca Spettrale» per ottenere il nuovo costume a 4 stelle di Murphy, «Ladro di Caramelle»!\n2. La prima estrazione è gratuita! Ogni acquisto di «Caramelle di Zucca Spettrale» richiede «Argento primordiale» ×60. Dalla 2ª alla 10ª estrazione servono rispettivamente ×1/2/2/3/5/5/5/5/5 «Caramelle di Zucca Spettrale».\n3. Dalla 5ª estrazione in poi c’è la possibilità di ottenere una Skin Risvegliato a 4 stelle. La Skin è garantita entro 10 estrazioni.\n4. Al termine dell’evento, le «Caramelle di Zucca Spettrale» rimanenti verranno ritirate tramite posta e rimborsate al prezzo originale in Argento primordiale."
   },
   Activity_97995_BannerText = {
     Text = "Lotteria skin a tempo limitato ora disponibile!"
@@ -6071,7 +6141,7 @@ Nota: gli Archivi Premium attivati hanno effetto solo in questo evento degli Arc
     Text = "<Title:Introduzione>\nQuesta è una poesia dedicata a te, sugli ideali, sulla fede e sul tempo trascorso insieme. Che il cuore sincero non smetta mai di battere e che la Chiave d'argento guidi il nostro cammino.\n\n<Title:Regole dell'evento>\nDurante l'evento, i Custodi possono accedere ogni giorno per ottenere la Ruota del destino SSR commemorativa in edizione limitata \"Ci rivedremo\", fino a 16 copie. \nLe ricompense verranno sbloccate in sequenza in base agli accessi cumulativi dei Custodi, e le ricompense giornaliere si aggiorneranno alle 9:00 (GMT+8)."
   },
   Activity_99296_BannerText = {
-    Text = "AdM SSR in edizione limitata gratuita"
+    Text = "RdD SSR in edizione limitata gratis"
   }
 })
 return Text_Activity

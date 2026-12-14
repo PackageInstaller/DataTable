@@ -15,8 +15,7 @@ function CardRemoveViewPanel:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Remove, System.fn(self, self.OnClickRemove), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Event_DeleteCard_String_3"
+    return LT.Text("Event_DeleteCard_String_3")
   end)
   if self.tid then
     self.tips.value = CardDataUtils.GetCardKeywordTips(self.tid)

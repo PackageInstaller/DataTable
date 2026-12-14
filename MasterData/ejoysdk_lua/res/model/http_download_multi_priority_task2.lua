@@ -41,8 +41,7 @@ function M:_init(_task_id, _file_list, _file_ext, _opts, params, _model_instance
       local _caller = _origin_task[key]
       if type(_caller) == "function" then
         return function(_, ...)
-          do return _caller, _origin_task, ... end
-          return _caller, _origin_task, ...
+          return _caller(_origin_task, ...)
         end
       else
         return _caller

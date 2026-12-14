@@ -42,8 +42,7 @@ function AwakerBreakthroughStars:BindStarRed(binder, awakerTid)
         if not awaker then
           return false
         end
-        do return AwakerRedUtils.GetBreakthroughPreviewRed, awaker end
-        return AwakerRedUtils.GetBreakthroughPreviewRed, awaker, star
+        return AwakerRedUtils.GetBreakthroughPreviewRed(awaker, star)
       end))
     end
   end

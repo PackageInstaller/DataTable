@@ -29,8 +29,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "কলোসিয়াম বলিবেদি"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "ভ্রাম্যমাণ বণিকের ব্যাকপ্যাক"
+  },
+  ShopType_152467_ShopName = {
     Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  ShopType_153909_ShopName = {
+    Text = "কলোসিয়াম বলিবেদি"
   },
   ShopType_18651_ShopName = {
     Text = "ডি-জুয়েল"
@@ -52,7 +58,7 @@ local Text_ShopType = readonly({
     Text = "কারিকুলাম অনার"
   },
   ShopType_18658_ShopName = {
-    Text = "চন্দ্রপর্ব প্রহর"
+    Text = "চন্দ্রকলা প্রহর"
   },
   ShopType_18659_ShopName = {
     Text = "গোলাপ স্ক্রিপ"
@@ -64,7 +70,7 @@ local Text_ShopType = readonly({
     Text = "ব্যাজ"
   },
   ShopType_34757_ShopName = {
-    Text = "গূঢ় কোডেক্সের এম্পোরিয়াম"
+    Text = "গুপ্ত পাণ্ডুলিপি বিপণি"
   },
   ShopType_38813_ShopName = {
     Text = "ওয়ান্ডার সংগ্রহ ভাণ্ডার"
@@ -79,7 +85,7 @@ local Text_ShopType = readonly({
     Text = "ব্যক্তিত্ব বিশ্লেষণ β"
   },
   ShopType_51137_ShopName = {
-    Text = "গূঢ় কোডেক্সের এম্পোরিয়াম"
+    Text = "গুপ্ত পাণ্ডুলিপি বিপণি"
   },
   ShopType_53731_ShopName = {
     Text = "ব্যাক-টু-স্কুল দোকান"

@@ -36,7 +36,7 @@ function PopupRewardComp:PopupReward()
       table.remove(self.rewardsList, 1)
       return
     end
-    if skinRewards then
+    if skinRewards and #skinRewards > 0 then
       local shown = popTipsMgr:ShowSkinReward(skinRewards)
       if not shown then
         Logger.Warn("PopupRewardComp:PopupReward skin not shown, drain remainder. pending:", #self.rewardsList)
@@ -155,14 +155,23 @@ function PopupRewardComp:FilterOutTutorialRead(datas)
 end
 
 function PopupRewardComp:TakeOutSkinItem(datas)
+  local ret = {}
+  local overflow
   for i = #datas, 1, -1 do
     local reward = datas[i]
     local itemCfg = ItemDataUtils.GetItemConfig(reward.tid)
     if itemCfg.Type == cd.ItemType.SkinItem then
+      table.insert(ret, reward)
       table.remove(datas, i)
-      return {reward}
+    end
+    if reward.reason == cd.ItemReason.Turntable and reward.overflow then
+      overflow = reward
     end
   end
+  if #ret > 0 and overflow then
+    table.insert(ret, overflow)
+  end
+  return ret
 end
 
 function PopupRewardComp:SetForbidShowRewardTime(time)

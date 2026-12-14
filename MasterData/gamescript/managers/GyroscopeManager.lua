@@ -1,4 +1,3 @@
-local CsTexture2D = typeof(CS.UnityEngine.Texture2D)
 local Vector3_One = CS.UnityEngine.Vector3.one
 local Vector3_NewBG = CS.UnityEngine.Vector3(0.89, 0.89, 1)
 local GyroscopeManager, Super = System.NewClass("GyroscopeManager", Manager)
@@ -115,8 +114,6 @@ function GyroscopeManager:ShowBg(isUseTween)
   if self.bgComp then
     self.bgComp:SetActive(true)
     self:StopMeshTween()
-    if isUseTween then
-    end
   end
 end
 
@@ -224,7 +221,7 @@ local url2GyroscopeSettingMap = {
     354,
     0.1
   },
-  [Urls.MainCopyChapterPanel] = {
+  [Urls.CopyChapterView] = {
     3,
     357,
     0.118,
@@ -236,8 +233,7 @@ local url2GyroscopeSettingMap = {
 
 function GyroscopeManager:GetGyroscopeSettingByUrl(url)
   if url2GyroscopeSettingMap[url] then
-    do return table.unpack end
-    return table.unpack, url2GyroscopeSettingMap[url]
+    return table.unpack(url2GyroscopeSettingMap[url])
   end
   return nil
 end

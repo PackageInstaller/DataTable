@@ -43,8 +43,7 @@ function AGST.logout()
 end
 
 function AGST.merge_info(info, pinfo)
-  do return AGST.merge_helper, info end
-  return AGST.merge_helper, info, pinfo
+  return AGST.merge_helper(info, pinfo)
 end
 
 function AGST.simple_token()

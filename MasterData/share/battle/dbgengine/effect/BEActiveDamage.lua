@@ -18,8 +18,7 @@ function BEActiveDamage:GetDamageSubTypeValue(params)
   else
     damageSubType = params and #params >= 3 and params[3] or 0
   end
-  do return self.GetDamageSubType, self end
-  return self.GetDamageSubType, self, damageSubType
+  return self:GetDamageSubType(damageSubType)
 end
 
 function BEActiveDamage:DoEffect()
@@ -28,7 +27,11 @@ function BEActiveDamage:DoEffect()
   if not targets then
     return false
   end
-  self.totalEffectTimes = math.ceil(self.params[2] or 1)
+  local baseDamageTimes = self.params[2]
+  if not baseDamageTimes or baseDamageTimes <= 0 then
+    baseDamageTimes = 1
+  end
+  self.totalEffectTimes = math.ceil(baseDamageTimes)
   self.isAddState = self.fixArg == "State"
   self.damageSubType = self:GetDamageSubTypeValue(self.params)
   self.paraPlus = self.params[4]
@@ -62,8 +65,7 @@ function BEActiveDamage:DoEffect()
   self.totalEffectTimes = math.ceil(self.totalEffectTimes * (1 + timesPer))
   self.totalEffectTimes = math.max(1, self.totalEffectTimes)
   self.leftEffectTimes = self.totalEffectTimes
-  do return self.DoMultiEffect end
-  return self.DoMultiEffect, self, self.totalEffectTimes
+  return self:DoMultiEffect()
 end
 
 function BEActiveDamage:__DoMultiEffect()

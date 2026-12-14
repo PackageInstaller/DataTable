@@ -24,7 +24,7 @@ local Text_ItemTag = readonly({
     Text = "공명 활성화 재료"
   },
   ItemTag_18663_Name = {
-    Text = "기간 한정 깨어남 아이템"
+    Text = "기간 한정 각성 아이템"
   },
   ItemTag_18664_Name = {
     Text = "고급 교환 재화"
@@ -34,7 +34,7 @@ local Text_ItemTag = readonly({
   },
   ItemTag_18666_Name = {Text = "명륜"},
   ItemTag_18667_Name = {
-    Text = "깨어남 아이템"
+    Text = "각성 아이템"
   },
   ItemTag_18668_Name = {Text = "드롭"},
   ItemTag_18669_Name = {
@@ -47,9 +47,7 @@ local Text_ItemTag = readonly({
   ItemTag_18672_Name = {
     Text = "수호자 경험치"
   },
-  ItemTag_18673_Name = {
-    Text = "깨어남체"
-  },
+  ItemTag_18673_Name = {Text = "각성체"},
   ItemTag_18674_Name = {Text = "소모품"},
   ItemTag_18675_Name = {
     Text = "중첩 재료"
@@ -61,7 +59,7 @@ local Text_ItemTag = readonly({
     Text = "스킬 재료"
   },
   ItemTag_18678_Name = {
-    Text = "깨어남체 육성"
+    Text = "각성체 육성"
   },
   ItemTag_18679_Name = {
     Text = "비밀 계약 상자"
@@ -73,7 +71,7 @@ local Text_ItemTag = readonly({
     Text = "승격 재료"
   },
   ItemTag_18683_Name = {
-    Text = "깨어남체 레벨 재료"
+    Text = "각성체 레벨 재료"
   },
   ItemTag_18684_Name = {
     Text = "비밀 계약"

@@ -62,8 +62,7 @@ function BattleAwakerSkillPanel:OnBind(binder)
     awakerData = self.battleAwakerInfo:GetAwakerDataModel()
   }
   binder:BindToText(self.ui.Text_Tips, function()
-    do return self._GetUltiSkillDesc end
-    return self._GetUltiSkillDesc, self
+    return self:_GetUltiSkillDesc()
   end, nil, nil, extraParam)
   binder:BindToRaw(function(_, v, _)
     self.ui.Group_Keyword:SetActive(v)
@@ -75,8 +74,7 @@ function BattleAwakerSkillPanel:OnBind(binder)
     self.groupKeyWordShowed.value = false
   end)
   binder:BindToText(self.ui.Text_Name, function()
-    do return self._GetSkillName end
-    return self._GetSkillName, self
+    return self:_GetSkillName()
   end)
   self.binder:BindComponent(CommonKeyWordDescGroup(self.ui.Group_Keyword, {
     self.battleAwakerInfo:GetUltiSkillDesc()
@@ -88,14 +86,12 @@ function BattleAwakerSkillPanel:OnBind(binder)
     self.ui.Btn_Confirm:SetActive(nil == coolingText)
     binder:SetText(self.ui.Text_C_Cooling, coolingText or "")
   end, function()
-    do return self.GetCoolingText end
-    return self.GetCoolingText, self
+    return self:GetCoolingText()
   end, false)
   binder:BindToImage(self.ui.Icon_Awaker, function()
     local roleCfg = self:GetAwakerCfg()
     local curSkin = self.battleAwakerInfo:GetCurSkin()
-    do return AwakerDataUtils.GetLittleIcon, roleCfg.ID, nil end
-    return AwakerDataUtils.GetLittleIcon, roleCfg.ID, nil, curSkin
+    return AwakerDataUtils.GetLittleIcon(roleCfg.ID, nil, curSkin)
   end)
   binder:BindToText(self.ui.Text_Role, function()
     local roleCfg = self:GetAwakerCfg()
@@ -120,18 +116,15 @@ function BattleAwakerSkillPanel:_CalCanUseEnergy()
   ulti_energy_max_per = awakerDataModel:GetProperty(bc.BattleProperty.ulti_energy_max_per) or 0
   local energyNormalUltlSkillMax = Mathf.CeilToInt(ulti_energy_max * (1 + ulti_energy_cost_per / 100)) + ulti_energy_cost_flat
   local needEnergySuperUtlSkillMax = energyNormalUltlSkillMax * (1 + ulti_energy_max_per / 100)
-  do return math.min, math.floor(energyNormalUltlSkillMax), math.floor(needEnergySuperUtlSkillMax) end
-  return math.min, math.floor(energyNormalUltlSkillMax), math.floor(needEnergySuperUtlSkillMax)
+  return math.min(math.floor(energyNormalUltlSkillMax), math.floor(needEnergySuperUtlSkillMax))
 end
 
 function BattleAwakerSkillPanel:_GetSkillName()
-  do return self.battleAwakerInfo.GetUltiSkillName end
-  return self.battleAwakerInfo.GetUltiSkillName, self.battleAwakerInfo
+  return self.battleAwakerInfo:GetUltiSkillName()
 end
 
 function BattleAwakerSkillPanel:_GetUltiSkillDesc()
-  do return self.battleAwakerInfo.GetUltiSkillDesc end
-  return self.battleAwakerInfo.GetUltiSkillDesc, self.battleAwakerInfo
+  return self.battleAwakerInfo:GetUltiSkillDesc()
 end
 
 function BattleAwakerSkillPanel:OnUnbind()
@@ -147,19 +140,16 @@ end
 
 function BattleAwakerSkillPanel:GetCoolingText()
   if bg.battleDataCenter:IsOpModeInspect() then
-    do return LT.Text end
-    return LT.Text, DT.TipsType[10616].Desc, 10616, nil, nil, nil
+    return LT.Text(DT.TipsType[10616].Desc)
   end
   local awakerDataModel = self.battleAwakerInfo:GetAwakerDataModel()
   local timesLimit = awakerDataModel:GetProperty(bc.BattleProperty.bout_ulti_times)
   local curTimes = awakerDataModel.boutSkillTimes or 0
   if timesLimit <= curTimes then
-    do return LT.Text end
-    return LT.Text, DT.TipsType[10615].Desc, 10615
+    return LT.Text(DT.TipsType[10615].Desc)
   end
   if awakerDataModel:IsUltiSkillSeal() then
-    do return LT.Text end
-    return LT.Text, DT.TipsType[10617].Desc, 10617
+    return LT.Text(DT.TipsType[10617].Desc)
   end
 end
 

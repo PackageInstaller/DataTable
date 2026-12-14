@@ -60,8 +60,7 @@ local KS_VENDERS_KEY = "VENDERS"
 local function get_vendors_stored()
   local v = E.KeyStore.get(KS_VENDERS_KEY)
   if v then
-    do return E.Utils.split_string, v end
-    return E.Utils.split_string, v, ":"
+    return E.Utils.split_string(v, ":")
   end
 end
 
@@ -716,8 +715,7 @@ local function server_list_detail_sort(server_list, groups)
     local s1_score = mark_score(s1.marks)
     local s2_score = mark_score(s2.marks)
     if s1_score == s2_score and type(strategy_chain[index + 1]) == "function" then
-      do return strategy_chain[index + 1], s1, s2, is_asc end
-      return strategy_chain[index + 1], s1, s2, is_asc, index + 1
+      return strategy_chain[index + 1](s1, s2, is_asc, index + 1)
     end
     if is_asc then
       return s1_score < s2_score
@@ -743,20 +741,16 @@ local function server_list_detail_sort(server_list, groups)
   
   local SERVER_SORT_STRATEGY = {
     server_mark_sorter_asc = function(s1, s2, index)
-      do return sort_mark, s1, s2, true end
-      return sort_mark, s1, s2, true, index
+      return sort_mark(s1, s2, true, index)
     end,
     server_mark_sorter_desc = function(s1, s2, index)
-      do return sort_mark, s1, s2, false end
-      return sort_mark, s1, s2, false, index
+      return sort_mark(s1, s2, false, index)
     end,
     server_id_sorter_asc = function(s1, s2, index)
-      do return sort_server_id, s1, s2, true end
-      return sort_server_id, s1, s2, true, index
+      return sort_server_id(s1, s2, true, index)
     end,
     server_id_sorter_desc = function(s1, s2, index)
-      do return sort_server_id, s1, s2, false end
-      return sort_server_id, s1, s2, false, index
+      return sort_server_id(s1, s2, false, index)
     end
   }
   local sort_groups = {}

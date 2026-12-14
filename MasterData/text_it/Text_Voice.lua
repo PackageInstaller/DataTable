@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Voice = readonly({
   Voice_100335_AwakerVoiceContent = {
-    Text = "Custode, quando potrò tornare al cimitero dei Mythag? Le grandi anime sepolte là devono darmi grandi ispirazioni! Non preoccuparti, prometto che non dissotterrerò quei cadaveri per esaminarli da vicino un'altra volta..."
+    Text = "Custode, quando potrò tornare al cimitero di Mythag? Le grandi anime sepolte laggiù mi daranno sicuramente delle ottime idee! Non preoccuparti, prometto che non riesumerò più quei cadaveri per guardarli più da vicino..."
   },
   Voice_100335_AwakerVoiceTitle = {
     Text = "Dialogo: A proposito dei Modelli"
@@ -132,7 +132,7 @@ local Text_Voice = readonly({
     Text = "Esatto, perfetto! Una vittoria dipinta nel sangue! Che composizione brillante!"
   },
   Voice_100354_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_100355_AwakerVoiceContent = {Text = "Ugh..."},
   Voice_100355_AwakerVoiceTitle = {
@@ -220,7 +220,7 @@ local Text_Voice = readonly({
   Voice_100367_AwakerVoiceTitle = {
     Text = "Chiacchiere: Tocco"
   },
-  Voice_100368_AwakerVoiceContent = {Text = "Attento!"},
+  Voice_100368_AwakerVoiceContent = {Text = "Attenta!"},
   Voice_100368_AwakerVoiceTitle = {Text = "Difesa: I"},
   Voice_100369_AwakerVoiceContent = {
     Text = "La vera essenza dell'arte risiede nella Follia...!"
@@ -525,7 +525,7 @@ local Text_Voice = readonly({
     Text = "La Grande Strega trionferà! Il grande dio delle caramelle mi protegge, e io, a mia volta, proteggo tutte le caramelle! AHAHAHA!"
   },
   Voice_117828_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_117829_AwakerVoiceContent = {
     Text = "La Resistenza è inutile."
@@ -772,7 +772,7 @@ local Text_Voice = readonly({
     Text = "Tutto qui? Stavo appena iniziando a divertirmi! Avanti, chi è il prossimo da fare a pezzi?"
   },
   Voice_123793_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_123794_AwakerVoiceContent = {Text = "(Gemito)"},
   Voice_123794_AwakerVoiceTitle = {
@@ -893,7 +893,7 @@ local Text_Voice = readonly({
     Text = "Chiedi perché i Loro crani siano così vacui? Hmm, forse è semplicemente la Loro natura."
   },
   Voice_126948_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_126949_AwakerVoiceContent = {
     Text = "Non soffrite Furia alcuna, non conoscete Risentimento, poiché Tutto è Nullità."
@@ -907,7 +907,9 @@ local Text_Voice = readonly({
   Voice_126950_AwakerVoiceTitle = {
     Text = "Potenziamento: II"
   },
-  Voice_126951_AwakerVoiceContent = {Text = "Oops!"},
+  Voice_126951_AwakerVoiceContent = {
+    Text = "<Italic:Aiyah!>"
+  },
   Voice_126951_AwakerVoiceTitle = {
     Text = "Colpo Subito: III"
   },
@@ -959,7 +961,7 @@ local Text_Voice = readonly({
   Voice_126958_UnlockDesc = {
     Text = "Si sblocca al Livello di Illuminazione 11"
   },
-  Voice_126959_AwakerVoiceContent = {Text = "Certo."},
+  Voice_126959_AwakerVoiceContent = {Text = "Sì!"},
   Voice_126959_AwakerVoiceTitle = {
     Text = "Colpo Subito: II"
   },
@@ -969,7 +971,9 @@ local Text_Voice = readonly({
   Voice_126960_AwakerVoiceTitle = {
     Text = "Chiacchiere: L'Ordine della Grazia Crescente"
   },
-  Voice_126961_AwakerVoiceContent = {Text = "Oops!"},
+  Voice_126961_AwakerVoiceContent = {
+    Text = "<Italic:Aiyah!>"
+  },
   Voice_126961_AwakerVoiceTitle = {
     Text = "Colpo Subito: I"
   },
@@ -1086,7 +1090,7 @@ Silenzio. Non guardare dietro di me. Non badare alla carezza invisibile. Guarda 
     Text = "Frena la tua impudenza."
   },
   Voice_126979_AwakerVoiceTitle = {Text = "Difesa: I"},
-  Voice_126980_AwakerVoiceContent = {Text = "Certo."},
+  Voice_126980_AwakerVoiceContent = {Text = "Sì!"},
   Voice_126980_AwakerVoiceTitle = {
     Text = "Colpo Subito: IV"
   },
@@ -1210,7 +1214,7 @@ Silenzio. Non guardare dietro di me. Non badare alla carezza invisibile. Guarda 
   },
   Voice_129660_AwakerVoiceContent = {Text = "Evviva!"},
   Voice_129660_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_129661_AwakerVoiceContent = {
     Text = "Caccia! Cattivi! Rompere! Vortice, colpirli, rompere!"
@@ -1285,7 +1289,7 @@ Silenzio. Non guardare dietro di me. Non badare alla carezza invisibile. Guarda 
   Voice_129673_AwakerVoiceTitle = {
     Text = "Abilità Speciale: I"
   },
-  Voice_129674_AwakerVoiceContent = {Text = "Evviva!"},
+  Voice_129674_AwakerVoiceContent = {Text = "Vai, vai!"},
   Voice_129674_AwakerVoiceTitle = {
     Text = "Indagine avviata"
   },
@@ -1293,7 +1297,9 @@ Silenzio. Non guardare dietro di me. Non badare alla carezza invisibile. Guarda 
     Text = "Whoosh whoosh~"
   },
   Voice_129675_AwakerVoiceTitle = {Text = "Difesa: I"},
-  Voice_129676_AwakerVoiceContent = {Text = "Lotta!"},
+  Voice_129676_AwakerVoiceContent = {
+    Text = "COMBATTI! ME!"
+  },
   Voice_129676_AwakerVoiceTitle = {
     Text = "Chat: A proposito di Golia"
   },
@@ -1426,7 +1432,7 @@ Silenzio. Non guardare dietro di me. Non badare alla carezza invisibile. Guarda 
     Text = "Io! Vortice! Yahoo!"
   },
   Voice_129695_AwakerVoiceTitle = {Text = "Risveglio"},
-  Voice_130511_AwakerVoiceContent = {Text = "Phew—"},
+  Voice_130511_AwakerVoiceContent = {Text = "WHOOSH—"},
   Voice_130511_AwakerVoiceTitle = {
     Text = "Abilità: II"
   },
@@ -1454,7 +1460,7 @@ Silenzio. Non guardare dietro di me. Non badare alla carezza invisibile. Guarda 
   Voice_133723_AwakerVoiceTitle = {
     Text = "Abilità: II"
   },
-  Voice_133724_AwakerVoiceContent = {Text = "Hm?"},
+  Voice_133724_AwakerVoiceContent = {Text = "Sì?"},
   Voice_133724_AwakerVoiceTitle = {
     Text = "Colpo Subito: IV"
   },
@@ -1562,7 +1568,7 @@ Silenzio. Non guardare dietro di me. Non badare alla carezza invisibile. Guarda 
     Text = "Un'altra storia, splendidamente compiuta, volge al termine."
   },
   Voice_133738_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_133739_AwakerVoiceContent = {
     Text = "L'ho vista infine nella sua interezza. L'infinita rete del fato."
@@ -1803,7 +1809,7 @@ Silenzio. Non guardare dietro di me. Non badare alla carezza invisibile. Guarda 
     Text = "Vuoi giocare con Saya?"
   },
   Voice_139875_AwakerVoiceTitle = {Text = "Colpo: II"},
-  Voice_139876_AwakerVoiceContent = {Text = "SQUEAK!"},
+  Voice_139876_AwakerVoiceContent = {Text = "SQUIIIT!"},
   Voice_139876_AwakerVoiceTitle = {
     Text = "Colpo Subito: I"
   },
@@ -1840,7 +1846,7 @@ Silenzio. Non guardare dietro di me. Non badare alla carezza invisibile. Guarda 
     Text = "Bel lavoro! Hai trovato qualcosa di buono?"
   },
   Voice_139883_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_139884_AwakerVoiceContent = {
     Text = "Dopo tutti i miei esperimenti, ora capisco molto di più. La \"spiritualità\" che ogni Risvegliatore porta con sé—sono tutte completamente diverse. E sembra che la spiritualità del mio Nucleo d'Argento sia... \"amore.\""
@@ -2026,7 +2032,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
   Voice_141964_AwakerVoiceTitle = {
     Text = "Abilità Speciale: III"
   },
-  Voice_141965_AwakerVoiceContent = {Text = "Certo."},
+  Voice_141965_AwakerVoiceContent = {Text = "Sì!"},
   Voice_141965_AwakerVoiceTitle = {
     Text = "Colpo·Cinque"
   },
@@ -2139,7 +2145,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Non avreste dovuto essere così stupidi da osare sfidare la mia maestà."
   },
   Voice_143519_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_143520_AwakerVoiceContent = {
     Text = "Troppo debole."
@@ -2237,7 +2243,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
   Voice_143533_AwakerVoiceTitle = {
     Text = "Esaltazione"
   },
-  Voice_143534_AwakerVoiceContent = {Text = "Hmph!"},
+  Voice_143534_AwakerVoiceContent = {Text = "Eh!"},
   Voice_143534_AwakerVoiceTitle = {Text = "Colpo"},
   Voice_143535_AwakerVoiceContent = {
     Text = "Molto astuto, piccolo, i Credenti dei Mostri stranieri sono sempre così stupidi da gettare i cadaveri in Mare Profondo — quello non conta come Dono, vero?"
@@ -2279,7 +2285,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Hmph, un piccolo Mostro che si mescola con i Mostri stranieri.\nC'è persino qualche stupido che mi mette sullo stesso altare con lui — un vero insulto!"
   },
   Voice_143554_AwakerVoiceTitle = {
-    Text = "Chiacchiere: Su Tulu"
+    Text = "Chat: riguardo a Tulu"
   },
   Voice_143554_UnlockDesc = {
     Text = "Si sblocca dopo aver ottenuto il Risvegliato \"Tulu\""
@@ -2288,7 +2294,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Il nemico del mio nemico è mio amico. Se ne avessi l'occasione, non mi dispiacerebbe concludere un buon affare strappando il giocattolo preferito al mio acerrimo rivale."
   },
   Voice_143555_AwakerVoiceTitle = {
-    Text = "Chat: A proposito di Ryker"
+    Text = "Chat: riguardo a Ryker"
   },
   Voice_143555_UnlockDesc = {
     Text = "Si sblocca dopo aver ottenuto il Risvegliato \"Ryker\""
@@ -2396,7 +2402,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Sprecare un Potere immenso, imprigionare il proprio talento in un lungo sogno per paura, senso di colpa e stanchezza. Che peccato."
   },
   Voice_146175_AwakerVoiceTitle = {
-    Text = "Chiacchiere: Su Tulu"
+    Text = "Chat: riguardo a Tulu"
   },
   Voice_146175_UnlockDesc = {
     Text = "Si sblocca dopo aver ottenuto il Risvegliato \"Tulu\""
@@ -2405,7 +2411,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Non vale nemmeno il mio tempo."
   },
   Voice_146176_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_146177_AwakerVoiceContent = {
     Text = "I sigilli si allentano un poco… Il potere dalle profondità dell'universo sta erompendo. Non lo sentivo da ere…"
@@ -2477,11 +2483,11 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
   Voice_146186_UnlockDesc = {
     Text = "Si sblocca al Livello di Illuminazione 2"
   },
-  Voice_146187_AwakerVoiceContent = {Text = "Hm?"},
+  Voice_146187_AwakerVoiceContent = {Text = "Sì?"},
   Voice_146187_AwakerVoiceTitle = {
     Text = "Colpo Subito: II"
   },
-  Voice_146188_AwakerVoiceContent = {Text = "Hm?"},
+  Voice_146188_AwakerVoiceContent = {Text = "Sì?"},
   Voice_146188_AwakerVoiceTitle = {
     Text = "Colpo Subito: III"
   },
@@ -2669,7 +2675,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Strano, sembra che temano il mio canto..."
   },
   Voice_147507_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_147508_AwakerVoiceContent = {Text = "Shh..."},
   Voice_147508_AwakerVoiceTitle = {
@@ -2732,7 +2738,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
   Voice_147518_AwakerVoiceTitle = {
     Text = "Indagine avviata"
   },
-  Voice_147519_AwakerVoiceContent = {Text = "Va bene."},
+  Voice_147519_AwakerVoiceContent = {Text = "D'accordo."},
   Voice_147519_AwakerVoiceTitle = {Text = "Difesa: II"},
   Voice_147520_AwakerVoiceContent = {Text = "Ah!"},
   Voice_147520_AwakerVoiceTitle = {
@@ -2921,7 +2927,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Illuminazione 7"
   },
   Voice_149684_AwakerVoiceContent = {
-    Text = "Grazie a tutti per le vostre offerte, fedeli! La vostra sempre comprensiva Madrina farà erigere anche una statua d'oro massiccio in vostro onore nel tempio. Oh mio—per catturare quella tua figura fredda ed elegante, dovrò semplicemente andare a raccogliere ancora un bel po'~"
+    Text = "Grazie a tutti per le vostre offerte, fedeli! La vostra sempre comprensiva Madrina farà erigere anche per voi una statua d'oro massiccio nel tempio. Oh cielo... per immortalare quella vostra figura così fredda ed elegante, dovrò semplicemente raccogliere molto di più~"
   },
   Voice_149684_AwakerVoiceTitle = {
     Text = "Illuminare: Elevazione"
@@ -2992,7 +2998,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Mi dispiace tanto, ma il dominio della Fata è terra sacra—qui non riceviamo strani lupi mannari... Qualcosa sull'odore di bugie nell'aria? Il suo naso deve essere semplicemente fuori uso."
   },
   Voice_149694_AwakerVoiceTitle = {
-    Text = "Chat: A proposito di Ryker"
+    Text = "Chat: riguardo a Ryker"
   },
   Voice_149694_UnlockDesc = {
     Text = "Si sblocca dopo aver ottenuto il Risvegliato \"Ryker\""
@@ -3015,7 +3021,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Agnellini smarriti, la vostra Fata è qui per lavarvi via i peccati, eheheh~"
   },
   Voice_149698_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_149699_AwakerVoiceContent = {
     Text = "Non hai ancora rinunciato? Va bene, va bene—Caraboo te lo dirà lei stessa. Vedi, Caraboo è la figlia di Umapati, dea di una certa vetta innevata che fende le nuvole a Oriente... Hmm? Quella dea aveva due figli maschi e nessuna figlia? Beh, i resoconti del divino sono sempre un po'... incompleti, capisci."
@@ -3073,6 +3079,532 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
   },
   Voice_150104_UnlockDesc = {
     Text = "Si sblocca dopo aver ottenuto il Risvegliato \"Ogier\""
+  },
+  Voice_150442_AwakerVoiceContent = {
+    Text = "Ti copro io."
+  },
+  Voice_150442_AwakerVoiceTitle = {Text = "Difesa: II"},
+  Voice_150443_AwakerVoiceContent = {
+    Text = "Somiglia così tanto al potere che si avvolge attorno al mio corpo, solo... più malvagio. È questo ciò contro cui hai combattuto per tutto questo tempo, mio signore?"
+  },
+  Voice_150443_AwakerVoiceTitle = {
+    Text = "Chiacchiere: Riguardo alla Crisi"
+  },
+  Voice_150444_AwakerVoiceContent = {
+    Text = "So che i torti che ho commesso non potranno mai essere riparati. L'«espiazione» non è altro che un conforto che offro a me stesso. Ma anche così... Aspetta... ti prego, non accarezzarmi la testa, mio signore."
+  },
+  Voice_150444_AwakerVoiceTitle = {
+    Text = "Affinità: IV"
+  },
+  Voice_150444_UnlockDesc = {
+    Text = "Si sblocca al Livello di Affinità 8"
+  },
+  Voice_150445_AwakerVoiceContent = {
+    Text = "Ciò che è informe... può diventare ogni cosa."
+  },
+  Voice_150445_AwakerVoiceTitle = {Text = "Risveglio"},
+  Voice_150446_AwakerVoiceContent = {
+    Text = "Vittoria, come previsto."
+  },
+  Voice_150446_AwakerVoiceTitle = {
+    Text = "Indagine riuscita"
+  },
+  Voice_150448_AwakerVoiceContent = {
+    Text = "Solo un graffio."
+  },
+  Voice_150448_AwakerVoiceTitle = {
+    Text = "Colpo Subito: I"
+  },
+  Voice_150449_AwakerVoiceContent = {
+    Text = "Ancora... Non sono riuscito... a proteggerli..."
+  },
+  Voice_150449_AwakerVoiceTitle = {
+    Text = "Indagine interrotta"
+  },
+  Voice_150450_AwakerVoiceContent = {
+    Text = "Continua a sussurrarmi all'orecchio, spingendomi a rivolgere la lancia contro gli innocenti... Ma non preoccuparti. So di poter resistere. La fiducia che riponi in me mi ha dato la forza di credere in me stesso."
+  },
+  Voice_150450_AwakerVoiceTitle = {
+    Text = "Illuminare: Elevazione"
+  },
+  Voice_150450_UnlockDesc = {
+    Text = "Si sblocca al Livello di Illuminazione 11"
+  },
+  Voice_150451_AwakerVoiceContent = {
+    Text = "Il potere informe continua a ribollire... È più difficile da dominare di quanto immaginassi."
+  },
+  Voice_150451_AwakerVoiceTitle = {
+    Text = "Illuminare: Osservazione"
+  },
+  Voice_150451_UnlockDesc = {
+    Text = "Si sblocca al Livello di Illuminazione 1"
+  },
+  Voice_150452_AwakerVoiceContent = {
+    Text = "Resta dietro di me."
+  },
+  Voice_150452_AwakerVoiceTitle = {
+    Text = "Indagine avviata"
+  },
+  Voice_150453_AwakerVoiceContent = {
+    Text = "Disprezzo i deboli, gli esitanti e chi fa del male agli innocenti. Perché... è esattamente ciò che ero anch'io. Mi odio per tutti i peccati che ho commesso."
+  },
+  Voice_150453_AwakerVoiceTitle = {
+    Text = "Chiacchiere: Ciò che odio"
+  },
+  Voice_150454_AwakerVoiceContent = {Text = "Indietro!"},
+  Voice_150454_AwakerVoiceTitle = {
+    Text = "Abilità: I"
+  },
+  Voice_150455_AwakerVoiceContent = {
+    Text = "Non toccarmi! ...No, perdonami. Temevo solo di poterti fare del male."
+  },
+  Voice_150455_AwakerVoiceTitle = {
+    Text = "Chiacchiere: Tocco"
+  },
+  Voice_150456_AwakerVoiceContent = {
+    Text = "Lo so: solo chi è incrollabile può padroneggiare questo terribile potere. Ho lottato con Esso nel profondo per fin troppo tempo."
+  },
+  Voice_150456_AwakerVoiceTitle = {
+    Text = "Illuminare: Riflessione"
+  },
+  Voice_150456_UnlockDesc = {
+    Text = "Si sblocca al Livello di Illuminazione 3"
+  },
+  Voice_150457_AwakerVoiceContent = {
+    Text = "Sebbene il suo potere sia limitato e le sue speranze ingenue, rimane puro, immacolato. Credo sia questo ciò che dovrebbe essere un vero cavaliere. Eppure non potrò mai più tornare a essere qualcuno come lui."
+  },
+  Voice_150457_AwakerVoiceTitle = {
+    Text = "Chiacchiera: Su Ogier"
+  },
+  Voice_150457_UnlockDesc = {
+    Text = "Si sblocca dopo aver ottenuto il Risvegliato \"Ogier\""
+  },
+  Voice_150458_AwakerVoiceContent = {
+    Text = "Torna… all'informe!"
+  },
+  Voice_150458_AwakerVoiceTitle = {
+    Text = "Abilità: II"
+  },
+  Voice_150459_AwakerVoiceContent = {Text = "Sparisci."},
+  Voice_150459_AwakerVoiceTitle = {Text = "Colpo: I"},
+  Voice_150460_AwakerVoiceContent = {
+    Text = "Sembra che si sia calmato. È perché... ci sei tu?"
+  },
+  Voice_150460_AwakerVoiceTitle = {
+    Text = "Illuminare: Intuizione"
+  },
+  Voice_150460_UnlockDesc = {
+    Text = "Si sblocca al Livello di Illuminazione 7"
+  },
+  Voice_150461_AwakerVoiceContent = {
+    Text = "Hai ordini per me, mio signore? Altrimenti, tornerò alla mia ronda."
+  },
+  Voice_150461_AwakerVoiceTitle = {
+    Text = "Affinità: I"
+  },
+  Voice_150461_UnlockDesc = {
+    Text = "Si sblocca al Livello di Affinità 2"
+  },
+  Voice_150462_AwakerVoiceContent = {
+    Text = "Il fumo dei focolari al tramonto, i prati bagnati dalla pioggia, i volti sorridenti della gente... tutto questo parla di pace. È ciò che custodisco nel cuore. E darò tutto me stesso per proteggerla."
+  },
+  Voice_150462_AwakerVoiceTitle = {
+    Text = "Chiacchiere: Ciò che mi piace"
+  },
+  Voice_150463_AwakerVoiceContent = {
+    Text = "Sento una forza smisurata, eppure quella voce tormentosa è svanita. Dev'essere stato il tuo instancabile incoraggiamento a rafforzare la mia volontà e a permettermi di resisterle.\n...Grazie. Grazie, mio signore."
+  },
+  Voice_150463_AwakerVoiceTitle = {
+    Text = "Illuminare: Fioritura"
+  },
+  Voice_150463_UnlockDesc = {
+    Text = "Si sblocca al Livello di Illuminazione 15"
+  },
+  Voice_150464_AwakerVoiceContent = {
+    Text = "Sei curioso della melma nera che ricopre il mio corpo?\nÈ la fonte del mio potere... e anche della mia disperazione. Per quanto irrequieta, può assumere qualsiasi forma, quindi mi è molto utile in battaglia. La modello in una lancia e uno scudo, perché un tempo qualcuno si prese molta cura di insegnarmi a usarli... Cosa? Vuoi toccarla? Devo rifiutare. È fin troppo pericolosa."
+  },
+  Voice_150464_AwakerVoiceTitle = {
+    Text = "Affinità: II"
+  },
+  Voice_150464_UnlockDesc = {
+    Text = "Si sblocca al Livello di Affinità 4"
+  },
+  Voice_150465_AwakerVoiceContent = {
+    Text = "Mythag... è un luogo così bello e tranquillo. Un tempo anch'io avevo una casa come questa, ma ormai non ne resta nemmeno un ricordo."
+  },
+  Voice_150465_AwakerVoiceTitle = {
+    Text = "Chiacchiere: Su Mythag"
+  },
+  Voice_150466_AwakerVoiceContent = {
+    Text = "Se non è di troppo disturbo, potresti parlarmi del tuo periodo come Custode? No, non cerco una storia: desidero solo imparare. Dopotutto, su questo cammino di \"protezione\", hai camminato molto prima di me."
+  },
+  Voice_150466_AwakerVoiceTitle = {
+    Text = "Affinità: III"
+  },
+  Voice_150466_UnlockDesc = {
+    Text = "Si sblocca al Livello di Affinità 6"
+  },
+  Voice_150467_AwakerVoiceContent = {
+    Text = "Non ho mai osato sperare di proteggere qualcun altro, né di trovare una via per l'espiazione... eppure tu l'hai reso possibile. Per una persona come me, mio signore... sei l'unica ragione per cui sono ancora qui."
+  },
+  Voice_150467_AwakerVoiceTitle = {
+    Text = "Chiacchiere: Sul Custode"
+  },
+  Voice_150468_AwakerVoiceContent = {
+    Text = "Silenzio! ...Perdonami, mio signore. Quel demone si agita sempre di più man mano che il mio potere cresce."
+  },
+  Voice_150468_AwakerVoiceTitle = {
+    Text = "Potenziamento: II"
+  },
+  Voice_150469_AwakerVoiceContent = {
+    Text = "O fango, ergiti qui come un bastione!"
+  },
+  Voice_150469_AwakerVoiceTitle = {
+    Text = "Sovra-Esaltazione"
+  },
+  Voice_150470_AwakerVoiceContent = {
+    Text = "Va tutto bene."
+  },
+  Voice_150470_AwakerVoiceTitle = {
+    Text = "Colpo Subito: II"
+  },
+  Voice_150471_AwakerVoiceContent = {
+    Text = "Onore, giustizia, lealtà... ogni virtù degna di questo nome è perita per mano mia. Ciò che hai evocato non è un cavaliere virtuoso, ma un semplice peccatore. Ciononostante, ti proteggerò con questo corpo spezzato. Ti prego, impartisci l'ordine... se riesci ancora a fidarti di me."
+  },
+  Voice_150471_AwakerVoiceTitle = {Text = "Risveglio"},
+  Voice_150472_AwakerVoiceContent = {Text = "Hmph..."},
+  Voice_150472_AwakerVoiceTitle = {Text = "Difesa: I"},
+  Voice_150473_AwakerVoiceContent = {
+    Text = "Desideri davvero elevare il mio rango? ...Come desideri, mio signore. Grazie."
+  },
+  Voice_150473_AwakerVoiceTitle = {
+    Text = "Potenziamento: I"
+  },
+  Voice_150474_AwakerVoiceContent = {
+    Text = "<Italic:Divora... Distruggi...> Tch—non credere di potermi influenzare! Non mi piegherò più alla tua volontà!"
+  },
+  Voice_150474_AwakerVoiceTitle = {
+    Text = "Illuminare: Meditazione"
+  },
+  Voice_150474_UnlockDesc = {
+    Text = "Si sblocca al Livello di Illuminazione 2"
+  },
+  Voice_150475_AwakerVoiceContent = {
+    Text = "Mio signore, devo confessare: ogni volta che ti vedo dare tutto te stesso per combattere le calamità e salvare questo mondo, sento nascere in me un quieto desiderio. Se solo potessi esserti utile... Me lo permetti davvero? Capisco.\nAllora... permettimi di restare al tuo fianco fino alla fine del tuo viaggio. Come tuo cavaliere, e solo tuo, dedicherò ciò che resta della mia vita a spianarti ogni ostacolo."
+  },
+  Voice_150475_AwakerVoiceTitle = {
+    Text = "Affinità: V"
+  },
+  Voice_150475_UnlockDesc = {
+    Text = "Si sblocca al Livello di Affinità 10"
+  },
+  Voice_150477_AwakerVoiceContent = {
+    Text = "Con questo corpo, forgerò una fortezza."
+  },
+  Voice_150477_AwakerVoiceTitle = {
+    Text = "Esaltazione"
+  },
+  Voice_150478_AwakerVoiceContent = {Text = "Ha!"},
+  Voice_150478_AwakerVoiceTitle = {Text = "Colpo: II"},
+  Voice_150479_AwakerVoiceContent = {
+    Text = "Con questo potere, posso proteggere più persone..."
+  },
+  Voice_150479_AwakerVoiceTitle = {
+    Text = "Potenziamento: III"
+  },
+  Voice_152209_AwakerVoiceContent = {Text = "Trafiggi!"},
+  Voice_152209_AwakerVoiceTitle = {
+    Text = "Abilità · 1 · Corrente sotterranea III"
+  },
+  Voice_152211_AwakerVoiceContent = {
+    Text = "Con questo corpo, forgerò una fortezza."
+  },
+  Voice_152211_AwakerVoiceTitle = {
+    Text = "Esaltazione: II"
+  },
+  Voice_152212_AwakerVoiceContent = {Text = "Hmph!"},
+  Voice_152212_AwakerVoiceTitle = {
+    Text = "Abilità · 1 · Corrente sotterranea II"
+  },
+  Voice_152214_AwakerVoiceContent = {
+    Text = "Torna… all'informe!"
+  },
+  Voice_152214_AwakerVoiceTitle = {
+    Text = "Abilità: II"
+  },
+  Voice_152216_AwakerVoiceContent = {
+    Text = "O fango, ergiti qui come un bastione!"
+  },
+  Voice_152216_AwakerVoiceTitle = {
+    Text = "Sovra-Esaltazione: II"
+  },
+  Voice_152465_AwakerVoiceContent = {
+    Text = "Il potere della signorina Helot-catena sembra derivare dal suo profondo risentimento. Ma per come la vedo io, una volta acceso, l'odio continua a diffondersi fino a divorare ogni cosa, finendo solo per farci perdere ancora di più."
+  },
+  Voice_152465_AwakerVoiceTitle = {
+    Text = "Chiacchiere: a proposito di Helot-catena"
+  },
+  Voice_152465_UnlockDesc = {
+    Text = "Si sblocca dopo aver ottenuto il Risveglio \"Ilota: Catena\""
+  },
+  Voice_152466_AwakerVoiceContent = {
+    Text = "Anche se tutto ciò che ho avuto di più caro dovesse svanire nell'oblio, proteggerò gli altri fino alla fine. Per lo meno, non voglio morire di nuovo con il cuore pieno di rimpianti."
+  },
+  Voice_152466_AwakerVoiceTitle = {
+    Text = "Chiacchiere: a proposito di ciò che ho di più caro"
+  },
+  Voice_154125_AwakerVoiceContent = {
+    Text = "In teoria, nessuno può essere al tempo stesso il mio migliore amico, il mio antenato, il mio padrone e il mio cappello. Eppure, in qualche modo, tu ci sei riuscito.\n\nAh, la parola \"padrone\" è troppo? A quanto pare è molto popolare nei libri illustrati ultimamente. Ora sei il padrone di una principessa-strega. Va' a raccontarlo a tutti. Non c'è di che."
+  },
+  Voice_154125_AwakerVoiceTitle = {
+    Text = "Chiacchiere: Sul Custode"
+  },
+  Voice_154126_AwakerVoiceContent = {
+    Text = "Una pessimista? Ma certo che no. Sono affascinata dalla conoscenza e dall'ignoto. Qualsiasi sciocco tanto avventato — tanto arrogante da non aver mai alzato lo sguardo al cielo — è più che benvenuto a ricevere da me le conoscenze più terrificanti che questo mondo custodisce."
+  },
+  Voice_154126_AwakerVoiceTitle = {
+    Text = "Illuminare: Riflessione"
+  },
+  Voice_154126_UnlockDesc = {
+    Text = "Si sblocca al Livello di Illuminazione 3"
+  },
+  Voice_154127_AwakerVoiceContent = {
+    Text = "Giochi a cui posso giocare dalla mia stanza senza muovermi, libri, spuntini... e, naturalmente, la mia cosa preferita in assoluto. Sicuramente puoi indovinare cos'è. Se Miriam avesse un minimo di rispetto per il suo dio, farebbe del sonno il primo articolo di fede, e io prenderei seriamente in considerazione l'idea di unirmi a Lemuria. Non sto scherzando!"
+  },
+  Voice_154127_AwakerVoiceTitle = {
+    Text = "Chiacchiere: Ciò che mi piace"
+  },
+  Voice_154128_AwakerVoiceContent = {Text = "Ugh!"},
+  Voice_154128_AwakerVoiceTitle = {
+    Text = "Colpo Subito: I"
+  },
+  Voice_154129_AwakerVoiceContent = {
+    Text = "Dormire... conta solo dormire. Vai a dormire. Un sonno senza sogni è insopportabilmente dolce. Anche i sogni hanno i loro pericoli, naturalmente, ma in confronto alle cose incommensurabili che attendono tra le stelle, i pericoli di un sogno non meritano quasi di essere menzionati. Purché non si accorgano di te, lì dentro."
+  },
+  Voice_154129_AwakerVoiceTitle = {
+    Text = "Illuminare: Meditazione"
+  },
+  Voice_154129_UnlockDesc = {
+    Text = "Si sblocca al Livello di Illuminazione 2"
+  },
+  Voice_154130_AwakerVoiceContent = {
+    Text = "Ma perché, esattamente? Cos'hanno mai in quelle testoline, i mortali, Custode? Sono estenuanti, non è vero? Fanno sempre di testa loro. Fanno sempre cose del tutto inutili, e poi le classificano come amore. Non riesco proprio a capirli. Non possono semplicemente presentarsi quando hanno bisogno di qualcuno con cui giocare a un gioco da tavolo, e poi andarsene con garbo quando è finita?"
+  },
+  Voice_154130_AwakerVoiceTitle = {
+    Text = "Affinità: III"
+  },
+  Voice_154130_UnlockDesc = {
+    Text = "Si sblocca al Livello di Affinità 6"
+  },
+  Voice_154132_AwakerVoiceContent = {
+    Text = "Capisci, vero? Grazie al potere che mi hai dato, ora vedo cosa sei davvero. Comprendo la posizione in cui ti trovi, così in contrasto con l'identità che ti è toccato portare dalla nascita. Siamo della stessa specie."
+  },
+  Voice_154132_AwakerVoiceTitle = {
+    Text = "Illuminare: Elevazione"
+  },
+  Voice_154132_UnlockDesc = {
+    Text = "Si sblocca al Livello di Illuminazione 11"
+  },
+  Voice_154133_AwakerVoiceContent = {
+    Text = "Via da qui."
+  },
+  Voice_154133_AwakerVoiceTitle = {Text = "Colpo: I"},
+  Voice_154134_AwakerVoiceContent = {
+    Text = "Ora hai svegliato una strega!"
+  },
+  Voice_154134_AwakerVoiceTitle = {
+    Text = "Abilità Speciale: I"
+  },
+  Voice_154135_AwakerVoiceContent = {
+    Text = "Cosa vorresti in cambio? Posso insegnarti a imbottigliare f@2e, a preparare gl@3, e persino a st... Oh. Mi hai beccata. Ho preso quella battuta da un romanzo recente. Divertente da dire ad alta voce, non trovi?"
+  },
+  Voice_154135_AwakerVoiceTitle = {
+    Text = "Potenziamento: III"
+  },
+  Voice_154136_AwakerVoiceContent = {Text = "Deludente."},
+  Voice_154136_AwakerVoiceTitle = {Text = "Difesa: I"},
+  Voice_154138_AwakerVoiceContent = {
+    Text = "Haaa—aaah. Se non c'è altro, torno a dormire."
+  },
+  Voice_154138_AwakerVoiceTitle = {
+    Text = "Indagine riuscita"
+  },
+  Voice_154139_AwakerVoiceContent = {
+    Text = "Il mio popolo non è roba vostra da toccare!"
+  },
+  Voice_154139_AwakerVoiceTitle = {
+    Text = "Esaltazione"
+  },
+  Voice_154140_AwakerVoiceContent = {
+    Text = "Va bene, va bene. Rimettila via. Comunque avrei aiutato quando serviva."
+  },
+  Voice_154140_AwakerVoiceTitle = {
+    Text = "Potenziamento: II"
+  },
+  Voice_154141_AwakerVoiceContent = {
+    Text = "Spazzatura."
+  },
+  Voice_154141_AwakerVoiceTitle = {Text = "Difesa: II"},
+  Voice_154142_AwakerVoiceContent = {
+    Text = "Potrei insegnarti un sacco di cose... Non vorrai mica ritrovarti a sapere meno di un cappello, vero?"
+  },
+  Voice_154142_AwakerVoiceTitle = {
+    Text = "Potenziamento: I"
+  },
+  Voice_154143_AwakerVoiceContent = {
+    Text = "Insopportabili. Trasformerò ognuno di voi in un rospo!"
+  },
+  Voice_154143_AwakerVoiceTitle = {
+    Text = "Indagine interrotta"
+  },
+  Voice_154144_AwakerVoiceContent = {
+    Text = "Sì. Sono stata davvero fortunata. Padre e Madre hanno ottenuto esattamente ciò che avevano sempre voluto: dare tutto per la nostra patria e il suo onore, tenendola unita fino all'ultimo istante. La loro gente è sopravvissuta, soprattutto i bambini. Quindi no, non me ne sono mai pentita. Se potessi rifarlo, farei la stessa scelta. La prossima volta, prima che l'acqua arrivasse a ebollizione, mi ricorderei di masticare qualche foglia di belladonna in più per il dolore."
+  },
+  Voice_154144_AwakerVoiceTitle = {
+    Text = "Affinità: II"
+  },
+  Voice_154144_UnlockDesc = {
+    Text = "Si sblocca al Livello di Affinità 4"
+  },
+  Voice_154145_AwakerVoiceContent = {
+    Text = "Gubble, avvelenali!"
+  },
+  Voice_154145_AwakerVoiceTitle = {
+    Text = "Abilità: I"
+  },
+  Voice_154146_AwakerVoiceContent = {
+    Text = "Hai mai sentito questa teoria? Tutto ciò che esiste in questo mondo proviene da un uovo. Un uovo che esiste al di fuori del tempo, dello spazio e di ogni concetto fisico. Compie cicli senza fine, iniziando e terminando in un cerchio. Tutto può esistere contemporaneamente, eppure ne esiste sempre uno solo. \nIo sono te. Gubble è te. Tu sei me. Possiamo tutti essere un cappello chiamato Gubble."
+  },
+  Voice_154146_AwakerVoiceTitle = {
+    Text = "Dialogo: a proposito di Gubble"
+  },
+  Voice_154147_AwakerVoiceContent = {
+    Text = "Tua madre non ti ha mai insegnato? Mai provocare una strega."
+  },
+  Voice_154147_AwakerVoiceTitle = {
+    Text = "Indagine avviata"
+  },
+  Voice_154148_AwakerVoiceContent = {Text = "Argh!"},
+  Voice_154148_AwakerVoiceTitle = {
+    Text = "Colpo Subito: II"
+  },
+  Voice_154149_AwakerVoiceContent = {
+    Text = "Va bene, va bene. Smettila di guardarmi così. Sì, dico una cosa e il suo contrario. Ma mi capisci, vero? Dopotutto, ci somigliamo parecchio. Esseri come noi, che non sono davvero umani, vengono usati come pedine da questi umani sciocchi e adorabili, eppure ci facciamo in quattro per tenerli in vita."
+  },
+  Voice_154149_AwakerVoiceTitle = {
+    Text = "Affinità: IV"
+  },
+  Voice_154149_UnlockDesc = {
+    Text = "Si sblocca al Livello di Affinità 8"
+  },
+  Voice_154150_AwakerVoiceContent = {
+    Text = "Giù nelle stelle con te!"
+  },
+  Voice_154150_AwakerVoiceTitle = {
+    Text = "Sovra-Esaltazione"
+  },
+  Voice_154151_AwakerVoiceContent = {
+    Text = "Dissoluzione... L'ho usata per proteggere gli ultimi dei miei sudditi, ma è stata anche ciò che ha fatto crollare il mio regno. Che peccato. Di tutte le conoscenze che Loro mi hanno riversato dentro, non c'era una sola pagina che contenesse un modo per impedire una cosa simile."
+  },
+  Voice_154151_AwakerVoiceTitle = {
+    Text = "Chiacchiere: Riguardo alla Crisi"
+  },
+  Voice_154152_AwakerVoiceContent = {
+    Text = "Ti sei mai chiesto... se l'ignoranza sia un velo meraviglioso e necessario tra l'umanità e il Grande Orrore? Ma solo chi sceglie di sollevarlo può guadagnare un po' di tempo prezioso — una possibilità di sopravvivere — per quelle adorabili e sciocche creature, quando la crudeltà arriverà, infine."
+  },
+  Voice_154152_AwakerVoiceTitle = {
+    Text = "Illuminare: Intuizione"
+  },
+  Voice_154152_UnlockDesc = {
+    Text = "Si sblocca al Livello di Illuminazione 7"
+  },
+  Voice_154153_AwakerVoiceContent = {
+    Text = "<Italic:*una bestemmia urlata a squarciagola*>\nÈ... indicibilmente orribile.\nÈ... assolutamente meraviglioso.\nE sia, allora, Custode. Pensiamo fino a farci a pezzi. Consumiamoci il cuore con le preoccupazioni. Usa il mio potere come preferisci. Metti a frutto tutto ciò che so. In mezzo a tutto questo nonsenso, spendiamo ogni cosa per quei pochi che non lo sono."
+  },
+  Voice_154153_AwakerVoiceTitle = {
+    Text = "Affinità: V"
+  },
+  Voice_154153_UnlockDesc = {
+    Text = "Si sblocca al Livello di Affinità 10"
+  },
+  Voice_154154_AwakerVoiceContent = {
+    Text = "Niente regno. Niente sudditi. Niente principessa. Evviva! E questo prima ancora di parlare della meraviglia delle comunicazioni Argento, del cibo che arriva alla porta e... e del fatto che non dovrò mai più tenere un perfetto sorriso a otto denti stampato in faccia in pubblico, solo per evitare un'ora di sospiri, schiocchi della lingua e discorsi interminabili da parte di ministri anziani!"
+  },
+  Voice_154154_AwakerVoiceTitle = {
+    Text = "Chiacchiere: Su Mythag"
+  },
+  Voice_154155_AwakerVoiceContent = {Text = "Crepate."},
+  Voice_154155_AwakerVoiceTitle = {Text = "Colpo: II"},
+  Voice_154156_AwakerVoiceContent = {
+    Text = "Lottare è uno spreco del poco tempo che ti resta."
+  },
+  Voice_154156_AwakerVoiceTitle = {
+    Text = "Abilità: II"
+  },
+  Voice_154157_AwakerVoiceContent = {
+    Text = "Le stelle sono colme di segreti. Sono così immense, così terrificanti. Di fronte alle stelle, gli affannosi sforzi di chiunque e i tentativi di comprendere il mondo non valgono quasi nulla."
+  },
+  Voice_154157_AwakerVoiceTitle = {
+    Text = "Illuminare: Osservazione"
+  },
+  Voice_154157_UnlockDesc = {
+    Text = "Si sblocca al Livello di Illuminazione 1"
+  },
+  Voice_154158_AwakerVoiceContent = {
+    Text = "Non preoccuparti. D'ora in poi, quando ti troverai tra l'ignoto e la realtà a cui tieni tanto, opponendoti a poteri al di là della comprensione, non sarai solo. \nHai... una strega molto potente. Una strega molto piccola. Una principessa che ha imparato cos'è l'amore guardando i mortali praticarlo. Sarà sempre al tuo fianco."
+  },
+  Voice_154158_AwakerVoiceTitle = {
+    Text = "Illuminare: Fioritura"
+  },
+  Voice_154158_UnlockDesc = {
+    Text = "Si sblocca al Livello di Illuminazione 15"
+  },
+  Voice_154159_AwakerVoiceContent = {
+    Text = "Svegliami un'altra volta proprio mentre sto per addormentarmi, e farò in modo che il mio cappello ti morda. Non sto scherzando."
+  },
+  Voice_154159_AwakerVoiceTitle = {
+    Text = "Chiacchiere: Tocco"
+  },
+  Voice_154160_AwakerVoiceContent = {
+    Text = "Mm...? È già ora di alzarsi? Nnh—haaa—aaah... Barbaro. Che sonno..."
+  },
+  Voice_154160_AwakerVoiceTitle = {Text = "Risveglio"},
+  Voice_154161_AwakerVoiceContent = {
+    Text = "Ti va di sapere una cosa? Nei miei ricordi più lontani non riuscivo a provare paura. Né tristezza. Né gioia, né rabbia. Niente di niente.\nNel profondo, non c'era semplicemente nulla. Tutto mi sembrava una seccatura. Volevo solo essere lasciata in pace, raccogliere altre conoscenze e riflettere per tutto il tempo che desideravo.\n\nÈ del tutto possibile che io sia una creatura Altra che indossa la pelle di una ragazza. Ma, tra le creature Altre, sono stata incredibilmente fortunata. Mio padre, mia madre, i miei fratelli e le mie sorelle... Non gli è mai importato in quale pozzo senza fondo riversassero il loro amore. E in qualche modo, quel pozzo si è davvero riempito."
+  },
+  Voice_154161_AwakerVoiceTitle = {
+    Text = "Affinità: I"
+  },
+  Voice_154161_UnlockDesc = {
+    Text = "Si sblocca al Livello di Affinità 2"
+  },
+  Voice_154162_AwakerVoiceContent = {
+    Text = "Questi parassiti hanno abusato fin troppo della nostra ospitalità."
+  },
+  Voice_154162_AwakerVoiceTitle = {Text = "Risveglio"},
+  Voice_154163_AwakerVoiceContent = {
+    Text = "No. Non parteciperò a un salotto, né a un tè. Qui ne organizzano un numero francamente terrificante. E sospetto fortemente che l'unico motivo per cui insistono a farmi sedere sulla sedia dell'ospite d'onore sia la parola «principessa». Sono una bambola da collezione e gli piace come sto sullo scaffale."
+  },
+  Voice_154163_AwakerVoiceTitle = {
+    Text = "Chiacchiere: Ciò che odio"
+  },
+  Voice_154175_AwakerVoiceContent = {
+    Text = "È davvero una fortuna avere un Risvegliatore che ama dormire quanto te, si è risvegliato prima di te e ha avuto più tempo per fare esperimenti. Non osi nemmeno immaginare quanti consigli fantastici sul sonno mi abbia dato."
+  },
+  Voice_154175_AwakerVoiceTitle = {
+    Text = "Chat: riguardo a Tulu"
+  },
+  Voice_154175_UnlockDesc = {
+    Text = "Si sblocca dopo aver ottenuto il Risvegliato \"Tulu\""
+  },
+  Voice_154176_AwakerVoiceContent = {
+    Text = "Dovrei davvero trovare un'occasione per chiedergli scusa. All'epoca non immaginavo che la pozione avrebbe impiegato così tanto a fare effetto. Pensavo che almeno lui sarebbe sopravvissuto, e magari avrei potuto salvarne qualcun altro… Dopotutto, aveva un cuore così ardente e gentile."
+  },
+  Voice_154176_AwakerVoiceTitle = {
+    Text = "Chiacchiere: su Ogier: Vincolato dal giuramento"
+  },
+  Voice_154176_UnlockDesc = {
+    Text = "Si sblocca dopo aver ottenuto il Risvegliatore \"Spergiuro · Ogier\""
   },
   Voice_22276_AwakerVoiceContent = {
     Text = "Svelto, sbrigati! Non restare per strada."
@@ -3228,7 +3760,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Il mio canto ti è stato d'aiuto?"
   },
   Voice_4908_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_4909_AwakerVoiceContent = {
     Text = "Maledizione, è solo un ragazzo! Perché lo trattate tutti con tanto rispetto?! Mostrate la stessa reverenza anche a me, intesi?!"
@@ -3293,20 +3825,20 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Niente male, eh? Ora, il mio compenso. — Cosa? Pensavi che fosse gratis?!"
   },
   Voice_4920_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_4921_AwakerVoiceContent = {Text = "Vattene!"},
   Voice_4921_AwakerVoiceTitle = {Text = "Difesa: II"},
-  Voice_4922_AwakerVoiceContent = {Text = "Attento!"},
+  Voice_4922_AwakerVoiceContent = {Text = "Attenta!"},
   Voice_4922_AwakerVoiceTitle = {Text = "Difesa: I"},
   Voice_4923_AwakerVoiceContent = {
     Text = "Che vittoria gloriosa... Inciderò questo istante nell'eternità."
   },
   Voice_4923_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_4924_AwakerVoiceContent = {
-    Text = "La sento... La Fonte dell'Impurità... Un passo più vicino alla Nostra vera forma... Ahhh, squarcerò questo mondo!"
+    Text = "Lo sento... La Fonte dell'Impurità... Un passo più vicini alla nostra vera forma... Ahhh, farò a pezzi questo mondo!"
   },
   Voice_4924_AwakerVoiceTitle = {
     Text = "Illuminare: Elevazione"
@@ -3315,7 +3847,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Illuminazione 11"
   },
   Voice_4925_AwakerVoiceContent = {
-    Text = "Siamo...pronti. Per favore, impartisci l'ordine, Custode."
+    Text = "Siamo... pronti. Date l'ordine, Custode."
   },
   Voice_4925_AwakerVoiceTitle = {
     Text = "Illuminare: Fioritura"
@@ -3324,7 +3856,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Illuminazione 15"
   },
   Voice_4926_AwakerVoiceContent = {
-    Text = "{Male=Signore,Female=Signora}, siete davvero gentile. Purtroppo non ho nulla con cui ripagarvi, inutile come sono..."
+    Text = "{Male=Signore,Female=Signora}, sei davvero gentile. Purtroppo non ho nulla con cui sdebitarmi, inutile come sono..."
   },
   Voice_4926_AwakerVoiceTitle = {
     Text = "Illuminare: Riflessione"
@@ -3333,7 +3865,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Illuminazione 3"
   },
   Voice_4927_AwakerVoiceContent = {
-    Text = "...Ancora un poco, e sarò completamente separato da \"loro\"?"
+    Text = "...Ancora un pochino e sarò completamente separato da \"loro\"?"
   },
   Voice_4927_AwakerVoiceTitle = {
     Text = "Illuminare: Intuizione"
@@ -3342,7 +3874,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Illuminazione 7"
   },
   Voice_4928_AwakerVoiceContent = {
-    Text = "Eh? Sono ancora vivo... Voi... Davvero non mi ruberete gli organi né mi userete per esperimenti?"
+    Text = "Eh? Sono ancora vivo... Tu... Non mi ruberai davvero gli organi né mi userai per gli esperimenti?"
   },
   Voice_4928_AwakerVoiceTitle = {
     Text = "Illuminare: Meditazione"
@@ -3450,7 +3982,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Non disturbare più il mio riposo con simili inezie."
   },
   Voice_4944_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_4945_AwakerVoiceContent = {
     Text = "Come ho protetto Tintura, proteggerò anche te."
@@ -3498,7 +4030,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
   },
   Voice_4953_AwakerVoiceContent = {Text = "Ha!"},
   Voice_4953_AwakerVoiceTitle = {Text = "Colpo: I"},
-  Voice_4954_AwakerVoiceContent = {Text = "Certo."},
+  Voice_4954_AwakerVoiceContent = {Text = "Sì!"},
   Voice_4954_AwakerVoiceTitle = {Text = "Colpo: I"},
   Voice_4955_AwakerVoiceContent = {
     Text = "Gli storici che proclamano la fine del Reame Divino sono tediosi nelle loro presunzioni... Eppure le mere parole sono schiuma inconsistente; nulla potrà arrestare la gloriosa restaurazione."
@@ -3519,7 +4051,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Abilità: II: Mania"
   },
   Voice_4959_AwakerVoiceContent = {
-    Text = "Mi dispiace... Non volevo che accadesse..."
+    Text = "Scusa... Non volevo che succedesse..."
   },
   Voice_4959_AwakerVoiceTitle = {
     Text = "Abilità: II: Depressione"
@@ -3727,7 +4259,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Abilità: II"
   },
   Voice_4990_AwakerVoiceContent = {
-    Text = "Hmm... Più forte, più forte. Sì, proprio così..."
+    Text = "Mmh... Più forte, più forte. Sì, proprio così..."
   },
   Voice_4990_AwakerVoiceTitle = {
     Text = "Chiacchiere: Tocco"
@@ -3736,7 +4268,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "La vittoria è giunta senza sforzo, ancor prima del pieno Risveglio della mia stirpe."
   },
   Voice_4991_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_4992_AwakerVoiceContent = {
     Text = "Oh no, il mio cappello è storto... Hmm, così va meglio? Sì! Perfetto!"
@@ -3821,7 +4353,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Ha... funzionato davvero? Sono stata di un qualche aiuto genuino?"
   },
   Voice_5002_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5003_AwakerVoiceContent = {Text = "Inutile!"},
   Voice_5003_AwakerVoiceTitle = {
@@ -4109,7 +4641,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Che facciamo di questi falliti?"
   },
   Voice_5049_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5050_AwakerVoiceContent = {
     Text = "Anche se il mio cuore non custodisce più alcun desiderio, continuerò a interpretare il ruolo del cigno."
@@ -4211,7 +4743,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Affinità 2"
   },
   Voice_5065_AwakerVoiceContent = {
-    Text = "Interessante... Non temi che ti riduca in Frammenti e ti dia in pasto ai pesci, una volta ottenuto il Potere?"
+    Text = "Interessante... Non hai paura che, una volta ottenuto il potere, ti riduca in brandelli e ti dia in pasto ai pesci?"
   },
   Voice_5065_AwakerVoiceTitle = {
     Text = "Potenziamento: I"
@@ -4257,7 +4789,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
   },
   Voice_5072_AwakerVoiceTitle = {Text = "Risveglio"},
   Voice_5073_AwakerVoiceContent = {
-    Text = "Toccami pure quanto vuoi... Queste sono le cicatrici che mi sono guadagnato nell'Arena, i distintivi d'onore di un uomo!"
+    Text = "Toccami quanto vuoi... Queste sono le cicatrici che mi sono guadagnato nell'arena, medaglie d'onore di un uomo!"
   },
   Voice_5073_AwakerVoiceTitle = {
     Text = "Chiacchiere: Tocco"
@@ -4567,7 +5099,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Colpo Subito: II"
   },
   Voice_5098_AwakerVoiceContent = {
-    Text = "Il Sovrano dormiente sussurra Deliri al mio orecchio, le rovine del Mare profondo si ricostruiscono incessantemente davanti ai miei occhi... Le innumerevoli scene oniriche si sono infine avverate?"
+    Text = "Il sovrano dormiente mi sussurra all'orecchio, le rovine degli abissi si ricompongono senza sosta davanti ai miei occhi... I miei innumerevoli sogni sono finalmente diventati realtà?"
   },
   Voice_5098_AwakerVoiceTitle = {
     Text = "Illuminare: Fioritura"
@@ -4629,7 +5161,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Potenziamento: II"
   },
   Voice_5107_AwakerVoiceContent = {
-    Text = "Non mi ha fatto provare nulla, ma... vi sono comunque terribilmente grata."
+    Text = "Non mi ha fatto provare nulla, ma... te ne sono comunque immensamente grato."
   },
   Voice_5107_AwakerVoiceTitle = {
     Text = "Potenziamento: III"
@@ -4682,7 +5214,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
   },
   Voice_5118_AwakerVoiceContent = {Text = "Huhhh—"},
   Voice_5118_AwakerVoiceTitle = {Text = "Risveglio"},
-  Voice_5119_AwakerVoiceContent = {Text = "Certo."},
+  Voice_5119_AwakerVoiceContent = {Text = "Bene."},
   Voice_5119_AwakerVoiceTitle = {Text = "Colpo: I"},
   Voice_5120_AwakerVoiceContent = {Text = "Partiamo."},
   Voice_5120_AwakerVoiceTitle = {Text = "Colpo: I"},
@@ -4733,7 +5265,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Ottimo lavoro! Hai ancora l'energia per continuare?"
   },
   Voice_5128_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5129_AwakerVoiceContent = {
     Text = "L'ideale di un cavaliere è privo di forma, plasmato dalla lealtà, dal coraggio e dalla virtù. La mia arma è la stessa cosa, resa concreta dalla volontà di proteggere: una lancia e uno scudo."
@@ -4766,7 +5298,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
   },
   Voice_5135_AwakerVoiceTitle = {Text = "Risveglio"},
   Voice_5137_AwakerVoiceContent = {
-    Text = "Quello... è il liquido nero e viscoso che scorre nelle mie vene, il Potere supremo che riduce al Silenzio ogni urlo di dolore! \"Io\" sono nato da questo, nato per Distruggere! HAHAHA!"
+    Text = "Questo... è il liquido nero e viscoso che mi scorre nelle vene, il potere supremo che mette a tacere ogni grido di dolore! «Io» sono nata da questo, nata per distruggere! HAHAHA!"
   },
   Voice_5137_AwakerVoiceTitle = {
     Text = "Chiacchiere: Sulla Dissoluzione"
@@ -4806,7 +5338,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Più piano."
   },
   Voice_5143_AwakerVoiceTitle = {Text = "Difesa: I"},
-  Voice_5144_AwakerVoiceContent = {Text = "Certo."},
+  Voice_5144_AwakerVoiceContent = {Text = "Bene."},
   Voice_5144_AwakerVoiceTitle = {Text = "Difesa: II"},
   Voice_5145_AwakerVoiceContent = {
     Text = "Ehi! Giù le mani dal mio vestito, lo stai sgualcendo! ...Va bene, lo permetterò questa volta, magnanima come sono."
@@ -4874,7 +5406,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Ah, è ora di mangiare. Hehe..."
   },
   Voice_5157_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5159_AwakerVoiceContent = {
     Text = "Non lasciate che quella donna col cappello viola a tesa larga si avvicini al palco! Niente domande — tenetela lontana, se non volete che materia grigia appiccicosa vi coli fuori dal mio cappello!"
@@ -4895,7 +5427,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "L'odio può essere alleviato, ma non potrà mai essere cancellato."
   },
   Voice_5161_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5162_AwakerVoiceContent = {
     Text = "Risveglio? Hmm... Sì, le 7 di mattina sono l'orario migliore per svegliarsi! Andiamo a raccogliere conchiglie in spiaggia domattina alle 7!"
@@ -4960,13 +5492,13 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
   },
   Voice_5171_AwakerVoiceTitle = {Text = "Risveglio"},
   Voice_5172_AwakerVoiceContent = {
-    Text = "Adoro il polpo alla griglia, il polpo bollito, il polpo fritto... Qualcuno dice che sto commettendo una blasfemia. Ah, chiedo scusa, ma il polpo è semplicemente troppo delizioso, ahahah!"
+    Text = "Adoro il polpo alla griglia, bollito, fritto... C'è chi dice che sia una bestemmia. Ah, perdonatemi, ma il polpo è semplicemente troppo buono, ahahaha!"
   },
   Voice_5172_AwakerVoiceTitle = {
     Text = "Chiacchiere: Ciò che mi piace"
   },
   Voice_5173_AwakerVoiceContent = {
-    Text = "Vermi. Stelle. Io sono... Uvhash! Uccidere... lasciatemi Uccidere!"
+    Text = "Vermi. Stelle. Io sono... Uvhash! Uccidere... lasciatemi uccidere!"
   },
   Voice_5173_AwakerVoiceTitle = {
     Text = "Illuminare: Fioritura"
@@ -4975,7 +5507,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Illuminazione 15"
   },
   Voice_5174_AwakerVoiceContent = {
-    Text = "Corpo Cremisi, Tentacoli pulsanti, apparato boccale che si apre e chiude senza sosta... Magnifico! Non vedo l'ora di squarciare una gola!"
+    Text = "Corpo Cremisi, tentacoli pulsanti, apparato boccale che si apre e si chiude senza sosta... Magnifico! Non vedo l'ora di squarciare una gola!"
   },
   Voice_5174_AwakerVoiceTitle = {
     Text = "Illuminare: Elevazione"
@@ -4984,7 +5516,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Illuminazione 11"
   },
   Voice_5175_AwakerVoiceContent = {
-    Text = "Hahaha, questa sì che è la sensazione giusta! Dammene ancora... il doppio, no, dieci volte la dose!"
+    Text = "Ahahaha, è questa la sensazione! Dammene ancora... il doppio, no, dieci volte la dose!"
   },
   Voice_5175_AwakerVoiceTitle = {
     Text = "Illuminare: Intuizione"
@@ -4997,7 +5529,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
   },
   Voice_5176_AwakerVoiceTitle = {Text = "Risveglio"},
   Voice_5177_AwakerVoiceContent = {
-    Text = "Questa strana sensazione... niente male. Meglio della belladonna di quel Mago levantino."
+    Text = "Questa strana sensazione... niente male. Meglio della belladonna di quel mago di Lavant."
   },
   Voice_5177_AwakerVoiceTitle = {
     Text = "Illuminare: Meditazione"
@@ -5024,7 +5556,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Affinità 4"
   },
   Voice_5180_AwakerVoiceContent = {
-    Text = "Vedo la luce nei tuoi occhi. Quel desiderio, quell'ambizione... arde. Ammettilo, mortale! Siamo della stessa pasta."
+    Text = "Vedo la luce nei tuoi occhi. Quel desiderio, quell'ambizione... bruciano. Ammettilo, mortale! Siamo fatti della stessa pasta."
   },
   Voice_5180_AwakerVoiceTitle = {
     Text = "Affinità: III"
@@ -5198,7 +5730,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Affinità 10"
   },
   Voice_5205_AwakerVoiceContent = {
-    Text = "Ah! Grazie per la vostra gentilezza, Karen non è che un'umile ancella..."
+    Text = "Ah! Grazie per la sua gentilezza, Karen non è che un'umile domestica..."
   },
   Voice_5205_AwakerVoiceTitle = {
     Text = "Illuminare: Osservazione"
@@ -5432,7 +5964,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Abilità: II"
   },
   Voice_5244_AwakerVoiceContent = {
-    Text = "La sensazione di essere di nuovo bagnata dalla luce del sole... Non sapevo che fosse così piacevole, così calda. Mi fa venire le lacrime agli occhi."
+    Text = "La sensazione di essere di nuovo baciato dal sole... Non sapevo fosse così piacevole, così calda. Mi fa venire le lacrime agli occhi."
   },
   Voice_5244_AwakerVoiceTitle = {
     Text = "Illuminare: Elevazione"
@@ -5441,7 +5973,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Illuminazione 11"
   },
   Voice_5245_AwakerVoiceContent = {
-    Text = "Per esprimere la mia gratitudine... costruirò un altare nascosto per te, nelle profondità della mia angoscia."
+    Text = "Per esprimerti la mia gratitudine... costruirò per te un altare nascosto nelle profondità della mia angoscia."
   },
   Voice_5245_AwakerVoiceTitle = {
     Text = "Illuminare: Fioritura"
@@ -5450,7 +5982,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Illuminazione 15"
   },
   Voice_5246_AwakerVoiceContent = {
-    Text = "La carne del mio caro fratello e la mia si stanno fondendo sempre più perfettamente..."
+    Text = "La carne del mio caro fratello e la mia si fondono sempre più perfettamente..."
   },
   Voice_5246_AwakerVoiceTitle = {
     Text = "Illuminare: Riflessione"
@@ -5524,7 +6056,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Uff... Ti ho causato qualche problema?"
   },
   Voice_5258_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5259_AwakerVoiceContent = {
     Text = "Hai sempre mantenuto quella tua buffa fiducia, restando al mio fianco... E sia, forse sfruttarti non è una cattiva idea. Ma ricorda questo: non posso tollerare alcun tradimento, specialmente da parte tua."
@@ -5617,7 +6149,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca dopo aver ottenuto il Risvegliato \"Erica\""
   },
   Voice_5272_AwakerVoiceContent = {
-    Text = "Le braccia, quelle maledette braccia! Si aggrappano sempre ai miei capelli. Non riesco nemmeno a controllare le mie mani — che Donna inutile che sono... Forse dovrei..."
+    Text = "Braccia, quelle dannate braccia! Mi tirano sempre i capelli. Non riesco nemmeno a controllare le mie mani: che donna inutile che sono... Forse dovrei..."
   },
   Voice_5272_AwakerVoiceTitle = {
     Text = "Chiacchiere: A proposito di Helot"
@@ -5665,7 +6197,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Affinità 4"
   },
   Voice_5279_AwakerVoiceContent = {
-    Text = "Durante il nostro tempo sul pianeta desolato, la compassione di quelle figure influenti fornì a me e a mia sorella le risorse per sopravvivere. Alla fine, mi diedero anche la possibilità di fuggire dal pianeta, sebbene fosse limitata a una sola persona. Sono tutti miei benefattori, proprio come voi, Custode, che mi avete dato un posto dove stare."
+    Text = "Durante il nostro tempo su quel pianeta ormai desolato, la compassione di quelle figure influenti fornì a me e a mia sorella le risorse per sopravvivere. Alla fine, mi diedero anche la possibilità di fuggire dal pianeta morente, sebbene fosse limitata a una sola persona. Sono tutti miei benefattori, proprio come te, Custode, che mi hai dato un luogo dove restare."
   },
   Voice_5279_AwakerVoiceTitle = {
     Text = "Affinità: III"
@@ -5698,7 +6230,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Illuminazione 2"
   },
   Voice_5283_AwakerVoiceContent = {
-    Text = "Questa è la musica antica quanto le acque del lago, che appartiene a \"noi\". Padrone, danziamo insieme! Danzeremo e canteremo, prima che la mia voce venga presa da \"Lui\"..."
+    Text = "Questa musica è antica quanto l'acqua del lago, appartiene a «noi». Padrone, balliamo insieme! Balleremo e canteremo, prima che «Lui» si prenda la mia voce..."
   },
   Voice_5283_AwakerVoiceTitle = {
     Text = "Illuminare: Elevazione"
@@ -5707,7 +6239,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Illuminazione 11"
   },
   Voice_5284_AwakerVoiceContent = {
-    Text = "Padrone! La mia voce... si sta affievolendo... Aiuto..."
+    Text = "Padrone! La mia voce... sta svanendo... Aiuto..."
   },
   Voice_5284_AwakerVoiceTitle = {
     Text = "Illuminare: Fioritura"
@@ -5716,7 +6248,7 @@ Mi sembra che tu abbia detto qualcosa di simile una volta.]]
     Text = "Si sblocca al Livello di Illuminazione 15"
   },
   Voice_5285_AwakerVoiceContent = {
-    Text = "La mia vista è migliorata... Padrone, vi siete dimenticato di pettinarvi i capelli di nuovo?!"
+    Text = "La mia vista è migliorata... Padrone, si è dimenticato di pettinarsi di nuovo?!"
   },
   Voice_5285_AwakerVoiceTitle = {
     Text = "Illuminare: Riflessione"
@@ -6190,7 +6722,7 @@ Vorresti... essere il mio faro?]]
     Text = "Si sblocca al Livello di Illuminazione 11"
   },
   Voice_5362_AwakerVoiceContent = {
-    Text = "Non preoccupatevi, siamo tutte piuttosto utili. Io so cucire e pulire, un'altra me eccelle nel combattimento, e le altre..."
+    Text = "Non preoccuparti, siamo tutte molto utili. Io so cucire e pulire, un'altra me è bravissima a combattere, e le altre..."
   },
   Voice_5362_AwakerVoiceTitle = {
     Text = "Chiacchiere: Sul Custode"
@@ -6241,9 +6773,11 @@ Vorresti... essere il mio faro?]]
   Voice_5370_AwakerVoiceTitle = {
     Text = "Abilità: III"
   },
-  Voice_5371_AwakerVoiceContent = {Text = "Attento!"},
+  Voice_5371_AwakerVoiceContent = {Text = "Attenta!"},
   Voice_5371_AwakerVoiceTitle = {Text = "Difesa: I"},
-  Voice_5372_AwakerVoiceContent = {Text = "Indietro."},
+  Voice_5372_AwakerVoiceContent = {
+    Text = "Resta indietro."
+  },
   Voice_5372_AwakerVoiceTitle = {Text = "Difesa: II"},
   Voice_5373_AwakerVoiceContent = {
     Text = "Un mondo... dove nessuno sarà ferito... verrà."
@@ -6328,7 +6862,7 @@ Vorresti... essere il mio faro?]]
     Text = "Abbiamo vinto? Questo è... bene."
   },
   Voice_5384_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5387_AwakerVoiceContent = {
     Text = "Per la pace!"
@@ -6361,7 +6895,7 @@ Vorresti... essere il mio faro?]]
     Text = "Esaltazione: II"
   },
   Voice_5392_AwakerVoiceContent = {
-    Text = "Uvhash... Mi ricorda mio fratello, riportando alla mente memorie di giorni bui, freddi e insonni."
+    Text = "Uvhash... Mi ricorda mio fratello, riportandomi alla mente quei giorni bui, freddi e insonni."
   },
   Voice_5392_AwakerVoiceTitle = {
     Text = "Chiacchiere: Su Uvhash"
@@ -6497,7 +7031,7 @@ Vorresti... essere il mio faro?]]
     Text = "Niente male, eh? Ora, il mio compenso. — Cosa? Pensavi che fosse gratis?!"
   },
   Voice_5411_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5412_AwakerVoiceContent = {
     Text = "Vengo da Cité. Là tutti vogliono essere attori; nessuno si accontenta di restare a guardare. In realtà, non siamo che le misere note a piè di pagina della città."
@@ -6517,7 +7051,9 @@ Vorresti... essere il mio faro?]]
   Voice_5414_AwakerVoiceTitle = {
     Text = "Indagine interrotta"
   },
-  Voice_5415_AwakerVoiceContent = {Text = "Indietro!"},
+  Voice_5415_AwakerVoiceContent = {
+    Text = "Fatti da parte!"
+  },
   Voice_5415_AwakerVoiceTitle = {Text = "Colpo: II"},
   Voice_5416_AwakerVoiceContent = {Text = "Hmph!"},
   Voice_5416_AwakerVoiceTitle = {Text = "Colpo: I"},
@@ -6525,7 +7061,7 @@ Vorresti... essere il mio faro?]]
     Text = "Al vostro comando!"
   },
   Voice_5417_AwakerVoiceTitle = {Text = "Colpo: I"},
-  Voice_5418_AwakerVoiceContent = {Text = "Folle"},
+  Voice_5418_AwakerVoiceContent = {Text = "Sciocco!"},
   Voice_5418_AwakerVoiceTitle = {Text = "Colpo: I"},
   Voice_5419_AwakerVoiceContent = {
     Text = "...Eh? Mi stai chiamando? Non sentivo mentre riparavo la motocicletta... A proposito, gentile straniero, hai visto la mia chiave inglese?"
@@ -6582,13 +7118,13 @@ Vorresti... essere il mio faro?]]
     Text = "Che bel \"Lieto Fine\". Non è vero?"
   },
   Voice_5425_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5426_AwakerVoiceContent = {
     Text = "Un teschio niente male come trofeo... Non regge il confronto con i pezzi migliori della mia collezione, ma il brivido della caccia è sempre esaltante. Invitatemi anche la prossima volta."
   },
   Voice_5426_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5427_AwakerVoiceContent = {Text = "Hmm..."},
   Voice_5427_AwakerVoiceTitle = {
@@ -6598,7 +7134,7 @@ Vorresti... essere il mio faro?]]
     Text = "Un'ancella professionista eliminerà tutto per il suo Padrone, inclusi i malvagi~"
   },
   Voice_5428_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5429_AwakerVoiceContent = {
     Text = "Ormai siamo complici, no? Se mai finirai per strada, non ti lascerò sopravvivere di avanzi."
@@ -6671,7 +7207,7 @@ Vorresti... essere il mio faro?]]
     Text = "Potenziamento: III"
   },
   Voice_5441_AwakerVoiceContent = {
-    Text = "Ugh! Questo squallore e disordine ovunque... Riesco a malapena a trovare un posto adatto dove posare il piede. E sia, offrimi la tua schiena morbida, mortale."
+    Text = "Ugh! Che squallore e che disordine, dappertutto... Faccio fatica persino a trovare un posto adatto dove posare il piede. Ebbene, offrimi la tua morbida schiena, mortale."
   },
   Voice_5441_AwakerVoiceTitle = {Text = "Risveglio"},
   Voice_5442_AwakerVoiceContent = {
@@ -6753,7 +7289,7 @@ Vorresti... essere il mio faro?]]
     Text = "Istruzione completa... Ah. Ho combinato un altro pasticcio..."
   },
   Voice_5452_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5453_AwakerVoiceContent = {
     Text = "Ah, questo è esattamente il pezzo di cui avevo bisogno, grazie! ...Eh? Ti ho chiesto io di cercarlo? Non lo ricordo affatto. Sei sicuro di non sbagliarti?"
@@ -6762,7 +7298,7 @@ Vorresti... essere il mio faro?]]
     Text = "Chat: A proposito dei Pezzi di Ricambio"
   },
   Voice_5454_AwakerVoiceContent = {
-    Text = "Le Ispirazioni fluiscono senza sosta..."
+    Text = "L'ispirazione scorre senza fine..."
   },
   Voice_5454_AwakerVoiceTitle = {
     Text = "Potenziamento: III"
@@ -6993,7 +7529,7 @@ Vorresti... essere il mio faro?]]
     Text = "Posso trasformare questi individui sconfitti nei miei Schiavi?"
   },
   Voice_5463_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5464_AwakerVoiceContent = {Text = "Heh."},
   Voice_5464_AwakerVoiceTitle = {
@@ -7041,7 +7577,7 @@ Vorresti... essere il mio faro?]]
     Text = "Con abbastanza fortuna, chiunque può essere invincibile."
   },
   Voice_5472_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5473_AwakerVoiceContent = {
     Text = "Oh, ti sto causando dolore?"
@@ -7341,7 +7877,7 @@ Ti sei nascosto bene? Sto per inserire la spada~ Oh, ti assicuro che non ci sono
     Text = "Indagine interrotta"
   },
   Voice_5517_AwakerVoiceContent = {
-    Text = "Ah! Che ore sono?! Scusa, Maestro... Non dovrei oziare! Ma... sono così stanca... Per favoreee?"
+    Text = "Ah! Che ore sono?! Mi dispiace, Padrone... Non dovrei poltrire! Ma... sono così stanca... Per favoreee?"
   },
   Voice_5517_AwakerVoiceTitle = {
     Text = "Chiacchiere: Tocco"
@@ -7398,7 +7934,7 @@ Ti sei nascosto bene? Sto per inserire la spada~ Oh, ti assicuro che non ci sono
     Text = "Ben fatto. È ora di celebrare la vittoria con un barile di rum!"
   },
   Voice_5524_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5525_AwakerVoiceContent = {Text = "Sparisci."},
   Voice_5525_AwakerVoiceTitle = {Text = "Colpo: II"},
@@ -7412,7 +7948,7 @@ Ti sei nascosto bene? Sto per inserire la spada~ Oh, ti assicuro che non ci sono
     Text = "La sensazione di essere schiacciati sotto i miei piedi dev'essere assolutamente divina~"
   },
   Voice_5527_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5528_AwakerVoiceContent = {Text = "Resisti!"},
   Voice_5528_AwakerVoiceTitle = {
@@ -7428,7 +7964,7 @@ Ti sei nascosto bene? Sto per inserire la spada~ Oh, ti assicuro che non ci sono
     Text = "È già finita? ... La mia eccitazione stava appena iniziando a risvegliarsi."
   },
   Voice_5530_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5531_AwakerVoiceContent = {
     Text = "Ehi, smettila di armeggiare col mio corpo. I veri guerrieri non si affidano mai ad aiuti esterni."
@@ -7540,7 +8076,7 @@ Ti sei nascosto bene? Sto per inserire la spada~ Oh, ti assicuro che non ci sono
   },
   Voice_5548_AwakerVoiceContent = {Text = "Ha!"},
   Voice_5548_AwakerVoiceTitle = {Text = "Difesa: I"},
-  Voice_5549_AwakerVoiceContent = {Text = "Hmph"},
+  Voice_5549_AwakerVoiceContent = {Text = "Hmph."},
   Voice_5549_AwakerVoiceTitle = {Text = "Difesa: II"},
   Voice_5550_AwakerVoiceContent = {
     Text = "Ramona è l'unica qui che meriti il mio tempo. È piuttosto dotata con la lama. Gli altri sono così rigidi e noiosi... Sei come loro? Ti piace davvero scrivere quei tediosi rapporti di missione?"
@@ -7552,7 +8088,7 @@ Ti sei nascosto bene? Sto per inserire la spada~ Oh, ti assicuro che non ci sono
     Text = "Non degno di menzione."
   },
   Voice_5551_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5552_AwakerVoiceContent = {
     Text = [[
@@ -7581,7 +8117,7 @@ Tu sei una mamma buona.]]
     Text = "Si sblocca al Livello di Illuminazione 1"
   },
   Voice_5555_AwakerVoiceContent = {
-    Text = "Il sangue dei morenti è un liquido viscido. Basta un lieve taglio al collo, e il sangue scorre tra i denti, trasformandosi in rivoli caldi che lentamente mi riempiono il ventre... Heh. Delizioso."
+    Text = "Il sangue dei moribondi è un liquido vischioso. Basta un leggero taglio al collo e il sangue scorre tra i denti, trasformandosi in rivoli caldi che mi riempiono lentamente la pancia... Heh. Delizioso."
   },
   Voice_5555_AwakerVoiceTitle = {
     Text = "Chiacchiere: Sul Sangue"
@@ -7676,7 +8212,7 @@ Tu sei una mamma buona.]]
   Voice_5568_UnlockDesc = {
     Text = "Si sblocca al Livello di Affinità 10"
   },
-  Voice_5569_AwakerVoiceContent = {Text = "D'accordo."},
+  Voice_5569_AwakerVoiceContent = {Text = "OK."},
   Voice_5569_AwakerVoiceTitle = {Text = "Colpo: I"},
   Voice_5570_AwakerVoiceContent = {Text = "Sparisci."},
   Voice_5570_AwakerVoiceTitle = {Text = "Colpo: II"},
@@ -7684,7 +8220,7 @@ Tu sei una mamma buona.]]
     Text = "Possano le mie preghiere risuonare come campane mattutine, destando dal dormiveglia la Terra dei Bianchi Uccelli..."
   },
   Voice_5571_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5572_AwakerVoiceContent = {
     Text = "Non avrei mai pensato che qualcuno oltre a Tintura potesse accettarmi. Sono felice di averti incontrato, Custode. Farò del mio meglio per imparare a controllare il mio Potere, così quando ti abbraccerò non ti prosciugherò la forza vitale... Un abbraccio, giusto? Il modo umano di esprimere gratitudine?"
@@ -8085,7 +8621,7 @@ Tu sei una mamma buona.]]
   Voice_5629_UnlockDesc = {
     Text = "Si sblocca dopo aver ottenuto il Risveglio \"Miryam\""
   },
-  Voice_5630_AwakerVoiceContent = {Text = "Certo."},
+  Voice_5630_AwakerVoiceContent = {Text = "Sì!"},
   Voice_5630_AwakerVoiceTitle = {
     Text = "Abilità Speciale: I"
   },
@@ -8129,7 +8665,7 @@ Tu sei una mamma buona.]]
     Text = "Chiacchiere: A proposito del Custode - 1"
   },
   Voice_56319_AwakerVoiceContent = {
-    Text = "La bellezza dei fiori in boccio è pari alla tristezza del loro appassire. Per quante volte provi dolore, non posso fare a meno di fermarmi a piangerli. Se li ignorassi per paura della sofferenza, quanto sarebbero tristi questi fiori..."
+    Text = "La bellezza dei fiori che sbocciano è pari alla tristezza del loro appassire. Non importa quante volte provi dolore, non posso fare a meno di fermarmi e piangere per loro. Se li ignorassi per paura della sofferenza, quanto sarebbero tristi questi fiori..."
   },
   Voice_56319_AwakerVoiceTitle = {
     Text = "Chiacchiere: A proposito del suo Pain"
@@ -8246,7 +8782,7 @@ Tu sei una mamma buona.]]
     Text = "Abilità: IV"
   },
   Voice_5637_AwakerVoiceContent = {
-    Text = "(Un gemito soffocato di sopportazione)"
+    Text = "(Un cauto, soffocato gemito di sopportazione)"
   },
   Voice_5637_AwakerVoiceTitle = {
     Text = "Colpo Subito: IV"
@@ -8364,7 +8900,7 @@ Tu sei una mamma buona.]]
     Text = "Non ho ancora finito... Che ne dici di alzarti, così posso ucciderti di nuovo?"
   },
   Voice_5652_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5654_AwakerVoiceContent = {
     Text = "Custode, devo parlarti. Prima di ottenere la vittoria finale, certi individui non dovrebbero concedersi tali stravaganze. Ricorda, io non combatto per la vita lussuosa di gente simile!"
@@ -8389,7 +8925,7 @@ Tu sei una mamma buona.]]
     Text = "Phew... ho così tanto sonno. Hai preparato dei rinfreschi decenti prima che vada a riposare?"
   },
   Voice_5658_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5659_AwakerVoiceContent = {
     Text = "Mamma, vuoi accarezzarli? Dicono che siano molto morbidi."
@@ -8508,7 +9044,7 @@ Tu sei una mamma buona.]]
   Voice_5677_AwakerVoiceTitle = {
     Text = "Colpo Subito: I"
   },
-  Voice_5678_AwakerVoiceContent = {Text = "Ahi..."},
+  Voice_5678_AwakerVoiceContent = {Text = "Fa male..."},
   Voice_5678_AwakerVoiceTitle = {
     Text = "Colpo Subito: III"
   },
@@ -8574,7 +9110,7 @@ Tu sei una mamma buona.]]
   },
   Voice_5686_AwakerVoiceTitle = {Text = "Difesa: I"},
   Voice_5687_AwakerVoiceContent = {
-    Text = "Cose che odio...? Nessuna. Odieresti forse un granello di polvere o una foglia?"
+    Text = "Le cose che detesto...? Nessuna. Odieresti un granello di polvere o una foglia?"
   },
   Voice_5687_AwakerVoiceTitle = {
     Text = "Chiacchiere: Ciò che odio"
@@ -8614,7 +9150,7 @@ Tu sei una mamma buona.]]
     Text = "Colpo Subito: II"
   },
   Voice_5694_AwakerVoiceContent = {
-    Text = "(Un gemito soffocato di sopportazione)"
+    Text = "(Un cauto, soffocato gemito di sopportazione)"
   },
   Voice_5694_AwakerVoiceTitle = {
     Text = "Colpo Subito: III"
@@ -8750,7 +9286,7 @@ Tu sei una mamma buona.]]
     Text = "Waah, che paura!"
   },
   Voice_5715_AwakerVoiceTitle = {Text = "Difesa: I"},
-  Voice_5716_AwakerVoiceContent = {Text = "Ugh..."},
+  Voice_5716_AwakerVoiceContent = {Text = "Urgh..."},
   Voice_5716_AwakerVoiceTitle = {Text = "Difesa: I"},
   Voice_5717_AwakerVoiceContent = {
     Text = "Salve, mio caro nuovo Padrone! Il menu di oggi comprende budino di lumache, stufato di rospo e vino di fiamma verde. Cosa gradite?"
@@ -8832,7 +9368,7 @@ Tu sei una mamma buona.]]
   Voice_5732_AwakerVoiceTitle = {
     Text = "Colpo Subito: II"
   },
-  Voice_5733_AwakerVoiceContent = {Text = "Ahi..."},
+  Voice_5733_AwakerVoiceContent = {Text = "Fa male..."},
   Voice_5733_AwakerVoiceTitle = {
     Text = "Colpo Subito: IV"
   },
@@ -8957,7 +9493,7 @@ Tu sei una mamma buona.]]
     Text = "Si sblocca al Livello di Illuminazione 2"
   },
   Voice_5755_AwakerVoiceContent = {
-    Text = "Tu sei il mio amato servitore. So che tu lo chiami amico, compagno, camerata... Chiamalo come preferisci."
+    Text = "Sei il mio amato servitore. So che tu lo chiami amico, partner, compagno... Chiamalo come vuoi."
   },
   Voice_5755_AwakerVoiceTitle = {
     Text = "Chiacchiere: Sul Custode"
@@ -9023,7 +9559,7 @@ Tu sei una mamma buona.]]
     Text = "Chiacchiere: Ciò che odio"
   },
   Voice_5764_AwakerVoiceContent = {
-    Text = "Hmm? Perché sono tutti in silenzio? Karen odia la quiete. Vi racconto una storia. C'era una volta una montagna..."
+    Text = "Uhm? Perché sono tutti in silenzio? Karen odia il silenzio. Lasciate che vi racconti una storia. C'era una volta una montagna..."
   },
   Voice_5764_AwakerVoiceTitle = {
     Text = "Chiacchiere: Ciò che odio"
@@ -9115,7 +9651,7 @@ Tu sei una mamma buona.]]
     Text = "Colpo Subito: I"
   },
   Voice_5780_AwakerVoiceContent = {
-    Text = "Lascia fare a me."
+    Text = "Lo custodirò per te."
   },
   Voice_5780_AwakerVoiceTitle = {
     Text = "Abilità: II"
@@ -9133,7 +9669,7 @@ Tu sei una mamma buona.]]
     Text = "Sovra-Esaltazione: II"
   },
   Voice_5781_AwakerVoiceContent = {
-    Text = "Lascia fare a me."
+    Text = "Lo custodirò per te."
   },
   Voice_5781_AwakerVoiceTitle = {
     Text = "Abilità: IV"
@@ -9267,7 +9803,9 @@ Tu sei una mamma buona.]]
   Voice_57839_AwakerVoiceTitle = {
     Text = "Sovra-Esaltazione"
   },
-  Voice_5783_AwakerVoiceContent = {Text = "Indietro!"},
+  Voice_5783_AwakerVoiceContent = {
+    Text = "Fatti da parte!"
+  },
   Voice_5783_AwakerVoiceTitle = {Text = "Colpo: I"},
   Voice_57840_AwakerVoiceContent = {
     Text = "Tutti, attacchiamo insieme!"
@@ -9671,11 +10209,11 @@ Tu sei una mamma buona.]]
   Voice_5836_UnlockDesc = {
     Text = "Si sblocca al Livello di Illuminazione 1"
   },
-  Voice_5837_AwakerVoiceContent = {Text = "Indietro."},
-  Voice_5837_AwakerVoiceTitle = {Text = "Difesa: II"},
-  Voice_5838_AwakerVoiceContent = {
-    Text = "Fatti da parte."
+  Voice_5837_AwakerVoiceContent = {
+    Text = "Resta indietro."
   },
+  Voice_5837_AwakerVoiceTitle = {Text = "Difesa: II"},
+  Voice_5838_AwakerVoiceContent = {Text = "Spostati."},
   Voice_5838_AwakerVoiceTitle = {Text = "Difesa: I"},
   Voice_5839_AwakerVoiceContent = {
     Text = "Le mie vene pulsano della volontà di sopravvivere, urlano e mi spingono a versare il mio sangue su ogni centimetro di questo pianeta... Ah, ho divagato troppo a lungo; vi prego di perdonarmi. Sono Thais. Mi avete evocata? Siete pronti a fondervi con me?"
@@ -9694,7 +10232,7 @@ Tu sei una mamma buona.]]
     Text = "Chiacchiere: Ciò che mi piace"
   },
   Voice_5842_AwakerVoiceContent = {
-    Text = "Il sapore dell'Esilio e della deriva in mare aperto... Una volta è stata più che sufficiente."
+    Text = "Il sapore dell'esilio e della deriva in mare aperto... Una volta è bastata."
   },
   Voice_5842_AwakerVoiceTitle = {
     Text = "Indagine interrotta"
@@ -9735,7 +10273,7 @@ Tu sei una mamma buona.]]
     Text = "Che questa vittoria sia incisa in versi."
   },
   Voice_5850_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5851_AwakerVoiceContent = {
     Text = "Diventa più forte~"
@@ -10277,7 +10815,7 @@ Tu sei una mamma buona.]]
     Text = "Tutto è andato bene. Puoi issare le vele trionfanti."
   },
   Voice_5944_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_5945_AwakerVoiceContent = {
     Text = "Stai lontano. Desideri diventare il mio trastullo? O forse un sacrificio per la Divina Nascita?"
@@ -10589,7 +11127,7 @@ Tu sei una mamma buona.]]
     Text = "Abilità: I"
   },
   Voice_5991_AwakerVoiceContent = {
-    Text = "Pandia... Lei chiama QUELLO essere una dominatrice? Haha... Concedimi un momento di divertimento. Gli umani sono ancora troppo teneri di cuore; tutto ciò che fanno sembra un mero gioco da bambini."
+    Text = "Pandia... Lei chiama QUELLA cosa essere una dominatrice? Haha... Concedimi un momento di divertimento. Gli umani hanno ancora il cuore troppo tenero; tutto ciò che fanno sembra un semplice gioco da bambini."
   },
   Voice_5991_AwakerVoiceTitle = {
     Text = "Chiacchiere: A proposito di Pandia"
@@ -10646,7 +11184,7 @@ Tu sei una mamma buona.]]
   Voice_6000_AwakerVoiceTitle = {
     Text = "Colpo Subito: II"
   },
-  Voice_6001_AwakerVoiceContent = {Text = "Certo."},
+  Voice_6001_AwakerVoiceContent = {Text = "Bene."},
   Voice_6001_AwakerVoiceTitle = {
     Text = "Colpo Subito: IV"
   },
@@ -10711,7 +11249,7 @@ Tu sei una mamma buona.]]
     Text = "Non abbassare la guardia."
   },
   Voice_6012_AwakerVoiceTitle = {Text = "Difesa: I"},
-  Voice_6013_AwakerVoiceContent = {Text = "Hmph"},
+  Voice_6013_AwakerVoiceContent = {Text = "Hmph."},
   Voice_6013_AwakerVoiceTitle = {Text = "Difesa: II"},
   Voice_6014_AwakerVoiceContent = {Text = "Basta!"},
   Voice_6014_AwakerVoiceTitle = {
@@ -10824,7 +11362,7 @@ Tu sei una mamma buona.]]
   Voice_6032_AwakerVoiceContent = {Text = "Hah!"},
   Voice_6032_AwakerVoiceTitle = {Text = "Colpo: I"},
   Voice_6033_AwakerVoiceContent = {
-    Text = "Assolutamente straordinario... Una tua osservazione casuale ha risolto un problema creativo che mi tormentava da mesi."
+    Text = "Assolutamente incredibile... Una tua osservazione buttata lì ha risolto un problema creativo che mi tormentava da mesi."
   },
   Voice_6033_AwakerVoiceTitle = {
     Text = "Illuminare: Osservazione"
@@ -10974,7 +11512,7 @@ Tu sei una mamma buona.]]
     Text = "Spero che la prossima volta la mia terra natia risponda al mio richiamo."
   },
   Voice_6051_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6052_AwakerVoiceContent = {
     Text = "Lucchetto rilasciato."
@@ -11011,7 +11549,7 @@ Tu sei una mamma buona.]]
     Text = "Finalmente è finita. Basta vedere quelle cose nere e viscide..."
   },
   Voice_6057_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6058_AwakerVoiceContent = {
     Text = "Per tutto ciò che mi hai donato, il tuo amore è ormai divenuto tutt'uno con il mio..."
@@ -11298,7 +11836,7 @@ Tu sei una mamma buona.]]
   Voice_60985_AwakerVoiceTitle = {Text = "Risveglio"},
   Voice_60986_AwakerVoiceContent = {
     Text = [[
-Una volta ho incontrato qualcuno con una comprensione quasi istintiva della musica. I concerti e le sinfonie creati da questa persona erano indimenticabili.
+Una volta ho incontrato qualcuno con una comprensione quasi istintiva della musica. I concerti e le sinfonie create da questa persona erano indimenticabili.
 Un vero genio.]]
   },
   Voice_60986_AwakerVoiceTitle = {
@@ -11346,7 +11884,7 @@ Un vero genio.]]
   Voice_60991_UnlockDesc = {
     Text = "Si sblocca al Livello di Illuminazione 11"
   },
-  Voice_60992_AwakerVoiceContent = {Text = "Hmm."},
+  Voice_60992_AwakerVoiceContent = {Text = "Ugh."},
   Voice_60992_AwakerVoiceTitle = {
     Text = "Colpo Subito: I"
   },
@@ -11356,7 +11894,7 @@ Un vero genio.]]
   Voice_60993_AwakerVoiceTitle = {
     Text = "Colpo Subito: II"
   },
-  Voice_60994_AwakerVoiceContent = {Text = "Hmm."},
+  Voice_60994_AwakerVoiceContent = {Text = "Ugh."},
   Voice_60994_AwakerVoiceTitle = {
     Text = "Colpo Subito: III"
   },
@@ -11401,7 +11939,7 @@ Un vero genio.]]
   },
   Voice_61000_AwakerVoiceContent = {
     Text = [[
-Un tempo venivo lodato, ma... quello non era vero talento.
+Una volta sono stato elogiato, ma... quello non era vero talento.
 Le mie opere erano mere imitazioni dei miei predecessori.]]
   },
   Voice_61000_AwakerVoiceTitle = {
@@ -11429,7 +11967,7 @@ Le mie opere erano mere imitazioni dei miei predecessori.]]
   Voice_61004_AwakerVoiceContent = {
     Text = [[
 La danzatrice verde possedeva un'eleganza degna di essere la prima ballerina di una compagnia di corte.
-Se ne avessi l'occasione, spererei davvero di poter collaborare.]]
+Se ne avessi l'occasione, spero davvero che potremmo collaborare.]]
   },
   Voice_61004_AwakerVoiceTitle = {
     Text = "Chiacchiere: A proposito di Liz"
@@ -11543,7 +12081,7 @@ Se ne avessi l'occasione, spererei davvero di poter collaborare.]]
     Text = "Si sblocca al Livello di Affinità 10"
   },
   Voice_61021_AwakerVoiceContent = {
-    Text = "Preferisco esprimermi attraverso la musica piuttosto che con le parole. Ma comunicare con te è come dirigere un'orchestra che ha provato innumerevoli volte — fluido, e spesso piacevolmente sorprendente.\nOccupi un posto speciale sia per la musica che per me."
+    Text = "Preferisco esprimermi attraverso la musica piuttosto che con le parole. Ma comunicare con te è come dirigere un'orchestra che ha provato innumerevoli volte—fluido, e spesso piacevolmente sorprendente.\nOccupi un posto speciale sia per la musica che per me."
   },
   Voice_61021_AwakerVoiceTitle = {
     Text = "Affinità: IV"
@@ -11552,7 +12090,7 @@ Se ne avessi l'occasione, spererei davvero di poter collaborare.]]
     Text = "Si sblocca al Livello di Affinità 8"
   },
   Voice_61022_AwakerVoiceContent = {
-    Text = "In una sinfonia, il coordinamento tra gli strumenti è cruciale; il modo in cui ogni sezione entra ed esce conferisce un'esperienza diversa alla musica.\nQuello che intendo è che, se comandare i Risvegliati è un'esecuzione, te la stai cavando bene."
+    Text = "In una sinfonia, il coordinamento tra gli strumenti è cruciale; il modo in cui ogni sezione entra ed esce dona un'esperienza diversa alla musica.\nQuello che intendo è che, se comandare i Risvegliatori fosse un'esibizione, te la stai cavando bene."
   },
   Voice_61022_AwakerVoiceTitle = {
     Text = "Affinità: III"
@@ -11573,7 +12111,7 @@ Se ne avessi l'occasione, spererei davvero di poter collaborare.]]
     Text = "Esecuzione perfetta."
   },
   Voice_61024_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_61025_AwakerVoiceContent = {Text = "Forte!"},
   Voice_61025_AwakerVoiceTitle = {Text = "Colpo: I"},
@@ -11730,7 +12268,7 @@ Se ne avessi l'occasione, spererei davvero di poter collaborare.]]
     Text = "Si sblocca al Livello di Illuminazione 1"
   },
   Voice_6124_AwakerVoiceContent = {
-    Text = "Hmm... Stai migliorando nei massaggi. Bella applicazione di pressione~"
+    Text = "Hmm... Stai diventando più brava a fare i massaggi. Bella pressione~"
   },
   Voice_6124_AwakerVoiceTitle = {
     Text = "Chiacchiere: Tocco"
@@ -11784,7 +12322,7 @@ Se ne avessi l'occasione, spererei davvero di poter collaborare.]]
     Text = "Si sblocca al Livello di Affinità 10"
   },
   Voice_6132_AwakerVoiceContent = {
-    Text = "Un tempo lavoravo fino a mezzanotte ogni giorno—filare, lavare, pulire, badare ai bambini, persino rovistare tra i rifiuti... Facevo qualsiasi cosa per guadagnare. A quei tempi, vivere era solo sopravvivere. Ora abbiamo cibo fresco, un letto caldo e un padrone gentile come te... Va oltre i miei sogni più sfrenati."
+    Text = "Una volta lavoravo fino a mezzanotte ogni giorno: filavo, lavavo, pulivo, facevo da babysitter, e persino rovistavo tra i rifiuti... Facevo di tutto per guadagnare. Allora, vivere significava soltanto sopravvivere. Ora abbiamo cibo fresco, un letto caldo e un padrone gentile come te... È più di quanto avrei mai potuto sognare."
   },
   Voice_6132_AwakerVoiceTitle = {
     Text = "Affinità: IV"
@@ -11811,7 +12349,7 @@ Se ne avessi l'occasione, spererei davvero di poter collaborare.]]
     Text = "Si sblocca al Livello di Affinità 4"
   },
   Voice_6135_AwakerVoiceContent = {
-    Text = "Mi sento alla grande in questo momento. Cosa? Dici che la mia mente è stata presa da qualcos'altro? N-non è possibile... ehm..."
+    Text = "Mi sento benissimo, in questo momento. Cosa? Dici che la mia mente è stata presa da qualcos'altro? N-non è possibile... eh..."
   },
   Voice_6135_AwakerVoiceTitle = {
     Text = "Affinità: I"
@@ -11902,7 +12440,7 @@ Se ne avessi l'occasione, spererei davvero di poter collaborare.]]
     Text = "Questi deboli non meritano nemmeno la mia lama."
   },
   Voice_6149_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6150_AwakerVoiceContent = {
     Text = "Spiegare l'arte è ridicolo quanto spiegare le azioni ferroviarie — per favore, non rendete la vita più difficile a noi artisti."
@@ -11929,7 +12467,7 @@ Se ne avessi l'occasione, spererei davvero di poter collaborare.]]
     Text = "Esaltazione"
   },
   Voice_6154_AwakerVoiceContent = {
-    Text = "Hmph, insolente."
+    Text = "Hmph. Rozzi insolenti."
   },
   Voice_6154_AwakerVoiceTitle = {
     Text = "Indagine avviata"
@@ -12069,7 +12607,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Colpo Subito: I"
   },
   Voice_6174_AwakerVoiceContent = {
-    Text = "Ugh! La tua temperatura è un po' alta per il corallo. Ma... è calda e intensa. Mi piace."
+    Text = "Ugh! La tua temperatura è un po' troppo alta per un corallo. Ma... è calda e intensa. Mi piace."
   },
   Voice_6174_AwakerVoiceTitle = {
     Text = "Chiacchiere: Tocco"
@@ -12145,7 +12683,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Il registro di combattimento è stato archiviato. Grazie per il vostro duro lavoro, Custode."
   },
   Voice_6185_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6186_AwakerVoiceContent = {Text = "(Gemito)"},
   Voice_6186_AwakerVoiceTitle = {
@@ -12216,7 +12754,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Chiacchiere: Sul Custode"
   },
   Voice_6200_AwakerVoiceContent = {
-    Text = "Sono davvero, davvero eccitata in questo momento... Se tieni ancora alla vita, è meglio che ti allontani da me."
+    Text = "In questo momento sono davvero, davvero eccitato... Se vuoi ancora vivere, faresti meglio a starmi alla larga."
   },
   Voice_6200_AwakerVoiceTitle = {
     Text = "Potenziamento: II"
@@ -12234,7 +12772,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "La gloria della vittoria è vostra, mio signore."
   },
   Voice_6202_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6203_AwakerVoiceContent = {
     Text = "T-Ti prego, sono tutta piena~"
@@ -12354,7 +12892,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Si sblocca al Livello di Illuminazione 11"
   },
   Voice_6220_AwakerVoiceContent = {
-    Text = "Ho visto... Quella cosa risalire dall'Oscurità del pozzo; innumerevoli Occhi apparire sul suo uovo di carne. Mi fissavano, mi chiamavano... Dio del Labirinto!"
+    Text = "L'ho visto... Saliva dall'oscurità del pozzo; innumerevoli occhi comparivano sul suo uovo di carne. Mi fissavano, chiamandomi... Dio Labirinto!"
   },
   Voice_6220_AwakerVoiceTitle = {
     Text = "Illuminare: Fioritura"
@@ -12492,7 +13030,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Abilità: I"
   },
   Voice_6242_AwakerVoiceContent = {
-    Text = "Sorrisi e buone maniere fungono da corazza, aiutandomi a mantenere le distanze dagli altri ed evitare fastidi tediosi. Quanto al mio vero io... non mi dispiace mostrartelo."
+    Text = "Sorrisi e buone maniere sono uno strato di armatura: mi aiutano a mantenere le distanze dagli altri e a evitare fastidiose seccature. Quanto al mio vero io... non mi dispiace mostrartelo."
   },
   Voice_6242_AwakerVoiceTitle = {
     Text = "Affinità: IV"
@@ -12501,7 +13039,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Si sblocca al Livello di Affinità 8"
   },
   Voice_6243_AwakerVoiceContent = {
-    Text = "I miei pensieri si accumulano come calcare bianco e vengono plasmati in splendido corallo. Si fondono con me, pulsando col mio battito cardiaco... Vorrai ascoltarli?"
+    Text = "I miei pensieri si accumulano come calcare bianco e vengono levigati in splendidi coralli. Si fondono con me, pulsando al ritmo del mio cuore... Vuoi ascoltare?"
   },
   Voice_6243_AwakerVoiceTitle = {
     Text = "Affinità: V"
@@ -12588,7 +13126,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Niente male; questa è la gloria di un guerriero!"
   },
   Voice_6258_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6259_AwakerVoiceContent = {
     Text = "Tu! Come hai potuto far entrare quella Donna qui?! Stabilisci immediatamente un perimetro! Tienila ad almeno cinquanta passi da me!"
@@ -12673,10 +13211,10 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Continua così! I tuoi voti finali sono promettenti."
   },
   Voice_6273_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6274_AwakerVoiceContent = {
-    Text = "Ho sentito che un ladro dei bassifondi si è fatto vivo, portandosi dietro un topo grasso? Hehehe... Guardate come elimino questa minaccia per il mio Maestro!"
+    Text = "Ho sentito che è arrivato un ladro dei bassifondi, con un ratto grasso al seguito? Hehehe... Ora vedrai come eliminerò questa minaccia per il mio Padrone!"
   },
   Voice_6274_AwakerVoiceTitle = {
     Text = "Chiacchiere: Su Jenkin"
@@ -12835,7 +13373,9 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
   },
   Voice_6298_AwakerVoiceContent = {Text = "Ha!"},
   Voice_6298_AwakerVoiceTitle = {Text = "Colpo: I"},
-  Voice_6299_AwakerVoiceContent = {Text = "Indietro!"},
+  Voice_6299_AwakerVoiceContent = {
+    Text = "Fatti da parte!"
+  },
   Voice_6299_AwakerVoiceTitle = {Text = "Colpo: I"},
   Voice_6300_AwakerVoiceContent = {
     Text = "Come osi infliggermi un'umiliazione simile..."
@@ -12994,7 +13534,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Abilità: II"
   },
   Voice_6329_AwakerVoiceContent = {
-    Text = "Ti hanno mai iniettato della D-melma nelle vene? La melassa nera si avvolge attorno al cuore come una vipera, e poi... boom! Il tuo Corpo esplode in un caldo ammasso di polpa. Disgustoso, ma efficace."
+    Text = "Ti è mai stata iniettata D-melma nelle vene? La melma nera si avvolge intorno al cuore come una vipera e poi... boom! Il tuo corpo esplode in un ammasso molle e sanguinolento. Disgustoso, ma efficace."
   },
   Voice_6329_AwakerVoiceTitle = {
     Text = "Chiacchiere: Sulla Dissoluzione"
@@ -13027,7 +13567,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Indagine avviata"
   },
   Voice_6334_AwakerVoiceContent = {
-    Text = "Le tue occhiaie peggiorano... Perché affaticarti così? Dovresti essere più come me e imparare a concederti l'ozio."
+    Text = "Le tue occhiaie stanno peggiorando... Perché ti affatichi tanto? Dovresti fare come me e imparare a goderti il tempo libero."
   },
   Voice_6334_AwakerVoiceTitle = {
     Text = "Illuminare: Meditazione"
@@ -13045,7 +13585,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Si sblocca al Livello di Illuminazione 1"
   },
   Voice_6336_AwakerVoiceContent = {
-    Text = "Bene... Mi avvicino alla mia forma originaria."
+    Text = "Bene... Mi sto avvicinando alla mia forma originale."
   },
   Voice_6336_AwakerVoiceTitle = {
     Text = "Illuminare: Elevazione"
@@ -13054,7 +13594,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Si sblocca al Livello di Illuminazione 11"
   },
   Voice_6337_AwakerVoiceContent = {
-    Text = "Questo è il Potere per contrastare la \"Corruzione Verde\"... Hai toccato qualcosa di proibito. Quanto a me, non ti lascerò mai più andare."
+    Text = "Questo è il potere che contrasta la «Corruzione Verde»... Hai toccato qualcosa di proibito. Quanto a me, non ti lascerò mai più andare."
   },
   Voice_6337_AwakerVoiceTitle = {
     Text = "Illuminare: Fioritura"
@@ -13063,7 +13603,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Si sblocca al Livello di Illuminazione 15"
   },
   Voice_6338_AwakerVoiceContent = {
-    Text = "Shh... Il bagliore mattutino della valle — dev'essere la prima volta che lo vedi, no? Consideralo la tua ricompensa per la lealtà."
+    Text = "Shh... La luce del mattino nella valle: dev'essere la prima volta che la vedi, vero? Considerala la tua ricompensa per la lealtà."
   },
   Voice_6338_AwakerVoiceTitle = {
     Text = "Illuminare: Riflessione"
@@ -13137,13 +13677,13 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "L'avventura è emozionante proprio come nelle storie! Qual era quella storia...?"
   },
   Voice_6348_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6349_AwakerVoiceContent = {
     Text = "...Hic. Ah, scusa, ho consumato troppa energia di nuovo."
   },
   Voice_6349_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6350_AwakerVoiceContent = {
     Text = "Una volta dentro un involucro umano, persi ogni contatto con i miei simili. Sono terrorizzata al pensiero che gli altri non siano sfuggiti al demone e che io possa essere l'ultima della mia specie... Ti prego, Custode, salvami! Lasciami restare al tuo fianco, non abbandonarmi all'oscurità..."
@@ -13319,7 +13859,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Abbiamo vinto. Sei felice? Che sensazione dà essere \"felici\"?"
   },
   Voice_6373_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6374_AwakerVoiceContent = {
     Text = "Cose che mi piacciono? Mi piacciono le ninne nanne di Tintura... Certo, anche il tuo canto è meraviglioso!"
@@ -13595,7 +14135,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Non puoi spaventarmi."
   },
   Voice_6417_AwakerVoiceTitle = {Text = "Difesa: II"},
-  Voice_6418_AwakerVoiceContent = {Text = "Attento!"},
+  Voice_6418_AwakerVoiceContent = {Text = "Attenta!"},
   Voice_6418_AwakerVoiceTitle = {Text = "Difesa: I"},
   Voice_6419_AwakerVoiceContent = {
     Text = "Un mondo intatto dal Pianto, incontaminato dal dolore, libero dalla pena e immune dalla sofferenza... forse un'Illusione irraggiungibile, ma è l'ideale che ho perseguito per tutta la vita."
@@ -13681,7 +14221,9 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
   Voice_6432_AwakerVoiceTitle = {
     Text = "Chiacchiere: Sulla Dissoluzione"
   },
-  Voice_6433_AwakerVoiceContent = {Text = "Avanti."},
+  Voice_6433_AwakerVoiceContent = {
+    Text = "Su, avvicinati."
+  },
   Voice_6433_AwakerVoiceTitle = {Text = "Difesa: I"},
   Voice_6434_AwakerVoiceContent = {
     Text = "Niente male, suppongo."
@@ -13709,7 +14251,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Si sblocca al Livello di Affinità 6"
   },
   Voice_6438_AwakerVoiceContent = {
-    Text = "Ti svelo un segreto... In realtà detesto il sangue. Ne odio il colore, il sapore. Ma non posso vivere senza... Ingoio il sangue, poi lo vomito tutto... Ah, come mi odio."
+    Text = "Ti svelo un segreto... In realtà detesto il sangue. Odio il suo colore, il suo sapore. Ma non posso vivere senza... Ingoio il sangue, poi lo vomito tutto... Ah, quanto odio me stesso."
   },
   Voice_6438_AwakerVoiceTitle = {
     Text = "Affinità: II"
@@ -13950,7 +14492,7 @@ Sono solo un ragazzino, non vorrai mica pretendere troppo da me, vero?]]
     Text = "Chiacchiere: Ciò che mi piace"
   },
   Voice_6470_AwakerVoiceContent = {
-    Text = "Pickman e io stiamo lavorando a un'affascinante installazione artistica, esplorando la ricostruzione del rappresentazionismo astratto attraverso la decostruzione del primitivismo visivo... Eh, perché Aurita è svenuta?"
+    Text = "Pickman e io stiamo lavorando a delle affascinanti installazioni artistiche, esplorando la ricostruzione del rappresentazionismo astratto attraverso la decostruzione del primitivismo visivo... Eh? Perché Aurita è svenuta?"
   },
   Voice_6470_AwakerVoiceTitle = {
     Text = "Chiacchiere: Su Aurita"
@@ -14058,7 +14600,7 @@ Sto... sorridendo adesso?]]
   Voice_6483_AwakerVoiceTitle = {
     Text = "Impatto: Depressione: I"
   },
-  Voice_6484_AwakerVoiceContent = {Text = "Ahi..."},
+  Voice_6484_AwakerVoiceContent = {Text = "Fa male..."},
   Voice_6484_AwakerVoiceTitle = {
     Text = "Colpo Subito: Depressione: II"
   },
@@ -14074,7 +14616,7 @@ Sto... sorridendo adesso?]]
   Voice_6486_AwakerVoiceTitle = {
     Text = "Abilità: II"
   },
-  Voice_6487_AwakerVoiceContent = {Text = "Noioso."},
+  Voice_6487_AwakerVoiceContent = {Text = "Tedioso."},
   Voice_6487_AwakerVoiceTitle = {Text = "Difesa: II"},
   Voice_6488_AwakerVoiceContent = {
     Text = "(Esclamazione)"
@@ -14104,7 +14646,7 @@ Sto... sorridendo adesso?]]
     Text = "Che gli irriverenti si dissolvano in questa rovente quiete."
   },
   Voice_6492_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6493_AwakerVoiceContent = {
     Text = "Attento! Se infili la mano in un altro spazio dimensionale, potresti non riaverla indietro!"
@@ -14206,7 +14748,7 @@ Sto... sorridendo adesso?]]
   },
   Voice_6512_AwakerVoiceContent = {Text = "Osserva!"},
   Voice_6512_AwakerVoiceTitle = {Text = "Colpo: I"},
-  Voice_6513_AwakerVoiceContent = {Text = "Hmm...!"},
+  Voice_6513_AwakerVoiceContent = {Text = "Hngh...!"},
   Voice_6513_AwakerVoiceTitle = {Text = "Colpo: I"},
   Voice_6514_AwakerVoiceContent = {
     Text = "Il Cataclisma discende!"
@@ -14240,7 +14782,7 @@ Sto... sorridendo adesso?]]
     Text = "Ah, il mio vestito è sporco. Dovrei cambiarmi prima del prossimo salon."
   },
   Voice_6520_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6521_AwakerVoiceContent = {
     Text = "Mi sta raggiungendo, l'eterna oscurità... Nessuno può sfuggire..."
@@ -14264,7 +14806,7 @@ Sto... sorridendo adesso?]]
     Text = "Che il Suo amore divino riscaldi la tua anima."
   },
   Voice_6524_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6525_AwakerVoiceContent = {
     Text = "Mi piace vagare senza meta. Paludi, cimiteri, infermerie, castelli abbandonati... In questi luoghi trovo sempre delizie inaspettate."
@@ -14294,7 +14836,7 @@ Sto... sorridendo adesso?]]
     Text = "Taglia, taglia, squarcia. Proprio come hanno fatto a me... Hehe... HAHAHA!"
   },
   Voice_6529_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6530_AwakerVoiceContent = {
     Text = "Faresti meglio a non avvicinarti troppo a Lady Thais... No, non sono gelosa. Temo solo che qualcuno possa cadere nei suoi tranelli."
@@ -14322,7 +14864,7 @@ Sto... sorridendo adesso?]]
     Text = "Si sblocca al Livello di Illuminazione 1"
   },
   Voice_6533_AwakerVoiceContent = {
-    Text = "La mia città natale è bellissima! È una città di pietra in un lago. Ogni luna piena, danziamo in silenzio tra le fiamme, in adorazione... Onestamente, quando sono arrivata in questa scuola, mi mancava casa ogni notte e piangevo a letto. Ma ora ho una nuova casa e una nuova famiglia. Tutto sta migliorando!"
+    Text = "La mia città natale è bellissima! È una città di pietra in un lago. A ogni luna piena, danziamo in silenzio tra le fiamme, pregando... A dire il vero, quando sono arrivata per la prima volta in questa scuola, mi mancava casa ogni notte e piangevo a letto. Ma ora ho una nuova casa e una nuova famiglia. Va tutto sempre meglio!"
   },
   Voice_6533_AwakerVoiceTitle = {
     Text = "Affinità: V"
@@ -14359,7 +14901,7 @@ Sto... sorridendo adesso?]]
     Text = "Colpo Subito: I"
   },
   Voice_6539_AwakerVoiceContent = {
-    Text = "Risparmiami..."
+    Text = "Risparmiami!"
   },
   Voice_6539_AwakerVoiceTitle = {
     Text = "Colpo Subito: II"
@@ -14589,7 +15131,7 @@ Sto... sorridendo adesso?]]
     Text = "Chiacchiere: Su Mythag"
   },
   Voice_6576_AwakerVoiceContent = {
-    Text = "Che sensazione strana... Sto morendo? No, salvatemi! Aiuto! No!!"
+    Text = "Che strana sensazione... Sto morendo? No, salvami! Aiuto! No!!"
   },
   Voice_6576_AwakerVoiceTitle = {
     Text = "Illuminare: Osservazione"
@@ -14716,11 +15258,11 @@ Sto... sorridendo adesso?]]
   Voice_6597_AwakerVoiceTitle = {
     Text = "Potenziamento: III"
   },
-  Voice_6598_AwakerVoiceContent = {Text = "Svanisci!"},
+  Voice_6598_AwakerVoiceContent = {Text = "Sparisci."},
   Voice_6598_AwakerVoiceTitle = {
     Text = "Abilità: II"
   },
-  Voice_6599_AwakerVoiceContent = {Text = "Svanisci!"},
+  Voice_6599_AwakerVoiceContent = {Text = "Sparisci."},
   Voice_6599_AwakerVoiceTitle = {
     Text = "Abilità: I"
   },
@@ -14739,7 +15281,7 @@ Sto... sorridendo adesso?]]
     Text = "Difesa: Mania"
   },
   Voice_6603_AwakerVoiceContent = {
-    Text = "Chi è Leigh? Oh, la Donna che mi supplicava di picchiarla. Haha, interessante... Dopotutto questo posto non è poi così noioso."
+    Text = "Chi è Leigh? Oh, la donna che mi implorava di picchiarla. Ahah, interessante... A quanto pare questo posto non è poi così noioso."
   },
   Voice_6603_AwakerVoiceTitle = {
     Text = "Chiacchiere: Su Leigh"
@@ -14892,7 +15434,9 @@ Sto... sorridendo adesso?]]
   Voice_6626_AwakerVoiceTitle = {
     Text = "Chiacchiere: Ciò che mi piace"
   },
-  Voice_6627_AwakerVoiceContent = {Text = "Avanti."},
+  Voice_6627_AwakerVoiceContent = {
+    Text = "Su, avvicinati."
+  },
   Voice_6627_AwakerVoiceTitle = {Text = "Difesa: I"},
   Voice_6628_AwakerVoiceContent = {
     Text = "Fa' attenzione."
@@ -15196,7 +15740,7 @@ Sto... sorridendo adesso?]]
     Text = "Chiacchiere: Sulla Dissoluzione"
   },
   Voice_6680_AwakerVoiceContent = {
-    Text = "Questo momento è finalmente giunto, dopo migliaia di anni di Attesa... Io sono l'unica e sola sovrana dei Filistei!"
+    Text = "Finalmente è giunto il momento che attendevo da migliaia di anni... Sono l'unico sovrano dei Filistei!"
   },
   Voice_6680_AwakerVoiceTitle = {
     Text = "Illuminare: Fioritura"
@@ -15205,7 +15749,7 @@ Sto... sorridendo adesso?]]
     Text = "Si sblocca al Livello di Illuminazione 15"
   },
   Voice_6681_AwakerVoiceContent = {
-    Text = "Era un Abissale mezzosangue quello che abbiamo appena incrociato? Hmm... Guarda come se ne sta tutto rigido. Stanotte, lo vedrò inarcare quella bella schienina, strisciando ai miei piedi."
+    Text = "Era un Essere degli Abissi mezzosangue quello che abbiamo appena incrociato? Hmm... Guarda quanto se ne sta impettito. Stanotte lo vedrò inarcare quella sua bella schienina, implorandomi in ginocchio."
   },
   Voice_6681_AwakerVoiceTitle = {
     Text = "Chiacchiere: A proposito di Caecus"
@@ -15262,7 +15806,7 @@ Sto... sorridendo adesso?]]
     Text = "Il sangue del nemico non si è ancora prosciugato del tutto."
   },
   Voice_6688_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6689_AwakerVoiceContent = {
     Text = "Sacrificio! Sacrificate tutto... a me!"
@@ -15350,7 +15894,7 @@ Sto... sorridendo adesso?]]
     Text = "Yahoo—sono così stanca, posso andare a giocare adesso!"
   },
   Voice_6702_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_6703_AwakerVoiceContent = {
     Text = "Ah... Il suo splendore è così intenso e abbagliante, impossibile da ignorare! Fu uno zelo sciocco ad annebbiare i miei sensi... No, non accamperò scuse per la mia stupidità..."
@@ -15567,7 +16111,7 @@ Sto... sorridendo adesso?]]
     Text = "Ho contemplato il tutto."
   },
   Voice_67282_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_67283_AwakerVoiceContent = {
     Text = "Tutto esiste nel vuoto."
@@ -15744,7 +16288,7 @@ Sto... sorridendo adesso?]]
   Voice_67306_AwakerVoiceTitle = {
     Text = "Potenziamento: II"
   },
-  Voice_67307_AwakerVoiceContent = {Text = "Hmm."},
+  Voice_67307_AwakerVoiceContent = {Text = "Ugh."},
   Voice_67307_AwakerVoiceTitle = {
     Text = "Colpo Subito: I"
   },
@@ -16315,7 +16859,7 @@ Sto... sorridendo adesso?]]
     Text = "Pain, disperazione, morte... queste memorie hanno il sapore di un dessert dopo un pasto raffinato."
   },
   Voice_81174_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_81175_AwakerVoiceContent = {
     Text = "Non c'è bisogno di tanto nervosismo. Questa è soltanto una normale consultazione."
@@ -16478,7 +17022,7 @@ Sto... sorridendo adesso?]]
     Text = "Queste esperienze sono inestimabili. Le annoterò nel dettaglio nel giornale di bordo, per i Marinaio futuri."
   },
   Voice_84207_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_84208_AwakerVoiceContent = {
     Text = "Il Rito di Approfondimento della connessione spirituale comporta rischi e risultati sconosciuti. Ma stai tranquillo, navigherò per te affinché il Rito si completi senza intoppi."
@@ -16877,7 +17421,7 @@ Sto... sorridendo adesso?]]
     Text = "Finalmente... ho visto le stelle da quelle pagine."
   },
   Voice_90371_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_90372_AwakerVoiceContent = {
     Text = "La Somma Sacerdotessa... Juliette. Era gentile con noi, allora. I suoi sorrisi calorosi rendevano la disobbedienza impensabile. Una carezza sulla testa zittiva ogni protesta. Non volevamo deluderla. Sì, non preoccuparti, non mi sento più così... Puoi accarezzare la mia testa al suo posto."
@@ -17001,7 +17545,7 @@ Sto... sorridendo adesso?]]
     Text = "Sarò Araldo del vostro nome glorioso, e tutto ciò che è impuro e contaminato sarà purificato dalla sua radiosità."
   },
   Voice_95064_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_95065_AwakerVoiceContent = {
     Text = "I peccati del passato sono stati commessi; non fuggirò più da essi. Devo anche correggere gli errori della Lanterna e guidare chi si è smarrito verso il vero sentiero. Lasciate che porti il peso dei miei peccati. Allora, risponderò alla luce del vostro richiamo e percorrerò il giusto cammino come Divus."
@@ -17140,9 +17684,7 @@ Sto... sorridendo adesso?]]
   Voice_95083_AwakerVoiceTitle = {
     Text = "Colpo Subito: II"
   },
-  Voice_95084_AwakerVoiceContent = {
-    Text = "Dannazione."
-  },
+  Voice_95084_AwakerVoiceContent = {Text = "Tsk."},
   Voice_95084_AwakerVoiceTitle = {
     Text = "Colpo Subito: I"
   },
@@ -17226,7 +17768,7 @@ Sto... sorridendo adesso?]]
     Text = "Caccia finita. Il pagamento? Regalami un sorriso. Quello basterà."
   },
   Voice_95393_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_95394_AwakerVoiceContent = {
     Text = "Sai, queste pistole non sparano proiettili. Sparano desiderio e malvagità. Sette colpi, e tutto brucia. Queste fiamme caotiche, simili a carne, trascineranno ogni cosa nell'inferno."
@@ -17261,7 +17803,7 @@ Sto... sorridendo adesso?]]
     Text = "Si sblocca al Livello di Illuminazione 11"
   },
   Voice_95399_AwakerVoiceContent = {
-    Text = "Vieni qui. Siediti più vicino. Non c'è bisogno di essere così rigido. \nBuffo, vero? Quando ci siamo incontrati la prima volta, non avrei mai pensato di poter abbassare la guardia così. Ah, la potente Fiamma Vivente, che anela a una famiglia di cui fidarsi completamente.\nOra, promettimi una cosa. Quando verrà il giorno... quando non riuscirai più a resistere— pronuncia il Mio nome. E Io, Noi, verremo. Ti accoglieremo nel Nostro Regno. Forse ritarderà solo l'inevitabile... ma nei tuoi ultimi istanti, riposerai, cullato nel Nostro abbraccio."
+    Text = "Avvicinati. Siediti più vicino. Non c'è bisogno di essere così rigido. \nBuffo, vero? Quando ci siamo incontrati la prima volta, non avrei mai pensato di poter abbassare così la guardia. Ah, la potente Fiamma Vivente, che desidera una famiglia di cui potersi fidare pienamente.\nOra, promettimi una cosa. Quando arriverà il giorno... quando non riuscirai più a resistere— pronuncia il Mio nome. E Io, Noi, verremo. Ti condurremo nel Nostro Regno. Potrà solo rimandare l'inevitabile... ma nei tuoi ultimi istanti riposerai, cullato dal Nostro abbraccio."
   },
   Voice_95399_AwakerVoiceTitle = {
     Text = "Affinità: V"
@@ -17388,9 +17930,7 @@ Sto... sorridendo adesso?]]
     Text = "Mantieni la calma."
   },
   Voice_95421_AwakerVoiceTitle = {Text = "Difesa: I"},
-  Voice_95422_AwakerVoiceContent = {
-    Text = "Fai un passo indietro."
-  },
+  Voice_95422_AwakerVoiceContent = {Text = "Indietro."},
   Voice_95422_AwakerVoiceTitle = {Text = "Difesa: II"},
   Voice_95423_AwakerVoiceContent = {
     Text = "Cosa penso della Dissoluzione? Chiedi a un topo di fogna cosa pensa del re. La mia risposta è semplice: un disgusto profondo, istintivo. Datemi l'occasione e mi verserò un bicchiere di vino al latte di cammello per ascoltare le loro urla mentre le mie pistole li riducono in cenere."
@@ -17568,7 +18108,7 @@ Sto... sorridendo adesso?]]
     Text = "Vi conferirò l'onore di diventare il festino di questa sera."
   },
   Voice_96374_AwakerVoiceTitle = {
-    Text = "Indagine Riuscita"
+    Text = "Indagine riuscita"
   },
   Voice_96375_AwakerVoiceContent = {
     Text = "Quanto terribilmente inelegante."
@@ -17632,7 +18172,7 @@ Sto... sorridendo adesso?]]
     Text = "Colpo Subito: I"
   },
   Voice_96385_AwakerVoiceContent = {
-    Text = "Fa' attenzione."
+    Text = "Attento a dove metti i piedi."
   },
   Voice_96385_AwakerVoiceTitle = {Text = "Difesa: II"},
   Voice_96386_AwakerVoiceContent = {

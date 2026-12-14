@@ -39,31 +39,25 @@ end
 
 function PVPCollectUnitItem:GetName()
   if self:IsAwaker() then
-    do return AwakerDataUtils.GetAwakerName end
-    return AwakerDataUtils.GetAwakerName, self.awakerTidOrNil
+    return AwakerDataUtils.GetAwakerName(self.awakerTidOrNil)
   end
-  do return PvpCollectCfgUtils.GetCollectionName end
-  return PvpCollectCfgUtils.GetCollectionName, self.collectTid
+  return PvpCollectCfgUtils.GetCollectionName(self.collectTid)
 end
 
 function PVPCollectUnitItem:GetKeeperSkillIcon()
-  do return PVPCollectionDataUtils.GetCollectionPotrait end
-  return PVPCollectionDataUtils.GetCollectionPotrait, self.collectTid
+  return PVPCollectionDataUtils.GetCollectionPotrait(self.collectTid)
 end
 
 function PVPCollectUnitItem:GetAwakerIcon()
-  do return PvpCollectCfgUtils.GetCollectAwakerCollectImage end
-  return PvpCollectCfgUtils.GetCollectAwakerCollectImage, self.collectTid
+  return PvpCollectCfgUtils.GetCollectAwakerCollectImage(self.collectTid)
 end
 
 function PVPCollectUnitItem:GetWeaponIcon()
-  do return PVPCollectionDataUtils.GetCollectionPotrait end
-  return PVPCollectionDataUtils.GetCollectionPotrait, self.collectTid
+  return PVPCollectionDataUtils.GetCollectionPotrait(self.collectTid)
 end
 
 function PVPCollectUnitItem:GetFrameIcon()
-  do return PVPCollectionDataUtils.GetCollectionNameFrameImage end
-  return PVPCollectionDataUtils.GetCollectionNameFrameImage, self.collectTid
+  return PVPCollectionDataUtils.GetCollectionNameFrameImage(self.collectTid)
 end
 
 return PVPCollectUnitItem

@@ -6,8 +6,7 @@ local is_init = false
 local model
 
 local function is_overseas()
-  do return E.CONFIG.get_config end
-  return E.CONFIG.get_config, E.CONFIG.KEY.MULTI_REGIONS_ENABLED
+  return E.CONFIG.get_config(E.CONFIG.KEY.MULTI_REGIONS_ENABLED)
 end
 
 local function init_model()
@@ -41,8 +40,7 @@ function M.get_token(cb)
 end
 
 function M.current_token_has_risk()
-  do return end
-  return model.check_token_has_risk, nil
+  return model.check_token_has_risk()
 end
 
 function M.init()

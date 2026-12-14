@@ -30,8 +30,7 @@ function BattleReplaySettingGroup:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "PvPExitReplay"
+    return LT.Text("PvPExitReplay")
   end)
 end
 

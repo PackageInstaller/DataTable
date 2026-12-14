@@ -21,7 +21,7 @@ function SchoolTowerDetailView:RegisterNotifications()
   end)
   self:AddButtonClickListener(self.ui.Btn_Replay, System.fn(self, self.OnBtnReplay))
   self:AddButtonClickListener(self.ui.Btn_Relics, function()
-    UIManager.Instance:Reopen(Urls.MainCopyRelicGroupPanel, self.model.selectStageTid)
+    UIManager.Instance:Reopen(Urls.CopyRelicGroupView, self.model.selectStageTid)
   end)
   self:AddButtonClickListener(self.ui.Btn_Star, function()
     local starProgress = SchoolTowerDataUtils.GetTowerStageStar(self.model.selectStageGroupTid, self.model.selectStageTid)
@@ -196,8 +196,7 @@ function SchoolTowerDetailView:_GetTitle()
   if 0 == self.model.selectStageGroupTid then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, DT.StageGroup[self.model.selectStageGroupTid].Name, self.model.selectStageGroupTid
+  return LT.Text(DT.StageGroup[self.model.selectStageGroupTid].Name)
 end
 
 function SchoolTowerDetailView:_GetLimitSchoolNum()

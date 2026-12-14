@@ -41,13 +41,11 @@ function M:get_baggage_item(key)
 end
 
 function M:to_span_id()
-  do return tostring end
-  return tostring, self.span_id
+  return tostring(self.span_id)
 end
 
 function M:to_trace_id()
-  do return tostring end
-  return tostring, self.trace_id
+  return tostring(self.trace_id)
 end
 
 function M:get_flag()

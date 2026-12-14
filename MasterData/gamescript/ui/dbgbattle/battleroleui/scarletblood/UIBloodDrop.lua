@@ -35,8 +35,7 @@ function UIBloodDrop:OnBind(binder)
       self:UpdateBloodDropProgress(childBinder, progress or 0, oldProgress or 0)
     end
   end, function()
-    do return self.GetBloodDropProgress end
-    return self.GetBloodDropProgress, self
+    return self:GetBloodDropProgress()
   end, true)
   binder:BindToText(self.ui.Text_Blood_Drop, System.fn(self, self.GetBloodDropProgressText))
   self:BindBloodHeal()
@@ -51,8 +50,7 @@ function UIBloodDrop:OnBind(binder)
 end
 
 function UIBloodDrop:_IsBloodAbilityInCd()
-  do return end
-  return BattleSkillUtils.IsColdBloodInCd
+  return BattleSkillUtils.IsColdBloodInCd()
 end
 
 function UIBloodDrop:_IsNewBloodSchoolRealm()
@@ -83,8 +81,7 @@ function UIBloodDrop:_IsScreenPointOnEmbryoProgressUI()
   end
   local mousePos = Input.mousePosition
   local screenPos = Vector2(mousePos.x, mousePos.y)
-  do return RectTransformUtility.RectangleContainsScreenPoint, rectTransform, screenPos end
-  return RectTransformUtility.RectangleContainsScreenPoint, rectTransform, screenPos, bg.uiCamera
+  return RectTransformUtility.RectangleContainsScreenPoint(rectTransform, screenPos, bg.uiCamera)
 end
 
 function UIBloodDrop:_ShowBloodAbilityCoolDownTips()
@@ -112,8 +109,7 @@ function UIBloodDrop:GetBloodDropProgressText()
   if 0 == self.roleData:GetProperty(bc.RoleProperty.hp) then
     return nil
   end
-  do return string.format, "%s/%s", curBloodDrop end
-  return string.format, "%s/%s", curBloodDrop, maxBloodDrop
+  return string.format("%s/%s", curBloodDrop, maxBloodDrop)
 end
 
 function UIBloodDrop:UpdateBloodDropProgress(binder, progress, oldProgress)
@@ -172,8 +168,7 @@ function UIBloodDrop:BindBloodHeal()
     return self:GetBloodHealValue() > 0
   end)
   self.binder:BindToText(self.ui.Text_Value, function()
-    do return self.GetBloodHealValue end
-    return self.GetBloodHealValue, self
+    return self:GetBloodHealValue()
   end)
   self.binder:BindToRaw(function(_, isCold)
     self.ui.Group_Cold:SetActive(isCold)
@@ -211,8 +206,7 @@ function UIBloodDrop:BindBloodHeal()
         end, self)
       end
     end, function()
-      do return self.GetBloodHealValue end
-      return self.GetBloodHealValue, self
+      return self:GetBloodHealValue()
     end)
     FrameWaiter.RemoveWaiter(self.waitIndex)
     self.waitIndex = nil
@@ -238,12 +232,10 @@ function UIBloodDrop:BindBloodHeal()
     self.ui.Image_water01:GetComponent(typeof(Image)):DOFillAmount(self:GetBloodHealProgress(), dura)
     self.ui.Image_water01:SetActive(false)
   end, function()
-    do return self.GetBloodHealProgress end
-    return self.GetBloodHealProgress, self
+    return self:GetBloodHealProgress()
   end)
   self.binder:BindToVisible(self.ui.Group_Max, function()
-    do return self.GetBloodHealProgress end
-    return self.GetBloodHealProgress, self
+    return self:GetBloodHealProgress()
   end)
   self.binder:BindToVisible(self.ui.UI_Battle_Blood_Drop_Wave01, function()
     return self:GetBloodHealProgress() < 1
@@ -272,23 +264,20 @@ end
 function UIBloodDrop:GetBloodHealValue()
   local cmdParser = BattleCmdParserClient({})
   local value = cmdParser:GetValueByCmd(bg.DT.GetConstant("BloodHealCount"))
-  do return Mathf.CeilToInt end
-  return Mathf.CeilToInt, value, bg.DT.GetConstant("BloodHealCount")
+  return Mathf.CeilToInt(value)
 end
 
 function UIBloodDrop:GetBloodHealMaxValue()
   local cmdParser = BattleCmdParserClient({})
   local stateCfg = DT.State[bg.DT.GetConstant("BloodHealStateId")]
-  do return cmdParser.GetValueByCmd, cmdParser end
-  return cmdParser.GetValueByCmd, cmdParser, stateCfg.MaxLayer
+  return cmdParser:GetValueByCmd(stateCfg.MaxLayer)
 end
 
 function UIBloodDrop:GetBloodHealProgress()
   local cur = self:GetBloodHealValue()
   local max = self:GetBloodHealMaxValue()
   if max and 0 ~= max then
-    do return math.min, 1 end
-    return math.min, 1, cur / max
+    return math.min(1, cur / max)
   end
   return 0
 end

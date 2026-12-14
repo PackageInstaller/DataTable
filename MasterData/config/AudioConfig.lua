@@ -4307,10 +4307,21 @@ local AudioConfig = readonly({
       "Set_State_E_Out"
     }
   },
+  [150491] = {
+    ID = 150491,
+    CnID = "音频@卡拉布Boss战",
+    BaseSortID = 452,
+    WwiseEvent = {
+      "Set_State_A_Ingame",
+      "Set_State_B_Ingame_KalabuBoss",
+      "Set_State_D_LV1",
+      "Set_State_E_In"
+    }
+  },
   [16114] = {
     ID = 16114,
     CnID = "音频@默认场景光影音效",
-    BaseSortID = 452,
+    BaseSortID = 453,
     SoundId = "LIGHTEFFECT_DEFAULT",
     WwiseEvent = {
       "Trigger_Exp_MScene_999"
@@ -4319,7 +4330,7 @@ local AudioConfig = readonly({
   [16230] = {
     ID = 16230,
     CnID = "音频@场景002光影音效",
-    BaseSortID = 453,
+    BaseSortID = 454,
     SoundId = "LIGHTEFFECT_MSCENE_002",
     WwiseEvent = {
       "Trigger_Exp_MScene_999"
@@ -4328,7 +4339,7 @@ local AudioConfig = readonly({
   [16283] = {
     ID = 16283,
     CnID = "音频@战斗胜利音效",
-    BaseSortID = 454,
+    BaseSortID = 455,
     SoundId = "Audio_Result_Fight_Win",
     WwiseEvent = {
       "Play_Fight_Win"
@@ -4337,7 +4348,7 @@ local AudioConfig = readonly({
   [16152] = {
     ID = 16152,
     CnID = "音频@战斗UI查看手牌-放大音效",
-    BaseSortID = 455,
+    BaseSortID = 456,
     SoundId = "Audio_UI_Poker_Show_Card",
     WwiseEvent = {
       "Play_UI_Poker_Show_Card"
@@ -4346,7 +4357,7 @@ local AudioConfig = readonly({
   [16148] = {
     ID = 16148,
     CnID = "音频@战斗UI查看手牌-缩小音效",
-    BaseSortID = 456,
+    BaseSortID = 457,
     SoundId = "Audio_UI_Poker_Show_Card_Withdraw",
     WwiseEvent = {
       "Play_UI_Poker_Show_Card_Withdraw"
@@ -4355,7 +4366,7 @@ local AudioConfig = readonly({
   [16297] = {
     ID = 16297,
     CnID = "音频@战斗UI拖出手牌音效",
-    BaseSortID = 457,
+    BaseSortID = 458,
     SoundId = "Audio_UI_Poker_Drag",
     WwiseEvent = {
       "Play_UI_Poker_Drag"
@@ -4364,7 +4375,7 @@ local AudioConfig = readonly({
   [16145] = {
     ID = 16145,
     CnID = "音频@战斗UI取消拖出手牌音效",
-    BaseSortID = 458,
+    BaseSortID = 459,
     SoundId = "Audio_UI_Poker_Withdraw",
     WwiseEvent = {
       "Play_UI_Poker_Withdraw"
@@ -4373,7 +4384,7 @@ local AudioConfig = readonly({
   [16170] = {
     ID = 16170,
     CnID = "音频@战斗UI聚光灯下选择敌人",
-    BaseSortID = 459,
+    BaseSortID = 460,
     SoundId = "Audio_UI_Poker_Card_Slc",
     WwiseEvent = {
       "Play_UI_Poker_Card_Slc"
@@ -4382,7 +4393,7 @@ local AudioConfig = readonly({
   [16324] = {
     ID = 16324,
     CnID = "音频@战斗UI卡牌生效出牌音效",
-    BaseSortID = 460,
+    BaseSortID = 461,
     SoundId = "Audio_UI_Poker_Comfirm",
     WwiseEvent = {
       "Play_UI_Poker_Comfirm"
@@ -4391,7 +4402,7 @@ local AudioConfig = readonly({
   [15965] = {
     ID = 15965,
     CnID = "音频@战斗UI卡牌销毁音效",
-    BaseSortID = 461,
+    BaseSortID = 462,
     SoundId = "Audio_UI_Poker_Dis",
     WwiseEvent = {
       "Play_UI_Poker_Dis"
@@ -4400,7 +4411,7 @@ local AudioConfig = readonly({
   [16168] = {
     ID = 16168,
     CnID = "音频@战斗UI弃牌堆返回音效",
-    BaseSortID = 462,
+    BaseSortID = 463,
     SoundId = "Audio_UI_Poker_Button_Fold_Back",
     WwiseEvent = {
       "Play_UI_Poker_Button_Fold_Back"
@@ -4409,7 +4420,7 @@ local AudioConfig = readonly({
   [15989] = {
     ID = 15989,
     CnID = "音频@战斗UI抽牌堆返回音效",
-    BaseSortID = 463,
+    BaseSortID = 464,
     SoundId = "Audio_UI_Poker_Button_Draw_Back",
     WwiseEvent = {
       "Play_UI_Poker_Button_Draw_Back"
@@ -4418,7 +4429,7 @@ local AudioConfig = readonly({
   [16331] = {
     ID = 16331,
     CnID = "音频@战斗UI弃牌堆Back音效",
-    BaseSortID = 464,
+    BaseSortID = 465,
     SoundId = "Audio_UI_Poker_Button_Dis_Back",
     WwiseEvent = {
       "Play_UI_Poker_Button_Dis_Back"
@@ -4427,7 +4438,7 @@ local AudioConfig = readonly({
   [16252] = {
     ID = 16252,
     CnID = "音频@选择非手牌卡牌音效",
-    BaseSortID = 465,
+    BaseSortID = 466,
     SoundId = "Audio_UI_Com_Selec_Card",
     WwiseEvent = {
       "Play_UI_Com_Selec_Card"
@@ -4436,7 +4447,7 @@ local AudioConfig = readonly({
   [16224] = {
     ID = 16224,
     CnID = "音频@查看非手牌卡牌音效",
-    BaseSortID = 466,
+    BaseSortID = 467,
     SoundId = "Audio_UI_Com_Show_Card_Info",
     WwiseEvent = {
       "Play_UI_Com_Show_Card_Info"
@@ -4445,7 +4456,7 @@ local AudioConfig = readonly({
   [16098] = {
     ID = 16098,
     CnID = "音频@卡牌飞入手牌音效",
-    BaseSortID = 467,
+    BaseSortID = 468,
     SoundId = "Audio_UI_Poker_Get_Card",
     WwiseEvent = {
       "Play_UI_Poker_Get_Card"
@@ -4454,7 +4465,7 @@ local AudioConfig = readonly({
   [16206] = {
     ID = 16206,
     CnID = "音频@默认按钮点击音效",
-    BaseSortID = 468,
+    BaseSortID = 469,
     SoundId = "DefaultButtonAudioEvent",
     WwiseEvent = {
       "Play_SFX_UI_Button_DefaultEvent"
@@ -4463,7 +4474,7 @@ local AudioConfig = readonly({
   [84465] = {
     ID = 84465,
     CnID = "音频@时装抽取音乐入场",
-    BaseSortID = 469,
+    BaseSortID = 470,
     SoundId = "SET_STATE_ANIM_FASHION_MARCHIN",
     WwiseEvent = {
       "Set_State_Aa_Interface_Anim_Fashion_Waiting"
@@ -4472,7 +4483,7 @@ local AudioConfig = readonly({
   [84467] = {
     ID = 84467,
     CnID = "音频@时装抽取音乐蓝",
-    BaseSortID = 470,
+    BaseSortID = 471,
     SoundId = "SET_STATE_ANIM_FASHION_R",
     WwiseEvent = {
       "Set_State_Aa_Interface_Anim_Trig_Fashion_Raffle_R"
@@ -4481,7 +4492,7 @@ local AudioConfig = readonly({
   [84460] = {
     ID = 84460,
     CnID = "音频@时装抽取音乐紫",
-    BaseSortID = 471,
+    BaseSortID = 472,
     SoundId = "SET_STATE_ANIM_FASHION_SR",
     WwiseEvent = {
       "Set_State_Aa_Interface_Anim_Trig_Fashion_Raffle_SR"
@@ -4490,7 +4501,7 @@ local AudioConfig = readonly({
   [84464] = {
     ID = 84464,
     CnID = "音频@时装抽取音乐金",
-    BaseSortID = 472,
+    BaseSortID = 473,
     SoundId = "SET_STATE_ANIM_FASHION_SSR",
     WwiseEvent = {
       "Set_State_Aa_Interface_Anim_Trig_Fashion_Raffle_SSR"
@@ -4499,7 +4510,7 @@ local AudioConfig = readonly({
   [84466] = {
     ID = 84466,
     CnID = "音频@时装抽取音乐结算",
-    BaseSortID = 473,
+    BaseSortID = 474,
     SoundId = "SET_STATE_ANIM_FASHION_SUM",
     WwiseEvent = {
       "Set_State_Aa_Interface_Anim_Fashion_Unveil_Sum"
@@ -4508,7 +4519,7 @@ local AudioConfig = readonly({
   [84462] = {
     ID = 84462,
     CnID = "音频@时装抽取音效入场",
-    BaseSortID = 474,
+    BaseSortID = 475,
     SoundId = "PLAY_ANIM_FASHION_MARCHIN",
     WwiseEvent = {
       "Play_Anim_ClotherLottery_Result_MarchIn"
@@ -4517,7 +4528,7 @@ local AudioConfig = readonly({
   [84459] = {
     ID = 84459,
     CnID = "音频@时装抽取音效蓝",
-    BaseSortID = 475,
+    BaseSortID = 476,
     SoundId = "PLAY_ANIM_FASHION_R",
     WwiseEvent = {
       "Play_Anim_ClotherLottery_Result_R"
@@ -4526,7 +4537,7 @@ local AudioConfig = readonly({
   [84463] = {
     ID = 84463,
     CnID = "音频@时装抽取音效紫",
-    BaseSortID = 476,
+    BaseSortID = 477,
     SoundId = "PLAY_ANIM_FASHION_SR",
     WwiseEvent = {
       "Play_Anim_ClotherLottery_Result_SR"
@@ -4535,7 +4546,7 @@ local AudioConfig = readonly({
   [84461] = {
     ID = 84461,
     CnID = "音频@时装抽取音效金",
-    BaseSortID = 477,
+    BaseSortID = 478,
     SoundId = "PLAY_ANIM_FASHION_SSR",
     WwiseEvent = {
       "Play_Anim_ClotherLottery_Result_SSR"

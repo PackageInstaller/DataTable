@@ -19,8 +19,7 @@ function PVPCollectionIconItem:OnBind(binder)
   binder:BindToVisible(self.ui.Group_None, System.fn(self, self._IsCollectionLocked))
   binder:BindButtonClick(self.ui.Btn_Click, System.fn(self, self._OnClick))
   binder:BindToVisible(self.ui.TemporaryUnLock, function()
-    do return PVPCollectionDataUtils.IsUnlockByBattlePass end
-    return PVPCollectionDataUtils.IsUnlockByBattlePass, self.collectTid
+    return PVPCollectionDataUtils.IsUnlockByBattlePass(self.collectTid)
   end)
 end
 
@@ -47,30 +46,25 @@ function PVPCollectionIconItem:_GetAwakerOrKeeperSkillCollectionIcon()
   end
   local collectionType = PvpCollectCfgUtils.GetCollectionType(self.collectTid)
   if collectionType == CommonDefine.PVPCollectionType.KeeperSkill then
-    do return PVPCollectionDataUtils.GetKeeperSkillCollectionPortrait end
-    return PVPCollectionDataUtils.GetKeeperSkillCollectionPortrait, self.collectTid, nil, nil
+    return PVPCollectionDataUtils.GetKeeperSkillCollectionPortrait(self.collectTid)
   end
   local awakerTid = PvpCollectCfgUtils.GetAwakerTidByCollectTid(self.collectTid)
   if awakerTid then
-    do return AwakerDataUtils.GetLittleIcon, awakerTid end
-    return AwakerDataUtils.GetLittleIcon, awakerTid, false
+    return AwakerDataUtils.GetLittleIcon(awakerTid, false)
   end
-  do return PvpCollectCfgUtils.GetCollectionFormationImage end
-  return PvpCollectCfgUtils.GetCollectionFormationImage, self.collectTid, false
+  return PvpCollectCfgUtils.GetCollectionFormationImage(self.collectTid)
 end
 
 function PVPCollectionIconItem:_GetWeaponCollectionIcon()
   if self:_IsAwakerOrKeeperSkill() then
     return
   end
-  do return PvpCollectCfgUtils.GetCollectionFormationImage end
-  return PvpCollectCfgUtils.GetCollectionFormationImage, self.collectTid
+  return PvpCollectCfgUtils.GetCollectionFormationImage(self.collectTid)
 end
 
 function PVPCollectionIconItem:_IsSelected()
   if self.isSelectedFunc then
-    do return end
-    return self.isSelectedFunc
+    return self.isSelectedFunc()
   end
   return false
 end

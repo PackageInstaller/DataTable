@@ -12,8 +12,7 @@ function EmojiModel:OnReset()
 end
 
 function EmojiModel:GetUsingEmojiList()
-  do return end
-  return PlayerDataUtils.GetUsingEmojiList
+  return PlayerDataUtils.GetUsingEmojiList()
 end
 
 function EmojiModel:SetUsingEmojiList(list)

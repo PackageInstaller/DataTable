@@ -17,8 +17,7 @@ end
 
 function BattlePassSelectRewardItem:OnBind(binder)
   binder:BindToText(self.ui.Text_Name, function()
-    do return LT.Text, ItemDataUtils.GetItemName(self.tid) end
-    return LT.Text, ItemDataUtils.GetItemName(self.tid)
+    return LT.Text(ItemDataUtils.GetItemName(self.tid))
   end)
   binder:BindToVisible(self.ui.Image_Select, function()
     return self.tid == self.model.curSelectTid

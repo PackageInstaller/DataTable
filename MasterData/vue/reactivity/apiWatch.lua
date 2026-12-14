@@ -73,9 +73,7 @@ local function doWatch(source, cb, options)
   elseif isCallable(source) then
     if cb then
       function getter()
-        do return callWithErrorHandling, source, instance end
-        
-        return callWithErrorHandling, source, instance, ErrorCodes.WATCH_GETTER
+        return callWithErrorHandling(source, instance, ErrorCodes.WATCH_GETTER)
       end
     else
       function getter()
@@ -85,8 +83,7 @@ local function doWatch(source, cb, options)
         if cleanup then
           cleanup()
         end
-        do return callWithErrorHandling, source, instance, ErrorCodes.WATCH_CALLBACK end
-        return callWithErrorHandling, source, instance, ErrorCodes.WATCH_CALLBACK, onInvalidate
+        return callWithErrorHandling(source, instance, ErrorCodes.WATCH_CALLBACK, onInvalidate)
       end
     end
   elseif isReactive(source) then
@@ -105,8 +102,7 @@ local function doWatch(source, cb, options)
     local baseGetter = getter
     
     function getter()
-      do return traverse, baseGetter() end
-      return traverse, baseGetter()
+      return traverse(baseGetter())
     end
   end
   
@@ -163,8 +159,7 @@ local function doWatch(source, cb, options)
 end
 
 local function watchEffect(effect, options)
-  do return doWatch, effect, nil end
-  return doWatch, effect, nil, options
+  return doWatch(effect, nil, options)
 end
 
 local function watch(source, cb, options)
@@ -174,8 +169,7 @@ local function watch(source, cb, options)
         `Use \`watchEffect(fn, options?)\` instead. \`watch\` now only ` +
         `supports \`watch(source, cb, options?) signature.`]])
   end
-  do return doWatch, source, cb end
-  return doWatch, source, cb, options
+  return doWatch(source, cb, options)
 end
 
 local function instanceWatch(this, source, cb, options)

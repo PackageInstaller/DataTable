@@ -12,8 +12,7 @@ end
 
 function BattlePassLevelUpTips:OnBind(binder)
   binder:BindToText(self.ui.Text_Lv, function()
-    do return LT.Text end
-    return LT.Text, self.showLevel
+    return LT.Text(self.showLevel)
   end)
   binder:BindButtonClick(self.ui.Btn_Mask, function()
     self:Close()

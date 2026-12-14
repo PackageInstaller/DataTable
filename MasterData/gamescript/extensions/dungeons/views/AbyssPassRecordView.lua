@@ -99,8 +99,7 @@ function AbyssPassRecordView:_CreateTabTableView()
     end
     return #self.tabList
   end, function(view, index)
-    do return self._TabCellAtIndex, self, view end
-    return self._TabCellAtIndex, self, view, index
+    return self:_TabCellAtIndex(view, index)
   end, function()
     return width, height
   end)

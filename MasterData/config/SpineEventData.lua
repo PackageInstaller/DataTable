@@ -1450,6 +1450,72 @@ local SpineEventData = {
       }
     }
   },
+  BUnit_Awaker_C03EX_AF = {
+    Attack = {
+      duration = 1,
+      eventList = {
+        {name = "cast", time = 0.4333334}
+      }
+    },
+    Back = {duration = 0.4},
+    Defence = {
+      duration = 1.166667,
+      eventList = {
+        {name = "cast", time = 0.4333334}
+      }
+    },
+    Exalt = {
+      duration = 2.5,
+      eventList = {
+        {name = "cast", time = 1.133333}
+      }
+    },
+    ExSkill = {duration = 8.633334},
+    Hit = {
+      duration = 0.6666667,
+      eventList = {
+        {name = "cast", time = 0.1333333}
+      }
+    },
+    Idle_1 = {duration = 3.333333},
+    Move = {duration = 0.2666667},
+    PVPAttack = {
+      duration = 1.033333,
+      eventList = {
+        {name = "cast", time = 0.4333334}
+      }
+    },
+    PVPDefence = {
+      duration = 1.2,
+      eventList = {
+        {name = "cast", time = 0.4333334}
+      }
+    },
+    Skill1_1 = {
+      duration = 2,
+      eventList = {
+        {name = "cast", time = 0.9666667}
+      }
+    },
+    Skill1_2 = {
+      duration = 2.166667,
+      eventList = {
+        {name = "cast", time = 0.9666667}
+      }
+    },
+    Skill1_3 = {
+      duration = 2.333333,
+      eventList = {
+        {name = "cast", time = 0.9666667}
+      }
+    },
+    Skill2 = {
+      duration = 1.833333,
+      eventList = {
+        {name = "cast", time = 0.6333334}
+      }
+    }
+  },
   BUnit_Awaker_C04_AF = {
     Attack = {
       duration = 0.8333334,
@@ -2395,6 +2461,72 @@ local SpineEventData = {
         {name = "cast", time = 1.466667}
       }
     }
+  },
+  BUnit_Awaker_C20_AF = {
+    Attack = {
+      duration = 1.333333,
+      eventList = {
+        {name = "cast", time = 0.5}
+      }
+    },
+    Back = {duration = 0.4},
+    Defence = {
+      duration = 1.5,
+      eventList = {
+        {name = "cast", time = 0.4}
+      }
+    },
+    Exalt = {
+      duration = 2.5,
+      eventList = {
+        {name = "cast", time = 1}
+      }
+    },
+    ExSkill = {duration = 6.666667},
+    Hit = {
+      duration = 0.6666667,
+      eventList = {
+        {name = "cast", time = 0.1333333}
+      }
+    },
+    Hit2 = {
+      duration = 0.6666667,
+      eventList = {
+        {name = "cast", time = 0.1333333}
+      }
+    },
+    Idle_1 = {duration = 3.333333},
+    Idle_2 = {duration = 5.333333},
+    Move = {duration = 0.2666667},
+    PVPAttack = {
+      duration = 1.333333,
+      eventList = {
+        {name = "cast", time = 0.5}
+      }
+    },
+    PVPDefence = {
+      duration = 1.5,
+      eventList = {
+        {name = "cast", time = 0.4}
+      }
+    },
+    Skill1 = {
+      duration = 2,
+      eventList = {
+        {name = "cast", time = 0.9}
+      }
+    },
+    Skill2 = {
+      duration = 2.333333,
+      eventList = {
+        {name = "cast", time = 1.033333}
+      }
+    },
+    Special1 = {duration = 3.933334},
+    Special2 = {duration = 4},
+    Special3 = {duration = 4},
+    ["beifen/Back2"] = {duration = 0.4},
+    ["beifen/Move2"] = {duration = 0.2666667}
   },
   BUnit_Awaker_D01_AF = {
     Attack = {
@@ -9359,6 +9491,69 @@ local SpineEventData = {
       }
     },
     Summon = {duration = 2.666667}
+  },
+  BUnit_Monster_S2C0701 = {
+    Attack = {
+      duration = 2.266667,
+      eventList = {
+        {name = "cast", time = 0.8666667}
+      }
+    },
+    Hit = {
+      duration = 0.6666667,
+      eventList = {
+        {name = "cast", time = 0.1333333}
+      }
+    },
+    Idle_1 = {duration = 3},
+    Skill1 = {
+      duration = 3,
+      eventList = {
+        {name = "cast", time = 1.266667}
+      }
+    }
+  },
+  BUnit_Monster_S2C0702 = {
+    Attack = {
+      duration = 1.466667,
+      eventList = {
+        {name = "cast", time = 0.4}
+      }
+    },
+    Hit = {
+      duration = 0.6666667,
+      eventList = {
+        {name = "cast", time = 0.1333333}
+      }
+    },
+    Idle_1 = {duration = 3.2},
+    Skill1 = {
+      duration = 2.666667,
+      eventList = {
+        {name = "cast", time = 1.333333}
+      }
+    }
+  },
+  BUnit_Monster_S2C0703 = {
+    Attack = {
+      duration = 3,
+      eventList = {
+        {name = "cast", time = 1.433333}
+      }
+    },
+    Hit = {
+      duration = 0.6666667,
+      eventList = {
+        {name = "cast", time = 0.1333333}
+      }
+    },
+    Idle_1 = {duration = 2.666667},
+    Skill1 = {
+      duration = 2.666667,
+      eventList = {
+        {name = "cast", time = 1.066667}
+      }
+    }
   },
   Monster_B0001_Scene = {
     Scene_Attack = {duration = 2.433333},

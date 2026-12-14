@@ -204,12 +204,10 @@ function DailyChallengeView:_CreateSeasonRewardTableView()
           end)
         end,
         isGotFunc = function()
-          do return TaskDataUtils.TaskFinshAndGetedAward end
-          return TaskDataUtils.TaskFinshAndGetedAward, seasonTaskId
+          return TaskDataUtils.TaskFinshAndGetedAward(seasonTaskId)
         end,
         isShowRing = function()
-          do return TaskDataUtils.IsTaskCanReward end
-          return TaskDataUtils.IsTaskCanReward, seasonTaskId
+          return TaskDataUtils.IsTaskCanReward(seasonTaskId)
         end
       }
       self._seasonRewardItemComps[gameObj] = self.binder:BindComponent(CommonIconItemType2(gameObj, itemData))

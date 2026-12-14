@@ -15,19 +15,19 @@ local Text_Task = readonly({
     Text = "10 Galibiyet"
   },
   Task_100333_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_100333_Name = {
     Text = "6 Galibiyet"
   },
   Task_100334_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_100334_Name = {
     Text = "3 Galibiyet"
   },
   Task_100523_Desc = {
-    Text = "Tamamlandı Zihin Derin Dalışı \"Çarpık Dünya Tablosu\""
+    Text = "\"Korkunç Tuval\" Gezintisini tamamla"
   },
   Task_100523_Name = {
     Text = "Bu Dünyanın Rapsodisi"
@@ -99,7 +99,7 @@ local Text_Task = readonly({
   },
   Task_10153_Name = {Text = "Hedef"},
   Task_10154_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10154_Name = {
     Text = "Mükemmel Geçiş"
@@ -313,13 +313,13 @@ local Text_Task = readonly({
   },
   Task_10190_Name = {Text = "Zinde Ruh"},
   Task_10191_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10191_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10192_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10192_Name = {
     Text = "Mükemmel Geçiş"
@@ -1016,13 +1016,13 @@ local Text_Task = readonly({
   },
   Task_10336_Name = {Text = "Hedef"},
   Task_10337_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10337_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10338_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10338_Name = {
     Text = "Mükemmel Geçiş"
@@ -1034,43 +1034,43 @@ local Text_Task = readonly({
     Text = "Final savaşı 7 tur içinde kazan"
   },
   Task_10340_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10340_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10341_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10341_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10342_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10342_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10343_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10343_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10344_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10344_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10345_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10345_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10346_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10346_Name = {
     Text = "Mükemmel Geçiş"
@@ -1693,7 +1693,7 @@ local Text_Task = readonly({
     Text = "Aşamayı tamamla"
   },
   Task_10472_Desc = {
-    Text = "Ana Hikâye Bölüm 2 \"Balmumu Mirası\"nı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   Task_10473_CompleteCondDesc = {
     Text = "Toplam Seviye>={s1}"
@@ -1923,13 +1923,13 @@ local Text_Task = readonly({
     Text = "Göz Açıcı"
   },
   Task_10514_Desc = {
-    Text = "Seviye tamamlanırken Tip X Kart sayısı 3’ten küçük ya da ona eşit olsun."
+    Text = "Temizlendiğinde X Tipi kart sayısı 3 veya daha az olduğunda"
   },
   Task_10514_Name = {
     Text = "Bağışıklık Cephesi"
   },
   Task_10515_Desc = {
-    Text = "Tamamlama anında Tip X Kart sayısı 3 ya da daha fazla olduğunda."
+    Text = "Temizlendiğinde X Tipi kart sayısı 3 veya daha fazla olduğunda"
   },
   Task_10515_Name = {
     Text = "Kritik Durum"
@@ -1971,7 +1971,7 @@ local Text_Task = readonly({
   },
   Task_10523_Name = {Text = "Görev 2"},
   Task_10524_Desc = {
-    Text = "Ana Hikâye: Zor 1-8'i Tamamla"
+    Text = "Zor Sahne 1-8'i Tamamla"
   },
   Task_10524_Name = {Text = "Görev 3"},
   Task_10525_Desc = {
@@ -2061,34 +2061,34 @@ local Text_Task = readonly({
   },
   Task_10539_Name = {Text = "Aşama II"},
   Task_10540_Desc = {
-    Text = "Ana Hikâye Bölüm 1 \"Doğu Bölge’nin Muamması\"nı Tamamlama: Zor Mod"
+    Text = "Zor Sahne 1-8'i Tamamla"
   },
   Task_10544_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10544_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10545_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10545_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10546_Desc = {
-    Text = "Toplam 2 gün giriş yap"
+    Text = "Giriş × 2 gün"
   },
   Task_10546_Name = {
     Text = "Merhaba, Sır Koruyucusu"
   },
   Task_10547_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10547_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10548_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10548_Name = {
     Text = "Mükemmel Geçiş"
@@ -2097,7 +2097,7 @@ local Text_Task = readonly({
     Text = "Kaos Çatlağı I’i Tamamla"
   },
   Task_10550_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10550_Name = {
     Text = "Mükemmel Geçiş"
@@ -2131,7 +2131,7 @@ local Text_Task = readonly({
     Text = "Stratejik Planlama"
   },
   Task_10557_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10557_Name = {
     Text = "Mükemmel Geçiş"
@@ -2275,7 +2275,7 @@ local Text_Task = readonly({
     Text = "Final savaşı 15 tur içinde kazan"
   },
   Task_10595_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10595_Name = {
     Text = "Mükemmel Geçiş"
@@ -2309,7 +2309,7 @@ local Text_Task = readonly({
     Text = "Oyuna giriş yap"
   },
   Task_10601_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10601_Name = {
     Text = "Mükemmel Geçiş"
@@ -2359,7 +2359,7 @@ local Text_Task = readonly({
     Text = "Sakin ve Zarif"
   },
   Task_10610_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10610_Name = {
     Text = "Mükemmel Geçiş"
@@ -2419,7 +2419,7 @@ local Text_Task = readonly({
     Text = "Ultra Harabeleri III"
   },
   Task_10622_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10622_Name = {
     Text = "Mükemmel Geçiş"
@@ -2431,7 +2431,7 @@ local Text_Task = readonly({
     Text = "Ultra Harabeleri"
   },
   Task_10624_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10624_Name = {
     Text = "Mükemmel Geçiş"
@@ -2467,7 +2467,7 @@ local Text_Task = readonly({
     Text = "Aequor Harabeleri V"
   },
   Task_10630_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10630_Name = {
     Text = "Mükemmel Geçiş"
@@ -2479,19 +2479,19 @@ local Text_Task = readonly({
     Text = "Avlama Anı"
   },
   Task_10632_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10632_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10633_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10633_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10634_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10634_Name = {
     Text = "Mükemmel Geçiş"
@@ -2503,19 +2503,19 @@ local Text_Task = readonly({
     Text = "Kalıntıların Gücü"
   },
   Task_10636_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10636_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10637_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10637_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10638_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10638_Name = {
     Text = "Mükemmel Geçiş"
@@ -2525,31 +2525,31 @@ local Text_Task = readonly({
   },
   Task_10639_Name = {Text = "Aşama IV"},
   Task_10640_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10640_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10641_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10641_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10642_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10642_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10643_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10643_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10644_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10644_Name = {
     Text = "Mükemmel Geçiş"
@@ -2627,8 +2627,10 @@ local Text_Task = readonly({
   Task_10658_Name = {
     Text = "Savaş Kazanıldı <size=20><color=#747474>Savaş başına 30 puan</color></size>"
   },
-  Task_10660_Desc = {Text = "Ciyak"},
-  Task_10660_Name = {Text = "Ciyak"},
+  Task_10660_Desc = {Text = "Cıkcık!"},
+  Task_10660_Name = {
+    Text = "Cıkcık cıkcık!"
+  },
   Task_10661_Desc = {
     Text = "Seviye tamamlandı"
   },
@@ -2685,7 +2687,7 @@ local Text_Task = readonly({
     Text = "Altın Satın Alımı"
   },
   Task_10672_Desc = {
-    Text = "Mezunlarını 10 kez beğen"
+    Text = "Diğer Koruyucuları 10 kez beğen"
   },
   Task_10672_Name = {
     Text = "Arkadaşlarına beğeni ver"
@@ -2707,7 +2709,7 @@ local Text_Task = readonly({
   },
   Task_10675_Name = {Text = "Sınavlar"},
   Task_10676_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_10676_Name = {
     Text = "Arkadaş Desteği"
@@ -2761,13 +2763,13 @@ local Text_Task = readonly({
     Text = "Kaos Ustalığı II"
   },
   Task_10684_Desc = {
-    Text = "Soruşturma Olayı “@1@2” içinde 8 kez yankılan."
+    Text = "Soruşturma Olayı \"@1@2\" içinde 8 kez yankılan."
   },
   Task_10684_Desc2 = {
     Text = "\"Beware of Hounds\" Soruşturma Olayı’nda 8 kez Rezonans gerçekleştir."
   },
   Task_10684_Name2 = {
-    Text = "Dayanıklılık Yankısı III"
+    Text = "Tahammül Yankısı III"
   },
   Task_10685_Desc = {
     Text = "Aşamayı en az 2 Kaos Alanı Uyandırıcısı ile Tamamla"
@@ -2824,19 +2826,19 @@ local Text_Task = readonly({
   },
   Task_10694_Name = {Text = "Hedef"},
   Task_10695_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10695_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10696_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10696_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10698_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10698_Name = {
     Text = "Mükemmel Geçiş"
@@ -2924,19 +2926,19 @@ local Text_Task = readonly({
     Text = "Aşırı Savunma"
   },
   Task_10727_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10727_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10728_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10728_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10729_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10729_Name = {
     Text = "Mükemmel Geçiş"
@@ -2975,7 +2977,7 @@ local Text_Task = readonly({
     Text = "Araştırma: İksir Yazımı"
   },
   Task_10737_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10737_Name = {
     Text = "Mükemmel Geçiş"
@@ -2987,13 +2989,13 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_10739_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10739_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10740_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10740_Name = {
     Text = "Mükemmel Geçiş"
@@ -3085,7 +3087,7 @@ local Text_Task = readonly({
     Text = "Konvülsiyon Yankısı II"
   },
   Task_10755_Desc = {
-    Text = "Soruşturma Olayı “@1@2” içinde 8 kez yankılan."
+    Text = "Soruşturma Olayı \"@1@2\" içinde 8 kez yankılan."
   },
   Task_10755_Desc2 = {
     Text = "\"Balmumu Mirası\" Soruşturma Olayı’nda 8 kez Rezonans gerçekleştir"
@@ -3124,13 +3126,13 @@ local Text_Task = readonly({
     Text = "\"Beware of Hounds\" Soruşturma Olayı’nda 10 kez Rezonans gerçekleştir"
   },
   Task_10759_Name2 = {
-    Text = "Dayanıklılık Yankısı IV"
+    Text = "Tahammül Yankısı IV"
   },
   Task_10760_Desc = {
     Text = "Soruşturma Olayı \"@1@2\" içinde 3 kez yankılan."
   },
   Task_10760_Desc2 = {
-    Text = "“Sessizlik İçinde” Soruşturma Olayı’nda 3 kez Rezonans gerçekleştir"
+    Text = "\"Sessizlik İçinde\" Soruşturma Olayı’nda 3 kez Rezonans gerçekleştir"
   },
   Task_10760_Name2 = {
     Text = "Izdırap Yankısı"
@@ -3145,7 +3147,7 @@ local Text_Task = readonly({
     Text = "Izdırap Yankısı II"
   },
   Task_10762_Desc = {
-    Text = "Soruşturma Olayı “@1@2” içinde 8 kez yankılan."
+    Text = "Soruşturma Olayı \"@1@2\" içinde 8 kez yankılan."
   },
   Task_10762_Desc2 = {
     Text = "Soruşturma olayı \"Sessizlik İçinde\"de 8 kez Rezonans gerçekleştir."
@@ -3226,73 +3228,73 @@ local Text_Task = readonly({
     Text = "D-Etkisi Yasak Bölgesi"
   },
   Task_10775_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10775_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10776_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10776_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10777_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10777_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10778_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10778_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10779_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10779_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10780_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10780_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10781_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10781_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10782_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10782_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10783_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10783_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10784_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10784_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10785_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10785_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10786_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10786_Name = {
     Text = "Mükemmel Geçiş"
@@ -3307,49 +3309,49 @@ local Text_Task = readonly({
     Text = "Araştırma: Simya Defteri"
   },
   Task_10789_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10789_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10790_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10790_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10791_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10791_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10792_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10792_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10793_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10793_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10794_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10794_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10795_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10795_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10796_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10796_Name = {
     Text = "Mükemmel Geçiş"
@@ -3367,7 +3369,7 @@ local Text_Task = readonly({
     Text = "Toksikoloji Uzmanı III"
   },
   Task_10799_Desc = {
-    Text = "Düşmana 1.000 yığın Zehir uygula"
+    Text = "Düşmana 1000 yığın Zehir uygula"
   },
   Task_10799_Name = {
     Text = "Toksikoloji Uzmanı II"
@@ -3463,43 +3465,43 @@ local Text_Task = readonly({
     Text = "Dahi Farmakolog"
   },
   Task_10818_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10818_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10819_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10819_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10820_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10820_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10821_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10821_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10822_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10822_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10823_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10823_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10824_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10824_Name = {
     Text = "Mükemmel Geçiş"
@@ -3517,7 +3519,7 @@ local Text_Task = readonly({
     Text = "Aşamayı tamamla"
   },
   Task_10827_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10827_Name = {
     Text = "Mükemmel Geçiş"
@@ -3529,13 +3531,13 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_10830_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10830_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10831_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10831_Name = {
     Text = "Mükemmel Geçiş"
@@ -3607,7 +3609,7 @@ local Text_Task = readonly({
     Text = "Stratejik Planlama"
   },
   Task_10852_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10852_Name = {
     Text = "Mükemmel Geçiş"
@@ -3769,7 +3771,7 @@ local Text_Task = readonly({
     Text = "Ultra'nın Efendisi V"
   },
   Task_10880_Desc = {
-    Text = "Ana Hikâye: Zor 2-11'i Tamamla"
+    Text = "Zor Sahne 2-11'i Tamamla"
   },
   Task_10880_Name = {Text = "Görev 3"},
   Task_10881_Desc = {
@@ -3919,7 +3921,7 @@ local Text_Task = readonly({
     Text = "Hassas Vuruş"
   },
   Task_10908_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10908_Name = {
     Text = "Mükemmel Geçiş"
@@ -3951,7 +3953,9 @@ local Text_Task = readonly({
   Task_10913_Desc = {
     Text = "Ciyak, ciyak...!!"
   },
-  Task_10913_Name = {Text = "Ciyak"},
+  Task_10913_Name = {
+    Text = "Cıkcık cıkcık!"
+  },
   Task_10914_Desc = {
     Text = "Ustanın ofisine ilerle"
   },
@@ -4062,7 +4066,7 @@ local Text_Task = readonly({
     Text = "Kara Çağırma IV"
   },
   Task_10933_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10933_Name = {
     Text = "Mükemmel Geçiş"
@@ -4080,7 +4084,7 @@ local Text_Task = readonly({
     Text = "Koruyucu Seviye 25’te Açılır"
   },
   Task_10935_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10935_Name = {
     Text = "Mükemmel Geçiş"
@@ -4134,7 +4138,7 @@ local Text_Task = readonly({
     Text = "Kalan Can <size=20><color=#747474>%1 Can başına 1 puan, en fazla 100</color></size>"
   },
   Task_10953_Desc = {
-    Text = "Ana Hikâye Bölüm 2 \"Balmumu Mirası\"nı Tamamlama: Zor Mod"
+    Text = "Zor Sahne 2-11'i Tamamla"
   },
   Task_10954_Desc = {
     Text = "Öfkeli Çocuklar’ı sakinleştir"
@@ -4228,7 +4232,7 @@ local Text_Task = readonly({
     Text = "Hassas Vuruş"
   },
   Task_10974_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10974_Name = {
     Text = "Mükemmel Geçiş"
@@ -4246,7 +4250,7 @@ local Text_Task = readonly({
     Text = "Ana Hikâye 1-13 Tamamlandığında Açılır"
   },
   Task_10976_Desc = {
-    Text = "Ana Hikâye: Zor 4-12'yi Tamamla"
+    Text = "Zor Sahne 4-12'yi Tamamla"
   },
   Task_10976_Name = {Text = "Görev 3"},
   Task_10977_Desc = {
@@ -4262,19 +4266,19 @@ local Text_Task = readonly({
     Text = "Final savaşı 5 tur içinde kazan"
   },
   Task_10982_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10982_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10983_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10983_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10984_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10984_Name = {
     Text = "Mükemmel Geçiş"
@@ -4286,13 +4290,13 @@ local Text_Task = readonly({
     Text = "Caro Harabeleri III"
   },
   Task_10986_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10986_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_10987_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_10987_Name = {
     Text = "Mükemmel Geçiş"
@@ -4370,7 +4374,7 @@ local Text_Task = readonly({
     Text = "Aequor Harabeleri IV"
   },
   Task_11006_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11006_Name = {
     Text = "Mükemmel Geçiş"
@@ -4385,7 +4389,7 @@ local Text_Task = readonly({
     Text = "Anne, Acımıyor"
   },
   Task_11008_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11008_Name = {
     Text = "Mükemmel Geçiş"
@@ -4415,7 +4419,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_11013_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11013_Name = {
     Text = "Mükemmel Geçiş"
@@ -4568,31 +4572,31 @@ local Text_Task = readonly({
   },
   Task_11042_Name = {Text = "Hedef"},
   Task_11043_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11043_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_11044_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11044_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_11045_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11045_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_11046_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11046_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_11047_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11047_Name = {
     Text = "Mükemmel Geçiş"
@@ -4690,7 +4694,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_11069_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11069_Name = {
     Text = "Mükemmel Geçiş"
@@ -4870,13 +4874,13 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_11102_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11102_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_11103_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11103_Name = {
     Text = "Mükemmel Geçiş"
@@ -4900,7 +4904,7 @@ local Text_Task = readonly({
     Text = "Caro'nun Efendisi III"
   },
   Task_11107_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11107_Name = {
     Text = "Mükemmel Geçiş"
@@ -4945,10 +4949,10 @@ local Text_Task = readonly({
     Text = "Günlük Görev’i bir kez tamamla"
   },
   Task_11116_Name = {
-    Text = "Günlük Meydan Okuma"
+    Text = "Günlük Meydan Okumalar"
   },
   Task_11117_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11117_Name = {
     Text = "Mükemmel Geçiş"
@@ -5014,7 +5018,7 @@ local Text_Task = readonly({
   },
   Task_11129_Name = {Text = "Hedef"},
   Task_11130_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11130_Name = {
     Text = "Mükemmel Geçiş"
@@ -5130,10 +5134,10 @@ local Text_Task = readonly({
   },
   Task_11155_Name = {Text = "Zinde Ruh"},
   Task_11156_Desc = {
-    Text = "Ana Hikâye Bölüm 1 \"Doğu Bölge’nin Muamması\"nı Tamamlama"
+    Text = "Sahne 1-15'i Tamamla"
   },
   Task_11157_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_11157_Name = {
     Text = "Mükemmel Geçiş"
@@ -5244,7 +5248,7 @@ local Text_Task = readonly({
     Text = "Pollux Mücadelesini 1 kez Tamamlama"
   },
   Task_116768_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_116769_Desc = {
     Text = "Gizemli Hakimiyet’i bir kez temizle"
@@ -5265,7 +5269,7 @@ local Text_Task = readonly({
     Text = "20 Görev tamamla"
   },
   Task_116775_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_116776_Desc = {
     Text = "4 Günlük Görev tamamla"
@@ -5289,7 +5293,7 @@ local Text_Task = readonly({
     Text = "Pollux Mücadelesini 1 kez Tamamlama"
   },
   Task_116793_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_116793_Name = {
     Text = "3 Galibiyet"
@@ -5301,7 +5305,7 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_116795_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_116795_Name = {
     Text = "6 Galibiyet"
@@ -5361,31 +5365,31 @@ local Text_Task = readonly({
     Text = "Giriş: 9 Gün"
   },
   Task_116888_Desc = {
-    Text = "Toplam 10 gün giriş yap"
+    Text = "Giriş: 10 Gün"
   },
   Task_116890_Desc = {
-    Text = "Toplam 8 gün giriş yap"
+    Text = "Giriş: 8 Gün"
   },
   Task_116891_Desc = {
     Text = "Giriş: 16 Gün"
   },
   Task_116892_Desc = {
-    Text = "Toplam 15 gün giriş yap"
+    Text = "15 gün boyunca giriş yap"
   },
   Task_116894_Desc = {
     Text = "Toplam 4 gün giriş yap"
   },
   Task_116895_Desc = {
-    Text = "Toplamda 5 gün giriş yap"
+    Text = "Toplam 5 gün giriş yap"
   },
   Task_116896_Desc = {
-    Text = "Toplamda 3 gün giriş yap"
+    Text = "Toplam 3 gün giriş yap"
   },
   Task_116897_Desc = {
-    Text = "Toplamda 6 gün giriş yap"
+    Text = "Toplam 6 gün giriş yap"
   },
   Task_116899_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_116900_Desc = {
     Text = "Giriş: 14 Gün"
@@ -5415,13 +5419,13 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_117305_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_117305_Name = {
     Text = "6 Galibiyet"
   },
   Task_117306_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_117306_Name = {
     Text = "3 Galibiyet"
@@ -5445,7 +5449,7 @@ local Text_Task = readonly({
     Text = "Asla Asla Deme"
   },
   Task_117489_Desc = {
-    Text = "Düş Diyarı \"Göklerin Ötesinde·Bölüm II\"yi Tamamla"
+    Text = "Düş Diyarı \"Göklerin Ötesinde: Bölüm II\"yi Temizle"
   },
   Task_117489_Name = {
     Text = "Mavi Göğün Üzerinde"
@@ -5678,13 +5682,13 @@ local Text_Task = readonly({
     Text = "36000 Gümüş Çekirdek Özü çıkar"
   },
   Task_119695_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_119696_Desc = {
-    Text = "Unutuş Destanı 4. Bölüm “Sessizliğin Hüküm Sürdüğü Yerde”yi tamamla"
+    Text = "Unutuş Destanı 4. Bölüm \"Sessizliğin Hüküm Sürdüğü Yerde\" yi tamamla"
   },
   Task_119697_Desc = {
-    Text = "Yıldız Bölümü \"Paradise\"ın 4. Bölümünü Tamamla"
+    Text = "Astral Reign Bölüm 4: \"Cennet\"i Tamamla"
   },
   Task_119698_Desc = {
     Text = "Müfreze becerisini 200 kez kullan"
@@ -5720,7 +5724,7 @@ local Text_Task = readonly({
     Text = "Cennetin Çöküşü"
   },
   Task_120504_Desc = {
-    Text = "Yıldız Bölümü 4. Bölümünü 4-6 zorluk derecesinde Tamamlandı"
+    Text = "Yıldız Hükümranlığı Bölüm 4-6'yı Temizle"
   },
   Task_120505_Desc = {
     Text = "Zor zorlukta \"Paradise\" soruşturma etkinliğini tamamla."
@@ -5744,7 +5748,7 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_120509_Desc = {
-    Text = "Yıldız Bölümü 4. Bölüm “Paradise”ı Zor zorluk derecesinde Tamamlandı"
+    Text = "Yıldız Hükümranlığı 4-10'u Zor'da Temizle"
   },
   Task_120510_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
@@ -5753,7 +5757,7 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_120512_Desc = {
-    Text = "Yıldız Bölümü 4. Bölümünü 4-6 zorluk derecesinde Tamamlandı"
+    Text = "Yıldız Hükümranlığı Bölüm 4-6'yı Temizle"
   },
   Task_120514_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
@@ -5762,19 +5766,19 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_120516_Desc = {
-    Text = "Yıldız Bölümü 4. Bölümünü 4-5 (Zor) zorluk derecesinde Tamamlandı"
+    Text = "Yıldız Hükümranlığı Bölüm 4-5'i Temizle: Zor"
   },
   Task_120517_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_120518_Desc = {
-    Text = "Yıldız Bölümü 4. Bölümünü 4-5 (Zor) zorluk derecesinde Tamamlandı"
+    Text = "Yıldız Hükümranlığı Bölüm 4-5'i Temizle: Zor"
   },
   Task_120519_Desc = {
-    Text = "Yıldız Bölümü \"Paradise\"ın 4. Bölümünü Tamamla"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   Task_120520_Desc = {
-    Text = "Soruşturma Olayı “@1@2” içinde 7 kez yankılan."
+    Text = "Soruşturma Olayı \"@1@2\" içinde 7 kez yankılan."
   },
   Task_120520_Desc2 = {
     Text = "Etkinlik Soruşturması \"Paradise\" içinde 7 kez Rezonans gerçekleştir."
@@ -5783,7 +5787,7 @@ local Text_Task = readonly({
     Text = "Sanrı Yankısı IV"
   },
   Task_120521_Desc = {
-    Text = "Yıldız Bölümü 4. Bölüm “Paradise”ı Zor zorluk derecesinde Tamamlandı"
+    Text = "Yıldız Hükümranlığı 4-10'u Zor'da Temizle"
   },
   Task_120522_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
@@ -5798,19 +5802,19 @@ local Text_Task = readonly({
     Text = "Sanrı Yankısı II"
   },
   Task_120524_Desc = {
-    Text = "Yıldız Bölümü \"Paradise\"ın 4. Bölümünü Tamamla"
+    Text = "Yıldız Hükümranlığı 4-16'yı Temizle"
   },
   Task_120535_Desc = {
-    Text = "Unutuş Destanı 4. Bölüm “Sessizliğin Hüküm Sürdüğü Yerde”yi tamamla"
+    Text = "Unutuş Destanı 4. Bölüm \"Sessizliğin Hüküm Sürdüğü Yerde\" yi tamamla"
   },
   Task_120536_Desc = {
     Text = "Unutuş Destanı 7. Bölüm \"Arzu Akıntısı\"nı Tamamla"
   },
   Task_120537_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_120538_Desc = {
-    Text = "Yıldız Bölümü \"Paradise\"ın 4. Bölümünü Tamamla"
+    Text = "Astral Reign Bölüm 4: \"Cennet\"i Tamamla"
   },
   Task_120549_Desc = {
     Text = "Teslim olmadan Traphase’te 100 maç yap"
@@ -5894,7 +5898,7 @@ local Text_Task = readonly({
     Text = "Hayali Dalış en yüksek puanı 5000’e ulaştı"
   },
   Task_120890_Desc = {
-    Text = "\"Hayali Dalış\"ı bir kez Tamamla"
+    Text = "\"Hayali Dalış\"ı bir kez tamamla"
   },
   Task_120891_Desc = {
     Text = "\"Hayali Dalış\" içindeki \"Liderlik Tablosu\"nda bir kez dizilimi kopyala"
@@ -5909,13 +5913,13 @@ local Text_Task = readonly({
     Text = "Hayali Dalış’ta ulaşılan en yüksek skor 3000 oldu"
   },
   Task_120966_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_120966_Name = {
     Text = "3 Galibiyet"
   },
   Task_120967_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_120967_Name = {
     Text = "6 Galibiyet"
@@ -5996,7 +6000,7 @@ local Text_Task = readonly({
     Text = "Gizemli Hakimiyet’i bir kez temizle"
   },
   Task_121045_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_121046_Desc = {
     Text = "Mouchette Sınavını bir kez tamamla"
@@ -6020,7 +6024,7 @@ local Text_Task = readonly({
     Text = "Gizemli Hakimiyet’i bir kez temizle"
   },
   Task_121061_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_121062_Desc = {
     Text = "Mouchette Sınavını bir kez tamamla"
@@ -6329,67 +6333,67 @@ local Text_Task = readonly({
     Text = "Caro ve Ultra Diyar Uyandırıcıları kullanarak 1 kez \"Hayali Dalış\"ı tamamla"
   },
   Task_121834_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_121834_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_121835_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_121835_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_121836_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_121836_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_121837_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_121837_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_121838_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_121838_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_121839_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_121839_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_121840_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_121840_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_121841_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_121841_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_121842_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_121842_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_121843_Desc = {
-    Text = "Tüm Lanetlere Tahammül et ve \"\"Cennet Perdesi\"\"i 15 tur içinde yen."
+    Text = "15 tur içinde tüm Lanetlere Tahammül et ve \"Cennet Peçesi\"ni yenilgiye uğrat"
   },
   Task_121843_Name = {
     Text = "Cennetin Çöküşü: Gizli"
   },
   Task_121844_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_121844_Name = {
     Text = "Mükemmel Geçiş"
@@ -6509,10 +6513,10 @@ local Text_Task = readonly({
     Text = "Herhangi bir Kaos Alanı Uyandırıcısı kullanarak \"The Lost Self\"te iki kez galip gel"
   },
   Task_122411_Desc = {
-    Text = "1/2/3/4 Güçlendirilmiş Uyandırıcı ile savaşa girildiğinde +250 / 500 / 750 / 1000 puan kazan. (Mevcut savaş kadrosu: {s1})"
+    Text = "1/2 haftalık güçlendirilmiş Uyandırıcı konuşlandırıldığında 250/500 puan kazan. (Şu anda: {s1})"
   },
   Task_122411_Name = {
-    Text = "Derin Çağrı<size=20><color=#747474>1/2/3/4 Güçlendirilmiş Uyandırıcı ile savaşa girildiğinde 250 / 500 / 750 / 1000 puan kazan</color></size>"
+    Text = "Atama <size=20><color=#747474>1/2 haftalık güçlendirilmiş Uyandırıcı konuşlandırıldığında 250/500 puan kazan.</color></size>"
   },
   Task_122584_Name = {
     Text = "Tüm Reisleri Öldür"
@@ -6623,7 +6627,7 @@ local Text_Task = readonly({
     Text = "Gizemli Hakimiyet’i bir kez temizle"
   },
   Task_123328_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_123329_Desc = {
     Text = "4 Günlük Görev tamamla"
@@ -6638,7 +6642,7 @@ local Text_Task = readonly({
     Text = "30 kez Uyandırma"
   },
   Task_123333_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_123334_Desc = {
     Text = "Thais Deneme’yi bir kez tamamla"
@@ -6659,13 +6663,13 @@ local Text_Task = readonly({
     Text = "30 kez Uyandırma"
   },
   Task_123488_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_123488_Name = {
     Text = "3 Galibiyet"
   },
   Task_123489_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_123489_Name = {
     Text = "6 Galibiyet"
@@ -6698,7 +6702,7 @@ local Text_Task = readonly({
     Text = "Caro Uyandırıcı kullanarak \"Vahşi Hırs\"ta 2 kez kazan"
   },
   Task_124214_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_124214_Name = {
     Text = "3 Galibiyet"
@@ -6716,7 +6720,7 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_124217_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_124217_Name = {
     Text = "6 Galibiyet"
@@ -6761,7 +6765,7 @@ local Text_Task = readonly({
     Text = "\"Obsidian Matriarch\"ta herhangi bir Caro Diyarı Uyandırıcısı kullanarak bir kez kazan"
   },
   Task_125392_Desc = {
-    Text = "Kişilik Derinleşmesi’ni Tamamlandı: \"Yelpazenin Ardındaki Fısıltılar\""
+    Text = "Gezinti’yi Temizle: \"Yelpazenin Ardındaki Fısıltılar\""
   },
   Task_125392_Name = {
     Text = "Ninni, Bebek"
@@ -6902,7 +6906,7 @@ local Text_Task = readonly({
     Text = "\"Ceset Yükselişi\"ni Delilik Zorluğu'nda Tamamla"
   },
   Task_125500_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_125500_Name = {
     Text = "6 Galibiyet"
@@ -6920,7 +6924,7 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_125503_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_125503_Name = {
     Text = "3 Galibiyet"
@@ -6966,61 +6970,61 @@ local Text_Task = readonly({
   },
   Task_125695_Name = {Text = "Hedef"},
   Task_125845_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_125845_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_125846_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_125846_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_125847_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_125847_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_125848_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_125848_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_125849_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_125849_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_125850_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_125850_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_125851_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_125851_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_125852_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_125852_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_125853_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_125853_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_125854_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_125854_Name = {
     Text = "Mükemmel Geçiş"
@@ -7107,13 +7111,13 @@ local Text_Task = readonly({
     Text = "\"Beklenmedik Dönüşler\"i herhangi bir zorlukta tamamla"
   },
   Task_126385_Desc = {
-    Text = "Astral Reign Bölüm 5 \"Kaderli Tiyatro\": Zor'u tamamla"
+    Text = "Yıldız Hükümranlığı 5-11'i Zor'da Tamamla"
   },
   Task_126386_Desc = {
-    Text = "Astral Reign Bölüm 5 \"Kaderli Tiyatro\": Zor'u tamamla"
+    Text = "Yıldız Hükümranlığı 5-11'i Zor'da Tamamla"
   },
   Task_126387_Desc = {
-    Text = "Astral Reign Bölüm 5-7'yi tamamla"
+    Text = "Yıldız Hükümranlığı Bölüm 5-7'yi Temizle"
   },
   Task_126388_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
@@ -7134,22 +7138,22 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_126395_Desc = {
-    Text = "Astral Reign Bölüm 5 \"Kaderli Tiyatro\"yu tamamla"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   Task_126396_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_126397_Desc = {
-    Text = "Astral Reign Bölüm 5-6: Zor'u tamamla"
+    Text = "Yıldız Hükümranlığı Bölüm 5-6'yı Temizle: Zor"
   },
   Task_126398_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_126399_Desc = {
-    Text = "Astral Reign Bölüm 5-6: Zor'u tamamla"
+    Text = "Yıldız Hükümranlığı Bölüm 5-6'yı Temizle: Zor"
   },
   Task_126400_Desc = {
-    Text = "Astral Reign Bölüm 5-7'yi tamamla"
+    Text = "Yıldız Hükümranlığı Bölüm 5-7'yi Temizle"
   },
   Task_126401_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
@@ -7158,7 +7162,7 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_126403_Desc = {
-    Text = "Astral Reign Bölüm 5 \"Kaderli Tiyatro\"yu tamamla"
+    Text = "Yıldız Hükümranlığı 5-16'yı Tamamla"
   },
   Task_126493_Desc = {
     Text = "Panlong İç Dökmeleri VII"
@@ -7194,13 +7198,13 @@ local Text_Task = readonly({
     Text = "10 Galibiyet"
   },
   Task_127072_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_127072_Name = {
     Text = "3 Galibiyet"
   },
   Task_127073_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_127073_Name = {
     Text = "6 Galibiyet"
@@ -7401,7 +7405,7 @@ local Text_Task = readonly({
     Text = "Aşama 2: \"Kutsal Cenin\"i herhangi bir zorlukta yen"
   },
   Task_129895_Desc = {
-    Text = "Özel Görev Kayıtları \"Bahar Festivali Ekspresi\"ni Tamamlandı"
+    Text = "Özel Görev Kayıtları \"Bahar Festivali Ekspresi\"ni Temizle"
   },
   Task_129895_Name = {
     Text = "Yılbaşı Gecesi"
@@ -7508,15 +7512,6 @@ local Text_Task = readonly({
   Task_130213_Desc = {
     Text = "Kaos Uyandırıcıları ile \"Baş Aşağı Yeniden Doğuş\"ta iki kez kazan"
   },
-  Task_130412_Desc = {
-    Text = "Köken: Ogier edinildiğinde Aydınlanma 2"
-  },
-  Task_130412_Name = {
-    Text = "Köken: Ogier edinildiğinde Aydınlanma 2"
-  },
-  Task_130412_UnlockCondDesc = {
-    Text = "Etkinlik @ Uyandırıcı Köken Ogier Aydınlanma Paketi 2 Etkinliği"
-  },
   Task_130413_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
   },
@@ -7538,58 +7533,7 @@ local Text_Task = readonly({
   Task_130416_UnlockCondDesc = {
     Text = "Etkinlik @ Uyandırıcı Shaye Aydınlanma Paketi 2 Etkinliği"
   },
-  Task_130417_Desc = {
-    Text = "Satogua edinildiğinde Aydınlanma 2"
-  },
-  Task_130417_Name = {
-    Text = "Satogua edinildiğinde Aydınlanma 2"
-  },
-  Task_130417_UnlockCondDesc = {
-    Text = "Etkinlik @ Uyandırıcı Satogua Aydınlanma Paketi 2 Etkinliği"
-  },
-  Task_130418_Desc = {
-    Text = "Satogua edinildiğinde Aydınlanma 6"
-  },
-  Task_130418_Name = {
-    Text = "Satogua edinildiğinde Aydınlanma 6"
-  },
-  Task_130418_UnlockCondDesc = {
-    Text = "Etkinlik @ Uyandırıcı Satogua Aydınlanma Paketi 2 Etkinliği"
-  },
-  Task_130420_UnlockCondDesc = {
-    Text = "Lütfen önceki hediye paketini al."
-  },
-  Task_130421_UnlockCondDesc = {
-    Text = "Lütfen önceki hediye paketini al."
-  },
   Task_130424_UnlockCondDesc = {
-    Text = "Lütfen önceki hediye paketini al."
-  },
-  Task_130425_UnlockCondDesc = {
-    Text = "Lütfen önceki hediye paketini al."
-  },
-  Task_130427_Desc = {
-    Text = "Oberon: Sahte Doğumlu edinildiğinde Aydınlanma 6"
-  },
-  Task_130427_Name = {
-    Text = "Oberon: Sahte Doğumlu edinildiğinde Aydınlanma 6"
-  },
-  Task_130427_UnlockCondDesc = {
-    Text = "Etkinlik @ Uyandırıcı Köken Ogier Aydınlanma Paketi 2 Etkinliği"
-  },
-  Task_130429_UnlockCondDesc = {
-    Text = "Lütfen önceki hediye paketini al."
-  },
-  Task_130440_UnlockCondDesc = {
-    Text = "Lütfen önceki hediye paketini al."
-  },
-  Task_130441_UnlockCondDesc = {
-    Text = "Lütfen önceki hediye paketini al."
-  },
-  Task_130442_UnlockCondDesc = {
-    Text = "Lütfen önceki hediye paketini al."
-  },
-  Task_130446_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_130447_UnlockCondDesc = {
@@ -7598,17 +7542,11 @@ local Text_Task = readonly({
   Task_130448_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
   },
-  Task_130459_Desc = {
-    Text = "Köken Ogier'in Afinite'si Seviye 10'a ulaşır"
-  },
-  Task_130460_Desc = {
-    Text = "Tsathoggua'nın Afinite'si Seviye 10'a ulaşır"
-  },
   Task_130461_Desc = {
     Text = "Shaye'in Afinite'si Seviye 10'a ulaşır"
   },
   Task_130555_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_130555_Name = {
     Text = "3 Galibiyet"
@@ -7626,7 +7564,7 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_130558_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_130558_Name = {
     Text = "6 Galibiyet"
@@ -7789,7 +7727,7 @@ local Text_Task = readonly({
     Text = "Tüm Haftalık Sınav Görevlerini 1 hafta içinde Tamamla"
   },
   Task_131376_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_131377_Desc = {
     Text = "20 Görev tamamla"
@@ -7813,7 +7751,7 @@ local Text_Task = readonly({
     Text = "Gizemli Hakimiyet’i bir kez temizle"
   },
   Task_131384_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_131385_Desc = {
     Text = "Ryker Sınavı'nı 1 kez Tamamla"
@@ -8359,7 +8297,7 @@ local Text_Task = readonly({
     Text = "Traphase’te Taşkınlık’ı 12 kez kullan"
   },
   Task_131768_Desc = {
-    Text = "Psişe Derindalışı Tamamlama \"Artık Kıyı Yok\""
+    Text = "Zihin Derin Dalışı \"Artık Kıyı Yok\"u Tamamla"
   },
   Task_131768_Name = {Text = "Cik!"},
   Task_131801_Name = {
@@ -8402,13 +8340,13 @@ local Text_Task = readonly({
     Text = "10 Galibiyet"
   },
   Task_132455_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_132455_Name = {
     Text = "3 Galibiyet"
   },
   Task_132456_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_132456_Name = {
     Text = "6 Galibiyet"
@@ -8495,7 +8433,7 @@ local Text_Task = readonly({
     Text = "Yukarıdaki tüm görevleri tamamla"
   },
   Task_132929_Desc = {
-    Text = "Toplam 1800 Menofin tüket"
+    Text = "1800 Menofin harca"
   },
   Task_132930_Desc = {
     Text = "1 hafta boyunca tüm Haftalık Denemeleri tamamla"
@@ -8507,7 +8445,7 @@ local Text_Task = readonly({
     Text = "20 Görev tamamla"
   },
   Task_132933_Desc = {
-    Text = "D-Etkisi Yasak Bölgesi Eğitim Puanları 100’e ulaşsın"
+    Text = "D-bölge'de 100 Puana ulaş"
   },
   Task_133297_Desc = {
     Text = "Düş Diyarı \"Mutfak Hakimiyeti\"ni tamamla"
@@ -8519,7 +8457,7 @@ local Text_Task = readonly({
     Text = "Rafine Aktif İyon 1000'e ulaşsın"
   },
   Task_133303_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_133304_Desc = {
     Text = "Rafine Aktif İyon 1000'e ulaşsın"
@@ -8555,7 +8493,7 @@ local Text_Task = readonly({
     Text = "Herhangi bir Sezonluk Görevi tamamla"
   },
   Task_133315_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_133316_Desc = {
     Text = "Giriş × 1 gün"
@@ -8667,7 +8605,7 @@ local Text_Task = readonly({
     Text = "Uyum Yankısı II"
   },
   Task_134099_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_134099_Name = {
     Text = "Mükemmel Geçiş"
@@ -8687,14 +8625,8 @@ local Text_Task = readonly({
   Task_134125_Desc = {
     Text = "Saya Ruhsal Dalgalanma 12'ye ulaşsın"
   },
-  Task_134126_Desc = {
-    Text = "Tsathoggua Ruhsal Dalgalanma 12'ye ulaşsın"
-  },
   Task_134127_Desc = {
     Text = "Thais Ruhsal Dalgalanma 12'ye ulaşsın"
-  },
-  Task_134128_Desc = {
-    Text = "Tulu: Egemenlik Ruhsal Dalgalanma 12'ye ulaşsın"
   },
   Task_134129_Desc = {
     Text = "Helot Ruhsal Dalgalanma 12'ye ulaşsın"
@@ -8829,10 +8761,10 @@ local Text_Task = readonly({
     Text = "Miryam Ruhsal Dalgalanma 12'ye ulaşsın"
   },
   Task_134394_Desc = {
-    Text = "Toplamda 6 gün giriş yap"
+    Text = "Toplam 6 gün giriş yap"
   },
   Task_134395_Desc = {
-    Text = "Toplam 10 gün giriş yap"
+    Text = "Giriş: 10 Gün"
   },
   Task_134396_Desc = {
     Text = "Giriş: 16 Gün"
@@ -8841,7 +8773,7 @@ local Text_Task = readonly({
     Text = "Toplam 7 gün giriş yap"
   },
   Task_134398_Desc = {
-    Text = "Toplam 15 gün giriş yap"
+    Text = "15 gün boyunca giriş yap"
   },
   Task_134399_Desc = {
     Text = "Giriş: 9 Gün"
@@ -8853,7 +8785,7 @@ local Text_Task = readonly({
     Text = "Giriş: 14 Gün"
   },
   Task_134402_Desc = {
-    Text = "Toplamda 5 gün giriş yap"
+    Text = "Toplam 5 gün giriş yap"
   },
   Task_134403_Desc = {
     Text = "Giriş: 11 Gün"
@@ -8862,16 +8794,16 @@ local Text_Task = readonly({
     Text = "Giriş: 13 Gün"
   },
   Task_134405_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_134406_Desc = {
     Text = "Toplam 2 gün giriş yap"
   },
   Task_134407_Desc = {
-    Text = "Toplamda 3 gün giriş yap"
+    Text = "Toplam 3 gün giriş yap"
   },
   Task_134408_Desc = {
-    Text = "Toplam 8 gün giriş yap"
+    Text = "Giriş: 8 Gün"
   },
   Task_134409_Desc = {
     Text = "Giriş: 12 Gün"
@@ -8898,7 +8830,7 @@ local Text_Task = readonly({
     Text = "Toplamda 300 kart oyna"
   },
   Task_138586_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_138587_Desc = {
     Text = "D-Etkisi Yasak Bölgesi Eğitim Puanları 100’e ulaşsın"
@@ -8916,7 +8848,7 @@ local Text_Task = readonly({
     Text = "Toplamda 300 kart oyna"
   },
   Task_138592_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_138593_Desc = {
     Text = "Rafine Aktif İyon 1000'e ulaşsın"
@@ -8949,7 +8881,7 @@ local Text_Task = readonly({
     Text = "Yukarıdaki tüm görevleri tamamla"
   },
   Task_139121_Desc = {
-    Text = "1000 kez Uyanış gerçekleştir"
+    Text = "1000 kez Uyandırma yap"
   },
   Task_139123_Desc = {
     Text = "250 kez Uyandırma yap"
@@ -9258,7 +9190,7 @@ local Text_Task = readonly({
     Text = "Herhangi bir Sezonluk Görevi tamamla"
   },
   Task_141513_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_141514_Desc = {
     Text = "15 Görev tamamla"
@@ -9276,7 +9208,7 @@ local Text_Task = readonly({
     Text = "Herhangi bir Sezonluk Görevi tamamla"
   },
   Task_141519_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_141520_Desc = {
     Text = "Rafine Aktif İyon 1000'e ulaşsın"
@@ -9402,7 +9334,7 @@ local Text_Task = readonly({
     Text = "\"Kullanıcı Merkezi - Profili Tamamla\" bölümünde telefon numarası veya e-posta bağlayın"
   },
   Task_143320_Desc = {
-    Text = "\"Ebwynnos Evermore\" Gezintisini Zor zorlukta tamamla"
+    Text = "\"Ebwynnos Evermore\" Gezintisini Zor zorlukta temizle"
   },
   Task_143320_Name = {
     Text = "Serin Bir Yaz Gecesi · Zor"
@@ -9428,112 +9360,85 @@ local Text_Task = readonly({
     Text = "Ebwynnos'ta Kal"
   },
   Task_144311_Desc = {
-    Text = "1/2/3/4 haftalık güçlendirilmiş Uyandırıcı konuşlandırıldığında 250/500/750/1000 puan kazan. (Şu an: {s1})"
+    Text = "1/2/3/4 haftalık güçlendirilmiş Uyandırıcı konuşlandırıldığında 250/500/750/1000 puan kazan. (Şu anda: {s1})"
   },
   Task_144311_Name = {
-    Text = "Derin Çağrı<size=20><color=#747474>1/2/3/4 Güçlendirilmiş Uyandırıcı ile savaşa girildiğinde 250 / 500 / 750 / 1000 puan kazan </color></size>"
+    Text = "Uçurum Çağırma<size=20><color=#747474>1/2/3/4 Güçlendirilmiş Uyandırıcı sahaya sürüldüğünde 250 / 500 / 750 / 1000 puan kazan</color></size>"
   },
   Task_144312_Desc = {
     Text = "\"Geçici Metin\" Gezintisini tamamla"
   },
   Task_144313_Desc = {
-    Text = "Baş Aşağı Yeniden Doğuş: Temizle"
+    Text = "Kutsal Kâse'yi Arama Yolculuğu · Tamamlandı"
   },
   Task_144314_Desc = {
-    Text = "\"Nörotravma\"yı Delilik Zorluğu'nda Temizle"
-  },
-  Task_144315_Desc = {
-    Text = "Aequor Uyandırıcıları ile \"Baş Aşağı Yeniden Doğuş\"ta bir kez kazan"
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
   },
   Task_144316_Desc = {
-    Text = "\"Gece Şapkası\"nı Delilik Zorluğu'nda Temizle"
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
   },
   Task_144317_Desc = {
-    Text = "\"Gece Şapkası\"nı herhangi bir zorlukta Temizle"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144318_Desc = {
-    Text = "Baş Aşağı Yeniden Doğuş: Diyar"
+    Text = "Kutsal Kâse'yi Arama Yolculuğu · Bölge"
   },
   Task_144319_Desc = {
-    Text = "\"Hastane\" bölümünü herhangi bir zorlukta temizle"
-  },
-  Task_144320_Desc = {
-    Text = "Aequor Uyandırıcıları ile \"Baş Aşağı Yeniden Doğuş\"ta iki kez kazan"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144321_Desc = {
-    Text = "\"Yemek Masası\"nı herhangi bir zorlukta Temizle"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144322_Desc = {
-    Text = "\"Yemek Masası\"nı Delilik Zorluğu'nda Temizle"
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
   },
   Task_144323_Desc = {
-    Text = "\"Evimiz\" bölümünü herhangi bir zorlukta temizle"
-  },
-  Task_144324_Desc = {
-    Text = "Ultra Uyandırıcıları ile \"Baş Aşağı Yeniden Doğuş\"ta bir kez kazan"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144325_Desc = {
-    Text = "\"Kuyu\"yu herhangi bir zorlukta Temizle"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144326_Desc = {
-    Text = "\"Evimiz\" bölümünü herhangi bir zorlukta temizle"
-  },
-  Task_144327_Desc = {
-    Text = "Kaos Uyandırıcıları ile \"Baş Aşağı Yeniden Doğuş\"ta iki kez kazan"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144328_Desc = {
-    Text = "\"Hastane\" bölümünü herhangi bir zorlukta temizle"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144329_Desc = {
-    Text = "\"Kuyu\"yu herhangi bir zorlukta Temizle"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144330_Desc = {
-    Text = "\"Okulda\"yı herhangi bir zorlukta Temizle"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144331_Desc = {
-    Text = "\"Nörotravma\"yı herhangi bir zorlukta Temizle"
-  },
-  Task_144332_Desc = {
-    Text = "\"Baş Aşağı Yeniden Doğuş: Temizle\" tüm başarımlarını tamamla"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144333_Desc = {
-    Text = "\"Yemek Masası\"nı herhangi bir zorlukta Temizle"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144334_Desc = {
-    Text = "\"Okulda\"yı Delilik Zorluğu'nda Temizle"
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
   },
   Task_144335_Desc = {
-    Text = "\"Evimiz\"i Delilik Zorluğunda temizle"
-  },
-  Task_144336_Desc = {
-    Text = "Caro Uyandırıcıları ile \"Baş Aşağı Yeniden Doğuş\"ta bir kez kazan"
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
   },
   Task_144337_Desc = {
-    Text = "\"Nörotravma\"yı herhangi bir zorlukta Temizle"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144338_Desc = {
-    Text = "\"Okulda\"yı herhangi bir zorlukta Temizle"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144339_Desc = {
-    Text = "\"Gece Şapkası\"nı herhangi bir zorlukta Temizle"
-  },
-  Task_144340_Desc = {
-    Text = "Caro Uyandırıcıları ile \"Baş Aşağı Yeniden Doğuş\"ta iki kez kazan"
-  },
-  Task_144341_Desc = {
-    Text = "Kaos Uyandırıcıları ile \"Baş Aşağı Yeniden Doğuş\"ta bir kez kazan"
-  },
-  Task_144342_Desc = {
-    Text = "Ultra Uyandırıcıları ile \"Baş Aşağı Yeniden Doğuş\"ta iki kez kazan"
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_144343_Desc = {
-    Text = "Baş Aşağı Yeniden Doğuş: Delilik"
+    Text = "Kutsal Kâse'yi Arama Yolculuğu · Delilik"
   },
   Task_144344_Desc = {
-    Text = "\"Kuyu\"yu Delilik Zorluğu'nda Temizle"
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
   },
   Task_144345_Desc = {
-    Text = "\"Hastane\"yi Delilik Zorluğunda temizle"
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
   },
   Task_144360_Desc = {
     Text = "Toplamda 300 kart oyna"
@@ -9575,10 +9480,10 @@ local Text_Task = readonly({
     Text = "30 kez Uyandırma"
   },
   Task_144373_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_144374_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_144375_Desc = {
     Text = "Giriş × 1 gün"
@@ -9709,9 +9614,6 @@ local Text_Task = readonly({
   Task_145479_Name = {
     Text = "Ben Fırtınayım"
   },
-  Task_145576_Desc = {
-    Text = "Geçici Metin · Sınırlı Süreli Özel"
-  },
   Task_145578_Desc = {
     Text = "Sayısız Dilek Sanatı: Sınırlı Özel"
   },
@@ -9725,28 +9627,28 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_146545_Desc = {
-    Text = "Yıldız Hükümranlığı Bölüm 6-8'i Temizle"
+    Text = "Yıldız Hükümranlığı Bölüm 6-9'u Temizle"
   },
   Task_146546_Desc = {
-    Text = "Yıldız Hükümranlığı Bölüm 6 \"Dağ Ziyafet Kurduğunda\": Zor"
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı Zor zorluk seviyesinde tamamla"
   },
   Task_146547_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_146548_Desc = {
-    Text = "Yıldız Hükümranlığı Bölüm 6 \"Dağ Ziyafet Kurduğunda\": Zor"
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı Zor zorluk seviyesinde tamamla"
   },
   Task_146549_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_146550_Desc = {
-    Text = "Yıldız Hükümranlığı Bölüm 6-8'i Temizle"
+    Text = "Yıldız Hükümranlığı Bölüm 6-9'u Temizle"
   },
   Task_146552_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_146553_Desc = {
-    Text = "Yıldız Hükümranlığı Bölüm 6 \"Dağ Ziyafet Kurduğunda\"yı Temizle"
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
   },
   Task_146554_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
@@ -9755,10 +9657,10 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_146556_Desc = {
-    Text = "Yıldız Hükümranlığı 6. Bölüm 6-5'i Zor Zorlukta Temizle"
+    Text = "Yıldız Hükümranlığı Bölüm 6-5'i Temizle: Zor"
   },
   Task_146557_Desc = {
-    Text = "Yıldız Hükümranlığı 6. Bölüm 6-5'i Zor Zorlukta Temizle"
+    Text = "Yıldız Hükümranlığı Bölüm 6-5'i Temizle: Zor"
   },
   Task_146558_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
@@ -9767,127 +9669,7 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_146560_Desc = {
-    Text = "Yıldız Hükümranlığı Bölüm 6 \"Dağ Ziyafet Kurduğunda\"yı Temizle"
-  },
-  Task_146801_Desc = {
-    Text = "Derin Deniz Uyanışı Uyandırıcısı kullanarak \"Geçici Metin\"de bir kez kazan"
-  },
-  Task_146802_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146803_Desc = {
-    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
-  },
-  Task_146804_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146805_Desc = {
-    Text = "Herhangi bir Caro Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
-  },
-  Task_146806_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146807_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146808_Desc = {
-    Text = "Gezinti \"Beş Günlük Hikaye\"yi Temizle"
-  },
-  Task_146809_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146810_Desc = {
-    Text = "Derin Deniz Uyanışı Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
-  },
-  Task_146811_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146812_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146813_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146814_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146815_Desc = {
-    Text = "Herhangi bir Kaos Uyandırıcısı kullanarak \"Geçici Metin\"de bir kez kazan"
-  },
-  Task_146816_Desc = {
-    Text = "Herhangi bir Ultra Uyandırıcısı kullanarak \"Geçici Metin\"de bir kez kazan"
-  },
-  Task_146817_Desc = {
-    Text = "Geçici Metin · Tamamlama"
-  },
-  Task_146818_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146819_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146820_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146821_Desc = {
-    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
-  },
-  Task_146822_Desc = {
-    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
-  },
-  Task_146823_Desc = {
-    Text = "Geçici Metin · Diyar"
-  },
-  Task_146824_Desc = {
-    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
-  },
-  Task_146825_Desc = {
-    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
-  },
-  Task_146826_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146827_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146828_Desc = {
-    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
-  },
-  Task_146829_Desc = {
-    Text = "Herhangi bir Kaos Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
-  },
-  Task_146830_Desc = {
-    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
-  },
-  Task_146831_Desc = {
-    Text = "Herhangi bir Ultra Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
-  },
-  Task_146832_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146833_Desc = {
-    Text = "Herhangi bir Caro Uyandırıcısı kullanarak \"Geçici Metin\"de bir kez kazan"
-  },
-  Task_146834_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146835_Desc = {
-    Text = "Geçici Metin·Delilik"
-  },
-  Task_146836_Desc = {
-    Text = "\"Geçici Metin · Tamamla\"nın tüm başarımlarını tamamla"
-  },
-  Task_146837_Desc = {
-    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
-  },
-  Task_146838_Desc = {
-    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
-  },
-  Task_146839_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
-  },
-  Task_146840_Desc = {
-    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+    Text = "Operasyon'un 2. Kısmının 6. Bölümü \"Dağ Ziyafet Kurduğunda\"yı tamamla"
   },
   Task_147442_Desc = {
     Text = "Herhangi bir Caro Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
@@ -9928,12 +9710,6 @@ local Text_Task = readonly({
   Task_147461_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
   },
-  Task_147464_Desc = {
-    Text = "\"Geçici Metin\" gezintisini tamamla"
-  },
-  Task_147464_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
   Task_147465_Desc = {
     Text = "Tinct: Vespera Edinildiğinde Aydınlanma 6"
   },
@@ -9957,12 +9733,6 @@ local Text_Task = readonly({
   },
   Task_147476_Desc = {
     Text = "\"Geçici Metin · Tamamla\"nın tüm başarımlarını tamamla"
-  },
-  Task_147478_Desc = {
-    Text = "\"Geçici Metin\" Gezintisini Zor zorlukta tamamla"
-  },
-  Task_147478_Name = {
-    Text = "Geçici Metin·Zor"
   },
   Task_147483_Desc = {
     Text = "Herhangi bir Ultra Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
@@ -10001,7 +9771,7 @@ local Text_Task = readonly({
     Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
   },
   Task_147563_Desc = {
-    Text = "Geçici Metin·Delilik"
+    Text = "Geçici Metin: Delilik"
   },
   Task_147564_Desc = {
     Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
@@ -10019,7 +9789,7 @@ local Text_Task = readonly({
     Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
   },
   Task_147569_Desc = {
-    Text = "Geçici Metin · Diyar"
+    Text = "Geçici Metin·Diyar"
   },
   Task_147570_Desc = {
     Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
@@ -10034,69 +9804,39 @@ local Text_Task = readonly({
     Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
   },
   Task_147574_Desc = {
-    Text = "Geçici Metin · Tamamlama"
+    Text = "Geçici Metin: Temizle"
   },
   Task_147575_Desc = {
     Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
   },
   Task_147676_Desc = {
-    Text = "Oyuncu Seviyesi 2'ye ulaştı"
+    Text = "Koruyucu Seviyesini ilk kez yükselt"
   },
-  Task_147676_Name = {
-    Text = "(Paketlenecek)"
-  },
+  Task_147676_Name = {Text = "İlk Ders"},
   Task_147677_Desc = {
-    Text = "1 adet 10. Seviye Uyandırıcıya sahip ol"
+    Text = "Uyandırıcı Seviyesini ilk kez yükselt"
   },
   Task_147677_Name = {
-    Text = "(Paketlenecek)"
+    Text = "Ruhlar Şekil Alıyor"
   },
   Task_147678_Desc = {
     Text = "\"Kayıt Günü\" Soruşturma Olayını tamamla"
   },
   Task_147678_Name = {
-    Text = "(Paketlenecek)"
+    Text = "Önümüzdeki Uzun Gece"
   },
   Task_147679_Desc = {
-    Text = "5 Uyandırıcıya sahip ol"
+    Text = "İlk kez Uyandır"
   },
   Task_147679_Name = {
-    Text = "(Paketlenecek)"
+    Text = "Öteden Gelen"
   },
-  Task_147894_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Task_147894_Name = {Text = "Hedef"},
   Task_147895_Desc = {
     Text = "\"Dağ Ziyafet Kurduğunda\" Ana Hikâyesini Zor Modda Tamamla"
   },
   Task_147895_Name = {
     Text = "8.840 Metrede Huzur: Zor"
   },
-  Task_147896_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Task_147896_Name = {Text = "Hedef"},
-  Task_147897_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Task_147897_Name = {Text = "Hedef"},
-  Task_147898_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Task_147898_Name = {Text = "Hedef"},
-  Task_147899_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Task_147899_Name = {Text = "Hedef"},
-  Task_147900_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Task_147900_Name = {Text = "Hedef"},
-  Task_147901_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Task_147901_Name = {Text = "Hedef"},
   Task_147902_Desc = {
     Text = "Soruşturma Olayı \"@1@2\" içinde 9 kez yankılan."
   },
@@ -10106,14 +9846,6 @@ local Text_Task = readonly({
   Task_147902_Name2 = {
     Text = "Saf Olanın Yedili Ritüeli IV"
   },
-  Task_147903_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Task_147903_Name = {Text = "Hedef"},
-  Task_147904_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Task_147904_Name = {Text = "Hedef"},
   Task_147905_Desc = {
     Text = "Soruşturma Olayı \"@1@2\" içinde 3 kez yankılan."
   },
@@ -10124,7 +9856,7 @@ local Text_Task = readonly({
     Text = "Saf Olanın Yedili Ritüeli"
   },
   Task_147906_Desc = {
-    Text = "Soruşturma Olayı “@1@2” içinde 7 kez yankılan."
+    Text = "Soruşturma Olayı \"@1@2\" içinde 7 kez yankılan."
   },
   Task_147906_Desc2 = {
     Text = "\"Dağ Ziyafet Kurduğunda\" Ana Hikâyesi'nde 9 kez Rezonans Kur"
@@ -10150,14 +9882,6 @@ local Text_Task = readonly({
   Task_147908_Name2 = {
     Text = "8.840 Metrede Huzur"
   },
-  Task_147909_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Task_147909_Name = {Text = "Hedef"},
-  Task_147910_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Task_147910_Name = {Text = "Hedef"},
   Task_148121_Desc = {
     Text = "15 Görev tamamla"
   },
@@ -10189,13 +9913,13 @@ local Text_Task = readonly({
     Text = "15 Görev tamamla"
   },
   Task_148131_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_148132_Desc = {
     Text = "Rafine Aktif İyon 1000'e ulaşsın"
   },
   Task_148133_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_148134_Desc = {
     Text = "Toplamda 300 kart oyna"
@@ -10206,27 +9930,777 @@ local Text_Task = readonly({
   Task_148136_Desc = {
     Text = "Toplamda 300 kart oyna"
   },
-  Task_148489_Desc = {
-    Text = "Gezinti \"Beş Günlük Hikaye\"yi Tamamla"
+  Task_148901_Desc = {
+    Text = "\"Kutsal Kâse'yi Arama Yolculuğu\"nda Ultra Diyar'ın Uyanmış Bedenlerini kullanarak 1 kez kazan"
   },
-  Task_148489_Name = {
-    Text = "Yurtsuzların Zaferi"
+  Task_148903_Desc = {
+    Text = "\"Işığa Dönüş\"ü Delilik Zorluğunda tamamla"
   },
-  Task_148490_Desc = {
-    Text = "Gezinti \"Beş Günlük Hikaye\"yi Zor Zorlukta Tamamla"
+  Task_148904_Desc = {
+    Text = "\"Maddesiz Şövalye\"yi herhangi bir zorlukta tamamla"
   },
-  Task_148490_Name = {
-    Text = "Yurtsuzların Zaferi·Zor"
+  Task_148905_Desc = {
+    Text = "\"Çorak Diyarın Ucu\"nu herhangi bir zorlukta tamamla"
   },
-  Task_149335_Desc = {
-    Text = "Ejder Öldür"
+  Task_148906_Desc = {
+    Text = "\"Kutsal Kâse'yi Arama Yolculuğu\"nda Et Bölgesi'nin Uyanmış Bedenlerini kullanarak 1 kez kazan"
   },
-  Task_149335_Name = {Text = "Hedef"},
+  Task_148907_Desc = {
+    Text = "\"Gerçekleşmemiş Söz\"ü Delilik Zorluğunda tamamla"
+  },
+  Task_148908_Desc = {
+    Text = "\"Maddesiz Şövalye\"yi Delilik Zorluğunda tamamla"
+  },
+  Task_148909_Desc = {
+    Text = "\"İblis Gölgesinin Baştan Çıkarışı\"nı herhangi bir zorlukta tamamla"
+  },
+  Task_148910_Desc = {
+    Text = "\"Çorak Diyarın Ucu\"nu Delilik Zorluğunda tamamla"
+  },
+  Task_148911_Desc = {
+    Text = "\"Savaştan Kalan Kemikler\"i herhangi bir zorlukta tamamla"
+  },
+  Task_148912_Desc = {
+    Text = "\"Tehlikeli Mevki\"yi herhangi bir zorlukta tamamla"
+  },
+  Task_148913_Desc = {
+    Text = "\"Savaştan Kalan Kemikler\"i Delilik Zorluğunda tamamla"
+  },
+  Task_148914_UnlockCondDesc = {
+    Text = "Lütfen önceki hediye paketini al."
+  },
+  Task_148915_Desc = {
+    Text = "\"Karanlık Kule\"yi Delilik Zorluğunda tamamla"
+  },
+  Task_148916_Desc = {
+    Text = "Ogier: Yeminli'nin Afinitesi Seviye 10'a ulaşır"
+  },
+  Task_148917_Desc = {
+    Text = "\"Karanlık Kule\"yi herhangi bir zorlukta tamamla"
+  },
+  Task_148918_Desc = {
+    Text = "\"Kin'e Hac Yolculuğu\"nu Delilik Zorluğunda tamamla"
+  },
+  Task_148919_Desc = {
+    Text = "\"Kutsal Kâse'yi Arama Yolculuğu\"nda Derin Deniz Bölgesi'nin Uyanmış Bedenlerini kullanarak 2 kez kazan"
+  },
+  Task_148920_Desc = {
+    Text = "\"Kin'e Hac Yolculuğu\"nu herhangi bir zorlukta tamamla"
+  },
+  Task_148921_Desc = {
+    Text = "\"Çorak Diyarın Ucu\"nu herhangi bir zorlukta tamamla"
+  },
+  Task_148922_Desc = {
+    Text = "\"Gerçekleşmemiş Söz\"ü herhangi bir zorlukta tamamla"
+  },
+  Task_148923_Desc = {
+    Text = "Kutsal Kâse'yi Arama Yolculuğu · Delilik"
+  },
+  Task_148924_Desc = {
+    Text = "Yemin Bozan · Ogier Elde Edildiğinde Aydınlanma 2"
+  },
+  Task_148924_Name = {
+    Text = "Yemin Bozan · Ogier Elde Edildiğinde Aydınlanma 2"
+  },
+  Task_148924_UnlockCondDesc = {
+    Text = "Etkinlik@Uyandırıcı Yemin Bozan · Ogier Aydınlanma Paketi 2 Etkinliği"
+  },
+  Task_148926_Desc = {
+    Text = "\"İblis Gölgesinin Baştan Çıkarışı\"nı herhangi bir zorlukta tamamla"
+  },
+  Task_148927_Desc = {
+    Text = "\"Kutsal Kâse'yi Arama Yolculuğu · Tamamlandı\"nın tüm başarımlarını tamamla"
+  },
+  Task_148928_Desc = {
+    Text = "Kutsal Kâse'yi Arama Yolculuğu · Tamamlandı"
+  },
+  Task_148929_Desc = {
+    Text = "\"Savaştan Kalan Kemikler\"i herhangi bir zorlukta tamamla"
+  },
+  Task_148930_Desc = {
+    Text = "\"Kutsal Kâse'yi Arama Yolculuğu\"nda Ultra Diyar'ın Uyanmış Bedenlerini kullanarak 2 kez kazan"
+  },
+  Task_148931_Desc = {
+    Text = "\"Tehlikeli Mevki\"yi Delilik Zorluğunda tamamla"
+  },
+  Task_148933_Desc = {
+    Text = "\"Kutsal Kâse'yi Arama Yolculuğu\"nda Derin Deniz Bölgesi'nin Uyanmış Bedenlerini kullanarak 1 kez kazan"
+  },
+  Task_148934_Desc = {
+    Text = "\"Işığa Dönüş\"ü herhangi bir zorlukta tamamla"
+  },
+  Task_148935_Desc = {
+    Text = "\"Gerçekleşmemiş Söz\"ü herhangi bir zorlukta tamamla"
+  },
+  Task_148936_Desc = {
+    Text = "\"Işığa Dönüş\"ü herhangi bir zorlukta tamamla"
+  },
+  Task_148937_Desc = {
+    Text = "\"Tehlikeli Mevki\"yi herhangi bir zorlukta tamamla"
+  },
+  Task_148938_Desc = {
+    Text = "\"Kutsal Kâse'yi Arama Yolculuğu\"nda Kaos Bölgesi'nin Uyanmış Bedenlerini kullanarak 1 kez kazan"
+  },
+  Task_148939_Desc = {
+    Text = "\"Kutsal Kâse'yi Arama Yolculuğu\"nda Et Bölgesi'nin Uyanmış Bedenlerini kullanarak 2 kez kazan"
+  },
+  Task_148940_UnlockCondDesc = {
+    Text = "Lütfen önceki hediye paketini al."
+  },
+  Task_148941_Desc = {
+    Text = "\"İblis Gölgesinin Baştan Çıkarışı\"nı Delilik Zorluğunda tamamla"
+  },
+  Task_148942_Desc = {
+    Text = "Gezinti \"Beş Günlük Hikaye\"yi Temizle"
+  },
+  Task_148943_Desc = {
+    Text = "Kutsal Kâse'yi Arama Yolculuğu · Bölge"
+  },
+  Task_148944_Desc = {
+    Text = "\"Karanlık Kule\"yi herhangi bir zorlukta tamamla"
+  },
+  Task_148945_UnlockCondDesc = {
+    Text = "Lütfen önceki hediye paketini al."
+  },
+  Task_148946_Desc = {
+    Text = "\"Kin'e Hac Yolculuğu\"nu herhangi bir zorlukta tamamla"
+  },
+  Task_148947_Desc = {
+    Text = "Yemin Bozan · Ogier Elde Edildiğinde Aydınlanma 6"
+  },
+  Task_148947_Name = {
+    Text = "Yemin Bozan · Ogier Elde Edildiğinde Aydınlanma 6"
+  },
+  Task_148947_UnlockCondDesc = {
+    Text = "Etkinlik@Uyandırıcı Yemin Bozan · Ogier Aydınlanma Paketi 2 Etkinliği"
+  },
+  Task_148948_Desc = {
+    Text = "\"Kutsal Kâse'yi Arama Yolculuğu\"nda Kaos Bölgesi'nin Uyanmış Bedenlerini kullanarak 2 kez kazan"
+  },
+  Task_148949_UnlockCondDesc = {
+    Text = "Lütfen önceki hediye paketini al."
+  },
+  Task_148950_Desc = {
+    Text = "\"Maddesiz Şövalye\"yi herhangi bir zorlukta tamamla"
+  },
   Task_149989_Desc = {
     Text = "Yıldız Hükümranlığı 6-1'i Temizle"
   },
   Task_149990_Desc = {
-    Text = "Köken Ogier'in Kişilik Derinleştirmesi 12'ye Ulaşsın"
+    Text = "Ogier: Yeminli, Psişik Dalgalanma 12'ye ulaşır"
+  },
+  Task_150430_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_150430_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_150431_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_150431_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_150432_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_150432_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_150433_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_150433_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_150434_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_150434_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_150435_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_150435_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_150436_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_150436_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_150437_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_150437_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_150438_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_150438_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_150439_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_150439_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_150525_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_150526_Desc = {
+    Text = "Temizlerken Can %60'ın altına düşmemeli"
+  },
+  Task_150612_Desc = {
+    Text = "Tüm hazineleri ağır hasar görmüş Durumda, 15 tur içinde \"Dağın Kurdu\"nu yenin."
+  },
+  Task_150612_Name = {
+    Text = "Yedi Yıldız Hizalaması·Gizli"
+  },
+  Task_150931_Name = {
+    Text = "Yemin Bozan · Ogier Yan Görevi Normal 5'i Yeniden Temizle"
+  },
+  Task_151264_Desc = {
+    Text = "30 kez Uyandırma"
+  },
+  Task_151265_Desc = {
+    Text = "Giriş × 1 gün"
+  },
+  Task_151266_Desc = {
+    Text = "Toplamda 300 kart oyna"
+  },
+  Task_151267_Desc = {
+    Text = "30 kez Uyandırma"
+  },
+  Task_151268_Desc = {
+    Text = "Destek Uyanışçıyı 3 kez kullan"
+  },
+  Task_151269_Desc = {
+    Text = "15 Görev tamamla"
+  },
+  Task_151270_Desc = {
+    Text = "D-Etkisi Yasak Bölgesi Eğitim Puanları 100’e ulaşsın"
+  },
+  Task_151271_Desc = {
+    Text = "D-Etkisi Yasak Bölgesi Eğitim Puanları 100’e ulaşsın"
+  },
+  Task_151272_Desc = {
+    Text = "Destek Uyanışçıyı 3 kez kullan"
+  },
+  Task_151273_Desc = {
+    Text = "Herhangi bir Sezonluk Görevi tamamla"
+  },
+  Task_151274_Desc = {
+    Text = "Rafine Aktif İyon 1000'e ulaşsın"
+  },
+  Task_151275_Desc = {
+    Text = "15 Görev tamamla"
+  },
+  Task_151276_Desc = {
+    Text = "Giriş × 1 gün"
+  },
+  Task_151277_Desc = {
+    Text = "Rafine Aktif İyon 1000'e ulaşsın"
+  },
+  Task_151278_Desc = {
+    Text = "Herhangi bir Sezonluk Görevi tamamla"
+  },
+  Task_151279_Desc = {
+    Text = "Toplamda 300 kart oyna"
+  },
+  Task_151306_Desc = {
+    Text = "Sinsi Cadı Saati: Sınırlı Özel"
+  },
+  Task_151307_Desc = {
+    Text = "Sinsi Cadı Saati VII"
+  },
+  Task_151308_Desc = {
+    Text = "Sinsi Cadı Saati II"
+  },
+  Task_151309_Desc = {
+    Text = "Sinsi Cadı Saati III"
+  },
+  Task_151311_Desc = {
+    Text = "Sinsi Cadı Saati I"
+  },
+  Task_151313_Desc = {
+    Text = "Sinsi Cadı Saati VI"
+  },
+  Task_151315_Desc = {
+    Text = "Sinsi Cadı Saati V"
+  },
+  Task_151318_Desc = {
+    Text = "Sinsi Cadı Saati IV"
+  },
+  Task_151321_Desc = {
+    Text = "Sinsi Cadı Saati: Ücretsiz"
+  },
+  Task_151358_Desc = {
+    Text = "Final savaşı 10 tur içinde kazan"
+  },
+  Task_151469_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_151469_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_151470_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_151470_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_151471_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_151471_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_151472_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_151472_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_151473_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_151473_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_151474_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_151474_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_151475_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_151475_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_151476_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_151476_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_151477_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_151477_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_151478_Desc = {
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
+  },
+  Task_151478_Name = {
+    Text = "Mükemmel Geçiş"
+  },
+  Task_151857_Desc = {
+    Text = "\"Şafak Söktü\"yü herhangi bir zorlukta Temizle"
+  },
+  Task_151858_Desc = {
+    Text = "Herhangi bir zorlukta \"Katiller\"i Temizle"
+  },
+  Task_151859_Desc = {
+    Text = "\"Cinayet Gizemi Gecesi\"ndeki tüm görevleri Temizle"
+  },
+  Task_151860_Desc = {
+    Text = "\"Kâhin\"i herhangi bir zorlukta Temizle"
+  },
+  Task_151861_Desc = {
+    Text = "\"Şövalye\"yi herhangi bir zorlukta Temizle"
+  },
+  Task_151862_Desc = {
+    Text = "Cinayet Gizemi Gecesi: Temizle"
+  },
+  Task_151863_Desc = {
+    Text = "Caro Uyandırıcılarıyla \"Cinayet Gizemi Gecesi\"nde 1 kez kazan"
+  },
+  Task_151864_Desc = {
+    Text = "Vivian Elde Edildiğinde Aydınlanma 6"
+  },
+  Task_151864_Name = {
+    Text = "Vivian Elde Edildiğinde Aydınlanma 6"
+  },
+  Task_151864_UnlockCondDesc = {
+    Text = "Etkinlik@Uyandırıcı Vivian Aydınlanma Paketi 2 Etkinliği"
+  },
+  Task_151865_Desc = {
+    Text = "Ultra Uyandırıcılarıyla \"Cinayet Gizemi Gecesi\"nde 1 kez kazan"
+  },
+  Task_151866_Desc = {
+    Text = "\"Cadı\"yı herhangi bir zorlukta Temizle"
+  },
+  Task_151867_Desc = {
+    Text = "\"Kâhin\"i herhangi bir zorlukta Temizle"
+  },
+  Task_151868_Desc = {
+    Text = "Delilik Zorluğunda \"Şafak Söktü\"yü Temizle"
+  },
+  Task_151869_Desc = {
+    Text = "\"Şövalye\" bölümünü Delilik Zorluğu'nda Temizle"
+  },
+  Task_151870_Desc = {
+    Text = "Delilik Zorluğunda \"Cadı\"yı Temizle"
+  },
+  Task_151872_Desc = {
+    Text = "Caro Uyandırıcılarıyla \"Cinayet Gizemi Gecesi\"nde 2 kez kazan"
+  },
+  Task_151874_Desc = {
+    Text = "Cinayet Gizemi Gecesi: Diyar"
+  },
+  Task_151875_Desc = {
+    Text = "Gezinti \"Bir Prensesin Günlükleri\"ni Temizle"
+  },
+  Task_151876_Desc = {
+    Text = "Kaos Uyandırıcıları ile \"Cinayet Gizemi Gecesi\"nde 1 kez kazan"
+  },
+  Task_151877_Desc = {
+    Text = "\"Avcı\"yı herhangi bir zorlukta Temizle"
+  },
+  Task_151878_Desc = {
+    Text = "\"Gece Çöker, Gözler Kapalı\" bölümünü Delilik Zorluğu'nda Temizle"
+  },
+  Task_151879_Desc = {
+    Text = "\"Avcı\"yı herhangi bir zorlukta Temizle"
+  },
+  Task_151880_Desc = {
+    Text = "\"Kâhin\" bölümünü Delilik Zorluğu'nda Temizle"
+  },
+  Task_151881_Desc = {
+    Text = "Vivian Elde Edildiğinde Aydınlanma 2"
+  },
+  Task_151881_Name = {
+    Text = "Vivian Elde Edildiğinde Aydınlanma 2"
+  },
+  Task_151881_UnlockCondDesc = {
+    Text = "Etkinlik@Uyandırıcı Vivian Aydınlanma Paketi 2 Etkinliği"
+  },
+  Task_151882_Desc = {
+    Text = "Aequor Uyandırıcılarıyla \"Cinayet Gizemi Gecesi\"nde 2 kez kazan"
+  },
+  Task_151883_UnlockCondDesc = {
+    Text = "Lütfen önceki hediye paketini al."
+  },
+  Task_151884_UnlockCondDesc = {
+    Text = "Lütfen önceki hediye paketini al."
+  },
+  Task_151885_Desc = {
+    Text = "\"Katiller\" bölümünü Delilik Zorluğu'nda Temizle"
+  },
+  Task_151886_Desc = {
+    Text = "Herhangi bir zorlukta \"Gece Çöker, Gözler Kapanır\"ı Temizle"
+  },
+  Task_151887_Desc = {
+    Text = "Herhangi bir zorlukta \"Gece Çöker, Gözler Kapanır\"ı Temizle"
+  },
+  Task_151889_UnlockCondDesc = {
+    Text = "Lütfen önceki hediye paketini al."
+  },
+  Task_151890_Desc = {
+    Text = "\"Şövalye\"yi herhangi bir zorlukta Temizle"
+  },
+  Task_151891_Desc = {
+    Text = "Kaos Uyandırıcıları ile \"Cinayet Gizemi Gecesi\"nde 2 kez kazan"
+  },
+  Task_151892_Desc = {
+    Text = "Ultra Uyandırıcılarıyla \"Cinayet Gizemi Gecesi\"nde 2 kez kazan"
+  },
+  Task_151893_Desc = {
+    Text = "Herhangi bir zorlukta \"Katiller\"i Temizle"
+  },
+  Task_151894_Desc = {
+    Text = "\"Şafak Söktü\"yü herhangi bir zorlukta Temizle"
+  },
+  Task_151895_Desc = {
+    Text = "\"Avcı\" bölümünü Delilik Zorluğu'nda Temizle"
+  },
+  Task_151896_Desc = {
+    Text = "Aequor Uyandırıcıları ile \"Cinayet Gizemi Gecesi\"nde 1 kez kazan"
+  },
+  Task_151897_Desc = {
+    Text = "Cinayet Gizemi Gecesi: Delilik"
+  },
+  Task_151898_Desc = {
+    Text = "\"Cadı\"yı herhangi bir zorlukta Temizle"
+  },
+  Task_151899_UnlockCondDesc = {
+    Text = "Lütfen önceki hediye paketini al."
+  },
+  Task_151900_Desc = {
+    Text = "Vivian'ın Afinitesi 10. Seviyeye ulaşmalı"
+  },
+  Task_151901_Desc = {
+    Text = "Vivian Kişilik Derinleştirme 12'ye ulaşmalı"
+  },
+  Task_152047_Desc = {
+    Text = "Ejder Öldür"
+  },
+  Task_152047_Name = {Text = "Hedef"},
+  Task_152048_Desc = {
+    Text = "\"The Pentameron\" Gezintisini tamamla"
+  },
+  Task_152048_Name = {
+    Text = "Sürgünün Dönüşü"
+  },
+  Task_152049_Desc = {
+    Text = "\"The Pentameron\" Gezintisini tamamla: Zor"
+  },
+  Task_152049_Name = {
+    Text = "Sürgünün Dönüşü: Zor"
+  },
+  Task_152382_Desc = {
+    Text = "Geçici Metin: Ücretsiz"
+  },
+  Task_152383_Desc = {
+    Text = "Geçici Metin III"
+  },
+  Task_152384_Desc = {
+    Text = "Geçici Metin VII"
+  },
+  Task_152385_Desc = {
+    Text = "Geçici Metin II"
+  },
+  Task_152386_Desc = {
+    Text = "Geçici Metin I"
+  },
+  Task_152387_Desc = {
+    Text = "Geçici Metin V"
+  },
+  Task_152388_Desc = {
+    Text = "Geçici Metin VI"
+  },
+  Task_152389_Desc = {
+    Text = "Geçici Metin · Sınırlı Süreli Özel"
+  },
+  Task_152390_Desc = {
+    Text = "Geçici Metin IV"
+  },
+  Task_152741_Desc = {
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
+  },
+  Task_152742_Desc = {
+    Text = "Herhangi bir Caro Uyandırıcısı kullanarak \"Geçici Metin\"de bir kez kazan"
+  },
+  Task_152743_Desc = {
+    Text = "Derin Deniz Uyanışı Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
+  },
+  Task_152744_Desc = {
+    Text = "Herhangi bir Caro Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
+  },
+  Task_152745_Desc = {
+    Text = "Herhangi bir Ultra Uyandırıcısı kullanarak \"Geçici Metin\"de bir kez kazan"
+  },
+  Task_152746_Desc = {
+    Text = "Herhangi bir Kaos Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
+  },
+  Task_152747_Desc = {
+    Text = "Herhangi bir Kaos Uyandırıcısı kullanarak \"Geçici Metin\"de bir kez kazan"
+  },
+  Task_152748_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_152749_Desc = {
+    Text = "\"Geçici Metin · Tamamla\"nın tüm başarımlarını tamamla"
+  },
+  Task_152750_Desc = {
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
+  },
+  Task_152751_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_152752_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_152753_Desc = {
+    Text = "Herhangi bir Ultra Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
+  },
+  Task_152754_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_152755_Desc = {
+    Text = "Derin Deniz Uyanışı Uyandırıcısı kullanarak \"Geçici Metin\"de bir kez kazan"
+  },
+  Task_152910_Desc = {
+    Text = "Discord hesabını \"Mezunlar - Topluluk\" içinde Bağla"
+  },
+  Task_152954_Desc = {
+    Text = "Giriş × 1 gün"
+  },
+  Task_152955_Desc = {
+    Text = "Herhangi bir Sezonluk Görevi tamamla"
+  },
+  Task_152956_Desc = {
+    Text = "Rafine Aktif İyon 1000'e ulaşsın"
+  },
+  Task_152957_Desc = {
+    Text = "15 Görev tamamla"
+  },
+  Task_152958_Desc = {
+    Text = "Herhangi bir Sezonluk Görevi tamamla"
+  },
+  Task_152959_Desc = {
+    Text = "30 kez Uyandırma"
+  },
+  Task_152960_Desc = {
+    Text = "D-Etkisi Yasak Bölgesi Eğitim Puanları 100’e ulaşsın"
+  },
+  Task_152961_Desc = {
+    Text = "Giriş × 1 gün"
+  },
+  Task_152962_Desc = {
+    Text = "Toplamda 300 kart oyna"
+  },
+  Task_152963_Desc = {
+    Text = "30 kez Uyandırma"
+  },
+  Task_152964_Desc = {
+    Text = "Toplamda 300 kart oyna"
+  },
+  Task_152965_Desc = {
+    Text = "Destek Uyanışçıyı 3 kez kullan"
+  },
+  Task_152966_Desc = {
+    Text = "Rafine Aktif İyon 1000'e ulaşsın"
+  },
+  Task_152967_Desc = {
+    Text = "Destek Uyanışçıyı 3 kez kullan"
+  },
+  Task_152968_Desc = {
+    Text = "D-Etkisi Yasak Bölgesi Eğitim Puanları 100’e ulaşsın"
+  },
+  Task_152969_Desc = {
+    Text = "15 Görev tamamla"
+  },
+  Task_153844_Desc = {
+    Text = "Tulu: Tanrı Kral'ı elde edince Aydınlanma 2"
+  },
+  Task_153844_Name = {
+    Text = "Tulu: Tanrı Kral'ı elde edince Aydınlanma 2"
+  },
+  Task_153844_UnlockCondDesc = {
+    Text = "Etkinlik@Uyandırıcı Tulu: Tanrı Kral Aydınlanma Paketi 2 Etkinliği"
+  },
+  Task_153845_UnlockCondDesc = {
+    Text = "Lütfen önceki hediye paketini al."
+  },
+  Task_153846_UnlockCondDesc = {
+    Text = "Lütfen önceki hediye paketini al."
+  },
+  Task_153847_Desc = {
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
+  },
+  Task_153848_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_153849_Desc = {
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
+  },
+  Task_153850_UnlockCondDesc = {
+    Text = "Lütfen önceki hediye paketini al."
+  },
+  Task_153851_Desc = {
+    Text = "Derin Deniz Uyanışı Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
+  },
+  Task_153852_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_153853_Desc = {
+    Text = "Herhangi bir Caro Uyandırıcısı kullanarak \"Geçici Metin\"de bir kez kazan"
+  },
+  Task_153854_Desc = {
+    Text = "Herhangi bir Kaos Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
+  },
+  Task_153855_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_153856_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_153857_Desc = {
+    Text = "Tulu: Tanrı Kral Dalgalanma 12'ye ulaşır"
+  },
+  Task_153858_Desc = {
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
+  },
+  Task_153859_Desc = {
+    Text = "Herhangi bir Kaos Uyandırıcısı kullanarak \"Geçici Metin\"de bir kez kazan"
+  },
+  Task_153860_Desc = {
+    Text = "Derin Deniz Uyanışı Uyandırıcısı kullanarak \"Geçici Metin\"de bir kez kazan"
+  },
+  Task_153861_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_153862_Desc = {
+    Text = "Herhangi bir Caro Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
+  },
+  Task_153863_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_153864_Desc = {
+    Text = "\"Geçici Metin · Tamamla\"nın tüm başarımlarını tamamla"
+  },
+  Task_153865_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_153866_Desc = {
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
+  },
+  Task_153867_Desc = {
+    Text = "Tulu: Tanrı Kral'ın Afinitesi Seviye 10'a ulaşır"
+  },
+  Task_153868_Desc = {
+    Text = "Geçici Metin: Delilik"
+  },
+  Task_153869_Desc = {
+    Text = "Geçici Metin·Diyar"
+  },
+  Task_153870_Desc = {
+    Text = "Tulu: Tanrı Kral'ı elde ettiğinde 6 Aydınlanma"
+  },
+  Task_153870_Name = {
+    Text = "Tulu: Tanrı Kral'ı elde ettiğinde 6 Aydınlanma"
+  },
+  Task_153870_UnlockCondDesc = {
+    Text = "Etkinlik@Uyandırıcı Tulu: Tanrı Kral Aydınlanma Paketi 2 Etkinliği"
+  },
+  Task_153871_Desc = {
+    Text = "Herhangi bir Ultra Uyandırıcısı kullanarak \"Geçici Metin\"de bir kez kazan"
+  },
+  Task_153872_Desc = {
+    Text = "Herhangi bir Ultra Uyandırıcısı kullanarak \"Geçici Metin\"de iki kez kazan"
+  },
+  Task_153873_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_153874_Desc = {
+    Text = "Geçici Metin: Temizle"
+  },
+  Task_153875_Desc = {
+    Text = "\"Geçici Metin\"i Delilik Zorluğunda tamamla"
+  },
+  Task_153877_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_153878_Desc = {
+    Text = "\"Geçici Metin\"i herhangi bir zorlukta tamamla"
+  },
+  Task_153880_UnlockCondDesc = {
+    Text = "Lütfen önceki hediye paketini al."
+  },
+  Task_153964_Desc = {
+    Text = "Gezinti \"Prenses Günlüğü\"nü Temizle"
+  },
+  Task_153964_Name = {
+    Text = "Dünyanın En Kötü Şapkası"
   },
   Task_19734_Desc = {
     Text = "Ultra Yolculuğu Çatlağı VI Tamamlama"
@@ -10247,7 +10721,7 @@ local Text_Task = readonly({
     Text = "Caro Bataklığı Tamamlama: Dönem·Altıncı"
   },
   Task_19740_Desc = {
-    Text = "Tuzaklar kur ve “Av”ı icra et"
+    Text = "Tuzaklar kur ve \"Av\"ı icra et"
   },
   Task_19740_Name = {Text = "Hedef"},
   Task_19741_Desc = {
@@ -10278,7 +10752,7 @@ local Text_Task = readonly({
     Text = "Aequor Mirası: Ara VIII Tamamlama"
   },
   Task_19750_Desc = {
-    Text = "Tuzaklar kur ve “Av”ı icra et"
+    Text = "Tuzaklar kur ve \"Av\"ı icra et"
   },
   Task_19750_Name = {Text = "Hedef"},
   Task_19751_Desc = {
@@ -10301,13 +10775,13 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_20991_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_20991_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_20992_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_20992_Name = {
     Text = "Mükemmel Geçiş"
@@ -10319,13 +10793,13 @@ local Text_Task = readonly({
     Text = "Ölümcül Sihir"
   },
   Task_20994_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_20994_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_20995_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_20995_Name = {
     Text = "Mükemmel Geçiş"
@@ -10347,7 +10821,7 @@ local Text_Task = readonly({
   },
   Task_20998_Name = {Text = "Çek!"},
   Task_20999_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_20999_Name = {
     Text = "Mükemmel Geçiş"
@@ -10359,7 +10833,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21001_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21001_Name = {
     Text = "Mükemmel Geçiş"
@@ -10443,7 +10917,7 @@ local Text_Task = readonly({
     Text = "Çelik Beden"
   },
   Task_21015_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21015_Name = {
     Text = "Mükemmel Geçiş"
@@ -10455,7 +10929,7 @@ local Text_Task = readonly({
     Text = "Zarif ve Hassas"
   },
   Task_21017_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21017_Name = {
     Text = "Mükemmel Geçiş"
@@ -10473,7 +10947,7 @@ local Text_Task = readonly({
     Text = "Zarif ve Hassas"
   },
   Task_21020_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21020_Name = {
     Text = "Mükemmel Geçiş"
@@ -10485,7 +10959,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21022_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21022_Name = {
     Text = "Mükemmel Geçiş"
@@ -10497,7 +10971,7 @@ local Text_Task = readonly({
     Text = "Enerji Tasarrufu"
   },
   Task_21024_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21024_Name = {
     Text = "Mükemmel Geçiş"
@@ -10509,7 +10983,7 @@ local Text_Task = readonly({
     Text = "Ölümcül Sihir"
   },
   Task_21026_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21026_Name = {
     Text = "Mükemmel Geçiş"
@@ -10533,7 +11007,7 @@ local Text_Task = readonly({
     Text = "Sıra Bende!"
   },
   Task_21030_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21030_Name = {
     Text = "Mükemmel Geçiş"
@@ -10545,13 +11019,13 @@ local Text_Task = readonly({
     Text = "Tüm Güçle Vuruş"
   },
   Task_21033_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21033_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21034_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21034_Name = {
     Text = "Mükemmel Geçiş"
@@ -10563,7 +11037,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21036_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21036_Name = {
     Text = "Mükemmel Geçiş"
@@ -10635,7 +11109,7 @@ local Text_Task = readonly({
     Text = "Ölümcül Sihir"
   },
   Task_21048_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21048_Name = {
     Text = "Mükemmel Geçiş"
@@ -10659,7 +11133,7 @@ local Text_Task = readonly({
     Text = "Gizli Hazine"
   },
   Task_21052_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21052_Name = {
     Text = "Mükemmel Geçiş"
@@ -10723,7 +11197,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21063_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21063_Name = {
     Text = "Mükemmel Geçiş"
@@ -10789,7 +11263,7 @@ local Text_Task = readonly({
     Text = "Enerji Tasarrufu"
   },
   Task_21074_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21074_Name = {
     Text = "Mükemmel Geçiş"
@@ -10813,19 +11287,19 @@ local Text_Task = readonly({
     Text = "Sıra Bende!"
   },
   Task_21078_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21078_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21079_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21079_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21080_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21080_Name = {
     Text = "Mükemmel Geçiş"
@@ -10849,13 +11323,13 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21084_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21084_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21085_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21085_Name = {
     Text = "Mükemmel Geçiş"
@@ -10879,7 +11353,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21089_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21089_Name = {
     Text = "Mükemmel Geçiş"
@@ -10985,7 +11459,7 @@ local Text_Task = readonly({
   },
   Task_21106_Name = {Text = "Çek!"},
   Task_21107_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21107_Name = {
     Text = "Mükemmel Geçiş"
@@ -11015,7 +11489,7 @@ local Text_Task = readonly({
     Text = "Kökünden Sökmek"
   },
   Task_21113_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21113_Name = {
     Text = "Mükemmel Geçiş"
@@ -11039,7 +11513,7 @@ local Text_Task = readonly({
     Text = "Zarif ve Hassas"
   },
   Task_21117_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21117_Name = {
     Text = "Mükemmel Geçiş"
@@ -11081,13 +11555,13 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21124_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21124_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21125_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21125_Name = {
     Text = "Mükemmel Geçiş"
@@ -11105,7 +11579,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21128_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21128_Name = {
     Text = "Mükemmel Geçiş"
@@ -11117,7 +11591,7 @@ local Text_Task = readonly({
     Text = "Enerji Tasarrufu"
   },
   Task_21130_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21130_Name = {
     Text = "Mükemmel Geçiş"
@@ -11139,7 +11613,7 @@ local Text_Task = readonly({
   },
   Task_21133_Name = {Text = "Çek!"},
   Task_21134_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21134_Name = {
     Text = "Mükemmel Geçiş"
@@ -11295,7 +11769,7 @@ local Text_Task = readonly({
   },
   Task_21160_Name = {Text = "Çek!"},
   Task_21161_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21161_Name = {
     Text = "Mükemmel Geçiş"
@@ -11325,7 +11799,7 @@ local Text_Task = readonly({
     Text = "Sıra Bende!"
   },
   Task_21166_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21166_Name = {
     Text = "Mükemmel Geçiş"
@@ -11395,19 +11869,19 @@ local Text_Task = readonly({
     Text = "Enerji Tasarrufu"
   },
   Task_21179_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21179_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21180_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21180_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21181_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21181_Name = {
     Text = "Mükemmel Geçiş"
@@ -11527,19 +12001,19 @@ local Text_Task = readonly({
     Text = "Enerji Tasarrufu"
   },
   Task_21201_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21201_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21202_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21202_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21203_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21203_Name = {
     Text = "Mükemmel Geçiş"
@@ -11587,7 +12061,7 @@ local Text_Task = readonly({
     Text = "Sıra Bende!"
   },
   Task_21211_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21211_Name = {
     Text = "Mükemmel Geçiş"
@@ -11655,13 +12129,13 @@ local Text_Task = readonly({
     Text = "Gizli Hazine"
   },
   Task_21223_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21223_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21224_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21224_Name = {
     Text = "Mükemmel Geçiş"
@@ -11685,7 +12159,7 @@ local Text_Task = readonly({
     Text = "Ruh Damgası"
   },
   Task_21228_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21228_Name = {
     Text = "Mükemmel Geçiş"
@@ -11715,13 +12189,13 @@ local Text_Task = readonly({
     Text = "Ateşsiz Kişi"
   },
   Task_21233_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21233_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21234_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21234_Name = {
     Text = "Mükemmel Geçiş"
@@ -11743,7 +12217,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21238_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21238_Name = {
     Text = "Mükemmel Geçiş"
@@ -11755,13 +12229,13 @@ local Text_Task = readonly({
     Text = "Ölümcül Sihir"
   },
   Task_21240_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21240_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21241_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21241_Name = {
     Text = "Mükemmel Geçiş"
@@ -11875,13 +12349,13 @@ local Text_Task = readonly({
     Text = "Sıra Bende!"
   },
   Task_21260_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21260_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21261_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21261_Name = {
     Text = "Mükemmel Geçiş"
@@ -11893,7 +12367,7 @@ local Text_Task = readonly({
     Text = "Ruh Damgası"
   },
   Task_21263_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21263_Name = {
     Text = "Mükemmel Geçiş"
@@ -11911,13 +12385,13 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21266_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21266_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21267_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21267_Name = {
     Text = "Mükemmel Geçiş"
@@ -11929,7 +12403,7 @@ local Text_Task = readonly({
     Text = "Sonsuz Kucaklayış"
   },
   Task_21269_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21269_Name = {
     Text = "Mükemmel Geçiş"
@@ -11959,7 +12433,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21274_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21274_Name = {
     Text = "Mükemmel Geçiş"
@@ -11971,7 +12445,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21276_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21276_Name = {
     Text = "Mükemmel Geçiş"
@@ -11983,13 +12457,13 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_21278_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21278_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21279_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21279_Name = {
     Text = "Mükemmel Geçiş"
@@ -12007,67 +12481,67 @@ local Text_Task = readonly({
     Text = "Enerji Tasarrufu"
   },
   Task_21282_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21282_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21283_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21283_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21284_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21284_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21285_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21285_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21286_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21286_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21287_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21287_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21288_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21288_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21289_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21289_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21290_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21290_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21291_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21291_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_21292_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21292_Name = {
     Text = "Mükemmel Geçiş"
@@ -12115,9 +12589,11 @@ local Text_Task = readonly({
   Task_21300_Desc = {
     Text = "Ciyak, ciyak...!!"
   },
-  Task_21300_Name = {Text = "Ciyak"},
+  Task_21300_Name = {
+    Text = "Cıkcık cıkcık!"
+  },
   Task_21301_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_21301_Name = {
     Text = "Mükemmel Geçiş"
@@ -12129,7 +12605,7 @@ local Text_Task = readonly({
     Text = "Günlük Görev"
   },
   Task_21794_Desc = {
-    Text = "Toplamda 3 gün giriş yap"
+    Text = "Toplam 3 gün giriş yap"
   },
   Task_21795_Desc = {
     Text = "Toplam 7 gün giriş yap"
@@ -12295,7 +12771,7 @@ local Text_Task = readonly({
     Text = "Kayıp Üçgen: Zor"
   },
   Task_22390_Desc = {
-    Text = "Soruşturma Olayı “@1@2” içinde 7 kez yankılan."
+    Text = "Soruşturma Olayı \"@1@2\" içinde 7 kez yankılan."
   },
   Task_22390_Desc2 = {
     Text = "Soruşturma olayı \"Fırtınanın Gözü\"nde 7 kez Rezonans gerçekleştir."
@@ -12525,7 +13001,7 @@ local Text_Task = readonly({
     Text = "\"{s1}\" Soruşturma Olayı'nı tamamla"
   },
   Task_23893_Desc = {
-    Text = "Normal Modda \"Solgun Torun\" Psişe Derin Dalışı’nı Tamamlandı"
+    Text = "Normal Modda \"Solgun Torun\" Gezintisini Temizle"
   },
   Task_23893_Name = {
     Text = "Tamamlama Ödülü"
@@ -12921,7 +13397,7 @@ local Text_Task = readonly({
     Text = "\"{s1}\" Soruşturma Olayı'nı tamamla"
   },
   Task_25024_Desc = {
-    Text = "Normal Modda \"Bir Adım Uzakta\" Psişe Derin Dalışı’nı Tamamlandı"
+    Text = "Normal Modda \"Bir Adım Kaldı\" Gezintisini Temizle"
   },
   Task_25024_Name = {
     Text = "Tamamlama Ödülü"
@@ -13027,7 +13503,7 @@ local Text_Task = readonly({
     Text = "Soruşturma Olayı \"@1@2\" içinde 6 kez yankılan."
   },
   Task_36141_Desc2 = {
-    Text = "Soruşturma Olayı “Çarpık Yıldızlar” içinde 6 kez yankılan."
+    Text = "Soruşturma Olayı \"Çarpık Yıldızlar\" içinde 6 kez yankılan."
   },
   Task_36141_Name2 = {
     Text = "Arzu Yankısı II"
@@ -13045,7 +13521,7 @@ local Text_Task = readonly({
     Text = "Soruşturma Olayı \"@1@2\" içinde 3 kez yankılan."
   },
   Task_36143_Desc2 = {
-    Text = "Soruşturma Olayı “Çarpık Yıldızlar” içinde 3 kez yankılan."
+    Text = "Soruşturma Olayı \"Çarpık Yıldızlar\" içinde 3 kez yankılan."
   },
   Task_36143_Name2 = {
     Text = "Arzu Yankısı"
@@ -13057,10 +13533,10 @@ local Text_Task = readonly({
     Text = "Çağrıyı Reddetme: Zor"
   },
   Task_36145_Desc = {
-    Text = "Soruşturma Olayı “@1@2” içinde 8 kez yankılan."
+    Text = "Soruşturma Olayı \"@1@2\" içinde 8 kez yankılan."
   },
   Task_36145_Desc2 = {
-    Text = "Soruşturma Olayı “Çarpık Yıldızlar” içinde 8 kez yankılan."
+    Text = "Soruşturma Olayı \"Çarpık Yıldızlar\" içinde 8 kez yankılan."
   },
   Task_36145_Name2 = {
     Text = "Arzu Yankısı III"
@@ -13143,7 +13619,7 @@ local Text_Task = readonly({
   },
   Task_36624_Name = {Text = "Hedef"},
   Task_36842_Desc = {
-    Text = "Normal Modda \"Her Şey Aynı\" Psişe Derin Dalışı’nı Tamamlandı"
+    Text = "Normal Modda \"Eadem Omnia\" Gezintisini Temizle"
   },
   Task_36842_Name = {
     Text = "Tamamlama Ödülü"
@@ -13161,10 +13637,10 @@ local Text_Task = readonly({
     Text = "180 Menofin Harca"
   },
   Task_38750_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_38751_Desc = {
-    Text = "Mezunlarını 10 kez beğen"
+    Text = "Diğer Koruyucuları 10 kez beğen"
   },
   Task_38752_Desc = {
     Text = "Haftalık Sınavı Tamamla"
@@ -13266,19 +13742,19 @@ local Text_Task = readonly({
     Text = "Zamanında Kurtarış <size=20><color=#747474>Her Acil Gnosis Birimi için -%20</color></size>"
   },
   Task_40465_Desc = {
-    Text = "<Guaiwusiwangdikang:Ölüm Direnci>ni 1/2/3+ kez tetikle (+100/+300/+500 puan)"
+    Text = "Ölüm Direncini 1/2/3+ kez tetikle (+100/+300/+500 puan)"
   },
   Task_40465_Name = {
     Text = "Bugün Değil! <size=20><color=#747474>Ölüm Direnci'ni 1 kez tetikle</color></size>"
   },
   Task_40466_Desc = {
-    Text = "<Guaiwusiwangdikang:Ölüm Direnci>ni 1/2/3+ kez tetikle (+100/+300/+500 puan)"
+    Text = "Ölüm Direncini 1/2/3+ kez tetikle (+100/+300/+500 puan)"
   },
   Task_40466_Name = {
     Text = "Bugün Değil! <size=20><color=#747474>Ölüm Direnci'ni 3+ kez tetikle</color></size>"
   },
   Task_40467_Desc = {
-    Text = "<Guaiwusiwangdikang:Ölüm Direnci>ni 1/2/3+ kez tetikle (+100/+300/+500 puan)"
+    Text = "Ölüm Direncini 1/2/3+ kez tetikle (+100/+300/+500 puan)"
   },
   Task_40467_Name = {
     Text = "Bugün Değil! <size=20><color=#747474>Ölüm Direnci'ni 2 kez tetikle</color></size>"
@@ -13302,34 +13778,34 @@ local Text_Task = readonly({
     Text = "Kalıntı Koleksiyoncusu <size=20><color=#747474>6 Kalıntıya sahip ol</color></size>"
   },
   Task_40471_Desc = {
-    Text = "≤11/10/9/8 turda kazan (+250/+500/+750/+1000 puan)"
+    Text = "Final savaşı ≤11/10/9/8 turda kazan (+250/+500/+750/+1.000 puan)"
   },
   Task_40471_Name = {
-    Text = "Hızlı Zafer <size=20><color=#747474>Reis'i ≤8 turda alt et</color></size>"
+    Text = "Süratli Zafer <size=20><color=#747474>Patronu ≤8 turda yen</color></size>"
   },
   Task_40472_Desc = {
-    Text = "≤11/10/9/8 turda kazan (+250/+500/+750/+1000 puan)"
+    Text = "Final savaşı ≤11/10/9/8 turda kazan (+250/+500/+750/+1.000 puan)"
   },
   Task_40472_Name = {
-    Text = "Hızlı Zafer <size=20><color=#747474>Reis'i ≤8 turda alt et</color></size>"
+    Text = "Süratli Zafer <size=20><color=#747474>Patronu ≤8 turda yen</color></size>"
   },
   Task_40473_Desc = {
-    Text = "≤11/10/9/8 turda kazan (+250/+500/+750/+1000 puan)"
+    Text = "Final savaşı ≤11/10/9/8 turda kazan (+250/+500/+750/+1.000 puan)"
   },
   Task_40473_Name = {
-    Text = "Hızlı Zafer <size=20><color=#747474>Reis'i ≤9 turda alt et</color></size>"
+    Text = "Süratli Zafer <size=20><color=#747474>Patronu ≤9 turda yen</color></size>"
   },
   Task_40474_Desc = {
-    Text = "≤11/10/9/8 turda kazan (+250/+500/+750/+1000 puan)"
+    Text = "Final savaşı ≤11/10/9/8 turda kazan (+250/+500/+750/+1.000 puan)"
   },
   Task_40474_Name = {
-    Text = "Hızlı Zafer <size=20><color=#747474>Reis'i ≤10 turda alt et</color></size>"
+    Text = "Süratli Zafer <size=20><color=#747474>Patronu ≤10 turda yen</color></size>"
   },
   Task_40475_Desc = {
-    Text = "≤11/10/9/8 turda kazan (+250/+500/+750/+1000 puan)"
+    Text = "Final savaşı ≤11/10/9/8 turda kazan (+250/+500/+750/+1.000 puan)"
   },
   Task_40475_Name = {
-    Text = "Hızlı Zafer <size=20><color=#747474>Reis'i ≤11 turda alt et</color></size>"
+    Text = "Süratli Zafer <size=20><color=#747474>Patronu ≤11 turda yen</color></size>"
   },
   Task_40476_Desc = {
     Text = "Reis Zaferi: 1000 puan"
@@ -13392,28 +13868,28 @@ local Text_Task = readonly({
   },
   Task_43514_Name = {Text = "Hedef"},
   Task_43561_Desc = {
-    Text = "Ana Hikâye Bölüm 6 \"Çarpık Yıldızlar\"ı Tamamla"
+    Text = "Sahne 6-15'i Tamamla"
   },
   Task_43562_Desc = {
-    Text = "Ana Hikâye Bölüm 5 \"Fırtınanın Gözü\"nü Tamamla"
+    Text = "Sahne 5-15'i Tamamla"
   },
   Task_43563_Desc = {
-    Text = "Ana Hikâye Bölüm 3 \"Tazılardan Sakın\"ı Tamamla"
+    Text = "Sahne 3-14'ü Tamamla"
   },
   Task_43564_Desc = {
-    Text = "Ana Hikâye Bölüm 6 \"Çarpık Yıldızlar\"ı Tamamlama: Zor Mod"
+    Text = "Zor Sahne 6-10'u Tamamla"
   },
   Task_43565_Desc = {
-    Text = "Ana Hikâye Bölüm 4 \"Sessizliğin Hüküm Sürdüğü Yerde\"yi Tamamlama: Zor Mod"
+    Text = "Zor Sahne 4-12'yi Tamamla"
   },
   Task_43566_Desc = {
-    Text = "Ana Hikâye Bölüm 3 \"Köpeklere Dikkat\"i Tamamlama: Zor Mod"
+    Text = "Zor Sahne 3-10'u Tamamla"
   },
   Task_43567_Desc = {
-    Text = "Ana Hikâye 5. Bölüm \"Fırtınanın Gözü\": Zor Modu’nu Tamamla."
+    Text = "Zor Sahne 5-10'u Tamamla"
   },
   Task_43568_Desc = {
-    Text = "Ana Hikâye Bölüm 4 \"Sessizliğin Hüküm Sürdüğü Yerde\"yi Tamamla"
+    Text = "Sahne 4-16'yı Tamamla"
   },
   Task_43822_Desc = {
     Text = "Seviye 80 bir Uyandırmaya sahip ol"
@@ -13464,11 +13940,11 @@ local Text_Task = readonly({
     Text = "Gerçekliğin Zehri I"
   },
   Task_43832_Desc = {
-    Text = "Psyche Derin Dalışı \"Şövalyenin Dileği\"ni tamamla"
+    Text = "Gezinti \"Bir Şövalyenin Dileği\"ni Temizle"
   },
   Task_43832_Name = {Text = "1001 Gece"},
   Task_43833_Desc = {
-    Text = "Psyche Derin Dalışı \"Alevlerin Şöleni\"ni tamamla"
+    Text = "Gezinti \"Alevlerin Şöleni\"ni Temizle"
   },
   Task_43833_Name = {
     Text = "Ay Altında Yeni Bir Şey Yok"
@@ -13666,13 +14142,13 @@ local Text_Task = readonly({
     Text = "Böyle Buyurdu Yaban Hayvanı: Zor"
   },
   Task_43885_Desc = {
-    Text = "Psyche Derin Dalışı \"Bir Adım Uzakta\"yı tamamla"
+    Text = "Gezinti \"Bir Adım Kaldı\"yı temizle"
   },
   Task_43885_Name = {
     Text = "Devre Habercisi"
   },
   Task_43886_Desc = {
-    Text = "Psyche Derin Dalışı \"Her Şey Aynı\"yı tamamla"
+    Text = "Gezinti \"Eadem Omnia\"yı temizle"
   },
   Task_43886_Name = {
     Text = "Görünmez Şehir"
@@ -13684,31 +14160,31 @@ local Text_Task = readonly({
     Text = "Binbir Gece: Zor"
   },
   Task_43888_Desc = {
-    Text = "\"Alevlerin Şöleni\" Psişe Derin Dalışı’nı Zor zorlukta Tamamlandı"
+    Text = "Gezinti \"Alevlerin Şöleni\"ni Zor zorlukta Temizle"
   },
   Task_43888_Name = {
     Text = "Ay Altında Yeni Bir Şey Yok: Zor"
   },
   Task_43889_Desc = {
-    Text = "Psyche Derin Dalışı \"Şarkı Gibi Yontma\"yı tamamla"
+    Text = "Gezinti \"Melodik Yontu\"yu Temizle"
   },
   Task_43889_Name = {
     Text = "Aleph'in Sırrı"
   },
   Task_43890_Desc = {
-    Text = "Psyche Derin Dalışı \"Kan ve Kum\"u tamamla"
+    Text = "Gezinti \"Kan ve Kum\"u Temizle"
   },
   Task_43890_Name = {
     Text = "Böyle Buyurdu Yaban Hayvanı"
   },
   Task_43891_Desc = {
-    Text = "Psyche Derin Dalışı \"Bükülmüş Çekirdek\"i tamamla"
+    Text = "Gezinti \"Bükülmüş Çekirdek\"i Temizle"
   },
   Task_43891_Name = {
     Text = "Mekanik Bebekler Rüya Görür mü?"
   },
   Task_43892_Desc = {
-    Text = "Psyche Derin Dalışı \"Solgun Torun\"u tamamla"
+    Text = "Gezinti \"Solgun Torun\"u temizle"
   },
   Task_43892_Name = {
     Text = "Benim Demian'ım"
@@ -13720,7 +14196,7 @@ local Text_Task = readonly({
     Text = "Gerçekliğin Zehri II"
   },
   Task_43896_Desc = {
-    Text = "\"Bir Adım Uzakta\" Psişe Derin Dalışı'nı Zor zorlukta Tamamla"
+    Text = "Zor zorlukta \"Bir Adım Kaldı\" Gezintiyi temizle"
   },
   Task_43896_Name = {
     Text = "Devre Habercisi: Zor"
@@ -13810,7 +14286,7 @@ local Text_Task = readonly({
     Text = "Ruh İlahicisi I"
   },
   Task_43911_Desc = {
-    Text = "Zor zorlukta \"Solgun Torun\" Psişe Derin Dalışı'nı Tamamla"
+    Text = "Zor zorlukta \"Solgun Torun\" Gezintiyi temizle"
   },
   Task_43911_Name = {
     Text = "Benim Demian'ım: Zor"
@@ -14142,7 +14618,7 @@ local Text_Task = readonly({
   },
   Task_44567_Name = {Text = "Hedef"},
   Task_45665_Desc = {
-    Text = "Normal Modda \"Bir Devin Düşüşü\" Psişe Derin Dalışı’nı Tamamlandı"
+    Text = "Normal Modda \"Bir Devin Düşüşü\" Gezintisini Temizle"
   },
   Task_45665_Name = {
     Text = "Tamamlama Ödülü"
@@ -14283,13 +14759,13 @@ local Text_Task = readonly({
   },
   Task_46812_Name = {Text = "350 Puan"},
   Task_46821_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_46821_Name = {
     Text = "6 Galibiyet"
   },
   Task_46822_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_46822_Name = {
     Text = "3 Galibiyet"
@@ -14397,13 +14873,13 @@ local Text_Task = readonly({
     Text = "10 Galibiyet"
   },
   Task_46852_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_46852_Name = {
     Text = "3 Galibiyet"
   },
   Task_46853_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_46853_Name = {
     Text = "6 Galibiyet"
@@ -14609,7 +15085,7 @@ local Text_Task = readonly({
     Text = "Giriş: 14 Gün"
   },
   Task_48831_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_48832_Desc = {
     Text = "Giriş: 16 Gün"
@@ -14621,13 +15097,13 @@ local Text_Task = readonly({
     Text = "Giriş: 13 Gün"
   },
   Task_48835_Desc = {
-    Text = "Toplam 10 gün giriş yap"
+    Text = "Giriş: 10 Gün"
   },
   Task_48836_Desc = {
-    Text = "Toplamda 5 gün giriş yap"
+    Text = "Toplam 5 gün giriş yap"
   },
   Task_48837_Desc = {
-    Text = "Toplamda 6 gün giriş yap"
+    Text = "Toplam 6 gün giriş yap"
   },
   Task_48838_Desc = {
     Text = "Toplam 7 gün giriş yap"
@@ -14636,16 +15112,16 @@ local Text_Task = readonly({
     Text = "Toplam 2 gün giriş yap"
   },
   Task_48840_Desc = {
-    Text = "Toplamda 3 gün giriş yap"
+    Text = "Toplam 3 gün giriş yap"
   },
   Task_48841_Desc = {
-    Text = "Toplam 8 gün giriş yap"
+    Text = "Giriş: 8 Gün"
   },
   Task_48842_Desc = {
     Text = "Giriş: 9 Gün"
   },
   Task_48843_Desc = {
-    Text = "Toplam 15 gün giriş yap"
+    Text = "15 gün boyunca giriş yap"
   },
   Task_48844_Desc = {
     Text = "Toplam 4 gün giriş yap"
@@ -14657,13 +15133,13 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_49242_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_49242_Name = {
     Text = "3 Galibiyet"
   },
   Task_49243_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_49243_Name = {
     Text = "6 Galibiyet"
@@ -14687,13 +15163,13 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_49247_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_49247_Name = {
     Text = "6 Galibiyet"
   },
   Task_49248_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_49248_Name = {
     Text = "3 Galibiyet"
@@ -14969,7 +15445,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_49804_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_49804_Name = {
     Text = "Mükemmel Geçiş"
@@ -14987,61 +15463,61 @@ local Text_Task = readonly({
     Text = "Ateşsiz Kişi"
   },
   Task_49807_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_49807_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_49808_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_49808_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_49809_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_49809_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_49810_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_49810_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_49811_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_49811_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_49812_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_49812_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_49813_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_49813_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_49814_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_49814_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_49815_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_49815_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_49816_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_49816_Name = {
     Text = "Mükemmel Geçiş"
@@ -15089,7 +15565,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_49824_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_49824_Name = {
     Text = "Mükemmel Geçiş"
@@ -15149,7 +15625,7 @@ local Text_Task = readonly({
     Text = "Soruşturma Olayı \"@1@2\" içinde 6 kez yankılan."
   },
   Task_50033_Desc2 = {
-    Text = "Soruşturma Olayı “Arzu Nehri” içinde 6 kez yankılan."
+    Text = "Soruşturma Olayı \"Arzu Nehri\" içinde 6 kez yankılan."
   },
   Task_50033_Name2 = {
     Text = "Sanrı Yankısı II"
@@ -15158,7 +15634,7 @@ local Text_Task = readonly({
     Text = "Soruşturma Olayı \"@1@2\" içinde 9 kez yankılan."
   },
   Task_50034_Desc2 = {
-    Text = "Soruşturma Olayı “Arzu Nehri” içinde 9 kez yankılan."
+    Text = "Soruşturma Olayı \"Arzu Nehri\" içinde 9 kez yankılan."
   },
   Task_50034_Name2 = {
     Text = "Sanrı Yankısı III"
@@ -15176,7 +15652,7 @@ local Text_Task = readonly({
     Text = "Soruşturma Olayı \"@1@2\" içinde 3 kez yankılan."
   },
   Task_50036_Desc2 = {
-    Text = "Soruşturma Olayı “Arzu Nehri” içinde 3 kez yankılan."
+    Text = "Soruşturma Olayı \"Arzu Nehri\" içinde 3 kez yankılan."
   },
   Task_50036_Name2 = {
     Text = "Sanrı Yankısı"
@@ -15540,13 +16016,13 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_54543_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_54543_Name = {
     Text = "6 Galibiyet"
   },
   Task_54544_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_54544_Name = {
     Text = "3 Galibiyet"
@@ -15576,7 +16052,7 @@ local Text_Task = readonly({
     Text = "10 Galibiyet"
   },
   Task_54549_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_54549_Name = {
     Text = "6 Galibiyet"
@@ -15588,25 +16064,25 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_54551_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_54551_Name = {
     Text = "3 Galibiyet"
   },
   Task_54552_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_54552_Name = {
     Text = "6 Galibiyet"
   },
   Task_54553_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_54553_Name = {
     Text = "3 Galibiyet"
   },
   Task_54554_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_54554_Name = {
     Text = "6 Galibiyet"
@@ -15624,7 +16100,7 @@ local Text_Task = readonly({
     Text = "10 Galibiyet"
   },
   Task_54557_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_54557_Name = {
     Text = "3 Galibiyet"
@@ -15821,7 +16297,7 @@ local Text_Task = readonly({
   },
   Task_55852_Name = {Text = "Görev 2"},
   Task_55853_Desc = {
-    Text = "Ana Hikâye Bölüm 7: Normal'i Tamamla"
+    Text = "Solmuş Miras Bölüm 7'yi Temizle: Normal"
   },
   Task_55853_Name = {Text = "Görev 3"},
   Task_55854_Desc = {
@@ -15851,7 +16327,7 @@ local Text_Task = readonly({
   },
   Task_55859_Name = {Text = "Görev 2"},
   Task_55860_Desc = {
-    Text = "Ana Hikâye Bölüm 6: Normal'i Tamamla"
+    Text = "Solmuş Miras Bölüm 6'yı Temizle: Normal"
   },
   Task_55860_Name = {Text = "Görev 3"},
   Task_55861_Desc = {
@@ -15879,7 +16355,7 @@ local Text_Task = readonly({
     Text = "Görünmez Şehir: Zor"
   },
   Task_56004_Desc = {
-    Text = "Psyche Derin Dalışı \"Bir Devin Düşüşü\"nü tamamla"
+    Text = "Gezinti \"Bir Devin Düşüşü\"nü Temizle"
   },
   Task_56004_Name = {
     Text = "Eşsiz Vahşet"
@@ -16233,13 +16709,13 @@ local Text_Task = readonly({
     Text = "Herhangi bir zorlukta \"Cellat Kılıcı\"nı tamamla"
   },
   Task_56414_Desc = {
-    Text = "Karanlık Rahim: Tamamlama"
+    Text = "Dark Uterus: Temizle"
   },
   Task_56415_Desc = {
     Text = "Herhangi bir zorlukta \"Kefen Örtüsü\"nü tamamla"
   },
   Task_56416_Desc = {
-    Text = "Karanlık Rahim: Diyar"
+    Text = "Dark Uterus: Diyar"
   },
   Task_56417_Desc = {
     Text = "Herhangi bir zorlukta \"Kış Uykusu\"nu tamamla"
@@ -16302,19 +16778,19 @@ local Text_Task = readonly({
     Text = "\"Karanlık Rahim\" de herhangi bir Ultra Diyar Uyandırıcısı kullanarak bir kez galip gel"
   },
   Task_57137_Desc = {
-    Text = "Karanlık Rahim: Delilik"
+    Text = "Dark Uterus: Delilik"
   },
   Task_57369_Desc = {
     Text = "\"Bir Dal Parçası\"nı herhangi bir zorlukta tamamla"
   },
   Task_57370_Desc = {
-    Text = "Mehtap masalları·Çılgınlık"
+    Text = "Mehtap masalları: Delilik"
   },
   Task_57371_Desc = {
     Text = "\"Gizli Oda Bulmacası\"nı herhangi bir zorlukta tamamla"
   },
   Task_57372_Desc = {
-    Text = "Mehtap masalları·Tamamlandı"
+    Text = "Mehtap masalları: Temizle"
   },
   Task_57373_Desc = {
     Text = "\"Bir Dal Parçası\"nı Delilik Zorluğu'nda tamamla"
@@ -16369,9 +16845,6 @@ local Text_Task = readonly({
   },
   Task_57390_Desc = {
     Text = "\"Mehtap masalları\"nda herhangi bir Kaos Diyar Uyandırıcısı kullanarak bir kez kazan."
-  },
-  Task_57391_Desc = {
-    Text = "Mehtap masalları: Diyar"
   },
   Task_57392_Desc = {
     Text = "\"Dedektifin Dostu\"nu Delilik Zorluğu'nda tamamla"
@@ -16524,7 +16997,7 @@ local Text_Task = readonly({
     Text = "\"{s1}\" Soruşturma Olayı'nı tamamla"
   },
   Task_58500_Desc = {
-    Text = "Gümbürdeyen Makineler: Tamamlama"
+    Text = "Kükreyen Makineler: Temizle"
   },
   Task_58501_Desc = {
     Text = "\"Büyük Düzen\"i Delilik Zorluğu'nda tamamla"
@@ -16563,7 +17036,7 @@ local Text_Task = readonly({
     Text = "Herhangi bir zorlukta \"Kayıp Düşün Rehberi\"ni tamamla"
   },
   Task_58513_Desc = {
-    Text = "Gümbürdeyen Makineler: Diyar"
+    Text = "Kükreyen Makineler: Diyar"
   },
   Task_58514_Desc = {
     Text = "\"Yankılar\"ı Delilik Zorluğu'nda tamamla"
@@ -16572,7 +17045,7 @@ local Text_Task = readonly({
     Text = "Herhangi bir zorlukta \"Minuet\"i tamamla"
   },
   Task_58516_Desc = {
-    Text = "Gümbürdeyen Makineler: Delilik"
+    Text = "Kükreyen Makineler: Delilik"
   },
   Task_58517_Desc = {
     Text = "Herhangi bir zorlukta \"Allegro\"yu tamamla"
@@ -16711,7 +17184,7 @@ local Text_Task = readonly({
     Text = "Hızlı Çözüm"
   },
   Task_59001_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59001_Name = {
     Text = "Mükemmel Geçiş"
@@ -16729,7 +17202,7 @@ local Text_Task = readonly({
     Text = "Enerji Tasarrufu"
   },
   Task_59004_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59004_Name = {
     Text = "Mükemmel Geçiş"
@@ -16741,7 +17214,7 @@ local Text_Task = readonly({
     Text = "Gizli Hazine"
   },
   Task_59006_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59006_Name = {
     Text = "Mükemmel Geçiş"
@@ -16753,7 +17226,7 @@ local Text_Task = readonly({
     Text = "Gizli Hazine"
   },
   Task_59008_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59008_Name = {
     Text = "Mükemmel Geçiş"
@@ -16845,55 +17318,55 @@ local Text_Task = readonly({
   },
   Task_59023_Name = {Text = "Çek!"},
   Task_59024_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59024_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_59025_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59025_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_59026_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59026_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_59027_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59027_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_59028_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59028_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_59029_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59029_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_59030_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59030_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_59031_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59031_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_59032_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_59032_Name = {
     Text = "Mükemmel Geçiş"
@@ -17023,7 +17496,7 @@ local Text_Task = readonly({
     Text = "8-10'u tamamladıktan sonra kilidi aç"
   },
   Task_60443_Desc = {
-    Text = "Ana Hikâye Bölüm 4 \"Sessizliğin Hüküm Sürdüğü Yerde\"yi Tamamla"
+    Text = "Sahne 4-16'yı Tamamla"
   },
   Task_60444_Desc = {
     Text = "İlk kez 150 Eğitim Puanına ulaş"
@@ -17038,43 +17511,43 @@ local Text_Task = readonly({
     Text = "İlk kez 100 Eğitim Puanına ulaş"
   },
   Task_60448_Desc = {
-    Text = "Ana Hikâye Bölüm 4 \"Sessizliğin Hüküm Sürdüğü Yerde\"yi Tamamlama: Zor Mod"
+    Text = "Zor Sahne 4-12'yi Tamamla"
   },
   Task_60449_Desc = {
     Text = "İlk kez 300 Eğitim Puanına ulaş"
   },
   Task_60450_Desc = {
-    Text = "Ana Hikâye Bölüm 2 \"Balmumu Mirası\"nı Tamamla"
+    Text = "Sahne 2-16'yı Tamamla"
   },
   Task_60451_Desc = {
-    Text = "Ana Hikâye 5. Bölüm \"Fırtınanın Gözü\": Zor Modu’nu Tamamla."
+    Text = "Zor Sahne 5-10'u Tamamla"
   },
   Task_60452_Desc = {
     Text = "İlk kez 225 Eğitim Puanına ulaş"
   },
   Task_60453_Desc = {
-    Text = "Ana Hikâye Bölüm 1 \"Doğu Bölge’nin Muamması\"nı Tamamlama"
+    Text = "Sahne 1-15'i Tamamla"
   },
   Task_60454_Desc = {
-    Text = "Ana Hikâye Bölüm 6 \"Çarpık Yıldızlar\"ı Tamamlama: Zor Mod"
+    Text = "Zor Sahne 6-10'u Tamamla"
   },
   Task_60455_Desc = {
-    Text = "Ana Hikâye Bölüm 2 \"Balmumu Mirası\"nı Tamamlama: Zor Mod"
+    Text = "Zor Sahne 2-11'i Tamamla"
   },
   Task_60456_Desc = {
-    Text = "Ana Hikâye Bölüm 5 \"Fırtınanın Gözü\"nü Tamamla"
+    Text = "Sahne 5-15'i Tamamla"
   },
   Task_60457_Desc = {
-    Text = "Ana Hikâye Bölüm 3 \"Köpeklere Dikkat\"i Tamamlama: Zor Mod"
+    Text = "Zor Sahne 3-10'u Tamamla"
   },
   Task_60458_Desc = {
-    Text = "Ana Hikâye Bölüm 1 \"Doğu Bölge’nin Muamması\"nı Tamamlama: Zor Mod"
+    Text = "Zor Sahne 1-8'i Tamamla"
   },
   Task_60459_Desc = {
-    Text = "Ana Hikâye Bölüm 3 \"Tazılardan Sakın\"ı Tamamla"
+    Text = "Sahne 3-14'ü Tamamla"
   },
   Task_60460_Desc = {
-    Text = "Ana Hikâye Bölüm 6 \"Çarpık Yıldızlar\"ı Tamamla"
+    Text = "Sahne 6-15'i Tamamla"
   },
   Task_60461_Desc = {
     Text = "İlk kez 350 Eğitim Puanına ulaş"
@@ -17593,28 +18066,28 @@ local Text_Task = readonly({
     Text = "Murphy elde et"
   },
   Task_61157_Desc = {
-    Text = "Ana Hikâye Bölüm 8 \"Son Senfoni\"yi Tamamlama: Zor Mod"
+    Text = "Zor Sahne 8-10'u Tamamla"
   },
   Task_61158_Desc = {
-    Text = "Ana Hikâye Bölüm 7 \"Arzu Akıntısı\"nı Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   Task_61159_Desc = {
-    Text = "Ana Hikâye Bölüm 7 \"Arzu Akıntısı\"nı Tamamlama: Zor Mod"
+    Text = "Zor Sahne 7-12'yi Tamamla"
   },
   Task_61160_Desc = {
-    Text = "Ana Hikâye Bölüm 8 \"Son Senfoni\"yi Tamamlama: Zor Mod"
+    Text = "Zor Sahne 8-10'u Tamamla"
   },
   Task_61161_Desc = {
-    Text = "Ana Hikâye Bölüm 8 \"Son Senfoni\"yi Tamamla"
+    Text = "Sahne 8-14'ü Tamamla"
   },
   Task_61162_Desc = {
-    Text = "Ana Hikâye Bölüm 7 \"Arzu Akıntısı\"nı Tamamlama: Zor Mod"
+    Text = "Zor Sahne 7-12'yi Tamamla"
   },
   Task_61163_Desc = {
-    Text = "Ana Hikâye Bölüm 7 \"Arzu Akıntısı\"nı Tamamla"
+    Text = "Sahne 7-19'u Tamamla"
   },
   Task_61164_Desc = {
-    Text = "Ana Hikâye Bölüm 8 \"Son Senfoni\"yi Tamamla"
+    Text = "Sahne 8-14'ü Tamamla"
   },
   Task_61186_Desc = {
     Text = "Herhangi bir zorlukta \"Geçici Bir Anı\"yı tamamla"
@@ -17710,7 +18183,7 @@ local Text_Task = readonly({
     Text = "Giriş: 12 Gün"
   },
   Task_61376_Desc = {
-    Text = "Toplamda 3 gün giriş yap"
+    Text = "Toplam 3 gün giriş yap"
   },
   Task_61377_Desc = {
     Text = "Giriş: 9 Gün"
@@ -17719,25 +18192,25 @@ local Text_Task = readonly({
     Text = "Giriş: 11 Gün"
   },
   Task_61379_Desc = {
-    Text = "Toplam 10 gün giriş yap"
+    Text = "Giriş: 10 Gün"
   },
   Task_61380_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_61381_Desc = {
     Text = "Toplam 4 gün giriş yap"
   },
   Task_61382_Desc = {
-    Text = "Toplam 15 gün giriş yap"
+    Text = "15 gün boyunca giriş yap"
   },
   Task_61383_Desc = {
     Text = "Giriş: 14 Gün"
   },
   Task_61384_Desc = {
-    Text = "Toplamda 5 gün giriş yap"
+    Text = "Toplam 5 gün giriş yap"
   },
   Task_61385_Desc = {
-    Text = "Toplam 8 gün giriş yap"
+    Text = "Giriş: 8 Gün"
   },
   Task_61386_Desc = {
     Text = "Toplam 2 gün giriş yap"
@@ -17746,7 +18219,7 @@ local Text_Task = readonly({
     Text = "Giriş: 13 Gün"
   },
   Task_61388_Desc = {
-    Text = "Toplamda 6 gün giriş yap"
+    Text = "Toplam 6 gün giriş yap"
   },
   Task_61389_Desc = {
     Text = "Giriş: 16 Gün"
@@ -19519,7 +19992,7 @@ local Text_Task = readonly({
     Text = "Tüm Reisleri Öldür"
   },
   Task_66580_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_66580_Name = {
     Text = "Mükemmel Geçiş"
@@ -19829,7 +20302,7 @@ local Text_Task = readonly({
     Text = "6 İlksel Görüşün tüm klonlarını yen"
   },
   Task_67930_Name = {
-    Text = "Kökenin Bakışı'nın tüm avatarları yenildi"
+    Text = "1 İlksel Görüşün tüm klonlarını yen"
   },
   Task_67931_Name = {
     Text = "7 İlksel Görüşün tüm klonlarını yen"
@@ -20000,13 +20473,13 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_68861_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_68861_Name = {
     Text = "6 Galibiyet"
   },
   Task_68862_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_68862_Name = {
     Text = "3 Galibiyet"
@@ -20018,13 +20491,13 @@ local Text_Task = readonly({
     Text = "10 Galibiyet"
   },
   Task_68864_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_68864_Name = {
     Text = "3 Galibiyet"
   },
   Task_68865_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_68865_Name = {
     Text = "6 Galibiyet"
@@ -21939,13 +22412,13 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_73586_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_73586_Name = {
     Text = "6 Galibiyet"
   },
   Task_73587_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_73587_Name = {
     Text = "3 Galibiyet"
@@ -22114,7 +22587,7 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_74222_Desc = {
-    Text = "Psyche Derin Dalışı \"Taç Giyme Günü\"nü tamamla"
+    Text = "Gezinti \"Taç Giyme Günü\"nü Temizle"
   },
   Task_74222_Name = {
     Text = "Ebedi Egemenlik"
@@ -22162,7 +22635,7 @@ local Text_Task = readonly({
     Text = "Boşluğun Yankısı II"
   },
   Task_74228_Desc = {
-    Text = "Soruşturma Olayı “@1@2” içinde 8 kez yankılan."
+    Text = "Soruşturma Olayı \"@1@2\" içinde 8 kez yankılan."
   },
   Task_74228_Desc2 = {
     Text = "Ana Hikâye \"Sisli Şehre Dönüş\"te 8 kez Rezonans kuruldu."
@@ -22181,7 +22654,7 @@ local Text_Task = readonly({
     Text = "Zümrüt Alevlerin Dansı"
   },
   Task_74296_Desc = {
-    Text = "Zor zorlukta \"Tutkudan Toza\" Psişe Dalışı'nı Tamamla"
+    Text = "Zor zorlukta \"Tutkunun Külleri\" Gezintisini Temizle"
   },
   Task_74296_Name = {
     Text = "Zümrüt Alevlerin Dansı: Zor"
@@ -23420,52 +23893,52 @@ local Text_Task = readonly({
     Text = "Herhangi bir zorlukta \"O ve O\" Tamamlama"
   },
   Task_76237_Desc = {
-    Text = "Yıldız Bölümü 1-5 Zor Modunu tamamla"
+    Text = "Yıldız Hükümranlığı Bölüm 1-5'i Temizle: Zor"
   },
   Task_76238_Desc = {
-    Text = "\"Uzun Rüyanın Sonu\" Son Bölümünü Tamamla"
+    Text = "Sahne 9-13'ü Tamamla"
   },
   Task_76239_Desc = {
-    Text = "Yıldız Bölümü 1-6’yı tamamla"
+    Text = "Yıldız Hükümranlığı Bölüm 1-6'yı Temizle"
   },
   Task_76240_Desc = {
-    Text = "Son Bölüm, Aşama 9-3'ü Zor zorlukta Tamamla"
+    Text = "Solmuş Miras Final 9-3'ü Temizle: Zor"
   },
   Task_76241_Desc = {
-    Text = "Son Bölüm: \"Uzun Rüyanın Sonu\"nu zor zorlukta tamamla"
+    Text = "Zor Sahne 9-11'i Tamamla"
   },
   Task_76242_Desc = {
-    Text = "\"Uzun Rüyanın Sonu\" Son Bölümünü Tamamla"
+    Text = "Sahne 9-13'ü Tamamla"
   },
   Task_76243_Desc = {
-    Text = "Yıldız Bölümü 1. Bölüm \"Sisli Şehre Dönüş\"ü tamamla."
+    Text = "Zor Yıldız Hükümranlığı 1-10'u Tamamla"
   },
   Task_76244_Desc = {
-    Text = "Yıldız Bölümü 1. Bölüm \"Sisli Şehre Dönüş\"ü tamamla."
+    Text = "Zor Yıldız Hükümranlığı 1-10'u Tamamla"
   },
   Task_76245_Desc = {
-    Text = "Son Bölüm, Aşama 9-4'ü Tamamla"
+    Text = "Solmuş Miras Final 9-4'ü Temizle"
   },
   Task_76246_Desc = {
-    Text = "Yıldız Bölümü 1-6’yı tamamla"
+    Text = "Yıldız Hükümranlığı Bölüm 1-6'yı Temizle"
   },
   Task_76247_Desc = {
-    Text = "Yıldız Bölümü 1. Bölüm \"Sisli Şehre Dönüş\"ü tamamla."
+    Text = "Yıldız Hükümranlığı 1-14'ü Tamamla"
   },
   Task_76248_Desc = {
-    Text = "Yıldız Bölümü 1-5 Zor Modunu tamamla"
+    Text = "Yıldız Hükümranlığı Bölüm 1-5'i Temizle: Zor"
   },
   Task_76249_Desc = {
-    Text = "Son Bölüm: \"Uzun Rüyanın Sonu\"nu zor zorlukta tamamla"
+    Text = "Zor Sahne 9-11'i Tamamla"
   },
   Task_76250_Desc = {
-    Text = "Son Bölüm, Aşama 9-3'ü Zor zorlukta Tamamla"
+    Text = "Solmuş Miras Final 9-3'ü Temizle: Zor"
   },
   Task_76251_Desc = {
-    Text = "Son Bölüm, Aşama 9-4'ü Tamamla"
+    Text = "Solmuş Miras Final 9-4'ü Temizle"
   },
   Task_76252_Desc = {
-    Text = "Yıldız Bölümü 1. Bölüm \"Sisli Şehre Dönüş\"ü tamamla."
+    Text = "Yıldız Hükümranlığı 1-14'ü Tamamla"
   },
   Task_76339_Desc = {
     Text = "Herhangi bir zorlukta \"Kül Denizine Doğru\"yu tamamla"
@@ -23543,13 +24016,13 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_77676_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_77676_Name = {
     Text = "3 Galibiyet"
   },
   Task_77677_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_77677_Name = {
     Text = "6 Galibiyet"
@@ -24601,39 +25074,6 @@ local Text_Task = readonly({
   Task_78730_Desc = {
     Text = "Böceklerin Şarkıları IV"
   },
-  Task_78740_Desc = {
-    Text = "Genesis Uyku Efendisi elde edildiğinde Aydınlanma 6"
-  },
-  Task_78740_Name = {
-    Text = "Genesis Uyku Efendisi elde edildiğinde Aydınlanma 6"
-  },
-  Task_78740_UnlockCondDesc = {
-    Text = "Etkinlik @Uyandırma Köken Hafif Uyku Lordu Aydınlanma Hediye Paketi 2 Etkinliği"
-  },
-  Task_78741_Desc = {
-    Text = "Tulu: Tanrı Kral'ın Afinite'si Seviye 10'a ulaşır"
-  },
-  Task_78742_UnlockCondDesc = {
-    Text = "Lütfen önceki hediye paketini al."
-  },
-  Task_78743_UnlockCondDesc = {
-    Text = "Lütfen önceki hediye paketini al."
-  },
-  Task_78745_UnlockCondDesc = {
-    Text = "Lütfen önceki hediye paketini al."
-  },
-  Task_78746_UnlockCondDesc = {
-    Text = "Lütfen önceki hediye paketini al."
-  },
-  Task_78748_Desc = {
-    Text = "Genesis Uyku Efendisi elde edildiğinde Aydınlanma 2"
-  },
-  Task_78748_Name = {
-    Text = "Genesis Uyku Efendisi elde edildiğinde Aydınlanma 2"
-  },
-  Task_78748_UnlockCondDesc = {
-    Text = "Etkinlik @Uyandırma Köken Hafif Uyku Lordu Aydınlanma Hediye Paketi 2 Etkinliği"
-  },
   Task_78763_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
   },
@@ -24668,67 +25108,67 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_79259_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_79259_Name = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_79283_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_79283_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_79284_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_79284_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_79285_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_79285_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_79286_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_79286_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_79287_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_79287_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_79288_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_79288_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_79289_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_79289_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_79290_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_79290_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_79291_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_79291_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_79292_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_79292_Name = {
     Text = "Mükemmel Geçiş"
@@ -25073,11 +25513,11 @@ local Text_Task = readonly({
     Text = "Clementine elde et"
   },
   Task_80218_Desc = {
-    Text = "Yolu tıkayan “kasabalıları” yen"
+    Text = "Yolu tıkayan \"kasabalıları\" yen"
   },
   Task_80218_Name = {Text = "Hedef"},
   Task_80219_Desc = {
-    Text = "“Yaşam Ayini”ni engelle"
+    Text = "\"Yaşam Ayini\" ni engelle"
   },
   Task_80219_Name = {Text = "Hedef"},
   Task_80220_Desc = {
@@ -25085,73 +25525,73 @@ local Text_Task = readonly({
   },
   Task_80220_Name = {Text = "Hedef"},
   Task_80221_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_80221_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_80222_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_80222_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_80223_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_80223_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_80224_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_80224_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_80225_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_80225_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_80226_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_80226_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_80227_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_80227_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_80228_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_80228_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_80229_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_80229_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_80230_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_80230_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_80231_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_80231_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_80232_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_80232_Name = {
     Text = "Mükemmel Geçiş"
@@ -25175,7 +25615,7 @@ local Text_Task = readonly({
   Task_80237_Desc = {Text = "Eve dön"},
   Task_80237_Name = {Text = "Hedef"},
   Task_80238_Desc = {
-    Text = "Herbert'in “Tecrit”ini engelle"
+    Text = "Herbert'in \"Tecrit\" ini engelle"
   },
   Task_80238_Name = {Text = "Hedef"},
   Task_80239_Desc = {
@@ -25191,22 +25631,22 @@ local Text_Task = readonly({
   },
   Task_80241_Name = {Text = "Hedef"},
   Task_80286_Desc = {
-    Text = "Yıldız Bölümü 2-9’u tamamla"
+    Text = "Yıldız Hükümranlığı Bölüm 2-9'u Temizle"
   },
   Task_80287_Desc = {
-    Text = "Yıldız Bölümü 2-6 Zor Modunu tamamla"
+    Text = "Yıldız Hükümranlığı Bölüm 2-6'yı Temizle: Zor"
   },
   Task_80288_Desc = {
     Text = "Soruşturma olayını tamamla \"@1@2\""
   },
   Task_80288_Desc2 = {
-    Text = "\"Başkalaşım\" soruşturma olayını tamamla"
+    Text = "Ana Hikâye \"Başkalaşım\"ı Tamamla"
   },
   Task_80288_Name2 = {
     Text = "Kozmik Uğultuyu Dinlemek"
   },
   Task_80289_Desc = {
-    Text = "Zor zorlukta \"Başkalaşım\" soruşturma etkinliğini tamamla."
+    Text = "Ana Hikâye \"Başkalaşım\"ı Zor Modda Tamamla"
   },
   Task_80289_Name = {
     Text = "Kozmik Uğultuyu Dinlemek: Zor"
@@ -25218,19 +25658,19 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_80292_Desc = {
-    Text = "Yıldız Bölümü 2 \"Başkalaşım\"ı tamamla"
+    Text = "Yıldız Hükümranlığı 2-18'i Tamamla"
   },
   Task_80293_Desc = {
-    Text = "Yıldız Bölümü 2. Bölüm \"Başkalaşım\"ı Zor Modda tamamla."
+    Text = "Zor Yıldız Hükümranlığı 2-12'yi Tamamla"
   },
   Task_80294_Desc = {
-    Text = "Yıldız Bölümü 2-6 Zor Modunu tamamla"
+    Text = "Yıldız Hükümranlığı Bölüm 2-6'yı Temizle: Zor"
   },
   Task_80295_Desc = {
     Text = "Soruşturma Olayı \"@1@2\" içinde 9 kez yankılan."
   },
   Task_80295_Desc2 = {
-    Text = "Soruşturma Olayı \"Başkalaşım\" içinde 9 kez Rezonans gerçekleştir."
+    Text = "Ana Hikâye \"Başkalaşım\"da 9 kez Rezone Ol"
   },
   Task_80295_Name2 = {
     Text = "Dönüşüm Yankısı III"
@@ -25239,7 +25679,7 @@ local Text_Task = readonly({
     Text = "Soruşturma Olayı \"@1@2\" içinde 6 kez yankılan."
   },
   Task_80296_Desc2 = {
-    Text = "Soruşturma Olayı \"Dönüşüm\" içinde 6 kez Rezonans gerçekleştir."
+    Text = "Ana Hikâye \"Başkalaşım\"da 6 kez Rezone Ol"
   },
   Task_80296_Name2 = {
     Text = "Dönüşüm Yankısı II"
@@ -25248,19 +25688,19 @@ local Text_Task = readonly({
     Text = "Soruşturma Olayı \"@1@2\" içinde 3 kez yankılan."
   },
   Task_80297_Desc2 = {
-    Text = "Soruşturma Olayı \"Dönüşüm\" içinde 3 kez Rezonans gerçekleştir."
+    Text = "Ana Hikâye \"Başkalaşım\"da 3 kez yankılan"
   },
   Task_80297_Name2 = {
     Text = "Dönüşüm Yankısı"
   },
   Task_80298_Desc = {
-    Text = "Yıldız Bölümü 2-9’u tamamla"
+    Text = "Yıldız Hükümranlığı Bölüm 2-9'u Temizle"
   },
   Task_80299_Desc = {
     Text = "Soruşturma Olayı \"@1@2\" içinde 11 kez Rezonans gerçekleştir."
   },
   Task_80299_Desc2 = {
-    Text = "Soruşturma Olayı \"Başkalaşım\" içinde 11 kez Rezonans gerçekleştir."
+    Text = "Ana Hikâye \"Başkalaşım\"da 11 kez Rezone Ol"
   },
   Task_80299_Name2 = {
     Text = "Dönüşüm Yankısı IV"
@@ -25269,7 +25709,7 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_80301_Desc = {
-    Text = "Yıldız Bölümü 2 \"Başkalaşım\"ı tamamla"
+    Text = "Yıldız Hükümranlığı 2-18'i Tamamla"
   },
   Task_80302_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
@@ -25293,7 +25733,7 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_80310_Desc = {
-    Text = "Yıldız Bölümü 2. Bölüm \"Başkalaşım\"ı Zor Modda tamamla."
+    Text = "Zor Yıldız Hükümranlığı 2-12'yi Tamamla"
   },
   Task_80419_Name = {
     Text = "Yıldız Bölümü 2-18’i tamamla"
@@ -25305,13 +25745,13 @@ local Text_Task = readonly({
     Text = "10 Galibiyet"
   },
   Task_80434_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_80434_Name = {
     Text = "6 Galibiyet"
   },
   Task_80435_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_80435_Name = {
     Text = "3 Galibiyet"
@@ -25350,7 +25790,7 @@ local Text_Task = readonly({
     Text = "Temizlik Aleti Elde Edildi"
   },
   Task_81000_Desc = {
-    Text = "Toplamda 6 gün giriş yap"
+    Text = "Toplam 6 gün giriş yap"
   },
   Task_81001_Desc = {
     Text = "Herhangi bir soruşturma operasyonunu 1 kez tamamla"
@@ -25359,7 +25799,7 @@ local Text_Task = readonly({
     Text = "Anıların Tozunu Alma"
   },
   Task_81002_Desc = {
-    Text = "Toplamda 3 gün giriş yap"
+    Text = "Toplam 3 gün giriş yap"
   },
   Task_81003_Desc = {
     Text = "Temizlik Aleti Elde Edildi"
@@ -25380,7 +25820,7 @@ local Text_Task = readonly({
     Text = "Boyut Dezenfeksiyonu"
   },
   Task_81008_Desc = {
-    Text = "Toplamda 5 gün giriş yap"
+    Text = "Toplam 5 gün giriş yap"
   },
   Task_81009_Desc = {
     Text = "Toplam 7 gün giriş yap"
@@ -25389,7 +25829,7 @@ local Text_Task = readonly({
     Text = "Temizlik Aleti Elde Edildi"
   },
   Task_81011_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_81012_Desc = {
     Text = "Toplam 4 gün giriş yap"
@@ -25410,7 +25850,7 @@ local Text_Task = readonly({
     Text = "Çözünme Temizliği"
   },
   Task_81017_Desc = {
-    Text = "7 günlük giriş"
+    Text = "7 Günlük Giriş"
   },
   Task_81018_Desc = {
     Text = "Hayali Dalışı bir kez tamamla"
@@ -25419,7 +25859,7 @@ local Text_Task = readonly({
     Text = "Rüya Havalandırması"
   },
   Task_81083_Desc = {
-    Text = "Derin Denizde Kayıp·Çılgınlık"
+    Text = "Derin Denizde Kayıp: Delilik"
   },
   Task_81084_Desc = {
     Text = "Herhangi bir zorlukta \"Son Ağıt\"ı Tamamla"
@@ -25506,7 +25946,7 @@ local Text_Task = readonly({
     Text = "\"Son Ağıt\"ı Delilik Zorluğunda Tamamla"
   },
   Task_81112_Desc = {
-    Text = "Derin Denizde Kayıp: Temizlendi"
+    Text = "Derin Denizde Kayıp: Temizle"
   },
   Task_81113_Desc = {
     Text = "Herhangi bir zorlukta \"Yıldız Işığı Yörüngesi\"ni Tamamla"
@@ -25525,9 +25965,6 @@ local Text_Task = readonly({
   },
   Task_81118_Desc = {
     Text = "Herhangi bir zorlukta \"Yamalı Yıldız Haritası\"nı Tamamla"
-  },
-  Task_81119_Desc = {
-    Text = "Derin Denizde Kayıp: Diyar"
   },
   Task_81120_Desc = {
     Text = "\"Derin Deniz Yolculuğu\"nda Kaos Alanı Uyandırıcısı kullanarak 2 kez galip gel"
@@ -25572,13 +26009,13 @@ local Text_Task = readonly({
     Text = "Corposant yan görevinde Normal Seviye 4’ü yeniden geç"
   },
   Task_84143_Desc = {
-    Text = "Toplam 2 gün giriş yap"
+    Text = "Giriş × 2 gün"
   },
   Task_84144_Desc = {
     Text = "Giriş × 3 gün"
   },
   Task_84145_Desc = {
-    Text = "Toplam 2 gün giriş yap"
+    Text = "Giriş × 2 gün"
   },
   Task_84146_Desc = {
     Text = "Giriş × 5 gün"
@@ -25587,7 +26024,7 @@ local Text_Task = readonly({
     Text = "Giriş × 8 gün"
   },
   Task_84148_Desc = {
-    Text = "Toplam 2 gün giriş yap"
+    Text = "Giriş × 2 gün"
   },
   Task_84149_Desc = {
     Text = "Giriş × 5 gün"
@@ -25614,7 +26051,7 @@ local Text_Task = readonly({
     Text = "Giriş × 6 gün"
   },
   Task_84157_Desc = {
-    Text = "Toplam 2 gün giriş yap"
+    Text = "Giriş × 2 gün"
   },
   Task_84158_Desc = {
     Text = "Giriş × 4 gün"
@@ -25662,13 +26099,13 @@ local Text_Task = readonly({
     Text = "Giriş × 3 gün"
   },
   Task_84323_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_84323_Name = {
     Text = "3 Galibiyet"
   },
   Task_84324_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_84324_Name = {
     Text = "6 Galibiyet"
@@ -25686,7 +26123,7 @@ local Text_Task = readonly({
     Text = "10 Galibiyet"
   },
   Task_84349_Desc = {
-    Text = "\"Son Seyrüsefer\" bilinç sürüklenmesini Tamamla"
+    Text = "Gezinti \"Son Dümencilik\"i Temizle"
   },
   Task_84349_Name = {
     Text = "Yıldızların ve Uçurumun Rehberliği"
@@ -25797,22 +26234,22 @@ local Text_Task = readonly({
     Text = "Giriş: 12 Gün"
   },
   Task_89578_Desc = {
-    Text = "Toplam 15 gün giriş yap"
+    Text = "15 gün boyunca giriş yap"
   },
   Task_89579_Desc = {
     Text = "Toplam 2 gün giriş yap"
   },
   Task_89580_Desc = {
-    Text = "Toplam 10 gün giriş yap"
+    Text = "Giriş: 10 Gün"
   },
   Task_89581_Desc = {
     Text = "Giriş: 11 Gün"
   },
   Task_89582_Desc = {
-    Text = "Toplamda 3 gün giriş yap"
+    Text = "Toplam 3 gün giriş yap"
   },
   Task_89583_Desc = {
-    Text = "Toplamda 6 gün giriş yap"
+    Text = "Toplam 6 gün giriş yap"
   },
   Task_89584_Desc = {
     Text = "Giriş: 16 Gün"
@@ -25821,7 +26258,7 @@ local Text_Task = readonly({
     Text = "Toplam 4 gün giriş yap"
   },
   Task_89586_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_89587_Desc = {
     Text = "Toplam 7 gün giriş yap"
@@ -25830,10 +26267,10 @@ local Text_Task = readonly({
     Text = "Giriş: 14 Gün"
   },
   Task_89589_Desc = {
-    Text = "Toplam 8 gün giriş yap"
+    Text = "Giriş: 8 Gün"
   },
   Task_89590_Desc = {
-    Text = "Toplamda 5 gün giriş yap"
+    Text = "Toplam 5 gün giriş yap"
   },
   Task_89591_Desc = {
     Text = "Giriş: 13 Gün"
@@ -25860,13 +26297,13 @@ local Text_Task = readonly({
     Text = "Bir Kostüm Kuponu talep et!"
   },
   Task_90036_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_90036_Name = {
     Text = "6 Galibiyet"
   },
   Task_90037_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_90037_Name = {
     Text = "3 Galibiyet"
@@ -25895,14 +26332,8 @@ local Text_Task = readonly({
   Task_90867_Desc = {
     Text = "Sayısız Dilek Sanatı I"
   },
-  Task_90868_Desc = {
-    Text = "Geçici Metin: Ücretsiz"
-  },
   Task_90869_Desc = {
     Text = "Kemik Ağıtı VII"
-  },
-  Task_90870_Desc = {
-    Text = "Geçici Metin IV"
   },
   Task_90871_Desc = {
     Text = "Birleşik Kaderler III"
@@ -25915,9 +26346,6 @@ local Text_Task = readonly({
   },
   Task_90874_Desc = {
     Text = "Uçurum Kıpırtısı·Altıncı"
-  },
-  Task_90875_Desc = {
-    Text = "Geçici Metin I"
   },
   Task_90876_Desc = {
     Text = "Uçurum Kıpırtısı: Ücretsiz"
@@ -25940,17 +26368,8 @@ local Text_Task = readonly({
   Task_90882_Desc = {
     Text = "Birleşik Kaderler II"
   },
-  Task_90883_Desc = {
-    Text = "Geçici Metin V"
-  },
   Task_90884_Desc = {
     Text = "Kemik Ağıtı·Beşinci"
-  },
-  Task_90885_Desc = {
-    Text = "Geçici Metin VI"
-  },
-  Task_90886_Desc = {
-    Text = "Geçici Metin VII"
   },
   Task_90887_Desc = {
     Text = "Birleşik Kaderler VI"
@@ -25972,9 +26391,6 @@ local Text_Task = readonly({
   },
   Task_90893_Desc = {
     Text = "Abyss Gestation II"
-  },
-  Task_90894_Desc = {
-    Text = "Geçici Metin III"
   },
   Task_90895_Desc = {
     Text = "Birleşik Kaderler VII"
@@ -26005,9 +26421,6 @@ local Text_Task = readonly({
   },
   Task_90904_Desc = {
     Text = "Sayısız Dilek Sanatı VII"
-  },
-  Task_90905_Desc = {
-    Text = "Geçici Metin II"
   },
   Task_91028_Desc = {
     Text = "\"Şampiyonun Çelengi\"ni Delilik Zorluğunda tamamla"
@@ -26122,31 +26535,31 @@ local Text_Task = readonly({
   },
   Task_91335_Name = {Text = "Hedef"},
   Task_91336_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_91336_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_91337_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_91337_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_91338_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_91338_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_91339_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_91339_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_91340_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_91340_Name = {
     Text = "Mükemmel Geçiş"
@@ -26164,7 +26577,7 @@ local Text_Task = readonly({
   },
   Task_91343_Name = {Text = "Hedef"},
   Task_91344_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_91344_Name = {
     Text = "Mükemmel Geçiş"
@@ -26174,19 +26587,19 @@ local Text_Task = readonly({
   },
   Task_91345_Name = {Text = "Hedef"},
   Task_91346_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_91346_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_91347_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_91347_Name = {
     Text = "Mükemmel Geçiş"
   },
   Task_91348_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_91348_Name = {
     Text = "Mükemmel Geçiş"
@@ -26196,7 +26609,7 @@ local Text_Task = readonly({
   },
   Task_91349_Name = {Text = "Hedef"},
   Task_91350_Desc = {
-    Text = "Acil Gnosis Birimi tetiklenmeden tamamla"
+    Text = "Acil Gnosis Birimi kullanmadan Tamamla"
   },
   Task_91350_Name = {
     Text = "Mükemmel Geçiş"
@@ -26209,7 +26622,7 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_91358_Desc = {
-    Text = "Yıldız Bölümü 3-5’i Tamamla"
+    Text = "Clear Astral Reign Chapter 3-5"
   },
   Task_91359_Desc = {
     Text = "Soruşturma olayını tamamla \"@1@2\""
@@ -26224,10 +26637,10 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_91361_Desc = {
-    Text = "Yıldız Bölümü Bölüm 3, Aşama 3-5’i zor zorlukta tamamla"
+    Text = "Clear Astral Reign Chapter 3 Stage 3-5: Hard"
   },
   Task_91362_Desc = {
-    Text = "Yıldız Bölümü Bölüm 3: \"Kemiklik Şöleni\"ni zor zorlukta tamamla"
+    Text = "Zor Yıldız Hükümranlığı 3-10'u Tamamla"
   },
   Task_91363_Desc = {
     Text = "Zor zorlukta \"Doyum\" soruşturma etkinliğini tamamla."
@@ -26239,7 +26652,7 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_91365_Desc = {
-    Text = "Yıldız Bölümü Bölüm 3: \"Kemiklik Şöleni\"ni Tamamla"
+    Text = "Yıldız Hükümranlığı 3-11'i Tamamla"
   },
   Task_91366_UnlockCondDesc = {
     Text = "Lütfen önceki hediye paketini al."
@@ -26263,16 +26676,16 @@ local Text_Task = readonly({
     Text = "Lütfen önceki hediye paketini al."
   },
   Task_91379_Desc = {
-    Text = "Yıldız Bölümü 3. Bölüm, Aşama 2-5’i Zor zorlukta Tamamlama"
+    Text = "Clear Astral Reign Chapter 3 Stage 3-5: Hard"
   },
   Task_91380_Desc = {
-    Text = "Yıldız Bölümü Bölüm 3, Aşama 2-5'i Tamamla"
+    Text = "Clear Astral Reign Chapter 3-5"
   },
   Task_91381_Desc = {
-    Text = "Yıldız Bölümü Bölüm 3: \"Kemiklik Şöleni\"ni zor zorlukta tamamla"
+    Text = "Zor Yıldız Hükümranlığı 3-10'u Tamamla"
   },
   Task_91382_Desc = {
-    Text = "Yıldız Bölümü Bölüm 3: \"Kemiklik Şöleni\"ni Tamamla"
+    Text = "Yıldız Hükümranlığı 3-11'i Tamamla"
   },
   Task_91436_Desc = {
     Text = "Bu sezonda 1 zafer kazan"
@@ -26281,13 +26694,13 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_91437_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_91437_Name = {
     Text = "3 Galibiyet"
   },
   Task_91438_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_91438_Name = {
     Text = "6 Galibiyet"
@@ -26410,7 +26823,7 @@ local Text_Task = readonly({
     Text = "Kümülatif Uyanış 100 kez"
   },
   Task_94865_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_94867_Desc = {
     Text = "D-Etkisi Yasak Bölgesi Eğitim Puanları 100’e ulaşsın"
@@ -26428,7 +26841,7 @@ local Text_Task = readonly({
     Text = "20 Görev tamamla"
   },
   Task_94882_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_94885_Desc = {
     Text = "2 haftalık Haftalık Denemeyi tamamla"
@@ -26437,10 +26850,10 @@ local Text_Task = readonly({
     Text = "Kathigu-Ra Deneme Bölümünü bir kez tamamla"
   },
   Task_94888_Desc = {
-    Text = "Desteği 3 kez kullan"
+    Text = "Destek Uyanışçıyı 3 kez kullan"
   },
   Task_94891_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_94895_Desc = {
     Text = "D-Etkisi Yasak Bölgesi Eğitim Puanları 100’e ulaşsın"
@@ -26733,13 +27146,13 @@ local Text_Task = readonly({
     Text = "10 Galibiyet"
   },
   Task_96334_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_96334_Name = {
     Text = "3 Galibiyet"
   },
   Task_96335_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_96335_Name = {
     Text = "6 Galibiyet"
@@ -26769,7 +27182,7 @@ local Text_Task = readonly({
     Text = "Gizemli Hakimiyet’i bir kez temizle"
   },
   Task_96624_Desc = {
-    Text = "Toplam 15 gün giriş yap"
+    Text = "15 gün boyunca giriş yap"
   },
   Task_96625_Desc = {
     Text = "20 Görev tamamla"
@@ -26784,10 +27197,10 @@ local Text_Task = readonly({
     Text = "Toplam 1800 Menofin tüket"
   },
   Task_96629_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_96630_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_96631_Desc = {
     Text = "Gül Senedi ile 3 kez satın al"
@@ -26799,7 +27212,7 @@ local Text_Task = readonly({
     Text = "\"24\"Deneme'yi bir kez tamamla"
   },
   Task_96840_Desc = {
-    Text = "Tuhaf Eskiz·Tamamlandı"
+    Text = "Tuhaf Eskiz: Temizle"
   },
   Task_96841_Desc = {
     Text = "Herhangi bir Zorlukta \"Cehennem Devrimi\"ni Tamamla"
@@ -26844,10 +27257,10 @@ local Text_Task = readonly({
     Text = "\"Çizgi Hayaleti\"ni herhangi bir zorlukta tamamla"
   },
   Task_96855_Desc = {
-    Text = "\"Karnaval Donması\"nı herhangi bir zorlukta tamamla"
+    Text = "Herhangi bir Zorlukta \"Karnaval Donması\"nı Tamamla"
   },
   Task_96856_Desc = {
-    Text = "Tuhaf Eskiz·Diyar"
+    Text = "Tuhaf Eskiz: Diyar"
   },
   Task_96857_Desc = {
     Text = "\"Tuhaf Eskiz\"te herhangi bir Aequor Diyar Uyandırıcısı kullanarak iki kez kazan."
@@ -26880,10 +27293,10 @@ local Text_Task = readonly({
     Text = "Herhangi bir Zorlukta \"Karabasan Yığını\"nı Tamamla"
   },
   Task_96867_Desc = {
-    Text = "Tuhaf Eskiz·Çılgınlık"
+    Text = "Tuhaf Eskiz: Delilik"
   },
   Task_96868_Desc = {
-    Text = "\"Karnaval Donması\"nı herhangi bir zorlukta tamamla"
+    Text = "Herhangi bir Zorlukta \"Karnaval Donması\"nı Tamamla"
   },
   Task_96869_Desc = {
     Text = "\"İlham İstilası\"nı herhangi bir zorlukta tamamla"
@@ -26901,13 +27314,13 @@ local Text_Task = readonly({
     Text = "Herhangi bir Ultra Diyar Uyandırıcısı kullanarak \"Tuhaf Eskiz\"te bir kez galip gel."
   },
   Task_97192_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_97193_Desc = {
     Text = "20 Görev tamamla"
   },
   Task_97194_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_97195_Desc = {
     Text = "Doresain Deneme Bölümünü 1 kez tamamla"
@@ -27093,7 +27506,7 @@ local Text_Task = readonly({
     Text = "\"Güneş Altında Yeni Şey\"de herhangi bir Caro Diyar Uyandırma kartını kullanarak bir kez kazan."
   },
   Task_97856_Desc = {
-    Text = "Toplamda 6 gün giriş yap"
+    Text = "Toplam 6 gün giriş yap"
   },
   Task_97857_Desc = {
     Text = "Toplam 4 gün giriş yap"
@@ -27105,7 +27518,7 @@ local Text_Task = readonly({
     Text = "Düş Diyarı \"Görüşürüz, Varolmayan Diyar\"ı tamamla"
   },
   Task_97860_Desc = {
-    Text = "Toplamda 3 gün giriş yap"
+    Text = "Toplam 3 gün giriş yap"
   },
   Task_97861_Desc = {
     Text = "\"Güneş Altında Yeni Şey·Tamamlandı\" içindeki tüm başarımları Tamamlandı."
@@ -27150,7 +27563,7 @@ local Text_Task = readonly({
     Text = "\"Güneş Altında Yeni Şey\"de herhangi bir Caro Diyar Uyandırma kartını kullanarak iki kez kazan."
   },
   Task_97875_Desc = {
-    Text = "Toplamda 5 gün giriş yap"
+    Text = "Toplam 5 gün giriş yap"
   },
   Task_97876_Desc = {
     Text = "Herhangi bir zorlukta \"Eski Yerlere Dönüş\"ü tamamla"
@@ -27177,13 +27590,13 @@ local Text_Task = readonly({
     Text = "\"Güneş Altında Yeni Şey\"de herhangi bir Kaos Diyar Uyandırma kartını kullanarak bir kez kazan."
   },
   Task_97884_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_97885_Desc = {
     Text = "Güneş Altında Yeni Şey·Çılgınlık"
   },
   Task_97886_Desc = {
-    Text = "7 günlük giriş"
+    Text = "7 Günlük Giriş"
   },
   Task_97887_Desc = {
     Text = "\"Güneş Altında Yeni Şey\"de herhangi bir Ultra Diyar Uyandırma kartını kullanarak iki kez kazan."
@@ -27207,7 +27620,7 @@ local Text_Task = readonly({
     Text = "Düş Diyarı \"Görüşürüz, Varolmayan Diyar\"ı tamamla"
   },
   Task_97955_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_97956_Desc = {
     Text = "Gizemli Hakimiyet’i bir kez temizle"
@@ -27243,7 +27656,7 @@ local Text_Task = readonly({
     Text = "Gizemli Hakimiyet’i bir kez temizle"
   },
   Task_97967_Desc = {
-    Text = "Kümülatif 1 Gün Giriş"
+    Text = "Toplam 1 gün giriş yap"
   },
   Task_98151_Desc = {
     Text = "Uçurum Kıpırtısı: Süreli Özel"
@@ -27255,13 +27668,13 @@ local Text_Task = readonly({
     Text = "10 Galibiyet"
   },
   Task_98348_Desc = {
-    Text = "Bu sezonda toplam 3 zafer kazan"
+    Text = "Bu sezonda 3 zafer kazan"
   },
   Task_98348_Name = {
     Text = "3 Galibiyet"
   },
   Task_98349_Desc = {
-    Text = "Bu sezonda toplam 6 zafer kazan"
+    Text = "Bu sezonda 6 zafer kazan"
   },
   Task_98349_Name = {
     Text = "6 Galibiyet"
@@ -27273,13 +27686,13 @@ local Text_Task = readonly({
     Text = "1 Galibiyet"
   },
   Task_98505_Desc = {
-    Text = "\"Ölümsüz Gündönümü\" Rüya Dalışını Tamamla"
+    Text = "Gezinti \"Sönmeyen Keder\"i Temizle"
   },
   Task_98505_Name = {
     Text = "Yüzsüz Put Parçalanır"
   },
   Task_98700_Desc = {
-    Text = "Toplam 15 gün giriş yap"
+    Text = "15 gün boyunca giriş yap"
   },
   Task_98701_Desc = {
     Text = "2 Haftalık Denemeyi Tamamla"

@@ -180,16 +180,14 @@ end
 
 function BattleCardMgrClient:SortCardUidList(cardUids)
   table.sort(cardUids, function(uidA, uidB)
-    do return self.CompareCardUid, self, uidA end
-    return self.CompareCardUid, self, uidA, uidB
+    return self:CompareCardUid(uidA, uidB)
   end)
   return cardUids
 end
 
 function BattleCardMgrClient:SortCardList(cardList, isHandCard)
   table.sort(cardList, function(a, b)
-    do return self.CompareCardUid, self, a.uid, b.uid end
-    return self.CompareCardUid, self, a.uid, b.uid, isHandCard
+    return self:CompareCardUid(a.uid, b.uid, isHandCard)
   end)
   return cardList
 end
@@ -223,11 +221,9 @@ end
 
 function BattleCardMgrClient:CompareCardUid(uidA, uidB, isHandCard)
   if bg.isPVE then
-    do return self.CompareCardUidPVE, self, uidA, uidB end
-    return self.CompareCardUidPVE, self, uidA, uidB, isHandCard
+    return self:CompareCardUidPVE(uidA, uidB, isHandCard)
   end
-  do return self.CompareCardUidPVP, self, uidA, uidB end
-  return self.CompareCardUidPVP, self, uidA, uidB, isHandCard
+  return self:CompareCardUidPVP(uidA, uidB, isHandCard)
 end
 
 function BattleCardMgrClient:CompareCardUidPVE(uidA, uidB, isHandCard)
@@ -324,8 +320,7 @@ function BattleCardMgrClient:GetWeaponCollectTidByCard(card)
   end
   local skillTid = card.configId
   if skillTid then
-    do return PvpCollectCfgUtils.GetWeaponCollectTidByPvpSkillTid end
-    return PvpCollectCfgUtils.GetWeaponCollectTidByPvpSkillTid, skillTid
+    return PvpCollectCfgUtils.GetWeaponCollectTidByPvpSkillTid(skillTid)
   end
   return nil
 end
@@ -380,8 +375,7 @@ end
 
 function BattleCardMgrClient:GetHandCardList()
   local cardList = self.cardData[bc.CardDeck.HandDeck]
-  do return self.SortCardList, self, cardList end
-  return self.SortCardList, self, cardList, true
+  return self:SortCardList(cardList, true)
 end
 
 function BattleCardMgrClient:GetHandCardUidList()
@@ -425,8 +419,7 @@ end
 
 function BattleCardMgrClient:IsHaveAvailCard()
   self:CheckHandCardUse()
-  do return end
-  return CardDataUtils.GetHandCardCanUse, self
+  return CardDataUtils.GetHandCardCanUse()
 end
 
 function BattleCardMgrClient:InitAllCards(cardDataList)
@@ -530,6 +523,10 @@ end
 
 function BattleCardMgrClient:UseCard(cardUid)
   local card = bg.battleRender.cardMgr:GetCardByUid(cardUid)
+  if not card then
+    Logger.Warn("BattleCardMgrClient:UseCard 找不到卡牌 uid=%s replay=%s", tostring(cardUid), tostring(bg.isReplay))
+    return
+  end
   bg.battlePanel:OnUseCard(card.uid, card.deck)
   local pvpOppositePanel = UIManager.Instance:GetWindow(Urls.PvPBattleOppsiteMainPanel)
   if pvpOppositePanel then

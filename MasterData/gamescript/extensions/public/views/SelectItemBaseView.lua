@@ -41,8 +41,7 @@ function SelectItemBaseView:InitShowListView()
     end
     return #self.showList
   end, function(view, index)
-    do return self._ShowItemCellAtIndex, self, view end
-    return self._ShowItemCellAtIndex, self, view, index
+    return self:_ShowItemCellAtIndex(view, index)
   end)
 end
 

@@ -156,8 +156,7 @@ end
 function M.can_show_user_center(vendor_name)
   local vendor = EV.get(vendor_name)
   if vendor and vendor.can_show_user_center then
-    do return end
-    return vendor.can_show_user_center
+    return vendor.can_show_user_center()
   end
   return true
 end

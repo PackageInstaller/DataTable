@@ -67,8 +67,7 @@ function ResonanceDetailComp:BindText_LockTip()
     local tips = LT.Textf("ResonanceUnlockTips", desc)
     self.binder:SetText(self.ui.Text_LockTip, tips)
   end, function()
-    do return ResonanceDataUtils.IsResonanceUnLocked end
-    return ResonanceDataUtils.IsResonanceUnLocked, self.selectResonanceID
+    return ResonanceDataUtils.IsResonanceUnLocked(self.selectResonanceID)
   end)
 end
 
@@ -89,11 +88,9 @@ function ResonanceDetailComp:BindResonanceUpgradeButtonState()
   self.binder:BindZ1Button(self.ui.UI_Common_Btn_Level1, function()
     self:TryUpdateResoanace()
   end, function()
-    do return self.resonanceModel.CheckResonanceUpgradeButtonState, self.resonanceModel end
-    return self.resonanceModel.CheckResonanceUpgradeButtonState, self.resonanceModel, self.selectResonanceID
+    return self.resonanceModel:CheckResonanceUpgradeButtonState(self.selectResonanceID)
   end, function()
-    do return self.resonanceModel.GetResonanceUpgradeButtonStateText, self.resonanceModel end
-    return self.resonanceModel.GetResonanceUpgradeButtonStateText, self.resonanceModel, self.selectResonanceID
+    return self.resonanceModel:GetResonanceUpgradeButtonStateText(self.selectResonanceID)
   end)
 end
 
@@ -147,8 +144,7 @@ function ResonanceDetailComp:BindResonanceUpgradeCost()
   self.binder:BindToRaw(function(_, _, _)
     self:UpdateItemCost()
   end, function()
-    do return ResonanceDataUtils.GetResonanceLevel end
-    return ResonanceDataUtils.GetResonanceLevel, self.selectResonanceID
+    return ResonanceDataUtils.GetResonanceLevel(self.selectResonanceID)
   end)
 end
 
@@ -200,12 +196,10 @@ function ResonanceDetailComp:BindResonanceEfectsView()
     uiNode:SetActive(true)
     local textIntroduce = CS.Framework.GameObjectUtil.FindChildByPath(uiNode, "Text_Introduce")
     self.binder:BindToText(textIntroduce, function()
-      do return self.resonanceModel.GetResonanceLevelDesc, self.resonanceModel, self.selectResonanceID end
-      return self.resonanceModel.GetResonanceLevelDesc, self.resonanceModel, self.selectResonanceID, index
+      return self.resonanceModel:GetResonanceLevelDesc(self.selectResonanceID, index)
     end)
     self.binder:BindToTextColorOld(textIntroduce, function()
-      do return self.resonanceModel.GetResonanceLevelDescColor, self.resonanceModel, self.selectResonanceID end
-      return self.resonanceModel.GetResonanceLevelDescColor, self.resonanceModel, self.selectResonanceID, index
+      return self.resonanceModel:GetResonanceLevelDescColor(self.selectResonanceID, index)
     end)
     table.insert(effectGos, uiNode)
   end
@@ -229,12 +223,10 @@ end
 function ResonanceDetailComp:BindResonanceItemComp()
   self.binder:BindUIBehavior(self.ui.UI_Chaper_Item_Level_Vibes, self.resonanceModel, DT.Resonance[self.selectResonanceID], false, self.view)
   self.binder:BindToText(self.ui.Text_Name, function()
-    do return self.resonanceModel.GetResonanceName, self.resonanceModel end
-    return self.resonanceModel.GetResonanceName, self.resonanceModel, self.selectResonanceID
+    return self.resonanceModel:GetResonanceName(self.selectResonanceID)
   end)
   self.binder:BindToText(self.ui.Text_Level, function()
-    do return self.resonanceModel.GetResonanceLevelProgress, self.resonanceModel end
-    return self.resonanceModel.GetResonanceLevelProgress, self.resonanceModel, self.selectResonanceID
+    return self.resonanceModel:GetResonanceLevelProgress(self.selectResonanceID)
   end)
 end
 
@@ -244,12 +236,10 @@ function ResonanceDetailComp:BindResonanceDefaultDesc()
     local belongGroup = ResonanceDataUtils.GetResonanceBelongGroup(self.selectResonanceID)
     local groupConstData = DT.GetOriginalConstant(belongGroup)
     if not groupConstData then
-      do return LT.Text end
-      return LT.Text, showVal, nil
+      return LT.Text(showVal)
     end
     local languageKey = groupConstData[5]
-    do return LT.Text end
-    return LT.Text, languageKey
+    return LT.Text(languageKey)
   end, nil, nil, true)
 end
 
@@ -259,12 +249,10 @@ function ResonanceDetailComp:BindResonanceDesc()
     local belongGroup = ResonanceDataUtils.GetResonanceBelongGroup(self.selectResonanceID)
     local groupConstData = DT.GetOriginalConstant(belongGroup)
     if not groupConstData then
-      do return LT.Text end
-      return LT.Text, showVal, nil
+      return LT.Text(showVal)
     end
     local languageKey = groupConstData[5]
-    do return LT.Text end
-    return LT.Text, languageKey
+    return LT.Text(languageKey)
   end, nil, nil, true)
 end
 
@@ -273,8 +261,7 @@ function ResonanceDetailComp:BindResonanceStory()
     return not string.isempty(self.resonanceModel:GetResonanceStory(self.selectResonanceID))
   end)
   self.binder:BindToText(self.ui.Tex_Story, function()
-    do return self.resonanceModel.GetResonanceStory, self.resonanceModel end
-    return self.resonanceModel.GetResonanceStory, self.resonanceModel, self.selectResonanceID
+    return self.resonanceModel:GetResonanceStory(self.selectResonanceID)
   end)
   self.binder:BindTimer(0.05, 0, nil, function()
     local stroyHeight = StrUtils.SetPreferredHeight(self.ui.Tex_Story)

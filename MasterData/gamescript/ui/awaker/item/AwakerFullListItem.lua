@@ -15,8 +15,7 @@ function AwakerFullListItem:OnBind(binder)
     return self.model.selectAwakerId ~= self.awakerData.tid
   end)
   binder:BindToImage(self.ui.Image_Awaker, function()
-    do return AwakerDataUtils.GetAwakerBust end
-    return AwakerDataUtils.GetAwakerBust, self.awakerData.tid
+    return AwakerDataUtils.GetAwakerBust(self.awakerData.tid)
   end)
   binder:BindToText(self.ui.Text_Level, function()
     local sortType = self.model.sortType
@@ -29,8 +28,7 @@ function AwakerFullListItem:OnBind(binder)
   end)
   binder:BindToVisible(self.ui.Image_Collect, function()
     local awakerTid = self.awakerData.tid
-    do return AwakerDataUtils.GetAwakerCollectStateByTid end
-    return AwakerDataUtils.GetAwakerCollectStateByTid, awakerTid
+    return AwakerDataUtils.GetAwakerCollectStateByTid(awakerTid)
   end)
   binder:BindToVisible(self.ui.Text_Level, function()
     local awakerTid = self.awakerData.tid
@@ -40,8 +38,7 @@ function AwakerFullListItem:OnBind(binder)
     return true
   end)
   binder:BindToImage(self.ui.Image_D_Quality_Color, function()
-    do return AwakerDataUtils.GetAwakerQualityColor end
-    return AwakerDataUtils.GetAwakerQualityColor, self.awakerData.tid
+    return AwakerDataUtils.GetAwakerQualityColor(self.awakerData.tid)
   end)
   binder:BindToImage(self.ui.Image_Career_Icon, function()
     local awakerTid = self.awakerData.tid
@@ -90,8 +87,7 @@ function AwakerFullListItem:_BindAwakerFavor(binder)
   end
   local awakerTid = self.awakerData.tid
   binder:BindToVisible(self.ui.Image_AwakerFavor, function()
-    do return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerTid end
-    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerTid, self.awakerData
+    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, self.awakerData, false)
   end)
 end
 
@@ -111,8 +107,7 @@ function AwakerFullListItem:_BindPotencyShow(binder)
   end)
   binder:BindToVisible(self.ui.UI_Common_Item_Potency, function()
     local awakerTid = self.awakerData.tid
-    do return self.model.HasOwnedAwaker, self.model end
-    return self.model.HasOwnedAwaker, self.model, awakerTid
+    return self.model:HasOwnedAwaker(awakerTid)
   end)
 end
 

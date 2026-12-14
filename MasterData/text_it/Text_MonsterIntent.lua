@@ -138,7 +138,7 @@ local Text_MonsterIntent = readonly({
   ["MonsterIntent_怪物意图重攻击_TipId"] = {
     Text = "Infligge {s1} DAN agli alleati."
   },
-  ["MonsterIntent_怪物意图防御_Name"] = {Text = "Difesa"},
+  ["MonsterIntent_怪物意图防御_Name"] = {Text = "DIF"},
   ["MonsterIntent_怪物意图防御_TipId"] = {
     Text = "Il nemico otterrà Scudo del Personaggio."
   },

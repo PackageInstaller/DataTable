@@ -86,8 +86,7 @@ function ActivityRaidUtils.GetWorldProgressCountByRows(rows)
 end
 
 function ActivityRaidUtils.ResolveWorldProgressCount(activityConfig)
-  do return ActivityRaidUtils.GetWorldProgressCountByRows, ActivityRaidUtils.ResolveWorldMilestoneRows(activityConfig) end
-  return ActivityRaidUtils.GetWorldProgressCountByRows, ActivityRaidUtils.ResolveWorldMilestoneRows(activityConfig)
+  return ActivityRaidUtils.GetWorldProgressCountByRows(ActivityRaidUtils.ResolveWorldMilestoneRows(activityConfig))
 end
 
 function ActivityRaidUtils.GetStageGroupKillTotal(activityTid, activityConfig)
@@ -111,8 +110,7 @@ function ActivityRaidUtils.ResolveWorldKillDisplayCount(activityTid, activityCon
   if nil ~= stageTotal then
     return stageTotal
   end
-  do return ActivityRaidUtils.ResolveWorldProgressCount end
-  return ActivityRaidUtils.ResolveWorldProgressCount, activityConfig
+  return ActivityRaidUtils.ResolveWorldProgressCount(activityConfig)
 end
 
 function ActivityRaidUtils.GetWorldProgressCap(rows)
@@ -166,8 +164,7 @@ function ActivityRaidUtils.GetWorldProgressRawKey(activityTid, activityConfig)
       table.insert(parts, "0")
     end
   end
-  do return table.concat, parts end
-  return table.concat, parts, "_", ipairs(rows or {})
+  return table.concat(parts, "_")
 end
 
 function ActivityRaidUtils.FormatWorldCount(count)
@@ -175,8 +172,7 @@ function ActivityRaidUtils.FormatWorldCount(count)
   if numberCount >= 100000 then
     return tostring(numberCount // 1000) .. "K"
   end
-  do return tostring, bc.NumberToK(numberCount) end
-  return tostring, bc.NumberToK(numberCount)
+  return tostring(bc.NumberToK(numberCount))
 end
 
 function ActivityRaidUtils.GetWorldTargetEndDays(activityConfig)
@@ -190,14 +186,11 @@ function ActivityRaidUtils.GetActivityTimeText(activityData, activityConfig)
     local now = TimeUtils.GetFixedTimestamp(TimeUtils.GetServerTime())
     local endTimeCountdown = endTime - now
     if endTimeCountdown >= 0 then
-      do return TimeUtils.ActivityCountDownFormat end
-      return TimeUtils.ActivityCountDownFormat, endTimeCountdown
+      return TimeUtils.ActivityCountDownFormat(endTimeCountdown)
     end
-    do return LT.Text end
-    return LT.Text, "ActivityTimeExpired"
+    return LT.Text("ActivityTimeExpired")
   end
-  do return LT.Textf, "TwoAndAHalfAnniversaryRAIDActiviityEndTime", ActivityRaidUtils.GetWorldTargetEndDays(activityConfig) end
-  return LT.Textf, "TwoAndAHalfAnniversaryRAIDActiviityEndTime", ActivityRaidUtils.GetWorldTargetEndDays(activityConfig)
+  return LT.Textf("TwoAndAHalfAnniversaryRAIDActiviityEndTime", ActivityRaidUtils.GetWorldTargetEndDays(activityConfig))
 end
 
 function ActivityRaidUtils.ReadWorldBossKillCountFromTable(source, stageGroupId)

@@ -1,8 +1,7 @@
 local UICompPvpDraftTeamItemWeapon, Super = NewViewComponent("UICompPvpDraftTeamItemWeapon", UICompPvpDraftTeamItemBase)
 
 function UICompPvpDraftTeamItemWeapon:_GetCollectImage()
-  do return PVPCollectionDataUtils.GetWeaponCollectionPortrait end
-  return PVPCollectionDataUtils.GetWeaponCollectionPortrait, self._collectionTid
+  return PVPCollectionDataUtils.GetWeaponCollectionPortrait(self._collectionTid)
 end
 
 function UICompPvpDraftTeamItemWeapon:_RefreshQualityBg()

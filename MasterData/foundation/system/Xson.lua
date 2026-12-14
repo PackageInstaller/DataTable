@@ -72,8 +72,7 @@ function M.get_value_from_string(arg)
     if 2 == size then
       return ""
     end
-    do return string.sub, arg, 2 end
-    return string.sub, arg, 2, size - 1, arg:sub(1, #arg - 1)
+    return string.sub(arg, 2, size - 1)
   end
 end
 
@@ -157,8 +156,7 @@ function M.loads(s, split_str)
     s = s:replace(split_str, ",")
   end
   print("Loads", s)
-  do return M.get_arg, s end
-  return M.get_arg, s, split_str, ","
+  return M.get_arg(s, split_str)
 end
 
 function M.load_list(s)

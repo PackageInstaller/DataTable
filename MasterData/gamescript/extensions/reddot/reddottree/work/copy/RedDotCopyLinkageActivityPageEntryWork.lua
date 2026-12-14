@@ -14,8 +14,7 @@ function RedDotCopyLinkageActivityPageEntryWork:Execute()
   if not unlocked then
     return false
   end
-  do return Super.Execute end
-  return Super.Execute, self
+  return Super.Execute(self)
 end
 
 return RedDotCopyLinkageActivityPageEntryWork

@@ -69,7 +69,7 @@ function CompPublicAwakerListItem:_InitAwakerFavorBorder()
     self.ui.Image_AwakerFavor:SetActive(false)
     return
   end
-  local showFavor = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(self.awakerData.tid, self.awakerData)
+  local showFavor = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(self.awakerData.tid, self.awakerData, false)
   self.ui.Image_AwakerFavor:SetActive(showFavor)
 end
 
@@ -88,16 +88,14 @@ end
 
 function CompPublicAwakerListItem:_GetImage()
   if self.awakerData then
-    do return AwakerDataUtils.GetAwakerBust end
-    return AwakerDataUtils.GetAwakerBust, self.awakerData.tid
+    return AwakerDataUtils.GetAwakerBust(self.awakerData.tid)
   end
   return DT.Item[self.itemTid].Icon
 end
 
 function CompPublicAwakerListItem:_GetQualityColor()
   if self.awakerData then
-    do return AwakerDataUtils.GetAwakerQualityColor end
-    return AwakerDataUtils.GetAwakerQualityColor, self.awakerData.tid, nil
+    return AwakerDataUtils.GetAwakerQualityColor(self.awakerData.tid)
   end
   local itemCfg = DT.Item[self.itemTid]
   return DT.ItemQuality[itemCfg.Quality].ItemQualityColor
@@ -105,19 +103,16 @@ end
 
 function CompPublicAwakerListItem:_GetLevelText()
   if self.showTextFunc then
-    do return end
-    return self.showTextFunc, nil, nil
+    return self.showTextFunc()
   end
-  do return AwakerDataUtils.GetSortTypeTagContent, CommonDefine.AwakerSortType.Level end
-  return AwakerDataUtils.GetSortTypeTagContent, CommonDefine.AwakerSortType.Level, self.awakerData
+  return AwakerDataUtils.GetSortTypeTagContent(CommonDefine.AwakerSortType.Level, self.awakerData)
 end
 
 function CompPublicAwakerListItem:_GetCareerIcon()
   if self.awakerData then
     local awakerTid = self.awakerData.tid
     local awakerConfig = AwakerDataUtils.GetAwakerConfig(awakerTid)
-    do return AwakerDataUtils.GetSchoolIcon end
-    return AwakerDataUtils.GetSchoolIcon, awakerConfig.School
+    return AwakerDataUtils.GetSchoolIcon(awakerConfig.School)
   end
   return ""
 end

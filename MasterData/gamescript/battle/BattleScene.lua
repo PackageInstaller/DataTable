@@ -173,6 +173,16 @@ function BattleScene:OnStartBattle()
   end
 end
 
+function BattleScene:CreateAllRoleStatusUI()
+  for _, role in pairs(self.roleList or {}) do
+    local roleDataModel = bg.battleDataCenter:GetRoleDataModel(role.uid)
+    if not roleDataModel or roleDataModel:GetHp() > 0 then
+      role:InitPlayerAwaker()
+      role:CreateRoleUINode()
+    end
+  end
+end
+
 function BattleScene:ResetAllSlashProgressBeforeBattle()
   local sceneRootNode = CS.UnityEngine.GameObject.Find("SceneRoot")
   if not sceneRootNode then
@@ -243,6 +253,9 @@ end
 
 function BattleScene:OnBattleRecover()
   self.binder:SetCanvasGroup(self.uiLayer, 1)
+  if bg.isPVP then
+    return
+  end
   BattlePerformanceUtil.ShowBlackScreenGo()
   bg.SetIsDelayHideBlack(true)
 end
@@ -329,8 +342,7 @@ end
 
 function BattleScene:GetSfxAttachmentPointByName(name, camp)
   if "Ace" == name then
-    do return self.GetSfxAttachmentPoint, self end
-    return self.GetSfxAttachmentPoint, self, camp
+    return self:GetSfxAttachmentPoint(camp)
   elseif "Sfx" == name then
     if camp == bc.BattleCamp.Camp1 then
       return self.camp1SfxPoint
@@ -395,7 +407,9 @@ function BattleScene:UpdateAwakerPositionShift()
   for _, v in pairs(self.roleList) do
     local awakerNum = camNums[v.camp] or 1
     for _, v1 in pairs(v.awakerList or {}) do
-      v1.spineComp:SetPosition(awakerNum - 1)
+      if v1.spineComp then
+        v1.spineComp:SetPosition(awakerNum - 1)
+      end
     end
   end
 end
@@ -408,6 +422,9 @@ function BattleScene:SetCurTimelinePlayer(awakerClinet)
 end
 
 function BattleScene:OnCSSendEvent(eventName, eventValue)
+  if not bg.battleScene then
+    return
+  end
   if "BattleHideFriend" == eventName then
     local isHide = 1 == eventValue
     local curPlayerCamp = self:GetCurTimeLinePlayerCamp()
@@ -472,10 +489,13 @@ function BattleScene:GetCurTimeLinePlayerCamp()
 end
 
 function BattleScene:BattleHideCamp(isHide, compareCall)
+  if not bg.battleScene or not self.roleList then
+    return
+  end
   local bVisible = not isHide
   for _, role in ipairs(self.roleList) do
     local compareResult = compareCall(role)
-    for _, awaker in ipairs(role.awakerList) do
+    for _, awaker in ipairs(role.awakerList or {}) do
       local isMatch = awaker ~= self.curTimelinePlayer and compareResult
       if isMatch then
         awaker:SetActive(bVisible)
@@ -549,8 +569,7 @@ function BattleScene:GetPlayerAwakerList()
   if not playerRole then
     return {}
   end
-  do return playerRole.GetAwakerList end
-  return playerRole.GetAwakerList, playerRole
+  return playerRole:GetAwakerList()
 end
 
 function BattleScene:GetRole(uidOrAwakerUid)
@@ -945,8 +964,7 @@ function BattleScene:SetDeafultTarget(roleUid, targetUid)
 end
 
 function BattleScene:GetDefaultTarget(roleUid)
-  do return self.GetRoleByUid, self end
-  return self.GetRoleByUid, self, self.defaultTargetUid[roleUid]
+  return self:GetRoleByUid(self.defaultTargetUid[roleUid])
 end
 
 function BattleScene:IsPlayingSuperDimensionTimeline()
@@ -981,8 +999,7 @@ function BattleScene:PlayBattleBGM()
       AudioManager.Instance:PostSoundEvent(event)
     end
   else
-    Logger.ReportApusInfo("AUDIO_LOG_EVENT {battleConfigID}", self.battleCfg.ID)
-    Logger.Warn("战斗BGM不存在")
+    BattleAudioDictCfgUtils.PlayRandomBattleSceneMusic(self.battleCfg)
   end
   if self.battleSceneCfg and self.battleSceneCfg.EnterAudioEvent then
     Logger.Info("BattleScene:PlayBattleSceneBGM()")
@@ -1028,13 +1045,14 @@ function BattleScene:IsApplyDepthFogEnable()
 end
 
 function BattleScene:EnterDimensionScene(scenePath)
-  do return self.battleSceneMgr.EnterDimensionScene, self.battleSceneMgr end
-  return self.battleSceneMgr.EnterDimensionScene, self.battleSceneMgr, scenePath
+  if not self.battleSceneMgr then
+    return
+  end
+  return self.battleSceneMgr:EnterDimensionScene(scenePath)
 end
 
 function BattleScene:ChangeBattleScene(scenePath, timelineUrl)
-  do return self.battleSceneMgr.ChangeBattleScene, self.battleSceneMgr, scenePath end
-  return self.battleSceneMgr.ChangeBattleScene, self.battleSceneMgr, scenePath, timelineUrl
+  return self.battleSceneMgr:ChangeBattleScene(scenePath, timelineUrl)
 end
 
 function BattleScene:ShowScene(showed, isSuperDimension)

@@ -350,13 +350,11 @@ function BattleRobotMgrServer:__TakeOneMove(camp, playerId)
   end
   local waitingCommand, yieldData = self.battleEngine.effectMgr:GetEffectOrderInterrupted()
   if waitingCommand then
-    do return self.WaitingCommand, self, waitingCommand, yieldData end
-    return self.WaitingCommand, self, waitingCommand, yieldData, camp
+    return self:WaitingCommand(waitingCommand, yieldData, camp)
   end
   local ret = self:UseSkill(camp, playerId)
   if not ret then
-    do return self.EndBout, self end
-    return self.EndBout, self, playerId, camp
+    return self:EndBout(playerId)
   end
 end
 

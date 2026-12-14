@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Setup = readonly({
   Setup_117381_SetupTitle = {
-    Text = "(번역자용) 텍스트 키 토글"
+    Text = "텍스트 키 토글"
   },
   Setup_132685_SetupDesc = {
     Text = "현재 언어에서 어떤 스토리가 수동 번역되었는지 확인할 수 있습니다."
@@ -14,11 +14,29 @@ local Text_Setup = readonly({
   Setup_134015_SetupTitle = {
     Text = "로그인 배경 애니메이션 변경"
   },
-  Setup_148459_SetupDesc = {
-    Text = "동조율이 20레벨에 도달하면, 해당 각성체는 「조사」 또는 「위상 대전」 전투에서 특별한 카드 외관을 표시합니다."
+  Setup_150843_SetupTitle = {
+    Text = "기본 마우스 포인터"
   },
-  Setup_148459_SetupTitle = {
-    Text = "「광채」 효과"
+  Setup_152418_SetupTitle = {
+    Text = "「융재 금지 구역」 미도전"
+  },
+  Setup_152419_SetupTitle = {
+    Text = "「학원의 선물」 이벤트 업데이트"
+  },
+  Setup_152420_SetupTitle = {
+    Text = "「위상 대전-사전 선택 모드」 시즌 임무 미완료"
+  },
+  Setup_152421_SetupTitle = {
+    Text = "「환몽심잠」 시즌 임무 미완료"
+  },
+  Setup_152422_SetupTitle = {
+    Text = "「질주하는 즐거움 특급 열차」 시즌 임무 미완료"
+  },
+  Setup_152423_SetupTitle = {
+    Text = "「위상 대전-순차 선택 모드」 시즌 임무 미완료"
+  },
+  Setup_152424_SetupTitle = {
+    Text = "교환 상점 매월 갱신"
   },
   Setup_18433_SetupTitle = {
     Text = "게임 텍스트"
@@ -55,7 +73,7 @@ local Text_Setup = readonly({
     Text = "파견 완료"
   },
   Setup_18458_SetupTitle = {
-    Text = "실타래시간 라이팅"
+    Text = "실시간 라이팅"
   },
   Setup_18459_SetupTitle = {Text = "효과음"},
   Setup_18460_SetupTitle = {
@@ -72,7 +90,7 @@ local Text_Setup = readonly({
     Text = "특수 효과 품질"
   },
   Setup_18469_SetupDesc = {
-    Text = "30프레임은 부하가 적고, 60프레임은 더 부드럽습니다."
+    Text = "30 프레임은 부하가 적고, 60 프레임은 움직임이 더 부드럽습니다."
   },
   Setup_18469_SetupTitle = {
     Text = "목표 프레임 속도"
@@ -106,7 +124,7 @@ local Text_Setup = readonly({
     Text = "카드 3 선택"
   },
   Setup_54677_SetupTitle = {
-    Text = "은열쇠 발동"
+    Text = "열쇠 지령 발동"
   },
   Setup_54678_SetupTitle = {
     Text = "카드 6 선택"

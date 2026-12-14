@@ -123,8 +123,7 @@ function HexAStarPathfinder.FindPath(startX, startY, endX, endY, isWalkableFunc,
       break
     end
     if current.x == endX and current.y == endY then
-      do return reconstructPath, cameFrom, startX, startY, endX end
-      return reconstructPath, cameFrom, startX, startY, endX, endY, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      return reconstructPath(cameFrom, startX, startY, endX, endY)
     end
     closedSet[current.key] = true
     local currentNeighborOffsets = HexAStarPathfinder.GetNeighborOffsets(current.y)

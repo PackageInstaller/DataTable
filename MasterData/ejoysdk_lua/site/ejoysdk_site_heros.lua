@@ -15,8 +15,7 @@ local function get_complete_bag_url(snapshot_id)
   end
   local site_params = SC.get_config_from_cc_h5res(biz_type)
   if site_params and site_params.url then
-    do return string.format, "%s#/handbook?snapshot_id=%s", site_params.url end
-    return string.format, "%s#/handbook?snapshot_id=%s", site_params.url, snapshot_id
+    return string.format("%s#/handbook?snapshot_id=%s", site_params.url, snapshot_id)
   else
     E.LOG.d(TAG, "get complete bag url failed, could not find site config")
     return nil, CONSTANCES.SITE.CODE_SITE_CONFIG_NOT_EXIST, "could not find site config"
@@ -28,8 +27,7 @@ local function get_target_url_with_snapshot_id(snapshot_id)
     E.LOG.d(TAG, "get target url failed, snapshot_id is empty")
     return
   end
-  do return string.format, "/handbook?snapshot_id=%s" end
-  return string.format, "/handbook?snapshot_id=%s", snapshot_id
+  return string.format("/handbook?snapshot_id=%s", snapshot_id)
 end
 
 function M.get_heros_sharing_content(player_ids, selectors, cb)

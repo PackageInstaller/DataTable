@@ -22,8 +22,7 @@ local function createWorldStageDisplayModelViews(_)
   function views:GetName()
     local config = self:GetConfig()
     if config then
-      do return LT.Text end
-      return LT.Text, config.Name
+      return LT.Text(config.Name)
     end
     return ""
   end
@@ -63,8 +62,7 @@ local function createWorldStageDisplayModelViews(_)
   function views:GetSpecialDesc()
     local config = self:GetConfig()
     if config then
-      do return LT.Text end
-      return LT.Text, config.StoryDesc or ""
+      return LT.Text(config.StoryDesc or "")
     end
     return ""
   end

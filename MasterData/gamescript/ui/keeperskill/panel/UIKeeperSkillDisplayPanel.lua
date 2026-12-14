@@ -15,12 +15,10 @@ function UIKeeperSkillDisplayPanel:OnBind(binder)
     self:Close()
   end))
   binder:BindToText(self.ui.Text_NowName, function()
-    do return KeeperSkillUtils.GetSkillName end
-    return KeeperSkillUtils.GetSkillName, self.selectedSkillId.value
+    return KeeperSkillUtils.GetSkillName(self.selectedSkillId.value)
   end)
   binder:BindToImage(self.ui.Image_Crystal, function()
-    do return KeeperSkillUtils.GetDisplayImage end
-    return KeeperSkillUtils.GetDisplayImage, self.selectedSkillId.value
+    return KeeperSkillUtils.GetDisplayImage(self.selectedSkillId.value)
   end)
   self.binder:BindButtonClick(self.ui.Btn_Cancel, System.fn(self, self.Close))
   binder:SetActive(self.ui.UI_Common_Btn_Use, false)
@@ -30,11 +28,9 @@ function UIKeeperSkillDisplayPanel:OnBind(binder)
     end
     return #self.skillList
   end, function(view, index)
-    do return self.KeeperSkillCellAtIndex, self, view end
-    return self.KeeperSkillCellAtIndex, self, view, index
+    return self:KeeperSkillCellAtIndex(view, index)
   end, function(view, index)
-    do return self.KeeperSkillCellSize, self, view end
-    return self.KeeperSkillCellSize, self, view, index
+    return self:KeeperSkillCellSize(view, index)
   end)
   self.keeperSkillView:ReloadData()
   
@@ -72,8 +68,7 @@ function UIKeeperSkillDisplayPanel:GetSortedSkillList()
 end
 
 function UIKeeperSkillDisplayPanel:GetIsUnlocked(skillId)
-  do return KeeperSkillUtils.IsUnlocked end
-  return KeeperSkillUtils.IsUnlocked, skillId
+  return KeeperSkillUtils.IsUnlocked(skillId)
 end
 
 function UIKeeperSkillDisplayPanel:OnUnbind()

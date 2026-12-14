@@ -10,8 +10,7 @@ local M = {}
 local rpc_stats
 
 local function get_rpc_stats()
-  do return Common.get_stats end
-  return Common.get_stats, M.agg_group
+  return Common.get_stats(M.agg_group)
 end
 
 function M.init()

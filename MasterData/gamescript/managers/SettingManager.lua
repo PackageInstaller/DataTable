@@ -8,6 +8,13 @@ local serverUseSettingList = {
   SettingUniqueName.EnergyFull,
   SettingUniqueName.InfomationPush,
   SettingUniqueName.TaskFinish,
+  SettingUniqueName.ChangeShopUpdagte,
+  SettingUniqueName.RestrictedZoneSeasonExpire,
+  SettingUniqueName.PhantasmalDiveSeasonTaskExpire,
+  SettingUniqueName.AllPickSeasonTaskExpire,
+  SettingUniqueName.DraftPickSeasonTaskExpire,
+  SettingUniqueName.TrainSeasonTaskExpire,
+  SettingUniqueName.GiftsfromMythagUpdate,
   SettingUniqueName.ResBuildingFullPush,
   SettingUniqueName.AutoDecompositionOfRWeapon,
   SettingUniqueName.AutoDecompositionOfSRWeapon,
@@ -107,6 +114,13 @@ function SettingManager:_CreateFuncMap()
     [SettingUniqueName.TeamImbalanceConfirm] = SettingUniqueName.TeamImbalanceConfirm,
     [SettingUniqueName.CombatInsufficientConfirm] = SettingUniqueName.CombatInsufficientConfirm,
     [SettingUniqueName.EnergyFull] = SettingUniqueName.EnergyFull,
+    [SettingUniqueName.ChangeShopUpdagte] = SettingUniqueName.ChangeShopUpdagte,
+    [SettingUniqueName.RestrictedZoneSeasonExpire] = SettingUniqueName.RestrictedZoneSeasonExpire,
+    [SettingUniqueName.PhantasmalDiveSeasonTaskExpire] = SettingUniqueName.PhantasmalDiveSeasonTaskExpire,
+    [SettingUniqueName.AllPickSeasonTaskExpire] = SettingUniqueName.AllPickSeasonTaskExpire,
+    [SettingUniqueName.DraftPickSeasonTaskExpire] = SettingUniqueName.DraftPickSeasonTaskExpire,
+    [SettingUniqueName.TrainSeasonTaskExpire] = SettingUniqueName.TrainSeasonTaskExpire,
+    [SettingUniqueName.GiftsfromMythagUpdate] = SettingUniqueName.GiftsfromMythagUpdate,
     [SettingUniqueName.AutoDecompositionOfRWeapon] = SettingUniqueName.AutoDecompositionOfRWeapon,
     [SettingUniqueName.AutoDecompositionOfSRWeapon] = SettingUniqueName.AutoDecompositionOfSRWeapon,
     [SettingUniqueName.AutoLockOfSRWeapon] = SettingUniqueName.AutoLockOfSRWeapon,
@@ -127,7 +141,8 @@ function SettingManager:_CreateFuncMap()
     [SettingUniqueName.ShotDownGame] = System.fn(self, self.ShowDownGame),
     [SettingUniqueName.Outline] = System.fn(self, self.SetOutline),
     [SettingUniqueName.TranslationProgress] = SettingUniqueName.TranslationProgress,
-    [SettingUniqueName.BindPhoneOrEmail] = System.fn(self, self.BindPhoneOrEmail)
+    [SettingUniqueName.BindPhoneOrEmail] = System.fn(self, self.BindPhoneOrEmail),
+    [SettingUniqueName.MouseCustomization] = System.fn(self, self.SetMouseCustomization)
   }
   self.confirmFuncMap = {
     [SettingUniqueName.LanguageWord] = System.fn(self, self.SetTextLanguageConfirm)
@@ -152,6 +167,7 @@ end
 
 function SettingManager:BindShortCut()
   ShortCutKeyManager.Instance:RegisterExtraDealFunc(System.fn(self, self.OnShortCut))
+  ShortCutKeyManager.Instance:MarkWatchKeysDirty()
 end
 
 function SettingManager:ClickRedemptionCode(_, _, _)
@@ -220,9 +236,13 @@ function SettingManager:SetTextLanguage(langCode, ignoreSave)
 end
 
 function SettingManager:SetTextLanguageConfirm(langCode, callback)
+  if ApplicationUtils.is_editor_mode() then
+    self:SwitchTextLanguageRuntime(langCode, true, callback)
+    return
+  end
+  
   local function confirm()
     Main.DisableNextTick()
-    
     if callback then
       callback()
     end
@@ -231,6 +251,37 @@ function SettingManager:SetTextLanguageConfirm(langCode, callback)
   end
   
   Alert.Show(10641, nil, confirm)
+end
+
+function SettingManager:SwitchTextLanguageRuntime(langCode, persist, onConfirm)
+  if not ApplicationUtils.is_editor_mode() then
+    Logger.Warn("SwitchTextLanguageRuntime 仅 Editor 可用")
+    return false
+  end
+  if not langCode or "" == langCode then
+    Logger.Warn("SwitchTextLanguageRuntime langCode 为空")
+    return false
+  end
+  langCode = string.upper(tostring(langCode))
+  local tip = "【实验性】运行时切换语种：将尝试刷新已打开界面的文案与字体。" .. "带格式化参数的文案可能异常；若显示有问题，请关闭相关界面后重开。"
+  Alert.ShowStr(tip, function()
+  end, function()
+    if onConfirm then
+      onConfirm()
+    end
+    Logger.Info("运行时热切语种", langCode, "persist=", tostring(true == persist))
+    local ignoreSave = true ~= persist
+    self:SetTextLanguage(langCode, ignoreSave)
+    if LangManager and LangManager.Instance then
+      LangManager.Instance:ClearFontResMap()
+      LangManager.Instance:SetupGlobalFallbackFonts()
+    end
+    if LangTable and LangTable.RefreshRecordedTextsForCurrLang then
+      LangTable.RefreshRecordedTextsForCurrLang()
+    end
+    UIManager.Instance:RefreshOpenedPanelsLocalize()
+  end, "实验性功能")
+  return true
 end
 
 function SettingManager:InitServerUseSetting(svrData)
@@ -252,8 +303,7 @@ function SettingManager:GetServerUseSetting(tid)
 end
 
 function SettingManager:IsServerUseSetting(uniqueName)
-  do return table.contains, serverUseSettingList end
-  return table.contains, serverUseSettingList, uniqueName
+  return table.contains(serverUseSettingList, uniqueName)
 end
 
 function SettingManager:IsHardWareSetting(uName)
@@ -389,6 +439,19 @@ function SettingManager:SetBloom(_, newVal)
 end
 
 function SettingManager:SetOutline(_, newVal)
+end
+
+function SettingManager:SetMouseCustomization(_, newVal)
+  if not CursorManager.Instance then
+    Logger.Debug("[SettingManager] SetMouseCustomization: CursorManager.Instance is nil")
+    return
+  end
+  local isOpen = self:GetBoolSettingData(SettingUniqueName.MouseCustomization)
+  if isOpen then
+    CursorManager.Instance:ResetCursor()
+  else
+    CursorManager.Instance:SetDefaultCursor()
+  end
 end
 
 function SettingManager:SetDepthOfField(_, newVal)
@@ -598,8 +661,7 @@ function SettingManager:EnableRed(tid)
   local config = DT.Setup[tid]
   local func = self.SettingRedFuncMap[config.UniqueName]
   if func then
-    do return end
-    return func
+    return func()
   else
     return false
   end
@@ -644,8 +706,7 @@ function SettingManager:LoginPVModify()
 end
 
 function SettingManager:GetUNameCfg(uName)
-  do return SetupDataUtils.GetCfgByUniqueName end
-  return SetupDataUtils.GetCfgByUniqueName, uName
+  return SetupDataUtils.GetCfgByUniqueName(uName)
 end
 
 function SettingManager:GetBoolSettingData(settingUniqueName)
@@ -660,8 +721,7 @@ end
 
 function SettingManager:GetLanguageSetting()
   local lang = ClientDataUtils.GetSubTable(cd.ClientDataMainKey.Language)
-  do return table.next end
-  return table.next, lang
+  return table.next(lang)
 end
 
 function SettingManager:SetLanguageSetting(lang)
@@ -685,11 +745,9 @@ function SettingManager:GetUNameValue(uName)
     end
   end
   if self:IsShortCutSetting(uName) then
-    do return self.GetShortCutByUName, self end
-    return self.GetShortCutByUName, self, uName, cfg.ID
+    return self:GetShortCutByUName(uName)
   end
-  do return self.GetLocalSaveValue, self end
-  return self.GetLocalSaveValue, self, uName, cfg.ID
+  return self:GetLocalSaveValue(uName)
 end
 
 function SettingManager:GetLocalSaveValue(uName)
@@ -720,8 +778,7 @@ function SettingManager:SetSettingData(settingUniqueName, value)
     return
   end
   if self:IsHaveSettingRange(settingUniqueName) then
-    do return self.SaveRangeSetting, self, settingUniqueName end
-    return self.SaveRangeSetting, self, settingUniqueName, value, nil
+    return self:SaveRangeSetting(settingUniqueName, value)
   end
   if self:IsShortCutSetting(settingUniqueName) then
     local cfg = self:GetUNameCfg(settingUniqueName)
@@ -786,8 +843,7 @@ function SettingManager:GetRangeSetting(uName)
   if not lang then
     return
   end
-  do return table.next end
-  return table.next, lang
+  return table.next(lang)
 end
 
 function SettingManager:SaveRangeSetting(uName, value)
@@ -988,8 +1044,7 @@ end
 function SettingManager:GetShortCutByUName(uName)
   local setting = self:GetUNameCfg(uName)
   if setting and self:CheckSetupEnable(setting) then
-    do return self.GetShortCutByTid, self end
-    return self.GetShortCutByTid, self, setting.ID
+    return self:GetShortCutByTid(setting.ID)
   end
 end
 
@@ -1033,10 +1088,23 @@ end
 function SettingManager:GetShortCuts()
   local clientSaveData = ClientDataUtils.GetSubTable(cd.ClientDataMainKey.ShortCut)
   if clientSaveData then
-    do return table.reverseKV end
-    return table.reverseKV, clientSaveData, nil
+    return table.reverseKV(clientSaveData)
   end
   return MobileFileDataManager.Instance:GetCommFileValue(cd.ClientDataMainKey.ShortCut) or {}
+end
+
+function SettingManager:GetAllBoundShortcutStrs()
+  local result = {}
+  local shortCuts = self:GetShortCuts()
+  for tid, cfg in pairs(DT.Setup) do
+    if cfg.SetupTab == cd.SettingTab.Key and self:CheckSetupEnable(cfg) then
+      local shortCut = self:GetShortCutByTid(tid, shortCuts)
+      if shortCut and "" ~= shortCut then
+        result[#result + 1] = shortCut
+      end
+    end
+  end
+  return result
 end
 
 function SettingManager:SetNewShortCut(newShortCurKey, tid)
@@ -1146,12 +1214,10 @@ function SettingManager:IsTranslationProgressEnabled(params)
     return false
   end
   if params.stageGroupTid then
-    do return AvgTransProgressCfgUtils.IsStageGroupLocalized end
-    return AvgTransProgressCfgUtils.IsStageGroupLocalized, params.stageGroupTid, CommonDefine.SettingUniqueName.TranslationProgress
+    return AvgTransProgressCfgUtils.IsStageGroupLocalized(params.stageGroupTid)
   end
   if params.stageTid then
-    do return AvgTransProgressCfgUtils.IsStageLocalized end
-    return AvgTransProgressCfgUtils.IsStageLocalized, params.stageTid, CommonDefine.SettingUniqueName.TranslationProgress
+    return AvgTransProgressCfgUtils.IsStageLocalized(params.stageTid)
   end
   return false
 end

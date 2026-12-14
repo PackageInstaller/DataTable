@@ -3,7 +3,6 @@ local RectTransform = CS.UnityEngine.RectTransform
 local Mathf = CS.UnityEngine.Mathf
 local ScrollRect = CS.UnityEngine.UI.ScrollRect
 local DefaultShowLineCnt = 3
-local Wait2Clear = 1
 local AwakerTextVoiceCom, Super = System.NewComponent("AwakerTextVoiceCom")
 
 function AwakerTextVoiceCom:ctor(model, uiScrollView, ui_Text_Voice)
@@ -120,9 +119,6 @@ end
 
 function AwakerTextVoiceCom:VoiceDone()
   self.contentTmpComp.maxVisibleCharacters = self.curMaxCharCount
-  self.Wait2CloseTimer = self.binder:BindTimer(Wait2Clear, 0, nil, function()
-    self:ClearContent()
-  end)
 end
 
 return AwakerTextVoiceCom

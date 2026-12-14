@@ -69,8 +69,7 @@ function TrinketSortingModel:TryCalSortingParam(item)
   if params then
     return params
   end
-  do return self.CalSortingParam, self end
-  return self.CalSortingParam, self, item
+  return self:CalSortingParam(item)
 end
 
 function TrinketSortingModel:PushToCalSortingParam(item)

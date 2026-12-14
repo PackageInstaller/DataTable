@@ -45,7 +45,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "過獎了，小店只是公平交易而已，要是來了太多隻看不買的客人，我也是會頭疼的呢。"
   },
   PVPOpeningVoice_100016_AwakerVoiceContent = {
-    Text = "不懂的懼怕的奴隸嗎？很好，很有調教的趣味。"
+    Text = "不懂得懼怕的奴隸嗎？很好，很有調教的趣味。"
   },
   PVPOpeningVoice_100017_AwakerVoiceContent = {
     Text = "居然有神明要求信徒拋卻所有欲望，真是無趣的信仰啊。"
@@ -399,7 +399,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "化為……灰燼……"
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "鸚鵡螺號，全速前進！"
+    Text = "幻影號，全速前進！"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
     Text = "一次犯錯只需懲罰，兩次犯錯便是愚蠢，我討厭愚蠢的僕從。"
@@ -826,43 +826,43 @@ local Text_PVPOpeningVoice = readonly({
     Text = "……太有精神的孩子會讓妾身有些頭疼，呼，快點結束吧。"
   },
   PVPOpeningVoice_127006_AwakerVoiceContent = {
-    Text = "啊、妾身可暫時沒有再當母親的興趣呢。不過……想聽妾身講個睡前故事嗎？"
+    Text = "啊，妾身可暫時沒有再當母親的興趣呢。不過……想聽妾身講個睡前故事嗎？"
   },
   PVPOpeningVoice_127007_AwakerVoiceContent = {
-    Text = "如此殫精竭慮、真讓妾身好生心疼。"
+    Text = "如此殫精竭慮，真讓妾身好生心疼。"
   },
   PVPOpeningVoice_127009_AwakerVoiceContent = {
-    Text = "哎呀、嘴甜一些、表情再可憐一點、妾身會考慮送一把給你哦？"
+    Text = "哎呀，嘴甜一些，表情再可憐一點，妾身會考慮送一把給你哦？"
   },
   PVPOpeningVoice_127010_AwakerVoiceContent = {
-    Text = "嘻嘻、讓妾身看看、這裡有什麼樂子瞧？"
+    Text = "嘻嘻，讓妾身看看，這裡有什麼樂子瞧？"
   },
   PVPOpeningVoice_127011_AwakerVoiceContent = {
-    Text = "嗯、妾身倒要看看、您藏了什麼底牌。"
+    Text = "嗯，妾身倒要看看，您藏了什麼底牌。"
   },
   PVPOpeningVoice_127012_AwakerVoiceContent = {
-    Text = "呼~無趣、妾身要換一個蛐蛐籠了。"
+    Text = "呼~無趣，妾身要換一個蛐蛐籠了。"
   },
   PVPOpeningVoice_127013_AwakerVoiceContent = {
     Text = "哈啊！你就是那個什麼國來的人？漂亮的扇子……快將寶貝交出來！"
   },
   PVPOpeningVoice_127014_AwakerVoiceContent = {
-    Text = "我、我很乖的、請……請不要討厭艾繼絲……"
+    Text = "我、我很乖的，請……請不要討厭艾繼絲……"
   },
   PVPOpeningVoice_127015_AwakerVoiceContent = {
     Text = "嗯？這倒是未曾有過的興致……"
   },
   PVPOpeningVoice_127016_AwakerVoiceContent = {
-    Text = "這般唯唯諾諾的小可憐、倒是讓妾身感到幾分熟悉。"
+    Text = "這般唯唯諾諾的小可憐，倒是讓妾身感到幾分熟悉。"
   },
   PVPOpeningVoice_127017_AwakerVoiceContent = {
-    Text = "莉莉、喜歡母親。"
+    Text = "莉莉，喜歡母親。"
   },
   PVPOpeningVoice_131808_AwakerVoiceContent = {
-    Text = "蛛網、可怕！莫絲、躲起來……"
+    Text = "蛛網，可怕！莫絲，躲起來……"
   },
   PVPOpeningVoice_131809_AwakerVoiceContent = {
-    Text = "鸚鵡螺、諾締拉！喜歡！朋友"
+    Text = "鸚鵡螺，諾締拉！喜歡！朋友"
   },
   PVPOpeningVoice_131810_AwakerVoiceContent = {
     Text = "戈利亞！打架！玩"
@@ -877,16 +877,16 @@ local Text_PVPOpeningVoice = readonly({
     Text = "不對！不對"
   },
   PVPOpeningVoice_131814_AwakerVoiceContent = {
-    Text = "雖然我還是想不起來、但是、我也喜歡莫絲"
+    Text = "雖然我還是想不起來，但是，我也喜歡莫絲"
   },
   PVPOpeningVoice_131815_AwakerVoiceContent = {
     Text = "快點！快點"
   },
   PVPOpeningVoice_131816_AwakerVoiceContent = {
-    Text = "想打架？來吧、打個痛快"
+    Text = "想打架？來吧，打個痛快"
   },
   PVPOpeningVoice_131817_AwakerVoiceContent = {
-    Text = "好痛…莫絲、害怕…"
+    Text = "好痛…莫絲，害怕…"
   },
   PVPOpeningVoice_131818_AwakerVoiceContent = {
     Text = "鯨魚鯨魚！大浪來啦"
@@ -895,7 +895,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "莫絲！打架！打架"
   },
   PVPOpeningVoice_131820_AwakerVoiceContent = {
-    Text = "呵、又來了……笨蛋……"
+    Text = "呵，又來了……笨蛋……"
   },
   PVPOpeningVoice_135215_AwakerVoiceContent = {
     Text = "命運的帷幕已然拉開，是時候登場了。"
@@ -1094,6 +1094,72 @@ local Text_PVPOpeningVoice = readonly({
   },
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "誰是那塊容易下口的小點心呢……？"
+  },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "臨時文本預留給神王圖魯"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_154173_AwakerVoiceContent = {
+    Text = "臨時文本"
+  },
+  PVPOpeningVoice_154174_AwakerVoiceContent = {
+    Text = "臨時文本"
   },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "潛行的時候好像踩到了一根樹枝……"
@@ -1648,7 +1714,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "請見證，這真實之景——"
   },
   PVPOpeningVoice_99927_AwakerVoiceContent = {
-    Text = "請聽聽這首這夜鶯對玫瑰的情詩吧！"
+    Text = "請聽聽這隻夜鶯對玫瑰的情詩吧！"
   },
   PVPOpeningVoice_99928_AwakerVoiceContent = {
     Text = "明白，艾爾瓦教官！"

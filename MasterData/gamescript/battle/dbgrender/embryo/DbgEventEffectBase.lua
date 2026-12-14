@@ -73,22 +73,19 @@ end
 
 function DbgEventEffectBase:GetMainAsset(assetPath)
   if self.resources and self.resources[assetPath] then
-    do return self.resources[assetPath].GetMainAsset end
-    return self.resources[assetPath].GetMainAsset, self.resources[assetPath]
+    return self.resources[assetPath]:GetMainAsset()
   end
 end
 
 function DbgEventEffectBase:FetchGameObject(assetPath)
   if self.resources and self.resources[assetPath] then
-    do return self.resources[assetPath].FetchGameObject end
-    return self.resources[assetPath].FetchGameObject, self.resources[assetPath]
+    return self.resources[assetPath]:FetchGameObject()
   end
 end
 
 function DbgEventEffectBase:ReturnGameObject(assetPath, go)
   if self.resources and self.resources[assetPath] then
-    do return self.resources[assetPath].ReturnGameObject, self.resources[assetPath] end
-    return self.resources[assetPath].ReturnGameObject, self.resources[assetPath], go
+    return self.resources[assetPath]:ReturnGameObject(go)
   end
 end
 

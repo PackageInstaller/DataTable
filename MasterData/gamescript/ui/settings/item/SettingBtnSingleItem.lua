@@ -16,8 +16,7 @@ function SettingBtnSingleItem:OnBind(binder)
   end)
   binder:SetText(self.ui.Text_JumpName, LT.Text(DT.CommonID[model.range].Desc))
   binder:BindComponent(RedDotComponent(self.ui.Com_RedDot, CommonDefine.RedDotType.Dot, function()
-    do return SettingManager.Instance.EnableRed, SettingManager.Instance end
-    return SettingManager.Instance.EnableRed, SettingManager.Instance, model.tid
+    return SettingManager.Instance:EnableRed(model.tid)
   end))
 end
 

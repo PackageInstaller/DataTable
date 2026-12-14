@@ -27,8 +27,7 @@ function PopTipsManager:Awake(binder)
   self:Init()
   self.binder:BindTimer(5, -1, System.fn(self, self._CheckCachedRewardTimeout))
   self.binder:BindRawTable(function()
-    do return end
-    return UIPopTipsDataUtils.GetTipsShowQueue, nil
+    return UIPopTipsDataUtils.GetTipsShowQueue()
   end, function(_, nowVal, oldVal)
     if nowVal and not oldVal then
       self:PlayTipsAnim()
@@ -408,16 +407,19 @@ function PopTipsManager:ShowCommonReward(allDatas)
       end
       if not self:_CheckShowReward(data.tid, data.reason) then
       elseif self:_DisAllowShowItem(data, allDatas, allReasonMap) then
-      elseif data.transData then
       else
-        if data.targetUid then
-          self:_AddRewardToList(list, data)
-        elseif data.changedNum > 0 and data.reason and _ShowTipsFromGainItemType[data.reason] and (data.reason ~= CommonDefine.ItemReason.Lottery or ItemDataUtils.GetItemType(data.tid) == CommonDefine.ItemType.Weapon) then
-          self:_AddRewardToList(list, data)
-        end
-        if data.reason and not _ShowTipsFromGainItemType[data.reason] and not _IsAwakerGainAnimReason(data.reason) and not isPrintedReason then
-          isPrintedReason = true
-          Logger.Warn("通用的奖励弹窗需要在_ShowTipsFromGainItemType中添加标题, 当前reason:" .. data.reason)
+        local itemType = ItemDataUtils.GetItemType(data.tid)
+        if data.transData or data.overflow and itemType == CommonDefine.ItemType.SkinItem then
+        else
+          if data.targetUid then
+            self:_AddRewardToList(list, data)
+          elseif data.changedNum > 0 and data.reason and _ShowTipsFromGainItemType[data.reason] and (data.reason ~= CommonDefine.ItemReason.Lottery or ItemDataUtils.GetItemType(data.tid) == CommonDefine.ItemType.Weapon) then
+            self:_AddRewardToList(list, data)
+          end
+          if data.reason and not _ShowTipsFromGainItemType[data.reason] and not _IsAwakerGainAnimReason(data.reason) and not isPrintedReason then
+            isPrintedReason = true
+            Logger.Warn("通用的奖励弹窗需要在_ShowTipsFromGainItemType中添加标题, 当前reason:" .. data.reason)
+          end
         end
       end
     end
@@ -625,25 +627,42 @@ function PopTipsManager:ShowSkinReward(datas)
     return
   end
   local isHaveSkin = false
-  local showSkinTidList = {}
+  local firstSkinTransData, summonSkinData
   for index, data in pairs(table.clone(datas)) do
     local itemCfg = ItemDataUtils.GetItemConfig(data.tid) or {}
     if itemCfg.Type == CommonDefine.ItemType.SkinItem and (data.changedNum or 0) > 0 then
       isHaveSkin = true
       datas[index] = nil
-      local summonSkinData = {
+      summonSkinData = {
         reason = data.reason,
-        skinTid = data.tid,
-        transData = data.transData
+        skinTid = data.tid
       }
-      SummonDataUtils.ShowGainItems(summonSkinData)
-      table.insert(showSkinTidList, data.tid)
+    end
+    if data.reason == cd.ItemReason.Turntable then
+      local transData = not data.transData and data.overflow and {
+        tid = data.tid,
+        num = data.changedNum,
+        reason = data.reason
+      }
+      if transData then
+        firstSkinTransData = transData
+      end
     end
   end
   if isHaveSkin then
+    local gainShowList = SummonDataUtils.GetSummonGainShowList()
+    for _, info in ipairs(gainShowList) do
+      if info.type == CommonDefine.SummonItemType.Skin and info.configId == summonSkinData.skinTid then
+        return true
+      end
+    end
+    if firstSkinTransData then
+      summonSkinData.transData = firstSkinTransData
+    end
+    SummonDataUtils.ShowGainItems(summonSkinData)
     local animData = {skipBeginAnim = false}
     UIAsyncLoadMgr.Instance:PrecreatePanel(Urls.SummonNewItemPanel)
-    UIManager.Instance:Reopen(Urls.SummonSkinResultNextPanel, showSkinTidList[1], function()
+    UIManager.Instance:Reopen(Urls.SummonSkinResultNextPanel, summonSkinData.skinTid, function()
       UIManager.Instance:Reopen(Urls.SummonNewItemPanel, nil, nil, nil, animData, function()
       end)
     end)
@@ -671,15 +690,20 @@ function PopTipsManager:_HandleAwakerWeaponRewardData(data)
     summonItemData.weaponTid = data.tid
   end
   summonItemData.reason = data.reason
-  summonItemData.transData = data.transData
+  summonItemData.transData = not data.transData and data.overflow and {
+    tid = data.tid,
+    num = data.changedNum,
+    reason = data.reason
+  }
   return true, summonItemData
 end
 
 function PopTipsManager:OnGetAwakerItem(data)
-  if data.transData then
+  local transData = data.transData or data.overflow
+  if transData then
     local transItems = {}
-    transItems.tid = data.transData.tid
-    transItems.num = data.transData.num
+    transItems.tid = transData.tid
+    transItems.num = transData.num
     data.transItems = transItems
   end
   SummonDataUtils.ShowGainItems(data)

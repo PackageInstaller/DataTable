@@ -34,8 +34,7 @@ function MapGuideManager:Awake(binder)
       end
     end
   end, function()
-    do return end
-    return GuideUtils.GetCurGuideCfg, nil
+    return GuideUtils.GetCurGuideCfg()
   end, true)
 end
 

@@ -17,8 +17,7 @@ function WorldStageSelectSingleCardPanel:OnBind(binder)
   self.ui.ScrollView_Card:SetActive(false)
   binder:BindEvent(EventMgr.Instance.CSSendEvent, System.fn(self, self.OnCSEvent))
   binder:BindToText(self.ui.Text_Desc, function()
-    do return LT.Text end
-    return LT.Text, self.extraProperties.title or LT.Text("ResonanceSelectCard"), "ResonanceSelectCard"
+    return LT.Text(self.extraProperties.title or LT.Text("ResonanceSelectCard"))
   end)
   if #self.cards.value < MaxCardCount then
     self.ui.Content.transform.anchoredPosition = CS.UnityEngine.Vector2(-170, 0)

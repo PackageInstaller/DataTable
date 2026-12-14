@@ -618,81 +618,6 @@ local Text_StageGroup = readonly({
   },
   StageGroup_146257_Name = {Text = "山宴"},
   StageGroup_146257_TypeText = {Text = "调查"},
-  StageGroup_146787_Desc = {
-    Text = "已过的世代，无人记念，将来的世代，后来的人也不记念。\n对逝去的执着犹如捕风，所以我恨恶生命。"
-  },
-  StageGroup_146787_Name = {Text = "五日谈"},
-  StageGroup_146787_TypeText = {
-    Text = "意识潜游"
-  },
-  StageGroup_146788_Name = {
-    Text = "临时文本"
-  },
-  StageGroup_146788_TypeText = {
-    Text = "临时文本"
-  },
-  StageGroup_146789_Name = {
-    Text = "临时文本"
-  },
-  StageGroup_146789_TypeText = {
-    Text = "临时文本"
-  },
-  StageGroup_146790_Name = {
-    Text = "临时文本"
-  },
-  StageGroup_146790_TypeText = {
-    Text = "临时文本"
-  },
-  StageGroup_146791_Name = {
-    Text = "临时文本"
-  },
-  StageGroup_146791_TypeText = {
-    Text = "临时文本"
-  },
-  StageGroup_146792_Desc = {
-    Text = "已过的世代，无人记念，将来的世代，后来的人也不记念。\n对逝去的执着犹如捕风，所以我恨恶生命。"
-  },
-  StageGroup_146792_Name = {Text = "五日谈"},
-  StageGroup_146792_TypeText = {
-    Text = "意识潜游"
-  },
-  StageGroup_146793_Name = {
-    Text = "临时文本"
-  },
-  StageGroup_146793_TypeText = {
-    Text = "临时文本"
-  },
-  StageGroup_146794_Name = {
-    Text = "临时文本"
-  },
-  StageGroup_146794_TypeText = {
-    Text = "临时文本"
-  },
-  StageGroup_146795_Desc = {
-    Text = "已过的世代，无人记念，将来的世代，后来的人也不记念。\n对逝去的执着犹如捕风，所以我恨恶生命。"
-  },
-  StageGroup_146795_Name = {Text = "五日谈"},
-  StageGroup_146795_TypeText = {
-    Text = "意识潜游"
-  },
-  StageGroup_146796_Name = {
-    Text = "临时文本"
-  },
-  StageGroup_146796_TypeText = {
-    Text = "临时文本"
-  },
-  StageGroup_146797_Name = {
-    Text = "临时文本"
-  },
-  StageGroup_146797_TypeText = {
-    Text = "临时文本"
-  },
-  StageGroup_146798_Name = {
-    Text = "临时文本"
-  },
-  StageGroup_146798_TypeText = {
-    Text = "临时文本"
-  },
   StageGroup_147362_Name = {
     Text = "临时文本"
   },
@@ -768,6 +693,178 @@ local Text_StageGroup = readonly({
   StageGroup_147780_TypeText = {
     Text = "疾驰的欢愉专列"
   },
+  StageGroup_148848_Name = {
+    Text = "危险席位"
+  },
+  StageGroup_148848_TypeText = {
+    Text = "追寻圣杯之旅"
+  },
+  StageGroup_148849_Name = {
+    Text = "向怨懑朝圣"
+  },
+  StageGroup_148849_TypeText = {
+    Text = "追寻圣杯之旅"
+  },
+  StageGroup_148850_Name = {
+    Text = "无形的骑士"
+  },
+  StageGroup_148850_TypeText = {
+    Text = "追寻圣杯之旅"
+  },
+  StageGroup_148851_Desc = {
+    Text = "已过的世代，无人记念，将来的世代，后来的人也不记念。\n对逝去的执着犹如捕风，所以我恨恶生命。"
+  },
+  StageGroup_148851_Name = {Text = "五日谈"},
+  StageGroup_148851_TypeText = {
+    Text = "意识潜游"
+  },
+  StageGroup_148852_Name = {
+    Text = "荒原尽头"
+  },
+  StageGroup_148852_TypeText = {
+    Text = "追寻圣杯之旅"
+  },
+  StageGroup_148853_Name = {
+    Text = "未赴之约"
+  },
+  StageGroup_148853_TypeText = {
+    Text = "追寻圣杯之旅"
+  },
+  StageGroup_148854_Name = {
+    Text = "归于光中"
+  },
+  StageGroup_148854_TypeText = {
+    Text = "追寻圣杯之旅"
+  },
+  StageGroup_148855_Desc = {
+    Text = "已过的世代，无人记念，将来的世代，后来的人也不记念。\n对逝去的执着犹如捕风，所以我恨恶生命。"
+  },
+  StageGroup_148855_Name = {Text = "五日谈"},
+  StageGroup_148855_TypeText = {
+    Text = "意识潜游"
+  },
+  StageGroup_148856_Name = {
+    Text = "战余的枯骨"
+  },
+  StageGroup_148856_TypeText = {
+    Text = "追寻圣杯之旅"
+  },
+  StageGroup_148857_Desc = {
+    Text = "已过的世代，无人记念，将来的世代，后来的人也不记念。\n对逝去的执着犹如捕风，所以我恨恶生命。"
+  },
+  StageGroup_148857_Name = {Text = "五日谈"},
+  StageGroup_148857_TypeText = {
+    Text = "意识潜游"
+  },
+  StageGroup_148858_Name = {Text = "暗塔"},
+  StageGroup_148858_TypeText = {
+    Text = "追寻圣杯之旅"
+  },
+  StageGroup_148859_Name = {
+    Text = "妖影的诱惑"
+  },
+  StageGroup_148859_TypeText = {
+    Text = "追寻圣杯之旅"
+  },
+  StageGroup_151447_Desc = {
+    Text = "临时文本"
+  },
+  StageGroup_151447_Name = {
+    Text = "临时文本"
+  },
+  StageGroup_151447_TypeText = {
+    Text = "调查困难"
+  },
+  StageGroup_151448_Desc = {
+    Text = "临时文本"
+  },
+  StageGroup_151448_Name = {
+    Text = "临时文本"
+  },
+  StageGroup_151448_TypeText = {Text = "调查"},
+  StageGroup_151834_Name = {
+    Text = "黎明已至"
+  },
+  StageGroup_151834_TypeText = {
+    Text = "月黑风高杀人夜"
+  },
+  StageGroup_151835_Name = {Text = "施药"},
+  StageGroup_151835_TypeText = {
+    Text = "月黑风高杀人夜"
+  },
+  StageGroup_151836_Name = {Text = "狙击"},
+  StageGroup_151836_TypeText = {
+    Text = "月黑风高杀人夜"
+  },
+  StageGroup_151837_Desc = {
+    Text = "我们都知道故事的结尾是什么，让我们从开始再来一遍吧。\n很久、很久以前，一只布谷鸟，在麻雀窝里睁开了眼睛。"
+  },
+  StageGroup_151837_Name = {
+    Text = "公主日记"
+  },
+  StageGroup_151837_TypeText = {
+    Text = "意识潜游"
+  },
+  StageGroup_151838_Name = {Text = "杀戮"},
+  StageGroup_151838_TypeText = {
+    Text = "月黑风高杀人夜"
+  },
+  StageGroup_151839_Name = {Text = "占卜"},
+  StageGroup_151839_TypeText = {
+    Text = "月黑风高杀人夜"
+  },
+  StageGroup_151840_Name = {Text = "护卫"},
+  StageGroup_151840_TypeText = {
+    Text = "月黑风高杀人夜"
+  },
+  StageGroup_151841_Name = {
+    Text = "天黑请闭眼"
+  },
+  StageGroup_151841_TypeText = {
+    Text = "月黑风高杀人夜"
+  },
+  StageGroup_152734_Name = {
+    Text = "临时文本"
+  },
+  StageGroup_152734_TypeText = {
+    Text = "临时文本"
+  },
+  StageGroup_152735_Name = {
+    Text = "临时文本"
+  },
+  StageGroup_152735_TypeText = {
+    Text = "临时文本"
+  },
+  StageGroup_153806_Name = {
+    Text = "临时文本"
+  },
+  StageGroup_153806_TypeText = {
+    Text = "临时文本"
+  },
+  StageGroup_153807_Name = {
+    Text = "临时文本"
+  },
+  StageGroup_153807_TypeText = {
+    Text = "临时文本"
+  },
+  StageGroup_153808_Name = {
+    Text = "临时文本"
+  },
+  StageGroup_153808_TypeText = {
+    Text = "临时文本"
+  },
+  StageGroup_153809_Name = {
+    Text = "临时文本"
+  },
+  StageGroup_153809_TypeText = {
+    Text = "临时文本"
+  },
+  StageGroup_153810_Name = {
+    Text = "临时文本"
+  },
+  StageGroup_153810_TypeText = {
+    Text = "临时文本"
+  },
   StageGroup_15868_Desc = {
     Text = "坍塌的偶像注视着自己的子民。\n看他们生存、繁衍、互相争斗，然后将自己彻底遗忘。\n坍塌的偶像怀念着自己的子民。"
   },
@@ -817,7 +914,7 @@ local Text_StageGroup = readonly({
     Text = "维度残像"
   },
   StageGroup_15873_Desc = {
-    Text = "伦蒂尼恩以灿烂的工业文明，以及笼罩市区的铅灰色浓雾闻名。\n雾气无处不在，对路人来说是更像是一种偶然、无意义的不便。"
+    Text = "伦蒂尼恩以灿烂的工业文明，以及笼罩市区的铅灰色浓雾闻名。\n雾气无处不在，对路人来说更像是一种偶然、无意义的不便。"
   },
   StageGroup_15873_Name = {
     Text = "怪雾之都"
@@ -847,7 +944,7 @@ local Text_StageGroup = readonly({
     Text = "特遣纪录"
   },
   StageGroup_15876_Desc = {
-    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围城了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
+    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围成了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
   },
   StageGroup_15876_Name = {
     Text = "幻梦深潜"
@@ -895,7 +992,7 @@ local Text_StageGroup = readonly({
     Text = "幻梦深潜"
   },
   StageGroup_15881_Desc = {
-    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围城了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
+    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围成了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
   },
   StageGroup_15881_Name = {
     Text = "幻梦深潜"
@@ -1390,7 +1487,7 @@ local Text_StageGroup = readonly({
     Text = "幻梦深潜"
   },
   StageGroup_15934_Desc = {
-    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围城了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
+    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围成了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
   },
   StageGroup_15934_Name = {
     Text = "幻梦深潜"
@@ -1579,7 +1676,7 @@ local Text_StageGroup = readonly({
     Text = "幻梦深潜"
   },
   StageGroup_15954_Desc = {
-    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围城了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
+    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围成了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
   },
   StageGroup_15954_Name = {
     Text = "幻梦深潜"
@@ -4008,7 +4105,7 @@ local Text_StageGroup = readonly({
     Text = "幻梦深潜"
   },
   StageGroup_75265_Desc = {
-    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围城了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
+    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围成了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
   },
   StageGroup_75265_Name = {
     Text = "幻梦深潜"
@@ -4053,7 +4150,7 @@ local Text_StageGroup = readonly({
     Text = "幻梦深潜"
   },
   StageGroup_75270_Desc = {
-    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围城了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
+    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围成了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
   },
   StageGroup_75270_Name = {
     Text = "幻梦深潜"
@@ -4134,7 +4231,7 @@ local Text_StageGroup = readonly({
     Text = "幻梦深潜"
   },
   StageGroup_75279_Desc = {
-    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围城了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
+    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围成了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
   },
   StageGroup_75279_Name = {
     Text = "幻梦深潜"
@@ -4197,7 +4294,7 @@ local Text_StageGroup = readonly({
     Text = "幻梦深潜"
   },
   StageGroup_75286_Desc = {
-    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围城了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
+    Text = "「它是唯一，它是全部，它是开启真相之门的希望。」\n无数钥匙围成了一个圈。它们自天空中坠落，带给人们沉甸甸的希望。\n也带来沉甸甸的坟墓。"
   },
   StageGroup_75286_Name = {
     Text = "幻梦深潜"
@@ -5109,7 +5206,7 @@ local Text_StageGroup = readonly({
     Text = "异动海潮"
   },
   StageGroup_81765_Name = {
-    Text = "圣象的注视"
+    Text = "圣像的注视"
   },
   StageGroup_81765_TypeText = {
     Text = "异动海潮"
@@ -5144,163 +5241,243 @@ local Text_StageGroup = readonly({
   StageGroup_81770_TypeText = {
     Text = "异动海潮"
   },
-  StageGroup_83339_Name = {Text = "第3波"},
+  StageGroup_83339_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83339_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83340_Name = {Text = "第2波"},
+  StageGroup_83340_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83340_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83341_Name = {Text = "第1波"},
+  StageGroup_83341_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83341_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83342_Name = {Text = "第5波"},
+  StageGroup_83342_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83342_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83343_Name = {Text = "第4波"},
+  StageGroup_83343_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83343_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83344_Name = {Text = "第2波"},
+  StageGroup_83344_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83344_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83345_Name = {Text = "第3波"},
+  StageGroup_83345_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83345_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83346_Name = {Text = "第1波"},
+  StageGroup_83346_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83346_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83347_Name = {Text = "第4波"},
+  StageGroup_83347_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83347_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83348_Name = {Text = "第5波"},
+  StageGroup_83348_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83348_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83349_Name = {Text = "第4波"},
+  StageGroup_83349_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83349_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83350_Name = {Text = "第5波"},
+  StageGroup_83350_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83350_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83351_Name = {Text = "第2波"},
+  StageGroup_83351_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83351_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83352_Name = {Text = "第3波"},
+  StageGroup_83352_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83352_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83353_Name = {Text = "第1波"},
+  StageGroup_83353_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83353_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83354_Name = {Text = "第5波"},
+  StageGroup_83354_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83354_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83355_Name = {Text = "第4波"},
+  StageGroup_83355_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83355_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83356_Name = {Text = "第1波"},
+  StageGroup_83356_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83356_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83357_Name = {Text = "第3波"},
+  StageGroup_83357_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83357_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83358_Name = {Text = "第2波"},
+  StageGroup_83358_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83358_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83359_Name = {Text = "第4波"},
+  StageGroup_83359_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83359_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83360_Name = {Text = "第5波"},
+  StageGroup_83360_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83360_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83361_Name = {Text = "第1波"},
+  StageGroup_83361_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83361_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83362_Name = {Text = "第2波"},
+  StageGroup_83362_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83362_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83363_Name = {Text = "第3波"},
+  StageGroup_83363_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83363_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83364_Name = {Text = "第4波"},
+  StageGroup_83364_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83364_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83365_Name = {Text = "第5波"},
+  StageGroup_83365_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83365_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83366_Name = {Text = "第2波"},
+  StageGroup_83366_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83366_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83367_Name = {Text = "第3波"},
+  StageGroup_83367_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83367_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83368_Name = {Text = "第1波"},
+  StageGroup_83368_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83368_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83369_Name = {Text = "第5波"},
+  StageGroup_83369_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83369_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83370_Name = {Text = "第4波"},
+  StageGroup_83370_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83370_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83371_Name = {Text = "第1波"},
+  StageGroup_83371_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83371_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83372_Name = {Text = "第3波"},
+  StageGroup_83372_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83372_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83373_Name = {Text = "第2波"},
+  StageGroup_83373_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83373_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83374_Name = {Text = "第4波"},
+  StageGroup_83374_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83374_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83375_Name = {Text = "第5波"},
+  StageGroup_83375_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83375_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83376_Name = {Text = "第1波"},
+  StageGroup_83376_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83376_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83377_Name = {Text = "第2波"},
+  StageGroup_83377_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83377_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83378_Name = {Text = "第3波"},
+  StageGroup_83378_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83378_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
@@ -5384,443 +5561,663 @@ local Text_StageGroup = readonly({
   StageGroup_83398_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83399_Name = {Text = "第5波"},
+  StageGroup_83399_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83399_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83400_Name = {Text = "第4波"},
+  StageGroup_83400_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83400_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83401_Name = {Text = "第1波"},
+  StageGroup_83401_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83401_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83402_Name = {Text = "第3波"},
+  StageGroup_83402_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83402_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83403_Name = {Text = "第2波"},
+  StageGroup_83403_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83403_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83404_Name = {Text = "第4波"},
+  StageGroup_83404_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83404_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83405_Name = {Text = "第5波"},
+  StageGroup_83405_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83405_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83406_Name = {Text = "第1波"},
+  StageGroup_83406_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83406_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83407_Name = {Text = "第2波"},
+  StageGroup_83407_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83407_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83408_Name = {Text = "第3波"},
+  StageGroup_83408_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83408_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83409_Name = {Text = "第3波"},
+  StageGroup_83409_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83409_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83410_Name = {Text = "第2波"},
+  StageGroup_83410_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83410_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83411_Name = {Text = "第1波"},
+  StageGroup_83411_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83411_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83412_Name = {Text = "第5波"},
+  StageGroup_83412_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83412_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83413_Name = {Text = "第4波"},
+  StageGroup_83413_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83413_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83414_Name = {Text = "第2波"},
+  StageGroup_83414_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83414_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83415_Name = {Text = "第3波"},
+  StageGroup_83415_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83415_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83416_Name = {Text = "第1波"},
+  StageGroup_83416_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83416_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83417_Name = {Text = "第4波"},
+  StageGroup_83417_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83417_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83418_Name = {Text = "第5波"},
+  StageGroup_83418_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83418_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83419_Name = {Text = "第5波"},
+  StageGroup_83419_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83419_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83420_Name = {Text = "第4波"},
+  StageGroup_83420_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83420_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83421_Name = {Text = "第3波"},
+  StageGroup_83421_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83421_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83422_Name = {Text = "第2波"},
+  StageGroup_83422_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83422_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83423_Name = {Text = "第1波"},
+  StageGroup_83423_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83423_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83424_Name = {Text = "第1波"},
+  StageGroup_83424_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83424_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83425_Name = {Text = "第3波"},
+  StageGroup_83425_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83425_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83426_Name = {Text = "第2波"},
+  StageGroup_83426_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83426_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83427_Name = {Text = "第5波"},
+  StageGroup_83427_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83427_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83428_Name = {Text = "第4波"},
+  StageGroup_83428_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83428_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83429_Name = {Text = "第1波"},
+  StageGroup_83429_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83429_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83430_Name = {Text = "第2波"},
+  StageGroup_83430_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83430_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83431_Name = {Text = "第3波"},
+  StageGroup_83431_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83431_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83432_Name = {Text = "第4波"},
+  StageGroup_83432_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83432_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83433_Name = {Text = "第5波"},
+  StageGroup_83433_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83433_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83434_Name = {Text = "第5波"},
+  StageGroup_83434_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83434_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83435_Name = {Text = "第4波"},
+  StageGroup_83435_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83435_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83436_Name = {Text = "第3波"},
+  StageGroup_83436_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83436_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83437_Name = {Text = "第2波"},
+  StageGroup_83437_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83437_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83438_Name = {Text = "第1波"},
+  StageGroup_83438_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83438_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83439_Name = {Text = "第4波"},
+  StageGroup_83439_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83439_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83440_Name = {Text = "第5波"},
+  StageGroup_83440_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83440_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83441_Name = {Text = "第2波"},
+  StageGroup_83441_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83441_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83442_Name = {Text = "第3波"},
+  StageGroup_83442_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83442_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83443_Name = {Text = "第5波"},
+  StageGroup_83443_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83443_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83444_Name = {Text = "第1波"},
+  StageGroup_83444_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83444_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83445_Name = {Text = "第4波"},
+  StageGroup_83445_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83445_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83446_Name = {Text = "第5波"},
+  StageGroup_83446_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83446_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83447_Name = {Text = "第2波"},
+  StageGroup_83447_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83447_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83448_Name = {Text = "第3波"},
+  StageGroup_83448_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83448_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83449_Name = {Text = "第1波"},
+  StageGroup_83449_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83449_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83450_Name = {Text = "第1波"},
+  StageGroup_83450_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83450_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83451_Name = {Text = "第3波"},
+  StageGroup_83451_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83451_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83452_Name = {Text = "第2波"},
+  StageGroup_83452_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83452_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83453_Name = {Text = "第5波"},
+  StageGroup_83453_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83453_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83454_Name = {Text = "第4波"},
+  StageGroup_83454_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83454_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83455_Name = {Text = "第1波"},
+  StageGroup_83455_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83455_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83456_Name = {Text = "第2波"},
+  StageGroup_83456_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83456_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83457_Name = {Text = "第3波"},
+  StageGroup_83457_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83457_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83458_Name = {Text = "第4波"},
+  StageGroup_83458_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83458_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83459_Name = {Text = "第5波"},
+  StageGroup_83459_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83459_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83460_Name = {Text = "第5波"},
+  StageGroup_83460_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83460_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83461_Name = {Text = "第4波"},
+  StageGroup_83461_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83461_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83462_Name = {Text = "第3波"},
+  StageGroup_83462_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83462_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83463_Name = {Text = "第2波"},
+  StageGroup_83463_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83463_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83464_Name = {Text = "第1波"},
+  StageGroup_83464_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83464_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83465_Name = {Text = "第5波"},
+  StageGroup_83465_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83465_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83466_Name = {Text = "第4波"},
+  StageGroup_83466_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83466_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83467_Name = {Text = "第3波"},
+  StageGroup_83467_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83467_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83468_Name = {Text = "第2波"},
+  StageGroup_83468_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83468_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83469_Name = {Text = "第1波"},
+  StageGroup_83469_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83469_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83470_Name = {Text = "第3波"},
+  StageGroup_83470_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83470_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83471_Name = {Text = "第2波"},
+  StageGroup_83471_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83471_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83472_Name = {Text = "第5波"},
+  StageGroup_83472_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83472_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83473_Name = {Text = "第4波"},
+  StageGroup_83473_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83473_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83474_Name = {Text = "第1波"},
+  StageGroup_83474_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83474_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83475_Name = {Text = "第2波"},
+  StageGroup_83475_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83475_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83476_Name = {Text = "第3波"},
+  StageGroup_83476_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83476_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83477_Name = {Text = "第4波"},
+  StageGroup_83477_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83477_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83478_Name = {Text = "第5波"},
+  StageGroup_83478_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83478_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83479_Name = {Text = "第1波"},
+  StageGroup_83479_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83479_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83480_Name = {Text = "第4波"},
+  StageGroup_83480_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83480_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83481_Name = {Text = "第5波"},
+  StageGroup_83481_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83481_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83482_Name = {Text = "第2波"},
+  StageGroup_83482_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83482_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83483_Name = {Text = "第3波"},
+  StageGroup_83483_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83483_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83484_Name = {Text = "第1波"},
+  StageGroup_83484_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83484_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83485_Name = {Text = "第1波"},
+  StageGroup_83485_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83485_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83486_Name = {Text = "第4波"},
+  StageGroup_83486_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83486_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83487_Name = {Text = "第3波"},
+  StageGroup_83487_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83487_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83488_Name = {Text = "第2波"},
+  StageGroup_83488_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83488_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83489_Name = {Text = "第3波"},
+  StageGroup_83489_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83489_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83490_Name = {Text = "第2波"},
+  StageGroup_83490_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83490_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83491_Name = {Text = "第1波"},
+  StageGroup_83491_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83491_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83492_Name = {Text = "第5波"},
+  StageGroup_83492_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83492_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83493_Name = {Text = "第4波"},
+  StageGroup_83493_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83493_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83494_Name = {Text = "第2波"},
+  StageGroup_83494_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83494_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83495_Name = {Text = "第3波"},
+  StageGroup_83495_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83495_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83496_Name = {Text = "第1波"},
+  StageGroup_83496_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83496_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83497_Name = {Text = "第4波"},
+  StageGroup_83497_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83497_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83498_Name = {Text = "第5波"},
+  StageGroup_83498_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83498_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83499_Name = {Text = "第5波"},
+  StageGroup_83499_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83499_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83500_Name = {Text = "第4波"},
+  StageGroup_83500_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83500_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83501_Name = {Text = "第1波"},
+  StageGroup_83501_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83501_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83502_Name = {Text = "第3波"},
+  StageGroup_83502_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83502_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83503_Name = {Text = "第2波"},
+  StageGroup_83503_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83503_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83504_Name = {Text = "第4波"},
+  StageGroup_83504_Name = {
+    Text = "第四禁区"
+  },
   StageGroup_83504_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83505_Name = {Text = "第5波"},
+  StageGroup_83505_Name = {
+    Text = "第五禁区"
+  },
   StageGroup_83505_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83506_Name = {Text = "第1波"},
+  StageGroup_83506_Name = {
+    Text = "第一禁区"
+  },
   StageGroup_83506_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83507_Name = {Text = "第2波"},
+  StageGroup_83507_Name = {
+    Text = "第二禁区"
+  },
   StageGroup_83507_TypeText = {
     Text = "队伍配置-融灾禁区"
   },
-  StageGroup_83508_Name = {Text = "第3波"},
+  StageGroup_83508_Name = {
+    Text = "第三禁区"
+  },
   StageGroup_83508_TypeText = {
     Text = "队伍配置-融灾禁区"
   },

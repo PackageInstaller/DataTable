@@ -26,8 +26,7 @@ function PvPTeamBuildBaseItem:OnBindBasePart()
     return not self.isEmptyFunc()
   end)
   binder:BindToVisible(self.ui.Image_Empty, function()
-    do return end
-    return self.isEmptyFunc, nil
+    return self.isEmptyFunc()
   end)
   binder:SetActive(self.ui.Image_Weapon, false)
   binder:SetActive(self.ui.Image_Resonance, false)
@@ -35,8 +34,7 @@ function PvPTeamBuildBaseItem:OnBindBasePart()
   binder:SetActive(self.ui.Image_Name_Frame, false)
   binder:BindToVisible(self.ui.TemporaryUnLock, function()
     local tid = self.data.tidFunc()
-    do return PVPCollectionDataUtils.IsUnlockByBattlePass end
-    return PVPCollectionDataUtils.IsUnlockByBattlePass, tid
+    return PVPCollectionDataUtils.IsUnlockByBattlePass(tid)
   end)
   binder:BindToVisible(self.ui.Image_NotAvail, function()
     local tid = self.data.tidFunc()

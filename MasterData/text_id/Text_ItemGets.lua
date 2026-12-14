@@ -287,7 +287,7 @@ local Text_ItemGets = readonly({
     Text = "Menyelesaikan tahap Yang berkelana - Ngobrol Malam di Bawah Kipas"
   },
   ItemGets_128102_Desc = {
-    Text = "Kereta Kegembiraan Berkecepatan Tinggi"
+    Text = "Kereta Khusus Kesenangan yang Melaju Kencang"
   },
   ItemGets_129510_Desc = {
     Text = "Rekam Jejak Satuan Tugas - Kereta yang menuju Doa Tahun Baru"
@@ -311,7 +311,7 @@ local Text_ItemGets = readonly({
     Text = "Pusat Pengguna"
   },
   ItemGets_144538_Desc = {
-    Text = "Kereta Kesukacitaan yang Melaju Kencang-Hadiah Peringkat"
+    Text = "Kereta Ekspres Sukacita yang Melaju Kencang - Hadiah Peringkat"
   },
   ItemGets_144539_Desc = {
     Text = "Terjunan gaib-Hadiah Peringkat"
@@ -376,9 +376,6 @@ local Text_ItemGets = readonly({
   ItemGets_146380_Desc = {
     Text = "Starlight Story Normal 6-6"
   },
-  ItemGets_146982_Desc = {
-    Text = "Menyelesaikan Yang berkelana - Teks sementara"
-  },
   ItemGets_147550_Desc = {
     Text = "Menyelesaikan Yang berkelana - Teks sementara"
   },
@@ -387,6 +384,69 @@ local Text_ItemGets = readonly({
   },
   ItemGets_147803_Desc = {
     Text = "Mengurai \"Fragmen Kembali Jiwa\""
+  },
+  ItemGets_148891_Desc = {
+    Text = "Menyelesaikan tahap Penyelaman Kesadaran-Kisah Lima Hari"
+  },
+  ItemGets_151451_Desc = {
+    Text = "Starlight Story Normal 7-2"
+  },
+  ItemGets_151452_Desc = {
+    Text = "Starlight Story Normal 7-6"
+  },
+  ItemGets_151453_Desc = {
+    Text = "Starlight Story Normal 7-12"
+  },
+  ItemGets_151454_Desc = {
+    Text = "Starlight Story Normal 7-13"
+  },
+  ItemGets_151455_Desc = {
+    Text = "Starlight Story Normal 7-7"
+  },
+  ItemGets_151456_Desc = {
+    Text = "Starlight Story Normal 7-9"
+  },
+  ItemGets_151457_Desc = {
+    Text = "Starlight Story Normal 7-17"
+  },
+  ItemGets_151458_Desc = {
+    Text = "Pertama Kalinya Menyelesaikan Tahap Utama-Starlight Story Bab 7"
+  },
+  ItemGets_151459_Desc = {
+    Text = "Starlight Story Normal 7-5"
+  },
+  ItemGets_151460_Desc = {
+    Text = "Starlight Story Normal 7-14"
+  },
+  ItemGets_151461_Desc = {
+    Text = "Starlight Story Normal 7-16"
+  },
+  ItemGets_151462_Desc = {
+    Text = "Starlight Story Normal 7-10"
+  },
+  ItemGets_151463_Desc = {
+    Text = "Starlight Story Normal 7-8"
+  },
+  ItemGets_151464_Desc = {
+    Text = "Starlight Story Normal 7-3"
+  },
+  ItemGets_151465_Desc = {
+    Text = "Starlight Story Normal 7-15"
+  },
+  ItemGets_151466_Desc = {
+    Text = "Starlight Story Normal 7-4"
+  },
+  ItemGets_151467_Desc = {
+    Text = "Starlight Story Normal 7-11"
+  },
+  ItemGets_151468_Desc = {
+    Text = "Starlight Story Normal 7-1"
+  },
+  ItemGets_151853_Desc = {
+    Text = "Menyelesaikan tahap Penyelaman Kesadaran - Catatan Harian Tuan Putri"
+  },
+  ItemGets_154062_Desc = {
+    Text = "Penautan akun Discord"
   },
   ItemGets_17853_Desc = {
     Text = "Pencarian Kupon Emas"

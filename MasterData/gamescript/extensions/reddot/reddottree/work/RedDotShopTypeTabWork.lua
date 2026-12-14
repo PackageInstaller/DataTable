@@ -6,7 +6,11 @@ function RedDotShopTypeTabWork:ctor(shopTypeTid)
 end
 
 function RedDotShopTypeTabWork:Execute()
-  return RedDotDefine.OldRedAttrType2RedDotTypeDict[RedPointDataUtils.GetShopTypeRed(self.shopTypeTid)]
+  local shopTypeConfig = ShopExtModel.Instance:GetShopTypeConfig(self.shopTypeTid)
+  if not shopTypeConfig then
+    return false
+  end
+  return RedDotDefine.OldRedAttrType2RedDotTypeDict[RedPointDataUtils.GetShopTagRedData(shopTypeConfig.TypeTag, self.shopTypeTid)]
 end
 
 return RedDotShopTypeTabWork

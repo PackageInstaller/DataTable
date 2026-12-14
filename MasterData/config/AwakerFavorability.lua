@@ -5701,8 +5701,8 @@ local AwakerFavorability = readonly({
       })
     })
   },
-  [77927] = {
-    ID = 77927,
+  [77921] = {
+    ID = 77921,
     data_list = readonly({
       readonly({AwakerFavorabilityLevel = 1, AwakerFavorabilityRequire = 0}),
       readonly({
@@ -5796,8 +5796,293 @@ local AwakerFavorability = readonly({
       })
     })
   },
-  [77921] = {
-    ID = 77921,
+  [148578] = {
+    ID = 148578,
+    data_list = readonly({
+      readonly({AwakerFavorabilityLevel = 1, AwakerFavorabilityRequire = 0}),
+      readonly({
+        AwakerFavorabilityLevel = 2,
+        AwakerFavorabilityRequire = 150,
+        Reward = {9719, 1}
+      }),
+      readonly({AwakerFavorabilityLevel = 3, AwakerFavorabilityRequire = 300}),
+      readonly({
+        AwakerFavorabilityLevel = 4,
+        AwakerFavorabilityRequire = 450,
+        Reward = {9719, 1}
+      }),
+      readonly({AwakerFavorabilityLevel = 5, AwakerFavorabilityRequire = 600}),
+      readonly({
+        AwakerFavorabilityLevel = 6,
+        AwakerFavorabilityRequire = 600,
+        Reward = {9719, 1}
+      }),
+      readonly({AwakerFavorabilityLevel = 7, AwakerFavorabilityRequire = 600}),
+      readonly({
+        AwakerFavorabilityLevel = 8,
+        AwakerFavorabilityRequire = 600,
+        Reward = {9719, 1}
+      }),
+      readonly({AwakerFavorabilityLevel = 9, AwakerFavorabilityRequire = 600}),
+      readonly({
+        AwakerFavorabilityLevel = 10,
+        AwakerFavorabilityRequire = 600,
+        Reward = {9802, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 11,
+        AwakerFavorabilityRequire = 4500,
+        Reward = {9719, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 12,
+        AwakerFavorabilityRequire = 6000,
+        Reward = {9719, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 13,
+        AwakerFavorabilityRequire = 7500,
+        Reward = {9719, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 14,
+        AwakerFavorabilityRequire = 9000,
+        Reward = {9719, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 15,
+        AwakerFavorabilityRequire = 10500,
+        Reward = {9802, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 16,
+        AwakerFavorabilityRequire = 21000,
+        Reward = {69986, 5},
+        FavorabilityBreakoutCost = {148404, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 17,
+        AwakerFavorabilityRequire = 22500,
+        Reward = {69986, 5},
+        FavorabilityBreakoutCost = {148404, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 18,
+        AwakerFavorabilityRequire = 24000,
+        Reward = {69986, 5},
+        FavorabilityBreakoutCost = {148404, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 19,
+        AwakerFavorabilityRequire = 27000,
+        Reward = {69986, 5},
+        FavorabilityBreakoutCost = {148404, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 20,
+        AwakerFavorabilityRequire = 31500,
+        Reward = {
+          69986,
+          5,
+          148403,
+          1
+        },
+        FavorabilityBreakoutCost = {148404, 1}
+      })
+    })
+  },
+  [151844] = {
+    ID = 151844,
+    data_list = readonly({
+      readonly({AwakerFavorabilityLevel = 1, AwakerFavorabilityRequire = 0}),
+      readonly({
+        AwakerFavorabilityLevel = 2,
+        AwakerFavorabilityRequire = 150,
+        Reward = {9719, 1}
+      }),
+      readonly({AwakerFavorabilityLevel = 3, AwakerFavorabilityRequire = 300}),
+      readonly({
+        AwakerFavorabilityLevel = 4,
+        AwakerFavorabilityRequire = 450,
+        Reward = {9719, 1}
+      }),
+      readonly({AwakerFavorabilityLevel = 5, AwakerFavorabilityRequire = 600}),
+      readonly({
+        AwakerFavorabilityLevel = 6,
+        AwakerFavorabilityRequire = 600,
+        Reward = {9719, 1}
+      }),
+      readonly({AwakerFavorabilityLevel = 7, AwakerFavorabilityRequire = 600}),
+      readonly({
+        AwakerFavorabilityLevel = 8,
+        AwakerFavorabilityRequire = 600,
+        Reward = {9719, 1}
+      }),
+      readonly({AwakerFavorabilityLevel = 9, AwakerFavorabilityRequire = 600}),
+      readonly({
+        AwakerFavorabilityLevel = 10,
+        AwakerFavorabilityRequire = 600,
+        Reward = {9802, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 11,
+        AwakerFavorabilityRequire = 4500,
+        Reward = {9719, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 12,
+        AwakerFavorabilityRequire = 6000,
+        Reward = {9719, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 13,
+        AwakerFavorabilityRequire = 7500,
+        Reward = {9719, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 14,
+        AwakerFavorabilityRequire = 9000,
+        Reward = {9719, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 15,
+        AwakerFavorabilityRequire = 10500,
+        Reward = {9802, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 16,
+        AwakerFavorabilityRequire = 21000,
+        Reward = {69986, 5},
+        FavorabilityBreakoutCost = {148404, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 17,
+        AwakerFavorabilityRequire = 22500,
+        Reward = {69986, 5},
+        FavorabilityBreakoutCost = {148404, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 18,
+        AwakerFavorabilityRequire = 24000,
+        Reward = {69986, 5},
+        FavorabilityBreakoutCost = {148404, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 19,
+        AwakerFavorabilityRequire = 27000,
+        Reward = {69986, 5},
+        FavorabilityBreakoutCost = {148404, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 20,
+        AwakerFavorabilityRequire = 31500,
+        Reward = {
+          69986,
+          5,
+          148403,
+          1
+        },
+        FavorabilityBreakoutCost = {148404, 1}
+      })
+    })
+  },
+  [153811] = {
+    ID = 153811,
+    data_list = readonly({
+      readonly({AwakerFavorabilityLevel = 1, AwakerFavorabilityRequire = 0}),
+      readonly({
+        AwakerFavorabilityLevel = 2,
+        AwakerFavorabilityRequire = 150,
+        Reward = {9719, 1}
+      }),
+      readonly({AwakerFavorabilityLevel = 3, AwakerFavorabilityRequire = 300}),
+      readonly({
+        AwakerFavorabilityLevel = 4,
+        AwakerFavorabilityRequire = 450,
+        Reward = {9719, 1}
+      }),
+      readonly({AwakerFavorabilityLevel = 5, AwakerFavorabilityRequire = 600}),
+      readonly({
+        AwakerFavorabilityLevel = 6,
+        AwakerFavorabilityRequire = 600,
+        Reward = {9719, 1}
+      }),
+      readonly({AwakerFavorabilityLevel = 7, AwakerFavorabilityRequire = 600}),
+      readonly({
+        AwakerFavorabilityLevel = 8,
+        AwakerFavorabilityRequire = 600,
+        Reward = {9719, 1}
+      }),
+      readonly({AwakerFavorabilityLevel = 9, AwakerFavorabilityRequire = 600}),
+      readonly({
+        AwakerFavorabilityLevel = 10,
+        AwakerFavorabilityRequire = 600,
+        Reward = {9802, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 11,
+        AwakerFavorabilityRequire = 4500,
+        Reward = {9719, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 12,
+        AwakerFavorabilityRequire = 6000,
+        Reward = {9719, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 13,
+        AwakerFavorabilityRequire = 7500,
+        Reward = {9719, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 14,
+        AwakerFavorabilityRequire = 9000,
+        Reward = {9719, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 15,
+        AwakerFavorabilityRequire = 10500,
+        Reward = {9802, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 16,
+        AwakerFavorabilityRequire = 21000,
+        Reward = {69986, 5},
+        FavorabilityBreakoutCost = {148404, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 17,
+        AwakerFavorabilityRequire = 22500,
+        Reward = {69986, 5},
+        FavorabilityBreakoutCost = {148404, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 18,
+        AwakerFavorabilityRequire = 24000,
+        Reward = {69986, 5},
+        FavorabilityBreakoutCost = {148404, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 19,
+        AwakerFavorabilityRequire = 27000,
+        Reward = {69986, 5},
+        FavorabilityBreakoutCost = {148404, 1}
+      }),
+      readonly({
+        AwakerFavorabilityLevel = 20,
+        AwakerFavorabilityRequire = 31500,
+        Reward = {
+          69986,
+          5,
+          148403,
+          1
+        },
+        FavorabilityBreakoutCost = {148404, 1}
+      })
+    })
+  },
+  [77927] = {
+    ID = 77927,
     data_list = readonly({
       readonly({AwakerFavorabilityLevel = 1, AwakerFavorabilityRequire = 0}),
       readonly({
@@ -5988,101 +6273,6 @@ local AwakerFavorability = readonly({
   },
   [77924] = {
     ID = 77924,
-    data_list = readonly({
-      readonly({AwakerFavorabilityLevel = 1, AwakerFavorabilityRequire = 0}),
-      readonly({
-        AwakerFavorabilityLevel = 2,
-        AwakerFavorabilityRequire = 150,
-        Reward = {9719, 1}
-      }),
-      readonly({AwakerFavorabilityLevel = 3, AwakerFavorabilityRequire = 300}),
-      readonly({
-        AwakerFavorabilityLevel = 4,
-        AwakerFavorabilityRequire = 450,
-        Reward = {9719, 1}
-      }),
-      readonly({AwakerFavorabilityLevel = 5, AwakerFavorabilityRequire = 600}),
-      readonly({
-        AwakerFavorabilityLevel = 6,
-        AwakerFavorabilityRequire = 600,
-        Reward = {9719, 1}
-      }),
-      readonly({AwakerFavorabilityLevel = 7, AwakerFavorabilityRequire = 600}),
-      readonly({
-        AwakerFavorabilityLevel = 8,
-        AwakerFavorabilityRequire = 600,
-        Reward = {9719, 1}
-      }),
-      readonly({AwakerFavorabilityLevel = 9, AwakerFavorabilityRequire = 600}),
-      readonly({
-        AwakerFavorabilityLevel = 10,
-        AwakerFavorabilityRequire = 600,
-        Reward = {9802, 1}
-      }),
-      readonly({
-        AwakerFavorabilityLevel = 11,
-        AwakerFavorabilityRequire = 4500,
-        Reward = {9719, 1}
-      }),
-      readonly({
-        AwakerFavorabilityLevel = 12,
-        AwakerFavorabilityRequire = 6000,
-        Reward = {9719, 1}
-      }),
-      readonly({
-        AwakerFavorabilityLevel = 13,
-        AwakerFavorabilityRequire = 7500,
-        Reward = {9719, 1}
-      }),
-      readonly({
-        AwakerFavorabilityLevel = 14,
-        AwakerFavorabilityRequire = 9000,
-        Reward = {9719, 1}
-      }),
-      readonly({
-        AwakerFavorabilityLevel = 15,
-        AwakerFavorabilityRequire = 10500,
-        Reward = {9802, 1}
-      }),
-      readonly({
-        AwakerFavorabilityLevel = 16,
-        AwakerFavorabilityRequire = 21000,
-        Reward = {69986, 5},
-        FavorabilityBreakoutCost = {148404, 1}
-      }),
-      readonly({
-        AwakerFavorabilityLevel = 17,
-        AwakerFavorabilityRequire = 22500,
-        Reward = {69986, 5},
-        FavorabilityBreakoutCost = {148404, 1}
-      }),
-      readonly({
-        AwakerFavorabilityLevel = 18,
-        AwakerFavorabilityRequire = 24000,
-        Reward = {69986, 5},
-        FavorabilityBreakoutCost = {148404, 1}
-      }),
-      readonly({
-        AwakerFavorabilityLevel = 19,
-        AwakerFavorabilityRequire = 27000,
-        Reward = {69986, 5},
-        FavorabilityBreakoutCost = {148404, 1}
-      }),
-      readonly({
-        AwakerFavorabilityLevel = 20,
-        AwakerFavorabilityRequire = 31500,
-        Reward = {
-          69986,
-          5,
-          148403,
-          1
-        },
-        FavorabilityBreakoutCost = {148404, 1}
-      })
-    })
-  },
-  [78754] = {
-    ID = 78754,
     data_list = readonly({
       readonly({AwakerFavorabilityLevel = 1, AwakerFavorabilityRequire = 0}),
       readonly({

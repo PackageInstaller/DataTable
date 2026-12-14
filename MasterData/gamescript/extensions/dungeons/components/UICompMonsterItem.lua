@@ -77,8 +77,7 @@ function UICompMonsterItem:_GetTextTypeName()
   if not CopyDataUtils.HasMonsterTypeName(monsterTid) then
     return ""
   end
-  do return CopyDataUtils.GetMonsterTypeName end
-  return CopyDataUtils.GetMonsterTypeName, monsterTid
+  return CopyDataUtils.GetMonsterTypeName(monsterTid)
 end
 
 return UICompMonsterItem

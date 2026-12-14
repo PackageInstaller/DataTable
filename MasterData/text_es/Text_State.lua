@@ -7,7 +7,7 @@ local Text_State = readonly({
   },
   State_100291_Name = {Text = "Confesión"},
   State_100292_Name = {
-    Text = "Inicio de Turno"
+    Text = "Inicio del turno"
   },
   State_100293_Desc = {
     Text = "La Locura causada por los Despertados se reduce en 50%"
@@ -31,16 +31,16 @@ local Text_State = readonly({
     Text = "Barrera del corazón"
   },
   State_100298_Desc = {
-    Text = "Al inicio del turno, pierde el 10% de la vida actual y obtén [DescArg1] puntos de fuerza."
+    Text = "Al inicio del turno, pierde el 10% de la vida actual y obtén [DescArg1] puntos de <PowerIconKeywords:fuerza>."
   },
   State_100298_Name = {
     Text = "Desintegración de la barrera"
   },
   State_100299_Desc = {
-    Text = "Exaltar Cuenta"
+    Text = "Contador de Exaltar"
   },
   State_100299_Name = {
-    Text = "Exaltar Cuenta"
+    Text = "Contador de Exaltar"
   },
   State_100302_Name = {
     Text = "Escuchar Exaltar"
@@ -289,7 +289,7 @@ local Text_State = readonly({
     Text = "Llama divina"
   },
   State_117777_Desc = {
-    Text = "Equipo Único: El daño básico y el daño crítico de las cartas del portador aumentan en <WeaponEffect_Num:[StateArg1]%. Al comienzo del turno y después de que el portador libera la Exaltación, obtiene 1 capa de Fuego del corazón. Cuando el portador juega una tarjeta de comando en este turno, consume 1 capa de \"Fuego del corazón\", aumentando su Daño Final y Blindaje en <WeaponEffect_Num:[StateArg2]%. En un Turno Ultra, se obtiene \"Llama divina\" y el efecto se duplica."
+    Text = "Equipo Único: El daño básico y el daño crítico de las cartas del portador aumentan en <WeaponEffect_Num:[StateArg1]%>. Al comienzo del turno y después de que el portador libera la Exaltación, obtiene 1 capa de Fuego del corazón. Cuando el portador juega una tarjeta de comando en este turno, consume 1 capa de \"Fuego del corazón\", aumentando su Daño Final y Blindaje en <WeaponEffect_Num:[StateArg2]%>. En un Turno Ultra, se obtiene \"Llama divina\" y el efecto se duplica."
   },
   State_117777_WeaponDesc = {
     Text = "El daño básico y el daño crítico causado por las cartas del portador aumentan en <WeaponEffect_Num:[StateArg1]%>. Al comienzo del turno y después de que el portador libera la exaltación, obtiene 1 capa de fuego del corazón; al jugar cartas de comando en este turno, el portador consume 1 capa de \"fuego del corazón\", aumentando su daño final y escudo en <WeaponEffect_Num:[StateArg2]%>. En el turno ultra, se obtiene \"llama divina\", y el efecto se duplica."
@@ -322,22 +322,22 @@ local Text_State = readonly({
     Text = "Cada vez que se libera una explosión de locura, aumenta 1 capa de \"Llamar\"; cada capa de Llamar otorga [DescArg1] puntos de fuerza, con un límite de 5 capas."
   },
   State_117869_Name = {
-    Text = "Sacerdotisa marinera"
+    Text = "Gran Sacerdote del Aequor"
   },
   State_117870_Desc = {
-    Text = "Después de la muerte, el asesino restaura el 20% del hp perdido."
+    Text = "Tras la muerte, el asesino recupera el 20% de los Puntos de vida perdidos."
   },
   State_117870_Name = {
     Text = "sashimi delicioso"
   },
   State_117875_Desc = {
-    Text = "Si hay espacios vacíos en la fila trasera, después de la acción, pierde 1 capa y convoca 1 \"Sushi Delicioso\" \"Fritura\""
+    Text = "Si hay espacio disponible detrás, pierde 1 capa después de la acción e invoca 1 \"Alevín\" con el estado \"Sashimi\"."
   },
   State_117875_Name = {
-    Text = "Contrato: enjambre"
+    Text = "Contrato: Frenesí de peces"
   },
   State_117876_Desc = {
-    Text = "Los efectos de <WeaknessIconKeywords:debilidad>, <FragileIconKeywords:frágil>, y <HeavyInjuryKeywords:aflicción> aumentan al 50%."
+    Text = "El efecto de <WeaknessIconKeywords:Síntoma: Debilidad>, <FragileIconKeywords:Frágil> y <HeavyInjuryKeywords:Plaga> aumenta al 50%."
   },
   State_117876_Name = {
     Text = "Debilidad&Frágil&Herida Grave Agravada"
@@ -349,7 +349,7 @@ local Text_State = readonly({
     Text = "Activación extra del cardumen saltando"
   },
   State_117883_Desc = {
-    Text = "Al alcanzar 5 capas, sella inmediatamente a todos los Despertados y cambia la intención a: \"¡Gloria de Lemuria!+\"."
+    Text = "Al alcanzar 5 acumulaciones, aplica inmediatamente 1 acumulación de <Exalt_Seal:Sello de Exaltar> a todos los Despertados y cambia la intención a: \"¡Gloria de Lemuria! +\"."
   },
   State_117883_Name = {Text = "Llamar"},
   State_117885_Desc = {
@@ -359,31 +359,27 @@ local Text_State = readonly({
     Text = "Ojo por ojo"
   },
   State_117889_Desc = {
-    Text = "Al entrar, tu hp máximo aumenta un 10% y otorga a otros aliados un disparo extra de [DescArg1] <PowerIconKeywords:strength> para el <FishLeapWords:Power of Cohort> en esta batalla."
+    Text = "Al entrar en combate, aumenta tu PV Max en un 10% y otorga [DescArg1] de <PowerIconKeywords:Fortaleza> a otros aliados, haciendo que el efecto de aumento de vida y obtención de Fortaleza de <FishLeapWords:El poder de la secuencia de grupos> se active una vez adicional en esta batalla."
   },
   State_117889_Name = {
-    Text = "Poder de enjambre"
+    Text = "El poder de la secuencia de grupos"
   },
   State_118112_Desc = {
     Text = "El daño único recibido tiene un límite de [DescArg1] puntos, se elimina si la vida es inferior al 50%."
   },
   State_118112_Name = {
-    Text = "Umbral de dolor I"
+    Text = "Umbral de Pain I"
   },
   State_118113_Desc = {
     Text = "Al recibir daño activo y perder vida, obtén un escudo equivalente al 15% de la vida perdida y una <AlertIconKeywords:precaución temporal> equivalente al 5% de la vida perdida."
   },
-  State_118113_Name = {
-    Text = "Características de cuerpo blando I"
-  },
+  State_118113_Name = {Text = "CON I"},
   State_118114_Desc = {
     Text = "Al recibir daño activo y perder vida, obtén un escudo equivalente al 35% de la vida perdida y una <AlertIconKeywords:precaución temporal> equivalente al 10% de la vida perdida."
   },
-  State_118114_Name = {
-    Text = "Características de cuerpo blando III"
-  },
+  State_118114_Name = {Text = "CON III"},
   State_118115_Desc = {
-    Text = "Si hay espacios vacíos en la fila delantera, después de la acción, pierde 1 capa y convoca 1 \"División del Mar Profundo\""
+    Text = "Si hay espacio disponible en la fila delantera, pierde 1 capa después de la acción e invoca 1 \"Excrescencia abisal\"."
   },
   State_118115_Name = {
     Text = "Contrato de cooperación: Excrescencia abisal"
@@ -392,13 +388,13 @@ local Text_State = readonly({
     Text = "El daño único recibido tiene un límite de [DescArg1] puntos, se elimina si la vida es inferior al 50%."
   },
   State_118116_Name = {
-    Text = "Umbral de dolor II"
+    Text = "Umbral de Pain II"
   },
   State_118117_Desc = {
     Text = "El daño único recibido tiene un límite de [DescArg1] puntos, se elimina si la vida es inferior al 50%."
   },
   State_118117_Name = {
-    Text = "Umbral de dolor III"
+    Text = "Umbral de Pain III"
   },
   State_118118_Desc = {
     Text = "Obtén 1 Tentáculo con <TentacleInjurieIconKeywords:Daño de tentáculos> igual a [TentaclePower:DescArg1] y 5 de Límite de tentáculos. Al final del turno, obtén 1 Tentáculo. Los efectos de reducción de Fortaleza se reducen en un 50%."
@@ -409,9 +405,7 @@ local Text_State = readonly({
   State_118119_Desc = {
     Text = "Al recibir daño activo y perder vida, obtén un escudo equivalente al 25% de la vida perdida y una <AlertIconKeywords:precaución temporal> equivalente al 5% de la vida perdida."
   },
-  State_118119_Name = {
-    Text = "Características de cuerpo blando II"
-  },
+  State_118119_Name = {Text = "CON II"},
   State_118319_Desc = {
     Text = "El daño único recibido tiene un límite de [DescArg1] puntos, se elimina si la vida es inferior al 50%."
   },
@@ -434,7 +428,7 @@ local Text_State = readonly({
     Text = "Marca de entrada del cardumen saltando"
   },
   State_118324_Desc = {
-    Text = "Cada vez que se inflige daño, se genera un tentáculo temporal."
+    Text = "Por cada 1 Daño causado, genera 1 Tentáculo Temporal."
   },
   State_118324_Name = {
     Text = "Gracia Divina"
@@ -525,10 +519,10 @@ local Text_State = readonly({
     Text = "Hecho en existencia"
   },
   State_118943_Desc = {
-    Text = "El daño recibido durante el propio turno se duplica. Al perder vida, se pierden un número igual de capas. Cuando la cantidad de capas es 0, se reduce permanentemente el número de tentáculos en 1 y se reinician las capas, con un mínimo de 1 tentáculo."
+    Text = "El daño recibido durante tu turno se duplica. Al perder vida, pierdes una cantidad equivalente de acumulaciones. Cuando las acumulaciones llegan a 0, reduce permanentemente el número de tentáculos en 1 y reinicia las acumulaciones, con un mínimo de 1 tentáculo."
   },
   State_118943_Name = {
-    Text = "Sacrificio de Deipara"
+    Text = "Sacrificio de la Madre divina"
   },
   State_118973_Name = {
     Text = "Gestión de la rebelión contenida"
@@ -589,10 +583,10 @@ local Text_State = readonly({
     Text = "Si hay espacio disponible en la fila delantera, pierde 1 capa después de la acción e invoca aleatoriamente 1 \"Despertado de Lemuria\"."
   },
   State_119076_Name = {
-    Text = "Contrato: Lemuria"
+    Text = "Contrato de ayuda mutua: Lemuria"
   },
   State_119077_Desc = {
-    Text = "\"Llamar\" alcanza 5 capas y sella inmediatamente todos los Despertados."
+    Text = "Cuando \"Llamar\" alcance 5 acumulaciones, aplica inmediatamente 1 acumulación de <Exalt_Seal:Sello de Exaltar> a todos los Despertados."
   },
   State_119077_Name = {
     Text = "¡Miriam Despertar!"
@@ -637,13 +631,13 @@ local Text_State = readonly({
     Text = "Poder de Cría - Enfriando"
   },
   State_119104_Desc = {
-    Text = "Al comienzo de la ronda, gana [DescArg1] capas de \"Contrato de Vida\""
+    Text = "Al inicio del turno, obtén [DescArg1] capas de \"Pacto del destino\"."
   },
   State_119104_Name = {
     Text = "Ritual del mar"
   },
   State_119105_Desc = {
-    Text = "Después de la muerte, pierde todos los \"contratos de vida\". Restaura el 1% del hp máximo por cada capa y aumenta el daño de tentáculos en un 1%."
+    Text = "Al morir, pierde todas las capas de \"Pacto del destino\". Cada capa recupera 1% de PV Max y aumenta el Daño de tentáculos en 1%."
   },
   State_119105_Name = {
     Text = "Umbral del destino"
@@ -655,7 +649,7 @@ local Text_State = readonly({
     Text = "Gestión del orden del Reino Divino"
   },
   State_119108_Desc = {
-    Text = "Al perder hp, por cada 1 capa se gana el 1% de hp perdido como<SacrificeKeyWord:sacrificio>."
+    Text = "Al perder vida, por cada capa se inflige un <SacrificeKeyWord:Sacrificio> del 1% de los Puntos de vida perdidos."
   },
   State_119108_Name = {
     Text = "Ritual de nacimiento"
@@ -694,9 +688,6 @@ local Text_State = readonly({
     Text = "Calma y serena"
   },
   State_119366_Desc = {
-    Text = "Vuelve a tu mano al descartarla"
-  },
-  State_119366_Name = {
     Text = "Vuelve a tu mano al descartarla"
   },
   State_119367_Name = {
@@ -840,7 +831,7 @@ local Text_State = readonly({
     Text = "Al inicio del turno, recupera [Layer] de vida."
   },
   State_119789_Name = {
-    Text = "Flor de lodo"
+    Text = "La Flor de Lodo"
   },
   State_119837_Desc = {
     Text = "La próxima carta de comando que Ramona juegue en este turno tendrá efecto 2 veces."
@@ -876,7 +867,7 @@ local Text_State = readonly({
     Text = "Daño Activo y Daño de tentáculos infligido –35%. Este estado se disipa cuando tu PV actual supera el 50%."
   },
   State_119960_Name = {
-    Text = "<PurpleKeyWord:podredumbre>"
+    Text = "<RedKeyWord:podredumbre>"
   },
   State_120215_Desc = {
     Text = "Al comienzo del turno del Guardián, aplica 1 capa de <SlowIconKeywords:Estancamiento> a las cartas en mano equivalentes a las capas de <Abyssallock:Sueños encadenados>. Cada vez que el \"Telón del Paraíso\" sea roto por Daño Activo, se reduce 1 capa y el Cuerpo Despertado atacante queda sellado completamente durante 1 turno."
@@ -1053,13 +1044,13 @@ local Text_State = readonly({
   State_121151_Name = {
     Text = "<SeastriderCurse:La maldición de los marineros>"
   },
-  State_121210_Name = {
+  State_121210_Desc = {
     Text = "Otorgar a todos los enemigos un efecto negativo <PVPWonderfulEffectKeywords:efecto maravilloso>, tiene efecto 2 veces"
   },
-  State_121211_Name = {
+  State_121211_Desc = {
     Text = "Roba 2 cartas, obtén 2 puntos de aritmética"
   },
-  State_121212_Name = {
+  State_121212_Desc = {
     Text = "Otorgar a todos los aliados un efecto positivo <PVPWonderfulEffectKeywords:efecto maravilloso>, tiene efecto 2 veces"
   },
   State_121213_Desc = {
@@ -1077,16 +1068,16 @@ local Text_State = readonly({
   State_121365_Desc = {
     Text = "Soporta un [Layer] % de daño de tentáculo adicional."
   },
-  State_121377_Name = {
+  State_121377_Desc = {
     Text = "<RetainIconKeywords:Retener>: Gana 500 puntos de Llave Plateada al comienzo de cada turno"
   },
-  State_121378_Name = {
+  State_121378_Desc = {
     Text = "<RetainIconKeywords:Retener>:Todos los Despertados obtienen un aumento del 40% en la recuperación de PV y el blindaje."
   },
-  State_121380_Name = {
+  State_121380_Desc = {
     Text = "<RetainIconKeywords:Retener>:La Locura causada por todos los Despertados aumenta en 50%"
   },
-  State_121719_Name = {
+  State_121719_Desc = {
     Text = "<RippleKeywords:réplica>: Roba 1 carta y gana [DescArg1] puntos de <PowerIconKeywords:fuerza> temporal"
   },
   State_121734_Desc = {
@@ -1132,7 +1123,7 @@ local Text_State = readonly({
     Text = "Flujo Eerie"
   },
   State_121797_Desc = {
-    Text = "Todo el Daño causado, la Cicatrización y los efectos de Escudo del personaje se reducen en un 10 %, con un límite de 2 capas, no se puede disipar. Cuando el último lanzador de Ebrio muere, todas las capas de Ebrio sobre el objetivo se eliminan."
+    Text = "Todo el Daño causado, la Cicatrización y los efectos de Escudo del personaje se reducen en un 10 %, con un límite de 2 capas, no se puede disipar. <StatusApplier:> cuando el último lanzador de Ebrio muere, todas las capas de Ebrio sobre el objetivo se eliminan."
   },
   State_121797_Name = {
     Text = "<PVPLostSoulKeyWords:Ebrio>"
@@ -1150,7 +1141,7 @@ local Text_State = readonly({
   State_121850_Name = {
     Text = "Goliat: Apoyo"
   },
-  State_121863_Name = {
+  State_121863_Desc = {
     Text = "<RippleKeywords:Réplica>: Roba 2 cartas"
   },
   State_121878_Name = {
@@ -1207,7 +1198,7 @@ local Text_State = readonly({
   State_122654_Name = {
     Text = "Al comienzo de cada turno y después de que terminen las acciones, intentará reiniciar el mazo vacío del jugador; si no está vacío, no se reiniciará.__\"Solo para uso en desarrollo\""
   },
-  State_122706_Name = {
+  State_122706_Desc = {
     Text = "<CardKeyWord:Deseo de reencuentro>"
   },
   State_122707_Desc = {
@@ -1441,7 +1432,7 @@ local Text_State = readonly({
     Text = "Prueba de oyente 2"
   },
   State_124748_Desc = {
-    Text = "Cuando el enemigo juega cartas <BurningKeywords:quemar>, otórgate 1 acumulación de <MonsterExFlameKeywords:Explosión ardiente>, pero reduce temporalmente [DescArg1] <PowerIconKeywords:Fuerza>."
+    Text = "Cuando el enemigo juega cartas <BurningKeywords:quemar>, otórgate 1 acumulación de <MonsterExFlameKeywords:Explosión ardiente>, pero reduce temporalmente [DescArg1] <ExhaustionIconKeywords:Fuerza>."
   },
   State_124748_Name = {
     Text = "Llama inextinguible"
@@ -1526,7 +1517,7 @@ local Text_State = readonly({
   },
   State_124887_Name = {Text = "textil"},
   State_124888_Desc = {
-    Text = "Se transforma en una \"Habilidad\" enemiga aleatoria con coste -1 después de jugarla."
+    Text = "Cada vez que juegues una carta, transfórmala en una \"habilidad\" aleatoria en la mano del enemigo, reduciendo su coste de aritmética en 1."
   },
   State_124888_Name = {
     Text = "<CardKeyWord:Profecía>"
@@ -1537,7 +1528,7 @@ local Text_State = readonly({
   State_124890_Name = {
     Text = "La Malla Eterna"
   },
-  State_124892_Name = {
+  State_124892_Desc = {
     Text = "<CardKeyWord:Profecía>"
   },
   State_124916_Desc = {
@@ -1605,7 +1596,7 @@ local Text_State = readonly({
     Text = "Cuatro alas"
   },
   State_125928_Desc = {
-    Text = "Jugar la tarjeta de comando sella la explosión de locura del Despertado correspondiente y todas las cartas de comando durante 2 turnos."
+    Text = "Después de jugar una tarjeta de comando, sella la explosión de aliemus del Despertado correspondiente y todas las cartas de comando durante 2 turnos."
   },
   State_125928_Name = {
     Text = "Piñones del Tiempo"
@@ -1623,7 +1614,7 @@ local Text_State = readonly({
     Text = "Alas gemelas"
   },
   State_125934_Desc = {
-    Text = "Al consumir Aritmética, la Llave Plateada ganada se reduce en un 50%. Después de que Tawil inflija daño no bloqueado, coloca 1 \"<DerivativeCardKeywords_131:Paradoja del tiempo EX>\" en tu mano."
+    Text = "Al consumir Aritmética, la Llave Plateada obtenida se reduce en un 50%. Después de que Tawil inflija daño no bloqueado, coloca 1 \"<DerivativeCardKeywords_131:Paradoja del tiempo EX>\" en tu mano."
   },
   State_125934_Name = {
     Text = "La Puerta de la Llave de Plata"
@@ -1633,7 +1624,7 @@ local Text_State = readonly({
     Text = "Al robar, te debilitas durante 1 turno. Al usar, debilita a todos los enemigos durante 1 turno. No se puede vender"
   },
   State_125937_Desc = {
-    Text = "Jugar una tarjeta de comando sella la explosión de aliemus del Despertado correspondiente y todas las cartas de comando durante 2 turnos."
+    Text = "Después de jugar una tarjeta de comando, sella la explosión de aliemus del Despertado correspondiente y todas las cartas de comando durante 2 turnos."
   },
   State_125937_Name = {
     Text = "Piñones del Tiempo"
@@ -1645,10 +1636,10 @@ local Text_State = readonly({
     Text = "La Puerta de la Llave de Plata"
   },
   State_126010_Desc = {
-    Text = "Equipo único: el veneno fijo y el efecto de veneno infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg1]%,> la <EmbryoFusionIconKeywords:Fusión Embrionaria> recuperada automáticamente en el reino de carne aumenta en <WeaponEffect_Num:[StateArg2]%.> Cada vez que el portador activa \"Resonancia\" por primera vez en cada turno, otros Despertados obtienen <WeaponEffect_Num:[StateArg3]> puntos de alienación."
+    Text = "Equipo único: el veneno fijo y el efecto de veneno infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg1]%,> la <EmbryoFusionIconKeywords:Fusión Embrionaria> recuperada automáticamente en el reino de carne aumenta en <WeaponEffect_Num:[StateArg2]%>.> Cada vez que el portador activa \"Resonancia\" por primera vez en cada turno, otros Despertados obtienen <WeaponEffect_Num:[StateArg3]> puntos de alienación."
   },
   State_126010_WeaponDesc = {
-    Text = "El veneno fijo y el efecto de veneno infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg1]%>, y la <EmbryoFusionIconKeywords:Fusión Embrionaria> recuperada automáticamente en el reino de carne aumenta en <WeaponEffect_Num:[StateArg2]%.> Cada vez que el portador activa \"Resonancia\" por primera vez en cada turno, otros Despertados obtienen <WeaponEffect_Num:[StateArg3]> puntos de alienación."
+    Text = "El veneno fijo y el efecto de veneno infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg1]%>, y la <EmbryoFusionIconKeywords:Fusión Embrionaria> recuperada automáticamente en el reino de carne aumenta en <WeaponEffect_Num:[StateArg2]%>.> Cada vez que el portador activa \"Resonancia\" por primera vez en cada turno, otros Despertados obtienen <WeaponEffect_Num:[StateArg3]> puntos de alienación."
   },
   State_126463_Name = {
     Text = "Estado@monstruo Liz Escucha de daño por fuego que atrapa polillas"
@@ -1803,7 +1794,7 @@ local Text_State = readonly({
     Text = "<WitherKeywords1:Promesa>"
   },
   State_126790_Desc = {
-    Text = "Elimina todas las <WitherKeywords:Ebrio> de los enemigos. Cada capa eliminada causa un daño fijo del [DescArg1]% de la HP máxima del objetivo y activa un 40% de veneno."
+    Text = "Elimina todas las <WitherKeywords:Ebrio> de los enemigos. Cada capa eliminada causa un <FixedDamage:daño fijo> del [DescArg1]% de la HP máxima del objetivo y activa un 40% de veneno."
   },
   State_126790_Name = {
     Text = "<WitherKeywords2:Usurpar el alma>"
@@ -1818,7 +1809,7 @@ local Text_State = readonly({
     Text = "Estado@destino Ultra Puro Identificador"
   },
   State_126895_Desc = {
-    Text = "El Daño Final, la ganancia fija de <PowerIconKeywords:STR> y <TentacleInjurieIconKeywords:Daño de tentáculos>, el <IntoxicationIconKeywords:Veneno> fijo y el <RetaliateIconKeywords:Contrataque> de esta carta aumentan cada uno en +[DescArg1]%; el Escudo Fijo Final, la Recuperación de PV Fija y el <ExhaustionIconKeywords:STR▼> de esta carta aumentan cada uno en +[DescArg2]%. Las cartas con \"Faro de Singularidad\" no pueden activar \"Lanzadera Dimensional\"."
+    Text = "El Daño Final causado por esta carta, el aumento fijo de Fuerza y Daño de tentáculos, el Veneno fijo y el Contraataque fijo aumentan cada uno un [DescArg1]%; el Escudo de personaje final fijo, la Regeneración de PV fija y la Fuerza reducida aumentan cada uno un [DescArg2]%. Las cartas con \"Faro de Singularidad\" ya no pueden copiarse en el \"Reino Ultra\"."
   },
   State_126895_Name = {
     Text = "<SingularityKeywords:Faro de Singularidad [DescArg2]>"
@@ -1836,7 +1827,7 @@ local Text_State = readonly({
     Text = "Estado@Espacio Hiperspacial Cuásar"
   },
   State_126927_Desc = {
-    Text = "Equipo único: El veneno fijo y el efecto de veneno infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg1]%.> Cada vez que el portador activa \"Resonancia\" por primera vez en cada turno, obtiene <WeaponEffect_Num:[StateArg2]> puntos de alienación."
+    Text = "Equipo único: El veneno fijo y el efecto de veneno infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg1]%>.> Cada vez que el portador activa \"Resonancia\" por primera vez en cada turno, obtiene <WeaponEffect_Num:[StateArg2]> puntos de alienación."
   },
   State_126927_WeaponDesc = {
     Text = "El veneno fijo y el efecto de veneno infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg1]%>. Cada vez que el portador activa \"Resonancia\" por primera vez en cada turno, obtiene <WeaponEffect_Num:[StateArg2]> puntos de alienación."
@@ -1851,7 +1842,7 @@ local Text_State = readonly({
     Text = "<WitherKeywords3:Promesa>"
   },
   State_127109_Desc = {
-    Text = "Elimina todas las <WitherKeywords:Ebrio> de los enemigos. Por cada acumulación eliminada, acumula Horno Carmesí equivalente al 20% de CON, causa [DescArg1]% de la HP máxima del objetivo como Daño Fijo y activa un 40% de Veneno."
+    Text = "Elimina todas las <WitherKeywords:Ebrio> de los enemigos. Por cada acumulación eliminada, acumula Horno Carmesí equivalente al 20% de CON, causa [DescArg1]% de la HP máxima del objetivo como <FixedDamage:Daño Fijo> y activa un 40% de Veneno."
   },
   State_127109_Name = {
     Text = "<WitherKeywords4:Usurpar el alma>"
@@ -2011,7 +2002,7 @@ local Text_State = readonly({
     Text = "Ciclo de la oscuridad activado"
   },
   State_128251_Desc = {
-    Text = "Después de que el enemigo juega una carta que no es de comando, obtienes [DescArg1] <plural value=\"[DescArg1]\" singular=\"Acumulación\" plural=\"Acumulaciones\"> de <Chapter5_Monster_Fervor1:Fervor>, y cambia de posición con un aliado en la fila trasera después de que se agote \"Ceniza ancestral\"."
+    Text = "Después de que el enemigo juega una carta que no es de comando, obtienes [DescArg1] <plural value=\"[DescArg1]\" singular=\"Acumulación\" plural=\"Acumulaciones\"> de <Chapter5_Monster_Fervor2:Fervor>, y cambia de posición con un aliado en la fila trasera después de que se agote \"Ceniza ancestral\"."
   },
   State_128251_Name = {
     Text = "Rueda del Abismo"
@@ -2029,7 +2020,9 @@ local Text_State = readonly({
   State_128643_Name = {
     Text = "Estado@Contador de síntomas jugados por el jugador en este turno"
   },
-  State_128644_Desc = {Text = "Fervor"},
+  State_128644_Desc = {
+    Text = "<Chapter5_Monster_Fervor3:Fervor>"
+  },
   State_128644_Name = {
     Text = "Fervor temporal"
   },
@@ -2088,7 +2081,7 @@ local Text_State = readonly({
     Text = "Cada vez que cambies de intención, obtén 1 Acumulación. Cuando tengas 10 Acumulaciones de \"Destino Desentrañado\", la intención cambiará a la inalterable \"Emergencia Frenética\", que inflige Daño masivo y aplica debuffs."
   },
   State_129643_Name = {
-    Text = "Destino Torcido"
+    Text = "Destino Desentrañado"
   },
   State_129644_Name = {
     Text = "Intención de bloqueo de fusión distorsionada"
@@ -2176,13 +2169,10 @@ local Text_State = readonly({
   State_130387_Name = {
     Text = "Funeral del destino"
   },
-  State_130388_Name = {
+  State_130388_Desc = {
     Text = "<RetainIconKeywords:Retener>: Obtén [DescArg1] puntos de energía de llave plateada"
   },
   State_130389_Desc = {
-    Text = "Después de jugar, haz que todos los Despertados obtengan [DescArg1] puntos de alienación"
-  },
-  State_130389_Name = {
     Text = "Después de jugar, haz que todos los Despertados obtengan [DescArg1] puntos de alienación"
   },
   State_130390_Desc = {
@@ -2240,7 +2230,7 @@ local Text_State = readonly({
     Text = "Edén distante"
   },
   State_131047_Desc = {
-    Text = "Este turno, los próximos [Layer] usos de Pandilla tendrán efecto dos veces."
+    Text = "Este turno, las próximas [Layer] veces que uses una llave, se activará dos veces"
   },
   State_131047_Name = {
     Text = "Orden Doble de Llave"
@@ -2506,7 +2496,7 @@ local Text_State = readonly({
   State_132669_Name = {
     Text = "Hiperdimensión Predestinada α"
   },
-  State_132840_Name = {
+  State_132840_Desc = {
     Text = "La bonificación del efecto de personalidad de la Tarjeta de comando de \"24\" se duplica. Después de que \"\"24\"\" desate Exaltar, el efecto de bonificación de personalidad duplicado expira este turno"
   },
   State_132891_Desc = {
@@ -2555,7 +2545,7 @@ local Text_State = readonly({
     Text = "<CutKeywords:Veredicto Final>"
   },
   State_133395_Desc = {
-    Text = "Las próximas [Layer] Tarjeta(s) de comando jugadas activarán \"Lanzadera Dimensional\"."
+    Text = "Las siguientes [Layer] <plural value=\"[Layer]\" singular=\"Tarjeta de comando\" plural=\"Tarjetas de comando\"> que se jueguen activarán \"Lanzadera Dimensional\"."
   },
   State_133395_Name = {
     Text = "Lanzadera Dimensional"
@@ -2567,13 +2557,13 @@ local Text_State = readonly({
     Text = "Propagación de Atributos de Carta"
   },
   State_133774_Desc = {
-    Text = "Cada acumulación aumenta el Daño Final de esta carta, la ganancia fija de <PowerIconKeywords:STR> y <TentacleInjurieIconKeywords:Daño de tentáculos>, el <IntoxicationIconKeywords:Veneno> fijo y el <RetaliateIconKeywords:Contrataque> en un 2%, y su Escudo Fijo Final, Recuperación de PV Fija y <ExhaustionIconKeywords:STR▼> en un 1%. Esta carta no puede activar <SingularityKeywords3:Lanzadera Dimensional>."
+    Text = "Cada acumulación aumenta el Daño Final de esta carta, la ganancia fija de STR y Daño de tentáculos, el Veneno fijo y el Contrataque en un 2%, y su Escudo Fijo Final, Recuperación de PV Fija y STR▼ en un 1%. Esta carta no puede activar Lanzadera Dimensional."
   },
   State_133774_Name = {
     Text = "<SingularityKeywords1:Faro de Singularidad>"
   },
   State_133775_Desc = {
-    Text = "Cada acumulación aumenta el Daño Final de esta carta, la ganancia fija de <PowerIconKeywords:STR> y <TentacleInjurieIconKeywords:Daño de tentáculos>, el <IntoxicationIconKeywords:Veneno> fijo y el <RetaliateIconKeywords:Contrataque> en un 2%, y su Escudo Fijo Final, Recuperación de PV Fija y <ExhaustionIconKeywords:STR▼> en un 1%"
+    Text = "Cada acumulación aumenta el Daño Final de esta carta, la ganancia fija de STR y Daño de tentáculos, el Veneno fijo y el Contrataque en un 2%, y su Escudo Fijo Final, Recuperación de PV Fija y STR▼ en un 1%"
   },
   State_133775_Name = {
     Text = "<SingularityKeywords2:Prisma de Singularidad>"
@@ -2585,19 +2575,13 @@ local Text_State = readonly({
     Text = "Tras el inicio de la exploración, baraja 1 \"Mensaje Primaveral\" en el mazo: Coste de Aritmética 1, obtén <WeaponEffect_Num:[StateArg1]> Keyflare, se transforma permanentemente en \"Flores de Sakura\" tras Jugarla: Coste de Aritmética 1, obtén <WeaponEffect_Num:[StateArg2]> Keyflare, tras Jugarla se transforma permanentemente en \"Hanafubuki\": Coste de Aritmética 1, obtén <WeaponEffect_Num:[StateArg3]> Keyflare, se transforma permanentemente en \"Ichigo Ichie\" tras Jugarla: Coste de Aritmética 1, elige 1 de 3 Posse desbloqueados aleatorios para desatar inmediatamente y activar 2 veces, se transforma permanentemente en \"Mensaje Primaveral\" tras Jugarla. Todas estas Cartas tienen \"Retener\"."
   },
   State_133994_Desc = {
-    Text = "El Daño Final, la ganancia fija de <PowerIconKeywords:STR> y <TentacleInjurieIconKeywords:Daño de tentáculos>, el <IntoxicationIconKeywords:Veneno> fijo y el <RetaliateIconKeywords:Contrataque> de todos los Despertados aumentan cada uno en +[DescArg1]%; el Escudo Fijo Final, la Recuperación de PV Fija y el <ExhaustionIconKeywords:STR▼> de esta carta aumentan cada uno en +[DescArg2]%"
+    Text = "El Daño Final, la ganancia fija de STR y Daño de tentáculos, el Veneno fijo y el Contrataque de todos los Despertados aumentan cada uno en +[DescArg1]%; el Escudo Fijo Final, la Recuperación de PV Fija y el STR▼ de esta carta aumentan cada uno en +[DescArg2]%"
   },
   State_133994_Name = {
     Text = "Prisma de Singularidad"
   },
-  State_133998_Desc = {
-    Text = "El Daño, Blindaje y cambio de Fortaleza causados por esta Carta aumentan un [DescArg2]%, y el Efecto final del Daño de tentáculos, la Cicatrización de PV, el Veneno fijo y el Contrataque fijo aumentan un [DescArg1]%. Se elimina al final del turno o tras ser jugada."
-  },
-  State_133998_Name = {
-    Text = "<TempPowerKeywords1:Mejorar Temporal [DescArg1]>"
-  },
   State_133999_Desc = {
-    Text = "Cada acumulación aumenta el Daño Final de esta carta, la ganancia fija de <PowerIconKeywords:STR> y <TentacleInjurieIconKeywords:Daño de tentáculos>, el <IntoxicationIconKeywords:Veneno> fijo y el <RetaliateIconKeywords:Contrataque> en un 2%, y su Escudo Fijo Final, Recuperación de PV Fija y <ExhaustionIconKeywords:STR▼> en un 1%. Se elimina al jugarse o al final del turno."
+    Text = "Cada acumulación aumenta el Daño Final de esta carta, la ganancia fija de STR y Daño de tentáculos, el Veneno fijo y el Contrataque en un 2%, y su Escudo Fijo Final, Recuperación de PV Fija y STR▼ en un 1%. Se elimina al jugarse o al final del turno."
   },
   State_133999_Name = {
     Text = "<TempPowerKeywords:Mejorar Temporal>"
@@ -2699,13 +2683,13 @@ local Text_State = readonly({
     Text = "Escudo del personaje generado por el Portador +<WeaponEffect_Num:[StateArg1]%>, y cuando el Portador usa \"Buscar\", Amplificación Temporal +<WeaponEffect_Num:[StateArg2]%>, hasta 5 veces por turno."
   },
   State_134384_Desc = {
-    Text = "Las próximas [Layer] Tarjeta(s) de comando jugadas activarán \"Lanzadera Dimensional\"."
+    Text = "Las siguientes [Layer] <plural value=\"[Layer]\" singular=\"Tarjeta de comando\" plural=\"Tarjetas de comando\"> que se jueguen activarán \"Lanzadera Dimensional\"."
   },
   State_134384_Name = {
     Text = "Lanzadera Dimensional"
   },
   State_134389_Desc = {
-    Text = "El Daño Final, la ganancia fija de <PowerIconKeywords:STR> y <TentacleInjurieIconKeywords:Daño de tentáculos>, el <IntoxicationIconKeywords:Veneno> fijo y el <RetaliateIconKeywords:Contrataque> de esta carta aumentan cada uno en +[DescArg1]%; el Escudo Fijo Final, la Recuperación de PV Fija y el <ExhaustionIconKeywords:STR▼> de esta carta aumentan cada uno en +[DescArg2]%. Las cartas con \"Faro de Singularidad\" no pueden activar \"Lanzadera Dimensional\"."
+    Text = "El Daño Final causado por esta carta, el aumento fijo de Fuerza y Daño de tentáculos, el Veneno fijo y el Contraataque fijo aumentan cada uno un [DescArg1]%; el Escudo de personaje final fijo, la Regeneración de PV fija y la Fuerza reducida aumentan cada uno un [DescArg2]%. Las cartas con \"Faro de Singularidad\" ya no pueden copiarse en el \"Reino Ultra\"."
   },
   State_134389_Name = {
     Text = "<SingularityKeywords:Faro de Singularidad [DescArg2]>"
@@ -2716,17 +2700,17 @@ local Text_State = readonly({
   State_134391_Name = {
     Text = "<SingularityKeywords3:Lanzadera Dimensional>"
   },
-  State_135232_Name = {
-    Text = "<SingularityKeywords:Distorsión Espacial de Singularidad>: Durante el resto de este turno, cada vez que otro Cuerpo Despertado Juega una Tarjeta de comando, consume 1 <SilkKeywords:textil> para desatar Buscar: <DerivativeCardKeywords_137:\"Hilos Infinitos\">"
+  State_135232_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:Distorsión Espacial de Singularidad>: Durante el resto de este turno, cada vez que otro Cuerpo Despertado Juega una Tarjeta de comando, consume 1 <SilkKeywords:textil> para desatar Buscar: <DerivativeCardKeywords_144:\"Hilos Infinitos\">>"
   },
-  State_135233_Name = {
-    Text = "<SingularityKeywords:Distorsión Espacial de Singularidad>: Durante el resto de este turno, cada vez que otro Cuerpo Despertado Juega una Tarjeta de comando, consume 1 <SilkKeywords:textil> para desatar Buscar: <DerivativeCardKeywords_137:\"Hilos Infinitos\">"
+  State_135233_Desc = {
+    Text = "<SingularityKeywords:Salto Dimensional>: Durante el resto de este turno, tras que otro Cuerpo Despertado juegue una carta de comando, consume 1 capa de <SilkKeywords:tejido de vida> para liberar el ataque de persecución \"<DerivativeCardKeywords_144:Hilos Sin Fin>\"."
   },
-  State_135919_Name = {
-    Text = "<SingularityKeywords:Distorsión Espacial de Singularidad>: Durante el resto de este turno, cada vez que otro Cuerpo Despertado Juega una Tarjeta de comando, consume 1 <SilkKeywords:textil> para desatar Buscar: <DerivativeCardKeywords_137:\"Hilos Infinitos\">"
+  State_135919_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:Distorsión Espacial de Singularidad>: Durante el resto de este turno, cada vez que otro Cuerpo Despertado Juega una Tarjeta de comando, consume 1 <SilkKeywords:textil> para desatar Buscar: <DerivativeCardKeywords_144:\"Hilos Infinitos\">>"
   },
-  State_135920_Name = {
-    Text = "<SingularityKeywords:Distorsión Espacial de Singularidad>: Durante el resto de este turno, cada vez que otro Cuerpo Despertado Juega una Tarjeta de comando, consume 1 <SilkKeywords:textil> para desatar Buscar: <DerivativeCardKeywords_137:\"Hilos Infinitos\">"
+  State_135920_Desc = {
+    Text = "<SingularityKeywords:Salto Dimensional>: Durante el resto de este turno, tras que otro Cuerpo Despertado juegue una carta de comando, consume 1 capa de <SilkKeywords:tejido de vida> para liberar el ataque de persecución \"<DerivativeCardKeywords_144:Hilos Sin Fin>\"."
   },
   State_135921_Desc = {
     Text = "El daño del Despertar aumenta un 25%"
@@ -2753,10 +2737,10 @@ local Text_State = readonly({
     Text = "<KaiHuajishu:Gynoecium>"
   },
   State_139688_Desc = {
-    Text = "Equipo Único: Límite de Aritmética +1, los efectos del mismo tipo no se pueden acumular.\nPor cada 10 de Alienación básica que tenga el Portador, inflige +<WeaponEffect_Num:[StateArg1]%> Acumulaciones de <Corrosion:Corrosión> y causa +<WeaponEffect_Num:[Float:StateArg2]％> de Fusión Embrionaria."
+    Text = "Equipo Único: Límite de Aritmética +1, los efectos del mismo tipo no se pueden acumular.\nPor cada 10 Alienación básica que tenga el Portador, inflige +<WeaponEffect_Num:[StateArg1]%> Acumulaciones de <Corrosion:Corrosión> y causa +<WeaponEffect_Num:[Float:StateArg2]％> de <EmbryoFusionIconKeywords:Fusión Embrionaria>."
   },
   State_139688_WeaponDesc = {
-    Text = "Límite de Aritmética +1, los efectos del mismo tipo no se pueden acumular.\nPor cada 10 de Alienación básica que tenga el Portador, inflige +<WeaponEffect_Num:[StateArg1]%> Acumulaciones fijas de <Corrosion:Corrosión> y causa +<WeaponEffect_Num:[Float:StateArg2]%> de Fusión Embrionaria."
+    Text = "Límite de Aritmética +1, los efectos del mismo tipo no se pueden acumular.\nPor cada 10 Alienación básica que tenga el Portador, inflige +<WeaponEffect_Num:[StateArg1]%> Acumulaciones fijas de <Corrosion:Corrosión> y causa +<WeaponEffect_Num:[Float:StateArg2]%> de <EmbryoFusionIconKeywords:Fusión Embrionaria>."
   },
   State_139689_Desc = {
     Text = "Equipo Único: Tras usar \"Horno Carmesí\", el Portador obtiene Alienación igual al <WeaponEffect_Num:[StateArg1]%> de la Alienación básica. Tiempo de reutilización: 3 turnos."
@@ -2765,7 +2749,7 @@ local Text_State = readonly({
     Text = "Tras usar \"Horno Carmesí\", el Portador obtiene un <WeaponEffect_Num:[StateArg1]%> de Aliemus Base como Alienación, con un enfriamiento de 3 turnos."
   },
   State_139977_Desc = {
-    Text = "Este turno, si Juegas \"golpear\", \"golpear\" inflige +[DescArg1]% de Daño con Atravesar; de lo contrario, obtén +[Layer] de Barrera al final del turno."
+    Text = "Este turno, si juegas \"Golpear,\" \"Golpear\" también inflige 50% de Daño a la unidad de detrás; de lo contrario, obtienes +[Layer] de Barrera al final del turno."
   },
   State_139977_Name = {
     Text = "Bestia Estelar"
@@ -2784,7 +2768,7 @@ local Text_State = readonly({
     Text = "Por cada capa, el efecto final del próximo Exaltar de este Despertado en este turno aumenta en 1%, incluyendo Daño, Blindaje fijo, Cicatrización fija de PV, Fortaleza fija, STR▼, Daño de tentáculos aumentado, Veneno fijo y Encimera fija."
   },
   State_140135_Name = {
-    Text = "<BreedingKeywords2:Fiesta de Propagación>"
+    Text = "<BreedingKeywords1:Fiesta de Propagación>"
   },
   State_140186_WeaponDesc = {
     Text = "Todas las instancias de daño del Salto del Titán +1"
@@ -2972,7 +2956,7 @@ local Text_State = readonly({
   State_140873_Name = {
     Text = "<AdaptKeywords:Adaptación>"
   },
-  State_140877_Name = {
+  State_140877_Desc = {
     Text = "Activar [DescArg1] veces adicionales"
   },
   State_141468_Desc = {
@@ -3070,7 +3054,7 @@ local Text_State = readonly({
     Text = "Fervor temporal"
   },
   State_142066_Desc = {
-    Text = "Los efectos de <WeaknessIconKeywords:debilidad>, <FragileIconKeywords:frágil>, y <HeavyInjuryKeywords:aflicción> aumentan al 50%."
+    Text = "El efecto de <WeaknessIconKeywords:Síntoma: Debilidad>, <FragileIconKeywords:Frágil> y <HeavyInjuryKeywords:Plaga> aumenta al 50%."
   },
   State_142066_Name = {
     Text = "Inspiración esencial"
@@ -3112,7 +3096,7 @@ local Text_State = readonly({
     Text = "Marca de Duplicación de las seis alas"
   },
   State_142166_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_142213_Name = {
     Text = "Reducir el límite de capacidad de cálculo"
@@ -3180,18 +3164,6 @@ local Text_State = readonly({
   State_142954_Name = {
     Text = "Límite de Aritmética"
   },
-  State_143002_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: No configurado"
-  },
-  State_143002_Name = {
-    Text = "Sartogua SR(Texto temporal)"
-  },
-  State_143004_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: No configurado"
-  },
-  State_143004_Name = {
-    Text = "Arma exclusiva de Satogua (texto temporal)"
-  },
   State_143005_Desc = {
     Text = "<PVPWeaponKeywords:Rueda del destino>: No configurado"
   },
@@ -3240,12 +3212,6 @@ local Text_State = readonly({
   State_143012_Name = {
     Text = "Shatako SR (Texto temporal)"
   },
-  State_143013_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: No configurado"
-  },
-  State_143013_Name = {
-    Text = "Origen Ogier SR (Texto temporal)"
-  },
   State_143014_Desc = {
     Text = "<PVPWeaponKeywords:Rueda del destino>: Antes de \"Exaltar\" pierde el 25% de PV actuales; después de \"Exaltar\" inflige [StateArg1] de Daño a todos los enemigos y Drena PV equivalentes."
   },
@@ -3264,23 +3230,11 @@ local Text_State = readonly({
   State_143017_Name = {
     Text = "Arma exclusiva de Lantigos (texto temporal)"
   },
-  State_143018_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: No configurado"
-  },
-  State_143018_Name = {
-    Text = "Bendito Turu SR (Texto temporal)"
-  },
   State_143019_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: Después de \"Exaltar\", aplica [StateArg1] capas de <PVPBless:Bendición> a todos los enemigos."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Tras \"Exaltar\", inflige [StateArg1] Acumulaciones de <PVPBless:Bendición> a todos los enemigos."
   },
   State_143019_Name = {
     Text = "La Dulce Verdad"
-  },
-  State_143020_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: No configurado"
-  },
-  State_143020_Name = {
-    Text = "Arma exclusiva de Ogier Origen (texto temporal)"
   },
   State_143022_Desc = {
     Text = "<PVPWeaponKeywords:Rueda del destino>: No configurado"
@@ -3301,13 +3255,13 @@ local Text_State = readonly({
     Text = "Epifanía de Causa y Efecto"
   },
   State_143331_Desc = {
-    Text = "Antes de que termine el siguiente turno, absorbe la mitad del Daño de <StatusApplier:>. Este Estado es Equipo Único, se elimina cuando muere cualquiera de los dos vinculados y no puede ser disipado."
+    Text = "Absorbe la mitad del daño por <StatusApplier:> antes de que termine el siguiente turno. Este estado es Equipo Único. Se elimina cuando esta unidad o <StatusApplier:> muere. No se puede disipar."
   },
   State_143331_Name = {
     Text = "Recepción de Daño"
   },
   State_143333_Desc = {
-    Text = "Antes de que comience el siguiente turno, <StatusApplier:> absorbe la mitad del Daño por ti. Este Estado es Equipo Único, se elimina cuando muere cualquiera de los dos vinculados y no puede ser disipado."
+    Text = "<StatusApplier:> absorbe la mitad del daño por esta unidad antes de que comience el siguiente turno. Este estado es Equipo Único. Se elimina cuando esta unidad o <StatusApplier:> muere. No se puede disipar."
   },
   State_143333_Name = {
     Text = "Desvío de Daño"
@@ -3322,7 +3276,7 @@ local Text_State = readonly({
     Text = "Al jugar \"Gaunt\", consume 1 capa para que tenga efecto 1 vez adicional. Límite de 9 capas, no se eliminan al finalizar el combate."
   },
   State_143340_Name = {
-    Text = "<BattueKeywords:La Cacería>"
+    Text = "<BattueKeywords1:La Cacería>"
   },
   State_143386_Desc = {
     Text = "Absorbe la mitad del Daño de <StatusApplier:>, no puede ser disipado."
@@ -3336,11 +3290,11 @@ local Text_State = readonly({
   State_143387_Name = {
     Text = "Desvío de Daño"
   },
-  State_143406_Name = {
+  State_143406_Desc = {
     Text = "Esta Carta tiene efecto [DescArg1] veces adicionales"
   },
   State_143408_Desc = {
-    Text = "Cuando es atacado por un enemigo, se convierte al Aliemus del atacante."
+    Text = "Cuando es atacado por una entidad despertada enemiga, se convierte al [Layer] Aliemus del atacante."
   },
   State_143408_Name = {
     Text = "La Brújula Errante"
@@ -3505,7 +3459,7 @@ local Text_State = readonly({
     Text = "<WormGrowth:Festín>"
   },
   State_145229_Desc = {
-    Text = "¡Eres parte de la Bendición~! Puede ser consumida por el Exaltar de Caraboo para obtener un beneficio, se acumula hasta 5. Persiste entre batallas."
+    Text = "<Italic:¡Eres parte de la Bendición~!> Puede ser consumido por el Exaltar de Caraboo para obtener un beneficio, se acumula hasta 5 veces. Persiste entre batallas."
   },
   State_145229_Name = {
     Text = "<SacrificialMark:Sacrificio>"
@@ -3693,11 +3647,6 @@ Enemigos
   State_145693_WeaponDesc = {
     Text = "Las cartas no entran en la pila de descarte durante la fase de descarte, sino que se mantienen en la mano"
   },
-  State_145694_Desc = {Text = "—"},
-  State_145694_Name = {
-    Text = "Empatía con el Pantano Negro"
-  },
-  State_145694_WeaponDesc = {Text = "—"},
   State_145698_Desc = {
     Text = "Prioriza atacar al <StatusApplier:> bloqueado, al seleccionar un objetivo individual solo puede seleccionar el objetivo bloqueado, ignorando Pulla y ocultamiento."
   },
@@ -3714,13 +3663,13 @@ Enemigos
     Text = "Cada acumulación aumenta el PV Max en un 10% del CON de Caraboo (máx. 50 acumulaciones). Al alcanzar el máximo de acumulaciones, las acumulaciones excedentes curan en su lugar por 3× este valor de PV. Se pueden ganar hasta 10 acumulaciones de \"Saciedad\" por batalla que no sea contra un Jefe. La \"Saciedad\" persiste entre batallas."
   },
   State_145709_Name = {
-    Text = "<WormGrowth:Festín>"
+    Text = "<WormGrowth1:Festín>"
   },
   State_145710_Desc = {
-    Text = "¡Eres parte de la Bendición~! Puede ser consumida por el Exaltar de Caraboo para obtener un beneficio, se acumula hasta 5. Persiste entre batallas."
+    Text = "<Italic:¡Eres parte de la Bendición~!> Puede ser consumido por el Exaltar de Caraboo para obtener un beneficio, se acumula hasta 5 veces. Persiste entre batallas."
   },
   State_145710_Name = {
-    Text = "<SacrificialMark:Sacrificio>"
+    Text = "<SacrificialMark1:Sacrificio>"
   },
   State_145901_Desc = {
     Text = [=[
@@ -3734,7 +3683,7 @@ Aliados
     Text = "Cambio de PV tras Reiniciar"
   },
   State_146041_Desc = {
-    Text = "Este Cuerpo Despertado siente que se ha alejado del bullicio mundano.\nNo puede realizar ninguna Acción hasta el final del turno, reduce el Daño recibido en un 99%; si el objetivo no tiene Resistencia, le otorga Resistencia.\nNo puede realizar ninguna Acción hasta el final del turno, reduce el Daño recibido en un 99%; si el objetivo no tiene Resistencia, le otorga Resistencia.\n·Al finalizar el Efecto, inflige <Damage:[Layer]> de Daño pasivo a todos los aliados.\n·Si al aplicarlo el objetivo ya tiene Resistencia, Engaño termina inmediatamente y el Daño al objetivo se duplica."
+    Text = "Este Despertado se siente alejado del mundo mortal.\nNo puede realizar ninguna acción antes del final del turno, reduce el DMG en un 99% y, si el objetivo no tiene Resistencia, le otorga Resistencia.\n· Cuando el efecto termina, inflige <Damage:[Layer]> de DMG Puro a todos los objetivos aliados.\n· Si el objetivo ya tiene Resistencia al aplicarse, Engaño termina inmediatamente y el DMG infligido al objetivo se duplica."
   },
   State_146041_Name = {Text = "Engañar"},
   State_146043_Desc = {
@@ -3806,10 +3755,10 @@ Aliados
   State_146155_Desc = {
     Text = "Este Cuerpo Despertado se siente bien.\n·A continuación, [Layer] cartas de \"Habilidad\" serán transformadas en \"¿Bendición?\", y al transformarse consumirán acumulaciones equivalentes."
   },
-  State_146155_Name = {Text = "Bendición"},
+  State_146155_Name = {Text = "Bendecir"},
   State_146155_WeaponDesc = {Text = "No"},
   State_146202_Desc = {
-    Text = "Hace que el Cuerpo Despertado sienta que se ha alejado del bullicio mundano.\nNo puede realizar ninguna Acción antes de que termine el turno, reduce el Daño recibido en un 99%. Si el objetivo no tiene Resistencia, le otorga Resistencia.\n·Al finalizar el Efecto, inflige Daño pasivo equivalente a las Acumulaciones a todos los aliados.\n·Si al aplicarlo el objetivo ya tiene Resistencia, Engaño termina de inmediato y el Daño al objetivo se duplica."
+    Text = "Hace que el Despertado se sienta alejado del ruido del mundo.\nNo puede realizar ninguna Acción antes del final del turno, reduce el DMG recibido en un 99%. Si el objetivo no tiene Resistencia, obtiene Resistencia.\n· Cuando el efecto termina, inflige DMG Puro igual al número de Acumulaciones a todas las unidades aliadas.\n· Si el objetivo ya tiene Resistencia al aplicarse, Engaño termina inmediatamente y el DMG infligido al objetivo se duplica."
   },
   State_146202_Name = {
     Text = "<CardKeyWord:Embaucar>"
@@ -3957,7 +3906,7 @@ Aliados
     Text = "El efecto de <Blessing:Gracia> de la siguiente <DerivativeCardKeywords_152:\"Gracia de Hada\"> jugada aumenta un 50%"
   },
   State_147737_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: Al equipar, obtiene [StateArg1] de <MaxHPKeywords:PV Max>. Al inicio del turno, inflige <Damage:[Damage:StateArg2]> de daño de <PVPBleedingKeywords:Sangrar> a todos los enemigos,"
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Obtén [StateArg1] de <MaxHPKeywords:PV Max> al equiparse. Al inicio del turno, inflige <Damage:[Damage:StateArg2]> de DMG por <PVPBleedingKeywords:Sangrar> a todos los enemigos,"
   },
   State_147737_Name = {
     Text = "De la oscuridad a la oscuridad"
@@ -3993,7 +3942,7 @@ Aliados
     Text = "Estado@Actividad de Caraboo añade límite temporal de Keyflare_Caos normal"
   },
   State_147797_Desc = {
-    Text = "Puede ganar o perder Alienación, <PowerIconKeywords:fuerza>, PV, Llave Plateada y Aritmética y Robar."
+    Text = "Puede obtener o perder Alienación, PV, Llave Plateada, Aritmética y Robar, y también puede obtener <PowerIconKeywords:Fuerza> o reducir la <ExhaustionIconKeywords:Fuerza>."
   },
   State_147797_Name = {
     Text = "Pistolas de Marie"
@@ -4004,22 +3953,22 @@ Aliados
   State_147800_Name = {
     Text = "Pistolas de Marie"
   },
-  State_147869_Name = {
+  State_147869_Desc = {
     Text = "Robar [Layer] cartas"
   },
-  State_147870_Name = {
+  State_147870_Desc = {
     Text = "Inflige [Layer] turnos de debilidad a todos los enemigos"
   },
-  State_147871_Name = {
+  State_147871_Desc = {
     Text = "Obtén [Energy:DescArg1] puntos de locura"
   },
-  State_147872_Name = {
-    Text = "Causa <Layer> turnos de vulnerabilidad a todos los enemigos"
+  State_147872_Desc = {
+    Text = "Causa [Layer] turnos de vulnerabilidad a todos los enemigos"
   },
-  State_147873_Name = {
+  State_147873_Desc = {
     Text = "Obtén [Layer] puntos de aritmética"
   },
-  State_147874_Name = {
+  State_147874_Desc = {
     Text = "Obtén [Block:DescArg1] escudo"
   },
   State_147962_Desc = {
@@ -4047,7 +3996,7 @@ Aliados
     Text = "Nuevo Pacto Divino"
   },
   State_147971_Desc = {
-    Text = "Este Despertado aún no ha Despertado... Cuando esté a punto de ser derrotado, se restaurará su PV y ganará 1 Acumulación de <InvincibleUntilRoused:Blindaje Impenetrable>. Tras Despertar, se elimina el <InvincibleUntilRoused:Blindaje Impenetrable> y comienza la batalla en su verdadera forma."
+    Text = "Este Despertado aún no ha Despertado... Recuperará PV y obtendrá 1 carga de <InvincibleUntilRoused:Solidificación del Núcleo de Plata> cuando esté a punto de ser derrotado; una vez que Despierte, perderá la carga de <InvincibleUntilRoused:Solidificación del Núcleo de Plata> y luchará con toda su fuerza."
   },
   State_147971_Name = {
     Text = "No Activado"
@@ -4077,25 +4026,13 @@ Aliados
     Text = "Redención de Agonía"
   },
   State_148020_Desc = {
-    Text = "Inmunidad a todo daño y no puede perder PV; se elimina al Despertar."
+    Text = "Inmunidad a todo el daño y no puede perder PV; se elimina tras el Despertar."
   },
   State_148020_Name = {
     Text = "Solidificación del Núcleo de Plata"
   },
   State_148021_Name = {
     Text = "Estado@Identificador de eliminación de Inmunidad antes del Renacimiento y Despertar genérico de monstruo"
-  },
-  State_148073_Name = {
-    Text = "Roba 1 carta"
-  },
-  State_148074_Desc = {
-    Text = "Las cartas no entran en la pila de descarte durante la fase de descarte, sino que se mantienen en la mano"
-  },
-  State_148074_Name = {
-    Text = "<RetainIconKeywords:Retener>"
-  },
-  State_148074_WeaponDesc = {
-    Text = "Las cartas no entran en la pila de descarte durante la fase de descarte, sino que se mantienen en la mano"
   },
   State_148076_Name = {
     Text = "Escucha de juego de cartas del Camino de la Pureza"
@@ -4131,7 +4068,7 @@ Aliados
     Text = "Grilletes sanguíneos"
   },
   State_148387_Desc = {
-    Text = "Este Despertado aún no ha Despertado... Cuando esté a punto de ser derrotado, se restaurará su PV y ganará 1 Acumulación de <InvincibleUntilRoused:Blindaje Impenetrable>. Tras Despertar, se elimina el <InvincibleUntilRoused:Blindaje Impenetrable> y comienza la batalla en su verdadera forma."
+    Text = "Este Despertado aún no ha Despertado... Recuperará PV y obtendrá 1 carga de <InvincibleUntilRoused:Solidificación del Núcleo de Plata> cuando esté a punto de ser derrotado; una vez que Despierte, perderá la carga de <InvincibleUntilRoused:Solidificación del Núcleo de Plata> y luchará con toda su fuerza."
   },
   State_148387_Name = {
     Text = "No Activado"
@@ -4217,19 +4154,13 @@ Aliados
   State_148520_Name = {
     Text = "Rancor encadenado"
   },
-  State_148522_Desc = {
-    Text = "Equipo Único: El Blindaje y la fuerza causados por el \"Exaltar\" del Portador aumentan un <WeaponEffect_Num:[StateArg1]%>."
-  },
-  State_148524_Desc = {
-    Text = "Equipo Único: El Blindaje y la fuerza causados por el \"Exaltar\" del Portador aumentan un <WeaponEffect_Num:[StateArg1]%>. El Aumento de Escudo causado por la \"Defensa\" del Portador aumenta un <WeaponEffect_Num:[StateArg2]%>. Tras Jugar \"Defensa\", el Portador obtiene fuerza equivalente al <WeaponEffect_Num:[StateArg3]%> de su ATQ."
-  },
   State_148540_Desc = {
     Text = "Latencia[Layer]: El Coste de Aritmética de las [StateArg1] Tarjetas de comando con mayor Aritmética de <AwakerName:[DescArg1]> se reduce en [StateArg2]."
   },
   State_148540_Name = {
     Text = "Espejo de Presciencia – Latencia[Layer]"
   },
-  State_148541_Name = {
+  State_148541_Desc = {
     Text = "Elimina el efecto \"Estancamiento\" de la carta en mano del Despertado seleccionado"
   },
   State_148544_Desc = {
@@ -4250,7 +4181,7 @@ Aliados
   State_148548_Name = {
     Text = "Absorto en la Reflexión"
   },
-  State_148549_Name = {
+  State_148549_Desc = {
     Text = "Activa todos los efectos \"Preparar\" de la mano"
   },
   State_148553_Desc = {
@@ -4289,11 +4220,11 @@ Aliados
   State_148561_Name = {
     Text = "<ExclamationPointColour:Deseo Retorcido>"
   },
-  State_148562_Name = {
+  State_148562_Desc = {
     Text = "El Despertado seleccionado obtiene 10 puntos de Alienación"
   },
   State_148563_Desc = {
-    Text = "Latencia[Layer]: El Blindaje y la Curación de PV obtenidos en el próximo Exaltar de <AwakerName:[DescArg1]> aumentan un [StateArg1]%."
+    Text = "Retraso[Layer] ：El blindaje final y la recuperación de PV que obtiene <AwakerName:[DescArg1]> en su próxima Exaltación aumentan un [StateArg1]％."
   },
   State_148563_Name = {
     Text = "Pluma de la Justicia – Latencia[Layer]"
@@ -4305,7 +4236,7 @@ Aliados
     Text = "Hilo del Destino"
   },
   State_148569_Desc = {
-    Text = "El Blindaje y la Curación de PV obtenidos en el próximo Exaltar de <AwakerName:[DescArg1]> aumentan un [Layer]%."
+    Text = "El blindaje final y la recuperación de PV que obtiene <AwakerName:[DescArg1]> en su próxima Exaltación aumentan un [Layer]％."
   },
   State_148569_Name = {
     Text = "Pluma de la Justicia"
@@ -4322,8 +4253,33 @@ Aliados
   State_148574_Name = {
     Text = "Hilo del Destino - Latencia[Layer]"
   },
-  State_148575_Name = {
+  State_148575_Desc = {
     Text = "El Despertado seleccionado obtiene 20 puntos de Alienación"
+  },
+  State_148973_WeaponDesc = {Text = "—"},
+  State_148975_Desc = {
+    Text = "Las cartas no entran en la pila de descarte durante la fase de descarte, sino que se mantienen en la mano"
+  },
+  State_148975_Name = {
+    Text = "<RetainIconKeywords:Retener>"
+  },
+  State_148975_WeaponDesc = {
+    Text = "Las cartas no entran en la pila de descarte durante la fase de descarte, sino que se mantienen en la mano"
+  },
+  State_148978_Desc = {
+    Text = "<PVPWeaponKeywords:Rueda del destino>: No configurado"
+  },
+  State_148978_Name = {
+    Text = "Rompejuramentos · Ogier SR (Texto temporal)"
+  },
+  State_148980_Desc = {
+    Text = "Roba 1 carta"
+  },
+  State_148985_Desc = {
+    Text = "<PVPWeaponKeywords:Rueda del destino>: No configurado"
+  },
+  State_148985_Name = {
+    Text = "Rompejuramentos · Ogier: Arma exclusiva (Texto temporal)"
   },
   State_149089_Name = {
     Text = "Estado@Identificador de Alienación de pequeño devorador Sabueso de Linterna"
@@ -4336,7 +4292,7 @@ Aliados
     Text = "Equipo Único: El Escudo Base generado por el Exaltar del Portador +<WeaponEffect_Num:[StateArg1]%>. Después de que el Portador juegue una Tarjeta de comando que inflige <WeaknessIconKeywords:Síntoma: Debilidad>, el Escudo Base generado por la siguiente Tarjeta de comando de equipo +<WeaponEffect_Num:[StateArg1]%>. No se puede acumular. Al usar \"Horno Carmesí\", roba la tarjeta de habilidad del Portador con el mayor Coste de Aritmética, <EmbryoFusionIconKeywords:Fusión Embrionaria> +<WeaponEffect_Num:[StateArg1]%>, tiempo de reutilización de 3 turnos."
   },
   State_149094_WeaponDesc = {
-    Text = "El Escudo Base de Exaltar del Portador +<WeaponEffect_Num:[StateArg1]%>. Después de que el Portador juegue una Tarjeta de comando que inflige <WeaknessIconKeywords:Síntoma: Debilidad>, el Escudo Base de su Tarjeta de comando +<WeaponEffect_Num:[StateArg1]%>. Al usar \"Horno Carmesí\", Roba la Tarjeta de habilidad del Portador con el mayor Coste de Aritmética, <EmbryoFusionIconKeywords:Fusión Embrionaria> +<WeaponEffect_Num: [StateArg1]>, tiempo de reutilización de 3 turnos."
+    Text = "El Escudo Base de Exaltar del Portador +<WeaponEffect_Num:[StateArg1]%>. Después de que el Portador juegue una Tarjeta de comando que inflige <WeaknessIconKeywords:Síntoma: Debilidad>, su Escudo Base de Tarjeta de comando +<WeaponEffect_Num:[StateArg1]%>. Al usar \"Horno Carmesí\", roba la Tarjeta de habilidad del Portador con el mayor Coste de Aritmética, <EmbryoFusionIconKeywords:Fusión Embrionaria> +<WeaponEffect_Num: [StateArg1]>, tiempo de reutilización de 3 turnos."
   },
   State_149122_Desc = {
     Text = "Al morir, invoca inmediatamente 1 \"Sabueso de Linterna\" aleatorio con su \"Efecto de enjambre\" reducido en 1 Acumulación."
@@ -4376,7 +4332,7 @@ Aliados
     Text = "Juramento de Sangre"
   },
   State_149143_Desc = {
-    Text = "Al finalizar la fase de robo, por cada [DescArg1] Tarjeta<SlowIconKeywords:s> de comando con <SlowIconKeywords:Estancamiento> en la mano enemiga, obtiene [DescArg2] acumulaciones de <BloodOath_New:Juramento de Sangre>. Tras infligir daño no bloqueado, aplica [DescArg4] acumulaciones de <SlowIconKeywords:Estancamiento> a [DescArg3] Tarjetas de comando sin <SlowIconKeywords:Estancamiento> de la Mano o del Mazo de robo de forma aleatoria."
+    Text = "Al finalizar la fase de robo, por cada [DescArg1] Tarjetas de comando con <SlowIconKeywords:Estancamiento> en la mano enemiga, obtiene [DescArg2] acumulaciones de <BloodOath_New:Juramento de Sangre>. Tras infligir daño no bloqueado, aplica [DescArg4] acumulaciones de <SlowIconKeywords:Estancamiento> a [DescArg3] Tarjetas de comando sin <SlowIconKeywords:Estancamiento> de la Mano o del Mazo de robo de forma aleatoria."
   },
   State_149143_Name = {
     Text = "Voto Helado"
@@ -4403,13 +4359,13 @@ Aliados
     Text = "PV Max reducido en [Layer], se reduce a la mitad al finalizar el combate."
   },
   State_149167_Name = {
-    Text = "<BoneHitKeywords:Scathe>"
+    Text = "<BlueKeyWord:Scathe>"
   },
   State_149169_Desc = {
     Text = "Cada acumulación aumenta el PV Max en un 10% del CON de Caraboo (máx. 50 acumulaciones). Al alcanzar el máximo de acumulaciones, las acumulaciones excedentes curan en su lugar por 3× este valor de PV. Se pueden ganar hasta 10 acumulaciones de \"Saciedad\" por batalla que no sea contra un Jefe. La \"Saciedad\" persiste entre batallas."
   },
   State_149169_Name = {
-    Text = "<WormGrowth:Festín>"
+    Text = "<WormGrowth2:Festín>"
   },
   State_149172_Desc = {
     Text = "Equipo Único: Después de que el Portador juega una Tarjeta de comando que inflige <WeaknessIconKeywords:Síntoma: Debilidad>, el Escudo Base generado por la siguiente Tarjeta de comando de equipamiento +<WeaponEffect_Num:[StateArg1]%>. No se puede acumular."
@@ -4550,7 +4506,7 @@ Aliados
     Text = "Daño de Exaltación recibido +50%"
   },
   State_149265_Desc = {
-    Text = "Tras morir, convoca inmediatamente a un \"Wendigo\" aleatorio y reduce su \"Efecto de enjambre\" en 1 capa."
+    Text = "Al morir, invoca inmediatamente a \"El Errante de las Nieves\" o \"El Encadenado a las Llamas\", reduciendo su \"Efecto de enjambre\" en 1 acumulación."
   },
   State_149265_Name = {
     Text = "Efecto de enjambre"
@@ -4568,7 +4524,7 @@ Aliados
     Text = "Manto de Sombras"
   },
   State_149270_Desc = {
-    Text = "Tras morir, convoca inmediatamente a un \"Wendigo\" aleatorio y reduce su \"Efecto de enjambre\" en 1 capa."
+    Text = "Al morir, invoca inmediatamente a \"El Errante de las Nieves\" o \"El Encadenado a las Llamas\", reduciendo su \"Efecto de enjambre\" en 1 acumulación."
   },
   State_149270_Name = {
     Text = "Efecto de enjambre"
@@ -4577,7 +4533,7 @@ Aliados
     Text = "Estado@Registro de acumulaciones de Estancamiento del Orante de Linterna"
   },
   State_149391_Desc = {
-    Text = "Este Despertado aún no ha Despertado... Cuando esté a punto de ser derrotado, se restaurará su PV y ganará 1 Acumulación de <InvincibleUntilRoused:Blindaje Impenetrable>. Tras Despertar, se elimina el <InvincibleUntilRoused:Blindaje Impenetrable> y comienza la batalla en su verdadera forma."
+    Text = "Este Despertado aún no ha Despertado... Recuperará PV y obtendrá 1 carga de <InvincibleUntilRoused:Solidificación del Núcleo de Plata> cuando esté a punto de ser derrotado; una vez que Despierte, perderá la carga de <InvincibleUntilRoused:Solidificación del Núcleo de Plata> y luchará con toda su fuerza."
   },
   State_149391_Name = {
     Text = "No Activado"
@@ -4639,13 +4595,13 @@ Aliados
   },
   State_149576_Name = {Text = "Festín"},
   State_149618_Desc = {
-    Text = "Después de 2 turnos, activa los siguientes efectos:\nObtén [DescArg1] puntos de Aritmética. \nObtén [DescArg2] puntos de Fuerza. \nObtén [DescArg3] puntos de Llave Plateada. \nObtén [DescArg5] puntos de Alienación. \nRoba [DescArg6] carta(s).\nObtén [DescArg7] puntos de Amplificación de Daño temporal.\nReduce temporalmente [DescArg4] puntos de Fuerza a todos los enemigos."
+    Text = "Activa los siguientes efectos tras 2 turnos:\nObtén [DescArg1] Aritmética.\nObtén [DescArg2] STR.\nObtén [DescArg3] Keyflare.\nObtén [DescArg5] Alienación Fija.\nRoba [DescArg6] <plural value=\"[DescArg6]\" singular=\"carta\" plural=\"cartas\">.\nObtén [DescArg7] Amplificación de Daño Temporal.\nReduce temporalmente el STR de todos los enemigos en [DescArg4]."
   },
   State_149618_Name = {
     Text = "Oportunidad Perdida 2"
   },
   State_149619_Desc = {
-    Text = "Después de 1 turno, activa los siguientes efectos:\nObtén [DescArg1] puntos de Aritmética. \nObtén [DescArg2] puntos de Fuerza. \nObtén [DescArg3] puntos de Llave Plateada. \nObtén [DescArg5] puntos de Alienación. \nRoba [DescArg6] carta(s).\nObtén [DescArg7] puntos de Amplificación de Daño temporal.\nReduce temporalmente [DescArg4] puntos de Fuerza a todos los enemigos."
+    Text = "Activa los siguientes efectos tras 1 turno:\nObtén [DescArg1] Aritmética.\nObtén [DescArg2] STR.\nObtén [DescArg3] Keyflare.\nObtén [DescArg5] Alienación Fija.\nRoba [DescArg6] <plural value=\"[DescArg6]\" singular=\"carta\" plural=\"cartas\">.\nObtén [DescArg7] Amplificación de Daño Temporal.\nReduce temporalmente el STR de todos los enemigos en [DescArg4]."
   },
   State_149619_Name = {
     Text = "Oportunidad Perdida 1"
@@ -4724,7 +4680,7 @@ Aliados
     Text = "Engaño emmelado"
   },
   State_149744_Desc = {
-    Text = "La próxima Bendición jugada no activará el efecto negativo"
+    Text = "Las próximas [Layer] \"Bendiciones\" de Caraboo no activarán los efectos de \"Precio\"."
   },
   State_149744_Name = {
     Text = "Inmunidad a Debilitaciones"
@@ -4747,35 +4703,17 @@ Aliados
   State_149782_Name = {
     Text = "Fruta Proteica"
   },
-  State_149787_Desc = {
-    Text = "Por cada capa, el Daño Final de las Tarjetas de comando de Ogier el Perjuro aumenta un [DescArg2]%, el número de cartas robadas al inicio del turno –1, el Daño Crítico aumenta un [DescArg3]%, límite de [DescArg1] capas, no se elimina al finalizar la batalla."
-  },
-  State_149787_Name = {
-    Text = "<KuangNu:corrientes profundas>"
-  },
-  State_149788_Desc = {
-    Text = "Al jugar la \"Habilidad\" de Rompe-Juramentos·Ogier, consume 1 Acumulación para Robar 1 tarjeta de \"Defensa\", que gana Retener antes del siguiente juego. Máximo [DescArg1] Acumulaciones. No se elimina al final de la batalla."
-  },
-  State_149788_Name = {
-    Text = "<ShuZui:Autoculpa>"
-  },
   State_149789_Desc = {
     Text = "Por cada capa, el Daño Final de las Tarjetas de comando de Ogier el Perjuro aumenta un 33%, el número de cartas robadas al inicio del turno –1, límite de [DescArg1] capas, no se elimina al finalizar la batalla."
   },
   State_149789_Name = {
-    Text = "<KuangNu:corrientes profundas>"
-  },
-  State_149790_Desc = {
-    Text = "Por cada capa, el Daño Final de las Tarjetas de comando de Ogier el Perjuro aumenta un [DescArg2]%, el número de cartas robadas al inicio del turno –1, límite de [DescArg1] capas, no se elimina al finalizar la batalla."
-  },
-  State_149790_Name = {
-    Text = "<KuangNu:corrientes profundas>"
+    Text = "<AnYong:Resaca>"
   },
   State_149791_Desc = {
-    Text = "Al jugar la \"Habilidad\" de Rompe-Juramentos·Ogier, consume 1 Acumulación para Robar 1 tarjeta de \"Defensa\", que gana Retener antes del siguiente juego. Máximo [DescArg1] Acumulaciones. No se elimina al final de la batalla."
+    Text = "Cuando se juega una \"Habilidad\" de Ogier: Juramentado, consume 1 acumulación para robar 1 de sus cartas de Defensa. La carta robada obtiene Retener hasta que se juegue. Máx. [DescArg1] acumulaciones. \"Culpa\" persiste entre batallas."
   },
   State_149791_Name = {
-    Text = "<ShuZui:Autoculpa>"
+    Text = "<ZiZui:Culpa>"
   },
   State_149814_Desc = {
     Text = "Amplificación de Daño Temporal +[Layer]."
@@ -4793,49 +4731,73 @@ Aliados
   State_149892_Name = {
     Text = "Verdad dulce y apacible"
   },
+  State_149913_Desc = {
+    Text = "Antes del final del turno, revierte los Estados <WeaknessIconKeywords:Síntoma: Debilidad> y <VulnerabilityIconKeywords:Vulnerable> al enemigo. [Gravemente dañado, no puede tener efecto]"
+  },
   State_149913_Name = {
-    Text = "Estado@Efecto de Tesoro del Gusano Macrófago_Tinct Dañado"
+    Text = "Espejo de Presciencia (Roto)"
+  },
+  State_149914_Desc = {
+    Text = "Posee 0 capas de Escudo de Niebla, al final del turno elimina 0 puntos de Llave Plateada del enemigo. [Completamente destruida, no puede activarse ni repararse]"
   },
   State_149914_Name = {
-    Text = "Estado@Efecto del Tesoro del Gusano Macrófago_William Dañado"
+    Text = "Llave de Goecia (Rota)"
+  },
+  State_149915_Desc = {
+    Text = "Posee 50 capas de Escudo de Niebla, al final del turno elimina 350 puntos de Llave Plateada del enemigo. [Destruido permanentemente tras usar \"Reforjar: Llave de Plata\"]"
   },
   State_149915_Name = {
-    Text = "Estado@Efecto del Tesoro del Gusano Macrófago_William"
+    Text = "Llave de Goecia"
+  },
+  State_149916_Desc = {
+    Text = "Al inicio del turno obtiene un <CardKeyWord:Escudo de Escarcha> equivalente al 0% del PV Max. [Gravemente dañada, no puede activarse]"
   },
   State_149916_Name = {
-    Text = "Estado@Efecto del Tesoro del Gusano Macrófago_Castor Dañado"
+    Text = "Pluma de la Justicia (Rota)"
+  },
+  State_149917_Desc = {
+    Text = "El daño infligido aplica un 0% de <BleedingIconKeywords:Sangrar>. [Gravemente dañado, no puede activarse]"
   },
   State_149917_Name = {
-    Text = "Estado@Efecto de Tesoro del Gusano Macrófago_Helot de Cadena de sangre Dañado"
+    Text = "Ojo de la Ruina (Roto)"
   },
-  State_149918_Name = {
-    Text = "Estado@Prueba de Inicio de Turno del Gusano Macrófago"
+  State_149919_Desc = {
+    Text = "Antes del final del turno, transfiere los Estados de <WeaknessIconKeywords:Debilidad> y <VulnerabilityIconKeywords:Vulnerable> al enemigo. [Se destruye tras bloquear completamente 1 turno de ataques enemigos]"
   },
   State_149919_Name = {
-    Text = "Estado@Efecto de Tesoro del Gusano Macrófago_Tinct"
+    Text = "Espejo de Presciencia"
+  },
+  State_149920_Desc = {
+    Text = "Inflige [DescArg1] acumulaciones de <MonsterCutKeywords:Veredicto Final> cada turno. [Se destruye y elimina Cicatriz abisal al obtener Cicatriz abisal]"
   },
   State_149920_Name = {
-    Text = "Estado@Efecto de Tesoro del Gusano Macrófago_Arachne"
+    Text = "Hilo del Destino"
+  },
+  State_149921_Desc = {
+    Text = "Inflige [DescArg1] acumulaciones de <MonsterCutKeywords:Veredicto Final> cada turno. [Gravemente dañado; no puede surtir efecto]"
   },
   State_149921_Name = {
-    Text = "Estado@Efecto de Tesoro del Gusano Macrófago_Arachne Dañado"
+    Text = "Hilo del Destino (Roto)"
+  },
+  State_149922_Desc = {
+    Text = "Al inicio del turno obtiene un <CardKeyWord:Escudo de Escarcha> equivalente al 3% del PV Max ([DescArg2]). [Se destruye tras Romper el <CardKeyWord:Escudo de Escarcha> 2 veces, quedan [DescArg1] veces]"
   },
   State_149922_Name = {
-    Text = "Estado@Efecto del Tesoro del Gusano Macrófago_Castor"
+    Text = "Pluma de la Justicia"
+  },
+  State_149923_Desc = {
+    Text = "El daño infligido aplica un 35% de <BleedingIconKeywords:Sangrar>. [Se destruye tras Exaltar 5 veces, quedan [DescArg1] veces]"
   },
   State_149923_Name = {
-    Text = "Estado@Efecto de Tesoro del Gusano Macrófago_Helot de Cadena de sangre"
+    Text = "Ojo de la Ruina"
   },
   State_149930_Desc = {
     Text = "Por cada Acumulación, el Daño Final de las Tarjetas de comando de Rompe-Juramentos·Ogier aumenta en un 50%. Al inicio del turno, el número de Robos –1. Máximo [DescArg1] Acumulaciones. No se elimina al final de la batalla."
   },
   State_149930_Name = {
-    Text = "<KuangNu2:corrientes profundas>"
+    Text = "<AnYong2:Resaca>"
   },
   State_149931_Desc = {
-    Text = "Hay 7 tipos de efectos, entre ellos: ganar STR, acumular Responder del Horno Carmesí, todos los Despertados ganan Alienación, potenciación de Fusión Embrionaria, robar cartas, ganar Keyflare y potenciación temporal de Amplificación de Daño."
-  },
-  State_149931_Name = {
     Text = "<Blessing:Bendición>"
   },
   State_149933_Name = {
@@ -4850,8 +4812,932 @@ Aliados
   State_149939_Name = {
     Text = "Grilletes sanguíneos"
   },
+  State_150110_Desc = {
+    Text = "Al infligir daño sin bloquear, convierte el 5% en <IntoxicationIconKeywords:Veneno> y aumenta los PV Max propios en un 1%. Cada vez que se pierdan PV, solo se puede perder hasta un 5% ([DescArg1]) de los PV Max por vez."
+  },
+  State_150110_Name = {
+    Text = "Fruto de la Tentación"
+  },
+  State_150116_Desc = {
+    Text = "Se elimina al inicio del turno. Al alcanzar 10 acumulaciones, actúa inmediatamente después de jugar la siguiente carta y cambia a la siguiente intención."
+  },
+  State_150116_Name = {
+    Text = "Fervor temporal"
+  },
+  State_150118_Desc = {
+    Text = "Comienza con 10 acumulaciones de Fervor Temporal. Por cada instancia de Daño Activo recibido, obtén 1 acumulación de Fervor Temporal."
+  },
+  State_150118_Name = {
+    Text = "Frenesí Agonizante"
+  },
+  State_150121_Desc = {
+    Text = "Comienza con 10 acumulaciones de Fervor Temporal. Por cada instancia de Daño Activo recibido, obtén 1 acumulación de Fervor Temporal."
+  },
+  State_150121_Name = {
+    Text = "Frenesí Agonizante"
+  },
+  State_150413_Desc = {
+    Text = "Se elimina al inicio del turno. Al alcanzar 10 acumulaciones, actúa inmediatamente después de jugar la siguiente carta y cambia a la siguiente intención."
+  },
+  State_150413_Name = {
+    Text = "Fervor temporal"
+  },
+  State_150441_Desc = {
+    Text = "No puede actuar, al final del turno se elimina 1 capa."
+  },
+  State_150441_Name = {
+    Text = "Sofocación Omnipresente"
+  },
+  State_150483_Name = {
+    Text = "Despertador de Mayor DMG"
+  },
+  State_150484_Name = {
+    Text = "Despertador de Mayor DMG"
+  },
+  State_150488_Desc = {
+    Text = "Visualización de prueba"
+  },
+  State_150488_Name = {
+    Text = "Estado@Conteo actual de tesoros del gusano macrófago"
+  },
+  State_150510_Desc = {
+    Text = "<RetainIconKeywordsColour:Gather [Layer]>"
+  },
+  State_150512_Desc = {
+    Text = "<RetainIconKeywordsColour:Gather [Layer]>"
+  },
+  State_150534_Desc = {
+    Text = "Obtiene Ceniza ancestral igual al 1% de los PV Max cada turno, pero el enemigo obtiene <BoneHitKeywords:Scathe> igual al 15% de los PV Max cada turno."
+  },
+  State_150534_Name = {Text = "Dispersar"},
+  State_150541_Name = {
+    Text = "Alineación de las Siete Estrellas"
+  },
+  State_150543_Desc = {
+    Text = "No puede actuar, al final del turno se elimina 1 capa."
+  },
+  State_150543_Name = {
+    Text = "Sofocación Omnipresente"
+  },
+  State_150544_Desc = {
+    Text = "Si tienes 2 cartas del mismo nombre en la mano, combínalas y aplica Mejora."
+  },
+  State_150544_Name = {
+    Text = "Concentrar 2"
+  },
+  State_150620_Name = {
+    Text = "Espejo de Presciencia"
+  },
+  State_150634_Desc = {
+    Text = "No puede realizar Acciones. Turnos Restantes: [DescArg1]."
+  },
+  State_150634_Name = {
+    Text = "Sofocación Omnipresente"
+  },
+  State_150861_Desc = {
+    Text = "<FeverTips:Tras Jugar, el enemigo actúa de inmediato>"
+  },
+  State_151359_Name = {
+    Text = "<IntoxicationColour: Veneno>"
+  },
+  State_151504_Desc = {
+    Text = [[
+Prueba. Atributo de jugador, opcional.
+Modifica el atributo <BlueKeyWord:test_gcrbf_target_flg>.
+0=No calcula objetivo, 1=Enemigo de vanguardia, 2=Enemigo de retaguardia, 3=Enemigo aleatorio.]]
+  },
+  State_151504_Name = {
+    Text = "Prueba · Identificador de objetivo"
+  },
+  State_151505_Desc = {
+    Text = "Prueba. Atributo de jugador, opcional.\nModifica el atributo <BlueKeyWord:test_gcrbf_caster_flg>.\n0=Lanzador por defecto, 1/2/3/4=Orden de posición de los Despertados, 5=Jugador."
+  },
+  State_151505_Name = {
+    Text = "Prueba · Identificador de lanzador"
+  },
+  State_151506_Desc = {
+    Text = "Prueba. Atributo de jugador, obligatorio.\nModifica el atributo <BlueKeyWord:test_gcrbf_fm_flg>.\n1=Daño, 2=Curación, 3=Blindaje, 4=Alienación, 5=Veneno, 6=Fuerza, 7=Contacto, 8=Contrataque, 9=Juicio, 10=Absorber, 11=Corrosión."
+  },
+  State_151506_Name = {
+    Text = "Prueba · Identificador de tipo"
+  },
+  State_151523_Desc = {
+    Text = "En este turno, cada vez que inflijas daño infligirás al objetivo 1 vez un [DescArg1]% de <PowerIconKeywords:STR temporal> como <FixedDamage:DMG Puro>."
+  },
+  State_151523_Name = {
+    Text = "Convocatoria de Lemuria"
+  },
+  State_151539_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips1: Aura de Necrovia>"
+  },
+  State_151540_Desc = {
+    Text = "La primera Carta de comando de cada turno cuesta [Layer] menos de Aritmética."
+  },
+  State_151540_Name = {
+    Text = "<School_4:Aura del Teatro del destino>"
+  },
+  State_151541_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips1: Aura de Necrovia>, <Unit7Resonance_Tips2: Aura de Lemuria>"
+  },
+  State_151542_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips3: Aura del Teatro del destino>"
+  },
+  State_151543_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips1: Aura de Necrovia>, <Unit7Resonance_Tips3: Aura del Teatro del destino>"
+  },
+  State_151544_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips1: Aura de Necrovia>, <Unit7Resonance_Tips2: Aura de Lemuria>, <Unit7Resonance_Tips3: Aura del Teatro del destino>"
+  },
+  State_151545_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips2: Aura de Lemuria>, <Unit7Resonance_Tips3: Aura del Teatro del destino>"
+  },
+  State_151546_WeaponDesc = {
+    Text = "Cambia el gasto de aritmética de la carta antes de jugar"
+  },
+  State_151547_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips2: Aura de Lemuria>"
+  },
+  State_151550_Desc = {
+    Text = "La primera Carta de comando de cada turno cuesta [DescArg1] menos de Aritmética. Se consume tras reunir una facción."
+  },
+  State_151550_Name = {
+    Text = "<Unit7Resonance_Tips3:Aura del Teatro del destino>"
+  },
+  State_151551_Desc = {
+    Text = "Al final de la ronda, inflige un daño del [DescArg1]% de su PV Max al enemigo con más PV, se consume tras convocar a la facción."
+  },
+  State_151551_Name = {
+    Text = "<Unit7Resonance_Tips2:Aura de Lemuria>"
+  },
+  State_151552_Desc = {
+    Text = "Al final de la ronda, todos los Despertados obtienen [DescArg1] de Alienación, se consume tras convocar a la facción."
+  },
+  State_151552_Name = {
+    Text = "<Unit7Resonance_Tips1: Aura de Necrovia>"
+  },
+  State_151569_Desc = {
+    Text = "Prueba. Valor devuelto por la interfaz Calcular resultado según fórmula."
+  },
+  State_151569_Name = {
+    Text = "Prueba · Resultado de fórmula"
+  },
+  State_151909_Desc = {
+    Text = "<PVPWeaponKeywords:Rueda del destino>: No configurado"
+  },
+  State_151909_Name = {
+    Text = "El enigma de la vidente"
+  },
+  State_151910_Desc = {
+    Text = "<PVPWeaponKeywords:Rueda del destino>: No configurado"
+  },
+  State_151910_Name = {
+    Text = "Ella y su agujero en el árbol"
+  },
+  State_151922_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips4: Aura del Rey Dios>"
+  },
+  State_151923_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips1: Aura de Necrovia>, <Unit7Resonance_Tips4: Aura del Rey Dios>"
+  },
+  State_151924_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips2: Aura de Lemuria>, <Unit7Resonance_Tips4: Aura del Rey Dios>"
+  },
+  State_151925_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips1: Aura de Necrovia>, <Unit7Resonance_Tips2: Aura de Lemuria>, <Unit7Resonance_Tips4: Aura del Rey Dios>"
+  },
+  State_151926_Desc = {
+    Text = "Al final del turno, todas las Cartas de comando con Preparar en la mano cuestan [DescArg1] menos de Aritmética. Se consume tras reunir una facción."
+  },
+  State_151926_Name = {
+    Text = "<Unit7Resonance_Tips4:Aura del Rey Dios>"
+  },
+  State_151927_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips3: Aura del Teatro del destino>, <Unit7Resonance_Tips4: Aura del Rey Dios>"
+  },
+  State_151929_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips2: Aura de Lemuria>, <Unit7Resonance_Tips3: Aura del Teatro del destino>, <Unit7Resonance_Tips4: Aura del Rey Dios>"
+  },
+  State_151930_Desc = {
+    Text = "El siguiente Exaltar de cualquier Despertado se considera una Sobreexaltación. Si ya es una Sobreexaltación, restaura un 100% de Alienación básica. Después de liberarlo, roba todas las Tarjetas de comando de ese Despertado y fija su Coste de Aritmética en 0."
+  },
+  State_151930_Name = {
+    Text = "Prueba del Rey Dios"
+  },
+  State_151931_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips1: Aura de Necrovia>, <Unit7Resonance_Tips2: Aura de Lemuria>, <Unit7Resonance_Tips3: Aura del Teatro del destino>, <Unit7Resonance_Tips4: Aura del Rey Dios>"
+  },
+  State_151932_Desc = {
+    Text = "<RetainIconKeywords:Retener>: <Unit7Resonance_Tips1: Aura de Necrovia>, <Unit7Resonance_Tips3: Aura del Teatro del destino>, <Unit7Resonance_Tips4: Aura del Rey Dios>"
+  },
+  State_151948_Desc = {
+    Text = "Activar [DescArg1] veces adicionales"
+  },
+  State_151950_Desc = {
+    Text = "En este turno, has obtenido Alienación [Layer] veces mediante \"Habilidad\"."
+  },
+  State_151950_Name = {Text = "Susurro"},
+  State_151995_Desc = {
+    Text = "Tras liberar la siguiente Posse, responde un 10% de PV Max."
+  },
+  State_151995_Name = {
+    Text = "Apoyo de Clementine"
+  },
+  State_152002_Desc = {
+    Text = "Cada acumulación hace que sus «Tarjetas de comando» cuenten como si tuvieran [DescArg2] <plural value=\"[DescArg2]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones.\nCuando se hayan obtenido un total de 5/10/15/20/25 acumulaciones en esta exploración, genera 1 <Chongzubiaoben:«Taxidermia de insecto»> y añádela permanentemente al mazo. (Total obtenido: [DescArg3])"
+  },
+  State_152002_Name = {
+    Text = "Registros de diagnóstico"
+  },
+  State_152003_Desc = {
+    Text = "Este turno, cada vez que el Portador recibe daño Activo o de tentáculos, obtiene 1 acumulación de «Registros de diagnóstico» al inicio del siguiente turno. Cada acumulación hace que sus «Tarjetas de comando» cuenten como si tuvieran [DescArg1] <plural value=\"[DescArg1]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones. Se elimina al final del turno."
+  },
+  State_152003_Name = {
+    Text = "Diagnóstico"
+  },
+  State_152004_Desc = {
+    Text = "Cada acumulación hace que sus «Tarjetas de comando» cuenten como si tuvieran [DescArg2] <plural value=\"[DescArg2]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones.\nCuando se hayan obtenido un total de 5/10/15/20/25 acumulaciones en esta exploración, genera 1 <Chongzubiaoben:«Taxidermia de insecto»> y añádela permanentemente al mazo. (Total obtenido: [DescArg3])"
+  },
+  State_152004_Name = {
+    Text = "Registros de diagnóstico"
+  },
+  State_152006_Desc = {
+    Text = "Este turno, cada vez que el Portador recibe daño Activo o de tentáculos, obtiene 1 acumulación de «Registros de diagnóstico» al inicio del siguiente turno. Cada acumulación hace que sus «Tarjetas de comando» cuenten como si tuvieran [DescArg1] <plural value=\"[DescArg1]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones. Se elimina al final del turno."
+  },
+  State_152006_Name = {
+    Text = "Diagnóstico"
+  },
+  State_152007_Desc = {
+    Text = "Este turno, cada vez que el Portador recibe daño Activo o de tentáculos, obtiene 1 acumulación de «Registros de diagnóstico» al inicio del siguiente turno. Cada acumulación hace que sus «Tarjetas de comando» cuenten como si tuvieran [DescArg1] <plural value=\"[DescArg1]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones. Se elimina al final del turno."
+  },
+  State_152007_Name = {
+    Text = "Diagnóstico"
+  },
+  State_152008_Desc = {
+    Text = "Cada acumulación hace que sus «Tarjetas de comando» cuenten como si tuvieran [DescArg2] <plural value=\"[DescArg2]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones.\nCuando se hayan obtenido un total de 5/10/15/20/25 acumulaciones en esta exploración, genera 1 <Chongzubiaoben:«Taxidermia de insecto»> y añádela permanentemente al mazo. (Total obtenido: [DescArg3])"
+  },
+  State_152008_Name = {
+    Text = "Registros de diagnóstico"
+  },
+  State_152009_Desc = {
+    Text = "Cada acumulación hace que sus «Tarjetas de comando» cuenten como si tuvieran [DescArg2] <plural value=\"[DescArg2]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones.\nCuando se hayan obtenido un total de 5/10/15/20/25 acumulaciones en esta exploración, genera 1 <Chongzubiaoben:«Taxidermia de insecto»> y añádela permanentemente al mazo. (Total obtenido: [DescArg3])"
+  },
+  State_152009_Name = {
+    Text = "Registros de diagnóstico"
+  },
+  State_152010_Desc = {
+    Text = "Este turno, cada vez que el Portador recibe daño Activo o de tentáculos, obtiene 1 acumulación de «Registros de diagnóstico» al inicio del siguiente turno. Cada acumulación hace que sus «Tarjetas de comando» cuenten como si tuvieran [DescArg1] <plural value=\"[DescArg1]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones. Se elimina al final del turno."
+  },
+  State_152010_Name = {
+    Text = "Diagnóstico"
+  },
+  State_152011_Desc = {
+    Text = "Este turno, cada vez que el Portador recibe daño Activo o de tentáculos, obtiene 1 acumulación de «Registros de diagnóstico» al inicio del siguiente turno. Cada acumulación hace que sus «Tarjetas de comando» cuenten como si tuvieran [DescArg1] <plural value=\"[DescArg1]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones. Se elimina al final del turno."
+  },
+  State_152011_Name = {
+    Text = "Diagnóstico"
+  },
+  State_152012_Desc = {
+    Text = "Este turno, cada vez que el Portador recibe daño Activo o de tentáculos, obtiene 1 acumulación de «Registros de diagnóstico» al inicio del siguiente turno. Cada acumulación hace que sus «Tarjetas de comando» cuenten como si tuvieran [DescArg1] <plural value=\"[DescArg1]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones. Se elimina al final del turno."
+  },
+  State_152012_Name = {
+    Text = "Diagnóstico"
+  },
+  State_152013_Desc = {
+    Text = "Cada acumulación hace que las «Tarjetas de comando» del poseedor cuenten como si tuvieran [DescArg2] <plural value=\"[DescArg2]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones.\nCuando se hayan obtenido un total de 5/10/15/20/25 acumulaciones en esta exploración, genera 1 <Chongzubiaoben:«Taxidermia de insecto»> y añádela permanentemente al mazo."
+  },
+  State_152013_Name = {
+    Text = "Registros de diagnóstico"
+  },
+  State_152014_Desc = {
+    Text = "Este turno, cada vez que el Portador recibe daño Activo o de tentáculos, obtiene 1 acumulación de «Registros de diagnóstico» al inicio del siguiente turno. Cada acumulación hace que sus «Tarjetas de comando» cuenten como si tuvieran [DescArg1] <plural value=\"[DescArg1]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones. Se elimina al final del turno."
+  },
+  State_152014_Name = {
+    Text = "Diagnóstico"
+  },
+  State_152015_Desc = {
+    Text = "Este turno, cada vez que el Portador recibe daño Activo o de tentáculos, obtiene 1 acumulación de «Registros de diagnóstico» al inicio del siguiente turno. Cada acumulación hace que sus «Tarjetas de comando» cuenten como si tuvieran [DescArg1] <plural value=\"[DescArg1]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones. Se elimina al final del turno."
+  },
+  State_152015_Name = {
+    Text = "Diagnóstico"
+  },
+  State_152016_Desc = {
+    Text = "Cada acumulación hace que las «Tarjetas de comando» del poseedor cuenten como si tuvieran [DescArg2] <plural value=\"[DescArg2]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones.\nCuando se hayan obtenido un total de 5/10/15/20/25 acumulaciones en esta exploración, genera 1 <Chongzubiaoben:«Taxidermia de insecto»> y añádela permanentemente al mazo."
+  },
+  State_152016_Name = {
+    Text = "Registros de diagnóstico"
+  },
+  State_152017_Desc = {
+    Text = "Cada acumulación hace que las «Tarjetas de comando» del poseedor cuenten como si tuvieran [DescArg2] <plural value=\"[DescArg2]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones.\nCuando se hayan obtenido un total de 5/10/15/20/25 acumulaciones en esta exploración, genera 1 <Chongzubiaoben:«Taxidermia de insecto»> y añádela permanentemente al mazo."
+  },
+  State_152017_Name = {
+    Text = "Registros de diagnóstico"
+  },
+  State_152018_Desc = {
+    Text = "Cada acumulación hace que las «Tarjetas de comando» del poseedor cuenten como si tuvieran [DescArg2] <plural value=\"[DescArg2]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>, con un máximo de 5 acumulaciones.\nCuando se hayan obtenido un total de 5/10/15/20/25 acumulaciones en esta exploración, genera 1 <Chongzubiaoben:«Taxidermia de insecto»> y añádela permanentemente al mazo."
+  },
+  State_152018_Name = {
+    Text = "Registros de diagnóstico"
+  },
+  State_152061_Desc = {
+    Text = "FUE generada por todos los Despertados +[DescArg1]%."
+  },
+  State_152061_Name = {Text = "Sprint"},
+  State_152062_Desc = {
+    Text = "Equipo Único: El \"Exaltar\" del portador genera +<WeaponEffect_Num:[StateArg1]%> de Escudo Base y STR fija."
+  },
+  State_152064_Desc = {
+    Text = "Por cada capa, el Daño Final de las Tarjetas de comando de Ogier el Perjuro aumenta un [DescArg2]%, el número de cartas robadas al inicio del turno –1, el Daño Crítico aumenta un [DescArg3]%, límite de [DescArg1] capas, no se elimina al finalizar la batalla."
+  },
+  State_152064_Name = {
+    Text = "<AnYong1:Resaca>"
+  },
+  State_152067_Desc = {
+    Text = "Blindaje de \"Defensa\" +64% y obtiene STR temporal equivalente al 32% de la FUE Permanente actual."
+  },
+  State_152067_Name = {
+    Text = "Cargar hacia la gloria"
+  },
+  State_152068_Desc = {
+    Text = "Cuando se juega una \"Habilidad\" de Ogier: Juramentado, consume 1 acumulación para robar 1 de sus cartas de Defensa. La carta robada obtiene Retener hasta que se juegue. Máx. [DescArg1] acumulaciones. \"Culpa\" persiste entre batallas."
+  },
+  State_152068_Name = {
+    Text = "<ZiZui1:Culpa>"
+  },
+  State_152071_Desc = {
+    Text = "Equipo Único: El \"Exaltar\" del portador genera +<WeaponEffect_Num:[StateArg1]%> de Escudo Base y STR fija. La \"Defensa\" del portador genera +<WeaponEffect_Num:[StateArg2]%> de Escudo Base. Tras jugar \"Defensa\", el portador obtiene STR igual al <WeaponEffect_Num:[StateArg3]%> del ATQ del portador."
+  },
+  State_152072_Desc = {
+    Text = "Por cada capa, el Daño Final de las Tarjetas de comando de Ogier el Perjuro aumenta un [DescArg2]%, el número de cartas robadas al inicio del turno –1, límite de [DescArg1] capas, no se elimina al finalizar la batalla."
+  },
+  State_152072_Name = {
+    Text = "<AnYong1:Resaca>"
+  },
+  State_152073_Desc = {
+    Text = "Generación de Blindaje y Recuperación de PV de todos los Despertados -[DescArg1]%. Al inicio del turno, todos los Despertados obtienen [DescArg2] de Alienación."
+  },
+  State_152073_Name = {
+    Text = "Carga precipitada"
+  },
+  State_152087_Desc = {
+    Text = "Cartas añadidas: [DescArg1]. <DerivativeCardKeywords_165:\"Poción\"> gana el efecto: Los efectos de las Recetas: Golpe Básico, Defensa Básica y Habilidad +[DescArg2]%."
+  },
+  State_152087_Name = {
+    Text = "Receta: Mejora"
+  },
+  State_152088_Desc = {
+    Text = "Cartas añadidas: [DescArg2]. <DerivativeCardKeywords_165:\"Poción\"> gana el efecto: Obtienes [Power:DescArg1] <PowerIconKeywords:STR>."
+  },
+  State_152088_Name = {
+    Text = "Receta: Golpe Básico"
+  },
+  State_152089_Desc = {
+    Text = "Cartas añadidas: [DescArg1]. Preparar con vacío no produce nada útil."
+  },
+  State_152089_Name = {
+    Text = "Receta: Síntoma"
+  },
+  State_152090_Desc = {
+    Text = "Cartas añadidas: [DescArg1]. <DerivativeCardKeywords_165:\"Poción\"> gana el efecto: Añade [DescArg1] <DerivativeCardKeywords_115:\"Adv. Insight\"> a tu mano."
+  },
+  State_152090_Name = {
+    Text = "Receta: Habilidad"
+  },
+  State_152091_Desc = {
+    Text = "Cartas añadidas: [DescArg1]. Preparar con vacío no produce nada útil."
+  },
+  State_152091_Name = {
+    Text = "Receta: Estado"
+  },
+  State_152092_Desc = {
+    Text = "Cartas añadidas: [DescArg2]. <DerivativeCardKeywords_165:\"Poción\"> gana el efecto: Obtienes <Block:[Block:DescArg1]> de Blindaje."
+  },
+  State_152092_Name = {
+    Text = "Receta: Defensa básica"
+  },
+  State_152101_Desc = {
+    Text = "Este turno, las «Tarjetas de comando» cuentan como si tuvieran [Layer] <plural value=\"[Layer]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <PowerKeywords:Refuerzo>."
+  },
+  State_152101_Name = {
+    Text = "La clínica de Imago"
+  },
+  State_152115_Desc = {
+    Text = "Este efecto solo se puede activar una vez por turno."
+  },
+  State_152115_Name = {
+    Text = "<TurnUniqueKeywords:Único por turno>"
+  },
+  State_152118_Desc = {
+    Text = "Prueba.\nEl valor del atributo test_expect_new_cost del jugador determina a cuánto cambiará la Aritmética actual tras jugar esta carta. Sujeto a las reglas del límite máximo. Debe combinarse con <BlueKeyWord:Estado@Prueba_Establecer Aritmética actual_Monitoreo> para su verificación."
+  },
+  State_152118_Name = {
+    Text = "Prueba · Instrucciones de operación"
+  },
+  State_152119_Desc = {
+    Text = "Prueba.\nLa escucha de <BlueKeyWord:tras consumir Aritmética> se ha activado [Layer] veces."
+  },
+  State_152119_Name = {
+    Text = "Prueba · Instrucciones de operación 2"
+  },
+  State_152120_Desc = {
+    Text = "Prueba.\nMonitorea los eventos <BlueKeyWord:Tras obtener Aritmética> y <BlueKeyWord:Tras consumir Aritmética>."
+  },
+  State_152120_Name = {
+    Text = "Prueba · Monitoreo de Aritmética"
+  },
+  State_152121_Desc = {
+    Text = "Prueba.\nEl monitoreo <BlueKeyWord:Tras obtener Aritmética> se ha activado [Layer] veces."
+  },
+  State_152121_Name = {
+    Text = "Prueba · Instrucciones de operación 1"
+  },
+  State_152165_Desc = {
+    Text = "El efecto final del daño infligido por esta carta, el Aumento de DAÑ de Fuerza y daño de tentáculos fijo, el Veneno fijo y el Contrataque fijo aumenta un [DescArg2]%, y el efecto final del Blindaje fijo, la recuperación de PV fija y STR▼ infligidos aumenta un [DescArg1]%. Se elimina al final del turno o tras Jugar."
+  },
+  State_152165_Name = {
+    Text = "<TempPowerKeywords1:Mejorar Temporal [DescArg1]>"
+  },
+  State_152219_Desc = {
+    Text = "Cartas añadidas: [DescArg1]. <DerivativeCardKeywords_165:\"Poción\"> gana el efecto: Añade a tu mano las cartas de Despertar introducidas en el <DerivativeCardKeywords_164:\"Caldero\"> y establece su Coste de Aritmética en 0."
+  },
+  State_152219_Name = {
+    Text = "Receta: Activar"
+  },
+  State_152225_Desc = {
+    Text = "Prueba.\nTras aplicar el estado actual y al inicio del turno, se cambiará la Aritmética a 7 puntos mediante <BlueKeyWord:Establecer Aritmética actual>."
+  },
+  State_152225_Name = {
+    Text = "Prueba · Establecer Aritmética"
+  },
+  State_152240_Desc = {
+    Text = "Los siguientes [Layer] \"golpear\" surten efecto 1 vez más."
+  },
+  State_152240_Name = {
+    Text = "Nuevo nacido de la tierra de la Marea Negra"
+  },
+  State_152241_Desc = {
+    Text = "Al inicio de la exploración, genera 1 carta <FallNight[StateArg2]:«Caer en la noche»> en el mazo. <SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152241_Name = {
+    Text = "De la oscuridad a la oscuridad"
+  },
+  State_152241_WeaponDesc = {
+    Text = "Tras el inicio de la exploración, genera 1 <FallNight[StateArg2]:\"Caída en la noche\"> en el mazo. <SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152251_Desc = {
+    Text = "Cada acumulación aumenta la FUE generada por todos los Despertados en un 4%. Máx. 8 acumulaciones."
+  },
+  State_152251_Name = {Text = "Sprint"},
+  State_152252_Desc = {
+    Text = "Cada acumulación reduce la generación de Blindaje y la Recuperación de PV de todos los Despertados en un 4% y otorga a todos los Despertados 4 de Alienación al inicio del turno. Máx. 16 acumulaciones."
+  },
+  State_152252_Name = {
+    Text = "Carga precipitada"
+  },
+  State_152316_Desc = {
+    Text = "Añade 3 Golpes Básicos. <DerivativeCardKeywords_165:\"Poción\"> obtiene el efecto: Llena tu mano con cartas aleatorias de \"Golpe Básico\" de los Despertados desplegados con <DepleteIconKeywords:Agotamiento>; se activan 1 vez adicional al jugarlas."
+  },
+  State_152316_Name = {
+    Text = "<Red:Refuerzo>"
+  },
+  State_152317_Desc = {
+    Text = "Añade 3 de Defensa básica. <DerivativeCardKeywords_165:\"Poción\"> obtiene el efecto: Llena tu mano con cartas aleatorias de \"Defensa básica\" de los Despertados desplegados con <DepleteIconKeywords:Agotar>; se activan 1 vez adicional al jugarlas."
+  },
+  State_152317_Name = {
+    Text = "<Red:Refuerzo>"
+  },
+  State_152318_Desc = {
+    Text = "Añade 3 de \"Habilidad. <DerivativeCardKeywords_165:\"Poción\"> obtiene el efecto: Llena tu mano con cartas aleatorias de \"Habilidad\" de los Despertados desplegados con <DepleteIconKeywords:Agotar>; se activan 1 vez adicional al jugarlas."
+  },
+  State_152318_Name = {
+    Text = "<Red:Refuerzo>"
+  },
+  State_152325_Desc = {
+    Text = "Añade 3 \"Cartas de comando\" de distintos Despertados, incluyendo al menos dos de estas: \"Golpe Básico\", \"Defensa básica\" y \"Habilidad\". <DerivativeCardKeywords_165:\"Poción\"> obtiene el efecto: El próximo Exaltar de los Despertados cuyas cartas se añadieron se considera una Sobreexaltación. Si ya es una Sobreexaltación, restaura en su lugar el 100 % de Alienación básica."
+  },
+  State_152325_Name = {
+    Text = "<Purple:Guardia imperial>"
+  },
+  State_152326_Desc = {
+    Text = "Añade \"Golpe Básico\", \"Defensa básica\" y \"Habilidad\" del mismo Despertado. <DerivativeCardKeywords_165:\"Poción\"> obtiene el efecto: Ese Despertado obtiene <Yellow:[DescArg1]> de Alienación fija al comienzo de cada turno."
+  },
+  State_152326_Name = {
+    Text = "<Yellow:Ardor>"
+  },
+  State_152327_Desc = {
+    Text = "Añade 3 Tarjetas de comando idénticas no Derivadas. <DerivativeCardKeywords_165:\"Poción\"> gana el efecto: Daño Final +[DescArg1]%. Blindaje y Recuperación de PV generados +[DescArg1]%."
+  },
+  State_152327_Name = {
+    Text = "<WhiteQuality:Sopa de bruja>"
+  },
+  State_152328_Desc = {
+    Text = "<AwakerName:[DescArg1]> obtiene <Yellow:[Layer]> de Alienación fija al comienzo de cada turno."
+  },
+  State_152328_Name = {
+    Text = "<Yellow:Ardor>"
+  },
+  State_152330_Desc = {
+    Text = "No se puede jugar"
+  },
+  State_152330_Name = {
+    Text = "No se puede ejecutar"
+  },
+  State_152330_WeaponDesc = {
+    Text = "No se puede jugar la carta"
+  },
+  State_152342_Desc = {
+    Text = "Magnitud: [DescArg1]. Las acumulaciones indican el primario estelar (Rojo 1/Azul 2/Verde 3)"
+  },
+  State_152342_Name = {
+    Text = "Constelación 2"
+  },
+  State_152343_Desc = {
+    Text = "Magnitud: [DescArg1]. Las acumulaciones indican el primario estelar (Rojo 1/Azul 2/Verde 3)"
+  },
+  State_152343_Name = {
+    Text = "Constelación 3"
+  },
+  State_152344_Desc = {
+    Text = "Magnitud: [DescArg1]. Las acumulaciones indican el primario estelar (Rojo 1/Azul 2/Verde 3)"
+  },
+  State_152344_Name = {
+    Text = "Constelación 1"
+  },
+  State_152347_Desc = {
+    Text = "Obtén [Power:DescArg1] de <PowerIconKeywords:Fuerza>"
+  },
+  State_152359_Desc = {
+    Text = "Vacío sin sentido, sin efecto especial"
+  },
+  State_152360_Desc = {
+    Text = "Obtienes <Block:[Block:DescArg1]> de Blindaje"
+  },
+  State_152361_Desc = {
+    Text = "Añade a tu mano las cartas de Despertar introducidas en el <DerivativeCardKeywords_164:\"Caldero\"> y establece su Coste de Aritmética en 0"
+  },
+  State_152362_Desc = {
+    Text = "Añade [DescArg1] <DerivativeCardKeywords_115:\"Adv. Insight\"> a tu mano"
+  },
+  State_152363_Desc = {
+    Text = "Vacío sin sentido, sin efecto especial"
+  },
+  State_152364_Desc = {
+    Text = "Vacío sin sentido, sin efecto especial"
+  },
+  State_152377_Desc = {
+    Text = "Al jugarla, genera 1 <DerivativeCardKeywords_164:\"Caldero\"> y añádelo a tu mano"
+  },
+  State_152542_Desc = {
+    Text = "Cuando se activaría Sueño refinado, consume 1 acumulación para evitar que Vivian se duerma. La ganancia de FUE, la Corrosión y la alienación obtenidas con esa acción aumentan un [DescArg1]%. Se eliminan todas las acumulaciones al final del turno."
+  },
+  State_152542_Name = {
+    Text = "<WrathKeywords1:Ira hirviente>"
+  },
+  State_152833_Desc = {
+    Text = "Antes de morir, otorga a todos los aliados [DescArg1] de FUE por cada acumulación de Contención. Cambia su intención a «Autodestrucción» después de 6 turnos."
+  },
+  State_152833_Name = {Text = "Maldición"},
+  State_152834_Desc = {
+    Text = "Esta Tarjeta de comando ha sido contenida por el Disolvente de Vasijas y se devolverá cuando este muera."
+  },
+  State_152834_Name = {Text = "Contenido"},
+  State_152835_Desc = {
+    Text = "¡La carta fue manipulada! Recibe [Layer] de daño al jugarse. Reduce las acumulaciones de <CardKeyWord:Sabotaje> a la mitad."
+  },
+  State_152835_Name = {
+    Text = "<CardKeyWord:Destrucción Sigilosa>"
+  },
+  State_152836_Desc = {
+    Text = "Contiene [DescArg1] <plural value=\"[DescArg1]\" singular=\"Tarjeta de comando\" plural=\"Tarjetas de comando\">. Las tarjetas de comando contenidas se devuelven antes de que esta unidad muera y potencian «Fascinación» y «Maldición»."
+  },
+  State_152836_Name = {
+    Text = "Contención"
+  },
+  State_152858_Desc = {
+    Text = "Registra el número de cartas contenidas. Las Tarjetas de comando contenidas se devuelven antes de que esta unidad muera y potencian «Fascinación» y «Maldición»."
+  },
+  State_152858_Name = {
+    Text = "Contención"
+  },
+  State_152890_Desc = {
+    Text = "Cada acumulación reduce en un 20% el Daño Final, la Recuperación de PV y el Escudo del personaje otorgados por uno mismo, hasta un máximo de 5 acumulaciones. +1 acumulación al final del turno, -1 acumulación al jugar una Tarjeta de comando. Al alcanzar 5 acumulaciones, elimina Entrelazados y el 50% de Alienación, y Alienación básica +50."
+  },
+  State_152890_Name = {
+    Text = "<BoneHitKeywords:Entrelazados>"
+  },
+  State_152892_Desc = {
+    Text = "Cuando un Despertado juega una carta, consume 1 acumulación para infligirle 2 acumulaciones de Entrelazados."
+  },
+  State_152892_Name = {
+    Text = "Zarcillo viscoso"
+  },
+  State_152894_Desc = {
+    Text = "Gana 1 acumulación de Tentáculo pegajoso al final del turno."
+  },
+  State_152894_Name = {
+    Text = "Cerrojo espiritual"
+  },
+  State_152895_Desc = {
+    Text = "Alienación básica +50."
+  },
+  State_152895_Name = {Text = "Florecido"},
+  State_152896_Desc = {
+    Text = "Cada acumulación reduce en un 20% el Daño Final, la Recuperación de PV y el Escudo del personaje otorgados por el Despertado, hasta un máximo de 5 acumulaciones. +1 acumulación al final del turno, -1 acumulación al jugar una Tarjeta de comando. Al alcanzar 5 acumulaciones, elimina Entrelazados y el 50% de Alienación, y Alienación básica +50."
+  },
+  State_152896_Name = {
+    Text = "<BoneHitKeywords:Entrelazados>"
+  },
+  State_152897_Desc = {
+    Text = "Obtienes 1 capa de <WrathKeywords1:Ira hirviente>.\nSegún el material introducido, obtienes diferentes efectos:\n\"Hierba de arroyo\": Roba 2 cartas.\n\"Lirio perlado\": Obtienes 2 puntos de Aritmética.\n\"Baya Aullido\": Todos los Despertados obtienen 10 puntos fijos de Alienación.\nLos materiales seleccionados se eliminan del depósito de materiales, y se reinicia cuando todos los materiales han sido seleccionados."
+  },
+  State_152897_Name = {
+    Text = "<MatterKeywords:Pociones>"
+  },
+  State_152898_Desc = {
+    Text = "Cuando se activaría Sueño refinado, consume 1 acumulación para evitar que Vivian se duerma. La ganancia de FUE, la Corrosión y la alienación obtenidas con esa acción aumentan un [DescArg1]%. Se eliminan todas las acumulaciones al final del turno."
+  },
+  State_152898_Name = {
+    Text = "<WrathKeywords:Ira hirviente>"
+  },
+  State_152904_Desc = {
+    Text = "\"golpear\" surte efecto 1 vez adicional. <TurnUniqueKeywords:Único por turno>: Al jugar \"golpear\", roba 1 \"Lanza mancillada por el pecado\"."
+  },
+  State_152904_Name = {
+    Text = "Recordado por el Destello"
+  },
+  State_152906_Desc = {
+    Text = "Al final del turno, PV Max +0.5% por cada Despertado «Entrelazado»."
+  },
+  State_152906_Name = {
+    Text = "Propagación de la podredumbre onírica"
+  },
+  State_152946_Desc = {
+    Text = "Daño Activo recibido -[Layer]%. Tras recibir daño Activo o de tentáculos, «Huésped simbiótico» recibe <FixedDamage:DMG Puro> equivalente al [DescArg1]% del daño. Al morir, «Huésped simbiótico» obtiene [DescArg2] <plural value=\"[DescArg2]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <ReinforcePVEKeywords:Fortaleza temporal>"
+  },
+  State_152946_Name = {Text = "Empatía"},
+  State_152948_Desc = {
+    Text = "Al comienzo del combate, otorga «Empatía» a los demás aliados. El Daño Activo y el Daño de tentáculos recibidos se reducen en [Layer]%, pero las demás unidades con «Empatía» reciben <FixedDamage:DMG Puro> equivalente a [DescArg1]% del Daño. Mientras haya otros aliados con «Empatía» en el campo, el Daño infligido por sí mismo aumenta un 20%."
+  },
+  State_152948_Name = {
+    Text = "Huésped simbiótico"
+  },
+  State_152976_Name = {
+    Text = "Recuento de simbiontes"
+  },
+  State_152980_Desc = {
+    Text = "Vacío sin sentido, sin efecto especial"
+  },
+  State_153000_Desc = {
+    Text = "Al comienzo del combate, otorga «Empatía» a los demás aliados. El Daño Activo y el Daño de tentáculos recibidos se reducen en [Layer]%, pero las demás unidades con «Empatía» reciben <FixedDamage:DMG Puro> equivalente a [DescArg1]% del Daño. Mientras haya otros aliados con «Empatía» en el campo, el Daño infligido por sí mismo aumenta un 30%."
+  },
+  State_153000_Name = {
+    Text = "Huésped simbiótico"
+  },
+  State_153022_Desc = {
+    Text = "Si hay espacios vacíos delante, pierde 1 acumulación después de la acción e invoca 1 «Disolvente de flora»."
+  },
+  State_153022_Name = {
+    Text = "Pacto mutuo: Disolvente de flora"
+  },
+  State_153068_Desc = {
+    Text = "Asterismos en órbita: [DescArg1]"
+  },
+  State_153068_Name = {Text = "Órbita"},
+  State_153069_Desc = {
+    Text = "Secuencia: [DescArg1] (Mixta 1/Ordenada 2/Uniforme 3)"
+  },
+  State_153069_Name = {Text = "Secuencia"},
+  State_153075_WeaponDesc = {
+    Text = "Después de que comience la batalla, esta carta quedará fijada en la mano"
+  },
+  State_153126_Desc = {
+    Text = [[
+<AwakerName:[DescArg1]>: [DescArg2] acumulaciones.
+<AwakerName:[DescArg3]>: [DescArg4] acumulaciones.
+<AwakerName:[DescArg5]>: [DescArg6] acumulaciones.
+<AwakerName:[DescArg7]>: [DescArg8] acumulaciones.
+]]
+  },
+  State_153126_Name = {
+    Text = "Entrelazados"
+  },
+  State_153131_Desc = {
+    Text = "El Daño Final, la Recuperación de PV y el Escudo del personaje otorgados por uno mismo -[DescArg1]%."
+  },
+  State_153131_Name = {
+    Text = "<BlueKeyWord:Entrelazados [Layer]>"
+  },
+  State_153169_Desc = {
+    Text = "El Daño Final de todos los Despertados +[DescArg1]%, y el Blindaje y la Recuperación de PV generados +[DescArg1]%."
+  },
+  State_153169_Name = {
+    Text = "<WhiteQuality:Sopa de bruja>"
+  },
+  State_153175_Desc = {
+    Text = "Al final del turno, si las acumulaciones de este Estado son mayores o iguales a los PV del objetivo, elimina todo el <MonsterCutKeywords:Veredicto Final> y mata al objetivo al instante."
+  },
+  State_153175_Name = {
+    Text = "<PurpleKeyWord:Veredicto Final>"
+  },
+  State_153200_Desc = {
+    Text = "Todo el Daño recibido aumenta un 50%."
+  },
+  State_153200_Name = {
+    Text = "Desactivado temporalmente"
+  },
+  State_153201_Desc = {
+    Text = "Mientras existan otros aliados, obtén 50 acumulaciones de <ReinforcePVEKeywords:Fortaleza> y aplica [DescArg1] <plural value=\"[DescArg1]\" singular=\"acumulación\" plural=\"acumulaciones\"> de <MonsterCutKeywords:Veredicto Final> al enemigo al final de cada turno.\nSi no existen otros aliados y se eliminan todas las acumulaciones de <MutualAid4:Pacto mutuo: Servidor del Abismo>, destruye permanentemente <RetainIconKeywordsColour:Capullo del Destino>."
+  },
+  State_153201_Name = {
+    Text = "Teatro del Tejido del Destino"
+  },
+  State_153202_Desc = {
+    Text = "Al comienzo de cada turno, <AshesPastKeyWord:Ceniza ancestral> +[DescArg1]. Cuando se elimine por completo la <AshesPastKeyWord:Ceniza ancestral>, reduce el <MonsterCutKeywords:Veredicto Final> del enemigo en una cantidad equivalente al 20% de sus PV Max."
+  },
+  State_153202_Name = {
+    Text = "Brasas del destino"
+  },
+  State_153204_Name = {
+    Text = "Estado@Despertado Nefruri Secuaz: Escucha de muerte"
+  },
+  State_153205_Desc = {
+    Text = "Si hay espacios vacíos delante, pierde 1 acumulación después de la acción e invoca 1 «Araña Abisal» o «Araña fría»."
+  },
+  State_153205_Name = {
+    Text = "Pacto mutuo: Servidor del Abismo"
+  },
+  State_153208_Desc = {
+    Text = "Esta unidad no perderá más del [DescArg1]% de sus PV Max de una sola vez."
+  },
+  State_153208_Name = {
+    Text = "Coco del destino"
+  },
+  State_153220_Name = {
+    Text = "Estado@Despertado Nefruri Secuaz: Marca"
+  },
+  State_153696_Desc = {
+    Text = "El Daño activo y el Daño de tentáculos recibidos este turno aumentan un [DescArg1]%."
+  },
+  State_153696_Name = {
+    Text = "Pacto del templo"
+  },
+  State_153706_Desc = {
+    Text = "Por cada acumulación, el Daño infligido por esta carta, la STR fija y el Aumento de Daño de tentáculos, así como el efecto final de Veneno fijo y Contrataque fijo, aumentan un 2%; el efecto final de Escudo del personaje fijo, Recuperación de PV fija y STR▼ aumenta un 1%."
+  },
+  State_153706_Name = {
+    Text = "<PowerKeywords:Refuerzo>"
+  },
+  State_153707_Desc = {
+    Text = "Equipo Único: Al comienzo de la exploración, añade 1 <Cuimian[StateArg2]:\"Clínica de Imago\"> al mazo.<Chongzubiaoben:>"
+  },
+  State_153707_Name = {
+    Text = "La clínica de Imago"
+  },
+  State_153707_WeaponDesc = {
+    Text = "Al comienzo de la exploración, añade 1 <Cuimian[StateArg2]:\"Clínica de Imago\"> al mazo.<Chongzubiaoben:>"
+  },
+  State_153708_Desc = {
+    Text = "Al final del turno, si las acumulaciones de este Estado son mayores o iguales a los PV del objetivo, elimina todo el <MonsterCutKeywords:Veredicto Final> y mata al objetivo al instante."
+  },
+  State_153708_Name = {
+    Text = "<MonsterCutKeywords:Veredicto Final>"
+  },
+  State_153712_Desc = {
+    Text = "El próximo Exaltar de <AwakerName:[DescArg1]>, <AwakerName:[DescArg2]> y <AwakerName:[DescArg3]> se considera una Sobreexaltación. Si ya es una Sobreexaltación, restaura en su lugar el 100 % de Alienación básica."
+  },
+  State_153712_Name = {
+    Text = "<Purple:Guardia imperial>"
+  },
+  State_153927_Desc = {
+    Text = "<PVPWeaponKeywords:Rueda del destino>: No configurado"
+  },
+  State_153927_Name = {
+    Text = "Tulu: SoberanoSR(Texto Temporal)"
+  },
+  State_153930_Desc = {
+    Text = "Tulu: Soberano puede consumirla para obtener mejoras."
+  },
+  State_153930_Name = {
+    Text = "<BlueKeyWord:Inscripción de memoria>"
+  },
+  State_153991_Desc = {
+    Text = "Cuando se resuelva este efecto, el Despertado se dormirá y no podrá actuar durante el resto de este turno."
+  },
+  State_153991_Name = {
+    Text = "<CardKeyWord:Sueño refinado>"
+  },
+  State_153993_Desc = {
+    Text = "Cuando se resuelva este efecto, el Despertado se dormirá y no podrá actuar durante el resto de este turno."
+  },
+  State_153993_Name = {
+    Text = "<CardKeyWord:Sueño refinado>"
+  },
+  State_154016_Desc = {
+    Text = "Equipo Único: Los efectos fijos de <Corrosion:Corrosión> del Portador +<WeaponEffect_Num:[StateArg1]%>, y la Recuperación de PV fija por Exaltar +<WeaponEffect_Num:[StateArg2]%>."
+  },
+  State_154016_WeaponDesc = {
+    Text = "Los efectos fijos de <Corrosion:Corrosión> del Portador +<WeaponEffect_Num:[StateArg1]%>, y la Recuperación de PV fija por Exaltar +<WeaponEffect_Num:[StateArg2]%>."
+  },
+  State_154017_Desc = {
+    Text = "Equipo Único: Los efectos fijos de <Corrosion:Corrosión> del Portador +<WeaponEffect_Num:[StateArg1]%>, y la Recuperación de PV fija por Exaltar +<WeaponEffect_Num:[StateArg2]%>. Tras liberar Exaltar, el Portador obtiene <WeaponEffect_Num:[StateArg3]%> de su FUE Permanente actual como STR temporal. Enfriamiento de 3 turnos."
+  },
+  State_154017_WeaponDesc = {
+    Text = "Los efectos fijos de <Corrosion:Corrosión> del Portador +<WeaponEffect_Num:[StateArg1]%>, y la Recuperación de PV fija por Exaltar +<WeaponEffect_Num:[StateArg2]%>. Tras liberar Exaltar, el Portador obtiene <WeaponEffect_Num:[StateArg3]%> de su FUE Permanente actual como STR temporal. Enfriamiento de 3 turnos."
+  },
+  State_154024_Desc = {
+    Text = "Único por turno: después de que Vivian juegue un \"Golpe\" o una \"Defensa\" básica, roba 1 de sus Habilidades, priorizando una que no esté ya en la Mano."
+  },
+  State_154024_Name = {
+    Text = "Dios sapo impuro"
+  },
+  State_154040_Desc = {
+    Text = "No se puede liberar el estallido de locura, se elimina 1 capa al final del turno"
+  },
+  State_154040_Name = {
+    Text = "<Seal1:Sello de Alienación>"
+  },
+  State_154061_Desc = {
+    Text = "Primario estelar: [DescArg1] (Mixto 1/Tricolor 2/Monocromo 3)"
+  },
+  State_154061_Name = {
+    Text = "Primario estelar"
+  },
+  State_154072_Desc = {
+    Text = "Retira la carta del mazo durante este combate."
+  },
+  State_154072_Name = {
+    Text = "<DepleteIconKeywords2:Agotar>"
+  },
+  State_154072_WeaponDesc = {
+    Text = "Después de jugar, la carta no irá al montón de descarte, no podrá usarse nuevamente en esta batalla"
+  },
+  State_154082_Desc = {
+    Text = "Este turno, las Cartas de comando aplican un 100 % de <CutKeywords:Veredicto Final> al infligir Daño. Por cada Carta de comando jugada, reduce en un 2 % el Daño activo y el Daño de tentáculos infligido por los enemigos este turno."
+  },
+  State_154082_Name = {
+    Text = "Convocatoria del Teatro del destino"
+  },
+  State_154083_Desc = {
+    Text = "Daño activo y Daño de tentáculos infligido -[DescArg1]%."
+  },
+  State_154083_Name = {
+    Text = "Convocatoria del Teatro del destino"
+  },
+  State_154087_Desc = {
+    Text = "Latencia [Layer]: Activa una vez más el efecto del Teatro del destino."
+  },
+  State_154087_Name = {
+    Text = "Teatro del destino - Latencia [Layer]"
+  },
+  State_154097_Desc = {
+    Text = "El siguiente Exaltar de cualquier Despertado se considera una Sobreexaltación. Si ya es una Sobreexaltación, restaura un 100% de Alienación básica. Después de liberarlo, roba todas las Tarjetas de comando de ese Despertado y fija su Coste de Aritmética en 0."
+  },
+  State_154097_Name = {
+    Text = "Prueba del Rey Dios"
+  },
+  State_154098_Desc = {
+    Text = "Tras elegir una facción para reunir, añade 1 \"Brillo de llave plateada\" a tu mano"
+  },
+  State_154099_Desc = {
+    Text = "Al consumirse, otorga [DescArg1] de Alienación a todos los Despertados"
+  },
+  State_154104_Desc = {
+    Text = "Cada preparación aumenta en 3 la cuenta regresiva del \"Caldero\". \nCada \"Caldero\" se puede preparar hasta [DescArg1] veces ([DescArg2]/[DescArg1]). \nSi no tienes un Caldero en la mano: genera 1 Caldero y elige 1 tipo de poción para preparar.\nSi ya tienes un Caldero en la mano: en su lugar, todos los efectos de la poción aumentan un 100% y obtienes +1 acumulación de \"Ira hirviente\"."
+  },
+  State_154104_Name = {
+    Text = "<LianyaoKeywords:Preparar>"
+  },
+  State_154114_Desc = {
+    Text = "Prueba. Trata el descenso al Reino Divino como si ya hubiera sido activado."
+  },
+  State_154114_Name = {
+    Text = "Prueba: Indicador de descenso al Reino Divino 1"
+  },
+  State_154115_Desc = {
+    Text = "Prueba. Activa el descenso al Reino Divino tras escuchar la muerte del jugador."
+  },
+  State_154115_Name = {
+    Text = "Prueba: Gestor del descenso al Reino Divino"
+  },
+  State_154116_Desc = {
+    Text = "Prueba. Inicialización del mecanismo de descenso al Reino Divino."
+  },
+  State_154116_Name = {
+    Text = "Prueba: Inicialización del descenso al Reino Divino"
+  },
+  State_154124_Desc = {
+    Text = "Prueba. Trata el descenso al Reino Divino como si ya se hubiera salido de él."
+  },
+  State_154124_Name = {
+    Text = "Prueba: Indicador de descenso al Reino Divino 2"
+  },
+  State_154164_Desc = {
+    Text = "Obtienes 1 capa de <WrathKeywords1:Ira hirviente>, y todos los enemigos reciben un Aumento de DAÑO de 10% de daño activo o de tentáculos durante este turno.\nSegún el material introducido, obtienes diferentes efectos:\n\"Hierba de arroyo\": Roba 2 cartas.\n\"Lirio perlado\": Obtienes 2 puntos de Aritmética.\n\"Baya Aullido\": Todos los Despertados obtienen 10 puntos fijos de Alienación.\nLos materiales seleccionados se eliminan del depósito de materiales, y se reinicia cuando todos los materiales han sido seleccionados."
+  },
+  State_154164_Name = {
+    Text = "<MatterKeywords:Pociones>"
+  },
   State_19507_Desc = {
-    Text = "Antes del comienzo de la siguiente ronda, el daño de ataque activo y el número de capas de sangrado aumentan en un 25%, lo cual se anula al aplicarse con refuerzo."
+    Text = "El Daño Activo y las acumulaciones de Sangrar recibidas aumentan un 25 % hasta el inicio del siguiente turno, se anula con acumulaciones de Fortaleza."
   },
   State_19507_Name = {
     Text = "<PVPVulnerabilityIconColour:vulnerable>"
@@ -4863,7 +5749,7 @@ Aliados
     Text = "<PVPVoidKeyColour:Oblivion>"
   },
   State_19509_Desc = {
-    Text = "Cambiar temporalmente la carta Aritmética. __ \"Solo para uso en desarrollo\""
+    Text = "Cambiar temporalmente la aritmética de la carta."
   },
   State_19509_Name = {
     Text = "Cambio permanente de la potencia de cálculo de las cartas"
@@ -4875,29 +5761,29 @@ Aliados
     Text = "La muerte activa la sustitución de cartas de mano por Ilusión"
   },
   State_19513_Name = {
-    Text = "Aplica combate a muerte __ \"Por desarrollo solamente\""
+    Text = "aplicar el duelo a muerte"
   },
   State_19516_Name = {
-    Text = "Cambiar temporalmente la carta Aritmética __ \"Solo para uso en desarrollo\""
+    Text = "Cambiar temporalmente la potencia de cálculo de la carta"
   },
   State_19517_Desc = {
     Text = "Por cada 2% de PV perdidos, obtén 1 punto de Aliemus"
   },
   State_19517_Name = {
-    Text = "Recibir daño otorga Locura __ \"Para uso de desarrollo únicamente\""
+    Text = "Obtener Aliemus al recibir Daño"
   },
   State_19519_Desc = {
-    Text = "Después de usar \"Golpe\", consume todas las capas; cada capa aumenta el daño causado por este \"Golpe\" en un 50%, apilándose hasta 5 capas. (Actualmente aumentado en [DescArg1]%)"
+    Text = "Al usar \"golpear\", consume todas las capas, cada capa aumenta el daño causado por este \"golpear\" en un 50%, acumulándose hasta un máximo de 5 capas. (Actualmente, se ha aumentado en [DescArg1]%)"
   },
   State_19519_Name = {Text = "Cargar"},
   State_19521_Desc = {
-    Text = "Cada capa aumenta todo el daño infligido en esta batalla en 1 punto, no se puede dispelir."
+    Text = "Cada capa aumenta en 1 todo el daño causado en esta batalla, no se puede disipar"
   },
   State_19521_Name = {
     Text = "<PowerColourKeywords:Fuerza>"
   },
   State_19522_Name = {
-    Text = "Cambiar temporalmente la carta Aritmética __ \"Solo para uso en desarrollo\""
+    Text = "Cambiar temporalmente la potencia de cálculo de la carta"
   },
   State_19523_Name = {
     Text = "Cambio permanente de la potencia de cálculo de las cartas"
@@ -4909,10 +5795,10 @@ Aliados
     Text = "Contrataque"
   },
   State_19525_Desc = {
-    Text = "Retira el escudo del Despertador antes de que comience la ronda __ \"Solo para uso de desarrollo\""
+    Text = "Elimina el Escudo del personaje del Cuerpo Despertado antes de que comience el turno"
   },
   State_19525_Name = {
-    Text = "Retira el escudo del personaje antes de que comience la ronda __ \"Solo para uso de desarrollo\""
+    Text = "Elimina el Escudo del personaje antes de que comience el turno"
   },
   State_19527_Desc = {
     Text = "Cada acumulación aumenta el Coste de Aritmética de las \"habilidades\" en +1 este turno, hasta un máximo de 3 acumulaciones. Al jugarla, si las acumulaciones son mayores que 1, se reducen en 1."
@@ -4927,10 +5813,10 @@ Aliados
     Text = "<SilverKeyColour:Llave>"
   },
   State_19529_Desc = {
-    Text = "Cada vez que juegas otra carta, reduce el Coste de Aritmética de esta carta en 1 para la siguiente jugada; después de jugar esta carta, devuélvela a tu mano y aumenta su Coste de Aritmética en 1, luego descártala al final del turno."
+    Text = "Puede jugarse [Layer] veces; cada vez que juegues otra carta, el coste de cálculo de esta carta al jugarla la próxima vez se reduce en 1."
   },
   State_19529_Name = {
-    Text = "<CardKeyWord:Fantasma>"
+    Text = "<CardKeyWord:fantasma [Layer]>"
   },
   State_19530_Desc = {
     Text = "Los oponentes deben priorizar a esta unidad para ataques y habilidades de objetivo único.\nAl activarse: Propio: Elimina el sigilo actual. Aliados: Elimina su Pulla. Enemigos: Disipa todo el sigilo enemigo."
@@ -4949,7 +5835,7 @@ Aliados
     Text = "<WeaknessColour:Debilidad>"
   },
   State_19534_Desc = {
-    Text = "Antes del comienzo de la siguiente ronda, el daño de ataque activo y el número de capas de sangrado aumentan en [DescArg1]%, lo cual se anula al aplicarse con refuerzo."
+    Text = "El Daño Activo y las Acumulaciones de Sangrar recibidos +[DescArg1]% hasta el inicio del siguiente turno, se anula con las Acumulaciones de Fortaleza."
   },
   State_19534_Name = {Text = "Vulnerable"},
   State_19535_Desc = {
@@ -4957,10 +5843,10 @@ Aliados
   },
   State_19535_Name = {Text = "Pulla"},
   State_19536_Desc = {
-    Text = "Gana 10 Locura al final de la ronda__ \"Uso solo para desarrollo\""
+    Text = "Al final del turno, obtén 10 de Aliemus"
   },
   State_19536_Name = {
-    Text = "Gana activación de locura al final de la ronda__ \"Uso solo para desarrollo\""
+    Text = "Obtén un activador de Aliemus al final del turno"
   },
   State_19537_Desc = {
     Text = "Daño aumentado en [DescArg1]% hasta el final del turno, se cancela con debilidad"
@@ -4982,7 +5868,7 @@ Aliados
     Text = "Se desmayó"
   },
   State_19544_Desc = {
-    Text = "Después de usar \"Golpe\", consume todas las capas; cada capa consumida aumenta el daño causado por este \"Golpe\" en un 50%, apilándose hasta 5 capas."
+    Text = "Al usar\"golpear\"se consumen todas las acumulaciones, y por cada acumulación consumida, el Daño causado por este\"golpear\"aumenta en un 50%, acumulándose hasta un máximo de 5 capas."
   },
   State_19544_Name = {
     Text = "<EnergyStorageColour:cargar>"
@@ -5011,10 +5897,10 @@ Aliados
   },
   State_19552_Name = {Text = "Blindaje"},
   State_19553_Desc = {
-    Text = "Gana contraataque después de la fase de robo __ \"Solo para desarrollo\""
+    Text = "Obtén \"Golpea al último, golpea mejor\" después de la fase de robar cartas"
   },
   State_19553_Name = {
-    Text = "Desencadenante retrasado __ \"Solo para uso de desarrollo\""
+    Text = "Activador de Contrataque"
   },
   State_19554_Name = {
     Text = "Estado vacío"
@@ -5026,24 +5912,21 @@ Aliados
     Text = "Estancamiento"
   },
   State_19556_Desc = {
-    Text = "Al final del turno, el coste de potencia de esta carta se reduce en -1"
-  },
-  State_19556_Name = {
-    Text = "<CardKeyWord:Preparar>"
+    Text = "<PrepareKeywords:Preparar [Layer] >"
   },
   State_19557_Desc = {
     Text = "El daño recibido por ataques activos antes del inicio de la siguiente ronda disminuye [DescArg1] %, se anula al aplicar con \"vulnerable\""
   },
   State_19557_Name = {Text = "Fortaleza"},
   State_19558_Name = {
-    Text = "Revive la biblioteca de cartas añadir activador de cartas __ \"Solo para uso de desarrollo\""
+    Text = "Disparador de adición de cartas de Reanimar en el mazo"
   },
   State_19560_Desc = {
     Text = "Antes de terminar el turno, no se puede usar exaltar"
   },
   State_19560_Name = {Text = "Sellado"},
-  State_19561_Name = {
-    Text = "Se puede usar 3 veces"
+  State_19561_Desc = {
+    Text = ", se puede usar 3 veces"
   },
   State_19990_Desc = {
     Text = "Al inicio del próximo turno, obtén [Layer] locura"
@@ -5116,7 +5999,7 @@ Aliados
     Text = "Después de que comience la batalla, se añadirán dos cartas de locura en la baraja"
   },
   State_20024_Desc = {
-    Text = "Cada vez que liberes la Exaltar, obtendrás una Infusión tóxica que puede aplicar [Arg1] puntos de veneno. Al final del turno, si tienes 3 Infusiones tóxicas en la mano, podrás combinarlas para crear un Brote tóxico que activa veneno."
+    Text = "Obtén 1 \"Infusión tóxica\" que puede aplicar [Arg1] de Veneno al liberar Exaltar. Al final del turno, por cada 3 cartas de \"Infusión tóxica\" en la mano, sintetiza 1 \"Brote tóxico\" que activa Veneno."
   },
   State_20024_Name = {
     Text = "Estado@Creación Alienígena Lengua"
@@ -5137,7 +6020,7 @@ Aliados
     Text = "Estado@péndulo crono corrupción"
   },
   State_20029_Desc = {
-    Text = "Cada vez que liberes Exaltar, obtienes una Infusión tóxica que puede aplicar [Arg1] puntos de Veneno. Al final del turno, si tienes 3 Infusiones tóxicas en la mano, puedes combinarlas para crear un Brote tóxico que activa el Veneno."
+    Text = "Obtén 1 \"Infusión tóxica\" que puede aplicar [Arg1] de Veneno al liberar Exaltar. Al final del turno, por cada 3 cartas de \"Infusión tóxica\" en la mano, sintetiza 1 \"Brote tóxico\" que activa Veneno."
   },
   State_20029_Name = {
     Text = "Estado@Creación Alienígena Lengua"
@@ -5198,7 +6081,7 @@ Aliados
   },
   State_20600_Name = {Text = "Epifanía"},
   State_20601_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: \"Strike\" daño incrementado en [StateArg1]%. Al ser atacado, gana [StateArg2] capas de <EnergyStorageKeywords:Charge>."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Daño de \"Golpear\" +[StateArg1]%. Obtén [StateArg2] <plural value=\"[StateArg2]\" singular=\"Acumulación\" plural=\"Acumulaciones\"> de <EnergyStorageKeywords:Cargar> por cada ataque recibido."
   },
   State_20601_Name = {Text = "Gula"},
   State_20602_Desc = {
@@ -5218,7 +6101,7 @@ Aliados
   },
   State_20604_Name = {Text = "Succión"},
   State_20605_Desc = {
-    Text = "<PVPWeaponKeywords:wheel of destiny>: Cuando esté equipado, <ComaKeywords:desmayado> a sí mismo. Antes de \"exaltar\", disipa todos los estados negativos de los aliados."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Al equipar, <ComaKeywords:Se desmayó> a sí mismo. Disipa todos los estados negativos de los aliados antes de \"Exaltar\"."
   },
   State_20605_Name = {
     Text = "Bastón de Lord"
@@ -5234,7 +6117,7 @@ Aliados
     Text = "Cortar y Herir"
   },
   State_20608_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del Destino>：\"Habilidad\" al final de la ronda, te da <Energy:[Energy:StateArg1]> Locura"
+    Text = "<PVPWeaponKeywords:Rueda del Destino>: Tras «Habilidad», obtiene <Energy:[Energy:StateArg1]> de Alienación, hasta 5 veces por turno (actualmente [DescArg1] veces)."
   },
   State_20608_Name = {Text = "Susurro"},
   State_20609_Desc = {
@@ -5278,7 +6161,7 @@ Aliados
     Text = "Amarradura de maldición amarga"
   },
   State_20616_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Gana <Energy:[Energy:StateArg1]> Aliemus al final del turno."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Al final del turno, obtén <Energy:[Energy:StateArg1]> de Aliemus."
   },
   State_20616_Name = {
     Text = "Primavera de Azathoth"
@@ -5334,7 +6217,7 @@ Aliados
     Text = "La Fábula del Glotón"
   },
   State_20626_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>:\"Golpe\" aumenta el daño en [StateArg1]%, y se otorga <ReinforceKeywords:Exaltar>."
+    Text = "<ReinforceKeywords:Rueda del destino>: \"golpear\" aumenta el Daño un [StateArg1]%, y <PVPWeaponKeywords:Fortaleza> a sí mismo."
   },
   State_20626_Name = {
     Text = "Voluntad Inquebrantable"
@@ -5350,7 +6233,7 @@ Aliados
     Text = "Deber cumplido"
   },
   State_20629_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: El daño, la curación y el efecto del escudo de \"Exaltar\" aumentan en [StateArg1]%."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: El daño, la curación y el efecto del blindaje causados por\"Exaltar\"aumentan en [StateArg1]%."
   },
   State_20629_Name = {
     Text = "En Nombre de la Rosa"
@@ -5408,7 +6291,7 @@ Aliados
     Text = "Regalo Putrefacto"
   },
   State_20640_Desc = {
-    Text = "<PVPWeaponKeywords:rueda del destino>：Al equipar y al inicio del turno, causa <Damage:[Damage:StateArg1]> de daño <PVPBleedingKeywords:sangrando> a todos los enemigos. Por cada carta en la mano del objetivo, el daño <PVPBleedingKeywords:sangrando> se incrementa en [StateArg2]"
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Al equiparse y al inicio del turno, inflige <Damage:[Damage:StateArg1]> de DMG por <PVPBleedingKeywords:Sangrar> a todos los enemigos. Por cada carta en la mano del objetivo, aumenta el DMG por <PVPBleedingKeywords:Sangrar> en +[StateArg2]."
   },
   State_20640_Name = {
     Text = "Banquete Carmesí"
@@ -5420,7 +6303,7 @@ Aliados
     Text = "Análisis de la Muerte"
   },
   State_20642_Desc = {
-    Text = "<PVPHoldingKeywords:En Mano>: Después de jugar una carta, esta carta se convierte en otro \"Rueda del Destino\" aleatorio, y reduce su costo aritmético por -1."
+    Text = "<PVPHoldingKeywords:En mano>: Cada vez que juegas una carta, esta se convierte en una \"Rueda del destino\" aleatoria con –1 de Coste de Aritmética."
   },
   State_20642_Name = {
     Text = "Nacimiento de un alma"
@@ -5465,7 +6348,7 @@ Aliados
     Text = "Reloj Inverso"
   },
   State_20650_Desc = {
-    Text = "<PVPWeaponKeywords:wheel of destiny>: Cuando esté equipado, <ComaKeywords:desmayado> a sí mismo. Antes de \"exaltar\", disipa todos los estados positivos de los enemigos."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Al equipar, inflige <ComaKeywords:Se desmayó> a uno mismo. Disipa todos los estados positivos de los enemigos antes de \"Exaltar\"."
   },
   State_20650_Name = {Text = "Delirio"},
   State_20651_Desc = {
@@ -5473,7 +6356,7 @@ Aliados
   },
   State_20651_Name = {Text = "Avaricia"},
   State_20652_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>:\"Exaltar\" causa [StateArg1] daño a todos los enemigos, <DisarmKeywords:Parálisis>."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Después de \"Exaltar\", causa [StateArg1] Daño a todos los enemigos, <DisarmKeywords:Parálisis>."
   },
   State_20652_Name = {Text = "Castigo"},
   State_20653_Desc = {
@@ -5489,7 +6372,7 @@ Aliados
     Text = "Edicto de la Reina"
   },
   State_20655_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: \"Strike\" daño incrementado en [StateArg1]%, \"Strike\" puede apuntar a cualquier enemigo."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Daño de \"Golpear\" +[StateArg1]%, \"Golpear\" puede elegir su objetivo."
   },
   State_20655_Name = {Text = "Favor"},
   State_20656_Desc = {
@@ -5515,7 +6398,7 @@ Aliados
   },
   State_20659_Name = {Text = "Vitalidad"},
   State_20660_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del Destino>: Después de \"exaltar\", todos los aliados ganan escudo <Block:[Block:StateArg1]>."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Después de \"Exaltar\", todos los aliados obtienen <Block:[Block:StateArg1]> Escudo del personaje."
   },
   State_20660_Name = {
     Text = "Barrera del corazón"
@@ -5539,7 +6422,7 @@ Aliados
     Text = "Rompiendo Cadenas"
   },
   State_20664_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>:\"Habilidad\" se otorga <ReinforceKeywords:Exaltar>."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: \"habilidad\" aplica <ReinforceKeywords:Fortaleza> a sí mismo."
   },
   State_20664_Name = {
     Text = "Corazón de Caballero"
@@ -5569,7 +6452,7 @@ Aliados
     Text = "La Dama Coral Caída"
   },
   State_20669_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: Al equipar y al inicio de tu turno, si no hay <PVPProtectiveKeywords:barrera>, gana [StateArg1] capas de <PVPProtectiveKeywords:barrera>; de lo contrario, reduce el costo de aritmética de 1 \"habilidad\" en la mano con el costo de aritmética más alto en 1."
+    Text = "<PVPWeaponKeywords:rueda del destino>: Al equipar y al inicio del turno, si no hay <PVPProtectiveKeywords:barrera>, obtén [StateArg1] capas de <PVPProtectiveKeywords:barrera>; de lo contrario, reduce en 1 el coste de aritmética de 1 \"habilidad\" en tu mano que tenga el coste de aritmética más alto."
   },
   State_20669_Name = {
     Text = "Tablilla Sagrada"
@@ -5602,19 +6485,19 @@ Aliados
     Text = "Estado@TemorGigante"
   },
   State_20723_Desc = {
-    Text = "El daño de la carta de golpe se incrementa en [Layer]. __ \"Solo para desarrollo\""
+    Text = "El daño de \"golpear\" aumenta en [Layer]."
   },
   State_20723_Name = {
-    Text = "Aumento fijo de daño para la carta de golpe __ \"Solo para Desarrollo\""
+    Text = "Aumento de Daño Fijo de cartas de golpear"
   },
   State_20724_Desc = {
-    Text = "El daño de la carta de golpe se reduce en [Layer]. __ \"Solo para desarrollo\""
+    Text = "El daño de \"golpear\" se reduce en [Layer]."
   },
   State_20724_Name = {
-    Text = "Reducción fija de daño para la carta de golpe __ \"Solo para Desarrollo\""
+    Text = "Reducción de Daño Fijo de cartas de golpear"
   },
   State_20749_Desc = {
-    Text = "Conteo de rastreo genérico. __ \"Solo para desarrollo\""
+    Text = "Contador de retroceso general."
   },
   State_20758_Desc = {
     Text = "Al inicio del próximo turno, roba [Layer] cartas"
@@ -5623,13 +6506,13 @@ Aliados
     Text = "Tirada retardada"
   },
   State_20766_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_20802_Desc = {
     Text = "Esta carta no se puede Jugar"
   },
   State_20802_Name = {
-    Text = "No se puede jugar __ \"Solo para desarrollo\""
+    Text = "No se puede ejecutar"
   },
   State_20803_Desc = {
     Text = "Esta carta -1 en consumo de aritmética, después de usar otras cartas, esta carta se transformará en otra carta de rueda del destino aleatoria"
@@ -5726,7 +6609,7 @@ Aliados
     Text = "Purificación retardada"
   },
   State_21488_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_21492_Desc = {
     Text = "El daño aumenta un 50% en golpes críticos"
@@ -5770,13 +6653,13 @@ Aliados
     Text = "Restos del caminante del camino"
   },
   State_21671_Name = {
-    Text = "Deal daño de área __ \"Para Desarrollo Solo\""
+    Text = "Causa daño en área"
   },
-  State_21688_Name = {
-    Text = "Se puede usar 1 vez"
+  State_21688_Desc = {
+    Text = ", se puede usar 1 vez"
   },
-  State_21689_Name = {
-    Text = "Se puede usar 2 veces"
+  State_21689_Desc = {
+    Text = ", se puede usar 2 veces"
   },
   State_21720_Desc = {
     Text = "Causa el mismo efecto al Despertado detrás del objetivo. Si no hay Despertado detrás de él, solo causa efecto al objetivo."
@@ -5893,7 +6776,7 @@ Aliados
     Text = "Jugadores en duelo a muerte"
   },
   State_22239_Name = {
-    Text = "Aplica combate a muerte del jugador __ \"Por desarrollo solamente\""
+    Text = "Activar Jugadores en duelo a muerte"
   },
   State_22249_Desc = {
     Text = "Al inicio del próximo turno, roba [Layer] cartas menos"
@@ -5905,7 +6788,7 @@ Aliados
     Text = "Esta carta de \"golpear\" no se puede jugar."
   },
   State_22300_Name = {
-    Text = "La carta de golpe está deshabilitada y no se puede jugar __ \"Solo para desarrollo\""
+    Text = "Desarmar impide jugar cartas de golpear"
   },
   State_22303_Desc = {
     Text = "Cada vez que reciba daño, otorgará a una carta aleatoria en su mano una capa temporal de \"retardo\", y al romper el escudo se eliminará el estado de \"escudo de escarcha\""
@@ -6008,10 +6891,10 @@ Aliados
   State_23520_Name = {
     Text = "Intención 2c"
   },
-  State_23521_Name = {
+  State_23521_Desc = {
     Text = "Al descartarse, consúmela, reduce el Aliemus de todos los Despertados en [StateArg1], y Baraja 5 Cartas de \"Síntoma\" en el Mazo de robo"
   },
-  State_23522_Name = {
+  State_23522_Desc = {
     Text = "Al descartar, consúmela, reduce el Aliemus de todos los Despertados en [StateArg1]"
   },
   State_23524_Name = {
@@ -6155,7 +7038,7 @@ Aliados
     Text = "satisfecho consigo mismo"
   },
   State_23871_Desc = {
-    Text = "Aumentar el hp máximo no incrementa simultáneamente el hp actual; disminuir el hp máximo eliminará el hp actual excedente, con el hp máximo mínimo siendo 1, sin reiniciarse después de la muerte."
+    Text = "Aumentar los PV Max no recupera los PV actuales. Reducir los PV Max elimina los PV actuales excedentes. Los PV Max ajustados tienen un mínimo de 1 y no se restablecen tras la muerte."
   },
   State_23871_Name = {
     Text = "<MaxHPColour: Salud máxima>"
@@ -6231,7 +7114,7 @@ Aliados
     Text = "Cambiar temporalmente la potencia de cálculo de la carta"
   },
   State_2406_Desc = {
-    Text = "Al agotar el último punto de aritmética, obtienes 2 aritméticas. Se puede activar un máximo de 2 veces por turno"
+    Text = "When the last 1 Arithmetica is depleted, gain 2 Arithmetica. Triggers up to twice per turn."
   },
   State_2407_Name = {
     Text = "Valor observado"
@@ -6275,31 +7158,6 @@ Aliados
   State_2412_WeaponDesc = {
     Text = "El daño del próximo turno se duplicará"
   },
-  State_2413_Desc = {
-    Text = "Locura obtenida por ataque y defensa reducida [Layer] %"
-  },
-  State_2413_Name = {Text = "Vacío"},
-  State_2413_WeaponDesc = {
-    Text = "La locura obtenida por golpear y defender es del [StateArg1]%."
-  },
-  State_2415_Desc = {
-    Text = "Si recibiste daño en el último turno, obtén inmunidad por un turno al inicio del próximo"
-  },
-  State_2415_Name = {
-    Text = "Adaptación"
-  },
-  State_2415_WeaponDesc = {
-    Text = "Si recibiste daño en el último turno, obtén inmunidad por un turno al inicio del próximo"
-  },
-  State_2416_Desc = {
-    Text = "La vida y el daño de sus monstruos invocados se duplican"
-  },
-  State_2416_Name = {
-    Text = "\"Mundo de Cera\""
-  },
-  State_2416_WeaponDesc = {
-    Text = "La vida y el daño de sus monstruos invocados se duplican"
-  },
   State_24174_Desc = {
     Text = "Este despertar no bajará su vida por debajo de 1 debido a daño"
   },
@@ -6339,7 +7197,7 @@ Aliados
   State_24211_Name = {
     Text = "Extremidad divina"
   },
-  State_24213_Name = {
+  State_24213_Desc = {
     Text = "Si esta carta está en la mano, al final del turno se obtienen 150 puntos de energía-s"
   },
   State_24214_Desc = {
@@ -6354,10 +7212,10 @@ Aliados
   State_24215_Name = {
     Text = "Extremidad divina"
   },
-  State_24217_Name = {
+  State_24217_Desc = {
     Text = "Eliminar los estados <VulnerabilityIconKeywords:vulnerable>, <WeaknessIconKeywords:debilidad> y <FragileIconKeywords:frágil>"
   },
-  State_24220_Name = {
+  State_24220_Desc = {
     Text = "Obtén [DescArg1] puntos de escudo"
   },
   State_24222_Desc = {
@@ -6385,7 +7243,7 @@ Aliados
     Text = "Extremidad divina"
   },
   State_24227_Desc = {
-    Text = "·Al final del turno, inflige [DescArg2] de daño a los enemigos frontales, si mata a un enemigo, el daño aumenta en [DescArg3], máx. 5 veces (actual [DescArg5] veces).\n·Después de que el guardián use la llave, el objetivo del ataque que se activa en este turno se convierte en todos los enemigos, y si es en una batalla contra un jefe, el daño causado por \"Extremidad divina\" también aumentará en [DescArg4]."
+    Text = "\nAl final del turno, inflige [DescArg2] de daño a los enemigos de la fila delantera. Si un enemigo es derrotado, el daño +[DescArg3], hasta 5 veces (actualmente [DescArg5] <plural value=\"[DescArg5]\" singular=\"vez\" plural=\"veces\">).\nDespués de que el Gardian del secreto use la Posse, el objetivo de ataque de este turno cambiará a todos los enemigos. Si es una Líder Batalla, el daño infligido por la \"Extremidad divina\" también +[DescArg4]."
   },
   State_24227_Name = {
     Text = "Extremidad divina"
@@ -6444,17 +7302,8 @@ Aliados
   State_2429_WeaponDesc = {
     Text = "Todo el daño infligido se reduce en [Layer] %"
   },
-  State_2430_Desc = {
-    Text = "Al comienzo de la batalla, todos los aliados reciben 3 capas de [armadura cerosa]. Al final del turno, el equipo recibe [Arg1] capas de sangrado"
-  },
-  State_2430_Name = {
-    Text = "\"Señor Cera\""
-  },
-  State_2430_WeaponDesc = {
-    Text = "Al comienzo de la batalla, todos los aliados reciben 3 capas de [armadura cerosa]. Al final del turno, el equipo recibe [Arg1] capas de sangrado"
-  },
   State_2431_Desc = {
-    Text = "Equipo Único: El escudo y la recuperación de vida causados por el portador aumentan en <WeaponEffect_Num:[StateArg1]%> de su CON, el contrataque causado por el portador aumenta en <WeaponEffect_Num:[StateArg3]%, y al jugar \"DEF\", también obtendrá <RetaliateIconKeywords:contrataque> equivalente al <WeaponEffect_Num:[StateArg4]%> de la defensa del portador. Al comenzar la batalla, obtiene <PowerIconKeywords:Fuerza> equivalente al <WeaponEffect_Num:[StateArg2]%> de su CON. Si el reino actual es \"Aequor\", recibe daño de tentáculos adicional equivalente."
+    Text = "Equipo Único: El escudo y la recuperación de vida causados por el portador aumentan en <WeaponEffect_Num:[StateArg1]%> de su CON, el contrataque causado por el portador aumenta en <WeaponEffect_Num:[StateArg3]%>, y al jugar \"DEF\", también obtendrá <RetaliateIconKeywords:contrataque> equivalente al <WeaponEffect_Num:[StateArg4]%> de la defensa del portador. Al comenzar la batalla, obtiene <PowerIconKeywords:Fuerza> equivalente al <WeaponEffect_Num:[StateArg2]%> de su CON. Si el reino actual es \"Aequor\", recibe daño de tentáculos adicional equivalente."
   },
   State_2431_WeaponDesc = {
     Text = "El escudo y la recuperación de vida causados por el portador aumentan en <WeaponEffect_Num:[DescArg1]> puntos, el contrataque causado por el portador aumenta en <WeaponEffect_Num:[StateArg3]%>, y al jugar \"DEF\", también obtiene <WeaponEffect_Num:[Counterattack:DescArg3]> capas de <RetaliateIconKeywords:contrataque>. Al comenzar la batalla, obtiene <WeaponEffect_Num:[Power:DescArg2]> puntos de <PowerIconKeywords:fuerza>. Si el reino actual es \"Aequor\", obtiene daño de tentáculos equivalente adicional."
@@ -6505,25 +7354,25 @@ Aliados
   State_2438_WeaponDesc = {
     Text = "Estado@Creación Contador de Máquina Diferencial Plateada"
   },
-  State_2440_Name = {
+  State_2440_Desc = {
     Text = "Roba 1 carta"
   },
-  State_2441_Name = {
+  State_2441_Desc = {
     Text = "Obtén 1 punto de aritmética"
   },
-  State_2442_Name = {
+  State_2442_Desc = {
     Text = "Aplica 1 capa <VulnerabilityIconKeywords:vulnerable> a todos los enemigos"
   },
-  State_2443_Name = {
+  State_2443_Desc = {
     Text = "Aplica 1 capa de <WeaknessIconKeywords:debilidad> a todos los enemigos"
   },
-  State_2444_Name = {
+  State_2444_Desc = {
     Text = "Obtén <Energy:[DescArg1]> puntos de locura"
   },
-  State_2445_Name = {
+  State_2445_Desc = {
     Text = "Otros despertados obtienen <Energy:[DescArg1]> puntos de locura"
   },
-  State_2446_Name = {
+  State_2446_Desc = {
     Text = "Añade 1 <DerivativeCardKeywords_4:\"inspiración\"> a la pila de robo"
   },
   State_2447_Desc = {
@@ -6538,21 +7387,8 @@ Aliados
   State_2448_Name = {
     Text = "<CardKeyWord:Retener>"
   },
-  State_2449_Desc = {
-    Text = "Al recibir daño real, obtiene [Layer] escudo"
-  },
-  State_2449_Name = {Text = "buffer"},
-  State_2449_WeaponDesc = {
-    Text = "Al recibir daño real, obtiene [Layer] escudo"
-  },
   State_2450_Desc = {
     Text = "\"'Golpe' siempre es crítico. El daño crítico aumenta un 50%.\""
-  },
-  State_2451_Desc = {
-    Text = "Al final del turno, otros aliados obtienen [Layer] puntos de Fuerza"
-  },
-  State_2451_Name = {
-    Text = "\"Fuego de la Iluminación\""
   },
   State_2452_Desc = {
     Text = "Obtén [StateArg1] puntos de fuerza al jugarla"
@@ -6602,7 +7438,7 @@ Aliados
   State_2456_Name = {
     Text = "Estado@Iluminar bailarín de llama azul 15"
   },
-  State_2457_Name = {
+  State_2457_Desc = {
     Text = "Roba 1 carta"
   },
   State_24584_Name = {
@@ -6652,7 +7488,7 @@ Aliados
     Text = "Poder de cálculo de carta aumentado"
   },
   State_24654_Desc = {
-    Text = "Después de que Daffodil derrota a un enemigo de cualquier manera, la tasa de golpe crítico del equipo aumenta permanentemente en un 5% para este nivel, acumulándose hasta 5 veces. (Actualmente acumulado [DescArg1] veces)"
+    Text = "Daffodil aumenta permanentemente la Probabilidad de Crítico del equipo en un 5% cada vez que elimina a un enemigo, acumulable hasta 5 veces en esta partida. (Acumulaciones actuales: [DescArg1])"
   },
   State_24654_Name = {
     Text = "Niebla Avide"
@@ -6735,13 +7571,6 @@ Aliados
   State_24719_WeaponDesc = {
     Text = "Al inicio del próximo turno, obtén escudo igual a la vida perdida en el turno anterior"
   },
-  State_2471_Desc = {
-    Text = "Al inicio del turno, tu equipo pierde 1 de alerta"
-  },
-  State_2471_Name = {Text = "Corrosión"},
-  State_2471_WeaponDesc = {
-    Text = "Al inicio del turno, tu equipo pierde 1 de alerta"
-  },
   State_24720_Desc = {
     Text = "La fuerza de la entidad desconocida aún yace bajo la charca negra, a punto de revivir completamente y recuperar la vida antes de ser derrotada, comenzando a luchar en su forma liberada"
   },
@@ -6791,7 +7620,7 @@ Aliados
     Text = "Aumenta el ataque en [Layer]%"
   },
   State_2475_Desc = {
-    Text = "Equipo Único: El daño activo infligido por el portador aumenta en <WeaponEffect_Num:[StateArg3]%.> Cada vez que se juega o se descarta una tarjeta de comando del portador, se inflige <WeaponEffect_Num:[StateArg1]%> de <IntoxicationIconKeywords:veneno> a un enemigo aleatorio. Al final del turno Ultra, hay un <WeaponEffect_Num:[StateArg2]%> de probabilidad de que todos los enemigos sean envenenados al 100%."
+    Text = "Equipo Único: El daño activo infligido por el portador aumenta en <WeaponEffect_Num:[StateArg3]%>.> Cada vez que se juega o se descarta una tarjeta de comando del portador, se inflige <WeaponEffect_Num:[StateArg1]%> de <IntoxicationIconKeywords:veneno> a un enemigo aleatorio. Al final del turno Ultra, hay un <WeaponEffect_Num:[StateArg2]%> de probabilidad de que todos los enemigos sean envenenados al 100%."
   },
   State_2475_WeaponDesc = {
     Text = "El daño activo infligido por el portador aumenta en <WeaponEffect_Num:[DescArg2]> puntos. Cada vez que se juega o se descarta 1 carta de comando del portador, se infligen <WeaponEffect_Num:[DescArg1]> capas de <IntoxicationIconKeywords:veneno> a un enemigo aleatorio. Al finalizar el turno Ultra, hay <WeaponEffect_Num:[StateArg2]%> de probabilidad de activar un veneno del [DescArg3]% en todos los enemigos."
@@ -6833,11 +7662,11 @@ Aliados
     Text = "Estado@PrólogoReiniciarMazo0_2_3_1"
   },
   State_2482_Desc = {
-    Text = "Cuando la vida está por debajo del 50%, invocará un \"Triángulo de Corrosión\" con vida equivalente"
+    Text = "Con PV por debajo del 50%, convoca 1 Triángulo de disolución con los mismos PV"
   },
   State_2482_Name = {Text = "Convocar"},
   State_2482_WeaponDesc = {
-    Text = "Cuando la vida está por debajo del 50%, invocará un \"Triángulo de Corrosión\" con vida equivalente"
+    Text = "Con PV por debajo del 50%, convoca 1 Triángulo de disolución con los mismos PV"
   },
   State_2486_Desc = {
     Text = "Al comienzo del turno, por cada enemigo obtienes 1 aritmética. Cuando matas un enemigo con daño activo, infliges daño equivalente al daño sobrante a los otros enemigos"
@@ -6863,13 +7692,6 @@ Aliados
   },
   State_2491_Name = {
     Text = "Endurecimiento temporal"
-  },
-  State_2492_Desc = {
-    Text = "Inmunidad al primer daño activo cada turno"
-  },
-  State_2492_Name = {Text = "Firmemente"},
-  State_2492_WeaponDesc = {
-    Text = "Inmunidad al primer daño activo cada turno"
   },
   State_2493_Desc = {
     Text = "El daño activo causado disminuye en [Layer] puntos"
@@ -6936,18 +7758,14 @@ Aliados
   State_2499_Name = {
     Text = "Maldición estancada"
   },
-  State_2500_Desc = {
-    Text = "Cada vez que causa daño real, añade envenenamiento"
-  },
-  State_2500_Name = {Text = "Toxina"},
   State_2501_Desc = {
-    Text = "Equipo Único: El límite de vida del equipo aumenta en 10%. La curación y el escudo infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg3]%. Después de jugar el \"golpear\" del portador, recupera <WeaponEffect_Num:[StateArg1]%> de vida perdida. Tras jugar la \"defensa\" del portador, obtiene un escudo equivalente al <WeaponEffect_Num:[StateArg2]%> de la vida actual. Este efecto solo puede activarse una vez por turno cada uno."
+    Text = "Equipo Único: El límite de vida del equipo aumenta en 10%. La curación y el escudo infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg3]%>. Después de jugar el \"golpear\" del portador, recupera <WeaponEffect_Num:[StateArg1]%> de vida perdida. Tras jugar la \"defensa\" del portador, obtiene un escudo equivalente al <WeaponEffect_Num:[StateArg2]%> de la vida actual. Este efecto solo puede activarse una vez por turno cada uno."
   },
   State_2501_Name = {
     Text = "Nacimiento de un alma"
   },
   State_2501_WeaponDesc = {
-    Text = "El límite de vida del equipo aumenta en un 10%. La curación y el escudo infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg3]%. Tras jugar el \"golpear\" del portador, recupera [StateArg1]%(<WeaponEffect_Num:[Heal:DescArg1]>) de la vida perdida. Tras jugar la \"defensa\" del portador, obtiene [StateArg1]%(<WeaponEffect_Num:[Block:DescArg2]>) de escudo basado en la vida actual. Este efecto puede activarse un máximo de 1 vez por turno."
+    Text = "El límite de vida del equipo aumenta en un 10%. La curación y el escudo infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg3]%>. Tras jugar el \"golpear\" del portador, recupera [StateArg1]%(<WeaponEffect_Num:[Heal:DescArg1]>) de la vida perdida. Tras jugar la \"defensa\" del portador, obtiene [StateArg1]%(<WeaponEffect_Num:[Block:DescArg2]>) de escudo basado en la vida actual. Este efecto puede activarse un máximo de 1 vez por turno."
   },
   State_2502_Desc = {
     Text = "Todo el Daño Activo y Daño de tentáculos infligido -50%."
@@ -6962,7 +7780,7 @@ Aliados
     Text = "Equipo Único: El daño base causado por las cartas del portador aumenta en <WeaponEffect_Num:[StateArg1]%>. Al comenzar el turno, hay un <WeaponEffect_Num:[StateArg2]%> de probabilidad de generar una carta aleatoria del portador en la mano, con consumo adicional. Si el reino actual es \"Carne y sangre\", al usar \"Embrión\" sobre el portador, la tasa crítica del daño causado por la próxima carta de golpe del portador en este turno aumenta en <WeaponEffect_Num:+[StateArg3]%>."
   },
   State_2503_WeaponDesc = {
-    Text = "El daño base causado por las cartas del portador aumenta en <WeaponEffect_Num:[StateArg1]%>. Al comienzo del turno, hay un <WeaponEffect_Num:[StateArg2]%> de probabilidad de generar una carta aleatoria del portador en la mano, con un costo adicional. Si el dominio actual es \"Carne y sangre\", al usar \"Embrión\" en el portador, la probabilidad de crítico del próximo daño causado por la carta de golpe del portador en este turno aumenta en <WeaponEffect_Num:+[StateArg3]%."
+    Text = "El daño base causado por las cartas del portador aumenta en <WeaponEffect_Num:[StateArg1]%>. Al comienzo del turno, hay un <WeaponEffect_Num:[StateArg2]%> de probabilidad de generar una carta aleatoria del portador en la mano, con un costo adicional. Si el dominio actual es \"Carne y sangre\", al usar \"Embrión\" en el portador, la probabilidad de crítico del próximo daño causado por la carta de golpe del portador en este turno aumenta en <WeaponEffect_Num:+[StateArg3]%>."
   },
   State_2504_Desc = {
     Text = "\"El golpe\" obtiene 2 puntos de aritmética y descarta aleatoriamente 1 carta; \"DEF\" roba 2 cartas y pierde 1 punto de aritmética"
@@ -7172,13 +7990,13 @@ Aliados
     Text = "Al aplicar el escudo con la hoja de fantasía, obtienes [StateArg2] puntos de alerta temporal"
   },
   State_2537_Name = {
-    Text = "Insight del campo de batalla"
+    Text = "Veterano destacado"
   },
   State_2537_WeaponDesc = {
     Text = "Al aplicar el escudo con la hoja de fantasía, obtienes [StateArg2] puntos de alerta temporal"
   },
   State_2538_Desc = {
-    Text = "Al jugar, obtén [StateArg1] de <RetaliateIconKeywords:Contrataque>, luego inflige Daño Verdadero a todos los enemigos igual al [StateArg2]% de tu <RetaliateIconKeywords:Contrataque>."
+    Text = "Al jugar, obtén [StateArg1] de Contrataque, luego inflige <FixedDamage:Daño Verdadero> a todos los enemigos igual al [StateArg2]% de tu Contrataque."
   },
   State_2538_Name = {
     Text = "<Rune_9_High: punta avanzada>"
@@ -7267,7 +8085,7 @@ Aliados
     Text = "Reduce el daño causado por habilidades activas y de tentáculo"
   },
   State_2549_Name = {
-    Text = "<ExhaustionIconKeywords: fuerza reducida>"
+    Text = "<ExhaustionIconKeywords: STR▼>"
   },
   State_2549_WeaponDesc = {
     Text = "Cada capa de agotamiento reduce el daño y el daño de tentáculos en 1 punto"
@@ -7375,21 +8193,6 @@ Aliados
   State_2565_WeaponDesc = {
     Text = "Cuando el portador causa daño, obtiene 20 puntos de energía-llave. Si causa daño crítico, en su lugar obtiene 50 puntos de energía-llave, y se puede activar un máximo de 3 veces por turno"
   },
-  State_2566_Desc = {
-    Text = "Después de recibir 3 ataques en un turno, obtén 1 carga de Locura Temporal."
-  },
-  State_2566_Name = {
-    Text = "\"Dulce Dolor\""
-  },
-  State_2567_Desc = {
-    Text = "Ha recibido [Layer] de Daño; al alcanzar 3 veces, \"Malevolencia Dulce\" obtiene 1 carga de Locura para este turno."
-  },
-  State_2567_Name = {
-    Text = "Número de \"Dulce Dolor\""
-  },
-  State_2567_WeaponDesc = {
-    Text = "Has recibido daño [Layer] veces, al llegar a 3 veces, \"Demonio Dulce\" obtiene 1 capa de locura en este turno"
-  },
   State_2569_Desc = {
     Text = "El efecto de bonificación de la recomendación de dominio aumenta un 50%, al inicio del nivel tu maestría en dominios aumenta en 100"
   },
@@ -7412,19 +8215,10 @@ Aliados
     Text = "Por cada despertador de profesión [chaos] en el equipo, la salud máxima (incompleta), defensa y ataque del equipo aumentan un 50%"
   },
   State_2572_Desc = {
-    Text = "Al jugar, <EmbryoFusionIconKeywords:Fusión Embrionaria> +[StateArg1]."
+    Text = "Al jugar, Fusión Embrionaria +[StateArg1]."
   },
   State_2572_Name = {
     Text = "<Rune_12:Seducción>"
-  },
-  State_2573_Desc = {
-    Text = "Posee 5 capas de [Mecha]. Al jugar una carta, reduce una capa. Al llegar a 0, explota causando daño igual a 2.5 veces el ataque"
-  },
-  State_2573_Name = {
-    Text = "Granada explosiva"
-  },
-  State_2573_WeaponDesc = {
-    Text = "Posee 5 capas de [Mecha]. Al jugar una carta, reduce una capa. Al llegar a 0, explota causando daño igual a 2.5 veces el ataque"
   },
   State_2574_Desc = {
     Text = "Daño crítico +50%. Si no atacas en un turno, el siguiente será un crítico seguro"
@@ -7445,7 +8239,7 @@ Aliados
     Text = "Aumenta las instancias de Daño Activo infligido en [Layer] durante este turno."
   },
   State_2579_Name = {
-    Text = "Locura Temporal"
+    Text = "<MadnessColour:Locura Temporal>"
   },
   State_2580_Desc = {
     Text = "Cada vez que la carta de la Cazadora de Cráneos entre o salga del espacio ultra, ganar 1 de aritmética"
@@ -7466,13 +8260,13 @@ Aliados
     Text = "Estado@Prototipo de Cañón Láser Locura"
   },
   State_2583_Desc = {
-    Text = "Al recibir daño activo, añade una capa de conteo al equipo"
+    Text = "Añade una acumulación al equipo cada vez que se recibe Daño Activo"
   },
   State_2583_Name = {
     Text = "Estado@cuchilla de venganza cuenta de daño por decapitación"
   },
   State_2583_WeaponDesc = {
-    Text = "Al recibir daño activo, añade una capa de conteo al equipo"
+    Text = "Añade una acumulación al equipo cada vez que se recibe Daño Activo"
   },
   State_2584_Desc = {
     Text = "Cada vez que se reinicia el mazo, obtienes [Arg1] fuerza"
@@ -7485,15 +8279,6 @@ Aliados
   },
   State_2586_WeaponDesc = {
     Text = "Todos los escudos obtenidos se reducen en un 25%"
-  },
-  State_2587_Desc = {
-    Text = "El daño de la herida se duplica. Cada vez que inflige daño real, obtiene [Layer] puntos de escudo"
-  },
-  State_2587_Name = {
-    Text = "\"Diente del Devorador Celestial\""
-  },
-  State_2587_WeaponDesc = {
-    Text = "El daño de la herida se duplica. Cada vez que inflige daño real, obtiene [Layer] puntos de escudo"
   },
   State_2588_Desc = {
     Text = "Recibe [Layer] <FixedDamage:DMG Puro> y elimina este Estado al final del turno. Al restaurar PV, elimina Acumulaciones de Sangrar iguales al doble de la cantidad restaurada."
@@ -7528,15 +8313,6 @@ Aliados
   State_2593_Name = {
     Text = "Estado@Himno de Sangre Escarlata y Arena"
   },
-  State_2594_Desc = {
-    Text = "Al causar daño real, obtén escudo"
-  },
-  State_2594_Name = {
-    Text = "\"Diente del Devorador Celestial\""
-  },
-  State_2594_WeaponDesc = {
-    Text = "Al causar daño real, obtén escudo"
-  },
   State_2595_Desc = {
     Text = "Cada daño otorga [StateArg2] de fuerza temporal"
   },
@@ -7557,13 +8333,6 @@ Aliados
   },
   State_2600_Name = {
     Text = "Péndulo Temporal \"Análisis\""
-  },
-  State_2601_Desc = {
-    Text = "En turnos pares, daño recibido -50%, daño infligido +33%"
-  },
-  State_2601_Name = {Text = "Caprichoso"},
-  State_2601_WeaponDesc = {
-    Text = "En turnos pares, daño recibido -50%, daño infligido +33%"
   },
   State_2602_Desc = {
     Text = "¡Estás marcado! Al jugar, el Fanático Eterno obtiene [StateArg1] puntos de fuerza temporal, y se elimina la marca de inmersión de esta orden"
@@ -7685,7 +8454,7 @@ Aliados
   State_2626_Desc = {
     Text = "Límite de tentáculos -1. Al final del turno, todos los tentáculos atacan una vez más"
   },
-  State_2627_Name = {
+  State_2627_Desc = {
     Text = "Obtener [StateArg1] puntos de energía de llave"
   },
   State_2627_WeaponDesc = {
@@ -7859,12 +8628,6 @@ Aliados
     Text = "¡Escapa al inicio del próximo turno!"
   },
   State_2656_Name = {Text = "Escapar"},
-  State_2660_Desc = {
-    Text = "Al comenzar la batalla, recibe fuerza, pero cada vez que recibas daño, aumenta en 5."
-  },
-  State_2660_Name = {
-    Text = "Dos al agua"
-  },
   State_2661_Desc = {
     Text = "Al comenzar la batalla, todos los enemigos pierden [Arg1] puntos de poder"
   },
@@ -7919,13 +8682,6 @@ Aliados
   State_2671_Name = {
     Text = "No Activado"
   },
-  State_2672_Desc = {
-    Text = "Al inicio de cada turno, aplica capas de [Encadenamiento] a tu equipo"
-  },
-  State_2672_Name = {Text = "Ataduras"},
-  State_2672_WeaponDesc = {
-    Text = "Al inicio de cada turno, aplica capas de [Encadenamiento] a tu equipo"
-  },
   State_2674_Desc = {
     Text = "La tasa crítica se incrementa en [Layer] % en esta ronda"
   },
@@ -7937,15 +8693,6 @@ Aliados
   },
   State_2676_WeaponDesc = {
     Text = "Al liberar la llave, el portador obtiene un 15% de tasa crítica temporal. Si el daño crítico actual del portador es superior al 80%, obtiene un 15% de tasa crítica temporal adicional"
-  },
-  State_2677_Desc = {
-    Text = "El primer daño activo/tentáculo recibido en cada turno se reduce en un 75%"
-  },
-  State_2677_Name = {
-    Text = "\"Restos Inmortales\""
-  },
-  State_2677_WeaponDesc = {
-    Text = "El primer daño activo/tentáculo recibido en cada turno se reduce en un 75%"
   },
   State_2679_Name = {
     Text = "Estado@Capítulo Tres_Resonancia 7_Marca"
@@ -7973,10 +8720,10 @@ Aliados
   },
   State_2683_Name = {Text = "Robar"},
   State_2684_Desc = {
-    Text = "Equipo único: El \"ataque\" del portador tiene <WeaponEffect_Num:[StateArg1]%> de probabilidad de obtener 1 aritmética y provocar un veneno del 10% en todos los enemigos; si el reino actual es \"aequor\", al activar este efecto, un tentáculo ataca una vez. Este efecto solo se activa una vez por ronda"
+    Text = "Equipo único: El \"ataque\" del portador tiene <WeaponEffect_Num:[StateArg1]%> de probabilidad de obtener 1 aritmética y provocar un <IntoxicationIconKeywords:veneno> del 10% en todos los enemigos; si el reino actual es \"aequor\", al activar este efecto, un tentáculo ataca una vez. Este efecto solo se activa una vez por ronda"
   },
   State_2684_WeaponDesc = {
-    Text = "El \"golpe\" del portador tiene un <WeaponEffect_Num:[StateArg1]%> de probabilidad de obtener 1 aritmética y activar [DescArg1]% de <IntoxicationIconKeywords:veneno> en todos los enemigos. Si el reino actual es \"Aequor\", este efecto provoca que 1 tentáculo ataque una vez al ser activado. Este efecto puede activarse un máximo de 1 vez por turno."
+    Text = "El \"golpe\" del portador tiene <WeaponEffect_Num:[StateArg1]%> de probabilidad de obtener 1 aritmética y provocar un [DescArg1]% de <IntoxicationIconKeywords:veneno> en todos los enemigos; si el reino actual es \"aequor\", al activar este efecto, un tentáculo ataca una vez. Este efecto solo se activa una vez por ronda."
   },
   State_2685_Desc = {
     Text = "Inmunidad a debilidad, fragilidad y estado vulnerable, al final del turno se elimina 1 capa"
@@ -8056,10 +8803,10 @@ Aliados
   State_2696_WeaponDesc = {
     Text = "Estado@PrólogoLocura0_1_2Activa"
   },
-  State_2698_Name = {
+  State_2698_Desc = {
     Text = "Gana +1 de Potencia de cálculo al inicio del siguiente Turno"
   },
-  State_2699_Name = {
+  State_2699_Desc = {
     Text = "Gana +2 de Potencia de cálculo al inicio del siguiente Turno"
   },
   State_2701_Desc = {
@@ -8161,13 +8908,6 @@ Aliados
   State_2718_WeaponDesc = {
     Text = "Al final del turno, el portador obtiene <WeaponEffect_Num:[StateArg1]> puntos de alivio extremo y recibe una cantidad de energía equivalente a la recarga de la llave de plata del portador"
   },
-  State_2720_Desc = {
-    Text = "Al causar daño real, reduce la locura del despertar con mayor locura en 10"
-  },
-  State_2720_Name = {Text = "Oblivion"},
-  State_2720_WeaponDesc = {
-    Text = "Al causar daño real, reduce la locura del despertar con mayor locura en 10"
-  },
   State_2721_Name = {
     Text = "Estado@Nivel2_9Batalla5Burbuja1"
   },
@@ -8192,13 +8932,6 @@ Aliados
   },
   State_2726_Name = {
     Text = "<Rune_10_High:Toxina avanzada>"
-  },
-  State_2727_Desc = {
-    Text = "Al morir, recupera 1 vida y elimina este estado"
-  },
-  State_2727_Name = {Text = "Racine"},
-  State_2727_WeaponDesc = {
-    Text = "Al morir, recupera 1 vida y elimina este estado"
   },
   State_2728_Desc = {
     Text = "Al inicio del turno, obtén 1 capa de <ParcloseIconKeywords:barrera> por cada aliado"
@@ -8231,7 +8964,7 @@ Aliados
   State_2732_WeaponDesc = {
     Text = "Estado@PrólogoLocuraInicial0_2_3"
   },
-  State_2734_Name = {
+  State_2734_Desc = {
     Text = "Al inicio del próximo turno, roba 1 carta más"
   },
   State_2735_Desc = {
@@ -8443,9 +9176,6 @@ Aliados
   State_2785_WeaponDesc = {
     Text = "Después de que el portador juega una carta, obtiene 1 punto de alienación. Al comenzar la batalla, obtiene <WeaponEffect_Num:[Power:DescArg1]> puntos de <PowerIconKeywords:Fuerza>. Si el reino actual es \"Aequor\", obtiene adicionalmente <WeaponEffect_Num:[DescArg2]> puntos de <CardKeyWord:Daño de tentáculos>; al comienzo de cada turno posterior, obtiene <WeaponEffect_Num:[Power:DescArg3]> puntos de <PowerIconKeywords:Fuerza>. Si el reino actual es \"Aequor\", obtiene adicionalmente <WeaponEffect_Num:[DescArg4]> puntos de <CardKeyWord:Daño de tentáculos>."
   },
-  State_2786_Name = {
-    Text = "Contador de guijarro ensangrentado de creación"
-  },
   State_2787_Desc = {
     Text = "Al restablecer vida, baraja 1 carta de [ilusión] en el montón de descarte. Perpetuo, destruye"
   },
@@ -8481,15 +9211,6 @@ Aliados
   },
   State_2790_WeaponDesc = {
     Text = "Al final del turno, puede elegir conservar [StateArg1] cartas en la mano"
-  },
-  State_2792_Desc = {
-    Text = "Al comienzo de la batalla, todos los aliados reciben 3 capas de [armadura cerosa]. Al inicio del turno, se baraja una carta de confusión en el mazo de robo de nuestro equipo"
-  },
-  State_2792_Name = {
-    Text = "\"Dama de Cera\""
-  },
-  State_2792_WeaponDesc = {
-    Text = "Al comienzo de la batalla, todos los aliados reciben 3 capas de [armadura cerosa]. Al inicio del turno, se baraja una carta de confusión en el mazo de robo de nuestro equipo"
   },
   State_2793_Desc = {
     Text = "Estado@Ojo de Piedra Agonía"
@@ -8550,12 +9271,6 @@ Aliados
   },
   State_2804_Name = {
     Text = "Estado@Prototipo de Cañón Láser Daño Crítico"
-  },
-  State_2805_Desc = {
-    Text = "Al final del turno, otros aliados obtienen Fuerza"
-  },
-  State_2805_Name = {
-    Text = "\"Fuego de la Iluminación\""
   },
   State_2807_Desc = {
     Text = "Al inicio del turno, añade un \"Paraguas\" que obtiene [Arg1] de alerta este turno a tu mano. Después de jugar 6 cartas, aumenta la alerta de todos los \"Paraguas\" en tu mano en [Arg2]"
@@ -8628,10 +9343,10 @@ Aliados
     Text = "Inmunidad temporal a la vulnerabilidad"
   },
   State_2823_Desc = {
-    Text = "Equipo Único: Al comenzar el combate, aplica 2 capas de <VulnerabilityIconKeywords:Vulnerable> a los enemigos de la fila delantera. Al comenzar el turno, los enemigos en estado Vulnerable pierden <PowerIconKeywords:Fortaleza> Temporal equivalente al <WeaponEffect_Num:[StateArg1]%> del ATQ del Portador. Si el Reino actual es \"Carne y sangre\", tras liberar \"Exaltar\" el Portador, Fusión Embrionaria +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Equipo Único: Al inicio del combate, aplica 2 Acumulaciones de <VulnerabilityIconKeywords:Vulnerable> a los enemigos de la fila delantera. Al inicio de cada turno, los enemigos en estado Vulnerable pierden <PowerIconKeywords:STR> Temporal igual al <WeaponEffect_Num:[StateArg1]%> del ATQ del Portador. Si el Reino actual es \"Caro\", después de que el Portador libere \"Exaltar\", <EmbryoFusionIconKeywords:Fusión Embrionaria> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2823_WeaponDesc = {
-    Text = "Al comenzar el combate, aplica 2 capas de <VulnerabilityIconKeywords:Vulnerable> a los enemigos de la fila delantera. Al comenzar el turno, los enemigos en estado Vulnerable pierden <WeaponEffect_Num:[Power:DescArg1]> puntos de <PowerIconKeywords:Fortaleza> Temporal. Si el Reino actual es \"Carne y sangre\", tras liberar \"Exaltar\" el Portador, Fusión Embrionaria +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Al inicio del combate, aplica 2 Acumulaciones de <VulnerabilityIconKeywords:Vulnerable> a los enemigos de la fila delantera. Al inicio del turno, los enemigos en estado Vulnerable pierden <WeaponEffect_Num:[Power:DescArg1]> de <PowerIconKeywords:STR> Temporal. Si el Reino actual es \"Caro\", después de que el Portador libere \"Exaltar\", <EmbryoFusionIconKeywords:Fusión Embrionaria> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2825_Desc = {
     Text = "Límite de ranura de carta de monstruo ultra"
@@ -8653,12 +9368,6 @@ Aliados
   },
   State_2827_Name = {
     Text = "<CardKeyWord:Mejorar>"
-  },
-  State_2829_Desc = {
-    Text = "Al causar daño real, obtén [Layer] puntos de fuerza"
-  },
-  State_2829_Name = {
-    Text = "\"Personalidad caótica\""
   },
   State_2830_Desc = {
     Text = "Por cada despertador de profesión [deep sea] en el equipo, la salud máxima (incompleta), defensa y ataque del equipo aumentan un 50%"
@@ -8700,7 +9409,7 @@ Aliados
     Text = "Después de terminar el turno, recibe [Layer] de daño y elimina este estado; cada curación puede reducir las capas a la mitad"
   },
   State_2842_Desc = {
-    Text = "Al jugar, obtén [StateArg1] de <RetaliateIconKeywords:Contrataque>, luego inflige Daño Verdadero a todos los enemigos igual al [StateArg2]% de tu <RetaliateIconKeywords:Contrataque>."
+    Text = "Al jugar, obtén [StateArg1] de Contrataque, luego inflige <FixedDamage:Daño Verdadero> a todos los enemigos igual al [StateArg2]% de tu Contrataque."
   },
   State_2842_Name = {
     Text = "<Rune_9: punta>"
@@ -8744,13 +9453,6 @@ Aliados
   State_2853_Desc = {
     Text = "Contador de la Silla de Descanso Eterno de la Creación"
   },
-  State_2854_Desc = {
-    Text = "Después de morir, no proporciona locura al despertar"
-  },
-  State_2854_Name = {Text = "egoísta"},
-  State_2854_WeaponDesc = {
-    Text = "Después de morir, no proporciona locura al despertar"
-  },
   State_2855_Desc = {
     Text = "El daño de la carta de golpe aumenta en [StateArg1]%, dura [Layer] turnos."
   },
@@ -8787,7 +9489,7 @@ Aliados
   State_2860_WeaponDesc = {
     Text = "Al robar, reduce tu salud máxima en un 10%. Al usar, aumenta el daño crítico de todos los despertadores en un 100% este turno. No se puede vender"
   },
-  State_2861_Name = {
+  State_2861_Desc = {
     Text = "(Restante:[Layer])"
   },
   State_2862_Desc = {
@@ -8815,26 +9517,26 @@ Aliados
     Text = "Al inicio del próximo turno, obtén escudo igual a la vida perdida en el turno anterior"
   },
   State_2866_Desc = {
-    Text = "Equipo Único: Tamaño Máximo de la Mano +2, al final del turno, obtiene Keyflare equivalente al <WeaponEffect_Num:[StateArg1]%> de Regeneración de Llave Plateada del portador. Cada vez que se Libera una Posse, todos los Despertados obtienen <WeaponEffect_Num:[StateArg2]> puntos de Alienación. Si el Reino actual es \"Carne y sangre\", además se activa la Fusión Embrionaria <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Equipo Único: Tamaño Máximo de la Mano +2. Al final del turno, obtén Keyflare igual al <WeaponEffect_Num:[StateArg1]%> de la Regeneración de Llave Plateada del Portador. Después de que cada Posse sea liberada, todos los Despertados obtienen <WeaponEffect_Num:[StateArg2]> Alienación. Si el Reino actual es \"Caro\", también activa <EmbryoFusionIconKeywords:Fusión Embrionaria> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_2866_WeaponDesc = {
-    Text = "Tamaño Máximo de la Mano +2, al finalizar el turno obtiene <WeaponEffect_Num:[DescArg1]> puntos de Llave Plateada. Cada vez que se libera una Posse, todos los Cuerpos Despertados obtienen <WeaponEffect_Num:[StateArg2]> puntos de Alienación; si el Reino actual es \"Carne y sangre\", también aumenta la Fusión Embrionaria <WeaponEffect_Num:+[Blood:StateArg3]> ."
+    Text = "Tamaño Máximo de la Mano +2, y obtén <WeaponEffect_Num:[DescArg1]> Keyflare al final de tu turno. Cada vez que se libere una Posse, todos los Despertados obtienen <WeaponEffect_Num:[StateArg2]> Alienación. Si el Reino actual es \"Caro\", también activa <EmbryoFusionIconKeywords:Fusión Embrionaria> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_2868_Desc = {
     Text = "Al final del turno, por cada carta no jugada en tu mano, todos los Despertados ganan 2 Locura"
   },
   State_2871_Desc = {
-    Text = "Cuando la vida está por debajo del 50%([StateArg1]), invocará un \"Triángulo de Corrosión\" con vida equivalente"
+    Text = "Convoca 1 Triángulo de disolución con los mismos PV cuando los PV estén por debajo del 50 % ([StateArg1])"
   },
   State_2871_Name = {Text = "Convocar"},
   State_2871_WeaponDesc = {
-    Text = "Cuando la vida está por debajo del 50%([StateArg1]), invocará un \"Triángulo de Corrosión\" con vida equivalente"
+    Text = "Convoca 1 Triángulo de disolución con los mismos PV cuando los PV estén por debajo del 50 % ([StateArg1])"
   },
   State_2874_Desc = {
     Text = "El Despertado es observado por el Cazador de Cráneos, usar sus cartas permite robar 2 cartas adicionales"
   },
   State_2875_Desc = {
-    Text = "Al jugar, <EmbryoFusionIconKeywords:Fusión Embrionaria> +[StateArg1]."
+    Text = "Al jugar, Fusión Embrionaria +[StateArg1]."
   },
   State_2875_Name = {
     Text = "<Rune_12_High:Seducción avanzada>"
@@ -8850,13 +9552,6 @@ Aliados
   },
   State_2877_Name = {
     Text = "Privilegio de la dama anfitriona"
-  },
-  State_2878_Desc = {
-    Text = "Número de golpes +1, pero el daño se reduce en un 25%"
-  },
-  State_2878_Name = {Text = "Frenesí"},
-  State_2878_WeaponDesc = {
-    Text = "Número de golpes +1, pero el daño se reduce en un 25%"
   },
   State_2879_Name = {
     Text = "Slime Dulce"
@@ -8879,7 +9574,7 @@ Aliados
   State_2883_WeaponDesc = {
     Text = "Después de que el Portador inflige Daño Activo, hay un <WeaponEffect_Num:[StateArg1]%> de probabilidad de Robar 1 de sus Tarjetas de comando y reducir su Coste de Aritmética en 1. Este Efecto se activa solo una vez por turno."
   },
-  State_2884_Name = {
+  State_2884_Desc = {
     Text = "El daño causado es <PunctureDamagewords:daño penetrante>. Reduce el costo de aritmética de 1 carta en tu mano con el máximo costo de aritmética"
   },
   State_2885_Name = {
@@ -8900,17 +9595,8 @@ Aliados
   State_2888_WeaponDesc = {
     Text = "Consume el embrión en la mano, provocando un poderoso efecto devorador"
   },
-  State_2889_Name = {
+  State_2889_Desc = {
     Text = "Elige un despertado para que obtenga <Energy:[DescArg1]> de locura"
-  },
-  State_2890_Desc = {
-    Text = "Al comienzo de la batalla, se inflige 1 capa de debilidad a nuestro equipo"
-  },
-  State_2890_Name = {
-    Text = "Penetración de armadura"
-  },
-  State_2890_WeaponDesc = {
-    Text = "Al comienzo de la batalla, se inflige 1 capa de debilidad a nuestro equipo"
   },
   State_2891_Name = {
     Text = "Aumento de Responder de Apertura de Alienación"
@@ -8973,16 +9659,10 @@ Aliados
     Text = "Al recibir daño real, obtén 10 puntos de escudo"
   },
   State_2905_Desc = {
-    Text = "Equipo Único: El escudo proporcionado por la \"exaltar\" del portador aumenta en <WeaponEffect_Num:[StateArg2]%. Tras liberar \"exaltar\", el portador recibe <WeaponEffect_Num:[StateArg1]%> acumulaciones de <PowerIconKeywords:fuerza> temporal equivalente a su defensa. Si nuestro equipo está en estado <FragileIconKeywords:frágil>, el efecto se duplica."
+    Text = "Equipo Único: El escudo proporcionado por la \"exaltar\" del portador aumenta en <WeaponEffect_Num:[StateArg2]%>. Tras liberar \"exaltar\", el portador recibe <WeaponEffect_Num:[StateArg1]%> acumulaciones de <PowerIconKeywords:fuerza> temporal equivalente a su defensa. Si nuestro equipo está en estado <FragileIconKeywords:frágil>, el efecto se duplica."
   },
   State_2905_WeaponDesc = {
     Text = "El escudo proporcionado por la \"exaltar\" del portador aumenta <WeaponEffect_Num:[StateArg2]%>. Tras liberar \"exaltar\", el portador recibe [Power:DescArg1] puntos de <PowerIconKeywords:poder> temporal. Si nuestro equipo está en estado <FragileIconKeywords:frágil>, el efecto se duplica"
-  },
-  State_2906_Desc = {
-    Text = "Al causar daño real, reduce temporalmente la fuerza de tu equipo en [Layer] puntos"
-  },
-  State_2906_Name = {
-    Text = "Paralización eléctrica"
   },
   State_2909_Desc = {
     Text = "Posee [Layer] puntos de aliemus. Si los puntos de aliemus son mayores o iguales a 5, la intención se convierte en \"banquete de los muertos retorcidos\", se recupera tras la disminución de puntos de aliemus"
@@ -8994,10 +9674,10 @@ Aliados
     Text = "Posee [Layer] puntos de aliemus. Si los puntos de aliemus son mayores o iguales a 5, la intención se convierte en \"banquete de los muertos retorcidos\", se recupera tras la disminución de puntos de aliemus"
   },
   State_2910_Desc = {
-    Text = "Equipo Único: Al comenzar la exploración, se añade una carta de \"Conocimiento\" y \"Golpe\" del portador al mazo. El daño base de \"Golpe\" del portador aumenta en <WeaponEffect_Num:[StateArg1]%, y tras jugarlo, hay un <WeaponEffect_Num:[StateArg2]% de probabilidad de robar 1 carta. Este efecto solo se activa una vez por turno. Si el reino actual es \"Ultra\" y está en turno ultra, \"Golpe\" coloca 1 \"Conocimiento\" en la mano; este efecto solo se activa una vez por turno."
+    Text = "Equipo Único: Al comenzar la exploración, se añade una carta de \"Conocimiento\" y \"Golpe\" del portador al mazo. El daño base de \"Golpe\" del portador aumenta en <WeaponEffect_Num:[StateArg1]%>, y tras jugarlo, hay un <WeaponEffect_Num:[StateArg2]%> de probabilidad de robar 1 carta. Este efecto solo se activa una vez por turno. Si el reino actual es \"Ultra\" y está en turno ultra, \"Golpe\" coloca 1 \"Conocimiento\" en la mano; este efecto solo se activa una vez por turno."
   },
   State_2910_WeaponDesc = {
-    Text = "Al comenzar la exploración, añade una carta de \"Conocimiento\" y una carta de \"golpe\" del portador al mazo, el daño base de \"golpe\" del portador aumenta en <WeaponEffect_Num:[StateArg1]%, y tras jugarla, hay un <WeaponEffect_Num:[StateArg2]%> de probabilidad de robar 1 carta. Este efecto solo puede activarse una vez por turno. Si el reino actual es \"Ultra\" y está en un Turno Ultra, \"golpe\" coloca 1 \"Conocimiento\" en la mano, pudiendo activarse una vez por turno."
+    Text = "Al comenzar la exploración, añade una carta de \"Conocimiento\" y una carta de \"golpe\" del portador al mazo, el daño base de \"golpe\" del portador aumenta en <WeaponEffect_Num:[StateArg1]%>, y tras jugarla, hay un <WeaponEffect_Num:[StateArg2]%> de probabilidad de robar 1 carta. Este efecto solo puede activarse una vez por turno. Si el reino actual es \"Ultra\" y está en un Turno Ultra, \"golpe\" coloca 1 \"Conocimiento\" en la mano, pudiendo activarse una vez por turno."
   },
   State_2911_Desc = {
     Text = "Estado@Mundo de Fantasía Pura Contador Modificado"
@@ -9026,13 +9706,6 @@ Aliados
   State_2913_WeaponDesc = {
     Text = "Al comienzo de la batalla, se debilita uno mismo durante 3 turnos"
   },
-  State_2914_Desc = {
-    Text = "Cuando la vida está por debajo del 50%, cambiará su intención a invocar un \"Triángulo de Corrosión\" con vida equivalente"
-  },
-  State_2914_Name = {Text = "Fisión"},
-  State_2914_WeaponDesc = {
-    Text = "Cuando la vida está por debajo del 50%, cambiará su intención a invocar un \"Triángulo de Corrosión\" con vida equivalente"
-  },
   State_2915_Desc = {
     Text = "Aumenta el número de daños de \"cadena de resentimiento\" en +[Layer] veces"
   },
@@ -9045,15 +9718,6 @@ Aliados
   },
   State_2917_Name = {
     Text = "Estado@LlavePlataSueños:Calcular"
-  },
-  State_2918_Desc = {
-    Text = "El daño recibido se reduce en un 99%. Después de recibir daño activo, se elimina 1 capa, se restaura a 3 capas al inicio del turno"
-  },
-  State_2918_Name = {
-    Text = "\"Restos Inmortales\""
-  },
-  State_2918_WeaponDesc = {
-    Text = "El daño recibido se reduce en un 99%. Después de recibir daño activo, se elimina 1 capa, se restaura a 3 capas al inicio del turno"
   },
   State_2919_Desc = {
     Text = "Estado@Espejo de Esmeralda Avance"
@@ -9089,10 +9753,10 @@ Aliados
     Text = "Estado@Maldición Delirio Cambio"
   },
   State_2929_Desc = {
-    Text = "Equipo Único: Cada vez que el Portador inflige 1 instancia de Daño, hay un <WeaponEffect_Num:[StateArg3]%> de probabilidad de que el Portador obtenga 2% de Daño crítico temporal. Después de que el Portador use Exaltar, inflige 3 instancias de Daño Activo a enemigos aleatorios equivalente al <WeaponEffect_Num:[StateArg1]%> del ATQ del Portador. Si el Reino actual es \"Carne y sangre\", cada vez que el Portador Devora un Embrión, aumenta la Fusión Embrionaria +<WeaponEffect_Num:[Blood:StateArg2]> ."
+    Text = "Equipo Único: Por cada instancia de daño infligido por el Portador, hay un <WeaponEffect_Num:[StateArg3]%> de probabilidad de que el Portador obtenga un 2% de Daño crítico temporal. Después de que el Portador libere Exaltar, inflige Daño Activo 3 veces a un enemigo aleatorio igual al <WeaponEffect_Num:[StateArg1]%> del ATQ del Portador. Si el Reino actual es \"Caro\", por cada embrión devorado, <EmbryoFusionIconKeywords:Fusión Embrionaria> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2929_WeaponDesc = {
-    Text = "Cada vez que el Portador inflige 1 instancia de Daño, hay un <WeaponEffect_Num:[StateArg3]%> de probabilidad de que el Portador obtenga 2% de Daño crítico temporal. Después de que el Portador use Exaltar, inflige 3 instancias de [DescArg1] puntos de Daño Activo a enemigos aleatorios. Si el Reino actual es \"Carne y sangre\", cada vez que el Portador Devora un Embrión, aumenta la Fusión Embrionaria +<WeaponEffect_Num:[Blood:StateArg2]> ."
+    Text = "Por cada instancia de daño infligido por el Portador, hay un <WeaponEffect_Num:[StateArg3]%> de probabilidad de que el Portador obtenga un 2% de Daño crítico temporal. Después de que el Portador libere Exaltar, inflige [DescArg1] Daño Activo 3 veces a un enemigo aleatorio. Si el Reino actual es \"Caro\", por cada embrión devorado, <EmbryoFusionIconKeywords:Fusión Embrionaria> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2930_Name = {
     Text = "Estado@George@FuerzaAlMorir"
@@ -9145,15 +9809,6 @@ Aliados
   State_2942_Name = {
     Text = "Socorro en el campo de batalla"
   },
-  State_2946_Desc = {
-    Text = "Golpes frenéticos otorgan una gran cantidad de escudo"
-  },
-  State_2946_Name = {
-    Text = "\"Fortaleza inmóvil\""
-  },
-  State_2946_WeaponDesc = {
-    Text = "Golpes frenéticos otorgan una gran cantidad de escudo"
-  },
   State_2947_Name = {Text = "Disolver 2"},
   State_2948_Desc = {
     Text = "Cambia el gasto de aritmética de la carta antes de jugar"
@@ -9200,15 +9855,6 @@ Aliados
   State_2956_WeaponDesc = {
     Text = "Cada vez que recibes daño, todos los despertados obtienen [StateArg1] puntos de locura"
   },
-  State_2957_Desc = {
-    Text = "Al morir, invoca en el lugar un [Triángulo de Fusión] con 1/3 de su vida"
-  },
-  State_2957_Name = {
-    Text = "Disolución"
-  },
-  State_2957_WeaponDesc = {
-    Text = "Al morir, invoca en el lugar un [Triángulo de Fusión] con 1/3 de su vida"
-  },
   State_2960_Desc = {
     Text = "En el turno par, cuando tu aritmética sea 0, obtén 2 aritméticas"
   },
@@ -9219,7 +9865,7 @@ Aliados
     Text = "En el turno par, cuando tu aritmética sea 0, obtén 2 aritméticas"
   },
   State_2961_Desc = {
-    Text = "Equipo Único: El <IntoxicationIconKeywords:veneno> causado por el portador aumenta en <WeaponEffect_Num:[StateArg1]%. Antes de que el portador libere la exaltación, aplica veneno equivalente al <WeaponEffect_Num:[StateArg2]%> de su ATQ a todos los enemigos. Después de usar la Posse, el portador obtiene <WeaponEffect_Num:[StateArg3]> puntos de alienación."
+    Text = "Equipo Único: El <IntoxicationIconKeywords:veneno> causado por el portador aumenta en <WeaponEffect_Num:[StateArg1]%>. Antes de que el portador libere la exaltación, aplica veneno equivalente al <WeaponEffect_Num:[StateArg2]%> de su ATQ a todos los enemigos. Después de usar la Posse, el portador obtiene <WeaponEffect_Num:[StateArg3]> puntos de alienación."
   },
   State_2961_WeaponDesc = {
     Text = "El <IntoxicationIconKeywords:veneno> causado por el portador aumenta en <WeaponEffect_Num:[StateArg1]%>, antes de que el portador libere la exaltación, aplica <WeaponEffect_Num:[Poison:DescArg1]> capas de veneno a todos los enemigos. Después de usar la llave, el portador obtiene <WeaponEffect_Num:[StateArg3]> puntos de locura."
@@ -9300,7 +9946,7 @@ Aliados
     Text = "Cada vez que recibes 1 punto de daño, reduce 1 capa. Cuando las capas llegan a 0, cambia a modo defensa"
   },
   State_2979_Desc = {
-    Text = "Equipo Único: El veneno y el blindaje causados por el portador aumentan en <WeaponEffect_Num:[StateArg3]%. La probabilidad de crítico y el daño crítico del \"golpear\" del portador aumentan en <WeaponEffect_Num:[StateArg1]%, y obtiene un escudo equivalente al <WeaponEffect_Num:[StateArg2]%> de su PV Max. El efecto del escudo se puede activar un máximo de 1 vez por turno."
+    Text = "Equipo Único: El veneno y el blindaje causados por el portador aumentan en <WeaponEffect_Num:[StateArg3]%>. La probabilidad de crítico y el daño crítico del \"golpear\" del portador aumentan en <WeaponEffect_Num:[StateArg1]%>, y obtiene un escudo equivalente al <WeaponEffect_Num:[StateArg2]%> de su PV Max. El efecto del escudo se puede activar un máximo de 1 vez por turno."
   },
   State_2979_Name = {
     Text = "Transgresión del Sufrimiento"
@@ -9403,7 +10049,7 @@ Aliados
     Text = "Después de jugar, la carta no irá al montón de descarte, no podrá usarse nuevamente en esta batalla"
   },
   State_3004_Desc = {
-    Text = "[Capa] Inmunidad al estado de veneno aplicado durante el turno"
+    Text = "[Layer] Inmunidad al estado de veneno aplicado durante el turno"
   },
   State_3004_Name = {
     Text = "Inmunidad a envenenamiento"
@@ -9418,10 +10064,10 @@ Aliados
     Text = "Al inicio del próximo turno, obtén escudo igual a la vida perdida en el turno anterior"
   },
   State_3011_Desc = {
-    Text = "Equipo Único: La probabilidad de crítico y el daño crítico de la \"exaltar\" del portador aumentan en <WeaponEffect_Num:[StateArg2]%. Después de que el portador libere \"exaltar\", obtiene <WeaponEffect_Num:[StateArg1]%> de <PowerIconKeywords:fuerza> equivalente a su CON. Si esta vez la exhalación de aliemus activa el efecto <CardKeyWord:Devorar>, obtiene 1 vez adicional <PowerIconKeywords:fuerza>."
+    Text = "Equipo Único: La probabilidad de crítico y el daño crítico de la \"exaltar\" del portador aumentan en <WeaponEffect_Num:[StateArg2]%>. Después de que el portador libere \"exaltar\", obtiene <WeaponEffect_Num:[StateArg1]%> de <PowerIconKeywords:fuerza> equivalente a su CON. Si esta vez la exhalación de aliemus activa el efecto <CardKeyWord:Devorar>, obtiene 1 vez adicional <PowerIconKeywords:fuerza>."
   },
   State_3011_WeaponDesc = {
-    Text = "La probabilidad de crítico y el daño crítico de la \"exaltar\" del portador aumentan en <WeaponEffect_Num:[StateArg2]%. Después de que el portador libere \"exaltar\", obtiene <WeaponEffect_Num:[Power:DescArg1]> puntos de fuerza. Si esta vez la exhalación de aliemus activa el efecto <CardKeyWord:Devorar>, obtiene 1 vez adicional <PowerIconKeywords:fuerza>."
+    Text = "La probabilidad de crítico y el daño crítico de la \"exaltar\" del portador aumentan en <WeaponEffect_Num:[StateArg2]%>. Después de que el portador libere \"exaltar\", obtiene <WeaponEffect_Num:[Power:DescArg1]> puntos de fuerza. Si esta vez la exhalación de aliemus activa el efecto <CardKeyWord:Devorar>, obtiene 1 vez adicional <PowerIconKeywords:fuerza>."
   },
   State_3012_Desc = {
     Text = "Estado vacío inútil"
@@ -9451,15 +10097,6 @@ Aliados
   State_3015_WeaponDesc = {
     Text = "Estado@Armadura de Cera Equipo"
   },
-  State_3016_Desc = {
-    Text = "La vida del monstruo invocado se duplica"
-  },
-  State_3016_Name = {
-    Text = "\"Flujo transversal de vergüenza\""
-  },
-  State_3016_WeaponDesc = {
-    Text = "La vida del monstruo invocado se duplica"
-  },
   State_3017_Name = {
     Text = "Estado@Maldición Delirio"
   },
@@ -9477,15 +10114,6 @@ Aliados
   },
   State_3019_WeaponDesc = {
     Text = "Cada vez que se consumen 10 sellos negros, se recupera el 1% de vida"
-  },
-  State_3020_Desc = {
-    Text = "Si recibiste daño en el último turno, obtén inmunidad por un turno al inicio del próximo"
-  },
-  State_3020_Name = {
-    Text = "Adaptación"
-  },
-  State_3020_WeaponDesc = {
-    Text = "Si recibiste daño en el último turno, obtén inmunidad por un turno al inicio del próximo"
   },
   State_3021_Desc = {
     Text = "Al comienzo del turno, obtén 1 aritmética"
@@ -9565,27 +10193,11 @@ Aliados
   State_30369_Name = {
     Text = "Tamaño Máximo de la Mano"
   },
-  State_3036_Desc = {
-    Text = "El efecto de debilidad y fragilidad aumenta del 33% al 50%"
-  },
-  State_3036_Name = {
-    Text = "\"Onda de Extinción\""
-  },
-  State_3036_WeaponDesc = {
-    Text = "El efecto de debilidad y fragilidad aumenta del 33% al 50%"
-  },
   State_3038_Desc = {
     Text = "Único del equipo: Después de liberar la llave, el portador obtiene <WeaponEffect_Num:[StateArg1]> de locura"
   },
   State_3038_WeaponDesc = {
     Text = "Después de liberar la orden clave, el portador obtiene <WeaponEffect_Num:[StateArg1]> de locura"
-  },
-  State_3040_Desc = {
-    Text = "Al inicio de cada turno, aplica [Layer] capas de [Encadenamiento] a tu equipo"
-  },
-  State_3040_Name = {Text = "Ataduras"},
-  State_3040_WeaponDesc = {
-    Text = "Al inicio de cada turno, aplica [Layer] capas de [Encadenamiento] a tu equipo"
   },
   State_3041_Desc = {
     Text = "Permanente en el mazo"
@@ -9596,13 +10208,6 @@ Aliados
   State_3042_Desc = {
     Text = "Cada vez que causas daño, obtienes [Arg1] fuerza temporal en este turno, se acumula hasta 3 veces. Al alcanzar el máximo, el efecto se duplica"
   },
-  State_3043_Desc = {
-    Text = "En turnos pares, daño recibido -50%, daño infligido +33%"
-  },
-  State_3043_Name = {Text = "Caprichoso"},
-  State_3043_WeaponDesc = {
-    Text = "En turnos pares, daño recibido -50%, daño infligido +33%"
-  },
   State_3045_Desc = {
     Text = "Al liberar la exaltación, el despertador correspondiente obtiene 20 locura"
   },
@@ -9610,7 +10215,7 @@ Aliados
     Text = "Velo de la Deidad sin Nombre"
   },
   State_3046_Desc = {
-    Text = "Equipo Único: Cada vez que un enemigo muere, obtienes [StateArg1] marcas negras. Después de que el portador mate a un enemigo, el daño crítico del portador en este nivel aumenta permanentemente en <WeaponEffect_Num:[StateArg2]%>, acumulándose hasta un máximo de 5 capas. Cada vez que el portador activa el efecto de impulso, el daño final causado por el portador en este turno aumenta en <WeaponEffect_Num:[StateArg3]%, acumulándose hasta un máximo de 3 capas."
+    Text = "Equipo Único: Cada vez que un enemigo muere, obtienes [StateArg1] marcas negras. Después de que el portador mate a un enemigo, el daño crítico del portador en este nivel aumenta permanentemente en <WeaponEffect_Num:[StateArg2]%>, acumulándose hasta un máximo de 5 capas. Cada vez que el portador activa el efecto de impulso, el daño final causado por el portador en este turno aumenta en <WeaponEffect_Num:[StateArg3]%>, acumulándose hasta un máximo de 3 capas."
   },
   State_3046_WeaponDesc = {
     Text = "Cada vez que un enemigo muere, obtiene [StateArg1] marcas negras. Al matar a un enemigo, el daño crítico del portador aumenta permanentemente en <WeaponEffect_Num:[StateArg2]%> en este nivel, acumulándose hasta un máximo de 5 capas. Cada vez que el portador activa el efecto de impulso, el daño final infligido por el portador en este turno aumenta en <WeaponEffect_Num:[StateArg3]%>, acumulándose hasta un máximo de 3 capas."
@@ -9634,33 +10239,8 @@ Aliados
   State_3049_WeaponDesc = {
     Text = "Aumenta el daño de la próxima ataque de George en 1"
   },
-  State_3050_Desc = {
-    Text = "Al comienzo de la batalla, se baraja 1 carta de [confusión] en el mazo de robo"
-  },
-  State_3050_Name = {Text = "Miedo"},
-  State_3050_WeaponDesc = {
-    Text = "Al comienzo de la batalla, se baraja 1 carta de [confusión] en el mazo de robo"
-  },
-  State_3051_Desc = {
-    Text = "Al causar daño no bloqueado, baraja una carta de llanto en la pila de robo"
-  },
-  State_3051_Name = {
-    Text = "Deseo ardiente de cera"
-  },
-  State_3051_WeaponDesc = {
-    Text = "Al causar daño real, baraja una carta de llanto en la pila de robo"
-  },
   State_3054_Name = {
     Text = "Estado@Maldición Choque"
-  },
-  State_3055_Desc = {
-    Text = "Al comienzo de la batalla, se inflige 1 capa de debilidad a nuestro equipo"
-  },
-  State_3055_Name = {
-    Text = "Penetración"
-  },
-  State_3055_WeaponDesc = {
-    Text = "Al comienzo de la batalla, se inflige 1 capa de debilidad a nuestro equipo"
   },
   State_3056_Desc = {
     Text = "Al final del turno, elimina 1 capa de debilidad y vulnerabilidad"
@@ -9682,17 +10262,6 @@ Aliados
   },
   State_3060_WeaponDesc = {
     Text = "Al inicio del próximo turno, roba [Layer] cartas"
-  },
-  State_3063_Desc = {
-    Text = "Cada vez que causa daño real, añade [Layer] envenenamiento"
-  },
-  State_3063_Name = {Text = "Toxina"},
-  State_3064_Desc = {
-    Text = "Recibe daño igual al número de capas antes de jugar una carta. Se elimina al final del turno"
-  },
-  State_3064_Name = {Text = "Ataduras"},
-  State_3064_WeaponDesc = {
-    Text = "Recibe daño igual al número de capas antes de jugar una carta. Se elimina al final del turno"
   },
   State_3065_Name = {
     Text = "Estado@Creación Ofrenda del Pasado 2"
@@ -9716,7 +10285,7 @@ Aliados
     Text = "Único del equipo: El \"Golpe\" del portador hace que el enemigo objetivo pierda <WeaponEffect_Num:[StateArg1]%> de <PowerIconKeywords:fuerza> temporal igual al ataque del portador. Este efecto se puede activar hasta 3 veces por turno"
   },
   State_3070_WeaponDesc = {
-    Text = "El \"golpe\" del portador reduce temporalmente la <WeaponEffect_Num:[Power:DescArg1]> de <PowerIconKeywords:fuerza> del enemigo objetivo. Este efecto puede activarse hasta 3 veces por turno"
+    Text = "El \"golpe\" del portador reduce temporalmente la <WeaponEffect_Num:[Power:DescArg1]> de <ExhaustionIconKeywords:fuerza> del enemigo objetivo. Este efecto puede activarse hasta 3 veces por turno"
   },
   State_3071_Desc = {
     Text = "Único del equipo: Después de usar \"DEF\" del portador, gana <WeaponEffect_Num:[StateArg1]%> de <PowerIconKeywords:fuerza> temporal igual al ataque del portador"
@@ -9779,7 +10348,7 @@ Aliados
     Text = "<Rune_13_High:Teletransporte avanzado>"
   },
   State_3084_WeaponDesc = {
-    Text = "Al jugar, se consume, pero copia [StateArg1] cartas en el Espacio Dimensional temporal"
+    Text = "Al jugarse, añade [StateArg1] <plural value=\"[StateArg1]\" singular=\"copia\" plural=\"copias\"> de este a las casillas temporales de Espacio Hiperspacial."
   },
   State_3087_Desc = {
     Text = "Daño de cartas de ataque aumentado [Layer] %"
@@ -9799,7 +10368,7 @@ Aliados
   State_3088_WeaponDesc = {
     Text = "El daño activo recibido aumenta [Layer]. Cada vez que recibe daño, la herida corrosiva se expande, se restaura al inicio del turno"
   },
-  State_3092_Name = {
+  State_3092_Desc = {
     Text = "Si es una batalla de jefes, todos los despertadores ganan 30 de locura y se eliminan los estados sellados"
   },
   State_3093_Name = {
@@ -9860,18 +10429,6 @@ Aliados
   State_3108_WeaponDesc = {
     Text = "Después de que comience el turno par, obtén 1 punto de aritmética"
   },
-  State_3109_Name = {
-    Text = "Estado@capítulo cuatro resonancia@reducción de potencia 1"
-  },
-  State_3109_WeaponDesc = {
-    Text = "“el ingenuo regalo de vuelta” reduce el consumo de habilidad en 1"
-  },
-  State_3110_Name = {
-    Text = "Estado@capítulo cuatro resonancia@reducción de potencia 1"
-  },
-  State_3110_WeaponDesc = {
-    Text = "“el ingenuo regalo de vuelta” reduce el consumo de habilidad en 1"
-  },
   State_3111_Desc = {
     Text = "Al inicio del próximo turno, convierte el escudo restante en el doble de vida"
   },
@@ -9888,13 +10445,13 @@ Aliados
     Text = "El envenenamiento causado por el portador aumenta en <WeaponEffect_Num:[StateArg3]%>. Después de que el portador libera la explosión de locura, recupera <WeaponEffect_Num:[Heal:DescArg1]> puntos de PV, y por cada punto de aritmética restante, recupera adicionalmente <WeaponEffect_Num:[Heal:DescArg2]> puntos de PV."
   },
   State_3113_Desc = {
-    Text = "Estado@PrólogoLocura0_1_4"
+    Text = "Estado@PrólogoLocura0_1_4__「仅开发用」"
   },
   State_3113_Name = {
-    Text = "Estado@PrólogoLocura0_1_4"
+    Text = "Estado@PrólogoLocura0_1_4__「仅开发用」"
   },
   State_3113_WeaponDesc = {
-    Text = "Estado@PrólogoLocura0_1_4"
+    Text = "Estado@PrólogoLocura0_1_4__「仅开发用」"
   },
   State_3114_Desc = {
     Text = "Estado@PrólogoLocura0_1_2"
@@ -9933,13 +10490,13 @@ Aliados
     Text = "[defensa] obtiene [Arg1] capas de contraataque"
   },
   State_3121_Desc = {
-    Text = "Si la intención del enemigo no es atacar, después de causar daño activo o de tentáculo, se añade sangrado equivalente a la mitad de las capas de daño"
+    Text = "Si la intención del enemigo no es atacar, inflige Daño Activo o Daño de tentáculos para aplicar Sangrar igual a la mitad del daño infligido."
   },
   State_3123_Desc = {
-    Text = "Equipo Único: El contrataque causado por el portador aumenta en <WeaponEffect_Num:[StateArg3]%. Cada vez que recibe un ataque, obtiene <WeaponEffect_Num:[StateArg1]%> de <PowerIconKeywords:fuerza> temporal equivalente a su ATQ. Después de que el portador use Exaltar, obtiene un contrataque equivalente a <WeaponEffect_Num:[StateArg2]%> de su ATQ."
+    Text = "Equipo Único: El <RetaliateIconKeywords:contrataque> causado por el portador aumenta en <WeaponEffect_Num:[StateArg3]%>. Cada vez que recibe un ataque, obtiene <WeaponEffect_Num:[StateArg1]%> de <PowerIconKeywords:fuerza> temporal equivalente a su ATQ. Después de que el portador use Exaltar, obtiene un <RetaliateIconKeywords:contrataque> equivalente a <WeaponEffect_Num:[StateArg2]%> de su ATQ."
   },
   State_3123_WeaponDesc = {
-    Text = "El contrataque causado por el portador aumenta en <WeaponEffect_Num:[StateArg3]%. Cada vez que recibe 1 ataque, obtiene <WeaponEffect_Num:[Power:DescArg1]> puntos de <PowerIconKeywords:fuerza> temporal. Después de que el portador use exaltar, obtiene <WeaponEffect_Num:[Counterattack:DescArg2]> puntos de contrataque."
+    Text = "El contrataque causado por el portador aumenta en <WeaponEffect_Num:[StateArg3]%>. Cada vez que recibe 1 ataque, obtiene <WeaponEffect_Num:[Power:DescArg1]> puntos de <PowerIconKeywords:fuerza> temporal. Después de que el portador use exaltar, obtiene <WeaponEffect_Num:[Counterattack:DescArg2]> puntos de contrataque."
   },
   State_3124_Desc = {
     Text = "Los sigilos negros obtenidos por el detective afortunado se duplican"
@@ -9996,12 +10553,8 @@ Aliados
   State_3140_Desc = {
     Text = "Al comienzo de la batalla, se coloca \"fantasma\" en el espacio ultra-dimensional, hasta que tu espacio ultrapdimensional alcance 4 cartas"
   },
-  State_3143_Desc = {
-    Text = "Al causar daño real, tu equipo pierde [Layer] puntos de fuerza temporal"
-  },
-  State_3143_Name = {Text = "Parálisis"},
-  State_3144_Name = {
-    Text = "Las capas de \"veneno\" y \"sangrando\" de nuestro equipo se reducen a la mitad"
+  State_3144_Desc = {
+    Text = "Acumulaciones de Veneno & Sangrar en tu equipo –50%"
   },
   State_3145_Desc = {
     Text = "No se pueden usar cartas durante [Layer] turnos"
@@ -10027,12 +10580,6 @@ Aliados
   State_3149_WeaponDesc = {
     Text = "Aumenta todo el daño recibido en un 50 %"
   },
-  State_3150_Desc = {
-    Text = "Después de recibir 3 ataques en un turno, obtén 1 carga de Locura Temporal."
-  },
-  State_3150_Name = {
-    Text = "\"Dulce Dolor\""
-  },
   State_3151_Desc = {
     Text = "Al recoger, obtienes permanentemente [Arg1] puntos de Fuerza"
   },
@@ -10044,16 +10591,6 @@ Aliados
   },
   State_3153_Name = {
     Text = "Estado@Maldición Delirio Restauración"
-  },
-  State_3154_Name = {
-    Text = "Probabilidad de Crítico"
-  },
-  State_3155_Desc = {
-    Text = "Recupera el 10% de la vida perdida cada turno"
-  },
-  State_3155_Name = {Text = "Medicina"},
-  State_3155_WeaponDesc = {
-    Text = "Recupera el 10% de la vida perdida cada turno"
   },
   State_3156_Desc = {
     Text = "El primer daño recibido en cada turno se multiplica por 5"
@@ -10083,7 +10620,7 @@ Aliados
   State_3165_Name = {
     Text = "La Escurridiza Despertar Espiritual 3"
   },
-  State_3166_Name = {
+  State_3166_Desc = {
     Text = "Esta batalla ha sido desencadenada"
   },
   State_3168_Desc = {
@@ -10106,12 +10643,6 @@ Aliados
   },
   State_3171_Name = {
     Text = "Estado@Nivel2_1Batalla3Burbuja1"
-  },
-  State_3172_Desc = {
-    Text = "Cada vez que causas daño, obtienes [StateArg1] puntos de fuerza temporal, se acumula hasta [StateArg2] veces. Al alcanzar el máximo, el efecto se duplica"
-  },
-  State_3172_Name = {
-    Text = "Guijarro ensangrentado de creación"
   },
   State_3174_Desc = {
     Text = "Límite de Vida reducido en 30%"
@@ -10171,9 +10702,6 @@ Aliados
   State_3180_Name = {
     Text = "Estado@LlavePlataSueños:CurarCrítico"
   },
-  State_3181_Name = {
-    Text = "Probabilidad de Crítico"
-  },
   State_3183_Desc = {
     Text = "Este turno, el daño crítico aumenta [Layer] %"
   },
@@ -10220,7 +10748,7 @@ Aliados
     Text = "Pinza hemostática"
   },
   State_3200_Desc = {
-    Text = "Equipo Único: El daño básico y el escudo infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg1]%. Al comenzar la exploración, se añade una carta de \"Golpe\" y \"DEF\" del portador al mazo. Tras jugar \"DEF\", la tasa de crítico y el daño crítico de la siguiente carta \"Golpe\" del portador aumentan en 15%; tras jugar \"Golpe\", el escudo de la siguiente carta \"DEF\" del portador aumenta en 15%, acumulándose hasta 3 veces."
+    Text = "Equipo Único: El daño básico y el escudo infligidos por el portador aumentan en <WeaponEffect_Num:[StateArg1]%>. Al comenzar la exploración, se añade una carta de \"Golpe\" y \"DEF\" del portador al mazo. Tras jugar \"DEF\", la tasa de crítico y el daño crítico de la siguiente carta \"Golpe\" del portador aumentan en 15%; tras jugar \"Golpe\", el escudo de la siguiente carta \"DEF\" del portador aumenta en 15%, acumulándose hasta 3 veces."
   },
   State_3200_WeaponDesc = {
     Text = "El daño base y el escudo infligido por el portador aumentan en <WeaponEffect_Num:[StateArg1] %>. Al comenzar la exploración, se añade una carta de \"Golpe\" y \"DEF\" del portador al mazo. Tras jugar \"DEF\", la tasa de golpe crítico y el daño crítico de la siguiente carta \"Golpe\" del portador aumentan en un 15%. Tras jugar \"Golpe\", el escudo de la siguiente carta \"DEF\" del portador aumenta en un 15%, acumulándose hasta 3 veces."
@@ -10262,7 +10790,7 @@ Aliados
     Text = "Petrificado, no puede moverse, se elimina al final del turno"
   },
   State_3208_Name = {
-    Text = "<PetrifactionIconKeywords:Petrificación>"
+    Text = "<PetrifactionColour:Petrificación>"
   },
   State_3209_Name = {
     Text = "Extracción de vida de accesorios"
@@ -10310,7 +10838,7 @@ Aliados
     Text = "Tras liberar la exhalación de aliemus, roba 1 carta. Si la vida es inferior al 25%, roba 1 carta adicional"
   },
   State_3223_Desc = {
-    Text = "El efecto de debilidad aumenta en 10%. Cada 3 turnos, añade 1 capa de debilidad a todos los enemigos"
+    Text = "Aumenta el efecto de Síntoma: Debilidad en un 10%. Cada 3 turnos, añade 1 acumulación de Síntoma: Debilidad a todos los enemigos."
   },
   State_3224_Name = {
     Text = "Aritmética de registro de arkanas"
@@ -10364,18 +10892,6 @@ Aliados
   State_3232_WeaponDesc = {
     Text = "Estado@MonstruoRanuraDimensional"
   },
-  State_3234_Desc = {
-    Text = "Al comenzar la batalla, recibe 3 puntos de poder, pero cada vez que recibas daño, aumenta en 5"
-  },
-  State_3234_Name = {
-    Text = "Dos al agua"
-  },
-  State_3235_Desc = {
-    Text = "Al comenzar la batalla, recibe [Layer] puntos de poder, pero cada vez que recibas daño, aumenta en 5"
-  },
-  State_3235_Name = {
-    Text = "Dos al agua"
-  },
   State_3236_Desc = {
     Text = "Al jugar, otros Despertados obtienen [StateArg1] de locura"
   },
@@ -10403,7 +10919,7 @@ Aliados
   State_3239_WeaponDesc = {
     Text = "Aumenta el ataque en [Layer] puntos"
   },
-  State_3242_Name = {
+  State_3242_Desc = {
     Text = "Coloca 2 cartas <DerivativeCardKeywords_4:\"inspiración\"> en el mazo de robar"
   },
   State_3243_Desc = {
@@ -10414,22 +10930,6 @@ Aliados
   },
   State_3243_WeaponDesc = {
     Text = "Poder de cálculo de carta aumentado"
-  },
-  State_3244_Desc = {
-    Text = "La vida del monstruo invocado se duplica"
-  },
-  State_3244_Name = {
-    Text = "\"Flujo transversal de vergüenza\""
-  },
-  State_3244_WeaponDesc = {
-    Text = "La vida del monstruo invocado se duplica"
-  },
-  State_3245_Desc = {
-    Text = "Al comenzar la batalla, la tasa crítica de nuestro equipo disminuye un 30%, el daño crítico aumenta un 30%"
-  },
-  State_3245_Name = {Text = "Inhibir"},
-  State_3245_WeaponDesc = {
-    Text = "Al comenzar la batalla, la tasa crítica de nuestro equipo disminuye un 30%, el daño crítico aumenta un 30%"
   },
   State_3246_Desc = {
     Text = "Al comienzo de la batalla, la vida de los enemigos normales aumenta un 30%, y tras la victoria, se otorgan 25 sellos negros adicionales"
@@ -10448,13 +10948,6 @@ Aliados
   },
   State_3247_WeaponDesc = {
     Text = "[Exaltar]Reduce el costo de aritmética de todas las cartas en mano en -1"
-  },
-  State_3249_Desc = {
-    Text = "Los demás aliados obtienen 1 carga de Locura, que se elimina al morir esta unidad."
-  },
-  State_3249_Name = {Text = "Agitación"},
-  State_3249_WeaponDesc = {
-    Text = "Otros aliados obtienen 1 nivel de locura, se elimina al morir"
   },
   State_3250_Desc = {
     Text = "Permanece en el mazo después del combate, pero se elimina permanentemente al ser jugada o consumida."
@@ -10510,15 +11003,6 @@ Aliados
   State_3260_WeaponDesc = {
     Text = "Cuando el espacio transdimensional alcanza su límite, obtén un turno extra transdimensional, todas las cartas del espacio transdimensional se añaden a la mano"
   },
-  State_3261_Desc = {
-    Text = "El daño de sus monstruos invocados se duplica"
-  },
-  State_3261_Name = {
-    Text = "\"Legión de Cera\""
-  },
-  State_3261_WeaponDesc = {
-    Text = "El daño de sus monstruos invocados se duplica"
-  },
   State_3262_Desc = {
     Text = "Estado@Revestimiento de Cera Equipo"
   },
@@ -10534,7 +11018,7 @@ Aliados
   State_3264_Name = {
     Text = "Garantizado"
   },
-  State_3265_Name = {
+  State_3265_Desc = {
     Text = "Descarte y elimínelo"
   },
   State_3266_Desc = {
@@ -10542,15 +11026,6 @@ Aliados
   },
   State_3266_Name = {
     Text = "Estado@ciudad del sueño muerte fortalecer salto"
-  },
-  State_3267_Desc = {
-    Text = "Al comenzar la batalla, recibe 5 capas de [armadura de cera]"
-  },
-  State_3267_Name = {
-    Text = "\"Señor Cera\""
-  },
-  State_3267_WeaponDesc = {
-    Text = "Al comenzar la batalla, recibe 5 capas de [armadura de cera]"
   },
   State_3268_Desc = {
     Text = "Al comienzo del turno, roba 1 carta. Cada vez que robas 1 carta, cambia aleatoriamente su coste de aritmética (0-4)"
@@ -10587,13 +11062,13 @@ Aliados
     Text = "Obtén <WeaponEffect_Num:[Block:DescArg1]> puntos de escudo al jugar una carta del portador, por cada tentáculo aumenta el escudo en <WeaponEffect_Num:[DescArg2]>. Este efecto solo se activa una vez por turno"
   },
   State_3274_Desc = {
-    Text = "Al recibir daño activo, añade una capa de conteo al equipo"
+    Text = "Añade una acumulación al equipo cada vez que se recibe Daño Activo"
   },
   State_3274_Name = {
     Text = "Estado@cuchilla de venganza cuenta del equipo"
   },
   State_3274_WeaponDesc = {
-    Text = "Al recibir daño activo, añade una capa de conteo al equipo"
+    Text = "Añade una acumulación al equipo cada vez que se recibe Daño Activo"
   },
   State_3277_Desc = {
     Text = "Al jugar, el Despertado obtiene [StateArg1] de locura"
@@ -10658,10 +11133,6 @@ Aliados
   State_3290_Name = {
     Text = "Obstinación"
   },
-  State_3291_Desc = {
-    Text = "Al causar daño real, tu equipo pierde 3 puntos de STR temporal."
-  },
-  State_3291_Name = {Text = "Parálisis"},
   State_3292_Desc = {
     Text = "Al liberar la exhalación de aliemus, cada vez que un enemigo va a infligir 1 punto de daño, se le aplica [Arg1] capas de veneno"
   },
@@ -10723,7 +11194,7 @@ Aliados
   State_3305_Name = {
     Text = "<Rune_17:Inspiración>"
   },
-  State_3307_Name = {
+  State_3307_Desc = {
     Text = "(Restante:[Layer])"
   },
   State_3308_Desc = {
@@ -10798,13 +11269,6 @@ Aliados
   State_3325_Desc = {
     Text = "Cada vez que se reinicie la biblioteca, se añaden 2 cartas de \"Tridente\" que obtuvieron [Arg1] puntos de poder en este turno y 1 carta de \"Sombrilla\" que obtuvo [Arg2] puntos de alerta en este turno a la mano"
   },
-  State_3326_Desc = {
-    Text = "Inmunidad al primer daño activo cada turno"
-  },
-  State_3326_Name = {Text = "Firmemente"},
-  State_3326_WeaponDesc = {
-    Text = "Inmunidad al primer daño activo cada turno"
-  },
   State_3327_Desc = {
     Text = "Vida del monstruo antes de morir"
   },
@@ -10827,7 +11291,7 @@ Aliados
     Text = "El consumo de aritmética de la carta aumenta en [Layer] puntos. Después de jugar la carta, este efecto negativo será removido"
   },
   State_3330_Name = {
-    Text = "<SlowColour:Retraso [Capa]>"
+    Text = "<SlowColour:Retraso [Layer]>"
   },
   State_3330_WeaponDesc = {
     Text = "El consumo de aritmética de la carta aumenta en [Layer] puntos"
@@ -11072,13 +11536,6 @@ Aliados
   State_3379_WeaponDesc = {
     Text = "Cuando la vida está por debajo del 50%, el Rompecadenas entrará en frenesí"
   },
-  State_3380_Desc = {
-    Text = "Al comienzo de la batalla, se baraja 1 carta de [desorientación] en el mazo de robo"
-  },
-  State_3380_Name = {Text = "Encanto"},
-  State_3380_WeaponDesc = {
-    Text = "Al comienzo de la batalla, se baraja 1 carta de [desorientación] en el mazo de robo"
-  },
   State_3381_Name = {
     Text = "Inicialización de profesión transdimensional"
   },
@@ -11087,15 +11544,6 @@ Aliados
   },
   State_3383_Name = {
     Text = "Inicialización de profesión transdimensional"
-  },
-  State_3385_Desc = {
-    Text = "El daño activo y de tentáculo recibido se reduce en un 33%"
-  },
-  State_3385_Name = {
-    Text = "Escudo Espejo"
-  },
-  State_3385_WeaponDesc = {
-    Text = "El daño activo y de tentáculo recibido se reduce en un 33%"
   },
   State_3386_Desc = {
     Text = "El portador causa daño, escudo y curación aumentan en [StateArg1]%. (Temporal)"
@@ -11127,7 +11575,7 @@ Aliados
   State_3393_Desc = {
     Text = "Al comienzo del turno, fusión embrionaria +30%. Todos tus efectos de devorar se convierten en devorador ilimitado"
   },
-  State_3394_Name = {
+  State_3394_Desc = {
     Text = "Coloca 1 <DerivativeCardKeywords_4:\"inspiración\"> en la pila de robo"
   },
   State_3395_Desc = {
@@ -11163,25 +11611,25 @@ Aliados
   State_3403_Name = {
     Text = "No Activado"
   },
-  State_3405_Name = {
-    Text = "Todos los enemigos disminuyen temporalmente [Power:StateArg1] puntos de <PowerIconKeywords:fuerza>, y los escudos y <PowerIconKeywords:fuerza> obtenidos en 1 turno se reducen en un 50%"
+  State_3405_Desc = {
+    Text = "Todos los enemigos pierden temporalmente [Exhaustion:StateArg1] de <ExhaustionIconKeywords:FUE>, y su <ExhaustionIconKeywords:Blindaje> y Generación de FUE –50% durante 1 turno"
   },
-  State_3406_Name = {
-    Text = "Obtener [StateArg1] puntos de <PowerIconKeywords:fuerza>"
+  State_3406_Desc = {
+    Text = "Obtén [Power:StateArg1] <PowerIconKeywords:FUE>"
   },
-  State_3407_Name = {
+  State_3407_Desc = {
     Text = "Elige 1 carta del mazo de robo para agregar a tu mano y reduce su consumo de aritmética en 1"
   },
-  State_3408_Name = {
+  State_3408_Desc = {
     Text = "Obtén <Posse:[DescArg1]> puntos de energía llave de plata. En esta batalla, el daño base de \"decapitación\" y \"mil espejismos\" aumenta un 10%"
   },
-  State_3409_Name = {
+  State_3409_Desc = {
     Text = "Elige un despertado para que obtenga <Energy:[DescArg1]> de locura"
   },
-  State_3410_Name = {
+  State_3410_Desc = {
     Text = "Esta carta aumenta la tasa crítica y el daño crítico en 50%, causando daño por perforación"
   },
-  State_3411_Name = {
+  State_3411_Desc = {
     Text = "Inmunidad propia a <FragileIconKeywords:frágil>, <WeaknessIconKeywords:debilidad>, <VulnerabilityIconKeywords:vulnerable> 1 turno. Obtiene <Block:[Block:StateArg1]> puntos de escudo"
   },
   State_3412_Desc = {
@@ -11203,10 +11651,10 @@ Aliados
     Text = "Al recoger, elige 1 de 3 sigilos de corrupción para obtener 1. Los sigilos de corrupción son más poderosos que los sigilos normales, pero consumen cartas al jugarse"
   },
   State_3416_Desc = {
-    Text = "Equipo Único: Al comenzar el combate, obtén Contrataque equivalente al <WeaponEffect_Num:[StateArg1]%> de la DEF del Portador. Tras activar <DeathResistanceIconKeywords: Resistencia a la muerte>, obtén hasta un total de 2 capas de \"cuna\": el Blindaje y la recuperación de PV causados por todos los aliados aumenta un <WeaponEffect_Num:[StateArg2]%>; al final del turno se elimina 1 capa. Si el Reino actual es \"Carne y sangre\", tras activar <DeathResistanceIconKeywords: Resistencia a la muerte>, Fusión Embrionaria <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Equipo Único: Al inicio de la batalla, obtén Contrataque igual al <WeaponEffect_Num:[StateArg1]%> de la DEF del Portador. Tras activar <DeathResistanceIconKeywords:Resistencia a la muerte>, obtén hasta 2 Acumulaciones de \"cuna\" en total: el Blindaje obtenido y los PV recuperados por todos los aliados +<WeaponEffect_Num:[StateArg2]%>, elimina 1 Acumulación al final del turno. Si el Reino actual es \"Caro\", tras activar <DeathResistanceIconKeywords:Resistencia a la muerte>, <EmbryoFusionIconKeywords:Fusión Embrionaria> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_3416_WeaponDesc = {
-    Text = "Al comenzar el combate, obtén <WeaponEffect_Num:[Counterattack:DescArg1]> capas de Contrataque. Tras activar <DeathResistanceIconKeywords: Resistencia a la muerte>, obtén hasta un total de 2 capas de \"cuna\": el Blindaje y la recuperación de PV causados por todos los aliados aumenta un <WeaponEffect_Num:[StateArg2]%>; al final del turno se elimina 1 capa. Si el Reino actual es \"Carne y sangre\", tras activar <DeathResistanceIconKeywords: Resistencia a la muerte>, Fusión Embrionaria <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Tras comenzar la batalla, obtén <WeaponEffect_Num:[Counterattack:DescArg1]> Acumulación(es) de Contrataque. Tras activar <DeathResistanceIconKeywords:Resistencia a la muerte>, obtén hasta un total de 2 Acumulación(es) de \"cuna\": el bono de Recuperación de PV y el Blindaje otorgado por todos los aliados aumenta en <WeaponEffect_Num:[StateArg2]%>, elimina 1 Acumulación al final del turno. Si el Reino actual es \"Caro\", tras activar <DeathResistanceIconKeywords:Resistencia a la muerte>, <EmbryoFusionIconKeywords:Fusión Embrionaria> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_3418_Desc = {
     Text = "Después de que termine el turno, pierde fuerza temporal"
@@ -11216,15 +11664,6 @@ Aliados
   },
   State_3419_Desc = {
     Text = "Al recoger, se muestran 3 cartas con plegarias avanzadas o maldicencias, se elige una y se le otorga la plegaria correspondiente"
-  },
-  State_3420_Desc = {
-    Text = "Cada vez que actúe, causa sangrado; la curación puede reducir a la mitad las capas de sangrado"
-  },
-  State_3420_Name = {
-    Text = "Salpicadura de sangre"
-  },
-  State_3420_WeaponDesc = {
-    Text = "Cada vez que actúe, causa sangrado; la curación puede reducir a la mitad las capas de sangrado"
   },
   State_3421_Desc = {
     Text = "Al comienzo del turno, añade una \"tridente\" con [Arg1] de poder obtenida en este turno a tu mano. Después de liberar exaltar, aumenta el poder de todas las cartas \"tridente\" en tu mano en [Arg2]"
@@ -11252,15 +11691,6 @@ Aliados
   },
   State_3425_WeaponDesc = {
     Text = "Cuando la vida está por debajo del 50% ([StateArg1]), transformar la intención en \"supervivencia en circunstancias críticas\": eliminar los estados de frágil, debilidad y veneno, infligir 99 capas de debilidad y fragilidad al grupo aliado"
-  },
-  State_3429_Desc = {
-    Text = "Cada vez que actúe, añade sangrado; la curación puede eliminar el efecto de sangrado"
-  },
-  State_3429_Name = {
-    Text = "Lesión grave"
-  },
-  State_3429_WeaponDesc = {
-    Text = "Cada vez que actúe, añade sangrado; la curación puede eliminar el efecto de sangrado"
   },
   State_3430_Desc = {
     Text = "Tras liberar la exhalación de aliemus, obtienes [Arg1] puntos de mostrador. Si se activa por sexta vez en este combate, duplica tu mostrador"
@@ -11335,24 +11765,6 @@ Aliados
   State_3445_WeaponDesc = {
     Text = "Aumenta la defensa en [Layer]%"
   },
-  State_3446_Desc = {
-    Text = "Posee 5 capas de [Mecha]. Al jugar una carta, reduce una capa. Al llegar a 0, explota causando daño igual a 2.5 veces el ataque"
-  },
-  State_3446_Name = {
-    Text = "Granada explosiva"
-  },
-  State_3446_WeaponDesc = {
-    Text = "Posee 5 capas de [Mecha]. Al jugar una carta, reduce una capa. Al llegar a 0, explota causando daño igual a 2.5 veces el ataque"
-  },
-  State_3447_Desc = {
-    Text = "Posee 5 capas de [Mecha]. Al jugar una carta, reduce una capa. Al llegar a 0, explota causando daño igual a 2.5 veces el ataque"
-  },
-  State_3447_Name = {
-    Text = "Granada explosiva"
-  },
-  State_3447_WeaponDesc = {
-    Text = "Posee 5 capas de [Mecha]. Al jugar una carta, reduce una capa. Al llegar a 0, explota causando daño igual a 2.5 veces el ataque"
-  },
   State_3448_Desc = {
     Text = "Después de cada turno, activa todos los tentáculos"
   },
@@ -11379,15 +11791,6 @@ Aliados
   },
   State_3450_WeaponDesc = {
     Text = "El daño recibido se reduce un 99%. Tras recibir daño, pierde 1 Acumulación."
-  },
-  State_3451_Desc = {
-    Text = "Al morir, todos los despertados obtienen 10 de locura"
-  },
-  State_3451_Name = {
-    Text = "Escamas de Plata Moribundas"
-  },
-  State_3451_WeaponDesc = {
-    Text = "Al morir, todos los despertados obtienen 10 de locura"
   },
   State_3452_Desc = {
     Text = "Al jugar una carta, recibe [StateArg1] de daño y elimina una capa. Si aún existe al final del turno, eclosiona una \"Criatura del Mar\", aumentando un 10% por cada capa de vida"
@@ -11569,21 +11972,6 @@ Aliados
   State_3482_Desc = {
     Text = "El efecto de vulnerabilidad causado aumenta en un 25%. Cada 3 turnos añade 1 capa de vulnerabilidad a todos los enemigos"
   },
-  State_3483_Desc = {
-    Text = "Cada vez que actúe, añade sangrado; la curación puede eliminar el efecto de sangrado"
-  },
-  State_3483_Name = {
-    Text = "Lesión grave"
-  },
-  State_3483_WeaponDesc = {
-    Text = "Cada vez que actúe, añade sangrado; la curación puede eliminar el efecto de sangrado"
-  },
-  State_3484_Desc = {
-    Text = "Al causar daño real, obtén fuerza"
-  },
-  State_3484_Name = {
-    Text = "\"Personalidad caótica\""
-  },
   State_3485_Desc = {
     Text = "Estado@RitualLinternaActivo"
   },
@@ -11613,21 +12001,6 @@ Aliados
   },
   State_3490_Name = {
     Text = "Ser Parasitado Nuevamente"
-  },
-  State_3492_Desc = {
-    Text = "Cada turno par reduce la fuerza de nuestro equipo en [Layer]"
-  },
-  State_3492_Name = {
-    Text = "Desequilibrio"
-  },
-  State_3495_Desc = {
-    Text = "Cada vez que actúe, añade [Layer] sangrado"
-  },
-  State_3495_Name = {
-    Text = "Lesión grave"
-  },
-  State_3495_WeaponDesc = {
-    Text = "Cada vez que actúe, añade [Layer] sangrado; la curación puede eliminar el efecto de sangrado"
   },
   State_34964_Desc = {
     Text = "Al comienzo del turno, obtén el <PainWord:resistir> equivalente al 10% de la salud máxima."
@@ -11696,7 +12069,7 @@ Aliados
     Text = "Estado@Prototipo de Espada Larga Suerte"
   },
   State_35120_Desc = {
-    Text = "Por cada instancia de Daño Activo recibido, aplica [StateArg1] <plural value=\"[Poison:StateArg1]\" singular=\"acumulación\" plural=\"acumulaciones\"> de Veneno al atacante, durante [Layer] <plural value=\"[Layer]\" singular=\"turno\" plural=\"turnos\">."
+    Text = "Por cada instancia de Daño Activo recibido, aplica [StateArg1] <plural value=\"[StateArg1]\" singular=\"acumulación\" plural=\"acumulaciones\"> de Veneno al atacante, durante [Layer] <plural value=\"[Layer]\" singular=\"turno\" plural=\"turnos\">."
   },
   State_35120_Name = {
     Text = "Flor inmortal sobre limo"
@@ -11762,7 +12135,7 @@ Aliados
     Text = "Después de jugar, debilita a todos los enemigos por [StateArg1] turnos"
   },
   State_3523_Name = {
-    Text = "<Rune_2_High:Debilidad Avanzada>"
+    Text = "<Rune_1_High:Debilidad Avanzada>"
   },
   State_3524_Desc = {
     Text = "Aumenta el daño recibido en [Layer] puntos"
@@ -11772,15 +12145,6 @@ Aliados
   },
   State_3524_WeaponDesc = {
     Text = "Aumenta el daño recibido en [Layer] puntos"
-  },
-  State_3525_Desc = {
-    Text = "Nuestro equipo aplica 2 capas de [Restricción] por cada carta jugada"
-  },
-  State_3525_Name = {
-    Text = "\"Especial de la Zona Este\""
-  },
-  State_3525_WeaponDesc = {
-    Text = "Nuestro equipo aplica 2 capas de [Restricción] por cada carta jugada"
   },
   State_35264_Desc = {
     Text = "En esta ronda, después de cada carta jugada, el \"mago\" obtiene 1 capa de fantasma"
@@ -11840,22 +12204,22 @@ Aliados
     Text = "El consumo de aritmética de la carta aumenta en [Layer] puntos. Este efecto negativo se eliminará al finalizar el turno o después de jugar la carta."
   },
   State_3535_Name = {
-    Text = "<SlowColour:Lento Temporal [Layer]>"
+    Text = "<SlowColour:Retraso temporal [Layer]>"
   },
   State_3535_WeaponDesc = {
     Text = "El consumo de aritmética de la carta aumenta en [Layer] puntos"
   },
-  State_3536_Name = {
+  State_3536_Desc = {
     Text = "En combate contra el jefe, se puede usar 3 veces"
   },
   State_3537_Desc = {
-    Text = "Puedes realizar una plegaria al obtener \"el regalo ingenuo\""
+    Text = "Obtén una Inscripción al conseguir \"Regalo de retorno inocente\"."
   },
   State_3537_Name = {
     Text = "Estado@Capítulo Uno_Resonancia 4"
   },
   State_3537_WeaponDesc = {
-    Text = "Puedes realizar una plegaria al obtener \"el regalo ingenuo\""
+    Text = "Obtén una Inscripción al conseguir \"Regalo de retorno inocente\"."
   },
   State_3538_Desc = {
     Text = "Usar \"Regalo inocente\" aumenta la recuperación de locura"
@@ -11901,24 +12265,6 @@ Aliados
   },
   State_3545_WeaponDesc = {
     Text = "Cada vez que juegas una carta, obtén [StateArg1]% de resistencia a la muerte. Al obtener resistencia a la muerte, recupera [StateArg2] de vida"
-  },
-  State_3546_Desc = {
-    Text = "Nuestro equipo aplica [Layer] capas de [Restricción] por cada carta jugada"
-  },
-  State_3546_Name = {
-    Text = "\"Especial de la Zona Este\""
-  },
-  State_3546_WeaponDesc = {
-    Text = "Nuestro equipo aplica [Layer] capas de [Restricción] por cada carta jugada"
-  },
-  State_3547_Desc = {
-    Text = "Nuestro equipo aplica [Layer] capas de [Restricción] por cada carta jugada"
-  },
-  State_3547_Name = {
-    Text = "\"Especial de la Zona Este\""
-  },
-  State_3547_WeaponDesc = {
-    Text = "Nuestro equipo aplica [Layer] capas de [Restricción] por cada carta jugada"
   },
   State_3548_Desc = {
     Text = "Al robar, te debilitas durante 1 turno. Al usar, debilita a todos los enemigos durante 1 turno. No se puede vender"
@@ -11989,12 +12335,6 @@ Aliados
   },
   State_3561_Name = {
     Text = "Estado@LlavePlataSueños:ContarDesgarrar"
-  },
-  State_3562_Desc = {
-    Text = "Al morir, aumenta la fuerza de otros aliados en [Layer]"
-  },
-  State_3562_Name = {
-    Text = "lengua muerta"
   },
   State_35635_Name = {
     Text = "Estado@despertador casiah telequinesis permite activar"
@@ -12069,18 +12409,11 @@ Aliados
   State_3568_WeaponDesc = {
     Text = "Cuando Ramona causa daño, obtiene [StateArg1] puntos de aritmética"
   },
-  State_3570_Name = {
+  State_3570_Desc = {
     Text = "Al inicio del próximo turno, roba 2 cartas más"
   },
   State_3571_Name = {
     Text = "Inmunidad temporal a la debilidad"
-  },
-  State_3572_Desc = {
-    Text = "El daño de sus monstruos invocados se duplica"
-  },
-  State_3572_Name = {Text = "Comandante"},
-  State_3572_WeaponDesc = {
-    Text = "El daño de sus monstruos invocados se duplica"
   },
   State_3573_Desc = {
     Text = "El primer daño recibido cada turno se multiplica por 5"
@@ -12092,16 +12425,16 @@ Aliados
   State_3574_Desc = {
     Text = "Cada vez que juegues consecutivamente cartas del mismo Despertado, ese Despertado obtiene 10 puntos de locura"
   },
-  State_35768_Name = {
+  State_35768_Desc = {
     Text = "Obtén 300 puntos de energía-s de llave de plata"
   },
-  State_35769_Name = {
+  State_35769_Desc = {
     Text = "Obtén 1 punto de aritmética"
   },
-  State_35770_Name = {
+  State_35770_Desc = {
     Text = "Disipa <IntoxicationIconKeywords:veneno>, sello y <SlowIconKeywords:lentitud>"
   },
-  State_35771_Name = {
+  State_35771_Desc = {
     Text = "Obtén un escudo de [DescArg1]%(<Block:[DescArg2]>) de salud máxima"
   },
   State_35772_Name = {
@@ -12207,13 +12540,10 @@ Aliados
     Text = "Aumenta el daño causado por los tentáculos"
   },
   State_3593_Desc = {
-    Text = "Equipo único: El daño causado por <IntoxicationIconKeywords:veneno> aumenta en <WeaponEffect_Num:[StateArg1]%. \"Golpe\" causa un veneno igual al poder de ataque del portador en <WeaponEffect_Num:[StateArg2]%> al enemigo objetivo. Este efecto se puede aplicar un máximo de 3 veces por turno"
+    Text = "Equipo único: El daño causado por <IntoxicationIconKeywords:veneno> aumenta en <WeaponEffect_Num:[StateArg1]%>. \"Golpe\" causa un veneno igual al poder de ataque del portador en <WeaponEffect_Num:[StateArg2]%> al enemigo objetivo. Este efecto se puede aplicar un máximo de 3 veces por turno"
   },
   State_3593_WeaponDesc = {
     Text = "El <IntoxicationIconKeywords:veneno> causado por el portador aumenta un <WeaponEffect_Num:[StateArg1]%>. El \"golpe\" causa <WeaponEffect_Num:[Poison:DescArg1]> capas de <IntoxicationIconKeywords:veneno> al enemigo objetivo. Este efecto puede activarse hasta 3 veces por turno"
-  },
-  State_3596_Name = {
-    Text = "Núcleo de Plata Residual"
   },
   State_35970_Desc = {
     Text = "Después de la muerte, asigna a los jugadores 1 turno de <VulnerabilityIconKeywords: vulnerable>"
@@ -12227,12 +12557,6 @@ Aliados
   State_35971_Name = {
     Text = "cáscara de huevo"
   },
-  State_3597_Name = {
-    Text = "Núcleo de Plata Residual"
-  },
-  State_3598_Name = {
-    Text = "Núcleo de Plata Residual"
-  },
   State_3599_Desc = {
     Text = "Al jugar una carta con un consumo de aritmética de 4 o más, el consumo de aritmética de otras cartas en mano disminuye en 1"
   },
@@ -12241,9 +12565,6 @@ Aliados
   },
   State_36006_Name = {
     Text = "Recibir daño"
-  },
-  State_3600_Name = {
-    Text = "Núcleo de Plata Residual"
   },
   State_36013_Desc = {
     Text = "Este estado también se considera <SacrificeKeyWord:sacrificio>, al inicio del próximo turno obtén [Layer] capas de <SacrificeKeyWord:sacrificio>"
@@ -12276,7 +12597,7 @@ Aliados
   State_36024_Name = {
     Text = "Recibir daño"
   },
-  State_3603_Name = {
+  State_3603_Desc = {
     Text = "En combate contra el jefe, se puede usar 2 veces y la primera vez vuelve a la mano"
   },
   State_3604_Desc = {
@@ -12297,7 +12618,7 @@ Aliados
   State_3607_WeaponDesc = {
     Text = "Después de jugar el despertar de la gnosis, permite que el despertador obtenga un aumento especial de capacidad en esta batalla. Sin embargo, los despertares de gnosis repetidos no se acumulen"
   },
-  State_3608_Name = {
+  State_3608_Desc = {
     Text = "Todos los aliados obtienen [StateArg1] puntos de locura"
   },
   State_36092_Desc = {
@@ -12318,7 +12639,7 @@ Aliados
   State_36094_Name = {
     Text = "Huésped de la Conciencia Espiritual"
   },
-  State_3609_Name = {
+  State_3609_Desc = {
     Text = "En la batalla contra el jefe, se puede usar 2 veces y tras el primer uso, regresa a la mano, la carta robada en este turno reducirá el costo de aritmética en 1"
   },
   State_36111_Desc = {
@@ -12351,8 +12672,8 @@ Aliados
   State_3612_WeaponDesc = {
     Text = "Estado@PrólogoMonstruoPasivo13"
   },
-  State_36136_Name = {
-    Text = "Mientras esté en mano, recibe [StateArg1] <FixedDamage:DMG Puro> por cada otra carta jugada."
+  State_36136_Desc = {
+    Text = "Mientras esté en la mano, recibe [StateArg1] de <FixedDamage:DMG Puro> por cada otra carta jugada"
   },
   State_3613_Desc = {
     Text = "Estado@PrólogoMonstruoPasivo10"
@@ -12396,10 +12717,10 @@ Aliados
   State_3616_WeaponDesc = {
     Text = "Estado@PrólogoMonstruoPasivo14"
   },
-  State_36173_Name = {
+  State_36173_Desc = {
     Text = "En combate contra el jefe, se puede usar [DescArg1] veces"
   },
-  State_36174_Name = {
+  State_36174_Desc = {
     Text = "（Quedan [Layer] veces）"
   },
   State_3617_Desc = {
@@ -12411,15 +12732,8 @@ Aliados
   State_3617_WeaponDesc = {
     Text = "Estado@PrólogoMonstruoPasivo15"
   },
-  State_36182_Name = {
+  State_36182_Desc = {
     Text = "Obtén un escudo de [DescArg1]%(<Block:[DescArg2]>) de salud máxima y restaura la misma cantidad de vida, el escudo aumenta con la vida dañada"
-  },
-  State_3618_Desc = {
-    Text = "Al recibir daño real, obtiene escudo"
-  },
-  State_3618_Name = {Text = "buffer"},
-  State_3618_WeaponDesc = {
-    Text = "Al recibir daño real, obtiene escudo"
   },
   State_36196_Desc = {
     Text = "El daño de \"golpe\" de Lotan aumenta un 30%"
@@ -12476,20 +12790,20 @@ Aliados
   State_3628_Name = {
     Text = "Estado@JugarRomperDEF"
   },
-  State_3629_Name = {
+  State_3629_Desc = {
     Text = "Roba 2 cartas"
   },
-  State_3630_Name = {
+  State_3630_Desc = {
     Text = "Aplica 2 capas <VulnerabilityIconKeywords:vulnerable> a todos los enemigos"
   },
   State_36315_Desc = {
     Text = "Al final del turno, obtén [Layer] puntos de Fuerza"
   },
   State_36315_Name = {Text = "Mont"},
-  State_3631_Name = {
+  State_3631_Desc = {
     Text = "Obtén 2 puntos de aritmética"
   },
-  State_3632_Name = {
+  State_3632_Desc = {
     Text = "Obtén <Energy:[DescArg1]> puntos de locura"
   },
   State_36332_Desc = {
@@ -12504,7 +12818,7 @@ Aliados
   State_36334_Name = {
     Text = "Llamada de la Espiral"
   },
-  State_3633_Name = {
+  State_3633_Desc = {
     Text = "Aplica 2 capas de <WeaknessIconKeywords:debilidad> a todos los enemigos"
   },
   State_36346_Desc = {
@@ -12513,10 +12827,10 @@ Aliados
   State_36346_Name = {
     Text = "Espora de nacimiento"
   },
-  State_3634_Name = {
+  State_3634_Desc = {
     Text = "Agrega 2 cartas <DerivativeCardKeywords_4:\"inspiración\"> al mazo de robar"
   },
-  State_3635_Name = {
+  State_3635_Desc = {
     Text = "Otros despertados obtienen <Energy:[DescArg1]> puntos de locura"
   },
   State_36360_Desc = {
@@ -12715,10 +13029,10 @@ Aliados
     Text = "Al final del turno, el portador obtiene 3 puntos de locura. Si la recarga de locura del portador es mayor a 10, obtiene 2 puntos de locura adicionales"
   },
   State_3667_Desc = {
-    Text = "Equipo Único: El <RetaliateIconKeywords:Contrataque> infligido por el portador aumenta en <WeaponEffect_Num:[StateArg4]%. Después de jugar una carta, el portador obtiene un <RetaliateIconKeywords:Contrataque> equivalente a <WeaponEffect_Num:[StateArg1]%> de su DEF, aplicándose un máximo de 2 veces por turno; si entra en el Espacio Hiperspacial, el portador también obtendrá <WeaponEffect_Num:[StateArg2]> puntos de Alienación. Después de liberar Exaltar, todos los enemigos pierden <WeaponEffect_Num:[StateArg3]%> de Fuerza temporal, equivalente a la DEF del portador."
+    Text = "Equipo Único: El <RetaliateIconKeywords:Contrataque> infligido por el portador aumenta en <WeaponEffect_Num:[StateArg4]%>. Después de jugar una carta, el portador obtiene un <RetaliateIconKeywords:Contrataque> equivalente a <WeaponEffect_Num:[StateArg1]%> de su DEF, aplicándose un máximo de 2 veces por turno; si entra en el Espacio Hiperspacial, el portador también obtendrá <WeaponEffect_Num:[StateArg2]> puntos de Alienación. Después de liberar Exaltar, todos los enemigos pierden <WeaponEffect_Num:[StateArg3]%> de Fuerza temporal, equivalente a la DEF del portador."
   },
   State_3667_WeaponDesc = {
-    Text = "El <RetaliateIconKeywords:contraataque> causado por el portador aumenta en <WeaponEffect_Num:[StateArg4]%. Después de jugar una carta, el portador obtiene <WeaponEffect_Num:[Counterattack:DescArg1]> puntos de <RetaliateIconKeywords:contraataque>, pudiendo activarse un máximo de 2 veces por turno; si entra en el Espacio Hiperspacial, el portador también obtiene <WeaponEffect_Num:[StateArg2]> puntos de alienación. Tras liberar la exhalación, todos los enemigos reducen temporalmente su <WeaponEffect_Num:[Power:DescArg2]> de fuerza."
+    Text = "El <RetaliateIconKeywords:contraataque> causado por el portador aumenta en <WeaponEffect_Num:[StateArg4]%>. Después de jugar una carta, el portador obtiene <WeaponEffect_Num:[Counterattack:DescArg1]> puntos de <RetaliateIconKeywords:contraataque>, pudiendo activarse un máximo de 2 veces por turno; si entra en el Espacio Hiperspacial, el portador también obtiene <WeaponEffect_Num:[StateArg2]> puntos de alienación. Tras liberar la exhalación, todos los enemigos reducen temporalmente su <WeaponEffect_Num:[Power:DescArg2]> de fuerza."
   },
   State_3668_Desc = {
     Text = "Estado@guardián del jardín de la alteración identificación"
@@ -12747,16 +13061,7 @@ Aliados
   State_3673_Name = {
     Text = "Cenizas Ardientes de la Estrella Negra de la Creación"
   },
-  State_3674_Desc = {
-    Text = "Al final del turno, reduce la locura de todos los despertados en 10"
-  },
-  State_3674_Name = {
-    Text = "Aniquilación"
-  },
-  State_3674_WeaponDesc = {
-    Text = "Al final del turno, reduce la locura de todos los despertados en 10"
-  },
-  State_3675_Name = {
+  State_3675_Desc = {
     Text = "Roba el número de cartas descartadas + 1 carta"
   },
   State_3676_Desc = {
@@ -12797,7 +13102,7 @@ Aliados
     Text = "Cada vez que se causa 1 daño, se aplica a la meta [Arg1] capas de veneno. Si se alcanza un total acumulado de 25 activaciones dentro de esta batalla, se activa inmediatamente el veneno en todos los enemigos"
   },
   State_3681_Desc = {
-    Text = "Al infligir daño sin bloquear, deja [DescArg1] acumulaciones de <BrokenCard:Sabotaje> en 2 \"Tarjetas de comando\" aleatorias."
+    Text = "Al infligir DMG no bloqueado, deja [DescArg1] Acumulaciones de <BrokenCard:Sabotaje> en 2 \"Tarjetas de comando\" aleatorias."
   },
   State_3681_Name = {
     Text = "¡Jenkin despierta!"
@@ -12805,20 +13110,11 @@ Aliados
   State_3681_WeaponDesc = {
     Text = "Al inicio del próximo turno, obtén escudo igual a la vida perdida en el turno anterior"
   },
-  State_3682_Desc = {
-    Text = "Por cada 10% de disminución de la vida, todos los despertadores obtienen 10 de locura, y al morir se aumenta el daño de los tentáculos"
-  },
-  State_3682_Name = {
-    Text = "Núcleo de Plata Profundamente Enterrado"
-  },
-  State_3682_WeaponDesc = {
-    Text = "Por cada 10% de disminución de la vida, todos los despertadores obtienen 10 de locura, y al morir se aumenta el daño de los tentáculos"
-  },
   State_3683_Desc = {
-    Text = "Equipo Único: La curación causada por las tarjetas de comando del portador aumenta en <WeaponEffect_Num:[StateArg2]%. Antes de que el portador libere \"exaltar\", otros Despertados obtienen <WeaponEffect_Num:[StateArg1]> puntos de alienación. Si nuestro equipo está en estado <VulnerabilityIconKeywords:vulnerable>, el efecto se duplica."
+    Text = "Equipo Único: La curación causada por las tarjetas de comando del portador aumenta en <WeaponEffect_Num:[StateArg2]%>. Antes de que el portador libere \"exaltar\", otros Despertados obtienen <WeaponEffect_Num:[StateArg1]> puntos de alienación. Si nuestro equipo está en estado <VulnerabilityIconKeywords:vulnerable>, el efecto se duplica."
   },
   State_3683_WeaponDesc = {
-    Text = "La curación causada por las tarjetas de comando del portador aumenta en <WeaponEffect_Num:[StateArg2]%. Antes de que el portador libere la exaltación, otros Despertados obtienen <WeaponEffect_Num:[StateArg1]> puntos de alienación. Si nuestro equipo está en estado <VulnerabilityIconKeywords:vulnerable>, el efecto se duplica."
+    Text = "La curación causada por las tarjetas de comando del portador aumenta en <WeaponEffect_Num:[StateArg2]%>. Antes de que el portador libere la exaltación, otros Despertados obtienen <WeaponEffect_Num:[StateArg1]> puntos de alienación. Si nuestro equipo está en estado <VulnerabilityIconKeywords:vulnerable>, el efecto se duplica."
   },
   State_3684_Desc = {
     Text = "Cada vez que recibes 1 punto de daño, reduce 1 capa. Cuando las capas llegan a 0, reemplaza la intención con \"flor inmortal\" y usa un conjunto de habilidades defensivas"
@@ -12828,13 +13124,6 @@ Aliados
   },
   State_3684_WeaponDesc = {
     Text = "Cada vez que recibes 1 punto de daño, reduce 1 capa. Cuando las capas llegan a 0, cambia a modo defensa"
-  },
-  State_3685_Desc = {
-    Text = "Al robar, pierdes 1 aritmética y robas 1 carta"
-  },
-  State_3685_Name = {Text = "Confusión"},
-  State_3685_WeaponDesc = {
-    Text = "Al robar, pierdes 1 aritmética y robas 1 carta"
   },
   State_3686_Desc = {
     Text = "Al robar, pierdes 1 aritmética y robas 1 carta"
@@ -12893,9 +13182,6 @@ Aliados
   State_3698_Name = {
     Text = "<Rune_13:Teletransporte>"
   },
-  State_3699_Name = {
-    Text = "Núcleo de Plata Residual"
-  },
   State_3700_Desc = {
     Text = "Aumenta el ataque en [Layer]%"
   },
@@ -12947,15 +13233,6 @@ Aliados
   State_3709_WeaponDesc = {
     Text = "Al final de la ronda impar, cada punto de aritmética restante te permite comenzar la siguiente ronda robando 1 carta"
   },
-  State_3711_Desc = {
-    Text = "Cada vez que actúe, causa [Layer] sangrado"
-  },
-  State_3711_Name = {
-    Text = "Salpicadura de sangre"
-  },
-  State_3711_WeaponDesc = {
-    Text = "Cada vez que actúe, causa [Layer] sangrado; la curación puede reducir a la mitad las capas de sangrado"
-  },
   State_3712_Desc = {
     Text = "Después de jugar la carta, se consume; la carta de comando inflige 3 veces el daño y la defensa, durando 1 turno"
   },
@@ -12995,15 +13272,6 @@ Aliados
   State_3721_Name = {Text = "Consumo"},
   State_3721_WeaponDesc = {
     Text = "Después de jugar, la carta no irá al montón de descarte, no podrá usarse nuevamente en esta batalla"
-  },
-  State_3722_Desc = {
-    Text = "Cada vez que causas daño, aumenta temporalmente el daño de tentáculo en [StateArg1], se acumula hasta 5 veces. Al alcanzar el máximo, genera un tentáculo"
-  },
-  State_3722_Name = {
-    Text = "Cetro del sacerdote de creación"
-  },
-  State_3722_WeaponDesc = {
-    Text = "Cada vez que causas daño, aumenta temporalmente el daño de tentáculo en [StateArg1], se acumula hasta 5 veces. Al alcanzar el máximo, genera un tentáculo"
   },
   State_3723_Name = {
     Text = "Espejo Negro de la Creación"
@@ -13047,8 +13315,8 @@ Aliados
   State_3733_Desc = {
     Text = "Al final de la ronda impar, la aritmética restante se convierte en robos adicionales para la siguiente ronda; al final de la ronda par, las cartas restantes se convierten en aritmética adicional para la siguiente ronda"
   },
-  State_3735_Name = {
-    Text = "Las capas de \"veneno\" de nuestro equipo se reducen a la mitad"
+  State_3735_Desc = {
+    Text = "Acumulaciones de Veneno en tu equipo –50%"
   },
   State_3738_Desc = {
     Text = "Al final del turno, Fusión Embrionaria +15%; si hay un \"embrión\" en la mano, recupera [Arg1] vidas"
@@ -13083,19 +13351,19 @@ Aliados
   State_3744_Name = {
     Text = "Contador del espejo ritual de Menfis de creación"
   },
-  State_3747_Name = {
+  State_3747_Desc = {
     Text = "Elige 1 carta del mazo de robo para agregar a tu mano"
   },
-  State_3748_Name = {
+  State_3748_Desc = {
     Text = "La tasa crítica del daño causado aumenta en [DescArg1]%, el daño crítico aumenta en [DescArg2]%"
   },
-  State_3750_Name = {
+  State_3750_Desc = {
     Text = "Tasa crítica temporal +[DescArg1]%. En esta batalla, el daño base de \"decapitación\" y \"mil espejismos\" aumenta un 5%"
   },
-  State_3751_Name = {
-    Text = "Obtener [StateArg1] puntos de <PowerIconKeywords:fuerza>"
+  State_3751_Desc = {
+    Text = "Obtén [Power:StateArg1] <PowerIconKeywords:FUE>"
   },
-  State_3752_Name = {
+  State_3752_Desc = {
     Text = "Obtén <Posse:[DescArg1]> puntos de energía llave de plata. Obtén <Block:[Block:StateArg1]> puntos de escudo"
   },
   State_3753_Desc = {
@@ -13111,7 +13379,7 @@ Aliados
     Text = "Al causar daño activo, aumenta el daño de tentáculo en [Arg1] este turno, hasta 3 veces. Al alcanzar el máximo, genera 1 tentáculo, se elimina al final del turno"
   },
   State_3755_Desc = {
-    Text = "Equipo Único: El escudo causado por el portador aumenta en <WeaponEffect_Num:[StateArg1]%>, y la recuperación de vida aumenta en <WeaponEffect_Num:[StateArg1]%. Al final de los turnos impares, la probabilidad de crítico del portador aumenta en <WeaponEffect_Num:[StateArg2]%> y obtiene <WeaponEffect_Num:[StateArg3]> puntos de alienación; al final de los turnos pares, el daño crítico del portador aumenta en <WeaponEffect_Num:[StateArg2]%> y obtiene <WeaponEffect_Num:[StateArg4]> energía de llave plateada. Si el dominio actual es \"Carne y sangre\", el límite de acumulación del Horno Carmesí aumenta en <WeaponEffect_Num:[StateArg5]%>."
+    Text = "Equipo Único: El escudo causado por el portador aumenta en <WeaponEffect_Num:[StateArg1]%>, y la recuperación de vida aumenta en <WeaponEffect_Num:[StateArg1]%>. Al final de los turnos impares, la probabilidad de crítico del portador aumenta en <WeaponEffect_Num:[StateArg2]%> y obtiene <WeaponEffect_Num:[StateArg3]> puntos de alienación; al final de los turnos pares, el daño crítico del portador aumenta en <WeaponEffect_Num:[StateArg2]%> y obtiene <WeaponEffect_Num:[StateArg4]> energía de llave plateada. Si el dominio actual es \"Carne y sangre\", el límite de acumulación del Horno Carmesí aumenta en <WeaponEffect_Num:[StateArg5]%>."
   },
   State_3755_WeaponDesc = {
     Text = "El escudo infligido por el portador aumenta en <WeaponEffect_Num:[StateArg1]%>, y la recuperación de vida aumenta en <WeaponEffect_Num:[StateArg1]>. Al final de los turnos impares, la probabilidad de crítico del portador aumenta en <WeaponEffect_Num:[StateArg2]>, y obtiene <WeaponEffect_Num:[StateArg3]> puntos de aliemus; al final de los turnos pares, el daño crítico del portador aumenta en <WeaponEffect_Num:[StateArg2]>, y obtiene <WeaponEffect_Num:[StateArg4]> puntos de energía de llave plateada. Si el dominio actual es \"Carne y sangre\", aumenta el límite de acumulación del Horno Carmesí en <WeaponEffect_Num:[StateArg5]>."
@@ -13196,7 +13464,7 @@ Aliados
     Text = "Al inicio del turno, recibe daño"
   },
   State_3774_Desc = {
-    Text = "Cada vez que liberes la Exaltación, obtendrás una Infusión tóxica que puede aplicar [Arg1] puntos de Veneno. Al final del turno, si tienes 3 Infusiones tóxicas en la mano, puedes combinarlas para crear un Brote tóxico que activa el veneno."
+    Text = "Obtén 1 \"Infusión tóxica\" que puede aplicar [Arg1] de Veneno al liberar Exaltar. Al final del turno, por cada 3 cartas de \"Infusión tóxica\" en la mano, sintetiza 1 \"Brote tóxico\" que activa Veneno."
   },
   State_3776_Desc = {
     Text = "Al recibir daño activo, añade una capa de \"Alerta\". Al llegar a 3 capas de \"Alerta\", retrocede"
@@ -13228,15 +13496,6 @@ Aliados
   State_3779_WeaponDesc = {
     Text = "Límite de tentáculos -2. Al final del turno, todos los tentáculos atacan una vez más"
   },
-  State_3781_Desc = {
-    Text = "Al inicio del turno, aplica \"Maldición de Estasis\" a las 2 cartas superiores del mazo"
-  },
-  State_3781_Name = {
-    Text = "\"Ojo Maldito del Abismo\""
-  },
-  State_3781_WeaponDesc = {
-    Text = "Al inicio del turno, aplica \"Maldición de Estasis\" a las 2 cartas superiores del mazo"
-  },
   State_3782_Desc = {
     Text = "Único del equipo: Al comenzar la exploración, se añade una carta de \"DEF\" del portador al mazo. El escudo de \"DEF\" del portador aumenta en <WeaponEffect_Num:[StateArg1]%>"
   },
@@ -13253,7 +13512,7 @@ Aliados
     Text = "Equipo único: El daño base de las cartas de comando del portador aumenta en <WeaponEffect_Num:[StateArg1]>%, y la recuperación del escudo y la vida aumenta en <WeaponEffect_Num:[StateArg2]>%"
   },
   State_3784_WeaponDesc = {
-    Text = "El daño base de las cartas de comando del portador aumenta en <WeaponEffect_Num:[StateArg1]%>, y el escudo y la recuperación de vida aumentan en <WeaponEffect_Num:[StateArg2]%"
+    Text = "El daño base de las cartas de comando del portador aumenta en <WeaponEffect_Num:[StateArg1]%>, y el escudo y la recuperación de vida aumentan en <WeaponEffect_Num:[StateArg2]%>"
   },
   State_3786_Desc = {
     Text = "¡Estás marcado! Al jugar, todos los monstruos obtienen [StateArg1] puntos de fuerza temporal, y se elimina la marca de inmersión de esta orden"
@@ -13311,15 +13570,6 @@ Aliados
   },
   State_3794_Name = {
     Text = "Estado@Prototipo de Espada Larga Daño Crítico"
-  },
-  State_3796_Desc = {
-    Text = "Por cada 20% de disminución de la vida, todos los despertadores obtienen 10 de locura, y al morir se aumenta el daño de los tentáculos"
-  },
-  State_3796_Name = {
-    Text = "Partículas de Plata Precipitadas"
-  },
-  State_3796_WeaponDesc = {
-    Text = "Por cada 20% de disminución de la vida, todos los despertadores obtienen 10 de locura, y al morir se aumenta el daño de los tentáculos"
   },
   State_3797_Desc = {
     Text = "Al recibir daño, obtén [StateArg1] puntos de fuerza temporal, eliminados al inicio del turno"
@@ -13397,12 +13647,6 @@ Aliados
   State_3808_WeaponDesc = {
     Text = "Estado@Cambio de Vida Actual Genérico"
   },
-  State_3810_Desc = {
-    Text = "Al morir, aumenta la fuerza de otros aliados"
-  },
-  State_3810_Name = {
-    Text = "lengua muerta"
-  },
   State_3811_Desc = {
     Text = "Estado@PrólogoReiniciarMazo0_1_4_1"
   },
@@ -13416,7 +13660,7 @@ Aliados
     Text = "Inmunidad a la debilidad"
   },
   State_3815_Desc = {
-    Text = "Al final del turno, todos los despertadores pierden [Layer] puntos de aliemus."
+    Text = "Al final del turno, todos los Cuerpos Despertados pierden [Layer] Aliemus."
   },
   State_3815_Name = {
     Text = "<EnergyColour:Vacío>"
@@ -13452,7 +13696,7 @@ Aliados
     Text = "Al inicio del próximo turno, obtén escudo igual a la vida perdida en el turno anterior"
   },
   State_3824_Desc = {
-    Text = "Equipo Único: El daño base de la explosión de locura del portador aumenta en [StateArg1]%. Al comenzar la exploración, el portador entra en estado de personalidad de erudito. Después de que el portador libera la explosión de locura, alterna entre la personalidad de erudito y la de bufón. \nPersonalidad de Erudito: Al final del turno, el portador obtiene <WeaponEffect_Num:[StateArg2]> puntos de locura. \nPersonalidad de Bufón: Al final del turno, la probabilidad de crítico y el daño crítico del portador aumentan en <WeaponEffect_Num:+[StateArg3]%."
+    Text = "Equipo Único: El daño base de la explosión de locura del portador aumenta en [StateArg1]%. Al comenzar la exploración, el portador entra en estado de personalidad de erudito. Después de que el portador libera la explosión de locura, alterna entre la personalidad de erudito y la de bufón. \nPersonalidad de Erudito: Al final del turno, el portador obtiene <WeaponEffect_Num:[StateArg2]> puntos de locura. \nPersonalidad de Bufón: Al final del turno, la probabilidad de crítico y el daño crítico del portador aumentan en <WeaponEffect_Num:+[StateArg3]%>."
   },
   State_3824_WeaponDesc = {
     Text = "El daño básico de la explosión de locura del portador aumenta en [StateArg1]%. Al comenzar la exploración, el portador entra en el estado de personalidad de erudito. Después de que el portador libera la explosión de locura, alterna entre la personalidad de erudito y la de bufón. \n Personalidad de erudito: Al final del turno, el portador obtiene <WeaponEffect_Num:[StateArg2]> puntos de locura. \n Personalidad de bufón: Al final del turno, la probabilidad de crítico y el daño crítico del portador aumentan en <WeaponEffect_Num:+[StateArg3] %>."
@@ -13475,7 +13719,7 @@ Aliados
   State_3827_WeaponDesc = {
     Text = "Aumenta la recuperación de vida del portador en <WeaponEffect_Num:[StateArg1]%>. Tras liberar la locura, recupera <WeaponEffect_Num:[DescArg1]%> de vida perdida al comienzo del siguiente turno"
   },
-  State_3830_Name = {
+  State_3830_Desc = {
     Text = "Tiene efecto 1 vez adicional"
   },
   State_3831_Name = {
@@ -13499,10 +13743,10 @@ Aliados
   State_3836_Desc = {Text = "Prueba 123"},
   State_3836_Name = {Text = "Prueba 123"},
   State_3837_Desc = {
-    Text = "Equipo Único: La Alienación generada por el Portador +<WeaponEffect_Num:[StateArg1]%>, y el Veneno infligido por el Portador +<IntoxicationIconKeywords:[StateArg2]%>.\nDespués de que el Portador cause Daño Activo, todos los Despertados obtienen Daño crítico temporal igual al <WeaponEffect_Num:[StateArg3]%> del Daño Crítico base del Portador.\nSi el Reino incluye Aequor, el Límite de tentáculos +1 y se invoca 1 Tentáculo al inicio del combate.<WeaponEffect_Num:>"
+    Text = "Equipo Único: La Alienación generada por el Portador +<WeaponEffect_Num:[StateArg1]%>, y el Veneno infligido por el Portador +[StateArg2]%.\nDespués de que el Portador cause Daño Activo, todos los Despertados obtienen Daño crítico temporal igual al <WeaponEffect_Num:[StateArg3]%> del Daño Crítico base del Portador.\nSi el Reino incluye Aequor, el Límite de tentáculos +1 y se invoca 1 Tentáculo al inicio del combate.<WeaponEffect_Num:>"
   },
   State_3837_WeaponDesc = {
-    Text = "La Alienación generada por el Portador +<WeaponEffect_Num:[StateArg1]%>, y el Veneno infligido por el Portador +<IntoxicationIconKeywords:[StateArg2]%>.\nTras que el Portador cause Daño Activo, el Daño crítico temporal de todos los Despertados +<WeaponEffect_Num:[DescArg1]%>.\nSi el Reino incluye Aequor, el Límite de tentáculos +1 y aparece 1 Tentáculo al inicio de la batalla.<WeaponEffect_Num:>"
+    Text = "La Alienación generada por el Portador +<WeaponEffect_Num:[StateArg1]%>, y el Veneno infligido por el Portador +[StateArg2]%.\nTras que el Portador cause Daño Activo, el Daño crítico temporal de todos los Despertados +<WeaponEffect_Num:[DescArg1]%>.\nSi el Reino incluye Aequor, el Límite de tentáculos +1 y aparece 1 Tentáculo al inicio de la batalla.<WeaponEffect_Num:>"
   },
   State_3839_Desc = {
     Text = "Al comienzo de la batalla, por cada carta de síntomas en el mazo se obtienen [Arg1] puntos de poder. Todas tus cartas de síntomas obtienen ilusión"
@@ -13517,15 +13761,6 @@ Aliados
   State_3842_Name = {Text = "Debilidad"},
   State_3842_WeaponDesc = {
     Text = "Todo el daño infligido se reduce en [DescArg1] %"
-  },
-  State_3843_Desc = {
-    Text = "Cada vez que actúe, añade [Layer] sangrado"
-  },
-  State_3843_Name = {
-    Text = "Lesión grave"
-  },
-  State_3843_WeaponDesc = {
-    Text = "Cada vez que actúe, añade [Layer] sangrado; la curación puede eliminar el efecto de sangrado"
   },
   State_3844_Desc = {
     Text = "Todas las instancias de daño del Salto del Titán +1"
@@ -13670,12 +13905,6 @@ Aliados
   State_3874_Name = {
     Text = "Estado@Restauración de Cartas de Campana"
   },
-  State_3876_Desc = {
-    Text = "Cada turno par reduce la fuerza de nuestro equipo"
-  },
-  State_3876_Name = {
-    Text = "\"Agujero del Sueño de la Muerte\""
-  },
   State_3878_Desc = {
     Text = "Por cada 2 puntos de vida perdidos, obtén [Layer] puntos de escudo al inicio del próximo turno"
   },
@@ -13730,7 +13959,7 @@ Aliados
   State_3888_WeaponDesc = {
     Text = "La explosión de locura de todos los despertadores no puede ser utilizada"
   },
-  State_3890_Name = {
+  State_3890_Desc = {
     Text = "Roba [DescArg1] cartas adicionales del descarte"
   },
   State_3893_Desc = {
@@ -13764,9 +13993,6 @@ Aliados
   State_3900_Name = {
     Text = "La carta está sellada, no se puede jugar, se desbloquea al descartarla"
   },
-  State_3901_Name = {
-    Text = "Contador de cetro del sacerdote de creación"
-  },
   State_3902_Desc = {
     Text = "Este turno, el daño activo infligido se reduce [Layer]"
   },
@@ -13789,12 +14015,6 @@ Aliados
   State_3905_WeaponDesc = {
     Text = "Cada vez que se recibe Daño Activo, inflige [Layer] de <FixedDamage:DMG Puro> al atacante."
   },
-  State_3906_Name = {
-    Text = "Núcleo de Plata Residual"
-  },
-  State_3907_Name = {
-    Text = "Núcleo de Plata Residual"
-  },
   State_3908_Desc = {
     Text = "Cuando el cerebro en un frasco aplica la recuperación, roba [Arg2] cartas"
   },
@@ -13804,18 +14024,6 @@ Aliados
   State_3908_WeaponDesc = {
     Text = "Cuando el cerebro en un frasco aplica la recuperación, roba [Arg2] cartas"
   },
-  State_3909_Name = {
-    Text = "Núcleo de Plata Residual"
-  },
-  State_3910_Name = {
-    Text = "Núcleo de Plata Residual"
-  },
-  State_3911_Name = {
-    Text = "Núcleo de Plata Residual"
-  },
-  State_3912_Name = {
-    Text = "Núcleo de Plata Residual"
-  },
   State_3913_Desc = {
     Text = "Equipo único: el escudo infligido por el portador aumenta <WeaponEffect_Num:[StateArg1]%>. Al inicio del turno, se retiene <WeaponEffect_Num:[StateArg2]%> del escudo restante, con un máximo de <WeaponEffect_Num:[StateArg3]%> de escudo equivalente a la salud máxima"
   },
@@ -13824,12 +14032,6 @@ Aliados
   },
   State_3914_Desc = {
     Text = "Al liberar la segunda vez elaliemus cada turno, todos los despertadores obtienen 10 puntos de aliemus. Al liberar la tercera vez elaliemus cada turno, todos los despertadores tienen su enfriamiento de aliemus restablecido y obtienen 10 puntos de aliemus"
-  },
-  State_3915_Name = {
-    Text = "Núcleo de Plata Residual"
-  },
-  State_3916_Name = {
-    Text = "Núcleo de Plata Residual"
   },
   State_3917_Desc = {
     Text = "Fuerza temporal en el próximo turno"
@@ -13985,7 +14187,7 @@ Aliados
     Text = "Alabarda destrozada"
   },
   State_40484_Desc = {
-    Text = "Cuando el efecto de salto de la habilidad de Wanda se activa, si hay 5 capas, consume 5 capas y obtiene un efecto adicional. El límite máximo de <DreamGuide:sueño guía> es de 10 capas, que se heredarán a la siguiente batalla."
+    Text = "Cuando el efecto de salto de la habilidad de Wanda se activa, si hay 5 capas, consume 5 capas y obtiene un efecto adicional. El límite máximo de sueño guía es de 10 capas, que se heredarán a la siguiente batalla."
   },
   State_40484_Name = {
     Text = "<PurpleKeyWord:Guía de Sueños>"
@@ -14003,7 +14205,7 @@ Aliados
     Text = "El escudo y el contraataque causados por el portador aumentan en <WeaponEffect_Num:[StateArg1]%>. Cada vez que se recibe un ataque, hay un <WeaponEffect_Num:[StateArg2]%> de probabilidad de que todos los despertadores obtengan 1 punto de locura."
   },
   State_41342_Name = {
-    Text = "Cambiar efecto __ \"Solo para uso en desarrollo\""
+    Text = "Efecto de cambio"
   },
   State_41344_Name = {
     Text = "Efecto de cambio"
@@ -14032,11 +14234,11 @@ Aliados
   State_44484_Name = {
     Text = "Puede ser usado 3 veces en batallas de Líder"
   },
-  State_44485_Name = {
+  State_44485_Desc = {
     Text = "(Restante:[Layer])"
   },
   State_44491_Name = {
-    Text = "Desactivar efecto __ \"Solo para uso de desarrollo\""
+    Text = "Desactivar efecto"
   },
   State_44562_Name = {
     Text = "Desactivar efecto"
@@ -14190,10 +14392,10 @@ Aliados
   },
   State_45018_Name = {Text = "Parálisis"},
   State_45025_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_45029_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_45032_Desc = {
     Text = "Al final del próximo turno, recibe [Layer] daño"
@@ -14225,7 +14427,7 @@ Aliados
     Text = "Contador de Banquete Silencioso__\"Dev Only\""
   },
   State_45069_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_45072_Name = {
     Text = "Contador de santificación"
@@ -14256,7 +14458,7 @@ Aliados
     Text = "<PurpleKeyWord: Cegar>"
   },
   State_45166_Desc = {
-    Text = "La rueda del destino equipada antes del final de la ronda se vuelve inválida."
+    Text = "La Rueda del destino se desactiva hasta el final del turno."
   },
   State_45166_Name = {
     Text = "Entrelazados"
@@ -14279,13 +14481,13 @@ Aliados
     Text = "El Llamado del Mar Profundo"
   },
   State_45331_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>:Al equipar y después de \"Golpear\", las \"Habilidades\" no derivadas en la mano del Portador se transforman secuencialmente en otras \"Habilidades\" del Portador [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Al equiparla y antes de \"Golpear\", las \"Habilidades\" no derivadas del Portador en la mano cambiarán secuencialmente a sus otras \"Habilidades\" [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_45331_Name = {
     Text = "Flores y poemas del pasado"
   },
   State_45332_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del Destino>: Cada vez que el portador recibe daño activo, otros aliados ganan <Energy:[Energy:StateArg1]> Aliemus."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Cada vez que el Portador recibe Daño Activo, otorga a otros aliados <Energy:[Energy:StateArg1]> Aliemus."
   },
   State_45332_Name = {
     Text = "La mirada de Isarau"
@@ -14318,7 +14520,7 @@ Aliados
     Text = "Esta carta no se puede Jugar"
   },
   State_45354_Name = {
-    Text = "No se puede jugar __ \"Solo para desarrollo\""
+    Text = "No se puede ejecutar"
   },
   State_45356_Desc = {
     Text = "Al final del turno, se convierte en la última carta de \"habilidad\" que jugaste, reduce su coste de potencia en -1, y al jugar, \"la verdadera forma de la niebla\" se baraja en la biblioteca"
@@ -14341,7 +14543,7 @@ Aliados
   },
   State_45387_Name = {Text = "Fuerza"},
   State_45397_Desc = {
-    Text = "Al inicio del turno, convierte 1 capa de <ParcloseIconKeywords:barrera> en <PowerIconKeywords:fuerza>."
+    Text = "Al inicio del turno, convierte 1 capa de barrera en fuerza."
   },
   State_45397_Name = {
     Text = "Victoria de las Rosas"
@@ -14353,7 +14555,7 @@ Aliados
     Text = "Carga retrasada"
   },
   State_45407_Desc = {
-    Text = "Reducir Aliemus y Aliemus Retrasado en un 50%, y eliminar inmediatamente todo Aliemus Retrasado."
+    Text = "La Alienación y la Locura retardada obtenidas se reducen un 50%, y toda la Locura retardada se elimina de inmediato."
   },
   State_45407_Name = {Text = "Vacío"},
   State_45656_Desc = {
@@ -14414,13 +14616,13 @@ Aliados
     Text = "<CardKeyWord:Simulación Estelar>"
   },
   State_46139_Desc = {
-    Text = "Cada vez que se es atacado activamente, gana [Layer] capas de carga e inflige [Layer] capas de estancamiento al atacante."
+    Text = "Al recibir Daño Activo, obtén [Layer] <plural value=\"[Layer]\" singular=\"Acumulación\" plural=\"Acumulaciones\"> de Cargar y causa [Layer] <plural value=\"[Layer]\" singular=\"Acumulación\" plural=\"Acumulaciones\"> de Estancamiento al atacante."
   },
   State_46139_Name = {
     Text = "Gravedad anómala"
   },
   State_46155_Desc = {
-    Text = "Después de tu propia \"Habilidad,\" gana [StateArg1] capas de carga y reduce el conteo de capas en 1. Al final del turno, consume todas las capas, restaurando [StateArg2] salud por cada capa."
+    Text = "Al usar su \"habilidad\", gana [StateArg1] de Cargar y reduce 1 capa de este estado. Al final del turno, consume todas las capas, recuperando [StateArg2] PV por cada capa."
   },
   State_46155_Name = {
     Text = "Sangre aberrante"
@@ -14429,10 +14631,10 @@ Aliados
     Text = "Contador de Inspiración__\"Dev Only\""
   },
   State_46255_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_46256_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_46322_Desc = {
     Text = "Al inicio del turno, obtén 30 de Fusión Embrionaria."
@@ -14488,13 +14690,13 @@ Aliados
   },
   State_46338_Name = {Text = "Feint Demo"},
   State_46427_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_46428_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_46429_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_46441_Desc = {
     Text = "Inmunidad a todo daño, se elimina al inicio del turno."
@@ -14503,10 +14705,10 @@ Aliados
     Text = "Inmunidad al daño"
   },
   State_46442_Name = {
-    Text = "Las cartas tienen prohibido modificar los tipos de objetivos de ataque __ \"Solo para uso en desarrollo\""
+    Text = "Se prohíbe modificar el tipo de objetivo de la carta"
   },
   State_46500_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_46505_Desc = {
     Text = "Durante este turno, cada vez que recibas Daño Activo, obtén [Layer] Aliemus."
@@ -14527,10 +14729,10 @@ Aliados
     Text = "Superposición de rostros"
   },
   State_46512_Desc = {
-    Text = "Antes del final de la ronda, este despertador recibe daño de [Layer] después de jugar una carta."
+    Text = "Antes de que termine el turno, este Cuerpo Despertado recibe [Layer] de Daño por cada carta jugada."
   },
   State_46512_Name = {
-    Text = "Bloqueo de Carta"
+    Text = "Bloqueo de acción"
   },
   State_46513_Desc = {
     Text = "Amplía el próximo poema, otorgándole un efecto adicional, no se puede disipar."
@@ -14563,92 +14765,92 @@ Aliados
   State_47096_Name = {
     Text = "Precipitado de protoplasma"
   },
-  State_47189_Name = {
+  State_47189_Desc = {
     Text = "Cambiar a Personalidad maníaca. Carne y sangre·Depresión: <EmbryoFusionIconKeywords:Fusión Embrionaria> +[Blood:StateArg5], acumula [StateArg6] puntos de curación del Horno Carmesí"
   },
-  State_47192_Name = {
+  State_47192_Desc = {
     Text = "Personalidad deprimida: También hace que otros Despertados obtengan [DescArg1] veces de Alienación. Personalidad maníaca: Obtiene [DescArg2] veces adicionales de Alienación"
   },
-  State_47199_Name = {
+  State_47199_Desc = {
     Text = "Cambiar a la personalidad depresiva. Carne·Manía: el Daño disfruta de [DescArg1]x aumento de <PowerIconKeywords:FUE> y aplica <BleedingIconKeywords:Sangrar> equivalente al 200% del Daño causado al objetivo. Obtiene [StateArg7] puntos de <PowerIconKeywords:FUE>"
   },
-  State_47204_Name = {
+  State_47204_Desc = {
     Text = "Cambia a la personalidad maníaca. Caos·depresión: gana <Posse:[StateArg1]> puntos de energía-s de llave de plata; la próxima clave se activará 2 veces"
   },
-  State_47206_Name = {
+  State_47206_Desc = {
     Text = "Cambia a personalidad maníaca. Mar Profundo • Depresivo: <WeaknessIconKeywords:debilidad> y <VulnerabilityIconKeywords:vulnerable> al objetivo durante 2 turnos, genera 1 tentáculo, <TentacleInjurieIconKeywords:daño de tentáculo> + [TentaclePower:StateArg3]"
   },
-  State_47209_Name = {
+  State_47209_Desc = {
     Text = "Cambiar a Personalidad deprimida. Ultra: Síntoma: Locura: Obtén el 15% del daño infligido como <RetaliateIconKeywords:Contador>, luego inflige una cantidad igual de <FixedDamage:DMG Puro> a los demás enemigos. Por cada carta de \"Inspiración\" jugada este turno, aumenta este daño en [StateArg9] durante el resto del turno, hasta un máximo de [StateArg10]"
   },
-  State_47211_Name = {
+  State_47211_Desc = {
     Text = "Personalidad deprimida: Reduce en 1 punto el Coste de Aritmética de las [DescArg1] Cartas con mayor Aritmética en la Mano, y obtiene <RetainIconKeywords:Retener> Temporal. Personalidad maníaca: Causa [DescArg2] instancias adicionales de Daño"
   },
-  State_47212_Name = {
+  State_47212_Desc = {
     Text = "Hace que \"24\" cambie entre personalidades depresivas y maníacas, activando efectos adicionales según el dominio y la personalidad actuales"
   },
-  State_47216_Name = {
+  State_47216_Desc = {
     Text = "Cambia a personalidad depresiva. Mar profundo • Locura: este daño recibe un aumento del [StateArg4]% de <TentacleInjurieIconKeywords:daño de tentáculos> y causa 30% de <IntoxicationIconKeywords:veneno> a todos los enemigos"
   },
-  State_47217_Name = {
+  State_47217_Desc = {
     Text = "Cambiar a personalidad depresiva. Caos·Maníaco: Inflige 3 daños, aumentando en [StateArg2] todos los daños causados por \"24\""
   },
-  State_47218_Name = {
-    Text = "Cambia a personalidad de locura. Supradimensional • Depresivo: añade 2 cartas \"Inspiración\" a tu mano, reduce temporalmente el <PowerIconKeywords:poder> del objetivo en [Power:StateArg8] puntos"
+  State_47218_Desc = {
+    Text = "Cambia a personalidad de locura. Supradimensional • Depresivo: añade 2 cartas \"Inspiración\" a tu mano, reduce temporalmente el <ExhaustionIconKeywords:poder> del objetivo en [Power:StateArg8] puntos"
   },
-  State_47222_Name = {
+  State_47222_Desc = {
     Text = "Personalidad deprimida: Reduce en 1 punto el Coste de Aritmética de las [DescArg1] Cartas con mayor Aritmética en la Mano, y obtiene <RetainIconKeywords:Retener> Temporal. <AwakerCard_24Lost:Personalidad maníaca: Causa [DescArg2] instancias adicionales de Daño>"
   },
-  State_47224_Name = {
+  State_47224_Desc = {
     Text = "Personalidad deprimida: También hace que otros Despertados obtengan [DescArg1] veces de Alienación. <AwakerCard_24Lost:Personalidad maníaca: Obtiene [DescArg2] veces adicionales de Alienación>"
   },
-  State_47228_Name = {
+  State_47228_Desc = {
     Text = "<AwakerCard_24Lost:Personalidad deprimida: También hace que otros Despertados obtengan [DescArg1] veces de Alienación.> Personalidad maníaca: Obtiene [DescArg2] veces adicionales de Alienación"
   },
-  State_47229_Name = {
+  State_47229_Desc = {
     Text = "<AwakerCard_24Lost:Personalidad deprimida: Reduce en 1 punto el Coste de Aritmética de las [DescArg1] Cartas con mayor Aritmética en la Mano, y obtiene Temporal <RetainIconKeywords:Retener>.> Personalidad maníaca: Causa [DescArg2] instancias adicionales de Daño"
   },
   State_47451_Name = {
     Text = "El Posse de Ryker deshabilita los efectos de la Rueda del destino"
   },
-  State_47485_Name = {
+  State_47485_Desc = {
     Text = "Personalidad deprimida: Reduce en 2 puntos el Coste de Aritmética de las [DescArg1] Cartas con mayor Aritmética en la Mano, y obtiene <RetainIconKeywords:Retener> Temporal. Personalidad maníaca: Causa [DescArg2] instancias adicionales de Daño"
   },
-  State_47486_Name = {
+  State_47486_Desc = {
     Text = "Personalidad deprimida: Reduce en 2 puntos el Coste de Aritmética de las [DescArg1] Cartas con mayor Aritmética en la Mano, y obtiene <RetainIconKeywords:Retener> Temporal. <AwakerCard_24Lost:Personalidad maníaca: Causa [DescArg2] instancias adicionales de Daño>"
   },
-  State_47488_Name = {
+  State_47488_Desc = {
     Text = "Personalidad deprimida: Obtiene <Energy: [DescArg1]> puntos adicionales de Alienación. Personalidad maníaca: Obtiene [DescArg2] instancias adicionales de Blindaje"
   },
-  State_47489_Name = {
+  State_47489_Desc = {
     Text = "<AwakerCard_24Lost:Personalidad deprimida: Reduce en 2 puntos el Coste de Aritmética de las [DescArg1] Cartas con mayor Aritmética en la Mano, y obtiene Temporal <RetainIconKeywords:Retener>.> Personalidad maníaca: Causa [DescArg2] instancias adicionales de Daño"
   },
-  State_47492_Name = {
+  State_47492_Desc = {
     Text = "Personalidad deprimida: Obtiene <Energy: [DescArg1]> puntos adicionales de Alienación. <AwakerCard_24Lost:Personalidad maníaca: Causa [DescArg2] instancias adicionales de Daño>"
   },
-  State_47493_Name = {
+  State_47493_Desc = {
     Text = "Personalidad deprimida: Obtiene <Energy: [DescArg1]> puntos adicionales de Alienación. Personalidad maníaca: Causa [DescArg2] instancias adicionales de Daño"
   },
-  State_47494_Name = {
+  State_47494_Desc = {
     Text = "Personalidad deprimida: También hace que otros Despertados obtengan [DescArg1] veces de Alienación, aplica <WeaknessIconKeywords:Debilidad> a todos los enemigos durante [DescArg3] turnos. Personalidad maníaca: Obtiene [DescArg2] veces adicionales de Alienación, aplica <VulnerabilityIconKeywords:Vulnerable> a todos los enemigos durante [DescArg3] turnos"
   },
-  State_47495_Name = {
+  State_47495_Desc = {
     Text = "Personalidad deprimida: También hace que otros Despertados obtengan [DescArg1] veces de Alienación, aplica <WeaknessIconKeywords:Debilidad> a todos los enemigos durante [DescArg3] turnos. <AwakerCard_24Lost:Personalidad maníaca: Obtiene [DescArg2] veces adicionales de Alienación, aplica Vulnerable a todos los enemigos durante [DescArg3] turnos>"
   },
-  State_47496_Name = {
+  State_47496_Desc = {
     Text = "<AwakerCard_24Lost:Personalidad deprimida: También hace que otros Despertados obtengan [DescArg1] veces de Alienación, aplica Debilidad a todos los enemigos durante [DescArg3] turnos.> Personalidad maníaca: Obtiene [DescArg2] veces adicionales de Alienación, aplica <VulnerabilityIconKeywords:Vulnerable> a todos los enemigos durante [DescArg3] turnos"
   },
-  State_47498_Name = {
+  State_47498_Desc = {
     Text = "<AwakerCard_24Lost:Personalidad deprimida: Obtiene [DescArg1] puntos adicionales de Alienación.> Personalidad maníaca: Causa [DescArg2] instancias adicionales de Daño"
   },
-  State_47499_Name = {
+  State_47499_Desc = {
     Text = "<AwakerCard_24Lost:Personalidad deprimida: obtén [DescArg1] puntos de Alienación adicionales.>Personalidad maníaca: obtén [DescArg2] Blindajes adicionales"
   },
-  State_47500_Name = {
+  State_47500_Desc = {
     Text = "Personalidad deprimida: obtén <Energy: [DescArg1] > puntos de Alienación adicionales. <AwakerCard_24Lost:Personalidad maníaca: obtén [DescArg2] Blindajes adicionales>"
   },
   State_47517_Desc = {
-    Text = "<PVPWeaponKeywords:wheel of destiny>: Al final del turno, descarta [StateArg1] cartas de otros despertadores. Si el descarte es exitoso, roba [StateArg2] cartas."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Al final del turno, descarta [StateArg1] <plural value=\"[StateArg1]\" singular=\"carta\" plural=\"cartas\"> de otros Cuerpo Despertado; si tiene éxito, roba [StateArg2] <plural value=\"[StateArg2]\" singular=\"carta\" plural=\"cartas\">."
   },
   State_47517_Name = {
     Text = "Determinación del Bacalao Plateado"
@@ -14657,7 +14859,7 @@ Aliados
     Text = "Contador de Voluntad del Pez Plateado__\"Dev Only\""
   },
   State_47528_Desc = {
-    Text = "Este turno, \"golpear\" inflige +[DescArg1]% de Daño. <PVPPenetrateKeywords:Atravesar>."
+    Text = "Este turno, si juegas \"Golpear\", \"Golpear\" también inflige un 50% de Daño a la unidad de atrás."
   },
   State_47528_Name = {Text = "Afterglow"},
   State_47530_Desc = {
@@ -14691,7 +14893,7 @@ Aliados
     Text = "<WeaknessColour:Parálisis>"
   },
   State_47827_Desc = {
-    Text = "Cada capa reduce todo el daño infligido en esta batalla en 1 punto, no se puede dispelir."
+    Text = "Cada capa reduce en 1 todo el daño causado en esta batalla, no se puede disipar"
   },
   State_47827_Name = {
     Text = "<WeaknessColour: reducción de poder>"
@@ -14733,7 +14935,7 @@ Aliados
     Text = "Orden Doble de Llave"
   },
   State_47842_Desc = {
-    Text = "Reducir Aliemus y Aliemus Retrasado en un 50%, y eliminar inmediatamente todo Aliemus Retrasado."
+    Text = "La Alienación y la Locura retardada obtenidas se reducen un 50%, y toda la Locura retardada se elimina de inmediato."
   },
   State_47842_Name = {
     Text = "<PVPEmptinessColour:Vacío>"
@@ -14762,19 +14964,19 @@ Aliados
   State_47873_Name = {
     Text = "<PVPVulnerabilityIconColour:sangrando>"
   },
-  State_47887_Name = {
+  State_47887_Desc = {
     Text = "Efectos variables según el dominio del equipo actual"
   },
-  State_47888_Name = {
+  State_47888_Desc = {
     Text = "Caro: Por cada punto de Aritmética que \"24\" consume, <EmbryoFusionIconKeywords:Fusión Embrionaria> +[Blood:DescArg1], obtiene [StateArg3] puntos de <PowerIconKeywords:Fortaleza>, y el Exaltar de \"24\" disfruta de un bono adicional de Fortaleza del 300%"
   },
-  State_47889_Name = {
+  State_47889_Desc = {
     Text = "Aequor: El daño causado por \"24\" disfruta de un bono del [StateArg2]% <TentacleInjurieIconKeywords:daño de tentáculo> y aplica un <IntoxicationIconKeywords:veneno> equivalente al 10% del daño. La explosión de aliemus de \"24\" puede activar un <IntoxicationIconKeywords:veneno> en los enemigos del [StateArg6]%."
   },
-  State_47892_Name = {
+  State_47892_Desc = {
     Text = "Caos: La Probabilidad de Crítico y el Daño Crítico de \"24\" +[StateArg4]%. Cada vez que se usa una Posse, el Daño Final de Exaltar de \"24\" aumenta un [StateArg1]%"
   },
-  State_47894_Name = {
+  State_47894_Desc = {
     Text = "Daño causado por «24» disfruta de [StateArg5]% de bonificación de daño <RetaliateIconKeywords: contraataque>, al final del turno se baraja 1 «inspiración» en el montón de descarte, límite de cartas en mano +2"
   },
   State_48009_Desc = {
@@ -14810,16 +15012,16 @@ Aliados
   State_48013_Name = {
     Text = "<CardKeyWord:plegaria: conjunto avanzado>"
   },
-  State_48019_Name = {
+  State_48019_Desc = {
     Text = "<CardKeyWord:Simulación>"
   },
-  State_48020_Name = {
+  State_48020_Desc = {
     Text = "<CardKeyWord:nacimiento de un alma>"
   },
-  State_48021_Name = {
+  State_48021_Desc = {
     Text = "<CardKeyWord:Verdadera Forma de la Niebla Gris>"
   },
-  State_48078_Name = {
+  State_48078_Desc = {
     Text = "<CardKeyWord:Simulación Estelar>"
   },
   State_48099_Desc = {
@@ -14854,19 +15056,19 @@ Aliados
     Text = "El hombre en el espejo"
   },
   State_48140_Desc = {
-    Text = "Al comenzar la exploración, \"24\" entra en estado de Personalidad deprimida.\n<School_1:Caos: Depresión>: obtiene <Posse:[StateArg1]> Keyflare; la próxima Posse se activará 2 veces.\n<School_1:Caos: Maníaca>: inflige 3 daños, aumentando en [StateArg2] todos los daños causados por \"24\".\n<School_2:Aequor: Depresión>: inflige <WeaknessIconKeywords:Síntoma: Debilidad> y <VulnerabilityIconKeywords:Vulnerable> al objetivo durante 2 turnos, genera 1 Tentáculo con <TentacleInjurieIconKeywords:Daño de tentáculos> +[StateArg3].\n<School_2:Aequor: Maníaca>: este daño recibe un aumento del [StateArg4]% de <TentacleInjurieIconKeywords:Daño de tentáculos> y causa un 30% de <IntoxicationIconKeywords:Veneno> a todos los enemigos.\n<School_3:Caro: Depresión>: <EmbryoFusionIconKeywords:Fusión Embrionaria> +[Blood:StateArg5], acumula [StateArg6] puntos de recuperación del Horno Carmesí.\n<School_3:Caro: Maníaca>: el daño recibe un aumento de 6× <PowerIconKeywords:STR> y aplica <BleedingIconKeywords:Sangrar> que causa 200% de daño al objetivo, obteniendo [StateArg7] de <PowerIconKeywords:STR>.\n<School_4:Ultra: Depresión>: añade 2 cartas \"Inspiración\" a tu mano, reduce temporalmente el <PowerIconKeywords:STR> del objetivo en [StateArg8].\n<School_4:Ultra: Maníaca>: obtiene <RetaliateIconKeywords:Contador> igual al 15% del daño causado, luego inflige el mismo daño <RealDamage:Daño Fijo> a otros enemigos. Por cada carta \"Inspiración\" jugada en este turno, aumenta ese daño en [StateArg9], hasta un máximo de [StateArg10]."
+    Text = "Al comenzar la exploración, \"24\" entra en estado de personalidad depresiva. \n<School_1:Caos·Depresión>: obtiene <Posse:[StateArg1]> puntos de energía-llave plateada; la próxima clave se activará 2 veces. \n<School_1:Caos·Maníaca>: inflige 3 daños, aumentando en [StateArg2] todos los daños causados por \"24\". \n<School_2:Aequor·Depresión>: <WeaknessIconKeywords:debilidad> y <VulnerabilityIconKeywords:vulnerable> al objetivo durante 2 turnos, genera 1 tentáculo, <TentacleInjurieIconKeywords:daño de tentáculo> + [StateArg3]. \n<School_2:Aequor·Maníaca>: este daño recibe un aumento del [StateArg4]% de <TentacleInjurieIconKeywords:daño de tentáculo> y causa un 30% de <IntoxicationIconKeywords:veneno> a todos los enemigos. \n<School_3:Carne y Sangre·Depresión>: <EmbryoFusionIconKeywords:Fusión Embrionaria> +[Blood:StateArg5]%, acumula [StateArg6] puntos de recuperación del Horno Carmesí. \n<School_3:Carne y Sangre·Maníaca>: el daño recibe un aumento de 5 veces <PowerIconKeywords:fuerza> y aplica un <BleedingIconKeywords:sangrando> que causa 200% de daño al objetivo, obteniendo [StateArg7] puntos de <PowerIconKeywords:fuerza>. \n<School_4:Ultra·Depresión>: añade 2 cartas \"Inspiración\" a tu mano, reduce temporalmente el <ExhaustionIconKeywords:poder> del objetivo en [StateArg8] puntos. \n<School_4:Ultra·Maníaca>: obtiene un <RetaliateIconKeywords:contrataque> del 15% del daño causado, luego inflige el mismo daño a otros enemigos <FixedDamage:Daño Fijo>. Por cada carta \"Inspiración\" jugada en este turno, aumenta ese daño en [StateArg9] puntos, hasta un máximo de [StateArg10] puntos."
   },
   State_48140_Name = {
     Text = "Dominio y Efecto de Personalidad"
   },
   State_48141_Desc = {
-    Text = "<School_1:Caos>: La Probabilidad de Crítico y el Daño Crítico de \"24\" +[StateArg4]%. Cada vez que se use una Posse, el Daño Final de Exaltar de \"24\" +[StateArg1]%.\n<School_2:Aequor>: El daño causado por \"24\" disfruta de un [StateArg2]% de bonificación en <TentacleInjurieIconKeywords:Daño de tentáculos> y causa un <IntoxicationIconKeywords:Veneno> del 10% de daño. El Exaltar de \"24\" puede activar un <IntoxicationIconKeywords:Veneno> del 50% en los enemigos.\n<School_3:Carne y sangre>: Cada vez que \"24\" consume 1 punto de Aritmética, <EmbryoFusionIconKeywords:Fusión Embrionaria> +[Blood:5], obtiene [StateArg3] puntos de <PowerIconKeywords:fuerza>. Su Exaltar disfruta de una bonificación adicional del 300% de fuerza.\n<School_4:Ultra>: El daño causado por \"24\" disfruta de un [StateArg5]% de bonificación en <RetaliateIconKeywords:Contrataque>, al final del turno se baraja 1 \"Inspiración\" en el Mazo de Descarte, límite de cartas en mano +2."
+    Text = "<School_1:Caos>: La tasa de críticos y el daño crítico de \"24\" aumentan en [StateArg4]%. Cada vez que usa la llave, el daño final de la explosión de locura de \"24\" aumenta en [StateArg1]%.\n<School_2:Profundidades>: El daño causado por \"24\" disfruta de una bonificación del [StateArg2]% al <TentacleInjurieIconKeywords:daño de tentáculos> y aplica un <IntoxicationIconKeywords:envenenamiento> que inflige un 10% de daño. La explosión de locura de \"24\" puede activar en los enemigos un <IntoxicationIconKeywords:envenenamiento> que inflige un 50% de daño.\n<School_3:Carne y sangre>: Cada vez que \"24\" consume 1 punto de poder de cálculo, obtiene <EmbryoFusionIconKeywords:Fusión embrionaria> +[Blood:DescArg1] y gana [StateArg3] puntos de <PowerIconKeywords:Poder>. La explosión de locura de \"24\" disfruta además de una bonificación de poder del 300%.\n<School_4:Transdimensional>: El daño causado por \"24\" disfruta de una bonificación del [StateArg5]% al daño de <RetaliateIconKeywords:contraataque>. Al final del turno, baraja 1 \"Inspiración\" en el montón de descartes y el límite de cartas en la mano aumenta en 2."
   },
   State_48141_Name = {
     Text = "Efecto de dominio"
   },
   State_48149_Name = {
-    Text = "No activar efectos especiales de la carta boca arriba __ \"Solo para uso de desarrollo\""
+    Text = "No se puede activar el efecto especial de la carta"
   },
   State_48176_Desc = {
     Text = "En esta demostración, obtienes 1 punto de aritmética cada ronda; cada vez que \"24\" consume 1 punto de aritmética, obtienes 30 puntos de energía-s"
@@ -14887,7 +15089,7 @@ Aliados
     Text = "No Activado"
   },
   State_48607_Name = {
-    Text = "Costo de Arithmetica de la carta genérica reducido __ \"Solo para desarrollo\""
+    Text = "Reducción de aritmética original de cartas genéricas"
   },
   State_48822_Desc = {
     Text = "Al iniciar la ronda del mecanismo del reino de carne, la fusión embrionaria obtenida aumenta en un 50%"
@@ -14911,7 +15113,7 @@ Aliados
     Text = "Voluntad de lucha elevada"
   },
   State_49109_Desc = {
-    Text = "La carta obtiene <RetainIconKeywords:retener>, y si está en la mano al final del turno, se obtiene 1 copia original de esta carta de comando con <DepleteIconKeywords:consumir>."
+    Text = "La carta obtiene retener, y si está en la mano al final del turno, se obtiene 1 copia original de esta carta de comando con consumir."
   },
   State_49109_Name = {
     Text = "<Rune_20_High:Gestación>"
@@ -14934,7 +15136,7 @@ Aliados
   State_49149_WeaponDesc = {
     Text = "Al jugar, se elimina permanentemente"
   },
-  State_49207_Name = {
+  State_49207_Desc = {
     Text = "Obtener 100 Energía de clave"
   },
   State_49225_Desc = {
@@ -14944,7 +15146,7 @@ Aliados
     Text = "<CardKeyWord:Tentáculos>"
   },
   State_49226_Desc = {
-    Text = "Al final del turno, por cada carta en la mano, activa el 3% de <IntoxicationIconKeywords:veneno> en todos los enemigos y obtén 3 puntos de aliemus."
+    Text = "Al final del turno, por cada carta en la mano, activa el 3% de veneno en todos los enemigos y obtén 3 puntos de aliemus."
   },
   State_49226_Name = {
     Text = "Luz de vela tenue"
@@ -15038,7 +15240,7 @@ Aliados
     Text = "Al inicio del próximo turno, obtén escudo igual a la vida perdida en el turno anterior"
   },
   State_49597_Name = {
-    Text = "Este turno ya ha sido aturdido __ \"Para uso de desarrollo solamente\""
+    Text = "Ya se ha paralizado este turno"
   },
   State_49600_Desc = {
     Text = "Debilita a todos los enemigos durante 2 turnos"
@@ -15140,7 +15342,7 @@ Aliados
     Text = "Cada capa de lentitud aumenta el consumo de aritmética de las cartas en 1"
   },
   State_49958_Desc = {
-    Text = "Al recibir Daño Activo y Daño de tentáculos, sella el Exaltar y las Tarjetas de comando del Despertado atacante durante 1 turno, elimina 1 acumulación de <ResentChainsKeywords:Cadena de Rancor>."
+    Text = "Al recibir Daño activo y Daño de tentáculos, sella las cartas de Exaltar y las Tarjetas de comando del Despertado atacante durante 1 turno y elimina 1 acumulación de <ResentChainsKeywords:Cadena de Rancor>."
   },
   State_49958_Name = {
     Text = "<ResentChainsKeywords1:Cadena de Rancor>"
@@ -15176,7 +15378,7 @@ Aliados
     Text = "Llave retardada"
   },
   State_50333_Desc = {
-    Text = "Al final del turno, todos los despertadores pierden aliemus."
+    Text = "Al final del turno, todos los Cuerpos Despertados pierden Aliemus."
   },
   State_50333_Name = {
     Text = "<EmptinessKeywords: Vacío>"
@@ -15357,7 +15559,7 @@ Aliados
     Text = "Tiempo de enfriamiento de resurrección"
   },
   State_52116_Desc = {
-    Text = "Antes del final de la ronda, este despertador recibe daño de [Layer] después de usar exalt."
+    Text = "Antes de que termine el turno, este Cuerpo Despertado recibe [Layer] de Daño por cada uso de Exaltar."
   },
   State_52116_Name = {
     Text = "Bloqueo de Exaltación"
@@ -15387,7 +15589,7 @@ Aliados
     Text = "<CardKeyWord:Revelar la devoción>"
   },
   State_53673_Desc = {
-    Text = "La división glandular puede tener hasta 10 cartas"
+    Text = "Puedes tener hasta 10 División de glándulas."
   },
   State_53673_Name = {
     Text = "Límite de División de Glándulas"
@@ -15417,7 +15619,7 @@ Aliados
     Text = "Poema de Fantasía·Ira"
   },
   State_53759_Desc = {
-    Text = "Todos los Despertados causan efectos de escudos y recuperación, y aplican <PowerIconKeywords:fuerza> reducidos en [DescArg1]%. El capítulo de Fragmentos aumenta la recuperación"
+    Text = "Todos los Despertados causan efectos de escudos y recuperación, y aplican <ExhaustionIconKeywords:fuerza> reducidos en [DescArg1]%. El capítulo de Fragmentos aumenta la recuperación"
   },
   State_53759_Name = {
     Text = "Poema de luto: Lamento"
@@ -15495,10 +15697,10 @@ Aliados
     Text = "El conteo de Daño Activo de Ogier +1, durante [Layer] <plural value=\"[Layer]\" singular=\"turno\" plural=\"turnos\">."
   },
   State_54071_Name = {
-    Text = "Siete Artes, Ocho Virtudes"
+    Text = "Dedicación a la determinación"
   },
   State_54121_Desc = {
-    Text = "En esta Batalla, el Daño básico infligido por la 'Bestia del caos' se incrementa en un [Layer]%."
+    Text = "En esta batalla, el Daño básico causado por \"Bestia del Caos\" +[Layer]%."
   },
   State_54121_Name = {
     Text = "Bestia del Caos"
@@ -15546,11 +15748,11 @@ Aliados
     Text = "Revelación de carroña retorcida"
   },
   State_54798_Desc = {
-    Text = "Todos los efectos de escudo, sanación y reducción de fuerza de los alumnos se incrementan en [StateArg1]%, y los efectos de sanación de los capítulos resplandecientes se incrementan."
+    Text = "El Escudo del personaje generado, la Recuperación de PV y el efecto de reducción de FUE de todos los Cuerpos Despertados +[StateArg1]%. Aumenta la Recuperación de PV de los Capítulos resplandecientes."
   },
   State_54798_Name = {Text = "\"Ai\""},
   State_54799_Desc = {
-    Text = "Todos los efectos de contraataque, veneno y adquisición de fuerza de los alumnos se incrementan en [StateArg1]%. La fuerza de los capítulos resplandecientes se incrementa."
+    Text = "La FUE obtenida, el Contador obtenido y el Veneno infligido por todos los Cuerpos Despertados +[StateArg1]%. Aumenta la generación de FUE de los Capítulos resplandecientes."
   },
   State_54799_Name = {Text = "Miedo"},
   State_54800_Desc = {
@@ -15572,23 +15774,23 @@ Aliados
   State_55113_Name = {
     Text = "Reencuentro de Flor y Poema"
   },
-  State_55465_Name = {
+  State_55465_Desc = {
     Text = "Consumir [Layer] capas de Metáfora \"Ira\", causar [DescArg1] daño adicional"
   },
-  State_55466_Name = {
+  State_55466_Desc = {
     Text = "Consumir [Layer] capas de Metáfora \"Tristeza\", recuperar <Heal:[Heal:DescArg1]> de vida"
   },
-  State_55467_Name = {
+  State_55467_Desc = {
     Text = "Consumir [Layer] capas de Metáfora \"Miedo\", obtener [Power:DescArg1] de <PowerIconKeywords:Fuerza> adicional"
   },
-  State_55469_Name = {
+  State_55469_Desc = {
     Text = "Consumir [Layer] capas de Metáfora \"Alegría\", obtener <Energy:[Energy:DescArg1]> de Locura adicional"
   },
   State_55470_Name = {
     Text = "Devastador de calaveras"
   },
   State_55485_Desc = {
-    Text = "Las próximas [Layer] cartas que Casiah juegue obtienen FUE igual al 10% de su ATQ."
+    Text = "Las próximas [Layer] cartas jugadas por Casiah obtienen [StateArg1] <PowerIconKeywords:FUE>."
   },
   State_55485_Name = {
     Text = "Ríe a gusto"
@@ -15605,16 +15807,16 @@ Aliados
   State_55489_Name = {
     Text = "Salto espacio-tiempo"
   },
-  State_55806_Name = {
+  State_55806_Desc = {
     Text = "<PoetryKeywords:Ofrenda a los dioses>: Da a todos los enemigos un <PVPWonderfulEffectKeywords:Efecto Maravilloso> negativo o da a todos los aliados un <PVPWonderfulEffectKeywords:Efecto Maravilloso> positivo o roba 1 carta y gana 1 Aritmética. La última Ofrenda a los dioses surte efecto 2 veces"
   },
-  State_55807_Name = {
+  State_55807_Desc = {
     Text = "Robar 1 carta, obtén 1 punto de aritmética"
   },
-  State_55808_Name = {
-    Text = "<PoetryKeywords:offering>: Concede a todos los aliados un <PVPWonderfulEffectKeywords:efecto maravilloso> positivo o roba 1 carta y gana 1 aritmética. La última ofrenda tiene efecto 2 veces"
+  State_55808_Desc = {
+    Text = "<PoetryKeywords:Ofrenda a los dioses>: Da a todos los aliados un <PVPWonderfulEffectKeywords:Efecto Maravilloso> positivo o roba 1 carta y gana 1 Aritmética. La última Ofrenda a los dioses surte efecto 2 veces"
   },
-  State_55809_Name = {
+  State_55809_Desc = {
     Text = "Otorgar a todos los enemigos efectos negativos <PVPWonderfulEffectKeywords:maravillosos>"
   },
   State_55811_Desc = {
@@ -15623,13 +15825,13 @@ Aliados
   State_55811_Name = {
     Text = "<ComaColour:Decisión>"
   },
-  State_55813_Name = {
-    Text = "<PoetryKeywords:offering>: Concede a todos los enemigos un <PVPWonderfulEffectKeywords:efecto maravilloso> negativo o roba 1 carta y gana 1 aritmética. La última ofrenda tiene efecto 2 veces"
+  State_55813_Desc = {
+    Text = "<PoetryKeywords:Ofrenda a los dioses>: Da a todos los enemigos un <PVPWonderfulEffectKeywords:Efecto Maravilloso> negativo o roba 1 carta y gana 1 Aritmética. La última Ofrenda a los dioses surte efecto 2 veces"
   },
-  State_55814_Name = {
-    Text = "<PoetryKeywords:offering>: Concede a todos los enemigos un <PVPWonderfulEffectKeywords:efecto maravilloso> negativo o concede a todos los aliados un <PVPWonderfulEffectKeywords:efecto maravilloso> positivo. La última ofrenda tiene efecto 2 veces"
+  State_55814_Desc = {
+    Text = "<PoetryKeywords:Ofrenda a los dioses>: Da a todos los enemigos un <PVPWonderfulEffectKeywords:Efecto Maravilloso> negativo o da a todos los aliados un <PVPWonderfulEffectKeywords:Efecto Maravilloso> positivo. La última Ofrenda a los dioses surte efecto 2 veces"
   },
-  State_55816_Name = {
+  State_55816_Desc = {
     Text = "Otorgar a todos los aliados efectos positivos <PVPWonderfulEffectKeywords:maravillosos>"
   },
   State_55824_Desc = {
@@ -15677,7 +15879,7 @@ Aliados
   },
   State_56030_Name = {Text = "Nieve"},
   State_56031_Desc = {
-    Text = "En esta ronda, después de causar 1 daño, la tasa crítica temporal aumenta en +[Layer] %"
+    Text = "Por cada instancia de Daño Activo o Daño de tentáculos infligida este turno, Tasa de Crítico Temporal +[Layer]%."
   },
   State_56031_Name = {Text = "Mariposa"},
   State_56034_Desc = {
@@ -15685,7 +15887,7 @@ Aliados
   },
   State_56034_Name = {Text = "Metáfora"},
   State_56208_Desc = {
-    Text = "El canto fúnebre de la lluvia: Recupera <Heal:[DescArg1]> PV.\nSalmo del viento: Obtén [DescArg2] de <PowerIconKeywords:Fortaleza>.\nHimno floral: Otorga a todos los Despertados <Energy:10> de Aliemus.\nHimno de la luna: Probabilidad de Crítico +30% este turno."
+    Text = "Canto de lluvia: recupera <Heal:[DescArg1]> puntos de vida。\nCanto del viento: obtiene [DescArg2] puntos de <PowerIconKeywords:fuerza>。\nCanto de flores: todos los despertadores obtienen [DescArg3] puntos de locura。\nCanto de luna: aumenta temporalmente la probabilidad de golpe crítico en [DescArg4]%。"
   },
   State_56208_Name = {
     Text = "Página de poema"
@@ -15781,7 +15983,7 @@ Aliados
     Text = "Flor y poema"
   },
   State_56400_Desc = {
-    Text = "Después de \"Golpear\", las Habilidades de este Despertado en tu mano se transforman secuencialmente en otras Habilidades: [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "Tras \"golpear\", cambia secuencialmente las Habilidades de este Despertado en tu mano a otras Habilidades: [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_56400_Name = {
     Text = "Flores y poemas del pasado"
@@ -15829,7 +16031,7 @@ Aliados
   State_57326_Name = {
     Text = "Flores y poemas del pasado"
   },
-  State_57335_Name = {
+  State_57335_Desc = {
     Text = "El daño de esta carta disfruta de un aumento de poder de [DescArg1] veces"
   },
   State_57356_Name = {
@@ -15838,11 +16040,11 @@ Aliados
   State_57368_Name = {
     Text = "Estado@hundidor contraataque plataforma"
   },
-  State_57413_Name = {
+  State_57413_Desc = {
     Text = "Cada punto de escudo aumenta el daño de esta carta en [DescArg1] puntos"
   },
   State_57417_Desc = {
-    Text = "Cada vez que se activa la resistencia a la muerte, causa un daño fijo de contraataque del 100%; en esta batalla, cada vez que se active la resistencia a la muerte, el daño fijo aumentará un 25%."
+    Text = "Cada vez que se activa la resistencia a la muerte, causa un <FixedDamage:daño puro> de contraataque del 100%; en esta batalla, cada vez que se active la resistencia a la muerte, el daño fijo aumentará un 25%."
   },
   State_57417_Name = {
     Text = "Cuna de amor"
@@ -15869,16 +16071,16 @@ Aliados
     Text = "Equipo Único: El escudo infligido por el portador aumenta en <WeaponEffect_Num:[StateArg1]%>. Tras liberar la llave, todos los Despertados obtienen <WeaponEffect_Num:[StateArg2]%> de Tasa de Crítico Temporal y Daño Crítico, pero se añade un Ritual de sacrificio del 3% de la PV Max. Si el reino actual es \"Aequor\", tras liberar la llave, el Daño de tentáculos también aumenta en <WeaponEffect_Num:[StateArg3]%> del ATQ del portador."
   },
   State_57751_WeaponDesc = {
-    Text = "El escudo causado por el portador aumenta en <WeaponEffect_Num:[StateArg1]%.> Tras liberar la llave, todos los despertados obtienen <WeaponEffect_Num:[StateArg2]%> de tasa crítica temporal y daño crítico, pero se añade [DescArg1] puntos de ritual de sacrificio. Si el reino actual es \"Aequor\", tras liberar la llave, también aumentará el daño de tentáculos en [DescArg2] puntos."
+    Text = "El escudo causado por el portador aumenta en <WeaponEffect_Num:[StateArg1]%>.> Tras liberar la llave, todos los despertados obtienen <WeaponEffect_Num:[StateArg2]%> de tasa crítica temporal y daño crítico, pero se añade [DescArg1] puntos de ritual de sacrificio. Si el reino actual es \"Aequor\", tras liberar la llave, también aumentará el daño de tentáculos en [DescArg2] puntos."
   },
   State_57753_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: Obtén [StateArg1] capas de <PVPSleepKeywords:Siesta de calidad> al equipar."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Al equipar, obtienes [StateArg1] capas <PVPSleepKeywords:Sueño refinado>."
   },
   State_57753_Name = {
     Text = "Letargo Bajo el Glaciar"
   },
   State_57766_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: Después del primer \"Exaltar\" en cada turno, gana <StrongEffectKeywords:Amplificación> temporal +[StateArg1]."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Después de la primera\"Exaltar\"de cada ronda, <StrongEffectKeywords:Amplificación> temporal +[StateArg1]."
   },
   State_57766_Name = {
     Text = "Bastón del Pastor"
@@ -15911,7 +16113,7 @@ Aliados
     Text = "Cuando existe esta marca, significa que se está cambiando la Rueda del destino. Parte de la lógica necesitará identificar esta marca."
   },
   State_57817_Desc = {
-    Text = "Dispersado por el enemigo o al final del turno, capas -1, al agotarse las capas <PVPPowerIconKeywords:Fuerza> +3, cambiar el ciclo de vida perderá el estado de sueño refinado"
+    Text = "Dispersado por el enemigo o al final del turno, capas -1, al agotarse las capas <StrongEffectKeywords:Fuerza> +3, cambiar el ciclo de vida perderá el estado de sueño refinado"
   },
   State_57817_Name = {
     Text = "Sueño refinado"
@@ -15924,7 +16126,7 @@ Aliados
     Text = "Estado@Dama del Mar Profundo Té y Pastel"
   },
   State_57864_Name = {
-    Text = "Bonificación de poder de refresco __ \"Solo para uso de desarrollo\""
+    Text = "Bonificación de Fuerza Refrescada"
   },
   State_57942_Desc = {
     Text = "Grado de fusión actual [Layer]%. Al 100%, el enemigo entra en la siguiente fase y libera habilidades más fuertes"
@@ -15956,7 +16158,7 @@ Aliados
     Text = "Protección de la madre divina"
   },
   State_57976_Desc = {
-    Text = "\"Hijo de la Oscuridad\" realiza una Fusión forzada, infligiendo un Daño Fijo igual a 3 veces su PV actual a \"Inicio del olvido\"."
+    Text = "\"Hijo de la Oscuridad\" realiza una Fusión forzada, infligiendo un <FixedDamage:Daño Fijo> igual a 3 veces su PV actual a \"Inicio del olvido\"."
   },
   State_57976_Name = {Text = "Sacrificio"},
   State_58051_Desc = {
@@ -15990,10 +16192,10 @@ Aliados
     Text = "La tasa crítica en este nivel aumenta en [Layer] %"
   },
   State_58259_Desc = {
-    Text = "Equipo Único: La probabilidad de crítico del portador aumenta en <WeaponEffect_Num:[StateArg1]%. Después de que el portador mate a un enemigo, obtiene <WeaponEffect_Num:[StateArg2]> marcas negras, activándose un máximo de 3 veces durante la exploración. Después de activarse 3 veces, la probabilidad de crítico del portador aumenta permanentemente en <WeaponEffect_Num:[StateArg3]%> durante esta exploración."
+    Text = "Equipo Único: La probabilidad de crítico del portador aumenta en <WeaponEffect_Num:[StateArg1]%>. Después de que el portador mate a un enemigo, obtiene <WeaponEffect_Num:[StateArg2]> marcas negras, activándose un máximo de 3 veces durante la exploración. Después de activarse 3 veces, la probabilidad de crítico del portador aumenta permanentemente en <WeaponEffect_Num:[StateArg3]%> durante esta exploración."
   },
   State_58259_WeaponDesc = {
-    Text = "La tasa de crítico del portador aumenta en <WeaponEffect_Num:[StateArg1]%>. Después de que el portador mate a un enemigo, gana <WeaponEffect_Num:[DescArg2]> puntos de Sigilo Negro, activándose como máximo 3 veces durante la exploración ([DescArg1]/3). Después de activar 3 veces, la tasa de crítico del portador aumentará permanentemente en <WeaponEffect_Num:[StateArg3]%> durante esta exploración."
+    Text = "La Probabilidad de Crítico del portador +<WeaponEffect_Num:[StateArg1]%>. Después de que el portador mate a un enemigo, obtiene <WeaponEffect_Num:[DescArg2]> Marcas negras, hasta 3 veces por exploración ([DescArg1]/3). Después de activar 3 veces, la Probabilidad de Crítico del portador aumenta permanentemente en <WeaponEffect_Num:[StateArg3]%> durante esta exploración."
   },
   State_58297_Desc = {
     Text = "Ryker obtiene [DescArg3] marcas negras al matar enemigos, con un máximo de 5 activaciones por exploración. ([DescArg1]/5)\n Al obtener 50/125/250 marcas negras a través de la batalla, el límite de creación aumenta en 1, y al final de la batalla, elige un \"Legado del Caos\" para agregar a la lista de reliquias. (Se han obtenido [DescArg2] puntos de marcas negras)"
@@ -16030,13 +16232,13 @@ Aliados
   State_58947_Desc = {
     Text = "La tasa crítica en este nivel aumenta en [Layer] %"
   },
-  State_59078_Name = {
+  State_59078_Desc = {
     Text = ", se puede usar 1 vez"
   },
-  State_59079_Name = {
+  State_59079_Desc = {
     Text = ", se puede usar 2 veces"
   },
-  State_59080_Name = {
+  State_59080_Desc = {
     Text = ", se puede usar 3 veces"
   },
   State_59117_Desc = {
@@ -16060,9 +16262,7 @@ Aliados
   State_59169_Desc = {
     Text = "El coste de aritmética base de esta carta no será mayor que el límite de aritmética."
   },
-  State_59169_Name = {
-    Text = "Balance__ \"Uso exclusivo para el desarrollo\""
-  },
+  State_59169_Name = {Text = "Equilibrio"},
   State_59173_Name = {
     Text = "Cuando esta marca está presente, indica que se está realizando un golpe múltiple y no se activará un golpe múltiple nuevamente."
   },
@@ -16096,29 +16296,29 @@ Aliados
   State_59439_Name = {
     Text = "Si posees cierto estado, el daño se duplicará __\"Solo para desarrollo\""
   },
-  State_59519_Name = {
+  State_59519_Desc = {
     Text = "Elige 1 carta de comando del mazo de robo o del montón de descarte para agregar a tu mano, su consumo de aritmética se convierte en 0"
   },
   State_59520_Desc = {
-    Text = "Después de jugar, roba 2 cartas y reduce su coste de Aritmética por el coste real de la carta de Plegaria, teniendo efecto solo una vez por batalla."
+    Text = "El costo de poder de la carta de marca aumenta +1. Al jugar, roba 3 cartas y reduce su costo de poder al mismo nivel que el de la carta de marca, las marcas en esta batalla se desactivan"
   },
   State_59520_Name = {
     Text = "<WhiteQuality:Sabiduría>"
   },
-  State_59521_Name = {
+  State_59521_Desc = {
     Text = "Pierde 10% de la vida actual ([DescArg1])"
   },
   State_59522_Desc = {
-    Text = "Juega esto y descarta todas las demás cartas excepto este despertador, ganando 5 cartas aleatorias que no son despertadores; esto solo tiene efecto una vez por batalla."
+    Text = "Upon use, discard all cards in hand that do not belong to this Awakener. Gain 5 random non-Awakener cards. Takes effect once per battle."
   },
   State_59522_Name = {
     Text = "<WhiteQuality:Alegría>"
   },
-  State_59525_Name = {
+  State_59525_Desc = {
     Text = "El Despertado correspondiente a la carta de comando obtiene 50 puntos de locura"
   },
   State_59526_Desc = {
-    Text = "Al jugar, gana 3 copias básicas de <RetainIconKeywords:Retain> y <DepleteIconKeywords:Exhaust>, solo efectivo una vez por batalla."
+    Text = "Al Jugar, obtén 3 Copias Base con <RetainIconKeywords:Retener> y <DepleteIconKeywords:Consumir> adjuntos. Tiene efecto una vez por batalla."
   },
   State_59526_Name = {
     Text = "<WhiteQuality:Reproducción>"
@@ -16126,7 +16326,7 @@ Aliados
   State_59534_Name = {
     Text = "Cuando esta marca está presente, indica que esta carta prohíbe activar ilusiones."
   },
-  State_59560_Name = {
+  State_59560_Desc = {
     Text = "Elige una carta que haya conseguido las tres grandes plegarias y añádela a tu mano"
   },
   State_59671_Desc = {
@@ -16142,15 +16342,15 @@ Aliados
     Text = "Al recoger, se pierden todas las otras reliquias y se obtienen aleatoriamente 2 reliquias de oro"
   },
   State_59878_Desc = {
-    Text = "Al final del turno, reduce 1 Acumulación adicional de \"Caos\" y obtén [StateArg1] <PowerIconKeywords:Fortaleza>. Los clones de \"N\" invocados posteriormente tienen sus PV aumentados en 200%, y al morir ya no reducen las Acumulaciones de \"Caos\" ni obtienen <PowerIconKeywords:Fortaleza>."
+    Text = "Al final del turno, reduce 1 capa adicional de \"Caos\" y gana [StateArg1] <PowerIconKeywords:fuerza>. Los clones de \"N\" invocados posteriormente tienen 200% más de vida y no reducen las capas de \"Caos\" ni ganan <PowerIconKeywords:fuerza> al morir"
   },
   State_59878_Name = {
     Text = "Llegada del caos"
   },
-  State_59991_Name = {
+  State_59991_Desc = {
     Text = ", al jugar esta carta, se pueden consumir hasta 5 capas <EnergyStorageKeywords:cargar>"
   },
-  State_59993_Name = {
+  State_59993_Desc = {
     Text = "Recupera 10% de la vida perdida ([DescArg1])"
   },
   State_60000_Desc = {
@@ -16165,7 +16365,7 @@ Aliados
   State_60028_Name = {
     Text = "Delirio de la jaula"
   },
-  State_60044_Name = {
+  State_60044_Desc = {
     Text = "Consume después de [Layer] usos"
   },
   State_60083_Desc = {
@@ -16221,7 +16421,7 @@ Aliados
     Text = "Todo el daño infligido se reduce en [DescArg1] %"
   },
   State_60106_Desc = {
-    Text = "Al comienzo del turno, uno de tus cartas aleatorias cambia su coste de aritmética a 3 y se recupera al final del turno"
+    Text = "Al inicio del turno, el Coste de Aritmética de una carta aleatoria de la mano cambia a 3 y se restablece al final del turno."
   },
   State_60106_Name = {
     Text = "Delirio de la jaula"
@@ -16325,7 +16525,7 @@ Aliados
   State_60265_Name = {
     Text = "<BleedingColour: Hemólisis>"
   },
-  State_60279_Name = {
+  State_60279_Desc = {
     Text = "Esta carta será consumida al final del Turno"
   },
   State_60284_Desc = {
@@ -16362,11 +16562,11 @@ Aliados
     Text = "Después de lanzar una explosión de aliemus en esta ronda, se recupera el 5 % de la vida perdida ([DescArg1])"
   },
   State_60315_Name = {Text = "Réquiem"},
-  State_60336_Name = {
+  State_60336_Desc = {
     Text = "Después de jugar, obtén 1 punto de aritmética y roba 1 carta, pero esta carta será consumida"
   },
-  State_60339_Name = {
-    Text = "Jugar esta carta otorga 1 Aritmética y roba 1 Carta, pero esta Carta será Agotada"
+  State_60339_Desc = {
+    Text = "Después de Jugar este turno, obtén 1 de Aritmética y Roba 1 Carta, pero esta Carta será consumida"
   },
   State_60367_Desc = {
     Text = "Al comienzo del turno del jugador, una de sus cartas en la mano tendrá el costo de aritmética cambiado a 3 en este turno. Después de la muerte, este efecto termina y reduce el costo de todas las cartas del que mató en este turno en 1"
@@ -16519,14 +16719,14 @@ Aliados
   State_60543_Name = {
     Text = "Fuego del corazón de la luz"
   },
-  State_60554_Name = {
-    Text = "<HuihuanbKeywords:Eco musical>"
+  State_60554_Desc = {
+    Text = "<HuihuanbKeywords:Rondino>"
   },
-  State_60558_Name = {
-    Text = "<HuihuanbKeywords:Eco musical>"
+  State_60558_Desc = {
+    Text = "<HuihuanbKeywords:Rondino>"
   },
   State_60562_Desc = {
-    Text = "Al jugar, se activa 2 veces, cambia a \"Sonido de carga\""
+    Text = "Al jugarla, su efecto se activa 1 vez más y se convierte en <HuihuanaKeywords:Rondino>."
   },
   State_60562_Name = {
     Text = "<HuihuanaKeywords:Eco musical>"
@@ -16541,12 +16741,12 @@ Aliados
     Text = "Después de jugar, Hameln obtiene 3 puntos de aliemus"
   },
   State_60567_Name = {
-    Text = "<XushiAKeywords:Sonido acumulado>"
+    Text = "<XushiBKeywords:Sonido acumulado>"
   },
-  State_60568_Name = {
-    Text = "<XushiAKeywords:Sonido acumulado>"
+  State_60568_Desc = {
+    Text = "<XushiAKeywords:Melodía Cargada>"
   },
-  State_60569_Name = {
+  State_60569_Desc = {
     Text = "<XushiBKeywords:Sonido acumulado>"
   },
   State_60570_Desc = {
@@ -16555,8 +16755,8 @@ Aliados
   State_60570_Name = {
     Text = "<XushiBKeywords:Sonido acumulado>"
   },
-  State_60571_Name = {
-    Text = "<HuihuanaKeywords:Eco musical>"
+  State_60571_Desc = {
+    Text = "<HuihuanaKeywords:Rondino>"
   },
   State_60576_Desc = {
     Text = "Al comienzo del turno del jugador, una de sus cartas en la mano tendrá el costo de aritmética cambiado a 3 en este turno. Después de la muerte, este efecto termina y reduce el costo de todas las cartas del que mató en este turno en 1"
@@ -16583,7 +16783,7 @@ Aliados
     Text = "Después de terminar el turno, el portador recibe 5 de aliemus. Después de que el portador libera exaltar, la siguiente carta de comando que juegue en este turno obtiene <WeaponEffect_Num:[StateArg1]%> de tasa crítica, daño crítico, escudo y recuperación de vida"
   },
   State_60898_Desc = {
-    Text = "Al recibir Daño Activo y Daño de tentáculos, sella el Exaltar y las Tarjetas de comando del Despertado atacante durante 1 turno, elimina 1 acumulación de <ResentChainsKeywords:Cadena de Rancor>."
+    Text = "Al recibir Daño activo y Daño de tentáculos, sella las cartas de Exaltar y las Tarjetas de comando del Despertado atacante durante 1 turno y elimina 1 acumulación de <ResentChainsKeywords:Cadena de Rancor>."
   },
   State_60898_Name = {
     Text = "<ResentChainsKeywords1:Cadena de Rancor>"
@@ -16601,7 +16801,7 @@ Aliados
     Text = "Altar de la Antorcha Sagrada"
   },
   State_60953_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del Destino>: \"Exaltación de Locura\" causa [StateArg1] capas de <PVPSlowKeywords:Lento> a todos los objetivos enemigos antes de lanzar."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Antes de \"Exaltar\", causa [StateArg1] <plural value=\"[StateArg1]\" singular=\"capa\" plural=\"capas\"> de <PVPSlowKeywords:Estancamiento> a todos los enemigos."
   },
   State_60953_Name = {
     Text = "Réquiem Eterno"
@@ -16644,7 +16844,7 @@ Aliados
     Text = "Cuarta sinfonía"
   },
   State_61085_Desc = {
-    Text = "Consumo de aritmética - 2, efectivo 2 veces después de jugar, cambia a \"Música de acumulación\""
+    Text = "Coste de Aritmética –2. Al jugarla, su efecto se activa 1 vez más y se convierte en <HuihuanbKeywords:Rondino>."
   },
   State_61085_Name = {
     Text = "<HuihuanbKeywords:Eco musical>"
@@ -16739,12 +16939,12 @@ Aliados
     Text = "El daño básico infligido por el portador aumenta en <WeaponEffect_Num:[StateArg1] %>. Al comenzar la batalla, el portador obtiene 25 capas de \"Nieve\". Después de jugar una carta, el portador obtiene 2 puntos de alienación y elimina 1 capa. Una vez que \"Nieve\" se haya eliminado por completo, el portador obtiene <WeaponEffect_Num:[StateArg2]%> de probabilidad de crítico (quedan [DescArg1] capas de nieve)."
   },
   State_65362_Desc = {
-    Text = "Cada [StateArg1] daños recibidos (quedan [Layer]) congela una carta de comando al azar"
+    Text = "Tras recibir [StateArg1] <plural value=\"[StateArg1]\" singular=\"instancia\" plural=\"instancias\"> de Daño Activo (restante: [Layer]), congela aleatoriamente 1 Tarjeta de comando de la mano."
   },
   State_65362_Name = {
     Text = "Retorno de Escarcha"
   },
-  State_65463_Name = {
+  State_65463_Desc = {
     Text = "Obtén 5 puntos del sigilo negro"
   },
   State_65490_Desc = {
@@ -16780,23 +16980,23 @@ Aliados
   State_65559_Name = {
     Text = "Esquirlas Antiguas"
   },
-  State_65564_Name = {
+  State_65564_Desc = {
     Text = "\n<D05EX_Relic: Las sospechas de los miembros del equipo de investigación sobre Helot aumentan constantemente, debe tomar una decisión antes de que el enemigo se acerque y calmar al caótico equipo>"
   },
-  State_65565_Name = {
+  State_65565_Desc = {
     Text = [[
 
 <D05EX_Relic:ignorar las sospechas y seguir adelante>]]
   },
-  State_65566_Name = {
+  State_65566_Desc = {
     Text = "\n<D05EX_Relic:explicar a los miembros de la expedición>"
   },
-  State_65567_Name = {
+  State_65567_Desc = {
     Text = [[
 
 <D05EX_Relic: Restringir a Helot para proteger mejor al equipo>]]
   },
-  State_65568_Name = {
+  State_65568_Desc = {
     Text = [[
 
 <D05EX_Relic: Restringir a Helot y utilizar el poder del despertador para proteger completamente al equipo>]]
@@ -16814,7 +17014,7 @@ Aliados
     Text = "La cerradura atemporal"
   },
   State_66306_Desc = {
-    Text = "Al recibir Daño Activo y Daño de tentáculos, sella el Exaltar y las Tarjetas de comando del Despertado atacante durante 1 turno, elimina 1 acumulación de <ResentChainsKeywords:Cadena de Rancor>."
+    Text = "Al recibir Daño activo y Daño de tentáculos, sella las cartas de Exaltar y las Tarjetas de comando del Despertado atacante durante 1 turno y elimina 1 acumulación de <ResentChainsKeywords:Cadena de Rancor>."
   },
   State_66306_Name = {
     Text = "<ResentChainsKeywords1:Cadena de Rancor>"
@@ -16883,7 +17083,7 @@ Aliados
     Text = "Veredicto del albacea"
   },
   State_66410_Desc = {
-    Text = "\"Las próximas Cartas de Comando [DescArg1] jugadas por Tawil tienen efecto dos veces.\""
+    Text = "Baje [DescArg1] y la tarjeta de comando de Tawil que se jugó entra en efecto 2 veces."
   },
   State_66410_Name = {
     Text = "Convergencia Omnifex"
@@ -16965,7 +17165,7 @@ Aliados
     Text = "Disco alegre"
   },
   State_66561_Desc = {
-    Text = "Cada 3 turnos, se añade 1 nivel de <VulnerabilityIconKeywords:vulnerable> a todos los enemigos. Cuando se inflige daño a los enemigos <VulnerabilityIconKeywords:vulnerable>, perderán [DescArg1] puntos de <PowerIconKeywords:poder> temporalmente, con un máximo de 3 activaciones por turno"
+    Text = "Cada 3 turnos, se añade 1 nivel de <VulnerabilityIconKeywords:vulnerable> a todos los enemigos. Cuando se inflige daño a los enemigos <VulnerabilityIconKeywords:vulnerable>, perderán [DescArg1] puntos de <ExhaustionIconKeywords:poder> temporalmente, con un máximo de 3 activaciones por turno"
   },
   State_66561_Name = {
     Text = "Consagración de la primavera"
@@ -17001,13 +17201,13 @@ Aliados
     Text = "Lágrima de sirena"
   },
   State_66703_Desc = {
-    Text = "Equipo único: El límite de carga de la Llave de Plata aumenta en un 100%. Tamaño máximo de mano +2, no se puede apilar con otros límites de cartas de la Rueda del Destino. La regeneración de luz de llave del portador aumenta en <WeaponEffect_Num:[StateArg1]%>. Después de jugar una carta, la tasa de crítico, daño crítico, escudo, aliemus y efectos de ganancia de STR de la carta de comando del portador aumentan en <WeaponEffect_Num:[StateArg2]%>, apilándose hasta 5 capas."
+    Text = "Equipo Único: Límite de acumulación de Llave Plateada +100%. Tamaño Máximo de la Mano +2, no se puede apilar con otras Ruedas del destino con el mismo efecto. La Regeneración de Llave Plateada del portador aumenta en <WeaponEffect_Num:[StateArg1]%>. Después de que el portador juegue una carta, en este turno, la Probabilidad de Crítico, el Daño Crítico, el Blindaje, la Alienación y la FUE de las Tarjetas de comando del portador +<WeaponEffect_Num:[StateArg2]%>, apilándose hasta un máximo de 5 veces."
   },
   State_66703_WeaponDesc = {
     Text = "El límite de acumulación de energía de llave de plata aumenta en un 100%. Tamaño máximo de la mano +2, no se puede apilar con el tamaño máximo de la mano proporcionado por otras ruedas del destino. La regeneración de llave de plata del portador aumenta en <WeaponEffect_Num:[DescArg2]>. Después de que el portador juegue una carta, la probabilidad de crítico y el daño crítico de las cartas de comando del portador en este turno, así como el blindaje, la alienación y la fuerza, aumentan en <WeaponEffect_Num:[StateArg2]%>, apilándose hasta un máximo de 5 capas (actualmente [DescArg1] capas)."
   },
   State_66722_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: Al equipar y al inicio del turno, si no hay <PVPProtectiveKeywords:barrera>, obtén [StateArg1] capas de <PVPProtectiveKeywords:barrera>; de lo contrario, gana <StrengthenKeywords:mejorar>."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Al equipar y al inicio del turno, si no tienes <PVPProtectiveKeywords:Barrera>, obtén [StateArg1] capas de <PVPProtectiveKeywords:Barrera>; de lo contrario, obtén <StrengthenKeywords:Refuerzo>."
   },
   State_66722_Name = {
     Text = "Rueda Oculta"
@@ -17189,22 +17389,22 @@ Aliados
     Text = "Enfrenta miles de Orígenes"
   },
   State_67418_Desc = {
-    Text = "Juega esto y descarta todas las demás cartas excepto este despertador, ganando 5 cartas aleatorias que no son despertadores; esto solo tiene efecto una vez por batalla."
+    Text = "Upon use, discard all cards in hand that do not belong to this Awakener. Gain 5 random non-Awakener cards. Takes effect once per battle."
   },
   State_67418_Name = {
     Text = "<WhiteQuality: principio de placer avanzado>"
   },
   State_67419_Desc = {
-    Text = "Después de jugar, obtén 3 copias base con <RetainIconKeywords:retain> y <DepleteIconKeywords:exhaust> y reduce su coste de Aritmética en 1, teniendo efecto solo una vez por batalla."
+    Text = "Al usar, obtén 3 Copias Base con <RetainIconKeywords:Retener> y <DepleteIconKeywords:Consumir> adjuntos, con –1 de coste de Aritmética. Tiene efecto una vez por batalla."
   },
   State_67419_Name = {
     Text = "<WhiteQuality: principio de cría avanzada>"
   },
   State_67420_Desc = {
-    Text = "Después de jugar, roba 4 cartas y reduce su coste de Aritmética por el coste real de la carta de Plegaria, teniendo efecto solo una vez por batalla."
+    Text = "El costo de poder de la carta de marca aumenta +1. Al jugar, roba 5 cartas y reduce su costo de poder al mismo nivel que el de la carta de marca, las marcas en esta batalla se desactivan"
   },
   State_67420_Name = {
-    Text = "<WhiteQuality:Adv. Lex Nous>"
+    Text = "<WhiteQuality:Principio del Conocimiento Avanzado>"
   },
   State_67598_Desc = {
     Text = "Tras liberar la exhalación de aliemus, coloca una carta aleatoria correspondiente al despertador en tu mano, esa carta obtiene <DepleteIconKeywords:agotamiento> y <NothingnessIconKeywords:ilusión>. Al final del combate, recupera [DescArg1] puntos de vida"
@@ -17309,7 +17509,7 @@ Aliados
     Text = "Bendito: Pájaro ritual de presagio"
   },
   State_67622_Desc = {
-    Text = "Al agotar el último punto de aritmética, obtienes 2 aritméticas. Se puede activar un máximo de 2 veces por turno"
+    Text = "When the last 1 Arithmetica is depleted, gain 2 Arithmetica. Triggers up to twice per turn."
   },
   State_67622_Name = {
     Text = "Motor diferencial"
@@ -17436,7 +17636,7 @@ Aliados
   State_67653_Name = {
     Text = "Sangre abandonada"
   },
-  State_67654_Name = {
+  State_67654_Desc = {
     Text = "Activar [DescArg1] veces adicionales"
   },
   State_67656_Desc = {
@@ -17560,7 +17760,7 @@ Aliados
   State_67704_Name = {
     Text = "Velo de la Deidad sin Nombre"
   },
-  State_67796_Name = {
+  State_67796_Desc = {
     Text = "<TongxiaoKeywords:Conocimiento de todos los principios>：Después de jugar, restaurar y obtener <Energy:[StateArg1]> puntos de aliemus"
   },
   State_67841_WeaponDesc = {
@@ -17594,7 +17794,7 @@ Aliados
     Text = "Flujo Eerie"
   },
   State_68622_Desc = {
-    Text = "El efecto de <PowerIconKeywords:fuerza> aplicado a los Despertados se reduce en un 75%. Cada vez que pierdes vida, obtienes [DescArg1] puntos de escudo y 1 capa de fortificación temporal."
+    Text = "El efecto de fuerza aplicado a los Despertados se reduce en un 75%. Cada vez que pierdes vida, obtienes [DescArg1] puntos de escudo y 1 capa de fortificación temporal."
   },
   State_68622_Name = {
     Text = "Flujo de la Fe Perversa"
@@ -17723,15 +17923,15 @@ Aliados
   },
   State_70322_Name = {Text = "Fin"},
   State_70330_Desc = {
-    Text = "Obtén 1 turno del estado \"Elación\": la Amplificación de Daño del equipo aumenta en [Arg2] %."
+    Text = "Obtén 1 turno del estado \"Elación\": la Amplificación de Daño del equipo aumenta en [StateArg2] %."
   },
   State_70330_Name = {Text = "Elación"},
   State_70346_Desc = {
-    Text = "Aplica [StateArg1] turnos de <WeaknessIconKeywords:debilidad> a todos los enemigos y haz que reduzcan [Exhaustion:StateArg3] puntos de <PowerIconKeywords:fuerza> en este turno."
+    Text = "Aplica [StateArg1] turnos de <WeaknessIconKeywords:debilidad> a todos los enemigos y haz que reduzcan [Exhaustion:StateArg3] puntos de <ExhaustionIconKeywords:fuerza> en este turno."
   },
   State_70346_Name = {Text = "Maldición"},
   State_70347_Desc = {
-    Text = "Hacer que todos los enemigos reduzcan [Exhaustion:StateArg3] puntos de <PowerIconKeywords:fuerza> en este turno."
+    Text = "Hacer que todos los enemigos reduzcan [Exhaustion:StateArg3] puntos de <ExhaustionIconKeywords:fuerza> en este turno."
   },
   State_70347_Name = {Text = "Maldición"},
   State_70374_Desc = {
@@ -17811,7 +18011,7 @@ Aliados
     Text = "\"Golpe\"causa un envenenamiento equivalente al 10%/20% del daño infligido, con un máximo de 320/640 puntos por turno."
   },
   State_70620_Desc = {
-    Text = "Cuando recibes un ataque del enemigo, este sufre 1 vez de daño fijo equivalente al 25%/50% de tu vida máxima, este daño tiene un bono de contraataque del 100%/200%, pudiendo activarse un máximo de 1 vez por enemigo por turno."
+    Text = "Cuando recibes un ataque del enemigo, este sufre 1 vez de <FixedDamage:daño fijo> equivalente al 25%/50% de tu vida máxima, este daño tiene un bono de contraataque del 100%/200%, pudiendo activarse un máximo de 1 vez por enemigo por turno."
   },
   State_70620_Name = {
     Text = "Cuchillo Ritual Perdido"
@@ -17865,7 +18065,7 @@ Aliados
     Text = "El daño base de todos los Despertados aumenta un 30%."
   },
   State_70648_Desc = {
-    Text = "Al comenzar la batalla, aplica 640 capas de <IntoxicationIconKeywords:veneno> a todos los enemigos. En la batalla contra el jefe, el efecto se duplica."
+    Text = "Al comenzar la batalla, aplica 640 capas de veneno a todos los enemigos. En la batalla contra el jefe, el efecto se duplica."
   },
   State_70656_Desc = {
     Text = "\"Golpe\"causa un daño adicional equivalente a 1,5 veces el 60% del ataque del Despertar, con un máximo de 3 activaciones por turno."
@@ -17994,7 +18194,7 @@ Aliados
     Text = "Al inicio de cada turno, Caecus obtiene 15 puntos de aliemus. Cuando Caecus obtiene un escudo, recupera vida equivalente al 50% del valor del escudo."
   },
   State_71154_Desc = {
-    Text = "Al comienzo del turno, Eigis obtiene 15 puntos de locura. Cuando Eigis inflige daño a un enemigo con <VulnerabilityIconKeywords:vulnerable>, también le roba 10 puntos de poder temporal, activándose como máximo 5 veces por turno."
+    Text = "Al comienzo del turno, Eigis obtiene 15 puntos de locura. Cuando Eigis inflige daño a un enemigo con vulnerable, también le roba 10 puntos de poder temporal, activándose como máximo 5 veces por turno."
   },
   State_71155_Desc = {
     Text = "Al comienzo del turno, Leigh obtiene 15 puntos de aliemus. Cada vez que pierde vida, obtiene 8 puntos de fuerza, acumulable hasta 10 veces por batalla. Al alcanzar las 10 acumulaciones, el costo de aritmética de \"Dolor y placer\" se reduce a 1 y el número de veces de daño aumenta en 1."
@@ -18024,7 +18224,7 @@ Aliados
     Text = "Al comienzo del turno, Goliat obtiene 15 puntos de aliemus. Si Goliat causa daño 3 veces en un mismo turno, el daño que inflige en esta batalla recibirá un bono adicional de fuerza equivalente a 1 vez, con un enfriamiento de 3 turnos."
   },
   State_71163_Desc = {
-    Text = "Al comienzo del turno, Helot-catena obtiene 15 puntos de locura. El daño activo de Helot-catena aplica un 20% de <BleedingIconKeywords:sangrado>, y al matar a un enemigo, inflige <BleedingIconKeywords:sangrado> equivalente al daño sobrante a los otros enemigos."
+    Text = "Al comienzo del turno, Helot-catena obtiene 15 puntos de locura. El daño activo de Helot-catena aplica un 20% de sangrado, y al matar a un enemigo, inflige sangrado equivalente al daño sobrante a los otros enemigos."
   },
   State_71164_Desc = {
     Text = "Al comenzar el turno, Aurita obtiene 15 puntos de locura. Aumenta en 1 el daño de \"División de glándulas\", y tras jugar una \"DEF\" de Aurita, se añade 1 carta de \"División de glándulas\" a la mano."
@@ -18060,7 +18260,7 @@ Aliados
     Text = "Al comienzo del turno, Liz obtiene 15 puntos de locura. \"Danza de la destrucción\" permite que las cartas descartadas tengan 1 efecto adicional, con un enfriamiento de 3 turnos."
   },
   State_71178_Desc = {
-    Text = "Al comenzar el turno, Ramona obtiene 15 puntos de locura. Cada tercera carta de comando que Ramona juega tendrá un efecto adicional una vez."
+    Text = "Al inicio del turno, Ramona obtiene 15 de Alienación. Cada 3.ª Tarjeta de comando jugada por Ramona otorga un efecto adicional 1 vez."
   },
   State_71179_Desc = {
     Text = "Al comienzo del turno, Uvhash obtiene 15 puntos de aliemus. El costo de locura de Uvhash se reduce en 10 puntos y se reduce en 5 puntos adicionales cada vez que libera una exaltación, pudiendo liberar 2 exaltaciones por turno."
@@ -18075,7 +18275,7 @@ Aliados
     Text = "Al inicio del turno, Hameln obtiene 15 puntos de aliemus. El costo de aritmética de \"Obertura del Alma\" se reduce en 1 y el número básico de daño aumenta en 1."
   },
   State_71183_Desc = {
-    Text = "Al comenzar el turno, Thais obtiene 15 puntos de locura. Después de que Thais juegue 2 cartas de comando en un mismo turno, obtiene 1 carta <DerivativeCardKeywords_10:Hijo Sagrado> y 72 puntos de <PowerIconKeywords:fuerza> temporal, con un tiempo de enfriamiento de 3 turnos."
+    Text = "Al comenzar el turno, Thais obtiene 15 puntos de locura. Después de que Thais juegue 2 cartas de comando en un mismo turno, obtiene 1 carta Hijo Sagrado y 72 puntos de fuerza temporal, con un tiempo de enfriamiento de 3 turnos."
   },
   State_71187_Desc = {
     Text = "Al comienzo del turno, Celeste obtiene 15 puntos de locura. Antes de que termine el turno, por cada carta de comando de Celeste en la mano, 1 tentáculo ataca al enemigo y se recuperan 8 puntos de vida."
@@ -18093,7 +18293,7 @@ Aliados
     Text = "Al inicio del turno, Ryker obtiene 15 puntos de locura y 3% de tasa crítica. La primera tirada de dados de cada turno siempre muestra un 6."
   },
   State_71192_Desc = {
-    Text = "Al comenzar el turno, Ronda Ramona obtiene 15 puntos de locura. La primera vez que se activa <TimeBeacon:recorrido> en cada turno, obtiene 500 puntos de energía de llave de plata y 1 capa de <TimeBeacon2:negentropía>."
+    Text = "Al comenzar el turno, Ronda Ramona obtiene 15 puntos de locura. La primera vez que se activa recorrido en cada turno, obtiene 500 puntos de energía de llave de plata y 1 capa de negentropía."
   },
   State_71193_Desc = {
     Text = "Al comienzo del turno, Tulu obtiene 15 de locura. El costo de locura de Tulu se reduce en 10 puntos y, al liberar una explosión de locura, se generan inmediatamente 2 tentáculos temporales."
@@ -18120,7 +18320,7 @@ Aliados
     Text = "Al comienzo del turno, Erika obtiene 15 puntos de locura. Cuando Erika juega 3 cartas de comando en un mismo turno, obtiene 1 carta \"Inspiración\" y el bono de poder y alerta aplicado a \"Explosión electromagnética\" en esta batalla aumenta en 1."
   },
   State_71277_Desc = {
-    Text = "Al comienzo del turno, Casiah obtiene 15 puntos de locura. Cada vez que roba una carta, Casiah obtiene 1 punto adicional de locura. Cuando Casiah libera su exaltación, todos los enemigos pierden 32 puntos de fuerza."
+    Text = "Al inicio del turno, Casiah obtiene 15 de Alienación. Robar 1 carta otorga a Casiah 1 punto de Alienación. Cuando Casiah libera Exaltar, todos los enemigos pierden 32 de STR."
   },
   State_71278_Desc = {
     Text = "Al inicio del turno, Bígaro obtiene 15 puntos de aliemus. Cada vez que otro Despertado libere una exaltación, Bígaro obtiene 5 puntos de aliemus y el costo de aritmética de \"Reconstrucción Espiritual\" en su mano se reduce en 1."
@@ -18129,17 +18329,20 @@ Aliados
     Text = "La Amplificación de Daño del equipo aumenta en [StateArg1]%, con una duración de [Layer] <plural value=\"[Layer]\" singular=\"turno\" plural=\"turnos\">."
   },
   State_71279_Name = {Text = "Elación"},
-  State_71503_Name = {
+  State_71503_Desc = {
     Text = "\"Forma Final\": roba 3 cartas adicionales, obtén 3 puntos de aritmética, activa el <IntoxicationIconKeywords:veneno> del [DescArg1]% en todos los enemigos, aumenta en 50 el límite máximo de locura de \"Fusión·Muñeca\", máximo 3 veces"
   },
   State_71581_Name = {
     Text = "Afinidad Espiritual"
   },
   State_71589_Name = {
-    Text = "Activa 1 tentáculo para atacar al enemigo y restaura 8."
+    Text = "Ordena a 1 Tentáculo atacar y recupera 8 PV."
+  },
+  State_71605_Desc = {
+    Text = "Obtén [StateArg1] puntos de escudo"
   },
   State_71605_Name = {
-    Text = "Obtén [StateArg1] puntos de escudo"
+    Text = "<OrangeQuality:Imagen Dimensional · Shan>"
   },
   State_71650_Desc = {
     Text = "Tras morir, revive y convoca una cantidad variable de clones, pero al revivir no obtiene ninguna fortificación ni inmunidad. Puede activarse [Layer] veces."
@@ -18256,19 +18459,19 @@ Aliados
   State_72137_Name = {
     Text = "Potencia de cálculo llena"
   },
-  State_72206_Name = {
+  State_72206_Desc = {
     Text = "Progreso de investigación \"[DescArg1]/15\""
   },
-  State_72208_Name = {
+  State_72208_Desc = {
     Text = "Progreso de investigación \"[DescArg1]/2\""
   },
-  State_72212_Name = {
+  State_72212_Desc = {
     Text = "Progreso de investigación \"[DescArg1]/10\""
   },
-  State_72213_Name = {
+  State_72213_Desc = {
     Text = "Progreso de investigación \"[DescArg1]/30\""
   },
-  State_72220_Name = {
+  State_72220_Desc = {
     Text = "Progreso de investigación \"[DescArg1]/5\""
   },
   State_73518_Desc = {
@@ -18331,29 +18534,30 @@ Aliados
     Text = "Después de que el portador use exaltar, sus escudos y curas en este turno se duplican"
   },
   State_74012_Desc = {
-    Text = "Causa <RealDamage:daño fijo> equivalente al [StateArg1]% de la salud máxima de todos los enemigos (como mínimo [DescArg1]). Tras usar esta habilidad, la habilidad especial de \"Fusión · Dor\" cambia a \"Fin\"."
+    Text = "Causa <FixedDamage:daño fijo> equivalente al [StateArg1]% de la salud máxima de todos los enemigos (como mínimo [DescArg1]). Tras usar esta habilidad, la habilidad especial de \"Fusión · Dor\" cambia a \"Fin\"."
   },
   State_74012_Name = {
     Text = "El fin de la ilusión"
   },
   State_74013_Desc = {
-    Text = "Causa <RealDamage:daño fijo> equivalente al [StateArg1]% de la salud máxima de todos los enemigos, sin que este daño sea menor al 500% de tu propia salud máxima. Tras usar esta habilidad, la habilidad específica \"Fusión · Dor\" cambia a \"Fin\"."
+    Text = "Causa <FixedDamage:daño fijo> equivalente al [StateArg1]% de la salud máxima de todos los enemigos, sin que este daño sea menor al 500% de tu propia salud máxima. Tras usar esta habilidad, la habilidad específica \"Fusión · Dor\" cambia a \"Fin\"."
   },
   State_74013_Name = {
     Text = "El fin de la ilusión"
   },
   State_74014_Desc = {
-    Text = "Causa <RealDamage:daño fijo> equivalente al [StateArg1]% de la salud máxima de todos los enemigos (este daño no será menor al 500% de tu propia salud máxima), recupera el 30% de la vida perdida, y tras su uso, la habilidad especial de \"Fusión · Dor\" cambia a \"Fin\"."
+    Text = "Causa <FixedDamage:daño fijo> equivalente al [StateArg1]% de la salud máxima de todos los enemigos (este daño no será menor al 500% de tu propia salud máxima), recupera el 30% de la vida perdida, y tras su uso, la habilidad especial de \"Fusión · Dor\" cambia a \"Fin\"."
   },
   State_74014_Name = {
     Text = "El fin de la ilusión"
   },
   State_74015_Desc = {
-    Text = "Causa <RealDamage:daño fijo> equivalente al [StateArg1]% de la vida máxima de todos los enemigos (mínimo [DescArg1]), recupera <Heal:[Heal:DescArg2]> puntos de vida y, tras usar esta habilidad, la habilidad especial de \"Fusión · Dor\" cambia a \"Fin\"."
+    Text = "Causa <FixedDamage:daño fijo> equivalente al [StateArg1]% de la vida máxima de todos los enemigos (mínimo [DescArg1]), recupera <Heal:[Heal:DescArg2]> puntos de vida y, tras usar esta habilidad, la habilidad especial de \"Fusión · Dor\" cambia a \"Fin\"."
   },
   State_74015_Name = {
     Text = "El fin de la ilusión"
   },
+  State_74016_Name = {Text = "(Obsoleto)"},
   State_74019_Desc = {
     Text = "Todos los Despertados aumentan el envenenamiento, el contraataque y el daño base causados en [Layer]％."
   },
@@ -18366,11 +18570,11 @@ Aliados
   State_74142_Name = {
     Text = "Afinidad Espiritual"
   },
-  State_74219_Name = {
+  State_74219_Desc = {
     Text = "Después de jugar, devuélvela a la mano"
   },
   State_74273_Desc = {
-    Text = "Cuando Helot-catena causa daño activo, aplica [StateArg1]% de sangrado que dura [Layer] turnos."
+    Text = "Cuando Helot: Catena inflige Daño Activo, aplica un [StateArg1]% de Sangrar durante [Layer] <plural value=\"[Layer]\" singular=\"turno\" plural=\"turnos\">."
   },
   State_74273_Name = {
     Text = "Grilletes sanguíneos"
@@ -18393,25 +18597,25 @@ Aliados
   State_74791_Name = {
     Text = "Energía de la clave equilibrada"
   },
-  State_74809_Name = {
+  State_74809_Desc = {
     Text = "\"Forma Final\": roba 3 cartas adicionales, obtén 3 puntos de aritmética, activa el <IntoxicationIconKeywords:veneno> del [DescArg1]% en todos los enemigos, aumenta en 50 el límite máximo de locura de \"Fusión·Muñeca\", máximo 3 veces"
   },
-  State_74826_Name = {
-    Text = "Inflige aleatoriamente [DescArg1] <FixedDamage:DMG Puro> [DescArg2] <plural value=\"[DescArg2]\" singular=\"vez\" plural=\"veces\"> (se beneficia de 1× <PowerIconKeywords:STR>)"
+  State_74826_Desc = {
+    Text = "Inflige aleatoriamente [DescArg1] <FixedDamage:DMG Puro> [DescArg2] <plural value=\"[DescArg2]\" singular=\"vez\" plural=\"veces\"> (se beneficia de 1× STR)"
   },
-  State_74827_Name = {
+  State_74827_Desc = {
     Text = "Este turno, la tasa crítica y el daño crítico de todos los Despertados aumentan un [DescArg1]%"
   },
-  State_74828_Name = {
+  State_74828_Desc = {
     Text = "Inflige [DescArg1] puntos de daño de veneno a todos los enemigos"
   },
-  State_74829_Name = {
+  State_74829_Desc = {
     Text = "Inflige <FixedDamage:DMG Puro> a todos los enemigos igual al [DescArg1]% de su PV faltante"
   },
-  State_74830_Name = {
+  State_74830_Desc = {
     Text = "Obtén [DescArg1] puntos de fuerza"
   },
-  State_74831_Name = {
+  State_74831_Desc = {
     Text = "Todos los Despertados obtienen [DescArg1] puntos de locura"
   },
   State_74847_Desc = {
@@ -18420,38 +18624,38 @@ Aliados
   State_74847_WeaponDesc = {
     Text = "El daño base de la primera carta de comando utilizada por el portador en cada turno aumenta en <WeaponEffect_Num:[StateArg1]%>. Si el portador entra en el espacio dimensional, obtiene <WeaponEffect_Num:[StateArg2]> puntos de locura."
   },
-  State_74879_Name = {
+  State_74879_Desc = {
     Text = "Obtén [DescArg1] puntos de aritmética"
   },
-  State_74881_Name = {
+  State_74881_Desc = {
     Text = "Elige un Despertado para que obtenga [DescArg1] puntos de locura"
   },
-  State_74882_Name = {
+  State_74882_Desc = {
     Text = "Obtén [DescArg1] puntos de Maestría en dominios"
   },
-  State_74883_Name = {
+  State_74883_Desc = {
     Text = "La próxima [DescArg1] carta jugada obtendrá [DescArg2] puntos adicionales de energía clave"
   },
-  State_74884_Name = {
+  State_74884_Desc = {
     Text = "El veneno, contraataque y sangrado causados en este turno aumentan en [DescArg1]%"
   },
-  State_74885_Name = {
+  State_74885_Desc = {
     Text = "Todos los Despertados obtienen [DescArg1] puntos de locura"
   },
-  State_74887_Name = {
+  State_74887_Desc = {
     Text = "Obtén [DescArg1] puntos de escudo"
   },
-  State_74888_Name = {
+  State_74888_Desc = {
     Text = "Obtén [DescArg1] puntos de resistencia a la muerte"
   },
-  State_74889_Name = {
+  State_74889_Desc = {
     Text = "Obtén [DescArg1] capas de contraataque"
   },
-  State_74890_Name = {
+  State_74890_Desc = {
     Text = "Roba [DescArg1] puntos de fuerza temporal a todos los enemigos"
   },
-  State_74891_Name = {
-    Text = "Inflige aleatoriamente [DescArg1] <FixedDamage:DMG Puro> [DescArg2] <plural value=\"[DescArg2]\" singular=\"vez\" plural=\"veces\"> (se beneficia de 1× <PowerIconKeywords:STR>)"
+  State_74891_Desc = {
+    Text = "Inflige aleatoriamente [DescArg1] <FixedDamage:DMG Puro> [DescArg2] <plural value=\"[DescArg2]\" singular=\"vez\" plural=\"veces\"> (se beneficia de 1× STR)"
   },
   State_74910_Desc = {
     Text = "Equipo Único: Si el Portador es la Despertada \"Ramona\", la Tasa de sincronización obtenida al completar la etapa +<WeaponEffect_Num:[StateArg1]%>."
@@ -18472,7 +18676,7 @@ Aliados
     Text = "Sombrero de Bruja de Ala Ancha"
   },
   State_74948_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Después de \"Exaltar\", hace que el enemigo con más exaltación pierda [StateArg1] puntos de exaltación y gane <PVPEmptinessKeywords:Void>."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Después de \"Exaltar\", haz que el enemigo con más Aliemus pierda [StateArg1] Aliemus y obtenga <PVPEmptinessKeywords:Vacío>."
   },
   State_74948_Name = {
     Text = "Péndulo Hipnótico"
@@ -18562,7 +18766,7 @@ Aliados
     Text = "Campo de visión en exploración +1, al abrir completamente el campo de visión del mapa obtén <WeaponEffect_Num:[StateArg1]> puntos de marca negra. Al comenzar la Líder Batalla, aplica <WeaknessIconKeywords:debilidad> y <VulnerabilityIconKeywords:vulnerable> a todos los enemigos por 1 turno. En el capítulo de las Estrellas, el efecto cambia a \"aumentar en un 100 % la probabilidad de que aparezca una creación de imagen dimensional del portador\"."
   },
   State_76290_Desc = {
-    Text = "Equipo Único: Tras finalizar una batalla normal, puedes optar por liberar una inscripción, aumentando el límite de PV en <WeaponEffect_Num:[StateArg1]%. Este efecto puede activarse un máximo de 2 veces. En el capítulo de las Estrellas, el efecto cambia a \"aumentar un 100 % la probabilidad de que aparezca una creación de imagen dimensional del portador\"."
+    Text = "Equipo Único: Tras finalizar una batalla normal, puedes optar por liberar una inscripción, aumentando el límite de PV en <WeaponEffect_Num:[StateArg1]%>. Este efecto puede activarse un máximo de 2 veces. En el capítulo de las Estrellas, el efecto cambia a \"aumentar un 100 % la probabilidad de que aparezca una creación de imagen dimensional del portador\"."
   },
   State_76290_WeaponDesc = {
     Text = "Después de finalizar una batalla normal, puedes elegir liberar la inscripción, aumentando el límite de vida en <WeaponEffect_Num:[DescArg1]>. Este efecto puede activarse un máximo de 2 veces. En el capítulo de las Estrellas, el efecto cambia a \"aumentar un 100 % la probabilidad de que aparezca una creación de imagen dimensional del portador\"."
@@ -18624,7 +18828,7 @@ Aliados
   State_76435_Name = {
     Text = "Lente prisma"
   },
-  State_76528_Name = {
+  State_76528_Desc = {
     Text = "Esta carta se considera \"golpear\"."
   },
   State_76529_Desc = {
@@ -18696,7 +18900,7 @@ Aliados
     Text = "Después de usar el Despertar de la llave plateada, consume [Arg1] puntos de energía-s de llave de plata adicional, haciendo que el coste de aritmética de las cartas de despertar obtenidas sea 0. Al jugarlas, otorga a su Despertado correspondiente [Arg2] puntos de alienación adicionales."
   },
   State_78703_Desc = {
-    Text = "Al comenzar la batalla, aplica [Arg1] capas de <IntoxicationIconKeywords:veneno> a todos los enemigos. Antes del inicio del turno, elimina [Arg2]% del veneno de los enemigos y aplica [Arg3]% de la cantidad eliminada como <BleedingIconKeywords:sangrado>."
+    Text = "Al comenzar la batalla, aplica [Arg1] capas de veneno a todos los enemigos. Antes del inicio del turno, elimina [Arg2]% del veneno de los enemigos y aplica [Arg3]% de la cantidad eliminada como sangrado."
   },
   State_78710_Desc = {
     Text = "Cada vez que se juega una carta de comando, el Despertado correspondiente aumenta el daño final causado en [Arg1]% durante ese turno, pero pierde [Arg2] puntos de locura, activándose hasta [Arg3] veces por turno."
@@ -18732,13 +18936,13 @@ Aliados
     Text = "Equipo Único: El daño básico causado por la explosión de locura del portador aumenta en <WeaponEffect_Num:[StateArg1]%>, y la regeneración de llave plateada aumenta en <WeaponEffect_Num:[StateArg2]%>. Después de entrar en el Turno Ultra, todos los Despertados obtienen <WeaponEffect_Num:[StateArg4]> puntos de alienación. Después de liberar\"Aniquilación\", el portador obtiene <WeaponEffect_Num:[StateArg3]> puntos de alienación."
   },
   State_80161_WeaponDesc = {
-    Text = "El daño básico causado por la explosión de locura del portador aumenta en <WeaponEffect_Num:[StateArg1]%, la regeneración de llave plateada aumenta en <WeaponEffect_Num:[DescArg1]>. Al entrar en el turno ultra, todos los despertados obtienen <WeaponEffect_Num:[StateArg4]> puntos de locura. Después de liberar\"Aniquilación\", el portador obtiene <WeaponEffect_Num:[StateArg3]> puntos de locura."
+    Text = "El daño básico causado por la explosión de locura del portador aumenta en <WeaponEffect_Num:[StateArg1]%>, la regeneración de llave plateada aumenta en <WeaponEffect_Num:[DescArg1]>. Al entrar en el turno ultra, todos los despertados obtienen <WeaponEffect_Num:[StateArg4]> puntos de locura. Después de liberar\"Aniquilación\", el portador obtiene <WeaponEffect_Num:[StateArg3]> puntos de locura."
   },
   State_80174_Desc = {
     Text = "Único del equipo: La recarga de llave de plata del portador aumenta <WeaponEffect_Num:[StateArg1]%>. Después de comenzar la primera batalla, aplica 1 capa de debilidad y vulnerabilidad a todos los enemigos."
   },
   State_80174_WeaponDesc = {
-    Text = "El portador aumenta su carga de llave de plata en <WeaponEffect_Num:[DescArg1]>. Al comenzar la primera batalla, aplica 1 capa de <WeaknessIconKeywords:debilidad> y <VulnerabilityIconKeywords:vulnerabilidad> a todos los enemigos."
+    Text = "El portador aumenta su carga de llave de plata en <WeaponEffect_Num:[DescArg1]>. Al comenzar la primera batalla, aplica 1 capa de debilidad y vulnerabilidad a todos los enemigos."
   },
   State_80207_Desc = {
     Text = "Si esta carta activa \"Lanzadera Dimensional\" después de ser jugada, activa el efecto subsiguiente. Coste de Aritmética –1 cuando se retira del Espacio Hiperspacial."
@@ -18806,7 +19010,7 @@ Aliados
     Text = "Empatía de Colmena: Legado"
   },
   State_80778_Desc = {
-    Text = "Al morir, los demás aliados obtienen 1 carga de \"Locura Temporal\"."
+    Text = "Al morir, los demás aliados obtienen 1 carga de \"<MadnessIconKeywords:Locura> Temporal\"."
   },
   State_80778_Name = {
     Text = "Hive Empatía: Fusión"
@@ -18818,7 +19022,7 @@ Aliados
     Text = "Tasa de golpe crítico reducida"
   },
   State_80783_Desc = {
-    Text = "En el fin de turno, gana 1 acumulación de \"Locura\"."
+    Text = "En el fin de turno, gana 1 acumulación de \"<MadnessIconKeywords:Locura>\"."
   },
   State_80783_Name = {
     Text = "Vínculo de Sangre"
@@ -18830,13 +19034,13 @@ Aliados
     Text = "Empatía del Enjambre: Fisión"
   },
   State_80785_Desc = {
-    Text = "La Fuerza reducida solo tiene un 50% de efecto sobre este enemigo. Cada vez que liberas un Exaltar, obtén 1 carga de \"Locura Temporal\"."
+    Text = "La Fuerza reducida solo tiene un 50% de efecto sobre este enemigo. Cada vez que liberas un Exaltar, obtén 1 carga de \"<MadnessIconKeywords:Locura> Temporal\"."
   },
   State_80785_Name = {
     Text = "Empatía de Colmena: Dimensión"
   },
   State_80788_Desc = {
-    Text = "La Fuerza reducida solo tiene un 25% de efecto sobre este enemigo. Cada vez que liberas un Exaltar, obtén 1 carga de \"Locura Temporal\"."
+    Text = "La Fuerza reducida solo tiene un 25% de efecto sobre este enemigo. Cada vez que liberas un Exaltar, obtén 1 carga de \"<MadnessIconKeywords:Locura> Temporal\"."
   },
   State_80788_Name = {
     Text = "Empatía de Colmena: Dimensión"
@@ -18848,22 +19052,16 @@ Aliados
     Text = "Inactividad"
   },
   State_80790_Desc = {
-    Text = "Después de la transformación, cada capa de poder etéreo cósmico se perfeccionará..."
+    Text = "Después de la metamorfosis, cada Acumulación de Energía Cósmica la hará perfecta..."
   },
   State_80790_Name = {
     Text = "Energía Cósmica"
   },
   State_80792_Desc = {
-    Text = "Cada vez que liberas un Exaltar, obtén 1 carga de \"Locura Temporal\"."
+    Text = "Cada vez que liberas un Exaltar, obtén 1 carga de \"<MadnessIconKeywords:Locura> Temporal\"."
   },
   State_80792_Name = {
     Text = "Empatía de Colmena: Dimensión"
-  },
-  State_80794_Desc = {
-    Text = "La carta no se puede jugar y permanecerá en la mano al final del turno."
-  },
-  State_80794_Name = {
-    Text = "<Boundkeywords:Atadura>"
   },
   State_80807_Desc = {
     Text = "Al inicio del quinto turno o al estar a punto de morir, elimina a todos los demás enemigos y cambia la intención a \"Momento de Transformación\"."
@@ -18884,7 +19082,7 @@ Aliados
     Text = "Ceniza ancestral"
   },
   State_80827_Desc = {
-    Text = "Cada vez que acumules 15 cartas jugadas, reemplaza la intención actual con «Golpe Traumático» (quedan [Layer] cartas)."
+    Text = "Por cada 15 cartas jugadas, reemplaza la intención actual por \"Golpe traumático\" (quedan actualmente [Layer] <plural value=\"[Layer]\" singular=\"carta\" plural=\"cartas\">.)."
   },
   State_80827_Name = {
     Text = "Castigo iracundo"
@@ -19109,7 +19307,7 @@ Aliados
   State_84140_Name = {
     Text = "Océano clamoroso"
   },
-  State_84184_Name = {
+  State_84184_Desc = {
     Text = "Esta habilidad recibe un bono adicional de [Layer]% en fuerza"
   },
   State_84255_Desc = {
@@ -19170,7 +19368,7 @@ Aliados
     Text = "Hundimiento Distante"
   },
   State_84400_Desc = {
-    Text = "Al inicio del próximo turno, convierte cada capa de <PVPProtectiveKeywords:barrera> en 1 capa <ReinforcePVEKeywords:reforzado>."
+    Text = "Al inicio del próximo turno, convierte cada capa de barrera en 1 capa <ReinforcePVEKeywords:reforzado>."
   },
   State_84400_Name = {
     Text = "\"Navegación\""
@@ -19194,13 +19392,13 @@ Aliados
     Text = "\"Corazón Inquebrantable\""
   },
   State_89447_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>:Tamaño Máximo de la Mano + [StateArg2].\"Exaltar\"tras obtener [StateArg1] Aritmética ."
+    Text = "<PVPWeaponKeywords:Rueda del destino>:Tamaño Máximo de la Mano + [StateArg3]. Tras «Estallido de Locura», el coste de cálculo de las «Habilidades» cuyo coste de cálculo básico es [StateArg1] se reduce en [StateArg2]."
   },
   State_89447_Name = {
     Text = "Libertad Insoportable"
   },
   State_89448_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del Destino>: Después de que otro aliado use \"Golpe\", si no tienes <EnergyStorageKeywords:cargar>, obtén 1 capa <EnergyStorageKeywords:cargar>, de lo contrario obtén [StateArg1] locura."
+    Text = "<PVPWeaponKeywords:Rueda del Destino>: Al final del turno, el aliado con menos Vida y Escudo obtiene [StateArg1] <PVPDerivativeCardKeywords_16:\"Pluma negra\">."
   },
   State_89448_Name = {
     Text = "Pluma Solitaria"
@@ -19239,7 +19437,7 @@ Aliados
     Text = "\"Teatro en llamas\""
   },
   State_89572_Desc = {
-    Text = "Al inicio del turno, aplica <BurningKeywords:quemar> a [DescArg1] cartas aleatorias en el mazo del oponente y obtén [DescArg2] puntos de <PowerIconKeywords:fuerza> temporal. Cada 2 turnos, aumenta en 1 la cantidad de cartas quemadas y en [DescArg3] puntos la fuerza temporal obtenida."
+    Text = "Al inicio del turno, aplica <BurningKeywords:quemar> a [DescArg1] cartas aleatorias en el mazo del oponente y obtén [DescArg2] puntos de fuerza temporal. Cada 2 turnos, aumenta en 1 la cantidad de cartas quemadas y en [DescArg3] puntos la fuerza temporal obtenida."
   },
   State_89572_Name = {
     Text = "\"Teatro en llamas\""
@@ -19294,7 +19492,7 @@ Aliados
     Text = "Tamaño Máximo de la Mano +2, los efectos similares no se apilan. El escudo y el daño básico causados por el portador aumentan en <WeaponEffect_Num:[StateArg1]%>, al entrar en el Turno Ultra obtiene <WeaponEffect_Num:[StateArg2]> puntos de alienación. Tras liberar \"Aniquilación\", todos los despertados obtienen un daño crítico temporal +<WeaponEffect_Num:[StateArg3]%>, 3 turnos de enfriamiento."
   },
   State_90221_Desc = {
-    Text = "Equipo único: El escudo infligido por el portador aumenta <WeaponEffect_Num:[StateArg1]%>, y al final del turno obtiene un escudo equivalente al <WeaponEffect_Num:[StateArg2]%> de la defensa del portador, aumentando un <WeaponEffect_Num:2%> de la defensa cada turno."
+    Text = "Equipo único: El escudo infligido por el portador aumenta <WeaponEffect_Num:[StateArg1]%>%, y al final del turno obtiene un escudo equivalente al <WeaponEffect_Num:[StateArg2]%>% de la defensa del portador, aumentando un 2% de la defensa cada turno."
   },
   State_90221_Name = {
     Text = "Pluma Solitaria"
@@ -19308,25 +19506,25 @@ Aliados
   State_90294_Name = {
     Text = "<Corrosion:Corrosión>"
   },
-  State_90591_Name = {
+  State_90591_Desc = {
     Text = "Coloca [Layer] cartas de \"Inspiración\" en tu mano"
   },
-  State_90594_Name = {
+  State_90594_Desc = {
     Text = "y [Layer] puntos de alerta temporal"
   },
-  State_90599_Name = {
+  State_90599_Desc = {
     Text = "Hacer que todos los Despertados obtengan [Layer] puntos de locura"
   },
-  State_90600_Name = {
+  State_90600_Desc = {
     Text = "Obtén [Layer] puntos de energía-s de llave de plata"
   },
-  State_90601_Name = {
+  State_90601_Desc = {
     Text = "(Restante [DescArg1] veces <harmonyKeyWord:«Armonización»>)"
   },
-  State_90603_Name = {
+  State_90603_Desc = {
     Text = "Obtener [Layer] puntos de fuerza temporal"
   },
-  State_90604_Name = {
+  State_90604_Desc = {
     Text = "Recupera [Layer] puntos de vida, aumentado por la vida perdida."
   },
   State_90696_Desc = {
@@ -19343,7 +19541,7 @@ Aliados
     Text = "Huevo Pálido"
   },
   State_91235_Desc = {
-    Text = "Al perder PV, reduce un número igual de Acumulaciones. Cuando Herida llega a 0, todos los Despertados ganan 10 de Alienación y reinician las Acumulaciones de Herida."
+    Text = "Al perder PV, reduce una cantidad igual de acumulaciones. Cuando Herida llega a 0, todos los Despertados obtienen 10 de Alienación y se restablecen las acumulaciones de Herida."
   },
   State_91235_Name = {Text = "Lesión"},
   State_91236_Name = {
@@ -19356,7 +19554,7 @@ Aliados
     Text = "Manjar Exquisito"
   },
   State_91521_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del Destino>: Al final del turno, baraja [StateArg1] <PVPDerivativeCardKeywords_17:\"Perspicacia\"> en la mano."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Al final del turno, coloca [StateArg1] cartas <PVPDerivativeCardKeywords_17:\"Conocimiento\"> en tu mano."
   },
   State_91521_Name = {
     Text = "Entrenamiento de compañeros"
@@ -19368,7 +19566,7 @@ Aliados
     Text = "Día de inicio del curso escolar"
   },
   State_91676_Desc = {
-    Text = "Consulta la lógica de huelga general para efectos específicos. __ \"Solo para uso de desarrollo\""
+    Text = "Consulta la lógica de golpe general para ver el efecto específico."
   },
   State_91706_Desc = {
     Text = "Al inicio del próximo turno, obtén aritmética equivalente a las capas."
@@ -19393,7 +19591,7 @@ Aliados
     Text = "Aspiraciones en alza"
   },
   State_91797_Desc = {
-    Text = "Después de que esta carta sea jugada y descartada, aplica una cantidad igual de capas de escudo a los enemigos de la fila frontal."
+    Text = "Después de que esta carta sea jugada y descartada, aplica esta cantidad de Escudo del personaje a los enemigos de la primera fila."
   },
   State_91797_Name = {
     Text = "<PVPredKeyword:Dolor oculto>"
@@ -19480,7 +19678,7 @@ Aliados
     Text = "División del Mar Profundo"
   },
   State_94730_Desc = {
-    Text = "Deal daño activo que no está bloqueado, aplicar [Layer] puntos de <IntoxicationIconKeywords:veneno>."
+    Text = "Cuando el daño no es bloqueado, aplica [Layer] puntos de <IntoxicationIconKeywords:Veneno> por cada capa aplicada."
   },
   State_94730_Name = {
     Text = "Hoja envenenada"
@@ -19547,7 +19745,7 @@ Aliados
     Text = "Este turno, la probabilidad de recibir un golpe crítico se reduce en [Layer]%."
   },
   State_95035_Desc = {
-    Text = "Al tratar daño activo que no esté bloqueado, aplica 1 punto de <IntoxicationIconKeywords: veneno> por cada capa."
+    Text = "Cuando el daño no es bloqueado, aplica 1 punto de <IntoxicationIconKeywords:Veneno> por cada capa aplicada."
   },
   State_95035_Name = {
     Text = "<Duren: Cuchilla Envenenada>"
@@ -19568,7 +19766,7 @@ Aliados
     Text = "Absorber de Ghoul Esperando"
   },
   State_95937_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del destino>: Después de \"Exaltar\", roba [StateArg1] <plural value=\"[StateArg1]\" singular=\"carta\" plural=\"cartas\">, priorizando las cartas de \"Habilidad\" propias, y reduce su Coste de Aritmética en [StateArg2]."
+    Text = "<PVPWeaponKeywords:Rueda del destino>: Tras \"Exaltar\", roba [StateArg1]<plural value=\"[StateArg1]\" singular=\"carta\" plural=\"cartas\">, priorizando tus propias cartas de \"Habilidad\", y reduce su Coste de Aritmética en [StateArg2]."
   },
   State_95937_Name = {
     Text = "Manjar Exquisito"
@@ -19610,7 +19808,7 @@ Aliados
   },
   State_95960_Name = {Text = "escombros"},
   State_95962_Name = {
-    Text = "Contador de muertes __ \"Solo para uso en desarrollo\""
+    Text = "Número de eliminaciones"
   },
   State_95964_Desc = {
     Text = "Equipo único: El daño base causado por el portador aumenta en <WeaponEffect_Num:[StateArg1]%>. Si el dominio actual es \"Carne\", cuando el portador derrota a un enemigo, acumula <WeaponEffect_Num:[StateArg2]%> del ataque del portador en el Horno Carmesí."
@@ -19619,7 +19817,7 @@ Aliados
     Text = "El daño base causado por el portador aumenta en <WeaponEffect_Num:[StateArg1]%>. Si el dominio actual es \"Carne\", cuando el portador derrota a un enemigo, acumula <WeaponEffect_Num:[DescArg1]> puntos de recuperación del Horno Carmesí."
   },
   State_95966_Desc = {
-    Text = "Al inicio del próximo turno, roba [Layer] cartas de este Despertado."
+    Text = "Al comienzo del turno, roba [Layer] <plural value=\"[Layer]\" singular=\"carta\" plural=\"cartas\"> de este Despertado."
   },
   State_95966_Name = {
     Text = "Cruel homenaje"
@@ -19699,7 +19897,7 @@ Aliados
   State_96416_Name = {
     Text = "Res. Crítica"
   },
-  State_96603_Name = {
+  State_96603_Desc = {
     Text = "Si no se juega este turno, al inicio del próximo turno se activa una vez el efecto \"armonización\""
   },
   State_96610_Name = {
@@ -19709,37 +19907,37 @@ Aliados
     Text = "Eco de la marea furiosa"
   },
   State_96650_Desc = {
-    Text = "Cada capa aumenta la tasa crítica de todos los Despertadores en [DescArg1]%."
+    Text = "Cada capa aumenta la Probabilidad de Crítico de todos los Cuerpos Despertados en [DescArg1]%."
   },
   State_96650_Name = {
-    Text = "<ExclamationPointColour:Llama Oscura Profunda>"
+    Text = "<ExclamationPointColour:Llama Oscura>"
   },
   State_96719_Desc = {
-    Text = "Cuando se juega una carta de <BurningKeywords:Burning> este turno, agota 1 capa de <Heat:Llama Oscura> para hacerla efectiva 2 veces, y borra <Heat:Llama Oscura> al final del turno."
+    Text = "Al jugar cartas con <BurningKeywords:Quemar> en este turno, ya no se obtiene Llama Oscura, en su lugar se consume 1 acumulación de <Heat:Llama Oscura> para que dicha carta tenga efecto 2 veces. Al final del turno, se eliminan todas las <Heat:Llama Oscura>."
   },
   State_96719_Name = {
     Text = "Llamas infinitas"
   },
   State_96731_Desc = {
-    Text = "Cuando se juega una carta de <BurningKeywords:Burning> este turno, agota 1 capa de <Heat:Llama Oscura> para hacerla efectiva 2 veces, y borra <Heat:Llama Oscura> al final del turno."
+    Text = "Al jugar cartas con <BurningKeywords:Quemar> en este turno, ya no se obtiene Llama Oscura, en su lugar se consume 1 acumulación de <Heat:Llama Oscura> para que dicha carta tenga efecto 2 veces. Al final del turno, se eliminan todas las <Heat:Llama Oscura>."
   },
   State_96731_Name = {
-    Text = "<Overload:Inflamación Infinita>"
+    Text = "<Overload:Llamas infinitas>"
   },
   State_96732_Desc = {
-    Text = "Cada capa aumenta la tasa crítica de todos los Despertadores en [DescArg1]%."
+    Text = "Cada capa aumenta la Probabilidad de Crítico de todos los Cuerpos Despertados en [DescArg1]%."
   },
   State_96732_Name = {
-    Text = "<Heat:Llama Profunda y Oscura>"
+    Text = "<Heat:Llama Oscura>"
   },
   State_96740_Desc = {
-    Text = "El daño de los ataques activos y el número de capas de sangrado se incrementan en un 50%, y el daño se elimina al comienzo de cada ronda."
+    Text = "El Daño Activo y las Acumulaciones de Sangrar recibidas aumentan un 50%. Se elimina al recibir Daño o al inicio del turno."
   },
   State_96740_Name = {
     Text = "<CardKeyWord:Agujero>"
   },
   State_96741_Desc = {
-    Text = "Si la Aritmética restante es mayor que [StateArg1] después de jugar, además consume [StateArg1] Aritmética para activar efectos posteriores. __ \"Solo para Desarrollo\""
+    Text = "Después de jugar, si la aritmética restante es mayor que [StateArg1], se consumen [StateArg1] aritméticas adicionales para activar el efecto secundario."
   },
   State_96741_Name = {
     Text = "<CardKeyWord:Sobrecarga de aritmética>"
@@ -19754,7 +19952,7 @@ Aliados
     Text = "<CardKeyWord:Sobrecarga Aritmética>"
   },
   State_96744_Desc = {
-    Text = "El daño de los ataques activos y el número de capas de sangrado se incrementan en un 50%, y el daño se elimina al comienzo de cada ronda."
+    Text = "El Daño Activo y las Acumulaciones de Sangrar recibidas aumentan un 50%. Se elimina al recibir Daño o al inicio del turno."
   },
   State_96744_Name = {Text = "Defecto"},
   State_96774_Desc = {
@@ -19764,7 +19962,7 @@ Aliados
     Text = "Espíritu Vengativo del Mar Profundo"
   },
   State_96780_Desc = {
-    Text = "La carta conserva su uso, pero cuando se juega o se descarta, eliminará la contaminación e invocará 1 \"Aequor Spawn\", hasta 2. Si no hay espacio para invocar, otorgará inmediatamente a la marioneta de putrefacción [DescArg1] fuerza y [DescArg2] hp."
+    Text = "La carta se conserva, pero al jugarla o descartarla se elimina la contaminación y se invoca 1 \"Excrescencia abisal\", máximo 2. Si no hay espacio para invocar, la Marioneta de la Putrefacción obtiene [DescArg1] de Fortaleza y [DescArg2] PV de inmediato."
   },
   State_96780_Name = {
     Text = "<Kuangluan:Marinero frenético>"
@@ -19798,7 +19996,7 @@ Aliados
     Text = "Reorganizar marcador"
   },
   State_97114_Desc = {
-    Text = "<PVPWeaponKeywords:Rueda del Destino>: \"Golpe\" gana [StateArg1] aritmética, \"Habilidad\" DMG +[StateArg2]%."
+    Text = "<PVPWeaponKeywords:rueda del destino>:\"golpe\"gana [StateArg1] aritmética, el daño de \"habilidad\"aumenta en [StateArg2]%."
   },
   State_97114_Name = {
     Text = "Sol Impending"
@@ -19807,7 +20005,7 @@ Aliados
     Text = "Muñeco de la quimera rota"
   },
   State_97119_Desc = {
-    Text = "La carta conserva su uso, pero cuando se juega o se descarta, eliminará la contaminación e invocará 1 \"Aequor Spawn\", hasta 2. Si no hay espacio para invocar, otorgará inmediatamente a la marioneta de putrefacción [DescArg1] fuerza y [DescArg2] hp."
+    Text = "La carta se conserva, pero al jugarla o descartarla se elimina la contaminación y se invoca 1 \"Excrescencia abisal\", máximo 2. Si no hay espacio para invocar, la Marioneta de la Putrefacción obtiene [DescArg1] de Fortaleza y [DescArg2] PV de inmediato."
   },
   State_97119_Name = {
     Text = "<Kuangluan:Marinero frenético>"
@@ -19852,10 +20050,10 @@ Aliados
     Text = "Al robar, te debilitas durante 1 turno. Al usar, debilita a todos los enemigos durante 1 turno. No se puede vender"
   },
   State_97219_Desc = {
-    Text = "Las siguientes <plural value=\"[Layer]\" singular=\"carta\" plural=\"cartas\"> que Wanda juegue surten efecto 1 vez adicional."
+    Text = "Las siguientes [Layer] <plural value=\"[Layer]\" singular=\"carta\" plural=\"cartas\"> que Wanda juegue surten efecto 1 vez adicional."
   },
   State_97219_Name = {
-    Text = "Reina de Espinas"
+    Text = "La Reina de Espinas"
   },
   State_97251_Desc = {
     Text = "No puede ser objetivo ni priorizado por ataques enemigos ni habilidades de objetivo único.\nEliminación automática: Si la unidad obtiene Pulla; si no quedan aliados; si algún enemigo obtiene Pulla.\nAl activarse: Elimina el sigilo actual y la Pulla de cualquier aliado."
@@ -19935,7 +20133,7 @@ Aliados
     Text = "<BaoyanKeywords:Explosión ardiente>"
   },
   State_98139_Desc = {
-    Text = "Al inicio del turno del oponente, quema aleatoriamente 1 carta en la mano."
+    Text = "Al inicio del turno del oponente, <BurningKeywords:quema> aleatoriamente 1 carta en la mano."
   },
   State_98139_Name = {
     Text = "Estado@Despertar del monstruo Ketigula"
@@ -19947,7 +20145,7 @@ Aliados
     Text = "<BurningColor:Explosión ardiente>"
   },
   State_98147_Desc = {
-    Text = "Cuando el enemigo juega cartas <BurningKeywords:quemar>, otórgate 1 capa de <MonsterExFlameKeywords:Explosión ardiente>, pero reduce temporalmente [DescArg1] <PowerIconKeywords:Fuerza>."
+    Text = "Cuando el enemigo juega cartas <BurningKeywords:quemar>, otórgate 1 capa de <MonsterExFlameKeywords:Explosión ardiente>, pero reduce temporalmente [DescArg1] <ExhaustionIconKeywords:Fuerza>."
   },
   State_98147_Name = {
     Text = "Estado@monstruo Ketigura escucha la quema"
@@ -20039,13 +20237,13 @@ Aliados
   State_98444_WeaponDesc = {
     Text = "El daño base infligido por el portador aumenta en <WeaponEffect_Num:[StateArg1]%>. Después de jugar 5 cartas de comando del portador, este obtiene <WeaponEffect_Num:[StateArg2]%> de tasa crítica; este efecto solo puede activarse una vez por turno (actualmente se han jugado [DescArg1]/5 cartas)."
   },
-  State_98466_Name = {
+  State_98466_Desc = {
     Text = "<HuoyanKeywords1:Llama viva 1>"
   },
-  State_98468_Name = {
+  State_98468_Desc = {
     Text = "<HuoyanKeywords3:Llama viva 3>"
   },
-  State_98470_Name = {
+  State_98470_Desc = {
     Text = "<HuoyanKeywords2:Llama viva 2>"
   },
   State_98474_Desc = {
@@ -20128,7 +20326,7 @@ Aliados
     Text = "Tras causar daño activo o daño de tentáculo, aumenta en [Arg1]% el daño de tentáculo recibido por el objetivo durante ese turno, con un máximo de 20 activaciones por turno."
   },
   State_98563_Desc = {
-    Text = "Al inicio de la batalla, obtén [Arg1] puntos de <PowerIconKeywords:fuerza>. Por cada carta \"gasto\" jugada, obtén [Arg2] puntos de <PowerIconKeywords:fuerza> temporal, con un máximo de [Arg3] activaciones."
+    Text = "Al inicio de la batalla, obtén [Arg1] puntos de fuerza. Por cada carta \"gasto\" jugada, obtén [Arg2] puntos de fuerza temporal, con un máximo de [Arg3] activaciones."
   },
   State_98564_Desc = {
     Text = "\"Exaltación\"obtener [Arg1] energía de llave de plata, se puede activar un máximo de 3 veces por turno."
@@ -20185,7 +20383,7 @@ Aliados
     Text = "Antes de que termine el turno, el Despertado propietario de cada carta de comando en tu mano obtiene [Arg1] puntos de Locura."
   },
   State_98589_Desc = {
-    Text = "Al comenzar la batalla, todos los enemigos pierden temporalmente [Arg1] puntos de <PowerIconKeywords:fuerza>. Usar \"Horno Carmesí\" también activa este efecto, pero tiene un tiempo de enfriamiento de 3 turnos."
+    Text = "Al comenzar la batalla, todos los enemigos pierden temporalmente [Arg1] puntos de fuerza. Usar \"Horno Carmesí\" también activa este efecto, pero tiene un tiempo de enfriamiento de 3 turnos."
   },
   State_98590_Desc = {
     Text = "Al comenzar la batalla, obtienes [Arg1]% de efectividad. Al aplicar veneno por primera vez en cada turno, roba [Arg2] cartas."
@@ -20194,7 +20392,7 @@ Aliados
     Text = "La primera vez que se use \"llave\" en cada turno, aplica [Arg1] capas de veneno a todos los enemigos y obtiene [Arg2] capas de contraataque."
   },
   State_98596_Desc = {
-    Text = "La primera vez que uses la \"llave\" en cada turno, se devolverá el [Arg1]% de la energía-s de llave de plata consumida."
+    Text = "El primer \"Posse\" de cada turno reembolsa el [Arg1]% de la Llave Plateada consumida."
   },
   State_98597_Desc = {
     Text = "Después de usar el Despertar de la llave plateada, restablece [Arg1] puntos de vida y obtén [Arg2] puntos de energía-s de llave de plata."
@@ -20206,7 +20404,7 @@ Aliados
     Text = "Al inicio de la batalla, obtén [Arg1] puntos de fuerza. Por cada carta de «gasto» jugada, obtén [Arg2] puntos de fuerza temporal, con un máximo de [Arg3] activaciones."
   },
   State_98600_Desc = {
-    Text = "Al comenzar la batalla, todos los enemigos pierden temporalmente [Arg1] puntos de <PowerIconKeywords:fuerza>. Usar \"Horno Carmesí\" también activa este efecto, pero tiene un tiempo de enfriamiento de 3 turnos."
+    Text = "Al comenzar la batalla, todos los enemigos pierden temporalmente [Arg1] puntos de fuerza. Usar \"Horno Carmesí\" también activa este efecto, pero tiene un tiempo de enfriamiento de 3 turnos."
   },
   State_98602_Desc = {
     Text = "Al comenzar la batalla, obtén un [Arg1]% de efecto de daño potente. Al recibir una contraofensiva por primera vez en cada turno, obtén 1/2 aritmética."
@@ -20242,7 +20440,7 @@ Aliados
     Text = "Después de liberar 5 veces la \"exaltación\", las próximas [Arg1] cartas de comando no derivadas tendrán un efecto adicional una vez."
   },
   State_98615_Desc = {
-    Text = "La primera vez que uses la \"llave\" en cada turno, se devolverá el [Arg1]% de la energía-s de llave de plata consumida."
+    Text = "El primer \"Posse\" de cada turno reembolsa el [Arg1]% de la Llave Plateada consumida."
   },
   State_98616_Desc = {
     Text = "El efecto base de recuperación de vida y escudo causado por todos los Despertados aumenta un [Arg1]%."
@@ -20263,7 +20461,7 @@ Aliados
     Text = "Al comenzar la batalla y después de activar la resistencia a la muerte, obtén [Arg1] puntos de energía-s de llave de plata."
   },
   State_98625_Desc = {
-    Text = "Al comenzar la batalla, aplica [Arg1] capas de <WeaknessIconKeywords:debilidad> y <VulnerabilityIconKeywords:vulnerabilidad> a todos los enemigos. Este efecto también se activa después de \"Aniquilación\", pero tiene un enfriamiento de 3 turnos."
+    Text = "Al comenzar la batalla, aplica [Arg1] capas de debilidad y vulnerabilidad a todos los enemigos. Este efecto también se activa después de \"Aniquilación\", pero tiene un enfriamiento de 3 turnos."
   },
   State_98626_Desc = {
     Text = "La primera vez que se use \"llave\" en cada turno, aumenta el daño temporal en un [Arg1]%, siendo más efectivo cuanto menor sea la vida."
@@ -20282,6 +20480,12 @@ Aliados
   },
   State_98632_Desc = {
     Text = "Al comenzar la batalla, obtienes [Arg1]% de efecto de daño potente. Al recibir una contraofensiva por primera vez en cada turno, obtienes 1/2 aritmética."
+  },
+  State_98685_Desc = {
+    Text = "Las cartas no entran en la pila de descarte durante la fase de descarte, sino que se mantienen en la mano"
+  },
+  State_98685_Name = {
+    Text = "<RetainIconKeywords:Retener>"
   },
   State_98686_Desc = {
     Text = "La carta de comando [Layer] no derivada tendrá un efecto adicional 1 vez."
@@ -20302,7 +20506,7 @@ Aliados
     Text = "Camino de los Perdidos"
   },
   State_98743_Desc = {
-    Text = "Después de recibir [DescArg1] puntos de daño dentro del turno, obtén 75 capas de <ReinforcePVEKeywords:reforzado> temporal, convierte la intención en \"la dádiva impaciente\" y se eliminará el efecto de petrificación, además obtén 1 capa de \"beso de araña\"."
+    Text = "Después de recibir [DescArg1] puntos de daño dentro del turno, obtén 75 capas de reforzado temporal, convierte la intención en \"la dádiva impaciente\" y se eliminará el efecto de petrificación, además obtén 1 capa de \"beso de araña\"."
   },
   State_98743_Name = {
     Text = "Transgresor"
@@ -20363,7 +20567,7 @@ Aliados
     Text = "Después de liberar la llave, la tasa crítica del portador aumenta temporalmente en <WeaponEffect_Num:[StateArg1]%>."
   },
   State_99134_Desc = {
-    Text = "La tinta que utiliza el \"artista\" para pintar, puede mejorar los efectos de las habilidades. Al jugar cartas de \"<ColorInkKeywords:tinta a color>\" o \"<ErosionColorInkKeywords:disolución>\", se obtiene 1 capa, con un límite de 10 capas."
+    Text = "La tinta que utiliza el \"artista\" para pintar, puede mejorar los efectos de las habilidades. Al jugar cartas de \"tinta a color\" o \"disolución\", se obtiene 1 capa, con un límite de 10 capas."
   },
   State_99134_Name = {
     Text = "Tinte del mundo ilusorio"
@@ -20397,11 +20601,11 @@ Aliados
   },
   State_99294_Name = {Text = "\"Alegría\""},
   State_99295_Desc = {
-    Text = "El Aliemus generado por todos los Despertadores aumenta en [StateArg1]%, y las Cartas de Aritmética y Comando pueden llevarse a la siguiente ronda. El Aliemus del Capítulo Espléndido también aumenta."
+    Text = "El aliemus causado por todas las entidades despertadas aumenta en [StateArg1]%, y al final de la ronda, la aritmética y las cartas de comando se pueden conservar para la próxima ronda. El aliemus del capítulo brillante aumenta"
   },
   State_99295_Name = {Text = "\"Alegría\""},
   State_99336_Desc = {
-    Text = "La tinta utilizada por el \"pintor\" para crear, que puede mejorar el efecto de habilidades. Al jugar una carta de \"<ColorInkKeywords:tinta a color>\" o \"<ErosionColorInkKeywords:disolución>\", se le otorga 1 capa, con un límite de 10 capas."
+    Text = "La tinta utilizada por el \"pintor\" para crear, que puede mejorar el efecto de habilidades. Al jugar una carta de \"tinta a color\" o \"disolución\", se le otorga 1 capa, con un límite de 10 capas."
   },
   State_99336_Name = {
     Text = "<DecayDye:Tinte del mundo ilusorio>"
@@ -20428,7 +20632,7 @@ Aliados
     Text = "Equipo único: El aliemus y la fuerza causados por el portador aumentan en <WeaponEffect_Num:[StateArg1]%>. Después de liberar la exaltación, el daño final de la exaltación de otros despertadores, el escudo y la recuperación de vida en este turno aumentan en <WeaponEffect_Num:[StateArg2]%>. Si esta exaltación activa \"devorar\", el portador gana <WeaponEffect_Num:[StateArg3]> puntos de aliemus."
   },
   State_99723_WeaponDesc = {
-    Text = "El aliemus y la fuerza causados por el portador aumentan en <WeaponEffect_Num:[StateArg1]%. Después de liberar la exaltación, el daño final, el escudo y la recuperación de vida de la próxima explosión de locura de otros Despertados en este turno aumentan en <WeaponEffect_Num:[StateArg2]%>. Si esta explosión de locura activa \"Devorar\", el portador obtiene <WeaponEffect_Num:[StateArg3]> puntos de locura."
+    Text = "El aliemus y la fuerza causados por el portador aumentan en <WeaponEffect_Num:[StateArg1]%>. Después de liberar la exaltación, el daño final, el escudo y la recuperación de vida de la próxima explosión de locura de otros Despertados en este turno aumentan en <WeaponEffect_Num:[StateArg2]%>. Si esta explosión de locura activa \"Devorar\", el portador obtiene <WeaponEffect_Num:[StateArg3]> puntos de locura."
   }
 })
 return Text_State

@@ -13,8 +13,7 @@ function CostComponent:OnBind(binder)
   self.binder = binder
   if type(self.countExpOrFun) == "function" then
     binder:BindToText(self.ui.Text_Num, function()
-      do return end
-      return self.countExpOrFun, nil
+      return self.countExpOrFun()
     end)
   else
     binder:SetText(self.ui.Text_Num, self.countExpOrFun)

@@ -5,8 +5,7 @@ local function createMainCopyStageDetailModelState(stageTid)
   state.stageTid = stageTid
   
   function state.stageGroupId()
-    do return state.GetStageGroupTid, state end
-    return state.GetStageGroupTid, state, stageTid
+    return state:GetStageGroupTid(stageTid)
   end
   
   state.currMonsterTid = EMPTY_MONSTER_TID
@@ -72,14 +71,12 @@ local function createMainCopyStageDetailModelViews(data)
   
   function views:GetStageName(stageId)
     local stageCfg = self:GetStageCfg(stageId)
-    do return LT.Text end
-    return LT.Text, stageCfg.Name
+    return LT.Text(stageCfg.Name)
   end
   
   function views:GetStageDesc(stageId)
     local stageCfg = self:GetStageCfg(stageId)
-    do return LT.Text end
-    return LT.Text, stageCfg.Desc
+    return LT.Text(stageCfg.Desc)
   end
   
   function views:GetStageBgImage(stageId)
@@ -110,13 +107,11 @@ local function createMainCopyStageDetailModelViews(data)
     if tempCfg.Map == nil then
       boxId = stageId
     end
-    do return CopyDataUtils.GetStageMonsterWithAffixList, boxId end
-    return CopyDataUtils.GetStageMonsterWithAffixList, boxId, true
+    return CopyDataUtils.GetStageMonsterWithAffixList(boxId, true)
   end
   
   function views:GetStageCfg(stageId)
-    do return MainCopyDataUtils.GetStageConfig end
-    return MainCopyDataUtils.GetStageConfig, stageId
+    return MainCopyDataUtils.GetStageConfig(stageId)
   end
   
   function views:GetSchoolIcon(schoolTid)
@@ -151,8 +146,7 @@ local function createMainCopyStageDetailModelViews(data)
     if not itemTid then
       return
     end
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, itemTid
+    return ItemDataUtils.GetItemIcon(itemTid)
   end
   
   function views:GetUnlockItemName(stageTid)
@@ -160,8 +154,7 @@ local function createMainCopyStageDetailModelViews(data)
     if not itemTid then
       return
     end
-    do return ItemDataUtils.GetItemName end
-    return ItemDataUtils.GetItemName, itemTid
+    return ItemDataUtils.GetItemName(itemTid)
   end
   
   function views:GetUnlockItemCost(stageTid)
@@ -331,8 +324,7 @@ local function createMainCopyStageDetailModelViews(data)
     if not stageTid then
       return {}
     end
-    do return MainCopyDataUtils.GetHideAwardNodeList end
-    return MainCopyDataUtils.GetHideAwardNodeList, stageTid
+    return MainCopyDataUtils.GetHideAwardNodeList(stageTid)
   end
   
   function views:HasHideNode(stageTid)
@@ -456,8 +448,7 @@ local function createMainCopyStageDetailModelViews(data)
   end
   
   function views:CanUnlockStage(stageTid)
-    do return self.IsUnlockItemEnough, self end
-    return self.IsUnlockItemEnough, self, stageTid
+    return self:IsUnlockItemEnough(stageTid)
   end
   
   function views:HasEnergyCost(stageTid)

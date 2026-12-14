@@ -194,8 +194,7 @@ function ActivityPermanentsPanel:_GetActivityLeftTimeForSort(activityTid, now)
   end
   local cfg = ActivityDataUtils.GetConfig(activityTid)
   if cfg and cfg.ActivityEndTime and cfg.ActivityEndTime > 0 then
-    do return math.max, 0 end
-    return math.max, 0, cfg.ActivityEndTime - now
+    return math.max(0, cfg.ActivityEndTime - now)
   end
   return math.maxinteger
 end
@@ -215,8 +214,7 @@ end
 
 function ActivityPermanentsPanel:_OnBindListView(binder)
   binder:BindToCircularListView(self.ui.ScrollView, function()
-    do return self._GetActivityTidList end
-    return self._GetActivityTidList, self
+    return self:_GetActivityTidList()
   end, System.fn(self, self._FillGameTabItem))
 end
 

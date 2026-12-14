@@ -362,8 +362,7 @@ function MainShopPanel:BindMultiTabs(binder)
       end)
       local toggleTf = self.toggleUis[index].transform
       binder:BindComponent(RedDotComponent(GameObjectUtil.DeepFindChild(toggleTf, "Com_RedDot").gameObject, CommonDefine.RedDotType.Dot, nil, function()
-        do return RedPointDataUtils.GetShopTagRedData end
-        return RedPointDataUtils.GetShopTagRedData, shopTypeTag
+        return RedPointDataUtils.GetShopTagRedData(shopTypeTag)
       end))
     end
   end
@@ -510,8 +509,7 @@ end
 
 function MainShopPanel:GetDefaultSelectMainTag()
   if self.jumpShopType and MainShopDataUtils.GetFeatrueUnlockByMainShopTypeTag(self.jumpShopType) then
-    do return self.model.GetShopTypeGroup, self.model end
-    return self.model.GetShopTypeGroup, self.model, self.jumpShopType
+    return self.model:GetShopTypeGroup(self.jumpShopType)
   end
   return 1
 end
@@ -527,8 +525,7 @@ end
 
 function MainShopPanel:BindBattlePassReviewGroup(binder)
   binder:BindToText(self.ui.Text_Battle_Pass_Time, function()
-    do return LT.Text end
-    return LT.Text, self.model.battlePassCountDown
+    return LT.Text(self.model.battlePassCountDown)
   end)
   binder:BindZ1Button(self.ui.Btn_To, function()
     local startCountDown = BattlePassDataUtils.GetStartCountDown()
@@ -565,15 +562,13 @@ function MainShopPanel:BindMonthCardGroup(binder)
   end, function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "Shop_Buy_Btn"
+    return LT.Text("Shop_Buy_Btn")
   end)
   binder:BindToRaw(function(_, expiredTimestamp)
     self.monthCardCountdown = expiredTimestamp - TimeUtils.GetServerTime()
     self:_SetMonthCardCountdown(binder, self.monthCardCountdown)
   end, function()
-    do return self.monthCardModel.GetExpiredTimestamp end
-    return self.monthCardModel.GetExpiredTimestamp, self.monthCardModel
+    return self.monthCardModel:GetExpiredTimestamp()
   end)
   self.timerID = TimerManager.Instance:CreateTimer(0.033, -1, function()
     self.monthCardCountdown = self.monthCardCountdown - 0.033

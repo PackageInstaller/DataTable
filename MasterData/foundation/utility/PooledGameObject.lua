@@ -14,7 +14,8 @@ function PooledGameObject:ctor(assetPath, poolRoot)
 end
 
 function PooledGameObject:OnRecycle()
-  if self.rootNode == nil then
+  if not self.rootNode or IsNil(self.rootNode) then
+    self.rootNode = nil
     return
   end
   self.rootNode:SetActive(false)

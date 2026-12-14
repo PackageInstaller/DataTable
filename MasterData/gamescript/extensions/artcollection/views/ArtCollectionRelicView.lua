@@ -20,8 +20,7 @@ function ArtCollectionRelicView:_GetFeature()
 end
 
 function ArtCollectionRelicView:_GetKey()
-  do return end
-  return PlayerDataUtils.GetFeatureMainTypeKey
+  return PlayerDataUtils.GetFeatureMainTypeKey()
 end
 
 function ArtCollectionRelicView:_GetCollectCompRes()

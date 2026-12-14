@@ -44,23 +44,19 @@ end
 
 function AwakerInfoPanelNew:OnBindAwaker(binder)
   binder:BindToText(self.ui.Text_Awaker_Name, function()
-    do return self.awakerInfoModel.GetAwakerName end
-    return self.awakerInfoModel.GetAwakerName, self.awakerInfoModel
+    return self.awakerInfoModel:GetAwakerName()
   end)
   binder:BindToImage(self.ui.Icon_Awaker, function()
-    do return self.awakerInfoModel.GetAwakerIcon end
-    return self.awakerInfoModel.GetAwakerIcon, self.awakerInfoModel
+    return self.awakerInfoModel:GetAwakerIcon()
   end)
   binder:BindToText(self.ui.Text_Awaker_School, function()
-    do return LT.Textf, "Team_AwakerLevel", self.awakerInfoModel:GetAwakerLevel() end
-    return LT.Textf, "Team_AwakerLevel", self.awakerInfoModel:GetAwakerLevel()
+    return LT.Textf("Team_AwakerLevel", self.awakerInfoModel:GetAwakerLevel())
   end)
   binder:BindToImage(self.ui.Icon_Awaker_School, function()
     if bg.isPVP then
       return
     end
-    do return self.awakerInfoModel.GetSchoolIcon end
-    return self.awakerInfoModel.GetSchoolIcon, self.awakerInfoModel
+    return self.awakerInfoModel:GetSchoolIcon()
   end)
   binder:BindToVisible(self.ui.Text_Awaker_School, function()
     return not bg.isPVP
@@ -72,8 +68,7 @@ function AwakerInfoPanelNew:OnBindAwaker(binder)
     if not bg.isPVP then
       return
     end
-    do return self.awakerInfoModel.GetPVPPositionIcon end
-    return self.awakerInfoModel.GetPVPPositionIcon, self.awakerInfoModel
+    return self.awakerInfoModel:GetPVPPositionIcon()
   end)
   binder:BindToVisible(self.ui.Image_Intention, function()
     return bg.isPVP
@@ -128,12 +123,10 @@ function AwakerInfoPanelNew:OnBindUltiSkill(binder)
     return desc
   end)
   binder:BindToText(self.ui.Text_Maniac, function()
-    do return self.GetSkillManiacDesc end
-    return self.GetSkillManiacDesc, self
+    return self:GetSkillManiacDesc()
   end)
   binder:BindToText(self.ui.Text_Maniac_EN, function()
-    do return self.GetSkillManiacDesc end
-    return self.GetSkillManiacDesc, self
+    return self:GetSkillManiacDesc()
   end)
   self.binder:SetText(self.ui.Text_Skill2_EN, LT.Textf("CurUenergyValue", ""))
   binder:BindToRaw(function(_, name)
@@ -152,14 +145,11 @@ function AwakerInfoPanelNew:OnBindUltiSkill(binder)
       local awakerTid = self.awakerInfoModel:GetAwakerTid()
       local info = AwakerDataUtils.GetSuperUltiSkillInfo(awakerTid)
       if info and info.name then
-        do return LT.Text end
-        return LT.Text, info.name
+        return LT.Text(info.name)
       end
-      do return self.awakerInfoModel.GetUltiSkillName end
-      return self.awakerInfoModel.GetUltiSkillName, self.awakerInfoModel
+      return self.awakerInfoModel:GetUltiSkillName()
     else
-      do return self.awakerInfoModel.GetUltiSkillName end
-      return self.awakerInfoModel.GetUltiSkillName, self.awakerInfoModel, self.awakerInfoModel.GetUltiSkillName, self.awakerInfoModel
+      return self.awakerInfoModel:GetUltiSkillName()
     end
   end)
   local isActiveSuperUtlSkill = self:_IsActiveSuperUtlSkill()
@@ -189,8 +179,7 @@ end
 
 function AwakerInfoPanelNew:_GetActivePotencySuperUtlSkillName()
   local awakerTid = self.awakerInfoModel:GetAwakerTid()
-  do return AwakerDataUtils.GetPotencyUtlSkillName end
-  return AwakerDataUtils.GetPotencyUtlSkillName, awakerTid
+  return AwakerDataUtils.GetPotencyUtlSkillName(awakerTid)
 end
 
 function AwakerInfoPanelNew:_GetActivePotencySuperUtlSkillDesc()
@@ -200,8 +189,7 @@ function AwakerInfoPanelNew:_GetActivePotencySuperUtlSkillDesc()
   local awakerTid = self.awakerInfoModel:GetAwakerTid()
   local potency = AwakerDataUtils.GetPotencyUtlSkillTid(awakerTid)
   local mode = CommonDefine.AwakerSkillMode.DBG
-  do return AwakerDataUtils.GetPotencyDesc, awakerTid, potency, mode end
-  return AwakerDataUtils.GetPotencyDesc, awakerTid, potency, mode, self.skillModel
+  return AwakerDataUtils.GetPotencyDesc(awakerTid, potency, mode, self.skillModel)
 end
 
 function AwakerInfoPanelNew:_IsActivePotencySuperUtlSkill()
@@ -217,8 +205,7 @@ function AwakerInfoPanelNew:_IsActiveSuperUtlSkill()
 end
 
 function AwakerInfoPanelNew:GetSkillManiacDesc()
-  do return string.format, "%s/%s", (self.awakerInfoModel:GetProperty("ulti_energy")) end
-  return string.format, "%s/%s", self.awakerInfoModel:GetProperty("ulti_energy"), self.needEnergySuperUtlSkillMax, "ulti_energy"
+  return string.format("%s/%s", self.awakerInfoModel:GetProperty("ulti_energy"), self.needEnergySuperUtlSkillMax)
 end
 
 function AwakerInfoPanelNew:_CalSkillManiacMax()
@@ -243,8 +230,7 @@ function AwakerInfoPanelNew:_CalSkillManiacMax()
       params.ulti_energy_max_per = 0
     end
   end
-  do return BattleSkillUtils.CalcSkillManiacMax end
-  return BattleSkillUtils.CalcSkillManiacMax, params, stageData.role.roleAttrsList[tid].ulti_energy_max_per or 0
+  return BattleSkillUtils.CalcSkillManiacMax(params)
 end
 
 function AwakerInfoPanelNew:OnBindAttr(binder)
@@ -286,8 +272,7 @@ end
 function AwakerInfoPanelNew:OnBindGroupDetail(binder)
   if bg.isPVP then
     binder:BindToVisible(self.ui.ScrollView_Weapon, function()
-      do return self.GetWeaponState end
-      return self.GetWeaponState, self
+      return self:GetWeaponState()
     end)
   else
     binder:BindToVisible(self.ui.ScrollView_Weapon, function()
@@ -317,16 +302,13 @@ function AwakerInfoPanelNew:OnBindAwakening(binder)
       end)
       StrUtils.SetPreferredHeight(self.ui.Text_Awakening_Desc, 5)
     end, function()
-      do return self.awakerInfoModel.GetAwakeCardDesc end
-      return self.awakerInfoModel.GetAwakeCardDesc, self.awakerInfoModel
+      return self.awakerInfoModel:GetAwakeCardDesc()
     end)
     childBinder:BindToText(self.ui.Text_Awakening_Name, function()
-      do return self.awakerInfoModel.GetAwakerCardName end
-      return self.awakerInfoModel.GetAwakerCardName, self.awakerInfoModel
+      return self.awakerInfoModel:GetAwakerCardName()
     end)
   end, function()
-    do return self.awakerInfoModel.IsAwakeSkillVisible end
-    return self.awakerInfoModel.IsAwakeSkillVisible, self.awakerInfoModel
+    return self.awakerInfoModel:IsAwakeSkillVisible()
   end)
 end
 
@@ -354,8 +336,7 @@ function AwakerInfoPanelNew:OnBindWeapon(binder)
         StrUtils.SetPreferredHeight(self.ui.Text_Primary_Weapon_Desc, 5)
       end
     end, function()
-      do return self.GetWeaponState end
-      return self.GetWeaponState, self
+      return self:GetWeaponState()
     end)
   else
     binder:BindToVisible(self.ui.Group_Weapon, function()
@@ -383,8 +364,7 @@ function AwakerInfoPanelNew:OnBindWeapon(binder)
         local awakerCfg = self:_EquippedByPreviousAwaker(primaryWeaponConfig.ID)
         if awakerCfg then
           local awakerName = LT.Text(awakerCfg.Name)
-          do return LT.Textf, "WeaponInvalidPrompt" end
-          return LT.Textf, "WeaponInvalidPrompt", awakerName
+          return LT.Textf("WeaponInvalidPrompt", awakerName)
         else
           local desc = self.awakerInfoModel:GetWeaponStateDesc(slotType.Primary)
           return desc
@@ -394,12 +374,10 @@ function AwakerInfoPanelNew:OnBindWeapon(binder)
         return primaryWeaponConfig.Icon
       end)
       childBinder:BindToImage(self.ui.Image_Quality_Primary, function()
-        do return self.awakerInfoModel.GetWeaponQualityImage, self.awakerInfoModel end
-        return self.awakerInfoModel.GetWeaponQualityImage, self.awakerInfoModel, slotType.Primary
+        return self.awakerInfoModel:GetWeaponQualityImage(slotType.Primary)
       end)
     end, function()
-      do return self.awakerInfoModel.IsHaveWeapon, self.awakerInfoModel end
-      return self.awakerInfoModel.IsHaveWeapon, self.awakerInfoModel, CommonDefine.WeaponSlotType.Primary
+      return self.awakerInfoModel:IsHaveWeapon(CommonDefine.WeaponSlotType.Primary)
     end)
     binder:BindToRaw(function(childBinder, isHaveWeapon)
       self.ui.Group_Secondary_Weapon:SetActive(isHaveWeapon)
@@ -421,8 +399,7 @@ function AwakerInfoPanelNew:OnBindWeapon(binder)
         local awakerCfg = self:_EquippedByPreviousAwaker(secondaryWeaponConfig.ID)
         if awakerCfg then
           local awakerName = LT.Text(awakerCfg.Name)
-          do return LT.Textf, "WeaponInvalidPrompt" end
-          return LT.Textf, "WeaponInvalidPrompt", awakerName
+          return LT.Textf("WeaponInvalidPrompt", awakerName)
         else
           local desc = self.awakerInfoModel:GetWeaponStateDesc(slotType.Secondary)
           return desc
@@ -432,12 +409,10 @@ function AwakerInfoPanelNew:OnBindWeapon(binder)
         return secondaryWeaponConfig.Icon
       end)
       childBinder:BindToImage(self.ui.Image_Quality_Secondary, function()
-        do return self.awakerInfoModel.GetWeaponQualityImage, self.awakerInfoModel end
-        return self.awakerInfoModel.GetWeaponQualityImage, self.awakerInfoModel, slotType.Secondary
+        return self.awakerInfoModel:GetWeaponQualityImage(slotType.Secondary)
       end)
     end, function()
-      do return self.awakerInfoModel.IsHaveWeapon, self.awakerInfoModel end
-      return self.awakerInfoModel.IsHaveWeapon, self.awakerInfoModel, CommonDefine.WeaponSlotType.Secondary
+      return self.awakerInfoModel:IsHaveWeapon(CommonDefine.WeaponSlotType.Secondary)
     end)
   end
 end
@@ -489,8 +464,7 @@ function AwakerInfoPanelNew:OnBindTrinket(binder)
       return trinketInfo.Icon
     end)
   end, function()
-    do return self.awakerInfoModel.IsShowTrinket end
-    return self.awakerInfoModel.IsShowTrinket, self.awakerInfoModel
+    return self.awakerInfoModel:IsShowTrinket()
   end)
 end
 

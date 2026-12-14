@@ -42,8 +42,7 @@ function CommonItemDetailTipsItem:OnBind(binder)
   self:_OnBindKeeperSkillInfo()
   self:_OnBindAttrInfo()
   binder:BindToVisible(self.ui.UI_Common_Btn_Lock, function()
-    do return self.model.ShowLockIcon end
-    return self.model.ShowLockIcon, self.model
+    return self.model:ShowLockIcon()
   end)
   binder:BindToVisible(self.ui.Group_Weapon, function()
     return self.model.itemType == ItemType.Weapon
@@ -54,8 +53,7 @@ function CommonItemDetailTipsItem:OnBind(binder)
   end)
   binder:BindToVisible(self.ui.Image_Possess, function()
     local showOwnTxtTypeGroup = DT.GetOriginalConstant("ItemTipsNum")
-    do return table.contains, showOwnTxtTypeGroup end
-    return table.contains, showOwnTxtTypeGroup, self.model.itemType
+    return table.contains(showOwnTxtTypeGroup, self.model.itemType)
   end)
   binder:BindToVisible(self.ui.Image_PlayerAvatar, function()
     local itemSubType = self.model.itemSubType
@@ -63,13 +61,11 @@ function CommonItemDetailTipsItem:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Possess, function()
     if not self.model.chosenItemData then
-      do return LT.Text end
-      return LT.Text, "", nil, nil, nil
+      return LT.Text("")
     end
     local tid = self.model.chosenItemData.tid
     local ownNum = ItemDataUtils.IsPayMoneyType(tid) and ItemDataUtils.GetPayMoneyTotalNum() or ItemDataUtils.GetItemNum(tid)
-    do return LT.Textf, "CommonTipsOwnedText" end
-    return LT.Textf, "CommonTipsOwnedText", ownNum
+    return LT.Textf("CommonTipsOwnedText", UICurrencyUtils.FormatTradeNum(ownNum))
   end)
   binder:BindToImage(self.ui.Image_Icon, function()
     local iconPath = self.model:GetItemIcon()
@@ -175,16 +171,14 @@ function CommonItemDetailTipsItem:OnBind(binder)
       end)
     end, function()
       local itemTid = self.model.chosenItemData and self.model.chosenItemData.tid or 0
-      do return ItemDataUtils.GetItemEndTimeByTid end
-      return ItemDataUtils.GetItemEndTimeByTid, itemTid
+      return ItemDataUtils.GetItemEndTimeByTid(itemTid)
     end)
   end
   binder:BindToRaw(function(childBinder, desc)
     childBinder:SetText(self.ui.Text_Normal_Desc, desc)
     StrUtils.SetPreferredHeight(self.ui.Text_Desc_Sec, 0)
   end, function()
-    do return self.model.GetItemDesc end
-    return self.model.GetItemDesc, self.model
+    return self.model:GetItemDesc()
   end)
   binder:BindCommonLockPrefab(self.ui.UI_Common_Btn_Lock, UI_Common_Btn_LockResource, function(isOn)
     self.model:ReqItemLock(isOn, function(lockState)
@@ -193,8 +187,7 @@ function CommonItemDetailTipsItem:OnBind(binder)
       end
     end)
   end, function()
-    do return self.model.GetItemLocked end
-    return self.model.GetItemLocked, self.model
+    return self.model:GetItemLocked()
   end)
   binder:BindToRaw(function(childBinder, n)
     if not n or 0 == n then
@@ -223,8 +216,7 @@ function CommonItemDetailTipsItem:OnBind(binder)
           local uiValue = self.ui.Textt_Main_Property_Count
           self:_SetAttr(childBinder, uiName, uiValue, attr)
         end, function()
-          do return weaponDetailModel.GetSecondaryAttr end
-          return weaponDetailModel.GetSecondaryAttr, weaponDetailModel
+          return weaponDetailModel:GetSecondaryAttr()
         end, nil)
         childBinder:SetActive(self.ui.Text_Weapon_Prim_Attr_Name_1, false)
         childBinder:SetActive(self.ui.Text_Weapon_Prim_Attr_Name_2, false)
@@ -245,19 +237,15 @@ function CommonItemDetailTipsItem:OnBind(binder)
             self.ui.Image_Max:SetActive(false)
           end
         end, function()
-          do return weaponDetailModel.GetWeaponlevel end
-          return weaponDetailModel.GetWeaponlevel, weaponDetailModel
+          return weaponDetailModel:GetWeaponlevel()
         end)
         if self.ui.Text_WeaponHave then
-          childBinder:BindToVisible(self.ui.Text_WeaponHave, function()
-            return self.model.showWeaponHave
-          end)
+          childBinder:SetActive(self.ui.Text_WeaponHave, true)
           childBinder:BindToText(self.ui.Text_WeaponHave, function()
-            if not self.model.showWeaponHave or not itemData then
+            if not itemData then
               return ""
             end
-            do return ItemDataUtils.GetWeaponOwnedDisplayText end
-            return ItemDataUtils.GetWeaponOwnedDisplayText, itemData.tid
+            return ItemDataUtils.GetWeaponOwnedDisplayText(itemData.tid)
           end)
         end
         childBinder:BindToRaw(function(_, value)
@@ -269,8 +257,7 @@ function CommonItemDetailTipsItem:OnBind(binder)
           self.ui.Text_Weapon_Desc_1:SetActive(false)
           self.ui.Text_Weapon_Desc_1:SetActive(true)
         end, function()
-          do return weaponDetailModel.GetStateDesc end
-          return weaponDetailModel.GetStateDesc, weaponDetailModel
+          return weaponDetailModel:GetStateDesc()
         end, nil)
         childBinder:BindToRaw(function(_, value)
           if "" == value then
@@ -280,15 +267,13 @@ function CommonItemDetailTipsItem:OnBind(binder)
           self.ui.Text_Weapon_Desc_2:SetActive(true)
           childBinder:SetText(self.ui.Text_Weapon_Desc_2, value)
         end, function()
-          do return weaponDetailModel.GetExclusiveDesc end
-          return weaponDetailModel.GetExclusiveDesc, weaponDetailModel
+          return weaponDetailModel:GetExclusiveDesc()
         end, nil)
         childBinder:BindToRaw(function(_, value)
           childBinder:SetActive(self.ui.Text_Desc_Sec, true)
           childBinder:SetText(self.ui.Text_Desc_Sec, value)
         end, function()
-          do return weaponDetailModel.GetStory end
-          return weaponDetailModel.GetStory, weaponDetailModel
+          return weaponDetailModel:GetStory()
         end)
         self.ui.Group_Weapon:SetActive(false)
         if self.ui then
@@ -309,8 +294,7 @@ function CommonItemDetailTipsItem:OnBind(binder)
       return ""
     end
     local level = self.model:GetItemLevel() or 0
-    do return string.format, "+%s" end
-    return string.format, "+%s", level
+    return string.format("+%s", level)
   end)
   local objTrinketMainAttr = self.ui.Prop_1
   binder:BindToVisible(objTrinketMainAttr, function()
@@ -347,8 +331,7 @@ function CommonItemDetailTipsItem:OnBind(binder)
     end
   end, function()
     if self.model.itemType == ItemType.Trinket then
-      do return self.model.GetMainAttr end
-      return self.model.GetMainAttr, self.model
+      return self.model:GetMainAttr()
     end
     return nil
   end)
@@ -672,8 +655,7 @@ function CommonItemDetailTipsItem:_OnBindKeeperSkillInfo()
       return ""
     end
     local tid = self.model.chosenItemData.tid
-    do return LT.Text, KeeperSkillUtils.GetKeeperSkillDesc(tid) end
-    return LT.Text, KeeperSkillUtils.GetKeeperSkillDesc(tid)
+    return LT.Text(KeeperSkillUtils.GetKeeperSkillDesc(tid))
   end)
   StrUtils.SetPreferredHeight(self.ui.Text_KeeperSkill_Desc, 0)
 end

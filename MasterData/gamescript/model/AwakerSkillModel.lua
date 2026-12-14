@@ -40,8 +40,7 @@ local function createAwakerSkillModelState(awakerModel)
   state.showSkillStory = false
   
   function state.skillMaxLevel()
-    do return state.GetMaxLevel, state, state.selectSlot end
-    return state.GetMaxLevel, state, state.selectSlot, state.mode
+    return state:GetMaxLevel(state.selectSlot, state.mode)
   end
   
   function state.needAwakerLevel()
@@ -94,16 +93,14 @@ local function createAwakerSkillModelState(awakerModel)
     if 0 == state.selectSlot then
       return 0
     end
-    do return state.GetSkillLevel, state, state.selectSlot end
-    return state.GetSkillLevel, state, state.selectSlot, state.mode
+    return state:GetSkillLevel(state.selectSlot, state.mode)
   end
   
   function state.seletSlotOriLevel()
     if 0 == state.selectSlot then
       return 0
     end
-    do return state.GetSlotLevel, state end
-    return state.GetSlotLevel, state, state.selectSlot
+    return state:GetSlotLevel(state.selectSlot)
   end
   
   function state.hasCoefficientTypelist()
@@ -192,8 +189,7 @@ local function createAwakerSkillModelState(awakerModel)
     local mode = state.mode
     local skillLevel = state.seletSlotOriLevel
     local tid = state:GetSkillTid(slot, mode)
-    do return AwakerDataUtils.GetSkillUpgradeCostItem, state.awakerTid, tid end
-    return AwakerDataUtils.GetSkillUpgradeCostItem, state.awakerTid, tid, skillLevel
+    return AwakerDataUtils.GetSkillUpgradeCostItem(state.awakerTid, tid, skillLevel)
   end
   
   function state.levelUpNeedMoneyData()
@@ -267,20 +263,19 @@ local function createAwakerSkillModelViews(data)
     end
     local awakerData = AwakerDataUtils.GetAwakerData(self.awakerTid)
     local stateText = ""
-    local careTypes = {Normal = true, Describe = true}
+    local careTypes = {
+      [CommonDefine.StateShowType.Normal] = true,
+      [CommonDefine.StateShowType.Describe] = true
+    }
     local stateInfoList = SkillUtils.GetSkillDescStateInfoList(awakerData, skill.tid, skill.level)
     for _, stateInfo in pairs(stateInfoList) do
       local stateCfg = DT.State[stateInfo.stateId]
-      if stateCfg and careTypes[stateInfo.ShowType] then
-        if LangTable.NeedJoinSpaceBetweenDesc() then
-          stateText = LangTable.JoinWesternDescSegment(stateText, StrUtils.ToWesternNoBreakNameText(stateInfo.name))
-        else
-          stateText = stateText .. stateInfo.name .. LT.Text("Dot")
-        end
+      if stateCfg and careTypes[stateCfg.ShowType] then
+        local showText = SkillUtils.GetStateAppendShowText(stateCfg, stateInfo.name, stateInfo.desc)
+        stateText = SkillUtils.AppendStateShowNameToDesc(stateText, showText)
       end
     end
-    do return LT.Text end
-    return LT.Text, stateText, pairs(stateInfoList)
+    return LT.Text(stateText)
   end
   
   function views:GetSkillTid(slot, _)
@@ -301,16 +296,14 @@ local function createAwakerSkillModelViews(data)
     end
     local _, potencyLevel = AwakerDataUtils.GetBreakAndPotencyLevel(awaker)
     local breakSkillLevel = AwakerDataUtils.GetBreakSkillLevel(awaker)
-    do return BattleSkillUtils.GetSkillName, DT.Skill[tid], breakSkillLevel end
-    return BattleSkillUtils.GetSkillName, DT.Skill[tid], breakSkillLevel, potencyLevel
+    return BattleSkillUtils.GetSkillName(DT.Skill[tid], breakSkillLevel, potencyLevel)
   end
   
   function views:GetSkillIcon(slot, _)
     local skill = self:GetSkillData(slot)
     if skill and skill.isSpecialSkill then
       local spSkillTid = self:GetSpecialSkillTidByAwaker()
-      do return AwakerDataUtils.GetSpecialSkillIcon end
-      return AwakerDataUtils.GetSpecialSkillIcon, spSkillTid
+      return AwakerDataUtils.GetSpecialSkillIcon(spSkillTid)
     end
     local iconName = DT.GetOriginalConstant("AwakerSkillIconName")[slot]
     return AwakerDataUtils.GetSkillIconPrefix() .. iconName
@@ -322,8 +315,7 @@ local function createAwakerSkillModelViews(data)
     if not config then
       return nil
     end
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, config.AwakerID
+    return AwakerDataUtils.GetLittleIcon(config.AwakerID)
   end
   
   function views:GetSkillLevel(slot, _)
@@ -335,8 +327,7 @@ local function createAwakerSkillModelViews(data)
       return 0
     end
     if skill.isSpecialSkill then
-      do return self.GetSlotLevel, self end
-      return self.GetSlotLevel, self, slot
+      return self:GetSlotLevel(slot)
     end
     return skill.level or 0
   end
@@ -407,8 +398,7 @@ local function createAwakerSkillModelViews(data)
     end
     local _, potencyLevel = AwakerDataUtils.GetBreakAndPotencyLevel(awaker)
     local breakSkillLevel = AwakerDataUtils.GetBreakSkillLevel(awaker)
-    do return BattleSkillUtils.GetSkillCost, cfg, breakSkillLevel end
-    return BattleSkillUtils.GetSkillCost, cfg, breakSkillLevel, potencyLevel
+    return BattleSkillUtils.GetSkillCost(cfg, breakSkillLevel, potencyLevel)
   end
   
   function views:GetSpecialSkillTidByAwaker()
@@ -416,23 +406,20 @@ local function createAwakerSkillModelViews(data)
     if not awakerTid then
       return ""
     end
-    do return AwakerDataUtils.GetSpeciallSkillIdByAwaker end
-    return AwakerDataUtils.GetSpeciallSkillIdByAwaker, awakerTid
+    return AwakerDataUtils.GetSpeciallSkillIdByAwaker(awakerTid)
   end
   
   function views:GetSkillStory(slot, mode)
     local skill = self:GetSkillData(slot)
     if skill and skill.isSpecialSkill then
       local spSkillTid = self:GetSpecialSkillTidByAwaker()
-      do return AwakerDataUtils.GetSpecialSkillWorldDesc end
-      return AwakerDataUtils.GetSpecialSkillWorldDesc, spSkillTid, nil, nil, nil, nil
+      return AwakerDataUtils.GetSpecialSkillWorldDesc(spSkillTid)
     end
     local tid = self:GetSkillTid(slot, mode)
     assert(nil ~= tid, string.format("技能配置id为空: %s, %s", slot, mode))
     local cfg = DT.Skill[tid]
     assert(nil ~= cfg, "找不到技能配置:" .. tostring(tid))
-    do return LT.Text end
-    return LT.Text, cfg.AwakerSkillBackgroundStory, "找不到技能配置:" .. tostring(tid), tostring(tid), tid
+    return LT.Text(cfg.AwakerSkillBackgroundStory)
   end
   
   function views:IsSkillLevelMax(slot, _)

@@ -13,13 +13,11 @@ function RailWayTaskView:_GetTargetTaskSvrIdx()
 end
 
 function RailWayTaskView:_GetParentTaskTidList()
-  do return DT.GetOriginalConstant end
-  return DT.GetOriginalConstant, "RailWayTaskGroup"
+  return DT.GetOriginalConstant("RailWayTaskGroup")
 end
 
 function RailWayTaskView:_GetParentTaskTitle(taskTid)
-  do return LT.Text, TaskCfgUtils.GetCfgField("Name", taskTid) end
-  return LT.Text, TaskCfgUtils.GetCfgField("Name", taskTid)
+  return LT.Text(TaskCfgUtils.GetCfgField("Name", taskTid))
 end
 
 return RailWayTaskView

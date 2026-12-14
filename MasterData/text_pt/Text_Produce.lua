@@ -12,82 +12,86 @@ local Text_Produce = readonly({
     Text = "Bondade dos cidadãos"
   },
   Produce_44283_UnlockTips = {
-    Text = "Desbloqueado após ativar o \"Método Fácil\" em \"Ressonância: Fork da Alma\""
+    Text = "Ativar \"Modo Relaxado\" após \"Ressonância: Bifurcação da Alma\""
   },
   Produce_44283_WorldviewText = {
-    Text = "Almas Cinzas Regozijam-se: O Pai nos ensina a tratar os outros com bondade. Qual a melhor maneira de mostrar amor do que através de uma venda de caridade?\nVenha aqui para reivindicar seus cupons de caridade e deixe sua boa vontade se espalhar através de papel e bens."
+    Text = [[
+Almas cinzentas se alegraram: o Pai nos ensinou a tratar os outros com bondade. O que poderia mostrar mais amor do que uma venda de caridade?
+Venha pegar seu cupom de caridade aqui e deixe sua bondade se espalhar com os produtos]]
   },
   Produce_47535_Name = {
-    Text = "Armazenamento de Aresta"
+    Text = "Armazenamento de Borda"
   },
   Produce_47535_UnlockTips = {
-    Text = "Desbloqueado após ativar \"Diagnóstico: Transtorno Dissociativo de Identidade\" em \"Ressonância: Síndrome de Separação\""
+    Text = "Desbloqueado ao ativar \"Diagnóstico: Esquizofrenia\" em \"Ressonância: Síndrome de Separação\""
   },
   Produce_47535_WorldviewText = {
-    Text = "O Sistema Límbico, também conhecido como o \"Cérebro dos Mamíferos Antigos\", armazena emoções em vez de instintos. Esta é a área mais abundante dentro do cérebro de \"24\", que está aberta a todos os forasteiros."
+    Text = "O sistema de borda, também conhecido como \"cérebro de mamífero antigo\", armazena emoções em vez de instintos. Esta é a área mais rica do cérebro \"24\", aberta a todos os intrusos"
   },
   Produce_52089_Name = {
-    Text = "Decreto do soberano"
+    Text = "Decreto do Rei"
   },
   Produce_52089_UnlockTips = {
-    Text = "Desbloqueado após ativar o \"Teste Sacrificial\" em \"Ressonância: Ritual Abissal\""
+    Text = "Desbloqueado ao ativar \"Prova de Sacrifício\" em \"Ressonância: Ritual do Abismo\""
   },
   Produce_52089_WorldviewText = {
-    Text = "O Rei da Lemúria repousa no trono sagrado. Você espera que o Rei desperte e entregue decretos divinos do reino dos sonhos ao Seu povo."
+    Text = "O rei de Lemoria dorme no trono sagrado. Você espera, espera que o rei acorde e traga os decretos sagrados dos sonhos para seu povo"
   },
   Produce_55173_Name = {
     Text = "Beijo da Musa"
   },
   Produce_55173_UnlockTips = {
-    Text = "Desbloqueado após ativar \"Tudo Cresce\" em \"Ressonância: Elegia do Jardim\""
+    Text = "Desbloqueado ao ativar \"Crescimento de Tudo\" em \"Ressonância: Elegia do Jardim\""
   },
   Produce_55173_WorldviewText = {
-    Text = "Vagueie pelo mundo da poesia e experimente o batismo da beleza.\nQuando menos esperar, a Musa beijará sua testa."
+    Text = "Navegue pelo mundo dos poemas, sinta a beleza.\nEm um momento inesperado, a musa beijará sua testa"
   },
   Produce_56437_Name = {
-    Text = "Decreto do soberano"
+    Text = "Decreto do Rei"
   },
   Produce_56437_UnlockTips = {
-    Text = "Desbloqueado após ativar o \"Teste Sacrificial\" em \"Ressonância: Ritual Abissal\""
+    Text = "Desbloqueado ao ativar \"Prova de Sacrifício\" em \"Ressonância: Ritual do Abismo\""
   },
   Produce_56437_WorldviewText = {
-    Text = "O Rei da Lemúria repousa no trono sagrado. Você espera que o Rei desperte e entregue decretos divinos do reino dos sonhos ao Seu povo."
+    Text = "O rei de Lemoria dorme no trono sagrado. Você espera, espera que o rei acorde e traga os decretos sagrados dos sonhos para seu povo"
   },
   Produce_56438_Name = {
     Text = "Bondade dos cidadãos"
   },
   Produce_56438_UnlockTips = {
-    Text = "Desbloqueado após ativar o \"Método Fácil\" em \"Ressonância: Fork da Alma\""
+    Text = "Ativar \"Modo Relaxado\" após \"Ressonância: Bifurcação da Alma\""
   },
   Produce_56438_WorldviewText = {
-    Text = "Almas Cinzas Regozijam-se: O Pai nos ensina a tratar os outros com bondade. Qual a melhor maneira de mostrar amor do que através de uma venda de caridade?\nVenha aqui para reivindicar seus cupons de caridade e deixe sua boa vontade se espalhar através de papel e bens."
+    Text = [[
+Almas cinzentas se alegraram: o Pai nos ensinou a tratar os outros com bondade. O que poderia mostrar mais amor do que uma venda de caridade?
+Venha pegar seu cupom de caridade aqui e deixe sua bondade se espalhar com os produtos]]
   },
   Produce_56439_Name = {
-    Text = "Armazenamento de Aresta"
+    Text = "Armazenamento de Borda"
   },
   Produce_56439_UnlockTips = {
-    Text = "Desbloqueado após ativar \"Diagnóstico: Transtorno Dissociativo de Identidade\" em \"Ressonância: Síndrome de Separação\""
+    Text = "Desbloqueado ao ativar \"Diagnóstico: Esquizofrenia\" em \"Ressonância: Síndrome de Separação\""
   },
   Produce_56439_WorldviewText = {
-    Text = "O Sistema Límbico, também conhecido como o \"Cérebro dos Mamíferos Antigos\", armazena emoções em vez de instintos. Esta é a área mais abundante dentro do cérebro de \"24\", que está aberta a todos os forasteiros."
+    Text = "O sistema de borda, também conhecido como \"cérebro de mamífero antigo\", armazena emoções em vez de instintos. Esta é a área mais rica do cérebro \"24\", aberta a todos os intrusos"
   },
   Produce_88982_Name = {
     Text = "Sonho Voador"
   },
   Produce_88982_WorldviewText = {
-    Text = "Este é o sonho de Castor, vagando pelo subterrâneo escuro durante noites infinitas, buscando constantemente aquela saída que irradia uma luz quente. Por favor, siga-o, acompanhe-o e guie-o em direção a esse futuro esperançoso."
+    Text = "Este é o sonho de Cástor, que já vagou por incontáveis noites nas profundezas escuras, incessantemente à procura da saída que emana uma luz calorosa. Por favor, siga-o, acompanhe-o, conduza-o em direção a esse futuro esperançoso."
   },
   Produce_95258_Name = {
-    Text = "A fogueira silenciosa"
+    Text = "Banquete Silencioso"
   },
   Produce_95258_WorldviewText = {
-    Text = "Este banquete não tem caos, nem clamor, apenas a nostalgia do passado. O vinho nas taças é tão delicioso que ninguém quer acordar."
+    Text = "Este banquete não tem confusão, não tem barulho, apenas traz lembranças nostálgicas do passado. O vinho na taça é tão saboroso que ninguém deseja acordar."
   },
   Produce_97706_Name = {
-    Text = "Texto temporário"
+    Text = "Profanação de Oração Desenfreada"
   },
   Produce_97706_WorldviewText = {
-    Text = "Texto temporário"
+    Text = "Incontáveis tentáculos se enrolaram na oração profana, enquanto os Marchadores de Mares dançavam freneticamente na maré de sangue do líquido fetal do Pai de Todos. Ele retornará, Ele despertará!\nPara este grande renascimento, o sacrifício é insignificante, a agonia é trivial. Cante, cante para sempre no ciclo sem fim!"
   }
 })
 return Text_Produce

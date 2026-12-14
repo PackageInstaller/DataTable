@@ -18,46 +18,36 @@ function TentacleModeSwitch:OnBind(binder)
     self:Close()
   end)
   binder:BindToText(self.ui.text_Title, function()
-    do return LT.Text end
-    return LT.Text, "TentacleModeSwitchTips"
+    return LT.Text("TentacleModeSwitchTips")
   end)
   binder:BindToText(self.ui.Text_Name_Combat, function()
-    do return LT.Text end
-    return LT.Text, self:_GetOceanModeInfoCfg(BattleConst.OceanModel.OceanModel1).Name, self, BattleConst.OceanModel.OceanModel1
+    return LT.Text(self:_GetOceanModeInfoCfg(BattleConst.OceanModel.OceanModel1).Name)
   end)
   binder:BindToText(self.ui.Text_Active_Combat, function()
-    do return self._GetOceanModeSkillDesc, self end
-    return self._GetOceanModeSkillDesc, self, BattleConst.OceanModel.OceanModel1
+    return self:_GetOceanModeSkillDesc(BattleConst.OceanModel.OceanModel1)
   end)
   binder:BindToText(self.ui.Text_Activate, function()
-    do return LT.Text end
-    return LT.Text, "TentacleModeSwitchNew"
+    return LT.Text("TentacleModeSwitchNew")
   end)
   binder:BindButtonClick(self.ui.Btn_Click_Combat, System.fn(self, self._OnClickOceanMode1))
   binder:BindToText(self.ui.Text_Name_Defense, function()
-    do return LT.Text end
-    return LT.Text, self:_GetOceanModeInfoCfg(BattleConst.OceanModel.OceanModel2).Name, self, BattleConst.OceanModel.OceanModel2
+    return LT.Text(self:_GetOceanModeInfoCfg(BattleConst.OceanModel.OceanModel2).Name)
   end)
   binder:BindToText(self.ui.Text_Active_Activate, function()
-    do return self._GetOceanModeSkillDesc, self end
-    return self._GetOceanModeSkillDesc, self, BattleConst.OceanModel.OceanModel2
+    return self:_GetOceanModeSkillDesc(BattleConst.OceanModel.OceanModel2)
   end)
   binder:BindButtonClick(self.ui.Btn_Click_Defense, System.fn(self, self._OnClickOceanMode2))
   binder:BindToText(self.ui.Text_Name_Frantic, function()
-    do return LT.Text end
-    return LT.Text, self:_GetOceanModeInfoCfg(BattleConst.OceanModel.OceanModel3).Name, self, BattleConst.OceanModel.OceanModel3
+    return LT.Text(self:_GetOceanModeInfoCfg(BattleConst.OceanModel.OceanModel3).Name)
   end)
   binder:BindToText(self.ui.Text_Active_Describe, function()
-    do return self._GetOceanModeSkillDesc, self end
-    return self._GetOceanModeSkillDesc, self, BattleConst.OceanModel.OceanModel3
+    return self:_GetOceanModeSkillDesc(BattleConst.OceanModel.OceanModel3)
   end)
   binder:BindToText(self.ui.Text_Disable_Frantic, function()
-    do return LT.Text end
-    return LT.Text, "TentacleModeSwitchCondString"
+    return LT.Text("TentacleModeSwitchCondString")
   end)
   binder:BindToText(self.ui.Text_Disable_Defense, function()
-    do return LT.Text end
-    return LT.Text, "TentacleModeSwitchCondString"
+    return LT.Text("TentacleModeSwitchCondString")
   end)
   binder:BindButtonClick(self.ui.Btn_Click_Frantic, System.fn(self, self._OnClickOceanMode3))
   binder:BindToVisible(self.ui.Image_Select_Frantic, function()
@@ -70,8 +60,7 @@ function TentacleModeSwitch:OnBind(binder)
     return not self:_IsDefenseInCd()
   end)
   binder:BindToVisible(self.ui.Image_Disable_Defense, function()
-    do return self._IsDefenseInCd end
-    return self._IsDefenseInCd, self
+    return self:_IsDefenseInCd()
   end)
   local combatAutoComp = AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_Active_Combat, 0, 0, 0, nil, true)
   local activateAutoComp = AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_Active_Activate, 0, 0, 0, nil, true)

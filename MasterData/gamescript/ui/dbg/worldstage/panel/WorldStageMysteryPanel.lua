@@ -19,8 +19,7 @@ function WorldStageMysteryPanel:OnBind(binder)
   binder:BindButtonClick(self.ui.Btn_Refresh, System.fn(self, self.BtnFresh))
   binder:SetText(self.ui.Text_Refresh_1, "")
   binder:BindToText(self.ui.Text_Refresh_2, function()
-    do return string.format, (LT.Text("Battle_Acount_8")) end
-    return string.format, LT.Text("Battle_Acount_8"), self.shopData.refreshCount
+    return string.format(LT.Text("Battle_Acount_8"), self.shopData.refreshCount)
   end)
   self:UpdateView()
 end

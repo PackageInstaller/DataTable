@@ -40,8 +40,7 @@ function PlayerDataExpression:GetStateLayer(stateId)
     end
     return 0
   else
-    do return StateDataUtils.GetLayer end
-    return StateDataUtils.GetLayer, stateId, 0, ipairs(stateList)
+    return StateDataUtils.GetPlayerStateLayer(stateId)
   end
 end
 

@@ -619,7 +619,7 @@ local Text_MonsterConfig = readonly({
     Text = "\"Côn trùng thôi miên\""
   },
   MonsterConfig_129799_Desc = {
-    Text = "Trời ơi! Cuốn 《Bản ghi tội phạm Lentiennam》của tôi để đâu rồi?! Đây là cuốn sách tôi đã phải trải qua bao khó khăn mới mượn được từ đồn cảnh sát — trong tiếng than vãn của thủ thư, nữ pháp sư Kassia đang từ biển kiến thức, hấp thụ những 「cảm xúc」mới."
+    Text = "Trời ơi! Cuốn \"Bản ghi tội phạm Lentiennam\"của tôi để đâu rồi?! Đây là cuốn sách tôi đã phải trải qua bao khó khăn mới mượn được từ đồn cảnh sát — trong tiếng than vãn của thủ thư, nữ pháp sư Kassia đang từ biển kiến thức, hấp thụ những \"cảm xúc\"mới."
   },
   MonsterConfig_129799_MonsterName = {
     Text = "\"Phù thủy\""
@@ -679,22 +679,22 @@ local Text_MonsterConfig = readonly({
     Text = "Bầy Hàn Châu"
   },
   MonsterConfig_131421_Desc = {
-    Text = "Chúng bắt chước dáng đi của Hàn Châu, nhưng không có sợi tơ nào để bám víu. Những tôi tớ vô chủ, phụng sự một tương lai đã bị xóa bỏ."
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "Bầy Nhện Uyên Ngục"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "Tập hợp của Hàn Châu, phân tử của lưới vận mệnh. Thứ được ngưng tụ từ vô số thân nhện ấy, chính là vận mệnh."
   },
-  MonsterConfig_131422_MonsterName = {
+  MonsterConfig_131421_MonsterName = {
     Text = "Bầy Hàn Châu"
   },
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131422_Desc = {
     Text = "Chúng bắt chước dáng đi của Hàn Châu, nhưng không có sợi tơ nào để bám víu. Những tôi tớ vô chủ, phụng sự một tương lai đã bị xóa bỏ."
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "Bầy Nhện Uyên Ngục"
+  },
+  MonsterConfig_131423_Desc = {
+    Text = "Tập hợp của Hàn Châu, phân tử của lưới vận mệnh. Thứ được ngưng tụ từ vô số thân nhện ấy, chính là vận mệnh."
+  },
+  MonsterConfig_131423_MonsterName = {
+    Text = "Bầy Hàn Châu"
   },
   MonsterConfig_131424_Desc = {
     Text = "Tập hợp của Hàn Châu, phân tử của lưới vận mệnh. Thứ được ngưng tụ từ vô số thân nhện ấy, chính là vận mệnh."
@@ -703,10 +703,10 @@ local Text_MonsterConfig = readonly({
     Text = "Bầy Hàn Châu"
   },
   MonsterConfig_131425_Desc = {
-    Text = "Tập hợp của Hàn Châu, phân tử của lưới vận mệnh. Thứ được ngưng tụ từ vô số thân nhện ấy, chính là vận mệnh."
+    Text = "Chúng bắt chước dáng đi của Hàn Châu, nhưng không có sợi tơ nào để bám víu. Những tôi tớ vô chủ, phụng sự một tương lai đã bị xóa bỏ."
   },
   MonsterConfig_131425_MonsterName = {
-    Text = "Bầy Hàn Châu"
+    Text = "Bầy Nhện Uyên Ngục"
   },
   MonsterConfig_131426_Desc = {
     Text = "Chúng bắt chước dáng đi của Hàn Châu, nhưng không có sợi tơ nào để bám víu. Những tôi tớ vô chủ, phụng sự một tương lai đã bị xóa bỏ."
@@ -727,16 +727,16 @@ local Text_MonsterConfig = readonly({
     Text = "Bầy Nhện Uyên Ngục"
   },
   MonsterConfig_131429_Desc = {
-    Text = "Chúng bắt chước dáng đi của Hàn Châu, nhưng không có sợi tơ nào để bám víu. Những tôi tớ vô chủ, phụng sự một tương lai đã bị xóa bỏ."
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "Bầy Nhện Uyên Ngục"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "Tập hợp của Hàn Châu, phân tử của lưới vận mệnh. Thứ được ngưng tụ từ vô số thân nhện ấy, chính là vận mệnh."
   },
-  MonsterConfig_131430_MonsterName = {
+  MonsterConfig_131429_MonsterName = {
     Text = "Bầy Hàn Châu"
+  },
+  MonsterConfig_131430_Desc = {
+    Text = "Chúng bắt chước dáng đi của Hàn Châu, nhưng không có sợi tơ nào để bám víu. Những tôi tớ vô chủ, phụng sự một tương lai đã bị xóa bỏ."
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "Bầy Nhện Uyên Ngục"
   },
   MonsterConfig_131431_Desc = {
     Text = "Chúng bắt chước dáng đi của Hàn Châu, nhưng không có sợi tơ nào để bám víu. Những tôi tớ vô chủ, phụng sự một tương lai đã bị xóa bỏ."
@@ -1715,13 +1715,13 @@ local Text_MonsterConfig = readonly({
     Text = "\"Hồi ức xa xôi\""
   },
   MonsterConfig_14091_Desc = {
-    Text = "Các kẻ biến hình đã chọn cơ thể này, cổ xưa và vĩnh hằng. Hãy cảnh giác với những đợt tấn công mang tính ký sinh của chúng."
+    Text = "Những kẻ biến hình đã chọn thể xác này, cổ xưa và trường tồn. Hãy cẩn thận với đòn tấn công ký sinh của chúng."
   },
   MonsterConfig_14091_MonsterName = {
     Text = "Đồ vật trong biển"
   },
   MonsterConfig_14092_Desc = {
-    Text = "Những kẻ biến hình đã chọn cơ thể này, linh hoạt và kiên cường. Cẩn thận với các cuộc tấn công ký sinh của chúng."
+    Text = "Những kẻ biến hình đã chọn thể xác này, linh hoạt và dẻo dai. Hãy cẩn thận với đòn tấn công ký sinh của chúng."
   },
   MonsterConfig_14092_MonsterName = {
     Text = "Đồ vật trong biển"
@@ -2042,8 +2042,90 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "Bầy Săn Hati"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "\"Sán Khổng Lồ\""
+  MonsterConfig_150109_Desc = {
+    Text = "Ngài là ước vọng. Ngài là tham ăn. Ngài là tham lam.\nNgài là núi."
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "\"Sâu Của Núi\""
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "Quái vật ăn mòn vật chứa"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "Quái vật ăn mòn vật chứa"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "Quái vật thực vật ăn mòn B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "Quái vật thực vật ăn mòn A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "Quái vật thực vật ăn mòn tinh anh"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "Thủ lĩnh quái vật thực vật ăn mòn"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "Quái vật thực vật ăn mòn A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "Quái vật thực vật ăn mòn B"
+  },
+  MonsterConfig_153213_MonsterName = {Text = "Nephreya"},
+  MonsterConfig_153987_MonsterName = {
+    Text = "Văn bản giữ chỗ tạm thời"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "Văn bản giữ chỗ tạm thời"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "Văn bản giữ chỗ tạm thời"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "Văn bản tạm thời"
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "Văn bản giữ chỗ tạm thời"
   },
   MonsterConfig_20789_Desc = {
     Text = "Các học sinh Misaque đã bị dung dịch rỗng rỗng làm tổn hại nặng nề, vẻ ngoài thảm hại."
@@ -2180,7 +2262,7 @@ local Text_MonsterConfig = readonly({
     Text = "\"Sát thủ sọ\""
   },
   MonsterConfig_23773_Desc = {
-    Text = "Trời ơi! Cuốn 《Bản ghi tội phạm Lentiennam》của tôi để đâu rồi?! Đây là cuốn sách tôi đã phải trải qua bao khó khăn mới mượn được từ đồn cảnh sát — trong tiếng than vãn của thủ thư, nữ pháp sư Kassia đang từ biển kiến thức, hấp thụ những 「cảm xúc」mới."
+    Text = "Trời ơi! Cuốn \"Bản ghi tội phạm Lentiennam\"của tôi để đâu rồi?! Đây là cuốn sách tôi đã phải trải qua bao khó khăn mới mượn được từ đồn cảnh sát — trong tiếng than vãn của thủ thư, nữ pháp sư Kassia đang từ biển kiến thức, hấp thụ những \"cảm xúc\"mới."
   },
   MonsterConfig_23773_MonsterName = {
     Text = "\"Phù thủy\""
@@ -2902,7 +2984,7 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_60100_Desc = {
     Text = "Một trò đùa."
   },
-  MonsterConfig_60100_MonsterName = {Text = "「N?」"},
+  MonsterConfig_60100_MonsterName = {Text = "\"N?\""},
   MonsterConfig_60101_Desc = {
     Text = "Lãnh đạo xuất sắc của buổi kiểm duyệt, đội trưởng bảo vệ của đèn dẫn đường. Cô ấy canh gác ngọn đèn, cho đến khi ánh sáng lan tỏa đến mọi ngóc ngách."
   },

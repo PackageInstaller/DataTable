@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Erweiterter Widerhall>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "Nach dem Ausspielen verlieren alle Feinde [Arg1] temporäre <PowerIconKeywords:Kraft>"
+    Text = "Fügt beim Spielen allen Gegnern [Arg1] Temp. <ExhaustionIconKeywords:STR▼> zu."
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:Erschöpfung>"
@@ -153,7 +153,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Schwäche>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "Nach dem Ausspielen verlieren alle Feinde [Arg1] temporäre <PowerIconKeywords:Kraft>"
+    Text = "Fügt beim Spielen allen Gegnern [Arg1] Temp. <ExhaustionIconKeywords:STR▼> zu."
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:Erweiterte Erschöpfung>"
@@ -243,37 +243,37 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Geburt>"
   },
   EnchantConfig_59530_Desc = {
-    Text = "Spiele es und lege dann alle anderen Karten außer diesem Erwecker ab, gewinne 5 zufällige Nicht-Erwecker-Karten; dies tritt nur einmal pro Kampf in Kraft."
+    Text = "Nach dem Spielen lege nicht zugehörige Handkarten des Erweckers ab, um gleich viele zufällige Karten zu erhalten, die Prägung in diesem Kampf wird unwirksam"
   },
   EnchantConfig_59530_Name = {
     Text = "<OrangeQuality:Freude der Erkenntnis>"
   },
   EnchantConfig_59531_Desc = {
-    Text = "Spiele es und ziehe dann 2 Karten, ihre Arithmetica-Kosten reduzieren die tatsächlichen Kosten für Abdruckkarten; dies tritt nur einmal pro Kampf in Kraft."
+    Text = "Der Kostenverbrauch der Befehlskarte erhöht sich um +1. Ziehe 3 Karten, nachdem du sie gespielt hast, und reduziere ihre Kostenverbrauch auf den der Befehlskarte, die Siegel sind in diesem Kampf nicht wirksam"
   },
   EnchantConfig_59531_Name = {
     Text = "<OrangeQuality:Weisheit der Erkenntnis>"
   },
   EnchantConfig_59532_Desc = {
-    Text = "Nach dem Spielen fülle die Handkarten mit einer ursprünglichen Kopie, die <NothingnessIconKeywords: Nichtigkeit> und <DepleteIconKeywords: Verbrauch> hat. Die Prägung in diesem Kampf wird unwirksam"
+    Text = "Nach dem Spielen fülle die Handkarten mit einer ursprünglichen Kopie, die <RetainIconKeywords: Nichtigkeit> und <DepleteIconKeywords: Verbrauch> hat. Die Prägung in diesem Kampf wird unwirksam"
   },
   EnchantConfig_59532_Name = {
     Text = "<OrangeQuality:Zuchtprinzip>"
   },
   EnchantConfig_67415_Desc = {
-    Text = "Spiele es und lege dann alle anderen Karten außer diesem Erwecker ab, gewinne 5 zufällige Nicht-Erwecker-Karten; dies tritt nur einmal pro Kampf in Kraft."
+    Text = "Nach dem Spielen lege nicht zugehörige Handkarten des Erweckers ab, um gleich viele zufällige Karten zu erhalten, die Prägung in diesem Kampf wird unwirksam"
   },
   EnchantConfig_67415_Name = {
-    Text = "<RedQuality:Adv. Lex Volis>"
+    Text = "<RedQuality:Prinzipien der fortgeschrittenen Freude>"
   },
   EnchantConfig_67416_Desc = {
-    Text = "Spiele es und ziehe dann 4 Karten, ihre Arithmetica-Kosten reduzieren die tatsächlichen Kosten für Abdruckkarten; dies tritt nur einmal pro Kampf in Kraft."
+    Text = "Verbrauch von Orison-Karten-Arithmetica +1. Nach dem Ausspielen ziehe 5 Karten, senke ihren Verbrauch auf das Niveau der Orison-Karte, diese bleibt im aktuellen Kampf wirkungslos"
   },
   EnchantConfig_67416_Name = {
-    Text = "<RedQuality:Adv. Lex Nous>"
+    Text = "<RedQuality:Prinzip der fortgeschrittenen Weisheit>"
   },
   EnchantConfig_67417_Desc = {
-    Text = "Beim Spielen erhalte 3 arithmetische Kosten -1 und füge <RetainIconKeywords:Retain> und <DepleteIconKeywords:Exhaust> Basiskopien hinzu, nur einmal pro Kampf wirksam."
+    Text = "Spiele, um 3 Arithmetica-Kosten –1 zu erhalten und <RetainIconKeywords:Behalten> und <DepleteIconKeywords:Verbrauch> als Basiskopien anzuhängen, nur einmal pro Kampf wirksam."
   },
   EnchantConfig_67417_Name = {
     Text = "<RedQuality: Hohe Fortpflanzung.>"

@@ -13,8 +13,7 @@ end
 function WeaponEnhanceCompEx:OnBind(binder)
   self.binder = binder
   binder:BindToText(self.ui.Text_Weapon_Name, function()
-    do return self.model.GetWeaponName end
-    return self.model.GetWeaponName, self.model
+    return self.model:GetWeaponName()
   end)
   self:_OnBindRefineUI(binder)
   if self.model:HasOwner() then
@@ -63,8 +62,7 @@ function WeaponEnhanceCompEx:OnBind(binder)
       self.binder:SetZ1Toggle(self.ui.Toggle_Backtrack, true)
     end
   end, function()
-    do return ItemDataUtils.IsShowRefineBtn end
-    return ItemDataUtils.IsShowRefineBtn, self.model.weapon.uid
+    return ItemDataUtils.IsShowRefineBtn(self.model.weapon.uid)
   end)
   binder:BindToRaw(function(cb2, weapon, o)
     cb2:BindToRaw(function(childBinder, isOpenBackTrack)
@@ -78,12 +76,10 @@ function WeaponEnhanceCompEx:OnBind(binder)
         end
         local ui = UI_Common_Toggle_ListResource(self.ui.Toggle_Backtrack)
         childBinder:BindComponent(RedDotComponent(ui.Com_RedDot_UnSelect, CommonDefine.RedDotType.Dot, function()
-          do return RedPointDataUtils.IsBackTrackShowRed end
-          return RedPointDataUtils.IsBackTrackShowRed, weapon.uid
+          return RedPointDataUtils.IsBackTrackShowRed(weapon.uid)
         end))
         childBinder:BindComponent(RedDotComponent(ui.Com_RedDot_Select, CommonDefine.RedDotType.Dot, function()
-          do return RedPointDataUtils.IsBackTrackShowRed end
-          return RedPointDataUtils.IsBackTrackShowRed, weapon.uid
+          return RedPointDataUtils.IsBackTrackShowRed(weapon.uid)
         end))
       else
         self.ui.Toggle_Backtrack:SetActive(false)

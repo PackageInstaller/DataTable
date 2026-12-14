@@ -64,7 +64,7 @@ local Text_StageGroup = readonly({
   },
   StageGroup_118157_Name = {Text = "Paradiso"},
   StageGroup_118157_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_118158_Desc = {
     Text = "L'imponente nave da crociera \"Paradise\" è la dimora dell'Ordine dei Navigatori, che solcano l'oceano sconfinato.\nOffri i tuoi desideri su questa nave, e la felicità che cerchi non avrà mai fine."
@@ -249,7 +249,7 @@ local Text_StageGroup = readonly({
     Text = "Teatro del Fato"
   },
   StageGroup_125685_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_126265_Name = {
     Text = "Niente Spoiler"
@@ -367,7 +367,9 @@ Tu non fai eccezione.]]
   StageGroup_130895_Desc = {
     Text = "A chi è avido, di più viene concesso; a chi si accontenta facilmente, tutto ciò che un tempo possedeva viene strappato via.\nQuando contempliamo l'oceano, non ne contempliamo soltanto la vastità e la bellezza; l'oceano inghiotte le memorie, l'oceano inghiotte la paura, e tutti i punti di convergenza delle sue correnti svaniscono in un istante.\nL'oceano ti chiama, a sprofondare nell'eterna solitudine del silenzio."
   },
-  StageGroup_130895_Name = {Text = "Indulgenza"},
+  StageGroup_130895_Name = {
+    Text = "Mai più la riva"
+  },
   StageGroup_130895_TypeText = {
     Text = "Immersione nella Psiche"
   },
@@ -654,7 +656,7 @@ In una di esse, hai vissuto una vita lunga e felice.]]
     Text = "Quando la Montagna Banchetta"
   },
   StageGroup_146256_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_146257_Desc = {
     Text = "Le montagne si ergono ai confini del mondo.\nSulle distese di ghiaccio e Neve perenni, un'antica Fame si sta risvegliando dal suo lungo Sopore.\nLa montagna spalanca le fauci, lasciando emergere una risata bassa e beffarda.\nAspetta con pazienza — i portatori del Desiderio sono già in cammino verso il banchetto."
@@ -663,87 +665,6 @@ In una di esse, hai vissuto una vita lunga e felice.]]
     Text = "Quando la Montagna Banchetta"
   },
   StageGroup_146257_TypeText = {Text = "Indagine"},
-  StageGroup_146787_Desc = {
-    Text = "Le generazioni passate non sono ricordate da nessuno, e quelle future non saranno ricordate da chi verrà dopo.\nL'attaccamento a ciò che è perduto è come inseguire il vento, perciò odio la vita."
-  },
-  StageGroup_146787_Name = {
-    Text = "Racconto dei Cinque Giorni"
-  },
-  StageGroup_146787_TypeText = {
-    Text = "Immersione nella Psiche"
-  },
-  StageGroup_146788_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146788_TypeText = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146789_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146789_TypeText = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146790_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146790_TypeText = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146791_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146791_TypeText = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146792_Desc = {
-    Text = "Le generazioni passate non sono ricordate da nessuno, e quelle future non saranno ricordate da chi verrà dopo.\nL'attaccamento a ciò che è perduto è come inseguire il vento, perciò odio la vita."
-  },
-  StageGroup_146792_Name = {
-    Text = "Racconto dei Cinque Giorni"
-  },
-  StageGroup_146792_TypeText = {
-    Text = "Immersione nella Psiche"
-  },
-  StageGroup_146793_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146793_TypeText = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146794_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146794_TypeText = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146795_Desc = {
-    Text = "Le generazioni passate non sono ricordate da nessuno, e quelle future non saranno ricordate da chi verrà dopo.\nL'attaccamento a ciò che è perduto è come inseguire il vento, perciò odio la vita."
-  },
-  StageGroup_146795_Name = {
-    Text = "Racconto dei Cinque Giorni"
-  },
-  StageGroup_146795_TypeText = {
-    Text = "Immersione nella Psiche"
-  },
-  StageGroup_146796_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146796_TypeText = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146797_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146797_TypeText = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146798_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  StageGroup_146798_TypeText = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
   StageGroup_147362_Name = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
@@ -819,6 +740,192 @@ In una di esse, hai vissuto una vita lunga e felice.]]
   StageGroup_147780_TypeText = {
     Text = "Ferrovia Celeste Frenetica"
   },
+  StageGroup_148848_Name = {
+    Text = "Il Seggio Periglioso"
+  },
+  StageGroup_148848_TypeText = {
+    Text = "Ricerca del Graal"
+  },
+  StageGroup_148849_Name = {
+    Text = "Pellegrinaggio del rancore"
+  },
+  StageGroup_148849_TypeText = {
+    Text = "Ricerca del Graal"
+  },
+  StageGroup_148850_Name = {
+    Text = "Il Cavaliere Informe"
+  },
+  StageGroup_148850_TypeText = {
+    Text = "Ricerca del Graal"
+  },
+  StageGroup_148851_Desc = {
+    Text = "Le generazioni passate non sono ricordate da nessuno, e quelle future non saranno ricordate da chi verrà dopo.\nL'attaccamento a ciò che è perduto è come inseguire il vento, perciò odio la vita."
+  },
+  StageGroup_148851_Name = {
+    Text = "Racconto dei Cinque Giorni"
+  },
+  StageGroup_148851_TypeText = {
+    Text = "Immersione nella Psiche"
+  },
+  StageGroup_148852_Name = {
+    Text = "Ai margini delle terre desolate"
+  },
+  StageGroup_148852_TypeText = {
+    Text = "Ricerca del Graal"
+  },
+  StageGroup_148853_Name = {
+    Text = "La promessa non mantenuta"
+  },
+  StageGroup_148853_TypeText = {
+    Text = "Ricerca del Graal"
+  },
+  StageGroup_148854_Name = {
+    Text = "L'ultimo splendore"
+  },
+  StageGroup_148854_TypeText = {
+    Text = "Ricerca del Graal"
+  },
+  StageGroup_148855_Desc = {
+    Text = "Le generazioni passate non sono ricordate da nessuno, e quelle future non saranno ricordate da chi verrà dopo.\nL'attaccamento a ciò che è perduto è come inseguire il vento, perciò odio la vita."
+  },
+  StageGroup_148855_Name = {
+    Text = "Racconto dei Cinque Giorni"
+  },
+  StageGroup_148855_TypeText = {
+    Text = "Immersione nella Psiche"
+  },
+  StageGroup_148856_Name = {
+    Text = "Ossa della guerra"
+  },
+  StageGroup_148856_TypeText = {
+    Text = "Ricerca del Graal"
+  },
+  StageGroup_148857_Desc = {
+    Text = "Le generazioni passate non sono ricordate da nessuno, e quelle future non saranno ricordate da chi verrà dopo.\nL'attaccamento a ciò che è perduto è come inseguire il vento, perciò odio la vita."
+  },
+  StageGroup_148857_Name = {
+    Text = "Racconto dei Cinque Giorni"
+  },
+  StageGroup_148857_TypeText = {
+    Text = "Immersione nella Psiche"
+  },
+  StageGroup_148858_Name = {
+    Text = "La Torre Oscura"
+  },
+  StageGroup_148858_TypeText = {
+    Text = "Ricerca del Graal"
+  },
+  StageGroup_148859_Name = {
+    Text = "Il richiamo dell'ombra"
+  },
+  StageGroup_148859_TypeText = {
+    Text = "Ricerca del Graal"
+  },
+  StageGroup_151447_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_151447_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_151447_TypeText = {
+    Text = "Indagine: Difficile"
+  },
+  StageGroup_151448_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_151448_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_151448_TypeText = {Text = "Indagine"},
+  StageGroup_151834_Name = {
+    Text = "L'alba è giunta"
+  },
+  StageGroup_151834_TypeText = {
+    Text = "Serata del mistero omicida"
+  },
+  StageGroup_151835_Name = {Text = "La strega"},
+  StageGroup_151835_TypeText = {
+    Text = "Serata del mistero omicida"
+  },
+  StageGroup_151836_Name = {
+    Text = "Il cacciatore"
+  },
+  StageGroup_151836_TypeText = {
+    Text = "Serata del mistero omicida"
+  },
+  StageGroup_151837_Desc = {
+    Text = "Sappiamo già tutti come finisce questa storia. Raccontiamola di nuovo dall’inizio.\nTanto, tanto tempo fa, una piccola cucula aprì gli occhi in un nido di passero."
+  },
+  StageGroup_151837_Name = {
+    Text = "I diari di una principessa"
+  },
+  StageGroup_151837_TypeText = {
+    Text = "Immersione nella Psiche"
+  },
+  StageGroup_151838_Name = {
+    Text = "Gli assassini"
+  },
+  StageGroup_151838_TypeText = {
+    Text = "Serata del mistero omicida"
+  },
+  StageGroup_151839_Name = {
+    Text = "Divinazione"
+  },
+  StageGroup_151839_TypeText = {
+    Text = "Serata del mistero omicida"
+  },
+  StageGroup_151840_Name = {Text = "Scorta"},
+  StageGroup_151840_TypeText = {
+    Text = "Serata del mistero omicida"
+  },
+  StageGroup_151841_Name = {
+    Text = "Cala la notte, chiudi gli occhi"
+  },
+  StageGroup_151841_TypeText = {
+    Text = "Serata del mistero omicida"
+  },
+  StageGroup_152734_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_152734_TypeText = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_152735_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_152735_TypeText = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_153806_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_153806_TypeText = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_153807_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_153807_TypeText = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_153808_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_153808_TypeText = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_153809_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_153809_TypeText = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_153810_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  StageGroup_153810_TypeText = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
   StageGroup_15868_Desc = {
     Text = "L'idolo in rovina contempla il suo popolo;\nLo osserva sopravvivere, moltiplicarsi, combattere — e col tempo, dimenticarlo del tutto.\nL'idolo in rovina anela al suo popolo..."
   },
@@ -868,7 +975,7 @@ In una di esse, hai vissuto una vita lunga e felice.]]
     Text = "Residuo Cosmico"
   },
   StageGroup_15873_Desc = {
-    Text = "Londinium è di fama rinomata per la sua splendente civiltà industriale e la nebbia plumbea che avvolge la città.\nLa nebbia è onnipresente — per i passanti, poco più di un incidentale, insignificante fastidio."
+    Text = "Londinium è rinomata per la sua splendente civiltà industriale e la plumbea nebbia che avvolge la città.\nLa nebbia è onnipresente—per i passanti, poco più di un inconveniente fortuito e privo di significato."
   },
   StageGroup_15873_Name = {
     Text = "Città della grande nebbia"
@@ -1086,7 +1193,7 @@ Apre le sue oscure fauci spalancate solo a mezzanotte, accogliendo coloro che nu
     Text = "Eredità di Cera"
   },
   StageGroup_15895_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_15896_Desc = {
     Text = "La nebbia avvolge l'antica città di Londinium, e l'oscurità si annida là dove la fioca luce dei lampioni non riesce a giungere."
@@ -1154,7 +1261,7 @@ Apre le sue oscure fauci spalancate solo a mezzanotte, accogliendo coloro che nu
     Text = "Caos Senza Luce I"
   },
   StageGroup_15902_TypeText = {
-    Text = "Reame Senza Luce"
+    Text = "Regno oscuro"
   },
   StageGroup_15903_Desc = {
     Text = "L'orizzonte curvo celato nelle profondità del cosmo.\nTi conduce da un'oscurità a un'altra."
@@ -1187,7 +1294,7 @@ Apre le sue oscure fauci spalancate solo a mezzanotte, accogliendo coloro che nu
     Text = "Occhio del Ciclone"
   },
   StageGroup_15905_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_15906_Desc = {
     Text = "Benvenuti nell'ospitale cittadina di Rye — dove l'abbaiare dei cani nelle notti d'inverno fa sentire ogni visitatore a casa."
@@ -1196,7 +1303,7 @@ Apre le sue oscure fauci spalancate solo a mezzanotte, accogliendo coloro che nu
     Text = "Attenti ai Segugi"
   },
   StageGroup_15906_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_15907_Desc = {
     Text = "Una nave misteriosa; una ragazza misteriosa; e nemici misteriosi. Alla deriva sul mare, ciò che attende i nostri investigatori è una lotta contro il destino..."
@@ -1272,7 +1379,7 @@ Apre le sue oscure fauci spalancate solo a mezzanotte, accogliendo coloro che nu
     Text = "Caos Senza Luce II"
   },
   StageGroup_15914_TypeText = {
-    Text = "Reame Senza Luce"
+    Text = "Regno oscuro"
   },
   StageGroup_15915_Desc = {
     Text = "Custodiscono i segreti dell'oceano in silenzio; le loro anime insondabili come il cosmo."
@@ -1302,7 +1409,7 @@ Apre le sue oscure fauci spalancate solo a mezzanotte, accogliendo coloro che nu
     Text = "Enigma del Distretto Est"
   },
   StageGroup_15917_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_15918_Desc = {
     Text = [[
@@ -1340,7 +1447,7 @@ Apre le sue oscure fauci spalancate solo a mezzanotte, accogliendo coloro che nu
     Text = "Dove regna il silenzio"
   },
   StageGroup_15921_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_15922_Desc = {
     Text = "Benvenuti nell'ospitale cittadina di Rye — dove l'abbaiare dei cani nelle notti d'inverno fa sentire ogni visitatore a casa."
@@ -1583,7 +1690,7 @@ Sono al contempo illusione e ogni cosa.]]
     Text = "Stelle distorte"
   },
   StageGroup_15946_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_15947_Desc = {
     Text = "Ogni notte di pioggia porta con sé un sussurro di morte.\nQuesta volta, ti dirigi a Renny Town, a nord di Rye, per indagare da solo su un caso bizzarro..."
@@ -1925,21 +2032,21 @@ Sono al contempo illusione e ogni cosa.]]
     Text = "Registro Operazioni Speciali"
   },
   StageGroup_24552_Desc = {
-    Text = "Fai un passo avanti e varchi la soglia di un altro tempo e spazio."
+    Text = "Fai un passo avanti e attraversi un altro tempo e spazio."
   },
   StageGroup_24552_Name = {Text = "A un passo"},
   StageGroup_24552_TypeText = {
     Text = "Immersione nella Psiche"
   },
   StageGroup_24553_Desc = {
-    Text = "Fai un passo avanti e varchi la soglia di un altro tempo e spazio."
+    Text = "Fai un passo avanti e attraversi un altro tempo e spazio."
   },
   StageGroup_24553_Name = {Text = "A un passo"},
   StageGroup_24553_TypeText = {
     Text = "Immersione nella Psiche"
   },
   StageGroup_24554_Desc = {
-    Text = "Fai un passo avanti e varchi la soglia di un altro tempo e spazio."
+    Text = "Fai un passo avanti e attraversi un altro tempo e spazio."
   },
   StageGroup_24554_Name = {Text = "A un passo"},
   StageGroup_24554_TypeText = {
@@ -2452,7 +2559,7 @@ Sono al contempo illusione e ogni cosa.]]
     Text = "Flusso del Desiderio"
   },
   StageGroup_48869_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_48870_Desc = {
     Text = "Remouahe, una nazione desertica situata nel cuore di Kadath.\nNutrita dal \"Fiume sacro\", la civiltà Aram silenziosamente sorge — e silenziosamente, svanisce..."
@@ -3312,7 +3419,9 @@ Nei nostri cuori desolati, le rose dimorano nel rosso profondo.]]
   StageGroup_55795_TypeText = {
     Text = "Ambizione bestiale"
   },
-  StageGroup_55796_Name = {Text = "Ritorno"},
+  StageGroup_55796_Name = {
+    Text = "Il Ritornante"
+  },
   StageGroup_55796_TypeText = {
     Text = "Ambizione bestiale"
   },
@@ -3696,7 +3805,7 @@ La sfida di cuori e menti ha inizio all'istante.]]
     Text = "Ultima Sinfonia"
   },
   StageGroup_58906_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_66376_Name = {
     Text = "Ospizio dei Poveri: Visione del Lamento"
@@ -3747,7 +3856,7 @@ La sfida di cuori e menti ha inizio all'istante.]]
     Text = "Fine di un Lungo Sogno"
   },
   StageGroup_67785_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_67786_Desc = {
     Text = "Fece un lungo sogno.\nSognò dèi e stelle; polvere che dava vita a civiltà, e civiltà che tornavano polvere.\nSognò odio e amore; gioia e paura.\nSi destò di soprassalto. Tutto ciò che aveva sognato — non era mai esistito."
@@ -3769,29 +3878,29 @@ La sfida di cuori e menti ha inizio all'istante.]]
     Text = "Bella Illusione"
   },
   StageGroup_68412_TypeText = {
-    Text = "Sguardo del Mare Profondo"
+    Text = "Sguardo degli Abissi"
   },
   StageGroup_68413_Name = {Text = "Nostalgia"},
   StageGroup_68413_TypeText = {
-    Text = "Sguardo del Mare Profondo"
+    Text = "Sguardo degli Abissi"
   },
   StageGroup_68414_Name = {
     Text = "Fine dell'Umanità"
   },
   StageGroup_68414_TypeText = {
-    Text = "Sguardo del Mare Profondo"
+    Text = "Sguardo degli Abissi"
   },
   StageGroup_68415_Name = {
     Text = "Regno in Declino"
   },
   StageGroup_68415_TypeText = {
-    Text = "Sguardo del Mare Profondo"
+    Text = "Sguardo degli Abissi"
   },
   StageGroup_68416_Name = {
     Text = "Occhio Divino"
   },
   StageGroup_68416_TypeText = {
-    Text = "Sguardo del Mare Profondo"
+    Text = "Sguardo degli Abissi"
   },
   StageGroup_69322_Name = {
     Text = "Zona D-Effetto: Ondata 5"
@@ -4142,7 +4251,7 @@ La sfida di cuori e menti ha inizio all'istante.]]
     Text = "Gala dell'Ossario"
   },
   StageGroup_72073_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_72074_Desc = {
     Text = "Un Sanatorio costruito dal subconscio collettivo.\nQui, la Dissoluzione dell'involucro non è la fine; lo è la morte della mente.\nChi vi entra, mantenga la propria sanità mentale. La vostra Umanità sarà l'unico appiglio mentre attraversate il labirinto della vostra mente."
@@ -4151,7 +4260,7 @@ La sfida di cuori e menti ha inizio all'istante.]]
     Text = "Metamorfosi"
   },
   StageGroup_72074_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_72075_Desc = {
     Text = "Sepolte nella foschia grigia giacciono le rovine di un'antica città.\nAttraversa il vuoto di stelle senza luce, riunendoti con i pensieri frammentati della Volontà suprema in una Dimensione danneggiata."
@@ -4160,7 +4269,7 @@ La sfida di cuori e menti ha inizio all'istante.]]
     Text = "Ritorno alla Grande Nebbia"
   },
   StageGroup_72075_TypeText = {
-    Text = "Difficoltà dell'Indagine"
+    Text = "Indagine: Difficile"
   },
   StageGroup_74236_Desc = {
     Text = "Quella notte in cui il cielo fu dato alle fiamme, non fu soltanto la sua arte a rinascere."
@@ -4192,9 +4301,7 @@ La sfida di cuori e menti ha inizio all'istante.]]
   StageGroup_74338_Desc = {
     Text = "Una presenza misteriosa giunge a Traphase — una ragazza con le corna lancia una sfida dinanzi a tutti.\nRaccogliere ghiande, sconfiggere avversari potenti, il tutto per invertire ancora una volta lo spazio.\nQuando la luce argentea che fende il cielo frantuma il sole ardente che illumina ogni cosa, la ragazza finalmente comprende.\nCiò che non è mai riuscita ad abbandonare è un'Ossessione radicata nel passato.\nCon le Catene spezzate e l'Ossessione deposta, la ragazza giunta al termine del suo viaggio offre la più sincera Benedizione ai suoi amici."
   },
-  StageGroup_74338_Name = {
-    Text = "Il Mio Turno"
-  },
+  StageGroup_74338_Name = {Text = "My Turn!"},
   StageGroup_74338_TypeText = {
     Text = "Collegamento Multiversale"
   },
@@ -4725,7 +4832,7 @@ La sfida di cuori e menti ha inizio all'istante.]]
     Text = "Formazione squadra"
   },
   StageGroup_79569_Name = {
-    Text = "Falena Cacciatrice di Fiamme"
+    Text = "Falena della Pira"
   },
   StageGroup_79569_TypeText = {
     Text = "Terapia della paura"
@@ -5294,7 +5401,9 @@ La sfida di cuori e menti ha inizio all'istante.]]
   StageGroup_81257_TypeText = {
     Text = "Perduti nel Mare Profondo"
   },
-  StageGroup_81259_Name = {Text = "Luce Guida"},
+  StageGroup_81259_Name = {
+    Text = "Luce di Navigazione"
+  },
   StageGroup_81259_TypeText = {
     Text = "Perduti nel Mare Profondo"
   },
@@ -5320,7 +5429,7 @@ La sfida di cuori e menti ha inizio all'istante.]]
     Text = "Marea Desolata"
   },
   StageGroup_81765_Name = {
-    Text = "Sguardo dell'Icona Celeste"
+    Text = "Testimone Celeste"
   },
   StageGroup_81765_TypeText = {
     Text = "Marea Desolata"
@@ -5355,163 +5464,163 @@ La sfida di cuori e menti ha inizio all'istante.]]
   StageGroup_81770_TypeText = {
     Text = "Marea Desolata"
   },
-  StageGroup_83339_Name = {Text = "Ondata 3"},
+  StageGroup_83339_Name = {Text = "Zona 3"},
   StageGroup_83339_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83340_Name = {Text = "Ondata 2"},
+  StageGroup_83340_Name = {Text = "Zona 2"},
   StageGroup_83340_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83341_Name = {Text = "Ondata 1"},
+  StageGroup_83341_Name = {Text = "Zona 1"},
   StageGroup_83341_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83342_Name = {Text = "Ondata 5"},
+  StageGroup_83342_Name = {Text = "Zona 5"},
   StageGroup_83342_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83343_Name = {Text = "Ondata 4"},
+  StageGroup_83343_Name = {Text = "Zona 4"},
   StageGroup_83343_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83344_Name = {Text = "Ondata 2"},
+  StageGroup_83344_Name = {Text = "Zona 2"},
   StageGroup_83344_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83345_Name = {Text = "Ondata 3"},
+  StageGroup_83345_Name = {Text = "Zona 3"},
   StageGroup_83345_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83346_Name = {Text = "Ondata 1"},
+  StageGroup_83346_Name = {Text = "Zona 1"},
   StageGroup_83346_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83347_Name = {Text = "Ondata 4"},
+  StageGroup_83347_Name = {Text = "Zona 4"},
   StageGroup_83347_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83348_Name = {Text = "Ondata 5"},
+  StageGroup_83348_Name = {Text = "Zona 5"},
   StageGroup_83348_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83349_Name = {Text = "Ondata 4"},
+  StageGroup_83349_Name = {Text = "Zona 4"},
   StageGroup_83349_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83350_Name = {Text = "Ondata 5"},
+  StageGroup_83350_Name = {Text = "Zona 5"},
   StageGroup_83350_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83351_Name = {Text = "Ondata 2"},
+  StageGroup_83351_Name = {Text = "Zona 2"},
   StageGroup_83351_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83352_Name = {Text = "Ondata 3"},
+  StageGroup_83352_Name = {Text = "Zona 3"},
   StageGroup_83352_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83353_Name = {Text = "Ondata 1"},
+  StageGroup_83353_Name = {Text = "Zona 1"},
   StageGroup_83353_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83354_Name = {Text = "Ondata 5"},
+  StageGroup_83354_Name = {Text = "Zona 5"},
   StageGroup_83354_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83355_Name = {Text = "Ondata 4"},
+  StageGroup_83355_Name = {Text = "Zona 4"},
   StageGroup_83355_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83356_Name = {Text = "Ondata 1"},
+  StageGroup_83356_Name = {Text = "Zona 1"},
   StageGroup_83356_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83357_Name = {Text = "Ondata 3"},
+  StageGroup_83357_Name = {Text = "Zona 3"},
   StageGroup_83357_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83358_Name = {Text = "Ondata 2"},
+  StageGroup_83358_Name = {Text = "Zona 2"},
   StageGroup_83358_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83359_Name = {Text = "Ondata 4"},
+  StageGroup_83359_Name = {Text = "Zona 4"},
   StageGroup_83359_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83360_Name = {Text = "Ondata 5"},
+  StageGroup_83360_Name = {Text = "Zona 5"},
   StageGroup_83360_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83361_Name = {Text = "Ondata 1"},
+  StageGroup_83361_Name = {Text = "Zona 1"},
   StageGroup_83361_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83362_Name = {Text = "Ondata 2"},
+  StageGroup_83362_Name = {Text = "Zona 2"},
   StageGroup_83362_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83363_Name = {Text = "Ondata 3"},
+  StageGroup_83363_Name = {Text = "Zona 3"},
   StageGroup_83363_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83364_Name = {Text = "Ondata 4"},
+  StageGroup_83364_Name = {Text = "Zona 4"},
   StageGroup_83364_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83365_Name = {Text = "Ondata 5"},
+  StageGroup_83365_Name = {Text = "Zona 5"},
   StageGroup_83365_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83366_Name = {Text = "Ondata 2"},
+  StageGroup_83366_Name = {Text = "Zona 2"},
   StageGroup_83366_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83367_Name = {Text = "Ondata 3"},
+  StageGroup_83367_Name = {Text = "Zona 3"},
   StageGroup_83367_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83368_Name = {Text = "Ondata 1"},
+  StageGroup_83368_Name = {Text = "Zona 1"},
   StageGroup_83368_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83369_Name = {Text = "Ondata 5"},
+  StageGroup_83369_Name = {Text = "Zona 5"},
   StageGroup_83369_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83370_Name = {Text = "Ondata 4"},
+  StageGroup_83370_Name = {Text = "Zona 4"},
   StageGroup_83370_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83371_Name = {Text = "Ondata 1"},
+  StageGroup_83371_Name = {Text = "Zona 1"},
   StageGroup_83371_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83372_Name = {Text = "Ondata 3"},
+  StageGroup_83372_Name = {Text = "Zona 3"},
   StageGroup_83372_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83373_Name = {Text = "Ondata 2"},
+  StageGroup_83373_Name = {Text = "Zona 2"},
   StageGroup_83373_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83374_Name = {Text = "Ondata 4"},
+  StageGroup_83374_Name = {Text = "Zona 4"},
   StageGroup_83374_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83375_Name = {Text = "Ondata 5"},
+  StageGroup_83375_Name = {Text = "Zona 5"},
   StageGroup_83375_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83376_Name = {Text = "Ondata 1"},
+  StageGroup_83376_Name = {Text = "Zona 1"},
   StageGroup_83376_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83377_Name = {Text = "Ondata 2"},
+  StageGroup_83377_Name = {Text = "Zona 2"},
   StageGroup_83377_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83378_Name = {Text = "Ondata 3"},
+  StageGroup_83378_Name = {Text = "Zona 3"},
   StageGroup_83378_TypeText = {
     Text = "Formazione squadra"
   },
@@ -5595,443 +5704,443 @@ La sfida di cuori e menti ha inizio all'istante.]]
   StageGroup_83398_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83399_Name = {Text = "Ondata 5"},
+  StageGroup_83399_Name = {Text = "Zona 5"},
   StageGroup_83399_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83400_Name = {Text = "Ondata 4"},
+  StageGroup_83400_Name = {Text = "Zona 4"},
   StageGroup_83400_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83401_Name = {Text = "Ondata 1"},
+  StageGroup_83401_Name = {Text = "Zona 1"},
   StageGroup_83401_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83402_Name = {Text = "Ondata 3"},
+  StageGroup_83402_Name = {Text = "Zona 3"},
   StageGroup_83402_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83403_Name = {Text = "Ondata 2"},
+  StageGroup_83403_Name = {Text = "Zona 2"},
   StageGroup_83403_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83404_Name = {Text = "Ondata 4"},
+  StageGroup_83404_Name = {Text = "Zona 4"},
   StageGroup_83404_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83405_Name = {Text = "Ondata 5"},
+  StageGroup_83405_Name = {Text = "Zona 5"},
   StageGroup_83405_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83406_Name = {Text = "Ondata 1"},
+  StageGroup_83406_Name = {Text = "Zona 1"},
   StageGroup_83406_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83407_Name = {Text = "Ondata 2"},
+  StageGroup_83407_Name = {Text = "Zona 2"},
   StageGroup_83407_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83408_Name = {Text = "Ondata 3"},
+  StageGroup_83408_Name = {Text = "Zona 3"},
   StageGroup_83408_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83409_Name = {Text = "Ondata 3"},
+  StageGroup_83409_Name = {Text = "Zona 3"},
   StageGroup_83409_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83410_Name = {Text = "Ondata 2"},
+  StageGroup_83410_Name = {Text = "Zona 2"},
   StageGroup_83410_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83411_Name = {Text = "Ondata 1"},
+  StageGroup_83411_Name = {Text = "Zona 1"},
   StageGroup_83411_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83412_Name = {Text = "Ondata 5"},
+  StageGroup_83412_Name = {Text = "Zona 5"},
   StageGroup_83412_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83413_Name = {Text = "Ondata 4"},
+  StageGroup_83413_Name = {Text = "Zona 4"},
   StageGroup_83413_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83414_Name = {Text = "Ondata 2"},
+  StageGroup_83414_Name = {Text = "Zona 2"},
   StageGroup_83414_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83415_Name = {Text = "Ondata 3"},
+  StageGroup_83415_Name = {Text = "Zona 3"},
   StageGroup_83415_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83416_Name = {Text = "Ondata 1"},
+  StageGroup_83416_Name = {Text = "Zona 1"},
   StageGroup_83416_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83417_Name = {Text = "Ondata 4"},
+  StageGroup_83417_Name = {Text = "Zona 4"},
   StageGroup_83417_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83418_Name = {Text = "Ondata 5"},
+  StageGroup_83418_Name = {Text = "Zona 5"},
   StageGroup_83418_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83419_Name = {Text = "Ondata 5"},
+  StageGroup_83419_Name = {Text = "Zona 5"},
   StageGroup_83419_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83420_Name = {Text = "Ondata 4"},
+  StageGroup_83420_Name = {Text = "Zona 4"},
   StageGroup_83420_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83421_Name = {Text = "Ondata 3"},
+  StageGroup_83421_Name = {Text = "Zona 3"},
   StageGroup_83421_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83422_Name = {Text = "Ondata 2"},
+  StageGroup_83422_Name = {Text = "Zona 2"},
   StageGroup_83422_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83423_Name = {Text = "Ondata 1"},
+  StageGroup_83423_Name = {Text = "Zona 1"},
   StageGroup_83423_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83424_Name = {Text = "Ondata 1"},
+  StageGroup_83424_Name = {Text = "Zona 1"},
   StageGroup_83424_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83425_Name = {Text = "Ondata 3"},
+  StageGroup_83425_Name = {Text = "Zona 3"},
   StageGroup_83425_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83426_Name = {Text = "Ondata 2"},
+  StageGroup_83426_Name = {Text = "Zona 2"},
   StageGroup_83426_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83427_Name = {Text = "Ondata 5"},
+  StageGroup_83427_Name = {Text = "Zona 5"},
   StageGroup_83427_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83428_Name = {Text = "Ondata 4"},
+  StageGroup_83428_Name = {Text = "Zona 4"},
   StageGroup_83428_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83429_Name = {Text = "Ondata 1"},
+  StageGroup_83429_Name = {Text = "Zona 1"},
   StageGroup_83429_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83430_Name = {Text = "Ondata 2"},
+  StageGroup_83430_Name = {Text = "Zona 2"},
   StageGroup_83430_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83431_Name = {Text = "Ondata 3"},
+  StageGroup_83431_Name = {Text = "Zona 3"},
   StageGroup_83431_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83432_Name = {Text = "Ondata 4"},
+  StageGroup_83432_Name = {Text = "Zona 4"},
   StageGroup_83432_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83433_Name = {Text = "Ondata 5"},
+  StageGroup_83433_Name = {Text = "Zona 5"},
   StageGroup_83433_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83434_Name = {Text = "Ondata 5"},
+  StageGroup_83434_Name = {Text = "Zona 5"},
   StageGroup_83434_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83435_Name = {Text = "Ondata 4"},
+  StageGroup_83435_Name = {Text = "Zona 4"},
   StageGroup_83435_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83436_Name = {Text = "Ondata 3"},
+  StageGroup_83436_Name = {Text = "Zona 3"},
   StageGroup_83436_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83437_Name = {Text = "Ondata 2"},
+  StageGroup_83437_Name = {Text = "Zona 2"},
   StageGroup_83437_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83438_Name = {Text = "Ondata 1"},
+  StageGroup_83438_Name = {Text = "Zona 1"},
   StageGroup_83438_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83439_Name = {Text = "Ondata 4"},
+  StageGroup_83439_Name = {Text = "Zona 4"},
   StageGroup_83439_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83440_Name = {Text = "Ondata 5"},
+  StageGroup_83440_Name = {Text = "Zona 5"},
   StageGroup_83440_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83441_Name = {Text = "Ondata 2"},
+  StageGroup_83441_Name = {Text = "Zona 2"},
   StageGroup_83441_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83442_Name = {Text = "Ondata 3"},
+  StageGroup_83442_Name = {Text = "Zona 3"},
   StageGroup_83442_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83443_Name = {Text = "Ondata 5"},
+  StageGroup_83443_Name = {Text = "Zona 5"},
   StageGroup_83443_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83444_Name = {Text = "Ondata 1"},
+  StageGroup_83444_Name = {Text = "Zona 1"},
   StageGroup_83444_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83445_Name = {Text = "Ondata 4"},
+  StageGroup_83445_Name = {Text = "Zona 4"},
   StageGroup_83445_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83446_Name = {Text = "Ondata 5"},
+  StageGroup_83446_Name = {Text = "Zona 5"},
   StageGroup_83446_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83447_Name = {Text = "Ondata 2"},
+  StageGroup_83447_Name = {Text = "Zona 2"},
   StageGroup_83447_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83448_Name = {Text = "Ondata 3"},
+  StageGroup_83448_Name = {Text = "Zona 3"},
   StageGroup_83448_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83449_Name = {Text = "Ondata 1"},
+  StageGroup_83449_Name = {Text = "Zona 1"},
   StageGroup_83449_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83450_Name = {Text = "Ondata 1"},
+  StageGroup_83450_Name = {Text = "Zona 1"},
   StageGroup_83450_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83451_Name = {Text = "Ondata 3"},
+  StageGroup_83451_Name = {Text = "Zona 3"},
   StageGroup_83451_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83452_Name = {Text = "Ondata 2"},
+  StageGroup_83452_Name = {Text = "Zona 2"},
   StageGroup_83452_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83453_Name = {Text = "Ondata 5"},
+  StageGroup_83453_Name = {Text = "Zona 5"},
   StageGroup_83453_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83454_Name = {Text = "Ondata 4"},
+  StageGroup_83454_Name = {Text = "Zona 4"},
   StageGroup_83454_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83455_Name = {Text = "Ondata 1"},
+  StageGroup_83455_Name = {Text = "Zona 1"},
   StageGroup_83455_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83456_Name = {Text = "Ondata 2"},
+  StageGroup_83456_Name = {Text = "Zona 2"},
   StageGroup_83456_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83457_Name = {Text = "Ondata 3"},
+  StageGroup_83457_Name = {Text = "Zona 3"},
   StageGroup_83457_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83458_Name = {Text = "Ondata 4"},
+  StageGroup_83458_Name = {Text = "Zona 4"},
   StageGroup_83458_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83459_Name = {Text = "Ondata 5"},
+  StageGroup_83459_Name = {Text = "Zona 5"},
   StageGroup_83459_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83460_Name = {Text = "Ondata 5"},
+  StageGroup_83460_Name = {Text = "Zona 5"},
   StageGroup_83460_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83461_Name = {Text = "Ondata 4"},
+  StageGroup_83461_Name = {Text = "Zona 4"},
   StageGroup_83461_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83462_Name = {Text = "Ondata 3"},
+  StageGroup_83462_Name = {Text = "Zona 3"},
   StageGroup_83462_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83463_Name = {Text = "Ondata 2"},
+  StageGroup_83463_Name = {Text = "Zona 2"},
   StageGroup_83463_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83464_Name = {Text = "Ondata 1"},
+  StageGroup_83464_Name = {Text = "Zona 1"},
   StageGroup_83464_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83465_Name = {Text = "Ondata 5"},
+  StageGroup_83465_Name = {Text = "Zona 5"},
   StageGroup_83465_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83466_Name = {Text = "Ondata 4"},
+  StageGroup_83466_Name = {Text = "Zona 4"},
   StageGroup_83466_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83467_Name = {Text = "Ondata 3"},
+  StageGroup_83467_Name = {Text = "Zona 3"},
   StageGroup_83467_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83468_Name = {Text = "Ondata 2"},
+  StageGroup_83468_Name = {Text = "Zona 2"},
   StageGroup_83468_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83469_Name = {Text = "Ondata 1"},
+  StageGroup_83469_Name = {Text = "Zona 1"},
   StageGroup_83469_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83470_Name = {Text = "Ondata 3"},
+  StageGroup_83470_Name = {Text = "Zona 3"},
   StageGroup_83470_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83471_Name = {Text = "Ondata 2"},
+  StageGroup_83471_Name = {Text = "Zona 2"},
   StageGroup_83471_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83472_Name = {Text = "Ondata 5"},
+  StageGroup_83472_Name = {Text = "Zona 5"},
   StageGroup_83472_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83473_Name = {Text = "Ondata 4"},
+  StageGroup_83473_Name = {Text = "Zona 4"},
   StageGroup_83473_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83474_Name = {Text = "Ondata 1"},
+  StageGroup_83474_Name = {Text = "Zona 1"},
   StageGroup_83474_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83475_Name = {Text = "Ondata 2"},
+  StageGroup_83475_Name = {Text = "Zona 2"},
   StageGroup_83475_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83476_Name = {Text = "Ondata 3"},
+  StageGroup_83476_Name = {Text = "Zona 3"},
   StageGroup_83476_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83477_Name = {Text = "Ondata 4"},
+  StageGroup_83477_Name = {Text = "Zona 4"},
   StageGroup_83477_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83478_Name = {Text = "Ondata 5"},
+  StageGroup_83478_Name = {Text = "Zona 5"},
   StageGroup_83478_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83479_Name = {Text = "Ondata 1"},
+  StageGroup_83479_Name = {Text = "Zona 1"},
   StageGroup_83479_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83480_Name = {Text = "Ondata 4"},
+  StageGroup_83480_Name = {Text = "Zona 4"},
   StageGroup_83480_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83481_Name = {Text = "Ondata 5"},
+  StageGroup_83481_Name = {Text = "Zona 5"},
   StageGroup_83481_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83482_Name = {Text = "Ondata 2"},
+  StageGroup_83482_Name = {Text = "Zona 2"},
   StageGroup_83482_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83483_Name = {Text = "Ondata 3"},
+  StageGroup_83483_Name = {Text = "Zona 3"},
   StageGroup_83483_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83484_Name = {Text = "Ondata 1"},
+  StageGroup_83484_Name = {Text = "Zona 1"},
   StageGroup_83484_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83485_Name = {Text = "Ondata 1"},
+  StageGroup_83485_Name = {Text = "Zona 1"},
   StageGroup_83485_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83486_Name = {Text = "Ondata 4"},
+  StageGroup_83486_Name = {Text = "Zona 4"},
   StageGroup_83486_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83487_Name = {Text = "Ondata 3"},
+  StageGroup_83487_Name = {Text = "Zona 3"},
   StageGroup_83487_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83488_Name = {Text = "Ondata 2"},
+  StageGroup_83488_Name = {Text = "Zona 2"},
   StageGroup_83488_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83489_Name = {Text = "Ondata 3"},
+  StageGroup_83489_Name = {Text = "Zona 3"},
   StageGroup_83489_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83490_Name = {Text = "Ondata 2"},
+  StageGroup_83490_Name = {Text = "Zona 2"},
   StageGroup_83490_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83491_Name = {Text = "Ondata 1"},
+  StageGroup_83491_Name = {Text = "Zona 1"},
   StageGroup_83491_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83492_Name = {Text = "Ondata 5"},
+  StageGroup_83492_Name = {Text = "Zona 5"},
   StageGroup_83492_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83493_Name = {Text = "Ondata 4"},
+  StageGroup_83493_Name = {Text = "Zona 4"},
   StageGroup_83493_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83494_Name = {Text = "Ondata 2"},
+  StageGroup_83494_Name = {Text = "Zona 2"},
   StageGroup_83494_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83495_Name = {Text = "Ondata 3"},
+  StageGroup_83495_Name = {Text = "Zona 3"},
   StageGroup_83495_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83496_Name = {Text = "Ondata 1"},
+  StageGroup_83496_Name = {Text = "Zona 1"},
   StageGroup_83496_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83497_Name = {Text = "Ondata 4"},
+  StageGroup_83497_Name = {Text = "Zona 4"},
   StageGroup_83497_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83498_Name = {Text = "Ondata 5"},
+  StageGroup_83498_Name = {Text = "Zona 5"},
   StageGroup_83498_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83499_Name = {Text = "Ondata 5"},
+  StageGroup_83499_Name = {Text = "Zona 5"},
   StageGroup_83499_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83500_Name = {Text = "Ondata 4"},
+  StageGroup_83500_Name = {Text = "Zona 4"},
   StageGroup_83500_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83501_Name = {Text = "Ondata 1"},
+  StageGroup_83501_Name = {Text = "Zona 1"},
   StageGroup_83501_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83502_Name = {Text = "Ondata 3"},
+  StageGroup_83502_Name = {Text = "Zona 3"},
   StageGroup_83502_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83503_Name = {Text = "Ondata 2"},
+  StageGroup_83503_Name = {Text = "Zona 2"},
   StageGroup_83503_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83504_Name = {Text = "Ondata 4"},
+  StageGroup_83504_Name = {Text = "Zona 4"},
   StageGroup_83504_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83505_Name = {Text = "Ondata 5"},
+  StageGroup_83505_Name = {Text = "Zona 5"},
   StageGroup_83505_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83506_Name = {Text = "Ondata 1"},
+  StageGroup_83506_Name = {Text = "Zona 1"},
   StageGroup_83506_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83507_Name = {Text = "Ondata 2"},
+  StageGroup_83507_Name = {Text = "Zona 2"},
   StageGroup_83507_TypeText = {
     Text = "Formazione squadra"
   },
-  StageGroup_83508_Name = {Text = "Ondata 3"},
+  StageGroup_83508_Name = {Text = "Zona 3"},
   StageGroup_83508_TypeText = {
     Text = "Formazione squadra"
   },

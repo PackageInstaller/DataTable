@@ -160,6 +160,9 @@ local Text_ActorAttrType = readonly({
   ActorAttrType_18133_Text = {
     Text = "狂気割合修正"
   },
+  ActorAttrType_18134_Text = {
+    Text = "胚融合上限"
+  },
   ActorAttrType_18135_Text = {
     Text = "覚醒体の現在の狂気値"
   },

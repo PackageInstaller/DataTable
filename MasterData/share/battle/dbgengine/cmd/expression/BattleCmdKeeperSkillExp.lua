@@ -22,8 +22,7 @@ local AttrFunc = {
 function BattleCmdKeeperSkillExp:GetAttr(attrName)
   local keeperSkill = self.keeperSkillList[1]
   if AttrFunc[attrName] then
-    do return AttrFunc[attrName], keeperSkill end
-    return AttrFunc[attrName], keeperSkill, self.cmdParser.battleEngine
+    return AttrFunc[attrName](keeperSkill, self.cmdParser.battleEngine)
   end
   return 0
 end
@@ -35,8 +34,7 @@ function BattleCmdKeeperSkillExp:RemoveByUniqueID(uid)
       table.insert(list, skill)
     end
   end
-  do return BattleCmdKeeperSkillExp, self.cmdParser end
-  return BattleCmdKeeperSkillExp, self.cmdParser, list, ipairs(self.keeperSkillList)
+  return BattleCmdKeeperSkillExp(self.cmdParser, list)
 end
 
 function BattleCmdKeeperSkillExp:GetTargetList()

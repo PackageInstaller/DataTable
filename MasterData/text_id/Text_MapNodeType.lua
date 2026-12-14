@@ -37,6 +37,12 @@ local Text_MapNodeType = readonly({
   MapNodeType_149067_Name = {
     Text = "Fatamorgana Atas"
   },
+  MapNodeType_151501_Desc = {
+    Text = "Kunci perak membimbingmu ke sini, beresonansi dengan apa yang ada di tempat ini."
+  },
+  MapNodeType_151501_Name = {
+    Text = "Fatamorgana Atas"
+  },
   MapNodeType_18391_Desc = {
     Text = "Bahaya atau peluang, tergantung pada pilihanmu."
   },

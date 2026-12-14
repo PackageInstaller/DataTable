@@ -37,8 +37,7 @@ end
 
 function OrganizationListView:InitCollectRate()
   self:AddViewComponentOnce(self.ui.Image_Mail, CollectionRewardCom, self:_GetRewardType(), function()
-    do return ArtCollectionController.Instance.CollectCnt, ArtCollectionController.Instance, self.feature end
-    return ArtCollectionController.Instance.CollectCnt, ArtCollectionController.Instance, self.feature, self.key
+    return ArtCollectionController.Instance:CollectCnt(self.feature, self.key)
   end)
 end
 

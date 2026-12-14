@@ -31,8 +31,7 @@ function RelicClickTips:_OnBindView(binder)
     binder:SetActive(self.ui.Icon_StageChapter, false)
   end
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, relicConfig.Name
+    return LT.Text(relicConfig.Name)
   end)
   binder:BindToText(self.ui.Text_Count, function()
     return relicTypeMap[relicConfig.Quality]
@@ -41,12 +40,10 @@ function RelicClickTips:_OnBindView(binder)
   binder:SetText(self.ui.Text_Desc_1, desc)
   binder:SetText(self.ui.Text_Desc, desc)
   binder:BindToText(self.ui.Text_Level, function()
-    do return LT.Text end
-    return LT.Text, ""
+    return LT.Text("")
   end)
   binder:BindToText(self.ui.Text_Desc_2, function()
-    do return LT.Text end
-    return LT.Text, ""
+    return LT.Text("")
   end, nil, function(linkWord)
     print("---------------linkWord", linkWord)
   end)

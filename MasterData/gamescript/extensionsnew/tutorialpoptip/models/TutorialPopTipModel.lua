@@ -22,8 +22,7 @@ end
 
 function TutorialPopTipModel:GetTitle()
   if self:IsMultiTutorialUnlock() then
-    do return LT.Text end
-    return LT.Text, "CoursePopMultiTipText", nil
+    return LT.Text("CoursePopMultiTipText")
   end
   local tid = self._tidGroup and self._tidGroup[1]
   if not tid then

@@ -34,14 +34,11 @@ function CollectionHallSortUtils.SortWeaponBySchool(a, b)
       timestamp = 0
     }
     if 0 == aItemData.tid or 0 == bItemData.tid then
-      do return CollectionHallSortUtils.CommonSort, a end
-      return CollectionHallSortUtils.CommonSort, a, b, nil
+      return CollectionHallSortUtils.CommonSort(a, b)
     end
-    do return AwakerTrinketDataUtils.SortWeaponBySchool, aItemData, bItemData end
-    return AwakerTrinketDataUtils.SortWeaponBySchool, aItemData, bItemData, CommonDefine.SortOrder.Descend
+    return AwakerTrinketDataUtils.SortWeaponBySchool(aItemData, bItemData, CommonDefine.SortOrder.Descend)
   else
-    do return CollectionHallSortUtils.CommonSort, a end
-    return CollectionHallSortUtils.CommonSort, a, b, aItemData, bItemData, CommonDefine.SortOrder.Descend
+    return CollectionHallSortUtils.CommonSort(a, b)
   end
 end
 

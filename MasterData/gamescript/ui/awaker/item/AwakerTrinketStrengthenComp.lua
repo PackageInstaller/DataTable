@@ -29,8 +29,7 @@ function AwakerTrinketStrengthenComp:OnBind(binder)
     end
     return state
   end, function()
-    do return LT.Text end
-    return LT.Text, "AwakerTrinketStrengthenBtnText"
+    return LT.Text("AwakerTrinketStrengthenBtnText")
   end, nil, nil, nil)
   binder:BindToText(self.ui.Text_Name, function()
     if not CheckIdValid(model.strengthenTid) then
@@ -52,8 +51,7 @@ function AwakerTrinketStrengthenComp:OnBind(binder)
       return ""
     end
     local level = trinketModel:GetLevel(model.strengthenUid)
-    do return string.format, "+%s" end
-    return string.format, "+%s", level
+    return string.format("+%s", level)
   end)
   binder:BindToText(self.ui.Text_Next, function()
     local afterLevelData = model.afterLevelData
@@ -61,8 +59,7 @@ function AwakerTrinketStrengthenComp:OnBind(binder)
     if not level or 0 == level then
       return ""
     end
-    do return string.format, "+%s" end
-    return string.format, "+%s", afterLevelData.level
+    return string.format("+%s", afterLevelData.level)
   end)
   binder:BindToText(self.ui.Text_Total, function()
     if not CheckIdValid(model.strengthenTid) then
@@ -75,8 +72,7 @@ function AwakerTrinketStrengthenComp:OnBind(binder)
     local afterLevelData = model.afterLevelData
     local maxLevel = model:GetTrinketMaxLevel(model.strengthenTid)
     if maxLevel <= afterLevelData.level then
-      do return LT.Text end
-      return LT.Text, "Max", nil, nil, nil, nil, nil
+      return LT.Text("Max")
     end
     local quality = model:GetItemQuality(model.strengthenTid)
     local needExp = model:GetLevelUpExp(afterLevelData.level, quality)
@@ -84,8 +80,7 @@ function AwakerTrinketStrengthenComp:OnBind(binder)
     if afterLevelData.exp > 0 then
       currExp = afterLevelData.exp
     end
-    do return string.format, "%s/%s", currExp end
-    return string.format, "%s/%s", currExp, needExp
+    return string.format("%s/%s", currExp, needExp)
   end)
   binder:BindToText(self.ui.Text_Base_Prop, function()
     if not CheckIdValid(model.strengthenUid) then
@@ -144,8 +139,7 @@ function AwakerTrinketStrengthenComp:OnBind(binder)
     return needNum
   end)
   binder:BindToImage(self.ui.Image_Coin_Icon, function()
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, CommonDefine.CurrencyType.JuniorMoney
+    return ItemDataUtils.GetItemIcon(CommonDefine.CurrencyType.JuniorMoney)
   end)
   binder:BindToImageFillAmount(self.ui.Image_Progress, function()
     if not CheckIdValid(model.strengthenTid) then

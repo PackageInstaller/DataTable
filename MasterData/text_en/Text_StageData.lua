@@ -9,7 +9,7 @@ local Text_StageData = readonly({
     Text = "Highest 1-Turn DMG"
   },
   StageData_51628_Name = {
-    Text = "Death Resistance Triggers"
+    Text = "Death Resistance"
   },
   StageData_51629_Name = {Text = "Max Poison"},
   StageData_51630_Name = {
@@ -19,10 +19,10 @@ local Text_StageData = readonly({
     Text = "Highest 1-Turn Arithmetica"
   },
   StageData_51632_Name = {
-    Text = "Final Battle Turns"
+    Text = "Boss Fight Turns"
   },
   StageData_51633_Name = {
-    Text = "Emergency Gnosis Uses"
+    Text = "Emergency Gnosis"
   },
   StageData_51634_Desc = {
     Text = "(All Card Types)"

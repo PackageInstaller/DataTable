@@ -749,13 +749,13 @@ local Text_AvgRole = readonly({
     Text = "兵士たち"
   },
   AvgRole_1244_RoleName = {
-    Text = "血ノ鎖・ヘロット"
+    Text = "「ヘロット」"
   },
   AvgRole_1244_Sign = {
     Text = "邪魔しないで。"
   },
   AvgRole_1245_RoleName = {
-    Text = "ラモンナ"
+    Text = "「ラモンナ」"
   },
   AvgRole_1245_Sign = {
     Text = "あなたと会える日を待ってる。"
@@ -2187,13 +2187,13 @@ local Text_AvgRole = readonly({
   AvgRole_1879_RoleName = {
     Text = "<Yellow:%player%>&イグナティス"
   },
-  AvgRole_1880_RoleName = {Text = "医師"},
-  AvgRole_1881_RoleName = {Text = "医師"},
+  AvgRole_1880_RoleName = {Text = "医者"},
+  AvgRole_1881_RoleName = {Text = "医者"},
   AvgRole_1885_Tittle = {
     Text = "融蝕患者"
   },
   AvgRole_1886_RoleName = {
-    Text = "クラウド"
+    Text = "クロード"
   },
   AvgRole_1886_Tittle = {
     Text = "融蝕患者"
@@ -2217,10 +2217,10 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1896_RoleName = {Text = "エマ"},
   AvgRole_1897_RoleName = {
-    Text = "@1ルデナ"
+    Text = "@1エルダーナ"
   },
   AvgRole_1898_RoleName = {
-    Text = "警備隊長"
+    Text = "巡回隊長"
   },
   AvgRole_1899_RoleName = {
     Text = "オリバー"
@@ -2232,7 +2232,9 @@ local Text_AvgRole = readonly({
   AvgRole_1901_Tittle = {
     Text = "クレメンタインの父"
   },
-  AvgRole_1903_RoleName = {Text = "怪物"},
+  AvgRole_1903_RoleName = {
+    Text = "怪物さん"
+  },
   AvgRole_1905_Tittle = {
     Text = "消え去る@2の残留意志"
   },
@@ -2311,25 +2313,25 @@ local Text_AvgRole = readonly({
     Text = "船長オーン"
   },
   AvgRole_1934_RoleName = {
-    Text = "水夫ジョン"
+    Text = "乗組員ジョン"
   },
   AvgRole_1935_RoleName = {
-    Text = "水夫ノーマン"
+    Text = "乗組員ノーマン"
   },
   AvgRole_1936_RoleName = {
-    Text = "水夫ジャック"
+    Text = "乗組員ジャック"
   },
   AvgRole_1937_RoleName = {
-    Text = "水夫リチャード"
+    Text = "乗組員リチャード"
   },
   AvgRole_1938_RoleName = {
-    Text = "男性の融蝕乗客"
+    Text = "融蝕に感染した男性の乗客"
   },
   AvgRole_1939_RoleName = {
-    Text = "若い融蝕乗客"
+    Text = "融蝕に感染した若い乗客"
   },
   AvgRole_1940_RoleName = {
-    Text = "女性の融蝕乗客"
+    Text = "融蝕に感染した女性の乗客"
   },
   AvgRole_1941_RoleName = {
     Text = "一等船室の乗客"
@@ -2341,7 +2343,7 @@ local Text_AvgRole = readonly({
     Text = "健康な乗客"
   },
   AvgRole_1944_RoleName = {
-    Text = "融蝕乗客"
+    Text = "融蝕に感染した乗客"
   },
   AvgRole_1945_RoleName = {
     Text = "コーパサント"
@@ -2614,7 +2616,7 @@ local Text_AvgRole = readonly({
     Text = "ポリュクス"
   },
   AvgRole_2100_RoleName = {
-    Text = "マーフィー"
+    Text = "「マーフィー」"
   },
   AvgRole_2100_Sign = {
     Text = "限定品を全部買うには？"
@@ -2679,13 +2681,13 @@ local Text_AvgRole = readonly({
     Text = "マーフィー"
   },
   AvgRole_2200_RoleName = {
-    Text = "狂乱の男"
+    Text = "狂乱した男"
   },
   AvgRole_2200_Tittle = {
     Text = "囚われた被害者"
   },
   AvgRole_2201_RoleName = {
-    Text = "崩壊した女"
+    Text = "取り乱した女性"
   },
   AvgRole_2201_Tittle = {
     Text = "囚われた被害者"
@@ -2696,25 +2698,25 @@ local Text_AvgRole = readonly({
   AvgRole_2202_Sign = {
     Text = "「モシャの異世界冒険記」の面白い素材を募集中、投稿歓迎！"
   },
-  AvgRole_2204_RoleName = {Text = "信徒甲"},
-  AvgRole_2205_RoleName = {Text = "信徒乙"},
+  AvgRole_2204_RoleName = {Text = "教徒A"},
+  AvgRole_2205_RoleName = {Text = "教徒B"},
   AvgRole_2206_RoleName = {Text = "通信機"},
   AvgRole_2207_RoleName = {
     Text = "ホワイト"
   },
   AvgRole_2209_RoleName = {
-    Text = "繁星黎明会の女性信徒"
+    Text = "星辰黎明会の女性信徒"
   },
   AvgRole_2210_RoleName = {
-    Text = "繁星黎明会の男性信徒"
+    Text = "星辰黎明会の男性信徒"
   },
   AvgRole_2211_RoleName = {
-    Text = "混沌の笛音"
+    Text = "混沌の笛の音"
   },
-  AvgRole_2215_RoleName = {Text = "信徒甲"},
-  AvgRole_2216_RoleName = {Text = "信徒乙"},
-  AvgRole_2217_RoleName = {Text = "信徒甲"},
-  AvgRole_2218_RoleName = {Text = "信徒乙"},
+  AvgRole_2215_RoleName = {Text = "教徒A"},
+  AvgRole_2216_RoleName = {Text = "教徒B"},
+  AvgRole_2217_RoleName = {Text = "教徒A"},
+  AvgRole_2218_RoleName = {Text = "教徒B"},
   AvgRole_2219_RoleName = {
     Text = "無頭の首狩り"
   },
@@ -3111,52 +3113,61 @@ local Text_AvgRole = readonly({
     Text = "カストル"
   },
   AvgRole_2420_RoleName = {
-    Text = "オジール"
+    Text = "「オジール」"
   },
-  AvgRole_2422_RoleName = {
-    Text = "偽善の司祭"
+  AvgRole_2420_Sign = {
+    Text = "任務の予定があれば、直接ご連絡ください。"
+  },
+  AvgRole_2421_RoleName = {
+    Text = "「オジール」"
+  },
+  AvgRole_2421_Tittle = {
+    Text = "あなたの騎士"
+  },
+  AvgRole_2422_Tittle = {
+    Text = "あなたの騎士"
   },
   AvgRole_2423_RoleName = {
-    Text = "無知な村人"
+    Text = "偽善の司祭"
   },
   AvgRole_2424_RoleName = {
     Text = "無知な村人"
   },
   AvgRole_2425_RoleName = {
-    Text = "善良な修道女"
+    Text = "無知な村人"
   },
   AvgRole_2426_RoleName = {
-    Text = "狂気の荘園主"
+    Text = "無知な村人"
   },
   AvgRole_2427_RoleName = {
-    Text = "巡回の衛兵"
+    Text = "善良な修道女"
   },
   AvgRole_2428_RoleName = {
-    Text = "墓地の堂守"
+    Text = "狂気の荘園主"
   },
   AvgRole_2429_RoleName = {
-    Text = "瀕死の衛兵"
+    Text = "巡回の衛兵"
   },
   AvgRole_2430_RoleName = {
-    Text = "重病の領主"
+    Text = "墓地の堂守"
   },
   AvgRole_2431_RoleName = {
-    Text = "純朴な少女"
+    Text = "瀕死の衛兵"
   },
   AvgRole_2432_RoleName = {
-    Text = "無口な外科理髪師"
+    Text = "重病の領主"
   },
   AvgRole_2433_RoleName = {
-    Text = "慌てた村人"
+    Text = "純朴な少女"
   },
   AvgRole_2434_RoleName = {
-    Text = "恐怖におびえる村人"
+    Text = "無口な外科理髪師"
   },
   AvgRole_2435_RoleName = {
-    Text = "負誓·オジール"
+    Text = "慌てた村人"
   },
   AvgRole_2436_RoleName = {
-    Text = "無知な村人"
+    Text = "恐怖におびえる村人"
   },
   AvgRole_2437_RoleName = {
     Text = "恐怖におびえる鍛冶屋"
@@ -3164,6 +3175,67 @@ local Text_AvgRole = readonly({
   AvgRole_2438_RoleName = {Text = "敵"},
   AvgRole_2439_RoleName = {Text = "敵"},
   AvgRole_2440_RoleName = {Text = "敵"},
+  AvgRole_2441_RoleName = {
+    Text = "気だるげな声"
+  },
+  AvgRole_2442_RoleName = {
+    Text = "辛辣な声"
+  },
+  AvgRole_2442_Tittle = {Text = "預言者"},
+  AvgRole_2443_RoleName = {
+    Text = "審査会員"
+  },
+  AvgRole_2445_RoleName = {
+    Text = "臆病な子供"
+  },
+  AvgRole_2446_RoleName = {
+    Text = "物憂げな男"
+  },
+  AvgRole_2447_RoleName = {
+    Text = "怒れる女"
+  },
+  AvgRole_2448_RoleName = {
+    Text = "囁き合う人々"
+  },
+  AvgRole_2449_RoleName = {
+    Text = "ツヴィール"
+  },
+  AvgRole_2450_RoleName = {Text = "サミュ"},
+  AvgRole_2451_RoleName = {
+    Text = "ツヴィールとサミュ"
+  },
+  AvgRole_2452_RoleName = {
+    Text = "侍女たち"
+  },
+  AvgRole_2457_RoleName = {
+    Text = "優しい女性の声"
+  },
+  AvgRole_2460_RoleName = {Text = "斥候"},
+  AvgRole_2462_RoleName = {
+    Text = "グルグル"
+  },
+  AvgRole_2462_Tittle = {
+    Text = "普通の生きた帽子"
+  },
+  AvgRole_2463_Tittle = {Text = "預言者"},
+  AvgRole_2464_RoleName = {
+    Text = "ヴィヴィアン"
+  },
+  AvgRole_2465_RoleName = {
+    Text = "ヴィヴィアン"
+  },
+  AvgRole_2466_Sign = {
+    Text = "あなたの騎士"
+  },
+  AvgRole_2467_RoleName = {
+    Text = "心配性のおばあさん"
+  },
+  AvgRole_2468_RoleName = {
+    Text = "ヴィヴィアン"
+  },
+  AvgRole_2468_Sign = {
+    Text = "睡眠中、起こさないでください。"
+  },
   AvgRole_7777001_RoleName = {
     Text = "マーフィー"
   },

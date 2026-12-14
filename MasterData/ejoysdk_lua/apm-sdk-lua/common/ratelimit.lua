@@ -35,8 +35,7 @@ function limiter.new(rate, burst, scene)
 end
 
 function limiter:allow()
-  do return self.allow_n, self, (Time.now_ms()) end
-  return self.allow_n, self, Time.now_ms(), 1
+  return self:allow_n(Time.now_ms(), 1)
 end
 
 function limiter:allow_n(now, n)
@@ -84,8 +83,7 @@ function limiter:set_rate(rate)
 end
 
 function M.new_limiter(limit, burst, scene)
-  do return limiter.new, limit, burst end
-  return limiter.new, limit, burst, scene
+  return limiter.new(limit, burst, scene)
 end
 
 return M

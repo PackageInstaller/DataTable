@@ -495,7 +495,7 @@ function SocialDataUtils.QueryAllAssistAwaker(params, sortOrder, callback)
           for _, singleData in ipairs(serverData.retAssistList) do
             table.insert(datalist, singleData)
           end
-          callback(datalist, startIdx, endIdx)
+          callback(datalist, startIdx, endIdx, serverData.expireTime)
           table.clear(datalist)
         end
       end)
@@ -779,8 +779,7 @@ function SocialDataUtils.GetMyPlayerField(fieldName)
 end
 
 function SocialDataUtils.GetAttentionLimit()
-  do return DT.GetConstant end
-  return DT.GetConstant, "FollowersNumberLimit"
+  return DT.GetConstant("FollowersNumberLimit")
 end
 
 function SocialDataUtils.GetAttentionNum()
@@ -1072,6 +1071,7 @@ function SocialDataUtils.SetRelationListByType(type, svrData, s, e)
       e = e - 1
     end
   end
+  e = s + #svrData - 1
   local tempList = table.clone(SocialData.relationListMap[type])
   local serverIdx = 1
   for clientIdx = s, e do
@@ -1111,14 +1111,10 @@ function SocialDataUtils.CheckIsAttentionRelation(relation)
   if not relation then
     return false
   end
-  do return table.contains, {
+  return table.contains({
     SocialDefine.SocialRelationType.Cor,
     SocialDefine.SocialRelationType.Atten
-  } end
-  return table.contains, {
-    SocialDefine.SocialRelationType.Cor,
-    SocialDefine.SocialRelationType.Atten
-  }, relation, SocialDefine.SocialRelationType.Atten
+  }, relation)
 end
 
 function SocialDataUtils.GetPlayerName(targetFacade, noColor)
@@ -1137,8 +1133,7 @@ function SocialDataUtils.GetPlayerName(targetFacade, noColor)
       if noColor then
         return nickName
       else
-        do return nickName.color, nickName end
-        return nickName.color, nickName, "#5EF2FF"
+        return nickName:color("#5EF2FF")
       end
     end
   end
@@ -1199,13 +1194,11 @@ function SocialDataUtils.CreateFacadeStateStr(statekey, params)
 end
 
 function SocialDataUtils.SortAssistListByLevel(a, b, order)
-  do return AwakerDataUtils.Compare, a.awakerData.level, b.awakerData.level end
-  return AwakerDataUtils.Compare, a.awakerData.level, b.awakerData.level, order
+  return AwakerDataUtils.Compare(a.awakerData.level, b.awakerData.level, order)
 end
 
 function SocialDataUtils.SortByPotencyLv(a, b, order)
-  do return AwakerDataUtils.Compare, a.awakerData.potencyLevel, b.awakerData.potencyLevel end
-  return AwakerDataUtils.Compare, a.awakerData.potencyLevel, b.awakerData.potencyLevel, order
+  return AwakerDataUtils.Compare(a.awakerData.potencyLevel, b.awakerData.potencyLevel, order)
 end
 
 function SocialDataUtils.CheckOffLineState(stateStr)
@@ -1216,8 +1209,7 @@ end
 function SocialDataUtils.GetPlayerStateDesc(stateStr)
   local stateKey, params = SocialDataUtils.ParseFacadeStateStr(stateStr)
   if not stateKey then
-    do return LT.Text end
-    return LT.Text, "SocialSystemStrollingAround", nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return LT.Text("SocialSystemStrollingAround")
   end
   if stateKey == SocialDefine.OnlineState.Offline then
     local ts = tonumber(params[1])
@@ -1226,23 +1218,17 @@ function SocialDataUtils.GetPlayerStateDesc(stateStr)
       d, h, m, y, M = 0, 0, 0, 99, 0
     end
     if y >= 1 then
-      do return LT.Textf, "SocializeOnLineTime_Year", math.floor(y) end
-      return LT.Textf, "SocializeOnLineTime_Year", math.floor(y)
+      return LT.Textf("SocializeOnLineTime_Year", math.floor(y))
     elseif M >= 1 then
-      do return LT.Textf, "SocializeOnLineTime_Month", math.floor(M) end
-      return LT.Textf, "SocializeOnLineTime_Month", math.floor(M)
+      return LT.Textf("SocializeOnLineTime_Month", math.floor(M))
     elseif d >= 1 then
-      do return LT.Textf, "SocializeOnLineTime_Day", math.min(math.floor(d)) end
-      return LT.Textf, "SocializeOnLineTime_Day", math.min(math.floor(d))
+      return LT.Textf("SocializeOnLineTime_Day", math.min(math.floor(d)))
     elseif h >= 1 then
-      do return LT.Textf, "SocializeOnLineTime_Hour", math.floor(h) end
-      return LT.Textf, "SocializeOnLineTime_Hour", math.floor(h)
+      return LT.Textf("SocializeOnLineTime_Hour", math.floor(h))
     end
-    do return LT.Textf, "SocializeOnLineTime_Minute", math.floor(math.max(1, m)) end
-    return LT.Textf, "SocializeOnLineTime_Minute", math.floor(math.max(1, m))
+    return LT.Textf("SocializeOnLineTime_Minute", math.floor(math.max(1, m)))
   end
-  do return SocialStateUtils.GetStateDesc end
-  return SocialStateUtils.GetStateDesc, stateKey, TimeUtils.GetSocialTime(ts)
+  return SocialStateUtils.GetStateDesc(stateKey)
 end
 
 function SocialDataUtils.CreateAttentionBtnCom(binder, assistData, uiBtn_Attention, RefreshCall, attentionCb, socialNoteSuccess)
@@ -1259,8 +1245,7 @@ function SocialDataUtils.CreateAttentionBtnCom(binder, assistData, uiBtn_Attenti
               FriendMatchMgr.Instance:LaunchFriendGame(facade)
             end,
             checkUnlockFunc = function()
-              do return FriendMatchMgr.Instance.IsCanFriendGame, FriendMatchMgr.Instance end
-              return FriendMatchMgr.Instance.IsCanFriendGame, FriendMatchMgr.Instance, facade
+              return FriendMatchMgr.Instance:IsCanFriendGame(facade)
             end
           },
           {

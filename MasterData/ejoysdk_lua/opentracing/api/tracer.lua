@@ -6,8 +6,7 @@ function M:_init()
 end
 
 function M:start_span(_operation_name, _options)
-  do return opentracing_span.New, opentracing_span end
-  return opentracing_span.New, opentracing_span, self
+  return opentracing_span:New(self)
 end
 
 function M:text_map_inject(_span_context, _carrier)

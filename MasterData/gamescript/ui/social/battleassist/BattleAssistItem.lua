@@ -393,8 +393,7 @@ function BattleAssistItem:BindAwakerFavor()
   end
   local awakerTid = self.data.awakerData.tid
   self.binder:BindToVisible(self.ui.Image_AwakerFavor, function()
-    do return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerTid end
-    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerTid, self.data.awakerData
+    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, self.data.awakerData, true)
   end)
 end
 

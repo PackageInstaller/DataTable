@@ -21,8 +21,7 @@ function AwakerWeaponEnhanceMtrlSelection:OnBind(binder)
   self.model:ClearCurrClickedMtrl()
   self.model:CollectMtrls()
   binder:BindToCircularListView(self.ui.ScrollView_Items, function()
-    do return self.model.GetMtrls end
-    return self.model.GetMtrls, self.model
+    return self.model:GetMtrls()
   end, function(itemBinder, obj, index)
     local mtrls = self.model:GetMtrls()
     itemBinder:BindComponent(WeaponEnhanceMaterialForSelection(obj, self.model, mtrls[index], self.weaponDetailModel))
@@ -35,8 +34,7 @@ function AwakerWeaponEnhanceMtrlSelection:OnBind(binder)
       self.ui.UI_Awaker_Popup_Trinket_Tip:SetActive(false)
     end
   end, function()
-    do return self.model.GetCurrClickedMtrl end
-    return self.model.GetCurrClickedMtrl, self.model
+    return self.model:GetCurrClickedMtrl()
   end, nil)
   binder:BindToCircularListView(self.ui.ScrollView_Sort_List, function()
     return self.model.sortTypeList

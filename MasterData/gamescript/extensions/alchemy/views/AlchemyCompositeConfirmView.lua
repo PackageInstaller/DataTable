@@ -109,8 +109,7 @@ function AlchemyCompositeConfirmView:_GetTextPay()
   end
   local haveNum = ItemDataUtils.GetItemNum(self.currencyTid)
   local costNum = self.model.curCompositeCurrencyCostNum
-  do return string.format, "%s/%s", haveNum end
-  return string.format, "%s/%s", haveNum, costNum
+  return string.format("%s/%s", UICurrencyUtils.FormatTradeNum(haveNum), UICurrencyUtils.FormatTradeNum(costNum))
 end
 
 function AlchemyCompositeConfirmView:OnConfirmClick()

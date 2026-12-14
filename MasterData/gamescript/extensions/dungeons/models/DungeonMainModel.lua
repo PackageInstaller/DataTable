@@ -43,8 +43,7 @@ function DungeonMainModel:GetDBGEntryPageTitle(entryPage)
   elseif entryPage == CommonDefine.DBGEntryPage.SendPanel then
     langId = "MainInterface_Btn_Send"
   end
-  do return LT.Text, langId end
-  return LT.Text, langId, true
+  return LT.Text(langId, true)
 end
 
 return DungeonMainModel

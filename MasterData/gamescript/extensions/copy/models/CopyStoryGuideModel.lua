@@ -28,8 +28,7 @@ function CopyStoryGuideModel:IsStoryGuideFinished(stageGroupTid, stageGroupType)
     local needItem = CopyDataUtils.IsStageGroupNeedUnlockItem(stageGroupTid)
     local hasUseUnlockItem = CopyDataUtils.IsStageGroupUseUnlockItem(stageGroupTid)
     if not isFeatureLocked and (not needItem or hasUseUnlockItem) then
-      do return self.IsStageGroupCleared, self end
-      return self.IsStageGroupCleared, self, stageGroupTid
+      return self:IsStageGroupCleared(stageGroupTid)
     end
   end
   return false

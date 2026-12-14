@@ -493,10 +493,10 @@ Apakah Anda ingin pergi untuk membuka topik inti?]]
     Text = "Perbaikan telah selesai"
   },
   TipsType_10133_Desc = {
-    Text = "GM menambahkan item berdasarkan nama item [ \"..arg1..\" ] tetapi tidak ditemukan item yang sesuai."
+    Text = "Item yang sesuai berdasarkan nama item [{s1}] tidak ditemukan saat GM menambahkan item."
   },
   TipsType_10134_Desc = {
-    Text = "Acara [ \"..arg1..\" ] tidak tersedia"
+    Text = "Event [{s1}] tidak ada."
   },
   TipsType_10135_Desc = {
     Text = "Saat ini: Tekan {s1}"
@@ -615,7 +615,7 @@ Versi sementara ini hanya membuka sebagian bangunan]]
     Text = "Perubahan berhasil"
   },
   TipsType_10173_Desc = {
-    Text = "Disalin ke clipboard"
+    Text = "Telah disalin ke papan klip"
   },
   TipsType_10174_Desc = {
     Text = "Kartu perintah telah berhasil diperoleh"
@@ -1753,8 +1753,8 @@ Versi sementara ini hanya membuka sebagian bangunan]]
   },
   TipsType_10558_Desc = {
     Text = [[
-Akan segera mendapatkan konten dari clipboard sistem dan melakukan <Positive: [tempel]>, 
- apakah kamu yakin?]]
+Akan mengambil konten dari papan klip sistem dan melakukan <Positive:[Tempel]>,
+apakah Anda yakin?]]
   },
   TipsType_10558_LeftBtnDesc = {Text = "Batal"},
   TipsType_10558_RightBtnDesc = {Text = "Konfirmasi"},
@@ -1786,7 +1786,7 @@ Akan segera mendapatkan konten dari clipboard sistem dan melakukan <Positive: [t
     Text = "Komunikasi Perak abnormal, silakan periksa jaringan dan coba lagi ({s1})"
   },
   TipsType_10566_Desc = {
-    Text = "Komunikasi Perak abnormal, silakan coba lagi nanti ({s1})"
+    Text = "Komunikasi Perak tidak normal, silakan coba lagi nanti ({s1})"
   },
   TipsType_10567_Desc = {
     Text = "Gagal mendapatkan informasi server! {s1}"
@@ -1999,7 +1999,7 @@ dan restart game untuk membuatnya berlaku.]]
   TipsType_10626_RightBtnDesc = {Text = "Konfirmasi"},
   TipsType_10626_Title = {Text = "Petunjuk"},
   TipsType_10628_Desc = {
-    Text = "Nama baru tidak boleh sama dengan yang sekarang."
+    Text = "Nama baru tidak boleh sama dengan nama saat ini."
   },
   TipsType_10629_Desc = {
     Text = "Silakan masukkan {s1}~{s2} karakter"
@@ -2156,7 +2156,7 @@ dan restart game untuk membuatnya berlaku.]]
     Text = "Kecepatan telah diubah menjadi 2 kali lipat"
   },
   TipsType_10722_Desc = {
-    Text = "Pintu masuk kampus sedang macet, silakan coba lagi nanti."
+    Text = "Pintu masuk kampus sedang padat, silakan coba lagi nanti."
   },
   TipsType_10723_Desc = {
     Text = "Berhasil disimpan"
@@ -2224,7 +2224,7 @@ Apakah tetap ingin melanjutkan penyelidikan?]]
     Text = "Tanggal ulang tahun salah, tidak dapat diatur"
   },
   TipsType_10746_Desc = {
-    Text = "Disalin ke clipboard"
+    Text = "Telah disalin ke papan klip"
   },
   TipsType_10747_Desc = {
     Text = "Berhasil menyukai"
@@ -2329,7 +2329,7 @@ Efek set 6 bagian Perjanjian saat ini <Blue:{s1}> tidak aktif karena batasan <Bl
     Text = "Agen hari ini telah selesai, tidak dapat diulangi."
   },
   TipsType_10821_Desc = {
-    Text = "Saat ini tidak ada inventaris, silakan coba lagi nanti."
+    Text = "Saat ini belum ada persediaan, silakan kembali lagi nanti."
   },
   TipsType_10822_Desc = {
     Text = "Acara telah berakhir"
@@ -2419,7 +2419,7 @@ Efek set 6 bagian Perjanjian saat ini <Blue:{s1}> tidak aktif karena batasan <Bl
   },
   TipsType_10907_Desc = {Text = "Terbuka"},
   TipsType_10908_Desc = {
-    Text = "{s1} tingkat Mencerahkan telah penuh, melanjutkan penerimaan akan diubah menjadi <TipsHighlightText:「Fragmen Gnosis」× 2> dan <TipsHighlightText:「Sedimen Akar」× 250>, apakah Anda ingin mengonfirmasi untuk membangunkan?"
+    Text = "{s1} tingkat Mencerahkan telah penuh, melanjutkan penerimaan akan diubah menjadi <TipsHighlightText:\"Fragmen Gnosis\"× 2> dan <TipsHighlightText:\"Sedimen Akar\"× 250>, apakah Anda ingin mengonfirmasi untuk membangunkan?"
   },
   TipsType_10908_LeftBtnDesc = {Text = "Batal"},
   TipsType_10908_RightBtnDesc = {Text = "Konfirmasi"},
@@ -2427,7 +2427,7 @@ Efek set 6 bagian Perjanjian saat ini <Blue:{s1}> tidak aktif karena batasan <Bl
     Text = "Konfirmasi Bangun"
   },
   TipsType_10909_Desc = {
-    Text = "{s1} telah dibangunkan, melanjutkan penerimaan akan diubah menjadi <TipsHighlightText:「Fragmen·{s2}」× 1> dan <TipsHighlightText:「Sedimen Akar」× 50>, apakah Anda ingin mengonfirmasi untuk membangunkan?"
+    Text = "{s1} telah dibangunkan, melanjutkan penerimaan akan diubah menjadi <TipsHighlightText:\"Fragmen·{s2}\"× 1> dan <TipsHighlightText:\"Sedimen Akar\"× 50>, apakah Anda ingin mengonfirmasi untuk membangunkan?"
   },
   TipsType_10909_LeftBtnDesc = {Text = "Batal"},
   TipsType_10909_RightBtnDesc = {Text = "Konfirmasi"},
@@ -2721,7 +2721,7 @@ Efek set 6 bagian Perjanjian saat ini <Blue:{s1}> tidak aktif karena batasan <Bl
     Text = "Keluar dari Penyelidikan"
   },
   TipsType_20040_Desc = {
-    Text = "<WeaponEffect_Num:Keluar dari penyelidikan secara aktif akan mengonsumsi「Menofin」× {s1}.> Setelah konfirmasi, penyelidikan ini akan gagal, dan hadiah penyelidikan berikutnya tidak dapat diperoleh. Apakah Anda yakin untuk mengakhiri penyelidikan?"
+    Text = "<WeaponEffect_Num:Keluar dari penyelidikan secara aktif akan mengonsumsi\"Menofin\"× {s1}.> Setelah konfirmasi, penyelidikan ini akan gagal, dan hadiah penyelidikan berikutnya tidak dapat diperoleh. Apakah Anda yakin untuk mengakhiri penyelidikan?"
   },
   TipsType_20040_LeftBtnDesc = {Text = "Batal"},
   TipsType_20040_RightBtnDesc = {Text = "Konfirmasi"},
@@ -2801,7 +2801,7 @@ Efek penelitian: {s2}]]
     Text = "Konfirmasi Pembelian"
   },
   TipsType_20049_Desc = {
-    Text = "<Blue:「{s1}」> telah dilengkapi oleh <Blue:「{s2}」>, apakah Anda yakin ingin menggantinya?"
+    Text = "<Blue:\"{s1}\"> telah dilengkapi oleh <Blue:\"{s2}\">, apakah Anda yakin ingin menggantinya?"
   },
   TipsType_20049_LeftBtnDesc = {Text = "Batal"},
   TipsType_20049_RightBtnDesc = {Text = "Konfirmasi"},
@@ -3550,7 +3550,7 @@ Jika sisa tidak cukup, maka secara otomatis akan Lelah <TipsHighlightText:"{s1}"
     Text = "Konfirmasi Penyelidikan"
   },
   TipsType_20137_Desc = {
-    Text = "Konfirmasi menggunakan <Blue:「{s1}」×{s2}> untuk membuka trek ini?"
+    Text = "Konfirmasi menggunakan <Blue:\"{s1}\"×{s2}> untuk membuka trek ini?"
   },
   TipsType_20137_LeftBtnDesc = {Text = "Batal"},
   TipsType_20137_RightBtnDesc = {Text = "Konfirmasi"},
@@ -3566,7 +3566,7 @@ Jika sisa tidak cukup, maka secara otomatis akan Lelah <TipsHighlightText:"{s1}"
     Text = "Konfirmasi Buka Kunci"
   },
   TipsType_20139_Desc = {
-    Text = "Konfirmasi penggunaan <Blue:「{s1}」×{s3}>, buka <Blue:「{s2}」>?"
+    Text = "Konfirmasi penggunaan <Blue:\"{s1}\"×{s3}>, buka <Blue:\"{s2}\">?"
   },
   TipsType_20139_LeftBtnDesc = {Text = "Batal"},
   TipsType_20139_RightBtnDesc = {Text = "Konfirmasi"},
@@ -3574,7 +3574,7 @@ Jika sisa tidak cukup, maka secara otomatis akan Lelah <TipsHighlightText:"{s1}"
     Text = "Konfirmasi Buka Kunci"
   },
   TipsType_20140_Desc = {
-    Text = "<Blue:「{s1}」> Batas maksimal kepemilikan saat ini telah tercapai. Melanjutkan penerimaan akan mengakibatkan item ini tidak diperoleh. Apakah tetap ingin menerimanya?"
+    Text = "<Blue:\"{s1}\"> Batas maksimal kepemilikan saat ini telah tercapai. Melanjutkan penerimaan akan mengakibatkan item ini tidak diperoleh. Apakah tetap ingin menerimanya?"
   },
   TipsType_20140_LeftBtnDesc = {Text = "Batal"},
   TipsType_20140_RightBtnDesc = {Text = "Konfirmasi"},
@@ -3652,7 +3652,7 @@ Mulai dari reset ketiga dan seterusnya, "item spesial"tidak akan direset lagi.
     Text = "Konfirmasi Tumpang Tindih"
   },
   TipsType_20156_Desc = {
-    Text = "Apakah Anda yakin ingin menggunakan <TipsHighlightText:「Titik Awal Realitas」× 1> untuk membuka?\n(Selama acara Gelombang Keinginan, jumlah 「Titik Awal Realitas」 yang diperlukan untuk membuka berkurang dari {s1} menjadi {s2}.)"
+    Text = "Apakah Anda yakin ingin menggunakan <TipsHighlightText:\"Titik Awal Realitas\"× 1> untuk membuka?\n(Selama acara Gelombang Keinginan, jumlah \"Titik Awal Realitas\" yang diperlukan untuk membuka berkurang dari {s1} menjadi {s2}.)"
   },
   TipsType_20156_LeftBtnDesc = {Text = "Batal"},
   TipsType_20156_RightBtnDesc = {Text = "Konfirmasi"},
@@ -3660,7 +3660,7 @@ Mulai dari reset ketiga dan seterusnya, "item spesial"tidak akan direset lagi.
     Text = "Konfirmasi Buka Kunci"
   },
   TipsType_20157_Desc = {
-    Text = "Apakah Anda yakin ingin menggunakan <TipsHighlightText:「Titik Awal Realitas」× {s1}> untuk membuka kunci?"
+    Text = "Apakah Anda yakin ingin menggunakan <TipsHighlightText:\"Titik Awal Realitas\"× {s1}> untuk membuka kunci?"
   },
   TipsType_20157_LeftBtnDesc = {Text = "Batal"},
   TipsType_20157_RightBtnDesc = {Text = "Konfirmasi"},
@@ -3676,7 +3676,7 @@ Mulai dari reset ketiga dan seterusnya, "item spesial"tidak akan direset lagi.
     Text = "Konfirmasi Keluar"
   },
   TipsType_20159_Desc = {
-    Text = "<TipsHighlightText:「{s1}」> Melebihi batas atas <TipsHighlightText: {s2}> buah, masing-masing telah dikonversi menjadi <Blue:「Undangan Tanpa Bentuk」× 1>"
+    Text = "<TipsHighlightText:\"{s1}\"> Melebihi batas atas <TipsHighlightText: {s2}> buah, masing-masing telah dikonversi menjadi <Blue:\"Undangan Tanpa Bentuk\"× 1>"
   },
   TipsType_20159_Title = {
     Text = "Petunjuk Transformasi"
@@ -3691,7 +3691,7 @@ Barang dari acara kali ini akan memberikan kompensasi berikut untukmu.]]
     Text = "Pemberitahuan Kompensasi"
   },
   TipsType_20161_Desc = {
-    Text = "<TipsHighlightText:「{s1}」> Melebihi batas atas <TipsHighlightText: {s2}> buah, masing-masing telah dikonversi menjadi <Blue:「Mawar Emas」× 5000>"
+    Text = "<TipsHighlightText:\"{s1}\"> Melebihi batas atas <TipsHighlightText: {s2}> buah, masing-masing telah dikonversi menjadi <Blue:\"Mawar Emas\"× 5000>"
   },
   TipsType_20161_Title = {
     Text = "Petunjuk Transformasi"
@@ -3821,7 +3821,7 @@ Apakah Anda ingin melanjutkan?
   },
   TipsType_20187_LeftBtnDesc = {Text = "Konfirmasi"},
   TipsType_20188_Desc = {
-    Text = "Ruang penyimpanan tidak cukup, perlu menyisakan setidaknya {s1} ruang penyimpanan, jika tidak, dapat menyebabkan kehilangan sumber daya saat menjalankan, apakah ingin melanjutkan untuk mengunduh yang baru?"
+    Text = "Ruang penyimpanan tidak cukup. Setidaknya perlu menyisakan {s1} ruang penyimpanan, jika tidak dapat menyebabkan hilangnya sumber daya saat berjalan. Tetap lanjut mengunduh sumber daya baru?"
   },
   TipsType_20188_LeftBtnDesc = {Text = "Batal"},
   TipsType_20188_RightBtnDesc = {Text = "Konfirmasi"},
@@ -3879,7 +3879,7 @@ Setelah menerima, jumlah "Kredensial Proxy" akan melebihi batas maksimal kepemil
     Text = "Konfirmasi Klaim"
   },
   TipsType_20200_Desc = {
-    Text = "Mengajukan agen uji coba akan menghabiskan <Blue:「Kredensial Proxy」× 1>\nSetelah mengajukan, uji coba harian akan langsung diselesaikan, apakah Anda yakin?"
+    Text = "Mengajukan agen uji coba akan menghabiskan <Blue:\"Kredensial Proxy\"× 1>\nSetelah mengajukan, uji coba harian akan langsung diselesaikan, apakah Anda yakin?"
   },
   TipsType_20200_LeftBtnDesc = {Text = "Batal"},
   TipsType_20200_RightBtnDesc = {Text = "Konfirmasi"},
@@ -3997,7 +3997,7 @@ Apakah Anda yakin untuk mengembalikan <WeaponEffect_Num:{s1}> ke Genesis Return?
     Text = "Genesis Return"
   },
   TipsType_20216_Desc = {
-    Text = "Apakah Anda ingin menghabiskan <Blue:「{s1}」× {s2} > untuk membeli?"
+    Text = "Apakah Anda ingin menghabiskan <Blue:\"{s1}\"× {s2} > untuk membeli?"
   },
   TipsType_20216_LeftBtnDesc = {Text = "Batal"},
   TipsType_20216_RightBtnDesc = {Text = "Membeli"},
@@ -4026,7 +4026,7 @@ Mendeteksi saat ini tidak ada WIFI, pengunduhan akan menghabiskan banyak data, a
   },
   TipsType_20221_LeftBtnDesc = {Text = "Konfirmasi"},
   TipsType_20222_Desc = {
-    Text = "Ruang penyimpanan tidak cukup, perlu menyisakan setidaknya {s1} ruang penyimpanan, jika tidak, dapat menyebabkan kehilangan sumber daya saat menjalankan, apakah ingin melanjutkan untuk mengunduh yang baru?"
+    Text = "Ruang penyimpanan tidak cukup. Setidaknya perlu menyisakan {s1} ruang penyimpanan, jika tidak dapat menyebabkan hilangnya sumber daya saat berjalan. Tetap lanjut mengunduh sumber daya baru?"
   },
   TipsType_20222_LeftBtnDesc = {Text = "Batal"},
   TipsType_20222_RightBtnDesc = {Text = "Konfirmasi"},
@@ -4452,6 +4452,26 @@ Kunci Perak mendeteksi ancaman mematikan, apakah ingin mengaktifkan Tubuh Gnosis
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "Konfirmasi Penggunaan"
   },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = [[
+Buka Topik Inti untuk dapat melakukan pengulangan pertempuran tanpa batas selama Topik periode ini berlangsung.
+Pergi untuk membukanya sekarang?]]
+  },
+  TipsType_BacktrackJumptoPassportTips_LeftBtnDesc = {Text = "Batal"},
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {Text = "Konfirmasi"},
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "Pembalikan Waktu"
+  },
+  TipsType_BacktrackNoActionTips_Desc = {
+    Text = [[
+Belum ada tindakan yang dilakukan pada ronde ini.
+Apakah Anda yakin ingin mengulang kembali?]]
+  },
+  TipsType_BacktrackNoActionTips_LeftBtnDesc = {Text = "Batal"},
+  TipsType_BacktrackNoActionTips_RightBtnDesc = {Text = "Konfirmasi"},
+  TipsType_BacktrackNoActionTips_Title = {
+    Text = "Pembalikan Waktu"
+  },
   TipsType_BattleCreateFail_Desc = {
     Text = "Pembuatan pertempuran gagal"
   },
@@ -4552,7 +4572,7 @@ Kunci Perak mendeteksi ancaman mematikan, apakah ingin mengaktifkan Tubuh Gnosis
     Text = "Favorit telah dibatalkan"
   },
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "Apakah ingin menggunakan \"Kupon Emas Mawar\" × {s1} untuk melakukan pembelian?"
+    Text = "Apakah Anda ingin membeli dengan menggunakan \"{s1}\" × {s2}?"
   },
   TipsType_CoinBulkBuyConfirm_LeftBtnDesc = {Text = "Batal"},
   TipsType_CoinBulkBuyConfirm_RightBtnDesc = {Text = "Konfirmasi"},
@@ -4570,7 +4590,7 @@ Kunci Perak mendeteksi ancaman mematikan, apakah ingin mengaktifkan Tubuh Gnosis
   },
   TipsType_DiskIsFullOrViolation_RightBtnDesc = {Text = "Konfirmasi"},
   TipsType_DiskSpaceNotEnough_Desc = {
-    Text = "Ruang penyimpanan tidak cukup, apakah ingin melanjutkan mencoba mengunduh?"
+    Text = "Ruang penyimpanan tidak cukup, apakah tetap ingin mencoba mengunduh?"
   },
   TipsType_DiskSpaceNotEnough_LeftBtnDesc = {Text = "Batal"},
   TipsType_DiskSpaceNotEnough_RightBtnDesc = {Text = "Konfirmasi"},
@@ -4587,6 +4607,15 @@ Kunci Perak mendeteksi ancaman mematikan, apakah ingin mengaktifkan Tubuh Gnosis
   },
   TipsType_FilterMaxAwakerCountTips_Desc = {
     Text = "Pilih maksimal {s1} Awakener untuk penyaringan"
+  },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = [[
+Kunci Perak mendeteksi bahaya fatal, aktifkan Tubuh Gnosis Darurat?
+<Blue:(Kebangkitan pertama tidak mengonsumsi Tubuh Gnosis Darurat)>]]
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {Text = "Konfirmasi"},
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "Konfirmasi Kebangkitan"
   },
   TipsType_FollowBackConfirm_Desc = {
     Text = [[
@@ -4607,6 +4636,16 @@ Setelah melebihi batas, Anda tidak akan dapat mengikuti lagi</color>]]
   TipsType_FrenziedOmenUpgradeConfirm_RightBtnDesc = {Text = "Konfirmasi"},
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "Konfirmasi Memperkuat"
+  },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = [[
+Versi baru terdeteksi, harap segera perbarui:
+{s1}
+(Dapat dimatikan di GM)]]
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {Text = "Konfirmasi"},
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "Informasi Versi"
   },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
     Text = "Operasi ini akan menghabiskan banyak sumber daya, cocok untuk situasi di mana kamu ingin mengembangkan kemampuan Awakener hingga batas maksimal, konfirmasi Penguatan \"Lingge Batin\"?"
@@ -4637,6 +4676,9 @@ Pesanan sedang diproses, harap tidak melakukan pembayaran ulang.
   TipsType_LimitAwakerEnlightenmentOverflowTips_RightBtnDesc = {Text = "Lanjutkan"},
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "Konfirmasi Pilihan"
+  },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "Terbuka setelah menyelesaikan stage {s1} \"{s2}\"."
   },
   TipsType_MainResetBG_Desc = {
     Text = "Apakah kamu perlu mengembalikan latar belakang asrama <Blue:\"latar\"> dan <Blue:\"musik\"> ke default?"
@@ -4675,12 +4717,12 @@ Bagaimana pilihanmu selanjutnya?]]
     Text = "Penyelidikan gagal"
   },
   TipsType_PVEReplayErrorTips_Desc = {
-    Text = "Kesalahan dalam mendapatkan rekaman pertempuran, silakan coba lagi nanti"
+    Text = "Gagal mengambil rekaman pertempuran, silakan coba lagi nanti"
   },
   TipsType_PVEReplayMaxRounds_Desc = {
     Text = [[
-Replay telah mencapai batas maksimum 25 giliran,
- replay selesai.]]
+Pemutaran ulang telah mencapai batas maksimum {s1} ronde,
+Pemutaran ulang berakhir.]]
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {Text = "Konfirmasi"},
   TipsType_PVEReplayMaxRounds_Title = {
@@ -4702,10 +4744,10 @@ Replay telah mencapai batas maksimum 25 giliran,
     Text = "Tidak dapat mengoperasikan saat pemutaran ulang pertarunga"
   },
   TipsType_PVETeamShareCodeCopyTips_Desc = {
-    Text = "Disalin ke clipboard"
+    Text = "Telah disalin ke papan klip"
   },
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "Tidak dapat mengidentifikasi dengan benar bahwa di dalam papan potong ada <color=#5EF2FF>Operasi</color> susunan"
+    Text = "Gagal mengidentifikasi formasi <color=#5EF2FF>Operasi Investigasi</color> di dalam papan klip"
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = [[
@@ -4743,7 +4785,7 @@ Bagian yang tidak memiliki konfigurasi tersebut akan dikosongkan.]]
     Text = "Konfirmasi menyerah"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "Tidak dapat mengidentifikasi dengan benar bahwa di dalam papan potong ada <color=#5EF2FF>Traphase</color> susunan"
+    Text = "Gagal mengidentifikasi formasi <color=#5EF2FF>Duel Fase</color> di dalam papan klip"
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "Apakah perlu memblokir Penjaga ini?"
@@ -4777,13 +4819,13 @@ Bagian yang tidak memiliki konfigurasi tersebut akan dikosongkan.]]
     Text = "\"Ion Aktif Dasar\"\n·Setelah dibuka, selama periode topik ini berlangsung, \"Titik Awal Realitas\", \"Inti Murni\", \"Pengalaman\", dan \"Perak\" yang diperoleh dari hadiah kumulatif \"Ion Aktif Dasar\" di \"Misi Harian\" akan meningkat hingga 3 kali lipat. Setelah membeli \"Topik Inti\", selisih kelipatan tambahan dari hadiah kumulatif \"Ion Aktif Dasar\" yang sudah diklaim pada periode ini akan dikirimkan secara susulan."
   },
   TipsType_PassportHoistTips2_Desc = {
-    Text = "\"Waktu Mundur\"\n·Dapat kembali ke putaran yang sudah dilalui dalam pertempuran.\n·Dapat kembali ke salah satu dari 25 putaran sebelumnya dalam pertempuran.\n·Setelah tantangan kembali, masih bisa menggunakan fungsi mundur untuk kembali ke putaran sebelumnya."
+    Text = "\"Mundur Waktu\"\n·Penjaga mendapat 5 kesempatan \"Mundur Waktu\" setiap hari.\n·Setelah membuka Topik Inti, \"Mundur Waktu\" dapat digunakan <color=#5EF2FF>tanpa batas</color>.\n·\"Mundur Waktu\" dapat digunakan dalam pertempuran untuk kembali ke ronde mana pun yang telah dilalui.\n·Fitur Mundur Waktu tetap dapat digunakan setelah menantang ulang untuk kembali ke ronde sebelumnya."
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = "\"Traphase\"\n· Setelah dibuka, selama periode topik saat ini, semua kartu \"Traphase\" dapat digunakan."
   },
   TipsType_Password_CopiedTips_Desc = {
-    Text = "<color=#5EF2FF>Nilai fase</color> telah disalin ke papan klip"
+    Text = "<color=#5EF2FF>Nilai Fase</color> telah disalin ke papan klip"
   },
   TipsType_PayMoneyBuyConfirmDescDetail_Desc = {
     Text = "Apakah ingin menggunakan<Blue:\"Perak utama\" × {s1} >untuk membeli?\n\n<size=30><color=#ACBFCA>Saat menggunakan \"Perak utama\", \"Perak utama\" bonus akan dikurangi terlebih dahulu.\n(Diekstrak: {s2}, Bonus: {s3})</color></size>"
@@ -4815,10 +4857,32 @@ Bagian yang tidak memiliki konfigurasi tersebut akan dikosongkan.]]
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "Terdeteksi jaringan tidak normal, pencocokan terputus."
   },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "Apakah ingin memulihkan semua komentarnya?"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc = {Text = "Tidak"},
+  TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc = {Text = "Ya"},
+  TipsType_PvpRecoverHideCommentConfirm_Title = {
+    Text = "Pulihkan yang Disembunyikan"
+  },
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "Anda harus saling mengikuti untuk menonton pertandingan."
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "Anda telah dikeluarkan dari sesi menonton ini."
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {Text = "Konfirmasi"},
+  TipsType_PvpSpectateNotKickTip_Title = {Text = "Petunjuk"},
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "Lawan saat ini tidak sedang dalam Duel Fase, jadi Anda tidak dapat menonton."
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "Penjaga ini belum mengaktifkan fitur menonton."
+  },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = [[
-Masih dalam pertarungan, apakah ingin melanjutkan pertarungan sebelumnya? 
- Musim "Kereta Kesukacitaan yang Melaju Kencang" telah diperbarui. Melanjutkan tantangan dapat menyelesaikan misi musim terbaru, tetapi tidak dapat memasuki "Daftar Tamu VIP".]]
+Pertempuran masih berlangsung. Lanjutkan pertempuran sebelumnya? 
+"Kereta Ekspres Kesukacitaan yang Melaju Kencang" telah memasuki musim baru. Lanjutkan tantangan untuk menyelesaikan misi musim terbaru, tetapi Anda tidak dapat masuk ke "Daftar Tamu VIP".]]
   },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_LeftBtnDesc = {Text = "Batal"},
   TipsType_RailWayContinueReconnectSeasonSwitchTips_RightBtnDesc = {Text = "Konfirmasi"},
@@ -4875,7 +4939,7 @@ Kemajuan tantangan kali ini akan disimpan, dan akan dilanjutkan pada tantangan b
     Text = "Melebihi jumlah yang dipilih"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "Data peringkat ini belum selesai dimuat, silakan buka kembali antarmuka nanti."
+    Text = "Data peringkat belum selesai dimuat, silakan buka kembali antarmuka nanti."
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {Text = "Konfirmasi"},
   TipsType_ServerRankDataLoading_Title = {
@@ -4891,6 +4955,16 @@ Kemajuan tantangan kali ini akan disimpan, dan akan dilanjutkan pada tantangan b
   },
   TipsType_SocialRecordHideTips_Desc = {
     Text = "Catatan pertempuran disembunyikan"
+  },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "Tingkat kesulitan seperti ini sudah tidak diragukan lagi bagi Penjaga. Tingkat kesulitan Keras menyediakan hadiah eksklusif, apakah ingin mencoba tantangannya?"
+  },
+  TipsType_StageOverkillTips_LeftBtnDesc = {
+    Text = "Lain kali saja"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {Text = "Konfirmasi"},
+  TipsType_StageOverkillTips_Title = {
+    Text = "Tanpa Kesulitan"
   },
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "Harap aktifkan opsi \"Aktifkan Steam Overlay saat dalam game\" di Steam \"Pengaturan-Dalam Game\" dan \"Properti-Umum\" game ini, lalu restart game dan coba lagi."
@@ -4934,6 +5008,16 @@ Kemajuan tantangan kali ini akan disimpan, dan akan dilanjutkan pada tantangan b
     Text = "Tetap ingin melakukan Penyelidikan"
   },
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
+    Text = "Konfirmasi Penyelidikan"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "Untuk memastikan pengalaman cerita terbaik, disarankan untuk menyelesaikan level penyelidikan berikut."
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_LeftBtnDesc = {Text = "Keluar"},
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "Tetap ingin melakukan Penyelidikan"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
     Text = "Konfirmasi Penyelidikan"
   },
   TipsType_SummonFailureTips_Desc = {
@@ -5068,7 +5152,7 @@ Konfirmasi pelepasan Covenant ini?
     Text = "Konfirmasi Pelepasan"
   },
   TipsType_TryAgainLaterTips_Desc = {
-    Text = "<color=#5EF2FF>Nilai fase</color> ini sedang digunakan, silakan coba lagi nanti"
+    Text = "<color=#5EF2FF>Nilai Fase</color> ini sedang digunakan, silakan coba lagi nanti"
   },
   TipsType_WaitOppositeSideAccept_Desc = {
     Text = [[

@@ -109,8 +109,7 @@ function NewbieGuideManager:GetBusyReason()
     return "NotInTown"
   end
   if table.next(self.panelOpenedInGuiding) then
-    do return string.format, "PanelOpenedInGuiding:%s-%s", self:GetCurrentGuideName(), table.concat(table.keys(self.panelOpenedInGuiding), ",") end
-    return string.format, "PanelOpenedInGuiding:%s-%s", self:GetCurrentGuideName(), table.concat(table.keys(self.panelOpenedInGuiding), ",")
+    return string.format("PanelOpenedInGuiding:%s-%s", self:GetCurrentGuideName(), table.concat(table.keys(self.panelOpenedInGuiding), ","))
   end
 end
 

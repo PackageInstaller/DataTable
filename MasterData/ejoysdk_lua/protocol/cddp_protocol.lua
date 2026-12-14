@@ -33,8 +33,7 @@ local function get_env()
     return l_env
   end
   local EI = require("ejoysdk_lua.ejoysdk_init")
-  do return end
-  return EI.env
+  return EI.env()
 end
 
 function M.set_env(_env)

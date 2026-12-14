@@ -14,7 +14,7 @@ function AwakerBreakthroughComp:OnBind(binder)
   self.binder = binder
   self.attrModel = self.binder:createModel(AwakerAttrModel, self.model)
   local goldId = CommonDefine.CurrencyType.JuniorMoney
-  binder:BindComponent(CoinInfoComponent(self.ui.Coin_Gold, goldId))
+  binder:BindComponent(CoinInfoComponent(self.ui.Coin_Gold, goldId, nil, nil, nil, "trade"))
   binder:BindToImage(self.ui.Image_Awaker_Career_Icon, function()
     local tid = self.model.selectAwakerId
     local config = self.model:GetAwakerConfig(tid)
@@ -26,8 +26,7 @@ function AwakerBreakthroughComp:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Awaker_Name, function()
     local tid = self.model.selectAwakerId
-    do return self.model.GetAwakerName, self.model end
-    return self.model.GetAwakerName, self.model, tid
+    return self.model:GetAwakerName(tid)
   end)
   binder:BindToRaw(function(_, awakerTid)
     local maxStar = self.model:GetAwakerBreakthroughMaxStar(awakerTid)
@@ -44,8 +43,7 @@ function AwakerBreakthroughComp:OnBind(binder)
     self:_TurnOnBreakthroughStars(numStars)
   end, function()
     local tid = self.model.selectAwakerId
-    do return self.model.GetAwakerCurrBreakthroughStar, self.model end
-    return self.model.GetAwakerCurrBreakthroughStar, self.model, tid
+    return self.model:GetAwakerCurrBreakthroughStar(tid)
   end)
   binder:BindButtonClick(self.ui.Btn_BreakthroughPreview, function()
     UIManager.Instance:Reopen(Urls.AwakerBreakthroughPreviewPanel, self.model)
@@ -54,15 +52,13 @@ function AwakerBreakthroughComp:OnBind(binder)
     local tid = self.model.selectAwakerId
     local level = self.model:GetAwakerLevel(tid)
     local currLevelLimit = self.model:GetAwakerCurrLevelLimit(tid)
-    do return string.format, "Lv.%s/%s", level end
-    return string.format, "Lv.%s/%s", level, currLevelLimit
+    return string.format("Lv.%s/%s", level, currLevelLimit)
   end)
   binder:BindToText(self.ui.Text_Number_New, function()
     local tid = self.model.selectAwakerId
     local level = self.model:GetAwakerLevel(tid)
     local nextLevelLimit = self.model:GetAwakerNextLevelLimit(tid)
-    do return string.format, "<color=white>%s/</color>%s", level end
-    return string.format, "<color=white>%s/</color>%s", level, nextLevelLimit
+    return string.format("<color=white>%s/</color>%s", level, nextLevelLimit)
   end)
   binder:BindToVisible(self.ui.Image_Skill, function()
     local awakerTid = self.model.selectAwakerId
@@ -89,8 +85,7 @@ function AwakerBreakthroughComp:OnBind(binder)
   end)
   binder:BindToCircularListView(self.ui.ScrollView_AttrAdd, function()
     local awakerTid = self.model.selectAwakerId
-    do return self.model.GetAwakerNextBreakthroughStarAttrChange, self.model end
-    return self.model.GetAwakerNextBreakthroughStarAttrChange, self.model, awakerTid
+    return self.model:GetAwakerNextBreakthroughStarAttrChange(awakerTid)
   end, function(itemBinder, obj, index)
     local awakerTid = self.model.selectAwakerId
     local attrChangeList = self.model:GetAwakerNextBreakthroughStarAttrChange(awakerTid)
@@ -112,8 +107,7 @@ function AwakerBreakthroughComp:OnBind(binder)
     end
   end, function()
     local awakerTid = self.model.selectAwakerId
-    do return self.model.GetAwakerNextBreakthroughStarMtrlCost, self.model end
-    return self.model.GetAwakerNextBreakthroughStarMtrlCost, self.model, awakerTid
+    return self.model:GetAwakerNextBreakthroughStarMtrlCost(awakerTid)
   end)
   binder:BindToText(self.ui.Text_Coin_Count, function()
     local currGoldCount = ItemDataUtils.GetItemNum(goldId)
@@ -132,8 +126,7 @@ function AwakerBreakthroughComp:OnBind(binder)
     if currGoldCount >= requiredGoldCount then
       return requiredGoldCount
     else
-      do return string.format, "<Color4:%d>" end
-      return string.format, "<Color4:%d>", requiredGoldCount, extraStr
+      return string.format("<Color4:%d>", requiredGoldCount)
     end
   end)
   binder:BindZ1Button(self.ui.Btn_Breakthrough, function()
@@ -168,11 +161,9 @@ function AwakerBreakthroughComp:OnBind(binder)
     local goldEnough = self.model:GetAwakerNextBreakthroughStarCostGoldEnough(awakerTid)
     local costMoney = AwakerDataUtils.GetNextBreakthroughGold(awakerTid)
     if mtrlEnough and goldEnough or not ItemAlchemyUtils.OpenUpgradeViewWithAwakerTid(awakerTid, true, costMoney) then
-      do return LT.Text end
-      return LT.Text, "BreakThrough_Detail_Btn_Str", true, costMoney
+      return LT.Text("BreakThrough_Detail_Btn_Str")
     else
-      do return LT.Text end
-      return LT.Text, "AwakerUpgradeMaterialCompose", true, costMoney
+      return LT.Text("AwakerUpgradeMaterialCompose")
     end
   end)
   binder:BindToRaw(function(_, match)
@@ -190,20 +181,16 @@ function AwakerBreakthroughComp:OnBind(binder)
     return taskFirstFinish or taskSecondFinish or tasksThridFinish
   end)
   binder:BindToText(self.ui.Text_Warning, function()
-    do return LT.Text end
-    return LT.Text, "BreakThrough_Task_Requirement"
+    return LT.Text("BreakThrough_Task_Requirement")
   end)
   binder:BindToText(self.ui.Text_C_Condition, function()
-    do return LT.Text end
-    return LT.Text, "BreakThroughCondition_1"
+    return LT.Text("BreakThroughCondition_1")
   end)
   binder:BindToText(self.ui.Text_C_Condition_2, function()
-    do return LT.Text end
-    return LT.Text, "BreakThroughCondition_2"
+    return LT.Text("BreakThroughCondition_2")
   end)
   binder:BindToText(self.ui.Text_C_Condition_3, function()
-    do return LT.Text end
-    return LT.Text, "BreakThroughCondition_3"
+    return LT.Text("BreakThroughCondition_3")
   end)
   local vg1 = self.ui.Image_List_1:GetComponent(typeof(VerticalLayoutGroup))
   local vg2 = self.ui.Image_List_2:GetComponent(typeof(VerticalLayoutGroup))
@@ -221,8 +208,7 @@ function AwakerBreakthroughComp:OnBind(binder)
     vg3.spacing = spacing
   end, function()
     local awakerTid = self.model.selectAwakerId
-    do return self.model.GetAwakerBreakthroughNextLvRequireTask, self.model end
-    return self.model.GetAwakerBreakthroughNextLvRequireTask, self.model, awakerTid
+    return self.model:GetAwakerBreakthroughNextLvRequireTask(awakerTid)
   end)
   self:BindCondition(1)
   self:BindCondition(2)
@@ -230,8 +216,7 @@ function AwakerBreakthroughComp:OnBind(binder)
   binder:BindToText(self.ui.Text_Steps, function()
     local tid = self.model.selectAwakerId
     local star = self.model:GetAwakerCurrBreakthroughStar(tid) + 1
-    do return LT.Textf, "BreakthroughTitleText" end
-    return LT.Textf, "BreakthroughTitleText", star
+    return LT.Textf("BreakthroughTitleText", star)
   end)
   binder:BindComponent(AwakerSpecialSkillAdditionItem(self.ui.UI_Awaker_Button_Addition, CommonDefine.AwakerSpecialSkillType.ResNeedReduce, "AwakerBreakThrough"))
   CS.Framework.UIUtilTool.RefreshLayoutImmediate(self.ui.Content)

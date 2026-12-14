@@ -76,8 +76,7 @@ function WeekStagePanel:OnBind(binder)
       self.monsterTipItem:SetStageTid(new)
     end
   end, function()
-    do return self.model.GetCurStageTid end
-    return self.model.GetCurStageTid, self.model
+    return self.model:GetCurStageTid()
   end)
 end
 
@@ -144,16 +143,14 @@ end
 
 function WeekStagePanel:BindButton()
   self.binder:BindToVisible(self.ui.Btn_Again, function()
-    do return self.model.GetResetBtnVisible end
-    return self.model.GetResetBtnVisible, self.model
+    return self.model:GetResetBtnVisible()
   end)
   self.binder:BindZ1Button(self.ui.Btn_Enter, function()
     self:OnEnter()
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "DailyCopy_Start"
+    return LT.Text("DailyCopy_Start")
   end, nil, nil, nil)
   self.binder:BindButtonClick(self.ui.Btn_Again, function()
     self:OnReset()
@@ -175,8 +172,7 @@ end
 
 function WeekStagePanel:BindRelic()
   self.binder:BindToCircularListView(self.ui.ScrollView_Initial, function()
-    do return CopyDataUtils.GetStageInitRelic, self.model:GetCurStageTid() end
-    return CopyDataUtils.GetStageInitRelic, self.model:GetCurStageTid()
+    return CopyDataUtils.GetStageInitRelic(self.model:GetCurStageTid())
   end, function(itemBinder, item, index)
     local relics = CopyDataUtils.GetStageInitRelic(self.model:GetCurStageTid())
     local itemData = relics[index]
@@ -259,8 +255,7 @@ function WeekStagePanel:BindRecommendSchool()
       for _, schoolId in pairs(recClass) do
         table.insert(recSchoolNameGroup, DT.SchoolConfig[schoolId].NameEn)
       end
-      do return table.contains, recSchoolNameGroup end
-      return table.contains, recSchoolNameGroup, schoolName, pairs(recClass)
+      return table.contains(recSchoolNameGroup, schoolName)
     end)
   end
 end

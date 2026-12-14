@@ -92,8 +92,7 @@ function BpExchangeLevelView:_InitRewardListView()
     end
     return #self.model.showRewardList
   end, function(view, index)
-    do return self._RewardTabCellAtIndex, self, view end
-    return self._RewardTabCellAtIndex, self, view, index
+    return self:_RewardTabCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -142,8 +141,7 @@ function BpExchangeLevelView:OnClickConfirm()
 end
 
 function BpExchangeLevelView:_GetPromptText()
-  do return string.format, (LT.Text("BPBuyLevelTxt")) end
-  return string.format, LT.Text("BPBuyLevelTxt"), self.model.curBuyNum + BattlePassDataUtils.GetLevel(), (BattlePassDataUtils.GetLevel())
+  return string.format(LT.Text("BPBuyLevelTxt"), self.model.curBuyNum + BattlePassDataUtils.GetLevel())
 end
 
 function BpExchangeLevelView:_GetCostNumText()

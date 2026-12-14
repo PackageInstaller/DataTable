@@ -69,8 +69,7 @@ local function update_limit_for_wifi(limit_for_wifi)
 end
 
 local function current_download_state()
-  do return end
-  return get_download_statemachine().current_download_state, nil
+  return get_download_statemachine().current_download_state()
 end
 
 local function is_downloading()

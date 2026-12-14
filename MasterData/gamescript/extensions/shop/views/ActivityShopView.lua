@@ -31,17 +31,14 @@ end
 function ActivityShopView:_GetShopTitle()
   local shopTypeConfig = ShopExtModel.Instance:GetShopTypeConfig(self.curShopTypeTid)
   if not shopTypeConfig then
-    do return Super._GetShopTitle end
-    return Super._GetShopTitle, self, nil
+    return Super._GetShopTitle(self)
   end
   local key = "ShopName_" .. shopTypeConfig.TypeTag
-  do return LT.Text end
-  return LT.Text, key
+  return LT.Text(key)
 end
 
 function ActivityShopView:_GetShopTypeList()
-  do return ShopExtModel.Instance.GetShopTypeListByActivityTid, ShopExtModel.Instance end
-  return ShopExtModel.Instance.GetShopTypeListByActivityTid, ShopExtModel.Instance, self.activityTid
+  return ShopExtModel.Instance:GetShopTypeListByActivityTid(self.activityTid)
 end
 
 return ActivityShopView

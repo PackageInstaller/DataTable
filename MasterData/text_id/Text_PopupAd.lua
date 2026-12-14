@@ -668,15 +668,6 @@ local Text_PopupAd = readonly({
   PopupAd_124056_TitleText = {
     Text = "\"Hidup Tiga Fase\"Pembangkit terbatas"
   },
-  PopupAd_124057_DescriptionText = {
-    Text = "·Menyertai acara dapat memperoleh:\nSR Roda takdir eksklusif acara \"Panggilan Aequor\", avatar eksklusif acara \"Dalam Nama Kunci perak: Miryam\". Dan juga hadiah seperti \"Perak\", \"Inti murni\", \"Inti Lumen\"!"
-  },
-  PopupAd_124057_SubTitleText = {
-    Text = "Gambaran acara"
-  },
-  PopupAd_124057_TitleText = {
-    Text = "\"Pengorbanan Jurang·Rekaman\" kegiatan terbatas waktu"
-  },
   PopupAd_124058_SubTitleText = {
     Text = "Fitur Gameplay"
   },
@@ -933,7 +924,7 @@ local Text_PopupAd = readonly({
     Text = "Konten baru ‘Pakaian Ilusi Perak’ telah diluncurkan"
   },
   PopupAd_133274_DescriptionText = {
-    Text = "·Berpartisipasi dalam event untuk mendapatkan:\n\"Inti Murni\", \"Inti Lumen\", \"Serpihan Batu Bijak\", \"Kristal Mimesis\", dan hadiah lainnya!\nSelama event berlangsung, Dunia Mimpi Aneh\"Penaklukan Dapur\"akan dibuka secara gratis. Setelah menyelesaikannya, kamu bisa mendapatkan Kunci Perintah\"Tekad Berburu Mangsa\"."
+    Text = "·Ikuti event untuk memperoleh:\nHadiah seperti \"Inti murni\", \"Inti Lumen\", \"Fragmentasi Batu Bijaksana\", \"Kristal Mimik\", dan lainnya!\nSelama periode event, Lanskap mimpi \"Kisah Penaklukan Dapur\" terbuka secara gratis. Setelah menyelesaikan tahap, bisa memperoleh Posse \"Keputusan Pemangsa\"."
   },
   PopupAd_133274_SubTitleText = {
     Text = "Gambaran acara"
@@ -1111,7 +1102,7 @@ Kami selalu yakin bahwa kamu akan kembali kepada kami.]]
     Text = "\"Nyanyian Penggoda Tengkorak\" perjalanan terbatas"
   },
   PopupAd_96001_DescriptionText = {
-    Text = "Selama periode acara, total login 7 hari dapat memperoleh \"Inti Lumen\"×10, pada hari ke-7 dapat memperoleh tambahan avatar pertarungan terbatas \"Voli \"Jenderal\"\". \n Selama periode acara, lanskap mimpi \"Selamat tinggal, Neverland\" dapat dibuka secara gratis. Setelah menyelesaikan tahap, dapat memperoleh posse baru \"Kenangan Musim Panas yang Terabadikan\"."
+    Text = "Selama periode event, login kumulatif selama 7 hari untuk memperoleh \"Inti Lumen\" ×10, dan pada hari ke-7 bisa memperoleh bonus avatar pertempuran terbatas \"Voli 'Jenderal'\".\nSelama periode event, Lanskap mimpi \"Selamat tinggal, Neverland\" terbuka secara gratis. Setelah menyelesaikan tahap, bisa memperoleh Posse baru \"Kenangan Musim Panas yang Terabadikan\"."
   },
   PopupAd_96001_SubTitleText = {
     Text = "Gambaran acara"
@@ -1120,7 +1111,7 @@ Kami selalu yakin bahwa kamu akan kembali kepada kami.]]
     Text = "Acara baru dibuka"
   },
   PopupAd_96046_DescriptionText = {
-    Text = "·Dapat membangunkan semua SSR Pembangun dan SSR Roda Takdir dari \"Edisi Pelupaan\".！\n·SSR yang diperoleh melalui pembangkitan pasti adalah SSR Pembangun atau SSR Roda Takdir terbatas dari \"Edisi Pelupaan\".\n·Jika 2 kali pembangkitan berturut-turut SSR yang diperoleh bukan Pembangun, maka pembangkitan berikutnya SSR yang diperoleh pasti adalah Pembangun！"
+    Text = "·Bisa melakukan Awaken untuk semua Awakener SSR dan Roda takdir SSR dari \"Bab Lupakan\"!\n·SSR yang diperoleh melalui Awaken pasti merupakan Awakener SSR Terbatas atau Roda takdir SSR Terbatas \"Bab Lupakan\".\n·Jika SSR yang diperoleh dari 2 Awaken berturut-turut bukan Awakener, maka SSR yang diperoleh pada Awaken berikutnya pasti adalah Awakener!"
   },
   PopupAd_96046_SubTitleText = {
     Text = "Pengantar kebangkitan"
@@ -1240,7 +1231,7 @@ Kami selalu yakin bahwa kamu akan kembali kepada kami.]]
     Text = "\"Hidup Tiga Fase\"Pembangkit terbatas"
   },
   PopupAd_97969_DescriptionText = {
-    Text = "· Berpartisipasi dalam acara bisa mendapatkan:\n\"Inti Murni\", \"Inti Bersinar\", \"Fragmen Batu Bijak\", \"Kristal Mimikasi\", dan hadiah lainnya!\nSelama periode acara, \"Lanskap mimpi: Selamat Tinggal, Tanah Tak Pernah Ada\" dibuka gratis. Setelah menyelesaikan, dapat memperoleh posse baru \"Mimpi Indah untuk Sekejap\"."
+    Text = "·Ikuti event untuk memperoleh:\nHadiah seperti \"Inti murni\", \"Inti Lumen\", \"Fragmentasi Batu Bijaksana\", \"Kristal Mimik\", dan lainnya!\nSelama periode event, Lanskap mimpi \"Selamat tinggal, Neverland\" terbuka secara gratis. Setelah menyelesaikan tahap, bisa memperoleh Posse baru \"Mimpi Indah Sejenak\"."
   },
   PopupAd_97969_SubTitleText = {
     Text = "Gambaran acara"

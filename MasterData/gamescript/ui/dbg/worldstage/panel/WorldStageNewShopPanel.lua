@@ -33,16 +33,13 @@ function WorldStageNewShopPanel:OnBind(binder)
   binder:BindButtonClick(self.ui.Btn_Flushed, System.fn(self, self.OnRefresh))
   binder:BindButtonClick(self.ui.Btn_Closure, System.fn(self, self.Close))
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, self.shopName
+    return LT.Text(self.shopName)
   end)
   binder:BindToText(self.ui.Text_Sell, function()
-    do return LT.Text end
-    return LT.Text, "StoreSellCard"
+    return LT.Text("StoreSellCard")
   end)
   binder:BindToText(self.ui.Text_Awaken, function()
-    do return LT.Text end
-    return LT.Text, "StoreAwakerAwake"
+    return LT.Text("StoreAwakerAwake")
   end)
   binder:BindToText(self.ui.Text_Number, function()
     local cost = self.shopData.RelieveCardPrice
@@ -52,12 +49,10 @@ function WorldStageNewShopPanel:OnBind(binder)
     else
       binder:SetTextColorByHtml(self.ui.Text_Number, originColor)
     end
-    do return LT.Text, string.format("%s%s", cost, LT.Text("PhiloStone")) end
-    return LT.Text, string.format("%s%s", cost, LT.Text("PhiloStone"))
+    return LT.Text(string.format("%s%s", cost, LT.Text("PhiloStone")))
   end)
   binder:BindToText(self.ui.Text_Flushed, function()
-    do return LT.Textf, "StoreRenewButton", self.shopData.refreshCount end
-    return LT.Textf, "StoreRenewButton", self.shopData.refreshCount, self.shopData.maxRefreshCount or 1
+    return LT.Textf("StoreRenewButton", self.shopData.refreshCount, self.shopData.maxRefreshCount or 1)
   end)
   binder:BindToImage(self.ui.Image_Awaken_Icon, function()
     return DT.GetOriginalConstant("PhiloStone")[2]
@@ -78,8 +73,7 @@ function WorldStageNewShopPanel:OnBind(binder)
     local price = self.shopData.refreshPrice or 0
     local have = DataCenter.playerData.DMoney.gold or 0
     if price > have then
-      do return binder.GetColorText, binder, price end
-      return binder.GetColorText, binder, price, NOT_ENOUGHT_COLOR_KEY
+      return binder:GetColorText(price, NOT_ENOUGHT_COLOR_KEY)
     end
     return self.shopData.refreshPrice or 0
   end)
@@ -259,8 +253,7 @@ function WorldStageNewShopPanel:GetRefreshCostWord()
   if refreshPrice > 0 then
     local ownNum = DataCenter.playerData.DMoney.gold or 0
     local color = refreshPrice > ownNum and self.binder:GetColorStr(NOT_ENOUGHT_COLOR_KEY)
-    do return string.color, (LT.Textf("Shop_Refresh_Cost_Text", refreshPrice)) end
-    return string.color, LT.Textf("Shop_Refresh_Cost_Text", refreshPrice), color, refreshPrice
+    return string.color(LT.Textf("Shop_Refresh_Cost_Text", refreshPrice), color)
   end
 end
 

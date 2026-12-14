@@ -21373,11 +21373,11 @@ local StageDifficulty = readonly({
       24600
     }
   },
-  [146978] = {
-    ID = 146978,
-    CnID = "关卡难度@本源奥吉尔支线关卡普通5难度1",
+  [152038] = {
+    ID = 152038,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡普通4难度1",
     BaseSortID = 981,
-    StageMonsterData = 146955,
+    StageMonsterData = 148790,
     PlayerLevelInterval = {1, 25},
     StageLevel = 15,
     FirstTimeReward = {
@@ -21393,11 +21393,11 @@ local StageDifficulty = readonly({
       8800
     }
   },
-  [146975] = {
-    ID = 146975,
-    CnID = "关卡难度@本源奥吉尔支线关卡普通5难度2",
+  [152032] = {
+    ID = 152032,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡普通4难度2",
     BaseSortID = 982,
-    StageMonsterData = 146952,
+    StageMonsterData = 148831,
     PlayerLevelInterval = {25, 30},
     StageLevel = 20,
     FirstTimeReward = {
@@ -21413,11 +21413,11 @@ local StageDifficulty = readonly({
       10500
     }
   },
-  [146973] = {
-    ID = 146973,
-    CnID = "关卡难度@本源奥吉尔支线关卡普通5难度3",
+  [152035] = {
+    ID = 152035,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡普通4难度3",
     BaseSortID = 983,
-    StageMonsterData = 146953,
+    StageMonsterData = 148823,
     PlayerLevelInterval = {30, 35},
     StageLevel = 25,
     FirstTimeReward = {
@@ -21435,11 +21435,11 @@ local StageDifficulty = readonly({
       12300
     }
   },
-  [146966] = {
-    ID = 146966,
-    CnID = "关卡难度@本源奥吉尔支线关卡普通5难度4",
+  [152031] = {
+    ID = 152031,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡普通4难度4",
     BaseSortID = 984,
-    StageMonsterData = 146956,
+    StageMonsterData = 148847,
     PlayerLevelInterval = {35, 40},
     StageLevel = 30,
     FirstTimeReward = {
@@ -21455,11 +21455,11 @@ local StageDifficulty = readonly({
       14100
     }
   },
-  [146970] = {
-    ID = 146970,
-    CnID = "关卡难度@本源奥吉尔支线关卡普通5难度5",
+  [152037] = {
+    ID = 152037,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡普通4难度5",
     BaseSortID = 985,
-    StageMonsterData = 146949,
+    StageMonsterData = 148792,
     PlayerLevelInterval = {40, 45},
     StageLevel = 35,
     FirstTimeReward = {
@@ -21477,11 +21477,11 @@ local StageDifficulty = readonly({
       15800
     }
   },
-  [146976] = {
-    ID = 146976,
-    CnID = "关卡难度@本源奥吉尔支线关卡普通5难度6",
+  [152030] = {
+    ID = 152030,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡普通4难度6",
     BaseSortID = 986,
-    StageMonsterData = 146958,
+    StageMonsterData = 148785,
     PlayerLevelInterval = {45, 50},
     StageLevel = 40,
     FirstTimeReward = {
@@ -21499,11 +21499,11 @@ local StageDifficulty = readonly({
       17600
     }
   },
-  [146967] = {
-    ID = 146967,
-    CnID = "关卡难度@本源奥吉尔支线关卡普通5难度7",
+  [152039] = {
+    ID = 152039,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡普通4难度7",
     BaseSortID = 987,
-    StageMonsterData = 146959,
+    StageMonsterData = 148783,
     PlayerLevelInterval = {50, 55},
     StageLevel = 45,
     FirstTimeReward = {
@@ -21521,11 +21521,11 @@ local StageDifficulty = readonly({
       19300
     }
   },
-  [146965] = {
-    ID = 146965,
-    CnID = "关卡难度@本源奥吉尔支线关卡普通5难度8",
+  [152034] = {
+    ID = 152034,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡普通4难度8",
     BaseSortID = 988,
-    StageMonsterData = 146950,
+    StageMonsterData = 148835,
     PlayerLevelInterval = {55, 60},
     StageLevel = 50,
     FirstTimeReward = {
@@ -21541,11 +21541,11 @@ local StageDifficulty = readonly({
       21100
     }
   },
-  [146971] = {
-    ID = 146971,
-    CnID = "关卡难度@本源奥吉尔支线关卡普通5难度9",
+  [152036] = {
+    ID = 152036,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡普通4难度9",
     BaseSortID = 989,
-    StageMonsterData = 146948,
+    StageMonsterData = 148839,
     PlayerLevelInterval = {60, 65},
     StageLevel = 55,
     FirstTimeReward = {
@@ -21563,11 +21563,11 @@ local StageDifficulty = readonly({
       22800
     }
   },
-  [146968] = {
-    ID = 146968,
-    CnID = "关卡难度@本源奥吉尔支线关卡普通5难度10",
+  [152033] = {
+    ID = 152033,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡普通4难度10",
     BaseSortID = 990,
-    StageMonsterData = 146957,
+    StageMonsterData = 148819,
     PlayerLevelInterval = {65, 101},
     StageLevel = 60,
     FirstTimeReward = {
@@ -21585,15 +21585,15 @@ local StageDifficulty = readonly({
       24600
     }
   },
-  [146960] = {
-    ID = 146960,
-    CnID = "关卡难度@本源奥吉尔支线关卡困难1难度1",
+  [148870] = {
+    ID = 148870,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡困难1难度1",
     BaseSortID = 991,
-    StageMonsterData = 146953,
+    StageMonsterData = 148823,
     PlayerLevelInterval = {1, 25},
     StageLevel = 25,
     FirstTimeReward = {
-      9780,
+      9783,
       1,
       9556,
       120,
@@ -21607,15 +21607,15 @@ local StageDifficulty = readonly({
       12300
     }
   },
-  [146969] = {
-    ID = 146969,
-    CnID = "关卡难度@本源奥吉尔支线关卡困难1难度2",
+  [148871] = {
+    ID = 148871,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡困难1难度2",
     BaseSortID = 992,
-    StageMonsterData = 146956,
+    StageMonsterData = 148847,
     PlayerLevelInterval = {25, 30},
     StageLevel = 30,
     FirstTimeReward = {
-      9780,
+      9783,
       1,
       9556,
       120,
@@ -21627,15 +21627,15 @@ local StageDifficulty = readonly({
       14100
     }
   },
-  [146963] = {
-    ID = 146963,
-    CnID = "关卡难度@本源奥吉尔支线关卡困难1难度3",
+  [148861] = {
+    ID = 148861,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡困难1难度3",
     BaseSortID = 993,
-    StageMonsterData = 146949,
+    StageMonsterData = 148792,
     PlayerLevelInterval = {30, 35},
     StageLevel = 35,
     FirstTimeReward = {
-      9780,
+      9783,
       1,
       9556,
       120,
@@ -21649,15 +21649,15 @@ local StageDifficulty = readonly({
       15800
     }
   },
-  [146977] = {
-    ID = 146977,
-    CnID = "关卡难度@本源奥吉尔支线关卡困难1难度4",
+  [148862] = {
+    ID = 148862,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡困难1难度4",
     BaseSortID = 994,
-    StageMonsterData = 146958,
+    StageMonsterData = 148785,
     PlayerLevelInterval = {35, 40},
     StageLevel = 40,
     FirstTimeReward = {
-      9780,
+      9783,
       1,
       9556,
       120,
@@ -21671,15 +21671,15 @@ local StageDifficulty = readonly({
       17600
     }
   },
-  [146961] = {
-    ID = 146961,
-    CnID = "关卡难度@本源奥吉尔支线关卡困难1难度5",
+  [148866] = {
+    ID = 148866,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡困难1难度5",
     BaseSortID = 995,
-    StageMonsterData = 146959,
+    StageMonsterData = 148783,
     PlayerLevelInterval = {40, 45},
     StageLevel = 45,
     FirstTimeReward = {
-      9780,
+      9783,
       1,
       9556,
       120,
@@ -21693,15 +21693,15 @@ local StageDifficulty = readonly({
       19300
     }
   },
-  [146972] = {
-    ID = 146972,
-    CnID = "关卡难度@本源奥吉尔支线关卡困难1难度6",
+  [148867] = {
+    ID = 148867,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡困难1难度6",
     BaseSortID = 996,
-    StageMonsterData = 146950,
+    StageMonsterData = 148835,
     PlayerLevelInterval = {45, 50},
     StageLevel = 50,
     FirstTimeReward = {
-      9780,
+      9783,
       1,
       9556,
       120,
@@ -21713,15 +21713,15 @@ local StageDifficulty = readonly({
       21100
     }
   },
-  [146962] = {
-    ID = 146962,
-    CnID = "关卡难度@本源奥吉尔支线关卡困难1难度7",
+  [148868] = {
+    ID = 148868,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡困难1难度7",
     BaseSortID = 997,
-    StageMonsterData = 146948,
+    StageMonsterData = 148839,
     PlayerLevelInterval = {50, 55},
     StageLevel = 55,
     FirstTimeReward = {
-      9780,
+      9783,
       1,
       9556,
       120,
@@ -21735,15 +21735,15 @@ local StageDifficulty = readonly({
       22800
     }
   },
-  [146979] = {
-    ID = 146979,
-    CnID = "关卡难度@本源奥吉尔支线关卡困难1难度8",
+  [148873] = {
+    ID = 148873,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡困难1难度8",
     BaseSortID = 998,
-    StageMonsterData = 146957,
+    StageMonsterData = 148819,
     PlayerLevelInterval = {55, 60},
     StageLevel = 60,
     FirstTimeReward = {
-      9780,
+      9783,
       1,
       9556,
       120,
@@ -21757,15 +21757,15 @@ local StageDifficulty = readonly({
       24600
     }
   },
-  [146964] = {
-    ID = 146964,
-    CnID = "关卡难度@本源奥吉尔支线关卡困难1难度9",
+  [148865] = {
+    ID = 148865,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡困难1难度9",
     BaseSortID = 999,
-    StageMonsterData = 146954,
+    StageMonsterData = 148836,
     PlayerLevelInterval = {60, 65},
     StageLevel = 65,
     FirstTimeReward = {
-      9780,
+      9783,
       1,
       9556,
       120,
@@ -21779,15 +21779,15 @@ local StageDifficulty = readonly({
       24600
     }
   },
-  [146974] = {
-    ID = 146974,
-    CnID = "关卡难度@本源奥吉尔支线关卡困难1难度10",
+  [148874] = {
+    ID = 148874,
+    CnID = "关卡难度@负誓·奥吉尔支线关卡困难1难度10",
     BaseSortID = 1000,
-    StageMonsterData = 146951,
+    StageMonsterData = 148828,
     PlayerLevelInterval = {65, 101},
     StageLevel = 70,
     FirstTimeReward = {
-      9780,
+      9783,
       1,
       9556,
       120,

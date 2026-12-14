@@ -47,8 +47,7 @@ function CopyAwakerDataUtils.GetWeapon(awaker, slotType)
       return DataCenter.copiesData.ItemDataMap[weaponSlot.weaponUid]
     end
   else
-    do return AwakerDataUtils.GetWeapon, awaker end
-    return AwakerDataUtils.GetWeapon, awaker, slotType
+    return AwakerDataUtils.GetWeapon(awaker, slotType)
   end
 end
 

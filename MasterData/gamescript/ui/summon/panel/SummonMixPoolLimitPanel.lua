@@ -29,15 +29,12 @@ function SummonMixPoolLimitPanel:_BindEvent()
   self.binder:BindButtonClick(self.ui.Btn_Mask, System.fn(self, self.Close))
   self.binder:BindButtonClick(self.ui.UI_Common_Btn_Back1, System.fn(self, self.Close))
   self.binder:BindZ1Button(self.ui.Btn_Change, System.fn(self, self._OnClickChange), function()
-    do return self._GetChangeBtnType end
-    return self._GetChangeBtnType, self
+    return self:_GetChangeBtnType()
   end)
   self.binder:BindZ1Button(self.ui.Btn_Confirm, System.fn(self, self._OnClickConfirm), function()
-    do return self._GetConfirmBtnType end
-    return self._GetConfirmBtnType, self
+    return self:_GetConfirmBtnType()
   end, function()
-    do return self._GetConfirmBtnText end
-    return self._GetConfirmBtnText, self
+    return self:_GetConfirmBtnText()
   end)
   self.binder:BindEvent(EventMgr.Instance.OnCategorySelectDraftChanged, System.fn(self, self._OnDraftChanged))
   self.binder:BindEvent(EventMgr.Instance.OnChooseCategorySelectAwaker, System.fn(self, self._OnChooseConfirm))
@@ -62,8 +59,7 @@ function SummonMixPoolLimitPanel:_GetModel()
 end
 
 function SummonMixPoolLimitPanel:_GetSelectNum()
-  do return SummonCategorySelectDataUtils.GetSelectNum end
-  return SummonCategorySelectDataUtils.GetSelectNum, self.poolTid
+  return SummonCategorySelectDataUtils.GetSelectNum(self.poolTid)
 end
 
 function SummonMixPoolLimitPanel:_IsFull()
@@ -89,11 +85,9 @@ end
 
 function SummonMixPoolLimitPanel:_GetConfirmBtnText()
   if self:_IsFull() then
-    do return LT.PanelText end
-    return LT.PanelText, "UI_Summon_Popup_OptionalLimit_Text_C_Confirm"
+    return LT.PanelText("UI_Summon_Popup_OptionalLimit_Text_C_Confirm")
   end
-  do return LT.PanelText end
-  return LT.PanelText, "UI_Summon_Popup_MixPoolLimit_Text_C_Choose"
+  return LT.PanelText("UI_Summon_Popup_MixPoolLimit_Text_C_Choose")
 end
 
 function SummonMixPoolLimitPanel:_RefreshConfirmBtn()
@@ -206,8 +200,7 @@ function SummonMixPoolLimitPanel:_DoConfirm()
 end
 
 function SummonMixPoolLimitPanel:_GetDraftAwakerNames()
-  do return SummonCategorySelectDataUtils.GetDraftAwakerNames, self.poolTid, self:_GetModel():CopyDraftSlotMap() end
-  return SummonCategorySelectDataUtils.GetDraftAwakerNames, self.poolTid, self:_GetModel():CopyDraftSlotMap()
+  return SummonCategorySelectDataUtils.GetDraftAwakerNames(self.poolTid, self:_GetModel():CopyDraftSlotMap())
 end
 
 return SummonMixPoolLimitPanel

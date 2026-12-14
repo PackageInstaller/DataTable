@@ -32,18 +32,15 @@ function WorldGmRequest:OnGmCommandBySend(cmd, cmd_data)
 end
 
 function WorldGmRequest:OnAddMoney(val)
-  do return self.OnGmCommand, self, "addmoney" end
-  return self.OnGmCommand, self, "addmoney", {money = val}
+  return self:OnGmCommand("addmoney", {money = val})
 end
 
 function WorldGmRequest:OnChangeEvent(uid, newTid)
-  do return self.OnGmCommand, self, "event_change" end
-  return self.OnGmCommand, self, "event_change", {uid = uid, tid = newTid}
+  return self:OnGmCommand("event_change", {uid = uid, tid = newTid})
 end
 
 function WorldGmRequest:OnAddRelic(relicTid)
-  do return self.OnGmCommand, self, "add_relic" end
-  return self.OnGmCommand, self, "add_relic", {tid = relicTid}
+  return self:OnGmCommand("add_relic", {tid = relicTid})
 end
 
 function WorldGmRequest:OnGmCopyAbility(data1)

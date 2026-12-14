@@ -68,21 +68,16 @@ local function show_webview_real(webview, injection, option)
     option.stat_timestamp.real_show = E.system_ms()
   end
   if _ejoysdk.os() == "android" then
-    do return E.invoke, IVK_WEBVIEW_OPEN end
-    return E.invoke, IVK_WEBVIEW_OPEN, {
+    return E.invoke(IVK_WEBVIEW_OPEN, {
       url = webview.url,
       injection = injection,
       option = option
-    }, webview.url, nil, nil
+    })
   elseif _ejoysdk.os() == "harmonyos" then
-    do return E.async_call, "webview_open", function(topic, value)
+    return E.async_call("webview_open", function(topic, value)
       E.LOG.debug(TAG, "webview_open cb, topic is " .. tostring(topic))
       ET.publish(topic, value)
-    end, webview.url, injection end
-    return E.async_call, "webview_open", function(topic, value)
-      E.LOG.debug(TAG, "webview_open cb, topic is " .. tostring(topic))
-      ET.publish(topic, value)
-    end, webview.url, injection, option
+    end, webview.url, injection, option)
   else
     local optionString = "{}"
     if option then
@@ -92,8 +87,7 @@ local function show_webview_real(webview, injection, option)
       end
     end
     local injectionString = JSON.encode(injection)
-    do return _ejoysdk.webview_open, webview.url, injectionString end
-    return _ejoysdk.webview_open, webview.url, injectionString, optionString
+    return _ejoysdk.webview_open(webview.url, injectionString, optionString)
   end
 end
 

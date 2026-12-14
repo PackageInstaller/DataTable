@@ -921,7 +921,7 @@ local Text_Stage = readonly({
     Text = "Kokunun İzinde·Çılgınlık"
   },
   Stage_125228_Name = {
-    Text = "Xu Denemesi"
+    Text = "Xu Deneme Aşaması"
   },
   Stage_125229_Desc = {
     Text = "Çıt—şapır—gurgur—mmph—\nSonsuza dek birlikte olacağız, sonsuza dek birlikte olacağız.\nSonsuza dek birlikte olacaĞIzeBİRLİKTEsonsuzAdek-ebedİYE@4"
@@ -1838,9 +1838,6 @@ local Text_Stage = readonly({
   Stage_130163_Name = {
     Text = "Nörotravma: VI"
   },
-  Stage_130372_Name = {
-    Text = "Tsathoggua Sınavı"
-  },
   Stage_130373_Name = {
     Text = "Shaye Sınavı"
   },
@@ -2737,7 +2734,7 @@ local Text_Stage = readonly({
   },
   Stage_141749_Name = {Text = "Tüy: IV"},
   Stage_141750_Desc = {
-    Text = "Ah, sen bir tanrının küçük kırığısın, Kadath'ın kurtarıcısı, tüm yıkımın içindeki umut, her çıkmaz sokaktaki yeni hayat ve Mythag'ın biricik Koruyucusu. \nSeni bu kadar uzağa taşıyan anahtarı sıkıca kavradın ve kalbinde kararlılık taşıyor. Şimdi... o satır nasıl gidiyordu yine...? Gümüş anahtar bize rehberlik etsin!"
+    Text = "Ah, sen bir tanrının küçük bir parçası, Kadath'ın kurtarıcısı, tüm yıkımların içindeki umut, her çıkmaz yoldaki yeni yaşam ve Mythag'ın biricik Koruyucusu'sun. \nSeni buraya kadar getiren anahtarı sımsıkı kavrıyorsun ve kalbin kararlılıkla dolup taşıyor. Şimdi... nasıldı o söz tekrar...? Gümüş anahtar bize yol göstersin!"
   },
   Stage_141750_Name = {
     Text = "Anahtar: III"
@@ -2793,7 +2790,7 @@ local Text_Stage = readonly({
   },
   Stage_141760_Name = {Text = "Göz: VI"},
   Stage_141761_Desc = {
-    Text = "Ah, sen bir tanrının küçük kırığısın, Kadath'ın kurtarıcısı, tüm yıkımın içindeki umut, her çıkmaz sokaktaki yeni hayat ve Mythag'ın biricik Koruyucusu. \nSeni bu kadar uzağa taşıyan anahtarı sıkıca kavradın ve kalbinde kararlılık taşıyor. Şimdi... o satır nasıl gidiyordu yine...? Gümüş anahtar bize rehberlik etsin!"
+    Text = "Ah, sen bir tanrının küçük bir parçası, Kadath'ın kurtarıcısı, tüm yıkımların içindeki umut, her çıkmaz yoldaki yeni yaşam ve Mythag'ın biricik Koruyucusu'sun. \nSeni buraya kadar getiren anahtarı sımsıkı kavrıyorsun ve kalbin kararlılıkla dolup taşıyor. Şimdi... nasıldı o söz tekrar...? Gümüş anahtar bize yol göstersin!"
   },
   Stage_141761_Name = {Text = "Anahtar: V"},
   Stage_141762_Desc = {
@@ -2827,7 +2824,7 @@ local Text_Stage = readonly({
     Text = "Aynanın Bakışı·Bölüm II"
   },
   Stage_141768_Desc = {
-    Text = "Ah, sen bir tanrının küçük kırığısın, Kadath'ın kurtarıcısı, tüm yıkımın içindeki umut, her çıkmaz sokaktaki yeni hayat ve Mythag'ın biricik Koruyucusu. \nSeni bu kadar uzağa taşıyan anahtarı sıkıca kavradın ve kalbinde kararlılık taşıyor. Şimdi... o satır nasıl gidiyordu yine...? Gümüş anahtar bize rehberlik etsin!"
+    Text = "Ah, sen bir tanrının küçük bir parçası, Kadath'ın kurtarıcısı, tüm yıkımların içindeki umut, her çıkmaz yoldaki yeni yaşam ve Mythag'ın biricik Koruyucusu'sun. \nSeni buraya kadar getiren anahtarı sımsıkı kavrıyorsun ve kalbin kararlılıkla dolup taşıyor. Şimdi... nasıldı o söz tekrar...? Gümüş anahtar bize yol göstersin!"
   },
   Stage_141768_Name = {Text = "Anahtar: I"},
   Stage_141769_Desc = {
@@ -2851,7 +2848,7 @@ local Text_Stage = readonly({
   },
   Stage_141773_Name = {Text = "İplik: I"},
   Stage_141774_Desc = {
-    Text = "Ah, sen bir tanrının küçük kırığısın, Kadath'ın kurtarıcısı, tüm yıkımın içindeki umut, her çıkmaz sokaktaki yeni hayat ve Mythag'ın biricik Koruyucusu. \nSeni bu kadar uzağa taşıyan anahtarı sıkıca kavradın ve kalbinde kararlılık taşıyor. Şimdi... o satır nasıl gidiyordu yine...? Gümüş anahtar bize rehberlik etsin!"
+    Text = "Ah, sen bir tanrının küçük bir parçası, Kadath'ın kurtarıcısı, tüm yıkımların içindeki umut, her çıkmaz yoldaki yeni yaşam ve Mythag'ın biricik Koruyucusu'sun. \nSeni buraya kadar getiren anahtarı sımsıkı kavrıyorsun ve kalbin kararlılıkla dolup taşıyor. Şimdi... nasıldı o söz tekrar...? Gümüş anahtar bize yol göstersin!"
   },
   Stage_141774_Name = {
     Text = "Anahtar: VI"
@@ -2869,7 +2866,7 @@ local Text_Stage = readonly({
   },
   Stage_141777_Name = {Text = "Taç: III"},
   Stage_141778_Desc = {
-    Text = "Ah, sen bir tanrının küçük kırığısın, Kadath'ın kurtarıcısı, tüm yıkımın içindeki umut, her çıkmaz sokaktaki yeni hayat ve Mythag'ın biricik Koruyucusu. \nSeni bu kadar uzağa taşıyan anahtarı sıkıca kavradın ve kalbinde kararlılık taşıyor. Şimdi... o satır nasıl gidiyordu yine...? Gümüş anahtar bize rehberlik etsin!"
+    Text = "Ah, sen bir tanrının küçük bir parçası, Kadath'ın kurtarıcısı, tüm yıkımların içindeki umut, her çıkmaz yoldaki yeni yaşam ve Mythag'ın biricik Koruyucusu'sun. \nSeni buraya kadar getiren anahtarı sımsıkı kavrıyorsun ve kalbin kararlılıkla dolup taşıyor. Şimdi... nasıldı o söz tekrar...? Gümüş anahtar bize yol göstersin!"
   },
   Stage_141778_Name = {
     Text = "Anahtar: Delilik"
@@ -2903,13 +2900,13 @@ local Text_Stage = readonly({
   },
   Stage_141784_Name = {Text = "Tüy: II"},
   Stage_141785_Desc = {
-    Text = "Ah, sen bir tanrının küçük kırığısın, Kadath'ın kurtarıcısı, tüm yıkımın içindeki umut, her çıkmaz sokaktaki yeni hayat ve Mythag'ın biricik Koruyucusu. \nSeni bu kadar uzağa taşıyan anahtarı sıkıca kavradın ve kalbinde kararlılık taşıyor. Şimdi... o satır nasıl gidiyordu yine...? Gümüş anahtar bize rehberlik etsin!"
+    Text = "Ah, sen bir tanrının küçük bir parçası, Kadath'ın kurtarıcısı, tüm yıkımların içindeki umut, her çıkmaz yoldaki yeni yaşam ve Mythag'ın biricik Koruyucusu'sun. \nSeni buraya kadar getiren anahtarı sımsıkı kavrıyorsun ve kalbin kararlılıkla dolup taşıyor. Şimdi... nasıldı o söz tekrar...? Gümüş anahtar bize yol göstersin!"
   },
   Stage_141785_Name = {
     Text = "Anahtar: IV"
   },
   Stage_141786_Desc = {
-    Text = "Ah, sen bir tanrının küçük kırığısın, Kadath'ın kurtarıcısı, tüm yıkımın içindeki umut, her çıkmaz sokaktaki yeni hayat ve Mythag'ın biricik Koruyucusu. \nSeni bu kadar uzağa taşıyan anahtarı sıkıca kavradın ve kalbinde kararlılık taşıyor. Şimdi... o satır nasıl gidiyordu yine...? Gümüş anahtar bize rehberlik etsin!"
+    Text = "Ah, sen bir tanrının küçük bir parçası, Kadath'ın kurtarıcısı, tüm yıkımların içindeki umut, her çıkmaz yoldaki yeni yaşam ve Mythag'ın biricik Koruyucusu'sun. \nSeni buraya kadar getiren anahtarı sımsıkı kavrıyorsun ve kalbin kararlılıkla dolup taşıyor. Şimdi... nasıldı o söz tekrar...? Gümüş anahtar bize yol göstersin!"
   },
   Stage_141786_Name = {
     Text = "Anahtar: II"
@@ -3627,422 +3624,6 @@ local Text_Stage = readonly({
     Text = "Uzun bir Rüya eninde sonunda dağılacak.\nHerkesin özlem duyduğu, herkesin arzuladığı, herkesin Yukarı Bakış ile baktığı, herkesin duraksadığı…\nRüyanın sonunda, hepsi ebedi Kül Kalıntıları'na dönüşecek."
   },
   Stage_146355_Name = {Text = "Uzun Rüya"},
-  Stage_146724_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146724_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146725_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146725_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146726_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146726_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146727_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146727_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146728_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146728_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146729_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146729_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146730_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146730_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146731_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146731_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146732_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146732_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146733_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146733_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146734_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146734_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146735_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146735_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146736_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146736_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146737_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146737_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146738_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146738_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146739_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146739_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146740_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146740_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146741_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146741_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146742_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146742_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146743_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146743_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146744_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146744_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146745_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146745_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146746_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146746_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146747_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146747_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146748_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146748_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146749_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146749_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146750_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146750_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146751_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146751_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146752_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146752_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146753_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146753_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146754_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146754_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146755_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146755_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146756_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146756_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146757_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146757_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146758_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146758_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146759_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146759_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146760_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146760_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146761_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146761_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146762_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146762_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146763_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146763_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146764_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146764_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146765_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146765_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146766_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146766_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146767_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146767_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146768_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146768_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146769_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146769_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146770_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146770_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146771_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146771_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146772_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146772_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146773_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146773_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146774_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146774_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146775_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146775_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146776_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146776_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146777_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146777_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146778_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146778_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146779_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146779_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146780_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146780_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146781_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146781_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146782_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146782_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146783_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146783_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146784_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146784_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146785_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146785_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146786_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146786_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Stage_146928_Desc = {
-    Text = "Düşkün prensesin bir şövalye tarafından kurtarılması, herkesin bildiği geleneksel bir hikayedir."
-  },
-  Stage_146928_Name = {Text = "Prenses"},
-  Stage_146929_Desc = {
-    Text = "Ejderha uyandı, nefret yeniden alevlendi. Canavarın nefesi kayaların arasından fışkırdı, savaşın zehiri alevler içinde yandı ve hâlâ sönmedi.\nYer gürleyen bir şimşek gibi inledi."
-  },
-  Stage_146929_Name = {
-    Text = "Ejder Yuvası"
-  },
-  Stage_146930_Desc = {
-    Text = "Şövalye yabancı bir yola çıktı, ıssız ovalar ve tepeler aşarak ilerledi; yalnızca gölgesi eşlik etti.\nBelki çoktan ölmüştü, ama kimse tanık olmadığından, o da unuttu.\nDünya bu kadar sessiz ve derindi."
-  },
-  Stage_146930_Name = {Text = "Mezar"},
-  Stage_146931_Desc = {
-    Text = "Kırk gün kırk gece yağmur yağdı yeryüzüne; devam edemiyoruz, yine de devam edeceğiz."
-  },
-  Stage_146931_Name = {
-    Text = "Elma Adası"
-  },
-  Stage_146932_Desc = {
-    Text = "Ejderha uyandı, nefret yeniden alevlendi. Canavarın nefesi kayaların arasından fışkırdı, savaşın zehiri alevler içinde yandı ve hâlâ sönmedi.\nYer gürleyen bir şimşek gibi inledi."
-  },
-  Stage_146932_Name = {
-    Text = "Ejder Yuvası"
-  },
-  Stage_146933_Desc = {
-    Text = "O, cennet bahçesinin kökü ve çiçeğidir; dünyadaki tüm arzuların tacı, tükenmez bir bolluktur.\nKadehindeki şarabı iç, en çok arzuladığın şeyi göreceksin."
-  },
-  Stage_146933_Name = {
-    Text = "Kutsal Kâse"
-  },
-  Stage_146934_Desc = {
-    Text = "Ejderha uyandı, nefret yeniden alevlendi. Canavarın nefesi kayaların arasından fışkırdı, savaşın zehiri alevler içinde yandı ve hâlâ sönmedi.\nYer gürleyen bir şimşek gibi inledi."
-  },
-  Stage_146934_Name = {
-    Text = "Ejder Yuvası"
-  },
   Stage_147302_Desc = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
@@ -4397,9 +3978,2639 @@ local Text_Stage = readonly({
   Stage_148358_Name = {
     Text = "Telaşlı Gökyüzü Hattı: Zor"
   },
+  Stage_148700_Desc = {
+    Text = "Yeryüzü uçsuz bucaksız uzanır; bu yolculuğun sonu yoktur.\nBu ıssızlıkta tek başına yürümediğini bilmek, tek tesellidir."
+  },
+  Stage_148700_Name = {
+    Text = "Çorak Toprakların Kıyısı: VI"
+  },
+  Stage_148701_Desc = {
+    Text = "Yeryüzü uçsuz bucaksız uzanır; bu yolculuğun sonu yoktur.\nBu ıssızlıkta tek başına yürümediğini bilmek, tek tesellidir."
+  },
+  Stage_148701_Name = {
+    Text = "Çorak Toprakların Kıyısı: IV"
+  },
+  Stage_148702_Desc = {
+    Text = "Çocukluğunun dileklerini ve vaatlerini hangi karanlık köşede terk ettin?\nGecikmiş bir varış bile hâlâ anlam taşır—en azından içeride çarpan kalp için."
+  },
+  Stage_148702_Name = {
+    Text = "Tutulmayan Söz: VI"
+  },
+  Stage_148703_Desc = {
+    Text = "Çorak topraklarda çürüyen etler, akbabalara bırakılmış kalıntılar... Kimin sevdiğiydi bu bir zamanlar ve kimin çocuğuydu?\nGözlerini kapatıp bu düşünceleri uzaklaştırıyor.\nBunlar çoktan cevaplanmış, hiçbir anlamı kalmamış sorulardır."
+  },
+  Stage_148703_Name = {
+    Text = "Savaş Kemikleri: I"
+  },
+  Stage_148704_Desc = {
+    Text = "Çoğu zaman kader seni bulmaz—kaderini seçen bizzat sensindir."
+  },
+  Stage_148704_Name = {
+    Text = "Tehlikeli Koltuk: Delilik"
+  },
+  Stage_148705_Desc = {
+    Text = "Çoğu zaman kader seni bulmaz—kaderini seçen bizzat sensindir."
+  },
+  Stage_148705_Name = {
+    Text = "Tehlikeli Koltuk: III"
+  },
+  Stage_148706_Desc = {
+    Text = "Ejderha uyandı, nefret yeniden alevlendi. Canavarın nefesi kayaların arasından fışkırdı, savaşın zehiri alevler içinde yandı ve hâlâ sönmedi.\nYer gürleyen bir şimşek gibi inledi."
+  },
+  Stage_148706_Name = {
+    Text = "Ejder Yuvası"
+  },
+  Stage_148707_Desc = {
+    Text = "Yeryüzü uçsuz bucaksız uzanır; bu yolculuğun sonu yoktur.\nBu ıssızlıkta tek başına yürümediğini bilmek, tek tesellidir."
+  },
+  Stage_148707_Name = {
+    Text = "Çorak Toprakların Kıyısı: II"
+  },
+  Stage_148708_Desc = {
+    Text = "Kahraman, sayısız zorluğu aşarak nihayet kulenin önüne geldi. Fakat borazan çalarken, onu bir zaferin mi yoksa felaketin mi beklediğini bilemiyor."
+  },
+  Stage_148708_Name = {
+    Text = "Karanlık Kule: V"
+  },
+  Stage_148709_Desc = {
+    Text = "Çocukluğunun dileklerini ve vaatlerini hangi karanlık köşede terk ettin?\nGecikmiş bir varış bile hâlâ anlam taşır—en azından içeride çarpan kalp için."
+  },
+  Stage_148709_Name = {
+    Text = "Tutulmayan Söz: II"
+  },
+  Stage_148710_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_148710_Name = {
+    Text = "Son Işıltı: I"
+  },
+  Stage_148711_Desc = {
+    Text = "Daima var olan, asla ihanet etmeyen, en gerçek dostun ve düşmanındır.\nBeşikten mezara kadar, onu asla söküp atamazsın.\nO senin kendi gölgendir."
+  },
+  Stage_148711_Name = {
+    Text = "Gölgenin Cazibesi: VI"
+  },
+  Stage_148712_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_148712_Name = {
+    Text = "Biçimsiz Şövalye: VI"
+  },
+  Stage_148713_Desc = {
+    Text = "Yeryüzü uçsuz bucaksız uzanır; bu yolculuğun sonu yoktur.\nBu ıssızlıkta tek başına yürümediğini bilmek, tek tesellidir."
+  },
+  Stage_148713_Name = {
+    Text = "Çorak Toprakların Kıyısı: III"
+  },
+  Stage_148714_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_148714_Name = {
+    Text = "Biçimsiz Şövalye: V"
+  },
+  Stage_148716_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_148716_Name = {
+    Text = "Son Işıltı: III"
+  },
+  Stage_148717_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_148717_Name = {
+    Text = "Son Işıltı: IV"
+  },
+  Stage_148718_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_148718_Name = {
+    Text = "Biçimsiz Şövalye: I"
+  },
+  Stage_148719_Desc = {
+    Text = "Şövalye yabancı bir yola çıktı, ıssız ovalar ve tepeler aşarak ilerledi; yalnızca gölgesi eşlik etti.\nBelki çoktan ölmüştü, ama kimse tanık olmadığından, o da unuttu.\nDünya bu kadar sessiz ve derindi."
+  },
+  Stage_148719_Name = {Text = "Mezar"},
+  Stage_148720_Desc = {
+    Text = "Çocukluğunun dileklerini ve vaatlerini hangi karanlık köşede terk ettin?\nGecikmiş bir varış bile hâlâ anlam taşır—en azından içeride çarpan kalp için."
+  },
+  Stage_148720_Name = {
+    Text = "Tutulmayan Söz: V"
+  },
+  Stage_148721_Desc = {
+    Text = "Çorak topraklarda çürüyen etler, akbabalara bırakılmış kalıntılar... Kimin sevdiğiydi bu bir zamanlar ve kimin çocuğuydu?\nGözlerini kapatıp bu düşünceleri uzaklaştırıyor.\nBunlar çoktan cevaplanmış, hiçbir anlamı kalmamış sorulardır."
+  },
+  Stage_148721_Name = {
+    Text = "Savaş Kemikleri: VI"
+  },
+  Stage_148722_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_148722_Name = {
+    Text = "Biçimsiz Şövalye: III"
+  },
+  Stage_148724_Desc = {
+    Text = "İnancını dilediğin gibi seç—tanrı ya da iblis.\nFakat ancak gölgeler çöktüğünde pek çok kişi şunu fark eder:\nMelekler yalnızca yukarıdan izlerken, şeytanlar yanı başında yürür."
+  },
+  Stage_148724_Name = {
+    Text = "Kin Haccı: III"
+  },
+  Stage_148725_Desc = {
+    Text = "Çorak topraklarda çürüyen etler, akbabalara bırakılmış kalıntılar... Kimin sevdiğiydi bu bir zamanlar ve kimin çocuğuydu?\nGözlerini kapatıp bu düşünceleri uzaklaştırıyor.\nBunlar çoktan cevaplanmış, hiçbir anlamı kalmamış sorulardır."
+  },
+  Stage_148725_Name = {
+    Text = "Savaşın Kemikleri: Delilik"
+  },
+  Stage_148726_Desc = {
+    Text = "İnancını dilediğin gibi seç—tanrı ya da iblis.\nFakat ancak gölgeler çöktüğünde pek çok kişi şunu fark eder:\nMelekler yalnızca yukarıdan izlerken, şeytanlar yanı başında yürür."
+  },
+  Stage_148726_Name = {
+    Text = "Kin Haccı: VI"
+  },
+  Stage_148727_Desc = {
+    Text = "Daima var olan, asla ihanet etmeyen, en gerçek dostun ve düşmanındır.\nBeşikten mezara kadar, onu asla söküp atamazsın.\nO senin kendi gölgendir."
+  },
+  Stage_148727_Name = {
+    Text = "Gölgenin Cazibesi: IV"
+  },
+  Stage_148728_Desc = {
+    Text = "Daima var olan, asla ihanet etmeyen, en gerçek dostun ve düşmanındır.\nBeşikten mezara kadar, onu asla söküp atamazsın.\nO senin kendi gölgendir."
+  },
+  Stage_148728_Name = {
+    Text = "Gölgenin Cazibesi: Delilik"
+  },
+  Stage_148729_Desc = {
+    Text = "Çocukluğunun dileklerini ve vaatlerini hangi karanlık köşede terk ettin?\nGecikmiş bir varış bile hâlâ anlam taşır—en azından içeride çarpan kalp için."
+  },
+  Stage_148729_Name = {
+    Text = "Tutulmayan Söz: I"
+  },
+  Stage_148730_Desc = {
+    Text = "Kahraman, sayısız zorluğu aşarak nihayet kulenin önüne geldi. Fakat borazan çalarken, onu bir zaferin mi yoksa felaketin mi beklediğini bilemiyor."
+  },
+  Stage_148730_Name = {
+    Text = "Karanlık Kule: I"
+  },
+  Stage_148731_Desc = {
+    Text = "Kahraman, sayısız zorluğu aşarak nihayet kulenin önüne geldi. Fakat borazan çalarken, onu bir zaferin mi yoksa felaketin mi beklediğini bilemiyor."
+  },
+  Stage_148731_Name = {
+    Text = "Karanlık Kule: III"
+  },
   Stage_148732_Name = {
     Text = "Yemin Bozucu·Ogier Deneme Sahnesi"
   },
+  Stage_148733_Desc = {
+    Text = "İnancını dilediğin gibi seç—tanrı ya da iblis.\nFakat ancak gölgeler çöktüğünde pek çok kişi şunu fark eder:\nMelekler yalnızca yukarıdan izlerken, şeytanlar yanı başında yürür."
+  },
+  Stage_148733_Name = {
+    Text = "Kin Haccı: II"
+  },
+  Stage_148734_Desc = {
+    Text = "Kahraman, sayısız zorluğu aşarak nihayet kulenin önüne geldi. Fakat borazan çalarken, onu bir zaferin mi yoksa felaketin mi beklediğini bilemiyor."
+  },
+  Stage_148734_Name = {
+    Text = "Karanlık Kule: Delilik"
+  },
+  Stage_148735_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_148735_Name = {
+    Text = "Son Işıltı: V"
+  },
+  Stage_148736_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_148736_Name = {
+    Text = "Biçimsiz Şövalye: IV"
+  },
+  Stage_148737_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_148737_Name = {
+    Text = "Biçimsiz Şövalye: Delilik"
+  },
+  Stage_148738_Desc = {
+    Text = "Kahraman, sayısız zorluğu aşarak nihayet kulenin önüne geldi. Fakat borazan çalarken, onu bir zaferin mi yoksa felaketin mi beklediğini bilemiyor."
+  },
+  Stage_148738_Name = {
+    Text = "Karanlık Kule: IV"
+  },
+  Stage_148739_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_148739_Name = {
+    Text = "Biçimsiz Şövalye: II"
+  },
+  Stage_148740_Desc = {
+    Text = "Kırk gün kırk gece yağmur yağdı yeryüzüne; devam edemiyoruz, yine de devam edeceğiz."
+  },
+  Stage_148740_Name = {Text = "Arayış"},
+  Stage_148741_Desc = {
+    Text = "Ejderha uyandı, nefret yeniden alevlendi. Canavarın nefesi kayaların arasından fışkırdı, savaşın zehiri alevler içinde yandı ve hâlâ sönmedi.\nYer gürleyen bir şimşek gibi inledi."
+  },
+  Stage_148741_Name = {
+    Text = "Ejder Yuvası"
+  },
+  Stage_148742_Desc = {
+    Text = "Kahraman, sayısız zorluğu aşarak nihayet kulenin önüne geldi. Fakat borazan çalarken, onu bir zaferin mi yoksa felaketin mi beklediğini bilemiyor."
+  },
+  Stage_148742_Name = {
+    Text = "Karanlık Kule: VI"
+  },
+  Stage_148743_Desc = {
+    Text = "Çocukluğunun dileklerini ve vaatlerini hangi karanlık köşede terk ettin?\nGecikmiş bir varış bile hâlâ anlam taşır—en azından içeride çarpan kalp için."
+  },
+  Stage_148743_Name = {
+    Text = "Tutulmayan Söz: III"
+  },
+  Stage_148744_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_148744_Name = {
+    Text = "Son Işıltı: Delilik"
+  },
+  Stage_148745_Desc = {
+    Text = "Çocukluğunun dileklerini ve vaatlerini hangi karanlık köşede terk ettin?\nGecikmiş bir varış bile hâlâ anlam taşır—en azından içeride çarpan kalp için."
+  },
+  Stage_148745_Name = {
+    Text = "Tutulmayan Söz: IV"
+  },
+  Stage_148746_Desc = {
+    Text = "İnancını dilediğin gibi seç—tanrı ya da iblis.\nFakat ancak gölgeler çöktüğünde pek çok kişi şunu fark eder:\nMelekler yalnızca yukarıdan izlerken, şeytanlar yanı başında yürür."
+  },
+  Stage_148746_Name = {
+    Text = "Kin Haccı: Delilik"
+  },
+  Stage_148747_Desc = {
+    Text = "Çocukluğunun dileklerini ve vaatlerini hangi karanlık köşede terk ettin?\nGecikmiş bir varış bile hâlâ anlam taşır—en azından içeride çarpan kalp için."
+  },
+  Stage_148747_Name = {
+    Text = "Tutulmayan Söz: Delilik"
+  },
+  Stage_148748_Desc = {
+    Text = "Daima var olan, asla ihanet etmeyen, en gerçek dostun ve düşmanındır.\nBeşikten mezara kadar, onu asla söküp atamazsın.\nO senin kendi gölgendir."
+  },
+  Stage_148748_Name = {
+    Text = "Gölgenin Cazibesi: II"
+  },
+  Stage_148749_Desc = {
+    Text = "Çoğu zaman kader seni bulmaz—kaderini seçen bizzat sensindir."
+  },
+  Stage_148749_Name = {
+    Text = "Tehlikeli Koltuk: I"
+  },
+  Stage_148750_Desc = {
+    Text = "Daima var olan, asla ihanet etmeyen, en gerçek dostun ve düşmanındır.\nBeşikten mezara kadar, onu asla söküp atamazsın.\nO senin kendi gölgendir."
+  },
+  Stage_148750_Name = {
+    Text = "Gölgenin Cazibesi: III"
+  },
+  Stage_148751_Desc = {
+    Text = "Çoğu zaman kader seni bulmaz—kaderini seçen bizzat sensindir."
+  },
+  Stage_148751_Name = {
+    Text = "Tehlikeli Koltuk: V"
+  },
+  Stage_148752_Desc = {
+    Text = "O, cennet bahçesinin kökü ve çiçeğidir; dünyadaki tüm arzuların tacı, tükenmez bir bolluktur.\nKadehindeki şarabı iç, en çok arzuladığın şeyi göreceksin."
+  },
+  Stage_148752_Name = {
+    Text = "Kutsal Kâse"
+  },
+  Stage_148753_Desc = {
+    Text = "Çorak topraklarda çürüyen etler, akbabalara bırakılmış kalıntılar... Kimin sevdiğiydi bu bir zamanlar ve kimin çocuğuydu?\nGözlerini kapatıp bu düşünceleri uzaklaştırıyor.\nBunlar çoktan cevaplanmış, hiçbir anlamı kalmamış sorulardır."
+  },
+  Stage_148753_Name = {
+    Text = "Savaş Kemikleri: II"
+  },
+  Stage_148754_Desc = {
+    Text = "Daima var olan, asla ihanet etmeyen, en gerçek dostun ve düşmanındır.\nBeşikten mezara kadar, onu asla söküp atamazsın.\nO senin kendi gölgendir."
+  },
+  Stage_148754_Name = {
+    Text = "Gölgenin Cazibesi: I"
+  },
+  Stage_148755_Desc = {
+    Text = "Daima var olan, asla ihanet etmeyen, en gerçek dostun ve düşmanındır.\nBeşikten mezara kadar, onu asla söküp atamazsın.\nO senin kendi gölgendir."
+  },
+  Stage_148755_Name = {
+    Text = "Gölgenin Cazibesi: V"
+  },
+  Stage_148756_Desc = {
+    Text = "Çorak topraklarda çürüyen etler, akbabalara bırakılmış kalıntılar... Kimin sevdiğiydi bu bir zamanlar ve kimin çocuğuydu?\nGözlerini kapatıp bu düşünceleri uzaklaştırıyor.\nBunlar çoktan cevaplanmış, hiçbir anlamı kalmamış sorulardır."
+  },
+  Stage_148756_Name = {
+    Text = "Savaş Kemikleri: V"
+  },
+  Stage_148757_Desc = {
+    Text = "Yeryüzü uçsuz bucaksız uzanır; bu yolculuğun sonu yoktur.\nBu ıssızlıkta tek başına yürümediğini bilmek, tek tesellidir."
+  },
+  Stage_148757_Name = {
+    Text = "Çorak Toprakların Kıyısı: Delilik"
+  },
+  Stage_148758_Desc = {
+    Text = "Kahraman, sayısız zorluğu aşarak nihayet kulenin önüne geldi. Fakat borazan çalarken, onu bir zaferin mi yoksa felaketin mi beklediğini bilemiyor."
+  },
+  Stage_148758_Name = {
+    Text = "Karanlık Kule: II"
+  },
+  Stage_148759_Desc = {
+    Text = "Çorak topraklarda çürüyen etler, akbabalara bırakılmış kalıntılar... Kimin sevdiğiydi bu bir zamanlar ve kimin çocuğuydu?\nGözlerini kapatıp bu düşünceleri uzaklaştırıyor.\nBunlar çoktan cevaplanmış, hiçbir anlamı kalmamış sorulardır."
+  },
+  Stage_148759_Name = {
+    Text = "Savaş Kemikleri: IV"
+  },
+  Stage_148760_Desc = {
+    Text = "Çoğu zaman kader seni bulmaz—kaderini seçen bizzat sensindir."
+  },
+  Stage_148760_Name = {
+    Text = "Tehlikeli Koltuk: II"
+  },
+  Stage_148761_Desc = {
+    Text = "İnancını dilediğin gibi seç—tanrı ya da iblis.\nFakat ancak gölgeler çöktüğünde pek çok kişi şunu fark eder:\nMelekler yalnızca yukarıdan izlerken, şeytanlar yanı başında yürür."
+  },
+  Stage_148761_Name = {
+    Text = "Kin Haccı: IV"
+  },
+  Stage_148762_Desc = {
+    Text = "Çoğu zaman kader seni bulmaz—kaderini seçen bizzat sensindir."
+  },
+  Stage_148762_Name = {
+    Text = "Tehlikeli Koltuk: IV"
+  },
+  Stage_148763_Desc = {
+    Text = "Yeryüzü uçsuz bucaksız uzanır; bu yolculuğun sonu yoktur.\nBu ıssızlıkta tek başına yürümediğini bilmek, tek tesellidir."
+  },
+  Stage_148763_Name = {
+    Text = "Çorak Toprakların Kıyısı: V"
+  },
+  Stage_148764_Desc = {
+    Text = "Çoğu zaman kader seni bulmaz—kaderini seçen bizzat sensindir."
+  },
+  Stage_148764_Name = {
+    Text = "Tehlikeli Koltuk: VI"
+  },
+  Stage_148765_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_148765_Name = {
+    Text = "Son Işıltı: II"
+  },
+  Stage_148766_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_148766_Name = {
+    Text = "Son Işıltı: VI"
+  },
+  Stage_148767_Desc = {
+    Text = "Ejderha uyandı, nefret yeniden alevlendi. Canavarın nefesi kayaların arasından fışkırdı, savaşın zehiri alevler içinde yandı ve hâlâ sönmedi.\nYer gürleyen bir şimşek gibi inledi."
+  },
+  Stage_148767_Name = {
+    Text = "Ejder Yuvası"
+  },
+  Stage_148768_Desc = {
+    Text = "İnancını dilediğin gibi seç—tanrı ya da iblis.\nFakat ancak gölgeler çöktüğünde pek çok kişi şunu fark eder:\nMelekler yalnızca yukarıdan izlerken, şeytanlar yanı başında yürür."
+  },
+  Stage_148768_Name = {
+    Text = "Kin Haccı: V"
+  },
+  Stage_148769_Desc = {
+    Text = "Düşkün prensesin bir şövalye tarafından kurtarılması, herkesin bildiği geleneksel bir hikayedir."
+  },
+  Stage_148769_Name = {Text = "Prenses"},
+  Stage_148770_Desc = {
+    Text = "İnancını dilediğin gibi seç—tanrı ya da iblis.\nFakat ancak gölgeler çöktüğünde pek çok kişi şunu fark eder:\nMelekler yalnızca yukarıdan izlerken, şeytanlar yanı başında yürür."
+  },
+  Stage_148770_Name = {
+    Text = "Kin Haccı: I"
+  },
+  Stage_148771_Desc = {
+    Text = "Çorak topraklarda çürüyen etler, akbabalara bırakılmış kalıntılar... Kimin sevdiğiydi bu bir zamanlar ve kimin çocuğuydu?\nGözlerini kapatıp bu düşünceleri uzaklaştırıyor.\nBunlar çoktan cevaplanmış, hiçbir anlamı kalmamış sorulardır."
+  },
+  Stage_148771_Name = {
+    Text = "Savaş Kemikleri: III"
+  },
+  Stage_148772_Desc = {
+    Text = "Yeryüzü uçsuz bucaksız uzanır; bu yolculuğun sonu yoktur.\nBu ıssızlıkta tek başına yürümediğini bilmek, tek tesellidir."
+  },
+  Stage_148772_Name = {
+    Text = "Çorak Toprakların Kıyısı: I"
+  },
+  Stage_150901_Desc = {
+    Text = "Simüle Edilmiş Muharebe"
+  },
+  Stage_150901_Name = {
+    Text = "Simülasyon Savaşı Testi"
+  },
+  Stage_150977_Desc = {
+    Text = "Yalnızca dahili test"
+  },
+  Stage_150977_Name = {
+    Text = "Test Ortamı·Rastgele Ses"
+  },
+  Stage_151420_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151420_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151421_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151421_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151422_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151422_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151423_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151423_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151424_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151424_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151425_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151425_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151426_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151426_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151427_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151427_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151428_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151428_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151429_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151429_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151430_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151430_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151431_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151431_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151432_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151432_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151433_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151433_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151434_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151434_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151435_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151435_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151436_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151436_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151437_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151437_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151438_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151438_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151439_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151439_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151440_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151440_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151441_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151441_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151442_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151442_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151443_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151443_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151444_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151444_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151445_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151445_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151446_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151446_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_151778_Desc = {
+    Text = "Uyanın, kurtadamlar—kızıl ay gökte yükseliyor. Gözlerinizi açın ve birbirinizin orada olduğunu doğrulayın. Pençelerinizdeki kanı yalayın ve bu huzurlu ormanı mezbahanıza çevirin. Şafağa dek, buranın tartışmasız efendileri sizsiniz."
+  },
+  Stage_151778_Name = {
+    Text = "Katiller: Delilik"
+  },
+  Stage_151779_Desc = {
+    Text = "Sessiz olun, sessiz—o tehlikeli yaratıkların kokunuzu almasına izin vermeyin. Kahin masumların can simididir; aramızdaki katilleri yalnızca siz kokularından bulabilirsiniz."
+  },
+  Stage_151779_Name = {Text = "Kahin: III"},
+  Stage_151780_Desc = {
+    Text = "Gece çöktü, oyuncular.\nTıpkı gerçek hayatta olduğu gibi, oynayacağınız rolü seçemezsiniz."
+  },
+  Stage_151780_Name = {
+    Text = "Gece Çöker, Gözler Kapanır: IV"
+  },
+  Stage_151781_Desc = {
+    Text = "Ah, sen tatlı, kalkan taşıyan şövalye. Karanlığın esir aldığı bir şövalye. Yalnızca bir kişiyi koruyabilen bir şövalye. \nGece yarısının gölgeleri arasında en sevgili cadı prensesini bulabilecek misin?"
+  },
+  Stage_151781_Name = {
+    Text = "Şövalye: V"
+  },
+  Stage_151782_Desc = {
+    Text = "Ah, sen tatlı, kalkan taşıyan şövalye. Karanlığın esir aldığı bir şövalye. Yalnızca bir kişiyi koruyabilen bir şövalye. \nGece yarısının gölgeleri arasında en sevgili cadı prensesini bulabilecek misin?"
+  },
+  Stage_151782_Name = {
+    Text = "Şövalye: III"
+  },
+  Stage_151783_Desc = {
+    Text = "Cadı, gözlerini aç. Elinde bir zehir ve bir panzehir var—ama tepende bir katilin kılıcı sallanıyor ve panzehir kendi hayatını kurtaramaz. İşte senin zehrin: tek bir damlası ölüm demek. Onu nehirlere ve derelere dökecek misin?"
+  },
+  Stage_151783_Name = {Text = "Cadı: I"},
+  Stage_151784_Desc = {
+    Text = "Uyanın, kurtadamlar—kızıl ay gökte yükseliyor. Gözlerinizi açın ve birbirinizin orada olduğunu doğrulayın. Pençelerinizdeki kanı yalayın ve bu huzurlu ormanı mezbahanıza çevirin. Şafağa dek, buranın tartışmasız efendileri sizsiniz."
+  },
+  Stage_151784_Name = {
+    Text = "Katiller: I"
+  },
+  Stage_151785_Desc = {
+    Text = "Gece çöktü, oyuncular.\nTıpkı gerçek hayatta olduğu gibi, oynayacağınız rolü seçemezsiniz."
+  },
+  Stage_151785_Name = {
+    Text = "Gece Çöker, Gözler Kapanır: V"
+  },
+  Stage_151786_Desc = {
+    Text = "Sessiz olun, sessiz—o tehlikeli yaratıkların kokunuzu almasına izin vermeyin. Kahin masumların can simididir; aramızdaki katilleri yalnızca siz kokularından bulabilirsiniz."
+  },
+  Stage_151786_Name = {Text = "Kahin: V"},
+  Stage_151787_Desc = {
+    Text = "Onları bir daha hiç göremeyebilirsin.\nMektubu bu kadar kıymetli kılan, cevap beklerken yavaşça akıp giden zamandır."
+  },
+  Stage_151787_Name = {Text = "Bir Mektup"},
+  Stage_151788_Desc = {
+    Text = "Güçlünün zayıfı yuttuğu bu zalim ormanda tek tesellin, yere düşerken ateşleyebileceğin son kurşundur."
+  },
+  Stage_151788_Name = {Text = "Avcı: I"},
+  Stage_151789_Desc = {
+    Text = "Cadı, gözlerini aç. Elinde bir zehir ve bir panzehir var—ama tepende bir katilin kılıcı sallanıyor ve panzehir kendi hayatını kurtaramaz. İşte senin zehrin: tek bir damlası ölüm demek. Onu nehirlere ve derelere dökecek misin?"
+  },
+  Stage_151789_Name = {
+    Text = "Cadı: Delilik"
+  },
+  Stage_151790_Desc = {
+    Text = "Sevgili göçüp gitmiş ruhlar, el ele verelim. Bu yeni şafakta hepimiz hiçlik nehrine dönecek ve bir sonraki döngüye adım atacağız."
+  },
+  Stage_151790_Name = {
+    Text = "Şafak Söktü: III"
+  },
+  Stage_151791_Desc = {
+    Text = "Uyanın, kurtadamlar—kızıl ay gökte yükseliyor. Gözlerinizi açın ve birbirinizin orada olduğunu doğrulayın. Pençelerinizdeki kanı yalayın ve bu huzurlu ormanı mezbahanıza çevirin. Şafağa dek, buranın tartışmasız efendileri sizsiniz."
+  },
+  Stage_151791_Name = {
+    Text = "Katiller: IV"
+  },
+  Stage_151792_Desc = {
+    Text = "Sessiz olun, sessiz—o tehlikeli yaratıkların kokunuzu almasına izin vermeyin. Kahin masumların can simididir; aramızdaki katilleri yalnızca siz kokularından bulabilirsiniz."
+  },
+  Stage_151792_Name = {Text = "Kahin: IV"},
+  Stage_151793_Desc = {
+    Text = "Güçlünün zayıfı yuttuğu bu zalim ormanda tek tesellin, yere düşerken ateşleyebileceğin son kurşundur."
+  },
+  Stage_151793_Name = {
+    Text = "Avcı: Delilik"
+  },
+  Stage_151794_Desc = {
+    Text = "Gece çöktü, oyuncular.\nTıpkı gerçek hayatta olduğu gibi, oynayacağınız rolü seçemezsiniz."
+  },
+  Stage_151794_Name = {
+    Text = "Gece Çöker, Gözler Kapanır: I"
+  },
+  Stage_151795_Desc = {
+    Text = "Sessiz olun, sessiz—o tehlikeli yaratıkların kokunuzu almasına izin vermeyin. Kahin masumların can simididir; aramızdaki katilleri yalnızca siz kokularından bulabilirsiniz."
+  },
+  Stage_151795_Name = {Text = "Kahin: II"},
+  Stage_151796_Desc = {
+    Text = "Güçlünün zayıfı yuttuğu bu zalim ormanda tek tesellin, yere düşerken ateşleyebileceğin son kurşundur."
+  },
+  Stage_151796_Name = {Text = "Avcı: VI"},
+  Stage_151797_Desc = {
+    Text = "Şapkaya bakıyorsun, şapka da sana bakıyor.\nŞöyle diyor: Gubble?\nBir daha asla tek bir kelime bile etmedi."
+  },
+  Stage_151797_Name = {Text = "Gubble"},
+  Stage_151798_Desc = {
+    Text = "Cadı, gözlerini aç. Elinde bir zehir ve bir panzehir var—ama tepende bir katilin kılıcı sallanıyor ve panzehir kendi hayatını kurtaramaz. İşte senin zehrin: tek bir damlası ölüm demek. Onu nehirlere ve derelere dökecek misin?"
+  },
+  Stage_151798_Name = {Text = "Cadı: IV"},
+  Stage_151799_Desc = {
+    Text = "Kendini sık sık aşk içinde marine edilmiş seçme bir et parçası gibi hisseder.\nBu onun seçimi miydi? Değil miydi? Başka bir seçeneği var mıydı?\nCevabı kimse bilmiyor, dünyanın en bilge Kahini bile."
+  },
+  Stage_151799_Name = {
+    Text = "Aequidan'da"
+  },
+  Stage_151800_Desc = {
+    Text = "Ah, sen tatlı, kalkan taşıyan şövalye. Karanlığın esir aldığı bir şövalye. Yalnızca bir kişiyi koruyabilen bir şövalye. \nGece yarısının gölgeleri arasında en sevgili cadı prensesini bulabilecek misin?"
+  },
+  Stage_151800_Name = {
+    Text = "Şövalye: Delilik"
+  },
+  Stage_151801_Desc = {
+    Text = "Güçlünün zayıfı yuttuğu bu zalim ormanda tek tesellin, yere düşerken ateşleyebileceğin son kurşundur."
+  },
+  Stage_151801_Name = {Text = "Avcı: IV"},
+  Stage_151802_Desc = {
+    Text = "Sevgili göçüp gitmiş ruhlar, el ele verelim. Bu yeni şafakta hepimiz hiçlik nehrine dönecek ve bir sonraki döngüye adım atacağız."
+  },
+  Stage_151802_Name = {
+    Text = "Şafak Söktü: Delilik"
+  },
+  Stage_151803_Desc = {
+    Text = "Sevgili göçüp gitmiş ruhlar, el ele verelim. Bu yeni şafakta hepimiz hiçlik nehrine dönecek ve bir sonraki döngüye adım atacağız."
+  },
+  Stage_151803_Name = {
+    Text = "Şafak Söktü: IV"
+  },
+  Stage_151804_Desc = {
+    Text = "Gece çöktü, oyuncular.\nTıpkı gerçek hayatta olduğu gibi, oynayacağınız rolü seçemezsiniz."
+  },
+  Stage_151804_Name = {
+    Text = "Gece Çöker, Gözler Kapanır: III"
+  },
+  Stage_151805_Desc = {
+    Text = "Gece çöktü, oyuncular.\nTıpkı gerçek hayatta olduğu gibi, oynayacağınız rolü seçemezsiniz."
+  },
+  Stage_151805_Name = {
+    Text = "Gece Çöker, Gözler Kapanır: VI"
+  },
+  Stage_151806_Name = {
+    Text = "Vivian Deneme Sahnesi"
+  },
+  Stage_151807_Desc = {
+    Text = "Uyanın, kurtadamlar—kızıl ay gökte yükseliyor. Gözlerinizi açın ve birbirinizin orada olduğunu doğrulayın. Pençelerinizdeki kanı yalayın ve bu huzurlu ormanı mezbahanıza çevirin. Şafağa dek, buranın tartışmasız efendileri sizsiniz."
+  },
+  Stage_151807_Name = {
+    Text = "Katiller: VI"
+  },
+  Stage_151808_Desc = {
+    Text = "Ah, sen tatlı, kalkan taşıyan şövalye. Karanlığın esir aldığı bir şövalye. Yalnızca bir kişiyi koruyabilen bir şövalye. \nGece yarısının gölgeleri arasında en sevgili cadı prensesini bulabilecek misin?"
+  },
+  Stage_151808_Name = {
+    Text = "Şövalye: II"
+  },
+  Stage_151809_Desc = {
+    Text = "Sevgili göçüp gitmiş ruhlar, el ele verelim. Bu yeni şafakta hepimiz hiçlik nehrine dönecek ve bir sonraki döngüye adım atacağız."
+  },
+  Stage_151809_Name = {
+    Text = "Şafak Söktü: V"
+  },
+  Stage_151810_Desc = {
+    Text = "Cadı, gözlerini aç. Elinde bir zehir ve bir panzehir var—ama tepende bir katilin kılıcı sallanıyor ve panzehir kendi hayatını kurtaramaz. İşte senin zehrin: tek bir damlası ölüm demek. Onu nehirlere ve derelere dökecek misin?"
+  },
+  Stage_151810_Name = {Text = "Cadı: VI"},
+  Stage_151811_Desc = {
+    Text = "Gece çöktü, oyuncular.\nTıpkı gerçek hayatta olduğu gibi, oynayacağınız rolü seçemezsiniz."
+  },
+  Stage_151811_Name = {
+    Text = "Gece Çöker, Gözler Kapanır: Delilik"
+  },
+  Stage_151812_Desc = {
+    Text = "Olan oldu.\nŞimdi en önemli şey, gece güzelce uyumak."
+  },
+  Stage_151812_Name = {
+    Text = "Mest Uykusu"
+  },
+  Stage_151813_Desc = {
+    Text = "Gece çöktü, oyuncular.\nTıpkı gerçek hayatta olduğu gibi, oynayacağınız rolü seçemezsiniz."
+  },
+  Stage_151813_Name = {
+    Text = "Gece Çöker, Gözler Kapanır: II"
+  },
+  Stage_151814_Desc = {
+    Text = "Uyanın, kurtadamlar—kızıl ay gökte yükseliyor. Gözlerinizi açın ve birbirinizin orada olduğunu doğrulayın. Pençelerinizdeki kanı yalayın ve bu huzurlu ormanı mezbahanıza çevirin. Şafağa dek, buranın tartışmasız efendileri sizsiniz."
+  },
+  Stage_151814_Name = {
+    Text = "Katiller: II"
+  },
+  Stage_151815_Desc = {
+    Text = "Sevgili göçüp gitmiş ruhlar, el ele verelim. Bu yeni şafakta hepimiz hiçlik nehrine dönecek ve bir sonraki döngüye adım atacağız."
+  },
+  Stage_151815_Name = {
+    Text = "Şafak Söktü: VI"
+  },
+  Stage_151816_Desc = {
+    Text = "Güçlünün zayıfı yuttuğu bu zalim ormanda tek tesellin, yere düşerken ateşleyebileceğin son kurşundur."
+  },
+  Stage_151816_Name = {Text = "Avcı: V"},
+  Stage_151817_Desc = {
+    Text = "Uyanın, kurtadamlar—kızıl ay gökte yükseliyor. Gözlerinizi açın ve birbirinizin orada olduğunu doğrulayın. Pençelerinizdeki kanı yalayın ve bu huzurlu ormanı mezbahanıza çevirin. Şafağa dek, buranın tartışmasız efendileri sizsiniz."
+  },
+  Stage_151817_Name = {
+    Text = "Katiller: III"
+  },
+  Stage_151818_Desc = {
+    Text = "Ah, sen tatlı, kalkan taşıyan şövalye. Karanlığın esir aldığı bir şövalye. Yalnızca bir kişiyi koruyabilen bir şövalye. \nGece yarısının gölgeleri arasında en sevgili cadı prensesini bulabilecek misin?"
+  },
+  Stage_151818_Name = {
+    Text = "Şövalye: IV"
+  },
+  Stage_151819_Desc = {
+    Text = "Sessiz olun, sessiz—o tehlikeli yaratıkların kokunuzu almasına izin vermeyin. Kahin masumların can simididir; aramızdaki katilleri yalnızca siz kokularından bulabilirsiniz."
+  },
+  Stage_151819_Name = {
+    Text = "Kahin: Delilik"
+  },
+  Stage_151820_Desc = {
+    Text = "Güçlünün zayıfı yuttuğu bu zalim ormanda tek tesellin, yere düşerken ateşleyebileceğin son kurşundur."
+  },
+  Stage_151820_Name = {Text = "Avcı: III"},
+  Stage_151821_Desc = {
+    Text = "Sevgili göçüp gitmiş ruhlar, el ele verelim. Bu yeni şafakta hepimiz hiçlik nehrine dönecek ve bir sonraki döngüye adım atacağız."
+  },
+  Stage_151821_Name = {
+    Text = "Şafak Söktü: II"
+  },
+  Stage_151822_Desc = {
+    Text = "Ah, sen tatlı, kalkan taşıyan şövalye. Karanlığın esir aldığı bir şövalye. Yalnızca bir kişiyi koruyabilen bir şövalye. \nGece yarısının gölgeleri arasında en sevgili cadı prensesini bulabilecek misin?"
+  },
+  Stage_151822_Name = {
+    Text = "Şövalye: VI"
+  },
+  Stage_151823_Desc = {
+    Text = "Ah, sen tatlı, kalkan taşıyan şövalye. Karanlığın esir aldığı bir şövalye. Yalnızca bir kişiyi koruyabilen bir şövalye. \nGece yarısının gölgeleri arasında en sevgili cadı prensesini bulabilecek misin?"
+  },
+  Stage_151823_Name = {
+    Text = "Şövalye: I"
+  },
+  Stage_151824_Desc = {
+    Text = "Cadı, gözlerini aç. Elinde bir zehir ve bir panzehir var—ama tepende bir katilin kılıcı sallanıyor ve panzehir kendi hayatını kurtaramaz. İşte senin zehrin: tek bir damlası ölüm demek. Onu nehirlere ve derelere dökecek misin?"
+  },
+  Stage_151824_Name = {Text = "Cadı: III"},
+  Stage_151825_Desc = {
+    Text = "Sevgili göçüp gitmiş ruhlar, el ele verelim. Bu yeni şafakta hepimiz hiçlik nehrine dönecek ve bir sonraki döngüye adım atacağız."
+  },
+  Stage_151825_Name = {
+    Text = "Şafak Söktü: I"
+  },
+  Stage_151826_Desc = {
+    Text = "Sessiz olun, sessiz—o tehlikeli yaratıkların kokunuzu almasına izin vermeyin. Kahin masumların can simididir; aramızdaki katilleri yalnızca siz kokularından bulabilirsiniz."
+  },
+  Stage_151826_Name = {Text = "Kahin: I"},
+  Stage_151828_Desc = {
+    Text = "Cadı, gözlerini aç. Elinde bir zehir ve bir panzehir var—ama tepende bir katilin kılıcı sallanıyor ve panzehir kendi hayatını kurtaramaz. İşte senin zehrin: tek bir damlası ölüm demek. Onu nehirlere ve derelere dökecek misin?"
+  },
+  Stage_151828_Name = {Text = "Cadı: II"},
+  Stage_151829_Desc = {
+    Text = "Güçlünün zayıfı yuttuğu bu zalim ormanda tek tesellin, yere düşerken ateşleyebileceğin son kurşundur."
+  },
+  Stage_151829_Name = {Text = "Avcı: II"},
+  Stage_151830_Desc = {
+    Text = "Kazanmanın kesin bir yolunu hep arar, bunun kaybetmemizin asıl nedeni olabileceğini düşünmek için hiç durmayız."
+  },
+  Stage_151830_Name = {
+    Text = "Yedi Tapınak"
+  },
+  Stage_151831_Desc = {
+    Text = "Uyanın, kurtadamlar—kızıl ay gökte yükseliyor. Gözlerinizi açın ve birbirinizin orada olduğunu doğrulayın. Pençelerinizdeki kanı yalayın ve bu huzurlu ormanı mezbahanıza çevirin. Şafağa dek, buranın tartışmasız efendileri sizsiniz."
+  },
+  Stage_151831_Name = {
+    Text = "Katiller: V"
+  },
+  Stage_151832_Desc = {
+    Text = "Cadı, gözlerini aç. Elinde bir zehir ve bir panzehir var—ama tepende bir katilin kılıcı sallanıyor ve panzehir kendi hayatını kurtaramaz. İşte senin zehrin: tek bir damlası ölüm demek. Onu nehirlere ve derelere dökecek misin?"
+  },
+  Stage_151832_Name = {Text = "Cadı: V"},
+  Stage_151833_Desc = {
+    Text = "Sessiz olun, sessiz—o tehlikeli yaratıkların kokunuzu almasına izin vermeyin. Kahin masumların can simididir; aramızdaki katilleri yalnızca siz kokularından bulabilirsiniz."
+  },
+  Stage_151833_Name = {Text = "Kahin: VI"},
+  Stage_152428_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_152428_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_152429_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_152429_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_152430_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_152430_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_152431_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_152431_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_152432_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_152432_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_152720_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_152720_Name = {
+    Text = "Son Işıltı: IV"
+  },
+  Stage_152721_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_152721_Name = {
+    Text = "Son Işıltı: VI"
+  },
+  Stage_152722_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_152722_Name = {
+    Text = "Biçimsiz Şövalye: Delilik"
+  },
+  Stage_152723_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_152723_Name = {
+    Text = "Son Işıltı: Delilik"
+  },
+  Stage_152724_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_152724_Name = {
+    Text = "Biçimsiz Şövalye: VI"
+  },
+  Stage_152725_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_152725_Name = {
+    Text = "Biçimsiz Şövalye: II"
+  },
+  Stage_152726_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_152726_Name = {
+    Text = "Son Işıltı: V"
+  },
+  Stage_152727_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_152727_Name = {
+    Text = "Biçimsiz Şövalye: IV"
+  },
+  Stage_152728_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_152728_Name = {
+    Text = "Son Işıltı: II"
+  },
+  Stage_152729_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_152729_Name = {
+    Text = "Biçimsiz Şövalye: V"
+  },
+  Stage_152730_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_152730_Name = {
+    Text = "Son Işıltı: I"
+  },
+  Stage_152731_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_152731_Name = {
+    Text = "Biçimsiz Şövalye: I"
+  },
+  Stage_152732_Desc = {
+    Text = "İnsan gerçek ışığı ancak hayatının en sonunda görür.\nO kör edici yanılsamanın derinliklerinde, bir zamanlar oldukları çocuğu görürler."
+  },
+  Stage_152732_Name = {
+    Text = "Son Işıltı: III"
+  },
+  Stage_152733_Desc = {
+    Text = "Şövalye yalnızca bir hayalettir; ona biçim veren şey sadakat, cesaret ve erdemdir.\nHikâyenin sonunda, şövalyeliğin son diyarı da düşerken, kadim unvan dünyadan silinip gider.\nBelki de lekesiz bir şövalye, en başından beri biçimsizdi..."
+  },
+  Stage_152733_Name = {
+    Text = "Biçimsiz Şövalye: III"
+  },
+  Stage_153176_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153177_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153177_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153178_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153178_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153179_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153179_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153180_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153181_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153181_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153182_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153183_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153183_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153184_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153185_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153185_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153369_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153369_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153370_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153371_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153372_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153372_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153373_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153374_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153374_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153375_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153376_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153377_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153377_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153378_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153379_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153379_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153380_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153380_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153381_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153382_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153382_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153383_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153384_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153385_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153385_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153386_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153386_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153387_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153387_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153388_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153389_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153389_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153390_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153391_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153392_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153392_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153393_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153393_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153394_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153394_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153395_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153396_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153396_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153397_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153398_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153399_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153400_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153400_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153401_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153401_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153402_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153403_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153403_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153404_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153404_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153405_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153405_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153406_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153406_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153407_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153407_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153408_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153408_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153409_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153409_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153410_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153411_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153412_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153413_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153414_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153414_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153415_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153415_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153416_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153416_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153417_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153417_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153418_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153419_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153419_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153420_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153420_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153421_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153421_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153422_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153423_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153424_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153425_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153425_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153426_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153427_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153427_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153428_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153429_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153430_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153430_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153431_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153432_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153432_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153433_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153433_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153434_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153434_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153435_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153435_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153436_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153436_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153437_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153438_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153439_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153440_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153440_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153441_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153442_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153443_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153443_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153444_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153445_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153446_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153446_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153447_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153448_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153448_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153449_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153450_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153450_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153451_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153451_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153452_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153453_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153453_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153454_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153455_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153455_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153456_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153456_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153457_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153457_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153458_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153459_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153459_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153460_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153461_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153461_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153462_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153463_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153464_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153465_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153466_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153467_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153468_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153469_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153470_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153470_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153471_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153472_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153473_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153473_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153474_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153474_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153475_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153475_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153476_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153476_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153477_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153477_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153478_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153478_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153479_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153479_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153480_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153480_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153481_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153481_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153482_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153483_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153483_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153484_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153484_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153485_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153486_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153486_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153487_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153487_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153488_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153488_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153489_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153490_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153491_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153491_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153492_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153492_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153493_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153493_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153494_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153494_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153495_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153496_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153497_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153497_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153498_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153499_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153500_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153500_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153501_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153501_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153502_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153502_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153503_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153503_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153504_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153504_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153505_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153506_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153507_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153507_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153508_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153509_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153509_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153510_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153510_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153511_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153511_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153512_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153512_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153513_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153514_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153514_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153515_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153515_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153516_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153517_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153517_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153518_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153518_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153519_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153520_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153521_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153521_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153522_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153522_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153523_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153523_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153524_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153525_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153526_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153526_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153527_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153527_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153528_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153529_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153529_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153530_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153530_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153531_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153532_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153532_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153533_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153533_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153534_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153535_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153536_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153536_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153537_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153537_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153538_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153539_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153539_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153540_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153541_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153542_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153542_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153543_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153543_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153544_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153544_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153545_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153546_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153547_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153547_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153548_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153549_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153550_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153550_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153551_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153552_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153552_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153553_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153554_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153555_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153555_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153556_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153557_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153557_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153558_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153558_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153559_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153560_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153560_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153561_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153561_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153562_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153563_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153563_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153564_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153564_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153565_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153566_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153566_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153567_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153567_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153568_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153568_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153569_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153570_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153570_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153571_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153571_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153572_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153572_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153573_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153573_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153574_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153575_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153575_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153576_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153576_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153577_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153577_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153578_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153578_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153579_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153579_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153580_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153581_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153581_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153582_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153582_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153583_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153583_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153584_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153585_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153585_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153586_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153587_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153587_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153588_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153588_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153589_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153590_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153591_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153591_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153592_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153593_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153593_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153594_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153594_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153595_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153595_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153596_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153596_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153597_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153597_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153598_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153599_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153599_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153600_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153601_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153601_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153602_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153603_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153604_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153605_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153605_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153606_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153606_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153607_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153607_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153608_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153609_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153609_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153610_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153611_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153611_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153612_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153612_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153613_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153613_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153614_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153615_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153615_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153616_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153616_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153617_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153617_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153618_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153618_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153619_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153619_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153620_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153620_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153621_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153621_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153622_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153622_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153623_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153623_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153624_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153624_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153625_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153626_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153626_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153627_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153627_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153628_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153628_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153629_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153629_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153630_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153631_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153631_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153632_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153632_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153633_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153634_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153634_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153635_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153636_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153636_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SSS"
+  },
+  Stage_153637_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153638_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153639_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153639_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153640_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153640_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153641_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153641_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SSS"
+  },
+  Stage_153642_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153642_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153643_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153643_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153644_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153645_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153645_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153646_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153646_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153647_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153647_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SSS"
+  },
+  Stage_153648_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153649_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153649_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153650_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153651_Name = {
+    Text = "Bölge 2: @4"
+  },
+  Stage_153652_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153652_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SSS"
+  },
+  Stage_153653_Name = {
+    Text = "Bölge 3: @4"
+  },
+  Stage_153654_Name = {
+    Text = "Bölge 1: @4"
+  },
+  Stage_153655_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153655_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153656_Desc = {
+    Text = "Faniler dünyası ile uçurum arasındaki sınır taşları ufalanmaya devam ediyor. Kara Gelgit, yalnızca etten çok daha fazlasını yutuyor. Kabaran akıntıları, davetsiz misafirlerin idrakini tuzağa düşürerek onları ebedi bir unutuluşa sürüklüyor."
+  },
+  Stage_153656_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SSS"
+  },
+  Stage_153657_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153657_Name = {
+    Text = "Bölge 5: @4"
+  },
+  Stage_153658_Name = {
+    Text = "Bölge 4: @4"
+  },
+  Stage_153768_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153768_Name = {
+    Text = "Kafesteki Canavar: II"
+  },
+  Stage_153769_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153769_Name = {
+    Text = "Kafesteki Canavar: III"
+  },
+  Stage_153770_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153770_Name = {
+    Text = "Katliam Salonu: VI"
+  },
+  Stage_153771_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153771_Name = {Text = "Adak: I"},
+  Stage_153772_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153772_Name = {
+    Text = "Kafesteki Canavar: Delilik"
+  },
+  Stage_153773_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153773_Name = {
+    Text = "Arzu Tacı: III"
+  },
+  Stage_153774_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153774_Name = {
+    Text = "Adak: Delilik"
+  },
+  Stage_153775_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153775_Name = {
+    Text = "Boş Ayna: I"
+  },
+  Stage_153776_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153776_Name = {
+    Text = "Boş Ayna: VI"
+  },
+  Stage_153777_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153777_Name = {
+    Text = "Boş Ayna: Delilik"
+  },
+  Stage_153778_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153778_Name = {
+    Text = "Katliam Salonu: III"
+  },
+  Stage_153779_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153779_Name = {
+    Text = "Arzu Tacı: I"
+  },
+  Stage_153780_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153780_Name = {Text = "Adak: II"},
+  Stage_153781_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153781_Name = {Text = "Adak: VI"},
+  Stage_153782_Name = {
+    Text = "Tulu: Tanrı Kral Denemesi"
+  },
+  Stage_153783_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153783_Name = {
+    Text = "Katliam Salonu: II"
+  },
+  Stage_153784_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153784_Name = {
+    Text = "Arzu Tacı: II"
+  },
+  Stage_153785_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153785_Name = {
+    Text = "Kafesteki Canavar: IV"
+  },
+  Stage_153786_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153786_Name = {
+    Text = "Arzu Tacı: Delilik"
+  },
+  Stage_153787_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153787_Name = {
+    Text = "Arzu Tacı: VI"
+  },
+  Stage_153788_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153788_Name = {
+    Text = "Katliam Salonu: I"
+  },
+  Stage_153790_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153790_Name = {
+    Text = "Arzu Tacı: V"
+  },
+  Stage_153791_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153791_Name = {
+    Text = "Katliam Salonu: Delilik"
+  },
+  Stage_153792_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153792_Name = {Text = "Adak: V"},
+  Stage_153793_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153793_Name = {
+    Text = "Kafesteki Canavar: I"
+  },
+  Stage_153794_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153794_Name = {
+    Text = "Boş Ayna: V"
+  },
+  Stage_153795_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153795_Name = {Text = "Adak: III"},
+  Stage_153796_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153796_Name = {
+    Text = "Katliam Salonu: IV"
+  },
+  Stage_153797_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153797_Name = {
+    Text = "Boş Ayna: III"
+  },
+  Stage_153798_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153798_Name = {
+    Text = "Boş Ayna: IV"
+  },
+  Stage_153799_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153799_Name = {
+    Text = "Kafesteki Canavar: V"
+  },
+  Stage_153800_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153800_Name = {
+    Text = "Kafesteki Canavar: VI"
+  },
+  Stage_153801_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153801_Name = {
+    Text = "Katliam Salonu: V"
+  },
+  Stage_153802_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153802_Name = {
+    Text = "Boş Ayna: II"
+  },
+  Stage_153803_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153803_Name = {
+    Text = "Arzu Tacı: IV"
+  },
+  Stage_153804_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Stage_153804_Name = {Text = "Adak: IV"},
   Stage_20089_Desc = {
     Text = "Sözünü tuttu ve artık sonunda birlikte Yurt’a dönebilirsiniz."
   },
@@ -4415,7 +6626,7 @@ local Text_Stage = readonly({
   Stage_20091_Desc = {
     Text = "Cevap denizin kalbinde yatıyor."
   },
-  Stage_20091_Name = {Text = "Orta Deniz"},
+  Stage_20091_Name = {Text = "Ortadeniz"},
   Stage_20092_Desc = {
     Text = "Ernst Claudel bir zamanlar Besançon’un lorduydu.\nBugün bile aile, bölgede hatırı sayılır bir prestije sahiptir."
   },
@@ -4502,7 +6713,7 @@ local Text_Stage = readonly({
     Text = "Patlamadan sonraki dünya Karanlık tarafından yutulmuş. Ruh Alanı’nda sürükleniyorsun; seni ve Erica’yı neyin beklediğinden emin değilsin."
   },
   Stage_20440_Name = {
-    Text = "Ses Böyle Buyurdu"
+    Text = "Ses Böyle Konuştu"
   },
   Stage_20441_Desc = {
     Text = "Bir başka rüya, geçmişten bir başka parça—bu kez Erica’yı etten ve kandan bir bedende görüyorsun."
@@ -4514,13 +6725,13 @@ local Text_Stage = readonly({
     Text = "Patlamadan sonraki dünya Karanlık tarafından yutulmuş. Ruh Alanı’nda sürükleniyorsun; seni ve Erica’yı neyin beklediğinden emin değilsin."
   },
   Stage_20442_Name = {
-    Text = "Ses Böyle Buyurdu"
+    Text = "Ses Böyle Konuştu"
   },
   Stage_20443_Desc = {
     Text = "Patlamadan sonraki dünya Karanlık tarafından yutulmuş. Ruh Alanı’nda sürükleniyorsun; seni ve Erica’yı neyin beklediğinden emin değilsin."
   },
   Stage_20443_Name = {
-    Text = "Ses Böyle Buyurdu"
+    Text = "Ses Böyle Konuştu"
   },
   Stage_20444_Desc = {
     Text = "Ernst Claudel bir zamanlar Besançon’un lorduydu.\nBugün bile aile, bölgede hatırı sayılır bir prestije sahiptir."
@@ -5819,7 +8030,7 @@ local Text_Stage = readonly({
     Text = "Bir zamanlar tanıdık olan kız artık bir yabancıya dönüşmüştür. Bu soğuk, uzak siluet—gerçekten tanıdığın Ramona olabilir mi?"
   },
   Stage_24530_Name = {
-    Text = "Hepsi Birden"
+    Text = "Hepsini Koy"
   },
   Stage_24531_Desc = {
     Text = "Sıradan bir gün, olağanüstü bir rüya ile başlar."
@@ -5831,13 +8042,13 @@ local Text_Stage = readonly({
     Text = "Bir zamanlar tanıdık olan kız artık bir yabancıya dönüşmüştür. Bu soğuk, uzak siluet—gerçekten tanıdığın Ramona olabilir mi?"
   },
   Stage_24532_Name = {
-    Text = "Hepsi Birden"
+    Text = "Hepsini Koy"
   },
   Stage_24533_Desc = {
     Text = "Bir zamanlar tanıdık olan kız artık bir yabancıya dönüşmüştür. Bu soğuk, uzak siluet—gerçekten tanıdığın Ramona olabilir mi?"
   },
   Stage_24533_Name = {
-    Text = "Hepsi Birden"
+    Text = "Hepsini Koy"
   },
   Stage_34716_Desc = {
     Text = "Ani bir kıvrım, beklenmedik bir dönüş, hikâyede bir kayma—Koruyucu, bunun zaman zaman kendilerini tarif ettiğini düşünmeden edemiyor."
@@ -6090,19 +8301,19 @@ local Text_Stage = readonly({
     Text = "Aurita’nın arkadaşı olduğun için, sana tüm arkadaşlarını tanıtmak istiyor."
   },
   Stage_35571_Name = {
-    Text = "Arkadaş Koleksiyonu"
+    Text = "Dost Ansiklopedisi"
   },
   Stage_35572_Desc = {
     Text = "Aurita’nın arkadaşı olduğun için, sana tüm arkadaşlarını tanıtmak istiyor."
   },
   Stage_35572_Name = {
-    Text = "Arkadaş Koleksiyonu"
+    Text = "Dost Ansiklopedisi"
   },
   Stage_35573_Desc = {
     Text = "Aurita’nın arkadaşı olduğun için, sana tüm arkadaşlarını tanıtmak istiyor."
   },
   Stage_35573_Name = {
-    Text = "Arkadaş Koleksiyonu"
+    Text = "Dost Ansiklopedisi"
   },
   Stage_35574_Desc = {
     Text = "Aurita senden hoşlanıyor ve sıradan günlerini paylaşabileceği bir arkadaş olmanı diliyor."
@@ -6462,7 +8673,7 @@ local Text_Stage = readonly({
     Text = "Şehvete batmak, arzuya teslim olmak...\n—Ve sonra?\nHerkese ibret olsun diye ebedî alevlerle yüzleş.\n—Ah."
   },
   Stage_36614_Name = {
-    Text = "Ölüm, Bal Şarabı ve Şarkı Gecesi"
+    Text = "Ölüm, Bal Şarabı ve Şarkılar Gecesi"
   },
   Stage_36615_Desc = {
     Text = "Dört evlilik ve dört cenaze—Wanda’nın ölümlü dünyadaki \"duygusal hayatı\" nın tek dipnotu."
@@ -6474,7 +8685,7 @@ local Text_Stage = readonly({
     Text = "Şehvete batmak, arzuya teslim olmak...\n—Ve sonra?\nHerkese ibret olsun diye ebedî alevlerle yüzleş.\n—Ah."
   },
   Stage_36616_Name = {
-    Text = "Ölüm, Bal Şarabı ve Şarkı Gecesi"
+    Text = "Ölüm, Bal Şarabı ve Şarkılar Gecesi"
   },
   Stage_36617_Desc = {
     Text = "Dört evlilik ve dört cenaze—Wanda’nın ölümlü dünyadaki \"duygusal hayatı\" nın tek dipnotu."
@@ -6492,7 +8703,7 @@ local Text_Stage = readonly({
     Text = "Şehvete batmak, arzuya teslim olmak...\n—Ve sonra?\nHerkese ibret olsun diye ebedî alevlerle yüzleş.\n—Ah."
   },
   Stage_36619_Name = {
-    Text = "Ölüm, Bal Şarabı ve Şarkı Gecesi"
+    Text = "Ölüm, Bal Şarabı ve Şarkılar Gecesi"
   },
   Stage_36620_Desc = {
     Text = "Kraliçe yüce tahtına kurulmuş.\nYanında sonu gelmez hazineler, sınırsız zenginlik ve batmış kozmik harabelerden bir iz var."
@@ -7135,7 +9346,7 @@ local Text_Stage = readonly({
     Text = "Merhametli Baba, lütfen beni bağışla. Telafi etmeme ve günahlarımın kefaretini ödememe izin ver."
   },
   Stage_44551_Name = {
-    Text = "Bizim Çöküşümüz"
+    Text = "Başarısızlığımız"
   },
   Stage_44552_Desc = {
     Text = "Toz dindi. Suçlular yargıyla yüzleşecek; yürümeye devam edenler yoluna devam edecek.\nYarın yeni bir gün."
@@ -7187,13 +9398,13 @@ local Text_Stage = readonly({
     Text = "Merhametli Baba, lütfen beni bağışla. Telafi etmeme ve günahlarımın kefaretini ödememe izin ver."
   },
   Stage_44560_Name = {
-    Text = "Bizim Çöküşümüz"
+    Text = "Başarısızlığımız"
   },
   Stage_44561_Desc = {
     Text = "Merhametli Baba, lütfen beni bağışla. Telafi etmeme ve günahlarımın kefaretini ödememe izin ver."
   },
   Stage_44561_Name = {
-    Text = "Bizim Çöküşümüz"
+    Text = "Başarısızlığımız"
   },
   Stage_44715_Name = {
     Text = "Benevolent Bishop Trial"
@@ -7675,9 +9886,7 @@ local Text_Stage = readonly({
   Stage_48040_Desc = {
     Text = "Uygarlığın harabelerine gizlenmiş kadim kalıntı beden."
   },
-  Stage_48040_Name = {
-    Text = "Kalıntılar"
-  },
+  Stage_48040_Name = {Text = "İskelet"},
   Stage_48041_Desc = {
     Text = "Fırtına, ilkel bir yaban hayvanı gibi kükreyerek coşuyor."
   },
@@ -7713,9 +9922,7 @@ local Text_Stage = readonly({
   Stage_48048_Desc = {
     Text = "Uygarlığın harabelerine gizlenmiş kadim kalıntı beden."
   },
-  Stage_48048_Name = {
-    Text = "Kalıntılar"
-  },
+  Stage_48048_Name = {Text = "İskelet"},
   Stage_48049_Desc = {
     Text = "Tahtanın öte yanındaki gölgelere dikkatle bak.\nGerçek rakip asla oyunun içinde değildir."
   },
@@ -7781,9 +9988,7 @@ local Text_Stage = readonly({
   Stage_48064_Desc = {
     Text = "Uygarlığın harabelerine gizlenmiş kadim kalıntı beden."
   },
-  Stage_48064_Name = {
-    Text = "Kalıntılar"
-  },
+  Stage_48064_Name = {Text = "İskelet"},
   Stage_48065_Desc = {
     Text = "Ateş, bin yıllık bir ağacın alev alev yanan hararetidir.\nTohumlar ise sayısız kuşak boyunca aktarılan, sönmeyen umuttur."
   },
@@ -7796,7 +10001,9 @@ local Text_Stage = readonly({
   Stage_48067_Desc = {
     Text = "Ana Ağaç yeniden yükseliyor: kökleri Kutsal Nehir’in akışını kana kana içiyor.\nDüşenleri ışıkla taçlandırıyor ve kanlarını yeniden Aram’ın özüne çağırıyor."
   },
-  Stage_48067_Name = {Text = "Dönüş"},
+  Stage_48067_Name = {
+    Text = "Geri Dönen"
+  },
   Stage_48068_Desc = {
     Text = "Ateş, bin yıllık bir ağacın alev alev yanan hararetidir.\nTohumlar ise sayısız kuşak boyunca aktarılan, sönmeyen umuttur."
   },
@@ -7809,7 +10016,9 @@ local Text_Stage = readonly({
   Stage_48070_Desc = {
     Text = "Ana Ağaç yeniden yükseliyor: kökleri Kutsal Nehir’in akışını kana kana içiyor.\nDüşenleri ışıkla taçlandırıyor ve kanlarını yeniden Aram’ın özüne çağırıyor."
   },
-  Stage_48070_Name = {Text = "Dönüş"},
+  Stage_48070_Name = {
+    Text = "Geri Dönen"
+  },
   Stage_48071_Desc = {
     Text = "Ne vicdansızca uzun bir Rüya oldu bu.\nVe sen, benim biricik kraliçem—mutlaka onun sonunda beni bekliyorsun, değil mi?"
   },
@@ -8035,31 +10244,31 @@ local Text_Stage = readonly({
     Text = "Kökün Başlangıcı: Mırıltılar Bölüm V"
   },
   Stage_49326_Desc = {
-    Text = "Filizlenme, çekingen ve habersiz bir keşiftir.\nNarince yeşeren sürgünler, Sessizlik içinde sert Toprak’ı yarar; onları bekleyen her ne sınav varsa, onunla yüzleşmek üzere."
+    Text = "Filizlenmek, tereddütlü ve bilinmez bir keşiftir.\nNarin yeşil sürgünler, önlerindeki zorluklar her ne olursa olsun onları karşılamak için sert toprağı sessizce delip geçer."
   },
   Stage_49326_Name = {
     Text = "Filizlenen Umut: Mırıltılar·Bölüm I"
   },
   Stage_49327_Desc = {
-    Text = "Filizlenme, çekingen ve habersiz bir keşiftir.\nNarince yeşeren sürgünler, Sessizlik içinde sert Toprak’ı yarar; onları bekleyen her ne sınav varsa, onunla yüzleşmek üzere."
+    Text = "Filizlenmek, tereddütlü ve bilinmez bir keşiftir.\nNarin yeşil sürgünler, önlerindeki zorluklar her ne olursa olsun onları karşılamak için sert toprağı sessizce delip geçer."
   },
   Stage_49327_Name = {
     Text = "Filizlenen Umut: Mırıltılar Bölüm II"
   },
   Stage_49328_Desc = {
-    Text = "Filizlenme, çekingen ve habersiz bir keşiftir.\nNarince yeşeren sürgünler, Sessizlik içinde sert Toprak’ı yarar; onları bekleyen her ne sınav varsa, onunla yüzleşmek üzere."
+    Text = "Filizlenmek, tereddütlü ve bilinmez bir keşiftir.\nNarin yeşil sürgünler, önlerindeki zorluklar her ne olursa olsun onları karşılamak için sert toprağı sessizce delip geçer."
   },
   Stage_49328_Name = {
     Text = "Filizlenen Umut: Mırıltılar Bölüm III"
   },
   Stage_49329_Desc = {
-    Text = "Filizlenme, çekingen ve habersiz bir keşiftir.\nNarince yeşeren sürgünler, Sessizlik içinde sert Toprak’ı yarar; onları bekleyen her ne sınav varsa, onunla yüzleşmek üzere."
+    Text = "Filizlenmek, tereddütlü ve bilinmez bir keşiftir.\nNarin yeşil sürgünler, önlerindeki zorluklar her ne olursa olsun onları karşılamak için sert toprağı sessizce delip geçer."
   },
   Stage_49329_Name = {
     Text = "Filizlenen Umut: Mırıltılar Bölüm IV"
   },
   Stage_49330_Desc = {
-    Text = "Filizlenme, çekingen ve habersiz bir keşiftir.\nNarince yeşeren sürgünler, Sessizlik içinde sert Toprak’ı yarar; onları bekleyen her ne sınav varsa, onunla yüzleşmek üzere."
+    Text = "Filizlenmek, tereddütlü ve bilinmez bir keşiftir.\nNarin yeşil sürgünler, önlerindeki zorluklar her ne olursa olsun onları karşılamak için sert toprağı sessizce delip geçer."
   },
   Stage_49330_Name = {
     Text = "Filizlenen Umut: Mırıltılar Bölüm V"
@@ -11760,19 +13969,19 @@ local Text_Stage = readonly({
     Text = "Mezmur 1843"
   },
   Stage_55551_Desc = {
-    Text = "Bu Karlı Dağ canlıdır; geçitlerinde Ulu­ma yankılanır—kızını çağırmaktadır.\nGel, çabuk gel.\nAnne kıza mı gider, yoksa kız mı Anne’ye?\nZirvede, iki boş, aç mide sonunda buluşur."
+    Text = "Bu karlı dağ canlıdır; ulumalar geçitlerinde yankılanır—kızını çağırıyordur.\nGel, çabuk gel.\nAnneye giden kız mıdır, yoksa kıza giden anne mi?\nZirvede, iki bomboş, aç mide nihayet buluşur."
   },
   Stage_55551_Name = {
     Text = "Dağın Görüşü Bölüm III"
   },
   Stage_55552_Desc = {
-    Text = "Bu Karlı Dağ canlıdır; geçitlerinde Ulu­ma yankılanır—kızını çağırmaktadır.\nGel, çabuk gel.\nAnne kıza mı gider, yoksa kız mı Anne’ye?\nZirvede, iki boş, aç mide sonunda buluşur."
+    Text = "Bu karlı dağ canlıdır; ulumalar geçitlerinde yankılanır—kızını çağırıyordur.\nGel, çabuk gel.\nAnneye giden kız mıdır, yoksa kıza giden anne mi?\nZirvede, iki bomboş, aç mide nihayet buluşur."
   },
   Stage_55552_Name = {
     Text = "Dağın Görüşü·Bölüm II"
   },
   Stage_55553_Desc = {
-    Text = "Bu Karlı Dağ canlıdır; geçitlerinde Ulu­ma yankılanır—kızını çağırmaktadır.\nGel, çabuk gel.\nAnne kıza mı gider, yoksa kız mı Anne’ye?\nZirvede, iki boş, aç mide sonunda buluşur."
+    Text = "Bu karlı dağ canlıdır; ulumalar geçitlerinde yankılanır—kızını çağırıyordur.\nGel, çabuk gel.\nAnneye giden kız mıdır, yoksa kıza giden anne mi?\nZirvede, iki bomboş, aç mide nihayet buluşur."
   },
   Stage_55553_Name = {
     Text = "Dağın Görüşü·Bölüm I"
@@ -11784,26 +13993,26 @@ local Text_Stage = readonly({
     Text = "Toprağı Yarma·Bölüm V"
   },
   Stage_55555_Desc = {
-    Text = "Bu Karlı Dağ canlıdır; geçitlerinde Ulu­ma yankılanır—kızını çağırmaktadır.\nGel, çabuk gel.\nAnne kıza mı gider, yoksa kız mı Anne’ye?\nZirvede, iki boş, aç mide sonunda buluşur."
+    Text = "Bu karlı dağ canlıdır; ulumalar geçitlerinde yankılanır—kızını çağırıyordur.\nGel, çabuk gel.\nAnneye giden kız mıdır, yoksa kıza giden anne mi?\nZirvede, iki bomboş, aç mide nihayet buluşur."
   },
   Stage_55555_Name = {
     Text = "Dağın Görüşü·Çılgınlık"
   },
   Stage_55555_StageInitStateText = {Text = "Dölleme"},
   Stage_55556_Desc = {
-    Text = "Bu Karlı Dağ canlıdır; geçitlerinde Ulu­ma yankılanır—kızını çağırmaktadır.\nGel, çabuk gel.\nAnne kıza mı gider, yoksa kız mı Anne’ye?\nZirvede, iki boş, aç mide sonunda buluşur."
+    Text = "Bu karlı dağ canlıdır; ulumalar geçitlerinde yankılanır—kızını çağırıyordur.\nGel, çabuk gel.\nAnneye giden kız mıdır, yoksa kıza giden anne mi?\nZirvede, iki bomboş, aç mide nihayet buluşur."
   },
   Stage_55556_Name = {
     Text = "Dağın Görüşü·Bölüm VI"
   },
   Stage_55557_Desc = {
-    Text = "Bu Karlı Dağ canlıdır; geçitlerinde Ulu­ma yankılanır—kızını çağırmaktadır.\nGel, çabuk gel.\nAnne kıza mı gider, yoksa kız mı Anne’ye?\nZirvede, iki boş, aç mide sonunda buluşur."
+    Text = "Bu karlı dağ canlıdır; ulumalar geçitlerinde yankılanır—kızını çağırıyordur.\nGel, çabuk gel.\nAnneye giden kız mıdır, yoksa kıza giden anne mi?\nZirvede, iki bomboş, aç mide nihayet buluşur."
   },
   Stage_55557_Name = {
     Text = "Dağın Görüşü Bölüm V"
   },
   Stage_55558_Desc = {
-    Text = "Bu Karlı Dağ canlıdır; geçitlerinde Ulu­ma yankılanır—kızını çağırmaktadır.\nGel, çabuk gel.\nAnne kıza mı gider, yoksa kız mı Anne’ye?\nZirvede, iki boş, aç mide sonunda buluşur."
+    Text = "Bu karlı dağ canlıdır; ulumalar geçitlerinde yankılanır—kızını çağırıyordur.\nGel, çabuk gel.\nAnneye giden kız mıdır, yoksa kıza giden anne mi?\nZirvede, iki bomboş, aç mide nihayet buluşur."
   },
   Stage_55558_Name = {
     Text = "Dağın Görüşü Bölüm IV"
@@ -14346,7 +16555,7 @@ local Text_Stage = readonly({
     Text = "\"Bu yıkıma giden yolu metanetle adımlayışını izleyeceğim… Cenazende yas tutacağım.\""
   },
   Stage_58976_Name = {
-    Text = "Sürdürüm Yolu"
+    Text = "Hayatta Kalma Yolu"
   },
   Stage_58977_Desc = {
     Text = "\"Tiyatroda sayısız sahneyi severim. Ama en sevdiğim, en zarif porseleni tavan arasından aşağı fırlattıkları andır.\""
@@ -14431,7 +16640,7 @@ local Text_Stage = readonly({
     Text = "\"Bu yıkıma giden yolu metanetle adımlayışını izleyeceğim… Cenazende yas tutacağım.\""
   },
   Stage_59052_Name = {
-    Text = "Sürdürüm Yolu"
+    Text = "Hayatta Kalma Yolu"
   },
   Stage_59053_Desc = {
     Text = "Önceden haber verilmiş bir bükülme gücünü yitirir, ama o hiç umursamaz.\nOnun beklediği haz bambaşka bir yerde yatar."
@@ -14496,7 +16705,7 @@ local Text_Stage = readonly({
     Text = "\"Bu yıkıma giden yolu metanetle adımlayışını izleyeceğim… Cenazende yas tutacağım.\""
   },
   Stage_59064_Name = {
-    Text = "Sürdürüm Yolu"
+    Text = "Hayatta Kalma Yolu"
   },
   Stage_59065_Desc = {
     Text = "Kaba, uzun, yanılsamalı. Herkesin yüzleşmesi gereken kendi yolu vardır.\nSonunda başlangıç noktasında durduğunda, önündeki ufka bakmaya yetecek cesaretin olacak mı?"
@@ -16116,13 +18325,13 @@ local Text_Stage = readonly({
   },
   Stage_70105_StageInitStateText = {Text = "Dölleme"},
   Stage_70106_Desc = {
-    Text = "Filizlenme, çekingen ve habersiz bir keşiftir.\nNarince yeşeren sürgünler, Sessizlik içinde sert Toprak’ı yarar; onları bekleyen her ne sınav varsa, onunla yüzleşmek üzere."
+    Text = "Filizlenmek, tereddütlü ve bilinmez bir keşiftir.\nNarin yeşil sürgünler, önlerindeki zorluklar her ne olursa olsun onları karşılamak için sert toprağı sessizce delip geçer."
   },
   Stage_70106_Name = {
     Text = "Filizlenen Umut: Mırıltılar Bölüm VI"
   },
   Stage_70107_Desc = {
-    Text = "Filizlenme, çekingen ve habersiz bir keşiftir.\nNarince yeşeren sürgünler, Sessizlik içinde sert Toprak’ı yarar; onları bekleyen her ne sınav varsa, onunla yüzleşmek üzere."
+    Text = "Filizlenmek, tereddütlü ve bilinmez bir keşiftir.\nNarin yeşil sürgünler, önlerindeki zorluklar her ne olursa olsun onları karşılamak için sert toprağı sessizce delip geçer."
   },
   Stage_70107_Name = {
     Text = "Filizlenen Umut: Mırıltılar·Çılgınlık"
@@ -16406,9 +18615,7 @@ local Text_Stage = readonly({
   Stage_70930_Desc = {
     Text = "Gözler ki, Rüyalarda bile bakmaya cüret edemem\nÖlümün o fantastik diyarında."
   },
-  Stage_70930_Name = {
-    Text = "İçi Boş İnsan"
-  },
+  Stage_70930_Name = {Text = "Boş Olan"},
   Stage_70931_Desc = {
     Text = "İnsanlığın Işığı buyurur ki yalnızca tek bir hakikat olabilir.\nGözlerinin gördüğü, dünyanın gerçek yüzüdür."
   },
@@ -16652,9 +18859,7 @@ local Text_Stage = readonly({
   Stage_72063_Desc = {
     Text = "Gözler ki, Rüyalarda bile bakmaya cüret edemem\nÖlümün o fantastik diyarında."
   },
-  Stage_72063_Name = {
-    Text = "İçi Boş İnsan"
-  },
+  Stage_72063_Name = {Text = "Boş Olan"},
   Stage_72064_Desc = {
     Text = "İnsanlığın Işığı buyurur ki yalnızca tek bir hakikat olabilir.\nGözlerinin gördüğü, dünyanın gerçek yüzüdür."
   },
@@ -18872,7 +21077,7 @@ local Text_Stage = readonly({
     Text = "Diyar Ötesi Gölge III"
   },
   Stage_7649_Desc = {
-    Text = "Londinium, göz kamaştırıcı endüstriyel uygarlığı ve şehri saran kurşuni sisiyle Ünlü’dür.\nSis her yerdedir—yoldan geçenler için, önemsiz, anlamsız bir rahatsızlıktan fazlası değildir."
+    Text = "Londinium, görkemli sanayi uygarlığı ve şehri örten kurşun gibi sisiyle meşhurdur.\nSis her yerdedir—gelip geçenler içinse tesadüfi, anlamsız bir zahmetten öteye gitmez."
   },
   Stage_7649_Name = {
     Text = "Büyük Duman Şehri II"
@@ -20787,7 +22992,7 @@ local Text_Stage = readonly({
     Text = "Gecenin sonsuz Karanlığında, baştan çıkarıcı ışığın peşine düşmek; alevlere çekilen bir güve gibi, yazgının alevlerine, geride hiçbir şey bırakmadan kanat çırpmak."
   },
   Stage_7720_Name = {
-    Text = "Alevi Kovalayan Güve"
+    Text = "Ateş Güvesi"
   },
   Stage_7721_Desc = {
     Text = "Gece, Akıntılar tarafından kemiriliyor ve yıldızlar susuyor. Kıvrımlarla ve fırtınalarla yüklü Kriz Ayı, sessizce bilinmeyen bir geleceği yansıtıyor."
@@ -21409,7 +23614,7 @@ local Text_Stage = readonly({
     Text = "Gece vakti liman, sade Sakinler ve onların sıcak misafirperverliği."
   },
   Stage_7820_Name = {
-    Text = "Dört Bir Yandan Pusu"
+    Text = "Her Yönden Pusu"
   },
   Stage_7821_Desc = {
     Text = "\"Kapı\" açılmak üzere, gerçeğe dair bir parıltıyı ifşa ediyor.\nNe siyah ne beyaz—gerçek hem renkli hem bulanıktır."
@@ -21642,7 +23847,7 @@ local Text_Stage = readonly({
     Text = "Uçurum Kalıntısı I"
   },
   Stage_7864_Desc = {
-    Text = "Londinium, göz kamaştırıcı endüstriyel uygarlığı ve şehri saran kurşuni sisiyle Ünlü’dür.\nSis her yerdedir—yoldan geçenler için, önemsiz, anlamsız bir rahatsızlıktan fazlası değildir."
+    Text = "Londinium, görkemli sanayi uygarlığı ve şehri örten kurşun gibi sisiyle meşhurdur.\nSis her yerdedir—gelip geçenler içinse tesadüfi, anlamsız bir zahmetten öteye gitmez."
   },
   Stage_7864_Name = {
     Text = "Büyük Duman Şehri I"
@@ -21689,9 +23894,6 @@ local Text_Stage = readonly({
   Stage_7872_Name = {
     Text = "Kaderin Tohumu"
   },
-  Stage_78738_Name = {
-    Text = "Tulu: Tanrı Kral Deneme Bölümü"
-  },
   Stage_7873_Desc = {
     Text = "Onlar karanlıkta bükülüp birleşir, sonra putların içinde itinayla saklanır.\nBu, önceden tasarlanmış bir kavuşmadır."
   },
@@ -21725,7 +23927,7 @@ local Text_Stage = readonly({
     Text = "Gece vakti liman, sade Sakinler ve onların sıcak misafirperverliği."
   },
   Stage_7878_Name = {
-    Text = "Dört Bir Yandan Pusu"
+    Text = "Her Yönden Pusu"
   },
   Stage_7879_Desc = {
     Text = "Bilinmeyen kökenli putlar karanlıkta dolaşır, titrer.\nUzak bir flütün sesine kapılıp, kadim ritimlere göre hareket ederler."
@@ -22494,7 +24696,7 @@ local Text_Stage = readonly({
     Text = "Gecenin sonsuz Karanlığında, baştan çıkarıcı ışığın peşine düşmek; alevlere çekilen bir güve gibi, yazgının alevlerine, geride hiçbir şey bırakmadan kanat çırpmak."
   },
   Stage_7974_Name = {
-    Text = "Alevi Kovalayan Güve"
+    Text = "Ateş Güvesi"
   },
   Stage_7975_Desc = {
     Text = "Yılların geçidi boyunca tahammül eden dostluklar, yeni bir umut filizlendirdi."
@@ -22555,7 +24757,7 @@ local Text_Stage = readonly({
   },
   Stage_7984_Name = {Text = "Oda"},
   Stage_7985_Desc = {
-    Text = "Londinium, göz kamaştırıcı endüstriyel uygarlığı ve şehri saran kurşuni sisiyle Ünlü’dür.\nSis her yerdedir—yoldan geçenler için, önemsiz, anlamsız bir rahatsızlıktan fazlası değildir."
+    Text = "Londinium, görkemli sanayi uygarlığı ve şehri örten kurşun gibi sisiyle meşhurdur.\nSis her yerdedir—gelip geçenler içinse tesadüfi, anlamsız bir zahmetten öteye gitmez."
   },
   Stage_7985_Name = {
     Text = "Büyük Duman Şehri III"
@@ -22737,7 +24939,7 @@ local Text_Stage = readonly({
     Text = "Gecenin sonsuz Karanlığında, baştan çıkarıcı ışığın peşine düşmek; alevlere çekilen bir güve gibi, yazgının alevlerine, geride hiçbir şey bırakmadan kanat çırpmak."
   },
   Stage_8018_Name = {
-    Text = "Alevi Kovalayan Güve"
+    Text = "Ateş Güvesi"
   },
   Stage_8019_Desc = {
     Text = "\"Kapı\" açıldı. Düş sona yaklaşmakta.\nSus... Bakma. Dinleme."
@@ -22839,12 +25041,12 @@ local Text_Stage = readonly({
     Text = "Kaybolmuş Anılar içinde dans etmek istiyorum; beni sevenleri ve benim sevdiklerimi unutarak; zamanın sonuna dek, sonsuza kadar kendimle dans etmek."
   },
   Stage_80253_Name = {
-    Text = "Yitik Hafıza"
+    Text = "Yitmiş Hafıza"
   },
   Stage_80254_Desc = {
-    Text = "Koş, koş, küçük Yavru Köpek, çabuk kaç.\nPaniğini ve çaresizliğini kullan, bize bir komedi sahnele."
+    Text = "Koş, koş, küçük yavru köpek, acele et ve kaç.\nBizi paniğin ve sefil umutsuzluğunla eğlendir."
   },
-  Stage_80254_Name = {Text = "Kovalamaca"},
+  Stage_80254_Name = {Text = "Takip"},
   Stage_80255_Desc = {
     Text = "Seni izliyorum; seni izliyorum.\nHer an, her daim, yalnızca seni izliyorum."
   },
@@ -22889,12 +25091,12 @@ local Text_Stage = readonly({
     Text = "Kaybolmuş Anılar içinde dans etmek istiyorum; beni sevenleri ve benim sevdiklerimi unutarak; zamanın sonuna dek, sonsuza kadar kendimle dans etmek."
   },
   Stage_80261_Name = {
-    Text = "Yitik Hafıza"
+    Text = "Yitmiş Hafıza"
   },
   Stage_80262_Desc = {
     Text = "Koş, koş, küçük yavru köpek, acele et ve kaç.\nBizi paniğin ve sefil umutsuzluğunla eğlendir."
   },
-  Stage_80262_Name = {Text = "Kovalamaca"},
+  Stage_80262_Name = {Text = "Takip"},
   Stage_80263_Desc = {
     Text = "Hafıza güvenilmez—ben onu kurcaladıkça bozulur ve solar. Senin suretini sonsuza dek sabitlemek için hangi yollar var?\nEğer Hafıza tutamıyorsa, bırak yaşamın kendisine oyulsun."
   },
@@ -23633,7 +25835,7 @@ local Text_Stage = readonly({
     Text = "Genç kılavuz, sonunda tuzlu suyun kollarına alınacak, yol gösteren bir fosforlu aleve dönüşeceksin."
   },
   Stage_81204_Name = {
-    Text = "Denizcinin Ağıtı"
+    Text = "Denizcinin Ağıdı"
   },
   Stage_81205_Desc = {
     Text = "Karanlık çökmeden önce ışık yoktur—yalnızca öncekinden daha az koyu bir karanlık vardır.\nÇünkü her zaman bir meşale kaldıran biri olacaktır."
@@ -24079,7 +26281,7 @@ local Text_Stage = readonly({
     Text = "Gece vakti liman, sade Sakinler ve onların sıcak misafirperverliği."
   },
   Stage_8152_Name = {
-    Text = "Dört Bir Yandan Pusu"
+    Text = "Her Yönden Pusu"
   },
   Stage_8153_Desc = {
     Text = "Klişe bir başlangıç: Yalnız, hafızasını yitirmiş bir Koruyucu.\nFark şu ki bu kez {Male=o,Female=o} ıssız denizde uyanıyor."
@@ -24126,7 +26328,7 @@ local Text_Stage = readonly({
     Text = "Ultra Yolculuğu: Çatlak V"
   },
   Stage_8161_Desc = {
-    Text = "Londinium, göz kamaştırıcı endüstriyel uygarlığı ve şehri saran kurşuni sisiyle Ünlü’dür.\nSis her yerdedir—yoldan geçenler için, önemsiz, anlamsız bir rahatsızlıktan fazlası değildir."
+    Text = "Londinium, görkemli sanayi uygarlığı ve şehri örten kurşun gibi sisiyle meşhurdur.\nSis her yerdedir—gelip geçenler içinse tesadüfi, anlamsız bir zahmetten öteye gitmez."
   },
   Stage_8161_Name = {
     Text = "Büyük Duman Şehri IV"
@@ -24219,7 +26421,7 @@ local Text_Stage = readonly({
     Text = "O fildişi heykelcik aracılığıyla, Onun bakışı ölümlü dünyaya iniyor.\nBu andan itibaren, hem sen hem ben Onun iradesine gömülüyüz."
   },
   Stage_81758_Name = {
-    Text = "Kutsal Simgenin Bakışı"
+    Text = "Göksel Tanık"
   },
   Stage_81759_Desc = {
     Text = "Sonsuz kozmos, içindeki tek bir noktaya toplanıyor; sanki yıldızlar hizalanma anına doğru akın ediyor.\nBu Yoktan Var çağrısına cevap ver. Onun soyu. Onun kuklası."
@@ -24306,10 +26508,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye I Alarm"
   },
   Stage_81787_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81787_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_81788_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -24318,10 +26520,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye I Alarm"
   },
   Stage_81789_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81789_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_8178_Desc = {
     Text = "İnsanlar iradeleriyle dünyayı yeniden şekillendirir ve karşılığında onun tarafından yeniden şekillendirilirler."
@@ -24366,28 +26568,28 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye I Alarm"
   },
   Stage_81796_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81796_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_81797_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81797_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_81798_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81798_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_81799_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81799_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_8179_Desc = {
     Text = "Onun hükümranlığı, kozmosun kabuğudur ve arzuları sınır tanımaz."
@@ -24396,10 +26598,10 @@ local Text_Stage = readonly({
     Text = "Solucan Yuvası IV"
   },
   Stage_81800_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81800_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_81801_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -24497,11 +26699,41 @@ local Text_Stage = readonly({
   Stage_81815_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye I Alarm"
   },
+  Stage_81816_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81816_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_81817_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81817_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_81818_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81818_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_81819_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81819_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
   Stage_8181_Desc = {
     Text = "\"O Bir’dir. O Tüm’dür. O, Hakikat’in kapısını açan umuttur.\"\nSayısız anahtar bir çember oluşturdu. Gökyüzünden düşerek, insanlığa ağır bir umut getirdiler.\nVe ağır mezarlar."
   },
   Stage_8181_Name = {
     Text = "Hayali Dalış III"
+  },
+  Stage_81820_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81820_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
   },
   Stage_81821_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -24510,31 +26742,31 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye III Alarm"
   },
   Stage_81822_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_81822_Name = {
     Text = "D-Etki Bölgesi: Dalga 5: Normal"
   },
   Stage_81823_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_81823_Name = {
     Text = "D-Etki Bölgesi: Dalga 4: Normal"
   },
   Stage_81824_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_81824_Name = {
     Text = "D-Etki Bölgesi: Dalga 3: Normal"
   },
   Stage_81825_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_81825_Name = {
     Text = "D-Etki Bölgesi: Dalga 2: Normal"
   },
   Stage_81826_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_81826_Name = {
     Text = "D-Etki Bölgesi: Dalga 1: Normal"
@@ -24582,28 +26814,28 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye IV Alarm"
   },
   Stage_81833_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81833_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_81834_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81834_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_81835_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81835_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_81836_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81836_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_81837_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -24612,16 +26844,16 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye III Alarm"
   },
   Stage_81838_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81838_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_81839_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81839_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_8183_Desc = {
     Text = "\"Kapı\" açılmak üzere, gerçeğe dair bir parıltıyı ifşa ediyor.\nNe siyah ne beyaz—gerçek hem renkli hem bulanıktır."
@@ -24663,7 +26895,7 @@ local Text_Stage = readonly({
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_81845_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_81846_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -24702,34 +26934,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye III Alarm"
   },
   Stage_81851_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81851_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_81852_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81852_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_81853_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81853_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_81854_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81854_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_81855_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81855_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_81856_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -24783,7 +27015,7 @@ local Text_Stage = readonly({
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_81863_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_81864_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -24803,6 +27035,12 @@ local Text_Stage = readonly({
   Stage_81866_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: Seviye I Alarm"
   },
+  Stage_81867_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81867_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
   Stage_81868_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
@@ -24813,7 +27051,7 @@ local Text_Stage = readonly({
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81869_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_8186_Desc = {
     Text = "\"Kapı\" açıldı. Düş sona yaklaşmakta.\nSus... Bakma. Dinleme."
@@ -24825,49 +27063,61 @@ local Text_Stage = readonly({
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81870_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_81871_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81871_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_81872_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81872_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_81873_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81873_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
+  },
+  Stage_81874_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81874_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_81875_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81875_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
   },
   Stage_81876_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81876_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_81877_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81877_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_81878_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81878_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_81879_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81879_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_8187_Desc = {
     Text = "Kötülüğü görme, kötülüğü işitme, kötülüğü söyleme."
@@ -24876,10 +27126,10 @@ local Text_Stage = readonly({
     Text = "Söylenmeyen Görgü Kuralları"
   },
   Stage_81880_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81880_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_81881_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -24948,34 +27198,58 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye III Alarm"
   },
   Stage_81891_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81891_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_81892_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81892_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_81893_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81893_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_81894_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81894_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_81895_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81895_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
+  },
+  Stage_81896_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81896_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_81897_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81897_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_81898_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81898_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_81899_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81899_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
   },
   Stage_8189_Desc = {
     Text = "\"El\", gecenin perdesini aralar, sessizce bu dünyaya Dönüş yapar."
@@ -24983,59 +27257,65 @@ local Text_Stage = readonly({
   Stage_8189_Name = {
     Text = "Hayali Dalış I"
   },
+  Stage_81900_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81900_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
   Stage_81901_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81901_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_81902_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81902_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_81903_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81903_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_81904_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81904_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_81905_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81905_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_81906_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81906_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_81907_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81907_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_81908_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81908_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_81909_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81909_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_8190_Desc = {
     Text = "\"El\", gecenin perdesini aralar, sessizce bu dünyaya Dönüş yapar."
@@ -25044,10 +27324,10 @@ local Text_Stage = readonly({
     Text = "Hayali Dalış II"
   },
   Stage_81910_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81910_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_81911_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -25157,41 +27437,71 @@ local Text_Stage = readonly({
   Stage_81927_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye I Alarm"
   },
+  Stage_81928_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81928_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_81929_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81929_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
   Stage_8192_Desc = {
     Text = "\"El\", gecenin perdesini aralar, sessizce bu dünyaya Dönüş yapar."
   },
   Stage_8192_Name = {
     Text = "Hayali Dalış IV"
   },
+  Stage_81930_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81930_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_81931_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81931_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_81932_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81932_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
   Stage_81933_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81933_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_81934_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81934_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_81935_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81935_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_81936_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81936_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_81937_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81937_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_81938_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -25212,19 +27522,19 @@ local Text_Stage = readonly({
     Text = "Hayali Dalış IV"
   },
   Stage_81940_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81940_Name = {
     Text = "D-Etki Bölgesi: Dalga 2: Zor"
   },
   Stage_81941_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81941_Name = {
     Text = "D-Etki Bölgesi: Dalga 3: Zor"
   },
   Stage_81942_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81942_Name = {
     Text = "D-Etki Bölgesi: Dalga 1: Zor"
@@ -25236,7 +27546,7 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: V Seviye Alarm"
   },
   Stage_81944_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_81944_Name = {
     Text = "D-Etki Bölgesi: Dalga 4: Zor"
@@ -25253,6 +27563,24 @@ local Text_Stage = readonly({
   Stage_81946_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: V Seviye Alarm"
   },
+  Stage_81947_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81947_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_81948_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81948_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_81949_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81949_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
   Stage_8194_Desc = {
     Text = "\"El\", gecenin perdesini aralar, sessizce bu dünyaya Dönüş yapar."
   },
@@ -25264,6 +27592,12 @@ local Text_Stage = readonly({
   },
   Stage_81950_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: V Seviye Alarm"
+  },
+  Stage_81951_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81951_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
   },
   Stage_81952_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -25277,11 +27611,41 @@ local Text_Stage = readonly({
   Stage_81953_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: V Seviye Alarm"
   },
+  Stage_81954_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81954_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_81955_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81955_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_81956_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81956_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_81957_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81957_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_81958_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_81958_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
   Stage_81959_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81959_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_8195_Desc = {
     Text = "\"El\", gecenin perdesini aralar, sessizce bu dünyaya Dönüş yapar."
@@ -25290,58 +27654,58 @@ local Text_Stage = readonly({
     Text = "Hayali Dalış VII"
   },
   Stage_81960_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81960_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_81961_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81961_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_81962_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81962_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_81963_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81963_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_81964_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_81964_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_81965_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_81965_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_81966_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_81966_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_81967_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_81967_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_81968_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_81968_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_81969_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -25380,34 +27744,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye I Alarm"
   },
   Stage_81974_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81974_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_81975_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81975_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_81976_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81976_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_81977_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81977_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_81978_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_81978_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_81979_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -25542,10 +27906,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye IV Alarm"
   },
   Stage_81999_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_81999_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_8199_Desc = {
     Text = "Onlar, ağıt, Bükülme ve saflığın bilinçsiz bir bileşimiydi;\nneşeli Çocuklar, yetişkinler ve evcil hayvanlar kılığına bürünmüşlerdi.\nHiç mutluluk tatmadıkları için, hepsi en kötü oyunculara dönüştü."
@@ -25554,64 +27918,64 @@ local Text_Stage = readonly({
     Text = "Heykelin Sırları IV"
   },
   Stage_82000_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82000_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
-  },
-  Stage_82001_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82001_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
-  },
-  Stage_82002_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82002_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
-  },
-  Stage_82003_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82003_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
-  },
-  Stage_82004_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82004_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
-  },
-  Stage_82005_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82005_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
-  },
-  Stage_82006_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82006_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
-  },
-  Stage_82007_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82007_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
-  },
-  Stage_82008_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82008_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
-  },
-  Stage_82009_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
+  Stage_82000_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi A"
+  },
+  Stage_82001_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+  },
+  Stage_82001_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi A"
+  },
+  Stage_82002_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+  },
+  Stage_82002_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi A"
+  },
+  Stage_82003_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+  },
+  Stage_82003_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi A"
+  },
+  Stage_82004_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+  },
+  Stage_82004_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi A"
+  },
+  Stage_82005_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+  },
+  Stage_82005_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi A"
+  },
+  Stage_82006_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+  },
+  Stage_82006_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi A"
+  },
+  Stage_82007_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+  },
+  Stage_82007_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi A"
+  },
+  Stage_82008_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+  },
+  Stage_82008_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi A"
+  },
+  Stage_82009_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
   Stage_82009_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_8200_Desc = {
     Text = "Burada, tüm gücü tükenmiş, paramparça ve yaralı bir üniversite gömülüdür\nBir zamanlar, insanlığın hayatta kalışı için cılız bir Parıltı sunacak kadar yürekliydi\nKaderine gelince—onu şimdi gözlerinin önünde görüyorsun."
@@ -25620,64 +27984,64 @@ local Text_Stage = readonly({
     Text = "Hayali Dalış III"
   },
   Stage_82010_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82010_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82011_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82011_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82012_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82012_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82013_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82013_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82014_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82014_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82015_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82015_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82016_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82016_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82017_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82017_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82018_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82018_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82019_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82019_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_8201_Desc = {
     Text = "Burada, tüm gücü tükenmiş, paramparça ve yaralı bir üniversite gömülüdür\nBir zamanlar, insanlığın hayatta kalışı için cılız bir Parıltı sunacak kadar yürekliydi\nKaderine gelince—onu şimdi gözlerinin önünde görüyorsun."
@@ -25686,46 +28050,46 @@ local Text_Stage = readonly({
     Text = "Hayali Dalış II"
   },
   Stage_82020_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82020_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82021_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82021_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82022_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82022_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82023_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82023_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82024_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82024_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82025_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82025_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82026_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82026_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82027_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -25776,22 +28140,22 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye I Alarm"
   },
   Stage_82034_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82034_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82035_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82035_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82036_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82036_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82037_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -25827,7 +28191,7 @@ local Text_Stage = readonly({
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82041_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82042_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -25890,58 +28254,58 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye IV Alarm"
   },
   Stage_82051_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82051_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82052_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82052_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82053_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82053_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82054_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82054_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82055_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82055_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82056_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82056_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82057_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82057_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82058_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82058_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82059_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82059_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_8205_Desc = {
     Text = "Burada, tüm gücü tükenmiş, paramparça ve yaralı bir üniversite gömülüdür\nBir zamanlar, insanlığın hayatta kalışı için cılız bir Parıltı sunacak kadar yürekliydi\nKaderine gelince—onu şimdi gözlerinin önünde görüyorsun."
@@ -25950,37 +28314,37 @@ local Text_Stage = readonly({
     Text = "Hayali Dalış VI"
   },
   Stage_82060_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82060_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82061_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82061_Name = {
     Text = "D-Etki Bölgesi: Dalga 5: Kabus"
   },
   Stage_82062_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82062_Name = {
     Text = "D-Etki Bölgesi: Dalga 4: Kabus"
   },
   Stage_82063_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82063_Name = {
     Text = "D-Etki Bölgesi: Dalga 1: Kabus"
   },
   Stage_82064_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82064_Name = {
     Text = "D-Etki Bölgesi: Dalga 3: Kabus"
   },
   Stage_82065_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82065_Name = {
     Text = "D-Etki Bölgesi: Dalga 2: Kabus"
@@ -26058,22 +28422,22 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: V Seviye Alarm"
   },
   Stage_82077_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82077_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82078_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82078_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82079_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82079_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_8207_Desc = {
     Text = "Burada, tüm gücü tükenmiş, paramparça ve yaralı bir üniversite gömülüdür\nBir zamanlar, insanlığın hayatta kalışı için cılız bir Parıltı sunacak kadar yürekliydi\nKaderine gelince—onu şimdi gözlerinin önünde görüyorsun."
@@ -26100,46 +28464,46 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye II Alarm"
   },
   Stage_82083_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82083_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82084_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82084_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82085_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82085_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82086_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82086_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82087_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82087_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82088_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82088_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82089_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82089_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_8208_Desc = {
     Text = "Onlar karanlıkta bükülüp birleşir, sonra putların içinde itinayla saklanır.\nBu, önceden tasarlanmış bir kavuşmadır."
@@ -26177,71 +28541,131 @@ local Text_Stage = readonly({
   Stage_82094_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye III Alarm"
   },
+  Stage_82095_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82095_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_82096_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82096_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_82097_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82097_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_82098_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82098_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_82099_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82099_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
   Stage_82100_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82100_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82101_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82101_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82102_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82102_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82103_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82103_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82104_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82104_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82105_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82105_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82106_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82106_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82107_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82107_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82108_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82108_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82109_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82109_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82110_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82110_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: V Seviye Alarm"
+  },
+  Stage_82111_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82111_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_82112_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82112_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_82113_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82113_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_82114_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82114_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_82115_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82115_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
   },
   Stage_82116_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -26274,34 +28698,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: Seviye I Alarm"
   },
   Stage_82121_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82121_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82122_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82122_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82123_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82123_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82124_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82124_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82125_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82125_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82126_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -26370,28 +28794,28 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: V Seviye Alarm"
   },
   Stage_82136_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82136_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82137_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82137_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82138_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82138_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82139_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82139_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_8213_Desc = {
     Text = "\"Kapı\" açıldı. Düş sona yaklaşmakta.\nSus... Bakma. Dinleme."
@@ -26400,58 +28824,64 @@ local Text_Stage = readonly({
     Text = "Ultra Yolculuğu: Dönüşüm Aralığı IV"
   },
   Stage_82140_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82140_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82141_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82141_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82142_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82142_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82143_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82143_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82144_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82144_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82145_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82145_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82146_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82146_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82147_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82147_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
+  },
+  Stage_82148_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82148_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
   },
   Stage_82149_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82149_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_8214_Desc = {
     Text = "\"Kapı\" açıldı. Düş sona yaklaşmakta.\nSus... Bakma. Dinleme."
@@ -26459,11 +28889,29 @@ local Text_Stage = readonly({
   Stage_8214_Name = {
     Text = "Ultra Yolculuğu: Dönüşüm Aralığı IV"
   },
+  Stage_82150_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82150_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_82151_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82151_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_82152_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82152_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
   Stage_82153_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82153_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82154_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -26495,11 +28943,41 @@ local Text_Stage = readonly({
   Stage_82158_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: V Seviye Alarm"
   },
+  Stage_82159_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82159_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
   Stage_8215_Desc = {
     Text = "\"Kapı\" açıldı. Düş sona yaklaşmakta.\nSus... Bakma. Dinleme."
   },
   Stage_8215_Name = {
     Text = "Ultra Yolculuğu: Dönüşüm Aralığı III"
+  },
+  Stage_82160_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82160_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_82161_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82161_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_82162_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82162_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_82163_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82163_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
   },
   Stage_82164_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -26598,10 +29076,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: Seviye III Alarm"
   },
   Stage_82179_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82179_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_8217_Desc = {
     Text = "\"Kapı\" açıldı. Düş sona yaklaşmakta.\nSus... Bakma. Dinleme."
@@ -26610,55 +29088,55 @@ local Text_Stage = readonly({
     Text = "Ultra Yolculuğu: Dönüşüm Aralığı III"
   },
   Stage_82180_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82180_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82181_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82181_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82182_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82182_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82183_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82183_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82184_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82184_Name = {
     Text = "D-Etki Bölgesi: Dalga 1: Delilik"
   },
   Stage_82185_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82185_Name = {
     Text = "D-Etki Bölgesi: Dalga 2: Delilik"
   },
   Stage_82186_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82186_Name = {
     Text = "D-Etki Bölgesi: Dalga 3: Delilik"
   },
   Stage_82187_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82187_Name = {
     Text = "D-Etki Bölgesi: Dalga 4: Delilik"
   },
   Stage_82188_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82188_Name = {
     Text = "D-Etki Bölgesi: Dalga 5: Delilik"
@@ -26771,6 +29249,36 @@ local Text_Stage = readonly({
   Stage_82206_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye IV Alarm"
   },
+  Stage_82207_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82207_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_82208_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82208_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_82209_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82209_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_82210_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82210_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_82211_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82211_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
   Stage_82212_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
@@ -26802,40 +29310,40 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye III Alarm"
   },
   Stage_82217_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82217_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
-  },
-  Stage_82218_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82218_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
-  },
-  Stage_82219_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82219_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
-  },
-  Stage_82220_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82220_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
-  },
-  Stage_82221_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
-  },
-  Stage_82221_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
-  },
-  Stage_82222_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
+  Stage_82217_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi A"
+  },
+  Stage_82218_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+  },
+  Stage_82218_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi A"
+  },
+  Stage_82219_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+  },
+  Stage_82219_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi A"
+  },
+  Stage_82220_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+  },
+  Stage_82220_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi A"
+  },
+  Stage_82221_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+  },
+  Stage_82221_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi A"
+  },
+  Stage_82222_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
   Stage_82222_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82223_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -26868,88 +29376,88 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye II Alarm"
   },
   Stage_82228_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82228_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82229_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82229_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82230_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82230_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82231_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82231_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82232_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82232_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82233_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82233_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82234_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82234_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82235_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82235_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82236_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82236_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82237_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82237_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82238_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82238_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82239_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82239_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82240_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82240_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82241_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82241_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82242_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -27045,61 +29553,61 @@ local Text_Stage = readonly({
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82257_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82258_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82258_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82259_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82259_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82260_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82260_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82261_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82261_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82262_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82262_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82263_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82263_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82264_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82264_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82265_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82265_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82266_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82266_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82267_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -27132,46 +29640,46 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye IV Alarm"
   },
   Stage_82272_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82272_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82273_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82273_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82274_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82274_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82275_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82275_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82276_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82276_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82277_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82277_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82278_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82278_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82279_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -27180,22 +29688,22 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye IV Alarm"
   },
   Stage_82280_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82280_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82281_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82281_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82282_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82282_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82283_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -27240,10 +29748,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye IV Alarm"
   },
   Stage_82290_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82290_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82291_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -27270,10 +29778,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: V Seviye Alarm"
   },
   Stage_82295_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82295_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82296_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -27317,35 +29825,65 @@ local Text_Stage = readonly({
   Stage_82302_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye II Alarm"
   },
+  Stage_82303_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82303_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_82304_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82304_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_82305_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82305_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_82306_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82306_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_82307_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82307_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
   Stage_82308_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82308_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82309_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82309_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82310_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82310_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82311_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82311_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82312_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82312_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82313_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -27389,6 +29927,12 @@ local Text_Stage = readonly({
   Stage_82324_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye III Alarm"
   },
+  Stage_82325_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82325_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
   Stage_82326_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
@@ -27420,70 +29964,70 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: V Seviye Alarm"
   },
   Stage_82331_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82331_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82332_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82332_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82333_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82333_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82334_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82334_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82335_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82335_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82336_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82336_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82337_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82337_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82338_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82338_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82339_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82339_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82340_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82340_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82341_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82341_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82342_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -27515,65 +30059,95 @@ local Text_Stage = readonly({
   Stage_82346_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: V Seviye Alarm"
   },
+  Stage_82347_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82347_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_82348_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82348_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_82349_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82349_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_82350_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82350_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_82351_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82351_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
   Stage_82352_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82352_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82353_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82353_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82354_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82354_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82355_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82355_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82356_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82356_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82357_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82357_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82358_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82358_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82359_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82359_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82360_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82360_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82361_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82361_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82362_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -27641,11 +30215,23 @@ local Text_Stage = readonly({
   Stage_82372_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye III Alarm"
   },
+  Stage_82373_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82373_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
   Stage_82374_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82374_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye III Alarm"
+  },
+  Stage_82375_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82375_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
   },
   Stage_82376_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -27719,23 +30305,53 @@ local Text_Stage = readonly({
   Stage_82387_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye II Alarm"
   },
+  Stage_82388_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82388_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_82389_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82389_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_82390_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82390_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_82391_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82391_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_82392_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82392_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
   Stage_82393_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82393_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82394_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82394_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82395_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82395_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82396_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -27744,16 +30360,16 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye II Alarm"
   },
   Stage_82397_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82397_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82398_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82398_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82399_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -27807,31 +30423,31 @@ local Text_Stage = readonly({
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82407_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82408_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82408_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82409_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82409_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82410_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82410_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82411_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82411_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82412_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -27912,16 +30528,16 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: Seviye I Alarm"
   },
   Stage_82425_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82425_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82426_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82426_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82427_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -27954,52 +30570,52 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye I Alarm"
   },
   Stage_82432_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82432_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82433_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82433_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82434_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82434_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82435_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82435_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82436_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82436_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82437_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82437_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82438_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82438_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82439_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82439_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82440_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -28068,34 +30684,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye IV Alarm"
   },
   Stage_82451_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82451_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82452_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82452_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82453_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82453_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82454_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82454_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82455_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82455_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82456_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -28128,52 +30744,52 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye I Alarm"
   },
   Stage_82461_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82461_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82462_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82462_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82463_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82463_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82464_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82464_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82465_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82465_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82466_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82466_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82467_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82467_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82468_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82468_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82469_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -28209,61 +30825,61 @@ local Text_Stage = readonly({
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82474_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82475_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82475_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82476_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82476_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82477_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82477_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82478_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82478_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82479_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82479_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82480_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82480_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82481_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82481_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82482_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82482_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82483_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82483_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82484_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -28326,34 +30942,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye II Alarm"
   },
   Stage_82494_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82494_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82495_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82495_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82496_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82496_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82497_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82497_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82498_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82498_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82499_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -28395,55 +31011,61 @@ local Text_Stage = readonly({
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82505_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82506_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82506_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82507_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82507_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82508_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82508_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82509_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82509_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82510_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82510_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82511_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82511_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82512_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82512_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82513_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82513_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye I Alarm"
+  },
+  Stage_82514_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82514_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
   },
   Stage_82515_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -28456,6 +31078,36 @@ local Text_Stage = readonly({
   },
   Stage_82516_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: Seviye I Alarm"
+  },
+  Stage_82517_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82517_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_82518_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82518_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_82519_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82519_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_82520_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82520_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_82521_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82521_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
   },
   Stage_82522_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -28542,34 +31194,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: Seviye IV Alarm"
   },
   Stage_82536_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82536_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82537_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82537_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82538_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82538_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82539_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82539_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82540_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82540_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82541_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -28577,41 +31229,59 @@ local Text_Stage = readonly({
   Stage_82541_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye II Alarm"
   },
+  Stage_82542_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82542_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
   Stage_82543_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82543_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye II Alarm"
   },
-  Stage_82546_Desc = {
+  Stage_82544_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82544_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_82545_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82545_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_82546_Desc = {
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82546_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82547_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82547_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82548_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82548_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82549_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82549_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82550_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82550_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82551_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -28692,64 +31362,94 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye III Alarm"
   },
   Stage_82564_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82564_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82565_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82565_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82566_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82566_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82567_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82567_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82568_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82568_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82569_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82569_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82570_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82570_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82571_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82571_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82572_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82572_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82573_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82573_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
+  },
+  Stage_82574_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82574_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_82575_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82575_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_82576_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82576_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_82577_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82577_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_82578_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82578_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
   },
   Stage_82579_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -28761,37 +31461,37 @@ local Text_Stage = readonly({
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82580_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82581_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82581_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82582_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82582_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82583_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82583_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82584_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82584_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82585_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82585_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82586_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -28800,22 +31500,22 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye III Alarm"
   },
   Stage_82587_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82587_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82588_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82588_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82589_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82589_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82590_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -28899,31 +31599,31 @@ local Text_Stage = readonly({
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82603_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82604_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82604_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82605_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82605_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82606_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82606_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82607_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82607_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82608_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -28956,22 +31656,22 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: V Seviye Alarm"
   },
   Stage_82613_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82613_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82614_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82614_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82615_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82615_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82616_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -28980,10 +31680,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye I Alarm"
   },
   Stage_82617_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82617_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82618_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -28992,16 +31692,16 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: Seviye I Alarm"
   },
   Stage_82619_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82619_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82620_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82620_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82621_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -29034,10 +31734,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye II Alarm"
   },
   Stage_82626_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82626_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82627_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -29070,16 +31770,16 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: V Seviye Alarm"
   },
   Stage_82632_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82632_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82633_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82633_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82634_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -29088,40 +31788,40 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye III Alarm"
   },
   Stage_82635_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82635_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82636_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82636_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82637_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82637_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82638_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82638_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82639_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82639_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82640_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82640_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82641_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -29130,220 +31830,220 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye IV Alarm"
   },
   Stage_82642_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82642_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82643_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82643_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82644_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82644_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82645_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82645_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82646_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82646_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82647_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82647_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82648_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82648_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82649_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82649_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82650_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82650_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82651_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82651_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82652_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82652_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82653_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82653_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82654_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82654_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82655_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82655_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82656_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82656_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82657_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82657_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82658_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82658_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82659_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82659_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82660_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82660_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82661_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82661_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82662_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82662_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82663_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82663_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82664_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82664_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82665_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82665_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82666_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82666_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82667_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82667_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82668_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82668_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82669_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82669_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82670_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82670_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82671_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82671_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82672_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82672_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82673_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82673_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82674_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82674_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82675_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82675_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82676_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82676_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82677_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82677_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82678_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -29466,34 +32166,64 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye IV Alarm"
   },
   Stage_82698_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82698_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82699_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82699_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82700_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82700_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82701_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82701_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82702_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82702_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
+  },
+  Stage_82703_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82703_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_82704_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82704_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_82705_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82705_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_82706_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82706_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_82707_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_82707_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
   },
   Stage_82708_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -29525,11 +32255,35 @@ local Text_Stage = readonly({
   Stage_82712_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye IV Alarm"
   },
+  Stage_82713_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82713_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_82714_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82714_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
   Stage_82715_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82715_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye I Alarm"
+  },
+  Stage_82716_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82716_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_82717_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82717_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
   },
   Stage_82718_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -29538,16 +32292,28 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye I Alarm"
   },
   Stage_82719_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82719_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
+  },
+  Stage_82720_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82720_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
   },
   Stage_82721_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82721_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye II Alarm"
+  },
+  Stage_82722_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82722_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
   },
   Stage_82723_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -29561,107 +32327,137 @@ local Text_Stage = readonly({
   Stage_82724_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye II Alarm"
   },
+  Stage_82725_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82725_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_82726_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82726_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_82727_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82727_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_82728_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82728_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_82729_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82729_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
   Stage_82730_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82730_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82731_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82731_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82732_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82732_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82733_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82733_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82734_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82734_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82735_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82735_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82736_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82736_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82737_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82737_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82738_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82738_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82739_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82739_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82740_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82740_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82741_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82741_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82742_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82742_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82743_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82743_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82744_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82744_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82745_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82745_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82746_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82746_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82747_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -29703,31 +32499,31 @@ local Text_Stage = readonly({
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82753_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82754_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82754_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82755_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82755_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82756_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82756_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82757_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82757_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82758_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -29802,64 +32598,82 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye III Alarm"
   },
   Stage_82770_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82770_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82771_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82771_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82772_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82772_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82773_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82773_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82774_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82774_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82775_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82775_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82776_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82776_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
+  },
+  Stage_82777_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82777_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_82778_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82778_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
   },
   Stage_82779_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82779_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
+  },
+  Stage_82780_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82780_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
   },
   Stage_82781_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82781_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82782_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82782_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82783_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -29880,7 +32694,7 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: V Seviye Alarm"
   },
   Stage_82786_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82786_Name = {
     Text = "D-Etki Bölgesi: Dalga 5: Zor"
@@ -29916,34 +32730,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye III Alarm"
   },
   Stage_82792_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82792_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82793_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82793_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82794_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82794_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82795_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82795_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82796_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82796_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82797_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -29970,10 +32784,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: V Seviye Alarm"
   },
   Stage_82801_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82801_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82802_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -29988,10 +32802,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: Seviye IV Alarm"
   },
   Stage_82804_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82804_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82805_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -30042,64 +32856,64 @@ local Text_Stage = readonly({
     Text = "D-Etki Bölgesi: Dalga 3: Normal"
   },
   Stage_82813_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82813_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82814_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82814_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82815_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82815_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82816_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82816_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82817_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82817_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82818_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82818_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82819_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82819_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82820_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82820_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82821_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82821_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82822_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82822_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82823_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -30132,10 +32946,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: Seviye IV Alarm"
   },
   Stage_82828_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82828_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82829_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -30261,25 +33075,25 @@ local Text_Stage = readonly({
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82849_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82850_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82850_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82851_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82851_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82852_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
   },
   Stage_82852_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82853_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -30299,107 +33113,113 @@ local Text_Stage = readonly({
   Stage_82855_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: V Seviye Alarm"
   },
+  Stage_82856_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82856_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
   Stage_82857_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82857_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82858_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82858_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82859_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82859_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82860_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82860_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82861_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82861_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82862_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82862_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82863_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82863_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82864_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82864_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_82865_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82865_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_82866_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82866_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_82867_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82867_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_82868_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_82868_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_82869_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82869_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82870_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82870_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82871_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82871_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82872_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82872_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82873_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82873_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82874_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -30432,46 +33252,76 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye II Alarm"
   },
   Stage_82879_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82879_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82880_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82880_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82881_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82881_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82882_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82882_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82883_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82883_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
+  },
+  Stage_82884_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82884_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_82885_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82885_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_82886_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82886_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_82887_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82887_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_82888_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82888_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
   },
   Stage_82889_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82889_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82890_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82890_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82891_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -30480,10 +33330,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye IV Alarm"
   },
   Stage_82892_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82892_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82893_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -30585,13 +33435,13 @@ local Text_Stage = readonly({
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82909_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82910_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82910_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82911_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -30627,13 +33477,13 @@ local Text_Stage = readonly({
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82916_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82917_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82917_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82918_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -30672,10 +33522,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye IV Alarm"
   },
   Stage_82924_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82924_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82925_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -30714,22 +33564,22 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: Seviye IV Alarm"
   },
   Stage_82931_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82931_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_82932_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82932_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82933_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82933_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82934_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -30738,16 +33588,16 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye IV Alarm"
   },
   Stage_82935_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82935_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82936_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82936_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_82937_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -30816,94 +33666,94 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye I Alarm"
   },
   Stage_82948_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82948_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82949_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82949_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82950_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82950_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82951_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82951_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82952_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82952_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82953_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82953_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82954_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82954_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82955_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82955_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82956_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82956_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82957_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82957_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82958_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82958_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82959_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82959_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82960_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82960_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_82961_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82961_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82962_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82962_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82963_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -30924,34 +33774,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: V Seviye Alarm"
   },
   Stage_82966_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82966_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_82967_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82967_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_82968_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82968_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_82969_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82969_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_82970_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_82970_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_82971_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -31002,58 +33852,70 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye I Alarm"
   },
   Stage_82979_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82979_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_82980_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82980_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_82981_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82981_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_82982_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82982_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_82983_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82983_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_82984_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_82984_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_82985_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82985_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
+  },
+  Stage_82986_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82986_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
   },
   Stage_82987_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82987_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_82988_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_82988_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
+  },
+  Stage_82989_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_82989_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
   },
   Stage_82990_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -31176,34 +34038,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: Seviye III Alarm"
   },
   Stage_83010_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83010_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_83011_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83011_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_83012_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83012_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_83013_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83013_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_83014_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83014_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_83015_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -31236,34 +34098,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: V Seviye Alarm"
   },
   Stage_83020_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83020_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_83021_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83021_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_83022_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83022_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_83023_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83023_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_83024_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83024_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_83025_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -31275,97 +34137,127 @@ local Text_Stage = readonly({
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83026_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_83027_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83027_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_83028_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83028_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_83029_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83029_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_83030_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83030_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_83031_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83031_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_83032_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83032_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_83033_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83033_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_83034_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83034_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_83035_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83035_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_83036_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83036_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
+  },
+  Stage_83037_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83037_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_83038_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83038_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_83039_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83039_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_83040_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83040_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_83041_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83041_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
   },
   Stage_83042_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83042_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_83043_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83043_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_83044_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83044_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_83045_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83045_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_83046_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83046_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_83047_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -31398,34 +34290,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: V Seviye Alarm"
   },
   Stage_83052_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83052_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_83053_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83053_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_83054_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83054_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_83055_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83055_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_83056_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83056_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_83057_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -31458,34 +34350,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye II Alarm"
   },
   Stage_83062_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83062_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_83063_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83063_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_83064_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83064_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_83065_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83065_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_83066_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83066_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_83067_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -31518,34 +34410,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: V Seviye Alarm"
   },
   Stage_83072_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83072_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_83073_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83073_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_83074_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83074_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_83075_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83075_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_83076_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83076_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_83077_Desc = {
     Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
@@ -31596,34 +34488,64 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 2: V Seviye Alarm"
   },
   Stage_83085_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83085_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_83086_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83086_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_83087_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83087_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_83088_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83088_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_83089_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83089_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: V Seviye Alarm"
+  },
+  Stage_83090_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83090_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_83091_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83091_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_83092_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83092_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_83093_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83093_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_83094_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83094_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
   },
   Stage_83095_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -31665,61 +34587,61 @@ local Text_Stage = readonly({
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83101_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_83102_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83102_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_83103_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83103_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_83104_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83104_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_83105_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83105_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_83106_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83106_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_83107_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83107_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_83108_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83108_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_83109_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83109_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
   },
   Stage_83110_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83110_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_83111_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
@@ -31752,106 +34674,166 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: V Seviye Alarm"
   },
   Stage_83116_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83116_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
+  },
+  Stage_83117_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83117_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_83118_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83118_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
   },
   Stage_83119_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83119_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
+  },
+  Stage_83120_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83120_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_83121_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83121_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_83122_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83122_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
   },
   Stage_83123_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83123_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_83124_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83124_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_83125_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83125_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_83126_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83126_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_83127_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83127_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_83128_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83128_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_83129_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83129_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_83130_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83130_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_83131_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83131_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_83132_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83132_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_83133_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83133_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_83134_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83134_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_83135_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83135_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_83136_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83136_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_83137_Desc = {
     Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83137_Name = {
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: V Seviye Alarm"
+  },
+  Stage_83138_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_83138_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_83139_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_83139_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_83140_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_83140_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_83141_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_83141_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_83142_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_83142_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
   },
   Stage_83143_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -31884,34 +34866,64 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye IV Alarm"
   },
   Stage_83148_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83148_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_83149_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83149_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_83150_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83150_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_83151_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83151_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_83152_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83152_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
+  },
+  Stage_83153_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83153_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_83154_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83154_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_83155_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83155_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_83156_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83156_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_83157_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83157_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
   },
   Stage_83158_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -31944,10 +34956,10 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye III Alarm"
   },
   Stage_83163_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83163_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_83164_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -31986,34 +34998,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: V Seviye Alarm"
   },
   Stage_83170_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83170_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_83171_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83171_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_83172_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83172_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_83173_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83173_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_83174_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83174_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_83175_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -32052,64 +35064,64 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 1: Seviye I Alarm"
   },
   Stage_83186_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83186_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_83187_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83187_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
   },
   Stage_83188_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83188_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_83189_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83189_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_83190_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83190_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Normal"
+    Text = "Bölge 1: Tehdit Seviyesi C"
   },
   Stage_83191_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83191_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_83192_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83192_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_83193_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83193_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_83194_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83194_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_83195_Desc = {
-    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
   },
   Stage_83195_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_83196_Desc = {
     Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
@@ -32142,10 +35154,40 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 5: V Seviye Alarm"
   },
   Stage_83201_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83201_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
+  },
+  Stage_83202_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_83202_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_83203_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_83203_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_83204_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_83204_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_83205_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_83205_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_83206_Desc = {
+    Text = "Uçurumun içinden Karanlık Belirme bulur; istilacılar, kalbi kavrayan dehşet içinde kıvranır ve sonunda Karanlık tarafından Yutma’ya uğrar."
+  },
+  Stage_83206_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
   },
   Stage_83207_Desc = {
     Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
@@ -32184,34 +35226,34 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 4: Seviye IV Alarm"
   },
   Stage_83213_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83213_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Zor"
+    Text = "Bölge 1: Tehdit Seviyesi B"
   },
   Stage_83214_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83214_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_83215_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83215_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_83216_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83216_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_83217_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83217_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_83218_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
@@ -32274,112 +35316,172 @@ local Text_Stage = readonly({
     Text = "D-Etkisi Yasak Bölgesi: Dalga 3: Seviye II Alarm"
   },
   Stage_83228_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83228_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Kabus"
+    Text = "Bölge 2: Tehdit Seviyesi A"
   },
   Stage_83229_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83229_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Kabus"
+    Text = "Bölge 3: Tehdit Seviyesi A"
   },
   Stage_83230_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83230_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Kabus"
+    Text = "Bölge 1: Tehdit Seviyesi A"
   },
   Stage_83231_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83231_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Kabus"
+    Text = "Bölge 4: Tehdit Seviyesi A"
   },
   Stage_83232_Desc = {
-    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+    Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83232_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Kabus"
+    Text = "Bölge 5: Tehdit Seviyesi A"
+  },
+  Stage_83233_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83233_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_83234_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83234_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
+  },
+  Stage_83235_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83235_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_83236_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83236_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_83237_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83237_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
   },
   Stage_83238_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83238_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Delilik"
+    Text = "Bölge 5: Tehdit Seviyesi S"
   },
   Stage_83239_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83239_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Delilik"
+    Text = "Bölge 4: Tehdit Seviyesi S"
   },
   Stage_83240_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83240_Name = {
-    Text = "D-Etki Bölgesi: Dalga 1: Delilik"
+    Text = "Bölge 1: Tehdit Seviyesi S"
   },
   Stage_83241_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83241_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Delilik"
+    Text = "Bölge 3: Tehdit Seviyesi S"
   },
   Stage_83242_Desc = {
     Text = "O görünmeyen felaket Canlanma bulur, bu maddi dünyanın geçmişini ve bugününü uçurumun derinliklerine yutar."
   },
   Stage_83242_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Delilik"
+    Text = "Bölge 2: Tehdit Seviyesi S"
   },
   Stage_83243_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83243_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Normal"
+    Text = "Bölge 3: Tehdit Seviyesi C"
   },
   Stage_83244_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83244_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Normal"
+    Text = "Bölge 2: Tehdit Seviyesi C"
   },
   Stage_83245_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83245_Name = {
-    Text = "D-Etki Bölgesi: Dalga 2: Zor"
+    Text = "Bölge 2: Tehdit Seviyesi B"
   },
   Stage_83246_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83246_Name = {
-    Text = "D-Etki Bölgesi: Dalga 3: Zor"
+    Text = "Bölge 3: Tehdit Seviyesi B"
   },
   Stage_83247_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83247_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Zor"
+    Text = "Bölge 4: Tehdit Seviyesi B"
   },
   Stage_83248_Desc = {
-    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
   },
   Stage_83248_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Zor"
+    Text = "Bölge 5: Tehdit Seviyesi B"
   },
   Stage_83249_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83249_Name = {
-    Text = "D-Etki Bölgesi: Dalga 5: Normal"
+    Text = "Bölge 5: Tehdit Seviyesi C"
   },
   Stage_83250_Desc = {
-    Text = "Kara Gelgit uyarı çizgisini aşarak kabarır; en hafif dalgalanma bile, dikkatsiz olanı yutabilecek tehlikeli bir tehdidi haber verir."
+    Text = "Kara Gelgit’in girdabı köpürür; Gizli Diyar’ın içinde uğursuz alametler çoğalırken, derin Karanlık yolcular için bir kafese dönüşür."
   },
   Stage_83250_Name = {
-    Text = "D-Etki Bölgesi: Dalga 4: Normal"
+    Text = "Bölge 4: Tehdit Seviyesi C"
+  },
+  Stage_83251_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83251_Name = {
+    Text = "Bölge 3: Tehdit Seviyesi SS"
+  },
+  Stage_83252_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83252_Name = {
+    Text = "Bölge 2: Tehdit Seviyesi SS"
+  },
+  Stage_83253_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83253_Name = {
+    Text = "Bölge 1: Tehdit Seviyesi SS"
+  },
+  Stage_83254_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83254_Name = {
+    Text = "Bölge 5: Tehdit Seviyesi SS"
+  },
+  Stage_83255_Desc = {
+    Text = "Kadim Felaket şimdi Uyanışa geçer—sınırı aşıp şimdiki dünyaya sızarak, sonsuz yozlaşma denizini Kutsal Alev içinde tutuşturur."
+  },
+  Stage_83255_Name = {
+    Text = "Bölge 4: Tehdit Seviyesi SS"
   },
   Stage_88880_Desc = {
     Text = "Bir zamanlar senin yaktığın ateşi tutuyorum.\nBir zamanlar bana yol gösterdin, ben senin gözlerin olacağım, seni yeniden ışığı görmeye götüreceğim.\nSenin yürüdüğün yolda, senin yerine ilerleyeceğim; bu ateşin önünde tüm paslı çitler çökecek."
@@ -32404,7 +35506,7 @@ local Text_Stage = readonly({
     Text = "Dünün Düşleri: Bölüm VI"
   },
   Stage_88884_Desc = {
-    Text = "Onun her zaman iki gölgesi vardı; şimdi birini kaybetti.\nSessiz gece göğünün altında tek başına yürürken, Çocukluk’unda bestelediği şarkıyı söylüyor.\nKuşlar, kuşlar, neredesiniz...\nGölgeler, gölgeler, çabuk dönün eve..."
+    Text = "Onun her zaman iki gölgesi vardı. Şimdi onlardan biri kayıp.\nSessiz gece göğünün altında tek başına yürürken, çocuklukta birlikte uydurdukları kafiyeyi mırıldanıyor.\nKuşlar, kuşlar, neredesiniz...\nGölge, gölge, eve geri dön..."
   },
   Stage_88884_Name = {
     Text = "Yalnızlık Yolculuğu: Bölüm V"
@@ -32476,7 +35578,7 @@ local Text_Stage = readonly({
     Text = "Aptal: Bölüm IV"
   },
   Stage_88896_Desc = {
-    Text = "Onun her zaman iki gölgesi vardı; şimdi birini kaybetti.\nSessiz gece göğünün altında tek başına yürürken, Çocukluk’unda bestelediği şarkıyı söylüyor.\nKuşlar, kuşlar, neredesiniz...\nGölgeler, gölgeler, çabuk dönün eve..."
+    Text = "Onun her zaman iki gölgesi vardı. Şimdi onlardan biri kayıp.\nSessiz gece göğünün altında tek başına yürürken, çocuklukta birlikte uydurdukları kafiyeyi mırıldanıyor.\nKuşlar, kuşlar, neredesiniz...\nGölge, gölge, eve geri dön..."
   },
   Stage_88896_Name = {
     Text = "Yalnızlık Yolculuğu: Bölüm II"
@@ -32536,7 +35638,7 @@ local Text_Stage = readonly({
     Text = "Kırılan Zincirler·Çılgınlık"
   },
   Stage_88906_Desc = {
-    Text = "Onun her zaman iki gölgesi vardı; şimdi birini kaybetti.\nSessiz gece göğünün altında tek başına yürürken, Çocukluk’unda bestelediği şarkıyı söylüyor.\nKuşlar, kuşlar, neredesiniz...\nGölgeler, gölgeler, çabuk dönün eve..."
+    Text = "Onun her zaman iki gölgesi vardı. Şimdi onlardan biri kayıp.\nSessiz gece göğünün altında tek başına yürürken, çocuklukta birlikte uydurdukları kafiyeyi mırıldanıyor.\nKuşlar, kuşlar, neredesiniz...\nGölge, gölge, eve geri dön..."
   },
   Stage_88906_Name = {
     Text = "Yalnızlık Yolculuğu·Bölüm VI"
@@ -32602,7 +35704,7 @@ local Text_Stage = readonly({
     Text = "Özgürlük ve Ölüm·Bölüm I"
   },
   Stage_88917_Desc = {
-    Text = "Onun her zaman iki gölgesi vardı; şimdi birini kaybetti.\nSessiz gece göğünün altında tek başına yürürken, Çocukluk’unda bestelediği şarkıyı söylüyor.\nKuşlar, kuşlar, neredesiniz...\nGölgeler, gölgeler, çabuk dönün eve..."
+    Text = "Onun her zaman iki gölgesi vardı. Şimdi onlardan biri kayıp.\nSessiz gece göğünün altında tek başına yürürken, çocuklukta birlikte uydurdukları kafiyeyi mırıldanıyor.\nKuşlar, kuşlar, neredesiniz...\nGölge, gölge, eve geri dön..."
   },
   Stage_88917_Name = {
     Text = "Yalnızlık Yolculuğu: Bölüm IV"
@@ -32626,13 +35728,13 @@ local Text_Stage = readonly({
     Text = "Sonsuz Kum·Bölüm II"
   },
   Stage_88921_Desc = {
-    Text = "Onun her zaman iki gölgesi vardı; şimdi birini kaybetti.\nSessiz gece göğünün altında tek başına yürürken, Çocukluk’unda bestelediği şarkıyı söylüyor.\nKuşlar, kuşlar, neredesiniz...\nGölgeler, gölgeler, çabuk dönün eve..."
+    Text = "Onun her zaman iki gölgesi vardı. Şimdi onlardan biri kayıp.\nSessiz gece göğünün altında tek başına yürürken, çocuklukta birlikte uydurdukları kafiyeyi mırıldanıyor.\nKuşlar, kuşlar, neredesiniz...\nGölge, gölge, eve geri dön..."
   },
   Stage_88921_Name = {
     Text = "Yalnızlık Yolculuğu·Çılgınlık"
   },
   Stage_88922_Desc = {
-    Text = "Onun her zaman iki gölgesi vardı; şimdi birini kaybetti.\nSessiz gece göğünün altında tek başına yürürken, Çocukluk’unda bestelediği şarkıyı söylüyor.\nKuşlar, kuşlar, neredesiniz...\nGölgeler, gölgeler, çabuk dönün eve..."
+    Text = "Onun her zaman iki gölgesi vardı. Şimdi onlardan biri kayıp.\nSessiz gece göğünün altında tek başına yürürken, çocuklukta birlikte uydurdukları kafiyeyi mırıldanıyor.\nKuşlar, kuşlar, neredesiniz...\nGölge, gölge, eve geri dön..."
   },
   Stage_88922_Name = {
     Text = "Yalnızlık Yolculuğu: Bölüm III"
@@ -32678,7 +35780,7 @@ local Text_Stage = readonly({
     Text = "Özgürlük ve Ölüm·Bölüm II"
   },
   Stage_88930_Desc = {
-    Text = "Onun her zaman iki gölgesi vardı; şimdi birini kaybetti.\nSessiz gece göğünün altında tek başına yürürken, Çocukluk’unda bestelediği şarkıyı söylüyor.\nKuşlar, kuşlar, neredesiniz...\nGölgeler, gölgeler, çabuk dönün eve..."
+    Text = "Onun her zaman iki gölgesi vardı. Şimdi onlardan biri kayıp.\nSessiz gece göğünün altında tek başına yürürken, çocuklukta birlikte uydurdukları kafiyeyi mırıldanıyor.\nKuşlar, kuşlar, neredesiniz...\nGölge, gölge, eve geri dön..."
   },
   Stage_88930_Name = {
     Text = "Yalnızlık Yolculuğu: Bölüm I"
@@ -33418,7 +36520,7 @@ local Text_Stage = readonly({
     Text = "Araf İlahisi·Beşinci"
   },
   Stage_95706_Desc = {
-    Text = "Sayısız anının yükünü taşıyan o hüzünlü, güzel ruhlar, her bir malzemeyi benzersiz kılan şeyin ta kendisidir.\nBırak, her katman dilinin üzerinde çarpışıp savaşsın, ta ki sonunda Bütünleşme’ye varana dek.\n—Her ölünün tüm hayatı boyunca beklediği o an… yutuldukları o andır."
+    Text = "Sayısız anının yükünü taşıyan o kederli, güzel ruhlar, tam da her bir malzemeyi benzersiz kılan şeydir.\nSonunda tek bir vücut olana dek, her katmanın dilinin üzerinde savaşmasına ve çarpışmasına izin ver.\n—Ölen herkesin hayatı boyunca beklediği o an... yutulduğu andır."
   },
   Stage_95706_Name = {
     Text = "Kutsal Sandık Şöleni: VI"
@@ -33448,7 +36550,7 @@ local Text_Stage = readonly({
     Text = "Humus Parfümcülüğü·Üçüncü"
   },
   Stage_95711_Desc = {
-    Text = "Biz tadı ve ebediyeti överiz, oysa ateş ikisinin de zıddıdır.\nAma dünyadaki en kalıcı ve en ince lezzetler bizzat ateşten doğar.\nBu mükemmel bir ironi değil mi?"
+    Text = "Tadı ve sonsuzluğu yüceltiyoruz, oysa ateş ikisinin de zıddıdır.\nAncak dünyadaki en kalıcı ve en nefis lezzetler bizzat ateşten doğar.\nMükemmel bir ironi değil mi?"
   },
   Stage_95711_Name = {
     Text = "Ölü Alev İşkencesi: I"
@@ -33460,7 +36562,7 @@ local Text_Stage = readonly({
     Text = "Kemik Ayrışması·Birinci"
   },
   Stage_95713_Desc = {
-    Text = "Biz tadı ve ebediyeti överiz, oysa ateş ikisinin de zıddıdır.\nAma dünyadaki en kalıcı ve en ince lezzetler bizzat ateşten doğar.\nBu mükemmel bir ironi değil mi?"
+    Text = "Tadı ve sonsuzluğu yüceltiyoruz, oysa ateş ikisinin de zıddıdır.\nAncak dünyadaki en kalıcı ve en nefis lezzetler bizzat ateşten doğar.\nMükemmel bir ironi değil mi?"
   },
   Stage_95713_Name = {
     Text = "Ölü Alev İşkencesi: II"
@@ -33499,13 +36601,13 @@ local Text_Stage = readonly({
     Text = "Kemik Ayrışması·Beşinci"
   },
   Stage_95720_Desc = {
-    Text = "Sayısız anının yükünü taşıyan o hüzünlü, güzel ruhlar, her bir malzemeyi benzersiz kılan şeyin ta kendisidir.\nBırak, her katman dilinin üzerinde çarpışıp savaşsın, ta ki sonunda Bütünleşme’ye varana dek.\n—Her ölünün tüm hayatı boyunca beklediği o an… yutuldukları o andır."
+    Text = "Sayısız anının yükünü taşıyan o kederli, güzel ruhlar, tam da her bir malzemeyi benzersiz kılan şeydir.\nSonunda tek bir vücut olana dek, her katmanın dilinin üzerinde savaşmasına ve çarpışmasına izin ver.\n—Ölen herkesin hayatı boyunca beklediği o an... yutulduğu andır."
   },
   Stage_95720_Name = {
     Text = "Kutsal Sandık Şöleni: I"
   },
   Stage_95721_Desc = {
-    Text = "Biz tadı ve ebediyeti överiz, oysa ateş ikisinin de zıddıdır.\nAma dünyadaki en kalıcı ve en ince lezzetler bizzat ateşten doğar.\nBu mükemmel bir ironi değil mi?"
+    Text = "Tadı ve sonsuzluğu yüceltiyoruz, oysa ateş ikisinin de zıddıdır.\nAncak dünyadaki en kalıcı ve en nefis lezzetler bizzat ateşten doğar.\nMükemmel bir ironi değil mi?"
   },
   Stage_95721_Name = {
     Text = "Ölü Alev İşkencesi: VI"
@@ -33523,13 +36625,13 @@ local Text_Stage = readonly({
     Text = "Kemik Ayrışması·II"
   },
   Stage_95724_Desc = {
-    Text = "Biz tadı ve ebediyeti överiz, oysa ateş ikisinin de zıddıdır.\nAma dünyadaki en kalıcı ve en ince lezzetler bizzat ateşten doğar.\nBu mükemmel bir ironi değil mi?"
+    Text = "Tadı ve sonsuzluğu yüceltiyoruz, oysa ateş ikisinin de zıddıdır.\nAncak dünyadaki en kalıcı ve en nefis lezzetler bizzat ateşten doğar.\nMükemmel bir ironi değil mi?"
   },
   Stage_95724_Name = {
     Text = "Ölü Alev İşkencesi: V"
   },
   Stage_95725_Desc = {
-    Text = "Sayısız anının yükünü taşıyan o hüzünlü, güzel ruhlar, her bir malzemeyi benzersiz kılan şeyin ta kendisidir.\nBırak, her katman dilinin üzerinde çarpışıp savaşsın, ta ki sonunda Bütünleşme’ye varana dek.\n—Her ölünün tüm hayatı boyunca beklediği o an… yutuldukları o andır."
+    Text = "Sayısız anının yükünü taşıyan o kederli, güzel ruhlar, tam da her bir malzemeyi benzersiz kılan şeydir.\nSonunda tek bir vücut olana dek, her katmanın dilinin üzerinde savaşmasına ve çarpışmasına izin ver.\n—Ölen herkesin hayatı boyunca beklediği o an... yutulduğu andır."
   },
   Stage_95725_Name = {
     Text = "Kutsal Sandık Şöleni: V"
@@ -33553,7 +36655,7 @@ local Text_Stage = readonly({
     Text = "Humus Parfümcülüğü·II"
   },
   Stage_95730_Desc = {
-    Text = "Biz tadı ve ebediyeti överiz, oysa ateş ikisinin de zıddıdır.\nAma dünyadaki en kalıcı ve en ince lezzetler bizzat ateşten doğar.\nBu mükemmel bir ironi değil mi?"
+    Text = "Tadı ve sonsuzluğu yüceltiyoruz, oysa ateş ikisinin de zıddıdır.\nAncak dünyadaki en kalıcı ve en nefis lezzetler bizzat ateşten doğar.\nMükemmel bir ironi değil mi?"
   },
   Stage_95730_Name = {
     Text = "Ölü Alev İşkencesi·Üçüncü"
@@ -33571,13 +36673,13 @@ local Text_Stage = readonly({
     Text = "Kemik Ayrışması·Çılgınlık"
   },
   Stage_95733_Desc = {
-    Text = "Sayısız anının yükünü taşıyan o hüzünlü, güzel ruhlar, her bir malzemeyi benzersiz kılan şeyin ta kendisidir.\nBırak, her katman dilinin üzerinde çarpışıp savaşsın, ta ki sonunda Bütünleşme’ye varana dek.\n—Her ölünün tüm hayatı boyunca beklediği o an… yutuldukları o andır."
+    Text = "Sayısız anının yükünü taşıyan o kederli, güzel ruhlar, tam da her bir malzemeyi benzersiz kılan şeydir.\nSonunda tek bir vücut olana dek, her katmanın dilinin üzerinde savaşmasına ve çarpışmasına izin ver.\n—Ölen herkesin hayatı boyunca beklediği o an... yutulduğu andır."
   },
   Stage_95733_Name = {
     Text = "Kutsal Sandık Şöleni: IV"
   },
   Stage_95734_Desc = {
-    Text = "Biz tadı ve ebediyeti överiz, oysa ateş ikisinin de zıddıdır.\nAma dünyadaki en kalıcı ve en ince lezzetler bizzat ateşten doğar.\nBu mükemmel bir ironi değil mi?"
+    Text = "Tadı ve sonsuzluğu yüceltiyoruz, oysa ateş ikisinin de zıddıdır.\nAncak dünyadaki en kalıcı ve en nefis lezzetler bizzat ateşten doğar.\nMükemmel bir ironi değil mi?"
   },
   Stage_95734_Name = {
     Text = "Ölü Alev İşkencesi: IV"
@@ -33589,7 +36691,7 @@ local Text_Stage = readonly({
     Text = "Batık Tabut Ayini·Çılgınlık"
   },
   Stage_95736_Desc = {
-    Text = "Sayısız anının yükünü taşıyan o hüzünlü, güzel ruhlar, her bir malzemeyi benzersiz kılan şeyin ta kendisidir.\nBırak, her katman dilinin üzerinde çarpışıp savaşsın, ta ki sonunda Bütünleşme’ye varana dek.\n—Her ölünün tüm hayatı boyunca beklediği o an… yutuldukları o andır."
+    Text = "Sayısız anının yükünü taşıyan o kederli, güzel ruhlar, tam da her bir malzemeyi benzersiz kılan şeydir.\nSonunda tek bir vücut olana dek, her katmanın dilinin üzerinde savaşmasına ve çarpışmasına izin ver.\n—Ölen herkesin hayatı boyunca beklediği o an... yutulduğu andır."
   },
   Stage_95736_Name = {
     Text = "Kutsal Sandık Şöleni: II"
@@ -33601,7 +36703,7 @@ local Text_Stage = readonly({
     Text = "Humus Parfümcülüğü·Birinci"
   },
   Stage_95738_Desc = {
-    Text = "Sayısız anının yükünü taşıyan o hüzünlü, güzel ruhlar, her bir malzemeyi benzersiz kılan şeyin ta kendisidir.\nBırak, her katman dilinin üzerinde çarpışıp savaşsın, ta ki sonunda Bütünleşme’ye varana dek.\n—Her ölünün tüm hayatı boyunca beklediği o an… yutuldukları o andır."
+    Text = "Sayısız anının yükünü taşıyan o kederli, güzel ruhlar, tam da her bir malzemeyi benzersiz kılan şeydir.\nSonunda tek bir vücut olana dek, her katmanın dilinin üzerinde savaşmasına ve çarpışmasına izin ver.\n—Ölen herkesin hayatı boyunca beklediği o an... yutulduğu andır."
   },
   Stage_95738_Name = {
     Text = "Kutsal Sandık Şöleni·Çılgınlık"
@@ -33613,13 +36715,13 @@ local Text_Stage = readonly({
     Text = "Kemik Ayrışması·Üçüncü"
   },
   Stage_95740_Desc = {
-    Text = "Biz tadı ve ebediyeti överiz, oysa ateş ikisinin de zıddıdır.\nAma dünyadaki en kalıcı ve en ince lezzetler bizzat ateşten doğar.\nBu mükemmel bir ironi değil mi?"
+    Text = "Tadı ve sonsuzluğu yüceltiyoruz, oysa ateş ikisinin de zıddıdır.\nAncak dünyadaki en kalıcı ve en nefis lezzetler bizzat ateşten doğar.\nMükemmel bir ironi değil mi?"
   },
   Stage_95740_Name = {
     Text = "Ölü Alev İşkencesi·Çılgınlık"
   },
   Stage_95741_Desc = {
-    Text = "Sayısız anının yükünü taşıyan o hüzünlü, güzel ruhlar, her bir malzemeyi benzersiz kılan şeyin ta kendisidir.\nBırak, her katman dilinin üzerinde çarpışıp savaşsın, ta ki sonunda Bütünleşme’ye varana dek.\n—Her ölünün tüm hayatı boyunca beklediği o an… yutuldukları o andır."
+    Text = "Sayısız anının yükünü taşıyan o kederli, güzel ruhlar, tam da her bir malzemeyi benzersiz kılan şeydir.\nSonunda tek bir vücut olana dek, her katmanın dilinin üzerinde savaşmasına ve çarpışmasına izin ver.\n—Ölen herkesin hayatı boyunca beklediği o an... yutulduğu andır."
   },
   Stage_95741_Name = {
     Text = "Kutsal Sandık Şöleni·Üçüncü"
@@ -33823,7 +36925,7 @@ local Text_Stage = readonly({
     Text = "Boğa Çılgın Dansı·Üçüncü"
   },
   Stage_97089_Desc = {
-    Text = "Çılgına dönmüş dansçılar hayali putun etrafında döner, inancın kalıntılarını umursayan kimse yoktur, yalnızca Haz girdabı kontrol edilemez biçimde sıkılaşır.\nBu anda, tüm utanç ve tereddüt coşkulu dönüşte hiçliğe erir, tüm varlıklar hayalet için çılgınca dans eder.\nPickman kahkahalarla güler, seni bu esrik dansa katılmaya davet eder."
+    Text = "Çılgına dönmüş dansçılar hayalî putun çevresinde dönüp duruyor, kimse inancın kalıntılarına aldırmıyor, yalnızca Sevinç girdabı denetimsizce daralıyor.\nBu anda, tüm utanç ve tereddüt ateşli girdapta hiçliğe çözünüyor, tüm varlıklar fantazma uğruna çılgınca dans ediyor.\nPickman kahkahalar atarak seni de bu vecd dolu dansa katılmaya çağırıyor."
   },
   Stage_97089_Name = {
     Text = "Boğa Çılgın Dansı: I"
@@ -33889,7 +36991,7 @@ local Text_Stage = readonly({
     Text = "Kan Yayılımı·Birinci"
   },
   Stage_97100_Desc = {
-    Text = "Çılgına dönmüş dansçılar hayali putun etrafında döner, inancın kalıntılarını umursayan kimse yoktur, yalnızca Haz girdabı kontrol edilemez biçimde sıkılaşır.\nBu anda, tüm utanç ve tereddüt coşkulu dönüşte hiçliğe erir, tüm varlıklar hayalet için çılgınca dans eder.\nPickman kahkahalarla güler, seni bu esrik dansa katılmaya davet eder."
+    Text = "Çılgına dönmüş dansçılar hayalî putun çevresinde dönüp duruyor, kimse inancın kalıntılarına aldırmıyor, yalnızca Sevinç girdabı denetimsizce daralıyor.\nBu anda, tüm utanç ve tereddüt ateşli girdapta hiçliğe çözünüyor, tüm varlıklar fantazma uğruna çılgınca dans ediyor.\nPickman kahkahalar atarak seni de bu vecd dolu dansa katılmaya çağırıyor."
   },
   Stage_97100_Name = {
     Text = "Boğa Çılgın Dansı: II"

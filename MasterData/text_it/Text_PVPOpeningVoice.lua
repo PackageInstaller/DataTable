@@ -51,7 +51,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Mi lusingate, ma non è necessario. Il mio piccolo negozio pratica il commercio equo. Se troppi clienti venissero solo per guardare senza comprare, anche a me verrebbe il mal di testa."
   },
   PVPOpeningVoice_100016_AwakerVoiceContent = {
-    Text = "Uno schiavo che non teme la Creatura Sconosciuta? Perfetto. Molto divertente da addestrare."
+    Text = "Uno schiavo che non teme l'ignoto? Perfetto. Molto divertente da addestrare."
   },
   PVPOpeningVoice_100017_AwakerVoiceContent = {
     Text = "Un dio che chiede ai Credenti di abbandonare ogni Desiderio? Che fede noiosa."
@@ -423,7 +423,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Bruciata... in ceneri..."
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "Il Nautilus, avanti a tutta forza!"
+    Text = "Illusione, avanti tutta!"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
     Text = "Un errore merita una punizione, due errori sono prova di stoltezza. Detesto i servitori stolti."
@@ -510,7 +510,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Ve l'ho già detto tante volte, preghiere inutili come queste non fanno che disturbare il mio sogno..."
   },
   PVPOpeningVoice_100169_AwakerVoiceContent = {
-    Text = "Ascoltate il culmine di questa melodia!"
+    Text = "Ascoltate il climax!"
   },
   PVPOpeningVoice_100170_AwakerVoiceContent = {
     Text = "Seguimi, ascoltami, e docilmente incamminati verso la tua Fine Ultima predestinata!"
@@ -598,7 +598,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Oh no! Ho un brutto presentimento!"
   },
   PVPOpeningVoice_100199_AwakerVoiceContent = {
-    Text = "La mia esibizione..."
+    Text = "Oh no, la mia esibizione..."
   },
   PVPOpeningVoice_100200_AwakerVoiceContent = {
     Text = "E quindi? Li prendo a botte tutti quanti, hmm?"
@@ -799,7 +799,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Purificherò la corruzione che marcisce nella tua Anima."
   },
   PVPOpeningVoice_120281_AwakerVoiceContent = {
-    Text = "Hmph, insolente."
+    Text = "Hmph. Rozzi insolenti."
   },
   PVPOpeningVoice_120282_AwakerVoiceContent = {
     Text = "Cos'è questo? Intendete presentarmi il pergamena suprema della Nascita Divina di un Dio?"
@@ -1144,6 +1144,72 @@ local Text_PVPOpeningVoice = readonly({
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "Allora, quale di voi sembra uno spuntino facile...?"
   },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "Testo temporaneo riservato al Re Divino Tulu"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_154173_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  PVPOpeningVoice_154174_AwakerVoiceContent = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "Devo aver calpestato un ramo mentre ero in furtività..."
   },
@@ -1172,7 +1238,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Mi ricordo di te. È passato tanto tempo! È ora di fare di nuovo manutenzione alla tua protesi, vero?"
   },
   PVPOpeningVoice_99748_AwakerVoiceContent = {
-    Text = "Leggermente estenuante..."
+    Text = "Mi sto stancando..."
   },
   PVPOpeningVoice_99749_AwakerVoiceContent = {
     Text = "N-n-non vorrai mica punirmi facendomi pulire i becher, vero?"
@@ -1428,7 +1494,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "La mia frusta si è tutta aggrovigliata."
   },
   PVPOpeningVoice_99834_AwakerVoiceContent = {
-    Text = "Che finisca così."
+    Text = "È ora di porre fine a tutto questo."
   },
   PVPOpeningVoice_99835_AwakerVoiceContent = {
     Text = "Oh! Anche se volessi comprarla, non te la venderei!"
@@ -1449,7 +1515,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Un riscontro di battaglia di questa intensità sembra adatto per potenziare il sistema di combattimento di Erica."
   },
   PVPOpeningVoice_99841_AwakerVoiceContent = {
-    Text = "Mai perdonare..."
+    Text = "Non perdonerò mai..."
   },
   PVPOpeningVoice_99842_AwakerVoiceContent = {
     Text = "Haha... io... non ho bisogno di essere troppo perfetta!"
@@ -1467,7 +1533,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Tsk, mi sono distratta..."
   },
   PVPOpeningVoice_99847_AwakerVoiceContent = {
-    Text = "Un'esecuzione perfetta richiede l'arrangiamento più preciso."
+    Text = "La precisione è l'unico Sentiero verso la perfezione."
   },
   PVPOpeningVoice_99848_AwakerVoiceContent = {
     Text = "La tua voce ha un timbro che nessuno strumento può rivale— è assolutamente perfetta."
@@ -1635,7 +1701,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Tutta la volontà di Redenzione è da tempo registrata nelle sacre parole del Padre di Tutto..."
   },
   PVPOpeningVoice_99903_AwakerVoiceContent = {
-    Text = "Stelle... che cadono..."
+    Text = "Le stelle... cadono..."
   },
   PVPOpeningVoice_99904_AwakerVoiceContent = {
     Text = "Illuminerò il cammino con la mia luce!"
@@ -1707,7 +1773,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Siate testimoni di questa verità suprema—"
   },
   PVPOpeningVoice_99927_AwakerVoiceContent = {
-    Text = "Ascoltate questo poema d'amore dell'usignolo alla rosa!"
+    Text = "Ti prego, ascolta la poesia d'amore di questo usignolo per la rosa!"
   },
   PVPOpeningVoice_99928_AwakerVoiceContent = {
     Text = "Ricevuto, Istruttrice Alva!"

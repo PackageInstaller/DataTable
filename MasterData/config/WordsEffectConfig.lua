@@ -1054,6 +1054,21 @@ local WordsEffectConfig = readonly({
     Img = "Battle_Card_Buff_016",
     ImgPath = "Battle_Card"
   },
+  TurnUniqueKeywords = {
+    Text = "TurnUniqueKeywords",
+    Remark = "回合唯一词缀",
+    Color = "orangeword",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card",
+    StateLink = 152115
+  },
+  TurnUniqueKeywordsColour = {
+    Text = "TurnUniqueKeywordsColour",
+    Remark = "回合唯一颜色词缀",
+    Color = "orangeword",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card"
+  },
   JingjinvwangKeywords1 = {
     Text = "JingjinvwangKeywords1",
     Remark = "深眠反击",
@@ -1086,6 +1101,21 @@ local WordsEffectConfig = readonly({
   TempPowerKeywords1 = {
     Text = "TempPowerKeywords1",
     Remark = "临时强化图标",
+    Color = "orangeword",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card"
+  },
+  PowerKeywords = {
+    Text = "PowerKeywords",
+    Remark = "强化词缀",
+    Color = "orangeword",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card",
+    StateLink = 153706
+  },
+  PowerKeywords1 = {
+    Text = "PowerKeywords1",
+    Remark = "强化图标",
     Color = "orangeword",
     Img = "Battle_Card_Buff_016",
     ImgPath = "Battle_Card"
@@ -1152,6 +1182,14 @@ local WordsEffectConfig = readonly({
     Img = "Battle_Card_Buff_016",
     ImgPath = "Battle_Card",
     StateLink = 3003
+  },
+  DepleteIconKeywords2 = {
+    Text = "DepleteIconKeywords2",
+    Remark = "消耗词缀",
+    Color = "orangeword",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card",
+    StateLink = 154072
   },
   DestructionKeywords = {
     Text = "DestructionKeywords",
@@ -1386,6 +1424,14 @@ local WordsEffectConfig = readonly({
     ImgPath = "Battle_Card",
     StateLink = 149163
   },
+  Entanglementwords = {
+    Text = "Entanglementwords",
+    Remark = "缠绕词缀",
+    Color = "blueword",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card",
+    StateLink = 152896
+  },
   HeavyInjuryKeywords = {
     Text = "HeavyInjuryKeywords",
     Remark = "重创词缀",
@@ -1550,6 +1596,14 @@ local WordsEffectConfig = readonly({
     ImgPath = "Battle_Card",
     StateLink = 133391
   },
+  MonsterCutKeywords = {
+    Text = "MonsterCutKeywords",
+    Remark = "怪物裁断词缀",
+    Color = "purpleword",
+    Img = "Battle_Card_Buff_055",
+    ImgPath = "Battle_Card",
+    StateLink = 153708
+  },
   KaiHuajishu = {
     Text = "KaiHuajishu",
     Remark = "沙耶开花计数词缀",
@@ -1596,39 +1650,39 @@ local WordsEffectConfig = readonly({
     ImgPath = "Battle_Card",
     StateLink = 143336
   },
-  KuangNu = {
-    Text = "KuangNu",
+  AnYong = {
+    Text = "AnYong",
     Remark = "暗涌词缀",
     Color = "redword",
-    Img = "Battle_Card_Buff_080",
+    Img = "Battle_Card_Buff_093",
     ImgPath = "Battle_Card",
     StateLink = 149789
   },
-  KuangNu1 = {
-    Text = "KuangNu1",
+  AnYong1 = {
+    Text = "AnYong1",
     Remark = "暗涌颜色词缀",
     Color = "redword",
     ImgPath = "Battle_Card",
     StateLink = 149789
   },
-  KuangNu2 = {
-    Text = "KuangNu2",
+  AnYong2 = {
+    Text = "AnYong2",
     Remark = "暗涌启灵3词缀",
     Color = "redword",
-    Img = "Battle_Card_Buff_080",
+    Img = "Battle_Card_Buff_093",
     ImgPath = "Battle_Card",
     StateLink = 149930
   },
-  ShuZui = {
-    Text = "ShuZui",
+  ZiZui = {
+    Text = "ZiZui",
     Remark = "自罪词缀",
     Color = "blueword",
-    Img = "Battle_Card_Buff_090",
+    Img = "Battle_Card_Buff_094",
     ImgPath = "Battle_Card",
     StateLink = 149791
   },
-  ShuZui1 = {
-    Text = "ShuZui1",
+  ZiZui1 = {
+    Text = "ZiZui1",
     Remark = "自罪颜色词缀",
     Color = "blueword",
     ImgPath = "Battle_Card",
@@ -1908,6 +1962,35 @@ local WordsEffectConfig = readonly({
     ImgPath = "Battle_Card",
     StateLink = 131657
   },
+  MatterKeywords = {
+    Text = "MatterKeywords",
+    Remark = "材料词缀",
+    Color = "orangeword",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card",
+    StateLink = 152897
+  },
+  MatterKeywords1 = {
+    Text = "MatterKeywords1",
+    Remark = "材料词缀三启版",
+    Color = "orangeword",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card",
+    StateLink = 154164
+  },
+  WrathKeywords = {
+    Text = "WrathKeywords",
+    Remark = "焚心怒火词缀",
+    Color = "orangeword",
+    Img = "Battle_Card_Buff_097",
+    ImgPath = "Battle_Card",
+    StateLink = 152898
+  },
+  WrathKeywords1 = {
+    Text = "WrathKeywords1",
+    Remark = "焚心怒火颜色词缀",
+    Color = "orangeword"
+  },
   AdaptKeywords = {
     Text = "AdaptKeywords",
     Remark = "适应词缀展示用",
@@ -1930,6 +2013,22 @@ local WordsEffectConfig = readonly({
     Color = "orangeword",
     Img = "Battle_Card_Buff_016",
     ImgPath = "Battle_Card"
+  },
+  SleepKeywords = {
+    Text = "SleepKeywords",
+    Remark = "精致睡眠词缀",
+    Color = "orangeword",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card",
+    StateLink = 153993
+  },
+  LianyaoKeywords = {
+    Text = "LianyaoKeywords",
+    Remark = "魔药炼制局内",
+    Color = "orangeword",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card",
+    StateLink = 154104
   },
   EnsembleKeywords = {
     Text = "EnsembleKeywords",
@@ -2822,6 +2921,31 @@ local WordsEffectConfig = readonly({
     Text = "DerivativeCardKeywords_161",
     Remark = "衍生卡词缀",
     SkillLink = 149362
+  },
+  DerivativeCardKeywords_162 = {
+    Text = "DerivativeCardKeywords_162",
+    Remark = "衍生卡词缀",
+    SkillLink = 149905
+  },
+  DerivativeCardKeywords_163 = {
+    Text = "DerivativeCardKeywords_163",
+    Remark = "衍生卡词缀",
+    SkillLink = 149902
+  },
+  DerivativeCardKeywords_164 = {
+    Text = "DerivativeCardKeywords_164",
+    Remark = "衍生卡词缀",
+    SkillLink = 152979
+  },
+  DerivativeCardKeywords_165 = {
+    Text = "DerivativeCardKeywords_165",
+    Remark = "衍生卡词缀",
+    SkillLink = 152295
+  },
+  DerivativeCardKeywords_166 = {
+    Text = "DerivativeCardKeywords_166",
+    Remark = "衍生卡词缀",
+    SkillLink = 152499
   },
   Rolling1 = {Text = "Rolling1", SkillLink = 130507},
   Rolling2 = {Text = "Rolling2", SkillLink = 130508},
@@ -4576,10 +4700,15 @@ local WordsEffectConfig = readonly({
   Decay = {
     Text = "Decay",
     Remark = "腐朽",
-    Color = "purpleword",
-    Img = "Battle_Card_Buff_014",
+    Color = "redword",
+    Img = "Battle_Card_Buff_096",
     ImgPath = "Battle_Card",
     StateLink = 119960
+  },
+  RedKeyWord = {
+    Text = "RedKeyWord",
+    Remark = "红色词缀",
+    Color = "redword"
   },
   Undercurrent = {
     Text = "Undercurrent",
@@ -5031,6 +5160,13 @@ local WordsEffectConfig = readonly({
     Remark = "互助契约：深海分殖体",
     StateLink = 118115
   },
+  MutualAid4 = {
+    Text = "MutualAid4",
+    Remark = "互助契约：渊狱侍从",
+    Img = "Battle_Card_Buff_061",
+    ImgPath = "Battle_Card",
+    StateLink = 153205
+  },
   Seal = {
     Text = "Seal",
     Remark = "封印",
@@ -5045,6 +5181,14 @@ local WordsEffectConfig = readonly({
     Color = "purpleword",
     ImgPath = "Battle_Card",
     StateLink = 122596
+  },
+  Exalt_Seal = {
+    Text = "Exalt_Seal",
+    Remark = "狂气爆发封印",
+    Color = "purpleword",
+    Img = "Battle_Card_Buff_073",
+    ImgPath = "Battle_Card",
+    StateLink = 154040
   },
   Monster_Fervor = {
     Text = "Monster_Fervor",
@@ -5210,6 +5354,46 @@ local WordsEffectConfig = readonly({
   Backupbody4 = {
     Text = "Backupbody4",
     SkillLink = 145440
+  },
+  FallNight1 = {Text = "FallNight1", SkillLink = 152247},
+  FallNight2 = {Text = "FallNight2", SkillLink = 152244},
+  FallNight3 = {Text = "FallNight3", SkillLink = 152246},
+  FallNight4 = {Text = "FallNight4", SkillLink = 152245},
+  SpiritualEvolution = {
+    Text = "SpiritualEvolution",
+    SkillLink = 152243
+  },
+  BlackTideReBirth = {
+    Text = "BlackTideReBirth",
+    SkillLink = 152242
+  },
+  Cuimian1 = {Text = "Cuimian1", SkillLink = 151998},
+  Cuimian2 = {Text = "Cuimian2", SkillLink = 151999},
+  Cuimian3 = {Text = "Cuimian3", SkillLink = 151997},
+  Cuimian4 = {Text = "Cuimian4", SkillLink = 152001},
+  Tingzhen1 = {Text = "Tingzhen1", StateLink = 152007},
+  Tingzhen2 = {Text = "Tingzhen2", StateLink = 152010},
+  Tingzhen3 = {Text = "Tingzhen3", StateLink = 152003},
+  Tingzhen4 = {Text = "Tingzhen4", StateLink = 152006},
+  Tingzhenjilu1 = {
+    Text = "Tingzhenjilu1",
+    StateLink = 152002
+  },
+  Tingzhenjilu2 = {
+    Text = "Tingzhenjilu2",
+    StateLink = 152004
+  },
+  Tingzhenjilu3 = {
+    Text = "Tingzhenjilu3",
+    StateLink = 152009
+  },
+  Tingzhenjilu4 = {
+    Text = "Tingzhenjilu4",
+    StateLink = 152008
+  },
+  Chongzubiaoben = {
+    Text = "Chongzubiaoben",
+    SkillLink = 152000
   },
   Pangtuosihuodong_Attack = {
     Text = "Pangtuosihuodong_Attack",
@@ -5383,6 +5567,21 @@ local WordsEffectConfig = readonly({
     Remark = "卡拉布活动巧克力效果",
     StateLink = 147797
   },
+  Genesis_Ogier_Tips_1 = {
+    Text = "Genesis_Ogier_Tips_1",
+    Remark = "负誓·奥吉尔活动疾驰效果",
+    StateLink = 152251
+  },
+  Genesis_Ogier_Tips_2 = {
+    Text = "Genesis_Ogier_Tips_2",
+    Remark = "负誓·奥吉尔活动冲锋效果",
+    StateLink = 152252
+  },
+  Genesis_Ogier_Tips_3 = {
+    Text = "Genesis_Ogier_Tips_3",
+    Remark = "负誓·奥吉尔活动长驱至荣光效果",
+    StateLink = 152067
+  },
   MonsterSinMarkKeywords = {
     Text = "MonsterSinMarkKeywords",
     Remark = "罪印词缀",
@@ -5437,6 +5636,112 @@ local WordsEffectConfig = readonly({
     Img = "Battle_Card_Buff_016",
     ImgPath = "Battle_Card",
     StateLink = 149931
+  },
+  Monster_NewUnit6_EndBoss_Fever = {
+    Text = "Monster_NewUnit6_EndBoss_Fever",
+    Remark = "第六章最终boss狂热状态",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card",
+    StateLink = 150121
+  },
+  Monster_NewUnit6_EndBoss_Debuff = {
+    Text = "Monster_NewUnit6_EndBoss_Debuff",
+    Remark = "万物窒息",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card",
+    StateLink = 150543
+  },
+  HomeIconKeywords = {
+    Text = "HomeIconKeywords",
+    Remark = "主页词缀",
+    Img = "Icon_Announcement_01",
+    ImgPath = "AnnouncementIcon"
+  },
+  CommunityIconKeywords = {
+    Text = "CommunityIconKeywords",
+    Remark = "来源社区词缀",
+    Img = "Icon_Announcement_02",
+    ImgPath = "AnnouncementIcon"
+  },
+  AnnouncementIconKeywords = {
+    Text = "AnnouncementIconKeywords",
+    Remark = "公告喇叭词缀",
+    Img = "Icon_Announcement_03",
+    ImgPath = "AnnouncementIcon"
+  },
+  FixIconKeywords = {
+    Text = "FixIconKeywords",
+    Remark = "公告修复词缀",
+    Img = "Icon_Announcement_04",
+    ImgPath = "AnnouncementIcon"
+  },
+  FeverTips = {
+    Text = "FeverTips",
+    Remark = "怪物狂热提示",
+    Color = "Red,Light"
+  },
+  test_gcrbf_fm_flg_tips = {
+    Text = "test_gcrbf_fm_flg_tips",
+    Remark = "测试说明富文本配合按公式获取计算结果",
+    Color = "orangeword",
+    StateLink = 151506
+  },
+  test_gcrbf_caster_flg_tips = {
+    Text = "test_gcrbf_caster_flg_tips",
+    Remark = "测试说明富文本配合按公式获取计算结果",
+    Color = "orangeword",
+    StateLink = 151505
+  },
+  test_gcrbf_target_flg_tips = {
+    Text = "test_gcrbf_target_flg_tips",
+    Remark = "测试说明富文本配合按公式获取计算结果",
+    Color = "orangeword",
+    StateLink = 151504
+  },
+  test_se_flg_tips = {
+    Text = "test_se_flg_tips",
+    Remark = "测试说明富文本配合设置当前算力",
+    Color = "orangeword",
+    StateLink = 152118
+  },
+  Unit7Resonance_Tips1 = {
+    Text = "Unit7Resonance_Tips1",
+    Remark = "星辰章七共鸣葬骸城光环",
+    Color = "redword",
+    StateLink = 151552
+  },
+  Unit7Resonance_Tips2 = {
+    Text = "Unit7Resonance_Tips2",
+    Remark = "星辰章七共鸣利莫里亚光环",
+    Color = "blueword",
+    StateLink = 151551
+  },
+  Unit7Resonance_Tips3 = {
+    Text = "Unit7Resonance_Tips3",
+    Remark = "星辰章七共鸣命运剧院光环",
+    Color = "purpleword",
+    StateLink = 151550
+  },
+  Unit7Resonance_Tips4 = {
+    Text = "Unit7Resonance_Tips4",
+    Remark = "星辰章七共鸣神王光环",
+    Color = "yellowword",
+    StateLink = 151926
+  },
+  InscriptionKeywords = {
+    Text = "InscriptionKeywords",
+    Remark = "大神图铭文词缀",
+    Color = "blueword",
+    Img = "Battle_Card_Buff_090",
+    ImgPath = "Battle_Card",
+    StateLink = 153930
+  },
+  Unit7Monster_House = {
+    Text = "Unit7Monster_House",
+    Remark = "星辰章七器皿融蚀怪收容",
+    Img = "Battle_Card_Buff_016",
+    ImgPath = "Battle_Card",
+    StateLink = 152858
   }
 })
 return WordsEffectConfig

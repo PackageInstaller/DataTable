@@ -34,8 +34,7 @@ function MobileFileDataManager:OnSaveCommInfo()
 end
 
 function MobileFileDataManager:GetCommFileValue(key, default)
-  do return self.GetFileValue, self, self.commFileInfo, key end
-  return self.GetFileValue, self, self.commFileInfo, key, default
+  return self:GetFileValue(self.commFileInfo, key, default)
 end
 
 function MobileFileDataManager:SetCommFileValue(key, value, isSaveImmediately)
@@ -93,11 +92,9 @@ end
 
 function MobileFileDataManager:GetPlayerFileValue(key, default)
   if not self.fileInfo or not self.fileInfo.data then
-    do return self.GetCommFileValue, self, key end
-    return self.GetCommFileValue, self, key, default, nil
+    return self:GetCommFileValue(key, default)
   end
-  do return self.GetFileValue, self, self.fileInfo, key end
-  return self.GetFileValue, self, self.fileInfo, key, default
+  return self:GetFileValue(self.fileInfo, key, default)
 end
 
 function MobileFileDataManager:SetPlayerFileValue(key, value, isSaveImmediately)
@@ -117,8 +114,7 @@ function MobileFileDataManager:GetFileValue(fileData, key, default)
     return default
   end
   if type(d) == "table" then
-    do return self.TranslateToLuaTable, self end
-    return self.TranslateToLuaTable, self, d
+    return self:TranslateToLuaTable(d)
   end
   return d
 end

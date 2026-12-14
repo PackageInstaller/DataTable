@@ -95,8 +95,7 @@ function PvPBattleMainPanel:RegisterMgrEvent()
       AudioManager.Instance:PostSoundEvent("Set_State_E_Death_Duel")
     end
   end, function()
-    do return bg.battleRender.boutMgr.GetBoutNum end
-    return bg.battleRender.boutMgr.GetBoutNum, bg.battleRender.boutMgr
+    return bg.battleRender.boutMgr:GetBoutNum()
   end)
   local recoverLeftTime = bg.battleDataCenter.recoverBoutLeftTime
   if recoverLeftTime and recoverLeftTime <= bg.DT.GetConstant("PVPTurnCountdown", 0) and recoverLeftTime > 1 then
@@ -212,20 +211,16 @@ end
 function PvPBattleMainPanel:InitPlayerInfo()
   local playerRoleModel = bg.battleDataCenter:GetPlayerRoleDataModel(self:GetMyCamp())
   self.binder:BindToImage(self.ui.Image_Avatar_1, function()
-    do return ItemDataUtils.GetAvatarIcon end
-    return ItemDataUtils.GetAvatarIcon, playerRoleModel.icon
+    return ItemDataUtils.GetAvatarIcon(playerRoleModel.icon)
   end)
   self.binder:BindToText(self.ui.Text_Cost01, function()
-    do return playerRoleModel.GetProperty, playerRoleModel end
-    return playerRoleModel.GetProperty, playerRoleModel, bc.RoleProperty.energy
+    return playerRoleModel:GetProperty(bc.RoleProperty.energy)
   end)
   self.binder:BindToText(self.ui.Text_Cost02, function()
-    do return playerRoleModel.GetProperty, playerRoleModel end
-    return playerRoleModel.GetProperty, playerRoleModel, bc.RoleProperty.max_energy
+    return playerRoleModel:GetProperty(bc.RoleProperty.max_energy)
   end)
   self.binder:BindToText(self.ui.Text_Name_1, function()
-    do return LT.Text end
-    return LT.Text, playerRoleModel.playerName
+    return LT.Text(playerRoleModel.playerName)
   end)
   self.binder:BindButtonClick(self.ui.Btn_Click_Myself, System.fn(self, self.OnClickMySelf))
   self.binder:BindButtonClick(self.ui.Btn_Click_Enemy, function()
@@ -267,20 +262,16 @@ end
 function PvPBattleMainPanel:InitEnemyInfo()
   local playerRoleModel = bg.battleDataCenter:GetPlayerRoleDataModel(self:GetEnemyCamp())
   self.binder:BindToImage(self.ui.Image_Avatar_2, function()
-    do return ItemDataUtils.GetAvatarIcon end
-    return ItemDataUtils.GetAvatarIcon, playerRoleModel.icon
+    return ItemDataUtils.GetAvatarIcon(playerRoleModel.icon)
   end)
   self.binder:BindToText(self.ui.Text_Cost03, function()
-    do return playerRoleModel.GetProperty, playerRoleModel end
-    return playerRoleModel.GetProperty, playerRoleModel, bc.RoleProperty.energy
+    return playerRoleModel:GetProperty(bc.RoleProperty.energy)
   end)
   self.binder:BindToText(self.ui.Text_Cost04, function()
-    do return playerRoleModel.GetProperty, playerRoleModel end
-    return playerRoleModel.GetProperty, playerRoleModel, bc.RoleProperty.max_energy
+    return playerRoleModel:GetProperty(bc.RoleProperty.max_energy)
   end)
   self.binder:BindToText(self.ui.Text_Name_2, function()
-    do return LT.Text end
-    return LT.Text, playerRoleModel.playerName
+    return LT.Text(playerRoleModel.playerName)
   end)
 end
 
@@ -532,8 +523,7 @@ function PvPBattleMainPanel:BindTentacleItem()
           container:SetActive(true)
         end
       end, function()
-        do return roleDataModel.GetTentacleMaxCount end
-        return roleDataModel.GetTentacleMaxCount, roleDataModel
+        return roleDataModel:GetTentacleMaxCount()
       end)
     end
   end

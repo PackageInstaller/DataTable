@@ -155,7 +155,7 @@ Keberadaan yang tak pernah padam di antara bintang-bintang sekali lagi membuka m
     Text = "Dia mengambang di luar ingatan dan masa lalu, dia melintasi lumpur antara mati dan hidup, diam-diam bertemu kembali denganmu."
   },
   CollectionHall_117958_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 7-19 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   CollectionHall_117958_Title = {
     Text = "Bertemu kembali di dalam peti mati"
@@ -219,7 +219,7 @@ Dia akan mengingatkanmu, Dia akan mengawasi, si gila, pelukis jenius, dan bulan 
     Text = "Nyanyikan, berdansilah, ketika madu dan susu berpadu di samping nyala api.\nAkhir semakin dekat, dengan kaki merangkak, sambil berpelukan, mencium leher—melahirkan! Melahirkan! Di bawah naungan Pohon Ibu, pasti ada keturunan yang akan memenuhi kasih sayang!"
   },
   CollectionHall_117964_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 7-19 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   CollectionHall_117964_Title = {
     Text = "Bereproduksi, bereproduksi!"
@@ -228,7 +228,7 @@ Dia akan mengingatkanmu, Dia akan mengawasi, si gila, pelukis jenius, dan bulan 
     Text = "Kalahkan kami, bunuh kami. Lalu, selamatkan kami."
   },
   CollectionHall_117965_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan·Keras 8-10 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 8 \"Symphony terakhir\" pada tingkat Keras"
   },
   CollectionHall_117965_Title = {
     Text = "Nasib segera tiba"
@@ -248,7 +248,7 @@ Tubuh Ratu terkorosi, rakyat Aiyan mengungsi di antara pasir kuning.
 Waktu disaksikan melalui celah, oleh orang yang sudah tiada, menyaksikan takdir yang tidak bisa diubah selama ratusan tahun.]]
   },
   CollectionHall_117967_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan·Keras 7-12 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\" pada tingkat Keras"
   },
   CollectionHall_117967_Title = {
     Text = "Kesaksian seratus tahu"
@@ -259,7 +259,7 @@ Ada sesuatu yang tak terkatakan, tak bisa dilawan, eksistensi yang bodoh dan but
 Ia sudah muncul, sudah setengah terbangun, memperlihatkan tekanan yang mengerikan dan besar.]]
   },
   CollectionHall_117969_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan·Keras 8-10 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 8 \"Symphony terakhir\" pada tingkat Keras"
   },
   CollectionHall_117969_Title = {
     Text = "Melawan kekuasaan dewa"
@@ -270,7 +270,7 @@ Diam, maju. Lagu pembuka sudah dimainkan.
 Aku akan menuntunmu menuju, yang ditakdirkan, yang tak terbatas, dan yang paling indah dari akhir.]]
   },
   CollectionHall_117970_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 8-14 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 8 \"Symphony terakhir\""
   },
   CollectionHall_117970_Title = {
     Text = "Peraturan Besar"
@@ -310,7 +310,7 @@ Ratu di masa lalu, ratu yang terlupakan, dia masih menunggu dalam kesunyian yang
 Menunggu darah dan keturunannya, dibawa ke dunia baru setelah pembantaian.]]
   },
   CollectionHall_117974_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 7-19 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   CollectionHall_117974_Title = {
     Text = "Benih penyimpangan yang melimpah"
@@ -371,7 +371,7 @@ Itu adalah sebuah mimpi, di mana awal mimpi terjatuh dengan matahari yang bersin
     Text = "Madu sudah disiapkan, tamu terhormat sudah hadir, silahkan membawa benih baru untuk Lemuwashi, mari nikmati gairah yang dipenuhi dengan keinginan!"
   },
   CollectionHall_117980_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 7-19 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   CollectionHall_117980_Title = {
     Text = "Saat-saat penuh gairah"
@@ -382,7 +382,7 @@ Waktu, kehidupan, kekosongan, takdir.
 Semua mimpi samar, kenyataan yang hampa, mengalir bersama secara setara, hilang tanpa jejak, terus maju, menuju lautan.]]
   },
   CollectionHall_117981_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan·Keras 7-12 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\" pada tingkat Keras"
   },
   CollectionHall_117981_Title = {
     Text = "Kembali ke Laut"
@@ -393,7 +393,7 @@ Dia menginjakkan jejak hitam di pasir, dia menarikmu, menangkapmu, mengirimkan s
 Bulan malam ini menutupi sebuah rahasia indah yang samar, dia menjawab keraguannya dalam tarian, sekaligus meninggalkan lebih banyak teka-teki untukmu.]]
   },
   CollectionHall_117982_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 7-19 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   CollectionHall_117982_Title = {
     Text = "Tarian Pasir Perak"
@@ -411,7 +411,7 @@ Bulan malam ini menutupi sebuah rahasia indah yang samar, dia menjawab keraguann
     Text = "Tanda buruk dan suara musik bersatu datang, dia juga musuh sekaligus teman, dia samar."
   },
   CollectionHall_117984_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 8-14 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 8 \"Symphony terakhir\""
   },
   CollectionHall_117984_Title = {
     Text = "Pembukaan takdir"
@@ -422,7 +422,7 @@ Tangkap setiap nada, jatuh pada ritme yang benar.
 Berhati-hatilah, perhatikan, di hadapan konduktor yang pilih-pilih, kesalahan kecil bisa membuatmu terjebak dalam keadaan tanpa jalan keluar.]]
   },
   CollectionHall_117985_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 8-14 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 8 \"Symphony terakhir\""
   },
   CollectionHall_117985_Title = {
     Text = "Menghentak sesuai irama"
@@ -455,7 +455,7 @@ Kamu tidak pandai musik, juga tidak suka memecahkan teka-teki.
 Tetapi dia tenang dan anggun menjalin kamu ke dalam simfoni, dengan misterius dan tidak sopan melemparkan teka-tekinya.]]
   },
   CollectionHall_117988_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 8-14 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 8 \"Symphony terakhir\""
   },
   CollectionHall_117988_Title = {
     Text = "Teka-teki konduktor"
@@ -530,7 +530,7 @@ Mainkan sekali lagi, bulu serigala dan keberuntungan, akan membawa minggu depan 
     Text = "Orang-orang Aran telah menjelajahi gurun, mereka lahir di sini, mereka tumbuh di sini, mereka ditakdirkan untuk berkembang di sini, dan ditakdirkan untuk punah di sini."
   },
   CollectionHall_117995_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 7-19 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   CollectionHall_117995_Title = {
     Text = "Akhir yang melimpah"
@@ -539,7 +539,7 @@ Mainkan sekali lagi, bulu serigala dan keberuntungan, akan membawa minggu depan 
     Text = "Anak yang baik, sayangku, Sungai suci akan menenangkan tangisanmu yang terputus, Sungai suci akan memeluk jiwamu yang mengalir."
   },
   CollectionHall_117996_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 7-19 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   CollectionHall_117996_Title = {
     Text = "Masih di Sungai Suci"
@@ -586,7 +586,7 @@ Mereka memeluk darah, saudara, kekasih, sahabat, mereka mengorbankan diri dan la
 Tulang mereka kembali kepada Pohon Ibu, daging mereka mengalir ke Sungai Suci.]]
   },
   CollectionHall_118001_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan·Keras 7-12 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\" pada tingkat Keras"
   },
   CollectionHall_118001_Title = {Text = "Ibu"},
   CollectionHall_118002_Desc = {
@@ -595,7 +595,7 @@ Matahari yang menyala hampir mati, angin menggulung kerikil untuk memadamkannya.
 Matahari yang tenggelam jatuh, jatuh menuju perbatasan langit dan pasir.]]
   },
   CollectionHall_118002_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 7-19 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   CollectionHall_118002_Title = {
     Text = "Jatuh ke pasir kuning"
@@ -615,7 +615,7 @@ Mengapa dunia puisi juga penuh dengan penderitaan?]]
     Text = "Jalur Sumber, dibangun dengan kehidupan, menggeram padanya, menjaga dari kuasa hebat yang tidak bisa dibantah. Kembalikan darah ke Arlan, kembalikan kelimpahan kepada Arlan!"
   },
   CollectionHall_118004_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 7-19 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   CollectionHall_118004_Title = {
     Text = "Dinding badai"
@@ -660,7 +660,7 @@ Inti dari judi adalah berjudi, judi adalah untuk berjudi.]]
     Text = "Semakin dekat, dewa yang mati itu, napas terakhirnya, masa lalu yang legendaris namun tak dikenal banyak orang, terhenti dan terungkap dengan santai perpisahan."
   },
   CollectionHall_118009_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan·Keras 7-12 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\" pada tingkat Keras"
   },
   CollectionHall_118009_Title = {
     Text = "Lonceng kematian bagi para pelopor."
@@ -671,7 +671,7 @@ Apa yang turun dari mulutnya adalah wahyu atau titah raja, anugerah Ilahi atau h
 Jiwa pohon beresonansi dengan boneka, menjanjikan kesunyian abadi yang mengerikan baginya.]]
   },
   CollectionHall_118010_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan·Keras 7-12 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\" pada tingkat Keras"
   },
   CollectionHall_118010_Title = {Text = "Nabi Diam"},
   CollectionHall_118011_Desc = {
@@ -681,7 +681,7 @@ Tetapi saya akan melepaskan kepentingan pribadi, saya rela menjadi semut perak, 
 Menunggu Dia memelukku, menunggu Dia menyangkal desahan itu.]]
   },
   CollectionHall_118011_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan·Keras 7-12 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\" pada tingkat Keras"
   },
   CollectionHall_118011_Title = {
     Text = "Untuk yang sudah tiada"
@@ -704,7 +704,7 @@ Dia mendekati orang yang ditakdirkan, bernapas saling terjalin, bayangan terikat
 Menunduk, mengangkat leher.]]
   },
   CollectionHall_118013_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 7-19 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   CollectionHall_118013_Title = {
     Text = "Dia bersedia memberikan lehernya"
@@ -715,14 +715,14 @@ Tolong tutup mata, biarkan ciuman jatuh di antara jari-jari.
 Karena dia sangat terpikat padamu, karena perjalanan panjang mungkin membuatmu lelah, tetapi tidak akan membuatmu ragu.]]
   },
   CollectionHall_118014_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 7-19 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   CollectionHall_118014_Title = {Text = "Mata"},
   CollectionHall_118015_Desc = {
     Text = "Orang selalu mudah terjebak dalam kebingungan dan keheningan di senja hari, karena matahari yang tersisa sangat sedikit, karena waktu yang baik belum habis sepenuhnya."
   },
   CollectionHall_118015_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 8-14 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 8 \"Symphony terakhir\""
   },
   CollectionHall_118015_Title = {Text = "Senja"},
   CollectionHall_118558_LockTip = {
@@ -736,6 +736,15 @@ Karena dia sangat terpikat padamu, karena perjalanan panjang mungkin membuatmu l
   },
   CollectionHall_118559_Title = {
     Text = "Komunikasi Maya-Nyata"
+  },
+  CollectionHall_118561_Desc = {
+    Text = "Bahkan setelah seribu tahun, tak seorang pun akan mengerti mengapa dalam kisah tentang hutan tengah malam di bawah Bulan Darah, yang dihuni para penyihir dan Penujum, masih perlu diadakan pemilihan sheriff."
+  },
+  CollectionHall_118561_LockTip = {
+    Text = "Dapat dibuka dalam event \"Kemudian, Tiada Yang Tersisa\""
+  },
+  CollectionHall_118561_Title = {
+    Text = "<OrangeQuality:Lencana Sheriff>"
   },
   CollectionHall_118563_LockTip = {
     Text = "Dapat dibuka di Operasi Investigasi 4-10"
@@ -867,6 +876,15 @@ Hati-hati, mereka akan segera datang.]]
   },
   CollectionHall_118586_Title = {
     Text = "<OrangeQuality:Gambar Dimensi>"
+  },
+  CollectionHall_118589_Desc = {
+    Text = "Lambang milik ksatria, dianugerahkan langsung oleh sang raja, berlapiskan emas.\nSedangkan dia, sebagai seorang ksatria magang, hanya bisa memiliki sepasang barang perak—adapun kemungkinan untuk dilapisi emas, sudah terputus sama sekali sejak lama."
+  },
+  CollectionHall_118589_LockTip = {
+    Text = "Dapat dibuka dalam event \"Jika Kejayaan Tiada Lagi\""
+  },
+  CollectionHall_118589_Title = {
+    Text = "<OrangeQuality:Taji Seremonial>"
   },
   CollectionHall_118592_LockTip = {
     Text = "Dapat dibuka di Operasi Investigasi 7-11"
@@ -1215,7 +1233,7 @@ Mereka mengelilingimu, mereka mengagumimu, mereka menemanimu.
 Mereka berlayar menuju Dewa pencipta.]]
   },
   CollectionHall_121384_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-11 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab Akhir 9-11 untuk membuka"
   },
   CollectionHall_121384_Title = {
     Text = "Mengayuh ke arah Dewa Pencipta"
@@ -1238,7 +1256,7 @@ Tapi Ia telah mengalami terlalu banyak, dan mendefinisikan terlalu banyak.
 Ia telah bertekad untuk mengamati asalnya dengan akal sehat maksimum yang dapat dipertahankan manusia, yaitu dewa yang Maha Tinggi.]]
   },
   CollectionHall_121386_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-11 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab Akhir 9-11 untuk membuka"
   },
   CollectionHall_121386_Title = {
     Text = "Pertempuran Takdir Awal"
@@ -1249,7 +1267,7 @@ Mendapatkan, kehilangan, memutus, pengorbanan.
 Pahlawan membayar biaya yang sepenuhnya, kekuasaan melindungi harta adalah imbalannya.]]
   },
   CollectionHall_121387_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-13 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\""
   },
   CollectionHall_121387_Title = {Text = "Mata buta"},
   CollectionHall_121388_Desc = {
@@ -1280,7 +1298,7 @@ Menganggap remeh kemampuan serangan dari bantu bisa membawa kerugian besar! Igna
     Text = "Sebuah legenda lengkap tak boleh kurang dari mengubah musuh menjadi teman."
   },
   CollectionHall_121390_LockTip = {
-    Text = "Selesaikan penyelidikan operasi·Keras 9-10 untuk membuka kunci"
+    Text = "Selesaikan 10 level pertama Operasi Bab Akhir pada tingkat kesulitan Keras"
   },
   CollectionHall_121390_Title = {
     Text = "Musuh, teman"
@@ -1289,13 +1307,13 @@ Menganggap remeh kemampuan serangan dari bantu bisa membawa kerugian besar! Igna
     Text = "Mulai sekarang, dengan gelar Penjaga, engkau akan bersama ribuan guru dan siswa di Mythag."
   },
   CollectionHall_121391_LockTip = {
-    Text = "Selesaikan penyelidikan operasi·Keras 9-11 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\" pada tingkat Keras"
   },
   CollectionHall_121392_Desc = {
     Text = "Kita mungkin adalah momen singkat di zaman yang abadi, kerikil di arus deras.\nNamun Abadi adalah kekal kita yang berharga, karena tidak peduli seberapa gila dan kacau dunia ini—\nMartabat manusia akan dibangun di atas cahaya rasionalitas."
   },
   CollectionHall_121392_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-11 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab Akhir 9-11 untuk membuka"
   },
   CollectionHall_121392_Title = {
     Text = "Nyanyian Abadi"
@@ -1351,7 +1369,7 @@ Meskipun suatu hari kalian terjebak di alam semesta yang berbeda, hal ini tidak 
     Text = "Panggil namaku, sebelum fajar yang terlupakan."
   },
   CollectionHall_121397_LockTip = {
-    Text = "Selesaikan penyelidikan operasi·Keras 9-11 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\" pada tingkat Keras"
   },
   CollectionHall_121397_Title = {
     Text = "Dari pelupaan@2"
@@ -1385,7 +1403,7 @@ Menjauh dari sang tuan, menghadapi sang tuan, melawan sang tuan.
 Cerita mu tak seorang pun tahu, memori mu abadi.]]
   },
   CollectionHall_121400_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-13 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\""
   },
   CollectionHall_121400_Title = {
     Text = "Penguasa kebodohan penciptaan"
@@ -1396,7 +1414,7 @@ Semua ini tak lagi memiliki arti, sehingga kau dapat berdiri di sini.
 Semua masa lalu yang pernah ada, adalah arti yang kau definisikan sepenuhnya, jadi kau berdiri di sini.]]
   },
   CollectionHall_121401_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-13 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\""
   },
   CollectionHall_121401_Title = {
     Text = "Eksistensialisme"
@@ -1408,7 +1426,7 @@ Semua akan terpisah, semua akan berakhir, semua akan dimulai.
 Bayangan di depan pintu mulai menunggu lama, menunggu Kunci perak untuk menunjuk jalan pulangmu.]]
   },
   CollectionHall_121402_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-13 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\""
   },
   CollectionHall_121402_Title = {
     Text = "Jalan menuju mereka"
@@ -1419,7 +1437,7 @@ Garis kemungkinan mereka, terpisah, tersusun, hancur.
 Sampai akhirnya tiba sang Juru Selamat tunggal, sampai akhirnya melangkah ke akhir yang satu.]]
   },
   CollectionHall_121403_LockTip = {
-    Text = "Selesaikan penyelidikan operasi·Keras 9-10 untuk membuka kunci"
+    Text = "Selesaikan 11 level pertama Operasi Bab Akhir pada tingkat kesulitan Keras"
   },
   CollectionHall_121403_Title = {
     Text = "Akhir yang Satu-satunya"
@@ -1449,7 +1467,7 @@ Dan kamu adalah bukti dari semua keberadaan ini.]]
     Text = "Tuhan melihatmu, kau telah menusuk mata Tuhan."
   },
   CollectionHall_121406_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-13 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\""
   },
   CollectionHall_121406_Title = {
     Text = "Konsentrasi akhir"
@@ -1460,7 +1478,7 @@ Prajurit, pembalas dendam, budak, tuan, pedagang.
 Posisi yang sama? Posisi yang berbeda? Posisi yang sama.]]
   },
   CollectionHall_121407_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-11 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab Akhir 9-11 untuk membuka"
   },
   CollectionHall_121407_Title = {
     Text = "Kepahlawanan multipel"
@@ -1472,7 +1490,7 @@ Untuk menghindari pelajaran, untuk tugas, untuk makanan penutup, untuk teman, un
 Kau hanyalah orang biasa, yang mati setiap harinya.]]
   },
   CollectionHall_121408_LockTip = {
-    Text = "Selesaikan penyelidikan operasi·Keras 9-11 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\" pada tingkat Keras"
   },
   CollectionHall_121408_Title = {
     Text = "Untuk orang-orang yang menghadapi kematian setiap hari"
@@ -1484,7 +1502,7 @@ Namun dia berlari menuju kematian, dengan senang hati mengurai kebenaran.
 Seorang jenius yang gila, dia lebih memilih mendatangkan kehancuran, dia memberi berkat kepada makhluk agar tidak terjerumus dalam racun bernama harapan.]]
   },
   CollectionHall_121409_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-13 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\""
   },
   CollectionHall_121409_Title = {
     Text = "Dekonstruksi perilaku komunitas"
@@ -1506,7 +1524,7 @@ Mengucapkan selamat tinggal dengan harapan bertemu kembali.
 Karena ini adalah pemisahan dari seseorang yang sangat berharga, karena ini adalah kematian yang tidak ditentukan dari seseorang yang sangat berharga.]]
   },
   CollectionHall_121411_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-11 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab Akhir 9-11 untuk membuka"
   },
   CollectionHall_121411_Title = {
     Text = "Kematian seorang yang sangat berharga"
@@ -1517,7 +1535,7 @@ Istirahat sebentar, tarik napas.
 Bahkan jika topik yang dihadapi adalah kiamat, tidak semua orang memiliki kesempatan untuk berhadapan sekaligus dengan tiga mentor yang begitu berat.]]
   },
   CollectionHall_121412_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-13 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\""
   },
   CollectionHall_121412_Title = {
     Text = "Pertunjukan tengah layar"
@@ -1542,7 +1560,7 @@ Tidak ada yang tahu.
 Tetapi di hadapan Sang Pencipta, kegilaan sedang menyuburkan kelahiran baru mereka dengan dunia.]]
   },
   CollectionHall_121414_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-11 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab Akhir 9-11 untuk membuka"
   },
   CollectionHall_121414_Title = {
     Text = "Fugue Kegilaa"
@@ -1554,7 +1572,7 @@ Ia tidak memiliki tujuan, tidak ada urusan balas dendam, tidak membedakan baik d
 Ia hanya ingin saat bangun, mengubah semua yang diimpikan menjadi serbuk.]]
   },
   CollectionHall_121415_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-13 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\""
   },
   CollectionHall_121415_Title = {Text = "Bubuk"},
   CollectionHall_121416_Desc = {
@@ -1563,7 +1581,7 @@ Sebagai potongan unik yang itu, menjadi dewa sangatlah sederhana.
 Jadi, apa harganya?]]
   },
   CollectionHall_121416_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-13 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\""
   },
   CollectionHall_121416_Title = {
     Text = "Menjadi Dewa"
@@ -1575,7 +1593,7 @@ Tentang materi, tentang roh, tentang hidup, cinta, asap perang, dan perselisihan
 Tetapi itu hanyalah kebisingan yang tidak berarti dalam mimpi sang pencipta, dan fiksi yang kurang dipahami.]]
   },
   CollectionHall_121417_LockTip = {
-    Text = "Selesaikan penyelidikan operasi 9-13 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\""
   },
   CollectionHall_121417_Title = {
     Text = "Kumpulan fiksi"
@@ -1584,7 +1602,7 @@ Tetapi itu hanyalah kebisingan yang tidak berarti dalam mimpi sang pencipta, dan
     Text = "Penjaga paling pengecut dalam sejarah Mythag, mati dalam kebahagiaan yang besar."
   },
   CollectionHall_121418_LockTip = {
-    Text = "Selesaikan penyelidikan operasi·Keras 9-11 untuk membuka kunci"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\" pada tingkat Keras"
   },
   CollectionHall_121418_Title = {
     Text = "Pahlawan yang bertekad untuk melarikan diri"
@@ -1614,14 +1632,14 @@ Tetapi itu hanyalah kebisingan yang tidak berarti dalam mimpi sang pencipta, dan
     Text = "Kamu memiliki kemungkinan untuk bertemu dengan banyak keberadaan, meskipun itu adalah seorang bayi yang seharusnya tidak ada, atau lahir dari dewa yang salah."
   },
   CollectionHall_124124_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124124_Title = {Text = "Hal Kedua"},
   CollectionHall_124125_Desc = {
     Text = "Oh... Ternyata ada akhir yang lebih buruk."
   },
   CollectionHall_124125_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124125_Title = {
     Text = "Dia dan Dia serta Kematian-Nya"
@@ -1632,7 +1650,7 @@ Bagaimana kamu akan menggambarkan seorang rekan yang pergi saat terlalu bersinar
  Jangan menggambarkan sinarnya, gambarkan lengannya, gambarkan aroma cedar yang kamu cium dari dirinya.]]
   },
   CollectionHall_124126_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124126_Title = {Text = "Kayu cedar"},
   CollectionHall_124127_Desc = {
@@ -1641,7 +1659,7 @@ Di ujung perjalanan, kamu tahu ada seseorang yang menunggumu.
  Tetapi kamu belum bisa melarikan diri, kamu jatuh lagi dari ketinggian.]]
   },
   CollectionHall_124127_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan·Keras Bintang Bab 4-10 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\" pada tingkat kesulitan Keras"
   },
   CollectionHall_124127_Title = {Text = "Jatuh"},
   CollectionHall_124128_Desc = {
@@ -1650,7 +1668,7 @@ Anak-anak tidak milik Ibu, Dia telah memutuskan, semua orang harus tinggal di si
  Tinggal di taman manis yang abadi miliknya.]]
   },
   CollectionHall_124128_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan·Keras Bintang Bab 4-10 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\" pada tingkat kesulitan Keras"
   },
   CollectionHall_124128_Title = {
     Text = "Taman Manis"
@@ -1661,7 +1679,7 @@ Kamu tidak sempat menyelamatkannya, dan dia tidak berhasil melarikan diri.
  Dia dimangsa, dia terisolasi tanpa bantuan, dia terikat dengan tali pusar palsu.]]
   },
   CollectionHall_124129_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124129_Title = {
     Text = "Tali Pusar Palsu"
@@ -1670,7 +1688,7 @@ Kamu tidak sempat menyelamatkannya, dan dia tidak berhasil melarikan diri.
     Text = "3.14159@2, 3.141592@3, 3.14159265@4……\nLingkaran yang tak pernah berakhir di salju, pi yang kejam, yang tidak akan pernah berakhir."
   },
   CollectionHall_124130_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan·Keras Bintang Bab 4-10 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\" pada tingkat kesulitan Keras"
   },
   CollectionHall_124130_Title = {
     Text = "\"3.14159@4\""
@@ -1681,7 +1699,7 @@ Kamu datang terlambat lagi, jangan berlama-lama, lebih cepat, lebih cepat sediki
  Cepat menuju akhir berikutnya.]]
   },
   CollectionHall_124131_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124131_Title = {
     Text = "Sebuah akhir"
@@ -1690,7 +1708,7 @@ Kamu datang terlambat lagi, jangan berlama-lama, lebih cepat, lebih cepat sediki
     Text = "Peluk aku, sayangku, Ayahku, nasibku."
   },
   CollectionHall_124132_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan·Keras Bintang Bab 4-10 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\" pada tingkat kesulitan Keras"
   },
   CollectionHall_124132_Title = {
     Text = "Di rahim gelap putrinya"
@@ -1702,7 +1720,7 @@ Tinggalkan Sakit, absurditas, kebingungan kemarin.
 Sambutlah hari esok yang lebih cerah, yang jauh di sisi lain.]]
   },
   CollectionHall_124133_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan·Keras Bintang Bab 4-10 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\" pada tingkat kesulitan Keras"
   },
   CollectionHall_124133_Title = {
     Text = "Perpisahan di waktu fajar"
@@ -1713,7 +1731,7 @@ Dia mendirikan sebuah perisai kecil antara dirinya dan kenyataan, antara dirinya
  Perisai yang terbuat dari tepung, telur, lemon, madu, gula, baking powder, dan mentega.]]
   },
   CollectionHall_124134_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124134_Title = {
     Text = "Perisai Adonan"
@@ -1722,7 +1740,7 @@ Dia mendirikan sebuah perisai kecil antara dirinya dan kenyataan, antara dirinya
     Text = "Dunia ini seperti biasa, anak bergantung pada ibunya, dan anak juga berbohong kepada ibunya."
   },
   CollectionHall_124135_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124135_Title = {
     Text = "Penyanyi Kebohongan dan Harmoni"
@@ -1734,7 +1752,7 @@ Oh, Dewa, Dewa...
 Hanya kesalahan yang konyol dan kebohongan yang palsu.]]
   },
   CollectionHall_124136_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan·Keras Bintang Bab 4-10 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\" pada tingkat kesulitan Keras"
   },
   CollectionHall_124136_Title = {
     Text = "Dewa Pembusukan"
@@ -1743,7 +1761,7 @@ Hanya kesalahan yang konyol dan kebohongan yang palsu.]]
     Text = "Tidurlah, tidurlah, bayi lautan, biarkan cahaya bulan yang gelap menerangi selimutmu yang kelam, biarkan mimpi yang tertidur selama ribuan tahun terjerumus ke dalam ilusi abadi."
   },
   CollectionHall_124137_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124137_Title = {
     Text = "Cahaya Bulan Hitam"
@@ -1754,7 +1772,7 @@ Larilah, dua ikan melompat ke permukaan air.
  Mereka untuk sementara melepaskan segalanya, mencoba menyembunyikan diri dari dunia dan berjuang untuk bersama.]]
   },
   CollectionHall_124138_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124138_Title = {
     Text = "Pengasingan Rahasia"
@@ -1765,7 +1783,7 @@ Ayah melahirkan putri, putri mengandung ayah.
  Kebohongan, kesalahan, takdir yang dia jatuhkan dalam siklus yang berulang.]]
   },
   CollectionHall_124139_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124139_Title = {
     Text = "Kehamilan Kesalahan Ilusi"
@@ -1776,7 +1794,7 @@ Apa yang lebih menakutkan daripada kematian dan rasa sakit?
 Ini bukanlah sebuah pertanyaan yang sulit untuk dijawab bagimu.]]
   },
   CollectionHall_124140_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124140_Title = {
     Text = "Kembali ke titik awal"
@@ -1788,14 +1806,14 @@ Dia dan dia memiliki kesalehan yang mendalam, dia dan dia memiliki pemberontakan
  Rumah, semua orang membentuk rumah yang manis dan tak terpisahkan.]]
   },
   CollectionHall_124141_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124141_Title = {Text = "Rumah"},
   CollectionHall_124142_Desc = {
     Text = "Mari kita panggil nama kerajaan dewa yang muncul dari lautan—Lemuria, Lemuria."
   },
   CollectionHall_124142_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 4-16 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   CollectionHall_124142_Title = {
     Text = "Kerajaan Laut"
@@ -1820,7 +1838,7 @@ Medan perang yang tak pernah berhenti adalah satu-satunya Rumah mereka.]]
     Text = "Kerangka Hasrat Abadi"
   },
   CollectionHall_124397_Desc = {
-    Text = "Bertahun-tahun kemudian, menghadapi Pelaut yang berdoa di tanah, murphy: fauxborn akan teringat, sore yang jauh ketika \"ibu\" menceritakan kisah gurita cincin biru kepadanya.\nMakhluk dalam toples itu lembut dan memukau, biru misterius melayang di air, memikat dirinya yang masih kecil untuk mendekat tanpa sadar.\nSementara Miryam membelai kepalanya, dengan kekuatan tak tergoyahkan memaksanya untuk melihat ke sudut kabin kapal yang redup — jenazah seorang Pelaut terbaring lemah di lantai, menunjukkan sebuah kehampaan pucat setelah racun hisapan habis.\n\"ingatlah, yang paling tenang dan juga paling mematikan di lautan, seringkali adalah yang paling indah.\" \nCahaya dingin dari toples itu menerangi bayangan penuh belas kasihnya, murphy: fauxborn hanya merasakan ketakutan yang dibungkus dalam keindahan.\n\nWaktu mengalir diam-diam mengikuti ritme bintang, murphy: fauxborn seolah biasa saja dan sombong, tetapi juga belajar untuk diam dan mengamati.\n\"Lemuria, Lemuria...\" \nHingga di atas altar, wajahnya yang selalu tenang dan lembut perlahan-lahan terwarnai kegilaan, baru ia menyadari bahwa ia belum pernah benar-benar mengenal Miryam. Tangan lembut ibu yang membelai kepalanya itu juga dapat memberikan hukuman yang paling keras kepada musuh di ranah dewa.\nSaat itu, ketakutan yang terpendam di dalam ingatan bangkit dengan tiba-tiba, akhirnya membeku menjadi sebuah kesadaran yang dingin — belas kasihan yang dimilikinya hanyalah tentakel yang menyamar, dan keindahan yang terwujud dari penampilan lembutnya adalah racun itu sendiri yang siap menghabisi.\n\nHingga hari ini, Dewa yang hampa akhirnya menobatkan murphy: fauxborn. Dia menatap Pelaut yang merangkak, menyambut tatapan Miryam yang memiliki sedikit harapan yang belum padam, mendekati absurditas eksistensinya, seolah kembali melihat dirinya yang kecil, yang bergetar saat menatap makhluk indah di depan toples kaca."
+    Text = "Bertahun-tahun kemudian, menghadapi para Sea Treader yang bersujud dalam doa, Genesis·Murphy akan teringat kembali sore yang jauh itu, ketika \"Ibu\" menceritakan kisah gurita cincin biru kepadanya.\nMakhluk ciptaan dalam toples itu lembut dan memesona, biru aneh yang berpendar mengambang di dalam air, menggoda dirinya yang masih kecil untuk mendekat tanpa sadar.\nNamun Miriam justru mengelus kepalanya, dengan kekuatan yang tak bisa ditolak membuatnya memandang ke sudut kabin kapal yang remang—tubuh tak bernyawa seorang Sea Treader terkulai lemas di lantai, menampilkan keputihan hampa setelah seluruh esensinya dihisap habis oleh racun.\n\"Ingatlah, yang paling tenang dan paling mematikan di lautan, seringkali adalah yang paling indah.\"\nCahaya dingin dari toples kaca menerangi siluet penuh belas kasihnya, dan Genesis·Murphy hanya merasakan ketakutan yang terbungkus keindahan.\n\nWaktu berlalu diam-diam mengikuti irama bintang-bintang, Genesis·Murphy tetap manja seperti biasa, namun juga belajar untuk diam dan mengamati.\n\"Lemuria, Lemuria…\"\nHingga di atas altar, wajah yang selalu tenang dan lembut itu perlahan-lahan diresapi kegilaan, barulah ia tersadar—ternyata ia tak pernah benar-benar mengenal Miriam. Tangan ibu yang lembut yang mengelus puncak kepalanya, juga mampu menjatuhkan hukuman paling keras kepada musuh-musuh kerajaan ilahi.\nSaat itu, ketakutan yang tersegel jauh di dalam ingatan tiba-tiba bangkit kembali, akhirnya membeku menjadi sebuah pemahaman yang dingin—belas kasihnya tak lebih dari tentakel yang menyamar, dan cincin biru indah yang terwujud dari penampilan lembutnya, adalah racun mematikan itu sendiri.\n\nHingga hari ini, dewa kehampaan akhirnya memahkotai Genesis·Murphy. Ia memandang rendah para Sea Treader yang bersujud, menyambut secercah harapan yang nyaris absurd namun tak pernah padam dalam tatapan Miriam, seolah kembali melihat dirinya yang kecil dan gemetar, menatap makhluk indah di balik toples kaca."
   },
   CollectionHall_124397_Title = {
     Text = "Birring Toksin"
@@ -1846,7 +1864,7 @@ Ksatria terakhir kadipaten bertanya dengan sia-sia, jiwanya sama tandusnya denga
 Namun rongga dada yang kosong itu tetap membisu, jawaban yang hilang masih belum diketahui ke mana perginya.]]
   },
   CollectionHall_124400_Title = {
-    Text = "Masa Lalu Selalu Mengikuti"
+    Text = "Dibayangi Masa Lalu"
   },
   CollectionHall_124404_Desc = {
     Text = "Itu adalah tahun kedua saya dan ayah pindah ke Hai Cheng, keluhan Evelyn dalam suratnya membuat saya gelisah, saya telah memutuskan untuk berpisah darinya. Ini adalah tempat yang kaya dihiasi dengan sutra dan kayu hitam, semua pemakan bangkai mencium kekacauan saat ia tertidur, nilai nominal uang kertas dapat ditukar dengan emas seberat yang sama, menguasai jalur pelayaran itu, kita bisa menggerakkan kekayaan miliaran dengan biaya yang sangat kecil. \n Namun Evelyn, mungkin karena keturunan anehnya yang sulit dipahami yang menyebabkan kegelisahan, wanita ini yakin akan pesan dari nenek moyang yang konon, di Timur ada dewa yang disembah oleh cabang mereka, seperti jenis ikan di lautan dalam, yang menggantungkan umpan lezat yang menggoda, menarik mangsa ke dalam makan lambat yang sulit terdeteksi. \n Dia salah, Hai Cheng tidak memiliki setetes pun rasa asin dari laut. \n Hanya ada lapisan-lapisan, harum yang memabukkan, namun menimbulkan ketakutan, bunga magnolia putih. \n Bunga magnolia yang membuat ayah dan saya terjerat bersamaan. \n Ketika saya melihatnya, sosok wanita bernama \"Xu\" muncul dalam pandangan saya dalam detik pertama, saya tidak akan pernah bisa lepas dari tanah kuno ini lagi. \n Dia membuat orang ingin mendekat, dia membuat orang ingin memiliki, dia membuat orang ingin @3 \n Dia membuat orang-orang ingin ingin ingin ingin ingin \n Memotong, membelah, menghancurkan selamanya selamanya selamanya selamanya selamanya…… @2@3@2!! \n Ah, mengapa saya datang ke sini? Apa yang harus saya bawa pergi? Saya adalah…… siapa? \n Tidak lagi penting, dia mengundang saya, saya duduk di meja rumah besar itu. \n Ayah saya yang sudah gila seperti saya, dengan senyum patuh di wajahnya, berbagai macam hidangan menghiasi meja makan, membuat nampan logam bercap tidak cocok. \n Xu duduk melawan cahaya di bawah sinar matahari senja, aura itu memberi dia lapisan pinggiran emas berbulu, perlahan, kipas hitam itu diturunkan. \n Seperti Evelyn, seperti teman bermain saya di masa kecil, seperti cinta yang samar-samar… seperti ibu saya. \n Itu adalah wajah yang anggun dan cantik seperti patung emas di kuil. \n Saya tidak mendengar suara hisapan, juga tidak mencium bau amis dari tubuh ayah, hanya terpikat menatap wajah itu, serta pemilik wajah itu yang mengulurkan tangan putihnya, membuka nampan, mengambil daging yang sesuai, dia menjepitnya dengan dua batang kayu tipis, mengangkatnya. \n Dia memanggil saya, lemak hewan yang dipanggang menetes di sudut mulut saya. \n \"Tuan kecil, Anda harus makan sesuatu.\" \n\n Saya membuka mulut saya dengan patuh dan kaku. \n Bunga magnolia sudah mekar, ia menggantung lembut ke arah saya. \n —— \"Catatan Tanpa Nama\""
@@ -1866,6 +1884,12 @@ Namun rongga dada yang kosong itu tetap membisu, jawaban yang hilang masih belum
   CollectionHall_124407_Title = {
     Text = "Roda Benang Takdir"
   },
+  CollectionHall_124409_Desc = {
+    Text = "Zvil tidak menyukai Vivian, mulai dari namanya yang tidak pantas, kenyataan bahwa dia lahir beberapa tahun lebih dulu darinya, belum lagi sifat bermuka dua yang sangat dibencinya.\nZvil tak habis pikir bagaimana dia bisa memiliki kakak seperti itu. Meski sesekali Zvil mendengar Vivian menggerutu dan mengeluh di kamarnya setelah bersosialisasi dengan intens, hampir sepanjang waktu Vivian bersikap begitu, begitu ramah dan lembut kepada semua orang, kecuali dirinya.\n\"Zvil—adikku tersayang.\"\nZvil meronta sekuat tenaga, seperti laba-laba pelompat bodoh yang mengacungkan kaki-kakinya, saat Vivian mengangkatnya keluar dari lubang pohon dengan satu tangan. Wajahnya memerah karena malu sekaligus marah, lalu dia memalingkan muka dan menjerit kepada Vivian.\n\"Aku tidak akan pernah ikut kelas-kelas yang sulit dimengerti itu lagi! Tak satu kata pun! Lagi pula, kau yang paling tua dan paling pintar. Pada akhirnya aku hanya akan menghabiskan hidup di wilayah kecilku, mencari lubang pohon reyot, lalu makan, bermain lumpur, dan tidur. Jadi, kenapa tidak mulai dari sekarang saja?\"\n\"Karena kau tidak boleh marah hanya karena belum mempelajari sebanyak yang kupelajari di usiamu. Kau juga tidak boleh merebut cita-citaku.\"\nZvil membelalakkan matanya.\n\"Masuk ke lubang pohon itu rencanaku. Sejak umur 4 tahun kau sudah tertarik pada peraturan pajak dan undang-undang. Berapa banyak uang pakaianmu yang diam-diam kau gunakan setiap tahun untuk membantu rakyat jelata? Kau benar-benar menyayangi mereka, sedangkan aku benar-benar muak pada mereka.\"\n\"Tentu saja, jangan kira aku akan memihakmu. Kalau kau menginginkan mahkota yang beratnya bukan main itu… setiap orang dari kalian harus membaca buku dan menanggung penderitaan dalam jumlah yang sama.\"\n\"Tapi aku akan berusaha sekuat tenaga mengajarkan semua yang kupelajari kepada kalian, melindungi dan membantu kalian, sampai Ayah dan Ibu membutuhkan kalian untuk menduduki takhta, dan orang yang paling pantas di antara kalian siap untuk melakukannya.\"\n\"Saat hari itu tiba, aku akan puas, lalu bergegas masuk ke lubang pohonku tanpa berhenti sedetik pun dan tak akan keluar lagi. Setelah itu, kalian harus rutin meletakkan semua yang kubutuhkan di mulut lubang, lalu pergi sejauh-jauhnya.\"\n…\nBertahun-tahun kemudian, Zvil yang telah meninggalkan tanah kelahirannya akhirnya mendirikan kembali sebuah negara kecil bersama rakyatnya, negara yang tak tercatat dalam buku mana pun.\nSesekali, pada sore hari di musim gugur, dia memandangi lubang pohon di hutan dengan tatapan kosong.\nDia selalu merasa telah melupakan sesuatu. Tentu saja, kekuatan hitam itu membuat semua orang melupakan negara tersebut, juga setiap orang yang tertinggal di istana itu.\nDia melupakan seorang putri bernama Vivian.\nVivian adalah putri terburuk di seluruh dunia.\nDia cerdas, anggun, dan sopan.\nVivian adalah putri terbaik di seluruh dunia.\nDia kasar, malas, dan bertindak semaunya.\nVivian merebus dirinya sendiri menjadi sepanci sup."
+  },
+  CollectionHall_124409_Title = {
+    Text = "Dia dan Lubang Pohonnya"
+  },
   CollectionHall_124410_Desc = {
     Text = "Makan, makan, makan, makan...\nHipnotis yang mengganggu. \nHancurkan, hancurkan, hancurkan, hancurkan...\nBisikan laut. \nHancurkan! Hancurkan!! Hancurkan!!! Hancurkan!!!!\nKegilaan yang tak tertekan. \n\"Mosk sangat lapar.\"\nGadis itu menelan potongan daging yang menetes darah segar, tetapi tidak peduli berapa banyak yang dimakan, tidak bisa meredakan kekosongan di perutnya. \n\"Mosk sangat haus.\"\nGadis itu menelan air laut yang berbau busuk, tetapi tidak peduli berapa banyak yang diminum, tidak bisa menghilangkan kekeringan di tenggorokannya. \n\"Mosk sangat mengantuk.\"\nGadis itu memukul dirinya yang terbangun dengan mati rasa, tetapi tidak peduli berapa lama dia tidur, tidak bisa menekan kelelahan pikirannya. \nKarena hanya penghancuran murni yang dapat memuaskan Dia yang ada dalam dirinya. \n\"Tapi, Mosk, jangan!\"\nNamun gadis itu menolak panggilan takdir, besi khusus menjadi penjara yang tidak bisa dia lepaskan. \nDia menjadikan dirinya penjara yang tak tergoyahkan, mengurung kegilaan dari laut dalam. \n\"Mosk, terkurung, nakal!\"\nSejak saat itu, pusaran besar Morskes yang telah menelan tak terhitung banyaknya makhluk hidup, pada AF 31■, sepenuhnya kembali dalam keheningan. \n\n\n\n\n"
   },
@@ -1873,7 +1897,7 @@ Namun rongga dada yang kosong itu tetap membisu, jawaban yang hilang masih belum
     Text = "Kegilaan yang Terpenjara"
   },
   CollectionHall_124413_Desc = {
-    Text = "Di rak buku, selain literatur penelitian yang membosankan, terdapat beberapa buku bacaan anak-anak yang tampak menarik.\n《Cinderella》Mo《Snow White》Mo《The Little Mermaid》Mo《Rapunzel》…… Mengapa pemiliknya menyimpan buku-buku ini di rak — kini sudah tak dapat diketahui lagi.\nKisah-kisah itu merangkai alur cerita yang sangat berbeda dari kenyataan. \"Pangeran\", \"Putri\", \"Cinta\"…… Kata-kata itu membuat hati sang gadis berdebar kencang.\nCahaya tak terhitung yang berkelip di langit malam tercurah ke bumi, seolah akan menyatu menjadi sungai cahaya yang mengalir.\nDalam siraman cahaya bulan, sang gadis diam-diam berjinjit, berpura-pura mengenakan sepasang sepatu kaca transparan. Seolah selalu berharap — bahwa malam panjang yang sunyi dan sepi ini pada akhirnya akan menyingsing……"
+    Text = "Di rak buku, selain literatur penelitian yang membosankan, terdapat beberapa buku bacaan anak-anak yang tampak menarik.\n\"Cinderella\"Mo\"Snow White\"Mo\"The Little Mermaid\"Mo\"Rapunzel\"…… Mengapa pemiliknya menyimpan buku-buku ini di rak — kini sudah tak dapat diketahui lagi.\nKisah-kisah itu merangkai alur cerita yang sangat berbeda dari kenyataan. \"Pangeran\", \"Putri\", \"Cinta\"…… Kata-kata itu membuat hati sang gadis berdebar kencang.\nCahaya tak terhitung yang berkelip di langit malam tercurah ke bumi, seolah akan menyatu menjadi sungai cahaya yang mengalir.\nDalam siraman cahaya bulan, sang gadis diam-diam berjinjit, berpura-pura mengenakan sepasang sepatu kaca transparan. Seolah selalu berharap — bahwa malam panjang yang sunyi dan sepi ini pada akhirnya akan menyingsing……"
   },
   CollectionHall_124413_Title = {
     Text = "Dongeng dalam Lumpur"
@@ -1889,6 +1913,12 @@ Namun rongga dada yang kosong itu tetap membisu, jawaban yang hilang masih belum
   },
   CollectionHall_124415_Title = {
     Text = "Kebenaran Yang Senyap"
+  },
+  CollectionHall_124418_Desc = {
+    Text = "Teks sementara"
+  },
+  CollectionHall_124418_Title = {
+    Text = "Teks sementara"
   },
   CollectionHall_124844_Desc = {
     Text = [[
@@ -1968,10 +1998,7 @@ Setelah ini, saya akan hidup dengan Identitas baru, di dunia yang kabutnya telah
     Text = "Kelahiran Baru Pembicara Kabut"
   },
   CollectionHall_126475_Desc = {
-    Text = [[
-Di dunia yang kejam, jiwa seseorang dapat dengan mudah terbakar habis. 
- Maka kita mencari kepada orang lain dan dunia, kasih sayang, cinta, persahabatan, rasa rindu akan kampung halaman... 
- Emosi yang tak dapat dijangkau itu pun menjadi kekuatan yang tak terlihat, memperpanjang kehidupan, membuat orang-orang terbakar lebih lama di dunia ini, lebih lama lagi...]]
+    Text = "Di bawah dunia yang kejam ini, jiwa seseorang bisa begitu mudah terbakar habis.\nOleh karena itu kita mencari dari orang lain dan dunia: kasih keluarga, cinta, persahabatan, kerinduan akan kampung halaman…\nPerasaan yang tak kasat raba itu pun menjelma menjadi kekuatan tak kasat mata, memperpanjang kehidupan, membiarkan orang-orang menyala sedikit lebih lama di dunia ini, bahkan lebih lama lagi…"
   },
   CollectionHall_126475_LockTip = {
     Text = "Selesaikan Tautan Multidimensi \"Baptisan Perak dan Darah\""
@@ -2122,7 +2149,7 @@ Namun, ketika kabut kematian menyelimuti, ia akhirnya kembali ke bentuk aslinya.
     Text = "Binatang Ruh"
   },
   CollectionHall_127120_Desc = {
-    Text = "Ketika dia ditunjuk oleh adipati besar untuk menjadi ksatria, dia baru saja menyaksikan tujuh musim di dunia. \n\nCandaan spontan adipati besar untuk menggoda anak kecil itu ternyata dianggap serius oleh semua orang. \nPara ksatria melatih kemampuan memanah dan berkuda, dayang-dayang mengajarkan tata krama, dan sang putri juga mempercayai serta bergantung pada ksatria kecil ini. \n\nBerjalan di padang tinggi Aquitaine dan ngarai, sang ksatria muda menuntun kuda sang putri. Sang putri terbaring lemah di atas punggung kuda, kegelapan tak terlihat sedang melahap tubuhnya. \n\n\"Putri, kita tidak bisa maju lebih jauh lagi.\"\nMelewati ngarai ini, menyeberangi sungai ini, berarti meninggalkan tanah yang membesarkan mereka. \nApi perang berkobar di luar sana, musuh dengan rakus mengincar tanah subur di seberang. \nDengan penghalang alami sebagai pembatas, sepetak tanah kecil ini masih bisa bertahan hidup, menjaga martabat \"negara\". \nDi ujung ngarai ini, mereka menyaksikan kehancuran dan penderitaan di sisi lain. \nDoa dan ratapan orang-orang tak bersalah jatuh ke sungai, menjadi bagian dari syair para pemenang. \n\nTidak peduli seberapa besar suatu negara, ia akan tetap terlibat dalam sejarah tanpa dapat dicegah. \n\nMusuh memotong tangan muda yang polos, dia tak lagi bisa mengangkat tombak dan perisai. \nMusuh menghancurkan lutut rapuhnya, membuatnya hanya bisa menyaksikan pasukan besi menghancurkan pintu istana. \nSang ksatria berusaha menggigit kaki kuda musuh, namun tetap tak bisa menghentikan kebrutalan mereka. \n\nLalu, untuk pertama kalinya dia melihat \"wabah hitam\"yang disebutkan sang putri. \n\nBanjir cairan hitam menyembur keluar dari pintu istana, melewati pelindung kaki pasukan besi, namun tak seorang pun berhenti karenanya. \n\"Wabah hitam\"yang bergelora masuk ke hidung dan mulut, menyumbat paru-paru, namun dia tetap tidak ingin jatuh di sini. \nLalu, suara yang sangat familiar langsung terdengar di benaknya. \n\"Kamu sudah melakukan cukup banyak… ksatriaku yang paling setia.\"\n\nAkhirnya, yang tersisa di depan mata hanyalah kekosongan."
+    Text = "Saat ditunjuk oleh sang adipati agung untuk menjadi ksatria, dia baru menyaksikan tujuh kali empat musim di dunia ini. \n\nCandaan sang adipati agung yang sekadar menggoda anak kecil pada suatu saat yang spontan, justru dianggap sungguh-sungguh oleh semua orang.\nPara ksatria melatih ilmu bela diri berkuda dan memanahnya, dayang istana mengajarinya tata krama, dan sang putri pun mempercayai serta mengandalkan ksatria cilik ini.\n\nBerjalan santai di dataran tinggi terbuka antara Aquitaine dan ngarai, sang ksatria muda menuntun kuda sang putri. Sang putri terbaring lemas menelungkup di punggung kuda, kegelapan yang tak kasat mata sedang melahap tubuhnya.\n\n\"Tuan Putri, kita tidak bisa maju lebih jauh lagi.\"\nMenyeberangi ngarai ini dan melintasi sungai ini berarti meninggalkan tanah air yang membesarkan mereka.\nApi perang berkobar di luar sana, musuh menatap rakus ke arah tanah yang subur ini dari seberang sungai.\nBerkat pemisah jurang alami yang curam, tanah kecil ini mampu bertahan hidup dengan susah payah, mempertahankan martabat sebuah \"negara\".\nDi sisi ngarai ini, mereka menyaksikan kehancuran dan kepedihan di seberang sana.\nDoa dan ratapan orang-orang tak bersalah tenggelam ke dalam sungai, menjadi bagian dari syair kemenangan para pemenang.\n\nSebesar apa pun sebuah kerajaan, ia takkan mampu menolak terseret ke dalam pusaran sejarah.\n\nMusuh memotong tangan mudanya, membuatnya tak lagi mampu mengangkat tombak dan perisai.\nMusuh meremukkan kedua lututnya yang rapuh, membuatnya hanya bisa menyaksikan tanpa daya saat kavaleri berbaju zirah mendobrak gerbang istana peristirahatan.\nSang ksatria berjuang menggigit kaki kuda perang musuh, namun tetap tak mampu menghentikan kebrutalan musuh.\n\nLalu, untuk pertama kalinya dia melihat apa yang disebut sang putri sebagai \"Wabah Hitam\".\n\nCairan hitam bagaikan air bah meluap keluar dari gerbang istana, merendam pelindung kaki kavaleri berbaju zirah, namun tak seorang pun berhenti karenanya.\n\"Wabah Hitam\" yang bergejolak masuk ke dalam mulut dan hidungnya, mencekik paru-parunya, namun dia masih belum ingin tumbang di sini.\nLalu kemudian, suara yang amat familier itu terdengar langsung di benaknya.\n\"Kau sudah berbuat cukup… ksatria tersetiaku.\"\n\nPada akhirnya, yang tersisa di depan matanya hanyalah kekosongan putih."
   },
   CollectionHall_127120_Title = {
     Text = "Sumpah Ksatria"
@@ -2247,7 +2274,18 @@ Dia selalu mengkritik dirinya sendiri, dan dengan kritikan itu, dia membuat semu
     Text = "Rekuiem Abadi"
   },
   CollectionHall_127128_Desc = {
-    Text = "Bahkan tanpa ingatan tentang kehidupan sebelumnya, dari ototmu yang tidak terlalu berkembang, bisa terlihat bahwa kamu pasti bukan tipe orang yang menyukai olahraga atau kekerasan sebelumnya.  \nKamu benar-benar tidak mengerti mengapa standar pertempuran untuk penyelidik yang ditetapkan oleh Mythag adalah begitu tinggi dan begitu serba bisa.  \nBukankah fokus seorang penyelidik terletak pada kata \"penyelidikan\", pada kecerdasan, logika yang tajam, dan sedikit keberuntungan yang tepat?  \nSetiap kali Ramona menarikmu dari tempat tidur di asrama tepat waktu, memaksamu berdiri di lapangan yang kosong menghadapi gelombang demi gelombang serangan, kamu sangat merindukan pelajaran logika dari Profesor Dahl yang penuh dengan sarkasme. Meski pun setumpuk tugas dan lembar ujian paling membuat stres, itu jauh lebih lembut daripada rasa sakit yang datang dari dipukul dan jatuh berkali-kali selama pelatihan pertempuran.  \nUntuk yang ke-19 kali, kamu kehilangan keseimbangan karena rapier yang telah memblokir semua jalur gerakmu. Kamu jatuh terduduk di tanah dengan punggung, merasakan seluruh tubuhmu hampir hancur berkeping-keping.  \nSambil terengah-engah, kamu menyeka keringat di dahimu dengan kecewa, dan berkata bahwa kamu tidak akan bangun lagi.  \nRamona tidak menunjukkan ekspresi terkejut. Dia memutar rapier dengan pola bunga pedang yang indah sebelum menyimpannya ke dalam sarung, lalu melangkah dengan suara ketukan tumit yang jelas menuju ke arahmu. Kamu menutup mata, bertekad untuk siap menerima semua kritik dan hujatan.  \nYang tak terduga, tidak ada pukulan atau umpatan datang. Tiga detik kemudian, kamu membuka mata dan hanya melihat wajah yang tersenyum lembut mendekat ke arahmu.  \nRamona sedikit membungkuk dan mengulurkan satu tangan yang terbungkus sarung tangan putih bersih ke arahmu.  \n「Sebenarnya kamu sudah berusaha keras, aku tahu. Tetapi yang harus kita hadapi selalu adalah ketakutan serta bahaya yang tidak diketahui, bahkan aku pun bisa kehilangan kendali dalam beberapa saat tertentu.」  \n「Anggap saja ini untuk membuatku lebih tenang, ayo coba sekali lagi, partner.」"
+    Text = [[
+Bahkan tanpa ingatan tentang kehidupan sebelumnya, dari ototmu yang tidak terlalu berkembang, bisa terlihat bahwa kamu pasti bukan tipe orang yang menyukai olahraga atau kekerasan sebelumnya.  
+Kamu benar-benar tidak mengerti mengapa standar pertempuran untuk penyelidik yang ditetapkan oleh Mythag adalah begitu tinggi dan begitu serba bisa.  
+Bukankah fokus seorang penyelidik terletak pada kata "penyelidikan", pada kecerdasan, logika yang tajam, dan sedikit keberuntungan yang tepat?  
+Setiap kali Ramona menarikmu dari tempat tidur di asrama tepat waktu, memaksamu berdiri di lapangan yang kosong menghadapi gelombang demi gelombang serangan, kamu sangat merindukan pelajaran logika dari Profesor Dahl yang penuh dengan sarkasme. Meski pun setumpuk tugas dan lembar ujian paling membuat stres, itu jauh lebih lembut daripada rasa sakit yang datang dari dipukul dan jatuh berkali-kali selama pelatihan pertempuran.  
+Untuk yang ke-19 kali, kamu kehilangan keseimbangan karena rapier yang telah memblokir semua jalur gerakmu. Kamu jatuh terduduk di tanah dengan punggung, merasakan seluruh tubuhmu hampir hancur berkeping-keping.  
+Sambil terengah-engah, kamu menyeka keringat di dahimu dengan kecewa, dan berkata bahwa kamu tidak akan bangun lagi.  
+Ramona tidak menunjukkan ekspresi terkejut. Dia memutar rapier dengan pola bunga pedang yang indah sebelum menyimpannya ke dalam sarung, lalu melangkah dengan suara ketukan tumit yang jelas menuju ke arahmu. Kamu menutup mata, bertekad untuk siap menerima semua kritik dan hujatan.  
+Yang tak terduga, tidak ada pukulan atau umpatan datang. Tiga detik kemudian, kamu membuka mata dan hanya melihat wajah yang tersenyum lembut mendekat ke arahmu.  
+Ramona sedikit membungkuk dan mengulurkan satu tangan yang terbungkus sarung tangan putih bersih ke arahmu.  
+"Sebenarnya kamu sudah berusaha keras, aku tahu. Tetapi yang harus kita hadapi selalu adalah ketakutan serta bahaya yang tidak diketahui, bahkan aku pun bisa kehilangan kendali dalam beberapa saat tertentu."  
+"Anggap saja ini untuk membuatku lebih tenang, ayo coba sekali lagi, partner."]]
   },
   CollectionHall_127128_Title = {
     Text = "Pelatihan Intensif Rekan"
@@ -2304,13 +2342,13 @@ Manusia adalah makhluk yang suka bernyanyi, begitu juga bagi orang-orang Bintang
     Text = "Duka Terselubung"
   },
   CollectionHall_127135_Desc = {
-    Text = "Dia tidak pernah bermimpi. \n\n Sang pemahat patung muda percaya pada rasionalitas dan keteraturan mutlak, seperti karyanya yang dingin. \n Sejak melihatnya untuk pertama kali, dia terpikat. \n Lembut, murni — itu adalah bahan pewarna yang sempurna. \n Dia sibuk di bawah sinar bulan, membawa lendir hitam dari pemakaman umum kembali ke studionya. \n\n Seminggu kemudian, patung yang bernama《@2》dipamerkan di pameran. \n Malam itu, dia mendengar suara ombak dari jauh. \n Dia bermimpi untuk pertama kalinya. \n Di bawah cahaya pagi yang tenang, istana bawah laut yang dipenuhi debu tertidur lelap. \n Dia melintasi semak-semak karang putih, napasnya dipenuhi dengan aroma kesepian dan pelupaan. \n\n Setelah bangun, jari-jarinya melengkung, menghitam, dan akhirnya tumbuh karang putih. \n Dia mencium berulang kali, merasakan bisikan dari zaman kuno, dari banyak makhluk. \n Itu adalah fosil yang benar-benar lembut. \n Dia tertawa canggung — rupanya inilah yang disebut bermimpi. \n Dia mengurung dirinya di studio, mulai berkarya tanpa pamrih. \n Cetakan, patung tanah liat, mewarnai... \n Kaos, teratur. Anorganik, organik. \n\n Dia akan selamanya bermimpi."
+    Text = "Dia tidak pernah bermimpi. \n\n Sang pemahat patung muda percaya pada rasionalitas dan keteraturan mutlak, seperti karyanya yang dingin. \n Sejak melihatnya untuk pertama kali, dia terpikat. \n Lembut, murni — itu adalah bahan pewarna yang sempurna. \n Dia sibuk di bawah sinar bulan, membawa lendir hitam dari pemakaman umum kembali ke studionya. \n\n Seminggu kemudian, patung yang bernama\"@2\"dipamerkan di pameran. \n Malam itu, dia mendengar suara ombak dari jauh. \n Dia bermimpi untuk pertama kalinya. \n Di bawah cahaya pagi yang tenang, istana bawah laut yang dipenuhi debu tertidur lelap. \n Dia melintasi semak-semak karang putih, napasnya dipenuhi dengan aroma kesepian dan pelupaan. \n\n Setelah bangun, jari-jarinya melengkung, menghitam, dan akhirnya tumbuh karang putih. \n Dia mencium berulang kali, merasakan bisikan dari zaman kuno, dari banyak makhluk. \n Itu adalah fosil yang benar-benar lembut. \n Dia tertawa canggung — rupanya inilah yang disebut bermimpi. \n Dia mengurung dirinya di studio, mulai berkarya tanpa pamrih. \n Cetakan, patung tanah liat, mewarnai... \n Kaos, teratur. Anorganik, organik. \n\n Dia akan selamanya bermimpi."
   },
   CollectionHall_127135_Title = {
     Text = "Matinya Ny. Coral"
   },
   CollectionHall_127136_Desc = {
-    Text = "Ibu. Ibu.\nMurphy telah kehilangan sebagian besar ingatannya yang terkait dengannya.\nOrang-orang mengatakan bahwa ibu yang sekarat melindunginya, darahnya tersedak di tenggorokannya.\nKemudian orang-orang maju, dengan kasar memisahkan mereka.\nPada saat itu, Murphy melihat wajah ibunya. Wajah itu tampak gila, tetapi sangat cantik.\nSetelah diingat, dia memiliki \"ibu\" baru.\nLembut, berhati-hati, dia memenuhi semua permintaan Murphy yang tidak masuk akal, tetapi menjaga jarak yang tidak terlalu dekat.\nKetika Murphy berpikir hubungan mereka akan selalu seperti ini, sama seperti ekspresi Miryam yang tidak pernah berubah, dia diangkat tinggi di atas Takhta yang hitam legam, melihat \"telur\" yang bersinar dengan cahaya fosfor di dalam mimpinya.\nIa bersinar di malam gelap, seperti mata, juga seperti bintang. Suara melankolis mengelilingi tempat suci:\n<Italic:Dari @1 putrinya, @1 dewa telah turun @1……>\nDia diberikan misi besar yang berhubungan dan tidak berhubungan dengannya: menjadi ibu yang menghidupkan kembali para dewa.\nSungguh aneh. Dia bahkan belum mengerti apa itu ibu, apa itu putri, tetapi harus mulai belajar menjadi \"ibu\".\nMurphy teringat wajah indah yang gila itu, teringat rasa manis dan pahit di ujung lidahnya.\nOrang yang cantik itu tidak ingin aku jatuh ke dalam kubur seperti ini, bukan?"
+    Text = "Ibu. Ibu.\nMurphy sudah lama kehilangan sebagian besar ingatan tentang itu.\nAda yang bilang, ibunya yang sekarat melindunginya, darah tersedak masuk ke tenggorokannya.\nLalu orang-orang menerobos maju, memisahkan mereka dengan kasar.\nTepat pada saat itu, Murphy melihat wajah ibunya. Wajah itu tampak liar dan kalap, tetapi sangat cantik.\nSetelah mulai mengingat hal-hal di sekitarnya, dia memiliki seorang \"ibu\" baru.\nLembut, berhati-hati, dia memenuhi semua permintaan Murphy yang tak masuk akal, namun tetap menjaga jarak yang tidak terlalu jauh maupun terlalu dekat.\nSaat Murphy mengira hubungan mereka akan selalu seperti ini, sama seperti ekspresi Miryam yang tak pernah berubah, dia diangkat tinggi-tinggi ke atas takhta hitam pekat, dan dalam mimpinya melihat \"telur\" yang memancarkan pendar fosfor.\nBenda itu berkilauan di tengah malam gelap, seperti mata, sekaligus seperti bintang. Nyanyian samar mengalun mengelilingi tempat suci:\n<Italic:Dari @1 putrinya, dewa @1 turun ke @1……>\nDia diberi sebuah misi agung yang berhubungan sekaligus tidak berhubungan dengannya: menjadi ibu yang membangkitkan dewa kembali.\nAneh sekali. Dia bahkan belum memahami apa itu ibu, apa itu anak perempuan, tetapi sudah harus mulai belajar menjadi seorang \"ibu\".\nMurphy teringat wajah cantik yang kalap itu, teringat rasa manis bercampur pahit di ujung lidahnya.\nOrang cantik itu tidak ingin aku jatuh ke liang lahad seperti ini, bukan?"
   },
   CollectionHall_127136_Title = {
     Text = "Lahir Dalam Bayangan"
@@ -2351,7 +2389,7 @@ Akhirnya, dia menyongsong takdirnya.]]
     Text = "Perintah Sang Ratu"
   },
   CollectionHall_127138_Desc = {
-    Text = "\"Orang yang berpuasa sepanjang hari, semoga hadiah ini dapat menghangatkan jiwamu, semoga kasih sayang Bapa memeluk rasa sakit di hatimu dan membawakanmu mimpi indah.\"\n Malam embun perak akan segera berakhir, cahaya lilin redup. Setelah lama menanggalkan papan batu yang berat, Salvador melepas jubahnya yang megah dan berganti dengan pakaian wol merah yang hangat. Untuk Festival Musim Dingin besok, ia pergi ke toko kecil di Dafudale untuk menyiapkan kejutan bagi para siswa misa. \n\"Ini adalah hadiah terakhir…\"\n Salvador duduk diam di kursi tua di sudut kampus, tanpa sadar terjatuh ke dalam mimpi karena kelelahan. \n Itu adalah mimpi yang manis. Kotak hadiah di kakinya entah bagaimana terbuka diam-diam—empat kue jahe tiba-tiba melompat keluar, mata yang dihiasi gula berkilau cerah, aroma kayu manis dan cengkeh berputar dalam udara dingin. \n Aroma tersebut membangkitkan kenangan yang terpendam, seolah ia kembali ke koridor gereja masa kecilnya, di mana toffee yang meleleh mengirimkan sinyal manis di ujung lidahnya. Berkat-berkat yang terinfeksi oleh penderitaan dan wabah kini perlahan bangkit kembali dengan tarian waltz yang manis ini. \n……\n Sementara itu, empat sosok yang diam-diam mendekati Salvador yang terjebak dalam mimpinya. \n\"Tuan… apakah Tuan akan menganggap kami sebagai anak-anak nakal…\"\n\"Hoohoo—Oreta terlalu penasaran! Ayo buka~ satu, dua… wow, banyak sekali kue jahe!\"\n\"Kamu, kamu… sudah menyebut namanya, bagaimana jika… mereka membenci kita…!\"\n\"Hehe, kami tidak berniat mencuri loh! Semuanya karena Brown!\"\n Salvador mendengar para kue jahe berceloteh, merasakan satu kue jahe melompat ke pahanya, napas kayu manis menyentuh punggung tangannya yang penuh keriput. \n Tidak, ini bukan kue jahe dalam mimpi, melainkan anak-anak nakal di dunia nyata. Salvador bisa membayangkan betapa bahagianya wajah anak-anak saat mereka diam-diam membuka kotak hadiah. Untuk momen indah, bahagia, dan damai ini, ia rela menanggung semua penderitaan. \n\"Oh… jenggotku, apakah ini mengikat jenggot dan rambutku?\"\n Salvador berpura-pura masih tidur, membiarkan anak-anak melanjutkan \"aksi rahasia\" yang menyenangkan ini."
+    Text = "\"Wahai orang yang seumur hidup bersusah payah, semoga hadiah ini dapat menghangatkan jiwamu, semoga kasih sayang Dewa Bapa menghibur rasa sakitmu, dan membawamu mimpi yang indah.\"\nMalam Berembun Perak hampir berlalu, nyala lilin pun meredup. Setelah lama melepaskan lembaran batu yang berat, Salvador menanggalkan jubah panjangnya yang khidmat dan berganti dengan pakaian beludru merah yang hangat. Demi Festival Penyeberangan Musim Dingin esok hari, ia sengaja pergi ke toko kecil Daffodil untuk menyiapkan kejutan bagi para murid Mythag.\n\"Ini adalah hadiah terakhir…\"\nSalvador duduk diam di kursi tua di sudut kampus, dan tanpa sadar terlelap karena kelelahan.\nItu adalah mimpi yang indah. Kotak hadiah di kakinya entah mengapa terbuka perlahan — empat buah manusia jahe melompat keluar, mata yang dihiasi glasir gula bersinar terang, aroma kayu manis dan cengkeh berputar-putar di udara yang dingin.\nAroma itu membangkitkan kenangan yang telah lama tersimpan, seolah ia kembali ke serambi gereja masa kecilnya, permen karamel yang meleleh menyampaikan sinyal manis di ujung lidah. Berkah-berkah yang telah ternodai oleh rasa sakit dan wabah, kini perlahan bangkit kembali bersama waltz yang manis ini.\n……\nPada saat yang sama, empat sosok yang berjalan mengendap-endap perlahan mendekati Salvador yang sedang terlelap.\n\"Tuan… apakah Tuan akan menganggap kita anak-anak nakal…\"\n\"Huu huu — Aurita sangat penasaran! Cepat buka~ satu, dua… wah, banyak sekali manusia jahe!\"\n\"Kamu, kamu… sudah menyebut nama, bagaimana kalau… mereka akan membenci kita…!\"\n\"Hehe, kita sama sekali tidak berniat mencuri lho! Itu semua ulah Cokelat!\"\nSalvador mendengar manusia-manusia jahe kecil itu bercakap-cakap dengan riuh, merasakan seekor manusia jahe melompat ke atas lututnya, napas beraroma kayu manis berhembus di punggung tangannya yang penuh kerutan.\nTidak, bukan manusia jahe dalam mimpi, melainkan anak-anak nakal dalam kenyataan. Salvador dapat membayangkan senyum bahagia yang terpancar di wajah anak-anak itu saat mereka diam-diam membuka kotak hadiah. Demi keindahan, kebahagiaan, dan ketenangan sesaat ini, ia rela menanggung segala penderitaan.\n\"Oh… jenggotku, apakah ini sedang mengikat jenggot dan rambut menjadi simpul?\"\nSalvador berpura-pura masih tertidur, membiarkan anak-anak itu melanjutkan \"misi rahasia\" yang menyenangkan ini."
   },
   CollectionHall_127138_Title = {
     Text = "Keceriaan dalam Kotak"
@@ -2399,7 +2437,7 @@ Wanita cantik yang disayangi cahaya bulan itu, memang memiliki kulit sehalus mad
     Text = "Kasih Sayangnya"
   },
   CollectionHall_127142_Desc = {
-    Text = "Ketika dia membuka matanya dari rumah kaca, api besar telah melahap seluruh taman dan telah sampai di depan dirinya.\nPintu rumah kaca terkunci dari luar, dan aroma alkohol serta lemak mengisi udara. Dia memanggil nama Klet hingga suaranya serak karena asap, satu-satunya jawaban yang diterimanya hanyalah desisan api.\nDia merasa bersyukur. Untunglah Klet sudah keluar, jika tidak dia akan berada dalam bahaya karena api sebesar ini.\nDia merasa sedih. Di saat-saat terakhir hidupnya, dia tidak bisa melihat teman dekatnya untuk terakhir kalinya. Ketika Klet kembali dan melihat taman yang terbakar dan dirinya, dia pasti akan sangat sedih, kan?\nDia merasa menyesal. Hidup mereka sudah mulai membaik, tetapi api ini akan mengakhiri semuanya.\nTerbakar. Rumah terbakar. Langit terbakar. Daun terbakar. Kelopak bunga terbakar. Adegan-adegan yang dialami taman berputar di depan matanya: dia membawanya ke taman, dia memberikan mawar kepadanya, dia membawa roti lembut yang dia buat dengan tenaga seharian. Mereka bermain-main, berlari-lari, berbaring di bawah sinar matahari yang tenang, membayangkan hari ketika mereka bisa tinggal di kamar Nyonya Bangsawan.\nTerbakar. Masa lalu terbakar. Masa depan terbakar. Taman, dengan semua cerita dan perasaan, terbakar secara liar.\nAir mata mengalir dari wajahnya dan segera hilang di bawah panas api.\nDia merasa indah. Dalam puisi, rasa sakit dan penyesalan adalah keindahan. Dia mencari ke mana-mana dan menemukan kertas dan pena yang hampir sepenuhnya dimakan api.\nRasa syukur, cinta, ketidakrelahan, berkah, keindahan. Dia ingin meninggalkan semua yang paling indah ini untuk Klet.\n\"……Untuk Klet. Horla, di dalam api.\"\nDi akhir kertas puisi, dia meninggalkan tanda tangan terakhirnya.\nSeratus meter jauhnya, di jalan berlawanan taman, Klet sepertinya merasakan sesuatu. Dia mengangkat kepalanya, cahaya api yang menyilaukan menyinari wajahnya.\nAir mata mengalir dari wajahnya dan segera hilang di bawah panas api."
+    Text = "Saat dia membuka matanya di dalam rumah kaca, api besar telah menyapu seluruh taman dan tiba di hadapannya.\nPintu rumah kaca terkunci dari luar, udara dipenuhi aroma tajam alkohol dan minyak. Dia memanggil nama Colette dengan keras hingga suaranya serak tersedak asap, namun satu-satunya yang menanggapi hanyalah deru kobaran api.\nDia merasa lega. Untunglah Colette sedang pergi ke luar, jika tidak, di tengah kobaran api sebesar ini, dia pun akan berada dalam bahaya.\nDia merasa sedih. Di saat-saat terakhir hidupnya, dia tidak bisa melihat sahabat karibnya untuk terakhir kali. Saat Colette kembali dan melihat taman yang terbakar habis beserta dirinya, dia pasti akan sangat sedih, bukan?\nDia merasa menyesal. Hidup mereka baru saja mulai membaik, tetapi api ini akan memberi titik akhir bagi mereka.\nTerbakar. Rumah terbakar. Langit terbakar. Dedaunan terbakar. Kelopak bunga terbakar. Berbagai adegan yang pernah dialami di taman terpapar dan bergulir di depan matanya: dia membawanya ke taman, dia mengulurkan mawar untuknya, dia membawa roti lembut berkat kerja kerasnya seharian. Mereka bercanda ria, berkejaran, berbaring di bawah sinar matahari yang tenang, membayangkan hari ketika mereka bisa tinggal di kamar sang countess.\nTerbakar. Masa lalu terbakar. Masa depan terbakar. Taman itu, bersama semua kisah dan semua perasaannya, terbakar dengan liarnya.\nAir mata menetes di wajahnya, dan di bawah panasnya kobaran api, air mata itu segera mengering lenyap.\nDia merasakan keindahan. Dalam puisi, rasa sakit dan penyesalan adalah sesuatu yang indah. Dia mencari ke sana kemari, menemukan kertas dan pena yang hampir habis terkikis api.\nRasa syukur, kerinduan mendalam, keengganan berpisah, doa restu, keindahan. Dia ingin mempersembahkan semua hal terindah untuk Colette.\n\"…Untuk Colette. Horla, dari dalam api.\"\nDi akhir lembaran puisi, dia meninggalkan tanda tangan terakhirnya.\nSeratus meter jauhnya, di jalan di seberang taman, Colette seolah merasakan sesuatu. Dia mendongak, kobaran api yang dahsyat terpantul di wajahnya.\nAir mata menetes di wajahnya, dan di bawah panasnya kobaran api, air mata itu segera mengering lenyap."
   },
   CollectionHall_127142_Title = {
     Text = "Syair Terakhir"
@@ -2770,27 +2808,7 @@ Dia pernah bertanya seribu kali di tengah malam, mengapa dia harus menanggung pe
     Text = "Di Balik Hujan Lebat"
   },
   CollectionHall_127164_Desc = {
-    Text = [[
-Ketika pahlawan akhirnya mengakhiri perjalanan besarnya, orang-orang menutup halaman terakhir buku gambar dan tertidur dengan nyenyak. 
-
-Malam panjang akan segera tiba, dan cerita tentang Helot baru saja dimulai. 
-
-Dia berjalan ke utara sepanjang garis pantai yang panjang, melintasi arus mengapung, dan mendaki gunung tinggi, hingga ke ujung tanah yang sangat dingin. 
-Sudah bertahun-tahun sejak perlawanan yang mengejutkan dunia, di mana pun Helot pergi, cuaca baik dan segala sesuatu berjalan dengan baik, antara budak dan tuan terjalin keseimbangan yang halus, perlawanan yang ganas tampak canggung dan konyol. 
-Dia diragukan, diejek, dan akhirnya dilupakan. 
-Tetapi dia tidak pernah membela diri. 
-
-Pejuang Helot datang dan pergi tanpa jejak, dia menanam benih kebebasan dalam perut laut antara daratan. Lima tahun, sepuluh tahun, seratus tahun... 
-Suatu hari, mereka akan menembus tanah, tumbuh subur. 
-
-Tidak ada yang tahu tempat peristirahatan terakhir dari pembunuh Sparta ini, dikatakan bahwa sahabat lamanya, Ibaminonda, mengumpulkan jasadnya. 
-Bertahun-tahun kemudian, ketika kamu melewati sebuah lereng rumput yang dipenuhi bunga melati, mungkin kamu akan melihat sebuah batu nisan kecil, yang tertulis: 
-
-Di bawah rumput ini terkubur seorang pejuang, atau bisa dikatakan 
-dia pernah menjadi seorang pejuang 
-dia adalah putri Pericles yang tua, dan juga kebanggaan pulau Delos 
-Penyair Flaccus memujinya karena keberaniannya dalam bertempur 
-Spartan berambut hitam lebih memahami prestasinya]]
+    Text = "Ketika sang pahlawan akhirnya mengakhiri perjalanan agungnya, orang-orang menutup halaman terakhir buku bergambar dan tertidur lelap.\n\nMalam panjang akan tiba, kisah milik Helot baru saja dimulai.\n\nDia menyusuri garis pantai yang panjang ke arah utara, melintasi aliran sungai, mendaki gunung-gunung tinggi, hingga ke ujung negeri yang membeku.\nTelah bertahun-tahun berlalu sejak pemberontakan yang mengguncang dunia itu. Di mana pun Helot berada, cuaca bersahabat, segalanya serasi, dan keseimbangan rapuh terjalin antara budak dan majikan, membuat pemberontakan yang penuh kekerasan tampak canggung dan menggelikan.\nDia diragukan, dicemooh, dan akhirnya dilupakan.\nNamun dia tak pernah membela diri.\n\nHelot sang prajurit datang dan pergi tanpa jejak, dia menanam benih-benih kebebasan jauh di pedalaman Laut dalam. Lima tahun, sepuluh tahun, seratus tahun……\nSuatu hari nanti, benih-benih itu akan menembus tanah dan tumbuh subur.\n\nTak seorang pun tahu di mana peristirahatan terakhir pembunuh Sparta ini, konon sahabat lamanya, Epaminondas, menguburkan jasadnya.\nBertahun-tahun kemudian, saat kau melewati lereng berumput tempat bunga melati bermekaran, mungkin kau akan melihat sebuah nisan kecil bertuliskan:\n\nDi bawah padang rumput ini berbaring seorang prajurit, atau lebih tepatnya\nDia pernah menjadi seorang prajurit\nDia adalah putri Perikles Tua, dan kebanggaan Pulau Delos\nPenyair Flaccus memuji keberaniannya yang tiada tara dalam pertempuran\nOrang-orang Sparta berambut hitam lebih memahami jasa-jasanya"
   },
   CollectionHall_127164_Title = {
     Text = "Belenggu Terbuka"
@@ -2840,7 +2858,7 @@ Tidurlah, tidurlah, aku juga mencintaimu dalam mimpi.]]
     Text = "Senandung Tidur Senyap"
   },
   CollectionHall_127168_Desc = {
-    Text = "Dia melihat menara gereja meleleh seperti lilin, menetes di sayap putih bersih pastor. Patung santo di kaca patri membusuk dengan kecepatan tinggi menjadi tengkorak, kemudian dalam sekejap mundur menjadi bayi. Bentuk geometris tajam dan bulat melafalkan dari mulut para penganut, memenuhi seluruh aula.\nDia melihat ruang stasiun kereta api terlipat berulang kali menjadi ruang non-Euclidean, dengan platform jauh di kejauhan namun dekat, sementara pintu masuk pemeriksaan yang dekat sangat jauh. Jam di aula berputar berlawanan arah jarum jam, kerumunan seperti tulang kering melangkah mundur seolah ditarik garis tak terlihat, asap ungu pekat mengalir dari langit ke cerobong kereta.\nDia melihat 'Kosong' di hutan menjadi bentuk nyata, pohon, batu, dan sulur hanya garis tepi setengah transparan yang menggambarkan 'Kosong'. Bulu angsa adalah mosaik warna yang terus berubah, di mana mereka berenang, danau membeku menjadi kaca berwarna setengah transparan. Di bawah bangku pasangan yang berpelukan, bayangan cerah berwarna oranye mencoba menggigit pergelangan kaki pemiliknya.\nDia melihat not-not di aula opera menabrak penonton seperti hujan, dia melihat kuburan bergetar perlahan, seperti kulit monster besar yang bernapas……\nDia melihat banyak sekali. Dia memberi tahu ibunya, gurunya, temannya tentang apa yang dilihatnya, dia melukis apa yang dilihatnya. Dia ingin membawa dunia yang dilihatnya ke depan orang-orang, tetapi orang-orang di sekitarnya semakin sedikit, satu dunia semakin jauh darinya.\nNamun mengapa? Dia hanya mencatat apa yang dia lihat. Pikman tidak bisa memahami itu.\nPikman yang sedih berdiri di depan cermin. Dia melihat seekor ghoul tersenyum lebar dengan gigi tajam ke arahnya.\n\"Tidak ada yang lebih penting daripada melihat yang nyata. Kegilaan, Kekacauan, Serakah…… Ingin melihatnya, Pikman?\"\nPikman yang tercerahkan tersenyum padanya, melangkah ke dalam cermin itu.\nDia hanya ingin menyaksikan kebangkitan yang paling ekstrem dari kegilaan yang nyata, dan dengan setia menggambarkannya di atas kanvasnya.\nDia bukan manusia, dan bukan juga ghoul.\nDia hanyalah pelukis realis Pikman."
+    Text = "Dia melihat menara gereja meleleh seperti lilin, menetes ke sayap putih sang pastur. Gambar orang suci di kaca patri membusuk dengan sangat cepat menjadi tengkorak, lalu dalam sekejap mundur kembali menjadi bayi. Bentuk-bentuk geometris tajam dan membulat dilantunkan dari mulut para umat, menumpuk memenuhi seluruh aula.\nDia melihat ruang stasiun kereta terlipat berulang kali menjadi ruang non-Euclidean; peron di kejauhan tampak begitu dekat di depan mata, sedangkan gerbang tiket di dekatnya terasa tak terjangkau. Jam dinding di aula berputar berlawanan arah jarum jam, kerumunan orang yang menyerupai tulang kering berjalan mundur seolah ditarik oleh benang-benang tak terlihat, dan kabut tebal sewarna violet melayang dari awan ke dalam cerobong asap kereta api.\nDia melihat \"kehampaan\" di hutan memadat menjadi wujud nyata, di mana pepohonan, bebatuan, dan tanaman merambat hanyalah garis luar semi-transparan yang digambar oleh batas \"kehampaan\" tersebut. Bulu-bulu angsa berupa petak-petak warna mosaik yang terus berubah; di mana pun mereka berenang lewat, air danau membeku menjadi kaca berwarna semi-transparan. Di bawah bangku tempat pasangan bersandar mesra, sesosok bayangan berwarna jingga terang sedang mencoba menggerogoti pergelangan kaki tuannya.\nDia melihat not-not musik di gedung opera menghujani bangku penonton, dia melihat pemakaman berombak lembut bagaikan permukaan kulit monster raksasa yang sedang bernapas……\nDia melihat banyak hal, teramat banyak. Dia menceritakan apa yang dilihatnya kepada ibu, guru, dan teman-temannya; dia melukiskan apa yang dilihatnya ke dalam lukisan. Dia ingin membawa dunia di matanya ke hadapan orang-orang, namun orang di sekitarnya semakin berkurang, dan satu dunia semakin menjauh darinya.\nNamun mengapa bisa begitu? Dia hanya mencatat apa yang dilihatnya. Pickman memikirkannya berkali-kali namun tetap tak bisa mengerti.\nPickman yang bersedih berdiri di depan cermin. Dia melihat seekor ghoul menyeringai padanya dengan mulut penuh taring tajam.\n\"Tidak ada yang lebih penting daripada menyaksikan kenyataan. Kegilaan, kekacauan, keserakahan… mau pergi melihatnya, Pickman?\"\nPickman yang telah tercerahkan tersenyum padanya, lalu melangkah memasuki cermin itu.\nDia hanya ingin menyaksikan sendiri kenyataan gila yang paling ekstrem, dan melukiskannya dengan setia di atas kanvasnya.\nDia bukan manusia, bukan pula ghoul.\nDia hanyalah Sang Pelukis realis, Pickman."
   },
   CollectionHall_127168_Title = {
     Text = "Paradoks Realisme"
@@ -2900,10 +2918,10 @@ Kadang-kadang, di dekat Mosk, terlihat seekor berang-berang yang memakai topi My
   },
   CollectionHall_129601_Title = {Text = "Mosk"},
   CollectionHall_129803_LockTip = {
-    Text = "Perlu menyelesaikan salah satu level dari acara terbatas \"Kereta Kesukacitaan yang Melaju Kencang: Berangkat Kereta\""
+    Text = "Perlu menyelesaikan tahap mana pun dalam event terbatas \"Kereta Kesukacitaan yang Melaju Kencang: Kereta Berangkat\""
   },
   CollectionHall_129803_Title = {
-    Text = "Kereta Kesukacitaan yang Melaju Kencang: Berangkat"
+    Text = "Kereta Kesukacitaan yang Melaju Kencang: Kereta Berangkat"
   },
   CollectionHall_129810_Desc = {
     Text = [[
@@ -3104,7 +3122,7 @@ Sebagai gantinya, Dia tak akan pernah lagi bisa menelan seekor krill.]]
   },
   CollectionHall_133769_Title = {Text = "Tenggelam"},
   CollectionHall_133770_Desc = {
-    Text = "Para penumpang yang terhormat, selamat datang!\nFestival Tahun Baru segera tiba. Dalam momen indah berkumpulnya keluarga dan menyambut tahun baru ini, seluruh awak kereta kami menyampaikan Blessing yang paling tulus kepada Anda yang menempuh perjalanan jauh Kegilaan untuk Kembali ke Kampung Halaman dengan penuh kelelahan —\nSelamat menikmati Festival Tahun Baru, semoga keluarga penuh Kesukacitaan, melaju kencang sepanjang jalan, dan semua hal berjalan lancar! <(￣︶￣)↗[GO!]"
+    Text = "Salam, para penumpang!\nFestival Doa Tahun Baru segera tiba. Pada saat yang indah ini, ketika keluarga berkumpul dan tahun lama berganti dengan yang baru, seluruh awak kereta ini menyampaikan doa tulus kepada Anda yang menempuh perjalanan jauh untuk pulang kampung, lelah di perjalanan—\nSemoga Festival Doa Tahun Baru Anda penuh sukacita, keluarga Anda bahagia, perjalanan Anda melaju lancar, dan segala urusan Anda berjalan baik!<(￣︶￣)↗[GO!]"
   },
   CollectionHall_133770_LockTip = {
     Text = "Selesaikan Rekam Jejak Satuan Tugas\"Kereta yang menuju Doa Tahun Baru\""
@@ -3230,7 +3248,7 @@ Dari balik angin terdengar Panggilan dari kejauhan, melampaui waktu yang panjang
     Text = "Selesaikan Koneksi Multidimensi \"Benih Cinta yang Terlupakan\""
   },
   CollectionHall_142156_Title = {
-    Text = "忘却の彼方"
+    Text = "忘却の彼方(Lagu Kelupaan-いとうかなこ Ver.)"
   },
   CollectionHall_142157_Desc = {
     Text = [[
@@ -3344,7 +3362,7 @@ Di dalam mimpi yang baru, di musim semi awal ketika benih-benih lembut mulai ber
     Text = "Lonceng kematian telah berdentang, sang pengkhianat mempersembahkan pertunjukan paling gila.\nBenang-benang tak terhitung, akan merajut akhir seperti apa—\nkamulah yang menentukan."
   },
   CollectionHall_143468_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bab Bintang 5-11 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\" pada tingkat kesulitan Keras"
   },
   CollectionHall_143468_Title = {
     Text = "Merajut Akhir Bersama"
@@ -3356,7 +3374,7 @@ Melewati koridor yang panjang, melangkah ke atas panggung abadi.
 Kamu adalah seluruh pertunjukan, satu-satunya pemeran utama.]]
   },
   CollectionHall_143469_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143469_Title = {
     Text = "Spiral Tanpa Akhir"
@@ -3368,7 +3386,7 @@ Namun mereka semua adalah Dia.
 Ini adalah pertunjukan solo milik Dia yang tidak pernah Tirai ditutup.]]
   },
   CollectionHall_143470_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143470_Title = {
     Text = "Pertunjukan Monolog"
@@ -3381,7 +3399,7 @@ Act III: Memutuskan
 Begitu berulang, begitu berulang......]]
   },
   CollectionHall_143471_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bab Bintang 5-11 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\" pada tingkat kesulitan Keras"
   },
   CollectionHall_143471_Title = {
     Text = "Drama Tiga Babak"
@@ -3392,7 +3410,7 @@ Tidak lebih dari seorang pemuda yang penuh Kegilaan, yang menembak di sebuah sud
 Setidaknya pada saat itu, Semua orang berpikir demikian.]]
   },
   CollectionHall_143472_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143472_Title = {
     Text = "Prolog Api Perang"
@@ -3406,7 +3424,7 @@ Kamu menutupi dirimu, menyembunyikan wajahmu,
 namun tetap bersinar untukku......]]
   },
   CollectionHall_143473_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bab Bintang 5-11 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\" pada tingkat kesulitan Keras"
   },
   CollectionHall_143473_Title = {
     Text = "Wahai nasib, betapa kejamnya kamu"
@@ -3418,7 +3436,7 @@ Selamat tinggal, di bawah tatapan nasib.
 Sang tokoh utama cerita, akan melangkah menuju perjalanan baru.]]
   },
   CollectionHall_143474_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bab Bintang 5-11 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\" pada tingkat kesulitan Keras"
   },
   CollectionHall_143474_Title = {
     Text = "Dan Aku Masih Bernyanyi"
@@ -3427,7 +3445,7 @@ Sang tokoh utama cerita, akan melangkah menuju perjalanan baru.]]
     Text = "Sayangku, mari kita manfaatkan semangat dari minuman ini, dan menari bersama sekali lagi."
   },
   CollectionHall_143475_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143475_Title = {
     Text = "Pesta Sedikit Mabuk"
@@ -3438,7 +3456,7 @@ Penonton meneteskan air mata untuk perpisahan, juga untuk reuni.
 Sementara para terpidana di tengah panggung, sudah sepatutnya saling memberikan tepuk tangan untuk satu sama lain.]]
   },
   CollectionHall_143476_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bab Bintang 5-11 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\" pada tingkat kesulitan Keras"
   },
   CollectionHall_143476_Title = {
     Text = "Tahanan Menutup Tirai"
@@ -3449,7 +3467,7 @@ Orang-orang suka menyalahkan sebuah perang pada Raungan Senjata.
 Namun nasib akan menertawakan hal itu, karena ini adalah penipuan diri seluruh umat manusia.]]
   },
   CollectionHall_143477_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143477_Title = {
     Text = "Saat Kupu-Kupu Mengepakkan Sayapnya"
@@ -3458,7 +3476,7 @@ Namun nasib akan menertawakan hal itu, karena ini adalah penipuan diri seluruh u
     Text = "Pertunjukan tanpa epilog tidaklah lengkap.\nSedikit mengubah dialog, menyesuaikan latar, mengganti pemain — setiap pertunjukan ulang adalah babak yang sepenuhnya baru."
   },
   CollectionHall_143478_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bab Bintang 5-11 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\" pada tingkat kesulitan Keras"
   },
   CollectionHall_143478_Title = {
     Text = "Variasi Pertunjukan Ulang"
@@ -3469,7 +3487,7 @@ Ujung pena berlari di atas kertas putih, mengejar kata-kata, dan kata-kata itu m
 Semua ini, terjadi sebelum Kamu membuka setiap buku.]]
   },
   CollectionHall_143479_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143479_Title = {
     Text = "Hal yang Akan Ditentukan, Hal yang Telah Ditentukan"
@@ -3478,14 +3496,14 @@ Semua ini, terjadi sebelum Kamu membuka setiap buku.]]
     Text = "Sedikit bitter, 20ml vermouth manis, sedikit sherry, tambahkan es batu lalu aduk rata — ini adalah segelas aperitif terbaik, sekaligus sebuah pertunjukan yang telah dipentaskan lima ratus kali."
   },
   CollectionHall_143480_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143480_Title = {Text = "Adonis"},
   CollectionHall_143481_Desc = {
     Text = "Kamu menjadikan nasib sebagai badut, maka Kamu tidak akan diperbudak oleh nasib.\nSambutlah Dia dengan tawa yang tak pernah berhenti, mari kita bersama memanggil nama-Nya —\nKesukacitaan."
   },
   CollectionHall_143481_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bab Bintang 5-11 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\" pada tingkat kesulitan Keras"
   },
   CollectionHall_143481_Title = {
     Text = "Kedatangan Badut Istana"
@@ -3496,7 +3514,7 @@ Semua ini, terjadi sebelum Kamu membuka setiap buku.]]
 "......Namun kebencian ini juga membakar diriku sendiri, karena, aku juga mencintaimu."]]
   },
   CollectionHall_143482_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bab Bintang 5-11 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\" pada tingkat kesulitan Keras"
   },
   CollectionHall_143482_Title = {
     Text = "Elegi Hantu Pembalas Dendam"
@@ -3505,7 +3523,7 @@ Semua ini, terjadi sebelum Kamu membuka setiap buku.]]
     Text = "Dunia memberimu tak terhitung persimpangan untuk dipilih, namun semuanya Gabung pada satu titik yang sama — bernama Kehancuran, bernama akhir segalanya."
   },
   CollectionHall_143483_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143483_Title = {
     Text = "Salinan Dunia"
@@ -3514,7 +3532,7 @@ Semua ini, terjadi sebelum Kamu membuka setiap buku.]]
     Text = "Tirai naik turun, pertunjukan silih berganti, namun dia masih berada di dalam teater — dia adalah penulis naskah, Penonton, sekaligus pemain.\nWahai nyonya nasib, betapa kejamnya dirimu, selamanya bungkam, namun mengapa pula kau meneteskan air mata?"
   },
   CollectionHall_143484_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143484_Title = {
     Text = "Pertunjukan Takdir yang Terjalin"
@@ -3526,7 +3544,7 @@ Tidak ada manusia yang bisa menjawab, tidak ada dewa yang mampu menjawab.
 Namun setidaknya, penderitaan yang tak terbatas pun akan ikut lenyap.]]
   },
   CollectionHall_143485_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143485_Title = {
     Text = "Pertunjukan Penghujatan nasib"
@@ -3537,7 +3555,7 @@ Wajah-wajah yang berkeliaran di dunia, begitu nyata dan tampak bebas, tidak lebi
 Setiap gerak-gerik, semuanya ditarik oleh benang nasib.]]
   },
   CollectionHall_143486_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143486_Title = {
     Text = "Benang Semua Makhluk"
@@ -3546,7 +3564,7 @@ Setiap gerak-gerik, semuanya ditarik oleh benang nasib.]]
     Text = "Setelah Mimpi berakhir, segalanya akan menghilang, benar-benar Lupakan — perkebunan, kebun bunga, nyanyian, lukisan......\nItu adalah Musim Semi yang tidak pernah ada."
   },
   CollectionHall_143487_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143487_Title = {
     Text = "Mimpi Indah Musim Semi yang Dipintal"
@@ -3557,7 +3575,7 @@ Musik gesek perlahan mengalun, Pembantu berdendang.
 Orang di balik layar melangkah ke depan panggung, dia membungkuk kepadamu, mengundangmu untuk Menyaksikan jalur takdir yang telah ditentukan.]]
   },
   CollectionHall_143488_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143488_Title = {
     Text = "Membuka Kerudungnya"
@@ -3568,7 +3586,7 @@ Ini adalah tarian improvisasi yang hanya bisa ditampilkan sekali seumur hidup.
 Tapi tidak apa-apa, ia akan beruntung menjadi contoh, terpatri selamanya.]]
   },
   CollectionHall_143489_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143489_Title = {
     Text = "Drama Tari: \"Kematian Angsa\""
@@ -3579,7 +3597,7 @@ Tirai terbuka, karakter-karakter absurd bergantian muncul.
 Mereka bernyanyi, mereka menari, sebelum nasib tiba, dengan gigih mempersembahkan pertunjukan di atas panggung, meskipun akhir cerita telah lama tertulis.]]
   },
   CollectionHall_143490_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143490_Title = {
     Text = "Duet Saat Tirai Terangkat"
@@ -3590,7 +3608,7 @@ Demi menjaga segalanya tetap pada jalurnya, selalu ada sesuatu yang harus dising
 Keberadaan yang tidak terpilih, semuanya jatuh ke dalam jurang yang gelap gulita, ratapan dan makian mereka, pada akhirnya tidak ada yang mendengar.]]
   },
   CollectionHall_143491_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143491_Title = {
     Text = "\"Saya\" yang Ditinggalkan"
@@ -3599,7 +3617,7 @@ Keberadaan yang tidak terpilih, semuanya jatuh ke dalam jurang yang gelap gulita
     Text = "Mati seperti ini, sungguh indah. Dia berpikir."
   },
   CollectionHall_143492_LockTip = {
-    Text = "Selesaikan Operasi Bab Bintang 5-16 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   CollectionHall_143492_Title = {
     Text = "Penebusan yang Paling Indah"
@@ -3764,12 +3782,6 @@ Pejuang paling murni itu, mengejar bayangan musuh-musuh tangguh, menjelajahi set
   CollectionHall_146412_Title = {
     Text = "Hingga Cetus Runtuh"
   },
-  CollectionHall_146867_LockTip = {
-    Text = "Perlu menyelesaikan aktivitas terbatas \"Teks Sementara\"di salah satu stage"
-  },
-  CollectionHall_146867_Title = {
-    Text = "Teks sementara"
-  },
   CollectionHall_147491_LockTip = {
     Text = "Perlu menyelesaikan aktivitas terbatas \"Teks Sementara\"di salah satu stage"
   },
@@ -3883,20 +3895,29 @@ Ia akan menggunakannya untuk mencairkan seluruh gunung salju.]]
   CollectionHall_148163_Title = {
     Text = "Kala Gunung Bersuka-ria"
   },
+  CollectionHall_148958_LockTip = {
+    Text = "Perlu Menyelesaikan tahap Tingkat mana pun dari event terbatas \"Jika Kejayaan Sirna: Perjalanan Mencari Cawan Suci\""
+  },
+  CollectionHall_148958_Title = {
+    Text = "Jika Kejayaan Sirna: Perjalanan Mencari Cawan Suci"
+  },
   CollectionHall_149045_Desc = {
-    Text = "\"Pakailah karangan bunga ini, inilah upacara penghargaanmu, ksatria kecilku yang terkasih.\"\nSaat bunga daisy mekar di seluruh padang, selalu ada prajurit malas yang berdalih menjaga, mengajak sang pemuda berkeliaran di sini.\nPerhiasan yang dianyam dari bunga paling umum di Kadipaten Aquitaine, diletakkan perlahan di atas rambut keemasan.\n\"Tuan, mungkin… kita seharusnya berlatih?\"\nSang pemuda berkata demikian, namun dengan patuh memakai karangan bunga putih bersih itu dengan benar.\nTanaman kecil ini selalu bermandikan cahaya, dan di negeri sang pemuda, ia pun menjadi lambang harapan.\nSaat membuka mata kembali, gambaran-gambaran cerah itu telah tiada.\nKuda perang meringkik, musuh menyerbu dengan meremehkan, di antara ribuan pasukan, ia hanya seorang diri.\nKemudian, keributan yang memekakkan telinga tiba-tiba berhenti—\nAir pasang hitam mengalir masuk ke dalam jiwanya.\nMenyusul kemudian adalah suara robek tombak yang menembus daging, suara darah yang mengalir deras, suara ratapan musuh.\nRasa hina di wajah-wajah itu lenyap tanpa bekas, digantikan oleh ketakutan dan kemunduran yang menyelimuti segalanya.\nNamun sang pemuda hanya secara mekanis mengangkat tangan, menusuk, mencabut, lalu mengangkat kembali.\nHingga prajurit terakhir roboh.\nDebu dan asap menyembunyikan wajah-wajah tak terhitung, puing-puing penakluk dan yang ditaklukkan menumpuk di tanah, tak lagi berbeda.\nBayangan melilit punggungnya, mengejek: \"Teruskan. Jatuhkan tombakmu, sekali lagi.\"\n\"Antara pelindung dan penghancur, sejatinya hanya ada satu garis tipis. Kini, kau telah membuat pilihanmu.\"\nKegelapan menutupi langit, darah meresap ke dalam bumi.\nIa memandang ke padang jauh di sana — hanya dalam semalam yang singkat, tempat itu selamanya kehilangan warna masa lalunya.\nAngin menerpa ujung baju sang pemuda, juga menyapu padang rumput yang masih tersisa itu.\nDi tengah keheningan malam, di sudut yang bahkan iblis pun tidak tahu, setitik putih bersih yang nyaris tak terlihat masih tersisa di sudut matanya.\nItulah bunga daisy terakhir di negeri ini, tumbuh diam-diam di tempat yang tak ada yang peduli.\nMeski telah ternoda warna merah, tangkainya membungkuk, namun ia belum juga roboh."
+    Text = "\"Kenakan karangan bunga ini dengan benar. Inilah upacara penganugerahan gelarmu, kesatria kecilku tersayang.\"\nSaat bunga aster bermekaran di seluruh padang, selalu ada prajurit malas yang berlindung di balik alasan mengawal, lalu mengajak sang pemuda berkeliling di sini.\nAksesori dari bunga yang paling umum di Wilayah Kekuasaan Aequidan itu diletakkan dengan lembut di rambut keemasannya.\n\"Tuan, mungkin... kita sebaiknya berlatih?\"\nBegitulah kata sang pemuda, tetapi ia tetap dengan patuh membetulkan karangan bunga putih bersih itu di kepalanya.\nTumbuhan mungil ini selalu bermandikan cahaya, dan di negeri sang pemuda, ia juga merupakan lambang harapan.\nKetika ia membuka mata lagi, pemandangan cerah itu sudah tak lagi ada.\nKuda perang meringkik. Musuh menyerbu dengan angkuh. Di tengah ribuan pasukan, ia hanya seorang diri.\nLalu, keributan yang memekakkan telinga itu mendadak terhenti—\nGelombang hitam membanjiri jiwanya.\nLantas terdengar suara tombak panjang merobek daging, gemuruh Darah yang mengalir, dan rintihan musuh.\nRaut angkuh di wajah-wajah itu lenyap, digantikan oleh ketakutan dan keinginan untuk mundur yang memenuhi segala penjuru.\nSementara sang pemuda hanya mengangkat tangan dengan gerakan mekanis: menusuk, menarik, lalu mengangkatnya kembali.\nHingga prajurit terakhir tumbang.\nAsap dan debu menelan begitu banyak wajah. Jasad para penakluk dan mereka yang ditaklukkan bertumpuk di tanah, tak lagi dapat dibedakan.\nBayangan melilit punggungnya, lalu mengejek: \"Teruskan. Ayunkan tombakmu, sekali lagi.\"\n\"Di antara pelindung dan penghancur, jaraknya memang hanya setipis rambut. Kini, kau telah menentukan pilihanmu.\"\nKegelapan menutupi langit, Darah meresap ke dalam bumi.\nIa menatap padang di kejauhan—hanya dalam semalam, tempat itu kehilangan warna-warnanya untuk selama-lamanya.\nAngin mengibaskan ujung pakaian sang pemuda, juga menyapu hamparan rumput yang mujur masih tersisa itu.\nDi tengah malam yang sunyi, di sudut yang bahkan tak diketahui iblis, secercah putih murni yang nyaris tak terlihat masih tertinggal di dasar matanya.\nItulah bunga aster terakhir di negeri ini, tumbuh diam-diam di tempat yang tak dipedulikan siapa pun.\nMeski ternoda merah dan batangnya bengkok, bunga itu tetap tak tumbang."
   },
   CollectionHall_149045_Title = {
-    Text = "Dan Bunga Daisy Masih Pemekaran"
+    Text = "Menuju Sang Surya"
+  },
+  CollectionHall_149758_Title = {
+    Text = "Kisah Lima Hari"
   },
   CollectionHall_149759_Desc = {
     Text = "<Title:Pengantar>\nOgier akhirnya mengakui bahwa usia dan kekuatannya belum cukup untuk menjadi ksatria pelindung negeri.\nDi dunia ini, ia tidak mendapatkan dukungan yang sangat ia butuhkan.\nMaka, atas bujukan sang putri, ia kembali ke wilayah kekuasaan ayahnya dan hidup layaknya tuan muda bangsawan biasa.\n\nKetika api perang menyerang, Ogier yang tak mampu melepaskan identitas ksatrianya bergegas kembali ke istana, namun sudah terlambat.\nSang putri menghancurkan dirinya sendiri dengan cara yang paling kejam; tak satu pun rekan yang ia kenal selamat — mereka tetap bertahan hingga detik terakhir.\nKetika pasukan musuh menerobos masuk ke istana yang sudah hancur dan hendak menjarahnya, ia tak mampu menahan amarah dan kesedihan, lalu memilih menyerahkan tubuhnya kepada kekuatan kegelapan yang penuh godaan itu.\nMusuh tak sempat menyusun kembali formasi mereka, semuanya tewas di tangannya, namun setelah membalas dendam, sang pemuda tak merasakan sedikit pun kelegaan.\n\nBayangan gelap menguasai raganya, mencemari jiwanya, dan dalam hari-hari yang penuh kebingungan itu, ia melakukan banyak kesalahan.\n\n— Membunuh, merusak, melakukan segala hal yang melanggar sumpahnya... hingga seberkas cahaya matahari membangunkannya dari kehampaan yang tak bertepi.\n\nMungkin, memulai penyesalan sekarang masih belum terlambat.\nIa masih punya kesempatan untuk kembali mengangkat tombak dan perisai, berjuang demi menjaga kebajikan."
   },
   CollectionHall_149759_LockTip = {
-    Text = "Buka setelah Awaken \"Sumpah Terpatahkan·Ogier\""
+    Text = "Terbuka setelah Awaken \"Ogier: Oathbound\""
   },
   CollectionHall_149759_Title = {
-    Text = "Sumpah Palsu·Ogier"
+    Text = "Ogier: Oathbound"
   },
   CollectionHall_149927_LockTip = {
     Text = "Menyelesaikan tahap Operasi Bab Bintang 6-1 untuk membuka"
@@ -3909,6 +3930,382 @@ Ia akan menggunakannya untuk mencairkan seluruh gunung salju.]]
   },
   CollectionHall_149928_Title = {
     Text = "Malam Badai Salju"
+  },
+  CollectionHall_150428_Desc = {
+    Text = "Vivian bukan bagian dari kelompok ini. Sejak dulu dia sudah tahu itu. Pikiran mereka terlalu lamban, dan terlalu banyak hal yang mereka khawatirkan. Mungkin dia bisa menangani hubungan yang begitu rumit, tetapi semua itu adalah hal yang paling, paling, paling tidak penting.\nSesekali, gagasan-gagasan aneh muncul di benaknya: dunia adalah kuali raksasa, dan segala sesuatu yang lain adalah bahan untuk meracik ramuan. Semua itu akan menyuling kehormatan, membekukan sejarah, meramu cinta, hingga pada akhirnya, setelah waktu yang panjang, menghasilkan kepahitan abadi.\nJika tidak, mengapa semua hal yang menyenangkan berbahaya, sementara untuk mendapatkan imbalan yang indah, orang harus melalui kesukaran yang tak terbayangkan?\nDi dunia ini, hanya tidur yang manis dan dapat dipercaya, ganjaran termudah bagi semua makhluk hidup.\nJadi, saat kuil memilihnya, dia sama sekali tidak terkejut.\nDia begitu enggan berurusan dengan manusia, sudah sewajarnya dia menggunakan kekuatan-Nya untuk menciptakan buah yang pahit.\nRamuan atau racun. Pilih salah satu, lalu sekali seumur hidup, kau bisa memilih yang satunya lagi.\n\"Kesempatan ini hanya datang sekali seumur hidup, lho.\"\n\"Penujum\" yang bersembunyi dalam bayangan terkekeh-kekeh.\n—Dia memilih ramuan.\n\"Penujum\" yang terpaksa berbagi kekuatan dengannya melompat ke pelukannya, lalu berkoak-koak marah.\n\"Kau menipuku! Dasar penipu bermuka dua! Dengan sifat muram yang kau tunjukkan diam-diam, seharusnya kau memilih racun tanpa ragu, mengarungi jalan terlarang seumur hidup, menjadi penyihir mengerikan yang ditakuti semua orang, lalu tanpa sengaja menemukan penebusan jiwa, tergerak oleh perasaan mendalam, dan akhirnya menggunakan kesempatan sekali seumur hidup ini untuk meracik ramuan demi menyelamatkan orang.\"\n\"Lalu aku akan memberitahumu bahwa kesempatan ini palsu, dan membiarkan kau serta Dia mati dalam keputusasaan. Seharusnya memang begitu!\"\n\"Jadi, sebenarnya, apa pun pilihanku, aku hanya bisa meracik racun?\"\n\"Tentu tidak. Ini kontrak sungguhan, bahkan aku pun tak bisa melanggarnya.\"\n\"Kalau begitu… jadi sebenarnya, aku juga tidak punya kesempatan untuk meracik racun?\"\n\"Penujum\" tak menjawab. Oh, tentu Dia masih punya kesempatan: orang yang sepanjang hidupnya meracik ramuan, saat akhirnya memutuskan untuk mengentalkan sedikit kepahitan.\nItu pasti akan menjadi sebotol racun yang luar biasa."
+  },
+  CollectionHall_150428_Title = {
+    Text = "Teka-Teki Penujum"
+  },
+  CollectionHall_150831_Desc = {
+    Text = [[
+<Title:Pengenalan>
+Naraka, dalam bahasa Sansekerta berarti "neraka". Tenang dan dapat diandalkan, dengan kekuatan kaki yang luar biasa, ia dulunya adalah seorang pemandu Sherpa yang terpercaya.
+Utusan iblis meminjam kedua kakinya untuk mencapai puncak tertinggi umat manusia, mewujudkan prestasi yang tak terjangkau oleh kebanyakan orang seumur hidup mereka.
+Dibandingkan dengan iblis kacau atau dewa langit tinggi, ia berasal dari kalangan rendah, individu yang kecil dan lemah, sehingga tidak ada seorang pun yang pernah mendengar keinginannya sendiri.
+Bahkan di dunia di mana iblis tidak ada sekalipun.]]
+  },
+  CollectionHall_150831_LockTip = {
+    Text = "Menyelesaikan tahap Operasi Bab Bintang Bab 6 \"Kala Gunung Bersuka-ria\" untuk membuka"
+  },
+  CollectionHall_150831_Title = {Text = "Naraka"},
+  CollectionHall_150832_Desc = {
+    Text = [[
+<Title:Pengenalan>
+Seorang arkeolog biasa yang telah mendaki banyak puncak berbahaya bersama suaminya seorang pendaki gunung. Kepribadiannya yang lembut dan penuh perhatian, bagaikan secangkir cokelat panas di malam musim dingin, telah menghangatkan hati dan tangan banyak musafir.
+Setelah suaminya menghilang dalam pendakian menuju puncak Everest, ia melewati banyak hari dan malam yang penuh kebingungan, hingga akhirnya dengan tekad bulat memulai perjalanan mencari jasad sang kekasih.
+Ia memahami sejarah, memahami keberanian, memahami cinta, dan memahami arti berhenti pada saat yang tepat. Titik akhir hidupnya, ditentukan oleh pilihannya sendiri.
+Ia telah melampaui para dewa.]]
+  },
+  CollectionHall_150832_LockTip = {
+    Text = "Menyelesaikan tahap Operasi Bab Bintang Bab 6 \"Kala Gunung Bersuka-ria\" untuk membuka"
+  },
+  CollectionHall_150832_Title = {Text = "Evelyn"},
+  CollectionHall_151261_Desc = {
+    Text = [[
+Wahai orang yang tertidur dalam kegelapan, dengarkanlah panggilanku.
+
+Dunia tempat kau pernah hidup telah diserang oleh kegelapan bernama kelupaan, dan jejak keberadaanmu sedang ditelan serta dihapus oleh kekacauan yang hening.
+
+Baik di masa lalu yang teramat jauh, masa lampau saat daratan belum tercipta, maupun di saat yang begitu dekat, dalam kurun waktu lebih dari tiga ratus tahun setelah Air Bah Besar, arus pasang hitam merambah ke mana-mana tanpa terkecuali. Jiwamu telah dibasuh oleh air pasang hitam, menyisakan tetesan-tetesan perak yang berkilau.
+
+Itulah cahaya yang menuntun jalan di depan.
+
+Kami berdoa memohon kebangkitanmu, memohon hubunganmu dengan para perintis, memohon agar pancaran cahaya jiwamu menempa fondasi perjalanan peradaban, melampaui kegelapan dan akhirnya mencapai keabadian.
+
+Semoga Kunci Perak menuntun kita.]]
+  },
+  CollectionHall_151261_Title = {
+    Text = "Dari kegelapan ke kegelapan"
+  },
+  CollectionHall_151907_LockTip = {
+    Text = "Selesaikan tahap mana pun dalam acara terbatas waktu \"Kemudian, Tiada Yang Tersisa: Malam Misteri Pembunuhan\""
+  },
+  CollectionHall_151907_Title = {
+    Text = "Malam Misteri Pembunuhan"
+  },
+  CollectionHall_151959_LockTip = {
+    Text = "Terbuka setelah Menyelesaikan tahap Tingkat mana pun dari Yang berkelana \"Kisah Lima Hari\""
+  },
+  CollectionHall_151959_Title = {
+    Text = "Tersesat di Persimpangan"
+  },
+  CollectionHall_152145_Desc = {
+    Text = [[
+Kelinci adalah makhluk yang ganas. Di balik penampilannya yang menggemaskan, tersembunyi watak yang garang.
+Sayangnya, jarang ada yang menyadari hal ini sebelum melakukan kontak dekat.]]
+  },
+  CollectionHall_152145_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\" pada tingkat kesulitan Keras"
+  },
+  CollectionHall_152145_Title = {
+    Text = "Lubang Kelinci"
+  },
+  CollectionHall_152146_Desc = {
+    Text = [[
+Sst. Jangan mengejutkannya.
+Secuil waktu yang sempit dan singkat ini adalah satu-satunya hal yang bisa kita genggam di malam yang panjang ini.]]
+  },
+  CollectionHall_152146_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152146_Title = {
+    Text = "Obrolan Malam"
+  },
+  CollectionHall_152147_Desc = {
+    Text = [[
+Alam semesta membentang lebih dari ribuan bahkan laksaan tahun, Bintang Terasing terbentang lebih dari ribuan bahkan jutaan li.
+Dua sosok dirinya dari dua dunia, saling bernyanyi berbalasan dari kejauhan melintasi permukaan danau yang bagaikan rembulan terang.]]
+  },
+  CollectionHall_152147_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152147_Title = {
+    Text = "Duet Kosmik"
+  },
+  CollectionHall_152148_Desc = {
+    Text = "Kepercayaan adalah sebuah kutukan, kau tidak pernah tahu apakah tangan yang terulur dengan sukarela akan disambut jabat tangan hangat atau bilah pisau penuh kewaspadaan."
+  },
+  CollectionHall_152148_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152148_Title = {
+    Text = "kutukan Kepercayaan"
+  },
+  CollectionHall_152149_Desc = {
+    Text = [[
+Pisau yang digenggam di tangan memberimu kemampuan untuk meraih kebebasan;
+Madu yang dioleskan di bibir adalah caramu untuk bertahan hidup seorang diri.
+Di tahap kehidupan mana pun kau berada, jangan lupakan nasihat sang "senior".]]
+  },
+  CollectionHall_152149_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\" pada tingkat kesulitan Keras"
+  },
+  CollectionHall_152149_Title = {
+    Text = "Pisau dan Madu"
+  },
+  CollectionHall_152150_Desc = {
+    Text = "Kesempurnaan hidup di dunia fana tidak pernah berada di puncak seribu pegunungan, melainkan di balik jendela kecil, berkumpul hangat bersama keluarga."
+  },
+  CollectionHall_152150_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152150_Title = {
+    Text = "Kesempurnaan Duniawi"
+  },
+  CollectionHall_152151_Desc = {
+    Text = [[
+Bendera doa bergulung-gulung ditiup badai salju, permohonan sang musafir membubung ke puncak gunung salju bersama kepulan asap tipis dari ranting pohon murbei yang terbakar.
+Semoga Dewi Gunung Salju memaafkan semua penghujat.]]
+  },
+  CollectionHall_152151_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152151_Title = {
+    Text = "Kibaran Bendera Doa"
+  },
+  CollectionHall_152152_Desc = {
+    Text = [[
+Wahai manusia yang lahir dari dosa asal, janganlah menyeberangi sungai itu.
+Menelusuri ke sumbernya, melawan arus ke hulu, kita semua terlahir di tanah surga tanpa dosa yang sama.]]
+  },
+  CollectionHall_152152_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152152_Title = {
+    Text = "Bulu Tanpa Dosa"
+  },
+  CollectionHall_152153_Desc = {
+    Text = [[
+Datanglah, musafir yang kesepian.
+Di puncak seribu pegunungan bersalju itu, ada seorang dewi yang mampu mengabulkan segala permohonan, membelai kegelisahan dan kerinduan setiap pengunjung dengan welas asihnya.
+Jangan ragu, musafir yang membisu.
+Jika sebuah mimpi besar pada akhirnya akan sirna, marilah kita bersama-sama menjelma menjadi hujan perak yang membasahi dunia itu.]]
+  },
+  CollectionHall_152153_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152153_Title = {
+    Text = "Puncak Seribu Gunung Bersalju"
+  },
+  CollectionHall_152154_Desc = {
+    Text = [[
+Apa perbedaan antara satu kebohongan dengan kebohongan lainnya? Cacing kecil tidak bisa membedakannya.
+Lagipula, di rumah yang sangat dingin membeku, dengan perapian yang selalu padam tersiram kebocoran langit-langit itu, tidak pernah ada yang mengajarinya aturan tersirat dalam bahasa.]]
+  },
+  CollectionHall_152154_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152154_Title = {
+    Text = "Aturan Tak Tertulis"
+  },
+  CollectionHall_152155_Desc = {
+    Text = "Peri kecil melompat-lompat ke pusat perhatian semua penonton: Jika ingin mewujudkan semua keinginan, ikutlah bersama peri!"
+  },
+  CollectionHall_152155_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152155_Title = {
+    Text = "Deklarasi Peri"
+  },
+  CollectionHall_152156_Desc = {
+    Text = [[
+Badai salju yang tiba-tiba mengisyaratkan penolakan dari sang gunung.
+Saat sang gunung mencurahkan isi hatinya, hormatilah alam, jika tidak, ia akan memperlihatkan kekuatannya.]]
+  },
+  CollectionHall_152156_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152156_Title = {
+    Text = "Penolakan Gunung"
+  },
+  CollectionHall_152157_Desc = {
+    Text = "Gemercik—gemercik—\nBetapa merdunya suara itu!\nIa turun gemercik ke bawah tanah yang gelap gulita, juga turun ke dalam lubuk hati semua orang."
+  },
+  CollectionHall_152157_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152157_Title = {Text = "Hujan Emas"},
+  CollectionHall_152158_Desc = {
+    Text = [[
+Bulan sabit menggantung tinggi, saat yang ditakdirkan akan segera tiba.
+Belah raganya, biarkan jantung dan paru-parunya menjelma menjadi air bah, menenggelamkan dunia yang kian goyah ini.]]
+  },
+  CollectionHall_152158_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\" pada tingkat kesulitan Keras"
+  },
+  CollectionHall_152158_Title = {
+    Text = "Bulan Sabit Menggantung Tinggi"
+  },
+  CollectionHall_152159_Desc = {
+    Text = [[
+Apakah perkataan yang diucapkan sang penipu itu nyata atau dusta? Sebaiknya jangan diselidiki.
+Jika kau bersikeras untuk membedakannya, kau telah melangkah masuk ke dalam jebakannya.]]
+  },
+  CollectionHall_152159_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152159_Title = {
+    Text = "Ketika yang Palsu Menjadi Nyata"
+  },
+  CollectionHall_152160_Desc = {
+    Text = "Saat kebohongan hancur dan sirna, saat mimpi berubah menjadi debu dan asap…\nabu yang berhamburan itu adalah satu-satunya bukti bahwa kita pernah ada."
+  },
+  CollectionHall_152160_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\" pada tingkat kesulitan Keras"
+  },
+  CollectionHall_152160_Title = {
+    Text = "Abu Sisa Kebohongan"
+  },
+  CollectionHall_152161_Desc = {
+    Text = [[
+Mengapa gerangan umat manusia mendambakan pendakian yang sia-sia? Di atas puncak hampa itu, apa gerangan yang memikat para pendaki untuk terus maju tanpa gentar?
+Mungkin, rahasia itu hanya akan terungkap pada saat kaki berpijak di puncak tertinggi.]]
+  },
+  CollectionHall_152161_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152161_Title = {
+    Text = "Momen Menuju Puncak"
+  },
+  CollectionHall_152162_Desc = {
+    Text = [[
+Tujuh sembahyang, tiga sumpah.
+Mulai hari ini, jiwamu menjadi milik gunung, detak jantungmu beresonansi seirama dengan gunung.
+Kau tidak boleh lagi memiliki apa pun yang menjadi milikmu sendiri.
+Bahkan meski itu hanya sebuah pikiran.]]
+  },
+  CollectionHall_152162_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\" pada tingkat kesulitan Keras"
+  },
+  CollectionHall_152162_Title = {
+    Text = "Ritual Lapis Tujuh"
+  },
+  CollectionHall_152163_Desc = {
+    Text = [[
+Wahai angin, kumohon jangan bawa seruan kekasihku. Itu adalah godaan yang tak tertahankan, pengejaran yang tak terbendung, itu adalah jebakan yang tak terelakkan.
+Wahai angin, kumohon jangan bawa pergi suara kekasihku. Biarkan ia kembali terngiang di telingaku, meski sejenak, meski sekejap mata. Di sinilah aku ingin berdiam abadi.]]
+  },
+  CollectionHall_152163_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
+  },
+  CollectionHall_152163_Title = {
+    Text = "Desir Angin Berbisik"
+  },
+  CollectionHall_152164_Desc = {
+    Text = [[
+Nomor I-1021, angka milik mereka yang telah tiada.
+Di Perpustakaan Mythag, di saat membuka lembaran baru sejarah dan mencatat dengan pena bulu, selalu ada nama-nama yang perlahan memudar dari catatan usang.]]
+  },
+  CollectionHall_152164_LockTip = {
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\" pada tingkat kesulitan Keras"
+  },
+  CollectionHall_152164_Title = {
+    Text = "Nomor I-1021"
+  },
+  CollectionHall_152782_LockTip = {
+    Text = "Perlu menyelesaikan aktivitas terbatas \"Teks Sementara\"di salah satu stage"
+  },
+  CollectionHall_152782_Title = {
+    Text = "Teks sementara"
+  },
+  CollectionHall_152977_Desc = {
+    Text = "Hujan dan malam menyelimuti kota Londinium. Seorang detektif rendahan yang biasa-biasa saja mengetuk pintu kamar ini. Dia diperintahkan untuk menyelidiki seorang tersangka, tetapi hanya dalam sekejap mata, dia sudah duduk di sisi meja.\nCahaya lampu yang temaram menyinari dinding, meninggalkan bayangan serangga dengan tentakel yang bergerak-gerak.\n\"Dokter, tahu tidak? Sebenarnya aku sama sekali tak ingin menjalankan tugas ini… tapi aku tetap datang. Demi diriku sendiri, bukan demi orang lain yang brengsek itu… Ya, pasti begitu!\"\nSerbuk fosfor berjatuhan, berkilauan dalam cahaya, bak serpihan jiwa, atau remah biskuit yang penuh gula.\n\"Atasanku yang bajingan itu bilang pekerjaan kali ini mudah. Dia selalu bilang begitu. Terakhir kali dia berkata begitu, rekanku tewas; sebelumnya lagi, dua tulang rusukku patah!\"\nKupu-kupu itu mengepakkan sayap, menari naik turun, sebab ia ingin mencurahkan isi hati, ingin melepaskan diri, ingin terbebas.\n\"Haha, aku sudah menginterogasi begitu banyak tersangka yang mengaku punya alasan tersendiri. Mereka mengeluh, membentakku, memohon agar dimaafkan, tapi siapa yang tahu penderitaanku? Dokter, aku tahu kau punya kemampuan luar biasa. Kumohon, dengarkan aku lebih lama lagi—\"\nPrak. Saat ia terbang paling tinggi, bilah tak kasatmata menembus sayapnya. Ia pun berubah menjadi keabadian, menjadi karya seni paling langka di tempat ini, dalam momen seindah itu—bernama \"Penderitaan Seseorang\". Tak ada kolektor yang akan melewatkannya.\nClementine hanya tersenyum dan mendengarkan. Pasien yang terus bicara itu tak tahu bahwa pikiran-pikiran yang terpendam di lubuk hatinya, atau yang bahkan tak pernah muncul sekalipun, telah dikuras habis.\nSama seperti dia tak tahu bahwa ekspresi wajahnya yang terdistorsi dan teriakannya yang putus asa kini dibekukan dalam waktu, untuk dinikmati dan dikenang berulang kali oleh orang di hadapannya.\n…\n\"Benar-benar waktu yang menyenangkan. Kalau rekan-rekanmu juga punya penderitaan serupa, suruh saja mereka datang menemuiku.\" \nHari itu, sebuah spesimen kupu-kupu baru yang istimewa ditambahkan ke klinik psikologi Clementine. Namun, itu bukan yang terakhir. Lemari pajangan yang dipahat dengan teliti masih memiliki banyak ruang untuk diisi lebih banyak lagi—\nSang pemburu duduk di sisi meja, matanya setengah terpejam dengan puas. Dia sudah lama ingin mencicipi penderitaan ini. Tanpa perlu sengaja memancing, orang-orang akan selalu membawa sendiri perasaan semanis madu ke hadapannya, bahkan melupakan sepenuhnya tujuan awal mereka datang ke sini.\nHujan masih turun, menyamarkan banyak suara yang tak biasa. Namun, bunyi nyaring kepompong serangga yang merekah dan dengung yang memanggil kekacauan akan selalu terdengar tepat pada waktunya. Di atas seluruh kota, keduanya berpadu menjadi simfoni yang hanya menjadi miliknya dan kaumnya. Setiap spesimen adalah lagu yang melantunkan penderitaan."
+  },
+  CollectionHall_152977_Title = {
+    Text = "Klinik Imago"
+  },
+  CollectionHall_153697_Desc = {
+    Text = [[
+Lihat, sang kesatria datang menembus api.
+Dia akan menyelamatkanmu dari jurang, dia akan membawamu ke tempat matahari tak pernah terbenam.
+Putriku.]]
+  },
+  CollectionHall_153697_LockTip = {
+    Text = "Selesaikan Yang berkelana \"Kisah Lima Hari\""
+  },
+  CollectionHall_153697_Title = {
+    Text = "Berasal dari Api"
+  },
+  CollectionHall_153698_Desc = {
+    Text = [[
+Ayo kita cari Cawan Suci. Ayo kita cari Pulau Apel.
+Ke mana pun kita pergi, sang kesatria akan melindungi putrinya, bukan?]]
+  },
+  CollectionHall_153698_LockTip = {
+    Text = "Selesaikan Yang berkelana \"Kisah Lima Hari\""
+  },
+  CollectionHall_153698_Title = {
+    Text = "Janji Pulau Apel"
+  },
+  CollectionHall_153699_Desc = {
+    Text = [[
+Sinar matahari pertama. Tunas yang baru tumbuh. Embun di pucuk ranting.
+Pedang dari ranting kering milik Peri Penyihir bertumpu di bahunya, menganugerahi gelar kepadanya dalam hidup yang belum usai.
+Hari ini, ia bersumpah kepada fajar.]]
+  },
+  CollectionHall_153699_LockTip = {
+    Text = "Selesaikan Yang berkelana \"Kisah Lima Hari\""
+  },
+  CollectionHall_153699_Title = {
+    Text = "Sumpah kepada Fajar"
+  },
+  CollectionHall_153700_Desc = {
+    Text = "Segala yang terjadi dahulu, seolah-olah telah mati kemarin.\nPutri yang pernah disumpahinya untuk dilindungi telah lenyap dari dunia, dan makna keberadaan sang kesatria tak lagi mampu bertahan dari pertanyaan.\nKecuali jika seorang putri lain turun dari langit… datang dari dalam api."
+  },
+  CollectionHall_153700_LockTip = {
+    Text = "Selesaikan Yang berkelana \"Kisah Lima Hari\""
+  },
+  CollectionHall_153700_Title = {
+    Text = "Sumpah Lama"
+  },
+  CollectionHall_153701_Desc = {
+    Text = "Di sini dia bersumpah, di sini dia berjanji—\nDia akan melintasi ujung dunia dan berjaga selamanya. Di Pulau Apel yang baru, di tempat matahari terbit."
+  },
+  CollectionHall_153701_LockTip = {
+    Text = "Selesaikan Yang berkelana \"Kisah Lima Hari\""
+  },
+  CollectionHall_153701_Title = {
+    Text = "Tempat Matahari Terbit"
+  },
+  CollectionHall_153702_Desc = {
+    Text = [[
+Banjir meruntuhkan tanggul dan menenggelamkan Pulau Apel yang dahulu terasing dari dunia, yang seharusnya menikmati kedamaian selamanya.
+Namun, tak perlu berputus asa. Sebab, tak ada yang bisa meruntuhkan tekad para elf untuk melangkah menuju hari esok.]]
+  },
+  CollectionHall_153702_LockTip = {
+    Text = "Selesaikan Yang berkelana \"Kisah Lima Hari\" pada tingkat kesulitan Keras"
+  },
+  CollectionHall_153702_Title = {
+    Text = "Menuju Esok"
+  },
+  CollectionHall_153910_Desc = {
+    Text = "Teks sementara"
+  },
+  CollectionHall_153910_Title = {
+    Text = "Teks sementara"
+  },
+  CollectionHall_153911_LockTip = {
+    Text = "Perlu menyelesaikan aktivitas terbatas \"Teks Sementara\"di salah satu stage"
+  },
+  CollectionHall_153911_Title = {
+    Text = "Teks sementara"
+  },
+  CollectionHall_153967_Title = {
+    Text = "Catatan Harian Tuan Putri"
+  },
+  CollectionHall_153970_Desc = {
+    Text = "<Title:Profil>\nPutri sulung penguasa kadipaten, yang tumbuh besar dalam kasih sayang orang-orang di istana.\nSetelah dipersembahkan kepada kuil tanpa jalan kembali sebagai penyihir yang dianggap terkutuk, dia bukan hanya selamat, tetapi juga mempelajari seni meracik ramuan dari \"Penujum\", sang pemilik kuil.\nDia mempelajari aturan permainan papan dan resep ramuan, membiarkan waktu berlalu hari demi hari di tengah arus bawah yang bergolak.\nVivian tak peduli pada perubahan-perubahan halus di sekitarnya. Hubungannya dengan keluarga memang sudah renggang. Selama mereka semua masih ada di suatu tempat di dunia ini dan tetap hidup dengan selamat, rasanya dia tak perlu melakukan apa pun untuk mengubah keadaan.\nAsalkan mereka semua masih ada di suatu tempat di dunia ini dan tetap hidup dengan selamat.\nNamun, seandainya, kalau saja, pada suatu saat, kenangan berwarna jingga hangat itu hancur berantakan oleh perampok serakah, wabah yang kejam, atau derap kuda besi yang bengis…\nDia pun tak keberatan mengorbankan segalanya demi menukar semua itu dengan gelombang hitam abadi yang akan menenggelamkan segala kebaikan dan kejahatan bersama-sama."
+  },
+  CollectionHall_153970_LockTip = {
+    Text = "Buka setelah meng-Awaken \"Vivian\""
+  },
+  CollectionHall_153970_Title = {Text = "Vivian"},
+  CollectionHall_154226_LockTip = {
+    Text = "Selesaikan salah satu Tingkat di Yang berkelana \"Catatan Harian Tuan Putri\" untuk membuka"
+  },
+  CollectionHall_154226_Title = {
+    Text = "Kumpulan Komunikasi Essex"
   },
   CollectionHall_48609_LockTip = {
     Text = "Dapat dibuka di Operasi Investigasi 1-8"
@@ -3932,19 +4329,19 @@ Selain Roh dari individu dimensi material, di sini juga hidup berbagai makhluk d
   CollectionHall_48612_Desc = {
     Text = [[
 <Title:Definisi dan Karakteristik>
-Sebuah fenomena di mana suatu zat mengalami pelarutan atau disolusi secara khusus.
-Kecuali beberapa individu, sebagian besar manusia tidak dapat mengamati Fenomena-d dengan mata telanjang.
-Seiring berkembangnya Pelarutan, keberadaan orang yang terkena Pelarutan akan dihapus sepenuhnya. Jejak kehidupan, catatan tertulis, hingga Memori terkait mereka akan hilang seluruhnya.
+Sebuah fenomena penguraian dan pelarutan materi yang khusus.
+Kecuali segelintir individu, sebagian besar manusia tidak dapat mengamati Fenomena-d dengan mata telanjang.
+Seiring berkembangnya Fenomena-d, keberadaan individu yang tererosi akan terhapus. Jejak kehidupan, catatan tertulis, bahkan ingatan yang berkaitan dengannya akan lenyap sepenuhnya.
 Mereka akan dilupakan oleh seluruh dunia.
 
-<Title:Penyebaran Pelarutan>
-Tidak ada cara penyebaran yang dapat dipastikan.
-Kemunculan dan menghilangnya Pelarutan tampaknya sepenuhnya acak, tidak dapat diprediksi, dan tanpa jejak. Saat ini hanya bisa menyebarkan Efek Pelarutan melalui metode dan sarana tertentu, seperti ritual khusus, artefak, dll.
+<Title:Penyebaran Fenomena-d>
+Tidak ada jalur transmisi yang dapat diverifikasi.
+Kemunculan dan hilangnya Fenomena-d tampaknya sepenuhnya acak, tidak dapat diprediksi, dan tidak meninggalkan jejak. Saat ini, efek penyebaran Fenomena-d hanya dapat dicapai melalui metode dan sarana tertentu, seperti ritual khusus, relik, dll.
 
-<Title:Intervensi Pelarutan>
-Hanya dapat melakukan intervensi Sembuh melalui Perak dan Produk chip perak.
-Sebagian besar lebih rentan terhadap erosi Pelarutan, namun masih bisa diintervensi oleh Produk chip perak sebelum sepenuhnya terlarut.
-Sedikit sekali individu yang memiliki resistensi terhadap Pelarutan, tetapi Roh mereka akan mengalami kerusakan irreversible dan tidak dapat diperbaiki oleh Produk chip perak. Saat ini belum ditemukan metode intervensi yang efektif.]]
+<Title:Intervensi Fenomena-d>
+Penanganan medis hanya dapat dilakukan melalui Perak dan produk Perak.
+Sebagian besar individu lebih rentan tererosi oleh Fenomena-d, dan dapat diintervensi melalui produk Perak sebelum terurai sepenuhnya.
+Sangat sedikit individu yang memiliki ketahanan tertentu terhadap Fenomena-d, tetapi jiwa mereka akan menderita kerusakan permanen yang tidak dapat dipulihkan dengan produk Perak, dan saat ini belum ditemukan cara intervensi yang efektif.]]
   },
   CollectionHall_48612_Title = {Text = "Pelarutan"},
   CollectionHall_48614_Title = {Text = "pintu"},
@@ -4589,7 +4986,7 @@ Mereka yang tidak memiliki izin hanya akan terjebak dalam disorientasi persepsi 
     Text = "Teknologi chip perak"
   },
   CollectionHall_49754_Desc = {
-    Text = "<Title:Prinsip>\nBaik dibangunkan dari inti perak, dimodifikasi melalui eksperimen, atau lahir dari sebuah kecelakaan… \nMereka kuno namun baru. Kuno, karena lebih dari selusin abad lalu para penyihir secara rahasia mencatat jejak Pembangun di dunia pada gulungan papirus. \nMereka baru, karena kita belum sepenuhnya memahami esensi Pembangun, tetapi harus segera berjalan bersama mereka untuk menyelamatkan dunia. \nSelain memberikan mereka kepercayaan, ingatlah: jangan lengah. \n\n<Title:Karakteristik>\nPembangun memiliki kepribadian yang utuh dan tetap mempertahankan \"memori\" mereka sebelum kebangkitan, namun karena kemampuan istimewa yang mereka miliki, mereka pernah dianggap sebagai senjata humanoid. \nUntuk menjaga stabilitas masyarakat umum, keberadaan Pembangun adalah rahasia tinggi di setiap negara. \nSaat ini, 《Perjanjian》 hanya mengakui Pembangun yang dibangunkan oleh Universitas Mythag, dan semua Pembangun yang tidak dibangunkan oleh Universitas Mythag dianggap melanggar 《Perjanjian》, yang memerlukan pencatatan dan penampungan resmi. \n\n<Title:Alam>\nKemampuan Pembangun beragam, namun para peneliti selalu menemukan kesamaan tertentu di antara kemampuan-kemampuan tersebut. \nBerdasarkan kesamaan ini, Universitas Mythag secara artifisial membagi beberapa alam bagi Pembangun. \nPembangun dalam alam yang sama dapat bekerja sama dengan lebih baik, sementara ada kemungkinan penolakan antar alam yang berbeda, kecuali Alam Kekacauan yang tidak memiliki fenomena ini. \nPenyebab penolakan antar alam masih belum diketahui, menurut analisis Profesor Boneka dari departemen Penelitian Universitas Mythag, hal ini mungkin terkait dengan pengaruh entitas tak dikenal terhadap dimensi roh, namun saat ini belum ada bukti untuk mendukung teorinya."
+    Text = "<Title:Prinsip>\nBaik dibangunkan dari inti perak, dimodifikasi melalui eksperimen, atau lahir dari sebuah kecelakaan… \nMereka kuno namun baru. Kuno, karena lebih dari selusin abad lalu para penyihir secara rahasia mencatat jejak Pembangun di dunia pada gulungan papirus. \nMereka baru, karena kita belum sepenuhnya memahami esensi Pembangun, tetapi harus segera berjalan bersama mereka untuk menyelamatkan dunia. \nSelain memberikan mereka kepercayaan, ingatlah: jangan lengah. \n\n<Title:Karakteristik>\nPembangun memiliki kepribadian yang utuh dan tetap mempertahankan \"memori\" mereka sebelum kebangkitan, namun karena kemampuan istimewa yang mereka miliki, mereka pernah dianggap sebagai senjata humanoid. \nUntuk menjaga stabilitas masyarakat umum, keberadaan Pembangun adalah rahasia tinggi di setiap negara. \nSaat ini, \"Perjanjian\" hanya mengakui Pembangun yang dibangunkan oleh Universitas Mythag, dan semua Pembangun yang tidak dibangunkan oleh Universitas Mythag dianggap melanggar \"Perjanjian\", yang memerlukan pencatatan dan penampungan resmi. \n\n<Title:Alam>\nKemampuan Pembangun beragam, namun para peneliti selalu menemukan kesamaan tertentu di antara kemampuan-kemampuan tersebut. \nBerdasarkan kesamaan ini, Universitas Mythag secara artifisial membagi beberapa alam bagi Pembangun. \nPembangun dalam alam yang sama dapat bekerja sama dengan lebih baik, sementara ada kemungkinan penolakan antar alam yang berbeda, kecuali Alam Kekacauan yang tidak memiliki fenomena ini. \nPenyebab penolakan antar alam masih belum diketahui, menurut analisis Profesor Boneka dari departemen Penelitian Universitas Mythag, hal ini mungkin terkait dengan pengaruh entitas tak dikenal terhadap dimensi roh, namun saat ini belum ada bukti untuk mendukung teorinya."
   },
   CollectionHall_49754_Title = {
     Text = "Dasar Pengetahuan Bangun"
@@ -4732,11 +5129,58 @@ Lambang organisasi adalah pahat datar untuk ukiran, dikatakan sebagai penghormat
     Text = "Para pematung"
   },
   CollectionHall_49765_Desc = {
-    Text = "<Title:Ikhtisar>\nPersonel profesional yang diseleksi dan dibina oleh Universitas Mythag melalui prosedur khusus, memiliki kekuatan roh yang kuat sehingga dapat menanggung kelelahan akibat tautan dengan Pembangun dan memberikan instruksi rohani kepada mereka.\nMereka menghadapi pelarutan secara langsung, berjuang demi kelangsungan hidup umat manusia tanpa diakui. Penyelidik yang mati karena pelarutan bahkan tidak meninggalkan nama atau arsip yang lengkap.\nNama mereka tak seorang pun yang mengetahui, namun semoga prestasi mereka abadi bersama dunia.\n\n<Title:Pemilihan>\nBerdasarkan teori dasar 《Komposisi Roh Penyelidik dan Potensinya》, Mythag memilih individu-individu dengan kekuatan roh yang kuat melalui pengamatan terhadap intensitas resonansi rohani antara individu dengan kunci perak.\n\n<Title:Pembinaan>\nSetelah melewati seleksi, penyelidik akan masuk ke dalam kelas persiapan untuk pelatihan selama satu tahun.\nKonten pelatihan mencakup teori dasar pelarutan, pengantar teknologi chip perak, teori Pembangun, serta pelatihan dasar fisik, tautan pembangun, dan komando Pembangun yang berkaitan dengan operasi tempur.\n\n<Title:Upacara Makam Kunci>\nSetelah satu tahun belajar dan lulus ujian, para penyelidik akan menghadiri upacara makam kunci yang diselenggarakan pada hari ulang tahun sekolah.\nDalam upacara tersebut, para penyelidik membacakan sumpah dan mengukir nama mereka di batu nisan.\nKemudian, setiap penyelidik akan diberikan kunci perak dengan nomor unik yang dimulai dengan huruf \"I\".\nSejak saat itu, mereka akan berpisah dengan diri mereka yang dulu sebagai orang biasa. Setelah mereka meninggal, batu nisan yang menyimpan nama mereka akan menjadi bukti keberadaan mereka.\n\n<Title:Pengunduran Diri>\nJika penyelidik karena berbagai alasan tidak dapat menjalankan tugas lapangan, Mythag akan memberikan rasa hormat dan memindahkan mereka ke departemen logistik, dukungan informasi, atau departemen lain yang lebih aman.\nNamun demikian, penyelidik yang telah mengundurkan diri sering kali masih menderita baik secara fisik maupun mental.\nBagi mereka yang pernah melihat sebagian kebenaran dunia ini, menjalani sisa hidup dengan damai adalah fantasi yang mewah."
+    Text = [[
+<Title:Ikhtisar>
+Personel profesional yang diseleksi dan dibina oleh Universitas Mythag melalui prosedur khusus, memiliki kekuatan roh yang kuat sehingga dapat menanggung kelelahan akibat tautan dengan Pembangun dan memberikan instruksi rohani kepada mereka.
+Mereka menghadapi pelarutan secara langsung, berjuang demi kelangsungan hidup umat manusia tanpa diakui. Penyelidik yang mati karena pelarutan bahkan tidak meninggalkan nama atau arsip yang lengkap.
+Nama mereka tak seorang pun yang mengetahui, namun semoga prestasi mereka abadi bersama dunia.
+
+<Title:Pemilihan>
+Berdasarkan teori dasar "Komposisi Roh Penyelidik dan Potensinya", Mythag memilih individu-individu dengan kekuatan roh yang kuat melalui pengamatan terhadap intensitas resonansi rohani antara individu dengan kunci perak.
+
+<Title:Pembinaan>
+Setelah melewati seleksi, penyelidik akan masuk ke dalam kelas persiapan untuk pelatihan selama satu tahun.
+Konten pelatihan mencakup teori dasar pelarutan, pengantar teknologi chip perak, teori Pembangun, serta pelatihan dasar fisik, tautan pembangun, dan komando Pembangun yang berkaitan dengan operasi tempur.
+
+<Title:Upacara Makam Kunci>
+Setelah satu tahun belajar dan lulus ujian, para penyelidik akan menghadiri upacara makam kunci yang diselenggarakan pada hari ulang tahun sekolah.
+Dalam upacara tersebut, para penyelidik membacakan sumpah dan mengukir nama mereka di batu nisan.
+Kemudian, setiap penyelidik akan diberikan kunci perak dengan nomor unik yang dimulai dengan huruf "I".
+Sejak saat itu, mereka akan berpisah dengan diri mereka yang dulu sebagai orang biasa. Setelah mereka meninggal, batu nisan yang menyimpan nama mereka akan menjadi bukti keberadaan mereka.
+
+<Title:Pengunduran Diri>
+Jika penyelidik karena berbagai alasan tidak dapat menjalankan tugas lapangan, Mythag akan memberikan rasa hormat dan memindahkan mereka ke departemen logistik, dukungan informasi, atau departemen lain yang lebih aman.
+Namun demikian, penyelidik yang telah mengundurkan diri sering kali masih menderita baik secara fisik maupun mental.
+Bagi mereka yang pernah melihat sebagian kebenaran dunia ini, menjalani sisa hidup dengan damai adalah fantasi yang mewah.]]
   },
   CollectionHall_49765_Title = {Text = "Penyelidik"},
   CollectionHall_49766_Desc = {
-    Text = "<Title:Ikhtisar>\nIndividu spesial di antara para penyelidik, memiliki roh yang lebih kuat dibandingkan penyelidik biasa.\nMemiliki otoritas lebih tinggi daripada penyelidik, sehingga mereka dapat mengakses rahasia yang lebih dalam. Mereka sering menangani tugas-tugas yang paling kompleks dan sulit.\nDalam perang panjang melawan pelarutan ini, mereka berdiri di depan semua umat manusia.\n\n<Title:Pemilihan>\nBiasanya individu spesial yang dipilih oleh Mythag selama proses penyaringan penyelidik.\nKetika individu yang bereaksi sangat kuat terhadap kunci perak ditemukan, staf pemilihan akan menggunakan deskripsi dan entri dalam 《Komposisi Roh Penjaga Rahasia dan Potensinya》, ditambah dengan pengamatan selama periode tertentu, untuk menilai apakah individu tersebut dapat dilatih menjadi seorang penjaga.\n\n<Title:Pelatihan>\nSelain kursus teori dasar dan pelatihan tempur, para penjaga juga akan menjalani pelatihan tambahan dalam kekuatan roh.\nMereka akan lebih awal dibandingkan penyelidik lainnya berinteraksi dengan pembangun dan melaksanakan misi lapangan untuk mengasah kemampuan mereka.\n\n<Title:Upacara Kunci>\nSetelah lulus ujian, para penjaga akan mengikuti upacara kunci bersama para penyelidik lainnya untuk mendapatkan kunci perak mereka sendiri.\nBerbeda dengan penyelidik, nomor seri kunci perak penjaga dimulai dengan \"K\".\nSejak saat itu, kunci perak akan menjadi identitas penjaga dan memberikan dukungan kuat untuk misi lapangan selanjutnya.\n\n<Title:Penjaga dan Pembangun>\nPenjaga dapat memanfaatkan kekuatan pembangun untuk melawan pelarutan. Oleh karena itu, kemampuan untuk memimpin pembangun dalam pertempuran sangat penting.\nMereka akan menerima pelatihan ketat dalam komando operasi selama tahap pra-kuliah, dan setelah upacara kunci, mereka harus melakukan misi lapangan di bawah pengawasan instruktur bersama pembangun pasangan mereka untuk memastikan kemampuan menjalankan misi lapangan secara mandiri di masa depan.\n\n<Title:Pengunduran Diri>\nJika seorang penjaga karena alasan tertentu tidak dapat menjalankan misi lapangan, Mythag akan memberikan penghormatan dan mentransfer mereka ke departemen logistik, dukungan informasi, atau departemen lain yang lebih aman.\nPenjaga dapat mengundurkan diri dengan menyerahkan kunci, menyegel arsip, dan menandatangani perjanjian kerahasiaan, namun hingga saat ini sedikit yang melakukannya."
+    Text = [[
+<Title:Ikhtisar>
+Individu spesial di antara para penyelidik, memiliki roh yang lebih kuat dibandingkan penyelidik biasa.
+Memiliki otoritas lebih tinggi daripada penyelidik, sehingga mereka dapat mengakses rahasia yang lebih dalam. Mereka sering menangani tugas-tugas yang paling kompleks dan sulit.
+Dalam perang panjang melawan pelarutan ini, mereka berdiri di depan semua umat manusia.
+
+<Title:Pemilihan>
+Biasanya individu spesial yang dipilih oleh Mythag selama proses penyaringan penyelidik.
+Ketika individu yang bereaksi sangat kuat terhadap kunci perak ditemukan, staf pemilihan akan menggunakan deskripsi dan entri dalam "Komposisi Roh Penjaga Rahasia dan Potensinya", ditambah dengan pengamatan selama periode tertentu, untuk menilai apakah individu tersebut dapat dilatih menjadi seorang penjaga.
+
+<Title:Pelatihan>
+Selain kursus teori dasar dan pelatihan tempur, para penjaga juga akan menjalani pelatihan tambahan dalam kekuatan roh.
+Mereka akan lebih awal dibandingkan penyelidik lainnya berinteraksi dengan pembangun dan melaksanakan misi lapangan untuk mengasah kemampuan mereka.
+
+<Title:Upacara Kunci>
+Setelah lulus ujian, para penjaga akan mengikuti upacara kunci bersama para penyelidik lainnya untuk mendapatkan kunci perak mereka sendiri.
+Berbeda dengan penyelidik, nomor seri kunci perak penjaga dimulai dengan "K".
+Sejak saat itu, kunci perak akan menjadi identitas penjaga dan memberikan dukungan kuat untuk misi lapangan selanjutnya.
+
+<Title:Penjaga dan Pembangun>
+Penjaga dapat memanfaatkan kekuatan pembangun untuk melawan pelarutan. Oleh karena itu, kemampuan untuk memimpin pembangun dalam pertempuran sangat penting.
+Mereka akan menerima pelatihan ketat dalam komando operasi selama tahap pra-kuliah, dan setelah upacara kunci, mereka harus melakukan misi lapangan di bawah pengawasan instruktur bersama pembangun pasangan mereka untuk memastikan kemampuan menjalankan misi lapangan secara mandiri di masa depan.
+
+<Title:Pengunduran Diri>
+Jika seorang penjaga karena alasan tertentu tidak dapat menjalankan misi lapangan, Mythag akan memberikan penghormatan dan mentransfer mereka ke departemen logistik, dukungan informasi, atau departemen lain yang lebih aman.
+Penjaga dapat mengundurkan diri dengan menyerahkan kunci, menyegel arsip, dan menandatangani perjanjian kerahasiaan, namun hingga saat ini sedikit yang melakukannya.]]
   },
   CollectionHall_49766_Title = {Text = "Penjaga"},
   CollectionHall_49767_Desc = {
@@ -6753,7 +7197,7 @@ Namun, semua ini tidak merusak semangat tempurnya yang bergelora; mereka hanya a
   },
   CollectionHall_57604_Title = {Text = "Wanda"},
   CollectionHall_57605_Desc = {
-    Text = "<Title:Profil>\nSaudara kembar perempuan yang sangat dicintai Tinkette.\nSejak awal penetasan, ia telah menunjukkan \"bakat\" yang berbeda. Karena kemampuannya yang tidak terkendali, Feint hanya bisa selamanya meringkuk dalam \"lampin\" dan tidak bisa tumbuh besar.\nDianggap sebagai individu yang akan membawa kemalangan bagi kaumnya, sehingga ia diusir bersama Tinkette dari tempat tinggal mereka semula.\n\nSang adik mengandalkan sedekah dari kalangan kelas atas untuk mendapatkan nutrisi yang dibutuhkan untuk hidup, dan ia menggunakan sebagian besar persediaan tersebut untuk merawat Feint.\nSetelah suatu bencana terjadi, ia berhasil mendapatkan satu-satunya \"tiket\", lalu membujuk Feint untuk naik ke perjalanan meninggalkan planet tandus itu.\nSaat lepas landas, Feint melakukan perlawanan pertama, dan juga yang terakhir kalinya:\nIa mengancam Tinkette untuk pergi, dengan taruhan keluar dari lampin dan menyerap energi kehidupan semua orang…\nKarena merasa dirinya \"cacat\", ia sangat rendah diri.\n\nPernah suatu kali menolak makan, berharap dirinya segera mati kelaparan, agar tidak menjadi beban bagi Tinkette.\nSeiring berjalannya waktu, ia mengembangkan kebiasaan buruk yaitu pilih-pilih makanan.\n\nMenyukai sudut-sudut yang gelap. Biasanya perlu pergi ke tempat seperti ruang bawah tanah untuk bisa menemukan Feint."
+    Text = "<Title:Profil>\nKakak kembar tercinta Tinct.\nSejak awal menetas, dia telah menunjukkan \"bakat\" yang berbeda. Karena kekuatannya yang tak terkendali, Faint hanya bisa meringkuk selamanya di dalam \"bedongan\" tanpa pernah bisa tumbuh dewasa.\nDianggap sebagai individu yang akan membawa kemalangan bagi kaumnya, dia dan Tinct pun diusir dari ruang hidup asal mereka.\n\nAdik perempuannya mengandalkan sedekah dari kalangan atas untuk memperoleh nutrisi yang dibutuhkan demi bertahan hidup, dan sebagian besar perbekalan itu dia gunakan untuk merawat Faint.\nSetelah sebuah bencana terjadi, dia berhasil mendapatkan satu-satunya \"tiket pesawat\", lalu membujuk Faint untuk menaiki perjalanan meninggalkan planet gersang tersebut.\nSaat lepas landas, Faint melakukan perlawanan pertama sekaligus terakhirnya:\nDengan taruhan keluar dari bedongan dan menyerap energi kehidupan semua orang, dia mengancam Tinct untuk pergi…\nKarena dirinya \"memiliki kekurangan\", dia merasa sangat rendah diri.\n\nDia pernah menolak makan, berharap mati kelaparan lebih cepat agar tidak menjadi beban bagi Tinct.\nLama-kelamaan, terbentuklah kebiasaan buruk memilih-milih makanan.\n\nMenyukai sudut-sudut gelap. Biasanya, orang harus pergi ke tempat-tempat seperti ruang bawah tanah untuk menemukan Faint."
   },
   CollectionHall_57605_LockTip = {
     Text = "Bangun \"Pingsan\"setelah dibuka"
@@ -6761,17 +7205,17 @@ Namun, semua ini tidak merusak semangat tempurnya yang bergelora; mereka hanya a
   CollectionHall_57605_Title = {Text = "Faint"},
   CollectionHall_57606_Desc = {
     Text = [[
-<Title:Ikhtisar>
-Katie Gura adalah seorang yatim piatu yang lahir di daerah gurun, dan ketika masih remaja, dia telah menampung banyak anak-anak lokal yang juga memiliki nasib tragis.
-Untuk memimpin anak-anak ini bertahan hidup di dunia, dia menciptakan sebuah cangkang palsu untuk melindungi diri dari bahaya jahat.
-Banyak orang melihatnya sebagai perwujudan kejam dan gila.
-Dalam setiap konflik, dia akan merespon dengan semangat yang paling gila dan cara yang paling kejam, terhadap musuh yang berani berdiri di depan laras senjatanya.
-Seiring berjalannya waktu, bahkan anak-anak kecil yang baru bisa bicara pun tahu bahwa di lautan pasir yang tak berujung ada sosok dewa kematian berwarna amber.
-Dalam sebuah pertempuran dengan N, dia kalah dalam permainan tersebut, dan kehilangan segalanya.
-Namun, bahkan N tidak tahu bahwa dia telah diperhatikan oleh salah satu dari bintang-bintang.
-Setelah mengalami kematian yang ditentukan, dia mewarisi kekuatan-Nya dan misi yang telah ditentukan untuknya.
-Dia mengandung eksistensi di tengah bintang-bintang, dan dia sudah bisa menjadi bagian dari mereka.
-Jika momen akhir itu tak terhindarkan, Dia akan meninggalkan segalanya dan kembali ke langit, menjadi tempat pelabuhan yang awal dan terakhir.]]
+<Title:Profil>
+Katyugula adalah seorang yatim piatu yang lahir di daerah gurun. Saat masih remaja, dia telah menampung banyak anak setempat yang bernasib malang seperti dirinya.
+Demi memimpin anak-anak ini berjuang bertahan hidup di dunia, dia dengan cermat membentuk sebuah cangkang palsu untuk menahan serangan niat jahat.
+Di mata banyak orang, dia adalah perwujudan dari kekejaman dan kegilaan.
+Dalam konflik apa pun, dia akan membalas musuh yang berani berdiri di depan moncong senjatanya dengan antusiasme paling gila dan cara yang paling kejam.
+Seiring berjalannya waktu, bahkan balita yang baru belajar berbicara pun tahu bahwa di lautan pasir tak bertepi, terdapat seorang Dewa Kematian berwarna ambar.
+Dalam sebuah konfrontasi dengan N, dia tanpa diduga kalah dalam permainan itu, dan karenanya kehilangan segalanya.
+Namun bahkan N sekali pun tidak tahu bahwa dia telah lama berada di bawah pengawasan salah satu dari Bintang-bintang.
+Setelah mengalami kematian yang ditakdirkan, dia mewarisi kekuatan-Nya sesuai janji, beserta misi yang telah ditetapkan-Nya untuk dirinya.
+Di dalam tubuhnya bersemayam keberadaan dari Bintang-bintang; dia sudah lama bisa menjadi salah satu dari Mereka.
+Jika kedatangan saat-saat terakhir itu ditakdirkan tak terelakkan, Dia akan meninggalkan segalanya, kembali ke langit tertinggi, dan menjadi tempat perlindungan yang pertama sekaligus yang terakhir.]]
   },
   CollectionHall_57606_LockTip = {
     Text = "Menyelesaikan Yang Berkelana\"Hari Abadi\"kemudian dibuka"
@@ -7758,7 +8202,7 @@ Itu adalah harapan terakhir umat manusia setelah kedatangan Pelarutan.]]
     Text = "Air hitam yang kental mengikis pemahaman realitas, gelombang waktu mengalir deras. Di tempat cerita mengalir, memori dan keberadaan berubah menjadi ilusi."
   },
   CollectionHall_71017_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71017_Title = {
     Text = "Wilayah yang dilahap Arus hitam"
@@ -7767,7 +8211,7 @@ Itu adalah harapan terakhir umat manusia setelah kedatangan Pelarutan.]]
     Text = "Rahasia dan kebenaran tersebar di mana-mana, memanggil para siswa Mythag untuk mengeksplorasi langkah demi langkah."
   },
   CollectionHall_71018_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71018_Title = {
     Text = "Ekspedisi Jauh untuk Inspeksi"
@@ -7776,7 +8220,7 @@ Itu adalah harapan terakhir umat manusia setelah kedatangan Pelarutan.]]
     Text = "Di jalan yang sempit, pihak yang lebih berani akan menang."
   },
   CollectionHall_71019_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71019_Title = {
     Text = "Bertemu dalam jalan sempit"
@@ -7785,7 +8229,7 @@ Itu adalah harapan terakhir umat manusia setelah kedatangan Pelarutan.]]
     Text = "Sebagai Penjaga yang muncul sekali dalam seratus tahun di Mythag, tugasmu bukanlah memberikan pendidikan prasekolah kepada anak-anak di Distrik Timur di jalanan."
   },
   CollectionHall_71020_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71020_Title = {
     Text = "Konflik di Jalan"
@@ -7794,7 +8238,7 @@ Itu adalah harapan terakhir umat manusia setelah kedatangan Pelarutan.]]
     Text = "Yang terjebak dalam kabut tebal bukan hanya para penyelidik dari Mythag."
   },
   CollectionHall_71021_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan 1-15 untuk dibuka"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\""
   },
   CollectionHall_71021_Title = {
     Text = "Perjalanan Penjara Kabut Malam"
@@ -7803,7 +8247,7 @@ Itu adalah harapan terakhir umat manusia setelah kedatangan Pelarutan.]]
     Text = "Terjebak dalam konflik, terjebak dalam kegilaan. Biarkan jiwa yang gelisah mencurahkan ratapan penuh semangat gila."
   },
   CollectionHall_71022_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71022_Title = {
     Text = "Gelora Gila Berlari"
@@ -7812,7 +8256,7 @@ Itu adalah harapan terakhir umat manusia setelah kedatangan Pelarutan.]]
     Text = "Mendekat, mendekat, mendekat."
   },
   CollectionHall_71023_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71023_Title = {
     Text = "Paksaan dan ancaman"
@@ -7821,7 +8265,7 @@ Itu adalah harapan terakhir umat manusia setelah kedatangan Pelarutan.]]
     Text = "Ini adalah pelepasan, pembebasan, teriakan perang yang buas, dan jeritan makhluk terjebak dalam kegilaan."
   },
   CollectionHall_71024_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71024_Title = {
     Text = "Serangan Brutal"
@@ -7830,7 +8274,7 @@ Itu adalah harapan terakhir umat manusia setelah kedatangan Pelarutan.]]
     Text = "Coba bertahan satu menit lagi dalam kesulitan, detik berikutnya mungkin menjadi kemenanganmu."
   },
   CollectionHall_71025_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71025_Title = {
     Text = "Semangat Pantang Menyerah"
@@ -7839,7 +8283,7 @@ Itu adalah harapan terakhir umat manusia setelah kedatangan Pelarutan.]]
     Text = "Kabut di Londinium tebal dan pekat, tidak pernah hilang sepanjang tahun."
   },
   CollectionHall_71026_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71026_Title = {
     Text = "Pertempuran Malam Berkabut"
@@ -7856,7 +8300,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Ada tiga aturan di museum lilin: Pertama, jangan menyentuh patung lilin; Kedua, jangan membuka kain penutup patung lilin; Ketiga, jangan meneteskan darah di dalam museum lilin. Jangan sampai melanggar aturan-aturan itu, ya."
   },
   CollectionHall_71028_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71028_Title = {
     Text = "Rumah Patung Lilin yang Menyeramkan"
@@ -7865,7 +8309,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Di malam yang penuh mimpi, keberadaan dari zaman kuno terbangun. Napas-Nya meluap, dan sedikit hembusan cukup untuk mengguncang bumi."
   },
   CollectionHall_71029_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71029_Title = {
     Text = "Malam Fatamorgana Abadi"
@@ -7874,7 +8318,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Ketika sekeliling perlahan menjadi suram dan redup, rasionalitas diam-diam memudar bersama cahaya. Lilin harapan bergetar, hampir padam, dan aku terhanyut dalam kesendirian dengan kebingungan."
   },
   CollectionHall_71030_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71030_Title = {
     Text = "Ruang Gelap Mendalam"
@@ -7883,7 +8327,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Sesuatu yang bersembunyi dalam bayang-bayang, dengan mata hijau kebiruan yang berkilauan."
   },
   CollectionHall_71031_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71031_Title = {
     Text = "Serangan Bayangan"
@@ -7892,7 +8336,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Tetap tenang, tetap waspada, dan tetap berpikir."
   },
   CollectionHall_71032_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71032_Title = {
     Text = "Pertimbangan dengan tenang"
@@ -7901,14 +8345,14 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Baja adalah tulang punggung industri, uap adalah nafas teknologi. Uap yang tak pernah habis terbakar di dalam paru-paru zaman."
   },
   CollectionHall_71033_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71033_Title = {Text = "Ruang Uap"},
   CollectionHall_71034_Desc = {
     Text = "Di malam yang seharusnya sunyi senyap, dengarkan raungan baja."
   },
   CollectionHall_71034_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71034_Title = {
     Text = "Gelora Baja"
@@ -7917,7 +8361,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Bintang mengalir, malam yang luas tanpa batas. Gema lautan yang luas, aliran ilusi bergelora."
   },
   CollectionHall_71035_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71035_Title = {
     Text = "Galaksi Malam yang Luas"
@@ -7926,7 +8370,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Bintang Kematian telah bersinar di atas kepalamu."
   },
   CollectionHall_71036_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71036_Title = {
     Text = "Firasat Buruk"
@@ -7935,14 +8379,14 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Sebelum berangkat, para murid telah menguburkan masa depan yang jauh di dalam Key Mound. Dengan keyakinan yang jernih, mereka menyongsong gelombang kematian."
   },
   CollectionHall_71037_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71037_Title = {Text = "Pengabdian"},
   CollectionHall_71038_Desc = {
     Text = "Boneka dan boneka bergandengan tangan. Mereka menari bersama, mereka adalah teman baik."
   },
   CollectionHall_71038_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan 1-15 untuk dibuka"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\""
   },
   CollectionHall_71038_Title = {
     Text = "Tarian Boneka"
@@ -7951,7 +8395,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Dia sangat suka membuka jendela loteng gereja dan bersama teman-temannya mengagumi bulan yang lembut dan terang."
   },
   CollectionHall_71039_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan 1-15 untuk dibuka"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\""
   },
   CollectionHall_71039_Title = {
     Text = "Bulan di antara kabut"
@@ -7960,7 +8404,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Paman Charlie memiliki seekor kucing tabby yang sangat dia sayangi."
   },
   CollectionHall_71040_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan 1-15 untuk dibuka"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\""
   },
   CollectionHall_71040_Title = {
     Text = "Charlie Tua dan Kucing Tabby-nya"
@@ -7969,7 +8413,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Bisakah mereka melarikan diri dari meja operasi? Bisakah mereka melarikan diri dari workhouse? Bisakah mereka melarikan diri dari kabut tebal, lalu melarikan diri dari Distrik Timur yang miskin? Anak-anak tidak memiliki jalan keluar."
   },
   CollectionHall_71041_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 1-8 dibuka"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\" pada tingkat Keras"
   },
   CollectionHall_71041_Title = {
     Text = "Pelarian yang lugu"
@@ -7978,7 +8422,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Kabut semakin tebal. Ah, kabut yang membuat sesak napas."
   },
   CollectionHall_71042_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan 1-15 untuk dibuka"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\""
   },
   CollectionHall_71042_Title = {
     Text = "Kabut yang sangat tebal"
@@ -7987,7 +8431,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Sejak itu, matanya hanya bisa menatap langit, dan isi hatinya hanya bisa ia ungkapkan kepada bulan."
   },
   CollectionHall_71043_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan 1-15 untuk dibuka"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\""
   },
   CollectionHall_71043_Title = {
     Text = "Kekhawatiran Aigis"
@@ -7996,7 +8440,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Di panti asuhan tengah malam, di tengah kabut tebal yang tiba-tiba, para pengintai membuka mata merah mereka."
   },
   CollectionHall_71044_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan 1-15 untuk dibuka"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\""
   },
   CollectionHall_71044_Title = {
     Text = "Waktu Berkabut"
@@ -8005,7 +8449,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Di atas kertas terdapat gambar kupu-kupu emas, tepi yang berkerut telah diratakan dan dilipat dengan hati-hati, bahkan masih membawa aroma manis permen."
   },
   CollectionHall_71045_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 1-8 dibuka"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\" pada tingkat Keras"
   },
   CollectionHall_71045_Title = {
     Text = "Bungkus permen yang melayang jatuh"
@@ -8014,7 +8458,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Burung terbang yang aneh dan bengkak merobek atap menara jam, jatuh ke tanah sebelum akhirnya mencoba terbang menuju matahari yang tak terjangkau."
   },
   CollectionHall_71046_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 1-8 dibuka"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\" pada tingkat Keras"
   },
   CollectionHall_71046_Title = {
     Text = "Burung di Menara Lonceng"
@@ -8023,7 +8467,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Mereka menari dengan liar, mereka menyanyi dengan lantang, mereka haus akan Caro, mereka telah bangkit kembali."
   },
   CollectionHall_71047_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 2-11 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\" pada tingkat Keras"
   },
   CollectionHall_71047_Title = {
     Text = "Peleburan Terdistorsi"
@@ -8032,7 +8476,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Tekad yang besar dalam tubuh yang kecil. Berlarilah ke depan, membawa kebebasan dan harapannya."
   },
   CollectionHall_71048_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 2-11 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\" pada tingkat Keras"
   },
   CollectionHall_71048_Title = {
     Text = "Keberanian tikus"
@@ -8041,7 +8485,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Mereka memiliki kulit yang lembut, mata yang lincah, dan senyuman yang cerah. Selamat datang, selamat datang, teman baru."
   },
   CollectionHall_71049_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71049_Title = {
     Text = "Malam di Museum Lilin"
@@ -8050,7 +8494,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Pergeseran patung lilin sesekali merupakan fenomena normal di dalam museum. Jika Anda mendengar suara langkah kaki, segera balikkan badan; jika merasa seseorang telah berdiri tepat di belakang Anda, jangan sekali-kali menoleh."
   },
   CollectionHall_71050_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71050_Title = {
     Text = "Wajah yang mengapur"
@@ -8059,7 +8503,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Nyala lilin berderak, suara cambuk berbunyi keras, selamat datang di pesta Pandia. Ikuti irama permainan dan nikmati hadiah manis."
   },
   CollectionHall_71051_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71051_Title = {
     Text = "Permainan Manis"
@@ -8068,7 +8512,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Jangan bergerak, ya. Biarkan aku menggambar senyuman terindah untukmu."
   },
   CollectionHall_71052_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71052_Title = {
     Text = "Pembentuk Patung"
@@ -8077,7 +8521,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Stan pameran kosong, mereka menantimu."
   },
   CollectionHall_71053_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 2-11 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\" pada tingkat Keras"
   },
   CollectionHall_71053_Title = {
     Text = "Saat Penuangan"
@@ -8086,7 +8530,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Mereka pernah menjadi pelayan, rakyat biasa, bahkan bangsawan. Dahulu mereka tidak saling mengenal, sekarang mereka bergandengan tangan, bersama-sama memainkan komedi kebahagiaan."
   },
   CollectionHall_71054_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71054_Title = {
     Text = "Peran berdasarkan situasi"
@@ -8095,7 +8539,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Dari patung lilin muncul seorang gadis yang cantik, seorang gadis yang penuh ketakutan, seorang gadis yang penakut, seorang gadis dengan kegilaan. Jangan salah paham, mereka semua adalah gadis yang sama."
   },
   CollectionHall_71055_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71055_Title = {Text = "Nona 24"},
   CollectionHall_71056_Desc = {
@@ -8111,7 +8555,7 @@ A.F.315 Nomor Kunci Perak K-0617 Pintu Perak Terbuka Pertama]]
     Text = "Serangannya secepat api yang berkobar, dan mata pisaunya tak terbendung."
   },
   CollectionHall_71057_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71057_Title = {
     Text = "Serangan Kilat"
@@ -8223,7 +8667,7 @@ Keagungan emas merah ini memenuhi murid mata.]]
     Text = "Tata letak berada di antara aliran instruksi, kemenangan ditentukan dalam sekejap pengambilan keputusan."
   },
   CollectionHall_71068_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71068_Title = {
     Text = "Momen Keputusan"
@@ -8232,7 +8676,7 @@ Keagungan emas merah ini memenuhi murid mata.]]
     Text = "Aliran magnetik dari luar mengganggu alur pikiran pada fase saat ini."
   },
   CollectionHall_71069_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71069_Title = {
     Text = "Aliran Fase Magnet"
@@ -8241,7 +8685,7 @@ Keagungan emas merah ini memenuhi murid mata.]]
     Text = "Stok melimpah, menantikan pembelian Anda."
   },
   CollectionHall_71070_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71070_Title = {
     Text = "Mencuri waktu sejenak"
@@ -8250,7 +8694,7 @@ Keagungan emas merah ini memenuhi murid mata.]]
     Text = "Palung hitam tanpa dasar menganga lebar, dalam sekejap tatapan, menelan habis akal sehat para pencari dengan tiba-tiba."
   },
   CollectionHall_71071_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71071_Title = {
     Text = "Ketakutan Erosi Mendalam"
@@ -8259,7 +8703,7 @@ Keagungan emas merah ini memenuhi murid mata.]]
     Text = "Ini adalah dunia tanpa cahaya yang dibangun oleh garis vertikal. Para penjelajah yang gigih menggunakan instrumen presisi untuk mendorong air hitam pekat, mengintip bayangan kosong di balik Pintu."
   },
   CollectionHall_71072_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71072_Title = {
     Text = "Bayangan Tanpa Cahaya"
@@ -8268,7 +8712,7 @@ Keagungan emas merah ini memenuhi murid mata.]]
     Text = "Mimpi kuno bergetar, gemetar, dan runtuh akibat semangat bertarung dari para pengunjung."
   },
   CollectionHall_71073_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71073_Title = {
     Text = "Kehancuran Mimpi"
@@ -8279,7 +8723,7 @@ Mimpi adalah pembawa realitas. Panjang mimpi-Nya adalah Lorong bagi Mythag untuk
  Masuki mimpi ilusi yang dibangun oleh ritual ini, dan jelajahi rahasia di dalam mimpi yang mendalam.]]
   },
   CollectionHall_71074_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71074_Title = {
     Text = "Menyusup ke dalam mimpi yang mendalam"
@@ -8290,7 +8734,7 @@ Cahaya lampu sorot Penyelidik Mythag tidak bisa menembus debu dan asap di rerunt
 Itu adalah harapan terakhir umat manusia sejak kedatangan Pelarutan.]]
   },
   CollectionHall_71075_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71075_Title = {
     Text = "Puing Api dan Abu"
@@ -8299,7 +8743,7 @@ Itu adalah harapan terakhir umat manusia sejak kedatangan Pelarutan.]]
     Text = "Setiap usaha kecil manusia mengalir di antara alat pemutar sekrup yang presisi dan lampu alkohol yang menyala dengan stabil."
   },
   CollectionHall_71076_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71076_Title = {
     Text = "Perjalanan Penyelidikan"
@@ -8317,7 +8761,7 @@ Itu adalah harapan terakhir umat manusia sejak kedatangan Pelarutan.]]
     Text = "Bintang baru yang terbangun di langit pagi tanpa kegelapan, merayakan kemenangan yang sulit diraih."
   },
   CollectionHall_71078_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 2-16 dibuka"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   CollectionHall_71078_Title = {
     Text = "Bintang baru terbit"
@@ -8442,7 +8886,7 @@ Awan kelabu akhirnya akan diusir oleh cahaya fajar yang menerangi malam, dan di 
     Text = "Kembali ke Jurang"
   },
   CollectionHall_71092_Desc = {
-    Text = "Dia tidak pernah mahir mengungkapkan perasaan itu secara lisan."
+    Text = "Dia tidak pernah pandai mengungkapkan perasaan-perasaan ini dengan kata-kata."
   },
   CollectionHall_71092_LockTip = {
     Text = "Menyelesaikan Yang berkelana \"Hanya Selangkah Lagi\""
@@ -8546,7 +8990,7 @@ Awan kelabu akhirnya akan diusir oleh cahaya fajar yang menerangi malam, dan di 
     Text = "Kami melepas topi, menghormati yang telah pergi, yang gagah berani, yang agung dan yang kecil, teman-teman kami, dengan duka cita dan penghormatan yang mendalam."
   },
   CollectionHall_89341_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 2-18 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\""
   },
   CollectionHall_89341_Title = {
     Text = "Mengheningkan cipta"
@@ -8555,7 +8999,7 @@ Awan kelabu akhirnya akan diusir oleh cahaya fajar yang menerangi malam, dan di 
     Text = "Sabar, hati-hati, jangan biarkan cahaya berwarna-warni membutakanmu."
   },
   CollectionHall_89342_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 5-15 dibuka"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\""
   },
   CollectionHall_89342_Title = {
     Text = "Tabir Cahaya Aneh"
@@ -8575,7 +9019,7 @@ Ksatria datang sesuai permintaan, tiba di sisi sang penguasa.]]
     Text = "Piring hitam merobek tenggorokan yang lengket, mengeluarkan ratapan yang penuh ketidakpuasan."
   },
   CollectionHall_89344_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 1-14 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\""
   },
   CollectionHall_89344_Title = {
     Text = "Vinil yang memilukan"
@@ -8593,7 +9037,7 @@ Ksatria datang sesuai permintaan, tiba di sisi sang penguasa.]]
     Text = "Belenggu yang mengikat monster telah dihancurkan, pemburu yang tak bisa dibunuh dan tak bisa melarikan diri, telah datang."
   },
   CollectionHall_89346_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 4-16 dibuka"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\""
   },
   CollectionHall_89346_Title = {
     Text = "Robek dimensi untuk datang"
@@ -8612,7 +9056,7 @@ Kuat! Tangguh! Perlindungan Raja Dewa Lemuria!
 Agung! Agung! Negara Abadi Lemuria!]]
   },
   CollectionHall_89348_LockTip = {
-    Text = "Selesaikan Operasi·Keras 5-10 untuk membuka"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\" pada tingkat Keras"
   },
   CollectionHall_89348_Title = {
     Text = "Tanah Abadi"
@@ -8621,7 +9065,7 @@ Agung! Agung! Negara Abadi Lemuria!]]
     Text = "Membuang dan mengkhianati adalah hal biasa bagi para pihak tinggi, jangan tunjukkan punggung Anda kepada mereka, agar tidak menjadi cahaya dan panas terakhir."
   },
   CollectionHall_89349_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 3-10 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\" pada tingkat Keras"
   },
   CollectionHall_89349_Title = {
     Text = "Yang Terbuang"
@@ -8641,7 +9085,7 @@ Akhir di mana dia tenggelam dalam gelombang hitam.]]
     Text = "Kamu mendengar seseorang berbisik lembut di telingamu, desahan bisikan lembut antara bibir dan gigi.\nKamu mendengarkan dengan seksama, mencoba membedakan kata-kata samar itu, sampai suara desah yang sama terdengar di dalam tengkorakmu, baru kamu menyadari, itu adalah suara sayap jutaan serangga berdengung bersama — berderak, berderak, pulang, pulang."
   },
   CollectionHall_89351_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 2-18 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\""
   },
   CollectionHall_89351_Title = {
     Text = "Jutaan suara serangga"
@@ -8653,7 +9097,7 @@ Selamat tinggal pada kenangan yang telah tersimpan dalam hujan tipis itu, menyim
 Semoga kunci perak menuntun kita.]]
   },
   CollectionHall_89352_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bintang Bab 1-10 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\" pada tingkat kesulitan Keras"
   },
   CollectionHall_89352_Title = {
     Text = "Selamat tinggal, Feifei"
@@ -8682,7 +9126,7 @@ Semua ini adalah apa yang ingin dilindungi oleh ksatria.]]
     Text = "Ketika tidak tahu bagaimana menjawab, cukup bersikap imut, ee hee~"
   },
   CollectionHall_89355_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 3-14 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\""
   },
   CollectionHall_89355_Title = {Text = "Eh hei~"},
   CollectionHall_89356_Desc = {
@@ -8698,7 +9142,7 @@ Semua ini adalah apa yang ingin dilindungi oleh ksatria.]]
     Text = "Bunga putih yang mekar di jurang menghalangi orang-orang dengan kuat.\n \"Bahkan seperti ini, dia tetap satu-satunya ibuku.\"\n \"Kembalikan ibuku—kepadaku!\""
   },
   CollectionHall_89357_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 4-12 dibuka"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\" pada tingkat Keras"
   },
   CollectionHall_89357_Title = {
     Text = "Kembang yang menyedih"
@@ -8716,7 +9160,7 @@ Semua ini adalah apa yang ingin dilindungi oleh ksatria.]]
     Text = "Gadis mengenakan pakaian tipis berjalan di atas salju, mendambakan pelukan hangat."
   },
   CollectionHall_89359_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 3-14 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\""
   },
   CollectionHall_89359_Title = {
     Text = "Gadis di Salju"
@@ -8725,7 +9169,7 @@ Semua ini adalah apa yang ingin dilindungi oleh ksatria.]]
     Text = "Para penduduk sangat antusias, berinteraksi dengan para tamu."
   },
   CollectionHall_89360_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 3-14 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\""
   },
   CollectionHall_89360_Title = {
     Text = "Penduduk \"Ramah\""
@@ -8736,7 +9180,7 @@ Langit telah menganugerahkan Ibu Dewa yang mulia, untuk membawa kita ke negarany
 Puji"Tuhanku"!]]
   },
   CollectionHall_89361_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 5-15 dibuka"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\""
   },
   CollectionHall_89361_Title = {
     Text = "Ibu Yang Terhormat"
@@ -8766,7 +9210,7 @@ Dewi yang serba putih itu, duduk di tiang tinggi sambil bernyanyi.
 Ketamakan, kegilaan, perjuangan dan pengkhianatan, dia mengabaikannya, dia tidak menyanyikan pergantian nasib, dia hanya menyanyikan, kepulangan kapten tua itu]]
   },
   CollectionHall_89364_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 5-15 dibuka"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\""
   },
   CollectionHall_89364_Title = {
     Text = "Kapal hantu di pelabuhan dalam"
@@ -8775,7 +9219,7 @@ Ketamakan, kegilaan, perjuangan dan pengkhianatan, dia mengabaikannya, dia tidak
     Text = "Tolong aku… Siapa pun itu… Tolong aku…"
   },
   CollectionHall_89365_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 3-10 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\" pada tingkat Keras"
   },
   CollectionHall_89365_Title = {
     Text = "Anak-anak yang tidak punya tempat tinggal"
@@ -8793,7 +9237,7 @@ Ketamakan, kegilaan, perjuangan dan pengkhianatan, dia mengabaikannya, dia tidak
     Text = "Arus air meningkat, jeritan menggema, kenangan menyakitkan muncul di hati, menghancurkan jiwa gadis itu. Air mata hitam yang mengalir dari sudut matanya adalah seruan tanpa suara yang dia lontarkan."
   },
   CollectionHall_89367_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 3-10 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\" pada tingkat Keras"
   },
   CollectionHall_89367_Title = {
     Text = "Kenangan menyakitkan"
@@ -8802,7 +9246,7 @@ Ketamakan, kegilaan, perjuangan dan pengkhianatan, dia mengabaikannya, dia tidak
     Text = "Tidak peduli bagaimana dia menulis, dia hanya bisa meninggalkan sisa-sisa hitam di jurnalnya."
   },
   CollectionHall_89368_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 4-16 dibuka"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\""
   },
   CollectionHall_89368_Title = {
     Text = "Salju yang belum jatuh"
@@ -8813,7 +9257,7 @@ Cahaya bulan mengalir di malam hari, gelombang laut mendengungkan bisikan abadi,
 Kau berdiri di dek yang diselimuti kabut tipis, menyusun melodi malam yang samar.]]
   },
   CollectionHall_89369_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 5-15 dibuka"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\""
   },
   CollectionHall_89369_Title = {
     Text = "Pelayaran jauh"
@@ -8824,7 +9268,7 @@ Itu adalah makam hidup, setiap sel telur terukir dengan epigraf mereka.
 Mereka memasuki makam yang berdekatan dengan penuh harapan dan penghormatan.]]
   },
   CollectionHall_89370_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 2-18 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\""
   },
   CollectionHall_89370_Title = {
     Text = "Nisan lengket"
@@ -8833,7 +9277,7 @@ Mereka memasuki makam yang berdekatan dengan penuh harapan dan penghormatan.]]
     Text = "Aroma segar yang lembut, barang-barang yang beraneka ragam, tetapi ada berapa orang yang dapat membayar harga yang diminta oleh Nyai Narsis?"
   },
   CollectionHall_89371_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 3-14 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\""
   },
   CollectionHall_89371_Title = {
     Text = "Gubuk Daffodil"
@@ -8842,7 +9286,7 @@ Mereka memasuki makam yang berdekatan dengan penuh harapan dan penghormatan.]]
     Text = "Tangan hangat membelai kepala gadis itu, menenangkan hati yang gelisah itu."
   },
   CollectionHall_89372_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 3-14 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\""
   },
   CollectionHall_89372_Title = {
     Text = "Jangan khawatir, saya ada di sini"
@@ -8851,7 +9295,7 @@ Mereka memasuki makam yang berdekatan dengan penuh harapan dan penghormatan.]]
     Text = "Waktu berteriak, waktu mengamuk, waktu mengejar orang yang jatuh menjadi mangsa. Jangan mencoba untuk melarikan diri, karena hasilnya sudah ditentukan."
   },
   CollectionHall_89373_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 4-12 dibuka"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\" pada tingkat Keras"
   },
   CollectionHall_89373_Title = {
     Text = "Monster dari sebab-akibat"
@@ -8873,7 +9317,7 @@ Ketika posisi dan niat berbenturan, manusia seringkali hanya percaya pada prinsi
 Bagi kebanyakan orang, apa yang mereka percayai adalah satu-satunya keadilan.]]
   },
   CollectionHall_89375_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 4-16 dibuka"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\""
   },
   CollectionHall_89375_Title = {
     Text = "Keadilan yang berlawanan"
@@ -8884,7 +9328,7 @@ Pertemuan itu datang terlalu cepat, kebenaran itu datang terlambat, jiwa yang di
 Dua orang yang saling mengejar melewati salju akhirnya saling berpelukan dan menangis di celah waktu yang melampaui.]]
   },
   CollectionHall_89376_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 4-16 dibuka"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\""
   },
   CollectionHall_89376_Title = {
     Text = "Pertemuan yang tidak terduga"
@@ -8895,7 +9339,7 @@ Sebagai seorang wanita terhormat, tentu harus selalu menjaga keanggunan!
 Tentu saja, maksudku, apa pun yang dilakukan wanita terhormat adalah keanggunan!]]
   },
   CollectionHall_89377_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 5-15 dibuka"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\""
   },
   CollectionHall_89377_Title = {
     Text = "Dewi jurang laut"
@@ -8904,7 +9348,7 @@ Tentu saja, maksudku, apa pun yang dilakukan wanita terhormat adalah keanggunan!
     Text = "Api unggun yang hangat menyambut setiap tamu. Tetapi harap diperhatikan, malam ada anjing buas, jangan keluar."
   },
   CollectionHall_89378_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 3-14 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\""
   },
   CollectionHall_89378_Title = {
     Text = "Kota Kecil Dalam Salju Malam"
@@ -8915,7 +9359,7 @@ Di balik pintu yang bisa menjebak waktu ini, ada seorang ibu yang melakukan pili
  "Aku mencintaimu, Lily."]]
   },
   CollectionHall_89379_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 4-12 dibuka"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\" pada tingkat Keras"
   },
   CollectionHall_89379_Title = {
     Text = "Penjara Abadi"
@@ -8924,7 +9368,7 @@ Di balik pintu yang bisa menjebak waktu ini, ada seorang ibu yang melakukan pili
     Text = "Mengejar, melarikan diri, cinta ibu yang membeku, saling berpelukan melintasi hidup dan mati."
   },
   CollectionHall_89380_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 4-16 dibuka"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\""
   },
   CollectionHall_89380_Title = {
     Text = "Klinik orang gila yang terdistorsi"
@@ -8944,7 +9388,7 @@ Saat itu, ibunya membuka halaman buku, menceritakan dongeng kepada anaknya.
 Suhu sore yang melampaui waktu, mengalir lembut dalam ruang sempit ini.]]
   },
   CollectionHall_89382_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 4-16 dibuka"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\""
   },
   CollectionHall_89382_Title = {
     Text = "Dongeng Sore"
@@ -8956,7 +9400,7 @@ Dia terlelap dalam kepompong hitam dan merah kental, menatap langit berbintang y
 "Itu terlalu dingin, tapi di mana kehangatanku yang dulu?"]]
   },
   CollectionHall_89383_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 2-18 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\""
   },
   CollectionHall_89383_Title = {
     Text = "Khayalan abu"
@@ -8967,7 +9411,7 @@ Nyanyikanlah, nyanyikanlah!
 Biarkan mesin yang mencair bersenandung di alam semesta, memuji yang disebut kegelapan abadi sebagai akhir!]]
   },
   CollectionHall_89384_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bintang Bab 1-10 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\" pada tingkat kesulitan Keras"
   },
   CollectionHall_89384_Title = {
     Text = "Lagu Pujian Akhir yang Meleleh"
@@ -8976,7 +9420,7 @@ Biarkan mesin yang mencair bersenandung di alam semesta, memuji yang disebut keg
     Text = "Daging terbang, bilah tajam menari, monster menyanyi dengan suara yang tidak dapat dipahami. Dalam otak yang liar hanya tersisa satu pemikiran - menangkapnya, dengan segala cara, menangkapnya."
   },
   CollectionHall_89385_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras 3-10 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\" pada tingkat Keras"
   },
   CollectionHall_89385_Title = {
     Text = "Obsesi kegilaan"
@@ -9018,7 +9462,7 @@ Kamu telah berjanji kepadaku, kalian telah berjanji kepadaku.
 Jika saya tidak bisa menyelamatkan Lemuria, maka mari kita bersama, menguburkannya!]]
   },
   CollectionHall_89389_LockTip = {
-    Text = "Selesaikan Operasi·Keras 5-10 untuk membuka"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\" pada tingkat Keras"
   },
   CollectionHall_89389_Title = {
     Text = "Penilaian yang mengada-ada"
@@ -9038,7 +9482,7 @@ Nada-nada runtuh menari, realitas yang runtuh dalam kegaduhan.
 Bahkan ujung mimpi tidak menyentuh tempat ini.]]
   },
   CollectionHall_89391_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 1-14 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\""
   },
   CollectionHall_89391_Title = {
     Text = "Variasi runtuh"
@@ -9047,7 +9491,7 @@ Bahkan ujung mimpi tidak menyentuh tempat ini.]]
     Text = "Dewi jurang laut bertekad untuk mengeksekusi kehendaknya, pergi menuju kebebasan yang tak terjangkau."
   },
   CollectionHall_89392_LockTip = {
-    Text = "Selesaikan Operasi·Keras 5-10 untuk membuka"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\" pada tingkat Keras"
   },
   CollectionHall_89392_Title = {
     Text = "Tepian Laut"
@@ -9056,7 +9500,7 @@ Bahkan ujung mimpi tidak menyentuh tempat ini.]]
     Text = "Saya akan membawa Anda kembali, kembali untuk bertemu \"Tuan\", hanya dengan cara ini..."
   },
   CollectionHall_89393_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 3-14 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\""
   },
   CollectionHall_89393_Title = {
     Text = "Daging dan darah berasal dari sumber yang sama"
@@ -9065,7 +9509,7 @@ Bahkan ujung mimpi tidak menyentuh tempat ini.]]
     Text = "Yang kamu lawan adalah ribuan jiwa yang bersatu. Mereka menolakmu, mereka mengundangmu, tinggalkan dirimu yang tidak berguna, biarkan otakmu yang bodoh bergabung dengan kumpulan yang tidak akan pernah kesepian."
   },
   CollectionHall_89394_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bintang Bab 2-12 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\" pada tingkat kesulitan Keras"
   },
   CollectionHall_89394_Title = {
     Text = "Kehendak Kluster"
@@ -9085,7 +9529,7 @@ Pegang tanganku, ambil bunga yang takkan memudar itu dari ingatan.
 Jangan menoleh, teruslah maju, karena akhirnya kita pasti akan sampai pada pintu yang bersinar dengan cahaya perak.]]
   },
   CollectionHall_89396_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 2-18 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\""
   },
   CollectionHall_89396_Title = {
     Text = "Sebagaimana hati saya mengarah"
@@ -9094,7 +9538,7 @@ Jangan menoleh, teruslah maju, karena akhirnya kita pasti akan sampai pada pintu
     Text = "Apa yang diproduksi di sini bukan barang industri biasa."
   },
   CollectionHall_89397_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 1-14 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\""
   },
   CollectionHall_89397_Title = {
     Text = "Pembuatan sumsum otak."
@@ -9105,7 +9549,7 @@ Akhir hitam di langit jauh seperti lubang di langit.
 Itu adalah totem dari tempat yang belum terungkap.]]
   },
   CollectionHall_89398_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 1-14 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\""
   },
   CollectionHall_89398_Title = {
     Text = "Totem matahari hitam"
@@ -9114,7 +9558,7 @@ Itu adalah totem dari tempat yang belum terungkap.]]
     Text = "Kabut abu menyelimuti matahari hitam, debu memenuhi mulut dan hidung.\nJangan buka mulut untuk bernapas—harapan telah terkubur sebelumnya."
   },
   CollectionHall_89399_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 1-14 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\""
   },
   CollectionHall_89399_Title = {
     Text = "Asap dan debu yang menyengat"
@@ -9125,7 +9569,7 @@ Buka tengkorakmu, dan resonansi dengan banyak otak.
 Jawaban mungkin tersembunyi di dalamnya.]]
   },
   CollectionHall_89400_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bintang Bab 1-10 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\" pada tingkat kesulitan Keras"
   },
   CollectionHall_89400_Title = {
     Text = "Resonansi Tengkorak"
@@ -9134,7 +9578,7 @@ Jawaban mungkin tersembunyi di dalamnya.]]
     Text = "Musim dingin, penyihir, anak-anak, salju yang tak pernah berhenti."
   },
   CollectionHall_89401_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 3-14 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\""
   },
   CollectionHall_89401_Title = {
     Text = "Kota Bayangan yang Diterpa Salju"
@@ -9143,7 +9587,7 @@ Jawaban mungkin tersembunyi di dalamnya.]]
     Text = "Bahasa rahasia yang aneh bergema di udara, cairan hitam melahap korbannya, eksistensi kuno menanti kedatangan dewa."
   },
   CollectionHall_89402_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 4-16 dibuka"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\""
   },
   CollectionHall_89402_Title = {
     Text = "Altar Kutub"
@@ -9164,7 +9608,7 @@ Semoga cahaya yang lemah ini dapat menghilangkan penderitaanmu, menenangkan hati
     Text = "Kereta tiba-tiba berhenti, si kembar mengikuti aroma darah datang."
   },
   CollectionHall_89404_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 3-14 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\""
   },
   CollectionHall_89404_Title = {
     Text = "Rem mendadak"
@@ -9175,7 +9619,7 @@ Raja, aku telah menunggu selama ribuan tahun sesuai ramalan, tetapi mengapa masa
 Aku seharusnya terus berdoa, tetapi maafkan aku, aku tidak bisa menunggu lagi.]]
   },
   CollectionHall_89405_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 5-15 dibuka"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\""
   },
   CollectionHall_89405_Title = {
     Text = "Jutaan do'a"
@@ -9186,7 +9630,7 @@ Pencuri yang rendah hati telah mencuri kekuatan raja, berusaha menghalangi ritua
 Palsu yang tidak hormat, harus membayar dengan nyawa!]]
   },
   CollectionHall_89406_LockTip = {
-    Text = "Selesaikan Operasi·Keras 5-10 untuk membuka"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\" pada tingkat Keras"
   },
   CollectionHall_89406_Title = {
     Text = "Sumpah menghujat"
@@ -9198,7 +9642,7 @@ Aku mengambil debu, darah, dan api dari kabut itu, menenangkan air mata yang kes
 Aku tidak akan lagi takut, karena matahari abadi telah tinggi menggantung di dalam hatiku.]]
   },
   CollectionHall_89407_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 2-18 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\""
   },
   CollectionHall_89407_Title = {
     Text = "Saya akan menuju ke"
@@ -9209,7 +9653,7 @@ Anak-anak pernah mendengar: Jangan tatap matahari dengan mata telanjang.
 Bahkan saat ini, Dia sudah jatuh.]]
   },
   CollectionHall_89408_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 1-14 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\""
   },
   CollectionHall_89408_Title = {
     Text = "Dunia Hari Hitam yang Bangkit"
@@ -9218,7 +9662,7 @@ Bahkan saat ini, Dia sudah jatuh.]]
     Text = "Selamat datang di klinik saraf pribadi Dr. Clementine, silakan ikuti petunjuk dokter untuk melepaskan semua penderitaan di dalam jiwamu, menuju pemulihan yang sempurna."
   },
   CollectionHall_89409_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 2-18 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\""
   },
   CollectionHall_89409_Title = {
     Text = "Mimpi sarang ilusi"
@@ -9236,7 +9680,7 @@ Bahkan saat ini, Dia sudah jatuh.]]
     Text = "Kamu tenggelam di jurang, dari sakumu, pesan terakhirnya terbang keluar. Lalu, di dalam kegelapan yang tak berujung, kamu melihat secercah cahaya."
   },
   CollectionHall_89411_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bintang Bab 2-12 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\" pada tingkat kesulitan Keras"
   },
   CollectionHall_89411_Title = {
     Text = "Keluar dari Kokon"
@@ -9247,7 +9691,7 @@ Dulu di depanmu, kini di belakangmu.
 Kau selalu percaya, setelah berlari sekuat tenaga, di ujung waktu dan ruang menunggu, pasti ada tangan yang familiar dan hangat.]]
   },
   CollectionHall_89412_LockTip = {
-    Text = "Selesaikan Operasi·Keras Bintang Bab 2-12 untuk membuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\" pada tingkat kesulitan Keras"
   },
   CollectionHall_89412_Title = {
     Text = "Keputusan yang tidak berubah"
@@ -9256,7 +9700,7 @@ Kau selalu percaya, setelah berlari sekuat tenaga, di ujung waktu dan ruang menu
     Text = "Serangan di kereta bawah tanah mungkin tidak beruntung, tetapi sebagai acara sampingan untuk memenuhi rasa ingin tahu gadis itu, itu adalah hal yang tepat."
   },
   CollectionHall_89413_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 3-14 dibuka"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\""
   },
   CollectionHall_89413_Title = {
     Text = "Petualangan Terowonga"
@@ -9276,7 +9720,7 @@ Tidak perlu berbicara, saat kau datang kemari, kau akan menerima bantuan yang pa
 Si pemandu yang tersenyum telah mengulurkan tangan kepadamu, dia akan membawamu ke dalam, ke bagian-bagian terdalam dari hutan jiwa yang bahkan kau sendiri belum pernah lihat.]]
   },
   CollectionHall_89415_LockTip = {
-    Text = "Selesaikan Operasi Penyelidikan Bab Bintang 2-18 untuk dibuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\""
   },
   CollectionHall_89415_Title = {Text = "Hutan jiwa"},
   CollectionHall_89416_Desc = {
@@ -9310,7 +9754,7 @@ Si pemandu yang tersenyum telah mengulurkan tangan kepadamu, dia akan membawamu 
     Text = "Gelombang pasang yang berkilauan dijalin menjadi tirai di bawah tarikan benda langit, makhluk aneh menjejak ombak."
   },
   CollectionHall_89419_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 5-15 dibuka"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\""
   },
   CollectionHall_89419_Title = {
     Text = "Gelombang pasang ilusi"
@@ -9319,7 +9763,7 @@ Si pemandu yang tersenyum telah mengulurkan tangan kepadamu, dia akan membawamu 
     Text = "Raja adalah yang tertinggi, kekuasaan Raja tidak terbatas, Raja duduk jauh di atas kejayaannya, memandang kesepiannya terhadap negaranya."
   },
   CollectionHall_89420_LockTip = {
-    Text = "Selesaikan operasi penyelidikan 5-15 dibuka"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\""
   },
   CollectionHall_89420_Title = {
     Text = "Tidur di bawah Raja Jurang"
@@ -9481,13 +9925,13 @@ Untuk tidak kehilangan segalanya lagi, kali ini dia memilih untuk mengangkat ped
   },
   CollectionHall_90416_Desc = {
     Text = [[
-<Title:Pengantar>
-Gereja penerang kuil telah mengembangkan serangkaian percobaan untuk upacara pemanggilan dewa, Castor adalah salah satunya. Berkat keberuntungannya lahir bersama saudara kembarnya, ia terhindar dari nasib buruk dibuang ke tumpukan sampah.
-Bersama adiknya Pollux, ia dihormati sebagai anak suci sejak kecil dan menerima pendidikan ketat. Sepanjang waktu, mereka diserahkan ilmu teologi para Pembawa Bersinar, satu-satunya informasi tentang dunia luar yang mereka terima adalah salinan tulisan tangan besar dan berat yang dituliskan dan dihormati oleh para penganut.
-Pada masa remaja, setelah adiknya yaitu Pollux mengalami ritual transformasi yang kejam oleh gereja, mereka memutuskan untuk melarikan diri bersama mencari kebebasan, tetapi dengan cepat mereka ditangkap.
-Ia direndam dalam kolam pelarutan yang disebut "Kolam Dosa", menggunakan "Pengobatan Dosa" untuk menyembuhkan luka-lukanya, dan mengalami penderitaan panjang.
-Akhirnya dilupakan oleh orang lain kecuali Juliette, termasuk Pollux, hubungan dengan adiknya menjadi tegang.
-Sejak itu, ia berpura-pura mematuhi gereja di permukaan, tetapi dalam hatinya tidak pernah menyerah untuk melarikan diri lagi bersama adiknya, selalu menunggu kesempatan untuk memperoleh kembali kebebasan.]]
+<Title:Profil>
+Salah satu dari serangkaian subjek uji coba yang dibudidayakan oleh Gereja Lentera demi Ritual Penurunan Dewa. Beruntung terlahir sebagai anak kembar, dia terhindar dari nasib dibuang ke tempat sampah.
+Bersama adik laki-lakinya, Pollux, dia dihormati sebagai Anak Suci sejak kecil, menerima disiplin ketat, dan setiap hari dicekoki teologi tentang Pemegang Lampu. Satu-satunya informasi tentang dunia luar yang pernah mereka ketahui hanyalah sebuah manuskrip tebal dan indah yang dipersembahkan oleh seorang penganut.
+Saat remaja, setelah sang adik dikenai ritual modifikasi kejam oleh gereja, keduanya memutuskan untuk melarikan diri bersama demi mencari kebebasan, namun segera tertangkap kembali.
+Dia direndam di dalam kolam air Fenomena-d yang bernama "Kolam Dosa", menyembuhkan luka-lukanya dengan "Terapi Dosa", dan mengalami siksaan yang berkepanjangan.
+Pada akhirnya, karena hal itu dia dilupakan oleh semua orang selain Juliette, termasuk Pollux, dan hubungannya dengan sang adik pun menjadi kaku.
+Sejak saat itu dia menyembunyikan diri, berpura-pura patuh kepada gereja di permukaan, namun di dalam hatinya dia tidak pernah melepaskan obsesi untuk membawa adiknya melarikan diri lagi, selalu menunggu kesempatan untuk merebut kembali kebebasan.]]
   },
   CollectionHall_90416_LockTip = {
     Text = "Dibuka setelah membangunkan \"Kastor\""
@@ -9796,7 +10240,7 @@ Rambutnya melambai di angin, tulang dan darahnya adalah pernyataannya yang megah
 Sehingga seluruh laut terdiam saat itu, gletser terbalik berhenti di bawah bulan purnama, semuanya kembali pada kesunyian, semua kenyamanan kembali ke kerajaannya.]]
   },
   CollectionHall_98636_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras Kepingan Bintang 3-10 terbuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\" pada tingkat kesulitan Keras"
   },
   CollectionHall_98636_Title = {
     Text = "Pesta Bulan Purnama"
@@ -9808,7 +10252,7 @@ Ia bertanya dengan pisau dan spatula mengenai kata-kata terakhir yang belum teru
 Setiap kenangan yang menyakitkan, menyedihkan, penuh ketidaknyamanan, akan berubah menjadi karya yang bersinar dan harum, untuk dinikmati dan disimpan.]]
   },
   CollectionHall_98637_LockTip = {
-    Text = "Selesaikan operasi penyelidikan, Kepingan Bintang 3-11 terbuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\""
   },
   CollectionHall_98637_Title = {
     Text = "Tuan rumah meja makan"
@@ -9820,7 +10264,7 @@ Dia adalah pusat alam semesta, dia adalah semua hukum yang ada di tempat ini.
 Dia menginginkan semua pandangan agar berputar, mematuhi, dan mempersembahkan diri kepada-Nya.]]
   },
   CollectionHall_98638_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan·Keras 6-10 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 6 \"Bintang bengkok\" pada tingkat Keras"
   },
   CollectionHall_98638_Title = {
     Text = "Kelahiran Dewa"
@@ -9834,7 +10278,7 @@ Ketika ia merasakan kebencian yang mendalam, ia akan menurunkan hukuman sebagai 
 Ia berjanji atas nama penguasa yang membaringkan mayat: orang-orang yang menghina orang mati akan lenyap di kabut dingin yang tebal.]]
   },
   CollectionHall_98639_LockTip = {
-    Text = "Selesaikan operasi penyelidikan, Kepingan Bintang 3-11 terbuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\""
   },
   CollectionHall_98639_Title = {
     Text = "Tatapan maut"
@@ -9847,7 +10291,7 @@ Sekali lagi setetes merah menelan lidahnya, dia menutup matanya, menghayati seti
 Mereka berjanji untuk bertemu selamanya.]]
   },
   CollectionHall_98640_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras Kepingan Bintang 3-10 terbuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\" pada tingkat kesulitan Keras"
   },
   CollectionHall_98640_Title = {
     Text = "Kontrak Darah"
@@ -9858,7 +10302,7 @@ Ritual pisau di bawah sinar bulan berkilau dengan cahaya yang menggoda.
 Dia membuktikan kehendak bebas yang diidam-idamkan dengan kematian yang tegas.]]
   },
   CollectionHall_98641_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 6-15 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 6 \"Bintang bengkok\""
   },
   CollectionHall_98641_Title = {
     Text = "Cahaya bulan yang dingin."
@@ -9878,7 +10322,7 @@ Krek, krek.
 Dewa membuka mulutnya, dengan senang hati menerima semua kesetiaan para pengikut, serta para pengikut itu sendiri.]]
   },
   CollectionHall_98643_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 6-15 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 6 \"Bintang bengkok\""
   },
   CollectionHall_98643_Title = {
     Text = "Makan pertama"
@@ -9898,7 +10342,7 @@ Saat berbalik pergi, Elton tampak seakan menjadi pemuda yang baru saja melaut, l
 Yang berbeda adalah, kali ini dia sudah jelas melihat wujud mimpi yang terwujud, dan memiliki jalan pulang menuju negeri mimpi yang dipenuhi burung putih.]]
   },
   CollectionHall_98645_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan·Keras 6-10 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 6 \"Bintang bengkok\" pada tingkat Keras"
   },
   CollectionHall_98645_Title = {
     Text = "Tanah burung putih"
@@ -9911,7 +10355,7 @@ Dia telah menginjak perjalanan terakhirnya, dan kita mengantarkan dia dengan per
 Satu gigitan untukmu, satu gigitan untukku, mulai sekarang tidak ada yang akan melupakan.]]
   },
   CollectionHall_98646_LockTip = {
-    Text = "Selesaikan operasi penyelidikan, Kepingan Bintang 3-11 terbuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\""
   },
   CollectionHall_98646_Title = {
     Text = "Solemn Dance of Rest"
@@ -9922,7 +10366,7 @@ Jika mukjizat memiliki bentuk, harusnya seperti kedua tangan-nya yang bersatu.
 Jika Dewa memiliki rupa, harusnya seperti wajah-nya yang tenang.]]
   },
   CollectionHall_98647_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 6-15 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 6 \"Bintang bengkok\""
   },
   CollectionHall_98647_Title = {
     Text = "Dewi yang bercahaya putih"
@@ -9931,7 +10375,7 @@ Jika Dewa memiliki rupa, harusnya seperti wajah-nya yang tenang.]]
     Text = "Rayakan, temanku♪\nTulang belulang di bawah cahaya bulan mekar dengan diam, seorang yang tercinta disajikan di atas piring♪\nSemua tamu sudah tiba! Bernyanyi, menari♪\nKami tidak pernah berdoa untuk jiwa yang hilang, kami tidak pernah meratapi mayat♪\nDia menyerahkan memori padaku, dia menyerahkan air matanya padaku♪\nMari kita telan jiwanya dan dagingnya♪\nDi pesta kematian, kita akan bersatu kembali♪"
   },
   CollectionHall_98648_LockTip = {
-    Text = "Selesaikan operasi penyelidikan, Kepingan Bintang 3-11 terbuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\""
   },
   CollectionHall_98648_Title = {
     Text = "Lagu pemakan mayat"
@@ -9952,7 +10396,7 @@ Di lautan pengasingan yang gersang, ia mempertaruhkan nyawanya sebagai taruhan, 
     Text = "Dia ingat dia. \nAnak yang dipeluk erat dalam pelukan saat badai, akhirnya diserahkan ke jurang— untuk ditukar dengan nuraninya sendiri, untuk menukar mimpi burung putih yang terbang. \nDia berharap mimpinya seumur hidup sudah terwujud, sekarang saatnya untuk menghabiskan sisa hidupnya untuk membayar semua dosa hitam."
   },
   CollectionHall_98650_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 6-15 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 6 \"Bintang bengkok\""
   },
   CollectionHall_98650_Title = {Text = "Cicilan."},
   CollectionHall_98651_Desc = {
@@ -9963,7 +10407,7 @@ Sebuah bunga forget-me-not berwarna ungu jatuh di bahu kamu, mengantar jauh untu
 Kamu tahu, bagaimanapun, jalan pulangmu tidaklah sendirian.]]
   },
   CollectionHall_98651_LockTip = {
-    Text = "Selesaikan operasi penyelidikan·Keras Kepingan Bintang 3-10 terbuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\" pada tingkat kesulitan Keras"
   },
   CollectionHall_98651_Title = {
     Text = "Perpisahan forget-me-not"
@@ -9972,7 +10416,7 @@ Kamu tahu, bagaimanapun, jalan pulangmu tidaklah sendirian.]]
     Text = "……\"Dengan nama teman-teman kalian, raja, dan tuan tanah yang tidur, saya mengundang kalian—Bangkitlah! Kembali ke tanah kelahiran kalian yang dicintai! Usir orang-orang yang mengganggu ketenangan keluarga kita selamanya!\""
   },
   CollectionHall_98652_LockTip = {
-    Text = "Selesaikan operasi penyelidikan, Kepingan Bintang 3-11 terbuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\""
   },
   CollectionHall_98652_Title = {
     Text = "Kemarahan semua makhluk"
@@ -9981,7 +10425,7 @@ Kamu tahu, bagaimanapun, jalan pulangmu tidaklah sendirian.]]
     Text = "Dia dan Dia, tidak bisa coexis, maka sebilah belati menusuk dua jantung, itu adalah bayarannya kepada Dewa."
   },
   CollectionHall_98653_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 6-15 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 6 \"Bintang bengkok\""
   },
   CollectionHall_98653_Title = {
     Text = "Hari kelahiran Dewa"
@@ -9994,7 +10438,7 @@ Sebuah transaksi berakhir dengan elegan di tirai akhir, rambut raja melayang-lay
 Eh? Apakah barusan aku ditarik olehnya?]]
   },
   CollectionHall_98654_LockTip = {
-    Text = "Selesaikan operasi penyelidikan, Kepingan Bintang 3-11 terbuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\""
   },
   CollectionHall_98654_Title = {
     Text = "Diplomasi tango"
@@ -10003,7 +10447,7 @@ Eh? Apakah barusan aku ditarik olehnya?]]
     Text = "Anda melihat pemandangan paling mengerikan dan menghujat, tetapi itu adalah pertemuan terlembut dalam hidup mereka."
   },
   CollectionHall_98655_LockTip = {
-    Text = "Selesaikan operasi penyelidikan, Kepingan Bintang 3-11 terbuka"
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\""
   },
   CollectionHall_98655_Title = {
     Text = "Tempat tidur bangkai"
@@ -10012,7 +10456,7 @@ Eh? Apakah barusan aku ditarik olehnya?]]
     Text = "Bintang-bintang hanya berputar di jalurnya seperti biasa, sementara kehidupan di debu telah terjerembab berkali-kali."
   },
   CollectionHall_98656_LockTip = {
-    Text = "Selesaikan Operasi penyelidikan 6-15 untuk membuka kunci"
+    Text = "Selesaikan Operasi Bab 6 \"Bintang bengkok\""
   },
   CollectionHall_98656_Title = {
     Text = "Bintang bengkok"

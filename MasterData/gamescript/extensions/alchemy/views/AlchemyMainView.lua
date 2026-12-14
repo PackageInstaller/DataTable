@@ -40,8 +40,9 @@ end
 
 function AlchemyMainView:_OnInitDefaultPage()
   local selectSort = math.maxinteger
-  if self.jumpToAlchemyType then
-    selectSort = self.toggleObjectList[self.jumpToAlchemyType].showSort
+  local jumpToggle = self.jumpToAlchemyType and self.toggleObjectList[self.jumpToAlchemyType]
+  if jumpToggle and jumpToggle.showSort then
+    selectSort = jumpToggle.showSort
   else
     for _, toggleInfo in pairs(self.toggleObjectList) do
       local _, unlocked = PlayerDataUtils.IsFeatureUnlock(toggleInfo.featureId, PlayerDataUtils.GetFeatureMainTypeKey())
@@ -226,27 +227,30 @@ function AlchemyMainView:Close()
   Super.Close(self)
 end
 
-function AlchemyMainView:_OnToggleAlchemy()
-  self:_OnToggleEnable(RedPointDataUtils.RedType.ComposeNew, AlchemyDefine.AlchemyPage.CompositePanel)
+function AlchemyMainView:_OnToggleAlchemy(isOn)
+  self:_OnToggleEnable(isOn, RedPointDataUtils.RedType.ComposeNew, AlchemyDefine.AlchemyPage.CompositePanel)
 end
 
-function AlchemyMainView:_OnToggleDecompose()
-  self:_OnToggleEnable(RedPointDataUtils.RedType.DecomposeNew, AlchemyDefine.AlchemyPage.DecompositePanel)
+function AlchemyMainView:_OnToggleDecompose(isOn)
+  self:_OnToggleEnable(isOn, RedPointDataUtils.RedType.DecomposeNew, AlchemyDefine.AlchemyPage.DecompositePanel)
 end
 
-function AlchemyMainView:_OnToggleTrinketDecompose()
-  self:_OnToggleEnable(RedPointDataUtils.RedType.DecomposeNew, AlchemyDefine.AlchemyPage.TrinketDecompositePanel)
+function AlchemyMainView:_OnToggleTrinketDecompose(isOn)
+  self:_OnToggleEnable(isOn, RedPointDataUtils.RedType.DecomposeNew, AlchemyDefine.AlchemyPage.TrinketDecompositePanel)
 end
 
-function AlchemyMainView:_OnToggleItemDecompose()
-  self:_OnToggleEnable(RedPointDataUtils.RedType.DecomposeNew, AlchemyDefine.AlchemyPage.ItemDecompositePanel)
+function AlchemyMainView:_OnToggleItemDecompose(isOn)
+  self:_OnToggleEnable(isOn, RedPointDataUtils.RedType.DecomposeNew, AlchemyDefine.AlchemyPage.ItemDecompositePanel)
 end
 
-function AlchemyMainView:_OnToggleExchange()
-  self:_OnToggleEnable(RedPointDataUtils.RedType.ExchangeNew, AlchemyDefine.AlchemyPage.ExchangePanel)
+function AlchemyMainView:_OnToggleExchange(isOn)
+  self:_OnToggleEnable(isOn, RedPointDataUtils.RedType.ExchangeNew, AlchemyDefine.AlchemyPage.ExchangePanel)
 end
 
-function AlchemyMainView:_OnToggleEnable(redType, page)
+function AlchemyMainView:_OnToggleEnable(isOn, redType, page)
+  if not isOn then
+    return
+  end
   RedPointDataUtils.ReqRemoveData(redType, RedPointDataUtils.RedAttrType.IsNew)
   self.model:Set_curPage(page)
 end

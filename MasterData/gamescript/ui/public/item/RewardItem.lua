@@ -27,8 +27,7 @@ function RewardItem:OnBind(binder)
       Logger.Info(string.format("<color='#FF0000'>找不到ItemConfig配置, tid:%s. </color>", tostring(self.itemTid.value)))
       return
     end
-    do return LT.Text end
-    return LT.Text, config.Name, string.format("<color='#FF0000'>找不到ItemConfig配置, tid:%s. </color>", tostring(self.itemTid.value))
+    return LT.Text(config.Name)
   end)
   self.item = binder:BindComponent(require(ItemPublicArticleUrl)(self.ui.Item_Public_Article, self.itemTid.value, StrUtils.NumberConvert(self.data.changedNum), false, self.ifShowDesc, self.ifShowAppr, self.callback))
   self:InitAnimCallback()
@@ -68,8 +67,7 @@ function RewardItem:PlayEnterAnim()
 end
 
 function RewardItem:GetAnimTime()
-  do return CS.Framework.UIUtilTool.GetTotalClipTime end
-  return CS.Framework.UIUtilTool.GetTotalClipTime, self.animator
+  return CS.Framework.UIUtilTool.GetTotalClipTime(self.animator)
 end
 
 function RewardItem:SkipEnterAnim()

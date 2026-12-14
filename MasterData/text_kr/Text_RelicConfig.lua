@@ -15,10 +15,10 @@ local Text_RelicConfig = readonly({
     Text = "당신의 마음을 정확히 살펴보고, 잘못된 선택을 하지 마세요."
   },
   RelicConfig_100399_BattleDesc = {
-    Text = "<DevouredIconKeywords:포식>효과를 발동한 후, 다른 깨어남체가 [Arg1] pt의 광기를 얻습니다. 그리고 이 효과는 매 턴마다 한 번만 적용됩니다."
+    Text = "<DevouredIconKeywords:포식>효과를 발동한 후, 다른 각성체가 [Arg1] pt의 광기를 얻습니다. 그리고 이 효과는 매 턴마다 한 번만 적용됩니다."
   },
   RelicConfig_100399_Desc = {
-    Text = "<DevouredIconKeywords:포식>효과를 발동한 후, 다른 깨어남체가 [Arg1] pt의 광기를 얻습니다. 그리고 이 효과는 매 턴마다 한 번만 적용됩니다."
+    Text = "<DevouredIconKeywords:포식>효과를 발동한 후, 다른 각성체가 [Arg1] pt의 광기를 얻습니다. 그리고 이 효과는 매 턴마다 한 번만 적용됩니다."
   },
   RelicConfig_100399_Name = {
     Text = "<OrangeQuality:창구의 황금 꿈나라+>"
@@ -39,10 +39,10 @@ local Text_RelicConfig = readonly({
     Text = "그것은 달콤하고 부드러운 맛이 나며, 장미꽃 향기를 발산합니다."
   },
   RelicConfig_100401_BattleDesc = {
-    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실타래량에 대한 진홍색 용광로를 획득합니다."
+    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실량에 대한 진홍색 용광로를 획득합니다."
   },
   RelicConfig_100401_Desc = {
-    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실타래량에 대한 진홍색 용광로를 획득합니다."
+    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실량에 대한 진홍색 용광로를 획득합니다."
   },
   RelicConfig_100401_Name = {
     Text = "<OrangeQuality:창구의 녹슨 강철톱+>"
@@ -51,16 +51,16 @@ local Text_RelicConfig = readonly({
     Text = "해부의사는 평생 아름다운 여자를 볼 수 없고, 오직 뼈 더미와 질병으로 인해 염증이 생긴 신경, 근육 및 조직만 볼 수 있다."
   },
   RelicConfig_100402_BattleDesc = {
-    Text = "수집 시 모든 적에게 [Arg1] 층의<VulnerabilityIconKeywords:손상>을 부여. 모든 깨어남체가 가하는 기본 피해가 [Arg2]% 증가합니다."
+    Text = "수집 시 모든 적에게 [Arg1] 스택의<VulnerabilityIconKeywords:손상>을 부여. 모든 각성체가 가하는 기본 피해가 [Arg2]% 증가합니다."
   },
   RelicConfig_100402_Desc = {
-    Text = "수집 시 모든 적에게 [Arg1] 층의<VulnerabilityIconKeywords:손상>을 부여. 모든 깨어남체가 가하는 기본 피해가 [Arg2]% 증가합니다."
+    Text = "수집 시 모든 적에게 [Arg1] 스택의<VulnerabilityIconKeywords:손상>을 부여. 모든 각성체가 가하는 기본 피해가 [Arg2]% 증가합니다."
   },
   RelicConfig_100402_Name = {
     Text = "<WhiteQuality:창구의 봄의 제전>"
   },
   RelicConfig_100402_StoryDesc = {
-    Text = "밤의 웃음소리 속에서 카누의 실타래루엣이 호수 위를 자유롭게 미끄러졌다."
+    Text = "밤의 웃음소리 속에서 카누의 실루엣이 호수 위를 자유롭게 미끄러졌다."
   },
   RelicConfig_100404_BattleDesc = {
     Text = "“광기 폭발”을 시전한 후, [Arg1] 일시적인 <PowerIconKeywords:힘>을 획득합니다."
@@ -75,10 +75,10 @@ local Text_RelicConfig = readonly({
     Text = "두꺼우면서도 견고한 자물쇠는, 만약 키가 없다면 아마도 열기 어려울 것입니다. \n물론, 이것은 어떤 도둑에게는 별로 중요하지 않다."
   },
   RelicConfig_100405_BattleDesc = {
-    Text = "수집 시 모든 적에게 [Arg1] 층의<WeaknessIconKeywords:허약>을 부여. 모든 깨어남체가 가하는 기본 피해가 [Arg2]% 증가합니다."
+    Text = "수집 시 모든 적에게 [Arg1] 스택의<WeaknessIconKeywords:허약>을 부여. 모든 각성체가 가하는 기본 피해가 [Arg2]% 증가합니다."
   },
   RelicConfig_100405_Desc = {
-    Text = "수집 시 모든 적에게 [Arg1] 층의<WeaknessIconKeywords:허약>을 부여. 모든 깨어남체가 가하는 기본 피해가 [Arg2]% 증가합니다."
+    Text = "수집 시 모든 적에게 [Arg1] 스택의<WeaknessIconKeywords:허약>을 부여. 모든 각성체가 가하는 기본 피해가 [Arg2]% 증가합니다."
   },
   RelicConfig_100405_Name = {
     Text = "<WhiteQuality:창구의 악동>"
@@ -87,10 +87,10 @@ local Text_RelicConfig = readonly({
     Text = "순수한 악에서 태어났지만, 그것의 의도는 아니었다."
   },
   RelicConfig_100406_BattleDesc = {
-    Text = "<DevouredIconKeywords:포식>효과를 발동한 후, 다른 깨어남체가 [Arg1] pt의 광기를 얻습니다. 그리고 이 효과는 매 턴마다 한 번만 적용됩니다."
+    Text = "<DevouredIconKeywords:포식>효과를 발동한 후, 다른 각성체가 [Arg1] pt의 광기를 얻습니다. 그리고 이 효과는 매 턴마다 한 번만 적용됩니다."
   },
   RelicConfig_100406_Desc = {
-    Text = "<DevouredIconKeywords:포식>효과를 발동한 후, 다른 깨어남체가 [Arg1] pt의 광기를 얻습니다. 그리고 이 효과는 매 턴마다 한 번만 적용됩니다."
+    Text = "<DevouredIconKeywords:포식>효과를 발동한 후, 다른 각성체가 [Arg1] pt의 광기를 얻습니다. 그리고 이 효과는 매 턴마다 한 번만 적용됩니다."
   },
   RelicConfig_100406_Name = {
     Text = "<WhiteQuality:창구의 황금 꿈나라>"
@@ -99,10 +99,10 @@ local Text_RelicConfig = readonly({
     Text = "변화의 날이 바로 당신의 죽음의 날입니다."
   },
   RelicConfig_100407_BattleDesc = {
-    Text = "피해를 줄 때마다 [Arg1] 임시 <PowerIconKeywords:힘>을 획득하며, 턴당 최대 15번까지 발동됩니다."
+    Text = "능동 피해를 줄 때마다 [Arg1]의 임시 <PowerIconKeywords:힘>을 획득하며, 턴마다 최대 15회 발동한다."
   },
   RelicConfig_100407_Desc = {
-    Text = "피해를 줄 때마다 [Arg1] 임시 <PowerIconKeywords:힘>을 획득하며, 턴당 최대 15번까지 발동됩니다."
+    Text = "능동 피해를 줄 때마다 [Arg1]의 임시 <PowerIconKeywords:힘>을 획득하며, 턴마다 최대 15회 발동한다."
   },
   RelicConfig_100407_Name = {
     Text = "<WhiteQuality:창구의 줄마노>"
@@ -123,10 +123,10 @@ local Text_RelicConfig = readonly({
     Text = "두꺼우면서도 견고한 자물쇠는, 만약 키가 없다면 아마도 열기 어려울 것입니다. \n물론, 이것은 어떤 도둑에게는 별로 중요하지 않다."
   },
   RelicConfig_100409_BattleDesc = {
-    Text = "수집 시 모든 적에게 [Arg1] 층의<WeaknessIconKeywords:허약>을 부여. 모든 깨어남체가 가하는 기본 피해가 [Arg2]% 증가합니다."
+    Text = "수집 시 모든 적에게 [Arg1] 스택의<WeaknessIconKeywords:허약>을 부여. 모든 각성체가 가하는 기본 피해가 [Arg2]% 증가합니다."
   },
   RelicConfig_100409_Desc = {
-    Text = "수집 시 모든 적에게 [Arg1] 층의<WeaknessIconKeywords:허약>을 부여. 모든 깨어남체가 가하는 기본 피해가 [Arg2]% 증가합니다."
+    Text = "수집 시 모든 적에게 [Arg1] 스택의<WeaknessIconKeywords:허약>을 부여. 모든 각성체가 가하는 기본 피해가 [Arg2]% 증가합니다."
   },
   RelicConfig_100409_Name = {
     Text = "<OrangeQuality:창구의 악동+>"
@@ -135,10 +135,10 @@ local Text_RelicConfig = readonly({
     Text = "순수한 악에서 태어났지만, 그것의 의도는 아니었다."
   },
   RelicConfig_100410_BattleDesc = {
-    Text = "피해를 줄 때마다 [Arg1] 임시 <PowerIconKeywords:힘>을 획득하며, 턴당 최대 15번까지 발동됩니다."
+    Text = "능동 피해를 줄 때마다 [Arg1]의 임시 <PowerIconKeywords:힘>을 획득하며, 턴마다 최대 15회 발동한다."
   },
   RelicConfig_100410_Desc = {
-    Text = "피해를 줄 때마다 [Arg1] 임시 <PowerIconKeywords:힘>을 획득하며, 턴당 최대 15번까지 발동됩니다."
+    Text = "능동 피해를 줄 때마다 [Arg1]의 임시 <PowerIconKeywords:힘>을 획득하며, 턴마다 최대 15회 발동한다."
   },
   RelicConfig_100410_Name = {
     Text = "<OrangeQuality:창구의 줄마노+>"
@@ -147,16 +147,16 @@ local Text_RelicConfig = readonly({
     Text = "일반적인 마노의 무늬일 거예요. 아마도."
   },
   RelicConfig_100411_BattleDesc = {
-    Text = "수집 시 모든 적에게 [Arg1] 층의<VulnerabilityIconKeywords:손상>을 부여. 모든 깨어남체가 가하는 기본 피해가 [Arg2]% 증가합니다."
+    Text = "수집 시 모든 적에게 [Arg1] 스택의<VulnerabilityIconKeywords:손상>을 부여. 모든 각성체가 가하는 기본 피해가 [Arg2]% 증가합니다."
   },
   RelicConfig_100411_Desc = {
-    Text = "수집 시 모든 적에게 [Arg1] 층의<VulnerabilityIconKeywords:손상>을 부여. 모든 깨어남체가 가하는 기본 피해가 [Arg2]% 증가합니다."
+    Text = "수집 시 모든 적에게 [Arg1] 스택의<VulnerabilityIconKeywords:손상>을 부여. 모든 각성체가 가하는 기본 피해가 [Arg2]% 증가합니다."
   },
   RelicConfig_100411_Name = {
     Text = "<OrangeQuality:창구의 봄의 제전+>"
   },
   RelicConfig_100411_StoryDesc = {
-    Text = "밤의 웃음소리 속에서 카누의 실타래루엣이 호수 위를 자유롭게 미끄러졌다."
+    Text = "밤의 웃음소리 속에서 카누의 실루엣이 호수 위를 자유롭게 미끄러졌다."
   },
   RelicConfig_100412_BattleDesc = {
     Text = "턴 종료 시 [Heal:Arg1] HP을 회복합니다."
@@ -171,10 +171,10 @@ local Text_RelicConfig = readonly({
     Text = "그것은 달콤하고 부드러운 맛이 나며, 장미꽃 향기를 발산합니다."
   },
   RelicConfig_100413_BattleDesc = {
-    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실타래량에 대한 진홍색 용광로를 획득합니다."
+    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실량에 대한 진홍색 용광로를 획득합니다."
   },
   RelicConfig_100413_Desc = {
-    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실타래량에 대한 진홍색 용광로를 획득합니다."
+    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실량에 대한 진홍색 용광로를 획득합니다."
   },
   RelicConfig_100413_Name = {
     Text = "<WhiteQuality:창구의 녹슨 강철톱>"
@@ -291,64 +291,64 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:“백은의 귀환 · 광기”>"
   },
   RelicConfig_121691_BattleDesc = {
-    Text = "모든 깨어남체의 광기 폭발 최종 피해가 100% 증가하며, 각 깨어남체가 광기 폭발을 해제한 후 500% 기본 광기의 은열쇠 에너지를 획득합니다. 모든 깨어남체의 기본 광기가 20점 감소하며, 최대 5회까지 감소합니다."
+    Text = "모든 각성체의 광기 폭발 최종 피해가 100% 증가하며, 각성체가 광기 폭발을 전개할 때마다 해당 각성체 광기 최대치의 500%에 해당하는 은열쇠 에너지를 획득하고, 모든 각성체의 광기 최대치가 20 감소하며, 최대 5회 감소한다."
   },
   RelicConfig_121691_Desc = {
-    Text = "모든 깨어남체의 광기 폭발 최종 피해가 100% 증가하며, 각 깨어남체가 광기 폭발을 해제한 후 500% 기본 광기의 은열쇠 에너지를 획득합니다. 모든 깨어남체의 기본 광기가 20점 감소하며, 최대 5회까지 감소합니다."
+    Text = "모든 각성체의 광기 폭발 최종 피해가 100% 증가하며, 각성체가 광기 폭발을 전개할 때마다 해당 각성체 광기 최대치의 500%에 해당하는 은열쇠 에너지를 획득하고, 모든 각성체의 광기 최대치가 20 감소하며, 최대 5회 감소한다."
   },
   RelicConfig_121691_Name = {
     Text = "<OrangeQuality:“백은의 귀환 · 공포”>"
   },
   RelicConfig_121692_BattleDesc = {
-    Text = "모든 깨어남체가 초래하는 <RetaliateIconKeywords:반격>, <IntoxicationIconKeywords:중독>, 방어막과 HP력 회복이 50% 증가합니다. 턴이 종료될 때 현재 방어막의 500%에 해당하는 일시적인 <RetaliateIconKeywords:반격>을 획득합니다."
+    Text = "모든 각성체가 초래하는 <RetaliateIconKeywords:반격>, <IntoxicationIconKeywords:중독>, 방어막과 HP력 회복이 50% 증가합니다. 턴이 종료될 때 현재 방어막의 500%에 해당하는 일시적인 <RetaliateIconKeywords:반격>을 획득합니다."
   },
   RelicConfig_121692_Desc = {
-    Text = "모든 깨어남체가 초래하는 <RetaliateIconKeywords:반격>, <IntoxicationIconKeywords:중독>, 방어막과 HP력 회복이 50% 증가합니다. 턴이 종료될 때 현재 방어막의 500%에 해당하는 일시적인 <RetaliateIconKeywords:반격>을 획득합니다."
+    Text = "모든 각성체가 초래하는 <RetaliateIconKeywords:반격>, <IntoxicationIconKeywords:중독>, 방어막과 HP력 회복이 50% 증가합니다. 턴이 종료될 때 현재 방어막의 500%에 해당하는 일시적인 <RetaliateIconKeywords:반격>을 획득합니다."
   },
   RelicConfig_121692_Name = {
     Text = "<OrangeQuality:“백은의 귀환 · 사악한 신앙”>"
   },
   RelicConfig_121693_BattleDesc = {
-    Text = "손패 상한 +5. 턴 시작 시 2장의 카드를 뽑고, 2점의 행동력을 획득합니다. 덱을 초기화할 때마다 [Arg3]점 <PowerIconKeywords:힘>과 [Arg4]점의 임시 <AlertIconKeywords:경계>를 획득하며, 광기가 가장 높은 깨어남체의 각 비파생 명령 카드 1장을 생성하여 드로우 덱에 넣고, 그 카드의 행동력 소모를 1점 낮춥니다."
+    Text = "손패 상한 +5. 턴 시작 시 2장의 카드를 뽑고, 2점의 행동력을 획득합니다. 덱을 초기화할 때마다 [Arg3]점 <PowerIconKeywords:힘>과 [Arg4]점의 임시 <AlertIconKeywords:경계>를 획득하며, 광기가 가장 높은 각성체의 각 비파생 명령 카드 1장을 생성하여 드로우 덱에 넣고, 그 카드의 행동력 소모를 1점 낮춥니다."
   },
   RelicConfig_121693_Desc = {
-    Text = "손패 상한 +5. 턴 시작 시 2장의 카드를 뽑고, 2점의 행동력을 획득합니다. 덱을 초기화할 때마다 [Arg3]점 <PowerIconKeywords:힘>과 [Arg4]점의 임시 <AlertIconKeywords:경계>를 획득하며, 광기가 가장 높은 깨어남체의 각 비파생 명령 카드 1장을 생성하여 드로우 덱에 넣고, 그 카드의 행동력 소모를 1점 낮춥니다."
+    Text = "손패 상한 +5. 턴 시작 시 2장의 카드를 뽑고, 2점의 행동력을 획득합니다. 덱을 초기화할 때마다 [Arg3]점 <PowerIconKeywords:힘>과 [Arg4]점의 임시 <AlertIconKeywords:경계>를 획득하며, 광기가 가장 높은 각성체의 각 비파생 명령 카드 1장을 생성하여 드로우 덱에 넣고, 그 카드의 행동력 소모를 1점 낮춥니다."
   },
   RelicConfig_121693_Name = {
     Text = "<OrangeQuality:“백은의 귀환 · 뼈속까지 차게”>"
   },
   RelicConfig_121694_BattleDesc = {
-    Text = "모든 깨어남체는 매 턴 첫 번째 “명령 카드”로 25 pt의 광기를 획득하고, <DerivativeCardKeywords_4:“영감”> 1장을 손에 추가합니다. “광기 폭발”을 4번 사용한 후, 모든 깨어남체의 <Seal:봉인> 상태를 해제하고, 모든 깨어남체가 50 pt의 광기를 획득합니다."
+    Text = "모든 각성체가 턴마다 처음 「명령 카드」를 사용할 때 광기 25를 획득하고 손패에 <DerivativeCardKeywords_4:영감> 1장을 넣는다. 「광기 폭발」을 4회 전개할 때마다 모든 각성체의 <Seal:봉인> 상태를 해제하고, 모든 각성체가 광기 50을 획득한다."
   },
   RelicConfig_121694_Desc = {
-    Text = "모든 깨어남체는 매 턴 첫 번째 “명령 카드”로 25 pt의 광기를 획득하고, <DerivativeCardKeywords_4:“영감”> 1장을 손에 추가합니다. “광기 폭발”을 4번 사용한 후, 모든 깨어남체의 <Seal:봉인> 상태를 해제하고, 모든 깨어남체가 50 pt의 광기를 획득합니다."
+    Text = "모든 각성체가 턴마다 처음 「명령 카드」를 사용할 때 광기 25를 획득하고 손패에 <DerivativeCardKeywords_4:영감> 1장을 넣는다. 「광기 폭발」을 4회 전개할 때마다 모든 각성체의 <Seal:봉인> 상태를 해제하고, 모든 각성체가 광기 50을 획득한다."
   },
   RelicConfig_121694_Name = {
     Text = "<OrangeQuality:“백은의 귀환 · 기이함”>"
   },
   RelicConfig_121695_BattleDesc = {
-    Text = "전투 시작 시, [Arg4] 점의 <PowerIconKeywords:힘>을 획득하고, 은열쇠 에너지 저장 한도가 100% 증가합니다. 매 pt 행동력 소모 시 획득하는 은열쇠 에너지가 100% 증가하며, 은열쇠 깨어남 또는 키령 해제 후, 현재 <PowerIconKeywords:힘>의 20%에 해당하는 임시 <PowerIconKeywords:힘>을 획득하고 모든 깨어남체가 20 pt의 광기를 얻습니다."
+    Text = "전투 시작 시, [Arg4] 점의 <PowerIconKeywords:힘>을 획득하고, 은열쇠 에너지 저장 한도가 100% 증가합니다. 매 pt 행동력 소모 시 획득하는 은열쇠 에너지가 100% 증가하며, 은열쇠 각성 또는 키령 해제 후, 현재 <PowerIconKeywords:힘>의 20%에 해당하는 임시 <PowerIconKeywords:힘>을 획득하고 모든 각성체가 20 pt의 광기를 얻습니다."
   },
   RelicConfig_121695_Desc = {
-    Text = "전투 시작 시, [Arg4] 점의 <PowerIconKeywords:힘>을 획득하고, 은열쇠 에너지 저장 한도가 100% 증가합니다. 매 pt 행동력 소모 시 획득하는 은열쇠 에너지가 100% 증가하며, 은열쇠 깨어남 또는 키령 해제 후, 현재 <PowerIconKeywords:힘>의 20%에 해당하는 임시 <PowerIconKeywords:힘>을 획득하고 모든 깨어남체가 20 pt의 광기를 얻습니다."
+    Text = "전투 시작 시, [Arg4] 점의 <PowerIconKeywords:힘>을 획득하고, 은열쇠 에너지 저장 한도가 100% 증가합니다. 매 pt 행동력 소모 시 획득하는 은열쇠 에너지가 100% 증가하며, 은열쇠 각성 또는 키령 해제 후, 현재 <PowerIconKeywords:힘>의 20%에 해당하는 임시 <PowerIconKeywords:힘>을 획득하고 모든 각성체가 20 pt의 광기를 얻습니다."
   },
   RelicConfig_121695_Name = {
     Text = "<OrangeQuality:“백은의 귀환· 슬픔”>"
   },
   RelicConfig_122625_BattleDesc = {
-    Text = "전투 시작 후, 「<PVPDerivativeCardKeywords_25:실타래비아의 홍차>」 [Arg1]장을 손패 안에 넣는다."
+    Text = "전투 시작 후, 「<PVPDerivativeCardKeywords_25:실비아의 홍차>」 [Arg1]장을 손패 안에 넣는다."
   },
   RelicConfig_122625_Desc = {
-    Text = "전투 시작 후, 「<PVPDerivativeCardKeywords_25:실타래비아의 홍차>」 [Arg1]장을 손패 안에 넣는다."
+    Text = "전투 시작 후, 「<PVPDerivativeCardKeywords_25:실비아의 홍차>」 [Arg1]장을 손패 안에 넣는다."
   },
   RelicConfig_122625_Name = {
     Text = "<OrangeQuality:시런 홍차>"
   },
   RelicConfig_122626_BattleDesc = {
-    Text = "매 라운드 드로우 덱에 「<PVPDerivativeCardKeywords_14:현실타래 모방>」 [Arg1]장을 손패 안에 넣고, 깨어남체 중 랜덤으로 소속시킨다."
+    Text = "매 라운드 드로우 덱에 「<PVPDerivativeCardKeywords_14:현실 모방>」 [Arg1]장을 손패 안에 넣고, 각성체 중 랜덤으로 소속시킨다."
   },
   RelicConfig_122626_Desc = {
-    Text = "매 라운드 드로우 덱에 「<PVPDerivativeCardKeywords_14:현실타래 모방>」 [Arg1]장을 손패 안에 넣고, 깨어남체 중 랜덤으로 소속시킨다."
+    Text = "매 라운드 드로우 덱에 「<PVPDerivativeCardKeywords_14:현실 모방>」 [Arg1]장을 손패 안에 넣고, 각성체 중 랜덤으로 소속시킨다."
   },
   RelicConfig_122626_Name = {
     Text = "<OrangeQuality:마법 장갑>"
@@ -372,10 +372,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:야몽의 표상>"
   },
   RelicConfig_122629_BattleDesc = {
-    Text = "덱 안에는 두 배의 깨어남체 카드가 존재한다. 카드 사용 후, 손패 수가 해당 턴에 처음으로 [Arg1] 이하일 경우 카드 [Arg2]장을 드로우한다."
+    Text = "드로우 덱에 각성체 카드가 2배로 존재합니다. 카드를 사용한 후, 이번 턴에 손패 수가 처음으로 [Arg1] 미만이 되면 [Arg2]장을 드로우합니다."
   },
   RelicConfig_122629_Desc = {
-    Text = "덱 안에는 두 배의 깨어남체 카드가 존재한다. 카드 사용 후, 손패 수가 해당 턴에 처음으로 [Arg1] 이하일 경우 카드 [Arg2]장을 드로우한다."
+    Text = "드로우 덱에 각성체 카드가 2배로 존재합니다. 카드를 사용한 후, 이번 턴에 손패 수가 처음으로 [Arg1] 미만이 되면 [Arg2]장을 드로우합니다."
   },
   RelicConfig_122629_Name = {
     Text = "<OrangeQuality:행복한 레코드>"
@@ -387,19 +387,19 @@ local Text_RelicConfig = readonly({
     Text = "손패 상한이 [Arg1] 증가한다. 매 라운드 드로우 덱에 「<PVPDerivativeCardKeywords_13:불멸의 장례식>」 [Arg2]장을 손패 안에 넣는다."
   },
   RelicConfig_122630_Name = {
-    Text = "<OrangeQuality:유실타래된 제사용 칼>"
+    Text = "<OrangeQuality:유실된 제사용 칼>"
   },
   RelicConfig_122768_BattleDesc = {
-    Text = "턴 시작 시 [Arg1]장 행동력 소모 -1인 “타격”을 뽑습니다. 광기 폭발을 발동한 후 [Arg2]장의 <DepleteIconKeywords:소모>, <PrepareKeypvewords:준비1> 및 <RetainIconKeywords:보존>이 있는 대응하는 깨어남체의 “타격”을 생성합니다.\n 1턴 내에 [Arg3]장의 “타격”을 사용할 때마다 [Arg4] pt의 임시<PowerIconKeywords:힘>을 획득합니다; [Arg5]장의 “타격”을 사용한 후 [Arg6]장을 뽑고 [Arg7] pt의 행동력을 얻습니다; [Arg8]장의 “타격”을 사용한 후 모든 깨어남체가 [Arg9] pt의 광기를 얻습니다."
+    Text = "턴 시작 시 [Arg1]장 행동력 소모 -1인 “타격”을 뽑습니다. 광기 폭발을 발동한 후 [Arg2]장의 <DepleteIconKeywords:소모>, <PrepareKeypvewords:준비1> 및 <RetainIconKeywords:보존>이 있는 대응하는 각성체의 “타격”을 생성합니다.\n 1턴 내에 [Arg3]장의 “타격”을 사용할 때마다 [Arg4] pt의 임시<PowerIconKeywords:힘>을 획득합니다; [Arg5]장의 “타격”을 사용한 후 [Arg6]장을 뽑고 [Arg7] pt의 행동력을 얻습니다; [Arg8]장의 “타격”을 사용한 후 모든 각성체가 [Arg9] pt의 광기를 얻습니다."
   },
   RelicConfig_122768_Desc = {
-    Text = "턴 시작 시 [Arg1]장 행동력 소모 -1인 “타격”을 뽑습니다. 광기 폭발을 발동한 후 [Arg2]장의 <DepleteIconKeywords:소모>, <PrepareKeypvewords:준비1> 및 <RetainIconKeywords:보존>이 있는 대응하는 깨어남체의 “타격”을 생성합니다.\n 1턴 내에 [Arg3]장의 “타격”을 사용할 때마다 [Arg4] pt의 임시<PowerIconKeywords:힘>을 획득합니다; [Arg5]장의 “타격”을 사용한 후 [Arg6]장을 뽑고 [Arg7] pt의 행동력을 얻습니다; [Arg8]장의 “타격”을 사용한 후 모든 깨어남체가 [Arg9] pt의 광기를 얻습니다."
+    Text = "턴 시작 시 [Arg1]장 행동력 소모 -1인 “타격”을 뽑습니다. 광기 폭발을 발동한 후 [Arg2]장의 <DepleteIconKeywords:소모>, <PrepareKeypvewords:준비1> 및 <RetainIconKeywords:보존>이 있는 대응하는 각성체의 “타격”을 생성합니다.\n 1턴 내에 [Arg3]장의 “타격”을 사용할 때마다 [Arg4] pt의 임시<PowerIconKeywords:힘>을 획득합니다; [Arg5]장의 “타격”을 사용한 후 [Arg6]장을 뽑고 [Arg7] pt의 행동력을 얻습니다; [Arg8]장의 “타격”을 사용한 후 모든 각성체가 [Arg9] pt의 광기를 얻습니다."
   },
   RelicConfig_122768_Name = {
     Text = "그 세계의 메아리"
   },
   RelicConfig_122768_StoryDesc = {
-    Text = "이세계의 안개 속에 섞인 여운, 왜곡과 광기, 그리고 의심할 수 없는 현실타래로 통하는."
+    Text = "이세계의 안개 속에 섞인 여운, 왜곡과 광기, 그리고 의심할 수 없는 현실로 통하는."
   },
   RelicConfig_123724_BattleDesc = {
     Text = "턴 시작 시 무셰트가 광기 [Arg1]pt를 획득하고, 행동력 소모가 0인 임시 「타격」 카드를 1장 생성한다. 매번 「극적인 만남」 발동 시마다 「샤이닝☆토네이도」가 해당 전투에서 입히는 기본 피해와 타격 피해 증가 효과가 [Arg2]% 증가한다."
@@ -411,19 +411,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 무셰트>"
   },
   RelicConfig_125488_BattleDesc = {
-    Text = "모든 깨어남체가 매 턴 첫 번째로 명령 카드를 사용할 때 [Arg1] pt의 광기를 획득합니다. 1턴 내에 4장의 서로 다른 깨어남체에 속하는 명령 카드를 사용한 후, 모든 적에게 우리 편 최대 HP의 [Arg2]%에 해당하는 <IntoxicationIconKeywords:중독>을 부여합니다."
+    Text = "모든 각성체가 매 턴 첫 번째로 명령 카드를 사용할 때 [Arg1] pt의 광기를 획득합니다. 1턴 내에 4장의 서로 다른 각성체에 속하는 명령 카드를 사용한 후, 모든 적에게 우리 편 최대 HP의 [Arg2]%에 해당하는 <IntoxicationIconKeywords:중독>을 부여합니다."
   },
   RelicConfig_125488_Desc = {
-    Text = "모든 깨어남체가 매 턴 첫 번째로 명령 카드를 사용할 때 [Arg1] pt의 광기를 획득합니다. 1턴 내에 4장의 서로 다른 깨어남체에 속하는 명령 카드를 사용한 후, 모든 적에게 우리 편 최대 HP의 [Arg2]%에 해당하는 <IntoxicationIconKeywords:중독>을 부여합니다."
+    Text = "모든 각성체가 매 턴 첫 번째로 명령 카드를 사용할 때 [Arg1] pt의 광기를 획득합니다. 1턴 내에 4장의 서로 다른 각성체에 속하는 명령 카드를 사용한 후, 모든 적에게 우리 편 최대 HP의 [Arg2]%에 해당하는 <IntoxicationIconKeywords:중독>을 부여합니다."
   },
   RelicConfig_125488_Name = {
     Text = "아줌마의 기세"
   },
   RelicConfig_125489_BattleDesc = {
-    Text = "턴 시작 시 서는 [Arg1] 광기를 획득하고 모든 적에게 1층 <WitherKeywords:취해 있다>를 부여합니다. 매 턴 서의 첫 번째 명령 카드를 사용할 때마다 반드시 “공명” 효과가 발동됩니다."
+    Text = "턴 시작 시 서가 광기를 [Arg1]pt 획득하고, 전체 적에게 <WitherKeywords:도취>를 1스택 부여한다. 매 턴 서의 첫 번째 명령 카드 사용 시마다 반드시 「공명」 효과가 발동된다."
   },
   RelicConfig_125489_Desc = {
-    Text = "턴 시작 시 서는 [Arg1] 광기를 획득하고 모든 적에게 1층 <WitherKeywords:취해 있다>를 부여합니다. 매 턴 서의 첫 번째 명령 카드를 사용할 때마다 반드시 “공명” 효과가 발동됩니다."
+    Text = "턴 시작 시 서가 광기를 [Arg1]pt 획득하고, 전체 적에게 <WitherKeywords:도취>를 1스택 부여한다. 매 턴 서의 첫 번째 명령 카드 사용 시마다 반드시 「공명」 효과가 발동된다."
   },
   RelicConfig_125489_Name = {
     Text = "<OrangeQuality:차원 영상 · 서>"
@@ -441,10 +441,10 @@ local Text_RelicConfig = readonly({
     Text = "운명은 흘러가며, 영원히 멈추지 않는다."
   },
   RelicConfig_129304_BattleDesc = {
-    Text = "<OrangeQuality:골드 조화>:“행동력 조화”로 인한 행동력 증가 효과의 최대치는 1pt며, 1% 피해 증폭당 영지 연구 심도 효과가 1% 증가합니다.\n<OrangeQuality:차원 선물>:탐험 시작 시, 랜덤으로 1개의 차원 이미지 유물을 얻고, 최대 손패 매수가 2 증가합니다.\n<OrangeQuality:축복받은 의식>:첫 번째, 두 번째 단계의 리더 보상이 랜덤 축복받은 유물 3개 중 1개로 변경됩니다.\n<RedQuality:장거리 피로>:전투 중 모든 HP 답변 효과가 50% 감소하며, “바랜 유골” 선택 시 “안장”으로 변경되어 최대 HP의 25%를 회복합니다.\n<RedQuality:기절 증상>:전투 시작 시, 모든 깨어남체의 현재 광기와 은열쇠 에너지가 50% 감소합니다.\n<RedQuality:영원한 밤의 복도>:탐험 시작 시, 모든 깨어남체의 기본 광기와 은열쇠 에너지 상한선이 50% 증가합니다."
+    Text = "<OrangeQuality:골드 조화>:“행동력 조화”로 인한 행동력 증가 효과의 최대치는 1pt며, 1% 피해 증폭당 영지 연구 심도 효과가 1% 증가합니다.\n<OrangeQuality:차원 선물>:탐험 시작 시, 랜덤으로 1개의 차원 이미지 유물을 얻고, 최대 손패 매수가 2 증가합니다.\n<OrangeQuality:축복받은 의식>:첫 번째, 두 번째 단계의 리더 보상이 랜덤 축복받은 유물 3개 중 1개로 변경됩니다.\n<RedQuality:장거리 피로>:전투 중 모든 HP 답변 효과가 50% 감소하며, “바랜 유골” 선택 시 “안장”으로 변경되어 최대 HP의 25%를 회복합니다.\n<RedQuality:기절 증상>:전투 시작 시, 모든 각성체의 현재 광기와 은열쇠 에너지가 50% 감소합니다.\n<RedQuality:영원한 밤의 복도>:탐험 시작 시, 모든 각성체의 기본 광기와 은열쇠 에너지 상한선이 50% 증가합니다."
   },
   RelicConfig_129304_Desc = {
-    Text = "<OrangeQuality:골드 조화>:“행동력 조화”로 인한 행동력 증가 효과의 최대치는 pt며, 1% 피해 증폭당 영지 연구 심도 효과가 1% 증가합니다.\n<OrangeQuality:차원 선물>:탐험 시작 시, 랜덤으로 1개의 차원 이미지 유물을 얻고, 최대 손패 매수가 2 증가합니다.\n<OrangeQuality:축복받은 의식>:첫 번째, 두 번째 단계의 리더 보상이 랜덤 축복받은 유물 3개 중 1개로 변경됩니다.\n<RedQuality:장거리 피로>:전투 중 모든 HP 답변 효과가 50% 감소하며, “바랜 유골” 선택 시 “안장”으로 변경되어 최대 HP의 25%를 회복합니다.\n<RedQuality:기절 증상>:전투 시작 시, 모든 깨어남체의 현재 광기와 은열쇠 에너지가 50% 감소합니다.\n<RedQuality:영원한 밤의 복도>:탐험 시작 시, 모든 깨어남체의 기본 광기와 은열쇠 에너지 상한선이 50% 증가합니다."
+    Text = "<OrangeQuality:골드 조화>:“행동력 조화”로 인한 행동력 증가 효과의 최대치는 pt며, 1% 피해 증폭당 영지 연구 심도 효과가 1% 증가합니다.\n<OrangeQuality:차원 선물>:탐험 시작 시, 랜덤으로 1개의 차원 이미지 유물을 얻고, 최대 손패 매수가 2 증가합니다.\n<OrangeQuality:축복받은 의식>:첫 번째, 두 번째 단계의 리더 보상이 랜덤 축복받은 유물 3개 중 1개로 변경됩니다.\n<RedQuality:장거리 피로>:전투 중 모든 HP 답변 효과가 50% 감소하며, “바랜 유골” 선택 시 “안장”으로 변경되어 최대 HP의 25%를 회복합니다.\n<RedQuality:기절 증상>:전투 시작 시, 모든 각성체의 현재 광기와 은열쇠 에너지가 50% 감소합니다.\n<RedQuality:영원한 밤의 복도>:탐험 시작 시, 모든 각성체의 기본 광기와 은열쇠 에너지 상한선이 50% 증가합니다."
   },
   RelicConfig_129304_Name = {
     Text = "<OrangeQuality:작은“N”의 혼란 카메라>"
@@ -465,10 +465,10 @@ local Text_RelicConfig = readonly({
     Text = "더 쳐다보지 말아요, 이건 카메라라고요! 새로 나온 신제품으로, 남녀노소 정직하게 판매합니다."
   },
   RelicConfig_129306_BattleDesc = {
-    Text = "<OrangeQuality:골드 조화>:“행동력 조화”로 인한 행동력 증가 효과는 최대 1pt이며, 1% 피해 증폭당 영지 연구 심도 효과가 1% 증가합니다.\n<OrangeQuality:차원 선물>:탐험 시작 시, 랜덤으로 1개의 차원 이미지 유물을 획득하고, 최대 손패 매수가 1 증가합니다.\n<RedQuality:장거리 피로>:전투 중 모든 HP 회복 효과가 50% 감소하며, “바랜 유골” 선택 시 “안장”으로 변경되어 최대 HP의 25%를 회복합니다.\n<RedQuality:기절 증상>:전투 시작 시, 모든 깨어남체의 현재 광기와 은열쇠 에너지가 50% 감소합니다."
+    Text = "<OrangeQuality:골드 조화>:“행동력 조화”로 인한 행동력 증가 효과는 최대 1pt이며, 1% 피해 증폭당 영지 연구 심도 효과가 1% 증가합니다.\n<OrangeQuality:차원 선물>:탐험 시작 시, 랜덤으로 1개의 차원 이미지 유물을 획득하고, 최대 손패 매수가 1 증가합니다.\n<RedQuality:장거리 피로>:전투 중 모든 HP 회복 효과가 50% 감소하며, “바랜 유골” 선택 시 “안장”으로 변경되어 최대 HP의 25%를 회복합니다.\n<RedQuality:기절 증상>:전투 시작 시, 모든 각성체의 현재 광기와 은열쇠 에너지가 50% 감소합니다."
   },
   RelicConfig_129306_Desc = {
-    Text = "<OrangeQuality:골드 조화>:“행동력 조화”로 인한 행동력 증가 효과는 최대 1pt이며, 1% 피해 증폭당 영지 연구 심도 효과가 1% 증가합니다.\n<OrangeQuality:차원 선물>:탐험 시작 시, 랜덤으로 1개의 차원 이미지 유물을 획득하고, 최대 손패 매수가 1 증가합니다.\n<RedQuality:장거리 피로>:전투 중 모든 HP 회복 효과가 50% 감소하며, “바랜 유골” 선택 시 “안장”으로 변경되어 최대 HP의 25%를 회복합니다.\n<RedQuality:기절 증상>:전투 시작 시, 모든 깨어남체의 현재 광기와 은열쇠 에너지가 50% 감소합니다."
+    Text = "<OrangeQuality:골드 조화>:“행동력 조화”로 인한 행동력 증가 효과는 최대 1pt이며, 1% 피해 증폭당 영지 연구 심도 효과가 1% 증가합니다.\n<OrangeQuality:차원 선물>:탐험 시작 시, 랜덤으로 1개의 차원 이미지 유물을 획득하고, 최대 손패 매수가 1 증가합니다.\n<RedQuality:장거리 피로>:전투 중 모든 HP 회복 효과가 50% 감소하며, “바랜 유골” 선택 시 “안장”으로 변경되어 최대 HP의 25%를 회복합니다.\n<RedQuality:기절 증상>:전투 시작 시, 모든 각성체의 현재 광기와 은열쇠 에너지가 50% 감소합니다."
   },
   RelicConfig_129306_Name = {
     Text = "<OrangeQuality:작은「N」의 낡은 카메라>"
@@ -498,10 +498,10 @@ local Text_RelicConfig = readonly({
     Text = "모스크 여사가 단호하게 말했다. 이게 유물이다.\n“나쁜 놈, 물어!”"
   },
   RelicConfig_131178_BattleDesc = {
-    Text = "전투 시작 시 「<DerivativeCardKeywords_134:금단의 진실타래>」 1장을 덱에 셔플하여 넣습니다. 매 턴 카드 드로우 수 +[Arg1]. 지령 카드를 사용한 후 각각 패, 드로우 더미, 버린 카드 더미에서 <ErosionColorInkKeywords:인지 착란>이 부여되지 않은 랜덤 지령 카드 [Arg2]장에 <ErosionColorInkKeywords:인지 착란>을 부여합니다."
+    Text = "전투 시작 시 「<DerivativeCardKeywords_134:금단의 진실>」 1장을 덱에 셔플하여 넣습니다. 매 턴 카드 드로우 수 +[Arg1]. 지령 카드를 사용한 후 각각 패, 드로우 더미, 버린 카드 더미에서 <ErosionColorInkKeywords:인지 착란>이 부여되지 않은 랜덤 지령 카드 [Arg2]장에 <ErosionColorInkKeywords:인지 착란>을 부여합니다."
   },
   RelicConfig_131178_Desc = {
-    Text = "전투 시작 시 「<DerivativeCardKeywords_134:금단의 진실타래>」 1장을 덱에 셔플하여 넣습니다. 매 턴 카드 드로우 수 +[Arg1]. 지령 카드를 사용한 후 각각 패, 드로우 더미, 버린 카드 더미에서 <ErosionColorInkKeywords:인지 착란>이 부여되지 않은 랜덤 지령 카드 [Arg2]장에 <ErosionColorInkKeywords:인지 착란>을 부여합니다."
+    Text = "전투 시작 시 「<DerivativeCardKeywords_134:금단의 진실>」 1장을 덱에 셔플하여 넣습니다. 매 턴 카드 드로우 수 +[Arg1]. 지령 카드를 사용한 후 각각 패, 드로우 더미, 버린 카드 더미에서 <ErosionColorInkKeywords:인지 착란>이 부여되지 않은 랜덤 지령 카드 [Arg2]장에 <ErosionColorInkKeywords:인지 착란>을 부여합니다."
   },
   RelicConfig_131178_Name = {
     Text = "아오가이 일지"
@@ -540,19 +540,19 @@ local Text_RelicConfig = readonly({
     Text = "랍상사: 의사의 조력자, 장의업자의 고객, 무덤벌레의 공양자."
   },
   RelicConfig_13742_BattleDesc = {
-    Text = "크리티컬 피해가 50% 증가합니다. 매 3번째 공격이 반드시 크리티컬로 적중합니다."
+    Text = "크리티컬 피해+50%. 주는 매 3번째 능동 피해 또는 촉수 피해는 반드시 크리티컬로 적중합니다."
   },
   RelicConfig_13742_Desc = {
-    Text = "크리티컬 피해가 50% 증가합니다. 매 3번째 공격이 반드시 크리티컬로 적중합니다."
+    Text = "크리티컬 피해+50%. 주는 매 3번째 능동 피해 또는 촉수 피해는 반드시 크리티컬로 적중합니다."
   },
   RelicConfig_13742_Name = {
     Text = "<OrangeQuality:시계추「명상」>"
   },
   RelicConfig_13743_BattleDesc = {
-    Text = "턴 시작 시, 광기를 가장 적게 보유한 깨어남체가 15 광기를 획득합니다. 직전에 사용한 카드보다 행동력 소비가 적은 카드를 연속으로 2번 사용할 때마다, 광기를 가장 적게 보유한 깨어남체가 15 광기를 획득합니다."
+    Text = "턴 시작 시, 광기를 가장 적게 보유한 각성체가 15 광기를 획득합니다. 직전에 사용한 카드보다 행동력 소비가 적은 카드를 연속으로 2번 사용할 때마다, 광기를 가장 적게 보유한 각성체가 15 광기를 획득합니다."
   },
   RelicConfig_13743_Desc = {
-    Text = "턴 시작 시, 광기를 가장 적게 보유한 깨어남체가 15 광기를 획득합니다. 직전에 사용한 카드보다 행동력 소비가 적은 카드를 연속으로 2번 사용할 때마다, 광기를 가장 적게 보유한 깨어남체가 15 광기를 획득합니다."
+    Text = "턴 시작 시, 광기를 가장 적게 보유한 각성체가 15 광기를 획득합니다. 직전에 사용한 카드보다 행동력 소비가 적은 카드를 연속으로 2번 사용할 때마다, 광기를 가장 적게 보유한 각성체가 15 광기를 획득합니다."
   },
   RelicConfig_13743_Name = {
     Text = "<OrangeQuality:아르카나 유물>"
@@ -561,10 +561,10 @@ local Text_RelicConfig = readonly({
     Text = "운명의 종언."
   },
   RelicConfig_13744_BattleDesc = {
-    Text = "턴 시작 시, 광기를 가장 적게 보유한 깨어남체가 15 광기를 획득합니다."
+    Text = "턴 시작 시, 광기를 가장 적게 보유한 각성체가 15 광기를 획득합니다."
   },
   RelicConfig_13744_Desc = {
-    Text = "턴 시작 시, 광기를 가장 적게 보유한 깨어남체가 15 광기를 획득합니다."
+    Text = "턴 시작 시, 광기를 가장 적게 보유한 각성체가 15 광기를 획득합니다."
   },
   RelicConfig_13744_Name = {
     Text = "<WhiteQuality:월계수잎 소매단추>"
@@ -594,10 +594,10 @@ local Text_RelicConfig = readonly({
     Text = "최후의 수단으로도 이것은 먹지 않는 게 좋다."
   },
   RelicConfig_13748_BattleDesc = {
-    Text = "전투 시작 시, 실타래제 행동력 소비가 1인 카드의 피해가 [Arg1], 방어막 획득량이 [Arg2] 증가합니다."
+    Text = "전투 시작 시, 실제 행동력 소비가 1인 카드의 피해가 [Arg1], 방어막 획득량이 [Arg2] 증가합니다."
   },
   RelicConfig_13748_Desc = {
-    Text = "전투 시작 시, 실타래제 행동력 소비가 1인 카드의 피해가 [Arg1], 방어막 획득량이 [Arg2] 증가합니다."
+    Text = "전투 시작 시, 실제 행동력 소비가 1인 카드의 피해가 [Arg1], 방어막 획득량이 [Arg2] 증가합니다."
   },
   RelicConfig_13748_Name = {
     Text = "<OrangeQuality:순진한 마리>"
@@ -606,10 +606,10 @@ local Text_RelicConfig = readonly({
     Text = "논리란 칵테일과 같아, 너무 많이 섭취하면 그 이점이 사라집니다."
   },
   RelicConfig_13749_BattleDesc = {
-    Text = "매 4턴마다, 모든 적이 해당 턴 동안 받는 피해가 2배 증가하지만, 해당 턴 동안 광기 폭발 사용 시 모든 깨어남체를 1턴 동안 봉인합니다."
+    Text = "매 4턴마다, 모든 적이 해당 턴 동안 받는 피해가 2배 증가하지만, 해당 턴 동안 광기 폭발 사용 시 모든 각성체를 1턴 동안 봉인합니다."
   },
   RelicConfig_13749_Desc = {
-    Text = "매 4턴마다, 모든 적이 해당 턴 동안 받는 피해가 2배 증가하지만, 해당 턴 동안 광기 폭발 사용 시 모든 깨어남체를 1턴 동안 봉인합니다."
+    Text = "매 4턴마다, 모든 적이 해당 턴 동안 받는 피해가 2배 증가하지만, 해당 턴 동안 광기 폭발 사용 시 모든 각성체를 1턴 동안 봉인합니다."
   },
   RelicConfig_13749_Name = {
     Text = "<RedQuality:여정의 유골>"
@@ -633,16 +633,16 @@ local Text_RelicConfig = readonly({
     Text = "크리티컬 확률이 25% 증가하고, 매 턴 처음 입히는 피해량이 2배가 됩니다."
   },
   RelicConfig_13751_Desc = {
-    Text = "크리티컬 확률이 25% 증가하고, 매 턴 처음 입히는 피해량이 2배가 됩니다."
+    Text = "크리티컬률이 25% 증가하며, 턴마다 처음으로 주는 능동 피해 또는 촉수 피해가 2배가 됩니다."
   },
   RelicConfig_13751_Name = {
     Text = "<OrangeQuality:시계추「심화」>"
   },
   RelicConfig_13752_BattleDesc = {
-    Text = "턴 시작 시 HP를 [Arg1] 회복합니다. 현재 HP가 50% 미만일 경우, 대신 [Arg2] 회복합니다."
+    Text = "턴 시작 시 HP를 [Arg1] 회복한다. 현재 HP가 50% 미만일 경우, 대신 HP를 [Arg2] 회복한다."
   },
   RelicConfig_13752_Desc = {
-    Text = "턴 시작 시 HP를 [Arg1] 회복합니다. 현재 HP가 50% 미만일 경우, 대신 [Arg2] 회복합니다."
+    Text = "턴 시작 시 HP를 [Arg1] 회복한다. 현재 HP가 50% 미만일 경우, 대신 HP를 [Arg2] 회복한다."
   },
   RelicConfig_13752_Name = {
     Text = "<WhiteQuality:은혜의 피>"
@@ -663,16 +663,16 @@ local Text_RelicConfig = readonly({
     Text = "보완이 필요한 유물"
   },
   RelicConfig_13754_BattleDesc = {
-    Text = "매 5번째 피해가 반드시 크리티컬로 적중합니다."
+    Text = "자신이 주는 매 5번째 능동 피해 또는 촉수 피해는 반드시 크리티컬로 적중합니다."
   },
   RelicConfig_13754_Desc = {
-    Text = "매 5번째 피해가 반드시 크리티컬로 적중합니다."
+    Text = "자신이 주는 매 5번째 능동 피해 또는 촉수 피해는 반드시 크리티컬로 적중합니다."
   },
   RelicConfig_13754_Name = {
     Text = "<WhiteQuality:시력 교정기>"
   },
   RelicConfig_13754_StoryDesc = {
-    Text = "누군가가 그것을 통해 진실타래을 찾았습니다."
+    Text = "누군가가 그것을 통해 진실을 찾았습니다."
   },
   RelicConfig_13755_BattleDesc = {
     Text = "턴 시작 시, <DimensionalSpaceIconKeywords:초차원 공간>에 존재하는 카드 1장마다 임시 <PowerIconKeywords:힘>을 [Arg1] 획득합니다. 초차원 턴일 경우, 임시 <PowerIconKeywords:힘>을 [Arg2] 획득합니다."
@@ -732,7 +732,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:☆라듐 턱뼈☆>"
   },
   RelicConfig_13759_StoryDesc = {
-    Text = "어느 수집가의 사설 전시실타래에 전시된 유골.\n수집가는 그 아름다운 형광에 매료되어 낮과 밤을 보내며 감상하다가 결국 말라 죽었고, 최종적으로 그것의 동류가 되었다."
+    Text = "어느 수집가의 사설 전시실에 전시된 유골.\n수집가는 그 아름다운 형광에 매료되어 낮과 밤을 보내며 감상하다가 결국 말라 죽었고, 최종적으로 그것의 동류가 되었다."
   },
   RelicConfig_13760_BattleDesc = {
     Text = "최대 행동력이 1 증가합니다. 직전에 사용한 카드보다 행동력 소비가 높은 카드를 연속으로 2번 사용할 때마다, 행동력을 1 획득합니다."
@@ -801,7 +801,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:☆명가의 타자기☆>"
   },
   RelicConfig_13766_StoryDesc = {
-    Text = "소문에 따르면, 진정으로 세대를 초월한 작품을 쓴 것은 사실타래 타자기라고 한다."
+    Text = "소문에 따르면, 진정으로 세대를 초월한 작품을 쓴 것은 사실 타자기라고 한다."
   },
   RelicConfig_13767_BattleDesc = {
     Text = "해당 유물 획득 시, 랜덤 고급 각인 3개 중 1개를 선택하여 지정된 카드에 부여합니다."
@@ -816,10 +816,10 @@ local Text_RelicConfig = readonly({
     Text = "아래 질문을 들어보세요: 10명의 승려가 6개의 빵을 나누어 가집니다. 각각 몇 개씩 얻을까요?"
   },
   RelicConfig_13768_BattleDesc = {
-    Text = "최대 행동력 2 증가. “타격” 또는 “방어”를 사용한 후, 해당 깨어남체가 5 광기를 획득합니다. 광기 폭발을 발동한 후, 해당 깨어남체에 부가적으로 소모 마음이 허한 사람 “타격” 1장을 획득하며, 은열쇠를 발동한 후, 랜덤으로 부가적으로 소모 마음이 허한 사람 “방어” 1장을 획득합니다."
+    Text = "최대 행동력 2 증가. “타격” 또는 “방어”를 사용한 후, 해당 각성체가 5 광기를 획득합니다. 광기 폭발을 발동한 후, 해당 각성체에 부가적으로 소모 마음이 허한 사람 “타격” 1장을 획득하며, 은열쇠를 발동한 후, 랜덤으로 부가적으로 소모 마음이 허한 사람 “방어” 1장을 획득합니다."
   },
   RelicConfig_13768_Desc = {
-    Text = "최대 행동력 2 증가. “타격”이나 “방어”를 사용한 후, 해당 깨어남체가 5 광기를 획득합니다. 광기 폭발을 발동한 후, 1장의 해당 깨어남체에 부가적으로 소모 공허의 “타격”을 획득하고, 은열쇠를 발동한 후, 랜덤으로 1장의 부가적으로 소모 공허의 “방어”를 획득합니다."
+    Text = "최대 행동력 2 증가. “타격”이나 “방어”를 사용한 후, 해당 각성체가 5 광기를 획득합니다. 광기 폭발을 발동한 후, 1장의 해당 각성체에 부가적으로 소모 공허의 “타격”을 획득하고, 은열쇠를 발동한 후, 랜덤으로 1장의 부가적으로 소모 공허의 “방어”를 획득합니다."
   },
   RelicConfig_13768_Name = {
     Text = "<OrangeQuality:시계추「날개」>"
@@ -849,10 +849,10 @@ local Text_RelicConfig = readonly({
     Text = "기도의 손，견고한 주먹."
   },
   RelicConfig_13771_BattleDesc = {
-    Text = "모든 깨어남체의 은열쇠 충전이 30 증가합니다. 은열쇠 발동 후, <DerivativeCardKeywords_4:「영감」> 3장을 드로우 덱에 추가합니다."
+    Text = "모든 각성체의 은열쇠 충전이 30 증가합니다. 은열쇠 발동 후, <DerivativeCardKeywords_4:「영감」> 3장을 드로우 덱에 추가합니다."
   },
   RelicConfig_13771_Desc = {
-    Text = "모든 깨어남체의 은열쇠 충전이 30 증가합니다. 은열쇠 발동 후, <DerivativeCardKeywords_4:「영감」> 3장을 드로우 덱에 추가합니다."
+    Text = "모든 각성체의 은열쇠 충전이 30 증가합니다. 은열쇠 발동 후, <DerivativeCardKeywords_4:「영감」> 3장을 드로우 덱에 추가합니다."
   },
   RelicConfig_13771_Name = {
     Text = "<OrangeQuality:시계추「이슬잠」>"
@@ -882,10 +882,10 @@ local Text_RelicConfig = readonly({
     Text = "감싸기, 공생, 군집; 두려움, 미지, 통제."
   },
   RelicConfig_13774_BattleDesc = {
-    Text = "실타래제 행동력 소비가 3인 카드를 사용할 때마다, 카드를 1장 뽑고 행동력을 2 획득합니다. 실타래제 행동력 소비가 4 이상인 카드를 사용할 때마다, 다른 손패의 행동력 소비가 1 감소합니다."
+    Text = "실제 행동력 소비가 3인 카드를 사용할 때마다, 카드를 1장 뽑고 행동력을 2 획득합니다. 실제 행동력 소비가 4 이상인 카드를 사용할 때마다, 다른 손패의 행동력 소비가 1 감소합니다."
   },
   RelicConfig_13774_Desc = {
-    Text = "실타래제 행동력 소비가 3인 카드를 사용할 때마다, 카드를 1장 뽑고 행동력을 2 획득합니다. 실타래제 행동력 소비가 4 이상인 카드를 사용할 때마다, 다른 손패의 행동력 소비가 1 감소합니다."
+    Text = "실제 행동력 소비가 3인 카드를 사용할 때마다, 카드를 1장 뽑고 행동력을 2 획득합니다. 실제 행동력 소비가 4 이상인 카드를 사용할 때마다, 다른 손패의 행동력 소비가 1 감소합니다."
   },
   RelicConfig_13774_Name = {
     Text = "<OrangeQuality:시계추「눈」>"
@@ -951,10 +951,10 @@ local Text_RelicConfig = readonly({
     Text = "당신의 소원에 답합니다."
   },
   RelicConfig_13780_BattleDesc = {
-    Text = "매번 광기 폭발을 사용할 때, 1장의 <DerivativeCardKeywords_7:“독성 감염”>을 얻습니다. 손패에 3장의 <DerivativeCardKeywords_7:“독성 감염”>이 있을 경우, <DerivativeCardKeywords_8:“독성 발작”>을 발동하는 카드를 합성합니다."
+    Text = "매번 광기 폭발을 사용할 때, 1장의 <DerivativeCardKeywords_7:「독성 감염」>을 얻습니다. 손패에 3장의 <DerivativeCardKeywords_7:「毒性侵染」>이 있을 경우, <IntoxicationIconKeywords:중독>을 촉발하는 <DerivativeCardKeywords_8:「독성 발작」> 1장을 합성합니다."
   },
   RelicConfig_13780_Desc = {
-    Text = "매번 광기 폭발을 사용할 때, 1장의 <DerivativeCardKeywords_7:“독성 감염”>을 얻습니다. 손패에 3장의 <DerivativeCardKeywords_7:“독성 감염”>이 있으면 <DerivativeCardKeywords_8:“독성 발작”>을 발동하는 중독을 합성합니다."
+    Text = "매번 광기 폭발을 사용할 때, 1장의 <DerivativeCardKeywords_7:“독성 감염”>을 얻습니다. 손패에 3장의 <DerivativeCardKeywords_7:“독성 감염”>이 있으면 <DerivativeCardKeywords_8:“독성 발작”>을 발동하는 <IntoxicationIconKeywords:중독>을 합성합니다."
   },
   RelicConfig_13780_Name = {
     Text = "<OrangeQuality:이형의 목소리>"
@@ -963,10 +963,10 @@ local Text_RelicConfig = readonly({
     Text = "그는 악마는 아니지만, 그는 인생 너머의 저어를 전달합니다."
   },
   RelicConfig_13781_BattleDesc = {
-    Text = "검은 인장을 1개 소모할 때마다 모든 깨어남체가 1 광기를 획득합니다."
+    Text = "검은 인장을 1개 소모할 때마다 모든 각성체가 1 광기를 획득합니다."
   },
   RelicConfig_13781_Desc = {
-    Text = "검은 인장을 1개 소모할 때마다 모든 깨어남체가 1 광기를 획득합니다."
+    Text = "검은 인장을 1개 소모할 때마다 모든 각성체가 1 광기를 획득합니다."
   },
   RelicConfig_13781_Name = {
     Text = "뒤집힌 꽃"
@@ -1098,19 +1098,19 @@ local Text_RelicConfig = readonly({
     Text = "해부의사는 평생 아름다운 여자를 볼 수 없고, 오직 뼈 더미와 질병으로 인해 염증이 생긴 신경, 근육 및 조직만 볼 수 있다."
   },
   RelicConfig_13793_BattleDesc = {
-    Text = "해당 유물 획득 시 파티의 검은 인장 드롭율이 원래 값의 150%으로 증가합니다. HP를 회복할 때마다 모든 깨어남체가 3 광기를 획득합니다. HP를 잃을 때마다 [Arg1]의 <PowerIconKeywords:힘>과 촉수 피해를 획득합니다. 각 효과를 합하여 턴마다 5번까지 발동합니다."
+    Text = "해당 유물 획득 시 파티의 검은 인장 드롭율이 원래 값의 150%으로 증가합니다. HP를 회복할 때마다 모든 각성체가 3 광기를 획득합니다. HP를 잃을 때마다 [Arg1]의 <PowerIconKeywords:힘>과 촉수 피해를 획득합니다. 각 효과를 합하여 턴마다 5번까지 발동합니다."
   },
   RelicConfig_13793_Desc = {
-    Text = "해당 유물 획득 시 파티의 검은 인장 드롭율이 원래 값의 150%으로 증가합니다. HP를 회복할 때마다 모든 깨어남체가 3 광기를 획득합니다. HP를 잃을 때마다 [Arg1]의 <PowerIconKeywords:힘>과 촉수 피해를 획득합니다. 각 효과를 합하여 턴마다 5번까지 발동합니다."
+    Text = "해당 유물 획득 시 파티의 검은 인장 드롭율이 원래 값의 150%으로 증가합니다. HP를 회복할 때마다 모든 각성체가 3 광기를 획득합니다. HP를 잃을 때마다 [Arg1]의 <PowerIconKeywords:힘>과 촉수 피해를 획득합니다. 각 효과를 합하여 턴마다 5번까지 발동합니다."
   },
   RelicConfig_13793_Name = {
     Text = "<OrangeQuality:시계추「달」>"
   },
   RelicConfig_13794_BattleDesc = {
-    Text = "턴 종료 후, 모든 깨어남체가 5 광기를 획득합니다. 남은 행동력 1마다 추가로 3 광기를 획득합니다."
+    Text = "턴 종료 후, 모든 각성체가 5 광기를 획득합니다. 남은 행동력 1마다 추가로 3 광기를 획득합니다."
   },
   RelicConfig_13794_Desc = {
-    Text = "턴 종료 후, 모든 깨어남체가 5 광기를 획득합니다. 남은 행동력 1마다 추가로 3 광기를 획득합니다."
+    Text = "턴 종료 후, 모든 각성체가 5 광기를 획득합니다. 남은 행동력 1마다 추가로 3 광기를 획득합니다."
   },
   RelicConfig_13794_Name = {
     Text = "<OrangeQuality:프로토타입 배터리>"
@@ -1140,7 +1140,7 @@ local Text_RelicConfig = readonly({
     Text = "낡은 노트 2"
   },
   RelicConfig_13796_StoryDesc = {
-    Text = "하나의 낡은 일기장, 내지는 삽입 페이지로 가득 차 있으며, 대충 보아도 최소한 엘워스 지도, 실타래험 기록, 삼각형 융화자국이 가득한 서신을 포함하고 있다.\n노트의 앞부분 내용은 글씨가 가지런하고 정돈되어 있지만, 후속 내용은 점차 난잡해지고 있다."
+    Text = "하나의 낡은 일기장, 내지는 삽입 페이지로 가득 차 있으며, 대충 보아도 최소한 엘워스 지도, 실험 기록, 삼각형 융화자국이 가득한 서신을 포함하고 있다.\n노트의 앞부분 내용은 글씨가 가지런하고 정돈되어 있지만, 후속 내용은 점차 난잡해지고 있다."
   },
   RelicConfig_13797_BattleDesc = {
     Text = "「타격」을 3장 사용한 후, 황금 유물로 업그레이드됩니다."
@@ -1152,7 +1152,7 @@ local Text_RelicConfig = readonly({
     Text = "낡은 노트 1"
   },
   RelicConfig_13797_StoryDesc = {
-    Text = "낡은 일기장, 내지는 삽입 페이지로 가득 차 있으며, 대충 보면 적어도 엘워스 지도, 실타래험 기록, 삼각 융화자국으로 가득한 서신지가 포함되어 있다.\n노트의 앞부분 내용은 글씨가 깔끔하고 바르게 쓰여져 있지만, 이후에는 점점 난잡해지고 무질서해진다."
+    Text = "낡은 일기장, 내지는 삽입 페이지로 가득 차 있으며, 대충 보면 적어도 엘워스 지도, 실험 기록, 삼각 융화자국으로 가득한 서신지가 포함되어 있다.\n노트의 앞부분 내용은 글씨가 깔끔하고 바르게 쓰여져 있지만, 이후에는 점점 난잡해지고 무질서해진다."
   },
   RelicConfig_13798_BattleDesc = {
     Text = "전투 시작 시, 덱에 있는 모든 증상 카드에 <NothingnessIconKeywords:공허>를 부여하고, 덱에 있는 증상 카드 1장마다 <PowerIconKeywords:힘>을 [Arg1] 획득합니다."
@@ -1203,7 +1203,7 @@ local Text_RelicConfig = readonly({
     Text = "해당 유물 획득 시 최대 HP가 [Arg1] 증가합니다. 만약 획득 시 HP가 25% 미만이었을 경우, 대신 [Arg2] 증가합니다."
   },
   RelicConfig_13802_Name = {
-    Text = "<WhiteQuality:실타래론 홍차>"
+    Text = "<WhiteQuality:실론 홍차>"
   },
   RelicConfig_13802_StoryDesc = {
     Text = "건강한 식사, 우리가 시작합시다."
@@ -1245,10 +1245,10 @@ local Text_RelicConfig = readonly({
     Text = "인적이 드문 교외, 외로운 전화부스에서 벨이 울린다. \n“다크……시……무한한……시시……어둠……”"
   },
   RelicConfig_13807_BattleDesc = {
-    Text = "전투 시작 시 <EmbryoFusionIconKeywords:배아 융합>이 50% 증가합니다. 광기를 50 이상 보유한 깨어남체 1명마다 추가로 1회 발동합니다."
+    Text = "전투 시작 시 <EmbryoFusionIconKeywords:배아 융합>이 50% 증가합니다. 광기를 50 이상 보유한 각성체 1명마다 추가로 1회 발동합니다."
   },
   RelicConfig_13807_Desc = {
-    Text = "전투 시작 시 <EmbryoFusionIconKeywords:배아 융합>이 50% 증가합니다. 광기를 50 이상 보유한 깨어남체 1명마다 추가로 1회 발동합니다."
+    Text = "전투 시작 시 <EmbryoFusionIconKeywords:배아 융합>이 50% 증가합니다. 광기를 50 이상 보유한 각성체 1명마다 추가로 1회 발동합니다."
   },
   RelicConfig_13807_Name = {
     Text = "<WhiteQuality:사랑스러운 아기>"
@@ -1257,10 +1257,10 @@ local Text_RelicConfig = readonly({
     Text = "목수가 아내를 위해 생동감 넘치는 목각 인형을 만들었고, 그것은 그들의 아들을 대신해 그녀의 배 속에서 잠들어 있게 될 것이다."
   },
   RelicConfig_13808_BattleDesc = {
-    Text = "광기 폭발 사용 후, 대응하는 깨어남체의 랜덤 명령 카드 1장을 손패에 추가합니다. 해당 카드에는 <DepleteIconKeywords:소모>와 <NothingnessIconKeywords:공허>가 부여됩니다. 전투 종료 시 HP를 [Arg1] 회복합니다."
+    Text = "광기 폭발 사용 후, 대응하는 각성체의 랜덤 명령 카드 1장을 손패에 추가합니다. 해당 카드에는 <DepleteIconKeywords:소모>와 <NothingnessIconKeywords:공허>가 부여됩니다. 전투 종료 시 HP를 [Arg1] 회복합니다."
   },
   RelicConfig_13808_Desc = {
-    Text = "광기 폭발 사용 후, 대응하는 깨어남체의 랜덤 명령 카드 1장을 손패에 추가합니다. 해당 카드에는 <DepleteIconKeywords:소모>와 <NothingnessIconKeywords:공허>가 부여됩니다. 전투 종료 시 HP를 [Arg1] 회복합니다."
+    Text = "광기 폭발 사용 후, 대응하는 각성체의 랜덤 명령 카드 1장을 손패에 추가합니다. 해당 카드에는 <DepleteIconKeywords:소모>와 <NothingnessIconKeywords:공허>가 부여됩니다. 전투 종료 시 HP를 [Arg1] 회복합니다."
   },
   RelicConfig_13808_Name = {
     Text = "<WhiteQuality:의사의 가방>"
@@ -1317,10 +1317,10 @@ local Text_RelicConfig = readonly({
     Text = "빨리 집에 돌아가세요, 나의 오래된 선원。"
   },
   RelicConfig_13814_BattleDesc = {
-    Text = "턴 종료 시, 손패에 남아있는 카드 1장마다 모든 깨어남체가 2 광기를 획득합니다."
+    Text = "턴 종료 시, 손패에 남아있는 카드 1장마다 모든 각성체가 2 광기를 획득합니다."
   },
   RelicConfig_13814_Desc = {
-    Text = "턴 종료 시, 손패에 남아있는 카드 1장마다 모든 깨어남체가 2 광기를 획득합니다."
+    Text = "턴 종료 시, 손패에 남아있는 카드 1장마다 모든 각성체가 2 광기를 획득합니다."
   },
   RelicConfig_13814_Name = {
     Text = "<WhiteQuality:기울어진 저울>"
@@ -1341,10 +1341,10 @@ local Text_RelicConfig = readonly({
     Text = "더 이상 순수하지 않은 눈알."
   },
   RelicConfig_13816_BattleDesc = {
-    Text = "전투 시작 시, 모든 적이 <RetaliateIconKeywords:반격>을 [Arg1] 획득합니다. 피해를 입힐 때마다 광기를 가장 적게 보유한 깨어남체가 6 광기를 획득합니다."
+    Text = "전투 시작 시, 모든 적이 <RetaliateIconKeywords:반격>을 [Arg1] 획득합니다. 피해를 입힐 때마다 광기를 가장 적게 보유한 각성체가 6 광기를 획득합니다."
   },
   RelicConfig_13816_Desc = {
-    Text = "전투 시작 시, 모든 적이 <RetaliateIconKeywords:반격>을 [Arg1] 획득합니다. 피해를 입힐 때마다 광기를 가장 적게 보유한 깨어남체가 6 광기를 획득합니다."
+    Text = "전투 시작 시 모든 적이 <RetaliateIconKeywords:반격>을 [Arg1] 획득합니다. 능동 피해 또는 촉수 피해를 줄 때마다 광기가 가장 낮은 각성체가 광기를 6 획득합니다."
   },
   RelicConfig_13816_Name = {
     Text = "<RedQuality:☆애곡의 방울☆>"
@@ -1383,7 +1383,7 @@ local Text_RelicConfig = readonly({
     Text = "행동력 소비가 3 이상인 카드를 사용할 때마다, 카드를 1장 뽑고 행동력을 1 획득합니다."
   },
   RelicConfig_13819_Name = {
-    Text = "<OrangeQuality:☆상실타래의 미☆>"
+    Text = "<OrangeQuality:☆상실의 미☆>"
   },
   RelicConfig_13819_StoryDesc = {
     Text = "그녀의 아름다움을 기억하는 이는 이미 없다."
@@ -1458,10 +1458,10 @@ local Text_RelicConfig = readonly({
     Text = "뒤집힌 뿌리"
   },
   RelicConfig_13826_BattleDesc = {
-    Text = "깨어남체의 카드가 아닌 카드를 사용할 때마다, 광기를 가장 적게 보유한 깨어남체가 10 광기를 획득합니다."
+    Text = "각성체의 카드가 아닌 카드를 사용할 때마다, 광기를 가장 적게 보유한 각성체가 10 광기를 획득합니다."
   },
   RelicConfig_13826_Desc = {
-    Text = "깨어남체의 카드가 아닌 카드를 사용할 때마다, 광기를 가장 적게 보유한 깨어남체가 10 광기를 획득합니다."
+    Text = "각성체의 카드가 아닌 카드를 사용할 때마다, 광기를 가장 적게 보유한 각성체가 10 광기를 획득합니다."
   },
   RelicConfig_13826_Name = {
     Text = "<WhiteQuality:이국의 우표집>"
@@ -1527,10 +1527,10 @@ local Text_RelicConfig = readonly({
     Text = "시계점과 곤충 박물관에 동시에 존재하는 포켓워치입니다. \n홍적 원년 이후, 대학의 소장품으로 편입되었습니다."
   },
   RelicConfig_13832_BattleDesc = {
-    Text = "초차원 턴에 진입한 후 자신의 <WeaknessIconKeywords:허약>와 <FragileIconKeywords:손상> 상태를 해제하고, 모든 적에게 <WeaknessIconKeywords:허약>와 <VulnerabilityIconKeywords:취약>을 3턴간 부여한다. 이번 턴 모든 깨어남체의 최종 피해가 15% 증가한다."
+    Text = "초차원 턴에 진입한 후 자신의 <WeaknessIconKeywords:허약>와 <FragileIconKeywords:손상> 상태를 해제하고, 모든 적에게 <WeaknessIconKeywords:허약>와 <VulnerabilityIconKeywords:취약>을 3턴간 부여한다. 이번 턴 모든 각성체의 최종 피해가 15% 증가한다."
   },
   RelicConfig_13832_Desc = {
-    Text = "초차원 턴에 진입한 후 자신의 <WeaknessIconKeywords:허약>와 <FragileIconKeywords:손상> 상태를 해제하고, 모든 적에게 <WeaknessIconKeywords:허약>와 <VulnerabilityIconKeywords:취약>을 3턴간 부여한다. 이번 턴 모든 깨어남체의 최종 피해가 15% 증가한다."
+    Text = "초차원 턴에 진입한 후 자신의 <WeaknessIconKeywords:허약>와 <FragileIconKeywords:손상> 상태를 해제하고, 모든 적에게 <WeaknessIconKeywords:허약>와 <VulnerabilityIconKeywords:취약>을 3턴간 부여한다. 이번 턴 모든 각성체의 최종 피해가 15% 증가한다."
   },
   RelicConfig_13832_Name = {
     Text = "<WhiteQuality:초끈 회중시계>"
@@ -1539,10 +1539,10 @@ local Text_RelicConfig = readonly({
     Text = "“어라, 포켓 워치가 멈췄네.”"
   },
   RelicConfig_13833_BattleDesc = {
-    Text = "피해를 입힐 때마다 대상에게 <IntoxicationIconKeywords:중독>을 [Arg1] 부여합니다. 해당 효과가 전투 중 25회 발동했을 경우, 모든 적의 <IntoxicationIconKeywords:중독>을 즉시 발동시킵니다."
+    Text = "능동 피해 또는 촉수 피해를 1회 줄 때마다 목표에게 <IntoxicationIconKeywords:중독>을 [Arg1]스택 부여합니다. 이번 전투에서 누적 발동 횟수가 25회에 도달하면 즉시 모든 적의 <IntoxicationIconKeywords:중독>을 발동합니다."
   },
   RelicConfig_13833_Desc = {
-    Text = "피해를 입힐 때마다 대상에게 <IntoxicationIconKeywords:중독>을 [Arg1] 부여합니다. 해당 효과가 전투 중 25회 발동했을 경우, 모든 적의 <IntoxicationIconKeywords:중독>을 즉시 발동시킵니다."
+    Text = "능동 피해 또는 촉수 피해를 1회 줄 때마다 목표에게 <IntoxicationIconKeywords:중독>을 [Arg1]스택 부여합니다. 이번 전투에서 누적 발동 횟수가 25회에 도달하면 즉시 모든 적의 <IntoxicationIconKeywords:중독>을 발동합니다."
   },
   RelicConfig_13833_Name = {
     Text = "<OrangeQuality:☆먼지 낀 재봉틀☆>"
@@ -1623,10 +1623,10 @@ local Text_RelicConfig = readonly({
     Text = "「두려워하지 마, 이건 그냥 마법일 뿐이야.」"
   },
   RelicConfig_13840_BattleDesc = {
-    Text = "매 3 턴마다 모든 적에게 1층의<WeaknessIconKeywords:약화>를 추가합니다. <WeaknessIconKeywords:약화> 상태의 적에게 피해를 입힌 후 [Arg1]의 일시적인<PowerIconKeywords:힘>을 획득합니다. 각 턴당 최대 3회까지 발동됩니다."
+    Text = "3턴마다 모든 적에게 <WeaknessIconKeywords:허약>을 1스택 부여합니다. <WeaknessIconKeywords:허약> 상태인 적에게 능동 피해를 준 후 임시 <PowerIconKeywords:힘>을 [Arg1] 획득하며, 턴마다 최대 3회 발동합니다."
   },
   RelicConfig_13840_Desc = {
-    Text = "3턴마다 모든 적에게 1턴 동안 <WeaknessIconKeywords:허약>을 부여합니다. <WeaknessIconKeywords:허약> 상태의 적에게 피해를 입힐 경우, 임시 <PowerIconKeywords:힘>을 [Arg1] 획득합니다. 턴마다 3번까지 발동합니다."
+    Text = "3턴마다 모든 적에게 <WeaknessIconKeywords:허약>을 1스택 부여합니다. <WeaknessIconKeywords:허약> 상태인 적에게 능동 피해를 준 후 임시 <PowerIconKeywords:힘>을 [Arg1] 획득하며, 턴마다 최대 3회 발동합니다."
   },
   RelicConfig_13840_Name = {
     Text = "<WhiteQuality:악동>"
@@ -1659,10 +1659,10 @@ local Text_RelicConfig = readonly({
     Text = "히히히, 히히히. 네가 나한테 빚진 거야?"
   },
   RelicConfig_13844_BattleDesc = {
-    Text = "당신이 <WeaknessIconKeywords:허약>을 부여하면 실타래드를 [Arg1]pt 획득하고, <VulnerabilityIconKeywords:취약>을 부여하면 <PowerIconKeywords:임시 힘>을 [Arg2]pt 획득한다. 만약 1턴 내에 이 두 효과가 모두 발동하면, 추가로 실타래드를 [Arg1]pt와 <PowerIconKeywords:임시 힘>을 [Arg2]pt 획득한다."
+    Text = "당신이 <WeaknessIconKeywords:허약>을 부여하면 실드를 [Arg1]pt 획득하고, <VulnerabilityIconKeywords:취약>을 부여하면 <PowerIconKeywords:임시 힘>을 [Arg2]pt 획득한다. 만약 1턴 내에 이 두 효과가 모두 발동하면, 추가로 실드를 [Arg1]pt와 <PowerIconKeywords:임시 힘>을 [Arg2]pt 획득한다."
   },
   RelicConfig_13844_Desc = {
-    Text = "당신이 <WeaknessIconKeywords:허약>을 부여하면 실타래드를 [Arg1]pt 획득하고, <VulnerabilityIconKeywords:취약>을 부여하면 <PowerIconKeywords:임시 힘>을 [Arg2]pt 획득한다. 만약 1턴 내에 이 두 효과가 모두 발동하면, 추가로 실타래드를 [Arg1]pt와 <PowerIconKeywords:임시 힘>을 [Arg2]pt 획득한다."
+    Text = "당신이 <WeaknessIconKeywords:허약>을 부여하면 실드를 [Arg1]pt 획득하고, <VulnerabilityIconKeywords:취약>을 부여하면 <PowerIconKeywords:임시 힘>을 [Arg2]pt 획득한다. 만약 1턴 내에 이 두 효과가 모두 발동하면, 추가로 실드를 [Arg1]pt와 <PowerIconKeywords:임시 힘>을 [Arg2]pt 획득한다."
   },
   RelicConfig_13844_Name = {
     Text = "<OrangeQuality:무거운 액자>"
@@ -1671,10 +1671,10 @@ local Text_RelicConfig = readonly({
     Text = "정신이 혼란한 예술가가 남긴 마지막 작품으로,\n이 안에서 그의 공포에 찬 얼굴을 볼 수 있다고 한다."
   },
   RelicConfig_13845_BattleDesc = {
-    Text = "행동력이 0이 될 때 행동력을 2 획득합니다. 턴마다 2번까지 발동합니다."
+    Text = "마지막 행동력 1을 모두 소모하면 행동력을 2 획득합니다. 턴마다 최대 2회 발동합니다."
   },
   RelicConfig_13845_Desc = {
-    Text = "행동력이 0이 될 때 행동력을 2 획득합니다. 턴마다 2번까지 발동합니다."
+    Text = "마지막 행동력 1을 모두 소모하면 행동력을 2 획득합니다. 턴마다 최대 2회 발동합니다."
   },
   RelicConfig_13845_Name = {
     Text = "<OrangeQuality:☆백은 차분기☆>"
@@ -1704,22 +1704,22 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:제사장의 지팡이>"
   },
   RelicConfig_13847_StoryDesc = {
-    Text = "허락되지 않은 성실타래."
+    Text = "허락되지 않은 성실."
   },
   RelicConfig_13848_BattleDesc = {
-    Text = "해당 유물 획득 시, 파티의 영역 숙련이 원래 값의 150%로 증가합니다. 매 턴 명령 카드를 5번 사용한 후, 모든 깨어남체가 20 광기를 획득합니다."
+    Text = "해당 유물 획득 시, 파티의 영역 숙련이 원래 값의 150%로 증가합니다. 매 턴 명령 카드를 5번 사용한 후, 모든 각성체가 20 광기를 획득합니다."
   },
   RelicConfig_13848_Desc = {
-    Text = "해당 유물 획득 시, 파티의 영역 숙련이 원래 값의 150%로 증가합니다. 매 턴 명령 카드를 5번 사용한 후, 모든 깨어남체가 20 광기를 획득합니다."
+    Text = "해당 유물 획득 시, 파티의 영역 숙련이 원래 값의 150%로 증가합니다. 매 턴 명령 카드를 5번 사용한 후, 모든 각성체가 20 광기를 획득합니다."
   },
   RelicConfig_13848_Name = {
     Text = "<OrangeQuality:시계추「불결함」>"
   },
   RelicConfig_13849_BattleDesc = {
-    Text = "매 턴 3번째로 피해를 입힌 후, [Arg1]의 방어막을 획득합니다. 매 턴 6번째로 피해를 입힌 후, <PowerIconKeywords:힘>을 [Arg2] 획득합니다."
+    Text = "매 턴 능동 피해 또는 촉수 피해를 3회 준 후 방어막을 [Arg1] 획득합니다. 매 턴 능동 피해 또는 촉수 피해를 6회 준 후 <PowerIconKeywords:힘>을 [Arg2] 획득합니다."
   },
   RelicConfig_13849_Desc = {
-    Text = "매 턴 3번째로 피해를 입힌 후, [Arg1]의 방어막을 획득합니다. 매 턴 6번째로 피해를 입힌 후, <PowerIconKeywords:힘>을 [Arg2] 획득합니다."
+    Text = "매 턴 능동 피해 또는 촉수 피해를 3회 준 후 방어막을 [Arg1] 획득합니다. 매 턴 능동 피해 또는 촉수 피해를 6회 준 후 <PowerIconKeywords:힘>을 [Arg2] 획득합니다."
   },
   RelicConfig_13849_Name = {
     Text = "<WhiteQuality:안전한 출구>"
@@ -1740,10 +1740,10 @@ local Text_RelicConfig = readonly({
     Text = "살인, 강도, 가려움을 다스리는 데 최고의 도구입니다."
   },
   RelicConfig_13852_BattleDesc = {
-    Text = "해당 유물 획득 시, 깨어남체 1명을 선택하여 깨어남시키고, 해당 깨어남체의 영지 깨어남 행동력 소비가 영구적으로 1 감소합니다."
+    Text = "해당 유물 획득 시, 각성체 1명을 선택하여 각성시키고, 해당 각성체의 영지 각성 행동력 소비가 영구적으로 1 감소합니다."
   },
   RelicConfig_13852_Desc = {
-    Text = "해당 유물 획득 시, 깨어남체 1명을 선택하여 깨어남시키고, 해당 깨어남체의 영지 깨어남 행동력 소비가 영구적으로 1 감소합니다."
+    Text = "해당 유물 획득 시, 각성체 1명을 선택하여 각성시키고, 해당 각성체의 영지 각성 행동력 소비가 영구적으로 1 감소합니다."
   },
   RelicConfig_13852_Name = {
     Text = "<WhiteQuality:이스터 에그>"
@@ -1752,10 +1752,10 @@ local Text_RelicConfig = readonly({
     Text = "즐거움을 마음껏 누리되 섭취할 수 없습니다."
   },
   RelicConfig_13853_BattleDesc = {
-    Text = "피해를 입힐 때마다 임시 <RetaliateIconKeywords:반격>을 [Arg1] 획득합니다. 턴마다 5번까지 발동하며, 5번째 발동 시 <DerivativeCardKeywords_4:「영감」> 1장을 드로우 덱에 추가합니다."
+    Text = "능동 피해 또는 촉수 피해를 줄 때마다 임시 <RetaliateIconKeywords:반격>을 [Arg1] 획득하며(턴마다 최대 5회 발동), 5번째 발동 시 <DerivativeCardKeywords_4:「영감」> 1장을 드로우 덱에 넣습니다."
   },
   RelicConfig_13853_Desc = {
-    Text = "피해를 입힐 때마다 임시 <RetaliateIconKeywords:반격>을 [Arg1] 획득합니다. 턴마다 5번까지 발동하며, 5번째 발동 시 <DerivativeCardKeywords_4:「영감」> 1장을 드로우 덱에 추가합니다."
+    Text = "능동 피해 또는 촉수 피해를 줄 때마다 임시 <RetaliateIconKeywords:반격>을 [Arg1] 획득하며(턴마다 최대 5회 발동), 5번째 발동 시 <DerivativeCardKeywords_4:「영감」> 1장을 드로우 덱에 넣습니다."
   },
   RelicConfig_13853_Name = {
     Text = "<WhiteQuality:의식용 단검>"
@@ -1764,10 +1764,10 @@ local Text_RelicConfig = readonly({
     Text = "날이 굽어진 단검. 주로 제사 의식에 사용된다."
   },
   RelicConfig_13854_BattleDesc = {
-    Text = "턴 시작 시, 카드를 2장 뽑고, 행동력을 2 획득합니다. 명령 카드나 영지 깨어남 카드를 뽑을 때마다 해당 카드의 행동력 소비를 랜덤으로 변경시킵니다. (0-4)"
+    Text = "턴 시작 시, 카드를 2장 뽑고, 행동력을 2 획득합니다. 명령 카드나 영지 각성 카드를 뽑을 때마다 해당 카드의 행동력 소비를 랜덤으로 변경시킵니다. (0-4)"
   },
   RelicConfig_13854_Desc = {
-    Text = "턴 시작 시, 카드를 2장 뽑고, 행동력을 2 획득합니다. 명령 카드나 영지 깨어남 카드를 뽑을 때마다 해당 카드의 행동력 소비를 랜덤으로 변경시킵니다. (0-4)"
+    Text = "턴 시작 시, 카드를 2장 뽑고, 행동력을 2 획득합니다. 명령 카드나 영지 각성 카드를 뽑을 때마다 해당 카드의 행동력 소비를 랜덤으로 변경시킵니다. (0-4)"
   },
   RelicConfig_13854_Name = {
     Text = "<RedQuality:속임수의 모자>"
@@ -1776,10 +1776,10 @@ local Text_RelicConfig = readonly({
     Text = "카시아 양의 환상 서커스에 오신 것을 환영합니다! 조심하세요, 마법 도구를 함부로 만지지 마세요. 만약 불행히도 물리면 큰일입니다. \n결국, 그것이 마지막으로 피의 맛을 본 후의 결과는 매우 공포스러웠습니다. \n\n모자가 눈을 깜빡이며 언제든지 변신할 준비가 되어 있는 것처럼 보입니다."
   },
   RelicConfig_13855_BattleDesc = {
-    Text = "턴 시작 시 및 매 턴 HP 회복 시 [Arg1] 포인트의 <RetaliateIconKeywords:반격>을 획득하며, 매 턴 최대 3번 반격을 획득할 수 있습니다. 상한에 도달하면 모든 적에게 100% <RetaliateIconKeywords:반격>을 발동합니다."
+    Text = "턴 시작 및 매 턴 HP 회복 시 <RetaliateIconKeywords:반격>을 [Arg1]pt 획득하며, 매 턴 최대 반격을 3번까지 획득할 수 있다. 상한에 도달할 시 전체 적에게 <RetaliateIconKeywords:반격>을 100% 발동한다."
   },
   RelicConfig_13855_Desc = {
-    Text = "턴 시작 시 및 매 턴 HP 회복 시 [Arg1] 포인트의 <RetaliateIconKeywords:반격>을 획득하며, 매 턴 최대 3번 반격을 획득할 수 있습니다. 상한에 도달하면 모든 적에게 100% <RetaliateIconKeywords:반격>을 발동합니다."
+    Text = "턴 시작 및 매 턴 HP 회복 시 <RetaliateIconKeywords:반격>을 [Arg1]pt 획득하며, 매 턴 최대 반격을 3번까지 획득할 수 있다. 상한에 도달할 시 전체 적에게 <RetaliateIconKeywords:반격>을 100% 발동한다."
   },
   RelicConfig_13855_Name = {
     Text = "<OrangeQuality:작은 오르골>"
@@ -1836,10 +1836,10 @@ local Text_RelicConfig = readonly({
     Text = "빛과 그림자의 마술."
   },
   RelicConfig_13860_BattleDesc = {
-    Text = "같은 깨어남체의 카드를 연속으로 사용할 때마다, 해당 깨어남체가 8 광기를 획득합니다."
+    Text = "같은 각성체의 카드를 연속으로 사용할 때마다, 해당 각성체가 8 광기를 획득합니다."
   },
   RelicConfig_13860_Desc = {
-    Text = "같은 깨어남체의 카드를 연속으로 사용할 때마다, 해당 깨어남체가 8 광기를 획득합니다."
+    Text = "같은 각성체의 카드를 연속으로 사용할 때마다, 해당 각성체가 8 광기를 획득합니다."
   },
   RelicConfig_13860_Name = {
     Text = "<WhiteQuality:정밀 계측기>"
@@ -1848,10 +1848,10 @@ local Text_RelicConfig = readonly({
     Text = "인류 역사상 가장 사악한 발명품 중 하나입니다."
   },
   RelicConfig_13861_BattleDesc = {
-    Text = "해당 유물 획득 시, 깨어남체 카드 1장을 선택하여 행동력 소비를 1 감소시키고, 해당 카드를 「타격」으로 취급합니다."
+    Text = "해당 유물 획득 시, 각성체 카드 1장을 선택하여 행동력 소비를 1 감소시키고, 해당 카드를 「타격」으로 취급합니다."
   },
   RelicConfig_13861_Desc = {
-    Text = "해당 유물 획득 시, 깨어남체 카드 1장을 선택하여 행동력 소비를 1 감소시키고, 해당 카드를 「타격」으로 취급합니다."
+    Text = "해당 유물 획득 시, 각성체 카드 1장을 선택하여 행동력 소비를 1 감소시키고, 해당 카드를 「타격」으로 취급합니다."
   },
   RelicConfig_13861_Name = {
     Text = "<OrangeQuality:우연의 오류>"
@@ -1860,10 +1860,10 @@ local Text_RelicConfig = readonly({
     Text = "하하하, 시원하게 웃자!"
   },
   RelicConfig_13862_BattleDesc = {
-    Text = "해당 유물 획득 시, 영구적으로 <PowerIconKeywords:힘>을 [Arg1] 잃습니다. 피해를 입힐 때마다 HP를 [Arg2] 회복합니다. 턴마다 6번까지 발동합니다."
+    Text = "영구적으로 <ExhaustionIconKeywords:힘>을 [Arg1] 잃습니다. 피해를 입힐 때마다 HP를 [Arg2] 회복합니다. 턴마다 6번까지 발동합니다."
   },
   RelicConfig_13862_Desc = {
-    Text = "영구적으로 <PowerIconKeywords:힘>을 [Arg1] 잃습니다. 피해를 입힐 때마다 HP를 [Arg2] 회복합니다. 턴마다 6번까지 발동합니다."
+    Text = "영구적으로 <ExhaustionIconKeywords:힘>을 [Arg1] 잃습니다. 피해를 입힐 때마다 HP를 [Arg2] 회복합니다. 턴마다 6번까지 발동합니다."
   },
   RelicConfig_13862_Name = {
     Text = "<RedQuality:일곱 비늘의 키스>"
@@ -1884,10 +1884,10 @@ local Text_RelicConfig = readonly({
     Text = "기억이 과거의 시간에 굳어져 검은 바닥에 깊이 묻혀 있습니다."
   },
   RelicConfig_13864_BattleDesc = {
-    Text = "매 턴 처음으로 명령 카드를 사용한 후, 해당 깨어남체의 「타격」을 1장 손패에 추가하여 <NothingnessIconKeywords:공허>와 <DepleteIconKeywords:소모>를 부여합니다."
+    Text = "매 턴 처음으로 명령 카드를 사용한 후, 해당 각성체의 「타격」을 1장 손패에 추가하여 <NothingnessIconKeywords:공허>와 <DepleteIconKeywords:소모>를 부여합니다."
   },
   RelicConfig_13864_Desc = {
-    Text = "매 턴 처음으로 명령 카드를 사용한 후, 해당 깨어남체의 「타격」을 1장 손패에 추가하여 <NothingnessIconKeywords:공허>와 <DepleteIconKeywords:소모>를 부여합니다."
+    Text = "매 턴 처음으로 명령 카드를 사용한 후, 해당 각성체의 「타격」을 1장 손패에 추가하여 <NothingnessIconKeywords:공허>와 <DepleteIconKeywords:소모>를 부여합니다."
   },
   RelicConfig_13864_Name = {
     Text = "<WhiteQuality:신식 차축>"
@@ -1896,10 +1896,10 @@ local Text_RelicConfig = readonly({
     Text = "시골에서 도시로, 재난에서 부흥으로."
   },
   RelicConfig_13865_BattleDesc = {
-    Text = "매 턴 처음으로 명령 카드를 사용한 후, 해당 깨어남체의 「방어」 1장을 손패에 추가하여 <NothingnessIconKeywords:공허>와 <DepleteIconKeywords:소모>를 부여합니다."
+    Text = "매 턴 처음으로 명령 카드를 사용한 후, 해당 각성체의 「방어」 1장을 손패에 추가하여 <NothingnessIconKeywords:공허>와 <DepleteIconKeywords:소모>를 부여합니다."
   },
   RelicConfig_13865_Desc = {
-    Text = "매 턴 처음으로 명령 카드를 사용한 후, 해당 깨어남체의 「방어」 1장을 손패에 추가하여 <NothingnessIconKeywords:공허>와 <DepleteIconKeywords:소모>를 부여합니다."
+    Text = "매 턴 처음으로 명령 카드를 사용한 후, 해당 각성체의 「방어」 1장을 손패에 추가하여 <NothingnessIconKeywords:공허>와 <DepleteIconKeywords:소모>를 부여합니다."
   },
   RelicConfig_13865_Name = {
     Text = "<WhiteQuality:조용한 서곡>"
@@ -1908,16 +1908,16 @@ local Text_RelicConfig = readonly({
     Text = "유명한 바이올리니스트 에릭 아이크슈타인의 바이올린입니다. \n지금은 더 이상 연주할 수 없습니다."
   },
   RelicConfig_13866_BattleDesc = {
-    Text = "3턴마다 모든 적에게 <VulnerabilityIconKeywords:취약>을 1스택 부여한다. <VulnerabilityIconKeywords:취약> 상태의 적에게 피해를 입힌 후, 해당 적의 임시 <PowerIconKeywords:힘>을 [Arg1]pt 잃게 한다. 턴마다 최대 3회 발동한다."
+    Text = "3턴마다 모든 적에게 <VulnerabilityIconKeywords:취약>을 1스택 부여합니다. <VulnerabilityIconKeywords:취약> 상태인 적에게 능동 피해를 준 후 대상의 임시 <ExhaustionIconKeywords:힘>을 [Arg1] 감소시키며, 턴마다 최대 3회 발동합니다."
   },
   RelicConfig_13866_Desc = {
-    Text = "3턴마다 모든 적에게 <VulnerabilityIconKeywords:취약>을 1스택 부여한다. <VulnerabilityIconKeywords:취약> 상태의 적에게 피해를 입힌 후, 해당 적의 임시 <PowerIconKeywords:힘>을 [Arg1]pt 잃게 한다. 턴마다 최대 3회 발동한다."
+    Text = "3턴마다 모든 적에게 <VulnerabilityIconKeywords:취약>을 1스택 부여합니다. <VulnerabilityIconKeywords:취약> 상태인 적에게 능동 피해를 준 후 대상의 임시 <ExhaustionIconKeywords:힘>을 [Arg1] 감소시키며, 턴마다 최대 3회 발동합니다."
   },
   RelicConfig_13866_Name = {
     Text = "<WhiteQuality:봄의 제전>"
   },
   RelicConfig_13866_StoryDesc = {
-    Text = "밤의 웃음소리 속에서 카누의 실타래루엣이 호수 위를 자유롭게 미끄러졌다."
+    Text = "밤의 웃음소리 속에서 카누의 실루엣이 호수 위를 자유롭게 미끄러졌다."
   },
   RelicConfig_13867_BattleDesc = {
     Text = "최대 손패 매수가 3 증가하지만, 턴마다 뽑는 카드 매수가 1 감소합니다. 턴 종료 시 손패의 모든 증상 카드와 손패 카드를 버리고, 다른 카드는 보존됩니다."
@@ -1953,10 +1953,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:시계추「몽마」>"
   },
   RelicConfig_13870_BattleDesc = {
-    Text = "행동력을 1 소비할 때마다, 대응하는 깨어남체가 2 광기를 획득합니다."
+    Text = "행동력을 1 소비할 때마다, 대응하는 각성체가 2 광기를 획득합니다."
   },
   RelicConfig_13870_Desc = {
-    Text = "행동력을 1 소비할 때마다, 대응하는 깨어남체가 2 광기를 획득합니다."
+    Text = "행동력을 1 소비할 때마다, 대응하는 각성체가 2 광기를 획득합니다."
   },
   RelicConfig_13870_Name = {
     Text = "<WhiteQuality:은색 버클 리본>"
@@ -1965,10 +1965,10 @@ local Text_RelicConfig = readonly({
     Text = "사건 현장에 나타났던 리본이 외력으로 두 조각으로 찢어졌다. \n그 중 하나가 높은 곳에서 날아내려 소녀의 손바닥에 떨어졌다."
   },
   RelicConfig_13871_BattleDesc = {
-    Text = "턴 시작 시, 모든 깨어남체가 10 광기를 획득합니다. 해당 유물 획득 시 모든 깨어남체의 최대 HP가 30% 감소합니다."
+    Text = "턴 시작 시, 모든 각성체가 10 광기를 획득합니다. 해당 유물 획득 시 모든 각성체의 최대 HP가 30% 감소합니다."
   },
   RelicConfig_13871_Desc = {
-    Text = "턴 시작 시, 모든 깨어남체가 10 광기를 획득합니다. 해당 유물 획득 시 모든 깨어남체의 최대 HP가 30% 감소합니다."
+    Text = "턴 시작 시, 모든 각성체가 10 광기를 획득합니다. 해당 유물 획득 시 모든 각성체의 최대 HP가 30% 감소합니다."
   },
   RelicConfig_13871_Name = {
     Text = "<RedQuality:악몽의 표상>"
@@ -1977,10 +1977,10 @@ local Text_RelicConfig = readonly({
     Text = "조심하세요, 방종한 심면은 당신이 모르는 사이에 모든 것을 흡수할 것입니다."
   },
   RelicConfig_13873_BattleDesc = {
-    Text = "<ExaltIconKeywords:영지 깨어남>을 사용한 후, 모든 적의 방어막을 제거합니다."
+    Text = "<ExaltIconKeywords:영지 각성>을 사용한 후, 모든 적의 방어막을 제거합니다."
   },
   RelicConfig_13873_Desc = {
-    Text = "<ExaltIconKeywords:영지 깨어남>을 사용한 후, 모든 적의 방어막을 제거합니다."
+    Text = "<ExaltIconKeywords:영지 각성>을 사용한 후, 모든 적의 방어막을 제거합니다."
   },
   RelicConfig_13873_Name = {
     Text = "검은 거울"
@@ -1995,10 +1995,10 @@ local Text_RelicConfig = readonly({
     Text = "기형 황금 가이드"
   },
   RelicConfig_13875_BattleDesc = {
-    Text = "「타격」과 「방어」의 행동력 소비가 1 증가하고, 사용 시 해당 깨어남체가 35 광기를 획득합니다."
+    Text = "「타격」과 「방어」의 행동력 소비가 1 증가하고, 사용 시 해당 각성체가 35 광기를 획득합니다."
   },
   RelicConfig_13875_Desc = {
-    Text = "「타격」과 「방어」의 행동력 소비가 1 증가하고, 사용 시 해당 깨어남체가 35 광기를 획득합니다."
+    Text = "「타격」과 「방어」의 행동력 소비가 1 증가하고, 사용 시 해당 각성체가 35 광기를 획득합니다."
   },
   RelicConfig_13875_Name = {
     Text = "<RedQuality:부서진 가면>"
@@ -2028,13 +2028,13 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:황혼 속에서>"
   },
   RelicConfig_13878_StoryDesc = {
-    Text = "함께 사진을 찍어봐! 진실타래한 고통을 체험해보자."
+    Text = "함께 사진을 찍어봐! 진실한 고통을 체험해보자."
   },
   RelicConfig_13879_BattleDesc = {
-    Text = "광기 폭발을 5회 사용할 떄마다, 마지막으로 광기 폭발을 사용한 깨어남체가 100 광기를 획득합니다."
+    Text = "광기 폭발을 5회 사용할 시마다, 마지막으로 광기 폭발을 사용한 각성체가 광기를 100 획득한다."
   },
   RelicConfig_13879_Desc = {
-    Text = "광기 폭발을 5회 사용할 떄마다, 마지막으로 광기 폭발을 사용한 깨어남체가 100 광기를 획득합니다."
+    Text = "광기 폭발을 5회 사용할 시마다, 마지막으로 광기 폭발을 사용한 각성체가 광기를 100 획득한다."
   },
   RelicConfig_13879_Name = {
     Text = "<OrangeQuality:작은 요람>"
@@ -2055,10 +2055,10 @@ local Text_RelicConfig = readonly({
     Text = "그들은 이전에 함께 있었고, 이후에도 항상 함께 있을 것입니다. 그들은 서로를 사랑하는 한 가족입니다."
   },
   RelicConfig_13881_BattleDesc = {
-    Text = "홀수 턴 시작 시, 임시 <PowerIconKeywords:힘>을 [Arg1] 획득합니다. 짝수 턴 시작 시, 임시 <AlertIconKeywords:경계>를 [Arg2] 획득합니다."
+    Text = "홀수 턴 시작 시, 임시 <PowerIconKeywords:힘>을 [Arg1]pt 획득한다. 짝수 턴 시작 시, 임시 <AlertIconKeywords:경계>를 [Arg2]pt 획득한다."
   },
   RelicConfig_13881_Desc = {
-    Text = "홀수 턴 시작 시, 임시 <PowerIconKeywords:힘>을 [Arg1] 획득합니다. 짝수 턴 시작 시, 임시 <AlertIconKeywords:경계>를 [Arg2] 획득합니다."
+    Text = "홀수 턴 시작 시, 임시 <PowerIconKeywords:힘>을 [Arg1]pt 획득한다. 짝수 턴 시작 시, 임시 <AlertIconKeywords:경계>를 [Arg2]pt 획득한다."
   },
   RelicConfig_13881_Name = {
     Text = "<WhiteQuality:쌍둥이 인형>"
@@ -2067,10 +2067,10 @@ local Text_RelicConfig = readonly({
     Text = "쌍둥이는 옛 시대의 선물이며, 미래를 위한 우화입니다."
   },
   RelicConfig_13882_BattleDesc = {
-    Text = "매 턴 처음으로 명령 카드를 사용한 깨어남체가 턴 종료 시 20 광기를 획득합니다. 「헌신의 정신」 유물을 함께 보유하고 있을 경우, 다른 깨어남체도 5 광기를 획득합니다."
+    Text = "매 턴 처음으로 명령 카드를 사용한 각성체가 턴 종료 시 광기를 20 획득한다. 「헌신의 정신」 유물을 함께 보유하고 있을 경우, 다른 각성체도 광기를 5 획득한다."
   },
   RelicConfig_13882_Desc = {
-    Text = "매 턴 처음으로 명령 카드를 사용한 깨어남체가 턴 종료 시 20 광기를 획득합니다. 「헌신의 정신」 유물을 함께 보유하고 있을 경우, 다른 깨어남체도 5 광기를 획득합니다."
+    Text = "매 턴 처음으로 명령 카드를 사용한 각성체가 턴 종료 시 광기를 20 획득한다. 「헌신의 정신」 유물을 함께 보유하고 있을 경우, 다른 각성체도 광기를 5 획득한다."
   },
   RelicConfig_13882_Name = {
     Text = "<WhiteQuality:어머니의 형상>"
@@ -2079,10 +2079,10 @@ local Text_RelicConfig = readonly({
     Text = "“주십시오, 무엇이든 주겠습니다, 제발 그를 놔두세요.”"
   },
   RelicConfig_13883_BattleDesc = {
-    Text = "깨어남체가 <DevouredIconKeywords:포식>을 발동할 때마다, 다른 깨어남체들이 10 광기를 획득합니다."
+    Text = "각성체가 <DevouredIconKeywords:포식>을 발동할 때마다, 다른 각성체들이 10 광기를 획득합니다."
   },
   RelicConfig_13883_Desc = {
-    Text = "깨어남체가 <DevouredIconKeywords:포식>을 발동할 때마다, 다른 깨어남체들이 10 광기를 획득합니다."
+    Text = "각성체가 <DevouredIconKeywords:포식>을 발동할 때마다, 다른 각성체들이 10 광기를 획득합니다."
   },
   RelicConfig_13883_Name = {
     Text = "<OrangeQuality:황금빛 꿈나라>"
@@ -2196,7 +2196,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:낡은 일기장>"
   },
   RelicConfig_13892_StoryDesc = {
-    Text = "낡은 일기장, 내지는 삽입 페이지로 가득 차 있으며, 대충 보면 최소한 엘워스 지도, 실타래험 기록, 삼각형 융화자국으로 가득한 서신지가 포함되어 있습니다. \n 노트의 앞부분은 글씨가 가지런하고 정돈되어 있지만, 이후에는 점차 흐트러지고 어지럽게 변합니다."
+    Text = "낡은 일기장, 내지는 삽입 페이지로 가득 차 있으며, 대충 보면 최소한 엘워스 지도, 실험 기록, 삼각형 융화자국으로 가득한 서신지가 포함되어 있습니다. \n 노트의 앞부분은 글씨가 가지런하고 정돈되어 있지만, 이후에는 점차 흐트러지고 어지럽게 변합니다."
   },
   RelicConfig_13893_BattleDesc = {
     Text = "방어막을 4번 획득할 때마다, 획득한 방어막 수치 50%만큼의 HP를 회복합니다."
@@ -2223,10 +2223,10 @@ local Text_RelicConfig = readonly({
     Text = "환몽을 소개합니다."
   },
   RelicConfig_13895_BattleDesc = {
-    Text = "HP를 잃을 때마다 광기를 가장 적게 보유한 깨어남체가 10 광기를 획득합니다. HP를 5번 잃을 때마다 잃은 HP의 20%를 회복합니다."
+    Text = "HP를 잃을 때마다 광기를 가장 적게 보유한 각성체가 10 광기를 획득합니다. HP를 5번 잃을 때마다 잃은 HP의 20%를 회복합니다."
   },
   RelicConfig_13895_Desc = {
-    Text = "HP를 잃을 때마다 광기를 가장 적게 보유한 깨어남체가 10 광기를 획득합니다. HP를 5번 잃을 때마다 잃은 HP의 20%를 회복합니다."
+    Text = "HP를 잃을 때마다 광기를 가장 적게 보유한 각성체가 10 광기를 획득합니다. HP를 5번 잃을 때마다 잃은 HP의 20%를 회복합니다."
   },
   RelicConfig_13895_Name = {
     Text = "<OrangeQuality:시계추「해석」>"
@@ -2244,19 +2244,19 @@ local Text_RelicConfig = readonly({
     Text = "화염 속에서 명료함을 태우다, 허망에 빠지다."
   },
   RelicConfig_13897_BattleDesc = {
-    Text = "<ExaltIconKeywords:영지 깨어남>이 턴 종료 시 보존됩니다."
+    Text = "<ExaltIconKeywords:영지 각성>이 턴 종료 시 보존됩니다."
   },
   RelicConfig_13897_Desc = {
-    Text = "<ExaltIconKeywords:영지 깨어남>이 턴 종료 시 보존됩니다."
+    Text = "<ExaltIconKeywords:영지 각성>이 턴 종료 시 보존됩니다."
   },
   RelicConfig_13897_Name = {
     Text = "하얀 거울"
   },
   RelicConfig_13898_BattleDesc = {
-    Text = "영지 깨어남 상태의 깨어남체 1명마다 <ProficientInRealmsIconKeywords:영역 숙련>이 35 증가합니다. <ExaltIconKeywords:영지 깨어남>을 사용한 후, 해당 깨어남체의 랜덤 명령 카드를 2장 손패에 추가하고, 「소모」를 부여합니다."
+    Text = "영지 각성 상태의 각성체 1명마다 <ProficientInRealmsIconKeywords:영역 숙련>이 35 증가합니다. <ExaltIconKeywords:영지 각성>을 사용한 후, 해당 각성체의 랜덤 명령 카드를 2장 손패에 추가하고, 「소모」를 부여합니다."
   },
   RelicConfig_13898_Desc = {
-    Text = "영지 깨어남 상태의 깨어남체 1명마다 <ProficientInRealmsIconKeywords:영역 숙련>이 35 증가합니다. <ExaltIconKeywords:영지 깨어남>을 사용한 후, 해당 깨어남체의 랜덤 명령 카드를 2장 손패에 추가하고, 「소모」를 부여합니다."
+    Text = "영지 각성 상태의 각성체 1명마다 <ProficientInRealmsIconKeywords:영역 숙련>이 35 증가합니다. <ExaltIconKeywords:영지 각성>을 사용한 후, 해당 각성체의 랜덤 명령 카드를 2장 손패에 추가하고, 「소모」를 부여합니다."
   },
   RelicConfig_13898_Name = {
     Text = "<OrangeQuality:그분의 신탁>"
@@ -2355,10 +2355,10 @@ local Text_RelicConfig = readonly({
     Text = "미사그 대학의 문장이 새겨진 가죽 지갑입니다. \n지금은 비어 있어 아무것도 없습니다."
   },
   RelicConfig_13908_BattleDesc = {
-    Text = "광기 폭발을 사용한 후, 해당 깨어남체가 [Arg1] 광기를 획득합니다."
+    Text = "광기 폭발을 사용한 후, 해당 각성체가 [Arg1] 광기를 획득합니다."
   },
   RelicConfig_13908_Desc = {
-    Text = "광기 폭발을 사용한 후, 해당 깨어남체가 [Arg1] 광기를 획득합니다."
+    Text = "광기 폭발을 사용한 후, 해당 각성체가 [Arg1] 광기를 획득합니다."
   },
   RelicConfig_13908_Name = {
     Text = "기형 이름 없는 신의 베일"
@@ -2376,10 +2376,10 @@ local Text_RelicConfig = readonly({
     Text = "말라버린 시체가 울음소리를 내며 울렸습니다."
   },
   RelicConfig_13910_BattleDesc = {
-    Text = "광기 폭발 사용 후, 대응하는 깨어남체가 10 광기를 획득하고, [Arg1]의 방어막을 획득합니다."
+    Text = "광기 폭발 사용 후, 대응하는 각성체가 10 광기를 획득하고, [Arg1]의 방어막을 획득합니다."
   },
   RelicConfig_13910_Desc = {
-    Text = "광기 폭발 사용 후, 대응하는 깨어남체가 10 광기를 획득하고, [Arg1]의 방어막을 획득합니다."
+    Text = "광기 폭발 사용 후, 대응하는 각성체가 10 광기를 획득하고, [Arg1]의 방어막을 획득합니다."
   },
   RelicConfig_13910_Name = {
     Text = "<OrangeQuality:이름 없는 신의 베일>"
@@ -2388,10 +2388,10 @@ local Text_RelicConfig = readonly({
     Text = "신을 직시할 수 없다."
   },
   RelicConfig_13911_BattleDesc = {
-    Text = "매 턴 마지막으로 명령 카드를 사용한 깨어남체가 턴 종료 시 20 광기를 획득합니다. 「어머니의 형상」 유물을 함께 보유하고 있을 경우, 다른 깨어남체도 5 광기를 획득합니다."
+    Text = "매 턴 마지막으로 명령 카드를 사용한 각성체가 턴 종료 시 광기를 20 획득한다. 「어머니의 형상」 유물을 함께 보유하고 있을 경우, 다른 각성체도 광기를 5 획득한다."
   },
   RelicConfig_13911_Desc = {
-    Text = "매 턴 마지막으로 명령 카드를 사용한 깨어남체가 턴 종료 시 20 광기를 획득합니다. 「어머니의 형상」 유물을 함께 보유하고 있을 경우, 다른 깨어남체도 5 광기를 획득합니다."
+    Text = "매 턴 마지막으로 명령 카드를 사용한 각성체가 턴 종료 시 광기를 20 획득한다. 「어머니의 형상」 유물을 함께 보유하고 있을 경우, 다른 각성체도 광기를 5 획득한다."
   },
   RelicConfig_13911_Name = {
     Text = "<WhiteQuality:헌신의 정신>"
@@ -2451,10 +2451,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:시계추「잠유」>"
   },
   RelicConfig_13917_BattleDesc = {
-    Text = "적의 의도가 공격일 경우, 피해를 입힌 후 대상의 임시 <PowerIconKeywords:힘>을 [Arg1] 감소시킵니다. 그렇지 않을 경우, 피해량 25%만큼의 <BleedingIconKeywords:출혈>을 부여합니다. 턴마다 6번까지 발동합니다."
+    Text = "적의 의도가 공격일 경우, 피해를 입힌 후 대상의 임시 <ExhaustionIconKeywords:힘>을 [Arg1] 감소시킵니다. 그렇지 않을 경우, 피해량 25%만큼의 <BleedingIconKeywords:출혈>을 부여합니다. 턴마다 6번까지 발동합니다."
   },
   RelicConfig_13917_Desc = {
-    Text = "적의 의도가 공격일 경우, 피해를 입힌 후 대상의 임시 <PowerIconKeywords:힘>을 [Arg1] 감소시킵니다. 그렇지 않을 경우, 피해량 25%만큼의 <BleedingIconKeywords:출혈>을 부여합니다. 턴마다 6번까지 발동합니다."
+    Text = "적의 의도가 공격일 경우, 피해를 입힌 후 대상의 임시 <ExhaustionIconKeywords:힘>을 [Arg1] 감소시킵니다. 그렇지 않을 경우, 피해량 25%만큼의 <BleedingIconKeywords:출혈>을 부여합니다. 턴마다 6번까지 발동합니다."
   },
   RelicConfig_13917_Name = {
     Text = "<WhiteQuality:기형 심장>"
@@ -2463,13 +2463,13 @@ local Text_RelicConfig = readonly({
     Text = "두 개의 서로 의지하는 “심장”."
   },
   RelicConfig_13918_BattleDesc = {
-    Text = "피해를 입힐 때마다 임시 <PowerIconKeywords:힘>을 [Arg1] 획득합니다. 최대 3번까지 중첩되며, 최대 중첩일 때 효과가 2배로 적용됩니다."
+    Text = "능동 피해를 줄 때마다 임시 <PowerIconKeywords:힘>을 [Arg1] 획득하며, 최대 3회 중첩됩니다. 스택이 최대치에 도달하면 효과가 2배가 됩니다."
   },
   RelicConfig_13918_Desc = {
-    Text = "피해를 입힐 때마다 임시 <PowerIconKeywords:힘>을 [Arg1] 획득합니다. 최대 3번까지 중첩되며, 최대 중첩일 때 효과가 2배로 적용됩니다."
+    Text = "능동 피해를 줄 때마다 임시 <PowerIconKeywords:힘>을 [Arg1] 획득하며, 최대 3회 중첩됩니다. 스택이 최대치에 도달하면 효과가 2배가 됩니다."
   },
   RelicConfig_13918_Name = {
-    Text = "<WhiteQuality:실타래올 마노>"
+    Text = "<WhiteQuality:실올 마노>"
   },
   RelicConfig_13918_StoryDesc = {
     Text = "일반적인 마노의 무늬일 거예요. 아마도."
@@ -2511,10 +2511,10 @@ local Text_RelicConfig = readonly({
     Text = "잔불이 아직 꺼지지 않았다."
   },
   RelicConfig_13922_BattleDesc = {
-    Text = "매 턴 광기 폭발을 2회 사용한 후 모든 깨어남체가 8 광기를 획득합니다. 광기 폭발을 3번 발동한 후에는 다시 모든 깨어남체가 8 광기를 획득합니다."
+    Text = "매 턴 광기 폭발을 2회 사용한 후 모든 각성체가 8 광기를 획득합니다. 광기 폭발을 3번 발동한 후에는 다시 모든 각성체가 8 광기를 획득합니다."
   },
   RelicConfig_13922_Desc = {
-    Text = "매 턴 광기 폭발을 2회 사용한 후 모든 깨어남체가 8 광기를 획득합니다. 광기 폭발을 3번 발동한 후에는 다시 모든 깨어남체가 8 광기를 획득합니다."
+    Text = "매 턴 광기 폭발을 2회 사용한 후 모든 각성체가 8 광기를 획득합니다. 광기 폭발을 3번 발동한 후에는 다시 모든 각성체가 8 광기를 획득합니다."
   },
   RelicConfig_13922_Name = {
     Text = "<OrangeQuality:잊혀진 자의 피>"
@@ -2523,10 +2523,10 @@ local Text_RelicConfig = readonly({
     Text = "점점 소멸된다."
   },
   RelicConfig_13923_BattleDesc = {
-    Text = "피해를 입힐 때마다 [Arg1]의 방어막을 획득합니다. 턴 시작 시, 남은 방어막 3마다 1의 임시 <PowerIconKeywords:힘>과 촉수 피해를 획득합니다."
+    Text = "능동 피해 또는 촉수 피해를 1회 줄 때마다 방어막을 [Arg1] 획득합니다. 턴 시작 시 남은 방어막 3마다 임시 <PowerIconKeywords:힘>과 촉수 피해를 1 획득합니다."
   },
   RelicConfig_13923_Desc = {
-    Text = "피해를 입힐 때마다 [Arg1]의 방어막을 획득합니다. 턴 시작 시, 남은 방어막 3마다 1의 임시 <PowerIconKeywords:힘>과 촉수 피해를 획득합니다."
+    Text = "능동 피해 또는 촉수 피해를 1회 줄 때마다 방어막을 [Arg1] 획득합니다. 턴 시작 시 남은 방어막 3마다 임시 <PowerIconKeywords:힘>과 촉수 피해를 1 획득합니다."
   },
   RelicConfig_13923_Name = {
     Text = "<OrangeQuality:시계추「은밀」>"
@@ -2628,10 +2628,10 @@ local Text_RelicConfig = readonly({
     Text = "하나, 둘, 셋, 넷, 다섯."
   },
   RelicConfig_13932_BattleDesc = {
-    Text = "「방어」를 3번 사용할 때마다, [Arg1]의 방어막을 획득하고, 사용한 깨어남체가 15 광기를 획득합니다."
+    Text = "「방어」를 3번 사용할 때마다, [Arg1]의 방어막을 획득하고, 사용한 각성체가 15 광기를 획득합니다."
   },
   RelicConfig_13932_Desc = {
-    Text = "「방어」를 3번 사용할 때마다, [Arg1]의 방어막을 획득하고, 사용한 깨어남체가 15 광기를 획득합니다."
+    Text = "「방어」를 3번 사용할 때마다, [Arg1]의 방어막을 획득하고, 사용한 각성체가 15 광기를 획득합니다."
   },
   RelicConfig_13932_Name = {
     Text = "<WhiteQuality:침묵 장갑>"
@@ -2697,10 +2697,10 @@ local Text_RelicConfig = readonly({
     Text = "일상 도전 주간 대체 유물 1"
   },
   RelicConfig_13939_BattleDesc = {
-    Text = "3번쨰 턴 시작 시, 해당 전투 동안 크리티컬 확률이 15% 증가하고, <DerivativeCardKeywords_39:「과거의 메아리」> 1장을 손패에 추가합니다."
+    Text = "3번째 턴 시작 시, 해당 전투 동안 크리티컬률이 15% 증가하고, <DerivativeCardKeywords_39:「과거의 메아리」> 1장을 손패에 추가한다."
   },
   RelicConfig_13939_Desc = {
-    Text = "3번쨰 턴 시작 시, 해당 전투 동안 크리티컬 확률이 15% 증가하고, <DerivativeCardKeywords_39:「과거의 메아리」> 1장을 손패에 추가합니다."
+    Text = "3번째 턴 시작 시, 해당 전투 동안 크리티컬률이 15% 증가하고, <DerivativeCardKeywords_39:「과거의 메아리」> 1장을 손패에 추가한다."
   },
   RelicConfig_13939_Name = {
     Text = "<OrangeQuality:과거의 공물>"
@@ -2718,7 +2718,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:비둘기 깃털 부채>"
   },
   RelicConfig_13940_StoryDesc = {
-    Text = "정교하고 비싸지만, 그다지 실타래용적이지 않다."
+    Text = "정교하고 비싸지만, 그다지 실용적이지 않다."
   },
   RelicConfig_13941_BattleDesc = {
     Text = "「타격」 사용 시 HP를 [Arg1] 회복하고, 자신의 <IntoxicationIconKeywords:중독>을 [Arg1] 감소시킵니다."
@@ -2763,10 +2763,10 @@ local Text_RelicConfig = readonly({
     Text = "<RedQuality:차원 영추-사투>"
   },
   RelicConfig_140277_BattleDesc = {
-    Text = "<OrangeQuality:증식>：매 라운드 각 깨어남체가 처음으로 「스킬」을 사용할 때, 해당 카드의 임시 원본 복제 2장을 생성한다. 연산력 소모가 0 또는 1인 명령 카드를 사용할 때 모든 깨어남체가 광기 5를 획득한다.\n<RedQuality:요새>：원본 연산력 소모가 3 이상인 카드를 사용할 때, 모든 적이 최대 HP력의 20% 보호막을 획득한다."
+    Text = "<OrangeQuality:증식>：매 라운드 각 각성체가 처음으로 「스킬」을 사용할 때, 해당 카드의 임시 원본 복제 2장을 생성한다. 행동력 소모가 0 또는 1인 명령 카드를 사용할 때 모든 각성체가 광기 5를 획득한다.\n<RedQuality:요새>：원본 행동력 소모가 3 이상인 카드를 사용할 때, 모든 적이 최대 HP력의 20% 보호막을 획득한다."
   },
   RelicConfig_140277_Desc = {
-    Text = "<OrangeQuality:증식>：매 라운드 각 깨어남체가 처음으로 「스킬」을 사용할 때, 해당 카드의 임시 원본 복제 2장을 생성한다. 연산력 소모가 0 또는 1인 명령 카드를 사용할 때 모든 깨어남체가 광기 5를 획득한다.\n<RedQuality:요새>：원본 연산력 소모가 3 이상인 카드를 사용할 때, 모든 적이 최대 HP력의 20% 보호막을 획득한다."
+    Text = "<OrangeQuality:증식>：매 라운드 각 각성체가 처음으로 「스킬」을 사용할 때, 해당 카드의 임시 원본 복제 2장을 생성한다. 행동력 소모가 0 또는 1인 명령 카드를 사용할 때 모든 각성체가 광기 5를 획득한다.\n<RedQuality:요새>：원본 행동력 소모가 3 이상인 카드를 사용할 때, 모든 적이 최대 HP력의 20% 보호막을 획득한다."
   },
   RelicConfig_140277_Name = {
     Text = "<RedQuality:차원 진자-경계>"
@@ -2781,19 +2781,19 @@ local Text_RelicConfig = readonly({
     Text = "<RedQuality:차원 영추-위협>"
   },
   RelicConfig_140279_BattleDesc = {
-    Text = "<OrangeQuality:여명>：모든 깨어남체의 기본 광기가 30 감소합니다. 매 턴 처음 발동하는 광기 폭발의 최종 피해가 200% 증가하고, 보호막 및 HP력 회복이 100% 증가합니다. 광기 폭발을 5회 발동할 때마다 깨어남체 1명을 선택하여 깨어남시키고, 광기 폭발 증폭 효과를 초기화합니다.\n<RedQuality:고갈>：기본 은열쇠 에너지가 200% 증가합니다."
+    Text = "<OrangeQuality:여명>：모든 각성체의 기본 광기가 30 감소합니다. 매 턴 처음 발동하는 광기 폭발의 최종 피해가 200% 증가하고, 보호막 및 HP력 회복이 100% 증가합니다. 광기 폭발을 5회 발동할 때마다 각성체 1명을 선택하여 각성시키고, 광기 폭발 증폭 효과를 초기화합니다.\n<RedQuality:고갈>：기본 은열쇠 에너지가 200% 증가합니다."
   },
   RelicConfig_140279_Desc = {
-    Text = "<OrangeQuality:여명>：모든 깨어남체의 기본 광기가 30 감소합니다. 매 턴 처음 발동하는 광기 폭발의 최종 피해가 200% 증가하고, 보호막 및 HP력 회복이 100% 증가합니다. 광기 폭발을 5회 발동할 때마다 깨어남체 1명을 선택하여 깨어남시키고, 광기 폭발 증폭 효과를 초기화합니다.\n<RedQuality:고갈>：기본 은열쇠 에너지가 200% 증가합니다."
+    Text = "<OrangeQuality:여명>：모든 각성체의 기본 광기가 30 감소합니다. 매 턴 처음 발동하는 광기 폭발의 최종 피해가 200% 증가하고, 보호막 및 HP력 회복이 100% 증가합니다. 광기 폭발을 5회 발동할 때마다 각성체 1명을 선택하여 각성시키고, 광기 폭발 증폭 효과를 초기화합니다.\n<RedQuality:고갈>：기본 은열쇠 에너지가 200% 증가합니다."
   },
   RelicConfig_140279_Name = {
     Text = "<RedQuality:차원 영추-궤주>"
   },
   RelicConfig_140280_BattleDesc = {
-    Text = "<OrangeQuality:깨어남>：매 라운드 처음으로 광기 폭발을 발동한 후, 해당 깨어남체의 광기 폭발 쿨타임을 초기화하고 광기 50을 획득하며, 연산력 소모가 0인 모든 「스킬」의 임시 복제를 생성한다.\n<RedQuality:봉인>：매 라운드 처음으로 광기 폭발을 발동한 후, 다른 깨어남체를 봉인한다."
+    Text = "<OrangeQuality:각성>：매 라운드 처음으로 광기 폭발을 발동한 후, 해당 각성체의 광기 폭발 쿨타임을 초기화하고 광기 50을 획득하며, 행동력 소모가 0인 모든 「스킬」의 임시 복제를 생성한다.\n<RedQuality:봉인>：매 라운드 처음으로 광기 폭발을 발동한 후, 다른 각성체를 봉인한다."
   },
   RelicConfig_140280_Desc = {
-    Text = "<OrangeQuality:깨어남>：매 라운드 처음으로 광기 폭발을 발동한 후, 해당 깨어남체의 광기 폭발 쿨타임을 초기화하고 광기 50을 획득하며, 연산력 소모가 0인 모든 「스킬」의 임시 복제를 생성한다.\n<RedQuality:봉인>：매 라운드 처음으로 광기 폭발을 발동한 후, 다른 깨어남체를 봉인한다."
+    Text = "<OrangeQuality:각성>：매 라운드 처음으로 광기 폭발을 발동한 후, 해당 각성체의 광기 폭발 쿨타임을 초기화하고 광기 50을 획득하며, 행동력 소모가 0인 모든 「스킬」의 임시 복제를 생성한다.\n<RedQuality:봉인>：매 라운드 처음으로 광기 폭발을 발동한 후, 다른 각성체를 봉인한다."
   },
   RelicConfig_140280_Name = {
     Text = "<RedQuality:차원 진자-결투>"
@@ -2808,25 +2808,25 @@ local Text_RelicConfig = readonly({
     Text = "<RedQuality:차원 영추-혼란>"
   },
   RelicConfig_140282_BattleDesc = {
-    Text = "<OrangeQuality:위력>：모든 깨어남체가 가하는 <PowerIconKeywords:힘> 50% 증가, 피해를 1회 가할 때마다 임시 <PowerIconKeywords:힘> [Arg2]을 획득한다.\n<RedQuality:무형>：전투 시작 시, 모든 적이 <ParcloseIconKeywords:장벽> 50층을 획득한다."
+    Text = "<OrangeQuality:위력>：모든 각성체가 가하는 <PowerIconKeywords:힘> 50% 증가, 피해를 1회 가할 때마다 임시 <PowerIconKeywords:힘> [Arg2]을 획득한다.\n<RedQuality:무형>：전투 시작 시, 모든 적이 <ParcloseIconKeywords:장벽> 50스택을 획득한다."
   },
   RelicConfig_140282_Desc = {
-    Text = "<OrangeQuality:위력>：모든 깨어남체가 가하는 <PowerIconKeywords:힘> 50% 증가, 피해를 1회 가할 때마다 임시 <PowerIconKeywords:힘> [Arg2]을 획득한다.\n<RedQuality:무형>：전투 시작 시, 모든 적이 <ParcloseIconKeywords:장벽> 50층을 획득한다."
+    Text = "<OrangeQuality:위력>：모든 각성체가 가하는 <PowerIconKeywords:힘> 50% 증가, 피해를 1회 가할 때마다 임시 <PowerIconKeywords:힘> [Arg2]을 획득한다.\n<RedQuality:무형>：전투 시작 시, 모든 적이 <ParcloseIconKeywords:장벽> 50스택을 획득한다."
   },
   RelicConfig_140282_Name = {
     Text = "<RedQuality:차원 진자-잠복>"
   },
   RelicConfig_140840_BattleDesc = {
-    Text = "최대 손패 매수 +1. 전투 시작 시 「<DerivativeCardKeywords_148:驭魇>」 1장을 생성하여 손패에 넣습니다. 깨어남체의 「기초 타격」을 사용할 때, 「<DerivativeCardKeywords_148:驭魇>」의 행동력 소모가 -1되고 모든 적에게 [Arg1] 침식을 가합니다. 깨어남체의 「기본 방어」를 사용할 때, [Arg2] 힘을 획득하고 다음에 「<DerivativeCardKeywords_148:驭魇>」를 사용할 때 최종 피해 효과와 힘이 [Arg3]% 증가합니다."
+    Text = "최대 손패 매수 +1. 전투 시작 시 「<DerivativeCardKeywords_148:몽마 제어>」 1장을 생성하여 손패에 넣습니다. 각성체의 「기초 타격」을 사용할 때, 「<DerivativeCardKeywords_148:몽마 제어>」의 행동력 소모가 -1되고 모든 적에게 [Arg1] 침식을 가합니다. 각성체의 「기본 방어」를 사용할 때, [Arg2] 힘을 획득하고 다음에 「<DerivativeCardKeywords_148:몽마 제어>」를 사용할 때 최종 피해 효과와 힘이 [Arg3]% 증가합니다."
   },
   RelicConfig_140840_Desc = {
-    Text = "최대 손패 매수 +1. 전투 시작 시 「<DerivativeCardKeywords_148:驭魇>」 1장을 생성하여 손패에 넣습니다. 깨어남체의 「기초 타격」을 사용할 때, 「<DerivativeCardKeywords_148:驭魇>」의 행동력 소모가 -1되고 모든 적에게 [Arg1] 침식을 가합니다. 깨어남체의 「기본 방어」를 사용할 때, [Arg2] 힘을 획득하고 다음에 「<DerivativeCardKeywords_148:驭魇>」를 사용할 때 최종 피해 효과와 힘이 [Arg3]% 증가합니다."
+    Text = "최대 손패 매수 +1. 전투 시작 시 「<DerivativeCardKeywords_148:몽마 제어>」 1장을 생성하여 손패에 넣습니다. 각성체의 「기초 타격」을 사용할 때, 「<DerivativeCardKeywords_148:몽마 제어>」의 행동력 소모가 -1되고 모든 적에게 [Arg1] 침식을 가합니다. 각성체의 「기본 방어」를 사용할 때, [Arg2] 힘을 획득하고 다음에 「<DerivativeCardKeywords_148:몽마 제어>」를 사용할 때 최종 피해 효과와 힘이 [Arg3]% 증가합니다."
   },
   RelicConfig_140840_Name = {
     Text = "헛된 몸부림"
   },
   RelicConfig_140840_StoryDesc = {
-    Text = "허망한 자는 변화를 두려워하고, 통제를 벗어나는 것을 두려워한다. 가장 깊은 곳에서 그는 상실타래에 대한 히스테리적인 공포를 품고 있다.\n그는 호각을 거듭 불며 그 소리로 모든 것을 지배하려 하지만, 아무것도 붙잡을 수 없었다. 그 어떤 것도 남지 않았다. 결코 그랬던 적도 없다."
+    Text = "허망한 자는 변화를 두려워하고, 통제를 벗어나는 것을 두려워한다. 가장 깊은 곳에서 그는 상실에 대한 히스테리적인 공포를 품고 있다.\n그는 호각을 거듭 불며 그 소리로 모든 것을 지배하려 하지만, 아무것도 붙잡을 수 없었다. 그 어떤 것도 남지 않았다. 결코 그랬던 적도 없다."
   },
   RelicConfig_143665_BattleDesc = {
     Text = "턴 시작 시 폰토스가 광기를 [Arg1] 획득한다. 획득 후 다음 전투 시작 시, 영구 「건트」 3장을 생성한다. 「건트」 사용 시 폰토스가 광기 3pt를 획득한다."
@@ -2868,10 +2868,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 카시아>"
   },
   RelicConfig_147665_BattleDesc = {
-    Text = "행동력 상한과 매 턴 드로우 수 +1. 턴 시작 시 3개의 「<Caroboo_Tips:로열 마리 초콜릿>」을 <FaxianKeywords:발견>하여 하나를 선택합니다. 그 중 1개만 진짜입니다: 진짜를 선택하면 긍정적 효과를 획득하고 자신의 무작위 부정적 상태 1종을 해제합니다; 가짜를 선택하면 부정적 효과를 받고 다음 <FaxianKeywords:발견> 시 진짜 선택지 +1, 효과 2배가 되며, 진짜를 선택한 후 초기화됩니다."
+    Text = "행동력 상한과 매 턴 드로우 수가 1 증가한다. 턴 시작 시 「<Caroboo_Tips:로열 마리 초콜릿>」을 3개 <FaxianKeywords:발견>하여 하나를 선택하지만, 그 중 1개만 진짜 초콜릿이다. 진짜를 선택할 시 긍정 버프를 획득하고 자신의 랜덤 부정 디버프 1종을 해제시킨다. 반대로, 가짜를 선택할 시 부정 디버프를 받고 다음 <FaxianKeywords:발견> 시 진짜의 선택지가 1 증가되며, 효과가 2배로 증가한다. 진짜 선택 시 초기화된다."
   },
   RelicConfig_147665_Desc = {
-    Text = "행동력 상한과 매 턴 드로우 수 +1. 턴 시작 시 3개의 「<Caroboo_Tips:로열 마리 초콜릿>」을 <FaxianKeywords:발견>하여 하나를 선택합니다. 그 중 1개만 진짜입니다: 진짜를 선택하면 긍정적 효과를 획득하고 자신의 무작위 부정적 상태 1종을 해제합니다; 가짜를 선택하면 부정적 효과를 받고 다음 <FaxianKeywords:발견> 시 진짜 선택지 +1, 효과 2배가 되며, 진짜를 선택한 후 초기화됩니다."
+    Text = "행동력 상한과 매 턴 드로우 수가 1 증가한다. 턴 시작 시 「<Caroboo_Tips:로열 마리 초콜릿>」을 3개 <FaxianKeywords:발견>하여 하나를 선택하지만, 그 중 1개만 진짜 초콜릿이다. 진짜를 선택할 시 긍정 버프를 획득하고 자신의 랜덤 부정 디버프 1종을 해제시킨다. 반대로, 가짜를 선택할 시 부정 디버프를 받고 다음 <FaxianKeywords:발견> 시 진짜의 선택지가 1 증가되며, 효과가 2배로 증가한다. 진짜 선택 시 초기화된다."
   },
   RelicConfig_147665_Name = {
     Text = "로열 마리 초콜릿"
@@ -2880,13 +2880,13 @@ local Text_RelicConfig = readonly({
     Text = "달콤하고 귀중하다고……? 아니면?"
   },
   RelicConfig_148525_BattleDesc = {
-    Text = "턴 시작 시 부서의 맹세·오지에가 [Arg1] 포인트의 광기를 획득하고, 「암류」는 더 이상 드로우 수를 감소시키지 않습니다."
+    Text = "턴 시작 시 서약·오지에가 [Arg1]pt의 광기를 획득하고, 「암류」는 더 이상 드로우 수를 감소시키지 않는다. 「암류」와 「자신의 죄」의 상한이 5로 증가한다."
   },
   RelicConfig_148525_Desc = {
-    Text = "턴 시작 시 부서의 맹세·오지에가 [Arg1] 포인트의 광기를 획득하고, 「암류」는 더 이상 드로우 수를 감소시키지 않습니다."
+    Text = "턴 시작 시 서약·오지에가 [Arg1]pt의 광기를 획득하고, 「암류」는 더 이상 드로우 수를 감소시키지 않는다. 「암류」와 「자신의 죄」의 상한이 5로 증가한다."
   },
   RelicConfig_148525_Name = {
-    Text = "<OrangeQuality:차원 영상·부서의 맹세·오지에>"
+    Text = "<OrangeQuality:차원 영상 · 서약·오지에>"
   },
   RelicConfig_149665_BattleDesc = {
     Text = "현재 환경이 「빙역」으로 간주됩니다.\n종북 대륙: 드로우 단계 후 손에 있는 행동력이 가장 높은 얼지 않은 명령 카드 2장에 <SlowIconKeywords:둔화> 1스택, <RetainIconKeywords:보존>을 부여합니다. 임의의 명령 카드가 <SlowIconKeywords:둔화>를 3스택 이상 보유할 때, 해당 카드의 <SlowIconKeywords:둔화>와 이번 전투에서 부여된 <RetainIconKeywords:보존>을 제거하고 「빙결」 상태로 만들며, <TempPowerKeywords2:강화> 25스택을 부여합니다."
@@ -2900,20 +2900,74 @@ local Text_RelicConfig = readonly({
   RelicConfig_149665_StoryDesc = {
     Text = "그것은 추위를 가져오는 것이 아니다.\n그것은 다만 대지에게 상기시킬 뿐이다, 겨울은 결코 떠난 적이 없다고."
   },
+  RelicConfig_150663_BattleDesc = {
+    Text = "탐색 시작 시 유물 상한+1, 현재 환경을 「빙역」으로 간주."
+  },
+  RelicConfig_150663_Desc = {
+    Text = "탐색 시작 시 유물 상한+1, 현재 환경을 「빙역」으로 간주."
+  },
+  RelicConfig_150663_Name = {
+    Text = "<OrangeQuality:빙역 결정핵>"
+  },
+  RelicConfig_150663_StoryDesc = {
+    Text = "그것은 추위를 가져오는 것이 아니다.\n그것은 다만 대지에게 상기시킬 뿐이다, 겨울은 결코 떠난 적이 없다고."
+  },
+  RelicConfig_151981_BattleDesc = {
+    Text = "손패 상한 +1. 전투 시작 시 <DerivativeCardKeywords_164:「가마솥」> 1장을 손패에 넣습니다. 턴 시작 시, 손패에 <DerivativeCardKeywords_164:「가마솥」>을 보유하고 있다면, 손패의 카드 1장을 소모하여 <DerivativeCardKeywords_164:「가마솥」>에 넣을 수 있습니다. 조제 조건을 충족하면 <DerivativeCardKeywords_164:「가마솥」>이(가) <DerivativeCardKeywords_165:「마법 물약」>(으)로 변합니다."
+  },
+  RelicConfig_151981_Desc = {
+    Text = "손패 상한 +1. 전투 시작 시 <DerivativeCardKeywords_164:「가마솥」> 1장을 손패에 넣습니다. 턴 시작 시, 손패에 <DerivativeCardKeywords_164:「가마솥」>을 보유하고 있다면, 손패의 카드 1장을 소모하여 <DerivativeCardKeywords_164:「가마솥」>에 넣을 수 있습니다. 조제 조건을 충족하면 <DerivativeCardKeywords_164:「가마솥」>이(가) <DerivativeCardKeywords_165:「마법 물약」>(으)로 변합니다."
+  },
+  RelicConfig_151981_Name = {
+    Text = "경찰 배지"
+  },
+  RelicConfig_151981_StoryDesc = {
+    Text = "천 년이 지나도록 아무도 이해하지 못했다. 혈월 아래 한밤의 숲에서 벌어지는 이야기에 마녀와 선지자가 있는데, 왜 굳이 경찰서장을 뽑는 선거가 필요한지를."
+  },
+  RelicConfig_152074_BattleDesc = {
+    Text = "턴 시작 시 및 광기 폭발 전개 후 「<Genesis_Ogier_Tips_1:질주>」 1중첩을 획득한다. 열쇠 지령을 2회 전개할 때마다 「<Genesis_Ogier_Tips_1:질주>」를 「<Genesis_Ogier_Tips_2:돌격>」으로 전환한다. 「<Genesis_Ogier_Tips_2:돌격>」이 처음 16중첩에 도달하면 「<Genesis_Ogier_Tips_2:돌격>」을 제거하고 「<Genesis_Ogier_Tips_3:영광을 향해 전진하라>」를 획득한다."
+  },
+  RelicConfig_152074_Desc = {
+    Text = "턴 시작 시 및 광기 폭발 전개 후 「<Genesis_Ogier_Tips_1:질주>」 1중첩을 획득한다. 열쇠 지령을 2회 전개할 때마다 「<Genesis_Ogier_Tips_1:질주>」를 「<Genesis_Ogier_Tips_2:돌격>」으로 전환한다. 「<Genesis_Ogier_Tips_2:돌격>」이 처음 16중첩에 도달하면 「<Genesis_Ogier_Tips_2:돌격>」을 제거하고 「<Genesis_Ogier_Tips_3:영광을 향해 전진하라>」를 획득한다."
+  },
+  RelicConfig_152074_Name = {
+    Text = "의전용 박차"
+  },
+  RelicConfig_152074_StoryDesc = {
+    Text = "금으로 도금한 왕이 친히 하사한 기사의 상징. 그러나 견습 기사인 그가 가질 수 있는 것은 은으로 만든 한 쌍뿐—— 도금의 가능성은, 이미 완전히 사라진 지 오래다."
+  },
+  RelicConfig_152481_BattleDesc = {
+    Text = "턴 시작 시 비비안은 광기를 [Arg1]pt 획득한다. <LianyaoKeywords:마법 물약 조제> 횟수 상한이 3에서 5로 증가한다. 전투 시작 시 <LianyaoKeywords:마법 물약 조제>를 1회 진행하고 <DerivativeCardKeywords_166:가마솥>의 카운트다운이 3 감소한다."
+  },
+  RelicConfig_152481_Desc = {
+    Text = "턴 시작 시 비비안은 광기를 [Arg1]pt 획득한다. <LianyaoKeywords:마법 물약 조제> 횟수 상한이 3에서 5로 증가한다. 전투 시작 시 <LianyaoKeywords:마법 물약 조제>를 1회 진행하고 <DerivativeCardKeywords_166:가마솥>의 카운트다운이 3 감소한다."
+  },
+  RelicConfig_152481_Name = {
+    Text = "<OrangeQuality:차원 영상·비비안>"
+  },
+  RelicConfig_153931_BattleDesc = {
+    Text = "턴 시작 시 머피가 [Arg1] 광기를 획득합니다. 머피의 「타격」 및 「방어」 사용 시 「희생」의 [Arg2]%를 임시 촉수 피해로 전환합니다. 턴마다 1번만 발동합니다."
+  },
+  RelicConfig_153931_Desc = {
+    Text = "턴 시작 시 머피가 [Arg1] 광기를 획득합니다. 머피의 「타격」 및 「방어」 사용 시 「희생」의 [Arg2]%를 임시 촉수 피해로 전환합니다. 턴마다 1번만 발동합니다."
+  },
+  RelicConfig_153931_Name = {
+    Text = "<OrangeQuality:차원 영상 · 머피>"
+  },
   RelicConfig_20164_BattleDesc = {
-    Text = "피해를 입힐 때마다 임시 <PowerIconKeywords:힘>을 [Arg1] 획득합니다. 최대 5번까지 중첩 가능하고, 최대 중첩에 도달했을 경우 <PowerIconKeywords:힘>을 [Arg1] 획득합니다."
+    Text = "능동 피해 또는 촉수 피해를 1회 줄 때마다 임시 <PowerIconKeywords:힘>을 [Arg1] 획득하며(최대 5스택), 스택이 최대치에 도달하면 <PowerIconKeywords:힘>을 [Arg1] 획득합니다."
   },
   RelicConfig_20164_Desc = {
-    Text = "피해를 입힐 때마다 임시 <PowerIconKeywords:힘>을 [Arg1] 획득합니다. 최대 5번까지 중첩 가능하고, 최대 중첩에 도달했을 경우 <PowerIconKeywords:힘>을 [Arg1] 획득합니다."
+    Text = "능동 피해 또는 촉수 피해를 1회 줄 때마다 임시 <PowerIconKeywords:힘>을 [Arg1] 획득하며(최대 5스택), 스택이 최대치에 도달하면 <PowerIconKeywords:힘>을 [Arg1] 획득합니다."
   },
   RelicConfig_20164_Name = {
     Text = "<OrangeQuality:시계추「미면」>"
   },
   RelicConfig_20165_BattleDesc = {
-    Text = "모든 깨어남체를 깨어남시킵니다. <ExaltIconKeywords:영지 깨어남> 후, 해당 깨어남체의 랜덤 명령 카드 2장을 손패에 추가하고, 「소모」와 「공허」를 부여합니다."
+    Text = "모든 각성체를 각성시킵니다. <ExaltIconKeywords:영지 각성> 후, 해당 각성체의 랜덤 명령 카드 2장을 손패에 추가하고, 「소모」와 「공허」를 부여합니다."
   },
   RelicConfig_20165_Desc = {
-    Text = "모든 깨어남체를 깨어남시킵니다. <ExaltIconKeywords:영지 깨어남> 후, 해당 깨어남체의 랜덤 명령 카드 2장을 손패에 추가하고, 「소모」와 「공허」를 부여합니다."
+    Text = "모든 각성체를 각성시킵니다. <ExaltIconKeywords:영지 각성> 후, 해당 각성체의 랜덤 명령 카드 2장을 손패에 추가하고, 「소모」와 「공허」를 부여합니다."
   },
   RelicConfig_20165_Name = {
     Text = "<OrangeQuality:그분의 신탁+>"
@@ -2922,7 +2976,7 @@ local Text_RelicConfig = readonly({
     Text = "그분께서 말씀하셨다, '두려워하지 말라' 라고."
   },
   RelicConfig_20166_BattleDesc = {
-    Text = "<ProficientInRealmsIconKeywords:영역 숙련>이 100 증가합니다. 매 턴 처음으로 사용한 카드를 버린 카드 더미에서 손패로 되돌립니다. 초차원 턴 시작 시, 해당 턴의 손패 상한이 5 증가하고, 모든 손패를 <NothingnessIconKeywords:공허>와 <DepleteIconKeywords:소모>를 추가하여 복제합니다."
+    Text = "<ProficientInRealmsIconKeywords:영역 숙련>이 100 증가합니다. 매 턴 처음으로 사용한 카드를 버린 카드 더미에서 손패로 되돌립니다. 초차원 턴 시작 시, 해당 턴의 손패 상한이 5 증가하고, 모든 손패를 공허와 소모를 추가하여 복제합니다."
   },
   RelicConfig_20166_Desc = {
     Text = "<ProficientInRealmsIconKeywords:영역 숙련> 100 상승. 각 턴에 사용한 첫 번째 카드를 버린 카드 더미에서 손으로 되돌립니다. 초차원 턴 시작 시, 해당 턴의 손패 상한이 5 증가하고 손패를 복제하며, 복제된 카드에 <NothingnessIconKeywords:공허>와 <DepleteIconKeywords:소모>를 추가합니다."
@@ -2961,10 +3015,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:시계추「용솟음」>"
   },
   RelicConfig_20170_BattleDesc = {
-    Text = "전투 시작 시, 모든 깨어남체가 50 광기를 획득하고, <DerivativeCardKeywords_1:「그림자의 메아리」> 2장을 손패에 추가합니다."
+    Text = "전투 시작 시, 모든 각성체가 50 광기를 획득하고, <DerivativeCardKeywords_1:「그림자의 메아리」> 2장을 손패에 추가합니다."
   },
   RelicConfig_20170_Desc = {
-    Text = "전투 시작 시, 모든 깨어남체가 50 광기를 획득하고, <DerivativeCardKeywords_1:「그림자의 메아리」> 2장을 손패에 추가합니다."
+    Text = "전투 시작 시, 모든 각성체가 50 광기를 획득하고, <DerivativeCardKeywords_1:「그림자의 메아리」> 2장을 손패에 추가합니다."
   },
   RelicConfig_20170_Name = {
     Text = "<OrangeQuality:통신 장비+>"
@@ -3012,7 +3066,7 @@ local Text_RelicConfig = readonly({
     Text = "획득 후 팀 피해 증폭이 원래 수치의 150%가 됩니다. 턴 시작 후 무작위 적에게 [Arg1] 포인트의 <FixedDamage:순수 피해>를 입히며, 이번 전투에서 은열쇠를 1번 사용할 때마다 피해 +[Arg2] 이 피해 증가는 팀 피해 증폭 보너스의 적용을 받습니다."
   },
   RelicConfig_20174_Name = {
-    Text = "<OrangeQuality:시계추 「유실타래」>"
+    Text = "<OrangeQuality:시계추 「유실」>"
   },
   RelicConfig_20175_BattleDesc = {
     Text = "<WeaknessIconKeywords:허약> 효과가 8% 증가하고, <VulnerabilityIconKeywords:취약> 효과가 25% 증가한다. <WeaknessIconKeywords:허약> 또는 <VulnerabilityIconKeywords:취약>을 부여할 때, 임시로 대상의 <PowerIconKeywords:힘>을 [Arg1]pt 빼앗는다."
@@ -3042,7 +3096,7 @@ local Text_RelicConfig = readonly({
     Text = "해당 유물 획득 시, 죽음 저항이 2배로 증가합니다. 피해를 입힌 후 목표에게 피해량 50%만큼의 <BleedingIconKeywords:출혈>을 부여합니다. 죽음 저항이 1회 발동할 때마다, 모든 적의 출혈을 즉시 1회 발동시킵니다."
   },
   RelicConfig_20177_Desc = {
-    Text = "해당 유물 획득 시, 죽음 저항이 2배로 증가합니다. 피해를 입힌 후 목표에게 피해량 50%만큼의 <BleedingIconKeywords:출혈>을 부여합니다. 죽음 저항이 1회 발동할 때마다, 모든 적의 출혈을 즉시 1회 발동시킵니다."
+    Text = "획득 시 죽음 저항이 2배가 됩니다. 능동 피해 또는 촉수 피해를 준 후, 대상에게 피해의 50%에 해당하는 <BleedingIconKeywords:출혈>을 추가로 부여합니다. 죽음 저항이 1회 발동할 때마다 모든 적의 출혈이 즉시 1회 발동합니다."
   },
   RelicConfig_20177_Name = {
     Text = "<OrangeQuality:시계추 「부활」>"
@@ -3081,10 +3135,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:시계추「역류」>"
   },
   RelicConfig_23689_BattleDesc = {
-    Text = "줍기 후 모든 깨어남체가 30포인트의 광기를 획득합니다. 매 1회 광기 폭발 시 1포인트 카운트 증가. 키오링 해제 후, [Arg1]포인트의 임시 경비, [Arg2]포인트의 임시 <PowerIconKeywords:힘>을 획득하고 모든 깨어남체가 6포인트의 광기를 획득하며, 모든 카운트를 소모해 각 카운트당 추가로 1회 효과가 발동됩니다."
+    Text = "획득 시 모든 각성체가 광기를 30 획득합니다. 광기 폭발을 1회 전개할 때마다 카운트가 1 증가합니다. 열쇠 지령을 전개한 후 임시 경비 [Arg1], 임시 <PowerIconKeywords:힘> [Arg2]를 획득하고 모든 각성체가 광기를 6 획득하며, 모든 카운트를 소모하여 카운트당 추가 1회 발동합니다."
   },
   RelicConfig_23689_Desc = {
-    Text = "줍기 후 모든 깨어남체가 30포인트의 광기를 획득합니다. 매 1회 광기 폭발 시 1포인트 카운트 증가. 키오링 해제 후, [Arg1]포인트의 임시 경비, [Arg2]포인트의 임시 <PowerIconKeywords:힘>을 획득하고 모든 깨어남체가 6포인트의 광기를 획득하며, 모든 카운트를 소모해 각 카운트당 추가로 1회 효과가 발동됩니다."
+    Text = "획득 시 모든 각성체가 광기를 30 획득합니다. 광기 폭발을 1회 전개할 때마다 카운트가 1 증가합니다. 열쇠 지령을 전개한 후 임시 경비 [Arg1], 임시 <PowerIconKeywords:힘> [Arg2]를 획득하고 모든 각성체가 광기를 6 획득하며, 모든 카운트를 소모하여 카운트당 추가 1회 발동합니다."
   },
   RelicConfig_23689_Name = {
     Text = "<OrangeQuality:시계추「축력」>"
@@ -3099,19 +3153,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:시계추「간격」>"
   },
   RelicConfig_23691_BattleDesc = {
-    Text = "피해를 5번 입힐 때마다 HP를 [Arg1] 회복합니다. HP를 잃을 때마다 촉수 피해가 [Arg2] 증가하고, 한 번에 [Arg3] 이상의 HP를 잃었을 경우 모든 촉수가 1번씩 공격합니다."
+    Text = "능동 피해 또는 촉수 피해를 5회 줄 때마다 HP를 [Arg1] 회복합니다. HP를 1회 잃을 때마다 촉수 피해 +[Arg2], 잃은 HP가 최대 HP의 10%를 초과하면 모든 촉수를 1회 격발합니다."
   },
   RelicConfig_23691_Desc = {
-    Text = "피해를 5번 입힐 때마다 HP를 [Arg1] 회복합니다. HP를 잃을 때마다 촉수 피해가 [Arg2] 증가하고, 한 번에 최대 HP의 10% 이상을 잃었을 경우 모든 촉수가 1번씩 공격합니다."
+    Text = "능동 피해 또는 촉수 피해를 5회 줄 때마다 HP를 [Arg1] 회복합니다. HP를 1회 잃을 때마다 촉수 피해 +[Arg2], 잃은 HP가 최대 HP의 10%를 초과하면 모든 촉수를 1회 격발합니다."
   },
   RelicConfig_23691_Name = {
     Text = "<OrangeQuality:시계추「조수」>"
   },
   RelicConfig_35135_BattleDesc = {
-    Text = "피해를 입힐 때마다 임시 <PowerIconKeywords:힘>을 [Arg1]pt 획득하고 임시 촉수 피해가 [Arg2]pt 증가한다. 턴마다 최대 12회 발동한다. 만약 1턴 내에 4회 피해를 입혔다면 모든 적에게 취약을 1스택 부여하고 실타래드를 [Arg3]pt 획득한다. 만약 8회 피해를 입혔다면 모든 적에게 허약을 1스택 부여하고 HP를 [Arg3]pt 회복한다."
+    Text = "능동 피해 또는 촉수 피해를 1회 줄 때마다 임시 <PowerIconKeywords:힘> [Arg1]과 임시 촉수 피해 [Arg2]를 획득하며, 턴마다 최대 12회 발동합니다. 1턴 내에 피해를 4회 주면 모든 적에게 취약을 1스택 부여하고 방어막을 [Arg3] 획득하며, 피해를 8회 주면 모든 적에게 허약을 1스택 부여하고 HP를 [Arg3] 회복합니다."
   },
   RelicConfig_35135_Desc = {
-    Text = "피해를 입힐 때마다 임시 <PowerIconKeywords:힘>을 [Arg1]pt 획득하고 임시 촉수 피해가 [Arg2]pt 증가한다. 턴마다 최대 12회 발동한다. 만약 1턴 내에 4회 피해를 입혔다면 모든 적에게 취약을 1스택 부여하고 실타래드를 [Arg3]pt 획득한다. 만약 8회 피해를 입혔다면 모든 적에게 허약을 1스택 부여하고 HP를 [Arg3]pt 회복한다."
+    Text = "능동 피해 또는 촉수 피해를 1회 줄 때마다 임시 <PowerIconKeywords:힘> [Arg1]과 임시 촉수 피해 [Arg2]를 획득하며, 턴마다 최대 12회 발동합니다. 1턴 내에 피해를 4회 주면 모든 적에게 취약을 1스택 부여하고 방어막을 [Arg3] 획득하며, 피해를 8회 주면 모든 적에게 허약을 1스택 부여하고 HP를 [Arg3] 회복합니다."
   },
   RelicConfig_35135_Name = {
     Text = "<OrangeQuality:시계추「도취」>"
@@ -3126,10 +3180,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:시계추「집요」>"
   },
   RelicConfig_35137_BattleDesc = {
-    Text = "카드를 1장 사용할 때마다 [Arg1]만큼의 일시적인<PowerIconKeywords:힘>을 획득하고 [Arg2]만큼의 HP를 회복하며, 주도 공격 후 [Arg2]만큼의 힘을 제거합니다. 깨어남체가 적 하나를 처치하면 30 광기를 얻습니다."
+    Text = "카드를 1장 사용할 때마다 [Arg1]만큼의 일시적인<PowerIconKeywords:힘>을 획득하고 [Arg2]만큼의 HP를 회복하며, 주도 공격 후 [Arg2]만큼의 힘을 제거합니다. 각성체가 적 하나를 처치하면 30 광기를 얻습니다."
   },
   RelicConfig_35137_Desc = {
-    Text = "카드를 1장 사용할 때마다 [Arg1]만큼의 일시적인<PowerIconKeywords:힘>을 획득하고 [Arg2]만큼의 HP를 회복하며, 주도 공격 후 [Arg2]만큼의 힘을 제거합니다. 깨어남체가 적 하나를 처치하면 30 광기를 얻습니다."
+    Text = "카드를 1장 사용할 때마다 [Arg1]만큼의 일시적인<PowerIconKeywords:힘>을 획득하고 [Arg2]만큼의 HP를 회복하며, 주도 공격 후 [Arg2]만큼의 힘을 제거합니다. 각성체가 적 하나를 처치하면 30 광기를 얻습니다."
   },
   RelicConfig_35137_Name = {
     Text = "<OrangeQuality:시계추「축적」>"
@@ -3144,19 +3198,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:시계추「만연」>"
   },
   RelicConfig_35139_BattleDesc = {
-    Text = "획득 후 파티의 피해 강화가 30% 증가합니다. 4번째 피해는 반드시 크리티컬로 발생하며, 크리티컬 피해가 50% 증가합니다. 만약 해당 공격으로 킬이 발생하면 5개의 검은 인장을 획득합니다."
+    Text = "획득 시 파티 피해 증폭이 30% 증가합니다. 주는 매 4번째 능동 피해 또는 촉수 피해는 반드시 크리티컬로 적중하며 크리티컬 피해가 50% 증가합니다. 해당 피해로 처치 시 검은 인장을 5 획득합니다."
   },
   RelicConfig_35139_Desc = {
-    Text = "획득 후 파티의 피해 강화가 30% 증가합니다. 4번째 피해는 반드시 크리티컬로 발생하며, 크리티컬 피해가 50% 증가합니다. 만약 해당 공격으로 킬이 발생하면 5개의 검은 인장을 획득합니다."
+    Text = "획득 시 파티 피해 증폭이 30% 증가합니다. 주는 매 4번째 능동 피해 또는 촉수 피해는 반드시 크리티컬로 적중하며 크리티컬 피해가 50% 증가합니다. 해당 피해로 처치 시 검은 인장을 5 획득합니다."
   },
   RelicConfig_35139_Name = {
     Text = "<OrangeQuality:시계추「종결」>"
   },
   RelicConfig_36823_BattleDesc = {
-    Text = "광기 폭발 후 1장의 카드를 뽑습니다. 카드 1장을 버릴 때마다 모든 깨어남체가 3점의 광기를 획득하며, 턴당 최대 15점입니다."
+    Text = "광기 폭발 후 1장의 카드를 뽑습니다. 카드 1장을 버릴 때마다 모든 각성체가 3점의 광기를 획득하며, 턴당 최대 15점입니다."
   },
   RelicConfig_36823_Desc = {
-    Text = "광기 폭발 후 1장의 카드를 뽑습니다. 카드 1장을 버릴 때마다 모든 깨어남체가 3점의 광기를 획득하며, 턴당 최대 15점입니다."
+    Text = "광기 폭발 후 1장의 카드를 뽑습니다. 카드 1장을 버릴 때마다 모든 각성체가 3점의 광기를 획득하며, 턴당 최대 15점입니다."
   },
   RelicConfig_36823_Name = {
     Text = "<OrangeQuality:시계추「왕래」>"
@@ -3171,10 +3225,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:시계추「불면」>"
   },
   RelicConfig_39302_BattleDesc = {
-    Text = "매 4번의 피해를 줄 때마다 <DerivativeCardKeywords_4:“영감”> 1장을 드로우 덱에 넣습니다. 매 턴 최대 3번까지 발동합니다. 광기 폭발을 방출한 후, 덱에서 모든 <DerivativeCardKeywords_4:“영감”>을 사용하고 소모합니다."
+    Text = "능동 또는 촉수 피해를 4회 줄 때마다 <DerivativeCardKeywords_4:「영감」> 1장을 드로우 덱에 셔플하며, 턴마다 최대 3회 발동한다. 광기 폭발 전개 후, 덱에 있는 모든 <DerivativeCardKeywords_4:「영감」>을 사용하고 소모한다."
   },
   RelicConfig_39302_Desc = {
-    Text = "매 4번의 피해를 줄 때마다 <DerivativeCardKeywords_4:“영감”> 1장을 드로우 덱에 넣습니다. 매 턴 최대 3번까지 발동합니다. 광기 폭발을 방출한 후, 덱에서 모든 <DerivativeCardKeywords_4:“영감”>을 사용하고 소모합니다."
+    Text = "능동 또는 촉수 피해를 4회 줄 때마다 <DerivativeCardKeywords_4:「영감」> 1장을 드로우 덱에 셔플하며, 턴마다 최대 3회 발동한다. 광기 폭발 전개 후, 덱에 있는 모든 <DerivativeCardKeywords_4:「영감」>을 사용하고 소모한다."
   },
   RelicConfig_39302_Name = {
     Text = "<OrangeQuality:시계추「미몽」>"
@@ -3183,16 +3237,16 @@ local Text_RelicConfig = readonly({
     Text = "현재 행동력이 홀수일 때, 추가로 [Arg2] 점의 임시 경계가 있는 것으로 간주합니다. 현재 행동력이 짝수일 때, 추가로 [Arg1] 점의 임시 <PowerIconKeywords:힘>과 [Arg3] 점의 임시 촉수 피해가 있는 것으로 간주합니다. 1개의 황금 유물을 소유할 때마다 해당 조물의 효과가 50% 증가하며, 1개의 저주받은 유물을 소유할 때마다 80% 증가합니다."
   },
   RelicConfig_39303_Desc = {
-    Text = "현재 행동력이 홀수일 때, 추가로 [Arg2] 점의 임시 <AlertIconKeywords:경계>를 보유한 것으로 간주합니다. 현재 행동력이 짝수일 때, 추가로 [Arg1] 점의 임시 <PowerIconKeywords:힘>과 [Arg3] 점의 임시 촉수 피해를 보유한 것으로 간주합니다. 황금 유물을 1개 보유할 때마다 해당 조물의 효과가 50% 증가하며, 저주받은 유물을 1개 보유할 때마다 80% 증가합니다."
+    Text = "현재 행동력이 홀수일 때, 추가로 [Arg2] 점의 임시 경계를 보유한 것으로 간주합니다. 현재 행동력이 짝수일 때, 추가로 [Arg1] 점의 임시 <PowerIconKeywords:힘>과 [Arg3] 점의 임시 촉수 피해를 보유한 것으로 간주합니다. 황금 유물을 1개 보유할 때마다 해당 조물의 효과가 50% 증가하며, 저주받은 유물을 1개 보유할 때마다 80% 증가합니다."
   },
   RelicConfig_39303_Name = {
     Text = "<OrangeQuality:시계추「경몽」>"
   },
   RelicConfig_44192_BattleDesc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 20의 광기를 획득합니다. 적용 시 최대 HP가 50% 감소합니다."
+    Text = "매 턴 시작 시 모든 각성체가 20의 광기를 획득합니다. 적용 시 최대 HP가 50% 감소합니다."
   },
   RelicConfig_44192_Desc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 20의 광기를 획득합니다. 적용 시 최대 HP가 50% 감소합니다."
+    Text = "매 턴 시작 시 모든 각성체가 20의 광기를 획득합니다. 적용 시 최대 HP가 50% 감소합니다."
   },
   RelicConfig_44192_Name = {
     Text = "<RedQuality:죄악·악몽의 표상>"
@@ -3201,10 +3255,10 @@ local Text_RelicConfig = readonly({
     Text = "방종으로 인한 깊은 잠은 욕망을 품고 있으며, 당신이 모르는 사이에 모든 것을 흡수합니다."
   },
   RelicConfig_44300_BattleDesc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 25점의 광기를 획득합니다. 줍기 시 최대 HP가 3배가 됩니다."
+    Text = "매 턴 시작 시 모든 각성체가 25점의 광기를 획득합니다. 줍기 시 최대 HP가 3배가 됩니다."
   },
   RelicConfig_44300_Desc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 25점의 광기를 획득합니다. 줍기 시 최대 HP가 3배가 됩니다."
+    Text = "매 턴 시작 시 모든 각성체가 25점의 광기를 획득합니다. 줍기 시 최대 HP가 3배가 됩니다."
   },
   RelicConfig_44300_Name = {
     Text = "<OrangeQuality:축복·악몽의 표상>"
@@ -3237,10 +3291,10 @@ local Text_RelicConfig = readonly({
     Text = "들어, 누군가 안에서 호출하고 있어."
   },
   RelicConfig_44594_BattleDesc = {
-    Text = "매 2턴마다 모든 적이 받는 피해가 2배로 증가하지만, 해당 턴 중 광기 폭발을 1회 사용할 때마다 모든 깨어남체를 1턴간 봉인하며, 자신에게 <VulnerabilityIconKeywords:취약>을 부여한다."
+    Text = "매 2턴마다 모든 적이 받는 피해가 2배로 증가하지만, 해당 턴 중 광기 폭발을 1회 사용할 때마다 모든 각성체를 1턴간 봉인하며, 자신에게 취약을 부여한다."
   },
   RelicConfig_44594_Desc = {
-    Text = "매 2턴마다 모든 적이 받는 피해가 2배로 증가하지만, 해당 턴 중 광기 폭발을 1회 사용할 때마다 모든 깨어남체를 1턴간 봉인하며, 자신에게 <VulnerabilityIconKeywords:취약>을 부여한다."
+    Text = "매 2턴마다 모든 적이 받는 피해가 2배로 증가하지만, 해당 턴 중 광기 폭발을 1회 사용할 때마다 모든 각성체를 1턴간 봉인하며, 자신에게 취약을 부여한다."
   },
   RelicConfig_44594_Name = {
     Text = "<RedQuality:여정의 유골>"
@@ -3285,10 +3339,10 @@ local Text_RelicConfig = readonly({
     Text = "욕심쟁이는 다른 사람을 물건으로 여기며, 다른 사람의 고통에서 자신의 쾌락을 취한다."
   },
   RelicConfig_44608_BattleDesc = {
-    Text = "영구적으로 <PowerIconKeywords:힘>을 [Arg1] 잃습니다. 피해를 입힐 때마다 HP를 [Arg2] 회복합니다. 턴마다 6번까지 발동합니다."
+    Text = "영구적으로 <ExhaustionIconKeywords:힘>을 [Arg1] 잃습니다. 피해를 입힐 때마다 HP를 [Arg2] 회복합니다. 턴마다 6번까지 발동합니다."
   },
   RelicConfig_44608_Desc = {
-    Text = "영구적으로 <PowerIconKeywords:힘>을 [Arg1] 잃습니다. 피해를 입힐 때마다 HP를 [Arg2] 회복합니다. 턴마다 6번까지 발동합니다."
+    Text = "영구적으로 <ExhaustionIconKeywords:힘>을 [Arg1] 잃습니다. 피해를 입힐 때마다 HP를 [Arg2] 회복합니다. 턴마다 6번까지 발동합니다."
   },
   RelicConfig_44608_Name = {
     Text = "<RedQuality:죄악·일곱 비늘의 키스>"
@@ -3405,10 +3459,10 @@ local Text_RelicConfig = readonly({
     Text = "모든 욕망은 이미 내려놓았습니다."
   },
   RelicConfig_44664_BattleDesc = {
-    Text = "획득 후 영구적으로 [Arg1] <PowerIconKeywords:힘>을 얻습니다. 피해를 줄 때마다 [Arg2]의 HP를 회복하며, 턴당 최대 6번까지 발동됩니다."
+    Text = "획득 시 영구적으로 [Arg1]의 <PowerIconKeywords:힘>을 얻는다. 능동 또는 촉수 피해를 줄 때마다 HP를 [Arg2] 회복하며, 턴마다 최대 6회 발동한다."
   },
   RelicConfig_44664_Desc = {
-    Text = "획득 후 영구적으로 [Arg1] <PowerIconKeywords:힘>을 얻습니다. 피해를 줄 때마다 [Arg2]의 HP를 회복하며, 턴당 최대 6번까지 발동됩니다."
+    Text = "획득 시 영구적으로 [Arg1]의 <PowerIconKeywords:힘>을 얻는다. 능동 또는 촉수 피해를 줄 때마다 HP를 [Arg2] 회복하며, 턴마다 최대 6회 발동한다."
   },
   RelicConfig_44664_Name = {
     Text = "<OrangeQuality:축복·일곱 비늘의 키스>"
@@ -3426,10 +3480,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:시계추「쌍둥이」>"
   },
   RelicConfig_50338_BattleDesc = {
-    Text = "전투 시작 시 모든 깨어남체의 <ExaltIconKeywords:영지 깨어남>을 덱에 셔플합니다. 제 6 턴 시작 후, 테이스는 매 턴 전투 지원을 제공합니다."
+    Text = "전투 시작 시 모든 각성체의 <ExaltIconKeywords:영지 각성>을 덱에 셔플합니다. 제 6 턴 시작 후, 테이스는 매 턴 전투 지원을 제공합니다."
   },
   RelicConfig_50338_Desc = {
-    Text = "전투 시작 시 모든 깨어남체의 <ExaltIconKeywords:영지 깨어남>을 덱에 셔플합니다. 제 6 턴 시작 후, 테이스는 매 턴 전투 지원을 제공합니다."
+    Text = "전투 시작 시 모든 각성체의 <ExaltIconKeywords:영지 각성>을 덱에 셔플합니다. 제 6 턴 시작 후, 테이스는 매 턴 전투 지원을 제공합니다."
   },
   RelicConfig_50338_Name = {
     Text = "<OrangeQuality:시계추 「미혹」>"
@@ -3459,37 +3513,37 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:시계추 「축복」>"
   },
   RelicConfig_50488_BattleDesc = {
-    Text = "턴이 끝날 때: 가장 낮은 광기의 깨어남체가 35pt의 광기를 획득합니다. 남은 HP가 50% 이상이면, [Arg1]pt의 <PowerIconKeywords:힘>을 획득합니다. 남은 HP가 50% 미만이면, [Arg2]pt의 HP를 회복합니다."
+    Text = "턴이 끝날 때: 가장 낮은 광기의 각성체가 35pt의 광기를 획득합니다. 남은 HP가 50% 이상이면, [Arg1]pt의 <PowerIconKeywords:힘>을 획득합니다. 남은 HP가 50% 미만이면, [Arg2]pt의 HP를 회복합니다."
   },
   RelicConfig_50488_Desc = {
-    Text = "턴 종료 시: 광기가 가장 낮은 깨어남체가 35의 광기를 획득합니다. 현재 HP가 50% 이상일 경우, [Arg1]pt의 <PowerIconKeywords:힘>을 획득합니다. 현재 HP이 50% 미만일 경우, [Arg2]pt의 HP을 회복합니다."
+    Text = "턴 종료 시: 광기가 가장 낮은 각성체가 35의 광기를 획득합니다. 현재 HP가 50% 이상일 경우, [Arg1]pt의 <PowerIconKeywords:힘>을 획득합니다. 현재 HP이 50% 미만일 경우, [Arg2]pt의 HP을 회복합니다."
   },
   RelicConfig_50488_Name = {
     Text = "<OrangeQuality:시계추 「균형」>"
   },
   RelicConfig_50489_BattleDesc = {
-    Text = "크리티컬 확률, 치명타 피해 100% 증가. 1회 피해를 줄 때마다, 모든 깨어남체의 크리티컬과 치명타 피해가 10% 감소, 최대 50%까지 감소. 1회 피해를 줄 때마다, 이번 턴에 발생하는 중독과 반격이 10% 증가, 최대 50%까지 증가."
+    Text = "크리티컬률, 크리티컬 피해가 100% 증가한다. 능동 또는 촉수 피해를 1회 줄 때마다 이번 턴 동안 모든 각성체의 크리티컬 및 치명타가 10% 감소하고, 가하는 중독과 반격이 10% 증가하며, 최대 5회 중첩된다."
   },
   RelicConfig_50489_Desc = {
-    Text = "크리티컬 확률 및 크리티컬 피해가 100% 증가합니다. 능동 피해 또는 촉수 피해를 입힐 때마다 모든 깨어남체의 크리티컬 확률과 크리티컬 피해가 10% 감소하며 (최대 50%), 중독과 반격 피해량이 10% 증가합니다 (최대 50%)."
+    Text = "크리티컬률, 크리티컬 피해가 100% 증가한다. 능동 또는 촉수 피해를 1회 줄 때마다 이번 턴 동안 모든 각성체의 크리티컬 및 치명타가 10% 감소하고, 가하는 중독과 반격이 10% 증가하며, 최대 5회 중첩된다."
   },
   RelicConfig_50489_Name = {
     Text = "<OrangeQuality:시계추 「물결」>"
   },
   RelicConfig_51686_BattleDesc = {
-    Text = "매번 이전 카드와 소속 깨어남체가 다른 명령 카드를 사용할 때마다 해당 깨어남체는 3pt의 광기를 얻고, 1층의 “활성”을 축적합니다. 10층이 축적되면 모든 “활성”을 초기화하고, 모든 깨어남체에게 소모가 있는 랜덤 명령 카드를 1장씩 손에 추가하며, 매 턴 최대 1회 적용됩니다."
+    Text = "매번 이전 카드와 소속 각성체가 다른 명령 카드를 사용할 때마다 해당 각성체는 3pt의 광기를 얻고, 1스택의 “활성”을 축적합니다. 10스택이 축적되면 모든 “활성”을 초기화하고, 모든 각성체에게 소모가 있는 랜덤 명령 카드를 1장씩 손에 추가하며, 매 턴 최대 1회 적용됩니다."
   },
   RelicConfig_51686_Desc = {
-    Text = "매번 이전 카드와 소속 깨어남체가 다른 명령 카드를 사용하면, 해당 깨어남체가 3pt의 광기를 얻고 1층의 “활성”을 축적합니다. 10층이 쌓이면 모든 “활성”을 초기화하고, 모든 깨어남체에게 행동력 소모가 1 감소하고 “소모” 효과가 있는 랜덤 명령 카드를 각각 1장 손에 넣습니다. 매 턴 최대 1회 적용됩니다."
+    Text = "매번 이전 카드와 소속 각성체가 다른 명령 카드를 사용하면, 해당 각성체가 3pt의 광기를 얻고 1스택의 “활성”을 축적합니다. 10스택이 쌓이면 모든 “활성”을 초기화하고, 모든 각성체에게 행동력 소모가 1 감소하고 “소모” 효과가 있는 랜덤 명령 카드를 각각 1장 손에 넣습니다. 매 턴 최대 1회 적용됩니다."
   },
   RelicConfig_51686_Name = {
     Text = "<OrangeQuality:시계추 「진화」>"
   },
   RelicConfig_51687_BattleDesc = {
-    Text = "비“타격”“방어”의 명령 카드를 사용한 후, 만약 이 카드가 파생 카드가 아닐 경우, 해당 깨어남체는 15pt의 광기를 획득하며, 매 턴 최대 5회까지 트리거할 수 있습니다. 매 턴 첫 번째 트리거 시, 사용한 카드를 다시 손으로 횟수합니다."
+    Text = "비“타격”“방어”의 명령 카드를 사용한 후, 만약 이 카드가 파생 카드가 아닐 경우, 해당 각성체는 15pt의 광기를 획득하며, 매 턴 최대 5회까지 트리거할 수 있습니다. 매 턴 첫 번째 트리거 시, 사용한 카드를 다시 손으로 횟수합니다."
   },
   RelicConfig_51687_Desc = {
-    Text = "비“타격”“방어”의 명령 카드를 사용한 후, 만약 이 카드가 파생 카드가 아닐 경우, 해당 깨어남체는 15pt의 광기를 획득하며, 매 턴 최대 5회까지 트리거할 수 있습니다. 매 턴 첫 번째 트리거 시, 사용한 카드를 다시 손으로 횟수합니다."
+    Text = "비“타격”“방어”의 명령 카드를 사용한 후, 만약 이 카드가 파생 카드가 아닐 경우, 해당 각성체는 15pt의 광기를 획득하며, 매 턴 최대 5회까지 트리거할 수 있습니다. 매 턴 첫 번째 트리거 시, 사용한 카드를 다시 손으로 횟수합니다."
   },
   RelicConfig_51687_Name = {
     Text = "<OrangeQuality:시계추 「투영」>"
@@ -3504,10 +3558,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:시계추 「온상」>"
   },
   RelicConfig_51689_BattleDesc = {
-    Text = "전투 시작 시, 3장의 랜덤 증상 카드를 덱에 추가합니다. 턴 시작 시, 1장의 카드를 뽑습니다. 증상 카드를 1장 사용할 때마다 2pt의 행동력을 얻습니다. 증상 카드를 1장 버릴 때마다 모든 깨어남체가 5pt의 광기를 획득하며, 매 턴 최대 5회까지 누적 발동할 수 있습니다."
+    Text = "전투 시작 시, 3장의 랜덤 증상 카드를 덱에 추가합니다. 턴 시작 시, 1장의 카드를 뽑습니다. 증상 카드를 1장 사용할 때마다 2pt의 행동력을 얻습니다. 증상 카드를 1장 버릴 때마다 모든 각성체가 5pt의 광기를 획득하며, 매 턴 최대 5회까지 누적 발동할 수 있습니다."
   },
   RelicConfig_51689_Desc = {
-    Text = "전투 시작 시, 3장의 랜덤 증상 카드를 덱에 추가합니다. 턴 시작 시, 1장의 카드를 뽑습니다. 증상 카드를 1장 사용할 때마다 2pt의 행동력을 획득합니다. 증상 카드를 1장 버릴 때마다 모든 깨어남체가 5pt의 광기를 획득하며, 매 턴 최대 5회까지 누적 발동할 수 있습니다."
+    Text = "전투 시작 시, 3장의 랜덤 증상 카드를 덱에 추가합니다. 턴 시작 시, 1장의 카드를 뽑습니다. 증상 카드를 1장 사용할 때마다 2pt의 행동력을 획득합니다. 증상 카드를 1장 버릴 때마다 모든 각성체가 5pt의 광기를 획득하며, 매 턴 최대 5회까지 누적 발동할 수 있습니다."
   },
   RelicConfig_51689_Name = {
     Text = "<OrangeQuality:시계추 「역병」>"
@@ -3570,10 +3624,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:신모의 비호>"
   },
   RelicConfig_57732_BattleDesc = {
-    Text = "모든 깨어남체의 크리티컬 확률이 15% 증가합니다. 레이크와 주사위의 랜덤 효과 최종 결과가 1 증가합니다."
+    Text = "모든 각성체의 크리티컬 확률이 15% 증가합니다. 레이크와 주사위의 랜덤 효과 최종 결과가 1 증가합니다."
   },
   RelicConfig_57732_Desc = {
-    Text = "모든 깨어남체의 크리티컬 확률이 15% 증가합니다. 레이크와 주사위의 랜덤 효과 최종 결과가 1 증가합니다."
+    Text = "모든 각성체의 크리티컬 확률이 15% 증가합니다. 레이크와 주사위의 랜덤 효과 최종 결과가 1 증가합니다."
   },
   RelicConfig_57732_Name = {
     Text = "<OrangeQuality:고급 행운의 외투>"
@@ -3630,10 +3684,10 @@ local Text_RelicConfig = readonly({
     Text = "고대의 죄악이 여기에 새겨져 있다."
   },
   RelicConfig_57737_BattleDesc = {
-    Text = "모든 깨어남체의 크리티컬 확률이 10% 증가합니다. 모든 레이크와 주사위의 랜덤 효과는 최저값이 나타나지 않습니다."
+    Text = "모든 각성체의 크리티컬 확률이 10% 증가합니다. 모든 레이크와 주사위의 랜덤 효과는 최저값이 나타나지 않습니다."
   },
   RelicConfig_57737_Desc = {
-    Text = "모든 깨어남체의 크리티컬 확률이 10% 증가합니다. 모든 레이크와 주사위의 랜덤 효과는 최저값이 나타나지 않습니다."
+    Text = "모든 각성체의 크리티컬 확률이 10% 증가합니다. 모든 레이크와 주사위의 랜덤 효과는 최저값이 나타나지 않습니다."
   },
   RelicConfig_57737_Name = {
     Text = "<OrangeQuality:행운의 외투>"
@@ -3642,10 +3696,10 @@ local Text_RelicConfig = readonly({
     Text = "고대의 죄악이 여기에 새겨져 있다."
   },
   RelicConfig_57791_BattleDesc = {
-    Text = "유물 상한 +1. 전투 시작 후 첫 다섯 턴 동안 각 턴 시작 시 하나의 유물을 얻습니다. “루비 브로치, 실타래올 마노, 구조 신호, 불운의 의식새, 시령배·매혹”."
+    Text = "유물 상한 +1. 전투 시작 후 첫 다섯 턴 동안 각 턴 시작 시 하나의 유물을 얻습니다. “루비 브로치, 실올 마노, 구조 신호, 불운의 의식새, 시령배·매혹”."
   },
   RelicConfig_57791_Desc = {
-    Text = "유물 상한 +1. 전투 시작 후 첫 다섯 턴 동안 각 턴 시작 시 하나의 유물을 얻습니다. “루비 브로치, 실타래올 마노, 구조 신호, 불운의 의식새, 시령배·매혹”."
+    Text = "유물 상한 +1. 전투 시작 후 첫 다섯 턴 동안 각 턴 시작 시 하나의 유물을 얻습니다. “루비 브로치, 실올 마노, 구조 신호, 불운의 의식새, 시령배·매혹”."
   },
   RelicConfig_57791_Name = {
     Text = "<OrangeQuality:시계추「가라앉은 보물」>"
@@ -3726,28 +3780,28 @@ local Text_RelicConfig = readonly({
     Text = "전설에 따르면 리모리아는 이 바다에 가라앉았습니다. 누가 침몰한 보물의 비밀을 찾는 것을 참을 수 있을까요?"
   },
   RelicConfig_58872_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨웁니다. 다음 5 턴 동안 매 턴 시작 시 하나의 유물(녹슨 버들잎 칼, 새식 휠 액슬, 우리의 집, 기괴한 후크클로우, 시령배·입신)을 획득합니다."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 깨웁니다. 다음 5 턴 동안 매 턴 시작 시 하나의 유물(녹슨 버들잎 칼, 새식 휠 액슬, 우리의 집, 기괴한 후크클로우, 시령배·입신)을 획득합니다."
   },
   RelicConfig_58872_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨웁니다. 다음 5 턴 동안 매 턴 시작 시 하나의 유물(녹슨 버들잎 칼, 새식 휠 액슬, 우리의 집, 기괴한 후크클로우, 시령배·입신)을 획득합니다."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 깨웁니다. 다음 5 턴 동안 매 턴 시작 시 하나의 유물(녹슨 버들잎 칼, 새식 휠 액슬, 우리의 집, 기괴한 후크클로우, 시령배·입신)을 획득합니다."
   },
   RelicConfig_58872_Name = {
     Text = "<OrangeQuality:시계추「비보 α」>"
   },
   RelicConfig_58873_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨웁니다. 다음 5 턴 동안, 매 턴 시작 시 하나의 유물을 획득하며, 「달콤한 잉크, 실타래성한 음반, 별빛의 술, 기예의 모자, 시령배·이용」 중 하나를 얻습니다."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 깨웁니다. 다음 5 턴 동안, 매 턴 시작 시 하나의 유물을 획득하며, 「달콤한 잉크, 실성한 음반, 별빛의 술, 기예의 모자, 시령배·이용」 중 하나를 얻습니다."
   },
   RelicConfig_58873_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨웁니다. 다음 5 턴 동안, 매 턴 시작 시 하나의 유물을 획득하며, 「달콤한 잉크, 실타래성한 음반, 별빛의 술, 기예의 모자, 시령배·이용」 중 하나를 얻습니다."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 깨웁니다. 다음 5 턴 동안, 매 턴 시작 시 하나의 유물을 획득하며, 「달콤한 잉크, 실성한 음반, 별빛의 술, 기예의 모자, 시령배·이용」 중 하나를 얻습니다."
   },
   RelicConfig_58873_Name = {
     Text = "<OrangeQuality:시계추「비보 β」>"
   },
   RelicConfig_59118_BattleDesc = {
-    Text = "턴 시작 시 1장의 “레이크의 행운의 주사위”를 획득하며, 주사위의 눈금이 +1됩니다. 턴 시작 시와 매번 주사위를 던진 후 모든 깨어남체는 4%의 크리티컬 피해를 획득하며, 최대 100%까지 획득할 수 있습니다."
+    Text = "턴 시작 시 1장의 “레이크의 행운의 주사위”를 획득하며, 주사위의 눈금이 +1됩니다. 턴 시작 시와 매번 주사위를 던진 후 모든 각성체는 4%의 크리티컬 피해를 획득하며, 최대 100%까지 획득할 수 있습니다."
   },
   RelicConfig_59118_Desc = {
-    Text = "턴 시작 시 1장의 “레이크의 행운의 주사위”를 획득하며, 주사위의 눈금이 +1됩니다. 턴 시작 시와 매번 주사위를 던진 후 모든 깨어남체는 4%의 크리티컬 피해를 획득하며, 최대 100%까지 획득할 수 있습니다."
+    Text = "턴 시작 시 1장의 “레이크의 행운의 주사위”를 획득하며, 주사위의 눈금이 +1됩니다. 턴 시작 시와 매번 주사위를 던진 후 모든 각성체는 4%의 크리티컬 피해를 획득하며, 최대 100%까지 획득할 수 있습니다."
   },
   RelicConfig_59118_Name = {
     Text = "<OrangeQuality:시계추「혼돈의 선물」>"
@@ -3768,10 +3822,10 @@ local Text_RelicConfig = readonly({
     Text = "기묘한 시대에서 꽃이야말로 인간의 첫 번째 관상자였다. \n움직이지 마세요, 그들은 조용한 전시물을 더 선호합니다."
   },
   RelicConfig_60723_BattleDesc = {
-    Text = "최대 행동력 1 증가하고, 턴 시작 시 추가로 1장의 카드를 뽑으며, 1장의 “협주의 교향”을 획득합니다. 연속으로 3번 사용한 명령 카드의 행동력이 같을 경우, 모든 깨어남체는 20pt의 광기를 획득하며, 턴 시작 시와 발동 후에 횟수가 초기화됩니다."
+    Text = "최대 행동력 1 증가하고, 턴 시작 시 추가로 1장의 카드를 뽑으며, 1장의 “협주의 교향”을 획득합니다. 연속으로 3번 사용한 명령 카드의 행동력이 같을 경우, 모든 각성체는 20pt의 광기를 획득하며, 턴 시작 시와 발동 후에 횟수가 초기화됩니다."
   },
   RelicConfig_60723_Desc = {
-    Text = "최대 행동력이 1 증가하고, 턴 시작 시 추가로 1장의 카드를 뽑으며, 1장의 “협주의 교향”을 획득합니다. 연속으로 3번 사용한 명령 카드의 행동력이 같을 경우, 모든 깨어남체가 20pt의 광기를 획득하며, 턴 시작 시와 발동 후에 횟수를 초기화합니다."
+    Text = "최대 행동력이 1 증가하고, 턴 시작 시 추가로 1장의 카드를 뽑으며, 1장의 “협주의 교향”을 획득합니다. 연속으로 3번 사용한 명령 카드의 행동력이 같을 경우, 모든 각성체가 20pt의 광기를 획득하며, 턴 시작 시와 발동 후에 횟수를 초기화합니다."
   },
   RelicConfig_60723_Name = {
     Text = "<OrangeQuality:악단의 지휘봉>"
@@ -3972,55 +4026,55 @@ local Text_RelicConfig = readonly({
     Text = "당신의 도움으로, 과학단은 누구도 살아남지 못했고, 당신은 자신을 위해 최대의 이익을 얻었습니다. 하지만 정말로 이 모든 것이 가치가 있었을까요？"
   },
   RelicConfig_65569_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남시킵니다. 이후 5턴 동안 매 턴 시작 시 하나의 유물을 획득합니다. 「통신 장비, 봄의 제사, 사제의 지팡이, 불운의 의식새, 시령배·투사」 중 하나를 얻습니다."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성시킵니다. 이후 5턴 동안 매 턴 시작 시 하나의 유물을 획득합니다. 「통신 장비, 봄의 제사, 사제의 지팡이, 불운의 의식새, 시령배·투사」 중 하나를 얻습니다."
   },
   RelicConfig_65569_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남시킵니다. 이후 5턴 동안 매 턴 시작 시 하나의 유물을 획득합니다. 「통신 장비, 봄의 제사, 사제의 지팡이, 불운의 의식새, 시령배·투사」 중 하나를 얻습니다."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성시킵니다. 이후 5턴 동안 매 턴 시작 시 하나의 유물을 획득합니다. 「통신 장비, 봄의 제사, 사제의 지팡이, 불운의 의식새, 시령배·투사」 중 하나를 얻습니다."
   },
   RelicConfig_65569_Name = {
     Text = "<OrangeQuality:시계추「비보 δ」>"
   },
   RelicConfig_65570_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남시킵니다. 이후 5턴 동안 매 턴 시작 시 하나를 획득합니다: “미사그 배지, 의사의 가방, 프로토타입 배터리, 의식 명각, 시령배·연화”."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성시킵니다. 이후 5턴 동안 매 턴 시작 시 하나를 획득합니다: “미사그 배지, 의사의 가방, 프로토타입 배터리, 의식 명각, 시령배·연화”."
   },
   RelicConfig_65570_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남시킵니다. 이후 5턴 동안 매 턴 시작 시 하나를 획득합니다: “미사그 배지, 의사의 가방, 프로토타입 배터리, 의식 명각, 시령배·연화”."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성시킵니다. 이후 5턴 동안 매 턴 시작 시 하나를 획득합니다: “미사그 배지, 의사의 가방, 프로토타입 배터리, 의식 명각, 시령배·연화”."
   },
   RelicConfig_65570_Name = {
     Text = "<OrangeQuality:시계추「비보 γ」>"
   },
   RelicConfig_66515_BattleDesc = {
-    Text = "전투 시작 시 행동력 상한이 1 증가하고, 모든 깨어남체를 깨어남한다. 이후 5턴 동안 매 턴 시작 시 하나의 유물을 획득하며, 「포트니 아침 신문, 미학 원리, 군중의 노래, 불완전한 얼굴, 시령배·왕래」 중 하나를 얻는다."
+    Text = "전투 시작 시 행동력 상한이 1 증가하고, 모든 각성체를 각성한다. 이후 5턴 동안 매 턴 시작 시 하나의 유물을 획득하며, 「포트니 아침 신문, 미학 원리, 군중의 노래, 불완전한 얼굴, 시령배·왕래」 중 하나를 얻는다."
   },
   RelicConfig_66515_Desc = {
-    Text = "전투 시작 시 행동력 상한이 1 증가하고, 모든 깨어남체를 깨어남한다. 이후 5턴 동안 매 턴 시작 시 하나의 유물을 획득하며, 「포트니 아침 신문, 미학 원리, 군중의 노래, 불완전한 얼굴, 시령배·왕래」 중 하나를 얻는다."
+    Text = "전투 시작 시 행동력 상한이 1 증가하고, 모든 각성체를 각성한다. 이후 5턴 동안 매 턴 시작 시 하나의 유물을 획득하며, 「포트니 아침 신문, 미학 원리, 군중의 노래, 불완전한 얼굴, 시령배·왕래」 중 하나를 얻는다."
   },
   RelicConfig_66515_Name = {
     Text = "<OrangeQuality:시계추「비보 ε」>"
   },
   RelicConfig_66518_BattleDesc = {
-    Text = "전투 시작 시, 연산력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
   },
   RelicConfig_66518_Desc = {
-    Text = "전투 시작 시, 연산력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
   },
   RelicConfig_66518_Name = {
     Text = "<OrangeQuality:시계추「기원 β」>"
   },
   RelicConfig_66519_BattleDesc = {
-    Text = "전투 시작 시, 연산력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
   },
   RelicConfig_66519_Desc = {
-    Text = "전투 시작 시, 연산력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
   },
   RelicConfig_66519_Name = {
     Text = "<OrangeQuality:시계추「기원 α」>"
   },
   RelicConfig_67690_BattleDesc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 25의 광기를 획득합니다. 획득 시 최대 HP가 1.5배 됩니다."
+    Text = "매 턴 시작 시 모든 각성체가 25의 광기를 획득합니다. 획득 시 최대 HP가 1.5배 됩니다."
   },
   RelicConfig_67690_Desc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 25의 광기를 획득합니다. 획득 시 최대 HP가 1.5배 됩니다."
+    Text = "매 턴 시작 시 모든 각성체가 25의 광기를 획득합니다. 획득 시 최대 HP가 1.5배 됩니다."
   },
   RelicConfig_67690_Name = {
     Text = "<OrangeQuality:축복·악몽의 표상β>"
@@ -4077,10 +4131,10 @@ local Text_RelicConfig = readonly({
     Text = "시간뿐만 아니라 공포와 고통도 물감을 변색시킬 수 있다."
   },
   RelicConfig_67793_BattleDesc = {
-    Text = "전투 시작 시, 모든 깨어남체가 50 광기를 획득하고, <DerivativeCardKeywords_1:「그림자의 메아리」> 2장을 손패에 추가합니다."
+    Text = "전투 시작 시, 모든 각성체가 50 광기를 획득하고, <DerivativeCardKeywords_1:「그림자의 메아리」> 2장을 손패에 추가합니다."
   },
   RelicConfig_67793_Desc = {
-    Text = "모든 깨어남체가 50 광기를 획득하고, <DerivativeCardKeywords_1:「그림자의 메아리」> 2장을 손패에 추가합니다."
+    Text = "모든 각성체가 50 광기를 획득하고, <DerivativeCardKeywords_1:「그림자의 메아리」> 2장을 손패에 추가합니다."
   },
   RelicConfig_67793_Name = {
     Text = "<OrangeQuality:통신 장비+β>"
@@ -4101,145 +4155,145 @@ local Text_RelicConfig = readonly({
     Text = "욕심은 자신의 잘못을 마음에 새기고 과거를 속죄하기 위해 노력합니다."
   },
   RelicConfig_67818_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67818_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67818_Name = {
     Text = "<OrangeQuality:「만상의 문 ε」>"
   },
   RelicConfig_67819_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67819_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67819_Name = {
     Text = "<OrangeQuality:「만상의 문 ζ」>"
   },
   RelicConfig_67820_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67820_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67820_Name = {
     Text = "<OrangeQuality:「만상의 문 θ」>"
   },
   RelicConfig_67821_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67821_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67821_Name = {
     Text = "<OrangeQuality:「만상의 문 γ」>"
   },
   RelicConfig_67822_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67822_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67822_Name = {
     Text = "<OrangeQuality:「만상의 문 α」>"
   },
   RelicConfig_67823_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67823_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67823_Name = {
     Text = "<OrangeQuality:「만상의 문 η」>"
   },
   RelicConfig_67824_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67824_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67824_Name = {
     Text = "<OrangeQuality:「만상의 문 δ」>"
   },
   RelicConfig_67825_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67825_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67825_Name = {
     Text = "<OrangeQuality:「만상의 문 β」>"
   },
   RelicConfig_67826_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67826_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 턴 시작 시, “유물” 또는 “지원” 중 하나를 랜덤으로 발견, 총 5번 발견."
   },
   RelicConfig_67826_Name = {
     Text = "<OrangeQuality:「만상의 문 ι」>"
   },
   RelicConfig_68651_BattleDesc = {
-    Text = "전투 시작 시 모든 깨어남체를 깨어남시키고, <DerivativeCardKeywords_84:「추억의 빛 - 미완성된 밀랍상」>을 손패에 추가하고, 모든 드로우 덱의 카드를 복사합니다. 턴마다 추가로 카드를 5장 뽑고, 행동력을 5 획득합니다. 「타격」 또는 「방어」를 사용한 후, [Arg1]의 방어막을 획득합니다."
+    Text = "전투 시작 시 모든 각성체를 각성시키고, <DerivativeCardKeywords_84:「추억의 빛 - 미완성된 밀랍상」>을 손패에 추가하고, 모든 드로우 덱의 카드를 복사합니다. 턴마다 추가로 카드를 5장 뽑고, 행동력을 5 획득합니다. 「타격」 또는 「방어」를 사용한 후, [Arg1]의 방어막을 획득합니다."
   },
   RelicConfig_68651_Desc = {
-    Text = "전투 시작 시 모든 깨어남체를 깨어남시키고, <DerivativeCardKeywords_84:「추억의 빛 - 미완성된 밀랍상」>을 손패에 추가하고, 모든 드로우 덱의 카드를 복사합니다. 턴마다 추가로 카드를 5장 뽑고, 행동력을 5 획득합니다. 「타격」 또는 「방어」를 사용한 후, [Arg1]의 방어막을 획득합니다."
+    Text = "전투 시작 시 모든 각성체를 각성시키고, <DerivativeCardKeywords_84:「추억의 빛 - 미완성된 밀랍상」>을 손패에 추가하고, 모든 드로우 덱의 카드를 복사합니다. 턴마다 추가로 카드를 5장 뽑고, 행동력을 5 획득합니다. 「타격」 또는 「방어」를 사용한 후, [Arg1]의 방어막을 획득합니다."
   },
   RelicConfig_68651_Name = {
     Text = "<OrangeQuality:「순은의 핵·공포」>"
   },
   RelicConfig_68652_BattleDesc = {
-    Text = "전투 시작 시 모든 깨어남체를 깨어남시키고, <DerivativeCardKeywords_85:“추억의 빛 - 변이의 심장”>을(를) 손에 추가합니다. 턴 시작 시, 원하는 손패를 버리고 같은 수의 카드를 드로우할 수 있습니다. 홀수 턴에는 [Arg1]pt의 임시 힘을 얻고, 「<DerivativeCardKeywords_97:“불굴의 전의 β”>」를 손에 넣습니다. 짝수 턴에는 [Arg2]pt의 임시 경계를 얻고, <DerivativeCardKeywords_98:“은신 β”>를 손에 넣습니다."
+    Text = "전투 시작 시 모든 각성체를 각성시키고, <DerivativeCardKeywords_85:“추억의 빛 - 변이의 심장”>을(를) 손에 추가합니다. 턴 시작 시, 원하는 손패를 버리고 같은 수의 카드를 드로우할 수 있습니다. 홀수 턴에는 [Arg1]pt의 임시 힘을 얻고, 「<DerivativeCardKeywords_97:“불굴의 전의 β”>」를 손에 넣습니다. 짝수 턴에는 [Arg2]pt의 임시 경계를 얻고, <DerivativeCardKeywords_98:“은신 β”>를 손에 넣습니다."
   },
   RelicConfig_68652_Desc = {
-    Text = "전투 시작 시 모든 깨어남체를 깨어남시키고, <DerivativeCardKeywords_85:“추억의 빛 - 변이의 심장”>을 손에 추가합니다. 턴 시작 시, 원하는 만큼의 손패를 버리고 같은 수만큼 카드를 뽑을 수 있습니다. 홀수 턴에는 [Arg1]pt의 임시 힘을 얻고, “<DerivativeCardKeywords_97:불굴의 전의 β」>를 손에 추가합니다. 짝수 턴에는 [Arg2]pt의 임시 경계를 얻고, <DerivativeCardKeywords_98:”은신 β”>을 손에 추가합니다."
+    Text = "전투 시작 시 모든 각성체를 각성시키고, <DerivativeCardKeywords_85:“추억의 빛 - 변이의 심장”>을 손에 추가합니다. 턴 시작 시, 원하는 만큼의 손패를 버리고 같은 수만큼 카드를 뽑을 수 있습니다. 홀수 턴에는 [Arg1]pt의 임시 힘을 얻고, “<DerivativeCardKeywords_97:불굴의 전의 β」>를 손에 추가합니다. 짝수 턴에는 [Arg2]pt의 임시 경계를 얻고, <DerivativeCardKeywords_98:”은신 β”>을 손에 추가합니다."
   },
   RelicConfig_68652_Name = {
     Text = "<OrangeQuality:「순은의 핵·한기」>"
   },
   RelicConfig_68653_BattleDesc = {
-    Text = "전투 시작 시 모든 깨어남체를 깨어남시키고, <DerivativeCardKeywords_83:“추억의 빛 - 순진한 보답”>을 손에 추가합니다. 모든 깨어남체는 매 턴 추가로 1회의 광기 폭발을 사용할 수 있으며, 광기 폭발을 사용한 후 적의 [Arg2] 점 힘을 감소시킵니다. 턴 시작 시, 모든 깨어남체가 [Arg1] 점의 광기를 획득합니다."
+    Text = "전투 시작 시 모든 각성체를 각성시키고, <DerivativeCardKeywords_83:“추억의 빛 - 순진한 보답”>을 손에 추가합니다. 모든 각성체는 매 턴 추가로 1회의 광기 폭발을 사용할 수 있으며, 광기 폭발을 사용한 후 적의 [Arg2] 점 힘을 감소시킵니다. 턴 시작 시, 모든 각성체가 [Arg1] 점의 광기를 획득합니다."
   },
   RelicConfig_68653_Desc = {
-    Text = "전투 시작 시 깨어남 모든 깨어남체를 깨어남시키고, <DerivativeCardKeywords_83:“추억의 빛 - 순진한 보답”>을 손에 추가합니다. 모든 깨어남체는 매 턴 추가로 1회의 광기 폭발을 사용할 수 있으며, 광기 폭발을 사용한 후 적의 [Arg2] 점 힘을 감소시킵니다. 턴 시작 시, 모든 깨어남체가 [Arg1] 점의 광기를 획득합니다."
+    Text = "전투 시작 시 각성 모든 각성체를 각성시키고, <DerivativeCardKeywords_83:“추억의 빛 - 순진한 보답”>을 손에 추가합니다. 모든 각성체는 매 턴 추가로 1회의 광기 폭발을 사용할 수 있으며, 광기 폭발을 사용한 후 적의 [Arg2] 점 힘을 감소시킵니다. 턴 시작 시, 모든 각성체가 [Arg1] 점의 광기를 획득합니다."
   },
   RelicConfig_68653_Name = {
     Text = "<OrangeQuality:「순은의 핵·비애」>"
   },
   RelicConfig_68654_BattleDesc = {
-    Text = "전투 시작 시 모든 깨어남체를 깨어남하고 <DerivativeCardKeywords_88:“추억의 빛 - 유토피아의 장막”>을 손에 넣습니다. 파티의 최대 손패 매수 +2, 은열쇠 에너지 저장 한도 +100％. 키령 해제 후, 모든 깨어남체의 임시 크리티컬 확률과 크리티컬 피해가 + [Arg1] % 증가하며, 최대 HP의 20％에 해당하는 방어막을 획득하고, 손패가 한도에 도달할 때까지 카드를 뽑습니다."
+    Text = "전투 시작 시 모든 각성체를 각성하고 <DerivativeCardKeywords_88:“추억의 빛 - 유토피아의 장막”>을 손에 넣습니다. 파티의 최대 손패 매수 +2, 은열쇠 에너지 저장 한도 +100％. 키령 해제 후, 모든 각성체의 임시 크리티컬 확률과 크리티컬 피해가 + [Arg1] % 증가하며, 최대 HP의 20％에 해당하는 방어막을 획득하고, 손패가 한도에 도달할 때까지 카드를 뽑습니다."
   },
   RelicConfig_68654_Desc = {
-    Text = "전투 시작 시 모든 깨어남체를 깨어남하고, <DerivativeCardKeywords_88:“추억의 빛 - 유토피아의 장막”>을 손에 넣습니다. 파티의 최대 손패 매수가 +2 되고, 은열쇠 에너지 저장 한도가 +100％ 증가합니다. 은열쇠를 해제한 후, 모든 깨어남체의 임시 크리티컬 확률과 크리티컬 피해가 + [Arg1] % 증가하며, 최대 HP의 20％에 해당하는 방어막을 얻고, 손패가 한도에 도달할 때까지 카드를 뽑습니다."
+    Text = "전투 시작 시 모든 각성체를 각성하고, <DerivativeCardKeywords_88:“추억의 빛 - 유토피아의 장막”>을 손에 넣습니다. 파티의 최대 손패 매수가 +2 되고, 은열쇠 에너지 저장 한도가 +100％ 증가합니다. 은열쇠를 해제한 후, 모든 각성체의 임시 크리티컬 확률과 크리티컬 피해가 + [Arg1] % 증가하며, 최대 HP의 20％에 해당하는 방어막을 얻고, 손패가 한도에 도달할 때까지 카드를 뽑습니다."
   },
   RelicConfig_68654_Name = {
     Text = "<OrangeQuality:「순은의 핵·광기」>"
   },
   RelicConfig_68655_BattleDesc = {
-    Text = "전투 시작 시 모든 깨어남체를 깨어남하고, <DerivativeCardKeywords_89:“추억의 빛 - 풍요의 씨앗”>을 손에 추가합니다. 턴 종료 시 남은 행동력을 보존하며 손패를 더 이상 버리지 않습니다. 1회의 능동 피해를 입힐 때마다 [Arg1]pt의 임시 힘과 [Arg2]pt의 방어막을 얻습니다."
+    Text = "전투 시작 시 모든 각성체를 각성하고, <DerivativeCardKeywords_89:“추억의 빛 - 풍요의 씨앗”>을 손에 추가합니다. 턴 종료 시 남은 행동력을 보존하며 손패를 더 이상 버리지 않습니다. 1회의 능동 피해를 입힐 때마다 [Arg1]pt의 임시 힘과 [Arg2]pt의 방어막을 얻습니다."
   },
   RelicConfig_68655_Desc = {
-    Text = "전투 시작 시 모든 깨어남체를 깨어남하고, <DerivativeCardKeywords_89:“추억의 빛 - 풍요의 씨앗”>을 손에 추가합니다. 턴 종료 시 남은 행동력을 보존하며 손패를 더 이상 버리지 않습니다. 1회의 능동 피해를 입힐 때마다 [Arg1]pt의 임시 힘과 [Arg2]pt의 방어막을 얻습니다."
+    Text = "전투 시작 시 모든 각성체를 각성하고, <DerivativeCardKeywords_89:“추억의 빛 - 풍요의 씨앗”>을 손에 추가합니다. 턴 종료 시 남은 행동력을 보존하며 손패를 더 이상 버리지 않습니다. 1회의 능동 피해를 입힐 때마다 [Arg1]pt의 임시 힘과 [Arg2]pt의 방어막을 얻습니다."
   },
   RelicConfig_68655_Name = {
     Text = "<OrangeQuality:「순은의 핵·탄생」>"
   },
   RelicConfig_68656_BattleDesc = {
-    Text = "전투 시작 시 모든 깨어남체를 깨어남시키고, <DerivativeCardKeywords_86:“추억의 빛 - 꿀 와인”>을 손에 추가합니다. 모든 깨어남체의 크리티컬 피해가 1.5배로 증가합니다. 턴 종료 시, 광기 폭발을 사용하지 않은 깨어남체는 [Arg1]pt의 광기를 얻습니다. 사용한 카드 수가 [Arg2]보다 적으면, 다음 턴에 2장의 카드를 뽑고 2pt의 행동력을 얻습니다."
+    Text = "전투 시작 시 모든 각성체를 각성시키고, <DerivativeCardKeywords_86:「추억의 빛 - 벌꿀주」>를 손에 추가한다. 모든 각성체의 크리티컬 피해는 1.5배가 된다. 턴 종료 시 광기 폭발을 사용하지 않은 각성체는 광기를 [Arg1]pt 획득한다. 카드 사용 수가 [Arg2] 미만일 경우에는, 다음 턴에 카드 2장을 뽑고 행동력을 2pt 획득한다."
   },
   RelicConfig_68656_Desc = {
-    Text = "전투 시작 시 모든 깨어남체를 깨어남시키고, <DerivativeCardKeywords_86:“추억의 빛 - 꿀 와인”>을 손에 추가합니다. 모든 깨어남체의 크리티컬 피해는 1.5배가 됩니다. 턴 종료 시 광기 폭발을 사용하지 않은 깨어남체는 [Arg1] 점의 광기를 획득합니다. 카드 사용 수가 [Arg2]보다 적으면, 다음 턴에 2장의 카드를 뽑고 2점의 행동력을 얻습니다."
+    Text = "전투 시작 시 모든 각성체를 각성시키고, <DerivativeCardKeywords_86:「추억의 빛 - 벌꿀주」>를 손에 추가한다. 모든 각성체의 크리티컬 피해는 1.5배가 된다. 턴 종료 시 광기 폭발을 사용하지 않은 각성체는 광기를 [Arg1]pt 획득한다. 카드 사용 수가 [Arg2] 미만일 경우에는, 다음 턴에 카드 2장을 뽑고 행동력을 2pt 획득한다."
   },
   RelicConfig_68656_Name = {
     Text = "<OrangeQuality:「순은의 핵·기이」>"
   },
   RelicConfig_68657_BattleDesc = {
-    Text = "전투 시작 시 모든 각성체를 각성시키고 <DerivativeCardKeywords_87:「추억의 빛 - 대행자의 심판」>을 손에 넣으며, 팀 피해 증폭이 2배가 됩니다. 플레이어가 가하는 허약 효과가 25%에서 50%로 증가하고, 매 턴 종료 시 최대 HP의 [Arg1]%에 해당하는 방어막을 획득하고 모든 적에게 자신의 방어막의 [Arg2]배에 해당하는 <FixedDamage:순수 피해>를 입힙니다."
+    Text = "전투 시작 시 모든 각성체를 각성시키고 <DerivativeCardKeywords_87:「추억의 빛 - 대행자의 심판」>을 손에 넣어, 파티 피해 증폭을 2배로 변하게 한다. 수호자가 가하는 허약 효과가 25%에서 50%로 증가하고, 매 턴 종료 시 최대 HP의 [Arg1]%에 해당하는 방어막을 획득하고 모든 적에게 자신의 방어막의 [Arg2]배에 해당하는 <FixedDamage:순수 피해>를 입힌다."
   },
   RelicConfig_68657_Desc = {
-    Text = "전투 시작 시 모든 각성체를 각성시키고 <DerivativeCardKeywords_87:「추억의 빛 - 대행자의 심판」>을 손에 넣으며, 팀 피해 증폭이 2배가 됩니다. 플레이어가 가하는 허약 효과가 25%에서 50%로 증가하고, 매 턴 종료 시 최대 HP의 [Arg1]%에 해당하는 방어막을 획득하고 모든 적에게 자신의 방어막의 [Arg2]배에 해당하는 <FixedDamage:순수 피해>를 입힙니다."
+    Text = "전투 시작 시 모든 각성체를 각성시키고 <DerivativeCardKeywords_87:「추억의 빛 - 대행자의 심판」>을 손에 넣어, 파티 피해 증폭을 2배로 변하게 한다. 수호자가 가하는 허약 효과가 25%에서 50%로 증가하고, 매 턴 종료 시 최대 HP의 [Arg1]%에 해당하는 방어막을 획득하고 모든 적에게 자신의 방어막의 [Arg2]배에 해당하는 <FixedDamage:순수 피해>를 입힌다."
   },
   RelicConfig_68657_Name = {
     Text = "<OrangeQuality:「순은의 핵·모독」>"
@@ -4257,55 +4311,55 @@ local Text_RelicConfig = readonly({
     Text = "그분은 문을 통해 나오시며, 유일하고 올바른 길을 밟으셨다."
   },
   RelicConfig_69319_BattleDesc = {
-    Text = "전투 시작 시, 연산력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
   },
   RelicConfig_69319_Desc = {
-    Text = "전투 시작 시, 연산력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
   },
   RelicConfig_69319_Name = {
     Text = "<OrangeQuality:시계추「기원 ε」>"
   },
   RelicConfig_69320_BattleDesc = {
-    Text = "전투 시작 시, 연산력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
   },
   RelicConfig_69320_Desc = {
-    Text = "전투 시작 시, 연산력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
   },
   RelicConfig_69320_Name = {
     Text = "<OrangeQuality:시계추「기원 γ」>"
   },
   RelicConfig_69321_BattleDesc = {
-    Text = "전투 시작 시, 연산력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
   },
   RelicConfig_69321_Desc = {
-    Text = "전투 시작 시, 연산력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 유물을 발견, 총 5회 발견."
   },
   RelicConfig_69321_Name = {
     Text = "<OrangeQuality:시계추「기원 δ」>"
   },
   RelicConfig_70042_BattleDesc = {
-    Text = "턴 시작 시 1pt의 “심연 원능”을 축적하고, “깊은 잠” 또는 “깨어남” 중 하나를 선택합니다. 깊은 잠: 추가로 1pt의 “심연 원능”을 축적합니다. 깨어남: 1/5/10pt의 “심연 원능”을 소모하여 툴루의 지원을 얻습니다. 소모한 “심연 원능”이 많을수록 툴루의 지원 효과가 강해집니다."
+    Text = "턴 시작 시 1pt의 “심연 원능”을 축적하고, “깊은 잠” 또는 “각성” 중 하나를 선택합니다. 깊은 잠: 추가로 1pt의 “심연 원능”을 축적합니다. 각성: 1/5/10pt의 “심연 원능”을 소모하여 툴루의 지원을 얻습니다. 소모한 “심연 원능”이 많을수록 툴루의 지원 효과가 강해집니다."
   },
   RelicConfig_70042_Desc = {
-    Text = "턴 시작 시 1pt의 “심연 원능”을 축적하고, “깊은 잠” 또는 “깨어남” 중 하나를 선택합니다. 깊은 잠: 추가로 1pt의 “심연 원능”을 축적합니다. 깨어남: 1/5/10pt의 “심연 원능”을 소모하여 툴루의 지원을 받습니다. 소모하는 “심연 원능”이 많을수록 툴루의 지원 효과가 강해집니다."
+    Text = "턴 시작 시 1pt의 “심연 원능”을 축적하고, “깊은 잠” 또는 “각성” 중 하나를 선택합니다. 깊은 잠: 추가로 1pt의 “심연 원능”을 축적합니다. 각성: 1/5/10pt의 “심연 원능”을 소모하여 툴루의 지원을 받습니다. 소모하는 “심연 원능”이 많을수록 툴루의 지원 효과가 강해집니다."
   },
   RelicConfig_70042_Name = {
     Text = "<OrangeQuality:신왕의 권능>"
   },
   RelicConfig_70084_BattleDesc = {
-    Text = "전투 시작 시, 모든 깨어남체의 “영지 깨어남”을 드로우 덱에 섞습니다."
+    Text = "전투 시작 시, 모든 각성체의 “영지 각성”을 드로우 덱에 섞습니다."
   },
   RelicConfig_70084_Desc = {
-    Text = "전투 시작 시, 모든 깨어남체의 “영지 깨어남”을 드로우 덱에 섞습니다."
+    Text = "전투 시작 시, 모든 각성체의 “영지 각성”을 드로우 덱에 섞습니다."
   },
   RelicConfig_70084_Name = {
-    Text = "<OrangeQuality:영지 깨어남>"
+    Text = "<OrangeQuality:영지 각성>"
   },
   RelicConfig_70700_BattleDesc = {
-    Text = "모든 깨어남체가 주는 기본 피해가 [Arg1]% 증가합니다."
+    Text = "모든 각성체가 주는 기본 피해가 [Arg1]% 증가합니다."
   },
   RelicConfig_70700_Desc = {
-    Text = "모든 깨어남체가 주는 기본 피해가 [Arg1]% 증가합니다."
+    Text = "모든 각성체가 주는 기본 피해가 [Arg1]% 증가합니다."
   },
   RelicConfig_70700_Name = {
     Text = "<WhiteQuality:울음 파이프>"
@@ -4314,10 +4368,10 @@ local Text_RelicConfig = readonly({
     Text = "이는 과연 증오의 산물인지, 아니면 복수의 결과인지?"
   },
   RelicConfig_70701_BattleDesc = {
-    Text = "턴 시작 시 모든 깨어남체가 [Arg1] 광기를 획득합니다."
+    Text = "턴 시작 시 모든 각성체가 [Arg1] 광기를 획득합니다."
   },
   RelicConfig_70701_Desc = {
-    Text = "턴 시작 시 모든 깨어남체가 [Arg1] 광기를 획득합니다."
+    Text = "턴 시작 시 모든 각성체가 [Arg1] 광기를 획득합니다."
   },
   RelicConfig_70701_Name = {
     Text = "<WhiteQuality:프로토타입 배터리>"
@@ -4338,10 +4392,10 @@ local Text_RelicConfig = readonly({
     Text = "두꺼우면서도 견고한 자물쇠는, 만약 키가 없다면 아마도 열기 어려울 것입니다. \n물론, 이것은 어떤 도둑에게는 별로 중요하지 않다."
   },
   RelicConfig_70703_BattleDesc = {
-    Text = "“타격”이 추가로 1회 [Arg1]% 깨어남체 공격력의 피해를 입히며, 턴당 최대 3회까지 발생합니다."
+    Text = "“타격”이 추가로 1회 [Arg1]% 각성체 공격력의 피해를 입히며, 턴당 최대 3회까지 발생합니다."
   },
   RelicConfig_70703_Desc = {
-    Text = "“타격”이 추가로 1회 [Arg1]% 깨어남체 공격력의 피해를 입히며, 턴당 최대 3회까지 발생합니다."
+    Text = "“타격”이 추가로 1회 [Arg1]% 각성체 공격력의 피해를 입히며, 턴당 최대 3회까지 발생합니다."
   },
   RelicConfig_70703_Name = {
     Text = "<WhiteQuality:녹슨 메스>"
@@ -4350,10 +4404,10 @@ local Text_RelicConfig = readonly({
     Text = "생체를 자르는 데 적합하지 않습니다."
   },
   RelicConfig_70704_BattleDesc = {
-    Text = "은열쇠를 사용해 깨어남한 후 모든 적에게 [Arg1] <IntoxicationIconKeywords:중독>을 부여하고 [Arg2] 은열쇠 에너지 획득합니다。"
+    Text = "은열쇠를 사용해 각성한 후 모든 적에게 [Arg1] <IntoxicationIconKeywords:중독>을 부여하고 [Arg2] 은열쇠 에너지 획득합니다。"
   },
   RelicConfig_70704_Desc = {
-    Text = "은열쇠를 사용해 깨어남한 후 모든 적에게 [Arg1] <IntoxicationIconKeywords:중독>을 부여하고 [Arg2] 은열쇠 에너지 획득합니다。"
+    Text = "은열쇠를 사용해 각성한 후 모든 적에게 [Arg1] <IntoxicationIconKeywords:중독>을 부여하고 [Arg2] 은열쇠 에너지 획득합니다。"
   },
   RelicConfig_70704_Name = {
     Text = "<OrangeQuality:의심스러운 연고+>"
@@ -4386,10 +4440,10 @@ local Text_RelicConfig = readonly({
     Text = "역병 —— 자연의 무의식적인 불안정한 상태의 우연한 표현."
   },
   RelicConfig_70707_BattleDesc = {
-    Text = "은열쇠 깨어남 후 모든 깨어남체가 광기 [Arg1]pt와 은열쇠 에너지 [Arg2] 획득."
+    Text = "은열쇠 각성 후 모든 각성체가 광기 [Arg1]pt와 은열쇠 에너지 [Arg2] 획득."
   },
   RelicConfig_70707_Desc = {
-    Text = "은열쇠 깨어남 후 모든 깨어남체가 광기 [Arg1]pt와 은열쇠 에너지 [Arg2] 획득."
+    Text = "은열쇠 각성 후 모든 각성체가 광기 [Arg1]pt와 은열쇠 에너지 [Arg2] 획득."
   },
   RelicConfig_70707_Name = {
     Text = "<OrangeQuality:월계수잎 소매단추+>"
@@ -4398,10 +4452,10 @@ local Text_RelicConfig = readonly({
     Text = "은제로 제작된 계엽 문양이 새겨진 소매단추입니다. \n정교하게 만들어져 반짝이는 광채를 띠며, 과거에는 두 아이의 우정을 담고 있었습니다."
   },
   RelicConfig_70708_BattleDesc = {
-    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 깨어남체와 유물이 입히는 <IntoxicationIconKeywords:중독> 효과가 [Arg2]% 증가합니다."
+    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 각성체와 유물이 입히는 <IntoxicationIconKeywords:중독> 효과가 [Arg2]% 증가합니다."
   },
   RelicConfig_70708_Desc = {
-    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 깨어남체와 유물이 입히는 <IntoxicationIconKeywords:중독> 효과가 [Arg2]% 증가합니다."
+    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 각성체와 유물이 입히는 <IntoxicationIconKeywords:중독> 효과가 [Arg2]% 증가합니다."
   },
   RelicConfig_70708_Name = {
     Text = "<OrangeQuality:먼지 낀 재봉틀+>"
@@ -4422,10 +4476,10 @@ local Text_RelicConfig = readonly({
     Text = "측정 가능한 시간입니다."
   },
   RelicConfig_70711_BattleDesc = {
-    Text = "은빛 열쇠를 깨어남한 후 [Arg1] <RetaliateIconKeywords:반격>과 [Arg2] 은열쇠 에너지 를 획득합니다."
+    Text = "은빛 열쇠를 각성한 후 [Arg1] <RetaliateIconKeywords:반격>과 [Arg2] 은열쇠 에너지 를 획득합니다."
   },
   RelicConfig_70711_Desc = {
-    Text = "은빛 열쇠를 깨어남한 후 [Arg1] <RetaliateIconKeywords:반격>과 [Arg2] 은열쇠 에너지 를 획득합니다."
+    Text = "은빛 열쇠를 각성한 후 [Arg1] <RetaliateIconKeywords:반격>과 [Arg2] 은열쇠 에너지 를 획득합니다."
   },
   RelicConfig_70711_Name = {
     Text = "<OrangeQuality:선현의 기록+>"
@@ -4434,10 +4488,10 @@ local Text_RelicConfig = readonly({
     Text = "“인간은 얼마나 어리석은가，단지 구시대적이라는 이유로 맹신한다.”"
   },
   RelicConfig_70712_BattleDesc = {
-    Text = "은빛 열쇠를 깨어남한 후 [Arg1] <PowerIconKeywords:힘>과 [Arg2] 은열쇠 에너지 를 획득합니다."
+    Text = "은빛 열쇠를 각성한 후 [Arg1] <PowerIconKeywords:힘>과 [Arg2] 은열쇠 에너지 를 획득합니다."
   },
   RelicConfig_70712_Desc = {
-    Text = "은빛 열쇠를 깨어남한 후 [Arg1] <PowerIconKeywords:힘>과 [Arg2] 은열쇠 에너지 를 획득합니다."
+    Text = "은빛 열쇠를 각성한 후 [Arg1] <PowerIconKeywords:힘>과 [Arg2] 은열쇠 에너지 를 획득합니다."
   },
   RelicConfig_70712_Name = {
     Text = "<WhiteQuality:우리의 집>"
@@ -4446,10 +4500,10 @@ local Text_RelicConfig = readonly({
     Text = "그들은 이전에 함께 있었고, 이후에도 항상 함께 있을 것입니다. 그들은 서로를 사랑하는 한 가족입니다."
   },
   RelicConfig_70713_BattleDesc = {
-    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실타래량에 대한 진홍색 용광로를 획득합니다."
+    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실량에 대한 진홍색 용광로를 획득합니다."
   },
   RelicConfig_70713_Desc = {
-    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실타래량에 대한 진홍색 용광로를 획득합니다."
+    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실량에 대한 진홍색 용광로를 획득합니다."
   },
   RelicConfig_70713_Name = {
     Text = "<WhiteQuality:녹슨 톱>"
@@ -4458,10 +4512,10 @@ local Text_RelicConfig = readonly({
     Text = "해부의사는 평생 아름다운 여자를 볼 수 없고, 오직 뼈 더미와 질병으로 인해 염증이 생긴 신경, 근육 및 조직만 볼 수 있다."
   },
   RelicConfig_70714_BattleDesc = {
-    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 깨어남체가 가하는 <RetaliateIconKeywords:반격>과 유물이 가하는 <RetaliateIconKeywords:반격>이 [Arg2]% 상승합니다."
+    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 각성체가 가하는 <RetaliateIconKeywords:반격>과 유물이 가하는 <RetaliateIconKeywords:반격>이 [Arg2]% 상승합니다."
   },
   RelicConfig_70714_Desc = {
-    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 깨어남체가 가하는 <RetaliateIconKeywords:반격>과 유물이 가하는 <RetaliateIconKeywords:반격>이 [Arg2]% 상승합니다."
+    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 각성체가 가하는 <RetaliateIconKeywords:반격>과 유물이 가하는 <RetaliateIconKeywords:반격>이 [Arg2]% 상승합니다."
   },
   RelicConfig_70714_Name = {
     Text = "<WhiteQuality:숨김 없는 전달자>"
@@ -4470,10 +4524,10 @@ local Text_RelicConfig = readonly({
     Text = "그것은 수많은 주동적이거나 수동적으로 말해진 비밀을 전달한다."
   },
   RelicConfig_70715_BattleDesc = {
-    Text = "은열쇠로 깨어남 후 [Arg1]장의 카드를 뽑고 [Arg2]의 은열쇠 에너지 획득."
+    Text = "은열쇠로 각성 후 [Arg1]장의 카드를 뽑고 [Arg2]의 은열쇠 에너지 획득."
   },
   RelicConfig_70715_Desc = {
-    Text = "은열쇠로 깨어남 후 [Arg1]장의 카드를 뽑고 [Arg2]의 은열쇠 에너지 획득."
+    Text = "은열쇠로 각성 후 [Arg1]장의 카드를 뽑고 [Arg2]의 은열쇠 에너지 획득."
   },
   RelicConfig_70715_Name = {
     Text = "<OrangeQuality:새 지갑+>"
@@ -4494,22 +4548,22 @@ local Text_RelicConfig = readonly({
     Text = "지시하는 것은 방향이 아니라 자기장입니다."
   },
   RelicConfig_70718_BattleDesc = {
-    Text = "「광기 폭발」 사용 후 모든 적에게 [Arg1] 포인트의 <FixedDamage:순수 피해>를 입히고, [Arg2]% <IntoxicationIconKeywords:중독>을 발동합니다."
+    Text = "「광기 폭발」 사용 후 전체 적에게 <FixedDamage:순수 피해>를 [Arg1]pt 입히고, <IntoxicationIconKeywords:중독>을 [Arg2]% 발동시킨다."
   },
   RelicConfig_70718_Desc = {
-    Text = "「광기 폭발」 사용 후 모든 적에게 아군 최대 HP의 [Arg2]%에 해당하는 <FixedDamage:순수 피해>를 1회 입히고, [Arg2]% <IntoxicationIconKeywords:중독>을 발동합니다."
+    Text = "「광기 폭발」 사용 후 전체 적에게 아군 최대 HP의 [Arg2]%에 해당하는 <FixedDamage:순수 피해>를 1회 입히고, <IntoxicationIconKeywords:중독>을 [Arg2]% 발동시킨다."
   },
   RelicConfig_70718_Name = {
     Text = "<WhiteQuality:라듐 턱뼈>"
   },
   RelicConfig_70718_StoryDesc = {
-    Text = "어느 수집가의 사설 전시실타래에 전시된 유골.\n수집가는 그 아름다운 형광에 매료되어 낮과 밤을 보내며 감상하다가 결국 말라 죽었고, 최종적으로 그것의 동류가 되었다."
+    Text = "어느 수집가의 사설 전시실에 전시된 유골.\n수집가는 그 아름다운 형광에 매료되어 낮과 밤을 보내며 감상하다가 결국 말라 죽었고, 최종적으로 그것의 동류가 되었다."
   },
   RelicConfig_70719_BattleDesc = {
-    Text = "턴 시작 시 모든 깨어남체가 [Arg1] 광기를 획득합니다."
+    Text = "턴 시작 시 모든 각성체가 [Arg1] 광기를 획득합니다."
   },
   RelicConfig_70719_Desc = {
-    Text = "턴 시작 시 모든 깨어남체가 [Arg1] 광기를 획득합니다."
+    Text = "턴 시작 시 모든 각성체가 [Arg1] 광기를 획득합니다."
   },
   RelicConfig_70719_Name = {
     Text = "<OrangeQuality:프로토타입 배터리+>"
@@ -4542,10 +4596,10 @@ local Text_RelicConfig = readonly({
     Text = "“그것은 역사를 바꾸었습니다.”"
   },
   RelicConfig_70722_BattleDesc = {
-    Text = "은빛 열쇠를 깨어남한 후 [Arg1] <PowerIconKeywords:힘>과 [Arg2] 은열쇠 에너지 를 획득합니다."
+    Text = "은빛 열쇠를 각성한 후 [Arg1] <PowerIconKeywords:힘>과 [Arg2] 은열쇠 에너지 를 획득합니다."
   },
   RelicConfig_70722_Desc = {
-    Text = "은빛 열쇠를 깨어남한 후 [Arg1] <PowerIconKeywords:힘>과 [Arg2] 은열쇠 에너지 를 획득합니다."
+    Text = "은빛 열쇠를 각성한 후 [Arg1] <PowerIconKeywords:힘>과 [Arg2] 은열쇠 에너지 를 획득합니다."
   },
   RelicConfig_70722_Name = {
     Text = "<OrangeQuality:우리의 집+>"
@@ -4578,10 +4632,10 @@ local Text_RelicConfig = readonly({
     Text = "어렴풋이 핏빛이 스며나온다."
   },
   RelicConfig_70725_BattleDesc = {
-    Text = "전투 시작 후, 모든 적에게 [Arg1] 층<WeaknessIconKeywords:약화>를 부여하며, 보스 전투 시 효과가 두 배로 적용됩니다. 모든 깨어남체의 기본 피해가 [Arg2]% 증가합니다."
+    Text = "전투 시작 후, 모든 적에게 [Arg1] 층<WeaknessIconKeywords:약화>를 부여하며, 보스 전투 시 효과가 두 배로 적용됩니다. 모든 각성체의 기본 피해가 [Arg2]% 증가합니다."
   },
   RelicConfig_70725_Desc = {
-    Text = "전투 시작 후, 모든 적에게 [Arg1] 층<WeaknessIconKeywords:약화>를 부여하며, 보스 전투 시 효과가 두 배로 적용됩니다. 모든 깨어남체의 기본 피해가 [Arg2]% 증가합니다."
+    Text = "전투 시작 후, 모든 적에게 [Arg1] 층<WeaknessIconKeywords:약화>를 부여하며, 보스 전투 시 효과가 두 배로 적용됩니다. 모든 각성체의 기본 피해가 [Arg2]% 증가합니다."
   },
   RelicConfig_70725_Name = {
     Text = "<OrangeQuality:악동+>"
@@ -4602,10 +4656,10 @@ local Text_RelicConfig = readonly({
     Text = "“어라, 포켓 워치가 멈췄네.”"
   },
   RelicConfig_70727_BattleDesc = {
-    Text = "턴 종료 시 [Arg1] HP을 회복합니다."
+    Text = "턴 종료 시 HP를 [Heal:Arg1] 회복한다."
   },
   RelicConfig_70727_Desc = {
-    Text = "턴 종료 시 [Arg1] HP을 회복합니다."
+    Text = "턴 종료 시 HP를 [Heal:Arg1] 회복한다."
   },
   RelicConfig_70727_Name = {
     Text = "<OrangeQuality:은혜의 피+>"
@@ -4614,10 +4668,10 @@ local Text_RelicConfig = readonly({
     Text = "그것은 달콤하고 부드러운 맛이 나며, 장미꽃 향기를 발산합니다."
   },
   RelicConfig_70728_BattleDesc = {
-    Text = "정해 자세를 사용하여 모든 적에게 [Arg1] 점의 일시적인 <PowerIconKeywords:힘>을 잃게 합니다. 3 턴 쿨다운."
+    Text = "정해 태세를 사용해 전체 적이 임시 <ExhaustionIconKeywords:힘>을 [Arg1]pt 잃게 한다. 재사용 대기 시간 3턴."
   },
   RelicConfig_70728_Desc = {
-    Text = "정해 자세를 사용하여 모든 적에게 [Arg1] 점의 일시적인 <PowerIconKeywords:힘>을 잃게 합니다. 3 턴 쿨다운."
+    Text = "정해 태세를 사용해 전체 적이 임시 <ExhaustionIconKeywords:힘>을 [Arg1]pt 잃게 한다. 재사용 대기 시간 3턴."
   },
   RelicConfig_70728_Name = {
     Text = "<OrangeQuality:무명의 의수+>"
@@ -4638,10 +4692,10 @@ local Text_RelicConfig = readonly({
     Text = "어렴풋이 핏빛이 스며나온다."
   },
   RelicConfig_70731_BattleDesc = {
-    Text = "적의 공격을 받을 때 해당 적에게 [Arg1] 포인트의 <FixedDamage:순수 피해>를 입히며, 이 피해는 [Arg2]% <RetaliateIconKeywords:반격> 보너스의 적용을 받습니다. 각 적마다 매 턴 최대 1번 발동합니다."
+    Text = "적의 공격을 받을 시 해당 적에게 <FixedDamage:순수 피해>를 [Arg1]pt 입히며, 이 피해는 <RetaliateIconKeywords:반격> 보너스를 [Arg2]% 적용받는다. 각 적마다 매 턴 최대 1번 발동할 수 있다."
   },
   RelicConfig_70731_Desc = {
-    Text = "적의 공격을 받을 때 해당 적에게 아군 최대 HP의 [Arg3]%에 해당하는 <FixedDamage:순수 피해>를 입히며, 이 피해는 [Arg2]% <RetaliateIconKeywords:반격> 보너스의 적용을 받습니다. 각 적마다 매 턴 최대 1번 발동합니다."
+    Text = "적의 공격을 받을 시 해당 적에게 아군 최대 HP의 [Arg3]%에 해당하는 <FixedDamage:순수 피해>를 입히며, 이 피해는 <RetaliateIconKeywords:반격> 보너스를 [Arg2]% 적용받는다. 각 적마다 매 턴 최대 1번 발동할 수 있다."
   },
   RelicConfig_70731_Name = {
     Text = "<OrangeQuality:의식용 단검+>"
@@ -4674,10 +4728,10 @@ local Text_RelicConfig = readonly({
     Text = "역병 —— 자연의 무의식적인 불안정한 상태의 우연한 표현."
   },
   RelicConfig_70734_BattleDesc = {
-    Text = "은열쇠를 사용하여 깨어남하면 모든 깨어남체의 기본 피해가 [Arg1]% 증가하고 [Arg2]은열쇠 에너지를 획득합니다."
+    Text = "은열쇠를 사용하여 각성하면 모든 각성체의 기본 피해가 [Arg1]% 증가하고 [Arg2]은열쇠 에너지를 획득합니다."
   },
   RelicConfig_70734_Desc = {
-    Text = "은열쇠를 사용하여 깨어남하면 모든 깨어남체의 기본 피해가 [Arg1]% 증가하고 [Arg2]은열쇠 에너지를 획득합니다."
+    Text = "은열쇠를 사용하여 각성하면 모든 각성체의 기본 피해가 [Arg1]% 증가하고 [Arg2]은열쇠 에너지를 획득합니다."
   },
   RelicConfig_70734_Name = {
     Text = "<WhiteQuality:신비한 성상의>"
@@ -4698,10 +4752,10 @@ local Text_RelicConfig = readonly({
     Text = "운명의 종언."
   },
   RelicConfig_70736_BattleDesc = {
-    Text = "정해 자세를 사용하여 모든 적에게 [Arg1] 점의 일시적인 <PowerIconKeywords:힘>을 잃게 합니다. 3 턴 쿨다운."
+    Text = "정해 자세를 사용하여 모든 적에게 [Arg1] 점의 일시적인 <ExhaustionIconKeywords:힘>을 잃게 합니다. 3 턴 쿨다운."
   },
   RelicConfig_70736_Desc = {
-    Text = "정해 자세를 사용하여 모든 적에게 [Arg1] 점의 일시적인 <PowerIconKeywords:힘>을 잃게 합니다. 3 턴 쿨다운."
+    Text = "정해 자세를 사용하여 모든 적에게 [Arg1] 점의 일시적인 <ExhaustionIconKeywords:힘>을 잃게 합니다. 3 턴 쿨다운."
   },
   RelicConfig_70736_Name = {
     Text = "<WhiteQuality:무명의 의수>"
@@ -4722,10 +4776,10 @@ local Text_RelicConfig = readonly({
     Text = "“두려워하지 마, 이건 그냥 마법이야.”"
   },
   RelicConfig_70738_BattleDesc = {
-    Text = "턴 종료 시 [Arg1] HP을 회복합니다."
+    Text = "턴 종료 시 HP를 [Heal:Arg1] 회복한다."
   },
   RelicConfig_70738_Desc = {
-    Text = "턴 종료 시 [Arg1] HP을 회복합니다."
+    Text = "턴 종료 시 HP를 [Heal:Arg1] 회복한다."
   },
   RelicConfig_70738_Name = {
     Text = "<WhiteQuality:은혜의 피>"
@@ -4734,10 +4788,10 @@ local Text_RelicConfig = readonly({
     Text = "그것은 달콤하고 부드러운 맛이 나며, 장미꽃 향기를 발산합니다."
   },
   RelicConfig_70739_BattleDesc = {
-    Text = "은빛 열쇠를 깨어남 후 [Arg1] 방어막과 [Arg2] 은열쇠 에너지 획득."
+    Text = "은빛 열쇠를 각성 후 [Arg1] 방어막과 [Arg2] 은열쇠 에너지 획득."
   },
   RelicConfig_70739_Desc = {
-    Text = "은빛 열쇠를 깨어남 후 [Arg1] 방어막과 [Arg2] 은열쇠 에너지 획득."
+    Text = "은빛 열쇠를 각성 후 [Arg1] 방어막과 [Arg2] 은열쇠 에너지 획득."
   },
   RelicConfig_70739_Name = {
     Text = "<WhiteQuality:나비 표본>"
@@ -4746,10 +4800,10 @@ local Text_RelicConfig = readonly({
     Text = "지금까지 그는 누군가에게 깊이 사랑받고 있다."
   },
   RelicConfig_70740_BattleDesc = {
-    Text = "은열쇠를 사용하여 깨어남하면 모든 깨어남체의 기본 피해가 [Arg1]% 증가하고 [Arg2]은열쇠 에너지를 획득합니다."
+    Text = "은열쇠를 사용하여 각성하면 모든 각성체의 기본 피해가 [Arg1]% 증가하고 [Arg2]은열쇠 에너지를 획득합니다."
   },
   RelicConfig_70740_Desc = {
-    Text = "은열쇠를 사용하여 깨어남하면 모든 깨어남체의 기본 피해가 [Arg1]% 증가하고 [Arg2]은열쇠 에너지를 획득합니다."
+    Text = "은열쇠를 사용하여 각성하면 모든 각성체의 기본 피해가 [Arg1]% 증가하고 [Arg2]은열쇠 에너지를 획득합니다."
   },
   RelicConfig_70740_Name = {
     Text = "<OrangeQuality:신비한 성상의+>"
@@ -4782,10 +4836,10 @@ local Text_RelicConfig = readonly({
     Text = "전해지는 바에 따르면, 조개류 등 섭취할 수 없는 동물들이 해양의 약 80%의 영양분을 흡수한다고 합니다."
   },
   RelicConfig_70743_BattleDesc = {
-    Text = "매 턴 첫 번째 <DevouredIconKeywords:흡수> 시, 다른 깨어남체가 [Arg1]만큼의 광기를 획득합니다."
+    Text = "매 턴 첫 번째 <DevouredIconKeywords:흡수> 시, 다른 각성체가 [Arg1]만큼의 광기를 획득합니다."
   },
   RelicConfig_70743_Desc = {
-    Text = "매 턴 첫 번째 <DevouredIconKeywords:흡수> 시, 다른 깨어남체가 [Arg1]만큼의 광기를 획득합니다."
+    Text = "매 턴 첫 번째 <DevouredIconKeywords:흡수> 시, 다른 각성체가 [Arg1]만큼의 광기를 획득합니다."
   },
   RelicConfig_70743_Name = {
     Text = "<WhiteQuality:황금빛 꿈나라>"
@@ -4794,10 +4848,10 @@ local Text_RelicConfig = readonly({
     Text = "변화의 날이 바로 당신의 죽음의 날입니다."
   },
   RelicConfig_70744_BattleDesc = {
-    Text = "비 파생 명령 카드를 사용한 후, 해당 카드의 연산력 소모를 2 줄이고 [Arg1] 장의 일시적 복제를 드로우 덱에 섞습니다. 3 턴 쿨다운."
+    Text = "비파생 명령 카드를 사용한 후, 해당 카드의 행동력 소모를 2 줄이고, 임시 복사본 [Arg1]장을 드로우 덱에 섞는다. 재사용 대기 시간 3턴."
   },
   RelicConfig_70744_Desc = {
-    Text = "비 파생 명령 카드를 사용한 후, 해당 카드의 연산력 소모를 2 줄이고 [Arg1] 장의 일시적 복제를 드로우 덱에 섞습니다. 3 턴 쿨다운."
+    Text = "비파생 명령 카드를 사용한 후, 해당 카드의 행동력 소모를 2 줄이고, 임시 복사본 [Arg1]장을 드로우 덱에 섞는다. 재사용 대기 시간 3턴."
   },
   RelicConfig_70744_Name = {
     Text = "<OrangeQuality:소리 없는 축음기+>"
@@ -4842,10 +4896,10 @@ local Text_RelicConfig = readonly({
     Text = "“두려워하지 마, 이건 그냥 마법이야.”"
   },
   RelicConfig_70748_BattleDesc = {
-    Text = "은빛 열쇠를 깨어남 후 [Arg1] 방어막과 [Arg2] 은열쇠 에너지 획득."
+    Text = "은빛 열쇠를 각성 후 [Arg1] 방어막과 [Arg2] 은열쇠 에너지 획득."
   },
   RelicConfig_70748_Desc = {
-    Text = "은빛 열쇠를 깨어남 후 [Arg1] 방어막과 [Arg2] 은열쇠 에너지 획득."
+    Text = "은빛 열쇠를 각성 후 [Arg1] 방어막과 [Arg2] 은열쇠 에너지 획득."
   },
   RelicConfig_70748_Name = {
     Text = "<OrangeQuality:나비 표본+>"
@@ -4878,10 +4932,10 @@ local Text_RelicConfig = readonly({
     Text = "운명의 흐름."
   },
   RelicConfig_70751_BattleDesc = {
-    Text = "은빛 열쇠를 깨어남 후 [Arg1] 행동력과 [Arg2] 은열쇠 에너지 획득."
+    Text = "은빛 열쇠를 각성 후 [Arg1] 행동력과 [Arg2] 은열쇠 에너지 획득."
   },
   RelicConfig_70751_Desc = {
-    Text = "은빛 열쇠를 깨어남 후 [Arg1] 행동력과 [Arg2] 은열쇠 에너지 획득."
+    Text = "은빛 열쇠를 각성 후 [Arg1] 행동력과 [Arg2] 은열쇠 에너지 획득."
   },
   RelicConfig_70751_Name = {
     Text = "<WhiteQuality:미사그 배지>"
@@ -4890,10 +4944,10 @@ local Text_RelicConfig = readonly({
     Text = "미사그 대학이 조사원에게 배포한 배지입니다. 이 배지는 착용자의 신분을 상징하는 것뿐만 아니라, 원격 통신이 가능한 도구이기도 합니다."
   },
   RelicConfig_70752_BattleDesc = {
-    Text = "은빛 열쇠를 깨어남한 후 [Arg1] <RetaliateIconKeywords:반격>과 [Arg2] 은열쇠 에너지 를 획득합니다."
+    Text = "은빛 열쇠를 각성한 후 [Arg1] <RetaliateIconKeywords:반격>과 [Arg2] 은열쇠 에너지 를 획득합니다."
   },
   RelicConfig_70752_Desc = {
-    Text = "은빛 열쇠를 깨어남한 후 [Arg1] <RetaliateIconKeywords:반격>과 [Arg2] 은열쇠 에너지 를 획득합니다."
+    Text = "은빛 열쇠를 각성한 후 [Arg1] <RetaliateIconKeywords:반격>과 [Arg2] 은열쇠 에너지 를 획득합니다."
   },
   RelicConfig_70752_Name = {
     Text = "<WhiteQuality:선현의 기록>"
@@ -4902,16 +4956,16 @@ local Text_RelicConfig = readonly({
     Text = "“인간은 얼마나 어리석은가，단지 구시대적이라는 이유로 맹신한다.”"
   },
   RelicConfig_70753_BattleDesc = {
-    Text = "전투 시작 후 모든 적에게 <VulnerabilityIconKeywords:취약>을 [Arg1]스택 부여하며, 보스전에서는 효과가 2배이다. 모든 깨어남체가 주는 기본 피해가 [Arg2]% 증가한다."
+    Text = "전투 시작 후 모든 적에게 <VulnerabilityIconKeywords:취약>을 [Arg1]스택 부여하며, 보스전에서는 효과가 2배이다. 모든 각성체가 주는 기본 피해가 [Arg2]% 증가한다."
   },
   RelicConfig_70753_Desc = {
-    Text = "전투 시작 후 모든 적에게 <VulnerabilityIconKeywords:취약>을 [Arg1]스택 부여하며, 보스전에서는 효과가 2배이다. 모든 깨어남체가 주는 기본 피해가 [Arg2]% 증가한다."
+    Text = "전투 시작 후 모든 적에게 <VulnerabilityIconKeywords:취약>을 [Arg1]스택 부여하며, 보스전에서는 효과가 2배이다. 모든 각성체가 주는 기본 피해가 [Arg2]% 증가한다."
   },
   RelicConfig_70753_Name = {
     Text = "<OrangeQuality:봄의 제전+>"
   },
   RelicConfig_70753_StoryDesc = {
-    Text = "밤의 웃음소리 속에서 카누의 실타래루엣이 호수 위를 자유롭게 미끄러졌다."
+    Text = "밤의 웃음소리 속에서 카누의 실루엣이 호수 위를 자유롭게 미끄러졌다."
   },
   RelicConfig_70754_BattleDesc = {
     Text = "매 턴 처음으로 직접 “태아”를 사용한 후, 해당 턴 내에서 능동 피해가 [Arg1]% 피해량의 <BleedingIconKeywords:출혈>을 일으킵니다."
@@ -4926,22 +4980,22 @@ local Text_RelicConfig = readonly({
     Text = "하나, 둘, 셋, 넷, 다섯."
   },
   RelicConfig_70755_BattleDesc = {
-    Text = "피해를 줄 때마다 [Arg1] 임시 <PowerIconKeywords:힘>을 획득하며, 턴당 최대 15번까지 발동됩니다."
+    Text = "능동 또는 촉수 피해를 줄 때마다 [Arg1]의 임시 <PowerIconKeywords:힘>을 획득하며, 턴마다 최대 15회 발동한다."
   },
   RelicConfig_70755_Desc = {
-    Text = "피해를 줄 때마다 [Arg1] 임시 <PowerIconKeywords:힘>을 획득하며, 턴당 최대 15번까지 발동됩니다."
+    Text = "능동 또는 촉수 피해를 줄 때마다 [Arg1]의 임시 <PowerIconKeywords:힘>을 획득하며, 턴마다 최대 15회 발동한다."
   },
   RelicConfig_70755_Name = {
-    Text = "<OrangeQuality:실타래올 마노+>"
+    Text = "<OrangeQuality:실올 마노+>"
   },
   RelicConfig_70755_StoryDesc = {
     Text = "일반적인 마노의 무늬일 거예요. 아마도."
   },
   RelicConfig_70756_BattleDesc = {
-    Text = "은열쇠 깨어남 후 행동력 [Arg1]pt와 은열쇠 에너지 [Arg2] 획득."
+    Text = "은열쇠 각성 후 행동력 [Arg1]pt와 은열쇠 에너지 [Arg2] 획득."
   },
   RelicConfig_70756_Desc = {
-    Text = "은열쇠 깨어남 후 행동력 [Arg1]pt와 은열쇠 에너지 [Arg2] 획득."
+    Text = "은열쇠 각성 후 행동력 [Arg1]pt와 은열쇠 에너지 [Arg2] 획득."
   },
   RelicConfig_70756_Name = {
     Text = "<OrangeQuality:미사그 배지+>"
@@ -4974,10 +5028,10 @@ local Text_RelicConfig = readonly({
     Text = "운명의 종언."
   },
   RelicConfig_70759_BattleDesc = {
-    Text = "전투 시작 후, 모든 적에게 [Arg1] 층<WeaknessIconKeywords:약화>를 부여하며, 보스 전투 시 효과가 두 배로 적용됩니다. 모든 깨어남체의 기본 피해가 [Arg2]% 증가합니다."
+    Text = "전투 시작 후, 모든 적에게 [Arg1] 층<WeaknessIconKeywords:약화>를 부여하며, 보스 전투 시 효과가 두 배로 적용됩니다. 모든 각성체의 기본 피해가 [Arg2]% 증가합니다."
   },
   RelicConfig_70759_Desc = {
-    Text = "전투 시작 후, 모든 적에게 [Arg1] 층<WeaknessIconKeywords:약화>를 부여하며, 보스 전투 시 효과가 두 배로 적용됩니다. 모든 깨어남체의 기본 피해가 [Arg2]% 증가합니다."
+    Text = "전투 시작 후, 모든 적에게 [Arg1] 층<WeaknessIconKeywords:약화>를 부여하며, 보스 전투 시 효과가 두 배로 적용됩니다. 모든 각성체의 기본 피해가 [Arg2]% 증가합니다."
   },
   RelicConfig_70759_Name = {
     Text = "<WhiteQuality:악동>"
@@ -4998,16 +5052,16 @@ local Text_RelicConfig = readonly({
     Text = "추출, 정제."
   },
   RelicConfig_70761_BattleDesc = {
-    Text = "전투 시작 후 모든 적에게 <VulnerabilityIconKeywords:취약>을 [Arg1]스택 부여하며, 보스전에서는 효과가 2배이다. 모든 깨어남체가 주는 기본 피해가 [Arg2]% 증가한다."
+    Text = "전투 시작 후 모든 적에게 <VulnerabilityIconKeywords:취약>을 [Arg1]스택 부여하며, 보스전에서는 효과가 2배이다. 모든 각성체가 주는 기본 피해가 [Arg2]% 증가한다."
   },
   RelicConfig_70761_Desc = {
-    Text = "전투 시작 후 모든 적에게 <VulnerabilityIconKeywords:취약>을 [Arg1]스택 부여하며, 보스전에서는 효과가 2배이다. 모든 깨어남체가 주는 기본 피해가 [Arg2]% 증가한다."
+    Text = "전투 시작 후 모든 적에게 <VulnerabilityIconKeywords:취약>을 [Arg1]스택 부여하며, 보스전에서는 효과가 2배이다. 모든 각성체가 주는 기본 피해가 [Arg2]% 증가한다."
   },
   RelicConfig_70761_Name = {
     Text = "<WhiteQuality:봄의 제전>"
   },
   RelicConfig_70761_StoryDesc = {
-    Text = "밤의 웃음소리 속에서 카누의 실타래루엣이 호수 위를 자유롭게 미끄러졌다."
+    Text = "밤의 웃음소리 속에서 카누의 실루엣이 호수 위를 자유롭게 미끄러졌다."
   },
   RelicConfig_70762_BattleDesc = {
     Text = "한 턴에 4번 “광기 폭발”을 방출하면 [Arg1] 행동력을 획득하고, 3턴의 재사용 대기시간 적용."
@@ -5034,10 +5088,10 @@ local Text_RelicConfig = readonly({
     Text = "두꺼우면서도 견고한 자물쇠는, 만약 키가 없다면 아마도 열기 어려울 것입니다. \n물론, 이것은 어떤 도둑에게는 별로 중요하지 않다."
   },
   RelicConfig_70764_BattleDesc = {
-    Text = "적의 공격을 받을 때 해당 적에게 [Arg1] 포인트의 <FixedDamage:순수 피해>를 입히며, 이 피해는 [Arg2]% <RetaliateIconKeywords:반격> 보너스의 적용을 받습니다. 각 적마다 매 턴 최대 1번 발동합니다."
+    Text = "적의 공격을 받을 시 해당 적에게 <FixedDamage:순수 피해>를 [Arg1]pt 입히며, 이 피해는 <RetaliateIconKeywords:반격> 보너스를 [Arg2]% 적용받는다. 각 적마다 매 턴 최대 1번 발동할 수 있다."
   },
   RelicConfig_70764_Desc = {
-    Text = "적의 공격을 받을 때 해당 적에게 아군 최대 HP의 [Arg3]%에 해당하는 <FixedDamage:순수 피해>를 입히며, 이 피해는 [Arg2]% <RetaliateIconKeywords:반격> 보너스의 적용을 받습니다. 각 적마다 매 턴 최대 1번 발동합니다."
+    Text = "적의 공격을 받을 시 해당 적에게 아군 최대 HP의 [Arg3]%에 해당하는 <FixedDamage:순수 피해>를 입히며, 이 피해는 <RetaliateIconKeywords:반격> 보너스를 [Arg2]% 적용받는다. 각 적마다 매 턴 최대 1번 발동할 수 있다."
   },
   RelicConfig_70764_Name = {
     Text = "<WhiteQuality:의식용 단검>"
@@ -5046,13 +5100,13 @@ local Text_RelicConfig = readonly({
     Text = "날이 굽어진 단검. 주로 제사 의식에 사용된다."
   },
   RelicConfig_70765_BattleDesc = {
-    Text = "피해를 줄 때마다 [Arg1] 임시 <PowerIconKeywords:힘>을 획득하며, 턴당 최대 15번까지 발동됩니다."
+    Text = "능동 또는 촉수 피해를 줄 때마다 [Arg1]의 임시 <PowerIconKeywords:힘>을 획득하며, 턴마다 최대 15회 발동한다."
   },
   RelicConfig_70765_Desc = {
-    Text = "피해를 줄 때마다 [Arg1] 임시 <PowerIconKeywords:힘>을 획득하며, 턴당 최대 15번까지 발동됩니다."
+    Text = "능동 또는 촉수 피해를 줄 때마다 [Arg1]의 임시 <PowerIconKeywords:힘>을 획득하며, 턴마다 최대 15회 발동한다."
   },
   RelicConfig_70765_Name = {
-    Text = "<WhiteQuality:실타래올 마노>"
+    Text = "<WhiteQuality:실올 마노>"
   },
   RelicConfig_70765_StoryDesc = {
     Text = "일반적인 마노의 무늬일 거예요. 아마도."
@@ -5070,10 +5124,10 @@ local Text_RelicConfig = readonly({
     Text = "기도의 손，견고한 주먹."
   },
   RelicConfig_70767_BattleDesc = {
-    Text = "소멸로 인해 가장 낮은 광기의 깨어남체가 [Arg1] 광기를 획득하며, 3 턴 쿨다운입니다."
+    Text = "소멸로 인해 가장 낮은 광기의 각성체가 [Arg1] 광기를 획득하며, 3 턴 쿨다운입니다."
   },
   RelicConfig_70767_Desc = {
-    Text = "소멸로 인해 가장 낮은 광기의 깨어남체가 [Arg1] 광기를 획득하며, 3 턴 쿨다운입니다."
+    Text = "소멸로 인해 가장 낮은 광기의 각성체가 [Arg1] 광기를 획득하며, 3 턴 쿨다운입니다."
   },
   RelicConfig_70767_Name = {
     Text = "<WhiteQuality:시간 벌레>"
@@ -5082,10 +5136,10 @@ local Text_RelicConfig = readonly({
     Text = "시계점과 곤충 박물관에 동시에 존재하는 포켓워치입니다. \n홍적 원년 이후, 대학의 소장품으로 편입되었습니다."
   },
   RelicConfig_70768_BattleDesc = {
-    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 깨어남체가 가하는 <RetaliateIconKeywords:반격>과 유물이 가하는 <RetaliateIconKeywords:반격>이 [Arg2]% 상승합니다."
+    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 각성체가 가하는 <RetaliateIconKeywords:반격>과 유물이 가하는 <RetaliateIconKeywords:반격>이 [Arg2]% 상승합니다."
   },
   RelicConfig_70768_Desc = {
-    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 깨어남체가 가하는 <RetaliateIconKeywords:반격>과 유물이 가하는 <RetaliateIconKeywords:반격>이 [Arg2]% 상승합니다."
+    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 각성체가 가하는 <RetaliateIconKeywords:반격>과 유물이 가하는 <RetaliateIconKeywords:반격>이 [Arg2]% 상승합니다."
   },
   RelicConfig_70768_Name = {
     Text = "<OrangeQuality:숨김 없는 전달자+>"
@@ -5118,10 +5172,10 @@ local Text_RelicConfig = readonly({
     Text = "지시하는 것은 방향이 아니라 자기장입니다."
   },
   RelicConfig_70771_BattleDesc = {
-    Text = "“타격”은 추가로 2회 [Arg1]% 깨어남체 공격력의 피해를 입혀, 턴당 최대 3회까지 발동됩니다."
+    Text = "“타격”은 추가로 2회 [Arg1]% 각성체 공격력의 피해를 입혀, 턴당 최대 3회까지 발동됩니다."
   },
   RelicConfig_70771_Desc = {
-    Text = "“타격”은 추가로 2회 [Arg1]% 깨어남체 공격력의 피해를 입혀, 턴당 최대 3회까지 발동됩니다."
+    Text = "“타격”은 추가로 2회 [Arg1]% 각성체 공격력의 피해를 입혀, 턴당 최대 3회까지 발동됩니다."
   },
   RelicConfig_70771_Name = {
     Text = "<OrangeQuality:녹슨 메스+>"
@@ -5130,10 +5184,10 @@ local Text_RelicConfig = readonly({
     Text = "생체를 자르는 데 적합하지 않습니다."
   },
   RelicConfig_70772_BattleDesc = {
-    Text = "은열쇠로 깨어남 후 [Arg1]장의 카드를 뽑고 [Arg2]의 은열쇠 에너지 획득."
+    Text = "은열쇠로 각성 후 [Arg1]장의 카드를 뽑고 [Arg2]의 은열쇠 에너지 획득."
   },
   RelicConfig_70772_Desc = {
-    Text = "은열쇠로 깨어남 후 [Arg1]장의 카드를 뽑고 [Arg2]의 은열쇠 에너지 획득."
+    Text = "은열쇠로 각성 후 [Arg1]장의 카드를 뽑고 [Arg2]의 은열쇠 에너지 획득."
   },
   RelicConfig_70772_Name = {
     Text = "<WhiteQuality:새 지갑>"
@@ -5142,16 +5196,16 @@ local Text_RelicConfig = readonly({
     Text = "미사그 대학의 문장이 새겨진 가죽 지갑입니다. \n지금은 비어 있어 아무것도 없습니다."
   },
   RelicConfig_70774_BattleDesc = {
-    Text = "매 턴 처음 5번의 피해량이 [Arg1]% 증가합니다."
+    Text = "턴마다 처음 5회 가하는 능동 또는 촉수 피해가 [Arg1]% 증가한다."
   },
   RelicConfig_70774_Desc = {
-    Text = "매 턴 처음 5번의 피해량이 [Arg1]% 증가합니다."
+    Text = "턴마다 처음 5회 가하는 능동 또는 촉수 피해가 [Arg1]% 증가한다."
   },
   RelicConfig_70774_Name = {
     Text = "<WhiteQuality:시력 교정기>"
   },
   RelicConfig_70774_StoryDesc = {
-    Text = "누군가가 그것을 통해 진실타래을 찾았습니다."
+    Text = "누군가가 그것을 통해 진실을 찾았습니다."
   },
   RelicConfig_70776_BattleDesc = {
     Text = "전투 시작 시 [Arg1] <RetaliateIconKeywords:반격> 획득, 리더 전투 효과 두 배."
@@ -5166,10 +5220,10 @@ local Text_RelicConfig = readonly({
     Text = "오염된 액체를 구분할 수 없습니다."
   },
   RelicConfig_70777_BattleDesc = {
-    Text = "한 턴 내에 4장의 다른 웨이크업 바디에 속한 명령 카드를 사용하면 모든 깨어남이 [Arg1] 광기를 획득하며, 3턴 쿨다운."
+    Text = "한 턴 내에 4장의 다른 웨이크업 바디에 속한 명령 카드를 사용하면 모든 각성이 [Arg1] 광기를 획득하며, 3턴 쿨다운."
   },
   RelicConfig_70777_Desc = {
-    Text = "한 턴 내에 4장의 다른 웨이크업 바디에 속한 명령 카드를 사용하면 모든 깨어남이 [Arg1] 광기를 획득하며, 3턴 쿨다운."
+    Text = "한 턴 내에 4장의 다른 웨이크업 바디에 속한 명령 카드를 사용하면 모든 각성이 [Arg1] 광기를 획득하며, 3턴 쿨다운."
   },
   RelicConfig_70777_Name = {
     Text = "<WhiteQuality:이름 없는 신의 베일>"
@@ -5190,10 +5244,10 @@ local Text_RelicConfig = readonly({
     Text = "추출, 정제."
   },
   RelicConfig_70779_BattleDesc = {
-    Text = "은열쇠를 사용해 깨어남한 후 모든 적에게 [Arg1] <IntoxicationIconKeywords:중독>을 부여하고 [Arg2] 은열쇠 에너지 획득합니다。"
+    Text = "은열쇠를 사용해 각성한 후 모든 적에게 [Arg1] <IntoxicationIconKeywords:중독>을 부여하고 [Arg2] 은열쇠 에너지 획득합니다。"
   },
   RelicConfig_70779_Desc = {
-    Text = "은열쇠를 사용해 깨어남한 후 모든 적에게 [Arg1] <IntoxicationIconKeywords:중독>을 부여하고 [Arg2] 은열쇠 에너지 획득합니다。"
+    Text = "은열쇠를 사용해 각성한 후 모든 적에게 [Arg1] <IntoxicationIconKeywords:중독>을 부여하고 [Arg2] 은열쇠 에너지 획득합니다。"
   },
   RelicConfig_70779_Name = {
     Text = "<WhiteQuality:의심스러운 연고>"
@@ -5226,10 +5280,10 @@ local Text_RelicConfig = readonly({
     Text = "기도의 손，견고한 주먹."
   },
   RelicConfig_70782_BattleDesc = {
-    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실타래량에 대한 진홍색 용광로를 획득합니다."
+    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실량에 대한 진홍색 용광로를 획득합니다."
   },
   RelicConfig_70782_Desc = {
-    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실타래량에 대한 진홍색 용광로를 획득합니다."
+    Text = "HP을 잃을 때마다 [Arg1]%의 HP 손실량에 대한 진홍색 용광로를 획득합니다."
   },
   RelicConfig_70782_Name = {
     Text = "<OrangeQuality:녹슨 톱+>"
@@ -5238,16 +5292,16 @@ local Text_RelicConfig = readonly({
     Text = "해부의사는 평생 아름다운 여자를 볼 수 없고, 오직 뼈 더미와 질병으로 인해 염증이 생긴 신경, 근육 및 조직만 볼 수 있다."
   },
   RelicConfig_70783_BattleDesc = {
-    Text = "매 턴 처음 5번의 피해량이 [Arg1]% 증가합니다."
+    Text = "턴마다 처음 5회 가하는 능동 또는 촉수 피해가 [Arg1]% 증가한다."
   },
   RelicConfig_70783_Desc = {
-    Text = "매 턴 처음 5번의 피해량이 [Arg1]% 증가합니다."
+    Text = "턴마다 처음 5회 가하는 능동 또는 촉수 피해가 [Arg1]% 증가한다."
   },
   RelicConfig_70783_Name = {
     Text = "<OrangeQuality:시력 교정기+>"
   },
   RelicConfig_70783_StoryDesc = {
-    Text = "누군가가 그것을 통해 진실타래을 찾았습니다."
+    Text = "누군가가 그것을 통해 진실을 찾았습니다."
   },
   RelicConfig_70784_BattleDesc = {
     Text = "매번 카드가 초원공간에 들어갈 때, 해당 카드의 소유자가 다른 초원공간의 카드 소유자와 다르다면 [Arg1] 장의 <DerivativeCardKeywords_4:“영감”>을 손에 넣습니다."
@@ -5262,10 +5316,10 @@ local Text_RelicConfig = readonly({
     Text = "무상한 운명과는 달리, 별들이 자신의 운행 법칙을 가지고 있다."
   },
   RelicConfig_70785_BattleDesc = {
-    Text = "한 턴 내에 4장의 다른 웨이크업 바디에 속한 명령 카드를 사용하면 모든 깨어남이 [Arg1] 광기를 획득하며, 3턴 쿨다운."
+    Text = "한 턴 내에 4장의 다른 웨이크업 바디에 속한 명령 카드를 사용하면 모든 각성이 [Arg1] 광기를 획득하며, 3턴 쿨다운."
   },
   RelicConfig_70785_Desc = {
-    Text = "한 턴 내에 4장의 다른 웨이크업 바디에 속한 명령 카드를 사용하면 모든 깨어남이 [Arg1] 광기를 획득하며, 3턴 쿨다운."
+    Text = "한 턴 내에 4장의 다른 웨이크업 바디에 속한 명령 카드를 사용하면 모든 각성이 [Arg1] 광기를 획득하며, 3턴 쿨다운."
   },
   RelicConfig_70785_Name = {
     Text = "<OrangeQuality:이름 없는 신의 베일+>"
@@ -5286,10 +5340,10 @@ local Text_RelicConfig = readonly({
     Text = "우리의 뇌가 여전히 미스터리라면, 그 안에 촉수가 가득해도 놀랄 일이 아니다."
   },
   RelicConfig_70787_BattleDesc = {
-    Text = "모든 깨어남체가 주는 기본 피해가 [Arg1]% 증가합니다."
+    Text = "모든 각성체가 주는 기본 피해가 [Arg1]% 증가합니다."
   },
   RelicConfig_70787_Desc = {
-    Text = "모든 깨어남체가 주는 기본 피해가 [Arg1]% 증가합니다."
+    Text = "모든 각성체가 주는 기본 피해가 [Arg1]% 증가합니다."
   },
   RelicConfig_70787_Name = {
     Text = "<OrangeQuality:울음 파이프+>"
@@ -5298,10 +5352,10 @@ local Text_RelicConfig = readonly({
     Text = "이는 과연 증오의 산물인지, 아니면 복수의 결과인지?"
   },
   RelicConfig_70788_BattleDesc = {
-    Text = "은열쇠 깨어남 후 모든 깨어남체가 광기 [Arg1]pt와 은열쇠 에너지 [Arg2] 획득."
+    Text = "은열쇠 각성 후 모든 각성체가 광기 [Arg1]pt와 은열쇠 에너지 [Arg2] 획득."
   },
   RelicConfig_70788_Desc = {
-    Text = "은열쇠 깨어남 후 모든 깨어남체가 광기 [Arg1]pt와 은열쇠 에너지 [Arg2] 획득."
+    Text = "은열쇠 각성 후 모든 각성체가 광기 [Arg1]pt와 은열쇠 에너지 [Arg2] 획득."
   },
   RelicConfig_70788_Name = {
     Text = "<WhiteQuality:월계수잎 소매단추>"
@@ -5310,10 +5364,10 @@ local Text_RelicConfig = readonly({
     Text = "은제로 제작된 계엽 문양이 새겨진 소매단추입니다. \n정교하게 만들어져 반짝이는 광채를 띠며, 과거에는 두 아이의 우정을 담고 있었습니다."
   },
   RelicConfig_70789_BattleDesc = {
-    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 깨어남체와 유물이 입히는 <IntoxicationIconKeywords:중독> 효과가 [Arg2]% 증가합니다."
+    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 각성체와 유물이 입히는 <IntoxicationIconKeywords:중독> 효과가 [Arg2]% 증가합니다."
   },
   RelicConfig_70789_Desc = {
-    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 깨어남체와 유물이 입히는 <IntoxicationIconKeywords:중독> 효과가 [Arg2]% 증가합니다."
+    Text = "전투 시작 후, [Arg1] <ProficientInRealmsIconKeywords:영역 숙련>을 획득합니다. 모든 각성체와 유물이 입히는 <IntoxicationIconKeywords:중독> 효과가 [Arg2]% 증가합니다."
   },
   RelicConfig_70789_Name = {
     Text = "<WhiteQuality:먼지 낀 재봉틀>"
@@ -5322,10 +5376,10 @@ local Text_RelicConfig = readonly({
     Text = "자비로운 어머니가 심장의 상처를 봉합합니다."
   },
   RelicConfig_70790_BattleDesc = {
-    Text = "소멸로 인해 가장 낮은 광기의 깨어남체가 [Arg1] 광기를 획득하며, 3 턴 쿨다운입니다."
+    Text = "소멸로 인해 가장 낮은 광기의 각성체가 [Arg1] 광기를 획득하며, 3 턴 쿨다운입니다."
   },
   RelicConfig_70790_Desc = {
-    Text = "소멸로 인해 가장 낮은 광기의 깨어남체가 [Arg1] 광기를 획득하며, 3 턴 쿨다운입니다."
+    Text = "소멸로 인해 가장 낮은 광기의 각성체가 [Arg1] 광기를 획득하며, 3 턴 쿨다운입니다."
   },
   RelicConfig_70790_Name = {
     Text = "<OrangeQuality:시간 벌레+>"
@@ -5358,10 +5412,10 @@ local Text_RelicConfig = readonly({
     Text = "우리의 뇌가 여전히 미스터리라면, 그 안에 촉수가 가득해도 놀랄 일이 아니다."
   },
   RelicConfig_70793_BattleDesc = {
-    Text = "매 턴 첫 번째 <DevouredIconKeywords:흡수> 시, 다른 깨어남체가 [Arg1]만큼의 광기를 획득합니다."
+    Text = "매 턴 첫 번째 <DevouredIconKeywords:흡수> 시, 다른 각성체가 [Arg1]만큼의 광기를 획득합니다."
   },
   RelicConfig_70793_Desc = {
-    Text = "매 턴 첫 번째 <DevouredIconKeywords:흡수> 시, 다른 깨어남체가 [Arg1]만큼의 광기를 획득합니다."
+    Text = "매 턴 첫 번째 <DevouredIconKeywords:흡수> 시, 다른 각성체가 [Arg1]만큼의 광기를 획득합니다."
   },
   RelicConfig_70793_Name = {
     Text = "<OrangeQuality:황금빛 꿈나라+>"
@@ -5382,10 +5436,10 @@ local Text_RelicConfig = readonly({
     Text = "“어라, 포켓 워치가 멈췄네.”"
   },
   RelicConfig_70795_BattleDesc = {
-    Text = "비 파생 명령 카드를 사용한 후, 해당 카드의 연산력 소모를 2 줄이고 [Arg1] 장의 일시적 복제를 드로우 덱에 섞습니다. 3 턴 쿨다운."
+    Text = "비파생 명령 카드를 사용한 후, 해당 카드의 행동력 소모를 2 줄이고, 임시 복사본 [Arg1]장을 드로우 덱에 섞는다. 재사용 대기 시간 3턴."
   },
   RelicConfig_70795_Desc = {
-    Text = "비 파생 명령 카드를 사용한 후, 해당 카드의 연산력 소모를 2 줄이고 [Arg1] 장의 일시적 복제를 드로우 덱에 섞습니다. 3 턴 쿨다운."
+    Text = "비파생 명령 카드를 사용한 후, 해당 카드의 행동력 소모를 2 줄이고, 임시 복사본 [Arg1]장을 드로우 덱에 섞는다. 재사용 대기 시간 3턴."
   },
   RelicConfig_70795_Name = {
     Text = "<WhiteQuality:소리 없는 축음기>"
@@ -5394,16 +5448,16 @@ local Text_RelicConfig = readonly({
     Text = "그의 목소리가 바람에 사라졌다."
   },
   RelicConfig_70796_BattleDesc = {
-    Text = "「광기 폭발」 사용 후 모든 적에게 [Arg1] 포인트의 <FixedDamage:순수 피해>를 입히고, [Arg2]% <IntoxicationIconKeywords:중독>을 발동합니다."
+    Text = "「광기 폭발」 사용 후 전체 적에게 <FixedDamage:순수 피해>를 [Arg1]pt 입히고, <IntoxicationIconKeywords:중독>을 [Arg2]% 발동시킨다."
   },
   RelicConfig_70796_Desc = {
-    Text = "「광기 폭발」 사용 후 모든 적에게 아군 최대 HP의 [Arg2]%에 해당하는 <FixedDamage:순수 피해>를 1회 입히고, [Arg2]% <IntoxicationIconKeywords:중독>을 발동합니다."
+    Text = "「광기 폭발」 사용 후 전체 적에게 아군 최대 HP의 [Arg2]%에 해당하는 <FixedDamage:순수 피해>를 1회 입히고, <IntoxicationIconKeywords:중독>을 [Arg2]% 발동시킨다."
   },
   RelicConfig_70796_Name = {
     Text = "<OrangeQuality:라듐 턱뼈+>"
   },
   RelicConfig_70796_StoryDesc = {
-    Text = "어느 수집가의 사설 전시실타래에 전시된 유골.\n수집가는 그 아름다운 형광에 매료되어 낮과 밤을 보내며 감상하다가 결국 말라 죽었고, 최종적으로 그것의 동류가 되었다."
+    Text = "어느 수집가의 사설 전시실에 전시된 유골.\n수집가는 그 아름다운 형광에 매료되어 낮과 밤을 보내며 감상하다가 결국 말라 죽었고, 최종적으로 그것의 동류가 되었다."
   },
   RelicConfig_70797_BattleDesc = {
     Text = "최대 행동력이 [Arg1] 증가합니다."
@@ -5454,19 +5508,19 @@ local Text_RelicConfig = readonly({
     Text = "추억과 감상에 젖어 미지로 나아갑니다."
   },
   RelicConfig_70986_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 2개의 유물 중 1개를 선택하여 획득, 5개의 홀수 턴 동안 지속."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 2개의 유물 중 1개를 선택하여 획득, 5개의 홀수 턴 동안 지속."
   },
   RelicConfig_70986_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 2개의 유물 중 1개를 선택하여 획득, 5개의 홀수 턴 동안 지속."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 2개의 유물 중 1개를 선택하여 획득, 5개의 홀수 턴 동안 지속."
   },
   RelicConfig_70986_Name = {
     Text = "<OrangeQuality:시계추「기원 η」>"
   },
   RelicConfig_70987_BattleDesc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 2개의 유물 중 1개를 선택하여 획득, 5개의 홀수 턴 동안 지속."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 2개의 유물 중 1개를 선택하여 획득, 5개의 홀수 턴 동안 지속."
   },
   RelicConfig_70987_Desc = {
-    Text = "전투 시작 시, 행동력 상한 +1, 모든 깨어남체를 깨어남. 홀수 턴 시작 시, 2개의 유물 중 1개를 선택하여 획득, 5개의 홀수 턴 동안 지속."
+    Text = "전투 시작 시, 행동력 상한 +1, 모든 각성체를 각성. 홀수 턴 시작 시, 2개의 유물 중 1개를 선택하여 획득, 5개의 홀수 턴 동안 지속."
   },
   RelicConfig_70987_Name = {
     Text = "<OrangeQuality:시계추「기원 ζ」>"
@@ -5526,19 +5580,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 틴커트>"
   },
   RelicConfig_71233_BattleDesc = {
-    Text = "턴 시작 시 노틸라가 [Arg1] 광기를 획득합니다. 노틸라의 “광기 폭발”을 사용한 후 현재 방어막의 [Arg2]%와 동일한 반격과 지연 실타래드를 획득하며, 매 턴 최대 1회까지 발동됩니다."
+    Text = "턴 시작 시 노틸라가 [Arg1] 광기를 획득합니다. 노틸라의 “광기 폭발”을 사용한 후 현재 방어막의 [Arg2]%와 동일한 반격과 지연 실드를 획득하며, 매 턴 최대 1회까지 발동됩니다."
   },
   RelicConfig_71233_Desc = {
-    Text = "턴 시작 시 노틸라가 [Arg1] 광기를 획득합니다. 노틸라의 “광기 폭발”을 사용한 후 현재 방어막의 [Arg2]%와 동일한 반격과 지연 실타래드를 획득하며, 매 턴 최대 1회까지 발동됩니다."
+    Text = "턴 시작 시 노틸라가 [Arg1] 광기를 획득합니다. 노틸라의 “광기 폭발”을 사용한 후 현재 방어막의 [Arg2]%와 동일한 반격과 지연 실드를 획득하며, 매 턴 최대 1회까지 발동됩니다."
   },
   RelicConfig_71233_Name = {
     Text = "<OrangeQuality:차원 영상 · 노틸라>"
   },
   RelicConfig_71234_BattleDesc = {
-    Text = "턴 시작 시 융해·돌은 [Arg1] 광기를 획득합니다. 용해 돌이 광기 폭발을 사용한 후, 다른 깨어남체들은 [Arg2] 광기를 소모할 때마다 1 광기를 획득합니다."
+    Text = "턴 시작 시 융해·돌은 [Arg1] 광기를 획득합니다. 용해 돌이 광기 폭발을 사용한 후, 다른 각성체들은 [Arg2] 광기를 소모할 때마다 1 광기를 획득합니다."
   },
   RelicConfig_71234_Desc = {
-    Text = "턴 시작 시 융해·돌은 [Arg1] 광기를 획득합니다. 용해 돌이 광기 폭발을 사용한 후, 다른 깨어남체들은 [Arg2] 광기를 소모할 때마다 1 광기를 획득합니다."
+    Text = "턴 시작 시 융해·돌은 [Arg1] 광기를 획득합니다. 용해 돌이 광기 폭발을 사용한 후, 다른 각성체들은 [Arg2] 광기를 소모할 때마다 1 광기를 획득합니다."
   },
   RelicConfig_71234_Name = {
     Text = "<OrangeQuality:차원 영상 · 융해·돌>"
@@ -5607,10 +5661,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 혈쇄·히로>"
   },
   RelicConfig_71242_BattleDesc = {
-    Text = "턴 시작 시 셀레스트가 [Arg1] 광기를 획득합니다. 턴이 종료되기 전, 손패에 남아있는 셀레스트의 명령 카드 1장마다 촉수 1개가 적을 공격하고 HP를 [Arg2] 회복합니다."
+    Text = "턴 시작 시 셀레스트가 [Arg1] 광기를 획득합니다. 턴이 종료되기 전, 손패에 남아있는 셀레스트의 명령 카드 1장마다 촉수 1개가 적을 공격하고 HP를 [Heal:Arg2] 회복합니다."
   },
   RelicConfig_71242_Desc = {
-    Text = "턴 시작 시 셀레스트가 [Arg1] 광기를 획득합니다. 턴이 종료되기 전, 손패에 남아있는 셀레스트의 명령 카드 1장마다 촉수 1개가 적을 공격하고 HP를 [Arg2] 회복합니다."
+    Text = "턴 시작 시 셀레스트가 [Arg1] 광기를 획득합니다. 턴이 종료되기 전, 손패에 남아있는 셀레스트의 명령 카드 1장마다 촉수 1개가 적을 공격하고 HP를 [Heal:Arg2] 회복합니다."
   },
   RelicConfig_71242_Name = {
     Text = "<OrangeQuality:차원 영상 · 셀레스트>"
@@ -5670,10 +5724,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 돌>"
   },
   RelicConfig_71249_BattleDesc = {
-    Text = "턴 시작 시 라이커가 광기를 [Arg1] 획득한다. 매 턴 최초 주사위 결과가 6으로 잠금된다."
+    Text = "턴 시작 시 라이커가 광기를 [Arg1] 획득한다. 매 턴 최초 주사위 결과가 6으로 고정된다."
   },
   RelicConfig_71249_Desc = {
-    Text = "턴 시작 시 라이커가 광기를 [Arg1] 획득한다. 매 턴 최초 주사위 결과가 6으로 잠금된다."
+    Text = "턴 시작 시 라이커가 광기를 [Arg1] 획득한다. 매 턴 최초 주사위 결과가 6으로 고정된다."
   },
   RelicConfig_71249_Name = {
     Text = "<OrangeQuality:차원 영상 · 라이커>"
@@ -5688,10 +5742,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 미리암>"
   },
   RelicConfig_71251_BattleDesc = {
-    Text = "턴 시작 시 벤코르는 [Arg1] 광기를 획득합니다. 다른 깨어남체가 광기 폭발을 발동할 때마다 벤코르는 [Arg2] 점의 광기를 획득하고, 손에 든 “정신 재건”의 행동력 소모를 [Arg3] 줄입니다."
+    Text = "턴 시작 시 벤코르는 [Arg1] 광기를 획득합니다. 다른 각성체가 광기 폭발을 발동할 때마다 벤코르는 [Arg2] 점의 광기를 획득하고, 손에 든 “정신 재건”의 행동력 소모를 [Arg3] 줄입니다."
   },
   RelicConfig_71251_Desc = {
-    Text = "턴 시작 시 벤코르는 [Arg1] 광기를 획득합니다. 다른 깨어남체가 광기 폭발을 발동할 때마다 벤코르는 [Arg2] 점의 광기를 획득하고, 손에 든 “정신 재건”의 행동력 소모를 [Arg3] 줄입니다."
+    Text = "턴 시작 시 벤코르는 [Arg1] 광기를 획득합니다. 다른 각성체가 광기 폭발을 발동할 때마다 벤코르는 [Arg2] 점의 광기를 획득하고, 손에 든 “정신 재건”의 행동력 소모를 [Arg3] 줄입니다."
   },
   RelicConfig_71251_Name = {
     Text = "<OrangeQuality:차원 영상 · 윙클>"
@@ -5760,10 +5814,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 유우하시>"
   },
   RelicConfig_71259_BattleDesc = {
-    Text = "턴 시작 시 아이기스가 광기를 [Arg1]pt 획득한다. 아이기스가 <VulnerabilityIconKeywords:취약> 상태인 적에게 피해를 입힐 때, 해당 적의 <PowerIconKeywords:임시 힘>을 [Arg2]pt 빼앗는다. 매 턴 최대 [Arg3]회 발동한다."
+    Text = "턴 시작 시 아이기스가 광기를 [Arg1]pt 획득한다. 아이기스가 취약 상태인 적에게 피해를 입힐 때, 해당 적의 임시 힘을 [Arg2]pt 빼앗는다. 매 턴 최대 [Arg3]회 발동한다."
   },
   RelicConfig_71259_Desc = {
-    Text = "턴 시작 시 아이기스가 광기를 [Arg1]pt 획득한다. 아이기스가 <VulnerabilityIconKeywords:취약> 상태인 적에게 피해를 입힐 때, 해당 적의 <PowerIconKeywords:임시 힘>을 [Arg2]pt 빼앗는다. 매 턴 최대 [Arg3]회 발동한다."
+    Text = "턴 시작 시 아이기스가 광기를 [Arg1]pt 획득한다. 아이기스가 취약 상태인 적에게 피해를 입힐 때, 해당 적의 임시 힘을 [Arg2]pt 빼앗는다. 매 턴 최대 [Arg3]회 발동한다."
   },
   RelicConfig_71259_Name = {
     Text = "<OrangeQuality:차원 영상 · 아이기스>"
@@ -5796,10 +5850,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 판디아>"
   },
   RelicConfig_71263_BattleDesc = {
-    Text = "턴 시작 시 릴리는 [Arg1] 광기를 획득합니다. 릴리의 인내 상한이 [Arg2]% 증가하며, “시들지 않는 진흙 속의 꽃” 또는 “보복의 일격”을 사용할 때, “인내” 스택의 8%에 해당하는 HP을 회복합니다."
+    Text = "턴 시작 시 릴리가 광기를 [Arg1] 획득한다. 릴리의 인내 상한이 100% 증가하며, 「늪 속에 핀 불멸의 꽃」 혹은 「보복의 일격」 사용 시, 「인내」 스택의 8%에 해당하는 HP를 회복한다."
   },
   RelicConfig_71263_Desc = {
-    Text = "턴 시작 시 릴리는 [Arg1]의 광기를 획득합니다. 릴리의 인내 상한이 [Arg2]% 증가하며, “시들지 않는 진흙 속의 꽃” 또는 “보복의 일격”을 사용할 때, “인내” 스택의 8%에 해당하는 HP를 회복합니다."
+    Text = "턴 시작 시 릴리가 광기를 [Arg1] 획득한다. 릴리의 인내 상한이 100% 증가하며, 「늪 속에 핀 불멸의 꽃」 혹은 「보복의 일격」 사용 시, 「인내」 스택의 8%에 해당하는 HP를 회복한다."
   },
   RelicConfig_71263_Name = {
     Text = "<OrangeQuality:차원 영상 · 릴리>"
@@ -5823,10 +5877,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 살바도르>"
   },
   RelicConfig_71266_BattleDesc = {
-    Text = "턴 시작 시 케이크스는 [Arg1] 광기를 획득합니다. 케이크스가 방어막을 획득할 때 [Arg2]%의 방어막량만큼 HP을 회복."
+    Text = "턴 시작 시 카이커스가 광기를 [Arg1]pt 획득한다. 카이커스가 방어막 획득 시 방어막의 [Arg2]%에 해당하는 HP를 회복한다."
   },
   RelicConfig_71266_Desc = {
-    Text = "턴 시작 시 케이크스는 [Arg1] 광기를 획득합니다. 케이크스가 방어막을 획득할 때 [Arg2]%의 방어막량만큼 HP을 회복."
+    Text = "턴 시작 시 카이커스가 광기를 [Arg1]pt 획득한다. 카이커스가 방어막 획득 시 방어막의 [Arg2]%에 해당하는 HP를 회복한다."
   },
   RelicConfig_71266_Name = {
     Text = "<OrangeQuality:차원 영상 · 카이커스>"
@@ -5877,10 +5931,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:고양이의 보물>"
   },
   RelicConfig_72226_BattleDesc = {
-    Text = "손패 상한 +1. 턴 시작 시 현재 연구 중이 아닌 경우, 진행하지 않은 연구 중 하나를 선택하고 완료하면 융해·돌의 연구 성과를 얻습니다. 3개의 연구를 완료하면 “무한의 종말”을 손에 추가하며, 해당 유물은 실타래효됩니다."
+    Text = "손패 상한 +1. 턴 시작 시 현재 연구 중이 아닌 경우, 진행하지 않은 연구 중 하나를 선택하고 완료하면 융해·돌의 연구 성과를 얻습니다. 3개의 연구를 완료하면 “무한의 종말”을 손에 추가하며, 해당 유물은 실효됩니다."
   },
   RelicConfig_72226_Desc = {
-    Text = "손패 상한 +1. 턴 시작 시 현재 연구 중이 아닌 경우, 진행하지 않은 연구 중 하나를 선택하고 완료하면 융해·돌의 연구 성과를 얻습니다. 3개의 연구를 완료하면 “무한의 종말”을 손에 추가하며, 해당 유물은 실타래효됩니다."
+    Text = "손패 상한 +1. 턴 시작 시 현재 연구 중이 아닌 경우, 진행하지 않은 연구 중 하나를 선택하고 완료하면 융해·돌의 연구 성과를 얻습니다. 3개의 연구를 완료하면 “무한의 종말”을 손에 추가하며, 해당 유물은 실효됩니다."
   },
   RelicConfig_72226_Name = {
     Text = "최종 연구 수첩"
@@ -5898,10 +5952,10 @@ local Text_RelicConfig = readonly({
     Text = "편지의 글자는 끊임없이 변하며, 항상 거부할 수 없는 갈망으로 바뀌었다."
   },
   RelicConfig_78664_BattleDesc = {
-    Text = "단일 턴 내에 4장의 서로 다른 깨어남체에 속하는 명령 카드를 사용하면, 모든 깨어남체가 이번 턴에 주는 최종 피해가 [Arg1]% 증가하고, [Arg2] 점의 광기를 잃습니다. 매 턴 최대 1회 적용됩니다."
+    Text = "단일 턴 내에 4장의 서로 다른 각성체에 속하는 명령 카드를 사용하면, 모든 각성체가 이번 턴에 주는 최종 피해가 [Arg1]% 증가하고, [Arg2] 점의 광기를 잃습니다. 매 턴 최대 1회 적용됩니다."
   },
   RelicConfig_78664_Desc = {
-    Text = "단일 턴 내에 4장의 서로 다른 깨어남체에 속하는 명령 카드를 사용하면, 모든 깨어남체가 이번 턴에 주는 최종 피해가 [Arg1]% 증가하고, [Arg2] 점의 광기를 잃습니다. 매 턴 최대 1회 적용됩니다."
+    Text = "단일 턴 내에 4장의 서로 다른 각성체에 속하는 명령 카드를 사용하면, 모든 각성체가 이번 턴에 주는 최종 피해가 [Arg1]% 증가하고, [Arg2] 점의 광기를 잃습니다. 매 턴 최대 1회 적용됩니다."
   },
   RelicConfig_78664_Name = {
     Text = "<RedQuality:기괴한 갈고리발톱>"
@@ -5910,10 +5964,10 @@ local Text_RelicConfig = readonly({
     Text = "식별하기 어려운 종."
   },
   RelicConfig_78665_BattleDesc = {
-    Text = "턴 시작 시 [Arg1]장의 카드를 적게 뽑습니다. 실타래제 행동력 소모가 [Arg2] 이상인 카드를 1장 사용할 때마다 행동력을 1pt 획득하며, 각 턴에 최대 [Arg3]번까지 발동합니다."
+    Text = "턴 시작 시 [Arg1]장의 카드를 적게 뽑습니다. 실제 행동력 소모가 [Arg2] 이상인 카드를 1장 사용할 때마다 행동력을 1pt 획득하며, 각 턴에 최대 [Arg3]번까지 발동합니다."
   },
   RelicConfig_78665_Desc = {
-    Text = "턴 시작 시 [Arg1]장의 카드를 적게 뽑습니다. 실타래제 행동력 소모가 [Arg2] 이상인 카드를 1장 사용할 때마다 행동력을 1pt 획득하며, 각 턴에 최대 [Arg3]번까지 발동합니다."
+    Text = "턴 시작 시 [Arg1]장의 카드를 적게 뽑습니다. 실제 행동력 소모가 [Arg2] 이상인 카드를 1장 사용할 때마다 행동력을 1pt 획득하며, 각 턴에 최대 [Arg3]번까지 발동합니다."
   },
   RelicConfig_78665_Name = {
     Text = "<RedQuality:애곡의 방울>"
@@ -5943,13 +5997,13 @@ local Text_RelicConfig = readonly({
     Text = "<RedQuality:속임수의 모자>"
   },
   RelicConfig_78667_StoryDesc = {
-    Text = "카시아 양의 환상 서커스에 오신 것을 환영합니다! 조심하세요, 마법 도구를 함부로 만지지 마세요. 만약 실타래수로 물리면, 그건 큰일이예요.\n결국, 그것이 마지막으로 피의 맛을 느꼈을 때, 그로 인해 발생한 결과는 정말 공포스러웠습니다.\n\n모자도 눈을 깜빡이며, 언제든지 태어날 준비가 되어 있는 것처럼 보입니다."
+    Text = "카시아 양의 환상 서커스에 오신 것을 환영합니다! 조심하세요, 마법 도구를 함부로 만지지 마세요. 만약 실수로 물리면, 그건 큰일이예요.\n결국, 그것이 마지막으로 피의 맛을 느꼈을 때, 그로 인해 발생한 결과는 정말 공포스러웠습니다.\n\n모자도 눈을 깜빡이며, 언제든지 태어날 준비가 되어 있는 것처럼 보입니다."
   },
   RelicConfig_78668_BattleDesc = {
-    Text = "은열쇠 깨어남 사용 후, 해당 깨어남체의 파생되지 않은 명령 카드 [Arg1] 장을 선택하여 소모하고, [Arg2] 장의 추가 소모된 원본 복제를 각각 덱, 손패 더미, 버린 카드 더미에 넣습니다."
+    Text = "은열쇠 각성을 한 후, 손패에서 해당 각성체의 [Arg1] 장 비파생 명령 카드를 소모하고, [Arg2] 장 추가 소모의 원본 복사본을 각각 드로우 덱, 손패 덱 및 버림 패에 배치합니다."
   },
   RelicConfig_78668_Desc = {
-    Text = "은열쇠 깨어남 사용 후, 해당 깨어남체의 파생되지 않은 명령 카드 [Arg1] 장을 선택하여 소모하고, [Arg2] 장의 추가 소모된 원본 복제를 각각 덱, 손패 더미, 버린 카드 더미에 넣습니다."
+    Text = "은열쇠 각성을 한 후, 손패에서 해당 각성체의 [Arg1] 장 비파생 명령 카드를 소모하고, [Arg2] 장 추가 소모의 원본 복사본을 각각 드로우 덱, 손패 덱 및 버림 패에 배치합니다."
   },
   RelicConfig_78668_Name = {
     Text = "<RedQuality:에메랄드 탁본>"
@@ -5970,10 +6024,10 @@ local Text_RelicConfig = readonly({
     Text = "말라버린 시체가 울음소리를 내며 울부짖습니다."
   },
   RelicConfig_78670_BattleDesc = {
-    Text = "모든 깨어남체의 기본 피해가 [Arg1]% 증가하고, 덱 초기화 시 추가로 [Arg2]% 증가하지만, 손에 「불안정한 걸음걸이」가 1장 추가됩니다. 증가치는 최대 [Arg3]%까지입니다."
+    Text = "모든 각성체의 기본 피해가 [Arg1]% 증가하고, 덱 초기화 시 추가로 [Arg2]% 증가하지만, 손에 「불안정한 걸음걸이」가 1장 추가됩니다. 증가치는 최대 [Arg3]%까지입니다."
   },
   RelicConfig_78670_Desc = {
-    Text = "모든 깨어남체의 기본 피해가 [Arg1]% 증가하고, 덱 초기화 시 추가로 [Arg2]% 증가하지만, 손에 「불안정한 걸음걸이」가 1장 추가됩니다. 증가치는 최대 [Arg3]%까지입니다."
+    Text = "모든 각성체의 기본 피해가 [Arg1]% 증가하고, 덱 초기화 시 추가로 [Arg2]% 증가하지만, 손에 「불안정한 걸음걸이」가 1장 추가됩니다. 증가치는 최대 [Arg3]%까지입니다."
   },
   RelicConfig_78670_Name = {
     Text = "<RedQuality:검은 촛대>"
@@ -6006,10 +6060,10 @@ local Text_RelicConfig = readonly({
     Text = "감싸기, 공생, 군집; 두려움, 미지, 통제."
   },
   RelicConfig_78673_BattleDesc = {
-    Text = "은빛 열쇠 깨어남 후 [Arg1]만큼의 은열쇠 에너지를 추가로 소모합니다. 이로 인해 영지 깨어남 카드의 행동력 소모가 0이 되며, 사용 시 대상 깨어남체가 [Arg2]만큼의 광기를 추가로 얻습니다."
+    Text = "은빛 열쇠 각성 후 [Arg1]만큼의 은열쇠 에너지를 추가로 소모합니다. 이로 인해 영지 각성 카드의 행동력 소모가 0이 되며, 사용 시 대상 각성체가 [Arg2]만큼의 광기를 추가로 얻습니다."
   },
   RelicConfig_78673_Desc = {
-    Text = "은빛 열쇠 깨어남 후 [Arg1]만큼의 은열쇠 에너지를 추가로 소모합니다. 이로 인해 영지 깨어남 카드의 행동력 소모가 0이 되며, 사용 시 대상 깨어남체가 [Arg2]만큼의 광기를 추가로 얻습니다."
+    Text = "은빛 열쇠 각성 후 [Arg1]만큼의 은열쇠 에너지를 추가로 소모합니다. 이로 인해 영지 각성 카드의 행동력 소모가 0이 되며, 사용 시 대상 각성체가 [Arg2]만큼의 광기를 추가로 얻습니다."
   },
   RelicConfig_78673_Name = {
     Text = "<RedQuality:각인된 의식>"
@@ -6063,10 +6117,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 클레멘타인>"
   },
   RelicConfig_83509_BattleDesc = {
-    Text = "탐험 시작 시 유물 한계 +1,「심해」영역 깨어남체가 자신의「차원 영상」을 얻습니다. 파티원 중 1명이「심해」영역 깨어남체일 경우, 유물 한계 +1."
+    Text = "탐험 시작 시 유물 한계 +1,「심해」영역 각성체가 자신의「차원 영상」을 얻습니다. 파티원 중 1명이「심해」영역 각성체일 경우, 유물 한계 +1."
   },
   RelicConfig_83509_Desc = {
-    Text = "탐험 시작 시 유물 한계 +1,「심해」영역 깨어남체가 자신의「차원 영상」을 얻습니다. 파티원 중 1명이「심해」영역 깨어남체일 경우, 유물 한계 +1."
+    Text = "탐험 시작 시 유물 한계 +1,「심해」영역 각성체가 자신의「차원 영상」을 얻습니다. 파티원 중 1명이「심해」영역 각성체일 경우, 유물 한계 +1."
   },
   RelicConfig_83509_Name = {
     Text = "<OrangeQuality:「심해 반지」>"
@@ -6075,10 +6129,10 @@ local Text_RelicConfig = readonly({
     Text = "심연의 깊은 바다 속에서의 잠자는 자가 잊혀진 권위를 세상에 드러내기 시작합니다."
   },
   RelicConfig_83510_BattleDesc = {
-    Text = "탐험 시작 시 유물 한계가 1 증가하고,「혈육」 영역 깨어남체가 자신의「차원 영상」을 얻는다. 파티원 중 1명이「혈육」영역 깨어남체일 경우, 유물 한계가 1 증가한다."
+    Text = "탐험 시작 시 유물 한계가 1 증가하고,「혈육」 영역 각성체가 자신의「차원 영상」을 얻는다. 파티원 중 1명이「혈육」영역 각성체일 경우, 유물 한계가 1 증가한다."
   },
   RelicConfig_83510_Desc = {
-    Text = "탐험 시작 시 유물 한계 +1,「혈육」영역 깨어남체가 자신의「차원 영상」을 얻습니다. 파티원 중 1명이「혈육」영역 깨어남체일 경우, 유물 한계 +1."
+    Text = "탐험 시작 시 유물 한계 +1,「혈육」영역 각성체가 자신의「차원 영상」을 얻습니다. 파티원 중 1명이「혈육」영역 각성체일 경우, 유물 한계 +1."
   },
   RelicConfig_83510_Name = {
     Text = "<OrangeQuality:「혈육 반지」>"
@@ -6087,10 +6141,10 @@ local Text_RelicConfig = readonly({
     Text = "지금껏 고통과 약함없이, 승승장구해왔다."
   },
   RelicConfig_83511_BattleDesc = {
-    Text = "탐험 시작 시 유물 한계가 1 증가하고 ,「초차원」영역 깨어남체가 자신의「차원 영상」을 얻는다. 파티원 중 1명이 「초차원」 영역 깨어남체일 경우, 유물 한계가 1 증가한다."
+    Text = "탐험 시작 시 유물 한계가 1 증가하고 ,「초차원」영역 각성체가 자신의「차원 영상」을 얻는다. 파티원 중 1명이 「초차원」 영역 각성체일 경우, 유물 한계가 1 증가한다."
   },
   RelicConfig_83511_Desc = {
-    Text = "탐험 시작 시 유물 한계가 1 증가하고, 「초차원」 영역 깨어남체가 자신의 「차원 영상」을 얻는다. 파티원 중 1명이 「초차원」 영역 깨어남체일 경우, 유물 한계가 1 증가한다."
+    Text = "탐험 시작 시 유물 한계가 1 증가하고, 「초차원」 영역 각성체가 자신의 「차원 영상」을 얻는다. 파티원 중 1명이 「초차원」 영역 각성체일 경우, 유물 한계가 1 증가한다."
   },
   RelicConfig_83511_Name = {
     Text = "<OrangeQuality:「초차원 반지」>"
@@ -6099,10 +6153,10 @@ local Text_RelicConfig = readonly({
     Text = "무한의 차원이 중첩되며, 이 순간의 나 「자신」은 무한히 완전하다."
   },
   RelicConfig_83512_BattleDesc = {
-    Text = "탐험 시작 시 유물 한계 +1, 「혼돈」영역 깨어남체가 자신의 「차원 영상」을 얻습니다. 파티원 중 1명이 「혼돈」영역 깨어남체일 경우, 유물 한계 +1."
+    Text = "탐험 시작 시 유물 한계 +1, 「혼돈」영역 각성체가 자신의 「차원 영상」을 얻습니다. 파티원 중 1명이 「혼돈」영역 각성체일 경우, 유물 한계 +1."
   },
   RelicConfig_83512_Desc = {
-    Text = "탐험 시작 시 유물 한계 +1, 「혼돈」영역 깨어남체가 자신의 「차원 영상」을 얻습니다. 파티원 중 1명이「혼돈」영역 깨어남체일 경우, 유물 한계 +1."
+    Text = "탐험 시작 시 유물 한계 +1, 「혼돈」영역 각성체가 자신의 「차원 영상」을 얻습니다. 파티원 중 1명이「혼돈」영역 각성체일 경우, 유물 한계 +1."
   },
   RelicConfig_83512_Name = {
     Text = "<OrangeQuality:「혼돈 반지」>"
@@ -6132,19 +6186,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 아그리파>"
   },
   RelicConfig_84113_BattleDesc = {
-    Text = "턴 시작 시 카라부가 [Arg1] 광기를 획득합니다. 카라부가 <FaxianKeywords:발견> <DerivativeCardKeywords_152:「축복」>을 할 때마다 추가 선택지 1개가 나타나며, 광기 폭발은 동일한 양의 피해에 해당하는 <Corrosion:침식>을 가합니다."
+    Text = "턴 시작 시 카라부가 광기를 [Arg1] 획득한다. 카라부가 <DerivativeCardKeywords_152:「축복」>을 <FaxianKeywords:발견>할 때마다 선택지가 추가로 1개 나타나며, 광기 폭발이 피해를 1회 줄 때마다, 광기 폭발 후 대상에게 동일한 양의 피해에 해당하는 <Corrosion:침식>을 부여한다."
   },
   RelicConfig_84113_Desc = {
-    Text = "턴 시작 시 카라부가 [Arg1] 광기를 획득합니다. 카라부가 <FaxianKeywords:발견> <DerivativeCardKeywords_152:「축복」>을 할 때마다 추가 선택지 1개가 나타나며, 광기 폭발은 동일한 양의 피해에 해당하는 <Corrosion:침식>을 가합니다."
+    Text = "턴 시작 시 카라부가 광기를 [Arg1] 획득한다. 카라부가 <DerivativeCardKeywords_152:「축복」>을 <FaxianKeywords:발견>할 때마다 선택지가 추가로 1개 나타나며, 광기 폭발이 피해를 1회 줄 때마다, 광기 폭발 후 대상에게 동일한 양의 피해에 해당하는 <Corrosion:침식>을 부여한다."
   },
   RelicConfig_84113_Name = {
-    Text = "<OrangeQuality:차원 영상·카라부>"
+    Text = "<OrangeQuality:차원 영상 · 카라부>"
   },
   RelicConfig_84114_BattleDesc = {
-    Text = "턴 시작 시 픽맨이 광기를 [Arg1] 획득한다. 「창의」 1스택 획득 시마다 랜덤으로 손패 1장의 해당 턴 행동력 소모를 1 감소시키며, 픽맨이 「창의」를 소비 시 추가로 모든 깨어남체가 광기를 [Arg2]pt 획득한다."
+    Text = "턴 시작 시 픽맨이 광기를 [Arg1] 획득한다. 「창의」 1스택 획득 시마다 랜덤으로 손패 1장의 해당 턴 행동력 소모를 1 감소시키며, 픽맨이 「창의」를 소비 시 추가로 모든 각성체가 광기를 [Arg2]pt 획득한다."
   },
   RelicConfig_84114_Desc = {
-    Text = "턴 시작 시 픽맨이 광기를 [Arg1] 획득한다. 「창의」 1스택 획득 시마다 랜덤으로 손패 1장의 해당 턴 행동력 소모를 1 감소시키며, 픽맨이 「창의」를 소비 시 추가로 모든 깨어남체가 광기를 [Arg2]pt 획득한다."
+    Text = "턴 시작 시 픽맨이 광기를 [Arg1] 획득한다. 「창의」 1스택 획득 시마다 랜덤으로 손패 1장의 해당 턴 행동력 소모를 1 감소시키며, 픽맨이 「창의」를 소비 시 추가로 모든 각성체가 광기를 [Arg2]pt 획득한다."
   },
   RelicConfig_84114_Name = {
     Text = "<OrangeQuality:차원 영상 · 픽맨>"
@@ -6176,20 +6230,11 @@ local Text_RelicConfig = readonly({
   RelicConfig_84118_Name = {
     Text = "<OrangeQuality:차원 영상 · 카시아>"
   },
-  RelicConfig_84119_BattleDesc = {
-    Text = "턴 시작 시 머피가 [Arg1] 광기를 획득합니다. 머피의 「타격」 및 「방어」 사용 시 「희생」의 [Arg2]%를 임시 촉수 피해로 전환합니다. 턴마다 1번만 발동합니다."
-  },
-  RelicConfig_84119_Desc = {
-    Text = "턴 시작 시 머피가 [Arg1] 광기를 획득합니다. 머피의 「타격」 및 「방어」 사용 시 「희생」의 [Arg2]%를 임시 촉수 피해로 전환합니다. 턴마다 1번만 발동합니다."
-  },
-  RelicConfig_84119_Name = {
-    Text = "<OrangeQuality:차원 영상 · 머피>"
-  },
   RelicConfig_84121_BattleDesc = {
-    Text = "턴 시작 시 아라크네가 광기를 [Arg1] 획득한다. 「타격」과 「방어」가 즉시 「끝없는 실타래타래」 추격을 1회 발동하며, 이는 매 턴 각각 최대 1회까지 적용된다."
+    Text = "턴 시작 시 아라크네가 광기를 [Arg1] 획득한다. 「타격」과 「방어」가 즉시 「끝없는 실타래」 추격을 1회 발동하며, 이는 매 턴 각각 최대 1회까지 적용된다."
   },
   RelicConfig_84121_Desc = {
-    Text = "턴 시작 시 아라크네가 광기를 [Arg1] 획득한다. 「타격」과 「방어」가 즉시 「끝없는 실타래타래」 추격을 1회 발동하며, 이는 매 턴 각각 최대 1회까지 적용된다."
+    Text = "턴 시작 시 아라크네가 광기를 [Arg1] 획득한다. 「타격」과 「방어」가 즉시 「끝없는 실타래」 추격을 1회 발동하며, 이는 매 턴 각각 최대 1회까지 적용된다."
   },
   RelicConfig_84121_Name = {
     Text = "<OrangeQuality:차원 영상 · 아라크네>"
@@ -6249,10 +6294,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 코퍼산트>"
   },
   RelicConfig_89252_BattleDesc = {
-    Text = "행동력 상한선이 1 증가하고, 매 턴 뽑는 카드 수가 1 증가하며, 전투 시작 시 [Arg1] 층의 “숙명 감옥” 카운트를 얻습니다. \n 각 층의 “숙명 감옥”은 모든 깨어남체가 생성하는 광기를 [Arg2]% 감소시키며, 광기 폭발을 발동할 때마다 1층의 “숙명 감옥”이 줄어듭니다. 모든 “숙명 감옥”이 제거된 후, 모든 깨어남체가 [Arg3] pt의 광기를 얻고 “불굴의 심장”을 얻습니다: 모든 깨어남체가 생성하는 광기가 [Arg4]% 증가하며, 매 턴 2회까지 광기 폭발을 발동할 수 있습니다."
+    Text = "행동력 상한선이 1 증가하고, 매 턴 뽑는 카드 수가 1 증가하며, 전투 시작 시 [Arg1] 스택의 “숙명 감옥” 카운트를 얻습니다. \n 각 스택의 “숙명 감옥”은 모든 각성체가 생성하는 광기를 [Arg2]% 감소시키며, 광기 폭발을 발동할 때마다 1스택의 “숙명 감옥”이 줄어듭니다. 모든 “숙명 감옥”이 제거된 후, 모든 각성체가 [Arg3] pt의 광기를 얻고 “불굴의 심장”을 얻습니다: 모든 각성체가 생성하는 광기가 [Arg4]% 증가하며, 매 턴 2회까지 광기 폭발을 발동할 수 있습니다."
   },
   RelicConfig_89252_Desc = {
-    Text = "최대 행동력 1 증가, 매 턴 뽑는 카드 수 1 증가, 전투 시작 시 [Arg1]층 「숙명 감옥」 카운트를 획득합니다.\n각 층의 「숙명 감옥」은 모든 깨어남체가 생성하는 광기를 [Arg2]% 감소시키며, 광기 폭발을 발동할 때마다 「숙명 감옥」 1층이 감소합니다. 모든 「숙명 감옥」이 제거된 후, 모든 깨어남체가 [Arg3] pt의 광기를 획득하고, 「불굴의 심장」을 얻습니다: 모든 깨어남체가 생성하는 광기가 [Arg4]% 증가하며, 매 턴 2회 광기 폭발을 발동할 수 있습니다."
+    Text = "최대 행동력 1 증가, 매 턴 뽑는 카드 수 1 증가, 전투 시작 시 [Arg1]스택 「숙명 감옥」 카운트를 획득합니다.\n각 스택의 「숙명 감옥」은 모든 각성체가 생성하는 광기를 [Arg2]% 감소시키며, 광기 폭발을 발동할 때마다 「숙명 감옥」 1스택이 감소합니다. 모든 「숙명 감옥」이 제거된 후, 모든 각성체가 [Arg3] pt의 광기를 획득하고, 「불굴의 심장」을 얻습니다: 모든 각성체가 생성하는 광기가 [Arg4]% 증가하며, 매 턴 2회 광기 폭발을 발동할 수 있습니다."
   },
   RelicConfig_89252_Name = {
     Text = "저주받은 깃털"
@@ -6270,10 +6315,10 @@ local Text_RelicConfig = readonly({
     Text = "초끈 부패 약재"
   },
   RelicConfig_89646_BattleDesc = {
-    Text = "턴 시작 시 250의 은열쇠 에너지를 얻습니다。\n은열쇠 깨어남을 사용한 후, '은열쇠 미광' 1장을 손에 넣습니다。\n매 턴 시작 시 깨어남체 지원 카드 1장을 발견합니다。"
+    Text = "턴 시작 시 250의 은열쇠 에너지를 얻습니다。\n은열쇠 각성을 사용한 후, <DerivativeCardKeywords_129:「은열쇠 미광」> 1장을 손에 넣습니다。\n매 턴 시작 시 각성체 지원 카드 1장을 발견합니다。"
   },
   RelicConfig_89646_Desc = {
-    Text = "턴 시작 시 250의 은열쇠 에너지를 얻습니다。\n은열쇠 깨어남을 사용한 후, '은열쇠 미광' 1장을 손에 넣습니다。\n매 턴 시작 시 깨어남체 지원 카드 1장을 발견합니다。"
+    Text = "턴 시작 시 250의 은열쇠 에너지를 얻습니다。\n은열쇠 각성을 사용한 후, <DerivativeCardKeywords_129:「은열쇠 미광」> 1장을 손에 넣습니다。\n매 턴 시작 시 각성체 지원 카드 1장을 발견합니다。"
   },
   RelicConfig_89646_Name = {
     Text = "통합 유전 약제"
@@ -6297,10 +6342,10 @@ local Text_RelicConfig = readonly({
     Text = "부패 해연 약재"
   },
   RelicConfig_91096_BattleDesc = {
-    Text = "턴 시작 시, 아군과 적에게 <Kuangre:광열>을 1 부여합니다. <Kuangre:광열> 1스택마다 입히는 능동 피해 및 촉수 피해의 10%만큼 대상에게 <BleedingIconKeywords:출혈>을 부여합니다. 보스 HP의 20%만큼 피해를 입힐 때마다 모든 깨어남체가 10 광기를 획득합니다. 전투 시작 시 <DerivativeCardKeywords_108:「자손의 격려」>와 <DerivativeCardKeywords_109:「자손의 축복」>을 드로우 덱에 추가합니다."
+    Text = "턴 시작 시, 아군과 적에게 <Kuangre:광열>을 1 부여합니다. <Kuangre:광열> 1스택마다 입히는 능동 피해 및 촉수 피해의 10%만큼 대상에게 <BleedingIconKeywords:출혈>을 부여합니다. 보스 HP의 20%만큼 피해를 입힐 때마다 모든 각성체가 10 광기를 획득합니다. 전투 시작 시 <DerivativeCardKeywords_108:「자손의 격려」>와 <DerivativeCardKeywords_109:「자손의 축복」>을 드로우 덱에 추가합니다."
   },
   RelicConfig_91096_Desc = {
-    Text = "턴 시작 시, 아군과 적에게 <Kuangre:광열>을 1 부여합니다. <Kuangre:광열> 1스택마다 입히는 능동 피해 및 촉수 피해의 10%만큼 대상에게 <BleedingIconKeywords:출혈>을 부여합니다. 보스 HP의 20%만큼 피해를 입힐 때마다 모든 깨어남체가 10 광기를 획득합니다. 전투 시작 시 <DerivativeCardKeywords_108:「자손의 격려」>와 <DerivativeCardKeywords_109:「자손의 축복」>을 드로우 덱에 추가합니다."
+    Text = "턴 시작 시, 아군과 적에게 <Kuangre:광열>을 1 부여합니다. <Kuangre:광열> 1스택마다 입히는 능동 피해 및 촉수 피해의 10%만큼 대상에게 <BleedingIconKeywords:출혈>을 부여합니다. 보스 HP의 20%만큼 피해를 입힐 때마다 모든 각성체가 10 광기를 획득합니다. 전투 시작 시 <DerivativeCardKeywords_108:「자손의 격려」>와 <DerivativeCardKeywords_109:「자손의 축복」>을 드로우 덱에 추가합니다."
   },
   RelicConfig_91096_Name = {
     Text = "창백한 알"
@@ -6309,10 +6354,10 @@ local Text_RelicConfig = readonly({
     Text = "창백한 아이가 태어날 때의 고동.\n조심해, 그들이 곧 올 것입니다."
   },
   RelicConfig_94695_BattleDesc = {
-    Text = "깨어남체 처치 완료 후, 다른 아군에게 <StrongEffectKeywords:증폭 효과>를 [Arg1] 부여하며, 해당 효과는 깨어남체마다 한 번만 발동된다."
+    Text = "각성체 처치 완료 후, 다른 아군에게 <StrongEffectKeywords:증폭 효과>를 [Arg1] 부여하며, 해당 효과는 각성체마다 한 번만 발동된다."
   },
   RelicConfig_94695_Desc = {
-    Text = "깨어남체 처치 완료 후, 다른 아군에게 <StrongEffectKeywords:증폭 효과>를 [Arg1] 부여하며, 해당 효과는 깨어남체마다 한 번만 발동된다."
+    Text = "각성체 처치 완료 후, 다른 아군에게 <StrongEffectKeywords:증폭 효과>를 [Arg1] 부여하며, 해당 효과는 각성체마다 한 번만 발동된다."
   },
   RelicConfig_94695_Name = {
     Text = "<OrangeQuality:검은 별의 잔불>"
@@ -6364,10 +6409,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:차원 영상 · 도어세인>"
   },
   RelicConfig_96652_BattleDesc = {
-    Text = "<Heat:열량>이 3 미만일 때, 3장의 미연소 명령 카드를 사용할 때마다 손패의 1장의 명령 카드에 <BurningKeywords:번영>을 부여합니다.<BurningKeywords:번영>이 부여된 카드가 사용되면 <Heat:열량> 1층을 축적하고, 그렇지 않으면 소모하고 1장의 카드를 뽑습니다.<Heat:열량>이 3층에 도달하면, 3점의 행동력을 획득하고 3장의 카드를 뽑으며, 손패의 모든 명령 카드에 <BurningKeywords:번영>을 부여하고 즉시 <Overload:폭발 초과> 상태에 들어갑니다."
+    Text = "턴 시작 시 손에 있는 명령 카드 1장이 「<BurningKeywords2:연소>」를 획득하고 「<Heat:검은 불꽃>」 1중첩을 쌓는다. 「<Heat:검은 불꽃>」이 3중첩에 도달하면, 「<Overload:무한한 화염>」 1장을 손에 넣는다."
   },
   RelicConfig_96652_Desc = {
-    Text = "<Heat:열량>이 3 미만일 때, 3장의 미연소 명령 카드를 사용할 때마다 손패의 1장의 명령 카드에 <BurningKeywords:번영>을 부여합니다. <BurningKeywords:번영> 카드가 사용되면, 1층의 <Heat:열량>이 쌓이거나, 그렇지 않으면 소모하고 1장의 카드를 뽑습니다. <Heat:열량>이 3층에 도달하면, 3 pt의 행동력을 얻고, 3장의 카드를 뽑으며, 손패의 모든 명령 카드에 <BurningKeywords:번영>을 부여하고 즉시 <Overload:폭발 초과> 상태에 들어갑니다."
+    Text = "턴 시작 시 손에 있는 명령 카드 1장이 「<BurningKeywords2:연소>」를 획득하고 「<Heat:검은 불꽃>」 1중첩을 쌓습니다. 「<Heat:검은 불꽃>」이 3중첩에 도달하면 「<Overload:무한한 화염>」 1장을 손에 넣습니다."
   },
   RelicConfig_96652_Name = {
     Text = "검은 불꽃"
@@ -6400,10 +6445,10 @@ local Text_RelicConfig = readonly({
     Text = "오늘, 우리는 두려움을 잊고, 고통을 잊고, 오직 축제를 즐기겠습니다."
   },
   RelicConfig_97346_BattleDesc = {
-    Text = "모든 깨어남체의 크리티컬 확률이 30% 증가합니다. 홀수 턴 시작 시, 모든 적은 현재 HP의 25%를 잃습니다. 자신의 HP 비율이 적보다 낮을 때, 최종 피해가 50% 증가합니다. 자신의 HP 비율이 적보다 높을 경우, 광기 폭발 후 35 pt의 광기를 얻습니다."
+    Text = "모든 각성체의 크리티컬 확률이 30% 증가합니다. 홀수 턴 시작 시, 모든 적은 현재 HP의 25%를 잃습니다. 자신의 HP 비율이 적보다 낮을 때, 최종 피해가 50% 증가합니다. 자신의 HP 비율이 적보다 높을 경우, 광기 폭발 후 35 pt의 광기를 얻습니다."
   },
   RelicConfig_97346_Desc = {
-    Text = "모든 깨어남체의 크리티컬 확률이 30% 증가합니다. 홀수 턴 시작 시, 모든 적은 현재 HP의 25%를 잃습니다. 자신의 HP 비율이 적보다 낮을 때, 최종 피해가 50% 증가합니다. 자신의 HP 비율이 적보다 높을 경우, 광기 폭발 후 35 pt의 광기를 얻습니다."
+    Text = "모든 각성체의 크리티컬 확률이 30% 증가합니다. 홀수 턴 시작 시, 모든 적은 현재 HP의 25%를 잃습니다. 자신의 HP 비율이 적보다 낮을 때, 최종 피해가 50% 증가합니다. 자신의 HP 비율이 적보다 높을 경우, 광기 폭발 후 35 pt의 광기를 얻습니다."
   },
   RelicConfig_97346_Name = {
     Text = "미사그 우승컵"
@@ -6412,10 +6457,10 @@ local Text_RelicConfig = readonly({
     Text = "오늘, 우리는 두려움을 잊고, 고통을 잊고, 오직 축제를 즐기겠습니다."
   },
   RelicConfig_97347_BattleDesc = {
-    Text = "최대 행동력이 2pt 증가하고, 사용하지 않은 행동력은 다음 턴으로 남겨둡니다. 만약 2pt 이상의 행동력을 남겼다면, 다음 턴 시작 시 모든 깨어남체가 광기 20pt를 얻습니다. 만약 행동력을 4pt 이상 남겼을 경우, 다음 턴의 기본 피해가 100% 증가합니다."
+    Text = "최대 행동력이 2pt 증가하고, 사용하지 않은 행동력은 다음 턴으로 남겨둡니다. 만약 2pt 이상의 행동력을 남겼다면, 다음 턴 시작 시 모든 각성체가 광기 20pt를 얻습니다. 만약 행동력을 4pt 이상 남겼을 경우, 다음 턴의 기본 피해가 100% 증가합니다."
   },
   RelicConfig_97347_Desc = {
-    Text = "최대 행동력이 2pt 증가하고, 사용하지 않은 행동력은 다음 턴으로 남겨둡니다. 만약 2pt 이상의 행동력을 남겼다면, 다음 턴 시작 시 모든 깨어남체가 광기 20pt를 얻습니다. 만약 행동력을 4pt 이상 남겼을 경우, 다음 턴의 기본 피해가 100% 증가합니다."
+    Text = "최대 행동력이 2pt 증가하고, 사용하지 않은 행동력은 다음 턴으로 남겨둡니다. 만약 2pt 이상의 행동력을 남겼다면, 다음 턴 시작 시 모든 각성체가 광기 20pt를 얻습니다. 만약 행동력을 4pt 이상 남겼을 경우, 다음 턴의 기본 피해가 100% 증가합니다."
   },
   RelicConfig_97347_Name = {
     Text = "미사그 우승컵"
@@ -6436,10 +6481,10 @@ local Text_RelicConfig = readonly({
     Text = "징후 속에서, 우리는「예술」의 탄생을 목격할 것입니다."
   },
   RelicConfig_98367_BattleDesc = {
-    Text = "모든 깨어남체의 HP 회복과 방어막의 기본 효과가 [Arg1]% 증가한다."
+    Text = "모든 각성체의 HP 회복과 방어막의 기본 효과가 [Arg1]% 증가한다."
   },
   RelicConfig_98367_Desc = {
-    Text = "모든 깨어남체의 HP 회복과 방어막의 기본 효과가 [Arg1]% 증가한다."
+    Text = "모든 각성체의 HP 회복과 방어막의 기본 효과가 [Arg1]% 증가한다."
   },
   RelicConfig_98367_Name = {
     Text = "<WhiteQuality:뱀의 허물>"
@@ -6448,10 +6493,10 @@ local Text_RelicConfig = readonly({
     Text = "자신에게 고통을 주는 걸 통한 탈피로 재생성된다."
   },
   RelicConfig_98368_BattleDesc = {
-    Text = "전투 시작 시 [Arg1]% 피해 강화를 얻습니다. 매 번 다른 깨어남체의 명령 카드를 플레이할 때마다 추가로 [Arg1]% 임시 피해 강화를 얻습니다."
+    Text = "전투 시작 시 [Arg1]% 피해 강화를 얻습니다. 매 번 다른 각성체의 명령 카드를 플레이할 때마다 추가로 [Arg1]% 임시 피해 강화를 얻습니다."
   },
   RelicConfig_98368_Desc = {
-    Text = "전투 시작 시 [Arg1]% 피해 강화를 얻습니다. 매 번 다른 깨어남체의 명령 카드를 플레이할 때마다 추가로 [Arg1]% 임시 피해 강화를 얻습니다."
+    Text = "전투 시작 시 [Arg1]% 피해 강화를 얻습니다. 매 번 다른 각성체의 명령 카드를 플레이할 때마다 추가로 [Arg1]% 임시 피해 강화를 얻습니다."
   },
   RelicConfig_98368_Name = {
     Text = "<OrangeQuality:만화경+>"
@@ -6460,10 +6505,10 @@ local Text_RelicConfig = readonly({
     Text = "생각하고 보는 모든 것이 환상이다."
   },
   RelicConfig_98369_BattleDesc = {
-    Text = "은열쇠 깨어남 후 손에 있는 행동력이 가장 높은 [Arg1]장의 카드에 보존 및 준비를 얻도록 하고, [Arg2] 은열쇠 에너지를 획득합니다."
+    Text = "은열쇠 각성 후 손에 있는 행동력이 가장 높은 [Arg1]장의 카드에 보존 및 준비를 얻도록 하고, [Arg2] 은열쇠 에너지를 획득합니다."
   },
   RelicConfig_98369_Desc = {
-    Text = "은열쇠 깨어남 후 손에 있는 행동력이 가장 높은 [Arg1]장의 카드에 보존 및 준비를 얻도록 하고, [Arg2] 은열쇠 에너지를 획득합니다."
+    Text = "은열쇠 각성 후 손에 있는 행동력이 가장 높은 [Arg1]장의 카드에 보존 및 준비를 얻도록 하고, [Arg2] 은열쇠 에너지를 획득합니다."
   },
   RelicConfig_98369_Name = {
     Text = "<WhiteQuality:이국적인 우표집>"
@@ -6484,10 +6529,10 @@ local Text_RelicConfig = readonly({
     Text = "공간으로 뛰어들기."
   },
   RelicConfig_98371_BattleDesc = {
-    Text = "턴 종료 전, 손에 있는 각 명령 카드 소속 깨어남체는 광기 [Arg1]pt를 얻는다."
+    Text = "턴 종료 전, 손에 있는 각 명령 카드 소속 각성체는 광기 [Arg1]pt를 얻는다."
   },
   RelicConfig_98371_Desc = {
-    Text = "턴 종료 전, 손에 있는 각 명령 카드 소속 깨어남체는 광기 [Arg1]pt를 얻는다."
+    Text = "턴 종료 전, 손에 있는 각 명령 카드 소속 각성체는 광기 [Arg1]pt를 얻는다."
   },
   RelicConfig_98371_Name = {
     Text = "<WhiteQuality:불균형한 저울>"
@@ -6505,7 +6550,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:황혼 속에서>"
   },
   RelicConfig_98372_StoryDesc = {
-    Text = "함께 사진을 찍어봐! 진실타래한 고통을 체험해보자."
+    Text = "함께 사진을 찍어봐! 진실한 고통을 체험해보자."
   },
   RelicConfig_98373_BattleDesc = {
     Text = "「광기 폭발」을 발동하여 [Arg1] 은열쇠 에너지를 획득한다."
@@ -6532,22 +6577,22 @@ local Text_RelicConfig = readonly({
     Text = "당신의 소원에 답합니다."
   },
   RelicConfig_98375_BattleDesc = {
-    Text = "턴 종료 시, 은열쇠 에너지가 최대일 경우, 은열쇠 에너지를 [Arg1] 소모하여 「은열쇠의 새벽빛」 1장을 손패에 추가합니다."
+    Text = "턴 종료 시, 은열쇠 에너지가 최대일 경우, 은열쇠 에너지를 [Arg1] 소모하여 <DerivativeCardKeywords_67:「은열쇠의 새벽빛」> 1장을 손패에 추가합니다."
   },
   RelicConfig_98375_Desc = {
-    Text = "턴 종료 시, 은열쇠 에너지가 최대일 경우, 은열쇠 에너지를 [Arg1] 소모하여 「은열쇠의 새벽빛」 1장을 손패에 추가합니다."
+    Text = "턴 종료 시, 은열쇠 에너지가 최대일 경우, 은열쇠 에너지를 [Arg1] 소모하여 <DerivativeCardKeywords_67:「은열쇠의 새벽빛」> 1장을 손패에 추가합니다."
   },
   RelicConfig_98375_Name = {
     Text = "<OrangeQuality:황혼 속에서+>"
   },
   RelicConfig_98375_StoryDesc = {
-    Text = "함께 사진을 찍어봐! 진실타래한 고통을 체험해보자."
+    Text = "함께 사진을 찍어봐! 진실한 고통을 체험해보자."
   },
   RelicConfig_98376_BattleDesc = {
-    Text = "모든 깨어남체의 HP 회복과 방어막의 기본 효과가 [Arg1]% 증가한다."
+    Text = "모든 각성체의 HP 회복과 방어막의 기본 효과가 [Arg1]% 증가한다."
   },
   RelicConfig_98376_Desc = {
-    Text = "모든 깨어남체의 HP 회복과 방어막의 기본 효과가 [Arg1]% 증가한다."
+    Text = "모든 각성체의 HP 회복과 방어막의 기본 효과가 [Arg1]% 증가한다."
   },
   RelicConfig_98376_Name = {
     Text = "<OrangeQuality:뱀의 허물+>"
@@ -6556,10 +6601,10 @@ local Text_RelicConfig = readonly({
     Text = "자신에게 고통을 주는 걸 통한 탈피로 재생성된다."
   },
   RelicConfig_98377_BattleDesc = {
-    Text = "각 카드가 초차원으로 들어올 시, 드로우 덱에서 해당 카드 소속 깨어남체의 명령 카드를 [Arg1]장 드로우한다. 드로우할 수 없다면 동일한 양의 행동력을 획득한다. 매 턴 최대 2번 발동할 수 있다."
+    Text = "각 카드가 초차원으로 들어올 시, 드로우 덱에서 해당 카드 소속 각성체의 명령 카드를 [Arg1]장 드로우한다. 드로우할 수 없다면 동일한 양의 행동력을 획득한다. 매 턴 최대 2번 발동할 수 있다."
   },
   RelicConfig_98377_Desc = {
-    Text = "각 카드가 초차원으로 들어올 시, 드로우 덱에서 해당 카드 소속 깨어남체의 명령 카드를 [Arg1]장 드로우한다. 드로우할 수 없다면 동일한 양의 행동력을 획득한다. 매 턴 최대 2번 발동할 수 있다."
+    Text = "각 카드가 초차원으로 들어올 시, 드로우 덱에서 해당 카드 소속 각성체의 명령 카드를 [Arg1]장 드로우한다. 드로우할 수 없다면 동일한 양의 행동력을 획득한다. 매 턴 최대 2번 발동할 수 있다."
   },
   RelicConfig_98377_Name = {
     Text = "<WhiteQuality:프리즘>"
@@ -6604,10 +6649,10 @@ local Text_RelicConfig = readonly({
     Text = "진헌되었던 물건."
   },
   RelicConfig_98381_BattleDesc = {
-    Text = "은열쇠를 깨어남한 후, HP [Heal:Arg1]pt를 회복하고 은열쇠 에너지를 [Arg2] 획득한다."
+    Text = "은열쇠를 각성한 후, HP [Heal:Arg1]pt를 회복하고 은열쇠 에너지를 [Arg2] 획득한다."
   },
   RelicConfig_98381_Desc = {
-    Text = "은열쇠를 깨어남한 후, HP [Heal:Arg1]pt를 회복하고 은열쇠 에너지를 [Arg2] 획득한다."
+    Text = "은열쇠를 각성한 후, HP [Heal:Arg1]pt를 회복하고 은열쇠 에너지를 [Arg2] 획득한다."
   },
   RelicConfig_98381_Name = {
     Text = "<WhiteQuality:여행양산>"
@@ -6640,10 +6685,10 @@ local Text_RelicConfig = readonly({
     Text = "이 작은 소황나사의 출신은 고귀하며, 완벽하고 흠잡을 데 없는 기원을 가지고 있습니다."
   },
   RelicConfig_98384_BattleDesc = {
-    Text = "모든 깨어남체의 기초 피해량이 [Arg1]% 증가합니다. 광기 폭발을 발동하기 전에, 이를 발동한 깨어남체의 기초 피해량이 임시로 [Arg2]% 증가합니다."
+    Text = "모든 각성체의 기초 피해량이 [Arg1]% 증가합니다. 광기 폭발을 발동하기 전에, 이를 발동한 각성체의 기초 피해량이 임시로 [Arg2]% 증가합니다."
   },
   RelicConfig_98384_Desc = {
-    Text = "모든 깨어남체의 기초 피해량이 [Arg1]% 증가합니다. 광기 폭발을 발동하기 전에, 이를 발동한 깨어남체의 기초 피해량이 임시로 [Arg2]% 증가합니다."
+    Text = "모든 각성체의 기초 피해량이 [Arg1]% 증가합니다. 광기 폭발을 발동하기 전에, 이를 발동한 각성체의 기초 피해량이 임시로 [Arg2]% 증가합니다."
   },
   RelicConfig_98384_Name = {
     Text = "<WhiteQuality:잊혀진 자의 피>"
@@ -6748,10 +6793,10 @@ local Text_RelicConfig = readonly({
     Text = "성분이 불명확한 약물입니다. \n유명한 바이올리니스트 에릭이 이를 매우 좋아했다고 합니다."
   },
   RelicConfig_98393_BattleDesc = {
-    Text = "모든 깨어남체의 매 턴 첫 「명령 카드」는 [Arg1] 은열쇠 에너지를 얻습니다."
+    Text = "모든 각성체가 턴마다 처음 「명령 카드」를 사용할 때 은열쇠 에너지를 [Arg1] 획득한다."
   },
   RelicConfig_98393_Desc = {
-    Text = "모든 깨어남체의 매 턴 첫 「명령 카드」는 [Arg1] 은열쇠 에너지를 얻습니다."
+    Text = "모든 각성체가 턴마다 처음 「명령 카드」를 사용할 때 은열쇠 에너지를 [Arg1] 획득한다."
   },
   RelicConfig_98393_Name = {
     Text = "<WhiteQuality:말빨>"
@@ -6760,10 +6805,10 @@ local Text_RelicConfig = readonly({
     Text = "상인뿐만 아니라 신앙심 깊은 사람도 말을 잘한다."
   },
   RelicConfig_98394_BattleDesc = {
-    Text = "매 턴 첫 번째 「열쇠」 사용 후 소비한 은열쇠 에너지의 [Arg1]%를 반환합니다."
+    Text = "턴마다 처음 사용하는 「열쇠 지령」은 소모한 은열쇠 에너지의 [Arg1]%를 반환한다."
   },
   RelicConfig_98394_Desc = {
-    Text = "매 턴 첫 번째 「열쇠」 사용 후 소비한 은열쇠 에너지의 [Arg1]%를 반환합니다."
+    Text = "턴마다 처음 사용하는 「열쇠 지령」은 소모한 은열쇠 에너지의 [Arg1]%를 반환한다."
   },
   RelicConfig_98394_Name = {
     Text = "<WhiteQuality:행운의 토끼 발>"
@@ -6781,13 +6826,13 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:사제의 지팡이+>"
   },
   RelicConfig_98395_StoryDesc = {
-    Text = "허락되지 않은 성실타래."
+    Text = "허락되지 않은 성실."
   },
   RelicConfig_98396_BattleDesc = {
-    Text = "전투 시작 시 [Arg1]% 피해 강화를 얻습니다. 매 번 다른 깨어남체의 명령 카드를 플레이할 때마다 추가로 [Arg1]% 임시 피해 강화를 얻습니다."
+    Text = "전투 시작 시 [Arg1]% 피해 강화를 얻습니다. 매 번 다른 각성체의 명령 카드를 플레이할 때마다 추가로 [Arg1]% 임시 피해 강화를 얻습니다."
   },
   RelicConfig_98396_Desc = {
-    Text = "전투 시작 시 [Arg1]% 피해 강화를 얻습니다. 매 번 다른 깨어남체의 명령 카드를 플레이할 때마다 추가로 [Arg1]% 임시 피해 강화를 얻습니다."
+    Text = "전투 시작 시 [Arg1]% 피해 강화를 얻습니다. 매 번 다른 각성체의 명령 카드를 플레이할 때마다 추가로 [Arg1]% 임시 피해 강화를 얻습니다."
   },
   RelicConfig_98396_Name = {
     Text = "<WhiteQuality:만화경>"
@@ -6796,10 +6841,10 @@ local Text_RelicConfig = readonly({
     Text = "생각하고 보는 모든 것이 환상이다."
   },
   RelicConfig_98397_BattleDesc = {
-    Text = "매 턴 두 번째로 「열쇠」를 발동한 후 [Arg1] 은열쇠 에너지를 얻고, 모든 깨어남체가 [Arg2] 광기를 얻습니다."
+    Text = "매 턴 두 번째로 「열쇠」를 발동한 후 [Arg1] 은열쇠 에너지를 얻고, 모든 각성체가 [Arg2] 광기를 얻습니다."
   },
   RelicConfig_98397_Desc = {
-    Text = "매 턴 두 번째로 「열쇠」를 발동한 후 [Arg1] 은열쇠 에너지를 얻고, 모든 깨어남체가 [Arg2] 광기를 얻습니다."
+    Text = "매 턴 두 번째로 「열쇠」를 발동한 후 [Arg1] 은열쇠 에너지를 얻고, 모든 각성체가 [Arg2] 광기를 얻습니다."
   },
   RelicConfig_98397_Name = {
     Text = "<OrangeQuality:정밀 계측기+>"
@@ -6820,10 +6865,10 @@ local Text_RelicConfig = readonly({
     Text = "살인, 강도, 가려움을 다스리는 데 최고의 도구입니다."
   },
   RelicConfig_98399_BattleDesc = {
-    Text = "매 턴 두 번째로 「열쇠」를 발동한 후 [Arg1] 은열쇠 에너지를 얻고, 모든 깨어남체가 [Arg2] 광기를 얻습니다."
+    Text = "매 턴 두 번째로 「열쇠」를 발동한 후 [Arg1] 은열쇠 에너지를 얻고, 모든 각성체가 [Arg2] 광기를 얻습니다."
   },
   RelicConfig_98399_Desc = {
-    Text = "매 턴 두 번째로 「열쇠」를 발동한 후 [Arg1] 은열쇠 에너지를 얻고, 모든 깨어남체가 [Arg2] 광기를 얻습니다."
+    Text = "매 턴 두 번째로 「열쇠」를 발동한 후 [Arg1] 은열쇠 에너지를 얻고, 모든 각성체가 [Arg2] 광기를 얻습니다."
   },
   RelicConfig_98399_Name = {
     Text = "<WhiteQuality:정밀 계측기>"
@@ -6892,10 +6937,10 @@ local Text_RelicConfig = readonly({
     Text = "순간의 아름다움을 영원히 보관합니다."
   },
   RelicConfig_98405_BattleDesc = {
-    Text = "모든 깨어남체의 매 턴 첫 「명령 카드」는 [Arg1] 은열쇠 에너지를 얻습니다."
+    Text = "모든 각성체가 턴마다 처음 「명령 카드」를 사용할 때 은열쇠 에너지를 [Arg1] 획득한다."
   },
   RelicConfig_98405_Desc = {
-    Text = "모든 깨어남체의 매 턴 첫 「명령 카드」는 [Arg1] 은열쇠 에너지를 얻습니다."
+    Text = "모든 각성체가 턴마다 처음 「명령 카드」를 사용할 때 은열쇠 에너지를 [Arg1] 획득한다."
   },
   RelicConfig_98405_Name = {
     Text = "<OrangeQuality:말재간+>"
@@ -6916,10 +6961,10 @@ local Text_RelicConfig = readonly({
     Text = "목수가 아내를 위해 생동감 넘치는 목각 인형을 만들었고, 그것은 그들의 아들을 대신해 그녀의 배 속에서 잠들어 있게 될 것이다."
   },
   RelicConfig_98407_BattleDesc = {
-    Text = "매 턴 첫 번째 「열쇠」 사용 후 소비한 은열쇠 에너지의 [Arg1]%를 반환합니다."
+    Text = "턴마다 처음 사용하는 「열쇠 지령」은 소모한 은열쇠 에너지의 [Arg1]%를 반환한다."
   },
   RelicConfig_98407_Desc = {
-    Text = "매 턴 첫 번째 「열쇠」 사용 후 소비한 은열쇠 에너지의 [Arg1]%를 반환합니다."
+    Text = "턴마다 처음 사용하는 「열쇠 지령」은 소모한 은열쇠 에너지의 [Arg1]%를 반환한다."
   },
   RelicConfig_98407_Name = {
     Text = "<OrangeQuality:행운의 토끼 발+>"
@@ -6928,10 +6973,10 @@ local Text_RelicConfig = readonly({
     Text = "토끼에게는 그다지 운이 좋지 않았다."
   },
   RelicConfig_98408_BattleDesc = {
-    Text = "턴 시작 시, 모든 광기가 부족하여 광기 폭발을 사용할 수 없는 깨어남체는 [Arg1] 점의 광기를 얻습니다。"
+    Text = "턴 시작 시, 모든 광기가 부족하여 광기 폭발을 사용할 수 없는 각성체는 [Arg1] 점의 광기를 얻습니다。"
   },
   RelicConfig_98408_Desc = {
-    Text = "턴 시작 시, 모든 광기가 부족하여 광기 폭발을 사용할 수 없는 깨어남체는 [Arg1] 점의 광기를 얻습니다。"
+    Text = "턴 시작 시, 모든 광기가 부족하여 광기 폭발을 사용할 수 없는 각성체는 [Arg1] 점의 광기를 얻습니다。"
   },
   RelicConfig_98408_Name = {
     Text = "<WhiteQuality:이스터 에그 타임>"
@@ -7000,10 +7045,10 @@ local Text_RelicConfig = readonly({
     Text = "보아하니, 그도 도망치지 못한 것 같습니다."
   },
   RelicConfig_98414_BattleDesc = {
-    Text = "모든 깨어남체의 기초 피해량이 [Arg1]% 증가합니다. 광기 폭발을 발동하기 전에, 이를 발동한 깨어남체의 기초 피해량이 임시로 [Arg2]% 증가합니다."
+    Text = "모든 각성체의 기초 피해량이 [Arg1]% 증가합니다. 광기 폭발을 발동하기 전에, 이를 발동한 각성체의 기초 피해량이 임시로 [Arg2]% 증가합니다."
   },
   RelicConfig_98414_Desc = {
-    Text = "모든 깨어남체의 기초 피해량이 [Arg1]% 증가합니다. 광기 폭발을 발동하기 전에, 이를 발동한 깨어남체의 기초 피해량이 임시로 [Arg2]% 증가합니다."
+    Text = "모든 각성체의 기초 피해량이 [Arg1]% 증가합니다. 광기 폭발을 발동하기 전에, 이를 발동한 각성체의 기초 피해량이 임시로 [Arg2]% 증가합니다."
   },
   RelicConfig_98414_Name = {
     Text = "<OrangeQuality:잊혀진 자의 피+>"
@@ -7012,10 +7057,10 @@ local Text_RelicConfig = readonly({
     Text = "점점 소멸된다."
   },
   RelicConfig_98415_BattleDesc = {
-    Text = "은열쇠를 깨어남한 후, HP [Heal:Arg1]pt를 회복하고 은열쇠 에너지를 [Arg2] 획득한다."
+    Text = "은열쇠를 각성한 후, HP [Heal:Arg1]pt를 회복하고 은열쇠 에너지를 [Arg2] 획득한다."
   },
   RelicConfig_98415_Desc = {
-    Text = "은열쇠를 깨어남한 후, HP [Heal:Arg1]pt를 회복하고 은열쇠 에너지를 [Arg2] 획득한다."
+    Text = "은열쇠를 각성한 후, HP [Heal:Arg1]pt를 회복하고 은열쇠 에너지를 [Arg2] 획득한다."
   },
   RelicConfig_98415_Name = {
     Text = "<OrangeQuality:여행용 양산+>"
@@ -7036,10 +7081,10 @@ local Text_RelicConfig = readonly({
     Text = "당신의 변기와 단짝친구다."
   },
   RelicConfig_98417_BattleDesc = {
-    Text = "턴 시작 시, 모든 광기가 부족하여 광기 폭발을 사용할 수 없는 깨어남체는 [Arg1] 점의 광기를 얻습니다。"
+    Text = "턴 시작 시, 모든 광기가 부족하여 광기 폭발을 사용할 수 없는 각성체는 [Arg1] 점의 광기를 얻습니다。"
   },
   RelicConfig_98417_Desc = {
-    Text = "턴 시작 시, 모든 광기가 부족하여 광기 폭발을 사용할 수 없는 깨어남체는 [Arg1] 점의 광기를 얻습니다。"
+    Text = "턴 시작 시, 모든 광기가 부족하여 광기 폭발을 사용할 수 없는 각성체는 [Arg1] 점의 광기를 얻습니다。"
   },
   RelicConfig_98417_Name = {
     Text = "<OrangeQuality:이스터 에그+>"
@@ -7072,10 +7117,10 @@ local Text_RelicConfig = readonly({
     Text = "별들 사이를 거닐다."
   },
   RelicConfig_98420_BattleDesc = {
-    Text = "각 카드가 초차원으로 들어올 시, 드로우 덱에서 해당 카드 소속 깨어남체의 명령 카드를 [Arg1]장 드로우한다. 드로우할 수 없다면 동일한 양의 행동력을 획득한다. 매 턴 최대 2번 발동할 수 있다."
+    Text = "각 카드가 초차원으로 들어올 시, 드로우 덱에서 해당 카드 소속 각성체의 명령 카드를 [Arg1]장 드로우한다. 드로우할 수 없다면 동일한 양의 행동력을 획득한다. 매 턴 최대 2번 발동할 수 있다."
   },
   RelicConfig_98420_Desc = {
-    Text = "각 카드가 초차원으로 들어올 시, 드로우 덱에서 해당 카드 소속 깨어남체의 명령 카드를 [Arg1]장 드로우한다. 드로우할 수 없다면 동일한 양의 행동력을 획득한다. 매 턴 최대 2번 발동할 수 있다."
+    Text = "각 카드가 초차원으로 들어올 시, 드로우 덱에서 해당 카드 소속 각성체의 명령 카드를 [Arg1]장 드로우한다. 드로우할 수 없다면 동일한 양의 행동력을 획득한다. 매 턴 최대 2번 발동할 수 있다."
   },
   RelicConfig_98420_Name = {
     Text = "<OrangeQuality:삼각 프리즘+>"
@@ -7084,10 +7129,10 @@ local Text_RelicConfig = readonly({
     Text = "“빛은 일곱 가지 색으로 이루어져 있습니다.”"
   },
   RelicConfig_98421_BattleDesc = {
-    Text = "은열쇠 깨어남 후 손에 있는 행동력이 가장 높은 [Arg1]장의 카드에 보존 및 준비를 얻도록 하고, [Arg2] 은열쇠 에너지를 획득합니다."
+    Text = "은열쇠 각성 후 손에 있는 행동력이 가장 높은 [Arg1]장의 카드에 보존 및 준비를 얻도록 하고, [Arg2] 은열쇠 에너지를 획득합니다."
   },
   RelicConfig_98421_Desc = {
-    Text = "은열쇠 깨어남 후 손에 있는 행동력이 가장 높은 [Arg1]장의 카드에 보존 및 준비를 얻도록 하고, [Arg2] 은열쇠 에너지를 획득합니다."
+    Text = "은열쇠 각성 후 손에 있는 행동력이 가장 높은 [Arg1]장의 카드에 보존 및 준비를 얻도록 하고, [Arg2] 은열쇠 에너지를 획득합니다."
   },
   RelicConfig_98421_Name = {
     Text = "<OrangeQuality:이국의 우편집+>"
@@ -7096,10 +7141,10 @@ local Text_RelicConfig = readonly({
     Text = "정량화된 추억."
   },
   RelicConfig_98422_BattleDesc = {
-    Text = "턴 종료 전, 손에 있는 각 명령 카드의 소속 깨어남체는 광기 [Arg1]pt를 얻는다."
+    Text = "턴 종료 전, 손에 있는 각 명령 카드의 소속 각성체는 광기 [Arg1]pt를 얻는다."
   },
   RelicConfig_98422_Desc = {
-    Text = "턴 종료 전, 손에 있는 각 명령 카드의 소속 깨어남체는 광기 [Arg1]pt를 얻는다."
+    Text = "턴 종료 전, 손에 있는 각 명령 카드의 소속 각성체는 광기 [Arg1]pt를 얻는다."
   },
   RelicConfig_98422_Name = {
     Text = "<OrangeQuality:기울어진 저울+>"
@@ -7117,7 +7162,7 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:제사장 지팡이>"
   },
   RelicConfig_98423_StoryDesc = {
-    Text = "허락되지 않은 성실타래."
+    Text = "허락되지 않은 성실."
   },
   RelicConfig_98424_BattleDesc = {
     Text = "전투 시작 시 피해 증폭 [Arg1]%를 얻는다. 매 턴 첫 번째에 중독을 적용한 후 카드 [Arg2]장을 드로우한다."
@@ -7168,10 +7213,10 @@ local Text_RelicConfig = readonly({
     Text = "의사의 신분을 상징하는 가방, 아주 무겁다.\n그것을 여는 사람이 진짜 의사가 아닐 수 있다."
   },
   RelicConfig_98891_BattleDesc = {
-    Text = "전투 시작 후, 5층 「<LostWay:잃어버린 길>」을 얻으며, 지시 카드를 3장 사용할 때마다 1층 감소한다.\n모든 「<LostWay:잃어버린 길>」이 제거된 후, 모든 깨어남체에게 100 pt의 광기를 주며, 지시 카드를 3장 사용할 때마다 [Arg1] pt HP 회복, 전방 적에게 적의 최대 HP의 1%만큼 <Corrosion:부식>을 적용한다."
+    Text = "전투 시작 후, 5스택 「<LostWay:잃어버린 길>」을 얻으며, 지시 카드를 3장 사용할 때마다 1스택 감소한다.\n모든 「<LostWay:잃어버린 길>」이 제거된 후, 모든 각성체에게 100 pt의 광기를 주며, 지시 카드를 3장 사용할 때마다 [Arg1] pt HP 회복, 전방 적에게 적의 최대 HP의 1%만큼 <Corrosion:부식>을 적용한다."
   },
   RelicConfig_98891_Desc = {
-    Text = "전투 시작 후, 5층 「<LostWay:잃어버린 길>」을 얻으며, 지시 카드를 3장 사용할 때마다 1층 감소한다.\n모든 「<LostWay:잃어버린 길>」이 제거된 후, 모든 깨어남체에게 100 pt의 광기를 주며, 지시 카드를 3장 사용할 때마다 [Arg1] pt HP 회복, 전방 적에게 적의 최대 HP의 1%만큼 <Corrosion:부식>을 적용한다."
+    Text = "전투 시작 후, 5스택 「<LostWay:잃어버린 길>」을 얻으며, 지시 카드를 3장 사용할 때마다 1스택 감소한다.\n모든 「<LostWay:잃어버린 길>」이 제거된 후, 모든 각성체에게 100 pt의 광기를 주며, 지시 카드를 3장 사용할 때마다 [Arg1] pt HP 회복, 전방 적에게 적의 최대 HP의 1%만큼 <Corrosion:부식>을 적용한다."
   },
   RelicConfig_98891_Name = {
     Text = "구조의 성불"

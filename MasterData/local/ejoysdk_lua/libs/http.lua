@@ -15,8 +15,7 @@ M.Header = {
       if 0 == key or 1 == key then
         return
       end
-      do return rawget, self, key:lower() end
-      return rawget, self, key:lower()
+      return rawget(self, key:lower())
     end,
     __newindex = function(self, key, value)
       local v = value
@@ -40,8 +39,7 @@ M.Header = {
         obj[k:lower()] = v
       end
     end
-    do return setmetatable, obj end
-    return setmetatable, obj, M.Header.header_meta_table, pairs(headers)
+    return setmetatable(obj, M.Header.header_meta_table)
   end
 }
 local FormData = {}
@@ -49,14 +47,10 @@ FormData.__index = FormData
 
 function FormData.New()
   local boundary = FormData.gen_boundary()
-  do return setmetatable, {
+  return setmetatable({
     params = {},
     boundary = boundary
-  } end
-  return setmetatable, {
-    params = {},
-    boundary = boundary
-  }, FormData
+  }, FormData)
 end
 
 function FormData:add_part(key, data, content_type, content_encoding, filename)
@@ -120,8 +114,7 @@ function FormData:build()
     encode_part(r, v)
   end
   r[#r + 1] = "--" .. boundary .. "--"
-  do return table.concat end
-  return table.concat, r, boundary, "--", nil, nil, encode_part, r, v
+  return table.concat(r)
 end
 
 function FormData.gen_boundary()
@@ -130,20 +123,16 @@ function FormData.gen_boundary()
     t[i] = string.char(math.random(65, 90))
   end
   t[18] = "-BOUNDARY"
-  do return table.concat end
-  return table.concat, t, 1, nil, string.char(math.random(65, 90)), math.random(65, 90)
+  return table.concat(t)
 end
 
 local NativeBuildFormData = {}
 NativeBuildFormData.__index = NativeBuildFormData
 
 function NativeBuildFormData.New()
-  do return setmetatable, {
+  return setmetatable({
     params = {}
-  } end
-  return setmetatable, {
-    params = {}
-  }, NativeBuildFormData
+  }, NativeBuildFormData)
 end
 
 function NativeBuildFormData:add_file(name, file_path, content_type, filename)
@@ -359,8 +348,7 @@ function RequestBuilder:build()
     assert(request_params.headers["Content-Type"] == self._data.content_type)
   end
   request_params["Content-Type"] = self._data.content_type
-  do return Request.New, Request, self._data.url, request_params, self._data.content_type end
-  return Request.New, Request, self._data.url, request_params, self._data.content_type, self._data.body
+  return Request:New(self._data.url, request_params, self._data.content_type, self._data.body)
 end
 
 function M.post(url, params, _content_type, body, cb)
@@ -403,11 +391,9 @@ function M.body_tostring(body, content_type)
   end
   assert(type(body) == "table")
   if content_type == M.Header.CONTENT_TYPE.CT_JSON then
-    do return JSON.encode end
-    return JSON.encode, body, body
+    return JSON.encode(body)
   elseif content_type == M.Header.CONTENT_TYPE.CT_URLENCODED then
-    do return URI.encode_query_with_array_separate end
-    return URI.encode_query_with_array_separate, body, body
+    return URI.encode_query_with_array_separate(body)
   end
   assert(false, content_type)
 end

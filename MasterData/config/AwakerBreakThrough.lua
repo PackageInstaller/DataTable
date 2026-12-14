@@ -14,7 +14,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 6,
           [10108] = 1200
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@知者_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@知者_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -35,7 +35,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@知者_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@知者_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -56,7 +56,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@知者_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@知者_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -77,7 +77,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@知者_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@知者_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -98,7 +98,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@知者_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@知者_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -126,7 +126,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 6,
           [10108] = 1200
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@美德骑士_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@美德骑士_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -147,7 +147,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@美德骑士_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@美德骑士_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -168,7 +168,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@美德骑士_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@美德骑士_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -189,7 +189,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@美德骑士_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@美德骑士_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -210,7 +210,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@美德骑士_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@美德骑士_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -238,7 +238,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 6,
           [10108] = 1200
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鲸跃_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鲸跃_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -259,7 +259,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鲸跃_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鲸跃_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -280,7 +280,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鲸跃_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鲸跃_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -301,7 +301,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鲸跃_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鲸跃_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -322,7 +322,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鲸跃_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鲸跃_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -350,7 +350,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 6,
           [10108] = 1200
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@缸中之脑_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@缸中之脑_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -371,7 +371,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@缸中之脑_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@缸中之脑_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -392,7 +392,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@缸中之脑_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@缸中之脑_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -413,7 +413,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@缸中之脑_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@缸中之脑_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -434,7 +434,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@缸中之脑_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@缸中之脑_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -462,7 +462,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@睡莲_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@睡莲_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -483,7 +483,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [18142] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@睡莲_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@睡莲_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -504,7 +504,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [18142] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@睡莲_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@睡莲_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -525,7 +525,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [18142] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@睡莲_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@睡莲_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -546,7 +546,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [18142] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@睡莲_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@睡莲_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -574,7 +574,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鹦鹉螺_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鹦鹉螺_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -595,7 +595,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鹦鹉螺_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鹦鹉螺_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -616,7 +616,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鹦鹉螺_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鹦鹉螺_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -637,7 +637,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鹦鹉螺_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鹦鹉螺_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -658,7 +658,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鹦鹉螺_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@鹦鹉螺_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -686,7 +686,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@24_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@24_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -707,7 +707,7 @@ local AwakerBreakThrough = readonly({
           [18159] = 1.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@24_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@24_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -728,7 +728,7 @@ local AwakerBreakThrough = readonly({
           [18159] = 1.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@24_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@24_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -749,7 +749,7 @@ local AwakerBreakThrough = readonly({
           [18159] = 1.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@24_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@24_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -770,7 +770,7 @@ local AwakerBreakThrough = readonly({
           [18159] = 1.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@24_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@24_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -798,7 +798,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@甜蜜恶鬼_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@甜蜜恶鬼_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -819,7 +819,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@甜蜜恶鬼_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@甜蜜恶鬼_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -840,7 +840,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@甜蜜恶鬼_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@甜蜜恶鬼_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -861,7 +861,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@甜蜜恶鬼_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@甜蜜恶鬼_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -882,7 +882,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@甜蜜恶鬼_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@甜蜜恶鬼_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -910,7 +910,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@空想利刃_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@空想利刃_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -931,7 +931,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@空想利刃_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@空想利刃_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -952,7 +952,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@空想利刃_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@空想利刃_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -973,7 +973,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@空想利刃_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@空想利刃_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -994,7 +994,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@空想利刃_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@空想利刃_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -1022,7 +1022,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@淤泥之花_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@淤泥之花_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -1043,7 +1043,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@淤泥之花_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@淤泥之花_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -1064,7 +1064,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@淤泥之花_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@淤泥之花_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -1085,7 +1085,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@淤泥之花_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@淤泥之花_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -1106,7 +1106,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@淤泥之花_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@淤泥之花_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -1134,7 +1134,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@幸运侦探_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@幸运侦探_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -1155,7 +1155,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 1.2,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@幸运侦探_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@幸运侦探_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -1176,7 +1176,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 1.2,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@幸运侦探_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@幸运侦探_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -1197,7 +1197,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 1.2,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@幸运侦探_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@幸运侦探_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -1218,7 +1218,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 1.2,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@幸运侦探_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@幸运侦探_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -1246,7 +1246,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凸月侍女_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凸月侍女_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -1267,7 +1267,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 2.8,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凸月侍女_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凸月侍女_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -1288,7 +1288,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 2.8,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凸月侍女_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凸月侍女_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -1309,7 +1309,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 2.8,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凸月侍女_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凸月侍女_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -1330,7 +1330,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 2.8,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凸月侍女_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凸月侍女_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -1358,7 +1358,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@守梦人_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@守梦人_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -1379,7 +1379,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@守梦人_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@守梦人_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -1400,7 +1400,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@守梦人_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@守梦人_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -1421,7 +1421,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@守梦人_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@守梦人_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -1442,7 +1442,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@守梦人_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@守梦人_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -1470,7 +1470,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉渊者_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉渊者_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -1491,7 +1491,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉渊者_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉渊者_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -1512,7 +1512,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉渊者_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉渊者_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -1533,7 +1533,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉渊者_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉渊者_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -1554,7 +1554,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉渊者_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉渊者_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -1582,7 +1582,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海月_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海月_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -1603,7 +1603,7 @@ local AwakerBreakThrough = readonly({
           [18159] = 1.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海月_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海月_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -1624,7 +1624,7 @@ local AwakerBreakThrough = readonly({
           [18159] = 1.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海月_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海月_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -1645,7 +1645,7 @@ local AwakerBreakThrough = readonly({
           [18159] = 1.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海月_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海月_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -1666,7 +1666,7 @@ local AwakerBreakThrough = readonly({
           [18159] = 1.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海月_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海月_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -1694,7 +1694,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@原初信徒_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@原初信徒_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -1715,7 +1715,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18142] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@原初信徒_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@原初信徒_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -1736,7 +1736,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18142] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@原初信徒_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@原初信徒_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -1757,7 +1757,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18142] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@原初信徒_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@原初信徒_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -1778,7 +1778,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18142] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@原初信徒_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@原初信徒_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -1806,7 +1806,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@雕砌者_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@雕砌者_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -1827,7 +1827,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@雕砌者_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@雕砌者_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -1848,7 +1848,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@雕砌者_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@雕砌者_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -1869,7 +1869,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@雕砌者_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@雕砌者_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -1890,7 +1890,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@雕砌者_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@雕砌者_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -1918,7 +1918,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海之使徒_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海之使徒_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -1939,7 +1939,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18126] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海之使徒_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海之使徒_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -1960,7 +1960,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18126] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海之使徒_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海之使徒_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -1981,7 +1981,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18126] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海之使徒_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海之使徒_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -2002,7 +2002,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18126] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海之使徒_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@海之使徒_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -2030,7 +2030,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@复仇巨刃_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@复仇巨刃_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -2051,7 +2051,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@复仇巨刃_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@复仇巨刃_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -2072,7 +2072,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@复仇巨刃_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@复仇巨刃_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -2093,7 +2093,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@复仇巨刃_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@复仇巨刃_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -2114,7 +2114,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@复仇巨刃_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@复仇巨刃_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -2142,7 +2142,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉睡之主_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉睡之主_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -2163,7 +2163,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉睡之主_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉睡之主_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -2184,7 +2184,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉睡之主_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉睡之主_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -2205,7 +2205,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉睡之主_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉睡之主_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -2226,7 +2226,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉睡之主_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沉睡之主_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -2254,7 +2254,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@深海淑女_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@深海淑女_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -2275,7 +2275,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@深海淑女_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@深海淑女_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -2296,7 +2296,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@深海淑女_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@深海淑女_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -2317,7 +2317,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@深海淑女_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@深海淑女_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -2338,7 +2338,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@深海淑女_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@深海淑女_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -2366,7 +2366,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@渴血患者_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@渴血患者_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -2387,7 +2387,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@渴血患者_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@渴血患者_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -2408,7 +2408,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@渴血患者_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@渴血患者_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -2429,7 +2429,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@渴血患者_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@渴血患者_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -2450,7 +2450,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@渴血患者_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@渴血患者_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -2478,7 +2478,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猩红_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猩红_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -2499,7 +2499,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猩红_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猩红_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -2520,7 +2520,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猩红_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猩红_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -2541,7 +2541,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猩红_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猩红_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -2562,7 +2562,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猩红_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猩红_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -2590,7 +2590,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@破链者_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@破链者_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -2611,7 +2611,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@破链者_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@破链者_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -2632,7 +2632,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@破链者_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@破链者_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -2653,7 +2653,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@破链者_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@破链者_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -2674,7 +2674,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@破链者_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@破链者_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -2702,7 +2702,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@丰穰之息_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@丰穰之息_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -2723,7 +2723,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@丰穰之息_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@丰穰之息_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -2744,7 +2744,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@丰穰之息_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@丰穰之息_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -2765,7 +2765,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@丰穰之息_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@丰穰之息_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -2786,7 +2786,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@丰穰之息_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@丰穰之息_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -2814,7 +2814,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@仁爱主祭_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@仁爱主祭_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -2835,7 +2835,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@仁爱主祭_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@仁爱主祭_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -2856,7 +2856,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@仁爱主祭_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@仁爱主祭_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -2877,7 +2877,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@仁爱主祭_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@仁爱主祭_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -2898,7 +2898,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@仁爱主祭_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@仁爱主祭_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -2926,7 +2926,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@红夫人_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@红夫人_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -2947,7 +2947,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@红夫人_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@红夫人_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -2968,7 +2968,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@红夫人_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@红夫人_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -2989,7 +2989,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@红夫人_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@红夫人_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -3010,7 +3010,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@红夫人_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@红夫人_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -3038,7 +3038,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迷宫蛛_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迷宫蛛_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -3059,7 +3059,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 0.6,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迷宫蛛_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迷宫蛛_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -3080,7 +3080,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 0.6,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迷宫蛛_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迷宫蛛_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -3101,7 +3101,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 0.6,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迷宫蛛_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迷宫蛛_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -3122,7 +3122,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 0.6,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迷宫蛛_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迷宫蛛_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -3150,7 +3150,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@石之眼_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@石之眼_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -3171,7 +3171,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@石之眼_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@石之眼_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -3192,7 +3192,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@石之眼_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@石之眼_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -3213,7 +3213,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@石之眼_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@石之眼_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -3234,7 +3234,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@石之眼_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@石之眼_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -3262,7 +3262,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@星之芽_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@星之芽_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -3283,7 +3283,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@星之芽_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@星之芽_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -3304,7 +3304,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@星之芽_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@星之芽_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -3325,7 +3325,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@星之芽_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@星之芽_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -3346,7 +3346,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@星之芽_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@星之芽_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -3374,7 +3374,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@青炎舞者_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@青炎舞者_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -3395,7 +3395,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@青炎舞者_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@青炎舞者_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -3416,7 +3416,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@青炎舞者_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@青炎舞者_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -3437,7 +3437,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@青炎舞者_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@青炎舞者_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -3458,7 +3458,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@青炎舞者_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@青炎舞者_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -3486,7 +3486,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@荆棘女王_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@荆棘女王_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -3507,7 +3507,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@荆棘女王_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@荆棘女王_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -3528,7 +3528,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@荆棘女王_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@荆棘女王_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -3549,7 +3549,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@荆棘女王_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@荆棘女王_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -3570,7 +3570,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18155] = 0.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@荆棘女王_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@荆棘女王_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -3598,7 +3598,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猎颅魔女_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猎颅魔女_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -3619,7 +3619,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猎颅魔女_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猎颅魔女_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -3640,7 +3640,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猎颅魔女_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猎颅魔女_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -3661,7 +3661,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猎颅魔女_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猎颅魔女_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -3682,7 +3682,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猎颅魔女_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@猎颅魔女_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -3710,7 +3710,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@歌者_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@歌者_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -3731,7 +3731,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 1.2,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@歌者_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@歌者_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -3752,7 +3752,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 1.2,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@歌者_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@歌者_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -3773,7 +3773,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 1.2,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@歌者_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@歌者_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -3794,7 +3794,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 1.2,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@歌者_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@歌者_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -3822,7 +3822,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迁移者_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迁移者_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -3843,7 +3843,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 0.6,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迁移者_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迁移者_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -3864,7 +3864,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 0.6,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迁移者_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迁移者_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -3885,7 +3885,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 0.6,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迁移者_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迁移者_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -3906,7 +3906,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 0.6,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迁移者_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@迁移者_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -3934,7 +3934,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@无名诗篇_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@无名诗篇_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -3955,7 +3955,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@无名诗篇_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@无名诗篇_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -3976,7 +3976,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@无名诗篇_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@无名诗篇_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -3997,7 +3997,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@无名诗篇_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@无名诗篇_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -4018,7 +4018,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@无名诗篇_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@无名诗篇_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -4046,7 +4046,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -4067,7 +4067,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -4088,7 +4088,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -4109,7 +4109,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -4130,7 +4130,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -4158,7 +4158,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@嘀嗒人_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@嘀嗒人_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -4179,7 +4179,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@嘀嗒人_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@嘀嗒人_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -4200,7 +4200,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@嘀嗒人_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@嘀嗒人_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -4221,7 +4221,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@嘀嗒人_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@嘀嗒人_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -4242,7 +4242,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@嘀嗒人_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@嘀嗒人_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -4270,7 +4270,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@奇术师_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@奇术师_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -4291,7 +4291,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@奇术师_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@奇术师_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -4312,7 +4312,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@奇术师_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@奇术师_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -4333,7 +4333,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@奇术师_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@奇术师_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -4354,7 +4354,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@奇术师_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@奇术师_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -4382,7 +4382,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 6,
           [10108] = 1200
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源知者_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源知者_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -4403,7 +4403,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源知者_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源知者_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -4424,7 +4424,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源知者_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源知者_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -4445,7 +4445,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源知者_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源知者_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -4466,7 +4466,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源知者_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源知者_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -4494,7 +4494,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 6,
           [10108] = 1200
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源缸中之脑_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源缸中之脑_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -4515,7 +4515,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源缸中之脑_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源缸中之脑_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -4536,7 +4536,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源缸中之脑_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源缸中之脑_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -4557,7 +4557,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源缸中之脑_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源缸中之脑_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -4578,7 +4578,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 1.2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源缸中之脑_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源缸中之脑_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -4606,7 +4606,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源破链者_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源破链者_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -4627,7 +4627,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源破链者_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源破链者_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -4648,7 +4648,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源破链者_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源破链者_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -4669,7 +4669,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源破链者_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源破链者_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -4690,7 +4690,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源破链者_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源破链者_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -4718,7 +4718,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@哈姆林_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@哈姆林_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -4739,7 +4739,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@哈姆林_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@哈姆林_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -4760,7 +4760,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@哈姆林_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@哈姆林_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -4781,7 +4781,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@哈姆林_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@哈姆林_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -4802,7 +4802,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@哈姆林_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@哈姆林_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -4830,7 +4830,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@塔薇_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@塔薇_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -4851,7 +4851,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@塔薇_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@塔薇_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -4872,7 +4872,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@塔薇_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@塔薇_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -4893,7 +4893,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@塔薇_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@塔薇_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -4914,7 +4914,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@塔薇_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@塔薇_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -4942,7 +4942,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者特殊_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者特殊_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -4962,7 +4962,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18159] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者特殊_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者特殊_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -4982,7 +4982,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18159] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者特殊_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者特殊_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -5002,7 +5002,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18159] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者特殊_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者特殊_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -5022,7 +5022,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18159] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者特殊_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@窜行者特殊_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -5049,7 +5049,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克莱门汀_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克莱门汀_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -5070,7 +5070,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克莱门汀_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克莱门汀_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -5091,7 +5091,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克莱门汀_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克莱门汀_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -5112,7 +5112,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克莱门汀_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克莱门汀_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -5133,7 +5133,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克莱门汀_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克莱门汀_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -5161,7 +5161,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克珀珊特_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克珀珊特_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -5182,7 +5182,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克珀珊特_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克珀珊特_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -5203,7 +5203,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克珀珊特_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克珀珊特_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -5224,7 +5224,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克珀珊特_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克珀珊特_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -5245,7 +5245,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克珀珊特_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@克珀珊特_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -5273,7 +5273,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡斯托尔_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡斯托尔_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -5294,7 +5294,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18142] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡斯托尔_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡斯托尔_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -5315,7 +5315,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18142] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡斯托尔_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡斯托尔_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -5336,7 +5336,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18142] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡斯托尔_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡斯托尔_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -5357,7 +5357,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18142] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡斯托尔_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡斯托尔_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -5385,7 +5385,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@杜勒赛因_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@杜勒赛因_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -5406,7 +5406,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@杜勒赛因_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@杜勒赛因_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -5427,7 +5427,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@杜勒赛因_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@杜勒赛因_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -5448,7 +5448,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@杜勒赛因_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@杜勒赛因_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -5469,7 +5469,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@杜勒赛因_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@杜勒赛因_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -5497,7 +5497,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凯蒂古拉_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凯蒂古拉_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -5518,7 +5518,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凯蒂古拉_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凯蒂古拉_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -5539,7 +5539,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凯蒂古拉_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凯蒂古拉_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -5560,7 +5560,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凯蒂古拉_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凯蒂古拉_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -5581,7 +5581,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18159] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凯蒂古拉_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@凯蒂古拉_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -5609,7 +5609,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@皮克曼_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@皮克曼_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -5630,7 +5630,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@皮克曼_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@皮克曼_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -5651,7 +5651,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@皮克曼_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@皮克曼_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -5672,7 +5672,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@皮克曼_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@皮克曼_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -5693,7 +5693,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@皮克曼_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@皮克曼_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -5721,7 +5721,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@波吕克斯_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@波吕克斯_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -5742,7 +5742,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 0.8,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@波吕克斯_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@波吕克斯_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -5763,7 +5763,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 0.8,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@波吕克斯_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@波吕克斯_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -5784,7 +5784,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 0.8,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@波吕克斯_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@波吕克斯_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -5805,7 +5805,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 0.8,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@波吕克斯_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@波吕克斯_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -5833,7 +5833,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源深海淑女_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源深海淑女_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -5854,7 +5854,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源深海淑女_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源深海淑女_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -5875,7 +5875,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源深海淑女_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源深海淑女_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -5896,7 +5896,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源深海淑女_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源深海淑女_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -5917,7 +5917,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18139] = 2.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源深海淑女_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源深海淑女_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -5945,7 +5945,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@茉夏_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@茉夏_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -5966,7 +5966,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@茉夏_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@茉夏_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -5987,7 +5987,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@茉夏_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@茉夏_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -6008,7 +6008,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@茉夏_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@茉夏_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -6029,7 +6029,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 5.6,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@茉夏_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@茉夏_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -6057,7 +6057,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@徐_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@徐_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -6078,7 +6078,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@徐_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@徐_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -6099,7 +6099,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@徐_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@徐_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -6120,7 +6120,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@徐_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@徐_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -6141,7 +6141,7 @@ local AwakerBreakThrough = readonly({
           [18142] = 1.6,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@徐_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@徐_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -6169,7 +6169,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@莫丝_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@莫丝_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -6190,7 +6190,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18139] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@莫丝_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@莫丝_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -6211,7 +6211,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18139] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@莫丝_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@莫丝_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -6232,7 +6232,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18139] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@莫丝_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@莫丝_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -6253,7 +6253,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18139] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@莫丝_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@莫丝_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -6281,7 +6281,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@阿拉克涅_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@阿拉克涅_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -6302,7 +6302,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@阿拉克涅_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@阿拉克涅_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -6323,7 +6323,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@阿拉克涅_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@阿拉克涅_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -6344,7 +6344,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@阿拉克涅_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@阿拉克涅_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -6365,7 +6365,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [18151] = 2.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@阿拉克涅_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@阿拉克涅_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -6393,7 +6393,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沙耶_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沙耶_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -6414,7 +6414,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沙耶_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沙耶_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -6435,7 +6435,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沙耶_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沙耶_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -6456,7 +6456,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沙耶_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沙耶_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -6477,7 +6477,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 2,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沙耶_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@沙耶_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -6505,7 +6505,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@庞托斯_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@庞托斯_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -6526,7 +6526,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@庞托斯_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@庞托斯_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -6547,7 +6547,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@庞托斯_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@庞托斯_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -6568,7 +6568,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@庞托斯_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@庞托斯_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -6589,7 +6589,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@庞托斯_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@庞托斯_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -6617,7 +6617,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@蚀灭·萝坦_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@蚀灭·萝坦_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -6638,7 +6638,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 2.8,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@蚀灭·萝坦_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@蚀灭·萝坦_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -6659,7 +6659,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 2.8,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@蚀灭·萝坦_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@蚀灭·萝坦_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -6680,7 +6680,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 2.8,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@蚀灭·萝坦_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@蚀灭·萝坦_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -6701,7 +6701,7 @@ local AwakerBreakThrough = readonly({
           [18151] = 2.8,
           [18155] = 1.2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@蚀灭·萝坦_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@蚀灭·萝坦_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -6729,7 +6729,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡拉布_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡拉布_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -6750,7 +6750,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡拉布_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡拉布_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -6771,7 +6771,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡拉布_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡拉布_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -6792,7 +6792,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡拉布_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡拉布_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -6813,7 +6813,7 @@ local AwakerBreakThrough = readonly({
           [18126] = 4,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡拉布_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@卡拉布_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -6828,8 +6828,8 @@ local AwakerBreakThrough = readonly({
       })
     })
   },
-  [94451] = {
-    ID = 94451,
+  [148578] = {
+    ID = 148578,
     data_list = readonly({
       readonly({
         Level = 0,
@@ -6841,7 +6841,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源奥吉尔_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@负誓·奥吉尔_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -6862,7 +6862,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源奥吉尔_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@负誓·奥吉尔_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -6883,7 +6883,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源奥吉尔_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@负誓·奥吉尔_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -6904,7 +6904,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源奥吉尔_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@负誓·奥吉尔_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -6925,7 +6925,7 @@ local AwakerBreakThrough = readonly({
           [18105] = 1.2,
           [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源奥吉尔_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@负誓·奥吉尔_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -6953,7 +6953,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@暮星·汀克特_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@暮星·汀克特_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -6974,7 +6974,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 1.2,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@暮星·汀克特_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@暮星·汀克特_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -6995,7 +6995,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 1.2,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@暮星·汀克特_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@暮星·汀克特_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -7016,7 +7016,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 1.2,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@暮星·汀克特_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@暮星·汀克特_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -7037,7 +7037,7 @@ local AwakerBreakThrough = readonly({
           [18155] = 1.2,
           [22207] = 0.4
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@暮星·汀克特_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@暮星·汀克特_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -7052,8 +7052,8 @@ local AwakerBreakThrough = readonly({
       })
     })
   },
-  [130384] = {
-    ID = 130384,
+  [151844] = {
+    ID = 151844,
     data_list = readonly({
       readonly({
         Level = 0,
@@ -7065,7 +7065,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@撒托古亚_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@薇薇安_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -7083,10 +7083,10 @@ local AwakerBreakThrough = readonly({
           [9719] = 1
         }),
         Attr = readonly({
-          [18139] = 2.4,
-          [18142] = 0.8
+          [18155] = 0.6,
+          [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@撒托古亚_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@薇薇安_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -7104,10 +7104,10 @@ local AwakerBreakThrough = readonly({
           [9719] = 1
         }),
         Attr = readonly({
-          [18139] = 2.4,
-          [18142] = 0.8
+          [18155] = 0.6,
+          [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@撒托古亚_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@薇薇安_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -7125,10 +7125,10 @@ local AwakerBreakThrough = readonly({
           [9567] = 100
         }),
         Attr = readonly({
-          [18139] = 2.4,
-          [18142] = 0.8
+          [18155] = 0.6,
+          [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@撒托古亚_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@薇薇安_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -7146,10 +7146,10 @@ local AwakerBreakThrough = readonly({
           [9719] = 1
         }),
         Attr = readonly({
-          [18139] = 2.4,
-          [18142] = 0.8
+          [18155] = 0.6,
+          [18159] = 1.6
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@撒托古亚_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@薇薇安_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -7158,14 +7158,14 @@ local AwakerBreakThrough = readonly({
           [9802] = 1
         }),
         Attr = readonly({
-          [18139] = 2.4,
-          [18142] = 0.8
+          [18155] = 0.6,
+          [18159] = 1.6
         })
       })
     })
   },
-  [78754] = {
-    ID = 78754,
+  [153811] = {
+    ID = 153811,
     data_list = readonly({
       readonly({
         Level = 0,
@@ -7177,7 +7177,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源沉睡之主_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@神王·图鲁_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -7195,10 +7195,10 @@ local AwakerBreakThrough = readonly({
           [9719] = 1
         }),
         Attr = readonly({
-          [18139] = 2.4,
-          [18142] = 0.8
+          [18155] = 0.6,
+          [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源沉睡之主_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@神王·图鲁_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -7216,10 +7216,10 @@ local AwakerBreakThrough = readonly({
           [9719] = 1
         }),
         Attr = readonly({
-          [18139] = 2.4,
-          [18142] = 0.8
+          [18155] = 0.6,
+          [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源沉睡之主_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@神王·图鲁_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -7237,10 +7237,10 @@ local AwakerBreakThrough = readonly({
           [9567] = 100
         }),
         Attr = readonly({
-          [18139] = 2.4,
-          [18142] = 0.8
+          [18155] = 0.6,
+          [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源沉睡之主_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@神王·图鲁_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -7258,10 +7258,10 @@ local AwakerBreakThrough = readonly({
           [9719] = 1
         }),
         Attr = readonly({
-          [18139] = 2.4,
-          [18142] = 0.8
+          [18155] = 0.6,
+          [22207] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@本源沉睡之主_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@神王·图鲁_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -7270,8 +7270,8 @@ local AwakerBreakThrough = readonly({
           [9802] = 1
         }),
         Attr = readonly({
-          [18139] = 2.4,
-          [18142] = 0.8
+          [18155] = 0.6,
+          [22207] = 0.8
         })
       })
     })
@@ -7289,7 +7289,7 @@ local AwakerBreakThrough = readonly({
           [9940] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@黑法老_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@黑法老_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -7310,7 +7310,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@黑法老_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@黑法老_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -7331,7 +7331,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@黑法老_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@黑法老_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -7352,7 +7352,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@黑法老_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@黑法老_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -7373,7 +7373,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@黑法老_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@黑法老_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -7401,7 +7401,7 @@ local AwakerBreakThrough = readonly({
           [10030] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@兰提戈斯_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@兰提戈斯_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -7422,7 +7422,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@兰提戈斯_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@兰提戈斯_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -7443,7 +7443,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@兰提戈斯_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@兰提戈斯_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -7464,7 +7464,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@兰提戈斯_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@兰提戈斯_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -7485,7 +7485,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@兰提戈斯_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@兰提戈斯_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -7513,7 +7513,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@夏塔克鸟_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@夏塔克鸟_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -7534,7 +7534,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@夏塔克鸟_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@夏塔克鸟_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -7555,7 +7555,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@夏塔克鸟_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@夏塔克鸟_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -7576,7 +7576,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@夏塔克鸟_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@夏塔克鸟_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -7597,7 +7597,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@夏塔克鸟_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@夏塔克鸟_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -7625,7 +7625,7 @@ local AwakerBreakThrough = readonly({
           [9755] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@秃鹫_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@秃鹫_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -7646,7 +7646,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@秃鹫_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@秃鹫_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -7667,7 +7667,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@秃鹫_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@秃鹫_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -7688,7 +7688,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@秃鹫_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@秃鹫_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -7709,7 +7709,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@秃鹫_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@秃鹫_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -7737,7 +7737,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@亚弗戈蒙_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@亚弗戈蒙_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -7758,7 +7758,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@亚弗戈蒙_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@亚弗戈蒙_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -7779,7 +7779,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@亚弗戈蒙_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@亚弗戈蒙_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -7800,7 +7800,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@亚弗戈蒙_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@亚弗戈蒙_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -7821,7 +7821,7 @@ local AwakerBreakThrough = readonly({
           [18139] = 2.4,
           [18142] = 0.8
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@亚弗戈蒙_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@亚弗戈蒙_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -7849,7 +7849,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式敌方校猫_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式敌方校猫_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -7869,7 +7869,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18159] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式敌方校猫_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式敌方校猫_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -7889,7 +7889,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18159] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式敌方校猫_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式敌方校猫_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -7909,7 +7909,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18159] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式敌方校猫_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式敌方校猫_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -7929,7 +7929,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18159] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式敌方校猫_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式敌方校猫_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -7956,7 +7956,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式友方校猫_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式友方校猫_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -7976,7 +7976,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18159] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式友方校猫_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式友方校猫_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -7996,7 +7996,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18159] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式友方校猫_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式友方校猫_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -8016,7 +8016,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18159] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式友方校猫_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式友方校猫_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -8036,7 +8036,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18159] = 2
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式友方校猫_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@训练模式友方校猫_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -8063,7 +8063,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人1_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人1_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -8083,7 +8083,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人1_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人1_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -8103,7 +8103,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人1_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人1_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -8123,7 +8123,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人1_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人1_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -8143,7 +8143,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人1_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人1_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -8170,7 +8170,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人2_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人2_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -8190,7 +8190,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人2_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人2_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -8210,7 +8210,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人2_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人2_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -8230,7 +8230,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人2_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人2_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -8250,7 +8250,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人2_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人2_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -8277,7 +8277,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人3_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人3_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -8297,7 +8297,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人3_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人3_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -8317,7 +8317,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人3_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人3_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -8337,7 +8337,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人3_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人3_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -8357,7 +8357,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人3_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人3_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,
@@ -8384,7 +8384,7 @@ local AwakerBreakThrough = readonly({
           [10044] = 9,
           [10108] = 1800
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人4_BreakthroughConditionDescription_1|完成 「调查行动」第1章"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人4_BreakthroughConditionDescription_aa373574#1|完成 「调查行动」第1章"
       }),
       readonly({
         Level = 1,
@@ -8404,7 +8404,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人4_BreakthroughConditionDescription_2|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人4_BreakthroughConditionDescription_57a48e5d#1|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 2,
@@ -8424,7 +8424,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人4_BreakthroughConditionDescription_3|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人4_BreakthroughConditionDescription_57a48e5d#2|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 3,
@@ -8444,7 +8444,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人4_BreakthroughConditionDescription_4|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人4_BreakthroughConditionDescription_57a48e5d#3|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 4,
@@ -8464,7 +8464,7 @@ local AwakerBreakThrough = readonly({
         Attr = readonly({
           [18105] = 10
         }),
-        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人4_BreakthroughConditionDescription_5|通关任一升格条件后可升格至下一阶"
+        BreakthroughConditionDescription = "AwakerBreakThrough_唤醒体@测试@神秘人4_BreakthroughConditionDescription_57a48e5d#4|达成任一升格条件后可升格至下一阶"
       }),
       readonly({
         Level = 5,

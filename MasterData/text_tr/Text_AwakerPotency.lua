@@ -141,7 +141,7 @@ local Text_AwakerPotency = readonly({
     Text = "Hep Birlikte Eğlenelim!"
   },
   AwakerPotency_13060_PotencyDesc = {
-    Text = "\"Eşdeğer Borsa\", Temel HP Yenilenmesi ve kart atmaya bağlı HP Yenilenmesi etkilerini %20 artırır. Her kart atıldığında ek HP yenilenir ve aynı miktarda kalkan elde edilir."
+    Text = "\"Quid pro quo\", Temel HP Yenilenmesi ve kart atma HP Yenilenmesi etkilerini %20 artırır. Atılan her kart için ek miktarda Can yenilenir ve eşit miktarda kalkan elde edilir."
   },
   AwakerPotency_13060_PotencyName = {
     Text = "Ölümden Kaçış"
@@ -914,7 +914,7 @@ local Text_AwakerPotency = readonly({
     Text = "Şans Lanetlilerin Yanında"
   },
   AwakerPotency_13226_PotencyDesc = {
-    Text = "<Ritual of Abundance>\"Bereket Ritüeli\", ele konan Temel Kopyanın Arithmetica Maliyetini 1 azaltır.</Ritual of Abundance>"
+    Text = "Ritual of Abundance\"Bereket Ritüeli\", ele konan Temel Kopyanın Arithmetica Maliyetini 1 azaltır."
   },
   AwakerPotency_13226_PotencyName = {
     Text = "Kaos Tohumu"
@@ -1299,7 +1299,7 @@ local Text_AwakerPotency = readonly({
     Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_13271_PotencyDesc = {
-    Text = "Sorel’in sonraki 3 Komut Kartının etkisini 2 kez uygular. Bu Yüceliş her Hasar verdiğinde, tur sonunda CON’un [Arg1]%’ine eşit HP iyileştirir."
+    Text = "Sorel'in sonraki 3 Komut Kartının 2 kez etki etmesini sağlar. Bu Taşkınlık her Hasar verdiğinde, tur sonunda KON değerinin %[Arg1] kadarı Can yeniler."
   },
   AwakerPotency_13271_PotencyName = {
     Text = "Gülün Sonsuz Arzusu"
@@ -1621,7 +1621,7 @@ local Text_AwakerPotency = readonly({
     Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_13353_PotencyDesc = {
-    Text = "“Dinmeyen Savaş Arzusu” Uyanışı güçlendirildi: Lotan “Savunma” oynadıktan sonra, bu tur oynanan bir sonraki “İsyan Kılıcı” 2 kez etkinleşir."
+    Text = "\"Dinmeyen Savaş Arzusu\" Uyanışı güçlendirildi: Lotan \"Savunma\" oynadıktan sonra, bu tur oynanan bir sonraki \"İsyan Kılıcı\" 2 kez etkinleşir."
   },
   AwakerPotency_13353_PotencyName = {
     Text = "İlksel Leviathan"
@@ -2079,7 +2079,7 @@ local Text_AwakerPotency = readonly({
     Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_13471_PotencyDesc = {
-    Text = "Mevcut Kalkan +%50, Kalkan Sınırı yok sayılır. Karşı Saldırı Tetikleme Oranı %500'e yükseltilir."
+    Text = "Bu Taşkınlık'ın Kalkan üretimi Kalkan sınırını yok sayar ve Karşı Saldırı Tetikleme çarpanı %500'e çıkar."
   },
   AwakerPotency_13471_PotencyName = {
     Text = "Vroom Vroom!"
@@ -2866,7 +2866,7 @@ local Text_AwakerPotency = readonly({
     Text = "Savaştan sonra fazladan 5 Kara Mühür elde et. Bu etki Mühür Hasadı tarafından güçlendirilir. Wanda bir kart oynadıktan sonra 1 yığın <DreamGuide:Dreamlure> kazan. Bu etki tur başına en fazla 2 kez tetiklenebilir."
   },
   AwakerPotency_13686_PotencyName = {
-    Text = "Kürk ve Venüs"
+    Text = "Kurtuluş Sunmak"
   },
   AwakerPotency_13687_PotencyName = {
     Text = "Kişilik Derinleşmesi"
@@ -3220,13 +3220,13 @@ local Text_AwakerPotency = readonly({
     Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_148465_PotencyDesc = {
-    Text = "\"Sönmeyen Şövalye Kalbi\"nden gelen Kalkan ve Güç çarpanı %20 artar ve her \"Gizli Akıntı\" yığını, Ahit-Bozucu·Ogier'in Kritik Hasarını %10 artırır.\nAhit-Bozucu·Ogier'in Uyandırıcısı, Kader Çarkı ve Ahit'teki her %1 Kritik Oranı için, \"Sönmeyen Şövalye Kalbi\"nden gelen Kalkan ve Güç çarpanı ek olarak %0,6 artar ve her \"Gizli Akıntı\" yığını, Ahit-Bozucu·Ogier'in Kritik Hasarını ek olarak %0,3 artırır."
+    Text = "\"Unfallen Heart\" Kalkan ve GÜÇ üretim çarpanları +%10. Her \"Undertow\" yükü Ogier: Oathbound'a +%10 Kritik Hasar verir.\nOgier: Oathbound ve kuşandığı WoD & Ahit tarafından sağlanan her %1 Kritik Oranı için, \"Unfallen Heart\" Kalkan ve GÜÇ üretim çarpanları ek olarak +%0,3 ve her \"Undertow\" yükünün sağladığı Kritik Hasar ek olarak +%0,3 artar."
   },
   AwakerPotency_148465_PotencyName = {
     Text = "Dava İçin Nöbet Tutmak"
   },
   AwakerPotency_148466_PotencyDesc = {
-    Text = "Uyanış \"Kara Bataklıkla Simbiyoz\" Güçlendirilir, \"Günahla Lekelenmiş Mızrak Ucu\" Temel HSR %100 artar, ek olarak %200 Güç bonusundan yararlanır ve \"Savunma\"nın Kalkan Artışı Etkisi %100 olur."
+    Text = "\"Hisar Beden\" Uyanışı güçlendirilir.\n\"Günah Lekeli Mızrak\" +%200 Temel HSR ve ilave %400 STR bonusu kazanır. Ogier: Yeminli'nin \"Savunma\" kartlarının Temel Kalkan artışı %100 olur."
   },
   AwakerPotency_148466_PotencyName = {
     Text = "Yemin, Başından Beri Olduğu Gibi"
@@ -3241,10 +3241,10 @@ local Text_AwakerPotency = readonly({
     Text = "Kazanılan Güç, orijinal miktarın 3 katı olur."
   },
   AwakerPotency_148469_PotencyName = {
-    Text = "Ben Duvardım"
+    Text = "Yarına Yemin"
   },
   AwakerPotency_148470_PotencyDesc = {
-    Text = "Her \"Gizli Akıntı\" yığını, Komut Kartı'nın Final Hasar Artışı Etkisini %50 olarak değiştirir ve \"Sönmeyen Şövalye Kalbi\" tarafından tüketilen her \"Gizli Akıntı\" yığını için Kalkan ve Güç Artışı Etkisi %50 olarak değişir."
+    Text = "Her \"Undertow\" yükü artık Ogier: Oathbound'un Komut Kartlarının Final Hasarını %50 artırır. Tüketilen her \"Undertow\" yükü için \"Unfallen Heart\" tarafından sağlanan Temel Kalkan ve GÜÇ artışı %50 olur."
   },
   AwakerPotency_148470_PotencyName = {
     Text = "Daha Büyük İyilik İçin Düşmek"
@@ -3259,10 +3259,127 @@ local Text_AwakerPotency = readonly({
     Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_148474_PotencyDesc = {
-    Text = "\"Vuruş\" 1 ek kez etki eder."
+    Text = "\"Vuruş\" 1 ilave kez etki gösterir. <TurnUniqueKeywords:Tura Özel>: \"Vuruş\" oynandığında 1 \"Günah Lekeli Mızrak\" çekilir."
   },
   AwakerPotency_148474_PotencyName = {
     Text = "Işıltının Hatırladığı"
+  },
+  AwakerPotency_152482_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_152483_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_152484_PotencyDesc = {
+    Text = "\"Fundalıkların Uyuyankişisi\"nden kazanılan Kalıcı GÜÇ %50 artar. Ayrıca tüm İksirler, tüm düşmanların bu tur %10 daha fazla Aktif Hasar ve Dokunaç Hasarı almasına neden olur."
+  },
+  AwakerPotency_152484_PotencyName = {
+    Text = "Tapınağın Ahdi"
+  },
+  AwakerPotency_152485_PotencyDesc = {
+    Text = "Uyanış \"Parşömen Tomarı\" güçlendirilir. Vivian'ın Yetenekleri 1 daha az Arithmetica'ya mal olur."
+  },
+  AwakerPotency_152485_PotencyName = {
+    Text = "Hayatta Bir Kez İçilen İksir"
+  },
+  AwakerPotency_152486_PotencyDesc = {
+    Text = "HP Yenilenmesi üç katına çıkar."
+  },
+  AwakerPotency_152486_PotencyName = {
+    Text = "Doymuş Karanlık"
+  },
+  AwakerPotency_152487_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_152488_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_152489_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_152490_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_152491_PotencyDesc = {
+    Text = "\"Yukarıdan Çorba Yağıyor\"un GÜÇ ölçeklendirmesi %100 artar; ayrıca Vivian'ın kendisinden, WoD'sinden ve Ahit'inden gelen her %1 Kritik Oranı için %5 daha artar. \"Eldeki Ne Varsa\" seçilen Uyandırıcıya +%10 Geçici Kritik Oranı verir; ayrıca Vivian'ın kendisinden, WoD'sinden ve Ahit'inden gelen her %1 Kritik Oranı için +%0,3 daha verir. Bu etki \"Kaynar Öfke\" ile güçlendirilir."
+  },
+  AwakerPotency_152491_PotencyName = {
+    Text = "Tahtın Varisi"
+  },
+  AwakerPotency_152492_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_152493_PotencyDesc = {
+    Text = "Tura Özel: Vivian temel bir \"Vuruş\" veya \"Savunma\" oynadıktan sonra, elinde zaten olmayan bir Yeteneğe öncelik vererek Yeteneklerinden 1 tane çek."
+  },
+  AwakerPotency_152493_PotencyName = {
+    Text = "Kirli Kurbağa Tanrısı"
+  },
+  AwakerPotency_152494_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_152495_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_152496_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_153812_PotencyDesc = {
+    Text = "Tulu: Tanrı Kral'ın Hasarı, Kalkanı ve HP Yenilenmesi geçici olarak %35 artar. Bunun yerine, mevcut Diyarın 10 Yetenek kartı arasından 3 tane Keşfet ve hemen 3 Arithmetica kazan."
+  },
+  AwakerPotency_153812_PotencyName = {
+    Text = "Sonsuz Milyarlarca Işıltı"
+  },
+  AwakerPotency_153813_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_153814_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_153815_PotencyDesc = {
+    Text = "\"Temel Saldırı\" ve \"Temel Savunma\", Tulu: Tanrı Kral'a %3 Kritik Oranı ve Kritik Hasar verir; bu değer en fazla %30'a ulaşır. Keşif sırasında Direnç ilk kez tetiklendiğinde eline 1 \"Geçmişin Yankıları\" ekle."
+  },
+  AwakerPotency_153815_PotencyName = {
+    Text = "Var Olmayan Varoluş"
+  },
+  AwakerPotency_153816_PotencyDesc = {
+    Text = "\"Dönen Yörünge\" ve \"Temel Saldırı\" Kritik Oranı +%10. Tulu: Tanrı Kral'ın ve kuşandığı WoD ile Ahit'in sağladığı her 1 Aliemus Yenilenmesi Sv. için \"Dönen Yörünge\" ve \"Temel Saldırı\" ek +%0,75 Kritik Oranı kazanır."
+  },
+  AwakerPotency_153816_PotencyName = {
+    Text = "Tanrı Kralın Kudreti"
+  },
+  AwakerPotency_153817_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_153818_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_153819_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_153820_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_153821_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_153822_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_153823_PotencyDesc = {
+    Text = "Keşif yoluyla elde edilen \"Omnifex Yakınsaması\" kartları 1 Hazırlan kazanır."
+  },
+  AwakerPotency_153823_PotencyName = {
+    Text = "Her Şeyi Bilen ve Her Şeye Kadir"
+  },
+  AwakerPotency_153824_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_153825_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
+  },
+  AwakerPotency_153826_PotencyName = {
+    Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_21727_PotencyDesc = {
     Text = "\"Yedi sanat ve erdem\" Kalkan ve Geçici GÜÇ'ü %20 artırır. Karakter kırılgan durumdaysa, \"Yedi sanat ve erdem\" ek %33 kalkan verir."
@@ -3534,7 +3651,7 @@ local Text_AwakerPotency = readonly({
     Text = "Örtülü Adanmışlık"
   },
   AwakerPotency_78998_PotencyDesc = {
-    Text = "Farklı \"Hediye\"lere sahip 2 set \"Bereket\" kartı Keşfet; her set 2 kart içerir. Eline eklemek için 1 set seç. Tüm düşmanların STR'sini Caraboo'nun SAV'ının %9'u kadar kalıcı olarak azalt."
+    Text = "Farklı \"Hediyeler\" ve \"Fiyatlar\" içeren 2 set \"Bereket\" kartı Keşfet, her set 2 kart içerir. Ele eklemek için 1 set seç. Tüm düşmanların GÜÇ değerini kalıcı olarak Caraboo'nun SAV değerinin %9'u kadar azalt."
   },
   AwakerPotency_78998_PotencyName = {
     Text = "Kusursuz Peri Masalı"
@@ -3550,12 +3667,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79001_PotencyName = {
     Text = "Kişilik Derinleşmesi"
-  },
-  AwakerPotency_79002_PotencyDesc = {
-    Text = "Köken Uykucu'nun neden olduğu Hasar, Kalkan ve Can yenilemesi geçici olarak %35 artar. Bunun yerine, mevcut diyardaki 10 yetenek kartından 3'ünü keşfet ve anında 3 Arithmetica kazan."
-  },
-  AwakerPotency_79002_PotencyName = {
-    Text = "Sonsuz Milyarlarca Işıltı"
   },
   AwakerPotency_79003_PotencyName = {
     Text = "Kişilik Derinleşmesi"
@@ -3578,9 +3689,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79009_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
-  AwakerPotency_79010_PotencyName = {
-    Text = "Kişilik Derinleşmesi"
-  },
   AwakerPotency_79011_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
@@ -3593,15 +3701,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79013_PotencyName = {
     Text = "Zihnin Kapısını Çalmak"
   },
-  AwakerPotency_79014_PotencyName = {
-    Text = "Kişilik Derinleşmesi"
-  },
-  AwakerPotency_79016_PotencyDesc = {
-    Text = "\"Her Şeyi Bilen Hakikat\", dönüştüğü kartın Arithmetica değerini 1 azaltır. \"Zamanın Kanatları\" ele fazladan bir \"Kavrayış\" yerleştirir."
-  },
-  AwakerPotency_79016_PotencyName = {
-    Text = "Sonsuz Hikmet"
-  },
   AwakerPotency_79017_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
@@ -3609,9 +3708,6 @@ local Text_AwakerPotency = readonly({
     Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_79020_PotencyName = {
-    Text = "Kişilik Derinleşmesi"
-  },
-  AwakerPotency_79021_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_79024_PotencyDesc = {
@@ -3651,9 +3747,6 @@ local Text_AwakerPotency = readonly({
     Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_79031_PotencyName = {
-    Text = "Kişilik Derinleşmesi"
-  },
-  AwakerPotency_79033_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_79034_PotencyName = {
@@ -3712,15 +3805,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79050_PotencyName = {
     Text = "Kişilik Derinleşmesi"
-  },
-  AwakerPotency_79051_PotencyName = {
-    Text = "Kişilik Derinleşmesi"
-  },
-  AwakerPotency_79052_PotencyDesc = {
-    Text = "Keşif yoluyla elde edilen \"Omnifex Yakınsaması\" kartları 1 Hazırlan kazanır."
-  },
-  AwakerPotency_79052_PotencyName = {
-    Text = "Her Şeyi Bilen ve Her Şeye Kadir"
   },
   AwakerPotency_79053_PotencyDesc = {
     Text = "Caraboo her 7. kez \"Vuruş\" veya \"Savunma\" oynadığında, 1 yığın \"Adak\" kazan ve farklı \"Fiyat\"lara sahip 2 \"Bereket\" kartı Keşfet. Eline eklemek için 1 tanesini seç."
@@ -3815,12 +3899,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79076_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
-  AwakerPotency_79077_PotencyName = {
-    Text = "Kişilik Derinleşmesi"
-  },
-  AwakerPotency_79078_PotencyName = {
-    Text = "Kişilik Derinleşmesi"
-  },
   AwakerPotency_79079_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
@@ -3872,16 +3950,10 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79093_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
-  AwakerPotency_79096_PotencyName = {
-    Text = "Kişilik Derinleşmesi"
-  },
   AwakerPotency_79097_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_79098_PotencyName = {
-    Text = "Kişilik Derinleşmesi"
-  },
-  AwakerPotency_79099_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_79100_PotencyDesc = {
@@ -3929,9 +4001,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79120_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
-  AwakerPotency_79121_PotencyName = {
-    Text = "Kişilik Derinleşmesi"
-  },
   AwakerPotency_79122_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
@@ -3962,12 +4031,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79129_PotencyName = {
     Text = "Kişilik Derinleşmesi"
   },
-  AwakerPotency_79131_PotencyDesc = {
-    Text = "\"Temel Saldırı\" ve \"Temel Savunma\" Köken Dreamer'a %3 kritik oranı ve kritik hasar verir, en fazla %30. Keşif sırasında ölüm direnci ilk kez tetiklendiğinde, ele bir \"Geçmişin Yankıları\" kartı yerleştir."
-  },
-  AwakerPotency_79131_PotencyName = {
-    Text = "Var Olmayan Varoluş"
-  },
   AwakerPotency_79132_PotencyDesc = {
     Text = "\"Yaşam Formu Yeniden Yapılandırması\" ayrıca Clementine'in Keyflare Yenilenmesinin %200'ünü Keyflare olarak kazanır. Kaldırılan her \"Ortak Duyum\" yığını için Clementine'in Temel Hasarı %3 artar. Her savaşın sonunda Clementine'in Temel Hasarı %25 artar."
   },
@@ -3979,9 +4042,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79133_PotencyName = {
     Text = "İyileşeceksin"
-  },
-  AwakerPotency_79134_PotencyName = {
-    Text = "Kişilik Derinleşmesi"
   },
   AwakerPotency_79135_PotencyName = {
     Text = "Kişilik Derinleşmesi"

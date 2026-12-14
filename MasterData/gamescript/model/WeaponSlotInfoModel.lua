@@ -37,8 +37,7 @@ local function createViews()
       return ""
     end
     local weaponCfg = DT.Item[weapon.tid]
-    do return LT.Text end
-    return LT.Text, weaponCfg.Name
+    return LT.Text(weaponCfg.Name)
   end
   
   function views:GetWeaponRefineLevel()
@@ -54,8 +53,7 @@ local function createViews()
     if not weapon then
       return {}
     end
-    do return ItemDataUtils.GetWeaponSecAttr end
-    return ItemDataUtils.GetWeaponSecAttr, weapon
+    return ItemDataUtils.GetWeaponSecAttr(weapon)
   end
   
   function views:GetStateDesc()
@@ -63,8 +61,7 @@ local function createViews()
     if not weapon then
       return ""
     end
-    do return SkillUtils.GetWeaponStateDesc, weapon.tid end
-    return SkillUtils.GetWeaponStateDesc, weapon.tid, weapon.level
+    return SkillUtils.GetWeaponStateDesc(weapon.tid, weapon.level)
   end
   
   return views

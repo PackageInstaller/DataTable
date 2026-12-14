@@ -64,7 +64,8 @@ function CompGuideNotePermTrainingItemDailyChallenge:_OnClickGoto()
 end
 
 function CompGuideNotePermTrainingItemDailyChallenge:OnEnterComponent()
-  self._rankTitleReady = false
+  local cachedRewardRankIndex = GuideNotePermTrainingRankUi.GetRewardRankDisplayParams(RankDefine.RankType.SeasonRoDailyChallenge, self:_DivingSeasonId())
+  self._rankTitleReady = (cachedRewardRankIndex or 0) > 0
   GuideNotePermTrainingRankUi.HideRankTitleSlots(self.view, self.ui.DivingTitle_DailyChallenge, self.ui.ScrollView_Rank_DailyChallenge, self.ui.Text_Rank_DailyChallenge)
   if self.ui.Text_C_Reward_DailyChallenge then
     self:SetActive(self.ui.Text_C_Reward_DailyChallenge, false)
@@ -274,8 +275,7 @@ function CompGuideNotePermTrainingItemDailyChallenge:_BuildDailyRankPrizeRewardL
       raw = RankingBoardDataUtils.GetSeasonRankRowRewards(fakeRow)
     end
   end
-  do return GuideNotePermTrainingRewardMerge.MergeRewardsByTid end
-  return GuideNotePermTrainingRewardMerge.MergeRewardsByTid, raw or {}, RankingBoardDataUtils.GetSeasonRankRowRewards(fakeRow), fakeRow, pairs(rankCfg.GoldReward or {})
+  return GuideNotePermTrainingRewardMerge.MergeRewardsByTid(raw or {})
 end
 
 function CompGuideNotePermTrainingItemDailyChallenge:_RefreshVictorRewards()

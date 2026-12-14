@@ -3208,7 +3208,7 @@ local SpecialTeamAssign = readonly({
     data_list = readonly({
       readonly({
         BaseSortID = 84,
-        AwakerIndex = 94451,
+        AwakerIndex = 148578,
         AwakerLv = 50,
         PotencyLv = 3,
         SkillLv = {
@@ -3235,13 +3235,59 @@ local SpecialTeamAssign = readonly({
       })
     })
   },
-  [90401] = {
-    ID = 90401,
-    CnID = "编队@角色试玩活动@兰提戈斯",
+  [154170] = {
+    ID = 154170,
+    CnID = "编队@角色试玩活动@薇薇安",
     BaseSortID = 85,
     data_list = readonly({
       readonly({
         BaseSortID = 85,
+        AwakerIndex = 151844,
+        AwakerLv = 50,
+        PotencyLv = 3,
+        SkillLv = {
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        },
+        Awake = 1,
+        AwakerBreakLv = 4,
+        ExistState = {154171},
+        StateLayers = 1
+      }),
+      readonly({
+        AwakerIndex = 15569,
+        AwakerLv = 50,
+        PotencyLv = 3,
+        SkillLv = {
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        },
+        Awake = 1,
+        AwakerBreakLv = 4
+      }),
+      readonly({
+        AwakerIndex = "BanBattlePos"
+      }),
+      readonly({
+        AwakerIndex = "BanBattlePos"
+      })
+    })
+  },
+  [90401] = {
+    ID = 90401,
+    CnID = "编队@角色试玩活动@兰提戈斯",
+    BaseSortID = 86,
+    data_list = readonly({
+      readonly({
+        BaseSortID = 86,
         AwakerIndex = 77914,
         AwakerLv = 50,
         PotencyLv = 3,
@@ -3272,10 +3318,10 @@ local SpecialTeamAssign = readonly({
   [147492] = {
     ID = 147492,
     CnID = "编队@角色试玩活动@暮星·汀克特",
-    BaseSortID = 86,
+    BaseSortID = 87,
     data_list = readonly({
       readonly({
-        BaseSortID = 86,
+        BaseSortID = 87,
         AwakerIndex = 147397,
         AwakerLv = 50,
         PotencyLv = 3,
@@ -3306,10 +3352,10 @@ local SpecialTeamAssign = readonly({
   [90390] = {
     ID = 90390,
     CnID = "编队@角色试玩活动@夏塔克鸟",
-    BaseSortID = 87,
+    BaseSortID = 88,
     data_list = readonly({
       readonly({
-        BaseSortID = 87,
+        BaseSortID = 88,
         AwakerIndex = 77924,
         AwakerLv = 50,
         PotencyLv = 3,
@@ -3337,14 +3383,14 @@ local SpecialTeamAssign = readonly({
       })
     })
   },
-  [90393] = {
-    ID = 90393,
-    CnID = "编队@角色试玩活动@本源沉睡之主",
-    BaseSortID = 88,
+  [153912] = {
+    ID = 153912,
+    CnID = "编队@角色试玩活动@神王·图鲁",
+    BaseSortID = 89,
     data_list = readonly({
       readonly({
-        BaseSortID = 88,
-        AwakerIndex = 78754,
+        BaseSortID = 89,
+        AwakerIndex = 153811,
         AwakerLv = 50,
         PotencyLv = 3,
         SkillLv = {
@@ -3374,10 +3420,10 @@ local SpecialTeamAssign = readonly({
   [90395] = {
     ID = 90395,
     CnID = "编队@角色试玩活动@秃鹫",
-    BaseSortID = 89,
+    BaseSortID = 90,
     data_list = readonly({
       readonly({
-        BaseSortID = 89,
+        BaseSortID = 90,
         AwakerIndex = 77911,
         AwakerLv = 50,
         PotencyLv = 3,
@@ -3408,10 +3454,10 @@ local SpecialTeamAssign = readonly({
   [90389] = {
     ID = 90389,
     CnID = "编队@角色试玩活动@亚弗戈蒙",
-    BaseSortID = 90,
+    BaseSortID = 91,
     data_list = readonly({
       readonly({
-        BaseSortID = 90,
+        BaseSortID = 91,
         AwakerIndex = 77928,
         AwakerLv = 50,
         PotencyLv = 3,
@@ -3442,10 +3488,10 @@ local SpecialTeamAssign = readonly({
   [97945] = {
     ID = 97945,
     CnID = "编队@夏日活动上活动@关卡深海",
-    BaseSortID = 91,
+    BaseSortID = 92,
     data_list = readonly({
       readonly({
-        BaseSortID = 91,
+        BaseSortID = 92,
         AwakerIndex = 15601,
         AwakerLv = 60,
         PotencyLv = 7,
@@ -3558,10 +3604,10 @@ local SpecialTeamAssign = readonly({
   [97944] = {
     ID = 97944,
     CnID = "编队@夏日活动上活动@关卡血肉",
-    BaseSortID = 92,
+    BaseSortID = 93,
     data_list = readonly({
       readonly({
-        BaseSortID = 92,
+        BaseSortID = 93,
         AwakerIndex = 95786,
         AwakerLv = 60,
         PotencyLv = 7,
@@ -3674,10 +3720,10 @@ local SpecialTeamAssign = readonly({
   [97947] = {
     ID = 97947,
     CnID = "编队@夏日活动上活动@关卡超维",
-    BaseSortID = 93,
+    BaseSortID = 94,
     data_list = readonly({
       readonly({
-        BaseSortID = 93,
+        BaseSortID = 94,
         AwakerIndex = 77923,
         AwakerLv = 60,
         PotencyLv = 7,
@@ -3788,10 +3834,10 @@ local SpecialTeamAssign = readonly({
   [97946] = {
     ID = 97946,
     CnID = "编队@夏日活动上活动@关卡混沌",
-    BaseSortID = 94,
+    BaseSortID = 95,
     data_list = readonly({
       readonly({
-        BaseSortID = 94,
+        BaseSortID = 95,
         AwakerIndex = 77913,
         AwakerLv = 60,
         PotencyLv = 7,
@@ -3902,10 +3948,10 @@ local SpecialTeamAssign = readonly({
   [116436] = {
     ID = 116436,
     CnID = "编组@尖塔肉鸽模式",
-    BaseSortID = 95,
+    BaseSortID = 96,
     data_list = readonly({
       readonly({
-        BaseSortID = 95,
+        BaseSortID = 96,
         AwakerIndex = "FreeBattlePos",
         TrinketSuitEffect = "DisableTrinketSuitEffect",
         Weapon = "DisableWeapon"
@@ -3930,10 +3976,10 @@ local SpecialTeamAssign = readonly({
   [94467] = {
     ID = 94467,
     CnID = "编队@角色试玩活动@混沌",
-    BaseSortID = 96,
+    BaseSortID = 97,
     data_list = readonly({
       readonly({
-        BaseSortID = 96,
+        BaseSortID = 97,
         AwakerIndex = 15595,
         AwakerLv = 5,
         PotencyLv = 0,
@@ -3999,10 +4045,10 @@ local SpecialTeamAssign = readonly({
   [94469] = {
     ID = 94469,
     CnID = "编队@角色试玩活动@深海",
-    BaseSortID = 97,
+    BaseSortID = 98,
     data_list = readonly({
       readonly({
-        BaseSortID = 97,
+        BaseSortID = 98,
         AwakerIndex = 15585,
         AwakerLv = 5,
         PotencyLv = 0,
@@ -4038,10 +4084,10 @@ local SpecialTeamAssign = readonly({
   [94468] = {
     ID = 94468,
     CnID = "编队@角色试玩活动@血肉",
-    BaseSortID = 98,
+    BaseSortID = 99,
     data_list = readonly({
       readonly({
-        BaseSortID = 98,
+        BaseSortID = 99,
         AwakerIndex = 15591,
         AwakerLv = 5,
         PotencyLv = 0,
@@ -4077,10 +4123,10 @@ local SpecialTeamAssign = readonly({
   [94470] = {
     ID = 94470,
     CnID = "编队@角色试玩活动@超维",
-    BaseSortID = 99,
+    BaseSortID = 100,
     data_list = readonly({
       readonly({
-        BaseSortID = 99,
+        BaseSortID = 100,
         AwakerIndex = 15603,
         AwakerLv = 5,
         PotencyLv = 0,

@@ -51,7 +51,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Это не так важно, маленький магазин просто справедливо торгует, если будет слишком много гостей, которые только смотрят и не покупают, мне тоже будет сложно."
   },
   PVPOpeningVoice_100016_AwakerVoiceContent = {
-    Text = "Неужели ты раб, кто не понимает страха? Хорошо, это действительно интересно для обучения."
+    Text = "Раб, не знающий страха? Прекрасно, укрощать тебя будет весьма занимательно."
   },
   PVPOpeningVoice_100017_AwakerVoiceContent = {
     Text = "Как же скучно, что боги заставляют верующих отказаться от всех желаний."
@@ -423,7 +423,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Превратиться в… Пепел…"
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "Наутилус, пол full speed ahead!"
+    Text = "«Фантом», полный вперёд!"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
     Text = "Одно преступление требует наказания, два преступления — это глупость, я ненавижу глупых слуг."
@@ -1148,6 +1148,72 @@ local Text_PVPOpeningVoice = readonly({
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "Кто же здесь то самое лакомое пирожное…?"
   },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "Временный текст, зарезервированный для Царя богов Тулу"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_154173_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
+  PVPOpeningVoice_154174_AwakerVoiceContent = {
+    Text = "временный текст"
+  },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "Когда я кралась, похоже, наступила на ветку..."
   },
@@ -1713,7 +1779,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "Пожалуйста, свидетельствуйте, это истинный спектакль——"
   },
   PVPOpeningVoice_99927_AwakerVoiceContent = {
-    Text = "Пожалуйста, послушайте это стихотворение, которое ночная певчая птица посвятила розе!"
+    Text = "Послушайте же любовные стихи этого соловья, посвященные розе!"
   },
   PVPOpeningVoice_99928_AwakerVoiceContent = {
     Text = "Понятно, преподаватель альва!"

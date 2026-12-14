@@ -128,8 +128,7 @@ function DonationBoxModel:GetProductionSpeeds(produceTid)
 end
 
 function DonationBoxModel:CalcProduceSpeed(productInterval, dropNum)
-  do return math.ceil end
-  return math.ceil, dropNum * (SECOND_PER_HOUR / productInterval)
+  return math.ceil(dropNum * (SECOND_PER_HOUR / productInterval))
 end
 
 function DonationBoxModel:GetRewardListBySvrData(produceTid)
@@ -228,11 +227,9 @@ function DonationBoxModel:GetCountdownTimeFormatText(leftTime)
   end
   local h, m, s = math.floor(leftTime / 3600), math.floor(leftTime % 3600 / 60), math.floor(leftTime % 60)
   if h > 0 then
-    do return string.format, "%02d:%02d:%02d", h, m end
-    return string.format, "%02d:%02d:%02d", h, m, s
+    return string.format("%02d:%02d:%02d", h, m, s)
   end
-  do return string.format, "%02d:%02d", m end
-  return string.format, "%02d:%02d", m, s, s
+  return string.format("%02d:%02d", m, s)
 end
 
 function DonationBoxModel:GetBoxName(produceTid)

@@ -31,8 +31,7 @@ local function read(path)
       return content
     end
   end
-  do return _ejoysdk.lread end
-  return _ejoysdk.lread, path, content
+  return _ejoysdk.lread(path)
 end
 
 local function read_with_module_name(name)
@@ -78,8 +77,7 @@ if package.loaders then
   end
   
   table.insert(package.loaders, function(name)
-    do return loader end
-    return loader, name
+    return loader(name)
   end)
 elseif package.searchers then
   local function loader(name)

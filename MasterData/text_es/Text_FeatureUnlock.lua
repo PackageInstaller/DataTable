@@ -36,10 +36,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operación de investigación\"Capítulo de las Estrellas 4 · Difícil"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "Completar \"Operación de investigación\" Capítulo de las Estrellas 3 · Dificultad y Capítulo 4 · Normal para desbloquear"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operación de Investigación \"Paraíso\"·Dificultad Difícil Desbloqueada>"
+    Text = "Completar \"Operación de investigación\" Capítulo de las Estrellas 3 · Normal Desbloqueado"
   },
   FeatureUnlock_120989_LockTip = {
     Text = "No disponible"
@@ -82,10 +79,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operación de investigación\"Capítulo 5: Crónica Estelar · Difícil"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "Completar \"Operación de investigación\" Capítulo de las Estrellas 4 · Difícil y Capítulo 5 · Normal para desbloquear"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operación de investigación \"Teatro del Tejido del Destino\"·Dificultad difícil desbloqueada>"
+    Text = "Completar \"Operación de investigación\" Capítulo de las Estrellas 4 · Normal Desbloqueado"
   },
   FeatureUnlock_128099_FeatureName = {Text = "Arcade"},
   FeatureUnlock_128099_LockTip = {
@@ -179,22 +173,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operación de investigación\" Capítulo de las Estrellas Capítulo 6·Dificultad"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "Desbloquear después de completar \"Operación de investigación\" Capítulo de las Estrellas Capítulo 5·Dificultad y Capítulo 6·Normal"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operación de investigación \"Cuando la Montaña Festeja\"·Dificultad difícil ha sido desbloqueada>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "Se desbloquea al completar \"Cuentos de Cinco Días\"·Normal"
-  },
-  FeatureUnlock_147084_LockTip = {
-    Text = "No disponible"
-  },
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse:Desbloqueado después de completar \"operación 2-9·Normal\">"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "Actividad de Origen Ogier"
+    Text = "Desbloquear después de completar \"Operación de investigación\" Capítulo de las Estrellas Capítulo 5·Normal"
   },
   FeatureUnlock_147392_LockTip = {
     Text = "<Posse:Desbloqueado después de completar \"operación 2-9·Normal\">"
@@ -228,6 +207,48 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_148488_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Fusión de Pacto Desbloqueada>\n\n<FeatureUnlockDesc:Misaq ha descifrado en textos antiguos una fórmula de fusión para inscribir pactos en núcleos espirituales, capaz de potenciar enormemente los efectos de amplificación de los pactos. Pruébalo.\nFusiona un pacto con un Despertado para obtener bonificaciones adicionales a los atributos primarios.>"
+  },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "Evento de Ogier · Juramento quebrantado"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "Se desbloquea al completar \"Cuentos de Cinco Días\"·Normal"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse:Desbloqueado después de completar \"operación 2-9·Normal\">"
+  },
+  FeatureUnlock_148883_LockTip = {
+    Text = "No disponible"
+  },
+  FeatureUnlock_151449_FeatureName = {
+    Text = "\"Operación de investigación\" Arco de las estrellas: Capítulo 7"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "Pasar el Capítulo 9 de Reinado Astral: Normal"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:Operación de investigación \"Momento de la alineación de las estrellas · Texto provisional\" desbloqueada>\n\n<FeatureUnlockDesc:Texto provisional>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "\"Operación de investigación\" Arco de las estrellas: Capítulo 7 · Difícil"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "Pasar el Capítulo 9 de Reinado Astral: Normal"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "Evento de Vivian"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse:Desbloqueado después de completar \"operación 2-9·Normal\">"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "Evento de Taisui"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse:Desbloqueado después de completar \"operación 2-9·Normal\">"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "Evento de Tulu: Soberano"
   },
   FeatureUnlock_16955_FeatureName = {
     Text = "Síntesis de materiales"
@@ -387,7 +408,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Maestría del Reino"
   },
   FeatureUnlock_16981_LockTip = {
-    Text = "Completa \"Investigación\" 1-5·Normal para desbloquear"
+    Text = "Completar \"Operación\" 1-5 · Normal Desbloqueado"
   },
   FeatureUnlock_16982_FeatureName = {
     Text = "El secreto de las figuras de cera"
@@ -429,7 +450,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Nido de gusanos"
   },
   FeatureUnlock_16988_LockTip = {
-    Text = "Nivel de investigación 20 desbloqueado"
+    Text = "Nivel de Guardián 20 desbloqueado"
   },
   FeatureUnlock_16989_FeatureName = {
     Text = "\"Operación de Investigación\" Capítulo 2 · Locura"
@@ -478,13 +499,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Ruinas de Ponape"
   },
   FeatureUnlock_16998_LockTip = {
-    Text = "Nivel de investigación 20 desbloqueado"
+    Text = "Nivel de Guardián 20 desbloqueado"
   },
   FeatureUnlock_17000_FeatureName = {
     Text = "Registro de crecimiento"
   },
   FeatureUnlock_17000_LockTip = {
-    Text = "Completa \"Investigación\" 1-5·Normal para desbloquear"
+    Text = "Completar \"Operación\" 1-5 · Normal Desbloqueado"
   },
   FeatureUnlock_17001_FeatureName = {
     Text = "Entrenamiento de corrupción (en desarrollo)"
@@ -502,16 +523,13 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operación de investigación\"Capítulo 4 · Difícil"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "Completar \"Operación\" Capítulo 3 · Difícil y Capítulo 4 · Normal para desbloquear"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operación de Investigación \"En el Silencio\"·Dificultad Difícil Disponible>"
+    Text = "Completar \"Operación\" Capítulo 3 · Normal Desbloqueado"
   },
   FeatureUnlock_17004_FeatureName = {
     Text = "Garganta de Schwarzschild"
   },
   FeatureUnlock_17004_LockTip = {
-    Text = "Nivel de investigación 20 desbloqueado"
+    Text = "Nivel de Guardián 20 desbloqueado"
   },
   FeatureUnlock_17005_FeatureName = {
     Text = "Interludio (en desarrollo)"
@@ -531,7 +549,9 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17007_LockTip = {
     Text = "Completar \"Operación\" 1-13 · Normal Desbloqueado"
   },
-  FeatureUnlock_17008_FeatureName = {Text = "Curriculum"},
+  FeatureUnlock_17008_FeatureName = {
+    Text = "Registro de temas"
+  },
   FeatureUnlock_17008_LockTip = {
     Text = "Completar \"Operación\" 1-11 · Normal Desbloqueado"
   },
@@ -626,10 +646,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operación de investigación\"Capítulo 2 · Difícil"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "Completar \"Operación\" 1-8 · Difícil Desbloqueado"
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operación de Investigación \"En Nombre de la Cera\"·Dificultad Difícil Disponible>"
+    Text = "Completar \"Operación\" Capítulo 1 · Normal Desbloqueado"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "Nivel de investigación 35 desbloqueado"
@@ -669,7 +686,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Cluster caótico"
   },
   FeatureUnlock_17035_LockTip = {
-    Text = "Nivel de investigación 20 desbloqueado"
+    Text = "Nivel de Guardián 20 desbloqueado"
   },
   FeatureUnlock_17035_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Ruinas de Fusión · Prueba Especial Desbloqueada>\n\n<FeatureUnlockDesc:\nCansado de las pruebas comunes, esta vez te sumergirás en las profundidades de la conciencia que trasciende los tiempos antiguos...\nAprovecha las características del reino para obtener fácilmente los materiales necesarios para mejorar las habilidades del Despertado.>"
@@ -691,10 +708,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operación de investigación\"Capítulo 5 · Difícil"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "Completar \"Operación\" Capítulo 4 · Difícil y Capítulo 5 · Normal para desbloquear"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Operación de Investigación \"Ojo de Tormenta\" · Dificultad Difícil ya está abierta>"
+    Text = "Completar \"Operación\" Capítulo 4 · Normal Desbloqueado"
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "Canto del Feto Sagrado"
@@ -734,10 +748,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operación de investigación\"Capítulo 3 · Difícil"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "Completar \"Operación\" 3-5 · Normal y Capítulo 2 · Difícil para desbloquear"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Operación de Investigación \"Cuidado con los Perros\" · Dificultad Difícil ya está abierta>"
+    Text = "Completar \"Operación\" Capítulo 2 · Normal Desbloqueado"
   },
   FeatureUnlock_17045_FeatureName = {
     Text = "Descomposición de la rueda del destino"
@@ -749,7 +760,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Informe de misión"
   },
   FeatureUnlock_17046_LockTip = {
-    Text = "Completa \"Investigación\" 1-5·Normal para desbloquear"
+    Text = "Completar \"Operación\" 1-5 · Normal Desbloqueado"
   },
   FeatureUnlock_17047_FeatureName = {
     Text = "Residuo turbio"
@@ -819,7 +830,7 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_17058_FeatureName = {Text = "Logro"},
   FeatureUnlock_17058_LockTip = {
-    Text = "Completa \"Investigación\" 1-5·Normal para desbloquear"
+    Text = "Completar \"Operación\" 1-5 · Normal Desbloqueado"
   },
   FeatureUnlock_17059_LockTip = {
     Text = "Completar \"Operación\" 1-2 · Normal Desbloqueado"
@@ -875,9 +886,6 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17068_FeatureName = {
     Text = "\"Operación de investigación\"Capítulo 1 · Difícil"
   },
-  FeatureUnlock_17068_LockTip = {
-    Text = "Completar \"Operación\" 3-5 · Normal Desbloqueado"
-  },
   FeatureUnlock_17069_FeatureName = {
     Text = "\"Operación de investigación\"· Difícil"
   },
@@ -891,10 +899,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operación de investigación\"Capítulo 6 · Difícil"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "Desbloqueado al completar \"Operación\" Capítulo 5 · Difícil y Capítulo 6 · Normal"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Operación de Investigación \"Estrellas Retorcidas\" · Dificultad Difícil ya está abierta>"
+    Text = "Completar \"Operación\" Capítulo 5 · Normal Desbloqueado"
   },
   FeatureUnlock_17071_FeatureName = {
     Text = "Barco de las Aguas Oscuras"
@@ -1157,10 +1162,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operación de investigación\"Capítulo 7 · Difícil"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "Completar \"Operación\" Capítulo 6 · Difícil y Capítulo 7 · Normal para desbloquear"
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operación de Investigación \"Río del Deseo\"·Dificultad Difícil Disponible>"
+    Text = "Completar \"Operación\" Capítulo 6 · Normal Desbloqueado"
   },
   FeatureUnlock_48922_FeatureName = {
     Text = "\"Operación de investigación\"Capítulo 7 · locura"
@@ -1398,19 +1400,13 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Capítulo final de la operación de investigación\" · Difícil"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "Completar \"Operación\" Capítulo 8 · Difícil y Capítulo 9 · Normal para desbloquear"
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Operación de Investigación \"Cuando el Sueño es Largo\" · Dificultad Difícil ya está abierta>"
+    Text = "Completar \"Operación\" Capítulo 8 · Normal Desbloqueado"
   },
   FeatureUnlock_58911_FeatureName = {
     Text = "\"Operación de investigación\"Capítulo 8 · Difícil"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "Completar \"Operación\" Capítulo 7 · Difícil y Capítulo 8 · Normal para desbloquear"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Operación de Investigación \"Sinfonía Final\" · Dificultad Difícil ya está abierta>"
+    Text = "Completar \"Operación\" Capítulo 7 · Normal Desbloqueado"
   },
   FeatureUnlock_58912_FeatureName = {
     Text = "\"Operación de investigación\"Capítulo 8 · locura"
@@ -1453,9 +1449,6 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_68887_FeatureName = {
     Text = "Evento Clementine"
-  },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "Evento de Tulu Génesis"
   },
   FeatureUnlock_68889_FeatureName = {
     Text = "Evento de Tulu"
@@ -1501,10 +1494,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operación de investigación\"Capítulo 1: Crónica Estelar · Difícil"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "Completar \"Operación\" Historia Estelar Capítulo 1 · Normal Desbloqueado"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operación de Investigación \"Regreso a la Ciudad de la Niebla\"·Dificultad Difícil Disponible>"
+    Text = "Completar \"Operación\" Capítulo 9 · Normal Desbloqueado"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "Actividad de Murphy"
@@ -1549,7 +1539,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Actividad del helot de génesis"
   },
   FeatureUnlock_79686_FeatureName = {
-    Text = "<Despertado:Despertado>Vestuario"
+    Text = "DespertadoVestuario"
   },
   FeatureUnlock_79686_LockTip = {
     Text = "Completa el Prólogo para desbloquear"
@@ -1561,10 +1551,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operación de investigación\"Capítulo 2: Crónica Estelar · Difícil"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "Completar \"Operación\" Historia Estelar Capítulo 1 · Difícil y Capítulo 2 · Normal para desbloquear"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operación de Investigación \"Transformación\"·Dificultad Difícil Disponible>"
+    Text = "Completar \"Operación\" Historia Estelar Capítulo 1 · Normal Desbloqueado"
   },
   FeatureUnlock_80318_FeatureName = {
     Text = "\"Operación de investigación\"Capítulo 2: Crónica Estelar"
@@ -1618,10 +1605,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operación de investigación\"Capítulo 3: Crónica Estelar · Difícil"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "Completar \"Operación\" Historia Estelar Capítulo 2 · Difícil y Capítulo 3 · Normal para desbloquear"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: Operación de Investigación \"Banquete\" · Dificultad Difícil ya está abierta>"
+    Text = "Completar \"Operación\" Capítulo 2 · Normal de la historia estelar para desbloquear"
   },
   FeatureUnlock_91238_LockTip = {
     Text = "<Posse:Desbloqueado después de completar \"operación 2-9·Normal\">"

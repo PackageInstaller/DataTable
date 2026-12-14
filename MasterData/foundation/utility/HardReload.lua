@@ -62,8 +62,7 @@ function hardreload.diff(m1, m2)
   
   local function funcinfo(f)
     local info = debug.getinfo(f, "S")
-    do return string.format, "%s(%d-%d)", info.short_src, info.linedefined end
-    return string.format, "%s(%d-%d)", info.short_src, info.linedefined, info.lastlinedefined
+    return string.format("%s(%d-%d)", info.short_src, info.linedefined, info.lastlinedefined)
   end
   
   local function diff_(a, b)
@@ -258,8 +257,7 @@ local function update_funcs(proto_map)
         i = i - 1
       end
     end
-    do return update_funcs_frame, co end
-    return update_funcs_frame, co, level + 1, update_funcs_, v, level + 1, i, nv
+    return update_funcs_frame(co, level + 1)
   end
   
   function update_funcs_(root)
@@ -400,8 +398,7 @@ function hardreload.reload(name, updatename)
   updatename = updatename or name
   local _LOADED = debug.getregistry()._LOADED
   if nil == _LOADED[name] then
-    do return hardreload.require end
-    return hardreload.require, name, nil, nil, nil, nil, nil, nil, nil
+    return hardreload.require(name)
   end
   if nil == loaders[name] then
     return false, "Can't find last version : " .. name

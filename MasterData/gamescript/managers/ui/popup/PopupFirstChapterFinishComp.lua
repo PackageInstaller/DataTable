@@ -31,8 +31,7 @@ function PopupFirstChapterFinishComp:CheckPopup()
 end
 
 function PopupFirstChapterFinishComp:_OnBusySafetyCheck()
-  do return AvgStoryManager.Instance.IsPlaying end
-  return AvgStoryManager.Instance.IsPlaying, AvgStoryManager.Instance
+  return AvgStoryManager.Instance:IsPlaying()
 end
 
 return PopupFirstChapterFinishComp

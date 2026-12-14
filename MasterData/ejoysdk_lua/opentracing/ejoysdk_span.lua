@@ -121,8 +121,7 @@ function M:set_baggage_item(key, value)
 end
 
 function M:get_baggage_item(key)
-  do return self.span_context.get_baggage_item end
-  return self.span_context.get_baggage_item, key
+  return self.span_context.get_baggage_item(key)
 end
 
 function M:each_baggage_item()

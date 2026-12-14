@@ -145,8 +145,7 @@ local function remove_local_path_with_url_code(code)
 end
 
 function M.remove_local_path_with_url_code(code)
-  do return remove_local_path_with_url_code end
-  return remove_local_path_with_url_code, code
+  return remove_local_path_with_url_code(code)
 end
 
 local function save_webview_cache_config_to_disk()
@@ -183,8 +182,7 @@ local function get_latest_version_with_code(code)
     return nil
   end
   local paths = code_table.paths
-  do return get_latest_version end
-  return get_latest_version, paths
+  return get_latest_version(paths)
 end
 
 local function update_resource_with_config(res_info, local_res_latest_version, invalid_res_key_table, cb)
@@ -331,8 +329,7 @@ local function find_parent_folder(path)
   local i = string.find(temp, "/")
   if nil ~= i and i > 0 then
     local offset = string.len(full_url) - i + 1
-    do return string.sub, full_url, 1 end
-    return string.sub, full_url, 1, offset
+    return string.sub(full_url, 1, offset)
   end
   return path
 end

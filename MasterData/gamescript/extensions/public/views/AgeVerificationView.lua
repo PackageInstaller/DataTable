@@ -66,8 +66,7 @@ function AgeVerificationView:_CreateTableView()
   self.yearListView = self:CreateTableview(self.ui.ScrollView_Year, function()
     return #self.yearList
   end, function(view, index)
-    do return self._YearCellAtIndex, self, view end
-    return self._YearCellAtIndex, self, view, index
+    return self:_YearCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -75,8 +74,7 @@ function AgeVerificationView:_CreateTableView()
   self.monthListView = self:CreateTableview(self.ui.ScrollView_Month, function()
     return #self.monthList
   end, function(view, index)
-    do return self._MonthCellAtIndex, self, view end
-    return self._MonthCellAtIndex, self, view, index
+    return self:_MonthCellAtIndex(view, index)
   end, function()
     return width, height
   end)

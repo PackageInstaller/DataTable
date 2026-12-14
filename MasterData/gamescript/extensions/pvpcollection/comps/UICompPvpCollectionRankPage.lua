@@ -14,6 +14,7 @@ function UICompPvpCollectionRankPage:OnBuildComponent()
 end
 
 function UICompPvpCollectionRankPage:OnEnterComponent()
+  self._isCurrentTab = true
   self:_RefreshRankData()
   self:SetZ1Toggle(self.ui.Btn_TotalWins, true)
 end
@@ -26,12 +27,16 @@ function UICompPvpCollectionRankPage:RegisterEvents()
 end
 
 function UICompPvpCollectionRankPage:_OnPvpCollectionPageChanged(page)
-  if page == CommonDefine.PVPCollectionDetailTab.Rank then
+  self._isCurrentTab = page == CommonDefine.PVPCollectionDetailTab.Rank
+  if self._isCurrentTab then
     self:_RefreshRankData()
   end
 end
 
 function UICompPvpCollectionRankPage:_OnPvpCollectionSelect()
+  if not self._isCurrentTab then
+    return
+  end
   self:_RefreshRankData()
 end
 
@@ -50,6 +55,7 @@ function UICompPvpCollectionRankPage:_OnToggleSeasonWins(isOn)
 end
 
 function UICompPvpCollectionRankPage:_InitViewData()
+  self._isCurrentTab = false
   self._selectRankType = RankDefine.RankType.PVPCollect
   self._rankUidList = {}
 end

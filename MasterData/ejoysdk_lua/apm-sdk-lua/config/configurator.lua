@@ -142,9 +142,7 @@ function M.init()
   
   local function safely_handle_update(new_cfg)
     local function handle_update()
-      do return M.handle_update end
-      
-      return M.handle_update, new_cfg
+      return M.handle_update(new_cfg)
     end
     
     xpcall(handle_update, hanlder_err_fn)
@@ -279,8 +277,7 @@ function M.set(category, key, value)
 end
 
 function M.get(category, key, default_value)
-  do return CfgHelper.get, cfg, category, key end
-  return CfgHelper.get, cfg, category, key, default_value
+  return CfgHelper.get(cfg, category, key, default_value)
 end
 
 function M.set_update_callback(category, func)

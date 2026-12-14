@@ -28,13 +28,11 @@ function HitBoxBaseCondition:OnExit()
 end
 
 function HitBoxBaseCondition:IsSuccess()
-  do return self.GetIsEnter end
-  return self.GetIsEnter, self
+  return self:GetIsEnter()
 end
 
 function HitBoxBaseCondition:GetCheckSuccess()
-  do return self.GetIsEnter end
-  return self.GetIsEnter, self
+  return self:GetIsEnter()
 end
 
 function HitBoxBaseCondition:IsAwake()

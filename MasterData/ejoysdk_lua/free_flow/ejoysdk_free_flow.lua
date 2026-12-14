@@ -85,8 +85,7 @@ function M.current_operator()
 end
 
 function M.is_eligible(mask)
-  do return ali_datapkg.is_eligible end
-  return ali_datapkg.is_eligible, mask
+  return ali_datapkg.is_eligible(mask)
 end
 
 function M.current_mask_number(cb)

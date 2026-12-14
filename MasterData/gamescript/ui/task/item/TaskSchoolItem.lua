@@ -28,12 +28,10 @@ function TaskSchoolItem:BindLeftDescPart(binder)
     return DT.SchoolConfig[schoolId].Icon
   end)
   binder:BindToText(self.ui.Text_Desc1, function()
-    do return LT.Text end
-    return LT.Text, self.taskCfg.Name
+    return LT.Text(self.taskCfg.Name)
   end)
   binder:BindToText(self.ui.Text_Desc2, function()
-    do return LT.Text end
-    return LT.Text, self.taskCfg.Desc
+    return LT.Text(self.taskCfg.Desc)
   end)
   binder:BindToText(self.ui.Text_Count, function()
     if not self.taskUid then
@@ -41,8 +39,7 @@ function TaskSchoolItem:BindLeftDescPart(binder)
     end
     local taskData = TaskDataUtils.GetTaskData(self.taskUid)
     local totalProgress = TaskDataUtils.GetTaskProgressLimit(taskData.tid)
-    do return LT.Text, string.format("%s/%s", math.min(taskData.count, totalProgress), totalProgress) end
-    return LT.Text, string.format("%s/%s", math.min(taskData.count, totalProgress), totalProgress)
+    return LT.Text(string.format("%s/%s", math.min(taskData.count, totalProgress), totalProgress))
   end)
 end
 
@@ -76,8 +73,7 @@ function TaskSchoolItem:BindRightStatePart(binder)
     return self.taskState == TaskState.Receive
   end)
   binder:BindZ1Button(self.ui.Btn_Get, System.fn(self, self.OnTaskReceive), nil, function()
-    do return LT.Text end
-    return LT.Text, "TaskModule_btn_reward"
+    return LT.Text("TaskModule_btn_reward")
   end, function()
     return RedPointDataUtils.RedAttrType.Red
   end)

@@ -51,7 +51,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "มันก็ไม่เลวเลย ร้านเล็กนี้เป็นเพียงการค้าอย่างยุติธรรม ถ้ามีลูกค้าที่มามากเกินไปแต่ไม่ซื้อ ผมก็จะปวดหัวเหมือนกัน"
   },
   PVPOpeningVoice_100016_AwakerVoiceContent = {
-    Text = "กลัวในแบบที่ไม่เข้าใจหรือ? ดีมาก มันสนุกกับการอบรม"
+    Text = "ทาสที่ไม่รู้จักความหวาดกลัวงั้นเหรอ? ดีมาก น่าฝึกให้เชื่องดีจริง ๆ."
   },
   PVPOpeningVoice_100017_AwakerVoiceContent = {
     Text = "มีเทพเจ้าที่เรียกร้องให้ศรัทธาทิ้งความปรารถนาทั้งหมด นี่มันคือความเชื่อที่น่าเบื่อจริงๆ"
@@ -423,7 +423,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "กลายเป็น...เถ้าถ่าน..."
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "เรือปะการัง，ไปข้างหน้าด้วยความเร็วสูง!"
+    Text = "ยานภาพลวงตา เดินหน้าเต็มกำลัง!"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
     Text = "การทำผิดเพียงครั้งเดียวจะได้รับการลงโทษ สองครั้งถือเป็นความโง่เขลา ฉันเกลียดผู้รับใช้ที่โง่เขลา"
@@ -1146,6 +1146,72 @@ local Text_PVPOpeningVoice = readonly({
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "ใครกันนะที่เป็นขนมชิ้นเล็กๆ ที่กัดง่าย...?"
   },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราวสำรองไว้สำหรับราชันเทพธูลู"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_154173_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
+  PVPOpeningVoice_154174_AwakerVoiceContent = {
+    Text = "ข้อความชั่วคราว"
+  },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "ดูเหมือนว่าเมื่อฉันพยายามเดินอย่างเงียบๆ ทำร่มไม้สักก้าวไปเกิดเสียง..."
   },
@@ -1711,7 +1777,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "โปรดเป็นพยาน ความจริงนี้—"
   },
   PVPOpeningVoice_99927_AwakerVoiceContent = {
-    Text = "โปรดฟังบทกวีรักที่นกไนติงเกลมีต่อดอกกุหลาบนี่!"
+    Text = "โปรดสดับฟังบทกวีรักที่นกไนติงเกลตัวนี้มอบแด่ดอกกุหลาบเถิด!"
   },
   PVPOpeningVoice_99928_AwakerVoiceContent = {
     Text = "เข้าใจแล้ว อาจารย์อัลวา！"

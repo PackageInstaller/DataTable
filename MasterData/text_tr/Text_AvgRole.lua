@@ -57,7 +57,7 @@ local Text_AvgRole = readonly({
   AvgRole_1026_RoleName = {Text = "???"},
   AvgRole_1027_RoleName = {Text = "???"},
   AvgRole_1028_RoleName = {
-    Text = "Gizemli Leydi"
+    Text = "Gizemli Leydi..."
   },
   AvgRole_1029_RoleName = {Text = "???"},
   AvgRole_1030_RoleName = {
@@ -173,7 +173,7 @@ local Text_AvgRole = readonly({
   AvgRole_1066_RoleName = {Text = "Diana"},
   AvgRole_1067_RoleName = {Text = "Çocuklar"},
   AvgRole_1068_RoleName = {
-    Text = "Komite'nin Ajanı"
+    Text = "Komite Ajanları"
   },
   AvgRole_1068_Tittle = {
     Text = "Mystia Antlaşma Denetim Komitesi İlk Müdahale Ekibi Üyesi"
@@ -448,7 +448,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1154_RoleName = {Text = "Jenkin"},
   AvgRole_1154_Sign = {
-    Text = "Londinium’un En İyi Hırsızı burada!"
+    Text = "Londinium’un En Büyük Hırsızı burada!"
   },
   AvgRole_1154_Tittle = {
     Text = "Londinium'un En Büyük Hırsızı (Kendi İddiasına Göre)"
@@ -548,7 +548,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1189_RoleName = {Text = "Clementine"},
   AvgRole_1189_Sign = {
-    Text = "Seninle birlikte ruhani bir yolculuğa çıkmak istiyorum."
+    Text = "Birlikte ruhani bir yolculuğa çıkalım mı?"
   },
   AvgRole_1189_Tittle = {Text = "Doktor"},
   AvgRole_1190_RoleName = {Text = "Clementine"},
@@ -592,9 +592,7 @@ local Text_AvgRole = readonly({
   AvgRole_1204_RoleName = {
     Text = "Heykeltıraşlar Birliği NPC'si"
   },
-  AvgRole_1205_RoleName = {
-    Text = "Komite Üyeleri"
-  },
+  AvgRole_1205_RoleName = {Text = "Elçi"},
   AvgRole_1206_RoleName = {Text = "Koum"},
   AvgRole_1207_RoleName = {Text = "Lisa"},
   AvgRole_1207_Tittle = {
@@ -687,13 +685,11 @@ local Text_AvgRole = readonly({
     Text = "Spartalı Aristokrat"
   },
   AvgRole_1243_RoleName = {Text = "Askerler"},
-  AvgRole_1244_RoleName = {
-    Text = "Helot: catena"
-  },
+  AvgRole_1244_RoleName = {Text = "\"Helot\""},
   AvgRole_1244_Sign = {
     Text = "Beni yalnız bırak."
   },
-  AvgRole_1245_RoleName = {Text = "Ramona"},
+  AvgRole_1245_RoleName = {Text = "\"Ramona\""},
   AvgRole_1245_Sign = {
     Text = "Seninle tanışmayı sabırsızlıkla bekliyorum."
   },
@@ -873,9 +869,7 @@ local Text_AvgRole = readonly({
   AvgRole_1331_RoleName = {Text = "Herkes"},
   AvgRole_1332_RoleName = {Text = "Kalabalık"},
   AvgRole_1333_RoleName = {Text = "Kalabalık"},
-  AvgRole_1334_RoleName = {
-    Text = "Komite Üyeleri"
-  },
+  AvgRole_1334_RoleName = {Text = "Elçi"},
   AvgRole_1335_RoleName = {
     Text = "Gizemli Ses"
   },
@@ -1205,7 +1199,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1553_RoleName = {Text = "Jenkin"},
   AvgRole_1553_Sign = {
-    Text = "Londinium’un En İyi Hırsızı burada!"
+    Text = "Londinium’un En Büyük Hırsızı burada!"
   },
   AvgRole_1553_Tittle = {
     Text = "Londinium'un En Büyük Hırsızı (Kendi İddiasına Göre)"
@@ -1510,7 +1504,7 @@ local Text_AvgRole = readonly({
     Text = "Sophia & Edward"
   },
   AvgRole_1676_RoleName = {
-    Text = "Komite'nin Ajanı"
+    Text = "Komite Ajanları"
   },
   AvgRole_1677_RoleName = {
     Text = "Tahta Sopalı Vatandaş"
@@ -1818,7 +1812,7 @@ local Text_AvgRole = readonly({
     Text = "Komite Lideri"
   },
   AvgRole_1813_RoleName = {
-    Text = "Komite'nin Ajanı"
+    Text = "Komite Ajanları"
   },
   AvgRole_1814_RoleName = {Text = "???"},
   AvgRole_1815_RoleName = {
@@ -2035,7 +2029,7 @@ local Text_AvgRole = readonly({
   AvgRole_1912_RoleName = {Text = "@2mentine"},
   AvgRole_1913_RoleName = {Text = "Clementine"},
   AvgRole_1913_Sign = {
-    Text = "Seninle birlikte ruhani bir yolculuğa çıkmak istiyorum."
+    Text = "Birlikte ruhani bir yolculuğa çıkalım mı?"
   },
   AvgRole_1914_RoleName = {Text = "Jenkin"},
   AvgRole_1915_RoleName = {
@@ -2313,14 +2307,12 @@ local Text_AvgRole = readonly({
   AvgRole_2037_RoleName = {
     Text = "Kemik Sarayı Kâhyası"
   },
-  AvgRole_2038_RoleName = {
-    Text = "<WhiteQuality:Kaba Asil>"
-  },
+  AvgRole_2038_RoleName = {Text = "Kaba Asil"},
   AvgRole_2039_RoleName = {
-    Text = "<WhiteQuality:İçine Kapanık Asil>"
+    Text = "İçine Kapanık Asil"
   },
   AvgRole_2040_RoleName = {
-    Text = "<WhiteQuality:Coşkulu Asil>"
+    Text = "Coşkulu Asil"
   },
   AvgRole_2041_RoleName = {
     Text = "Nazik Dansçı"
@@ -2367,7 +2359,7 @@ local Text_AvgRole = readonly({
   AvgRole_2067_RoleName = {Text = "Yeni Acemi"},
   AvgRole_2068_RoleName = {Text = "Pollux"},
   AvgRole_2069_RoleName = {Text = "Pollux"},
-  AvgRole_2100_RoleName = {Text = "Murphy"},
+  AvgRole_2100_RoleName = {Text = "\"Murphy\""},
   AvgRole_2100_Sign = {
     Text = "Tüm sınırlı sürümleri nasıl elde ederim?"
   },
@@ -2441,7 +2433,7 @@ local Text_AvgRole = readonly({
   },
   AvgRole_2202_RoleName = {Text = "Mouchette"},
   AvgRole_2202_Sign = {
-    Text = "“Mouchette’in Başka Bir Dünyadaki Macerası” için ilginç materyaller toplanıyor, gönderilerinizi bekliyoruz!"
+    Text = "\"Mouchette’in Başka Bir Dünyadaki Macerası\" için ilginç materyaller toplanıyor, gönderilerinizi bekliyoruz!"
   },
   AvgRole_2203_RoleName = {Text = "???"},
   AvgRole_2204_RoleName = {
@@ -2608,7 +2600,7 @@ local Text_AvgRole = readonly({
   AvgRole_2286_RoleName = {
     Text = "\"Romantizm\""
   },
-  AvgRole_2287_RoleName = {Text = "Neferure"},
+  AvgRole_2287_RoleName = {Text = "Nefraea"},
   AvgRole_2288_RoleName = {
     Text = "Kibar Tüccar"
   },
@@ -2722,7 +2714,7 @@ local Text_AvgRole = readonly({
     Text = "Kayıtsız Görevli"
   },
   AvgRole_2345_RoleName = {Text = "???"},
-  AvgRole_2346_RoleName = {Text = "Shaye"},
+  AvgRole_2346_RoleName = {Text = "Saya"},
   AvgRole_2347_RoleName = {
     Text = "Saya'nın Sesi"
   },
@@ -2765,7 +2757,7 @@ local Text_AvgRole = readonly({
   AvgRole_2368_Sign = {
     Text = "Şey, Aigis işinize yaradı mı?"
   },
-  AvgRole_2369_RoleName = {Text = "Shaye"},
+  AvgRole_2369_RoleName = {Text = "Saya"},
   AvgRole_2370_RoleName = {
     Text = "Telaşlı Adam"
   },
@@ -2779,7 +2771,7 @@ local Text_AvgRole = readonly({
   AvgRole_2374_RoleName = {
     Text = "Epoyanis Halkı"
   },
-  AvgRole_2375_RoleName = {Text = "Shaye"},
+  AvgRole_2375_RoleName = {Text = "Saya"},
   AvgRole_2375_Sign = {
     Text = "Karahindiba'ları sevmeye başlar mısın? Lütfen?"
   },
@@ -2869,52 +2861,55 @@ local Text_AvgRole = readonly({
     Text = "Göl Dibinden Gelen Ses"
   },
   AvgRole_2419_RoleName = {Text = "Castor"},
-  AvgRole_2420_RoleName = {Text = "Ogier"},
-  AvgRole_2421_RoleName = {Text = "???"},
-  AvgRole_2422_RoleName = {
-    Text = "İkiyüzlü Rahip"
+  AvgRole_2420_RoleName = {Text = "\"Ogier\""},
+  AvgRole_2420_Sign = {
+    Text = "Herhangi bir görev olursa lütfen doğrudan iletişime geçin."
   },
+  AvgRole_2421_RoleName = {Text = "\"Ogier\""},
+  AvgRole_2421_Tittle = {Text = "Şövalyen"},
+  AvgRole_2422_RoleName = {Text = "???"},
+  AvgRole_2422_Tittle = {Text = "Şövalyen"},
   AvgRole_2423_RoleName = {
-    Text = "Cahil Köylü"
+    Text = "İkiyüzlü Rahip"
   },
   AvgRole_2424_RoleName = {
     Text = "Cahil Köylü"
   },
   AvgRole_2425_RoleName = {
-    Text = "Merhametli Rahibe"
+    Text = "Cahil Köylü"
   },
   AvgRole_2426_RoleName = {
-    Text = "Çılgın Malikane Lordu"
+    Text = "Cahil Köylü"
   },
   AvgRole_2427_RoleName = {
-    Text = "Devriye Muhafızı"
+    Text = "Merhametli Rahibe"
   },
   AvgRole_2428_RoleName = {
-    Text = "Mezarlık Bekçisi"
+    Text = "Çılgın Malikane Lordu"
   },
   AvgRole_2429_RoleName = {
-    Text = "Can Çekişen Muhafız"
+    Text = "Devriye Muhafızı"
   },
   AvgRole_2430_RoleName = {
-    Text = "Ağır Hasta Lord"
+    Text = "Mezarlık Bekçisi"
   },
   AvgRole_2431_RoleName = {
-    Text = "Masum Genç Kız"
+    Text = "Can Çekişen Muhafız"
   },
   AvgRole_2432_RoleName = {
-    Text = "Suskun Berber-Cerrah"
+    Text = "Ağır Hasta Lord"
   },
   AvgRole_2433_RoleName = {
-    Text = "Telaşlı Köylü"
+    Text = "Masum Genç Kız"
   },
   AvgRole_2434_RoleName = {
-    Text = "Dehşete Düşmüş Köylü"
+    Text = "Suskun Berber-Cerrah"
   },
   AvgRole_2435_RoleName = {
-    Text = "Köken: Ogier"
+    Text = "Telaşlı Köylü"
   },
   AvgRole_2436_RoleName = {
-    Text = "Cahil Köylü"
+    Text = "Dehşete Düşmüş Köylü"
   },
   AvgRole_2437_RoleName = {
     Text = "Dehşete Düşmüş Demirci"
@@ -2922,6 +2917,60 @@ local Text_AvgRole = readonly({
   AvgRole_2438_RoleName = {Text = "Canavar"},
   AvgRole_2439_RoleName = {Text = "Canavar"},
   AvgRole_2440_RoleName = {Text = "Canavar"},
+  AvgRole_2441_RoleName = {Text = "Tembel Ses"},
+  AvgRole_2442_RoleName = {
+    Text = "İğneleyici Ses"
+  },
+  AvgRole_2442_Tittle = {Text = "Kâhin"},
+  AvgRole_2443_RoleName = {Text = "Elçi"},
+  AvgRole_2444_RoleName = {
+    Text = "Büyük Dük @1"
+  },
+  AvgRole_2445_RoleName = {
+    Text = "Ürkek Çocuk"
+  },
+  AvgRole_2446_RoleName = {
+    Text = "Kederli Adam"
+  },
+  AvgRole_2447_RoleName = {
+    Text = "Öfkeli Kadın"
+  },
+  AvgRole_2448_RoleName = {
+    Text = "Fısıldaşan İnsanlar"
+  },
+  AvgRole_2449_RoleName = {Text = "Zweir"},
+  AvgRole_2450_RoleName = {Text = "Semu"},
+  AvgRole_2451_RoleName = {
+    Text = "Zweir ve Semu"
+  },
+  AvgRole_2452_RoleName = {Text = "Nedimeler"},
+  AvgRole_2453_RoleName = {Text = "???"},
+  AvgRole_2454_RoleName = {Text = "???"},
+  AvgRole_2455_RoleName = {Text = "???"},
+  AvgRole_2456_RoleName = {Text = "???"},
+  AvgRole_2457_RoleName = {
+    Text = "Nazik Kadın Sesi"
+  },
+  AvgRole_2458_RoleName = {Text = "Düşes @2"},
+  AvgRole_2459_RoleName = {Text = "???"},
+  AvgRole_2460_RoleName = {Text = "İzci"},
+  AvgRole_2461_RoleName = {Text = "Çavuş"},
+  AvgRole_2462_RoleName = {Text = "Gubble"},
+  AvgRole_2462_Tittle = {
+    Text = "Normal Konuşan Bir Şapka"
+  },
+  AvgRole_2463_Tittle = {Text = "Kâhin"},
+  AvgRole_2464_RoleName = {Text = "Vivian"},
+  AvgRole_2465_RoleName = {Text = "Vivian"},
+  AvgRole_2466_RoleName = {Text = "???"},
+  AvgRole_2466_Sign = {Text = "Şövalyen"},
+  AvgRole_2467_RoleName = {
+    Text = "Endişeli Büyükanne"
+  },
+  AvgRole_2468_RoleName = {Text = "Vivian"},
+  AvgRole_2468_Sign = {
+    Text = "Uyuyor. Rahatsız etmeyin."
+  },
   AvgRole_7777001_RoleName = {Text = "Murphy"},
   AvgRole_8001_RoleName = {Text = "???"},
   AvgRole_8002_RoleName = {Text = "Ignatiss"}

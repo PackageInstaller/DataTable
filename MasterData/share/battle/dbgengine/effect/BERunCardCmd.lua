@@ -34,8 +34,7 @@ function BERunCardCmd:DoEffect()
     self.totalEffectTimes = 1
   end
   self.leftEffectTimes = self.totalEffectTimes
-  do return self.DoMultiEffect end
-  return self.DoMultiEffect, self, "BERunCardCmd:DoEffect {totalEffectTimes} {isCalDelay} {isPlayShow} {randomNeedSelect}", self.totalEffectTimes, self.isCalDelay, self.isPlayShow, self.randomNeedSelect
+  return self:DoMultiEffect()
 end
 
 function BERunCardCmd:__DoMultiEffect()

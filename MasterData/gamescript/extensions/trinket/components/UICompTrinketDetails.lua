@@ -50,6 +50,11 @@ function UICompTrinketDetails:_RefreshAttrs()
     forceBonusUid = self.forceBonusUid
   })
   local compareBonusDisplayMap = self.compareTrinkets and attrListCompared and AwakerTrinketDataUtils.GetBindBonusAttrDisplayMap(self.compareTrinkets, attrListCompared) or nil
+  local recAwakerTid = TrinketBindModel.Instance:GetCurAwakerTid()
+  if 0 == recAwakerTid then
+    recAwakerTid = AwakerTrinketExtModel.Instance:GetCurAwakerTid()
+  end
+  local recAttrTidMap = AwakerTrinketDataUtils.GetRecommendAttrTidMap(recAwakerTid)
   local ct_transform = self.ui.Content_Props.transform
   local cnt = self:ReserveChildren(ct_transform, #attrList)
   for i = 1, #attrList do
@@ -86,7 +91,8 @@ function UICompTrinketDetails:_RefreshAttrs()
     local itemData = {
       showAttr = showAttr,
       clientAttr = attr,
-      resourceCls = UI_Team_Item_Prop_DetailResource
+      resourceCls = UI_Team_Item_Prop_DetailResource,
+      showRecAttr = recAttrTidMap[attr.tid] == true
     }
     local comp = self:AddViewComponentOnce(go, UICompAwakerAttrItem, itemData)
     comp.ui.Text_Count:SetActive(true)

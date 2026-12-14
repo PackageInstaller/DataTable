@@ -58,8 +58,7 @@ function ChristmasFreeChooseGiftView:_CreateGiftTableView()
   self._giftTableView = self:CreateTableview(self.ui.TableView_Optional, function()
     return #self.dataList
   end, function(view, index)
-    do return self._FillGiftItem, self, view end
-    return self._FillGiftItem, self, view, index
+    return self:_FillGiftItem(view, index)
   end, function()
     return w, h
   end)
@@ -124,8 +123,7 @@ end
 
 function ChristmasFreeChooseGiftView:GetCostItemAndNum()
   if self.goodsConfig and self.goodsConfig.Price then
-    do return table.unpack end
-    return table.unpack, self.goodsConfig.Price
+    return table.unpack(self.goodsConfig.Price)
   end
   return nil, nil
 end

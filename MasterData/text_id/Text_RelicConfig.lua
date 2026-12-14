@@ -101,10 +101,10 @@ Tentu saja, bagi pencuri ulung, ini bukan masalah besar.]]
     Text = "Hari metamorfosis adalah hari kematianmu."
   },
   RelicConfig_100407_BattleDesc = {
-    Text = "Setiap kali memberikan kerusakan, dapatkan [Arg1] <PowerIconKeywords:Kekuatan> sementara. Maksimal terpicu 15 kali per ronde."
+    Text = "Setiap kali menghasilkan Active DMG, dapatkan [Arg1] Sementara <PowerIconKeywords:Kekuatan>, terpicu maksimal 15 kali per ronde."
   },
   RelicConfig_100407_Desc = {
-    Text = "Setiap kali memberikan kerusakan, dapatkan [Arg1] <PowerIconKeywords:Kekuatan> sementara. Maksimal terpicu 15 kali per ronde."
+    Text = "Setiap kali menghasilkan Active DMG, dapatkan [Arg1] Sementara <PowerIconKeywords:Kekuatan>, terpicu maksimal 15 kali per ronde."
   },
   RelicConfig_100407_Name = {
     Text = "<WhiteQuality:Akik Berurat Ciptaan>"
@@ -139,10 +139,10 @@ Tentu saja, bagi pencuri ulung, ini bukan masalah besar.]]
     Text = "Terlahir dari kejahatan murni, meskipun itu bukanlah keinginannya."
   },
   RelicConfig_100410_BattleDesc = {
-    Text = "Setiap kali memberikan kerusakan, dapatkan [Arg1] <PowerIconKeywords:Kekuatan> sementara. Maksimal terpicu 15 kali per ronde."
+    Text = "Setiap kali menghasilkan Active DMG, dapatkan [Arg1] Sementara <PowerIconKeywords:Kekuatan>, terpicu maksimal 15 kali per ronde."
   },
   RelicConfig_100410_Desc = {
-    Text = "Setiap kali memberikan kerusakan, dapatkan [Arg1] <PowerIconKeywords:Kekuatan> sementara. Maksimal terpicu 15 kali per ronde."
+    Text = "Setiap kali menghasilkan Active DMG, dapatkan [Arg1] Sementara <PowerIconKeywords:Kekuatan>, terpicu maksimal 15 kali per ronde."
   },
   RelicConfig_100410_Name = {
     Text = "<OrangeQuality:Akik Berurat Ciptaan+>"
@@ -299,10 +299,10 @@ Di awal giliran, jika semua ritual belum selesai, dapatkan 10% max hp <Sacrifice
     Text = "<OrangeQuality:\"Inti Perak Murni· Kegilaan\">"
   },
   RelicConfig_121691_BattleDesc = {
-    Text = "Semua Awakener meningkatkan Final DMG Exalt sebesar 100%, setiap kali Awakener melepaskan Exalt, mendapatkan Energi-s Keyflare sebesar 500% dari Aliemus dasar mereka, Aliemus dasar semua Awakener berkurang 20 poin, maksimum dapat berkurang hingga 5 kali."
+    Text = "Final DMG Exalt semua Awakener meningkat 100%. Setiap kali Awakener melancarkan Exalt, peroleh Keyflare sebesar 500% dari Aliemus Dasar miliknya, Aliemus Dasar semua Awakener berkurang 20 poin, berkurang hingga 5 kali."
   },
   RelicConfig_121691_Desc = {
-    Text = "Semua Awakener meningkatkan Final DMG Exalt sebesar 100%, setiap kali Awakener melepaskan Exalt, mendapatkan Energi-s Keyflare sebesar 500% dari Aliemus dasar mereka, Aliemus dasar semua Awakener berkurang 20 poin, maksimum dapat berkurang hingga 5 kali."
+    Text = "Final DMG Exalt semua Awakener meningkat 100%. Setiap kali Awakener melancarkan Exalt, peroleh Keyflare sebesar 500% dari Aliemus Dasar miliknya, Aliemus Dasar semua Awakener berkurang 20 poin, berkurang hingga 5 kali."
   },
   RelicConfig_121691_Name = {
     Text = "<OrangeQuality:\"Inti Perak· Ketakutan\">"
@@ -326,10 +326,10 @@ Di awal giliran, jika semua ritual belum selesai, dapatkan 10% max hp <Sacrifice
     Text = "<OrangeQuality:\"Perjalanan Perak Murni· Menggigit Dingin\">"
   },
   RelicConfig_121694_BattleDesc = {
-    Text = "Setiap Pembangun mendapatkan 25 poin Aliemus pada penggunaan pertama kartu \"Kartu Perintah\" setiap ronde dan menempatkan 1 kartu <DerivativeCardKeywords_4:\"Inspirasi\"> ke dalam tangan. Setelah melepaskan \"Muliakan\" sebanyak 4 kali, lepaskan semua status <Seal:tersegel> dari Pembangun dan berikan 50 poin Aliemus kepada semua Pembangun."
+    Text = "Semua Awakener memperoleh 25 Aliemus saat play \"Kartu perintah\" pertama kali setiap ronde dan menaruh 1 <DerivativeCardKeywords_4:Ilham> ke Hand. Setiap melancarkan \"Exalt\" 4 kali, hapus Negara <Seal:Sealed> semua Awakener, dan berikan 50 Aliemus kepada semua Awakener."
   },
   RelicConfig_121694_Desc = {
-    Text = "Setiap Pembangun mendapatkan 25 poin Aliemus pada penggunaan pertama kartu \"Kartu Perintah\" setiap ronde dan menempatkan 1 kartu <DerivativeCardKeywords_4:\"Inspirasi\"> ke dalam tangan. Setelah melepaskan \"Muliakan\" sebanyak 4 kali, lepaskan semua status <Seal:tersegel> dari Pembangun dan berikan 50 poin Aliemus kepada semua Pembangun."
+    Text = "Semua Awakener memperoleh 25 Aliemus saat play \"Kartu perintah\" pertama kali setiap ronde dan menaruh 1 <DerivativeCardKeywords_4:Ilham> ke Hand. Setiap melancarkan \"Exalt\" 4 kali, hapus Negara <Seal:Sealed> semua Awakener, dan berikan 50 Aliemus kepada semua Awakener."
   },
   RelicConfig_121694_Name = {
     Text = "<OrangeQuality:\"Inti Perak· Misterius\">"
@@ -380,10 +380,10 @@ Di awal giliran, jika semua ritual belum selesai, dapatkan 10% max hp <Sacrifice
     Text = "<OrangeQuality:Manifestasi Mimpi Buruk>"
   },
   RelicConfig_122629_BattleDesc = {
-    Text = "Akan ada kartu Pembangun ganda di tumpukan kartu. Setelah memainkan kartu, jika jumlah kartu di tangan pertama kali kurang dari [Arg1] di ronde ini, tarik [Arg2] kartu."
+    Text = "Akan ada kartu Awakener dua kali lipat di Menggambar. Setelah play kartu, jika jumlah Hand kurang dari [Arg1] untuk pertama kalinya pada ronde ini, Draw [Arg2] kartu."
   },
   RelicConfig_122629_Desc = {
-    Text = "Akan ada kartu Pembangun ganda di tumpukan kartu. Setelah memainkan kartu, jika jumlah kartu di tangan pertama kali kurang dari [Arg1] di ronde ini, tarik [Arg2] kartu."
+    Text = "Akan ada kartu Awakener dua kali lipat di Menggambar. Setelah play kartu, jika jumlah Hand kurang dari [Arg1] untuk pertama kalinya pada ronde ini, Draw [Arg2] kartu."
   },
   RelicConfig_122629_Name = {
     Text = "<OrangeQuality:Rekaman Kebahagiaan>"
@@ -578,10 +578,10 @@ Nona Mosk berkata dengan tegas bahwa ini adalah Relic.
     Text = "Pembuat patung lilin: Pembantu dokter, pelanggan pengusaha pemakaman, dan pemberi makan serangga kuburan."
   },
   RelicConfig_13742_BattleDesc = {
-    Text = "Crit. DMG +50%. Setiap serangan ketiga yang dilakukan pasti akan menghasilkan kritis."
+    Text = "Crit. DMG +50%. Setiap Active DMG atau Kerusakan tentakel ke-3 yang dihasilkan pasti Kritikal."
   },
   RelicConfig_13742_Desc = {
-    Text = "Crit. DMG +50%. Setiap serangan ketiga yang dilakukan pasti akan menghasilkan kritis."
+    Text = "Crit. DMG +50%. Setiap Active DMG atau Kerusakan tentakel ke-3 yang dihasilkan pasti Kritikal."
   },
   RelicConfig_13742_Name = {
     Text = "<OrangeQuality:Pendulum waktu \"Meditasi\">"
@@ -675,7 +675,7 @@ Sebagian dari yang suci.
     Text = "Crit. Rate meningkat 25%, kerusakan pertama yang diberikan setiap putaran akan dilipatgandakan."
   },
   RelicConfig_13751_Desc = {
-    Text = "Crit. Rate meningkat 25%, kerusakan pertama yang diberikan setiap putaran akan dilipatgandakan."
+    Text = "Crit. Rate meningkat 25%, Active DMG atau Kerusakan tentakel pertama yang dihasilkan setiap ronde berlipat ganda."
   },
   RelicConfig_13751_Name = {
     Text = "<OrangeQuality:Pendulum waktu\"Mendalam\">"
@@ -705,10 +705,10 @@ Sebagian dari yang suci.
     Text = "Relik yang memerlukan konten tambahan"
   },
   RelicConfig_13754_BattleDesc = {
-    Text = "Setiap kerusakan ke-5 yang kamu sebabkan pasti akan menjadi kritikal."
+    Text = "Setiap Active DMG atau Kerusakan tentakel ke-5 yang kamu hasilkan pasti Kritikal."
   },
   RelicConfig_13754_Desc = {
-    Text = "Setiap kerusakan ke-5 yang kamu sebabkan pasti akan menjadi kritikal."
+    Text = "Setiap Active DMG atau Kerusakan tentakel ke-5 yang kamu hasilkan pasti Kritikal."
   },
   RelicConfig_13754_Name = {
     Text = "<WhiteQuality:Alat Koreksi Penglihatan>"
@@ -1049,10 +1049,10 @@ Tulang yang dipajang di ruang pameran pribadi seorang kolektor.
     Text = "Dirancang khusus untuk menyiksa telingamu."
   },
   RelicConfig_13785_BattleDesc = {
-    Text = "Pada akhir ronde, <EmbryoFusionIconKeywords:Fusi Embrio> +15, jika kartu tangan berisi <DerivativeCardKeywords_2:「Embrio」>, pulihkan [Arg1] Hidup."
+    Text = "Pada akhir ronde, <EmbryoFusionIconKeywords:Fusi Embrio> +15, jika kartu tangan berisi <DerivativeCardKeywords_2:\"Embrio\">, pulihkan [Arg1] Hidup."
   },
   RelicConfig_13785_Desc = {
-    Text = "Pada akhir ronde, <EmbryoFusionIconKeywords:Fusi Embrio> +15, jika kartu tangan berisi <DerivativeCardKeywords_2:「Embrio」>, pulihkan [Arg1] Hidup."
+    Text = "Pada akhir ronde, <EmbryoFusionIconKeywords:Fusi Embrio> +15, jika kartu tangan berisi <DerivativeCardKeywords_2:\"Embrio\">, pulihkan [Arg1] Hidup."
   },
   RelicConfig_13785_Name = {
     Text = "<WhiteQuality:Catatan Diagnosis Wabah>"
@@ -1400,7 +1400,7 @@ Orang yang membukanya belum tentu adalah Dokter sungguhan.]]
     Text = "Pada awal pertempuran, semua musuh mendapatkan [Arg1] poin <RetaliateIconKeywords:Counter>. Setiap kali kerusakan diberikan, Pembangun dengan Aliemus terendah mendapatkan 6 poin Aliemus."
   },
   RelicConfig_13816_Desc = {
-    Text = "Pada awal pertempuran, semua musuh mendapatkan [Arg1] poin <RetaliateIconKeywords:Counter>. Setiap kali kerusakan diberikan, Pembangun dengan Aliemus terendah mendapatkan 6 poin Aliemus."
+    Text = "Saat pertempuran dimulai, semua musuh mendapatkan [Arg1] poin <RetaliateIconKeywords:Counter>. Setiap kali menghasilkan Active DMG atau Kerusakan tentakel, Awakener dengan Aliemus terendah mendapatkan 6 poin Aliemus."
   },
   RelicConfig_13816_Name = {
     Text = "<RedQuality:☆Lonceng Ratapan☆>"
@@ -1601,10 +1601,10 @@ Sebuah jam saku yang secara bersamaan berada di toko jam dan museum serangga.
     Text = "\"Ah, jam saku berhenti.\""
   },
   RelicConfig_13833_BattleDesc = {
-    Text = "Setiap kali memberikan 1 Kerusakan, tambahkan [Arg1] lapisan <IntoxicationIconKeywords:Racun> pada target. Jika jumlah pemicu dalam Pertempuran ini mencapai 25 kali, segera aktifkan <IntoxicationIconKeywords:Racun> untuk semua musuh."
+    Text = "Setiap menghasilkan 1 kali Active DMG atau Kerusakan tentakel, berikan [Arg1] stacks <IntoxicationIconKeywords:Racun> kepada target. Jika jumlah pemicuan terakumulasi hingga 25 kali dalam pertempuran ini, segera picu <IntoxicationIconKeywords:Racun> semua musuh."
   },
   RelicConfig_13833_Desc = {
-    Text = "Setiap kali memberikan 1 Kerusakan, tambahkan [Arg1] lapisan <IntoxicationIconKeywords:Racun> pada target. Jika jumlah pemicu dalam Pertempuran ini mencapai 25 kali, segera aktifkan <IntoxicationIconKeywords:Racun> untuk semua musuh."
+    Text = "Setiap menghasilkan 1 kali Active DMG atau Kerusakan tentakel, berikan [Arg1] stacks <IntoxicationIconKeywords:Racun> kepada target. Jika jumlah pemicuan terakumulasi hingga 25 kali dalam pertempuran ini, segera picu <IntoxicationIconKeywords:Racun> semua musuh."
   },
   RelicConfig_13833_Name = {
     Text = "<OrangeQuality:☆Mesin Jahit Berdebu☆>"
@@ -1613,10 +1613,10 @@ Sebuah jam saku yang secara bersamaan berada di toko jam dan museum serangga.
     Text = "Seorang ibu yang penuh kasih, menjahit luka di hati."
   },
   RelicConfig_13834_BattleDesc = {
-    Text = "Setiap kali ke-5 memperoleh <Perisai>, juga memperoleh <RetaliateIconKeywords:Counter>, nilai Counter sama dengan [Arg1]% dari Perisai yang diperoleh."
+    Text = "Setiap kali ke-5 memperoleh Perisai, juga memperoleh <RetaliateIconKeywords:Counter>, nilai Counter sama dengan [Arg1]% dari Perisai yang diperoleh."
   },
   RelicConfig_13834_Desc = {
-    Text = "Setiap kali ke-5 memperoleh <Perisai>, juga memperoleh <RetaliateIconKeywords:Counter>, nilai Counter sama dengan [Arg1]% dari Perisai yang diperoleh."
+    Text = "Setiap kali ke-5 memperoleh Perisai, juga memperoleh <RetaliateIconKeywords:Counter>, nilai Counter sama dengan [Arg1]% dari Perisai yang diperoleh."
   },
   RelicConfig_13834_Name = {
     Text = "<OrangeQuality: Bab Pendahuluan>"
@@ -1685,10 +1685,10 @@ Sebuah jam saku yang secara bersamaan berada di toko jam dan museum serangga.
     Text = "\"Jangan takut, ini hanya sulap.\""
   },
   RelicConfig_13840_BattleDesc = {
-    Text = "Setiap 3 ronde, tambahkan 1 lapisan <WeaknessIconKeywords:Kelemahan> pada semua musuh. Setelah memberikan kerusakan kepada musuh dengan status <WeaknessIconKeywords:Kelemahan>, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara. Efek ini dapat terpicu maksimal 3 kali per ronde."
+    Text = "Setiap 3 ronde, berikan 1 stack <WeaknessIconKeywords:Weakness> ke semua musuh. Setelah menghasilkan Active DMG pada musuh <WeaknessIconKeywords:Weakness>, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara, terpicu maks. 3 kali setiap ronde."
   },
   RelicConfig_13840_Desc = {
-    Text = "Setiap 3 ronde, tambahkan 1 lapisan <WeaknessIconKeywords:Kelemahan> pada semua musuh. Setelah memberikan kerusakan kepada musuh dengan status <WeaknessIconKeywords:Kelemahan>, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara. Efek ini dapat terpicu maksimal 3 kali per ronde."
+    Text = "Setiap 3 ronde, berikan 1 stack <WeaknessIconKeywords:Weakness> ke semua musuh. Setelah menghasilkan Active DMG pada musuh <WeaknessIconKeywords:Weakness>, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara, terpicu maks. 3 kali setiap ronde."
   },
   RelicConfig_13840_Name = {
     Text = "<WhiteQuality:Anak Jahat>"
@@ -1733,10 +1733,10 @@ Sebuah jam saku yang secara bersamaan berada di toko jam dan museum serangga.
     Text = "Karya terakhir seorang seniman yang mengalami gangguan roh, konon dapat melihat wajahnya yang penuh ketakutan di dalamnya."
   },
   RelicConfig_13845_BattleDesc = {
-    Text = "Ketika poin Aritmetika terakhir habis, dapatkan 2 Aritmetika. Maksimal dipicu 2 kali per ronde."
+    Text = "Saat menghabiskan 1 poin Arithmetica terakhir, dapatkan 2 poin Arithmetica. Terpicu maks. 2 kali setiap ronde."
   },
   RelicConfig_13845_Desc = {
-    Text = "Ketika poin Aritmetika terakhir habis, dapatkan 2 Aritmetika. Maksimal dipicu 2 kali per ronde."
+    Text = "Saat menghabiskan 1 poin Arithmetica terakhir, dapatkan 2 poin Arithmetica. Terpicu maks. 2 kali setiap ronde."
   },
   RelicConfig_13845_Name = {
     Text = "<OrangeQuality:☆Mesin Diferensial Perak Putih☆>"
@@ -1780,10 +1780,10 @@ Dibanggakan, dihormati, dilupakan, mungkin itulah takdir para Dewa.]]
     Text = "<OrangeQuality:Pendulum waktu\"Tidak Suci\">"
   },
   RelicConfig_13849_BattleDesc = {
-    Text = "Setelah memberikan kerusakan ketiga kalinya per ronde, dapatkan [Arg1] poin perisai. Setelah memberikan kerusakan keenam kalinya per ronde, dapatkan [Arg2] poin <PowerIconKeywords:Kekuatan>."
+    Text = "Setelah menghasilkan Active DMG atau Kerusakan tentakel ke-3 setiap ronde, dapatkan [Arg1] poin Perisai. Setelah menghasilkan Active DMG atau Kerusakan tentakel ke-6 setiap ronde, dapatkan [Arg2] poin <PowerIconKeywords:Kekuatan>."
   },
   RelicConfig_13849_Desc = {
-    Text = "Setelah memberikan kerusakan ketiga kalinya per ronde, dapatkan [Arg1] poin perisai. Setelah memberikan kerusakan keenam kalinya per ronde, dapatkan [Arg2] poin <PowerIconKeywords:Kekuatan>."
+    Text = "Setelah menghasilkan Active DMG atau Kerusakan tentakel ke-3 setiap ronde, dapatkan [Arg1] poin Perisai. Setelah menghasilkan Active DMG atau Kerusakan tentakel ke-6 setiap ronde, dapatkan [Arg2] poin <PowerIconKeywords:Kekuatan>."
   },
   RelicConfig_13849_Name = {
     Text = "<WhiteQuality:Keluar Darurat>"
@@ -1816,10 +1816,10 @@ Dibanggakan, dihormati, dilupakan, mungkin itulah takdir para Dewa.]]
     Text = "Nikmati kebahagiaan, namun tidak bisa dimakan."
   },
   RelicConfig_13853_BattleDesc = {
-    Text = "Setiap kali memberikan Kerusakan, dapatkan [Arg1] poin <RetaliateIconKeywords:Counter> sementara, maksimal terpicu 5 kali per ronde. Saat pemicuan ke-5, tempatkan satu kartu <DerivativeCardKeywords_4:「Inspirasi」> ke dalam tumpukan Menggambar."
+    Text = "Setiap kali menghasilkan Active DMG atau Kerusakan tentakel, dapatkan [Arg1] poin <RetaliateIconKeywords:Counter> sementara, terpicu maks. 5 kali setiap ronde, dan pada pemicuan ke-5, masukkan satu <DerivativeCardKeywords_4:\"Ilham\"> ke Menggambar."
   },
   RelicConfig_13853_Desc = {
-    Text = "Setiap kali memberikan Kerusakan, dapatkan [Arg1] poin <RetaliateIconKeywords:Counter> sementara, maksimal terpicu 5 kali per ronde. Saat pemicuan ke-5, tempatkan satu kartu <DerivativeCardKeywords_4:「Inspirasi」> ke dalam tumpukan Menggambar."
+    Text = "Setiap kali menghasilkan Active DMG atau Kerusakan tentakel, dapatkan [Arg1] poin <RetaliateIconKeywords:Counter> sementara, terpicu maks. 5 kali setiap ronde, dan pada pemicuan ke-5, masukkan satu <DerivativeCardKeywords_4:\"Ilham\"> ke Menggambar."
   },
   RelicConfig_13853_Name = {
     Text = "<WhiteQuality:Pisau Ritual yang Terlupakan>"
@@ -1930,10 +1930,10 @@ Waktu berlalu, ketika Nona Dexter menemukannya kembali, meski gir-nya sudah kend
     Text = "Tertawalah sepuasnya!"
   },
   RelicConfig_13862_BattleDesc = {
-    Text = "Setelah diambil, kehilangan permanen [Arg1] <PowerIconKeywords:Kekuatan>. Setiap kali memberikan kerusakan, pulihkan [Arg2] poin hidup, maksimal 6 kali per ronde."
+    Text = "Setelah diambil, kehilangan permanen [Arg1] <ExhaustionIconKeywords:Kekuatan>. Setiap kali memberikan kerusakan, pulihkan [Arg2] poin hidup, maksimal 6 kali per ronde."
   },
   RelicConfig_13862_Desc = {
-    Text = "Setelah diambil, kehilangan permanen [Arg1] <PowerIconKeywords:Kekuatan>. Setiap kali memberikan kerusakan, pulihkan [Arg2] poin hidup, maksimal 6 kali per ronde."
+    Text = "Setelah diambil, kehilangan permanen [Arg1] <ExhaustionIconKeywords:Kekuatan>. Setiap kali memberikan kerusakan, pulihkan [Arg2] poin hidup, maksimal 6 kali per ronde."
   },
   RelicConfig_13862_Name = {
     Text = "<RedQuality:Ciuman Laut Tujuh Insang>"
@@ -1980,10 +1980,10 @@ Biola terkenal milik violinis ternama Eric Eckschtein.
 Saat ini, biola tersebut tidak dapat dimainkan lagi.]]
   },
   RelicConfig_13866_BattleDesc = {
-    Text = "Setiap 3 ronde, tambahkan 1 lapisan <VulnerabilityIconKeywords:Vulnerable> pada semua musuh. Setelah memberikan kerusakan kepada musuh dengan status <VulnerabilityIconKeywords:Vulnerable>, buat mereka kehilangan [Arg1] poin sementara <PowerIconKeywords:Kekuatan>, efek ini dapat terpicu maksimal 3 kali per ronde."
+    Text = "Setiap 3 ronde, berikan 1 stack <VulnerabilityIconKeywords:Vulnerable> ke semua musuh. Setelah menghasilkan Active DMG pada musuh <VulnerabilityIconKeywords:Vulnerable>, buat target kehilangan [Arg1] poin <ExhaustionIconKeywords:Kekuatan> sementara, terpicu maks. 3 kali setiap ronde."
   },
   RelicConfig_13866_Desc = {
-    Text = "Setiap 3 ronde, tambahkan 1 lapisan <VulnerabilityIconKeywords:Rentan> pada semua musuh. Setelah memberikan kerusakan kepada musuh dengan status <VulnerabilityIconKeywords:Rentan>, buat mereka kehilangan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara, efek ini dapat terpicu maksimal 3 kali per ronde."
+    Text = "Setiap 3 ronde, berikan 1 stack <VulnerabilityIconKeywords:Vulnerable> ke semua musuh. Setelah menghasilkan Active DMG pada musuh <VulnerabilityIconKeywords:Vulnerable>, buat target kehilangan [Arg1] poin <ExhaustionIconKeywords:Kekuatan> sementara, terpicu maks. 3 kali setiap ronde."
   },
   RelicConfig_13866_Name = {
     Text = "<WhiteQuality:Perayaan Musim Semi>"
@@ -2533,10 +2533,10 @@ Rekaman penampilan terakhir dari pemain biola terkenal.
     Text = "<OrangeQuality:Pendulum waktu\"Menyelam\">"
   },
   RelicConfig_13917_BattleDesc = {
-    Text = "Jika niat musuh adalah untuk menyerang, setelah menyebabkan kerusakan, <PowerIconKeywords:Kekuatan> akan berkurang sementara sebesar [Arg1] poin. Jika tidak, efek <BleedingIconKeywords:Berdarah> yang setara dengan 25% kerusakan akan diberikan. Efek ini dapat dipicu maksimal 6 kali per putaran."
+    Text = "Jika niat musuh adalah untuk menyerang, setelah menyebabkan kerusakan, <ExhaustionIconKeywords:Kekuatan> akan berkurang sementara sebesar [Arg1] poin. Jika tidak, efek <BleedingIconKeywords:Berdarah> yang setara dengan 25% kerusakan akan diberikan. Efek ini dapat dipicu maksimal 6 kali per putaran."
   },
   RelicConfig_13917_Desc = {
-    Text = "Jika niat musuh adalah untuk menyerang, setelah menyebabkan kerusakan, <PowerIconKeywords:Kekuatan> akan berkurang sementara sebesar [Arg1] poin. Jika tidak, efek <BleedingIconKeywords:Berdarah> yang setara dengan 25% kerusakan akan diberikan. Efek ini dapat dipicu maksimal 6 kali per putaran."
+    Text = "Jika niat musuh adalah untuk menyerang, setelah menyebabkan kerusakan, <ExhaustionIconKeywords:Kekuatan> akan berkurang sementara sebesar [Arg1] poin. Jika tidak, efek <BleedingIconKeywords:Berdarah> yang setara dengan 25% kerusakan akan diberikan. Efek ini dapat dipicu maksimal 6 kali per putaran."
   },
   RelicConfig_13917_Name = {
     Text = "<WhiteQuality:Jantung Alien>"
@@ -2545,10 +2545,10 @@ Rekaman penampilan terakhir dari pemain biola terkenal.
     Text = "Dua \"jantung\" yang saling berdekatan dan bergantung satu sama lain."
   },
   RelicConfig_13918_BattleDesc = {
-    Text = "Setiap kali memberikan kerusakan, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara, hingga 3 tumpukan. Saat jumlah tumpukan mencapai maksimum, efeknya menjadi dua kali lipat."
+    Text = "Setiap kali menghasilkan Active DMG, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara, dapat ditumpuk hingga 3 kali. Efek berlipat ganda saat stacks penuh."
   },
   RelicConfig_13918_Desc = {
-    Text = "Setiap kali memberikan kerusakan, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara, hingga 3 tumpukan. Saat jumlah tumpukan mencapai maksimum, efeknya menjadi dua kali lipat."
+    Text = "Setiap kali menghasilkan Active DMG, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara, dapat ditumpuk hingga 3 kali. Efek berlipat ganda saat stacks penuh."
   },
   RelicConfig_13918_Name = {
     Text = "<WhiteQuality:Agate Berlilit>"
@@ -2605,10 +2605,10 @@ Rekaman penampilan terakhir dari pemain biola terkenal.
     Text = "Semakin mencair."
   },
   RelicConfig_13923_BattleDesc = {
-    Text = "Setiap kali memberikan 1 Kerusakan, dapatkan [Arg1] poin Perisai. Pada awal giliran, untuk setiap 3 poin Perisai tersisa, dapatkan 1 poin <PowerIconKeywords:Kekuatan> sementara dan Kerusakan tentakel."
+    Text = "Setiap menghasilkan 1 kali Active DMG atau Kerusakan tentakel, dapatkan [Arg1] poin Perisai. Di awal ronde, untuk setiap 3 poin sisa Perisai, dapatkan 1 poin <PowerIconKeywords:Kekuatan> sementara dan Kerusakan tentakel."
   },
   RelicConfig_13923_Desc = {
-    Text = "Setiap kali memberikan 1 Kerusakan, dapatkan [Arg1] poin Perisai. Pada awal giliran, untuk setiap 3 poin Perisai tersisa, dapatkan 1 poin <PowerIconKeywords:Kekuatan> sementara dan Kerusakan tentakel."
+    Text = "Setiap menghasilkan 1 kali Active DMG atau Kerusakan tentakel, dapatkan [Arg1] poin Perisai. Di awal ronde, untuk setiap 3 poin sisa Perisai, dapatkan 1 poin <PowerIconKeywords:Kekuatan> sementara dan Kerusakan tentakel."
   },
   RelicConfig_13923_Name = {
     Text = "<OrangeQuality:Pendulum waktu\"Rahasia\">"
@@ -2927,10 +2927,10 @@ Rekaman penampilan terakhir dari pemain biola terkenal.
     Text = "<RedQuality:Pendulum Dimensi-Sembunyi>"
   },
   RelicConfig_140840_BattleDesc = {
-    Text = "Maximum Hand Size +1. Saat pertempuran dimulai, hasilkan 1 kartu \"<DerivativeCardKeywords_148:驭魇>\" dan masukkan ke tangan. Saat memainkan \"Serangan Dasar\" Awakener, Arithmetica Cost \"<DerivativeCardKeywords_148:驭魇>\" -1, menyebabkan [Arg1] poin Corrosion kepada semua musuh. Saat memainkan \"Pertahanan Dasar\" Awakener, dapatkan [Arg2] poin Strength, Final DMG dan Strength saat berikutnya memainkan \"<DerivativeCardKeywords_148:驭魇>\" meningkat [Arg3]%."
+    Text = "Hand Limit +1. Saat pertempuran dimulai, hasilkan 1 kartu \"<DerivativeCardKeywords_148:Kendali Mimpi Buruk>\" dan masukkan ke tangan. Saat memainkan \"Serangan Dasar\" Awakener, Arithmetica Cost \"<DerivativeCardKeywords_148:Kendali Mimpi Buruk>\" -1, menyebabkan [Arg1] poin Corrosion kepada semua musuh. Saat memainkan \"Pertahanan Dasar\" Awakener, dapatkan [Arg2] poin Kekuatan, efek Final DMG dan Kekuatan saat berikutnya memainkan \"<DerivativeCardKeywords_148:Kendali Mimpi Buruk>\" meningkat [Arg3]%."
   },
   RelicConfig_140840_Desc = {
-    Text = "Maximum Hand Size +1. Saat pertempuran dimulai, hasilkan 1 kartu \"<DerivativeCardKeywords_148:驭魇>\" dan masukkan ke tangan. Saat memainkan \"Serangan Dasar\" Awakener, Arithmetica Cost \"<DerivativeCardKeywords_148:驭魇>\" -1, menyebabkan [Arg1] poin Corrosion kepada semua musuh. Saat memainkan \"Pertahanan Dasar\" Awakener, dapatkan [Arg2] poin Strength, Final DMG dan Strength saat berikutnya memainkan \"<DerivativeCardKeywords_148:驭魇>\" meningkat [Arg3]%."
+    Text = "Hand Limit +1. Saat pertempuran dimulai, hasilkan 1 kartu \"<DerivativeCardKeywords_148:Kendali Mimpi Buruk>\" dan masukkan ke tangan. Saat memainkan \"Serangan Dasar\" Awakener, Arithmetica Cost \"<DerivativeCardKeywords_148:Kendali Mimpi Buruk>\" -1, menyebabkan [Arg1] poin Corrosion kepada semua musuh. Saat memainkan \"Pertahanan Dasar\" Awakener, dapatkan [Arg2] poin Kekuatan, efek Final DMG dan Kekuatan saat berikutnya memainkan \"<DerivativeCardKeywords_148:Kendali Mimpi Buruk>\" meningkat [Arg3]%."
   },
   RelicConfig_140840_Name = {
     Text = "Perjuangan yang Sia-sia"
@@ -2992,13 +2992,13 @@ Si sia-sia Ketakutan akan perubahan, Ketakutan akan hal-hal yang lepas dari kend
     Text = "Manis dan berharga… benarkah?"
   },
   RelicConfig_148525_BattleDesc = {
-    Text = "Saat putaran dimulai, Ogier Bersumpah mendapatkan [Arg1] poin Aliemus, \"Arus Tersembunyi\" tidak lagi mengurangi jumlah Draw."
+    Text = "Di awal giliran, Ogier: Oathbound memperoleh [Arg1] poin Aliemus. \"Gejolak Tersembunyi\" tidak lagi mengurangi jumlah Draw. Batas \"Gejolak Tersembunyi\" dan \"Rasa Bersalah\" meningkat menjadi 5."
   },
   RelicConfig_148525_Desc = {
-    Text = "Saat putaran dimulai, Ogier Bersumpah mendapatkan [Arg1] poin Aliemus, \"Arus Tersembunyi\" tidak lagi mengurangi jumlah Draw."
+    Text = "Di awal giliran, Ogier: Oathbound memperoleh [Arg1] poin Aliemus. \"Gejolak Tersembunyi\" tidak lagi mengurangi jumlah Draw. Batas \"Gejolak Tersembunyi\" dan \"Rasa Bersalah\" meningkat menjadi 5."
   },
   RelicConfig_148525_Name = {
-    Text = "<OrangeQuality:Gambar Dimensi·Sumpah Negatif·Ogier>"
+    Text = "<OrangeQuality:Gambar Dimensi·Ogier: Oathbound>"
   },
   RelicConfig_149665_BattleDesc = {
     Text = [[
@@ -3018,11 +3018,67 @@ Hiperborea: Setelah fase Draw, berikan 1 lapis <SlowIconKeywords:Stagnation>, <R
 Ia bukan pembawa dingin.
 Ia hanya mengingatkan bumi, bahwa musim dingin tak pernah pergi.]]
   },
+  RelicConfig_150663_BattleDesc = {
+    Text = "Saat eksplorasi dimulai, Batas Relik +1, lingkungan saat ini dianggap sebagai \"Padang Es\"."
+  },
+  RelicConfig_150663_Desc = {
+    Text = "Saat eksplorasi dimulai, Batas Relik +1, lingkungan saat ini dianggap sebagai \"Padang Es\"."
+  },
+  RelicConfig_150663_Name = {
+    Text = "<OrangeQuality:Inti Kristal Padang Es>"
+  },
+  RelicConfig_150663_StoryDesc = {
+    Text = [[
+Ia bukan pembawa dingin.
+Ia hanya mengingatkan bumi, bahwa musim dingin tak pernah pergi.]]
+  },
+  RelicConfig_151981_BattleDesc = {
+    Text = "Hand Limit +1. Saat pertempuran dimulai, masukkan 1 kartu <DerivativeCardKeywords_164:\"Periuk\"> ke Hand. Pada awal giliran, jika <DerivativeCardKeywords_164:\"Periuk\"> berada di Hand, kamu dapat menghabiskan 1 kartu dari Hand dan memasukkannya ke <DerivativeCardKeywords_164:\"Periuk\">. Setelah syarat Meracik terpenuhi, <DerivativeCardKeywords_164:\"Periuk\"> berubah menjadi <DerivativeCardKeywords_165:\"Ramuan\">."
+  },
+  RelicConfig_151981_Desc = {
+    Text = "Hand Limit +1. Saat pertempuran dimulai, masukkan 1 kartu <DerivativeCardKeywords_164:\"Periuk\"> ke Hand. Pada awal giliran, jika <DerivativeCardKeywords_164:\"Periuk\"> berada di Hand, kamu dapat menghabiskan 1 kartu dari Hand dan memasukkannya ke <DerivativeCardKeywords_164:\"Periuk\">. Setelah syarat Meracik terpenuhi, <DerivativeCardKeywords_164:\"Periuk\"> berubah menjadi <DerivativeCardKeywords_165:\"Ramuan\">."
+  },
+  RelicConfig_151981_Name = {
+    Text = "Lencana Polisi"
+  },
+  RelicConfig_151981_StoryDesc = {
+    Text = "Bahkan setelah seribu tahun, tak seorang pun akan mengerti mengapa dalam kisah tentang hutan tengah malam di bawah Bulan Darah, yang dihuni para penyihir dan Penujum, masih perlu diadakan pemilihan sheriff."
+  },
+  RelicConfig_152074_BattleDesc = {
+    Text = "Pada awal giliran dan setelah melepaskan Exalt, memperoleh 1 tumpuk \"<Genesis_Ogier_Tips_1:Berlari>\". Setiap menggunakan Posse 2 kali, ubah \"<Genesis_Ogier_Tips_1:Berlari>\" menjadi \"<Genesis_Ogier_Tips_2:Menerjang Barisan>\". Setelah \"<Genesis_Ogier_Tips_2:Menerjang Barisan>\" pertama kali mencapai 16 tumpuk, hapus \"<Genesis_Ogier_Tips_2:Menerjang Barisan>\" dan peroleh \"<Genesis_Ogier_Tips_3:Berlari Menuju Kejayaan>\"."
+  },
+  RelicConfig_152074_Desc = {
+    Text = "Pada awal giliran dan setelah melepaskan Exalt, memperoleh 1 tumpuk \"<Genesis_Ogier_Tips_1:Berlari>\". Setiap menggunakan Posse 2 kali, ubah \"<Genesis_Ogier_Tips_1:Berlari>\" menjadi \"<Genesis_Ogier_Tips_2:Menerjang Barisan>\". Setelah \"<Genesis_Ogier_Tips_2:Menerjang Barisan>\" pertama kali mencapai 16 tumpuk, hapus \"<Genesis_Ogier_Tips_2:Menerjang Barisan>\" dan peroleh \"<Genesis_Ogier_Tips_3:Berlari Menuju Kejayaan>\"."
+  },
+  RelicConfig_152074_Name = {
+    Text = "Taji Upacara"
+  },
+  RelicConfig_152074_StoryDesc = {
+    Text = "Simbol milik seorang kesatria, dianugerahkan langsung oleh sang Raja dan disepuh emas. Namun, sebagai seorang kesatria magang, ia hanya bisa memiliki sepasang barang perak—sedangkan kemungkinan untuk disepuh emas telah lama sirna sepenuhnya."
+  },
+  RelicConfig_152481_BattleDesc = {
+    Text = "Pada awal giliran, Vivian memperoleh [Arg1] poin Aliemus. Batas penggunaan <LianyaoKeywords:Meracik Ramuan> meningkat dari 3 menjadi 5. Saat pertempuran dimulai, lakukan <LianyaoKeywords:Meracik Ramuan> 1 kali dan kurangi hitung mundur <DerivativeCardKeywords_166:Periuk Ramuan> sebesar 3."
+  },
+  RelicConfig_152481_Desc = {
+    Text = "Pada awal giliran, Vivian memperoleh [Arg1] poin Aliemus. Batas penggunaan <LianyaoKeywords:Meracik Ramuan> meningkat dari 3 menjadi 5. Saat pertempuran dimulai, lakukan <LianyaoKeywords:Meracik Ramuan> 1 kali dan kurangi hitung mundur <DerivativeCardKeywords_166:Periuk Ramuan> sebesar 3."
+  },
+  RelicConfig_152481_Name = {
+    Text = "<OrangeQuality:Gambar Dimensi·Vivian>"
+  },
+  RelicConfig_153931_BattleDesc = {
+    Text = "Pada awal ronde, Murphy mendapatkan [Arg1] Aliemus. \"Serangan\"dan \"Pertahanan\"Murphy dapat mengubah [Arg2]% \"Pengorbanan\"menjadi kerusakan tentakel sementara, tetapi efek ini hanya berlaku sekali per ronde."
+  },
+  RelicConfig_153931_Desc = {
+    Text = "Pada awal ronde, Murphy mendapatkan [Arg1] Aliemus. \"Serangan\"dan \"Pertahanan\"Murphy dapat mengubah [Arg2]% \"Pengorbanan\"menjadi kerusakan tentakel sementara, tetapi efek ini hanya berlaku sekali per ronde."
+  },
+  RelicConfig_153931_Name = {
+    Text = "<OrangeQuality:Dimensi·Murphy>"
+  },
   RelicConfig_20164_BattleDesc = {
-    Text = "Setiap kali memberikan 1 Kerusakan, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara, hingga maksimal 5 lapis. Saat lapisan mencapai batas maksimal, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan>."
+    Text = "Setiap menghasilkan 1 kali Active DMG atau Kerusakan tentakel, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara, maks. 5 stacks, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> saat stacks penuh."
   },
   RelicConfig_20164_Desc = {
-    Text = "Setiap kali memberikan 1 Kerusakan, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara, hingga maksimal 5 lapis. Saat lapisan mencapai batas maksimal, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan>."
+    Text = "Setiap menghasilkan 1 kali Active DMG atau Kerusakan tentakel, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara, maks. 5 stacks, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> saat stacks penuh."
   },
   RelicConfig_20164_Name = {
     Text = "<OrangeQuality:Pendulum waktu\"Belum Tidur\">"
@@ -3162,7 +3218,7 @@ Jangan bergerak, mereka lebih menyukai objek pameran yang tenang.]]
     Text = "Setelah diambil, Ketahanan meningkat dua kali lipat. Setelah memberikan kerusakan, akan memberikan efek <BleedingIconKeywords:Bleed> yang setara dengan 50% dari kerusakan pada target. Setiap kali Ketahanan dipicu, semua musuh akan langsung terkena 1 efek perdarahan."
   },
   RelicConfig_20177_Desc = {
-    Text = "Setelah diambil, Ketahanan berlipat ganda. Setelah memberikan kerusakan, juga akan memberikan efek <BleedingIconKeywords:Berdarah> yang setara dengan 50% dari kerusakan pada target. Setiap kali Ketahanan dipicu, semua musuh akan langsung terkena efek pendarahan 1 kali."
+    Text = "Setelah diambil, Ketahanan berlipat ganda. Setelah menghasilkan Active DMG atau Kerusakan tentakel, juga berikan <BleedingIconKeywords:Bleed> setara dengan 50% DMG kepada target. Setiap kali Ketahanan terpicu 1 kali, Bleed semua musuh segera terpicu 1 kali."
   },
   RelicConfig_20177_Name = {
     Text = "<OrangeQuality:Pendulum waktu\"Kebangkitan\">"
@@ -3203,10 +3259,10 @@ Rekaman penampilan terakhir dari pemain biola terkenal.
     Text = "<OrangeQuality:Pendulum waktu \"Kembali Memakan\">"
   },
   RelicConfig_23689_BattleDesc = {
-    Text = "Setelah mengambil, semua Awakener mendapatkan 30 poin Aliemus. Setiap kali melepaskan Exalt, jumlahnya bertambah 1 poin. Setelah melepaskan Posse, dapatkan [Arg1] poin Kewaspadaan Sementara, [Arg2] poin Sementara<PowerIconKeywords:Kekuatan>, dan semua Awakener mendapatkan 6 poin Aliemus, menghabiskan semua hitungan, setiap poin hitungan berlaku tambahan 1 kali."
+    Text = "Setelah diambil, semua Awakener mendapatkan 30 poin Aliemus. Setiap kali melepaskan 1 kali Exalt, tambahkan 1 poin hitungan. Setelah melepaskan Posse, dapatkan [Arg1] poin Kewaspadaan Sementara, [Arg2] poin <PowerIconKeywords:Kekuatan> sementara, dan buat semua Awakener mendapatkan 6 poin Aliemus, lalu konsumsi semua hitungan, dengan setiap poin hitungan Berlaku tambahan 1 kali."
   },
   RelicConfig_23689_Desc = {
-    Text = "Setelah diambil, semua Awakener mendapatkan 30 poin Aliemus. Setiap kali melepaskan Exalt, hitungan bertambah 1 poin. Setelah melepaskan Posse, dapatkan [Arg1] poin Kewaspadaan Sementara, [Arg2] poin Sementara<PowerIconKeywords:Kekuatan> dan semua Awakener mendapatkan 6 poin Aliemus, menghabiskan semua hitungan, setiap poin hitungan berlaku tambahan 1 kali."
+    Text = "Setelah diambil, semua Awakener mendapatkan 30 poin Aliemus. Setiap kali melepaskan 1 kali Exalt, tambahkan 1 poin hitungan. Setelah melepaskan Posse, dapatkan [Arg1] poin Kewaspadaan Sementara, [Arg2] poin <PowerIconKeywords:Kekuatan> sementara, dan buat semua Awakener mendapatkan 6 poin Aliemus, lalu konsumsi semua hitungan, dengan setiap poin hitungan Berlaku tambahan 1 kali."
   },
   RelicConfig_23689_Name = {
     Text = "<OrangeQuality:Pendulum waktu\"Muatan\">"
@@ -3221,19 +3277,19 @@ Rekaman penampilan terakhir dari pemain biola terkenal.
     Text = "<OrangeQuality:Pendulum waktu\"Retakan\">"
   },
   RelicConfig_23691_BattleDesc = {
-    Text = "Setiap memberikan 5 kali Kerusakan, pulihkan [Arg1] poin Hidup. Setiap kehilangan 1 poin Hidup, Kerusakan Tentakel +[Arg2]. Jika kehilangan Hidup lebih dari [Arg3] poin, aktifkan semua Tentakel sekali."
+    Text = "Setiap menghasilkan 5 kali Active DMG atau Kerusakan tentakel, Balas [Arg1] poin HP. Setiap kali kehilangan HP 1 kali, Kerusakan tentakel +[Arg2], jika kehilangan HP melebihi 10% Max HP, picu semua Tentacle 1 kali."
   },
   RelicConfig_23691_Desc = {
-    Text = "Setiap kali memberikan 5 kerusakan, pulihkan [Arg1] poin hidup. Setiap kehilangan 1 kali hidup, kerusakan tentakel +[Arg2]. Jika kehilangan hidup melebihi 10% dari kesehatan maksimum, semua tentakel akan terpicu 1 kali."
+    Text = "Setiap menghasilkan 5 kali Active DMG atau Kerusakan tentakel, Balas [Arg1] poin HP. Setiap kali kehilangan HP 1 kali, Kerusakan tentakel +[Arg2], jika kehilangan HP melebihi 10% Max HP, picu semua Tentacle 1 kali."
   },
   RelicConfig_23691_Name = {
     Text = "<OrangeQuality:Pendulum waktu\"Pasang\">"
   },
   RelicConfig_35135_BattleDesc = {
-    Text = "Setiap kali memberikan 1 Kerusakan, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara dan [Arg2] poin Kerusakan sementara tentakel, maksimal terpicu 12 kali per ronde. Jika dalam 1 ronde memberikan 4 kali kerusakan, terapkan 1 lapisan Vulnerable pada semua musuh dan dapatkan [Arg3] poin Perisai. Jika memberikan 8 kali kerusakan, terapkan 1 lapisan Weakness pada semua musuh dan pulihkan [Arg3] poin HP."
+    Text = "Setiap menghasilkan 1 kali Active DMG atau Kerusakan tentakel, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara dan [Arg2] poin Kerusakan sementara tentakel, terpicu maks. 12 kali setiap ronde. Jika menghasilkan 4 kali DMG dalam 1 ronde, berikan 1 stack Vulnerable ke semua musuh dan dapatkan [Arg3] poin Perisai, jika menghasilkan 8 kali DMG, berikan 1 stack Weakness ke semua musuh dan Balas [Arg3] poin HP."
   },
   RelicConfig_35135_Desc = {
-    Text = "Setiap kali memberikan 1 Kerusakan, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara dan [Arg2] poin Kerusakan sementara tentakel, maksimal terpicu 12 kali per ronde. Jika dalam 1 ronde memberikan 4 kali Kerusakan, terapkan 1 lapisan Vulnerable pada semua musuh dan dapatkan [Arg3] poin Perisai. Jika memberikan 8 kali Kerusakan, terapkan 1 lapisan Weakness pada semua musuh dan pulihkan [Arg3] poin HP."
+    Text = "Setiap menghasilkan 1 kali Active DMG atau Kerusakan tentakel, dapatkan [Arg1] poin <PowerIconKeywords:Kekuatan> sementara dan [Arg2] poin Kerusakan sementara tentakel, terpicu maks. 12 kali setiap ronde. Jika menghasilkan 4 kali DMG dalam 1 ronde, berikan 1 stack Vulnerable ke semua musuh dan dapatkan [Arg3] poin Perisai, jika menghasilkan 8 kali DMG, berikan 1 stack Weakness ke semua musuh dan Balas [Arg3] poin HP."
   },
   RelicConfig_35135_Name = {
     Text = "<OrangeQuality:Pendulum waktu \"Terkagum\">"
@@ -3266,10 +3322,10 @@ Rekaman penampilan terakhir dari pemain biola terkenal.
     Text = "<OrangeQuality:Pendulum waktu\"Menyebar\">"
   },
   RelicConfig_35139_BattleDesc = {
-    Text = "Setelah mengambil, efek serangan tim meningkat 30%. Setiap serangan ke-4 pasti menjadi kritis, dan Crit. DMG meningkat 50%. Jika serangan itu membunuh, dapatkan 5 poin Segil hitam."
+    Text = "Setelah diambil, DMG Amplification tim meningkat 30%. Setiap Active DMG atau Kerusakan tentakel ke-4 yang dihasilkan pasti Kritikal, dan Crit. DMG meningkat 50%, jika DMG tersebut menyebabkan Bunuh, dapatkan 5 poin Segil hitam."
   },
   RelicConfig_35139_Desc = {
-    Text = "Setelah mengambil, efek serangan tim meningkat 30%. Setiap serangan ke-4 pasti menjadi kritis, dan Crit. DMG meningkat 50%. Jika serangan itu membunuh, dapatkan 5 poin Segil hitam."
+    Text = "Setelah diambil, DMG Amplification tim meningkat 30%. Setiap Active DMG atau Kerusakan tentakel ke-4 yang dihasilkan pasti Kritikal, dan Crit. DMG meningkat 50%, jika DMG tersebut menyebabkan Bunuh, dapatkan 5 poin Segil hitam."
   },
   RelicConfig_35139_Name = {
     Text = "<OrangeQuality:Pendulum waktu\"Akhir\">"
@@ -3293,10 +3349,10 @@ Rekaman penampilan terakhir dari pemain biola terkenal.
     Text = "<OrangeQuality:Pendulum waktu \"Tidak Tidur\">"
   },
   RelicConfig_39302_BattleDesc = {
-    Text = "Setiap kali memberikan 4 Kerusakan, masukkan 1 kartu <DerivativeCardKeywords_4:\"Inspirasi\"> ke dalam tumpukan Menggambar, maksimal 3 kali per ronde. Setelah melepaskan Muliakan, mainkan dan gunakan semua kartu <DerivativeCardKeywords_4:\"Inspirasi\"> di tumpukan kartu hingga Lelah."
+    Text = "Setiap kali menghasilkan 4 Active DMG atau Kerusakan tentakel, Shuffle 1 \"<DerivativeCardKeywords_4:Ilham>\" ke Menggambar, terpicu maksimal 3 kali per ronde. Setelah melancarkan Exalt, play dan konsumsi semua \"<DerivativeCardKeywords_4:Ilham>\" di dek."
   },
   RelicConfig_39302_Desc = {
-    Text = "Setiap kali memberikan 4 Kerusakan, masukkan 1 kartu <DerivativeCardKeywords_4:\"Inspirasi\"> ke dalam tumpukan Menggambar, maksimal 3 kali per ronde. Setelah melepaskan Muliakan, mainkan dan gunakan semua kartu <DerivativeCardKeywords_4:\"Inspirasi\"> di tumpukan kartu hingga Lelah."
+    Text = "Setiap kali menghasilkan 4 Active DMG atau Kerusakan tentakel, Shuffle 1 \"<DerivativeCardKeywords_4:Ilham>\" ke Menggambar, terpicu maksimal 3 kali per ronde. Setelah melancarkan Exalt, play dan konsumsi semua \"<DerivativeCardKeywords_4:Ilham>\" di dek."
   },
   RelicConfig_39302_Name = {
     Text = "<OrangeQuality:Pendulum waktu\"Mimpi Misterius\">"
@@ -3409,10 +3465,10 @@ Setelah terpisah dari tubuh, itu telah tercemar oleh dosa.]]
     Text = "Orang yang serakah menjadikan orang lain sebagai objek, meraih kenikmatan dirinya dari penderitaan orang lain."
   },
   RelicConfig_44608_BattleDesc = {
-    Text = "Setelah diambil, kehilangan permanen [Arg1] <PowerIconKeywords:Kekuatan>. Setiap kali memberikan kerusakan, pulihkan [Arg2] poin hidup, maksimal 6 kali per ronde."
+    Text = "Setelah diambil, kehilangan permanen [Arg1] <ExhaustionIconKeywords:Kekuatan>. Setiap kali memberikan kerusakan, pulihkan [Arg2] poin hidup, maksimal 6 kali per ronde."
   },
   RelicConfig_44608_Desc = {
-    Text = "Setelah diambil, kehilangan permanen [Arg1] <PowerIconKeywords:Kekuatan>. Setiap kali memberikan kerusakan, pulihkan [Arg2] poin hidup, maksimal 6 kali per ronde."
+    Text = "Setelah diambil, kehilangan permanen [Arg1] <ExhaustionIconKeywords:Kekuatan>. Setiap kali memberikan kerusakan, pulihkan [Arg2] poin hidup, maksimal 6 kali per ronde."
   },
   RelicConfig_44608_Name = {
     Text = "<RedQuality:Rasa Bersalah·Ciuman Lamprey>"
@@ -3531,10 +3587,10 @@ Sebagian dari yang suci.
     Text = "Semua keinginan telah dilepaskan."
   },
   RelicConfig_44664_BattleDesc = {
-    Text = "Setelah diambil, dapatkan secara permanen [Arg1] <PowerIconKeywords:Kekuatan>. Setiap kali memberikan kerusakan, pulihkan [Arg2] poin hidup, maksimal 6 kali per putaran."
+    Text = "Setelah diambil, dapatkan secara permanen [Arg1] <PowerIconKeywords:Kekuatan>. Setiap kali menghasilkan Active DMG atau Kerusakan tentakel, Balas [Arg2] HP, terpicu maksimal 6 kali per ronde."
   },
   RelicConfig_44664_Desc = {
-    Text = "Setelah diambil, dapatkan secara permanen [Arg1] <PowerIconKeywords:Kekuatan>. Setiap kali memberikan kerusakan, pulihkan [Arg2] poin hidup, maksimal 6 kali per putaran."
+    Text = "Setelah diambil, dapatkan secara permanen [Arg1] <PowerIconKeywords:Kekuatan>. Setiap kali menghasilkan Active DMG atau Kerusakan tentakel, Balas [Arg2] HP, terpicu maksimal 6 kali per ronde."
   },
   RelicConfig_44664_Name = {
     Text = "<OrangeQuality:Terberkati·Ciuman Lamprey>"
@@ -3594,10 +3650,10 @@ Sebagian dari yang suci.
     Text = "<OrangeQuality:Pendulum waktu\"Seimbang\">"
   },
   RelicConfig_50489_BattleDesc = {
-    Text = "Crit. Rate, Crit. DMG meningkat 100%. Setiap kali memberikan 1 Kerusakan, Crit. Rate dan Crit. DMG semua Pembangun berkurang 10%, hingga maksimal 50%. Setiap kali memberikan 1 Kerusakan, Racun dan Counter yang diberikan pada giliran ini meningkat 10%, hingga maksimal 50%."
+    Text = "Crit. Rate, Crit. DMG meningkat 100%. Setiap kali menghasilkan 1 Active DMG atau Kerusakan tentakel, Kritikal dan Kerusakan Kritis semua Awakener ronde ini berkurang 10%, Racun dan Counter yang dihasilkan meningkat 10%, bertumpuk hingga 5 kali."
   },
   RelicConfig_50489_Desc = {
-    Text = "Crit. Rate dan Crit. DMG meningkat 100%. Setiap kali memberikan 1 Kerusakan/Kerusakan tentakel, pada giliran ini: Crit. Rate dan Crit. DMG semua Awakener berkurang 10%, hingga maksimal 50%. Racun dan Counter yang diberikan meningkat 10%, hingga maksimal 50%."
+    Text = "Crit. Rate, Crit. DMG meningkat 100%. Setiap kali menghasilkan 1 Active DMG atau Kerusakan tentakel, Kritikal dan Kerusakan Kritis semua Awakener ronde ini berkurang 10%, Racun dan Counter yang dihasilkan meningkat 10%, bertumpuk hingga 5 kali."
   },
   RelicConfig_50489_Name = {
     Text = "<OrangeQuality:Pendulum waktu\"Pindah dan Meluap\">"
@@ -3612,7 +3668,7 @@ Sebagian dari yang suci.
     Text = "<OrangeQuality:Pendulum waktu\"Evolusi\">"
   },
   RelicConfig_51687_BattleDesc = {
-    Text = "Setelah memainkan kartu perintah selain \"Serangan\"dan \"Pertahanan\", jika kartu ini bukan kartu turunan, Pembangun yang sesuai mendapatkan 15 poin Aliemus. Maksimal dipicu 5 kali per ronde. Saat pertama kali dipicu dalam satu ronde, kartu yang dimainkan akan dikembalikan ke tangan."
+    Text = "Setelah memainkan kartu perintah selain \"Serangan\" dan \"Pertahanan\", jika kartu ini bukan kartu turunan, Pembangun yang sesuai mendapatkan 15 poin Aliemus. Maksimal dipicu 5 kali per ronde. Saat pertama kali dipicu dalam satu ronde, kartu yang dimainkan akan dikembalikan ke tangan."
   },
   RelicConfig_51687_Desc = {
     Text = "Setelah memainkan kartu perintah selain \"Serangan\" dan \"Pertahanan\", jika kartu ini bukan kartu turunan, Pembangun yang sesuai mendapatkan 15 poin Aliemus. Maksimal dipicu 5 kali per ronde. Saat pertama kali dipicu dalam satu ronde, kartu yang dimainkan akan dikembalikan ke tangan."
@@ -5122,10 +5178,10 @@ Dibanggakan, dihormati, dilupakan, mungkin itulah takdir para Dewa.]]
     Text = "Satu, dua, tiga, empat, lima."
   },
   RelicConfig_70755_BattleDesc = {
-    Text = "Setiap kali memberikan kerusakan, dapatkan [Arg1] <PowerIconKeywords:Kekuatan> sementara. Maksimal terpicu 15 kali per ronde."
+    Text = "Setiap kali menghasilkan Active DMG atau Kerusakan tentakel, dapatkan [Arg1] Sementara <PowerIconKeywords:Kekuatan>, terpicu maksimal 15 kali per ronde."
   },
   RelicConfig_70755_Desc = {
-    Text = "Setiap kali memberikan kerusakan, dapatkan [Arg1] <PowerIconKeywords:Kekuatan> sementara. Maksimal terpicu 15 kali per ronde."
+    Text = "Setiap kali menghasilkan Active DMG atau Kerusakan tentakel, dapatkan [Arg1] Sementara <PowerIconKeywords:Kekuatan>, terpicu maksimal 15 kali per ronde."
   },
   RelicConfig_70755_Name = {
     Text = "<OrangeQuality:Agat Berlilitan+>"
@@ -5244,10 +5300,10 @@ Tentu saja, bagi pencuri ulung, ini bukan masalah besar.]]
     Text = "Belati dengan mata pisaunya yang melengkung, sering digunakan dalam ritual pengorbanan."
   },
   RelicConfig_70765_BattleDesc = {
-    Text = "Setiap kali memberikan kerusakan, dapatkan [Arg1] <PowerIconKeywords:Kekuatan> sementara. Maksimal terpicu 15 kali per ronde."
+    Text = "Setiap kali menghasilkan Active DMG atau Kerusakan tentakel, dapatkan [Arg1] Sementara <PowerIconKeywords:Kekuatan>, terpicu maksimal 15 kali per ronde."
   },
   RelicConfig_70765_Desc = {
-    Text = "Setiap kali memberikan kerusakan, dapatkan [Arg1] <PowerIconKeywords:Kekuatan> sementara. Maksimal terpicu 15 kali per ronde."
+    Text = "Setiap kali menghasilkan Active DMG atau Kerusakan tentakel, dapatkan [Arg1] Sementara <PowerIconKeywords:Kekuatan>, terpicu maksimal 15 kali per ronde."
   },
   RelicConfig_70765_Name = {
     Text = "<WhiteQuality:Agate Berlilit>"
@@ -5344,10 +5400,10 @@ Dompet kulit dengan lambang Universitas Mythag tercetak di atasnya.
  Saat ini, dompet itu kosong, tidak ada apa pun di dalamnya.]]
   },
   RelicConfig_70774_BattleDesc = {
-    Text = "Kerusakan yang diberikan dalam lima serangan pertama setiap ronde meningkat sebesar [Arg1]%."
+    Text = "Active DMG atau Kerusakan tentakel yang dihasilkan untuk 5 kali pertama setiap ronde mengalami Peningkatan Kerusakan [Arg1]%."
   },
   RelicConfig_70774_Desc = {
-    Text = "Kerusakan yang diberikan dalam lima serangan pertama setiap ronde meningkat sebesar [Arg1]%."
+    Text = "Active DMG atau Kerusakan tentakel yang dihasilkan untuk 5 kali pertama setiap ronde mengalami Peningkatan Kerusakan [Arg1]%."
   },
   RelicConfig_70774_Name = {
     Text = "<WhiteQuality:Alat Koreksi Penglihatan>"
@@ -5440,10 +5496,10 @@ Dompet kulit dengan lambang Universitas Mythag tercetak di atasnya.
     Text = "Dokter anatomi seumur hidup tidak pernah melihat wanita cantik, hanya ada karung tulang, saraf yang meradang karena penyakit, otot, dan jaringan."
   },
   RelicConfig_70783_BattleDesc = {
-    Text = "Kerusakan yang diberikan dalam lima serangan pertama setiap ronde meningkat sebesar [Arg1]%."
+    Text = "Active DMG atau Kerusakan tentakel yang dihasilkan untuk 5 kali pertama setiap ronde mengalami Peningkatan Kerusakan [Arg1]%."
   },
   RelicConfig_70783_Desc = {
-    Text = "Kerusakan yang diberikan dalam lima serangan pertama setiap ronde meningkat sebesar [Arg1]%."
+    Text = "Active DMG atau Kerusakan tentakel yang dihasilkan untuk 5 kali pertama setiap ronde mengalami Peningkatan Kerusakan [Arg1]%."
   },
   RelicConfig_70783_Name = {
     Text = "<OrangeQuality:Alat Koreksi Penglihatan+>"
@@ -5923,10 +5979,10 @@ Tulang yang dipajang di ruang pameran pribadi seorang kolektor.
     Text = "<OrangeQuality:Dimensi·Pingsan>"
   },
   RelicConfig_71254_BattleDesc = {
-    Text = "Pada awal ronde, Tawil mendapatkan [Arg1] Aliemus. Jika dalam satu ronde dimainkan [Arg2] Kartu perintah Tawil, tempatkan 1 kartu <DerivativeCardKeywords_67:「Kunci Perak Cahaya Fajar」> di tangan, dengan cooldown [Arg3] ronde."
+    Text = "Pada awal ronde, Tawil mendapatkan [Arg1] Aliemus. Jika dalam satu ronde dimainkan [Arg2] Kartu perintah Tawil, tempatkan 1 kartu <DerivativeCardKeywords_67:\"Kunci Perak Cahaya Fajar\"> di tangan, dengan cooldown [Arg3] ronde."
   },
   RelicConfig_71254_Desc = {
-    Text = "Pada awal ronde, Tawil mendapatkan [Arg1] Aliemus. Jika dalam satu ronde dimainkan [Arg2] Kartu perintah Tawil, tempatkan 1 kartu <DerivativeCardKeywords_67:「Kunci Perak Cahaya Fajar」> di tangan, dengan cooldown [Arg3] ronde."
+    Text = "Pada awal ronde, Tawil mendapatkan [Arg1] Aliemus. Jika dalam satu ronde dimainkan [Arg2] Kartu perintah Tawil, tempatkan 1 kartu <DerivativeCardKeywords_67:\"Kunci Perak Cahaya Fajar\"> di tangan, dengan cooldown [Arg3] ronde."
   },
   RelicConfig_71254_Name = {
     Text = "<OrangeQuality:Dimensi·Tawil>"
@@ -6361,10 +6417,10 @@ Setiap kali diri kehilangan 10% dari kesehatan maksimum awalnya, dapatkan 1 lapi
     Text = "<OrangeQuality:Dimensi·Agrippa>"
   },
   RelicConfig_84113_BattleDesc = {
-    Text = "Saat giliran dimulai, Caraboo mendapatkan [Arg1] Aliemus. Setiap kali Caraboo <FaxianKeywords:Temuan> <DerivativeCardKeywords_152:\"Berkat\">, muncul 1 pilihan tambahan, Exalt menyebabkan <Corrosion:Corrosion> dengan jumlah kerusakan yang setara."
+    Text = "Saat giliran dimulai, Caraboo mendapatkan [Arg1] Aliemus. Setiap kali Caraboo <FaxianKeywords:Temuan> <DerivativeCardKeywords_152:\"Berkat\"> muncul 1 pilihan tambahan, setiap 1 kali Exalt menimbulkan kerusakan, setelah Exalt berikan <Corrosion:Corrosion> kepada target sebesar kerusakan yang sama."
   },
   RelicConfig_84113_Desc = {
-    Text = "Saat giliran dimulai, Caraboo mendapatkan [Arg1] Aliemus. Setiap kali Caraboo <FaxianKeywords:Temuan> <DerivativeCardKeywords_152:\"Berkat\">, muncul 1 pilihan tambahan, Exalt menyebabkan <Corrosion:Corrosion> dengan jumlah kerusakan yang setara."
+    Text = "Saat giliran dimulai, Caraboo mendapatkan [Arg1] Aliemus. Setiap kali Caraboo <FaxianKeywords:Temuan> <DerivativeCardKeywords_152:\"Berkat\"> muncul 1 pilihan tambahan, setiap 1 kali Exalt menimbulkan kerusakan, setelah Exalt berikan <Corrosion:Corrosion> kepada target sebesar kerusakan yang sama."
   },
   RelicConfig_84113_Name = {
     Text = "<OrangeQuality:Gambar Dimensi·Caraboo>"
@@ -6404,15 +6460,6 @@ Setiap kali diri kehilangan 10% dari kesehatan maksimum awalnya, dapatkan 1 lapi
   },
   RelicConfig_84118_Name = {
     Text = "<OrangeQuality:Dimensi·Casiah>"
-  },
-  RelicConfig_84119_BattleDesc = {
-    Text = "Pada awal ronde, Murphy mendapatkan [Arg1] Aliemus. \"Serangan\"dan \"Pertahanan\"Murphy dapat mengubah [Arg2]% \"Pengorbanan\"menjadi kerusakan tentakel sementara, tetapi efek ini hanya berlaku sekali per ronde."
-  },
-  RelicConfig_84119_Desc = {
-    Text = "Pada awal ronde, Murphy mendapatkan [Arg1] Aliemus. \"Serangan\"dan \"Pertahanan\"Murphy dapat mengubah [Arg2]% \"Pengorbanan\"menjadi kerusakan tentakel sementara, tetapi efek ini hanya berlaku sekali per ronde."
-  },
-  RelicConfig_84119_Name = {
-    Text = "<OrangeQuality:Dimensi·Murphy>"
   },
   RelicConfig_84121_BattleDesc = {
     Text = "Pada awal ronde, Arachne mendapatkan [Arg1] Kegilaan. \"Pukulan\" dan \"Pertahanan\" segera memicu 1 kali \"Benang Tanpa Akhir\", masing-masing berlaku maksimal 1 kali per putaran."
@@ -6509,10 +6556,16 @@ Setiap kali menghasilkan 1 "Embrio", biaya aritmetika dari satu kartu acak di ru
     Text = "Formulasi Darah Busuk Superstring"
   },
   RelicConfig_89646_BattleDesc = {
-    Text = "Saat giliran dimulai, dapatkan 250 poin energi-s.\nSetelah menggunakan bangkit kunci perak, masukkan 1 kartu <DerivativeCardKeywords_129:「Kilau Kunci Perak」> ke tangan.\nSetiap awal giliran, temukan 1 dukungan Pembangun."
+    Text = [[
+Saat giliran dimulai, dapatkan 250 poin energi-s.
+Setelah menggunakan bangkit kunci perak, masukkan 1 kartu <DerivativeCardKeywords_129:"Kilau Kunci Perak"> ke tangan.
+Setiap awal giliran, temukan 1 dukungan Pembangun.]]
   },
   RelicConfig_89646_Desc = {
-    Text = "Saat giliran dimulai, dapatkan 250 poin energi-s.\nSetelah menggunakan bangkit kunci perak, masukkan 1 kartu <DerivativeCardKeywords_129:「Kilau Kunci Perak」> ke tangan.\nSetiap awal giliran, temukan 1 dukungan Pembangun."
+    Text = [[
+Saat giliran dimulai, dapatkan 250 poin energi-s.
+Setelah menggunakan bangkit kunci perak, masukkan 1 kartu <DerivativeCardKeywords_129:"Kilau Kunci Perak"> ke tangan.
+Setiap awal giliran, temukan 1 dukungan Pembangun.]]
   },
   RelicConfig_89646_Name = {
     Text = "Formulasi yang terintegrasi"
@@ -7029,10 +7082,10 @@ Obat dengan komposisi yang tidak jelas.
  Konon, pemain biola terkenal bernama Eric sangat menggemarinya.]]
   },
   RelicConfig_98393_BattleDesc = {
-    Text = "Setiap kartu perintah pada pembangun pertama kali per putaran, dapatkan [Arg1] energi kunci perak."
+    Text = "Semua Awakener memperoleh [Arg1] Keyflare saat play \"Kartu perintah\" pertama kali setiap ronde."
   },
   RelicConfig_98393_Desc = {
-    Text = "Setiap kartu perintah pada pembangun pertama kali per putaran, dapatkan [Arg1] energi kunci perak."
+    Text = "Semua Awakener memperoleh [Arg1] Keyflare saat play \"Kartu perintah\" pertama kali setiap ronde."
   },
   RelicConfig_98393_Name = {
     Text = "<WhiteQuality:Licik dan Cepat>"
@@ -7041,10 +7094,10 @@ Obat dengan komposisi yang tidak jelas.
     Text = "Bukan hanya pedagang yang pandai bicara, tetapi juga orang-orang yang taat beragama."
   },
   RelicConfig_98394_BattleDesc = {
-    Text = "Mengembalikan energi kunci perak [Arg1]% yang habis setelah setiap pertama kali \"Geng\" dalam satu ronde."
+    Text = "\"Posse\" pertama setiap ronde mengembalikan [Arg1]% Keyflare yang dikonsumsi."
   },
   RelicConfig_98394_Desc = {
-    Text = "Mengembalikan energi kunci perak [Arg1]% yang habis setelah setiap pertama kali \"Geng\" dalam satu ronde."
+    Text = "\"Posse\" pertama setiap ronde mengembalikan [Arg1]% Keyflare yang dikonsumsi."
   },
   RelicConfig_98394_Name = {
     Text = "<WhiteQuality:Kaki Kelinci Keberuntungan>"
@@ -7177,10 +7230,10 @@ Waktu berlalu, ketika Nona Dexter menemukannya kembali, meski gir-nya sudah kend
     Text = "Menyimpan keindahan sesaat untuk selamanya."
   },
   RelicConfig_98405_BattleDesc = {
-    Text = "Setiap kartu perintah pada pembangun pertama kali per putaran, dapatkan [Arg1] energi kunci perak."
+    Text = "Semua Awakener memperoleh [Arg1] Keyflare saat play \"Kartu perintah\" pertama kali setiap ronde."
   },
   RelicConfig_98405_Desc = {
-    Text = "Setiap kartu perintah pada pembangun pertama kali per putaran, dapatkan [Arg1] energi kunci perak."
+    Text = "Semua Awakener memperoleh [Arg1] Keyflare saat play \"Kartu perintah\" pertama kali setiap ronde."
   },
   RelicConfig_98405_Name = {
     Text = "<OrangeQuality:Berbicara Lancar+>"
@@ -7201,10 +7254,10 @@ Waktu berlalu, ketika Nona Dexter menemukannya kembali, meski gir-nya sudah kend
     Text = "Tukang kayu membuat boneka kayu yang sangat hidup untuk istrinya. Boneka itu akan menggantikan anak mereka, yang sedang tertidur di dalam perutnya."
   },
   RelicConfig_98407_BattleDesc = {
-    Text = "Mengembalikan energi kunci perak [Arg1]% yang habis setelah setiap pertama kali \"Geng\" dalam satu ronde."
+    Text = "\"Posse\" pertama setiap ronde mengembalikan [Arg1]% Keyflare yang dikonsumsi."
   },
   RelicConfig_98407_Desc = {
-    Text = "Mengembalikan energi kunci perak [Arg1]% yang habis setelah setiap pertama kali \"Geng\" dalam satu ronde."
+    Text = "\"Posse\" pertama setiap ronde mengembalikan [Arg1]% Keyflare yang dikonsumsi."
   },
   RelicConfig_98407_Name = {
     Text = "<OrangeQuality:Kaki Kelinci Beruntung+>"

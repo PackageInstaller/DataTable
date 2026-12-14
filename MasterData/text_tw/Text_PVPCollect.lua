@@ -32,8 +32,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "臨時文本"
   },
-  PVPCollect_149734_UnknownName = {
+  PVPCollect_152050_UnknownName = {
     Text = "永續新篇"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "來自暗夜的邪惡"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "臨時文本"
   },
   PVPCollect_18229_UnknownName = {
     Text = "不朽的葬儀"

@@ -15,8 +15,7 @@ function M.pack_data(version, id, type, pkg_name, data)
   table.insert(data_tb, compat_string.pack(">i2", type))
   table.insert(data_tb, compat_string.pack("c64", pkg_name))
   table.insert(data_tb, compat_string.pack(">s2", data))
-  do return table.concat end
-  return table.concat, data_tb, compat_string.pack(">s2", data)
+  return table.concat(data_tb)
 end
 
 function M._pack_cn(len, str)
@@ -28,8 +27,7 @@ function M._pack_cn(len, str)
   for _ = #str + 1, len do
     table.insert(tb, "\000")
   end
-  do return table.concat end
-  return table.concat, tb, 1, nil, table.insert, tb, "\000"
+  return table.concat(tb)
 end
 
 function M.unpack_data(receive_data)

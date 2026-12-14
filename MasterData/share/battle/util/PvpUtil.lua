@@ -69,8 +69,7 @@ function M.CalcScoreProtect(DT, selfPlayer, otherPlayer)
   local PVPLowScoreProtectParas = DT.GetOriginalConstant("PVPLowScoreProtectParas")
   local score = selfPlayer.score or 0
   local protectCoef = math.max(score - PVPLowScoreProtectParas[1], 0) / (PVPLowScoreProtectParas[2] - PVPLowScoreProtectParas[1])
-  do return math.min, protectCoef end
-  return math.min, protectCoef, 1
+  return math.min(protectCoef, 1)
 end
 
 function M.GetScoreLimit(DT)

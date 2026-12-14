@@ -82,17 +82,17 @@ local Text_Event = readonly({
   },
   Event_118414_ChoiceDesc3 = {Text = "[Un punto]"},
   Event_118414_Desc = {
-    Text = "Los dados ruedan, emitiendo un sonido burbujeante.\n¿Cuando se detendrá?\nNo lo sabes, pero debes dar una respuesta."
+    Text = "Los dados ruedan, emitiendo un sonido burbujeante.\n¿Cuándo se detendrán?\nNo lo sabes, pero debes dar una respuesta."
   },
   Event_118414_Name = {
-    Text = "Apuesta del destino"
+    Text = "Juego del destino"
   },
   Event_118415_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118415_Desc = {
-    Text = "Tu respuesta hace que el \"Cielo\" sea aún más suave.\nÉl coloca suavemente un beso en tu frente.\nLuego, una ola de flores florece en tu frente."
+    Text = "Tu respuesta suaviza el \"Cielo\".\nBesa suavemente tu frente.\nY allí, una flor con forma de ola florece."
   },
   Event_118415_Name = {
-    Text = "Abrazo del mar"
+    Text = "El abrazo del océano"
   },
   Event_118416_ChoiceDesc1 = {
     Text = "[Perderse en la fantasía] Elige 1 Tarjeta de comando entre 3 para obtener Inscripción: \"(EnchantConfig.Arg1)\", infectar \"(Skill.Arg2)\""
@@ -104,10 +104,10 @@ local Text_Event = readonly({
     Text = "[Salir por la fuerza] Obtiene elección de 3 para 1 oración"
   },
   Event_118416_Desc = {
-    Text = "Quizás es la larga batalla que te ha hecho sentir desorientado, o quizás simplemente es que tu cerebro ha traicionado a tu cuerpo.\n Una sensación de ingravidez aparece en tu mente.\n En un instante, tu mente se transforma repentinamente en un caleidoscopio, brillantemente colorido, parpadeando con todos los matices de luz.\n Incontables ideas, reflexiones y fantasías inundan tu cerebro, ocupando cada rincón de las grietas de tu mente.\n Si esto continúa, tu cerebro pronto estallará debido a estos pensamientos caóticos."
+    Text = "Quizás la larga batalla te ha dejado desorientado, o quizás tu mente ha traicionado a tu cuerpo.\nUna sensación de ingravidez llena tus pensamientos.\nEn un instante, tu mente se convierte en un caleidoscopio—deslumbrante, brillante, destellando con todos los colores.\nIncontables ideas, reflexiones y fantasías inundan tu mente, llenando cada rincón.\nSi esto continúa, tu cerebro pronto estallará por el caos."
   },
   Event_118416_Name = {
-    Text = "Caleidoscopio de pensamiento"
+    Text = "Caleidoscopio de Pensamiento"
   },
   Event_118417_ChoiceDesc1 = {
     Text = "[Unirse al juego] Infectar con [(Skill.Arg1)], entrar en el juego"
@@ -119,14 +119,14 @@ local Text_Event = readonly({
     Text = "En un estado de aturdimiento, tu conciencia vagó a través de capas de niebla, dispersándose en el espacio desconocido.\nDos dados fueron lanzados frente a ti, pero la existencia desconocida que te trajo aquí a la fuerza permanecía invisible.\nSolo podías escuchar las voces caóticas desde todas las direcciones.\n\"¿Quieres volver? Entonces juguemos una ronda.\"\n\"Con tu vida como apuesta, que comience el juego del destino.\""
   },
   Event_118417_Name = {
-    Text = "Apuesta del destino"
+    Text = "Juego del destino"
   },
   Event_118418_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118418_Desc = {
-    Text = "Las experiencias trascendentes son siempre breves. Llegan en silencio y desaparecen de repente.  \nPero al menos tu cabeza sigue aquí, no ha explotado realmente."
+    Text = "Las experiencias trascendentes son fugaces. Llegan sin aviso y desaparecen igual de repentinamente.\nPero al menos tu cabeza permanece intacta—no explotó de verdad."
   },
   Event_118418_Name = {
-    Text = "Caleidoscopio de pensamiento"
+    Text = "Caleidoscopio de Pensamiento"
   },
   Event_118419_ChoiceDesc1 = {
     Text = "[Salir]obtiene reliquia de plata\"(RelicConfig.Arg1)\""
@@ -135,7 +135,7 @@ local Text_Event = readonly({
     Text = "No perdiste, pero tampoco ganaste; el resultado no es ni bueno ni malo.  \n\"Es un empate...\"  \nLa existencia desconocida suspiró, pero no había rastro de arrepentimiento en su voz.  \n\"Qué agradable pasatiempo.\""
   },
   Event_118419_Name = {
-    Text = "Apuesta del destino"
+    Text = "Juego del destino"
   },
   Event_118420_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118420_Desc = {
@@ -184,7 +184,7 @@ local Text_Event = readonly({
     Text = "\"Algunos dicen que el deseo interminable es la fuerza motriz del progreso.\nPero cuando ese deseo se vuelve tan poderoso que ya no puede ser ignorado ni cortado... siento que se transforma desde dentro en una jaula.\"\nUna voz débil emergió de la oscuridad. No podías ver el rostro del hablante, solo un par de manos atadas.\n\"Estos deseos se alimentan de mi miedo, mi debilidad, mi esperanza, mi dolor... y al hacerlo, solo se hacen más fuertes.\"\nLa voz emitió una última y desesperada súplica.\n\"¡Estoy dispuesto a sacrificarlo todo! Alma bondadosa, por favor... sálvame. O concédeme la liberación.\""
   },
   Event_118423_Name = {
-    Text = "Deseos vinculantes"
+    Text = "Deseo de ataduras"
   },
   Event_118424_ChoiceDesc1 = {
     Text = "[Percibir el cerebro] Elija 1 carta de comando de entre 3 para obtener Oración: [(EnchantConfig.Arg1)]"
@@ -200,14 +200,14 @@ local Text_Event = readonly({
     Text = "Nadas con todas tus fuerzas y finalmente saltas fuera de la superficie del agua. \n El aire impregnado de sal marina entra en tus pulmones, recordándote que no has escapado realmente del peligro. \n Pero sabes que el verdadero cielo está justo sobre tu cabeza. \n Como la verdad, nunca será oscurecida por suaves mentiras."
   },
   Event_118425_Name = {
-    Text = "Abrazo del mar"
+    Text = "El abrazo del océano"
   },
   Event_118426_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118426_Desc = {
-    Text = "En el momento en que tocas la cuerda del Deseo, un dolor agudo surge desde lo más profundo de tu Alma.\nTu miedo, debilidad, esperanza y dolor surgen desde dentro de ti, transformándose en una cuerda ensangrentada que ata tus manos.\nEn ese momento, oyes los maliciosos vítores de esa voz.\n\"Persona de buen corazón, serás recompensado... por supuesto, también hay una maldición.\""
+    Text = "En el momento en que tocas la cuerda del Deseo, un dolor agudo surge desde lo más profundo de tu alma.\nTu miedo, debilidad, esperanza y agonía brotan, retorciéndose en un cordón ensangrentado que ata tus manos.\nEn ese instante, escuchas una voz que celebra con malicia.\n\"Alma bondadosa, serás recompensada... y maldecida.\""
   },
   Event_118426_Name = {
-    Text = "Deseos vinculantes"
+    Text = "Deseo de ataduras"
   },
   Event_118427_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118427_Desc = {
@@ -230,10 +230,10 @@ local Text_Event = readonly({
   },
   Event_118429_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118429_Desc = {
-    Text = "Instintivamente cubriste tus oídos.\nIncreíblemente, los sonidos desde lo profundo de tu alma desaparecieron.\nPor supuesto, solo fue temporal."
+    Text = "Instintivamente te tapas los oídos.\nMilagrosamente, el sonido desde lo más profundo de tu alma se silencia.\nPero es solo temporal."
   },
   Event_118429_Name = {
-    Text = "Melodía profanadora"
+    Text = "Profanación de la música del piano"
   },
   Event_118430_ChoiceDesc1 = {
     Text = "[Reviviendo el pasado] gana 3 elige 1 gravura avanzada"
@@ -245,7 +245,7 @@ local Text_Event = readonly({
     Text = "[Salir]obtiene 50 sigilos negros"
   },
   Event_118430_Desc = {
-    Text = "Nada en el mundo puede permanecer estático.\n Incluso el paraíso esculpido por la Diosa Madre no es una excepción.\n En un momento fugaz, vislumbras algo a través de las grietas del tiempo y del espacio.\n El pasado, el presente y el futuro se entrelazan en esa grieta agrietada, cambiando constantemente.\n Esperando tu curiosa mirada"
+    Text = "Nada en este mundo permanece inmutable—\nni siquiera el paraíso moldeado por la Madre divina.\nPor un instante fugaz, vislumbras algo a través de una grieta en el tiempo.\nPasado, presente y futuro se entrelazan dentro de esa fisura, cambiando sin cesar,\nesperando tu mirada curiosa."
   },
   Event_118430_Name = {
     Text = "Fisura espacio-temporal"
@@ -275,7 +275,7 @@ local Text_Event = readonly({
     Text = "Todo en este barco está atrapado en el bucle temporal.\nIncluso esas asquerosas y peludas criaturas que luchan por sobrevivir aquí no pueden escapar de su destino.\nCiclo tras ciclo, devoran todo lo que ven, pero su hambre nunca se sacia.\n\"Tanta... hambre...\"\nHordas de ratas emiten chillidos enfermizos y penetrantes.\nLos ciclos interminables las han dejado hambrientas y enloquecidas—necesitan comer algo.\nAhora. Inmediatamente."
   },
   Event_118432_Name = {
-    Text = "Grupo de ratas hambrientas"
+    Text = "Enjambre de ratas hambrientas"
   },
   Event_118433_ChoiceDesc1 = {
     Text = "[Evitar su Mirada] Obtiene Creación de oro \"(RelicConfig.Arg1)\", pero infecta \"(Skill.Arg2)\""
@@ -287,10 +287,10 @@ local Text_Event = readonly({
     Text = "[Salir]obtiene 50 sigilos negros"
   },
   Event_118433_Desc = {
-    Text = "Así como las estrellas en el cielo, ciertamente hay muchos ojos en el fondo del mar.\nEsos ojos pertenecen a los peces que viven en el fondo del océano, a las especies branquiales profanadas, y al océano mismo.\nShh, no los molestes.\nNo, no perturbe la locura del fondo del mar."
+    Text = "Al igual que las estrellas en el cielo, ciertamente hay muchos ojos en el océano profundo.\nEsos ojos pertenecen a peces que viven en el fondo del océano, a las especies de branquias profanadas, y al propio océano.\nShh, no los molestes.\nNo molestes la locura del océano profundo."
   },
   Event_118433_Name = {
-    Text = "Ojo de la profundidad del mar"
+    Text = "Ojo del mar profundo"
   },
   Event_118434_ChoiceDesc1 = {
     Text = "[Ignorar los Susurros]"
@@ -305,7 +305,7 @@ local Text_Event = readonly({
     Text = "\"¿Deseas el favor de Dios? ¿Quieres conocer tu propia importancia?\"\nUn suspiro sonó en tu oído, como el susurro de una persona mentalmente perturbada, o el murmullo íntimo de algo sin forma.\nBajo la razón y la vigilancia, rechazas esa voz, pero ella sigue hablando consigo misma.\n\"Por favor, escucha con paciencia. Lo que conocerás es la verdad sobre el destino del mundo...\""
   },
   Event_118434_Name = {
-    Text = "Predicación de lo intangible"
+    Text = "La predicación del Inmaterial"
   },
   Event_118435_ChoiceDesc1 = {
     Text = "[Percibir el cerebro] Elija 1 carta de comando de entre 3 para obtener Oración: [(EnchantConfig.Arg1)]"
@@ -326,14 +326,14 @@ local Text_Event = readonly({
     Text = "\"Buena respuesta, pero desafortunadamente, no es la respuesta correcta.\"\n\"¿Cuál es la respuesta correcta?\"\nLa existencia desconocida no respondió a tu pregunta, solo soltó una risa desdeñosa.\n\"¿Quién te dijo que el destino tiene una respuesta correcta?\""
   },
   Event_118436_Name = {
-    Text = "Apuesta del destino"
+    Text = "Juego del destino"
   },
   Event_118437_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118437_Desc = {
     Text = "\"¿Crees que no he intentado cortarlos? No—¡resistir el deseo solo lo hace más fuerte!\"\nMientras las cuerdas del deseo se tensan, cortando la carne, la voz libera un aullido desesperado.\n\"Nunca podré liberarme de ellos... ¡nunca!\""
   },
   Event_118437_Name = {
-    Text = "Deseos vinculantes"
+    Text = "Deseo de ataduras"
   },
   Event_118438_ChoiceDesc1 = {
     Text = "[Escuchar canto] obtiene 25 la marca negra, infección\"(Skill.Arg2)\", continúa eligiendo"
@@ -342,7 +342,7 @@ local Text_Event = readonly({
     Text = "[Dejarlo estar]Salir"
   },
   Event_118438_Desc = {
-    Text = "El cuervo negro está llorando.\nEl cuervo negro está gritando.\nEl cuervo negro está aullando.\nSin embargo, para las personas, solo suena como canto.\n\"Ah, qué canción tan despreocupada. Ojalá fuera un cuervo, lejos de los problemas del mundo.\""
+    Text = "El cuervo negro está llorando.\nEl cuervo negro está gritando.\nEl cuervo negro está aullando.\nSin embargo, para la gente, solo suena como si cantara.\n\"Ah, qué canción tan despreocupada. Ojalá fuera un cuervo, lejos de las preocupaciones del mundo.\""
   },
   Event_118438_Name = {
     Text = "Lamento no percibido"
@@ -356,7 +356,7 @@ local Text_Event = readonly({
   },
   Event_118440_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118440_Desc = {
-    Text = "En la sombra del pasado, una niña con abrigo esponjoso te saluda. \nNo puedes oír lo que dice, pero ves la sonrisa de la niña."
+    Text = "En la sombra del pasado, una chica con un abrigo esponjoso te saluda con la mano.\nNo puedes oír sus palabras, pero ves su sonrisa."
   },
   Event_118440_Name = {
     Text = "Fisura espacio-temporal"
@@ -377,10 +377,10 @@ local Text_Event = readonly({
   },
   Event_118443_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118443_Desc = {
-    Text = "A pesar de tener la ventaja numérica, esas ratas sucias son más valientes que sus propios cuerpos.\nSe sienten intimidadas por tu fuerte actitud y se dispersan en pánico."
+    Text = "A pesar de su número, las sucias ratas poseen más coraje que fuerza.\nIntimidadas por tu postura resuelta, se dispersan presas del pánico."
   },
   Event_118443_Name = {
-    Text = "Grupo de ratas hambrientas"
+    Text = "Enjambre de ratas hambrientas"
   },
   Event_118444_ChoiceDesc1 = {
     Text = "[Extender la mano] Despertar aleatoriamente 1 Despertado, infectar\"(Skill.Arg1)\""
@@ -416,7 +416,7 @@ local Text_Event = readonly({
     Text = "Tras un momento de silencio, algo fue arrojado a tus brazos.\n\"Tómalo y vete.\"\n\"El Destino siempre es generoso con los afortunados.\""
   },
   Event_118446_Name = {
-    Text = "Apuesta del destino"
+    Text = "Juego del destino"
   },
   Event_118447_ChoiceDesc1 = {
     Text = "[Seguir la guía] Elige 1 de 3 Tarjetas de comando para obtener Inscripción: \"(EnchantConfig.Arg1)\", infectar \"(Skill.Arg2)\""
@@ -428,10 +428,10 @@ local Text_Event = readonly({
     Text = "[Salir]obtiene 25 sigilos negros"
   },
   Event_118447_Desc = {
-    Text = "El festival ha comenzado.\nBajo las llamas del Espíritu y las bendiciones de la sangre, innumerables Almas creyentes se han convertido en faros—\nLos espíritus etéreos se dispersan a tu alrededor como hadas guía, brillando y esperando tu elección."
+    Text = "El festival ha comenzado.\nEntre llamas espirituales y bendiciones empapadas de sangre, incontables creyentes se han convertido en antorchas vivientes—\nAlmas etéreas se dispersan a tu alrededor como espíritus guía, brillando, esperando tu elección."
   },
   Event_118447_Name = {
-    Text = "Faro del alma"
+    Text = "Faro del Alma"
   },
   Event_118448_ChoiceDesc1 = {
     Text = "[Salir]infecta\"(Skill.Arg1)\"，obtiene 50 sigilos negros"
@@ -440,14 +440,14 @@ local Text_Event = readonly({
     Text = "\"¡Humanos ignorantes!\"\nEsa voz emitió una queja frustrada, pero sin llegar a la ira.\nPorque sabe que los ignorantes siempre tendrán momentos de iluminación.\nSolo necesita esperar a que llegue ese día.\nY antes de que ese día llegue, te marcará con el sello de Dios, confirmando la pertenencia de tu Alma."
   },
   Event_118448_Name = {
-    Text = "Predicación de lo intangible"
+    Text = "La predicación del Inmaterial"
   },
   Event_118449_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118449_Desc = {
     Text = "[@2 de @3......]\nUna avalancha de conocimiento, acompañada de esa melodía blasfema, irrumpe en tu cerebro.\nPero tu forma mortal te limita, haciendo que la sabiduría cósmica esté fuera de tu alcance.\nQué pesar tan doloroso."
   },
   Event_118449_Name = {
-    Text = "Melodía profanadora"
+    Text = "Profanación de la música del piano"
   },
   Event_118450_ChoiceDesc1 = {
     Text = "[Salir]infecta\"(Skill.Arg1)\"，obtiene 50 sigilos negros"
@@ -456,7 +456,7 @@ local Text_Event = readonly({
     Text = "\"En realidad, yo también tengo una verdad sobre el mundo que quiero contarte...\"\n\"El mundo fue creado por un dios de pasta voladora compuesto por dos sabios ojos de albóndiga y pasta que simboliza la capacidad infinita...\"\nCon seriedad inventas una historia graciosa que escuchaste, esperando la reacción del otro.\nPero tras un largo rato, el otro lado permanece en silencio.\n\"Ay, parece que los creyentes fervientes no entienden el humor.\"\nSuspirando, solo puedes marcharte."
   },
   Event_118450_Name = {
-    Text = "Predicación de lo intangible"
+    Text = "La predicación del Inmaterial"
   },
   Event_118451_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118451_Desc = {
@@ -467,10 +467,10 @@ local Text_Event = readonly({
   },
   Event_118452_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118452_Desc = {
-    Text = "Tres figuras temblaron, llorando en silencio.\nSu fe fue dudada por ti, y esa fue la mayor ofensa que un fanático no podía tolerar."
+    Text = "Tres figuras temblaban, llorando en silencio.\nSu fe fue cuestionada por ti, y esa era la mayor ofensa que un fanático no podía tolerar."
   },
   Event_118452_Name = {
-    Text = "El mejor sacrificio"
+    Text = "La mejor ofrenda"
   },
   Event_118453_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118453_Desc = {
@@ -491,14 +491,14 @@ local Text_Event = readonly({
     Text = "La existencia desconocida no te obstruyó.\n\"Un día, volverás de nuevo.\"\n\"Nadie puede rechazar el destino.\""
   },
   Event_118455_Name = {
-    Text = "Apuesta del destino"
+    Text = "Juego del destino"
   },
   Event_118456_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118456_Desc = {
-    Text = "Con un movimiento rápido y decisivo, esas manos cayeron débilmente.\nPero no perdiste el último suspiro de la otra persona.\nFinalmente se liberó de sus deseos infinitos."
+    Text = "Con un movimiento rápido y decisivo, las manos quedan inertes.\nPero no pasas por alto el último suspiro del otro.\nAl fin, está libre de sus deseos interminables."
   },
   Event_118456_Name = {
-    Text = "Deseos vinculantes"
+    Text = "Deseo de ataduras"
   },
   Event_118457_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118457_Desc = {
@@ -516,7 +516,7 @@ Nadie puede empatizar completamente con otra vida.]]
     Text = "[Dejarlo estar]Salir"
   },
   Event_118458_Desc = {
-    Text = "El cuervo negro está llorando.\nEl cuervo negro está gritando.\nEl cuervo negro está aullando.\nSin embargo, para las personas, solo suena como canto.\n\"Ah, qué canción tan despreocupada. Ojalá fuera un cuervo, lejos de los problemas del mundo.\""
+    Text = "El cuervo negro está llorando.\nEl cuervo negro está gritando.\nEl cuervo negro está aullando.\nSin embargo, para la gente, solo suena como si cantara.\n\"Ah, qué canción tan despreocupada. Ojalá fuera un cuervo, lejos de las preocupaciones del mundo.\""
   },
   Event_118458_Name = {
     Text = "Lamento no percibido"
@@ -528,24 +528,24 @@ Nadie puede empatizar completamente con otra vida.]]
     Text = "[Taparse los oídos] obtiene el sello de elegir 3"
   },
   Event_118459_Desc = {
-    Text = "En la locura informe, parece que ves un piano.\nUn par de manos que desdibujan la forma danzaban sobre las teclas informe, tocando melodías profanas.\nLa extraña música resonaba desde las profundidades de tu Alma, viajando a través de las líneas de los vasos sanguíneos, llegando a tu tembloroso cerebro."
+    Text = "En el frenesí informe, vislumbras un piano.\nUn par de manos indistintas danza sobre teclas intangibles, tocando una melodía profana.\nLa música bizarra resuena desde las profundidades de tu alma, viajando por tus venas, alcanzando tu mente temblorosa."
   },
   Event_118459_Name = {
-    Text = "Melodía profanadora"
+    Text = "Profanación de la música del piano"
   },
   Event_118460_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118460_Desc = {
-    Text = "Esas inspiraciones, pensamientos y fantasías se entrelazan, fusionándose en los colores más espléndidos del mundo.\nVes el espacio plegándose dentro de tu propio cuerpo, el tiempo girando a tu voluntad.\nEn este momento, percibes el tiempo y el espacio, omnipotente y omnisciente.\nPor supuesto, también has pagado un precio."
+    Text = "Esas inspiraciones, pensamientos y fantasías se entrelazan, mezclándose en los colores más brillantes imaginables.\nVes el espacio plegándose dentro de tu cuerpo, el tiempo arremolinándose a tu voluntad.\nEn este momento, eres omnipotente, omnisciente—uno con el tiempo y el espacio.\nPero tal poder siempre tiene un precio."
   },
   Event_118460_Name = {
-    Text = "Caleidoscopio de pensamiento"
+    Text = "Caleidoscopio de Pensamiento"
   },
   Event_118461_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118461_Desc = {
-    Text = "El caótico Alma guía tu camino con gritos agudos.\n¿Es ese un camino seguro? No lo sabes.\nTu única opción es seguir avanzando."
+    Text = "El alma caótica guía tu camino con alaridos estridentes.\n¿Es seguro? No puedes saberlo.\nTu única opción es avanzar."
   },
   Event_118461_Name = {
-    Text = "Faro del alma"
+    Text = "Faro del Alma"
   },
   Event_118462_ChoiceDesc1 = {
     Text = "[Escuchar canto] obtiene 40 la marca negra, infecta\"(Skill.Arg2)\",continúa eligiendo"
@@ -554,17 +554,17 @@ Nadie puede empatizar completamente con otra vida.]]
     Text = "[No preocuparse]obtener 25 el sigilo negro y salir"
   },
   Event_118462_Desc = {
-    Text = "El cuervo negro está llorando.\nEl cuervo negro está gritando.\nEl cuervo negro está aullando.\nSin embargo, para las personas, solo suena como canto.\n\"Ah, qué canción tan despreocupada. Ojalá fuera un cuervo, lejos de los problemas del mundo.\""
+    Text = "El cuervo negro está llorando.\nEl cuervo negro está gritando.\nEl cuervo negro está aullando.\nSin embargo, para la gente, solo suena como si cantara.\n\"Ah, qué canción tan despreocupada. Ojalá fuera un cuervo, lejos de las preocupaciones del mundo.\""
   },
   Event_118462_Name = {
     Text = "Lamento no percibido"
   },
   Event_118463_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118463_Desc = {
-    Text = "El caótico Alma emite un lamento doloroso.\nDesaparece gradualmente, pero ese suspiro doloroso, si tuviera sustancia, cae sobre tu corazón.\nThump thump, tu latido resuena en sincronía con la melodía del ritual."
+    Text = "El alma caótica libera un suspiro lastimero.\nSe desvanece lentamente, pero ese sonido afligido, casi tangible, se posa sobre tu corazón.\nTum, tum—tu latido se sincroniza con la melodía del ritual."
   },
   Event_118463_Name = {
-    Text = "Faro del alma"
+    Text = "Faro del Alma"
   },
   Event_118464_ChoiceDesc1 = {
     Text = "[Salir]obtiene reliquia de plata\"(RelicConfig.Arg1)\""
@@ -573,14 +573,14 @@ Nadie puede empatizar completamente con otra vida.]]
     Text = "\"¡Ah, ah, qué cordero tan devoto!\"\nEsa voz suspira, llena de alabanza jubilosa.\n\"Cuando mi señor despierte, corderos como tú seguramente encontrarán un lugar donde residir en ese Exaltado y grandioso Reino Divino...\""
   },
   Event_118464_Name = {
-    Text = "Predicación de lo intangible"
+    Text = "La predicación del Inmaterial"
   },
   Event_118465_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118465_Desc = {
     Text = "\"El Cielo\" abraza tu rebeldía.\nUn día, el niño perdido regresará al abrazo de la madre.\nPorque no tienes adónde huir."
   },
   Event_118465_Name = {
-    Text = "Abrazo del mar"
+    Text = "El abrazo del océano"
   },
   Event_118466_ChoiceDesc1 = {
     Text = "[Aceptar el abrazo] Obtén la Creación de plata \"(RelicConfig.Arg1)\", pero desarrolla \"(Skill.Arg2)\""
@@ -592,10 +592,10 @@ Nadie puede empatizar completamente con otra vida.]]
     Text = "[Nadar a la superficie] Obtén 25 Marcas negras"
   },
   Event_118466_Desc = {
-    Text = "El mundo se desborda de tus ojos.\n En este momento, el mar profundo que te rodea es el \"cielo\".\n En el dolor de casi ahogarte, este \"cielo\" azul profundo se acerca suavemente, con la intención de abrazarte.\n No juzgará, solo dará"
+    Text = "El mundo se derrama a través de tus ojos.\nEn este instante, el mar profundo que te rodea se convierte en el \"Cielo\".\nEn la agonía de casi ahogarte, este \"Cielo\" azul profundo se acerca, decidido a abrazarte.\nNo juzga—solo da."
   },
   Event_118466_Name = {
-    Text = "Abrazo del mar"
+    Text = "El abrazo del océano"
   },
   Event_118467_ChoiceDesc1 = {
     Text = "[Reprenderlos] Recibe Criatura maldita \"(RelicConfig.Arg1)\", pero infecta \"(Skill.Arg2)\""
@@ -607,10 +607,10 @@ Nadie puede empatizar completamente con otra vida.]]
     Text = "[Ignorar] Obtiene 50 Marcas negras"
   },
   Event_118467_Desc = {
-    Text = "Tres almas de forma vagamente definida bloquearon tu camino.\nUna figura se inclinó solemnemente ante ti, suplicando que le concedieras sangre. Tu sangre fluyente es el mejor sacrificio para los dioses.\nUna figura levantó fríamente un cuchillo hacia ti, con la intención de desgarrar tu carne. Esa carne humana no mutada seguramente ganaría el favor de los dioses.\nLa última observó en silencio, esperando que te quitaras la vida para demostrar la fe más devota."
+    Text = "Tres almas de forma vaga bloquearon tu camino.\nUna figura se inclinó solemnemente ante ti, suplicándote que concedieras sangre. Tu sangre fluyente es la mejor ofrenda a los dioses.\nUna figura levantó fríamente un cuchillo hacia ti, con la intención de tallar tu carne. Esa carne humana sin mutar seguramente ganaría el favor de los dioses.\nLa última te observó en silencio, esperando que tomaras tu propia vida para demostrar la fe más devota."
   },
   Event_118467_Name = {
-    Text = "El mejor sacrificio"
+    Text = "La mejor ofrenda"
   },
   Event_118468_ChoiceDesc1 = {
     Text = "[Escuchar canto] obtiene 30 la marca negra, infecta\"(Skill.Arg2)», continúa eligiendo"
@@ -619,7 +619,7 @@ Nadie puede empatizar completamente con otra vida.]]
     Text = "[Dejarlo estar]Salir"
   },
   Event_118468_Desc = {
-    Text = "El cuervo negro está llorando.\nEl cuervo negro está gritando.\nEl cuervo negro está aullando.\nSin embargo, para las personas, solo suena como canto.\n\"Ah, qué canción tan despreocupada. Ojalá fuera un cuervo, lejos de los problemas del mundo.\""
+    Text = "El cuervo negro está llorando.\nEl cuervo negro está gritando.\nEl cuervo negro está aullando.\nSin embargo, para la gente, solo suena como si cantara.\n\"Ah, qué canción tan despreocupada. Ojalá fuera un cuervo, lejos de las preocupaciones del mundo.\""
   },
   Event_118468_Name = {
     Text = "Lamento no percibido"
@@ -637,21 +637,21 @@ Nadie puede empatizar completamente con otra vida.]]
     Text = "\"¡No! ¡Nos negamos! Ansiamos algo más... delicioso.\"\n\"¡Entonces será... tu sangre y tu carne!\"\nUn enjambre de ratas chilla, abalanzándose hacia ti.\nParece que un corazón bondadoso en exceso a veces puede traer más problemas que alivio."
   },
   Event_118469_Name = {
-    Text = "Grupo de ratas hambrientas"
+    Text = "Enjambre de ratas hambrientas"
   },
   Event_118470_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118470_Desc = {
-    Text = "Tu respeto gana el favor de esos ojos.\nAntes de que desaparezcan, te otorgan un regalo a través del mar agitado.\nEsa es la evidencia de que el Profundo Mar te está domesticando."
+    Text = "Tu respeto gana el favor de esos ojos invisibles.\nAntes de desaparecer, envían un regalo a través del mar agitado:\nuna marca de la reclamación del océano profundo sobre ti."
   },
   Event_118470_Name = {
-    Text = "Ojo de la profundidad del mar"
+    Text = "Ojo del mar profundo"
   },
   Event_118471_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118471_Desc = {
-    Text = "Bajo tu mirada desenfadada, el mar profundo se despierta lentamente.\nLas aguas del mar surgen caóticamente a tu alrededor, trayendo murmullos indescriptibles.\nSiente la ira del mar profundo, esto es tanto una bendición como una maldición."
+    Text = "Bajo tu mirada inquebrantable, el océano profundo se agita lentamente.\nOlas caóticas se revuelven a tu alrededor, portando murmullos indescriptibles.\nSiente la ira del abismo—una bendición y una maldición entrelazadas."
   },
   Event_118471_Name = {
-    Text = "Ojo de la profundidad del mar"
+    Text = "Ojo del mar profundo"
   },
   Event_118472_ChoiceDesc1 = {
     Text = "[Escuchar el canto] obtiene 20 marcas negras, infecta\"(Skill.Arg2)\""
@@ -660,21 +660,21 @@ Nadie puede empatizar completamente con otra vida.]]
     Text = "[Dejarlo estar]Salir"
   },
   Event_118472_Desc = {
-    Text = "El cuervo negro está llorando.\nEl cuervo negro está gritando.\nEl cuervo negro está aullando.\nSin embargo, para las personas, solo suena como canto.\n\"Ah, qué canción tan despreocupada. Ojalá fuera un cuervo, lejos de los problemas del mundo.\""
+    Text = "El cuervo negro está llorando.\nEl cuervo negro está gritando.\nEl cuervo negro está aullando.\nSin embargo, para la gente, solo suena como si cantara.\n\"Ah, qué canción tan despreocupada. Ojalá fuera un cuervo, lejos de las preocupaciones del mundo.\""
   },
   Event_118472_Name = {
     Text = "Lamento no percibido"
   },
   Event_118473_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118473_Desc = {
-    Text = "Sangre, carne, vida.\nEl sacrificio está listo, ahora solo tienes que esperar pacíficamente el festín divino."
+    Text = "Sangre, carne, vida.\nEl sacrificio está listo, ahora solo debes esperar en silencio el festín divino."
   },
   Event_118473_Name = {
-    Text = "El mejor sacrificio"
+    Text = "La mejor ofrenda"
   },
   Event_118474_ChoiceDesc1 = {Text = "[Salir]"},
   Event_118474_Desc = {
-    Text = "La mariposa entendió tu rechazo.\nSus alas, cubiertas de sustancia viscosa negra, vibraron nuevamente, revoloteando inestablemente en la oscuridad.\nPronto, la oscuridad devoró a la mariposa una vez más. Esta vez, ya no tenía fuerzas para luchar."
+    Text = "La mariposa comprende tu rechazo.\nSus alas, cubiertas de brea, tiemblan una vez más mientras revolotea inestablemente en la oscuridad.\nPronto, las sombras la engullen de nuevo. Esta vez, le faltan fuerzas para luchar."
   },
   Event_118474_Name = {
     Text = "Solicitud de la mariposa"
@@ -722,7 +722,7 @@ En tu silencio, las almas se disipan silenciosamente.
 Aquellos que no comprenden a los creyentes no merecen su tiempo.]]
   },
   Event_118480_Name = {
-    Text = "El mejor sacrificio"
+    Text = "La mejor ofrenda"
   },
   Event_123616_ChoiceDesc1 = {
     Text = "[Recibir creación estándar]"
@@ -1689,9 +1689,9 @@ Un destello de luz parpadea en tus ojos, como si quisiera decirte algo...]]
   Event_125869_ChoiceDesc1 = {Text = "[Salir]"},
   Event_125869_Desc = {
     Text = [[
-"Ahora, es tuyo."
-Los gatos rozan tu espinilla y pronto desaparecen.
-Donde desaparecieron, te aguarda un regalo.]]
+"Ahora, es tuyo".
+Los gatos se frotan contra tu espinilla y pronto desaparecen.
+Donde desaparecieron, aguarda un regalo.]]
   },
   Event_125869_Name = {
     Text = "Regalo de primer encuentro"
@@ -1699,9 +1699,9 @@ Donde desaparecieron, te aguarda un regalo.]]
   Event_125870_ChoiceDesc1 = {Text = "[Salir]"},
   Event_125870_Desc = {
     Text = [[
-"Ahora, es tuyo."
-Los gatos rozan tu espinilla y pronto desaparecen.
-Donde desaparecieron, te aguarda un regalo.]]
+"Ahora, es tuyo".
+Los gatos se frotan contra tu espinilla y pronto desaparecen.
+Donde desaparecieron, aguarda un regalo.]]
   },
   Event_125870_Name = {
     Text = "Regalo de primer encuentro"
@@ -1937,16 +1937,16 @@ Donde desaparecieron, te aguarda un regalo.]]
     Text = "Capítulo 1 de las Estrellas@"
   },
   Event_129200_ChoiceDesc1 = {
-    Text = "[Abre el sobre] Obtén Reliquia de oro '(RelicConfig.Arg1)', infecta '(Skill.Arg2)'"
+    Text = "[Abrir el sobre] obtén una reliquia de oro\"(RelicConfig.Arg1)\",infección\"(Skill.Arg2)\""
   },
   Event_129200_ChoiceDesc2 = {
     Text = "[Read] Elige 1 de 3 Tarjetas de comando para obtener la Inscripción: [(EnchantConfig.Arg1)] dos veces"
   },
   Event_129200_ChoiceDesc3 = {
-    Text = "[Put it back] Gana 50 El sigilo negro"
+    Text = "[Dejar en su lugar]obtén 50 sigilos negros"
   },
   Event_129200_Desc = {
-    Text = "En un rincón descuidado, ha quedado una carta.\nMuchas palabras en la carta se han vuelto irreconocibles, pero una palabra permanece. Perfora el papel.\nEsa palabra es \"Madre\"."
+    Text = "En una esquina olvidada, yacía una carta abandonada. \nMuchas de las palabras escritas ya no eran legibles, pero solo una palabra destacaba con intensidad. \nEsa palabra era \"madre\"."
   },
   Event_129200_Name = {
     Text = "Anhelo Desvanecido"
@@ -2012,7 +2012,7 @@ Donde desaparecieron, te aguarda un regalo.]]
     Text = "Todo en este barco está atrapado en el bucle temporal.\nIncluso esas asquerosas y peludas criaturas que luchan por sobrevivir aquí no pueden escapar de su destino.\nCiclo tras ciclo, devoran todo lo que ven, pero su hambre nunca se sacia.\n\"Tanta... hambre...\"\nHordas de ratas emiten chillidos enfermizos y penetrantes.\nLos ciclos interminables las han dejado hambrientas y enloquecidas—necesitan comer algo.\nAhora. Inmediatamente."
   },
   Event_129206_Name = {
-    Text = "Grupo de ratas hambrientas"
+    Text = "Enjambre de ratas hambrientas"
   },
   Event_129207_ChoiceDesc1 = {
     Text = "[Ocupación]Texto temporal."
@@ -2075,16 +2075,16 @@ Donde desaparecieron, te aguarda un regalo.]]
     Text = "Olvido Capítulo 5@"
   },
   Event_129213_ChoiceDesc1 = {
-    Text = "[Distinguir la voz del hombre] Robe aleatoriamente 3 cartas de comando del mazo y elija 1 para duplicar."
+    Text = "[Discernir la voz masculina]obtén aleatoriamente 3 cartas de comando y selecciona 1 para copiar"
   },
   Event_129213_ChoiceDesc2 = {
     Text = "[Distinguir la voz de la mujer] Elegir 1 de 3 Tarjetas de comando para obtener Inscripción: \"(EnchantConfig.Arg1)\" dos veces, desarrollar \"(Skill.Arg2)\" dos veces"
   },
   Event_129213_ChoiceDesc3 = {
-    Text = "[Distinguir la voz del anciano] Reciba 25 [El sigilo negro]"
+    Text = "[Identificar la voz del anciano] obtiene 25 marcas negras"
   },
   Event_129213_Desc = {
-    Text = "Estás de pie solo en un pantano oscuro.\nA través de la neblina, escuchas murmullos caóticos superpuestos como mareas—algunos de ancianos, algunos de niños balbuceantes, algunos de mujeres ansiosas, y algunos de hombres ominosamente temerosos..."
+    Text = "Estás de pie solo en un pantano oscuro.\nEn la penumbra, escuchas murmullos caóticos que vienen como una marea, algunos de ancianos de edad avanzada, otros de niños que apenas balbucean, algunos de mujeres ansiosas, y otros de hombres llenos de miedo inexplicable..."
   },
   Event_129213_Name = {
     Text = "Últimas palabras incoherentes"
@@ -2153,10 +2153,10 @@ En el torbellino de arena, parece que innumerables ojos gigantes observan la tie
     Text = "[Salir]obtiene 25 sigilos negros"
   },
   Event_129219_Desc = {
-    Text = "El festival ha comenzado.\nBajo las llamas del Espíritu y las bendiciones de la sangre, innumerables Almas creyentes se han convertido en faros—\nLos espíritus etéreos se dispersan a tu alrededor como hadas guía, brillando y esperando tu elección."
+    Text = "El festival ha comenzado.\nEntre llamas espirituales y bendiciones empapadas de sangre, incontables creyentes se han convertido en antorchas vivientes—\nAlmas etéreas se dispersan a tu alrededor como espíritus guía, brillando, esperando tu elección."
   },
   Event_129219_Name = {
-    Text = "Faro del alma"
+    Text = "Faro del Alma"
   },
   Event_129220_ChoiceDesc1 = {
     Text = "[Ignorar la campana] Elige 1 de 3 Inscripciones avanzadas para grabar dos veces"
@@ -2390,16 +2390,16 @@ En el torbellino de arena, parece que innumerables ojos gigantes observan la tie
     Text = "Red errante"
   },
   Event_129245_ChoiceDesc1 = {
-    Text = "[Choose emotion] Restaura Arg1 puntos de vida"
+    Text = "[Elegir emocional] Recupera Arg1 de vida"
   },
   Event_129245_ChoiceDesc2 = {
     Text = "[Mantener la razón] 1 Tarjeta de comando aleatoria obtiene la Inscripción: [(EnchantConfig.Arg1)] dos veces"
   },
   Event_129245_ChoiceDesc3 = {
-    Text = "[Refuse to choose] Obtén 25 El sigilo negro"
+    Text = "[Rechazar la opción]obtienes 25 sigilos negros"
   },
   Event_129245_Desc = {
-    Text = "\"Elige, elige.\"\nEn la oscuridad acelerada, innumerables susurros resonaron.\nLa voz es suavemente hipnótica, aparentemente llevando una magia infinita que induce un tipo de fantasma loco en ti.\nTu cerebro se hunde en la locura, retorciéndose lejos del cuerpo, mientras que el corazón parece haber desarrollado cierta conciencia, gritando y llamándote.\n\"Elige, elige.\"\n\"Mantén la racionalidad o la emoción; debes tomar una decisión.\""
+    Text = "\"Elige, elige.\"\nEn la oscuridad que corre, llegan innumerables susurros. \nEsta voz es suave y hipnótica, parece tener un poder infinito, provocando en ti una especie de locura fantasmagórica. \nTu cerebro cae en un frenesí, retorciéndose y deslizándose fuera de tu cuerpo, mientras que tu corazón parece haber desarrollado cierta conciencia, gritando y llamándote. \n\"Elige, elige.\"\n\"Mantener la racionalidad o la sensibilidad, debes tomar una decisión.\""
   },
   Event_129245_Name = {
     Text = "El precio de la humanidad"
@@ -2571,7 +2571,7 @@ Incontables hilos se entrelazan, atando todo tu ser]]
     Text = "[Salir]obtiene 50 sigilos negros"
   },
   Event_129261_Desc = {
-    Text = "Nada en el mundo puede permanecer estático.\n Incluso el paraíso esculpido por la Diosa Madre no es una excepción.\n En un momento fugaz, vislumbras algo a través de las grietas del tiempo y del espacio.\n El pasado, el presente y el futuro se entrelazan en esa grieta agrietada, cambiando constantemente.\n Esperando tu curiosa mirada"
+    Text = "Nada en este mundo permanece inmutable—\nni siquiera el paraíso moldeado por la Madre divina.\nPor un instante fugaz, vislumbras algo a través de una grieta en el tiempo.\nPasado, presente y futuro se entrelazan dentro de esa fisura, cambiando sin cesar,\nesperando tu mirada curiosa."
   },
   Event_129261_Name = {
     Text = "Fisura espacio-temporal"
@@ -2604,10 +2604,10 @@ Incontables hilos se entrelazan, atando todo tu ser]]
     Text = "[Marcharse a la fuerza] Graba 1 de 3 Inscripciones dos veces."
   },
   Event_129264_Desc = {
-    Text = "Quizás es la larga batalla que te ha hecho sentir desorientado, o quizás simplemente es que tu cerebro ha traicionado a tu cuerpo.\n Una sensación de ingravidez aparece en tu mente.\n En un instante, tu mente se transforma repentinamente en un caleidoscopio, brillantemente colorido, parpadeando con todos los matices de luz.\n Incontables ideas, reflexiones y fantasías inundan tu cerebro, ocupando cada rincón de las grietas de tu mente.\n Si esto continúa, tu cerebro pronto estallará debido a estos pensamientos caóticos."
+    Text = "Quizás la larga batalla te ha dejado desorientado, o quizás tu mente ha traicionado a tu cuerpo.\nUna sensación de ingravidez llena tus pensamientos.\nEn un instante, tu mente se convierte en un caleidoscopio—deslumbrante, brillante, destellando con todos los colores.\nIncontables ideas, reflexiones y fantasías inundan tu mente, llenando cada rincón.\nSi esto continúa, tu cerebro pronto estallará por el caos."
   },
   Event_129264_Name = {
-    Text = "Caleidoscopio de pensamiento"
+    Text = "Caleidoscopio de Pensamiento"
   },
   Event_129265_ChoiceDesc1 = {
     Text = "[Ocupación]Texto temporal."
@@ -3054,7 +3054,7 @@ Nadie entiende tu pregunta. Responden con llanto y risas estridentes.]]
     Text = "Casino bullicioso"
   },
   Event_142074_ChoiceDesc1 = {
-    Text = "[Entrar en Batalla]"
+    Text = "[Entrar en combate]"
   },
   Event_142074_Desc = {
     Text = "Mientras observas la mesa de juego con expectación, de repente sientes que alguien te sujeta el brazo con fuerza. Al alzar la vista, el Jefe del casino te mira desde arriba, dispuesto a expulsar a cualquier cliente que no respete las reglas. En un instante, todas las miradas se concentran en ti: asombradas, hostiles, regodeándose en tu desgracia... Te das cuenta de que quizás alguien puede hacer trampa muchas veces, pero Siempre Que sea descubierto una sola vez, la ruina total será inevitable."
@@ -3138,14 +3138,14 @@ Nadie entiende tu pregunta. Responden con llanto y risas estridentes.]]
   },
   Event_142118_ChoiceDesc2 = {Text = "[Salir]"},
   Event_142118_Desc = {
-    Text = "El Mercader toma el objeto que le entregas y lo examina una y otra vez a la luz de la luna, con los Ojos a punto de salírsele de las órbitas. Tras una larga espera, finalmente esboza una sonrisa y saca de su bolsa una caja de hierro oxidada. \"Vamos, ábrela, es la caja sorpresa más de moda ahora mismo.\"\nLa abres, pero descubres que en su Interior Solo hay unas cuantas Marcas Negras decepcionantes. El Mercader se frota las manos y, con ojos llenos de disculpa, te dice que puedes intentarlo una vez más."
+    Text = "El comerciante toma el objeto que le entregas y le da vueltas y vueltas a la luz de la luna, con los ojos casi saliéndose de sus órbitas. Tras lo que parece una eternidad, finalmente esboza una sonrisa y saca una caja de hierro oxidada de su bolsa. \"Ábrela y mira. Es una caja sorpresa, el último grito de la moda en estos días\".\nLa abres, solo para no encontrar más que unas decepcionantes Marcas negras. El comerciante se frota las manos y se disculpa, sugiriendo que lo intentes una vez más."
   },
   Event_142118_Name = {
     Text = "Mercader harapiento"
   },
   Event_142119_ChoiceDesc1 = {Text = "[Salir]"},
   Event_142119_Desc = {
-    Text = "El Mercader toma el objeto que le entregas y lo examina una y otra vez a la luz de la luna, con los Ojos a punto de salírsele de las órbitas. Tras una larga espera, finalmente esboza una sonrisa y saca de su bolsa una caja de hierro oxidada. \"Vamos, ábrela, es la caja sorpresa más de moda ahora mismo.\"\nLa abres y en su Interior descansas algo."
+    Text = "El comerciante toma el objeto que le entregas y le da vueltas y vueltas a la luz de la luna, con los ojos casi saliéndose de sus órbitas. Tras lo que parece una eternidad, finalmente esboza una sonrisa y saca una caja de hierro oxidada de su bolsa. \"Ábrela y mira. Es una caja sorpresa, el último grito de la moda en estos días\".\nLa abres y en su interior yace algo."
   },
   Event_142119_Name = {
     Text = "Mercader harapiento"
@@ -3463,7 +3463,7 @@ Nadie entiende tu pregunta. Responden con llanto y risas estridentes.]]
     Text = "Inmersión Suave"
   },
   Event_146267_ChoiceDesc1 = {
-    Text = "[Salir]obtiene reliquia de plata\"(RelicConfig.Arg1)\""
+    Text = "[Salir]obtener creación\"(RelicConfig.Arg1)\"，infectar\"(Skill.Arg2)\""
   },
   Event_146267_Desc = {
     Text = "\"¡Devuélvelo, devuélvelo! ¡Ese es mi poder!\"\n\nLa montaña llora; la montaña se lamenta. No puede soportar que le arrebaten todo lo que alguna vez poseyó."
@@ -3829,7 +3829,7 @@ En ese momento, te das cuenta de que "N" ha desaparecido.]]
     Text = "Reflejo Pavloviano"
   },
   Event_146312_ChoiceDesc1 = {
-    Text = "[Salir]infecta\"(Skill.Arg1)\"，obtiene 50 sigilos negros"
+    Text = "[Salir]obtener creación\"(RelicConfig.Arg1)\"，infectar\"(Skill.Arg2)\""
   },
   Event_146312_Desc = {
     Text = "\"Hambre, tanta hambre.\"\n\n\nLa montaña llora; la montaña se lamenta. No puede soportar el vasto y hueco vacío en su interior."
@@ -4029,7 +4029,7 @@ En ese momento, te das cuenta de que "N" ha desaparecido.]]
   },
   Event_146335_ChoiceDesc1 = {Text = "[Salir]"},
   Event_146335_Desc = {
-    Text = "Se inclina cerca, con la nariz casi rozando tu frente, respirándote con una devoción arrebatada y ebria, como si fueras la miel más dulce.\n\nTus inquietas y turbulentas ansiedades son lamidas y borradas de tu mente.\n\nSe retira con un suave zumbido satisfecho, una luz salvaje y seductora parpadeando en sus ojos huecos. Tu pecho se siente vacío ahora, con una pieza que falta, y sin embargo, extrañamente, te sientes más ligero."
+    Text = "Se inclina cerca, con la nariz casi rozando tu frente, inhalándote con una devoción embriagadora y extasiada, como si fueras la miel más dulce.\n\nTus inquietudes agitadas y turbulentas son limpiadas de tu mente a lametones.\n\nSe retira con un zumbido bajo y satisfecho, mientras una luz salvaje y seductora parpadea en sus ojos huecos. Ahora sientes el pecho vacío, como si faltara una pieza; y, sin embargo, extrañamente, te sientes más ligero."
   },
   Event_146335_Name = {
     Text = "El Devorador"
@@ -4090,7 +4090,7 @@ En ese momento, te das cuenta de que "N" ha desaparecido.]]
     Text = "Equidad Absurda"
   },
   Event_146342_ChoiceDesc1 = {
-    Text = "[Salir]infecta\"(Skill.Arg1)\"，obtiene 50 sigilos negros"
+    Text = "[Salir]obtener creación\"(RelicConfig.Arg1)\"，infectar\"(Skill.Arg2)\""
   },
   Event_146342_Desc = {
     Text = "\"¡No puedo morir! ¡Todavía no!\"\nLa montaña llora; la montaña se lamenta. En su codicia insaciable, ha devorado su propio mañana."
@@ -4113,6 +4113,1300 @@ En ese momento, te das cuenta de que "N" ha desaparecido.]]
   },
   Event_148532_Name = {
     Text = "Espejismo Celestial"
+  },
+  Event_151112_ChoiceDesc1 = {
+    Text = "[Accept] Obtén 1 de 3 creaciones de plata"
+  },
+  Event_151112_ChoiceDesc2 = {
+    Text = "[Flee] Obtén las creaciones de plata \"(RelicConfig.Arg1)\" & \"(RelicConfig.Arg2)\", pero desarrolla \"(Skill.Arg3)\" dos veces"
+  },
+  Event_151112_Desc = {
+    Text = "Tap-tap, tap-tap... Los tacones golpean las tablas del suelo con un sonido vivo y alegre.\nDos títeres con uniformes escolares danzan sobre el escenario. De repente, detienen sus pasos y se giran para tenderte las manos."
+  },
+  Event_151112_Name = {
+    Text = "Danza de tres"
+  },
+  Event_151113_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151113_Desc = {
+    Text = "Al tomar el bolígrafo, el papel de carta se incendia en el dominio, las cenizas caen en tu mano,\nAl volver en sí, algo se dispersó junto con el papel"
+  },
+  Event_151113_Name = {
+    Text = "Confesión unilateral"
+  },
+  Event_151114_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151114_Desc = {
+    Text = "La fuerza bruta no puede desenredar el destino, ¿pero quizás la sabiduría sí?\nObservas la telaraña de cerca, buscando algún hilo del diseño del destino en su interior..."
+  },
+  Event_151114_Name = {
+    Text = "Red de ataduras de vida"
+  },
+  Event_151115_ChoiceDesc1 = {
+    Text = "[La Montaña Teme el Hambre]"
+  },
+  Event_151115_ChoiceDesc2 = {
+    Text = "[La Montaña Teme la Pérdida]"
+  },
+  Event_151115_ChoiceDesc3 = {
+    Text = "[La Montaña Teme la Muerte]"
+  },
+  Event_151115_Desc = {
+    Text = "Caminas sobre el cuerpo de la montaña. Sus estremecimientos traicionan sus secretos. Lo que la montaña anhela define lo que la montaña teme."
+  },
+  Event_151115_Name = {
+    Text = "Secreto de la Montaña"
+  },
+  Event_151116_ChoiceDesc1 = {
+    Text = "[Alimentar a las ratas] Obtén Creación de plata [(RelicConfig.Arg1)], desarrolla 1 síntoma"
+  },
+  Event_151116_ChoiceDesc2 = {
+    Text = "[Ahuyentar a las ratas] Graba Oración en 1 carta de entre 3:\"(EnchantConfig.Arg1)\", pero desarrolla \"(Skill.Arg2)\""
+  },
+  Event_151116_ChoiceDesc3 = {
+    Text = "[Ignorar a las ratas] Gana 25 marcas negras"
+  },
+  Event_151116_Desc = {
+    Text = "Todo en este barco está atrapado en el bucle temporal.\nIncluso esas asquerosas y peludas criaturas que luchan por sobrevivir aquí no pueden escapar de su destino.\nCiclo tras ciclo, devoran todo lo que ven, pero su hambre nunca se sacia.\n\"Tanta... hambre...\"\nHordas de ratas emiten chillidos enfermizos y penetrantes.\nLos ciclos interminables las han dejado hambrientas y enloquecidas—necesitan comer algo.\nAhora. Inmediatamente."
+  },
+  Event_151116_Name = {
+    Text = "Enjambre de ratas hambrientas"
+  },
+  Event_151117_ChoiceDesc1 = {
+    Text = "[Abrazar el dolor]obtienes reliquia de plata\"(RelicConfig.Arg1)\"，infección\"(Skill.Arg2)\""
+  },
+  Event_151117_ChoiceDesc2 = {
+    Text = "[Rechazar el dolor]obtienes reliquia de oro\"(RelicConfig.Arg1)\"，infección\"(Skill.Arg2)\"y\"(Skill.Arg3)\""
+  },
+  Event_151117_ChoiceDesc3 = {
+    Text = "[Ignorar dolor]gana 25 el sigilo negro"
+  },
+  Event_151117_Desc = {
+    Text = "El dolor es como una roca, enraizado en la mente. La angustia que se extiende se asemeja a una enredadera, entrelazándose con cada pulgada de nervio, distorsionando tu conciencia"
+  },
+  Event_151117_Name = {
+    Text = "Dolor físico"
+  },
+  Event_151118_ChoiceDesc1 = {
+    Text = "[Destinatario: ∞]Infectar\"(Skill.Arg1)\""
+  },
+  Event_151118_ChoiceDesc2 = {
+    Text = "[Destinatario: Yo mismo]Eliminar 1 carta"
+  },
+  Event_151118_ChoiceDesc3 = {
+    Text = "[Destinatario: maestro]obtener 25 el sigilo negro"
+  },
+  Event_151118_Desc = {
+    Text = "Él le otorgó a los caminantes del dominio una oportunidad: una oportunidad de conectar con lo desconocido.\nUnas hojas de papel desgastadas, una máquina de escribir que emana tinta, y un destinatario desconocido y unidireccional.\nLa voluntad puede decidir a dónde se transmitirá tu mensaje"
+  },
+  Event_151118_Name = {
+    Text = "Confesión unilateral"
+  },
+  Event_151119_ChoiceDesc1 = {
+    Text = "[Salir]obtiene reliquia de plata\"(RelicConfig.Arg1)\"，infecta\"(Skill.Arg2)\""
+  },
+  Event_151119_Desc = {
+    Text = "\"Astuto... y correcta respuesta.\"\nEl dueño de la voz se mostró interesado en la respuesta, un objeto plateado fue arrojado al agua.\n\"Recuerda, todo tiene un precio.\""
+  },
+  Event_151119_Name = {
+    Text = "Voces del más allá"
+  },
+  Event_151120_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151120_Desc = {
+    Text = "Hinchazón, contracción, a punto de estallar"
+  },
+  Event_151120_Name = {
+    Text = "Sonido de las estrellas y la luna"
+  },
+  Event_151121_ChoiceDesc1 = {
+    Text = "[Caer en espiral]Mirar hacia el final de la espiral"
+  },
+  Event_151121_ChoiceDesc2 = {
+    Text = "[Retirarse]obtienes 25 el sigilo negro"
+  },
+  Event_151121_Desc = {
+    Text = "Fuera de la ventana ya no se ve la superficie del mar.\nEl vidrio refleja tu rostro pálido, y en tus pupilas, \"tú\" también miras hacia la ventana.\nLa realidad y el dominio se entrelazan y se distorsionan hasta convertirse en una espiral múltiple"
+  },
+  Event_151121_Name = {
+    Text = "Abismo espiral"
+  },
+  Event_151122_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151122_Desc = {
+    Text = [[
+Sigues acariciando esas manos inquietas, tratando de calmarlas.
+En poco tiempo, tu mundo se vuelve completamente tranquilo.
+El amor siempre es recompensado]]
+  },
+  Event_151122_Name = {
+    Text = "Marisma Oscura"
+  },
+  Event_151123_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151123_Desc = {
+    Text = "\"Aburrido.\" Suelta un bostezo lánguido.\n\"Toma tu poder y ve a pelear al club.\""
+  },
+  Event_151123_Name = {
+    Text = "Cerradura del destino"
+  },
+  Event_151124_ChoiceDesc1 = {
+    Text = "[Salir]obtiene 25 sigilos negros, infecta\"(Skill.Arg1)\""
+  },
+  Event_151124_Desc = {
+    Text = "\"¿No tienen otra respuesta, humanos?\"\nEl dueño de la voz gruñó con impaciencia, haciendo temblar todo el espacio.\n\"Codiciosos e ignorantes... por eso me cansan.\""
+  },
+  Event_151124_Name = {
+    Text = "Voces del más allá"
+  },
+  Event_151125_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151125_Desc = {
+    Text = "Te hundes en el líquido viscoso.\nLuchas, pero solo te hundes más.\nNo puedes escapar solo de este pantano"
+  },
+  Event_151125_Name = {
+    Text = "Sumérgete en el abismo"
+  },
+  Event_151126_ChoiceDesc1 = {
+    Text = "[Dejar el indicador]obtener reliquia de oro\"(RelicConfig.Arg1)\"，infectar\"(Skill.Arg2)\""
+  },
+  Event_151126_ChoiceDesc2 = {
+    Text = "[Sujetar la aguja]obtener reliquia de oro\"(RelicConfig.Arg1)\"，infectar\"(Skill.Arg2)\""
+  },
+  Event_151126_ChoiceDesc3 = {
+    Text = "[Salir]obtiene 50 sigilos negros"
+  },
+  Event_151126_Desc = {
+    Text = "Ka-chac, ka-chac, ka— \nLas manecillas del destino se mueven lentamente, el sonido del mecanismo se desplaza fríamente, corriendo hacia una dirección que no deseas ver"
+  },
+  Event_151126_Name = {
+    Text = "Fuera de la punta de la aguja"
+  },
+  Event_151127_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151127_Desc = {
+    Text = "Notaste una mano que se distinguía de las demás. Era delicada, pálida, y siempre se mostró tranquila.\nMás importante aún—lo reconociste, era tu propia mano.\nLa tomaste suavemente.\nEsa mano también tomó la tuya. Sentiste un frío punzante y vacío, y luego el pantano desapareció"
+  },
+  Event_151127_Name = {
+    Text = "Marisma Oscura"
+  },
+  Event_151128_ChoiceDesc1 = {
+    Text = "[Discutir con Ella] Destruir una Tarjeta de comando y recibir Arg1 Marcas negras"
+  },
+  Event_151128_ChoiceDesc2 = {
+    Text = "[Permanecer en silencio]"
+  },
+  Event_151128_Desc = {
+    Text = "\"Un final trágico es veraz, pero nuestra realidad ya es tan miserable. ¿No podemos concederle un destino más gentil aunque sea dentro de una historia...?\"\nLa dramaturga cierra los ojos en contemplación. Está insatisfecha con esta conclusión."
+  },
+  Event_151128_Name = {
+    Text = "El Final de la Obra"
+  },
+  Event_151129_ChoiceDesc1 = {
+    Text = "[Salir]obtener creación\"(RelicConfig.Arg1)\"，infectar\"(Skill.Arg2)\""
+  },
+  Event_151129_Desc = {
+    Text = "El robot fue desmontado, y la verdad revelada.\nLa vida bulliciosa desaparece, dejándote la satisfacción de la verdad"
+  },
+  Event_151129_Name = {
+    Text = "Cartomancia"
+  },
+  Event_151130_ChoiceDesc1 = {
+    Text = "[Echar al fuego]Elimina 1 carta"
+  },
+  Event_151130_ChoiceDesc2 = {
+    Text = "[Intentar interpretar]Obtener \"(RelicConfig.Arg1)\", infectar \"(Skill.Arg2)\""
+  },
+  Event_151130_Desc = {
+    Text = "Tu conciencia flota en la neblina negra infinita, atravesando los paisajes espirituales de innumerables vivos y muertos. \n En el sueño, una máquina de escribir mágica escupe un verso extraño. ¿De quién es esta historia? \n Está inscrita en un papel de origen desconocido, la escritura distorsionada parece haber sido escrita a mano por un borracho consciente. \n Te sientes impulsado por un anhelo indescriptible en el sueño, tomas ese papel, y la tinta salta entre las sombras del fuego."
+  },
+  Event_151130_Name = {
+    Text = "Revelación del Sueño"
+  },
+  Event_151131_ChoiceDesc1 = {
+    Text = "[Devuelve la mirada] obtiene reliquia de oro «(RelicConfig.Arg1)», infecta «(Skill.Arg2)»"
+  },
+  Event_151131_ChoiceDesc2 = {
+    Text = "[Desgarrar el telón]elegir 1 de 3 cartas de comando y obtener plegaria：\"(EnchantConfig.Arg1)\""
+  },
+  Event_151131_Desc = {
+    Text = "El telón se abrió con innumerables ojos retorcidos.\nUna enorme criatura detrás de los ojos mostró un hambre insaciable, lista para atacar"
+  },
+  Event_151131_Name = {
+    Text = "Ojo mágico"
+  },
+  Event_151132_ChoiceDesc1 = {
+    Text = "[Poder para proteger] Adquirir la Creación de plata [(RelicConfig.Arg1)]"
+  },
+  Event_151132_ChoiceDesc2 = {
+    Text = "[Libertad para huir] Grabar la Oración [(EnchantConfig.Arg1)] en 1 Tarjeta de comando aleatoria"
+  },
+  Event_151132_ChoiceDesc3 = {
+    Text = "[Negarse a responder] Recibir 50 Marcas Negras"
+  },
+  Event_151132_Desc = {
+    Text = "El licor de Máscara de medianoche se infiltra en tu mente como cadenas que se enroscan con fuerza. A lo largo de los fríos eslabones de hierro, la voz de una joven mujer acecha tu consciencia.\n\"Dime, querido. ¿Qué destino deseas realmente?\""
+  },
+  Event_151132_Name = {
+    Text = "Cerradura del destino"
+  },
+  Event_151133_ChoiceDesc1 = {
+    Text = "[Buscar otro camino] Elige 1 de 3 Tarjetas de comando para obtener Inscripción: [(EnchantConfig.Arg1)]"
+  },
+  Event_151133_ChoiceDesc2 = {
+    Text = "[Dejar que exista]aleatoriamente 3 cartas de comando obtienen el sello: «(EnchantConfig.Arg1)», infecta «(Skill.Arg2)»"
+  },
+  Event_151133_Desc = {
+    Text = "\"Impulsar el alma, necesitas guiar a los muertos hasta el final.\"\n Acompañado por las palabras de Doresain, parece que tienes una Epifanía. \n No es conocimiento, ni memoria—esa cosa se asemeja más a un peso, que se filtra por tus cuencas oculares, inundando tu cerebro como una riada. \n Tus emociones parecen ya no pertenecer a este momento y lugar, se retiran, revelando una rendija descuidada del universo. \n Todo lo que puedes percibir se detiene allí, como si hubieras llegado al final de un camino."
+  },
+  Event_151133_Name = {
+    Text = "Fin del Alma"
+  },
+  Event_151134_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151134_Desc = {
+    Text = "Es extraño, aunque nunca has aprendido este idioma, parece que entiendes su significado. \n El versículo está lleno de añoranza por los seres queridos, esta añoranza trasciende la vida y la muerte, y se transmite en tus sueños. \n Al final del poema, logras distinguir vagamente la escritura— \n es \"Celina\"."
+  },
+  Event_151134_Name = {
+    Text = "Revelación del Sueño"
+  },
+  Event_151135_ChoiceDesc1 = {
+    Text = "[Fijarse en la luz]de 3 cartas de comando selecciona 1 para ganar plegaria:\"(EnchantConfig.Arg1)\"，infección\"(Skill.Arg2)\""
+  },
+  Event_151135_ChoiceDesc2 = {
+    Text = "[tocar el pecho]elige despertar 1 despertador, infecta\"(Skill.Arg1)\""
+  },
+  Event_151135_ChoiceDesc3 = {
+    Text = "[Continuar corriendo]gana 25 el sigilo negro"
+  },
+  Event_151135_Desc = {
+    Text = "Te sientes perdido, solo puedes correr desesperadamente, sin tiempo para pensar en mucho. \n De repente, sientes un vacío en tu pecho. \n Mirando hacia abajo, ves que en el lugar donde estaba tu corazón hay una luz en forma de llave. \n Esa luz se vuelve cada vez más brillante, extendiéndose gradualmente por todo tu cuerpo. \n Te ves transformado en una estrella. \n De repente comprendes que quizás esa ha sido tu misión todo este tiempo."
+  },
+  Event_151135_Name = {
+    Text = "Mirar furtivamente"
+  },
+  Event_151136_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151136_Desc = {
+    Text = "\"Guardián, si no puedes soportarlo, no sufras solo.\"\nNo evitas el dolor, es parte de la vida efímera.\nNo evitas las sombras de la noche, porque no temes ser devorado por la oscuridad"
+  },
+  Event_151136_Name = {
+    Text = "Dolor físico"
+  },
+  Event_151137_ChoiceDesc1 = {
+    Text = "[Salir]obtener creación\"(RelicConfig.Arg1)\"，infectar\"(Skill.Arg2)\""
+  },
+  Event_151137_Desc = {
+    Text = "\"¡Devuélvelo, devuélvelo! ¡Ese es mi poder!\"\n\nLa montaña llora; la montaña se lamenta. No puede soportar que le arrebaten todo lo que alguna vez poseyó."
+  },
+  Event_151137_Name = {
+    Text = "Secreto de la Montaña"
+  },
+  Event_151138_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151138_Desc = {
+    Text = "\"Cobarde.\" No se molesta en ocultar la burla en su risa.\n\"Vete, entonces. Cuanto más lejos, mejor.\""
+  },
+  Event_151138_Name = {
+    Text = "Cerradura del destino"
+  },
+  Event_151139_ChoiceDesc1 = {
+    Text = "[Levantar la cabeza] Elige 1 de 3 Tarjetas de comando para obtener Inscripción: \"(EnchantConfig.Arg1)\", infectar \"(Skill.Arg2)\""
+  },
+  Event_151139_ChoiceDesc2 = {
+    Text = "[Salir]obtiene 25 sigilos negros"
+  },
+  Event_151139_Desc = {
+    Text = "La cacofonía se desvanece por un instante fugaz. Las multitudes en la calle caen en silencio, levantando sus cabezas hacia el cielo."
+  },
+  Event_151139_Name = {
+    Text = "Mirar hacia arriba"
+  },
+  Event_151140_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151140_Desc = {
+    Text = "La curiosidad te empuja a mirar dentro de la Piscina de Sombras.  \nEsas imágenes están empapadas en un rojo vívido, y el pecador cubierto de manchas oscuras, tiene sorprendentemente el mismo rostro que tú"
+  },
+  Event_151140_Name = {Text = "Olvido"},
+  Event_151141_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151141_Desc = {
+    Text = "Quizás ella tiene razón. Eso eres tú—los pensamientos más oscuros y viles en lo profundo de tu alma.\nTodo hombre es egoísta; nunca fuiste tan noble como los demás creían.\nSabores ese miserable dolor. Sabes que el pasado se ha ido, y tu salvación aguarda adelante."
+  },
+  Event_151141_Name = {
+    Text = "Propagación de agonía"
+  },
+  Event_151142_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151142_Desc = {
+    Text = "Encuentro, despedida, cruce de caminos"
+  },
+  Event_151142_Name = {
+    Text = "Sonido de las estrellas y la luna"
+  },
+  Event_151143_ChoiceDesc1 = {
+    Text = "[Escuchar luna]Infectar\"(Skill.Arg1)\""
+  },
+  Event_151143_ChoiceDesc2 = {
+    Text = "[Escuchar estrella enana]Infectar\"(Skill.Arg1)\""
+  },
+  Event_151143_ChoiceDesc3 = {
+    Text = "[Escuchar una estrella fugaz]pierde 25 el sigilo negro"
+  },
+  Event_151143_Desc = {
+    Text = "Calor, luz, nunca se apaga"
+  },
+  Event_151143_Name = {
+    Text = "Sonido de las estrellas y la luna"
+  },
+  Event_151144_ChoiceDesc1 = {
+    Text = "[Seguir Cayendo]Infectar\"(Skill.Arg1)\", ¿continuar cayendo?"
+  },
+  Event_151144_ChoiceDesc2 = {
+    Text = "[Retirarse]obtienes 25 el sigilo negro"
+  },
+  Event_151144_Desc = {
+    Text = "\"Tú\" te invita a adentrarte más.\nEn las profundidades de la espiral, el \"Tú\" del pasado y del futuro te envía 'regalos' de diferentes dimensiones."
+  },
+  Event_151144_Name = {
+    Text = "Abismo espiral"
+  },
+  Event_151145_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151145_Desc = {
+    Text = "Envuelves tu conciencia para así aislar la tentación desconocida.  \nTe pierdes en el límite de tu alma, solo ves tu propio ser.  \nRealmente, como ser humano vivo que eres, no puedes poseer la habilidad de un ghul."
+  },
+  Event_151145_Name = {
+    Text = "Fin del Alma"
+  },
+  Event_151146_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151146_Desc = {
+    Text = "El papel de carta se desvaneció en el dominio y escuchaste una preocupación suave y débil. \n\"En esta situación, recordarme es un honor para mí como maestro. \nSin embargo, la última vez que caminé por el dominio fue hace mucho, mucho tiempo. Ahora, solo puedo ayudarte con esto...\""
+  },
+  Event_151146_Name = {
+    Text = "Confesión unilateral"
+  },
+  Event_151147_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151147_Desc = {
+    Text = "«Qué pena, tu precaución te hizo perder la única oportunidad de conocer la verdad.»\nSuspiró y se disolvió en el silencio."
+  },
+  Event_151147_Name = {
+    Text = "Memoria Profunda"
+  },
+  Event_151148_ChoiceDesc1 = {
+    Text = "[Es el espejo ritual de Memphis]"
+  },
+  Event_151148_ChoiceDesc2 = {
+    Text = "[Es la brújula direccional]"
+  },
+  Event_151148_ChoiceDesc3 = {
+    Text = "[No he perdido nada]"
+  },
+  Event_151148_Desc = {
+    Text = "\"Pionero que atraviesa dimensiones.\"\n\nUna voz anciana susurra en tu oído, como si viniera de tiempos prehistóricos, atravesando eras. \n\nEn medio de la tensión extrema, escuchas una pregunta familiar. \n\n\"¿Qué es eso redondo que te permite robar al comienzo de la ronda?\""
+  },
+  Event_151148_Name = {
+    Text = "Voces del más allá"
+  },
+  Event_151149_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151149_Desc = {
+    Text = "Miras a tu alrededor esas miradas y alzas una mano en señal de saludo.\nPronto, les concederás el crescendo de la historia."
+  },
+  Event_151149_Name = {Text = "Público"},
+  Event_151150_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151150_Desc = {
+    Text = "Te das la vuelta, intentando olvidar los ojos que tienes detrás. Pero descubres que tu cuerpo ya no se mueve con la misma libertad de antes.\nLo sabes: de esas miradas fijas, jamás podrás escapar."
+  },
+  Event_151150_Name = {Text = "Público"},
+  Event_151151_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151151_Desc = {
+    Text = "Una cortina de luz plateada brilló ante tus ojos, y un viento sordo se llevó todo sonido."
+  },
+  Event_151151_Name = {
+    Text = "Pensamiento Ilusorio"
+  },
+  Event_151152_ChoiceDesc1 = {
+    Text = "[Cortar la cuerda] Infectar \"(Skill.Arg1)\", obtener Criatura maldita \"(RelicConfig.Arg2)\""
+  },
+  Event_151152_ChoiceDesc2 = {
+    Text = "[Desatarlo] Infectar dos veces \"(Skill.Arg1)\", obtener Creaciones de plata \"(RelicConfig.Arg2)\" y \"(RelicConfig.Arg3)\""
+  },
+  Event_151152_ChoiceDesc3 = {
+    Text = "[Liberarlo para siempre] Obtener Creación de plata [(RelicConfig.Arg1)]"
+  },
+  Event_151152_Desc = {
+    Text = "\"Algunos dicen que el deseo interminable es la fuerza motriz del progreso.\nPero cuando ese deseo se vuelve tan poderoso que ya no puede ser ignorado ni cortado... siento que se transforma desde dentro en una jaula.\"\nUna voz débil emergió de la oscuridad. No podías ver el rostro del hablante, solo un par de manos atadas.\n\"Estos deseos se alimentan de mi miedo, mi debilidad, mi esperanza, mi dolor... y al hacerlo, solo se hacen más fuertes.\"\nLa voz emitió una última y desesperada súplica.\n\"¡Estoy dispuesto a sacrificarlo todo! Alma bondadosa, por favor... sálvame. O concédeme la liberación.\""
+  },
+  Event_151152_Name = {
+    Text = "Deseo de ataduras"
+  },
+  Event_151153_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151153_Desc = {
+    Text = "El papel de carta se desvaneció en el dominio secreto y escuchaste un suspiro frío.\n\"Ojalá hubieras buscado ayuda así de activamente cuando fallaste el examen.\""
+  },
+  Event_151153_Name = {
+    Text = "Confesión unilateral"
+  },
+  Event_151154_ChoiceDesc1 = {
+    Text = "[Dejar ir con tristeza]duplicar la carta, si se copia una carta de síntoma, obtiene 75 el sigilo negro"
+  },
+  Event_151154_ChoiceDesc2 = {
+    Text = "[Partir con ira] Elige 1 de 3 Tarjetas de comando para obtener Inscripción: [(EnchantConfig.Arg1)]"
+  },
+  Event_151154_Desc = {
+    Text = "Un líquido brota de la pupila, helado y arrollador, llevándose parte del alma"
+  },
+  Event_151154_Name = {
+    Text = "Lágrimas del Pantano de las Almas"
+  },
+  Event_151155_ChoiceDesc1 = {
+    Text = "[Destinatario: departamento académico]obtener reliquia de plata\"(RelicConfig.Arg1)\""
+  },
+  Event_151155_ChoiceDesc2 = {
+    Text = "[Destinatario: compañero]obtener reliquia de plata\"(RelicConfig.Arg1)\""
+  },
+  Event_151155_Desc = {
+    Text = "Al escribir el destinatario, el papel comenzó a humear. Una mano invisible atravesó el vacío y te arrebató el papel—\ncon un sonido similar a la masticación, tu cuerpo se sintió pesado de repente.\nPero la creación en tu mano te dice que no fue en vano"
+  },
+  Event_151155_Name = {
+    Text = "Confesión unilateral"
+  },
+  Event_151156_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151156_Desc = {
+    Text = "En el instante en que el oponente atacó, contraatacaste de inmediato.\nReconociste sabiamente su verdadera naturaleza, eran bestias mostrando sus colmillos.\nGanaste con suerte.\nAhora corre, no dejes que te atrapen"
+  },
+  Event_151156_Name = {
+    Text = "Sumérgete en el abismo"
+  },
+  Event_151157_ChoiceDesc1 = {
+    Text = "[Salir]obtener creación\"(RelicConfig.Arg1)\"，infectar\"(Skill.Arg2)\""
+  },
+  Event_151157_Desc = {
+    Text = "\"Hambre, tanta hambre.\"\n\n\nLa montaña llora; la montaña se lamenta. No puede soportar el vasto y hueco vacío en su interior."
+  },
+  Event_151157_Name = {
+    Text = "Secreto de la Montaña"
+  },
+  Event_151158_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151158_Desc = {
+    Text = "Te inclinas más, esforzándote por escuchar su susurro.\nLa mariposa agita sus alas y se aleja de tu palma.\nNo escuchas absolutamente nada."
+  },
+  Event_151158_Name = {
+    Text = "Siesta de la mariposa"
+  },
+  Event_151159_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151159_Desc = {
+    Text = "La sofistería nunca podrá doblegarte. Sabes con claridad el camino que recorres y el destino que buscas.\nLas espinas se disuelven en tu interior. Pones el pie en el camino, como siempre has hecho."
+  },
+  Event_151159_Name = {
+    Text = "Propagación de agonía"
+  },
+  Event_151160_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151160_Desc = {
+    Text = "Adoptas una pose ante la cámara—sereno, curioso, inmerso. Como un verdadero espectador.\n¡Gluglú—\nEl obturador hace clic. Un lodo negro erupciona del cuerpo de la cámara, salpicando todo el escenario.\nEn el hueco centro del cuerpo de la cámara, el carrete permanece vacío."
+  },
+  Event_151160_Name = {
+    Text = "Recuerdos del público"
+  },
+  Event_151161_ChoiceDesc1 = {
+    Text = "[Remendar]Eliminar una carta de comando, Obtener creación:\"(RelicConfig.Arg1)\""
+  },
+  Event_151161_ChoiceDesc2 = {
+    Text = "[Acariciar]elimina 1 carta de ataque/defensa, obtienes sello:\"(EnchantConfig.Arg1)\""
+  },
+  Event_151161_ChoiceDesc3 = {
+    Text = "[desprecio] obtiene 25 el sigilo negro"
+  },
+  Event_151161_Desc = {
+    Text = "\"¿Te gusta mi cuerpo mutilado? Si puedes, ¿podrías ayudarme a juntar mi cuerpo?\"\nLa estatua de yeso, con solo la mitad de su cuerpo, movió los labios, y una voz suave como un velo cayó en tus oídos, saliendo de sus labios fríos y duros"
+  },
+  Event_151161_Name = {
+    Text = "ensamblar restos"
+  },
+  Event_151162_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151162_Desc = {
+    Text = "Lees las páginas manchadas y rotas, frases fragmentadas salen de tu boca, \"ancestros\", \"hijo sagrado\", \"muerte eterna\", \"memoria larga\" inundan tu mente, estimulando tus nervios ya sensibles por las pesadillas"
+  },
+  Event_151162_Name = {
+    Text = "Orden secreta · Parte superior"
+  },
+  Event_151163_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151163_Desc = {
+    Text = "El aire de tus alvéolos desaparece gradualmente; intentas respirar bajo el agua.\nQué acto tan absurdo, pero lo lograste.\nTus alvéolos vuelven a llenarse y puedes respirar libremente.\nPero ¿qué es exactamente lo que inhalas sin cesar?"
+  },
+  Event_151163_Name = {
+    Text = "Sumérgete en el abismo"
+  },
+  Event_151164_ChoiceDesc1 = {
+    Text = "[Evitar mirada]Despertar aleatoriamente 1 entidad despierta"
+  },
+  Event_151164_ChoiceDesc2 = {
+    Text = "[Mirada intensa]selecciona 1 despertador, y reduce su coste de consumo de carta de despertar en 2 puntos. Infección\"(Skill.Arg1)\""
+  },
+  Event_151164_ChoiceDesc3 = {
+    Text = "[Salir]obtiene 50 sigilos negros"
+  },
+  Event_151164_Desc = {
+    Text = "Al subir al escenario, escuchas un torrente de susurros. Te giras; diez mil pares de ojos flotan alrededor del escenario, mirándote.\n¡Ven!, dicen. ¿Acaso el exquisito drama no termina aquí?\n¡Danza!, dicen. ¡Tráenos el clímax de esta danza!"
+  },
+  Event_151164_Name = {Text = "Público"},
+  Event_151165_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151165_Desc = {
+    Text = "Las pálidas pupilas de aquel cuerpo mutilado se movieron lentamente, observando cómo te alejabas, y esbozaron una sonrisa lúgubre."
+  },
+  Event_151165_Name = {
+    Text = "ensamblar restos"
+  },
+  Event_151166_ChoiceDesc1 = {
+    Text = "[Recoger la foto] Elimina hasta 3 Tarjetas de síntomas"
+  },
+  Event_151166_ChoiceDesc2 = {
+    Text = "[observarlo]puedes obtener 25 el sigilo negro"
+  },
+  Event_151166_Desc = {
+    Text = "\"Entonces, registraste todo fielmente.\"\n\"Sí, la verdad está en el rollo de película.\"\nLa conversación se detuvo abruptamente, innumerables ojos invisibles se volvieron hacia ti, esperando tu juicio final"
+  },
+  Event_151166_Name = {Text = "Olvido"},
+  Event_151167_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151167_Desc = {
+    Text = "Un recuerdo que supera la comprensión es implantado en tu cerebro, aplastando directamente tu razón.\nEn esa imagen que parece avanzar a toda velocidad, solo recuerdas una escena: un templo triangular.\nEsa es la gran obra construida por @2Zerg para la gran y absurda @4."
+  },
+  Event_151167_Name = {
+    Text = "Memoria Profunda"
+  },
+  Event_151168_ChoiceDesc1 = {
+    Text = "[Leer]elija 1 carta de comando de entre 3 para obtener plegaria:\"(EnchantConfig.Arg1)\""
+  },
+  Event_151168_ChoiceDesc2 = {
+    Text = "[Guardar en maletín]Infectar\"(Skill.Arg1)\"，Obtener creación：\"(RelicConfig.Arg2)\""
+  },
+  Event_151168_Desc = {
+    Text = "Una hoja de papel amarillento cae del manto de los creyentes de la luz del templo.\nEl papel está repleto de textos extraños con formas inusuales, algunos parecen jeroglíficos, otros se levantan de manera extraña, algunos están superpuestos, solo unas pocas palabras son apenas legibles"
+  },
+  Event_151168_Name = {
+    Text = "Orden secreta · Parte superior"
+  },
+  Event_151169_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151169_Desc = {
+    Text = "Es un telegrama dirigido al Abismo espiral.\n\"No os preocupéis, hijos míos. Las puertas de la prisión pronto se abrirán de par en par; vuestra liberación está cerca.\""
+  },
+  Event_151169_Name = {
+    Text = "Telegrama dimensional"
+  },
+  Event_151170_ChoiceDesc1 = {
+    Text = "[Seguir Cayendo]Infectar\"(Skill.Arg1)\", ¿continuar cayendo?"
+  },
+  Event_151170_ChoiceDesc2 = {
+    Text = "[Retirarse]obtienes 25 el sigilo negro"
+  },
+  Event_151170_Desc = {
+    Text = "\"'Tú' te invita.\nEn las profundidades de la espiral, el 'Tú' del pasado y del futuro te ofrece 'regalos' de diferentes dimensiones.\""
+  },
+  Event_151170_Name = {
+    Text = "Abismo espiral"
+  },
+  Event_151171_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151171_Desc = {
+    Text = "\"Ya veo. Ahora lo entiendo, hermanita...\"\n\"Una dramaturga nunca puede reescribir el final de un personaje. Ese destino miserable fue sellado hace mucho tiempo; ni siquiera tú podrías cambiarlo...\"\nEl llanto desconsolado se desvanece. La máquina de escribir de la dramaturga se disuelve en mariposas, dispersándose por el vacío Teatro del destino hasta no dejar rastro alguno."
+  },
+  Event_151171_Name = {
+    Text = "El Final de la Obra"
+  },
+  Event_151172_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151172_Desc = {
+    Text = "Rasgaste la cortina sin distracciones.\nEl gran ojo se convirtió en un trozo de tela rota sin profundidad bajo tus manos"
+  },
+  Event_151172_Name = {
+    Text = "Ojo mágico"
+  },
+  Event_151173_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151173_Desc = {
+    Text = "\"¿Cómo puede quien nada pide al destino esperar una respuesta del destino?\""
+  },
+  Event_151173_Name = {
+    Text = "Cerradura del destino"
+  },
+  Event_151174_ChoiceDesc1 = {
+    Text = "[Ignorar esto]gana 3 a elegir plegaria"
+  },
+  Event_151174_ChoiceDesc2 = {
+    Text = "[Tocarlo] 1 Tarjeta de comando aleatoria obtiene Inscripción: \"(EnchantConfig.Arg1)\", infecta \"(Skill.Arg2)\""
+  },
+  Event_151174_Desc = {
+    Text = "Cosas extrañas similares a esporas llaman tu atención.\nParecen delicadas medusas hechas de carne, o fibras nerviosas que albergan señales en lo profundo del cerebro.\n«Tócame», te tienta en silencio, «te mostraré una memoria cruel»."
+  },
+  Event_151174_Name = {
+    Text = "Memoria Profunda"
+  },
+  Event_151175_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151175_Desc = {
+    Text = "Miras tus manos, tu cuerpo, lleno de esperanza y determinación.\nSi todo esto es obra del destino, estás listo para enfrentarlo.\nSi al final hay una puerta al cielo o al infierno, serás tú quien la abra para el mundo"
+  },
+  Event_151175_Name = {
+    Text = "Mirar furtivamente"
+  },
+  Event_151176_ChoiceDesc1 = {
+    Text = "[Observa y Espera]Intenta sobrevivir"
+  },
+  Event_151176_ChoiceDesc2 = {
+    Text = "[Blandir arma] intentar escapar"
+  },
+  Event_151176_ChoiceDesc3 = {
+    Text = "[Apretar una mano]Gana 25 el sigilo negro"
+  },
+  Event_151176_Desc = {
+    Text = "De repente, el suelo bajo tus pies se transformó en un pantano negro, de donde emergieron innumerables manos. \n Tenían una variedad de tonos de piel, materiales y texturas; azul pavo real, escamosas, con ojos, como si hubieran atravesado innumerables dimensiones y espacios, intentando arrastrar al siguiente desafortunado a su gran familia. \n Decidiste——"
+  },
+  Event_151176_Name = {
+    Text = "Marisma Oscura"
+  },
+  Event_151177_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151177_Desc = {
+    Text = "Todo sigue igual, la destrucción llega como se esperaba, en las cenizas no quemadas yace algo valioso, brillando en la sombra"
+  },
+  Event_151177_Name = {
+    Text = "Fuera de la punta de la aguja"
+  },
+  Event_151178_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151178_Desc = {
+    Text = "Actores desconocidos, pasos peligrosos. En verdad, la huida es el único refugio seguro.\nDas media vuelta y corres, rasgando las cortinas del teatro, solo para encontrarte de pie sobre el escenario. Los títeres toman tu mano, haciéndote girar en un alegre baile.\nEn el escenario del destino, nunca hay elección."
+  },
+  Event_151178_Name = {
+    Text = "Danza de tres"
+  },
+  Event_151179_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151179_Desc = {
+    Text = "El robot fue desmontado, y la verdad revelada.\nLa vida bulliciosa desaparece, dejándote la satisfacción de la verdad"
+  },
+  Event_151179_Name = {
+    Text = "Casilla de reliquia"
+  },
+  Event_151180_ChoiceDesc1 = {
+    Text = "[Tomar foto] Grabar la Oración [(EnchantConfig.Arg1)] en 1 de 3 Tarjetas de comando.(Usos: 0/2)"
+  },
+  Event_151180_Desc = {
+    Text = "Sientes un destello de aprensión ante el objetivo. ¿Quizás esta pose sería mejor? ¿O aquella?\nSigues dudando, pero puedes percibir el creciente fastidio de la cámara."
+  },
+  Event_151180_Name = {
+    Text = "Recuerdos del público"
+  },
+  Event_151181_ChoiceDesc1 = {
+    Text = "[Resistir pensamientos malignos]obtienes reliquia de plata\"(RelicConfig.Arg1)\"，infección\"(Skill.Arg2)\""
+  },
+  Event_151181_ChoiceDesc2 = {
+    Text = "[Abrazar pensamientos malignos]obtienes reliquia de plata\"(RelicConfig.Arg1)\"，infección\"(Skill.Arg2)\""
+  },
+  Event_151181_ChoiceDesc3 = {
+    Text = "[Despertar]gana 25 el sigilo negro"
+  },
+  Event_151181_Desc = {
+    Text = [[
+Los pensamientos maliciosos se convierten en cuchillos, como afilados colmillos.
+Ellos desgarran la cordura que se debilita en el dominio, devoran la voluntad que queda, igual que los males que la realidad te impone]]
+  },
+  Event_151181_Name = {
+    Text = "Pensamiento Ilusorio"
+  },
+  Event_151182_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151182_Desc = {
+    Text = "Distorsionado, retorcido, arrastrándose... haces todo lo posible para deshacerte de esos molestos brazos.\nFinalmente escapas, a costa de un uniforme nuevo, dos costillas y cientos de cabellos"
+  },
+  Event_151182_Name = {
+    Text = "Marisma Oscura"
+  },
+  Event_151183_ChoiceDesc1 = {
+    Text = "[Struggle] Destruir 1 de 3 tarjetas de comando aleatorias y obtener 75 marcas negras"
+  },
+  Event_151183_ChoiceDesc2 = {
+    Text = "[Rest] Duplicar 1 de 3 tarjetas de comando y obtener 25 marcas negras"
+  },
+  Event_151183_ChoiceDesc3 = {
+    Text = "[Rest] Obtén 50 marcas negras"
+  },
+  Event_151183_Desc = {
+    Text = "Una sensación familiar te asalta. Sin embargo, esta vez, el tacto viscoso y el instinto de impotencia son más intensos, más letales.\nLa polilla cae en la telaraña. Y tú ya has pisado el escenario."
+  },
+  Event_151183_Name = {
+    Text = "Red de ataduras de vida"
+  },
+  Event_151184_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151184_Desc = {
+    Text = "Entraste en pánico y gritaste agudamente.\nTu voz pareció confundir a la mano inquieta, que dudó un momento.\nAprovechaste la oportunidad y escapaste"
+  },
+  Event_151184_Name = {
+    Text = "Marisma Oscura"
+  },
+  Event_151185_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151185_Desc = {
+    Text = "Haces que el alma se aleje. \n En el límite del \"yo\", parece que escuchas el susurro de los muertos. \n Pero cuando intentas escuchar con atención, todo desaparece."
+  },
+  Event_151185_Name = {
+    Text = "Fin del Alma"
+  },
+  Event_151186_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151186_Desc = {
+    Text = "Notas una mano diferente. Es delicada, blanca y siempre tranquila.\nLo más importante es que la reconoces, es tu propia mano.\nLa rompes sin dudar.\nUnos chillidos agudos llenan tus oídos, y el pantano desaparece"
+  },
+  Event_151186_Name = {
+    Text = "Marisma Oscura"
+  },
+  Event_151187_ChoiceDesc1 = {
+    Text = "[Perceive] Mejora 1 Reliquia transformándola en la Creación de oro [(RelicConfig.Arg1)]"
+  },
+  Event_151187_ChoiceDesc2 = {
+    Text = "[Mirar fijamente]obtener reliquia de plata\"(RelicConfig.Arg1)\"，infectar\"(Skill.Arg2)\""
+  },
+  Event_151187_ChoiceDesc3 = {
+    Text = "[Ignorar] obtiene 25 marcas negras"
+  },
+  Event_151187_Desc = {
+    Text = "En las calles de Casalim, el brillante resplandor de una tienda de cristales te atrae. Te detienes frente al escaparate y recoges un cristal con forma de Núcleo de plata."
+  },
+  Event_151187_Name = {
+    Text = "El secreto del cristal"
+  },
+  Event_151188_ChoiceDesc1 = {
+    Text = "[Ahuyentar] 1 Tarjeta de comando aleatoria obtiene Inscripción: \"(EnchantConfig.Arg1)\", infectar \"(Skill.Arg2)\""
+  },
+  Event_151188_ChoiceDesc2 = {
+    Text = "[Listen] Grabar la Oración[(EnchantConfig.Arg1)] en 1 de 3 Tarjetas de comando"
+  },
+  Event_151188_ChoiceDesc3 = {
+    Text = "[Salir]obtiene 25 sigilos negros"
+  },
+  Event_151188_Desc = {
+    Text = "Una mariposa se posa suavemente sobre tu palma. Sus exquisitos patrones se asemejan a ojos que no parpadean, mirándote en silencio.\n¿Acaso intenta decirte algo?"
+  },
+  Event_151188_Name = {
+    Text = "Siesta de la mariposa"
+  },
+  Event_151189_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151189_Desc = {
+    Text = "\"No mires hacia arriba. Abandona este lugar.\"\nEscuchas la voz del destino. Aunque anhelas contemplar el cielo, sabes que ella tiene razón."
+  },
+  Event_151189_Name = {
+    Text = "Mirar hacia arriba"
+  },
+  Event_151190_ChoiceDesc1 = {
+    Text = "[Salir]obtener creación\"(RelicConfig.Arg1)\"，infectar\"(Skill.Arg2)\""
+  },
+  Event_151190_Desc = {
+    Text = "La curiosidad te empuja a mirar dentro de la Piscina de Sombras.  \nEsas imágenes están empapadas en un rojo vívido, y el pecador cubierto de manchas oscuras, tiene sorprendentemente el mismo rostro que tú"
+  },
+  Event_151190_Name = {
+    Text = "Cartomancia"
+  },
+  Event_151191_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151191_Desc = {
+    Text = [[
+Nunca aceptas el destino. Nunca aceptas el encarcelamiento.
+Luchas con todas tus fuerzas. Tras sacrificar un miembro de la polilla, finalmente logras escapar...]]
+  },
+  Event_151191_Name = {
+    Text = "Red de ataduras de vida"
+  },
+  Event_151192_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151192_Desc = {
+    Text = "\"¿Crees que no he intentado cortarlos? No—¡resistir el deseo solo lo hace más fuerte!\"\nMientras las cuerdas del deseo se tensan, cortando la carne, la voz libera un aullido desesperado.\n\"Nunca podré liberarme de ellos... ¡nunca!\""
+  },
+  Event_151192_Name = {
+    Text = "Deseo de ataduras"
+  },
+  Event_151193_ChoiceDesc1 = {
+    Text = "[Escuchar el sol]gana reliquia de plata\"(RelicConfig.Arg1)\""
+  },
+  Event_151193_ChoiceDesc2 = {
+    Text = "[Salir]obtiene 25 sigilos negros"
+  },
+  Event_151193_Desc = {
+    Text = "En la intersección de lo real y lo ilusorio, los cuerpos celestes giran eternamente en sus órbitas predeterminadas. \n Incontables encuentros fugaces han compuesto una y otra vez extrañas y engañosas melodías..."
+  },
+  Event_151193_Name = {
+    Text = "Sonido de las estrellas y la luna"
+  },
+  Event_151194_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151194_Desc = {
+    Text = "Pruebas importantes, mejor conservarlas y entregarlas al departamento de historia para su análisis"
+  },
+  Event_151194_Name = {
+    Text = "Orden secreta · Parte superior"
+  },
+  Event_151195_ChoiceDesc1 = {
+    Text = "[Continuar cayendo]gana reliquia de plata\"(RelicConfig.Arg1)\"，¿continuar cayendo?"
+  },
+  Event_151195_ChoiceDesc2 = {
+    Text = "[Retirarse]obtienes 25 el sigilo negro"
+  },
+  Event_151195_Desc = {
+    Text = "\"'Tú' te invita.\nEn las profundidades de la espiral, el 'Tú' del pasado y del futuro te ofrece 'regalos' de diferentes dimensiones.\""
+  },
+  Event_151195_Name = {
+    Text = "Abismo espiral"
+  },
+  Event_151196_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151196_Desc = {
+    Text = "Cambiante, frío, distante"
+  },
+  Event_151196_Name = {
+    Text = "Sonido de las estrellas y la luna"
+  },
+  Event_151197_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151197_Desc = {
+    Text = "No te dejas engañar fácilmente, te das la vuelta y te vas"
+  },
+  Event_151197_Name = {
+    Text = "Grieta reptante"
+  },
+  Event_151198_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151198_Desc = {
+    Text = "Detuviste la aguja, y el metal brillante cortó la suave palma de tu mano; aunque la destrucción aún no había llegado, tu sombra estaba siendo tragada por la noche oscura como tinta"
+  },
+  Event_151198_Name = {
+    Text = "Fuera de la punta de la aguja"
+  },
+  Event_151199_ChoiceDesc1 = {
+    Text = "[Retirarse]"
+  },
+  Event_151199_Desc = {
+    Text = "Esto es solo un dominio. \n Lo que deseas proteger, lo que deseas escapar, es la realidad única"
+  },
+  Event_151199_Name = {
+    Text = "Abismo espiral"
+  },
+  Event_151200_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151200_Desc = {
+    Text = "La lengua de fuego se enredó con manchas de tinta, dejando un rastro de sangre. \n En ese momento, caes en la frontera entre el sueño y la realidad. Te ves convertido en una niña, tomando la mano de Doresain para danzar juntos. \n Cuando despiertas y miras de nuevo a Doresain, un profundo dolor inunda tu mente."
+  },
+  Event_151200_Name = {
+    Text = "Revelación del Sueño"
+  },
+  Event_151201_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151201_Desc = {
+    Text = "La curiosidad te empuja a mirar dentro de la Piscina de Sombras.  \nEsas imágenes están empapadas en un rojo vívido, y el pecador cubierto de manchas oscuras, tiene sorprendentemente el mismo rostro que tú"
+  },
+  Event_151201_Name = {Text = "Empeño"},
+  Event_151202_ChoiceDesc1 = {
+    Text = "[Romper uno a uno]mejora aleatoriamente 1 reliquia de plata a una reliquia de oro\"(RelicConfig.Arg1)\""
+  },
+  Event_151202_ChoiceDesc2 = {
+    Text = "[rodear a dos] obtiene reliquia de plata\"(RelicConfig.Arg1)\"， infección\"(Skill.Arg2)\""
+  },
+  Event_151202_ChoiceDesc3 = {
+    Text = "[Escuchar a escondidas]obtener 25 el sigilo negro"
+  },
+  Event_151202_Desc = {
+    Text = "Dos aram vigilan la entrada de la fábrica.\nUno de ellos pasea desocupadamente e intenta hablar con el otro.\n\"Alguien dice que la señora Juliette está nuevamente contando los grupos que intentan atravesar el muro de tormenta.\"\n\"Espero no ser seleccionado.\""
+  },
+  Event_151202_Name = {
+    Text = "Conserje ocioso"
+  },
+  Event_151202_Tips1 = {
+    Text = "No poseo todavía la reliquia de plata"
+  },
+  Event_151203_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151203_Desc = {
+    Text = "El robot fue desmontado, y la verdad revelada.\nLa vida bulliciosa desaparece, dejándote la satisfacción de la verdad"
+  },
+  Event_151203_Name = {Text = "Olvido"},
+  Event_151204_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151204_Desc = {
+    Text = "Tus dedos tocan la estatua, sintiendo una inesperada suavidad en las hendiduras, siempre pensaste que era una ilusión"
+  },
+  Event_151204_Name = {
+    Text = "ensamblar restos"
+  },
+  Event_151205_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151205_Desc = {
+    Text = "Reúnes valor y lo miras fijamente.\nEl ojo gigante de la cortina se retuerce en una sonrisa siniestra, tu resistencia obstinada tambalea y se derrumba"
+  },
+  Event_151205_Name = {
+    Text = "Ojo mágico"
+  },
+  Event_151206_ChoiceDesc1 = {
+    Text = "[Cortar una mano]elegir 1 de 3 cartas de comando y obtener plegaria：\"(EnchantConfig.Arg1)\""
+  },
+  Event_151206_ChoiceDesc2 = {
+    Text = "[Consolarlos] elige 1 de 3 cartas de comando y obtiene el sello: «(EnchantConfig.Arg1)»"
+  },
+  Event_151206_Desc = {
+    Text = "Agitas la espada, cortándolos uno a uno.\nLa sangre salpica tu cuerpo, pero no lo notas.\nLas manos gritan de dolor y el pantano desaparece.\nUna semana después, los gritos en tus pesadillas cesan"
+  },
+  Event_151206_Name = {
+    Text = "Marisma Oscura"
+  },
+  Event_151207_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151207_Desc = {
+    Text = "No tienes tiempo para lamentarte, solo quieres salvar todo lo que se está desmoronando.\nSi te conviertes en una estrella, que seas un meteoro.\nMientras puedas iluminar el cielo nocturno, aunque caigas al final"
+  },
+  Event_151207_Name = {
+    Text = "Mirar furtivamente"
+  },
+  Event_151208_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151208_Desc = {
+    Text = "A pesar de su número, las sucias ratas poseen más coraje que fuerza.\nIntimidadas por tu postura resuelta, se dispersan presas del pánico."
+  },
+  Event_151208_Name = {
+    Text = "Enjambre de ratas hambrientas"
+  },
+  Event_151209_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151209_Desc = {
+    Text = "Sabes que debes seguir adelante, aunque tropieces y caigas"
+  },
+  Event_151209_Name = {
+    Text = "Dolor físico"
+  },
+  Event_151210_ChoiceDesc1 = {
+    Text = "[Continuar cayendo]gana aleatoriamente 1 carta de comando y recibe plegaria:\"(EnchantConfig.Arg1)\"，¿continuar cayendo?"
+  },
+  Event_151210_ChoiceDesc2 = {
+    Text = "[Retirarse]obtienes 25 el sigilo negro"
+  },
+  Event_151210_Desc = {
+    Text = "\"Tú\" te invita a adentrarte más.\nEn las profundidades de la espiral, el \"Tú\" del pasado y del futuro te envía 'regalos' de diferentes dimensiones."
+  },
+  Event_151210_Name = {
+    Text = "Abismo espiral"
+  },
+  Event_151211_ChoiceDesc1 = {
+    Text = "[Recoger la foto] Límite de creación –1, obtén la Creación de oro \"(RelicConfig.Arg1)\""
+  },
+  Event_151211_ChoiceDesc2 = {
+    Text = "[Observarlo] Límite de creación –2, obtén la Creación de oro \"(RelicConfig.Arg1)\", obtén la Creación de plata \"(RelicConfig.Arg2)\""
+  },
+  Event_151211_Desc = {
+    Text = "\"Entonces, registraste todo fielmente.\"\n\"Sí, la verdad está en el rollo de película.\"\nLa conversación se detuvo abruptamente, innumerables ojos invisibles se volvieron hacia ti, esperando tu juicio final"
+  },
+  Event_151211_Name = {Text = "Empeño"},
+  Event_151212_ChoiceDesc1 = {
+    Text = "[Salir]infectar\"(Skill.Arg1)\""
+  },
+  Event_151212_ChoiceDesc2 = {
+    Text = "[Salir]infectar\"(Skill.Arg1)\""
+  },
+  Event_151212_ChoiceDesc3 = {
+    Text = "[Salir]infectar\"(Skill.Arg1)\""
+  },
+  Event_151212_Desc = {
+    Text = "\"¡No! ¡Nos negamos! Ansiamos algo más... delicioso.\"\n\"¡Entonces será... tu sangre y tu carne!\"\nUn enjambre de ratas chilla, abalanzándose hacia ti.\nParece que un corazón bondadoso en exceso a veces puede traer más problemas que alivio."
+  },
+  Event_151212_Name = {
+    Text = "Enjambre de ratas hambrientas"
+  },
+  Event_151213_ChoiceDesc1 = {
+    Text = "[Paciencia ante la Agonía] Aumenta PV Max en Arg1"
+  },
+  Event_151213_ChoiceDesc2 = {
+    Text = "[Refutar el dolor] 1 Tarjeta de comando aleatoria obtiene Inscripción: \"(EnchantConfig.Arg1)\", infectar 1 \"(Skill.Arg2)\""
+  },
+  Event_151213_Desc = {
+    Text = "\"Nunca te importó la muerte de Liz. Nunca te importó nadie.\"\n\"Solo te importas tú misma... todos los que te rodean son meros instrumentos para tu viaje hacia la libertad y la paz.\"\n\"¿No es así... Guardián?\"\nEl susurro del Anunciador roza tu oído. Tu corazón se contrae; un agudo dolor se extiende por todo tu ser con sus palabras..."
+  },
+  Event_151213_Name = {
+    Text = "Propagación de agonía"
+  },
+  Event_151214_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151214_Desc = {
+    Text = "Se dividieron en dos grupos, tú y ramona a la izquierda, ryker a la derecha, atacando desde los flancos.\nLevantas la mano como señal, y ramona y ryker atacan juntos, dos guardias aram caen sin emitir sonido"
+  },
+  Event_151214_Name = {
+    Text = "Conserje ocioso"
+  },
+  Event_151215_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151215_Desc = {
+    Text = "Cualquier resistencia o intento de escudriñar el destino es inútil. Cierras los ojos en silencio, permitiendo que el destino te lleve adonde debes ir."
+  },
+  Event_151215_Name = {
+    Text = "Red de ataduras de vida"
+  },
+  Event_151216_ChoiceDesc1 = {
+    Text = "[Tomar foto] Grabar la Oración [(EnchantConfig.Arg1)] en 1 de 3 Tarjetas de comando.(Usos: 0/2)"
+  },
+  Event_151216_ChoiceDesc2 = {
+    Text = "[Cambiar de nuevo] Desarrolla el síntoma [(Skill.Arg1)] y cambia la Oración a grabar.(Usos: 1/2)"
+  },
+  Event_151216_Desc = {
+    Text = "Sientes un destello de inquietud ante el lente. ¿Quizás esta pose sería mejor? ¿O aquella?"
+  },
+  Event_151216_Name = {
+    Text = "Recuerdos del público"
+  },
+  Event_151217_ChoiceDesc1 = {
+    Text = "[Ignore] Destruir una Tarjeta de comando, y obtener 25 Marcas negras"
+  },
+  Event_151217_ChoiceDesc2 = {
+    Text = "[Read] Duplica 1 Carta del mazo, pero infecta con el síntoma[(Skill.Arg1)]"
+  },
+  Event_151217_Desc = {
+    Text = "Tap, tap, tap... Tap, tap, tap...\nEl rincón del bar está desierto; el fax suena con una cadencia nítida y rítmica, como una elegante sonata de piano."
+  },
+  Event_151217_Name = {
+    Text = "Telegrama dimensional"
+  },
+  Event_151218_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151218_Desc = {
+    Text = "La mariposa no se inmuta ante tus gestos.\nSigue persiguiendo tu palma con una quieta persistencia, y solo cuando alzas el brazo por última vez decide marcharse.\nUn destello de arrepentimiento te invade. Quizás... ¿deberías haberla escuchado?"
+  },
+  Event_151218_Name = {
+    Text = "Siesta de la mariposa"
+  },
+  Event_151219_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151219_Desc = {
+    Text = "\"No puedes escapar, nadie puede resistir el mal interior\"\nEl mal lucha por arrastrarte al abismo, pero el dolor sólo hace que tu mente sea más clara.\nEl mal no te posee, sólo eres tú mismo"
+  },
+  Event_151219_Name = {
+    Text = "Pensamiento Ilusorio"
+  },
+  Event_151220_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151220_Desc = {
+    Text = "\"¿Por qué no？\"\nAbrazando esos pensamientos aterradores, todos los problemas se resolverán, y ya no existirá la paradoja llamada \"ética\""
+  },
+  Event_151220_Name = {
+    Text = "Pensamiento Ilusorio"
+  },
+  Event_151221_ChoiceDesc1 = {
+    Text = "[Ignorar]Infectar\"(Skill.Arg1)\""
+  },
+  Event_151221_ChoiceDesc2 = {
+    Text = "[Darse la vuelta y marcharse]Despertar 1 cuerpo al azar"
+  },
+  Event_151221_Desc = {
+    Text = "El destino cruel yace a los pies del caminante, el camino es claro como un espejo, detrás se oye un leve crujido. \n¿Quién rompió el destino bajo sus pies? ¿Es una ilusión, una trampa, o solo un murmullo, una mentira...? \nAnte ti, una grieta se abre lentamente. \n<Italic: como si fuera a hundirse en el despertar de la Gnosis.>"
+  },
+  Event_151221_Name = {
+    Text = "Grieta reptante"
+  },
+  Event_151222_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151222_Desc = {
+    Text = "En el momento en que tocas la cuerda del Deseo, un dolor agudo surge desde lo más profundo de tu alma.\nTu miedo, debilidad, esperanza y agonía brotan, retorciéndose en un cordón ensangrentado que ata tus manos.\nEn ese instante, escuchas una voz que celebra con malicia.\n\"Alma bondadosa, serás recompensada... y maldecida.\""
+  },
+  Event_151222_Name = {
+    Text = "Deseo de ataduras"
+  },
+  Event_151223_ChoiceDesc1 = {
+    Text = "[Discutir con Ella] Destruir una Tarjeta de comando y recibir Arg1 Marcas negras"
+  },
+  Event_151223_ChoiceDesc2 = {
+    Text = "[Permanecer en silencio]"
+  },
+  Event_151223_Desc = {
+    Text = "\"¡Qué obra tan triste... Esa pobre chica fue abandonada por quien ella quería, hermanita?\"\nEn esa voz familiar, no percibes rastro de locura ni malicia. Es clara y melancólica, como un suave arroyo entre un bosque.\n\"La cantante, una hoja marchita que deriva indefensa, abandonada a los estragos del destino... ¡Qué alma tan lastimosa...\"\n\"Hermanita, si yo fuera la autora... ¿qué final debería escribirle?\""
+  },
+  Event_151223_Name = {
+    Text = "El Final de la Obra"
+  },
+  Event_151224_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151224_Desc = {
+    Text = [[
+Te inclinas y lo observas fijamente.
+Un destello de luz parpadea en tus ojos, como si quisiera decirte algo...]]
+  },
+  Event_151224_Name = {
+    Text = "El secreto del cristal"
+  },
+  Event_151225_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151225_Desc = {
+    Text = "A tu señal, Ryker golpeó la cabeza del guardia aram silencioso con un dado, y luego se acercó sigilosamente a otro que seguía parloteando. \n\"Oye, hermano, si esa tal señora Juliette es una estafadora, ¿qué harías?\"\n\"No sé qué hacer.\"\n Ryker sonrió con alegría, el guardia tembló, a punto de gritar, pero Ryker le cubrió la boca y la nariz."
+  },
+  Event_151225_Name = {
+    Text = "Conserje ocioso"
+  },
+  Event_151226_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151226_Desc = {
+    Text = "La curiosidad se enciende. Te mezclas entre la multitud y alzas la cabeza como ellos.\nNo hay nada allí, pero por razones desconocidas, te resistes a apartar la mirada. Deseas observar así, observar para siempre..."
+  },
+  Event_151226_Name = {
+    Text = "Mirar hacia arriba"
+  },
+  Event_151227_ChoiceDesc1 = {
+    Text = "[Tomar foto] Grabar la Oración [(EnchantConfig.Arg1)] en 1 de 3 Tarjetas de comando.(Usos: 0/2)"
+  },
+  Event_151227_ChoiceDesc2 = {
+    Text = "[Cambiar pose] Desarrolla el síntoma [(Skill.Arg1)] y cambia la Oración a grabar.(Usos: 2/2)"
+  },
+  Event_151227_Desc = {
+    Text = "Una solitaria cámara se alza sobre el escenario, su lente de un negro absoluto fija en ti como el críptico ojo compuesto forjado por una deidad mecánica.\n¡Este teatro ha estado vacío durante tanto tiempo... Bienvenido! ¡Bienvenido! ¡Ven, hazte una foto! ¡Es completamente gratis!\nLa cámara chilla de emoción. En este escenario abandonado, ella es la única protagonista."
+  },
+  Event_151227_Name = {
+    Text = "Recuerdos del público"
+  },
+  Event_151228_ChoiceDesc1 = {
+    Text = "[Recoger la foto] Elige 1 Creación de oro para reemplazarla por una Creación de plata aleatoria y aumenta el Límite de creación en +2"
+  },
+  Event_151228_ChoiceDesc2 = {
+    Text = "[observarlo]puedes obtener 25 el sigilo negro"
+  },
+  Event_151228_Desc = {
+    Text = "\"Entonces, registraste todo fielmente.\"\n\"Sí, la verdad está en el rollo de película.\"\nLa conversación se detuvo abruptamente, innumerables ojos invisibles se volvieron hacia ti, esperando tu juicio final"
+  },
+  Event_151228_Name = {
+    Text = "Casilla de reliquia"
+  },
+  Event_151229_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151229_Desc = {
+    Text = "Parte de la ira está hirviendo, pero las lágrimas siguen fluyendo hacia un pasado desconocido"
+  },
+  Event_151229_Name = {
+    Text = "Lágrimas del Pantano de las Almas"
+  },
+  Event_151230_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151230_Desc = {
+    Text = "\"Oye, hermano, si esa tal señora Juliette es una estafadora, ¿qué harías?\"\n\"No digas tonterías, desde que llegó Juliette, todo ha estado en orden. Si es una estafadora, ¿por qué ayudaría tanto a los aram?\"\nMientras charlaban, Ryker silenciosamente eligió la posición de emboscada, y dos dados volaron, derribando a los dos hombres al suelo."
+  },
+  Event_151230_Name = {
+    Text = "Conserje ocioso"
+  },
+  Event_151231_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151231_Desc = {
+    Text = "Actores desconocidos, pasos peligrosos... ¿qué importa? Nada puede ser peor que el destino mismo.\nExtiendes la mano y subes al escenario. Los títeres toman tu mano, haciéndote girar en un alegre baile.\nEscuchas los aplausos."
+  },
+  Event_151231_Name = {
+    Text = "Danza de tres"
+  },
+  Event_151232_ChoiceDesc1 = {
+    Text = "[moverse lentamente]Elige 1 de 3 cartas de comando para obtener un sello:\"(EnchantConfig.Arg1)\""
+  },
+  Event_151232_ChoiceDesc2 = {
+    Text = "[Acostarse]elegir 1 de 3 cartas de comando y obtener oración：\"(EnchantConfig.Arg1)\""
+  },
+  Event_151232_Desc = {
+    Text = "\"Cuando te encuentres con un pantano, no luches en absoluto.\"\nRecuerdas esta regla de supervivencia y te mantienes inmóvil como una estatua de Isla de Pascua. \nCinco minutos, diez minutos, una hora... finalmente, el lodo negro perdió la paciencia y desapareció de tus pies."
+  },
+  Event_151232_Name = {
+    Text = "Marisma Oscura"
+  },
+  Event_151233_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151233_Desc = {
+    Text = "Bajas la cabeza, recogiendo fragmentos de yeso, reconstruyéndola poco a poco, su cuerpo toma forma bajo tus manos"
+  },
+  Event_151233_Name = {
+    Text = "ensamblar restos"
+  },
+  Event_151234_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151234_Desc = {
+    Text = "Te obligaste a concentrarte en la crisis frente a ti, exigiéndote ignorar el dolor"
+  },
+  Event_151234_Name = {
+    Text = "Dolor físico"
+  },
+  Event_151235_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151235_Desc = {
+    Text = "Parte de la tristeza se evapora, pero las lágrimas siguen fluyendo sin cesar hacia el pasado místico."
+  },
+  Event_151235_Name = {
+    Text = "Lágrimas del Pantano de las Almas"
+  },
+  Event_151236_ChoiceDesc1 = {
+    Text = "[Salir]si el número de despertadores es menor a 3, obtiene reliquia de plata\"(RelicConfig.Arg1)\""
+  },
+  Event_151236_ChoiceDesc2 = {
+    Text = "[Irse] Cuando la cantidad de Despertados que hayan alcanzado el Despertar sea de al menos 3, obtén la Creación de oro \"(RelicConfig.Arg1)\""
+  },
+  Event_151236_Desc = {
+    Text = "No hiciste caso a la huella y seguiste adelante.\n<Italic: qué tan pesado es el despertar del conocimiento>, la huella se expandió y retorció con tus pasos, como si de cualquier grieta pudiera surgir una mano y arrastrarte hacia lo profundo"
+  },
+  Event_151236_Name = {
+    Text = "Grieta reptante"
+  },
+  Event_151237_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151237_Desc = {
+    Text = "Tus dedos tocan la familiar llave de plata, el núcleo de toda luz.\nEs la esencia de tu vida, el símbolo de tu destino.\nRecuerdos pasan ante tus ojos.\nTus elecciones están firmemente ligadas a las del mundo.\nTu destino está entrelazado con el de muchos otros"
+  },
+  Event_151237_Name = {
+    Text = "Mirar furtivamente"
+  },
+  Event_151238_ChoiceDesc1 = {
+    Text = "[Salir]obtiene 25 sigilos negros"
+  },
+  Event_151238_Desc = {
+    Text = "Tu frialdad decepciona al dueño de la voz, el agua se ondula levemente y luego se calma"
+  },
+  Event_151238_Name = {
+    Text = "Voces del más allá"
+  },
+  Event_151239_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151239_Desc = {
+    Text = "Los sonidos y los guiones se abren paso en tu mente como un enjambre. Contienes la respiración, purgando la estática inútil de tu conciencia.\nIgnorar es mucho más arduo que leer, y sin embargo, lo has logrado."
+  },
+  Event_151239_Name = {
+    Text = "Telegrama dimensional"
+  },
+  Event_151240_ChoiceDesc1 = {
+    Text = "[respirar] obtiene reliquia de plata\"(RelicConfig.Arg1)\"， infección\"(Skill.Arg2)\""
+  },
+  Event_151240_ChoiceDesc2 = {
+    Text = "[contraataque] obtiene reliquia de oro\"(RelicConfig.Arg1)\"， infección\"(Skill.Arg2)\"，\"(Skill.Arg3)\""
+  },
+  Event_151240_ChoiceDesc3 = {
+    Text = "[Luchar]Gana 25 el sigilo negro"
+  },
+  Event_151240_Desc = {
+    Text = "Un grupo de agentes del comité te bloquea el camino con pasos apresurados.\n\"Por favor, coopera con nuestra investigación.\"\nUna voz fría y maliciosa.\nCon un chapoteo, rompen la superficie tranquila del agua y te arrojan a un estanque profundo"
+  },
+  Event_151240_Name = {
+    Text = "Sumérgete en el abismo"
+  },
+  Event_151241_ChoiceDesc1 = {
+    Text = "[Salir]obtener creación\"(RelicConfig.Arg1)\"，infectar\"(Skill.Arg2)\""
+  },
+  Event_151241_Desc = {
+    Text = "\"¡No puedo morir! ¡Todavía no!\"\nLa montaña llora; la montaña se lamenta. En su codicia insaciable, ha devorado su propio mañana."
+  },
+  Event_151241_Name = {
+    Text = "Secreto de la Montaña"
+  },
+  Event_151242_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151242_Desc = {
+    Text = "Con un movimiento rápido y decisivo, las manos quedan inertes.\nPero no pasas por alto el último suspiro del otro.\nAl fin, está libre de sus deseos interminables."
+  },
+  Event_151242_Name = {
+    Text = "Deseo de ataduras"
+  },
+  Event_151243_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151243_Desc = {
+    Text = [[
+Cierras los ojos y lo percibes con cuidado.
+Un destello de luz parpadea en tu conciencia, como si quisiera decirte algo...]]
+  },
+  Event_151243_Name = {
+    Text = "El secreto del cristal"
+  },
+  Event_151244_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151244_Desc = {
+    Text = "La curiosidad te empuja a mirar dentro de la Piscina de Sombras.  \nEsas imágenes están empapadas en un rojo vívido, y el pecador cubierto de manchas oscuras, tiene sorprendentemente el mismo rostro que tú"
+  },
+  Event_151244_Name = {
+    Text = "Casilla de reliquia"
+  },
+  Event_151245_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151245_Desc = {
+    Text = "En el instante en que la carta se desvaneció en el reino secreto, escuchaste una exclamación apremiante.\n\"Gardian del secreto, si sientes alguna molestia, por favor házmelo saber sin falta.\nComo tu compañero, no escatimaré esfuerzos para ayudarte\"."
+  },
+  Event_151245_Name = {
+    Text = "Confesión unilateral"
+  },
+  Event_151246_ChoiceDesc1 = {
+    Text = "[Discutir con Ella] Destruir una Tarjeta de comando y recibir Arg1 Marcas negras"
+  },
+  Event_151246_ChoiceDesc2 = {
+    Text = "[Permanecer en silencio]"
+  },
+  Event_151246_Desc = {
+    Text = "\"Un final feliz está bien, pero esa alegría hueca nunca podrá tocar los corazones del público...\"\nLa dramaturga cierra los ojos en contemplación. Está insatisfecha con esta conclusión."
+  },
+  Event_151246_Name = {
+    Text = "El Final de la Obra"
+  },
+  Event_151247_ChoiceDesc1 = {
+    Text = "[Recoger la foto]"
+  },
+  Event_151247_ChoiceDesc2 = {
+    Text = "[Observarlo]"
+  },
+  Event_151247_Desc = {
+    Text = "\"Entonces, registraste todo fielmente.\"\n\"Sí, la verdad está en el rollo de película.\"\nLa conversación se detuvo abruptamente, innumerables ojos invisibles se volvieron hacia ti, esperando tu juicio final"
+  },
+  Event_151247_Name = {
+    Text = "Cartomancia"
+  },
+  Event_151248_ChoiceDesc1 = {Text = "[Salir]"},
+  Event_151248_Desc = {
+    Text = "El robot fue desmontado, y la verdad revelada.\nLa vida bulliciosa desaparece, dejándote la satisfacción de la verdad"
+  },
+  Event_151248_Name = {Text = "Empeño"},
+  Event_151499_ChoiceDesc1 = {
+    Text = "[Recibir la Bendición] Al inicio de la batalla, añade 1 \"Fruta Proteica\" aleatoria a tu mazo."
+  },
+  Event_151499_Desc = {
+    Text = "Descripción provisional del evento"
+  },
+  Event_151499_Name = {
+    Text = "Texto temporal"
   },
   Event_20778_ChoiceDesc1 = {
     Text = "[Déjaselo a ella]Todos los despertados recuperan Arg1 de locura"
@@ -4343,7 +5637,7 @@ En ese momento, te das cuenta de que "N" ha desaparecido.]]
   },
   Event_22187_ChoiceDesc1 = {Text = "[Salir]"},
   Event_22187_Desc = {
-    Text = "Un destello de luz plateada pasa frente a tus ojos, un viento sordo se lleva todos los sonidos"
+    Text = "Una cortina de luz plateada brilló ante tus ojos, y un viento sordo se llevó todo sonido."
   },
   Event_22187_Name = {
     Text = "Pensamiento Ilusorio"
@@ -4416,7 +5710,7 @@ En ese momento, te das cuenta de que "N" ha desaparecido.]]
   },
   Event_22295_ChoiceDesc1 = {Text = "[Salir]"},
   Event_22295_Desc = {
-    Text = "El papel de carta se desvaneció en el dominio secreto y escuchaste un grito urgente.\n\"Guardián del Secreto, si te sientes mal, por favor házmelo saber.\nComo tu compañero, haré todo lo posible para ayudarte.\""
+    Text = "En el instante en que la carta se desvaneció en el reino secreto, escuchaste una exclamación apremiante.\n\"Gardian del secreto, si sientes alguna molestia, por favor házmelo saber sin falta.\nComo tu compañero, no escatimaré esfuerzos para ayudarte\"."
   },
   Event_22295_Name = {
     Text = "Confesión unilateral"
@@ -4773,7 +6067,7 @@ En ese momento, te das cuenta de que "N" ha desaparecido.]]
   },
   Event_35908_ChoiceDesc1 = {Text = "[Salir]"},
   Event_35908_Desc = {
-    Text = "Con la concentración de la conciencia y la calma interna, las caóticas ilusiones comienzan a disolverse lentamente, finalmente retrocediendo como las olas. \n Al final, el ruido en tu cerebro también desaparece sin dejar rastro—solo, ¿cuánto echarás de menos? No puedes saberlo."
+    Text = "A medida que la mente se enfoca y el caos interior disminuye, las ilusiones caóticas comienzan a disolverse lentamente, retrocediendo como la marea.\nAl final, el ruido en el cerebro se desvanece sin dejar rastro, pero ¿cuánto te perderás? Sigue siendo una incógnita."
   },
   Event_35908_Name = {
     Text = "Advertencia futura"
@@ -5886,7 +7180,7 @@ Un juego eterno sin fin]]
     Text = "[Recuerdos tenues]mejora todas las plegarias de conjunto en la baraja a plegarias avanzadas"
   },
   Event_47464_Desc = {
-    Text = "Ella deambula por la playa del mar de la conciencia. \n El dobladillo de las olas lame sus pies, trayendo recuerdos dispersos a la orilla. \n Algunos brillan, otros son apagados, y algunos huelen a la temporada de lluvias en Londinium. \n ¿Cuál de esos recuerdos eliges recoger? Ella deambula por la playa del mar de la conciencia."
+    Text = "Ella deambula por la playa del Mar de la Conciencia.\nEl borde de las olas lame sus pies, llevando recuerdos dispersos a la orilla.\nAlgunos son brillantes, otros son tenues y otros llevan el aroma de la temporada de lluvias de Lentinién.\n¿Qué recuerdo elegirás recoger? Ella deambula por la playa del Mar de la Conciencia."
   },
   Event_47464_Name = {
     Text = "\"Fusión Principal\""
@@ -7258,7 +8552,7 @@ Escuchas que las campanas del reino de dios ya han sonado]]
     Text = "Ceremonia de ingreso"
   },
   Event_59527_ChoiceDesc1 = {
-    Text = "Elige una carta para comprender la oración \"Lex Nous\". \"Lex Nous\": Al jugar, roba 2 cartas; su costo aritmético se reduce al costo real de la carta de oración, válido solo una vez por batalla."
+    Text = "Elige una carta para comprender el principio de la sabiduría en la plegaria"
   },
   Event_59527_Desc = {
     Text = "La marca que simboliza el conocimiento está grabada en tu documento.\nLos pensamientos de tawil fluyen en tu mente. En esa infinitud de posibilidades, te diriges hacia el único camino correcto"
@@ -7267,7 +8561,7 @@ Escuchas que las campanas del reino de dios ya han sonado]]
     Text = "Ceremonia de ingreso"
   },
   Event_59528_ChoiceDesc1 = {
-    Text = "Elige una carta para comprender la oración \"Lex Volis\". \"Lex Volis\": Al jugar, descarta todas las cartas excepto las de este despertador, gana 5 cartas aleatorias que no son de despertador, válido solo una vez por batalla."
+    Text = "Elige una Carta para comprender la Oración \"Lex Volis\". \"Lex Volis\": Tras Jugar, descarta todas las cartas excepto este Cuerpo Despertado, y obtén 5 cartas aleatorias que no sean Cuerpo Despertado. Este efecto solo se activa una vez por batalla."
   },
   Event_59528_Desc = {
     Text = "La marca que simboliza el placer está grabada en tu documento.\nA través de la marca, N te observa. Él espera que le traigas un resultado que nunca se ha enunciado"
@@ -7276,7 +8570,7 @@ Escuchas que las campanas del reino de dios ya han sonado]]
     Text = "Ceremonia de ingreso"
   },
   Event_59529_ChoiceDesc1 = {
-    Text = "Elige una carta para comprender el orison \"Lex Genis\". \"Lex Genis\": Al jugar, gana 3 copias originales adicionales con \"Retener\" y \"Consume,\" válido solo una vez por batalla."
+    Text = "Elige una Carta para comprender la Oración \"Lex Genis\". \"Lex Genis\": Al Jugar, obtén 3 Copias Base adicionales con \"Retener\" y \"Agotar\", efectivo solo una vez por batalla."
   },
   Event_59529_Desc = {
     Text = "La marca que simboliza la procreación está grabada en tu documento.\nThais deposita sus esperanzas en ti, coexistirá contigo en todos los mundos"
@@ -7925,7 +9219,7 @@ No hay palabras entre ustedes, pero su cola se levanta alta]]
   },
   Event_59635_ChoiceDesc1 = {Text = "[Salir]"},
   Event_59635_Desc = {
-    Text = "El aire en los alvéolos desaparece gradualmente, intentas respirar bajo el agua.\nQué acto tan tonto, pero lo lograste.\nTus alvéolos se llenan de nuevo, puedes respirar libremente.\nPero, ¿qué estás inhalando?"
+    Text = "El aire de tus alvéolos desaparece gradualmente; intentas respirar bajo el agua.\nQué acto tan absurdo, pero lo lograste.\nTus alvéolos vuelven a llenarse y puedes respirar libremente.\nPero ¿qué es exactamente lo que inhalas sin cesar?"
   },
   Event_59635_Name = {
     Text = "Sumérgete en el abismo"
@@ -9390,7 +10684,7 @@ Levantaste la cabeza, como un punto mirando las estrellas]]
     Text = "Pasillo secreto"
   },
   Event_6927_ChoiceDesc1 = {
-    Text = "[Infectar\"(Skill.Arg1)\", obtener creación:\"(RelicConfig.Arg2)\"]"
+    Text = "[Infectar \"(Skill.Arg1),\" obtener Reliquia: \"(RelicConfig.Arg2)\"]"
   },
   Event_6927_ChoiceDesc2 = {
     Text = "[elige 1 de 3 cartas de comando, obtén plegaria:\"(EnchantConfig.Arg1)\"]"
@@ -10720,7 +12014,7 @@ El hombre se aparta, dejando un camino libre]]
     Text = "[Están buscando algo]Copia una carta del mazo, infecta con\"(Skill.Arg1)\""
   },
   Event_7065_Desc = {
-    Text = "¿Por qué los Portadores de linternas aparecieron repentinamente en la Villa de Lai? Hay demasiados misterios aquí. \n El Perro del infierno Cerbero, el director del manicomio de Rai, Francis, la Asociación de escultores, la Iglesia de la Linterna... \n Debe haber alguna fuente que los reúne en este pequeño pueblo que no es muy próspero. \n La máquina de escribir comenzó a escupir tinta automáticamente, como si te invitara a escribir algo."
+    Text = "¿Por qué aparecieron los Portadores de linternas en Rye? Hay demasiados misterios aquí.\nEl Sabueso infernal Cerbero, Francis, el director del Sanatorio Rye, la Asociación de Escultores, el Santuario de los Portadores de Luz...\nDebe haber una fuente que los trajo a todos a este pueblo desolado.\nLa máquina de escribir de repente escupe tinta negra, como instándote a escribir algo."
   },
   Event_7065_Name = {
     Text = "Método de Entrada Misterioso"
@@ -11178,7 +12472,7 @@ El hombre se aparta, dejando un camino libre]]
     Text = "[Dejar en el cajón]obtener 25 el sigilo negro"
   },
   Event_7112_Desc = {
-    Text = "En el segundo cajón a la derecha del escritorio, había un núcleo de plata solitario. Al tocarlo suavemente, escuchaste el rugido de la tormenta, el crujido de la nieve y el lamento de una flauta"
+    Text = "En el segundo cajón del lado derecho de tu escritorio yace un solitario Núcleo de plata. Al tocarlo, escuchas el aullido de las tormentas, el quebrarse de los copos de nieve y el lamento de una flauta..."
   },
   Event_7112_Name = {
     Text = "Núcleo de plata solitario"
@@ -11392,7 +12686,7 @@ Es tan azul como una enfermedad]]
   },
   Event_7134_ChoiceDesc1 = {Text = "[Salir]"},
   Event_7134_Desc = {
-    Text = "Ese cuerpo mutilado, con sus ojos pálidos, giró lentamente para mirarte mientras te alejabas, mostrando una sonrisa desolada"
+    Text = "Las pálidas pupilas de aquel cuerpo mutilado se movieron lentamente, observando cómo te alejabas, y esbozaron una sonrisa lúgubre."
   },
   Event_7134_Name = {
     Text = "ensamblar restos"
@@ -11480,7 +12774,7 @@ Es tan azul como una enfermedad]]
     Text = "[Salir]obtiene elección de 3 para 1 de reliquia de plata, infecta\"(Skill.Arg1)\""
   },
   Event_7144_Desc = {
-    Text = "El rostro de la chica es tan sereno como la luz de la luna, no te responde, pero levanta su brújula con manos temblorosas, como si le costara la vida"
+    Text = "El rostro de la chica es tan sereno como la luz de la luna esta noche. No te responde, pero levanta en alto la brújula que tiene en la mano; está temblando, como si alzar la pequeña brújula hubiera agotado todas sus fuerzas."
   },
   Event_7144_Name = {
     Text = "niña de vestido blanco"
@@ -15130,7 +16424,7 @@ El amor siempre es recompensado]]
     Text = "Marisma Oscura"
   },
   Event_7486_ChoiceDesc1 = {
-    Text = "[Luchar]Infectar\"(Skill.Arg1)\"、recibir reliquia de plata\"(RelicConfig.Arg2)\""
+    Text = "[Luchar] Obtén la Creación de plata \"(RelicConfig.Arg2),\" pero desarrolla \"(Skill.Arg1)\"."
   },
   Event_7486_ChoiceDesc2 = {
     Text = "[Rendir]infectar\"(Skill.Arg1)\"，obtener reliquia de plata\"(RelicConfig.Arg2)\""
@@ -15773,7 +17067,7 @@ Atravesar la puerta infinita, desde un lugar inalcanzable, se escucha la voz de 
     Text = "[Salir]si el número de despertadores es menor a 3, obtiene reliquia de plata\"(RelicConfig.Arg1)\""
   },
   Event_7549_ChoiceDesc2 = {
-    Text = "[Salir]si el número de despertadores despiertos es al menos 3, obtiene reliquia de oro\"(RelicConfig.Arg1)\""
+    Text = "[Irse] Cuando la cantidad de Despertados que hayan alcanzado el Despertar sea de al menos 3, obtén la Creación de oro \"(RelicConfig.Arg1)\""
   },
   Event_7549_Desc = {
     Text = "No hiciste caso a la huella y seguiste adelante.\n<Italic: qué tan pesado es el despertar del conocimiento>, la huella se expandió y retorció con tus pasos, como si de cualquier grieta pudiera surgir una mano y arrastrarte hacia lo profundo"
@@ -16171,7 +17465,7 @@ Pero parece enfurecida, la grieta se expande y serpentea con cada paso, como si 
   },
   Event_7594_ChoiceDesc1 = {Text = "[Salir]"},
   Event_7594_Desc = {
-    Text = "<Bold:Museo de Cera Rogers\nCalle Southwark 44, Ciudad de Lentinianta@2\nHorario de visita: 21:00-6:00\nÚltima entrada a las 3:00 (cerrado los fines de semana)\n\n<Bold:Exposición actual\nVladimir@2:\nLa filosofía de la sonrisa"
+    Text = "<Bold>Museo de Cera Rogers\nCalle Southwark 44, Ciudad de Lentinianta@2\nHorario de visita: 21:00-6:00\nÚltima entrada a las 3:00 (cerrado los fines de semana)\n\n<Bold>Exposición actual\nVladimir@2:\nLa filosofía de la sonrisa"
   },
   Event_7594_Name = {
     Text = "Risas en la oscuridad"
@@ -16227,7 +17521,7 @@ Pero parece enfurecida, la grieta se expande y serpentea con cada paso, como si 
     Text = "[Sátiralo] infecta «(Skill.Arg1)», reimprime aleatoriamente"
   },
   Event_7600_Desc = {
-    Text = "Jenkins dijo: ¡Johnny! Eres realmente... muy diferente a como eras antes, en todos los aspectos. \n Tú dijiste: Eres realmente una mente trabajadora y ambiciosa. \n La mente se retorció un poco, visiblemente muy feliz. \n La mente dijo: ¡Vamos! Dado que ustedes reconocen tanto mis logros actuales, les otorgaré todo lo que he aprendido en mi vida..."
+    Text = "Jenkin dijo: \"¡Johnny! Realmente eres... diferente a como eras antes, en todos los sentidos\".\nDijiste: \"De verdad eres un cerebro diligente y ambicioso\".\nEl cerebro se retorció y se meneó un poco, claramente muy complacido.\nEl cerebro dijo: \"¡Vamos! Ya que aprecias mis logros, te transmitiré todo el conocimiento de mi vida...\""
   },
   Event_7600_Name = {
     Text = "Cerebro filosófico"
@@ -16980,7 +18274,7 @@ Pero parece enfurecida, la grieta se expande y serpentea con cada paso, como si 
   },
   Event_80638_ChoiceDesc1 = {Text = "[Salir]"},
   Event_80638_Desc = {
-    Text = "\"...\"\n\"..........\"\n\"............\"\nLa sombra tiembla y se funde repentinamente en tu cuerpo.\n«Amigo, adelante, para proteger lo que más valoras.»\n«Aunque ya hemos desaparecido, aún deseamos dedicarte nuestra última bendición.»"
+    Text = "\"...\"\n\"......\"\n\".........\"\nLa sombra tiembla de repente y se funde en tu cuerpo.\n\"Amigo, avanza para proteger tus cosas más preciadas\".\n\"Aunque ya hayamos fallecido, aún estamos dispuestos a ofrecer nuestra última bendición... por tu sueño\"."
   },
   Event_80638_Name = {
     Text = "Hombre hueco"
@@ -17489,7 +18783,7 @@ En la oscuridad, ves un fuego codicioso.]]
     Text = "Degustando Delicias"
   },
   Event_91509_ChoiceDesc1 = {
-    Text = "[Encender]infección\"(Skill.Arg1)\", obtén una reliquia de plata\"(RelicConfig.Arg2)\""
+    Text = "[Encender] Obtén la Creación de plata \"(RelicConfig.Arg2),\" pero desarrolla \"(Skill.Arg1)\"."
   },
   Event_91509_ChoiceDesc2 = {
     Text = "[Esperar]infección\"(Skill.Arg1)\", obtén una reliquia de plata\"(RelicConfig.Arg2)\""

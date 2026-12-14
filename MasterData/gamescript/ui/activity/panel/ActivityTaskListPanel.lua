@@ -38,8 +38,7 @@ function ActivityTaskListPanel:OnBind(binder)
       return CommonDefine.Z1ButtonState.Unclickable
     end
   end, function()
-    do return LT.Text end
-    return LT.Text, "DispatchReceiveAll"
+    return LT.Text("DispatchReceiveAll")
   end)
 end
 

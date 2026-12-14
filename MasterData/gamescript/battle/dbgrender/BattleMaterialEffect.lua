@@ -459,23 +459,17 @@ end
 
 function BattleMaterialEffect:GetMatValue(propId, pType, mat)
   if pType == PType.Color then
-    do return mat.GetColor, mat end
-    return mat.GetColor, mat, propId
+    return mat:GetColor(propId)
   elseif pType == PType.Float then
-    do return mat.GetFloat, mat end
-    return mat.GetFloat, mat, propId
+    return mat:GetFloat(propId)
   elseif pType == PType.Enum then
-    do return mat.GetFloat, mat end
-    return mat.GetFloat, mat, propId
+    return mat:GetFloat(propId)
   elseif pType == PType.Tex then
-    do return mat.GetTexture, mat end
-    return mat.GetTexture, mat, propId
+    return mat:GetTexture(propId)
   elseif pType == PType.Key then
-    do return mat.GetFloat, mat end
-    return mat.GetFloat, mat, propId
+    return mat:GetFloat(propId)
   elseif pType == PType.Vector then
-    do return mat.GetVector, mat end
-    return mat.GetVector, mat, propId
+    return mat:GetVector(propId)
   end
   return nil
 end
@@ -523,9 +517,11 @@ function BattleMaterialEffect:GetStaticData(effectType, mat, notTexture)
     self:SetProperty(p, PropId.E_OutlineKey, PType.Enum, mat)
     self:SetProperty(p, PropId.E_OutlineColorKey, PType.Enum, mat)
     self:SetProperty(p, PropId.F_OutLineWidth, PType.Float, mat)
+    self:SetProperty(p, PropId.F_MaskY, PType.Float, mat)
     if needSetTexture then
       self:SetProperty(p, PropId.T_GoldenBodyGlow, PType.Tex, mat)
       table.insert(p[PropId.T_GoldenBodyGlow], TexPath.VajraBodyTex)
+      self:SetProperty(p, PropId.V_GoldenBodyGlow_ST, PType.Vector, mat)
     end
   else
     for k, v in pairs(PropId) do

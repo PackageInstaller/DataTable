@@ -93,8 +93,7 @@ function BattleCmdParser:GetValueByCmd(cmdStr)
   if not result then
     return 0
   end
-  do return table.unpack end
-  return table.unpack, ret
+  return table.unpack(ret)
 end
 
 function BattleCmdParser:GetValueListByCmd(cmdStr)
@@ -117,20 +116,16 @@ end
 
 local ApiType = {
   [bc.ApiType.TARGET] = function(parser, key)
-    do return parser.GenerateTargetsExp, parser end
-    return parser.GenerateTargetsExp, parser, key
+    return parser:GenerateTargetsExp(key)
   end,
   [bc.ApiType.CARD_DECK] = function(parser, key)
-    do return parser.GenerateCardDeckExp, parser end
-    return parser.GenerateCardDeckExp, parser, key
+    return parser:GenerateCardDeckExp(key)
   end,
   [bc.ApiType.STASTICS] = function(parser, key)
-    do return parser.GenerateStasticsExp, parser end
-    return parser.GenerateStasticsExp, parser, key
+    return parser:GenerateStasticsExp(key)
   end,
   [bc.ApiType.KEEPER_SKILL] = function(parser, key)
-    do return parser.GenerateKeeperSkillExp, parser end
-    return parser.GenerateKeeperSkillExp, parser, key
+    return parser:GenerateKeeperSkillExp(key)
   end,
   [bc.ApiType.FORMULA] = function(parser, key)
     local DT = parser.battleEngine.battleDT
@@ -140,31 +135,27 @@ local ApiType = {
     return formulaValue
   end,
   [bc.ApiType.CMD_MEMBER] = function(parser, key)
-    do return parser.GetMemberValue, parser end
-    return parser.GetMemberValue, parser, key
+    return parser:GetMemberValue(key)
   end,
   [bc.ApiType.STR_VALUE] = function(_, key)
     return key
   end,
   [bc.ApiType.GLOBAL_VALUE] = function(parser, key)
-    do return parser.GetGlobalValue, parser end
-    return parser.GetGlobalValue, parser, key
+    return parser:GetGlobalValue(key)
   end,
   [bc.ApiType.GLOBAL_FUNC] = function(parser, key)
     if not parser[key] then
       parser.battleEngine:Error("函数变量" .. key .. "未定义")
       return key
     end
-    do return System.fn, parser end
-    return System.fn, parser, parser[key], key, "未定义"
+    return System.fn(parser, parser[key])
   end,
   [bc.ApiType.FUNC] = function(parser, key)
     if not parser[key] then
       parser.battleEngine:Error("函数变量" .. key .. "未定义")
       return key
     end
-    do return System.fn, parser end
-    return System.fn, parser, parser[key], key, "未定义"
+    return System.fn(parser, parser[key])
   end,
   [bc.ApiType.FUNC_ATTR] = function(_, key)
     return key
@@ -200,8 +191,7 @@ function BattleCmdParser:EnvMetaFunc(_, key)
     return key
   end
   if ApiType[apiCfg.ApiType] then
-    do return ApiType[apiCfg.ApiType], self end
-    return ApiType[apiCfg.ApiType], self, key, key, "找不到", nil
+    return ApiType[apiCfg.ApiType](self, key)
   end
   self.battleEngine:Error("指令变量" .. key .. "找不到 ApiType=" .. apiCfg.ApiType)
   return key
@@ -286,11 +276,9 @@ function BattleCmdParser:RandomTarget(targetList, num)
     return randList
   end
   if "targets_exp" == originType then
-    do return BattleCmdTargetsExp, self end
-    return BattleCmdTargetsExp, self, randList, nil, table.insert, randList, tmpList[i]
+    return BattleCmdTargetsExp(self, randList)
   elseif "card_list_exp" == originType then
-    do return BattleCmdCardListExp, self end
-    return BattleCmdCardListExp, self, randList, nil, table.insert, randList, tmpList[i]
+    return BattleCmdCardListExp(self, randList)
   end
   return randList
 end
@@ -346,20 +334,17 @@ local GlobalValueFunc = {
     return state.data.changedLayer
   end,
   CurBoutNum = function(parser)
-    do return parser.battleEngine.boutMgr.GetBoutNum end
-    return parser.battleEngine.boutMgr.GetBoutNum, parser.battleEngine.boutMgr
+    return parser.battleEngine.boutMgr:GetBoutNum()
   end,
   MonsterNum = function(parser)
     return #parser.battleEngine.roleMgr:GetAliveRoleListByCamp(bc.BattleCamp.Camp2)
   end,
   BattleType = function(parser)
-    do return parser.battleEngine.GetBattleType end
-    return parser.battleEngine.GetBattleType, parser.battleEngine
+    return parser.battleEngine:GetBattleType()
   end,
   TeamLevel = function(parser)
     local player = parser.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
-    do return player.GetTeamLevel end
-    return player.GetTeamLevel, player
+    return player:GetTeamLevel()
   end,
   IsDimensionBout = function(parser)
     if parser.battleEngine.boutMgr.isExtraBout then
@@ -373,78 +358,63 @@ local GlobalValueFunc = {
   end,
   [BP.dimension_slot] = function(parser)
     local player = parser.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
-    do return player.GetProperty, player end
-    return player.GetProperty, player, BP.dimension_slot
+    return player:GetProperty(BP.dimension_slot)
   end,
   [BP.energy] = function(parser)
     local casterCamp = parser:GetCasterCamp()
     local player = parser.battleEngine.roleMgr:GetPlayer(casterCamp)
-    do return player.GetProperty, player end
-    return player.GetProperty, player, BP.energy
+    return player:GetProperty(BP.energy)
   end,
   [BP.max_energy] = function(parser)
     local casterCamp = parser:GetCasterCamp()
     local player = parser.battleEngine.roleMgr:GetPlayer(casterCamp)
-    do return player.GetProperty, player end
-    return player.GetProperty, player, BP.max_energy
+    return player:GetProperty(BP.max_energy)
   end,
   money = function(parser)
-    do return parser.battleEngine.GetCurMoney end
-    return parser.battleEngine.GetCurMoney, parser.battleEngine
+    return parser.battleEngine:GetCurMoney()
   end,
   [BP.tentacle_dmg] = function(parser)
     local casterCamp = parser:GetCasterCamp()
     local player = parser.battleEngine.roleMgr:GetPlayer(casterCamp)
-    do return player.GetTentacleDamage end
-    return player.GetTentacleDamage, player
+    return player:GetTentacleDamage()
   end,
   [BP.tentacle_dmg_show] = function(parser)
     local casterCamp = parser:GetCasterCamp()
     local player = parser.battleEngine.roleMgr:GetPlayer(casterCamp)
-    do return player.GetShowTentacleDamage end
-    return player.GetShowTentacleDamage, player
+    return player:GetShowTentacleDamage()
   end,
   [BP.max_tentacle_count] = function(parser)
     local player = parser.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
-    do return player.GetProperty, player end
-    return player.GetProperty, player, BP.max_tentacle_count
+    return player:GetProperty(BP.max_tentacle_count)
   end,
   [BP.tentacle_count] = function(parser)
     local player = parser.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
-    do return player.GetProperty, player end
-    return player.GetProperty, player, BP.tentacle_count
+    return player:GetProperty(BP.tentacle_count)
   end,
   [BP.scarlet_blood_count] = function(parser)
     local player = parser.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
-    do return player.GetProperty, player end
-    return player.GetProperty, player, BP.scarlet_blood_count
+    return player:GetProperty(BP.scarlet_blood_count)
   end,
   [BP.max_scarlet_blood_count] = function(parser)
     local player = parser.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
-    do return player.GetProperty, player end
-    return player.GetProperty, player, BP.max_scarlet_blood_count
+    return player:GetProperty(BP.max_scarlet_blood_count)
   end,
   TeamAtk = function(parser)
     local player = parser.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
-    do return player.GetTeamAtk end
-    return player.GetTeamAtk, player
+    return player:GetTeamAtk()
   end,
   BoutNum = function(parser)
-    do return parser.battleEngine.boutMgr.GetBoutNum end
-    return parser.battleEngine.boutMgr.GetBoutNum, parser.battleEngine.boutMgr
+    return parser.battleEngine.boutMgr:GetBoutNum()
   end,
   TeamOccMaster = function(parser)
     local player = parser.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
-    do return player.GetTeamOccMaster end
-    return player.GetTeamOccMaster, player
+    return player:GetTeamOccMaster()
   end,
   StageStar = function(parser)
-    do return parser.battleEngine.GetStageStar end
-    return parser.battleEngine.GetStageStar, parser.battleEngine
+    return parser.battleEngine:GetStageStar()
   end,
   CurCamp = function(parser)
-    do return parser.battleEngine.boutMgr.GetCurCamp end
-    return parser.battleEngine.boutMgr.GetCurCamp, parser.battleEngine.boutMgr
+    return parser.battleEngine.boutMgr:GetCurCamp()
   end,
   PVPTeam1 = function(parser)
     if parser.battleEngine.boutMgr.initCamp == bc.BattleCamp.Camp1 then
@@ -472,12 +442,10 @@ local GlobalValueFunc = {
     return #player.unlockedKeeperSkillList
   end,
   LockAwakenCardCount = function(parser)
-    do return parser.battleEngine.GetLockAwakenCardCount end
-    return parser.battleEngine.GetLockAwakenCardCount, parser.battleEngine
+    return parser.battleEngine:GetLockAwakenCardCount()
   end,
   UnlockAwakenCardCount = function(parser)
-    do return parser.battleEngine.GetUnlockAwakenCardCount end
-    return parser.battleEngine.GetUnlockAwakenCardCount, parser.battleEngine
+    return parser.battleEngine:GetUnlockAwakenCardCount()
   end,
   IsOutofStage = function(_)
     return false
@@ -516,8 +484,7 @@ function BattleCmdParser:GetGlobalValue(key)
     end
   end
   if GlobalValueFunc[key] then
-    do return GlobalValueFunc[key] end
-    return GlobalValueFunc[key], self, self:GetValueByCmd(state.stateParams[argIndex]) or 0, self, state.stateParams[argIndex], self.stateUid, self.skillConfigId, self.stateId
+    return GlobalValueFunc[key](self)
   end
   return 0
 end
@@ -570,12 +537,10 @@ local GenerateTargetFunc = {
     }
   end,
   AllAwaker = function(parser)
-    do return parser.GetAwakerListInParser end
-    return parser.GetAwakerListInParser, parser
+    return parser:GetAwakerListInParser()
   end,
   GetAllAwakenCardList = function(parser)
-    do return parser.GetAllAwakenCardList end
-    return parser.GetAllAwakenCardList, parser
+    return parser:GetAllAwakenCardList()
   end,
   MinEngergyAwaker = function(parser)
     local target = parser.battleEngine.roleMgr:GetMinPropertyAwaker(BP.ulti_energy)
@@ -892,32 +857,25 @@ local GenerateTargetFunc = {
     return parser.cmdServer.triggerData.associator4
   end,
   ChooseAwaker = function(parser)
-    do return parser.ChooseAwaker, parser end
-    return parser.ChooseAwaker, parser, false
+    return parser:ChooseAwaker(false)
   end,
   ChooseOtherAwaker = function(parser)
-    do return parser.ChooseAwaker, parser end
-    return parser.ChooseAwaker, parser, true
+    return parser:ChooseAwaker(true)
   end,
   SelectCmdCaster = function(parser)
-    do return parser.SelectCmdCaster end
-    return parser.SelectCmdCaster, parser
+    return parser:SelectCmdCaster()
   end,
   SelectFrontEnemy = function(parser)
-    do return parser.SelectFrontEnemy end
-    return parser.SelectFrontEnemy, parser
+    return parser:SelectFrontEnemy()
   end,
   SelectRandomEnemy = function(parser)
-    do return parser.SelectRandomEnemy end
-    return parser.SelectRandomEnemy, parser
+    return parser:SelectRandomEnemy()
   end,
   SelectRandomAlly = function(parser)
-    do return parser.SelectRandomAlly end
-    return parser.SelectRandomAlly, parser
+    return parser:SelectRandomAlly()
   end,
   SelectAllOtherAwaker = function(parser)
-    do return parser.SelectAllOtherAwaker end
-    return parser.SelectAllOtherAwaker, parser
+    return parser:SelectAllOtherAwaker()
   end,
   MaxHpAndBlockEnemy = function(parser)
     local allEnemy = parser.battleEngine.roleMgr:GetAliveEnemyListByRoleUid(parser.castRoleUid) or {}
@@ -1075,16 +1033,13 @@ end
 
 function BattleCmdParser:GenerateTargetsExp(targetType)
   if not targetType then
-    do return BattleCmdTargetsExp, self end
-    return BattleCmdTargetsExp, self, {}, nil, nil
+    return BattleCmdTargetsExp(self, {})
   end
   if bc.CardDeck[targetType] or bc.CardDeckApi[targetType] then
-    do return self.GetValueByCmd, self end
-    return self.GetValueByCmd, self, targetType, nil, nil
+    return self:GetValueByCmd(targetType)
   end
   if string.find(targetType, ".", 0, true) or string.match(targetType, "%b()") then
-    do return self.GetValueByCmd, self end
-    return self.GetValueByCmd, self, targetType, 0, true
+    return self:GetValueByCmd(targetType)
   end
   local targets = {}
   local data
@@ -1094,8 +1049,7 @@ function BattleCmdParser:GenerateTargetsExp(targetType)
   if targets == bc.YIELD_FLAG then
     return targets, data
   end
-  do return BattleCmdTargetsExp, self end
-  return BattleCmdTargetsExp, self, targets
+  return BattleCmdTargetsExp(self, targets)
 end
 
 function BattleCmdParser:ChooseAwaker(selectOtherAwaker)
@@ -1221,8 +1175,7 @@ function BattleCmdParser:GetAllAwakenCardList()
     end
   end
   local ret = self.battleEngine.cardMgr:CreateCardsByID(retCardList, self)
-  do return ret.GetTargetList end
-  return ret.GetTargetList, ret, self, ipairs(cardList)
+  return ret:GetTargetList()
 end
 
 function BattleCmdParser:GetFirstAwaker()
@@ -1247,8 +1200,7 @@ function BattleCmdParser:GenerateKeeperSkillExp(type)
 end
 
 function BattleCmdParser:GetMonsterCountByID(monsterID)
-  do return self.battleEngine.roleMgr.GetMonsterCountByID, self.battleEngine.roleMgr end
-  return self.battleEngine.roleMgr.GetMonsterCountByID, self.battleEngine.roleMgr, monsterID
+  return self.battleEngine.roleMgr:GetMonsterCountByID(monsterID)
 end
 
 function BattleCmdParser:GetMonsterIntention(targetsExp, relativeIndex)
@@ -1310,14 +1262,12 @@ end
 
 function BattleCmdParser:GetAwakerCountBySchool(schoolType)
   local camp = self:GetCasterCamp()
-  do return self.battleEngine.roleMgr.GetAwakerCountBySchool, self.battleEngine.roleMgr, schoolType end
-  return self.battleEngine.roleMgr.GetAwakerCountBySchool, self.battleEngine.roleMgr, schoolType, camp
+  return self.battleEngine.roleMgr:GetAwakerCountBySchool(schoolType, camp)
 end
 
 function BattleCmdParser:GetSpecialSchoolAwakerNum(constantKey)
   local camp = self:GetCasterCamp()
-  do return self.battleEngine.roleMgr.GetSpecialSchoolAwakerNum, self.battleEngine.roleMgr, constantKey end
-  return self.battleEngine.roleMgr.GetSpecialSchoolAwakerNum, self.battleEngine.roleMgr, constantKey, camp
+  return self.battleEngine.roleMgr:GetSpecialSchoolAwakerNum(constantKey, camp)
 end
 
 function BattleCmdParser:GetAwakerListBySchool(school)
@@ -1392,8 +1342,7 @@ end
 
 function BattleCmdParser:RandUnlockKeeperSkill(num, fillBlank, exceptUsed, exceptOrigin, sourceId)
   if not self.battleEngine:IsPVE() then
-    do return BattleCmdTargetsExp, self end
-    return BattleCmdTargetsExp, self, {}, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return BattleCmdTargetsExp(self, {})
   end
   num = tonumber(num) or 1
   fillBlank = tonumber(fillBlank) or 1
@@ -1483,8 +1432,7 @@ function BattleCmdParser:OnSelectRandUnlockKeeperSkillDropPack(targetList)
 end
 
 function BattleCmdParser:SelectCard(cardListExp, selectNum, isMustNum, desc)
-  do return self.ChooseCardDesignateEnchantList, self, cardListExp, nil, desc, selectNum end
-  return self.ChooseCardDesignateEnchantList, self, cardListExp, nil, desc, selectNum, isMustNum
+  return self:ChooseCardDesignateEnchantList(cardListExp, nil, desc, selectNum, isMustNum)
 end
 
 function BattleCmdParser:GetCardByID(cardID, num, levelType)
@@ -1505,8 +1453,7 @@ function BattleCmdParser:GetCardByID(cardID, num, levelType)
     level = level,
     camp = camp
   }
-  do return self.battleEngine.cardMgr.CreateCardsByID, self.battleEngine.cardMgr, {cardData} end
-  return self.battleEngine.cardMgr.CreateCardsByID, self.battleEngine.cardMgr, {cardData}, self
+  return self.battleEngine.cardMgr:CreateCardsByID({cardData}, self)
 end
 
 function BattleCmdParser:GetCardLevelByID(cardID)
@@ -1563,19 +1510,16 @@ end
 function BattleCmdParser:GetKeeperSkillByID(keeperSkillID)
   local player = self.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
   local keeperSkill = player:CreateKeeperSkill(keeperSkillID)
-  do return BattleCmdTargetsExp, self end
-  return BattleCmdTargetsExp, self, {keeperSkill}, keeperSkill
+  return BattleCmdTargetsExp(self, {keeperSkill})
 end
 
 function BattleCmdParser:GetTeamKeeperSkill()
   local player = self.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
   if not player then
-    do return BattleCmdTargetsExp, self end
-    return BattleCmdTargetsExp, self, {}, nil
+    return BattleCmdTargetsExp(self, {})
   end
   local skillId = player:GetKeeperSkillIdAndChangeType()
-  do return self.GetKeeperSkillByID, self end
-  return self.GetKeeperSkillByID, self, skillId
+  return self:GetKeeperSkillByID(skillId)
 end
 
 function BattleCmdParser:GetCardListByID(cardIDList, levelType)
@@ -1601,13 +1545,7 @@ function BattleCmdParser:GetCardListByID(cardIDList, levelType)
     }
     table.insert(list, cardData)
   end
-  do return self.battleEngine.cardMgr.CreateCardsByID, self.battleEngine.cardMgr, list end
-  return self.battleEngine.cardMgr.CreateCardsByID, self.battleEngine.cardMgr, list, self, nil, nil, self.battleEngine.cardMgr:GetCardLevelByID(cardID), {
-    tid = cardID,
-    num = 1,
-    level = lv,
-    camp = camp
-  }, table.insert, list, cardData
+  return self.battleEngine.cardMgr:CreateCardsByID(list, self)
 end
 
 function BattleCmdParser:IsHaveMonster(pos)
@@ -1625,8 +1563,7 @@ function BattleCmdParser:GetEffectiveLevel()
   local playerLevel = player.level
   local awakerAvgLevel = player:GetTeamLevel()
   if playerLevel <= awakerAvgLevel then
-    do return math.ceil end
-    return math.ceil, (awakerAvgLevel + playerLevel) / 2
+    return math.ceil((awakerAvgLevel + playerLevel) / 2)
   else
     return playerLevel
   end
@@ -1643,18 +1580,15 @@ function BattleCmdParser:GetAccountLevelArgByAccoutLevel(name)
 end
 
 function BattleCmdParser:GetAccountPower()
-  do return self.GetAccountLevelArgByAccoutLevel, self end
-  return self.GetAccountLevelArgByAccoutLevel, self, "AccountPower"
+  return self:GetAccountLevelArgByAccoutLevel("AccountPower")
 end
 
 function BattleCmdParser:GetAccountDamagePower()
-  do return self.GetAccountLevelArgByAccoutLevel, self end
-  return self.GetAccountLevelArgByAccoutLevel, self, "AccountDamagePower"
+  return self:GetAccountLevelArgByAccoutLevel("AccountDamagePower")
 end
 
 function BattleCmdParser:GetAccountSkillMultiplier()
-  do return self.GetAccountLevelArgByAccoutLevel, self end
-  return self.GetAccountLevelArgByAccoutLevel, self, "SkillMultiplier"
+  return self:GetAccountLevelArgByAccoutLevel("SkillMultiplier")
 end
 
 function BattleCmdParser:GetAccountStageGrow()
@@ -1667,8 +1601,7 @@ function BattleCmdParser:GetAccountStageGrow()
 end
 
 function BattleCmdParser:GetAccountMethysisPower()
-  do return self.GetAccountLevelArgByAccoutLevel, self end
-  return self.GetAccountLevelArgByAccoutLevel, self, "AccountMethysisPower"
+  return self:GetAccountLevelArgByAccoutLevel("AccountMethysisPower")
 end
 
 function BattleCmdParser:GetRefiningLevel()
@@ -1676,8 +1609,7 @@ function BattleCmdParser:GetRefiningLevel()
 end
 
 function BattleCmdParser:GetRelicCount(quality)
-  do return self.battleEngine.GetRelicCount, self.battleEngine end
-  return self.battleEngine.GetRelicCount, self.battleEngine, quality
+  return self.battleEngine:GetRelicCount(quality)
 end
 
 function BattleCmdParser:GetAwakerPotencyPower()
@@ -1686,8 +1618,7 @@ function BattleCmdParser:GetAwakerPotencyPower()
     self.battleEngine:Error("获取唤醒体启灵强度失败：找不到唤醒体", self.castRoleUid, self.skillConfigId, self.stateId)
     return 0
   end
-  do return awaker.GetPotencyPower end
-  return awaker.GetPotencyPower, awaker, "获取唤醒体启灵强度失败：找不到唤醒体", self.castRoleUid, self.skillConfigId, self.stateId
+  return awaker:GetPotencyPower()
 end
 
 function BattleCmdParser:GetAwakerNormalUltiCost(awakerTid)
@@ -1703,8 +1634,7 @@ function BattleCmdParser:GetAwakerNormalUltiCost(awakerTid)
     self.battleEngine:Error("GetAwakerNormalUltiCost: 找不到唤醒体", awakerTid or self.castRoleUid)
     return 0
   end
-  do return awaker.GetUltiCost end
-  return awaker.GetUltiCost, awaker, "GetAwakerNormalUltiCost: 找不到唤醒体", awakerTid or self.castRoleUid, awakerTid, camp
+  return awaker:GetUltiCost()
 end
 
 function BattleCmdParser:GetAwakerUpgradeConfigByStageLevel(stageLevel)
@@ -1752,28 +1682,23 @@ function BattleCmdParser:GetAwakerLevelArgByStageLevel(name)
 end
 
 function BattleCmdParser:GetStagePower()
-  do return self.GetAwakerLevelArgByStageLevel, self end
-  return self.GetAwakerLevelArgByStageLevel, self, "StagePower"
+  return self:GetAwakerLevelArgByStageLevel("StagePower")
 end
 
 function BattleCmdParser:GetStageAtkPower()
-  do return self.GetAwakerLevelArgByStageLevel, self end
-  return self.GetAwakerLevelArgByStageLevel, self, "StageAtkPower"
+  return self:GetAwakerLevelArgByStageLevel("StageAtkPower")
 end
 
 function BattleCmdParser:GetStageHpPower()
-  do return self.GetAwakerLevelArgByStageLevel, self end
-  return self.GetAwakerLevelArgByStageLevel, self, "StageHpPower"
+  return self:GetAwakerLevelArgByStageLevel("StageHpPower")
 end
 
 function BattleCmdParser:GetStageDefPower()
-  do return self.GetAwakerLevelArgByStageLevel, self end
-  return self.GetAwakerLevelArgByStageLevel, self, "StageDefPower"
+  return self:GetAwakerLevelArgByStageLevel("StageDefPower")
 end
 
 function BattleCmdParser:GetTeamSkillMultiplier()
-  do return self.GetAwakerLevelArgByAwakerAvgLevel, self end
-  return self.GetAwakerLevelArgByAwakerAvgLevel, self, "SkillMultiplier"
+  return self:GetAwakerLevelArgByAwakerAvgLevel("SkillMultiplier")
 end
 
 function BattleCmdParser:GetAwakerLevelArgByAwakerAvgLevel(name)
@@ -1839,14 +1764,12 @@ end
 
 function BattleCmdParser:GetMonsterByPos(pos)
   local monster = self.battleEngine.roleMgr:GetMonsterByPos(pos)
-  do return BattleCmdTargetsExp, self end
-  return BattleCmdTargetsExp, self, {monster}, monster
+  return BattleCmdTargetsExp(self, {monster})
 end
 
 function BattleCmdParser:GetAwakerByPos(pos)
   local awaker = self.battleEngine.roleMgr:GetAwakerByPos(bc.BattleCamp.Camp1, pos)
-  do return BattleCmdTargetsExp, self end
-  return BattleCmdTargetsExp, self, {awaker}, awaker
+  return BattleCmdTargetsExp(self, {awaker})
 end
 
 function BattleCmdParser:GetAwakerByPosPVP(pos)
@@ -1884,8 +1807,7 @@ end
 
 function BattleCmdParser:GetByUniqueID(uid)
   local obj = self.battleEngine:GetObj(uid)
-  do return BattleCmdTargetsExp, self end
-  return BattleCmdTargetsExp, self, {obj}, obj
+  return BattleCmdTargetsExp(self, {obj})
 end
 
 function BattleCmdParser:GetHideMonster(tid)
@@ -1911,8 +1833,7 @@ function BattleCmdParser:GetIsCard()
 end
 
 function BattleCmdParser:GetRelicCountByID(id)
-  do return self.battleEngine.GetRelicCountByID, self.battleEngine end
-  return self.battleEngine.GetRelicCountByID, self.battleEngine, id
+  return self.battleEngine:GetRelicCountByID(id)
 end
 
 function BattleCmdParser:GetOriginHistoryCard(cardTypes, endNum, beginNum, needNum, skipSameID, exceptCardTypes)
@@ -1949,8 +1870,7 @@ function BattleCmdParser:GetCurCmdShowDamage(value, paraPlusName, casterExp, tar
   end
   local showDamage = self.cmdServer:__GetShowDamage(value, paraPlusName, caster)
   if target then
-    do return self.cmdServer.__GetFinalDamage, self.cmdServer, showDamage, target end
-    return self.cmdServer.__GetFinalDamage, self.cmdServer, showDamage, target, false
+    return self.cmdServer:__GetFinalDamage(showDamage, target, false)
   end
   return showDamage
 end
@@ -1975,8 +1895,7 @@ function BattleCmdParser:GetCurCmdShowBlock(value, paraPlusName, casterExp, targ
   end
   local showBlock = self.cmdServer:__GetShowBlock(value, paraPlusName, caster)
   if target then
-    do return self.cmdServer.__GetFinalBlock, self.cmdServer, showBlock end
-    return self.cmdServer.__GetFinalBlock, self.cmdServer, showBlock, target
+    return self.cmdServer:__GetFinalBlock(showBlock, target)
   end
   return showBlock
 end
@@ -2001,8 +1920,7 @@ function BattleCmdParser:GetCurCmdShowHeal(value, paraPlusName, casterExp, targe
   end
   local showHeal = self.cmdServer:__GetShowHeal(value, paraPlusName, caster)
   if target then
-    do return self.cmdServer.__GetFinalHeal, self.cmdServer, showHeal end
-    return self.cmdServer.__GetFinalHeal, self.cmdServer, showHeal, target
+    return self.cmdServer:__GetFinalHeal(showHeal, target)
   end
   return showHeal
 end
@@ -2027,8 +1945,7 @@ function BattleCmdParser:GetCurCmdShowUltiEnergy(value, paraPlusName, casterExp,
   end
   local showEnergy = self.cmdServer:__GetShowUltiEnergy(value, paraPlusName, caster)
   if target then
-    do return self.cmdServer.__GetFinalUltiEnergy, self.cmdServer, showEnergy end
-    return self.cmdServer.__GetFinalUltiEnergy, self.cmdServer, showEnergy, target
+    return self.cmdServer:__GetFinalUltiEnergy(showEnergy, target)
   end
   return showEnergy
 end
@@ -2037,8 +1954,32 @@ function BattleCmdParser:GetCurCmdShowBlood(value)
   if not self.cmdServer then
     return 0
   end
-  do return self.cmdServer.GetShowScarletBlood, self.cmdServer end
-  return self.cmdServer.GetShowScarletBlood, self.cmdServer, value
+  return self.cmdServer:GetShowScarletBlood(value)
+end
+
+function BattleCmdParser:GetFirstActorFromExp(targetExp)
+  if not targetExp then
+    return nil
+  end
+  if not targetExp.GetTargetList then
+    return nil
+  end
+  return targetExp:GetTargetList()[1]
+end
+
+function BattleCmdParser:GetCalcResultByFormula(value, formulaType, casterExp, targetExp)
+  if not self.cmdServer then
+    return 0
+  end
+  local caster = self:GetFirstActorFromExp(casterExp)
+  if casterExp and not caster then
+    return 0
+  end
+  local target = self:GetFirstActorFromExp(targetExp)
+  if targetExp and not target then
+    return 0
+  end
+  return self.cmdServer:GetCalcResultByFormula(value, formulaType, caster, target)
 end
 
 function BattleCmdParser:GetCasterCamp()
@@ -2049,15 +1990,13 @@ end
 function BattleCmdParser:PVPLastUseCard(cardType, boutNum, num, crossBout, skipNum, ignoreDead)
   local camp = self.battleEngine.boutMgr:GetCurCamp()
   ignoreDead = ignoreDead or 1
-  do return self.LastUseCard, self, camp, cardType, boutNum, num, crossBout, skipNum end
-  return self.LastUseCard, self, camp, cardType, boutNum, num, crossBout, skipNum, ignoreDead
+  return self:LastUseCard(camp, cardType, boutNum, num, crossBout, skipNum, ignoreDead)
 end
 
 function BattleCmdParser:PVPEnemyLastUseCard(cardType, boutNum, num, crossBout, skipNum, ignoreDead)
   local camp = bc.BattleCamp:GetEnemyCamp(self.battleEngine.boutMgr:GetCurCamp())
   ignoreDead = ignoreDead or 1
-  do return self.LastUseCard, self, camp, cardType, boutNum, num, crossBout, skipNum end
-  return self.LastUseCard, self, camp, cardType, boutNum, num, crossBout, skipNum, ignoreDead
+  return self:LastUseCard(camp, cardType, boutNum, num, crossBout, skipNum, ignoreDead)
 end
 
 function BattleCmdParser:LastUseCard(camp, cardType, boutNum, num, crossBout, skipNum, ignoreDead)
@@ -2129,8 +2068,7 @@ function BattleCmdParser:SelectAwaker(aliveTag)
     end
   end
   local targetType = DT.BattleApi.SelectAwaker.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType end
-  return self.__SelectPVPAwakerTargets, self, targetType, targetUids, nil, table.insert, targetUids, role.uid
+  return self:__SelectPVPAwakerTargets(targetType, targetUids)
 end
 
 function BattleCmdParser:SelectMaxHpEnemy(blockTag)
@@ -2157,8 +2095,7 @@ function BattleCmdParser:SelectMaxHpEnemy(blockTag)
     }
   end
   local targetType = DT.BattleApi.SelectMaxHpEnemy.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType end
-  return self.__SelectPVPAwakerTargets, self, targetType, targetUids
+  return self:__SelectPVPAwakerTargets(targetType, targetUids)
 end
 
 function BattleCmdParser:SelectMinHpEnemy(blockTag)
@@ -2182,8 +2119,7 @@ function BattleCmdParser:SelectMinHpEnemy(blockTag)
     }
   end
   local targetType = DT.BattleApi.SelectMinHpEnemy.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType end
-  return self.__SelectPVPAwakerTargets, self, targetType, targetUids
+  return self:__SelectPVPAwakerTargets(targetType, targetUids)
 end
 
 function BattleCmdParser:SelectAlly(aliveTag)
@@ -2195,8 +2131,7 @@ function BattleCmdParser:SelectAlly(aliveTag)
     table.insert(targetUids, role.uid)
   end
   local targetType = DT.BattleApi.SelectAlly.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType end
-  return self.__SelectPVPAwakerTargets, self, targetType, targetUids, nil, table.insert, targetUids, role.uid
+  return self:__SelectPVPAwakerTargets(targetType, targetUids)
 end
 
 function BattleCmdParser:SelectEnemy(aliveTag)
@@ -2226,17 +2161,15 @@ function BattleCmdParser:SelectEnemy(aliveTag)
     end
   end
   local targetType = DT.BattleApi.SelectEnemy.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType end
-  return self.__SelectPVPAwakerTargets, self, targetType, targetUids, nil, table.insert, targetUids, role.uid
+  return self:__SelectPVPAwakerTargets(targetType, targetUids)
 end
 
 function BattleCmdParser:SelectCmdCaster()
   local DT = self.battleEngine.battleDT
   local targetType = DT.BattleApi.SelectCmdCaster.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType end
-  return self.__SelectPVPAwakerTargets, self, targetType, {
+  return self:__SelectPVPAwakerTargets(targetType, {
     self.castRoleUid
-  }, self.castRoleUid
+  })
 end
 
 function BattleCmdParser:SelectFrontEnemy()
@@ -2267,8 +2200,7 @@ function BattleCmdParser:SelectFrontEnemy()
     }
   end
   local targetType = DT.BattleApi.SelectFrontEnemy.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType end
-  return self.__SelectPVPAwakerTargets, self, targetType, targetUids
+  return self:__SelectPVPAwakerTargets(targetType, targetUids)
 end
 
 function BattleCmdParser:SelectRandomEnemy()
@@ -2284,8 +2216,7 @@ function BattleCmdParser:SelectRandomEnemy()
     }
   end
   local targetType = DT.BattleApi.SelectRandomEnemy.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType, targetUids end
-  return self.__SelectPVPAwakerTargets, self, targetType, targetUids, true
+  return self:__SelectPVPAwakerTargets(targetType, targetUids, true)
 end
 
 function BattleCmdParser:SelectRandomAlly()
@@ -2300,8 +2231,7 @@ function BattleCmdParser:SelectRandomAlly()
     }
   end
   local targetType = DT.BattleApi.SelectRandomAlly.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType, targetUids end
-  return self.__SelectPVPAwakerTargets, self, targetType, targetUids, true
+  return self:__SelectPVPAwakerTargets(targetType, targetUids, true)
 end
 
 function BattleCmdParser:SelectAllAlly(aliveTag)
@@ -2313,8 +2243,7 @@ function BattleCmdParser:SelectAllAlly(aliveTag)
     table.insert(targetUids, role.uid)
   end
   local targetType = DT.BattleApi.SelectAllAlly.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType, targetUids end
-  return self.__SelectPVPAwakerTargets, self, targetType, targetUids, true, table.insert, targetUids, role.uid
+  return self:__SelectPVPAwakerTargets(targetType, targetUids, true)
 end
 
 function BattleCmdParser:SelectAllEnemy(aliveTag)
@@ -2327,8 +2256,7 @@ function BattleCmdParser:SelectAllEnemy(aliveTag)
     table.insert(targetUids, role.uid)
   end
   local targetType = DT.BattleApi.SelectAllEnemy.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType, targetUids end
-  return self.__SelectPVPAwakerTargets, self, targetType, targetUids, true, table.insert, targetUids, role.uid
+  return self:__SelectPVPAwakerTargets(targetType, targetUids, true)
 end
 
 function BattleCmdParser:SelectAllOtherAwaker(aliveTag)
@@ -2351,15 +2279,13 @@ function BattleCmdParser:SelectAllOtherAwaker(aliveTag)
     end
   end
   local targetType = DT.BattleApi.SelectAllOtherAwaker.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType end
-  return self.__SelectPVPAwakerTargets, self, targetType, targetUids, nil, table.insert, targetUids, role.uid
+  return self:__SelectPVPAwakerTargets(targetType, targetUids)
 end
 
 function BattleCmdParser:SelectTarget(candidateTargets, ignoreAttrList)
   if not self.battleEngine:IsPVP() then
     self.battleEngine.logger:ErrorS("SelectTarget only support PVP {skillConfigId}", self.cmdServer and self.cmdServer.skillConfigId or "nil")
-    do return BattleCmdTargetsExp, self end
-    return BattleCmdTargetsExp, self, {}, self.cmdServer and self.cmdServer.skillConfigId or "nil", nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return BattleCmdTargetsExp(self, {})
   end
   local candidateList = self:_SetOpsNormalizeList(candidateTargets)
   local enemyCamp = bc.BattleCamp:GetEnemyCamp(self:GetCasterCamp())
@@ -2391,12 +2317,10 @@ function BattleCmdParser:SelectTarget(candidateTargets, ignoreAttrList)
   end
   if 0 == #targetUids then
     self.battleEngine.logger:ErrorS("SelectTarget empty targetUids {skillConfigId} {ignoreAttrList}", self.cmdServer and self.cmdServer.skillConfigId or "nil", table.tostring(ignoreAttrList))
-    do return BattleCmdTargetsExp, self end
-    return BattleCmdTargetsExp, self, {}, self.cmdServer and self.cmdServer.skillConfigId or "nil", table.tostring(ignoreAttrList)
+    return BattleCmdTargetsExp(self, {})
   end
   local targetType = DT.BattleApi.SelectTarget.ID
-  do return self.__SelectPVPAwakerTargets, self, targetType end
-  return self.__SelectPVPAwakerTargets, self, targetType, targetUids, table.tostring(ignoreAttrList)
+  return self:__SelectPVPAwakerTargets(targetType, targetUids)
 end
 
 function BattleCmdParser:__SelectPVPAwakerTargets(targetType, targetUids, replaceClientTarget)
@@ -2488,7 +2412,7 @@ function BattleCmdParser:PVPGenCardListBySlot(num, slotList, exclusive)
     if slotSkillIds then
       for _, skillId in ipairs(slotSkillIds) do
         local skillCfg = DT.Skill[skillId]
-        if skillCfg and not skillIdSet[skillId] and BattleUtilServer.IsAwakerOpen(DT, skillCfg.AwakerID, now) then
+        if skillCfg and not skillIdSet[skillId] and BattleUtilServer.IsPVPAwakerOpen(DT, skillCfg.AwakerID, now) then
           table.insert(cfgIds, skillId)
           skillIdSet[skillId] = true
         end
@@ -2520,8 +2444,7 @@ function BattleCmdParser:PVPGenCardListBySlot(num, slotList, exclusive)
     table.insert(newCardList, card:Serialize())
   end
   self.battleEngine.recordMgr:OnAddNewCard(newCardList, bc.CardDeck.NoneDeck, true, casterCamp)
-  do return BattleCmdCardListExp, self end
-  return BattleCmdCardListExp, self, ret, bc.CardDeck.NoneDeck, true, casterCamp, self.battleEngine.cardMgr:CreateTempCard(cfgId, 1, casterCamp), table.insert, newCardList, card:Serialize()
+  return BattleCmdCardListExp(self, ret)
 end
 
 function BattleCmdParser:GetAwakerListInParser()
@@ -2551,11 +2474,9 @@ end
 
 function BattleCmdParser:Random(min, max)
   if not max then
-    do return self.battleEngine.rand.random, self.battleEngine.rand end
-    return self.battleEngine.rand.random, self.battleEngine.rand, min, nil
+    return self.battleEngine.rand:random(min)
   else
-    do return self.battleEngine.rand.random, self.battleEngine.rand, min end
-    return self.battleEngine.rand.random, self.battleEngine.rand, min, max
+    return self.battleEngine.rand:random(min, max)
   end
 end
 
@@ -2695,8 +2616,7 @@ end
 function BattleCmdParser:GetCurDeathResistCoff()
   if self.battleEngine:IsPVE() then
     local player = self.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
-    do return player.GetDeathResitCoff end
-    return player.GetDeathResitCoff, player
+    return player:GetDeathResitCoff()
   end
   return 0
 end
@@ -2756,8 +2676,7 @@ function BattleCmdParser:GetCardByAwakerListAndSlot(targetsExp, slots, levelType
 end
 
 function BattleCmdParser:GetGlobalVariable(argKey)
-  do return self.battleEngine.GetGlobalVariable, self.battleEngine end
-  return self.battleEngine.GetGlobalVariable, self.battleEngine, argKey
+  return self.battleEngine:GetGlobalVariable(argKey)
 end
 
 function BattleCmdParser:GetAwakerByProperty(propertyName, campTag, orderTag, hasStateList, method, aliveTag)
@@ -2873,8 +2792,7 @@ function BattleCmdParser:GetCardListMultiExp(targetsExpList, num)
     end
   end
   cardList = BattleCmdCardListExp._GetCardByPos(self.battleEngine, cardList, "RANDOM", num)
-  do return BattleCmdCardListExp, self end
-  return BattleCmdCardListExp, self, cardList, "RANDOM", num, nil, ipairs(targetsExp:GetCardList())
+  return BattleCmdCardListExp(self, cardList)
 end
 
 function BattleCmdParser:IsSuperUtlSkill()
@@ -3021,8 +2939,7 @@ end
 
 function BattleCmdParser:GetCardBySelectDrop(packCount, selectMaxNum, isMustNum, title, packList, showCardList)
   if not packList or type(packList) ~= "table" then
-    do return BattleCmdCardListExp, self end
-    return BattleCmdCardListExp, self, {}, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return BattleCmdCardListExp(self, {})
   end
   packCount = tonumber(packCount) or #packList
   selectMaxNum = tonumber(selectMaxNum) or 1
@@ -3030,8 +2947,7 @@ function BattleCmdParser:GetCardBySelectDrop(packCount, selectMaxNum, isMustNum,
   selectMaxNum = math.max(selectMinNum, selectMaxNum)
   local effectivePackCount = math.min(packCount, #packList)
   if effectivePackCount <= 0 then
-    do return BattleCmdCardListExp, self end
-    return BattleCmdCardListExp, self, {}, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return BattleCmdCardListExp(self, {})
   end
   local defaultShowCardId = self.battleEngine.battleDT:GetConstant("SelectDropDefaultShowCard", 144442)
   local packListData = {}
@@ -3052,8 +2968,7 @@ function BattleCmdParser:GetCardBySelectDrop(packCount, selectMaxNum, isMustNum,
   if self.battleEngine:GetTimeoutFlag() then
     local packIndexList = self:RandomSelectCardDropPackIndexes(effectivePackCount, selectMinNum, selectMaxNum)
     local cardList = self:ExpandCardDropPackIndexList(packListData, packIndexList) or {}
-    do return BattleCmdCardListExp, self end
-    return BattleCmdCardListExp, self, cardList, self:_SetOpsNormalizeList(packList[packIndex])
+    return BattleCmdCardListExp(self, cardList)
   end
   local runningEffect = self.battleEngine.effectMgr:GetRunningEffect()
   local data = {
@@ -3078,8 +2993,7 @@ end
 function BattleCmdParser:GetKeeperSkillBySelectDrop(packCount, selectMaxNum, isMustNum, title, packList, showCardList)
   if not packList or type(packList) ~= "table" then
     self.randUnlockOfferedTidMap = {}
-    do return BattleCmdTargetsExp, self end
-    return BattleCmdTargetsExp, self, {}, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return BattleCmdTargetsExp(self, {})
   end
   packCount = tonumber(packCount) or #packList
   selectMaxNum = tonumber(selectMaxNum) or 1
@@ -3088,8 +3002,7 @@ function BattleCmdParser:GetKeeperSkillBySelectDrop(packCount, selectMaxNum, isM
   local effectivePackCount = math.min(packCount, #packList)
   if effectivePackCount <= 0 then
     self.randUnlockOfferedTidMap = {}
-    do return BattleCmdTargetsExp, self end
-    return BattleCmdTargetsExp, self, {}, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return BattleCmdTargetsExp(self, {})
   end
   self:__SpreadKeeperSkillsAcrossPacks(packList, effectivePackCount)
   local defaultShowCardId = self.battleEngine.battleDT:GetConstant("SelectDropDefaultShowCard", 144442)
@@ -3119,8 +3032,7 @@ function BattleCmdParser:GetKeeperSkillBySelectDrop(packCount, selectMaxNum, isM
     local packIndexList = self:RandomSelectCardDropPackIndexes(effectivePackCount, selectMinNum, selectMaxNum)
     local keeperSkillList = self:ExpandKeeperSkillDropPackIndexList(packListData, packIndexList) or {}
     self:OnSelectRandUnlockKeeperSkillDropPack(keeperSkillList)
-    do return BattleCmdTargetsExp, self end
-    return BattleCmdTargetsExp, self, keeperSkillList, self:_SetOpsNormalizeList(packList[packIndex])
+    return BattleCmdTargetsExp(self, keeperSkillList)
   end
   local runningEffect = self.battleEngine.effectMgr:GetRunningEffect()
   local data = {
@@ -3161,8 +3073,7 @@ function BattleCmdParser:ChooseCardDesignateEnchantList(cardListExp, enchantTid,
         table.insert(targets, card)
       end
     end
-    do return BattleCmdCardListExp, self end
-    return BattleCmdCardListExp, self, targets, card.uid, self.battleEngine:GetObj(targetUids[i]), table.insert, targets, card
+    return BattleCmdCardListExp(self, targets)
   end
   local data = {
     castRoleUid = self.castRoleUid,
@@ -3196,17 +3107,11 @@ function BattleCmdParser:GetCardByDrop(dropTid, num, exclusive)
       }
       table.insert(list, cardInfo)
     end
-    do return self.battleEngine.cardMgr.CreateCardsByID, self.battleEngine.cardMgr, list end
-    return self.battleEngine.cardMgr.CreateCardsByID, self.battleEngine.cardMgr, list, self, {
-      tid = 4677,
-      level = 1,
-      camp = camp
-    }, table.insert, list, cardInfo, nil, nil, nil, nil, nil, nil
+    return self.battleEngine.cardMgr:CreateCardsByID(list, self)
   end
   local DropPrize = require("Module.DropPrize")
   DropPrize.SetRandomFunc(function(a, b)
-    do return self.battleEngine.rand.random, self.battleEngine.rand, a end
-    return self.battleEngine.rand.random, self.battleEngine.rand, a, b
+    return self.battleEngine.rand:random(a, b)
   end)
   dropTid = tonumber(dropTid)
   local dropPrizeList, exclusiveCards
@@ -3244,12 +3149,7 @@ function BattleCmdParser:GetCardByDrop(dropTid, num, exclusive)
     }
     table.insert(list, cardInfo)
   end
-  do return self.battleEngine.cardMgr.CreateCardsByID, self.battleEngine.cardMgr, list end
-  return self.battleEngine.cardMgr.CreateCardsByID, self.battleEngine.cardMgr, list, self, nil, nil, {
-    tid = item.tid,
-    level = self.skillLevel,
-    camp = camp
-  }, table.insert, list, cardInfo
+  return self.battleEngine.cardMgr:CreateCardsByID(list, self)
 end
 
 function BattleCmdParser:GetSilverKey()
@@ -3272,32 +3172,27 @@ function BattleCmdParser:Archivenotch()
   end
   local silverKey = self:GetSilverKey()
   self.battleEngine:DebugS("Archivenotch {stageId} {silverKey}", stageId, silverKey)
-  do return math.min, silverKey end
-  return math.min, silverKey, 50, stageId, silverKey
+  return math.min(silverKey, 50)
 end
 
 function BattleCmdParser:GetLockedEnemy(lockerExp)
   local lockerRole = lockerExp:GetFirstTarget()
   if not lockerRole then
-    do return BattleCmdTargetsExp, self end
-    return BattleCmdTargetsExp, self, {}, nil, nil, nil, nil
+    return BattleCmdTargetsExp(self, {})
   end
   local lockMap = self.battleEngine.roleMgr:GetLockerUidToLockedUid()
   local lockedUid = lockMap[lockerRole.uid]
   local lockedRole = self.battleEngine:GetObj(lockedUid)
   if not lockedRole then
-    do return BattleCmdTargetsExp, self end
-    return BattleCmdTargetsExp, self, {}, nil
+    return BattleCmdTargetsExp(self, {})
   end
-  do return BattleCmdTargetsExp, self end
-  return BattleCmdTargetsExp, self, {lockedRole}, lockedRole
+  return BattleCmdTargetsExp(self, {lockedRole})
 end
 
 function BattleCmdParser:GetLockingAwakers(lockedExp)
   local lockedRole = lockedExp:GetFirstTarget()
   if not lockedRole then
-    do return BattleCmdTargetsExp, self end
-    return BattleCmdTargetsExp, self, {}, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return BattleCmdTargetsExp(self, {})
   end
   local lockedUid = lockedRole.uid
   local lockMap = self.battleEngine.roleMgr:GetLockerUidToLockedUid()
@@ -3310,8 +3205,7 @@ function BattleCmdParser:GetLockingAwakers(lockedExp)
       end
     end
   end
-  do return BattleCmdTargetsExp, self end
-  return BattleCmdTargetsExp, self, lockerList, pairs(lockMap)
+  return BattleCmdTargetsExp(self, lockerList)
 end
 
 function BattleCmdParser:AddTag(targetsExp, tag)

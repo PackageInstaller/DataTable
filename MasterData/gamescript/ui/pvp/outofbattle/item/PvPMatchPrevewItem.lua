@@ -35,7 +35,7 @@ function PvPMatchPrevewItem:OnBind(binder)
         return false
       end
       local awakerData = self.awakerData.likeLevel and self.awakerData or nil
-      local isUnlocked = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerId, awakerData)
+      local isUnlocked = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerId, awakerData, not self.isMine)
       if ApplicationUtils.is_debug_mode() then
         Logger.Info("[PvPMatchPrevewItem] 曜闪判定: isMine=%s awakerId=%s awakerData.likeLevel=%s isUnlocked=%s", tostring(self.isMine), tostring(awakerId), tostring(self.awakerData.likeLevel), tostring(isUnlocked))
       end

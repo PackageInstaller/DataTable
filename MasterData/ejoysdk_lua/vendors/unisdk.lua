@@ -187,8 +187,7 @@ do
     end
     
     function API.get_sdk(ability)
-      do return E.sync_call, CT_UNISDK_GET_ABILITY end
-      return E.sync_call, CT_UNISDK_GET_ABILITY, {ability = ability}
+      return E.sync_call(CT_UNISDK_GET_ABILITY, {ability = ability})
     end
     
     function API.exit(chn)
@@ -214,8 +213,7 @@ do
     function API.sync_call(channel, type_, params, chunk)
       params.channel = channel
       params.type = type_
-      do return E.sync_call, CT_UNISDK_SYNC_CALL, params end
-      return E.sync_call, CT_UNISDK_SYNC_CALL, params, chunk
+      return E.sync_call(CT_UNISDK_SYNC_CALL, params, chunk)
     end
     
     function API.cast(channel, type_, params, chunk)
@@ -358,8 +356,7 @@ do
     function API.sync_call(chn, type_, params, chunk)
       chunk = chunk or ""
       local ret = _ejoysdk.unisdk_sync_call(chn, type_, JSON.encode(params), chunk)
-      do return JSON.decode end
-      return JSON.decode, ret, JSON.encode(params), chunk
+      return JSON.decode(ret)
     end
     
     function API.cast(chn, type_, params, chunk)
@@ -461,8 +458,7 @@ do
     function API.sync_call(chn, type_, params, chunk)
       chunk = chunk or ""
       local ret = _ejoysdk.unisdk_sync_call(chn, type_, JSON.encode(params), chunk)
-      do return JSON.decode end
-      return JSON.decode, ret, JSON.encode(params), chunk
+      return JSON.decode(ret)
     end
     
     function API.set_player_info(_chn, _params, _type)
@@ -846,8 +842,7 @@ function M.pay(chn, order_id, params)
 end
 
 function M.get_sdk(ability)
-  do return API.get_sdk end
-  return API.get_sdk, ability
+  return API.get_sdk(ability)
 end
 
 local cache_sdk_infos
@@ -863,13 +858,11 @@ function M.get_sdk_info(name)
 end
 
 function M.set_player_info(channel, player_info, type)
-  do return API.set_player_info, channel, player_info end
-  return API.set_player_info, channel, player_info, type
+  return API.set_player_info(channel, player_info, type)
 end
 
 function M.exit(chn)
-  do return API.exit end
-  return API.exit, chn
+  return API.exit(chn)
 end
 
 function M.get_sdk_infos()
@@ -877,8 +870,7 @@ function M.get_sdk_infos()
     cache_sdk_infos = API.get_sdk_infos()
   end
   local utils = require("ejoysdk_lua.ejoysdk_utils")
-  do return utils.deepcopy end
-  return utils.deepcopy, cache_sdk_infos
+  return utils.deepcopy(cache_sdk_infos)
 end
 
 M.async_call = API.async_call

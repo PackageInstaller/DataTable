@@ -4705,7 +4705,7 @@ local AvgBg = readonly({
     ID = "Scene_B08_AF_1",
     CnID = "微光",
     BaseSortID = 785,
-    Res = "Scenebg/Scene_B08_AF_1.jpg"
+    Res = "Scenebg/Scene_B08_AF_1.png"
   },
   SScene_SnowRoad = {
     ID = "SScene_SnowRoad",
@@ -4785,23 +4785,59 @@ local AvgBg = readonly({
     BaseSortID = 798,
     Res = "Scenebg/SScene_StormyTown.png"
   },
-  CG_C206_014 = {
-    ID = "CG_C206_014",
+  CG_SD_S_C03EX_1 = {
+    ID = "CG_SD_S_C03EX_1",
     CnID = "奥吉尔授勋",
     BaseSortID = 799,
+    Res = "CG/CG_SD/Static/CG_SD_S_C03EX_1.png"
+  },
+  CG_SD_S_C03EX_2 = {
+    ID = "CG_SD_S_C03EX_2",
+    CnID = "奥吉尔授勋-发誓",
+    BaseSortID = 800,
+    Res = "CG/CG_SD/Static/CG_SD_S_C03EX_2.png"
+  },
+  CG_SD_S_C03EX_3 = {
+    ID = "CG_SD_S_C03EX_3",
+    CnID = "奥吉尔授勋-回忆",
+    BaseSortID = 801,
+    Res = "CG/CG_SD/Static/CG_SD_S_C03EX_3.png"
+  },
+  CG_C206_014 = {
+    ID = "CG_C206_014",
+    CnID = "卡拉布看镜头",
+    BaseSortID = 802,
     Res = "CG/C206/Static/CG_C206_014.png"
   },
-  CG_C206_015 = {
-    ID = "CG_C206_015",
-    CnID = "奥吉尔授勋-回忆",
-    BaseSortID = 800,
-    Res = "CG/C206/Static/CG_C206_015.png"
+  Scene_FrogHome = {
+    ID = "Scene_FrogHome",
+    CnID = "蛙蛙之家",
+    BaseSortID = 803,
+    Res = "Scenebg/Scene_FrogHome.png"
   },
-  CG_C206_016 = {
-    ID = "CG_C206_016",
-    CnID = "奥吉尔授勋-发誓",
-    BaseSortID = 801,
-    Res = "CG/C206/Static/CG_C206_016.png"
+  CG_SD_S_C03EX_4 = {
+    ID = "CG_SD_S_C03EX_4",
+    CnID = "奥吉尔授勋-闭眼",
+    BaseSortID = 804,
+    Res = "CG/CG_SD/Static/CG_SD_S_C03EX_4.png"
+  },
+  CG_SD_S_C20_1 = {
+    ID = "CG_SD_S_C20_1",
+    CnID = "薇薇安洗澡",
+    BaseSortID = 805,
+    Res = "CG/CG_SD/Static/CG_SD_S_C20_1.png"
+  },
+  CG_SD_S_C20_2 = {
+    ID = "CG_SD_S_C20_2",
+    CnID = "薇薇安融蚀",
+    BaseSortID = 806,
+    Res = "CG/CG_SD/Static/CG_SD_S_C20_2.png"
+  },
+  CG_SD_S_C20_3 = {
+    ID = "CG_SD_S_C20_3",
+    CnID = "薇薇安冒泡",
+    BaseSortID = 807,
+    Res = "CG/CG_SD/Static/CG_SD_S_C20_3.png"
   }
 })
 return AvgBg

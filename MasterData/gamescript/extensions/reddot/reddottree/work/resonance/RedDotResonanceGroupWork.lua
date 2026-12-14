@@ -14,8 +14,7 @@ function RedDotResonanceGroupWork:Execute()
     ResonanceDataUtils.ReqResonanceData(resonanceGroupId)
     return false
   end
-  do return Super.Execute end
-  return Super.Execute, self
+  return Super.Execute(self)
 end
 
 return RedDotResonanceGroupWork

@@ -462,7 +462,10 @@ The ocean calls to you, to sink into the eternal solitude of silence.]]
     Text = "Tide of Silver Paws"
   },
   StageGroup_140302_Desc = {
-    Text = "Remember this—\n\nin a spring the world has long forgotten,\n\nthe first seed that ever learned to love."
+    Text = [[
+Please do not forget...
+the first seed that learned to love
+in the long forgotten spring.]]
   },
   StageGroup_140302_Name = {
     Text = "Forgotten Seed of Love"
@@ -471,7 +474,10 @@ The ocean calls to you, to sink into the eternal solitude of silence.]]
     Text = "Multiverse Link"
   },
   StageGroup_140303_Desc = {
-    Text = "Remember this—\n\nin a spring the world has long forgotten,\n\nthe first seed that ever learned to love."
+    Text = [[
+Please do not forget...
+the first seed that learned to love
+in the long forgotten spring.]]
   },
   StageGroup_140303_Name = {
     Text = "Forgotten Seed of Love"
@@ -673,109 +679,22 @@ Until she stood before It.]]
     Text = "Greed and Bloodlust"
   },
   StageGroup_146256_Desc = {
-    Text = "The mountains stand at the edge of the world.\nAbove the endless ice and snow of eternal frost, an ancient Hunger stirs from its long Slumber, Aroused at last.\nThe mountain splits open its maw, breaking into a low, mocking laugh.\nPatience, The Vigil shall be rewarded — the Wish-seekers are already on the Path to the feast."
+    Text = "Those mountains stand at the edge of the world. Above the everlasting frost and unbroken snows, an ancient hunger stirs from its long slumber. The mountain splits open its bloody maw, unfurling a low and mocking laugh. Wait patiently now—the supplicants are already on their way to the feast."
   },
   StageGroup_146256_Name = {
     Text = "When the Mountain Feasts"
   },
   StageGroup_146256_TypeText = {
-    Text = "Investigation Difficulty"
+    Text = "Investigation: Hard"
   },
   StageGroup_146257_Desc = {
-    Text = "The mountains stand at the edge of the world.\nAbove the endless ice and snow of eternal frost, an ancient Hunger stirs from its long Slumber, Aroused at last.\nThe mountain splits open its maw, breaking into a low, mocking laugh.\nPatience, The Vigil shall be rewarded — the Wish-seekers are already on the Path to the feast."
+    Text = "Those mountains stand at the edge of the world. Above the everlasting frost and unbroken snows, an ancient hunger stirs from its long slumber. The mountain splits open its bloody maw, unfurling a low and mocking laugh. Wait patiently now—the supplicants are already on their way to the feast."
   },
   StageGroup_146257_Name = {
     Text = "When the Mountain Feasts"
   },
   StageGroup_146257_TypeText = {
     Text = "Investigation"
-  },
-  StageGroup_146787_Desc = {
-    Text = [[
-There is no remembrance of former things; neither shall there be any remembrance of things that are to come with those that shall come after.
-Clinging to what has passed is like chasing the wind, and so I loathe life.]]
-  },
-  StageGroup_146787_Name = {
-    Text = "Five-Day Tales"
-  },
-  StageGroup_146787_TypeText = {
-    Text = "Psyche Deepdive"
-  },
-  StageGroup_146788_Name = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146788_TypeText = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146789_Name = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146789_TypeText = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146790_Name = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146790_TypeText = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146791_Name = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146791_TypeText = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146792_Desc = {
-    Text = [[
-There is no remembrance of former things; neither shall there be any remembrance of things that are to come with those that shall come after.
-Clinging to what has passed is like chasing the wind, and so I loathe life.]]
-  },
-  StageGroup_146792_Name = {
-    Text = "Five-Day Tales"
-  },
-  StageGroup_146792_TypeText = {
-    Text = "Psyche Deepdive"
-  },
-  StageGroup_146793_Name = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146793_TypeText = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146794_Name = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146794_TypeText = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146795_Desc = {
-    Text = [[
-There is no remembrance of former things; neither shall there be any remembrance of things that are to come with those that shall come after.
-Clinging to what has passed is like chasing the wind, and so I loathe life.]]
-  },
-  StageGroup_146795_Name = {
-    Text = "Five-Day Tales"
-  },
-  StageGroup_146795_TypeText = {
-    Text = "Psyche Deepdive"
-  },
-  StageGroup_146796_Name = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146796_TypeText = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146797_Name = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146797_TypeText = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146798_Name = {
-    Text = "Suggested Translation"
-  },
-  StageGroup_146798_TypeText = {
-    Text = "Suggested Translation"
   },
   StageGroup_147362_Name = {
     Text = "Suggested Translation"
@@ -851,6 +770,192 @@ Clinging to what has passed is like chasing the wind, and so I loathe life.]]
   },
   StageGroup_147780_TypeText = {
     Text = "Hectic Skybound Rail"
+  },
+  StageGroup_148848_Name = {
+    Text = "The Perilous Seat"
+  },
+  StageGroup_148848_TypeText = {
+    Text = "Quest for the Grail"
+  },
+  StageGroup_148849_Name = {
+    Text = "Pilgrimage of Rancor"
+  },
+  StageGroup_148849_TypeText = {
+    Text = "Quest for the Grail"
+  },
+  StageGroup_148850_Name = {
+    Text = "The Formless Knight"
+  },
+  StageGroup_148850_TypeText = {
+    Text = "Quest for the Grail"
+  },
+  StageGroup_148851_Desc = {
+    Text = "There is no remembrance of former things, nor will there be any remembrance of things yet to come.\nTo hold fast to what is lost is a striving after wind—and so I hated life."
+  },
+  StageGroup_148851_Name = {
+    Text = "The Pentameron"
+  },
+  StageGroup_148851_TypeText = {
+    Text = "Psyche Deepdive"
+  },
+  StageGroup_148852_Name = {
+    Text = "Edge of the Wastes"
+  },
+  StageGroup_148852_TypeText = {
+    Text = "Quest for the Grail"
+  },
+  StageGroup_148853_Name = {
+    Text = "The Unkept Promise"
+  },
+  StageGroup_148853_TypeText = {
+    Text = "Quest for the Grail"
+  },
+  StageGroup_148854_Name = {
+    Text = "The Final Radiance"
+  },
+  StageGroup_148854_TypeText = {
+    Text = "Quest for the Grail"
+  },
+  StageGroup_148855_Desc = {
+    Text = "There is no remembrance of former things, nor will there be any remembrance of things yet to come.\nTo hold fast to what is lost is a striving after wind—and so I hated life."
+  },
+  StageGroup_148855_Name = {
+    Text = "The Pentameron"
+  },
+  StageGroup_148855_TypeText = {
+    Text = "Psyche Deepdive"
+  },
+  StageGroup_148856_Name = {
+    Text = "Bones of War"
+  },
+  StageGroup_148856_TypeText = {
+    Text = "Quest for the Grail"
+  },
+  StageGroup_148857_Desc = {
+    Text = "There is no remembrance of former things, nor will there be any remembrance of things yet to come.\nTo hold fast to what is lost is a striving after wind—and so I hated life."
+  },
+  StageGroup_148857_Name = {
+    Text = "The Pentameron"
+  },
+  StageGroup_148857_TypeText = {
+    Text = "Psyche Deepdive"
+  },
+  StageGroup_148858_Name = {
+    Text = "The Dark Tower"
+  },
+  StageGroup_148858_TypeText = {
+    Text = "Quest for the Grail"
+  },
+  StageGroup_148859_Name = {
+    Text = "Lure of the Shadow"
+  },
+  StageGroup_148859_TypeText = {
+    Text = "Quest for the Grail"
+  },
+  StageGroup_151447_Desc = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_151447_Name = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_151447_TypeText = {
+    Text = "Investigation: Hard"
+  },
+  StageGroup_151448_Desc = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_151448_Name = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_151448_TypeText = {
+    Text = "Investigation"
+  },
+  StageGroup_151834_Name = {
+    Text = "Dawn Has Come"
+  },
+  StageGroup_151834_TypeText = {
+    Text = "Murder Mystery Night"
+  },
+  StageGroup_151835_Name = {Text = "The Witch"},
+  StageGroup_151835_TypeText = {
+    Text = "Murder Mystery Night"
+  },
+  StageGroup_151836_Name = {Text = "The Hunter"},
+  StageGroup_151836_TypeText = {
+    Text = "Murder Mystery Night"
+  },
+  StageGroup_151837_Desc = {
+    Text = [[
+We all already know the end to this story. Let's tell it from the start again.
+A long, long time ago, a little cuckoo opened her eyes in a sparrow's nest.]]
+  },
+  StageGroup_151837_Name = {
+    Text = "The Diaries of a Princess"
+  },
+  StageGroup_151837_TypeText = {
+    Text = "Psyche Deepdive"
+  },
+  StageGroup_151838_Name = {
+    Text = "The Killers"
+  },
+  StageGroup_151838_TypeText = {
+    Text = "Murder Mystery Night"
+  },
+  StageGroup_151839_Name = {Text = "The Seer"},
+  StageGroup_151839_TypeText = {
+    Text = "Murder Mystery Night"
+  },
+  StageGroup_151840_Name = {Text = "The Knight"},
+  StageGroup_151840_TypeText = {
+    Text = "Murder Mystery Night"
+  },
+  StageGroup_151841_Name = {
+    Text = "Night Falls, Eyes Closed"
+  },
+  StageGroup_151841_TypeText = {
+    Text = "Murder Mystery Night"
+  },
+  StageGroup_152734_Name = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_152734_TypeText = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_152735_Name = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_152735_TypeText = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_153806_Name = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_153806_TypeText = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_153807_Name = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_153807_TypeText = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_153808_Name = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_153808_TypeText = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_153809_Name = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_153809_TypeText = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_153810_Name = {
+    Text = "Suggested Translation"
+  },
+  StageGroup_153810_TypeText = {
+    Text = "Suggested Translation"
   },
   StageGroup_15868_Desc = {
     Text = "The crumbling idol beholds its people;\nIt watches them survive, multiply, fight—and in time, forget it entirely.\nThe crumbling idol longs for its people..."
@@ -1157,7 +1262,7 @@ It only opens its dark, gaping doors at midnight, welcoming those with ill inten
     Text = "Waxen Legacy"
   },
   StageGroup_15895_TypeText = {
-    Text = "Investigation Hard"
+    Text = "Investigation: Hard"
   },
   StageGroup_15896_Desc = {
     Text = "Mist shrouds the ancient city of Londinium, and darkness lurks where the dim streetlights fail to reach."
@@ -1270,7 +1375,7 @@ It leads you from one darkness into another.]]
     Text = "Eye of the Storm"
   },
   StageGroup_15905_TypeText = {
-    Text = "Investigation Hard"
+    Text = "Investigation: Hard"
   },
   StageGroup_15906_Desc = {
     Text = "Welcome to the hospitable town of Rye—where the barking of dogs on winter nights makes every visitor feel at home."
@@ -1279,7 +1384,7 @@ It leads you from one darkness into another.]]
     Text = "Beware of Hounds"
   },
   StageGroup_15906_TypeText = {
-    Text = "Investigation Hard"
+    Text = "Investigation: Hard"
   },
   StageGroup_15907_Desc = {
     Text = "A strange ship; a strange girl; and strange enemies. Adrift upon the sea, what awaits our investigators is a struggle against fate..."
@@ -1314,7 +1419,7 @@ After losing contact during a storm, it completely vanished from the mundane wor
     Text = "<Black:Advanced Skill Materials>"
   },
   StageGroup_15909_TypeText = {
-    Text = "Shadow Beyond the Boundary"
+    Text = "Shadows Beyond"
   },
   StageGroup_15910_Desc = {
     Text = [[
@@ -1399,7 +1504,7 @@ This is a premeditated reunion.]]
     Text = "East District's Enigma"
   },
   StageGroup_15917_TypeText = {
-    Text = "Investigation Hard"
+    Text = "Investigation: Hard"
   },
   StageGroup_15918_Desc = {
     Text = [[
@@ -1437,7 +1542,7 @@ It only opens its dark, gaping doors at midnight, welcoming those with ill inten
     Text = "Where Silence Reigns"
   },
   StageGroup_15921_TypeText = {
-    Text = "Investigation Hard"
+    Text = "Investigation: Hard"
   },
   StageGroup_15922_Desc = {
     Text = "Welcome to the hospitable town of Rye—where the barking of dogs on winter nights makes every visitor feel at home."
@@ -1700,7 +1805,7 @@ The small body has borne all its owner's tears, yet cannot offer a single word o
     Text = "Twisted Stars"
   },
   StageGroup_15946_TypeText = {
-    Text = "Investigation Hard"
+    Text = "Investigation: Hard"
   },
   StageGroup_15947_Desc = {
     Text = [[
@@ -1854,7 +1959,7 @@ Sanga was beautiful and remote as a sculpture. She smiled at Camille in the ligh
 From that day, Camille made a wish: to be together forever.]]
   },
   StageGroup_20222_Name = {
-    Text = "Sculpted Like a Song"
+    Text = "Melodic Sculpting"
   },
   StageGroup_20222_TypeText = {
     Text = "Psyche Deepdive"
@@ -1866,7 +1971,7 @@ Sanga was beautiful and remote as a sculpture. She smiled at Camille in the ligh
 From that day, Camille made a wish: to be together forever.]]
   },
   StageGroup_20223_Name = {
-    Text = "Sculpted Like a Song"
+    Text = "Melodic Sculpting"
   },
   StageGroup_20223_TypeText = {
     Text = "Psyche Deepdive"
@@ -1878,7 +1983,7 @@ Sanga was beautiful and remote as a sculpture. She smiled at Camille in the ligh
 From that day, Camille made a wish: to be together forever.]]
   },
   StageGroup_20224_Name = {
-    Text = "Sculpted Like a Song"
+    Text = "Melodic Sculpting"
   },
   StageGroup_20224_TypeText = {
     Text = "Psyche Deepdive"
@@ -1933,7 +2038,7 @@ The resonance of spirit and heart allows you to enter their memories, to enter t
 Live through love and suffering; witness grandeur and tenderness. Only then will you comprehend the magnitude of emotion.]]
   },
   StageGroup_20449_Name = {
-    Text = "The Knight's Wish"
+    Text = "A Knight's Wish"
   },
   StageGroup_20449_TypeText = {
     Text = "Psyche Deepdive"
@@ -1967,7 +2072,7 @@ The resonance of spirit and heart allows you to enter their memories, to enter t
 Live through love and suffering; witness grandeur and tenderness. Only then will you comprehend the magnitude of emotion.]]
   },
   StageGroup_20452_Name = {
-    Text = "The Knight's Wish"
+    Text = "A Knight's Wish"
   },
   StageGroup_20452_TypeText = {
     Text = "Psyche Deepdive"
@@ -1989,7 +2094,7 @@ The resonance of spirit and heart allows you to enter their memories, to enter t
 Live through love and suffering; witness grandeur and tenderness. Only then will you comprehend the magnitude of emotion.]]
   },
   StageGroup_20454_Name = {
-    Text = "The Knight's Wish"
+    Text = "A Knight's Wish"
   },
   StageGroup_20454_TypeText = {
     Text = "Psyche Deepdive"
@@ -1998,7 +2103,7 @@ Live through love and suffering; witness grandeur and tenderness. Only then will
     Text = "A magical camera, a reel of enchanted film, and a band of little fellows who can barely read—this \"experiment\" mission is destined to be anything but smooth."
   },
   StageGroup_23621_Name = {
-    Text = "The Magic of Storytelling"
+    Text = "The Magic of Stories"
   },
   StageGroup_23621_TypeText = {
     Text = "Special Ops"
@@ -2007,7 +2112,7 @@ Live through love and suffering; witness grandeur and tenderness. Only then will
     Text = "A magical camera, a reel of enchanted film, and a band of little fellows who can barely read—this \"experiment\" mission is destined to be anything but smooth."
   },
   StageGroup_23622_Name = {
-    Text = "The Magic of Storytelling"
+    Text = "The Magic of Stories"
   },
   StageGroup_23622_TypeText = {
     Text = "Special Ops"
@@ -2016,7 +2121,7 @@ Live through love and suffering; witness grandeur and tenderness. Only then will
     Text = "A magical camera, a reel of enchanted film, and a band of little fellows who can barely read—this \"experiment\" mission is destined to be anything but smooth."
   },
   StageGroup_23623_Name = {
-    Text = "The Magic of Storytelling"
+    Text = "The Magic of Stories"
   },
   StageGroup_23623_TypeText = {
     Text = "Special Ops"
@@ -2071,7 +2176,7 @@ This is a premeditated reunion.]]
     Text = "Special Ops"
   },
   StageGroup_24437_Desc = {
-    Text = "Ladies and gentlemen.\nThe gentle night has drawn back its curtain—prepare your finest drink.\nThis is a long story. Allow us to tell it at our leisure."
+    Text = "Ladies and gentlemen.\nThe gentle night has drawn back its curtain—prepare your finest wine.\nThis is a long tale, and we shall tell it slowly..."
   },
   StageGroup_24437_Name = {
     Text = "Tribute to the Rose"
@@ -2080,7 +2185,7 @@ This is a premeditated reunion.]]
     Text = "Special Ops"
   },
   StageGroup_24438_Desc = {
-    Text = "Ladies and gentlemen.\nThe gentle night has drawn back its curtain—prepare your finest drink.\nThis is a long story. Allow us to tell it at our leisure."
+    Text = "Ladies and gentlemen.\nThe gentle night has drawn back its curtain—prepare your finest wine.\nThis is a long tale, and we shall tell it slowly..."
   },
   StageGroup_24438_Name = {
     Text = "Tribute to the Rose"
@@ -2343,7 +2448,7 @@ The endless ocean, the scorching sun, a Philistine hero in exile, and his sole c
 This is a story of "The Fall."]]
   },
   StageGroup_43515_Name = {
-    Text = "The Fall of Giant"
+    Text = "The Fall of A Giant"
   },
   StageGroup_43515_TypeText = {
     Text = "Psyche Deepdive"
@@ -2354,7 +2459,7 @@ The endless ocean, the scorching sun, a Philistine hero in exile, and his sole c
 This is a story of "The Fall."]]
   },
   StageGroup_43516_Name = {
-    Text = "The Fall of Giant"
+    Text = "The Fall of A Giant"
   },
   StageGroup_43516_TypeText = {
     Text = "Psyche Deepdive"
@@ -2365,7 +2470,7 @@ The endless ocean, the scorching sun, a Philistine hero in exile, and his sole c
 This is a story of "The Fall."]]
   },
   StageGroup_43517_Name = {
-    Text = "The Fall of Giant"
+    Text = "The Fall of A Giant"
   },
   StageGroup_43517_TypeText = {
     Text = "Psyche Deepdive"
@@ -2572,9 +2677,7 @@ Wait, let's first confirm which "Mason" has gotten into trouble?]]
   StageGroup_46613_TypeText = {
     Text = "Memory Code"
   },
-  StageGroup_46614_Name = {
-    Text = "Mirror's Gaze"
-  },
+  StageGroup_46614_Name = {Text = "Mirror"},
   StageGroup_46614_TypeText = {
     Text = "Memory Code"
   },
@@ -2636,7 +2739,7 @@ Wait, let's first confirm which "Mason" has gotten into trouble?]]
     Text = "Desire's Flow"
   },
   StageGroup_48869_TypeText = {
-    Text = "Investigation Hard"
+    Text = "Investigation: Hard"
   },
   StageGroup_48870_Desc = {
     Text = "Remouahe, a desert nation located in central Kadath.\nNurtured by the \"Holy River,\" the Aram civilization quietly rises—and quietly, it fades away..."
@@ -2669,7 +2772,7 @@ Wait, let's first confirm which "Mason" has gotten into trouble?]]
     Text = "<Black:Advanced Skill Materials>"
   },
   StageGroup_49169_TypeText = {
-    Text = "Relics of the Sandy Sea"
+    Text = "Relics of the Sand"
   },
   StageGroup_49370_Desc = {
     Text = "Thais Event Stage 10"
@@ -3321,39 +3424,39 @@ She offers sacrifices to the Abyss, but the only voice that answers is her own.]
     Text = "Veil of Shroud"
   },
   StageGroup_55076_TypeText = {
-    Text = "Dark Uterus"
+    Text = "Darkling Womb"
   },
   StageGroup_55077_Name = {Text = "Dormancy"},
   StageGroup_55077_TypeText = {
-    Text = "Dark Uterus"
+    Text = "Darkling Womb"
   },
   StageGroup_55078_Name = {
     Text = "Lamb's Sacrifice"
   },
   StageGroup_55078_TypeText = {
-    Text = "Dark Uterus"
+    Text = "Darkling Womb"
   },
   StageGroup_55079_Name = {
     Text = "Yellow Star"
   },
   StageGroup_55079_TypeText = {
-    Text = "Dark Uterus"
+    Text = "Darkling Womb"
   },
   StageGroup_55080_Name = {
     Text = "Time's Fracture"
   },
   StageGroup_55080_TypeText = {
-    Text = "Dark Uterus"
+    Text = "Darkling Womb"
   },
   StageGroup_55081_Name = {
     Text = "Executioner's Blade"
   },
   StageGroup_55081_TypeText = {
-    Text = "Dark Uterus"
+    Text = "Darkling Womb"
   },
   StageGroup_55082_Name = {Text = "His Coming"},
   StageGroup_55082_TypeText = {
-    Text = "Dark Uterus"
+    Text = "Darkling Womb"
   },
   StageGroup_55083_Name = {Text = "A Twig"},
   StageGroup_55083_TypeText = {
@@ -3783,9 +3886,7 @@ What she fights for is the first spring of her life.]]
   StageGroup_58313_TypeText = {
     Text = "Memory Code"
   },
-  StageGroup_58314_Name = {
-    Text = "Mirror's Gaze"
-  },
+  StageGroup_58314_Name = {Text = "Mirror"},
   StageGroup_58314_TypeText = {
     Text = "Memory Code"
   },
@@ -3844,7 +3945,7 @@ Gently, the baton rises. Are you ready to listen to the deepest secrets of the u
     Text = "The black water churns in frenzy, welcoming their first and only master."
   },
   StageGroup_58901_Name = {
-    Text = "Tide of the Dark Pool"
+    Text = "Tides of the Black Pool"
   },
   StageGroup_58901_StageGroupRewardDescription = {
     Text = "<Black:Advanced Skill Materials>"
@@ -3872,7 +3973,7 @@ Gently, the baton rises. Are you ready to listen to the deepest secrets of the u
     Text = "Last Symphony"
   },
   StageGroup_58906_TypeText = {
-    Text = "Investigation Hard"
+    Text = "Investigation: Hard"
   },
   StageGroup_66376_Name = {
     Text = "Workhouse: Vision of Lament"
@@ -3887,7 +3988,7 @@ Gently, the baton rises. Are you ready to listen to the deepest secrets of the u
     Text = "Fight Together in the Primordial War"
   },
   StageGroup_66378_Name = {
-    Text = "Wax Museum:: Vision of Fear"
+    Text = "Wax Museum: Vision of Fear"
   },
   StageGroup_66378_TypeText = {
     Text = "Fight Together in the Primordial War"
@@ -3923,7 +4024,7 @@ Gently, the baton rises. Are you ready to listen to the deepest secrets of the u
     Text = "A Long Dream's End"
   },
   StageGroup_67785_TypeText = {
-    Text = "Investigation Difficulty"
+    Text = "Investigation: Hard"
   },
   StageGroup_67786_Desc = {
     Text = "It had a long dream.\nIt dreamed of gods and stars; of dust giving rise to civilization, and of civilization returning to dust.\nIt dreamed of hate and love; of joy and fear.\nIt woke with a start. Everything in its dream—had never existed."
@@ -3947,27 +4048,27 @@ Gently, the baton rises. Are you ready to listen to the deepest secrets of the u
     Text = "Pleasant Fantasy"
   },
   StageGroup_68412_TypeText = {
-    Text = "Gaze of the Deep Sea"
+    Text = "Gaze of the Abyss"
   },
   StageGroup_68413_Name = {Text = "Nostalgia"},
   StageGroup_68413_TypeText = {
-    Text = "Gaze of the Deep Sea"
+    Text = "Gaze of the Abyss"
   },
   StageGroup_68414_Name = {
     Text = "Humanity's End"
   },
   StageGroup_68414_TypeText = {
-    Text = "Gaze of the Deep Sea"
+    Text = "Gaze of the Abyss"
   },
   StageGroup_68415_Name = {
     Text = "Kingdom Falls"
   },
   StageGroup_68415_TypeText = {
-    Text = "Gaze of the Deep Sea"
+    Text = "Gaze of the Abyss"
   },
   StageGroup_68416_Name = {Text = "Divine Eye"},
   StageGroup_68416_TypeText = {
-    Text = "Gaze of the Deep Sea"
+    Text = "Gaze of the Abyss"
   },
   StageGroup_69322_Name = {
     Text = "D-Effect Zone: Wave 5"
@@ -4301,7 +4402,7 @@ Traverse the void of lightless stars, reuniting with the fragmented thoughts of 
     Text = "Investigation"
   },
   StageGroup_70940_Desc = {
-    Text = "Rejoice, my friend♪\nBeneath the moonlight, bones quietly bloom♪\nMy beloved lies still on a silver plate♪\nAll the guests have arrived! Sing! Dance!♪\nWe never pray for the dead, we never mourn the corpses♪\nShe gave me her memories, she gave me her tears♪\nLet us swallow her soul, her decaying flesh♪\nIn this feast of death, we are reunited once more♪"
+    Text = "Celebrate, my friend♪\nThe bones beneath the moon hum a rotting tune♪\nA beloved lies still on the silver plate♪\nAll guests have arrived♪Sing! Dance! Now we consecrate!♪\nNever mourn the corpses♪Never pray for the dead♪\nHer memories in my hands♪her tears in my teeth♪\nLet us swallow her soul, her flesh so sweet ♪\nIn our deathly banquet, where loved ones meet♪"
   },
   StageGroup_70940_Name = {
     Text = "Ossuary Gala"
@@ -4319,7 +4420,7 @@ Traverse the void of lightless stars, reuniting with the fragmented thoughts of 
     Text = "Psyche Deepdive"
   },
   StageGroup_72073_Desc = {
-    Text = "Rejoice, my friend♪\nBeneath the moonlight, bones quietly bloom♪\nMy beloved lies still on a silver plate♪\nAll guests have arrived♪Sing! Dance! Now we consecrate!♪\nNever mourn the corpses♪Never pray for the dead♪\nHer memories in my hands♪her tears in my teeth♪\nLet us swallow her soul, her flesh so sweet ♪\nIn our deathly banquet, where loved ones meet♪\""
+    Text = "Celebrate, my friend♪\nThe bones beneath the moon hum a rotting tune♪\nA beloved lies still on the silver plate♪\nAll guests have arrived♪Sing! Dance! Now we consecrate!♪\nNever mourn the corpses♪Never pray for the dead♪\nHer memories in my hands♪her tears in my teeth♪\nLet us swallow her soul, her flesh so sweet ♪\nIn our deathly banquet, where loved ones meet♪"
   },
   StageGroup_72073_Name = {
     Text = "Ossuary Gala"
@@ -4337,12 +4438,12 @@ Those who enter, please maintain your sanity. Your humanity shall be your only r
     Text = "Metamorphosis"
   },
   StageGroup_72074_TypeText = {
-    Text = "Investigation Difficulty"
+    Text = "Investigation: Hard"
   },
   StageGroup_72075_Desc = {
     Text = [[
 Buried in the gray mist lies the ruins of an ancient city.
-Traverse the void of lightless stars, reuniting with the fragmented thoughts of the Supreme Will in a damaged Dimension.]]
+Traverse the void of lightless stars, reuniting with the fragmented thoughts of the Supreme Will in a damaged dimension.]]
   },
   StageGroup_72075_Name = {
     Text = "Return to the Big Smoke"
@@ -5527,188 +5628,202 @@ And heavy graves.]]
   StageGroup_81764_Name = {
     Text = "Hollow Tremors"
   },
-  StageGroup_81764_TypeText = {Text = "Bleak Tide"},
+  StageGroup_81764_TypeText = {
+    Text = "Anomalous Tide"
+  },
   StageGroup_81765_Name = {
     Text = "Celestial Witness"
   },
-  StageGroup_81765_TypeText = {Text = "Bleak Tide"},
+  StageGroup_81765_TypeText = {
+    Text = "Anomalous Tide"
+  },
   StageGroup_81766_Name = {
     Text = "Ritual Echoes"
   },
-  StageGroup_81766_TypeText = {Text = "Bleak Tide"},
+  StageGroup_81766_TypeText = {
+    Text = "Anomalous Tide"
+  },
   StageGroup_81767_Name = {
     Text = "The Void Beckons"
   },
-  StageGroup_81767_TypeText = {Text = "Bleak Tide"},
+  StageGroup_81767_TypeText = {
+    Text = "Anomalous Tide"
+  },
   StageGroup_81768_Name = {
     Text = "Divine Whispers"
   },
-  StageGroup_81768_TypeText = {Text = "Bleak Tide"},
+  StageGroup_81768_TypeText = {
+    Text = "Anomalous Tide"
+  },
   StageGroup_81769_Name = {
     Text = "Sovereign's Decree"
   },
-  StageGroup_81769_TypeText = {Text = "Bleak Tide"},
+  StageGroup_81769_TypeText = {
+    Text = "Anomalous Tide"
+  },
   StageGroup_81770_Name = {
     Text = "Unjust Devotion"
   },
-  StageGroup_81770_TypeText = {Text = "Bleak Tide"},
-  StageGroup_83339_Name = {Text = "Wave 3"},
+  StageGroup_81770_TypeText = {
+    Text = "Anomalous Tide"
+  },
+  StageGroup_83339_Name = {Text = "Zone 3"},
   StageGroup_83339_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83340_Name = {Text = "Wave 2"},
+  StageGroup_83340_Name = {Text = "Zone 2"},
   StageGroup_83340_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83341_Name = {Text = "Wave 1"},
+  StageGroup_83341_Name = {Text = "Zone 1"},
   StageGroup_83341_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83342_Name = {Text = "Wave 5"},
+  StageGroup_83342_Name = {Text = "Zone 5"},
   StageGroup_83342_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83343_Name = {Text = "Wave 4"},
+  StageGroup_83343_Name = {Text = "Zone 4"},
   StageGroup_83343_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83344_Name = {Text = "Wave 2"},
+  StageGroup_83344_Name = {Text = "Zone 2"},
   StageGroup_83344_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83345_Name = {Text = "Wave 3"},
+  StageGroup_83345_Name = {Text = "Zone 3"},
   StageGroup_83345_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83346_Name = {Text = "Wave 1"},
+  StageGroup_83346_Name = {Text = "Zone 1"},
   StageGroup_83346_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83347_Name = {Text = "Wave 4"},
+  StageGroup_83347_Name = {Text = "Zone 4"},
   StageGroup_83347_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83348_Name = {Text = "Wave 5"},
+  StageGroup_83348_Name = {Text = "Zone 5"},
   StageGroup_83348_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83349_Name = {Text = "Wave 4"},
+  StageGroup_83349_Name = {Text = "Zone 4"},
   StageGroup_83349_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83350_Name = {Text = "Wave 5"},
+  StageGroup_83350_Name = {Text = "Zone 5"},
   StageGroup_83350_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83351_Name = {Text = "Wave 2"},
+  StageGroup_83351_Name = {Text = "Zone 2"},
   StageGroup_83351_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83352_Name = {Text = "Wave 3"},
+  StageGroup_83352_Name = {Text = "Zone 3"},
   StageGroup_83352_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83353_Name = {Text = "Wave 1"},
+  StageGroup_83353_Name = {Text = "Zone 1"},
   StageGroup_83353_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83354_Name = {Text = "Wave 5"},
+  StageGroup_83354_Name = {Text = "Zone 5"},
   StageGroup_83354_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83355_Name = {Text = "Wave 4"},
+  StageGroup_83355_Name = {Text = "Zone 4"},
   StageGroup_83355_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83356_Name = {Text = "Wave 1"},
+  StageGroup_83356_Name = {Text = "Zone 1"},
   StageGroup_83356_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83357_Name = {Text = "Wave 3"},
+  StageGroup_83357_Name = {Text = "Zone 3"},
   StageGroup_83357_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83358_Name = {Text = "Wave 2"},
+  StageGroup_83358_Name = {Text = "Zone 2"},
   StageGroup_83358_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83359_Name = {Text = "Wave 4"},
+  StageGroup_83359_Name = {Text = "Zone 4"},
   StageGroup_83359_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83360_Name = {Text = "Wave 5"},
+  StageGroup_83360_Name = {Text = "Zone 5"},
   StageGroup_83360_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83361_Name = {Text = "Wave 1"},
+  StageGroup_83361_Name = {Text = "Zone 1"},
   StageGroup_83361_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83362_Name = {Text = "Wave 2"},
+  StageGroup_83362_Name = {Text = "Zone 2"},
   StageGroup_83362_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83363_Name = {Text = "Wave 3"},
+  StageGroup_83363_Name = {Text = "Zone 3"},
   StageGroup_83363_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83364_Name = {Text = "Wave 4"},
+  StageGroup_83364_Name = {Text = "Zone 4"},
   StageGroup_83364_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83365_Name = {Text = "Wave 5"},
+  StageGroup_83365_Name = {Text = "Zone 5"},
   StageGroup_83365_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83366_Name = {Text = "Wave 2"},
+  StageGroup_83366_Name = {Text = "Zone 2"},
   StageGroup_83366_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83367_Name = {Text = "Wave 3"},
+  StageGroup_83367_Name = {Text = "Zone 3"},
   StageGroup_83367_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83368_Name = {Text = "Wave 1"},
+  StageGroup_83368_Name = {Text = "Zone 1"},
   StageGroup_83368_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83369_Name = {Text = "Wave 5"},
+  StageGroup_83369_Name = {Text = "Zone 5"},
   StageGroup_83369_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83370_Name = {Text = "Wave 4"},
+  StageGroup_83370_Name = {Text = "Zone 4"},
   StageGroup_83370_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83371_Name = {Text = "Wave 1"},
+  StageGroup_83371_Name = {Text = "Zone 1"},
   StageGroup_83371_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83372_Name = {Text = "Wave 3"},
+  StageGroup_83372_Name = {Text = "Zone 3"},
   StageGroup_83372_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83373_Name = {Text = "Wave 2"},
+  StageGroup_83373_Name = {Text = "Zone 2"},
   StageGroup_83373_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83374_Name = {Text = "Wave 4"},
+  StageGroup_83374_Name = {Text = "Zone 4"},
   StageGroup_83374_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83375_Name = {Text = "Wave 5"},
+  StageGroup_83375_Name = {Text = "Zone 5"},
   StageGroup_83375_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83376_Name = {Text = "Wave 1"},
+  StageGroup_83376_Name = {Text = "Zone 1"},
   StageGroup_83376_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83377_Name = {Text = "Wave 2"},
+  StageGroup_83377_Name = {Text = "Zone 2"},
   StageGroup_83377_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83378_Name = {Text = "Wave 3"},
+  StageGroup_83378_Name = {Text = "Zone 3"},
   StageGroup_83378_TypeText = {
     Text = "Team Lineup"
   },
@@ -5792,443 +5907,443 @@ And heavy graves.]]
   StageGroup_83398_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83399_Name = {Text = "Wave 5"},
+  StageGroup_83399_Name = {Text = "Zone 5"},
   StageGroup_83399_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83400_Name = {Text = "Wave 4"},
+  StageGroup_83400_Name = {Text = "Zone 4"},
   StageGroup_83400_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83401_Name = {Text = "Wave 1"},
+  StageGroup_83401_Name = {Text = "Zone 1"},
   StageGroup_83401_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83402_Name = {Text = "Wave 3"},
+  StageGroup_83402_Name = {Text = "Zone 3"},
   StageGroup_83402_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83403_Name = {Text = "Wave 2"},
+  StageGroup_83403_Name = {Text = "Zone 2"},
   StageGroup_83403_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83404_Name = {Text = "Wave 4"},
+  StageGroup_83404_Name = {Text = "Zone 4"},
   StageGroup_83404_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83405_Name = {Text = "Wave 5"},
+  StageGroup_83405_Name = {Text = "Zone 5"},
   StageGroup_83405_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83406_Name = {Text = "Wave 1"},
+  StageGroup_83406_Name = {Text = "Zone 1"},
   StageGroup_83406_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83407_Name = {Text = "Wave 2"},
+  StageGroup_83407_Name = {Text = "Zone 2"},
   StageGroup_83407_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83408_Name = {Text = "Wave 3"},
+  StageGroup_83408_Name = {Text = "Zone 3"},
   StageGroup_83408_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83409_Name = {Text = "Wave 3"},
+  StageGroup_83409_Name = {Text = "Zone 3"},
   StageGroup_83409_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83410_Name = {Text = "Wave 2"},
+  StageGroup_83410_Name = {Text = "Zone 2"},
   StageGroup_83410_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83411_Name = {Text = "Wave 1"},
+  StageGroup_83411_Name = {Text = "Zone 1"},
   StageGroup_83411_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83412_Name = {Text = "Wave 5"},
+  StageGroup_83412_Name = {Text = "Zone 5"},
   StageGroup_83412_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83413_Name = {Text = "Wave 4"},
+  StageGroup_83413_Name = {Text = "Zone 4"},
   StageGroup_83413_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83414_Name = {Text = "Wave 2"},
+  StageGroup_83414_Name = {Text = "Zone 2"},
   StageGroup_83414_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83415_Name = {Text = "Wave 3"},
+  StageGroup_83415_Name = {Text = "Zone 3"},
   StageGroup_83415_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83416_Name = {Text = "Wave 1"},
+  StageGroup_83416_Name = {Text = "Zone 1"},
   StageGroup_83416_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83417_Name = {Text = "Wave 4"},
+  StageGroup_83417_Name = {Text = "Zone 4"},
   StageGroup_83417_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83418_Name = {Text = "Wave 5"},
+  StageGroup_83418_Name = {Text = "Zone 5"},
   StageGroup_83418_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83419_Name = {Text = "Wave 5"},
+  StageGroup_83419_Name = {Text = "Zone 5"},
   StageGroup_83419_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83420_Name = {Text = "Wave 4"},
+  StageGroup_83420_Name = {Text = "Zone 4"},
   StageGroup_83420_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83421_Name = {Text = "Wave 3"},
+  StageGroup_83421_Name = {Text = "Zone 3"},
   StageGroup_83421_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83422_Name = {Text = "Wave 2"},
+  StageGroup_83422_Name = {Text = "Zone 2"},
   StageGroup_83422_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83423_Name = {Text = "Wave 1"},
+  StageGroup_83423_Name = {Text = "Zone 1"},
   StageGroup_83423_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83424_Name = {Text = "Wave 1"},
+  StageGroup_83424_Name = {Text = "Zone 1"},
   StageGroup_83424_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83425_Name = {Text = "Wave 3"},
+  StageGroup_83425_Name = {Text = "Zone 3"},
   StageGroup_83425_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83426_Name = {Text = "Wave 2"},
+  StageGroup_83426_Name = {Text = "Zone 2"},
   StageGroup_83426_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83427_Name = {Text = "Wave 5"},
+  StageGroup_83427_Name = {Text = "Zone 5"},
   StageGroup_83427_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83428_Name = {Text = "Wave 4"},
+  StageGroup_83428_Name = {Text = "Zone 4"},
   StageGroup_83428_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83429_Name = {Text = "Wave 1"},
+  StageGroup_83429_Name = {Text = "Zone 1"},
   StageGroup_83429_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83430_Name = {Text = "Wave 2"},
+  StageGroup_83430_Name = {Text = "Zone 2"},
   StageGroup_83430_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83431_Name = {Text = "Wave 3"},
+  StageGroup_83431_Name = {Text = "Zone 3"},
   StageGroup_83431_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83432_Name = {Text = "Wave 4"},
+  StageGroup_83432_Name = {Text = "Zone 4"},
   StageGroup_83432_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83433_Name = {Text = "Wave 5"},
+  StageGroup_83433_Name = {Text = "Zone 5"},
   StageGroup_83433_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83434_Name = {Text = "Wave 5"},
+  StageGroup_83434_Name = {Text = "Zone 5"},
   StageGroup_83434_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83435_Name = {Text = "Wave 4"},
+  StageGroup_83435_Name = {Text = "Zone 4"},
   StageGroup_83435_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83436_Name = {Text = "Wave 3"},
+  StageGroup_83436_Name = {Text = "Zone 3"},
   StageGroup_83436_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83437_Name = {Text = "Wave 2"},
+  StageGroup_83437_Name = {Text = "Zone 2"},
   StageGroup_83437_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83438_Name = {Text = "Wave 1"},
+  StageGroup_83438_Name = {Text = "Zone 1"},
   StageGroup_83438_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83439_Name = {Text = "Wave 4"},
+  StageGroup_83439_Name = {Text = "Zone 4"},
   StageGroup_83439_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83440_Name = {Text = "Wave 5"},
+  StageGroup_83440_Name = {Text = "Zone 5"},
   StageGroup_83440_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83441_Name = {Text = "Wave 2"},
+  StageGroup_83441_Name = {Text = "Zone 2"},
   StageGroup_83441_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83442_Name = {Text = "Wave 3"},
+  StageGroup_83442_Name = {Text = "Zone 3"},
   StageGroup_83442_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83443_Name = {Text = "Wave 5"},
+  StageGroup_83443_Name = {Text = "Zone 5"},
   StageGroup_83443_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83444_Name = {Text = "Wave 1"},
+  StageGroup_83444_Name = {Text = "Zone 1"},
   StageGroup_83444_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83445_Name = {Text = "Wave 4"},
+  StageGroup_83445_Name = {Text = "Zone 4"},
   StageGroup_83445_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83446_Name = {Text = "Wave 5"},
+  StageGroup_83446_Name = {Text = "Zone 5"},
   StageGroup_83446_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83447_Name = {Text = "Wave 2"},
+  StageGroup_83447_Name = {Text = "Zone 2"},
   StageGroup_83447_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83448_Name = {Text = "Wave 3"},
+  StageGroup_83448_Name = {Text = "Zone 3"},
   StageGroup_83448_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83449_Name = {Text = "Wave 1"},
+  StageGroup_83449_Name = {Text = "Zone 1"},
   StageGroup_83449_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83450_Name = {Text = "Wave 1"},
+  StageGroup_83450_Name = {Text = "Zone 1"},
   StageGroup_83450_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83451_Name = {Text = "Wave 3"},
+  StageGroup_83451_Name = {Text = "Zone 3"},
   StageGroup_83451_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83452_Name = {Text = "Wave 2"},
+  StageGroup_83452_Name = {Text = "Zone 2"},
   StageGroup_83452_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83453_Name = {Text = "Wave 5"},
+  StageGroup_83453_Name = {Text = "Zone 5"},
   StageGroup_83453_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83454_Name = {Text = "Wave 4"},
+  StageGroup_83454_Name = {Text = "Zone 4"},
   StageGroup_83454_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83455_Name = {Text = "Wave 1"},
+  StageGroup_83455_Name = {Text = "Zone 1"},
   StageGroup_83455_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83456_Name = {Text = "Wave 2"},
+  StageGroup_83456_Name = {Text = "Zone 2"},
   StageGroup_83456_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83457_Name = {Text = "Wave 3"},
+  StageGroup_83457_Name = {Text = "Zone 3"},
   StageGroup_83457_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83458_Name = {Text = "Wave 4"},
+  StageGroup_83458_Name = {Text = "Zone 4"},
   StageGroup_83458_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83459_Name = {Text = "Wave 5"},
+  StageGroup_83459_Name = {Text = "Zone 5"},
   StageGroup_83459_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83460_Name = {Text = "Wave 5"},
+  StageGroup_83460_Name = {Text = "Zone 5"},
   StageGroup_83460_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83461_Name = {Text = "Wave 4"},
+  StageGroup_83461_Name = {Text = "Zone 4"},
   StageGroup_83461_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83462_Name = {Text = "Wave 3"},
+  StageGroup_83462_Name = {Text = "Zone 3"},
   StageGroup_83462_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83463_Name = {Text = "Wave 2"},
+  StageGroup_83463_Name = {Text = "Zone 2"},
   StageGroup_83463_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83464_Name = {Text = "Wave 1"},
+  StageGroup_83464_Name = {Text = "Zone 1"},
   StageGroup_83464_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83465_Name = {Text = "Wave 5"},
+  StageGroup_83465_Name = {Text = "Zone 5"},
   StageGroup_83465_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83466_Name = {Text = "Wave 4"},
+  StageGroup_83466_Name = {Text = "Zone 4"},
   StageGroup_83466_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83467_Name = {Text = "Wave 3"},
+  StageGroup_83467_Name = {Text = "Zone 3"},
   StageGroup_83467_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83468_Name = {Text = "Wave 2"},
+  StageGroup_83468_Name = {Text = "Zone 2"},
   StageGroup_83468_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83469_Name = {Text = "Wave 1"},
+  StageGroup_83469_Name = {Text = "Zone 1"},
   StageGroup_83469_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83470_Name = {Text = "Wave 3"},
+  StageGroup_83470_Name = {Text = "Zone 3"},
   StageGroup_83470_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83471_Name = {Text = "Wave 2"},
+  StageGroup_83471_Name = {Text = "Zone 2"},
   StageGroup_83471_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83472_Name = {Text = "Wave 5"},
+  StageGroup_83472_Name = {Text = "Zone 5"},
   StageGroup_83472_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83473_Name = {Text = "Wave 4"},
+  StageGroup_83473_Name = {Text = "Zone 4"},
   StageGroup_83473_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83474_Name = {Text = "Wave 1"},
+  StageGroup_83474_Name = {Text = "Zone 1"},
   StageGroup_83474_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83475_Name = {Text = "Wave 2"},
+  StageGroup_83475_Name = {Text = "Zone 2"},
   StageGroup_83475_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83476_Name = {Text = "Wave 3"},
+  StageGroup_83476_Name = {Text = "Zone 3"},
   StageGroup_83476_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83477_Name = {Text = "Wave 4"},
+  StageGroup_83477_Name = {Text = "Zone 4"},
   StageGroup_83477_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83478_Name = {Text = "Wave 5"},
+  StageGroup_83478_Name = {Text = "Zone 5"},
   StageGroup_83478_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83479_Name = {Text = "Wave 1"},
+  StageGroup_83479_Name = {Text = "Zone 1"},
   StageGroup_83479_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83480_Name = {Text = "Wave 4"},
+  StageGroup_83480_Name = {Text = "Zone 4"},
   StageGroup_83480_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83481_Name = {Text = "Wave 5"},
+  StageGroup_83481_Name = {Text = "Zone 5"},
   StageGroup_83481_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83482_Name = {Text = "Wave 2"},
+  StageGroup_83482_Name = {Text = "Zone 2"},
   StageGroup_83482_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83483_Name = {Text = "Wave 3"},
+  StageGroup_83483_Name = {Text = "Zone 3"},
   StageGroup_83483_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83484_Name = {Text = "Wave 1"},
+  StageGroup_83484_Name = {Text = "Zone 1"},
   StageGroup_83484_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83485_Name = {Text = "Wave 1"},
+  StageGroup_83485_Name = {Text = "Zone 1"},
   StageGroup_83485_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83486_Name = {Text = "Wave 4"},
+  StageGroup_83486_Name = {Text = "Zone 4"},
   StageGroup_83486_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83487_Name = {Text = "Wave 3"},
+  StageGroup_83487_Name = {Text = "Zone 3"},
   StageGroup_83487_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83488_Name = {Text = "Wave 2"},
+  StageGroup_83488_Name = {Text = "Zone 2"},
   StageGroup_83488_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83489_Name = {Text = "Wave 3"},
+  StageGroup_83489_Name = {Text = "Zone 3"},
   StageGroup_83489_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83490_Name = {Text = "Wave 2"},
+  StageGroup_83490_Name = {Text = "Zone 2"},
   StageGroup_83490_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83491_Name = {Text = "Wave 1"},
+  StageGroup_83491_Name = {Text = "Zone 1"},
   StageGroup_83491_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83492_Name = {Text = "Wave 5"},
+  StageGroup_83492_Name = {Text = "Zone 5"},
   StageGroup_83492_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83493_Name = {Text = "Wave 4"},
+  StageGroup_83493_Name = {Text = "Zone 4"},
   StageGroup_83493_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83494_Name = {Text = "Wave 2"},
+  StageGroup_83494_Name = {Text = "Zone 2"},
   StageGroup_83494_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83495_Name = {Text = "Wave 3"},
+  StageGroup_83495_Name = {Text = "Zone 3"},
   StageGroup_83495_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83496_Name = {Text = "Wave 1"},
+  StageGroup_83496_Name = {Text = "Zone 1"},
   StageGroup_83496_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83497_Name = {Text = "Wave 4"},
+  StageGroup_83497_Name = {Text = "Zone 4"},
   StageGroup_83497_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83498_Name = {Text = "Wave 5"},
+  StageGroup_83498_Name = {Text = "Zone 5"},
   StageGroup_83498_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83499_Name = {Text = "Wave 5"},
+  StageGroup_83499_Name = {Text = "Zone 5"},
   StageGroup_83499_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83500_Name = {Text = "Wave 4"},
+  StageGroup_83500_Name = {Text = "Zone 4"},
   StageGroup_83500_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83501_Name = {Text = "Wave 1"},
+  StageGroup_83501_Name = {Text = "Zone 1"},
   StageGroup_83501_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83502_Name = {Text = "Wave 3"},
+  StageGroup_83502_Name = {Text = "Zone 3"},
   StageGroup_83502_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83503_Name = {Text = "Wave 2"},
+  StageGroup_83503_Name = {Text = "Zone 2"},
   StageGroup_83503_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83504_Name = {Text = "Wave 4"},
+  StageGroup_83504_Name = {Text = "Zone 4"},
   StageGroup_83504_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83505_Name = {Text = "Wave 5"},
+  StageGroup_83505_Name = {Text = "Zone 5"},
   StageGroup_83505_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83506_Name = {Text = "Wave 1"},
+  StageGroup_83506_Name = {Text = "Zone 1"},
   StageGroup_83506_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83507_Name = {Text = "Wave 2"},
+  StageGroup_83507_Name = {Text = "Zone 2"},
   StageGroup_83507_TypeText = {
     Text = "Team Lineup"
   },
-  StageGroup_83508_Name = {Text = "Wave 3"},
+  StageGroup_83508_Name = {Text = "Zone 3"},
   StageGroup_83508_TypeText = {
     Text = "Team Lineup"
   },
@@ -6403,31 +6518,31 @@ The Living Flame is born from death, where her former world was buried.]]
     Text = "Inspiration Invasion"
   },
   StageGroup_96828_TypeText = {
-    Text = "Bizzare Sketch"
+    Text = "Bizarre Sketch"
   },
   StageGroup_96829_Name = {
     Text = "Carnival Freeze"
   },
   StageGroup_96829_TypeText = {
-    Text = "Bizzare Sketch"
+    Text = "Bizarre Sketch"
   },
   StageGroup_96830_Name = {
     Text = "Nightmare Pile"
   },
   StageGroup_96830_TypeText = {
-    Text = "Bizzare Sketch"
+    Text = "Bizarre Sketch"
   },
   StageGroup_96832_Name = {
     Text = "Wraith of the Line"
   },
   StageGroup_96832_TypeText = {
-    Text = "Bizzare Sketch"
+    Text = "Bizarre Sketch"
   },
   StageGroup_96833_Name = {
     Text = "Taurus Mad Dance"
   },
   StageGroup_96833_TypeText = {
-    Text = "Bizzare Sketch"
+    Text = "Bizarre Sketch"
   },
   StageGroup_96834_Desc = {
     Text = [[
@@ -6446,13 +6561,13 @@ For the animals, their only desire is the carnival itself.]]
     Text = "Revolution in Hell"
   },
   StageGroup_96836_TypeText = {
-    Text = "Bizzare Sketch"
+    Text = "Bizarre Sketch"
   },
   StageGroup_96837_Name = {
     Text = "Blood Spread"
   },
   StageGroup_96837_TypeText = {
-    Text = "Bizzare Sketch"
+    Text = "Bizarre Sketch"
   },
   StageGroup_97664_Name = {
     Text = "The First Day"
@@ -6513,7 +6628,7 @@ For the animals, their only desire is the carnival itself.]]
     Text = "New Thing Under the Sun"
   },
   StageGroup_97849_Desc = {
-    Text = "Wonderful fantasies are always considered a privilege of children, thus excluded from the rules of reality. But before turning to face the cruel world, you are willing to temporarily forget everything here."
+    Text = "Wonderful fantasies are always seen as a privilege reserved for children, thus excluded from the rules of reality. But before turning to face the cruel world, you are willing to temporarily forget everything here."
   },
   StageGroup_97849_Name = {
     Text = "See You in Neverland"

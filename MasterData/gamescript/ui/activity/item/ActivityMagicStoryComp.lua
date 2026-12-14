@@ -93,8 +93,7 @@ function ActivityMagicStoryComp:BindShopItem()
   if moneyItemCfg then
     self.binder:SetImageSync(self.ui.Image_ShopItem, ItemDataUtils.GetIcon(showMoneyId))
     self.binder:BindToText(self.ui.Text_OwnCount, function()
-      do return ItemDataUtils.GetItemNum end
-      return ItemDataUtils.GetItemNum, showMoneyId
+      return ItemDataUtils.GetItemNum(showMoneyId)
     end)
   end
   self.binder:BindZ1Button(self.ui.Btn_Shop, function()
@@ -119,8 +118,7 @@ function ActivityMagicStoryComp:BindAchievementProgress()
   self.binder:BindToText(self.ui.Text_AchieveProgress, function()
     local taskList = self.activityData.taskList
     local percent = self:GetTaskProgressPercent(taskList, parentTaskList)
-    do return string.format, "%s%%" end
-    return string.format, "%s%%", percent
+    return string.format("%s%%", percent)
   end)
   self.binder:BindComponent(NewRedCom(self.ui.Red_Achieve)):BindActivityTask(self.activityData)
 end
@@ -138,8 +136,7 @@ function ActivityMagicStoryComp:GetTaskProgressPercent(taskList, parentTaskList)
       end
     end
   end
-  do return math.ceil end
-  return math.ceil, finishCount / totalCount * 100, pairs(taskList)
+  return math.ceil(finishCount / totalCount * 100)
 end
 
 function ActivityMagicStoryComp:BindSubPlotRecord()
@@ -194,10 +191,9 @@ function ActivityMagicStoryComp:BindDonationBoxEntrance()
   end
   self.binder:SetText(self.ui.Text_Fundraising, DonationBoxModel.Instance:GetBoxName(self.produceTid))
   self.binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_1, nil, nil, function()
-    do return RedPointDataUtils.GetDonationBoxRed end
-    return RedPointDataUtils.GetDonationBoxRed, {
+    return RedPointDataUtils.GetDonationBoxRed({
       self.produceTid
-    }, self.produceTid
+    })
   end))
   self.binder:BindZ1Button(self.ui.Btn_Limit_1, System.fn(self, self._OnClickDonationBox))
   self:SetDonationBoxState()

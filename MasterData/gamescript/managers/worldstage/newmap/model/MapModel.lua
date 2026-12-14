@@ -219,13 +219,11 @@ function MapModel:GetGearNodeTypeConfig(uid)
 end
 
 function MapModel:GetGearChoasEffect(uid)
-  do return self.GetGearChoasEffectByType, self, uid end
-  return self.GetGearChoasEffectByType, self, uid, 1
+  return self:GetGearChoasEffectByType(uid, 1)
 end
 
 function MapModel:GetGearMonitoredEffect(uid)
-  do return self.GetGearChoasEffectByType, self, uid end
-  return self.GetGearChoasEffectByType, self, uid, 2
+  return self:GetGearChoasEffectByType(uid, 2)
 end
 
 function MapModel:GetGearChoasEffectByType(uid, choasType)
@@ -261,8 +259,7 @@ function MapModel:IsGearChoasNode(uid)
   if not self:IsGearChoas(uid) then
     return
   end
-  do return self.GetGearChoasEffect, self end
-  return self.GetGearChoasEffect, self, uid
+  return self:GetGearChoasEffect(uid)
 end
 
 function MapModel:IsGearMonitored(uid)
@@ -277,6 +274,85 @@ function MapModel:GetGearTid(uid)
   if gear then
     return gear.tid
   end
+end
+
+function MapModel:HasPlayableNodeDialogue(storyList)
+  if not storyList then
+    return false
+  end
+  for _, value in ipairs(storyList) do
+    if tonumber(value) then
+      return true
+    end
+  end
+  return false
+end
+
+function MapModel:GetNodeAvgDialogueIds(nodeTid)
+  local relatedNodeTid = CopyDataUtils.GetRelatedNormalMapNodeId(nodeTid)
+  if not relatedNodeTid then
+    return nil
+  end
+  local relatedNodeCfg = DT.MapNode[relatedNodeTid]
+  if not relatedNodeCfg or not CommonDefine.GearBattleType[relatedNodeCfg.Type] then
+    Logger.ReportApusErrorS("RelatedNormalMapNode not battle, nodeTid " .. tostring(nodeTid) .. " relatedNodeTid " .. tostring(relatedNodeTid))
+    return nil
+  end
+  local battleTid = relatedNodeCfg.Effect and relatedNodeCfg.Effect[1]
+  local battleCfg = battleTid and DT.BattleConfig[battleTid]
+  if not battleCfg then
+    return nil
+  end
+  local dialogueIds = {}
+  for _, key in ipairs({
+    "BattleBeginDialogueId",
+    "VictoryDialogueId",
+    "FailDialogueId"
+  }) do
+    local id = battleCfg[key]
+    if id and 0 ~= id then
+      dialogueIds[key] = id
+    end
+  end
+  if not next(dialogueIds) then
+    return nil
+  end
+  return dialogueIds
+end
+
+function MapModel:GetGearAvgDialogueIds(uid)
+  if not self:ShouldUseAvgLinkDialogue() then
+    return nil
+  end
+  return self:GetNodeAvgDialogueIds(self:GetGearTid(uid))
+end
+
+function MapModel:GetGearNodeDialogueList(uid, fieldName)
+  local cfg = self:GetGearConfigData(uid)
+  local selfList = cfg and cfg[fieldName]
+  if self:HasPlayableNodeDialogue(selfList) then
+    return selfList
+  end
+  if not self:ShouldUseAvgLinkDialogue() then
+    return selfList
+  end
+  local relatedNodeTid = CopyDataUtils.GetRelatedNormalMapNodeId(self:GetGearTid(uid))
+  local relatedCfg = relatedNodeTid and DT.MapNode[relatedNodeTid]
+  local relatedList = relatedCfg and relatedCfg[fieldName]
+  if self:HasPlayableNodeDialogue(relatedList) then
+    return relatedList
+  end
+  return selfList
+end
+
+function MapModel:ShouldUseAvgLinkDialogue()
+  local stageId = WorldStageManager.Instance and WorldStageManager.Instance:GetCurStageId()
+  return CopyDataUtils.ShouldBorrowRelatedNormalPlot(stageId)
+end
+
+function MapModel:IsGearAvgLinkNode(uid)
+  local gear = self:GetGearDataByUid(uid)
+  return nil ~= gear and gear.isAvgLinkNode == true
 end
 
 function MapModel:GetGearType(uid)
@@ -497,8 +573,7 @@ function MapModel:GetUnitGridPath(posX, posY)
   if material then
     return material
   end
-  do return self.GetUnitGridDefaultPath end
-  return self.GetUnitGridDefaultPath, self
+  return self:GetUnitGridDefaultPath()
 end
 
 local DefaultGridPath = "MUnit/MUnit_02/Grid/MUnit_Grid_M0001/MUnit_Grid_M0001.prefab"
@@ -580,8 +655,7 @@ function MapModel:CanStandOnAdjacentTerrain(x, y, terrainMgr)
   if not gear then
     return true
   end
-  do return self.IsGearRemoved, self end
-  return self.IsGearRemoved, self, gear.uid, terrainMgr
+  return self:IsGearRemoved(gear.uid)
 end
 
 return MapModel

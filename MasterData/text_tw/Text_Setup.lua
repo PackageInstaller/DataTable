@@ -14,11 +14,29 @@ local Text_Setup = readonly({
   Setup_134015_SetupTitle = {
     Text = "修改登入背景動畫"
   },
-  Setup_148459_SetupDesc = {
-    Text = "同調率提升至20級時，該喚醒體在「調查」或「相位對弈」戰鬥中會展示特殊卡牌外觀。"
+  Setup_150843_SetupTitle = {
+    Text = "預設滑鼠指標"
   },
-  Setup_148459_SetupTitle = {
-    Text = "「曜閃」效果"
+  Setup_152418_SetupTitle = {
+    Text = "「融災禁區」未挑戰"
+  },
+  Setup_152419_SetupTitle = {
+    Text = "「學園禮贈」活動更新"
+  },
+  Setup_152420_SetupTitle = {
+    Text = "「相位對弈–預組模式」賽季任務未完成"
+  },
+  Setup_152421_SetupTitle = {
+    Text = "「幻夢深潛」賽季任務未完成"
+  },
+  Setup_152422_SetupTitle = {
+    Text = "「疾馳的歡愉專列」賽季任務未完成"
+  },
+  Setup_152423_SetupTitle = {
+    Text = "「相位對弈–輪選模式」賽季任務未完成"
+  },
+  Setup_152424_SetupTitle = {
+    Text = "兌換商店每月刷新"
   },
   Setup_18433_SetupTitle = {
     Text = "遊戲文字"

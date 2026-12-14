@@ -9,11 +9,9 @@ local function createAwakerSpecialSkillModelState(hasList)
       return {}
     end
     if state.filter == CommonDefine.AwakerSpecialSkillType.All then
-      do return end
-      return AwakerDataUtils.GetAllSpecialSkillList, CommonDefine.AwakerSpecialSkillType.All
+      return AwakerDataUtils.GetAllSpecialSkillList()
     end
-    do return AwakerDataUtils.GetSpecialSkillListByType end
-    return AwakerDataUtils.GetSpecialSkillListByType, state.filter
+    return AwakerDataUtils.GetSpecialSkillListByType(state.filter)
   end
   
   return state
@@ -24,55 +22,45 @@ local function createAwakerSpecialSkillModelViews(_)
   
   function views:GetEffectListByType(effectType, module)
     if effectType then
-      do return AwakerDataUtils.GetSpecialSkillListByType, effectType end
-      return AwakerDataUtils.GetSpecialSkillListByType, effectType, module
+      return AwakerDataUtils.GetSpecialSkillListByType(effectType, module)
     end
     return {}
   end
   
   function views:GetAllSpecialSkillList()
-    do return end
-    return AwakerDataUtils.GetAllSpecialSkillList
+    return AwakerDataUtils.GetAllSpecialSkillList()
   end
   
   function views:IsSpecialSkill_HasOrCan_Active(effectType, module)
-    do return TalentDataUtils.IsSpecialSkill_HasOrCan_Active, effectType end
-    return TalentDataUtils.IsSpecialSkill_HasOrCan_Active, effectType, module
+    return TalentDataUtils.IsSpecialSkill_HasOrCan_Active(effectType, module)
   end
   
   function views:IsSpecialSkill_Can_Active(effectType, module)
-    do return TalentDataUtils.IsSpecialSkill_Can_Active, effectType end
-    return TalentDataUtils.IsSpecialSkill_Can_Active, effectType, module
+    return TalentDataUtils.IsSpecialSkill_Can_Active(effectType, module)
   end
   
   function views:IsEffectActive(tid, awakerTid)
-    do return TalentDataUtils.IsTalentUnlocked, tid end
-    return TalentDataUtils.IsTalentUnlocked, tid, awakerTid
+    return TalentDataUtils.IsTalentUnlocked(tid, awakerTid)
   end
   
   function views:GetSpecialSkillTitle(tid)
-    do return AwakerDataUtils.GetSpecialSkillTitle end
-    return AwakerDataUtils.GetSpecialSkillTitle, tid
+    return AwakerDataUtils.GetSpecialSkillTitle(tid)
   end
   
   function views:GetSpecialSkillDesc(tid)
-    do return AwakerDataUtils.GetSpecialSkillDesc end
-    return AwakerDataUtils.GetSpecialSkillDesc, tid
+    return AwakerDataUtils.GetSpecialSkillDesc(tid)
   end
   
   function views:GetSpecialSkillAwakerIcon(tid)
-    do return AwakerDataUtils.GetSpecialSkillAwakerIcon end
-    return AwakerDataUtils.GetSpecialSkillAwakerIcon, tid
+    return AwakerDataUtils.GetSpecialSkillAwakerIcon(tid)
   end
   
   function views:GetOwnerName(tid)
-    do return AwakerDataUtils.GetSpecialSkillOwnerName end
-    return AwakerDataUtils.GetSpecialSkillOwnerName, tid
+    return AwakerDataUtils.GetSpecialSkillOwnerName(tid)
   end
   
   function views:GetSpecialSkillOwnerQualityFrame(tid)
-    do return AwakerDataUtils.GetSpecialSkillOwnerQualityFrame end
-    return AwakerDataUtils.GetSpecialSkillOwnerQualityFrame, tid
+    return AwakerDataUtils.GetSpecialSkillOwnerQualityFrame(tid)
   end
   
   function views:GetSpecialSkillEffectTypeName(effectType)
@@ -80,16 +68,14 @@ local function createAwakerSpecialSkillModelViews(_)
       return
     end
     if "All" == effectType then
-      do return LT.Text end
-      return LT.Text, "总览", nil
+      return LT.Text("总览")
     end
     local config = DT.CommonID[effectType]
     return config and LT.Text(config.Desc)
   end
   
   function views:GetSpecialSkillActiveNum(effectType)
-    do return AwakerDataUtils.GetEffectActiveNum end
-    return AwakerDataUtils.GetEffectActiveNum, effectType
+    return AwakerDataUtils.GetEffectActiveNum(effectType)
   end
   
   function views:GetFilters()

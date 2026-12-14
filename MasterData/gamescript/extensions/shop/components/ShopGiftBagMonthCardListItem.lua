@@ -64,8 +64,7 @@ function ShopGiftBagMonthCardListItem:_RefreshTimeUI()
 end
 
 function ShopGiftBagMonthCardListItem:IsLock()
-  do return MainShopDataUtils.GetShopItemLockedReason end
-  return MainShopDataUtils.GetShopItemLockedReason, self.data.tid
+  return MainShopDataUtils.GetShopItemLockedReason(self.data.tid)
 end
 
 function ShopGiftBagMonthCardListItem:_OnClick()

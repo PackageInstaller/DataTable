@@ -709,6 +709,18 @@ local ColorConfig = readonly({
     Light = "#2b3136",
     Dark = "#7e8386"
   },
+  Dungeons05 = {
+    ColorID = "Dungeons05",
+    Light = "#fff8de",
+    Dark = "#922a2a",
+    Normal = "#000000"
+  },
+  Dungeons06 = {
+    ColorID = "Dungeons06",
+    Light = "#bdbdbe",
+    Dark = "#767676",
+    Normal = "#767676"
+  },
   KeyTitle = {
     ColorID = "KeyTitle",
     Light = "#ffffff",
@@ -878,6 +890,12 @@ local ColorConfig = readonly({
     ColorID = "UIPvpRotationSliderTime",
     Light = "#4DC7D2",
     Dark = "#d8616d"
+  },
+  UIParticularsToggleTxt = {
+    ColorID = "UIParticularsToggleTxt",
+    Light = "#FFFFFF",
+    Dark = "#8B8D85",
+    Normal = "#8B8D85"
   }
 })
 return ColorConfig

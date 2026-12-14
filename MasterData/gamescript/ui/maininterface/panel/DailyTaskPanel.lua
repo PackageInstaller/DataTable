@@ -79,11 +79,9 @@ function DailyTaskPanel:_SetupUI(binder)
     end
   end, nil, function()
     if self.dailyTaskModel.taskState ~= CommonDefine.TaskCommonState.CanFinish then
-      do return LT.Text end
-      return LT.Text, "GoTo"
+      return LT.Text("GoTo")
     end
-    do return LT.Text end
-    return LT.Text, "CommonReceive"
+    return LT.Text("CommonReceive")
   end)
   local navBtn = {
     self.ui.Image_Exchange_1,

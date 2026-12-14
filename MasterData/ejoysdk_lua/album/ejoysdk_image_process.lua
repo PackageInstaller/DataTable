@@ -21,15 +21,13 @@ function M.get_image_adaptive_compress_params(compress_data, image_type, image_p
   compress_data = compress_data or {}
   if "preview" == image_type then
     local compress_quality = compress_data.quality or image_compress_size.preview_default_quality
-    do return string.format, "/quality,q_%d" end
-    return string.format, "/quality,q_%d", compress_quality, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return string.format("/quality,q_%d", compress_quality)
   elseif "thumbnail" == image_type and image_params then
     local image_width, image_height = image_params.width, image_params.height
     local compress_size = compress_data.size
     if not image_width or not image_height then
       compress_size = compress_size or image_compress_size.thumbnail_portrait_default_width
-      do return string.format, "/resize,w_%d/crop,x_0,y_0,w_%d,h_%d/quality,q_90", compress_size, compress_size end
-      return string.format, "/resize,w_%d/crop,x_0,y_0,w_%d,h_%d/quality,q_90", compress_size, compress_size, compress_size, nil, nil, nil, nil, nil
+      return string.format("/resize,w_%d/crop,x_0,y_0,w_%d,h_%d/quality,q_90", compress_size, compress_size, compress_size)
     end
     image_width = image_width > 0 and image_width or image_compress_size.thumbnail_portrait_default_width
     image_height = image_height > 0 and image_height or image_compress_size.thumbnail_landscape_default_height
@@ -54,8 +52,7 @@ function M.get_image_adaptive_compress_params(compress_data, image_type, image_p
         compress_param = string.format("%s/crop,x_0,y_0,w_%d,h_%d", compress_param, compress_height * image_compress_size.thumbnail_landscape_max_width_ratio, compress_height)
       end
     end
-    do return string.format, "%s/quality,q_90" end
-    return string.format, "%s/quality,q_90", compress_param, compress_param, compress_height * image_compress_size.thumbnail_landscape_max_width_ratio, compress_height
+    return string.format("%s/quality,q_90", compress_param)
   end
 end
 

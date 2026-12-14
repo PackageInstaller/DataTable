@@ -153,7 +153,7 @@ function UICompAbyssAwakerRecordItem:_OnClick()
 end
 
 function UICompAbyssAwakerRecordItem:_OnClickTrinkets()
-  UIManager.Instance:Reopen(Urls.TrinketGroupDetailTipsView, self.trinketDatas)
+  UIManager.Instance:Reopen(Urls.TrinketGroupDetailTipsView, self.trinketDatas, AwakerTrinketDataUtils.GetSnapshotBoundTrinkets(self.awakerData))
 end
 
 function UICompAbyssAwakerRecordItem:OnExitComponent()

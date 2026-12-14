@@ -492,10 +492,10 @@ local Text_TipsType = readonly({
     Text = "修復完了"
   },
   TipsType_10133_Desc = {
-    Text = "GM アイテム追加：アイテム名【\"..arg1..\"】に該当するアイテムが見つかりません"
+    Text = "GMアイテム付与：アイテム名【{s1}】に該当するアイテムが見つかりませんでした"
   },
   TipsType_10134_Desc = {
-    Text = "事件【\"..arg1..\"】は存在しません。"
+    Text = "イベント【{s1}】は存在しません"
   },
   TipsType_10135_Desc = {
     Text = "現在：{s1}を押す"
@@ -604,7 +604,7 @@ local Text_TipsType = readonly({
     Text = "変更成功"
   },
   TipsType_10173_Desc = {
-    Text = "クリップボードにコピーしました。"
+    Text = "戦闘記録をクリップボードにコピーしました。"
   },
   TipsType_10174_Desc = {
     Text = "指令カード取得成功"
@@ -896,7 +896,7 @@ local Text_TipsType = readonly({
   },
   TipsType_10271_Desc = {Text = "確認"},
   TipsType_10272_Desc = {
-    Text = "サーバーは未開放です。しばらくしてからお試しください。"
+    Text = "サーバーはまだ開放されていません。しばらく待ってから再度お試しください。"
   },
   TipsType_10274_Desc = {
     Text = "対応する密境が見つかりません"
@@ -1730,7 +1730,7 @@ local Text_TipsType = readonly({
     Text = "この遺物は既に所有しています。再取得はできません。"
   },
   TipsType_10558_Desc = {
-    Text = "システムクリップボードの内容を取得して<Positive:【貼り付け】>を行います。\n確定しますか？"
+    Text = "システムのクリップボードの内容を取得し、<Positive:【貼り付け】>を行います。\nよろしいですか？"
   },
   TipsType_10558_LeftBtnDesc = {
     Text = "キャンセル"
@@ -1762,7 +1762,7 @@ local Text_TipsType = readonly({
     Text = "サーバーへ接続できません\nネットワークを確認して再試行してください({s1})"
   },
   TipsType_10566_Desc = {
-    Text = "サーバーへ接続できません\nしばらくしてから再試行してください({s1})"
+    Text = "シルバーコアの通信に異常が発生しました。しばらく待ってから再度お試しください（{s1}）"
   },
   TipsType_10567_Desc = {
     Text = "サーバー情報の取得に失敗しました！{s1}"
@@ -1978,7 +1978,7 @@ local Text_TipsType = readonly({
   TipsType_10626_RightBtnDesc = {Text = "確認"},
   TipsType_10626_Title = {Text = "ヒント"},
   TipsType_10628_Desc = {
-    Text = "新しい名前は現在の名前と重複できません。"
+    Text = "現在の名前と同じ名前に変更することはできません"
   },
   TipsType_10629_Desc = {
     Text = "{s1}～{s2}文字を入力してください"
@@ -2143,7 +2143,7 @@ local Text_TipsType = readonly({
     Text = "2倍速に切り替えました。"
   },
   TipsType_10722_Desc = {
-    Text = "キャンパスの入口が混雑しています。しばらくしてから再試行してください。"
+    Text = "学園の入口が混雑しています。しばらく待ってから再度お試しください"
   },
   TipsType_10724_Desc = {
     Text = "保存失敗、アルバムの権限が未設定かメモリ不足です。"
@@ -2212,7 +2212,7 @@ local Text_TipsType = readonly({
     Text = "誕生日が間違っているため、設定できません。"
   },
   TipsType_10746_Desc = {
-    Text = "クリップボードにコピーしました。"
+    Text = "戦闘記録をクリップボードにコピーしました。"
   },
   TipsType_10747_Desc = {
     Text = "いいねしました"
@@ -2325,7 +2325,7 @@ local Text_TipsType = readonly({
     Text = "本日の代理は完了しました。再度代理はできません。"
   },
   TipsType_10821_Desc = {
-    Text = "現在、物資がありません。しばらくしてから再度お試しください。"
+    Text = "現在物資がありません。しばらく待ってから再度お越しください"
   },
   TipsType_10822_Desc = {
     Text = "イベント終了"
@@ -3965,7 +3965,7 @@ local Text_TipsType = readonly({
   },
   TipsType_20187_LeftBtnDesc = {Text = "確認"},
   TipsType_20188_Desc = {
-    Text = "ストレージの空き容量が不足しています。実行中にリソースが失われる可能性があるため、少なくとも{s1}のストレージ容量を確保する必要があります。新しいリソースのダウンロードを続行しますか？"
+    Text = "空き容量が不足しています。最低でも{s1}の空き容量を確保してください。そうでない場合、実行時にリソースが失われる可能性があります。新しいリソースのダウンロードを続行しますか？"
   },
   TipsType_20188_LeftBtnDesc = {
     Text = "キャンセル"
@@ -4188,7 +4188,7 @@ local Text_TipsType = readonly({
   },
   TipsType_20221_LeftBtnDesc = {Text = "確認"},
   TipsType_20222_Desc = {
-    Text = "ストレージの空き容量が不足しています。実行中にリソースが失われる可能性があるため、少なくとも{s1}のストレージ容量を確保する必要があります。新しいリソースのダウンロードを続行しますか？"
+    Text = "空き容量が不足しています。最低でも{s1}の空き容量を確保してください。そうでない場合、実行時にリソースが失われる可能性があります。新しいリソースのダウンロードを続行しますか？"
   },
   TipsType_20222_LeftBtnDesc = {
     Text = "キャンセル"
@@ -4415,7 +4415,7 @@ local Text_TipsType = readonly({
     Text = "招待確認"
   },
   TipsType_20353_Desc = {
-    Text = "招待コードがクリップボードにコピーされました。"
+    Text = "招待コードをクリップボードにコピーしました。"
   },
   TipsType_20354_Desc = {
     Text = "あなたはすでに相手の招待者です。"
@@ -4617,6 +4617,26 @@ local Text_TipsType = readonly({
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "使用確認"
   },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = "コア課題を解放すると、今期の課題期間中、回数制限なく戦闘を巻き戻せます。\n解放しに行きますか？"
+  },
+  TipsType_BacktrackJumptoPassportTips_LeftBtnDesc = {
+    Text = "キャンセル"
+  },
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {Text = "確認"},
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "時序逆行"
+  },
+  TipsType_BacktrackNoActionTips_Desc = {
+    Text = "このターンはまだ何も行動していません。\n巻き戻しますか？"
+  },
+  TipsType_BacktrackNoActionTips_LeftBtnDesc = {
+    Text = "キャンセル"
+  },
+  TipsType_BacktrackNoActionTips_RightBtnDesc = {Text = "確認"},
+  TipsType_BacktrackNoActionTips_Title = {
+    Text = "時序逆行"
+  },
   TipsType_BattleCreateFail_Desc = {
     Text = "バトルの作成に失敗しました"
   },
@@ -4712,7 +4732,7 @@ local Text_TipsType = readonly({
     Text = "お気に入りを解除しました"
   },
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "「薔薇金券」× {s1} を消費して購入しますか？"
+    Text = "「{s1}」× {s2}を消費して購入しますか？"
   },
   TipsType_CoinBulkBuyConfirm_LeftBtnDesc = {
     Text = "キャンセル"
@@ -4754,6 +4774,13 @@ local Text_TipsType = readonly({
   TipsType_FilterMaxAwakerCountTips_Desc = {
     Text = "最大{s1}名の覚醒体を選択してフィルタリング可能"
   },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = "銀の鍵が致命的な危機を感知しました。緊急れいち体を起動しますか？\n<Blue:（初回復活時は緊急れいち体を消費しません）>"
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {Text = "確認"},
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "致命的な危機を感知"
+  },
   TipsType_FollowBackConfirm_Desc = {
     Text = "現在のページの<color=#5EF2FF>{s1}</color>名のフォロワーをフォローしますか？\n\n<color=#96947F>現在のフォロー </color>{s2}<color=#A0A0A0>/{s3}\n上限を超えるとフォローできなくなります</color>"
   },
@@ -4773,6 +4800,13 @@ local Text_TipsType = readonly({
   TipsType_FrenziedOmenUpgradeConfirm_RightBtnDesc = {Text = "確認"},
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "強化確認"
+  },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = "新しいバージョンが検出されました。速やかに更新してください：\n{s1}\n（GMで無効化可能）"
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {Text = "確認"},
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "バージョン情報"
   },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
     Text = "この操作は大量のリソースを消費します。覚醒体の能力を限界まで育てたい場合に適しています。「内なるスピリチュア」を強化しますか？"
@@ -4803,6 +4837,9 @@ local Text_TipsType = readonly({
   TipsType_LimitAwakerEnlightenmentOverflowTips_RightBtnDesc = {Text = "続行"},
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "選択を確認"
+  },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "{s1}ステージ「{s2}」をクリア後に解放。"
   },
   TipsType_MainResetBG_Desc = {
     Text = "寮の背景<Blue:「画像」>と<Blue:「音楽」>をデフォルトに戻しますか？"
@@ -4837,10 +4874,10 @@ local Text_TipsType = readonly({
     Text = "調査失敗"
   },
   TipsType_PVEReplayErrorTips_Desc = {
-    Text = "戦闘再生の取得エラー\nしばらくしてから再試行してください"
+    Text = "バトルリプレイの取得に失敗しました。しばらく待ってから再度お試しください"
   },
   TipsType_PVEReplayMaxRounds_Desc = {
-    Text = "再生が25ターンの最大制限に達しました。\n再生を終了します。"
+    Text = "再生が{s1}ターンの最大制限に達しました。\n再生を終了します。"
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {Text = "確認"},
   TipsType_PVEReplayMaxRounds_Title = {
@@ -4862,10 +4899,10 @@ local Text_TipsType = readonly({
     Text = "戦闘再生中は操作できません"
   },
   TipsType_PVETeamShareCodeCopyTips_Desc = {
-    Text = "クリップボードにコピーしました。"
+    Text = "戦闘記録をクリップボードにコピーしました。"
   },
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "クリップボード内に<color=#5EF2FF>調査</color>編成が正しく認識されませんでした"
+    Text = "クリップボード内から<color=#5EF2FF>調査行動</color>編成を正しく認識できませんでした"
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = "この編成コードに対応するチーム配置を適用しますか？\n未所持の部分は空欄になります。"
@@ -4905,7 +4942,7 @@ local Text_TipsType = readonly({
     Text = "降参確認"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "クリップボード内に<color=#5EF2FF>対人戦</color>の編成が正しく認識されませんでした"
+    Text = "クリップボード内から<color=#5EF2FF>フェーズ対局</color>編成を正しく認識できませんでした"
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "この守秘者をブロックリストに追加しますか？"
@@ -4942,13 +4979,13 @@ local Text_TipsType = readonly({
     Text = "「基礎活性イオン」\n·解放後、今期課題の期間中「日常訓練」の「基礎活性イオン」累積報酬で獲得できる「起点装置」、「ヘブンズコア」、「経験」、「シルバーコア」が3倍になります。「核心課題」を購入すると、今期すでに受け取った「基礎活性イオン」累積報酬の追加倍率分が補填されます。"
   },
   TipsType_PassportHoistTips2_Desc = {
-    Text = "「時序逆行」\n・戦闘中に既に経過したターンまで遡ることができます。\n・過去25ターン以内の任意のターンに戻ることができます。\n・再戦後も逆行機能を使用して以前のターンに戻ることができます。"
+    Text = "「時系列逆行」\n·シークレットキーパーは毎日5回「時系列逆行」の機会があります。\n·コア課題の解放後、<color=#5EF2FF>無制限に</color>「時系列逆行」を使用できます。\n·「時系列逆行」は戦闘中に、戦闘で経過した任意のターンまで遡ることができます。\n·再挑戦後も、時系列逆行機能を使用して以前のターンに戻ることができます。"
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = "「対人戦」\n・解放後、今期課題の期間中「対人戦」の全てのカードを使用できます。"
   },
   TipsType_Password_CopiedTips_Desc = {
-    Text = "<color=#5EF2FF>パスワード</color>がクリップボードにコピーされました"
+    Text = "<color=#5EF2FF>フェーズ値</color> をクリップボードにコピーしました"
   },
   TipsType_PayMoneyBuyConfirmDescDetail_Desc = {
     Text = "<Blue:「プラチナジェル」× {s1} >を消費して購入しますか？\n\n<size=30><color=#ACBFCA>「プラチナジェル」消費時、贈られた「プラチナジェル」を優先的に差し引きます。\n（抽出：{s2}、贈与：{s3}）</color></size>"
@@ -4981,6 +5018,28 @@ local Text_TipsType = readonly({
   TipsType_PvpHideCommentConfirm_Title = {Text = "秘密"},
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "ネットワーク異常を検出しました。マッチングが中断されました。"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "そのすべてのコメントを再表示しますか？"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc = {Text = "いいえ"},
+  TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc = {Text = "そう。"},
+  TipsType_PvpRecoverHideCommentConfirm_Title = {
+    Text = "非表示の解除"
+  },
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "お互いにフォローしている場合のみ観戦できます"
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "この試合の観戦から退出させられました"
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {Text = "確認"},
+  TipsType_PvpSpectateNotKickTip_Title = {Text = "ヒント"},
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "相手は現在、位相対戦に参加していないため観戦できません"
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "このシークレットキーパーは観戦を許可していません"
   },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = "戦闘中です。以前の戦闘を続けますか？ \n「疾走する歓喜特急」シーズンが更新されました。挑戦を続けると最新シーズンのミッションを達成できますが、「VIPリスト」には入れません。"
@@ -5046,7 +5105,7 @@ local Text_TipsType = readonly({
     Text = "選択数を超えました"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "このランキングデータはまだ読み込みが完了していません。しばらくしてから画面を開き直してください。"
+    Text = "ランキングデータがまだ読み込み完了していません。しばらく待ってから画面を開き直してください。"
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {Text = "確認"},
   TipsType_ServerRankDataLoading_Title = {
@@ -5064,6 +5123,16 @@ local Text_TipsType = readonly({
   },
   TipsType_SocialRecordHideTips_Desc = {
     Text = "戦闘記録は非公開です"
+  },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "この難易度はシークレットキーパーにとってすでに造作もないことです。難易度「難しい」には専用報酬が用意されています。挑戦してみますか？"
+  },
+  TipsType_StageOverkillTips_LeftBtnDesc = {
+    Text = "また今度"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {Text = "確認"},
+  TipsType_StageOverkillTips_Title = {
+    Text = "余裕綽々"
   },
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "Steam「設定-ゲーム中」および本ゲームの「プロパティ-一般」で「ゲーム中にSteamオーバーレイを有効にする」をオンにし、完了後にゲームを再起動して再試行してください。"
@@ -5104,6 +5173,15 @@ local Text_TipsType = readonly({
     Text = "調査を続ける"
   },
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
+    Text = "調査確認"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "最適なストーリー体験のために、以下の調査を完了することをお勧めします。"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "調査を続ける"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
     Text = "調査確認"
   },
   TipsType_SummonFailureTips_Desc = {
@@ -5247,7 +5325,7 @@ local Text_TipsType = readonly({
     Text = "析離確認"
   },
   TipsType_TryAgainLaterTips_Desc = {
-    Text = "この<color=#5EF2FF>パスワード</color>は使用中です、しばらくしてから再試行してください"
+    Text = "この<color=#5EF2FF>フェーズ値</color>は現在使用中です。しばらく待ってから再度お試しください"
   },
   TipsType_WaitOppositeSideAccept_Desc = {
     Text = "\n{s1}\nが<Blue:{s2}>の招待を受け入れるのを待っています"

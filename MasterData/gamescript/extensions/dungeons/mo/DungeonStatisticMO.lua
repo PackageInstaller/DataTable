@@ -24,8 +24,7 @@ function DungeonStatisticMO:RebuildByScope(battleIndex, roundIndex)
 end
 
 function DungeonStatisticMO:BuildStatisticDataListByScope(battleIndex, roundIndex)
-  do return CopyBattleStatisticsDataUtils.BuildOwnerRowsByScope, self._viewData, battleIndex end
-  return CopyBattleStatisticsDataUtils.BuildOwnerRowsByScope, self._viewData, battleIndex, roundIndex
+  return CopyBattleStatisticsDataUtils.BuildOwnerRowsByScope(self._viewData, battleIndex, roundIndex)
 end
 
 function DungeonStatisticMO:GetBattleCount()
@@ -49,13 +48,11 @@ function DungeonStatisticMO:GetBattleRowByIndex(battleIndex)
 end
 
 function DungeonStatisticMO:GetRoundCount(battleIndex)
-  do return CopyBattleStatisticsDataUtils.GetMaxRoundIndex, self._viewData end
-  return CopyBattleStatisticsDataUtils.GetMaxRoundIndex, self._viewData, battleIndex
+  return CopyBattleStatisticsDataUtils.GetMaxRoundIndex(self._viewData, battleIndex)
 end
 
 function DungeonStatisticMO:GetRoundSummaryList(battleIndex, roundIndex)
-  do return CopyBattleStatisticsDataUtils.BuildRoundRowsByScope, self._viewData, battleIndex end
-  return CopyBattleStatisticsDataUtils.BuildRoundRowsByScope, self._viewData, battleIndex, roundIndex
+  return CopyBattleStatisticsDataUtils.BuildRoundRowsByScope(self._viewData, battleIndex, roundIndex)
 end
 
 function DungeonStatisticMO:GetSkillStatisticRowsByScope(awakerTid, battleIndex, roundIndex)
@@ -64,18 +61,15 @@ function DungeonStatisticMO:GetSkillStatisticRowsByScope(awakerTid, battleIndex,
 end
 
 function DungeonStatisticMO:GetSkillRowsByScope(ownerId, battleIndex, roundIndex, extraFields)
-  do return CopyBattleStatisticsDataUtils.BuildOwnerSkillRowsByScope, self._viewData, ownerId, battleIndex, roundIndex end
-  return CopyBattleStatisticsDataUtils.BuildOwnerSkillRowsByScope, self._viewData, ownerId, battleIndex, roundIndex, extraFields
+  return CopyBattleStatisticsDataUtils.BuildOwnerSkillRowsByScope(self._viewData, ownerId, battleIndex, roundIndex, extraFields)
 end
 
 function DungeonStatisticMO:GetLastBossBattleIndex()
-  do return CopyBattleStatisticsDataUtils.GetLastBossBattleIndex end
-  return CopyBattleStatisticsDataUtils.GetLastBossBattleIndex, self._viewData
+  return CopyBattleStatisticsDataUtils.GetLastBossBattleIndex(self._viewData)
 end
 
 function DungeonStatisticMO:GetBattleOptionList()
-  do return CopyBattleStatisticsDataUtils.GetBattleOptionList end
-  return CopyBattleStatisticsDataUtils.GetBattleOptionList, self._viewData
+  return CopyBattleStatisticsDataUtils.GetBattleOptionList(self._viewData)
 end
 
 function DungeonStatisticMO:GetStatisticDataList()
@@ -96,33 +90,27 @@ function DungeonStatisticMO:_Aggregate(field, mode)
 end
 
 function DungeonStatisticMO:GetTotalDamage()
-  do return self._Aggregate, self, "damage" end
-  return self._Aggregate, self, "damage", "sum"
+  return self:_Aggregate("damage", "sum")
 end
 
 function DungeonStatisticMO:GetTotalHeal()
-  do return self._Aggregate, self, "heal" end
-  return self._Aggregate, self, "heal", "sum"
+  return self:_Aggregate("heal", "sum")
 end
 
 function DungeonStatisticMO:GetTotalShield()
-  do return self._Aggregate, self, "shield" end
-  return self._Aggregate, self, "shield", "sum"
+  return self:_Aggregate("shield", "sum")
 end
 
 function DungeonStatisticMO:GetMaxDamage()
-  do return self._Aggregate, self, "damage" end
-  return self._Aggregate, self, "damage", "max"
+  return self:_Aggregate("damage", "max")
 end
 
 function DungeonStatisticMO:GetMaxHeal()
-  do return self._Aggregate, self, "heal" end
-  return self._Aggregate, self, "heal", "max"
+  return self:_Aggregate("heal", "max")
 end
 
 function DungeonStatisticMO:GetMaxShield()
-  do return self._Aggregate, self, "shield" end
-  return self._Aggregate, self, "shield", "max"
+  return self:_Aggregate("shield", "max")
 end
 
 function DungeonStatisticMO:GetBarNormalizedByPercentCeil(value, vmax)

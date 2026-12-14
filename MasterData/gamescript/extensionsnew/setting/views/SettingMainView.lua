@@ -18,7 +18,7 @@ local itemTypePrefabNameMap = {
 }
 local DEFAULT_CONTENT_PREFAB = "UI_Setting_Content_Date"
 local TAB_ITEM_PREFAB = "UI_Setting_Item_Toggle"
-local MAX_CONTENT_VIEW = 6
+local MAX_CONTENT_VIEW = 7
 local itemTypeTagMap = {
   [SettingItemType.Title] = 1,
   [SettingItemType.SliderText] = 2,
@@ -100,8 +100,7 @@ function SettingMainView:_BuildTabTableView()
   self._tabTableView = self:CreateTableview(scrollGo, function()
     return #self._toggleList
   end, function(view, idx)
-    do return self._OnTabCellAtIndex, self, view end
-    return self._OnTabCellAtIndex, self, view, idx
+    return self:_OnTabCellAtIndex(view, idx)
   end, function()
     return width, height
   end)
@@ -157,11 +156,9 @@ function SettingMainView:_BuildContentTableViews()
       local tableView = self:CreateTableview(scrollGo, function()
         return #(self._contentDataMap[tabType] or {})
       end, function(view, idx)
-        do return self._OnContentCellAtIndex, self, view, tabType end
-        return self._OnContentCellAtIndex, self, view, tabType, idx
+        return self:_OnContentCellAtIndex(view, tabType, idx)
       end, function(_, idx)
-        do return self._OnContentCellSize, self, tabType end
-        return self._OnContentCellSize, self, tabType, idx
+        return self:_OnContentCellSize(tabType, idx)
       end)
       tableView:ReloadData()
       self._contentTableViews[i] = tableView
@@ -241,8 +238,7 @@ end
 function SettingMainView:_OnContentCellSize(tabType, idx)
   local data = self._contentDataMap[tabType][idx]
   local template = self:_GetContentTemplate(self:_GetPrefabName(data.itemType))
-  do return self._GetTemplateSize, self end
-  return self._GetTemplateSize, self, template, self:_GetPrefabName(data.itemType)
+  return self:_GetTemplateSize(template)
 end
 
 function SettingMainView:_GetTemplateSize(template)

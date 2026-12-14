@@ -25,8 +25,7 @@ local function createTutorialMainPanelState(jumpTab)
   state.minPage = 1
   
   function state.maxPage()
-    do return TutorialDataUtils.GetTutorialMaxPageByTid end
-    return TutorialDataUtils.GetTutorialMaxPageByTid, state.curSelectTutorialItemTid
+    return TutorialDataUtils.GetTutorialMaxPageByTid(state.curSelectTutorialItemTid)
   end
   
   state.searchKeyStr = ""

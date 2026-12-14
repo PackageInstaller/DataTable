@@ -165,8 +165,7 @@ function CopyExtModel:CheckIsSpecialSubPlot(stageGroupType)
   if not stageGroupType then
     return false
   end
-  do return table.contains, specialSubPlotGroup end
-  return table.contains, specialSubPlotGroup, stageGroupType
+  return table.contains(specialSubPlotGroup, stageGroupType)
 end
 
 local linkageActivityGroup = {
@@ -179,8 +178,7 @@ function CopyExtModel:CheckIsLinkageActivity(stageGroupType)
   if not stageGroupType then
     return false
   end
-  do return table.contains, linkageActivityGroup end
-  return table.contains, linkageActivityGroup, stageGroupType
+  return table.contains(linkageActivityGroup, stageGroupType)
 end
 
 function CopyExtModel:CalcOverflowConvertItems(rewardItemList)

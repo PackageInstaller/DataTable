@@ -4,8 +4,7 @@ local TAG = "uri#"
 function M.escape(str)
   str = string.gsub(str, "\n", "\r\n")
   str = string.gsub(str, "([^A-Za-z0-9%_%.%-%~])", function(c)
-    do return string.format, "%%%02X", string.byte(c) end
-    return string.format, "%%%02X", string.byte(c)
+    return string.format("%%%02X", string.byte(c))
   end)
   str = string.gsub(str, " ", "+")
   return str
@@ -35,8 +34,7 @@ function M.encode_query_with_array_concat(query)
     end
     ret[#ret + 1] = M.escape(k) .. "=" .. M.escape(v)
   end
-  do return table.concat, ret end
-  return table.concat, ret, "&", pairs(queryKey)
+  return table.concat(ret, "&")
 end
 
 function M.encode_query_with_array_separate(query)
@@ -61,26 +59,22 @@ function M.encode_query_with_array_separate(query)
       ret[#ret + 1] = M.escape(k) .. "=" .. M.escape(val)
     end
   end
-  do return table.concat, ret end
-  return table.concat, ret, "&", pairs(queryKey)
+  return table.concat(ret, "&")
 end
 
 local function decode(str)
   str = str:gsub("+", " ")
   return (str:gsub("%%(%x%x)", function(c)
-    do return string.char, tonumber(c, 16) end
-    return string.char, tonumber(c, 16)
+    return string.char(tonumber(c, 16))
   end))
 end
 
 local function char_to_hex(c)
-  do return string.format, "%%%02X", string.byte(c) end
-  return string.format, "%%%02X", string.byte(c)
+  return string.format("%%%02X", string.byte(c))
 end
 
 local function hex_to_char(x)
-  do return string.char, tonumber(x, 16) end
-  return string.char, tonumber(x, 16)
+  return string.char(tonumber(x, 16))
 end
 
 function M.encode_uri(uri)
@@ -223,8 +217,7 @@ local function trim_uri_separators(path)
     return path
   end
   local pattern = "^[/]*(.-)[/]*$"
-  do return path.gsub, path, pattern end
-  return path.gsub, path, pattern, "%1"
+  return path:gsub(pattern, "%1")
 end
 
 function M.uri_join(...)
@@ -236,8 +229,7 @@ function M.uri_join(...)
     p = trim_uri_separators(p)
     table.insert(trimed_parts, p)
   end
-  do return table.concat, trimed_parts end
-  return table.concat, trimed_parts, "/", ipairs(all_parts)
+  return table.concat(trimed_parts, "/")
 end
 
 function M.get_location(uri)
@@ -273,8 +265,7 @@ function M.append_param(uri, key, value)
   append_params = append_params .. M.escape(key) .. "=" .. M.escape(value)
   local shell_pos = string.find(uri, "#")
   local ej = require("ejoysdk_lua.ejoysdk")
-  do return ej.Utils.string_insert, uri, append_params end
-  return ej.Utils.string_insert, uri, append_params, shell_pos
+  return ej.Utils.string_insert(uri, append_params, shell_pos)
 end
 
 return M

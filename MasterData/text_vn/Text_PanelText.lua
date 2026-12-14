@@ -286,6 +286,10 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Button_Addition_Text_C_Tips_Content = {
     Text = "Phần thưởng bổ sung"
   },
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {Text = "Chọn"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Using_Content = {
+    Text = "Đang sử dụng"
+  },
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {
     Text = "Thuộc tính"
   },
@@ -304,11 +308,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Info_Text_C_Love_Content = {
     Text = "tỷ lệ đồng điều"
   },
-  PanelText_UI_Awaker_Item_Info_Text_C_Love_Title_Content = {
-    Text = "<Affinity .>"
-  },
+  PanelText_UI_Awaker_Item_Info_Text_C_Love_Title_Content = {Text = "Affinity"},
   PanelText_UI_Awaker_Item_Info_Text_C_Name1_Content = {Text = "Tên ."},
-  PanelText_UI_Awaker_Item_Info_Text_C_Name2_Content = {Text = "<Style .>"},
+  PanelText_UI_Awaker_Item_Info_Text_C_Name2_Content = {Text = "Style"},
   PanelText_UI_Awaker_Item_Info_Text_C_No_Content = {
     Text = "Chưa nhận được"
   },
@@ -461,7 +463,7 @@ local Text_PanelText = readonly({
     Text = "Xem trước lại"
   },
   PanelText_UI_Awaker_Item_Preview_Text_C_TipDesc_Content = {
-    Text = "「Sau khi tiến hành “hồi tưởng tiến hóa” hoặc “khai ngộ hồi tưởng”, không thể thực hiện “trả lại vũng đen”」"
+    Text = "\"Sau khi tiến hành “hồi tưởng tiến hóa” hoặc “khai ngộ hồi tưởng”, không thể thực hiện “trả lại vũng đen”\""
   },
   PanelText_UI_Awaker_Item_Skill_Detail_Text_C_Problem_Click_Content = {
     Text = "Chế độ chủ đề"
@@ -486,6 +488,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {
     Text = "Thuộc tính"
+  },
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "Ngoại hình thẻ bài"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
     Text = "Đã đạt đến giới hạn cấp độ"
@@ -596,6 +601,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {
     Text = "Nâng cấp"
   },
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "Thuộc tính đề xuất"
+  },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "Thông tin chi tiết bí ẩn"
   },
@@ -613,6 +621,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Select_Content = {
     Text = "Cuộc sống hàng ngày"
+  },
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "Tải âm thanh"
   },
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Normal_Content = {
     Text = "đối đầu pha"
@@ -799,13 +810,16 @@ local Text_PanelText = readonly({
     Text = "Hay thử đến nơi khác xem sao"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "Giao ước đang được trang bị bởi Thể thức tỉnh khác hoặc tồn tại trong biên đội/phương án/Trợ Chiến sẽ tự động được tháo ra"
+    Text = "Giao ước đã trang bị trong biên đội, phương án Giao ước hoặc Trợ Chiến sẽ tự động được tháo sau khi Kết Hợp."
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "Xác nhận Kết Hợp Giao ước dưới đây?"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "Xác nhận kết hợp"
+  },
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "Ngoại hình thẻ bài"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {Text = "Cần"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Cancel_Name_Content = {Text = "Hủy"},
@@ -1491,6 +1505,26 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Screening_Content = {
     Text = "Hôm nay không nhắc nữa"
   },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {Text = "khó khăn"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content = {
+    Text = "Bình thường"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {
+    Text = "Nhận tất cả ngay"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "Thành tựu màn chơi"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {Text = "khó khăn"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content = {
+    Text = "Bình thường"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {
+    Text = "Nhận tất cả ngay"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "Phần thưởng tích lũy"
+  },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Bright_Content = {
     Text = "Khắc ấn"
   },
@@ -1558,7 +1592,11 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
     Text = "Xem trước phần thưởng"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {Text = "khó khăn"},
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {Text = "Ghi chép"},
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content = {
+    Text = "Bình thường"
+  },
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {
     Text = "Nhận tất cả ngay"
   },
@@ -1578,7 +1616,7 @@ local Text_PanelText = readonly({
     Text = "Kỷ niệm"
   },
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {
-    Text = "Đơn giản"
+    Text = "Bình thường"
   },
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {
     Text = "Chưa đạt được"
@@ -1602,7 +1640,10 @@ local Text_PanelText = readonly({
     Text = "Xin hãy mong chờ"
   },
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
-    Text = "Hoàn thành"
+    Text = "Tiến độ thường"
+  },
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {
+    Text = "Tiến độ khó khăn"
   },
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Chaoter_Content = {
     Text = "Góc Nhìn Giấc Mơ"
@@ -2019,6 +2060,16 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "Xác Nhận Sử Dụng Đạo Cụ"
   },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Cancel_Content = {Text = "Thoát"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {
+    Text = "Xác nhận"
+  },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "Tải xuống tài nguyên"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "Tải xuống tài nguyên"
+  },
   PanelText_UI_Common_Popup_Tip_01_Text_C_Screening_Content = {
     Text = "Hôm nay không hiển thị thông báo này nữa"
   },
@@ -2072,8 +2123,17 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
     Text = "Vuốt lên xuống để xem thêm phần thưởng"
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "Mô tả khả năng"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {
+    Text = "Tới để đánh thức"
+  },
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {
     Text = "Đánh giá ngay"
+  },
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "Liên kết tài khoản"
   },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "Đặc biệt cảm ơn"
@@ -2493,6 +2553,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "Phần thưởng nhiệm vụ"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {
+    Text = "Xếp hạng theo dõi"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {
+    Text = "Xếp hạng theo dõi"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Info_Content = {
     Text = "Người giữ bí mật thông tin"
   },
@@ -2507,6 +2573,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {
     Text = "Phát lại ghi chép"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "Bảng xếp hạng mùa giải"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "Bảng xếp hạng mùa giải"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {
     Text = "Điểm huấn luyện"
@@ -2555,6 +2627,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {
     Text = "Phạm vi thứ hạng"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {
+    Text = "Xếp hạng theo dõi"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {
+    Text = "Xếp hạng theo dõi"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "Phần thưởng hiện tại"
@@ -2632,6 +2710,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {
     Text = "Phạm vi thứ hạng"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {
+    Text = "Xếp hạng theo dõi"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {
+    Text = "Xếp hạng theo dõi"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
     Text = "Danh hiệu điều tra"
@@ -2741,6 +2825,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "Số lượng sao của cấp độ này đạt tới"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "Số sao đánh giá của cấp độ này đạt"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {
+    Text = "Chưa đạt được"
   },
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {
     Text = "Chưa đạt được"
@@ -4102,6 +4192,36 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "Giới thiệu sự kiện"
   },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = "Người ta nói rằng, chỉ người thuần khiết nhất mới có thể tìm thấy chiếc chén vàng huyền thoại ấy.\nThế là pháp sư ẩn mình vào bóng đêm, cất lời thì thầm từ trong bóng tối.\nHãy lao vào đàn cừu mà chém giết, hãy đâm thủng mắt gã khổng lồ cối xay gió. Đi đi, đi đi.\nĐây là một chuyến hành trình không rõ kết cục, bắt nguồn từ mọi tuyệt vọng và vô nghĩa. Máu lửa cùng tiếng than khóc lan dần từ sau lưng, kéo dài tới tận phương xa."
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {
+    Text = "cảm ứng"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "Hành trình tìm kiếm Chén Thánh"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "Chế độ chơi mở trong thời gian giới hạn"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "Hành trình tìm kiếm Chén Thánh"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "Quyền truy cập miễn phí có hạn"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "duy thức tiềm hành"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "Phần thưởng thành tựu"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "Túi Của Thương Nhân Du Hành"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "Vinh Quang Lụi Tàn"
+  },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = "Tiếng gầm vang động, cất lên từ đầu cây gậy mà anh ta điều khiển. \n Ngập chìm trong giấc mơ dài, cho đến hồi kết của hủy diệt."
   },
@@ -4714,13 +4834,13 @@ local Text_PanelText = readonly({
     Text = "cảm ứng"
   },
   PanelText_UI_Events_Panel_Pickman_StageGroup_Text_C_Title_Content = {
-    Text = "Văn bản tạm thời"
+    Text = "Cuộn tranh dị giới"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_ChallengeTip_Content = {
     Text = "Chế độ chơi mở trong thời gian giới hạn"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_Challenge_Content = {
-    Text = "Văn bản tạm thời"
+    Text = "Cuộn tranh dị giới"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_RecordTip_Content = {
     Text = "Quyền truy cập miễn phí có hạn"
@@ -5170,7 +5290,7 @@ local Text_PanelText = readonly({
     Text = "Tiến độ quét sạch"
   },
   PanelText_UI_Events_Panel_Tawil_StageGroup_Text_C_Introduction_Content = {
-    Text = "Đi qua cánh cửa cực hạn, đến với lĩnh vực trí tuệ vô tận. \n Đối mặt với điều cấm kỵ, hiểu rõ thế nào là 「bản thân」. \n Đây là 《Bài Kiểm Tra Cuối Cùng》Ngài dành cho bạn."
+    Text = "Đi qua cánh cửa cực hạn, đến với lĩnh vực trí tuệ vô tận. \n Đối mặt với điều cấm kỵ, hiểu rõ thế nào là \"bản thân\". \n Đây là \"Bài Kiểm Tra Cuối Cùng\"Ngài dành cho bạn."
   },
   PanelText_UI_Events_Panel_Tawil_StageGroup_Text_C_Resonance_Content = {
     Text = "cảm ứng"
@@ -5367,6 +5487,36 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "Đa tầng chữa lành·tái hiện"
   },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = "Mời an tọa, các bạn thân mến, Mặt Trăng Máu đang vẫy gọi.\nVẫy gọi một cuộc tàn sát lặng lẽ, một cái chết không lời."
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {
+    Text = "cảm ứng"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {
+    Text = "Đêm Của Sát Nhân"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "Chế độ chơi mở trong thời gian giới hạn"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {
+    Text = "Đêm Của Sát Nhân"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "Quyền truy cập miễn phí có hạn"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "duy thức tiềm hành"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "Phần thưởng thành tựu"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {
+    Text = "Vạc Ma Dược"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "Và Rồi Chẳng Còn Ai"
+  },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = "Isara U, thành phố trong hồ, được cho là quê hương của Vanda. \nLần này, bạn sẽ đi qua cánh cửa giấc mơ, đến với những ngọn tháp cổ xưa với vô số chiếc chuông reo vang…"
   },
@@ -5561,6 +5711,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
     Text = "Giới thiệu về Người đánh thức"
   },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {Text = "Còn lại"},
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "Vật liệu đã đủ"
   },
@@ -5583,21 +5734,69 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Choose_Content = {
     Text = "Nhấn chọn Thể Thức Tỉnh"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content = {
+    Text = "Nguyên liệu chung"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {Text = "Chi tiết"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "Không thể thay đổi"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {Text = "Tài năng"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "Vật liệu đã đủ"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "Nguyên liệu Cấp độ"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {
     Text = "Cấp độ"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content = {
+    Text = "Nguyên liệu tăng cường"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_More_Content = {
     Text = "Nâng cấp thêm"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "Chưa có đề xuất"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
     Text = "Chọn một Thể Thức Tỉnh"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "Có thể đổi sang Thể thức tỉnh khác để xem"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "Có thể đổi sang Thể thức tỉnh khác để xem"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "Biên đội đề xuất"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "Mật Khế đề xuất"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {
+    Text = "Vòng mệnh đề xuất"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {
+    Text = "Tổng quan bồi dưỡng"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content = {
+    Text = "Vật liệu cho kỹ năng"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Skill_Content = {Text = "Kỹ năng"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Talent_Content = {Text = "Tài năng"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Time_Content = {
     Text = "Hay thử đến nơi khác xem sao"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "Kết hợp mật khế"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "Mật Khế đề xuất"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {
+    Text = "Vòng mệnh đề xuất"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {Text = "Đến"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_DailyChallenge_Content = {Text = "Đến"},
@@ -5643,7 +5842,32 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
     Text = "Cờ Pha Vị - Chế độ Luân chọn"
   },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content = {Text = "Tất cả"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {
+    Text = "Có thời hạn"
+  },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {
+    Text = "Thường trú"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "Thử Luyện Hàng Ngày"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {
+    Text = "Nhận tất cả ngay"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "Thử Luyện Hàng Tuần"
+  },
   PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {Text = "Đến"},
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {
+    Text = "Đã lưu trữ hoàn tất"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "Phần thưởng còn lại của nội dung chưa hoàn thành"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {
+    Text = "điều tra hành động"
+  },
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {Text = "Đến"},
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_ItemsPreview_Content = {
     Text = "Xem trước tài nguyên còn lại"
@@ -5899,7 +6123,7 @@ local Text_PanelText = readonly({
     Text = "Chưa hoàn thành"
   },
   PanelText_UI_Main_Item_ActiveTasks_Text_C_Proxy_Content = {
-    Text = "Chứng từ đại lý"
+    Text = "Ranh Giới Thực Tại"
   },
   PanelText_UI_Main_Item_ActiveTasks_Text_C_Receive_Content = {Text = "Lấy"},
   PanelText_UI_Main_Panel_1_Text_Abyss_Content = {
@@ -6063,6 +6287,9 @@ local Text_PanelText = readonly({
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
     Text = "Nhấn để thay đổi vị trí đứng của Thức Tỉnh Thể"
   },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "Thoát xem trận"
+  },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_My_Content = {
     Text = "Đã sẵn sàng!"
   },
@@ -6071,6 +6298,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {
     Text = "Lựa chọn"
+  },
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "Thoát xem trận"
   },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "Vui lòng chọn phần thưởng"
@@ -6117,7 +6347,7 @@ local Text_PanelText = readonly({
     Text = "Hoạt tính cơ bản\nThưởng gấp ba"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
-    Text = "Vòng chiến đấu\nQuay ngược"
+    Text = "Hồi Truy chiến đấu\nKhông giới hạn lượt"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = "Bẫy\nChơi thẻ miễn phí"
@@ -6372,6 +6602,7 @@ local Text_PanelText = readonly({
     Text = "điên cuồng"
   },
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {Text = "Thắng"},
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {Text = "Xem trận"},
   PanelText_UI_Pvp_Panel_Battle_Text_High_Content = {
     Text = "Đầu hàng"
   },
@@ -6467,6 +6698,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
     Text = "Có thể nhận được thông qua phương pháp cụ thể"
   },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "Cho phép xem đấu"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {
     Text = "Phần thưởng cho chiến thắng"
   },
@@ -6520,6 +6754,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_RotationMode_Score_Content = {Text = "Điểm"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {Text = "Quy tắc"},
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {
+    Text = "Đồng môn xem đấu"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Speed_Content = {
     Text = "Ghép chính xác"
   },
@@ -6645,6 +6882,38 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "Phần thưởng chuỗi thắng"
   },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "Xu hướng tổng thể"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {Text = "Thông tin"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {
+    Text = "Không có bản ghi"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "Xu hướng đội hình dự bị"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content = {
+    Text = "Xếp hạng"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "Xu hướng lựa chọn vòng"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {Text = "Quy tắc"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "*Biểu thị đối tượng này có lượng mẫu thấp trong ít nhất một tuần của 4 tuần gần đây. Dữ liệu có thể không ổn định, vui lòng tham khảo thận trọng."
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "Tỷ lệ ra trận hiện tại"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "Tỷ lệ ra trận lịch sử"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "Tỷ lệ thắng hiện tại"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "Tỷ lệ thắng lịch sử"
+  },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {
     Text = "khởi linh"
   },
@@ -6767,6 +7036,17 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {
     Text = "Trận chiến thắng lợi"
   },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {Text = "Xem trận"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {
+    Text = "Không có dữ liệu"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content = {
+    Text = "Hay thử đến nơi khác xem sao"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content = {Text = "Làm mới"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {
+    Text = "đối đầu pha"
+  },
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "Điểm đối đầu cao nhất trong lịch sử"
   },
@@ -6788,6 +7068,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {
     Text = "Thưởng xếp hạng"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {
+    Text = "Xếp hạng theo dõi"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {
+    Text = "Xếp hạng theo dõi"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {Text = "Thưởng"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Big_Content = {
     Text = "Người giữ bí mật thông tin"
@@ -6807,9 +7093,6 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {
     Text = "Không có bản ghi"
   },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "Mùa giải này tham gia một trận đấu có thể vào \"Bảng xếp hạng mùa giải\"."
-  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {
     Text = "Chế độ nhóm trước"
   },
@@ -6827,6 +7110,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "Danh hiệu đấu cờ"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "Chỉ cần tham gia một trận trong mùa giải là có thể vào \"BXH mùa giải\""
   },
   PanelText_UI_Pvp_Popup_Tips_Text_Time_Content = {
     Text = "Hay thử đến nơi khác xem sao"
@@ -6888,6 +7174,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "Biên đội tốc độ"
   },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {
+    Text = "Mời tất cả rời đi"
+  },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {Text = "Sao chép"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Done_Content = {
     Text = "Đã nhấn theo dõi tôi"
@@ -6904,6 +7193,13 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Tip_Comment_Text_C_Save_Content = {Text = "Xóa"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "Chi tiết bình luận"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content = {Text = "Hủy"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {
+    Text = "Xác nhận"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {
+    Text = "Chọn hiệp"
   },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {
     Text = "Tặng thêm"
@@ -6947,7 +7243,7 @@ local Text_PanelText = readonly({
     Text = "Tổng tiêu thụ"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "Có thể chọn loại bỏ các món đồ không cần thiết phải mua"
+    Text = "Có thể chọn các món đồ cần mua"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "Xác nhận mua hàng"
@@ -7010,7 +7306,7 @@ local Text_PanelText = readonly({
     Text = "Liên hệ hỗ trợ khách hàng"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "*Tích lũy có thể nhận được 300 tinh thể bạc tâm + 3000 bạc tâm"
+    Text = "*Tích lũy có thể nhận được \"bạc tâm\" ×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "Đã nhận hôm nay"
@@ -7080,7 +7376,7 @@ local Text_PanelText = readonly({
     Text = "Bổ sung trong bao dao"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "*Có thể nhận được tổng cộng \"Bạc tâm\" × 300 +\"Bạc tâm\" × 6000"
+    Text = "*Tích lũy có thể nhận được \"bạc tâm\" ×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {
     Text = "cửa hàng Misaq"
@@ -7592,7 +7888,7 @@ local Text_PanelText = readonly({
     Text = "Hiện chưa có thân thể được đánh thức hỗ trợ chiến đấu phù hợp, đề nghị điều chỉnh \"Lọc thân thể được đánh thức\""
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content = {
-    Text = "Bạn có thể sử dụng thân thể được đánh thức của Người Giữ Gìn mà bạn đã theo dõi lẫn nhau để hỗ trợ chiến đấu"
+    Text = "Có thể sử dụng Thể thức tỉnh Trợ Chiến của người giữ bí mật theo dõi lẫn nhau với bạn để xuất chiến"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Title_Content = {
     Text = "Chọn trợ chiến"

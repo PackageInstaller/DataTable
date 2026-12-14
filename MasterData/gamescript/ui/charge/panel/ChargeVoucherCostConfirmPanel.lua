@@ -42,8 +42,7 @@ function ChargeVoucherCostConfirmPanel:BindCost(binder)
   local itemId = self.data.voucherData.tid
   local need = self.data.voucherData.num
   binder:BindToImage(self.ui.Image_icon_2, function()
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, itemId
+    return ItemDataUtils.GetItemIcon(itemId)
   end)
   binder:SetText(self.ui.Text_coin, need)
 end

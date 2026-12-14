@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Summon = readonly({
   Summon_100426_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_100426_LongDesc1 = {
     Text = "[<SummonOrange:Primordial Dawn>] L'evento limitato Risveglio Ⅰ della Ruota del destino è disponibile!\nDurante l'evento, la RDD SSR <SummonOrange:Tavola delle Scritture Divine> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -90,7 +90,7 @@ local Text_Summon = readonly({
     Text = "Giocatore del Destino"
   },
   Summon_100429_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_100429_LongDesc1 = {
     Text = "Il Risveglio Evento della Ruota del destino limitato [<SummonOrange:Night of Triumph>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Ora della Fortuna> gode di un tasso di rilascio aumentato.\nAd eccezione di regole speciali (es. tassi aumentati, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -117,7 +117,7 @@ local Text_Summon = readonly({
     Text = "Notte del Trionfo"
   },
   Summon_100430_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_100430_LongDesc1 = {
     Text = "<SummonOrange:Reminiscenza Dolorosa> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Angoscia Velata> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -354,7 +354,7 @@ local Text_Summon = readonly({
     Text = "Ali d'ossidiana"
   },
   Summon_117761_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_117761_LongDesc1 = {
     Text = "[<SummonOrange:The Invictus>] Il Risveglio Evento della Ruota del Destino limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Libertà Insostenibile> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -379,7 +379,7 @@ local Text_Summon = readonly({
   },
   Summon_117761_Title = {Text = "L'Invitto"},
   Summon_117762_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_117762_LongDesc1 = {
     Text = "[<SummonBlue:Imprisoned Prayers>] Il Risveglio Evento del Personaggio limitato è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonBlue:Murphy> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonBlue:Murphy> apparirà nelle evocazioni limitate dell'Evento del Personaggio da 3 a 9 mesi dopo il primo Rate-Up e sarà inserito nell'evocazione permanente dei personaggi [Realms Research] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -415,7 +415,7 @@ local Text_Summon = readonly({
     Text = "[<SummonOrange:Omnifex Convergence>] Risveglio Evento del Personaggio limitato disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonOrange:Tawil> gode di un tasso di rilascio aumentato.\nDopo l'evento, il Risvegliatore SSR limitato <SummonOrange:Tawil> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up ed entrerà nell'evocazione personaggio [Realms Research] permanente circa un anno dopo.\nSalvo regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_117763_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonOrange:Convergenza Omnifex>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in Rate-Up corrente <SummonOrange:Tawil>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in Rate-Up selezionato, il prossimo SSR sarà garantito essere l'SSR in Rate-Up del periodo corrente.\nStato attuale: {s2} personaggi consecutivi non in Rate-Up ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per oggetto SR\n3,03% di probabilità per oggetto SSR\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: nessuna conversione avviene quando un Risvegliatore viene ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e drop casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene a [Risveglio Evento Personaggio]:\nIl contatore di pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonOrange:Convergenza Omnifex>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in Rate-Up corrente <SummonOrange:Tawil>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in Rate-Up selezionato, il prossimo SSR sarà garantito essere l'SSR in Rate-Up del periodo corrente.\nStato attuale: {s2} personaggi consecutivi non in Rate-Up ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per oggetto SR\n3,03% di probabilità per oggetto SSR\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: nessuna conversione avviene quando un Risvegliatore viene ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e drop casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene a [Risveglio Evento Personaggio]:\nIl contatore di pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n {s1}"
   },
   Summon_117763_Name = {
     Text = "Risveglio Evento del Personaggio"
@@ -445,7 +445,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:Sumptuous Banquet>] Il Risveglio Evento del Personaggio limitato è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonRed:Sorel> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonRed:Sorel> apparirà nelle evocazioni limitate dell'Evento del Personaggio da 3 a 9 mesi dopo il primo Rate-Up e sarà inserito nell'evocazione permanente dei personaggi [Realms Research] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_117764_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonRed:Banchetto Sontuoso>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Sorel>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonRed:Banchetto Sontuoso>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Sorel>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n {s1}"
   },
   Summon_117764_Name = {
     Text = "Risveglio Evento del Personaggio"
@@ -469,7 +469,7 @@ local Text_Summon = readonly({
     Text = "Sontuoso Banchetto"
   },
   Summon_117765_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_117765_LongDesc1 = {
     Text = "[<SummonOrange:Traverse Silver Gate>] Il Risveglio Evento della Ruota del Destino limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Ruota Invisibile> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:Ruota Invisibile> apparirà negli eventi limitati della Ruota del Destino da 3 a 9 mesi dopo il primo Rate-Up e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -496,7 +496,7 @@ local Text_Summon = readonly({
     Text = "Attraversare la Porta d'Argento"
   },
   Summon_117766_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_117766_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Il Risveglio dell'Evento della Ruota del Destino in edizione limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:In Nome della Rosa> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:In Nome della Rosa> apparirà negli eventi della Ruota del Destino a tempo limitato tra 3 e 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -523,7 +523,7 @@ local Text_Summon = readonly({
     Text = "Diluvio Cremisi"
   },
   Summon_117767_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_117767_LongDesc1 = {
     Text = "[<SummonOrange:Ethereal Glory>] Il Risveglio Evento della Ruota del Destino limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Nascita Celata> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:Nascita Celata> apparirà negli eventi limitati della Ruota del Destino da 3 a 9 mesi dopo il primo Rate-Up e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -550,7 +550,7 @@ local Text_Summon = readonly({
     Text = "Gloria Eterea"
   },
   Summon_119592_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119592_LongDesc1 = {
     Text = "<SummonOrange:Proiezione del Vuoto> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Marionetta dell'Oblio> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -697,7 +697,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119597_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_119597_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono Risvegliare il Risvegliato a probabilità aumentata a tempo limitato SummonBlue:Corposant. La probabilità di Risveglio per il Risvegliato SSR a tempo limitato <SummonBlue:Corposant> sarà aumentata.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -727,7 +727,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119598_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119598_LongDesc1 = {
     Text = "<SummonOrange:Giuramento dello Svuotato> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Bacio del Riposo> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -844,7 +844,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119602_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119602_LongDesc1 = {
     Text = "<SummonOrange:Faro degli Abissi> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Guida nella Fiamma Sacra> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -871,7 +871,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119603_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119603_LongDesc1 = {
     Text = "<SummonOrange:Dualità dislocata> Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Paradosso del Realismo> gode di una probabilità di ottenimento aumentata.\nAd eccezione delle regole speciali (es. aumento delle probabilità, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -928,7 +928,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119605_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119605_LongDesc1 = {
     Text = "<SummonOrange:Proiezione del Vuoto> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Marionetta dell'Oblio> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -955,7 +955,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119606_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119606_LongDesc1 = {
     Text = "<SummonOrange:Dualità dislocata> Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Paradosso del Realismo> gode di una probabilità di ottenimento aumentata.\nAd eccezione delle regole speciali (es. aumento delle probabilità, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -982,7 +982,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119607_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119607_LongDesc1 = {
     Text = "<SummonOrange:L'Invitto> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Libertà Insostenibile> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1039,7 +1039,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119609_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119609_LongDesc1 = {
     Text = "<SummonOrange:Sentiero dell'Espiazione> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Ballata del Cavaliere Distorto> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1066,7 +1066,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119610_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119610_LongDesc1 = {
     Text = "<SummonOrange:Dualità dislocata> Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Paradosso del Realismo> gode di una probabilità di ottenimento aumentata.\nAd eccezione delle regole speciali (es. aumento delle probabilità, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1093,7 +1093,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119611_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119611_LongDesc1 = {
     Text = "<SummonOrange:Proiezione del Vuoto> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Marionetta dell'Oblio> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1210,7 +1210,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119615_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119615_LongDesc1 = {
     Text = "<SummonOrange:Proiezione del Vuoto> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Marionetta dell'Oblio> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1237,7 +1237,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119616_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119616_LongDesc1 = {
     Text = "<SummonOrange:Sentiero dell'Espiazione> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Ballata del Cavaliere Distorto> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1294,7 +1294,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119618_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119618_LongDesc1 = {
     Text = "<SummonOrange:Faro degli Abissi> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Guida nella Fiamma Sacra> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1381,7 +1381,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119621_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119621_LongDesc1 = {
     Text = "<SummonOrange:Faro degli Abissi> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Guida nella Fiamma Sacra> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1408,7 +1408,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119622_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119622_LongDesc1 = {
     Text = "<SummonOrange:Reminiscenza Dolorosa> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Angoscia Velata> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1435,7 +1435,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119623_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_119623_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono Risvegliare il Risvegliato a probabilità aumentata a tempo limitato SummonBlue:Corposant. La probabilità di Risveglio per il Risvegliato SSR a tempo limitato <SummonBlue:Corposant> sarà aumentata.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1465,7 +1465,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119624_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119624_LongDesc1 = {
     Text = "<SummonOrange:Giuramento dello Svuotato> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Bacio del Riposo> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1492,7 +1492,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119625_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119625_LongDesc1 = {
     Text = "<SummonOrange:Da Fomalhaut> Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Morte color ambra> gode di una probabilità di ottenimento aumentata.\nAd eccezione delle regole speciali (es. aumento delle probabilità, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1579,7 +1579,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119628_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119628_LongDesc1 = {
     Text = "<SummonOrange:Reminiscenza Dolorosa> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Angoscia Velata> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1636,7 +1636,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119630_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119630_LongDesc1 = {
     Text = "<SummonOrange:Da Fomalhaut> Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Morte color ambra> gode di una probabilità di ottenimento aumentata.\nAd eccezione delle regole speciali (es. aumento delle probabilità, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1663,7 +1663,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119631_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119631_LongDesc1 = {
     Text = "<SummonOrange:Reminiscenza Dolorosa> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Angoscia Velata> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1690,7 +1690,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119632_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119632_LongDesc1 = {
     Text = "<SummonOrange:Reminiscenza Dolorosa> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Angoscia Velata> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1867,7 +1867,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119638_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_119638_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono Risvegliare il Risvegliato a probabilità aumentata a tempo limitato SummonBlue:Corposant. La probabilità di Risveglio per il Risvegliato SSR a tempo limitato <SummonBlue:Corposant> sarà aumentata.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1897,7 +1897,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119639_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119639_LongDesc1 = {
     Text = "<SummonOrange:L'Invitto> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Libertà Insostenibile> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1924,7 +1924,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119640_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119640_LongDesc1 = {
     Text = "<SummonOrange:Da Fomalhaut> Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Morte color ambra> gode di una probabilità di ottenimento aumentata.\nAd eccezione delle regole speciali (es. aumento delle probabilità, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1951,7 +1951,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119641_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119641_LongDesc1 = {
     Text = "<SummonOrange:Sentiero dell'Espiazione> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Ballata del Cavaliere Distorto> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -1978,7 +1978,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119642_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119642_LongDesc1 = {
     Text = "<SummonOrange:Dualità dislocata> Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Paradosso del Realismo> gode di una probabilità di ottenimento aumentata.\nAd eccezione delle regole speciali (es. aumento delle probabilità, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -2005,7 +2005,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119643_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119643_LongDesc1 = {
     Text = "<SummonOrange:Faro degli Abissi> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Guida nella Fiamma Sacra> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -2032,7 +2032,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119644_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119644_LongDesc1 = {
     Text = "<SummonOrange:Da Fomalhaut> Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Morte color ambra> gode di una probabilità di ottenimento aumentata.\nAd eccezione delle regole speciali (es. aumento delle probabilità, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -2089,7 +2089,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119646_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119646_LongDesc1 = {
     Text = "<SummonOrange:L'Invitto> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Libertà Insostenibile> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -2176,7 +2176,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119649_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119649_LongDesc1 = {
     Text = "<SummonOrange:Giuramento dello Svuotato> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Bacio del Riposo> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -2233,7 +2233,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119651_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119651_LongDesc1 = {
     Text = "<SummonOrange:L'Invitto> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Libertà Insostenibile> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -2290,7 +2290,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119653_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119653_LongDesc1 = {
     Text = "<SummonOrange:Giuramento dello Svuotato> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Bacio del Riposo> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -2317,7 +2317,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119654_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119654_LongDesc1 = {
     Text = "<SummonOrange:Sentiero dell'Espiazione> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Ballata del Cavaliere Distorto> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -2344,7 +2344,7 @@ local Text_Summon = readonly({
     Text = "Luce Galattica"
   },
   Summon_119655_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_119655_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono Risvegliare il Risvegliato a probabilità aumentata a tempo limitato SummonBlue:Corposant. La probabilità di Risveglio per il Risvegliato SSR a tempo limitato <SummonBlue:Corposant> sarà aumentata.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -2373,8 +2373,38 @@ local Text_Summon = readonly({
   Summon_119655_Title = {
     Text = "Luce Galattica"
   },
+  Summon_119657_Desc = {
+    Text = "Oggetto SR o superiore garantito ogni <SummonPurple:5> Risvegli."
+  },
+  Summon_119657_LongDesc1 = {
+    Text = "[<SummonPurple:Obsidian Wings>] Il Risveglio Evento del Personaggio in edizione limitata è disponibile!\nDurante l'evento, il Risvegliato SSR <SummonPurple:Castor> gode di un tasso di drop potenziato.\nAd eccezione delle regole speciali (es.: potenziamenti del tasso, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
+  },
+  Summon_119657_LongDesc2 = {
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonPurple:Ali d'ossidiana>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in Rate-Up corrente <SummonPurple:Castor>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in Rate-Up selezionato, il prossimo SSR sarà garantito essere l'SSR in Rate-Up del periodo corrente.\nStato attuale: {s2} personaggi consecutivi non in Rate-Up ottenuti. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per oggetto SR\n3,03% di probabilità per oggetto SSR\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: nessuna conversione avviene quando un Risvegliatore viene ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e drop casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene a [Risveglio Evento Personaggio]:\nIl contatore di pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+  },
+  Summon_119657_Name = {
+    Text = "Risveglio Evento del Personaggio"
+  },
+  Summon_119657_ProbabilityUpDesc = {
+    Text = "<SummonPurple:\"Castor\"> Banner con Probabilità Aumentata!"
+  },
+  Summon_119657_RateListTextR = {
+    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
+  },
+  Summon_119657_RateListTextSR = {
+    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
+  },
+  Summon_119657_RateListTextSSR = {
+    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
+  },
+  Summon_119657_ShortDesc = {
+    Text = "Risvegliati del Reame <SummonPurple:Ultra> Garantiti!"
+  },
+  Summon_119657_Title = {
+    Text = "Ali d'ossidiana"
+  },
   Summon_119658_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119658_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Untainted Hope>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Grazia Attraverso il Dolore> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Grazia Attraverso il Dolore> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -2456,7 +2486,7 @@ local Text_Summon = readonly({
   },
   Summon_119660_Title = {Text = "L'Invitto"},
   Summon_119661_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119661_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Lex Ontis>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Nutrimento Misericordioso> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Nutrimento Misericordioso> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -2481,7 +2511,7 @@ local Text_Summon = readonly({
   },
   Summon_119661_Title = {Text = "Lex Ontis"},
   Summon_119855_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_119855_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Dark Sea Whispers>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Inno al Sovrano> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Inno al Sovrano> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -2508,7 +2538,7 @@ local Text_Summon = readonly({
     Text = "Sussurri del Mare Oscuro"
   },
   Summon_119856_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_119856_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono evocare il personaggio a tempo limitato in Rate-Up <SummonBlue:Tulu>.\nDurante l'evento, il tasso di evocazione per il Risvegliato SSR a tempo limitato <SummonBlue:Tulu> sarà aumentato.\nAl termine dell'evento, il Risvegliato SSR a tempo limitato <SummonBlue:Tulu> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e verrà inserito nell'evocazione personaggio [Realm Study] permanente circa un anno dopo.\nIn questa evocazione evento a tempo limitato, tutti i Risvegliati o le Ruote del destino utilizzano i tassi base, ad eccezione di regole speciali come tassi aumentati e garanzie. Consultare le regole per i dettagli.\n\n<Title:[Balance Adjustments]>\nA causa di meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegliati e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o le evocazioni dei Risvegliati o delle Ruote del destino.\nSi prega di investire le risorse tenendo presente quanto sopra.\n\n"
@@ -2626,7 +2656,7 @@ local Text_Summon = readonly({
     Text = "Luce Prismatica"
   },
   Summon_121428_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_121428_LongDesc1 = {
     Text = "[<SummonBlue:Abyss Expedition>] Il Risveglio dell'evento Ancoraggio del Reame è disponibile!\nDurante l'evento, i Risvegliatori SSR limitati del Capitolo dell'Oblio dal Reame di <SummonBlue:Aequor> e i loro RdD raccomandati godono di un tasso di rilascio aumentato.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -2686,7 +2716,7 @@ local Text_Summon = readonly({
     Text = "Banchetto del Pandemonium"
   },
   Summon_123145_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_123145_LongDesc1 = {
     Text = "<SummonOrange:Giuramento dello Svuotato> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Bacio del Riposo> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -2713,7 +2743,7 @@ local Text_Summon = readonly({
     Text = "Giuramento dello Svuotato"
   },
   Summon_123146_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_123146_LongDesc1 = {
     Text = "[<SummonBlue:Abyssal Descent>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono evocare il personaggio a tempo limitato in Rate-Up <SummonBlue:Miryam>.\nDurante l'evento, il tasso di evocazione per il Risvegliato SSR a tempo limitato <SummonBlue:Miryam> sarà aumentato.\nDopo l'evento, il Risvegliato SSR a tempo limitato <SummonBlue:Miryam> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up ed entrerà nell'evocazione permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questa evocazione evento a tempo limitato, tutti i Risvegliati o le Ruote del Destino utilizzano le probabilità base, ad eccezione di regole speciali come tassi aumentati e garanzie. Consultare le regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -2743,7 +2773,7 @@ local Text_Summon = readonly({
     Text = "Discesa Abissale"
   },
   Summon_123147_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_123147_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Il Risveglio Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Rarità Preziosa> gode di un tasso di drop aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Rarità Preziosa> apparirà negli eventi Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consultare le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -2770,7 +2800,7 @@ local Text_Summon = readonly({
     Text = "Mare dell'Epifania"
   },
   Summon_123148_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_123148_LongDesc1 = {
     Text = "[<SummonOrange:Celestial Decree>] Il Risveglio Ⅰ dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Potere dei Devoti> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a tempo limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -2827,7 +2857,7 @@ local Text_Summon = readonly({
     Text = "Invio dell'Anima"
   },
   Summon_124042_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_124042_LongDesc1 = {
     Text = "[<SummonOrange:Void Projection>] Il Risveglio Ⅰ dell'Evento della Ruota del Destino in edizione limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Marionetta dell'Oblio> gode di un tasso di rilascio potenziato.\nAd eccezione delle regole speciali (es. potenziamenti del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n"
@@ -2914,19 +2944,19 @@ local Text_Summon = readonly({
     Text = "Profeta Assoluto"
   },
   Summon_124045_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "Ogni <SummonBlue:5> Risvegli garantisce una Ruota del destino di grado SR o superiore"
   },
   Summon_124045_LongDesc1 = {
-    Text = "[<SummonOrange:Celestial Decree>] Il Risveglio Ⅰ dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Potere dei Devoti> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a tempo limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
+    Text = "Il Risveglio Evento WoD Ruota del destino limitato [<SummonBlue:Decreto Celestiale>] è disponibile!\nDurante l'evento, la WoD SSR <SummonBlue:Potere dei devoti> beneficia di una probabilità di ottenimento aumentata.\n\nSalvo regole speciali (es. aumenti delle probabilità, garanzie), tutti gli ottenimenti utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Regolazione dell'equilibrio]>\nA causa del gameplay unico di Prima dell'Alba dell'Oblio, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o depotenziati tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di depotenziamento, un evento Reimposta a tempo limitato consentirà il rimborso delle risorse.\nTi preghiamo di tenerne conto prima di investire risorse.\n\n"
   },
   Summon_124045_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento RdD Limitato [<SummonOrange:Celestial Decree>], la probabilità base per gli oggetti SSR è del 3,03%, con probabilità complessiva (incluse le garanzie) del 5,02%. Tutti gli oggetti SSR sono Ruote del destino, con una RdD SSR garantita dopo un massimo di 30 Risvegli.\nQuando si ottiene una RdD SSR tramite Risveglio, c'è il 50,00% di probabilità che sia l'SSR con Aumento di Probabilità attuale <SummonOrange:Potere dei devoti>.\nSe l'ultima RdD SSR ottenuta non era la RdD SSR con Aumento di Probabilità, la prossima RdD SSR sarà garantita essere la RdD SSR con Aumento di Probabilità.\n\n<Title:[Oggetti SR]>\nNel Risveglio Evento RdD [<SummonOrange:Celestial Decree>], la probabilità base per gli oggetti SR è del 15,85%, con probabilità complessiva (incluse le garanzie) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per oggetto SR.\n3,03% di probabilità per oggetto SSR.\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SSR: 50 Sedimenti Radicali\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\n\nConversione RdD SSR duplicata (inclusi altri metodi di acquisizione, come il Negozio e Unità Gratuite):\n2ª-16ª copia: Ascensione Automatica + 50 Sedimenti Radicali\n17ª+ copia: le RdD SSR non limitate verranno convertite in 1 Frammento Riavvolgimento Fato + 50 Sedimenti Radicali + 20.000 Rose dorate;\nle RdD SSR limitate verranno convertite in 2 Frammenti Riavvolgimento Fato + 50 Sedimenti Radicali + 20.000 Rose dorate\nNota: Nessuna conversione avviene quando una RdD viene ottenuta tramite metodi di Autoselezione (inclusi Libro di Rotazione, Nucleo Riavvolgimento Fato, ecc.) e drop casuali (come Cattura del Destino: Eredità Sbiadita).\nQuesto Risveglio appartiene al [Risveglio Evento RdD]:\nIl conteggio pietà si accumula tra tutti i [Risveglio Evento RdD] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento WoD limitato [<SummonBlue:Decreto Celestiale>], la probabilità base per gli oggetti SSR è del 3.03%, con una probabilità complessiva (comprese le garanzie) del 5.02%. Tutti gli oggetti SSR sono Ruote del destino, con una WoD SSR garantita dopo un massimo di 30 Risvegli.\nQuando si ottiene una WoD SSR tramite Risveglio, c'è una probabilità del 50.00% che sia la WoD SSR con probabilità aumentata attuale <SummonBlue:Potere dei devoti>.\nSe l'ultima WoD SSR ottenuta non era la WoD SSR con probabilità aumentata, la WoD SSR successiva sarà sicuramente la WoD SSR con probabilità aumentata.\n\n<Title:[Oggetti SR]>\nNel Risveglio Evento WoD [<SummonBlue:Decreto Celestiale>], la probabilità base per gli oggetti SR è del 15.85%, con una probabilità complessiva (comprese le garanzie) del 25.00%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nUn oggetto SR o superiore garantito ogni 5 Risvegli, con:\n96.97% di probabilità per un oggetto SR.\n3.03% di probabilità per un oggetto SSR.\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SSR: 50 Sedimenti Radicali\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\n\nConversione delle WoD SSR duplicate (compresi altri metodi di acquisizione, come il Negozio e le Unità gratuite):\nDalla 2ª alla 16ª copia: Ascensione automatica + 50 Sedimenti Radicali\nDalla 17ª copia in poi: le WoD SSR non limitate si convertiranno in 1 Frammento Riavvolgi Destino + 50 Sedimenti Radicali + 20.000 Rose dorate;\nle WoD SSR limitate si convertiranno in 2 Frammenti Riavvolgi Destino + 50 Sedimenti Radicali + 20.000 Rose dorate\nNota: non avviene alcuna conversione quando una WoD viene ottenuta tramite metodi di autoselezione (inclusi Libro della Rotazione, Nucleo Riavvolgimento del Fato, ecc.) e ottenimenti casuali (come Cattura del Destino: Eredità Sbiadita).\nQuesto Risveglio appartiene alla categoria [Risveglio Evento WoD]:\nIl conteggio della pietà si trasferisce tra tutti i [Risveglio Evento WoD] e mantiene un contatore separato rispetto agli altri tipi di Risveglio.\n\n"
   },
   Summon_124045_Name = {
     Text = "Risveglio dell'Evento RdD"
   },
   Summon_124045_ProbabilityUpDesc = {
-    Text = "<SummonOrange:\"Potere dei devoti\"> Banner con Probabilità Aumentata!"
+    Text = "<SummonBlue:\"Potere dei devoti\"> Banner con Tasso Aumentato!"
   },
   Summon_124045_RateListTextR = {
     Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
@@ -2968,10 +2998,10 @@ local Text_Summon = readonly({
     Text = "Fervore Opulento"
   },
   Summon_124047_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_124047_LongDesc1 = {
-    Text = "[<SummonBlue:Abyssal Descent>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono evocare il personaggio a tempo limitato con probabilità aumentata <SummonBlue:Miryam>.\nDurante l'evento, la probabilità di evocazione per il Risvegliato SSR a tempo limitato <SummonBlue:Miryam> sarà aumentata.\nIn questa evocazione evento a tempo limitato, tutti i Risvegliati o le Ruote del destino utilizzano le probabilità base, ad eccezione di regole speciali come probabilità aumentate e garanzie. Consulta le regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
+    Text = "[<SummonBlue:Discesa Abissale>] Risveglio Evento Personaggio Limitato disponibile! Durante l'evento, i Custodi possono risvegliare il personaggio con tasso aumentato a tempo limitato <SummonBlue:Miryam>.\nDurante l'evento, il Risvegliatore SSR <SummonBlue:Miryam> ha un tasso di drop aumentato.\nIn questo evento di evocazione a tempo limitato, tutti i Risvegliatori o le Ruote del destino utilizzano i tassi base, fatta eccezione per regole speciali come tassi aumentati e garanzie. Consulta le regole per i dettagli.\n\n<Title:[Aggiustamento dell'equilibrio]>\nA causa del gameplay unico di Prima dell'Alba dell'Oblio, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite aggiustamenti dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento Reimposta a tempo limitato permette il rimborso delle risorse.\nTi preghiamo di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_124047_LongDesc2 = {
     Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonBlue:Discesa Abissale>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonBlue:Miryam>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
@@ -3028,7 +3058,7 @@ local Text_Summon = readonly({
     Text = "Come Me Stesso"
   },
   Summon_124975_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_124975_LongDesc1 = {
     Text = "[<SummonOrange:Last Petal Falls>] Il Risveglio dell'Evento della Ruota del Destino limitato è disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonOrange:\"L'Ultimo Verso\"> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR limitata <SummonOrange:\"L'Ultimo Verso\"> apparirà comunque nei Risvegli RdD Limitati da 3 a 9 mesi dopo il suo primo Tasso Aumentato, e sarà inserita nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -3115,7 +3145,7 @@ local Text_Summon = readonly({
     Text = "Carta in Cenere"
   },
   Summon_124978_Desc = {
-    Text = "Oggetto SR o superiore garantito ogni <SummonRed:5> Risvegli."
+    Text = "Ogni <SummonRed:5> Risvegli garantisce una Ruota del destino di grado SR o superiore"
   },
   Summon_124978_LongDesc1 = {
     Text = "【<SummonRed:Pioggia Cremisi Scrosciante>】L'evocazione evento a tempo limitato della Ruota del Destino è ora aperta. Durante l'evento, i Custodi del Segreto possono evocare la Ruota del Destino UP dell'evento a tempo limitato <SummonRed:Immersa nel Cremisi>.\n·Durante l'evento, la probabilità di ottenere la Ruota del Destino SSR limitata <SummonRed:Immersa nel Cremisi> tramite evocazione sarà aumentata.\n·In questa evocazione evento a tempo limitato, ad eccezione delle regole speciali come l'aumento della probabilità e il pity, tutti gli Evocati o le Ruote del Destino utilizzano le probabilità base; fare riferimento alle istruzioni delle regole per i dettagli.\n\n<Title:【Aggiustamenti di Bilanciamento】>\n·A causa della natura speciale del gameplay, al fine di garantire il divertimento e l'equità del gioco, il gioco potrebbe apportare aggiustamenti di bilanciamento agli effetti degli Evocati e delle Ruote del Destino, potenziandoli o indebolendoli.\n·Quando si verifica un indebolimento, il gioco attiverà una funzione di ripristino a tempo limitato per consentire agli Evocati e alle Ruote del Destino di ridistribuire le risorse di sviluppo o evocazione.\n·Si prega di investire risorse solo dopo aver compreso e accettato questo punto.\n\n"
@@ -3142,7 +3172,7 @@ local Text_Summon = readonly({
     Text = "Acquazzone Sanguigno"
   },
   Summon_124979_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_124979_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Il Risveglio dell'Evento della Ruota del Destino limitato è disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonOrange:Divoramento Aberrante> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n"
@@ -3199,7 +3229,7 @@ local Text_Summon = readonly({
     Text = "Intriso di Incubi"
   },
   Summon_127283_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_127283_LongDesc1 = {
     Text = "<SummonOrange:Dualità dislocata> Il Risveglio dell'Evento della Ruota del Destino limitato è disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonOrange:Paradosso del Realismo> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -3385,7 +3415,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:One in a Million>] L'Evento di Risveglio a tempo limitato è disponibile! Durante l'evento, i Custodi possono selezionare Risvegliatori del Reame Caro e le loro Ruote del destino raccomandate dalla <SummonRed:Selezione Libera> per aumentare le probabilità di acquisizione.\n\n Durante l'evento, la probabilità di risveglio per il <SummonRed:Risvegliatore SSR e la Ruota del destino raccomandata> selezionati sarà aumentata.\n In questo evento di risveglio a tempo limitato, a parte l'attivazione di aumenti delle probabilità, garanzie e altre regole speciali, tutti i Risvegliatori o le Ruote utilizzeranno la probabilità base, soggetta alle regole specifiche indicate.\n\n<Title:[Balance Adjustment]>\n A causa delle meccaniche di gioco uniche, al fine di garantire divertimento ed equità, il gioco potrebbe effettuare regolazioni dell'equilibrio per indebolire o potenziare gli effetti dei Risvegliatori e delle Ruote del destino.\n In caso di indebolimento, il gioco attiverà una funzione di ripristino temporaneo per offrire opportunità di ridistribuzione delle risorse nello sviluppo o nel risveglio dei Risvegliatori e delle Ruote del destino.\n Assicurati di esserne consapevole e di accettarlo prima di investire risorse."
   },
   Summon_129496_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio a tempo limitato [<SummonPurple:Uno su un milione>], la probabilità base di ottenere oggetti SSR è del 3,03% e la probabilità complessiva (inclusa la garanzia) è del 5,02%. Gli oggetti SSR ottenuti saranno Risvegliatori o Ruote del destino e un massimo di 30 risvegli garantirà sicuramente un Risvegliatore SSR o una Ruota del destino raccomandata tramite la garanzia.\nQuando si ottiene un SSR tramite il Risveglio, c'è una probabilità del 33,33% che sia il <SummonPurple:Risvegliatore SSR o la Ruota del destino raccomandata> selezionati per questo periodo. \nSe l'SSR ottenuto in questo Risveglio non è il Risvegliatore SSR o la Ruota del destino selezionati per questo periodo, il prossimo SSR ottenuto tramite il Risveglio sarà sicuramente il Risvegliatore SSR o la Ruota del destino selezionati per questo periodo. {s1}\nAttualmente, hai ottenuto consecutivamente Risvegliatori o Ruote del destino non selezionati per {s2} <plural value=\"{s2}\" singular=\"volta\" plural=\"volte\">. {s3}\nSe gli ultimi due SSR ottenuti non erano SSR in evidenza, il prossimo SSR sarà garantito essere un SSR in evidenza.\nAttualmente, hai ottenuto consecutivamente il Risvegliatore UP per {s4} volte. \nAttualmente, hai ottenuto consecutivamente la Ruota del destino UP per {s5} volte. \n\n<Title:[Oggetti SR]>\nDurante l'evento di Risveglio a tempo limitato [<SummonPurple:Uno su un milione>], la probabilità base di ottenere oggetti SR è del 15,85% e la probabilità complessiva (inclusa la garanzia) è del 25,02%. Tutti gli oggetti SR in questo Risveglio sono Ruote del destino. \nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR.\n3,03% di probabilità per un oggetto SSR.\n\n<Title:[Note speciali]>\nQuando si ottiene una Ruota del destino SSR tramite il Risveglio, si riceveranno anche 50 Sedimenti Radicali come sottoprodotto; quando si ottiene una Ruota del destino SR, si riceveranno 5 Sedimenti Radicali come sottoprodotto; quando si ottiene una Ruota del destino R, si riceverà 1 Sedimento Radicale come sottoprodotto. \nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato (inclusi altri metodi di acquisizione, come il Negozio e le Unità gratuite):\nDalla 2ª alla 16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\nDalla 17ª copia in poi: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: nessuna conversione avviene quando un Risvegliatore viene ottenuto tramite metodi di Auto-selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e drop casuali (come Cattura Sepirot: Eredità Sbiadita).\nQuesto Risveglio appartiene a [Mandato di Chronos] e in qualsiasi [Mandato di Chronos], i conteggi dei risvegli garantiti verranno accumulati insieme e saranno conteggiati indipendentemente dai conteggi dei risvegli garantiti di altri tipi di Risveglio."
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio a tempo limitato [<SummonRed:Uno su un milione>], la probabilità base di ottenere oggetti SSR è del 3,03% e la probabilità complessiva (inclusa la garanzia) è del 5,02%. Gli oggetti SSR ottenuti saranno Risvegliatori o Ruote del destino e un massimo di 30 risvegli garantirà sicuramente un Risvegliatore SSR o una Ruota del destino raccomandata tramite la garanzia.\nQuando si ottiene un SSR tramite il Risveglio, c'è una probabilità del 33,33% che sia il <SummonRed:Risvegliatore SSR o la Ruota del destino raccomandata> selezionati per questo periodo. \nSe l'SSR ottenuto in questo Risveglio non è il Risvegliatore SSR o la Ruota del destino selezionati per questo periodo, il prossimo SSR ottenuto tramite il Risveglio sarà sicuramente il Risvegliatore SSR o la Ruota del destino selezionati per questo periodo. {s1}\nAttualmente, hai ottenuto consecutivamente Risvegliatori o Ruote del destino non selezionati per {s2} <plural value=\"{s2}\" singular=\"volta\" plural=\"volte\">. {s3}\nSe gli ultimi due SSR ottenuti non erano SSR in evidenza, il prossimo SSR sarà garantito essere un SSR in evidenza.\nAttualmente, hai ottenuto consecutivamente il Risvegliatore UP per {s4} volte. \nAttualmente, hai ottenuto consecutivamente la Ruota del destino UP per {s5} volte. \n\n<Title:[Oggetti SR]>\nDurante l'evento di Risveglio a tempo limitato [<SummonRed:Uno su un milione>], la probabilità base di ottenere oggetti SR è del 15,85% e la probabilità complessiva (inclusa la garanzia) è del 25,02%. Tutti gli oggetti SR in questo Risveglio sono Ruote del destino. \nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR.\n3,03% di probabilità per un oggetto SSR.\n\n<Title:[Note speciali]>\nQuando si ottiene una Ruota del destino SSR tramite il Risveglio, si riceveranno anche 50 Sedimenti Radicali come sottoprodotto; quando si ottiene una Ruota del destino SR, si riceveranno 5 Sedimenti Radicali come sottoprodotto; quando si ottiene una Ruota del destino R, si riceverà 1 Sedimento Radicale come sottoprodotto. \nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato (inclusi altri metodi di acquisizione, come il Negozio e le Unità gratuite):\nDalla 2ª alla 16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\nDalla 17ª copia in poi: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: nessuna conversione avviene quando un Risvegliatore viene ottenuto tramite metodi di Auto-selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e drop casuali (come Cattura Sepirot: Eredità Sbiadita).\nQuesto Risveglio appartiene a [Mandato di Chronos] e in qualsiasi [Mandato di Chronos], i conteggi dei risvegli garantiti verranno accumulati insieme e saranno conteggiati indipendentemente dai conteggi dei risvegli garantiti di altri tipi di Risveglio."
   },
   Summon_129496_Name = {
     Text = "Mandato di Chronos"
@@ -3463,7 +3493,7 @@ local Text_Summon = readonly({
     Text = "Oggetto SR o superiore garantito ogni <SummonRed:5> Risvegli."
   },
   Summon_129702_LongDesc1 = {
-    Text = "[<SummonRed:Herald of Divine Will>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato in Rate-Up <SummonRed:Salvador>.\nDurante l'evento, il tasso di richiamo per il Risvegliato SSR limitato <SummonRed:Salvador> sarà aumentato.\nAl termine dell'evento, il Risvegliato SSR limitato <SummonRed:Salvador> apparirà nei richiami evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà inserito nel richiamo personaggio [Realm Study] permanente circa un anno dopo.\nIn questo richiamo evento a tempo limitato, tutti i Risvegliati o le Ruote del destino utilizzano i tassi base, ad eccezione di regole speciali come tassi aumentati e garanzie. Consulta le regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire le risorse.\n\n"
+    Text = "[<SummonRed:Herald of Divine Will>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato in Rate-Up <SummonRed:Salvador>.\nDurante l'evento, il tasso di richiamo per il Risvegliato SSR limitato <SummonRed:Salvador> sarà aumentato.\nIn questo richiamo evento a tempo limitato, tutti i Risvegliati o le Ruote del destino utilizzano i tassi base, ad eccezione di regole speciali come tassi aumentati e garanzie. Consulta le regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire le risorse.\n\n"
   },
   Summon_129702_LongDesc2 = {
     Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonRed:Araldo della Volontà Divina>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Salvador>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
@@ -3490,7 +3520,7 @@ local Text_Summon = readonly({
     Text = "Araldo della Volontà Divina"
   },
   Summon_129703_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_129703_LongDesc1 = {
     Text = "[<SummonOrange:From Fomalhaut>] L'Evento di Risveglio della Ruota del Destino in edizione limitata è disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonOrange:\"Morte color ambra\"> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. potenziamenti del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n"
@@ -3517,7 +3547,7 @@ local Text_Summon = readonly({
     Text = "Da Fomalhaut"
   },
   Summon_129704_Desc = {
-    Text = "Oggetto SR o superiore garantito ogni <SummonRed:5> Risvegli."
+    Text = "Ogni <SummonRed:5> Risvegli garantisce una Ruota del destino di grado SR o superiore"
   },
   Summon_129704_LongDesc1 = {
     Text = "[<SummonRed:Primordial Dawn>] Il Risveglio dell'Evento della Ruota del destino a tempo limitato è disponibile!\nDurante l'evento, la Ruota del destino SSR <SummonRed:Tavola delle Scritture Divine> gode di un tasso di drop aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -3574,7 +3604,7 @@ local Text_Summon = readonly({
     Text = "Germoglio del Liebestod"
   },
   Summon_130228_Desc = {
-    Text = "Oggetto SR o superiore garantito ogni <SummonRed:5> Risvegli."
+    Text = "Ogni <SummonRed:5> Risvegli garantisce una Ruota del destino di grado SR o superiore"
   },
   Summon_130228_LongDesc1 = {
     Text = "[<SummonRed:specie di piume eterogenee>] Risveglio Evento WoD a tempo limitato attivato. Durante l'evento, i Custodi potranno evocare la Ruota del destino UP dell'evento a tempo limitato <SummonRed:Possa il mondo trasformarsi in profumo>.\n·Durante l'evento, la probabilità di ottenere la Ruota del destino SSR Limitato <SummonRed:Possa il mondo trasformarsi in profumo> sarà aumentata.\n·In questo Risveglio Evento a tempo limitato, ad eccezione delle regole speciali come l'aumento della probabilità e il pity, tutti i Risvegliatori o Ruote del destino utilizzano le probabilità base; fare riferimento alle regole per i dettagli.\n·Risveglio giornaliero consigliato: durante questo Risveglio Evento a tempo limitato, i Custodi potranno effettuare un Risveglio al giorno al prezzo scontato di 60 Argento primordiale, ricevendo inoltre 60 Argento in omaggio.\n\n<Title:[Modifiche al bilanciamento]>\n·A causa delle particolari meccaniche di gioco, al fine di garantire divertimento ed equità, il gioco potrebbe apportare modifiche al bilanciamento degli Effetti dei Risvegliatori e delle Ruote del destino, potenziandoli o indebolendoli.\n·In caso di indebolimento, il gioco attiverà la funzione Reset a tempo limitato per consentire ai Risvegliatori e alle Ruote del destino di ridistribuire le risorse di sviluppo o di Risveglio.\n·Si prega di investire le risorse solo dopo aver compreso e accettato quanto sopra.\n\n<Title:[Note speciali]>\n·<SummonRed:Saya> è un Risvegliatore della collaborazione speciale con \"Canto di Saya\" (<SummonRed:Possa il mondo trasformarsi in profumo> è la Ruota del destino della collaborazione con \"Canto di Saya\"). Dopo la prima uscita, il periodo di licenza sarà piuttosto lungo; durante tale periodo potrebbe essere riproposta più volte e ottenibile anche in altri modi. Qualora la licenza stesse per scadere e non fosse possibile rinnovarla per qualsiasi motivo, verrà dato un avviso anticipato."
@@ -3599,63 +3629,6 @@ local Text_Summon = readonly({
   },
   Summon_130228_Title = {
     Text = "Cipsela Aliena"
-  },
-  Summon_130359_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
-  },
-  Summon_130359_LongDesc1 = {
-    Text = "[<SummonOrange: Traduzione Suggerita>] Il Risveglio Evento RdD a tempo limitato è ora disponibile. Durante l'evento, i Custodi possono Risvegliare la Ruota del destino con probabilità aumentata a tempo limitato <SummonOrange: Arma Esclusiva di Tsathoggua>.\n: Durante l'evento, la probabilità di Risveglio della Ruota del destino SSR limitata <SummonOrange: Arma Esclusiva di Tsathoggua> sarà aumentata.\n: In questo Risveglio Evento a tempo limitato, a parte le regole speciali come le probabilità aumentate e le garanzie, tutti i Risvegliatori o le Ruote del destino utilizzano le probabilità base, come indicato nella descrizione delle regole.\n: Risveglio Giornaliero Consigliato: Durante questo Risveglio Evento a tempo limitato, i Custodi possono effettuare un Risveglio scontato al giorno per 60 Argento primordiale e ricevere 60 Argento aggiuntivi.\n\n<Title: [Modifiche al Bilanciamento]>\n: A causa della natura unica delle meccaniche di gioco, potrebbero essere apportate modifiche al bilanciamento per indebolire o potenziare gli Effetti dei Risvegliatori o delle Ruote del destino al fine di garantire divertimento ed equità.\n: Quando si verifica un indebolimento, verrà attivata una funzione di ripristino a tempo limitato per consentire la ridistribuzione delle risorse per lo sviluppo o il Risveglio dei Risvegliatori o delle Ruote del destino.\n: Assicurati di comprendere e accettare quanto sopra prima di investire le risorse"
-  },
-  Summon_130359_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio evento Ruota del Destino a tempo limitato [<SummonOrange:Testo provvisorio>], la probabilità base di ottenere un oggetto SSR è del 3, 03%, con una probabilità complessiva(inclusa la garanzia) del 5, 02%. Tutti gli oggetti SSR ottenuti sono Ruote del Destino; entro un massimo di 30 risvegli è garantito l'ottenimento di una Ruota del Destino SSR tramite garanzia.\n·Quando si ottiene una Ruota del Destino SSR tramite risveglio, c'è il 50, 00% di probabilità che sia la Ruota del Destino SSR UP di questo periodo <SummonOrange:Arma esclusiva di Tsathoggua>.\n·Se l'ultima Ruota del Destino SSR ottenuta tramite risveglio non era quella con probabilità aumentata di questo periodo, la prossima Ruota del Destino SSR ottenuta tramite risveglio sarà sicuramente quella con probabilità aumentata di questo periodo.\n\n<Title:[Oggetti SR]>\nNel Risveglio evento Ruota del Destino [<SummonOrange:Testo provvisorio>], la probabilità base di risveglio di un oggetto SR è del 15, 85%, con una probabilità complessiva(inclusa la garanzia) del 25, 00%. Tutti gli oggetti SR in questo risveglio sono Ruote del Destino.\n·Entro un massimo di 5 risvegli è garantito l'ottenimento di un oggetto SR o superiore; la probabilità di ottenere un oggetto SR tramite garanzia è del 96, 97%, mentre quella di ottenere un oggetto SSR è del 3, 03%.\n\n<Title:[Note speciali]>\n·Quando si ottiene una Ruota del Destino SSR tramite risveglio, si riceveranno contemporaneamente 50 Sedimenti dell'Origine come sottoprodotto; per una Ruota del Destino SR, 5 Sedimenti dell'Origine; per una Ruota del Destino R, 1 Sedimento dell'Origine.\n·Indipendentemente dal metodo utilizzato(inclusi ma non limitati a risveglio, scambio nel negozio, regali di sistema, ecc.), dalla 2ª alla 16ª volta che si ottiene la stessa Ruota del Destino SSR, ogni volta il livello di sovrapposizione aumenterà automaticamente e si riceveranno [Sedimenti dell'Origine] ×50; dalla 17ª volta in poi, verrà convertita in [Frammento di Retrocessione del Destino] × 1, [Sedimenti dell'Origine] × 50, [Buono d'Oro Rosa] × 20000. Le Ruote del Destino SSR limitate verranno convertite in [Frammento di Retrocessione del Destino] × 2, [Sedimenti dell'Origine] × 50, [Buono d'Oro Rosa] × 20000. Tuttavia, quando si ottengono Ruote del Destino tramite selezione(inclusi Libro della Rotazione, Nucleo di Retrocessione del Destino, ecc.) o metodi casuali(inclusi Fissaggio del Fato · Capitolo dell'Oblio, ecc.), non verranno convertiti Sedimenti dell'Origine.\n·Questo risveglio appartiene al tipo [Risveglio evento Ruota del Destino]. In qualsiasi [Risveglio evento Ruota del Destino], il conteggio dei risvegli garantiti viene accumulato congiuntamente ed è calcolato indipendentemente dal conteggio dei risvegli garantiti di altri tipi di risveglio.\n"
-  },
-  Summon_130359_Name = {
-    Text = "Risveglio dell'Evento RdD"
-  },
-  Summon_130359_ProbabilityUpDesc = {
-    Text = "<SummonOrange:\"Tsathoggua WoD\"> Banner con Probabilità Aumentata"
-  },
-  Summon_130359_RateListTextR = {
-    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
-  },
-  Summon_130359_RateListTextSR = {
-    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
-  },
-  Summon_130359_RateListTextSSR = {
-    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
-  },
-  Summon_130359_Title = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Summon_130361_Desc = {
-    Text = "Oggetto SR o superiore garantito ogni <SummonOrange:5> Risvegli."
-  },
-  Summon_130361_LongDesc1 = {
-    Text = "[<SummonOrange:Testo temporaneo>] Il Risveglio Evento Personaggio a tempo limitato è ora disponibile. Durante l'evento, i Custodi possono evocare il personaggio UP dell'evento a tempo limitato <SummonOrange:Tsathoggua>.\n·Durante l'evento, la probabilità di ottenere il Risvegliatore SSR Limitato <SummonOrange:Tsathoggua> sarà aumentata.\n·In questo Risveglio evento a tempo limitato, ad eccezione delle regole speciali come il tasso aumentato e il pity, tutti i Risvegliatori o le Ruote del destino utilizzano la probabilità base; fare riferimento alle regole per i dettagli.\n·Risveglio giornaliero consigliato: durante questo Risveglio evento a tempo limitato, i Custodi possono effettuare un Risveglio al giorno al prezzo scontato di 60 Argento primordiale, con in aggiunta 60 Argento in omaggio.\n\n<Title:[Modifiche al bilanciamento]>\n·A causa della natura speciale del gameplay, al fine di garantire il divertimento e l'equità del gioco, potrebbe essere necessario apportare modifiche al bilanciamento degli effetti dei Risvegliatori e delle Ruote del destino, potenziandoli o indebolendoli.\n·In caso di indebolimento, il gioco attiverà la funzione Reset a tempo limitato per consentire ai Risvegliatori e alle Ruote del destino di ridistribuire le risorse di sviluppo o Risveglio.\n·Si prega di investire le risorse solo dopo aver compreso e accettato questo aspetto."
-  },
-  Summon_130361_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio a tempo limitato [<SummonOrange:Testo temporaneo>], la probabilità base di ottenere oggetti SSR è del 3.03%, con una probabilità complessiva (pity incluso) del 5.02%. Tutti gli oggetti SSR ottenuti sono Risvegliatori; con un massimo di 30 Risvegli è garantito ottenere un Risvegliatore SSR tramite pity.\n·Quando si ottiene un Risvegliatore SSR tramite Risveglio, c'è una probabilità del 33.33% che sia il Risvegliatore SSR UP di questo periodo <SummonOrange:Tsathoggua>.\n·Se per 2 volte consecutive il Risvegliatore SSR ottenuto tramite Risveglio non è il personaggio con tasso aumentato di questo periodo, il prossimo personaggio SSR ottenuto tramite Risveglio sarà sicuramente il personaggio con tasso aumentato di questo periodo.{s1}\n·Attualmente sono stati ottenuti consecutivamente {s2} personaggi non UP di questo periodo.{s3}\n\n<Title:[Oggetti SR]>\nNel Risveglio Evento Personaggio [<SummonOrange:Testo temporaneo>], la probabilità base di ottenere oggetti SR è del 15.85%, con una probabilità complessiva (pity incluso) del 25.00%. Tutti gli oggetti SR in questo Risveglio sono Ruote del destino.\n·Con un massimo di 5 Risvegli è garantito ottenere un oggetto SR o superiore tramite pity; la probabilità di ottenere un oggetto SR tramite pity è del 96.97%, mentre la probabilità di ottenere un oggetto SSR è del 3.03%.\n\n<Title:[Note speciali]>\n·Quando si ottiene una Ruota del destino SR tramite Risveglio, si ricevono contemporaneamente 5 Sedimento Radicale come sottoprodotto; quando si ottiene una Ruota del destino R, si riceve contemporaneamente 1 Sedimento Radicale come sottoprodotto.\n·Indipendentemente dal metodo utilizzato (inclusi ma non limitati a Risveglio, scambio nel negozio, doni di sistema, ecc.), dalla 2ª alla 16ª volta in cui si ottiene lo stesso Risvegliatore SSR, ogni volta verrà convertito in 1 Frammento del Risvegliatore corrispondente e 50 Sedimento Radicale; dalla 17ª volta in poi, i Risvegliatori SSR non Limitati verranno convertiti in \"Frammento Riavvolgi Anima\" × 1 e \"Sedimento Radicale\" × 150, mentre i Risvegliatori SSR Limitati verranno convertiti in \"Frammento Riavvolgi Anima\" × 2 e \"Sedimento Radicale\" × 250. Tuttavia, quando si ottengono Risvegliatori o Frammenti di Risvegliatori in eccesso tramite metodi a scelta (inclusi Protoparadiso, Nucleo Riavvolgimento Anima, Orizzonte prototipo, ecc.) o metodi casuali (inclusa Cattura di Sepirot·Eredità Sbiadita, ecc.), non verrà effettuata alcuna conversione in Sedimento Radicale.\n·Questo Risveglio appartiene al [Risveglio Evento Personaggio]; in qualsiasi [Risveglio Evento Personaggio], il conteggio del pity si accumula congiuntamente ed è calcolato separatamente rispetto al conteggio del pity degli altri tipi di Risveglio."
-  },
-  Summon_130361_Name = {
-    Text = "Risveglio Evento del Personaggio"
-  },
-  Summon_130361_ProbabilityUpDesc = {
-    Text = "<SummonOrange:\"Tsathoggua\"> Banner con Tasso Aumentato!"
-  },
-  Summon_130361_RateListTextR = {
-    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
-  },
-  Summon_130361_RateListTextSR = {
-    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
-  },
-  Summon_130361_RateListTextSSR = {
-    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
-  },
-  Summon_130361_ShortDesc = {
-    Text = "Risvegliati del Reame del <SummonOrange:Caos> Garantiti!"
-  },
-  Summon_130361_Title = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
   Summon_131639_Desc = {
     Text = "Oggetto SR o superiore garantito ogni <SummonOrange:5> Risvegli."
@@ -3718,7 +3691,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:Sumptuous Banquet>] Il Risveglio Evento del Personaggio limitato è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonRed:Sorel> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonRed:Sorel> apparirà nelle evocazioni limitate dell'Evento del Personaggio da 3 a 9 mesi dopo il primo Rate-Up e sarà inserito nell'evocazione permanente dei personaggi [Realms Research] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_132327_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonRed:Banchetto Sontuoso>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Sorel>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonRed:Banchetto Sontuoso>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Sorel>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n {s1}"
   },
   Summon_132327_Name = {
     Text = "Risveglio Evento del Personaggio"
@@ -3742,10 +3715,10 @@ local Text_Summon = readonly({
     Text = "Sontuoso Banchetto"
   },
   Summon_132328_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_132328_LongDesc1 = {
-    Text = "[<SummonBlue:When Stars Align>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono evocare il personaggio a tempo limitato in Rate-Up <SummonBlue:Tulu>.\nDurante l'evento, il tasso di evocazione per il Risvegliato SSR a tempo limitato <SummonBlue:Tulu> sarà aumentato.\nAl termine dell'evento, il Risvegliato SSR a tempo limitato <SummonBlue:Tulu> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e verrà inserito nell'evocazione personaggio [Realm Study] permanente circa un anno dopo.\nIn questa evocazione evento a tempo limitato, tutti i Risvegliati o le Ruote del destino utilizzano i tassi base, ad eccezione di regole speciali come tassi aumentati e garanzie. Consultare le regole per i dettagli.\n\n<Title:[Balance Adjustments]>\nA causa di meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegliati e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o le evocazioni dei Risvegliati o delle Ruote del destino.\nSi prega di investire le risorse tenendo presente quanto sopra.\n\n"
+    Text = "[<SummonBlue:When Stars Align>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono evocare il personaggio a tempo limitato in Rate-Up <SummonBlue:Tulu>.\nDurante l'evento, il tasso di evocazione per il Risvegliato SSR a tempo limitato <SummonBlue:Tulu> sarà aumentato.\nIn questa evocazione evento a tempo limitato, tutti i Risvegliati o le Ruote del destino utilizzano i tassi base, ad eccezione di regole speciali come tassi aumentati e garanzie. Consultare le regole per i dettagli.\n\n<Title:[Balance Adjustments]>\nA causa di meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegliati e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o le evocazioni dei Risvegliati o delle Ruote del destino.\nSi prega di investire le risorse tenendo presente quanto sopra.\n\n"
   },
   Summon_132328_LongDesc2 = {
     Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonBlue:Quando le Stelle si Allineano>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonBlue:Tulu>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
@@ -3772,7 +3745,7 @@ local Text_Summon = readonly({
     Text = "Quando le Stelle Brillano"
   },
   Summon_132329_Desc = {
-    Text = "Oggetto SR o superiore garantito ogni <SummonRed:5> Risvegli."
+    Text = "Ogni <SummonRed:5> Risvegli garantisce una Ruota del destino di grado SR o superiore"
   },
   Summon_132329_LongDesc1 = {
     Text = "[<SummonRed:Crimson Deluge>] Il Risveglio dell'Evento della Ruota del destino a tempo limitato è disponibile!\nDurante l'evento, la Ruota del destino SSR <SummonRed:In Nome della Rosa> gode di un tasso di drop aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -3805,7 +3778,7 @@ local Text_Summon = readonly({
     Text = "[<SummonOrange:Ricordi Caleidoscopici·Eredità Sbiadita>] Il Risveglio Sentieri di Ogni Vita è disponibile!\nDurante l'evento, i Custodi possono risvegliare tutti i Risvegliatori e i RdD a tempo limitato di Eredità Sbiadita.\nAd eccezione delle regole speciali (es. aumento probabilità, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Argento primordiale per Risveglio (+60 Argento bonus).\n\n<Title:[Regolazione del Bilanciamento]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni del bilanciamento per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di tenerne conto prima di investire risorse.\n\n"
   },
   Summon_133266_LongDesc2 = {
-    Text = "[Oggetti SSR]\nNel Risveglio Cammini della Vita [Kaleido Recollections: Faded Legacy], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (incluse le garanzie) del 5,02%. Gli oggetti SSR ottenuti saranno Risvegliatori o Ruote del destino, con un Risvegliatore SSR o una Ruota del destino SSR garantiti dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che si tratti di un Risvegliatore SSR.\nSe 2 SSR consecutivi ottenuti tramite Risveglio sono Ruote del destino, il prossimo SSR ottenuto tramite Risveglio sarà garantito essere un Risvegliatore.\nSe 2 SSR consecutivi ottenuti tramite Risveglio sono Risvegliatori, il prossimo SSR ottenuto tramite Risveglio sarà garantito essere una Ruota del destino.{s1}\nStato attuale: {s2} Risvegliatore/i SSR consecutivo/i ottenuto/i.{s3}\nStato attuale: {s4} Ruota/e del destino SSR consecutiva/e ottenuta/e.{s3}\n\n[Oggetti SR]\nNel Risveglio dell'attività personaggio [Kaleido Recollections: Faded Legacy], la probabilità base di ottenere oggetti SR è del 15,85%, con una probabilità complessiva (incluse le garanzie) del 25,00%. Tutti gli oggetti SR in questo Risveglio sono Ruote del destino.\nUn oggetto SR o superiore è garantito ogni 5 Risvegli, con una probabilità del 96,97% per un oggetto SR e del 3,03% per un oggetto SSR tramite garanzia.\n\n[Note speciali]\nQuando si ottiene una Ruota del destino SSR tramite Risveglio, verranno concessi 50 Sedimenti Radicali come bonus; quando si ottiene una Ruota del destino SR, verranno concessi 5 Sedimenti Radicali; quando si ottiene una Ruota del destino R, verrà concesso 1 Sedimento Radicale.\nConversione di Ruote del destino SSR duplicate (inclusi altri metodi di acquisizione, come il Negozio e le Unità gratuite):\n2ª-16ª copia: Ascensione automatica + 50 Sedimenti Radicali\n17ª copia e successive: le Ruote del destino SSR non limitate si convertiranno in 1 Frammento Rembobinaggio del Destino + 50 Sedimenti Radicali + 20.000 Rose dorate;\nle Ruote del destino SSR limitate si convertiranno in 2 Frammenti Rembobinaggio del Destino + 50 Sedimenti Radicali + 20.000 Rose dorate\nConversione di Risvegliatori SSR duplicati:\n2ª-16ª copia: 1 Frammento Risvegliatore + 50 Sedimenti Radicali\n17ª copia e successive:\nRisvegliatori standard: 1 Frammento Rembobinaggio dell'Anima + 150 Sedimenti Radicali;\nRisvegliatori limitati: 2 Frammenti Rembobinaggio dell'Anima + 250 Sedimenti Radicali\nNota: Non avviene alcuna conversione di Sedimenti Radicali quando un Risvegliatore o Frammenti Risvegliatore in eccesso vengono ottenuti tramite metodi di Autoselezione (inclusi Protoparadiso, Nucleo Rembobinaggio dell'Anima e Orizzonte Prototipo) o metodi a caduta casuale (come Cattura Sepirot: Faded Legacy).\nQuesto Risveglio appartiene al [Risveglio Cammini della Vita]. Il contatore pity è condiviso tra tutti i banner [Risveglio Cammini della Vita] ed è monitorato separatamente dagli altri tipi di Risveglio."
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Cammini della Vita [<SummonOrange:Kaleido Recollections: Faded Legacy>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (incluse le garanzie) del 5,02%. Gli oggetti SSR ottenuti saranno Risvegliatori o Ruote del destino, con un Risvegliatore SSR o una Ruota del destino SSR garantiti dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che si tratti di un Risvegliatore SSR.\nSe 2 SSR consecutivi ottenuti tramite Risveglio sono Ruote del destino, il prossimo SSR ottenuto tramite Risveglio sarà garantito essere un Risvegliatore.\nSe 2 SSR consecutivi ottenuti tramite Risveglio sono Risvegliatori, il prossimo SSR ottenuto tramite Risveglio sarà garantito essere una Ruota del destino.{s1}\nStato attuale: {s2} Risvegliatore/i SSR consecutivo/i ottenuto/i.{s3}\nStato attuale: {s4} Ruota/e del destino SSR consecutiva/e ottenuta/e.{s3}\n\n<Title:[Oggetti SR]>\nNel Risveglio dell'attività personaggio [<SummonOrange:Kaleido Recollections: Faded Legacy>], la probabilità base di ottenere oggetti SR è del 15,85%, con una probabilità complessiva (incluse le garanzie) del 25,00%. Tutti gli oggetti SR in questo Risveglio sono Ruote del destino.\nUn oggetto SR o superiore è garantito ogni 5 Risvegli, con una probabilità del 96,97% per un oggetto SR e del 3,03% per un oggetto SSR tramite garanzia.\n\n<Title:[Note speciali]>\nQuando si ottiene una Ruota del destino SSR tramite Risveglio, verranno concessi 50 Sedimenti Radicali come bonus; quando si ottiene una Ruota del destino SR, verranno concessi 5 Sedimenti Radicali; quando si ottiene una Ruota del destino R, verrà concesso 1 Sedimento Radicale.\nConversione di Ruote del destino SSR duplicate (inclusi altri metodi di acquisizione, come il Negozio e le Unità gratuite):\n2ª-16ª copia: Ascensione automatica + 50 Sedimenti Radicali\n17ª copia e successive: le Ruote del destino SSR non limitate si convertiranno in 1 Frammento Rembobinaggio del Destino + 50 Sedimenti Radicali + 20.000 Rose dorate;\nle Ruote del destino SSR limitate si convertiranno in 2 Frammenti Rembobinaggio del Destino + 50 Sedimenti Radicali + 20.000 Rose dorate\nConversione di Risvegliatori SSR duplicati:\n2ª-16ª copia: 1 Frammento Risvegliatore + 50 Sedimenti Radicali\n17ª copia e successive:\nRisvegliatori standard: 1 Frammento Rembobinaggio dell'Anima + 150 Sedimenti Radicali;\nRisvegliatori limitati: 2 Frammenti Rembobinaggio dell'Anima + 250 Sedimenti Radicali\nNota: Non avviene alcuna conversione di Sedimenti Radicali quando un Risvegliatore o Frammenti Risvegliatore in eccesso vengono ottenuti tramite metodi di Autoselezione (inclusi Protoparadiso, Nucleo Rembobinaggio dell'Anima e Orizzonte Prototipo) o metodi a caduta casuale (come Cattura Sepirot: Faded Legacy).\nQuesto Risveglio appartiene al [Risveglio Cammini della Vita]. Il contatore pity è condiviso tra tutti i banner [Risveglio Cammini della Vita] ed è monitorato separatamente dagli altri tipi di Risveglio."
   },
   Summon_133266_Name = {
     Text = "Risveglio dei Cammini di Ogni Vita"
@@ -4765,7 +4738,7 @@ local Text_Summon = readonly({
     Text = "Desideri Riecheggianti"
   },
   Summon_139915_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_139915_LongDesc1 = {
     Text = "[<SummonOrange:Reminiscenza dell'Agonia>] Il Risveglio Evento WoD a tempo limitato è ora disponibile. Durante l'evento, i Custodi possono risvegliare la Ruota del destino con tasso aumentato a tempo limitato <SummonOrange:Angoscia Velata>.\n·Durante l'evento, il tasso di acquisizione tramite risveglio della Ruota del destino SSR Limitata <SummonOrange:Angoscia Velata> sarà aumentato.\n\n·In questo risveglio evento a tempo limitato, a parte il tasso aumentato, la pietà e altre regole speciali, tutti i Risvegliatori e le Ruote del destino utilizzano le probabilità base. Consulta le regole dettagliate per i dettagli.\n\n<Title:[Regolazioni di Bilanciamento]>\n·A causa della natura unica del gameplay, il gioco potrebbe applicare regolazioni di bilanciamento per rafforzare o indebolire gli effetti dei Risvegliatori e delle Ruote del destino per garantire divertimento ed equità.\n·Quando si verificano nerf, il gioco abiliterà una funzione di Reset a tempo limitato per consentire la ridistribuzione delle risorse investite nello sviluppo o nel risveglio di Risvegliatori e Ruote del destino.\n·Assicurati di comprendere e accettare questo prima di investire risorse."
@@ -4822,7 +4795,7 @@ local Text_Summon = readonly({
     Text = "Guaritore della Tentazione"
   },
   Summon_139917_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_139917_LongDesc1 = {
     Text = "[<SummonBlue:Desiderio Imprigionato>] Il Risveglio Evento Personaggio a tempo limitato è ora disponibile. Durante l'evento, i Custodi possono risvegliare il personaggio in evidenza a tempo limitato <SummonBlue:Murphy>.\n· Durante l'evento, la probabilità di risveglio del Risvegliatore SSR Limitato <SummonBlue:Murphy> sarà aumentata.\n· In questo Evento Risveglio a tempo limitato, a parte il tasso aumentato, la pietà e altre regole speciali, tutti i Risvegliatori e le Ruote del destino utilizzano le probabilità base. Consulta le regole dettagliate per i dettagli.\n\n<Title:[Regolazioni di Bilanciamento]>\n· A causa della natura unica del gameplay, il gioco potrebbe applicare regolazioni di bilanciamento per rafforzare o indebolire gli effetti dei Risvegliatori e delle Ruote del destino per garantire divertimento ed equità.\n· Quando si verificano nerf, il gioco abiliterà una funzione di Reset a tempo limitato per consentire la ridistribuzione delle risorse investite nello sviluppo o nel risveglio di Risvegliatori e Ruote del destino.\n· Assicurati di comprendere e accettare questo prima di investire risorse.\n\n"
@@ -4852,7 +4825,7 @@ local Text_Summon = readonly({
     Text = "Voto Incatenato"
   },
   Summon_139918_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_139918_LongDesc1 = {
     Text = "[<SummonOrange:Movimento della Profanazione>] Il Risveglio Evento WoD a tempo limitato è ora disponibile. Durante l'evento, i Custodi possono risvegliare la Ruota del destino con tasso aumentato a tempo limitato <SummonOrange:Requiem Eterno>.\n·Durante l'evento, il tasso di acquisizione tramite risveglio della Ruota del destino SSR Limitata <SummonOrange:Requiem Eterno> sarà aumentato.\n·In questo risveglio evento a tempo limitato, a parte il tasso aumentato, la pietà e altre regole speciali, tutti i Risvegliatori e le Ruote del destino utilizzano le probabilità base. Consulta le regole dettagliate per i dettagli.\n\n<Title:[Regolazioni di Bilanciamento]>\n·A causa della natura unica del gameplay, il gioco potrebbe applicare regolazioni di bilanciamento per rafforzare o indebolire gli effetti dei Risvegliatori e delle Ruote del destino per garantire divertimento ed equità.\n·Quando si verificano nerf, il gioco abiliterà una funzione di Reset a tempo limitato per consentire la ridistribuzione delle risorse investite nello sviluppo o nel risveglio di Risvegliatori e Ruote del destino.\n·Assicurati di comprendere e accettare questo prima di investire risorse."
@@ -4879,7 +4852,7 @@ local Text_Summon = readonly({
     Text = "Inno Profano"
   },
   Summon_139919_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_139919_LongDesc1 = {
     Text = "[<SummonOrange:Grazia Illusoria>] Il Risveglio Evento WoD a tempo limitato è ora disponibile. Durante l'evento, i Custodi possono risvegliare la Ruota del destino con tasso aumentato a tempo limitato <SummonOrange:Nascita Celata>.\n·Durante l'evento, il tasso di acquisizione tramite risveglio della Ruota del destino SSR Limitata <SummonOrange:Nascita Celata> sarà aumentato.\n·In questo risveglio evento a tempo limitato, a parte il tasso aumentato, la pietà e altre regole speciali, tutti i Risvegliatori e le Ruote del destino utilizzano le probabilità base. Consulta le regole dettagliate per i dettagli.\n\n<Title:[Regolazioni di Bilanciamento]>\n·A causa della natura unica del gameplay, il gioco potrebbe applicare regolazioni di bilanciamento per rafforzare o indebolire gli effetti dei Risvegliatori e delle Ruote del destino per garantire divertimento ed equità.\n·Quando si verificano nerf, il gioco abiliterà una funzione di Reset a tempo limitato per consentire la ridistribuzione delle risorse investite nello sviluppo o nel risveglio di Risvegliatori e Ruote del destino.\n·Assicurati di comprendere e accettare questo prima di investire risorse."
@@ -5020,7 +4993,7 @@ local Text_Summon = readonly({
     Text = "Faro degli Abissi"
   },
   Summon_140753_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_140753_LongDesc1 = {
     Text = "[<SummonOrange:Alba Sigillata>] Il Risveglio Evento WoD a tempo limitato è stato aperto. Durante l'evento, i Custodi possono evocare la Ruota del destino UP dell'evento a tempo limitato <SummonOrange:Furia dell'Apocalisse>.\n·Durante l'evento, la Probabilità di ottenere tramite Risveglio la Ruota del destino SSR Limitata <SummonOrange:Furia dell'Apocalisse> sarà aumentata.\n\n·In questo Risveglio a tempo limitato, ad eccezione delle regole speciali come l'aumento di Probabilità e il pity, tutti i Risvegliatori o Ruote del destino utilizzano la Probabilità base; fare riferimento alle regole per i dettagli.\n\n<Title:[Aggiustamenti di bilanciamento]>\n·A causa delle caratteristiche speciali del gameplay, al fine di garantire il divertimento e l'equità del gioco, il gioco potrebbe apportare aggiustamenti di bilanciamento agli Effetti dei Risvegliatori e delle Ruote del destino, potenziandoli o indebolendoli.\n·Quando si verifica un indebolimento, il gioco attiverà la funzione di Reset a tempo limitato per consentire ai Risvegliatori e alle Ruote del destino di ridistribuire le risorse di sviluppo o Risveglio.\n·Si prega di investire le risorse solo dopo aver compreso e accettato questo punto."
@@ -5164,7 +5137,7 @@ local Text_Summon = readonly({
     Text = "Banchetto del Pandemonium"
   },
   Summon_140758_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_140758_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile!\nDurante l'evento, il Risvegliato SSR <SummonBlue:Corposant> gode di un tasso di ottenimento aumentato.\nAd eccezione di regole speciali (es. tassi aumentati, garanzie), tutti i premi utilizzano le probabilità base. Consultare le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -5194,7 +5167,7 @@ local Text_Summon = readonly({
     Text = "Avanguardia di brace"
   },
   Summon_140759_Desc = {
-    Text = "Oggetto SR o superiore garantito ogni <SummonRed:5> Risvegli."
+    Text = "Ogni <SummonRed:5> Risvegli garantisce una Ruota del destino di grado SR o superiore"
   },
   Summon_140759_LongDesc1 = {
     Text = "【<SummonRed:Giuramento dell'Anima Corrosa>】Il risveglio a tempo limitato per ruote del destino è stato attivato. Durante l'evento, i Custodi del Segreto potranno risvegliare la ruota del destino UP a tempo limitato <SummonRed:Bacio del Riposo Eterno>.\n·Durante l'evento, la probabilità di ottenere il risveglio della ruota del destino SSR limitata <SummonRed:Bacio del Riposo Eterno> sarà aumentata.\n\n·In questo risveglio a tempo limitato, ad eccezione delle regole speciali come l'aumento della probabilità e la garanzia, tutti i risvegli o le ruote del destino utilizzano le probabilità base; fare riferimento alle regole per i dettagli.\n\n<Title:【Aggiustamenti di bilanciamento】>\n·A causa della natura particolare del gameplay, al fine di garantire il divertimento e l'equità del gioco, potrebbe essere necessario apportare aggiustamenti di bilanciamento agli effetti dei risvegli e delle ruote del destino, potenziandoli o indebolendoli.\n·In caso di indebolimento, il gioco attiverà una funzione di retrocessione a tempo limitato per consentire ai risvegli e alle ruote del destino di ridistribuire le risorse di sviluppo o risveglio.\n·Si prega di investire le risorse solo dopo aver compreso e accettato questo punto."
@@ -5248,7 +5221,7 @@ local Text_Summon = readonly({
     Text = "L'Oubliette Abissale"
   },
   Summon_141079_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_141079_LongDesc1 = {
     Text = "[<SummonBlue:Signore del Profondo>] Il Risveglio Evento Personaggio a tempo limitato è ora disponibile. Durante l'evento, i Custodi potranno risvegliare il personaggio UP dell'evento a tempo limitato <SummonBlue:Pontos>.\n·Durante l'evento, la probabilità di ottenere il Risvegliatore SSR Limitato <SummonBlue:Pontos> sarà aumentata.\n·In questo Risveglio evento a tempo limitato, ad eccezione delle regole speciali come il tasso aumentato e il pity, tutti i Risvegliatori e le Ruote del destino utilizzano la probabilità base; fare riferimento alle regole per i dettagli.\n·Risveglio giornaliero consigliato: durante questo Risveglio evento a tempo limitato, i Custodi possono effettuare un Risveglio al giorno al prezzo scontato di 60 Argento primordiale, ricevendo inoltre 60 Argento in omaggio.\n\n<Title:[Bilanciamento]>\n·A causa della natura speciale del gameplay, al fine di garantire divertimento ed equità, il gioco potrebbe apportare modifiche di bilanciamento ai Risvegliatori e alle Ruote del destino, potenziandone o riducendone gli effetti.\n·In caso di riduzione, il gioco attiverà una funzione di Reset a tempo limitato per consentire la ridistribuzione delle risorse investite nello sviluppo o nel Risveglio dei Risvegliatori e delle Ruote del destino.\n·Si prega di investire le risorse solo dopo aver compreso e accettato quanto sopra."
@@ -5305,7 +5278,7 @@ local Text_Summon = readonly({
     Text = "Ricerca dei Reami"
   },
   Summon_14118_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_14118_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato in Rate-Up <SummonBlue:Tulu>.\nDurante l'evento, la probabilità di richiamo per il Risveglio SSR a tempo limitato <SummonBlue:Tulu> sarà aumentata.\nAl termine dell'evento, il Risveglio SSR a tempo limitato <SummonBlue:Tulu> apparirà nei richiami evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà inserito nel richiamo permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questo richiamo evento a tempo limitato, tutti i Risvegli o le Ruote del destino utilizzano le probabilità base, ad eccezione di regole speciali come probabilità aumentate e garanzie. Consulta le regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustments]>\nA causa delle meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegli e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o il richiamo di Risvegli o Ruote del destino.\nSi prega di investire le risorse tenendo conto di quanto sopra.\n\n"
@@ -5371,7 +5344,7 @@ local Text_Summon = readonly({
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonRed:Sumptuous Banquet>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonRed:Sorel> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonRed:Sorel> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_14120_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonRed:Banchetto Sontuoso>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Sorel>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonRed:Banchetto Sontuoso>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Sorel>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n {s1}"
   },
   Summon_14120_Name = {
     Text = "Risveglio Evento del Personaggio"
@@ -5425,7 +5398,7 @@ local Text_Summon = readonly({
     Text = "Fiore Immacolato"
   },
   Summon_14122_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_14122_LongDesc1 = {
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonBlue:Imprisoned Prayers>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonBlue:Murphy> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonBlue:Murphy> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -5575,7 +5548,7 @@ local Text_Summon = readonly({
     Text = "Ad Matrem Vocatus"
   },
   Summon_14127_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_14127_LongDesc1 = {
     Text = "[Realm Study] è un banner Permanente di Risveglio Personaggio in cui i Custodi possono cambiare il Reame designato in qualsiasi momento per ottenere Risvegliatori da Reami differenti. Il Reame attualmente selezionato è [<SummonBlue:Aequor>].\nDopo aver selezionato un Reame in [Realm Study], è possibile ottenere Risvegliatori e Ruote del Destino tramite il risveglio. Se si ottiene un Risvegliatore, sarà sicuramente del Reame designato.\nIn [Realm Study], tutti i Risvegliatori e le Ruote del Destino utilizzano le probabilità base, salvo l'applicazione di regole speciali come tassi incrementati o garanzie. I dettagli specifici sono soggetti alla sezione Regole.\n\n<Title:[Balance Adjustments]>\nA causa della natura unica del gameplay, potrebbero essere apportate regolazioni agli effetti dei Risvegliatori e delle Ruote del Destino per garantire divertimento ed equità nel gioco.\nSe un Risvegliatore o una Ruota del Destino viene indebolito/a, verrà attivata una funzione di Ripristino a tempo limitato per consentire ai giocatori di ridistribuire le risorse per la coltivazione o il risveglio.\nSi prega di investire le risorse con piena consapevolezza e accettazione di questa politica."
@@ -5662,7 +5635,7 @@ local Text_Summon = readonly({
     Text = "Sinfonia degli Echi"
   },
   Summon_14130_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_14130_LongDesc1 = {
     Text = "[<SummonBlue:Abyssal Descent>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato con probabilità aumentata <SummonBlue:Miryam>.\nDurante l'evento, la probabilità di richiamo per il Risveglio SSR a tempo limitato <SummonBlue:Miryam> sarà aumentata.\nAl termine dell'evento, il Risveglio SSR a tempo limitato <SummonBlue:Miryam> apparirà nei richiami evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo aumento di probabilità e sarà inserito nel richiamo permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questo richiamo evento a tempo limitato, tutti i Risvegli e le Ruote del destino utilizzano le probabilità base, ad eccezione di regole speciali come probabilità aumentate e garanzie. Consulta le regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustments]>\nA causa delle meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegli e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o il richiamo di Risvegli e Ruote del destino.\nSi prega di investire le risorse con questa consapevolezza.\n\n"
@@ -5752,7 +5725,7 @@ local Text_Summon = readonly({
     Text = "Bestia Vendicativa"
   },
   Summon_14133_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14133_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Il Risveglio dell'Evento della ruota del destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Divoramento Aberrante> gode di un tasso di rilascio potenziato.\nAd eccezione delle regole speciali (es. potenziamenti del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n"
@@ -5779,7 +5752,7 @@ local Text_Summon = readonly({
     Text = "Miraggio Simbiotico"
   },
   Summon_14134_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14134_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Lex Ontis>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Nutrimento Misericordioso> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Nutrimento Misericordioso> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -5804,7 +5777,7 @@ local Text_Summon = readonly({
   },
   Summon_14134_Title = {Text = "Lex Ontis"},
   Summon_14135_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14135_LongDesc1 = {
     Text = "[Wheels of Rotation] è un banner di Risveglio standard Ruota del Destino.\nNel Risveglio standard Ruota del Destino [Wheels of Rotation], devi prima scegliere una Ruota del Destino SSR come Ruota del Destino Mirata. Il tasso di rilascio della RdD scelta sarà notevolmente aumentato!\nOgni 5 Risvegli è garantita almeno 1 Ruota del Destino SR+.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse per le unità interessate.\nSi prega di prenderne atto prima di investire risorse.\n"
@@ -5828,7 +5801,7 @@ local Text_Summon = readonly({
     Text = "Ruote della Rotazione"
   },
   Summon_14136_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14136_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:In Nome della Rosa> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:In Nome della Rosa> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -5855,7 +5828,7 @@ local Text_Summon = readonly({
     Text = "Diluvio Cremisi"
   },
   Summon_14137_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14137_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Dark Sea Whispers>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Inno al Sovrano> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Inno al Sovrano> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -5882,7 +5855,7 @@ local Text_Summon = readonly({
     Text = "Sussurri del Mare Oscuro"
   },
   Summon_14138_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14138_LongDesc1 = {
     Text = "[<SummonOrange:Opulent Fervor>] Il Risveglio dell'Evento della ruota del destino limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Editto della Regina> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del destino SSR limitata <SummonOrange:Editto della Regina> apparirà ancora nei Risvegli RdD Limitati 3-9 mesi dopo il suo primo Rate-Up, e entrerà nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione di regole speciali (es. incrementi di probabilità, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -5909,7 +5882,7 @@ local Text_Summon = readonly({
     Text = "Fervore Opulento"
   },
   Summon_14139_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14139_LongDesc1 = {
     Text = "[<SummonOrange:Primordial Dawn>] L'evento limitato Risveglio Ⅰ della Ruota del destino è disponibile!\nDurante l'evento, la RDD SSR <SummonOrange:Tavola delle Scritture Divine> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -5936,7 +5909,7 @@ local Text_Summon = readonly({
     Text = "Alba Primordiale"
   },
   Summon_14140_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14140_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Untainted Hope>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Grazia Attraverso il Dolore> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Grazia Attraverso il Dolore> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -5963,7 +5936,7 @@ local Text_Summon = readonly({
     Text = "Speranza Immacolata"
   },
   Summon_14141_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14141_LongDesc1 = {
     Text = "[<SummonOrange:Ethereal Glory>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Nascita Celata> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:Nascita Celata> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -6017,7 +5990,7 @@ local Text_Summon = readonly({
     Text = "Ricerca dei Reami"
   },
   Summon_14143_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14143_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Il Risveglio Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Rarità Preziosa> gode di un tasso di drop aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Rarità Preziosa> apparirà negli eventi Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consultare le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -6071,10 +6044,10 @@ local Text_Summon = readonly({
     Text = "Ricerca dei Reami"
   },
   Summon_141454_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_141454_LongDesc1 = {
-    Text = "[<SummonBlue:When Stars Align>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono evocare il personaggio a tempo limitato in Rate-Up <SummonBlue:Tulu>.\nDurante l'evento, il tasso di evocazione per il Risvegliato SSR a tempo limitato <SummonBlue:Tulu> sarà aumentato.\nAl termine dell'evento, il Risvegliato SSR a tempo limitato <SummonBlue:Tulu> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e verrà inserito nell'evocazione personaggio [Realm Study] permanente circa un anno dopo.\nIn questa evocazione evento a tempo limitato, tutti i Risvegliati o le Ruote del destino utilizzano i tassi base, ad eccezione di regole speciali come tassi aumentati e garanzie. Consultare le regole per i dettagli.\n\n<Title:[Balance Adjustments]>\nA causa di meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegliati e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o le evocazioni dei Risvegliati o delle Ruote del destino.\nSi prega di investire le risorse tenendo presente quanto sopra.\n\n"
+    Text = "[<SummonBlue:Quando le Stelle si Allineano>] Il Risveglio Evento Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono Risvegliare il personaggio a tempo limitato con tasso aumentato <SummonBlue:Tulu>.\nDurante l'evento, il Risvegliatore SSR <SummonBlue:Tulu> gode di un tasso di ottenimento aumentato.\nDopo l'evento, il Risvegliatore SSR Limitato Tulu apparirà nelle evocazioni evento personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e circa un anno dopo entrerà nell'evocazione permanente personaggio [Studio del Reame].\nIn questa evocazione evento a tempo limitato, tutti i Risvegliatori o le Ruote del destino utilizzano i tassi base, ad eccezione di regole speciali come tassi aumentati e garanzie. Consultare le regole per i dettagli.\n\n<Title:[Adeguamento dell'Equilibrio]>\nA causa del gameplay unico di Prima dell'Alba dell'Oblio, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite adeguamenti dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento Reimposta a tempo limitato consentirà il rimborso delle risorse.\nSi prega di tenerne conto prima di investire risorse.\n\n"
   },
   Summon_141454_LongDesc2 = {
     Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonBlue:Quando le Stelle si Allineano>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonBlue:Tulu>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
@@ -6104,7 +6077,7 @@ local Text_Summon = readonly({
     Text = "Ogni <SummonBlue:5> Risvegli garantisce una Ruota del destino di grado SR o superiore"
   },
   Summon_141455_LongDesc1 = {
-    Text = "[<SummonBlue:Dark Sea Whispers>] Il Risveglio dell'Evento della Ruota del destino a tempo limitato è disponibile!\n\nDurante l'evento, la Ruota del destino SSR <SummonBlue:Inno al Sovrano> gode di un tasso di drop aumentato.\n\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n\n\n<Title:[Balance Adjustment]>\n\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\n\nIn caso di indebolimento, un evento di Reset a tempo limitato consente il rimborso delle risorse.\n\nSi prega di prenderne atto prima di investire risorse."
+    Text = "[<SummonBlue:Sussurri del Mare Oscuro>] Il Risveglio Ruota del destino Limitato è disponibile!\nDurante l'evento, la Ruota del destino SSR <SummonBlue:Inno al Sovrano> gode di un tasso di drop potenziato.\nEccetto per regole speciali (ad es. potenziamenti del tasso, garanzie), tutti i drop utilizzano le probabilità base. Vedi le Regole per i dettagli.\n\n<Title:[Bilanciamento]>Grazie al gameplay unico di Prima dell'Alba dell'Oblio, i Risvegliatori o le Ruote del destino possono essere potenziati o indeboliti tramite aggiustamenti di bilanciamento per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reimposta a Tempo Limitato consente il rimborso delle risorse.\nTi preghiamo di prenderne atto prima di investire risorse."
   },
   Summon_141455_LongDesc2 = {
     Text = "<Title:[Oggetti SSR]>\nNell'Evento Risveglio Ruota del destino [<SummonBlue:Sussurri del Mare Oscuro>] Limitato, la probabilità base per gli oggetti SSR è del 3,03%, con una probabilità complessiva (incluse le garanzie) del 5,02%. Tutti gli oggetti SSR sono Ruote del destino, con una Ruota del destino SSR garantita dopo un massimo di 30 Risvegli.\nOttenendo una Ruota del destino SSR, c'è il 50,00% di probabilità che sia la SSR in evidenza <SummonBlue:Inno al Sovrano>.\nSe l'ultima Ruota del destino SSR ottenuta non era quella in evidenza, la prossima Ruota del destino SSR sarà garantita essere quella in evidenza.\nSconto giornaliero: 60 Argento primordiale per Risveglio (+60 bonus Argento).\n\n<Title:[Oggetti SR]>\nNell'Evento Risveglio Ruota del destino [<SummonBlue:Sussurri del Mare Oscuro>], la probabilità base per gli oggetti SR è del 15,85% (la probabilità complessiva, incluse le garanzie, è del 25,02%). Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR.\n3,03% di probabilità per un oggetto SSR.\nSconto giornaliero: 60 Argento primordiale per Risveglio (+60 bonus Argento).\n\n<Title:[Note speciali]>\nRicompense aggiuntive per ogni Risveglio:\nRuota del destino SSR: 50 Sedimenti Radicali\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\n\nConversione Ruota del destino SSR duplicata (inclusi altri metodi di acquisizione, come il Negozio e le Unità gratuite):\n2ª-16ª copia: Ascensione automatica + 50 Sedimenti Radicali\n17ª copia e successive: le Ruote del destino SSR non limitate si convertiranno in 1 Frammento Riscrittura del Destino + 50 Sedimenti Radicali + 20.000 Rose dorate;\nle Ruote del destino SSR limitate si convertiranno in 2 Frammenti Riscrittura del Destino + 50 Sedimenti Radicali + 20.000 Rose dorate\nNota: Non avviene alcuna conversione quando una Ruota del destino viene ottenuta tramite metodi di Autoselezione (inclusi Libro della Rotazione, Nucleo Riscrittura del Destino, ecc.) e drop casuali (come Cattura del Destino: Eredità Svanita).\nQuesto Risveglio appartiene al [Evento Risveglio Ruota del destino]:\nIl contatore pity si trasferisce tra tutti gli [Evento Risveglio Ruota del destino] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
@@ -6127,41 +6100,11 @@ local Text_Summon = readonly({
   Summon_141455_Title = {
     Text = "Sussurri del Mare Oscuro"
   },
-  Summon_141456_Desc = {
-    Text = "Oggetto SR o superiore garantito ogni <SummonPurple:5> Risvegli."
-  },
-  Summon_141456_LongDesc1 = {
-    Text = "[<SummonPurple:Obsidian Wings>] Il Risveglio Evento del Personaggio in edizione limitata è disponibile!\nDurante l'evento, il Risvegliato SSR <SummonPurple:Castor> gode di un tasso di drop potenziato.\nAd eccezione delle regole speciali (es.: potenziamenti del tasso, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
-  },
-  Summon_141456_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonPurple:Ali d'ossidiana>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in Rate-Up corrente <SummonPurple:Castor>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in Rate-Up selezionato, il prossimo SSR sarà garantito essere l'SSR in Rate-Up del periodo corrente.\nStato attuale: {s2} personaggi consecutivi non in Rate-Up ottenuti. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per oggetto SR\n3,03% di probabilità per oggetto SSR\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: nessuna conversione avviene quando un Risvegliatore viene ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e drop casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene a [Risveglio Evento Personaggio]:\nIl contatore di pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
-  },
-  Summon_141456_Name = {
-    Text = "Risveglio Evento del Personaggio"
-  },
-  Summon_141456_ProbabilityUpDesc = {
-    Text = "<SummonPurple:\"Castor\"> Banner con Probabilità Aumentata!"
-  },
-  Summon_141456_RateListTextR = {
-    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
-  },
-  Summon_141456_RateListTextSR = {
-    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
-  },
-  Summon_141456_RateListTextSSR = {
-    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
-  },
-  Summon_141456_ShortDesc = {
-    Text = "Risvegliati del Reame <SummonPurple:Ultra> Garantiti!"
-  },
-  Summon_141456_Title = {
-    Text = "Ali d'ossidiana"
-  },
   Summon_141457_Desc = {
     Text = "Oggetto SR o superiore garantito ogni <SummonRed:5> Risvegli."
   },
   Summon_141457_LongDesc1 = {
-    Text = "[<SummonRed:Estasi notturna>] Il Risveglio Evento Personaggio a tempo limitato è ora disponibile. Durante l'evento, i Custodi potranno risvegliare il personaggio UP dell'evento a tempo limitato <SummonRed:Xu>.\n·Durante l'evento, la probabilità di ottenere il Risvegliatore SSR Limitato <SummonRed:Xu> sarà aumentata.\n·In questo Risveglio evento a tempo limitato, ad eccezione delle regole speciali come il tasso aumentato e il pity, tutti i Risvegliatori e le Ruote del destino utilizzano la probabilità base; fare riferimento alle regole per i dettagli.\n\n<Title:[Bilanciamento]>\n·A causa della natura speciale del gameplay, al fine di garantire divertimento ed equità, il gioco potrebbe apportare modifiche di bilanciamento ai Risvegliatori e alle Ruote del destino, potenziandone o riducendone gli effetti.\n·In caso di riduzione, il gioco attiverà una funzione di Reset a tempo limitato per consentire la ridistribuzione delle risorse investite nello sviluppo o nel Risveglio dei Risvegliatori e delle Ruote del destino.\n·Si prega di investire le risorse solo dopo aver compreso e accettato quanto sopra."
+    Text = "[<SummonRed:Estasi notturna>] Risveglio Evento Personaggio Limitato disponibile! Durante l'evento, i Custodi possono risvegliare il personaggio con tasso aumentato a tempo limitato <SummonRed:Xu>.\nDurante l'evento, il tasso di evocazione del Risvegliatore SSR limitato <SummonRed:Xu> sarà aumentato.\nIn questo evento di evocazione a tempo limitato, tutti i Risvegliatori o le Ruote del destino utilizzano i tassi base, fatta eccezione per regole speciali come tassi aumentati e garanzie. Consulta le regole per i dettagli.\n\n<Title:[Aggiustamento dell'equilibrio]>\nA causa del gameplay unico di Prima dell'Alba dell'Oblio, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite aggiustamenti dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento Reimposta a tempo limitato permette il rimborso delle risorse.\nTi preghiamo di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_141457_LongDesc2 = {
     Text = "<Title:[Oggetti SSR]>\nNel Risveglio a tempo limitato per personaggio [<SummonRed:Estasi Notturna>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Xu>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza ottenuti consecutivamente. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per oggetto SR\n3,03% di probabilità per oggetto SSR\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copia: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e drop casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene a [Risveglio evento personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risvegli evento personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
@@ -6188,7 +6131,7 @@ local Text_Summon = readonly({
     Text = "Estasi Notturna"
   },
   Summon_141458_Desc = {
-    Text = "Oggetto SR o superiore garantito ogni <SummonRed:5> Risvegli."
+    Text = "Ogni <SummonRed:5> Risvegli garantisce una Ruota del destino di grado SR o superiore"
   },
   Summon_141458_LongDesc1 = {
     Text = "【<SummonRed:Occhio Ingannatore>】Il risveglio a tempo limitato per ruote del destino è stato attivato. Durante l'evento, i Custodi del Segreto potranno risvegliare la ruota del destino UP a tempo limitato <SummonRed:Sopracciglia Aggrottate Invano>.\n·Durante l'evento, la probabilità di ottenere il risveglio della ruota del destino SSR limitata <SummonRed:Sopracciglia Aggrottate Invano> sarà aumentata.\n\n·In questo risveglio a tempo limitato, ad eccezione delle regole speciali come l'aumento della probabilità e la garanzia, tutti i risvegli o le ruote del destino utilizzano le probabilità base; fare riferimento alle regole per i dettagli.\n\n<Title:【Aggiustamenti di bilanciamento】>\n·A causa della natura particolare del gameplay, al fine di garantire il divertimento e l'equità del gioco, potrebbe essere necessario apportare aggiustamenti di bilanciamento agli effetti dei risvegli e delle ruote del destino, potenziandoli o indebolendoli.\n·In caso di indebolimento, il gioco attiverà una funzione di retrocessione a tempo limitato per consentire ai risvegli e alle ruote del destino di ridistribuire le risorse di sviluppo o risveglio.\n·Si prega di investire le risorse solo dopo aver compreso e accettato questo punto."
@@ -6215,7 +6158,7 @@ local Text_Summon = readonly({
     Text = "Sguardo di Sedizione"
   },
   Summon_14145_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14145_LongDesc1 = {
     Text = "[<SummonOrange:Celestial Decree>] Il Risveglio Ⅰ dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Potere dei Devoti> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a tempo limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -6242,7 +6185,7 @@ local Text_Summon = readonly({
     Text = "Decreto Celeste"
   },
   Summon_14146_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14146_LongDesc1 = {
     Text = "[<SummonOrange:Last Petal Falls>] Il Risveglio Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonOrange:\"L'Ultimo Verso\"> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, la Ruota del Destino SSR a tempo limitato <SummonOrange:\"L'Ultimo Verso\"> continuerà ad apparire nei Risvegli della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il primo tasso aumentato, e sarà inserita nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione di regole speciali (es. tassi aumentati, garanzie), tutti i premi utilizzano le probabilità base. Consultare le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -6269,7 +6212,7 @@ local Text_Summon = readonly({
     Text = "L'Ultimo Petalo Cade"
   },
   Summon_14147_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14147_LongDesc1 = {
     Text = "Il Risveglio Evento della Ruota del destino limitato [<SummonOrange:Night of Triumph>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Ora della Fortuna> gode di un tasso di rilascio aumentato.\nAd eccezione di regole speciali (es. tassi aumentati, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -6296,7 +6239,7 @@ local Text_Summon = readonly({
     Text = "Notte del Trionfo"
   },
   Summon_14148_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14148_LongDesc1 = {
     Text = "[<SummonOrange:Profane Anthem>] L'Evento di Risveglio della Ruota del Destino in edizione limitata è disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonOrange:\"Requiem Eterno\"> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR limitata <SummonOrange:\"Requiem Eterno\"> continuerà ad apparire nei Risvegli della Ruota del Destino limitati per 3-9 mesi dopo il suo primo potenziamento, e verrà inserita nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione delle regole speciali (es. potenziamenti del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -6323,7 +6266,7 @@ local Text_Summon = readonly({
     Text = "Inno Profano"
   },
   Summon_14149_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_14149_LongDesc1 = {
     Text = "[<SummonOrange:Sanguine Downpour>] Il Risveglio dell'Evento della Ruota del Destino in edizione limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:\"Annegare nel Cremisi\"> gode di un tasso di rilascio aumentato.\nDopo la fine dell'evento, la Ruota del Destino SSR limitata <SummonOrange:\"Annegare nel Cremisi\"> apparirà comunque nei Risvegli RdD Limitati da 3 a 9 mesi dopo il suo primo Rate-Up, e entrerà nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 bonus Silver).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -6380,7 +6323,7 @@ local Text_Summon = readonly({
     Text = "Facciata Zuccherina"
   },
   Summon_142860_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_142860_LongDesc1 = {
     Text = "[<SummonBlue:Nascita Venerata>] Il Risveglio Evento Personaggio a tempo limitato è ora disponibile. Durante l'evento, i Custodi potranno risvegliare il personaggio UP dell'evento a tempo limitato <SummonBlue:Murphy: Falsonata>.\n·Durante l'evento, la probabilità di ottenere il Risvegliatore SSR Limitato <SummonBlue:Murphy: Falsonata> sarà aumentata.\n·In questo Risveglio evento a tempo limitato, ad eccezione delle regole speciali come il tasso aumentato e il pity, tutti i Risvegliatori e le Ruote del destino utilizzano la probabilità base; fare riferimento alle regole per i dettagli.\n\n<Title:[Bilanciamento]>\n·A causa della natura speciale del gameplay, al fine di garantire divertimento ed equità, il gioco potrebbe apportare modifiche di bilanciamento ai Risvegliatori e alle Ruote del destino, potenziandone o riducendone gli effetti.\n·In caso di riduzione, il gioco attiverà una funzione di Reset a tempo limitato per consentire la ridistribuzione delle risorse investite nello sviluppo o nel Risveglio dei Risvegliatori e delle Ruote del destino.\n·Si prega di investire le risorse solo dopo aver compreso e accettato quanto sopra."
@@ -6524,7 +6467,7 @@ local Text_Summon = readonly({
     Text = "Invio dell'Anima"
   },
   Summon_142865_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_142865_LongDesc1 = {
     Text = "[<SummonOrange:Da Fomalhaut>] Il Risveglio Evento WoD a tempo limitato è stato aperto. Durante l'evento, i Custodi possono evocare la Ruota del destino UP dell'evento a tempo limitato <SummonOrange:Morte Color Ambra>.\n·Durante l'evento, la Probabilità di ottenere tramite Risveglio la Ruota del destino SSR Limitata <SummonOrange:Morte Color Ambra> sarà aumentata.\n\n·In questo Risveglio a tempo limitato, ad eccezione delle regole speciali come l'aumento di Probabilità e il pity, tutti i Risvegliatori o Ruote del destino utilizzano la Probabilità base; fare riferimento alle regole per i dettagli.\n\n<Title:[Aggiustamenti di bilanciamento]>\n·A causa delle caratteristiche speciali del gameplay, al fine di garantire il divertimento e l'equità del gioco, il gioco potrebbe apportare aggiustamenti di bilanciamento agli Effetti dei Risvegliatori e delle Ruote del destino, potenziandoli o indebolendoli.\n·Quando si verifica un indebolimento, il gioco attiverà la funzione di Reset a tempo limitato per consentire ai Risvegliatori e alle Ruote del destino di ridistribuire le risorse di sviluppo o Risveglio.\n·Si prega di investire le risorse solo dopo aver compreso e accettato questo punto."
@@ -6581,7 +6524,7 @@ local Text_Summon = readonly({
     Text = "Predatore Astrale"
   },
   Summon_145238_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_145238_LongDesc1 = {
     Text = "【<SummonOrange:Ossa del Leviatano>】Il risveglio a tempo limitato per ruote del destino è stato attivato. Durante l'evento, i Custodi del Segreto potranno risvegliare la ruota del destino UP a tempo limitato <SummonOrange:Caduta Celeste>.\n·Durante l'evento, la probabilità di ottenere il risveglio della ruota del destino SSR limitata <SummonOrange:Caduta Celeste> sarà aumentata.\n·In questo risveglio a tempo limitato, ad eccezione delle regole speciali come l'aumento della probabilità e la garanzia, tutti i risvegli o le ruote del destino utilizzano le probabilità base; fare riferimento alle regole per i dettagli.\n·Risveglio giornaliero consigliato: durante questo risveglio a tempo limitato, i Custodi del Segreto possono effettuare un risveglio al giorno al prezzo scontato di 60 Siero e ricevere in aggiunta 60 Nuclei d'Argento.\n\n<Title:【Aggiustamenti di bilanciamento】>\n·A causa della natura particolare del gameplay, al fine di garantire il divertimento e l'equità del gioco, potrebbe essere necessario apportare aggiustamenti di bilanciamento agli effetti dei risvegli e delle ruote del destino, potenziandoli o indebolendoli.\n·In caso di indebolimento, il gioco attiverà una funzione di retrocessione a tempo limitato per consentire ai risvegli e alle ruote del destino di ridistribuire le risorse di sviluppo o risveglio.\n·Si prega di investire le risorse solo dopo aver compreso e accettato questo punto."
@@ -6608,7 +6551,7 @@ local Text_Summon = readonly({
     Text = "Discesa del Leviatano"
   },
   Summon_148077_Desc = {
-    Text = "Oggetto SR o superiore garantito ogni <SummonRed:5> Risvegli."
+    Text = "Ogni <SummonRed:5> Risvegli garantisce una Ruota del destino di grado SR o superiore"
   },
   Summon_148077_LongDesc1 = {
     Text = "[<SummonRed:Sussurri nel Gelo di Zucchero>] Evento Risveglio Ruota del Destino Limitato disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonRed:Inganno Dolce> gode di un tasso di caduta aumentato.\nAd eccezione delle regole speciali (es. aumenti di tasso, garanzie), tutte le cadute utilizzano le probabilità base. Vedere le Regole per i dettagli.\nSconto Giornaliero: 60 Argento primordiale per Risveglio (+60 bonus Argento).\n\n<Title:[Regolazione dell'Equilibrio]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziate o indebolite tramite regolazioni dell'equilibrio per garantire divertimento e correttezza.\nIn caso di indebolimento, un evento di Reimposta a Tempo Limitato consente il rimborso delle risorse.\nSi prega di tenerne conto prima di investire risorse."
@@ -6633,6 +6576,63 @@ local Text_Summon = readonly({
   },
   Summon_148077_Title = {
     Text = "Sussurri nel Gelo di Zucchero"
+  },
+  Summon_148581_Desc = {
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
+  },
+  Summon_148581_LongDesc1 = {
+    Text = "[<SummonOrange:Bianco contaminato>] Il Risveglio Evento WoD Limitato è disponibile!\nDurante l'evento, la Ruota del destino SSR <SummonOrange:Sempre verso il Sole> ha una probabilità di ottenimento aumentata.\nSalvo regole speciali (es. aumenti di probabilità, garanzie), tutti i lanci utilizzano le probabilità di base. Consulta le Regole per maggiori dettagli.\nSconto giornaliero: 60 Argento primordiale per Risveglio (+60 Argento bonus).\n\n<Title:[Regolazione dell'equilibrio]>\nA causa del gameplay unico di Prima dell'Alba dell'Oblio, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o depotenziati tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di depotenziamento, un evento Reimposta a tempo limitato consentirà il rimborso delle risorse.\nSi prega di tenerne conto prima di investire risorse."
+  },
+  Summon_148581_LongDesc2 = {
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento WoD Limitato [<SummonOrange:Bianco contaminato>], la probabilità di base per gli oggetti SSR è del 3.03%, con una probabilità complessiva (incluse le garanzie) del 5.02%. Tutti gli oggetti SSR sono Ruote del destino, con una WoD SSR garantita entro un massimo di 30 Risvegli.\nQuando si ottiene una WoD SSR tramite il Risveglio, c'è una probabilità del 50.00% che sia l'SSR con Tasso Aumentato attuale <SummonOrange:Sempre verso il Sole>.\nSe l'ultima WoD SSR ottenuta non era la WoD SSR con Tasso Aumentato, la prossima WoD SSR sarà garantita essere la WoD SSR con Tasso Aumentato.\n\n<Title:[Oggetti SR]>\nNel Risveglio Evento WoD [<SummonOrange:Bianco contaminato>], la probabilità di base per gli oggetti SR è del 15.85%, con una probabilità complessiva (incluse le garanzie) del 25.00%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96.97% di probabilità per un oggetto SR.\n3.03% di probabilità per un oggetto SSR.\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SSR: 50 Sedimenti Radicali\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\n\nConversione dei duplicati di WoD SSR (inclusi altri metodi di acquisizione, come il Negozio e le Unità gratuite):\n2ª-16ª copia: Ascensione automatica + 50 Sedimenti Radicali\n17ª+ copia: le WoD SSR non limitate si convertiranno in 1 Frammento Riavvolgi Destino + 50 Sedimenti Radicali + 20.000 Rose dorate;\nle WoD SSR limitate si convertiranno in 2 Frammenti Riavvolgi Destino + 50 Sedimenti Radicali + 20.000 Rose dorate\nNota: nessuna conversione avviene quando una WoD viene ottenuta tramite metodi a scelta (inclusi Libro della Rotazione, Nucleo Riavvolgimento del Fato, ecc.) e rilasci casuali (come Cattura del Destino: Eredità Sbiadita).\nQuesto Risveglio appartiene a [Risveglio Evento WoD]:\nIl conteggio della pietà si trasferisce tra tutti i [Risveglio Evento WoD] e mantiene un contatore separato rispetto agli altri tipi di Risveglio.\n\n"
+  },
+  Summon_148581_Name = {
+    Text = "Risveglio dell'Evento RdD"
+  },
+  Summon_148581_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Sempre verso il Sole\"> - Banner con Tasso Aumentato!"
+  },
+  Summon_148581_RateListTextR = {
+    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
+  },
+  Summon_148581_RateListTextSR = {
+    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
+  },
+  Summon_148581_RateListTextSSR = {
+    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
+  },
+  Summon_148581_Title = {
+    Text = "Bianco contaminato"
+  },
+  Summon_148582_Desc = {
+    Text = "Oggetto SR o superiore garantito ogni <SummonOrange:5> Risvegli."
+  },
+  Summon_148582_LongDesc1 = {
+    Text = "[<SummonOrange:Gloria vincolata al peccato>] Il Risveglio Evento Personaggio Limitato è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonOrange:Ogier: Vincolato dal giuramento> ha una probabilità di ottenimento aumentata.\nSalvo regole speciali (es. aumenti di probabilità, garanzie), tutti i lanci utilizzano le probabilità di base. Consulta le Regole per maggiori dettagli.\nSconto giornaliero: 60 Argento primordiale per Risveglio (+60 Argento bonus).\n\n<Title:[Regolazione dell'equilibrio]>\nA causa del gameplay unico di Prima dell'Alba dell'Oblio, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o depotenziati tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di depotenziamento, un evento Reimposta a tempo limitato consentirà il rimborso delle risorse.\nSi prega di tenerne conto prima di investire risorse.\n\n"
+  },
+  Summon_148582_LongDesc2 = {
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonOrange:Gloria vincolata al peccato>], la probabilità di base di ottenere oggetti SSR è del 3.03%, con una probabilità complessiva (incluse le garanzie) del 5.02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito entro un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite il Risveglio, c'è una probabilità del 33.33% che sia l'SSR con Tasso Aumentato attuale <SummonOrange:Ogier: Vincolato dal giuramento>.\nSe due SSR consecutivi ottenuti tramite il Risveglio non sono il personaggio/WoD con Tasso Aumentato selezionato, il prossimo SSR sarà garantito essere l'SSR con Tasso Aumentato del periodo corrente.{s1}\nStato attuale: {s2} personaggi non con Tasso Aumentato consecutivi ottenuti.{s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità di base per gli oggetti SR è del 15.85%, con una probabilità complessiva (incluse le garanzie) del 25.00%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96.97% di probabilità per un oggetto SR\n3.03% di probabilità per un oggetto SSR\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\n\nConversione dei duplicati del Risvegliatore SSR:\n2ª-16ª copia: 1 Frammento del Risvegliatore + 50 Sedimenti Radicali\n17ª+ copia: i Risvegliatori SSR non limitati si convertiranno in 1 Frammento Riavvolgi Anima + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati si convertiranno in 2 Frammenti Riavvolgi Anima + 250 Sedimenti Radicali.\n\nNota: nessuna conversione avviene quando un Risvegliatore viene ottenuto tramite metodi a scelta (inclusi Protoparadiso, Nucleo Riavvolgi Anima e Orizzonte prototipo) e rilasci casuali (come Cattura di Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene a [Risveglio Evento Personaggio]:\nIl conteggio della pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato rispetto agli altri tipi di Risveglio.\n\n"
+  },
+  Summon_148582_Name = {
+    Text = "Risveglio Evento del Personaggio"
+  },
+  Summon_148582_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Ogier: Vincolato dal giuramento\"> - Banner con Tasso Aumentato!"
+  },
+  Summon_148582_RateListTextR = {
+    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
+  },
+  Summon_148582_RateListTextSR = {
+    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
+  },
+  Summon_148582_RateListTextSSR = {
+    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
+  },
+  Summon_148582_ShortDesc = {
+    Text = "Risvegliati del Reame del <SummonOrange:Caos> Garantiti!"
+  },
+  Summon_148582_Title = {
+    Text = "Gloria vincolata al peccato"
   },
   Summon_149326_Desc = {
     Text = "Ogni <SummonOrange:30> Risvegli è garantito uno degli oggetti sopra indicati!"
@@ -6730,6 +6730,264 @@ local Text_Summon = readonly({
   Summon_149943_Title = {
     Text = "Reminiscenza verso la Luce"
   },
+  Summon_150853_Desc = {
+    Text = "Oggetto SR o superiore garantito ogni <SummonRed:5> Risvegli."
+  },
+  Summon_150853_LongDesc1 = {
+    Text = "Il Risveglio Evento del Personaggio limitato [<SummonRed:Daubed in Nightmares>] è disponibile! Durante l'evento, i Custodi possono evocare il personaggio a tempo limitato con tasso aumentato <SummonRed:Pickman>.\nDurante l'evento, il tasso di evocazione per il Risvegliato SSR limitato <SummonRed:Pickman> sarà aumentato.\n\nIn questa evocazione evento a tempo limitato, tutti i Risvegliati o le Ruote del destino utilizzano i tassi base, ad eccezione di regole speciali come tassi aumentati e garanzie. Consulta le regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
+  },
+  Summon_150853_LongDesc2 = {
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio a tempo limitato per personaggio [<SummonRed:Intriso di incubi>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Pickman>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi consecutivi non in evidenza ottenuti. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\nDalla 2ª alla 16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\nDalla 17ª copia in poi: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: nessuna conversione avviene quando un Risvegliatore viene ottenuto tramite metodi di auto-selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e drop casuali (come Cattura Sepirot: Eredità sbiadita).\n\nQuesto Risveglio appartiene a [Risveglio evento personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risvegli evento personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+  },
+  Summon_150853_Name = {
+    Text = "Risveglio Evento del Personaggio"
+  },
+  Summon_150853_ProbabilityUpDesc = {
+    Text = "<SummonRed:\"Pickman\"> Banner con Probabilità Aumentata!"
+  },
+  Summon_150853_RateListTextR = {
+    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
+  },
+  Summon_150853_RateListTextSR = {
+    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
+  },
+  Summon_150853_RateListTextSSR = {
+    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
+  },
+  Summon_150853_ShortDesc = {
+    Text = "Risvegliati del Reame di <SummonRed:Caro> Garantiti!"
+  },
+  Summon_150853_Title = {
+    Text = "Intriso di Incubi"
+  },
+  Summon_150856_Desc = {
+    Text = "Oggetto SR o superiore garantito ogni <SummonOrange:5> Risvegli."
+  },
+  Summon_150856_LongDesc1 = {
+    Text = "[<SummonOrange:Fiore Immacolato>] Risveglio Evento Personaggio a tempo limitato disponibile! Durante l'evento, i Custodi possono risvegliare il Risvegliatore con tasso aumentato a tempo limitato <SummonOrange:Lily>. La probabilità di risveglio del Risvegliatore SSR limitato <SummonOrange:Doll: Inferno> sarà aumentata.\n\n<Title:[Aggiustamento dell'equilibrio]>\nA causa del gameplay unico di Prima dell'Alba dell'Oblio, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite aggiustamenti dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento Reimposta a tempo limitato permette il rimborso delle risorse.\nTi preghiamo di prenderne atto prima di investire risorse."
+  },
+  Summon_150856_LongDesc2 = {
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonOrange:Fiore Immacolato>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonOrange:Lily>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+  },
+  Summon_150856_Name = {
+    Text = "Risveglio Evento del Personaggio"
+  },
+  Summon_150856_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Lily\"> Banner con Probabilità Aumentata!"
+  },
+  Summon_150856_RateListTextR = {
+    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
+  },
+  Summon_150856_RateListTextSR = {
+    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
+  },
+  Summon_150856_RateListTextSSR = {
+    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
+  },
+  Summon_150856_ShortDesc = {
+    Text = "Risvegliati del Reame del <SummonOrange:Caos> Garantiti!"
+  },
+  Summon_150856_Title = {
+    Text = "Fiore Immacolato"
+  },
+  Summon_150858_Desc = {
+    Text = "Ogni <SummonRed:5> Risvegli garantisce una Ruota del destino di grado SR o superiore"
+  },
+  Summon_150858_LongDesc1 = {
+    Text = "[<SummonRed:Dualità Delirante>] Risveglio Evento Ruota del destino Limitato disponibile!\nDurante l'evento, la Ruota del destino SSR <SummonRed:Realismo Paradossale> ha un tasso di drop aumentato.\nFatta eccezione per le regole speciali (es. aumenti di tasso, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Aggiustamento dell'equilibrio]>\nA causa del gameplay unico di Prima dell'Alba dell'Oblio, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite aggiustamenti dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento Reimposta a tempo limitato permette il rimborso delle risorse.\nTi preghiamo di prenderne atto prima di investire risorse."
+  },
+  Summon_150858_LongDesc2 = {
+    Text = "<Title:[Oggetti SSR]>\nNel [<SummonRed:Dualità Delirante>] Risveglio Evento WoD Limitato, la probabilità base per gli oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Ruote del destino, con un SSR WoD garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR WoD tramite Risveglio, c'è una probabilità del 50,00% che sia l'attuale SSR Tasso maggiorato <SummonRed:Realismo Paradossale>.\nSe l'ultimo SSR WoD ottenuto non era l'SSR WoD Tasso maggiorato, il successivo SSR WoD sarà garantito come SSR WoD Tasso maggiorato.\n\n<Title:[Oggetti SR]>\nNel [<SummonRed:Dualità Delirante>] Risveglio Evento WoD, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,00%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOgni 5 Risvegli è garantito un oggetto SR o superiore, con:\n96,97% di probabilità per un oggetto SR.\n3,03% di probabilità per un oggetto SSR.\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nSSR Ruota del destino: 50 Sedimenti Radicali\nSR Ruota del destino: 5 Sedimenti Radicali\nR Ruota del destino: 1 Sedimento Radicale\n\nConversione dei duplicati SSR WoD (incluse altre modalità di acquisizione, come il Negozio e le Unità gratuite):\n2ª-16ª copia: Ascensione automatica + 50 Sedimenti Radicali\n17ª copia e successive: i SSR WoD non limitati si convertono in 1 Frammento Riavvolgi Destino + 50 Sedimenti Radicali + 20.000 Rosa dorata;\ni SSR WoD limitati si convertono in 2 Frammenti Riavvolgi Destino + 50 Sedimenti Radicali + 20.000 Rosa dorata\nNota: non avviene alcuna conversione quando un WoD viene ottenuto tramite metodi di Autoselezione (incluso il Libro della Rotazione, il Nucleo Riavvolgimento del Fato, ecc.) e drop casuali (come Cattura del Destino: Eredità Sbiadita).\nQuesto Risveglio appartiene al [Risveglio Evento WoD]:\nIl contatore garanzia viene mantenuto tra tutti i [Risveglio Evento WoD] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+  },
+  Summon_150858_Name = {
+    Text = "Risveglio dell'Evento RdD"
+  },
+  Summon_150858_ProbabilityUpDesc = {
+    Text = "<SummonRed:\"Realismo Paradossale\"> Banner con Tasso Aumentato!"
+  },
+  Summon_150858_RateListTextR = {
+    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
+  },
+  Summon_150858_RateListTextSR = {
+    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
+  },
+  Summon_150858_RateListTextSSR = {
+    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
+  },
+  Summon_150858_Title = {
+    Text = "Dualità dislocata"
+  },
+  Summon_150859_Desc = {
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
+  },
+  Summon_150859_LongDesc1 = {
+    Text = "[<SummonOrange:Speranza Incontaminata>] Il Risveglio Ruota del destino Limitato è disponibile!\nDurante l'evento, la Ruota del destino SSR <SummonOrange:Grazia Attraverso il Dolore> gode di un tasso di drop potenziato.\nEccetto per regole speciali (ad es. potenziamenti del tasso, garanzie), tutti i drop utilizzano le probabilità base. Vedi le Regole per i dettagli.\n\n<Title:[Bilanciamento]>\nGrazie al gameplay unico di Prima dell'Alba dell'Oblio, i Risvegliatori o le Ruote del destino possono essere potenziati o indeboliti tramite aggiustamenti di bilanciamento per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reimposta a Tempo Limitato consente il rimborso delle risorse.\nTi preghiamo di prenderne atto prima di investire risorse.\n\n"
+  },
+  Summon_150859_LongDesc2 = {
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento RdD Limitato [<SummonOrange:Untainted Hope>], la probabilità base per gli oggetti SSR è del 3,03%, con una probabilità complessiva (incluse le garanzie) del 5,02%. Tutti gli oggetti SSR sono Ruote del destino, con una Ruota del destino SSR garantita dopo un massimo di 30 Risvegli.\nQuando si ottiene una Ruota del destino SSR tramite Risveglio, c'è il 50,00% di probabilità che sia l'attuale SSR con Probabilità Aumentata <SummonOrange:Grazia Attraverso il Dolore>.\nSe l'ultima Ruota del destino SSR ottenuta non era la Ruota del destino SSR con Probabilità Aumentata, la prossima Ruota del destino SSR sarà garantita essere quella con Probabilità Aumentata.\n\n<Title:[Oggetti SR]>\nNel Risveglio Evento RdD [<SummonOrange:Untainted Hope>], la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (incluse le garanzie) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR.\n3,03% di probabilità per un oggetto SSR.\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per ogni Risveglio:\nRuota del destino SSR: 50 Sedimenti Radicali\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\n\nConversione di Ruote del destino SSR duplicate (inclusi altri metodi di acquisizione, come il Negozio e le Unità Gratuite):\n2ª-16ª copia: Ascensione Automatica + 50 Sedimenti Radicali\n17ª+ copia: le Ruote del destino SSR non limitate si convertiranno in 1 Frammento Riavvolgimento del Destino + 50 Sedimenti Radicali + 20.000 Rose dorate;\nle Ruote del destino SSR limitate si convertiranno in 2 Frammenti Riavvolgimento del Destino + 50 Sedimenti Radicali + 20.000 Rose dorate\nNota: Non avviene alcuna conversione quando una Ruota del destino viene ottenuta tramite metodi di Autoselezione (inclusi Libro della Rotazione, Nucleo Riavvolgimento del Destino, ecc.) e drop casuali (come Cattura del Destino: Eredità Sbiadita).\nQuesto Risveglio appartiene al [Risveglio Evento RdD]:\nIl contatore pietà si trasferisce tra tutti i [Risveglio Evento RdD] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+  },
+  Summon_150859_Name = {
+    Text = "Risveglio dell'Evento RdD"
+  },
+  Summon_150859_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Grazia Attraverso il Dolore\"> Banner con Probabilità Aumentata!"
+  },
+  Summon_150859_RateListTextR = {
+    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
+  },
+  Summon_150859_RateListTextSR = {
+    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
+  },
+  Summon_150859_RateListTextSSR = {
+    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
+  },
+  Summon_150859_Title = {
+    Text = "Speranza Immacolata"
+  },
+  Summon_151579_Desc = {
+    Text = "Oggetto SR o superiore garantito ogni <SummonOrange:5> Risvegli."
+  },
+  Summon_151579_LongDesc1 = {
+    Text = "[<SummonOrange:Strega Indolente>] Risveglio Evento Personaggio Limitato disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonOrange:Vivian> ha un tasso di drop aumentato.\nFatta eccezione per le regole speciali (es. aumenti di tasso, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Argento primordiale per Risveglio (+60 Argento bonus).\n\n<Title:[Aggiustamento dell'equilibrio]>\nA causa del gameplay unico di Prima dell'Alba dell'Oblio, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite aggiustamenti dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento Reimposta a tempo limitato permette il rimborso delle risorse.\nTi preghiamo di prenderne atto prima di investire risorse.\n\n"
+  },
+  Summon_151579_LongDesc2 = {
+    Text = "<Title:[Oggetti SSR]>\nNel [<SummonOrange:Strega Indolente>] Risveglio Evento Personaggio Limitato, la probabilità base di ottenere un oggetto SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR con tasso aumentato attuale <SummonOrange:Vivian>.\nSe i due SSR consecutivi ottenuti tramite Risveglio non sono il Risvegliatore o la Ruota selezionati con tasso aumentato, il successivo SSR sarà garantito come SSR con tasso aumentato del periodo attuale.{s1}\nStato attuale: {s2} Risvegliatori non con tasso aumentato ottenuti consecutivamente. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base di ottenere un oggetto SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,00%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nUn oggetto SR o superiore è garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note speciali]>\nRicompense aggiuntive per ogni Risveglio:\nRuota del destino SR: 5 Sedimento Radicale\nRuota del destino R: 1 Sedimento Radicale\nConversione dei Risvegliatori SSR duplicati:\n2ª-16ª copia: 1 Frammento Risvegliatore + 50 Sedimento Radicale\n17ª+ copia: i Risvegliatori SSR non limitati si convertiranno in 1 Frammento Riavvolgi Anima + 150 Sedimento Radicale;\nil Risvegliatore SSR limitato si convertirà in 2 Frammenti Riavvolgi Anima + 250 Sedimento Radicale.\nNota: non avviene alcuna conversione quando un Risvegliatore viene ottenuto tramite metodi di Autoselezione (inclusi Protoparadiso, Nucleo Riavvolgimento Anima e Orizzonte prototipo) e drop casuali (come Cattura di Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene a [Risveglio Evento Personaggio]:\nIl conteggio della garanzia si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+  },
+  Summon_151579_Name = {
+    Text = "Risveglio Evento del Personaggio"
+  },
+  Summon_151579_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Vivian\">: Banner con Tasso Aumentato!"
+  },
+  Summon_151579_RateListTextR = {
+    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
+  },
+  Summon_151579_RateListTextSR = {
+    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
+  },
+  Summon_151579_RateListTextSSR = {
+    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
+  },
+  Summon_151579_ShortDesc = {
+    Text = "Risvegliati del Reame del <SummonOrange:Caos> Garantiti!"
+  },
+  Summon_151579_Title = {
+    Text = "Strega Indolente"
+  },
+  Summon_151580_Desc = {
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
+  },
+  Summon_151580_LongDesc1 = {
+    Text = "[<SummonOrange:Irrigazione Putrefatta>] Risveglio Evento Ruota del destino Limitato disponibile!\nDurante l'evento, la Ruota del destino SSR <SummonOrange:L'enigma del veggente> ha un tasso di drop aumentato.\nFatta eccezione per le regole speciali (es. aumenti di tasso, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Argento primordiale per Risveglio (+60 Argento bonus).\n\n<Title:[Aggiustamento dell'equilibrio]>\nA causa del gameplay unico di Prima dell'Alba dell'Oblio, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite aggiustamenti dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento Reimposta a tempo limitato permette il rimborso delle risorse.\nTi preghiamo di prenderne atto prima di investire risorse."
+  },
+  Summon_151580_LongDesc2 = {
+    Text = "<Title:[Oggetti SSR]>\nNel [<SummonOrange:Irrigazione Putrefatta>] Risveglio Evento WoD Limitato, la probabilità base di ottenere un oggetto SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Ruote del destino, con una Ruota del destino SSR garantita dopo un massimo di 30 Risvegli.\nQuando si ottiene una Ruota del destino SSR tramite Risveglio, c'è una probabilità del 50,00% che sia la Ruota del destino SSR con tasso aumentato attuale <SummonOrange:L'enigma del veggente>.\nSe l'ultima Ruota del destino SSR ottenuta non era la Ruota del destino SSR con tasso aumentato, la successiva Ruota del destino SSR sarà garantita come Ruota del destino SSR con tasso aumentato.\n\n<Title:[Oggetti SR]>\nNel [<SummonOrange:Attraversa il Portale d'Argento>] Risveglio Evento WoD, la probabilità base di ottenere un oggetto SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,00%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nUn oggetto SR o superiore è garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR.\n3,03% di probabilità per un oggetto SSR.\n\n<Title:[Note speciali]>\nRicompense aggiuntive per ogni Risveglio:\nRuota del destino SSR: 50 Sedimenti Radicali\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\n\nConversione delle Ruote del destino SSR duplicate (incluse altre modalità di acquisizione, come il Negozio e le Unità gratuite):\n2ª-16ª copia: Ascensione automatica + 50 Sedimenti Radicali\n17ª+ copia: le Ruote del destino SSR non limitate si convertiranno in 1 Frammento Riavvolgi Destino + 50 Sedimenti Radicali + 20.000 Rosa dorata;\nle Ruote del destino SSR limitate si convertiranno in 2 Frammenti Riavvolgi Destino + 50 Sedimenti Radicali + 20.000 Rosa dorata.\nNota: non avviene alcuna conversione quando una Ruota del destino viene ottenuta tramite metodi di Autoselezione (inclusi Libro della Rotazione, Nucleo Riavvolgimento del Fato, ecc.) e drop casuali (come Cattura del Destino: Eredità Sbiadita).\nQuesto Risveglio appartiene al [Risveglio Evento WoD]:\nIl conteggio della garanzia si trasferisce tra tutti i [Risveglio Evento WoD] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+  },
+  Summon_151580_Name = {
+    Text = "Risveglio dell'Evento RdD"
+  },
+  Summon_151580_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"L'enigma del veggente\"> Banner con Tasso Aumentato!"
+  },
+  Summon_151580_RateListTextR = {
+    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
+  },
+  Summon_151580_RateListTextSR = {
+    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
+  },
+  Summon_151580_RateListTextSSR = {
+    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
+  },
+  Summon_151580_Title = {
+    Text = "Irrigazione Putrefatta"
+  },
+  Summon_152610_Desc = {
+    Text = "Oggetto SR o superiore garantito ogni <SummonOrange:5> Risvegli."
+  },
+  Summon_152610_LongDesc1 = {
+    Text = "[<SummonOrange:Testo temporaneo>] Il Risveglio Evento Personaggio a tempo limitato è ora disponibile. Durante l'evento, i Custodi possono risvegliare il personaggio in evidenza a tempo limitato <SummonOrange:Tai Sui>.\n·Durante l'evento, la probabilità di risvegliare il Risvegliatore SSR limitato <SummonOrange:Tai Sui> sarà aumentata.\n·In questo evento a tempo limitato, fatta eccezione per regole speciali come l'aumento dei tassi di drop e le garanzie, tutti i Risvegliatori e le Ruote del destino utilizzano i loro tassi base. Consulta le regole per i dettagli.\n·Risveglio giornaliero consigliato: durante questo evento a tempo limitato, i Custodi possono effettuare un Risveglio scontato al giorno per 60 Argento primordiale e ricevere 60 Argento aggiuntivi.\n\n<Title:[Aggiustamenti dell'equilibrio]>\n·A causa della natura unica del gameplay, il gioco potrebbe effettuare aggiustamenti dell'equilibrio che indeboliscono o potenziano gli Effetti dei Risvegliatori e delle Ruote del destino, per garantire un'esperienza piacevole ed equa.\n·Se un elemento viene indebolito, il gioco attiverà una funzione Reimposta a tempo limitato, offrendo ai giocatori la possibilità di riallocare le risorse investite nello sviluppo o nel Risveglio di Risvegliatori e Ruote del destino.\n·Ti preghiamo di assicurarti di comprendere e accettare questo prima di investire risorse.\n\n"
+  },
+  Summon_152610_LongDesc2 = {
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio a tempo limitato [<SummonOrange:Testo temporaneo>], la probabilità base di ottenere un oggetto SSR è del 3,03%, e la probabilità consolidata (garanzie incluse) è del 5,02%. Tutti gli oggetti SSR ottenuti sono Risvegliatori. Un Risvegliatore SSR è garantito entro 30 Risvegli.\n·Quando un Risvegliatore SSR viene ottenuto tramite Risveglio, c'è una probabilità del 33,33% che sia il Risvegliatore SSR in evidenza <SummonOrange:Tai Sui>.\n·Se i Risvegliatori SSR ottenuti in 2 Risvegli consecutivi non sono il personaggio con tasso aumentato in evidenza in questo evento, il successivo personaggio SSR ottenuto tramite Risveglio sarà garantito come personaggio con tasso aumentato in evidenza in questo evento.{s1}\n·Hai ottenuto un personaggio non in evidenza {s2} volte di seguito.{s3}\n\n<Title:[Oggetti SR]>\nNel Risveglio Evento Personaggio [<SummonOrange:Testo temporaneo>], la probabilità base di ottenere un oggetto SR è del 15,85%, e la probabilità consolidata (garanzie incluse) è del 25,00%. Tutti gli oggetti SR in questo Risveglio sono Ruote del destino.\n·Un oggetto di rarità SR o superiore è garantito entro 5 Risvegli. La probabilità di ottenere un oggetto SR tramite la garanzia è del 96,97%, e la probabilità di ottenere un oggetto SSR è del 3,03%.\n\n<Title:[Note speciali]>\n·Quando una Ruota del destino SR viene ottenuta tramite Risveglio, si ottengono anche 5 Sedimento Radicale come bonus. Quando si ottiene una Ruota del destino R, si ottiene anche 1 Sedimento Radicale come bonus.\n·Indipendentemente da come vengono ottenuti (inclusi, ma non limitati a, Risveglio, scambi nel Negozio e regali di sistema), la 2ª-16ª copia dello stesso Risvegliatore SSR verrà convertita ciascuna in 1 Frammento di quel Risvegliatore e 50 Sedimento Radicale. La 17ª copia e le successive di un Risvegliatore SSR non limitato verranno convertite in 1 Frammento Riavvolgi Anima e 150 Sedimento Radicale; i Risvegliatori SSR limitati verranno convertiti in 2 Frammenti Riavvolgi Anima e 250 Sedimento Radicale. Tuttavia, quando Risvegliatori o Frammenti Risvegliatore in eccesso vengono ottenuti tramite metodi a scelta libera (inclusi Protoparadiso, Nuclei Riavvolgimento Anima e Orizzonte prototipo) o metodi casuali (inclusi Cattura di Sepirot: Eredità Sbiadita), non verranno convertiti in Sedimento Radicale.\n·Questo Risveglio è un [Risveglio Evento Personaggio]. Il conteggio della garanzia è condiviso tra tutti i banner [Risveglio Evento Personaggio] e viene tracciato separatamente dai conteggi di garanzia degli altri tipi di Risveglio.\n\n"
+  },
+  Summon_152610_Name = {
+    Text = "Risveglio Evento del Personaggio"
+  },
+  Summon_152610_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Taisui\"> Banner con Tasso Aumentato!"
+  },
+  Summon_152610_RateListTextR = {
+    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
+  },
+  Summon_152610_RateListTextSR = {
+    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
+  },
+  Summon_152610_RateListTextSSR = {
+    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
+  },
+  Summon_152610_ShortDesc = {
+    Text = "Risvegli dal Reame <SummonOrange:Caro> garantiti!"
+  },
+  Summon_152610_Title = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Summon_153723_Desc = {
+    Text = "Ogni <SummonBlue:5> Risvegli garantisce una Ruota del destino di grado SR o superiore"
+  },
+  Summon_153723_LongDesc1 = {
+    Text = "[<SummonBlue:Testo temporaneo>] Risveglio Evento WoD a tempo limitato disponibile. Durante l'evento, i Custodi possono risvegliare la Ruota del destino in evidenza a tempo limitato <SummonBlue:Arma caratteristica di Tulu: Re Divino>.\n·Durante l'evento, la probabilità di risvegliare la Ruota del destino SSR limitata <SummonBlue:Arma caratteristica di Tulu: Re Divino> sarà aumentata.\n·In questo evento a tempo limitato, fatta eccezione per regole speciali come l'aumento dei tassi di drop e le garanzie, tutti i Risvegliatori e le Ruote del destino utilizzano i loro tassi base. Consulta le regole per i dettagli.\n·Risveglio giornaliero consigliato: durante questo evento a tempo limitato, i Custodi possono effettuare un Risveglio scontato al giorno per 60 Argento primordiale e ricevere 60 Argento aggiuntivi.\n\n<Title:[Aggiustamenti dell'equilibrio]>\n·A causa della natura unica del gameplay, il gioco potrebbe effettuare aggiustamenti dell'equilibrio che indeboliscono o potenziano gli Effetti dei Risvegliatori e delle Ruote del destino, per garantire un'esperienza piacevole ed equa.\n·Se un elemento viene indebolito, il gioco attiverà una funzione Reimposta a tempo limitato, offrendo ai giocatori la possibilità di riallocare le risorse investite nello sviluppo o nel Risveglio di Risvegliatori e Ruote del destino.\n·Ti preghiamo di assicurarti di comprendere e accettare questo prima di investire risorse.\n\n"
+  },
+  Summon_153723_LongDesc2 = {
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento WoD a tempo limitato [<SummonBlue:Testo temporaneo>], la probabilità base di ottenere un oggetto SSR è del 3,03%, e la probabilità consolidata (garanzie incluse) è del 5,02%. Tutti gli oggetti SSR ottenuti sono Ruote del destino. Una Ruota del destino SSR è garantita entro 30 Risvegli.\n·Quando una Ruota del destino SSR viene ottenuta tramite Risveglio, c'è una probabilità del 50,00% che sia la Ruota del destino SSR in evidenza <SummonBlue:Arma caratteristica di Tulu: Re Divino>.\n·Se la Ruota del destino SSR ottenuta nel Risveglio precedente non era la Ruota del destino con tasso aumentato in evidenza in questo evento, la successiva Ruota del destino SSR ottenuta tramite Risveglio sarà garantita come Ruota del destino con tasso aumentato in evidenza in questo evento.\n\n<Title:[Oggetti SR]>\nNel Risveglio Evento WoD [<SummonBlue:Testo temporaneo>], la probabilità base di ottenere un oggetto SR è del 15,85%, e la probabilità consolidata (garanzie incluse) è del 25,00%. Tutti gli oggetti SR in questo Risveglio sono Ruote del destino.\n·Un oggetto di rarità SR o superiore è garantito entro 5 Risvegli. La probabilità di ottenere un oggetto SR tramite la garanzia è del 96,97%, e la probabilità di ottenere un oggetto SSR è del 3,03%.\n\n<Title:[Note speciali]>\n·Quando una Ruota del destino SSR viene ottenuta tramite Risveglio, si ottengono anche 50 Sedimento Radicale come bonus. Quando si ottiene una Ruota del destino SR, si ottengono anche 5 Sedimento Radicale come bonus. Quando si ottiene una Ruota del destino R, si ottiene anche 1 Sedimento Radicale come bonus.\n·Indipendentemente da come vengono ottenute (incluse, ma non limitate a, Risveglio, scambi nel Negozio e regali di sistema), la 2ª-16ª copia della stessa Ruota del destino SSR aumenterà automaticamente il proprio Livello di Ascensione e concederà 50 Sedimento Radicale. La 17ª copia e le successive verranno convertite in 1 Frammento Riavvolgi Destino, 50 Sedimento Radicale e 20000 Rosa dorata; le Ruote del destino SSR limitate verranno convertite in 2 Frammenti Riavvolgi Destino, 50 Sedimento Radicale e 20000 Rosa dorata. Tuttavia, quando le Ruote del destino vengono ottenute tramite metodi a scelta libera (inclusi il Libro della Rotazione e i Nuclei Riavvolgimento del Fato) o metodi casuali (inclusa Cattura del Destino: Eredità Sbiadita), non verranno convertite in Sedimento Radicale.\n·Questo Risveglio è un [Risveglio Evento WoD]. Il conteggio della garanzia è condiviso tra tutti i banner [Risveglio Evento WoD] e viene tracciato separatamente dai conteggi di garanzia degli altri tipi di Risveglio.\n"
+  },
+  Summon_153723_Name = {
+    Text = "Risveglio dell'Evento RdD"
+  },
+  Summon_153723_ProbabilityUpDesc = {
+    Text = "<SummonBlue:\"Ruota caratteristica di Tulu: Re Divino\"> Banner con Tasso Aumentato!"
+  },
+  Summon_153723_RateListTextR = {
+    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
+  },
+  Summon_153723_RateListTextSR = {
+    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
+  },
+  Summon_153723_RateListTextSSR = {
+    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
+  },
+  Summon_153723_Title = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Summon_153724_Desc = {
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
+  },
+  Summon_153724_LongDesc1 = {
+    Text = "[<SummonBlue:Traduzione suggerita>] Il Risveglio Evento Personaggio a tempo limitato è ora disponibile. Durante l'evento, i Custodi possono Risvegliare il personaggio in evidenza a tempo limitato <SummonBlue:Tulu: Re Divino>.\n· Durante l'evento, il tasso di Risveglio per il Risvegliatore SSR limitato <SummonBlue:Tulu: Re Divino> sarà aumentato.\n· In questo Risveglio Evento a tempo limitato, a parte i tassi potenziati, le garanzie e altre regole speciali, tutti i Risvegliatori e le Ruote del Destino utilizzano i tassi base. Per i dettagli, consulta la descrizione delle regole.\n· Risveglio Giornaliero Consigliato: Durante questo Risveglio Evento a tempo limitato, i Custodi possono effettuare un Risveglio al giorno a un costo scontato di 60 Argento primordiale e riceveranno 60 Argento aggiuntivi.\n\n<Title:[Modifiche al Bilanciamento]>\n· A causa delle caratteristiche di gioco uniche, potrebbero essere apportate modifiche al bilanciamento degli Effetti nei Risvegliatori e nelle Ruote del Destino—indebolendoli o potenziandoli—per garantire equità e divertimento.\n· In caso di indebolimento, verrà attivata una funzione di ripristino a tempo limitato, che consentirà ai Risvegliatori e alle Ruote del Destino di ridistribuire le risorse.\n· Assicurati di investire le risorse solo dopo aver compreso e accettato questa condizione"
+  },
+  Summon_153724_LongDesc2 = {
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio a Tempo Limitato [<SummonBlue:Suggested Translation>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità consolidata (incluse le garanzie) del 5,02%. Tutti gli oggetti SSR ottenuti sono Risvegliatori, e un Risvegliatore SSR garantito è assicurato entro un massimo di 30 Risvegli.\n·Quando si ottiene un Risvegliatore SSR tramite Risveglio, c'è il 33,33% di probabilità che sia il Risvegliatore SSR in evidenza attuale <SummonBlue:Tulu: Re Divino>.\n·Se i Risvegliatori SSR ottenuti in 2 Risvegli consecutivi non sono il personaggio con Tasso Aumentato attuale, il prossimo personaggio SSR ottenuto tramite Risveglio sarà garantito essere il personaggio con Tasso Aumentato attuale.{s1}\n·Personaggi non in evidenza con Tasso Aumentato ottenuti consecutivamente al momento: {s2} volta/e.{s3}\n\n<Title:[Oggetti SR]>\nNel Risveglio Evento Personaggio [<SummonBlue:Suggested Translation>], la probabilità base di ottenere oggetti SR è del 15,85%, con una probabilità consolidata (incluse le garanzie) del 25,00%. Tutti gli oggetti SR in questo Risveglio sono Ruote del destino.\n·Un oggetto SR o superiore garantito è assicurato entro un massimo di 5 Risvegli. La probabilità di ottenere un oggetto SR tramite garanzia è del 96,97%, e la probabilità di ottenere un oggetto SSR è del 3,03%.\n\n<Title:[Note Speciali]>\n·Quando si ottiene una Ruota del destino SR tramite Risveglio, si otterranno anche 5 Sedimenti Radicali come sottoprodotto; quando si ottiene una Ruota del destino R, si otterrà anche 1 Sedimento Radicale come sottoprodotto.\n·Indipendentemente dal metodo utilizzato (inclusi ma non limitati a Risveglio, scambio nel negozio, doni di sistema, ecc.), quando lo stesso Risvegliatore SSR viene ottenuto dalla 2ª alla 16ª volta, ogni istanza verrà convertita in 1 Frammento del Risvegliatore corrispondente e 50 Sedimenti Radicali; dalla 17ª volta in poi, i Risvegliatori SSR non limitati verranno convertiti in Frammento Riavvolgimento dell'Anima × 1 e Sedimento Radicale × 150, mentre i Risvegliatori SSR limitati verranno convertiti in Frammento Riavvolgimento dell'Anima × 2 e Sedimento Radicale × 250. Tuttavia, quando si ottengono Risvegliatori o Frammenti di Risvegliatore in eccesso tramite metodi di selezione (inclusi Protoparadiso, Nucleo Riavvolgimento dell'Anima, Orizzonte Prototipo, ecc.) o metodi casuali (inclusi Cattura Sepirot·Eredità Svanita, ecc.), i Sedimenti Radicali non verranno convertiti.\n·Questo Risveglio appartiene al [Risveglio Evento Personaggio]. In tutti i banner [Risveglio Evento Personaggio], il conteggio dei Risvegli garantiti è condiviso e accumulato, ed è monitorato indipendentemente dai conteggi dei Risvegli garantiti degli altri tipi di Risveglio.\n\n"
+  },
+  Summon_153724_Name = {
+    Text = "Risveglio Evento del Personaggio"
+  },
+  Summon_153724_ProbabilityUpDesc = {
+    Text = "<SummonBlue:«Tulu: Re Divino»> Banner con Probabilità Aumentata!"
+  },
+  Summon_153724_RateListTextR = {
+    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
+  },
+  Summon_153724_RateListTextSR = {
+    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
+  },
+  Summon_153724_RateListTextSSR = {
+    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
+  },
+  Summon_153724_ShortDesc = {
+    Text = "Risvegliati del Reame di <SummonBlue:Aequor> Garantiti!"
+  },
+  Summon_153724_Title = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
   Summon_35608_Desc = {
     Text = "Oggetto SR o superiore garantito ogni <SummonPurple:5> Risvegli."
   },
@@ -6791,7 +7049,7 @@ local Text_Summon = readonly({
     Text = "Fiore Immacolato"
   },
   Summon_35610_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_35610_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato in Rate-Up <SummonBlue:Tulu>.\nDurante l'evento, la probabilità di richiamo per il Risveglio SSR a tempo limitato <SummonBlue:Tulu> sarà aumentata.\nAl termine dell'evento, il Risveglio SSR a tempo limitato <SummonBlue:Tulu> apparirà nei richiami evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà inserito nel richiamo permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questo richiamo evento a tempo limitato, tutti i Risvegli o le Ruote del destino utilizzano le probabilità base, ad eccezione di regole speciali come probabilità aumentate e garanzie. Consulta le regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustments]>\nA causa delle meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegli e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o il richiamo di Risvegli o Ruote del destino.\nSi prega di investire le risorse tenendo conto di quanto sopra.\n\n"
@@ -6821,7 +7079,7 @@ local Text_Summon = readonly({
     Text = "Quando le Stelle Brillano"
   },
   Summon_35611_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_35611_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Dark Sea Whispers>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Inno al Sovrano> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Inno al Sovrano> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -6848,7 +7106,7 @@ local Text_Summon = readonly({
     Text = "Sussurri del Mare Oscuro"
   },
   Summon_35612_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_35612_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Il Risveglio Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Rarità Preziosa> gode di un tasso di drop aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Rarità Preziosa> apparirà negli eventi Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consultare le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -6875,7 +7133,7 @@ local Text_Summon = readonly({
     Text = "Mare dell'Epifania"
   },
   Summon_35613_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_35613_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Untainted Hope>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Grazia Attraverso il Dolore> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Grazia Attraverso il Dolore> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -6902,7 +7160,7 @@ local Text_Summon = readonly({
     Text = "Speranza Immacolata"
   },
   Summon_35614_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_35614_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:In Nome della Rosa> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:In Nome della Rosa> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -6935,7 +7193,7 @@ local Text_Summon = readonly({
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonRed:Sumptuous Banquet>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonRed:Sorel> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonRed:Sorel> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_35615_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonRed:Banchetto Sontuoso>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Sorel>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonRed:Banchetto Sontuoso>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Sorel>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n {s1}"
   },
   Summon_35615_Name = {
     Text = "Risveglio Evento del Personaggio"
@@ -6959,7 +7217,7 @@ local Text_Summon = readonly({
     Text = "Sontuoso Banchetto"
   },
   Summon_48887_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_48887_LongDesc1 = {
     Text = "[<SummonOrange:Ethereal Glory>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Nascita Celata> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:Nascita Celata> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -6986,7 +7244,7 @@ local Text_Summon = readonly({
     Text = "Gloria Eterea"
   },
   Summon_48888_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_48888_LongDesc1 = {
     Text = "[<SummonOrange:Primordial Dawn>] L'evento limitato Risveglio Ⅰ della Ruota del destino è disponibile!\nDurante l'evento, la RDD SSR <SummonOrange:Tavola delle Scritture Divine> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7043,7 +7301,7 @@ local Text_Summon = readonly({
     Text = "Araldo della Volontà Divina"
   },
   Summon_48890_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_48890_LongDesc1 = {
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonBlue:Imprisoned Prayers>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonBlue:Murphy> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonBlue:Murphy> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7133,7 +7391,7 @@ local Text_Summon = readonly({
     Text = "Come Me Stesso"
   },
   Summon_54150_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_54150_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Il Risveglio dell'Evento della ruota del destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Divoramento Aberrante> gode di un tasso di rilascio potenziato.\nAd eccezione delle regole speciali (es. potenziamenti del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n"
@@ -7160,7 +7418,7 @@ local Text_Summon = readonly({
     Text = "Miraggio Simbiotico"
   },
   Summon_54151_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_54151_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Il Risveglio dell'Evento della ruota del destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Divoramento Aberrante> gode di un tasso di rilascio potenziato.\nAd eccezione delle regole speciali (es. potenziamenti del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n"
@@ -7187,7 +7445,7 @@ local Text_Summon = readonly({
     Text = "Miraggio Simbiotico"
   },
   Summon_54152_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_54152_LongDesc1 = {
     Text = "[<SummonOrange:Opulent Fervor>] Il Risveglio dell'Evento della ruota del destino limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Editto della Regina> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del destino SSR limitata <SummonOrange:Editto della Regina> apparirà ancora nei Risvegli RdD Limitati 3-9 mesi dopo il suo primo Rate-Up, e entrerà nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione di regole speciali (es. incrementi di probabilità, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7274,7 +7532,7 @@ local Text_Summon = readonly({
     Text = "Signora delle Spine"
   },
   Summon_54155_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_54155_LongDesc1 = {
     Text = "<SummonOrange:Proiezione del Vuoto> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Marionetta dell'Oblio> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -7307,7 +7565,7 @@ local Text_Summon = readonly({
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonOrange:Omnifex Convergence>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonOrange:Tawil> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonOrange:Tawil> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_54156_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonOrange:Convergenza Omnifex>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in Rate-Up corrente <SummonOrange:Tawil>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in Rate-Up selezionato, il prossimo SSR sarà garantito essere l'SSR in Rate-Up del periodo corrente.\nStato attuale: {s2} personaggi consecutivi non in Rate-Up ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per oggetto SR\n3,03% di probabilità per oggetto SSR\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: nessuna conversione avviene quando un Risvegliatore viene ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e drop casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene a [Risveglio Evento Personaggio]:\nIl contatore di pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonOrange:Convergenza Omnifex>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in Rate-Up corrente <SummonOrange:Tawil>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in Rate-Up selezionato, il prossimo SSR sarà garantito essere l'SSR in Rate-Up del periodo corrente.\nStato attuale: {s2} personaggi consecutivi non in Rate-Up ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per oggetto SR\n3,03% di probabilità per oggetto SSR\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: nessuna conversione avviene quando un Risvegliatore viene ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e drop casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene a [Risveglio Evento Personaggio]:\nIl contatore di pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n {s1}"
   },
   Summon_54156_Name = {
     Text = "Risveglio Evento del Personaggio"
@@ -7331,7 +7589,7 @@ local Text_Summon = readonly({
     Text = "Convergenza Omnifex"
   },
   Summon_54157_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_54157_LongDesc1 = {
     Text = "[<SummonOrange:Traverse Silver Gate>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Ruota Invisibile> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:Ruota Invisibile> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7358,7 +7616,7 @@ local Text_Summon = readonly({
     Text = "Attraversare la Porta d'Argento"
   },
   Summon_55875_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_55875_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Untainted Hope>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Grazia Attraverso il Dolore> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Grazia Attraverso il Dolore> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7385,7 +7643,7 @@ local Text_Summon = readonly({
     Text = "Speranza Immacolata"
   },
   Summon_55876_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_55876_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:In Nome della Rosa> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:In Nome della Rosa> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7412,7 +7670,7 @@ local Text_Summon = readonly({
     Text = "Diluvio Cremisi"
   },
   Summon_55877_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_55877_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Il Risveglio Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Rarità Preziosa> gode di un tasso di drop aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Rarità Preziosa> apparirà negli eventi Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consultare le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7439,7 +7697,7 @@ local Text_Summon = readonly({
     Text = "Mare dell'Epifania"
   },
   Summon_55878_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_55878_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Dark Sea Whispers>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Inno al Sovrano> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Inno al Sovrano> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7466,7 +7724,7 @@ local Text_Summon = readonly({
     Text = "Sussurri del Mare Oscuro"
   },
   Summon_55879_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_55879_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Untainted Hope>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Grazia Attraverso il Dolore> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Grazia Attraverso il Dolore> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7493,7 +7751,7 @@ local Text_Summon = readonly({
     Text = "Speranza Immacolata"
   },
   Summon_55880_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_55880_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:In Nome della Rosa> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:In Nome della Rosa> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7520,7 +7778,7 @@ local Text_Summon = readonly({
     Text = "Diluvio Cremisi"
   },
   Summon_55881_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_55881_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Il Risveglio Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Rarità Preziosa> gode di un tasso di drop aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Rarità Preziosa> apparirà negli eventi Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consultare le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7547,7 +7805,7 @@ local Text_Summon = readonly({
     Text = "Mare dell'Epifania"
   },
   Summon_55882_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_55882_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Dark Sea Whispers>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Inno al Sovrano> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Inno al Sovrano> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7604,7 +7862,7 @@ local Text_Summon = readonly({
     Text = "Fiore Immacolato"
   },
   Summon_55884_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_55884_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato in Rate-Up <SummonBlue:Tulu>.\nDurante l'evento, la probabilità di richiamo per il Risveglio SSR a tempo limitato <SummonBlue:Tulu> sarà aumentata.\nAl termine dell'evento, il Risveglio SSR a tempo limitato <SummonBlue:Tulu> apparirà nei richiami evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà inserito nel richiamo permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questo richiamo evento a tempo limitato, tutti i Risvegli o le Ruote del destino utilizzano le probabilità base, ad eccezione di regole speciali come probabilità aumentate e garanzie. Consulta le regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustments]>\nA causa delle meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegli e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o il richiamo di Risvegli o Ruote del destino.\nSi prega di investire le risorse tenendo conto di quanto sopra.\n\n"
@@ -7670,7 +7928,7 @@ local Text_Summon = readonly({
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonRed:Sumptuous Banquet>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonRed:Sorel> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonRed:Sorel> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_55886_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonOrange:Fiore Immacolato>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonOrange:Lily>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+    Text = "<Title:[Oggetto SSR]>\nNel [<SummonRed:Banchetto Sontuoso>] Risveglio Evento Personaggio a tempo limitato, la probabilità base di ottenere un oggetto SSR è del 3.03%, la probabilità complessiva (inclusa la garanzia) è del 5.02%. Tutti gli oggetti SSR ottenuti sono Risvegliatori; entro un massimo di 30 risvegli, otterrai sicuramente un Risvegliatore SSR tramite la garanzia.\n· Quando ottieni un Risvegliatore SSR tramite il risveglio, c'è una probabilità del 33.33% che sia il Risvegliatore SSR rate-up di questo periodo, <SummonRed:Sorel>.\n· Se per 2 risvegli consecutivi il Risvegliatore SSR ottenuto non è il personaggio rate-up di questo periodo, il prossimo personaggio SSR ottenuto tramite il risveglio sarà sicuramente il personaggio rate-up di questo periodo. {s1}\n· Attualmente hai ottenuto personaggi non rate-up per {s2} volte consecutive. {s3}\n\n<Title:[Oggetto SR]>\nNel [<SummonRed:Banchetto Sontuoso>] Risveglio Evento Personaggio, la probabilità base di ottenere un oggetto SR è del 15.85%, la probabilità complessiva (inclusa la garanzia) è del 25.00%. Tutti gli oggetti SR di questo risveglio sono Ruota del destino.\n· Entro un massimo di 5 risvegli, otterrai sicuramente un oggetto SR o superiore tramite la garanzia. La probabilità di ottenere un oggetto SR tramite la garanzia è del 96.97%, mentre la probabilità di ottenere un oggetto SSR è del 3.03%.\n\n<Title:[Note speciali]>\n· Quando ottieni una Ruota del destino SR tramite il risveglio, otterrai anche 5 Sedimento Radicale come sottoprodotto; quando ottieni una Ruota del destino R, otterrai anche 1 Sedimento Radicale come sottoprodotto.\n· Indipendentemente dal metodo (inclusi ma non limitati a risveglio, scambio nel negozio, regali di sistema, ecc.), dalla 2ª alla 16ª volta che ottieni lo stesso Risvegliatore SSR, ogni volta verrà convertito in 1 Frammento del Risvegliatore corrispondente e 50 Sedimento Radicale. Dalla 17ª volta in poi, i Risvegliatori SSR non limitati verranno convertiti in \"Frammento Riavvolgi Anima\" × 1 e \"Sedimento Radicale\" × 150, mentre i Risvegliatori SSR limitati verranno convertiti in \"Frammento Riavvolgi Anima\" × 2 e \"Sedimento Radicale\" × 250. Tuttavia, quando ottieni Risvegliatori o Frammenti di Risvegliatore in eccedenza tramite metodi a scelta (inclusi Protoparadiso, Nucleo Riavvolgimento Anima, Orizzonte prototipo, ecc.) e metodi casuali (inclusa Cattura di Sepirot · Eredità Sbiadita, ecc.), non verranno convertiti in Sedimento Radicale.\n· Questo risveglio appartiene a [Risveglio Evento Personaggio]. In qualsiasi [Risveglio Evento Personaggio], i contatori di garanzia del risveglio verranno accumulati congiuntamente e conteggiati in modo indipendente rispetto agli altri tipi di risveglio.\n\n"
   },
   Summon_55886_Name = {
     Text = "Risveglio Evento del Personaggio"
@@ -7724,7 +7982,7 @@ local Text_Summon = readonly({
     Text = "Invio dell'Anima"
   },
   Summon_55888_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_55888_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato in Rate-Up <SummonBlue:Tulu>.\nDurante l'evento, la probabilità di richiamo per il Risveglio SSR a tempo limitato <SummonBlue:Tulu> sarà aumentata.\nAl termine dell'evento, il Risveglio SSR a tempo limitato <SummonBlue:Tulu> apparirà nei richiami evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà inserito nel richiamo permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questo richiamo evento a tempo limitato, tutti i Risvegli o le Ruote del destino utilizzano le probabilità base, ad eccezione di regole speciali come probabilità aumentate e garanzie. Consulta le regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustments]>\nA causa delle meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegli e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o il richiamo di Risvegli o Ruote del destino.\nSi prega di investire le risorse tenendo conto di quanto sopra.\n\n"
@@ -7760,7 +8018,7 @@ local Text_Summon = readonly({
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonRed:Sumptuous Banquet>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonRed:Sorel> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonRed:Sorel> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_55889_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonOrange:Fiore Immacolato>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonOrange:Lily>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+    Text = "<Title:[Oggetto SSR]>\nNel [<SummonRed:Banchetto Sontuoso>] Risveglio Evento Personaggio a tempo limitato, la probabilità base di ottenere un oggetto SSR è del 3.03%, la probabilità complessiva (inclusa la garanzia) è del 5.02%. Tutti gli oggetti SSR ottenuti sono Risvegliatori; entro un massimo di 30 risvegli, otterrai sicuramente un Risvegliatore SSR tramite la garanzia.\n· Quando ottieni un Risvegliatore SSR tramite il risveglio, c'è una probabilità del 33.33% che sia il Risvegliatore SSR rate-up di questo periodo, <SummonRed:Sorel>.\n· Se per 2 risvegli consecutivi il Risvegliatore SSR ottenuto non è il personaggio rate-up di questo periodo, il prossimo personaggio SSR ottenuto tramite il risveglio sarà sicuramente il personaggio rate-up di questo periodo. {s1}\n· Attualmente hai ottenuto personaggi non rate-up per {s2} volte consecutive. {s3}\n\n<Title:[Oggetto SR]>\nNel [<SummonRed:Banchetto Sontuoso>] Risveglio Evento Personaggio, la probabilità base di ottenere un oggetto SR è del 15.85%, la probabilità complessiva (inclusa la garanzia) è del 25.00%. Tutti gli oggetti SR di questo risveglio sono Ruota del destino.\n· Entro un massimo di 5 risvegli, otterrai sicuramente un oggetto SR o superiore tramite la garanzia. La probabilità di ottenere un oggetto SR tramite la garanzia è del 96.97%, mentre la probabilità di ottenere un oggetto SSR è del 3.03%.\n\n<Title:[Note speciali]>\n· Quando ottieni una Ruota del destino SR tramite il risveglio, otterrai anche 5 Sedimento Radicale come sottoprodotto; quando ottieni una Ruota del destino R, otterrai anche 1 Sedimento Radicale come sottoprodotto.\n· Indipendentemente dal metodo (inclusi ma non limitati a risveglio, scambio nel negozio, regali di sistema, ecc.), dalla 2ª alla 16ª volta che ottieni lo stesso Risvegliatore SSR, ogni volta verrà convertito in 1 Frammento del Risvegliatore corrispondente e 50 Sedimento Radicale. Dalla 17ª volta in poi, i Risvegliatori SSR non limitati verranno convertiti in \"Frammento Riavvolgi Anima\" × 1 e \"Sedimento Radicale\" × 150, mentre i Risvegliatori SSR limitati verranno convertiti in \"Frammento Riavvolgi Anima\" × 2 e \"Sedimento Radicale\" × 250. Tuttavia, quando ottieni Risvegliatori o Frammenti di Risvegliatore in eccedenza tramite metodi a scelta (inclusi Protoparadiso, Nucleo Riavvolgimento Anima, Orizzonte prototipo, ecc.) e metodi casuali (inclusa Cattura di Sepirot · Eredità Sbiadita, ecc.), non verranno convertiti in Sedimento Radicale.\n· Questo risveglio appartiene a [Risveglio Evento Personaggio]. In qualsiasi [Risveglio Evento Personaggio], i contatori di garanzia del risveglio verranno accumulati congiuntamente e conteggiati in modo indipendente rispetto agli altri tipi di risveglio.\n\n"
   },
   Summon_55889_Name = {
     Text = "Risveglio Evento del Personaggio"
@@ -7814,7 +8072,7 @@ local Text_Summon = readonly({
     Text = "Invio dell'Anima"
   },
   Summon_65250_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_65250_LongDesc1 = {
     Text = "[<SummonBlue:Abyssal Descent>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato con probabilità aumentata <SummonBlue:Miryam>.\nDurante l'evento, la probabilità di richiamo per il Risveglio SSR a tempo limitato <SummonBlue:Miryam> sarà aumentata.\nAl termine dell'evento, il Risveglio SSR a tempo limitato <SummonBlue:Miryam> apparirà nei richiami evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo aumento di probabilità e sarà inserito nel richiamo permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questo richiamo evento a tempo limitato, tutti i Risvegli e le Ruote del destino utilizzano le probabilità base, ad eccezione di regole speciali come probabilità aumentate e garanzie. Consulta le regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustments]>\nA causa delle meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegli e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o il richiamo di Risvegli e Ruote del destino.\nSi prega di investire le risorse con questa consapevolezza.\n\n"
@@ -7844,7 +8102,7 @@ local Text_Summon = readonly({
     Text = "Discesa Abissale"
   },
   Summon_65251_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_65251_LongDesc1 = {
     Text = "[<SummonOrange:Celestial Decree>] Il Risveglio Ⅰ dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Potere dei Devoti> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a tempo limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7901,7 +8159,7 @@ local Text_Summon = readonly({
     Text = "Ad Matrem Vocatus"
   },
   Summon_66906_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66906_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Lex Ontis>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Nutrimento Misericordioso> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Nutrimento Misericordioso> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7926,7 +8184,7 @@ local Text_Summon = readonly({
   },
   Summon_66906_Title = {Text = "Lex Ontis"},
   Summon_66910_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66910_LongDesc1 = {
     Text = "[<SummonOrange:Sanguine Downpour>] Il Risveglio dell'Evento della Ruota del Destino in edizione limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:\"Annegare nel Cremisi\"> gode di un tasso di rilascio aumentato.\nDopo la fine dell'evento, la Ruota del Destino SSR limitata <SummonOrange:\"Annegare nel Cremisi\"> apparirà comunque nei Risvegli RdD Limitati da 3 a 9 mesi dopo il suo primo Rate-Up, e entrerà nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 bonus Silver).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7953,7 +8211,7 @@ local Text_Summon = readonly({
     Text = "Acquazzone Sanguigno"
   },
   Summon_66911_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66911_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Lex Ontis>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Nutrimento Misericordioso> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Nutrimento Misericordioso> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -7978,7 +8236,7 @@ local Text_Summon = readonly({
   },
   Summon_66911_Title = {Text = "Lex Ontis"},
   Summon_66912_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66912_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Il Risveglio dell'Evento della ruota del destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Divoramento Aberrante> gode di un tasso di rilascio potenziato.\nAd eccezione delle regole speciali (es. potenziamenti del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n"
@@ -8005,7 +8263,7 @@ local Text_Summon = readonly({
     Text = "Miraggio Simbiotico"
   },
   Summon_66913_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66913_LongDesc1 = {
     Text = "[<SummonOrange:Primordial Dawn>] L'evento limitato Risveglio Ⅰ della Ruota del destino è disponibile!\nDurante l'evento, la RDD SSR <SummonOrange:Tavola delle Scritture Divine> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8032,7 +8290,7 @@ local Text_Summon = readonly({
     Text = "Alba Primordiale"
   },
   Summon_66914_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66914_LongDesc1 = {
     Text = "[<SummonOrange:Opulent Fervor>] Il Risveglio dell'Evento della ruota del destino limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Editto della Regina> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del destino SSR limitata <SummonOrange:Editto della Regina> apparirà ancora nei Risvegli RdD Limitati 3-9 mesi dopo il suo primo Rate-Up, e entrerà nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione di regole speciali (es. incrementi di probabilità, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8059,7 +8317,7 @@ local Text_Summon = readonly({
     Text = "Fervore Opulento"
   },
   Summon_66915_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66915_LongDesc1 = {
     Text = "[<SummonOrange:Profane Anthem>] L'Evento di Risveglio della Ruota del Destino in edizione limitata è disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonOrange:\"Requiem Eterno\"> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR limitata <SummonOrange:\"Requiem Eterno\"> continuerà ad apparire nei Risvegli della Ruota del Destino limitati per 3-9 mesi dopo il suo primo potenziamento, e verrà inserita nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione delle regole speciali (es. potenziamenti del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8086,7 +8344,7 @@ local Text_Summon = readonly({
     Text = "Inno Profano"
   },
   Summon_66916_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66916_LongDesc1 = {
     Text = "Il Risveglio Evento della Ruota del destino limitato [<SummonOrange:Night of Triumph>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Ora della Fortuna> gode di un tasso di rilascio aumentato.\nAd eccezione di regole speciali (es. tassi aumentati, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8113,7 +8371,7 @@ local Text_Summon = readonly({
     Text = "Notte del Trionfo"
   },
   Summon_66917_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66917_LongDesc1 = {
     Text = "[<SummonOrange:Last Petal Falls>] Il Risveglio Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonOrange:\"L'Ultimo Verso\"> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, la Ruota del Destino SSR a tempo limitato <SummonOrange:\"L'Ultimo Verso\"> continuerà ad apparire nei Risvegli della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il primo tasso aumentato, e sarà inserita nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione di regole speciali (es. tassi aumentati, garanzie), tutti i premi utilizzano le probabilità base. Consultare le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8140,7 +8398,7 @@ local Text_Summon = readonly({
     Text = "L'Ultimo Petalo Cade"
   },
   Summon_66918_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66918_LongDesc1 = {
     Text = "[<SummonOrange:Celestial Decree>] Il Risveglio Ⅰ dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Potere dei Devoti> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a tempo limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8197,7 +8455,7 @@ local Text_Summon = readonly({
     Text = "Bestia Vendicativa"
   },
   Summon_66920_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_66920_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato in Rate-Up <SummonBlue:Tulu>.\nDurante l'evento, la probabilità di richiamo per il Risveglio SSR a tempo limitato <SummonBlue:Tulu> sarà aumentata.\nAl termine dell'evento, il Risveglio SSR a tempo limitato <SummonBlue:Tulu> apparirà nei richiami evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà inserito nel richiamo permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questo richiamo evento a tempo limitato, tutti i Risvegli o le Ruote del destino utilizzano le probabilità base, ad eccezione di regole speciali come probabilità aumentate e garanzie. Consulta le regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustments]>\nA causa delle meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegli e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o il richiamo di Risvegli o Ruote del destino.\nSi prega di investire le risorse tenendo conto di quanto sopra.\n\n"
@@ -8263,7 +8521,7 @@ local Text_Summon = readonly({
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonRed:Sumptuous Banquet>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonRed:Sorel> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonRed:Sorel> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_66922_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonOrange:Fiore Immacolato>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonOrange:Lily>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+    Text = "<Title:[Oggetto SSR]>\nNel [<SummonRed:Banchetto Sontuoso>] Risveglio Evento Personaggio a tempo limitato, la probabilità base di ottenere un oggetto SSR è del 3.03%, la probabilità complessiva (inclusa la garanzia) è del 5.02%. Tutti gli oggetti SSR ottenuti sono Risvegliatori; entro un massimo di 30 risvegli, otterrai sicuramente un Risvegliatore SSR tramite la garanzia.\n· Quando ottieni un Risvegliatore SSR tramite il risveglio, c'è una probabilità del 33.33% che sia il Risvegliatore SSR rate-up di questo periodo, <SummonRed:Sorel>.\n· Se per 2 risvegli consecutivi il Risvegliatore SSR ottenuto non è il personaggio rate-up di questo periodo, il prossimo personaggio SSR ottenuto tramite il risveglio sarà sicuramente il personaggio rate-up di questo periodo. {s1}\n· Attualmente hai ottenuto personaggi non rate-up per {s2} volte consecutive. {s3}\n\n<Title:[Oggetto SR]>\nNel [<SummonRed:Banchetto Sontuoso>] Risveglio Evento Personaggio, la probabilità base di ottenere un oggetto SR è del 15.85%, la probabilità complessiva (inclusa la garanzia) è del 25.00%. Tutti gli oggetti SR di questo risveglio sono Ruota del destino.\n· Entro un massimo di 5 risvegli, otterrai sicuramente un oggetto SR o superiore tramite la garanzia. La probabilità di ottenere un oggetto SR tramite la garanzia è del 96.97%, mentre la probabilità di ottenere un oggetto SSR è del 3.03%.\n\n<Title:[Note speciali]>\n· Quando ottieni una Ruota del destino SR tramite il risveglio, otterrai anche 5 Sedimento Radicale come sottoprodotto; quando ottieni una Ruota del destino R, otterrai anche 1 Sedimento Radicale come sottoprodotto.\n· Indipendentemente dal metodo (inclusi ma non limitati a risveglio, scambio nel negozio, regali di sistema, ecc.), dalla 2ª alla 16ª volta che ottieni lo stesso Risvegliatore SSR, ogni volta verrà convertito in 1 Frammento del Risvegliatore corrispondente e 50 Sedimento Radicale. Dalla 17ª volta in poi, i Risvegliatori SSR non limitati verranno convertiti in \"Frammento Riavvolgi Anima\" × 1 e \"Sedimento Radicale\" × 150, mentre i Risvegliatori SSR limitati verranno convertiti in \"Frammento Riavvolgi Anima\" × 2 e \"Sedimento Radicale\" × 250. Tuttavia, quando ottieni Risvegliatori o Frammenti di Risvegliatore in eccedenza tramite metodi a scelta (inclusi Protoparadiso, Nucleo Riavvolgimento Anima, Orizzonte prototipo, ecc.) e metodi casuali (inclusa Cattura di Sepirot · Eredità Sbiadita, ecc.), non verranno convertiti in Sedimento Radicale.\n· Questo risveglio appartiene a [Risveglio Evento Personaggio]. In qualsiasi [Risveglio Evento Personaggio], i contatori di garanzia del risveglio verranno accumulati congiuntamente e conteggiati in modo indipendente rispetto agli altri tipi di risveglio.\n\n"
   },
   Summon_66922_Name = {
     Text = "Risveglio Evento del Personaggio"
@@ -8287,7 +8545,7 @@ local Text_Summon = readonly({
     Text = "Sontuoso Banchetto"
   },
   Summon_66923_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_66923_LongDesc1 = {
     Text = "[<SummonBlue:Abyssal Descent>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato con probabilità aumentata <SummonBlue:Miryam>.\nDurante l'evento, la probabilità di richiamo per il Risveglio SSR a tempo limitato <SummonBlue:Miryam> sarà aumentata.\nAl termine dell'evento, il Risveglio SSR a tempo limitato <SummonBlue:Miryam> apparirà nei richiami evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo aumento di probabilità e sarà inserito nel richiamo permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questo richiamo evento a tempo limitato, tutti i Risvegli e le Ruote del destino utilizzano le probabilità base, ad eccezione di regole speciali come probabilità aumentate e garanzie. Consulta le regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustments]>\nA causa delle meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegli e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o il richiamo di Risvegli e Ruote del destino.\nSi prega di investire le risorse con questa consapevolezza.\n\n"
@@ -8437,7 +8695,7 @@ local Text_Summon = readonly({
     Text = "Fiore Immacolato"
   },
   Summon_66928_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_66928_LongDesc1 = {
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonBlue:Imprisoned Prayers>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonBlue:Murphy> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonBlue:Murphy> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8467,7 +8725,7 @@ local Text_Summon = readonly({
     Text = "Voto Incatenato"
   },
   Summon_66929_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66929_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Il Risveglio Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Rarità Preziosa> gode di un tasso di drop aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Rarità Preziosa> apparirà negli eventi Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consultare le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8494,7 +8752,7 @@ local Text_Summon = readonly({
     Text = "Mare dell'Epifania"
   },
   Summon_66930_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66930_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:In Nome della Rosa> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:In Nome della Rosa> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8521,7 +8779,7 @@ local Text_Summon = readonly({
     Text = "Diluvio Cremisi"
   },
   Summon_66931_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66931_LongDesc1 = {
     Text = "[<SummonOrange:Sanguine Downpour>] Il Risveglio dell'Evento della Ruota del Destino in edizione limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:\"Annegare nel Cremisi\"> gode di un tasso di rilascio aumentato.\nDopo la fine dell'evento, la Ruota del Destino SSR limitata <SummonOrange:\"Annegare nel Cremisi\"> apparirà comunque nei Risvegli RdD Limitati da 3 a 9 mesi dopo il suo primo Rate-Up, e entrerà nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 bonus Silver).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8548,7 +8806,7 @@ local Text_Summon = readonly({
     Text = "Acquazzone Sanguigno"
   },
   Summon_66932_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66932_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Dark Sea Whispers>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Inno al Sovrano> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Inno al Sovrano> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8575,7 +8833,7 @@ local Text_Summon = readonly({
     Text = "Sussurri del Mare Oscuro"
   },
   Summon_66933_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66933_LongDesc1 = {
     Text = "Il Risveglio Evento della Ruota del destino limitato [<SummonOrange:Night of Triumph>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Ora della Fortuna> gode di un tasso di rilascio aumentato.\nAd eccezione di regole speciali (es. tassi aumentati, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8602,7 +8860,7 @@ local Text_Summon = readonly({
     Text = "Notte del Trionfo"
   },
   Summon_66934_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66934_LongDesc1 = {
     Text = "[<SummonOrange:Profane Anthem>] L'Evento di Risveglio della Ruota del Destino in edizione limitata è disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonOrange:\"Requiem Eterno\"> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR limitata <SummonOrange:\"Requiem Eterno\"> continuerà ad apparire nei Risvegli della Ruota del Destino limitati per 3-9 mesi dopo il suo primo potenziamento, e verrà inserita nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione delle regole speciali (es. potenziamenti del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8629,7 +8887,7 @@ local Text_Summon = readonly({
     Text = "Inno Profano"
   },
   Summon_66935_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66935_LongDesc1 = {
     Text = "[<SummonOrange:Celestial Decree>] Il Risveglio Ⅰ dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Potere dei Devoti> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a tempo limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8656,7 +8914,7 @@ local Text_Summon = readonly({
     Text = "Decreto Celeste"
   },
   Summon_66936_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66936_LongDesc1 = {
     Text = "[<SummonOrange:Last Petal Falls>] Il Risveglio Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonOrange:\"L'Ultimo Verso\"> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, la Ruota del Destino SSR a tempo limitato <SummonOrange:\"L'Ultimo Verso\"> continuerà ad apparire nei Risvegli della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il primo tasso aumentato, e sarà inserita nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione di regole speciali (es. tassi aumentati, garanzie), tutti i premi utilizzano le probabilità base. Consultare le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8683,7 +8941,7 @@ local Text_Summon = readonly({
     Text = "L'Ultimo Petalo Cade"
   },
   Summon_66937_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66937_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Untainted Hope>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Grazia Attraverso il Dolore> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Grazia Attraverso il Dolore> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8710,7 +8968,7 @@ local Text_Summon = readonly({
     Text = "Speranza Immacolata"
   },
   Summon_66938_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66938_LongDesc1 = {
     Text = "[<SummonOrange:Ethereal Glory>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Nascita Celata> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:Nascita Celata> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -8773,7 +9031,7 @@ local Text_Summon = readonly({
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonRed:Sumptuous Banquet>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonRed:Sorel> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonRed:Sorel> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_66940_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonOrange:Fiore Immacolato>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonOrange:Lily>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+    Text = "<Title:[Oggetto SSR]>\nNel [<SummonRed:Banchetto Sontuoso>] Risveglio Evento Personaggio a tempo limitato, la probabilità base di ottenere un oggetto SSR è del 3.03%, la probabilità complessiva (inclusa la garanzia) è del 5.02%. Tutti gli oggetti SSR ottenuti sono Risvegliatori; entro un massimo di 30 risvegli, otterrai sicuramente un Risvegliatore SSR tramite la garanzia.\n· Quando ottieni un Risvegliatore SSR tramite il risveglio, c'è una probabilità del 33.33% che sia il Risvegliatore SSR rate-up di questo periodo, <SummonRed:Sorel>.\n· Se per 2 risvegli consecutivi il Risvegliatore SSR ottenuto non è il personaggio rate-up di questo periodo, il prossimo personaggio SSR ottenuto tramite il risveglio sarà sicuramente il personaggio rate-up di questo periodo. {s1}\n· Attualmente hai ottenuto personaggi non rate-up per {s2} volte consecutive. {s3}\n\n<Title:[Oggetto SR]>\nNel [<SummonRed:Banchetto Sontuoso>] Risveglio Evento Personaggio, la probabilità base di ottenere un oggetto SR è del 15.85%, la probabilità complessiva (inclusa la garanzia) è del 25.00%. Tutti gli oggetti SR di questo risveglio sono Ruota del destino.\n· Entro un massimo di 5 risvegli, otterrai sicuramente un oggetto SR o superiore tramite la garanzia. La probabilità di ottenere un oggetto SR tramite la garanzia è del 96.97%, mentre la probabilità di ottenere un oggetto SSR è del 3.03%.\n\n<Title:[Note speciali]>\n· Quando ottieni una Ruota del destino SR tramite il risveglio, otterrai anche 5 Sedimento Radicale come sottoprodotto; quando ottieni una Ruota del destino R, otterrai anche 1 Sedimento Radicale come sottoprodotto.\n· Indipendentemente dal metodo (inclusi ma non limitati a risveglio, scambio nel negozio, regali di sistema, ecc.), dalla 2ª alla 16ª volta che ottieni lo stesso Risvegliatore SSR, ogni volta verrà convertito in 1 Frammento del Risvegliatore corrispondente e 50 Sedimento Radicale. Dalla 17ª volta in poi, i Risvegliatori SSR non limitati verranno convertiti in \"Frammento Riavvolgi Anima\" × 1 e \"Sedimento Radicale\" × 150, mentre i Risvegliatori SSR limitati verranno convertiti in \"Frammento Riavvolgi Anima\" × 2 e \"Sedimento Radicale\" × 250. Tuttavia, quando ottieni Risvegliatori o Frammenti di Risvegliatore in eccedenza tramite metodi a scelta (inclusi Protoparadiso, Nucleo Riavvolgimento Anima, Orizzonte prototipo, ecc.) e metodi casuali (inclusa Cattura di Sepirot · Eredità Sbiadita, ecc.), non verranno convertiti in Sedimento Radicale.\n· Questo risveglio appartiene a [Risveglio Evento Personaggio]. In qualsiasi [Risveglio Evento Personaggio], i contatori di garanzia del risveglio verranno accumulati congiuntamente e conteggiati in modo indipendente rispetto agli altri tipi di risveglio.\n\n"
   },
   Summon_66940_Name = {
     Text = "Risveglio Evento del Personaggio"
@@ -8797,7 +9055,7 @@ local Text_Summon = readonly({
     Text = "Sontuoso Banchetto"
   },
   Summon_66941_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_66941_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato in Rate-Up <SummonBlue:Tulu>.\nDurante l'evento, la probabilità di richiamo per il Risveglio SSR a tempo limitato <SummonBlue:Tulu> sarà aumentata.\nAl termine dell'evento, il Risveglio SSR a tempo limitato <SummonBlue:Tulu> apparirà nei richiami evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà inserito nel richiamo permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questo richiamo evento a tempo limitato, tutti i Risvegli o le Ruote del destino utilizzano le probabilità base, ad eccezione di regole speciali come probabilità aumentate e garanzie. Consulta le regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustments]>\nA causa delle meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegli e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o il richiamo di Risvegli o Ruote del destino.\nSi prega di investire le risorse tenendo conto di quanto sopra.\n\n"
@@ -8917,7 +9175,7 @@ local Text_Summon = readonly({
     Text = "Fiore Immacolato"
   },
   Summon_66945_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_66945_LongDesc1 = {
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonBlue:Imprisoned Prayers>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonBlue:Murphy> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonBlue:Murphy> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9067,7 +9325,7 @@ local Text_Summon = readonly({
     Text = "Carta in Cenere"
   },
   Summon_66950_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_66950_LongDesc1 = {
     Text = "[<SummonBlue:Abyssal Descent>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato con probabilità aumentata <SummonBlue:Miryam>.\nDurante l'evento, la probabilità di richiamo per il Risveglio SSR a tempo limitato <SummonBlue:Miryam> sarà aumentata.\nAl termine dell'evento, il Risveglio SSR a tempo limitato <SummonBlue:Miryam> apparirà nei richiami evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo aumento di probabilità e sarà inserito nel richiamo permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questo richiamo evento a tempo limitato, tutti i Risvegli e le Ruote del destino utilizzano le probabilità base, ad eccezione di regole speciali come probabilità aumentate e garanzie. Consulta le regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustments]>\nA causa delle meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegli e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o il richiamo di Risvegli e Ruote del destino.\nSi prega di investire le risorse con questa consapevolezza.\n\n"
@@ -9277,7 +9535,7 @@ local Text_Summon = readonly({
     Text = "Come Me Stesso"
   },
   Summon_66957_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66957_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Untainted Hope>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Grazia Attraverso il Dolore> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Grazia Attraverso il Dolore> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9304,7 +9562,7 @@ local Text_Summon = readonly({
     Text = "Speranza Immacolata"
   },
   Summon_66958_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66958_LongDesc1 = {
     Text = "[<SummonOrange:Ethereal Glory>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Nascita Celata> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:Nascita Celata> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9331,7 +9589,7 @@ local Text_Summon = readonly({
     Text = "Gloria Eterea"
   },
   Summon_66959_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66959_LongDesc1 = {
     Text = "[<SummonOrange:Opulent Fervor>] Il Risveglio dell'Evento della ruota del destino limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Editto della Regina> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del destino SSR limitata <SummonOrange:Editto della Regina> apparirà ancora nei Risvegli RdD Limitati 3-9 mesi dopo il suo primo Rate-Up, e entrerà nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione di regole speciali (es. incrementi di probabilità, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9358,7 +9616,7 @@ local Text_Summon = readonly({
     Text = "Fervore Opulento"
   },
   Summon_66960_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66960_LongDesc1 = {
     Text = "[<SummonOrange:Primordial Dawn>] L'evento limitato Risveglio Ⅰ della Ruota del destino è disponibile!\nDurante l'evento, la RDD SSR <SummonOrange:Tavola delle Scritture Divine> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9385,7 +9643,7 @@ local Text_Summon = readonly({
     Text = "Alba Primordiale"
   },
   Summon_66961_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66961_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Dark Sea Whispers>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Inno al Sovrano> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Inno al Sovrano> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9412,7 +9670,7 @@ local Text_Summon = readonly({
     Text = "Sussurri del Mare Oscuro"
   },
   Summon_66962_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66962_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Il Risveglio Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Rarità Preziosa> gode di un tasso di drop aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Rarità Preziosa> apparirà negli eventi Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consultare le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9439,7 +9697,7 @@ local Text_Summon = readonly({
     Text = "Mare dell'Epifania"
   },
   Summon_66963_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66963_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:In Nome della Rosa> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:In Nome della Rosa> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9466,7 +9724,7 @@ local Text_Summon = readonly({
     Text = "Diluvio Cremisi"
   },
   Summon_66964_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66964_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Il Risveglio dell'Evento della ruota del destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Divoramento Aberrante> gode di un tasso di rilascio potenziato.\nAd eccezione delle regole speciali (es. potenziamenti del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n"
@@ -9493,7 +9751,7 @@ local Text_Summon = readonly({
     Text = "Miraggio Simbiotico"
   },
   Summon_66965_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_66965_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Lex Ontis>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Nutrimento Misericordioso> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Nutrimento Misericordioso> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9518,7 +9776,7 @@ local Text_Summon = readonly({
   },
   Summon_66965_Title = {Text = "Lex Ontis"},
   Summon_67712_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_67712_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono richiamare il personaggio a tempo limitato in Rate-Up <SummonBlue:Tulu>.\nDurante l'evento, la probabilità di richiamo per il Risveglio SSR a tempo limitato <SummonBlue:Tulu> sarà aumentata.\nAl termine dell'evento, il Risveglio SSR a tempo limitato <SummonBlue:Tulu> apparirà nei richiami evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà inserito nel richiamo permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questo richiamo evento a tempo limitato, tutti i Risvegli o le Ruote del destino utilizzano le probabilità base, ad eccezione di regole speciali come probabilità aumentate e garanzie. Consulta le regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustments]>\nA causa delle meccaniche di gioco uniche, le regolazioni dell'equilibrio potrebbero indebolire o potenziare gli effetti dei Risvegli e delle Ruote del destino per garantire divertimento ed equità.\nIn caso di indebolimento, una funzione di ripristino a tempo limitato consentirà la riallocazione delle risorse per lo sviluppo o il richiamo di Risvegli o Ruote del destino.\nSi prega di investire le risorse tenendo conto di quanto sopra.\n\n"
@@ -9548,7 +9806,7 @@ local Text_Summon = readonly({
     Text = "Quando le Stelle Brillano"
   },
   Summon_67713_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_67713_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Dark Sea Whispers>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Inno al Sovrano> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Inno al Sovrano> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9575,7 +9833,7 @@ local Text_Summon = readonly({
     Text = "Sussurri del Mare Oscuro"
   },
   Summon_71220_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_71220_LongDesc1 = {
     Text = "[<SummonOrange:Ethereal Glory>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Nascita Celata> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:Nascita Celata> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9602,7 +9860,7 @@ local Text_Summon = readonly({
     Text = "Gloria Eterea"
   },
   Summon_71221_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_71221_LongDesc1 = {
     Text = "[<SummonOrange:Primordial Dawn>] L'evento limitato Risveglio Ⅰ della Ruota del destino è disponibile!\nDurante l'evento, la RDD SSR <SummonOrange:Tavola delle Scritture Divine> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9629,7 +9887,7 @@ local Text_Summon = readonly({
     Text = "Alba Primordiale"
   },
   Summon_71222_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_71222_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:In Nome della Rosa> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR <SummonOrange:In Nome della Rosa> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9656,7 +9914,7 @@ local Text_Summon = readonly({
     Text = "Diluvio Cremisi"
   },
   Summon_71223_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_71223_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Il Risveglio Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Rarità Preziosa> gode di un tasso di drop aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Rarità Preziosa> apparirà negli eventi Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consultare le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9683,7 +9941,7 @@ local Text_Summon = readonly({
     Text = "Mare dell'Epifania"
   },
   Summon_71224_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_71224_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Untainted Hope>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Grazia Attraverso il Dolore> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Grazia Attraverso il Dolore> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9746,7 +10004,7 @@ local Text_Summon = readonly({
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonRed:Sumptuous Banquet>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonRed:Sorel> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonRed:Sorel> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
   },
   Summon_71226_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonRed:Banchetto Sontuoso>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Sorel>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
+    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio Limitato [<SummonRed:Banchetto Sontuoso>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Sorel>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza consecutivi ottenuti. {s3}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio Evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per un oggetto SR\n3,03% di probabilità per un oggetto SSR\n\n<Title:[Note Speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copie: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: Nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-Selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e Drop Casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene al [Risveglio Evento Personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risveglio Evento Personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n {s1}"
   },
   Summon_71226_Name = {
     Text = "Risveglio Evento del Personaggio"
@@ -9800,7 +10058,7 @@ local Text_Summon = readonly({
     Text = "Invio dell'Anima"
   },
   Summon_71228_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_71228_LongDesc1 = {
     Text = "Il Risveglio Evento del Personaggio limitato [<SummonBlue:Imprisoned Prayers>] è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonBlue:Murphy> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, il Risvegliatore SSR limitato <SummonBlue:Murphy> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up e sarà aggiunto all'evocazione personaggio permanente [Realms Research] circa un anno dopo.\nAd eccezione di regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9860,7 +10118,7 @@ local Text_Summon = readonly({
     Text = "Araldo della Volontà Divina"
   },
   Summon_74367_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_74367_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Il Risveglio Evento del Personaggio limitato è disponibile!\nDurante l'evento, il Risvegliatore SSR <SummonBlue:Corposant> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -9949,36 +10207,6 @@ local Text_Summon = readonly({
   Summon_77953_Title = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
-  Summon_77955_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
-  },
-  Summon_77955_LongDesc1 = {
-    Text = "[<SummonBlue:Traduzione suggerita>] Il Risveglio Evento Personaggio a tempo limitato è ora disponibile. Durante l'evento, i Custodi possono Risvegliare il personaggio in evidenza a tempo limitato <SummonBlue:Tulu: Re Divino>.\n· Durante l'evento, il tasso di Risveglio per il Risvegliatore SSR limitato <SummonBlue:Tulu: Re Divino> sarà aumentato.\n· In questo Risveglio Evento a tempo limitato, a parte i tassi potenziati, le garanzie e altre regole speciali, tutti i Risvegliatori e le Ruote del Destino utilizzano i tassi base. Per i dettagli, consulta la descrizione delle regole.\n· Risveglio Giornaliero Consigliato: Durante questo Risveglio Evento a tempo limitato, i Custodi possono effettuare un Risveglio al giorno a un costo scontato di 60 Argento primordiale e riceveranno 60 Argento aggiuntivi.\n\n<Title:[Modifiche al Bilanciamento]>\n· A causa delle caratteristiche di gioco uniche, potrebbero essere apportate modifiche al bilanciamento degli Effetti nei Risvegliatori e nelle Ruote del Destino—indebolendoli o potenziandoli—per garantire equità e divertimento.\n· In caso di indebolimento, verrà attivata una funzione di ripristino a tempo limitato, che consentirà ai Risvegliatori e alle Ruote del Destino di ridistribuire le risorse.\n· Assicurati di investire le risorse solo dopo aver compreso e accettato questa condizione"
-  },
-  Summon_77955_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio a Tempo Limitato [<SummonBlue:Suggested Translation>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità consolidata (incluse le garanzie) del 5,02%. Tutti gli oggetti SSR ottenuti sono Risvegliatori, e un Risvegliatore SSR garantito è assicurato entro un massimo di 30 Risvegli.\n·Quando si ottiene un Risvegliatore SSR tramite Risveglio, c'è il 33,33% di probabilità che sia il Risvegliatore SSR in evidenza attuale <SummonBlue:Tulu: Re Divino>.\n·Se i Risvegliatori SSR ottenuti in 2 Risvegli consecutivi non sono il personaggio con Tasso Aumentato attuale, il prossimo personaggio SSR ottenuto tramite Risveglio sarà garantito essere il personaggio con Tasso Aumentato attuale.{s1}\n·Personaggi non in evidenza con Tasso Aumentato ottenuti consecutivamente al momento: {s2} volta/e.{s3}\n\n<Title:[Oggetti SR]>\nNel Risveglio Evento Personaggio [<SummonBlue:Suggested Translation>], la probabilità base di ottenere oggetti SR è del 15,85%, con una probabilità consolidata (incluse le garanzie) del 25,00%. Tutti gli oggetti SR in questo Risveglio sono Ruote del destino.\n·Un oggetto SR o superiore garantito è assicurato entro un massimo di 5 Risvegli. La probabilità di ottenere un oggetto SR tramite garanzia è del 96,97%, e la probabilità di ottenere un oggetto SSR è del 3,03%.\n\n<Title:[Note Speciali]>\n·Quando si ottiene una Ruota del destino SR tramite Risveglio, si otterranno anche 5 Sedimenti Radicali come sottoprodotto; quando si ottiene una Ruota del destino R, si otterrà anche 1 Sedimento Radicale come sottoprodotto.\n·Indipendentemente dal metodo utilizzato (inclusi ma non limitati a Risveglio, scambio nel negozio, doni di sistema, ecc.), quando lo stesso Risvegliatore SSR viene ottenuto dalla 2ª alla 16ª volta, ogni istanza verrà convertita in 1 Frammento del Risvegliatore corrispondente e 50 Sedimenti Radicali; dalla 17ª volta in poi, i Risvegliatori SSR non limitati verranno convertiti in Frammento Riavvolgimento dell'Anima × 1 e Sedimento Radicale × 150, mentre i Risvegliatori SSR limitati verranno convertiti in Frammento Riavvolgimento dell'Anima × 2 e Sedimento Radicale × 250. Tuttavia, quando si ottengono Risvegliatori o Frammenti di Risvegliatore in eccesso tramite metodi di selezione (inclusi Protoparadiso, Nucleo Riavvolgimento dell'Anima, Orizzonte Prototipo, ecc.) o metodi casuali (inclusi Cattura Sepirot·Eredità Svanita, ecc.), i Sedimenti Radicali non verranno convertiti.\n·Questo Risveglio appartiene al [Risveglio Evento Personaggio]. In tutti i banner [Risveglio Evento Personaggio], il conteggio dei Risvegli garantiti è condiviso e accumulato, ed è monitorato indipendentemente dai conteggi dei Risvegli garantiti degli altri tipi di Risveglio.\n\n"
-  },
-  Summon_77955_Name = {
-    Text = "Risveglio Evento del Personaggio"
-  },
-  Summon_77955_ProbabilityUpDesc = {
-    Text = "<SummonBlue:«Tulu: Re Divino»> Banner con Probabilità Aumentata!"
-  },
-  Summon_77955_RateListTextR = {
-    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
-  },
-  Summon_77955_RateListTextSR = {
-    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
-  },
-  Summon_77955_RateListTextSSR = {
-    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
-  },
-  Summon_77955_ShortDesc = {
-    Text = "Risvegliati del Reame di <SummonBlue:Aequor> Garantiti!"
-  },
-  Summon_77955_Title = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
   Summon_77956_Desc = {
     Text = "Oggetto SR o superiore garantito ogni <SummonPurple:5> Risvegli."
   },
@@ -10010,7 +10238,7 @@ local Text_Summon = readonly({
     Text = "Guaritore della Tentazione"
   },
   Summon_77957_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_77957_LongDesc1 = {
     Text = "[<SummonBlue:Venerated Birth>] Il Risveglio Evento del Personaggio in edizione limitata è disponibile!\nDurante l'evento, i Custodi possono evocare il personaggio a tempo limitato in evidenza <SummonBlue:Murphy: Falsonata>.\nDurante l'evento, la probabilità di evocazione del Risvegliato SSR in edizione limitata <SummonBlue:Murphy: Falsonata> sarà aumentata.\nAd eccezione delle regole speciali (es. aumento delle probabilità, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -10130,7 +10358,7 @@ local Text_Summon = readonly({
     Text = "Banchetto del Pandemonium"
   },
   Summon_77961_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_77961_LongDesc1 = {
     Text = "Il Risveglio Evento del Personaggio [<SummonBlue:Maelstrom of Woe>] a tempo limitato è disponibile!\nDurante l'evento, il Risvegliato SSR <SummonBlue:Vortice> gode di un tasso di drop aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -10193,7 +10421,7 @@ local Text_Summon = readonly({
     Text = "Oggetto SR o superiore garantito ogni <SummonRed:5> Risvegli."
   },
   Summon_77963_LongDesc1 = {
-    Text = "[<SummonRed:Nocturnal Rapture>] Il Risveglio a tempo limitato Evento del Personaggio è disponibile! Durante l'evento, i Custodi possono risvegliare il Personaggio UP a tempo limitato <SummonRed:Xu>.\nDurante l'evento, la probabilità di risveglio per il Risvegliatore SSR Limitato <SummonRed:Xu> sarà aumentata.\nAl termine dell'evento, il Risvegliatore SSR Limitato <SummonRed:Xu> continuerà ad apparire nei Risvegli a tempo limitato Evento del Personaggio da 3 a 9 mesi dopo il primo UP, fino a circa un anno dopo, quando entrerà nel [Realms Research] Risveglio standard Personaggio.\nIn questo Risveglio a tempo limitato, a parte gli aumenti di probabilità attivati e le regole speciali come le garanzie, tutti i Risvegliatori o le Ruote del destino utilizzeranno la probabilità base, come specificato nelle regole.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico, per garantire divertimento ed equità nel gioco, potrebbero essere implementate regolazioni dell'equilibrio che indeboliscono o potenziano gli effetti dei Risvegliatori e delle Ruote del destino.\nIn caso di indebolimento, il gioco attiverà una funzione di Reversione a tempo limitato per consentire la ridistribuzione delle risorse per lo sviluppo o il risveglio dei Risvegliatori e delle Ruote del destino.\nAssicurati di comprendere e accettare quanto sopra prima di investire risorse.\n\n"
+    Text = "[<SummonRed:Nocturnal Rapture>] Il Risveglio a tempo limitato Evento del Personaggio è disponibile! Durante l'evento, i Custodi possono risvegliare il Personaggio UP a tempo limitato <SummonRed:Xu>.\nDurante l'evento, la probabilità di risveglio per il Risvegliatore SSR Limitato <SummonRed:Xu> sarà aumentata.\nIn questo Risveglio a tempo limitato, a parte gli aumenti di probabilità attivati e le regole speciali come le garanzie, tutti i Risvegliatori o le Ruote del destino utilizzeranno la probabilità base, come specificato nelle regole.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico, per garantire divertimento ed equità nel gioco, potrebbero essere implementate regolazioni dell'equilibrio che indeboliscono o potenziano gli effetti dei Risvegliatori e delle Ruote del destino.\nIn caso di indebolimento, il gioco attiverà una funzione di Reversione a tempo limitato per consentire la ridistribuzione delle risorse per lo sviluppo o il risveglio dei Risvegliatori e delle Ruote del destino.\nAssicurati di comprendere e accettare quanto sopra prima di investire risorse.\n\n"
   },
   Summon_77963_LongDesc2 = {
     Text = "<Title:[Oggetti SSR]>\nNel Risveglio a tempo limitato per personaggio [<SummonRed:Estasi Notturna>], la probabilità base di ottenere oggetti SSR è del 3,03%, con una probabilità complessiva (garanzie incluse) del 5,02%. Tutti gli oggetti SSR sono Risvegliatori, con un Risvegliatore SSR garantito dopo un massimo di 30 Risvegli.\nQuando si ottiene un SSR tramite Risveglio, c'è una probabilità del 33,33% che sia l'SSR in evidenza <SummonRed:Xu>.\nSe due SSR consecutivi ottenuti tramite Risveglio non sono il personaggio/Ruota in evidenza selezionato, il prossimo SSR sarà garantito essere l'SSR in evidenza del periodo corrente.\nStato attuale: {s2} personaggi non in evidenza ottenuti consecutivamente. {s3} {s1}\n\n<Title:[Oggetti SR]>\nIn questo Risveglio evento, la probabilità base per gli oggetti SR è del 15,85%, con una probabilità complessiva (garanzie incluse) del 25,02%. Tutti gli oggetti SR ottenuti saranno Ruote del destino.\nOggetto SR o superiore garantito ogni 5 Risvegli, con:\n96,97% di probabilità per oggetto SR\n3,03% di probabilità per oggetto SSR\n\n<Title:[Note speciali]>\nRicompense aggiuntive per Risveglio:\nRuota del destino SR: 5 Sedimenti Radicali\nRuota del destino R: 1 Sedimento Radicale\nConversione Risvegliatore SSR duplicato:\n2ª-16ª copia: 1 Frammento di Risvegliatore + 50 Sedimenti Radicali\n17ª+ copia: i Risvegliatori SSR non limitati verranno convertiti in 1 Frammento di Rinascita + 150 Sedimenti Radicali;\ni Risvegliatori SSR limitati verranno convertiti in 2 Frammenti di Rinascita + 250 Sedimenti Radicali.\nNota: nessuna conversione avviene quando un Risvegliatore è ottenuto tramite metodi di Auto-selezione (inclusi Protoparadiso, Nucleo di Rinascita e Orizzonte Prototipo) e drop casuali (come Cattura Sepirot: Eredità Sbiadita).\n\nQuesto Risveglio appartiene a [Risveglio evento personaggio]:\nIl conteggio pietà si trasferisce tra tutti i [Risvegli evento personaggio] e mantiene un contatore separato dagli altri tipi di Risveglio.\n\n"
@@ -10249,33 +10477,6 @@ local Text_Summon = readonly({
   Summon_77964_Title = {
     Text = "Assoluzione del Sacro Cuore"
   },
-  Summon_78006_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce una Ruota del destino di grado SR o superiore"
-  },
-  Summon_78006_LongDesc1 = {
-    Text = "[<SummonBlue:Traduzione Suggerita>] Il Risveglio Evento RdD a tempo limitato è ora disponibile. Durante l'evento, i Custodi possono Risvegliare la Ruota del destino con probabilità aumentata a tempo limitato <SummonBlue:Arma Distintiva di Tulu: Sovrano>.\n·Durante l'evento, la Probabilità di Risveglio per ottenere la Ruota del destino SSR limitata <SummonBlue:Arma Distintiva di Tulu: Sovrano> sarà aumentata.\n·In questo Risveglio Evento a tempo limitato, a parte le probabilità aumentate e le garanzie di pietà, tutti i Risvegliatori e le Ruote del destino utilizzano la Probabilità base. Consulta le regole dettagliate per i dettagli.\n·Risveglio Giornaliero Consigliato: Durante questo Risveglio Evento a tempo limitato, i Custodi possono effettuare un Risveglio scontato al giorno per 60 Argento primordiale, con un bonus aggiuntivo di 60 Argento.\n\n<Title:[Modifiche al Bilanciamento]>\n·A causa della natura unica del gameplay, potrebbero essere apportate modifiche al bilanciamento, inclusi indebolimenti o potenziamenti, ai Risvegliatori e alle Ruote del destino per garantire divertimento ed equità.\n·Quando si verificano indebolimenti, verrà attivata una funzione di Ripristino a tempo limitato, dando ai Custodi l'opportunità di ridistribuire le risorse investite nella progressione o nel Risveglio dei Risvegliatori e delle Ruote del destino.\n·Assicurati di comprendere e accettare quanto sopra prima di investire le risorse.\n\n"
-  },
-  Summon_78006_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento RdD a tempo limitato [<SummonBlue:Traduzione Suggerita>], la Probabilità base di ottenere un oggetto SSR è del 3, 03%, con una Probabilità consolidata(inclusa la pietà) del 5, 02%. Tutti gli oggetti SSR ottenuti sono Ruote del destino. Una Ruota del destino SSR è garantita entro un massimo di 30 Risvegli tramite pietà.\n·Quando una Ruota del destino SSR viene ottenuta tramite Risveglio, c'è una Probabilità del 50, 00% che sia la Ruota del destino SSR con probabilità aumentata corrente <SummonBlue:Arma Distintiva di Tulu: Sovrano>.\n·Se l'ultima Ruota del destino SSR ottenuta non era la Ruota del destino con probabilità aumentata corrente, la prossima Ruota del destino SSR ottenuta tramite Risveglio sarà garantita essere la Ruota del destino con probabilità aumentata corrente.\n\n<Title:[Oggetti SR]>\nNel Risveglio Evento RdD [<SummonBlue:Traduzione Suggerita>], la Probabilità base di Risvegliare un oggetto SR è del 15, 85%, con una Probabilità consolidata(inclusa la pietà) del 25, 00%. Tutti gli oggetti SR in questo Risveglio sono Ruote del destino.\n·Un oggetto SR o superiore è garantito entro un massimo di 5 Risvegli tramite pietà. La Probabilità di ottenere un oggetto SR tramite pietà è del 96, 97%, e la Probabilità di ottenere un oggetto SSR è del 3, 03%.\n\n<Title:[Note Speciali]>\n·Quando una Ruota del destino SSR viene ottenuta tramite Risveglio, si otterranno anche 50 Sedimento Radicale come sottoprodotto; quando si ottiene una Ruota del destino SR, si otterranno 5 Sedimento Radicale come sottoprodotto; quando si ottiene una Ruota del destino R, si otterrà 1 Sedimento Radicale come sottoprodotto.\n·Indipendentemente dal metodo utilizzato(inclusi ma non limitati a Risveglio, scambio nel negozio, regali di sistema, ecc.), ottenere la stessa Ruota del destino SSR dalla 2ª alla 16ª volta aumenterà automaticamente il suo Livello di Accumulo e concederà [Sedimento Radicale] ×50 ogni volta; dalla 17ª volta in poi, verrà convertita in [Frammento di Riavvolgimento del Fato] × 1, [Sedimento Radicale] × 50, [Rosa dorata] × 20000. Le Ruote del destino SSR limitate verranno convertite in [Frammento di Riavvolgimento del Fato] × 2, [Sedimento Radicale] × 50, [Rosa dorata] × 20000. Tuttavia, quando si ottengono Ruote del destino tramite metodi di selezione(inclusi Libro della Rotazione, Nucleo di Riavvolgimento del Fato, ecc.) o metodi casuali(inclusi Fato Congelato nel Tempo·Eredità Sbiadita, ecc.), il Sedimento Radicale non verrà convertito.\n·Questo Risveglio appartiene al [Risveglio Evento RdD]. I conteggi di pietà sono condivisi tra tutti i banner del [Risveglio Evento RdD] e sono tracciati indipendentemente dai conteggi di pietà di altri tipi di Risveglio.\n"
-  },
-  Summon_78006_Name = {
-    Text = "Risveglio dell'Evento RdD"
-  },
-  Summon_78006_ProbabilityUpDesc = {
-    Text = "<SummonBlue:\"RdD di Tulu: Re Divino\"> Banner con Probabilità Aumentata!"
-  },
-  Summon_78006_RateListTextR = {
-    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
-  },
-  Summon_78006_RateListTextSR = {
-    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
-  },
-  Summon_78006_RateListTextSSR = {
-    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
-  },
-  Summon_78006_Title = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
   Summon_78009_Desc = {
     Text = "WoD SR o superiore garantito ogni <SummonPurple:5> Risvegli."
   },
@@ -10304,7 +10505,7 @@ local Text_Summon = readonly({
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
   Summon_78013_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78013_LongDesc1 = {
     Text = "<SummonOrange:L'Invitto> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Libertà Insostenibile> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -10329,7 +10530,7 @@ local Text_Summon = readonly({
   },
   Summon_78013_Title = {Text = "L'Invitto"},
   Summon_78014_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78014_LongDesc1 = {
     Text = "[<SummonOrange:Gaze of Sedition>] Il Risveglio dell'Evento della ruota del destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Vani Rimpianti> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n"
@@ -10356,7 +10557,7 @@ local Text_Summon = readonly({
     Text = "Sguardo di Sedizione"
   },
   Summon_78015_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78015_LongDesc1 = {
     Text = "<SummonOrange:Sentiero dell'Espiazione> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Ballata del Cavaliere Distorto> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -10383,7 +10584,7 @@ local Text_Summon = readonly({
     Text = "Sentiero dell'Espiazione"
   },
   Summon_78016_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78016_LongDesc1 = {
     Text = "[<SummonOrange:Forsaken Isle>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:L'Eden Lontano> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -10437,7 +10638,7 @@ local Text_Summon = readonly({
     Text = "Ragnatela Sempiterna"
   },
   Summon_78018_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78018_LongDesc1 = {
     Text = "<SummonOrange:Da Fomalhaut> Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Morte color ambra> gode di una probabilità di ottenimento aumentata.\nAd eccezione delle regole speciali (es. aumento delle probabilità, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -10464,7 +10665,7 @@ local Text_Summon = readonly({
     Text = "Da Fomalhaut"
   },
   Summon_78019_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78019_LongDesc1 = {
     Text = "<SummonOrange:Giuramento dello Svuotato> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Bacio del Riposo> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -10491,7 +10692,7 @@ local Text_Summon = readonly({
     Text = "Giuramento dello Svuotato"
   },
   Summon_78020_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78020_LongDesc1 = {
     Text = "<SummonOrange:Embrione Vincolato all'Abisso> Il Risveglio dell'Evento della Ruota del Destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Uteri Somnia> gode di un tasso di rilascio aumentato.\nAd eccezione di regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -10518,7 +10719,7 @@ local Text_Summon = readonly({
     Text = "Embrione Vincolato all'Abisso"
   },
   Summon_78021_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78021_LongDesc1 = {
     Text = "<SummonOrange:Dualità dislocata> Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Paradosso del Realismo> gode di una probabilità di ottenimento aumentata.\nAd eccezione delle regole speciali (es. aumento delle probabilità, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -10575,7 +10776,7 @@ local Text_Summon = readonly({
     Text = "Come Me Stesso"
   },
   Summon_78023_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78023_LongDesc1 = {
     Text = "<SummonOrange:Faro degli Abissi> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Guida nella Fiamma Sacra> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -10602,7 +10803,7 @@ local Text_Summon = readonly({
     Text = "Faro degli Abissi"
   },
   Summon_78024_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78024_LongDesc1 = {
     Text = "<SummonOrange:Reminiscenza Dolorosa> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Angoscia Velata> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -10629,7 +10830,7 @@ local Text_Summon = readonly({
     Text = "Reminiscenza Dolorosa"
   },
   Summon_78811_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78811_LongDesc1 = {
     Text = "<SummonOrange:Proiezione del Vuoto> Il Risveglio dell'Evento della Ruota del destino limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Marionetta dell'Oblio> gode di un tasso di ottenimento aumentato.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i drop utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a tempo limitato consentirà il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse."
@@ -10716,7 +10917,7 @@ local Text_Summon = readonly({
     Text = "Profeta Assoluto"
   },
   Summon_78825_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78825_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Il Risveglio dell'Evento della ruota del destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Divoramento Aberrante> gode di un tasso di rilascio potenziato.\nAd eccezione delle regole speciali (es. potenziamenti del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n"
@@ -10743,7 +10944,7 @@ local Text_Summon = readonly({
     Text = "Miraggio Simbiotico"
   },
   Summon_78826_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_78826_LongDesc1 = {
     Text = "[<SummonOrange:Sanguine Downpour>] Il Risveglio dell'Evento della Ruota del Destino in edizione limitata è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:\"Annegare nel Cremisi\"> gode di un tasso di rilascio aumentato.\nDopo la fine dell'evento, la Ruota del Destino SSR limitata <SummonOrange:\"Annegare nel Cremisi\"> apparirà comunque nei Risvegli RdD Limitati da 3 a 9 mesi dopo il suo primo Rate-Up, e entrerà nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 bonus Silver).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -10980,7 +11181,7 @@ local Text_Summon = readonly({
     Text = "Il Richiamo Eterno"
   },
   Summon_94429_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_94429_LongDesc1 = {
     Text = "[<SummonOrange:Sealed Dawn>] Il Risveglio dell'Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:\"Furia dell'Apocalisse\"> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR a tempo limitato <SummonOrange:\"Furia dell'Apocalisse\"> apparirà comunque nei Risvegli RdD a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-Up, e entrerà nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver Core bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -11005,63 +11206,6 @@ local Text_Summon = readonly({
   },
   Summon_94429_Title = {
     Text = "\"Alba\" Sigillata"
-  },
-  Summon_94430_Desc = {
-    Text = "Oggetto SR o superiore garantito ogni <SummonOrange:5> Risvegli."
-  },
-  Summon_94430_LongDesc1 = {
-    Text = "[<SummonOrange:Testo temporaneo>] Il Risveglio Evento Personaggio a tempo limitato è ora disponibile. Durante l'evento, i Custodi possono evocare il personaggio UP dell'evento a tempo limitato <SummonOrange:Ogier Genesi>.\n·Durante l'evento, la probabilità di ottenere il Risvegliatore SSR Limitato <SummonOrange:Ogier Genesi> sarà aumentata.\n·In questo Risveglio evento a tempo limitato, ad eccezione delle regole speciali come il tasso aumentato e il pity, tutti i Risvegliatori o le Ruote del destino utilizzano la probabilità base; fare riferimento alle regole per i dettagli.\n·Risveglio giornaliero consigliato: durante questo Risveglio evento a tempo limitato, i Custodi possono effettuare un Risveglio al giorno al prezzo scontato di 60 Argento primordiale, con in aggiunta 60 Argento in omaggio.\n\n<Title:[Modifiche al bilanciamento]>\n·A causa della natura speciale del gameplay, al fine di garantire il divertimento e l'equità del gioco, potrebbe essere necessario apportare modifiche al bilanciamento degli effetti dei Risvegliatori e delle Ruote del destino, potenziandoli o indebolendoli.\n·In caso di indebolimento, il gioco attiverà la funzione Reset a tempo limitato per consentire ai Risvegliatori e alle Ruote del destino di ridistribuire le risorse di sviluppo o Risveglio.\n·Si prega di investire le risorse solo dopo aver compreso e accettato questo aspetto."
-  },
-  Summon_94430_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio Evento Personaggio a tempo limitato [<SummonOrange:Testo temporaneo>], la probabilità base di ottenere oggetti SSR è del 3.03%, con una probabilità complessiva (pity incluso) del 5.02%. Tutti gli oggetti SSR ottenuti sono Risvegliatori; con un massimo di 30 Risvegli è garantito ottenere un Risvegliatore SSR tramite pity.\n·Quando si ottiene un Risvegliatore SSR tramite Risveglio, c'è una probabilità del 33.33% che sia il Risvegliatore SSR UP di questo periodo <SummonOrange:Ogier Genesi>.\n·Se per 2 volte consecutive il Risvegliatore SSR ottenuto tramite Risveglio non è il personaggio con tasso aumentato di questo periodo, il prossimo personaggio SSR ottenuto tramite Risveglio sarà sicuramente il personaggio con tasso aumentato di questo periodo.{s1}\n·Attualmente sono stati ottenuti consecutivamente {s2} personaggi non UP di questo periodo.{s3}\n\n<Title:[Oggetti SR]>\nNel Risveglio Evento Personaggio [<SummonOrange:Testo temporaneo>], la probabilità base di ottenere oggetti SR è del 15.85%, con una probabilità complessiva (pity incluso) del 25.00%. Tutti gli oggetti SR in questo Risveglio sono Ruote del destino.\n·Con un massimo di 5 Risvegli è garantito ottenere un oggetto SR o superiore tramite pity; la probabilità di ottenere un oggetto SR tramite pity è del 96.97%, mentre la probabilità di ottenere un oggetto SSR è del 3.03%.\n\n<Title:[Note speciali]>\n·Quando si ottiene una Ruota del destino SR tramite Risveglio, si ricevono contemporaneamente 5 Sedimento Radicale come sottoprodotto; quando si ottiene una Ruota del destino R, si riceve contemporaneamente 1 Sedimento Radicale come sottoprodotto.\n·Indipendentemente dal metodo utilizzato (inclusi ma non limitati a Risveglio, scambio nel negozio, doni di sistema, ecc.), dalla 2ª alla 16ª volta in cui si ottiene lo stesso Risvegliatore SSR, ogni volta verrà convertito in 1 Frammento del Risvegliatore corrispondente e 50 Sedimento Radicale; dalla 17ª volta in poi, i Risvegliatori SSR non Limitati verranno convertiti in \"Frammento Riavvolgi Anima\" × 1 e \"Sedimento Radicale\" × 150, mentre i Risvegliatori SSR Limitati verranno convertiti in \"Frammento Riavvolgi Anima\" × 2 e \"Sedimento Radicale\" × 250. Tuttavia, quando si ottengono Risvegliatori o Frammenti di Risvegliatori in eccesso tramite metodi a scelta (inclusi Protoparadiso, Nucleo Riavvolgimento Anima, Orizzonte prototipo, ecc.) o metodi casuali (inclusa Cattura di Sepirot·Eredità Sbiadita, ecc.), non verrà effettuata alcuna conversione in Sedimento Radicale.\n·Questo Risveglio appartiene al [Risveglio Evento Personaggio]; in qualsiasi [Risveglio Evento Personaggio], il conteggio del pity si accumula congiuntamente ed è calcolato separatamente rispetto al conteggio del pity degli altri tipi di Risveglio."
-  },
-  Summon_94430_Name = {
-    Text = "Risveglio Evento del Personaggio"
-  },
-  Summon_94430_ProbabilityUpDesc = {
-    Text = "<SummonOrange:\"Ogier Genesi\"> Banner con Tasso Aumentato!"
-  },
-  Summon_94430_RateListTextR = {
-    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
-  },
-  Summon_94430_RateListTextSR = {
-    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
-  },
-  Summon_94430_RateListTextSSR = {
-    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
-  },
-  Summon_94430_ShortDesc = {
-    Text = "Risvegliati del Reame del <SummonOrange:Caos> Garantiti!"
-  },
-  Summon_94430_Title = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Summon_94432_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
-  },
-  Summon_94432_LongDesc1 = {
-    Text = "[<SummonOrange:Traduzione Suggerita>] Il Risveglio Evento RdD a tempo limitato è ora disponibile. Durante l'evento, i Custodi possono Risvegliare la Ruota del destino con probabilità aumentata a tempo limitato <SummonOrange:Arma Esclusiva di Genesi Ogier>.\n: Durante l'evento, la probabilità di Risveglio della Ruota del destino SSR limitata <SummonOrange:Arma Esclusiva di Genesi Ogier> sarà aumentata.\n: In questo Risveglio Evento a tempo limitato, a parte le regole speciali come le probabilità aumentate e le garanzie, tutti i Risvegliatori o le Ruote del destino utilizzano le probabilità base. Consulta la descrizione delle regole per i dettagli.\n: Risveglio Giornaliero Consigliato: Durante questo Risveglio Evento a tempo limitato, i Custodi possono effettuare un Risveglio al giorno a un costo scontato di 60 Argento primordiale e riceveranno inoltre 60 Argento.\n\n<Title:[Modifiche al Bilanciamento]>\n: A causa della natura unica del gameplay, potrebbero essere apportate modifiche al bilanciamento per potenziare o indebolire gli Effetti dei Risvegliatori o delle Ruote del destino al fine di garantire equità e un'esperienza di gioco piacevole.\n: Quando si verifica un indebolimento, verrà attivata una funzione di ripristino a tempo limitato per dare ai Risvegliatori o alle Ruote del destino l'opportunità di ridistribuire le risorse di sviluppo o Risveglio.\n: Assicurati di comprendere e accettare quanto sopra prima di investire le risorse"
-  },
-  Summon_94432_LongDesc2 = {
-    Text = "<Title:[Oggetti SSR]>\nNel Risveglio evento Ruota del Destino a tempo limitato [<SummonOrange:Testo provvisorio>], la probabilità base di ottenere un oggetto SSR è del 3, 03%, con una probabilità complessiva(inclusa la garanzia) del 5, 02%. Tutti gli oggetti SSR ottenuti sono Ruote del Destino; entro un massimo di 30 risvegli è garantito l'ottenimento di una Ruota del Destino SSR tramite garanzia.\n·Quando si ottiene una Ruota del Destino SSR tramite risveglio, c'è il 50, 00% di probabilità che sia la Ruota del Destino SSR UP di questo periodo <SummonOrange:Arma esclusiva di Origine Augier>.\n·Se l'ultima Ruota del Destino SSR ottenuta tramite risveglio non era quella con probabilità aumentata di questo periodo, la prossima Ruota del Destino SSR ottenuta tramite risveglio sarà sicuramente quella con probabilità aumentata di questo periodo.\n\n<Title:[Oggetti SR]>\nNel Risveglio evento Ruota del Destino [<SummonOrange:Testo provvisorio>], la probabilità base di risveglio di un oggetto SR è del 15, 85%, con una probabilità complessiva(inclusa la garanzia) del 25, 00%. Tutti gli oggetti SR in questo risveglio sono Ruote del Destino.\n·Entro un massimo di 5 risvegli è garantito l'ottenimento di un oggetto SR o superiore; la probabilità di ottenere un oggetto SR tramite garanzia è del 96, 97%, mentre quella di ottenere un oggetto SSR è del 3, 03%.\n\n<Title:[Note speciali]>\n·Quando si ottiene una Ruota del Destino SSR tramite risveglio, si riceveranno contemporaneamente 50 Sedimenti dell'Origine come sottoprodotto; per una Ruota del Destino SR, 5 Sedimenti dell'Origine; per una Ruota del Destino R, 1 Sedimento dell'Origine.\n·Indipendentemente dal metodo utilizzato(inclusi ma non limitati a risveglio, scambio nel negozio, regali di sistema, ecc.), dalla 2ª alla 16ª volta che si ottiene la stessa Ruota del Destino SSR, ogni volta il livello di sovrapposizione aumenterà automaticamente e si riceveranno [Sedimenti dell'Origine] ×50; dalla 17ª volta in poi, verrà convertita in [Frammento di Retrocessione del Destino] × 1, [Sedimenti dell'Origine] × 50, [Buono d'Oro Rosa] × 20000. Le Ruote del Destino SSR limitate verranno convertite in [Frammento di Retrocessione del Destino] × 2, [Sedimenti dell'Origine] × 50, [Buono d'Oro Rosa] × 20000. Tuttavia, quando si ottengono Ruote del Destino tramite selezione(inclusi Libro della Rotazione, Nucleo di Retrocessione del Destino, ecc.) o metodi casuali(inclusi Fissaggio del Fato · Capitolo dell'Oblio, ecc.), non verranno convertiti Sedimenti dell'Origine.\n·Questo risveglio appartiene al tipo [Risveglio evento Ruota del Destino]. In qualsiasi [Risveglio evento Ruota del Destino], il conteggio dei risvegli garantiti viene accumulato congiuntamente ed è calcolato indipendentemente dal conteggio dei risvegli garantiti di altri tipi di risveglio.\n"
-  },
-  Summon_94432_Name = {
-    Text = "Risveglio dell'Evento RdD"
-  },
-  Summon_94432_ProbabilityUpDesc = {
-    Text = "<SummonOrange:\"Genesi: Arma Esclusiva di Ogier\"> Banner con Probabilità Aumentata!"
-  },
-  Summon_94432_RateListTextR = {
-    Text = "Tasso base di drop oggetti R: 81,12%<color=#A3A6AB> (Tasso di drop complessivo garantito: 69,98%)</color>"
-  },
-  Summon_94432_RateListTextSR = {
-    Text = "Tasso base di rilascio oggetti SR: 15,85%<color=#A3A6AB> (Tasso complessivo garantito di rilascio: 25,00%)</color>"
-  },
-  Summon_94432_RateListTextSSR = {
-    Text = "Tasso base di drop oggetti SSR: 3,03%<color=#A3A6AB> (Tasso di drop complessivo garantito: 5,02%)</color>"
-  },
-  Summon_94432_Title = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
   Summon_94433_Desc = {
     Text = "Oggetto SR o superiore garantito ogni <SummonOrange:5> Risvegli."
@@ -11181,7 +11325,7 @@ local Text_Summon = readonly({
     Text = "Signora delle Spine"
   },
   Summon_97301_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_97301_LongDesc1 = {
     Text = "Il Risveglio dell'Evento della Ruota del Destino a tempo limitato [<SummonOrange:Lex Ontis>] è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Nutrimento Misericordioso> gode di un tasso di rilascio aumentato.\nDopo l'evento, la Ruota del Destino SSR <SummonOrange:Nutrimento Misericordioso> apparirà negli eventi della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il suo primo Rate-UP e diventerà parte permanente della Ruota del Destino [Wheels of Rotation] circa un anno dopo.\nAd eccezione delle regole speciali (es. aumento dei tassi, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -11206,7 +11350,7 @@ local Text_Summon = readonly({
   },
   Summon_97301_Title = {Text = "Lex Ontis"},
   Summon_97302_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_97302_LongDesc1 = {
     Text = "[<SummonOrange:Celestial Decree>] Il Risveglio dell'Evento della ruota del destino limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Potere dei devoti> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del destino SSR limitata <SummonOrange:Potere dei devoti> apparirà ancora nei Risvegli RdD Limitati 3-9 mesi dopo il suo primo Rate-Up, e entrerà nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione di regole speciali (es. incrementi di probabilità, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -11233,7 +11377,7 @@ local Text_Summon = readonly({
     Text = "Decreto Celeste"
   },
   Summon_97303_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_97303_LongDesc1 = {
     Text = "[<SummonBlue:Abyssal Descent>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile! Durante l'evento, i Custodi possono evocare il personaggio a tempo limitato in Rate-Up <SummonBlue:Miryam>.\nDurante l'evento, il tasso di evocazione per il Risvegliato SSR a tempo limitato <SummonBlue:Miryam> sarà aumentato.\nDopo l'evento, il Risvegliato SSR a tempo limitato <SummonBlue:Miryam> apparirà nelle evocazioni evento del personaggio a tempo limitato da 3 a 9 mesi dopo il primo Rate-Up ed entrerà nell'evocazione permanente dei personaggi [Realm Study] circa un anno dopo.\nIn questa evocazione evento a tempo limitato, tutti i Risvegliati o le Ruote del Destino utilizzano le probabilità base, ad eccezione di regole speciali come tassi aumentati e garanzie. Consultare le regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -11263,7 +11407,7 @@ local Text_Summon = readonly({
     Text = "Discesa Abissale"
   },
   Summon_97304_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_97304_LongDesc1 = {
     Text = "[<SummonOrange:Opulent Fervor>] Il Risveglio dell'Evento della ruota del destino limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Editto della Regina> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del destino SSR limitata <SummonOrange:Editto della Regina> apparirà ancora nei Risvegli RdD Limitati 3-9 mesi dopo il suo primo Rate-Up, e entrerà nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione di regole speciali (es. incrementi di probabilità, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto Giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -11440,7 +11584,7 @@ local Text_Summon = readonly({
     Text = "Il Richiamo Eterno"
   },
   Summon_98325_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_98325_LongDesc1 = {
     Text = "[<SummonOrange:Profane Anthem>] L'Evento di Risveglio della Ruota del Destino in edizione limitata è disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonOrange:\"Requiem Eterno\"> gode di un tasso di rilascio aumentato.\nAl termine dell'evento, la Ruota del Destino SSR limitata <SummonOrange:\"Requiem Eterno\"> continuerà ad apparire nei Risvegli della Ruota del Destino limitati per 3-9 mesi dopo il suo primo potenziamento, e verrà inserita nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione delle regole speciali (es. potenziamenti del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Ripristino a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -11467,7 +11611,7 @@ local Text_Summon = readonly({
     Text = "Inno Profano"
   },
   Summon_98326_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_98326_LongDesc1 = {
     Text = "[<SummonOrange:Beacon of the Deep>] Il Risveglio Evento della Ruota del Destino limitato è disponibile!\nDurante l'evento, la RdD SSR <SummonOrange:Guida nella Fiamma Sacra> gode di un tasso di rilascio aumentato.\nAd eccezione delle regole speciali (es. aumento del tasso, garanzie), tutti i rilasci utilizzano le probabilità base. Consulta le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Silver bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliatori o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n"
@@ -11554,7 +11698,7 @@ local Text_Summon = readonly({
     Text = "Sinfonia degli Echi"
   },
   Summon_98330_Desc = {
-    Text = "Ruota del destino di grado SR o superiore garantita ogni <SummonOrange:5> Risvegli"
+    Text = "AdT SR o superiore garantita ogni <SummonOrange:5> Risvegli."
   },
   Summon_98330_LongDesc1 = {
     Text = "[<SummonOrange:Last Petal Falls>] Il Risveglio Evento della Ruota del Destino a tempo limitato è disponibile!\nDurante l'evento, la Ruota del Destino SSR <SummonOrange:\"L'Ultimo Verso\"> gode di un tasso di ottenimento aumentato.\nAl termine dell'evento, la Ruota del Destino SSR a tempo limitato <SummonOrange:\"L'Ultimo Verso\"> continuerà ad apparire nei Risvegli della Ruota del Destino a tempo limitato da 3 a 9 mesi dopo il primo tasso aumentato, e sarà inserita nel [Wheels of Rotation] Risveglio standard Ruota del Destino circa un anno dopo.\nAd eccezione di regole speciali (es. tassi aumentati, garanzie), tutti i premi utilizzano le probabilità base. Consultare le Regole per i dettagli.\nSconto giornaliero: 60 Essenza di Silver Core per Risveglio (+60 Argento bonus).\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"
@@ -11581,7 +11725,7 @@ local Text_Summon = readonly({
     Text = "L'Ultimo Petalo Cade"
   },
   Summon_98443_Desc = {
-    Text = "Ogni <SummonBlue:5> Risvegli garantisce un SR o superiore."
+    Text = "Oggetto SR o superiore garantito ogni <SummonBlue:5> Risvegli."
   },
   Summon_98443_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Il Risveglio Evento del Personaggio a tempo limitato è disponibile!\nDurante l'evento, il Risvegliato SSR <SummonBlue:Corposant> gode di un tasso di ottenimento aumentato.\nAd eccezione di regole speciali (es. tassi aumentati, garanzie), tutti i premi utilizzano le probabilità base. Consultare le Regole per i dettagli.\n\n<Title:[Balance Adjustment]>\nA causa del gameplay unico di Morimens, i Risvegliati o le Ruote del Destino potrebbero essere potenziati o indeboliti tramite regolazioni dell'equilibrio per garantire divertimento ed equità.\nIn caso di indebolimento, un evento di Reset a Tempo Limitato consente il rimborso delle risorse.\nSi prega di prenderne atto prima di investire risorse.\n\n"

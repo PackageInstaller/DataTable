@@ -74,8 +74,7 @@ function SchoolCompPVE:InitSchoolState(needInitState)
 end
 
 function SchoolCompPVE:GetTentacleCrit()
-  do return BattleZoneUtil.GetTentacleCrit end
-  return BattleZoneUtil.GetTentacleCrit, self.role
+  return BattleZoneUtil.GetTentacleCrit(self.role)
 end
 
 function SchoolCompPVE:CalcTentacleCrit(target)
@@ -93,8 +92,7 @@ function SchoolCompPVE:CalcTentacleCrit(target)
 end
 
 function SchoolCompPVE:GetTentacleCritDmg()
-  do return BattleZoneUtil.GetTentacleCritDmg end
-  return BattleZoneUtil.GetTentacleCritDmg, self.role
+  return BattleZoneUtil.GetTentacleCritDmg(self.role)
 end
 
 function SchoolCompPVE:TentacleAttack()

@@ -47,8 +47,7 @@ function AwakerAudioManager:Init()
 end
 
 function AwakerAudioManager:GetAwakerVoiceIdFromBattle(triggerTime, awakerId, curSkin, isNoLineVoice)
-  do return self.GetAwakerVoiceId, self, triggerTime, awakerId, curSkin, isNoLineVoice end
-  return self.GetAwakerVoiceId, self, triggerTime, awakerId, curSkin, isNoLineVoice, true
+  return self:GetAwakerVoiceId(triggerTime, awakerId, curSkin, isNoLineVoice, true)
 end
 
 function AwakerAudioManager:GetAwakerVoiceId(triggerTime, awakerId, curSkin, isNoLineVoice, isFromBattle)
@@ -61,8 +60,7 @@ function AwakerAudioManager:GetAwakerVoiceId(triggerTime, awakerId, curSkin, isN
   local voiceMap = self.awakerVoiceMap[awakerId] and self.awakerVoiceMap[awakerId][triggerTime]
   local soundList = voiceMap and voiceMap[curSkin]
   if (not soundList or 0 == #soundList) and curSkin ~= cd.DefaultSkinTid then
-    do return self.GetAwakerVoiceId, self, triggerTime, awakerId, cd.DefaultSkinTid, isNoLineVoice end
-    return self.GetAwakerVoiceId, self, triggerTime, awakerId, cd.DefaultSkinTid, isNoLineVoice, isFromBattle, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return self:GetAwakerVoiceId(triggerTime, awakerId, cd.DefaultSkinTid, isNoLineVoice, isFromBattle)
   end
   if not table.contains(unBanableTriggerGroup, triggerTime) then
     local tmpList = {}
@@ -91,8 +89,7 @@ function AwakerAudioManager:GetAwakerVoiceId(triggerTime, awakerId, curSkin, isN
   end
   if not soundList or 0 == #soundList then
     if curSkin ~= cd.DefaultSkinTid then
-      do return self.GetAwakerVoiceId, self, triggerTime, awakerId, cd.DefaultSkinTid, isNoLineVoice end
-      return self.GetAwakerVoiceId, self, triggerTime, awakerId, cd.DefaultSkinTid, isNoLineVoice, isFromBattle, DT.Voice[voiceId], table.remove, tmpList, i, pairs(unlockVoices or {})
+      return self:GetAwakerVoiceId(triggerTime, awakerId, cd.DefaultSkinTid, isNoLineVoice, isFromBattle)
     end
     return 0
   end
@@ -118,8 +115,7 @@ function AwakerAudioManager:GetUnTakenVoiceId(soundList)
   for _, voiceId in pairs(soundList) do
     self.takenVoiceMap[voiceId] = nil
   end
-  do return self.GetUnTakenVoiceId, self end
-  return self.GetUnTakenVoiceId, self, soundList, pairs(soundList)
+  return self:GetUnTakenVoiceId(soundList)
 end
 
 return AwakerAudioManager

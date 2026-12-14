@@ -103,13 +103,11 @@ function M:get_info(file_name)
 end
 
 function M:get_file_list()
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, self._data._content
+  return UTIL.deepcopy(self._data._content)
 end
 
 function M:get_size()
-  do return UTIL.tablelength end
-  return UTIL.tablelength, self._data._content
+  return UTIL.tablelength(self._data._content)
 end
 
 function M:get_file_name_list()

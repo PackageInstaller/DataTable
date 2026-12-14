@@ -49,12 +49,10 @@ function DailyChallengeBoardPlayerItem:OnBind(binder)
     return 0 == self.score and "-" or LT.Text(self.score)
   end)
   binder:BindToText(self.ui.Text_Name, function()
-    do return SocialDataUtils.GetPlayerNameByUid, self.uid, LT.Text(self.name) end
-    return SocialDataUtils.GetPlayerNameByUid, self.uid, LT.Text(self.name)
+    return SocialDataUtils.GetPlayerNameByUid(self.uid, LT.Text(self.name))
   end)
   binder:BindToText(self.ui.Text_Uid, function()
-    do return LT.Text end
-    return LT.Text, self.uid
+    return LT.Text(self.uid)
   end)
   binder:BindComponent((CommonHeadItem(self.ui.UI_Common_Head, {
     clickCb = System.fn(self, self._OnClickAvatar),
@@ -69,8 +67,7 @@ function DailyChallengeBoardPlayerItem:OnBind(binder)
     return not self:HaveAwakers()
   end)
   binder:BindToVisible(self.ui.Group_Layout, function()
-    do return self.HaveAwakers end
-    return self.HaveAwakers, self
+    return self:HaveAwakers()
   end)
   if self:HaveAwakers() then
     for idx = 1, MAX_AWAKER_NUM do

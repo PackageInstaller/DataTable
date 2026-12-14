@@ -111,8 +111,7 @@ function AlchemyDecomposeTrinketView:OnToggleLevel()
 end
 
 function AlchemyDecomposeTrinketView:CheckCanAddDecompose(uid)
-  do return self.model.IsTrinketUsing, self.model end
-  return self.model.IsTrinketUsing, self.model, uid
+  return self.model:IsTrinketUsing(uid)
 end
 
 return AlchemyDecomposeTrinketView

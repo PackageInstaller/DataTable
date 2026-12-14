@@ -2,12 +2,19 @@ local TrinketFilterSiutPanel, Super = System.NewClass("TrinketFilterSiutPanel", 
 TrinketFilterSiutPanel.uiResCls = UI_Alchemy_Popup_SuitResource
 local TrinketFilterState = CommonDefine.TrinketFilterState
 
-function TrinketFilterSiutPanel:ctor(filterSuits, filterSuitsMap, callback, filterModel)
+function TrinketFilterSiutPanel:ctor(filterSuits, filterSuitsMap, callback, filterModel, awakerTid)
   Super.ctor(self)
   self.callback = callback
   self.filterSuits = filterSuits
   self.filterModel = filterModel
   self.selectTrinketSuits = table.clone(filterSuitsMap)
+  self._recSuitMap = {}
+  local awakerCfg = awakerTid and DT.AwakerConfig[awakerTid] or nil
+  if awakerCfg and awakerCfg.RecommendTrinket then
+    for _, suitTid in ipairs(awakerCfg.RecommendTrinket) do
+      self._recSuitMap[suitTid] = true
+    end
+  end
 end
 
 function TrinketFilterSiutPanel:OnBind(binder)
@@ -29,6 +36,7 @@ function TrinketFilterSiutPanel:BindSuitList(binder)
     local isSelected = self.selectTrinketSuits[suitId] == TrinketFilterState.FilterInclude
     local uiRes = UI_Team_Item_SuitResource(cell.gameObject)
     uiRes.Image_Current:SetActive(false)
+    binder:SetActive(uiRes.Image_RecIcon, self._recSuitMap[suitId] == true)
     binder:SetImage(uiRes.Trinket_Icon, AwakerTrinketDataUtils.GetSuitIcon(suitId))
     binder:SetText(uiRes.Text_Number, self.filterModel:GetVisibleSuitItemNum(suitId))
     binder:SetText(uiRes.Text_Name, LT.Text(AwakerTrinketDataUtils.GetSuitName(suitId)))

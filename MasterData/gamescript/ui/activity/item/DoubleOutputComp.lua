@@ -48,8 +48,7 @@ function DoubleOutputComp:_RefreshView()
 end
 
 function DoubleOutputComp:_GetBgImage()
-  do return ActivityDataUtils.GetBgImage end
-  return ActivityDataUtils.GetBgImage, self.activityTid
+  return ActivityDataUtils.GetBgImage(self.activityTid)
 end
 
 function DoubleOutputComp:_GetStageGroupList()
@@ -84,11 +83,9 @@ function DoubleOutputComp:_GetCountTitleText()
   local leftCount = doubleOutputData.count or 0
   local bonusNum = ActivityDataUtils.GetDoubleOutputBonus(self.activityTid)
   if not leftCount or leftCount <= 0 then
-    do return LT.Text end
-    return LT.Text, "DoubleOutputActivityTimesRunOut", nil
+    return LT.Text("DoubleOutputActivityTimesRunOut")
   end
-  do return LT.Textf, "DoubleOutputActivityTimesHead" end
-  return LT.Textf, "DoubleOutputActivityTimesHead", bonusNum
+  return LT.Textf("DoubleOutputActivityTimesHead", bonusNum)
 end
 
 function DoubleOutputComp:_GetCountText()
@@ -96,14 +93,12 @@ function DoubleOutputComp:_GetCountText()
   local leftCount = doubleOutputData and doubleOutputData.count or 0
   local isUnlimited = ActivityDataUtils.CheckDoubleOutputTotalCountUnlimited(self.activityTid)
   if isUnlimited then
-    do return LT.Text end
-    return LT.Text, "ActivityExtraDropTimes", nil
+    return LT.Text("ActivityExtraDropTimes")
   end
   if 0 == leftCount then
     return ""
   end
-  do return LT.Textf, "StoreRenewTimes" end
-  return LT.Textf, "StoreRenewTimes", leftCount
+  return LT.Textf("StoreRenewTimes", leftCount)
 end
 
 function DoubleOutputComp:_HasDoubleDropCount()

@@ -42,16 +42,14 @@ local function createTaskAppointBuildTipsState(data)
     if not state.taskCfg.CompleteCondDesc then
       return ""
     end
-    do return LT.Textf, state.taskCfg.CompleteCondDesc, table.unpack(state.taskCfg.CompleteCondPara) end
-    return LT.Textf, state.taskCfg.CompleteCondDesc, table.unpack(state.taskCfg.CompleteCondPara)
+    return LT.Textf(state.taskCfg.CompleteCondDesc, table.unpack(state.taskCfg.CompleteCondPara))
   end
   
   function state.extraTips()
     if not state.taskCfg.ExtraCondDesc then
       return ""
     end
-    do return LT.Textf, state.taskCfg.ExtraCondDesc, table.unpack(state.taskCfg.ExtraCondPara) end
-    return LT.Textf, state.taskCfg.ExtraCondDesc, table.unpack(state.taskCfg.ExtraCondPara)
+    return LT.Textf(state.taskCfg.ExtraCondDesc, table.unpack(state.taskCfg.ExtraCondPara))
   end
   
   function state.showAwardGroup()

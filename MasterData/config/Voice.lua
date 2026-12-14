@@ -5918,7 +5918,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5454_AwakerVoiceTitle|获得提升·三",
     FacialExpressionSwitch = "0,smile",
-    AwakerVoiceContent = "Voice_5454_AwakerVoiceContent|灵感，源源不断......",
+    AwakerVoiceContent = "Voice_5454_AwakerVoiceContent|灵感，源源不断……",
     AwakerVoiceResAffix = "SkillUpgrade_3",
     Sort = 4
   },
@@ -6230,7 +6230,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6033_AwakerVoiceTitle|启灵·远眺",
     FacialExpressionSwitch = "0,shy",
-    AwakerVoiceContent = "Voice_6033_AwakerVoiceContent|真令人惊叹......您漫不经心的一句话，解开了困扰我数月的创作难题。",
+    AwakerVoiceContent = "Voice_6033_AwakerVoiceContent|真令人惊叹……您漫不经心的一句话，解开了困扰我数月的创作难题。",
     AwakerVoiceResAffix = "Potency_1",
     ConditionType = "PotencyLevel",
     ConditionPara = {1},
@@ -6267,7 +6267,7 @@ local Voice = readonly({
       "ActivatePotency_3"
     },
     AwakerVoiceTitle = "Voice_5998_AwakerVoiceTitle|启灵·深思",
-    AwakerVoiceContent = "Voice_5998_AwakerVoiceContent|只需要一点石材，两把刻刀，以及三束向阳生长的鸢尾花......我能为您创造一切。",
+    AwakerVoiceContent = "Voice_5998_AwakerVoiceContent|只需要一点石材，两把刻刀，以及三束向阳生长的鸢尾花……我能为您创造一切。",
     AwakerVoiceResAffix = "Potency_3",
     ConditionType = "PotencyLevel",
     ConditionPara = {3},
@@ -6324,7 +6324,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5098_AwakerVoiceTitle|启灵·绽放",
     FacialExpressionSwitch = "0,Smile",
-    AwakerVoiceContent = "Voice_5098_AwakerVoiceContent|沉睡的主宰在我耳边梦呓，深海的废墟在我眼前不断重组......无数次出现在梦里的景象，终于成真了吗？",
+    AwakerVoiceContent = "Voice_5098_AwakerVoiceContent|沉睡的主宰在我耳边梦呓，深海的废墟在我眼前不断重组……无数次出现在梦里的景象，终于成真了吗？",
     AwakerVoiceResAffix = "Potency_6",
     ConditionType = "PotencyLevel",
     ConditionPara = {15},
@@ -6399,7 +6399,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6242_AwakerVoiceTitle|同调率·四",
     FacialExpressionSwitch = "11.6,smile",
-    AwakerVoiceContent = "Voice_6242_AwakerVoiceContent|微笑和礼仪是一层盔甲，帮助我和其他人保持距离，远离无趣的纷扰。至于我真实的一面......我不介意展现给您哦。",
+    AwakerVoiceContent = "Voice_6242_AwakerVoiceContent|微笑和礼仪是一层盔甲，帮助我和其他人保持距离，远离无趣的纷扰。至于我真实的一面……我不介意展现给您哦。",
     AwakerVoiceResAffix = "Favorite_4",
     ConditionType = "AwakerFavorabilityLevel",
     ConditionPara = {8},
@@ -6418,7 +6418,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6243_AwakerVoiceTitle|同调率·五",
     FacialExpressionSwitch = "0,Smile,12.3,",
-    AwakerVoiceContent = "Voice_6243_AwakerVoiceContent|思绪堆积成白色的石灰质，又被冲刷成美丽的珊瑚。它们与我融为一体，里面跳动着我的脉搏......您愿意来倾听吗？",
+    AwakerVoiceContent = "Voice_6243_AwakerVoiceContent|思绪堆积成白色的石灰质，又被冲刷成美丽的珊瑚。它们与我融为一体，里面跳动着我的脉搏……您愿意来倾听吗？",
     AwakerVoiceResAffix = "Favorite_5",
     ConditionType = "AwakerFavorabilityLevel",
     ConditionPara = {10},
@@ -6437,7 +6437,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6174_AwakerVoiceTitle|闲话·触摸",
     FacialExpressionSwitch = "0,shy,6.4,ShutEye",
-    AwakerVoiceContent = "Voice_6174_AwakerVoiceContent|唔！您的温度对珊瑚而言还是有些偏高了。但是......它既温暖，又炽热。我很喜欢。",
+    AwakerVoiceContent = "Voice_6174_AwakerVoiceContent|唔！您的温度对珊瑚而言还是有些偏高了。但是……它既温暖，又炽热。我很喜欢。",
     AwakerVoiceResAffix = "GossipTouch",
     Sort = 51
   },
@@ -6484,7 +6484,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6525_AwakerVoiceTitle|闲话·喜欢的东西",
     FacialExpressionSwitch = "0,ShutEye",
-    AwakerVoiceContent = "Voice_6525_AwakerVoiceContent|我喜欢闲逛。漫无目的的闲逛。沼泽、墓地、病房、废弃的城堡......在这些地方，我总会收获意外之喜。",
+    AwakerVoiceContent = "Voice_6525_AwakerVoiceContent|我喜欢闲逛。漫无目的的闲逛。沼泽、墓地、病房、废弃的城堡……在这些地方，我总会收获意外之喜。",
     AwakerVoiceResAffix = "GossipFavorite",
     Sort = 57
   },
@@ -6499,7 +6499,7 @@ local Voice = readonly({
       "ClickAwaker"
     },
     AwakerVoiceTitle = "Voice_5687_AwakerVoiceTitle|闲话·讨厌的东西",
-    AwakerVoiceContent = "Voice_5687_AwakerVoiceContent|讨厌的东西......？没有哦。您会讨厌一粒尘埃，或是一片树叶吗？",
+    AwakerVoiceContent = "Voice_5687_AwakerVoiceContent|讨厌的东西……？没有哦。您会讨厌一粒尘埃，或是一片树叶吗？",
     AwakerVoiceResAffix = "GossipNuisance",
     Sort = 58
   },
@@ -6531,7 +6531,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6470_AwakerVoiceTitle|闲话·关于奥瑞塔",
     FacialExpressionSwitch = "0,,8.4,Shy",
-    AwakerVoiceContent = "Voice_6470_AwakerVoiceContent|皮克曼与我正在合作一些有趣的装置艺术，探讨如何通过解构视觉原始主义重构抽象表象主义......咦，奥瑞塔怎么晕倒了？",
+    AwakerVoiceContent = "Voice_6470_AwakerVoiceContent|皮克曼与我正在合作一些有趣的装置艺术，探讨如何通过解构视觉原始主义重构抽象表象主义……咦，奥瑞塔怎么晕倒了？",
     AwakerVoiceResAffix = "GossipOtherAwaker_1",
     ConditionType = "GetAwaker",
     ConditionPara = {15573},
@@ -6627,7 +6627,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5107_AwakerVoiceTitle|获得提升·三",
     FacialExpressionSwitch = "0,shy2",
-    AwakerVoiceContent = "Voice_5107_AwakerVoiceContent|不痛不痒，但......依然十分感谢。",
+    AwakerVoiceContent = "Voice_5107_AwakerVoiceContent|不痛不痒，但……依然十分感谢。",
     AwakerVoiceResAffix = "SkillUpgrade_3",
     Sort = 4
   },
@@ -6977,7 +6977,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5246_AwakerVoiceTitle|启灵·深思",
     FacialExpressionSwitch = "0,shy2",
-    AwakerVoiceContent = "Voice_5246_AwakerVoiceContent|哥哥的血肉和我的身体，融合得更加契合紧密了......",
+    AwakerVoiceContent = "Voice_5246_AwakerVoiceContent|哥哥的血肉和我的身体，融合得更加契合紧密了……",
     AwakerVoiceResAffix = "Potency_3",
     ConditionType = "PotencyLevel",
     ConditionPara = {3},
@@ -7015,7 +7015,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5244_AwakerVoiceTitle|启灵·构筑",
     FacialExpressionSwitch = "0,ShutEye",
-    AwakerVoiceContent = "Voice_5244_AwakerVoiceContent|沐浴在阳光下的感觉......原来这样柔软，令人想要落泪。",
+    AwakerVoiceContent = "Voice_5244_AwakerVoiceContent|沐浴在阳光下的感觉……原来这样柔软，令人想要落泪。",
     AwakerVoiceResAffix = "Potency_5",
     ConditionType = "PotencyLevel",
     ConditionPara = {11},
@@ -7034,7 +7034,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5245_AwakerVoiceTitle|启灵·绽放",
     FacialExpressionSwitch = "0,twinkie2",
-    AwakerVoiceContent = "Voice_5245_AwakerVoiceContent|为表感谢......我要在我的痛苦深处，为您筑起一座隐秘的祭坛。",
+    AwakerVoiceContent = "Voice_5245_AwakerVoiceContent|为表感谢……我要在我的痛苦深处，为您筑起一座隐秘的祭坛。",
     AwakerVoiceResAffix = "Potency_6",
     ConditionType = "PotencyLevel",
     ConditionPara = {15},
@@ -7072,7 +7072,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6438_AwakerVoiceTitle|同调率·二",
     FacialExpressionSwitch = "0,null,18,sad",
-    AwakerVoiceContent = "Voice_6438_AwakerVoiceContent|告诉您一个秘密......其实我讨厌血。讨厌它的颜色，讨厌它的味道。但是我离不开它。\n......我将鲜血咽进食管，又全部呕出来......我唾弃我自己。",
+    AwakerVoiceContent = "Voice_6438_AwakerVoiceContent|告诉您一个秘密……其实我讨厌血。讨厌它的颜色，讨厌它的味道。但是我离不开它。\n……我将鲜血咽进食管，又全部呕出来……我唾弃我自己。",
     AwakerVoiceResAffix = "Favorite_2",
     ConditionType = "AwakerFavorabilityLevel",
     ConditionPara = {4},
@@ -7147,7 +7147,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_4990_AwakerVoiceTitle|闲话·触摸",
     FacialExpressionSwitch = "0,shy2",
-    AwakerVoiceContent = "Voice_4990_AwakerVoiceContent|嗯......用力，用力点。对，就像这样......",
+    AwakerVoiceContent = "Voice_4990_AwakerVoiceContent|嗯……用力，用力点。对，就像这样……",
     AwakerVoiceResAffix = "GossipTouch",
     Sort = 51
   },
@@ -7259,7 +7259,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5392_AwakerVoiceTitle|闲话·关于尤乌哈希",
     FacialExpressionSwitch = "0,sad",
-    AwakerVoiceContent = "Voice_5392_AwakerVoiceContent|尤乌哈希......他有点像我的哥哥，总让我想起那些阴暗、冷淡而失眠的日子。",
+    AwakerVoiceContent = "Voice_5392_AwakerVoiceContent|尤乌哈希……他有点像我的哥哥，总让我想起那些阴暗、冷淡而失眠的日子。",
     AwakerVoiceResAffix = "GossipOtherAwaker_2",
     ConditionType = "GetAwaker",
     ConditionPara = {15598},
@@ -7278,7 +7278,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5555_AwakerVoiceTitle|闲话·关于血液",
     FacialExpressionSwitch = "0,twinkie1",
-    AwakerVoiceContent = "Voice_5555_AwakerVoiceContent|将死之人的鲜血是一种滑腻的液体。只需在脖颈上轻轻一划，鲜血便顺着牙齿之间，变成几道温热的细线，慢慢灌进我的肚子里......呵呵，美味。",
+    AwakerVoiceContent = "Voice_5555_AwakerVoiceContent|将死之人的鲜血是一种滑腻的液体。只需在脖颈上轻轻一划，鲜血便顺着牙齿之间，变成几道温热的细线，慢慢灌进我的肚子里……呵呵，美味。",
     AwakerVoiceResAffix = "GossipSpecial",
     Sort = 52
   },
@@ -7321,7 +7321,7 @@ local Voice = readonly({
       "AwakerPromote"
     },
     AwakerVoiceTitle = "Voice_6200_AwakerVoiceTitle|获得提升·二",
-    AwakerVoiceContent = "Voice_6200_AwakerVoiceContent|我现在很兴奋......不想死的话，最好离我远远的。",
+    AwakerVoiceContent = "Voice_6200_AwakerVoiceContent|我现在很兴奋……不想死的话，最好离我远远的。",
     AwakerVoiceResAffix = "SkillUpgrade_2",
     Sort = 3
   },
@@ -7661,7 +7661,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5177_AwakerVoiceTitle|启灵·凝视",
     FacialExpressionSwitch = "0,serious",
-    AwakerVoiceContent = "Voice_5177_AwakerVoiceContent|这奇妙的感觉......还不赖。比黎凡特巫师的颠茄强点。",
+    AwakerVoiceContent = "Voice_5177_AwakerVoiceContent|这奇妙的感觉……还不赖。比黎凡特巫师的颠茄强点。",
     AwakerVoiceResAffix = "Potency_2",
     ConditionType = "PotencyLevel",
     ConditionPara = {2},
@@ -7697,7 +7697,7 @@ local Voice = readonly({
       "ActivatePotency_4"
     },
     AwakerVoiceTitle = "Voice_5175_AwakerVoiceTitle|启灵·体悟",
-    AwakerVoiceContent = "Voice_5175_AwakerVoiceContent|哈哈哈哈哈，就是这种感觉！给我再来点......双倍，不，十倍剂量！",
+    AwakerVoiceContent = "Voice_5175_AwakerVoiceContent|哈哈哈哈哈，就是这种感觉！给我再来点……双倍，不，十倍剂量！",
     AwakerVoiceResAffix = "Potency_4",
     ConditionType = "PotencyLevel",
     ConditionPara = {7},
@@ -7716,7 +7716,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5174_AwakerVoiceTitle|启灵·构筑",
     FacialExpressionSwitch = "0,crazy2",
-    AwakerVoiceContent = "Voice_5174_AwakerVoiceContent|深红色的胴体，脉动的触手，不断开阖的口器......很好，很好！我已经等不及要撕烂某个人的喉咙了！",
+    AwakerVoiceContent = "Voice_5174_AwakerVoiceContent|深红色的胴体，脉动的触手，不断开阖的口器……很好，很好！我已经等不及要撕烂某个人的喉咙了！",
     AwakerVoiceResAffix = "Potency_5",
     ConditionType = "PotencyLevel",
     ConditionPara = {11},
@@ -7735,7 +7735,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5173_AwakerVoiceTitle|启灵·绽放",
     FacialExpressionSwitch = "0,crazy2",
-    AwakerVoiceContent = "Voice_5173_AwakerVoiceContent|蠕虫。群星。吾乃......尤乌哈希！杀......让我杀！",
+    AwakerVoiceContent = "Voice_5173_AwakerVoiceContent|蠕虫。群星。吾乃……尤乌哈希！杀……让我杀！",
     AwakerVoiceResAffix = "Potency_6",
     ConditionType = "PotencyLevel",
     ConditionPara = {15},
@@ -7843,7 +7843,7 @@ local Voice = readonly({
       "LongPressAwaker"
     },
     AwakerVoiceTitle = "Voice_5073_AwakerVoiceTitle|闲话·触摸",
-    AwakerVoiceContent = "Voice_5073_AwakerVoiceContent|随便摸......这些都是当年在角斗场留下的疤痕，男人的勋章！",
+    AwakerVoiceContent = "Voice_5073_AwakerVoiceContent|随便摸……这些都是当年在角斗场留下的疤痕，男人的勋章！",
     AwakerVoiceResAffix = "GossipTouch",
     Sort = 51
   },
@@ -7953,7 +7953,7 @@ local Voice = readonly({
       "ClickAwaker"
     },
     AwakerVoiceTitle = "Voice_6603_AwakerVoiceTitle|闲话·关于雷娅",
-    AwakerVoiceContent = "Voice_6603_AwakerVoiceContent|雷娅是谁？哦，那个求我揍她的女人。哈哈，有点意思......这里也没那么无聊嘛。",
+    AwakerVoiceContent = "Voice_6603_AwakerVoiceContent|雷娅是谁？哦，那个求我揍她的女人。哈哈，有点意思……这里也没那么无聊嘛。",
     AwakerVoiceResAffix = "GossipOtherAwaker_2",
     ConditionType = "GetAwaker",
     ConditionPara = {15597},
@@ -8710,7 +8710,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5065_AwakerVoiceTitle|获得提升·一",
     FacialExpressionSwitch = "0,smile",
-    AwakerVoiceContent = "Voice_5065_AwakerVoiceContent|有意思......你不害怕获得力量后我将你撕成碎片喂鱼吗？",
+    AwakerVoiceContent = "Voice_5065_AwakerVoiceContent|有意思……你不害怕获得力量后我将你撕成碎片喂鱼吗？",
     AwakerVoiceResAffix = "SkillUpgrade_1",
     Sort = 2
   },
@@ -8783,7 +8783,7 @@ local Voice = readonly({
     TriggerTime = {"StageFail"},
     AwakerVoiceTitle = "Voice_5842_AwakerVoiceTitle|调查中止",
     FacialExpressionSwitch = "0,sad",
-    AwakerVoiceContent = "Voice_5842_AwakerVoiceContent|被扫地出门，流亡大海的滋味......体验一次就够了。",
+    AwakerVoiceContent = "Voice_5842_AwakerVoiceContent|被扫地出门，流亡大海的滋味……体验一次就够了。",
     AwakerVoiceResAffix = "StageFailure",
     Sort = 7
   },
@@ -9093,7 +9093,7 @@ local Voice = readonly({
       "ActivatePotency_1"
     },
     AwakerVoiceTitle = "Voice_6532_AwakerVoiceTitle|启灵·远眺",
-    AwakerVoiceContent = "Voice_6532_AwakerVoiceContent|很好......你有一双能够识人的慧眼。",
+    AwakerVoiceContent = "Voice_6532_AwakerVoiceContent|很好……你有一双能够识人的慧眼。",
     AwakerVoiceResAffix = "Potency_1",
     ConditionType = "PotencyLevel",
     ConditionPara = {1},
@@ -9187,7 +9187,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6680_AwakerVoiceTitle|启灵·绽放",
     FacialExpressionSwitch = "0,ShutEye,8.3,surprised",
-    AwakerVoiceContent = "Voice_6680_AwakerVoiceContent|蛰伏千年的等待，这一刻终于来临......我才是非利士人唯一的主宰！",
+    AwakerVoiceContent = "Voice_6680_AwakerVoiceContent|蛰伏千年的等待，这一刻终于来临……我才是非利士人唯一的主宰！",
     AwakerVoiceResAffix = "Potency_6",
     ConditionType = "PotencyLevel",
     ConditionPara = {15},
@@ -9243,7 +9243,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5180_AwakerVoiceTitle|同调率·三",
     FacialExpressionSwitch = "8.6,surprised",
-    AwakerVoiceContent = "Voice_5180_AwakerVoiceContent|我从你的双眼里......看到了闪烁的辉光，那是野心和欲望之烈火。凡人，认识你自己！我们才是同类人！",
+    AwakerVoiceContent = "Voice_5180_AwakerVoiceContent|我从你的双眼里……看到了闪烁的辉光，那是野心和欲望之烈火。凡人，认识你自己！我们才是同类人！",
     AwakerVoiceResAffix = "Favorite_3",
     ConditionType = "AwakerFavorabilityLevel",
     ConditionPara = {6},
@@ -9300,7 +9300,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6022_AwakerVoiceTitle|闲话·触摸",
     FacialExpressionSwitch = "0,ShutEye,3.5,smile",
-    AwakerVoiceContent = "Voice_6022_AwakerVoiceContent|为这肌肉战栗吧......它为了斩下你的头颅而时刻准备着。",
+    AwakerVoiceContent = "Voice_6022_AwakerVoiceContent|为这肌肉战栗吧……它为了斩下你的头颅而时刻准备着。",
     AwakerVoiceResAffix = "GossipTouch",
     Sort = 51
   },
@@ -9315,7 +9315,7 @@ local Voice = readonly({
       "ClickAwaker"
     },
     AwakerVoiceTitle = "Voice_6329_AwakerVoiceTitle|闲话·关于融蚀",
-    AwakerVoiceContent = "Voice_6329_AwakerVoiceContent|试过将融蚀浆直接灌进身体吗？黑色的黏液就像蝰蛇，一路缠上你的心脏，然后......砰！你的身体会炸成一团温暖的浆水。恶心，但很有效。",
+    AwakerVoiceContent = "Voice_6329_AwakerVoiceContent|试过将融蚀浆直接灌进身体吗？黑色的黏液就像蝰蛇，一路缠上你的心脏，然后……砰！你的身体会炸成一团温暖的浆水。恶心，但很有效。",
     AwakerVoiceResAffix = "GossipAblation",
     Sort = 55
   },
@@ -9346,7 +9346,7 @@ local Voice = readonly({
       "ClickAwaker"
     },
     AwakerVoiceTitle = "Voice_5172_AwakerVoiceTitle|闲话·喜欢的东西",
-    AwakerVoiceContent = "Voice_5172_AwakerVoiceContent|我喜欢吃烤章鱼、煮章鱼、煎章鱼......某些人认为我在故意亵渎神明，不好意思，因为章鱼实在是太美味了，哈哈哈哈哈！",
+    AwakerVoiceContent = "Voice_5172_AwakerVoiceContent|我喜欢吃烤章鱼、煮章鱼、煎章鱼……某些人认为我在故意亵渎神明，不好意思，因为章鱼实在是太美味了，哈哈哈哈哈！",
     AwakerVoiceResAffix = "GossipFavorite",
     Sort = 57
   },
@@ -11393,7 +11393,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6729_AwakerVoiceTitle|闲话·触摸",
     FacialExpressionSwitch = "0,Serious",
-    AwakerVoiceContent = "Voice_6729_AwakerVoiceContent|很在意这幅躯体的模样吗？请不要胡思乱想，我出生时，是有一张人类脸庞的。",
+    AwakerVoiceContent = "Voice_6729_AwakerVoiceContent|很在意这副躯体的模样吗？请不要胡思乱想，我出生时，是有一张人类脸庞的。",
     AwakerVoiceResAffix = "GossipTouch",
     Sort = 51
   },
@@ -12684,7 +12684,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6220_AwakerVoiceTitle|启灵·绽放",
     FacialExpressionSwitch = "0,Null,2.3,,7,ShutEye2,12.2,Excited",
-    AwakerVoiceContent = "Voice_6220_AwakerVoiceContent|我看到......祂从井下的黑暗中攀爬而上，无数眼睛自肉卵上浮现。它们凝望着我，唤我......迷宫之神。",
+    AwakerVoiceContent = "Voice_6220_AwakerVoiceContent|我看到……祂从井下的黑暗中攀爬而上，无数眼睛自肉卵上浮现。它们凝望着我，唤我……迷宫之神。",
     AwakerVoiceResAffix = "Potency_6",
     ConditionType = "PotencyLevel",
     ConditionPara = {15},
@@ -15127,7 +15127,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5900_AwakerVoiceTitle|闲话·喜欢的东西",
     FacialExpressionSwitch = "8.1,Smile",
-    AwakerVoiceContent = "Voice_5900_AwakerVoiceContent|喜欢的东西……王不应有如此表征，但如果能远离恼人的奏本和祷告，蜷于软塌之上，余自然是乐得清闲。",
+    AwakerVoiceContent = "Voice_5900_AwakerVoiceContent|喜欢的东西……王不应有如此表征，但如果能远离恼人的奏本和祷告，蜷于软榻之上，余自然是乐得清闲。",
     AwakerVoiceResAffix = "GossipFavorite",
     Sort = 57
   },
@@ -15965,7 +15965,7 @@ local Voice = readonly({
       "ClickAwaker"
     },
     AwakerVoiceTitle = "Voice_5287_AwakerVoiceTitle|闲话·关于过去",
-    AwakerVoiceContent = "Voice_5287_AwakerVoiceContent|为了在一切毁灭后仍存续于世，我将灵与血分给了太多太多人。我如今的力量，与刚接受这意志时的可相去甚远……",
+    AwakerVoiceContent = "Voice_5287_AwakerVoiceContent|为了在一切毁灭后仍存续于世，我将灵与血分给了太多太多人。我如今的力量，与刚接受这意志时相比可相去甚远……",
     AwakerVoiceResAffix = "GossipSpecial",
     Sort = 54
   },
@@ -20586,7 +20586,7 @@ local Voice = readonly({
       "Slot_Defend"
     },
     AwakerVoiceTitle = "Voice_6601_AwakerVoiceTitle|防御·抑郁",
-    AwakerVoiceContent = "Voice_6601_AwakerVoiceContent|不要......",
+    AwakerVoiceContent = "Voice_6601_AwakerVoiceContent|不要……",
     AwakerVoiceResAffix = "Defence_2",
     Sort = 11
   },
@@ -20681,7 +20681,7 @@ local Voice = readonly({
       "Slot_Skill1"
     },
     AwakerVoiceTitle = "Voice_6451_AwakerVoiceTitle|技能·一·抑郁",
-    AwakerVoiceContent = "Voice_6451_AwakerVoiceContent|别这样......",
+    AwakerVoiceContent = "Voice_6451_AwakerVoiceContent|别这样……",
     AwakerVoiceResAffix = "Skill1_2",
     Sort = 17
   },
@@ -20713,7 +20713,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_4959_AwakerVoiceTitle|技能·二·抑郁",
     FacialExpressionSwitch = "0,sad",
-    AwakerVoiceContent = "Voice_4959_AwakerVoiceContent|抱歉......我不想这样的……",
+    AwakerVoiceContent = "Voice_4959_AwakerVoiceContent|抱歉……我不想这样的……",
     AwakerVoiceResAffix = "Skill2_2",
     Sort = 19
   },
@@ -20801,7 +20801,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6576_AwakerVoiceTitle|启灵·远眺",
     FacialExpressionSwitch = "0,insane1,7,insane2",
-    AwakerVoiceContent = "Voice_6576_AwakerVoiceContent|这感觉真奇怪......我是不是快死了？不，救救我！不要！！！",
+    AwakerVoiceContent = "Voice_6576_AwakerVoiceContent|这感觉真奇怪……我是不是快死了？不，救救我！不要！！！",
     AwakerVoiceResAffix = "Potency_1",
     ConditionType = "PotencyLevel",
     ConditionPara = {1},
@@ -20820,7 +20820,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_4928_AwakerVoiceTitle|启灵·凝视",
     FacialExpressionSwitch = "0,surprised",
-    AwakerVoiceContent = "Voice_4928_AwakerVoiceContent|咦，我还活着......您，真的不会偷走我的器官，抓我去做实验吗？",
+    AwakerVoiceContent = "Voice_4928_AwakerVoiceContent|咦，我还活着……您，真的不会偷走我的器官，抓我去做实验吗？",
     AwakerVoiceResAffix = "Potency_2",
     ConditionType = "PotencyLevel",
     ConditionPara = {2},
@@ -20839,7 +20839,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_4926_AwakerVoiceTitle|启灵·深思",
     FacialExpressionSwitch = "0,sad",
-    AwakerVoiceContent = "Voice_4926_AwakerVoiceContent|老爷，您真是个好心人。可惜我没有什么可以报答您，我只是个一无是处的家伙......",
+    AwakerVoiceContent = "Voice_4926_AwakerVoiceContent|老爷，您真是个好心人。可惜我没有什么可以报答您，我只是个一无是处的家伙……",
     AwakerVoiceResAffix = "Potency_3",
     ConditionType = "PotencyLevel",
     ConditionPara = {3},
@@ -20858,7 +20858,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_4927_AwakerVoiceTitle|启灵·体悟",
     FacialExpressionSwitch = "0,surprised1",
-    AwakerVoiceContent = "Voice_4927_AwakerVoiceContent|......再进一步，就能和「她们」彻底分离了吗？",
+    AwakerVoiceContent = "Voice_4927_AwakerVoiceContent|……再进一步，就能和「她们」彻底分离了吗？",
     AwakerVoiceResAffix = "Potency_4",
     ConditionType = "PotencyLevel",
     ConditionPara = {7},
@@ -20877,7 +20877,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_4924_AwakerVoiceTitle|启灵·构筑",
     FacialExpressionSwitch = "0,insane2,9,angry",
-    AwakerVoiceContent = "Voice_4924_AwakerVoiceContent|感受到了不净之源......向本体又接近了一步......啊啊啊，让我来撕碎这个世界！",
+    AwakerVoiceContent = "Voice_4924_AwakerVoiceContent|感受到了不净之源……向本体又接近了一步……啊啊啊，让我来撕碎这个世界！",
     AwakerVoiceResAffix = "Potency_5",
     ConditionType = "PotencyLevel",
     ConditionPara = {11},
@@ -20896,7 +20896,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_4925_AwakerVoiceTitle|启灵·绽放",
     FacialExpressionSwitch = "0,smile1",
-    AwakerVoiceContent = "Voice_4925_AwakerVoiceContent|我们......准备好了。请下达指令吧，守密人。",
+    AwakerVoiceContent = "Voice_4925_AwakerVoiceContent|我们……准备好了。请下达指令吧，守密人。",
     AwakerVoiceResAffix = "Potency_6",
     ConditionType = "PotencyLevel",
     ConditionPara = {15},
@@ -20915,7 +20915,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6135_AwakerVoiceTitle|同调率·一",
     FacialExpressionSwitch = "0,smile3,5,surprised1,16.7,insane1",
-    AwakerVoiceContent = "Voice_6135_AwakerVoiceContent|我现在感觉好极了。什么，您说我已经被其他东西攫取了心智？胡、胡说......呃……",
+    AwakerVoiceContent = "Voice_6135_AwakerVoiceContent|我现在感觉好极了。什么，您说我已经被其他东西攫取了心智？胡、胡说……呃……",
     AwakerVoiceResAffix = "Favorite_1",
     ConditionType = "AwakerFavorabilityLevel",
     ConditionPara = {2},
@@ -20971,7 +20971,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6132_AwakerVoiceTitle|同调率·四",
     FacialExpressionSwitch = "0,sad,25,smile3",
-    AwakerVoiceContent = "Voice_6132_AwakerVoiceContent|我曾经每天工作到半夜，纺织、洗衣、打扫、保姆、甚至清道夫……我什么都做，只要能挣钱。那时候，活着，就只是活着而已。\n现在，我们有新鲜的食物，温暖的床铺，还有您这样好心的老爷......真是想都不敢想。",
+    AwakerVoiceContent = "Voice_6132_AwakerVoiceContent|我曾经每天工作到半夜，纺织、洗衣、打扫、保姆、甚至清道夫……我什么都做，只要能挣钱。那时候，活着，就只是活着而已。\n现在，我们有新鲜的食物，温暖的床铺，还有您这样好心的老爷……真是想都不敢想。",
     AwakerVoiceResAffix = "Favorite_4",
     ConditionType = "AwakerFavorabilityLevel",
     ConditionPara = {8},
@@ -21025,7 +21025,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5137_AwakerVoiceTitle|闲话·关于融蚀",
     FacialExpressionSwitch = "0,insane2",
-    AwakerVoiceContent = "Voice_5137_AwakerVoiceContent|那是......血管里奔涌的漆黑黏液，湮灭一切呻吟的终极力量！「我」即诞生于此，为破坏而生！哈哈哈！",
+    AwakerVoiceContent = "Voice_5137_AwakerVoiceContent|那是……血管里奔涌的漆黑黏液，湮灭一切呻吟的终极力量！「我」即诞生于此，为破坏而生！哈哈哈！",
     AwakerVoiceResAffix = "GossipAblation",
     Sort = 55
   },
@@ -21089,7 +21089,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5362_AwakerVoiceTitle|闲话·关于守密人",
     FacialExpressionSwitch = "0,sad",
-    AwakerVoiceContent = "Voice_5362_AwakerVoiceContent|请放心，我们几个都是很有用的。我可以缝纫、打扫，另一个我擅长战斗，还有其他的我......",
+    AwakerVoiceContent = "Voice_5362_AwakerVoiceContent|请放心，我们几个都是很有用的。我可以缝纫、打扫，另一个我擅长战斗，还有其他的我……",
     AwakerVoiceResAffix = "GossipLead",
     Sort = 59
   },
@@ -21142,7 +21142,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5272_AwakerVoiceTitle|闲话·关于自己",
     FacialExpressionSwitch = "0,serious,7.9,sad",
-    AwakerVoiceContent = "Voice_5272_AwakerVoiceContent|手臂，恼人的手臂！它们总爱拽住我的头发不放。连自己的手都控制不了，我真是个一无是处的家伙......不如......",
+    AwakerVoiceContent = "Voice_5272_AwakerVoiceContent|手臂，恼人的手臂！它们总爱拽住我的头发不放。连自己的手都控制不了，我真是个一无是处的家伙……不如……",
     AwakerVoiceResAffix = "GossipSpecial",
     Sort = 52
   },
@@ -21989,7 +21989,7 @@ local Voice = readonly({
       "Slot_Defend"
     },
     AwakerVoiceTitle = "Voice_5716_AwakerVoiceTitle|防御·一",
-    AwakerVoiceContent = "Voice_5716_AwakerVoiceContent|呜......",
+    AwakerVoiceContent = "Voice_5716_AwakerVoiceContent|呜……",
     AwakerVoiceResAffix = "Defence_1",
     Sort = 10
   },
@@ -22207,7 +22207,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5205_AwakerVoiceTitle|启灵·远眺",
     FacialExpressionSwitch = "0,shy",
-    AwakerVoiceContent = "Voice_5205_AwakerVoiceContent|呀！承蒙主人看重，珈伦只是一介卑微的侍女罢了......",
+    AwakerVoiceContent = "Voice_5205_AwakerVoiceContent|呀！承蒙主人看重，珈伦只是一介卑微的侍女罢了……",
     AwakerVoiceResAffix = "Potency_1",
     ConditionType = "PotencyLevel",
     ConditionPara = {1},
@@ -22243,7 +22243,7 @@ local Voice = readonly({
       "ActivatePotency_3"
     },
     AwakerVoiceTitle = "Voice_5285_AwakerVoiceTitle|启灵·深思",
-    AwakerVoiceContent = "Voice_5285_AwakerVoiceContent|珈伦的眼力提升了......主人，你是不是又忘记梳头了！",
+    AwakerVoiceContent = "Voice_5285_AwakerVoiceContent|珈伦的眼力提升了……主人，你是不是又忘记梳头了！",
     AwakerVoiceResAffix = "Potency_3",
     ConditionType = "PotencyLevel",
     ConditionPara = {3},
@@ -22280,7 +22280,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5283_AwakerVoiceTitle|启灵·构筑",
     FacialExpressionSwitch = "0,ShutEye,13.6,",
-    AwakerVoiceContent = "Voice_5283_AwakerVoiceContent|这是与湖水同样古老、属于「我们」的音乐。主人，一起来跳舞吧！趁珈伦的声音还没有被「祂」夺走......",
+    AwakerVoiceContent = "Voice_5283_AwakerVoiceContent|这是与湖水同样古老、属于「我们」的音乐。主人，一起来跳舞吧！趁珈伦的声音还没有被「祂」夺走……",
     AwakerVoiceResAffix = "Potency_5",
     ConditionType = "PotencyLevel",
     ConditionPara = {11},
@@ -22299,7 +22299,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5284_AwakerVoiceTitle|启灵·绽放",
     FacialExpressionSwitch = "0,sad",
-    AwakerVoiceContent = "Voice_5284_AwakerVoiceContent|主人！珈伦的声音......在消失......救......",
+    AwakerVoiceContent = "Voice_5284_AwakerVoiceContent|主人！珈伦的声音……在消失……救……",
     AwakerVoiceResAffix = "Potency_6",
     ConditionType = "PotencyLevel",
     ConditionPara = {15},
@@ -22393,7 +22393,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6533_AwakerVoiceTitle|同调率·五",
     FacialExpressionSwitch = "0,ShutEye,15.5,sad,23.7,",
-    AwakerVoiceContent = "Voice_6533_AwakerVoiceContent|珈伦的故乡非常美丽！是位于湖中的石头城哦。\n每逢凸月，我们会在火焰中无声跳舞、祭祀…...\n说实话，珈伦刚来大学的时候，每天晚上都很想家，还在被窝里偷偷哭呢。不过现在，珈伦拥有了新的家、新的家人，一切都好起来了！",
+    AwakerVoiceContent = "Voice_6533_AwakerVoiceContent|珈伦的故乡非常美丽！是位于湖中的石头城哦。\n每逢凸月，我们会在火焰中无声跳舞、祭祀……\n说实话，珈伦刚来大学的时候，每天晚上都很想家，还在被窝里偷偷哭呢。不过现在，珈伦拥有了新的家、新的家人，一切都好起来了！",
     AwakerVoiceResAffix = "Favorite_5",
     ConditionType = "AwakerFavorabilityLevel",
     ConditionPara = {10},
@@ -22412,7 +22412,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5517_AwakerVoiceTitle|闲话·触摸",
     FacialExpressionSwitch = "0,shy",
-    AwakerVoiceContent = "Voice_5517_AwakerVoiceContent|呀！现在几点了！抱歉主人......珈伦不该工作开小差的！可实在是太困了......",
+    AwakerVoiceContent = "Voice_5517_AwakerVoiceContent|呀！现在几点了！抱歉主人……珈伦不该工作开小差的！可实在是太困了……",
     AwakerVoiceResAffix = "GossipTouch",
     Sort = 51
   },
@@ -22476,7 +22476,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5764_AwakerVoiceTitle|闲话·讨厌的东西",
     FacialExpressionSwitch = "0,serious,7.8,",
-    AwakerVoiceContent = "Voice_5764_AwakerVoiceContent|嗯？大家怎么都不说话了？珈伦讨厌安静，我来给你们讲个故事吧。从前有座山......",
+    AwakerVoiceContent = "Voice_5764_AwakerVoiceContent|嗯？大家怎么都不说话了？珈伦讨厌安静，我来给你们讲个故事吧。从前有座山……",
     AwakerVoiceResAffix = "GossipNuisance",
     Sort = 58
   },
@@ -22527,7 +22527,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6274_AwakerVoiceTitle|闲话·关于詹金",
     FacialExpressionSwitch = "0,angry,9.9,snide",
-    AwakerVoiceContent = "Voice_6274_AwakerVoiceContent|听说来了个贫民窟的小偷，还带着一只胖老鼠？呵呵呵呵......看我替天行道，为主人铲除祸患！",
+    AwakerVoiceContent = "Voice_6274_AwakerVoiceContent|听说来了个贫民窟的小偷，还带着一只胖老鼠？呵呵呵呵……看我替天行道，为主人铲除祸患！",
     AwakerVoiceResAffix = "GossipOtherAwaker_2",
     ConditionType = "GetAwaker",
     ConditionPara = {15593},
@@ -24439,7 +24439,7 @@ local Voice = readonly({
       "ClickAwaker"
     },
     AwakerVoiceTitle = "Voice_5564_AwakerVoiceTitle|同调率·一",
-    AwakerVoiceContent = "Voice_5564_AwakerVoiceContent|你这幅踌躇满志，好像随时都为为「拯救世界」而献身的样子，让人看到就感觉关节发痒。",
+    AwakerVoiceContent = "Voice_5564_AwakerVoiceContent|你这幅踌躇满志，好像随时都为「拯救世界」而献身的样子，让人看到就感觉关节发痒。",
     AwakerVoiceResAffix = "Favorite_1",
     ConditionType = "AwakerFavorabilityLevel",
     ConditionPara = {2},
@@ -27352,7 +27352,7 @@ local Voice = readonly({
     TriggerTime = {"GetAwaker"},
     AwakerVoiceTitle = "Voice_5441_AwakerVoiceTitle|唤醒",
     FacialExpressionSwitch = "0,Angry,9.8,Shy",
-    AwakerVoiceContent = "Voice_5441_AwakerVoiceContent|噫！这满地的脏污与秽乱......我的双脚无处安放。那么，献出你柔软的背脊吧，凡人。",
+    AwakerVoiceContent = "Voice_5441_AwakerVoiceContent|噫！这满地的脏污与秽乱……我的双脚无处安放。那么，献出你柔软的背脊吧，凡人。",
     AwakerVoiceResAffix = "Summon",
     Sort = 1
   },
@@ -27717,7 +27717,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6334_AwakerVoiceTitle|启灵·凝视",
     FacialExpressionSwitch = "0,Sad,7.0,ShutEye",
-    AwakerVoiceContent = "Voice_6334_AwakerVoiceContent|你的黑眼圈又重了......何必如此劳碌？你得像我一样，学着享受闲暇的时光。",
+    AwakerVoiceContent = "Voice_6334_AwakerVoiceContent|你的黑眼圈又重了……何必如此劳碌？你得像我一样，学着享受闲暇的时光。",
     AwakerVoiceResAffix = "Potency_2",
     ConditionType = "PotencyLevel",
     ConditionPara = {2},
@@ -27736,7 +27736,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6338_AwakerVoiceTitle|启灵·深思",
     FacialExpressionSwitch = "0,ShutEye,6.8,Shy",
-    AwakerVoiceContent = "Voice_6338_AwakerVoiceContent|嘘......清晨河谷的霞光，想必也是第一次见吧？这是对你忠诚的奖励。",
+    AwakerVoiceContent = "Voice_6338_AwakerVoiceContent|嘘……清晨河谷的霞光，想必也是第一次见吧？这是对你忠诚的奖励。",
     AwakerVoiceResAffix = "Potency_3",
     ConditionType = "PotencyLevel",
     ConditionPara = {3},
@@ -27774,7 +27774,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6336_AwakerVoiceTitle|启灵·构筑",
     FacialExpressionSwitch = "0,Crazy",
-    AwakerVoiceContent = "Voice_6336_AwakerVoiceContent|很好......开始接近原本的模样了。",
+    AwakerVoiceContent = "Voice_6336_AwakerVoiceContent|很好……开始接近原本的模样了。",
     AwakerVoiceResAffix = "Potency_5",
     ConditionType = "PotencyLevel",
     ConditionPara = {11},
@@ -27793,7 +27793,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6337_AwakerVoiceTitle|启灵·绽放",
     FacialExpressionSwitch = "0,Crazy",
-    AwakerVoiceContent = "Voice_6337_AwakerVoiceContent|这是足以抗衡「绿色腐败」的力量......你触碰了不该触碰的东西。我呢，再也不会放你离开了。",
+    AwakerVoiceContent = "Voice_6337_AwakerVoiceContent|这是足以抗衡「绿色腐败」的力量……你触碰了不该触碰的东西。我呢，再也不会放你离开了。",
     AwakerVoiceResAffix = "Potency_6",
     ConditionType = "PotencyLevel",
     ConditionPara = {15},
@@ -27907,7 +27907,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6124_AwakerVoiceTitle|闲话·触摸",
     FacialExpressionSwitch = "0,ShutEye",
-    AwakerVoiceContent = "Voice_6124_AwakerVoiceContent|嗯......轻重有度，按摩手法不错~",
+    AwakerVoiceContent = "Voice_6124_AwakerVoiceContent|嗯……轻重有度，按摩手法不错~",
     AwakerVoiceResAffix = "GossipTouch",
     Sort = 51
   },
@@ -27987,7 +27987,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5755_AwakerVoiceTitle|闲话·关于守密人",
     FacialExpressionSwitch = "0,ShutEye,5.9,Shy, 12.5,ShutEye",
-    AwakerVoiceContent = "Voice_5755_AwakerVoiceContent|你是我心爱的仆从。我知道，你们把这称为朋友、伙伴、同志......没关系，一切随你高兴。",
+    AwakerVoiceContent = "Voice_5755_AwakerVoiceContent|你是我心爱的仆从。我知道，你们把这称为朋友、伙伴、同志……没关系，一切随你高兴。",
     AwakerVoiceResAffix = "GossipLead",
     Sort = 59
   },
@@ -28003,7 +28003,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_5991_AwakerVoiceTitle|闲话·关于潘狄娅",
     FacialExpressionSwitch = "0,Smile,5.5,Laugh,11.6,ShutEye",
-    AwakerVoiceContent = "Voice_5991_AwakerVoiceContent|潘狄娅......她管这也叫调教？哈哈......容我先笑一会。人类终归还是太心慈手软了一些，做什么看起来都像过家家。",
+    AwakerVoiceContent = "Voice_5991_AwakerVoiceContent|潘狄娅……她管这也叫调教？哈哈……容我先笑一会。人类终归还是太心慈手软了一些，做什么看起来都像过家家。",
     AwakerVoiceResAffix = "GossipOtherAwaker_1",
     ConditionType = "GetAwaker",
     ConditionPara = {15560},
@@ -28022,7 +28022,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_6681_AwakerVoiceTitle|闲话·关于凯刻斯",
     FacialExpressionSwitch = "0,Shy,5.9,",
-    AwakerVoiceContent = "Voice_6681_AwakerVoiceContent|刚才走过的，是深海的混种么？唔......看看这挺直的脊梁吧，今夜我就要见到他匍匐跪地的模样。",
+    AwakerVoiceContent = "Voice_6681_AwakerVoiceContent|刚才走过的，是深海的混种么？唔……看看这挺直的脊梁吧，今夜我就要见到他匍匐跪地的模样。",
     AwakerVoiceResAffix = "GossipOtherAwaker_2",
     ConditionType = "GetAwaker",
     ConditionPara = {15594},
@@ -31590,7 +31590,7 @@ local Voice = readonly({
       "ClickAwaker"
     },
     AwakerVoiceTitle = "Voice_56319_AwakerVoiceTitle|闲话·关于痛苦",
-    AwakerVoiceContent = "Voice_56319_AwakerVoiceContent|花的盛放有多么美，花的凋谢就有多么令人难过，可无论难过多少次，我总是忍不住为那些花停留、哀悼。如果因为畏惧痛苦就它们视而不见，那这些花，该有多伤心啊……",
+    AwakerVoiceContent = "Voice_56319_AwakerVoiceContent|花的盛放有多么美，花的凋谢就有多么令人难过，可无论难过多少次，我总是忍不住为那些花停留、哀悼。如果因为畏惧痛苦对它们视而不见，那这些花，该有多伤心啊……",
     AwakerVoiceResAffix = "Gossip_Pain",
     Sort = 65
   },
@@ -33004,7 +33004,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_67297_AwakerVoiceTitle|闲话·触摸",
     FacialExpressionSwitch = "4,Shy",
-    AwakerVoiceContent = "Voice_67297_AwakerVoiceContent|你想要确认什么吗？可惜，这具躯体的感官与心智受到太多限制和约束，若你我在深渊中相会，我便能带你领略更多……",
+    AwakerVoiceContent = "Voice_67297_AwakerVoiceContent|你想要确认什么吗？可惜，这副躯体的感官与心智受到太多限制和约束，若你我在深渊中相会，我便能带你领略更多……",
     AwakerVoiceResAffix = "GossipTouch",
     Sort = 51
   },
@@ -36655,7 +36655,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_95399_AwakerVoiceTitle|同调率·五",
     FacialExpressionSwitch = "0,Sad",
-    AwakerVoiceContent = "Voice_95399_AwakerVoiceContent|来守密人，坐过来点，现在显得太生分了。\n你知道么，当第一次见到你时，我从未想过有朝一日，可以在你这里卸下那被称作残忍和冷酷的外壳。有些可笑对吧，凶名赫赫的爆燃之主，却渴望得到一位可以倾诉真心的家人。\n答应我，如果那天你撑不住了……就在心里呼唤吾之名讳，吾会带着你一同，前往吾之国度。虽然这只能延缓一切的到来，但起码在最后的时刻，你可以在吾怀里，好好地休息一下了。",
+    AwakerVoiceContent = "Voice_95399_AwakerVoiceContent|来守密人，坐过来点，现在显得太生分了。\n你知道么，当第一次见到你时，我从未想过有朝一日，可以在你这里卸下那被称作残忍和冷酷的外壳。有些可笑对吧，凶名赫赫的爆燃之主，却渴望得到一位可以倾诉真心的家人。\n答应我，如果哪天你撑不住了……就在心里呼唤吾之名讳，吾会带着你一同，前往吾之国度。虽然这只能延缓一切的到来，但起码在最后的时刻，你可以在吾怀里，好好地休息一下了。",
     AwakerVoiceResAffix = "Favorite_5",
     ConditionType = "AwakerFavorabilityLevel",
     ConditionPara = {10},
@@ -38270,7 +38270,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_100335_AwakerVoiceTitle|闲话：关于模特",
     FacialExpressionSwitch = "0,Excited",
-    AwakerVoiceContent = "Voice_100335_AwakerVoiceContent|守密人，请问我什么时候能去学院的墓地里参观吗？那里埋葬的伟大灵魂，一定能给我带来异乎寻常的灵感！请放心，我保证不会再把那些尸体挖出来近距离观摩了……",
+    AwakerVoiceContent = "Voice_100335_AwakerVoiceContent|守密人，请问我什么时候能去学院的墓地里参观？那里埋葬的伟大灵魂，一定能给我带来异乎寻常的灵感！请放心，我保证不会再把那些尸体挖出来近距离观摩了……",
     AwakerVoiceResAffix = "GossipSpecial",
     Sort = 42
   },
@@ -44042,7 +44042,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_146181_AwakerVoiceTitle|闲话·喜欢的东西",
     FacialExpressionSwitch = "0,ShutEye,8,Smile",
-    AwakerVoiceContent = "Voice_146181_AwakerVoiceContent|勇敢的，懦弱的，坚强的，脆弱的……呵，不，我不在意对手是一个什么样的人。无论是什么样的一个有实力的对手，便能让我感到愉悦。",
+    AwakerVoiceContent = "Voice_146181_AwakerVoiceContent|勇敢的，懦弱的，坚强的，脆弱的……呵，不，我不在意对手是一个什么样的人。无论是什么样的一个有实力的对手，都能让我感到愉悦。",
     AwakerVoiceResAffix = "GossipFavorite",
     Sort = 40
   },
@@ -44496,7 +44496,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_149684_AwakerVoiceTitle|启灵·构筑",
     FacialExpressionSwitch = "0,Happy",
-    AwakerVoiceContent = "Voice_149684_AwakerVoiceContent|感谢诸位信众的供奉！善解人意的教母会在神殿内为你也雕筑一尊纯金塑像的。唉呀，为了这尊塑像能够展现出您那冷峻优美的体态，可还得再好好搜罗一番呐~",
+    AwakerVoiceContent = "Voice_149684_AwakerVoiceContent|感谢诸位信众的供奉！善解人意的教母会在神殿内为你也雕铸一尊纯金塑像的。唉呀，为了这尊塑像能够展现出您那冷峻优美的体态，可还得再好好搜罗一番呐~",
     AwakerVoiceResAffix = "Potency_5",
     ConditionType = "PotencyLevel",
     ConditionPara = {11},
@@ -44610,7 +44610,7 @@ local Voice = readonly({
     },
     AwakerVoiceTitle = "Voice_149677_AwakerVoiceTitle|同调率·五",
     FacialExpressionSwitch = "0,Shy,5.8,Shy2,27.5,Cute,38.4,Shy",
-    AwakerVoiceContent = "Voice_149677_AwakerVoiceContent|守密人，您已经准备好听卡拉布的真心话了吗？\n卡拉布从哪里来，根本就不重要。重要的是，您是我上天赐给我的最宝贵的礼物，卡拉布已经决定永远、永远留在您这位贵人身边了。\n您觉得这也是诡计的一部分，好让您不要再追查了？嘻嘻，您猜呢？\n总之，作为说出真心话的奖赏，可以给卡拉布一颗苹果味软糖吗？",
+    AwakerVoiceContent = "Voice_149677_AwakerVoiceContent|守密人，您已经准备好听卡拉布的真心话了吗？\n卡拉布从哪里来，根本就不重要。重要的是，您是上天赐给我的最宝贵的礼物，卡拉布已经决定永远、永远留在您这位贵人身边了。\n您觉得这也是诡计的一部分，好让您不要再追查了？嘻嘻，您猜呢？\n总之，作为说出真心话的奖赏，可以给卡拉布一颗苹果味软糖吗？",
     AwakerVoiceResAffix = "Favorite_5",
     ConditionType = "AwakerFavorabilityLevel",
     ConditionPara = {10},
@@ -44766,6 +44766,1322 @@ local Voice = readonly({
     AwakerVoiceContent = "Voice_149695_AwakerVoiceContent|咦，有人说我是假仙女…被拆穿了呢，嘻嘻。我知道你不会在意的，对吧？",
     AwakerVoiceResAffix = "GossipOtherAwaker_3",
     Sort = 38
+  },
+  [150471] = {
+    ID = 150471,
+    CnID = "语音@负誓·奥吉尔召唤",
+    BaseSortID = 2779,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {"GetAwaker"},
+    AwakerVoiceTitle = "Voice_150471_AwakerVoiceTitle|唤醒",
+    AwakerVoiceContent = "Voice_150471_AwakerVoiceContent|荣誉、正义、忠诚……一切足以称之为美德之物，皆死于我自己手中。您所召唤而来的，并非心怀光明的骑士，不过是一介无能的罪人。即便如此，我仍会以此残躯竭力护卫您。请下令吧——倘若您尚且信任我的话。",
+    AwakerVoiceResAffix = "Summon",
+    Sort = 1
+  },
+  [150473] = {
+    ID = 150473,
+    CnID = "语音@负誓·奥吉尔等级技能提升1",
+    BaseSortID = 2780,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "AwakerPromote"
+    },
+    AwakerVoiceTitle = "Voice_150473_AwakerVoiceTitle|获得提升·一",
+    AwakerVoiceContent = "Voice_150473_AwakerVoiceContent|真的要擢升我吗？……好吧，感谢您。",
+    AwakerVoiceResAffix = "SkillUpgrade_1",
+    Sort = 2
+  },
+  [150468] = {
+    ID = 150468,
+    CnID = "语音@负誓·奥吉尔等级技能提升2",
+    BaseSortID = 2781,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "AwakerPromote"
+    },
+    AwakerVoiceTitle = "Voice_150468_AwakerVoiceTitle|获得提升·二",
+    AwakerVoiceContent = "Voice_150468_AwakerVoiceContent|给我安静点！……抱歉，随着力量的提升，那恶魔也愈加活跃了。",
+    AwakerVoiceResAffix = "SkillUpgrade_2",
+    Sort = 3
+  },
+  [150479] = {
+    ID = 150479,
+    CnID = "语音@负誓·奥吉尔等级技能提升3",
+    BaseSortID = 2782,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "AwakerPromote"
+    },
+    AwakerVoiceTitle = "Voice_150479_AwakerVoiceTitle|获得提升·三",
+    AwakerVoiceContent = "Voice_150479_AwakerVoiceContent|有这份力量的话，就能保护更多人……",
+    AwakerVoiceResAffix = "SkillUpgrade_3",
+    Sort = 4
+  },
+  [150452] = {
+    ID = 150452,
+    CnID = "语音@负誓·奥吉尔关卡开始",
+    BaseSortID = 2783,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"StageStart"},
+    AwakerVoiceTitle = "Voice_150452_AwakerVoiceTitle|调查开始",
+    AwakerVoiceContent = "Voice_150452_AwakerVoiceContent|待在我身后。",
+    AwakerVoiceResAffix = "BattleBegin",
+    Sort = 5
+  },
+  [150446] = {
+    ID = 150446,
+    CnID = "语音@负誓·奥吉尔关卡胜利",
+    BaseSortID = 2784,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "StageVictory"
+    },
+    AwakerVoiceTitle = "Voice_150446_AwakerVoiceTitle|调查成功",
+    AwakerVoiceContent = "Voice_150446_AwakerVoiceContent|理所当然的胜利。",
+    AwakerVoiceResAffix = "StageVictory",
+    Sort = 6
+  },
+  [150449] = {
+    ID = 150449,
+    CnID = "语音@负誓·奥吉尔关卡失败",
+    BaseSortID = 2785,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"StageFail"},
+    AwakerVoiceTitle = "Voice_150449_AwakerVoiceTitle|调查中止",
+    AwakerVoiceContent = "Voice_150449_AwakerVoiceContent|又没能……守护住……",
+    AwakerVoiceResAffix = "StageFailure",
+    Sort = 7
+  },
+  [150459] = {
+    ID = 150459,
+    CnID = "语音@负誓·奥吉尔打击1",
+    BaseSortID = 2786,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Strike"
+    },
+    AwakerVoiceTitle = "Voice_150459_AwakerVoiceTitle|打击·一",
+    AwakerVoiceContent = "Voice_150459_AwakerVoiceContent|消亡吧。",
+    AwakerVoiceResAffix = "Attack_1",
+    Sort = 8
+  },
+  [150478] = {
+    ID = 150478,
+    CnID = "语音@负誓·奥吉尔打击2",
+    BaseSortID = 2787,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Strike"
+    },
+    AwakerVoiceTitle = "Voice_150478_AwakerVoiceTitle|打击·二",
+    AwakerVoiceContent = "Voice_150478_AwakerVoiceContent|哈！",
+    AwakerVoiceResAffix = "Attack_2",
+    Sort = 9
+  },
+  [150472] = {
+    ID = 150472,
+    CnID = "语音@负誓·奥吉尔防御1",
+    BaseSortID = 2788,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Defend"
+    },
+    AwakerVoiceTitle = "Voice_150472_AwakerVoiceTitle|防御·一",
+    AwakerVoiceContent = "Voice_150472_AwakerVoiceContent|哼……",
+    AwakerVoiceResAffix = "Defence_1",
+    Sort = 10
+  },
+  [150442] = {
+    ID = 150442,
+    CnID = "语音@负誓·奥吉尔防御2",
+    BaseSortID = 2789,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Defend"
+    },
+    AwakerVoiceTitle = "Voice_150442_AwakerVoiceTitle|防御·二",
+    AwakerVoiceContent = "Voice_150442_AwakerVoiceContent|我来掩护。",
+    AwakerVoiceResAffix = "Defence_2",
+    Sort = 11
+  },
+  [150448] = {
+    ID = 150448,
+    CnID = "语音@负誓·奥吉尔受击1",
+    BaseSortID = 2790,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"Hit"},
+    AwakerVoiceTitle = "Voice_150448_AwakerVoiceTitle|受击·一",
+    AwakerVoiceContent = "Voice_150448_AwakerVoiceContent|这种程度而已。",
+    AwakerVoiceResAffix = "Hit_1",
+    Sort = 12
+  },
+  [150470] = {
+    ID = 150470,
+    CnID = "语音@负誓·奥吉尔受击2",
+    BaseSortID = 2791,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"Hit"},
+    AwakerVoiceTitle = "Voice_150470_AwakerVoiceTitle|受击·二",
+    AwakerVoiceContent = "Voice_150470_AwakerVoiceContent|没事。",
+    AwakerVoiceResAffix = "Hit_2",
+    Sort = 13
+  },
+  [150454] = {
+    ID = 150454,
+    CnID = "语音@负誓·奥吉尔技能11",
+    BaseSortID = 2792,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Skill1"
+    },
+    AwakerVoiceTitle = "Voice_150454_AwakerVoiceTitle|技能·一·暗涌一",
+    AwakerVoiceContent = "Voice_150454_AwakerVoiceContent|休想靠近。",
+    AwakerVoiceResAffix = "Skill1_1",
+    Sort = 14
+  },
+  [152212] = {
+    ID = 152212,
+    CnID = "语音@负誓·奥吉尔技能12",
+    BaseSortID = 2793,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Skill1"
+    },
+    AwakerVoiceTitle = "Voice_152212_AwakerVoiceTitle|技能·一·暗涌二",
+    AwakerVoiceContent = "Voice_152212_AwakerVoiceContent|哼！",
+    AwakerVoiceResAffix = "Skill1_2",
+    Sort = 15
+  },
+  [152209] = {
+    ID = 152209,
+    CnID = "语音@负誓·奥吉尔技能13",
+    BaseSortID = 2794,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Skill1"
+    },
+    AwakerVoiceTitle = "Voice_152209_AwakerVoiceTitle|技能·一·暗涌三",
+    AwakerVoiceContent = "Voice_152209_AwakerVoiceContent|贯穿！",
+    AwakerVoiceResAffix = "Skill1_3",
+    Sort = 16
+  },
+  [150458] = {
+    ID = 150458,
+    CnID = "语音@负誓·奥吉尔技能21",
+    BaseSortID = 2795,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Skill2"
+    },
+    AwakerVoiceTitle = "Voice_150458_AwakerVoiceTitle|技能·二",
+    AwakerVoiceContent = "Voice_150458_AwakerVoiceContent|归于……无形！",
+    AwakerVoiceResAffix = "Skill2_1",
+    Sort = 17
+  },
+  [152214] = {
+    ID = 152214,
+    CnID = "语音@负誓·奥吉尔技能22",
+    BaseSortID = 2796,
+    AwakerID = 148578,
+    ShowInAwakerDate = 0,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Skill2"
+    },
+    AwakerVoiceTitle = "Voice_152214_AwakerVoiceTitle|技能·二",
+    AwakerVoiceContent = "Voice_152214_AwakerVoiceContent|归于……无形！",
+    AwakerVoiceResAffix = "Skill2_2",
+    Sort = 18
+  },
+  [150445] = {
+    ID = 150445,
+    CnID = "语音@负誓·奥吉尔灵知觉醒",
+    BaseSortID = 2797,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"Slot_Awake"},
+    AwakerVoiceTitle = "Voice_150445_AwakerVoiceTitle|灵知觉醒",
+    AwakerVoiceContent = "Voice_150445_AwakerVoiceContent|无定形之物，即可化作万物。",
+    AwakerVoiceResAffix = "Exalt",
+    Sort = 19
+  },
+  [150477] = {
+    ID = 150477,
+    CnID = "语音@负誓·奥吉尔大招1",
+    BaseSortID = 2798,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"Slot_Super"},
+    AwakerVoiceTitle = "Voice_150477_AwakerVoiceTitle|狂气爆发",
+    AwakerVoiceContent = "Voice_150477_AwakerVoiceContent|以此身躯，铸为坚城。",
+    AwakerVoiceResAffix = "ExSkill_1",
+    Sort = 20
+  },
+  [152211] = {
+    ID = 152211,
+    CnID = "语音@负誓·奥吉尔大招2",
+    BaseSortID = 2799,
+    AwakerID = 148578,
+    ShowInAwakerDate = 0,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"Slot_Super"},
+    AwakerVoiceTitle = "Voice_152211_AwakerVoiceTitle|狂气爆发·二",
+    AwakerVoiceContent = "Voice_152211_AwakerVoiceContent|以此身躯，铸为坚城。",
+    AwakerVoiceResAffix = "ExSkill_1",
+    Sort = 21
+  },
+  [150469] = {
+    ID = 150469,
+    CnID = "语音@负誓·奥吉尔大招3",
+    BaseSortID = 2800,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "UtlSkill_Promote"
+    },
+    AwakerVoiceTitle = "Voice_150469_AwakerVoiceTitle|超限狂气爆发",
+    AwakerVoiceContent = "Voice_150469_AwakerVoiceContent|淤泥啊，以壁垒之形，矗立于此！",
+    AwakerVoiceResAffix = "SuperExSkill_1",
+    Sort = 22
+  },
+  [152216] = {
+    ID = 152216,
+    CnID = "语音@负誓·奥吉尔大招4",
+    BaseSortID = 2801,
+    AwakerID = 148578,
+    ShowInAwakerDate = 0,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "UtlSkill_Promote"
+    },
+    AwakerVoiceTitle = "Voice_152216_AwakerVoiceTitle|超限狂气爆发·二",
+    AwakerVoiceContent = "Voice_152216_AwakerVoiceContent|淤泥啊，以壁垒之形，矗立于此！",
+    AwakerVoiceResAffix = "SuperExSkill_1",
+    Sort = 23
+  },
+  [150451] = {
+    ID = 150451,
+    CnID = "语音@负誓·奥吉尔启灵12",
+    BaseSortID = 2802,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ActivatePotency_1"
+    },
+    AwakerVoiceTitle = "Voice_150451_AwakerVoiceTitle|启灵·远眺",
+    AwakerVoiceContent = "Voice_150451_AwakerVoiceContent|无形的力量在翻涌……比想象中更难驾驭。",
+    AwakerVoiceResAffix = "Potency_1",
+    ConditionType = "PotencyLevel",
+    ConditionPara = {1},
+    UnlockDesc = "Voice_150451_UnlockDesc|启灵等级达到1解锁",
+    Sort = 24
+  },
+  [150474] = {
+    ID = 150474,
+    CnID = "语音@负誓·奥吉尔启灵3",
+    BaseSortID = 2803,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ActivatePotency_2"
+    },
+    AwakerVoiceTitle = "Voice_150474_AwakerVoiceTitle|启灵·凝视",
+    AwakerVoiceContent = "Voice_150474_AwakerVoiceContent|吞噬……毁灭……啧、休想干扰我！这一次，我不会再让你得逞。",
+    AwakerVoiceResAffix = "Potency_2",
+    ConditionType = "PotencyLevel",
+    ConditionPara = {2},
+    UnlockDesc = "Voice_150474_UnlockDesc|启灵等级达到2解锁",
+    Sort = 25
+  },
+  [150456] = {
+    ID = 150456,
+    CnID = "语音@负誓·奥吉尔启灵4",
+    BaseSortID = 2804,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ActivatePotency_3"
+    },
+    AwakerVoiceTitle = "Voice_150456_AwakerVoiceTitle|启灵·深思",
+    AwakerVoiceContent = "Voice_150456_AwakerVoiceContent|我知道，唯有信念坚定之人才能掌控这可怖的力量，而我已在意识深处，与祂撕扯了许久。",
+    AwakerVoiceResAffix = "Potency_3",
+    ConditionType = "PotencyLevel",
+    ConditionPara = {3},
+    UnlockDesc = "Voice_150456_UnlockDesc|启灵等级达到3解锁",
+    Sort = 26
+  },
+  [150460] = {
+    ID = 150460,
+    CnID = "语音@负誓·奥吉尔启灵5",
+    BaseSortID = 2805,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ActivatePotency_4"
+    },
+    AwakerVoiceTitle = "Voice_150460_AwakerVoiceTitle|启灵·体悟",
+    AwakerVoiceContent = "Voice_150460_AwakerVoiceContent|祂的躁动似乎减轻了不少，难道说……是因为您的存在吗？",
+    AwakerVoiceResAffix = "Potency_4",
+    ConditionType = "PotencyLevel",
+    ConditionPara = {7},
+    UnlockDesc = "Voice_150460_UnlockDesc|启灵等级达到7解锁",
+    Sort = 27
+  },
+  [150450] = {
+    ID = 150450,
+    CnID = "语音@负誓·奥吉尔启灵6",
+    BaseSortID = 2806,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ActivatePotency_5"
+    },
+    AwakerVoiceTitle = "Voice_150450_AwakerVoiceTitle|启灵·构筑",
+    AwakerVoiceContent = "Voice_150450_AwakerVoiceContent|祂仍会在我耳边低语，催促我将枪尖对准无辜之人……没关系，依托于您的信任，我坚信自己能抵抗住。",
+    AwakerVoiceResAffix = "Potency_5",
+    ConditionType = "PotencyLevel",
+    ConditionPara = {11},
+    UnlockDesc = "Voice_150450_UnlockDesc|启灵等级达到11解锁",
+    Sort = 28
+  },
+  [150463] = {
+    ID = 150463,
+    CnID = "语音@负誓·奥吉尔启灵7",
+    BaseSortID = 2807,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ActivatePotency_6"
+    },
+    AwakerVoiceTitle = "Voice_150463_AwakerVoiceTitle|启灵·绽放",
+    AwakerVoiceContent = "Voice_150463_AwakerVoiceContent|我能感受到，体内的力量前所未有的强大，但我却听不到那折磨人的声音了。一定是因为您在我的身边，不断地鼓励我，才能使我的意志足以与之抗衡。\n……谢谢您，主君。",
+    AwakerVoiceResAffix = "Potency_6",
+    ConditionType = "PotencyLevel",
+    ConditionPara = {15},
+    UnlockDesc = "Voice_150463_UnlockDesc|启灵等级达到15解锁",
+    Sort = 29
+  },
+  [150461] = {
+    ID = 150461,
+    CnID = "语音@负誓·奥吉尔好感度等级1",
+    BaseSortID = 2808,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_150461_AwakerVoiceTitle|同调率·一",
+    AwakerVoiceContent = "Voice_150461_AwakerVoiceContent|有什么命令吗？无事的话，我便自行去巡逻了。",
+    AwakerVoiceResAffix = "Favorite_1",
+    ConditionType = "AwakerFavorabilityLevel",
+    ConditionPara = {2},
+    UnlockDesc = "Voice_150461_UnlockDesc|同调率等级达到2解锁",
+    Sort = 30
+  },
+  [150464] = {
+    ID = 150464,
+    CnID = "语音@负誓·奥吉尔好感度等级2",
+    BaseSortID = 2809,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_150464_AwakerVoiceTitle|同调率·二",
+    AwakerVoiceContent = "Voice_150464_AwakerVoiceContent|您在意我身上的黑泥？\n祂是我力量的根基，也是绝望的源头。虽然聒噪，但祂形态自由，在战斗中倒是称手，我习惯将其化作枪盾，因为曾有人细心教过我如何使用这两种武器……什么？您说您想摸摸看？不行，很危险的。",
+    AwakerVoiceResAffix = "Favorite_2",
+    ConditionType = "AwakerFavorabilityLevel",
+    ConditionPara = {4},
+    UnlockDesc = "Voice_150464_UnlockDesc|同调率等级达到4解锁",
+    Sort = 31
+  },
+  [150466] = {
+    ID = 150466,
+    CnID = "语音@负誓·奥吉尔好感度等级3",
+    BaseSortID = 2810,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_150466_AwakerVoiceTitle|同调率·三",
+    AwakerVoiceContent = "Voice_150466_AwakerVoiceContent|如果不麻烦的话，可以请您讲述一些作为守密人的经历吗？不，我并非想要听故事，只是希望从中学习。毕竟，在「守护」一事上，您是我无可争辩的前辈。",
+    AwakerVoiceResAffix = "Favorite_3",
+    ConditionType = "AwakerFavorabilityLevel",
+    ConditionPara = {6},
+    UnlockDesc = "Voice_150466_UnlockDesc|同调率等级达到6解锁",
+    Sort = 32
+  },
+  [150444] = {
+    ID = 150444,
+    CnID = "语音@负誓·奥吉尔好感度等级4",
+    BaseSortID = 2811,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_150444_AwakerVoiceTitle|同调率·四",
+    AwakerVoiceContent = "Voice_150444_AwakerVoiceContent|我很清楚，已经造成过的破坏永远不会复原，所谓的赎罪也不过是自我安慰，但即使如此……等等，请不要摸我的头，主君。",
+    AwakerVoiceResAffix = "Favorite_4",
+    ConditionType = "AwakerFavorabilityLevel",
+    ConditionPara = {8},
+    UnlockDesc = "Voice_150444_UnlockDesc|同调率等级达到8解锁",
+    Sort = 33
+  },
+  [150475] = {
+    ID = 150475,
+    CnID = "语音@负誓·奥吉尔好感度等级5",
+    BaseSortID = 2812,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_150475_AwakerVoiceTitle|同调率·五",
+    AwakerVoiceContent = "Voice_150475_AwakerVoiceContent|实不相瞒，主君，看着您竭尽全力地对抗灾祸，守护世界，我心中竟有一丝羡慕。若我也能成为您的助力就好了……是吗，您准许了啊。\n既然如此……在您的旅途抵达终点之前，请允许我驻留于您身侧吧。作为仅属于您的骑士，我愿用尽这条残存的生命，为您扫清一切阻碍。",
+    AwakerVoiceResAffix = "Favorite_5",
+    ConditionType = "AwakerFavorabilityLevel",
+    ConditionPara = {10},
+    UnlockDesc = "Voice_150475_UnlockDesc|同调率等级达到10解锁",
+    Sort = 34
+  },
+  [150455] = {
+    ID = 150455,
+    CnID = "语音@负誓·奥吉尔闲话1触摸反馈",
+    BaseSortID = 2813,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "LongPressAwaker"
+    },
+    AwakerVoiceTitle = "Voice_150455_AwakerVoiceTitle|闲话·触摸",
+    AwakerVoiceContent = "Voice_150455_AwakerVoiceContent|别碰我！……不，抱歉，我只是担心会伤到您。",
+    AwakerVoiceResAffix = "GossipTouch",
+    Sort = 35
+  },
+  [150443] = {
+    ID = 150443,
+    CnID = "语音@负誓·奥吉尔闲话2有关融蚀",
+    BaseSortID = 2814,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_150443_AwakerVoiceTitle|闲话·关于危机",
+    AwakerVoiceContent = "Voice_150443_AwakerVoiceContent|与缠绕在我身上的力量如此相似，甚至要更加邪恶，这便是您与之对抗的存在吗？",
+    AwakerVoiceResAffix = "GossipAblation",
+    Sort = 36
+  },
+  [150465] = {
+    ID = 150465,
+    CnID = "语音@负誓·奥吉尔闲话3有关学院",
+    BaseSortID = 2815,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_150465_AwakerVoiceTitle|闲话·关于弥萨格",
+    AwakerVoiceContent = "Voice_150465_AwakerVoiceContent|弥萨格……就像一个美丽且和平的国度，我曾经也拥有过这样的家园，如今已经连记载都不剩下了。",
+    AwakerVoiceResAffix = "GossipCollege",
+    Sort = 37
+  },
+  [150462] = {
+    ID = 150462,
+    CnID = "语音@负誓·奥吉尔闲话4喜欢的东西",
+    BaseSortID = 2816,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_150462_AwakerVoiceTitle|闲话·喜欢的东西",
+    AwakerVoiceContent = "Voice_150462_AwakerVoiceContent|黄昏时分的炊烟，下过雨的草地，人们幸福的笑脸……它们都指向和平，这就是我所喜爱的。我会为守护它献上我的全部。",
+    AwakerVoiceResAffix = "GossipFavorite",
+    Sort = 38
+  },
+  [150453] = {
+    ID = 150453,
+    CnID = "语音@负誓·奥吉尔闲话5讨厌的东西",
+    BaseSortID = 2817,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_150453_AwakerVoiceTitle|闲话·讨厌的东西",
+    AwakerVoiceContent = "Voice_150453_AwakerVoiceContent|我讨厌弱小无能，意志不坚，残害无辜的人……是的，这都是曾经的我，我无比厌恶犯下如此之多罪行的自己。",
+    AwakerVoiceResAffix = "GossipNuisance",
+    Sort = 39
+  },
+  [150467] = {
+    ID = 150467,
+    CnID = "语音@负誓·奥吉尔闲话6关于守密人",
+    BaseSortID = 2818,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_150467_AwakerVoiceTitle|闲话·关于守密人",
+    AwakerVoiceContent = "Voice_150467_AwakerVoiceContent|我不曾奢望还能守护谁，更不敢妄想有朝一日得以偿还罪责，而您给了我这样的可能性。可以说，对于「奥吉尔」而言，您便是现在的我，存在的意义。",
+    AwakerVoiceResAffix = "GossipLead",
+    Sort = 40
+  },
+  [150457] = {
+    ID = 150457,
+    CnID = "语音@负誓·奥吉尔闲话7奥吉尔",
+    BaseSortID = 2819,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_150457_AwakerVoiceTitle|闲话：关于奥吉尔",
+    AwakerVoiceContent = "Voice_150457_AwakerVoiceContent|尽管能力微弱，却一直怀抱着天真的希望，但他是干净洁白的。我想，这才是成为「骑士」应有的模样，而我已经没有机会再成为那样的人了。",
+    AwakerVoiceResAffix = "GossipOtherAwaker_1",
+    ConditionType = "GetAwaker",
+    ConditionPara = {15585},
+    UnlockDesc = "Voice_150457_UnlockDesc|获得唤醒体「奥吉尔」后解锁",
+    Sort = 41
+  },
+  [152465] = {
+    ID = 152465,
+    CnID = "语音@负誓·奥吉尔闲话8萝坦",
+    BaseSortID = 2820,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_152465_AwakerVoiceTitle|闲话：关于血链·希洛",
+    AwakerVoiceContent = "Voice_152465_AwakerVoiceContent|血链·希洛小姐的力量，似乎来自于她那强烈的恨意。可在我看来，仇恨之情一旦燃起，便会不断蔓延，吞没一切，最终只会令人失去更多。",
+    AwakerVoiceResAffix = "GossipOtherAwaker_2",
+    ConditionType = "GetAwaker",
+    ConditionPara = {15569},
+    UnlockDesc = "Voice_152465_UnlockDesc|获得唤醒体「血链·希洛」后解锁",
+    Sort = 42
+  },
+  [152466] = {
+    ID = 152466,
+    CnID = "语音@负誓·奥吉尔闲话9",
+    BaseSortID = 2821,
+    AwakerID = 148578,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_152466_AwakerVoiceTitle|闲话：关于珍视之物",
+    AwakerVoiceContent = "Voice_152466_AwakerVoiceContent|哪怕我曾珍视的事物都将归于湮灭，我也会保护他人，直到最后。至少，我不想再怀揣着后悔死去了。",
+    AwakerVoiceResAffix = "GossipOtherAwaker_3",
+    Sort = 43
+  },
+  [154160] = {
+    ID = 154160,
+    CnID = "语音@薇薇安召唤",
+    BaseSortID = 2822,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {"GetAwaker"},
+    AwakerVoiceTitle = "Voice_154160_AwakerVoiceTitle|唤醒",
+    FacialExpressionSwitch = "0,Sleepy",
+    AwakerVoiceContent = "Voice_154160_AwakerVoiceContent|诶？到起床的时候了？呜~哈——欠，好困……",
+    AwakerVoiceResAffix = "Summon",
+    Sort = 1
+  },
+  [154142] = {
+    ID = 154142,
+    CnID = "语音@薇薇安等级技能提升1",
+    BaseSortID = 2823,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "AwakerPromote"
+    },
+    AwakerVoiceTitle = "Voice_154142_AwakerVoiceTitle|获得提升·一",
+    FacialExpressionSwitch = "0,Smile",
+    AwakerVoiceContent = "Voice_154142_AwakerVoiceContent|我可以告诉你很多知识……你总不希望自己还不如一顶帽子知道得多吧？",
+    AwakerVoiceResAffix = "SkillUpgrade_1",
+    Sort = 2
+  },
+  [154140] = {
+    ID = 154140,
+    CnID = "语音@薇薇安等级技能提升2",
+    BaseSortID = 2824,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "AwakerPromote"
+    },
+    AwakerVoiceTitle = "Voice_154140_AwakerVoiceTitle|获得提升·二",
+    AwakerVoiceContent = "Voice_154140_AwakerVoiceContent|好了，好了，不送这些我也会在需要的时候帮忙的。",
+    AwakerVoiceResAffix = "SkillUpgrade_2",
+    Sort = 3
+  },
+  [154135] = {
+    ID = 154135,
+    CnID = "语音@薇薇安等级技能提升3",
+    BaseSortID = 2825,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "AwakerPromote"
+    },
+    AwakerVoiceTitle = "Voice_154135_AwakerVoiceTitle|获得提升·三",
+    FacialExpressionSwitch = "0,Smile,12,Happy",
+    AwakerVoiceContent = "Voice_154135_AwakerVoiceContent|你想要我用什么交换，我可以替你酿造@2，熬煮@2，甚至……呜呼，被发现了。\n是我从新小说里学来的啦，不觉得说出这种台词很让人兴奋吗？",
+    AwakerVoiceResAffix = "SkillUpgrade_3",
+    Sort = 4
+  },
+  [154147] = {
+    ID = 154147,
+    CnID = "语音@薇薇安关卡开始",
+    BaseSortID = 2826,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"StageStart"},
+    AwakerVoiceTitle = "Voice_154147_AwakerVoiceTitle|调查开始",
+    FacialExpressionSwitch = "0,Mean",
+    AwakerVoiceContent = "Voice_154147_AwakerVoiceContent|你妈妈没有教过你，不要招惹女巫吗？",
+    AwakerVoiceResAffix = "BattleBegin",
+    Sort = 5
+  },
+  [154138] = {
+    ID = 154138,
+    CnID = "语音@薇薇安关卡胜利",
+    BaseSortID = 2827,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "StageVictory"
+    },
+    AwakerVoiceTitle = "Voice_154138_AwakerVoiceTitle|调查成功",
+    FacialExpressionSwitch = "0,Sleepy",
+    AwakerVoiceContent = "Voice_154138_AwakerVoiceContent|呵~欠，没什么其他事我就先睡了。",
+    AwakerVoiceResAffix = "StageVictory",
+    Sort = 6
+  },
+  [154143] = {
+    ID = 154143,
+    CnID = "语音@薇薇安关卡失败",
+    BaseSortID = 2828,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"StageFail"},
+    AwakerVoiceTitle = "Voice_154143_AwakerVoiceTitle|调查中止",
+    FacialExpressionSwitch = "0,Angry",
+    AwakerVoiceContent = "Voice_154143_AwakerVoiceContent|烦死了，我要把你们全部变成癞蛤蟆！",
+    AwakerVoiceResAffix = "StageFailure",
+    Sort = 7
+  },
+  [154133] = {
+    ID = 154133,
+    CnID = "语音@薇薇安打击1",
+    BaseSortID = 2829,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Strike"
+    },
+    AwakerVoiceTitle = "Voice_154133_AwakerVoiceTitle|打击·一",
+    FacialExpressionSwitch = "0,Serious",
+    AwakerVoiceContent = "Voice_154133_AwakerVoiceContent|滚开。",
+    AwakerVoiceResAffix = "Attack_1",
+    Sort = 8
+  },
+  [154155] = {
+    ID = 154155,
+    CnID = "语音@薇薇安打击2",
+    BaseSortID = 2830,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Strike"
+    },
+    AwakerVoiceTitle = "Voice_154155_AwakerVoiceTitle|打击·二",
+    FacialExpressionSwitch = "0,Angry",
+    AwakerVoiceContent = "Voice_154155_AwakerVoiceContent|给我死。",
+    AwakerVoiceResAffix = "Attack_2",
+    Sort = 9
+  },
+  [154136] = {
+    ID = 154136,
+    CnID = "语音@薇薇安防御1",
+    BaseSortID = 2831,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Defend"
+    },
+    AwakerVoiceTitle = "Voice_154136_AwakerVoiceTitle|防御·一",
+    FacialExpressionSwitch = "0,Disgust",
+    AwakerVoiceContent = "Voice_154136_AwakerVoiceContent|你好弱啊。",
+    AwakerVoiceResAffix = "Defence_1",
+    Sort = 10
+  },
+  [154141] = {
+    ID = 154141,
+    CnID = "语音@薇薇安防御2",
+    BaseSortID = 2832,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Defend"
+    },
+    AwakerVoiceTitle = "Voice_154141_AwakerVoiceTitle|防御·二",
+    FacialExpressionSwitch = "0,Mean",
+    AwakerVoiceContent = "Voice_154141_AwakerVoiceContent|垃圾。",
+    AwakerVoiceResAffix = "Defence_2",
+    Sort = 11
+  },
+  [154128] = {
+    ID = 154128,
+    CnID = "语音@薇薇安受击1",
+    BaseSortID = 2833,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"Hit"},
+    AwakerVoiceTitle = "Voice_154128_AwakerVoiceTitle|受击·一",
+    FacialExpressionSwitch = "0,Pain",
+    AwakerVoiceContent = "Voice_154128_AwakerVoiceContent|唔嗯！",
+    AwakerVoiceResAffix = "Hit_3",
+    Sort = 12
+  },
+  [154148] = {
+    ID = 154148,
+    CnID = "语音@薇薇安受击2",
+    BaseSortID = 2834,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"Hit"},
+    AwakerVoiceTitle = "Voice_154148_AwakerVoiceTitle|受击·二",
+    FacialExpressionSwitch = "0,Pain",
+    AwakerVoiceContent = "Voice_154148_AwakerVoiceContent|呀！",
+    AwakerVoiceResAffix = "Hit_4",
+    Sort = 13
+  },
+  [154145] = {
+    ID = 154145,
+    CnID = "语音@薇薇安技能11",
+    BaseSortID = 2835,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Skill1"
+    },
+    AwakerVoiceTitle = "Voice_154145_AwakerVoiceTitle|技能·一",
+    FacialExpressionSwitch = "0,Angry",
+    AwakerVoiceContent = "Voice_154145_AwakerVoiceContent|咕噜咕噜，毒死祂们！",
+    AwakerVoiceResAffix = "Skill1_2",
+    Sort = 14
+  },
+  [154156] = {
+    ID = 154156,
+    CnID = "语音@薇薇安技能12",
+    BaseSortID = 2836,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Skill2"
+    },
+    AwakerVoiceTitle = "Voice_154156_AwakerVoiceTitle|技能·二",
+    FacialExpressionSwitch = "0,Disgust",
+    AwakerVoiceContent = "Voice_154156_AwakerVoiceContent|挣扎只是浪费时间。",
+    AwakerVoiceResAffix = "Skill2_2",
+    Sort = 15
+  },
+  [154134] = {
+    ID = 154134,
+    CnID = "语音@薇薇安技能13",
+    BaseSortID = 2837,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "Slot_Extend1"
+    },
+    AwakerVoiceTitle = "Voice_154134_AwakerVoiceTitle|特殊技能·一",
+    FacialExpressionSwitch = "0,Angry",
+    AwakerVoiceContent = "Voice_154134_AwakerVoiceContent|面对女巫的愤怒吧！",
+    AwakerVoiceResAffix = "Special1_2",
+    Sort = 16
+  },
+  [154162] = {
+    ID = 154162,
+    CnID = "语音@薇薇安灵知觉醒",
+    BaseSortID = 2838,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"Slot_Awake"},
+    AwakerVoiceTitle = "Voice_154162_AwakerVoiceTitle|灵知觉醒",
+    FacialExpressionSwitch = "0,Mean",
+    AwakerVoiceContent = "Voice_154162_AwakerVoiceContent|杂碎该退场了。",
+    AwakerVoiceResAffix = "Exalt",
+    Sort = 17
+  },
+  [154139] = {
+    ID = 154139,
+    CnID = "语音@薇薇安大招1",
+    BaseSortID = 2839,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {"Slot_Super"},
+    AwakerVoiceTitle = "Voice_154139_AwakerVoiceTitle|狂气爆发",
+    FacialExpressionSwitch = "0,Angry",
+    AwakerVoiceContent = "Voice_154139_AwakerVoiceContent|休想染指公主的子民！",
+    AwakerVoiceResAffix = "ExSkill_2",
+    Sort = 18
+  },
+  [154150] = {
+    ID = 154150,
+    CnID = "语音@薇薇安大招3",
+    BaseSortID = 2840,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Battle",
+    TriggerTime = {
+      "UtlSkill_Promote"
+    },
+    AwakerVoiceTitle = "Voice_154150_AwakerVoiceTitle|超限狂气爆发",
+    FacialExpressionSwitch = "0,Angry",
+    AwakerVoiceContent = "Voice_154150_AwakerVoiceContent|堕于永无归路的星空吧！",
+    AwakerVoiceResAffix = "SuperExSkill_2",
+    Sort = 19
+  },
+  [154157] = {
+    ID = 154157,
+    CnID = "语音@薇薇安启灵12",
+    BaseSortID = 2841,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ActivatePotency_1"
+    },
+    AwakerVoiceTitle = "Voice_154157_AwakerVoiceTitle|启灵·远眺",
+    FacialExpressionSwitch = "0,ShutEye",
+    AwakerVoiceContent = "Voice_154157_AwakerVoiceContent|群星藏满了秘密，它们过于广博，过于恐怖，以至于个人的忙碌与对世间探索的尝试，是如此的毫无意义。",
+    AwakerVoiceResAffix = "Potency_1",
+    ConditionType = "PotencyLevel",
+    ConditionPara = {1},
+    UnlockDesc = "Voice_154157_UnlockDesc|启灵等级达到1解锁",
+    Sort = 20
+  },
+  [154129] = {
+    ID = 154129,
+    CnID = "语音@薇薇安启灵3",
+    BaseSortID = 2842,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ActivatePotency_2"
+    },
+    AwakerVoiceTitle = "Voice_154129_AwakerVoiceTitle|启灵·凝视",
+    FacialExpressionSwitch = "0,ShutEye,17,Smile",
+    AwakerVoiceContent = "Voice_154129_AwakerVoiceContent|睡眠……只有睡眠才是有意义的，睡觉吧，无梦的安眠是那么甜美。梦境虽然也藏有危险，但与群星之间那些不可勘测的危险相比，梦境中的危险是如此不值一提——只要不让祂们发现你。",
+    AwakerVoiceResAffix = "Potency_2",
+    ConditionType = "PotencyLevel",
+    ConditionPara = {2},
+    UnlockDesc = "Voice_154129_UnlockDesc|启灵等级达到2解锁",
+    Sort = 21
+  },
+  [154126] = {
+    ID = 154126,
+    CnID = "语音@薇薇安启灵4",
+    BaseSortID = 2843,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ActivatePotency_3"
+    },
+    AwakerVoiceTitle = "Voice_154126_AwakerVoiceTitle|启灵·深思",
+    FacialExpressionSwitch = "0,Null",
+    AwakerVoiceContent = "Voice_154126_AwakerVoiceContent|悲观主义者？当然不，我对知识充满了兴趣，对未知也充满了兴趣。所有莽撞的、不知天高地厚的，我都愿意把这个世间最恐怖的知识传递给祂们。",
+    AwakerVoiceResAffix = "Potency_3",
+    ConditionType = "PotencyLevel",
+    ConditionPara = {3},
+    UnlockDesc = "Voice_154126_UnlockDesc|启灵等级达到3解锁",
+    Sort = 22
+  },
+  [154152] = {
+    ID = 154152,
+    CnID = "语音@薇薇安启灵5",
+    BaseSortID = 2844,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ActivatePotency_4"
+    },
+    AwakerVoiceTitle = "Voice_154152_AwakerVoiceTitle|启灵·体悟",
+    FacialExpressionSwitch = "0,Serious,25,Smile",
+    AwakerVoiceContent = "Voice_154152_AwakerVoiceContent|你有假想过吗，有没有可能，无知是蒙在大恐怖与现实间那层迷人且必要的面纱？\n但只有主动揭开它的人，才能在残酷降临的时候为那些又可爱又笨的东西，抢到一点珍贵的生机。",
+    AwakerVoiceResAffix = "Potency_4",
+    ConditionType = "PotencyLevel",
+    ConditionPara = {7},
+    UnlockDesc = "Voice_154152_UnlockDesc|启灵等级达到7解锁",
+    Sort = 23
+  },
+  [154132] = {
+    ID = 154132,
+    CnID = "语音@薇薇安启灵6",
+    BaseSortID = 2845,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ActivatePotency_5"
+    },
+    AwakerVoiceTitle = "Voice_154132_AwakerVoiceTitle|启灵·构筑",
+    FacialExpressionSwitch = "0,Smile",
+    AwakerVoiceContent = "Voice_154132_AwakerVoiceContent|你能听懂的，对吧？多亏你带给我的力量，我明白你是什么样的存在，我明白你站在怎样和你与生俱来的身份完全不同的立场，我们是一类人。",
+    AwakerVoiceResAffix = "Potency_5",
+    ConditionType = "PotencyLevel",
+    ConditionPara = {11},
+    UnlockDesc = "Voice_154132_UnlockDesc|启灵等级达到11解锁",
+    Sort = 24
+  },
+  [154158] = {
+    ID = 154158,
+    CnID = "语音@薇薇安启灵7",
+    BaseSortID = 2846,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ActivatePotency_6"
+    },
+    AwakerVoiceTitle = "Voice_154158_AwakerVoiceTitle|启灵·绽放",
+    FacialExpressionSwitch = "0,Smile,20,Shy",
+    AwakerVoiceContent = "Voice_154158_AwakerVoiceContent|请不用担心，现在，当你站在未知和你所钟爱的现实之间，抗衡无上伟力的时候，你不会是孤立无援的。\n一位强大的女巫，一位渺小的女巫，一位从凡人身上明白什么是爱的公主，会永远陪着你。",
+    AwakerVoiceResAffix = "Potency_6",
+    ConditionType = "PotencyLevel",
+    ConditionPara = {15},
+    UnlockDesc = "Voice_154158_UnlockDesc|启灵等级达到15解锁",
+    Sort = 25
+  },
+  [154161] = {
+    ID = 154161,
+    CnID = "语音@薇薇安好感度等级1",
+    BaseSortID = 2847,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154161_AwakerVoiceTitle|同调率·一",
+    FacialExpressionSwitch = "0,ShutEye,25,Smile",
+    AwakerVoiceContent = "Voice_154161_AwakerVoiceContent|你知道吗，最开始的记忆里，我其实感觉不到恐惧，或者说悲伤、快乐、愤怒……什么都没有。\n在我内心深处，那里只是空无一物，所有的一切只让我感觉到麻烦。我只想与自己独处，获得更多的知识，还有长久地思考。\n我有可能是一个披着人皮的异物，但偏偏我这个异物是那么幸运。父亲、母亲、弟弟妹妹们，祂们不在乎自己的爱投掷于什么样的深井……而实际上，深井也真的被填满了。",
+    AwakerVoiceResAffix = "Favorite_1",
+    ConditionType = "AwakerFavorabilityLevel",
+    ConditionPara = {2},
+    UnlockDesc = "Voice_154161_UnlockDesc|同调率等级达到2解锁",
+    Sort = 26
+  },
+  [154144] = {
+    ID = 154144,
+    CnID = "语音@薇薇安好感度等级2",
+    BaseSortID = 2848,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154144_AwakerVoiceTitle|同调率·二",
+    FacialExpressionSwitch = "0,Smile,17,Surprised",
+    AwakerVoiceContent = "Voice_154144_AwakerVoiceContent|是的，我的确很幸运，父亲和母亲最终如愿以偿地为了王国和荣誉，守护那个国家到了最后一刻。臣民们、尤其是孩子们都活下来了，所以我从来没有后悔过，再来一次，我也会做出一样的选择。\n呃，或许除了要记得赶着水开之前先多嚼几口颠茄止痛的那个部分。",
+    AwakerVoiceResAffix = "Favorite_2",
+    ConditionType = "AwakerFavorabilityLevel",
+    ConditionPara = {4},
+    UnlockDesc = "Voice_154144_UnlockDesc|同调率等级达到4解锁",
+    Sort = 27
+  },
+  [154130] = {
+    ID = 154130,
+    CnID = "语音@薇薇安好感度等级3",
+    BaseSortID = 2849,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154130_AwakerVoiceTitle|同调率·三",
+    FacialExpressionSwitch = "0,Mean",
+    AwakerVoiceContent = "Voice_154130_AwakerVoiceContent|到底为什么呢，凡人们的脑袋瓜里到底装着些什么，守密人？他们真烦人啊，是不是？总是自作主张，总是打着爱的旗号擅自做各种没必要的事情，根本就让人理解不了！祂们就不能只是在需要有人一起玩某个游戏的时候出现，事后再干脆利落地走开吗？",
+    AwakerVoiceResAffix = "Favorite_3",
+    ConditionType = "AwakerFavorabilityLevel",
+    ConditionPara = {6},
+    UnlockDesc = "Voice_154130_UnlockDesc|同调率等级达到6解锁",
+    Sort = 28
+  },
+  [154149] = {
+    ID = 154149,
+    CnID = "语音@薇薇安好感度等级4",
+    BaseSortID = 2850,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154149_AwakerVoiceTitle|同调率·四",
+    FacialExpressionSwitch = "0,Shy",
+    AwakerVoiceContent = "Voice_154149_AwakerVoiceContent|好啦，好啦，不要用这个眼神看着我，好吧，我承认自己只是在嘴硬，你能理解我的，对不对？毕竟我们是这么的相似，我们这些本质非人的存在就这么被笨笨的、可爱的人类们玩弄于股掌之中，为了他们的死活想尽办法。",
+    AwakerVoiceResAffix = "Favorite_4",
+    ConditionType = "AwakerFavorabilityLevel",
+    ConditionPara = {8},
+    UnlockDesc = "Voice_154149_UnlockDesc|同调率等级达到8解锁",
+    Sort = 29
+  },
+  [154153] = {
+    ID = 154153,
+    CnID = "语音@薇薇安好感度等级5",
+    BaseSortID = 2851,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154153_AwakerVoiceTitle|同调率·五",
+    FacialExpressionSwitch = "0,Disgust,7,Happy",
+    AwakerVoiceContent = "Voice_154153_AwakerVoiceContent|「一句大声的粗口」。\n真是……糟糕透了。\n真是，棒极了。\n就这样吧，守密人，让我们殚精竭虑，让我们操碎心。请尽情地使用我的力量，利用我知道的全部知识，在所有的无意义里，为有意义的那些，献出我们的一切。",
+    AwakerVoiceResAffix = "Favorite_5",
+    ConditionType = "AwakerFavorabilityLevel",
+    ConditionPara = {10},
+    UnlockDesc = "Voice_154153_UnlockDesc|同调率等级达到10解锁",
+    Sort = 30
+  },
+  [154159] = {
+    ID = 154159,
+    CnID = "语音@薇薇安闲话1触摸反馈",
+    BaseSortID = 2852,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "LongPressAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154159_AwakerVoiceTitle|闲话·触摸",
+    FacialExpressionSwitch = "0,Mean",
+    AwakerVoiceContent = "Voice_154159_AwakerVoiceContent|你如果再把我从快睡着的状态里吵醒一次，我真的会让我的帽子咬你，我没开玩笑。",
+    AwakerVoiceResAffix = "GossipTouch",
+    Sort = 31
+  },
+  [154151] = {
+    ID = 154151,
+    CnID = "语音@薇薇安闲话2有关融蚀",
+    BaseSortID = 2853,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154151_AwakerVoiceTitle|闲话·关于危机",
+    FacialExpressionSwitch = "0,Sad",
+    AwakerVoiceContent = "Voice_154151_AwakerVoiceContent|虽然我利用它保护了最后的臣民，但我的国家也因为它而覆灭。真可惜啊，就连祂给予我的知识里，也没有消除这种灾难的方法。",
+    AwakerVoiceResAffix = "GossipAblation",
+    Sort = 32
+  },
+  [154154] = {
+    ID = 154154,
+    CnID = "语音@薇薇安闲话3有关学院",
+    BaseSortID = 2854,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154154_AwakerVoiceTitle|闲话·关于弥萨格",
+    FacialExpressionSwitch = "0,Happy",
+    AwakerVoiceContent = "Voice_154154_AwakerVoiceContent|这里可没有什么王国、臣民和公主，哇呼！更别提那些美妙的银芯通讯和方便至极的外送，还有我再也不用在外出的时候时时刻刻注意保持八颗牙的微笑，以免听那些老大臣们唉声叹气地啰啰嗦嗦了！",
+    AwakerVoiceResAffix = "GossipCollege",
+    Sort = 33
+  },
+  [154127] = {
+    ID = 154127,
+    CnID = "语音@薇薇安闲话4喜欢的东西",
+    BaseSortID = 2855,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154127_AwakerVoiceTitle|闲话·喜欢的东西",
+    FacialExpressionSwitch = "0,Happy,20",
+    AwakerVoiceContent = "Voice_154127_AwakerVoiceContent|能在房间里玩而且不需要我动的游戏、书本、零食，当然，我最喜欢的你应该也能猜到。\n如果弥利亚姆真心尊重她的神，愿意把睡觉作为首要信仰，我会认真考虑加入利莫里亚的。\n我没开玩笑！",
+    AwakerVoiceResAffix = "GossipFavorite",
+    Sort = 34
+  },
+  [154163] = {
+    ID = 154163,
+    CnID = "语音@薇薇安闲话5讨厌的东西",
+    BaseSortID = 2856,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154163_AwakerVoiceTitle|闲话·讨厌的东西",
+    FacialExpressionSwitch = "0,Disgust",
+    AwakerVoiceContent = "Voice_154163_AwakerVoiceContent|不，我绝对不要参加什么沙龙和茶会，这个地方这种可怕的聚会实在有点太多了，而且我严重怀疑，她们是因为公主这个名头，才坚决要跟摆一个收集品娃娃一样把我摆在宾客席。",
+    AwakerVoiceResAffix = "GossipNuisance",
+    Sort = 35
+  },
+  [154125] = {
+    ID = 154125,
+    CnID = "语音@薇薇安闲话6关于守密人",
+    BaseSortID = 2857,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154125_AwakerVoiceTitle|闲话·关于守密人",
+    FacialExpressionSwitch = "0,Smile,22,Happy",
+    AwakerVoiceContent = "Voice_154125_AwakerVoiceContent|按理说一个人不能同时是你的好朋友、你的祖辈、你的主人和你的帽子，但你居然做到了。\n啊，主人这个称呼会不会太过头？不过我看最近的画本里非常流行哦？你可是一个女巫公主的主人，出去到处说吧，不用感谢我。",
+    AwakerVoiceResAffix = "GossipLead",
+    Sort = 36
+  },
+  [154176] = {
+    ID = 154176,
+    CnID = "语音@薇薇安闲话7负誓·奥吉尔",
+    BaseSortID = 2858,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154176_AwakerVoiceTitle|闲话：关于负誓·奥吉尔",
+    FacialExpressionSwitch = "0,ShutEye",
+    AwakerVoiceContent = "Voice_154176_AwakerVoiceContent|我真该找个机会和他道歉，我当时没想到魔药会生效得那么慢，我本来以为至少他能活下来，或许能再救几个……毕竟他有着那么一颗灼热而善良的心。",
+    AwakerVoiceResAffix = "GossipOtherAwaker_1",
+    ConditionType = "GetAwaker",
+    ConditionPara = {148578},
+    UnlockDesc = "Voice_154176_UnlockDesc|获得唤醒体「负誓·奥吉尔」后解锁",
+    Sort = 37
+  },
+  [154175] = {
+    ID = 154175,
+    CnID = "语音@薇薇安闲话8图鲁",
+    BaseSortID = 2859,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154175_AwakerVoiceTitle|闲话：关于图鲁",
+    FacialExpressionSwitch = "0,Smile",
+    AwakerVoiceContent = "Voice_154175_AwakerVoiceContent|有一个同样喜欢睡觉而且比你更早苏醒，有更多尝试时间的唤醒体实在是一件好事，你都不敢想他给了我多少超级棒的睡眠建议。",
+    AwakerVoiceResAffix = "GossipOtherAwaker_2",
+    ConditionType = "GetAwaker",
+    ConditionPara = {15563},
+    UnlockDesc = "Voice_154175_UnlockDesc|获得唤醒体「图鲁」后解锁",
+    Sort = 38
+  },
+  [154146] = {
+    ID = 154146,
+    CnID = "语音@薇薇安闲话9",
+    BaseSortID = 2860,
+    AwakerID = 151844,
+    ShowInAwakerDate = 1,
+    AwakerVoiceTab = "Daily",
+    TriggerTime = {
+      "ClickAwaker"
+    },
+    AwakerVoiceTitle = "Voice_154146_AwakerVoiceTitle|闲话：关于咕噜咕噜",
+    FacialExpressionSwitch = "0,ShutEye,15,Smile",
+    AwakerVoiceContent = "Voice_154146_AwakerVoiceContent|你听过一个说法吗，这个世界的所有事物都来自于超越时间、空间、任何物理意义概念上的一颗蛋，它循环往复，周而复始，所有东西都可以同时存在，但又始终唯一。\n我是你，咕噜咕噜是你，你是我，我们都可以是一顶叫做咕噜咕噜的帽子。",
+    AwakerVoiceResAffix = "GossipOtherAwaker_3",
+    Sort = 39
   }
 })
 return Voice

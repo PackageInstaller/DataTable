@@ -371,8 +371,7 @@ local function hook_config_value(key, value)
     return nil
   end
   if "lang" == key then
-    do return value.lower end
-    return value.lower, value
+    return value:lower()
   end
   return value
 end

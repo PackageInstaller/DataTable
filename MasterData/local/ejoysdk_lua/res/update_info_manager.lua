@@ -87,8 +87,7 @@ function M.get_res_update_info(namespace, res_key, group_name, local_res_version
       E.LOG.debug(TAG, "startup version is nil, try get from local, local_res_version is " .. tostring(local_res_version))
     end
   end
-  do return _get_res_update_info, namespace, res_key end
-  return _get_res_update_info, namespace, res_key, local_res_version, {}, E.LOG.debug, TAG, "startup version is nil, try get from local, local_res_version is " .. tostring(local_res_version), tostring(local_res_version), local_res_version
+  return _get_res_update_info(namespace, res_key, local_res_version)
 end
 
 return M

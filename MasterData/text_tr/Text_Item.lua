@@ -227,7 +227,7 @@ Saf Vahiy VI]]
     Text = "\nBir trençkot giymek, arkadan çalan müzikle birlikte bir aura yaratır; rüzgârın pardesünü savurmasına izin vererek havalı bir muhakeme pozu takınmanı sağlar!\n\"Dedektif’in El Kitabı\" etkinliği süresince sınırlı bir süre için Alınabilir."
   },
   Item_100318_Name = {
-    Text = "Dedektif Trençkot Kıyafeti"
+    Text = "Dedektifin Paltosu"
   },
   Item_10032_Desc = {
     Text = "Bu Müfrezeyi kaydettikten sonra, dizilim sırasında Müfreze becerisi \"Ebedi Saplantı\"yı seçebilirsin.\n\nParanoya pençesinden, belirsiz bir önsezi doğuyor içimde: bin yıllara yayılan bu ayin henüz sonuna varmadı..."
@@ -555,7 +555,7 @@ Saf Vahiy VI]]
     Text = "Canım Dostuma"
   },
   Item_10079_StoryDesc = {
-    Text = "Bu kadar uzun süre yoktun, ben ise farkına bile varmadım.\n\nHâlâ o günü rüyamda görüyorum—sol kolumdaki silah sesi acısını, kan kaybının yarattığı bulanıklığı, peşimize düşen çılgın sıçanları...\nSonra sen beliriyorsun, Mythag üniformanla, beni o lanetli eski şatodan çıkarıyorsun.\n\nRüyanın sonunda, hasta yatağımın yanında durup bana diyorsun ki:\nMüfettişler için ölüm daima ensededir.\n\nArtık gerçeği rüyadan ayırt edemiyorum.\n\nNe zaman kafam karışsa sol koluma uzanıyorum—soğuk, girift metali hissedersem uyanık olduğumu anlıyorum.\n\nAma çoğu zaman havadan başka hiçbir şey kavrayamıyorum."
+    Text = "\"Gideli o kadar uzun zaman oldu ki fark etmedim bile.\n\nHâlâ o günü rüyamda görüp duruyorum—sol kolumdaki kurşun yarasının acısı, kan kaybının getirdiği pus, peşimizden koşan çılgına dönmüş fareler...\nSonra sen Mythag üniformanla çıkageldin, beni o lanetli eski kaleden çekip çıkardın.\n\nRüyanın sonunda hasta yatağımın yanında durup bana şöyle dedin:\naraştırmacılar için ölüm daima hemen arkalarındadır.\n\nArtık gerçekle rüyayı birbirinden ayıramıyorum.\n\nNe zaman kafam karışsa sol koluma uzanıyorum—soğuk, ince işlenmiş metali hissedersem uyanık olduğumu anlıyorum.\n\nFakat çoğu zaman, havadan başka hiçbir şeyi kavrayamıyorum.\""
   },
   Item_10080_Desc = {
     Text = "Ölüm Direnci özelliğine sahip Kader Çarkı."
@@ -842,25 +842,25 @@ Saf Vahiy VI]]
     Text = "Şarkıların arasından gelen bu ziyafetin tadını çıkar."
   },
   Item_116523_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116523_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116524_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116524_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116525_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116525_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116526_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116526_Name = {
     Text = "Sadakat Sunusu"
@@ -872,115 +872,115 @@ Saf Vahiy VI]]
     Text = "Huzura Varış Adağı"
   },
   Item_116528_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116528_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116529_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116529_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116530_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116530_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116531_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116531_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116532_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116532_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116533_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116533_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116534_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116534_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116535_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116535_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116536_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116536_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116537_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116537_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116538_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116538_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116539_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116539_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116540_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116540_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116541_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116541_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116542_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116542_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116543_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116543_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116544_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116544_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116545_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116545_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116546_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116546_Name = {
     Text = "Sadakat Sunusu"
@@ -992,67 +992,67 @@ Saf Vahiy VI]]
     Text = "Sadakat Sunusu"
   },
   Item_116548_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116548_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116549_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116549_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116550_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116550_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116551_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116551_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116552_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116552_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116553_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116553_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116554_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116554_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116555_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116555_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116556_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116556_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116557_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116557_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116558_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116558_Name = {
     Text = "Sadakat Sunusu"
@@ -1064,229 +1064,229 @@ Saf Vahiy VI]]
     Text = "Tövbe Sunusu"
   },
   Item_116560_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116560_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116561_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116561_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116562_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116562_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116563_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116563_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116564_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116564_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116565_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116565_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116566_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116566_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116567_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116567_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116568_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116568_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116569_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116569_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116570_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116570_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116571_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116571_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116572_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116572_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116573_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116573_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116574_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116574_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116575_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116575_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116576_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116576_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116577_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116577_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116578_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116578_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116579_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116579_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116580_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116580_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116581_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116581_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116582_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116582_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116583_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116583_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116584_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116584_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116585_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116585_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116586_Desc = {
-    Text = "Işık Taşıyıcı'ya bağlılık için gereken kanıt. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlendirir.\n\nEn az {s1} düşer"
+    Text = "Işık Taşıyıcı'ya sadakatin kanıtı. Gerçekten erdemli olanlar ışıklarını saklamaz; kendi ruhlarını bir adak olarak alevlere verir.\n\nEn az {s1} düşürür"
   },
   Item_116586_Name = {
     Text = "Sadakat Sunusu"
   },
   Item_116587_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116587_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116588_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116588_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116589_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116589_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116590_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116590_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116591_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116591_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116592_Desc = {
-    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla yıkanamayan bir lekedir; yalnızca tövbekâr bir fedakârlık dalgasıyla temizlenebilir.\n\nEn az {s1} düşer"
+    Text = "\"Kutsama\"yı karşılamak için gereken kanıt. Günah, suyla değil yalnızca tövbekâr bir fedakârlık dalgasıyla yıkanabilecek bir lekedir.\n\nEn az {s1} düşürür"
   },
   Item_116592_Name = {
     Text = "Tövbe Sunusu"
   },
   Item_116593_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116593_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116594_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116594_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116595_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116595_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116596_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116596_Name = {
     Text = "Huzura Varış Adağı"
   },
   Item_116597_Desc = {
-    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunmak gerekir.\n\nEn az {s1} düşer"
+    Text = "Divus ile görüşme talep etmek için gereken kanıt. Işığı aramak için önce kendi karanlığından bir miktar sunman gerekir.\n\nEn az {s1} düşürür"
   },
   Item_116597_Name = {
     Text = "Huzura Varış Adağı"
@@ -1310,7 +1310,7 @@ Saf Vahiy VI]]
     Text = "Ruh Işığı Düşkapanı"
   },
   Item_116762_Desc = {
-    Text = "<Available:\"Rüya Tatili\" kostümünü elde ettikten sonra açılır.\n\"Sahilde yürüyüşe çıkalım mı, Koruyucu?\">"
+    Text = "\"Rüya Tatili\" kostümünü elde ettikten sonra açılır.\n\"Sahilde yürüyüşe çıkalım mı, Koruyucu?\""
   },
   Item_116762_Name = {
     Text = "Ramona: Zaman Aşınmış: Rüya Tatili"
@@ -1490,7 +1490,7 @@ Saf Vahiy VI]]
     Text = "Günahkâr Şölen"
   },
   Item_119690_Desc = {
-    Text = "Şlap... şlap...\nAram'ın en iyi avcısı olarak, çeşitli zorlu ortamlara çoktan alışmıştım—çöller, yağmur ormanları, bataklıklar, hatta devasa canavarların asitle dolu karınları bile. Hiçbiri bende en ufak bir ürperti bile yaratmamıştı.\nAma bu yapışkan, koyu sıvı cildimi kapladığında, derin bir tiksinti ürpertisi yine de bedenimi sardı. Kutsal olmayan, hiçbir insanın dokunmaması gereken iğrenç bir madde gibi hissettiriyordu.\n\"Yavrum... uslu yavrum...\"\nBir bebeğe mi dönüşmüştüm? Emin olamıyordum, ama bedenim kesinlikle köklü bir değişime uğramıştı. Bir çift sıcak el beni nazikçe kaldırıp besleyici bir göğse yasladı. Ham, ilkel bir arzu dalgası üzerime çullandı, ama amniyotik sıvı kadar sıcak hissettirdi ve tedirginliğimi tamamen yatıştırdı.\nBirkaç kez uğraştıktan sonra nihayet gözlerimi açmayı başardım. Ama karşımdaki korkunç manzara beni içgüdüsel olarak kıvrandırdı, tüm bedenimi arkamda duran yumuşak, dolgun göğse gömmeye çabalıyordum.\nO, daha önce hiç görmediğim bir canavardı—bükülmüş dokunaçlar boynuzlarına dolanmış, kafasını ortadan dikey olarak ikiye bölen kocaman bir ağız ve durmaksızın, sürekli damlayan yeşilimsi bir sümük. Gözlerimi çevirmek istiyordum, ama büyülenmiş gibiydim, bakışlarımı bu iğrençlikten ayıramıyordum.\nBana sabit sabit bakıyorlardı; gözlerinde etimdeki açgözlü arzuyu kolayca okuyabiliyordum.\nAma neden... neden o çılgın gözlerde bu kadar saf bir beklenti vardı?\n\"Uslu yavrum... korkma...\"\nAnnelik dolu, yumuşak sözler kulaklarımda yankılandı, sıcak ellerin tüm bedenimi okşamasının hissiyle birlikte. O an kalbim sakinleşti, sanki arkamda duran varlık gerçekten annemmiş ve ben en güvenli limandaymışım gibi.\nAklım bunun imkânsız olduğunu haykırsa da, o kürküme tarak geçirirken yine de ona sevgiyle sokuldum... Bir dakika—<Italic:kürküme tarak mı geçiriyordu?>\nGerçek yüzüme çarptı. Kendime dokunmak için elimi uzattım—ve gördüğüm yara izli insan elim değil, simsiyah yarık bir toynak oldu.\nAh... demek buymuş. Bu benim gerçek formum. Annem'in bana bahşettiği şey bu...\nBunu fark ettiğimde, kan hattımın derinliklerinde gömülü anılar bir anda gözlerimin önünde canlandı. Sonunda kimliğimi, amacımı—ve içimde akan, bastırılması imkânsız doyumsuz arzuyu kavradım.\n\"KÜÜÜÜRT—\"\nDayanamadım. Annem'in kucağından atladım, sağır edici bir kükreme savurdum ve kardeşlerime doğru hücum ettim.\nGörevimi yerine getirmeliyim; Annem'in iradesini uygulamalıyım.\n\"KÜÜÜÜAAART———!!!\"\nVarışımla birlikte tüm kardeşlerim coşkulu, çılgın ulumalar kopardı. Ses göğü ve yeri sarstı—ziyafetin açılış uvertürüydü.\nYalıyoruz. Sarılıyoruz. Kalın dokunaçlarımızı birbirimizin her yarığına derinlemesine sokuyoruz. Sonra parçalıyoruz ve ısırıyoruz, etlerimizin ve kanlarımızın serbestçe karışmasına izin veriyoruz.\nDışarı doğru yayılıyoruz, yolumuzdaki her şeyi ayrım gözetmeksizin yutuyoruz. Biz Azgın Şehvet Anası'nın lanetli dölleri—bu murdar ziyafetin tek başrol oyuncularıyız.\nArzularımızı artık dizginlemeye gerek yok. Kırılgan ölümlü kabuklarımızı attık. Şimdi, Annemizden miras aldığımız sınırsız, kutsal açlığı—sınırsızca—yutacağız, çoğalacağız ve serbest bırakacağız.\nBu ziyafet O'na bir adaktır. Bu dünyayı kıvranan, zonklayan ete dönüştüreceğiz—Yüce Annemize bir armağan olarak takdis edeceğiz!\nThais orginin tam kalbinde durmuş, dünyanın tüketilirken çıkardığı can çekişme çığlıklarını dinliyordu.\n\"Evet... aynen böyle,\" diye mırıldandı.\nÇocuklarının kendilerini tamamen vecde teslim etmesini izlerken, sevgi dolu Anne en gerçek, en coşkulu çılgınlığını ortaya koydu.\n\"Gidin, gidin! O kırılgan kılıkları atın—dünyaya gerçek formlarınızı gösterin!\"\nDansının her adımında tül peçeleri havada dalgalanıyor, altındaki bal renkli tenden kısa anlık görüntüler sunuyordu.\n\"İlksel'in Havarileri! Kimsenin onayına ihtiyacınız yok! Ölümlü dünyanın kabul etmeye cesaret edemediği arzuları artık bastırmak zorunda değilsiniz!\"\n\nBu asla bitmeyecek bir dans. Bu asla sona ermeyecek bir ziyafet.\n\"Gidin, tüm bu dünyayı kardeşlerinize dönüştürün!\""
+    Text = "Şap... şap...\nAram'ın en yetenekli avcısı olarak çöller, yağmur ormanları, bataklıklar, hatta devasa canavarların asit dolu karınları gibi çeşitli çetin ortamlara çoktan alışmıştım. Bunların hiçbiri bende en ufak bir ürpertiye bile yol açmamıştı.\nYine de bu yapışkan, koyu sıvı tenimi kaplarken içimi derin bir tiksinti ürpertisi sardı. Uğursuz, hiçbir insanın asla dokunmaması gereken iğrenç bir madde gibi hissettiriyordu.\n\"Çocuğum... benim güzel çocuğum...\"\nBir bebeğe mi dönüşmüştüm? Emin olamıyordum ama bedenim kesinlikle köklü bir değişim geçirmişti. Bir çift sıcak el beni nazikçe kaldırıp şefkatli bir göğse bastırdı. İçimi ham, ilkel bir arzu dalgası kapladı; yine de amniyon sıvısı kadar sıcak hissettiriyor, huzursuzluğumu tamamen dindiriyordu.\nBirkaç kez çabaladıktan sonra nihayet gözlerimi zorla açmayı başardım. Fakat karşımdaki dehşet verici manzara, içgüdüsel olarak kıvranmama, tüm bedenimle arkamdaki o yumuşak, dolgun göğse sokulmaya çalışmama neden oldu.\nDaha önce gördüğüm hiçbir şeye benzemeyen bir canavardı bu; boynuzlarına dolanmış çarpık dokunaçlar, kafasını dikey olarak ortadan ikiye ayıran koca bir ağız ve durmaksızın, sonsuzca damlayan yeşilimsi balgam. Bakışlarımı kaçırmak istiyordum ama kendimi büyülenmiş halde buldum, gözlerimi bu ucubeden alamıyordum.\nGözlerini dikmiş bana bakıyorlardı; etime duydukları açgözlü arzuyu gözlerinden kolayca okuyabiliyordum.\nAma neden... neden o çılgın gözlerde böylesine saf bir beklenti vardı?\n\"Güzel çocuğum... korkma...\"\nBütün bedenimi okşayan sıcak ellerin hissiyle birlikte kulağımda anaç, nazik sözler yankılandı. O anda, sanki arkamdaki varlık gerçekten annemmiş ve ben en güvenli limandaymışım gibi içim huzurla doldu.\nMantığım bunun imkânsız olduğunu haykırsa da, o kürkümü tararken sevgiyle ona sokuldum... Bir saniye—<Italic:kürkümü mü tararken?>\nGerçeğin farkına vardım. Kendime dokunmak için uzandım ve gördüğüm şey yaralarla dolu insan elim değil, zifiri karanlık, çatallı bir toynaktı.\nAh... demek böyleymiş. Gerçek suretim buymuş. Annemin bana bahşettiği şey buymuş...\nBunun farkına vardığımda, soyumun derinliklerine gömülü anılar bir anda gözlerimin önünde canlandı. Sonunda kimliğimi, amacımı ve içimde kabaran, bastırılması imkânsız o doyumsuz arzuyu kavradım.\n\"ROOOAAAR—\"\nDaha fazla bekleyemedim. Annemin kucağından aşağı atlayıp kulakları sağır eden bir kükreme koyverdim ve kardeşlerime doğru atıldım.\nGörevimi yerine getirmeliyim; Annemin iradesini gerçekleştirmeliyim.\n\"ROOOAAARRR———!!!\"\nGelişimle birlikte tüm kardeşlerim kendinden geçmiş, çılgınca ulumalar kopardı. Çıkan ses yeri göğü inletti; bu, ziyafetin uvertürüydü.\nYalıyoruz. Birbirimize sarılıyoruz. Kalın dokunaçları birbirimizin her yarığına derinlemesine sokuyoruz. Sonra etimiz ve kanımız birbirine serbestçe karışsın diye yırtıp ısırıyoruz.\nYolumuza çıkan her şeyi ayrım gözetmeksizin yiyip bitirerek dışarı taşıyoruz. Bizler, Çılgın Şehvetin Annesi'nin lanetli dölleriyiz; bu kutsal olmayan şölenin yegâne başkahramanlarıyız.\nArtık arzularımızı dizginlememize gerek yok. Kırılgan fani kabuklarımızı sıyırıp attık. Şimdi, Annemizden miras kalan o sınırsız, kutsal açlığı sınırsızca doyuracak, üreyecek ve serbest bırakacağız.\nBu ziyafet O'na sunulan bir adaktır. Bu dünyayı kıvranan, zonklayan bir ete dönüştüreceğiz; Yüce Annemize bir armağan olarak adanmış bir et!\nThais, dünyanın yutulurken attığı can çekişme çığlıklarını dinleyerek bu cümbüşün tam ortasında duruyordu.\n\"Evet... tam da öyle,\" diye fısıldadı.\nÇocuklarının kendilerini tamamen vecd haline bırakışını izleyen sevgi dolu Anne, en gerçek, en kendinden geçmiş çılgınlığını sergiledi.\n\"Gidin, gidin! O kırılgan kılıkları söküp atın; dünyaya gerçek suretlerinizi gösterin!\"\nTül peçeleri dansının her adımıyla havada süzülüyor, altındaki bal rengi teni gözler önüne seriyordu.\n\"İlksel Olan'ın Havarileri! Kimsenin onayına ihtiyacınız yok! Fani dünyanın kabul etmeye cesaret edemediği o arzuları artık bastırmak zorunda değilsiniz!\"\n\nBu asla bitmeyecek bir dans. Bu asla sona ermeyecek bir ziyafet.\n\"Gidin, tüm bu dünyayı kardeşlerinize dönüştürün!\""
   },
   Item_119690_Name = {
     Text = "Günahkâr Şölen"
@@ -1538,7 +1538,7 @@ Saf Vahiy VI]]
     Text = "O, uzak bir âlemden gelen A.U.G.E.'nin öncüsü Mouchette'tir. Bu dünyada gümüş ve kanla yoğrulmuş bir vaftize tahammül ederek yeniden dövülmüştür. \"Yuva\" özünü taşıyan bu rozet, onun boyutlar arasındaki yolculuğuna ebedî bir tanık olarak durur."
   },
   Item_120492_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_120492_Name = {
     Text = "Kilometre Taşı Özel Ödülü: Yıldız Bölümü IV"
@@ -1649,10 +1649,10 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #28"
   },
   Item_121027_Desc = {
-    Text = "Tüm Görevlerin Kilidini Aç ve Hepsini Tamamla, Ekstra Ödülleri Al"
+    Text = "\"Altın Keçi’nin Dansı\"ndaki tüm Görevleri aç ve Tamamlandı durumuna getirerek Ekstra Ödülleri Talep et"
   },
   Item_121027_Name = {
-    Text = "Altın Keçi'nin Dansı"
+    Text = "Altın Keçinin Dansı"
   },
   Item_121436_Name = {
     Text = "Kutsal Cenin mi?!"
@@ -1676,7 +1676,7 @@ Saf Vahiy VI]]
     Text = "Kutudaki Çocuk Neşesi"
   },
   Item_122106_StoryDesc = {
-    Text = "“Ey ömrünü Tövbe içinde yürüyerek geçiren, bu armağan ruhunu ısıtsın, Babanın sevgisi ıstırabını dindirsin ve sana tatlı, huzurlu düşler getirsin.”\n\nGümüş kırağıyla örtülü gece sona yaklaşırken mum ışığı titreyip sönükleşti.\nUzun zamandır ilk kez, Salvador ağır taş levhaları bir kenara koydu.\nO ciddi, sade cüppelerini çıkarıp sıcak, koyu kırmızı kadifeden bir kıyafet giydi.\nYaklaşan Gündönümü Geçidi’ne hazırlık için, Mythag öğrencilerine bayram sürprizleri hazırlamak üzere Nergis’in dükkânına uğramıştı.\n\n“Bu da son hediye kutusu...”\nSalvador kampüsün bir köşesindeki eski bir sandalyeye sessizce çöktü.\nYorgunluk sonunda onu alt etti ve farkında olmadan Derin Uyku’ya daldı.\nTatlı bir düştü bu.\nAyaklarının dibindeki hediye kutusu gizemli bir şekilde açıldı—dört zencefilli kurabiye kız dışarı fırladı, şekerlemeli gözleri pırıl pırıl parlıyordu.\nTarçın ve karanfil kokuları soğuk havada bir halka çizerek döndü.\nO koku, çoktan gömülmüş Anıları yerinden oynattı.\nKendini yeniden Çocukluk yıllarının katedral avlularında buldu; dilinde eriyen şeker, sessiz tatlılık sinyalleri gönderiyordu.\nBir zamanlar acı ve vebayla lekelenmiş tüm \"Kutsama\"lar şimdi usulca uyanıyor, bu şekerli valsin ritmine yumuşakça dönerek eşlik ediyordu.\n\nBu sırada, dört yaramaz küçük siluet uyuyan Salvador’a doğru süzüldü.\n“Usta... Usta bizi yaramaz sanır mı...?”\n“Hehe... Aurita’nın merakı çooook fena kabardı! Çabuk, aç şunu! Bir, iki... vay, ne kadar çok zencefilli kurabiye!”\n“Şey, şey... adını yüksek sesle söyledin...! Ya... insanlar bizden nefret ederse...!”\n“O zaman suçu Brown’a atarız! Biz iyi kızlarız! Hiçbir şey yapmadık ki!”\n\nSalvador, küçük zencefilli kurabiye kızların gevezeliklerini duydu ve onlardan birinin kucağına zıplayıp buruşuk eline değen belirgin tarçın kokusunu hissetti.\nBunların düşlerinin hayalet şekerlemeleri değil, gerçeğin yaramaz Çocuklar’ı olduğunu yumuşak bir irkilişle fark etti.\nHediye kutusunu gizlice açarken yüzlerinde beliren o mutlu, ışıl ışıl ifadeleri kolayca gözünde canlandırabiliyordu.\nBu güzellik, mutluluk ve huzur anı uğruna, her türlü acıya katlanmaya razıydı.\n\n“Ah... sakalım... onu saçlarıma mı bağlıyorlar?”\n\nSalvador, derin uykudaymış gibi yapmayı sürdürdü, çocukların neşeli “gizli görevlerine” devam etmelerine izin verdi."
+    Text = "\"Ey ömür boyu kefaretle yürüyen sen, bu armağan ruhunu ısıtsın, Baba'nın sevgisi acını dindirsin ve sana tatlı, huzurlu rüyalar getirsin.\"\n\nGümüş kırağılı gece sonuna yaklaşıyor, mum ışığı titrek ve sönük yanıyordu.\nSalvador, uzun zamandır ilk kez ağır taş tabletleri bir kenara bıraktı.\nVakur ve sade cüppesini çıkarıp sıcacık, kırmızı kadife bir kıyafet giydi.\nYaklaşan Gündönümü Geçidi hazırlıkları için Nergis'in dükkanına uğramış, Mythag öğrencilerine tatil sürprizleri hazırlamıştı.\n\n\"Bu son hediye kutusu...\"\nSalvador, kampüsün bir köşesindeki eski bir sandalyeye sessizce oturdu.\nYorgunluk sonunda onu ele geçirdi ve farkında olmadan derin bir uykuya daldı.\nTatlı bir rüyaydı.\nAyaklarının dibindeki hediye kutusu gizemli bir şekilde açıldı — dört zencefilli kız fırladı dışarı, üzerlerindeki şeker noktaları gözleri parlak parlak ışıldıyordu.\nTarçın ve karanfil kokusu soğuk havada döne döne süzüldü.\nO koku, uzun süredir gömülü kalmış anıları uyandırdı.\nKendini bir kez daha çocukluğunun katedral koridorlarında buldu; dilinde eriyen şekerlemenin sessiz tatlılık sinyalleri gönderdiğini hissetti.\nAcı ve veba tarafından lekelenmiş tüm bereketler, bu şekerli valsın ritmiyle usulca uyanıp yavaşça döndü.\n\nBu sırada, dört yaramaz küçük figür uyuyan Salvador'a doğru süzüldü.\n\"Usta... Usta bizi yaramaz mı sanır...?\"\n\"Hehe... Aurita çok, çok merak ediyor! Çabuk, aç şunu! Bir, iki... vay be, ne kadar çok zencefilli kurabiye!\"\n\"Sen, sen adını yüksek sesle söyledin...! Ya... insanlar bizden nefret ederse...!\"\n\"O zaman suçu Brown'a atarız! Biz iyi kızlarız! Hiçbir şey yapmadık!\"\n\nSalvador, küçük zencefilli kızların gevezeliğini duydu ve içlerinden birinin kucağına atladığını hissetti; buruşuk eline tarçının kendine özgü kokusu değdi.\nBunların rüyasının hayali tatlıları değil, gerçekliğin yaramaz çocukları olduğunu hafif bir sarsıntıyla fark etti.\nHediye kutusunu gizlice açarken mutlu, ışıl ışıl yüzlerini kolayca hayal edebiliyordu.\nBu güzellik, mutluluk ve huzur anı için her türlü acıya katlanmaya razıydı.\n\n\"Oh... sakalım, onu saçıma mı bağlıyorlar?\"\n\nSalvador derin uykuda uyuyormuş gibi yapmaya devam etti ve çocukların neşeli \"gizli görevlerini\" sürdürmelerine izin verdi."
   },
   Item_122107_Desc = {
     Text = "Anahtar Parıltısı Yenilenme Seviyesi özelliğine sahip Kader Çarkı."
@@ -2906,13 +2906,13 @@ Saf Vahiy VI]]
     Text = "Kader Arşivleri"
   },
   Item_126362_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_126362_Name = {
     Text = "Kilometre Taşı Özel Ödülü: Yıldız Bölümü V"
   },
   Item_126491_Desc = {
-    Text = "\"Panlong Soliloquies\" içinde Alınabilir.\n \"Bu önemsiz süsleri bir kenara bırak, tatlım. Her ince düşünceni, tutkunun her bir yaprağını... bu yelpazenin ardında, adı konulamaz bir biçime sonsuza dek bağlayacağım.\""
+    Text = "\"Panlong Kendi Kendine Konuşmaları\"nda mevcuttur.\n\"Bu önemsiz şeyleri bir kenara bırak tatlım. Her enfes düşünceyi, tutkunun her yaprağını... Hepsini bu yelpazenin ardında adı konulamaz bir surete sonsuza dek bağlayacağım.\""
   },
   Item_126491_Name = {
     Text = "Yelpazesinin Ardında"
@@ -2932,7 +2932,9 @@ Saf Vahiy VI]]
   Item_127020_Desc = {
     Text = "Thais-Cazibe"
   },
-  Item_127020_EmojiName = {Text = "Cazibe"},
+  Item_127020_EmojiName = {
+    Text = "Biraz… “özel zaman” geçirelim mi birlikte?~"
+  },
   Item_127020_Name = {
     Text = "Kredi Derecesi"
   },
@@ -2952,9 +2954,7 @@ Saf Vahiy VI]]
   Item_127022_Desc = {
     Text = "\"Eh, arada bir bir iki hata yapmış olabilirim... Ehehe~\""
   },
-  Item_127022_EmojiName = {
-    Text = "Fahiş Hata"
-  },
+  Item_127022_EmojiName = {Text = "Hata"},
   Item_127022_Name = {Text = "Karen-Hata"},
   Item_127022_StoryDesc = {
     Text = "Dönem Projesi Sayı #33"
@@ -2985,7 +2985,7 @@ Saf Vahiy VI]]
     Text = "Uvhash-Tükenmişlik"
   },
   Item_127026_Desc = {
-    Text = "“Bilgi... ne kadar ağır...”"
+    Text = "\"Bilgi... ne kadar ağır...\""
   },
   Item_127026_EmojiName = {Text = "Tükenmiş"},
   Item_127026_Name = {
@@ -3003,8 +3003,14 @@ Saf Vahiy VI]]
   Item_127027_StoryDesc = {
     Text = "35. Dönem Müfredatı"
   },
+  Item_127028_Desc = {
+    Text = "\"Müfredat\"taki \"Premium Konular\"ı satın aldıktan sonra kullanılabilir.\n\"Mythag tarafından kurum içinde basılmış, üzerinde bir kızın sevimli yüzü bulunan sınırlı sayıda üretilmiş bir pul. Acaba böyle bir hediye onun da hoşuna gider mi?\""
+  },
   Item_127028_Name = {
     Text = "Koleksiyon Pulu: Murphy"
+  },
+  Item_127028_StoryDesc = {
+    Text = "Müfredat #39"
   },
   Item_127029_Desc = {
     Text = "\"Ancak antrenmanına sadık kalırsan daha güçlü olabilirsin!\""
@@ -3029,7 +3035,7 @@ Saf Vahiy VI]]
     Text = "\"Aaaah! Bunu görmek istemiyorum!\""
   },
   Item_127033_EmojiName = {
-    Text = "Şoka Girmiş"
+    Text = "Görmezden Gel"
   },
   Item_127033_Name = {
     Text = "Koruyucu-Kadın-Şokta"
@@ -3050,7 +3056,7 @@ Saf Vahiy VI]]
     Text = "Pickman-Avangard Sanat"
   },
   Item_127036_Desc = {
-    Text = "“Bir ziyaret için fena değil.”"
+    Text = "\"Bir ziyaret için fena değil.\""
   },
   Item_127036_EmojiName = {
     Text = "İkindi Çayı"
@@ -3062,10 +3068,10 @@ Saf Vahiy VI]]
     Text = "\"İpuçları nerede saklanıyor...?\""
   },
   Item_127037_EmojiName = {
-    Text = "Soruşturma"
+    Text = "Gizleneni Bul"
   },
   Item_127037_Name = {
-    Text = "Ryker-Dedektif"
+    Text = "Ryker-Gizleneni Bul"
   },
   Item_127037_StoryDesc = {
     Text = "Traphase - Sezon 31"
@@ -3078,7 +3084,7 @@ Saf Vahiy VI]]
     Text = "Jenkin-Gizlenme"
   },
   Item_127038_StoryDesc = {
-    Text = "Dönem Projesi Sayı #34"
+    Text = "34. Dönem Müfredatı"
   },
   Item_127039_Desc = {
     Text = "\"Bunu buraya nasıl soktun sen?\""
@@ -3184,14 +3190,14 @@ Saf Vahiy VI]]
     Text = "Castor-Okuma"
   },
   Item_127052_Desc = {
-    Text = "“Hehe, bana vuramazsın~”"
+    Text = "\"Hehe, bana vuramazsın~\""
   },
   Item_127052_EmojiName = {Text = "Savuşma"},
   Item_127052_Name = {
     Text = "Aurita-Savuşma"
   },
   Item_127052_StoryDesc = {
-    Text = "Dönem Projesi Sayı #34"
+    Text = "34. Dönem Müfredatı"
   },
   Item_127053_Desc = {
     Text = "\"Hadi gidelim!\""
@@ -3307,7 +3313,7 @@ Saf Vahiy VI]]
     Text = "\"Aaaah! Bunu görmek istemiyorum!\""
   },
   Item_127065_EmojiName = {
-    Text = "Şoka Girmiş"
+    Text = "Görmezden Gel"
   },
   Item_127065_Name = {
     Text = "Koruyucu-Erkek-Şokta"
@@ -3325,7 +3331,7 @@ Saf Vahiy VI]]
     Text = "Uvhash-Yumruk Yumruğa"
   },
   Item_127066_StoryDesc = {
-    Text = "Dönem Projesi Sayı #34"
+    Text = "34. Dönem Müfredatı"
   },
   Item_127067_Desc = {
     Text = "\"Ders Kaydı\"nda \"Premium Konular\" satın alındıktan sonra kullanılabilir.\n\"Mythag tarafından dahili olarak yayınlanan sınırlı sayıda bir pul, ona bir bakış bile ruhunuzun iyileştiğini hissettirir.\""
@@ -3343,7 +3349,7 @@ Saf Vahiy VI]]
     Text = "Dexter-Kredi Derecesi"
   },
   Item_127069_EmojiName = {
-    Text = "Kredi Derecesi"
+    Text = "\"Kredi Derecem... 99.\""
   },
   Item_127069_Name = {Text = "Navigasyon"},
   Item_127069_StoryDesc = {
@@ -3352,7 +3358,7 @@ Saf Vahiy VI]]
   Item_127070_Desc = {
     Text = "\"Kalbinde ne var, bir bakayım... Ha? Kelimeler böyle de dizilebiliyor muymuş?\""
   },
-  Item_127070_EmojiName = {Text = "Kuşku"},
+  Item_127070_EmojiName = {Text = "Hmm?"},
   Item_127070_Name = {
     Text = "Clementine-Şüphe"
   },
@@ -3709,7 +3715,7 @@ Saf Vahiy VI]]
   Item_130071_Desc = {
     Text = "\"Saya\" Uyanışçısı edinildikten sonra açılır"
   },
-  Item_130071_Name = {Text = "Shaye"},
+  Item_130071_Name = {Text = "Saya"},
   Item_130072_Desc = {
     Text = "Göz alıcı bir parlaklıkla ışıldayan pul tozu. Saya'nın bahçesiyle harika bir şekilde rezonans kuruyormuş gibi görünüyor. Saya'ya götür ve ondan bazı ödüller al.\n\nEn az {s1} düşürür"
   },
@@ -3935,33 +3941,15 @@ Saf Vahiy VI]]
   Item_130224_StoryDesc = {
     Text = "Yinelenen Saya elde edildiğinde dönüştürülür. Saya’nın Aydınlanmalarını etkinleştirir."
   },
-  Item_130225_Name = {Text = "Shaye"},
-  Item_130363_Desc = {
-    Text = "\"Tsathoggua\" Uyanışçısı edinildikten sonra açılır"
-  },
-  Item_130363_Name = {Text = "Tsathoggua"},
-  Item_130364_Desc = {
-    Text = "Kadim bir iradenin yitmiş bilinci. Mythag, esrarengiz bir ayinle Uyananların bilincini aydınlatır ve Aydınlanmış Uyanan kalıcı güçlenmeler elde eder.\nYinelenen Tsathoggua elde edildiğinde dönüştürülür. Tsathoggua’nın Aydınlanmalarını etkinleştirir."
-  },
-  Item_130364_Name = {
-    Text = "Kırık Parça: Tsathoggua"
-  },
-  Item_130364_StoryDesc = {
-    Text = "Yinelenen Tsathoggua elde edildiğinde dönüştürülür. Tsathoggua’nın Aydınlanmalarını etkinleştirir."
-  },
-  Item_130366_Name = {Text = "Tsathoggua"},
-  Item_130367_Name = {Text = "Tsathoggua"},
-  Item_130468_Desc = {
-    Text = "Anahtar Parıltısı Yenilenme Seviyesi özelliğine sahip Kader Çarkı."
-  },
-  Item_130468_Name = {
-    Text = "Sartogua SR (geçici metin)"
-  },
-  Item_130468_StoryDesc = {
-    Text = "Sartogua SR (geçici metin)"
+  Item_130225_Name = {Text = "Saya"},
+  Item_130542_Desc = {
+    Text = "\"Müfredat\"taki \"Premium Konular\" satın alındıktan sonra kullanılabilir.\nEn iyi performansımı sergileyeceğim. Beklentilerinizi boşa çıkarmayacağım efendim!"
   },
   Item_130542_Name = {
     Text = "Mythag Perde Arası: Ogier"
+  },
+  Item_130542_StoryDesc = {
+    Text = "Müfredat #38"
   },
   Item_130543_Desc = {
     Text = "\"Müfredat\" bölümündeki \"Premium Konular\" satın alındıktan sonra kullanılabilir.\n\"Şu anlamsız, sıradan senaryoyu bir kenara at. Sana bir oyunun gerçekten nasıl sahnelenmesi gerektiğini göstereyim.\""
@@ -3990,8 +3978,14 @@ Saf Vahiy VI]]
   Item_130545_StoryDesc = {
     Text = "Ders Kaydı #32"
   },
+  Item_130546_Desc = {
+    Text = "\"Müfredat\"taki \"Premium Konular\"ı satın aldıktan sonra kullanılabilir.\n\"Daha önce hiç böyle bir şeye katılmamıştım... Gerçekten de yepyeni bir deneyim.\""
+  },
   Item_130546_Name = {
     Text = "Mythag Perde Arası: Alva"
+  },
+  Item_130546_StoryDesc = {
+    Text = "Müfredat #40"
   },
   Item_130547_Desc = {
     Text = "\"Müfredat\" içindeki \"Premium Konular\" satın alındıktan sonra kullanılabilir.\n\"Hmm... Ben, \"biz\" pek çok rol oynayabiliriz—eğer ihtiyacın olursa.\""
@@ -4045,7 +4039,7 @@ Saf Vahiy VI]]
     Text = "Mythag Perde Arası: Ryker"
   },
   Item_130552_StoryDesc = {
-    Text = "Dönem Projesi Sayı #34"
+    Text = "34. Dönem Müfredatı"
   },
   Item_130553_Desc = {
     Text = "\"Ders Kaydı\"nda \"Premium Konular\" satın alındıktan sonra kullanılabilir.\n\"Özür dilerim... Bu... gösterişli görünüme pek alışık değilim...\""
@@ -4657,8 +4651,14 @@ Saf Vahiy VI]]
   Item_132451_StoryDesc = {
     Text = "Dönem Projesi Sayı #33"
   },
+  Item_132452_Desc = {
+    Text = "\"Müfredat\"taki \"Premium Konular\"ı satın aldıktan sonra kullanılabilir.\n\"Sana bakmak bana öyle çok ilham veriyor ki. Ne hoş.\""
+  },
   Item_132452_Name = {
     Text = "Solmayan Dün: Sanga"
+  },
+  Item_132452_StoryDesc = {
+    Text = "Müfredat #39"
   },
   Item_132453_Desc = {
     Text = "\"Ders Kaydı\"nda \"Premium Konular\" satın alındıktan sonra kullanılabilir.\n\"Bu hanımefendinin Dinlenmeye ihtiyacı var. Uyandığımda tereyağlı kremalı şekerli kurabiyeler görmek istiyorum.\""
@@ -4680,16 +4680,16 @@ Saf Vahiy VI]]
     Text = "\"Müfredat\" bölümündeki \"Premium Konular\" satın alındıktan sonra kullanılabilir.\n\"Mythag tarafından dahili olarak çıkarılan sınırlı sayıda pul. Yapışkan kısmında hafif bir tatlılık kalır ve kişiyi 'aşk'ın derinliklerine çeker.\""
   },
   Item_132663_Name = {
-    Text = "Üst Düzey Koleksiyon Pulu: Thais"
+    Text = "Koleksiyon Pulu: Thais"
   },
   Item_132663_StoryDesc = {
-    Text = "Dönem Projesi Sayı #34"
+    Text = "34. Dönem Müfredatı"
   },
   Item_132664_Desc = {
     Text = "\"Müfredat\" bölümündeki \"Premium Konular\" satın alındıktan sonra kullanılabilir.\n\"Mythag tarafından dahili olarak çıkarılan ve piyasaya çıktığı anda fiyatları göklere fırlayan sınırlı sayıda pul. Ne de olsa kimse Londinium'un en göz kamaştırıcı incisine karşı koyamaz.\""
   },
   Item_132664_Name = {
-    Text = "Üst Düzey Pul: Sorel"
+    Text = "Koleksiyon Pulu: Sorel"
   },
   Item_132664_StoryDesc = {
     Text = "35. Dönem Müfredatı"
@@ -4707,7 +4707,7 @@ Saf Vahiy VI]]
     Text = "\"Ders Kaydı\"nda \"Premium Konular\" satın alındıktan sonra kullanılabilir.\n\"Mythag tarafından dahili olarak yayınlanan sınırlı sayıda bir pul. O yanardöner gözlere dikkat edin—taşa kazınmış bir mektup almak istemiyorsanız tabii.\""
   },
   Item_132666_Name = {
-    Text = "Üst Düzey Koleksiyon Pulu: Aigis"
+    Text = "Koleksiyon Pulu: Aigis"
   },
   Item_132666_StoryDesc = {
     Text = "Ders Kaydı #32"
@@ -4781,6 +4781,9 @@ Saf Vahiy VI]]
   Item_133404_Name = {
     Text = "Mythag Ara Bölüm: Karen"
   },
+  Item_133404_StoryDesc = {
+    Text = "Müfredat #38"
+  },
   Item_133405_Name = {
     Text = "Mythag Ara Bölüm: Tawil"
   },
@@ -4797,7 +4800,7 @@ Saf Vahiy VI]]
     Text = "Demir zincirlerin şıkırtısı bomboş zindanda yankılandı.\nKız, çalışan tek eliyle parçalanmış bedenini sürüklüyor, zifiri karanlıktaki balçığa doğru ağır ağır ilerliyordu.\nBurada tek tanıklar, köşeye yığılmış kemik tepeleriydi.\nOnlar gibi olup olmayacağı umurunda değildi. Sadece insanların o güçten ne kadar korktuğunu biliyordu.\n\n\"En azından... bundan daha kötüsü olamaz...\"\n\nBalçık, ince işaret parmağı boyunca yukarı süzüldü ve onu bir anda yuttu.\nKaynamaya ve fokurdamaya başladı. Sonunda kaderine yazılmış kabını bulmuş gibi çılgın bir sevinçle kıvrandı.\nUzun bir süre sonra hücreye sessizlik geri döndü. Bükülmüş eller balçık kozasını delip geçti, onu dünyadan ayıran son kabuğu parçaladı.\nKız, artık sızan kara balçığa dönüşmüş uzuvlarına sakin bir şekilde baktı. Bileklerini ve boynunu bağlayan zincirler bu yeni güç karşısında zahmetsizce paramparça oldu. İlk kez kendini gerçekten özgür hissetti.\nHapishane havasını açgözlülükle içine çekti. Çürüyen cesetlerin ve pisliğin kokusu onu sarıyordu ama umursamadı.\nÇünkü sonunda onu tatmıştı—doğduğundan beri hayalini kurduğu şeyi:\n<Italic:Özgürlük.>\nKafes kırılmıştı. İntikam tanrıçası pençelerini açtı ve gazabını kendisini köleleştirenlerin tümüne yöneltti.\n...\nİnsanlar çığlık attı.\n\"İ-imdat! Bu köle çıldırdı! Muhafızlar! Muhafızlar nerede?!\"\nİnsanlar yalvardı.\n\"Beni öldürme! Lütfen, bırak gideyim... B-bütün paramı sana veririm!\"\nİnsanlar kaçtı.\n\"Kral öldü! Kaçın, canınızı kurtarın! O insan değil... o bir canavar!\"\nİnsanlar sustu.\n\"...Ngh... Ugh...\"\n...\nKatliam sona erdi. Bakmadan bir başı gelişigüzel fırlattı—boğulmanın acısıyla donmuş bir yüz, hava yolu tıkanmış, hayat sönmüştü.\nÖfkesi dindiğinde merak etmeye başladı: <Italic:şimdi ne olacak?>\nRüzgâr, cesetlerle dolu şehir devletini süpürdü; çamuru ve kanı taşıyarak harabeleri gelişigüzel darbelerle boyadı.\nSonunda kız bir adım öne attı.\nBir savaşçı olarak yaşayacaktı—dinlenmeden, boyun eğmeden—özgürlüğün tohumlarını ekmek için.\nKuzeye yolculuk edecekti, kutup buzullarının en ucuna kadar."
   },
   Item_133477_Name = {
-    Text = "Zincir Kırıcı An"
+    Text = "Zincir Kırıcı"
   },
   Item_133478_Desc = {
     Text = "\"Zincir Kırıcı\" kıyafeti elde edildikten sonra açılır.\n\"Zincirlerimden kurtuldum.\""
@@ -4839,7 +4842,7 @@ Saf Vahiy VI]]
     Text = "Mühür Hasadı özelliğine sahip Kader Çarkı."
   },
   Item_134392_Name = {
-    Text = "Yıldızlara Doğru"
+    Text = "Ex Stellaris"
   },
   Item_134392_StoryDesc = {
     Text = "Bulutsuların arasında yürüyorsun, meteorların birer birer düşüşüne tanıklık ediyorsun.\nBazıları kızgın, bazıları göz kamaştırıcı, bazıları buz gibi soğuk, bazıları solgun — vedalaşmaya fırsat bile kalmadan, uzun kuyruklarını sürükleyerek gökyüzünden birer birer solup gidiyorlar.\nKülleri avuçlarına alıyorsun, var oluşun izlerini yüreğine kazımak istiyorsun.\nAma o görüntüler sonunda parmaklarının arasından, giderek seyrekleşen hafızandan süzülüp sonsuz uzay-zamana dağılıyor.\nMeğer sen de sayısız yıldız yağmurunun içindeki bir tanesiymiş sin.\nAma durmayacaksın. Yürümeye devam edeceksin, uzun sönüşün içinden geçerek, bir sonraki çağa dek.\nGökyüzü yıldızlarla dolana dek."
@@ -4866,7 +4869,7 @@ Saf Vahiy VI]]
     Text = "Aşkı şarkılara, şiirlere yaz.\nSonra çiçek aç ve bu dünyayı sevincimizle boya."
   },
   Item_140193_Desc = {
-    Text = "Erozyon plazmasından çıkarılan yüksek saflıkta kaynak sıvısı, son derece değerlidir. Gümüş Çekirdek'e rafine edilebilir ve bozunabilir.\n\n\"Kaynak Sıvısı\" tüketilirken, hediye edilen \"Kaynak Sıvısı\" öncelikli olarak düşülür."
+    Text = "D-balçık'tan elde edilen son derece saf bir Gümüş Asıl, aşırı nadir. Gümüş'e rafine edilebilir veya çürütülebilir.\n\nHediye edilen Gümüş Asıl önce tüketilir.\nEelde edilen: {s1}\nHediye edilen: {s2}"
   },
   Item_140193_Name = {
     Text = "Gümüş Çekirdek Özü"
@@ -4874,7 +4877,7 @@ Saf Vahiy VI]]
   Item_140199_Desc = {
     Text = "\"Bu nedir?\""
   },
-  Item_140199_EmojiName = {Text = "Kuşku"},
+  Item_140199_EmojiName = {Text = "Hmm?"},
   Item_140199_Name = {
     Text = "Saya·Şüphe"
   },
@@ -4918,7 +4921,7 @@ Saf Vahiy VI]]
     Text = "Saya·Karahindiba"
   },
   Item_140206_Desc = {
-    Text = "\"Mythag tarafından dahili olarak çıkarılan sınırlı sayıda üretilmiş bir pul. Yüzeyinde v&%2uS, tHrOｦ爨kNg m齉ﾍS oF fLｳeﾎh... görüntülenir. Üzerinde güzel, yeşil saçlı bir kız resmedilmiştir.\""
+    Text = "\"Mythag tarafından dahili olarak çıkarılan sınırlı sayıda üretilmiş bir pul. Yüzeyinde v&%2uS, tHrOｦψkNg mæﾍS oF fLｳeﾎh... görüntülenir. Üzerinde güzel, yeşil saçlı bir kız resmedilmiştir.\""
   },
   Item_140206_Name = {
     Text = "Koleksiyoncu Damgası: Saya"
@@ -5068,7 +5071,7 @@ Saf Vahiy VI]]
     Text = "Asla Solmayan Dün: Pharos"
   },
   Item_140570_StoryDesc = {
-    Text = "Dönem Projesi Sayı #34"
+    Text = "34. Dönem Müfredatı"
   },
   Item_141152_Desc = {
     Text = "Uçurum balıklarının çılgınca büyüdüğü herkesin bildiği bir gerçektir. Canavarca büyük olmak normaldir... İnsanlara benzemek de tamamen normaldir.\n\nEn az {s1} düşürür"
@@ -5198,9 +5201,7 @@ Saf Vahiy VI]]
   Item_141174_Desc = {
     Text = "Bu Müfreze Kayıt edildikten sonra, Takım Dizilişinde Müfreze becerisi: \"Boş Olan\" seçilebilir.\n\nHayatın boyunca yaşadığın Deneyimlerin hikayesini anlatalım, artık yankısı olmayacak.\nTıpkı deniz suyunun uçuruma dolması gibi, sonra sonsuza dek burada kalır."
   },
-  Item_141174_Name = {
-    Text = "İçi Boş İnsan"
-  },
+  Item_141174_Name = {Text = "Boş Olan"},
   Item_141174_StoryDesc = {
     Text = "Hayatın boyunca yaşadığın Deneyimlerin hikayesini anlatalım, artık yankısı olmayacak.\nTıpkı deniz suyunun uçuruma dolması gibi, sonra sonsuza dek burada kalır."
   },
@@ -5370,7 +5371,7 @@ Saf Vahiy VI]]
     Text = "Canlı Kafes"
   },
   Item_141205_StoryDesc = {
-    Text = "Dilek gerçekten yerine gelseydi, Pontos ayrılığın gelmeden önce bir selam vermesini isterdi.\nAnnesi ve babası sessiz sedasız ortadan kayboldu; sakin bir öğleden sonra, ablası Leisha bir insan çekişli araba tuttu, ardından uzun uzun, o zamanlar henüz tanımadığı demir canavar geldi; dizel kokusu ve gürültü içinde o küçük kıyı kasabasına ulaştı.\nEbeveynlerinin nereye gittiğine dair Leisha tek kelime etmedi; şiddetli bir tartışmanın ardından Pontos, tuzlu ve balık kokan limana daldı.\nGözleri çok geniş aralıklı deniz halkı, insan gücünün ulaşamayacağı derinliklerden gelen tuhaf şekilli balıklar satıyordu.\n\"Hey, uzak dur, bu balıklar onları yakalayan şeyler gibi Lanet'e bulaşmış olabilir.\"\nYoldan geçenler sesini kıstı; kimse bu yeni gelen yakışıklı genci çamura batırmak istemiyordu.\nPontos alışkanlıkla karşısındakine güldümsedi; ama gözleri farkında olmadan o kasvetli ve çürümüş yapay yeme takıldı — ağzı sonuna kadar açık, keskin dişlerle dolu, çirkin, Bükülmüş, gösterişli; hayalindeki bir ses bu ölü nesnenin tüm yaşamını anlattı.\nKaranlık, ışıksız denizin dibinde o baştan çıkarır, yağma eder, her yolu mubah sayardı; bedeni sağlam bir kafesti, yavrularını, sevdiklerini, düşmanlarını ve avlarını içinde hapsederdi.\nYaşamındaki güzel şeyler bir an içinde geçip gitmesi gerekirken, o hepsini tutmuştu; onlar bedenini taşıyıcı olarak kullanır, birbirine sıkıca sarılır, asla Ayrılık yaşamazlardı.\nPontos başını şiddetle silkti; kulağında çınlayan keskin uğultu içinde dehşetle etrafa baktı.\nSes gelgit gibi çekildi; her şeyi bir anlık dalgınlık olarak değerlendirdi, kendi sinirliğiyle içinden alay etti.\nSonra farkında olmadan belirlenen Kader'in içine düştü."
+    Text = "Dilekler gerçekten gerçek olabilseydi, Pontos vedaların gelmeden önce haber vermesini dilerdi.\nAnne ve babası geride hiçbir iz bırakmadan ortadan kayboldu. Sessiz bir öğleden sonra, kız kardeşi Leisha bir çekçek tuttu; bu çekçek daha sonra onları mazot kokan, takırdayıp kükreyen uzun bir demir canavara götürdü ve bu canavar en sonunda onu bir sahil kasabasında dışarı tükürdü.\nLeisha, ebeveynlerinin nerede olduğuna dair tek bir kelime bile etmedi. Şiddetli bir tartışmanın ardından fırtına gibi çıkıp gitti ve tuzlu suyla balık kokusunun yoğunlaştığı limana doğru koştu.\nDoğal olmayan şekilde birbirinden ayrık gözlere sahip deniz halkı, hiçbir insan gücünün asla ulaşamayacağı derinliklerden—uçurumlardan çıkarılmış tuhaf balıkları satıyordu.\n\"Hey, uzak dur. O balıklar lanetli olabilir, tıpkı onları yakalayan yaratıklar gibi,\" diye fısıltıyla uyardı oradan geçen biri.\nHiç kimse bu yakışıklı, yeni gelmiş genç adamın belaya bulaşmasını istemiyordu.\nHer zamanki kaygısız tebessümünü takındı ama bakışları karşı konulamaz bir şekilde karanlık, çürümekte olan bir yeme çekildi. Tam altında, keskin dişlerle dolu, çirkin ve çarpık, vahşi bir düzensizlikle içe doğru kıvrılan koca bir ağız uzanıyordu. Zihninin derinliklerinden hayali bir ses mırıldanarak bu ölü yaratığın yaşamını anlattı.\n<Italic:Işıksız derinliklerde ayarttı, yağmaladı ve hiçbir şeyden geri durmadı. Bedeni bir kaleydi; yavrularını, aşıklarını, düşmanlarını ve avlarını hapseden canlı bir kafesti.>\n<Italic:Hayatındaki tüm güzel şeylerin geçici olması mukadderdi ama o hepsine sımsıkı tutundu. Onları ayrılmaz, ebedi bir kucaklaşmada kaynaştırarak kendi bedenini onların kabı kıldı.>\nPontos, kulaklarındaki keskin çınlamanın ortasında dehşet içinde etrafına bakınarak başını sertçe iki yana salladı.\nSes bir gelgit gibi geri çekildi. Kendi yıpranmış sinirleriyle sessizce alay ederek tüm bu yaşananları gelip geçici bir hezeyan sayıp bir kenara itti.\nVe böylece, her şeyden bihaber bir halde, kendisi için önceden belirlenmiş kadere doğru inişine başladı."
   },
   Item_141206_Desc = {
     Text = "Balıkların neden karada koştuğunu sorgulamayın. Burası Ebwynnos.\n\nEn az {s1} düşürür"
@@ -6023,25 +6024,7 @@ Saf Vahiy VI]]
     Text = "35. Dönem Müfredatı"
   },
   Item_143936_Name = {Text = "Taisui"},
-  Item_143937_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_143937_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_143938_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_143938_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
   Item_143939_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_143940_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_143940_Name = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
   Item_144225_Desc = {
@@ -6053,364 +6036,10 @@ Saf Vahiy VI]]
   Item_144225_StoryDesc = {
     Text = "Taisui SR (Yer Tutucu Metin)"
   },
-  Item_144226_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144226_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144227_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144227_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144228_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144228_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144229_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144229_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144230_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144230_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144231_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144231_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144232_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144232_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144233_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144233_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144234_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144234_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144235_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144235_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144236_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144236_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144237_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144237_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144238_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144238_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144239_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144239_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144240_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144240_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144241_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144241_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144242_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144242_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144243_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144243_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144244_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144244_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144245_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144245_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144246_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144246_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144247_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144247_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144248_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144248_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144249_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144249_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144250_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144250_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144251_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144251_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144252_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144252_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144253_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144253_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144254_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144254_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
   Item_144255_Desc = {
     Text = "Uyandırıcı \"Taisui\" edinildikten sonra açılır"
   },
   Item_144255_Name = {Text = "Taisui"},
-  Item_144256_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144256_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144257_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144257_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144258_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144258_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144259_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144259_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144260_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144260_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144261_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144261_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144262_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144262_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144263_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144263_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144264_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144264_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144265_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144265_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144266_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144266_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144267_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144267_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144268_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144268_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144269_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144269_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144270_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144270_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144271_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144271_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144272_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144272_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144273_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144273_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144274_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144274_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144275_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144275_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144276_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144276_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144277_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144277_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144278_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144278_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144279_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144279_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144280_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144280_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144281_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144281_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144282_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144282_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144283_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144283_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144284_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144284_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144285_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144285_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
   Item_144286_Desc = {
     Text = "Bu, kadim bir iradenin kaybolmuş ruhsal bilincidir. Mythag, gizemli ritüeller aracılığıyla Uyandırıcı'nın ruhsal bilincini uyarır; uyarılan Uyandırıcı kalıcı olarak zihinsel yeteneklerini artırır.\nTaisui tekrar edinildiğinde dönüştürülerek elde edilir, Taisui'nin Aydınlanmasını etkinleştirmek için kullanılır."
   },
@@ -6419,84 +6048,6 @@ Saf Vahiy VI]]
   },
   Item_144286_StoryDesc = {
     Text = "Taisui tekrar edinildiğinde dönüştürülerek elde edilir, Taisui'nin Aydınlanmasını etkinleştirmek için kullanılır."
-  },
-  Item_144287_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144287_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144288_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144288_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144289_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144289_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144290_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144290_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144291_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144291_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144292_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144292_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144293_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144293_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144294_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144294_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144295_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144295_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144296_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144296_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144297_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144297_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144298_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144298_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_144299_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_144299_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
   Item_144346_Desc = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
@@ -6534,8 +6085,14 @@ Saf Vahiy VI]]
   Item_144521_StoryDesc = {
     Text = "Müfredat #36"
   },
+  Item_144522_Desc = {
+    Text = "\"Müfredat\"taki \"Premium Konular\" satın alındıktan sonra kullanılabilir.\nMythag tarafından kurum içinde basılan sınırlı sayıda bir pul. Onu elde eden her koleksiyoncuya adeta onu kesmesi, paramparça etmesi için yalvarıyor gibi görünüyor."
+  },
   Item_144522_Name = {
     Text = "Premium Koleksiyoncu Damgası: Leigh"
+  },
+  Item_144522_StoryDesc = {
+    Text = "Müfredat #38"
   },
   Item_144523_Name = {
     Text = "Koleksiyoncu Damgası: Uvhash"
@@ -6547,19 +6104,19 @@ Saf Vahiy VI]]
     Text = "Koleksiyoncu Damgası: Helot-catena"
   },
   Item_145273_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1620 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145273_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145274_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1848 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145274_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145275_Desc = {
-    Text = "Leviathan, hırsın ve acımasızlığınla sevinecek, sevgili meydan okuyucu.\n\nEn az 1440 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145275_Name = {
     Text = "Kızıl Kurban"
@@ -6580,19 +6137,19 @@ Saf Vahiy VI]]
     Text = "Hayatının en acı verici ama en tatmin edici gününde, Lotan'ın kemik bıçakları önündeki tanrıya karşı bir fırtına gibi öfkeyle saldırdı. Fırtınanın içinde büyük kılıçları ve Leviathan'ın gezegen büyüklüğündeki gövdesi, parça parça birlikte paramparça oldu.\nKana bulanmış Tacı şövalye düzeninin kölesine hediye etti. Karşılığında yalnızca tek bir şey istedi: yeni bir silah.\nHayret ve korku içindeki yeni kral, Leviathan'ın kemiklerinin toplanmasını ve eşsiz bir çift kemik bıçağa dönüştürülmesini emretti. Altı Krallık'ın en iyi demircileri tarafından gece gündüz dövülerek suya verilen ölü bir tanrının kalıntıları, onu öldürenin ellerinde yeniden doğdu.\nDeğerli bir rakip, bir gün bu ölümsüz bıçaklara tanıklık etti. Savaş çekici Lotan'ın zırhını ve kemik bıçaklarını parçaladı. Bıçak boyunca örümcek ağı gibi çatlaklar yayıldı, fildişi kıymıklar kızıl havaya saçıldı—tıpkı Leviathan'ı devirdiği gün olduğu gibi. Bir açık bulduğunu sandı. Sonra onu önünde yeniden ayağa kalkarken izledi. Kırılmış olması gereken bıçak göğsüne saplandı, kanını içti, etini yuttu. Çatlaklardan yeni kemikler fışkırdı—daha keskin, daha yoğun, çorak arazideki yabani dikenler gibi dışarı doğru parçalanarak. Hayatının kemikten dövülmüş bıçak tarafından çiğnenip yutulduğunu mükemmel bir netlikle hissetti.\nAnlaşıldığı üzere, yıldız yutan canavar hiç gerçekten ölmemişti. Antlaşmalarının mühürlendiği andan itibaren, onunla bir olmuştu. Lotan her bıçağını kaldırdığında, kenarlarda kemik dikenleri fışkırır; jilet gibi keskin uçları zalim bir zafer çığlığı atar.\nO onun silahıdır. O onun adımıdır. Başından sonuna kadar ikisi aynı açlığı paylaşmıştır. Bir olarak bağlanmış, ölümsüz ve doymak bilmezdirler.\nVe ebedi savaş alanı onların tek evidir."
   },
   Item_145278_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1512 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145278_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145279_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1680 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145279_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145280_Desc = {
-    Text = "Leviathan, hırsın ve acımasızlığınla sevinecek, sevgili meydan okuyucu.\n\nEn az 1248 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145280_Name = {
     Text = "Kızıl Kurban"
@@ -6607,49 +6164,49 @@ Saf Vahiy VI]]
     Text = "Fırtına yıkıma uğrar. Fırtına asla geri bakmaz."
   },
   Item_145282_Desc = {
-    Text = "Leviathan, hırsın ve acımasızlığınla sevinecek, sevgili meydan okuyucu.\n\nEn az 960 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145282_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145283_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1728 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145283_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145284_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1320 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145284_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145285_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1452 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145285_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145286_Desc = {
-    Text = "Leviathan, hırsın ve acımasızlığınla sevinecek, sevgili meydan okuyucu.\n\nEn az 1080 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145286_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145287_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1560 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145287_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145288_Desc = {
-    Text = "Leviathan, hırsın ve acımasızlığınla sevinecek, sevgili meydan okuyucu.\n\nEn az 1152 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145288_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145289_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 2016 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145289_Name = {
     Text = "Kızıl Kurban"
@@ -6664,19 +6221,19 @@ Saf Vahiy VI]]
     Text = "Lotan: Cetarchon tekrar edinildiğinde dönüştürülerek elde edilir, Lotan: Cetarchon'un Aydınlanmasını etkinleştirmek için kullanılır."
   },
   Item_145291_Desc = {
-    Text = "Leviathan, hırsın ve acımasızlığınla sevinecek, sevgili meydan okuyucu.\n\nEn az 1440 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145291_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145292_Desc = {
-    Text = "Leviathan, hırsın ve acımasızlığınla sevinecek, sevgili meydan okuyucu.\n\nEn az 1056 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145292_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145293_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1320 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145293_Name = {
     Text = "Kızıl Kurban"
@@ -6685,31 +6242,31 @@ Saf Vahiy VI]]
     Text = "Lotan: Cetarchon"
   },
   Item_145295_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1188 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145295_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145296_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1200 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145296_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145297_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1716 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145297_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145298_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1872 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145298_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145299_Desc = {
-    Text = "Leviathan, hırsın ve acımasızlığınla sevinecek, sevgili meydan okuyucu.\n\nEn az 1440 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145299_Name = {
     Text = "Kızıl Kurban"
@@ -6733,49 +6290,49 @@ Saf Vahiy VI]]
     Text = "Lotan: Cetarchon Oynanış Etkinliği"
   },
   Item_145302_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 2160 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145302_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145303_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1404 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145303_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145304_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1980 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145304_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145305_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1800 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145305_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145306_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1296 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145306_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145307_Desc = {
-    Text = "Leviathan, hırsın ve acımasızlığınla sevinecek, sevgili meydan okuyucu.\n\nEn az 1344 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145307_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145308_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1584 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145308_Name = {
     Text = "Kızıl Kurban"
   },
   Item_145309_Desc = {
-    Text = "Leviathan hırsınızdan ve acımasızlığınızdan zevk alacak, sevgili meydan okuyucu.\n\nEn az 1584 düşürür"
+    Text = "Leviathan, hırsına ve acımasızlığına bayılacak, sevgili meydan okuyucu.\n\nEn az {s1} düşürür"
   },
   Item_145309_Name = {
     Text = "Kızıl Kurban"
@@ -6797,7 +6354,7 @@ Saf Vahiy VI]]
     Text = "Müfredat #36"
   },
   Item_145970_Desc = {
-    Text = "Bu Müfreze'yi kaydettikten sonra, kadro oluştururken Müfreze becerisi:\"Yalan Olmayan Şey\"i seçebilirsiniz.\n\nOnunla, günahla dolu yılan Aden'deki saf ve bilgisiz olanı ayarttı; onunla, kıskançlıkla kemirilen kraliçe bembeyaz, masum prensesi kandırdı; onunla, yalnızca zekâsıyla silahlanmış bir ölümlü vahşi avcı kadından kaçmayı başardı.\nYine de bu şey bir yalan değildir.\nO yalnızca her insan kalbinin derinliklerinde yuvalanmış, küçük ve dile getirilemeyen arzudur."
+    Text = "Bu Müfreze'yi kaydettikten sonra, takım kurarken Müfreze becerisi olarak \"Yalan Olmayan Şey\" seçilebilir.\n\nKötülüğü tükenmek bilmeyen yılan bunu kullanarak Cennet Bahçesi'ndeki masum ve bilgisiz insanları baştan çıkarmış; kıskançlıkla dolu kraliçe bunu kullanarak kar beyazı, masum prensesi kandırmış; yalnızca bilgeliğe sahip olan ölümlüler de bunun sayesinde Vahşi Topraklar'daki avcıların koşusunu kazanmıştır.\nAma bu nesne bir yalan değildir.\nBu, insan kalbinin derinliklerindeki, dile getirilemeyen o küçük arzudan başka bir şey değildir."
   },
   Item_145970_Name = {
     Text = "Yalan Olmayan Şey"
@@ -6818,358 +6375,10 @@ Saf Vahiy VI]]
     Text = "Hyperborea Arşivleri"
   },
   Item_146539_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_146539_Name = {
     Text = "Kilometre Taşı Özel·Yıldız Hükümranlığı VI"
-  },
-  Item_146668_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146668_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146669_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146669_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146670_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146670_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146671_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146671_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146672_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146672_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146673_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146673_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146674_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146674_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146675_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146675_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146676_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146676_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146677_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146677_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146678_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146678_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146679_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146679_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146680_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146680_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146681_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146681_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146682_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146682_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146683_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146683_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146684_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146684_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146685_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146685_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146686_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146686_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146687_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146687_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146688_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146688_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146689_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146689_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146690_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146690_Name = {
-    Text = "Gümüş Anahtarla: Köken Ogier"
-  },
-  Item_146690_StoryDesc = {
-    Text = "Köken Ogier oynanış etkinliği"
-  },
-  Item_146691_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146691_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146692_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146692_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146693_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146693_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146694_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146694_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146695_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146695_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146696_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146696_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146697_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146697_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146698_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146698_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146699_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146699_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146700_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146700_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146701_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146701_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146702_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146702_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146703_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146703_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146704_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146704_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146705_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146705_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146706_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146706_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146707_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146707_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146708_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146708_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146709_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146709_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146710_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146710_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146711_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146711_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146712_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146712_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146713_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146713_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146714_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146714_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146715_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146715_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146716_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146716_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146717_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146717_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146718_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146718_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146719_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146719_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146720_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146720_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146721_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146721_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146722_Desc = {
-    Text = "Geçici metin\n\nEn az {s1} adet düşer"
-  },
-  Item_146722_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146872_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146872_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_146947_Desc = {
-    Text = "Bu Müfreze kaydedildikten sonra, ekip oluştururken Müfreze becerisi seçilebilir: \"Kalıcı Yeni Bölüm\".\n\nDün ne olursa olsun, Güneş yeniden doğduğunda hikayeyi bir sonraki sayfaya çevir; bu, bambaşka yeni bir bölüm olacak."
-  },
-  Item_146947_Name = {
-    Text = "Kalıcı Yeni Bölüm"
-  },
-  Item_146947_StoryDesc = {
-    Text = "Dün ne olursa olsun, güneş yeniden doğduğunda hikayeyi bir sonraki sayfaya çevir; o sayfa bambaşka bir bölümün başlangıcı olacak."
   },
   Item_147220_Desc = {
     Text = "Geçici metin\n\nEn az {s1} adet düşer"
@@ -7717,6 +6926,1809 @@ Saf Vahiy VI]]
     Text = "Altın Sikke Kesesi"
   },
   Item_148484_Name = {Text = "Oniks Tüy"},
+  Item_148637_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148637_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148638_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148638_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148639_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148639_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148640_Desc = {
+    Text = "Zırhın en derin köşesine saklanmış liyakat nişanı. Yıkılmış bir krallığın yadigârı olarak artık asıl değerini tamamen yitirmiş durumda ve yalnızca açgözlü bir tüccarın cebine girebilir."
+  },
+  Item_148640_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148641_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148641_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148642_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148642_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148643_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148643_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148644_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148644_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148645_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148645_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148646_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148646_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148647_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148647_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148648_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148648_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148649_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148649_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148650_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148650_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148651_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148651_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148652_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148652_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148653_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148653_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148654_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148654_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148655_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148655_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148656_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148656_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148657_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148657_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148658_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148658_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148659_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148659_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148660_Desc = {
+    Text = "Kullananın \"Taşkınlık\" özelliğiyle sağlanan Kalkan ve Güç miktarını artırır ve \"Savunma\" kullanıldığında daha fazla Kalkan ve Güç sağlar."
+  },
+  Item_148660_Name = {
+    Text = "Daima Güneşe Doğru"
+  },
+  Item_148660_StoryDesc = {
+    Text = "\"Çelengi düzgünce tak — bu senin şövalyelik töreni, sevgili küçük şövalyem.\"\nPapatyalar çayırları kapladığında, nöbet tutma bahanesiyle genç çocuğu yanlarına alıp buralarda dolaşan boş vakitli askerler her zaman olurdu.\nAkitanya Dükalığı'nın en sıradan çiçeklerinden örülmüş bir süs, altın saçların üzerine nazikçe konuldu.\n\"Efendim, belki… antrenman yapmalıyız?\"\nÇocuk bunu söyledi, yine de uslu uslu beyaz çiçek çelengini düzeltti.\nHer zaman ışıkla yıkanan bu narin bitkiler, çocuğun anavatanında umudun simgesiydi.\n\nGözlerini tekrar açtığında, o parlak ve canlı imgeler kaybolmuştu.\nSavaş atları çığlık atıyor, düşmanlar küçümseyerek ilerliyordu ve binlerce askerin ortasında o yalnız başına duruyordu.\nSonra, o rahatsız edici gürültü aniden kesildi —\nKara bir dalga ruhuna aktı.\nArdından geldi mızrağın ete saplanmasının yırtıcı sesi, kanın fışkırması, düşmanların feryadı.\nO yüzlerdeki alay ifadesi iz bırakmadan silindi, yerini bunaltıcı bir korku ve geri çekilme aldı.\nVe çocuk yalnızca mekanik bir şekilde elini kaldırdı — vur, geri çek, tekrar kaldır.\nSon asker düşene kadar.\nToz ve duman sayısız yüzü yuttu, fatihlerin ve mağlupların kalıntıları yerde üst üste yığıldı, birbirinden ayırt edilemez hâlde.\n\nBir gölge omurgasına dolandı, alay ederek fısıldadı: \"Devam et. Mızrağını bırak, sadece bir kez daha.\"\n\"Koruyucu ile yıkıcı arasında her zaman yalnızca ince bir çizgi olmuştur. Şimdi, seçimini yaptın.\"\n\nKaranlık gökyüzünü örttü, kan toprağı ıslattı.\nUzaktaki kırsala baktı — yalnızca bir kısa gecede, orası sonsuza dek eski renklerini yitirmişti.\nRüzgar çocuğun elbisesinin eteklerini kaldırdı ve bir şekilde hayatta kalmış o çimen parçasının üzerinden geçti.\nSessiz gecede, şeytanların bile bilmediği bir köşede, gözlerinin derinliklerinde hâlâ neredeyse seçilemeyen saf beyaz bir iz kalmıştı.\nBu topraklardaki son papatyaydı, kimsenin aldırmadığı bir yerde sessizce büyüyordu.\nKırmızıya bulanmış, sapı bükülmüş olsa da henüz düşmemişti."
+  },
+  Item_148661_Name = {
+    Text = "Köken: Ogier"
+  },
+  Item_148662_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148662_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148663_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148663_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148664_Desc = {
+    Text = "Kadim bir iradenin kayıp bilinci. Mythag, gizemli ritüellerle Uyandırıcıların bilincine ilham verir; ilham alan Uyandırıcı zihinsel yeteneklerini kalıcı olarak artırır.\nYemin Bozan · Ogier mükerrer olarak elde edildiğinde dönüştürülerek kazanılır, Yemin Bozan · Ogier'in Aydınlanmasını etkinleştirmek için kullanılır."
+  },
+  Item_148664_Name = {
+    Text = "Parça·Yeminli·Ogier"
+  },
+  Item_148664_StoryDesc = {
+    Text = "Yeminli · Ogier tekrar elde edildiğinde dönüştürülerek kazanılır, Yeminli · Ogier'in Aydınlanmasını etkinleştirmek için kullanılır."
+  },
+  Item_148665_Desc = {
+    Text = "Krit. Oran özelliğine sahip Kader Çarkı."
+  },
+  Item_148665_Name = {
+    Text = "Gölge Gibi Geçip Giden Günler"
+  },
+  Item_148665_StoryDesc = {
+    Text = "İsimsiz bir veba kasabaları ve köyleri yuttu, savaş kışkırtıcıları kargaşanın ortasında özgürce katliam yaptı ve demir ile kanın senfonisi çılgınlığa döndü.\nKorkudan, ya da korkuyu sömürerek.\nKorku görünmez bir düşmandır, kadim bir düşman, ölümcül bir düşman.\nO, layık olmayan bir şövalyeydi — korkuya yenik düşmüştü.\n\nYine de bir zamanlar tökezlemeden edilen yemin hâlâ kulaklarında yankılanıyordu, yıldan yıla, çoktan hiçliğe dönmüş bir vatanın üzerinden geçerek.\n\"Zayıflara merhamet göstereceğim, güçlülerin karşısında cesur olacağım.\"\nGece, kötülük yapanların ayak izlerini örttü, çığlık ve ağlama selleri sokakları ve ara yolları boğdu, kalabalıklar paniğe kapılmış bir koyun sürüsü gibiydi.\n\"Kötülere karşı çekinmeden duracağım, savaşamayanlar için savaşacağım.\"\nKanla lekelenmiş mızrak uçları, pasa yenik düşmüş gümüş kalkanlar, gölge memnuniyetle güldü, bir karga sürüsü tepede daireler çizdi, gözbebeklerinde şeytani bir parıltı titredi.\n\"Yardıma ihtiyacı olanlara yardım edeceğim.\"\n\"O o, geldi.\" İnsanlar fısıltıyla mırıldandı, korku yüzlerini çarpıtmıştı, \"İçi boş canavar, intikam arayan heyula, ölümün derinliklerinden geri döndü, düşmanlarını kinin kara bataklığına çekmeye.\"\nO oydu. Unutmamıştı — hiç unutmamıştı.\n\nNeden ısrar etmeli? Eğer sonunda her şey yok olmak zorundaysa, şan ve inanç bile.\nNeden geri çekilmeli? Kader ne kadar alay etse de, yalnızca eğilip boyun eğmek kalıyorsa.\nSadece sadakate sadık kalmak, adanmışlığa adanmak için mi?\nDükalığın son şövalyesi boşuna sordu, ruhu parçalanmış bedeni kadar ıssızdı, korkunun sürüp giden pisliği dizginsizce akıyor, bir yıkım okyanusunda birleşiyordu.\nYine de içi boş göğüs sessiz kaldı ve kayıp cevap hâlâ hiçbir yerde bulunamıyordu."
+  },
+  Item_148666_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148666_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148667_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148667_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148668_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148668_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148669_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148669_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148670_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148670_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148671_Desc = {
+    Text = "Bu Müfreze kaydedildikten sonra, ekip oluştururken Müfreze becerisi seçilebilir: \"Kalıcı Yeni Bölüm\".\n\nDün ne olursa olsun, Güneş yeniden doğduğunda hikayeyi bir sonraki sayfaya çevir; bu, bambaşka yeni bir bölüm olacak."
+  },
+  Item_148671_Name = {
+    Text = "Kalıcı Yeni Bölüm"
+  },
+  Item_148671_StoryDesc = {
+    Text = "Dün ne olursa olsun, güneş yeniden doğduğunda hikayeyi bir sonraki sayfaya çevir; o sayfa bambaşka bir bölümün başlangıcı olacak."
+  },
+  Item_148672_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148672_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148673_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148673_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148674_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148674_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148675_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148675_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148676_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148676_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148677_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148677_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148678_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148678_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148679_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148679_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148680_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148680_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148681_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148681_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148682_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148682_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148683_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148683_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148684_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148684_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148685_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148685_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148686_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148686_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148687_Desc = {
+    Text = "\"Hikâyelerin Büyüsü\" etkinliğindeki başarı ödülü.\n\"Ne kadar uğraşsam da... şu kara balçık bir türlü çıkmıyor.\""
+  },
+  Item_148687_Name = {
+    Text = "Gümüş Anahtarla: Yeminli·Ogier"
+  },
+  Item_148687_StoryDesc = {
+    Text = "Yeminli · Ogier Oynanış Etkinliği"
+  },
+  Item_148688_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148688_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148689_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148689_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148690_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148690_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148691_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148691_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148692_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148692_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148693_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148693_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148694_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148694_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148695_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148695_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148696_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148696_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_148697_Desc = {
+    Text = "Uyandırıcı \"Yemin Bozan · Ogier\" elde edildikten sonra açılır"
+  },
+  Item_148697_Name = {
+    Text = "Köken: Ogier"
+  },
+  Item_148698_Desc = {
+    Text = "Zırhının en derin kıvrımlarında saklı bir onur nişanı. Yıkılmış bir diyarın Kalıntısı, değeri artık tamamen tükenmiş; yalnızca açgözlü bir seyyar satıcının cebine layık.\n\nEn az {s1} düşürür"
+  },
+  Item_148698_Name = {
+    Text = "Kadim Madalya"
+  },
+  Item_150480_Name = {Text = "Gül"},
+  Item_150810_Desc = {
+    Text = "\"Bu küçükler ne zaman büyüyecek acaba...\""
+  },
+  Item_150810_EmojiName = {Text = "Sulama"},
+  Item_150810_Name = {
+    Text = "Salvador-Sulama"
+  },
+  Item_150810_StoryDesc = {
+    Text = "Müfredat #38"
+  },
+  Item_150811_Desc = {
+    Text = "\"Ühühü, vurmayın artık!\""
+  },
+  Item_150811_EmojiName = {
+    Text = "Kavga Etmeyin"
+  },
+  Item_150811_Name = {
+    Text = "Koruyucu·Kavga Etmeyin"
+  },
+  Item_150811_StoryDesc = {
+    Text = "Müfredat #39"
+  },
+  Item_150812_Desc = {
+    Text = "\"Mythag'ın Kılıcı'na sahip olan bana karşı gelmeye cüret mi ediyorsun?\""
+  },
+  Item_150812_EmojiName = {Text = "Heybet"},
+  Item_150812_Name = {
+    Text = "FKoruyucu·Heybet"
+  },
+  Item_150812_StoryDesc = {
+    Text = "Müfredat #40"
+  },
+  Item_150813_Desc = {
+    Text = "\"Hortum faz karşılaşmasını yerle bir ediyor!\""
+  },
+  Item_150813_EmojiName = {Text = "Hortum"},
+  Item_150813_Name = {
+    Text = "Mouchette·Hortum"
+  },
+  Item_150813_StoryDesc = {
+    Text = "Müfredat #40"
+  },
+  Item_150814_Desc = {
+    Text = "\"Mythag'ın Kılıcı'na sahip olan bana karşı gelmeye cüret mi ediyorsun?\""
+  },
+  Item_150814_EmojiName = {Text = "Heybet"},
+  Item_150814_Name = {
+    Text = "MKoruyucu·Heybet"
+  },
+  Item_150814_StoryDesc = {
+    Text = "Müfredat #40"
+  },
+  Item_150815_Desc = {
+    Text = "\"Bu kadarı da fazla, derhal haber yapılmalı.\""
+  },
+  Item_150815_EmojiName = {
+    Text = "Fotoğraf Çekme"
+  },
+  Item_150815_Name = {
+    Text = "Hannah·Fotoğraf"
+  },
+  Item_150815_StoryDesc = {
+    Text = "Müfredat #39"
+  },
+  Item_150816_Desc = {
+    Text = "\"Hmm… Dinliyorum…\""
+  },
+  Item_150816_EmojiName = {Text = "\"İş\""},
+  Item_150816_Name = {
+    Text = "Tulu·\"İş\""
+  },
+  Item_150817_Desc = {
+    Text = "\"Ühühü, vurmayın artık!\""
+  },
+  Item_150817_EmojiName = {
+    Text = "Kavga Etmeyin"
+  },
+  Item_150817_Name = {
+    Text = "MKoruyucu·Kavga Etmeyin"
+  },
+  Item_150817_StoryDesc = {
+    Text = "Müfredat #39"
+  },
+  Item_150818_Desc = {
+    Text = "\"Hadi bugünkü kaderine bir bakalım.\""
+  },
+  Item_150818_EmojiName = {Text = "Fal"},
+  Item_150818_Name = {
+    Text = "Arachne·Kehanet"
+  },
+  Item_150818_StoryDesc = {
+    Text = "Müfredat #40"
+  },
+  Item_150819_Desc = {
+    Text = "\"Tahmin et bakalım neyi unuttun?\""
+  },
+  Item_150819_EmojiName = {
+    Text = "Kötü Haber"
+  },
+  Item_150819_Name = {
+    Text = "\"24\"·Kötü Haber"
+  },
+  Item_150819_StoryDesc = {
+    Text = "Müfredat #39"
+  },
+  Item_150820_Desc = {
+    Text = "\"Benden uzak dur...\""
+  },
+  Item_150820_EmojiName = {Text = "Tiksinti"},
+  Item_150820_Name = {
+    Text = "Xu-Küçümseme"
+  },
+  Item_150820_StoryDesc = {
+    Text = "Müfredat #38"
+  },
+  Item_150821_Desc = {
+    Text = "\"Ühühü, vurmayın artık!\""
+  },
+  Item_150821_EmojiName = {
+    Text = "Kavga Etmeyin"
+  },
+  Item_150821_Name = {
+    Text = "FKoruyucu·Kavga Etmeyin"
+  },
+  Item_150821_StoryDesc = {
+    Text = "Müfredat #39"
+  },
+  Item_150822_Desc = {
+    Text = "\"Mythag'ın Kılıcı'na sahip olan bana karşı gelmeye cüret mi ediyorsun?\""
+  },
+  Item_150822_EmojiName = {Text = "Heybet"},
+  Item_150822_Name = {
+    Text = "Koruyucu·Heybet"
+  },
+  Item_150822_StoryDesc = {
+    Text = "Müfredat #40"
+  },
+  Item_150823_Desc = {
+    Text = "\"Peki, anlaşıldı, demek öyle~\""
+  },
+  Item_150823_EmojiName = {Text = "Röportaj"},
+  Item_150823_Name = {
+    Text = "Hannah·Röportaj"
+  },
+  Item_150824_Desc = {
+    Text = "\"Efendim ne yapıyor acaba?\""
+  },
+  Item_150824_EmojiName = {
+    Text = "Gizlice Bakış"
+  },
+  Item_150824_Name = {
+    Text = "Lily·Gizlice Bakış"
+  },
+  Item_150825_Desc = {
+    Text = "\"Ağzından çıkanı kulağın duyuyor mu senin?\""
+  },
+  Item_150825_EmojiName = {Text = "Şaşkın"},
+  Item_150825_Name = {
+    Text = "Doll-Şaşkın"
+  },
+  Item_150825_StoryDesc = {
+    Text = "Müfredat #38"
+  },
+  Item_150826_Desc = {
+    Text = "\"Bekle bir dakika, bu da ne…\""
+  },
+  Item_150826_EmojiName = {Text = "Keşfet"},
+  Item_150826_Name = {
+    Text = "William·Keşfet"
+  },
+  Item_150827_Desc = {
+    Text = "\"Seni sonsuza dek izleyeceğim…\""
+  },
+  Item_150827_EmojiName = {Text = "Bakış"},
+  Item_150827_Name = {
+    Text = "Tohuvabohu·Bakış"
+  },
+  Item_151259_Desc = {
+    Text = "Oynadığında Arithmetica kazanabilen, elde tutulduğunda Can İyileştirme ve Aliemus kaynağı biriktiren ve bir kez Diriliş imkânı sunan çok yönlü bir Kader Çarkı."
+  },
+  Item_151259_Name = {
+    Text = "Karanlıktan da karanlık"
+  },
+  Item_151259_StoryDesc = {
+    Text = "Ey karanlıkta uyuyan, çağrımı duy.\nBir zamanlar bildiğin dünya, Unutuluş denen bir karanlığın kuşatması altında. Sessiz kaos, varlığının her bir izini yutuyor.\nUzak geçmişten, henüz karalar doğmadan öncesinden şu ana kadar—\nBüyük Tufan'dan bu yana geçen üç asrı aşkın süre boyunca, kara dalga her yere ulaştı ve hiçbir şeyi es geçmedi.\nRuhunun üzerinden akıp geçiyor, geride gümüşten parıldayan damlalar bırakıyor.\nOnlar, yol gösteren ışıktır.\nUyanışın için, yol gösterenlerle kurduğun bağ için dua ediyoruz.\nRuhunun ışıltısının medeniyetin temeli olmasını diliyoruz—karanlığın ötesinde ölümsüzlüğe kadar dayanan bir temel.\nGümüş Anahtar bize yol göstersin."
+  },
+  Item_151262_Desc = {
+    Text = "Ekstra Ödülleri Almak için Tüm Görevleri Aç ve Tamamla"
+  },
+  Item_151262_Name = {
+    Text = "Karanlıkta Doğan"
+  },
+  Item_151334_Desc = {
+    Text = "Zamanla açılan tüm ödülleri almak için satın al"
+  },
+  Item_151334_Name = {
+    Text = "Sinsi Cadı Vakti"
+  },
+  Item_151337_Desc = {
+    Text = "\"Sinsi Cadı Saati\"nde mevcuttur.\n\"Zaman ve mekân küçücük, küresel baloncuklardan oluşur. Kurbağa@2Tanrısı tarafından üflenen küçük baloncuğu patlatma, yoksa cadının zehri seni pişman eder.\""
+  },
+  Item_151337_Name = {
+    Text = "Kapıyı Çalmayın"
+  },
+  Item_151337_StoryDesc = {
+    Text = "V2.6.2 Sürümü Ön Sipariş Etkinliği"
+  },
+  Item_151409_Desc = {
+    Text = "Geçici metin.\nKoruyucunun \"Geçici metin\" araştırma olayındaki rezonansını artırmak için kullanılır."
+  },
+  Item_151409_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_151695_Desc = {
+    Text = "Bu Müfrezeyi kaydettikten sonra diziliş sırasında Müfreze becerisi olarak \"Gece Doğumlu Kötülük\"ü seçebilirsiniz.\nGece çöktükten sonra şapka, çirkin bir gaklama sesiyle kıkırdardı. “Aşk,” derdi, “içini patlatıp karnını çürüten bir zehirdir.”"
+  },
+  Item_151695_Name = {
+    Text = "Gece Doğumlu Kötülük"
+  },
+  Item_151695_StoryDesc = {
+    Text = "Gece çöktüğünde şapka iğrenç, boğuk bir kıkırtıyla gülerdi. “Aşk,” derdi, “bağırsaklarını patlatan ve karnını çürüten bir zehirdir.”"
+  },
+  Item_151696_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151696_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151697_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151697_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151698_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151698_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151699_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151699_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151700_Desc = {
+    Text = "Oyundaki rolünüzü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kralı sizsiniz: suçlandığınızda başka bir oyuncuyu da yanınızda götürebilirsiniz... Muhtemelen."
+  },
+  Item_151700_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151701_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151701_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151702_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151702_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151703_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151703_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151704_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151704_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151705_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151705_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151706_Desc = {
+    Text = "Uyandırıcı \"Vivian\" elde edildikten sonra açılır"
+  },
+  Item_151706_Name = {Text = "Vivian"},
+  Item_151707_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151707_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151708_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151708_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151709_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151709_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151710_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151710_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151711_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151711_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151712_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151712_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151713_Desc = {
+    Text = "Oyundaki rolünüzü temsil eden bir jeton. Baştan çıkarıcı Kurbağa Güzeli sizsiniz: gece başka bir oyuncuyla bağ kurabilir ve o oyuncu size duyduğu aşktan ölebilir... Muhtemelen."
+  },
+  Item_151713_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151714_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151714_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151715_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151715_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151716_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151716_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151717_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151717_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151718_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151718_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151719_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151719_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151720_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151720_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151721_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151721_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151722_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151722_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151723_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151723_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151724_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151724_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151725_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151725_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151726_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151726_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151727_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151727_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151728_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151728_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151729_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151729_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151730_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151730_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151731_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151731_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151732_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151732_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151733_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151733_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151734_Desc = {
+    Text = "Oyundaki rolünüzü temsil eden bir jeton. Zalim Solgun Kurbağa Kralı sizsiniz: istediğiniz zaman başka bir oyuncuyu da yanınızda sürükleyebilirsiniz... Muhtemelen."
+  },
+  Item_151734_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151735_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151735_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151736_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151736_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151737_Desc = {
+    Text = "Kullananın Aşınma Uygulamasını ve Taşkınlığının Sabit Can Yenilenmesini güçlendirir. Kullanan Taşkınlık kullandığında büyük miktarda geçici STR üretir."
+  },
+  Item_151737_Name = {
+    Text = "Kahinin Bilmecesi"
+  },
+  Item_151737_StoryDesc = {
+    Text = "Vivian bu insanların arasında kendine ait bir yeri olmadığını biliyordu; bunu daha küçücük yaşta anlamıştı. Onların zihinleri fazla yavaş çalışıyor, gereğinden çok fazla şeyi dert ediyorlardı. Kimin kiminle akraba olduğu, bu hafta kimin kiminle konuşmadığı gibi bütün o karmaşık işleri muhtemelen idare edebilirdi ama bunlar dünyadaki en, EN önemsiz şeylerdi.\n\nArada bir, aklına tuhaf bir fikir düşerdi. Dünya kocaman bir kazandı, geri kalan her şey de bir iksirin malzemesiydi. Damıtınca şeref elde ederdin. Dondurunca tarih. İyice karıştırınca aşk. Ve en sonunda, çok uzun zaman sonra, demlediğin şey sonsuz bir acı olurdu.\n\nYoksa neden keyif veren her şey zararlı, elde etmeye değer her ödül de hayal edilemeyecek kadar büyük zahmet gerektiriyor olsun ki?\n\nDünyadaki tek tatlı, güvenilir şey uykuydu; her canlının kazanabileceği en kolay asgari ücret.\n\nBu yüzden Aequidan'ın kadim kutsal tapınağı tarafından seçildiğinde zerre kadar şaşırmadı.\n\nİnsanlarla uğraşmaktan o kadar nefret ediyordu ki Kâhin'in gücünü kullanıp sefalet pişirmesi elbette beklenecek bir şeydi.\n\nİksir ya da Zehir. Bir taraf seç. Sonra, hayatında bir kez, ötekini seçebilirsin.\n\n\"Biliyorsun, bu hayatta bir kez sunulan bir fırsat.\"\n\nKâhin gölgelerin içinden guruldayarak kıkırdadı.\n\nİksir'i seçti.\n\nArtık gücünü onunla paylaşmak zorunda olan Kâhin, öfkeyle vıraklayarak kollarına atıldı.\n\n\"Beni kandırdın! Seni iki yüzlü küçük sahtekâr! İçinde sakladığın o kasvetli yanınla hiç düşünmeden zehri seçmeliydin! Bütün hayatını yasak yollarda gitgide daha derinlere dalarak geçirecek, adı duyulunca insanların kaçıştığı bir cadı olacak, sonra da ruhunu kurtarabilecek tek kişiyle karşılaşıp derinden etkilenecek ve sonunda hayatında bir kez kullanabileceğin fırsatı değerlendirip bir iksir hazırlayarak onu kurtaracaktın.\"\n\n\"Sonra da fırsatın sahte olduğunu söyleyip ikinizi de umutsuzluk içinde ölüme terk edecektim. Olması gereken buydu!\"\n\n\"Yani hangi tarafı seçsem de yalnızca zehir mi hazırlayabilecektim?\"\n\n\"Elbette hayır. Bu gerçek bir anlaşma. Ben bile bozamam.\"\n\n\"Öyleyse... bu, zehir hazırlamak için de gerçekten tek bir şansım olmadığı anlamına mı geliyor?\"\n\nKâhin hiçbir şey söylemedi. Neyse, fırsat hâlâ vardı. Bütün hayatını iksirler hazırlayarak geçirmiş biri, sonunda tek bir damla acıyı damıtmaya karar verdiğinde...\n\nAh, kesinlikle muhteşem bir zehir olurdu."
+  },
+  Item_151738_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151738_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151739_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151739_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151740_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151740_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151741_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151741_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151742_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151742_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151743_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151743_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151744_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151744_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151745_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151745_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151746_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151746_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151747_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151747_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151748_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151748_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151749_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151749_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151750_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151750_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151751_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151751_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151752_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151752_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151753_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151753_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151754_Desc = {
+    Text = "Kadim bir iradenin kayıp bilinci. Mythag, gizemli bir ritüel aracılığıyla Uyandırıcıların bilincini aydınlatır ve Aydınlanmış Uyandırıcı kalıcı güçlendirmeler kazanır.\nMükerrer Vivian elde edildiğinde dönüştürülür. Vivian'ın Aydınlanmalarını etkinleştirir."
+  },
+  Item_151754_Name = {
+    Text = "Parça·Vivian"
+  },
+  Item_151754_StoryDesc = {
+    Text = "Vivian tekrar elde edildiğinde dönüştürülerek kazanılır, Vivian'ın Aydınlanmasını etkinleştirmek için kullanılır."
+  },
+  Item_151755_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151755_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151756_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151756_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151757_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151757_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151758_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151758_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151759_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151759_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151760_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151760_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151761_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151761_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151762_Desc = {
+    Text = "Etkinlik \"Ve Sonra Hiçbiri Kalmadı\" içinde başarımı tamamlayarak elde edilir.\n\"Dünyevi işlerden kurtulmak ne güzel, direkt uyuyorum.\""
+  },
+  Item_151762_Name = {
+    Text = "Gümüş Anahtarla: Vivian"
+  },
+  Item_151762_StoryDesc = {
+    Text = "Vivian Oynanış Etkinliği"
+  },
+  Item_151763_Desc = {
+    Text = "Krit. Oran özelliğine sahip Kader Çarkı."
+  },
+  Item_151763_Name = {
+    Text = "O ve Ağaç Deliği"
+  },
+  Item_151763_StoryDesc = {
+    Text = "Zvil, Vivian'ı hiç sevmezdi. Ablasının her şeyinden nefret ederdi; sıkıcı adından, birkaç yıl önce doğma cüretini göstermiş olmasından, hele o tiksinç, iki yüzlü kişiliğinden.\n\nZvil, nasıl olup da onun gibi bir ablayla kaldığını anlayamıyordu. Zaman zaman, özellikle de çok yorucu bir sosyalleşme seansından sonra, Vivian'ın yatak odasının kapısının arkasından homurdandığını, söylenip durduğunu duyardı. Ama Vivian çoğu zaman herkese karşı çok ama çok nazik ve şefkatliydi. Zvil dışında herkese.\n\n\"Zvil, canım küçük kız kardeşim.\"\n\nVivian onu tek eliyle ağaç kovuğundan çekip çıkardı. Zvil, hayatında birkaç kötü tercih yapmış bir zıplayan örümcek gibi çırpındı; elindeki bütün bacaklarını itiraz etmek için sallıyordu. Utanç ve öfkeden kıpkırmızı kesilmiş hâlde dönüp çığlık attı.\n\n\"O sıkıcı derslere bir daha asla gitmeyeceğim! Bir kelime daha duymak istemiyorum! Zaten en büyük ve en zekimiz sensin. Ben de küçücük bir tımarın birinde, sefil bir ağaç kovuğunda yaşayıp ömrümü yemek yiyerek, çamurda oynayarak ve uyuyarak geçireceğim. O hâlde neden hemen başlamayayım?\"\n\n\"Yaşın gereği benim senin yaşındayken öğrendiğim kadarını öğrenmedin diye öfke nöbeti geçiremezsin. Hele hayatımdaki en büyük tutkuyu çalmana hiç izin veremem.\"\n\nZvil'in gözleri faltaşı gibi açıldı.\n\n\"Ağaç kovuğuna saklanma planı BENİM. Sen dört yaşından beri vergi fermanlarına ve yasalara hayransın. Her yıl giysi harçlığının ne kadarını gizlice sıradan halka harcıyorsun? Onları gerçekten seviyorsun. Ben ise onlara gerçekten katlanamıyorum.\"\n\n\"Bir de kayırmacılık yapacağımı sanma. Kardeşlerim şu gülünç derecede ağır tacı istiyorsa... her biriniz aynı sayıda kitabı çiğneyip yutacak, aynı miktarda sefalete katlanacaksınız.\"\n\n\"Ama elimden gelen her şeyi yapacağım. Bildiğim her şeyi size öğreteceğim. Annemle babamın tahtta birinizi istemesi ve en iyinizin buna hazır olması gereken güne kadar sizi koruyup destekleyeceğim.\"\n\n\"O gün geldiğinde de hiç duraksamadan, mutluluktan havalara uçarak ağaç kovuğuma koşacağım ve bir daha asla dışarı çıkmayacağım. Hepiniz ihtiyaç duyduğum her şeyi düzenli aralıklarla girişe bırakıp sonra da olabildiğince uzağa gideceksiniz.\"\n\n...\n\nYıllar sonra, anavatanından çok uzakta, Zvil ve halkı hiçbir kitapta yer almayan küçük, yeni bir ülke kurdu.\n\nSonbahar öğleden sonralarında bazen bir ağaç kovuğuna dalgın dalgın bakar, düşüncelere dalardı.\n\nBir şeyi unuttuğunu hep hissederdi. Elbette unutmuştu. O kara güç, herkese o ülkeyi ve sarayda kalan herkesi unutturmuştu.\n\nVivian adında bir prensesi unutmuştu.\n\nVivian dünyanın en kötü prensesiydi. Zekiydi, zarifti ve nazikti.\n\nVivian dünyanın en iyi prensesiydi. Kaba, tembel ve canının istediğini yapan biriydi.\n\nVivian kendini bir çorba tenceresinde kaynatıp tüketti."
+  },
+  Item_151764_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151764_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151765_Name = {Text = "Vivian"},
+  Item_151766_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151766_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151767_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151767_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151768_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151768_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151769_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151769_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151770_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151770_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151771_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151771_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151772_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151772_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_151773_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Büyüleyici Kurbağa Güzeli sensin: geceleri başka bir oyuncuyla bağ kurabilirsin; o da sana duyduğu aşktan ölecektir... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151773_Name = {
+    Text = "Kurbağa Güzeli Jetonu"
+  },
+  Item_151774_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151774_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151775_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Zalim Solgun Kurbağa Kral sensin: istediğin zaman başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151775_Name = {
+    Text = "Solgun Kurbağa Kralı Jetonu"
+  },
+  Item_151776_Desc = {
+    Text = "Oyundaki rolünü temsil eden bir jeton. Uğursuz Korkunç Kurbağa Kral sensin: suçlandığında başka bir oyuncuyu da kendinle birlikte alaşağı edebilirsin... Muhtemelen.\n\nEn az {s1} düşürür."
+  },
+  Item_151776_Name = {
+    Text = "Kara Kurbağa Kralı Jetonu"
+  },
+  Item_152378_Desc = {
+    Text = "Bu Müfreze kaydedildikten sonra dizilim sırasında Müfreze becerisi seçilebilir: \"Geçici metin\".\n\nGeçici metin"
+  },
+  Item_152378_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152378_StoryDesc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152379_Desc = {
+    Text = "\"Geçici Metin\" bölümünde mevcut.\n\"Geçici Metin\""
+  },
+  Item_152379_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152379_StoryDesc = {
+    Text = "V2.7 Sürümü Ön Sipariş Etkinliği"
+  },
+  Item_152380_Desc = {
+    Text = "Zamanla açılan tüm ödülleri almak için satın al"
+  },
+  Item_152380_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152665_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152665_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152666_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152666_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152667_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152667_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152668_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152668_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152669_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152669_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152670_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152670_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152671_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152671_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152672_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152672_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152673_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152673_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152674_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152674_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152675_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152675_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152676_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152676_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152677_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152677_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152678_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152678_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152679_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152679_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152680_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152680_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152681_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152681_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152682_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152682_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152683_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152683_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152684_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152684_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152685_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152685_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152686_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152686_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152687_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152687_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152688_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152688_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152689_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152689_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152690_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152690_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152691_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152691_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152692_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152692_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152693_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152693_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152694_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152694_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152695_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152695_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152696_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152696_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152697_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152697_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152698_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152698_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152699_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152699_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152700_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152700_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152701_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152701_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152702_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152702_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152703_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152703_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152704_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152704_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152705_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152705_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152706_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152706_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152707_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152707_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152708_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152708_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152709_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152709_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152710_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152710_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152711_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152711_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152712_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152712_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152713_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152713_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152714_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152714_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152715_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152715_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152716_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152716_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152717_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152717_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152718_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152718_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152719_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_152719_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_152843_Name = {
+    Text = "Solmayan Dün: Wanda"
+  },
+  Item_152844_Name = {
+    Text = "Solmayan Dün: Arachne"
+  },
+  Item_152845_Name = {
+    Text = "Solmayan Dün: Winkle"
+  },
+  Item_152846_Name = {
+    Text = "Solmayan Dün: Nergis"
+  },
+  Item_152847_Name = {
+    Text = "Solmayan Dün: Jenkin"
+  },
+  Item_152848_Name = {
+    Text = "Solmayan Dün: Clementine"
+  },
+  Item_152849_Name = {
+    Text = "Solmayan Dün: Erica"
+  },
+  Item_152850_Name = {
+    Text = "Solmayan Dün: Castor"
+  },
+  Item_152851_Name = {
+    Text = "Solmayan Dün: Horla"
+  },
+  Item_152852_Desc = {
+    Text = "\"Müfredat\"taki \"Premium Konular\"ı satın aldıktan sonra kullanılabilir.\n\"Herkes, gözünüzü bayrağımdan ayırmayın ve beni takip edin!\""
+  },
+  Item_152852_Name = {
+    Text = "Solmayan Dün: Corposant"
+  },
+  Item_152852_StoryDesc = {
+    Text = "Müfredat #40"
+  },
+  Item_152853_Desc = {
+    Text = "\"Müfredat\"taki \"Premium Konular\"ı satın aldıktan sonra kullanılabilir.\n\"Çoğu zaman direğin üzerindeki kızla konuşmak istedin, ama hiç yanıt alamadın. Her zaman sessizce uzaklara bakıyor; belki geçmişi hatırlıyor, belki de bir dileğin gerçekten ne anlama geldiğini düşünüyor.\""
+  },
+  Item_152853_Name = {
+    Text = "Solmayan Dün: Celeste"
+  },
+  Item_152853_StoryDesc = {
+    Text = "Müfredat #39"
+  },
+  Item_152854_Name = {
+    Text = "Solmayan Dün: Casiah"
+  },
+  Item_152855_Name = {
+    Text = "Solmayan Dün: Hameln"
+  },
+  Item_152856_Desc = {
+    Text = "\"Müfredat\"taki \"Premium Konular\"ı satın aldıktan sonra kullanılabilir.\n\"Ah—sesimi ısıtıyorum. Böylece formumu hep koruyabilir ve her an şarkı söylemeye hazır olabilirim.\""
+  },
+  Item_152856_Name = {
+    Text = "Solmayan Dün: Tinktur"
+  },
+  Item_152857_Desc = {
+    Text = "\"Müfredat\"taki \"Premium Konular\"ı satın aldıktan sonra kullanılabilir.\n\"Yeni dansımı görmek ister misin?\""
+  },
+  Item_152857_Name = {
+    Text = "Solmayan Dün: Liz"
+  },
+  Item_152857_StoryDesc = {
+    Text = "Müfredat #41"
+  },
+  Item_152859_Name = {
+    Text = "Koleksiyoncu Damgası: Aurita"
+  },
+  Item_152860_Name = {
+    Text = "Koleksiyoncu Damgası: Faros"
+  },
+  Item_152861_Name = {
+    Text = "Koleksiyoncu Damgası: Golyat"
+  },
+  Item_152862_Name = {
+    Text = "Koleksiyoncu Damgası: Celeste"
+  },
+  Item_152863_Name = {
+    Text = "Koleksiyoncu Damgası: Sanga"
+  },
+  Item_152864_Desc = {
+    Text = "\"Müfredat\"taki \"Premium Konular\"ı satın aldıktan sonra kullanılabilir.\n\"Mythag tarafından kurum içinde basılmış sınırlı sayıda üretilmiş bir pul. Ne yazık ki bu kadar ince bir kâğıt parçası, daha kusursuz solungaçlar çıkarmak gibi hiçbir değişime uğramaz.\""
+  },
+  Item_152864_Name = {
+    Text = "Koleksiyoncu Damgası: Caecus"
+  },
+  Item_152864_StoryDesc = {
+    Text = "Müfredat #40"
+  },
+  Item_152865_Name = {
+    Text = "Koleksiyoncu Damgası: Miryam"
+  },
+  Item_152909_Desc = {
+    Text = "\"Geri bildirimlerinizin hepsini kaydettim ve hemen Mythag Üniversitesi Yönetim Ofisine ileteceğim!\""
+  },
+  Item_152909_Name = {
+    Text = "Hannah: Görüşme Notları"
+  },
+  Item_152909_StoryDesc = {
+    Text = "Discord'u Bağla"
+  },
+  Item_152951_Desc = {
+    Text = "Ek Ödülleri Almak için \"Ruh Anatomisti\" Görevlerinin Tümünü Aç ve Tamamla"
+  },
+  Item_152951_Name = {
+    Text = "Ruh Anatomisti"
+  },
+  Item_152952_Desc = {
+    Text = "Düşmanları kart bonusları için saldırmaya çeken, ardından Müfrezeler üretmek üzere örneklerini toplayan stratejik bir Kader Çarkı."
+  },
+  Item_152952_Name = {
+    Text = "Imago'nun Kliniği"
+  },
+  Item_152952_StoryDesc = {
+    Text = "Yağmur perdesi ve gece, Londinium kentini birlikte sarıp sarmalarken, her yerde rastlanabilecek sıradan bir alt tabaka dedektifi bu odanın kapısını çaldı. Şüpheliyi soruşturmakla görevlendirilmişti ama daha gözünü kırpıp açacak kadar kısa bir anda kendini masanın yanında otururken buldu.\nLoş sarı ışık duvara vuruyor, titreşen dokunaçlara sahip böcek gölgeleri bırakıyordu.\n\"Doktor, biliyor musun? Aslında bu görevi yerine getirmek hiç istemiyordum… Ama yine de geldim; kendim için, o lanet olası başkaları için değil… Evet, kesinlikle böyle!\"\nFosfor tozu dökülüp ışıkta parıldıyordu; ruhun kırıntıları gibiydi, belki de şekere bulanmış bisküvi kırıntıları.\n\"Amirim denen o alçak, bu işin kolay olduğunu söyledi. Her seferinde aynısını söylüyor. Bunu en son söylediğinde ortağım öldü; bir önceki seferdeyse iki kaburgam kırıldı!\"\nKelebek, anlatma, içini dökme ve kurtulma arzusu içinde, bir aşağı bir yukarı kanat çırparak dans ediyordu.\n\"Hahaha, dertleri olduğunu söyleyen o kadar çok şüpheliyi sorguladım ki… Bana dert yandılar, öfkeyle bağırdılar, affedilmeleri için yalvardılar; peki benim çektiğim acıyı kim biliyor? Doktor, ne kadar kudretli olduğunu biliyorum. Ne olur, beni biraz daha dinle—\"\nPat. En yükseğe uçtuğu sırada görünmez bir bıçak kanatlarını deldi; o da ebediyete dönüştü. Böylesine güzel bir anda, buranın en nadide sanat eseri oldu—\"Birinin Çilesi\" adını taşıyordu; hiçbir koleksiyoncu onu kaçırmak istemezdi.\nClementine yalnızca gülümsüyor, dinliyordu. Durmaksızın konuşan hasta, kalbinin derinliklerine gömülmüş ya da belki de hiç aklına gelmemiş düşüncelerinin çoktan son damlasına kadar çekilip alındığını bilmiyordu.\nTıpkı şu anda yüzünün aldığı çarpık ifadeyle attığı çaresiz çığlıkların dondurulup bir tabloya dönüştürüldüğünü ve karşısındaki kişinin onları tekrar tekrar seyredip tadını çıkardığını bilmediği gibi.\n…\n\"Ne hoş vakit geçirdik. Meslektaşlarının da benzer dertleri varsa, onları da bana gönderebilirsin.\" \nO gün Clementine'in psikoloji kliniğine yeni ve özel bir Kelebek Örneği eklendi; ama sonuncusu olmayacaktı. Özenle işlenmiş teşhir dolabında daha nicelerine, çok daha nicelerine yer vardı—\nAvcı masanın yanında oturuyor, gözlerini doyumla kısarak bakıyordu. Bu acının tadına uzun zamandır bakmak istiyordu. Onları bilerek baştan çıkarmasına gerek yoktu; insanlar bal kadar tatlı duygularını hep kendi elleriyle onun önüne getiriyor, hatta buraya ilk geliş amaçlarını tümüyle unutuyorlardı.\nYağmur hâlâ yağıyor, alışılmadık nice sesi bastırıyordu; ama böceğin kozasından çıkışındaki o berrak çıtırtı ve kaosu çağıran vızıltı mutlaka duyulacaktı. Tüm şehrin üzerinde, yalnızca ona ve soydaşlarına ait bir senfoniye dönüşerek yankılanacaktı. Her bir örnek, acıyı terennüm eden bir şarkıydı."
+  },
+  Item_153731_Desc = {
+    Text = "\"Tulu: Tanrı Kral\" Uyandırıcısı edinildikten sonra açılır"
+  },
+  Item_153731_Name = {
+    Text = "Tulu: Tanrı Kral"
+  },
+  Item_153732_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153732_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153733_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153733_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153734_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153734_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153735_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153735_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153736_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153736_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153737_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153737_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153738_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153738_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153739_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153739_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153740_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153740_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153741_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153741_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153742_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153742_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153743_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153743_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153744_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153744_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153745_Desc = {
+    Text = "Anahtar Parıltısı Yenilenme Seviyesi özelliğine sahip Kader Çarkı."
+  },
+  Item_153745_Name = {
+    Text = "Tulu: Tanrı KralSR(Geçici metin)"
+  },
+  Item_153745_StoryDesc = {
+    Text = "Tulu: Tanrı KralSR(Geçici metin)"
+  },
+  Item_153746_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153746_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153747_Name = {
+    Text = "Tulu: Tanrı Kral"
+  },
+  Item_153748_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153748_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153749_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153749_Name = {
+    Text = "Gümüş Anahtarla: Tulu: Tanrı Kral"
+  },
+  Item_153749_StoryDesc = {
+    Text = "Tulu: Tanrı Kral Oyun İçi Etkinlik"
+  },
+  Item_153750_Name = {
+    Text = "Tulu: Tanrı Kral"
+  },
+  Item_153751_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153751_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153752_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153752_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153753_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153753_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153754_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153754_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153755_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153755_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153756_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153756_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153757_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153757_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153758_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153758_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153759_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153759_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153760_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153760_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153761_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153761_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153762_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153762_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153763_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153763_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153764_Desc = {
+    Text = "Kadim bir iradenin kayıp bilinci. Mythag, gizemli bir ritüelle Uyandırıcıların bilincini aydınlatır ve Aydınlanmış Uyandırıcı kalıcı güçlendirmeler kazanır.\nTulu: Tanrı Kral'ın kopyasını elde ettiğinizde dönüştürülür. Tulu: Tanrı Kral'ın Aydınlanmalarını etkinleştirir."
+  },
+  Item_153764_Name = {
+    Text = "Parça: Tulu: Tanrı Kral"
+  },
+  Item_153764_StoryDesc = {
+    Text = "Tekrar elde edildiğinde Tulu: Tanrı Kral'a dönüşür. Tulu: Tanrı Kral'ın Aydınlanmalarını etkinleştirir."
+  },
+  Item_153765_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153765_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153766_Desc = {
+    Text = "Geçici metin\n\nEn az {s1} adet düşer"
+  },
+  Item_153766_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153963_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_153963_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_154106_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Item_154122_Desc = {
+    Text = "Özel yapılmış, balkabağı şeklinde şenlik şekerleri; içleri türlü türlü dolgularla doldurulmuş, kimi zaman son derece tuhaf tatlar verdiği söylenir."
+  },
+  Item_154122_Name = {
+    Text = "Tuhaf Balkabağı Şekeri"
+  },
   Item_20124_Name = {
     Text = "Genel Fotoğraf"
   },
@@ -7895,7 +8907,7 @@ Saf Vahiy VI]]
     Text = "Helot: catena"
   },
   Item_25096_Desc = {
-    Text = "<Available:Uyanış sahibi \"Murphy: Sahte Doğumlu\" elde edildiğinde açılır>"
+    Text = "Uyanış sahibi \"Murphy: Sahte Doğumlu\" elde edildiğinde açılır"
   },
   Item_25096_Name = {
     Text = "Murphy: Sahte Doğumlu"
@@ -7905,7 +8917,7 @@ Saf Vahiy VI]]
   },
   Item_25097_Name = {Text = "Golyat"},
   Item_25098_Desc = {
-    Text = "Uyanışçı \"Salvador\" elde edildikten sonra açılır"
+    Text = "Uyanışçı \"Salvador\" edinildiğinde açılır"
   },
   Item_25098_Name = {Text = "Salvador"},
   Item_25099_Desc = {
@@ -8120,7 +9132,7 @@ Saf Vahiy VI]]
     Text = "Savrulan İlham"
   },
   Item_34724_Desc = {
-    Text = "Geçici çekim alanında süzülen duygusal parçacıklar—temas edildiğinde, çocukların memnun kahkahaları duyulabilir.\nOynanış Etkinliği \"Hikayelerin Büyüsü\" içindeki Rezonans Düğümlerini açar.\n\"Hikayelerin Büyüsü\" Etkinliğinde Başarı ödülü olarak elde edilir."
+    Text = "Geçici çekim mekânında süzülen duygu parçacıkları; temas edildiğinde çocukların neşeli kahkahaları duyulabilir.\n\"Hikâyelerin Sihri\" Oynanış Etkinliğindeki Rezonans Düğümlerini açar.\n\"Hikâyelerin Sihri\" Etkinliğinde Başarım ödülü olarak elde edilir."
   },
   Item_34724_Name = {
     Text = "Çıkarım Kalbi"
@@ -8395,7 +9407,7 @@ Saf Vahiy VI]]
     Text = "Gerçeklik Sınırı"
   },
   Item_36889_Desc = {
-    Text = "Kambriyen'de süzülen duygusal parçacıklar—temas edildiğinde kırmızı şarap ve yanan kül kokusu hissedilir.\nOyun Etkinliği \"Göldeki Şehir\"deki Rezonans Düğümlerini açar.\n\"Alev Şöleni\"ndeki Başarı Ödülleri tamamlanarak elde edilebilir."
+    Text = "Kambriyen'de süzülen duygu parçacıkları; temas edildiğinde kırmızı şarap ve yanan küllerin kokusu duyulabilir.\n\"Göldeki Şehir\" Oynanış Etkinliğindeki Rezonans Düğümlerini açar.\n\"Alevler Şöleni\"ndeki Başarım Ödüllerini tamamlayarak elde edilebilir."
   },
   Item_36889_Name = {
     Text = "Hedonizm Kalbi"
@@ -8892,13 +9904,13 @@ Saf Vahiy VI]]
     Text = "Taklit Patlaması Gecesi"
   },
   Item_44174_Desc = {
-    Text = "Kilise'de süzülen duygusal parçacıklar—temas edildiğinde, neredeyse birinin duaları ve fısıltıları duyulabilir.\n\"Ruh Çobanı\" Etkinliği içindeki Rezonans Düğümlerini açar; Oynanış Etkinliği \"Kutsal Yol\" ve Özel Operasyon \"Kanın Rengi\" içinde Koruyucu'nun savaş yeteneklerini güçlendirir.\n\"Ruh Çobanı\" Etkinliğinde Başarı ödülü olarak elde edilir."
+    Text = "Kilise'de süzülen duygu parçacıkları; temas edildiğinde neredeyse birilerinin duaları ve fısıltıları duyulabilir.\n\"Ruh Çobanı\" Etkinliğindeki Rezonans Düğümlerini açarak Koruyucu'nun \"Kutsal Yol\" Oynanış Etkinliği ve \"Kanın Rengi\" Özel Harekâtı'ndaki savaş yeteneklerini artırır.\n\"Ruh Çobanı\" Etkinliğinde Başarım ödülü olarak elde edilir."
   },
   Item_44174_Name = {
     Text = "Tövbe Kalbi"
   },
   Item_44265_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_44265_Name = {
     Text = "Hayır Kuponu"
@@ -8931,37 +9943,37 @@ Saf Vahiy VI]]
     Text = "Tulu Oynanış Etkinliği"
   },
   Item_44576_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_44576_Name = {
     Text = "Kilometre Taşı Özel Ödülü II"
   },
   Item_44577_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_44577_Name = {
     Text = "Kilometre Taşı Özel Ödülü IV"
   },
   Item_44578_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_44578_Name = {
     Text = "Kilometre Taşı Özel Ödülü V"
   },
   Item_44579_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_44579_Name = {
     Text = "Kilometre Taşı Özel Ödülü III"
   },
   Item_44580_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_44580_Name = {
     Text = "Kilometre Taşı Özel Ödülü I"
   },
   Item_44581_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_44581_Name = {
     Text = "Kilometre Taşı Özel Ödülü VI"
@@ -9388,7 +10400,7 @@ Saf Vahiy VI]]
   Item_46747_Desc = {
     Text = "\"Gerçekten öyle mi düşünüyorsun...?\""
   },
-  Item_46747_EmojiName = {Text = "Kuşku"},
+  Item_46747_EmojiName = {Text = "Hmm?"},
   Item_46747_Name = {
     Text = "Ramona-Şüphe"
   },
@@ -9542,7 +10554,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #8"
   },
   Item_46762_Desc = {
-    Text = "“Böyle bir numaraya gerçekten kanmış olmama inanamıyorum...”"
+    Text = "\"Böyle bir numaraya gerçekten kanmış olmama inanamıyorum...\""
   },
   Item_46762_EmojiName = {
     Text = "Taşlaştır"
@@ -9556,7 +10568,9 @@ Saf Vahiy VI]]
   Item_46763_Desc = {
     Text = "\"Baltık Denizi... Muz Denizi mi?\""
   },
-  Item_46763_EmojiName = {Text = "Kayıp"},
+  Item_46763_EmojiName = {
+    Text = "Şaşkınlık"
+  },
   Item_46763_Name = {
     Text = "Jenkin-Kafası Karışık"
   },
@@ -9824,7 +10838,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #10"
   },
   Item_46789_Desc = {
-    Text = "“Dikkatle izle, bu Filistin reisinin yeteneği!”"
+    Text = "\"Dikkatle izle, bu Filistin reisinin yeteneği!\""
   },
   Item_46789_EmojiName = {Text = "Dikkat Et"},
   Item_46789_Name = {
@@ -10325,7 +11339,7 @@ Saf Vahiy VI]]
     Text = "Hafıza Bulmacası α"
   },
   Item_47304_Desc = {
-    Text = "\"Ayrışma Belirtileri\" Etkinliğindeki Rezonans Düğümlerini açar, \"Bellek Kodu\" Oyun Etkinliğinde ve \"Huzurlu Fisyon\" Özel Harekâtında Koruyucu'nun savaş yeteneklerini geliştirir.\nBaşarımları tamamlayarak ve \"Ego Diseksiyonu\" Etkinliğinden satın alarak elde edilir."
+    Text = "Balmumu Müzesi'nde süzülen duygu parçacıkları; temas edildiğinde gözyaşları, kırmızı bir kurdele ve sisler içindeki Londinium görülebilir.\n\"Benlik Teşrihi\" Etkinliğindeki Rezonans Düğümlerini açarak Koruyucu'nun \"Bellek Kodu\" Oynanış Etkinliği ve \"Dingin Fisyon\" Özel Harekâtı'ndaki savaş yeteneklerini artırır.\n\"Benlik Teşrihi\" Etkinliğindeki Başarımlar tamamlanarak ve satın alınarak elde edilir."
   },
   Item_47304_Name = {
     Text = "Bölünme Kalbi"
@@ -10346,7 +11360,7 @@ Saf Vahiy VI]]
     Text = "Geçmişin Çiçekleri ve Şiirleri"
   },
   Item_47520_StoryDesc = {
-    Text = "Şiirleri Cité’de ün kazandığından beri, arkadaşları ona çiçek getirme konusunda daha da gayretli olmuştu.\n“Bu kadar çiçeğe gerek yok, Colette. Bu sadece fazlasıyla israf.”\nBugünün gülleri, dünkülerle, ondan öncekilerle ve daha da öncekilerle birlikte yığılı duruyordu. Eski çiçekler, sıkışıklıktan çürümeye bile başlamıştı.\n“Nasıl israf olur? Daha önce anlaşmıştık, çiçeklerimi senin şiirlerinle değiştireceğiz.”\nColette başını salladı, ona biraz da mahcup bir bakışla baktı.\nEvet, çiçekleri şiirlerle değiştirmek—anlaşmaları buydu. Bir şeylerin değişmiş olduğunu hissedebiliyordu ama daha fazlasını düşünmek istemiyordu.\nGece gündüz şiir yazmayı sürdürdü. Bir zamanlar dizeleri kaleminden kendiliğinden dökülürdü, oysa şimdi yazısı biraz zahmetli hale gelmişti.\nArkadaşlarının çiçek getirirken yüzlerindeki ifadeler gitgide daha yabancı gelmeye başlamıştı. Odasını dolduran, hızla çürüyen güllere bakarken ve çürümüş kokularını içine çekerken, içten içe pişmanlık ve hüzün duyuyordu.\nAma kalemini hiç durdurmadı.\n“Bu topraktan biten çiçeklerle sana giysi ve yiyecek alacağım. Bir gün, yukarıdaki o evi bile satın alacağım!”\n“Herkesin doğuştan yapması gereken bir şey vardır. Ben bu bahçe için, o ev için çalışmak üzere doğdum... ve sen, sen de şiir yazmak için doğdun.”\n“Sana inanıyorum, Horla! Bugünden itibaren bütün şiirlerini saklayacağım. Gelecekte çiçeklerimi senin şiirlerinle değiştireceğim!”\nÇiçekler ve Şiir, birbirlerine verdikleri sözlerdir.\nKalemi asla durmayacak."
+    Text = "Şiirleri Cité’de ün kazandığından beri, arkadaşları ona çiçek getirme konusunda daha da gayretli olmuştu.\n \"Bu kadar çiçeğe gerek yok, Colette. Bu sadece fazlasıyla israf.\"\nBugünün gülleri, dünkülerle, ondan öncekilerle ve daha da öncekilerle birlikte yığılı duruyordu. Eski çiçekler, sıkışıklıktan çürümeye bile başlamıştı.\n \"Nasıl israf olur? Daha önce anlaşmıştık, çiçeklerimi senin şiirlerinle değiştireceğiz.\"\nColette başını salladı, ona biraz da mahcup bir bakışla baktı.\nEvet, çiçekleri şiirlerle değiştirmek—anlaşmaları buydu. Bir şeylerin değişmiş olduğunu hissedebiliyordu ama daha fazlasını düşünmek istemiyordu.\nGece gündüz şiir yazmayı sürdürdü. Bir zamanlar dizeleri kaleminden kendiliğinden dökülürdü, oysa şimdi yazısı biraz zahmetli hale gelmişti.\nArkadaşlarının çiçek getirirken yüzlerindeki ifadeler gitgide daha yabancı gelmeye başlamıştı. Odasını dolduran, hızla çürüyen güllere bakarken ve çürümüş kokularını içine çekerken, içten içe pişmanlık ve hüzün duyuyordu.\nAma kalemini hiç durdurmadı.\n \"Bu topraktan biten çiçeklerle sana giysi ve yiyecek alacağım. Bir gün, yukarıdaki o evi bile satın alacağım!\"\n \"Herkesin doğuştan yapması gereken bir şey vardır. Ben bu bahçe için, o ev için çalışmak üzere doğdum... ve sen, sen de şiir yazmak için doğdun.\"\n \"Sana inanıyorum, Horla! Bugünden itibaren bütün şiirlerini saklayacağım. Gelecekte çiçeklerimi senin şiirlerinle değiştireceğim!\"\nÇiçekler ve Şiir, birbirlerine verdikleri sözlerdir.\nKalemi asla durmayacak."
   },
   Item_47521_Desc = {
     Text = "Aliemus Dolum Seviyesi özelliğine sahip Kader Çarkı."
@@ -10461,7 +11475,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #5"
   },
   Item_49318_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_49318_Name = {
     Text = "Kilometre Taşı Özel Ödülü VII"
@@ -11298,7 +12312,7 @@ Saf Vahiy VI]]
     Text = "Adak Sunucunun Gözyaşları"
   },
   Item_52069_Desc = {
-    Text = "Lemurya'da süzülen duygusal parçacıklar. \"İlahi Yeniden Doğuş\" Etkinlik Oyunundaki Rezonans Düğümlerini açar.\n\"Uçurum Kurbanı\"ndaki Başarı Ödülleri tamamlanarak elde edilebilir."
+    Text = "Lemurya'da süzülen duygu parçacıkları. \"İlahi Yeniden Doğuş\" Etkinlik Oynanışındaki Rezonans Düğümlerini açar.\n\"Uçurum Kurbanı\"ndaki Başarım Ödüllerini tamamlayarak elde edilebilir."
   },
   Item_52069_Name = {
     Text = "Bağlılık Kalbi"
@@ -12091,7 +13105,7 @@ Saf Vahiy VI]]
     Text = "Kutsanmış Ruh Ayini"
   },
   Item_54104_Desc = {
-    Text = "“Uyanış” Sanga elde edildikten sonra açılır"
+    Text = "\"Uyanış\" Sanga elde edildikten sonra açılır"
   },
   Item_54104_Name = {Text = "Hameln"},
   Item_54105_Desc = {
@@ -12173,7 +13187,7 @@ Saf Vahiy VI]]
     Text = "Bir zamanlar gecenin en derin vaktinde sayısız kez kendine sormuştu: Neden bu bitmek bilmeyen acıya tahammül etmek zorundaydı?\nHiç kimse cevap vermedi.\nKısılmış fısıltıları Parça’lara dönüştü, hiçbir tanrının kulağına ulaşamadı.\nAcısı iltihaplandı, cerahate dönüştü ve daha derin bir Nefret mayaladı.\nBir gün, etrafındaki insanlardan kendi kanına benzeyen siyah bir sıvının sızdığını fark etti.\nOnlar da hızla Delilik’e yuvarlandılar, tıpkı onun gibi.\nBelki de onların acısıydı; o ise soğuk gözlerle izledi, hafif bir tatmin duygusu hissederek.\nAma eğer bu acıysa, o çoktan Karanlık tarafından tüketilmemiş miydi?\nSüzülen siyahlığa yaklaştı ve beklenmedik bir şekilde özgürlüğü buldu.\nYine de özgürlük ona hiçbir rahatlama getirmedi; sanki bin yıllığına Cehennem’e sürülmüş bir iblis gibi, arzuları Nefret tarafından kemirilmişti.\nBedeni Zincirler’e vurulmuş, ruhu kurşunla ağırlaştırılmıştı.\nYalnızca uğursuz çığlıklar ağır ruhunu arındırabiliyor, ona özgürce nefes alma imkânı veriyordu.\nGel, benim tattığımı tat ve benim ol.\nKırmızının harikulade bir Ana Renk olduğunu keşfetti.\nSonunda anladı: Acının bir sebebi yoktur.\nYa kendin içersin ya da başkalarını davet edersin.\nBu gece, acı şarabı o döktü ve tüm kasabayı davet etti."
   },
   Item_54123_Desc = {
-    Text = "“Sonsuz karanlıkta, dehşet verici bir Cehennem Köpeği seni izliyor...”"
+    Text = "\"Sonsuz karanlıkta, dehşet verici bir Cehennem Köpeği seni izliyor...\""
   },
   Item_54123_EmojiName = {Text = "Bakış"},
   Item_54123_Name = {
@@ -12185,7 +13199,9 @@ Saf Vahiy VI]]
   Item_54124_Desc = {
     Text = "\"B-bu... B-ben de bilmiyorum...\""
   },
-  Item_54124_EmojiName = {Text = "Panik"},
+  Item_54124_EmojiName = {
+    Text = "Paniklemiş"
+  },
   Item_54124_Name = {
     Text = "Rogers-Paniklemiş"
   },
@@ -12263,7 +13279,7 @@ Saf Vahiy VI]]
     Text = "Traphase - Sezon 11"
   },
   Item_54132_Desc = {
-    Text = "“Hey, Koruyucu, bunu gördün mü? Sanki seni övüyor gibi...”"
+    Text = "\"Hey, Koruyucu, bunu gördün mü? Sanki seni övüyor gibi...\""
   },
   Item_54132_EmojiName = {
     Text = "Başparmak Yukarı"
@@ -12315,7 +13331,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #11"
   },
   Item_54470_Desc = {
-    Text = "<Available:\"Tüm Diyarların Kapısı\" etkinliğinde başarı ödülü.>\n<Memory:\"Gluup gluup... Az önce Gümüş Anahtar’ı Kara Havuz’a mı attın?\">"
+    Text = "\"Tüm Diyarların Kapısı\" etkinliğinde başarı ödülü.\n\"Gluup gluup... Az önce Gümüş Anahtar’ı Kara Havuz’a mı attın?\""
   },
   Item_54470_Name = {
     Text = "Gümüş Anahtar Adına: Tawil"
@@ -12324,7 +13340,7 @@ Saf Vahiy VI]]
     Text = "Tawil Oynanış Etkinliği"
   },
   Item_54471_Desc = {
-    Text = "<Memory:\"Hımpf, cüzdanına göz kulak ol. Bir kez paçayı kurtarabildiysem, yine yapabilirim. Londinium’un Doğu Bölge’sinin en usta hırsızını kimse durduramaz!\">"
+    Text = "\"Hımpf, cüzdanına göz kulak ol. Bir kez paçayı kurtarabildiysem, yine yapabilirim. Londinium’un Doğu Bölge’sinin en usta hırsızını kimse durduramaz!\""
   },
   Item_54471_Name = {
     Text = "Gümüş Anahtar Adına: Jenkin"
@@ -12333,7 +13349,7 @@ Saf Vahiy VI]]
     Text = "Steam Ön Kayıt Etkinliği"
   },
   Item_54472_Desc = {
-    Text = "\"Ah... deniz bugün de en az eskisi kadar göz kamaştırıcı... Ne? Bunun yaydığım ışığın yansıması olduğunu mu söylüyorsun?\""
+    Text = "\"Müfredat\"taki \"Premium Konular\"ı satın aldıktan sonra kullanılabilir.\n\"Ah... deniz bugün de göz kamaştırıyor... Ne? Yaydiğim ışığın yansıması mı diyorsun?\""
   },
   Item_54472_Name = {
     Text = "Gümüş Anahtar Adına: Faros"
@@ -12351,7 +13367,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #7"
   },
   Item_54474_Desc = {
-    Text = "<Available:\"Bahar Solmadan Önce\" etkinliğinde başarı ödülü.>\n<Memory:\"Sabahın ilk gülü, hâlâ şafak çiğiyle öpülü... Senin için.\">"
+    Text = "\"Bahar Solmadan Önce\" etkinliğinde başarı ödülü.\n\"Sabahın ilk gülü, hâlâ şafak çiğiyle öpülü... Senin için.\""
   },
   Item_54474_Name = {
     Text = "Gümüş Anahtar Adına: Horla"
@@ -12450,7 +13466,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #11"
   },
   Item_54485_Desc = {
-    Text = "<Available:\"Karlar Eridiğinde\" etkinliğinde başarı ödülü.>\n<Memory:\"Öldür... Hepsini öldür... ÖLDÜR!\">"
+    Text = "\"Karlar Eridiğinde\" etkinliğinde başarı ödülü.\n\"Öldür... Hepsini öldür... ÖLDÜR!\""
   },
   Item_54485_Name = {
     Text = "Gümüş Anahtar Adına: Helot: Catena"
@@ -12486,7 +13502,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #8"
   },
   Item_54489_Desc = {
-    Text = "<Available:\"Biçimsiz Olanın Hediye Kartı\" aracılığıyla alınabilir.>\n<Memory:\"Öğrendin mi? ■■ işte bu kadar basit!\">"
+    Text = "\"Biçimsiz Olanın Hediye Kartı\" aracılığıyla alınabilir.\n\"Öğrendin mi? ■■ işte bu kadar basit!\""
   },
   Item_54489_Name = {
     Text = "Gümüş Anahtar Adına: Uvhash"
@@ -12531,7 +13547,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #9"
   },
   Item_54494_Desc = {
-    Text = "<Available:\"Görünmez Senfoni\" etkinliğinde başarı ödülü.>\n<Memory:\"Kemanın girişi 0,03 saniye gecikti. Baştan başlayın.\">"
+    Text = "\"Görünmez Senfoni\" etkinliğinde başarı ödülü.\n\"Kemanın girişi 0,03 saniye gecikti. Baştan başlayın.\""
   },
   Item_54494_Name = {
     Text = "Gümüş Anahtar Adına: Hameln"
@@ -12645,385 +13661,385 @@ Saf Vahiy VI]]
     Text = "Hüzün Şiirleri"
   },
   Item_55129_Desc = {
-    Text = "Ateş söndü, bir zamanlar güllerin açtığı yerde her yere dağılmış küller bıraktı.\n\"Bahar Solmadan Önce\" Etkinliğindeki Rezonans Düğümlerini açar, \"Anılar Bahçesi\" Oyun Etkinliğinde ve \"Gülün Yuvası\" Özel Harekâtında Koruyucu'nun savaş yeteneklerini geliştirir.\n\"Bahar Solmadan Önce\" Etkinliğinde Başarım ödülü olarak elde edilir."
+    Text = "Ateş söndü ve bir zamanlar güllerin açtığı yerin her yanına küller saçıldı.\n\"Bahar Solmadan Önce\" Etkinliğindeki Rezonans Düğümlerini açarak Koruyucu'nun \"Anılar Bahçesi\" Oynanış Etkinliği ve \"Gülün Meskeni\" Özel Harekâtı'ndaki savaş yeteneklerini artırır.\n\"Bahar Solmadan Önce\" Etkinliğinde Başarım ödülü olarak elde edilir."
   },
   Item_55129_Name = {
     Text = "Küllerin Kalbi"
   },
   Item_55246_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin Küllerinde bulunan şiir; \"Çançiçeği Bahçesi\"nde Envanter borsasında kullanılır.\n\nEn az 570 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55246_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55247_Desc = {
-    Text = "Haz, Gülün dilidir.\nBahçenin Küllerinde bulunan şiir; \"Gül Bahçesi\"nde Envanter borsasında kullanılır.\n\nEn az 570 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55247_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55248_Desc = {
-    Text = "Haz, Gülün dilidir.\nBahçenin Küllerinde bulunan şiir; \"Gül Bahçesi\"nde Envanter borsasında kullanılır.\n\nEn az 461 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55248_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55249_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin külleri arasında bulunan, \"Süsen Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 518 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55249_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55250_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin Küllerinde bulunan şiir; \"Süsen Bahçesi\"nde Envanter borsasında kullanılır.\n\nEn az 726 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55250_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55251_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin külleri arasında bulunan, \"Çançiçeği Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 778 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55251_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55252_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin Küllerinde bulunan şiir; \"Süsen Bahçesi\"nde Envanter borsasında kullanılır.\n\nEn az 674 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55252_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55253_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin Küllerinde bulunan şiir; \"Çançiçeği Bahçesi\"nde Envanter borsasında kullanılır.\n\nEn az 461 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55253_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55254_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin külleri arasında bulunan, \"Çançiçeği Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 726 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55254_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55255_Desc = {
-    Text = "Haz, Gül’ün dilidir.\nBahçenin külleri arasında bulunan, \"Gül Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 518 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55255_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55256_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin külleri arasında bulunan, \"Süsen Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 518 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55256_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55257_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin külleri arasında bulunan, \"Çançiçeği Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 422 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55257_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55258_Desc = {
-    Text = "Haz, Gül’ün dilidir.\nBahçenin külleri arasında bulunan, \"Gül Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 778 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55258_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55259_Desc = {
-    Text = "Pişmanlığın dili çançiçeğidir.\nBahçenin küllerinde bulunan şiir; \"Çançiçeği Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 518 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55259_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55260_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin külleri arasında bulunan, \"Süsen Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 461 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55260_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55261_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin külleri arasında bulunan, \"Çançiçeği Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 576 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55261_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55262_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin külleri arasında bulunan, \"Çançiçeği Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 576 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55262_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55263_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin külleri arasında bulunan, \"Süsen Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 576 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55263_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55264_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin külleri arasında bulunan, \"Çançiçeği Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 778 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55264_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55265_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin külleri arasında bulunan, \"Süsen Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 538 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55265_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55266_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin külleri arasında bulunan, \"Süsen Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 384 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55266_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55267_Desc = {
-    Text = "Pişmanlığın dili çançiçeğidir.\nBahçenin küllerinde bulunan şiir; \"Çançiçeği Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 674 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55267_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55268_Desc = {
-    Text = "Haz, Gül’ün dilidir.\nBahçenin külleri arasında bulunan, \"Gül Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 726 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55268_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55269_Desc = {
-    Text = "Haz, Gül’ün dilidir.\nBahçenin külleri arasında bulunan, \"Gül Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 518 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55269_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55270_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin külleri arasında bulunan, \"Çançiçeği Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 726 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55270_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55271_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin Küllerinde bulunan şiir; \"Süsen Bahçesi\"nde Envanter borsasında kullanılır.\n\nEn az 674 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55271_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55272_Desc = {
-    Text = "Haz, Gül’ün dilidir.\nBahçenin külleri arasında bulunan, \"Gül Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 384 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55272_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55273_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin külleri arasında bulunan, \"Süsen Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 922 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55273_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55274_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin külleri arasında bulunan, \"Süsen Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 422 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55274_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55275_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin külleri arasında bulunan, \"Çançiçeği Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 538 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55275_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55276_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin külleri arasında bulunan, \"Süsen Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 1290 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55276_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55277_Desc = {
-    Text = "Haz, Gül’ün dilidir.\nBahçenin külleri arasında bulunan, \"Gül Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 499 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55277_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55278_Desc = {
-    Text = "Hüznün dili süsendir.\nBahçenin küllerinde bulunan şiir; \"Süsen Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 778 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55278_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55279_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin külleri arasında bulunan, \"Çançiçeği Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 499 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55279_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55280_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin Küllerinde bulunan şiir; \"Çançiçeği Bahçesi\"nde Envanter borsasında kullanılır.\n\nEn az 570 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55280_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55281_Desc = {
-    Text = "Haz, Gül’ün dilidir.\nBahçenin külleri arasında bulunan, \"Gül Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 538 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55281_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55282_Desc = {
-    Text = "Sevincin dili güldür.\nBahçenin küllerinde bulunan şiir; \"Gül Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 576 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55282_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55283_Desc = {
-    Text = "Pişmanlığın dili çançiçeğidir.\nBahçenin küllerinde bulunan şiir; \"Çançiçeği Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 518 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55283_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55284_Desc = {
-    Text = "Sevincin dili güldür.\nBahçenin küllerinde bulunan şiir; \"Gül Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 576 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55284_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55285_Desc = {
-    Text = "Sevincin dili güldür.\nBahçenin küllerinde bulunan şiir; \"Gül Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 576 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55285_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55286_Desc = {
-    Text = "Pişmanlığın dili çançiçeğidir.\nBahçenin küllerinde bulunan şiir; \"Çançiçeği Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 384 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55286_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55287_Desc = {
-    Text = "Haz, Gülün dilidir.\nBahçenin Küllerinde bulunan şiir; \"Gül Bahçesi\"nde Envanter borsasında kullanılır.\n\nEn az 570 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55287_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55288_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin külleri arasında bulunan, \"Süsen Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 576 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55288_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55289_Desc = {
-    Text = "Pişmanlık, çançiçeğinin dilidir.\nBahçenin külleri arasında bulunan, \"Çançiçeği Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 576 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55289_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55290_Desc = {
-    Text = "Sevincin dili güldür.\nBahçenin küllerinde bulunan şiir; \"Gül Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 674 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55290_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55291_Desc = {
-    Text = "Hüznün dili süsendir.\nBahçenin küllerinde bulunan şiir; \"Süsen Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 570 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55291_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55292_Desc = {
-    Text = "Hüznün dili süsendir.\nBahçenin küllerinde bulunan şiir; \"Süsen Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 1106 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55292_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55293_Desc = {
-    Text = "Hüznün dili süsendir.\nBahçenin küllerinde bulunan şiir; \"Süsen Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 570 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55293_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55294_Desc = {
-    Text = "Hüznün dili süsendir.\nBahçenin küllerinde bulunan şiir; \"Süsen Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 778 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55294_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55295_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin külleri arasında bulunan, \"Süsen Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 576 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55295_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55296_Desc = {
-    Text = "Haz, Gül’ün dilidir.\nBahçenin külleri arasında bulunan, \"Gül Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 726 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55296_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55297_Desc = {
-    Text = "Hüznün dili süsendir.\nBahçenin küllerinde bulunan şiir; \"Süsen Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 499 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55297_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55298_Desc = {
-    Text = "Sevincin dili güldür.\nBahçenin küllerinde bulunan şiir; \"Gül Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 674 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55298_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55299_Desc = {
-    Text = "Hüznün dili süsendir.\nBahçenin küllerinde bulunan şiir; \"Süsen Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 1198 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55299_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55300_Desc = {
-    Text = "Melankoli, süsenin dilidir.\nBahçenin Küllerinde bulunan şiir; \"Süsen Bahçesi\"nde Envanter borsasında kullanılır.\n\nEn az 726 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55300_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55301_Desc = {
-    Text = "Hüznün dili süsendir.\nBahçenin küllerinde bulunan şiir; \"Süsen Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 1382 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55301_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55302_Desc = {
-    Text = "Sevincin dili güldür.\nBahçenin küllerinde bulunan şiir; \"Gül Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 422 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55302_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55303_Desc = {
-    Text = "Pişmanlığın dili çançiçeğidir.\nBahçenin küllerinde bulunan şiir; \"Çançiçeği Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 674 düşer."
+    Text = "Pişmanlık, çan çiçeğinin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Çan Çiçeği Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55303_Name = {
     Text = "Pişmanlık Şiirleri"
   },
   Item_55304_Desc = {
-    Text = "Haz, Gül’ün dilidir.\nBahçenin külleri arasında bulunan, \"Gül Bahçesi\"nde Envanter’i Borsa’da kullanmak için kullanılan şiir.\n\nEn az 778 düşer."
+    Text = "Sevinç, gülün çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"Gül Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55304_Name = {
     Text = "Sevinç Şiirleri"
   },
   Item_55305_Desc = {
-    Text = "Hüznün dili süsendir.\nBahçenin küllerinde bulunan şiir; \"Süsen Bahçesi\"nde envanter takası için kullanılır.\n\nEn az 1014 düşer."
+    Text = "Hüzün, irisin çiçek dilindeki anlamıdır.\nBahçenin küllerinde bulunan şiirler; \"İris Bahçesi\"nde malzemelerle takas etmek için kullanılır.\n\nEn az {s1} adet düşer"
   },
   Item_55305_Name = {
     Text = "Hüzün Şiirleri"
   },
   Item_55471_Desc = {
-    Text = "Yalnızca dizeler okunduğunda açılan esrarengiz bir kutu.\nOna çiçeklerin rüyasını tasvir et; sana bir gül buketi bahşedecek.\n“Bahar Solmadan Önce” sırasında sınırlı sayıda."
+    Text = "Yalnızca dizeler okunduğunda açılan esrarengiz bir kutu.\nOna çiçeklerin rüyasını tasvir et; sana bir gül buketi bahşedecek.\n \"Bahar Solmadan Önce\" sırasında sınırlı sayıda."
   },
   Item_55471_Name = {
     Text = "Taç Yaprağı Dizeleri"
   },
   Item_55472_Desc = {
-    Text = "Yalnızca dizeler okunduğunda açılan esrarengiz bir kutu.\nHayal tasvirin tam isabet olduğunda, sana Gerçek’i görme izni verecek.\n“Bahar Solmadan Önce” sırasında sınırlı sayıda."
+    Text = "Yalnızca dizeler okunduğunda açılan esrarengiz bir kutu.\nHayal tasvirin tam isabet olduğunda, sana Gerçek’i görme izni verecek.\n \"Bahar Solmadan Önce\" sırasında sınırlı sayıda."
   },
   Item_55472_Name = {
     Text = "Esin Dizeleri"
   },
   Item_55473_Desc = {
-    Text = "Yalnızca dizeler okunduğunda açılan esrarengiz bir kutu.\nOna geçmişini anlat; sana bir parça Hafıza dokunuşu bahşedecek.\n“Bahar Solmadan Önce” sırasında sınırlı sayıda."
+    Text = "Yalnızca dizeler okunduğunda açılan esrarengiz bir kutu.\nOna geçmişini anlat; sana bir parça Hafıza dokunuşu bahşedecek.\n \"Bahar Solmadan Önce\" sırasında sınırlı sayıda."
   },
   Item_55473_Name = {
     Text = "Aşk Dizeleri"
@@ -13138,7 +14154,7 @@ Saf Vahiy VI]]
     Text = "\nBir trençkot giymek, arkadan çalan müzikle birlikte bir aura yaratır; rüzgârın pardesünü savurmasına izin vererek havalı bir muhakeme pozu takınmanı sağlar!\n\"Dedektif’in El Kitabı\" etkinliği süresince sınırlı bir süre için Alınabilir."
   },
   Item_55911_Name = {
-    Text = "Dedektif Trençkot Kıyafeti"
+    Text = "Dedektifin Paltosu"
   },
   Item_55912_Desc = {
     Text = "Kalıplaşmış bir dedektif için vazgeçilmez aksesuarlar. Lütfen tefekkür hâlindeyken kullanın; boş olsa bile, lolipoptan daha havalıdır.\n\"Dedektif’in El Kitabı\" dönemi boyunca sınırlı sayıda."
@@ -13267,7 +14283,7 @@ Saf Vahiy VI]]
     Text = "Güneş Işığı Tomurcuğu"
   },
   Item_56493_Desc = {
-    Text = "Elworth'un karları arasında süzülen duygusal parçacıklar—temas anında canavarların ısırıp yutma sesleri duyulabilir.\nAna Hikaye \"Elworth'un Geri Döneni\"ndeki Rezonans Düğümlerini açar."
+    Text = "Elworth karları arasında süzülen duygu parçacıkları; temas edildiğinde canavarların ısırma ve parçalama sesleri duyulabilir.\n\"Elworth'e Dönen Biri\" Ana Hikâyesindeki Rezonans Düğümlerini açar."
   },
   Item_56493_Name = {
     Text = "Yutma Kalbi"
@@ -13327,7 +14343,7 @@ Saf Vahiy VI]]
     Text = "Bitmeyen Performans"
   },
   Item_56639_StoryDesc = {
-    Text = "“Yeterince kusursuz değil, bu gece on kez daha çalış. Yeteneklerin vasat; orkestraya girmek istiyorsan daha çok çalışmalısın, anladın mı?”\n“Evet, baba.”\nNasıl bir icra, kusursuz sayılabilirdi?\nEllerini durmaksızın uçuruyor, tek bir hataya bile izin vermiyordu.\nDikkatini dağıtan düşüncelerini azarlıyor, vasatlığından tiksiniyordu.\nSayısız nota onu çevrelemişti; gün be gün, hayatındaki her şey müziğin etrafında dönüyordu.\nNeyse ki her gün kusursuza biraz daha yaklaşıyor, rüyalarında yolun sonundaki ışığa bakıyor, ama sanki asla ona erişemeyecekmiş gibi hissediyordu.\nMükemmelliğe duyduğu açlık ruhuna kazınmıştı, oysa herkes böyle hissetmeye razı değildi.\n“Hazretleri’ne ve dünyaya en kusursuz müziği sunmak, orkestranın görevi değil midir?”\nMemnuniyetsizliğini gizleyen yüzlere baktı; sanki eski benliğini küçümsüyorlardı.\nBaba, saray orkestrası dedikleri, bundan ibaret.\nBir zamanlar yücelttiği hedefi bir kenara attı ve inatçı bir şekilde mükemmelliğin peşinden giden Fitil Yolu’nda yürümeye devam etti.\nOnlara uzanmak için ellerini durduramıyordu; tıpkı geçmişteki benliğinin elini durduramadığı gibi.\nHer gün, durmaksızın çalıyordu.\nMüzik onun hayatıydı.\nMüzikten başka hiçbir şeyi yoktu."
+    Text = "\"Yeterince kusursuz değil, bu gece on kez daha çalış. Yeteneklerin vasat; orkestraya girmek istiyorsan daha çok çalışmalısın, anladın mı?\"\n \"Evet, baba.\"\nNasıl bir icra, kusursuz sayılabilirdi?\nEllerini durmaksızın uçuruyor, tek bir hataya bile izin vermiyordu.\nDikkatini dağıtan düşüncelerini azarlıyor, vasatlığından tiksiniyordu.\nSayısız nota onu çevrelemişti; gün be gün, hayatındaki her şey müziğin etrafında dönüyordu.\nNeyse ki her gün kusursuza biraz daha yaklaşıyor, rüyalarında yolun sonundaki ışığa bakıyor, ama sanki asla ona erişemeyecekmiş gibi hissediyordu.\nMükemmelliğe duyduğu açlık ruhuna kazınmıştı, oysa herkes böyle hissetmeye razı değildi.\n \"Hazretleri’ne ve dünyaya en kusursuz müziği sunmak, orkestranın görevi değil midir?\"\nMemnuniyetsizliğini gizleyen yüzlere baktı; sanki eski benliğini küçümsüyorlardı.\nBaba, saray orkestrası dedikleri, bundan ibaret.\nBir zamanlar yücelttiği hedefi bir kenara attı ve inatçı bir şekilde mükemmelliğin peşinden giden Fitil Yolu’nda yürümeye devam etti.\nOnlara uzanmak için ellerini durduramıyordu; tıpkı geçmişteki benliğinin elini durduramadığı gibi.\nHer gün, durmaksızın çalıyordu.\nMüzik onun hayatıydı.\nMüzikten başka hiçbir şeyi yoktu."
   },
   Item_56640_Desc = {
     Text = "Mühür Hasadı özelliğine sahip Kader Çarkı."
@@ -14122,181 +15138,181 @@ Saf Vahiy VI]]
     Text = "Zafer Parçası"
   },
   Item_58149_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58149_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58150_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58150_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58151_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58151_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58152_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58152_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58153_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58153_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58154_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58154_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58155_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58155_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58156_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58156_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58157_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58157_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58158_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58158_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58159_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58159_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58160_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58160_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58161_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58161_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58162_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58162_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58163_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58163_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58164_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58164_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58165_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58165_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58166_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58166_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58167_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58167_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58168_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58168_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58169_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58169_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58170_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58170_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58171_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58171_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58172_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58172_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58173_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58173_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58174_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58174_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58175_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58175_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58176_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58176_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58177_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58177_Name = {
     Text = "Hayır Kuponu"
   },
   Item_58178_Desc = {
-    Text = "“Ruh Çobanı” etkinliği sırasında “Kutsal Yol”, “Vatandaşlar’ın İyi Niyeti” ve “Başarı Ödülleri” aracılığıyla elde edilir; “Kilise Hayır Pazarı”nda eşya satın almak için kullanılır."
+    Text = "\"Ruh Çobanı\" etkinliği sırasında \"Kutsal Yol\", \"Vatandaşlar’ın İyi Niyeti\" ve \"Başarı Ödülleri\" aracılığıyla elde edilir; \"Kilise Hayır Pazarı\" nda eşya satın almak için kullanılır."
   },
   Item_58178_Name = {
     Text = "Hayır Kuponu"
@@ -14678,7 +15694,7 @@ Saf Vahiy VI]]
     Text = "Zincirleme Paket Boş Paket"
   },
   Item_61149_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_61149_Name = {
     Text = "Kilometre Taşı Özel Ödülü VIII"
@@ -16533,7 +17549,7 @@ Saf Vahiy VI]]
     Text = "Biçimsiz Olanın Davetiyesi"
   },
   Item_68281_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_68281_Name = {
     Text = "Kilometre Taşı Özel Ödülü IX"
@@ -16579,15 +17595,6 @@ Saf Vahiy VI]]
   },
   Item_68683_StoryDesc = {
     Text = "Cadı ile geniş kenarlı şapka arasındaki bağ, kimi zaman tavukla yumurta arasındaki ilişki gibidir; şapkayı cadı mı yaratmıştır, yoksa cadı mı şapkayı, ayırt etmek güçtür.\nAma her ne olursa olsun, Nergis böyle zarif bir geniş kenarlı şapkaya sahiptir.\nBu şapka, Nergis’in adı henüz ona ait değilken, eski dükkân sahibine aitti. O zamanlar Nergis yalnızca şaşkın bir hayaletti; bastırılmış ve sersemlemiş, cahil bir hayvan gibi.\nDaima gülümseyen o kadın, onu yanına aldı; sabırla, bir çocuğa öğretir gibi, azar azar ona \"insan\" olmayı ve başkalarıyla ilişki kurmanın sırlarını öğretti.\nO dönemde, cıvıl cıvıl liman kenti, insan kültürünün en zengin kristalleşmelerini kendinde topluyordu. Borsanın bulunduğu sokakta, envaiçeşit eşya satan sayısız dükkân sıralanmıştı ve dükkân sahibi, tüm dükkân sahipleriyle sanki eski dostlarmış gibi sohbet eder görünürdü.\n \"Gerçekten inanılmaz biri,\" diye düşünmüştü o zaman Nergis, \"ama şaşırtıcı değil; kimse ondan hoşlanmamazlık edemez.\"\nDükkân sahibi alışverişi severdi; böylece, binlerce yıl boyunca hep kestiği bir insanın rolünü oynamış olan Nergis’ten ilk kez fikri soruldu.\n \"Sence hangisi daha güzel görünüyor? Bu küçük silindir şapka mı, yoksa şu geniş kenarlı şapka mı?\"\nKadın, ayna karşısında göz kamaştırıcı sayıda şapka denedi. Nergis için bunlar, bedenini sarmak ve onu daha insan görünümlü kılmak için kullanılan birer sahne aksesuarından ibaretti.\nAma o gün, dükkân sahibini başında dev bir çiçek gibi duran geniş kenarlı şapkayla seyrederken, zihninde aniden, böyle bir şapka takmış kadınla birlikte sahilde gezinirken gördüğü bir imge belirdi.\n \"Bu,\" dedi birden, \"yalnızca bu.\"\nDükkân sahibi şaşkınlıkla arkasına döndü; sanki Nergis’in tercihlerini bu kadar net ifade etmesini beklemiyormuş gibi.\n \"Peki, gerçekten de güzel bir şapka. Madem benim için sen seçtin, onu iyi saklayacağım.\"\nNergis’i cesaretlendirmek için miydi bilinmez, ama bu şapka, dükkân sahibinin söz verdiği gibi, son ana dek başında taşıdığı kalıcı bir süs oldu; ta ki, gülümseyen başıyla birlikte Nergis’e teslim edilene kadar.\n \"Ne hoş bir şapka, onu mutlaka iyi saklayacağım.\"\nGörkemli mor-siyah çiçekler, sonunda yeni sahibinin başında açtı."
-  },
-  Item_68688_Desc = {
-    Text = "Anahtar Parıltısı Yenilenme Seviyesi özelliğine sahip Kader Çarkı."
-  },
-  Item_68688_Name = {
-    Text = "Köken Tulu SR (Geçici Metin)"
-  },
-  Item_68688_StoryDesc = {
-    Text = "Köken Tulu SR (Geçici Metin)"
   },
   Item_68689_Desc = {
     Text = "Anahtar Parıltısı Yenilenme Seviyesi özelliğine sahip Kader Çarkı."
@@ -16969,7 +17976,7 @@ Saf Vahiy VI]]
     Text = "Traphase - Sezon 12"
   },
   Item_68846_Desc = {
-    Text = "“O ses de ne? Burada mı? Geri mi döndü...”"
+    Text = "\"O ses de ne? Burada mı? Geri mi döndü...\""
   },
   Item_68846_EmojiName = {
     Text = "Uyanıklık"
@@ -17003,7 +18010,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #13"
   },
   Item_68849_Desc = {
-    Text = "“Gerçekten imkânsız mı... arkadaşlarımı denizden geri getirmek?”"
+    Text = "\"Gerçekten imkânsız mı... arkadaşlarımı denizden geri getirmek?\""
   },
   Item_68849_EmojiName = {Text = "Zavallı"},
   Item_68849_Name = {
@@ -17067,11 +18074,9 @@ Saf Vahiy VI]]
     Text = "Traphase - Sezon 13"
   },
   Item_68855_Desc = {
-    Text = "“Demek mesele böyle. Söylediklerin mantıklı, bunu ciddiyetle düşüneceğim.”"
+    Text = "\"Demek mesele böyle. Söylediklerin mantıklı, bunu ciddiyetle düşüneceğim.\""
   },
-  Item_68855_EmojiName = {
-    Text = "Gerçekten Öyle"
-  },
+  Item_68855_EmojiName = {Text = "Kesinlikle"},
   Item_68855_Name = {
     Text = "Horla-Elbette"
   },
@@ -17099,7 +18104,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #13"
   },
   Item_68858_Desc = {
-    Text = "“Efendim, birlikte ata binmeye var mısınız?”"
+    Text = "\"Efendim, birlikte ata binmeye var mısınız?\""
   },
   Item_68858_EmojiName = {Text = "Mutlu"},
   Item_68858_Name = {
@@ -17111,9 +18116,7 @@ Saf Vahiy VI]]
   Item_68859_Desc = {
     Text = "\"Ziyaretiniz için teşekkür ederim.\""
   },
-  Item_68859_EmojiName = {
-    Text = "Perde Kapanışı"
-  },
+  Item_68859_EmojiName = {Text = "Elveda"},
   Item_68859_Name = {Text = "Sorel-Veda"},
   Item_68859_StoryDesc = {
     Text = "Ders Kaydı #12"
@@ -17155,19 +18158,19 @@ Saf Vahiy VI]]
     Text = "Gelgit Aşınma Savunma Ayini"
   },
   Item_69854_Desc = {
-    Text = "Yalnızca dizeler okunduğunda açılan esrarengiz bir kutu.\nOna çiçeklerin rüyasını tasvir et; sana bir gül buketi bahşedecek.\n“Bahar Solmadan Önce” sırasında sınırlı sayıda."
+    Text = "Yalnızca dizeler okunduğunda açılan esrarengiz bir kutu.\nOna çiçeklerin rüyasını tasvir et; sana bir gül buketi bahşedecek.\n \"Bahar Solmadan Önce\" sırasında sınırlı sayıda."
   },
   Item_69854_Name = {
     Text = "Taç Yaprağı Dizeleri"
   },
   Item_69855_Desc = {
-    Text = "Yalnızca dizeler okunduğunda açılan esrarengiz bir kutu.\nHayal tasvirin tam isabet olduğunda, sana Gerçek’i görme izni verecek.\n“Bahar Solmadan Önce” sırasında sınırlı sayıda."
+    Text = "Yalnızca dizeler okunduğunda açılan esrarengiz bir kutu.\nHayal tasvirin tam isabet olduğunda, sana Gerçek’i görme izni verecek.\n \"Bahar Solmadan Önce\" sırasında sınırlı sayıda."
   },
   Item_69855_Name = {
     Text = "Esin Dizeleri"
   },
   Item_69856_Desc = {
-    Text = "Yalnızca dizeler okunduğunda açılan esrarengiz bir kutu.\nOna geçmişini anlat; sana bir parça Hafıza dokunuşu bahşedecek.\n“Bahar Solmadan Önce” sırasında sınırlı sayıda."
+    Text = "Yalnızca dizeler okunduğunda açılan esrarengiz bir kutu.\nOna geçmişini anlat; sana bir parça Hafıza dokunuşu bahşedecek.\n \"Bahar Solmadan Önce\" sırasında sınırlı sayıda."
   },
   Item_69856_Name = {
     Text = "Aşk Dizeleri"
@@ -17840,7 +18843,7 @@ Saf Vahiy VI]]
     Text = "Traphase - Sezon 18"
   },
   Item_72837_Desc = {
-    Text = "<Available:\"Tuvalin Karanlık Yüzü\" etkinliğinde başarı ödülü.>\n<Memory:\"Yalnızca gözlerinin gördüğünü resmedebiliyorsan, sıradan bir ölümlüden ne farkın kalır?\">"
+    Text = "\"Tuvalin Karanlık Yüzü\" etkinliğinde başarı ödülü.\n\"Yalnızca gözlerinin gördüğünü resmedebiliyorsan, sıradan bir ölümlüden ne farkın kalır?\""
   },
   Item_72837_Name = {
     Text = "Gümüş Anahtar Adına: Pickman"
@@ -17859,7 +18862,7 @@ Saf Vahiy VI]]
     Text = "Görünüm Koleksiyon Kuponu Özel"
   },
   Item_72839_Desc = {
-    Text = "“İyi geceler. Aigis yarın da yine uslu bir çocuk olacak.”"
+    Text = "\"İyi geceler. Aigis yarın da yine uslu bir çocuk olacak.\""
   },
   Item_72839_EmojiName = {
     Text = "İyi Geceler"
@@ -17892,7 +18895,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #19"
   },
   Item_72842_Desc = {
-    Text = "“Ne, ne, ne? Bütün bunlar da ne? Benden kafa yoran işleri isteme.”"
+    Text = "\"Ne, ne, ne? Bütün bunlar da ne? Benden kafa yoran işleri isteme.\""
   },
   Item_72842_EmojiName = {Text = "Bilgelik"},
   Item_72842_Name = {
@@ -17921,7 +18924,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #17"
   },
   Item_72845_Desc = {
-    Text = "“Resmiyete gerek yok. Dileklerinizi yerine getirmek için elimden gelenin en iyisini yapacağım.”"
+    Text = "\"Resmiyete gerek yok. Dileklerinizi yerine getirmek için elimden gelenin en iyisini yapacağım.\""
   },
   Item_72845_EmojiName = {Text = "Tamam"},
   Item_72845_Name = {
@@ -17997,7 +19000,7 @@ Saf Vahiy VI]]
     Text = "\"Bu Önceki’ni hafif uykusundan uyandırdın da yalnızca bu önemsiz şeyleri mi söyleyeceksin?\""
   },
   Item_72852_EmojiName = {
-    Text = "Hepsi bu mu?"
+    Text = "Hepsi Bu mu?"
   },
   Item_72852_Name = {
     Text = "Tulu-Hepsi Bu mu?"
@@ -18015,9 +19018,9 @@ Saf Vahiy VI]]
     Text = "Görünüm Koleksiyon Kuponu Özel"
   },
   Item_72854_Desc = {
-    Text = "“Himayeniz için teşekkürler. Bir dahaki sefere yine bekleriz.”"
+    Text = "\"Himayeniz için teşekkürler. Bir dahaki sefere yine bekleriz.\""
   },
-  Item_72854_EmojiName = {Text = "Sallanış"},
+  Item_72854_EmojiName = {Text = "El Salla"},
   Item_72854_Name = {
     Text = "Nergis-El Salla"
   },
@@ -18037,7 +19040,7 @@ Saf Vahiy VI]]
     Text = "Görünüm Koleksiyon Kuponu Özel"
   },
   Item_72856_Desc = {
-    Text = "“Hep, suçlanması gereken başka biri varmış gibi hissediyorum...”"
+    Text = "\"Hep, suçlanması gereken başka biri varmış gibi hissediyorum...\""
   },
   Item_72856_EmojiName = {
     Text = "Ölmek İstiyorum"
@@ -18131,7 +19134,7 @@ Saf Vahiy VI]]
     Text = "Ogier-Utangaç"
   },
   Item_72867_Desc = {
-    Text = "<Available:\"Hafızanın Altına Gömülü\" etkinliğinde başarı ödülü.>\n<Memory:\"Sakin ol. Derin bir nefes al ve gözlerimin içine bak.\">"
+    Text = "\"Hafızanın Altına Gömülü\" etkinliğinde başarı ödülü.\n\"Sakin ol. Derin bir nefes al ve gözlerimin içine bak.\""
   },
   Item_72867_Name = {
     Text = "Gümüş Anahtar Adına: Clementine"
@@ -18172,7 +19175,7 @@ Saf Vahiy VI]]
     Text = "\"Sence bu güzel mi?\""
   },
   Item_72872_EmojiName = {
-    Text = "Ne düşünüyorsun?"
+    Text = "Sence Nasıl？"
   },
   Item_72872_Name = {
     Text = "Sanga-Ne Düşünüyorsun?"
@@ -18190,7 +19193,7 @@ Saf Vahiy VI]]
     Text = "Ramona-Nutku Tutulmuş"
   },
   Item_72874_Desc = {
-    Text = "<Available:\"Yansımanın Tutsağı\" etkinliğinde başarı ödülü.>\n<Memory:\"Bir gün, bu kafesten kurtulacağız.\">"
+    Text = "\"Yansımanın Tutsağı\" etkinliğinde başarı ödülü.\n\"Bir gün, bu kafesten kurtulacağız.\""
   },
   Item_72874_Name = {
     Text = "Gümüş Anahtar Adına: Castor"
@@ -18313,7 +19316,7 @@ Saf Vahiy VI]]
     Text = "Traphase - Sezon 15"
   },
   Item_72887_Desc = {
-    Text = "“Bu kadar çok sırrımı bilen ilk kişisin. Onları iyi sakla, olur mu?”"
+    Text = "\"Bu kadar çok sırrımı bilen ilk kişisin. Onları iyi sakla, olur mu?\""
   },
   Item_72887_EmojiName = {Text = "Gülümse"},
   Item_72887_Name = {
@@ -18393,7 +19396,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #23"
   },
   Item_72895_Desc = {
-    Text = "“Bugün, Müfettiş’in krizlere karşı tepki stratejilerini tartışacağız.”"
+    Text = "\"Bugün, Müfettiş’in krizlere karşı tepki stratejilerini tartışacağız.\""
   },
   Item_72895_EmojiName = {Text = "Mesele Şu"},
   Item_72895_Name = {
@@ -18403,7 +19406,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #16"
   },
   Item_72896_Desc = {
-    Text = "“Sanki birinin, ödev yetmiyor dediğini duyar gibi oluyorum?”"
+    Text = "\"Sanki birinin, ödev yetmiyor dediğini duyar gibi oluyorum?\""
   },
   Item_72896_EmojiName = {
     Text = "Duyamıyorum"
@@ -18415,7 +19418,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #18"
   },
   Item_72897_Desc = {
-    Text = "“Eğer hiçbir şey mükemmel değildir diyorsan, bir de efendimize bak.”"
+    Text = "\"Eğer hiçbir şey mükemmel değildir diyorsan, bir de efendimize bak.\""
   },
   Item_72897_EmojiName = {
     Text = "Lütfen Bak"
@@ -18429,7 +19432,9 @@ Saf Vahiy VI]]
   Item_72898_Desc = {
     Text = "\"Mm... mm, artık her şeyi anlıyorum!\""
   },
-  Item_72898_EmojiName = {Text = "Düşünme"},
+  Item_72898_EmojiName = {
+    Text = "Derin Düşünce"
+  },
   Item_72898_Name = {
     Text = "Jenkin-Dalıp Gitme"
   },
@@ -18481,7 +19486,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #15"
   },
   Item_72903_Desc = {
-    Text = "“Sadece gözlerimi kapalı tutuyorum; göremiyor değilim.”"
+    Text = "\"Sadece gözlerimi kapalı tutuyorum; göremiyor değilim.\""
   },
   Item_72903_EmojiName = {
     Text = "Gözlerini Kapat"
@@ -18490,7 +19495,7 @@ Saf Vahiy VI]]
     Text = "Tawil-Gözlerini Kapat"
   },
   Item_72904_Desc = {
-    Text = "“Hey, Labirent’in yüce tanrısına nasıl böyle konuşmaya cüret edersin?”"
+    Text = "\"Hey, Labirent’in yüce tanrısına nasıl böyle konuşmaya cüret edersin?\""
   },
   Item_72904_EmojiName = {Text = "Tsk"},
   Item_72904_Name = {
@@ -18552,7 +19557,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #15"
   },
   Item_72910_Desc = {
-    Text = "“Biraz ara vermek ister misin? Sana bir ezgi çalayım.”"
+    Text = "\"Biraz ara vermek ister misin? Sana bir ezgi çalayım.\""
   },
   Item_72910_EmojiName = {Text = "Flüt Çal"},
   Item_72910_Name = {
@@ -18562,7 +19567,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #22"
   },
   Item_72912_Desc = {
-    Text = "“Bugün yaptığımız mantar çorbası gerçekten çok iyi, ee, neden mantarlar gökyüzünde uçuyor...”"
+    Text = "\"Bugün yaptığımız mantar çorbası gerçekten çok iyi, ee, neden mantarlar gökyüzünde uçuyor...\""
   },
   Item_72912_EmojiName = {Text = "İllüzyon"},
   Item_72912_Name = {
@@ -18571,7 +19576,9 @@ Saf Vahiy VI]]
   Item_72913_Desc = {
     Text = "\"Hoş geldin, lütfen bu taraftan.\""
   },
-  Item_72913_EmojiName = {Text = "Lütfen"},
+  Item_72913_EmojiName = {
+    Text = "Bu Taraftan"
+  },
   Item_72913_Name = {
     Text = "Nergis-Bu Taraftan"
   },
@@ -18589,7 +19596,7 @@ Saf Vahiy VI]]
     Text = "Traphase - Sezon 23"
   },
   Item_72915_Desc = {
-    Text = "“Çözünme söz konusu olduğunda, bu işin profesyonelleri biziz.”"
+    Text = "\"Çözünme söz konusu olduğunda, bu işin profesyonelleri biziz.\""
   },
   Item_72915_EmojiName = {
     Text = "Profesyonel"
@@ -18640,7 +19647,7 @@ Saf Vahiy VI]]
     Text = "Traphase - Sezon 17"
   },
   Item_72921_Desc = {
-    Text = "“Doğum günün kutlu olsun! Gel, Karen’in özel pastasını tat! Tarif mi? O ayrıntılar o kadar da önemli değil.”"
+    Text = "\"Doğum günün kutlu olsun! Gel, Karen’in özel pastasını tat! Tarif mi? O ayrıntılar o kadar da önemli değil.\""
   },
   Item_72921_EmojiName = {
     Text = "Doğum Günün Kutlu Olsun"
@@ -18652,7 +19659,7 @@ Saf Vahiy VI]]
     Text = "Traphase - Sezon 25"
   },
   Item_72922_Desc = {
-    Text = "“Lily uslu olacak. Lily, Efendi’nin dönmesini bekliyor.”"
+    Text = "\"Lily uslu olacak. Lily, Efendi’nin dönmesini bekliyor.\""
   },
   Item_72922_EmojiName = {Text = "Bekleyiş"},
   Item_72922_Name = {
@@ -18744,7 +19751,7 @@ Saf Vahiy VI]]
     Text = "Ders Kaydı #20"
   },
   Item_72931_Desc = {
-    Text = "“Mutlu değilim. Neşelenmek için on küçük kek istiyorum!”"
+    Text = "\"Mutlu değilim. Neşelenmek için on küçük kek istiyorum!\""
   },
   Item_72931_EmojiName = {Text = "Somurtma"},
   Item_72931_Name = {
@@ -18805,7 +19812,7 @@ Saf Vahiy VI]]
     Text = "Görünüm Koleksiyon Kuponu Özel"
   },
   Item_72937_Desc = {
-    Text = "\"Haberler, haberler, büyük haber nerede?\""
+    Text = "\"Müfredat\"taki \"Premium Konular\"ı satın aldıktan sonra kullanılabilir.\n\"Haber, haber, nerede büyük haber?\""
   },
   Item_72937_Name = {
     Text = "Gümüş Anahtar Adına: Hannah"
@@ -18816,7 +19823,7 @@ Saf Vahiy VI]]
   Item_72938_Desc = {
     Text = "\"Eteğim durmadan kanat çırpsın!\""
   },
-  Item_72938_EmojiName = {Text = "Dans"},
+  Item_72938_EmojiName = {Text = "Dans Etme"},
   Item_72938_Name = {
     Text = "Liz-Dans Etme"
   },
@@ -18860,7 +19867,7 @@ Saf Vahiy VI]]
     Text = "Görünüm Koleksiyon Kuponu Özel"
   },
   Item_72942_Desc = {
-    Text = "“Çağırdığınız hizmet sona erdi. Bir dahaki sefere sizi yeniden görmeyi bekliyoruz.”"
+    Text = "\"Çağırdığınız hizmet sona erdi. Bir dahaki sefere sizi yeniden görmeyi bekliyoruz.\""
   },
   Item_72942_EmojiName = {Text = "Elveda"},
   Item_72942_Name = {
@@ -18922,7 +19929,7 @@ Saf Vahiy VI]]
     Text = "Traphase - Sezon 22"
   },
   Item_72948_Desc = {
-    Text = "“Bir kez uykuya daldığında, eşyaların artık benim olacak.”"
+    Text = "\"Bir kez uykuya daldığında, eşyaların artık benim olacak.\""
   },
   Item_72948_EmojiName = {Text = "Sinsi"},
   Item_72948_Name = {
@@ -18941,7 +19948,7 @@ Saf Vahiy VI]]
     Text = "Görünüm Koleksiyon Kuponu Özel"
   },
   Item_72950_Desc = {
-    Text = "“Neden, Labirent’in yüce tanrısı, o görkemli solgun varlık, ödev yazmak zorunda ki?”"
+    Text = "\"Neden, Labirent’in yüce tanrısı, o görkemli solgun varlık, ödev yazmak zorunda ki?\""
   },
   Item_72950_EmojiName = {Text = "Kinci"},
   Item_72950_Name = {
@@ -18972,7 +19979,9 @@ Saf Vahiy VI]]
   Item_72953_Desc = {
     Text = "\"Hahahahahaha!\""
   },
-  Item_72953_EmojiName = {Text = "Neşe"},
+  Item_72953_EmojiName = {
+    Text = "Çok Eğlenceli"
+  },
   Item_72953_Name = {
     Text = "Lotan-Çok Eğlenceli"
   },
@@ -19044,7 +20053,7 @@ Saf Vahiy VI]]
   Item_73467_Desc = {
     Text = "“Boyut dalga denklemi mi? Gümüş çıkarma prensibi mi? O da ne? Üzgünüm… anlaşılan Işıyan Tanrıça bana bunu öğretmedi.”"
   },
-  Item_73467_EmojiName = {Text = "Kuşku"},
+  Item_73467_EmojiName = {Text = "Hmm?"},
   Item_73467_Name = {Text = "Bonnie"},
   Item_73467_StoryDesc = {
     Text = "Sıram ile Ortak Etkinlik"
@@ -19076,9 +20085,7 @@ Saf Vahiy VI]]
   Item_73471_Desc = {
     Text = "“Hav! Yine nasıl bu hale geldim ben! Mahvoldum, hav!! Patron beni asla affetmez, ahhh! Keşke… keşke Gümüş kapağı bulabilseydim…”"
   },
-  Item_73471_EmojiName = {
-    Text = "Şoka Girmiş"
-  },
+  Item_73471_EmojiName = {Text = "Şaşkın"},
   Item_73471_Name = {
     Text = "Light-Şaşkın"
   },
@@ -19525,7 +20532,7 @@ Saf Vahiy VI]]
     Text = "Ötedünya Arşivleri"
   },
   Item_76294_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_76294_Name = {
     Text = "Kilometre Taşı: Yıldız Bölümü I"
@@ -19559,8 +20566,8 @@ Saf Vahiy VI]]
   Item_77865_StoryDesc = {
     Text = "Yinelenen Pickman elde edildiğinde dönüştür. Pickman'in Aydınlanmalarını etkinleştirir."
   },
-  Item_77866_Name = {Text = "Aforgomon"},
-  Item_77867_Name = {Text = "Akbaba"},
+  Item_77866_Name = {Text = "Yafagomon"},
+  Item_77867_Name = {Text = "Vulture"},
   Item_77868_Desc = {
     Text = "Kadim bir iradenin yitmiş şuuru. Mythag, esrarengiz bir ayinle Uyandıranların şuurunu aydınlatır ve Aydınlanmış Uyandıran kalıcı güçlenmeler elde eder.\nYinelenen Akbaba elde edildiğinde dönüştürülür. Akbaba’nın Aydınlanmalarını etkinleştirir."
   },
@@ -19606,7 +20613,7 @@ Saf Vahiy VI]]
     Text = "Gerçekçilik Paradoksu"
   },
   Item_77877_StoryDesc = {
-    Text = "Kilise kulesinin bir mum gibi eriyip, rahibin saf beyaz kanatlarına damladığını gördü.\nVitraylardaki azizlerin hızla çürüyüp iskeletlere dönüştüğünü, ardından bir anda bebeklere gerilediğini gördü.\nKeskin ve yumuşak geometrik şekiller, müminlerin ağızlarından okunuyor, tüm salonu dolduruyordu.\n\nTren istasyonunun mekânının, tekrar tekrar katlanarak Öklid-dışı bir uzaya dönüştüğünü gördü; uzak peron elini uzatsa değecek kadar yakınken, hemen yanındaki bilet gişesi imkânsız bir uzaklıktaydı.\nSalondaki saat, sayaç yönünün tersine dönüyor, kemikli kalabalık görünmez iplerle çekiliyormuşçasına geriye doğru yürüyordu; bulutlardan yükselen koyu menekşe duman, trenin ağzına doğru süzülüyordu.\n\nOrmandaki \"boşluğun\"şekle büründüğünü gördü; ağaçlar, kayalar ve sarmaşıklar, yalnızca o \"boşluğun\"çizdiği yarı saydam silueti sınırlandıran çizgilerdi.\nKuğunun kanatları sürekli değişen mozaik renklerle titreşiyor, yüzdüğü yerde göl suyu yarı saydam vitraylara katılaşıyordu.\nSarılmış çiftlerin oturduğu bankın altında, canlı turuncu-sarı bir gölge, sahibinin bileğini kemirmeye çalışıyordu.\n\nOpera salonunun notalarının, yağmur damlaları gibi seyircilerin üzerine vurduğunu, mezarlığın ise nefes alan dev bir canavarın derisi gibi yumuşakça yükselip alçaldığını gördü...\n\nÇok şey gördü, o kadar çok.\nGördüklerini annesine, öğretmenlerine, arkadaşlarına anlattı; gördüklerini resimlerine döktü.\nGördüğü dünyayı insanların önüne getirmek istedi, ama etrafındaki insanların sayısı azaldı, ve bir dünya ondan gitgide daha uzağa sürüklendi.\n\nAma neden?\nO sadece gördüklerini kaydetmişti.\nPickman bunu anlayamıyordu.\n\nÜzgün Pickman aynanın karşısına geçti.\nOna, keskin dişlerle sırıtan bir gulyabani baktı.\n\n \"Gerçeğe tanıklık etmekten daha önemli hiçbir şey yok. Delilik, kaos, açgözlülük...\nGörmek istiyor musun, Pickman?\"\n\nAydınlanma yaşamış Pickman ona gülümsedi ve aynanın içine adım attı.\n\nTek istediği, gerçekliğin en uç deliliğine kendi gözleriyle tanık olmak ve onu tuvaline sadakatle aktarmaktı.\n\nNe insandı ne de gulyabani.\n\nO sadece Pickman’dı, gerçekçi ressam."
+    Text = "Kilise kulesinin bir mum gibi eridiğini, rahibin bembeyaz kanatlarının üzerine damladığını gördü.\nVitraydaki azizler büyük bir hızla çürüyüp iskelete dönüştü, ardından anında bebeklik hallerine geriledi.\nİnananların ağızlarından dökülen keskin ve yumuşak geometrik şekiller tüm salonu doldurdu.\n\nTren istasyonunun mekânının defalarca Öklid dışı bir uzaya katlandığını, uzaktaki peronun hemen yanı başında olduğunu, yakındaki bilet turnikesinin ise imkânsız derecede uzakta kaldığını gördü.\nSalondaki saat saatin tersi yönünde dönüyor, kemikli kalabalık görünmez iplerle çekiliyormuş gibi geriye doğru yürüyor ve bulutlardan trenin ağzına doğru koyu mor bir duman süzülüyordu.\n\nOrmandaki \"hiçliğin\" şekil aldığını, ağaçların, kayaların ve sarmaşıkların yalnızca \"hiçlik\" tarafından çizilen yarı saydam siluetin hatlarını belirlediğini gördü.\nKuğunun tüyleri sürekli mozaik renkler değiştiriyor ve yüzdükleri yerde göl suyu yarı saydam vitraya dönüşerek katılaşıyordu.\nÇiftlerin sarıldığı bankın altında, canlı turuncu-sarı bir gölge sahibinin ayak bileğini kemirmeye çalışıyordu.\n\nOpera salonundaki notaların seyircilerin üzerine yağmur damlaları gibi yağdığını gördü ve mezarlığın nefes alan devasa bir canavarın derisi gibi hafifçe yükselip alçaldığını gördü...\n\nÇok şey gördü, haddinden fazla şey. Gördüklerini annesine, öğretmenlerine ve arkadaşlarına anlattı; gördüklerini sanat eserlerine resmetti.\nGördüğü dünyayı insanların önüne sermek istedi ama etrafındaki insanların sayısı azaldı ve bir dünya ondan daha da uzaklaştı.\n\nFakat neden böyleydi? O yalnızca gördüklerini kaydetmişti.\nPickman anlayamıyordu.\n\nKederli Pickman aynanın karşısında durdu.\nSivri, dişli çenesiyle kendisine sırıtan bir hortlak gördü.\n\n\"Gerçeğe şahit olmaktan daha önemli hiçbir şey yoktur. Delilik, kaos, açgözlülük...\nGörmek istiyor musun, Pickman?\"\n\nAydınlanmış Pickman ona gülümsedi ve aynanın içine adım attı.\n\nO sadece gerçekliğin en uç deliliğine kendi gözleriyle şahit olmak ve bunu tuvaline sadakatle aktarmak istiyordu.\n\nO ne insandır ne de hortlak.\n\nO sadece Pickman'dir, realist ressam."
   },
   Item_77879_Name = {Text = "Pollux"},
   Item_77880_Name = {Text = "Caraboo"},
@@ -19646,7 +20653,7 @@ Saf Vahiy VI]]
     Text = "Örtülü Acı"
   },
   Item_77888_StoryDesc = {
-    Text = "Clementine güçlü bir çocuk değildi; tuhaf bir hastalığa yakalanıp acı ve yaklaşan ölüm tarafından işkenceye uğradığında, gecenin en ölü saatlerinde sessizce ağlayarak uyanırdı.\nVe her sabah, o sessiz ağlayışların ardından, başucunda bir “Hediye” belirirdi.\nİhtişamla paketlenmiş birkaç parça şekerleme, modaya uygun saç tokaları ve sevimli pelüş ayıcıklar...\nAma en derin iz bırakan, bir koza numunesiydi.\nO zamanlar ağır hastaydı, yataktan kalkamıyor, ışığın delip geçtiği kozanın içindeki hayata bakmak için numuneyi güçlükle kaldırabiliyordu.\nO hayat uyuyordu, ama o hayat ebediyete erişmişti.\nOysa kendisi gerçek ölüme yaklaşıyordu.\nBunu düşündükçe, gözyaşları sessizce döküldü. Ama bir çift el, gözyaşlarını sildi.\n“Ağlama, Clementine. Bir gün sen de bu kozalar gibi yeniden doğacaksın.”\n“Sana yeni bir hayat vereceğim.”\nBabası hiç yalan söylemezdi, en azından ona karşı, bu yüzden Clementine sözlerinden zerre kadar şüphe duymadı.\nBabaya güveniyordu; bu yüzden o müphem, kutsal-dışı dağa girdiğinde tereddüt etmedi, etini eriten o dayanılmaz acıya katlandığında da tek bir şikâyette bulunmadı.\nÇünkü bütün bunların, yeniden doğuş için ödenmesi gereken bedel ve zorunlu süreç olduğuna inanıyordu.\nTüm acı ve umutsuzluk sona erdiğinde, iyileşecek, “ev” denen yere dönecek ve tek ailesiyle yeniden kavuşacaktı."
+    Text = "Clementine güçlü bir çocuk değildi; tuhaf bir hastalığa yakalanıp acı ve yaklaşan ölüm tarafından işkenceye uğradığında, gecenin en ölü saatlerinde sessizce ağlayarak uyanırdı.\nVe her sabah, o sessiz ağlayışların ardından, başucunda bir \"Hediye\" belirirdi.\nİhtişamla paketlenmiş birkaç parça şekerleme, modaya uygun saç tokaları ve sevimli pelüş ayıcıklar...\nAma en derin iz bırakan, bir koza numunesiydi.\nO zamanlar ağır hastaydı, yataktan kalkamıyor, ışığın delip geçtiği kozanın içindeki hayata bakmak için numuneyi güçlükle kaldırabiliyordu.\nO hayat uyuyordu, ama o hayat ebediyete erişmişti.\nOysa kendisi gerçek ölüme yaklaşıyordu.\nBunu düşündükçe, gözyaşları sessizce döküldü. Ama bir çift el, gözyaşlarını sildi.\n \"Ağlama, Clementine. Bir gün sen de bu kozalar gibi yeniden doğacaksın.\"\n \"Sana yeni bir hayat vereceğim.\"\nBabası hiç yalan söylemezdi, en azından ona karşı, bu yüzden Clementine sözlerinden zerre kadar şüphe duymadı.\nBabaya güveniyordu; bu yüzden o müphem, kutsal-dışı dağa girdiğinde tereddüt etmedi, etini eriten o dayanılmaz acıya katlandığında da tek bir şikâyette bulunmadı.\nÇünkü bütün bunların, yeniden doğuş için ödenmesi gereken bedel ve zorunlu süreç olduğuna inanıyordu.\nTüm acı ve umutsuzluk sona erdiğinde, iyileşecek, \"ev\" denen yere dönecek ve tek ailesiyle yeniden kavuşacaktı."
   },
   Item_77889_Desc = {
     Text = "Kuşananın Komut Kartlarının Temel Hasarını ve Krit. Hasarını güçlendirir ve periyodik olarak verilen Final Hasarı artırır. Tüm etkiler Ultra Tur sırasında ikiye katlanır!"
@@ -19673,7 +20680,7 @@ Saf Vahiy VI]]
     Text = "Taşıyıcının ürettiği Kalkanı güçlendirir ve \"Av\" tetiklendiğinde periyodik olarak büyük miktarda Hasar Güçlendirmesi sağlar. \"Boyut Mekiği\" tetiklendiğinde büyük miktarda Aliemus üretir."
   },
   Item_77893_Name = {
-    Text = "Ebedi Örülen Ağ"
+    Text = "Ebedi Örgü"
   },
   Item_77893_StoryDesc = {
     Text = "Arachne, bilinen bir beyhudeliğin gölgesinde çalışıp duruyordu.\nGün be gün çıkrığı çevirdi; o uçsuz bucaksız, zamansız ağa insanların sevinçlerini ve kederlerini, imparatorlukların şanını ve yıkımını, şiirin ve aşkın geçici kıvılcımını dokudu.\nUstalıkla işledi—titiz, ölçülü ve nazik.\n\"Sapkın\" iplikleri ayıkladı, \"doğru\" olanları kurtardı. Böylece nesil nesil çürümeden filizlendi; uygarlık uygarlık küllerin arasından doğarak kendini yeniden yazdı.\nAma bir zamanlar dokumacılığın tutuşturduğu sevinç, kemiklerine işlemiş yorgunluk ve son kalan şefkatinin tamamı—hepsi çoktan solmuş, emeğinin durmak bilmeyen dönüşü altında un ufak olmuştu.\nKendi kırılganlığını kesip atmıştı. Geriye yalnızca irade kaldı; berrak ve soğuk—ki her kararı görevden doğsun, asla zaaftan değil.\nAncak asıl trajedi, emeğin kendisinde değil, onun kendi acımasız berraklığında yatıyordu. Biliyordu ki ne kadar sadakatle onarıp dokusa da, dünya eninde sonunda sessiz boşluğun çekimine yenik düşecekti.\nUygarlıklar, kaçınılmaz ve yaklaşan gelgitin önündeki kumdan kalelerden ibaretti.\nAdanmışlığı, boş bir tiyatro için sahnelenen görkemli bir gösteriydi; hiçbir şeyin ve hiç kimsenin asla karşılık vermeyeceği bir nöbet.\n\"Kader bizi çoktan sonsuz yalnızlığa mahkûm etti—neden bu denli acımasız bir cezaya katlanmalıyız?\"\n\"Parçala, yok et… ve bu eziyetten kurtulursun…\"\nGözlerini indirdi, o başıbozuk düşünceleri usulca budadı, sonra bir kez daha işine eğildi: dokumak, ayakta tutmak, acı çekmek, katlanmak...\nTüm beyhude mücadeleler ve tüm çözümsüz kaderler çoktan bu ağa dokunmuştu.\nVe orada, ağın tam merkezinde, kendini gördü."
@@ -19696,7 +20703,7 @@ Saf Vahiy VI]]
   Item_77897_StoryDesc = {
     Text = "Yinelenen Pollux elde edildiğinde dönüştür. Pollux'un Aydınlanmalarını etkinleştirir."
   },
-  Item_77898_Name = {Text = "Aforgomon"},
+  Item_77898_Name = {Text = "Yafagomon"},
   Item_77899_Name = {Text = "Kathigu-Ra"},
   Item_77900_Desc = {
     Text = "Kullananın Taşkınlık'ı ile oluşturulan Kalkan'ı güçlendiren ve Semptom: Zayıflık uyguladıktan sonra kullananın Komut Kartları ile oluşturulan Kalkan'ı da güçlendiren bir hayatta kalma türü Kader Çarkı'dır. Ayrıca Kızıl Ocak kullanıldığında kullananın yetenek kartlarından birini çeker."
@@ -19725,7 +20732,7 @@ Saf Vahiy VI]]
   Item_77903_StoryDesc = {
     Text = "Yinelenen Aforgomon elde edildiğinde dönüştür. Aforgomon'un Aydınlanmalarını etkinleştirir."
   },
-  Item_77905_Name = {Text = "Akbaba"},
+  Item_77905_Name = {Text = "Vulture"},
   Item_77906_Name = {Text = "Nephren-Ka"},
   Item_77907_Name = {
     Text = "Rhan-Tegoth"
@@ -19744,7 +20751,7 @@ Saf Vahiy VI]]
   Item_77929_Desc = {
     Text = "Awakener \"Avagomong\" elde edildikten sonra açılır"
   },
-  Item_77929_Name = {Text = "Aforgomon"},
+  Item_77929_Name = {Text = "Yafagomon"},
   Item_77931_Desc = {
     Text = "Uyanışçı \"Corposant\" edinildiğinde açılır"
   },
@@ -19770,7 +20777,7 @@ Saf Vahiy VI]]
   Item_77939_Desc = {
     Text = "Awakener \"Akbaba\" elde edildikten sonra açılır"
   },
-  Item_77939_Name = {Text = "Akbaba"},
+  Item_77939_Name = {Text = "Vulture"},
   Item_77940_Desc = {
     Text = "Uyanışçı \"Clementine\" edinildiğinde açılır"
   },
@@ -19810,36 +20817,6 @@ Saf Vahiy VI]]
   Item_78732_Name = {
     Text = "Böceklerin Şarkıları: Sınırlı Ön Sipariş"
   },
-  Item_78758_Desc = {
-    Text = "Kadim bir iradenin yitmiş şuuru. Mythag, esrarengiz bir ayinle Uyandıranların şuurunu aydınlatır ve Aydınlanmış Uyandıran kalıcı güçlenmeler elde eder.\nYinelenen Tulu: Tanrı Kral elde edildiğinde dönüştürülür. Tulu: Tanrı Kral’ın Aydınlanmalarını etkinleştirir."
-  },
-  Item_78758_Name = {
-    Text = "Kırık Parça·Tulu: Tanrı Kral"
-  },
-  Item_78758_StoryDesc = {
-    Text = "Yinelenen Tulu: Tanrı Kral elde edildiğinde dönüştür. Tulu: Tanrı Kral'ın Aydınlanmalarını etkinleştirir."
-  },
-  Item_78759_Name = {
-    Text = "Tulu: Tanrı Kral"
-  },
-  Item_78760_Desc = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_78760_Name = {
-    Text = "Gümüş Anahtar Adına: Köken Tulu"
-  },
-  Item_78760_StoryDesc = {
-    Text = "Köken Tulu Oynanış Etkinliği"
-  },
-  Item_78761_Desc = {
-    Text = "Awakener \"Tulu: Egemenlik\" elde edildikten sonra açılır"
-  },
-  Item_78761_Name = {
-    Text = "Tulu: Tanrı Kral"
-  },
-  Item_78762_Name = {
-    Text = "Tulu: Tanrı Kral"
-  },
   Item_78774_Desc = {
     Text = "Keyflare Yenilenmesini ve Yüceltilmiş Hasar & Karakter Kalkanı Üretimini büyük ölçüde artırır. Dokunaç Duruşu değiştirildiğinde, büyük miktarda Aliemus üretir ve düşmanların aldığı Hasar’ı güçlendirir."
   },
@@ -19850,7 +20827,7 @@ Saf Vahiy VI]]
     Text = "Rüzgâr ve yağmurla savrulan gecenin ortasında, ilahın kızı, tek başına lumbozun altında oturuyordu.\n\nBuz gibi ay ışığı, kundak bezlerinin üzerine vuruyor, Kutsal Cenin’in, siyah, koyu bir sıvıyla sırılsıklam olmuş hâlde, huzurla uyuduğu yeri aydınlatıyordu.\n\nBir ninni söylemeye başladı.\n\n<Italic:\"Sus şimdi, sus, denizden doğan yavrum.\">\n\n<Italic:\"Kara Ay beşiğini tutar yakın, yavrum...\">\n\n<Italic:\"Yut yıldızları, rüyanın sığ sularında, yavrum.\">\n\nŞarkı aynı zamanda bir duaydı, ve derin deniz balıkları onun çağrısıyla toplandı.\n\nTüm gemi, tıpkı Kutsal Cenin’i doğurduğu gün olduğu gibi, devasa bir sunağa dönüştü.\n\nKendi göğsünü yardı, damlayan etini ve kemiğini çıkardı; yetiştirilmesinin minnetini ve ırkının kaderini, canıyla ödüyordu.\n\nOnun kurbanı, arzuladığı özgürlüğü getirmedi; ölüm, ebedî bir dinleniş değil, yalnızca bir trajedinin başlangıcıydı.\n\nO günden beri, tek huzuru geceyle geliyordu.\n\n<Italic:\"Sus şimdi, sus, denizden doğan yavrum...\">\n\nBu ninni sona erdiğinde, büyük Ebedî Diyar, yüzeyi delip çalkantılı okyanustan yükselecek.\n\nBu nafile düşe sarılarak, Murphy usulca gözlerini kapadı."
   },
   Item_78775_Desc = {
-    Text = "<Available:\"İlahi Doğum Ayini\" etkinliğinde başarı ödülü.>\n<Memory:\"Oh? Sunun bu mu? Pek bayağı... Tanrıça annenin Cezalandırma’sından korkmuyor musun?\">"
+    Text = "\"İlahi Doğum Ayini\" etkinliğinde başarı ödülü.\n\"Oh? Sunun bu mu? Pek bayağı... Tanrıça annenin Cezalandırma’sından korkmuyor musun?\""
   },
   Item_78775_Name = {
     Text = "Gümüş Anahtar Adına: Murphy: Sahte Doğumlu"
@@ -19964,9 +20941,11 @@ Saf Vahiy VI]]
     Text = "Yaklaşan Güneş"
   },
   Item_78885_StoryDesc = {
-    Text = "Güneş her saniye 300 sekstilyon julün üzerinde enerji yayar; bunun küçücük bir kısmı, ışık ve ısı biçiminde uzayda 14,7 milyar metreden fazla yol kat ederek Dünya'ya ulaşır.\n\nBu enerji, Dünya'daki tüm yaşamı sürdürür ve karmaşık, geniş ve kaotik üç alemindeki tüm türlerin çoğalmasına ve evrimleşmesine olanak tanır.\n\n\n\n\"Bu, dünyanın gerçeğidir, hiçbir koşulda değişmez.\"\n\nZihinsel dengesini korumak için bunu sürekli kendine hatırlatıyordu.\n\n\"Ama neden... bu kadar sıcak, bu kadar parlak?\"\n\nÇünkü 14,7 milyar metre ötede olan şey yavaş yavaş göz bebeklerini dolduruyordu.\n\nIşık ve ısı gözlerinden yayılıyor, asil bedeninin her santimini yakıyordu.\n\n\"Şimdi anlıyorum, şimdi anlıyorum, ışığın Dünya'ya ulaşmasının neden 8 dakika 20 saniye sürdüğünü anlıyorum.\"\n\n\"Çünkü ışıkla doğrudan yüzleşmenin bedelini karşılayamayız.\"\n\nHer şeyi kabul ettikçe, yüksek sesle gülmeye başladı.\n\n\"Demek ben İkarus'tan bile Güneş'e daha yakınmışım.\""
+    Text = "Güneş, her saniye 300 sekstilyon joulden fazla enerji yayar; bunun küçük bir kısmı, ışık ve ısı formunda 14,7 milyar metre boyunca uzayı kat ederek Dünya’ya ulaşır.\n\nBu enerji, Dünya’daki tüm yaşamı sürdürür; karmaşık, engin ve kaotik üç âlemin tüm türlerinin çoğalmasına ve evrimleşmesine izin verir.\n\n\n\n \"Bu, dünyanın gerçeğidir; hiçbir koşulda değişmez.\"\n\nZihinsel dengesini korumak için kendine bunu durmadan hatırlatıyordu.\n\n \"Ama neden... bu kadar sıcak, bu kadar parlak?\"\n\nÇünkü 14,7 milyar metre ötede duran şey, yavaş yavaş gözbebeklerini dolduruyordu.\n\nGözlerinden ışık ve ısı yayılıyor, soylu bedeninin her bir zerresini yakıyordu.\n\n \"Artık anlıyorum, artık anlıyorum, ışığın Dünya’ya 8 dakika 20 saniyede ulaşmasının nedenini anlıyorum.\"\n\n \"Çünkü ışıkla yüz yüze gelmenin bedelini doğrudan ödeyemeyiz.\"\n\nHer şeyi kabullendiğinde, yüksek sesle gülmeye başladı.\n\n \"Demek ki ben, Ikarus’un olduğundan bile Güneş’e daha yakındım.\""
   },
-  Item_79294_Name = {Text = "Sıram"},
+  Item_79294_Name = {
+    Text = "Sıra Bende!"
+  },
   Item_79412_Desc = {
     Text = "Yalnızca seçkin birkaç Koruyucuya ait bir kimlik işareti.\nSayısız genişleyen boyut içinde, kendini galip olarak kanıtladın. Bu zafer, fiziğin sınırlarını aşarak sonsuz paralel dünyalarda tezahür eder."
   },
@@ -20211,7 +21190,7 @@ Saf Vahiy VI]]
     Text = "Temizlik Puanları"
   },
   Item_81069_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_81069_Name = {
     Text = "Kilometre Taşı: Yıldız Bölümü II"
@@ -20556,7 +21535,7 @@ Saf Vahiy VI]]
     Text = "Yan, yan, yan.\nKemiklerim ve kanım kaynasa da, etim kömürleşse de, bedenimdeki son kan damlasını bile ışıldamak için sıkıp çıkaracağım.\nÇünkü bu Karanlık’ta, tek rehber benim."
   },
   Item_84131_Desc = {
-    Text = "<Available:Hiç kuşkusuz, efendimiz Mythag'ın en büyük Temizlik Ustası! — İsminin açıklanmasını istemeyen bir hizmetçi>"
+    Text = "Hiç kuşkusuz, efendimiz Mythag'ın en büyük Temizlik Ustası! — İsminin açıklanmasını istemeyen bir hizmetçi"
   },
   Item_84131_Name = {
     Text = "Temizlik Ustası"
@@ -20583,7 +21562,7 @@ Saf Vahiy VI]]
     Text = "Ouroboros Kodeksi"
   },
   Item_84319_Desc = {
-    Text = "<Available:Hiç kuşkusuz, efendimiz Mythag'ın en büyük Temizlik Ustası! — İsminin açıklanmasını istemeyen bir hizmetçi>"
+    Text = "Hiç kuşkusuz, efendimiz Mythag'ın en büyük Temizlik Ustası! — İsminin açıklanmasını istemeyen bir hizmetçi"
   },
   Item_84319_Name = {
     Text = "Temizlik Ustası"
@@ -20592,7 +21571,7 @@ Saf Vahiy VI]]
     Text = "Süpürge ve Harika"
   },
   Item_84320_Desc = {
-    Text = "<Available:Hiç kuşkusuz, efendimiz Mythag'ın en büyük Temizlik Ustası! — İsminin açıklanmasını istemeyen bir hizmetçi>"
+    Text = "Hiç kuşkusuz, efendimiz Mythag'ın en büyük Temizlik Ustası! — İsminin açıklanmasını istemeyen bir hizmetçi"
   },
   Item_84320_Name = {
     Text = "Temizlik Ustası"
@@ -20601,7 +21580,7 @@ Saf Vahiy VI]]
     Text = "Süpürge ve Harika"
   },
   Item_84321_Desc = {
-    Text = "“Fena değil! Seni velet!”"
+    Text = "\"Fena değil! Seni velet!\""
   },
   Item_84321_EmojiName = {
     Text = "Fena Değil"
@@ -21158,25 +22137,25 @@ Saf Vahiy VI]]
     Text = "Elleriniz kenetlendiği anda, birbirinizin gözlerinde Şaşkınlık ve afallamayı gördünüz.\nParçalanmış ezgiler burada birleşiyor, çünkü geçmişi çoktan unuttunuz.\nSessiz bir senfoni bestelenmek üzere, çünkü geleceğe adım atmaya kararlısınız."
   },
   Item_89988_Desc = {
-    Text = "<Available:\"Dönen Kukla\" kostümünü elde ettikten sonra açılır.\n\"Bu dansı kirletmeyin.\">"
+    Text = "\"Dönen Kukla\" kostümünü elde ettikten sonra açılır.\n\"Bu dansı kirletmeyin.\""
   },
   Item_89988_Name = {
     Text = "Liz: Dönen Kukla"
   },
   Item_89989_Desc = {
-    Text = "<Available:\"Çift Kutuplu Senfoni\" kostümünü elde ettikten sonra açılır.\n\"Ben, ben ve şuradaki diğer ben! Hadi birlikte bir çay partisi verelim!\">"
+    Text = "\"Çift Kutuplu Senfoni\" kostümünü elde ettikten sonra açılır.\n\"Ben, ben ve şuradaki diğer ben! Hadi birlikte bir çay partisi verelim!\""
   },
   Item_89989_Name = {
     Text = "\"24\": Çift Kutuplu Senfoni"
   },
   Item_89990_Desc = {
-    Text = "<Available:\"Hanımefendinin Eğlencesi\" kostümünü elde ettikten sonra açılır.\n\"Bir hanımefendinin zevkleri hakkında yorum yapmayı bırak!\">"
+    Text = "\"Hanımefendinin Eğlencesi\" kostümünü elde ettikten sonra açılır.\n\"Bir hanımefendinin zevkleri hakkında yorum yapmayı bırak!\""
   },
   Item_89990_Name = {
     Text = "Murphy: Hanımefendinin Eğlencesi"
   },
   Item_89991_Desc = {
-    Text = "<Available:\"İlahi Dua\" kostümünü elde ettikten sonra açılır\n\"Yaratıcı Tanrı bize ilahi sözlerini bahşetti, seni ve beni o sözlerle yönlendiriyor.\">"
+    Text = "\"İlahi Dua\" kostümünü elde ettikten sonra açılır\n\"Yaratıcı Tanrı bize ilahi sözlerini bahşetti, seni ve beni o sözlerle yönlendiriyor.\""
   },
   Item_89991_Name = {
     Text = "Salvador: İlahi Dua"
@@ -21253,15 +22232,6 @@ Saf Vahiy VI]]
   Item_90857_StoryDesc = {
     Text = "V2.5 Sürümü Ön Sipariş Etkinliği"
   },
-  Item_90858_Desc = {
-    Text = "\"Geçici Metin\" bölümünde mevcut.\n\"Geçici Metin\""
-  },
-  Item_90858_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Item_90858_StoryDesc = {
-    Text = "V2.7 Sürümü Ön Sipariş Etkinliği"
-  },
   Item_90859_Desc = {
     Text = "\"Uçurum Kıpırtısı: Süreli Kayıtlar\"da Alınabilir.\n\"Göğüsteki ihtişam dünyaya taştığında, sunakta kurban edilen İlahi Ana, insan olarak son gözyaşı damlasını döktü.\""
   },
@@ -21291,12 +22261,6 @@ Saf Vahiy VI]]
   },
   Item_90912_Name = {
     Text = "Uçurum Kıpırtısı: Süreli Kayıtlar"
-  },
-  Item_90913_Desc = {
-    Text = "Zamanla açılan tüm ödülleri almak için satın al"
-  },
-  Item_90913_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
   Item_90914_Desc = {
     Text = "Zamanla açılan tüm ödülleri almak için satın al"
@@ -21513,7 +22477,7 @@ Saf Vahiy VI]]
     Text = "Sade Kostüm Kuponu (2. Dönem)"
   },
   Item_91353_Desc = {
-    Text = "Lojistik Departmanı, “Soruşturma”yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
+    Text = "Lojistik Departmanı, \"Soruşturma\" yı tamamlayan Koruyucu’lara özel izinler vermiştir. Her soruşturmanın ardından Koruyucu’lar, bir sonraki seferleri için özel işlenmiş, kıymetli Gümüş satın alabilir.\nStoklar sınırlıdır. Gümüş Anahtar Bize Yol Göstersin."
   },
   Item_91353_Name = {
     Text = "Kilometre Taşı Özel Ödülü: Yıldız Bölümü III"
@@ -21563,13 +22527,13 @@ Saf Vahiy VI]]
     Text = "Yanardağ Biftek Menüsü"
   },
   Item_91764_Desc = {
-    Text = "<Available:\"Kanlı Taç\" kostümünü elde ettikten sonra açılır.\n\"Geldim. Gördüm. Katlettim..\">"
+    Text = "\"Kanlı Taç\" kostümünü elde ettikten sonra açılır.\n\"Geldim. Gördüm. Katlettim..\""
   },
   Item_91764_Name = {
     Text = "Uvhash: Kanlı Taç"
   },
   Item_91765_Desc = {
-    Text = "Kaç yıl geçerse geçsin, o dönemi asla unutmayacaktı—ihtişamla ve kanla yıkanmış gladyatör çağını.\n \"Uvhash...\"\nBaşlangıçta, etine servet dökmüş olan köle sahibi hâlâ adını kalabalığa haykırmak zorundaydı. Ama rakiplerini parçalara ayırdıktan, çıplak elleriyle buharı tüten bağırsaklarını söküp çıkardıktan ve dişleriyle boğazlarından kana kana içtikten sonra, arenanın kendisi unvanlarını haykırmaya başladı.\n \"Vampir\", \"Şeytan\", \"Arenanın Zalim Hükümdarı\"...\nİsimler, rakipleri güçlendikçe çöl kumları gibi değişiyordu—önce titreyen Çocuklar, ardından tecrübeli savaşçılar, sonra da kemikleri ellerinin arasında kuru çıra gibi çatırdayan aç kaplanlar ve aslanlar.\nUvhash için onların son sözleri, cesetlerin üzerinde vızıldayan sineklerden bile daha az anlam taşıyordu. \"Ne için savaşıyorsun?\" diye yalvarışlarını hiç hatırlamadı. Yalnızca tek bir şey önemliydi. Tek bir basit eylemi tekrar tekrar gerçekleştirdi: katliam. Arenada durduğu sürece, o arenanın taçsız kralıydı.\nVe bu sadelik ona her şeyi bahşetti.\nİnsanlar adını öyle bir gürültüyle haykırıyordu ki, Roma’nın en büyük kolezyumu titriyordu. Ona o kadar çok altın saçtılar ki, kanla ıslanmış kumlar paraların altında kayboldu. Umurunda değildi.\nAlkış kulaklarında küle dönmüştü; servet, topraktan bile değersizdi. Yalnızca taze kanın sıcaklığı gerçek geliyordu. Yalnızca katliamın bir anlamı vardı.\nÇünkü açlığı, en yalın Ayin’i talep ediyordu:\nGeldim. Gördüm. Katlettim."
+    Text = "Kaç yıl geçerse geçsin, o dönemi asla unutamayacaktı: gladyatörlerin o şanlı, kana bulanmış çağını.\n\"Uvhash...\"\nBaşlangıçta, onun bedenine bir servet ödeyen köle sahibi, kalabalığa adını haykırmak zorunda kalıyordu. Fakat o, rakiplerini katlettikten, çıplak elleriyle onların dumanı tüten bağırsaklarını söküp dişleriyle boğazlarından kana kana içtikten sonra, arenanın kendisi onun unvanlarını haykırmaya başladı.\n\"Vampir\", \"İblis\", \"Arenanın Tiranı\"...\nRakipleri giderek güçlendikçe isimler de çöl kumları gibi değişti: önce titreyen çocuklar, sonra deneyimli savaşçılar, ardından ellerinin altında kemikleri kuru çıra gibi kırılan aç kaplanlar ve aslanlar.\nUvhash için onların son sözleri, cesetlerin etrafında vızıldayan sineklerden farksızdı. Yalvarışlarını hiç hatırlamazdı: \"Ne için savaşıyorsun?\" Yalnızca tek bir şey önemliydi. Tekrarladığı o tek, basit eylem: katliam. Arenada durduğu sürece, oranın taçsız kralıydı.\nVe bu sadelik ona her şeyi bahşetti.\nİnsanlar, Roma'nın en büyük kolezyumu titreyene dek onun adını kükredi. Onu o kadar çok altına boğdular ki kana bulanmış kumlar madeni paraların altında kayboldu. Hiçbiri umurunda değildi.\nTezahüratlar kulaklarında küle dönüştü; zenginlik bir avuç topraktan farksızdı. Yalnızca taze kanın sıcaklığı gerçek hissettiriyordu. Yalnızca katliamın bir anlamı vardı.\nÇünkü açlığı en basit ayini talep ediyordu:\nGeldim. Gördüm. Katlettim."
   },
   Item_91765_Name = {
     Text = "Kanlı Taç"
@@ -21587,7 +22551,7 @@ Saf Vahiy VI]]
     Text = "Agrippa: Solgun Ahit"
   },
   Item_94417_Desc = {
-    Text = "Kaç yıl geçerse geçsin, o dönemi asla unutmayacaktı—ihtişamla ve kanla yıkanmış gladyatör çağını.\n \"Uvhash...\"\nBaşlangıçta, etine servet dökmüş olan köle sahibi hâlâ adını kalabalığa haykırmak zorundaydı. Ama rakiplerini parçalara ayırdıktan, çıplak elleriyle buharı tüten bağırsaklarını söküp çıkardıktan ve dişleriyle boğazlarından kana kana içtikten sonra, arenanın kendisi unvanlarını haykırmaya başladı.\n \"Vampir\", \"Şeytan\", \"Arenanın Zalim Hükümdarı\"...\nİsimler, rakipleri güçlendikçe çöl kumları gibi değişiyordu—önce titreyen Çocuklar, ardından tecrübeli savaşçılar, sonra da kemikleri ellerinin arasında kuru çıra gibi çatırdayan aç kaplanlar ve aslanlar.\nUvhash için onların son sözleri, cesetlerin üzerinde vızıldayan sineklerden bile daha az anlam taşıyordu. \"Ne için savaşıyorsun?\" diye yalvarışlarını hiç hatırlamadı. Yalnızca tek bir şey önemliydi. Tek bir basit eylemi tekrar tekrar gerçekleştirdi: katliam. Arenada durduğu sürece, o arenanın taçsız kralıydı.\nVe bu sadelik ona her şeyi bahşetti.\nİnsanlar adını öyle bir gürültüyle haykırıyordu ki, Roma’nın en büyük kolezyumu titriyordu. Ona o kadar çok altın saçtılar ki, kanla ıslanmış kumlar paraların altında kayboldu. Umurunda değildi.\nAlkış kulaklarında küle dönmüştü; servet, topraktan bile değersizdi. Yalnızca taze kanın sıcaklığı gerçek geliyordu. Yalnızca katliamın bir anlamı vardı.\nÇünkü açlığı, en yalın Ayin’i talep ediyordu:\nGeldim. Gördüm. Katlettim."
+    Text = "Kaç yıl geçerse geçsin, o dönemi asla unutamayacaktı: gladyatörlerin o şanlı, kana bulanmış çağını.\n\"Uvhash...\"\nBaşlangıçta, onun bedenine bir servet ödeyen köle sahibi, kalabalığa adını haykırmak zorunda kalıyordu. Fakat o, rakiplerini katlettikten, çıplak elleriyle onların dumanı tüten bağırsaklarını söküp dişleriyle boğazlarından kana kana içtikten sonra, arenanın kendisi onun unvanlarını haykırmaya başladı.\n\"Vampir\", \"İblis\", \"Arenanın Tiranı\"...\nRakipleri giderek güçlendikçe isimler de çöl kumları gibi değişti: önce titreyen çocuklar, sonra deneyimli savaşçılar, ardından ellerinin altında kemikleri kuru çıra gibi kırılan aç kaplanlar ve aslanlar.\nUvhash için onların son sözleri, cesetlerin etrafında vızıldayan sineklerden farksızdı. Yalvarışlarını hiç hatırlamazdı: \"Ne için savaşıyorsun?\" Yalnızca tek bir şey önemliydi. Tekrarladığı o tek, basit eylem: katliam. Arenada durduğu sürece, oranın taçsız kralıydı.\nVe bu sadelik ona her şeyi bahşetti.\nİnsanlar, Roma'nın en büyük kolezyumu titreyene dek onun adını kükredi. Onu o kadar çok altına boğdular ki kana bulanmış kumlar madeni paraların altında kayboldu. Hiçbiri umurunda değildi.\nTezahüratlar kulaklarında küle dönüştü; zenginlik bir avuç topraktan farksızdı. Yalnızca taze kanın sıcaklığı gerçek hissettiriyordu. Yalnızca katliamın bir anlamı vardı.\nÇünkü açlığı en basit ayini talep ediyordu:\nGeldim. Gördüm. Katlettim."
   },
   Item_94417_Name = {
     Text = "Kanlı Taç"
@@ -21611,12 +22575,6 @@ Saf Vahiy VI]]
   Item_94441_StoryDesc = {
     Text = "Yinelenen Mouchette elde edildiğinde dönüştür. Mouchette'in Aydınlanmalarını etkinleştirir."
   },
-  Item_94442_Desc = {
-    Text = "Awakener \"Köken: Ogier\" elde edildikten sonra açılır"
-  },
-  Item_94442_Name = {
-    Text = "Köken Ogier"
-  },
   Item_94443_Desc = {
     Text = "Ölüm Direnci özelliğine sahip Kader Çarkı."
   },
@@ -21627,27 +22585,6 @@ Saf Vahiy VI]]
     Text = "Akıl bir kılavuz ışığı olduğunda, insan hayatın sisini dağıtabilir.\n\nVaktiyle Mouchette böyle sözler işitmişti.\n\nBelki Thoreau Şirketi’nden bir teknisyen, bir sis lambasını debug ederken bu düşünceyi gelişigüzel dile getirmişti?\nYahut Filingen restoranına yaptığı bir ziyaret sırasında, yoldan geçen birinin ağzından dökülen alaycı bir laftı?\n\nMouchette unutmuştu; açıkça hatırladığı tek şey, o sözleri duyduğunda yüzüne yerleşen alışılmış sosyal gülümsemesi ve o gülümsemenin ardına gizlediği alaydı.\n\n“Kılavuz ışık mı?\nHa, ne kadar da demode bir kalıntı.\nArtık insanlar el feneri kullanıyor.”\n\nBunun yalnızca bir metafor olduğunun farkında değildi değil; sadece bu fikre burun kıvırıyordu.\n\nÇünkü bir gün ölecekti.\nVe ölümden sonra, ne akıl, ne sis kalacaktı—bu dünyadan bütünüyle azat olacaktı.\n\nBu makul ve kaçınılmaz bir sonuçtu.\nTek yapması gereken, bu “kaçınılmazlık” gelmeden önceki sürecin tadını çıkarmaktı.\n\nAma kimse ona, “kaçınılmazlığın” da “beklenmedik” olanla karşılaşabileceğini söylememişti.\n\nBenzer bir sis, benzer açmazlar, ama ne sis lambaları vardı, ne soruşturma ekipleri, ne de tanıdık hiçbir şey.\nBaltası dünyadaki canavarları biçebilirdi, ama kendi yalnızlığından ve şaşkınlığından doğan sisi yarıp geçemiyordu.\n\nGeri dönebilir mi?\nGeri dönecek mi?\nNe zaman geri dönecek...\n\nKalbinden birbiri ardına sorular yükseldi, görünmez bir derin su gibi ağır ağır ruhunu yutuyordu.\nTam o anda, zihninde kalan tek düşünce, bütün düşüncelerinin özeti şuydu—\nAklını koru.\n\nDelirme!\nDelirme!\nDelirme!\n\nİster o dünyanın sisiyle, ister bu dünyanın sisiyle, ister kalbinin içindeki sisle yüzleşsin.\n\nBir kez daha geri dönebilmek uğruna."
   },
   Item_94444_Name = {Text = "Mouchette"},
-  Item_94445_Desc = {
-    Text = "Kadim bir iradenin yitmiş şuuru. Mythag, esrarengiz bir ayinle Uyandıranların şuurunu aydınlatır ve Aydınlanmış Uyandıran kalıcı güçlenmeler elde eder.\nYinelenen Köken: Ogier elde edildiğinde dönüştürülür. Köken: Ogier’in Aydınlanmalarını etkinleştirir."
-  },
-  Item_94445_Name = {
-    Text = "Parça: Genesis: Ogier"
-  },
-  Item_94445_StoryDesc = {
-    Text = "Yinelenen Köken: Ogier elde edildiğinde dönüştür. Köken: Ogier'in Aydınlanmalarını etkinleştirir."
-  },
-  Item_94446_Name = {
-    Text = "Köken: Ogier"
-  },
-  Item_94447_Desc = {
-    Text = "Krit. Oran özelliğine sahip Kader Çarkı."
-  },
-  Item_94447_Name = {
-    Text = "Gölge Gibi Geçip Giden Günler"
-  },
-  Item_94447_StoryDesc = {
-    Text = "İsimsiz bir veba kasabaları ve köyleri yuttu, savaş kışkırtıcıları kargaşanın ortasında özgürce katliam yaptı ve demir ile kanın senfonisi çılgınlığa döndü.\nKorkudan, ya da korkuyu sömürerek.\nKorku görünmez bir düşmandır, kadim bir düşman, ölümcül bir düşman.\nO, layık olmayan bir şövalyeydi — korkuya yenik düşmüştü.\n\nYine de bir zamanlar tökezlemeden edilen yemin hâlâ kulaklarında yankılanıyordu, yıldan yıla, çoktan hiçliğe dönmüş bir vatanın üzerinden geçerek.\n\"Zayıflara merhamet göstereceğim, güçlülerin karşısında cesur olacağım.\"\nGece, kötülük yapanların ayak izlerini örttü, çığlık ve ağlama selleri sokakları ve ara yolları boğdu, kalabalıklar paniğe kapılmış bir koyun sürüsü gibiydi.\n\"Kötülere karşı çekinmeden duracağım, savaşamayanlar için savaşacağım.\"\nKanla lekelenmiş mızrak uçları, pasa yenik düşmüş gümüş kalkanlar, gölge memnuniyetle güldü, bir karga sürüsü tepede daireler çizdi, gözbebeklerinde şeytani bir parıltı titredi.\n\"Yardıma ihtiyacı olanlara yardım edeceğim.\"\n\"O o, geldi.\" İnsanlar fısıltıyla mırıldandı, korku yüzlerini çarpıtmıştı, \"İçi boş canavar, intikam arayan heyula, ölümün derinliklerinden geri döndü, düşmanlarını kinin kara bataklığına çekmeye.\"\nO oydu. Unutmamıştı — hiç unutmamıştı.\n\nNeden ısrar etmeli? Eğer sonunda her şey yok olmak zorundaysa, şan ve inanç bile.\nNeden geri çekilmeli? Kader ne kadar alay etse de, yalnızca eğilip boyun eğmek kalıyorsa.\nSadece sadakate sadık kalmak, adanmışlığa adanmak için mi?\nDükalığın son şövalyesi boşuna sordu, ruhu parçalanmış bedeni kadar ıssızdı, korkunun sürüp giden pisliği dizginsizce akıyor, bir yıkım okyanusunda birleşiyordu.\nYine de içi boş göğüs sessiz kaldı ve kayıp cevap hâlâ hiçbir yerde bulunamıyordu."
-  },
   Item_94448_Desc = {
     Text = "Kuşananın \"Exalt\" ve \"Av\" ile verdiği Temel Hasar’ı artırır ve Darbe kartlarının kullanımıyla kuşananın Darbe ile verdiği Hasar’ı sürekli olarak güçlendirir."
   },
@@ -21656,15 +22593,6 @@ Saf Vahiy VI]]
   },
   Item_94448_StoryDesc = {
     Text = "“Bir dünya sonuna doğru sürüklenirken ne tür bir eğlence doğar acaba?”\n\nMouchette bunu bilmiyordu, ama dört gözle bekliyordu.\n\nBu beklenti, öncekilerden farklıydı; bu kez mesele sadece birtakım Kadim Canavarlar ile biraz eğlenmek değildi, tüm bir dünyanın ölçeğinde yürütülen bir araştırma ve soruşturmadan ibaretti. Ve bu araştırma ile soruşturmanın özünde tek bir kişi vardı—\n Mythag’ın Koruyucusu.\n\n“Bu dünyayı kurtaracağım...”\n\n“Bu dünya asla çöküşle sonlanan bir kadere sürüklenmeyecek...”\n\nBir dünyayı sırtlanan, idealler taşıyan o kişi böyle bir söz vermişti. Buna karşılık, Mouchette’in etkilenmiş bir ifade takınması gerektiğini biliyordu; bu, insan cemiyetinde yerleşmiş toplumsal bir görgü kuralıydı.\n\nAma artık numara yapmak istemiyordu, dahası, Koruyucu’nun @4 ile yüzleşip kendini feda ederek bir dünyayı kurtarmaya çalıştığını gördükten sonra, kozmik bir dehşeti tecrübe etmiş birinin karşısında rol yapmaya gerek olmadığını hissetmişti.\n\n“Rol yapmak” insan cemiyetinin oyun kuralıydı—makul ama sıkıcı—oysa evren... evren gerçek ve yalındı—\n ya hayatta kalırsın ya da yok olursun.\n\nBu yüzden, Koruyucu’ya verdiği karşılık da aynı ölçüde sahici ve yalındı.\n\n“Bu dünyanın kurtulup kurtulmayacağını ya da yok olup olmayacağını umursamıyorum... Buna kıyasla, beni asıl meraklandıran sensin.”\n\nMerak ediyorum: İdeallerini gerçekleştirebilecek misin, yoksa onları kovalamaya çalışırken Fitil Yolu’nda çökecek misin.\n\nYine merak ediyorum: Bu dünya senin dileklerine karşılık verecek mi, yoksa kaçınılmaz biçimde Yıkım’a mı sürüklenecek.\n\nSonuç ne olursa olsun, bu görkemli ve nadir bir eğlence biçimi olacak.\n\nO günü daima bekleyeceğim...\n\nGözlerim ve baltamla, bekleyiş içinde.\n2|Düüüt—Düüüt—\n\nDüdüğün sesi yankılanırken, yolcu gemisi Corposant’ın kılavuzluğunda güvenle limana yanaştı.\n\nYolcular iskeleden inerken gülüyor, şapkalarını çıkarıp ona teşekkür ediyor, denizciler ise övgülerini dile getirmek için koşup geliyorlardı.\n\n“Aferin, Corposant. Senin erken uyarın olmasaydı, fırtına tarafından yutulmuştuk.”\n\n“Aynen öyle, senin doğru kılavuzluğun sayesinde denizde kaybolmadık!”\n\nDenizciler gülüyor, omzuna vuruyor, ona başparmaklarını kaldırıyorlardı.\n\nOysa Corposant hiçbir zaman bu kadar yakın sosyal etkileşimlere alışamamıştı; katı ve rasyonel zihninde “iş” ve “görev”in ötesinde bir düşünce yoktu.\n\nBu yüzden, bunu da “iş” ve “görev”in bir parçası olarak görmekten başka çare bulamadı.\n\n“Ben sadece görevimi yaptım. Bir dümenci olarak vazifem sizi sağ salim eve ulaştırmak.”\n\nKibar ama tekdüze bir cevaptı; yine de onu iyi tanıyan denizciler kahkahalar atarak, ona veda edip deniz şarkıları söyleyerek, kollarını birbirlerinin omzuna atmış halde limandan ayrıldılar.\n\n“Nautilus nihayet yelken açabilir. Kalk, Nautilus.”\n\nŞarkılar yavaş yavaş uzaklaştı, Corposant ise kıyıda kaldı, yaklaşan sefer için hazırlık yapıyordu.\n\nDeniz öngörülemezdir, hiçbir dümenci her seferinde zaferi garanti edemez; o da edemez. Ama başarı ihtimalini az da olsa artırmak için sayısız saat harcamaya razıdır.\n\nKontrol, devriye, öğrenme, doğrulama; görünüşe bakılırsa hayatında geriye sadece “iş” kalmıştır.\n\nYine de razıdır, çünkü bütün bunlar o an içindir: Başarılı bir dümen tutuşu, Herkes’i sağ salim eve götürdüğü o an.\n3|Doğduklarından beri, ikizlere kanatlarıyla özgürce uçmalarına asla izin verilmedi.\n\nSırtlarında büyüyen ikinci çift kol, Oğul’un haşmetini sergileyen iki törensel kap gibi duruyor, daima belirli bir duruşu korumaları emrediliyordu.\n\nÇocukluk çağlarında, ikisinden Pollux’tu o kanatları en çok koruyup kollayan; her gün onları tarar, esansiyel yağlarla besler, tüylerin saten gibi parlamasını sağlardı.\n\nYalnız kalabildiği kısa anlardan faydalanarak, gizlice yeni yeni serpilme çağındaki o kanatları çırpar, Castor’un hayret dolu bakışları altında yerden sendeleyerek yükselir, süslü kubbeye dokunmak için elini uzatırdı.\n\nPollux kanatlarını türlü çevik pozlarda dans ettirebilirken, Castor çoğu zaman kendi kanatlarının iki tahta parçası kadar beceriksiz olduğunu hissederdi.\n\nHer gün yatmaya gittikten sonraki gizli vakitlerinde, Castor karanlıkta sessizce Pollux’un zıplayıp döndüğünü, daracık mekânda uçuşu taklit edişini seyrederdi.\n\n“Abimin kanatları ne kadar güzel, ama ben... ben galiba asla uçmayı öğrenemeyeceğim,” diye düşündü Castor.\n\nBu yüzden, kaçış gecesinde, Castor ilk kez akşam esintisinin serinliğini ve hafifliğini kanatlarını kaldırırken hissetti.\n\nDaha usta olan Pollux, beceriksizce uçan kardeşine sıkı sıkı tutunmuş, gökyüzünde kahkahalar atarak, gerçek bir gök kuşu gibi dalış ve dönüş yayları çiziyordu.\n\nCastor başını çevirip baktığında, ay ışığının Pollux’un uzun ve güçlü kanatlarını yaldızladığını, tüylerin arasında göz kamaştırıcı, mavimsi yeşil bir hâle yansıdığını gördü.\n\n“Bu, dünyadaki en güzel şey olmalı; ne olursa olsun, Pollux’u ve o kanatları koruyacağım,” diye geçirdi içinden.\n\nÇok geçmeden, Vahşi Doğa’daki acımasız hayat, Pollux’un kanatlarını canavarların pençeleriyle yaraladı.\n\nYüreği parçalanan Castor, Pollux’un düşmüş tüylerini tek tek yerden topladı, bağrına bastı ve böyle bir şeyin bir daha asla yaşanmayacağına sessizce yemin etti.\n\nAma bilmediği şey şuydu: Bu tek, yalnız tüy, ileride onun en kıymetli hazinesi, o kanatlara dair elinde kalan son yadigâr olacaktı."
-  },
-  Item_94449_Desc = {
-    Text = "Kullananın \"Taşkınlık\" özelliğiyle sağlanan Kalkan ve Güç miktarını artırır ve \"Savunma\" kullanıldığında daha fazla Kalkan ve Güç sağlar."
-  },
-  Item_94449_Name = {
-    Text = "Köken: Ogier"
-  },
-  Item_94449_StoryDesc = {
-    Text = "\"Çelengi düzgünce tak — bu senin şövalyelik töreni, sevgili küçük şövalyem.\"\nPapatyalar çayırları kapladığında, nöbet tutma bahanesiyle genç çocuğu yanlarına alıp buralarda dolaşan boş vakitli askerler her zaman olurdu.\nAkitanya Dükalığı'nın en sıradan çiçeklerinden örülmüş bir süs, altın saçların üzerine nazikçe konuldu.\n\"Efendim, belki… antrenman yapmalıyız?\"\nÇocuk bunu söyledi, yine de uslu uslu beyaz çiçek çelengini düzeltti.\nHer zaman ışıkla yıkanan bu narin bitkiler, çocuğun anavatanında umudun simgesiydi.\n\nGözlerini tekrar açtığında, o parlak ve canlı imgeler kaybolmuştu.\nSavaş atları çığlık atıyor, düşmanlar küçümseyerek ilerliyordu ve binlerce askerin ortasında o yalnız başına duruyordu.\nSonra, o rahatsız edici gürültü aniden kesildi —\nKara bir dalga ruhuna aktı.\nArdından geldi mızrağın ete saplanmasının yırtıcı sesi, kanın fışkırması, düşmanların feryadı.\nO yüzlerdeki alay ifadesi iz bırakmadan silindi, yerini bunaltıcı bir korku ve geri çekilme aldı.\nVe çocuk yalnızca mekanik bir şekilde elini kaldırdı — vur, geri çek, tekrar kaldır.\nSon asker düşene kadar.\nToz ve duman sayısız yüzü yuttu, fatihlerin ve mağlupların kalıntıları yerde üst üste yığıldı, birbirinden ayırt edilemez hâlde.\n\nBir gölge omurgasına dolandı, alay ederek fısıldadı: \"Devam et. Mızrağını bırak, sadece bir kez daha.\"\n\"Koruyucu ile yıkıcı arasında her zaman yalnızca ince bir çizgi olmuştur. Şimdi, seçimini yaptın.\"\n\nKaranlık gökyüzünü örttü, kan toprağı ıslattı.\nUzaktaki kırsala baktı — yalnızca bir kısa gecede, orası sonsuza dek eski renklerini yitirmişti.\nRüzgar çocuğun elbisesinin eteklerini kaldırdı ve bir şekilde hayatta kalmış o çimen parçasının üzerinden geçti.\nSessiz gecede, şeytanların bile bilmediği bir köşede, gözlerinin derinliklerinde hâlâ neredeyse seçilemeyen saf beyaz bir iz kalmıştı.\nBu topraklardaki son papatyaydı, kimsenin aldırmadığı bir yerde sessizce büyüyordu.\nKırmızıya bulanmış, sapı bükülmüş olsa da henüz düşmemişti."
   },
   Item_94559_Desc = {
     Text = "Bu Müfreze kaydedildikten sonra, Müfreze becerisi \"Yırtıcı Kararlılık\"ı seçebilirsin.\n\nBurası Mythag’ın savaşçılarına yemin ettiği Vaat Edilmiş Topraklar—kavanozların balla taştığı, dolapların etin ağırlığıyla inlediği diyar.\nHiçbir güç yiğitlerin yolunu kesemez; hakları olanı, er geç sahiplenirler."
@@ -21676,7 +22604,7 @@ Saf Vahiy VI]]
     Text = "Burası Mythag’ın savaşçılarına yemin ettiği Vaat Edilmiş Topraklar—kavanozların balla taştığı, dolapların etin ağırlığıyla inlediği diyar.\nHiçbir güç yiğitlerin yolunu kesemez; hakları olanı, er geç sahiplenirler."
   },
   Item_94660_Desc = {
-    Text = "<Available:\"Ruhani Yeniden Doğuş\" kostümünü elde ettikten sonra açılır.\n\"Her zihin aynı bilgelik ve talihle kutsanmış değildir.\">"
+    Text = "\"Ruhani Yeniden Doğuş\" kostümünü elde ettikten sonra açılır.\n\"Her zihin aynı bilgelik ve talihle kutsanmış değildir.\""
   },
   Item_94660_Name = {
     Text = "Bebek: Ruhani Yeniden Doğuş"
@@ -21745,13 +22673,13 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95107_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95108_Desc = {
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95108_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95109_Desc = {
     Text = "Altın, parlak mermiler. Genellikle servetle ilgili komisyonları işaretlemek için kullanılır. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
@@ -21769,7 +22697,7 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95110_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95111_Desc = {
     Text = "Altın, parlak mermiler. Genellikle servetle ilgili komisyonları işaretlemek için kullanılır. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
@@ -21811,13 +22739,13 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95117_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95118_Desc = {
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95118_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95119_Desc = {
     Text = "Gri gölge bu mühimmatı sıkıca sarar; görünüşü kaçınılmaz kanı ve ölümü simgeler. Bazı ödüllerle takas etmek için onu Kathigu-Ra’ya teslim et."
@@ -21877,13 +22805,13 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95127_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95128_Desc = {
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95128_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95129_Desc = {
     Text = "Altın, parlak mermiler. Genellikle servetle ilgili komisyonları işaretlemek için kullanılır. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
@@ -21919,19 +22847,19 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95133_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95134_Desc = {
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95134_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95135_Desc = {
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95135_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95136_Desc = {
     Text = "Altın, parlak mermiler. Genellikle servetle ilgili komisyonları işaretlemek için kullanılır. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
@@ -21955,7 +22883,7 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95139_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_9513_Desc = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
@@ -21982,7 +22910,7 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95142_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95143_Desc = {
     Text = "Gri bir gölge bu mühimmatı sıkıca sarar; görünüşü kaçınılmaz kan ve ölümü simgeler. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
@@ -22018,13 +22946,13 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95148_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95149_Desc = {
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95149_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_9514_Desc = {
     Text = "Hizmetçinin kehribar gözleri, artık dile getiremediği bin sessiz, güzel dileği saklar.\nÖlümü Aldat\nHP Yenile\nArithmetica stresini azalt"
@@ -22034,7 +22962,7 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95150_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95151_Desc = {
     Text = "Altın, parlak mermiler. Genellikle servetle ilgili komisyonları işaretlemek için kullanılır. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
@@ -22052,7 +22980,7 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95153_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95154_Desc = {
     Text = "Gri bir gölge bu mühimmatı sıkıca sarar; görünüşü kaçınılmaz kan ve ölümü simgeler. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
@@ -22082,13 +23010,13 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95158_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95159_Desc = {
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95159_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_9515_Desc = {
     Text = "Yalnızca geliştirici testi için SR silahı"
@@ -22103,7 +23031,7 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95160_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95161_Desc = {
     Text = "Gri bir gölge bu mühimmatı sıkıca sarar; görünüşü kaçınılmaz kan ve ölümü simgeler. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
@@ -22115,7 +23043,7 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95162_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95163_Desc = {
     Text = "Gri bir gölge bu mühimmatı sıkıca sarar; görünüşü kaçınılmaz kan ve ölümü simgeler. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
@@ -22145,7 +23073,7 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95167_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95168_Desc = {
     Text = "Altın, parlak mermiler. Genellikle servetle ilgili komisyonları işaretlemek için kullanılır. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
@@ -22157,7 +23085,7 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra’yı temsil eden kehribar mermi; namludan çıkarken ona eşlik eden azgın alevler savaş alanına iner. Bazı ödüller kazanmak için onu Kathigu-Ra’ya teslim et."
   },
   Item_95169_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_9516_Desc = {
     Text = "Krit. Hasar özelliğine sahip Kader Çarkı."
@@ -22184,19 +23112,19 @@ Saf Vahiy VI]]
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95172_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95173_Desc = {
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95173_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95174_Desc = {
     Text = "Kathigu-Ra'nın imzası olan kehribar renkli mermiler. Şiddetli alevler, mermiler savaş alanına ulaşırken onlara eşlik eder. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
   },
   Item_95174_Name = {
-    Text = "Savaşın\"Mührü\""
+    Text = "\"Seal\" of War"
   },
   Item_95175_Desc = {
     Text = "Altın, parlak mermiler. Genellikle servetle ilgili komisyonları işaretlemek için kullanılır. Bazı ödüller karşılığında Kathigu-Ra'ya teslim edin.\n\nEn az {s1} düşer"
@@ -22864,7 +23792,7 @@ Saf Vahiy VI]]
     Text = "Dön, sonra unut—onun hayatının bütünü bundan ibaret."
   },
   Item_95700_Desc = {
-    Text = "<Available:\"Ölümsüzlerin Estetiği\" etkinliğinde başarı ödülü.>\n<Memory:\"Ölümün güzelliğine bak—dingin ve ebedî.\">"
+    Text = "\"Ölümsüzlerin Estetiği\" etkinliğinde başarı ödülü.\n\"Ölümün güzelliğine bak—dingin ve ebedî.\""
   },
   Item_95700_Name = {
     Text = "Gümüş Anahtar Adına: Doresain"
@@ -22901,7 +23829,7 @@ Saf Vahiy VI]]
   },
   Item_9570_Name = {Text = "Son Dize"},
   Item_9570_StoryDesc = {
-    Text = "Serayı açtığında, ateş çoktan bütün bahçeyi yutmuş, alevler tam önüne kadar gelmişti.\nSeranın kapısı dışarıdan Kilitliydi, havayı yoğun bir alkol ve yağ kokusu dolduruyordu. Colette’in adını kısılmış sesine, dumanla yırtılmış boğazına rağmen avaz avaz haykırdı; ona karşılık veren tek şey alevlerin uğultusuydu.\nRahatlama hissetti. Neyse ki Colette dışarı çıkmıştı; yoksa bu kadar büyük bir yangında o da tehlikede olurdu.\nHüzün hissetti. Hayatının son anlarında, en yakın arkadaşını son bir kez bile göremeyecekti. Colette geri dönüp yanmış bahçeyi ve onu gördüğünde, mutlaka çok üzülecekti, değil mi?\nPişmanlık hissetti. Hayatları yeni yeni düzelmeye başlamıştı, ama bu yangın her şeye son verecekti.\nYanıyor. Ev yanıyor. Gökyüzü yanıyor. Yapraklar yanıyor. Taç yaprakları yanıyor. Bahçede yaşanan sahneler gözlerinin önünden akıp geçiyor: onu bahçeye getirdiği an, ona bir gül uzattığı an, gün boyu çalışmanın ardından ona yumuşacık ekmek getirdiği an. Birlikte şakalaştılar, koştular, dingin güneş ışığının altında uzanıp bir gün Kontes’in odasına taşınacakları günü hayal ettiler.\nYanıyor. Geçmiş yanıyor. Gelecek yanıyor. Bahçe, tüm hikâyeleri ve duygularıyla birlikte alev alev yanıyor.\nGözyaşları yüzünden süzülüp, kavurucu alevlerin altında hızla yok oldu.\nGüzellik hissetti. Şiirde, acı ve pişmanlık güzeldir. Etrafına bakındı ve alevlerce neredeyse tamamen yutulmuş kâğıt ve kalemi buldu.\nŞükran, sevgi, kopamayış, Lütuf, güzellik. Bu en güzel her şeyi Colette’e bırakmak istedi.\n“...Colette’e. Horla, ateşin içinde.”\nŞiirin sonunda, son imzasını attı.\nYüz metre ötede, bahçenin karşısındaki yolda Colette bir şeyler hissetmiş gibi irkildi. Başını kaldırdı, şiddetli alevler yüzüne yansıyordu.\nGözyaşları yüzünden süzülüp, kavurucu alevlerin altında hızla yok oldu."
+    Text = "Seralarda gözlerini açtığında yangın tüm bahçeyi çoktan sarmış, tam önüne kadar gelmişti.\nSeranın kapısı dışarıdan kilitliydi; havayı keskin bir alkol ve yağ kokusu doldurmuştu. Dumandan sesi kısılana dek avazı çıktığı kadar Colette'in adını haykırdı; ona cevap veren tek şey alevlerin kükreyişi oldu.\nİçi rahatladı. Neyse ki Colette dışarı çıkmıştı; aksi takdirde böylesine büyük bir yangında o da tehlikede olurdu.\nHüzünlendi. Hayatının son anlarında en yakın arkadaşını son bir kez göremiyordu. Colette geri dönüp küle dönmüş bahçeyi ve kendisini gördüğünde şüphesiz çok üzülecekti, değil mi?\nPişmanlık duydu. Hayatları tam da daha iyiye gidiyordu ama bu yangın her şeye son verecekti.\nYanıyor. Ev yanıyor. Gökyüzü yanıyor. Yapraklar yanıyor. Çiçek yaprakları yanıyor. Bahçede yaşanan sahneler gözlerinin önünden akıp geçiyordu: Onu bahçeye getirmişti, ona bir gül uzatmıştı, bir günlük meşakkatin ardından ona yumuşak ekmek getirmişti. Şakalaşmış, birbirlerini kovalamış, huzurlu güneş ışığının altında uzanarak Kontes'in odasına taşınacakları günün hayalini kurmuşlardı.\nYanıyor. Geçmiş yanıyor. Gelecek yanıyor. Bahçe; tüm hikâyeleri ve duygularıyla birlikte cayır cayır yanıyor.\nYanaklarından süzülen gözyaşları, kavurucu alevlerin altında çabucak yok oldu.\nGüzelliği hissetti. Şiirde acı ve pişmanlık güzeldir. Etrafına bakındı ve alevlerin neredeyse tamamen yuttuğu kâğıt ile kalemi buldu.\nMinnet, sevgi, ayrılma hüznü, lütuf, güzellik. Bu en güzel her şeyi Colette'e bırakmak istiyordu.\n\"...Colette'e. Horla, ateşler içinde.\"\nŞiirin sonuna son imzasını attı.\nYüz metre ötede, bahçenin karşısındaki yolda Colette bir şey hissetmiş gibiydi. Başını kaldırdı, azgın alevler yüzüne yansıyordu.\nYanaklarından süzülen gözyaşları, kavurucu alevlerin altında çabucak yok oldu."
   },
   Item_9571_Desc = {
     Text = "Sözde, Cambrian Vadisi’ne düşen bir göktaşının kalıntıları.\nEsrarengiz morumsu bir Parıltı yayan tuhaf bir mineral.\nUltra Diyar Uyandırıcılarının yeteneklerini güçlendirmek için kullanılan bir malzeme."
@@ -22966,7 +23894,7 @@ Saf Vahiy VI]]
     Text = "Örtülü Doğuş"
   },
   Item_9581_StoryDesc = {
-    Text = "Anne. Anne.\nMurphy onunla ilgili anılarının çoğunu yitirmiştir.\nSöylenene göre, ölmekte olan annesi, boğazında kan tıkanırken onu korumuştur.\nSonra insanlar öne atılıp onları hoyratça ayırmışlardır.\nO anda Murphy annesinin yüzünü görmüştür. O yüz çılgına dönmüş, ama çok güzeldir.\nHatırlamaya başladıktan sonra, onun yeni bir “anne”si olmuştur.\nNazik ve temkinli, Murphy’nin tüm mantıksız isteklerini yerine getirirken ne fazla yakın ne fazla uzak bir mesafeyi koruyan biri.\nMurphy, ilişkilerinin Miryam’ın değişmeyen ifadesi gibi sonsuza dek böyle süreceğini sanırken, karanlık Taht’ın üzerine yüksekçe kaldırılmış ve düşlerinde parıldayan “Yumurta”yı görmüştür.\nKaranlık gecede, bir göz ya da yıldız gibi ışıldamaktadır. Eterik ezgiler mabedi sarmıştır:\n<Italic:Kızının @1’nden, Tanrı @1 iner...>\nOna, hem onunla ilgili hem de ondan bağımsız büyük bir görev verilmiştir: Tanrı’yı yeniden hayata döndürecek anne olmak.\nNe tuhaf. Hâlâ bir annenin ne olduğunu, bir kızın ne olduğunu bilmezken “anne” olmayı öğrenmeye başlamalıdır.\nMurphy o çılgın, güzel yüzü ve dilindeki tatlı ama acı tadı hatırladı.\nO güzel insan, benim böylece mezara yuvarlanmamı istemez, değil mi?"
+    Text = "Anne. Anne.\nMurphy ona dair anılarının çoğunu kaybetti.\nÖlmekte olan annesinin, boğazında kan düğümlenirken onu koruduğu söylenir.\nSonra insanlar öne atılıp onları kabaca birbirinden ayırdı.\nO anda Murphy annesinin yüzünü gördü. O yüz çılgına dönmüştü ama çok güzeldi.\nBir şeyleri hatırlamaya başladıktan sonra, yeni bir \"anne\"si oldu.\nNazik ve temkinliydi; Murphy'nin tüm makul olmayan isteklerini yerine getirirken ne çok uzak ne de çok yakın bir mesafeyi korurdu.\nTam da Murphy, Miryam'ın hiç değişmeyen ifadesi gibi ilişkilerinin sonsuza dek böyle süreceğini düşünürken, karanlık Taht'ın üzerine kaldırıldı ve rüyalarında parıldayan \"Yumurta\"yı gördü.\nKaranlık gecede bir göz ya da bir yıldız gibi parıldıyordu. Ruhani şarkılar sığınağı sarmıştı:\n<Italic:Kızının @1 içinden, Tanrı iner @1...>\nKendisine, hem onunla ilgili hem de onunla ilgisiz ulu bir görev verildi: Tanrı'yı yeniden hayata döndüren anne olmak.\nNe tuhaf. Bir annenin ne olduğunu, bir kız evladın ne olduğunu hâlâ anlamış değil ama bir \"anne\" olmayı öğrenmeye başlamak zorunda.\nMurphy o çılgına dönmüş, güzel yüzü ve dilindeki o tatlı ama acı tadı hatırladı.\nO güzel insan bu şekilde mezara girmemi istemezdi, değil mi?"
   },
   Item_9582_Desc = {
     Text = "Ana istatistik, Anahtar Parıltısı Yenilenme Seviyesi, Aliemus Dolum Seviyesi, Diyar Ustalığı veya Mühür Hasadı arasından rastgele seçilir."
@@ -23027,7 +23955,7 @@ Saf Vahiy VI]]
     Text = "Çürümenin Armağanı"
   },
   Item_9589_StoryDesc = {
-    Text = "“İnsanlar gelgitle doğar, çekilmesiyle ölür.”\nBu, Nymphaea’nın memleketinde kuşaktan kuşağa aktarılan bir efsanedir.\n\nSevada’nın kasabalıları ölümden korkmaz; onlar için hayatın filizlenip solması, tıpkı gelgitin yükselip alçalması gibi, doğanın bir parçasıdır.\nMavi gökyüzünü, okyanusu, martı sürülerini ve sabah güneşinde açan calla zambaklarını severler.\nBuhardan, demir raylardan ve insan müdahalesinin izini fazlaca taşıyan her şeyden nefret ederler—hayata doğrudan müdahale de bu nefretin içindedir.\nBirinin hayatını kısaltmak, Sevadalıların gözünde kabul edilemezdir.\n\nNymphaea tipik bir Sevadalı değildir.\nÖrneğin, her zaman gemi enkazlarının havasına çekilir.\nÖlü bir gemi enkazı sayısız canlının yuvasıdır: balıklar, su bitkileri, türlü kabuklular...\nBurada hayat ve ölüm gizemli ve kutsal bir biçimde iç içe geçer.\nNymphaea, sanki son derece görkemli bir katedrale adım atar gibi, sükûnetle enkaza yaklaşır.\n\nBabası onu dinlenmesi için gezilere götürdüğü yıllarda, Nymphaea beş perdelik bir oyun izlemişti.\nO oyunun içeriği hafızasından çoktan silinmiştir; galiba kadim bir imparatorun hayatını anlatıyordu.\nİmparator, kuzeye ve güneye seferlerle dolu, karmakarışık bir hayat sürmüş, sonunda utanç verici bir komployla can vermişti.\nNymphaea bir cümleyi hatırlar:\n<Italic:Korkaklar, ölümlerinden önce birçok kez ölür; yiğitler ölümü yalnızca bir kez tadar.>\n\nYıllar sonra, Nymphaea soğuk deniz suyuna adım attığında, içini kavuran yaşama özlemiyle kıvranırken, o cümle zihninde süzülür:\n“Yiğitler ölümü yalnızca bir kez tadar...”\nBöylece gözyaşlarını siler, anne babasına son bir kez veda eder ve kalbindeki gemi enkazına doğru yürümeyi sürdürür.\nKendi savaşçısı olacaktır."
+    Text = "\"İnsanlar gelgitle doğar, çekilmesiyle ölür.\"\nBu, Nymphaea’nın memleketinde kuşaktan kuşağa aktarılan bir efsanedir.\n\nSevada’nın kasabalıları ölümden korkmaz; onlar için hayatın filizlenip solması, tıpkı gelgitin yükselip alçalması gibi, doğanın bir parçasıdır.\nMavi gökyüzünü, okyanusu, martı sürülerini ve sabah güneşinde açan calla zambaklarını severler.\nBuhardan, demir raylardan ve insan müdahalesinin izini fazlaca taşıyan her şeyden nefret ederler—hayata doğrudan müdahale de bu nefretin içindedir.\nBirinin hayatını kısaltmak, Sevadalıların gözünde kabul edilemezdir.\n\nNymphaea tipik bir Sevadalı değildir.\nÖrneğin, her zaman gemi enkazlarının havasına çekilir.\nÖlü bir gemi enkazı sayısız canlının yuvasıdır: balıklar, su bitkileri, türlü kabuklular...\nBurada hayat ve ölüm gizemli ve kutsal bir biçimde iç içe geçer.\nNymphaea, sanki son derece görkemli bir katedrale adım atar gibi, sükûnetle enkaza yaklaşır.\n\nBabası onu dinlenmesi için gezilere götürdüğü yıllarda, Nymphaea beş perdelik bir oyun izlemişti.\nO oyunun içeriği hafızasından çoktan silinmiştir; galiba kadim bir imparatorun hayatını anlatıyordu.\nİmparator, kuzeye ve güneye seferlerle dolu, karmakarışık bir hayat sürmüş, sonunda utanç verici bir komployla can vermişti.\nNymphaea bir cümleyi hatırlar:\n<Italic:Korkaklar, ölümlerinden önce birçok kez ölür; yiğitler ölümü yalnızca bir kez tadar.>\n\nYıllar sonra, Nymphaea soğuk deniz suyuna adım attığında, içini kavuran yaşama özlemiyle kıvranırken, o cümle zihninde süzülür:\n \"Yiğitler ölümü yalnızca bir kez tadar...\"\nBöylece gözyaşlarını siler, anne babasına son bir kez veda eder ve kalbindeki gemi enkazına doğru yürümeyi sürdürür.\nKendi savaşçısı olacaktır."
   },
   Item_9590_Name = {
     Text = "Francis'in Notları"
@@ -23408,7 +24336,7 @@ Saf Vahiy VI]]
     Text = "Tanrı Kralın İlahisi"
   },
   Item_9644_StoryDesc = {
-    Text = "Her şeyi bilen kral odur, Lemuria’nın yüce hükümdarı.\nLapis lazuli tahtıdır, altın tacı. Asa olarak ruhları taşır ve zirvede dinlenir.\nTanrılara hizmet eden rahipler ona da hizmet eder, önünde diz çökerler,\nsadık tebaası ve mümin kulları.\n\nGeceleri tanrılar ay ışığını gönderir, onu ebedî saraya davet eder,\nruhların sofrasını paylaşır, ona ilahî bilgelik bahşederler.\nSonsuz düşler, ona her şeyin başlangıcını ve zamanın sonunu seyrettirir.\nŞunu öğrenmiştir: Tüm başlangıçlar kaostan doğar; tanrılar uyandı ve karanlıkta yüzen saraylar inşa etti.\nŞunu öğrenmiştir: Zamanın sonu Karanlık’tır ve her şey kaosa geri döner.\n\nKralların kralı, tanrıların sevgilisi,\nKim seninle boy ölçüşebilir?\nKim rüyalarda senin gibi hükmeder, senin haşmetini kuşanır?\nAsil tanrı-kral, genç egemenlik,\nDerin uyu.\nTebaan ve takipçilerin, tanrıların kehanetini geri getirerek dönüşünü sabırla bekleyecek.\nNereidlerin saygıdeğer hükümdarı, uçurumun efendisi,\nAdını çağıralım ve bize koruma bahşet,\nTulu, Tulu."
+    Text = "Her şeyi bilen kraldır o, Lemuria’nın yüce hükümdarı.\n\nLapis lazuli onun tahtıdır, altın tacıdır. Ruhlar asasıdır, ve o zirvede dinlenir.\n\nTanrılara hizmet eden rahipler ona da hizmet eder, önünde diz çökerler,\n\nsadık tebaası ve mümin kulları.\n\n\nGeceleri, tanrılar ay ışığını gönderir, onu ebedi saraya davet eder,\n\norada ruhların sofrasını paylaşır, ona ilahi hikmeti bahşederler.\n\nSonsuz düşler, ona her şeyin başlangıcını ve zamanın sonunu seyrettirir.\n\nŞunu öğrenmiştir: Tüm başlangıçlar kaostan doğar; tanrılar uyandı ve karanlıkta yüzen saraylar inşa etti.\n\nŞunu öğrenmiştir: Zamanın sonu Karanlık’tır, ve her şey kaosa geri döner.\n\n\nKralların kralı, tanrıların sevgilisi,\n\nKim seninle boy ölçüşebilir?\n\nKim rüyalarda senin gibi buyurur, senin haşmetini kuşanır?\n\nAsil tanrı-kral, genç egemenlik,\n\nHuzurla uyu.\n\nTebaan ve takipçilerin, tanrıların kehanetini geri getireceğin Dönüş’ünü sabırla bekleyecek.\n\nSaygıdeğer Nereid hükümdarı, uçurumun efendisi,\n\nİzninle adını çağıralım ve bize koruma bahşet,\n\nTulu, Tulu."
   },
   Item_9645_Desc = {
     Text = "Ana istatistik, Anahtar Parıltısı Yenilenme Seviyesi, Aliemus Dolum Seviyesi, Hasar Güçlendirmesi veya Ölüm Direnci arasından rastgele seçilir."
@@ -23560,6 +24488,9 @@ Saf Vahiy VI]]
   },
   Item_9663_StoryDesc = {
     Text = "Şarkıların arasından gelen bu ziyafetin tadını çıkar."
+  },
+  Item_96640_Desc = {
+    Text = "Duvarcı son günlerde bir kâğıt şemsiye almıştı. Şemsiye, bambu ve gerginliğin bir harikasıydı; Doğu'dan dönen bir Mythag Müfettişi'nin hediyesiydi. Parlak kırmızı tentesi aldatıcı derecede kırılgandı; Duvarcı yağmurun kâğıdı deleceğinden korkmuştu fakat şemsiye sağlam kaldı. O puslu kızıl ışıltının altında durup koku yağı ve yağmur kokusuyla sarmalandığında, zihnindeki gürültüden bir anlığına uzaklaşarak nadir bir dinginlik hissetti.\nMythag sonbahar ziyafetinin davetiyesi geldiğinde Duvarcı, bu şemsiyenin hakkını vermesi gerektiğini biliyordu. Bir zamanlar Londinium'un en iyi tekstil işçisiydi ve Doğu desenleri onun için bir sır olsa da kütüphanedeki az sayıdaki tasvirin iğnesine rehberlik etmesine izin verdi.\nMasa lambasının loş vızıltısı altında elbise şekil aldı: beyaz tül, zarif danteller ve Doğu'nun silüetlerini taklit eden uzun, dökümlü kollar. Şemsiyenin canlılığını yansıtmak için eteğe ve kol astarlarına kızıl bir dokunuş ekledi.\nDuvarcı cansız mankenin üzerindeki kumaşı düzeltirken \"İşte,\" diye fısıldadı. \"Artık bir yere ait.\"\nDantele dokunmak için elini uzattı ama eli donup kaldı, ardından hızla başına gitti.\n\"Kendini böylesine saf bir şeye layık mı sanıyorsun seni pis aptal?\" Duvarcı'nın en derin öz-nefretinden dövülmüş sivri dilli bir kimlik olan eziyetçi, öne fırladı. Çığlıklar atarak, yuvarlanarak ve her yere kan saçarak birbirine dolanıp parçalanırken uzuvları acıyla kıvrandı.\n\"Hahaha, yetmez! Yeterince kırmızı değil! O şemsiye kadar kırmızı olması gerek!\"\nDakikalar—belki de saatler—sonra hafıza kaybı nihayet geçtiğinde Duvarcı yerdeydi. Uzuvları, hatırlayamadığı bir mücadelenin hayali sıcaklığıyla sızlıyordu. Görüşü netleştiğinde korkunç bir manzarayla karşılaştı: Beyaz tülün manşetleri ve etek ucu artık saf değildi. Kendi kanının çılgın, kesik kesik sıçramalarıyla sırılsıklam olmuş ve lekelenmişti.\nDuvarcı elleri şiddetle titreyerek lavaboya koştu. Teninde yaralar açılana kadar ovaladı ama kan kaybolmadı; narin kumaşın üzerinde inatçı, soluk gül rengi lekelere dönüştü.\n\"Ama... ziyafet yarın...\" Kendi ellerinin bile kendisine ihanet etmesine engel olamayan o \"işe yaramaz\" kız için ağlayarak yere yığıldı.\n\"Abla? Hazır mı?\"\nKapı gıcırtıyla açıldı. Jenkin, utangaç Aigis'in elinden tutarak içeri daldı. \"Aigis nasıl yapılacağını öğrenmek istiyor—\"\nÇocuklar duraksadı. Nemli, lekeli elbiseyi ve sahte bir tebessüm takınmaya çalışarak alelacele gözlerini silen Duvarcı'yı gördüler.\nDuvarcı cılız bir sesle yalan söyleyerek, \"Şey... bir şey yok,\" dedi. \"Bir kaza oldu. Başka bir şey giyerim. Bunu... bir dahaki sefere saklarım.\"\nDuvarcı'dan bile daha üzgün görünen Aigis, özenle dikilmiş danteli okşadı. Birden yüzü kızararak endişeyle Duvarcı'nın kolunu çekiştirdi.\nAigis fısıldayarak konuştu, sesinde ani bir kıvılcım parıldadı: \"Buraya gelirken Jenkin ile korulukta bir ressam gördük. Düşen akçaağaç yapraklarını çiziyordu.\" Başını kaldırıp Duvarcı'ya baktı. \"Ondan lekelerin üzerini boyamasını istesek nasıl olur? Bu kırmızı... zaten ormanın rengi. Akçaağaç yaprakları olabilir!\"\nJenkin, küçük odada yankılanan bir \"Dahice!\" nidası kopardı.\nDuvarcı'nın göğsündeki düğüm çözüldü. İki çocuğu da sımsıkı kucakladı, gözyaşları nihayet kederden minnete dönüştü.\nErtesi akşam, düşen korların aydınlattığı bir gökyüzünün altında Duvarcı kampüs yolunda yürüdü. Kırmızı şemsiyeyi yüksekte tutuyordu ve rüzgâr beyaz eteğini havalandırırken, boyanmış akçaağaç yaprakları adeta dans ediyordu."
   },
   Item_96640_Name = {
     Text = "Kızıl Akçaağaç"
@@ -23787,7 +24718,7 @@ Saf Vahiy VI]]
   },
   Item_9693_Name = {Text = "Ruh Kalesi"},
   Item_9693_StoryDesc = {
-    Text = "Mythag’de asla kışkırtmaman gereken kişi, eğer Doll ikinci sıradaysa, elbette Bayan Sylvia’dır.\n\nMythag’deki tek psikolog olarak bu esrarengiz kadın, yalnızca görevlerden Travma almış Müfettişleri teskin etmekle kalmaz, aynı zamanda Uyananların çalkantılı duygularını da yatıştırır.\nUyananlardan korkmaz; aksine, onlarla zihinsel düzlemde yüzleşir—ne kudretli bir figür.\n\nMerakla körüklenmiş ve gereken saygıdan yoksun bazı birinci sınıflar, bir gece geç vakitte Bayan Sylvia’nın kliniğine gizlice sızdılar.\n\nSonra, bilinci yitirdiler.\nErtesi sabah, zonklayan baş ağrılarıyla ama eşi benzeri görülmemiş bir zihin açıklığı içinde kampüs meydanında uyandılar.\n\nCeplerinden düşmüş bir notu birileri yerden aldı:\n\n“Psikolojik danışmanlığa ihtiyacınız varsa, lütfen önceden Bayan Erica’dan randevu alın—\nSylvia”"
+    Text = "Mythag’de asla kışkırtmaman gereken kişi, eğer Doll ikinci sıradaysa, elbette Bayan Sylvia’dır.\n\nMythag’deki tek psikolog olarak bu esrarengiz kadın, yalnızca görevlerden Travma almış Müfettişleri teskin etmekle kalmaz, aynı zamanda Uyananların çalkantılı duygularını da yatıştırır.\nUyananlardan korkmaz; aksine, onlarla zihinsel düzlemde yüzleşir—ne kudretli bir figür.\n\nMerakla körüklenmiş ve gereken saygıdan yoksun bazı birinci sınıflar, bir gece geç vakitte Bayan Sylvia’nın kliniğine gizlice sızdılar.\n\nSonra, bilinci yitirdiler.\nErtesi sabah, zonklayan baş ağrılarıyla ama eşi benzeri görülmemiş bir zihin açıklığı içinde kampüs meydanında uyandılar.\n\nCeplerinden düşmüş bir notu birileri yerden aldı:\n\n \"Psikolojik danışmanlığa ihtiyacınız varsa, lütfen önceden Bayan Erica’dan randevu alın—\nSylvia\""
   },
   Item_9694_Desc = {
     Text = "Artık kimse onu kehânet için kullanmaya cesaret edemez.\nÜzerinden D-balçık damlayan mor bir mücevher.\nUltra Diyar Uyandırıcılarının yeteneklerini güçlendirmek için kullanılan bir malzeme."
@@ -23829,7 +24760,7 @@ Saf Vahiy VI]]
     Text = "Hakikat Işıltısı"
   },
   Item_96986_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_96986_Name = {
     Text = "Sayıklama Işıltısı"
@@ -23847,7 +24778,7 @@ Saf Vahiy VI]]
     Text = "Hakikat Işıltısı"
   },
   Item_96989_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_96989_Name = {
     Text = "Sayıklama Işıltısı"
@@ -23877,13 +24808,13 @@ Saf Vahiy VI]]
     Text = "Düşsel Işıltı"
   },
   Item_96993_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_96993_Name = {
     Text = "Sayıklama Işıltısı"
   },
   Item_96994_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_96994_Name = {
     Text = "Sayıklama Işıltısı"
@@ -23907,7 +24838,7 @@ Saf Vahiy VI]]
     Text = "Düşsel Işıltı"
   },
   Item_96998_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_96998_Name = {
     Text = "Sayıklama Işıltısı"
@@ -23928,7 +24859,7 @@ Saf Vahiy VI]]
     Text = "Düşsel Işıltı"
   },
   Item_97001_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97001_Name = {
     Text = "Sayıklama Işıltısı"
@@ -23940,7 +24871,7 @@ Saf Vahiy VI]]
     Text = "Düşsel Işıltı"
   },
   Item_97003_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97003_Name = {
     Text = "Sayıklama Işıltısı"
@@ -23964,7 +24895,7 @@ Saf Vahiy VI]]
     Text = "Düşsel Işıltı"
   },
   Item_97007_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97007_Name = {
     Text = "Sayıklama Işıltısı"
@@ -23991,19 +24922,19 @@ Saf Vahiy VI]]
     Text = "Şşş... Sır, yumuşak pati yastıklarının içinde saklı."
   },
   Item_97010_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97010_Name = {
     Text = "Sayıklama Işıltısı"
   },
   Item_97011_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97011_Name = {
     Text = "Sayıklama Işıltısı"
   },
   Item_97012_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97012_Name = {
     Text = "Sayıklama Işıltısı"
@@ -24015,7 +24946,7 @@ Saf Vahiy VI]]
     Text = "Hakikat Işıltısı"
   },
   Item_97014_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97014_Name = {
     Text = "Sayıklama Işıltısı"
@@ -24045,7 +24976,7 @@ Saf Vahiy VI]]
     Text = "Düşsel Işıltı"
   },
   Item_97019_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97019_Name = {
     Text = "Sayıklama Işıltısı"
@@ -24063,7 +24994,7 @@ Saf Vahiy VI]]
     Text = "Hakikat Işıltısı"
   },
   Item_97021_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97021_Name = {
     Text = "Sayıklama Işıltısı"
@@ -24087,7 +25018,7 @@ Saf Vahiy VI]]
     Text = "Hakikat Işıltısı"
   },
   Item_97025_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97025_Name = {
     Text = "Sayıklama Işıltısı"
@@ -24135,19 +25066,19 @@ Saf Vahiy VI]]
     Text = "Hakikat Işıltısı"
   },
   Item_97032_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97032_Name = {
     Text = "Sayıklama Işıltısı"
   },
   Item_97033_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97033_Name = {
     Text = "Sayıklama Işıltısı"
   },
   Item_97034_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97034_Name = {
     Text = "Sayıklama Işıltısı"
@@ -24159,7 +25090,7 @@ Saf Vahiy VI]]
     Text = "Düşsel Işıltı"
   },
   Item_97036_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97036_Name = {
     Text = "Sayıklama Işıltısı"
@@ -24177,7 +25108,7 @@ Saf Vahiy VI]]
     Text = "Düşsel Işıltı"
   },
   Item_97039_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97039_Name = {
     Text = "Sayıklama Işıltısı"
@@ -24222,7 +25153,7 @@ Saf Vahiy VI]]
     Text = "Düşsel Işıltı"
   },
   Item_97045_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97045_Name = {
     Text = "Sayıklama Işıltısı"
@@ -24246,7 +25177,7 @@ Saf Vahiy VI]]
     Text = "Düşsel Işıltı"
   },
   Item_97049_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97049_Name = {
     Text = "Sayıklama Işıltısı"
@@ -24285,7 +25216,7 @@ Saf Vahiy VI]]
     Text = "Hakikat Işıltısı"
   },
   Item_97054_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97054_Name = {
     Text = "Sayıklama Işıltısı"
@@ -24297,7 +25228,7 @@ Saf Vahiy VI]]
     Text = "Hakikat Işıltısı"
   },
   Item_97056_Desc = {
-    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az {s1} düşer"
+    Text = "Pickman'ın toplu olarak satın aldığı bir pigment. Ruhu çılgınlıkla yazmak için.\n\nEn az {s1} düşer\n\nEn az  düşer"
   },
   Item_97056_Name = {
     Text = "Sayıklama Işıltısı"
@@ -24503,7 +25434,7 @@ Yeniden Evrim VI]]
     Text = "Yinelenen bir Horla elde edildiğinde dönüştür. Horla'nın Aydınlanmalarını etkinleştirir."
   },
   Item_97283_Desc = {
-    Text = "<Available:\"Unutmabana'ya\" kostümünü elde ettikten sonra açılır.\n\"Benimle dans eder misin?\">"
+    Text = "\"Unutmabana'ya\" kostümünü elde ettikten sonra açılır.\n\"Benimle dans eder misin?\""
   },
   Item_97283_Name = {
     Text = "Doresain: Unutma Beni"
@@ -24667,7 +25598,7 @@ Yeniden Evrim VI]]
     Text = "Ders Kaydı #25"
   },
   Item_97362_Desc = {
-    Text = "“Ah, gel de seni biraz ısıtayım, küçük fidan…”"
+    Text = "\"Ah, gel de seni biraz ısıtayım, küçük fidan...\""
   },
   Item_97362_EmojiName = {Text = "Sarıl"},
   Item_97362_Name = {
@@ -24689,7 +25620,7 @@ Yeniden Evrim VI]]
     Text = "Love U: Celeste"
   },
   Item_97364_Name = {
-    Text = "Love U: Celeste"
+    Text = "Celeste-Seni Seviyorum"
   },
   Item_97365_Desc = {
     Text = "\"Beni dinle. Sarkaca bak, evet, aynen böyle—3, 2, 1...\""
@@ -24803,7 +25734,7 @@ Yeniden Evrim VI]]
     Text = "Love U: Sorel"
   },
   Item_97375_Name = {
-    Text = "Love U: Sorel"
+    Text = "Sorel-Seni Seviyorum"
   },
   Item_97375_StoryDesc = {
     Text = "Traphase - Sezon 24"
@@ -24882,7 +25813,7 @@ Yeniden Evrim VI]]
     Text = "Ders Kaydı #24"
   },
   Item_97384_Desc = {
-    Text = "“İçecek karıştırmak bir sanattır.”"
+    Text = "\"İçecek karıştırmak bir sanattır.\""
   },
   Item_97384_EmojiName = {Text = "Zarif"},
   Item_97384_Name = {
@@ -25058,7 +25989,7 @@ Paradoks VI]]
     Text = "Love U: Ramona"
   },
   Item_97401_Name = {
-    Text = "Love U: Ramona"
+    Text = "Ramona-Seni Seviyorum"
   },
   Item_97401_StoryDesc = {
     Text = "Traphase - Sezon 25"
@@ -25117,7 +26048,7 @@ Paradoks VI]]
     Text = "Love U: Salvador"
   },
   Item_97407_Name = {
-    Text = "Love U: Salvador"
+    Text = "Salvador-Seni Seviyorum"
   },
   Item_97407_StoryDesc = {
     Text = "Traphase - Sezon 25"
@@ -25204,7 +26135,7 @@ Paradoks VI]]
     Text = "Liz-Seni Seviyorum"
   },
   Item_97417_Desc = {
-    Text = "“Izgara balık, nefis.”"
+    Text = "\"Izgara balık, nefis.\""
   },
   Item_97417_EmojiName = {Text = "Kaytar"},
   Item_97417_Name = {
@@ -25246,9 +26177,7 @@ Paradoks VI]]
   Item_97420_Desc = {
     Text = "\"...Uhhh, böyle mi?\""
   },
-  Item_97420_EmojiName = {
-    Text = "Başparmak Yukarı"
-  },
+  Item_97420_EmojiName = {Text = "Başparmak"},
   Item_97420_Name = {
     Text = "Castor-Başparmak"
   },
@@ -25957,31 +26886,31 @@ Organik Form VI]]
     Text = "Şanslı Şeker"
   },
   Item_97775_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1800 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97775_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97776_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 2520 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97776_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97777_Desc = {
-    Text = "Mythag’ın Uyananlarının ortak bilinçdışı, anılar okyanusundan çağrılmış bu sahil özel kabuklarını kıyıya vurur; her biri benzersizdir ve düşlerde paramparça olmuş güzel anıları saklar.\n\nEn az 2340 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97777_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97778_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1800 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97778_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97779_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 2142 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97779_Name = {
     Text = "Sahil Özel Kabukları"
@@ -25996,55 +26925,55 @@ Organik Form VI]]
     Text = "Yinelenen bir Salvador elde edildiğinde dönüştür. Salvador'un Aydınlanmalarını etkinleştirir."
   },
   Item_97780_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1800 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97780_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97781_Desc = {
-    Text = "Mythag’ın Uyananlarının ortak bilinçdışı, anılar okyanusundan çağrılmış bu sahil özel kabuklarını kıyıya vurur; her biri benzersizdir ve düşlerde paramparça olmuş güzel anıları saklar.\n\nEn az 1620 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97781_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97782_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 2259 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97782_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97783_Desc = {
-    Text = "Mythag’ın Uyananlarının ortak bilinçdışı, anılar okyanusundan çağrılmış bu sahil özel kabuklarını kıyıya vurur; her biri benzersizdir ve düşlerde paramparça olmuş güzel anıları saklar.\n\nEn az 1557 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97783_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97784_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1440 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97784_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97785_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1485 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97785_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97786_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1656 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97786_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97787_Desc = {
-    Text = "Mythag’ın Uyananlarının ortak bilinçdışı, anılar okyanusundan çağrılmış bu sahil özel kabuklarını kıyıya vurur; her biri benzersizdir ve düşlerde paramparça olmuş güzel anıları saklar.\n\nEn az 1350 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97787_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97788_Desc = {
-    Text = "Mythag’ın Uyananlarının ortak bilinçdışı, anılar okyanusundan çağrılmış bu sahil özel kabuklarını kıyıya vurur; her biri benzersizdir ve düşlerde paramparça olmuş güzel anıları saklar.\n\nEn az 1890 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97788_Name = {
     Text = "Sahil Özel Kabukları"
@@ -26062,61 +26991,61 @@ Organik Form VI]]
     Text = "Ebon Shackles"
   },
   Item_97790_Desc = {
-    Text = "Mythag’ın Uyananlarının ortak bilinçdışı, anılar okyanusundan çağrılmış bu sahil özel kabuklarını kıyıya vurur; her biri benzersizdir ve düşlerde paramparça olmuş güzel anıları saklar.\n\nEn az 2304 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97790_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97791_Desc = {
-    Text = "Mythag’ın Uyananlarının ortak bilinçdışı, anılar okyanusundan çağrılmış bu sahil özel kabuklarını kıyıya vurur; her biri benzersizdir ve düşlerde paramparça olmuş güzel anıları saklar.\n\nEn az 2700 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97791_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97792_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1323 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97792_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97793_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1980 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97793_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97794_Desc = {
-    Text = "Mythag’ın Uyananlarının ortak bilinçdışı, anılar okyanusundan çağrılmış bu sahil özel kabuklarını kıyıya vurur; her biri benzersizdir ve düşlerde paramparça olmuş güzel anıları saklar.\n\nEn az 2106 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97794_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97795_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1683 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97795_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97796_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1647 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97796_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97797_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1809 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97797_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97798_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1200 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97798_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97799_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 2025 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97799_Name = {
     Text = "Sahil Özel Kabukları"
@@ -26128,37 +27057,37 @@ Organik Form VI]]
     Text = "Balmumu Heykel Prototipi"
   },
   Item_97800_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1980 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97800_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97801_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1953 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97801_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97802_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1503 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97802_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97803_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 2160 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97803_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97804_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 1755 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97804_Name = {
     Text = "Sahil Özel Kabukları"
   },
   Item_97805_Desc = {
-    Text = "Mythag’ın Uyananlarının kolektif bilinçdışı, Anılar okyanusundan çağrılmış bu Sahil Özel Kabuklarını kıyıya vurur; her biri benzersizdir ve rüyalarda paramparça olmuş güzel anılar barındırır.\n\nEn az 2475 düşürür."
+    Text = "Mythag'ın Uyandırıcılarının kolektif bilinçaltı, anılar okyanusundan doğan bu deniz kabuklarını kıyıya vurur; her biri eşsizdir ve rüyalarda paramparça olmuş güzel anılara ev sahipliği yapar.\n\nEn az {s1} düşürür"
   },
   Item_97805_Name = {
     Text = "Sahil Özel Kabukları"
@@ -26204,7 +27133,7 @@ Organik Form VI]]
     Text = "Kışın Ağıtı"
   },
   Item_9786_StoryDesc = {
-    Text = "Kasvetli bulutlar Londinium’u sarmış, ay ışığını boğmuştu. Gece yarısı çanları çalmış, göğe uzanan bacalar hâlâ kızgın siyah duman ve buhar kusmaya devam ediyordu. Rüzgârdaki tozlara bulanan kar taneleri, yere değmeden önce donuk bir griye bulanıyor; süzülerek sokak lambasının üzerine konuyor, ışığın sıcaklığıyla neredeyse anında eriyip yanından geçen kızın üzerine damlıyordu.\nKız kahverengi bir elbise giymişti; bol kolları özensizce sıvanmış, incecik kollarını açığa çıkarıyordu. Koşar adım ilerlemeye çabalıyor, arada bir kollarını çekiştiriyor, öndeki kadına yetişmek için elinden geleni yapıyordu.\nKadın kıza yan gözle bakıp dilini şaklattı: “Çabuk ol, yavaş yürüyorsun diye gitmeyeceksin sanma.”\n“Peki, peki, anne,” kız nefes nefese kadının yanına koştu, “Özür dilerim, anne.”\n“Anne deme bana!” Kadın kızın kolunu yakalayıp onu daha hızlı sürükledi, “Sen kan emici bir paçavradan ibaretsin, sen olmasaydın ben bu sefil yere düşmezdim.”\n“Özür...”\n“Kes sesini, işe yaramaz şey.” Kadının tırnakları kızın koluna gömülüp derin bir çizgi bıraktı, “Sana söylüyorum, bundan sonra Kıskaç senin yuvan, sakın beni bulmaya çıkmayı aklından bile geçirme; ölsem de seni görmek istemem, anladın mı?”\n“B-ben anladım.” Kız başını eğdi, ayakkabılarının ucuna düşen gözyaşları Tablet yolunun pis çamurunda kayboldu. Uzakta fabrika paydos düdüğünü çalıyor, bir sokak kedisi aralıktan fırlayıp geçiyor, incecik sesi ikisinin Ayak Sesleri arasında yutuluyordu. Köşeyi döndüler, nem kokusu yayan asılı çamaşırlarla dolu bir avlunun önünden geçip sonunda metal kapılı bir binanın önünde durdular.\n“Sen burada bekle,” kadının sesi çok sakindi, hatta içinde hafif bir kayıtsızlık taşıyordu, “Şafak sökerken içeridekiler dışarı çıkacak. Seni içeri alacaklar.\nBeni takip etme, yoksa seni öldürür müyüm görürsün.”\nKadın arkasını dönüp gitti; aynı derecede ince, hafif kambur silueti hızla Karanlıkta kayboldu. Kız çaresizce ellerini sıktı, kadının kaybolduğu yere bakarak, gözyaşlarını koluyla sildi.\nArkasında loş bir ışık belirdi, demir kapının ve kendi bedeninin gölgesini uzattı. Bir el kızın omzuna kondu, onu irkiltti.\n“Zavallı çocuk, neden burada tek başınasın?” Yeni Arkadaş, rahibe cübbesine benzer bir giysi giymiş Genç Kadın’dı, “Gel, Rahibe Sarah seni içeri götürsün. Çok uzun sürmeyecek, üşümeyeceksin.”"
+    Text = "Kasvetli bulutlar Londinium’u sarmış, ay ışığını boğmuştu. Gece yarısı çanları çalmış, göğe uzanan bacalar hâlâ kızgın siyah duman ve buhar kusmaya devam ediyordu. Rüzgârdaki tozlara bulanan kar taneleri, yere değmeden önce donuk bir griye bulanıyor; süzülerek sokak lambasının üzerine konuyor, ışığın sıcaklığıyla neredeyse anında eriyip yanından geçen kızın üzerine damlıyordu.\nKız kahverengi bir elbise giymişti; bol kolları özensizce sıvanmış, incecik kollarını açığa çıkarıyordu. Koşar adım ilerlemeye çabalıyor, arada bir kollarını çekiştiriyor, öndeki kadına yetişmek için elinden geleni yapıyordu.\nKadın kıza yan gözle bakıp dilini şaklattı: \"Çabuk ol, yavaş yürüyorsun diye gitmeyeceksin sanma.\"\n \"Peki, peki, anne,\" kız nefes nefese kadının yanına koştu, \"Özür dilerim, anne.\"\n \"Anne deme bana!\" Kadın kızın kolunu yakalayıp onu daha hızlı sürükledi, \"Sen kan emici bir paçavradan ibaretsin, sen olmasaydın ben bu sefil yere düşmezdim.\"\n \"Özür...\"\n \"Kes sesini, işe yaramaz şey.\" Kadının tırnakları kızın koluna gömülüp derin bir çizgi bıraktı, \"Sana söylüyorum, bundan sonra Kıskaç senin yuvan, sakın beni bulmaya çıkmayı aklından bile geçirme; ölsem de seni görmek istemem, anladın mı?\"\n \"B-ben anladım.\" Kız başını eğdi, ayakkabılarının ucuna düşen gözyaşları Tablet yolunun pis çamurunda kayboldu. Uzakta fabrika paydos düdüğünü çalıyor, bir sokak kedisi aralıktan fırlayıp geçiyor, incecik sesi ikisinin Ayak Sesleri arasında yutuluyordu. Köşeyi döndüler, nem kokusu yayan asılı çamaşırlarla dolu bir avlunun önünden geçip sonunda metal kapılı bir binanın önünde durdular.\n \"Sen burada bekle,\" kadının sesi çok sakindi, hatta içinde hafif bir kayıtsızlık taşıyordu, \"Şafak sökerken içeridekiler dışarı çıkacak. Seni içeri alacaklar.\nBeni takip etme, yoksa seni öldürür müyüm görürsün.\"\nKadın arkasını dönüp gitti; aynı derecede ince, hafif kambur silueti hızla Karanlıkta kayboldu. Kız çaresizce ellerini sıktı, kadının kaybolduğu yere bakarak, gözyaşlarını koluyla sildi.\nArkasında loş bir ışık belirdi, demir kapının ve kendi bedeninin gölgesini uzattı. Bir el kızın omzuna kondu, onu irkiltti.\n \"Zavallı çocuk, neden burada tek başınasın?\" Yeni Arkadaş, rahibe cübbesine benzer bir giysi giymiş Genç Kadın’dı, \"Gel, Rahibe Sarah seni içeri götürsün. Çok uzun sürmeyecek, üşümeyeceksin.\""
   },
   Item_9787_Desc = {
     Text = "Zümrüt Ateş, günahkârların ruhlarını tutuşturur, sahnedeki tüm pisliği arındırır.\nUltra Uzay’da Yeşil Alevler üret\nYüceliş tüm Yeşil Alevleri tüketir"
@@ -26328,7 +27257,7 @@ Organik Form VI]]
     Text = "Tuhaf Balkabağı Şekeri"
   },
   Item_97993_Desc = {
-    Text = "<Available:\"Şeker Soygunu\" kostümünü elde ettikten sonra açılır.\n\"Üçe kadar sayıyorum, bütün şekerlerini toplayıp bana ver! Çabuk ol!\">"
+    Text = "\"Şeker Soygunu\" kostümünü elde ettikten sonra açılır.\n\"Üçe kadar sayıyorum, bütün şekerlerini toplayıp bana ver! Çabuk ol!\""
   },
   Item_97993_Name = {
     Text = "Murphy: Şeker Soygunu"
@@ -26440,7 +27369,7 @@ Organik Form VI]]
     Text = "Zamanı Geri Sarma"
   },
   Item_9817_StoryDesc = {
-    Text = "Büyük kılıç uzundu ve ağırdı, yeterince güçle bir insanı ortadan ikiye biçecek kudrete sahipti.\n\nHançer hafif ve çevikti, saklaması kolaydı, ani bir saldırı için kusursuzdu.\n\nEğri kılıç zarif bir yay gibi kıvrılıyordu; bıçağı keskindi, kolayca ete saplanıp derin bir yarık açıyordu.\n\nAteşli silah hızlı ve buyurgandı, arbalet ise sessiz ve süratliydi; çeşitli metal parçalar ışıkta soğuk soğuk parlıyordu. On yaşındaki Ramona, silahlarla dolu duvarın önünde duruyor, yüzünde yaşına hiç uymayan bir olgunluk ve ciddiyet taşıyordu.\n\n“Hangisini istiyorsun?” Bakıcısının—hayır, onu büyüten babasının—sesi arkadan geldi: “Birini seçtiğinde, sana bir öğretmen bulmana yardım edeceğim.”\n\nHangisi? Büyük kılıcın ağırlığı hem avantaj hem dezavantajdı; hançer uzun menzilli silahlarla baş edemezdi; eğri kılıç, her ne kadar uzun olsa da, daima gereksiz yere çok fazla hasar verirdi; ateşli silahlar fazlasıyla gürültülüydü ve arbaletlerin cephanesi kolayca tükenirdi.\n\nMythag’ın talim alanını onca gün gözlemledikten sonra, iki dövüşçünün zayıflıklarını bir bakışta seçebildiğini ve saldırı rotalarını neredeyse içgüdüsel olarak planlayabildiğini biliyordu. Normalde bolca deneyim gerektiren şeyler, onun için bir saniyede çıkarılabiliyordu. Hayır, onun ihtiyacı olan daha hassas bir şeydi: en az güçle en büyük hasarı verebilecek bir silah.\n\nKız bir süre düşündü, kenardan bir tabure çekip üzerine çıktı ve yükseğe asılı duran rapire uzandı.\n\nUzun, zarif, atik ve hafifti; hedefi tam isabetle yaralayabiliyordu—evet, işte bu, tüm beklentilerini karşılıyordu."
+    Text = "Büyük kılıç uzundu ve ağırdı, yeterince güçle bir insanı ortadan ikiye biçecek kudrete sahipti.\n\nHançer hafif ve çevikti, saklaması kolaydı, ani bir saldırı için kusursuzdu.\n\nEğri kılıç zarif bir yay gibi kıvrılıyordu; bıçağı keskindi, kolayca ete saplanıp derin bir yarık açıyordu.\n\nAteşli silah hızlı ve buyurgandı, arbalet ise sessiz ve süratliydi; çeşitli metal parçalar ışıkta soğuk soğuk parlıyordu. On yaşındaki Ramona, silahlarla dolu duvarın önünde duruyor, yüzünde yaşına hiç uymayan bir olgunluk ve ciddiyet taşıyordu.\n\n \"Hangisini istiyorsun?\" Bakıcısının—hayır, onu büyüten babasının—sesi arkadan geldi: \"Birini seçtiğinde, sana bir öğretmen bulmana yardım edeceğim.\"\n\nHangisi? Büyük kılıcın ağırlığı hem avantaj hem dezavantajdı; hançer uzun menzilli silahlarla baş edemezdi; eğri kılıç, her ne kadar uzun olsa da, daima gereksiz yere çok fazla hasar verirdi; ateşli silahlar fazlasıyla gürültülüydü ve arbaletlerin cephanesi kolayca tükenirdi.\n\nMythag’ın talim alanını onca gün gözlemledikten sonra, iki dövüşçünün zayıflıklarını bir bakışta seçebildiğini ve saldırı rotalarını neredeyse içgüdüsel olarak planlayabildiğini biliyordu. Normalde bolca deneyim gerektiren şeyler, onun için bir saniyede çıkarılabiliyordu. Hayır, onun ihtiyacı olan daha hassas bir şeydi: en az güçle en büyük hasarı verebilecek bir silah.\n\nKız bir süre düşündü, kenardan bir tabure çekip üzerine çıktı ve yükseğe asılı duran rapire uzandı.\n\nUzun, zarif, atik ve hafifti; hedefi tam isabetle yaralayabiliyordu—evet, işte bu, tüm beklentilerini karşılıyordu."
   },
   Item_9818_Desc = {
     Text = "Nasıl konuştuğu, akademinin büyük çözülememiş gizemlerinden biri olmaya devam ediyor.\nGÜÇ kazanmak ile Teyakkuz hâline geçmek arasında dönüşümlü ol\nUltra Sıçramalar sırasında saldırı ve savunmayı Dengele"
@@ -26596,7 +27525,7 @@ Saf Vahiy VI]]
     Text = "Terk Edilmiş Yol"
   },
   Item_9845_StoryDesc = {
-    Text = "Kız, gözlerini açtığında kendini karanlığın içinde bulur.\n“Hey!” diye bağırır, “Orada kimse var mı?”\nSesi, görünür sınırları olmayan boşlukta titreyip sönerek yankılanır; derin bir nefes alıp yeniden bağırır: “Abla, Brown, Westie!”\n“Orada kimse var mı—”\nÖncekinden daha gür bir soru uzaklara savrulur ve yavaşça geri döner. Uzaklardan yankıya kapılıp gelen birkaç tutam mavimsi ışık belirir; sayısız, havada asılı, toz benzeri parçacıktan oluşmuş, havada yılanlar gibi kıvrılarak, dalgalar gibi yükselip alçalan ışıklar. Kesintisiz bir ışık akıntısı, kıpırtısız duran kızın yanından geçer, kısa sürede tüm âlemi bir yıldız denizine çevirir; küçücük parçacıklar kızın parmaklarının ve saçlarının arasından kayıp gider, hiçbir iz bırakmaz.\n“Bu da ne...?”\nIşıl ışıl toz, etrafında hafifçe dalgalanır, ama hiçbir karşılık vermez.\n“Balmumu Müzesi’ni hatırlıyorum, ablamı hatırlıyorum, ben... galiba öldüm. Burası cennet mi?” Etrafına bakınır, “Neden burada bir tane bile melek yok? Burası cehennem olamaz ya!”\nSesi kulağının dibine düşer ve bu kez, yankı bile geri dönmez.\nİçinin en derininden, açıklanamaz bir yalnızlık duygusu yükselir; dalgınlığın içinde, sanki ablasıyla ve Brown’la tanışmadan önceki günlerine dönmüş gibi hisseder. Karanlık lağımdan yayılan pis koku her yana siner; üşümektedir, açtır, ama gidememektedir, çünkü biri onu aşağı itmiş ve kanalın üstüne kocaman bir varil bastırmıştır.\nYüzüne bir tokat atar ve öne doğru bir adım atar.\nToz, önünde yarılır, ardından arkasında yeniden toplanır. Bacağını kaldırır, indirir, kaldırır, indirir. Yürür de yürür; ne kadar zamandır yürüdüğünü, ne kadar yol aldığını bilmeden. Önünde yine toz ve karanlık vardır; arkasında ise, geldiği yön de, yürüdüğü yol da artık hiçbir iz bırakmamıştır — ta ki —\n“Uyanış başarılı, Jenkin, Jenkin, beni duyabiliyor musun?”"
+    Text = "Kız, gözlerini açtığında kendini karanlığın içinde bulur.\n \"Hey!\" diye bağırır, \"Orada kimse var mı?\"\nSesi, görünür sınırları olmayan boşlukta titreyip sönerek yankılanır; derin bir nefes alıp yeniden bağırır: \"Abla, Brown, Westie!\"\n \"Orada kimse var mı—\"\nÖncekinden daha gür bir soru uzaklara savrulur ve yavaşça geri döner. Uzaklardan yankıya kapılıp gelen birkaç tutam mavimsi ışık belirir; sayısız, havada asılı, toz benzeri parçacıktan oluşmuş, havada yılanlar gibi kıvrılarak, dalgalar gibi yükselip alçalan ışıklar. Kesintisiz bir ışık akıntısı, kıpırtısız duran kızın yanından geçer, kısa sürede tüm âlemi bir yıldız denizine çevirir; küçücük parçacıklar kızın parmaklarının ve saçlarının arasından kayıp gider, hiçbir iz bırakmaz.\n \"Bu da ne...?\"\nIşıl ışıl toz, etrafında hafifçe dalgalanır, ama hiçbir karşılık vermez.\n \"Balmumu Müzesi’ni hatırlıyorum, ablamı hatırlıyorum, ben... galiba öldüm. Burası cennet mi?\" Etrafına bakınır, \"Neden burada bir tane bile melek yok? Burası cehennem olamaz ya!\"\nSesi kulağının dibine düşer ve bu kez, yankı bile geri dönmez.\nİçinin en derininden, açıklanamaz bir yalnızlık duygusu yükselir; dalgınlığın içinde, sanki ablasıyla ve Brown’la tanışmadan önceki günlerine dönmüş gibi hisseder. Karanlık lağımdan yayılan pis koku her yana siner; üşümektedir, açtır, ama gidememektedir, çünkü biri onu aşağı itmiş ve kanalın üstüne kocaman bir varil bastırmıştır.\nYüzüne bir tokat atar ve öne doğru bir adım atar.\nToz, önünde yarılır, ardından arkasında yeniden toplanır. Bacağını kaldırır, indirir, kaldırır, indirir. Yürür de yürür; ne kadar zamandır yürüdüğünü, ne kadar yol aldığını bilmeden. Önünde yine toz ve karanlık vardır; arkasında ise, geldiği yön de, yürüdüğü yol da artık hiçbir iz bırakmamıştır — ta ki —\n \"Uyanış başarılı, Jenkin, Jenkin, beni duyabiliyor musun?\""
   },
   Item_9846_Desc = {
     Text = "Hasar Güçlendirmesi özelliğine sahip Kader Çarkı."
@@ -26629,7 +27558,7 @@ Saf Vahiy VI]]
     Text = "Ölümsüz Yükseliş"
   },
   Item_9849_StoryDesc = {
-    Text = "Onlar, insanlığın bilinmeyen yaratığa dair hayal gücünden doğarlar, ama çoğu zaman tasavvur edildiği gibi histeriye kapılmış, tırmalayan varlıklar değildirler.\n\nOnlar akıllıdır; sakindirler.\n\nGelecek için gelirler, varoluş için gelirler.\n\nOnlar, en alışılmadık, en akıl almaz mucizelerdir.\n\nBaşlangıçta, sesleri böcek cıvıltısı gibiydi. Ama düşüncelerini bütünüyle kavradıktan sonra, o ses sustu.\n\nYine de sonrasında, o sesin efendileri, onun verdiği her kararı etkilemeye çalıştı.\n\nİlk yılı bir <Awakener> olarak geçerken, kafasının içindeki seslerle birlikte yaşamayı öğrendi.\n\nBilinç derinliklerine daldı, bütünün bir parçası oldu, ihtiyaç duyduğu bilgi ve Bilgi’yi kapıp sonunda güvenle ayrılarak gerçeğe geri döndü.\n\nAynı şeyi, bu bedene “Kara Veba” geldiğinde de yaptı.\n\nAmacı, bedeni bilgi, hafıza ve ruhtan ayırmak, beyni ölümsüz bir varlık hâline getirmekti.\n\nAmeliyattan sonra, neredeyse canlı ve harikulade bir uykuya dalacaktı—ama yalnızca birkaç saniye içinde düşünceleri yeniden işlemeye başladı.\n\nBiçimi, gücü ve simetrinin kaosunu aşan o mutlak Yıkım’a yaklaştığını açıkça biliyordu."
+    Text = "Onlar, insanlığın bilinmeyen yaratığa dair hayal gücünden doğarlar, ama çoğu zaman tasavvur edildiği gibi histeriye kapılmış, tırmalayan varlıklar değildirler.\n\nOnlar akıllıdır; sakindirler.\n\nGelecek için gelirler, varoluş için gelirler.\n\nOnlar, en alışılmadık, en akıl almaz mucizelerdir.\n\nBaşlangıçta, sesleri böcek cıvıltısı gibiydi. Ama düşüncelerini bütünüyle kavradıktan sonra, o ses sustu.\n\nYine de sonrasında, o sesin efendileri, onun verdiği her kararı etkilemeye çalıştı.\n\nİlk yılı bir Awakener olarak geçerken, kafasının içindeki seslerle birlikte yaşamayı öğrendi.\n\nBilinç derinliklerine daldı, bütünün bir parçası oldu, ihtiyaç duyduğu bilgi ve Bilgi’yi kapıp sonunda güvenle ayrılarak gerçeğe geri döndü.\n\nAynı şeyi, bu bedene \"Kara Veba\" geldiğinde de yaptı.\n\nAmacı, bedeni bilgi, hafıza ve ruhtan ayırmak, beyni ölümsüz bir varlık hâline getirmekti.\n\nAmeliyattan sonra, neredeyse canlı ve harikulade bir uykuya dalacaktı—ama yalnızca birkaç saniye içinde düşünceleri yeniden işlemeye başladı.\n\nBiçimi, gücü ve simetrinin kaosunu aşan o mutlak Yıkım’a yaklaştığını açıkça biliyordu."
   },
   Item_9850_Desc = {
     Text = "Diyar Ustalığı özelliğine sahip Kader Çarkı."
@@ -26818,10 +27747,10 @@ Steppenwolf VI]]
     Text = "Mühür Hasadı özelliğine sahip Kader Çarkı."
   },
   Item_9873_Name = {
-    Text = "Bir Şövalyenin Yemini"
+    Text = "Şövalye Kalbi"
   },
   Item_9873_StoryDesc = {
-    Text = "Dük onu şövalye ilan ettiğinde, çocuk dört mevsimin yalnızca yedi döngüsüne tanıklık etmişti.\n\nDük’ün bu jesti, keyfi bir şakadan doğmuş olsa da, saray yemini ciddiye aldı. Kıdemli şövalyeler ona at sırtında ok atmayı öğrettiler, hizmetkârlar görgü kurallarının inceliklerini ezberlettiler ve hepsinden öte, Prenses genç koruyucusuna mutlak güvenini bahşetti.\n\nAequidan’ın vahşi yaylalarında ve derin boğaza doğru gezinirken, genç şövalye Prenses’in atını dizginlerinden çekiyordu. Prenses, eyerin üzerine güçsüzce uzanmıştı; içten içe, bedenini yavaşça yutan gizli bir karanlık vardı.\n\n \"Prenses, daha ileri gidemeyiz,\" diye fısıldadı.\n\nBoğazı ve ötesindeki nehri geçmek, kendilerini besleyen toprağı terk etmek demekti. Sınırlarının ötesinde savaş hüküm sürüyor, düşman verimli topraklarına aç, yırtıcı bir bakışla göz dikiyordu. Yalnızca o büyük uçurum, bu küçük dünyanın \"ulus\" denebilecek onurunu korumasına izin vererek, barışlarını bugüne dek muhafaza etmişti.\n\nGüvenli kayalıklardan, suyun ötesindekilerin çöküşünü izlemişlerdi. Masumların yakarışları nehirde boğulmuş, yalnızca galiplerin şiirlerine trajik bir ölçü olarak karışmaya mahkûm olmuştu.\n\nAma ne kadar büyük olursa olsun, hiçbir ulus tarihin akıntısından gerçekten kaçamaz.\n\nDüşman sonunda geldi. Şövalyenin narin ellerini kestiler; bir daha mızrak ya da Karakter Kalkanı kaldıramasın diye. Kırılgan dizlerini parçaladılar; böylece, süvarilerin sarayın kapılarını kırıp geçişini çaresiz bir acıyla seyretmeye zorladılar. O hâlde bile şövalye, düşmanın savaş atlarının bacaklarını dişleriyle ısırarak, onların vahşetini durdurmak için umutsuz ve nafile bir çaba gösterdi.\n\nSonra, ilk kez, Prenses’in sözünü ettiği \"kara veba\" yı gördü.\n\nSaray kapılarından kara bir sıvı seli fışkırdı. Süvarilerin tozluklarını aştı, ama istilacılar sendelemedi. \"Kara veba\" yükseldi, şövalyenin ağzını ve burnunu doldurup ciğerlerini boğdu; yine de teslim olma dürtüsüne direnmeye çalıştı.\n\nSonra, zihninin odalarında, tanıdık ve yumuşak bir ses yankılandı: \"Yeterince yaptın... en sadık şövalyem.\"\n\nSonunda, geriye yalnızca uçsuz bucaksız, sessiz bir boşluk kaldı."
+    Text = "Dük onu şövalye ilan ettiğinde, çocuk henüz dört mevsimin yalnızca yedi döngüsüne şahit olmuştu.\n\nDük'ün bu hamlesi kaprisli bir şakadan doğmuş olsa da saray bu yemini ciddiye aldı. Kıdemli şövalyeler onun at üstünde okçuluk becerilerini biledi, görevliler ona görgü kurallarının inceliklerini öğretti ve Prenses —herkesten çok— genç koruyucusuna sonsuz bir güven duydu.\n\nAequidan'ın vahşi yaylalarından geçip derin kanyona doğru ilerlerken, genç şövalye Prenses'in atını dizginlerinden tutarak yönlendiriyordu. Prenses, gizli bir karanlığın bedenini içeriden yavaşça tüketmesiyle eyerin üstünde halsizce uzanıyordu.\n\n\"Prenses, daha ileri gidemeyiz,\" diye fısıldadı.\n\nKanyonu ve ötesindeki nehri aşmak, onları besleyip büyüten topraklardan vazgeçmek demekti. Sınırlarının ötesinde savaş tüm şiddetiyle sürüyordu; düşman, onların bereketli topraklarını aç ve yırtıcı bakışlarla izliyordu. Barışlarını yalnızca bu büyük uçurum korumuş, dünyanın bu küçük parçasının bir \"ulus\" onurunu muhafaza etmesini sağlamıştı.\n\nUçurumların güvenliğinden, suyun öte yakasındakilerin çöküşünü izlemişlerdi. Masumların yakarışları nehirde boğulmuş, ancak galiplerin şiirlerine trajik birer mısra olmaya mahkûm kalmıştı.\n\nFakat bir ulus ne kadar ulu olursa olsun, hiçbiri tarihin akıntısından gerçekten kaçamaz.\n\nSonunda düşman geldi. Bir daha asla mızrak ya da kalkan kaldıramasın diye şövalyenin körpe ellerini kestiler. Süvariler saray kapılarını kırıp geçerken onu çaresiz bir ızdırap içinde izlemeye mahkûm etmek için narin dizlerini ezdiler. Şövalye o halde bile çırpındı, onların vahşetini durdurmak için nafile ve umutsuz bir çabayla düşmanın savaş atlarının bacaklarını ısırdı.\n\nİşte o an, Prenses'in uyardığı \"kara veba\"yı ilk kez gördü.\n\nSaray kapılarından koyu renkli bir sıvı seli fışkırdı. Süvarilerin dizliklerinin üzerinden aştı, yine de istilacılar geri adım atmadı. \"Kara veba\" yükseldi, şövalyenin ağzını ve burnunu doldurarak ciğerlerini tıkadı, ancak o boyun eğme dürtüsüyle savaştı.\n\nSonra, zihninin derinliklerinde tanıdık —şefkatli ve bildik— bir ses yankılandı: \"Yeterince çabaladın... en sadık şövalyem.\"\n\nSonunda, geriye yalnızca uçsuz bucaksız, sessiz bir boşluk kaldı."
   },
   Item_9874_Desc = {
     Text = "Set:\nLanetli Tavşan I\nLanetli Tavşan II\nLanetli Tavşan III\nLanetli Tavşan IV\nLanetli Tavşan V\nLanetli Tavşan VI"
@@ -26842,7 +27771,7 @@ Steppenwolf VI]]
     Text = "Deniz Rüyası"
   },
   Item_9876_StoryDesc = {
-    Text = "Aurita doğduğunda, büyük taşkının şehir üzerindeki etkisi tamamen silinmişti, fakat ücra kasabalarda insanlar hâlâ hayatta kalma mücadelesi veriyordu.\n\nTaşkın, insanların denizden ve nehirlerden korkmaya başlamasına neden olmuştu; gidebilenler çoktan gitmiş, bu küçük Balık Tutma köyünde kalanlar ise çoğunlukla başka yerde tutunması güç kadınlar ve Çocuklar olmuştu.\nBu donuk ve sessiz yerde Aurita, tek Çocuktu.\n\nBüyükannesinin anlattığı masallara inatla inanıyordu—anne babasının denize geri döndüğüne, Aurita’nın büyümesini beklediklerine. Bir kez büyüdüğünde, yeniden kavuşacak, yine mutlu bir aile olacaklardı.\n\nHenüz konuşamıyorken, sanki bir zamanlar sıcak bir Kucaklayış içinde uyumuş gibi hissederdi; ama Aurita artık anne babasına dair pek çok şeyi hatırlayamıyordu.\nYine de, sessizlik içinde büyüyen bir Çocuk olarak Aurita “yalnızlık” ya da “ıssızlık” nedir bilmez; onun kendine ait bir arkadaş topluluğu vardır.\n\nTaşkından dehşete kapılan yetişkinlerin aksine, Aurita denizden hiç korkmamıştır.\nOkyanus Kralı’nın Gizli Diyar sakini olarak, elbette denizle dost olmak zorundadır.\nAurita “yerlilerle” oynamayı öğrenir.\nMidyelerin hareket edişini taklit eder, dans eder; palyaço balıklarından, deniz çayırlarının arasından süzülmeyi öğrenir.\nBir deri sırtlı deniz kaplumbağasının kabuğuna uzanır, dalgalarla birlikte karadan uzaklaşır.\nDenizde, ay ışığına bulanmış halde, bir denizanası sürüsüyle oynar.\n\nO, neşedir; o, hayal gücüdür; o, bir peridir.\n\nO, bir düştür.\n"
+    Text = "Aurita doğduğunda, büyük taşkının şehir üzerindeki etkisi tamamen silinmişti, fakat ücra kasabalarda insanlar hâlâ hayatta kalma mücadelesi veriyordu.\n\nTaşkın, insanların denizden ve nehirlerden korkmaya başlamasına neden olmuştu; gidebilenler çoktan gitmiş, bu küçük Balık Tutma köyünde kalanlar ise çoğunlukla başka yerde tutunması güç kadınlar ve Çocuklar olmuştu.\nBu donuk ve sessiz yerde Aurita, tek Çocuktu.\n\nBüyükannesinin anlattığı masallara inatla inanıyordu—anne babasının denize geri döndüğüne, Aurita’nın büyümesini beklediklerine. Bir kez büyüdüğünde, yeniden kavuşacak, yine mutlu bir aile olacaklardı.\n\nHenüz konuşamıyorken, sanki bir zamanlar sıcak bir Kucaklayış içinde uyumuş gibi hissederdi; ama Aurita artık anne babasına dair pek çok şeyi hatırlayamıyordu.\nYine de, sessizlik içinde büyüyen bir Çocuk olarak Aurita \"yalnızlık\" ya da \"ıssızlık\" nedir bilmez; onun kendine ait bir arkadaş topluluğu vardır.\n\nTaşkından dehşete kapılan yetişkinlerin aksine, Aurita denizden hiç korkmamıştır.\nOkyanus Kralı’nın Gizli Diyar sakini olarak, elbette denizle dost olmak zorundadır.\nAurita \"yerlilerle\" oynamayı öğrenir.\nMidyelerin hareket edişini taklit eder, dans eder; palyaço balıklarından, deniz çayırlarının arasından süzülmeyi öğrenir.\nBir deri sırtlı deniz kaplumbağasının kabuğuna uzanır, dalgalarla birlikte karadan uzaklaşır.\nDenizde, ay ışığına bulanmış halde, bir denizanası sürüsüyle oynar.\n\nO, neşedir; o, hayal gücüdür; o, bir peridir.\n\nO, bir düştür.\n"
   },
   Item_9877_Desc = {
     Text = "Krit. Hasar özelliğine sahip Kader Çarkı."
@@ -26887,7 +27816,7 @@ Steppenwolf VI]]
     Text = "Merhametli Beslenme"
   },
   Item_9881_StoryDesc = {
-    Text = "Tarih, daima galiplerin tek taraflı anlatısı olmuştur; Bereket Ana Ağacı yok olmuş, uluslar yıkılmış, geçmişe dair her şey sessizce değişmektedir.\nŞiirdeki Kişi, Ninova güzeline dair öyküyü söylerken yolcular kamp ateşinin etrafında toplanıp kulak kesilir.\n\n“Gümüş çölü aşarak, yabancı güzellik Ninova’ya girdi.\nSamanyolu’nun suları omuzlarından süzüldü, gözlerinden Sina incileri döküldü.\nAltın gözbebeklerinde, başka bir diyarın geçmişine bakıyordu.\nBal rengi teninin üzerine, Ninova’nın geleceği kazınmıştı.”\n\nPeki sonra? Bu güzellik kraliçe mi oldu?\nYaşlı Şiirdeki Kişi, yeditelikli lavtasının tellerini tıngırdatır, uzun bir iç çekiş bırakır.\n\n“O bir uyku ilacıdır, tüm varlıkları büyüsünün altına sokar.\nO bir zehirdir, kralların ve vezirlerin ciğerlerine işler.\nO bir tufandır, kimsesin ondan kaçışı yoktur.\nO kara vebanın habercisidir, hastalık, karabasanlar, ölüm ve Ninova’nın sonunu getirir.”\n\nLavta henüz masaya bırakılmadan, masalardan birinden bir siluet doğrulur, meyhanedekilerin dikkatini üzerine çeker.\nO kişinin ince parmakları, şarap için birkaç madeni parayı kaydırır, altın ve gümüş yuvarlanıp şıngırdar.\nNereye gitse bakışlar peşinden gelir, ışıklar titreşir.\n\n“Zaman uçup gidiyor... ama önemi yok, O bu saçma sözlere karşılık vermeyecek.\nBir gün, siz de O’nun merhametini ve cömertliğini anlayacaksınız... tıpkı benim gibi...”\nMeyhanenin yıpranmış küçük kapısını iter; sanki bir mücevher kutusunu açar gibi, ay ışığı çıplak omuzlarına düşer, göz alıcı bir parıltı yansıtır.\nAy ışığına bulanmış güzellik, gerçekten de bal kadar tatlı bir tene sahiptir."
+    Text = "Tarih, daima galiplerin tek taraflı anlatısı olmuştur; Bereket Ana Ağacı yok olmuş, uluslar yıkılmış, geçmişe dair her şey sessizce değişmektedir.\nŞiirdeki Kişi, Ninova güzeline dair öyküyü söylerken yolcular kamp ateşinin etrafında toplanıp kulak kesilir.\n\n \"Gümüş çölü aşarak, yabancı güzellik Ninova’ya girdi.\nSamanyolu’nun suları omuzlarından süzüldü, gözlerinden Sina incileri döküldü.\nAltın gözbebeklerinde, başka bir diyarın geçmişine bakıyordu.\nBal rengi teninin üzerine, Ninova’nın geleceği kazınmıştı.\"\n\nPeki sonra? Bu güzellik kraliçe mi oldu?\nYaşlı Şiirdeki Kişi, yeditelikli lavtasının tellerini tıngırdatır, uzun bir iç çekiş bırakır.\n\n \"O bir uyku ilacıdır, tüm varlıkları büyüsünün altına sokar.\nO bir zehirdir, kralların ve vezirlerin ciğerlerine işler.\nO bir tufandır, kimsesin ondan kaçışı yoktur.\nO kara vebanın habercisidir, hastalık, karabasanlar, ölüm ve Ninova’nın sonunu getirir.\"\n\nLavta henüz masaya bırakılmadan, masalardan birinden bir siluet doğrulur, meyhanedekilerin dikkatini üzerine çeker.\nO kişinin ince parmakları, şarap için birkaç madeni parayı kaydırır, altın ve gümüş yuvarlanıp şıngırdar.\nNereye gitse bakışlar peşinden gelir, ışıklar titreşir.\n\n \"Zaman uçup gidiyor... ama önemi yok, O bu saçma sözlere karşılık vermeyecek.\nBir gün, siz de O’nun merhametini ve cömertliğini anlayacaksınız... tıpkı benim gibi...\"\nMeyhanenin yıpranmış küçük kapısını iter; sanki bir mücevher kutusunu açar gibi, ay ışığı çıplak omuzlarına düşer, göz alıcı bir parıltı yansıtır.\nAy ışığına bulanmış güzellik, gerçekten de bal kadar tatlı bir tene sahiptir."
   },
   Item_9882_Desc = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Diyar Ustalığı veya Mühür Hasadı arasından rastgele seçilir."
@@ -26911,7 +27840,7 @@ Steppenwolf VI]]
     Text = "Gül Adına"
   },
   Item_9884_StoryDesc = {
-    Text = "Gösterişli bir elbise, altın ve gümüş mücevherler ve bir tüy yelpaze takınmış taşralı bir köy kızı, gizlice seçkinlerin dünyasına sızıyor...\nBundan daha yakışıksız bir şey olamaz. Aşağı tabakadan birinin saflarımıza izinsiz girmesi düpedüz rezalettir...!\nDerim ki, statülerini gösteren zorunlu kimlik rozetleri olmalı ki, kendilerini bizimle karıştırmasınlar.\n—Dük Philip Harold\n\nLondinium’da yaşıyorsanız, sözde “Sorel Etkisi”ne mutlaka aşinasınızdır.\nHâlâ kıyafetlerinizin satılmayacağından mı endişe ediyorsunuz? Lady Sorel’in lütfunu kazanmak için biraz bağlantınız olması için dua etseniz iyi edersiniz — evet, saçma sapan derecede gülünç bir domuz-kuyruğu tüllü şapka bile Lady Sorel’in başına kondu mu, kapış kapış satılır.\nO, yeni çağın pop ikonudur.\n—“Lady Sorel’in Şöhret Testi”, Hanımefendi Rehberi\n\nAçık, berrak bir yaz gecesiydi.\nMermer döşeli terasta birlikte oturmuş, yıllanmış asil botrytis şarabı yudumluyor, şiiri ve dünya barışını tartışıyorduk.\nVe sonra bir şey oldu @4\nSadede mi geleyim? Hım, affedersiniz...\nKısacası, bu kadın beni üç bin Leo Fang, Soreland’de iki mülk ve içten bir kalpten etti!\n—İsminin açıklanmasını istemeyen, kalbi kırık bir vikont"
+    Text = "Gösterişli bir elbise, altın ve gümüş mücevherler ve bir tüy yelpaze takınmış taşralı bir köy kızı, gizlice seçkinlerin dünyasına sızıyor...\nBundan daha yakışıksız bir şey olamaz. Aşağı tabakadan birinin saflarımıza izinsiz girmesi düpedüz rezalettir...!\nDerim ki, statülerini gösteren zorunlu kimlik rozetleri olmalı ki, kendilerini bizimle karıştırmasınlar.\n—Dük Philip Harold\n\nLondinium’da yaşıyorsanız, sözde \"Sorel Etkisi\" ne mutlaka aşinasınızdır.\nHâlâ kıyafetlerinizin satılmayacağından mı endişe ediyorsunuz? Lady Sorel’in lütfunu kazanmak için biraz bağlantınız olması için dua etseniz iyi edersiniz — evet, saçma sapan derecede gülünç bir domuz-kuyruğu tüllü şapka bile Lady Sorel’in başına kondu mu, kapış kapış satılır.\nO, yeni çağın pop ikonudur.\n—\"Lady Sorel’in Şöhret Testi\", Hanımefendi Rehberi\n\nAçık, berrak bir yaz gecesiydi.\nMermer döşeli terasta birlikte oturmuş, yıllanmış asil botrytis şarabı yudumluyor, şiiri ve dünya barışını tartışıyorduk.\nVe sonra bir şey oldu @4\nSadede mi geleyim? Hım, affedersiniz...\nKısacası, bu kadın beni üç bin Leo Fang, Soreland’de iki mülk ve içten bir kalpten etti!\n—İsminin açıklanmasını istemeyen, kalbi kırık bir vikont"
   },
   Item_9885_Desc = {
     Text = "Çiçek Dili: Uzak dur.\nKısa saplı bir deniz zambağının fosili.\nAequor Uyandırıcılarının yeteneklerini güçlendirmek için kullanılan bir malzeme."
@@ -27449,7 +28378,7 @@ Fotosentez Ayini VI]]
     Text = "Hesaplanamaz Etken"
   },
   Item_9947_StoryDesc = {
-    Text = "Yüce kule, gök gürültüsünü andıran bir uğultuyla çöktü; farklı ırklardan, farklı zamanlardan bilginlerin kaleme aldığı kitaplar dört bir yana saçıldı. Bir an içinde, her bir kitabı ve her bir tuğlayı, türlü boyutlarda siyah üçgenler kapladı; hızla tek bir kütlede birleşip dışarı doğru yayılmaya başladılar.\nDüzenli sokaklar boyunca, kara bir balçık lav gibi akarken insanlar çığlıklar atıp ağlıyor, bu dehşet verici felaketten kaçmaya çalışıyordu. Birçoğu kaçmak için ulaşım araçlarını kullanmaya kalktı, ama kargaşada binalara ya da kaza yapmış diğer araçlara çarpıp paramparça oldular; daha niceleri, hazırlıksız yakalanmıştı, balçıktan kaçarken kendileri kadar dehşete kapılmış başkaları tarafından yere devrildiler ve sonunda balçık tarafından özümsendiler. Çocuklar sokaklarda avaz avaz ağlıyor, birkaç genç ise, ölümü bu şekilde atlatabilecekleri yanılgısıyla, binaların Kalıntı Beden’lerinde saklanıyordu.\n“Hiç uyarı yoktu, neden, neden!”\n“Neden kimse bizi uyarmadı!”\n“@1, bu bir Çözünme! Yardım edin!”\n“Çabuk, bilinç transferini başlatın! Tek çare bu—ah!”\n“@2, çabuk, cihazı kullan!” dedi bir ses, “Biz sana zaman kazandıracağız!”\n“Hayır! Ben—”\n“Biz çoktan @1 olduk, ama sen, senin hâlâ umudun var.” diye yanıtladı Yumuşak Ses, “Hayatta kal, @2, hayatta kal. Sonra—”\n\nWinkle aniden uyandı; gözleri birden açıldı ve kendini, kitap yığınlarıyla ve kahve lekeli birkaç kupayla çevrili halde buldu. Yakındaki kara tahtada, türlü boyutlarda notlar ve hatırlatmalar, bir de yalnızca kısmen tamamlanmış bir denklem vardı. Dağınık odada, köşelere, ortaya ve yanında durduğu büyük cihazın yanına yerleştirilmiş lambalar, tüm ofisi göz kamaştırıcı bir parlaklıkla aydınlatıyordu.\nBir süre sessiz kaldı; bedenini konumlandırma cihazının içine daha da kıvırarak, yarım kalmış Hesaplama’ya devam etti."
+    Text = "Yüce kule, gök gürültüsünü andıran bir uğultuyla çöktü; farklı ırklardan, farklı zamanlardan bilginlerin kaleme aldığı kitaplar dört bir yana saçıldı. Bir an içinde, her bir kitabı ve her bir tuğlayı, türlü boyutlarda siyah üçgenler kapladı; hızla tek bir kütlede birleşip dışarı doğru yayılmaya başladılar.\nDüzenli sokaklar boyunca, kara bir balçık lav gibi akarken insanlar çığlıklar atıp ağlıyor, bu dehşet verici felaketten kaçmaya çalışıyordu. Birçoğu kaçmak için ulaşım araçlarını kullanmaya kalktı, ama kargaşada binalara ya da kaza yapmış diğer araçlara çarpıp paramparça oldular; daha niceleri, hazırlıksız yakalanmıştı, balçıktan kaçarken kendileri kadar dehşete kapılmış başkaları tarafından yere devrildiler ve sonunda balçık tarafından özümsendiler. Çocuklar sokaklarda avaz avaz ağlıyor, birkaç genç ise, ölümü bu şekilde atlatabilecekleri yanılgısıyla, binaların Kalıntı Beden’lerinde saklanıyordu.\n \"Hiç uyarı yoktu, neden, neden!\"\n \"Neden kimse bizi uyarmadı!\"\n \"@1, bu bir Çözünme! Yardım edin!\"\n \"Çabuk, bilinç transferini başlatın! Tek çare bu—ah!\"\n \"@2, çabuk, cihazı kullan!\" dedi bir ses, \"Biz sana zaman kazandıracağız!\"\n \"Hayır! Ben—\"\n \"Biz çoktan @1 olduk, ama sen, senin hâlâ umudun var.\" diye yanıtladı Yumuşak Ses, \"Hayatta kal, @2, hayatta kal. Sonra—\"\n\nWinkle aniden uyandı; gözleri birden açıldı ve kendini, kitap yığınlarıyla ve kahve lekeli birkaç kupayla çevrili halde buldu. Yakındaki kara tahtada, türlü boyutlarda notlar ve hatırlatmalar, bir de yalnızca kısmen tamamlanmış bir denklem vardı. Dağınık odada, köşelere, ortaya ve yanında durduğu büyük cihazın yanına yerleştirilmiş lambalar, tüm ofisi göz kamaştırıcı bir parlaklıkla aydınlatıyordu.\nBir süre sessiz kaldı; bedenini konumlandırma cihazının içine daha da kıvırarak, yarım kalmış Hesaplama’ya devam etti."
   },
   Item_9948_Desc = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Hasar Güçlendirmesi veya Ölüm Direnci arasından rastgele seçilir."
@@ -27675,7 +28604,7 @@ Organik Form VI]]
     Text = "Sessiz Şölen"
   },
   Item_9974_StoryDesc = {
-    Text = "Erivinyalılar, yeşil bir gölün yanı başındaki gri taş şehirde yaşarlar.\n\nGölün bir adı yoktur; Erivinyalıların hafızası olduğundan beri burada var olmuştur.\nSöylenene göre, gölün derinliklerinde, kötü bir kocakarı mühürlüdür.\nKendisi göl kadar eskidir; yaratılışın şafağında kaba saba biçimde şekillendirilmiş, dehşet verici bir varlık.\nSaf ve ürkek Erivinyalılar bu kocakarından korkar, onu yatıştırmaya çalışırlar ki gölün dibinde sessizce kalmaya devam etsin.\n\n“Ne yapmalıyız?”\n“Evet, ne yapmalıyız?”\n“Öyleyse dans edelim! Dans her zaman iyidir, ne de olsa.”\n\nBöylece, her dolunayda Erivinyalılar göl kıyısında toplanır, kâğıttan bir kuklanın önünde zarafetle dans ederler.\nO anlarda, ay parlak, yıldızlar seyrekken, her şey sakindir.\n\nYüzlerce yıl sonra, Erivinyalılar tarihlerini unutur, masallarını unutur, kuklalarını unutur.\nTaş şehrin bininci yıl kutlamasında, kahkahalara boğulup nefis şaraplar içerler.\nGürültülü sesler göle savrulur; tıpkı suya atılan taşlar gibi, gölün merkezinden sonsuz halkalar halinde yayılır, sonunda derinliklere ulaşır.\nBöylece bir dolunayda, Erivinyalılar işitme sınırlarının ötesindeki sesleri duyar, görüş alanlarının ötesindeki ayı ve alevleri görürler.\nVe onlar da Sessizlik’in bir parçası hâline gelirler.\n\nSonsuz uzamın içindeki bu sınırsız Sessizlik, Erivinyalıları dehşete boğar.\nMeczup kâhinler gibi kımıldamadan oturmaya zorlanırlar; önlerinde yeni bir kabilenin coşkuyla gülüp içtiğini, geliş gidişlerinin döngüler hâlinde sürüp gittiğini seyrederler.\nBöylece evren sonsuza dek genişlemeyi sürdürecek, galaksiler birbirinden daha da uzaklaşacak ve her şey yok olup gidecektir.\nİşler böyledir.\nErivinyalıların bu konuda kendilerini yalnız hissedip hissetmemeleri ise hiçbir önem taşımaz."
+    Text = "Erivinyalılar, yeşil bir gölün yanı başındaki gri taş şehirde yaşarlar.\n\nGölün bir adı yoktur; Erivinyalıların hafızası olduğundan beri burada var olmuştur.\nSöylenene göre, gölün derinliklerinde, kötü bir kocakarı mühürlüdür.\nKendisi göl kadar eskidir; yaratılışın şafağında kaba saba biçimde şekillendirilmiş, dehşet verici bir varlık.\nSaf ve ürkek Erivinyalılar bu kocakarından korkar, onu yatıştırmaya çalışırlar ki gölün dibinde sessizce kalmaya devam etsin.\n\n \"Ne yapmalıyız?\"\n \"Evet, ne yapmalıyız?\"\n \"Öyleyse dans edelim! Dans her zaman iyidir, ne de olsa.\"\n\nBöylece, her dolunayda Erivinyalılar göl kıyısında toplanır, kâğıttan bir kuklanın önünde zarafetle dans ederler.\nO anlarda, ay parlak, yıldızlar seyrekken, her şey sakindir.\n\nYüzlerce yıl sonra, Erivinyalılar tarihlerini unutur, masallarını unutur, kuklalarını unutur.\nTaş şehrin bininci yıl kutlamasında, kahkahalara boğulup nefis şaraplar içerler.\nGürültülü sesler göle savrulur; tıpkı suya atılan taşlar gibi, gölün merkezinden sonsuz halkalar halinde yayılır, sonunda derinliklere ulaşır.\nBöylece bir dolunayda, Erivinyalılar işitme sınırlarının ötesindeki sesleri duyar, görüş alanlarının ötesindeki ayı ve alevleri görürler.\nVe onlar da Sessizlik’in bir parçası hâline gelirler.\n\nSonsuz uzamın içindeki bu sınırsız Sessizlik, Erivinyalıları dehşete boğar.\nMeczup kâhinler gibi kımıldamadan oturmaya zorlanırlar; önlerinde yeni bir kabilenin coşkuyla gülüp içtiğini, geliş gidişlerinin döngüler hâlinde sürüp gittiğini seyrederler.\nBöylece evren sonsuza dek genişlemeyi sürdürecek, galaksiler birbirinden daha da uzaklaşacak ve her şey yok olup gidecektir.\nİşler böyledir.\nErivinyalıların bu konuda kendilerini yalnız hissedip hissetmemeleri ise hiçbir önem taşımaz."
   },
   Item_9975_Desc = {
     Text = "Koruyucular için aylık Menofin tedariki. Basit, doğrudan ve anında etkili."

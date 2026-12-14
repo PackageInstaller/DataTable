@@ -19,8 +19,7 @@ local function newdecoder()
   local json, pos, nullv, arraylen, rec_depth, dispatcher, f
   
   local function decode_error(errmsg)
-    do return _decode_error, pos end
-    return _decode_error, pos, errmsg
+    return _decode_error(pos, errmsg)
   end
   
   local function f_err()
@@ -59,14 +58,12 @@ local function newdecoder()
     end
     
     function fixedtonumber(s)
-      do return tonumber, gsub(s, ".", radixmark) end
-      return tonumber, gsub(s, ".", radixmark)
+      return tonumber(gsub(s, ".", radixmark))
     end
   end
   
   local function number_error()
-    do return decode_error end
-    return decode_error, "invalid number"
+    return decode_error("invalid number")
   end
   
   local function f_zro(mns)
@@ -141,12 +138,10 @@ local function newdecoder()
       pos = pos + 1
       if c > 48 then
         if c < 58 then
-          do return f_num end
-          return f_num, true
+          return f_num(true)
         end
       elseif c > 47 then
-        do return f_zro end
-        return f_zro, true
+        return f_zro(true)
       end
     end
     decode_error("invalid number")
@@ -229,8 +224,7 @@ local function newdecoder()
   setmetatable(f_str_escapetbl, f_str_escapetbl)
   
   local function surrogate_first_error()
-    do return decode_error end
-    return decode_error, "1st surrogate pair byte not continued by 2nd"
+    return decode_error("1st surrogate pair byte not continued by 2nd")
   end
   
   local f_str_surrogate_prev = 0
@@ -242,22 +236,18 @@ local function newdecoder()
       if ucode ~= inf then
         if ucode < 128 then
           if rest then
-            do return char, ucode end
-            return char, ucode, rest, nil, nil, nil
+            return char(ucode, rest)
           end
-          do return char end
-          return char, ucode, rest, nil, nil, nil
+          return char(ucode)
         elseif ucode < 2048 then
           c1 = floor(ucode / 64)
           c2 = ucode - c1 * 64
           c1 = c1 + 192
           c2 = c2 + 128
           if rest then
-            do return char, c1, c2 end
-            return char, c1, c2, rest, nil, nil
+            return char(c1, c2, rest)
           end
-          do return char, c1 end
-          return char, c1, c2, rest, nil, nil
+          return char(c1, c2)
         elseif ucode < 55296 or ucode >= 57344 then
           c1 = floor(ucode / 4096)
           ucode = ucode - c1 * 4096
@@ -267,11 +257,9 @@ local function newdecoder()
           c2 = c2 + 128
           c3 = c3 + 128
           if rest then
-            do return char, c1, c2, c3 end
-            return char, c1, c2, c3, rest, nil
+            return char(c1, c2, c3, rest)
           end
-          do return char, c1, c2 end
-          return char, c1, c2, c3, rest, nil
+          return char(c1, c2, c3)
         elseif ucode >= 55296 and ucode < 56320 then
           if 0 == f_str_surrogate_prev then
             f_str_surrogate_prev = ucode
@@ -297,11 +285,9 @@ local function newdecoder()
             c3 = c3 + 128
             c4 = c4 + 128
             if rest then
-              do return char, c1, c2, c3, c4 end
-              return char, c1, c2, c3, c4, rest
+              return char(c1, c2, c3, c4, rest)
             end
-            do return char, c1, c2, c3 end
-            return char, c1, c2, c3, c4, rest
+            return char(c1, c2, c3, c4)
           end
           decode_error("2nd surrogate pair byte appeared without 1st")
         end

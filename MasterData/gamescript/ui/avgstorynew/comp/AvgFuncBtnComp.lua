@@ -118,14 +118,12 @@ function AvgFuncBtnComp:BindPlaySpeed()
   self.binder:BindToRaw(function(_, value, _)
     TimeUtil.SetTimeScale(value)
   end, function()
-    do return self.GetTimeScale end
-    return self.GetTimeScale, self
+    return self:GetTimeScale()
   end)
   self.binder:BindToRaw(function(_, speed, _)
     self.avgPanel.avgVideoComp:SetPlaySpeed(speed)
   end, function()
-    do return self.GetTimeScale end
-    return self.GetTimeScale, self
+    return self:GetTimeScale()
   end)
   if not self.avgModel:IsNoBgDialog() then
     self:RecoverSavedSpeed()

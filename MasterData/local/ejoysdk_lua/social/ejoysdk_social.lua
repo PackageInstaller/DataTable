@@ -234,10 +234,7 @@ function M.is_support(platform)
   if vendor and vendor:is_support_ability({
     EV.ABILITY.SHARE
   }) then
-    do return end
-    return vendor.is_share_support, vendor, {
-      EV.ABILITY.SHARE
-    }, EV.ABILITY.SHARE, nil, nil, nil, nil
+    return vendor.is_share_support()
   end
   local param = {platform = platform}
   local ret

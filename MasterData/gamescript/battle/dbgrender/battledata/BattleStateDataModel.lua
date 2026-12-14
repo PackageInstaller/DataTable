@@ -60,8 +60,7 @@ local function createBattleStateDataModelActions(data)
       return ""
     end
     local stateC = BattleStateDataClient(firstState)
-    do return stateC.GetDesc end
-    return stateC.GetDesc, stateC
+    return stateC:GetDesc()
   end
   
   function actions:GetStateDesc(stateUid)
@@ -70,8 +69,7 @@ local function createBattleStateDataModelActions(data)
       return ""
     end
     local stateC = BattleStateDataClient(state)
-    do return stateC.GetDesc end
-    return stateC.GetDesc, stateC
+    return stateC:GetDesc()
   end
   
   function actions:CheckCardLightState(stateData, isAdd)
@@ -154,8 +152,7 @@ local function createBattleStateDataModelActions(data)
     if not cardUid then
       return {}
     end
-    do return self.GetShowStateList, self end
-    return self.GetShowStateList, self, cardUid
+    return self:GetShowStateList(cardUid)
   end
   
   function actions:GetCardStateListDesc(cardUid, ...)
@@ -188,7 +185,8 @@ local function createBattleStateDataModelActions(data)
         if stateCfg.ShowType == bc.StateShowType.Normal or stateCfg.ShowType == bc.StateShowType.Describe then
           local stateC = BattleStateDataClient(state)
           if stateC:ShowJudgement() then
-            desc = SkillUtils.AppendStateShowNameToDesc(desc, stateC:GetBuffName())
+            local appendText = SkillUtils.GetStateAppendShowText(stateCfg, stateC:GetBuffName(), stateC:GetDesc())
+            desc = SkillUtils.AppendStateShowNameToDesc(desc, appendText)
           end
         end
       end
@@ -308,8 +306,7 @@ local function createBattleStateDataModelActions(data)
   function actions:GetShowStateList(ownerUid)
     local caredUidList = self:GetCaredUidList(ownerUid)
     if #caredUidList > 1 then
-      do return self.GenerateShowStateList, self, ownerUid end
-      return self.GenerateShowStateList, self, ownerUid, ROLE_STATE_HIDE_TYPES
+      return self:GenerateShowStateList(ownerUid, ROLE_STATE_HIDE_TYPES)
     end
     if not self.stateMergedListMap then
       return {}
@@ -379,8 +376,7 @@ local function createBattleStateDataModelActions(data)
   
   function actions:GetRoleShowStateEffectDescGroup(roleUid, mergeStates)
     local stateList = self:GetShowStateList(roleUid, mergeStates)
-    do return self._GetRoleAndAwakerShowStateEffectDescGroup, self end
-    return self._GetRoleAndAwakerShowStateEffectDescGroup, self, stateList
+    return self:_GetRoleAndAwakerShowStateEffectDescGroup(stateList)
   end
   
   function actions:_GetRoleAndAwakerShowStateEffectDescGroup(stateList)

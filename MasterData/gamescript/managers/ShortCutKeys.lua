@@ -1,5 +1,7 @@
 local Input = CS.UnityEngine.Input
 local KeyCode = CS.UnityEngine.KeyCode
+local InputGetKey = Input.GetKey
+local InputGetKeyDown = Input.GetKeyDown
 local ShortCutKeys = {}
 ShortCutKeys.CtrlKeys = {
   KeyCode.LeftControl,
@@ -44,6 +46,40 @@ ShortCutKeys.SpecialKeys = {
   [KeyCode.LeftAlt] = "Alt",
   [KeyCode.RightAlt] = "Alt"
 }
+local CtrlKeySet = {}
+for _, key in ipairs(ShortCutKeys.CtrlKeys) do
+  CtrlKeySet[key] = true
+end
+local StringToKeyCodes = {}
+
+local function AddStringKey(str, key)
+  if not str or "" == str or not key then
+    return
+  end
+  local upper = string.upper(str)
+  local list = StringToKeyCodes[upper]
+  if not list then
+    list = {}
+    StringToKeyCodes[upper] = list
+  end
+  for i = 1, #list do
+    if list[i] == key then
+      return
+    end
+  end
+  list[#list + 1] = key
+end
+
+for key, str in pairs(NormalKeys) do
+  AddStringKey(str, key)
+end
+for key, str in pairs(ShortCutKeys.SpecialKeys) do
+  AddStringKey(str, key)
+end
+AddStringKey("CTRL", KeyCode.LeftControl)
+AddStringKey("CTRL", KeyCode.RightControl)
+AddStringKey("ESCAPE", KeyCode.Escape)
+AddStringKey("RETURN", KeyCode.Return)
 
 function ShortCutKeys.ProcessKeyInput()
 end
@@ -52,28 +88,91 @@ function ShortCutKeys.Key2String(key)
   return ShortCutKeys.SpecialKeys[key] or NormalKeys[key]
 end
 
+local function SplitComboParts(shortcutStr)
+  local parts = {}
+  local start = 1
+  local len = #shortcutStr
+  for i = 1, len do
+    local ch = shortcutStr:sub(i, i)
+    if "+" == ch or "#" == ch then
+      if i > start then
+        local part = shortcutStr:sub(start, i - 1):match("^%s*(.-)%s*$")
+        if "" ~= part then
+          parts[#parts + 1] = part
+        end
+      end
+      start = i + 1
+    end
+  end
+  if len >= start then
+    local part = shortcutStr:sub(start, len):match("^%s*(.-)%s*$")
+    if "" ~= part then
+      parts[#parts + 1] = part
+    end
+  end
+  return parts
+end
+
+function ShortCutKeys.GetKeysFromShortcut(shortcutStr)
+  local ctrlKeys = {}
+  local normalKeys = {}
+  if not shortcutStr or "" == shortcutStr then
+    return ctrlKeys, normalKeys
+  end
+  local parts = SplitComboParts(shortcutStr)
+  for i = 1, #parts do
+    local keyCodes = StringToKeyCodes[string.upper(parts[i])]
+    if keyCodes then
+      for j = 1, #keyCodes do
+        local key = keyCodes[j]
+        if CtrlKeySet[key] then
+          ctrlKeys[#ctrlKeys + 1] = key
+        else
+          normalKeys[#normalKeys + 1] = key
+        end
+      end
+    end
+  end
+  return ctrlKeys, normalKeys
+end
+
 local ctrlKeyStrList = {}
 local normalKeyStrList = {}
 
-function ShortCutKeys.GetPressKeyCodeStrs()
+function ShortCutKeys.GetPressKeyCodeStrs(watchNormalKeys, watchCtrlKeys, scanAll)
   table.clear(ctrlKeyStrList)
   table.clear(normalKeyStrList)
-  for _, key in ipairs(ShortCutKeys.CtrlKeys) do
-    if Input.GetKey(key) then
-      table.insert(ctrlKeyStrList, ShortCutKeys.Key2String(key))
+  if not Input.anyKeyDown then
+    return ctrlKeyStrList, normalKeyStrList
+  end
+  local ctrlList = scanAll and ShortCutKeys.CtrlKeys or watchCtrlKeys
+  if ctrlList then
+    for i = 1, #ctrlList do
+      local key = ctrlList[i]
+      if InputGetKey(key) then
+        ctrlKeyStrList[#ctrlKeyStrList + 1] = ShortCutKeys.Key2String(key)
+      end
     end
   end
-  for key in pairs(NormalKeys) do
-    if Input.GetKeyDown(key) then
-      table.insert(normalKeyStrList, ShortCutKeys.Key2String(key))
+  if scanAll then
+    for key in pairs(NormalKeys) do
+      if InputGetKeyDown(key) then
+        normalKeyStrList[#normalKeyStrList + 1] = ShortCutKeys.Key2String(key)
+      end
+    end
+  elseif watchNormalKeys then
+    for i = 1, #watchNormalKeys do
+      local key = watchNormalKeys[i]
+      if InputGetKeyDown(key) then
+        normalKeyStrList[#normalKeyStrList + 1] = ShortCutKeys.Key2String(key)
+      end
     end
   end
   return ctrlKeyStrList, normalKeyStrList
 end
 
 function ShortCutKeys.IsLeftMouseDown()
-  do return Input.GetKeyDown end
-  return Input.GetKeyDown, KeyCode.Mouse0
+  return InputGetKeyDown(KeyCode.Mouse0)
 end
 
 return ShortCutKeys

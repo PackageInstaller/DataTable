@@ -17,6 +17,9 @@ end
 
 function ProgressRewardViewBase:OnEnterView()
   self:_RefreshView()
+  if self.ui.UI_Common_Btn_Question then
+    self.ui.UI_Common_Btn_Question:SetActive(false)
+  end
 end
 
 function ProgressRewardViewBase:_RefreshView()
@@ -41,8 +44,7 @@ function ProgressRewardViewBase:_CreateRewardTableView()
     end
     return #self.progressDataList
   end, function(view, index)
-    do return self._ProgressCellAtIndex, self, view end
-    return self._ProgressCellAtIndex, self, view, index
+    return self:_ProgressCellAtIndex(view, index)
   end, function()
     return width, height
   end)

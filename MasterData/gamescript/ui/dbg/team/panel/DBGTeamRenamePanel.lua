@@ -36,8 +36,7 @@ function DBGTeamRenamePanel:OnBind(binder)
   binder:BindComponent(CommonPopupConfirmTips(self.ui.UI_Common_Popup_Tips_Confirm_S, commonPopupConfirmTipsData))
   binder:BindButtonClick(self.ui.Btn_Mask, System.fn(self, self.OnClose))
   binder:BindToText(self.ui.Placeholder, function()
-    do return LT.Text end
-    return LT.Text, "Formation_RenameTeam_Recommend_String"
+    return LT.Text("Formation_RenameTeam_Recommend_String")
   end)
   binder:BindToInputValueChange(self.ui.InputField_Name, function()
     local newName = self.binder:GetInputText(self.ui.InputField_Name)
@@ -120,8 +119,7 @@ end
 function DBGTeamRenamePanel:BindOldName()
   self.binder:BindToText(self.ui.Text_Old_Name, function()
     local teamName = DBGTeamDataUtils.GetDBGTeamName(self.model.teamType, self.index)
-    do return string.format, "%s%s", (LT.Text("Formation_RenameTeam_CurrentTeam_String")) end
-    return string.format, "%s%s", LT.Text("Formation_RenameTeam_CurrentTeam_String"), teamName
+    return string.format("%s%s", LT.Text("Formation_RenameTeam_CurrentTeam_String"), teamName)
   end)
 end
 

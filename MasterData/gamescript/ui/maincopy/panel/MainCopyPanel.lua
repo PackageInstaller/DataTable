@@ -76,8 +76,7 @@ function MainCopyPanel:OnBind(binder)
         table.insert(redReturnGroup, RedPointDataUtils.IsShowStageGroupRedPoint(stageGroupId))
       end
     end
-    do return RedPointDataUtils.PickHighWeightRedData end
-    return RedPointDataUtils.PickHighWeightRedData, redReturnGroup, pairs(CopyDataUtils.CalculateChapterIndex(hardMode))
+    return RedPointDataUtils.PickHighWeightRedData(redReturnGroup)
   end
   
   local mainTypeKey = PlayerDataUtils.GetFeatureMainTypeKey()
@@ -86,16 +85,14 @@ function MainCopyPanel:OnBind(binder)
     local itemData = {
       model = model,
       redFunc = function()
-        do return redFunc end
-        return redFunc, hardMode
+        return redFunc(hardMode)
       end,
       hardGroupShowLockFunc = function()
         local _, unlock = PlayerDataUtils.IsFeatureUnlock(feature, mainTypeKey, nil)
         return not unlock
       end,
       lockClickFunc = function()
-        do return PlayerDataUtils.AlertLockedTips, feature end
-        return PlayerDataUtils.AlertLockedTips, feature, mainTypeKey
+        return PlayerDataUtils.AlertLockedTips(feature, mainTypeKey)
       end,
       hardToggleClickFunc = function(isOn)
         if not isOn then
@@ -117,14 +114,11 @@ function MainCopyPanel:OnBind(binder)
   binder:BindComponent(MainCopyDifficultySwitchGroup(self.ui.UI_Chapter_Hard_Swich_Group_New, difficultyData))
   binder:BindToText(self.ui.Text_Title, function()
     if self.page.value == CommonDefine.MainCopyPanelPage.MainChapter then
-      do return LT.Text end
-      return LT.Text, "MainCopyTitle"
+      return LT.Text("MainCopyTitle")
     elseif self.page.value == CommonDefine.MainCopyPanelPage.LargeSubplot then
-      do return LT.Text end
-      return LT.Text, "LargeSubplotTitle"
+      return LT.Text("LargeSubplotTitle")
     elseif self.page.value == CommonDefine.MainCopyPanelPage.SmallSubplot then
-      do return LT.Text end
-      return LT.Text, "SmallSubplotTitle"
+      return LT.Text("SmallSubplotTitle")
     end
   end)
   binder:BindToVisible(self.ui.ScrollView_Chaper, function()

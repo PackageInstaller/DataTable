@@ -86,8 +86,7 @@ function IsClassOf(cls, classname)
   if not cls then
     return false
   end
-  do return _IsKindof, cls end
-  return _IsKindof, cls, classname
+  return _IsKindof(cls, classname)
 end
 
 function IsKindOf(obj, classname)
@@ -96,8 +95,7 @@ function IsKindOf(obj, classname)
   if "table" == t then
     mt = getmetatable(obj)
   end
-  do return IsClassOf, mt end
-  return IsClassOf, mt, classname
+  return IsClassOf(mt, classname)
 end
 
 function IsClass(t)

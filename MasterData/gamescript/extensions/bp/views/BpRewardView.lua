@@ -95,8 +95,7 @@ function BpRewardView:_InitRewardList()
     end
     return #BpRewardModel.Instance.bpRwardList
   end, function(view, index)
-    do return self._RewardCellAtIndex, self, view end
-    return self._RewardCellAtIndex, self, view, index
+    return self:_RewardCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -155,8 +154,7 @@ function BpRewardView:OneClickReceive()
       end
     end
     if energyItemNum > 0 then
-      do return GetEnergyCheckUtils.EnergyIsOverMax end
-      return GetEnergyCheckUtils.EnergyIsOverMax, energyItemNum, 1, BattlePassDataUtils.GetLevel()
+      return GetEnergyCheckUtils.EnergyIsOverMax(energyItemNum)
     else
       return false
     end
@@ -201,8 +199,7 @@ function BpRewardView:_GetRewardListJumpIdx()
   end
   local canReceiveNum = BattlePassDataUtils.GetAwardLevelNum()
   local showNum = ONEPAGESHOWNUM
-  do return math.max, bpLevel - math.min(canReceiveNum, showNum - 1) end
-  return math.max, bpLevel - math.min(canReceiveNum, showNum - 1), 1, showNum - 1
+  return math.max(bpLevel - math.min(canReceiveNum, showNum - 1), 1)
 end
 
 function BpRewardView:OpenBpLevelPurchasePanel()

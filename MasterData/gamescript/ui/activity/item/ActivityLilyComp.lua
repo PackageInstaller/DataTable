@@ -1,5 +1,4 @@
 local ActivityLilyComp, Super = System.NewClass("ActivityLilyComp", ActivityMagicStoryComp)
-local UIAnimationController = CS.Z1Client.UIAnimationController
 local T_PlayableDirector = typeof(CS.UnityEngine.Playables.PlayableDirector)
 
 function ActivityLilyComp:ctor(res, activityTid, model, params)
@@ -57,8 +56,7 @@ function ActivityLilyComp:BindShopItem()
       currencyIconObj:SetActive(isValidCurrency)
       if isValidCurrency then
         binder:BindToText(currencyTextObj, function()
-          do return ItemDataUtils.GetItemNum end
-          return ItemDataUtils.GetItemNum, currencyTid
+          return ItemDataUtils.GetItemNum(currencyTid)
         end)
         binder:SetImageSync(currencyIconObj, ItemDataUtils.GetIcon(currencyTid))
         currencyTypeCount = currencyTypeCount + 1
@@ -91,7 +89,7 @@ function ActivityLilyComp:BindShopItem()
     return valueTable
   end)
   self.binder:BindZ1Button(self.ui.Btn_Shop, function()
-    ShopController.Instance:OpenActivityShopView(self.activityTid)
+    MainShopController.Instance:OpenActivityShopView(self.activityTid)
   end)
   self.binder:BindComponent(RedDotComponent(self.ui.Red_Shop, nil, nil, System.fn(self, self._RedFunc)))
 end
@@ -123,8 +121,7 @@ end
 
 function ActivityLilyComp:_RedFunc()
   local shopTypeList = ShopExtModel.Instance:GetShopTypeListByActivityTid(self.activityTid)
-  do return RedPointDataUtils.GetShopRedByShopTypes end
-  return RedPointDataUtils.GetShopRedByShopTypes, shopTypeList
+  return RedPointDataUtils.GetShopRedByShopTypes(shopTypeList)
 end
 
 function ActivityLilyComp:OnOpenAnim(callback)

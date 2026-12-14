@@ -143,8 +143,7 @@ function PVPBattleRoleBloodUI:OnBindRoleEnergy(binder)
   binder:BindToRaw(function(_, percent)
     self.energyTw = self.ui.Image_D_Maniac.transform:DOLocalMoveX(self:GetBarFillPosX(percent), 0.3)
   end, function()
-    do return self.GetRoleEnergyPercent end
-    return self.GetRoleEnergyPercent, self
+    return self:GetRoleEnergyPercent()
   end)
   binder:BindToText(self.ui.Text_Numerical, function()
     return self.roleData:GetProperty(bc.AwakerProperty.ulti_energy) or 0
@@ -165,8 +164,7 @@ function PVPBattleRoleBloodUI:OnBindRoleEnergy(binder)
       self.ui.Text_C_Release:SetActive(value)
       self:UpdateUltiSkillEffect()
     end, function()
-      do return self.IsUltiSkillReady end
-      return self.IsUltiSkillReady, self
+      return self:IsUltiSkillReady()
     end)
   end
   binder:BindButtonClick(self.ui.Btn_Click_Ulti, function()

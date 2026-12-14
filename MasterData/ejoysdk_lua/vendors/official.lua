@@ -508,8 +508,7 @@ function OFFICIAL.get_account_binding_list(cb)
 end
 
 function OFFICIAL.merge_info(info, pinfo)
-  do return OFFICIAL.merge_helper, info end
-  return OFFICIAL.merge_helper, info, pinfo
+  return OFFICIAL.merge_helper(info, pinfo)
 end
 
 function OFFICIAL.simple_token()
@@ -543,8 +542,7 @@ function OFFICIAL.can_show_user_center()
     local vendor = EV.get(login_vendor)
     if vendor and type(vendor.can_show_user_center) == "function" then
       E.LOG.debug(TAG, "vendor.can_show_user_center")
-      do return end
-      return vendor.can_show_user_center, TAG, "vendor.can_show_user_center", login_vendor
+      return vendor.can_show_user_center()
     end
   end
   return true
@@ -666,72 +664,55 @@ end
 
 local proxies = {
   FB = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "FB"
+    return make_vendor_proxy("FB")
   end,
   APPLE = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "APPLE"
+    return make_vendor_proxy("APPLE")
   end,
   APPLE_LOGIN = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "APPLE_LOGIN"
+    return make_vendor_proxy("APPLE_LOGIN")
   end,
   APPLE_LOGIN_H5 = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "APPLE_LOGIN_H5"
+    return make_vendor_proxy("APPLE_LOGIN_H5")
   end,
   GOOGLE = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "GOOGLE"
+    return make_vendor_proxy("GOOGLE")
   end,
   GOOGLE_PLAY = function()
-    do return make_vendor_proxy, "GOOGLE_PLAY", EV.get("GOOGLE") end
-    return make_vendor_proxy, "GOOGLE_PLAY", EV.get("GOOGLE")
+    return make_vendor_proxy("GOOGLE_PLAY", EV.get("GOOGLE"))
   end,
   AGST = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, AGST.VENDOR_NAME
+    return make_vendor_proxy(AGST.VENDOR_NAME)
   end,
   AIRLINE = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "AIRLINE"
+    return make_vendor_proxy("AIRLINE")
   end,
   TWITTER_LOGIN = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "TWITTER_LOGIN"
+    return make_vendor_proxy("TWITTER_LOGIN")
   end,
   HW_LOGIN = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "HW_LOGIN"
+    return make_vendor_proxy("HW_LOGIN")
   end,
   LINE = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "LINE"
+    return make_vendor_proxy("LINE")
   end,
   CITA_LOGIN = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "CITA_LOGIN"
+    return make_vendor_proxy("CITA_LOGIN")
   end,
   ST_LOGIN = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "ST_LOGIN"
+    return make_vendor_proxy("ST_LOGIN")
   end,
   PGA_LOGIN = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "PGA_LOGIN"
+    return make_vendor_proxy("PGA_LOGIN")
   end,
   QR_LOGIN = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "QR_LOGIN"
+    return make_vendor_proxy("QR_LOGIN")
   end,
   DMM_LOGIN = function()
-    do return make_vendor_proxy end
-    return make_vendor_proxy, "DMM_LOGIN"
+    return make_vendor_proxy("DMM_LOGIN")
   end,
   OFFICIAL = function()
-    do return make_vendor_proxy, "OFFICIAL" end
-    return make_vendor_proxy, "OFFICIAL", OFFICIAL
+    return make_vendor_proxy("OFFICIAL", OFFICIAL)
   end
 }
 

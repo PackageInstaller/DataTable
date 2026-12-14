@@ -6,17 +6,21 @@ function RedDotStageGroupStarsProgTreeWork:ctor(args)
 end
 
 function RedDotStageGroupStarsProgTreeWork:Execute()
-  local curGroupData = CopyMainModel.Instance:GetGroupData(self.stageGroupTid)
+  return self:IsGroupStarsProgRed(self.stageGroupTid)
+end
+
+function RedDotStageGroupStarsProgTreeWork:IsGroupStarsProgRed(groupTid)
+  local curGroupData = CopyMainModel.Instance:GetGroupData(groupTid)
   if not curGroupData or not curGroupData.starGainInfo then
     return false
   end
-  local stageGroupCfg = DT.StageGroup[self.stageGroupTid]
+  local stageGroupCfg = DT.StageGroup[groupTid]
   if not stageGroupCfg or not stageGroupCfg.StageGroupDrop then
     return false
   end
   local progressDrops = stageGroupCfg.StageGroupDrop
   local starGainInfo = curGroupData.starGainInfo
-  local star = MainCopyDataUtils.GetStageGroupCurStar(self.stageGroupTid)
+  local star = MainCopyDataUtils.GetStageGroupCurStar(groupTid)
   for i = 1, #progressDrops, 2 do
     local needStar = progressDrops[i]
     local isAttach = star >= needStar

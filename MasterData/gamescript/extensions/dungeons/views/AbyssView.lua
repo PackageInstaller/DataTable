@@ -56,8 +56,7 @@ function AbyssView:_CreateStageGroupTableView()
     end
     return #self.stageGroupTidList
   end, function(view, index)
-    do return self._StageGroupCellAtIndex, self, view end
-    return self._StageGroupCellAtIndex, self, view, index
+    return self:_StageGroupCellAtIndex(view, index)
   end, function()
     return width, height
   end)

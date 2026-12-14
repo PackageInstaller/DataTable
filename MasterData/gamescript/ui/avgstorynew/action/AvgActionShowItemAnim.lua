@@ -13,8 +13,7 @@ function AvgActionShowItemAnim:ctor(...)
       end)
     end
   end, function()
-    do return self.avgModel.IsCaption end
-    return self.avgModel.IsCaption, self.avgModel
+    return self.avgModel:IsCaption()
   end)
 end
 

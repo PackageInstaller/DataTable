@@ -73,7 +73,13 @@ function BattleEffextPlayQueueCom:OnPlay_MultiTarget_EffectSfx(cmdId, targetUids
   self:IncreaseVFXRef(cmdId, maxValue)
   for _, targetUid in ipairs(targetUids) do
     local role = bg.battleScene:GetRoleByUid(targetUid)
-    role:PlayAwakerEffectSfx(targetUid, sfxConfigId, cmdId, castRoleUid)
+    if not role then
+      if not bg.isReplay then
+        Logger.Error("BattleEffextPlayQueueCom:OnPlay_MultiTarget_EffectSfx 找不到目标角色", tostring(targetUid))
+      end
+    else
+      role:PlayAwakerEffectSfx(targetUid, sfxConfigId, cmdId, castRoleUid)
+    end
   end
 end
 

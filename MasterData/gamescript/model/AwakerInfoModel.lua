@@ -16,14 +16,12 @@ local function createAwakerInfoViews()
   
   function views:GetAwakerName()
     local awakerConfig = self.dataSource:GetAwakerConfig()
-    do return LT.Text end
-    return LT.Text, awakerConfig.Name
+    return LT.Text(awakerConfig.Name)
   end
   
   function views:GetAwakerTitle()
     local awakerConfig = self.dataSource:GetAwakerConfig()
-    do return LT.Text end
-    return LT.Text, awakerConfig.Title
+    return LT.Text(awakerConfig.Title)
   end
   
   function views:GetAwakerIcon()
@@ -39,23 +37,19 @@ local function createAwakerInfoViews()
   function views:GetSchoolName()
     local awakerConfig = self.dataSource:GetAwakerConfig()
     local schoolConfig = DT.SchoolConfig[awakerConfig.School]
-    do return LT.Text end
-    return LT.Text, schoolConfig.Name
+    return LT.Text(schoolConfig.Name)
   end
   
   function views:GetAwakerLevel()
-    do return self.dataSource.GetAwakerLevel end
-    return self.dataSource.GetAwakerLevel, self.dataSource
+    return self.dataSource:GetAwakerLevel()
   end
   
   function views:IsAwakeSkillVisible()
-    do return self.HasAwaked end
-    return self.HasAwaked, self
+    return self:HasAwaked()
   end
   
   function views:HasAwaked()
-    do return self.dataSource.HasAwaked end
-    return self.dataSource.HasAwaked, self.dataSource
+    return self.dataSource:HasAwaked()
   end
   
   function views:GetSchoolIcon()
@@ -82,43 +76,35 @@ local function createAwakerInfoViews()
   end
   
   function views:GetUltiSkillId()
-    do return self.dataSource.GetUltiSkillId end
-    return self.dataSource.GetUltiSkillId, self.dataSource
+    return self.dataSource:GetUltiSkillId()
   end
   
   function views:GetUltiSkillLevel()
-    do return self.dataSource.GetUltiSkillLevel end
-    return self.dataSource.GetUltiSkillLevel, self.dataSource
+    return self.dataSource:GetUltiSkillLevel()
   end
   
   function views:GetUltiSkillDesc()
-    do return self.dataSource.GetUltiSkillDesc end
-    return self.dataSource.GetUltiSkillDesc, self.dataSource
+    return self.dataSource:GetUltiSkillDesc()
   end
   
   function views:GetSuperUltlSkillDesc()
-    do return self.dataSource.GetSuperUltlSkillDesc end
-    return self.dataSource.GetSuperUltlSkillDesc, self.dataSource
+    return self.dataSource:GetSuperUltlSkillDesc()
   end
   
   function views:GetUltiSkillName()
-    do return self.dataSource.GetUltiSkillName end
-    return self.dataSource.GetUltiSkillName, self.dataSource
+    return self.dataSource:GetUltiSkillName()
   end
   
   function views:GetAwakeCardDesc()
-    do return self.dataSource.GetAwakeCardDesc end
-    return self.dataSource.GetAwakeCardDesc, self.dataSource
+    return self.dataSource:GetAwakeCardDesc()
   end
   
   function views:GetAwakerCardName()
-    do return self.dataSource.GetAwakerCardName end
-    return self.dataSource.GetAwakerCardName, self.dataSource
+    return self.dataSource:GetAwakerCardName()
   end
   
   function views:GetShowAttrIds()
-    do return self.dataSource.GetShowAttrIds end
-    return self.dataSource.GetShowAttrIds, self.dataSource
+    return self.dataSource:GetShowAttrIds()
   end
   
   function views:GetAttrList()
@@ -162,8 +148,7 @@ local function createAwakerInfoViews()
   end
   
   function views:GetWeaponConfig(slotType)
-    do return self.dataSource.GetWeaponConfig, self.dataSource end
-    return self.dataSource.GetWeaponConfig, self.dataSource, slotType
+    return self.dataSource:GetWeaponConfig(slotType)
   end
   
   function views:GetWeaponName(slotType)
@@ -171,8 +156,7 @@ local function createAwakerInfoViews()
     if nil == weaponConfig then
       return ""
     end
-    do return LT.Text end
-    return LT.Text, weaponConfig.Name
+    return LT.Text(weaponConfig.Name)
   end
   
   function views:GetWeaponQualityImage(slotType)
@@ -190,8 +174,7 @@ local function createAwakerInfoViews()
     if nil == weapon then
       return ""
     end
-    do return ItemDataUtils.GetWeaponAttrName end
-    return ItemDataUtils.GetWeaponAttrName, weapon.tid
+    return ItemDataUtils.GetWeaponAttrName(weapon.tid)
   end
   
   function views:GetWeapponAttrValue(slotType)
@@ -199,8 +182,7 @@ local function createAwakerInfoViews()
     if nil == weapon then
       return ""
     end
-    do return ItemDataUtils.GetWeaponAttrValue end
-    return ItemDataUtils.GetWeaponAttrValue, weapon.tid
+    return ItemDataUtils.GetWeaponAttrValue(weapon.tid)
   end
   
   function views:GetWeaponStateDesc(slotType)
@@ -216,8 +198,7 @@ local function createAwakerInfoViews()
     local awakerUid = self.dataSource:GetAwakerUid()
     local stateDesc = SkillUtils.GetWeaponStateDesc(weapon.tid, weapon.level, inBattle, awakerUid)
     if not stateDesc or 0 == #stateDesc then
-      do return self.GetWeaponStoryDesc, self end
-      return self.GetWeaponStoryDesc, self, slotType, awakerUid
+      return self:GetWeaponStoryDesc(slotType)
     end
     return stateDesc
   end
@@ -255,21 +236,18 @@ local function createAwakerInfoViews()
   end
   
   function views:GetPvPAwakerUid()
-    do return self.dataSource.GetPvPAwakerUid end
-    return self.dataSource.GetPvPAwakerUid, self.dataSource
+    return self.dataSource:GetPvPAwakerUid()
   end
   
   function views:IsUltiSkillConfuse()
     if self.dataSource.IsUltiSkillConfuse then
-      do return self.dataSource.IsUltiSkillConfuse end
-      return self.dataSource.IsUltiSkillConfuse, self.dataSource
+      return self.dataSource:IsUltiSkillConfuse()
     end
     return false
   end
   
   function views:GetAwakerDataModel()
-    do return self.dataSource.GetAwakerDataModel end
-    return self.dataSource.GetAwakerDataModel, self.dataSource
+    return self.dataSource:GetAwakerDataModel()
   end
   
   function views:GetKeyWordTips()
@@ -280,14 +258,12 @@ local function createAwakerInfoViews()
     local ultiSkillId = self.dataSource:GetUltiSkillId()
     local ultiSkillLevel = self.dataSource:GetUltiSkillLevel()
     local awakerData = self:GetAwakerDataModel()
-    do return SkillUtils.GetSkillKeyWordTips, awakerData, ultiSkillId end
-    return SkillUtils.GetSkillKeyWordTips, awakerData, ultiSkillId, ultiSkillLevel
+    return SkillUtils.GetSkillKeyWordTips(awakerData, ultiSkillId, ultiSkillLevel)
   end
   
   function views:GetKeyWordEffectDescGroup()
     local tips = self:GetKeyWordTips()
-    do return SkillUtils.GetKeyWordEffectDescGroup end
-    return SkillUtils.GetKeyWordEffectDescGroup, tips
+    return SkillUtils.GetKeyWordEffectDescGroup(tips)
   end
   
   function views:GetAwakerStateDescGroup()

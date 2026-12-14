@@ -35,6 +35,11 @@ function BattleStateServer:ctor(owner, createArgs)
   if self.configData.MaxLayer and not createArgs.isRecover then
     local maxLayer = math.ceil(self.cmdServer:GetValueByCmd(self.configData.MaxLayer))
     self.data.layer = math.min(maxLayer, self.data.layer)
+    self.data.changedLayer = self.data.layer
+    if not createArgs.casterLayerList and createArgs.castRoleUid then
+      self.data.casterLayerList = self.data.casterLayerList or {}
+      self.data.casterLayerList[createArgs.castRoleUid] = self.data.layer
+    end
   end
   self:InitStateParams(createArgs)
   if createArgs.createArgs then
@@ -87,8 +92,7 @@ function BattleStateServer:LogBattleLayer(oldLayer, newLayer)
 end
 
 function BattleStateServer:GetOwnerName()
-  do return self.owner.GetBattleLogName end
-  return self.owner.GetBattleLogName, self.owner
+  return self.owner:GetBattleLogName()
 end
 
 function BattleStateServer:Dispose()
@@ -428,8 +432,7 @@ function BattleStateServer:GetCasterUid()
     return self.castRoleUid
   end
   if self.owner:is(BattleCardServer) then
-    do return self.owner.GetOwnerUid end
-    return self.owner.GetOwnerUid, self.owner, BattleCardServer
+    return self.owner:GetOwnerUid()
   end
   return self.owner.uid
 end
@@ -752,12 +755,10 @@ end
 
 function BattleStateServer:BanPropertyAndTrigger(action)
   if action == bc.BanPVPWeaponAction.Ban then
-    do return self.BanPropertyAndTrigger_Ban end
-    return self.BanPropertyAndTrigger_Ban, self
+    return self:BanPropertyAndTrigger_Ban()
   end
   if action == bc.BanPVPWeaponAction.Release then
-    do return self.BanPropertyAndTrigger_Release end
-    return self.BanPropertyAndTrigger_Release, self
+    return self:BanPropertyAndTrigger_Release()
   end
 end
 

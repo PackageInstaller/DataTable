@@ -41,6 +41,15 @@ local Text_Charge = readonly({
   Charge_140501_Name = {
     Text = "三倍福袋攻撃型hk"
   },
+  Charge_140502_Name = {
+    Text = "3倍福袋 防御型"
+  },
+  Charge_140503_Name = {
+    Text = "3倍福袋 防御型x7"
+  },
+  Charge_140504_Name = {
+    Text = "3倍福袋 防御型tw"
+  },
   Charge_140505_Name = {
     Text = "三倍福袋補助型hk"
   },
@@ -53,8 +62,20 @@ local Text_Charge = readonly({
   Charge_140508_Name = {
     Text = "三倍福袋攻撃型x7"
   },
+  Charge_140509_Name = {
+    Text = "3倍福袋 防御型hk"
+  },
+  Charge_153709_Name = {
+    Text = "特別薬剤"
+  },
+  Charge_153710_Name = {
+    Text = "無形者のギフト券"
+  },
+  Charge_153711_Name = {
+    Text = "薔薇金券"
+  },
   Charge_18362_Name = {
-    Text = "マンスリーパス"
+    Text = "月相観測"
   },
   Charge_18363_Name = {
     Text = "6480プラチナジェル"

@@ -22,14 +22,11 @@ function BattleDrawBtnItem:OnBind(binder)
   self.binder:BindToText(self.ui.Text_Count, function()
     if BattleManager.Instance:IsInBattle() then
       if self.deck == bc.CardDeck.HandDeck then
-        do return LT.Textf, "Battle_Cards_Number", self.deckCardNum.value, self.cardMgr:GetMaxHandDeckNum() end
-        return LT.Textf, "Battle_Cards_Number", self.deckCardNum.value, self.cardMgr:GetMaxHandDeckNum()
+        return LT.Textf("Battle_Cards_Number", self.deckCardNum.value, self.cardMgr:GetMaxHandDeckNum())
       end
-      do return tostring end
-      return tostring, self.deckCardNum.value, self.deckCardNum.value, self.cardMgr:GetMaxHandDeckNum()
+      return tostring(self.deckCardNum.value)
     else
-      do return tostring end
-      return tostring, self.deckCardNum.value + self.graveyardNum.value, self.graveyardNum.value, self.cardMgr:GetMaxHandDeckNum()
+      return tostring(self.deckCardNum.value + self.graveyardNum.value)
     end
   end)
   if self.deck == bc.CardDeck.DrawDeck then

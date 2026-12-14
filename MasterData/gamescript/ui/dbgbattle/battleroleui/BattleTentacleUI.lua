@@ -19,8 +19,7 @@ function BattleTentacleUI:OnBind(binder)
   self.ui.Image_Tentacle:SetActive(true)
   self.tentacleStatusItem = binder:BindComponent(TentacleStatusUIItem(self.ui.Group_First_Tentacle, self.ui.Group_Other_Tentacle, self.roleData))
   binder:BindToVisible(self.ui.Btn_Switch, function()
-    do return self.IsCanSwitch end
-    return self.IsCanSwitch, self
+    return self:IsCanSwitch()
   end)
   binder:BindButtonClick(self.ui.Btn_Switch, function()
     self:OnBtnSwitch()

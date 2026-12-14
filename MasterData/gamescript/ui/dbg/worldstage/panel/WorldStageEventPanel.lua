@@ -31,8 +31,7 @@ function WorldStageEventPanel:OnBind(binder)
   self:BindOptionItems(binder)
   self:InitData()
   binder:BindToText(self.ui.Text_Desc, function()
-    do return LT.Text end
-    return LT.Text, self.textDesc.value
+    return LT.Text(self.textDesc.value)
   end)
   UICommonBtnVibes.BindCommonBtnVibes(self.binder, self.ui.UI_Common_Btn_Vibes, self.gearData.uid)
   local commonPopupTipsData = {

@@ -17,5 +17,4 @@ GameData.IsUseTranslationConfig = CS.FrameWork.Z1Const.IsUseTranslationTextConfi
 GameData.ShareRewardFinish = false
 GameData.BindPhoneReward = false
 GameData.IsShowShortCut = false
-do return Vue.reactive end
-return Vue.reactive, GameData
+return Vue.reactive(GameData)

@@ -178,8 +178,7 @@ function M.add_wait_operation(type, player_ids, rtype)
 end
 
 function M.get_wait_operation()
-  do return util.deepcopy end
-  return util.deepcopy, wait_operation
+  return util.deepcopy(wait_operation)
 end
 
 function M.clear_wait_operation()

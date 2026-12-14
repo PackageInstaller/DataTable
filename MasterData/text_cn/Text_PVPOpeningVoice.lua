@@ -51,7 +51,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "过奖了，小店只是公平交易而已，要是来了太多只看不买的客人，我也是会头疼的呢。"
   },
   PVPOpeningVoice_100016_AwakerVoiceContent = {
-    Text = "不懂的惧怕的奴隶吗？很好，很有调教的趣味。"
+    Text = "不懂得惧怕的奴隶吗？很好，很有调教的趣味。"
   },
   PVPOpeningVoice_100017_AwakerVoiceContent = {
     Text = "居然有神明要求信徒抛却所有欲望，真是无趣的信仰啊。"
@@ -423,7 +423,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "化为……灰烬……"
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "鹦鹉螺号，全速前进！"
+    Text = "幻影号，全速前进！"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
     Text = "一次犯错只需惩罚，两次犯错便是愚蠢，我讨厌愚蠢的仆从。"
@@ -1146,6 +1146,66 @@ local Text_PVPOpeningVoice = readonly({
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "谁是那块容易下口的小点心呢……？"
   },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "临时文本预留给神王图鲁"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "临时文本"
+  },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "潜行的时候好像踩到了一根树枝……"
   },
@@ -1711,7 +1771,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "请见证，这真实之景——"
   },
   PVPOpeningVoice_99927_AwakerVoiceContent = {
-    Text = "请听听这首这夜莺对玫瑰的情诗吧！"
+    Text = "请听听这只夜莺对玫瑰的情诗吧！"
   },
   PVPOpeningVoice_99928_AwakerVoiceContent = {
     Text = "明白，艾尔瓦教官！"

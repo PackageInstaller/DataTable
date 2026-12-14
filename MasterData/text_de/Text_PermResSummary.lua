@@ -15,7 +15,7 @@ Sondereinsatzdokument  Normal &{s5} #Sondereinsatzdokument  Schwierig &{s6} #
 Bewusstseinsdrift  Normal &{s7} #Bewusstseinsdrift  Schwierig &{s8} #
 Abweichende Traumwelt  Normal &{s9} #Abweichende Traumwelt  Schwierig &{s10} #
 Multidimensionale Verbindung  Normal &{s11} #Multidimensionale Verbindung  Schwierig &{s12} #
-Fortpflanzungswahn  Abschlussbelohnung &{s13} #]]
+Reproduktionsrausch  Abschlussbelohnung &{s13} #]]
   },
   PermResSummary_133965_Desc = {
     Text = "Fusionsruine&{s1}#Verbotene Aufzeichnung&{s2}#\nReich der Dunkelheit – Chaos&{s3}#Reich der Dunkelheit – Aequor&{s4}#\nReich der Dunkelheit – Fleisch&{s5}#Reich der Dunkelheit – Ultra&{s6}#\nTranszendentes Wesen&{s7}#"

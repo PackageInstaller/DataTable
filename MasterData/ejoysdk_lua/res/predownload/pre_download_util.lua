@@ -68,8 +68,7 @@ function M.will_become_official(namespace, res_key)
 end
 
 function M.get_config(key)
-  do return CONFIG.get end
-  return CONFIG.get, key
+  return CONFIG.get(key)
 end
 
 return M

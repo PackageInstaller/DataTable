@@ -138,8 +138,7 @@ end
 
 function KeeperSkillSelectPanel:BindTexts()
   self.binder:BindToText(self.ui.Text_Chinese, function()
-    do return LT.Text end
-    return LT.Text, self.title or "Battle_ChooseCard"
+    return LT.Text(self.title or "Battle_ChooseCard")
   end)
 end
 

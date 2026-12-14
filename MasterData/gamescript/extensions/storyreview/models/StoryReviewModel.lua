@@ -332,8 +332,7 @@ end
 
 function StoryReviewModel:PopStory()
   if self.reviewingStoryList then
-    do return table.remove, self.reviewingStoryList end
-    return table.remove, self.reviewingStoryList, 1
+    return table.remove(self.reviewingStoryList, 1)
   end
 end
 

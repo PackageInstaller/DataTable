@@ -16,8 +16,7 @@ local XORCipher = {}
 XORCipher.__index = XORCipher
 
 function XORCipher.new(key)
-  do return setmetatable, {key = key, now = 0} end
-  return setmetatable, {key = key, now = 0}, XORCipher
+  return setmetatable({key = key, now = 0}, XORCipher)
 end
 
 function XORCipher:encrypt(data)
@@ -31,8 +30,7 @@ function XORCipher:encrypt(data)
     now = now % key_len
   end
   self.now = now
-  do return table.concat end
-  return table.concat, ret, 1, nil, char(bitutil.bxor(byte(data, i), byte(key, now))), bitutil.bxor(byte(data, i), byte(key, now))
+  return table.concat(ret)
 end
 
 XORCipher.decrypt = XORCipher.encrypt
@@ -148,8 +146,7 @@ local SYNC = "sync"
 
 local function call_handler(handler, ...)
   if handler then
-    do return handler, ... end
-    return handler, ...
+    return handler(...)
   end
 end
 
@@ -424,8 +421,7 @@ function log_util.table_tostring(table, key_to_val_symbol, log_table_name)
     return result_value
   end
   
-  do return output, table end
-  return output, table, _indent
+  return output(table, _indent)
 end
 
 function log_util.table_tojson(table)
@@ -461,8 +457,7 @@ function log_util.table_tojson(table)
     return result_value
   end
   
-  do return output, table end
-  return output, table, _indent
+  return output(table, _indent)
 end
 
 M.log_util = log_util
@@ -570,8 +565,7 @@ function M.verify_utf_char(raw_string)
     end
     index_of_raw_string = index_of_raw_string + count_1_of_byte
   end
-  do return table.concat end
-  return table.concat, new_string, new_string, "?", new_string, "?"
+  return table.concat(new_string)
 end
 
 function M.get_continuous_1_count_of_byte(num)
@@ -639,9 +633,7 @@ function M.do_export_wrapping(target, error_handler_tp)
   for k, v in pairs(target) do
     if type(v) == "function" and not E.Utils.start_with(k, "_") and not E.Utils.start_with(k, "async_") then
       local function func_wraper(...)
-        do return M.ejoysdk_call, error_handler_tp, v, ... end
-        
-        return M.ejoysdk_call, error_handler_tp, v, ...
+        return M.ejoysdk_call(error_handler_tp, v, ...)
       end
       
       target[k] = func_wraper
@@ -683,8 +675,7 @@ function M.ejoysdk_call(error_handler_tp, func, ...)
       }
     end
   else
-    do return func, ... end
-    return func, ...
+    return func(...)
   end
 end
 
@@ -766,12 +757,10 @@ function M.compareTable(t1, t2)
   local mt1 = getmetatable(t1)
   local mt2 = getmetatable(t2)
   if mt1 and mt1.__eq then
-    do return mt1.__eq, t1 end
-    return mt1.__eq, t1, t2, nil, nil, nil, nil, nil, nil
+    return mt1.__eq(t1, t2)
   end
   if mt2 and mt2.__eq then
-    do return mt2.__eq, t1 end
-    return mt2.__eq, t1, t2, nil, nil, nil, nil, nil, nil
+    return mt2.__eq(t1, t2)
   end
   if #t1 ~= #t2 then
     return false

@@ -194,8 +194,7 @@ end
 function AlertConfirm2View:_GetBtnType(btnCfgValue)
   if 1 == btnCfgValue then
     if self._leftBtnTypeFunc then
-      do return end
-      return self._leftBtnTypeFunc
+      return self._leftBtnTypeFunc()
     else
       return CommonDefine.BtnType.High
     end

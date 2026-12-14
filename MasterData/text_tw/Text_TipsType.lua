@@ -371,7 +371,7 @@ local Text_TipsType = readonly({
     Text = "建築已存在不能再次建設"
   },
   TipsType_10103_Desc = {
-    Text = "升級/建設所需要的的道具不足"
+    Text = "升級/建設所需要的道具不足"
   },
   TipsType_10104_Desc = {
     Text = "位置已存在喚醒體,無法入駐"
@@ -455,7 +455,7 @@ local Text_TipsType = readonly({
     Text = "修復完成"
   },
   TipsType_10133_Desc = {
-    Text = "GM 添加道具根據道具名【\"..arg1..\"】沒有找到對應的道具"
+    Text = "GM 添加道具根據道具名【{s1}】沒有找到對應的道具"
   },
   TipsType_10135_Desc = {
     Text = "當前：按{s1}"
@@ -539,7 +539,7 @@ local Text_TipsType = readonly({
     Text = "變化成功"
   },
   TipsType_10173_Desc = {
-    Text = "已複製到剪切板"
+    Text = "已複製到剪貼簿"
   },
   TipsType_10174_Desc = {
     Text = "已成功獲得指令卡"
@@ -749,7 +749,7 @@ local Text_TipsType = readonly({
     Text = "打開背包界面"
   },
   TipsType_10249_Desc = {
-    Text = "檢測到您上次異常下線、現已將「靈啡肽」及應得物資返還、可打開背包查看"
+    Text = "檢測到您上次異常下線，現已將「靈啡肽」及應得物資返還，可打開背包查看"
   },
   TipsType_10250_Desc = {
     Text = "AVG版僅提供個別建築，此處表示建築總數為17"
@@ -816,7 +816,7 @@ local Text_TipsType = readonly({
   },
   TipsType_10271_Desc = {Text = "確認"},
   TipsType_10272_Desc = {
-    Text = "伺服器尚未開放，請稍後再試。"
+    Text = "伺服器尚未開放，請稍候再試。"
   },
   TipsType_10274_Desc = {
     Text = "未找到對應密境"
@@ -1590,7 +1590,7 @@ local Text_TipsType = readonly({
     Text = "當前已擁有該造物，無法重複獲取"
   },
   TipsType_10558_Desc = {
-    Text = "即將獲得系統剪切板中的內容並進行<Positive:【粘貼】>，\n是否確認？"
+    Text = "即將獲得系統剪貼板中的內容並進行<Positive:【黏貼】>，\n是否確認？"
   },
   TipsType_10558_RightBtnDesc = {Text = "確認"},
   TipsType_10558_Title = {
@@ -1615,10 +1615,10 @@ local Text_TipsType = readonly({
     Text = "銀芯通訊異常，請檢查網路並重試({s1})"
   },
   TipsType_10566_Desc = {
-    Text = "銀芯通訊異常，請稍後重試({s1})"
+    Text = "銀芯通訊異常，請稍候重試（{s1}）"
   },
   TipsType_10567_Desc = {
-    Text = "獲取伺服器信息失敗！{s1}"
+    Text = "獲取伺服器資訊失敗！{s1}"
   },
   TipsType_10568_Desc = {
     Text = "請先選擇伺服器"
@@ -1813,7 +1813,7 @@ local Text_TipsType = readonly({
   },
   TipsType_10626_RightBtnDesc = {Text = "確認"},
   TipsType_10628_Desc = {
-    Text = "新的名字不可與當前重複"
+    Text = "更改名稱不能與當前名稱一致"
   },
   TipsType_10629_Desc = {
     Text = "請輸入{s1}~{s2}個字元"
@@ -1842,7 +1842,7 @@ local Text_TipsType = readonly({
     Text = "當前月卡剩餘天數已超過{s1}天，無法累計。"
   },
   TipsType_10635_Desc = {
-    Text = "所需「源液」不足、是否前往源液提煉？"
+    Text = "所需「源液」不足，是否前往源液提煉？"
   },
   TipsType_10635_RightBtnDesc = {Text = "確認"},
   TipsType_10636_Desc = {
@@ -1944,7 +1944,7 @@ local Text_TipsType = readonly({
     Text = "啟動成功"
   },
   TipsType_10719_Desc = {
-    Text = "「千面印章」不足、可在「置換設定」中選擇材料置換"
+    Text = "「千面印章」不足，可在「置換設定」中選擇材料置換"
   },
   TipsType_10720_Desc = {
     Text = "已切換為1倍速"
@@ -1953,7 +1953,7 @@ local Text_TipsType = readonly({
     Text = "已切換為2倍速"
   },
   TipsType_10722_Desc = {
-    Text = "校園入口擁堵中，請稍後重試"
+    Text = "校園入口擁堵中，請稍候重試"
   },
   TipsType_10724_Desc = {
     Text = "保存失敗，相冊權限未開啟或內存不足"
@@ -1968,7 +1968,7 @@ local Text_TipsType = readonly({
     Text = "本源形態不可派遣，請重新選擇"
   },
   TipsType_10736_Desc = {
-    Text = "「靈啡肽」已充足、無需補充"
+    Text = "「靈啡肽」已充足，無需補充"
   },
   TipsType_10737_Desc = {
     Text = "檢測到新的遊戲版本，請重新啟動遊戲更新以保證正常體驗。"
@@ -2010,7 +2010,7 @@ local Text_TipsType = readonly({
     Text = "生日日期有誤，無法設置"
   },
   TipsType_10746_Desc = {
-    Text = "已複製到剪切板"
+    Text = "已複製到剪貼簿"
   },
   TipsType_10747_Desc = {
     Text = "點贊成功"
@@ -2104,7 +2104,7 @@ local Text_TipsType = readonly({
     Text = "今日代理已完成，不可重複代理"
   },
   TipsType_10821_Desc = {
-    Text = "當前暫無物資，請稍後再來"
+    Text = "當前暫無物資，請稍候再來"
   },
   TipsType_10822_Desc = {
     Text = "活動已結束"
@@ -2184,14 +2184,14 @@ local Text_TipsType = readonly({
   },
   TipsType_10907_Desc = {Text = "已解鎖"},
   TipsType_10908_Desc = {
-    Text = "{s1}啟靈等級已滿、繼續領取將轉為<TipsHighlightText:「靈魂回溯碎片」× 2>、<TipsHighlightText:「根源沉澱」× 250>、是否確認喚醒？"
+    Text = "{s1}啟靈等級已滿，繼續領取將轉為<TipsHighlightText:「靈魂回溯碎片」× 2>、<TipsHighlightText:「根源沉澱」× 250>，是否確認喚醒？"
   },
   TipsType_10908_RightBtnDesc = {Text = "確認"},
   TipsType_10908_Title = {
     Text = "喚醒確認"
   },
   TipsType_10909_Desc = {
-    Text = "{s1}已喚醒、繼續領取將轉為<TipsHighlightText:「殘片·{s2}」× 1>和<TipsHighlightText:「根源沉澱」× 50>、是否確認喚醒？"
+    Text = "{s1}已喚醒，繼續領取將轉為<TipsHighlightText:「殘片·{s2}」× 1>和<TipsHighlightText:「根源沉澱」× 50>，是否確認喚醒？"
   },
   TipsType_10909_RightBtnDesc = {Text = "確認"},
   TipsType_10909_Title = {
@@ -2244,7 +2244,7 @@ local Text_TipsType = readonly({
     Text = "暫未解鎖"
   },
   TipsType_10920_Desc = {
-    Text = "在限時活動「相位逆轉」中累積「魔法橡果」× {s1} 即可解鎖、是否前往「相位逆轉」？"
+    Text = "在限時活動「相位逆轉」中累積「魔法橡果」× {s1} 即可解鎖，是否前往「相位逆轉」？"
   },
   TipsType_10920_RightBtnDesc = {Text = "確認"},
   TipsType_10920_Title = {
@@ -2354,7 +2354,7 @@ local Text_TipsType = readonly({
   },
   TipsType_20018_RightBtnDesc = {Text = "確認"},
   TipsType_20019_Desc = {
-    Text = "「銀芯」不足、是否前往商城購買？"
+    Text = "「銀芯」不足，是否前往商城購買？"
   },
   TipsType_20020_Desc = {
     Text = "進階{s1}通關後解鎖此進階難度"
@@ -2365,7 +2365,7 @@ local Text_TipsType = readonly({
   },
   TipsType_20021_RightBtnDesc = {Text = "確認"},
   TipsType_20022_Desc = {
-    Text = "「銀芯」不足、是否前往購買"
+    Text = "「銀芯」不足，是否前往購買"
   },
   TipsType_20022_RightBtnDesc = {Text = "確認"},
   TipsType_20022_Title = {
@@ -2411,11 +2411,11 @@ local Text_TipsType = readonly({
     Text = "暫未解鎖"
   },
   TipsType_20033_Desc = {
-    Text = "當前挑戰次數不足、是否消耗「銀芯」× 500 重置？"
+    Text = "當前挑戰次數不足，是否消耗「銀芯」× 500 重置？"
   },
   TipsType_20033_RightBtnDesc = {Text = "確認"},
   TipsType_20034_Desc = {
-    Text = "當前挑戰冷卻中、是否消耗「銀芯」× 50 重置？"
+    Text = "當前挑戰冷卻中，是否消耗「銀芯」× 50 重置？"
   },
   TipsType_20034_RightBtnDesc = {Text = "確認"},
   TipsType_20035_Desc = {
@@ -2451,7 +2451,7 @@ local Text_TipsType = readonly({
     Text = "退出調查"
   },
   TipsType_20040_Desc = {
-    Text = "<WeaponEffect_Num:主動退出調查將消耗「靈啡肽」× {s1}。>確認後本次調查將會失敗、無法獲得後續調查獎勵、是否確認結束調查？"
+    Text = "<WeaponEffect_Num:主動退出調查將消耗「靈啡肽」× {s1}。>確認後本次調查將會失敗，無法獲得後續調查獎勵，是否確認結束調查？"
   },
   TipsType_20040_RightBtnDesc = {Text = "確認"},
   TipsType_20040_Title = {
@@ -2503,21 +2503,21 @@ local Text_TipsType = readonly({
     Text = "加速確認"
   },
   TipsType_20047_Desc = {
-    Text = "缺少 {s1} 個<Blue:「{s2}」>、是否消耗<Blue:「銀芯」×{s3}>購買？"
+    Text = "缺少 {s1} 個<Blue:「{s2}」>，是否消耗<Blue:「銀芯」×{s3}>購買？"
   },
   TipsType_20047_RightBtnDesc = {Text = "確認"},
   TipsType_20047_Title = {
     Text = "購買確認"
   },
   TipsType_20048_Desc = {
-    Text = "缺少 {s1} 個<Blue:「{s2}」>、是否消耗<Blue:「銀芯」×{s3}>購買？"
+    Text = "缺少 {s1} 個<Blue:「{s2}」>，是否消耗<Blue:「銀芯」×{s3}>購買？"
   },
   TipsType_20048_RightBtnDesc = {Text = "確認"},
   TipsType_20048_Title = {
     Text = "購買確認"
   },
   TipsType_20049_Desc = {
-    Text = "<Blue:「{s1}」> 已被 <Blue:「{s2}」> 所裝備、是否確認更換？"
+    Text = "<Blue:「{s1}」> 已被 <Blue:「{s2}」> 所裝備，是否確認更換？"
   },
   TipsType_20049_RightBtnDesc = {Text = "確認"},
   TipsType_20049_Title = {
@@ -2802,21 +2802,21 @@ local Text_TipsType = readonly({
     Text = "斷線提示"
   },
   TipsType_20087_Desc = {
-    Text = "是否確認消耗<TipsHighlightText:{s1} × {s2}>、開啟<TipsHighlightText:{s3}>？"
+    Text = "是否確認消耗<TipsHighlightText:{s1} × {s2}>，開啟<TipsHighlightText:{s3}>？"
   },
   TipsType_20087_RightBtnDesc = {Text = "確認"},
   TipsType_20087_Title = {
     Text = "開啟確認"
   },
   TipsType_20088_Desc = {
-    Text = "領取後「靈啡肽」將溢出、超出{s1}的部分無法獲得。\n是否繼續領取？"
+    Text = "領取後「靈啡肽」將溢出，超出{s1}的部分無法獲得。\n是否繼續領取？"
   },
   TipsType_20088_RightBtnDesc = {Text = "確認"},
   TipsType_20088_Title = {
     Text = "靈啡肽溢出"
   },
   TipsType_20089_Desc = {
-    Text = "消耗「薔薇金券」×<Blue: {s1} >刷新庫存 \n 剩餘刷新次數：<Blue:{s2}> \n 刷新次數越多、所需「薔薇金券」數量越多"
+    Text = "消耗「薔薇金券」×<Blue: {s1} >刷新庫存 \n 剩餘刷新次數：<Blue:{s2}> \n 刷新次數越多，所需「薔薇金券」數量越多"
   },
   TipsType_20089_RightBtnDesc = {Text = "確認"},
   TipsType_20089_Title = {
@@ -3139,7 +3139,7 @@ local Text_TipsType = readonly({
     Text = "解鎖確認"
   },
   TipsType_20139_Desc = {
-    Text = "確認消耗<Blue:「{s1}」×{s3}>、開啟<Blue:「{s2}」>嗎？"
+    Text = "確認消耗<Blue:「{s1}」×{s3}>，開啟<Blue:「{s2}」>嗎？"
   },
   TipsType_20139_RightBtnDesc = {Text = "確認"},
   TipsType_20139_Title = {
@@ -3177,7 +3177,7 @@ local Text_TipsType = readonly({
     Text = "重置確認"
   },
   TipsType_20152_Desc = {
-    Text = "「{s1}」不足、是否使用「薔薇金券」× {s2}補齊？"
+    Text = "「{s1}」不足，是否使用「薔薇金券」× {s2}補齊？"
   },
   TipsType_20152_RightBtnDesc = {Text = "確認"},
   TipsType_20152_Title = {
@@ -3205,7 +3205,7 @@ local Text_TipsType = readonly({
     Text = "疊位確認"
   },
   TipsType_20156_Desc = {
-    Text = "是否確認消耗<TipsHighlightText:「現實起點」× 1>解鎖？\n（慾海翻波活動期間、解鎖所需的「現實起點」從{s1}個降低為{s2}個。）"
+    Text = "是否確認消耗<TipsHighlightText:「現實起點」× 1>解鎖？\n（慾海翻波活動期間，解鎖所需的「現實起點」從{s1}個降低為{s2}個。）"
   },
   TipsType_20156_RightBtnDesc = {Text = "確認"},
   TipsType_20156_Title = {
@@ -3226,7 +3226,7 @@ local Text_TipsType = readonly({
     Text = "退出確認"
   },
   TipsType_20159_Desc = {
-    Text = "<TipsHighlightText:「{s1}」>超出上限<TipsHighlightText: {s2}>個、每個已轉換為<Blue:「無形者的請柬」× 1>"
+    Text = "<TipsHighlightText:「{s1}」>超出上限<TipsHighlightText: {s2}>個，每個已轉換為<Blue:「無形者的請柬」× 1>"
   },
   TipsType_20159_Title = {
     Text = "轉換提示"
@@ -3239,7 +3239,7 @@ local Text_TipsType = readonly({
     Text = "補償提示"
   },
   TipsType_20161_Desc = {
-    Text = "<TipsHighlightText:「{s1}」>超出上限<TipsHighlightText: {s2}>個、每個已轉換為<Blue:「薔薇金券」× 5000>"
+    Text = "<TipsHighlightText:「{s1}」>超出上限<TipsHighlightText: {s2}>個，每個已轉換為<Blue:「薔薇金券」× 5000>"
   },
   TipsType_20161_Title = {
     Text = "轉換提示"
@@ -3349,7 +3349,7 @@ local Text_TipsType = readonly({
   },
   TipsType_20187_LeftBtnDesc = {Text = "確認"},
   TipsType_20188_Desc = {
-    Text = "存儲空間不足，需要預留至少{s1}存儲空間，否則運行時可能導致資源丟失，是否繼續下載新？"
+    Text = "儲存空間不足，需要預留至少{s1}儲存空間，否則運行時可能導致資源丟失，是否繼續下載新資源？"
   },
   TipsType_20188_RightBtnDesc = {Text = "確認"},
   TipsType_20189_Desc = {
@@ -3388,14 +3388,14 @@ local Text_TipsType = readonly({
     Text = "還未完成任務，請完成任務後再來領取！"
   },
   TipsType_20199_Desc = {
-    Text = "領取後「代理憑證」將超出擁有上限、\n超出部分將不會獲得。\n是否繼續領取？"
+    Text = "領取後「代理憑證」將超出擁有上限，\n超出部分將不會獲得。\n是否繼續領取？"
   },
   TipsType_20199_RightBtnDesc = {Text = "確認"},
   TipsType_20199_Title = {
     Text = "領取確認"
   },
   TipsType_20200_Desc = {
-    Text = "申請試訓代理將消耗 <Blue:「代理憑證」× 1>\n申請後將直接完成每日試訓、是否確認？"
+    Text = "申請試訓代理將消耗 <Blue:「代理憑證」× 1>\n申請後將直接完成每日試訓，是否確認？"
   },
   TipsType_20200_RightBtnDesc = {Text = "確認"},
   TipsType_20200_Title = {
@@ -3517,7 +3517,7 @@ local Text_TipsType = readonly({
   },
   TipsType_20221_LeftBtnDesc = {Text = "確認"},
   TipsType_20222_Desc = {
-    Text = "存儲空間不足，需要預留至少{s1}存儲空間，否則運行時可能導致資源丟失，是否繼續下載新？"
+    Text = "儲存空間不足，需要預留至少{s1}儲存空間，否則運行時可能導致資源丟失，是否繼續下載新資源？"
   },
   TipsType_20222_RightBtnDesc = {Text = "確認"},
   TipsType_20223_Desc = {
@@ -3703,7 +3703,7 @@ local Text_TipsType = readonly({
     Text = "邀請確認"
   },
   TipsType_20353_Desc = {
-    Text = "邀請碼已複製至剪切板。"
+    Text = "邀請碼已複製至剪貼板。"
   },
   TipsType_20354_Desc = {
     Text = "您已是對方的邀請人。"
@@ -3868,6 +3868,20 @@ local Text_TipsType = readonly({
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "使用確認"
   },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = "解鎖核心課題，可在本期課題持續期間進行不限次戰鬥回溯。\n是否前往解鎖？"
+  },
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {Text = "確認"},
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "時序逆行"
+  },
+  TipsType_BacktrackNoActionTips_Desc = {
+    Text = "本回合還未進行任何操作。\n是否確認回溯？"
+  },
+  TipsType_BacktrackNoActionTips_RightBtnDesc = {Text = "確認"},
+  TipsType_BacktrackNoActionTips_Title = {
+    Text = "時序逆行"
+  },
   TipsType_BattleCreateFail_Desc = {
     Text = "戰鬥創建失敗"
   },
@@ -3956,7 +3970,7 @@ local Text_TipsType = readonly({
     Text = "調查確認"
   },
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "是否消耗「薔薇金券」× {s1} 進行購買？"
+    Text = "是否消耗「{s1}」× {s2} 進行購買？"
   },
   TipsType_CoinBulkBuyConfirm_RightBtnDesc = {Text = "確認"},
   TipsType_CoinBulkBuyConfirm_Title = {
@@ -3970,11 +3984,11 @@ local Text_TipsType = readonly({
   },
   TipsType_DiskIsFullOrViolation_RightBtnDesc = {Text = "確認"},
   TipsType_DiskSpaceNotEnough_Desc = {
-    Text = "存儲空間不足，是否繼續嘗試下載？"
+    Text = "儲存空間不足，是否繼續嘗試下載？"
   },
   TipsType_DiskSpaceNotEnough_RightBtnDesc = {Text = "確認"},
   TipsType_DoubleExBPBuyConfirm_Desc = {
-    Text = "是否消耗<Blue:「源液」× {s1} >購買？\n <color=#ACBFCA>本期為特殊課題、核心課題的價格降低</color>"
+    Text = "是否消耗<Blue:「源液」× {s1} >購買？\n <color=#ACBFCA>本期為特殊課題，核心課題的價格降低</color>"
   },
   TipsType_DoubleExBPBuyConfirm_RightBtnDesc = {Text = "購買"},
   TipsType_DoubleExBPBuyConfirm_Title = {
@@ -3985,6 +3999,13 @@ local Text_TipsType = readonly({
   },
   TipsType_FilterMaxAwakerCountTips_Desc = {
     Text = "最多選擇 {s1} 名喚醒體進行篩選"
+  },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = "銀鑰感知到致命危機，是否啟用應急靈知體？\n<Blue:（首次復活不消耗應急靈知體）>"
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {Text = "確認"},
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "復活確認"
   },
   TipsType_FollowBackConfirm_Desc = {
     Text = "確定對當前頁的 <color=#5EF2FF>{s1}</color> 名追隨者進行關注？\n\n<color=#96947F>當前關注 </color>{s2}<color=#A0A0A0>/{s3}\n超出上限之後將無法關注</color>"
@@ -4000,6 +4021,13 @@ local Text_TipsType = readonly({
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "強化確認"
   },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = "檢測到有新版本，請及時更新：\n{s1}\n（可在GM中關閉）"
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {Text = "確認"},
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "版本資訊"
+  },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
     Text = "此操作將消耗大量資源，適合想將喚醒體的能力培養到極限的情況，確認強化「內在靈格」嗎？"
   },
@@ -4008,7 +4036,7 @@ local Text_TipsType = readonly({
     Text = "強化確認"
   },
   TipsType_InCharging_Desc = {
-    Text = "訂單處理中、請勿重複支付。\n若支付已完成、請耐心等待系統發放獎勵。\n若支付未完成、請嘗試重啟遊戲後重試。\n如有疑問、請聯繫客服。"
+    Text = "訂單處理中，請勿重複支付。\n若支付已完成，請耐心等待系統發放獎勵。\n若支付未完成，請嘗試重啟遊戲後重試。\n如有疑問，請聯繫客服。"
   },
   TipsType_InCharging_RightBtnDesc = {Text = "確認"},
   TipsType_InCharging_Title = {
@@ -4023,6 +4051,9 @@ local Text_TipsType = readonly({
   TipsType_LimitAwakerEnlightenmentOverflowTips_RightBtnDesc = {Text = "繼續"},
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "確認選擇"
+  },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "完成{s1}關卡「{s2}」後解鎖。"
   },
   TipsType_MainResetBG_Desc = {
     Text = "是否需要將宿舍的背景<Blue:「畫面」>與<Blue:「音樂」>恢復到默認？"
@@ -4056,10 +4087,10 @@ local Text_TipsType = readonly({
     Text = "調查失敗"
   },
   TipsType_PVEReplayErrorTips_Desc = {
-    Text = "獲取戰鬥回放錯誤，請稍後重試"
+    Text = "獲取戰鬥回放錯誤，請稍候重試"
   },
   TipsType_PVEReplayMaxRounds_Desc = {
-    Text = "回放已達到25回合的最大限制，\n回放結束。"
+    Text = "回放已達到 {s1} 回合的最大限制，\n回放結束。"
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {Text = "確認"},
   TipsType_PVEReplayMaxRounds_Title = {
@@ -4081,10 +4112,10 @@ local Text_TipsType = readonly({
     Text = "戰鬥回放中不可進行操作"
   },
   TipsType_PVETeamShareCodeCopyTips_Desc = {
-    Text = "已複製到剪切板"
+    Text = "已複製到剪貼簿"
   },
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "未能正確識別到剪切板內有 <color=#5EF2FF>調查行動</color> 編隊"
+    Text = "未能正確識別到剪貼板內有 <color=#5EF2FF>調查行動</color> 編隊"
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = "是否確認保存該編隊碼對應的隊伍配置？\n未持有該配置的部分將會被空置。"
@@ -4115,7 +4146,7 @@ local Text_TipsType = readonly({
     Text = "投降確認"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "未能正確識別到剪切板內有 <color=#5EF2FF>相位對弈</color> 編隊"
+    Text = "未能正確識別到剪貼板內有 <color=#5EF2FF>相位對弈</color> 編隊"
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "是否需要拉黑這位守密人？"
@@ -4143,13 +4174,13 @@ local Text_TipsType = readonly({
     Text = "「基礎活性離子」\n·解鎖後，本期課題持續期間在「日常試訓」的「基礎活性離子」累積獎勵中獲得的「現實起點」、「無垢之芯」、「經驗」、「銀芯」提升至 3 倍。購買「核心課題」後會補發本期已領取的「基礎活性離子」累積獎勵的額外倍率部分。"
   },
   TipsType_PassportHoistTips2_Desc = {
-    Text = "「時序逆行」\n·可在戰鬥中返回經歷過的回合。\n·可返回至戰鬥的前 25 回合中的任意一個回合。\n·重新挑戰後依然可以使用逆行功能回到之前的回合。"
+    Text = "「時序逆行」\n·守密人每日有 5 次「時序逆行」機會。\n·解鎖核心課題後，可<color=#5EF2FF>不限次</color>使用「時序逆行」。\n·「時序逆行」可在戰鬥中回溯至戰鬥經歷的任意一個回合。\n·重新挑戰後依然可以使用時序逆行功能回到之前的回合。"
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = "「相位對弈」\n·解鎖後，本期課題持續期間可使用「相位對弈」全部卡牌。"
   },
   TipsType_Password_CopiedTips_Desc = {
-    Text = "<color=#5EF2FF>相位值</color> 已複製到剪貼簿"
+    Text = "<color=#5EF2FF>相位值</color> 已複製到剪貼板"
   },
   TipsType_PayMoneyBuyConfirmDescDetail_Desc = {
     Text = "是否消耗<Blue:「源液」× {s1} >購買？\n\n<size=30><color=#ACBFCA>消耗「源液」時，優先扣除贈送的「源液」。\n（提取：{s2}，贈送：{s3}）</color></size>"
@@ -4175,6 +4206,25 @@ local Text_TipsType = readonly({
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "檢測到網路異常，配對中斷。"
   },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "是否恢復其所有評論？"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_Title = {
+    Text = "恢復隱藏"
+  },
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "互相關注才能進行觀戰"
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "您已被請離本場觀戰"
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {Text = "確認"},
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "對方目前不在相位對弈，無法觀戰"
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "該守密人未開啟觀戰"
+  },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = "尚在戰鬥中，是否繼續之前的戰鬥？ \n「疾馳的歡愉專列」賽季已更新。繼續挑戰可完成最新賽季任務，但無法進入「貴賓名錄」。"
   },
@@ -4187,7 +4237,7 @@ local Text_TipsType = readonly({
     Text = "繼續挑戰"
   },
   TipsType_RailWayContinueSaveStage_Desc = {
-    Text = "上次挑戰進度為 {s1} - 第 {s2} 階段 - 第 {s3} 場戰鬥、已獲得「貴賓積分」× {s4}\n是否要繼續挑戰？"
+    Text = "上次挑戰進度為 {s1} - 第 {s2} 階段 - 第 {s3} 場戰鬥，已獲得「貴賓積分」× {s4}\n是否要繼續挑戰？"
   },
   TipsType_RailWayContinueSaveStage_RightBtnDesc = {Text = "確認"},
   TipsType_RailWayContinueSaveStage_Title = {
@@ -4197,14 +4247,14 @@ local Text_TipsType = readonly({
     Text = "需要結束上次保存的挑戰後才可進行新的挑戰"
   },
   TipsType_RailWaySaveAndExitInBattleTips_Desc = {
-    Text = "是否確認退出挑戰？\n本次挑戰進度將會被保存、下次挑戰時會以當前進度繼續進行、並重開本場戰鬥。"
+    Text = "是否確認退出挑戰？\n本次挑戰進度將會被保存，下次挑戰時會以當前進度繼續進行，並重開本場戰鬥。"
   },
   TipsType_RailWaySaveAndExitInBattleTips_RightBtnDesc = {Text = "確認"},
   TipsType_RailWaySaveAndExitInBattleTips_Title = {
     Text = "保存並退出"
   },
   TipsType_RailWaySaveAndExitTips_Desc = {
-    Text = "是否確認退出挑戰？\n本次挑戰進度將會被保存、下次挑戰時會以當前進度繼續進行。"
+    Text = "是否確認退出挑戰？\n本次挑戰進度將會被保存，下次挑戰時會以當前進度繼續進行。"
   },
   TipsType_RailWaySaveAndExitTips_RightBtnDesc = {Text = "確認"},
   TipsType_RailWaySaveAndExitTips_Title = {
@@ -4223,7 +4273,7 @@ local Text_TipsType = readonly({
     Text = "超過了選定數量"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "該榜單資料尚未載入完成，請稍後重新開啟介面。"
+    Text = "該榜單資料尚未載入完成，請稍候重新打開介面。"
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {Text = "確認"},
   TipsType_ServerRankDataLoading_Title = {
@@ -4238,6 +4288,13 @@ local Text_TipsType = readonly({
   },
   TipsType_SocialRecordHideTips_Desc = {
     Text = "戰鬥記錄被隱藏"
+  },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "這樣的難度對守密人而言已毫無懸念，困難難度設有專屬獎勵，是否想要嘗試挑戰？"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {Text = "確認"},
+  TipsType_StageOverkillTips_Title = {
+    Text = "游刃有餘"
   },
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "請在Steam「設置-遊戲中」及本遊戲「屬性-通用」中開啟「在遊戲中啟用Steam疊加界面」，完成後重新啟動遊戲再次嘗試。"
@@ -4278,6 +4335,15 @@ local Text_TipsType = readonly({
     Text = "仍要調查"
   },
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
+    Text = "調查確認"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "為確保最佳劇情體驗，建議完成以下調查關卡。"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "仍要調查"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
     Text = "調查確認"
   },
   TipsType_SummonFailureTips_Desc = {
@@ -4388,7 +4454,7 @@ local Text_TipsType = readonly({
     Text = "析離確認"
   },
   TipsType_TryAgainLaterTips_Desc = {
-    Text = "該 <color=#5EF2FF>相位值</color> 正在被使用，請稍後再試"
+    Text = "該 <color=#5EF2FF>相位值</color> 正在被使用，請稍候再試"
   },
   TipsType_WaitOppositeSideAccept_Desc = {
     Text = "正在等待\n{s1}\n接受 <Blue:{s2}>的邀請"

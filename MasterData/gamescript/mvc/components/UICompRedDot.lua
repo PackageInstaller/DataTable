@@ -39,11 +39,10 @@ function UICompRedDot:OnEnterComponent()
         self.ui.Group_RedDot:SetActive(true)
       elseif type(ret) == "number" then
         self.ui.Group_RedDot_Num:SetActive(true)
-        self.self.redDotBinder:SetText(self.ui.Text_RedDot_Num, ret or 0)
+        self.redDotBinder:SetText(self.ui.Text_RedDot_Num, ret or 0)
       end
     end, function()
-      do return end
-      return self.showFn, nil
+      return self.showFn()
     end)
   end
 end

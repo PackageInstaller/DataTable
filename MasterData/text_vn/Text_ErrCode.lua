@@ -71,6 +71,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_BATTLE_CREATE_FAILED_Desc = {
     Text = "Tạo trận đấu thất bại"
   },
+  ErrCode_ERR_BATTLE_FINISH_Desc = {
+    Text = "Trận chiến đã kết thúc"
+  },
   ErrCode_ERR_BP_BUYLEVEL_NOT_ENOUGH_Desc = {
     Text = "Bạn không có đủ tiền để mua cấp độ của thẻ thông hành"
   },
@@ -141,7 +144,7 @@ local Text_ErrCode = readonly({
     Text = "Không tìm thấy nhiệm vụ cốt truyện của bản sao thử thách"
   },
   ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc = {
-    Text = "Dữ liệu cấp độ Thám hiểm Giấc mơ đang được cập nhật, vui lòng thử lại sau."
+    Text = "Dữ liệu Màn chơi Giấc mơ thám hiểm đang cập nhật, vui lòng thử lại sau."
   },
   ErrCode_ERR_CHALLENGE_TASK_FINISH_Desc = {
     Text = "Nhiệm vụ thách thức đã hoàn thành, không thể nhận lại phần thưởng"
@@ -395,6 +398,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_IN_COPIES_Desc = {
     Text = "Trạng thái bản sao lỗi, vui lòng đăng nhập lại"
   },
+  ErrCode_ERR_IN_PVP_WATCH_Desc = {
+    Text = "Bạn đang xem trận đấu"
+  },
   ErrCode_ERR_ITEM_BAG_FULL_Desc = {
     Text = "Túi đồ đã đầy"
   },
@@ -506,6 +512,12 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_NOT_HAVE_ITEM_Desc = {
     Text = "Bạn không có vật phẩm này"
   },
+  ErrCode_ERR_NOT_IN_PVP_Desc = {
+    Text = "Đối thủ đã thoát PVP"
+  },
+  ErrCode_ERR_NOT_IN_PVP_WATCH_Desc = {
+    Text = "Bạn không còn đang xem trận đấu"
+  },
   ErrCode_ERR_NOT_MOVE_Desc = {
     Text = "Không thể di chuyển"
   },
@@ -516,7 +528,7 @@ local Text_ErrCode = readonly({
     Text = "Thưởng không đáp ứng điều kiện, chưa thể nhận"
   },
   ErrCode_ERR_NO_AWAKER_DETAIL_Desc = {
-    Text = "Đang cập nhật hồ sơ cá nhân, vui lòng kiểm tra lại sau."
+    Text = "Thông tin cá nhân đang cập nhật, vui lòng xem lại sau."
   },
   ErrCode_ERR_NO_FRIEND_GAME_Desc = {
     Text = "Hiện tại không có trận giao hữu đang diễn ra"
@@ -850,6 +862,15 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_VERSION_TOO_OLD_Desc = {
     Text = "Số phiên bản không khớp, vui lòng cập nhật phiên bản khách hàng mới nhất; nếu đã cập nhật, vui lòng chờ đến khi bảo trì trường học hoàn tất"
+  },
+  ErrCode_ERR_WATCH_FULL_Desc = {
+    Text = "Đã đủ số người xem trận đấu của đối thủ"
+  },
+  ErrCode_ERR_WATCH_HIDE_Desc = {
+    Text = "Đối thủ đã tắt chế độ cho phép xem"
+  },
+  ErrCode_ERR_WATCH_KICKED_Desc = {
+    Text = "Bạn đã bị đưa ra khỏi danh sách xem trận đấu này, không thể tham gia lại"
   },
   ErrCode_FAILED_Desc = {
     Text = "Thất bại"

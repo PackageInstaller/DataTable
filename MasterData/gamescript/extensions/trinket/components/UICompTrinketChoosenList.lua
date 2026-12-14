@@ -107,8 +107,7 @@ function UICompTrinketChoosenList:RefreshView()
 end
 
 function UICompTrinketChoosenList:GetFilterTrinksList()
-  do return AwakerTrinketExtModel.Instance.GetFilterTrinksList end
-  return AwakerTrinketExtModel.Instance.GetFilterTrinksList, AwakerTrinketExtModel.Instance
+  return AwakerTrinketExtModel.Instance:GetFilterTrinksList()
 end
 
 function UICompTrinketChoosenList:OnClickTrinketPartType(partType)
@@ -128,13 +127,11 @@ function UICompTrinketChoosenList:GetTrinketOwnerTid(uid)
   if ownerTid and 0 ~= ownerTid then
     return ownerTid
   end
-  do return AwakerTrinketExtModel.Instance.GetBoundTrinketOwnerTid, AwakerTrinketExtModel.Instance end
-  return AwakerTrinketExtModel.Instance.GetBoundTrinketOwnerTid, AwakerTrinketExtModel.Instance, uid
+  return AwakerTrinketExtModel.Instance:GetBoundTrinketOwnerTid(uid)
 end
 
 function UICompTrinketChoosenList:GetCurPartType()
-  do return AwakerTrinketExtModel.Instance.GetCurPartType end
-  return AwakerTrinketExtModel.Instance.GetCurPartType, AwakerTrinketExtModel.Instance
+  return AwakerTrinketExtModel.Instance:GetCurPartType()
 end
 
 function UICompTrinketChoosenList:GetModel()

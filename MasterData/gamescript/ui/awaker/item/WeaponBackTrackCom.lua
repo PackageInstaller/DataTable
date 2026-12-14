@@ -75,8 +75,7 @@ function WeaponBackTrackCom:OnBind(binder)
       Alert.ShowWithParams(20122, {weaponName}, nil, confirmFunc)
     end
   end, nil, function()
-    do return LT.Text end
-    return LT.Text, "BlackPoolBackTrack"
+    return LT.Text("BlackPoolBackTrack")
   end)
   binder:BindZ1Button(self.ui.Btn_Observe_2, function()
     self:LevelBackTrackConfirm(function()

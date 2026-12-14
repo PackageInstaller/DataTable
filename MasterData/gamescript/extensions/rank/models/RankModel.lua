@@ -186,8 +186,7 @@ end
 
 function RankModel:GetRankKey(rankType, subRankTid)
   subRankTid = subRankTid or 0
-  do return string.format, "%s_%s", rankType end
-  return string.format, "%s_%s", rankType, subRankTid
+  return string.format("%s_%s", rankType, subRankTid)
 end
 
 function RankModel:GetRankMO(rankType, rankSubTid, uid)
@@ -310,12 +309,20 @@ function RankModel:ApplyQueryRankResult(rankType, subTid, startIndex, svrData, c
   end
   local pageSize = count or 10
   local rankKey = self:GetRankKey(rankType, subTid)
-  self._rankKey2PlayerCntInfoDict[rankKey] = table.clone(svrData.playerCntInfo or {})
+  local playerCntInfo = table.clone(svrData.playerCntInfo or {})
+  local oldCntInfo = self._rankKey2PlayerCntInfoDict[rankKey]
+  if (not playerCntInfo.curCount or playerCntInfo.curCount <= 0) and oldCntInfo and oldCntInfo.curCount and oldCntInfo.curCount > 0 then
+    playerCntInfo.curCount = oldCntInfo.curCount
+  end
   self._rankKey2SettlingDict[rankKey] = svrData.settling or false
-  self:UpdateRankParticipantCnt(rankType, subTid)
   local playerRankLen = "table" == type(svrData.playerRank) and svrData.playerRank.len
   local rankLen = playerRankLen or svrData.count or #(svrData.data or {})
+  if rankLen > 0 and (not playerCntInfo.curCount or playerCntInfo.curCount <= 0) then
+    playerCntInfo.curCount = rankLen
+  end
   self._rankKey2LengthDict[rankKey] = rankLen or 0
+  self._rankKey2PlayerCntInfoDict[rankKey] = playerCntInfo
+  self:UpdateRankParticipantCnt(rankType, subTid)
   if svrData.playerRank then
     self:UpdateSelfRank(rankType, subTid, svrData.playerRank)
   end
@@ -365,18 +372,25 @@ function RankModel:ApplyQueryRankResult(rankType, subTid, startIndex, svrData, c
   GlobalDispatcher:Dispatch(NotifyId.OnRankDataChanged, rankType)
 end
 
+function RankModel:IsFriendRankType(rankType)
+  return type(rankType) == "string" and string.sub(rankType, 1, 6) == "Friend"
+end
+
 function RankModel:ApplyOpenRankData(rankType, subTid, data)
   local rankKey = self:GetRankKey(rankType, subTid)
   if type(data) ~= "table" then
     data = {}
   end
   local rankLen = "table" == type(data.playerRank) and data.playerRank.len or data.count or 0
-  if "table" == type(data.playerRank) then
-    self:UpdateSelfRank(rankType, subTid, data.playerRank)
-  elseif data.rankIndex ~= nil or nil ~= data.rewardRankIndex then
-    self:UpdateSelfRank(rankType, subTid, data)
-  elseif nil ~= data.rank and data.rank > 0 then
-    self:UpdateSelfRank(rankType, subTid, data)
+  local isFriend = self:IsFriendRankType(rankType)
+  if not isFriend then
+    if "table" == type(data.playerRank) then
+      self:UpdateSelfRank(rankType, subTid, data.playerRank)
+    elseif data.rankIndex ~= nil or nil ~= data.rewardRankIndex then
+      self:UpdateSelfRank(rankType, subTid, data)
+    elseif nil ~= data.rank and data.rank > 0 then
+      self:UpdateSelfRank(rankType, subTid, data)
+    end
   end
   local playerCntInfo
   if "table" == type(data.playerCntInfo) then
@@ -388,7 +402,7 @@ function RankModel:ApplyOpenRankData(rankType, subTid, data)
     playerCntInfo.curCount = rankLen
   end
   self._rankKey2PlayerCntInfoDict[rankKey] = playerCntInfo
-  if rankLen > 0 then
+  if not isFriend and rankLen > 0 then
     self._rankKey2LengthDict[rankKey] = rankLen
   end
   self._rankKey2SettlingDict[rankKey] = data.settling or false
@@ -492,6 +506,16 @@ end
 function RankModel:GetRankLengthData(rankType, subTid)
   local key = self:GetRankKey(rankType, subTid)
   return self._rankKey2LengthDict[key]
+end
+
+function RankModel:GetRankParticipantCnt(rankType, subTid)
+  local key = self:GetRankKey(rankType, subTid)
+  local playerCntInfo = self._rankKey2PlayerCntInfoDict[key] or {}
+  local curCount = playerCntInfo.curCount or 0
+  if curCount <= 0 then
+    curCount = self._rankKey2LengthDict[key] or 0
+  end
+  return curCount
 end
 
 function RankModel:GetRankCfgByRewardIndex(rankType, subTid, rewardIndex)

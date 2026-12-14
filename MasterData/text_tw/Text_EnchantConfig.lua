@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:高級回聲>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "打出後使所有敵人失去 [Arg1] 點臨時<PowerIconKeywords:力量>。"
+    Text = "打出後使所有敵人失去 [Arg1] 點臨時<ExhaustionIconKeywords:力量>。"
   },
   EnchantConfig_18173_Desc = {
     Text = "打出後 <EmbryoFusionIconKeywords:胚胎融合>  +[Arg1]。"
@@ -141,7 +141,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:虛弱>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "打出後使所有敵人失去 [Arg1] 點臨時<PowerIconKeywords:力量>。"
+    Text = "打出後使所有敵人失去 [Arg1] 點臨時<ExhaustionIconKeywords:力量>。"
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:高級衰竭>"

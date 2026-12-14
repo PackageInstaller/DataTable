@@ -8,7 +8,7 @@ local SpireMap = readonly({
     data_list = readonly({
       readonly({
         BaseSortID = 1,
-        MapTitle = "SpireMap_116377_MapTitle_1|第一阶段 塔底",
+        MapTitle = "SpireMap_116377_MapTitle_671db0e8#1|第一阶段 塔底",
         Sort = 1,
         EnterMapCmd = 116390,
         ClearMapCmd = 116379,
@@ -148,7 +148,7 @@ local SpireMap = readonly({
     data_list = readonly({
       readonly({
         BaseSortID = 2,
-        MapTitle = "SpireMap_116378_MapTitle_1|第二阶段 塔中",
+        MapTitle = "SpireMap_116378_MapTitle_72f0b1f1#1|第二阶段 塔中",
         Sort = 2,
         ClearMapCmd = 116381,
         Size = {6, 16},
@@ -287,7 +287,7 @@ local SpireMap = readonly({
     data_list = readonly({
       readonly({
         BaseSortID = 3,
-        MapTitle = "SpireMap_116376_MapTitle_1|第三阶段 塔顶",
+        MapTitle = "SpireMap_116376_MapTitle_83be7446#1|第三阶段 塔顶",
         Sort = 3,
         ClearMapCmd = 116380,
         Size = {6, 16},
@@ -426,7 +426,7 @@ local SpireMap = readonly({
     data_list = readonly({
       readonly({
         BaseSortID = 4,
-        MapTitle = "SpireMap_116375_MapTitle_1|第四阶段 终幕",
+        MapTitle = "SpireMap_116375_MapTitle_52dfa9b8#1|第四阶段 终幕",
         Sort = 4,
         Size = {6, 16},
         Type = 1,

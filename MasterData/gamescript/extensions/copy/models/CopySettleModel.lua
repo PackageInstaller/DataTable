@@ -136,8 +136,7 @@ function CopySettleModel:GetTeamShowPropertyByType(attrName)
     attrVal = attrVal + ChaosSchoolDeathResistVal
   end
   local attrId = AttrUtils.AttrTypeMap[attrName]
-  do return self.GetAttrShowStr, self, attrId end
-  return self.GetAttrShowStr, self, attrId, attrVal
+  return self:GetAttrShowStr(attrId, attrVal)
 end
 
 local chaosSchoolId = AwakerDataUtils.GetSchoolIdByNameEn(CommonDefine.SchoolType.Chaos)
@@ -160,8 +159,7 @@ end
 function CopySettleModel:GetAwakerShowPropertyByType(awakerTid, typeName)
   local attrId = AttrUtils.AttrTypeMap[typeName]
   local attrVal = self:GetAwakerPropertyByType(awakerTid, attrId)
-  do return self.GetAttrShowStr, self, attrId end
-  return self.GetAttrShowStr, self, attrId, attrVal
+  return self:GetAttrShowStr(attrId, attrVal)
 end
 
 function CopySettleModel:GetAttrShowStr(attrId, attrVal)
@@ -376,8 +374,7 @@ function CopySettleModel:GetTeamDataShareCode()
     end
   end
   local keeperSkill = self.teamData.keeperSkill
-  do return DBGTeamDataUtils.GetTeamShareCode, awakerTids, weaponTidList, trinketTidList, trinketMainAttrList end
-  return DBGTeamDataUtils.GetTeamShareCode, awakerTids, weaponTidList, trinketTidList, trinketMainAttrList, keeperSkill, {}, awakerDatas[index], {}, 1, CommonDefine.MaxEquipTrinketsNum, 1, nil, trinketUids[i], ItemDataUtils.GetItemByUid(uid), AwakerTrinketDataUtils.GetMainAttr(uid, assitItems), mainAttr and mainAttr.attrId, assitItems
+  return DBGTeamDataUtils.GetTeamShareCode(awakerTids, weaponTidList, trinketTidList, trinketMainAttrList, keeperSkill)
 end
 
 function CopySettleModel:GetTeamShareContent()

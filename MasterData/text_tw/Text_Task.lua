@@ -1603,7 +1603,7 @@ local Text_Task = readonly({
     Text = "通關關卡"
   },
   Task_10472_Desc = {
-    Text = "完成調查主線第2章「以蠟像之名」"
+    Text = "完成調查行動第 2 章「以蠟像之名」"
   },
   Task_10473_CompleteCondDesc = {
     Text = "派遣總等級>={s1}"
@@ -1821,10 +1821,10 @@ local Text_Task = readonly({
     Text = "大開眼界"
   },
   Task_10514_Desc = {
-    Text = "通關時種類X的卡牌卡數量小於等於3"
+    Text = "通關時種類Ⅹ的卡牌數量小於等於3"
   },
   Task_10515_Desc = {
-    Text = "通關時種類X的卡牌卡數量大於等於3"
+    Text = "通關時種類Ⅹ的卡牌數量大於等於3"
   },
   Task_10516_Desc = {
     Text = "通關時特定類型X造物數量大於等於3（X黃金）"
@@ -1857,7 +1857,7 @@ local Text_Task = readonly({
   },
   Task_10523_Name = {Text = "任務2"},
   Task_10524_Desc = {
-    Text = "完成主線調查事件·困難1-8"
+    Text = "完成調查行動第 1 章「東區秘事」困難難度"
   },
   Task_10524_Name = {Text = "任務3"},
   Task_10525_Desc = {
@@ -1931,7 +1931,7 @@ local Text_Task = readonly({
     Text = "第二階段"
   },
   Task_10540_Desc = {
-    Text = "完成調查主線第1章「東區秘事」困難難度"
+    Text = "完成調查行動第 1 章「東區秘事」困難難度"
   },
   Task_10544_Desc = {
     Text = "不觸發應急靈知體通關"
@@ -3475,7 +3475,7 @@ local Text_Task = readonly({
     Text = "超維之主Ⅴ"
   },
   Task_10880_Desc = {
-    Text = "完成主線調查事件·困難2-11"
+    Text = "完成調查行動第 2 章「以蠟像之名」困難難度"
   },
   Task_10880_Name = {Text = "任務3"},
   Task_10881_Desc = {
@@ -3798,7 +3798,7 @@ local Text_Task = readonly({
     Text = "剩餘生命  <size=20><color=#747474>通關時每剩餘1%生命得1分，最多100分</color></size>"
   },
   Task_10953_Desc = {
-    Text = "完成調查主線第2章「以蠟像之名」困難難度"
+    Text = "完成調查行動第 2 章「以蠟像之名」困難難度"
   },
   Task_10954_Desc = {
     Text = "「安撫」憤怒的孩子們"
@@ -3898,7 +3898,7 @@ local Text_Task = readonly({
     Text = "完成調查事件 1-13 開放"
   },
   Task_10976_Desc = {
-    Text = "完成主線調查事件·困難4-12"
+    Text = "完成調查行動第 4 章「於無聲處」困難難度"
   },
   Task_10976_Name = {Text = "任務3"},
   Task_10977_Desc = {
@@ -4700,7 +4700,7 @@ local Text_Task = readonly({
     Text = "神清氣爽"
   },
   Task_11156_Desc = {
-    Text = "完成調查主線第1章「東區秘事」"
+    Text = "完成調查行動第 1 章「東區秘事」"
   },
   Task_11157_Desc = {
     Text = "不觸發應急靈知體通關"
@@ -5240,7 +5240,7 @@ local Text_Task = readonly({
     Text = "樂園的坍塌"
   },
   Task_120504_Desc = {
-    Text = "通關星辰篇第4章 4-6"
+    Text = "完成調查行動第 2 部 4-6"
   },
   Task_120505_Desc = {
     Text = "完成調查事件「樂園」困難難度"
@@ -5264,7 +5264,7 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_120509_Desc = {
-    Text = "通關星辰篇第4章「樂園」困難難度"
+    Text = "完成調查行動第 2 部第 4 章「樂園」困難難度"
   },
   Task_120510_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
@@ -5273,7 +5273,7 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_120512_Desc = {
-    Text = "通關星辰篇第4章 4-6"
+    Text = "完成調查行動第 2 部 4-6"
   },
   Task_120514_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
@@ -5282,16 +5282,16 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_120516_Desc = {
-    Text = "通關星辰篇第4章 4-5 困難難度"
+    Text = "完成調查行動第 2 部第 4 章困難難度前 5 關"
   },
   Task_120517_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
   },
   Task_120518_Desc = {
-    Text = "通關星辰篇第4章 4-5 困難難度"
+    Text = "完成調查行動第 2 部第 4 章困難難度前 5 關"
   },
   Task_120519_Desc = {
-    Text = "通關星辰篇第4章「樂園」"
+    Text = "完成調查行動第 2 部第 4 章「樂園」"
   },
   Task_120520_Desc = {
     Text = "在調查事件「@1@2」中共鳴7次"
@@ -5303,7 +5303,7 @@ local Text_Task = readonly({
     Text = "虛妄迴響Ⅳ"
   },
   Task_120521_Desc = {
-    Text = "通關星辰篇第4章「樂園」困難難度"
+    Text = "完成調查行動第 2 部第 4 章「樂園」困難難度"
   },
   Task_120522_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
@@ -5318,7 +5318,7 @@ local Text_Task = readonly({
     Text = "虛妄迴響Ⅱ"
   },
   Task_120524_Desc = {
-    Text = "通關星辰篇第4章「樂園」"
+    Text = "完成調查行動第 2 部第 4 章「樂園」"
   },
   Task_120535_Desc = {
     Text = "通關忘卻篇第4章「於無聲處」"
@@ -5889,7 +5889,7 @@ local Text_Task = readonly({
     Text = "完美通過"
   },
   Task_121843_Desc = {
-    Text = "承受所有聖象詛咒，且 15 回合內擊敗「樂園投影」。"
+    Text = "承受所有聖像詛咒，且在 15 回合內擊敗「樂園投影」。"
   },
   Task_121843_Name = {
     Text = "樂園的坍塌·隱藏"
@@ -6012,10 +6012,10 @@ local Text_Task = readonly({
     Text = "使用混沌界域喚醒體在「迷失的自我」中獲勝2次"
   },
   Task_122411_Desc = {
-    Text = "使用 1/2 名強化喚醒體時出戰時，獲得 250 / 500  分。（當前出戰：{s1}）"
+    Text = "使用 1/2 名強化喚醒體出戰時，獲得 250 / 500  分。（目前出戰：{s1}）"
   },
   Task_122411_Name = {
-    Text = "深淵呼喚<size=20><color=#747474>使用 1/2 名強化喚醒體時出戰時，獲得 250 / 500 分 </color></size>"
+    Text = "深淵呼喚<size=20><color=#747474>使用 1/2 名強化喚醒體出戰時，獲得 250 / 500 分 </color></size>"
   },
   Task_122584_Name = {
     Text = "擊殺全部BOSS"
@@ -6568,13 +6568,13 @@ local Text_Task = readonly({
     Text = "通關「反轉，反轉」任意難度"
   },
   Task_126385_Desc = {
-    Text = "通關星辰篇第5章「織命劇場」困難難度"
+    Text = "完成調查行動第 2 部第 5 章「織命劇場」困難難度"
   },
   Task_126386_Desc = {
-    Text = "通關星辰篇第5章「織命劇場」困難難度"
+    Text = "完成調查行動第 2 部第 5 章「織命劇場」困難難度"
   },
   Task_126387_Desc = {
-    Text = "通關星辰篇第5章 5-7"
+    Text = "完成調查行動第 2 部 5-7"
   },
   Task_126388_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
@@ -6595,22 +6595,22 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_126395_Desc = {
-    Text = "通關星辰篇第5章「織命劇場」"
+    Text = "完成調查行動第 2 部第 5 章「織命劇場」"
   },
   Task_126396_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
   },
   Task_126397_Desc = {
-    Text = "通關星辰篇第5章 5-6 困難難度"
+    Text = "完成調查行動第 2 部第 5 章困難難度前 6 關"
   },
   Task_126398_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
   },
   Task_126399_Desc = {
-    Text = "通關星辰篇第5章 5-6 困難難度"
+    Text = "完成調查行動第 2 部第 5 章困難難度前 6 關"
   },
   Task_126400_Desc = {
-    Text = "通關星辰篇第5章 5-7"
+    Text = "完成調查行動第 2 部 5-7"
   },
   Task_126401_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
@@ -6619,7 +6619,7 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_126403_Desc = {
-    Text = "通關星辰篇第5章「織命劇場」"
+    Text = "完成調查行動第 2 部第 5 章「織命劇場」"
   },
   Task_126493_Desc = {
     Text = "古國雜俎Ⅶ"
@@ -6911,13 +6911,13 @@ local Text_Task = readonly({
     Text = "通關「最後的小酌」任意難度"
   },
   Task_130197_Desc = {
-    Text = "通關「脑損傷」任意難度"
+    Text = "通關「腦損傷」任意難度"
   },
   Task_130198_Desc = {
     Text = "使用深海界域喚醒體在「顛倒的新生」中獲勝1次"
   },
   Task_130199_Desc = {
-    Text = "通關「脑損傷」任意難度"
+    Text = "通關「腦損傷」任意難度"
   },
   Task_130200_Desc = {
     Text = "通關「水井」任意難度"
@@ -6941,7 +6941,7 @@ local Text_Task = readonly({
     Text = "通關「家」癲狂難度"
   },
   Task_130207_Desc = {
-    Text = "通關「脑損傷」癲狂難度"
+    Text = "通關「腦損傷」癲狂難度"
   },
   Task_130208_Desc = {
     Text = "顛倒的新生·界域"
@@ -6960,15 +6960,6 @@ local Text_Task = readonly({
   },
   Task_130213_Desc = {
     Text = "使用混沌界域喚醒體在「顛倒的新生」中獲勝2次"
-  },
-  Task_130412_Desc = {
-    Text = "獲得本源奧吉爾時啟靈2"
-  },
-  Task_130412_Name = {
-    Text = "獲得本源奧吉爾時啟靈2"
-  },
-  Task_130412_UnlockCondDesc = {
-    Text = "活動＠喚醒體本源奧吉爾啟靈禮包２活動"
   },
   Task_130413_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
@@ -6991,58 +6982,7 @@ local Text_Task = readonly({
   Task_130416_UnlockCondDesc = {
     Text = "活動@喚醒體沙耶啟靈禮包2活動"
   },
-  Task_130417_Desc = {
-    Text = "獲得撒托古亞時啟靈2"
-  },
-  Task_130417_Name = {
-    Text = "獲得撒托古亞時啟靈2"
-  },
-  Task_130417_UnlockCondDesc = {
-    Text = "活動＠喚醒體撒托古亞啟靈禮包２活動"
-  },
-  Task_130418_Desc = {
-    Text = "獲得撒托古亞時啟靈6"
-  },
-  Task_130418_Name = {
-    Text = "獲得撒托古亞時啟靈6"
-  },
-  Task_130418_UnlockCondDesc = {
-    Text = "活動＠喚醒體撒托古亞啟靈禮包２活動"
-  },
-  Task_130420_UnlockCondDesc = {
-    Text = "請先獲取上一個禮包"
-  },
-  Task_130421_UnlockCondDesc = {
-    Text = "請先獲取上一個禮包"
-  },
   Task_130424_UnlockCondDesc = {
-    Text = "請先獲取上一個禮包"
-  },
-  Task_130425_UnlockCondDesc = {
-    Text = "請先獲取上一個禮包"
-  },
-  Task_130427_Desc = {
-    Text = "獲得本源奧吉爾時啟靈6"
-  },
-  Task_130427_Name = {
-    Text = "獲得本源奧吉爾時啟靈6"
-  },
-  Task_130427_UnlockCondDesc = {
-    Text = "活動＠喚醒體本源奧吉爾啟靈禮包２活動"
-  },
-  Task_130429_UnlockCondDesc = {
-    Text = "請先獲取上一個禮包"
-  },
-  Task_130440_UnlockCondDesc = {
-    Text = "請先獲取上一個禮包"
-  },
-  Task_130441_UnlockCondDesc = {
-    Text = "請先獲取上一個禮包"
-  },
-  Task_130442_UnlockCondDesc = {
-    Text = "請先獲取上一個禮包"
-  },
-  Task_130446_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
   },
   Task_130447_UnlockCondDesc = {
@@ -7050,12 +6990,6 @@ local Text_Task = readonly({
   },
   Task_130448_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
-  },
-  Task_130459_Desc = {
-    Text = "本源奧吉爾同調率達到10 級"
-  },
-  Task_130460_Desc = {
-    Text = "撒托古亞同調率達到10級"
   },
   Task_130461_Desc = {
     Text = "沙耶同調率達到10級"
@@ -7267,7 +7201,7 @@ local Text_Task = readonly({
     Text = "在相位對弈中擊敗 36 名喚醒體"
   },
   Task_131452_Desc = {
-    Text = "在預組模式、獲得 10 場勝利"
+    Text = "在預組模式，獲得 10 場勝利"
   },
   Task_131453_Desc = {
     Text = "在相位對弈中出牌 740 次"
@@ -7327,22 +7261,22 @@ local Text_Task = readonly({
     Text = "在相位對弈中擊敗 87 名喚醒體"
   },
   Task_131472_Desc = {
-    Text = "在輪選模式、再來一局並擊敗對手一次"
+    Text = "在輪選模式，再來一局並擊敗對手一次"
   },
   Task_131473_Desc = {
     Text = "在相位對弈中擊敗30名喚醒體"
   },
   Task_131474_Desc = {
-    Text = "在預組模式、連續勝利兩場 1 次"
+    Text = "在預組模式，連續勝利兩場 1 次"
   },
   Task_131475_Desc = {
-    Text = "在輪選模式、獲得 2 場勝利"
+    Text = "在輪選模式，獲得 2 場勝利"
   },
   Task_131476_Desc = {
     Text = "在相位對弈中釋放狂氣爆發 156 次"
   },
   Task_131477_Desc = {
-    Text = "在輪選模式、獲得 6 場勝利"
+    Text = "在輪選模式，獲得 6 場勝利"
   },
   Task_131478_Desc = {
     Text = "在相位對弈中出牌 160 次"
@@ -7360,7 +7294,7 @@ local Text_Task = readonly({
     Text = "在相位對弈中釋放狂氣爆發 204 次"
   },
   Task_131483_Desc = {
-    Text = "在預組模式、獲得4場勝利"
+    Text = "在預組模式，獲得4場勝利"
   },
   Task_131484_Desc = {
     Text = "在相位對弈中釋放狂氣爆發 144 次"
@@ -7396,7 +7330,7 @@ local Text_Task = readonly({
     Text = "在相位對弈中擊敗 57 名喚醒體"
   },
   Task_131495_Desc = {
-    Text = "在輪選模式、獲得 8 場勝利"
+    Text = "在輪選模式，獲得 8 場勝利"
   },
   Task_131496_Desc = {
     Text = "在相位對弈中擊敗 81 名喚醒體"
@@ -7426,7 +7360,7 @@ local Text_Task = readonly({
     Text = "在相位對弈中釋放狂氣爆發 96 次"
   },
   Task_131505_Desc = {
-    Text = "在預組模式、再來一局並擊敗對手 1 次"
+    Text = "在預組模式，再來一局並擊敗對手 1 次"
   },
   Task_131506_Desc = {
     Text = "在相位對弈中釋放狂氣爆發 78 次"
@@ -7522,7 +7456,7 @@ local Text_Task = readonly({
     Text = "在相位對弈中出牌 200 次"
   },
   Task_131537_Desc = {
-    Text = "在輪選模式、獲得1場勝利"
+    Text = "在輪選模式，獲得1場勝利"
   },
   Task_131538_Desc = {
     Text = "在相位對弈中釋放狂氣爆發 234 次"
@@ -7615,10 +7549,10 @@ local Text_Task = readonly({
     Text = "秘儀試煉"
   },
   Task_131568_Desc = {
-    Text = "在預組模式、獲得 6 場勝利"
+    Text = "在預組模式，獲得 6 場勝利"
   },
   Task_131569_Desc = {
-    Text = "在預組模式、獲得8場勝利"
+    Text = "在預組模式，獲得8場勝利"
   },
   Task_131570_Desc = {
     Text = "在相位對弈中擊敗 117 名喚醒體"
@@ -7636,7 +7570,7 @@ local Text_Task = readonly({
     Text = "在相位對弈中釋放狂氣爆發 270 次"
   },
   Task_131575_Desc = {
-    Text = "在預組模式、獲得1場勝利"
+    Text = "在預組模式，獲得1場勝利"
   },
   Task_131576_Desc = {
     Text = "在相位對弈中釋放狂氣爆發 84 次"
@@ -7696,7 +7630,7 @@ local Text_Task = readonly({
     Text = "在相位對弈中擊敗 147 名喚醒體"
   },
   Task_131595_Desc = {
-    Text = "在預組模式、獲得 2 場勝利"
+    Text = "在預組模式，獲得 2 場勝利"
   },
   Task_131596_Desc = {
     Text = "在相位對弈中擊敗 72 名喚醒體"
@@ -7741,7 +7675,7 @@ local Text_Task = readonly({
     Text = "在相位對弈中擊敗 45 名喚醒體"
   },
   Task_131610_Desc = {
-    Text = "在輪選模式、連續勝利兩場 2 次"
+    Text = "在輪選模式，連續勝利兩場 2 次"
   },
   Task_131611_Desc = {
     Text = "在相位對弈中釋放狂氣爆發 186 次"
@@ -7753,7 +7687,7 @@ local Text_Task = readonly({
     Text = "在相位對弈中出牌 620 次"
   },
   Task_131614_Desc = {
-    Text = "在輪選模式、連續勝利兩場 1 次"
+    Text = "在輪選模式，連續勝利兩場 1 次"
   },
   Task_131615_Desc = {
     Text = "在相位對弈中出牌 900 次"
@@ -7774,19 +7708,19 @@ local Text_Task = readonly({
     Text = "在相位對弈中出牌 420 次"
   },
   Task_131621_Desc = {
-    Text = "在輪選模式、獲得10場勝利"
+    Text = "在輪選模式，獲得10場勝利"
   },
   Task_131622_Desc = {
     Text = "在相位對弈中出牌 340 次"
   },
   Task_131623_Desc = {
-    Text = "在輪選模式、獲得4場勝利"
+    Text = "在輪選模式，獲得4場勝利"
   },
   Task_131624_Desc = {
     Text = "在相位對弈中出牌 80 次"
   },
   Task_131625_Desc = {
-    Text = "在預組模式、連續勝利兩場 2 次"
+    Text = "在預組模式，連續勝利兩場 2 次"
   },
   Task_131626_Desc = {
     Text = "在相位對弈中出牌 540 次"
@@ -7875,7 +7809,7 @@ local Text_Task = readonly({
     Text = "本賽季通關 3 次「幻夢深潛」"
   },
   Task_132909_Desc = {
-    Text = "通關 1 次阿拉克涅试玩關卡"
+    Text = "通關 1 次阿拉克涅試玩關卡"
   },
   Task_132911_Desc = {
     Text = "完成任意一個賽季任務"
@@ -7893,7 +7827,7 @@ local Text_Task = readonly({
     Text = "融災禁區特訓值達到 100"
   },
   Task_132916_Desc = {
-    Text = "通關 1 次阿拉克涅试玩關卡"
+    Text = "通關 1 次阿拉克涅試玩關卡"
   },
   Task_132918_Desc = {
     Text = "累計登錄1天"
@@ -8096,14 +8030,8 @@ local Text_Task = readonly({
   Task_134125_Desc = {
     Text = "沙耶達到人格深化12"
   },
-  Task_134126_Desc = {
-    Text = "撒托古亞達到人格深化12"
-  },
   Task_134127_Desc = {
     Text = "泰旖絲達到人格深化12"
-  },
-  Task_134128_Desc = {
-    Text = "本源沉睡之主達到人格深化12"
   },
   Task_134129_Desc = {
     Text = "希洛達到人格深化12"
@@ -8826,112 +8754,85 @@ local Text_Task = readonly({
     Text = "留在厄波揚斯"
   },
   Task_144311_Desc = {
-    Text = "使用 1/2/3/4 名強化喚醒體時出戰時，獲得 250 / 500 750 / 1000 分。（當前出戰：{s1}）"
+    Text = "使用 1/2/3/4 名強化喚醒體出戰時，獲得 250 / 500 750 / 1000 分。（目前出戰：{s1}）"
   },
   Task_144311_Name = {
-    Text = "深淵呼喚<size=20><color=#747474>使用 1/2/3/4 名強化喚醒體時出戰時，獲得 250 / 500 / 750 / 1000 分 </color></size>"
+    Text = "深淵呼喚<size=20><color=#747474>使用 1/2/3/4 名強化喚醒體出戰時，獲得 250 / 500 / 750 / 1000 分 </color></size>"
   },
   Task_144312_Desc = {
     Text = "通關意識潛遊「臨時文本」"
   },
   Task_144313_Desc = {
-    Text = "顛倒的新生·通關"
+    Text = "追尋聖杯之旅·通關"
   },
   Task_144314_Desc = {
-    Text = "通關「脑損傷」癲狂難度"
-  },
-  Task_144315_Desc = {
-    Text = "使用深海界域喚醒體在「顛倒的新生」中獲勝1次"
+    Text = "通關「臨時文本」癲狂難度"
   },
   Task_144316_Desc = {
-    Text = "通關「最後的小酌」癲狂難度"
+    Text = "通關「臨時文本」癲狂難度"
   },
   Task_144317_Desc = {
-    Text = "通關「最後的小酌」任意難度"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144318_Desc = {
-    Text = "顛倒的新生·界域"
+    Text = "追尋聖杯之旅·界域"
   },
   Task_144319_Desc = {
-    Text = "通關「醫院」任意難度"
-  },
-  Task_144320_Desc = {
-    Text = "使用深海界域喚醒體在「顛倒的新生」中獲勝2次"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144321_Desc = {
-    Text = "通關「餐桌」任意難度"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144322_Desc = {
-    Text = "通關「餐桌」癲狂難度"
+    Text = "通關「臨時文本」癲狂難度"
   },
   Task_144323_Desc = {
-    Text = "通關「家」任意難度"
-  },
-  Task_144324_Desc = {
-    Text = "使用超維界域喚醒體在「顛倒的新生」中獲勝1次"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144325_Desc = {
-    Text = "通關「水井」任意難度"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144326_Desc = {
-    Text = "通關「家」任意難度"
-  },
-  Task_144327_Desc = {
-    Text = "使用混沌界域喚醒體在「顛倒的新生」中獲勝2次"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144328_Desc = {
-    Text = "通關「醫院」任意難度"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144329_Desc = {
-    Text = "通關「水井」任意難度"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144330_Desc = {
-    Text = "通關「學校」任意難度"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144331_Desc = {
-    Text = "通關「脑損傷」任意難度"
-  },
-  Task_144332_Desc = {
-    Text = "完成「顛倒的新生·通關」所有成就"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144333_Desc = {
-    Text = "通關「餐桌」任意難度"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144334_Desc = {
-    Text = "通關「學校」癲狂難度"
+    Text = "通關「臨時文本」癲狂難度"
   },
   Task_144335_Desc = {
-    Text = "通關「家」癲狂難度"
-  },
-  Task_144336_Desc = {
-    Text = "使用血肉界域喚醒體在「顛倒的新生」中獲勝1次"
+    Text = "通關「臨時文本」癲狂難度"
   },
   Task_144337_Desc = {
-    Text = "通關「脑損傷」任意難度"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144338_Desc = {
-    Text = "通關「學校」任意難度"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144339_Desc = {
-    Text = "通關「最後的小酌」任意難度"
-  },
-  Task_144340_Desc = {
-    Text = "使用血肉界域喚醒體在「顛倒的新生」中獲勝2次"
-  },
-  Task_144341_Desc = {
-    Text = "使用混沌界域喚醒體在「顛倒的新生」中獲勝1次"
-  },
-  Task_144342_Desc = {
-    Text = "使用超維界域喚醒體在「顛倒的新生」中獲勝2次"
+    Text = "通關「臨時文本」任意難度"
   },
   Task_144343_Desc = {
-    Text = "顛倒的新生·癲狂"
+    Text = "追尋聖杯之旅·癲狂"
   },
   Task_144344_Desc = {
-    Text = "通關「水井」癲狂難度"
+    Text = "通關「臨時文本」癲狂難度"
   },
   Task_144345_Desc = {
-    Text = "通關「醫院」癲狂難度"
+    Text = "通關「臨時文本」癲狂難度"
   },
   Task_144360_Desc = {
     Text = "累計打出300張牌"
@@ -9101,9 +9002,6 @@ local Text_Task = readonly({
   Task_145479_Name = {
     Text = "我即是風暴"
   },
-  Task_145576_Desc = {
-    Text = "臨時文本·限時專屬"
-  },
   Task_145578_Desc = {
     Text = "萬願擬造·限時專屬"
   },
@@ -9117,28 +9015,28 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_146545_Desc = {
-    Text = "通關星辰篇第6章 6-9"
+    Text = "完成調查行動第 2 部 6-9"
   },
   Task_146546_Desc = {
-    Text = "通關星辰篇第6章「山宴」困難難度"
+    Text = "完成調查行動第 2 部第 6 章「山宴」困難難度"
   },
   Task_146547_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
   },
   Task_146548_Desc = {
-    Text = "通關星辰篇第6章「山宴」困難難度"
+    Text = "完成調查行動第 2 部第 6 章「山宴」困難難度"
   },
   Task_146549_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
   },
   Task_146550_Desc = {
-    Text = "通關星辰篇第6章 6-9"
+    Text = "完成調查行動第 2 部 6-9"
   },
   Task_146552_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
   },
   Task_146553_Desc = {
-    Text = "通關星辰篇第6章「山宴」"
+    Text = "完成調查行動第 2 部第 6 章「山宴」"
   },
   Task_146554_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
@@ -9147,10 +9045,10 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_146556_Desc = {
-    Text = "通關星辰篇第6章 6-5 困難難度"
+    Text = "完成調查行動第 2 部第 6 章困難難度前 5 關"
   },
   Task_146557_Desc = {
-    Text = "通關星辰篇第6章 6-5 困難難度"
+    Text = "完成調查行動第 2 部第 6 章困難難度前 5 關"
   },
   Task_146558_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
@@ -9159,127 +9057,7 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_146560_Desc = {
-    Text = "通關星辰篇第6章「山宴」"
-  },
-  Task_146801_Desc = {
-    Text = "使用深海界域喚醒體在「臨時文本」中獲勝1次"
-  },
-  Task_146802_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146803_Desc = {
-    Text = "通關「臨時文本」癲狂難度"
-  },
-  Task_146804_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146805_Desc = {
-    Text = "使用血肉界域喚醒體在「臨時文本」中獲勝2次"
-  },
-  Task_146806_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146807_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146808_Desc = {
-    Text = "通關意識潛游「五日談」"
-  },
-  Task_146809_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146810_Desc = {
-    Text = "使用深海界域喚醒體在「臨時文本」中獲勝2次"
-  },
-  Task_146811_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146812_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146813_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146814_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146815_Desc = {
-    Text = "使用混沌界域喚醒體在「臨時文本」中獲勝1次"
-  },
-  Task_146816_Desc = {
-    Text = "使用超維界域喚醒體在「臨時文本」中獲勝1次"
-  },
-  Task_146817_Desc = {
-    Text = "臨時文本·通關"
-  },
-  Task_146818_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146819_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146820_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146821_Desc = {
-    Text = "通關「臨時文本」癲狂難度"
-  },
-  Task_146822_Desc = {
-    Text = "通關「臨時文本」癲狂難度"
-  },
-  Task_146823_Desc = {
-    Text = "臨時文本·界域"
-  },
-  Task_146824_Desc = {
-    Text = "通關「臨時文本」癲狂難度"
-  },
-  Task_146825_Desc = {
-    Text = "通關「臨時文本」癲狂難度"
-  },
-  Task_146826_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146827_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146828_Desc = {
-    Text = "通關「臨時文本」癲狂難度"
-  },
-  Task_146829_Desc = {
-    Text = "使用混沌界域喚醒體在「臨時文本」中獲勝2次"
-  },
-  Task_146830_Desc = {
-    Text = "通關「臨時文本」癲狂難度"
-  },
-  Task_146831_Desc = {
-    Text = "使用超維界域喚醒體在「臨時文本」中獲勝2次"
-  },
-  Task_146832_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146833_Desc = {
-    Text = "使用血肉界域喚醒體在「臨時文本」中獲勝1次"
-  },
-  Task_146834_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146835_Desc = {
-    Text = "臨時文本·癲狂"
-  },
-  Task_146836_Desc = {
-    Text = "完成「臨時文本·通關」所有成就"
-  },
-  Task_146837_Desc = {
-    Text = "通關「臨時文本」癲狂難度"
-  },
-  Task_146838_Desc = {
-    Text = "通關「臨時文本」癲狂難度"
-  },
-  Task_146839_Desc = {
-    Text = "通關「臨時文本」任意難度"
-  },
-  Task_146840_Desc = {
-    Text = "通關「臨時文本」任意難度"
+    Text = "完成調查行動第 2 部第 6 章「山宴」"
   },
   Task_147442_Desc = {
     Text = "使用血肉界域喚醒體在「臨時文本」中獲勝2次"
@@ -9320,12 +9098,6 @@ local Text_Task = readonly({
   Task_147461_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
   },
-  Task_147464_Desc = {
-    Text = "完成意識潛游「臨時文本」"
-  },
-  Task_147464_Name = {
-    Text = "臨時文本"
-  },
   Task_147465_Desc = {
     Text = "獲得暮星·汀克特時啟靈6"
   },
@@ -9349,12 +9121,6 @@ local Text_Task = readonly({
   },
   Task_147476_Desc = {
     Text = "完成「臨時文本·通關」所有成就"
-  },
-  Task_147478_Desc = {
-    Text = "完成意識潛游「臨時文本」困難難度"
-  },
-  Task_147478_Name = {
-    Text = "臨時文本·困難"
   },
   Task_147483_Desc = {
     Text = "使用超維界域喚醒體在「臨時文本」中獲勝2次"
@@ -9432,63 +9198,29 @@ local Text_Task = readonly({
     Text = "通關「臨時文本」任意難度"
   },
   Task_147676_Desc = {
-    Text = "玩家等級到達2級"
+    Text = "守密人首次升級"
   },
   Task_147676_Name = {
-    Text = "（待包裝）"
+    Text = "第一堂課"
   },
   Task_147677_Desc = {
-    Text = "擁有1名10級喚醒體"
-  },
-  Task_147677_Name = {
-    Text = "（待包裝）"
+    Text = "喚醒體首次升級"
   },
   Task_147678_Desc = {
     Text = "完成調查事件「入學日」"
   },
-  Task_147678_Name = {
-    Text = "（待包裝）"
-  },
   Task_147679_Desc = {
-    Text = "擁有5名喚醒體"
+    Text = "完成首次喚醒"
   },
   Task_147679_Name = {
-    Text = "（待包裝）"
+    Text = "來自彼方"
   },
-  Task_147894_Desc = {
-    Text = "臨時文本"
-  },
-  Task_147894_Name = {Text = "目標"},
   Task_147895_Desc = {
     Text = "完成調查事件「山宴」困難難度"
   },
   Task_147895_Name = {
     Text = "海拔8840米的安眠·困難"
   },
-  Task_147896_Desc = {
-    Text = "臨時文本"
-  },
-  Task_147896_Name = {Text = "目標"},
-  Task_147897_Desc = {
-    Text = "臨時文本"
-  },
-  Task_147897_Name = {Text = "目標"},
-  Task_147898_Desc = {
-    Text = "臨時文本"
-  },
-  Task_147898_Name = {Text = "目標"},
-  Task_147899_Desc = {
-    Text = "臨時文本"
-  },
-  Task_147899_Name = {Text = "目標"},
-  Task_147900_Desc = {
-    Text = "臨時文本"
-  },
-  Task_147900_Name = {Text = "目標"},
-  Task_147901_Desc = {
-    Text = "臨時文本"
-  },
-  Task_147901_Name = {Text = "目標"},
   Task_147902_Desc = {
     Text = "在調查事件「@1@2」中共鳴9次"
   },
@@ -9498,14 +9230,6 @@ local Text_Task = readonly({
   Task_147902_Name2 = {
     Text = "無謊者的七重禮拜Ⅳ"
   },
-  Task_147903_Desc = {
-    Text = "臨時文本"
-  },
-  Task_147903_Name = {Text = "目標"},
-  Task_147904_Desc = {
-    Text = "臨時文本"
-  },
-  Task_147904_Name = {Text = "目標"},
   Task_147905_Desc = {
     Text = "在調查事件「@1@2」中共鳴3次"
   },
@@ -9539,14 +9263,6 @@ local Text_Task = readonly({
   Task_147908_Desc2 = {
     Text = "完成調查事件「山宴」"
   },
-  Task_147909_Desc = {
-    Text = "臨時文本"
-  },
-  Task_147909_Name = {Text = "目標"},
-  Task_147910_Desc = {
-    Text = "臨時文本"
-  },
-  Task_147910_Name = {Text = "目標"},
   Task_148122_Desc = {
     Text = "融災禁區特訓值達到 100"
   },
@@ -9589,25 +9305,763 @@ local Text_Task = readonly({
   Task_148136_Desc = {
     Text = "累計打出300張牌"
   },
-  Task_148489_Desc = {
-    Text = "完成意識潛游「五日談」"
+  Task_148901_Desc = {
+    Text = "使用超維界域喚醒體在「追尋聖杯之旅」中獲勝1次"
   },
-  Task_148489_Name = {
-    Text = "失鄉者的凱旋"
+  Task_148903_Desc = {
+    Text = "通關「歸於光中」癲狂難度"
   },
-  Task_148490_Desc = {
-    Text = "完成意識潛游「五日談」困難難度"
+  Task_148904_Desc = {
+    Text = "通關「無形的騎士」任意難度"
   },
-  Task_148490_Name = {
-    Text = "失鄉者的凱旋·困難"
+  Task_148905_Desc = {
+    Text = "通關「荒原盡頭」任意難度"
   },
-  Task_149335_Desc = {Text = "屠龍"},
-  Task_149335_Name = {Text = "目標"},
+  Task_148906_Desc = {
+    Text = "使用血肉界域喚醒體在「追尋聖杯之旅」中獲勝1次"
+  },
+  Task_148907_Desc = {
+    Text = "通關「未赴之約」癲狂難度"
+  },
+  Task_148908_Desc = {
+    Text = "通關「無形的騎士」癲狂難度"
+  },
+  Task_148909_Desc = {
+    Text = "通關「妖影的誘惑」任意難度"
+  },
+  Task_148910_Desc = {
+    Text = "通關「荒原盡頭」癲狂難度"
+  },
+  Task_148911_Desc = {
+    Text = "通關「戰餘的枯骨」任意難度"
+  },
+  Task_148912_Desc = {
+    Text = "通關「危險席位」任意難度"
+  },
+  Task_148913_Desc = {
+    Text = "通關「戰餘的枯骨」癲狂難度"
+  },
+  Task_148914_UnlockCondDesc = {
+    Text = "請先獲取上一個禮包"
+  },
+  Task_148915_Desc = {
+    Text = "通關「暗塔」癲狂難度"
+  },
+  Task_148916_Desc = {
+    Text = "負誓·奧吉爾同調率達到10 級"
+  },
+  Task_148917_Desc = {
+    Text = "通關「暗塔」任意難度"
+  },
+  Task_148918_Desc = {
+    Text = "通關「向怨懣朝聖」癲狂難度"
+  },
+  Task_148919_Desc = {
+    Text = "使用深海界域喚醒體在「追尋聖杯之旅」中獲勝2次"
+  },
+  Task_148920_Desc = {
+    Text = "通關「向怨懣朝聖」任意難度"
+  },
+  Task_148921_Desc = {
+    Text = "通關「荒原盡頭」任意難度"
+  },
+  Task_148922_Desc = {
+    Text = "通關「未赴之約」任意難度"
+  },
+  Task_148923_Desc = {
+    Text = "追尋聖杯之旅·癲狂"
+  },
+  Task_148924_Desc = {
+    Text = "獲得負誓·奧吉爾時啟靈2"
+  },
+  Task_148924_Name = {
+    Text = "獲得負誓·奧吉爾時啟靈2"
+  },
+  Task_148924_UnlockCondDesc = {
+    Text = "活動@喚醒體負誓·奧吉爾啟靈禮包2活動"
+  },
+  Task_148926_Desc = {
+    Text = "通關「妖影的誘惑」任意難度"
+  },
+  Task_148927_Desc = {
+    Text = "完成「追尋聖杯之旅·通關」所有成就"
+  },
+  Task_148928_Desc = {
+    Text = "追尋聖杯之旅·通關"
+  },
+  Task_148929_Desc = {
+    Text = "通關「戰餘的枯骨」任意難度"
+  },
+  Task_148930_Desc = {
+    Text = "使用超維界域喚醒體在「追尋聖杯之旅」中獲勝2次"
+  },
+  Task_148931_Desc = {
+    Text = "通關「危險席位」癲狂難度"
+  },
+  Task_148933_Desc = {
+    Text = "使用深海界域喚醒體在「追尋聖杯之旅」中獲勝1次"
+  },
+  Task_148934_Desc = {
+    Text = "通關「歸於光中」任意難度"
+  },
+  Task_148935_Desc = {
+    Text = "通關「未赴之約」任意難度"
+  },
+  Task_148936_Desc = {
+    Text = "通關「歸於光中」任意難度"
+  },
+  Task_148937_Desc = {
+    Text = "通關「危險席位」任意難度"
+  },
+  Task_148938_Desc = {
+    Text = "使用混沌界域喚醒體在「追尋聖杯之旅」中獲勝1次"
+  },
+  Task_148939_Desc = {
+    Text = "使用血肉界域喚醒體在「追尋聖杯之旅」中獲勝2次"
+  },
+  Task_148940_UnlockCondDesc = {
+    Text = "請先獲取上一個禮包"
+  },
+  Task_148941_Desc = {
+    Text = "通關「妖影的誘惑」癲狂難度"
+  },
+  Task_148942_Desc = {
+    Text = "通關意識潛游「五日談」"
+  },
+  Task_148943_Desc = {
+    Text = "追尋聖杯之旅·界域"
+  },
+  Task_148944_Desc = {
+    Text = "通關「暗塔」任意難度"
+  },
+  Task_148945_UnlockCondDesc = {
+    Text = "請先獲取上一個禮包"
+  },
+  Task_148946_Desc = {
+    Text = "通關「向怨懣朝聖」任意難度"
+  },
+  Task_148947_Desc = {
+    Text = "獲得負誓·奧吉爾時啟靈6"
+  },
+  Task_148947_Name = {
+    Text = "獲得負誓·奧吉爾時啟靈6"
+  },
+  Task_148947_UnlockCondDesc = {
+    Text = "活動@喚醒體負誓·奧吉爾啟靈禮包2活動"
+  },
+  Task_148948_Desc = {
+    Text = "使用混沌界域喚醒體在「追尋聖杯之旅」中獲勝2次"
+  },
+  Task_148949_UnlockCondDesc = {
+    Text = "請先獲取上一個禮包"
+  },
+  Task_148950_Desc = {
+    Text = "通關「無形的騎士」任意難度"
+  },
   Task_149989_Desc = {
     Text = "通關星辰篇第6章 6-1"
   },
   Task_149990_Desc = {
-    Text = "本源奧吉爾達到人格深化12"
+    Text = "負誓·奧吉爾達到人格深化12"
+  },
+  Task_150430_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_150430_Name = {
+    Text = "完美通過"
+  },
+  Task_150431_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_150431_Name = {
+    Text = "完美通過"
+  },
+  Task_150432_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_150432_Name = {
+    Text = "完美通過"
+  },
+  Task_150433_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_150433_Name = {
+    Text = "完美通過"
+  },
+  Task_150434_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_150434_Name = {
+    Text = "完美通過"
+  },
+  Task_150435_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_150435_Name = {
+    Text = "完美通過"
+  },
+  Task_150436_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_150436_Name = {
+    Text = "完美通過"
+  },
+  Task_150437_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_150437_Name = {
+    Text = "完美通過"
+  },
+  Task_150438_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_150438_Name = {
+    Text = "完美通過"
+  },
+  Task_150439_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_150439_Name = {
+    Text = "完美通過"
+  },
+  Task_150525_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_150526_Desc = {
+    Text = "通關時生命不低於60％"
+  },
+  Task_150612_Desc = {
+    Text = "在其所有寶物均嚴重損毀的狀態下，15 回合內擊敗「山之蠕蟲」。"
+  },
+  Task_150612_Name = {
+    Text = "七星連珠·隱藏"
+  },
+  Task_150931_Name = {
+    Text = "重新通關負誓·奧吉爾支線關卡普通5"
+  },
+  Task_151264_Desc = {
+    Text = "喚醒 30 次"
+  },
+  Task_151265_Desc = {
+    Text = "累計登錄1天"
+  },
+  Task_151266_Desc = {
+    Text = "累計打出300張牌"
+  },
+  Task_151267_Desc = {
+    Text = "喚醒 30 次"
+  },
+  Task_151268_Desc = {
+    Text = "使用助戰 3 次"
+  },
+  Task_151270_Desc = {
+    Text = "融災禁區特訓值達到 100"
+  },
+  Task_151271_Desc = {
+    Text = "融災禁區特訓值達到 100"
+  },
+  Task_151272_Desc = {
+    Text = "使用助戰 3 次"
+  },
+  Task_151273_Desc = {
+    Text = "完成「禁忌試煉」中任意賽季任務"
+  },
+  Task_151274_Desc = {
+    Text = "「精粹活性離子」達到1000"
+  },
+  Task_151276_Desc = {
+    Text = "累計登錄1天"
+  },
+  Task_151277_Desc = {
+    Text = "「精粹活性離子」達到1000"
+  },
+  Task_151278_Desc = {
+    Text = "完成「禁忌試煉」中任意賽季任務"
+  },
+  Task_151279_Desc = {
+    Text = "累計打出300張牌"
+  },
+  Task_151306_Desc = {
+    Text = "女巫夜間行動·限時專屬"
+  },
+  Task_151307_Desc = {
+    Text = "女巫夜間行動Ⅶ"
+  },
+  Task_151308_Desc = {
+    Text = "女巫夜間行動Ⅱ"
+  },
+  Task_151309_Desc = {
+    Text = "女巫夜間行動Ⅲ"
+  },
+  Task_151311_Desc = {
+    Text = "女巫夜間行動Ⅰ"
+  },
+  Task_151313_Desc = {
+    Text = "女巫夜間行動Ⅵ"
+  },
+  Task_151315_Desc = {
+    Text = "女巫夜間行動Ⅴ"
+  },
+  Task_151318_Desc = {
+    Text = "女巫夜間行動Ⅳ"
+  },
+  Task_151321_Desc = {
+    Text = "女巫夜間行動·免費"
+  },
+  Task_151358_Desc = {
+    Text = "最終戰不超過10回合取勝"
+  },
+  Task_151469_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_151469_Name = {
+    Text = "完美通過"
+  },
+  Task_151470_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_151470_Name = {
+    Text = "完美通過"
+  },
+  Task_151471_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_151471_Name = {
+    Text = "完美通過"
+  },
+  Task_151472_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_151472_Name = {
+    Text = "完美通過"
+  },
+  Task_151473_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_151473_Name = {
+    Text = "完美通過"
+  },
+  Task_151474_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_151474_Name = {
+    Text = "完美通過"
+  },
+  Task_151475_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_151475_Name = {
+    Text = "完美通過"
+  },
+  Task_151476_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_151476_Name = {
+    Text = "完美通過"
+  },
+  Task_151477_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_151477_Name = {
+    Text = "完美通過"
+  },
+  Task_151478_Desc = {
+    Text = "不觸發應急靈知體通關"
+  },
+  Task_151478_Name = {
+    Text = "完美通過"
+  },
+  Task_151857_Desc = {
+    Text = "通關「黎明已至」任意難度"
+  },
+  Task_151858_Desc = {
+    Text = "通關「殺戮」任意難度"
+  },
+  Task_151859_Desc = {
+    Text = "完成「月黑風高殺人夜·通關」所有成就"
+  },
+  Task_151860_Desc = {
+    Text = "通關「占卜」任意難度"
+  },
+  Task_151861_Desc = {
+    Text = "通關「護衛」任意難度"
+  },
+  Task_151862_Desc = {
+    Text = "月黑風高殺人夜·通關"
+  },
+  Task_151863_Desc = {
+    Text = "使用血肉界域喚醒體在「月黑風高殺人夜」中獲勝1次"
+  },
+  Task_151864_Desc = {
+    Text = "獲得薇薇安時啟靈6"
+  },
+  Task_151864_Name = {
+    Text = "獲得薇薇安時啟靈6"
+  },
+  Task_151864_UnlockCondDesc = {
+    Text = "活動@喚醒體薇薇安啟靈禮包2活動"
+  },
+  Task_151865_Desc = {
+    Text = "使用超維界域喚醒體在「月黑風高殺人夜」中獲勝1次"
+  },
+  Task_151866_Desc = {
+    Text = "通關「施藥」任意難度"
+  },
+  Task_151867_Desc = {
+    Text = "通關「占卜」任意難度"
+  },
+  Task_151868_Desc = {
+    Text = "通關「黎明已至」癲狂難度"
+  },
+  Task_151869_Desc = {
+    Text = "通關「護衛」癲狂難度"
+  },
+  Task_151870_Desc = {
+    Text = "通關「施藥」癲狂難度"
+  },
+  Task_151872_Desc = {
+    Text = "使用血肉界域喚醒體在「月黑風高殺人夜」中獲勝2次"
+  },
+  Task_151874_Desc = {
+    Text = "月黑風高殺人夜·界域"
+  },
+  Task_151875_Desc = {
+    Text = "通關意識潛游「公主日記」"
+  },
+  Task_151876_Desc = {
+    Text = "使用混沌界域喚醒體在「月黑風高殺人夜」中獲勝1次"
+  },
+  Task_151877_Desc = {
+    Text = "通關「狙擊」任意難度"
+  },
+  Task_151878_Desc = {
+    Text = "通關「天黑請閉眼」癲狂難度"
+  },
+  Task_151879_Desc = {
+    Text = "通關「狙擊」任意難度"
+  },
+  Task_151880_Desc = {
+    Text = "通關「占卜」癲狂難度"
+  },
+  Task_151881_Desc = {
+    Text = "獲得薇薇安時啟靈2"
+  },
+  Task_151881_Name = {
+    Text = "獲得薇薇安時啟靈2"
+  },
+  Task_151881_UnlockCondDesc = {
+    Text = "活動@喚醒體薇薇安啟靈禮包2活動"
+  },
+  Task_151882_Desc = {
+    Text = "使用深海界域喚醒體在「月黑風高殺人夜」中獲勝2次"
+  },
+  Task_151883_UnlockCondDesc = {
+    Text = "請先獲取上一個禮包"
+  },
+  Task_151884_UnlockCondDesc = {
+    Text = "請先獲取上一個禮包"
+  },
+  Task_151885_Desc = {
+    Text = "通關「殺戮」癲狂難度"
+  },
+  Task_151886_Desc = {
+    Text = "通關「天黑請閉眼」任意難度"
+  },
+  Task_151887_Desc = {
+    Text = "通關「天黑請閉眼」任意難度"
+  },
+  Task_151889_UnlockCondDesc = {
+    Text = "請先獲取上一個禮包"
+  },
+  Task_151890_Desc = {
+    Text = "通關「護衛」任意難度"
+  },
+  Task_151891_Desc = {
+    Text = "使用混沌界域喚醒體在「月黑風高殺人夜」中獲勝2次"
+  },
+  Task_151892_Desc = {
+    Text = "使用超維界域喚醒體在「月黑風高殺人夜」中獲勝2次"
+  },
+  Task_151893_Desc = {
+    Text = "通關「殺戮」任意難度"
+  },
+  Task_151894_Desc = {
+    Text = "通關「黎明已至」任意難度"
+  },
+  Task_151895_Desc = {
+    Text = "通關「狙擊」癲狂難度"
+  },
+  Task_151896_Desc = {
+    Text = "使用深海界域喚醒體在「月黑風高殺人夜」中獲勝1次"
+  },
+  Task_151897_Desc = {
+    Text = "月黑風高殺人夜·癲狂"
+  },
+  Task_151898_Desc = {
+    Text = "通關「施藥」任意難度"
+  },
+  Task_151899_UnlockCondDesc = {
+    Text = "請先獲取上一個禮包"
+  },
+  Task_151900_Desc = {
+    Text = "薇薇安同調率達到10 級"
+  },
+  Task_151901_Desc = {
+    Text = "薇薇安達到人格深化12"
+  },
+  Task_152047_Desc = {Text = "屠龍"},
+  Task_152047_Name = {Text = "目標"},
+  Task_152048_Desc = {
+    Text = "完成意識潛游「五日談」"
+  },
+  Task_152048_Name = {
+    Text = "失鄉者的凱旋"
+  },
+  Task_152049_Desc = {
+    Text = "完成意識潛游「五日談」困難難度"
+  },
+  Task_152049_Name = {
+    Text = "失鄉者的凱旋·困難"
+  },
+  Task_152382_Desc = {
+    Text = "臨時文本·免費"
+  },
+  Task_152383_Desc = {
+    Text = "臨時文本Ⅲ"
+  },
+  Task_152384_Desc = {
+    Text = "臨時文本Ⅶ"
+  },
+  Task_152385_Desc = {
+    Text = "臨時文本Ⅱ"
+  },
+  Task_152386_Desc = {
+    Text = "臨時文本Ⅰ"
+  },
+  Task_152387_Desc = {
+    Text = "臨時文本Ⅴ"
+  },
+  Task_152388_Desc = {
+    Text = "臨時文本Ⅵ"
+  },
+  Task_152389_Desc = {
+    Text = "臨時文本·限時專屬"
+  },
+  Task_152390_Desc = {
+    Text = "臨時文本Ⅳ"
+  },
+  Task_152741_Desc = {
+    Text = "通關「臨時文本」癲狂難度"
+  },
+  Task_152742_Desc = {
+    Text = "使用血肉界域喚醒體在「臨時文本」中獲勝1次"
+  },
+  Task_152743_Desc = {
+    Text = "使用深海界域喚醒體在「臨時文本」中獲勝2次"
+  },
+  Task_152744_Desc = {
+    Text = "使用血肉界域喚醒體在「臨時文本」中獲勝2次"
+  },
+  Task_152745_Desc = {
+    Text = "使用超維界域喚醒體在「臨時文本」中獲勝1次"
+  },
+  Task_152746_Desc = {
+    Text = "使用混沌界域喚醒體在「臨時文本」中獲勝2次"
+  },
+  Task_152747_Desc = {
+    Text = "使用混沌界域喚醒體在「臨時文本」中獲勝1次"
+  },
+  Task_152748_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_152749_Desc = {
+    Text = "完成「臨時文本·通關」所有成就"
+  },
+  Task_152750_Desc = {
+    Text = "通關「臨時文本」癲狂難度"
+  },
+  Task_152751_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_152752_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_152753_Desc = {
+    Text = "使用超維界域喚醒體在「臨時文本」中獲勝2次"
+  },
+  Task_152754_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_152755_Desc = {
+    Text = "使用深海界域喚醒體在「臨時文本」中獲勝1次"
+  },
+  Task_152910_Desc = {
+    Text = "在「校友會–社區」中綁定Discord帳號"
+  },
+  Task_152954_Desc = {
+    Text = "累計登錄1天"
+  },
+  Task_152955_Desc = {
+    Text = "完成「禁忌試煉」中任意賽季任務"
+  },
+  Task_152956_Desc = {
+    Text = "「精粹活性離子」達到1000"
+  },
+  Task_152958_Desc = {
+    Text = "完成「禁忌試煉」中任意賽季任務"
+  },
+  Task_152959_Desc = {
+    Text = "喚醒 30 次"
+  },
+  Task_152960_Desc = {
+    Text = "融災禁區特訓值達到 100"
+  },
+  Task_152961_Desc = {
+    Text = "累計登錄1天"
+  },
+  Task_152962_Desc = {
+    Text = "累計打出300張牌"
+  },
+  Task_152963_Desc = {
+    Text = "喚醒 30 次"
+  },
+  Task_152964_Desc = {
+    Text = "累計打出300張牌"
+  },
+  Task_152965_Desc = {
+    Text = "使用助戰 3 次"
+  },
+  Task_152966_Desc = {
+    Text = "「精粹活性離子」達到1000"
+  },
+  Task_152967_Desc = {
+    Text = "使用助戰 3 次"
+  },
+  Task_152968_Desc = {
+    Text = "融災禁區特訓值達到 100"
+  },
+  Task_153844_Desc = {
+    Text = "獲得神王·圖魯時啟靈2"
+  },
+  Task_153844_Name = {
+    Text = "獲得神王·圖魯時啟靈2"
+  },
+  Task_153844_UnlockCondDesc = {
+    Text = "活動@喚醒體神王·圖魯啟靈禮包2活動"
+  },
+  Task_153845_UnlockCondDesc = {
+    Text = "請先獲取上一個禮包"
+  },
+  Task_153846_UnlockCondDesc = {
+    Text = "請先獲取上一個禮包"
+  },
+  Task_153847_Desc = {
+    Text = "通關「臨時文本」癲狂難度"
+  },
+  Task_153848_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_153849_Desc = {
+    Text = "通關「臨時文本」癲狂難度"
+  },
+  Task_153850_UnlockCondDesc = {
+    Text = "請先獲取上一個禮包"
+  },
+  Task_153851_Desc = {
+    Text = "使用深海界域喚醒體在「臨時文本」中獲勝2次"
+  },
+  Task_153852_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_153853_Desc = {
+    Text = "使用血肉界域喚醒體在「臨時文本」中獲勝1次"
+  },
+  Task_153854_Desc = {
+    Text = "使用混沌界域喚醒體在「臨時文本」中獲勝2次"
+  },
+  Task_153855_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_153856_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_153857_Desc = {
+    Text = "神王·圖魯達到人格深化12"
+  },
+  Task_153858_Desc = {
+    Text = "通關「臨時文本」癲狂難度"
+  },
+  Task_153859_Desc = {
+    Text = "使用混沌界域喚醒體在「臨時文本」中獲勝1次"
+  },
+  Task_153860_Desc = {
+    Text = "使用深海界域喚醒體在「臨時文本」中獲勝1次"
+  },
+  Task_153861_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_153862_Desc = {
+    Text = "使用血肉界域喚醒體在「臨時文本」中獲勝2次"
+  },
+  Task_153863_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_153864_Desc = {
+    Text = "完成「臨時文本·通關」所有成就"
+  },
+  Task_153865_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_153866_Desc = {
+    Text = "通關「臨時文本」癲狂難度"
+  },
+  Task_153867_Desc = {
+    Text = "神王·圖魯同調率達到10 級"
+  },
+  Task_153868_Desc = {
+    Text = "臨時文本·癲狂"
+  },
+  Task_153869_Desc = {
+    Text = "臨時文本·界域"
+  },
+  Task_153870_Desc = {
+    Text = "獲得神王·圖魯時啟靈6"
+  },
+  Task_153870_Name = {
+    Text = "獲得神王·圖魯時啟靈6"
+  },
+  Task_153870_UnlockCondDesc = {
+    Text = "活動@喚醒體神王·圖魯啟靈禮包2活動"
+  },
+  Task_153871_Desc = {
+    Text = "使用超維界域喚醒體在「臨時文本」中獲勝1次"
+  },
+  Task_153872_Desc = {
+    Text = "使用超維界域喚醒體在「臨時文本」中獲勝2次"
+  },
+  Task_153873_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_153874_Desc = {
+    Text = "臨時文本·通關"
+  },
+  Task_153875_Desc = {
+    Text = "通關「臨時文本」癲狂難度"
+  },
+  Task_153877_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_153878_Desc = {
+    Text = "通關「臨時文本」任意難度"
+  },
+  Task_153880_UnlockCondDesc = {
+    Text = "請先獲取上一個禮包"
+  },
+  Task_153964_Desc = {
+    Text = "完成意識潛游「公主日記」"
+  },
+  Task_153964_Name = {
+    Text = "全世界最壞的帽子"
   },
   Task_19734_Desc = {
     Text = "通關超維之旅·間隙Ⅵ"
@@ -12505,34 +12959,34 @@ local Text_Task = readonly({
     Text = "實相搜羅<size=20><color=#747474>擁有 6 個造物</color></size>"
   },
   Task_40471_Desc = {
-    Text = "最終戰 11/10/9/8 回合內獲勝，獲得 250/500/750/1000\n/1000 分。"
+    Text = "最終戰 11/10/9/8 回合內獲勝，獲得 250/500/750/1000 分。"
   },
   Task_40471_Name = {
-    Text = "沉夢疾行<size=20><color=#747474>在 8 回合以內敗首領</color></size>"
+    Text = "沉夢疾行<size=20><color=#747474>在 8 回合以內擊敗首領</color></size>"
   },
   Task_40472_Desc = {
-    Text = "最終戰 11/10/9/8 回合內獲勝，獲得 250/500/750/1000\n/1000 分。"
+    Text = "最終戰 11/10/9/8 回合內獲勝，獲得 250/500/750/1000 分。"
   },
   Task_40472_Name = {
-    Text = "沉夢疾行<size=20><color=#747474>在 8 回合以內敗首領</color></size>"
+    Text = "沉夢疾行<size=20><color=#747474>在 8 回合以內擊敗首領</color></size>"
   },
   Task_40473_Desc = {
-    Text = "最終戰 11/10/9/8 回合內獲勝，獲得 250/500/750/1000\n/1000 分。"
+    Text = "最終戰 11/10/9/8 回合內獲勝，獲得 250/500/750/1000 分。"
   },
   Task_40473_Name = {
-    Text = "沉夢疾行<size=20><color=#747474>在 9 回合以內敗首領</color></size>"
+    Text = "沉夢疾行<size=20><color=#747474>在 9 回合以內擊敗首領</color></size>"
   },
   Task_40474_Desc = {
-    Text = "最終戰 11/10/9/8 回合內獲勝，獲得 250/500/750/1000\n/1000 分。"
+    Text = "最終戰 11/10/9/8 回合內獲勝，獲得 250/500/750/1000 分。"
   },
   Task_40474_Name = {
-    Text = "沉夢疾行<size=20><color=#747474>在 10 回合以內敗首領</color></size>"
+    Text = "沉夢疾行<size=20><color=#747474>在 10 回合以內擊敗首領</color></size>"
   },
   Task_40475_Desc = {
-    Text = "最終戰 11/10/9/8 回合內獲勝，獲得 250/500/750/1000\n/1000 分。"
+    Text = "最終戰 11/10/9/8 回合內獲勝，獲得 250/500/750/1000 分。"
   },
   Task_40475_Name = {
-    Text = "沉夢疾行<size=20><color=#747474>在 11 回合以內敗首領</color></size>"
+    Text = "沉夢疾行<size=20><color=#747474>在 11 回合以內擊敗首領</color></size>"
   },
   Task_40476_Desc = {
     Text = "最終戰獲得勝利，獲得1000分。"
@@ -12597,28 +13051,28 @@ local Text_Task = readonly({
   },
   Task_43514_Name = {Text = "目標"},
   Task_43561_Desc = {
-    Text = "完成調查主線第6章「倒錯的群星」"
+    Text = "完成調查行動第 6 章「倒錯的群星」"
   },
   Task_43562_Desc = {
-    Text = "完成調查主線第5章「風暴之眼」"
+    Text = "完成調查行動第 5 章「風暴之眼」"
   },
   Task_43563_Desc = {
-    Text = "完成調查主線第3章「謹防惡犬」"
+    Text = "完成調查行動第 3 章「謹防惡犬」"
   },
   Task_43564_Desc = {
-    Text = "完成調查主線第6章「倒錯的群星」困難難度"
+    Text = "完成調查行動第 6 章「倒錯的群星」困難難度"
   },
   Task_43565_Desc = {
-    Text = "完成調查主線第4章「於無聲處」困難難度"
+    Text = "完成調查行動第 4 章「於無聲處」困難難度"
   },
   Task_43566_Desc = {
-    Text = "完成調查主線第3章「謹防惡犬」困難難度"
+    Text = "完成調查行動第 3 章「謹防惡犬」困難難度"
   },
   Task_43567_Desc = {
-    Text = "完成調查主線第5章「風暴之眼」困難難度"
+    Text = "完成調查行動第 5 章「風暴之眼」困難難度"
   },
   Task_43568_Desc = {
-    Text = "完成調查主線第4章「於無聲處」"
+    Text = "完成調查行動第 4 章「於無聲處」"
   },
   Task_43822_Desc = {
     Text = "擁有1名80級喚醒體"
@@ -14806,7 +15260,7 @@ local Text_Task = readonly({
   },
   Task_55852_Name = {Text = "任務2"},
   Task_55853_Desc = {
-    Text = "完成調查行動·普通模式第7章"
+    Text = "完成調查行動第7章「慾河」"
   },
   Task_55853_Name = {Text = "任務3"},
   Task_55854_Desc = {
@@ -14838,7 +15292,7 @@ local Text_Task = readonly({
   },
   Task_55859_Name = {Text = "任務2"},
   Task_55860_Desc = {
-    Text = "完成調查行動·普通模式第6章"
+    Text = "完成調查行動第6章「倒錯的群星」"
   },
   Task_55860_Name = {Text = "任務3"},
   Task_55861_Desc = {
@@ -15190,14 +15644,8 @@ local Text_Task = readonly({
   Task_56413_Desc = {
     Text = "通關「行刑者」任意難度"
   },
-  Task_56414_Desc = {
-    Text = "黑暗子宮·通關"
-  },
   Task_56415_Desc = {
     Text = "通關「裹屍布」任意難度"
-  },
-  Task_56416_Desc = {
-    Text = "黑暗子宮·界域"
   },
   Task_56417_Desc = {
     Text = "通關「蟄伏」任意難度"
@@ -15259,20 +15707,11 @@ local Text_Task = readonly({
   Task_57136_Desc = {
     Text = "使用超維界域喚醒體在「黑暗子宮」中獲勝1次"
   },
-  Task_57137_Desc = {
-    Text = "黑暗子宮·癲狂"
-  },
   Task_57369_Desc = {
     Text = "通關「銜樹枝」任意難度"
   },
-  Task_57370_Desc = {
-    Text = "月夜傳說·癲狂"
-  },
   Task_57371_Desc = {
     Text = "通關「密室迷思」任意難度"
-  },
-  Task_57372_Desc = {
-    Text = "月夜傳說·通關"
   },
   Task_57373_Desc = {
     Text = "通關「銜樹枝」癲狂難度"
@@ -15327,9 +15766,6 @@ local Text_Task = readonly({
   },
   Task_57390_Desc = {
     Text = "使用混沌界域喚醒體在「月夜傳說」中獲勝1次"
-  },
-  Task_57391_Desc = {
-    Text = "月夜傳說·界域"
   },
   Task_57392_Desc = {
     Text = "通關「偵探之友」癲狂難度"
@@ -15481,9 +15917,6 @@ local Text_Task = readonly({
   Task_58138_Desc = {
     Text = "完成調查事件「{s1}」"
   },
-  Task_58500_Desc = {
-    Text = "轟鳴之音·通關"
-  },
   Task_58501_Desc = {
     Text = "通關「管絃編制」癲狂難度"
   },
@@ -15520,17 +15953,11 @@ local Text_Task = readonly({
   Task_58512_Desc = {
     Text = "通關「迷途夢引」任意難度"
   },
-  Task_58513_Desc = {
-    Text = "轟鳴之音·界域"
-  },
   Task_58514_Desc = {
     Text = "通關「餘音」癲狂難度"
   },
   Task_58515_Desc = {
     Text = "通關「小步舞曲」任意難度"
-  },
-  Task_58516_Desc = {
-    Text = "轟鳴之音·癲狂"
   },
   Task_58517_Desc = {
     Text = "通關「快板」任意難度"
@@ -15941,7 +16368,7 @@ local Text_Task = readonly({
     Text = "通關關卡8-10後解鎖"
   },
   Task_60443_Desc = {
-    Text = "完成調查主線第4章「於無聲處」"
+    Text = "完成調查行動第 4 章「於無聲處」"
   },
   Task_60444_Desc = {
     Text = "特訓值首次達到 150"
@@ -15956,43 +16383,43 @@ local Text_Task = readonly({
     Text = "特訓值首次達到 100"
   },
   Task_60448_Desc = {
-    Text = "完成調查主線第4章「於無聲處」困難難度"
+    Text = "完成調查行動第 4 章「於無聲處」困難難度"
   },
   Task_60449_Desc = {
     Text = "特訓值首次達到 300"
   },
   Task_60450_Desc = {
-    Text = "完成調查主線第2章「以蠟像之名」"
+    Text = "完成調查行動第 2 章「以蠟像之名」"
   },
   Task_60451_Desc = {
-    Text = "完成調查主線第5章「風暴之眼」困難難度"
+    Text = "完成調查行動第 5 章「風暴之眼」困難難度"
   },
   Task_60452_Desc = {
     Text = "特訓值首次達到 225"
   },
   Task_60453_Desc = {
-    Text = "完成調查主線第1章「東區秘事」"
+    Text = "完成調查行動第 1 章「東區秘事」"
   },
   Task_60454_Desc = {
-    Text = "完成調查主線第6章「倒錯的群星」困難難度"
+    Text = "完成調查行動第 6 章「倒錯的群星」困難難度"
   },
   Task_60455_Desc = {
-    Text = "完成調查主線第2章「以蠟像之名」困難難度"
+    Text = "完成調查行動第 2 章「以蠟像之名」困難難度"
   },
   Task_60456_Desc = {
-    Text = "完成調查主線第5章「風暴之眼」"
+    Text = "完成調查行動第 5 章「風暴之眼」"
   },
   Task_60457_Desc = {
-    Text = "完成調查主線第3章「謹防惡犬」困難難度"
+    Text = "完成調查行動第 3 章「謹防惡犬」困難難度"
   },
   Task_60458_Desc = {
-    Text = "完成調查主線第1章「東區秘事」困難難度"
+    Text = "完成調查行動第 1 章「東區秘事」困難難度"
   },
   Task_60459_Desc = {
-    Text = "完成調查主線第3章「謹防惡犬」"
+    Text = "完成調查行動第 3 章「謹防惡犬」"
   },
   Task_60460_Desc = {
-    Text = "完成調查主線第6章「倒錯的群星」"
+    Text = "完成調查行動第 6 章「倒錯的群星」"
   },
   Task_60461_Desc = {
     Text = "特訓值首次達到 350"
@@ -16511,28 +16938,28 @@ local Text_Task = readonly({
     Text = "獲得墨菲"
   },
   Task_61157_Desc = {
-    Text = "完成調查主線第8章「終末交響曲」困難難度"
+    Text = "完成調查行動第 8 章「終末的交響曲」困難難度"
   },
   Task_61158_Desc = {
-    Text = "完成調查主線第7章「欲河」"
+    Text = "完成調查行動第 7 章「慾河」"
   },
   Task_61159_Desc = {
-    Text = "完成調查主線第7章「欲河」困難難度"
+    Text = "完成調查行動第 7 章「慾河」困難難度"
   },
   Task_61160_Desc = {
-    Text = "完成調查主線第8章「終末交響曲」困難難度"
+    Text = "完成調查行動第 8 章「終末的交響曲」困難難度"
   },
   Task_61161_Desc = {
-    Text = "完成調查主線第8章「終末交響曲」"
+    Text = "完成調查行動第 8 章「終末的交響曲」"
   },
   Task_61162_Desc = {
-    Text = "完成調查主線第7章「欲河」困難難度"
+    Text = "完成調查行動第 7 章「慾河」困難難度"
   },
   Task_61163_Desc = {
-    Text = "完成調查主線第7章「欲河」"
+    Text = "完成調查行動第 7 章「慾河」"
   },
   Task_61164_Desc = {
-    Text = "完成調查主線第8章「終末交響曲」"
+    Text = "完成調查行動第 8 章「終末的交響曲」"
   },
   Task_61186_Desc = {
     Text = "通關「一段記憶」任意難度"
@@ -22241,52 +22668,52 @@ local Text_Task = readonly({
     Text = "通關「它與她」任意難度"
   },
   Task_76237_Desc = {
-    Text = "通關星辰篇第1章 1-5 困難難度"
+    Text = "完成調查行動第 2 部第 1 章困難難度前 5 關"
   },
   Task_76238_Desc = {
-    Text = "通關終章「長夢盡時」"
+    Text = "完成調查行動終章「長夢盡時」"
   },
   Task_76239_Desc = {
-    Text = "通關星辰篇第1章 1-6"
+    Text = "完成調查行動第 2 部 1-6"
   },
   Task_76240_Desc = {
-    Text = "通關終章 9-3 困難難度"
+    Text = "完成調查行動終章困難難度前 3 關"
   },
   Task_76241_Desc = {
-    Text = "通關終章「長夢盡時」困難難度"
+    Text = "完成調查行動終章「長夢盡時」困難難度"
   },
   Task_76242_Desc = {
-    Text = "通關終章「長夢盡時」"
+    Text = "完成調查行動終章「長夢盡時」"
   },
   Task_76243_Desc = {
-    Text = "通關星辰篇第1章「重臨霧都」困難難度"
+    Text = "完成調查行動第 2 部第 1 章「重臨霧都」困難難度"
   },
   Task_76244_Desc = {
-    Text = "通關星辰篇第1章「重臨霧都」困難難度"
+    Text = "完成調查行動第 2 部第 1 章「重臨霧都」困難難度"
   },
   Task_76245_Desc = {
-    Text = "通關終章 9-4"
+    Text = "完成調查行動終章 9-4"
   },
   Task_76246_Desc = {
-    Text = "通關星辰篇第1章 1-6"
+    Text = "完成調查行動第 2 部 1-6"
   },
   Task_76247_Desc = {
-    Text = "通關星辰篇第1章「重臨霧都」"
+    Text = "完成調查行動第 2 部第 1 章「重臨霧都」"
   },
   Task_76248_Desc = {
-    Text = "通關星辰篇第1章 1-5 困難難度"
+    Text = "完成調查行動第 2 部第 1 章困難難度前 5 關"
   },
   Task_76249_Desc = {
-    Text = "通關終章「長夢盡時」困難難度"
+    Text = "完成調查行動終章「長夢盡時」困難難度"
   },
   Task_76250_Desc = {
-    Text = "通關終章 9-3 困難難度"
+    Text = "完成調查行動終章困難難度前 3 關"
   },
   Task_76251_Desc = {
-    Text = "通關終章 9-4"
+    Text = "完成調查行動終章 9-4"
   },
   Task_76252_Desc = {
-    Text = "通關星辰篇第1章「重臨霧都」"
+    Text = "完成調查行動第 2 部第 1 章「重臨霧都」"
   },
   Task_76339_Desc = {
     Text = "通關「歸於灰海」任意難度"
@@ -23411,39 +23838,6 @@ local Text_Task = readonly({
   Task_78730_Desc = {
     Text = "暗潮蟲鳴Ⅳ"
   },
-  Task_78740_Desc = {
-    Text = "獲得本源沉睡之主時啟靈6"
-  },
-  Task_78740_Name = {
-    Text = "獲得本源沉睡之主時啟靈6"
-  },
-  Task_78740_UnlockCondDesc = {
-    Text = "活動@喚醒體本源沉睡之主啟靈禮包2活動"
-  },
-  Task_78741_Desc = {
-    Text = "本源沉睡之主同調率達到10 級"
-  },
-  Task_78742_UnlockCondDesc = {
-    Text = "請先獲取上一個禮包"
-  },
-  Task_78743_UnlockCondDesc = {
-    Text = "請先獲取上一個禮包"
-  },
-  Task_78745_UnlockCondDesc = {
-    Text = "請先獲取上一個禮包"
-  },
-  Task_78746_UnlockCondDesc = {
-    Text = "請先獲取上一個禮包"
-  },
-  Task_78748_Desc = {
-    Text = "獲得本源沉睡之主時啟靈2"
-  },
-  Task_78748_Name = {
-    Text = "獲得本源沉睡之主時啟靈2"
-  },
-  Task_78748_UnlockCondDesc = {
-    Text = "活動@喚醒體本源沉睡之主啟靈禮包2活動"
-  },
   Task_78763_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
   },
@@ -23997,10 +24391,10 @@ local Text_Task = readonly({
   },
   Task_80241_Name = {Text = "目標"},
   Task_80286_Desc = {
-    Text = "通關星辰篇第2章 2-9"
+    Text = "完成調查行動第 2 部 2-9"
   },
   Task_80287_Desc = {
-    Text = "通關星辰篇第2章 2-6 困難難度"
+    Text = "完成調查行動第 2 部第 2 章困難難度前 6 關"
   },
   Task_80288_Desc = {
     Text = "完成調查事件「@1@2」"
@@ -24024,13 +24418,13 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_80292_Desc = {
-    Text = "通關星辰篇第2章「蛻變」"
+    Text = "完成調查行動第 2 部第 2 章「蛻變」"
   },
   Task_80293_Desc = {
-    Text = "通關星辰篇第2章「蛻變」困難難度"
+    Text = "完成調查行動第 2 部第 2 章「蛻變」困難難度"
   },
   Task_80294_Desc = {
-    Text = "通關星辰篇第2章 2-6 困難難度"
+    Text = "完成調查行動第 2 部第 2 章困難難度前 6 關"
   },
   Task_80295_Desc = {
     Text = "在調查事件「@1@2」中共鳴9次"
@@ -24060,7 +24454,7 @@ local Text_Task = readonly({
     Text = "衍變迴響"
   },
   Task_80298_Desc = {
-    Text = "通關星辰篇第2章 2-9"
+    Text = "完成調查行動第 2 部 2-9"
   },
   Task_80299_Desc = {
     Text = "在調查事件「@1@2」中共鳴11次"
@@ -24075,7 +24469,7 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_80301_Desc = {
-    Text = "通關星辰篇第2章「蛻變」"
+    Text = "完成調查行動第 2 部第 2 章「蛻變」"
   },
   Task_80302_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
@@ -24099,7 +24493,7 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_80310_Desc = {
-    Text = "通關星辰篇第2章「蛻變」困難難度"
+    Text = "完成調查行動第 2 部第 2 章「蛻變」困難難度"
   },
   Task_80419_Name = {
     Text = "重新通關星辰篇2_18"
@@ -24211,9 +24605,6 @@ local Text_Task = readonly({
   Task_81018_Name = {
     Text = "夢境通風"
   },
-  Task_81083_Desc = {
-    Text = "邃海迷航·癲狂"
-  },
   Task_81084_Desc = {
     Text = "通關「最終挽歌」任意難度"
   },
@@ -24297,9 +24688,6 @@ local Text_Task = readonly({
   },
   Task_81111_Desc = {
     Text = "通關「最終挽歌」癲狂難度"
-  },
-  Task_81112_Desc = {
-    Text = "邃海迷航·通關"
   },
   Task_81113_Desc = {
     Text = "通關「星辰軌跡」任意難度"
@@ -24666,14 +25054,8 @@ local Text_Task = readonly({
   Task_90867_Desc = {
     Text = "萬願擬造Ⅰ"
   },
-  Task_90868_Desc = {
-    Text = "臨時文本·免費"
-  },
   Task_90869_Desc = {
     Text = "顱庭挽歌Ⅶ"
-  },
-  Task_90870_Desc = {
-    Text = "臨時文本Ⅳ"
   },
   Task_90871_Desc = {
     Text = "共軛命途Ⅲ"
@@ -24686,9 +25068,6 @@ local Text_Task = readonly({
   },
   Task_90874_Desc = {
     Text = "淵海胎動Ⅵ"
-  },
-  Task_90875_Desc = {
-    Text = "臨時文本Ⅰ"
   },
   Task_90876_Desc = {
     Text = "淵海胎動·免費"
@@ -24711,17 +25090,8 @@ local Text_Task = readonly({
   Task_90882_Desc = {
     Text = "共軛命途Ⅱ"
   },
-  Task_90883_Desc = {
-    Text = "臨時文本Ⅴ"
-  },
   Task_90884_Desc = {
     Text = "顱庭挽歌Ⅴ"
-  },
-  Task_90885_Desc = {
-    Text = "臨時文本Ⅵ"
-  },
-  Task_90886_Desc = {
-    Text = "臨時文本Ⅶ"
   },
   Task_90887_Desc = {
     Text = "共軛命途Ⅵ"
@@ -24743,9 +25113,6 @@ local Text_Task = readonly({
   },
   Task_90893_Desc = {
     Text = "淵海胎動Ⅱ"
-  },
-  Task_90894_Desc = {
-    Text = "臨時文本Ⅲ"
   },
   Task_90895_Desc = {
     Text = "共軛命途Ⅶ"
@@ -24776,9 +25143,6 @@ local Text_Task = readonly({
   },
   Task_90904_Desc = {
     Text = "萬願擬造Ⅶ"
-  },
-  Task_90905_Desc = {
-    Text = "臨時文本Ⅱ"
   },
   Task_91028_Desc = {
     Text = "通關「勇士桂冠」癲狂難度"
@@ -24980,7 +25344,7 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_91358_Desc = {
-    Text = "通關星辰篇第3章 3-5"
+    Text = "完成調查行動第 2 部 3-5"
   },
   Task_91359_Desc = {
     Text = "完成調查事件「@1@2」"
@@ -24995,10 +25359,10 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_91361_Desc = {
-    Text = "通關星辰篇第3章 3-5 困難難度"
+    Text = "完成調查行動第 2 部第 3 章困難難度前 5 關"
   },
   Task_91362_Desc = {
-    Text = "通關星辰篇第3章「饜饗」困難難度"
+    Text = "完成調查行動第 2 部第 3 章「饜饗」困難難度"
   },
   Task_91363_Desc = {
     Text = "完成調查事件「饜饗」困難難度"
@@ -25010,7 +25374,7 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_91365_Desc = {
-    Text = "通關星辰篇第3章「饜饗」"
+    Text = "完成調查行動第 2 部第 3 章「饜饗」"
   },
   Task_91366_UnlockCondDesc = {
     Text = "請先獲取上一個禮包"
@@ -25034,16 +25398,16 @@ local Text_Task = readonly({
     Text = "請先獲取上一個禮包"
   },
   Task_91379_Desc = {
-    Text = "通關星辰篇第3章 2-5 困難難度"
+    Text = "完成調查行動第 2 部第 3 章困難難度前 5 關"
   },
   Task_91380_Desc = {
-    Text = "通關星辰篇第3章 2-5"
+    Text = "完成調查行動第 2 部 3-5"
   },
   Task_91381_Desc = {
-    Text = "通關星辰篇第3章「饜饗」困難難度"
+    Text = "完成調查行動第 2 部第 3 章「饜饗」困難難度"
   },
   Task_91382_Desc = {
-    Text = "通關星辰篇第3章「饜饗」"
+    Text = "完成調查行動第 2 部第 3 章「饜饗」"
   },
   Task_91436_Desc = {
     Text = "在本賽季累計完成1勝"
@@ -25508,9 +25872,6 @@ local Text_Task = readonly({
   Task_96633_Desc = {
     Text = "通關 1 次「24」混沌試玩關卡"
   },
-  Task_96840_Desc = {
-    Text = "異界圖卷·通關"
-  },
   Task_96841_Desc = {
     Text = "通關「地獄之變」任意難度"
   },
@@ -25556,9 +25917,6 @@ local Text_Task = readonly({
   Task_96855_Desc = {
     Text = "通關「狂歡定格」任意難度"
   },
-  Task_96856_Desc = {
-    Text = "異界圖卷·界域"
-  },
   Task_96857_Desc = {
     Text = "使用深海界域喚醒體在「異界圖卷」中獲勝2次"
   },
@@ -25588,9 +25946,6 @@ local Text_Task = readonly({
   },
   Task_96866_Desc = {
     Text = "通關「夢魘堆壘」任意難度"
-  },
-  Task_96867_Desc = {
-    Text = "異界圖卷·癲狂"
   },
   Task_96868_Desc = {
     Text = "通關「狂歡定格」任意難度"

@@ -294,8 +294,7 @@ function M.get_latest_session(cb)
 end
 
 function M.set_session_attrs(session_attrs)
-  do return chat_base.set_session_attrs, server.DESTINATION.ACCOUNT end
-  return chat_base.set_session_attrs, server.DESTINATION.ACCOUNT, session_attrs
+  return chat_base.set_session_attrs(server.DESTINATION.ACCOUNT, session_attrs)
 end
 
 function M.get_latest_session_v2(cb)

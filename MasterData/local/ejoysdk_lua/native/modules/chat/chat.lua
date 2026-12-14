@@ -94,21 +94,17 @@ end
 
 function M.add_callback(user_type, task_id, func)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.add_callback, SIGNGLE_INSTANCE.sdk_chat_model, task_id end
-    return SIGNGLE_INSTANCE.sdk_chat_model.add_callback, SIGNGLE_INSTANCE.sdk_chat_model, task_id, func
+    return SIGNGLE_INSTANCE.sdk_chat_model:add_callback(task_id, func)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.add_callback, SIGNGLE_INSTANCE.sdk_acc_chat_model, task_id end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.add_callback, SIGNGLE_INSTANCE.sdk_acc_chat_model, task_id, func
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:add_callback(task_id, func)
   end
 end
 
 function M.rpc_call(user_type, _params, cb)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.rpc_call, SIGNGLE_INSTANCE.sdk_chat_model, _params end
-    return SIGNGLE_INSTANCE.sdk_chat_model.rpc_call, SIGNGLE_INSTANCE.sdk_chat_model, _params, cb
+    return SIGNGLE_INSTANCE.sdk_chat_model:rpc_call(_params, cb)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.rpc_call, SIGNGLE_INSTANCE.sdk_acc_chat_model, _params end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.rpc_call, SIGNGLE_INSTANCE.sdk_acc_chat_model, _params, cb
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:rpc_call(_params, cb)
   end
 end
 
@@ -205,21 +201,17 @@ end
 
 function M.create_to_user_session(user_type, to_id)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.create_to_user_session, SIGNGLE_INSTANCE.sdk_chat_model end
-    return SIGNGLE_INSTANCE.sdk_chat_model.create_to_user_session, SIGNGLE_INSTANCE.sdk_chat_model, to_id
+    return SIGNGLE_INSTANCE.sdk_chat_model:create_to_user_session(to_id)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.create_to_user_session, SIGNGLE_INSTANCE.sdk_acc_chat_model end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.create_to_user_session, SIGNGLE_INSTANCE.sdk_acc_chat_model, to_id
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:create_to_user_session(to_id)
   end
 end
 
 function M.set_msg_received(user_type, session_id, received_ts)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.set_msg_received, SIGNGLE_INSTANCE.sdk_chat_model, session_id end
-    return SIGNGLE_INSTANCE.sdk_chat_model.set_msg_received, SIGNGLE_INSTANCE.sdk_chat_model, session_id, received_ts
+    return SIGNGLE_INSTANCE.sdk_chat_model:set_msg_received(session_id, received_ts)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.set_msg_received, SIGNGLE_INSTANCE.sdk_acc_chat_model, session_id end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.set_msg_received, SIGNGLE_INSTANCE.sdk_acc_chat_model, session_id, received_ts
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:set_msg_received(session_id, received_ts)
   end
 end
 
@@ -290,21 +282,17 @@ end
 
 function M.audit_group_reserve_member(user_type, _params, cb)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.audit_group_reserve_member, SIGNGLE_INSTANCE.sdk_chat_model, _params end
-    return SIGNGLE_INSTANCE.sdk_chat_model.audit_group_reserve_member, SIGNGLE_INSTANCE.sdk_chat_model, _params, cb
+    return SIGNGLE_INSTANCE.sdk_chat_model:audit_group_reserve_member(_params, cb)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.audit_group_reserve_member, SIGNGLE_INSTANCE.sdk_acc_chat_model, _params end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.audit_group_reserve_member, SIGNGLE_INSTANCE.sdk_acc_chat_model, _params, cb
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:audit_group_reserve_member(_params, cb)
   end
 end
 
 function M.get_group_reserve_member(user_type, _params, cb)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.get_group_reserve_member, SIGNGLE_INSTANCE.sdk_chat_model, _params end
-    return SIGNGLE_INSTANCE.sdk_chat_model.get_group_reserve_member, SIGNGLE_INSTANCE.sdk_chat_model, _params, cb
+    return SIGNGLE_INSTANCE.sdk_chat_model:get_group_reserve_member(_params, cb)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_group_reserve_member, SIGNGLE_INSTANCE.sdk_acc_chat_model, _params end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_group_reserve_member, SIGNGLE_INSTANCE.sdk_acc_chat_model, _params, cb
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:get_group_reserve_member(_params, cb)
   end
 end
 
@@ -362,31 +350,25 @@ end
 
 function M.get_user_group_broker_info(user_type, query)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.get_user_group_broker_info, SIGNGLE_INSTANCE.sdk_chat_model end
-    return SIGNGLE_INSTANCE.sdk_chat_model.get_user_group_broker_info, SIGNGLE_INSTANCE.sdk_chat_model, query
+    return SIGNGLE_INSTANCE.sdk_chat_model:get_user_group_broker_info(query)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_user_group_broker_info, SIGNGLE_INSTANCE.sdk_acc_chat_model end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_user_group_broker_info, SIGNGLE_INSTANCE.sdk_acc_chat_model, query
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:get_user_group_broker_info(query)
   end
 end
 
 function M.switch_group_id(user_type, group_broker_id, group_id)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.switch_group_id, SIGNGLE_INSTANCE.sdk_chat_model, group_broker_id end
-    return SIGNGLE_INSTANCE.sdk_chat_model.switch_group_id, SIGNGLE_INSTANCE.sdk_chat_model, group_broker_id, group_id
+    return SIGNGLE_INSTANCE.sdk_chat_model:switch_group_id(group_broker_id, group_id)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.switch_group_id, SIGNGLE_INSTANCE.sdk_acc_chat_model, group_broker_id end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.switch_group_id, SIGNGLE_INSTANCE.sdk_acc_chat_model, group_broker_id, group_id
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:switch_group_id(group_broker_id, group_id)
   end
 end
 
 function M.set_receiving_groups(user_type, groups)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.set_receiving_groups, SIGNGLE_INSTANCE.sdk_chat_model end
-    return SIGNGLE_INSTANCE.sdk_chat_model.set_receiving_groups, SIGNGLE_INSTANCE.sdk_chat_model, groups
+    return SIGNGLE_INSTANCE.sdk_chat_model:set_receiving_groups(groups)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.set_receiving_groups, SIGNGLE_INSTANCE.sdk_acc_chat_model end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.set_receiving_groups, SIGNGLE_INSTANCE.sdk_acc_chat_model, groups
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:set_receiving_groups(groups)
   end
 end
 
@@ -431,41 +413,33 @@ end
 
 function M.ignore(user_type, ignore_data)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.ignore, SIGNGLE_INSTANCE.sdk_chat_model end
-    return SIGNGLE_INSTANCE.sdk_chat_model.ignore, SIGNGLE_INSTANCE.sdk_chat_model, ignore_data
+    return SIGNGLE_INSTANCE.sdk_chat_model:ignore(ignore_data)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.ignore, SIGNGLE_INSTANCE.sdk_acc_chat_model end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.ignore, SIGNGLE_INSTANCE.sdk_acc_chat_model, ignore_data
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:ignore(ignore_data)
   end
 end
 
 function M.unignore(user_type, unignore_data)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.unignore, SIGNGLE_INSTANCE.sdk_chat_model end
-    return SIGNGLE_INSTANCE.sdk_chat_model.unignore, SIGNGLE_INSTANCE.sdk_chat_model, unignore_data
+    return SIGNGLE_INSTANCE.sdk_chat_model:unignore(unignore_data)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.unignore, SIGNGLE_INSTANCE.sdk_acc_chat_model end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.unignore, SIGNGLE_INSTANCE.sdk_acc_chat_model, unignore_data
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:unignore(unignore_data)
   end
 end
 
 function M.is_ignore_session(user_type, session_id)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.is_ignore_session, SIGNGLE_INSTANCE.sdk_chat_model end
-    return SIGNGLE_INSTANCE.sdk_chat_model.is_ignore_session, SIGNGLE_INSTANCE.sdk_chat_model, session_id
+    return SIGNGLE_INSTANCE.sdk_chat_model:is_ignore_session(session_id)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.is_ignore_session, SIGNGLE_INSTANCE.sdk_acc_chat_model end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.is_ignore_session, SIGNGLE_INSTANCE.sdk_acc_chat_model, session_id
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:is_ignore_session(session_id)
   end
 end
 
 function M.get_ignore_data(user_type)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.get_ignore_data end
-    return SIGNGLE_INSTANCE.sdk_chat_model.get_ignore_data, SIGNGLE_INSTANCE.sdk_chat_model
+    return SIGNGLE_INSTANCE.sdk_chat_model:get_ignore_data()
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_ignore_data end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_ignore_data, SIGNGLE_INSTANCE.sdk_acc_chat_model
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:get_ignore_data()
   end
 end
 
@@ -479,61 +453,49 @@ end
 
 function M.report_msg_show(user_type, param)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.report_msg_show, SIGNGLE_INSTANCE.sdk_chat_model end
-    return SIGNGLE_INSTANCE.sdk_chat_model.report_msg_show, SIGNGLE_INSTANCE.sdk_chat_model, param
+    return SIGNGLE_INSTANCE.sdk_chat_model:report_msg_show(param)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.report_msg_show, SIGNGLE_INSTANCE.sdk_acc_chat_model end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.report_msg_show, SIGNGLE_INSTANCE.sdk_acc_chat_model, param
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:report_msg_show(param)
   end
 end
 
 function M.send_mock(user_type, session_id, content, at_list, quote_msg_ids)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.send_mock, SIGNGLE_INSTANCE.sdk_chat_model, session_id, content, at_list end
-    return SIGNGLE_INSTANCE.sdk_chat_model.send_mock, SIGNGLE_INSTANCE.sdk_chat_model, session_id, content, at_list, quote_msg_ids
+    return SIGNGLE_INSTANCE.sdk_chat_model:send_mock(session_id, content, at_list, quote_msg_ids)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.send_mock, SIGNGLE_INSTANCE.sdk_acc_chat_model, session_id, content, at_list end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.send_mock, SIGNGLE_INSTANCE.sdk_acc_chat_model, session_id, content, at_list, quote_msg_ids
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:send_mock(session_id, content, at_list, quote_msg_ids)
   end
 end
 
 function M.send_rich_text_mock(user_type, session_id, data, at_list, quote_msg_ids)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.send_rich_text_mock, SIGNGLE_INSTANCE.sdk_chat_model, session_id, data, at_list end
-    return SIGNGLE_INSTANCE.sdk_chat_model.send_rich_text_mock, SIGNGLE_INSTANCE.sdk_chat_model, session_id, data, at_list, quote_msg_ids
+    return SIGNGLE_INSTANCE.sdk_chat_model:send_rich_text_mock(session_id, data, at_list, quote_msg_ids)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.send_rich_text_mock, SIGNGLE_INSTANCE.sdk_acc_chat_model, session_id, data, at_list end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.send_rich_text_mock, SIGNGLE_INSTANCE.sdk_acc_chat_model, session_id, data, at_list, quote_msg_ids
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:send_rich_text_mock(session_id, data, at_list, quote_msg_ids)
   end
 end
 
 function M.reply_msg(user_type, session_id, msg_id, reply_data)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.reply_msg, SIGNGLE_INSTANCE.sdk_chat_model, session_id, msg_id end
-    return SIGNGLE_INSTANCE.sdk_chat_model.reply_msg, SIGNGLE_INSTANCE.sdk_chat_model, session_id, msg_id, reply_data
+    return SIGNGLE_INSTANCE.sdk_chat_model:reply_msg(session_id, msg_id, reply_data)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.reply_msg, SIGNGLE_INSTANCE.sdk_acc_chat_model, session_id, msg_id end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.reply_msg, SIGNGLE_INSTANCE.sdk_acc_chat_model, session_id, msg_id, reply_data
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:reply_msg(session_id, msg_id, reply_data)
   end
 end
 
 function M.get_msg_res(user_type, session_id, query, limit, skip)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.get_msg_res, SIGNGLE_INSTANCE.sdk_chat_model, session_id, query, limit end
-    return SIGNGLE_INSTANCE.sdk_chat_model.get_msg_res, SIGNGLE_INSTANCE.sdk_chat_model, session_id, query, limit, skip
+    return SIGNGLE_INSTANCE.sdk_chat_model:get_msg_res(session_id, query, limit, skip)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_msg_res, SIGNGLE_INSTANCE.sdk_acc_chat_model, session_id, query, limit end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_msg_res, SIGNGLE_INSTANCE.sdk_acc_chat_model, session_id, query, limit, skip
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:get_msg_res(session_id, query, limit, skip)
   end
 end
 
 function M.refresh_session_new_info(user_type, _session_id)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.refresh_session_new_info, SIGNGLE_INSTANCE.sdk_chat_model end
-    return SIGNGLE_INSTANCE.sdk_chat_model.refresh_session_new_info, SIGNGLE_INSTANCE.sdk_chat_model, _session_id
+    return SIGNGLE_INSTANCE.sdk_chat_model:refresh_session_new_info(_session_id)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.refresh_session_new_info, SIGNGLE_INSTANCE.sdk_acc_chat_model end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.refresh_session_new_info, SIGNGLE_INSTANCE.sdk_acc_chat_model, _session_id
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:refresh_session_new_info(_session_id)
   end
 end
 
@@ -565,61 +527,49 @@ end
 
 function M.get_sessions(user_type)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.get_sessions end
-    return SIGNGLE_INSTANCE.sdk_chat_model.get_sessions, SIGNGLE_INSTANCE.sdk_chat_model
+    return SIGNGLE_INSTANCE.sdk_chat_model:get_sessions()
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_sessions end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_sessions, SIGNGLE_INSTANCE.sdk_acc_chat_model
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:get_sessions()
   end
 end
 
 function M.add_mock_system_group_msg(user_type, data)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.add_mock_system_group_msg, SIGNGLE_INSTANCE.sdk_chat_model end
-    return SIGNGLE_INSTANCE.sdk_chat_model.add_mock_system_group_msg, SIGNGLE_INSTANCE.sdk_chat_model, data
+    return SIGNGLE_INSTANCE.sdk_chat_model:add_mock_system_group_msg(data)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.add_mock_system_group_msg, SIGNGLE_INSTANCE.sdk_acc_chat_model end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.add_mock_system_group_msg, SIGNGLE_INSTANCE.sdk_acc_chat_model, data
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:add_mock_system_group_msg(data)
   end
 end
 
 function M.is_msg_visible(user_type, msg)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.is_msg_visible, SIGNGLE_INSTANCE.sdk_chat_model end
-    return SIGNGLE_INSTANCE.sdk_chat_model.is_msg_visible, SIGNGLE_INSTANCE.sdk_chat_model, msg
+    return SIGNGLE_INSTANCE.sdk_chat_model:is_msg_visible(msg)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.is_msg_visible, SIGNGLE_INSTANCE.sdk_acc_chat_model end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.is_msg_visible, SIGNGLE_INSTANCE.sdk_acc_chat_model, msg
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:is_msg_visible(msg)
   end
 end
 
 function M.get_user_face(user_type, _params)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.get_user_face, SIGNGLE_INSTANCE.sdk_chat_model end
-    return SIGNGLE_INSTANCE.sdk_chat_model.get_user_face, SIGNGLE_INSTANCE.sdk_chat_model, _params
+    return SIGNGLE_INSTANCE.sdk_chat_model:get_user_face(_params)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_user_face, SIGNGLE_INSTANCE.sdk_acc_chat_model end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_user_face, SIGNGLE_INSTANCE.sdk_acc_chat_model, _params
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:get_user_face(_params)
   end
 end
 
 function M.get_group_cache(user_type, group_id)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.get_group_cache, SIGNGLE_INSTANCE.sdk_chat_model end
-    return SIGNGLE_INSTANCE.sdk_chat_model.get_group_cache, SIGNGLE_INSTANCE.sdk_chat_model, group_id
+    return SIGNGLE_INSTANCE.sdk_chat_model:get_group_cache(group_id)
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_group_cache, SIGNGLE_INSTANCE.sdk_acc_chat_model end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.get_group_cache, SIGNGLE_INSTANCE.sdk_acc_chat_model, group_id
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:get_group_cache(group_id)
   end
 end
 
 function M.tick(user_type)
   if "player" == user_type and SIGNGLE_INSTANCE.sdk_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_chat_model.tick end
-    return SIGNGLE_INSTANCE.sdk_chat_model.tick, SIGNGLE_INSTANCE.sdk_chat_model
+    return SIGNGLE_INSTANCE.sdk_chat_model:tick()
   elseif "account" == user_type and SIGNGLE_INSTANCE.sdk_acc_chat_model then
-    do return SIGNGLE_INSTANCE.sdk_acc_chat_model.tick end
-    return SIGNGLE_INSTANCE.sdk_acc_chat_model.tick, SIGNGLE_INSTANCE.sdk_acc_chat_model
+    return SIGNGLE_INSTANCE.sdk_acc_chat_model:tick()
   end
 end
 

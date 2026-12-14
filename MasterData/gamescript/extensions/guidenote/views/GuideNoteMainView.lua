@@ -1,4 +1,3 @@
-local TrinketStrengthenTap = CommonDefine.TrinketStrengthenTap
 local ModuleType = GuideNoteDefine.ModuleType
 local Page = GuideNoteDefine.Page
 local GuideNoteMainView, Super = NewClass("GuideNoteMainView", BaseView)
@@ -17,12 +16,7 @@ local function GetPrefabNameByUiUrl(uiUrl)
 end
 
 local function GetAwakerStrengthSwitchArgs()
-  local trinketUid = 0
-  if AwakerTrinketExtModel and AwakerTrinketExtModel.Instance then
-    trinketUid = AwakerTrinketExtModel.Instance:GetCurChoosenTrinketUid() or 0
-  end
-  local strengthenType = TrinketStrengthenTap and TrinketStrengthenTap.Upgrade or nil
-  return strengthenType, trinketUid, nil
+  return nil
 end
 
 function GuideNoteMainView:ctor(params)
@@ -74,15 +68,6 @@ function GuideNoteMainView:_InitPageConfigs()
       subTitle = LT.Text("GuideNote_Title2"),
       rulesTitleKey = "GuideNote_Rules_Title1",
       rulesDescKey = "GuideNote_Rules_Description1"
-    },
-    {
-      page = Page.WeeklyTraining,
-      toggle = self.ui.Toggle_WeeklyActivity,
-      uiUrl = Urls.GuideNoteWeeklyTaskView,
-      UINodeName = "UI_GuideNote_Panel_Task_Weekly",
-      subTitle = LT.Text("GuideNote_Title3"),
-      rulesTitleKey = "GuideNote_Rules_Title2",
-      rulesDescKey = "GuideNote_Rules_Description2"
     },
     {
       page = Page.AwakerStrengthen,
@@ -158,6 +143,11 @@ function GuideNoteMainView:OnEnterView()
   self:_ApplyPage(page)
 end
 
+function GuideNoteMainView:OnExitView()
+  EventMgr.Instance.CloseReqMask:Dispatch()
+  Super.OnExitView(self)
+end
+
 function GuideNoteMainView:_RefreshSidebarRedDotMap()
   if GuideNoteModel and GuideNoteModel.Instance and GuideNoteModel.Instance.RefreshSidebarRedDotMap then
     GuideNoteModel.Instance:RefreshSidebarRedDotMap()
@@ -202,11 +192,6 @@ function GuideNoteMainView:_InitSidebarRedDots()
   if self.ui.Redot_DailyActivity then
     self:AddRedPoint(self.ui.Redot_DailyActivity, RedDotDefine.DynamicRedDotID.GuideNoteSidebarTab, {
       moduleType = ModuleType.DailyActivity
-    })
-  end
-  if self.ui.Redot_WeeklyActivity then
-    self:AddRedPoint(self.ui.Redot_WeeklyActivity, RedDotDefine.DynamicRedDotID.GuideNoteSidebarTab, {
-      moduleType = ModuleType.WeeklyActivity
     })
   end
   if self.ui.Redot_AwakerStrength then

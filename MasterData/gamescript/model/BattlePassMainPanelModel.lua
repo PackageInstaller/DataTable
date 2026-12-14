@@ -36,11 +36,9 @@ local function createBattlePassMainPanelModelState()
   function state.countDown()
     local endCountDown = BattlePassDataUtils.GetEndCountDown()
     if endCountDown then
-      do return LT.Text end
-      return LT.Text, endCountDown
+      return LT.Text(endCountDown)
     else
-      do return LT.Text end
-      return LT.Text, ""
+      return LT.Text("")
     end
   end
   

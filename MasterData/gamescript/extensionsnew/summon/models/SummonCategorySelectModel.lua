@@ -56,18 +56,15 @@ function SummonCategorySelectModel:GetDraftItemTid(slot)
 end
 
 function SummonCategorySelectModel:CopyDraftSlotMap()
-  do return SummonCategorySelectDataUtils.CopyDraftSlotMap end
-  return SummonCategorySelectDataUtils.CopyDraftSlotMap, self.draftSlot2ItemTid
+  return SummonCategorySelectDataUtils.CopyDraftSlotMap(self.draftSlot2ItemTid)
 end
 
 function SummonCategorySelectModel:GetDraftSelectedCount()
-  do return SummonCategorySelectDataUtils.GetDraftSelectedCount, self.poolId end
-  return SummonCategorySelectDataUtils.GetDraftSelectedCount, self.poolId, self.draftSlot2ItemTid
+  return SummonCategorySelectDataUtils.GetDraftSelectedCount(self.poolId, self.draftSlot2ItemTid)
 end
 
 function SummonCategorySelectModel:GetFirstEmptySlot()
-  do return SummonCategorySelectDataUtils.GetFirstEmptySlot, self.poolId end
-  return SummonCategorySelectDataUtils.GetFirstEmptySlot, self.poolId, self.draftSlot2ItemTid
+  return SummonCategorySelectDataUtils.GetFirstEmptySlot(self.poolId, self.draftSlot2ItemTid)
 end
 
 function SummonCategorySelectModel:CanSelectItem(slot, itemTid)
@@ -129,8 +126,7 @@ function SummonCategorySelectModel:CanConfirm()
   if self.locked then
     return false, "AlreadyConfirmed"
   end
-  do return SummonCategorySelectDataUtils.CanConfirm, self.poolId end
-  return SummonCategorySelectDataUtils.CanConfirm, self.poolId, self.draftSlot2ItemTid
+  return SummonCategorySelectDataUtils.CanConfirm(self.poolId, self.draftSlot2ItemTid)
 end
 
 return SummonCategorySelectModel

@@ -26,8 +26,7 @@ local function print_r(root)
         tinsert(temp, "+" .. key .. " [" .. tostring(v) .. "]")
       end
     end
-    do return tconcat, temp end
-    return tconcat, temp, "\n" .. space, space, nil, nil, tostring(k), tinsert, temp, "+" .. key .. " [" .. tostring(v) .. "]", key, " [", tostring(v), "]", space .. (next(t, k) and "|" or " ") .. srep(" ", #key), new_key, srep(" ", #key), " ", #key
+    return tconcat(temp, "\n" .. space)
   end
   
   print(_dump(root, "", ""))

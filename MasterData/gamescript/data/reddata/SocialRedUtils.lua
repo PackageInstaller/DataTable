@@ -136,11 +136,9 @@ end
 function SocialRedUtils.GetSocialRed(args)
   if args and args[1] and (args[1] == SocialSubType.NewGoodRecord or args[1] == SocialSubType.AssistReward or args[1] == SocialSubType.NewFans) then
     local redType = table.remove(args, 1)
-    do return RedPointDataUtils.GetRedPointState, redType end
-    return RedPointDataUtils.GetRedPointState, redType, args
+    return RedPointDataUtils.GetRedPointState(redType, args)
   end
-  do return RedPointDataUtils.GetRedPointState, RedType.Social end
-  return RedPointDataUtils.GetRedPointState, RedType.Social, args, args
+  return RedPointDataUtils.GetRedPointState(RedType.Social, args)
 end
 
 return SocialRedUtils

@@ -284,6 +284,9 @@ function WorldStageComp:ProcessCopyData(copyData)
   if copyData.assistData then
     CopyAwakerDataUtils.UpdateAssistData(copyData.assistData)
   end
+  if copyData.stateData then
+    StateDataUtils.OnSyncStateData(copyData.stateData)
+  end
   CardDataUtils.RemoveAllCard()
   for _, value in ipairs(copyData.cards) do
     CardDataUtils.AddCard(value)
@@ -371,9 +374,73 @@ function WorldStageComp:EnterMap()
       if self.map then
         self.map:Destroy()
       end
+      self:_InjectAvgLinkStoryGears()
       self.map = self:CreateMapEntity(self.stageData, mapCfg)
       local scenePath = string.format("Assets/ArtRes/%s", stageCfg.Scene)
       self.map:EnterMap(scenePath)
+    end
+  end
+end
+
+function WorldStageComp:_InjectAvgLinkStoryGears()
+  local stageId = self.realId or self.stageData.stageId
+  local gears = self.stageData.gears
+  if gears then
+    local cleaned = {}
+    for _, gear in ipairs(gears) do
+      if not gear.isAvgLinkNode then
+        table.insert(cleaned, gear)
+      end
+    end
+    self.stageData.gears = cleaned
+    gears = cleaned
+  end
+  local shouldBorrow, normalStageId = CopyDataUtils.ShouldBorrowRelatedNormalPlot(stageId)
+  if not shouldBorrow or not normalStageId then
+    return
+  end
+  local storyNodes = MainCopyDataUtils.GetNormalMapStoryNodes(normalStageId)
+  if not storyNodes then
+    return
+  end
+  if not gears then
+    gears = {}
+    self.stageData.gears = gears
+  end
+  local mapDataList = self.stageData.map and DT.Map[self.stageData.map.id] and DT.Map[self.stageData.map.id].data_list
+  local posKeySet = {}
+  for _, gear in ipairs(gears) do
+    posKeySet[gear.x * 100 + gear.y] = true
+  end
+  local injectUid = 0
+  for _, storyNode in ipairs(storyNodes) do
+    local posKey = storyNode.x * 100 + storyNode.y
+    if posKeySet[posKey] then
+      Logger.Debug("[NewMap] InjectAvgLinkStory skip, pos occupied", storyNode.nodeId, storyNode.x, storyNode.y)
+    else
+      local nodeCfg = DT.MapNode[storyNode.nodeId]
+      local nodeTypeCfg = nodeCfg and DT.MapNodeType[nodeCfg.NodeType]
+      local gearType = nodeTypeCfg and nodeTypeCfg.TypeEffect or nodeCfg and nodeCfg.Type
+      if not nodeCfg then
+        Logger.ReportApusErrorS("InjectAvgLinkStory node miss, nodeTid " .. tostring(storyNode.nodeId))
+      elseif gearType ~= CommonDefine.GearItemType.Story then
+        Logger.ReportApusErrorS("InjectAvgLinkStory type not story, nodeTid " .. tostring(storyNode.nodeId) .. " type=" .. tostring(gearType))
+      elseif mapDataList and (not mapDataList[storyNode.y] or not mapDataList[storyNode.y]["Xaxis" .. storyNode.x]) then
+        Logger.ReportApusErrorS("InjectAvgLinkStory pos out of map, nodeTid " .. tostring(storyNode.nodeId) .. " x=" .. tostring(storyNode.x) .. " y=" .. tostring(storyNode.y))
+      else
+        posKeySet[posKey] = true
+        injectUid = injectUid - 1
+        table.insert(gears, {
+          uid = injectUid,
+          tid = storyNode.nodeId,
+          x = storyNode.x,
+          y = storyNode.y,
+          type = gearType,
+          state = cd.GearState.Pending,
+          isAvgLinkNode = true
+        })
+        Logger.Debug("[NewMap] InjectAvgLinkStory add", storyNode.nodeId, storyNode.x, storyNode.y)
+      end
     end
   end
 end
@@ -396,11 +463,9 @@ end
 
 function WorldStageComp:CreateMapEntity(stageData, cfg)
   if self:IsOneLineMap() then
-    do return OneLineMapEntity, stageData, cfg end
-    return OneLineMapEntity, stageData, cfg, self
+    return OneLineMapEntity(stageData, cfg, self)
   else
-    do return MapEntity, stageData, cfg end
-    return MapEntity, stageData, cfg, self
+    return MapEntity(stageData, cfg, self)
   end
 end
 
@@ -428,7 +493,7 @@ function WorldStageComp:HideMap()
   if self.map then
     self.map:Hide()
   end
-  UIManager.Instance:CloseByUrl(Urls.WorldStageMainPanel)
+  WorldStageMainController.Instance:CloseWorldStageMainView()
   EventMgr.Instance.GameEvent:Dispatch(CommonDefine.GameEvent.ExitCopy)
 end
 
@@ -558,6 +623,9 @@ end
 
 function WorldStageComp:ExitCopy()
   local WorldStageManager = require("Managers.WorldStage.WorldStageManager")
+  if self:IsStoryStage() then
+    CopyBackJumpUtils.Reset()
+  end
   WorldStageManager.Instance:FinishStage(self.stageData.groupId)
   PlayerDataUtils.ClearPostion()
   TimerManager.Instance:CreateTimer(1, 0, nil, function()
@@ -571,8 +639,7 @@ function WorldStageComp:IsStoryStage()
 end
 
 function WorldStageComp:IsOneBattleStage()
-  do return CopyDataUtils.IsOneBattleStage end
-  return CopyDataUtils.IsOneBattleStage, self.stageData and self.stageData.stageId
+  return CopyDataUtils.IsOneBattleStage(self.stageData and self.stageData.stageId)
 end
 
 function WorldStageComp:IsAwakerTrialStage()
@@ -667,8 +734,7 @@ function WorldStageComp:GetCurTriggerGearData()
   if self:IsOneLineMap() then
     local mapOneLineManager = self.map and self.map:GetComponent(MapOneLineManager)
     if mapOneLineManager then
-      do return mapOneLineManager.GetCurrentTriggeringGearData end
-      return mapOneLineManager.GetCurrentTriggeringGearData, mapOneLineManager
+      return mapOneLineManager:GetCurrentTriggeringGearData()
     end
   end
 end
@@ -708,12 +774,33 @@ function WorldStageComp:GetStageExitData()
   return self.stageExitData
 end
 
+function WorldStageComp:_GetMappedStageStoryField(fieldName)
+  local stageCfg = self.stageCfg
+  if not stageCfg then
+    return
+  end
+  if stageCfg[fieldName] then
+    return stageCfg[fieldName]
+  end
+  local stageId = not self.realId and self.stageData and self.stageData.stageId
+  local shouldBorrow, normalStageId = CopyDataUtils.ShouldBorrowRelatedNormalPlot(stageId)
+  if not shouldBorrow or not normalStageId then
+    return
+  end
+  local normalCfg = DT.Stage[normalStageId]
+  return normalCfg and normalCfg[fieldName]
+end
+
 function WorldStageComp:GetStartStoryId()
-  return self.stageCfg.StartStory
+  return self:_GetMappedStageStoryField("StartStory")
+end
+
+function WorldStageComp:GetStartDiaId()
+  return self:_GetMappedStageStoryField("StartDia")
 end
 
 function WorldStageComp:GetEndStoryId()
-  return self.stageCfg.EndStory
+  return self:_GetMappedStageStoryField("EndStory")
 end
 
 function WorldStageComp:GetPreTriggerGearData()

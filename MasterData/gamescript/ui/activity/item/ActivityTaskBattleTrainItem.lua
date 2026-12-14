@@ -9,13 +9,11 @@ function ActivityTaskBattleTrainItem:_OnClickJumpBtn()
 end
 
 function ActivityTaskBattleTrainItem:_GetTaskName()
-  do return LT.Text end
-  return LT.Text, self.taskConfig.Name
+  return LT.Text(self.taskConfig.Name)
 end
 
 function ActivityTaskBattleTrainItem:_GetTaskDesc()
-  do return LT.Text end
-  return LT.Text, self.taskConfig.Desc
+  return LT.Text(self.taskConfig.Desc)
 end
 
 return ActivityTaskBattleTrainItem

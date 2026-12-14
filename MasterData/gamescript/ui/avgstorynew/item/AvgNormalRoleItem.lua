@@ -60,12 +60,27 @@ function AvgNormalRoleItem:CreateRoleGO(roleId)
     self.roleCfg = nil
     return
   end
-  local avgRoleCfg = DT.AvgRole[roleId]
+  local avgRoleCfg = self:GetRoleCfgForDisplay(roleId)
   self.roleCfg = avgRoleCfg
+  if not avgRoleCfg then
+    return
+  end
   local awakerRes = self:GetAwakerResNo(avgRoleCfg)
   if awakerRes then
     self:SetNewPortrait(awakerRes, avgRoleCfg)
   end
+end
+
+function AvgNormalRoleItem:GetRoleCfgForDisplay(roleId)
+  local roleData = self.roleData and self.roleData.value
+  if roleData and roleData.awakerResource then
+    return {
+      ID = roleId,
+      AwakerResource = roleData.awakerResource,
+      RoleName = roleData.awakerResource
+    }
+  end
+  return DT.AvgRole[roleId]
 end
 
 function AvgNormalRoleItem:ClearRoleGO()
@@ -81,8 +96,7 @@ end
 
 function AvgNormalRoleItem:GetAwakerResNo(avgRoleCfg)
   if avgRoleCfg.ID == cd.AvgDialogPlayerId or 1 == avgRoleCfg.ShowAsPlayer then
-    do return end
-    return GenderDataUtils.GetAvgPlayerRes, cd.AvgDialogPlayerId
+    return GenderDataUtils.GetAvgPlayerRes()
   end
   return avgRoleCfg.AwakerResource
 end

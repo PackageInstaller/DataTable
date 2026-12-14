@@ -15,11 +15,29 @@ local Text_Setup = readonly({
   Setup_134015_SetupTitle = {
     Text = "Cambia sfondo di accesso"
   },
-  Setup_148459_SetupDesc = {
-    Text = "Raggiungendo il Livello di Affinità 20, questo Risvegliatore mostrerà un aspetto speciale della carta nelle battaglie di Operazione e Traphase."
+  Setup_150843_SetupTitle = {
+    Text = "Puntatore del mouse predefinito"
   },
-  Setup_148459_SetupTitle = {
-    Text = "Effetto \"Scintilla\""
+  Setup_152418_SetupTitle = {
+    Text = "\"Zona D-Effect\" non affrontata"
+  },
+  Setup_152419_SetupTitle = {
+    Text = "Evento \"Doni di Mythag\" aggiornato"
+  },
+  Setup_152420_SetupTitle = {
+    Text = "Missioni stagionali di \"Traphase - Scelta Libera\" incomplete"
+  },
+  Setup_152421_SetupTitle = {
+    Text = "Missioni stagionali di \"Immersione Fantasmatica\" incomplete"
+  },
+  Setup_152422_SetupTitle = {
+    Text = "Missioni stagionali di \"Rotaia Celeste Frenetica\" incomplete"
+  },
+  Setup_152423_SetupTitle = {
+    Text = "Missioni stagionali di \"Traphase - Scelta del Draft\" incomplete"
+  },
+  Setup_152424_SetupTitle = {
+    Text = "Rigenerazione mensile del Negozio di Scambio"
   },
   Setup_18433_SetupTitle = {
     Text = "Testo di Gioco"

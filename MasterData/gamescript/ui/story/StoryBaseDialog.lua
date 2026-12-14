@@ -28,8 +28,7 @@ function StoryBaseDialog:GetConfigIcon()
 end
 
 function StoryBaseDialog:GetConfigDlgTime()
-  do return StoryFactory.GetDialogTime end
-  return StoryFactory.GetDialogTime, self.nodeConfig
+  return StoryFactory.GetDialogTime(self.nodeConfig)
 end
 
 function StoryBaseDialog:GetConfigDlgText()

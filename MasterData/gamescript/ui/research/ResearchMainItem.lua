@@ -25,8 +25,7 @@ end
 
 function ResearchMainItem:BindVisible()
   self.binder:BindToVisible(self.ui.Group_Lock, function()
-    do return self.IsLock end
-    return self.IsLock, self
+    return self:IsLock()
   end)
 end
 

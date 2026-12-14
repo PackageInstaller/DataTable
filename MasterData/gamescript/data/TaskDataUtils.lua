@@ -270,8 +270,7 @@ end
 
 function TaskDataUtils.GetTaskPrice(taskId)
   local neededShopItem = TaskDataUtils.GetNeededShopItem(taskId)
-  do return ShopDataUtils.GetShopItemPrice end
-  return ShopDataUtils.GetShopItemPrice, neededShopItem
+  return ShopDataUtils.GetShopItemPrice(neededShopItem)
 end
 
 function TaskDataUtils.IsTaskDoneByTaskId(taskId)
@@ -287,8 +286,7 @@ function TaskDataUtils.IsCanGetRward(taskIdOrList)
     return false
   end
   if type(taskIdOrList) == "number" or type(taskIdOrList) == "string" then
-    do return TaskDataUtils.IsTaskCanReward, tonumber(taskIdOrList) end
-    return TaskDataUtils.IsTaskCanReward, tonumber(taskIdOrList)
+    return TaskDataUtils.IsTaskCanReward(tonumber(taskIdOrList))
   end
   local isCanGet = false
   for _, taskId in ipairs(taskIdOrList) do
@@ -398,13 +396,11 @@ function TaskDataUtils.InitByServerData(serverData)
 end
 
 function TaskDataUtils.AppointTaskRedFunc()
-  do return RedPointDataUtils.IsShowTaskRedPoint end
-  return RedPointDataUtils.IsShowTaskRedPoint, CommonDefine.TaskServerIndex.Appoint
+  return RedPointDataUtils.IsShowTaskRedPoint(CommonDefine.TaskServerIndex.Appoint)
 end
 
 function TaskDataUtils.AchievementTaskRedFunc()
-  do return RedPointDataUtils.IsShowTaskRedPoint end
-  return RedPointDataUtils.IsShowTaskRedPoint, CommonDefine.TaskServerIndex.Achivement
+  return RedPointDataUtils.IsShowTaskRedPoint(CommonDefine.TaskServerIndex.Achivement)
 end
 
 function TaskDataUtils.AddTask(taskInfo)
@@ -632,8 +628,7 @@ function TaskDataUtils.HasExtraAward(taskTid)
 end
 
 function TaskDataUtils.GetExtraAwardTagText()
-  do return LT.Text end
-  return LT.Text, "AppointTaskRewardAddTag"
+  return LT.Text("AppointTaskRewardAddTag")
 end
 
 function TaskDataUtils.IsReachDispatchExtraAwardCond(taskTid, awakerTids)
@@ -1032,8 +1027,7 @@ function TaskDataUtils.GetTaskProgressDesc(taskTid, targetFormat)
   local taskCfg = TaskDataUtils.GetConfig(taskTid)
   local count = taskData.count or 0
   local totalCount = TaskDataUtils.GetTaskProgressLimit(taskTid)
-  do return string.format, targetFormat or "%s<color=#959595>(%s/%s)</color>", LT.Text(taskCfg.Desc), count end
-  return string.format, targetFormat or "%s<color=#959595>(%s/%s)</color>", LT.Text(taskCfg.Desc), count, totalCount
+  return string.format(targetFormat or "%s<color=#959595>(%s/%s)</color>", LT.Text(taskCfg.Desc), count, totalCount)
 end
 
 function TaskDataUtils.GetTaskType(numTid)
@@ -1117,8 +1111,7 @@ end
 
 function TaskDataUtils.GetTaskConfigByUid(numUid)
   local tid = TaskDataUtils.GetTaskData(numUid).tid
-  do return TaskDataUtils.GetTaskConfigByTid end
-  return TaskDataUtils.GetTaskConfigByTid, tid
+  return TaskDataUtils.GetTaskConfigByTid(tid)
 end
 
 function TaskDataUtils.GetTaskConfigByTid(numTid)
@@ -1126,8 +1119,7 @@ function TaskDataUtils.GetTaskConfigByTid(numTid)
     Logger.Error("Error! Task Config, tid ", numTid)
     return nil
   end
-  do return TaskDataUtils.GetConfig end
-  return TaskDataUtils.GetConfig, numTid, numTid
+  return TaskDataUtils.GetConfig(numTid)
 end
 
 function TaskDataUtils.GetCompleteDelegateNum()

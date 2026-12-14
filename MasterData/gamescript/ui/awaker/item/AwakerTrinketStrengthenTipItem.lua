@@ -27,8 +27,7 @@ function AwakerTrinketStrengthenTipItem:OnBind(binder)
       end
     end
   end, function()
-    do return trinketModel.GetItemLocked, trinketModel end
-    return trinketModel.GetItemLocked, trinketModel, model.showTipUid
+    return trinketModel:GetItemLocked(model.showTipUid)
   end)
   binder:BindToText(self.ui.Text_Name, function()
     if not CheckIdValid(model.showTipTid) then
@@ -46,8 +45,7 @@ function AwakerTrinketStrengthenTipItem:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Weapon_Level, function()
     local level = trinketModel:GetLevel() or 0
-    do return LT.Textf, "TipsRefineLevel" end
-    return LT.Textf, "TipsRefineLevel", level
+    return LT.Textf("TipsRefineLevel", level)
   end)
   binder:BindToVisible(self.ui.Group_Stars, function()
     if not model.showTipTid or 0 == model.showTipTid then
@@ -124,8 +122,7 @@ function AwakerTrinketStrengthenTipItem:OnBind(binder)
       return
     end
     local level = trinketModel:GetLevel(model.showTipUid)
-    do return string.format, "+%s" end
-    return string.format, "+%s", level
+    return string.format("+%s", level)
   end)
   binder:BindToText(self.ui.Text_Main_Property, function()
     if not CheckIdValid(model.showTipUid) then
@@ -163,8 +160,7 @@ function AwakerTrinketStrengthenTipItem:OnBind(binder)
     if not CheckIdValid(model.showTipTid) then
       return
     end
-    do return trinketModel.GetTrinketIcon, trinketModel end
-    return trinketModel.GetTrinketIcon, trinketModel, model.showTipTid
+    return trinketModel:GetTrinketIcon(model.showTipTid)
   end)
   local iconLightComp = UICompTrinketIconMat(self.ui.Image_Icon, {binder = binder})
   binder:BindToRaw(function(_, hasBound, _)
@@ -178,8 +174,7 @@ function AwakerTrinketStrengthenTipItem:OnBind(binder)
     if not itemData or model:GetItemType(itemData.tid) ~= ItemType.Trinket then
       return false
     end
-    do return AwakerTrinketDataUtils.IsTrinketBoundForLight end
-    return AwakerTrinketDataUtils.IsTrinketBoundForLight, model.showTipUid, itemData.tid
+    return AwakerTrinketDataUtils.IsTrinketBoundForLight(model.showTipUid)
   end)
   self._iconLightComp = iconLightComp
   binder:BindToImage(self.ui.Image_Bg_Quality, function()
@@ -205,8 +200,7 @@ function AwakerTrinketStrengthenTipItem:OnBind(binder)
     if not CheckIdValid(model.showTipTid) or not CheckIdValid(model.showTipUid) then
       return false
     end
-    do return ItemDataUtils.IsBoundTrinketTips end
-    return ItemDataUtils.IsBoundTrinketTips, model.showTipUid
+    return ItemDataUtils.IsBoundTrinketTips(model.showTipUid)
   end)
   for i = 1, 5 do
     local obj = self.ui["Prop_" .. i]
@@ -298,8 +292,7 @@ function AwakerTrinketStrengthenTipItem:OnBind(binder)
     local activeNum = trinketModel:GetSuitActiveEffectNum(model.showTipTid)
     local trinketInfo = ItemDataUtils.GetTrinketInfoByItemTid(model.showTipTid)
     local suitId = trinketInfo and trinketInfo[2] or 0
-    do return trinketModel.GetSuitDescData, trinketModel, suitId end
-    return trinketModel.GetSuitDescData, trinketModel, suitId, activeNum
+    return trinketModel:GetSuitDescData(suitId, activeNum)
   end)
 end
 

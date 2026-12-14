@@ -40,6 +40,7 @@ function BattleBoutMgrServer:BeginBout()
     if self.camp == bc.BattleCamp.Camp1 then
       self.boutNumber = self.boutNumber + 1
       self.actionNumber = 0
+      self.battleEngine:SetRewindBoutHasAction(false)
       self.battleEngine.effectMgr:CreateEffect({
         effectType = bc.BattleEffectType.BEBattleFlow,
         BattleFlowEventId = BattleLogicEvent.BFSaveSnapshot,
@@ -351,7 +352,6 @@ function BattleBoutMgrServer:CheckIsExtraBout()
   local dimensionCardMax = player:GetProperty(BP.dimension_slot)
   local dimensionCardNum = #self.battleEngine.cardMgr:GetCardListByDeck(bc.CardDeck.DimensionDeck)
   if dimensionCardMax > dimensionCardNum or dimensionCardMax <= 0 then
-    self.battleEngine:Warn("ERROR：超维卡牌未满，却尝试额外回合！", dimensionCardNum, dimensionCardMax)
     return false
   end
   return true
@@ -372,8 +372,7 @@ function BattleBoutMgrServer:CanPlayerExtraBout(msgData)
     self.battleEngine:Warn("ERROR：超维卡牌未满，却尝试额外回合！", dimensionCardNum, dimensionCardMax)
     return false
   end
-  do return self.CanPlayerEndBout, self end
-  return self.CanPlayerEndBout, self, msgData, dimensionCardNum, dimensionCardMax
+  return self:CanPlayerEndBout(msgData)
 end
 
 function BattleBoutMgrServer:Serialize()

@@ -30,8 +30,7 @@ function DBGTeamBuildMainPanel:OnBtnPasteTeam()
   end
   local teamShareCode = StrUtils.PasteFromClipboard()
   local _, teamInfo = xpcall(function()
-    do return DBGTeamDataUtils.GetTeamFromShareCode end
-    return DBGTeamDataUtils.GetTeamFromShareCode, teamShareCode
+    return DBGTeamDataUtils.GetTeamFromShareCode(teamShareCode)
   end, function(err)
     print("--------------GetTeamFromShareCode", err)
     Alert.Show("PVETeamShareCodeError")
@@ -86,9 +85,15 @@ function DBGTeamBuildMainPanel:PutSharedTeam(teamInfo)
   for slotIndex, tids in ipairs(trinketTids) do
     local mainAttrIds = trinketMainAttrs[slotIndex] or {}
     local trinketUids = {}
+    local targetAwakerTid = self.model.teamAwakerTids[slotIndex]
     for i = 1, cd.TeamTrinketCount do
       local tid, mainAttrId = tids[i], mainAttrIds[i] or 0
-      if 0 == tid then
+      local boundUid = AwakerDataUtils.GetBoundTrinketUidFormAware(targetAwakerTid, i)
+      local boundItem = boundUid and 0 ~= boundUid and ItemDataUtils.GetItemByUid(boundUid)
+      local boundTid = boundItem and boundItem.tid or 0
+      if 0 ~= tid and tid == boundTid then
+        trinketUids[i] = 0
+      elseif 0 == tid then
         trinketUids[i] = 0
       else
         local trinket = AwakerTrinketDataUtils.GetTrinketOfMainAttrId(tid, mainAttrId, true, usedTrinketUids)
@@ -111,8 +116,7 @@ function DBGTeamBuildMainPanel:GetTeamShareContentByTeamIdx(teamIdx)
   local teamDatas = DBGTeamDataUtils.GetDBGTeams(self.model.teamType)
   local teamData = teamDatas and teamDatas[teamIdx]
   if teamData then
-    do return self.GetTeamShareContent, self end
-    return self.GetTeamShareContent, self, teamData
+    return self:GetTeamShareContent(teamData)
   else
     Logger.Warn("没有编队数据" .. teamIdx)
   end
@@ -155,8 +159,8 @@ function DBGTeamBuildMainPanel:GetTeamDataShareCode(teamData)
     trinketUids = trinketUids or {}
     for i = 1, CommonDefine.MaxEquipTrinketsNum do
       local uid = trinketUids[i]
-      if uid and AwakerDataUtils.IsTrinketBoundByAnyAwaker(uid) then
-        uid = nil
+      if not uid or 0 == uid then
+        uid = AwakerDataUtils.GetBoundTrinketUidFormAware(awakerTid, i)
       end
       local trinket = uid and assitItems[uid] or ItemDataUtils.GetItemByUid(uid)
       awakerTrinketTids[i] = trinket and trinket.tid
@@ -165,8 +169,7 @@ function DBGTeamBuildMainPanel:GetTeamDataShareCode(teamData)
     end
   end
   local keeperSkill = teamData.keeperSkill
-  do return DBGTeamDataUtils.GetTeamShareCode, awakerTids, weaponTidList, trinketTidList, trinketMainAttrList end
-  return DBGTeamDataUtils.GetTeamShareCode, awakerTids, weaponTidList, trinketTidList, trinketMainAttrList, keeperSkill, {}, assistAwaker, {}, 1, CommonDefine.MaxEquipTrinketsNum, 1, nil, nil, ItemDataUtils.GetItemByUid(uid), AwakerTrinketDataUtils.GetMainAttr(uid, assitItems), mainAttr and mainAttr.attrId, assitItems
+  return DBGTeamDataUtils.GetTeamShareCode(awakerTids, weaponTidList, trinketTidList, trinketMainAttrList, keeperSkill)
 end
 
 function DBGTeamBuildMainPanel:GetTeamShareContent(teamData)

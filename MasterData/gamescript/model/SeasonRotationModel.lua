@@ -34,18 +34,15 @@ function SeasonRotationModel:GetSeasonDataByModeType(modeType)
   if not gameplayType then
     return nil
   end
-  do return self.GetSeasonData, self end
-  return self.GetSeasonData, self, gameplayType
+  return self:GetSeasonData(gameplayType)
 end
 
 function SeasonRotationModel:GetPvpPrebuildSeasonData()
-  do return self.GetSeasonData, self end
-  return self.GetSeasonData, self, SeasonGameplayType.PvpPreBuilt
+  return self:GetSeasonData(SeasonGameplayType.PvpPreBuilt)
 end
 
 function SeasonRotationModel:GetPvpDraftSeasonData()
-  do return self.GetSeasonData, self end
-  return self.GetSeasonData, self, SeasonGameplayType.PvpDraft
+  return self:GetSeasonData(SeasonGameplayType.PvpDraft)
 end
 
 function SeasonRotationModel:GetSeasonId(gameplayType)
@@ -53,8 +50,7 @@ function SeasonRotationModel:GetSeasonId(gameplayType)
   if seasonId and seasonId > 0 then
     return seasonId
   end
-  do return self._CalcSeasonIdByTime, self end
-  return self._CalcSeasonIdByTime, self, gameplayType
+  return self:_CalcSeasonIdByTime(gameplayType)
 end
 
 function SeasonRotationModel:GetScoreByModeType(modeType)
@@ -168,13 +164,11 @@ function SeasonRotationModel:_CalcSeasonIdByTime(gameplayType)
 end
 
 function SeasonRotationModel:CalcSeasonIdByTime(gameplayType)
-  do return self._CalcSeasonIdByTime, self end
-  return self._CalcSeasonIdByTime, self, gameplayType
+  return self:_CalcSeasonIdByTime(gameplayType)
 end
 
 function SeasonRotationModel:IsRotaionSeason(seasonTid)
-  do return SeasonRotationCfgUtils.IsHaveSeasonCfg end
-  return SeasonRotationCfgUtils.IsHaveSeasonCfg, seasonTid
+  return SeasonRotationCfgUtils.IsHaveSeasonCfg(seasonTid)
 end
 
 function SeasonRotationModel:IsOldPVPSeason(seasonTid)
@@ -240,10 +234,7 @@ function SeasonRotationModel:GetSeasonRankRewardRowByRewardIndex(seasonId, gamep
   playersNum = math.max(playersNum or 0, 100)
   local lastTo = 0
   for _, row in ipairs(rowList) do
-    local miniCount = math.ceil((row.RankLowerInterval or 0) * playersNum / 100)
-    miniCount = math.max(miniCount, lastTo + 1)
-    local maxCount = math.ceil((row.RankUpperInterval or 0) * playersNum / 100)
-    maxCount = math.max(maxCount, miniCount)
+    local miniCount, maxCount = SeasonRankStrategy.CalcPercentRankRange(row.RankLowerInterval, row.RankUpperInterval, playersNum, lastTo)
     lastTo = maxCount
     if rewardRankIndex >= miniCount and rewardRankIndex <= maxCount then
       return row

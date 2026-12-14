@@ -231,8 +231,7 @@ function TaskDispatchAppointComp:_IsReachExtraAwardCond()
   if not taskData or not taskData.tid then
     return false
   end
-  do return TaskDataUtils.IsReachDispatchExtraAwardCond, taskData.tid end
-  return TaskDataUtils.IsReachDispatchExtraAwardCond, taskData.tid, taskData.awakerList
+  return TaskDataUtils.IsReachDispatchExtraAwardCond(taskData.tid, taskData.awakerList)
 end
 
 function TaskDispatchAppointComp:_IsShowExtraAwardTips()
@@ -240,8 +239,7 @@ function TaskDispatchAppointComp:_IsShowExtraAwardTips()
   if not taskData or not taskData.tid then
     return false
   end
-  do return TaskDataUtils.HasExtraAward end
-  return TaskDataUtils.HasExtraAward, taskData.tid
+  return TaskDataUtils.HasExtraAward(taskData.tid)
 end
 
 function TaskDispatchAppointComp:_RefreshExtraAwardTips()
@@ -265,8 +263,7 @@ function TaskDispatchAppointComp:_GetTimeTakeText()
   if not config or not config.NeedTime then
     return ""
   end
-  do return self._ConvertNeedTimeShow end
-  return self._ConvertNeedTimeShow, config.NeedTime * 60
+  return self._ConvertNeedTimeShow(config.NeedTime * 60)
 end
 
 function TaskDispatchAppointComp._ConvertNeedTimeShow(countDown)
@@ -276,11 +273,9 @@ function TaskDispatchAppointComp._ConvertNeedTimeShow(countDown)
   local h = math.floor(countDown / 3600)
   local m = math.floor(countDown % 3600 / 60)
   if countDown >= 3600 then
-    do return LT.Textf, "Task_Dispatch_NeedTime" end
-    return LT.Textf, "Task_Dispatch_NeedTime", h
+    return LT.Textf("Task_Dispatch_NeedTime", h)
   elseif countDown >= 60 then
-    do return LT.Textf, "Task_Dispatch_NeedTime_Min" end
-    return LT.Textf, "Task_Dispatch_NeedTime_Min", m
+    return LT.Textf("Task_Dispatch_NeedTime_Min", m)
   end
   return ""
 end

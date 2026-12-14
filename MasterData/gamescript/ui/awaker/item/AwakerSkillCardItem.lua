@@ -49,14 +49,12 @@ function AwakerSkillCardItem:_ShowLevelUpIcon()
   if not AwakerDataUtils.HasOwnedAwaker(awakerData.tid) then
     return false
   end
-  do return AwakerDataUtils.IsSlotCanUpgrade, awakerData end
-  return AwakerDataUtils.IsSlotCanUpgrade, awakerData, self.slotData.value.slot
+  return AwakerDataUtils.IsSlotCanUpgrade(awakerData, self.slotData.value.slot)
 end
 
 function AwakerSkillCardItem:_IsCardLvShow()
   if self.showCardLevelFunc then
-    do return end
-    return self.showCardLevelFunc
+    return self.showCardLevelFunc()
   end
   return true
 end
@@ -79,8 +77,7 @@ function AwakerSkillCardItem:_GetSkillCurLv()
   end
   if self.isPreview then
     local val = 6
-    do return LT.Textf, "MaxLvPreview_Txt" end
-    return LT.Textf, "MaxLvPreview_Txt", val
+    return LT.Textf("MaxLvPreview_Txt", val)
   end
   return self.showCurLevel.value
 end
@@ -162,8 +159,7 @@ end
 
 function AwakerSkillCardItem:_IsSelected()
   if self.cardHighlightFunc then
-    do return end
-    return self.cardHighlightFunc
+    return self.cardHighlightFunc()
   end
   return false
 end

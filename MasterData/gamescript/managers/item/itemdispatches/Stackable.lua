@@ -1,8 +1,7 @@
 local Stackable = System.NewClass("Stackable", BaseItemDispatch)
 
 function Stackable:GetItemCount(tid)
-  do return ItemDataUtils.GetBagItemNum end
-  return ItemDataUtils.GetBagItemNum, tid
+  return ItemDataUtils.GetBagItemNum(tid)
 end
 
 function Stackable:InitItem(item)
@@ -17,8 +16,7 @@ function Stackable:SyncItem(item, reason)
 end
 
 function Stackable:GetItemByTid(tid)
-  do return ItemDataUtils.GetBagItemByTid end
-  return ItemDataUtils.GetBagItemByTid, tid
+  return ItemDataUtils.GetBagItemByTid(tid)
 end
 
 function Stackable:IsStackableItem(tid)

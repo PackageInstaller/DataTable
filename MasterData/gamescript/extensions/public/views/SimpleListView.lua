@@ -14,13 +14,6 @@ function SimpleListView:ctor(showList, chooseCallback, enableSearch, panelKey)
   end
 end
 
-function SimpleListView:OnBuildView()
-  self._cellTemplate = UIUtils.ReplaceCircularListWithTable(self.ui.ShowList)
-  if IsNil(self._cellTemplate) then
-    Logger.Error("SimpleListView ShowList missing CircularScrollView itemGameObject")
-  end
-end
-
 function SimpleListView:RegisterNotifications()
 end
 
@@ -41,41 +34,51 @@ function SimpleListView:OnEnterView()
     end
     self._searchWord = ""
     self:_OnSearch()
-    self:BindTimer(0.5, -1, function()
-      self:_OnSearch()
-    end)
+    self._searchTimerId = self:BindTimer(0.5, -1, System.fn(self, self._OnSearch))
   end
+end
+
+function SimpleListView:DestroyUI()
+  self:_StopSearchTimer()
+  Super.DestroyUI(self)
 end
 
 function SimpleListView:OnExitView()
+  self:_StopSearchTimer()
   Super.OnExitView(self)
-  UIUtils.DestroyRuntimeTableComponent(self.ui.ShowList)
   self._tableview = nil
 end
 
-function SimpleListView:_CreateShowListTableview()
-  if IsNil(self._cellTemplate) then
-    return
+function SimpleListView:_StopSearchTimer()
+  if self._searchTimerId then
+    self:StopTimer(self._searchTimerId)
+    self._searchTimerId = nil
   end
+end
+
+function SimpleListView:_CreateShowListTableview()
+  local cellTrans = self.ui.Btn_SubType.transform
+  local width, height = cellTrans.sizeDelta.x, cellTrans.sizeDelta.y
   self._tableview = self:CreateTableview(self.ui.ShowList, function()
     return #self._showList
   end, function(view, index)
-    do return self._CellAtIndex, self, view end
-    return self._CellAtIndex, self, view, index
+    return self:_CellAtIndex(view, index)
+  end, function()
+    return width, height
   end)
   self._tableview:ReloadData()
 end
 
 function SimpleListView:_CellAtIndex(view, index)
   local cell = view:DequeueCell()
-  cell = cell or view:AddChild(self._cellTemplate)
+  cell = cell or view:AddChild(self.ui.Btn_SubType)
   local data = self._showList[index]
   if data then
     self:AddButtonClickListener(cell.gameObject, function()
       self:_SaveLastSelect(data)
       if self._chooseCallback then
         self._chooseCallback(data, index)
-        Super.Close(self)
+        self:Close()
       end
     end)
     local textNode = cell.gameObject.transform:GetChild(0).gameObject
@@ -112,7 +115,7 @@ function SimpleListView:_ResetLastSelect()
         self:_SaveLastSelect(data)
         if self._chooseCallback then
           self._chooseCallback(data, idx)
-          Super.Close(self)
+          self:Close()
         end
       end)
       self:SetText(btnNode.transform:GetChild(0).gameObject, data.text)
@@ -145,6 +148,10 @@ function SimpleListView:_SaveLastSelect(data)
 end
 
 function SimpleListView:_OnSearch()
+  if not self.ui or IsNil(self.ui.SearchText) then
+    self:_StopSearchTimer()
+    return
+  end
   local curWord = self:GetInputText(self.ui.SearchText) or ""
   if curWord == self._searchWord then
     return
@@ -177,6 +184,7 @@ function SimpleListView:_OnSearch()
 end
 
 function SimpleListView:Close()
+  self:_StopSearchTimer()
   if self._closeCallback then
     self._closeCallback()
   end

@@ -43,8 +43,7 @@ function AwakerOriginChangeComp:OnBind(binder)
     self:OnSwitchAwakerShape()
   end)
   binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_Unlock, CommonDefine.RedDotType.Dot, function()
-    do return self.CanUnlock end
-    return self.CanUnlock, self
+    return self:CanUnlock()
   end))
   binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_Base, CommonDefine.RedDotType.TextNew, function()
     local chargeFormAwakerTid = AwakerDataUtils.GetChangerForm(self.model.selectAwakerId)
@@ -167,13 +166,11 @@ function AwakerOriginChangeComp:UpdateShow()
 end
 
 function AwakerOriginChangeComp:IsUnlocked()
-  do return AwakerDataUtils.IsUnlockedOriginType end
-  return AwakerDataUtils.IsUnlockedOriginType, self.model.selectAwakerId
+  return AwakerDataUtils.IsUnlockedOriginType(self.model.selectAwakerId)
 end
 
 function AwakerOriginChangeComp:CanUnlock()
-  do return RedPointDataUtils.CanUnlock_OriAwaker end
-  return RedPointDataUtils.CanUnlock_OriAwaker, self.model.selectAwakerId
+  return RedPointDataUtils.CanUnlock_OriAwaker(self.model.selectAwakerId)
 end
 
 function AwakerOriginChangeComp:ClearTimeline()

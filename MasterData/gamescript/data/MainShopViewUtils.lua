@@ -15,7 +15,7 @@ function MainShopViewUtils.OpenActivityTicketBuyPanel(targetItemTid)
   local shopType = shopCfg.ShopType
   local shopData = MainShopDataUtils.GetShopGoodDataByItemTid(shopType, itemTid)
   local maxBuyNum = shopData.maxBuyCount
-  UIManager.Instance:Reopen(Urls.MainShopSingleBuyConfirmPanel, {
+  UIManager.Instance:Reopen(Urls.MainShopSingleBuyConfirmView, {
     itemId = costItemTid,
     shopItemData = shopData,
     shopType = shopCfg.ShopType,

@@ -82,8 +82,7 @@ end
 
 function CompPublicIconItemType1:Image_Time_Visible()
   if self.showExpiredFunc then
-    do return end
-    return self.showExpiredFunc
+    return self.showExpiredFunc()
   else
     return false
   end
@@ -91,8 +90,7 @@ end
 
 function CompPublicIconItemType1:Group_Expired_Visible()
   if self.showExpiredFunc then
-    do return end
-    return self.showExpiredFunc
+    return self.showExpiredFunc()
   else
     return false
   end
@@ -103,8 +101,7 @@ function CompPublicIconItemType1:Group_Stars_Visible()
     return false
   end
   if self.weaponStarShowFunc then
-    do return end
-    return self.weaponStarShowFunc, nil
+    return self.weaponStarShowFunc()
   end
   local itemType = self.itemType
   return itemType == ItemType.Weapon
@@ -148,8 +145,7 @@ end
 
 function CompPublicIconItemType1:Text_Article_Number_Text()
   if self.showName then
-    do return ItemDataUtils.GetItemName end
-    return ItemDataUtils.GetItemName, self.tid, nil, nil, nil
+    return ItemDataUtils.GetItemName(self.tid)
   end
   if self.num then
     return self.num
@@ -162,8 +158,7 @@ function CompPublicIconItemType1:Text_Article_Number_Text()
     if level < 0 then
       level = 0
     end
-    do return string.format, "+%s" end
-    return string.format, "+%s", level
+    return string.format("+%s", level)
   else
     local num = ItemDataUtils.GetItemNum(self.tid)
     if self.articleNumberShowFunc then
@@ -218,8 +213,7 @@ function CompPublicIconItemType1:Icon_Awaker_Image()
       awaker = temp
     end
   end
-  do return AwakerDataUtils.GetCircleHeadIcon end
-  return AwakerDataUtils.GetCircleHeadIcon, awaker
+  return AwakerDataUtils.GetCircleHeadIcon(awaker)
 end
 
 function CompPublicIconItemType1:Image_Michi_Visible()
@@ -296,8 +290,7 @@ end
 
 function CompPublicIconItemType1:OnRedFunc()
   if self.redFunc then
-    do return end
-    return self.redFunc, nil, nil
+    return self.redFunc()
   end
   if self.hideIsNew then
     return false
@@ -307,8 +300,7 @@ function CompPublicIconItemType1:OnRedFunc()
   end
   local isNew = ItemDataUtils.IsItemNew(self.uid)
   if isNew then
-    do return RedPointDataUtils.ShowRedPointState end
-    return RedPointDataUtils.ShowRedPointState, {isNew = 1}
+    return RedPointDataUtils.ShowRedPointState({isNew = 1})
   end
   return false
 end

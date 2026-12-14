@@ -11,8 +11,7 @@ function ResearchPanel:OnBind(binder)
     self:ClosePanel()
   end))
   binder:BindToCircularListView(self.ui.ScrollView_Bag_Material, function()
-    do return self.model.GetFunctionList end
-    return self.model.GetFunctionList, self.model
+    return self.model:GetFunctionList()
   end, function(itemBinder, gameObj, index)
     local unlockCfg = self.model:GetFunctionCfgByIndex(index)
     local tFuncData = self.model:GetFunctionDataByFeature(unlockCfg.Feature, unlockCfg.Key)

@@ -12,7 +12,7 @@ function DiamondShopDataUtils.OpenRechargePanel()
     Alert.ShowStr("BacktrackCannotSkipTips")
     return
   end
-  UIManager.Instance:Reopen(Urls.DiamondShopPanel)
+  UIManager.Instance:Reopen(Urls.DiamondShopView)
 end
 
 function DiamondShopDataUtils.SetDiamondExchangeStates(states)
@@ -166,7 +166,8 @@ function DiamondShopDataUtils.ChargeNotEnoughTips(callback)
       if callback then
         callback()
       end
-      UIManager.Instance:Reopen(Urls.ChargeMainPanel)
+      local chargeController = ChargeController.Instance
+      chargeController:OpenChargeView()
     end
     
     FuncJumpManager.JumpToFuncPanel(nil, openFunc)

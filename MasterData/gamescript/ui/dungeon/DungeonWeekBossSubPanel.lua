@@ -42,8 +42,7 @@ end
 
 function DungeonWeekBossSubPanel:TitleBind()
   self.binder:BindToText(self.ui.Text_Title, function()
-    do return self.model.GetTitle end
-    return self.model.GetTitle, self.model
+    return self.model:GetTitle()
   end)
 end
 
@@ -62,8 +61,7 @@ function DungeonWeekBossSubPanel:StageListBind()
       return not model:ImageMaskVisible(index)
     end)
     childBinder:BindToText(itemUI.Text_Title, function()
-      do return model.GetStageName, model end
-      return model.GetStageName, model, stageId
+      return model:GetStageName(stageId)
     end)
     childBinder:BindButtonClick(itemUI.Btn_Click, function()
       model:SetSelectedIndex(index)
@@ -72,12 +70,10 @@ function DungeonWeekBossSubPanel:StageListBind()
       return stageId == model.selectedStageId
     end)
     childBinder:BindToVisible(itemUI.Image_Mask, function()
-      do return model.ImageMaskVisible, model end
-      return model.ImageMaskVisible, model, index
+      return model:ImageMaskVisible(index)
     end)
     childBinder:BindToText(itemUI.Text_Tip, function()
-      do return model.ShowUnlockTips, model end
-      return model.ShowUnlockTips, model, index
+      return model:ShowUnlockTips(index)
     end)
     childBinder:BindToTextColor(itemUI.Text_Tip, function()
       return model:ImageMaskVisible(index) and CommonDefine.ColorType.Dark or CommonDefine.ColorType.Light
@@ -95,8 +91,7 @@ end
 
 function DungeonWeekBossSubPanel:RelicItemBind()
   self.binder:BindToCircularListView(self.ui.ScrollView_Initial, function()
-    do return CopyDataUtils.GetStageInitRelic end
-    return CopyDataUtils.GetStageInitRelic, self.model.selectedStageId
+    return CopyDataUtils.GetStageInitRelic(self.model.selectedStageId)
   end, function(itemBinder, item, index)
     local relics = CopyDataUtils.GetStageInitRelic(self.model.selectedStageId)
     local itemData = relics[index]
@@ -113,8 +108,7 @@ function DungeonWeekBossSubPanel:DetailContentBind()
   binder:BindToText(self.ui.Text_Empty_Creation, function()
     local list = CopyDataUtils.GetStageInitRelic(model.selectedStageId)
     if not list or #list <= 0 then
-      do return model.GetInitCreationEmptyTips end
-      return model.GetInitCreationEmptyTips, model
+      return model:GetInitCreationEmptyTips()
     end
     return ""
   end)
@@ -124,34 +118,28 @@ function DungeonWeekBossSubPanel:DetailContentBind()
       return
     end
     childBinder:BindToText(self.ui.Text_Name, function()
-      do return model.GetSelectedStageName end
-      return model.GetSelectedStageName, model
+      return model:GetSelectedStageName()
     end)
     childBinder:BindToText(self.ui.Text_Introduce, function()
-      do return model.GetSelectedStageDesc end
-      return model.GetSelectedStageDesc, model
+      return model:GetSelectedStageDesc()
     end)
     childBinder:BindToText(self.ui.Text_Special_Desc, function()
-      do return model.GetUniqDesignStr end
-      return model.GetUniqDesignStr, model
+      return model:GetUniqDesignStr()
     end)
     childBinder:BindToText(self.ui.Text_Coin_Count, function()
-      do return model.GetSelectedCost end
-      return model.GetSelectedCost, model
+      return model:GetSelectedCost()
     end)
     childBinder:BindToVisible(self.ui.Text_Coin_Count, function()
       return 0 ~= model:GetSelectedCost()
     end)
     childBinder:BindToImage(self.ui.Image_Coin_Icon, function()
-      do return model.GetCostIcon end
-      return model.GetCostIcon, model
+      return model:GetCostIcon()
     end, false)
     childBinder:BindToVisible(self.ui.Image_Coin_Icon, function()
       return model:GetSelectedCost() > 0
     end, false)
     childBinder:BindToVisible(self.ui.Btn_Sweep, function()
-      do return model.GetIsShowSweep end
-      return model.GetIsShowSweep, model
+      return model:GetIsShowSweep()
     end)
     binder:BindZ1Button(self.ui.Btn_Challenge, function()
       if not model:CheckCanChallengeAndShowTips() then
@@ -176,11 +164,9 @@ function DungeonWeekBossSubPanel:DetailContentBind()
       end
       confirmCall()
     end, function()
-      do return model.GetChallengeBtnState end
-      return model.GetChallengeBtnState, model
+      return model:GetChallengeBtnState()
     end, function()
-      do return LT.Text end
-      return LT.Text, "DailyCopy_Start"
+      return LT.Text("DailyCopy_Start")
     end, nil, nil, nil)
     childBinder:BindZ1Button(self.ui.Btn_Sweep, function()
       if not model:CheckCanChallengeAndShowTips() then
@@ -213,8 +199,7 @@ function DungeonWeekBossSubPanel:DetailContentBind()
       end
       return CommonDefine.BtnType.Unclickable
     end, function()
-      do return LT.Text end
-      return LT.Text, "CopySweepBtnText"
+      return LT.Text("CopySweepBtnText")
     end, nil, nil, nil)
     childBinder:BindToCircularListView(self.ui.ScrollView_Article, function()
       return model.selectedRewards
@@ -300,8 +285,7 @@ function DungeonWeekBossSubPanel:OnBindMultiDrop()
   end)
   binder:BindToVisible(self.ui.Text_Additional, System.fn(self, self._IsMultiDropActivityOpen))
   binder:BindToText(self.ui.Text_Additional, function()
-    do return ActivityDataUtils.GetDoubleOutputProgressShowText end
-    return ActivityDataUtils.GetDoubleOutputProgressShowText, self.model.stageGroupId
+    return ActivityDataUtils.GetDoubleOutputProgressShowText(self.model.stageGroupId)
   end)
 end
 
@@ -317,8 +301,7 @@ function DungeonWeekBossSubPanel:OnBindInitState()
     end
     self.ui.UI_Common_Melt_Disaster.transform.anchoredPosition = pos
   end, function()
-    do return self.model.GetIsShowSweep end
-    return self.model.GetIsShowSweep, self.model
+    return self.model:GetIsShowSweep()
   end)
 end
 
@@ -339,8 +322,7 @@ function DungeonWeekBossSubPanel:_OnClickInitStateClick()
 end
 
 function DungeonWeekBossSubPanel:_IsMultiDropActivityOpen()
-  do return ActivityManager.Instance.CheckDoubleOutputEffect, ActivityManager.Instance end
-  return ActivityManager.Instance.CheckDoubleOutputEffect, ActivityManager.Instance, self.model.stageGroupId
+  return ActivityManager.Instance:CheckDoubleOutputEffect(self.model.stageGroupId)
 end
 
 function DungeonWeekBossSubPanel:_OnMultiDropTipsClick()
@@ -397,15 +379,13 @@ end
 
 function DungeonWeekBossSubPanel:RefreshTimeBind()
   self.binder:BindToText(self.ui.Text_CountDown, function()
-    do return self.model.GetWeekBossRefreshTimeDesc end
-    return self.model.GetWeekBossRefreshTimeDesc, self.model
+    return self.model:GetWeekBossRefreshTimeDesc()
   end)
 end
 
 function DungeonWeekBossSubPanel:RewardNumBind()
   self.binder:BindToText(self.ui.Text_AwardNum2, function()
-    do return self.model.GetRewardNumLeft end
-    return self.model.GetRewardNumLeft, self.model
+    return self.model:GetRewardNumLeft()
   end)
   self.binder:BindToTextColor(self.ui.Text_AwardNum2, function()
     local cnt = self.model:GetRewardNumLeft()
@@ -426,15 +406,14 @@ end
 function DungeonWeekBossSubPanel:_IsBtnRelicVisible()
   local stageTid = self.model.selectedStageId
   if nil ~= stageTid then
-    do return self.model.IsHaveMap, self.model end
-    return self.model.IsHaveMap, self.model, stageTid
+    return self.model:IsHaveMap(stageTid)
   else
     return false
   end
 end
 
 function DungeonWeekBossSubPanel:_OnClickRelicGroup()
-  UIManager.Instance:Reopen(Urls.MainCopyRelicGroupPanel, self.model.selectedStageId)
+  UIManager.Instance:Reopen(Urls.CopyRelicGroupView, self.model.selectedStageId)
 end
 
 function DungeonWeekBossSubPanel:ListViewAnimPlay()

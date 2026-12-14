@@ -14,6 +14,35 @@ function StateDataUtils.GetLayer(stateId)
   return 0
 end
 
+function StateDataUtils.GetPlayerStateLayer(stateId)
+  if not stateId then
+    return 0
+  end
+  for _, state in ipairs(DataCenter.stateData.stateList) do
+    if state.stateId == stateId and state.ownerData and (state.ownerData.targetType == "PlayerRole" or state.ownerData.targetType == "Player") then
+      return state.layer or 0
+    end
+  end
+  return StateDataUtils.GetLayer(stateId)
+end
+
+function StateDataUtils.GetPlayerStateParam(stateId, index)
+  if not stateId or not index then
+    return 0
+  end
+  for _, state in ipairs(DataCenter.stateData.stateList) do
+    if state.stateId == stateId and state.ownerData and (state.ownerData.targetType == "PlayerRole" or state.ownerData.targetType == "Player") then
+      return state.stateParams and state.stateParams[index] or 0
+    end
+  end
+  for _, state in ipairs(DataCenter.stateData.stateList) do
+    if state.stateId == stateId then
+      return state.stateParams and state.stateParams[index] or 0
+    end
+  end
+  return 0
+end
+
 function StateDataUtils.GetLayerByOwner(stateId, ownerUid)
   if not ownerUid then
     return 0
@@ -43,6 +72,12 @@ function StateDataUtils.GetCopyStateByUid(stateUid)
 end
 
 function StateDataUtils.OnSyncStateData(syncList)
+  if not syncList then
+    return
+  end
+  if syncList.uid then
+    syncList = {syncList}
+  end
   for _, state in ipairs(syncList) do
     if state.isRemove then
       DataCenter.stateData.stateUidMap[state.uid] = nil
@@ -89,8 +124,7 @@ function StateDataUtils.GetStateCaster(state)
   if not (state and state.castRoleUid and bg) or not bg.battleDataCenter then
     return nil
   end
-  do return bg.battleDataCenter.GetRoleDataModel, bg.battleDataCenter end
-  return bg.battleDataCenter.GetRoleDataModel, bg.battleDataCenter, state.castRoleUid
+  return bg.battleDataCenter:GetRoleDataModel(state.castRoleUid)
 end
 
 function StateDataUtils.GetStateOwnerCamp(state)
@@ -127,8 +161,7 @@ function StateDataUtils.GetStatusApplierText(state)
   if not langKey then
     return ""
   end
-  do return LT.Textf, langKey end
-  return LT.Textf, langKey, name or ""
+  return LT.Textf(langKey, name or "")
 end
 
 function StateDataUtils.GetMyLockedEnemyText(state)
@@ -143,8 +176,7 @@ function StateDataUtils.GetMyLockedEnemyText(state)
   if not lockedRole then
     return ""
   end
-  do return LT.Textf, "StatusApplier1" end
-  return LT.Textf, "StatusApplier1", lockedRole:GetRoleName(false) or "", lockedRole, false
+  return LT.Textf("StatusApplier1", lockedRole:GetRoleName(false) or "")
 end
 
 function StateDataUtils.GetPosAwakerName(isAlly, pos)
@@ -210,14 +242,13 @@ function StateDataUtils.ReplaceStatusApplierText(str, state)
   end
   str = string.replace(str, "<StatusApplier:>", StateDataUtils.GetStatusApplierText(state), true)
   str = string.replace(str, "<MyLockedEnemy:>", StateDataUtils.GetMyLockedEnemyText(state), true)
-  do return StateDataUtils.ReplacePosAwakerNameText end
-  return StateDataUtils.ReplacePosAwakerNameText, str, "<MyLockedEnemy:>", StateDataUtils.GetMyLockedEnemyText(state), true
+  return StateDataUtils.ReplacePosAwakerNameText(str)
 end
 
 function StateDataUtils.GetStateByIdAndSource(stateId, source, sourceId, ownerUid)
   local states = {}
   for _, state in ipairs(DataCenter.stateData.stateList) do
-    if state.source and state.source[1] and state.source[1].sourceType == source and state.source[1].tid == sourceId and state.ownerData.uid == ownerUid and state.stateId == stateId then
+    if state.source and state.source[1] and state.source[1].sourceType == source and state.source[1].tid == sourceId and state.ownerData and state.ownerData.uid == ownerUid and state.stateId == stateId then
       table.insert(states, state)
     end
   end
@@ -227,7 +258,7 @@ end
 function StateDataUtils.GetStateListByOwner(ownerUid)
   local states = {}
   for _, state in ipairs(DataCenter.stateData.stateList) do
-    if state.ownerData.uid == ownerUid then
+    if state.ownerData and state.ownerData.uid == ownerUid then
       table.insert(states, state)
     end
   end

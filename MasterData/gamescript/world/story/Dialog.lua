@@ -115,8 +115,7 @@ function Dialog:SetBubbleUIPos()
   
   local function GetActor(tid)
     if -1 == tid then
-      do return RoleManager.Instance.GetRole, RoleManager.Instance end
-      return RoleManager.Instance.GetRole, RoleManager.Instance, DataCenter.playerData.DRole.uid
+      return RoleManager.Instance:GetRole(DataCenter.playerData.DRole.uid)
     end
     return nil
   end

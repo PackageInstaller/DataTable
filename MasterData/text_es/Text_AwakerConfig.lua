@@ -17,7 +17,7 @@ local Text_AwakerConfig = readonly({
     Text = "Mirando esta belleza aterradora, ella \"te ama\", y Él estará contigo para siempre, siempre \"acompañándote\"."
   },
   AwakerConfig_125346_Title = {Text = "Xu"},
-  AwakerConfig_125346_VoiceActor = {Text = "Rie Tanaka"},
+  AwakerConfig_125346_VoiceActor = {Text = "Tanaka Rie"},
   AwakerConfig_125346_Weight = {Text = "?+105lbs"},
   AwakerConfig_130226_Age = {
     Text = "desconocido"
@@ -38,18 +38,9 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_130226_Title = {Text = "Saya"},
   AwakerConfig_130226_VoiceActor = {
-    Text = "Midori Kawamura"
+    Text = "Kawamura Midori"
   },
   AwakerConfig_130226_Weight = {Text = "?"},
-  AwakerConfig_130384_Age = {Text = "?"},
-  AwakerConfig_130384_Gender = {Text = "Mujer"},
-  AwakerConfig_130384_Gi = {Text = "?"},
-  AwakerConfig_130384_Height = {Text = "?"},
-  AwakerConfig_130384_Name = {Text = "Satogua"},
-  AwakerConfig_130384_Painter = {Text = "Balabala"},
-  AwakerConfig_130384_Title = {Text = "Satogua"},
-  AwakerConfig_130384_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_130384_Weight = {Text = "?"},
   AwakerConfig_130901_Age = {
     Text = "13 de julio"
   },
@@ -67,7 +58,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_130901_Title = {Text = "Mosk"},
   AwakerConfig_130901_VoiceActor = {
-    Text = "Pino Yoshinori"
+    Text = "Matsumoto Nanami"
   },
   AwakerConfig_130901_Weight = {
     Text = "Debido a su composición corporal especial, no se puede calcular"
@@ -153,7 +144,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_141302_Title = {Text = "Pontos"},
   AwakerConfig_141302_VoiceActor = {
-    Text = "Junichi Suwabe"
+    Text = "Suwabe Junichi"
   },
   AwakerConfig_141302_Weight = {
     Text = "Imposible de medir"
@@ -188,7 +179,7 @@ local Text_AwakerConfig = readonly({
     Text = "Lotan: Cetarconte"
   },
   AwakerConfig_145363_VoiceActor = {
-    Text = "Mihai Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_145363_Weight = {
     Text = "30 toneladas"
@@ -209,8 +200,70 @@ local Text_AwakerConfig = readonly({
     Text = "Tinct: Vespera"
   },
   AwakerConfig_147397_VoiceActor = {
-    Text = "Mika Okamoto"
+    Text = "Okamoto Mika"
   },
+  AwakerConfig_148578_Age = {Text = "5 de mayo"},
+  AwakerConfig_148578_AwakerIntroduction = {
+    Text = "·Un caballero que murió lleno de rencor, en cuyo interior aún hierve un lodo negro incontrolable, que lucha por aquello que ha encontrado de nuevo y que merece ser protegido.\n·A medida que la \"Marea Oscura\" se acumula, el daño aumenta considerablemente, aunque también se incrementa la carga que soporta; en el momento decisivo, convertirá toda la \"Marea Oscura\" en fuerza protectora.\n·En este nivel, Ogier·Juramentado Oscuro entrará en combate con Nivel 50, nivel de habilidad 5 y Despertar Espiritual 3. Al inicio del turno, roba 3 cartas, obtiene 3 puntos de Aritmética y todos los Despertados obtienen 20 de Alienación."
+  },
+  AwakerConfig_148578_Gender = {Text = "Hombre"},
+  AwakerConfig_148578_Height = {Text = "?"},
+  AwakerConfig_148578_Introduction = {
+    Text = "No escuches sus susurros seductores, pues te llevará directo al infierno. El camino ahora se bifurca ante ti: masacrar o proteger. La respuesta yace en tu corazón."
+  },
+  AwakerConfig_148578_Name = {
+    Text = "Origen: Ogier"
+  },
+  AwakerConfig_148578_Painter = {Text = "Balabala"},
+  AwakerConfig_148578_SummonSlogan = {
+    Text = "Una vez más, el caballero alza escudo y lanza contra la sombra invencible. Obtendrá la gloria—o la muerte."
+  },
+  AwakerConfig_148578_Title = {
+    Text = "Origen: Ogier"
+  },
+  AwakerConfig_148578_VoiceActor = {Text = "Otowa Rina"},
+  AwakerConfig_148578_Weight = {Text = "?"},
+  AwakerConfig_151844_Age = {
+    Text = "22 de febrero"
+  },
+  AwakerConfig_151844_AwakerIntroduction = {
+    Text = "Una bruja perezosa y erudita que prepara pociones con diversos efectos para ayudar a sus aliados o entorpecer a sus enemigos. Sin embargo, se queda dormida brevemente después de cada acción.\nAmenaza o haz daño a quienes aprecia, y esta bruja, normalmente indiferente, desatará un poder aterrador. Ningún enemigo que se enfrente a su ira saldrá ileso.\nEn esta etapa, llevarás a Vivian al Nivel 50, con Nivel de habilidad 5 y Despertar Espiritual 3. Al comienzo de la batalla, obtienes 300 STR. En cada turno, robas 2 cartas adicionales y obtienes 2 de Aritmética."
+  },
+  AwakerConfig_151844_Gender = {Text = "Mujer"},
+  AwakerConfig_151844_Introduction = {
+    Text = "Nunca perturbes el sueño de una bruja, o desatará sobre ti una furia irresistible."
+  },
+  AwakerConfig_151844_Name = {Text = "Vivian"},
+  AwakerConfig_151844_Painter = {Text = "Balabala"},
+  AwakerConfig_151844_SummonSlogan = {
+    Text = "¿Se avecina una catástrofe que no dejará a nadie con vida? Bien, bien... deja que duerma un poco más primero..."
+  },
+  AwakerConfig_151844_Title = {Text = "Vivian"},
+  AwakerConfig_151844_VoiceActor = {
+    Text = "Yuduki Kazuka"
+  },
+  AwakerConfig_151844_Weight = {
+    Text = "<Italic:Chist...>"
+  },
+  AwakerConfig_153811_Age = {Text = "?"},
+  AwakerConfig_153811_Gender = {Text = "Hombre"},
+  AwakerConfig_153811_Gi = {Text = "?"},
+  AwakerConfig_153811_Height = {Text = "?"},
+  AwakerConfig_153811_Introduction = {
+    Text = "Texto temporal"
+  },
+  AwakerConfig_153811_Name = {
+    Text = "Tulu: Soberano"
+  },
+  AwakerConfig_153811_Painter = {Text = "Balabala"},
+  AwakerConfig_153811_SummonSlogan = {
+    Text = "Texto temporal"
+  },
+  AwakerConfig_153811_Title = {
+    Text = "Tulu: Soberano"
+  },
+  AwakerConfig_153811_VoiceActor = {Text = "Maruna"},
+  AwakerConfig_153811_Weight = {Text = "?"},
   AwakerConfig_15560_Age = {
     Text = "28 de octubre"
   },
@@ -230,7 +283,9 @@ local Text_AwakerConfig = readonly({
     Text = "No confíes ciegamente en la dulzura aparente, bajo la piel apasionada puede esconderse un demonio"
   },
   AwakerConfig_15560_Title = {Text = "Pandia"},
-  AwakerConfig_15560_VoiceActor = {Text = "Yuki Kitsu"},
+  AwakerConfig_15560_VoiceActor = {
+    Text = "Tachibana Yuki"
+  },
   AwakerConfig_15562_Age = {
     Text = "31 de enero"
   },
@@ -254,7 +309,7 @@ local Text_AwakerConfig = readonly({
     Text = "Las puntas giratorias de sus pies llevaban sus sueños, sus aspiraciones, y tras su destrucción, las llamas azules nacidas del odio y la desesperación"
   },
   AwakerConfig_15562_Title = {Text = "Liz"},
-  AwakerConfig_15562_VoiceActor = {Text = "Yuka Aoi"},
+  AwakerConfig_15562_VoiceActor = {Text = "Aoike Yuka"},
   AwakerConfig_15562_Weight = {Text = "?"},
   AwakerConfig_15563_Age = {
     Text = "20 de agosto"
@@ -276,7 +331,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15563_Title = {Text = "Tulu"},
   AwakerConfig_15563_VoiceActor = {
-    Text = "Mihai Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15564_Age = {Text = "20 de mayo"},
   AwakerConfig_15564_AwakerIntroduction = {
@@ -298,7 +353,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15564_Title = {Text = "Goliath"},
   AwakerConfig_15564_VoiceActor = {
-    Text = "Atsushi Kinoshita"
+    Text = "Kinoshita Akitsugu"
   },
   AwakerConfig_15564_Weight = {Text = "?"},
   AwakerConfig_15565_Age = {
@@ -350,7 +405,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15566_Title = {Text = "Celeste"},
   AwakerConfig_15566_VoiceActor = {
-    Text = "Momoko Fujisaki"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15566_Weight = {Text = "?"},
   AwakerConfig_15567_Age = {
@@ -419,7 +474,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15569_Title = {Text = "Lotan"},
   AwakerConfig_15569_VoiceActor = {
-    Text = "Mihai Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15570_Age = {
     Text = "11 de enero"
@@ -440,7 +495,9 @@ local Text_AwakerConfig = readonly({
     Text = "Lo que buscaba eran los misterios ocultos entre el cielo y la tierra"
   },
   AwakerConfig_15570_Title = {Text = "Doll"},
-  AwakerConfig_15570_VoiceActor = {Text = "Yuya Kayo"},
+  AwakerConfig_15570_VoiceActor = {
+    Text = "Uotani Kayo"
+  },
   AwakerConfig_15571_Age = {
     Text = "9 de septiembre"
   },
@@ -461,7 +518,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15571_Title = {Text = "Karen"},
   AwakerConfig_15571_VoiceActor = {
-    Text = "Yukino Ninomiya"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15572_Age = {Text = "1 de abril"},
   AwakerConfig_15572_AwakerIntroduction = {
@@ -480,7 +537,7 @@ local Text_AwakerConfig = readonly({
     Text = "¿Desaparecer cosas tangibles? Su actuación puede robar almas"
   },
   AwakerConfig_15572_Title = {Text = "Casiah"},
-  AwakerConfig_15572_VoiceActor = {Text = "Nanase Rin"},
+  AwakerConfig_15572_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15573_Age = {Text = "8 de junio"},
   AwakerConfig_15573_Characteristic = {
     Text = "Daño múltiple    Penetrar defensa"
@@ -499,7 +556,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15573_Title = {Text = "Aurita"},
   AwakerConfig_15573_VoiceActor = {
-    Text = "Yukari Tamura"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15574_Age = {Text = "7 de marzo"},
   AwakerConfig_15574_AwakerIntroduction = {
@@ -522,7 +579,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15574_Title = {Text = "Tinct"},
   AwakerConfig_15574_VoiceActor = {
-    Text = "Mika Okamoto"
+    Text = "Okamoto Mika"
   },
   AwakerConfig_15575_Age = {Text = "8 de abril"},
   AwakerConfig_15575_AwakerIntroduction = {
@@ -545,7 +602,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15575_Title = {Text = "Faros"},
   AwakerConfig_15575_VoiceActor = {
-    Text = "Momoko Fujisaki"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15575_Weight = {Text = "?"},
   AwakerConfig_15576_Age = {
@@ -570,10 +627,12 @@ local Text_AwakerConfig = readonly({
     Text = "Sirve el pastel y la suave cama, tal vez así pueda escuchar a la gente con atención."
   },
   AwakerConfig_15576_Title = {Text = "Murphy"},
-  AwakerConfig_15576_VoiceActor = {Text = "Danaxi"},
+  AwakerConfig_15576_VoiceActor = {
+    Text = "Ouchi Akane"
+  },
   AwakerConfig_15577_Age = {Text = "7 de marzo"},
   AwakerConfig_15577_AwakerIntroduction = {
-    Text = "·Exaltar puede proporcionar Resistencia a la muerte permanente a tu equipo.\n·Al activar la Resistencia a la muerte, tanto la DEF como la Cicatrización se mejorarán.\n·Despertar y las Tarjetas de comando pueden obtener una gran cantidad de Contador y debilitar la <PowerIconKeywords:FUE> de los enemigos, lo que es ventajoso frente a múltiples enemigos y múltiples golpes.\n·En este nivel, Faint se unirá a la batalla a Nivel 50, con Nivel de habilidad 5 y Despertar Espiritual 3. Cada turno, ganará 30 de <EmbryoFusionIconKeywords:Fusión Embrionaria> y 10 de Aliemus. Los enemigos recibirán Mejorar en los dos primeros turnos."
+    Text = "Exaltar puede otorgar a todo tu equipo Resistencia a la muerte permanente. Una vez que se activa la Resistencia a la muerte, sus habilidades defensivas y de curación mejoran.\nTanto Despertar como las Tarjetas de comando pueden obtener una cantidad significativa de Contrataque y reducir la <PowerIconKeywords:FUE> de los enemigos, lo que te da ventaja contra grupos de enemigos y ataques de múltiples golpes.\nEn esta fase, llevarás al combate a Faint al Nivel 50, Nivel de habilidad 5 y Despertar Espiritual 3. Cada turno, obtendrá 30 de <EmbryoFusionIconKeywords:Fusión Embrionaria> y 10 de Alienación. Los enemigos recibirán Refuerzo en los primeros dos turnos."
   },
   AwakerConfig_15577_Characteristic = {
     Text = "Resistencia a la muerte    Robar fuerza"
@@ -619,7 +678,7 @@ local Text_AwakerConfig = readonly({
     Text = "Hasta la oscuridad en la memoria puede atraer esa terrible maldición"
   },
   AwakerConfig_15579_Title = {Text = "Winkle"},
-  AwakerConfig_15579_VoiceActor = {Text = "Nanase Rin"},
+  AwakerConfig_15579_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15580_Age = {
     Text = "7 de diciembre"
   },
@@ -639,9 +698,7 @@ local Text_AwakerConfig = readonly({
     Text = "El lirio de agua no florecido ha regresado al abrazo del mar"
   },
   AwakerConfig_15580_Title = {Text = "Nymphaea"},
-  AwakerConfig_15580_VoiceActor = {
-    Text = "Higashikai Ryu"
-  },
+  AwakerConfig_15580_VoiceActor = {Text = "Shoji Ayu"},
   AwakerConfig_15581_Age = {
     Text = "15 de junio"
   },
@@ -661,9 +718,7 @@ local Text_AwakerConfig = readonly({
     Text = "\"¿Mamá, dónde estás?\""
   },
   AwakerConfig_15581_Title = {Text = "Lily"},
-  AwakerConfig_15581_VoiceActor = {
-    Text = "Flor de Shenghui"
-  },
+  AwakerConfig_15581_VoiceActor = {Text = "Mori Erika"},
   AwakerConfig_15582_Age = {Text = "2 de julio"},
   AwakerConfig_15582_AwakerIntroduction = {
     Text = "·Las tarjetas de comando tienen un efecto único de <O07CardKeyWord:Ritual>, que se transformará en <O07CardKeyWord2:\"Sacramento\"> para reforzar las tarjetas de comando. \n ·Usar la explosión de locura no solo permite obtener más <O07CardKeyWord2:\"Sacramento\">, sino que también proporciona diferentes efectos según la postura de tentáculo. \n ·Tres activaciones espirituales se juegan gradualmente, cada una con habilidades diferentes, y al final se puede obtener de manera continua la poderosa carta de bonificación \"Fantasma del Reino Divino\". \n ·En este nivel, se llevará a cabo la batalla con Miryam y Aurita de nivel 50, nivel de habilidad 5, y despertar espiritual 3, con un tamaño máximo de mano +2. Miryam comienza con 35 puntos de locura y obtiene 20 puntos de locura por turno."
@@ -682,7 +737,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15582_Title = {Text = "Miryam"},
   AwakerConfig_15582_VoiceActor = {
-    Text = "Hitomi Kitazaki"
+    Text = "Kitazaki Hitomi"
   },
   AwakerConfig_15583_Age = {
     Text = "14 de febrero"
@@ -703,7 +758,9 @@ local Text_AwakerConfig = readonly({
     Text = "Cuidado, su tristeza es más dolorosa que las espinas de una rosa"
   },
   AwakerConfig_15583_Title = {Text = "Horla"},
-  AwakerConfig_15583_VoiceActor = {Text = "Yuki Kitsu"},
+  AwakerConfig_15583_VoiceActor = {
+    Text = "Tachibana Yuki"
+  },
   AwakerConfig_15584_Age = {
     Text = "9 de febrero"
   },
@@ -724,7 +781,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15584_Title = {Text = "Sorel"},
   AwakerConfig_15584_VoiceActor = {
-    Text = "Yukari Tamura"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15585_Age = {Text = "5 de mayo"},
   AwakerConfig_15585_Characteristic = {
@@ -743,9 +800,7 @@ local Text_AwakerConfig = readonly({
     Text = "\"No dejaré que nadie más se lastime.\""
   },
   AwakerConfig_15585_Title = {Text = "Ogier"},
-  AwakerConfig_15585_VoiceActor = {
-    Text = "Kanade Otoha"
-  },
+  AwakerConfig_15585_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15586_Age = {
     Text = "2 de noviembre"
   },
@@ -766,7 +821,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15586_Title = {Text = "Wanda"},
   AwakerConfig_15586_VoiceActor = {
-    Text = "Mariko Honda"
+    Text = "Honda Mariko"
   },
   AwakerConfig_15587_Age = {
     Text = "25 de diciembre"
@@ -810,7 +865,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15588_Title = {Text = "Alva"},
   AwakerConfig_15588_VoiceActor = {
-    Text = "Yukino Ninomiya"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15589_Age = {
     Text = "22 de diciembre"
@@ -829,16 +884,18 @@ local Text_AwakerConfig = readonly({
     Text = "Ella, como Madre divina, otorga bendición y protección a sus súbditos; su poder supremo puede transformar la vida de los enemigos en ofrendas a los dioses."
   },
   AwakerConfig_15589_Name = {
-    Text = "Murphy: fauxborn"
+    Text = "Dama de las profundidades del Origen"
   },
   AwakerConfig_15589_Painter = {Text = "Balabala"},
   AwakerConfig_15589_SummonSlogan = {
     Text = "Ella se dedicó a la ceremonia del nacimiento del dios, redimiendo las ilusiones eternas con carne y sangre."
   },
   AwakerConfig_15589_Title = {
-    Text = "Murphy: fauxborn"
+    Text = "Dama de las profundidades del Origen"
   },
-  AwakerConfig_15589_VoiceActor = {Text = "Kanae Mami"},
+  AwakerConfig_15589_VoiceActor = {
+    Text = "Noto Mamiko"
+  },
   AwakerConfig_15590_Age = {
     Text = "10 de octubre"
   },
@@ -859,7 +916,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15590_Title = {Text = "Daffodil"},
   AwakerConfig_15590_VoiceActor = {
-    Text = "Ami Kiyomizu"
+    Text = "Koshimizu Ami"
   },
   AwakerConfig_15591_Age = {
     Text = "27 de junio"
@@ -902,9 +959,7 @@ local Text_AwakerConfig = readonly({
     Text = "Además de ser suave y hermosa, la agudeza y agresividad también son parte del arte"
   },
   AwakerConfig_15592_Title = {Text = "Sanga"},
-  AwakerConfig_15592_VoiceActor = {
-    Text = "Kanade Otoha"
-  },
+  AwakerConfig_15592_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15593_Age = {Text = "1 de enero"},
   AwakerConfig_15593_AwakerIntroduction = {
     Text = "Genera <DerivativeCardKeywords_12:\"Impacto de enjambre\"> consumiendo aritmética en \"Los ratones se reúnen\". Cuanto más aritmética se consuma, más veces se inflige daño, lo que permite infligir un daño extremadamente alto acumulando aritmética en una sola jugada. \n·Después de jugar\"¡A por ellos! ¡Marrón!\", el daño de\"¡A por ellos! ¡Marrón!\"y <DerivativeCardKeywords_12:\"Impacto de enjambre\"> obtienen mejoras. \n·Exaltar y Activar pueden aumentar la probabilidad de crítico y el daño crítico de Jenkin, fortaleciendo aún más su capacidad de daño. \n·En este nivel, Jenkin de nivel 50, con habilidades de nivel 5 y Despertar Espiritual 3, participará en la batalla, obteniendo 1 carta de <DerivativeCardKeywords_4:\"Conocimiento\"> cada turno, y el enemigo recibirá un refuerzo en su primer turno."
@@ -946,7 +1001,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15594_Title = {Text = "Caecus"},
   AwakerConfig_15594_VoiceActor = {
-    Text = "Keigo Hoshino"
+    Text = "Hoshino Keigo"
   },
   AwakerConfig_15595_Age = {
     Text = "12 de diciembre"
@@ -984,7 +1039,7 @@ local Text_AwakerConfig = readonly({
     Text = "5 pies 9 pulgadas"
   },
   AwakerConfig_15596_Introduction = {
-    Text = "Dar a luz al Hijo del Árbol Sagrado activa múltiples veces el efecto devorador e imita las habilidades aliadas mediante el Ritual de la丰穰."
+    Text = "Da a luz a vástagos del Árbol Sagrado para permitir más activaciones de Devorar, mientras que su Ritual de la Abundancia produce copias de cartas de habilidad."
   },
   AwakerConfig_15596_Name = {Text = "Thais"},
   AwakerConfig_15596_Painter = {Text = "Balabala"},
@@ -1018,7 +1073,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15597_Title = {Text = "Leigh"},
   AwakerConfig_15597_VoiceActor = {
-    Text = "Honoka Kosaka"
+    Text = "Kosaka Honoka"
   },
   AwakerConfig_15598_Age = {Text = "4 de abril"},
   AwakerConfig_15598_AwakerIntroduction = {
@@ -1041,7 +1096,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15598_Title = {Text = "Uvhash"},
   AwakerConfig_15598_VoiceActor = {
-    Text = "Eion Morita"
+    Text = "Morita Kaito"
   },
   AwakerConfig_15599_Age = {Text = "30 de mayo"},
   AwakerConfig_15599_AwakerIntroduction = {
@@ -1060,7 +1115,9 @@ local Text_AwakerConfig = readonly({
     Text = "\"Guía el camino, Salvador del Oráculo, llévanos a un futuro sin sufrimiento.\""
   },
   AwakerConfig_15599_Title = {Text = "Salvador"},
-  AwakerConfig_15599_VoiceActor = {Text = "Daiten Nan"},
+  AwakerConfig_15599_VoiceActor = {
+    Text = "Kusunoki Taiten"
+  },
   AwakerConfig_15600_Age = {
     Text = "15 de abril"
   },
@@ -1085,7 +1142,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15600_Title = {Text = "Agrippa"},
   AwakerConfig_15600_VoiceActor = {
-    Text = "Asuna Ishikawa"
+    Text = "Ishikawa Anna"
   },
   AwakerConfig_15601_Age = {
     Text = "19 de julio"
@@ -1136,7 +1193,9 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15602_Title = {
     Text = "Doll: Infierno"
   },
-  AwakerConfig_15602_VoiceActor = {Text = "Yuya Kayo"},
+  AwakerConfig_15602_VoiceActor = {
+    Text = "Uotani Kayo"
+  },
   AwakerConfig_15603_Age = {
     Text = "29 de septiembre"
   },
@@ -1157,7 +1216,7 @@ local Text_AwakerConfig = readonly({
     Text = "Es la base de datos más grande de Missaga, la máquina de búsqueda más versátil"
   },
   AwakerConfig_15603_Title = {Text = "Erica"},
-  AwakerConfig_15603_VoiceActor = {Text = "Miki Miura"},
+  AwakerConfig_15603_VoiceActor = {Text = "Miura Saki"},
   AwakerConfig_15604_Age = {Text = "6 de junio"},
   AwakerConfig_15604_AwakerIntroduction = {
     Text = "·La explosión de alienación y las habilidades tienen un componente aleatorio; cuanto mejor sea la suerte, mayores serán las recompensas. \n·Al activar, se puede obtener o elegir mejorar la\"herencia del Caos\". \n·En este nivel, lucharán Ryker y Lotan, ambos de nivel 50, habilidad nivel 5, y Despertar Espiritual 3. Ryker tiene un bono del 25% a la probabilidad de crítico y todas las reliquias de\"herencia del Caos\"más un conjunto adicional de cartas; los enemigos reciben un refuerzo temporal en el primer turno."
@@ -1228,7 +1287,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_54117_Title = {Text = "Hameln"},
   AwakerConfig_54117_VoiceActor = {
-    Text = "Ichino Miyagami"
+    Text = "Nomiya Kazunori"
   },
   AwakerConfig_77911_Age = {Text = "?"},
   AwakerConfig_77911_Gender = {Text = "Mujer"},
@@ -1258,9 +1317,7 @@ local Text_AwakerConfig = readonly({
     Text = "Ella es el sol que nunca se pone, Él traerá la muerte igualitaria."
   },
   AwakerConfig_77913_Title = {Text = "Katie Gula"},
-  AwakerConfig_77913_VoiceActor = {
-    Text = "plumas de ave Yohao"
-  },
+  AwakerConfig_77913_VoiceActor = {Text = "Toba Yuko"},
   AwakerConfig_77914_Age = {Text = "?"},
   AwakerConfig_77914_Gender = {Text = "Mujer"},
   AwakerConfig_77914_Gi = {Text = "?"},
@@ -1278,7 +1335,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77917_Gender = {Text = "Hombre"},
   AwakerConfig_77917_Introduction = {
-    Text = "Utiliza el poder del resplandor sagrado para mejorar periódicamente los efectos de las cartas, y usa la autoridad del divus para juzgar todos los males oscuros."
+    Text = "Mejora periódicamente los efectos de las cartas usando la Luz Radiante de Pollux. La autoridad del Hijo Santo puede juzgar todos los males oscuros."
   },
   AwakerConfig_77917_Name = {Text = "Pollux"},
   AwakerConfig_77917_Painter = {Text = "Balabala"},
@@ -1287,7 +1344,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77917_Title = {Text = "Pollux"},
   AwakerConfig_77917_VoiceActor = {
-    Text = "Mitsuhiro Arisawa"
+    Text = "Aizawa Mitsuaki"
   },
   AwakerConfig_77918_Age = {Text = "24–May"},
   AwakerConfig_77918_AwakerIntroduction = {
@@ -1304,7 +1361,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77918_Title = {Text = "Arachne"},
   AwakerConfig_77918_VoiceActor = {
-    Text = "Ōnishi Saori"
+    Text = "Onishi Saori"
   },
   AwakerConfig_77921_Age = {Text = "27-Apr"},
   AwakerConfig_77921_AwakerIntroduction = {
@@ -1442,19 +1499,6 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77928_Title = {Text = "Aphogmon"},
   AwakerConfig_77928_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77928_Weight = {Text = "?"},
-  AwakerConfig_78754_Age = {Text = "?"},
-  AwakerConfig_78754_Gender = {Text = "Mujer"},
-  AwakerConfig_78754_Gi = {Text = "?"},
-  AwakerConfig_78754_Height = {Text = "?"},
-  AwakerConfig_78754_Name = {
-    Text = "El Señor Durmiente de Origen"
-  },
-  AwakerConfig_78754_Painter = {Text = "Balabala"},
-  AwakerConfig_78754_Title = {
-    Text = "El Señor Durmiente de Origen"
-  },
-  AwakerConfig_78754_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_78754_Weight = {Text = "?"},
   AwakerConfig_78840_Age = {Text = "?"},
   AwakerConfig_78840_Characteristic = {
     Text = "Buscar carta    Daño múltiple"
@@ -1491,13 +1535,14 @@ local Text_AwakerConfig = readonly({
     Text = "Yamamoto Ai"
   },
   AwakerConfig_78841_Weight = {Text = "?"},
-  AwakerConfig_94450_Age = {Text = "?"},
+  AwakerConfig_94450_Age = {
+    Text = "28 de noviembre"
+  },
   AwakerConfig_94450_AwakerIntroduction = {
     Text = "·La animada chica que empuña una hacha de guerra se transforma en una guerrera frenética en la batalla, capaz de desatar un poder de combate aún mayor en la adversidad. \n · Al luchar en colaboración con sus compañeros, puede estimular enormemente la intención de batalla de Mouchette, y su ofensiva se volverá más feroz a medida que use golpes. \n · En este nivel, se llevará a Mouchette de nivel 50, con nivel de habilidad 5 y Despertar Espiritual 3. Al comenzar el turno, obtiene 50 puntos de alienación, roba 3 cartas y obtiene 3 puntos de aritmética."
   },
   AwakerConfig_94450_Gender = {Text = "Mujer"},
   AwakerConfig_94450_Gi = {Text = "?"},
-  AwakerConfig_94450_Height = {Text = "?"},
   AwakerConfig_94450_Introduction = {
     Text = "La animada chica que empuña un hacha gigante se transforma en una guerrera frenética en la batalla, capaz de desatar un poder de combate aún mayor en la adversidad."
   },
@@ -1508,27 +1553,9 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_94450_Title = {Text = "Mouchette"},
   AwakerConfig_94450_VoiceActor = {
-    Text = "Yamada Maruna"
+    Text = "Hasegawa Ikumi"
   },
-  AwakerConfig_94450_Weight = {Text = "?"},
-  AwakerConfig_94451_Age = {Text = "5 de mayo"},
-  AwakerConfig_94451_AwakerIntroduction = {
-    Text = "·Un caballero que murió lleno de rencor, en cuyo interior aún hierve un lodo negro incontrolable, que lucha por aquello que ha encontrado de nuevo y que merece ser protegido.\n·A medida que la \"Marea Oscura\" se acumula, el daño aumenta considerablemente, aunque también se incrementa la carga que soporta; en el momento decisivo, convertirá toda la \"Marea Oscura\" en fuerza protectora.\n·En este nivel, Ogier·Juramentado Oscuro entrará en combate con Nivel 50, nivel de habilidad 5 y Despertar Espiritual 3. Al inicio del turno, roba 3 cartas, obtiene 3 puntos de Aritmética y todos los Despertados obtienen 20 de Alienación."
-  },
-  AwakerConfig_94451_Gender = {Text = "Hombre"},
-  AwakerConfig_94451_Height = {Text = "?"},
-  AwakerConfig_94451_Introduction = {
-    Text = "Un caballero que lo perdió todo; cuando cargó con todos los pecados, renovó su juramento de guardián."
-  },
-  AwakerConfig_94451_Name = {
-    Text = "Origen: Ogier"
-  },
-  AwakerConfig_94451_Painter = {Text = "Balabala"},
-  AwakerConfig_94451_Title = {
-    Text = "Origen·Ogier"
-  },
-  AwakerConfig_94451_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_94451_Weight = {Text = "?"},
+  AwakerConfig_94450_Weight = {Text = "99 lbs"},
   AwakerConfig_95786_Age = {
     Text = "20 de noviembre"
   },
@@ -1546,7 +1573,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_95786_Title = {Text = "Doresain"},
   AwakerConfig_95786_VoiceActor = {
-    Text = "Takeda Kaito"
+    Text = "Koyasu Takehito"
   }
 })
 return Text_AwakerConfig

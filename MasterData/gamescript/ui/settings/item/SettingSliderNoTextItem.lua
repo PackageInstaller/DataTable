@@ -12,8 +12,7 @@ function SettingSliderNoTextItem:OnBind(binder)
   local model = binder:createModel(SettingContentItemModel, self.data)
   self.model = model
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, model.titleText
+    return LT.Text(model.titleText)
   end)
   local machineLevel = SettingManager.Instance.machineLevel
   local levelMap = {
@@ -36,8 +35,7 @@ function SettingSliderNoTextItem:OnBind(binder)
     if DT.CommonID[showText] then
       showText = DT.CommonID[showText].Desc
     end
-    do return LT.Text end
-    return LT.Text, showText
+    return LT.Text(showText)
   end)
   binder:BindToImage(self.ui.Fill, function()
     return sliderColorMap[machineLevel]

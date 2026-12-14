@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:高级回声>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "打出后使所有敌人失去 [Arg1] 点临时<PowerIconKeywords:力量>。"
+    Text = "打出后使所有敌人失去 [Arg1] 点临时<ExhaustionIconKeywords:力量>。"
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:衰竭>"
@@ -153,7 +153,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:虚弱>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "打出后使所有敌人失去 [Arg1] 点临时<PowerIconKeywords:力量>。"
+    Text = "打出后使所有敌人失去 [Arg1] 点临时<ExhaustionIconKeywords:力量>。"
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:高级衰竭>"
@@ -249,7 +249,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:欢愉之理>"
   },
   EnchantConfig_59531_Desc = {
-    Text = "打出后抽 2 张牌，它们算力消耗降低刻印卡牌实际消耗算力，每场战斗仅生效 1 次。"
+    Text = "打出后抽 2 张牌，它们算力消耗降低等同于刻印卡牌实际消耗的算力，每场战斗仅生效 1 次。"
   },
   EnchantConfig_59531_Name = {
     Text = "<OrangeQuality:智识之理>"
@@ -267,7 +267,7 @@ local Text_EnchantConfig = readonly({
     Text = "<RedQuality:高级欢愉之理>"
   },
   EnchantConfig_67416_Desc = {
-    Text = "打出后抽 4 张牌，它们算力消耗降低刻印卡牌实际消耗算力，每场战斗仅生效 1 次。"
+    Text = "打出后抽 4 张牌，它们算力消耗降低等同于刻印卡牌实际消耗的算力，每场战斗仅生效 1 次。"
   },
   EnchantConfig_67416_Name = {
     Text = "<RedQuality:高级智识之理>"

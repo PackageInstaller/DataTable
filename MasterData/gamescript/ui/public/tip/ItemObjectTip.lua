@@ -128,8 +128,7 @@ function ItemObjectTip:OnBind(binder)
       end
       binder:SetText(self.ui.Text_Count, LT.Textf("Shop_Now_Num_Goods_Str", nVal))
     end, function()
-      do return end
-      return PlayerDataUtils.GetEnergy, nil
+      return PlayerDataUtils.GetEnergy()
     end)
     self.restoreLeftTime = PlayerDataUtils.GetEnergyRestoreLeftTime()
     self:SetEnergyCounterText()

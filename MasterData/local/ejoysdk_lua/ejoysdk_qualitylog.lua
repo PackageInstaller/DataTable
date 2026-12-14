@@ -505,16 +505,14 @@ function M.make_log_http_callback(url, is_post, params, cb, start_clock, is_apm_
       if is_apm_collect then
         log_to_apus(url, resp, start_clock, is_post)
       end
-      do return cb end
-      return cb, resp, resp, start_clock, is_post
+      return cb(resp)
     end
   elseif is_apm_collect then
     M.init()
     
     function cb_inner(resp)
       log_to_apus(url, resp, start_clock, is_post)
-      do return cb end
-      return cb, resp, resp, start_clock, is_post
+      return cb(resp)
     end
   end
   return cb_inner

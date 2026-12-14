@@ -14,12 +14,10 @@ function SocialPveRecordItem:OnBind(binder)
   end
   binder:LoadAllLangFont(self.ui.Text_BattleType)
   binder:BindToVisible(self.ui.Image_Victory_Str, function()
-    do return self.IsWin end
-    return self.IsWin, self
+    return self:IsWin()
   end)
   binder:BindToVisible(self.ui.Image_Fail_Str, function()
-    do return self.IsFail end
-    return self.IsFail, self
+    return self:IsFail()
   end)
   binder:BindToText(self.ui.Text_BattleType, function()
     return self.facade.name
@@ -76,8 +74,7 @@ function SocialPveRecordItem:IsFail()
 end
 
 function SocialPveRecordItem:GetPlayerName()
-  do return end
-  return PlayerDataUtils.GetName
+  return PlayerDataUtils.GetName()
 end
 
 function SocialPveRecordItem:BindPlayerHeadIcon()

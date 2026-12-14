@@ -12,22 +12,18 @@ function GmAccountJsonRenamePanel:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Cancel, System.fn(self, self.OnClose), function()
     return CommonDefine.BtnType.Unclickable
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalCancelButton"
+    return LT.Text("UniversalCancelButton")
   end)
   binder:BindZ1Button(self.ui.Btn_Confirm, System.fn(self, self.OnConfirm), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalConfirmButton"
+    return LT.Text("UniversalConfirmButton")
   end)
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, "请输入账号数据文件名"
+    return LT.Text("请输入账号数据文件名")
   end)
   binder:BindToText(self.ui.Text_Old_Name, function()
-    do return LT.Text end
-    return LT.Text, "中文无法识别，请输入英文文件名"
+    return LT.Text("中文无法识别，请输入英文文件名")
   end)
 end
 

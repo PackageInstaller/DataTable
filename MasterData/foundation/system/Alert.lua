@@ -16,8 +16,7 @@ end
 
 function Alert.ShowStr(str, cancelFunc, confirmFunc, title)
   if DT.TipsType[str] then
-    do return Alert.Show, str, cancelFunc, confirmFunc end
-    return Alert.Show, str, cancelFunc, confirmFunc, title, nil, nil
+    return Alert.Show(str, cancelFunc, confirmFunc, title)
   end
   if not confirmFunc or not cancelFunc then
     UIManager.Instance:Reopen(Urls.PopMsgPanel, str)
@@ -29,8 +28,7 @@ end
 
 function Alert.ShowStrForErrCode(str, cancelFunc, confirmFunc, title)
   if DT.TipsType[str] then
-    do return Alert.Show, str, cancelFunc, confirmFunc end
-    return Alert.Show, str, cancelFunc, confirmFunc, title, nil, nil
+    return Alert.Show(str, cancelFunc, confirmFunc, title)
   end
   if not confirmFunc and not cancelFunc then
     UIManager.Instance:Reopen(Urls.PopMsgPanel, str)
@@ -241,8 +239,7 @@ function Alert.ShowToolTips(tipTid, root, title, desc, ownText)
     desc = desc,
     ownText = ownText
   }
-  do return UIManager.Instance.Reopen, UIManager.Instance, panel, data end
-  return UIManager.Instance.Reopen, UIManager.Instance, panel, data, root
+  return UIManager.Instance:Reopen(panel, data, root)
 end
 
 function Alert.ShowToolTipsByData(data, root)

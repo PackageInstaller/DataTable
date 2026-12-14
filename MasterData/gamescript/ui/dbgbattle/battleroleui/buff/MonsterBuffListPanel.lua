@@ -19,8 +19,7 @@ function MonsterBuffListPanel:OnBind(binder)
   binder:LoadAllLangFont(self.ui.Text_Skill_Name)
   binder:LoadAllLangFont(self.ui.Text_Monster_Desc)
   binder:BindToText(self.ui.Text_Monster_Name, function()
-    do return LT.Text, bg.battleDataCenter:GetRoleName(self.role.uid) end
-    return LT.Text, bg.battleDataCenter:GetRoleName(self.role.uid)
+    return LT.Text(bg.battleDataCenter:GetRoleName(self.role.uid))
   end)
   binder:BindToText(self.ui.Text_Monster_Lv, function()
     return "Lv." .. bg.battleDataCenter:GetRoleLevel(self.role.uid)
@@ -38,8 +37,7 @@ function MonsterBuffListPanel:OnBind(binder)
     if not self.skill then
       return ""
     end
-    do return SkillUtils.GetAwakerSkillDesc, self.roleDataModel, self.skill.ID, 1 end
-    return SkillUtils.GetAwakerSkillDesc, self.roleDataModel, self.skill.ID, 1, self.intentInfo.descArgs
+    return SkillUtils.GetAwakerSkillDesc(self.roleDataModel, self.skill.ID, 1, self.intentInfo.descArgs)
   end, nil, nil, {
     lockParentNode = self.ui.Node_Keyword_Tips_Pos
   })
@@ -49,8 +47,7 @@ function MonsterBuffListPanel:OnBind(binder)
     if not self.skill then
       return ""
     end
-    do return SkillUtils.GetAwakerSkillDesc, self.roleDataModel, self.skill.ID, 1 end
-    return SkillUtils.GetAwakerSkillDesc, self.roleDataModel, self.skill.ID, 1, self.intentInfo.descArgs
+    return SkillUtils.GetAwakerSkillDesc(self.roleDataModel, self.skill.ID, 1, self.intentInfo.descArgs)
   end, nil, nil, {
     lockParentNode = self.ui.Node_Keyword_Tips_Pos
   })
@@ -62,12 +59,15 @@ function MonsterBuffListPanel:OnBind(binder)
     if not CopyDataUtils.HasMonsterTypeName(monsterTid) then
       return ""
     end
-    do return CopyDataUtils.GetMonsterTypeName end
-    return CopyDataUtils.GetMonsterTypeName, monsterTid
+    return CopyDataUtils.GetMonsterTypeName(monsterTid)
   end)
   binder:BindToImage(self.ui.Image_Monster_Icon, function()
-    return self.monsterConfig.MiniIcon
+    if self.roleDataModel and self.roleDataModel.GetMiniIcon then
+      return self.roleDataModel:GetMiniIcon()
+    end
+    return self.monsterConfig and self.monsterConfig.MiniIcon
   end)
+  bg.battleRender.eventMgr:RegisterEvent(BattleRenderEvent.MonsterChangeMiniIcon, self.OnMonsterChangeMiniIcon, self)
   binder:BindToImage(self.ui.Image_Monster_Label, function()
     if self.monsterConfig.MonsterClass == CommonDefine.MonsterClass.Elite then
       return "UIResources/AtlasSource/UI_Battle_Image/UI_Buff_Tips_JingYing.png"
@@ -134,8 +134,7 @@ function MonsterBuffListPanel:BindMonterTags()
     local height = UIUtils.FillContainerToWidth(parent.sizeDelta.x, childList, gapx, gapy, 20, 0)
     CS.Framework.TransformUtil.SetHeight(parent, height)
   end, function()
-    do return CopyDataUtils.GetMonsterTagList end
-    return CopyDataUtils.GetMonsterTagList, self.monsterConfig.ID
+    return CopyDataUtils.GetMonsterTagList(self.monsterConfig.ID)
   end)
 end
 
@@ -145,8 +144,26 @@ function MonsterBuffListPanel:GetSkillName()
   end
   local _, potencyLevel = BattleSkillUtils.GetBreakAndPotencyLevel(self.roleDataModel)
   local breakSkillLevel = BattleSkillUtils.GetBreakSkillLevel(self.roleDataModel)
-  do return BattleSkillUtils.GetSkillName, self.skill, breakSkillLevel end
-  return BattleSkillUtils.GetSkillName, self.skill, breakSkillLevel, potencyLevel
+  return BattleSkillUtils.GetSkillName(self.skill, breakSkillLevel, potencyLevel)
+end
+
+function MonsterBuffListPanel:OnMonsterChangeMiniIcon(data)
+  if not self.role or data.uid ~= self.role.uid then
+    return
+  end
+  if self.roleDataModel and self.roleDataModel.SetShowMiniIcon then
+    self.roleDataModel:SetShowMiniIcon(data.miniIcon)
+  end
+  if self.binder and self.ui and self.ui.Image_Monster_Icon then
+    self.binder:SetImage(self.ui.Image_Monster_Icon, data.miniIcon)
+  end
+end
+
+function MonsterBuffListPanel:OnUnbind()
+  if bg.battleRender and bg.battleRender.eventMgr then
+    bg.battleRender.eventMgr:UnregisterAllEventsByTarget(self)
+  end
+  Super.OnUnbind(self)
 end
 
 function MonsterBuffListPanel:Close()

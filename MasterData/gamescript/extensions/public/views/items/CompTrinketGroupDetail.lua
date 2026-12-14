@@ -81,8 +81,7 @@ function CompTrinketGroupDetail:_InitTrinketImages()
 end
 
 function CompTrinketGroupDetail:_GetActiveTrinketAttrs(trinketDataMap)
-  do return AwakerTrinketDataUtils.GetAttrsByTrinketDataMap, trinketDataMap end
-  return AwakerTrinketDataUtils.GetAttrsByTrinketDataMap, trinketDataMap, CommonDefine.AttrShowType.TrinketShow
+  return AwakerTrinketDataUtils.GetAttrsByTrinketDataMap(trinketDataMap, CommonDefine.AttrShowType.TrinketShow)
 end
 
 function CompTrinketGroupDetail:_InitTrinketProgress()

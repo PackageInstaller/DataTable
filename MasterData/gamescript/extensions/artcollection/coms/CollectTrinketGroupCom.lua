@@ -76,8 +76,7 @@ function CollectTrinketGroupCom:_FillTrinketCell(cellGO, index)
     if not isUnlock then
       return false
     end
-    do return RedPointDataUtils.IsShowCollectionItem end
-    return RedPointDataUtils.IsShowCollectionItem, collectTid
+    return RedPointDataUtils.IsShowCollectionItem(collectTid)
   end)
   self:AddButtonClickListener(cellUI.uiNode, function()
     if not isUnlock then

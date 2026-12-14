@@ -29,8 +29,7 @@ function TaskHomeAchievementView:_BindTaskView()
     end
     return #self.taskList
   end, function(view, index)
-    do return self._TaskCellAtIndex, self, view end
-    return self._TaskCellAtIndex, self, view, index
+    return self:_TaskCellAtIndex(view, index)
   end, function()
     return 926, 150
   end)
@@ -105,8 +104,7 @@ function TaskHomeAchievementView:_RefreshToggleGroup()
     local name = LT.Text(DT.CommonID[val].Desc)
     
     local function redDotFunc()
-      do return TaskHomeAchievementModel.Instance.GetTaskRedDotStatusByType, TaskHomeAchievementModel.Instance end
-      return TaskHomeAchievementModel.Instance.GetTaskRedDotStatusByType, TaskHomeAchievementModel.Instance, val
+      return TaskHomeAchievementModel.Instance:GetTaskRedDotStatusByType(val)
     end
     
     self:SetText(uiRes.Text_Toggle_Normal, name)

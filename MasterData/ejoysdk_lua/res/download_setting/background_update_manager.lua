@@ -98,8 +98,7 @@ end
 
 function M.get_task_info_from_cache()
   local task_detail_cache = task_progress_cache_key_store:get() or {}
-  do return EU.deepcopy end
-  return EU.deepcopy, task_detail_cache
+  return EU.deepcopy(task_detail_cache)
 end
 
 function M.serialize_task_id(task_type, card_id)
@@ -379,13 +378,11 @@ function M.clear_install_btn_red_dot(task_id, version_name)
 end
 
 function M.get_download_btn_red_dot_table()
-  do return M.get_red_dot_table end
-  return M.get_red_dot_table, M.REDDOT_BTN_TYPE.DONWLOAD_RED_DOT
+  return M.get_red_dot_table(M.REDDOT_BTN_TYPE.DONWLOAD_RED_DOT)
 end
 
 function M.get_install_btn_red_dot_table()
-  do return M.get_red_dot_table end
-  return M.get_red_dot_table, M.REDDOT_BTN_TYPE.INSTALL_RED_DOT
+  return M.get_red_dot_table(M.REDDOT_BTN_TYPE.INSTALL_RED_DOT)
 end
 
 function M.get_open_background_download_rewards(cb)

@@ -9,8 +9,7 @@ end
 
 function CardRuneTypeComponent:OnBind(binder)
   binder:BindToImage(self.ui.Image_Rune, function()
-    do return BattleSkillUtils.GetCardEnchantSmallIcon, self.runeTid end
-    return BattleSkillUtils.GetCardEnchantSmallIcon, self.runeTid, self.cardUid
+    return BattleSkillUtils.GetCardEnchantSmallIcon(self.runeTid, self.cardUid)
   end)
   binder:BindToRaw(function(childBinder, isGray)
     local imageComp = self.ui.Image_Rune:GetComponent(typeof(CS.UnityEngine.UI.Image))

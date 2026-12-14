@@ -10,8 +10,7 @@ function M.CreateState(type, ...)
     Logger.Debug("============找不到stateType===========")
     return nil
   end
-  do return require(M[type]), ... end
-  return require(M[type]), ...
+  return require(M[type])(...)
 end
 
 return M

@@ -2,8 +2,7 @@ local MathUtils = System.NewClass("MathUtils")
 
 function MathUtils.CalcSignedAngle(angle, dir)
   if dir >= 0 then
-    do return MathUtils.RoundAngle360 end
-    return MathUtils.RoundAngle360, angle
+    return MathUtils.RoundAngle360(angle)
   end
   return MathUtils.RoundAngle360(angle) - 360
 end
@@ -49,13 +48,11 @@ function MathUtils.GetIntPart(num)
 end
 
 function MathUtils.Distance(x1, y1, x2, y2)
-  do return math.sqrt end
-  return math.sqrt, (x2 - x1) ^ 2 + (y2 - y1) ^ 2, (y2 - y1) ^ 2
+  return math.sqrt((x2 - x1) ^ 2 + (y2 - y1) ^ 2)
 end
 
 function MathUtils.Distance3(x1, x2, y1, y2, z1, z2)
-  do return math.sqrt end
-  return math.sqrt, (x2 - x1) * (x2 - x1) + (y2 - y1) * (y2 - y1) + (z2 - z1) * (z2 - z1), (z2 - z1) * (z2 - z1), z2 - z1
+  return math.sqrt((x2 - x1) * (x2 - x1) + (y2 - y1) * (y2 - y1) + (z2 - z1) * (z2 - z1))
 end
 
 function MathUtils.Distance3Sqr(x1, x2, y1, y2, z1, z2)
@@ -64,8 +61,7 @@ end
 
 function MathUtils.DistancePoint3(point1, point2)
   local p1, p2 = point1, point2
-  do return math.sqrt end
-  return math.sqrt, (p1.x - p2.x) ^ 2 + (p1.y - p2.y) ^ 2 + (p1.z - p2.z) ^ 2, (p1.z - p2.z) ^ 2, p2.z
+  return math.sqrt((p1.x - p2.x) ^ 2 + (p1.y - p2.y) ^ 2 + (p1.z - p2.z) ^ 2)
 end
 
 function MathUtils.DistancePoint3Square(point1, point2)
@@ -145,8 +141,7 @@ end
 
 function MathUtils.Round(num, decimals)
   if not decimals or 0 == decimals then
-    do return math.floor end
-    return math.floor, num + 0.5, nil
+    return math.floor(num + 0.5)
   end
   local factor = 10 ^ decimals
   return math.floor(num * factor + 0.5) / factor

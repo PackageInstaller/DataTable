@@ -384,8 +384,7 @@ function SceneMgr:_CreateSceneObj(sceneType)
   local modulePath = string.format("GameScript.Managers.Scene.SceneState.%s", s_MapSceneType2Module[sceneType])
   self._preSceneType = self._sceneType
   self._sceneType = sceneType
-  do return require end
-  return require, modulePath
+  return require(modulePath)
 end
 
 return SceneMgr

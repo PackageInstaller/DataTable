@@ -168,8 +168,7 @@ end
 
 function ResCache:_GetResObject()
   if self.createFunc then
-    do return end
-    return self.createFunc, nil, nil, nil
+    return self.createFunc()
   end
   local resObject
   if self.freeResGameObjects then

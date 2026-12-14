@@ -33,8 +33,7 @@ function MainSceneBtnItem:OnBind(binder)
   if self.modeleName and self.modeleName == "Awakers" then
     self.ui.Com_RedDot:SetActive(true)
     binder:BindComponent(RedDotComponent(self.ui.Com_RedDot, nil, nil, function()
-      do return end
-      return RedPointDataUtils.ShowMainAwaker, nil
+      return RedPointDataUtils.ShowMainAwaker()
     end))
   end
   if self.modeleName and self.modeleName == "Infrastruture" then

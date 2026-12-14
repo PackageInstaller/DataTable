@@ -109,13 +109,11 @@ function BattleAwakerClient:Tick(deltaTime)
 end
 
 function BattleAwakerClient:GetManualRootHP()
-  do return self.spineComp.GetManualRootHP end
-  return self.spineComp.GetManualRootHP, self.spineComp
+  return self.spineComp:GetManualRootHP()
 end
 
 function BattleAwakerClient:GetManualRootIntention(phaseIndex)
-  do return self.spineComp.GetManualRootIntention, self.spineComp end
-  return self.spineComp.GetManualRootIntention, self.spineComp, phaseIndex
+  return self.spineComp:GetManualRootIntention(phaseIndex)
 end
 
 function BattleAwakerClient:RegisterEvents()
@@ -150,8 +148,7 @@ function BattleAwakerClient:OnTimelineLoop(data)
 end
 
 function BattleAwakerClient:GetName()
-  do return LT.Text end
-  return LT.Text, self.configData.Name
+  return LT.Text(self.configData.Name)
 end
 
 function BattleAwakerClient:MoveForward(castAnimation)
@@ -260,19 +257,28 @@ function BattleAwakerClient:_MoveBack(castAnimation)
   self.movingState = rc.AwakerMovingState.StepBack
   self.idleTime = bg.battleRender.renderTime + bc.AwakerStepBackDuration
   bg.battleScene:CancelActiveAwaker(self)
-  local moveBackAwaiter = Awaiter.Dispatch("AwakerMoveBack" .. self.uid, bc.AwakerStepBackDuration)
+  self.moveBackAwaiter = Awaiter.Dispatch("AwakerMoveBack" .. self.uid, bc.AwakerStepBackDuration)
   self.moveTweener = self.rootNode.transform:DOMove(self:GetSpawnPosition(), bc.AwakerStepBackDuration):OnComplete(function()
     self.movingState = rc.AwakerMovingState.Idle
     self.moveTweener = nil
     self.attackComplete = true
     self:SetFollowSfxVisible(true)
-    moveBackAwaiter:SetCompleted()
+    local moveBackAwaiter = self.moveBackAwaiter
+    self.moveBackAwaiter = nil
+    if moveBackAwaiter then
+      moveBackAwaiter:SetCompleted()
+    end
+    self:_TryPlayTargetMarkAfterMoveBack()
   end)
   if castAnimation ~= bc.ArriveAnimation and self:IsHaveAnim(bc.BattleSpineAnimEnum.MoveBack) then
+    self._moveBackAnimPlaying = true
     self.spineComp:PlayAnim(bc.BattleSpineAnimEnum.MoveBack, false, function()
+      self._moveBackAnimPlaying = nil
       self:ChangeFsmState(bc.AwakerFsmState.Idle)
+      self:_TryPlayTargetMarkAfterMoveBack()
     end)
   else
+    self._moveBackAnimPlaying = nil
     self:ChangeFsmState(bc.AwakerFsmState.Idle)
   end
 end
@@ -370,13 +376,11 @@ function BattleAwakerClient:ChangeAnimIdx(animIdx)
 end
 
 function BattleAwakerClient:GetBindings()
-  do return self.spineComp.GetBindings end
-  return self.spineComp.GetBindings, self.spineComp
+  return self.spineComp:GetBindings()
 end
 
 function BattleAwakerClient:SpineNameMatch(prefabName)
-  do return self.spineComp.SpineNameMatch, self.spineComp end
-  return self.spineComp.SpineNameMatch, self.spineComp, prefabName
+  return self.spineComp:SpineNameMatch(prefabName)
 end
 
 function BattleAwakerClient:SetHidingState(state)
@@ -408,6 +412,11 @@ function BattleAwakerClient:ClearTimeline()
 end
 
 function BattleAwakerClient:Dispose()
+  self.isDisposed = true
+  if bg.battleRender and bg.battleRender.eventMgr then
+    self:UnregisterEvents()
+  end
+  self:_ClearPendingTargetMarkTimeline()
   Super.Dispose(self)
   if self.beHitTimelinePlayer then
     self.beHitTimelinePlayer:Dispose()
@@ -438,8 +447,11 @@ function BattleAwakerClient:Dispose()
   if self.tombstoneComp then
     self.tombstoneComp:Dispose()
   end
-  DOTween.Kill(self.rootNode.transform)
-  CS.UnityEngine.GameObject.Destroy(self.rootNode)
+  if self.rootNode and not IsNil(self.rootNode) then
+    DOTween.Kill(self.rootNode.transform)
+    CS.UnityEngine.GameObject.Destroy(self.rootNode)
+  end
+  self.rootNode = nil
   self:ClearTimeline()
   if nil ~= self.collider then
     BattleAwakerClient.ColliderToAwaker[self.collider] = nil
@@ -480,16 +492,14 @@ end
 
 function BattleAwakerClient:GetTentacleHitPos()
   if self.spineComp then
-    do return self.spineComp.GetTentacleHitPos end
-    return self.spineComp.GetTentacleHitPos, self.spineComp
+    return self.spineComp:GetTentacleHitPos()
   end
   return self.rootNode.transform.position
 end
 
 function BattleAwakerClient:GetFootPos()
   if self.spineComp then
-    do return self.spineComp.GetFootPosition end
-    return self.spineComp.GetFootPosition, self.spineComp
+    return self.spineComp:GetFootPosition()
   end
   return self.rootNode.transform.position
 end
@@ -508,8 +518,7 @@ function BattleAwakerClient:GetSpawnPosition()
   local pos = self.spawnPoint.position
   if self.configData.Offset then
     local offset = self.configData.Offset
-    do return Vector3, pos.x + (offset[1] or 0), pos.y + (offset[2] or 0) end
-    return Vector3, pos.x + (offset[1] or 0), pos.y + (offset[2] or 0), pos.z + (offset[3] or 0), offset[3] or 0
+    return Vector3(pos.x + (offset[1] or 0), pos.y + (offset[2] or 0), pos.z + (offset[3] or 0))
   end
   return pos
 end
@@ -527,8 +536,7 @@ function BattleAwakerClient:GetSpineAttackSfx()
 end
 
 function BattleAwakerClient:GetProperty(propertyName)
-  do return self.awakerDataModel.GetProperty, self.awakerDataModel end
-  return self.awakerDataModel.GetProperty, self.awakerDataModel, propertyName
+  return self.awakerDataModel:GetProperty(propertyName)
 end
 
 function BattleAwakerClient:GetUltiSkillConfig()
@@ -547,8 +555,7 @@ function BattleAwakerClient:GetUltiSkillName()
   local DT = bg.DT
   local skillCfg = DT.Skill[self.skillId]
   error("BattleAwakerClient:GetUltiSkillName，技能配置表信息替换，还没修改，字段=Name")
-  do return BattleSkillUtils.GetSkillName, skillCfg, 0 end
-  return BattleSkillUtils.GetSkillName, skillCfg, 0, 0
+  return BattleSkillUtils.GetSkillName(skillCfg, 0, 0)
 end
 
 function BattleAwakerClient:OnUpdateSkillArgs(argInfo)
@@ -566,7 +573,7 @@ function BattleAwakerClient:OnChangeMotion(argInfo)
   local preIdleAnim = self:GetMotionAniName(idle)
   self.awakerDataModel:SetMotion(table.deepclone(argInfo.motion or {}))
   local newIdleAnim = self:GetMotionAniName(idle)
-  if preIdleAnim ~= newIdleAnim and self.fsmState == bc.AwakerFsmState.Idle then
+  if preIdleAnim ~= newIdleAnim and self.fsmState == bc.AwakerFsmState.Idle and not self:_IsHoldingIdleForTargetMark() then
     self:TryPlayIdle()
   end
 end
@@ -789,6 +796,7 @@ function BattleAwakerClient:PlayAttackAnim(aniName, completeCallback)
     if completeCallback then
       completeCallback()
     end
+    self:_FlushPendingTargetMarkTimeline()
   end
   
   self.spineComp:PlayAnim(aniName, false, afterAttack)
@@ -862,6 +870,16 @@ function BattleAwakerClient:PlaySummon()
   self:PlayMultiSfx(self.animationConfig.summonSfx)
 end
 
+function BattleAwakerClient:_IsHoldingIdleForTargetMark()
+  if self._targetMarkFinishing then
+    return false
+  end
+  if self._isPlayingAssignTimeline or self._targetMarkBusy or self._pendingTargetMarkSkillId then
+    return true
+  end
+  return false
+end
+
 function BattleAwakerClient:TryPlayIdle()
   local aniName = bc.BattleSpineAnimEnum.Idle1
   if self.spineComp:GetIdleTimelineData(aniName) then
@@ -879,6 +897,9 @@ function BattleAwakerClient:TryPlayIdle()
 end
 
 function BattleAwakerClient:PlayIdleAnim(disableRandowmTime)
+  if self:_IsHoldingIdleForTargetMark() then
+    return
+  end
   local aniName = bc.BattleSpineAnimEnum.Idle .. "_" .. tostring(self.phase)
   local track = self.spineComp:PlayAnim(aniName, true)
   if not disableRandowmTime then
@@ -895,7 +916,10 @@ function BattleAwakerClient:PlayIdleAnim(disableRandowmTime)
 end
 
 function BattleAwakerClient:PlayIdleTimeline()
-  if self._isPlayingAssignTimeline then
+  if self.isDisposed then
+    return
+  end
+  if self:_IsHoldingIdleForTargetMark() then
     return
   end
   local newAniName = bc.BattleSpineAnimEnum.Idle1
@@ -1296,9 +1320,13 @@ function BattleAwakerClient:OnExitBeHitState(_)
 end
 
 function BattleAwakerClient:OnTLComplete(config, monsterIncluded)
-  if not bg.battleRender then
+  if not bg.battleRender or self.isDisposed then
     return
   end
+  if self._inSkillTlComplete then
+    return
+  end
+  self._inSkillTlComplete = true
   self:OnEndTimeLine(config)
   if self.pveCamp2AttackAwaiter then
     self.pveCamp2AttackAwaiter:SetCompleted()
@@ -1318,10 +1346,12 @@ function BattleAwakerClient:OnTLComplete(config, monsterIncluded)
   end
   EventMgr.Instance.BattleAwakerExSkillEnd:Dispatch(self.uid)
   self:ClearAttackShakeState()
+  self:_FlushPendingTargetMarkTimeline()
+  self._inSkillTlComplete = false
 end
 
 function BattleAwakerClient:OnTLEvent(config, skillConfig, monsterIncluded, eventId)
-  if not bg.battleRender then
+  if not bg.battleRender or self.isDisposed then
     return
   end
   if eventId == rc.TimeLineEvent.MoveForward then
@@ -1475,6 +1505,9 @@ function BattleAwakerClient:ReShowHideAwaker(monsterIncluded)
 end
 
 function BattleAwakerClient:SetActive(isActive)
+  if self.isDisposed then
+    return
+  end
   if not self:IsDieState() then
     self.spineComp.visualNode:SetActive(isActive)
   elseif self.tombstoneComp then
@@ -1532,6 +1565,7 @@ function BattleAwakerClient:OnEnterDeadState()
     return
   end
   self.dead = true
+  self:_ClearPendingTargetMarkTimeline()
   if self.pveCamp2AttackAwaiter then
     self.pveCamp2AttackAwaiter:SetCompleted()
     self.pveCamp2AttackAwaiter = nil
@@ -1577,7 +1611,7 @@ function BattleAwakerClient:OnEnterDeadState()
   end
   
   local dieAniName = bc.BattleSpineAnimEnum.Death
-  local dieTl = nil ~= self.spineComp:GetActTimelineData(dieAniName)
+  local dieTl = self.spineComp:GetActTimelineData(dieAniName) ~= nil
   local isHaveDieAni = nil ~= self.spineComp:GetSpineAnimDuration(dieAniName)
   if nil ~= self.changeDieShow then
     local DieConfig = DT.GetOriginalConstant(self.changeDieShow)
@@ -1689,14 +1723,222 @@ function BattleAwakerClient:PlayDieTimeline(finishCall)
   self.timelinePlayer:SetTimeout(dieTimelineData.duration)
 end
 
-function BattleAwakerClient:PlayAssignTimeline(assetPath, finishCall)
+function BattleAwakerClient:PlayAssignTimeline(assetPath, gameSpeed, finishCall)
   self._isPlayingAssignTimeline = true
-  self.timelinePlayer:PlayTimeline(assetPath, 1, 0, function()
+  self.timelinePlayer:PlayTimeline(assetPath, gameSpeed or 1, 0, function()
     self._isPlayingAssignTimeline = false
     if finishCall then
       finishCall()
     end
   end)
+end
+
+function BattleAwakerClient:PlayTargetMarkTimeline(skillId, switchIdle, idleName)
+  local defer = self:_ShouldDeferTargetMarkTimeline()
+  if defer then
+    self._pendingTargetMarkSkillId = skillId
+    self._pendingTargetMarkSwitchIdle = switchIdle
+    self._pendingTargetMarkIdleName = idleName
+    if not self._pendingTargetMarkAwaiter then
+      self._pendingTargetMarkAwaiter = self:_DispatchTargetMarkAwaiter(skillId)
+    end
+    return
+  end
+  self:_StartTargetMarkTimeline(skillId, switchIdle, idleName, nil)
+end
+
+function BattleAwakerClient:_ShouldDeferTargetMarkTimeline()
+  if self._targetMarkBusy or self._isPlayingAssignTimeline then
+    return true
+  end
+  if self._pendingTargetMarkSkillId then
+    return true
+  end
+  local player = self.timelinePlayer
+  if player and player.isBattleSkillTimeline and player:IsPlaying() then
+    return true
+  end
+  if self.movingState == rc.AwakerMovingState.StepForward then
+    return true
+  end
+  if self.fsmState == bc.AwakerFsmState.Attack and not self.attackComplete then
+    return true
+  end
+  return false
+end
+
+function BattleAwakerClient:_DispatchTargetMarkAwaiter(skillId)
+  local _, duration = self:GetSkillTimelinePath(skillId)
+  local overTime = (duration or 5) + bc.AwakerStepBackDuration
+  local player = self.timelinePlayer
+  if player and player.isBattleSkillTimeline and player:IsPlaying() and player.timeout and player.timeout > 0 then
+    overTime = overTime + player.timeout
+  else
+    local attackNotFinished = self.movingState == rc.AwakerMovingState.StepForward
+    attackNotFinished = attackNotFinished or self.fsmState == bc.AwakerFsmState.Attack and not self.attackComplete
+    if attackNotFinished then
+      overTime = overTime + 8
+    end
+  end
+  return Awaiter.Dispatch("AwakerTargetMarkTimeline" .. self.uid, overTime)
+end
+
+function BattleAwakerClient:_StartTargetMarkTimeline(skillId, switchIdle, idleName, awaiter)
+  self._targetMarkBusy = true
+  awaiter = awaiter or self:_DispatchTargetMarkAwaiter(skillId)
+  self._targetMarkAwaiter = awaiter
+  
+  local function playAtSpawn()
+    self._targetMarkPlayAtSpawn = nil
+    self:_PlayTargetMarkTimelineAtSpawn(skillId, switchIdle, idleName)
+  end
+  
+  self._targetMarkPlayAtSpawn = playAtSpawn
+  if self.isDisposed or self.dead then
+    self._targetMarkPlayAtSpawn = nil
+    self:_FinishTargetMarkPlayback()
+    return
+  end
+  if self.movingState == rc.AwakerMovingState.Idle then
+    playAtSpawn()
+    return
+  end
+  if self.movingState ~= rc.AwakerMovingState.StepBack then
+    self.stayInCenter = false
+    self.forbiddenMoveBack = false
+    self:_MoveBack(nil)
+  end
+  self:_TryPlayTargetMarkAfterMoveBack()
+  if self._targetMarkPlayAtSpawn and self.moveBackAwaiter then
+    self.moveBackAwaiter:OnCompleted(function()
+      self:_TryPlayTargetMarkAfterMoveBack()
+    end)
+  end
+end
+
+function BattleAwakerClient:_TryPlayTargetMarkAfterMoveBack()
+  if not self._targetMarkPlayAtSpawn then
+    return
+  end
+  if self._moveBackAnimPlaying or self.movingState == rc.AwakerMovingState.StepBack then
+    return
+  end
+  if self.isDisposed or self.dead then
+    self._targetMarkPlayAtSpawn = nil
+    self:_FinishTargetMarkPlayback()
+    return
+  end
+  local playAtSpawn = self._targetMarkPlayAtSpawn
+  self._targetMarkPlayAtSpawn = nil
+  playAtSpawn()
+end
+
+function BattleAwakerClient:_PlayTargetMarkTimelineAtSpawn(skillId, switchIdle, idleName)
+  local timelinePath, duration = self:GetSkillTimelinePath(skillId)
+  if not timelinePath then
+    Logger.Error("PlayTargetMarkTimeline failed: timeline not found skillId=%s tid=%s", tostring(skillId), tostring(self.tid))
+    self:_FinishTargetMarkTimeline(switchIdle, idleName)
+    self:_FinishTargetMarkPlayback()
+    return
+  end
+  local gameSpeed = bg.battleRender.gameSpeed or 1
+  self:PlayAssignTimeline(timelinePath, gameSpeed, function()
+    if self._targetMarkFinishing then
+      return
+    end
+    self._targetMarkFinishing = true
+    if not self.isDisposed and not self.dead then
+      self:_FinishTargetMarkTimeline(switchIdle, idleName)
+    end
+    self._targetMarkFinishing = false
+    self:_FinishTargetMarkPlayback()
+  end)
+  if duration then
+    self.timelinePlayer:SetTimeout(duration)
+  end
+end
+
+function BattleAwakerClient:_FinishTargetMarkPlayback()
+  local awaiter = self._targetMarkAwaiter
+  self._targetMarkAwaiter = nil
+  self._targetMarkBusy = false
+  if awaiter and not awaiter:IsCompleted() then
+    awaiter:SetCompleted()
+  end
+  if self.isDisposed then
+    return
+  end
+  self:_FlushPendingTargetMarkTimeline()
+end
+
+function BattleAwakerClient:_FlushPendingTargetMarkTimeline()
+  if not self._pendingTargetMarkSkillId then
+    return
+  end
+  if self._targetMarkBusy or self._isPlayingAssignTimeline or self._targetMarkFinishing then
+    return
+  end
+  local skillId = self._pendingTargetMarkSkillId
+  local switchIdle = self._pendingTargetMarkSwitchIdle
+  local idleName = self._pendingTargetMarkIdleName
+  local awaiter = self._pendingTargetMarkAwaiter
+  self._pendingTargetMarkSkillId = nil
+  self._pendingTargetMarkSwitchIdle = nil
+  self._pendingTargetMarkIdleName = nil
+  self._pendingTargetMarkAwaiter = nil
+  self:_StartTargetMarkTimeline(skillId, switchIdle, idleName, awaiter)
+end
+
+function BattleAwakerClient:_ClearPendingTargetMarkTimeline()
+  local pendingAwaiter = self._pendingTargetMarkAwaiter
+  self._pendingTargetMarkSkillId = nil
+  self._pendingTargetMarkSwitchIdle = nil
+  self._pendingTargetMarkIdleName = nil
+  self._pendingTargetMarkAwaiter = nil
+  if pendingAwaiter and not pendingAwaiter:IsCompleted() then
+    pendingAwaiter:SetCompleted()
+  end
+  self._targetMarkPlayAtSpawn = nil
+  local playingAwaiter = self._targetMarkAwaiter
+  self._targetMarkAwaiter = nil
+  self._targetMarkBusy = false
+  if playingAwaiter and not playingAwaiter:IsCompleted() then
+    playingAwaiter:SetCompleted()
+  end
+end
+
+function BattleAwakerClient:GetSkillTimelinePath(skillId)
+  local performType, perform = SkillPerformUtils.GetPerformByCondition(self, skillId)
+  if not perform then
+    return nil, nil
+  end
+  if performType and performType ~= bc.SkillPerformType.Timeline then
+    Logger.Error("GetSkillTimelinePath performType is not Timeline skillId=%s type=%s", tostring(skillId), tostring(performType))
+  end
+  if not self.animationConfig or not self.animationConfig.spineName then
+    return nil, nil
+  end
+  local animFile = PathUtils.GetBaseName(self.animationConfig.spineName)
+  local castAnimation = self:GetMotionAniName(perform)
+  local timelineData = TimelineConfig.GetTimelineData({animFile = animFile, castAnimation = castAnimation}, false)
+  if not timelineData or not timelineData.file then
+    return nil, nil
+  end
+  return timelineData.file, timelineData.duration
+end
+
+function BattleAwakerClient:_FinishTargetMarkTimeline(switchIdle, idleName)
+  if 1 == switchIdle and idleName and "" ~= idleName then
+    local motion = table.deepclone(self.awakerDataModel:GetMotion() or {})
+    local spineIdleName = bc.BattleSpineAnimEnum[idleName] or idleName
+    motion[bc.BattleSpineAnimEnum.Idle1] = spineIdleName
+    self.awakerDataModel:SetMotion(motion)
+  end
+  if self.fsmState == bc.AwakerFsmState.Idle or self.fsmState == nil then
+    self:TryPlayIdle()
+  else
+    self:Change2Idle_WhenNotDie()
+  end
 end
 
 function BattleAwakerClient:OnExitDeadState(_)

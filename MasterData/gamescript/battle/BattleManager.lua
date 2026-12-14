@@ -48,6 +48,7 @@ function BattleManager:Awake(binder)
   binder:BindEvent(EventMgr.Instance.DestroyBattle, System.fn(self, self.OnDestroyBattle))
   binder:BindResponse(self, "World", "OnCreatePvPBattle", System.fn(self, self.OnCreatePvPBattle))
   binder:BindResponse(self, "World", "OnReenterBattle", System.fn(self, self.OnReenterBattle))
+  binder:BindResponse(self, "World", "OnSyncFreeRewind", System.fn(self, self.OnSyncFreeRewind))
   binder:BindEvent(EventMgr.Instance.PvPMatchEnded, System.fn(self, self.OnPvPMatchEnd))
   binder:BindEvent(EventMgr.Instance.PvPEnterBattle, System.fn(self, self.OnPvPEnterBattle))
   binder:BindEvent(EventMgr.Instance.PvpAddToPlayVoiceInfo, System.fn(self, self._OnPvpAddToPlayVoiceInfo))
@@ -120,6 +121,12 @@ function BattleManager:OnReenterBattle(info)
   self:EnterBattle(info.battleInfo)
 end
 
+function BattleManager:OnSyncFreeRewind(data)
+  if self.battleRender then
+    self.battleRender.freeRewindLeftTimes = data.freeRewindLeftTimes
+  end
+end
+
 function BattleManager:IsInBattle()
   return self.battleRender ~= nil
 end
@@ -147,7 +154,6 @@ function BattleManager:EnterBattle(battleData, isRecoverGear, isRestart, skipSto
   bg.SendBattleEvent(rc.BattleEvent.Start, battleData)
   if self.battleRender then
     self:_RequestStartBattleOnEnterAgained()
-    Logger.Error("重复进入战斗")
     return
   end
   if self:IsRestartPending() then
@@ -346,16 +352,28 @@ function BattleManager:IsPlaytBeginBattleStory(isRecoverGear, skipStory)
 end
 
 function BattleManager:GetBeginBattleStoryId()
+  local avgDialogueIds = bg.battleData and bg.battleData.avgDialogueIds
+  if avgDialogueIds and avgDialogueIds.BattleBeginDialogueId then
+    return avgDialogueIds.BattleBeginDialogueId
+  end
   local battleCfg = DT.BattleConfig[self.battleTid]
   return battleCfg and battleCfg.BattleBeginDialogueId
 end
 
 function BattleManager:GetVictoryStoryId()
+  local avgDialogueIds = bg.battleData and bg.battleData.avgDialogueIds
+  if avgDialogueIds and avgDialogueIds.VictoryDialogueId then
+    return avgDialogueIds.VictoryDialogueId
+  end
   local battleCfg = DT.BattleConfig[self.battleTid]
   return battleCfg and battleCfg.VictoryDialogueId
 end
 
 function BattleManager:GetFailStoryId()
+  local avgDialogueIds = bg.battleData and bg.battleData.avgDialogueIds
+  if avgDialogueIds and avgDialogueIds.FailDialogueId then
+    return avgDialogueIds.FailDialogueId
+  end
   local battleCfg = DT.BattleConfig[self.battleTid]
   return battleCfg and battleCfg.FailDialogueId
 end
@@ -521,7 +539,7 @@ function BattleManager:ProcessInitMsgData()
     local msgid = self.initMsgId
     local msgData = self.initMsgData
     if msgid == BattleCommand.rd_RecoverBattle then
-      if not bg.isReplay then
+      if not bg.isReplay or msgData.isReplaySeek then
         bg.battleDataCenter:InitData(msgData, true)
       end
     elseif msgid == BattleCommand.rd_InitBattle then

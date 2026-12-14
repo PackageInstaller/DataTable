@@ -60,16 +60,13 @@ function BEForceExecSkill:ExecuteOneRole(role, consumeMode, respectTimes, should
     return false, "invalid_role"
   end
   if role.roleType == bc.RoleType.Player then
-    do return self.ExecutePlayer, self, role, consumeMode, respectTimes end
-    return self.ExecutePlayer, self, role, consumeMode, respectTimes, shouldCount
+    return self:ExecutePlayer(role, consumeMode, respectTimes, shouldCount)
   end
   if role.roleType == bc.RoleType.Awaker then
-    do return self.ExecuteAwaker, self, role, consumeMode, respectTimes end
-    return self.ExecuteAwaker, self, role, consumeMode, respectTimes, shouldCount
+    return self:ExecuteAwaker(role, consumeMode, respectTimes, shouldCount)
   end
   if role.roleType == bc.RoleType.Monster then
-    do return self.ExecuteMonster, self end
-    return self.ExecuteMonster, self, role, consumeMode, respectTimes, shouldCount
+    return self:ExecuteMonster(role)
   end
   return false, "unsupported_role_type"
 end

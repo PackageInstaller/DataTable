@@ -210,8 +210,7 @@ function reactiveUtils.setTargetHook(target, hook)
   local hookEffect = {
     id = reactiveUtils.genId(),
     __call = function(_, ...)
-      do return hook, ... end
-      return hook, ...
+      return hook(...)
     end,
     hook = hook,
     options = EMPTY_OBJ

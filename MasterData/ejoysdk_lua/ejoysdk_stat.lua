@@ -128,8 +128,7 @@ function M.acc_info()
   if not acc_info then
     acc_info = {}
   end
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, acc_info
+  return UTIL.deepcopy(acc_info)
 end
 
 function M.dev_info()
@@ -227,8 +226,7 @@ function M.dev_info()
   elseif local_umid_token_cache and "" ~= local_umid_token_cache then
     dev_info.umidToken = local_umid_token_cache
   end
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, dev_info, E.Sysinfo.get_device_type(), E.Sysinfo.sysinfo_ejoy_ext_info()
+  return UTIL.deepcopy(dev_info)
 end
 
 function M.chl_info()
@@ -238,8 +236,7 @@ function M.chl_info()
     chl_info.ch = pkg_info.ds_channel_id or ""
     chl_info.subCh = pkg_info.ds_sub_channel_id or ""
   end
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, chl_info
+  return UTIL.deepcopy(chl_info)
 end
 
 function M.game_info()
@@ -251,8 +248,7 @@ function M.game_info()
     game_info.abType = pkg_info.ab_type
     game_info.ptid = E.get_ptid()
   end
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, game_info
+  return UTIL.deepcopy(game_info)
 end
 
 local weixin_enter_options
@@ -333,8 +329,7 @@ function M.env_info()
     env_info.gmInfo = game_info
     env_info.cddpInfo = cddp_info
   end
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, env_info
+  return UTIL.deepcopy(env_info)
 end
 
 function M.reset_env_info()
@@ -701,8 +696,7 @@ end
 
 function M.get_trace_id()
   local JF = require("ejoysdk_lua.vendors.jf")
-  do return end
-  return JF.get_trace_id
+  return JF.get_trace_id()
 end
 
 local delay_get_ua_state = 0

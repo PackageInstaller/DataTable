@@ -132,6 +132,115 @@ function MonsterBehaviorComp:ChangeSkillList(skillListIndex)
   self:SetIntention(skillConfigId)
 end
 
+function MonsterBehaviorComp:__AdvanceMainSkillIndex(skillListType, listIndex)
+  local cfg = self.monster.configData
+  local list = cfg[skillListType] or {}
+  local nextIndex = listIndex + 1
+  local nextType = skillListType
+  if skillListType == MonsterBehaviorComp.SkillListType.Init and nextIndex > #list then
+    nextType = MonsterBehaviorComp.SkillListType.Loop1
+    nextIndex = 1
+  elseif nextIndex > #list then
+    nextIndex = 1
+  end
+  return nextType, nextIndex
+end
+
+function MonsterBehaviorComp:__ResolveMainSkillCursor()
+  local cfg = self.monster.configData
+  local skillListType = self.skillListType
+  local list = cfg[skillListType] or {}
+  local curIndex = self.skillIndex or 0
+  if self.intention and type(list) == "table" then
+    for listIndex, skillId in ipairs(list) do
+      if skillId == self.intention then
+        curIndex = listIndex
+        break
+      end
+    end
+  end
+  return skillListType, math.max(curIndex, 0)
+end
+
+function MonsterBehaviorComp:__OffsetIntentionForward(offset)
+  local cfg = self.monster.configData
+  local skillListType, curIndex = self:__ResolveMainSkillCursor()
+  local remaining = offset
+  local newTempSkillList = {}
+  for _, tempInfo in ipairs(self.tempSkillList) do
+    table.insert(newTempSkillList, tempInfo)
+  end
+  while remaining > 0 and #newTempSkillList > 0 do
+    local tempInfo = table.remove(newTempSkillList)
+    remaining = remaining - 1
+    if 0 == remaining then
+      self.tempSkillList = newTempSkillList
+      self.battleEngine:DebugS("OffsetIntention forward temp {offset} {skillConfigId} {remainTemp}", offset, tempInfo.intention, #newTempSkillList)
+      self:SetIntention(tempInfo.intention)
+      return
+    end
+  end
+  local walkListType = skillListType
+  local walkListIndex = curIndex
+  for _ = 1, remaining do
+    walkListType, walkListIndex = self:__AdvanceMainSkillIndex(walkListType, walkListIndex)
+  end
+  self.tempSkillList = newTempSkillList
+  self.skillListType = walkListType
+  self.skillIndex = walkListIndex
+  local targetList = cfg[walkListType] or {}
+  local skillConfigId = targetList[walkListIndex]
+  self.battleEngine:DebugS("OffsetIntention forward main {offset} {skillListType} {skillIndex} {skillConfigId} {remainTemp}", offset, walkListType, walkListIndex, skillConfigId, #newTempSkillList)
+  self:SetIntention(skillConfigId)
+end
+
+function MonsterBehaviorComp:__RetreatMainSkillIndex(skillListType, listIndex)
+  local cfg = self.monster.configData
+  local list = cfg[skillListType] or {}
+  local listLen = #list
+  if listIndex > 1 then
+    return skillListType, listIndex - 1
+  end
+  if skillListType == MonsterBehaviorComp.SkillListType.Init then
+    return skillListType, 1
+  end
+  if listLen > 0 then
+    return skillListType, listLen
+  end
+  return skillListType, 1
+end
+
+function MonsterBehaviorComp:__OffsetIntentionBackward(offset)
+  local cfg = self.monster.configData
+  local skillListType, curIndex = self:__ResolveMainSkillCursor()
+  local walkListType = skillListType
+  local walkListIndex = math.max(curIndex, 1)
+  for _ = 1, -offset do
+    walkListType, walkListIndex = self:__RetreatMainSkillIndex(walkListType, walkListIndex)
+  end
+  self.skillListType = walkListType
+  self.skillIndex = walkListIndex
+  local targetList = cfg[walkListType] or {}
+  local skillConfigId = targetList[walkListIndex]
+  self.battleEngine:DebugS("OffsetIntention backward {offset} {skillListType} {skillIndex} {skillConfigId}", offset, walkListType, walkListIndex, skillConfigId)
+  self:SetIntention(skillConfigId)
+end
+
+function MonsterBehaviorComp:OffsetIntention(offset)
+  offset = tonumber(offset)
+  if nil == offset then
+    offset = 1
+  end
+  if 0 == offset then
+    return
+  end
+  if offset > 0 then
+    self:__OffsetIntentionForward(offset)
+  else
+    self:__OffsetIntentionBackward(offset)
+  end
+end
+
 function MonsterBehaviorComp:SetIntention(skillId)
   if self.intentionCmdServer then
     self.intentionCmdServer:Dispose()
@@ -200,7 +309,10 @@ function MonsterBehaviorComp:UpdateIntentionDamage(isEmpty)
       damageSubType = effect:GetDamageSubTypeValue(params)
       damage = math.ceil(cmdServer:GetRealDmg(baseDamage, player, false))
       damage = math.max(0, damage)
-      damageTimes = params[2] or 1
+      damageTimes = params[2]
+      if not damageTimes or damageTimes <= 0 then
+        damageTimes = 1
+      end
       damageTimes = damageTimes + self.monster:GetProperty(bc.BattleProperty.damagetimes_plus)
       damageTimes = math.ceil(damageTimes * (1 + self.monster:GetProperty(BP.damagetimes_per) / 100))
       damageTimes = math.max(1, damageTimes)

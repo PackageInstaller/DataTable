@@ -21,11 +21,9 @@ local function ConvertVector2()
       end
       local getter = fields_getters[k]
       if nil ~= getter then
-        do return getter end
-        return getter, o, nil
+        return getter(o)
       end
-      do return originMt.__index, o end
-      return originMt.__index, o, k
+      return originMt.__index(o, k)
     end,
     __newindex = function(o, k, v)
       local setter = fields_setters[k]
@@ -36,24 +34,21 @@ local function ConvertVector2()
       end
     end,
     __tostring = function(o)
-      do return string.format, "vector2 { %f, %f }", o.x end
-      return string.format, "vector2 { %f, %f }", o.x, o.y
+      return string.format("vector2 { %f, %f }", o.x, o.y)
     end,
     __add = function(a, b)
       if not a or not b then
         Logger.Error("attempt to perform arithmetic on a nil value")
         return
       end
-      do return CS.UnityEngine.Vector2, a.x + b.x end
-      return CS.UnityEngine.Vector2, a.x + b.x, a.y + b.y, b.y
+      return CS.UnityEngine.Vector2(a.x + b.x, a.y + b.y)
     end,
     __sub = function(a, b)
       if not a or not b then
         Logger.Error("attempt to perform arithmetic on a nil value")
         return
       end
-      do return CS.UnityEngine.Vector2, a.x - b.x end
-      return CS.UnityEngine.Vector2, a.x - b.x, a.y - b.y, b.y
+      return CS.UnityEngine.Vector2(a.x - b.x, a.y - b.y)
     end,
     __div = function(a, b)
       if not a or not b then
@@ -64,8 +59,7 @@ local function ConvertVector2()
         Logger.Error("attempt to divides a vector by a value which is not number(type)")
         return
       end
-      do return CS.UnityEngine.Vector2, a.x / b end
-      return CS.UnityEngine.Vector2, a.x / b, a.y / b
+      return CS.UnityEngine.Vector2(a.x / b, a.y / b)
     end
   }
   xlua.setmetatable(CS.UnityEngine.Vector2, mt)
@@ -100,11 +94,9 @@ local function ConvertVector3()
       end
       local getter = fields_getters[k]
       if nil ~= getter then
-        do return getter end
-        return getter, o, nil
+        return getter(o)
       end
-      do return originMt.__index, o end
-      return originMt.__index, o, k
+      return originMt.__index(o, k)
     end,
     __newindex = function(o, k, v)
       local setter = fields_setters[k]
@@ -115,24 +107,21 @@ local function ConvertVector3()
       end
     end,
     __tostring = function(o)
-      do return string.format, "vector3 { %f, %f, %f }", o.x, o.y end
-      return string.format, "vector3 { %f, %f, %f }", o.x, o.y, o.z
+      return string.format("vector3 { %f, %f, %f }", o.x, o.y, o.z)
     end,
     __add = function(a, b)
       if not a or not b then
         Logger.Error("attempt to perform arithmetic on a nil value")
         return
       end
-      do return CS.UnityEngine.Vector3, a.x + b.x, a.y + b.y end
-      return CS.UnityEngine.Vector3, a.x + b.x, a.y + b.y, a.z + b.z, b.z
+      return CS.UnityEngine.Vector3(a.x + b.x, a.y + b.y, a.z + b.z)
     end,
     __sub = function(a, b)
       if not a or not b then
         Logger.Error("attempt to perform arithmetic on a nil value")
         return
       end
-      do return CS.UnityEngine.Vector3, a.x - b.x, a.y - b.y end
-      return CS.UnityEngine.Vector3, a.x - b.x, a.y - b.y, a.z - b.z, b.z
+      return CS.UnityEngine.Vector3(a.x - b.x, a.y - b.y, a.z - b.z)
     end,
     __div = function(a, b)
       if not a or not b then
@@ -143,8 +132,7 @@ local function ConvertVector3()
         Logger.Error("attempt to divides a vector by a value which is not number(type)")
         return
       end
-      do return CS.UnityEngine.Vector3, a.x / b, a.y / b end
-      return CS.UnityEngine.Vector3, a.x / b, a.y / b, a.z / b
+      return CS.UnityEngine.Vector3(a.x / b, a.y / b, a.z / b)
     end,
     __mul = function(a, b)
       if not a or not b then
@@ -155,8 +143,7 @@ local function ConvertVector3()
         Logger.Error("attempt to divides a vector by a value which is not number(type)")
         return
       end
-      do return CS.UnityEngine.Vector3, a.x * b, a.y * b end
-      return CS.UnityEngine.Vector3, a.x * b, a.y * b, a.z * b
+      return CS.UnityEngine.Vector3(a.x * b, a.y * b, a.z * b)
     end
   }
   xlua.setmetatable(CS.UnityEngine.Vector3, mt)
@@ -195,11 +182,9 @@ local function ConvertQuaternion()
       end
       local getter = fields_getters[k]
       if nil ~= getter then
-        do return getter end
-        return getter, o, nil
+        return getter(o)
       end
-      do return originMt.__index, o end
-      return originMt.__index, o, k
+      return originMt.__index(o, k)
     end,
     __newindex = function(o, k, v)
       local setter = fields_setters[k]
@@ -210,12 +195,10 @@ local function ConvertQuaternion()
       end
     end,
     __tostring = function(o)
-      do return string.format, "Quaternion { %f, %f, %f, %f }", o.x, o.y, o.z end
-      return string.format, "Quaternion { %f, %f, %f, %f }", o.x, o.y, o.z, o.w
+      return string.format("Quaternion { %f, %f, %f, %f }", o.x, o.y, o.z, o.w)
     end,
     __mul = function(a, b)
-      do return originMt.__mul, a end
-      return originMt.__mul, a, b
+      return originMt.__mul(a, b)
     end
   }
   xlua.setmetatable(CS.UnityEngine.Quaternion, mt)

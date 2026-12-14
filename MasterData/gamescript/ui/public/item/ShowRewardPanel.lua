@@ -108,13 +108,11 @@ function ShowRewardPanel:_OnBindRewardListChanged(binder)
   binder:BindToRaw(function(_, _)
     self:_RefreshRewardListView()
   end, function()
-    do return end
-    return ItemDataUtils.GetShowRewards, nil
+    return ItemDataUtils.GetShowRewards()
   end)
   if self.ui.Text_DecomposeTips then
     binder:BindToVisible(self.ui.Text_DecomposeTips, function()
-      do return self.IsHaveAutoDecompose end
-      return self.IsHaveAutoDecompose, self
+      return self:IsHaveAutoDecompose()
     end)
     binder:SetText(self.ui.Text_DecomposeTips, LT.Text("WeaponRefined_03"))
     CS.Framework.TransformUtil.SetAnchoredPos(self.ui.Text_Title.transform, 0, self:IsHaveAutoDecompose() and -16 or -34)

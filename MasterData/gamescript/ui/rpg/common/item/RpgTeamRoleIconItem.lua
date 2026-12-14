@@ -36,8 +36,7 @@ function RpgTeamRoleIconItem:OnBind(binder)
     if not config then
       return ""
     end
-    do return LT.Text end
-    return LT.Text, config.Title
+    return LT.Text(config.Title)
   end)
 end
 

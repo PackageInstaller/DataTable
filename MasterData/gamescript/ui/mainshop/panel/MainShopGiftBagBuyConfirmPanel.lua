@@ -12,27 +12,23 @@ function MainShopGiftBagBuyConfirmPanel:OnBind(binder)
   self.binder = binder
   local itemTid = self.shopItemData.itemList[1]
   binder:BindToImage(self.ui.Image_Icon, function()
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, itemTid
+    return ItemDataUtils.GetItemIcon(itemTid)
   end)
   binder:BindToImage(self.ui.Image_Quality, function()
     local quality = DT.Item[itemTid].Quality
     return DT.ItemQuality[quality].GiftBagBuyQualityRes or ""
   end)
   binder:BindToText(self.ui.Text_Name, function()
-    do return ItemDataUtils.GetItemName end
-    return ItemDataUtils.GetItemName, itemTid
+    return ItemDataUtils.GetItemName(itemTid)
   end)
   binder:BindToText(self.ui.Text_Description, function()
-    do return ItemDataUtils.GetItemDesc end
-    return ItemDataUtils.GetItemDesc, itemTid
+    return ItemDataUtils.GetItemDesc(itemTid)
   end)
   binder:BindToImage(self.ui.Image_Currency_Icon, function()
     local tid = self.shopItemData.tid
     local shopItemCfg = DT.Shop[tid]
     local moneyTid = shopItemCfg.Price[1]
-    do return ItemDataUtils.GetIcon end
-    return ItemDataUtils.GetIcon, moneyTid
+    return ItemDataUtils.GetIcon(moneyTid)
   end, false)
   binder:BindToRaw(function(_, nVT)
     binder:SetText(self.ui.Text_Price, self.shopItemData.price)
@@ -65,8 +61,7 @@ function MainShopGiftBagBuyConfirmPanel:OnBind(binder)
       if 0 ~= shopItemCfg.PricingModel then
         left = 1
       end
-      do return LT.Textf, "Shop_Buy_Str_BuyLimit", (math.max(left, 0)) end
-      return LT.Textf, "Shop_Buy_Str_BuyLimit", math.max(left, 0), 0, 0
+      return LT.Textf("Shop_Buy_Str_BuyLimit", math.max(left, 0), 0)
     else
       return ""
     end
@@ -78,24 +73,20 @@ function MainShopGiftBagBuyConfirmPanel:OnBind(binder)
       binder:SetText(self.ui.Text_Lock_Desc, str)
     end
   end, function()
-    do return self.IsLock end
-    return self.IsLock, self
+    return self:IsLock()
   end)
   binder:BindToVisible(self.ui.Image_Sellout, function()
-    do return self.IsSellOut end
-    return self.IsSellOut, self
+    return self:IsSellOut()
   end)
   binder:BindToText(self.ui.Text_C_Sellout, function()
-    do return LT.Text end
-    return LT.Text, "Event_Shop_String_5"
+    return LT.Text("Event_Shop_String_5")
   end)
   binder:BindZ1Button(self.ui.Btn_Cancel, function()
     self:Close()
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Shop_Confirm_Buy_Btn_Back"
+    return LT.Text("Shop_Confirm_Buy_Btn_Back")
   end)
   binder:BindButtonClick(self.ui.Btn_Mask, function()
     self:Close()
@@ -130,8 +121,7 @@ function MainShopGiftBagBuyConfirmPanel:OnBind(binder)
       return CommonDefine.BtnType.High
     end
   end, function()
-    do return LT.Text end
-    return LT.Text, "Shop_Buy_Btn"
+    return LT.Text("Shop_Buy_Btn")
   end)
   local dropID = DT.Item[itemTid].SpParam[1]
   local dropList = DT.Drop[dropID].data_list
@@ -155,13 +145,11 @@ function MainShopGiftBagBuyConfirmPanel:OnBind(binder)
 end
 
 function MainShopGiftBagBuyConfirmPanel:GetBuyLimitNum()
-  do return MainShopDataUtils.GetLimitNum end
-  return MainShopDataUtils.GetLimitNum, self.shopItemData
+  return MainShopDataUtils.GetLimitNum(self.shopItemData)
 end
 
 function MainShopGiftBagBuyConfirmPanel:IsLock()
-  do return MainShopDataUtils.GetShopItemLockedReason end
-  return MainShopDataUtils.GetShopItemLockedReason, self.shopItemData.tid
+  return MainShopDataUtils.GetShopItemLockedReason(self.shopItemData.tid)
 end
 
 function MainShopGiftBagBuyConfirmPanel:IsSellOut()

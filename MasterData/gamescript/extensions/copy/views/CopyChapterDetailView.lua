@@ -58,12 +58,11 @@ function CopyChapterDetailView:GetStatesDesc()
     local stateDescFormated = string.format("<color=#E1E1E1><size=32>%s</size></color>", stateDesc)
     table.insert(stageDescList, string.format(LT.Text("StageInitialStateContent"), stateName, stateDescFormated))
   end
-  do return table.concat, stageDescList end
-  return table.concat, stageDescList, [[
+  return table.concat(stageDescList, [[
 
 
 
-]], ipairs(stateList)
+]])
 end
 
 function CopyChapterDetailView:_OnClickRelic()

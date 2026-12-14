@@ -205,8 +205,7 @@ function ActivityManager:GetMultiDropActivityText(stageGroupTid)
   if not self:CheckDoubleOutputEffect(stageGroupTid) then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, "ActivityExtraDropTimes", stageGroupTid
+  return LT.Text("ActivityExtraDropTimes")
 end
 
 function ActivityManager:GetMultiDropActivityCount(stageGroupTid)
@@ -341,16 +340,14 @@ function ActivityManager:HasNotOpenSubplotActivity()
   if not self.model then
     return false
   end
-  do return self.model.HasNotOpenSubplotActivity end
-  return self.model.HasNotOpenSubplotActivity, self.model
+  return self.model:HasNotOpenSubplotActivity()
 end
 
 function ActivityManager:GetNotOpenSubplotActivities()
   if not self.model then
     return {}
   end
-  do return self.model.GetNotOpenSubplotActivities end
-  return self.model.GetNotOpenSubplotActivities, self.model
+  return self.model:GetNotOpenSubplotActivities()
 end
 
 function ActivityManager:IsActivityOpenedByTid(activityTid)
@@ -374,8 +371,7 @@ function ActivityManager:GetActivityData(activityTid)
   if not self.model then
     return nil
   end
-  do return self.model.GetActivityDataClient, self.model end
-  return self.model.GetActivityDataClient, self.model, activityTid
+  return self.model:GetActivityDataClient(activityTid)
 end
 
 function ActivityManager:GetActivityDataByType(targetActivityType)
@@ -475,32 +471,28 @@ function ActivityManager:HasOpeningSubplotActivity(stageGroupTid)
   if not self.model then
     return false
   end
-  do return self.model.HasOpeningSubplotActivity, self.model end
-  return self.model.HasOpeningSubplotActivity, self.model, stageGroupTid
+  return self.model:HasOpeningSubplotActivity(stageGroupTid)
 end
 
 function ActivityManager:GetOpeningSubplotActivity(stageGroupTid)
   if not self.model then
     return false
   end
-  do return self.model.GetOpeningSubplotActivity, self.model end
-  return self.model.GetOpeningSubplotActivity, self.model, stageGroupTid
+  return self.model:GetOpeningSubplotActivity(stageGroupTid)
 end
 
 function ActivityManager:HasOpeningAbyssActivity()
   if not self.model then
     return false
   end
-  do return self.model.HasOpeningAbyssActivity end
-  return self.model.HasOpeningAbyssActivity, self.model
+  return self.model:HasOpeningAbyssActivity()
 end
 
 function ActivityManager:GetCurRoundActivityEndTime(time, activityType)
   if not self.model then
     return nil
   end
-  do return self.model.GetCurRoundActivityEndTime, self.model, time end
-  return self.model.GetCurRoundActivityEndTime, self.model, time, activityType
+  return self.model:GetCurRoundActivityEndTime(time, activityType)
 end
 
 function ActivityManager:ResetData()

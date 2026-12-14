@@ -39,8 +39,7 @@ function WeaponIconItem:_SSRForbidden()
   if 0 == unselectedSlot.weaponUid then
     return false
   end
-  do return AwakerDataUtils.CheckSSRWeaponForbidden, self.data.uid end
-  return AwakerDataUtils.CheckSSRWeaponForbidden, self.data.uid, unselectedSlot.weaponUid
+  return AwakerDataUtils.CheckSSRWeaponForbidden(self.data.uid, unselectedSlot.weaponUid)
 end
 
 function WeaponIconItem:_SameWeaponForbidden()
@@ -54,8 +53,7 @@ function WeaponIconItem:_SameWeaponForbidden()
   if 0 == unselectedSlot.weaponUid then
     return false
   end
-  do return AwakerDataUtils.CheckSameWeaponForbidden, self.data.tid end
-  return AwakerDataUtils.CheckSameWeaponForbidden, self.data.tid, unselectedSlot.weaponUid
+  return AwakerDataUtils.CheckSameWeaponForbidden(self.data.tid, unselectedSlot.weaponUid)
 end
 
 function WeaponIconItem:_GetUnselectedSlotType()

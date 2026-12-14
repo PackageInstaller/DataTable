@@ -243,7 +243,7 @@ local Text_State = readonly({
   },
   State_117346_Name = {Text = "Tanda dosa"},
   State_117355_Desc = {
-    Text = "Kartu perintah yang sehingga dihasilkan oleh <pollux> aktif 2 kali."
+    Text = "Kartu perintah yang sehingga dihasilkan oleh pollux aktif 2 kali."
   },
   State_117355_Name = {
     Text = "Perjanjian Baru Wahyu Ilahi"
@@ -283,7 +283,7 @@ local Text_State = readonly({
   },
   State_117776_Name = {Text = "Api Dewa"},
   State_117777_Desc = {
-    Text = "Unik untuk tim: Kerusakan dasar dan kerusakan kritis kartu yang diperoleh oleh pemegang meningkat <WeaponEffect_Num:[StateArg1]%>. Pada awal giliran dan setelah pemegang melepaskan eksalasi, mendapatkan 1 lapisan 'Hati Luar Biasa', pemegang akan menghabiskan 1 lapisan 'Hati Luar Biasa' saat memainkan kartu perintah di giliran ini, meningkatkan kerusakan final dan perisai sebesar <WeaponEffect_Num:[StateArg2]%.> Dalam ultra round, akan mendapatkan 'Api Ilahi', efeknya menjadi dua kali lipat."
+    Text = "Unik untuk tim: Kerusakan dasar dan kerusakan kritis kartu yang diperoleh oleh pemegang meningkat <WeaponEffect_Num:[StateArg1]%>. Pada awal giliran dan setelah pemegang melepaskan eksalasi, mendapatkan 1 lapisan 'Hati Luar Biasa', pemegang akan menghabiskan 1 lapisan 'Hati Luar Biasa' saat memainkan kartu perintah di giliran ini, meningkatkan kerusakan final dan perisai sebesar <WeaponEffect_Num:[StateArg2]%>.> Dalam ultra round, akan mendapatkan 'Api Ilahi', efeknya menjadi dua kali lipat."
   },
   State_117777_WeaponDesc = {
     Text = "Kerusakan dasar dan crit. dmg yang dihasilkan oleh kartu pemegang peralatan meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Di awal ronde dan setelah pemegang mengeluarkan exalt, mendapatkan 1 lapisan hati fire, satu lapisan \"Hati Fire\" dikonsumsi saat pemegang mengeluarkan kartu perintah di giliran ini, meningkatkan final dmg dan perisai sebesar <WeaponEffect_Num:[StateArg2]%>. Mengubah menjadi mendapatkan \"Api Dewa\" pada ultra round, dengan efek ganda."
@@ -343,7 +343,7 @@ local Text_State = readonly({
     Text = "Kawanan ikan melompat terpicu tambahan"
   },
   State_117883_Desc = {
-    Text = "Setelah mencapai level 5, segel semua awak yang terjaga, ubah niat menjadi: \"Kemuliaan Lemuria!+\"."
+    Text = "Setelah mencapai 5 tumpukan, segera berikan 1 tumpukan <Exalt_Seal:Selo Aliemus> kepada semua Awakener, lalu ubah niat menjadi: \"Kemuliaan Lemuria!+\"."
   },
   State_117883_Name = {Text = "Panggilan"},
   State_117885_Desc = {
@@ -586,7 +586,7 @@ local Text_State = readonly({
     Text = "Perjanjian Saling Bantu: Lemuria"
   },
   State_119077_Desc = {
-    Text = "\"Panggilan\" mencapai 5 lapisan, segera menyegel semua awakener."
+    Text = "Setelah \"Panggilan\" mencapai 5 tumpukan, segera berikan 1 tumpukan <Exalt_Seal:Selo Aliemus> kepada semua Awakener."
   },
   State_119077_Name = {
     Text = "Miryam Bangun!"
@@ -688,9 +688,6 @@ local Text_State = readonly({
     Text = "Tenang saja"
   },
   State_119366_Desc = {
-    Text = "Kembali ke tangan setelah dibuang"
-  },
-  State_119366_Name = {
     Text = "Kembali ke tangan setelah dibuang"
   },
   State_119367_Name = {
@@ -866,7 +863,7 @@ local Text_State = readonly({
     Text = "Active DMG dan kerusakan tentakel yang ditimbulkan berkurang 35%, dihapus saat HP pemain saat ini lebih dari 50%."
   },
   State_119960_Name = {
-    Text = "<PurpleKeyWord:Pembusukan>"
+    Text = "<RedKeyWord:Pembusukan>"
   },
   State_120215_Desc = {
     Text = "Pada awal giliran Penjaga, terapkan 1 lapisan <SlowIconKeywords:Stagnation> pada kartu tangan yang setara dengan lapisan \"<Abyssallock:Belenggu Mimpi>\". Setiap kali \"Tabir Taman Hiburan\" dihancurkan oleh kerusakan aktif, satu lapisan akan berkurang dan Awakener yang dihancurkan akan \"Sealed\" selama 1 ronde."
@@ -1020,7 +1017,7 @@ local Text_State = readonly({
     Text = "Hanya untuk tim: Kerusakan akhir yang dihasilkan oleh pemakai pada pengisian Kunci Perak dan Pembantaian, dan perisai meningkat <WeaponEffect_Num:[StateArg1]%>."
   },
   State_121006_WeaponDesc = {
-    Text = "Kerusakan akhir yang ditimbulkan oleh pemakai yang mengisi kunci perak dan melepaskan aliyemus meningkat sebesar <WeaponEffect_Num:[StateArg1]%.>"
+    Text = "Kerusakan akhir yang ditimbulkan oleh pemakai yang mengisi kunci perak dan melepaskan aliyemus meningkat sebesar <WeaponEffect_Num:[StateArg1]%>.>"
   },
   State_121014_Name = {
     Text = "Perlindungan bayi suci"
@@ -1037,13 +1034,13 @@ local Text_State = readonly({
   State_121151_Name = {
     Text = "<SeastriderCurse:Kutukan Pelaut>"
   },
-  State_121210_Name = {
+  State_121210_Desc = {
     Text = "Beri semua musuh efek menakjubkan negatif <PVPWonderfulEffectKeywords:marvelous effect>, berlaku 2 kali"
   },
-  State_121211_Name = {
+  State_121211_Desc = {
     Text = "Ambil 2 Kartu, dapatkan 2 arithmetica"
   },
-  State_121212_Name = {
+  State_121212_Desc = {
     Text = "Beri semua teman efek menakjubkan positif <PVPWonderfulEffectKeywords:marvelous effect>, berlaku 2 kali"
   },
   State_121213_Desc = {
@@ -1061,16 +1058,16 @@ local Text_State = readonly({
   State_121365_Desc = {
     Text = "Menanggung tambahan [Layer]% kerusakan tentakel."
   },
-  State_121377_Name = {
+  State_121377_Desc = {
     Text = "<RetainIconKeywords: Perubahan>:Setiap awal giliran, dapatkan 500 poin keyflare"
   },
-  State_121378_Name = {
+  State_121378_Desc = {
     Text = "<RetainIconKeywords: Perubahan>:Semua penyembuhan hp dan perisai dari awakener meningkat sebesar 40%"
   },
-  State_121380_Name = {
+  State_121380_Desc = {
     Text = "<RetainIconKeywords: Perubahan>:Semua awakener menimbulkan kenaikan 50% pada aliemus"
   },
-  State_121719_Name = {
+  State_121719_Desc = {
     Text = "<RippleKeywords:Gelombang Efek>:Mengambil 1 kartu, mendapatkan [DescArg1] poin <PowerIconKeywords:kekuatan> sementara"
   },
   State_121734_Desc = {
@@ -1116,7 +1113,7 @@ local Text_State = readonly({
     Text = "Aliran Misterius"
   },
   State_121797_Desc = {
-    Text = "Semua kerusakan, pemulihan, dan efek perisai yang diberikan berkurang 10%, maks 2 lapis, tidak dapat dihilangkan. Setelah pemberi terakhir Mabuk Gila mati, semua Mabuk Gila pada target akan dihapus."
+    Text = "Semua kerusakan, pemulihan, dan efek perisai yang diberikan berkurang 10%, maks 2 lapis, tidak dapat dihilangkan. Mengalahkan <StatusApplier:> akan menghapus semua Mabuk Gila pada target."
   },
   State_121797_Name = {
     Text = "<PVPLostSoulKeyWords:Mabuk>"
@@ -1136,7 +1133,7 @@ Dihapus setelah Bunuh <StatusApplier:>.]]
   State_121850_Name = {
     Text = "Goliath: Dukungan"
   },
-  State_121863_Name = {
+  State_121863_Desc = {
     Text = "<RippleKeywords:Gema>: Ambil 2 kartu"
   },
   State_121878_Name = {
@@ -1189,7 +1186,7 @@ Dihapus setelah Bunuh <StatusApplier:>.]]
   State_122654_Name = {
     Text = "Setiap kali ronde dimulai dan setelah aksi berakhir, akan berusaha mereset dek pemain yang kosong, jika tidak kosong maka tidak akan direset.__\"Hanya untuk pengembangan\""
   },
-  State_122706_Name = {
+  State_122706_Desc = {
     Text = "<CardKeyWord:Berkumpul kembali>"
   },
   State_122707_Desc = {
@@ -1421,7 +1418,7 @@ Dihapus setelah Bunuh <StatusApplier:>.]]
     Text = "Pemantauan Pengujian 2"
   },
   State_124748_Desc = {
-    Text = "Saat musuh memainkan kartu <BurningKeywords:Terbakar>, membuat dirinya mendapatkan 1 lapisan <MonsterExFlameKeywords:Ledakan Api>, tetapi sementara mengurangi [DescArg1] <PowerIconKeywords:Kekuatan>."
+    Text = "Saat musuh memainkan kartu <BurningKeywords:Terbakar>, membuat dirinya mendapatkan 1 lapisan <MonsterExFlameKeywords:Ledakan Api>, tetapi sementara mengurangi [DescArg1] <ExhaustionIconKeywords:Kekuatan>."
   },
   State_124748_Name = {
     Text = "Nyala Tak Padam"
@@ -1500,7 +1497,7 @@ Dihapus setelah Bunuh <StatusApplier:>.]]
   },
   State_124887_Name = {Text = "Tekstil"},
   State_124888_Desc = {
-    Text = "Setiap kali Kartu di-play, berubah menjadi \"Skill\" acak yang ada di tangan musuh, dan membuat Arithmetica Cost-nya -2."
+    Text = "Setiap kali play kartu, berubah menjadi \"Skill\" acak di tangan musuh, dan membuat Arithmetica Cost-nya -1."
   },
   State_124888_Name = {
     Text = "<CardKeyWord:Ramalan>"
@@ -1511,7 +1508,7 @@ Dihapus setelah Bunuh <StatusApplier:>.]]
   State_124890_Name = {
     Text = "Jaringan Penenunan Abadi"
   },
-  State_124892_Name = {
+  State_124892_Desc = {
     Text = "<CardKeyWord:Ramalan>"
   },
   State_124916_Desc = {
@@ -1579,7 +1576,7 @@ Dihapus setelah Bunuh <StatusApplier:>.]]
     Text = "Sayap Keempat"
   },
   State_125928_Desc = {
-    Text = "Setelah memainkan Kartu perintah, segel Aliemus Muliakan dari Pembangun yang sesuai dan semua Kartu perintah selama 2 ronde."
+    Text = "Setelah memainkan Kartu perintah, segel Exalt dari Awakener yang sesuai dan semua Kartu selama 2 ronde."
   },
   State_125928_Name = {
     Text = "Sayap yang Menerobos Waktu"
@@ -1597,7 +1594,7 @@ Dihapus setelah Bunuh <StatusApplier:>.]]
     Text = "Sayap Kembar"
   },
   State_125934_Desc = {
-    Text = "Saat mengeluarkan Arithmetica, Energi-s yang diperoleh berkurang 50%. Setelah Tawil menyebabkan kerusakan yang tidak terhalang, masukkan 1 kartu \"<DerivativeCardKeywords_131:Paradox Reinkarnasi yang Sejati>\" ke tangan."
+    Text = "Saat mengonsumsi daya komputasi, energi Kunci Perak yang diperoleh berkurang 50%. Setelah Tavi memberikan damage yang tidak diblokir, masukkan 1 kartu \"<DerivativeCardKeywords_131:Sejati · Paradoks Reinkarnasi>\" ke tangan."
   },
   State_125934_Name = {
     Text = "Melalui Pintu Kunci Perak"
@@ -1607,7 +1604,7 @@ Dihapus setelah Bunuh <StatusApplier:>.]]
     Text = "Mengakibatkan Kelemahan pada diri sendiri selama 1 ronde saat ditarik. Setelah digunakan, semua musuh akan mengalami Kelemahan selama 1 ronde. Tidak dapat dijual."
   },
   State_125937_Desc = {
-    Text = "Setelah memainkan Kartu perintah, segel Aliemus Muliakan dari Pembangun yang sesuai dan semua Kartu perintah selama 2 ronde."
+    Text = "Setelah memainkan Kartu perintah, segel Exalt dari Awakener yang sesuai dan semua Kartu selama 2 ronde."
   },
   State_125937_Name = {
     Text = "Sayap yang Menerobos Waktu"
@@ -1622,7 +1619,7 @@ Dihapus setelah Bunuh <StatusApplier:>.]]
     Text = "Tim Unik: Peningkatan Racun tetap dan Efek Racun yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg1]%>, pemulihan otomatis <EmbryoFusionIconKeywords:Fusi Embrio> di alam Caro meningkat sebesar <WeaponEffect_Num:[StateArg2]%>. Setiap kali pemakai pertama kali memicu \"Resonansi\" dalam setiap putaran, Pembangun lainnya mendapatkan <WeaponEffect_Num:[StateArg3]> poin Aliemus."
   },
   State_126010_WeaponDesc = {
-    Text = "Pemakai menyebabkan racun tetap dan efek racun yang dipicu meningkat <WeaponEffect_Num:[StateArg1]%>, pemulihan otomatis di realm darah dan daging untuk <EmbryoFusionIconKeywords:Embryo Fusion> meningkat <WeaponEffect_Num:[StateArg2]%.> Pemakai mendapatkan <WeaponEffect_Num:[StateArg3]> poin aliemus ketika pertama kali memicu \"resonansi\" setiap putaran."
+    Text = "Pemakai menyebabkan racun tetap dan efek racun yang dipicu meningkat <WeaponEffect_Num:[StateArg1]%>, pemulihan otomatis di realm darah dan daging untuk <EmbryoFusionIconKeywords:Embryo Fusion> meningkat <WeaponEffect_Num:[StateArg2]%>.> Pemakai mendapatkan <WeaponEffect_Num:[StateArg3]> poin aliemus ketika pertama kali memicu \"resonansi\" setiap putaran."
   },
   State_126463_Name = {
     Text = "Negara@Monster Liz Pemantauan Kerusakan Cahaya yang menggoda"
@@ -2152,13 +2149,10 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
   State_130387_Name = {
     Text = "Pemakaman Takdir"
   },
-  State_130388_Name = {
+  State_130388_Desc = {
     Text = "<RetainIconKeywords:Retain>: Mendapatkan [DescArg1] Energi-s"
   },
   State_130389_Desc = {
-    Text = "Setelah play, semua Awakener mendapatkan [DescArg1] poin Aliemus"
-  },
-  State_130389_Name = {
     Text = "Setelah play, semua Awakener mendapatkan [DescArg1] poin Aliemus"
   },
   State_130390_Desc = {
@@ -2482,7 +2476,7 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
   State_132669_Name = {
     Text = "Hyperdimensi Takdir α"
   },
-  State_132840_Name = {
+  State_132840_Desc = {
     Text = "Bonus efek kepribadian Kartu Perintah \"24\" berlipat ganda. Setelah melepaskan Exalt, efek bonus kepribadian berlipat ganda tidak berlaku pada giliran ini"
   },
   State_132891_Desc = {
@@ -2531,7 +2525,7 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
     Text = "<CutKeywords:Penghakiman Takdir>"
   },
   State_133395_Desc = {
-    Text = "[Layer] kartu perintah berikutnya yang dimainkan akan memicu \"Jelajah Dimensi\"."
+    Text = "[Layer] Kartu perintah berikutnya yang di-play akan memicu \"Penjelajahan Dimensi\"."
   },
   State_133395_Name = {
     Text = "Jelajah Dimensi"
@@ -2565,12 +2559,6 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
   },
   State_133994_Name = {
     Text = "Prisma Singularitas"
-  },
-  State_133998_Desc = {
-    Text = "Kerusakan, perisai, perubahan Kekuatan kartu ini meningkat [DescArg2]%, efek akhir kerusakan tentakel, pemulihan HP, racun tetap, serangan balik tetap meningkat [DescArg1]%, dihapus saat akhir giliran atau setelah dimainkan."
-  },
-  State_133998_Name = {
-    Text = "<TempPowerKeywords1:Penguatan Sementara [DescArg1]>"
   },
   State_133999_Desc = {
     Text = "Setiap 1 tumpukan meningkatkan kerusakan yang ditimbulkan kartu ini, peningkatan Kekuatan dan Kerusakan Tentakel tetap, Racun tetap, Final DMG Counter tetap sebesar 2%; Final DMG efek Perisai tetap, pemulihan HP tetap, STR▼ meningkat sebesar 1%, dihapus setelah giliran berakhir atau setelah di-play."
@@ -2673,7 +2661,7 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
     Text = "Perisai yang dihasilkan pemakainya meningkat <WeaponEffect_Num:[StateArg1]%>, saat pemakai melakukan \"Serangan Lanjutan\" + <WeaponEffect_Num:[StateArg2]%> penguatan sementara, maksimal aktif 5 kali per giliran."
   },
   State_134384_Desc = {
-    Text = "[Layer] kartu perintah berikutnya yang dimainkan akan memicu \"Jelajah Dimensi\"."
+    Text = "[Layer] Kartu perintah berikutnya yang di-play akan memicu \"Penjelajahan Dimensi\"."
   },
   State_134384_Name = {
     Text = "Jelajah Dimensi"
@@ -2690,17 +2678,17 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
   State_134391_Name = {
     Text = "<SingularityKeywords3:Jelajah Dimensi>"
   },
-  State_135232_Name = {
-    Text = "<AwakerCard_24Lost:<SingularityKeywords:Lompatan Singularitas>: Selama sisa giliran ini, setelah Awakened lain memainkan kartu perintah, konsumsi 1 tumpukan <SilkKeywords:Tenun Takdir> untuk melancarkan serangan lanjutan \"<DerivativeCardKeywords_137:Benang Tanpa Akhir>\">"
+  State_135232_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:Lompatan Singularitas>: Selama sisa giliran ini, setelah Awakened lain memainkan kartu perintah, konsumsi 1 tumpukan <SilkKeywords:Tenun Takdir> untuk melancarkan serangan lanjutan \"<DerivativeCardKeywords_144:Benang Tanpa Akhir>\">"
   },
-  State_135233_Name = {
-    Text = "<SingularityKeywords:Lompatan Singularitas>: Selama sisa giliran ini, setelah Awakened lain memainkan kartu perintah, konsumsi 1 tumpukan <SilkKeywords:Tenun Takdir> untuk melancarkan serangan lanjutan \"<DerivativeCardKeywords_137:Benang Tanpa Akhir>\""
+  State_135233_Desc = {
+    Text = "<SingularityKeywords:Lompatan Singularitas>: Selama sisa giliran ini, setelah Awakened lain memainkan kartu perintah, konsumsi 1 tumpukan <SilkKeywords:Tenun Takdir> untuk melancarkan serangan lanjutan \"<DerivativeCardKeywords_144:Benang Tanpa Akhir>\""
   },
-  State_135919_Name = {
-    Text = "<AwakerCard_24Lost:<SingularityKeywords:Lompatan Singularitas>: Selama sisa giliran ini, setelah Awakened lain memainkan kartu perintah, konsumsi 1 tumpukan <SilkKeywords:Tenun Takdir> untuk melancarkan serangan lanjutan \"<DerivativeCardKeywords_137:Benang Tanpa Akhir>\">"
+  State_135919_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:Lompatan Singularitas>: Selama sisa giliran ini, setelah Awakened lain memainkan kartu perintah, konsumsi 1 tumpukan <SilkKeywords:Tenun Takdir> untuk melancarkan serangan lanjutan \"<DerivativeCardKeywords_144:Benang Tanpa Akhir>\">"
   },
-  State_135920_Name = {
-    Text = "<SingularityKeywords:Lompatan Singularitas>: Selama sisa giliran ini, setelah Awakened lain memainkan kartu perintah, konsumsi 1 tumpukan <SilkKeywords:Tenun Takdir> untuk melancarkan serangan lanjutan \"<DerivativeCardKeywords_137:Benang Tanpa Akhir>\""
+  State_135920_Desc = {
+    Text = "<SingularityKeywords:Lompatan Singularitas>: Selama sisa giliran ini, setelah Awakened lain memainkan kartu perintah, konsumsi 1 tumpukan <SilkKeywords:Tenun Takdir> untuk melancarkan serangan lanjutan \"<DerivativeCardKeywords_144:Benang Tanpa Akhir>\""
   },
   State_135921_Desc = {
     Text = "Kerusakan yang ditimbulkan oleh Bangun meningkat sebesar 25%."
@@ -2727,10 +2715,10 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
     Text = "<KaiHuajishu:Benih Bulu>"
   },
   State_139688_Desc = {
-    Text = "Tim Unik: Arithmetica Limit +1, efek sejenis tidak dapat ditumpuk. Setiap 10 poin Aliemus Dasar yang dimiliki Pemakai, efek <Corrosion:Corrosion> tetap yang diberikan meningkat sebesar <WeaponEffect_Num:[StateArg1]%>, dan Embryo Fusion yang diberikan meningkat sebesar <WeaponEffect_Num:[Float:StateArg2]%>."
+    Text = "Tim Unik: Arithmetica Limit +1, efek sejenis tidak dapat ditumpuk. Setiap 10 poin Aliemus Dasar yang dimiliki Pemakai, efek <Corrosion:Corrosion> tetap yang diberikan meningkat sebesar <WeaponEffect_Num:[StateArg1]%>, dan <EmbryoFusionIconKeywords:Embryo Fusion> yang diberikan meningkat sebesar <WeaponEffect_Num:[Float:StateArg2]%>."
   },
   State_139688_WeaponDesc = {
-    Text = "Arithmetica Limit +1, efek sejenis tidak dapat ditumpuk. Setiap 10 poin Aliemus Dasar yang dimiliki Pemakai, efek <Corrosion:Corrosion> tetap yang diberikan meningkat sebesar <WeaponEffect_Num:[StateArg1]%>, dan Embryo Fusion yang diberikan meningkat sebesar <WeaponEffect_Num:[Float:StateArg2]%>."
+    Text = "Arithmetica Limit +1, efek sejenis tidak dapat ditumpuk. Setiap 10 poin Aliemus Dasar yang dimiliki Pemakai, efek <Corrosion:Corrosion> tetap yang diberikan meningkat sebesar <WeaponEffect_Num:[StateArg1]%>, dan <EmbryoFusionIconKeywords:Embryo Fusion> yang diberikan meningkat sebesar <WeaponEffect_Num:[Float:StateArg2]%>."
   },
   State_139689_Desc = {
     Text = "Tim Unik: Setelah menggunakan \"Crimson Furnace\", Pemakai mendapatkan Aliemus sebesar <WeaponEffect_Num:[StateArg1]%> dari Aliemus Dasar, dengan cooldown 3 giliran."
@@ -2739,7 +2727,7 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
     Text = "Setelah menggunakan \"Crimson Furnace\", pemakai memperoleh Aliemus sebesar <WeaponEffect_Num:[StateArg1]%> dari Aliemus Dasar, cooldown 3 ronde."
   },
   State_139977_Desc = {
-    Text = "Jika mengeluarkan \"Serangan\" pada giliran ini, maka \"Serangan\"+ [DescArg1]% penetrasi kerusakan; jika tidak, di akhir giliran +[Layer] Pelindung."
+    Text = "Selama giliran ini, \"Pukulan\" juga memberikan setengah Kerusakan kepada musuh di belakang target. Jika tidak memainkan \"Pukulan\", pada akhir giliran memperoleh Penghalang +[Layer]."
   },
   State_139977_Name = {
     Text = "Bintang Beast"
@@ -2758,7 +2746,7 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
     Text = "Setiap 1 tumpukan yang dimiliki, Efek akhir dari Kerusakan, Perisai tetap, pemulihan HP tetap, Strength tetap, STR▼, Kerusakan tentakel ditingkatkan, Racun tetap, Counter tetap yang diberikan oleh Exalt berikutnya dari Tubuh Terjaga ini pada ronde ini meningkat sebesar 1%."
   },
   State_140135_Name = {
-    Text = "<BreedingKeywords2:Festival Pembiakan>"
+    Text = "<BreedingKeywords1:Festival Pembiakan>"
   },
   State_140186_WeaponDesc = {
     Text = "Jumlah semua kerusakan Whale Leap +1."
@@ -2948,7 +2936,7 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
   State_140873_Name = {
     Text = "<AdaptKeywords:Adaptasi>"
   },
-  State_140877_Name = {
+  State_140877_Desc = {
     Text = "Berlaku tambahan [DescArg1] kali"
   },
   State_141468_Desc = {
@@ -3152,18 +3140,6 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
   State_142954_Name = {
     Text = "Arithmetica Limit"
   },
-  State_143002_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>: Belum dikonfigurasi"
-  },
-  State_143002_Name = {
-    Text = "Satogua SR (teks sementara)"
-  },
-  State_143004_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>: Belum dikonfigurasi"
-  },
-  State_143004_Name = {
-    Text = "Senjata Khusus Satogua (Teks Sementara)"
-  },
   State_143005_Desc = {
     Text = "<PVPWeaponKeywords:Roda takdir>: Belum dikonfigurasi"
   },
@@ -3212,12 +3188,6 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
   State_143012_Name = {
     Text = "Burung Shatack SR (teks sementara)"
   },
-  State_143013_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>: Belum dikonfigurasi"
-  },
-  State_143013_Name = {
-    Text = "Genesis Ogier SR (Teks Sementara)"
-  },
   State_143014_Desc = {
     Text = "<PVPWeaponKeywords:Roda takdir>: Sebelum \"Exalt\" kehilangan 25% HP saat ini; Setelah \"Exalt\" memberikan [StateArg1] Kerusakan kepada semua musuh dan Menyerap HP sejumlah yang sama."
   },
@@ -3236,23 +3206,11 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
   State_143017_Name = {
     Text = "Senjata Khusus Lantigos (Teks Sementara)"
   },
-  State_143018_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>: Belum dikonfigurasi"
-  },
-  State_143018_Name = {
-    Text = "Genesis Tulu SR (teks sementara)"
-  },
   State_143019_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>: Setelah \"Exalt\", berikan [StateArg1] tumpukan <PVPBless:Berkat> kepada semua musuh."
+    Text = "<PVPWeaponKeywords:Roda takdir>: Setelah \"Exalt\", terapkan [StateArg1] stacks <PVPBless:Berkah> kepada seluruh musuh."
   },
   State_143019_Name = {
     Text = "Kebenaran yang Menyenangkan"
-  },
-  State_143020_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>: Belum dikonfigurasi"
-  },
-  State_143020_Name = {
-    Text = "Senjata Khusus Genesis Ogier (Teks Sementara)"
   },
   State_143022_Desc = {
     Text = "<PVPWeaponKeywords:Roda takdir>: Belum dikonfigurasi"
@@ -3273,13 +3231,13 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
     Text = "Pencerahan Sebab Akibat"
   },
   State_143331_Desc = {
-    Text = "Sebelum ronde berikutnya berakhir, menanggung setengah Kerusakan untuk <StatusApplier:>, status ini Tim Unik per tim, efek dihapus ketika salah satu dari kedua pihak yang terikat mati, tidak dapat diusir."
+    Text = "Sebelum akhir giliran berikutnya, menanggung separuh kehilangan HP akibat Kerusakan untuk <StatusApplier:>. Negara ini Tim Unik untuk setiap tim, Efek ini dihapus saat unit ini atau salah satu dari <StatusApplier:> yang terikat mati, tidak dapat didispel."
   },
   State_143331_Name = {
     Text = "Menanggung Kerusakan"
   },
   State_143333_Desc = {
-    Text = "Sebelum ronde berikutnya dimulai, <StatusApplier:> menanggung setengah Kerusakan untuknya, status ini Tim Unik per tim, efek dihapus ketika salah satu dari kedua pihak yang terikat mati, tidak dapat diusir."
+    Text = "Sebelum awal giliran berikutnya, <StatusApplier:> menanggung separuh kehilangan HP akibat Kerusakan untuknya. Negara ini Tim Unik untuk setiap tim, Efek ini dihapus saat unit ini atau salah satu dari <StatusApplier:> yang terikat mati, tidak dapat didispel."
   },
   State_143333_Name = {
     Text = "Kerusakan Dialihkan"
@@ -3294,7 +3252,7 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
     Text = "Memberikan Berlaku tambahan 1 kali kepada \"Budak-Gaunt\". Saat mem-play \"Budak-Gaunt\", konsumsi 1 tumpukan, batas maksimal 9 tumpukan, tidak dihapus saat pertempuran berakhir."
   },
   State_143340_Name = {
-    Text = "<BattueKeywords:Pemburuan>"
+    Text = "<BattueKeywords1:Pemburuan>"
   },
   State_143386_Desc = {
     Text = "Menanggung setengah Kerusakan untuk <StatusApplier:>, tidak dapat diusir."
@@ -3308,7 +3266,7 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
   State_143387_Name = {
     Text = "Kerusakan Dialihkan"
   },
-  State_143406_Name = {
+  State_143406_Desc = {
     Text = "Kartu ini berlaku tambahan [DescArg1] kali"
   },
   State_143408_Desc = {
@@ -3483,7 +3441,7 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
     Text = "<WormGrowth:Santap Kenyang>"
   },
   State_145229_Desc = {
-    Text = "Kamu juga bagian dari Berkah ini~. Dapat dikonsumsi oleh Exalt Caraboo untuk mendapatkan buff, Negara ini maksimal menumpuk hingga 5 stacks. Tidak dihapus setelah pertempuran berakhir"
+    Text = "Kamu juga bagian dari Berkah~. Dapat dikonsumsi oleh Exalt Caraboo untuk mendapatkan buff, Negara ini dapat ditumpuk hingga 5 lapisan, tidak dihapus setelah pertarungan berakhir."
   },
   State_145229_Name = {
     Text = "<SacrificialMark:Persembahan>"
@@ -3519,7 +3477,7 @@ Setelah diperoleh, hapus dan tambahkan kembali status demonstrasi [Layer] lapisa
     Text = "<CardKeyWord:Tembakan Ganda>"
   },
   State_145554_Desc = {
-    Text = "Unik Tim: Setelah eksplorasi dimulai, tambahkan 1 kartu <Falltospace1[StateArg3]:「Menginjakkan Kaki di Dunia」> ke dalam dek. 「Menginjakkan Kaki di Dunia」: Mengonsumsi 0 daya komputasi. Memberikan <WeaponEffect_Num:[StateArg1]%> serangan pemakai serta <WeaponEffect_Num:[Float:StateArg4]%> HP maksimum sebagai kerusakan <Corrosion:erosi> tetap kepada semua musuh, membuat kartu perintah Awakened lain di setiap posisi mendapatkan efek <ErosionColorInkKeywords:kekacauan kognitif> dan mengocok 1 kartu <Falltospace2[StateArg3]:「Jatuh ke Atas」> ke dalam tumpukan kartu. <RetainIconKeywords:Pertahankan>. <DepleteIconKeywords:Konsumsi>."
+    Text = "Unik Tim: Setelah eksplorasi dimulai, tambahkan 1 kartu <Falltospace1[StateArg3]:\"Menginjakkan Kaki di Dunia\"> ke dalam dek. \"Menginjakkan Kaki di Dunia\": Mengonsumsi 0 daya komputasi. Memberikan <WeaponEffect_Num:[StateArg1]%> serangan pemakai serta <WeaponEffect_Num:[Float:StateArg4]%> HP maksimum sebagai kerusakan <Corrosion:erosi> tetap kepada semua musuh, membuat kartu perintah Awakened lain di setiap posisi mendapatkan efek <ErosionColorInkKeywords:kekacauan kognitif> dan mengocok 1 kartu <Falltospace2[StateArg3]:\"Jatuh ke Atas\"> ke dalam tumpukan kartu. <RetainIconKeywords:Pertahankan>. <DepleteIconKeywords:Konsumsi>."
   },
   State_145554_Name = {
     Text = "Jatuh ke Atas"
@@ -3669,9 +3627,6 @@ Musuh
   State_145693_WeaponDesc = {
     Text = "Kartu tidak akan masuk ke tumpukan kartu buang selama fase pembuangan, melainkan tetap berada di tangan."
   },
-  State_145694_Name = {
-    Text = "Bersimbiosis dengan Rawa Hitam"
-  },
   State_145698_Desc = {
     Text = "Prioritas menyerang <StatusApplier:> yang terkunci, saat memilih target tunggal hanya dapat memilih target yang terkunci, mengabaikan Taunt dan sembunyi."
   },
@@ -3684,13 +3639,13 @@ Musuh
     Text = "Setiap stacks meningkatkan batas HP sebesar 10% CON Caraboo, \"Kepuasan\" maksimal ditumpuk hingga 50 stacks. Jika saat mendapatkan Negara ini sudah mencapai batas, setiap 1 stacks yang melebihi batas akan diganti dengan memulihkan HP sebesar 3 kali lipat jumlah yang setara. Setiap Pertarungan non-Pemimpin maksimal mendapatkan 10 stacks \"Kepuasan\". Tidak dihapus saat pertarungan berakhir."
   },
   State_145709_Name = {
-    Text = "<WormGrowth:Santap Kenyang>"
+    Text = "<WormGrowth1:Santap Kenyang>"
   },
   State_145710_Desc = {
-    Text = "Kamu juga bagian dari Berkah ini~. Dapat dikonsumsi oleh Exalt Caraboo untuk mendapatkan buff, Negara ini maksimal menumpuk hingga 5 stacks. Tidak dihapus setelah pertempuran berakhir"
+    Text = "Kamu juga bagian dari Berkah~. Dapat dikonsumsi oleh Exalt Caraboo untuk mendapatkan buff, Negara ini dapat ditumpuk hingga 5 lapisan, tidak dihapus setelah pertarungan berakhir."
   },
   State_145710_Name = {
-    Text = "<SacrificialMark:Persembahan>"
+    Text = "<SacrificialMark1:Persembahan>"
   },
   State_145901_Desc = {
     Text = [=[
@@ -3704,7 +3659,7 @@ Pihak kami
     Text = "Perubahan HP Setelah Penelusuran Balik"
   },
   State_146041_Desc = {
-    Text = "Tubuh Terjaga ini merasa terlepas dari keramaian dunia.\n·Tidak dapat melakukan Aksi apapun sebelum giliran berakhir, mengurangi 99% Kerusakan, jika target tidak memiliki Resistance maka target akan mendapatkan Resistance.\n·Saat efek berakhir, memberikan <Damage:[Layer]> Kerusakan Murni kepada semua sekutu.\n·Jika target memiliki Resistance saat efek diberikan, Tipu Daya langsung berakhir dan Kerusakan terhadap target berlipat ganda."
+    Text = "Awakener ini merasa terbebas dari hiruk-pikuk dunia.\n· Tidak dapat melakukan tindakan apa pun sebelum giliran berakhir, mengurangi 99% kerusakan, jika target tidak memiliki Resistance, target akan memperoleh Resistance.\n· Saat Efek berakhir, berikan <Damage:[Layer]> Kerusakan Murni kepada seluruh sekutu.\n· Jika target memiliki Resistance saat diterapkan, segera akhiri Tipu Daya dan kerusakan pada target berlipat ganda."
   },
   State_146041_Name = {Text = "Tipu Daya"},
   State_146043_Desc = {
@@ -3779,7 +3734,7 @@ Pihak kami
   State_146155_Name = {Text = "Berkat"},
   State_146155_WeaponDesc = {Text = "Tidak"},
   State_146202_Desc = {
-    Text = "Membuat Awakener ini merasa terlepas dari keramaian dunia.\n·Tidak dapat melakukan Aksi apapun sebelum ronde berakhir, mengurangi 99% Kerusakan, jika target tidak memiliki Resistance maka target akan mendapatkan Resistance.\n·Saat Efek berakhir, memberikan Kerusakan Murni sejumlah layer yang sama kepada semua sekutu.\n·Jika saat diberikan target memiliki Resistance, maka Buai segera berakhir dan Kerusakan terhadap target berlipat ganda."
+    Text = "Membuat Awakener ini merasa terbebas dari hiruk-pikuk dunia.\n· Tidak dapat melakukan tindakan apa pun sebelum giliran berakhir, mengurangi 99% kerusakan, jika target tidak memiliki Resistance, target akan memperoleh Resistance.\n· Saat Efek berakhir, berikan Kerusakan Murni sebesar jumlah stacks kepada seluruh sekutu.\n· Jika target memiliki Resistance saat diterapkan, segera akhiri Tipu Daya dan kerusakan pada target berlipat ganda."
   },
   State_146202_Name = {
     Text = "<CardKeyWord:Buai>"
@@ -3929,7 +3884,7 @@ Pihak kami
     Text = "Efek <DerivativeCardKeywords_152:\"Anugerah Peri\"> <Blessing:Anugerah> dari kartu berikutnya yang di-play meningkat 50%"
   },
   State_147737_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>: Saat dipasang, mendapatkan [StateArg1] <MaxHPKeywords:Max HP>. Saat giliran dimulai, menimbulkan <Damage:[Damage:StateArg2]> kerusakan <PVPBleedingKeywords:Bleed> kepada semua musuh,"
+    Text = "<PVPWeaponKeywords:Roda takdir>: Saat diperlengkapi, peroleh [StateArg1] <MaxHPKeywords:Max HP>. Di awal giliran, berikan <Damage:[Damage:StateArg2]> kerusakan <PVPBleedingKeywords:Bleed> kepada seluruh musuh."
   },
   State_147737_Name = {
     Text = "Dari kegelapan ke kegelapan"
@@ -3965,7 +3920,7 @@ Pihak kami
     Text = "Negara@Aktivitas Caraboo menambahkan batas Keyflare sementara_Chaos biasa"
   },
   State_147797_Desc = {
-    Text = "Kemungkinan mendapatkan atau kehilangan Aliemus, <PowerIconKeywords:Kekuatan>, HP, Keyflare, dan Arithmetica serta draw kartu."
+    Text = "Dapat memperoleh atau kehilangan Aliemus, HP, Keyflare, Arithmetica, dan Draw, serta dapat memperoleh <PowerIconKeywords:Kekuatan> atau menurunkan <ExhaustionIconKeywords:Kekuatan>."
   },
   State_147797_Name = {
     Text = "Cokelat <Italic:Pistoles de Marie>"
@@ -3976,22 +3931,22 @@ Pihak kami
   State_147800_Name = {
     Text = "Cokelat <Italic:Pistoles de Marie>"
   },
-  State_147869_Name = {
+  State_147869_Desc = {
     Text = "Ambil [Layer] kartu"
   },
-  State_147870_Name = {
+  State_147870_Desc = {
     Text = "Menyebabkan semua musuh mengalami [Layer] putaran Kelemahan"
   },
-  State_147871_Name = {
+  State_147871_Desc = {
     Text = "Mendapatkan [Energy:DescArg1] poin Aliemus"
   },
-  State_147872_Name = {
+  State_147872_Desc = {
     Text = "Menyebabkan semua musuh menerima [Layer] putaran rentan"
   },
-  State_147873_Name = {
+  State_147873_Desc = {
     Text = "Mendapatkan [Layer] Aritmetika"
   },
-  State_147874_Name = {
+  State_147874_Desc = {
     Text = "Mendapatkan [Block:DescArg1] Perisai"
   },
   State_147962_Desc = {
@@ -4001,27 +3956,27 @@ Pihak kami
     Text = "Jalan dunia yang murni."
   },
   State_147967_Desc = {
-    Text = "「Putra Suci·Malam Putih」 menambahkan [DescArg1]% <BleedingIconKeywords:Bleed> pada kerusakan yang ditimbulkan."
+    Text = "\"Putra Suci·Malam Putih\" menambahkan [DescArg1]% <BleedingIconKeywords:Bleed> pada kerusakan yang ditimbulkan."
   },
   State_147967_Name = {Text = "Tanda dosa"},
   State_147968_Desc = {
-    Text = "Batas 3 lapisan. Saat beralih ke niat serangan, kerusakan yang ditimbulkan oleh 「Putra Suci·Malam Putih」 meningkat 25% dan mengonsumsi 1 lapisan."
+    Text = "Batas 3 lapisan. Saat beralih ke niat serangan, kerusakan yang ditimbulkan oleh \"Putra Suci·Malam Putih\" meningkat 25% dan mengonsumsi 1 lapisan."
   },
   State_147968_Name = {
     Text = "Penyelamatan dari penderitaan"
   },
   State_147969_Desc = {
-    Text = "Saat 「Putra Suci·Malam Putih」 berada dalam niat \"Hati Suci\", setiap 1 Kartu perintah yang dimainkan mengumpulkan 2 lapisan <MonsterPolluxFever:Kegilaan>."
+    Text = "Saat \"Putra Suci·Malam Putih\" berada dalam niat \"Hati Suci\", setiap 1 Kartu perintah yang dimainkan mengumpulkan 2 lapisan <MonsterPolluxFever:Kegilaan>."
   },
   State_147969_Name = {
     Text = "Perjanjian Baru Wahyu Ilahi"
   },
   State_147971_Desc = {
-    Text = "Awakener ini belum Awaken… saat akan dikalahkan akan memulihkan HP dan mendapatkan 1 stacks <InvincibleUntilRoused:Pemadatan Inti Perak>, setelah Awaken hapus <InvincibleUntilRoused:Pemadatan Inti Perak> dan mulai bertarung dalam wujud sejatinya."
+    Text = "Awakener ini belum Awaken… Saat akan dikalahkan, akan melakukan HP Recovery dan mendapatkan 1 tumpukan <InvincibleUntilRoused:Pemadatan Inti Perak>, setelah melepaskan Kebangkitan, di akhir giliran akan menghapus <InvincibleUntilRoused:Pemadatan Inti Perak> dan mulai bertarung dalam wujud sejatinya."
   },
   State_147971_Name = {Text = "Not Roused"},
   State_147972_Desc = {
-    Text = "Setiap lapisan menambahkan 1% <BleedingIconKeywords:Bleed> pada kerusakan yang ditimbulkan oleh 「Putra Suci·Malam Putih」."
+    Text = "Setiap lapisan menambahkan 1% <BleedingIconKeywords:Bleed> pada kerusakan yang ditimbulkan oleh \"Putra Suci·Malam Putih\"."
   },
   State_147972_Name = {
     Text = "<MonsterSinMarkKeywords:Tanda Dosa>"
@@ -4039,31 +3994,19 @@ Pihak kami
     Text = "Utusan Ilahi Pembawa Lentera"
   },
   State_147993_Desc = {
-    Text = "Batas 3 lapisan. Saat beralih ke niat serangan, kerusakan yang ditimbulkan oleh 「Putra Suci·Malam Putih」 meningkat 25% dan mengonsumsi 1 lapisan."
+    Text = "Batas 3 lapisan. Saat beralih ke niat serangan, kerusakan yang ditimbulkan oleh \"Putra Suci·Malam Putih\" meningkat 25% dan mengonsumsi 1 lapisan."
   },
   State_147993_Name = {
     Text = "Penyelamatan dari penderitaan"
   },
   State_148020_Desc = {
-    Text = "Imun terhadap semua kerusakan dan tidak dapat kehilangan HP, dihapus setelah Awaken."
+    Text = "Imun terhadap semua kerusakan dan tidak dapat kehilangan HP. Setelah melepaskan Kebangkitan, dihapus di akhir giliran."
   },
   State_148020_Name = {
     Text = "Pemadatan Inti Perak"
   },
   State_148021_Name = {
     Text = "Negara@Penanda penghapusan Imun Kebangkitan monster umum sebelum Awaken"
-  },
-  State_148073_Name = {
-    Text = "Tarik 1 kartu"
-  },
-  State_148074_Desc = {
-    Text = "Kartu tidak akan masuk ke tumpukan kartu buang selama fase pembuangan, melainkan tetap berada di tangan."
-  },
-  State_148074_Name = {
-    Text = "<RetainIconKeywords:Simpan>"
-  },
-  State_148074_WeaponDesc = {
-    Text = "Kartu tidak akan masuk ke tumpukan kartu buang selama fase pembuangan, melainkan tetap berada di tangan."
   },
   State_148076_Name = {
     Text = "Pemantau kartu yang dimainkan di Jalan Dunia Bersih"
@@ -4099,7 +4042,7 @@ Pihak kami
     Text = "Rantai Pengikat"
   },
   State_148387_Desc = {
-    Text = "Awakener ini belum Awaken… saat akan dikalahkan akan memulihkan HP dan mendapatkan 1 stacks <InvincibleUntilRoused:Pemadatan Inti Perak>, setelah Awaken hapus <InvincibleUntilRoused:Pemadatan Inti Perak> dan mulai bertarung dalam wujud sejatinya."
+    Text = "Awakener ini belum Awaken… Saat akan dikalahkan, akan melakukan HP Recovery dan mendapatkan 1 tumpukan <InvincibleUntilRoused:Pemadatan Inti Perak>, setelah melepaskan Kebangkitan, di akhir giliran akan menghapus <InvincibleUntilRoused:Pemadatan Inti Perak> dan mulai bertarung dalam wujud sejatinya."
   },
   State_148387_Name = {Text = "Not Roused"},
   State_148391_Desc = {
@@ -4183,19 +4126,13 @@ Pihak kami
   State_148520_Name = {
     Text = "Rancor Terikat"
   },
-  State_148522_Desc = {
-    Text = "Tim Unik: Perisai dan kekuatan yang diberikan oleh \"Exalt\" Pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>."
-  },
-  State_148524_Desc = {
-    Text = "Tim Unik: Perisai dan kekuatan yang diberikan oleh \"Exalt\" Pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Perisai yang diberikan oleh \"Pertahanan\" Pemakai meningkat sebesar <WeaponEffect_Num:[StateArg2]%>. Setelah Pemakai memainkan \"Pertahanan\", dapatkan kekuatan sebesar <WeaponEffect_Num:[StateArg3]%> dari ATK Pemakai."
-  },
   State_148540_Desc = {
     Text = "Latensi[Layer]: Arithmetica Cost dari [StateArg1] Kartu perintah dengan Arithmetica tertinggi milik <AwakerName:[DescArg1]> berkurang [StateArg2]."
   },
   State_148540_Name = {
     Text = "Cermin Penglihatan - Latensi[Layer]"
   },
-  State_148541_Name = {
+  State_148541_Desc = {
     Text = "Hapus efek \"Stagnation\" dari Kartu Awakener pilihan di tangan"
   },
   State_148544_Desc = {
@@ -4216,7 +4153,7 @@ Pihak kami
   State_148548_Name = {
     Text = "Meraup Bayangan Terbalik"
   },
-  State_148549_Name = {
+  State_148549_Desc = {
     Text = "Memicu semua efek \"Prepare\" yang ada di tangan"
   },
   State_148553_Desc = {
@@ -4255,11 +4192,11 @@ Pihak kami
   State_148561_Name = {
     Text = "<ExclamationPointColour:Keinginan yang Terdistorsi>"
   },
-  State_148562_Name = {
+  State_148562_Desc = {
     Text = "Awakener yang dipilih mendapatkan 10 poin Aliemus"
   },
   State_148563_Desc = {
-    Text = "Latensi[Layer]: Perisai dan pemulihan HP yang didapatkan dari Exalt berikutnya oleh <AwakerName:[DescArg1]> meningkat [StateArg1]%."
+    Text = "Tunda[Layer] ：Perisai akhir dan pemulihan HP yang didapatkan <AwakerName:[DescArg1]> dari Ledakan Fury berikutnya meningkat [StateArg1]％."
   },
   State_148563_Name = {
     Text = "Bulu Keadilan - Latensi[Layer]"
@@ -4271,7 +4208,7 @@ Pihak kami
     Text = "Benang Takdir"
   },
   State_148569_Desc = {
-    Text = "Perisai dan pemulihan HP yang didapatkan dari Exalt berikutnya oleh <AwakerName:[DescArg1]> meningkat [Layer]%."
+    Text = "Perisai akhir dan pemulihan HP yang didapatkan <AwakerName:[DescArg1]> dari Ledakan Fury berikutnya meningkat [Layer]％."
   },
   State_148569_Name = {
     Text = "Bulu Keadilan"
@@ -4288,8 +4225,32 @@ Pihak kami
   State_148574_Name = {
     Text = "Benang Takdir - Latensi[Layer]"
   },
-  State_148575_Name = {
+  State_148575_Desc = {
     Text = "Awakener yang dipilih mendapatkan 20 poin Aliemus"
+  },
+  State_148975_Desc = {
+    Text = "Kartu tidak akan masuk ke tumpukan kartu buang selama fase pembuangan, melainkan tetap berada di tangan."
+  },
+  State_148975_Name = {
+    Text = "<RetainIconKeywords:Simpan>"
+  },
+  State_148975_WeaponDesc = {
+    Text = "Kartu tidak akan masuk ke tumpukan kartu buang selama fase pembuangan, melainkan tetap berada di tangan."
+  },
+  State_148978_Desc = {
+    Text = "<PVPWeaponKeywords:Roda takdir>: Belum dikonfigurasi"
+  },
+  State_148978_Name = {
+    Text = "Ogier: Oathbound SR (Teks Sementara)"
+  },
+  State_148980_Desc = {
+    Text = "Tarik 1 kartu"
+  },
+  State_148985_Desc = {
+    Text = "<PVPWeaponKeywords:Roda takdir>: Belum dikonfigurasi"
+  },
+  State_148985_Name = {
+    Text = "Senjata Eksklusif Ogier: Oathbound (Teks Sementara)"
   },
   State_149089_Name = {
     Text = "Negara@Penanda Aliemus Menelan Kecil Anjing Lentera"
@@ -4299,10 +4260,10 @@ Pihak kami
   },
   State_149092_Name = {Text = "Menelan"},
   State_149094_Desc = {
-    Text = "Tim Unik: Perisai Dasar yang dihasilkan dari Exalt Pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Setelah Pemakai play Kartu perintah yang menyebabkan <WeaknessIconKeywords:Weakness>, Perisai Dasar yang dihasilkan oleh Kartu perintah Pemakai berikutnya meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Saat menggunakan \"Crimson Furnace\", Draw satu kartu skill dengan Arithmetica Cost tertinggi milik Pemakai, <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num: [StateArg1]>, cooldown 3 ronde."
+    Text = "Tim Unik: Perisai Dasar yang diberikan oleh Exalt Pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Setelah Pemakai play Kartu perintah yang menyebabkan <WeaknessIconKeywords:Weakness>, Perisai Dasar yang diberikan oleh Kartu perintah Pemakai berikutnya meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Saat menggunakan \"Crimson Furnace\", tarik satu kartu skill dengan Arithmetica Cost tertinggi milik Pemakai, <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num: [StateArg1]>, cooldown 3 giliran."
   },
   State_149094_WeaponDesc = {
-    Text = "Perisai Dasar yang dihasilkan dari Exalt Pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Setelah Pemakai play Kartu perintah yang menyebabkan <WeaknessIconKeywords:Weakness>, Perisai Dasar yang dihasilkan oleh Kartu perintah Pemakai berikutnya meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Saat menggunakan \"Crimson Furnace\", Draw satu kartu skill dengan Arithmetica Cost tertinggi milik Pemakai, <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num: [StateArg1]>, cooldown 3 ronde."
+    Text = "Perisai Dasar yang diberikan oleh Exalt Pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Setelah Pemakai play Kartu perintah yang menyebabkan <WeaknessIconKeywords:Weakness>, Perisai Dasar yang diberikan oleh Kartu perintah Pemakai berikutnya meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Saat menggunakan \"Crimson Furnace\", tarik satu kartu skill dengan Arithmetica Cost tertinggi milik Pemakai, <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num: [StateArg1]>, cooldown 3 giliran."
   },
   State_149122_Desc = {
     Text = "Setelah mati, segera Memanggil satu \"Kawanan Hati\" atau \"Kawanan Skul\" secara acak, menurunkan \"Efek Kluster\"-nya sebesar 1 stacks."
@@ -4369,13 +4330,13 @@ Pihak kami
     Text = "Max HP berkurang [Layer], dibelah dua setelah pertempuran berakhir."
   },
   State_149167_Name = {
-    Text = "<BoneHitKeywords:Scathe>"
+    Text = "<BlueKeyWord:Scathe>"
   },
   State_149169_Desc = {
     Text = "Setiap stacks meningkatkan batas HP sebesar 15% CON Caraboo, \"Kepuasan\" maksimal ditumpuk hingga 50 stacks. Jika saat mendapatkan Negara ini sudah mencapai batas, setiap 1 stacks yang melebihi batas akan diganti dengan memulihkan HP sebesar 3 kali lipat jumlah yang setara. Setiap Pertarungan non-Pemimpin maksimal mendapatkan 10 stacks \"Kepuasan\". Tidak dihapus saat pertarungan berakhir."
   },
   State_149169_Name = {
-    Text = "<WormGrowth:Santap Kenyang>"
+    Text = "<WormGrowth2:Santap Kenyang>"
   },
   State_149172_Desc = {
     Text = "Tim Unik: Setelah Pemakai play Kartu perintah yang menyebabkan <WeaknessIconKeywords:Weakness>, Perisai Dasar yang dihasilkan oleh Kartu perintah Pemakai berikutnya meningkat sebesar <WeaponEffect_Num:[StateArg1]%>."
@@ -4516,7 +4477,7 @@ Pihak kami
     Text = "Kerusakan Exalt yang diterima +50%"
   },
   State_149265_Desc = {
-    Text = "Setelah mati, segera Memanggil satu \"Wendigo\" acak, menurunkan \"Efek Kluster\"-nya sebesar 1 layer."
+    Text = "Setelah mati, segera Memanggil satu \"Kluster Salju Mati\" atau \"Kluster Pemakan Wick\", menurunkan \"Efek Kluster\"-nya sebesar 1 lapisan."
   },
   State_149265_Name = {
     Text = "Efek Kluster"
@@ -4534,7 +4495,7 @@ Pihak kami
     Text = "Tenggelam dalam Bayangan"
   },
   State_149270_Desc = {
-    Text = "Setelah mati, segera Memanggil satu \"Wendigo\" acak, menurunkan \"Efek Kluster\"-nya sebesar 1 layer."
+    Text = "Setelah mati, segera Memanggil satu \"Kluster Pemakan Wick\" atau \"Kluster Salju Mati\", menurunkan \"Efek Kluster\"-nya sebesar 1 lapisan."
   },
   State_149270_Name = {
     Text = "Efek Kluster"
@@ -4543,7 +4504,7 @@ Pihak kami
     Text = "Negara@Catatan Stack Stagnation Pendoa Lentera"
   },
   State_149391_Desc = {
-    Text = "Awakener ini belum Awaken… saat akan dikalahkan akan memulihkan HP dan mendapatkan 1 stacks <InvincibleUntilRoused:Pemadatan Inti Perak>, setelah Awaken hapus <InvincibleUntilRoused:Pemadatan Inti Perak> dan mulai bertarung dalam wujud sejatinya."
+    Text = "Awakener ini belum Awaken… Saat akan dikalahkan, akan melakukan HP Recovery dan mendapatkan 1 tumpukan <InvincibleUntilRoused:Pemadatan Inti Perak>, setelah melepaskan Kebangkitan, di akhir giliran akan menghapus <InvincibleUntilRoused:Pemadatan Inti Perak> dan mulai bertarung dalam wujud sejatinya."
   },
   State_149391_Name = {Text = "Not Roused"},
   State_149398_Desc = {
@@ -4608,28 +4569,28 @@ Pihak kami
   },
   State_149618_Desc = {
     Text = [[
-Setelah 2 ronde, picu efek berikut:
-Dapatkan [DescArg1] poin Arithmetica. 
-Dapatkan [DescArg2] poin Kekuatan. 
-Dapatkan [DescArg3] poin Keyflare. 
-Dapatkan [DescArg5] poin Aliemus. 
-Draw [DescArg6] kartu.
-Dapatkan [DescArg7] poin sementara DMG Amplification.
-Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
+Setelah 2 ronde, memicu efek berikut:
+Mendapatkan [DescArg1] poin Arithmetica. 
+Mendapatkan [DescArg2] poin kekuatan. 
+Mendapatkan [DescArg3] poin Keyflare. 
+Mendapatkan [DescArg5] poin Aliemus tetap. 
+Menarik [DescArg6] kartu.
+Mendapatkan [DescArg7] poin DMG Amplification sementara.
+Membuat semua musuh sementara mengurangi [DescArg4] poin kekuatan.]]
   },
   State_149618_Name = {
     Text = "Kesempatan Terlewat 2"
   },
   State_149619_Desc = {
     Text = [[
-Setelah 1 ronde, picu efek berikut:
-Dapatkan [DescArg1] poin Arithmetica. 
-Dapatkan [DescArg2] poin Kekuatan. 
-Dapatkan [DescArg3] poin Keyflare. 
-Dapatkan [DescArg5] poin Aliemus. 
-Draw [DescArg6] kartu.
-Dapatkan [DescArg7] poin sementara DMG Amplification.
-Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
+Setelah 1 ronde, memicu efek berikut:
+Mendapatkan [DescArg1] poin Arithmetica. 
+Mendapatkan [DescArg2] poin kekuatan. 
+Mendapatkan [DescArg3] poin Keyflare. 
+Mendapatkan [DescArg5] poin Aliemus tetap. 
+Menarik [DescArg6] kartu.
+Mendapatkan [DescArg7] poin DMG Amplification sementara.
+Membuat semua musuh sementara mengurangi [DescArg4] poin kekuatan.]]
   },
   State_149619_Name = {
     Text = "Kesempatan Terlewat 1"
@@ -4708,7 +4669,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Muslihat Manis"
   },
   State_149744_Desc = {
-    Text = "[Layer] Berkah berikutnya yang di-play tidak akan memicu efek negatif"
+    Text = "[Layer] kartu \"Berkat\" Caraboo berikutnya tidak akan memicu \"Bayaran\"."
   },
   State_149744_Name = {
     Text = "Perlindungan Peri"
@@ -4729,35 +4690,17 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_149782_Name = {
     Text = "Buah Segala Perubahan"
   },
-  State_149787_Desc = {
-    Text = "Setiap 1 lapisan yang dimiliki, Final DMG Kartu perintah Sumpah Palsu·Ogier meningkat [DescArg2]%, jumlah draw kartu saat awal ronde -1, Crit. DMG meningkat [DescArg3]%, batas [DescArg1] lapisan, tidak dihapus saat pertempuran berakhir."
-  },
-  State_149787_Name = {
-    Text = "<KuangNu:Arus Tersembunyi>"
-  },
-  State_149788_Desc = {
-    Text = "Saat play \"Skill\" Sumpah Kegelapan·Ogier, konsumsi 1 stacks untuk Draw 1 kartu \"Pertahanan\", dapatkan Retain sebelum di-play berikutnya, batas [DescArg1] stacks, tidak dihapus saat pertempuran berakhir."
-  },
-  State_149788_Name = {
-    Text = "<ShuZui:Dosa Sendiri>"
-  },
   State_149789_Desc = {
-    Text = "Setiap 1 lapisan yang dimiliki, Final DMG Kartu perintah Sumpah Palsu·Ogier meningkat 33%, jumlah draw kartu saat awal ronde -1, batas [DescArg1] lapisan, tidak dihapus saat pertempuran berakhir."
+    Text = "Setiap memiliki 1 tumpukan, Final DMG Kartu perintah Ogier: Oathbound meningkat 33%, jumlah Draw di awal giliran berkurang 1. Maksimal [DescArg1] tumpukan, tidak dihapus saat pertempuran berakhir."
   },
   State_149789_Name = {
-    Text = "<KuangNu:Arus Tersembunyi>"
-  },
-  State_149790_Desc = {
-    Text = "Setiap 1 lapisan yang dimiliki, Final DMG Kartu perintah Sumpah Palsu·Ogier meningkat [DescArg2]%, jumlah draw kartu saat awal ronde -1, batas [DescArg1] lapisan, tidak dihapus saat pertempuran berakhir."
-  },
-  State_149790_Name = {
-    Text = "<KuangNu:Arus Tersembunyi>"
+    Text = "<AnYong:Arus Bawah>"
   },
   State_149791_Desc = {
-    Text = "Saat play \"Skill\" Sumpah Kegelapan·Ogier, konsumsi 1 stacks untuk Draw 1 kartu \"Pertahanan\", dapatkan Retain sebelum di-play berikutnya, batas [DescArg1] stacks, tidak dihapus saat pertempuran berakhir."
+    Text = "Saat play \"Skill\" Ogier: Oathbound, konsumsi 1 tumpukan untuk Draw 1 \"Pertahanan\" Ogier: Oathbound. Kartu tersebut memperoleh Retain hingga di-play berikutnya. Maksimal [DescArg1] tumpukan, tidak dihapus saat pertempuran berakhir."
   },
   State_149791_Name = {
-    Text = "<ShuZui:Dosa Sendiri>"
+    Text = "<ZiZui:Rasa Bersalah>"
   },
   State_149814_Desc = {
     Text = "DMG Amplification Sementara +[Layer]%."
@@ -4775,49 +4718,73 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_149892_Name = {
     Text = "Kebenaran Yang Senyap"
   },
+  State_149913_Desc = {
+    Text = "Sebelum giliran berakhir, balikkan status <WeaknessIconKeywords:Weakness> dan <VulnerabilityIconKeywords:Vulnerable> kepada pihak musuh. [Rusak parah, tidak dapat berlaku]"
+  },
   State_149913_Name = {
-    Text = "Negara@Efek Khusus Harta Cacing Makrofag_Tinct Rusak"
+    Text = "Cermin Peramal (Rusak)"
+  },
+  State_149914_Desc = {
+    Text = "Memiliki 0 lapisan perisai kabut, di akhir ronde menghapus 0 poin Keyflare musuh. [Rusak total, tidak dapat berlaku, tidak dapat diperbaiki]"
   },
   State_149914_Name = {
-    Text = "Negara@Efek Khusus Harta Cacing Makrofag_William Rusak"
+    Text = "Kunci Iblis (Rusak)"
+  },
+  State_149915_Desc = {
+    Text = "Memiliki 50 lapisan perisai kabut, di akhir ronde menghapus 350 poin Keyflare musuh. [Rusak permanen setelah melepaskan \"Atas Nama Kunci Perak·Tempa Ulang\"]"
   },
   State_149915_Name = {
-    Text = "Negara@Efek Khusus Harta Cacing Makrofag_William"
+    Text = "Kunci Iblis"
+  },
+  State_149916_Desc = {
+    Text = "Saat ronde dimulai, mendapatkan <CardKeyWord:Perisai Es> sebesar 0% dari Max HP. [Rusak parah, tidak dapat berlaku]"
   },
   State_149916_Name = {
-    Text = "Negara@Efek Khusus Harta Cacing Makrofag_Castor Rusak"
+    Text = "Bulu Keadilan (Rusak)"
+  },
+  State_149917_Desc = {
+    Text = "Menambahkan <BleedingIconKeywords:Bleed> 0% pada kerusakan yang diberikan. [Rusak parah, tidak dapat berlaku]"
   },
   State_149917_Name = {
-    Text = "Negara@Efek Khusus Harta Cacing Makrofag_Rantai Darah Helot Rusak"
+    Text = "Mata Pemusnah (Rusak)"
   },
-  State_149918_Name = {
-    Text = "Negara@Tes Awal Giliran Cacing Makrofag"
+  State_149919_Desc = {
+    Text = "Sebelum ronde berakhir, membalikkan Negara <WeaknessIconKeywords:Weakness> dan <VulnerabilityIconKeywords:Vulnerable> kepada musuh. [Rusak setelah memblokir penuh serangan musuh selama 1 ronde]"
   },
   State_149919_Name = {
-    Text = "Negara@Efek Khusus Harta Cacing Makrofag_Tinct"
+    Text = "Cermin Penglihatan"
+  },
+  State_149920_Desc = {
+    Text = "Setiap giliran, memberikan [DescArg1] tumpuk <MonsterCutKeywords:Penghakiman Takdir>. [Hancurkan dan hapus Luka tanpa dasar setelah mendapatkannya]"
   },
   State_149920_Name = {
-    Text = "Negara@Efek Khusus Harta Cacing Makrofag_Arachne"
+    Text = "Benang Takdir"
+  },
+  State_149921_Desc = {
+    Text = "Setiap giliran, memberikan [DescArg1] tumpuk <MonsterCutKeywords:Penghakiman Takdir>. [Rusak parah, tidak dapat berlaku]"
   },
   State_149921_Name = {
-    Text = "Negara@Efek Khusus Harta Cacing Makrofag_Arachne Rusak"
+    Text = "Benang Takdir (Rusak)"
+  },
+  State_149922_Desc = {
+    Text = "Saat ronde dimulai, mendapatkan <CardKeyWord:Perisai Es> sebesar 3% dari Max HP ([DescArg2]). [Rusak setelah <CardKeyWord:Perisai Es> Pecahkan 2 kali, tersisa [DescArg1] kali]"
   },
   State_149922_Name = {
-    Text = "Negara@Efek Khusus Harta Cacing Makrofag_Castor"
+    Text = "Bulu Keadilan"
+  },
+  State_149923_Desc = {
+    Text = "Menambahkan <BleedingIconKeywords:Bleed> 35% pada kerusakan yang diberikan. [Rusak setelah melepaskan Burst 5 kali, tersisa [DescArg1] kali]"
   },
   State_149923_Name = {
-    Text = "Negara@Efek Khusus Harta Cacing Makrofag_Rantai Darah Helot"
+    Text = "Mata Pemusnah"
   },
   State_149930_Desc = {
-    Text = "Setiap 1 stacks yang dimiliki, Final DMG Kartu perintah Sumpah Kegelapan·Ogier meningkat 50%, jumlah Draw saat ronde dimulai -1, batas [DescArg1] stacks, tidak dihapus saat pertempuran berakhir."
+    Text = "Setiap memiliki 1 tumpukan, Final DMG Kartu perintah Ogier: Oathbound meningkat 50%, jumlah Draw di awal giliran berkurang 1. Maksimal [DescArg1] tumpukan, tidak dihapus saat pertempuran berakhir."
   },
   State_149930_Name = {
-    Text = "<KuangNu2:Arus Tersembunyi>"
+    Text = "<AnYong2:Arus Bawah>"
   },
   State_149931_Desc = {
-    Text = "Terdapat 7 jenis Efek, meliputi: mendapatkan STR, Draw, mendapatkan Arithmetica, mendapatkan Keyflare, peningkatan DMG Amplification Sementara, semua Awakener mendapatkan Aliemus, sementara menurunkan STR semua musuh."
-  },
-  State_149931_Name = {
     Text = "<Blessing:Hadiah>"
   },
   State_149933_Name = {
@@ -4831,6 +4798,960 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_149939_Name = {
     Text = "Rantai Pengikat"
+  },
+  State_150110_Desc = {
+    Text = "Saat memberikan kerusakan yang tidak diblokir, ubah 5% menjadi <IntoxicationIconKeywords:Racun>, dan tingkatkan Max HP diri sendiri sebesar 1%. Setiap kali kehilangan HP, maksimal kehilangan 5% Max HP ([DescArg1])."
+  },
+  State_150110_Name = {
+    Text = "Buah Godaan"
+  },
+  State_150116_Desc = {
+    Text = "Dihapus setelah giliran dimulai. Setelah mencapai 10 lapisan, segera bertindak setelah play kartu berikutnya dan beralih ke niat berikutnya."
+  },
+  State_150116_Name = {
+    Text = "Kegilaan Sementara"
+  },
+  State_150118_Desc = {
+    Text = "Awalnya memiliki 10 tumpukan Kegilaan Sementara. Setiap menerima 1 kali Active DMG, mendapatkan 1 tumpukan Kegilaan Sementara."
+  },
+  State_150118_Name = {
+    Text = "Amuk Kesakitan"
+  },
+  State_150121_Desc = {
+    Text = "Awalnya memiliki 10 tumpukan Kegilaan Sementara. Setiap menerima 1 kali Active DMG, mendapatkan 1 tumpukan Kegilaan Sementara."
+  },
+  State_150121_Name = {
+    Text = "Amuk Kesakitan"
+  },
+  State_150413_Desc = {
+    Text = "Dihapus setelah giliran dimulai. Setelah mencapai 10 lapisan, segera bertindak setelah play kartu berikutnya dan beralih ke niat berikutnya."
+  },
+  State_150413_Name = {
+    Text = "Kegilaan Sementara"
+  },
+  State_150441_Desc = {
+    Text = "Tidak dapat bertindak, menghapus 1 tumpukan saat akhir giliran."
+  },
+  State_150441_Name = {
+    Text = "Segala Tercekik"
+  },
+  State_150483_Name = {
+    Text = "Entitas Terjaga dengan Kerusakan Tertinggi"
+  },
+  State_150484_Name = {
+    Text = "Entitas Terjaga dengan Kerusakan Tertinggi"
+  },
+  State_150488_Desc = {
+    Text = "Tampilan uji"
+  },
+  State_150488_Name = {
+    Text = "Negara@Hitungan Harta Cacing Makrofag Saat Ini"
+  },
+  State_150510_Desc = {
+    Text = "<RetainIconKeywordsColour:Akumulasi [Layer]>"
+  },
+  State_150512_Desc = {
+    Text = "<RetainIconKeywordsColour:Akumulasi [Layer]>"
+  },
+  State_150534_Desc = {
+    Text = "Setiap giliran akan mendapatkan Abu sisa lama sebesar 1% Max HP, namun pihak musuh setiap giliran mendapatkan <BoneHitKeywords:Scathe> sebesar 15% Max HP."
+  },
+  State_150534_Name = {Text = "Terpecah"},
+  State_150541_Name = {
+    Text = "Tujuh Bintang Sejajar"
+  },
+  State_150543_Desc = {
+    Text = "Tidak dapat bertindak, menghapus 1 tumpukan saat akhir giliran."
+  },
+  State_150543_Name = {
+    Text = "Segala Tercekik"
+  },
+  State_150544_Desc = {
+    Text = "Jika di tangan terdapat 2 kartu dengan nama yang sama, gabungkan dan tingkatkan kartu dengan nama yang sama."
+  },
+  State_150544_Name = {
+    Text = "Akumulasi 2"
+  },
+  State_150620_Name = {
+    Text = "Cermin Penglihatan"
+  },
+  State_150634_Desc = {
+    Text = "Tidak dapat melakukan Aksi, tersisa [DescArg1] giliran."
+  },
+  State_150634_Name = {
+    Text = "Segala Tercekik"
+  },
+  State_150861_Desc = {
+    Text = "<FeverTips:Setelah di-play, musuh langsung bertindak>"
+  },
+  State_151359_Name = {
+    Text = "<IntoxicationColour:Racun>"
+  },
+  State_151504_Desc = {
+    Text = [[
+Tes. Atribut pemain, opsional.
+Ubah atribut <BlueKeyWord:test_gcrbf_target_flg>.
+0=Tidak menghitung target, 1=Musuh baris depan, 2=Musuh baris belakang, 3=Musuh acak.]]
+  },
+  State_151504_Name = {
+    Text = "Tes · Penanda Target"
+  },
+  State_151505_Desc = {
+    Text = [[
+Tes. Atribut pemain, opsional.
+Ubah atribut <BlueKeyWord:test_gcrbf_caster_flg>.
+0=Pelafal default, 1/2/3/4=Urutan posisi Awakener, 5=Pemain.]]
+  },
+  State_151505_Name = {
+    Text = "Tes · Penanda Pelafal"
+  },
+  State_151506_Desc = {
+    Text = [[
+Uji coba. Atribut pemain, wajib.
+Ubah atribut <BlueKeyWord:test_gcrbf_fm_flg>.
+1=Kerusakan, 2=Pemulihan, 3=Perisai, 4=Aliemus, 5=Racun, 6=Kekuatan, 7=Trauma Sentuh, 8=Counter, 9=Penghakiman, 10=Drain, 11=Corrosion.]]
+  },
+  State_151506_Name = {
+    Text = "Uji Coba · Identifikasi Tipe"
+  },
+  State_151523_Desc = {
+    Text = "Setiap kali menimbulkan 1 kali kerusakan pada ronde ini, akan menimbulkan 1 kali <FixedDamage:Kerusakan Murni> sebesar [DescArg1]% <PowerIconKeywords:Temporary STR> pada target."
+  },
+  State_151523_Name = {
+    Text = "Panggilan Lemuria"
+  },
+  State_151539_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Aura Nekropolis>"
+  },
+  State_151540_Desc = {
+    Text = "Biaya Arithmetica Kartu perintah pertama setiap giliran -[Layer]."
+  },
+  State_151540_Name = {
+    Text = "<School_4:Aura Teater Nasib>"
+  },
+  State_151541_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Aura Nekropolis>, <Unit7Resonance_Tips2: Aura Lemuria>"
+  },
+  State_151542_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips3: Aura Teater Nasib>"
+  },
+  State_151543_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Aura Nekropolis>, <Unit7Resonance_Tips3: Aura Teater Nasib>"
+  },
+  State_151544_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Aura Nekropolis>, <Unit7Resonance_Tips2: Aura Lemuria>, <Unit7Resonance_Tips3: Aura Teater Nasib>"
+  },
+  State_151545_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips2: Aura Lemuria>, <Unit7Resonance_Tips3: Aura Teater Nasib>"
+  },
+  State_151546_WeaponDesc = {
+    Text = "Mengubah aritmetika kartu sebelum bermain"
+  },
+  State_151547_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips2: Aura Lemuria>"
+  },
+  State_151550_Desc = {
+    Text = "Biaya Arithmetica Kartu perintah pertama setiap giliran -[DescArg1], dikonsumsi setelah memanggil faksi."
+  },
+  State_151550_Name = {
+    Text = "<Unit7Resonance_Tips3: Aura Teater Nasib>"
+  },
+  State_151551_Desc = {
+    Text = "Setelah giliran berakhir, berikan DMG sebesar [DescArg1]% Max HP kepada musuh dengan HP tertinggi, dikonsumsi setelah mengumpulkan faksi."
+  },
+  State_151551_Name = {
+    Text = "<Unit7Resonance_Tips2: Aura Lemuria>"
+  },
+  State_151552_Desc = {
+    Text = "Setelah giliran berakhir, semua Awakener memperoleh [DescArg1] Aliemus, dikonsumsi setelah mengumpulkan faksi."
+  },
+  State_151552_Name = {
+    Text = "<Unit7Resonance_Tips1: Aura Nekropolis>"
+  },
+  State_151569_Desc = {
+    Text = "Tes. Nilai kembalian interface Hitung Hasil Sesuai Formula."
+  },
+  State_151569_Name = {
+    Text = "Tes · Hasil Formula"
+  },
+  State_151909_Desc = {
+    Text = "<PVPWeaponKeywords:Roda takdir>: Belum dikonfigurasi"
+  },
+  State_151909_Name = {
+    Text = "Teka-Teki Penujum"
+  },
+  State_151910_Desc = {
+    Text = "<PVPWeaponKeywords:Roda takdir>: Belum dikonfigurasi"
+  },
+  State_151910_Name = {
+    Text = "Dia dan Lubang Pohonnya"
+  },
+  State_151922_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips4: Aura Raja Dewa>"
+  },
+  State_151923_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Aura Nekropolis>, <Unit7Resonance_Tips4: Aura Raja Dewa>"
+  },
+  State_151924_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips2: Aura Lemuria>, <Unit7Resonance_Tips4: Aura Raja Dewa>"
+  },
+  State_151925_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Aura Nekropolis>, <Unit7Resonance_Tips2: Aura Lemuria>, <Unit7Resonance_Tips4: Aura Raja Dewa>"
+  },
+  State_151926_Desc = {
+    Text = "Setelah giliran berakhir, biaya Arithmetica semua Kartu perintah di tangan yang memiliki Prepare -[DescArg1], dikonsumsi setelah memanggil faksi."
+  },
+  State_151926_Name = {
+    Text = "<Unit7Resonance_Tips4: Aura Raja Dewa>"
+  },
+  State_151927_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips3: Aura Teater Nasib>, <Unit7Resonance_Tips4: Aura Raja Dewa>"
+  },
+  State_151929_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips2: Aura Lemuria>, <Unit7Resonance_Tips3: Aura Teater Nasib>, <Unit7Resonance_Tips4: Aura Raja Dewa>"
+  },
+  State_151930_Desc = {
+    Text = "Exalt berikutnya dari Awakener mana pun dianggap sebagai Over-Exaltation. Jika sudah merupakan Over-Exaltation, kembalikan 100% Aliemus Dasar. Setelah dilepaskan, tarik semua Kartu perintah miliknya dan ubah biaya Arithmetica-nya menjadi 0."
+  },
+  State_151930_Name = {
+    Text = "Bukti Raja Dewa"
+  },
+  State_151931_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Aura Nekropolis>, <Unit7Resonance_Tips2: Aura Lemuria>, <Unit7Resonance_Tips3: Aura Teater Nasib>, <Unit7Resonance_Tips4: Aura Raja Dewa>"
+  },
+  State_151932_Desc = {
+    Text = "<RetainIconKeywords:Retain>: <Unit7Resonance_Tips1: Aura Nekropolis>, <Unit7Resonance_Tips3: Aura Teater Nasib>, <Unit7Resonance_Tips4: Aura Raja Dewa>"
+  },
+  State_151948_Desc = {
+    Text = "Berlaku tambahan [DescArg1] kali"
+  },
+  State_151950_Desc = {
+    Text = "Telah memperoleh Aliemus sebanyak [Layer] kali melalui \"Skill\" pada giliran ini."
+  },
+  State_151950_Name = {Text = "Bisikan"},
+  State_151995_Desc = {
+    Text = "Setelah melepaskan Posse berikutnya, Balas 10% Max HP."
+  },
+  State_151995_Name = {
+    Text = "Dukungan Clementine"
+  },
+  State_152002_Desc = {
+    Text = [[
+Setiap stack membuat "Kartu perintah" miliknya dianggap memiliki [DescArg2] stack <PowerKeywords:Memperkuat>, maksimal 5 stack.
+Saat total perolehan mencapai 5/10/15/20/25 stack dalam penjelajahan ini, buat 1 <Chongzubiaoben:"Taksidermi Serangga"> dan masukkan secara permanen ke dalam dek. (Total perolehan saat ini: [DescArg3] stack)]]
+  },
+  State_152002_Name = {
+    Text = "Riwayat Diagnosa"
+  },
+  State_152003_Desc = {
+    Text = "Setiap kali menerima Kerusakan aktif atau Kerusakan tentakel pada giliran ini, Pemakai memperoleh 1 stack \"Riwayat Diagnosa\" saat giliran berikutnya dimulai. Setiap stack membuat \"Kartu perintah\" miliknya dianggap memiliki [DescArg1] stack <PowerKeywords:Memperkuat>, maksimal 5 stack. Dihapus saat giliran berakhir."
+  },
+  State_152003_Name = {Text = "Diagnosa"},
+  State_152004_Desc = {
+    Text = [[
+Setiap stack membuat "Kartu perintah" miliknya dianggap memiliki [DescArg2] stack <PowerKeywords:Memperkuat>, maksimal 5 stack.
+Saat total perolehan mencapai 5/10/15/20/25 stack dalam penjelajahan ini, buat 1 <Chongzubiaoben:"Taksidermi Serangga"> dan masukkan secara permanen ke dalam dek. (Total perolehan saat ini: [DescArg3] stack)]]
+  },
+  State_152004_Name = {
+    Text = "Riwayat Diagnosa"
+  },
+  State_152006_Desc = {
+    Text = "Setiap kali menerima Kerusakan aktif atau Kerusakan tentakel pada giliran ini, Pemakai memperoleh 1 stack \"Riwayat Diagnosa\" saat giliran berikutnya dimulai. Setiap stack membuat \"Kartu perintah\" miliknya dianggap memiliki [DescArg1] stack <PowerKeywords:Memperkuat>, maksimal 5 stack. Dihapus saat giliran berakhir."
+  },
+  State_152006_Name = {Text = "Diagnosa"},
+  State_152007_Desc = {
+    Text = "Setiap kali menerima Kerusakan aktif atau Kerusakan tentakel pada giliran ini, Pemakai memperoleh 1 stack \"Riwayat Diagnosa\" saat giliran berikutnya dimulai. Setiap stack membuat \"Kartu perintah\" miliknya dianggap memiliki [DescArg1] stack <PowerKeywords:Memperkuat>, maksimal 5 stack. Dihapus saat giliran berakhir."
+  },
+  State_152007_Name = {Text = "Diagnosa"},
+  State_152008_Desc = {
+    Text = [[
+Setiap stack membuat "Kartu perintah" miliknya dianggap memiliki [DescArg2] stack <PowerKeywords:Memperkuat>, maksimal 5 stack.
+Saat total perolehan mencapai 5/10/15/20/25 stack dalam penjelajahan ini, buat 1 <Chongzubiaoben:"Taksidermi Serangga"> dan masukkan secara permanen ke dalam dek. (Total perolehan saat ini: [DescArg3] stack)]]
+  },
+  State_152008_Name = {
+    Text = "Riwayat Diagnosa"
+  },
+  State_152009_Desc = {
+    Text = [[
+Setiap stack membuat "Kartu perintah" miliknya dianggap memiliki [DescArg2] stack <PowerKeywords:Memperkuat>, maksimal 5 stack.
+Saat total perolehan mencapai 5/10/15/20/25 stack dalam penjelajahan ini, buat 1 <Chongzubiaoben:"Taksidermi Serangga"> dan masukkan secara permanen ke dalam dek. (Total perolehan saat ini: [DescArg3] stack)]]
+  },
+  State_152009_Name = {
+    Text = "Riwayat Diagnosa"
+  },
+  State_152010_Desc = {
+    Text = "Setiap kali menerima Kerusakan aktif atau Kerusakan tentakel pada giliran ini, Pemakai memperoleh 1 stack \"Riwayat Diagnosa\" saat giliran berikutnya dimulai. Setiap stack membuat \"Kartu perintah\" miliknya dianggap memiliki [DescArg1] stack <PowerKeywords:Memperkuat>, maksimal 5 stack. Dihapus saat giliran berakhir."
+  },
+  State_152010_Name = {Text = "Diagnosa"},
+  State_152011_Desc = {
+    Text = "Setiap kali menerima Kerusakan aktif atau Kerusakan tentakel pada giliran ini, Pemakai memperoleh 1 stack \"Riwayat Diagnosa\" saat giliran berikutnya dimulai. Setiap stack membuat \"Kartu perintah\" miliknya dianggap memiliki [DescArg1] stack <PowerKeywords:Memperkuat>, maksimal 5 stack. Dihapus saat giliran berakhir."
+  },
+  State_152011_Name = {Text = "Diagnosa"},
+  State_152012_Desc = {
+    Text = "Setiap kali menerima Kerusakan aktif atau Kerusakan tentakel pada giliran ini, Pemakai memperoleh 1 stack \"Riwayat Diagnosa\" saat giliran berikutnya dimulai. Setiap stack membuat \"Kartu perintah\" miliknya dianggap memiliki [DescArg1] stack <PowerKeywords:Memperkuat>, maksimal 5 stack. Dihapus saat giliran berakhir."
+  },
+  State_152012_Name = {Text = "Diagnosa"},
+  State_152013_Desc = {
+    Text = [[
+Setiap stack membuat "Kartu perintah" pemiliknya dianggap memiliki [DescArg2] stack <PowerKeywords:Memperkuat>, maksimal 5 stack.
+Saat total perolehan mencapai 5/10/15/20/25 stack dalam penjelajahan ini, buat 1 <Chongzubiaoben:"Taksidermi Serangga"> dan masukkan secara permanen ke dalam dek.]]
+  },
+  State_152013_Name = {
+    Text = "Riwayat Diagnosa"
+  },
+  State_152014_Desc = {
+    Text = "Setiap kali menerima Kerusakan aktif atau Kerusakan tentakel pada giliran ini, Pemakai memperoleh 1 stack \"Riwayat Diagnosa\" saat giliran berikutnya dimulai. Setiap stack membuat \"Kartu perintah\" miliknya dianggap memiliki [DescArg1] stack <PowerKeywords:Memperkuat>, maksimal 5 stack. Dihapus saat giliran berakhir."
+  },
+  State_152014_Name = {Text = "Diagnosa"},
+  State_152015_Desc = {
+    Text = "Setiap kali menerima Kerusakan aktif atau Kerusakan tentakel pada giliran ini, Pemakai memperoleh 1 stack \"Riwayat Diagnosa\" saat giliran berikutnya dimulai. Setiap stack membuat \"Kartu perintah\" miliknya dianggap memiliki [DescArg1] stack <PowerKeywords:Memperkuat>, maksimal 5 stack. Dihapus saat giliran berakhir."
+  },
+  State_152015_Name = {Text = "Diagnosa"},
+  State_152016_Desc = {
+    Text = [[
+Setiap stack membuat "Kartu perintah" pemiliknya dianggap memiliki [DescArg2] stack <PowerKeywords:Memperkuat>, maksimal 5 stack.
+Saat total perolehan mencapai 5/10/15/20/25 stack dalam penjelajahan ini, buat 1 <Chongzubiaoben:"Taksidermi Serangga"> dan masukkan secara permanen ke dalam dek.]]
+  },
+  State_152016_Name = {
+    Text = "Riwayat Diagnosa"
+  },
+  State_152017_Desc = {
+    Text = [[
+Setiap stack membuat "Kartu perintah" pemiliknya dianggap memiliki [DescArg2] stack <PowerKeywords:Memperkuat>, maksimal 5 stack.
+Saat total perolehan mencapai 5/10/15/20/25 stack dalam penjelajahan ini, buat 1 <Chongzubiaoben:"Taksidermi Serangga"> dan masukkan secara permanen ke dalam dek.]]
+  },
+  State_152017_Name = {
+    Text = "Riwayat Diagnosa"
+  },
+  State_152018_Desc = {
+    Text = [[
+Setiap stack membuat "Kartu perintah" pemiliknya dianggap memiliki [DescArg2] stack <PowerKeywords:Memperkuat>, maksimal 5 stack.
+Saat total perolehan mencapai 5/10/15/20/25 stack dalam penjelajahan ini, buat 1 <Chongzubiaoben:"Taksidermi Serangga"> dan masukkan secara permanen ke dalam dek.]]
+  },
+  State_152018_Name = {
+    Text = "Riwayat Diagnosa"
+  },
+  State_152061_Desc = {
+    Text = "Peningkatan STR yang dihasilkan semua Awakener meningkat [DescArg1]%."
+  },
+  State_152061_Name = {Text = "Berlari"},
+  State_152062_Desc = {
+    Text = "Tim Unik: Perisai Dasar dan Kekuatan tetap yang dihasilkan oleh Exalt Pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>."
+  },
+  State_152064_Desc = {
+    Text = "Setiap memiliki 1 tumpukan, Final DMG Kartu perintah Ogier: Oathbound meningkat [DescArg2]%, jumlah Draw di awal giliran berkurang 1, Crit. DMG meningkat [DescArg3]%. Maksimal [DescArg1] tumpukan, tidak dihapus saat pertempuran berakhir."
+  },
+  State_152064_Name = {
+    Text = "<AnYong1:Arus Bawah>"
+  },
+  State_152067_Desc = {
+    Text = "Perisai \"Pertahanan\" +64%, dan memperoleh Temporary STR setara dengan 32% Permanent STR saat ini."
+  },
+  State_152067_Name = {
+    Text = "Menyerbu Menuju Kejayaan"
+  },
+  State_152068_Desc = {
+    Text = "Saat play \"Skill\" Ogier: Oathbound, konsumsi 1 tumpukan untuk Draw 1 \"Pertahanan\" Ogier: Oathbound. Kartu tersebut memperoleh Retain hingga di-play berikutnya. Maksimal [DescArg1] tumpukan, tidak dihapus saat pertempuran berakhir."
+  },
+  State_152068_Name = {
+    Text = "<ZiZui1:Rasa Bersalah>"
+  },
+  State_152071_Desc = {
+    Text = "Tim Unik: Perisai Dasar dan Kekuatan tetap yang dihasilkan oleh Exalt Pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Perisai Dasar yang dihasilkan oleh \"Pertahanan\" Pemakai meningkat sebesar <WeaponEffect_Num:[StateArg2]%>. Setelah Pemakai play \"Pertahanan\", dapatkan Kekuatan sebesar <WeaponEffect_Num:[StateArg3]%> ATK Pemakai."
+  },
+  State_152072_Desc = {
+    Text = "Setiap memiliki 1 tumpukan, Final DMG Kartu perintah Ogier: Oathbound meningkat [DescArg2]%, jumlah Draw di awal giliran berkurang 1. Maksimal [DescArg1] tumpukan, tidak dihapus saat pertempuran berakhir."
+  },
+  State_152072_Name = {
+    Text = "<AnYong1:Arus Bawah>"
+  },
+  State_152073_Desc = {
+    Text = "Efek Perisai dan Balas HP yang dihasilkan semua Awakener berkurang [DescArg1]%, pada awal giliran semua Awakener memperoleh [DescArg2] Aliemus."
+  },
+  State_152073_Name = {
+    Text = "Menerjang Barisan"
+  },
+  State_152087_Desc = {
+    Text = "[DescArg1] Kartu telah dimasukkan. Efek <DerivativeCardKeywords_165:\"Ramuan\">: meningkatkan Efek resep Serangan Dasar, Pertahanan Dasar, dan Keterampilan sebesar [DescArg2]%."
+  },
+  State_152087_Name = {
+    Text = "Resep: Buff"
+  },
+  State_152088_Desc = {
+    Text = "[DescArg2] Kartu telah dimasukkan. Efek <DerivativeCardKeywords_165:\"Ramuan\">: memperoleh [Power:DescArg1] poin <PowerIconKeywords:Kekuatan>."
+  },
+  State_152088_Name = {
+    Text = "Resep: Serangan Dasar"
+  },
+  State_152089_Desc = {
+    Text = "[DescArg1] Kartu telah dimasukkan. Menggunakan kehampaan sebagai bahan, tidak akan menghasilkan apa pun yang berguna."
+  },
+  State_152089_Name = {
+    Text = "Resep: Gejala"
+  },
+  State_152090_Desc = {
+    Text = "[DescArg1] Kartu telah dimasukkan. Efek <DerivativeCardKeywords_165:\"Ramuan\">: masukkan [DescArg1] Kartu <DerivativeCardKeywords_115:\"Intuisi Tinggi\"> ke Hand."
+  },
+  State_152090_Name = {
+    Text = "Resep: Keterampilan"
+  },
+  State_152091_Desc = {
+    Text = "[DescArg1] Kartu telah dimasukkan. Menggunakan kehampaan sebagai bahan, tidak akan menghasilkan apa pun yang berguna."
+  },
+  State_152091_Name = {
+    Text = "Resep: Negara"
+  },
+  State_152092_Desc = {
+    Text = "[DescArg2] Kartu telah dimasukkan. Efek <DerivativeCardKeywords_165:\"Ramuan\">: memperoleh Perisai sebanyak <Block:[Block:DescArg1]> poin."
+  },
+  State_152092_Name = {
+    Text = "Resep: Pertahanan Dasar"
+  },
+  State_152101_Desc = {
+    Text = "\"Kartu perintah\" pada giliran ini dianggap memiliki [Layer] stack <PowerKeywords:Memperkuat>."
+  },
+  State_152101_Name = {
+    Text = "Klinik Imago"
+  },
+  State_152115_Desc = {
+    Text = "Efek ini berlaku maksimal 1 kali setiap giliran."
+  },
+  State_152115_Name = {
+    Text = "<TurnUniqueKeywords:Unik Per Giliran>"
+  },
+  State_152118_Desc = {
+    Text = [[
+Tes.
+Nilai atribut test_expect_new_cost pemain akan menentukan berapa Arithmetica saat ini diubah setelah kartu ini di-play. Tunduk pada aturan batas maksimum. Perlu disandingkan dengan <BlueKeyWord:Negara@Tes_Atur Arithmetica Saat Ini_Pantau> untuk penerimaan.]]
+  },
+  State_152118_Name = {
+    Text = "Tes · Petunjuk Operasi"
+  },
+  State_152119_Desc = {
+    Text = [[
+Tes.
+Pemantauan <BlueKeyWord:Setelah Mengonsumsi Arithmetica> telah terpicu sebanyak [Layer] kali.]]
+  },
+  State_152119_Name = {
+    Text = "Tes · Petunjuk Operasi 2"
+  },
+  State_152120_Desc = {
+    Text = [[
+Tes.
+Pantau event <BlueKeyWord:Setelah Memperoleh Arithmetica> dan <BlueKeyWord:Setelah Mengonsumsi Arithmetica>.]]
+  },
+  State_152120_Name = {
+    Text = "Tes · Pemantauan Arithmetica"
+  },
+  State_152121_Desc = {
+    Text = [[
+Tes.
+Pemantauan <BlueKeyWord:Setelah Memperoleh Arithmetica> telah terpicu sebanyak [Layer] kali.]]
+  },
+  State_152121_Name = {
+    Text = "Tes · Petunjuk Operasi 1"
+  },
+  State_152165_Desc = {
+    Text = "Efek akhir dari kerusakan yang dihasilkan kartu ini, peningkatan Kekuatan dan Kerusakan Tentakel tetap, Racun tetap, dan Counter tetap meningkat [DescArg2]%, dan efek akhir dari Perisai tetap yang dihasilkan, Balas HP tetap, dan STR▼ meningkat [DescArg1]%. Dihapus di akhir giliran atau setelah di-play."
+  },
+  State_152165_Name = {
+    Text = "<TempPowerKeywords1:Penguatan Sementara [DescArg1]>"
+  },
+  State_152219_Desc = {
+    Text = "[DescArg1] Kartu telah dimasukkan. Efek <DerivativeCardKeywords_165:\"Ramuan\">: masukkan Rouse dari <DerivativeCardKeywords_164:\"Periuk\"> yang telah dimasukkan ke Hand, dan ubah Arithmetica Cost-nya menjadi 0."
+  },
+  State_152219_Name = {
+    Text = "Resep: Rouse"
+  },
+  State_152225_Desc = {
+    Text = [[
+Tes.
+Setelah Negara saat ini diterapkan dan setelah ronde dimulai, Arithmetica akan diubah menjadi 7 poin melalui <BlueKeyWord:Atur Arithmetica Saat Ini>.]]
+  },
+  State_152225_Name = {
+    Text = "Tes · Atur Arithmetica"
+  },
+  State_152240_Desc = {
+    Text = "[Layer] lembar \"Pukulan\" berikutnya Berlaku tambahan 1 kali."
+  },
+  State_152240_Name = {
+    Text = "Kelahiran Kembali Gelombang Hitam"
+  },
+  State_152241_Desc = {
+    Text = "Tim Unik: Setelah eksplorasi dimulai, buat 1 lembar <FallNight[StateArg2]:\"Jatuh ke dalam Malam\"> dan masukkan ke dalam dek. <SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152241_Name = {
+    Text = "Dari kegelapan ke kegelapan"
+  },
+  State_152241_WeaponDesc = {
+    Text = "Setelah eksplorasi dimulai, buat 1 lembar <FallNight[StateArg2]:\"Jatuh ke dalam Malam\"> dan masukkan ke dalam dek. <SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152251_Desc = {
+    Text = "Untuk setiap 1 stack, peningkatan STR yang dihasilkan semua Awakener meningkat 4%, batas maksimal 8 stacks."
+  },
+  State_152251_Name = {Text = "Berlari"},
+  State_152252_Desc = {
+    Text = "Untuk setiap 1 stack, efek Perisai dan Balas HP yang dihasilkan semua Awakener berkurang 4%, pada awal giliran semua Awakener memperoleh 4 Aliemus. Batas maksimal 16 stacks."
+  },
+  State_152252_Name = {
+    Text = "Menerjang Barisan"
+  },
+  State_152316_Desc = {
+    Text = "Masukkan 3 \"Serangan Dasar\". <DerivativeCardKeywords_165:\"Ramuan\"> mendapatkan Efek: Buat secara acak \"Serangan Dasar\" milik Awakener yang bertarung dengan <DepleteIconKeywords:Biaya> tambahan untuk memenuhi Hand. Setelah dimainkan, Berlaku tambahan 1 kali."
+  },
+  State_152316_Name = {
+    Text = "<Red:Memperkuat>"
+  },
+  State_152317_Desc = {
+    Text = "Masukkan 3 \"Pertahanan Dasar\". <DerivativeCardKeywords_165:\"Ramuan\"> mendapatkan Efek: Buat secara acak \"Pertahanan Dasar\" milik Awakener yang bertarung dengan <DepleteIconKeywords:Biaya> tambahan untuk memenuhi Hand. Setelah dimainkan, Berlaku tambahan 1 kali."
+  },
+  State_152317_Name = {
+    Text = "<Red:Memperkuat>"
+  },
+  State_152318_Desc = {
+    Text = "Masukkan 3 \"Skill\". <DerivativeCardKeywords_165:\"Ramuan\"> mendapatkan Efek: Buat secara acak \"Skill\" milik Awakener yang bertarung dengan <DepleteIconKeywords:Biaya> tambahan untuk memenuhi Hand. Setelah dimainkan, Berlaku tambahan 1 kali."
+  },
+  State_152318_Name = {
+    Text = "<Red:Memperkuat>"
+  },
+  State_152325_Desc = {
+    Text = "Masukkan \"Kartu perintah\" dari 3 Awakener berbeda, setidaknya mencakup dua dari \"Serangan Dasar\", \"Pertahanan Dasar\", dan \"Skill\". <DerivativeCardKeywords_165:\"Ramuan\"> mendapatkan Efek: Exalt berikutnya Awakener pemilik Kartu yang dimasukkan dianggap sebagai Over-Exaltation. Jika sudah berupa Over-Exaltation, kembalikan 100% Aliemus Dasar."
+  },
+  State_152325_Name = {
+    Text = "<Purple:Pengawal Pribadi>"
+  },
+  State_152326_Desc = {
+    Text = "Masukkan \"Serangan Dasar\", \"Pertahanan Dasar\", dan \"Skill\" dari Awakener yang sama. <DerivativeCardKeywords_165:\"Ramuan\"> mendapatkan Efek: Awakener tersebut mendapatkan <Yellow:[DescArg1]> poin Aliemus tetap pada awal setiap giliran."
+  },
+  State_152326_Name = {
+    Text = "<Yellow:Bergelora>"
+  },
+  State_152327_Desc = {
+    Text = "Masukkan 3 Kartu perintah tidak turunan yang sama. <DerivativeCardKeywords_165:\"Ramuan\"> mendapatkan Efek: Final DMG +[DescArg1]%. Perisai dan pemulihan HP yang diberikan +[DescArg1]%."
+  },
+  State_152327_Name = {
+    Text = "<WhiteQuality:Ramuan Penyihir>"
+  },
+  State_152328_Desc = {
+    Text = "<AwakerName:[DescArg1]> mendapatkan <Yellow:[Layer]> poin Aliemus tetap pada awal setiap giliran."
+  },
+  State_152328_Name = {
+    Text = "<Yellow:Bergelora>"
+  },
+  State_152330_Desc = {
+    Text = "Tidak dapat dikeluarkan."
+  },
+  State_152330_Name = {
+    Text = "Tidak bisa dimainkan"
+  },
+  State_152330_WeaponDesc = {
+    Text = "Kartu tidak dapat dimainkan."
+  },
+  State_152342_Desc = {
+    Text = "Tingkat Bintang adalah [DescArg1] , stacks mewakili warna bintang (merah 1/biru 2/hijau 3)"
+  },
+  State_152342_Name = {
+    Text = "Astrologi 2"
+  },
+  State_152343_Desc = {
+    Text = "Tingkat Bintang adalah [DescArg1] , stacks mewakili warna bintang (merah 1/biru 2/hijau 3)"
+  },
+  State_152343_Name = {
+    Text = "Astrologi 3"
+  },
+  State_152344_Desc = {
+    Text = "Tingkat Bintang adalah [DescArg1] , stacks mewakili warna bintang (merah 1/biru 2/hijau 3)"
+  },
+  State_152344_Name = {
+    Text = "Astrologi 1"
+  },
+  State_152347_Desc = {
+    Text = "Memperoleh [Power:DescArg1] <PowerIconKeywords:STR>"
+  },
+  State_152359_Desc = {
+    Text = "Kehampaan tanpa makna, tanpa Efek khusus apa pun"
+  },
+  State_152360_Desc = {
+    Text = "Mendapatkan <Block:[Block:DescArg1]> poin Perisai"
+  },
+  State_152361_Desc = {
+    Text = "Masukkan Rouse yang sudah dimasukkan ke <DerivativeCardKeywords_164:\"Periuk\"> ke Hand, lalu ubah Arithmetica Cost-nya menjadi 0"
+  },
+  State_152362_Desc = {
+    Text = "Tambahkan [DescArg1] kartu <DerivativeCardKeywords_115:\"Intuisi Tinggi\"> ke tangan"
+  },
+  State_152363_Desc = {
+    Text = "Kehampaan tanpa makna, tanpa Efek khusus apa pun"
+  },
+  State_152364_Desc = {
+    Text = "Kehampaan tanpa makna, tanpa Efek khusus apa pun"
+  },
+  State_152377_Desc = {
+    Text = "Setelah dimainkan, menghasilkan 1 kartu <DerivativeCardKeywords_164:\"Periuk\"> dan menempatkannya di tangan"
+  },
+  State_152542_Desc = {
+    Text = "Saat Vivian memicu Affix \"Tidur Berkualitas\", konsumsi 1 stack agar efeknya tidak aktif lagi. Kekuatan, Corrosion, dan Aliemus yang dihasilkan oleh aksi tersebut meningkat [DescArg1]%. Hapus pada akhir giliran."
+  },
+  State_152542_Name = {
+    Text = "<WrathKeywords1:Amarah Mendidih>"
+  },
+  State_152833_Desc = {
+    Text = "Sebelum dirinya mati, setiap 1 lapis Penahanan memberikan [DescArg1] lapis Kekuatan kepada semua sekutu. Setelah 6 giliran, niatnya akan berubah menjadi \"Bunuh Diri\"."
+  },
+  State_152833_Name = {Text = "kutukan"},
+  State_152834_Desc = {
+    Text = "Kartu perintah ini ditahan oleh monster Pelarutan Bejana dan akan dikembalikan setelah monster Pelarutan Bejana mati."
+  },
+  State_152834_Name = {Text = "Ditahan"},
+  State_152835_Desc = {
+    Text = "Kartu telah dimanipulasi! Setelah dimainkan, menerima [Layer] poin kerusakan dan membuat stacks <CardKeyWord:Sabotase Tersembunyi> berkurang setengah."
+  },
+  State_152835_Name = {
+    Text = "<CardKeyWord:Merusak dalam Diam>"
+  },
+  State_152836_Desc = {
+    Text = "Menahan [DescArg1] Kartu perintah, mengembalikan Kartu perintah yang ditahan sebelum dirinya mati, Kartu yang ditahan akan memperkuat \"Pesona\" dan \"kutukan\"."
+  },
+  State_152836_Name = {Text = "Penahanan"},
+  State_152858_Desc = {
+    Text = "Mencatat jumlah Kartu yang Diwadahi, mengembalikan Kartu perintah yang ditahan sebelum dirinya mati, Kartu yang ditahan akan memperkuat \"Pesona\" dan \"kutukan\"."
+  },
+  State_152858_Name = {Text = "Penahanan"},
+  State_152890_Desc = {
+    Text = "Setiap stack mengurangi Final DMG, Balas HP, dan Perisai yang dihasilkan oleh dirinya sendiri sebesar 20%, maks 5 stack. Di akhir giliran, stack +1; saat memainkan Kartu perintah, stack -1. Jika mencapai 5 stack, hapus efek Entwined, hilangkan 50% Aliemus, dan Aliemus Dasar +50."
+  },
+  State_152890_Name = {
+    Text = "<BoneHitKeywords:Entwined>"
+  },
+  State_152892_Desc = {
+    Text = "Saat Awakener memainkan kartu, konsumsi 1 stack untuk memberinya 2 stack Entwined."
+  },
+  State_152892_Name = {
+    Text = "Tentakel Lengket"
+  },
+  State_152894_Desc = {
+    Text = "Setelah akhir giliran, mendapatkan 1 stack Tentakel Lengket."
+  },
+  State_152894_Name = {
+    Text = "Adsorpsi Spiritual"
+  },
+  State_152895_Desc = {
+    Text = "Aliemus Dasar meningkat 50 poin."
+  },
+  State_152895_Name = {
+    Text = "Telah Mekar"
+  },
+  State_152896_Desc = {
+    Text = "Setiap stack mengurangi Final DMG, Balas HP, dan Perisai yang dihasilkan Awakener sebesar 20%, maks 5 stack. Di akhir giliran, stack +1; saat memainkan Kartu perintah, stack -1. Jika mencapai 5 stack, hapus efek Entwined, hilangkan 50% Aliemus, dan Aliemus Dasar +50."
+  },
+  State_152896_Name = {
+    Text = "<BoneHitKeywords:Entwined>"
+  },
+  State_152897_Desc = {
+    Text = [[
+Dapatkan 1 stack <WrathKeywords:Amarah Mendidih>.
+Dapatkan efek berbeda berdasarkan bahan yang digunakan:
+"Rumput Mata Air": Ambil 2 kartu.
+"Anggrek Manik": Dapatkan 2 Arithmetica.
+"Beri Menjerit": Semua Awakener mendapatkan 10 Aliemus tetap.
+Bahan yang dipilih akan dihapus dari persediaan bahan, lalu persediaan direset setelah semua bahan dipilih.]]
+  },
+  State_152897_Name = {
+    Text = "<MatterKeywords:Bahan>"
+  },
+  State_152898_Desc = {
+    Text = "Saat Vivian memicu Affix \"Tidur Berkualitas\", konsumsi 1 stack agar efeknya tidak aktif lagi. Kekuatan, Corrosion, dan Aliemus yang dihasilkan oleh aksi tersebut meningkat [DescArg1]%. Hapus pada akhir giliran."
+  },
+  State_152898_Name = {
+    Text = "<WrathKeywords:Amarah Mendidih>"
+  },
+  State_152904_Desc = {
+    Text = "\"Pukulan\" Berlaku tambahan 1 kali. <TurnUniqueKeywords:Khusus Giliran Ini>: saat play \"Pukulan\", Draw 1 \"Tombak Bernoda Dosa\"."
+  },
+  State_152904_Name = {
+    Text = "Membawa Percikan Cahaya"
+  },
+  State_152906_Desc = {
+    Text = "Di akhir giliran, Max HP meningkat 0,5% untuk setiap Awakener yang berstatus \"Entwined\"."
+  },
+  State_152906_Name = {
+    Text = "Pertumbuhan Mimpi Tergerogoti"
+  },
+  State_152946_Desc = {
+    Text = "Active DMG yang diterima berkurang [Layer]%. Setelah menerima Active DMG dan Kerusakan tentakel, memberikan <FixedDamage:Kerusakan Murni> kepada \"Induk Simbiosis\" sebesar [DescArg1]% dari kerusakan yang diterima. Setelah mati, memberikan [DescArg2] lapis <ReinforcePVEKeywords:Fortress Sementara> kepada \"Induk Simbiosis\"."
+  },
+  State_152946_Name = {Text = "Simbiosis"},
+  State_152948_Desc = {
+    Text = "Saat pertarungan dimulai, memberikan \"Simbiosis\" kepada sekutu lainnya. Active DMG dan Kerusakan tentakel yang diterima berkurang [Layer]%, tetapi unit \"Simbiosis\" lainnya menerima <FixedDamage:Kerusakan Murni> sebesar [DescArg1]% dari kerusakan yang diterima. Saat ada sekutu \"Simbiosis\" lain di medan, Kerusakan yang ditimbulkan sendiri meningkat 20%."
+  },
+  State_152948_Name = {
+    Text = "Induk Simbiosis"
+  },
+  State_152976_Name = {
+    Text = "Jumlah Simbiosis"
+  },
+  State_152980_Desc = {
+    Text = "Kehampaan tanpa makna, tanpa Efek khusus apa pun"
+  },
+  State_153000_Desc = {
+    Text = "Saat pertarungan dimulai, memberikan \"Simbiosis\" kepada sekutu lainnya. Active DMG dan Kerusakan tentakel yang diterima berkurang [Layer]%, tetapi unit \"Simbiosis\" lainnya menerima <FixedDamage:Kerusakan Murni> sebesar [DescArg1]% dari kerusakan yang diterima. Saat ada sekutu \"Simbiosis\" lain di medan, Kerusakan yang ditimbulkan sendiri meningkat 30%."
+  },
+  State_153000_Name = {
+    Text = "Induk Simbiosis"
+  },
+  State_153022_Desc = {
+    Text = "Jika ada tempat kosong di barisan depan, setelah bertindak kehilangan 1 lapis dan Memanggil 1 \"Monster Pelarutan Tumbuhan\"."
+  },
+  State_153022_Name = {
+    Text = "Kontrak Saling Membantu: Monster Pelarutan Tumbuhan"
+  },
+  State_153068_Desc = {
+    Text = "Jumlah Konstelasi dalam Jalur Bintang adalah [DescArg1]"
+  },
+  State_153068_Name = {
+    Text = "Jalur Bintang"
+  },
+  State_153069_Desc = {
+    Text = "Urutan bintang adalah [DescArg1] (Campuran 1/Berurutan 2/Sama 3)"
+  },
+  State_153069_Name = {
+    Text = "Urutan Bintang"
+  },
+  State_153075_WeaponDesc = {
+    Text = "Setelah pertempuran dimulai, kartu ini tetap berada di tangan."
+  },
+  State_153126_Desc = {
+    Text = [[
+<AwakerName:[DescArg1]>: [DescArg2] lapis.
+<AwakerName:[DescArg3]>: [DescArg4] lapis.
+<AwakerName:[DescArg5]>: [DescArg6] lapis.
+<AwakerName:[DescArg7]>: [DescArg8] lapis.
+]]
+  },
+  State_153126_Name = {Text = "Entwined"},
+  State_153131_Desc = {
+    Text = "Final DMG, Balas HP, dan Perisai yang dihasilkan sendiri berkurang [DescArg1]%."
+  },
+  State_153131_Name = {
+    Text = "<BlueKeyWord:Entwined [Layer]>"
+  },
+  State_153169_Desc = {
+    Text = "Final DMG semua Awakener +[DescArg1]%, Perisai dan pemulihan HP yang diberikan +[DescArg1]%."
+  },
+  State_153169_Name = {
+    Text = "<WhiteQuality:Ramuan Penyihir>"
+  },
+  State_153175_Desc = {
+    Text = "Pada akhir giliran, jika jumlah stack Negara ini lebih besar atau sama dengan HP target, hapus semua <MonsterCutKeywords:Penghakiman Takdir> dan langsung Bunuh target."
+  },
+  State_153175_Name = {
+    Text = "<PurpleKeyWord:Penghakiman Takdir>"
+  },
+  State_153200_Desc = {
+    Text = "Semua Kerusakan yang diterima meningkat 50%."
+  },
+  State_153200_Name = {
+    Text = "Ditinggalkan Sementara"
+  },
+  State_153201_Desc = {
+    Text = [[
+Jika ada sekutu lain, diri sendiri memiliki 50 stack <ReinforcePVEKeywords:Fortress>. Pada akhir setiap giliran, berikan [DescArg1] stack <MonsterCutKeywords:Penghakiman Takdir> kepada musuh.
+Jika tidak ada sekutu lain dan seluruh <MutualAid4:Kontrak Saling Membantu: Pelayan Jurang> dihapus, hancurkan <RetainIconKeywordsColour:Kepompong Seribu Benang> secara permanen.]]
+  },
+  State_153201_Name = {
+    Text = "Teater Merajut Hidup"
+  },
+  State_153202_Desc = {
+    Text = "Di awal setiap giliran, <AshesPastKeyWord:Abu sisa lama> meningkat [DescArg1]. Setelah <AshesPastKeyWord:Abu sisa lama> dihapus sepenuhnya, mengurangi Max HP musuh sebesar 20% dengan <MonsterCutKeywords:Penghakiman Takdir>."
+  },
+  State_153202_Name = {
+    Text = "Abu sisa Takdir"
+  },
+  State_153204_Name = {
+    Text = "Negara@Awakener Nefreya: Pemantau Kematian Musuh Kecil"
+  },
+  State_153205_Desc = {
+    Text = "Jika ada posisi kosong di barisan depan, setelah beraksi kehilangan 1 stack, lalu Memanggil 1 \"Laba-Laba Jurang Neraka\" atau \"Laba-laba Dingin\"."
+  },
+  State_153205_Name = {
+    Text = "Kontrak Saling Membantu: Pelayan Jurang"
+  },
+  State_153208_Desc = {
+    Text = "Setiap kali menerima Kerusakan atau kehilangan HP, jumlahnya tidak dapat melebihi [DescArg1]% Max HP."
+  },
+  State_153208_Name = {
+    Text = "Kepompong Seribu Benang"
+  },
+  State_153220_Name = {
+    Text = "Negara@Awakener Nefreya: Penanda Musuh Kecil"
+  },
+  State_153696_Desc = {
+    Text = "Kerusakan aktif dan Kerusakan tentakel yang diterima pada giliran ini meningkat [DescArg1]%."
+  },
+  State_153696_Name = {
+    Text = "Perjanjian Kuil"
+  },
+  State_153706_Desc = {
+    Text = "Setiap stack meningkatkan Kerusakan, Kekuatan tetap, Kerusakan tentakel tetap, Racun tetap, dan efek akhir Counter tetap yang diberikan Kartu ini sebesar 2%; efek akhir Perisai tetap, pemulihan HP tetap, dan STR▼ meningkat sebesar 1%."
+  },
+  State_153706_Name = {
+    Text = "<PowerKeywords:Memperkuat>"
+  },
+  State_153707_Desc = {
+    Text = "Tim Unik: Setelah penjelajahan dimulai, buat 1 <Cuimian[StateArg2]:\"Klinik Imago\"> dan masukkan ke dalam dek.<Chongzubiaoben:>"
+  },
+  State_153707_Name = {
+    Text = "Klinik Imago"
+  },
+  State_153707_WeaponDesc = {
+    Text = "Setelah penjelajahan dimulai, buat 1 <Cuimian[StateArg2]:\"Klinik Imago\"> dan masukkan ke dalam dek.<Chongzubiaoben:>"
+  },
+  State_153708_Desc = {
+    Text = "Pada akhir giliran, jika jumlah stack Negara ini lebih besar atau sama dengan HP target, hapus semua <MonsterCutKeywords:Penghakiman Takdir> dan langsung Bunuh target."
+  },
+  State_153708_Name = {
+    Text = "<MonsterCutKeywords:Penghakiman Takdir>"
+  },
+  State_153712_Desc = {
+    Text = "<AwakerName:[DescArg1]>, <AwakerName:[DescArg2]>, dan <AwakerName:[DescArg3]> menganggap Exalt berikutnya sebagai Over-Exaltation. Jika sudah berupa Over-Exaltation, kembalikan 100% Aliemus Dasar."
+  },
+  State_153712_Name = {
+    Text = "<Purple:Pengawal Pribadi>"
+  },
+  State_153927_Desc = {
+    Text = "<PVPWeaponKeywords:Roda takdir>: Belum dikonfigurasi"
+  },
+  State_153927_Name = {
+    Text = "Tulu: SovereignSR(Teks Sementara)"
+  },
+  State_153930_Desc = {
+    Text = "Dapat dikonsumsi oleh Tulu: Sovereign untuk memperoleh peningkatan."
+  },
+  State_153930_Name = {
+    Text = "<BlueKeyWord:Prasasti Kenangan>"
+  },
+  State_153991_Desc = {
+    Text = "Setelah aktif, Awakener ini tidak dapat bertindak pada giliran ini."
+  },
+  State_153991_Name = {
+    Text = "<CardKeyWord:Tidur Berkualitas>"
+  },
+  State_153993_Desc = {
+    Text = "Setelah aktif, Awakener ini tidak dapat bertindak pada giliran ini."
+  },
+  State_153993_Name = {
+    Text = "<CardKeyWord:Tidur Berkualitas>"
+  },
+  State_154016_Desc = {
+    Text = "Tim Unik: Efek <Corrosion:Corrosion> tetap yang diberikan Pemakai meningkat <WeaponEffect_Num:[StateArg1]%>, dan Peningkatan Pemulihan HP tetap dari Exalt meningkat <WeaponEffect_Num:[StateArg2]%>."
+  },
+  State_154016_WeaponDesc = {
+    Text = "Efek <Corrosion:Corrosion> tetap yang diberikan Pemakai meningkat <WeaponEffect_Num:[StateArg1]%>, dan Peningkatan Pemulihan HP tetap dari Exalt meningkat <WeaponEffect_Num:[StateArg2]%>."
+  },
+  State_154017_Desc = {
+    Text = "Tim Unik: Efek <Corrosion:Corrosion> tetap yang diberikan Pemakai meningkat <WeaponEffect_Num:[StateArg1]%>, dan Peningkatan Pemulihan HP tetap dari Exalt meningkat <WeaponEffect_Num:[StateArg2]%>. Setelah Pemakai melepaskan Exalt, mendapatkan <WeaponEffect_Num:Temporary STR> sebesar [StateArg3]% dari Permanent STR saat ini, dengan cooldown 3 giliran."
+  },
+  State_154017_WeaponDesc = {
+    Text = "Efek <Corrosion:Corrosion> tetap yang diberikan Pemakai meningkat <WeaponEffect_Num:[StateArg1]%>, dan Peningkatan Pemulihan HP tetap dari Exalt meningkat <WeaponEffect_Num:[StateArg2]%>. Setelah Pemakai melepaskan Exalt, mendapatkan <WeaponEffect_Num:Temporary STR> sebesar [StateArg3]% dari Permanent STR saat ini, dengan cooldown 3 giliran."
+  },
+  State_154024_Desc = {
+    Text = "Khusus Giliran Ini: Setelah Vivian memainkan \"Pukulan\" atau \"Pertahanan\", ambil 1 \"Keterampilan\" miliknya, dengan memprioritaskan \"Keterampilan\" yang belum ada di tangan."
+  },
+  State_154024_Name = {
+    Text = "Dewa Katak Yang Ternodai"
+  },
+  State_154040_Desc = {
+    Text = "Tidak dapat melepaskan Muliakan, hapus 1 lapisan Aliemus saat giliran berakhir."
+  },
+  State_154040_Name = {
+    Text = "<Seal1:Selo Aliemus>"
+  },
+  State_154061_Desc = {
+    Text = "Warna bintang adalah [DescArg1] (Campuran 1/Tiga Warna 2/Warna Sama 3)"
+  },
+  State_154061_Name = {
+    Text = "Warna Bintang"
+  },
+  State_154072_Desc = {
+    Text = "Keluarkan Kartu dari dek selama pertempuran ini."
+  },
+  State_154072_Name = {
+    Text = "<DepleteIconKeywords2:Konsumsi>"
+  },
+  State_154072_WeaponDesc = {
+    Text = "Setelah digunakan, kartu tidak akan masuk ke tumpukan kartu buang dan tidak dapat digunakan kembali selama pertempuran ini."
+  },
+  State_154082_Desc = {
+    Text = "Saat Kartu perintah memberikan Kerusakan pada giliran ini, tambahkan 100% <CutKeywords:Penghakiman Takdir>. Setiap kali memainkan 1 Kartu perintah, Kerusakan aktif dan Kerusakan tentakel yang diberikan musuh pada giliran ini berkurang 2%."
+  },
+  State_154082_Name = {
+    Text = "Panggilan Teater Nasib"
+  },
+  State_154083_Desc = {
+    Text = "Kerusakan aktif dan Kerusakan tentakel yang diberikan berkurang [DescArg1]%."
+  },
+  State_154083_Name = {
+    Text = "Panggilan Teater Nasib"
+  },
+  State_154087_Desc = {
+    Text = "Latensi[Layer]: Memicu efek Teater Nasib 1 kali lagi."
+  },
+  State_154087_Name = {
+    Text = "Teater Nasib - Latensi[Layer]"
+  },
+  State_154097_Desc = {
+    Text = "Exalt berikutnya dari Awakener mana pun dianggap sebagai Over-Exaltation. Jika sudah merupakan Over-Exaltation, kembalikan 100% Aliemus Dasar. Setelah dilepaskan, tarik semua Kartu perintah miliknya dan ubah biaya Arithmetica-nya menjadi 0."
+  },
+  State_154097_Name = {
+    Text = "Bukti Raja Dewa"
+  },
+  State_154098_Desc = {
+    Text = "Setelah memilih untuk mengumpulkan, masukkan 1 \"Cahaya Kunci Perak\" ke Hand"
+  },
+  State_154099_Desc = {
+    Text = "Setelah dikonsumsi, semua Awakener mendapatkan [DescArg1] Aliemus"
+  },
+  State_154104_Desc = {
+    Text = "Setiap kali meracik, hitung mundur \"Periuk Ramuan\" bertambah 3. Setiap \"Periuk Ramuan\" dapat digunakan untuk meracik paling banyak [DescArg1] kali ([DescArg2]/[DescArg1]). Jika tidak ada \"Periuk Ramuan\" di tangan, buat satu dan pilih 1 bahan sebagai efek ramuan. Jika tidak, efek ramuan meningkat 100%."
+  },
+  State_154104_Name = {
+    Text = "<LianyaoKeywords:Meracik>"
+  },
+  State_154114_Desc = {
+    Text = "Pengujian. Menganggap Kedatangan Negara Dewa telah terpicu."
+  },
+  State_154114_Name = {
+    Text = "Penanda Kedatangan Negara Dewa (Uji) 1"
+  },
+  State_154115_Desc = {
+    Text = "Pengujian. Memantau kematian pemain, lalu memicu Kedatangan Negara Dewa."
+  },
+  State_154115_Name = {
+    Text = "Pengelolaan Kedatangan Negara Dewa (Uji)"
+  },
+  State_154116_Desc = {
+    Text = "Uji. Mekanisme inisialisasi Kedatangan Negara Dewa."
+  },
+  State_154116_Name = {
+    Text = "Uji Inisialisasi Kedatangan Negara Dewa"
+  },
+  State_154124_Desc = {
+    Text = "Pengujian. Menganggap Kedatangan Negara Dewa telah dihentikan."
+  },
+  State_154124_Name = {
+    Text = "Penanda Kedatangan Negara Dewa (Uji) 2"
+  },
+  State_154164_Desc = {
+    Text = [[
+Dapatkan 1 stack <WrathKeywords1:Amarah Mendidih>. Semua musuh menerima 10% lebih banyak Kerusakan aktif atau Kerusakan tentakel pada giliran ini.
+Dapatkan efek berbeda berdasarkan bahan yang digunakan:
+"Rumput Mata Air": Ambil 2 kartu.
+"Anggrek Manik": Dapatkan 2 Arithmetica.
+"Beri Menjerit": Semua Awakener mendapatkan 10 Aliemus tetap.
+Bahan yang dipilih akan dihapus dari persediaan bahan, lalu persediaan direset setelah semua bahan dipilih.]]
+  },
+  State_154164_Name = {
+    Text = "<MatterKeywords:Bahan>"
   },
   State_19507_Desc = {
     Text = "Kerusakan serangan aktif dan lapisan pendarahan yang diterima sebelum ronde berikutnya dimulai meningkat sebesar 25%, dan saat diterapkan akan saling meniadakan dengan Diperkuat."
@@ -4964,7 +5885,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "<EnergyStorageColour:Muatan>"
   },
   State_19545_Name = {
-    Text = "Kartu ini dianggap sebagai 「Pukulan」"
+    Text = "Kartu ini dianggap sebagai \"Pukulan\""
   },
   State_19546_Desc = {
     Text = "Mengubah aritmetika kartu sebelum bermain.__\"仅开发用\""
@@ -5000,9 +5921,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_19555_Name = {Text = "Stagnation"},
   State_19556_Desc = {
-    Text = "Pada akhir giliran, konsumsi kekuatan kartu ini -[Layer]."
-  },
-  State_19556_Name = {
     Text = "<PrepareKeywords:Pendahuluan [Layer] >"
   },
   State_19557_Desc = {
@@ -5016,7 +5934,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Sebelum ronde berakhir, Aliemus tidak dapat menggunakan Muliakan."
   },
   State_19560_Name = {Text = "Sealed"},
-  State_19561_Name = {
+  State_19561_Desc = {
     Text = "Dapat digunakan 3 kali"
   },
   State_19990_Desc = {
@@ -5090,7 +6008,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Setelah pertempuran dimulai, masukkan dua kartu pengisian Aliemus ke dalam dek."
   },
   State_20024_Desc = {
-    Text = "Setiap kali melepaskan Aliemus Muliakan, dapatkan satu kartu \"Infeksi Racun\" yang dapat memberikan [Arg1] poin Racun. Pada akhir ronde, jika terdapat setiap 3 kartu \"Infeksi Racun\" di tangan, mereka dapat digabungkan menjadi satu kartu \"Serangan Racun\" yang memicu Racun."
+    Text = "Setiap kali melepaskan Exalt, dapatkan 1 lembar \"Infeksi Beracun\" yang dapat memberikan [Arg1] poin Racun. Pada akhir ronde, setiap memiliki 3 lembar \"Infeksi Beracun\" di Hand, dapat digabungkan menjadi 1 lembar \"Toxicitas aktif\" yang memicu Racun."
   },
   State_20024_Name = {
     Text = "Negara@Relik Alien Tipe Khusus"
@@ -5111,7 +6029,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Negara@Invasi Pendulum Waktu"
   },
   State_20029_Desc = {
-    Text = "Setiap kali melepaskan Aliemus Muliakan, dapatkan satu kartu \"Infeksi Racun\" yang dapat memberikan [Arg1] poin Racun. Pada akhir ronde, jika terdapat setiap 3 kartu \"Infeksi Racun\" di tangan, mereka dapat digabungkan menjadi satu kartu \"Serangan Racun\" yang memicu Racun."
+    Text = "Setiap kali melepaskan Exalt, dapatkan 1 lembar \"Infeksi Beracun\" yang dapat memberikan [Arg1] poin Racun. Pada akhir ronde, setiap memiliki 3 lembar \"Infeksi Beracun\" di Hand, dapat digabungkan menjadi 1 lembar \"Toxicitas aktif\" yang memicu Racun."
   },
   State_20029_Name = {
     Text = "Negara@Relik Alien Tipe Khusus"
@@ -5208,7 +6126,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Terpotong dan Terluka"
   },
   State_20608_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>:\"Keterampilan\" dan pada akhir ronde, unit ini mendapatkan <Energy:[Energy:StateArg1]> Aliemus."
+    Text = "<PVPWeaponKeywords:Roda takdir>: Setelah \"Skill\", diri sendiri memperoleh <Energy:[Energy:StateArg1]> Aliemus, terpicu maksimal 5 kali setiap giliran (saat ini telah terpicu [DescArg1] kali)."
   },
   State_20608_Name = {Text = "Bisikan"},
   State_20609_Desc = {
@@ -5298,7 +6216,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Kebangkitan"
   },
   State_20624_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>:「Exalt」tarik [StateArg1]「Keterampilan」, masukkan salinan [StateArg2] ke dalam tangan."
+    Text = "<PVPWeaponKeywords:Roda takdir>:\"Exalt\"tarik [StateArg1]\"Keterampilan\", masukkan salinan [StateArg2] ke dalam tangan."
   },
   State_20624_Name = {
     Text = "Waktu Keberuntungan"
@@ -5364,7 +6282,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Kekuatan dari yang saleh"
   },
   State_20636_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>:Di akhir giliran, dapatkan satu <PVPDerivativeCardKeywords_2:「Ilusi」>，setiap kali memiliki dua <PVPDerivativeCardKeywords_2:「Ilusi」> di tangan, gabungkan mereka menjadi satu <PVPDerivativeCardKeywords_12:「Harapan Kecil」>."
+    Text = "<PVPWeaponKeywords:Roda takdir>:Di akhir giliran, dapatkan satu <PVPDerivativeCardKeywords_2:\"Ilusi\">，setiap kali memiliki dua <PVPDerivativeCardKeywords_2:\"Ilusi\"> di tangan, gabungkan mereka menjadi satu <PVPDerivativeCardKeywords_12:\"Harapan Kecil\">."
   },
   State_20636_Name = {Text = "Pematangan"},
   State_20637_Desc = {
@@ -5380,7 +6298,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Berkah Dari Yang Membusuk"
   },
   State_20640_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>: Saat dipasang dan di awal giliran, memberikan <Damage:[Damage:StateArg1]> kerusakan <PVPBleedingKeywords:Berdarah> kepada semua musuh. Untuk setiap kartu di tangan target, kerusakan <PVPBleedingKeywords:Berdarah> bertambah +[StateArg2]."
+    Text = "<PVPWeaponKeywords:Roda takdir>: Saat diperlengkapi dan di awal giliran, berikan <Damage:[Damage:StateArg1]> kerusakan <PVPBleedingKeywords:Bleed> kepada seluruh musuh. Untuk setiap kartu di Hand target, kerusakan <PVPBleedingKeywords:Bleed> +[StateArg2]."
   },
   State_20640_Name = {
     Text = "Jamuan Berdarah"
@@ -5419,7 +6337,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Senandung Tidur Senyap"
   },
   State_20647_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>: 「Exalt」menempatkan [StateArg1] kartu <PVPDerivativeCardKeywords_11:「Pertukaran Tidak Setara」> di tangan."
+    Text = "<PVPWeaponKeywords:Roda takdir>: \"Exalt\"menempatkan [StateArg1] kartu <PVPDerivativeCardKeywords_11:\"Pertukaran Tidak Setara\"> di tangan."
   },
   State_20647_Name = {
     Text = "Di Balik Hujan Lebat"
@@ -5738,10 +6656,10 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_21671_Name = {
     Text = "Menyebabkan kerusakan area__\"Hanya untuk pengembangan\""
   },
-  State_21688_Name = {
+  State_21688_Desc = {
     Text = "Dapat digunakan 1 kali"
   },
-  State_21689_Name = {
+  State_21689_Desc = {
     Text = "Dapat digunakan 2 kali"
   },
   State_21720_Desc = {
@@ -5964,10 +6882,10 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_23519_Name = {Text = "Niat 2b"},
   State_23520_Name = {Text = "Niat 2c"},
-  State_23521_Name = {
+  State_23521_Desc = {
     Text = "Ketika dibuang, habiskan, kurangi semua Awakener [StateArg1] Aliemus, dan masukkan 5 kartu \"Gejala\" ke dalam tumpukan Menggambar pemain."
   },
-  State_23522_Name = {
+  State_23522_Desc = {
     Text = "Saat dibuang, Habiskan, kurangi semua Awakener [StateArg1] Aliemus"
   },
   State_23524_Name = {Text = "Niat 3a"},
@@ -6167,7 +7085,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Ubah sementara kekuatan aritmetika kartu"
   },
   State_2406_Desc = {
-    Text = "Ketika poin Aritmetika terakhir habis, dapatkan 2 Aritmetika. Maksimal dipicu 2 kali per ronde."
+    Text = "Saat menghabiskan 1 poin Arithmetica terakhir, dapatkan 2 poin Arithmetica. Terpicu maks. 2 kali setiap ronde."
   },
   State_2407_Name = {
     Text = "Nilai observasi"
@@ -6211,29 +7129,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2412_WeaponDesc = {
     Text = "Kerusakan yang diberikan pada giliran berikutnya akan dilipatgandakan."
   },
-  State_2413_Desc = {
-    Text = "Pengurangan Aliemus yang diperoleh dari serangan dan pertahanan sebesar [Layer]%."
-  },
-  State_2413_Name = {Text = "Void"},
-  State_2413_WeaponDesc = {
-    Text = "Serangan dan pertahanan meningkatkan Aliemus sebesar [StateArg1]%."
-  },
-  State_2415_Desc = {
-    Text = "Jika menerima kerusakan pada ronde sebelumnya, dapatkan kekebalan selama 1 ronde di awal ronde."
-  },
-  State_2415_Name = {Text = "Adaptasi"},
-  State_2415_WeaponDesc = {
-    Text = "Jika menerima kerusakan pada ronde sebelumnya, dapatkan kekebalan selama 1 ronde di awal ronde."
-  },
-  State_2416_Desc = {
-    Text = "Monster yang dipanggil memiliki hidup dan kerusakan dua kali lipat."
-  },
-  State_2416_Name = {
-    Text = "\"Dunia Patung Lilin\""
-  },
-  State_2416_WeaponDesc = {
-    Text = "Monster yang dipanggil memiliki hidup dan kerusakan dua kali lipat."
-  },
   State_24174_Desc = {
     Text = "Pembangun ini tidak akan lagi memiliki Hidup di bawah 1 akibat Kerusakan."
   },
@@ -6273,7 +7168,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_24211_Name = {
     Text = "Ranah Dewa: Anggota Tangan"
   },
-  State_24213_Name = {
+  State_24213_Desc = {
     Text = "Jika kartu ini berada di tangan, dapatkan 150 poin Energi-s saat giliran berakhir."
   },
   State_24214_Desc = {
@@ -6288,10 +7183,10 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_24215_Name = {
     Text = "Ranah Dewa: Anggota Tangan"
   },
-  State_24217_Name = {
+  State_24217_Desc = {
     Text = "Menghilangkan status <VulnerabilityIconKeywords:Rentan>, <WeaknessIconKeywords:Kelemahan>, dan <FragileIconKeywords:Rapuh> pada diri sendiri."
   },
-  State_24220_Name = {
+  State_24220_Desc = {
     Text = "Mendapatkan [DescArg1] poin Perisai"
   },
   State_24222_Desc = {
@@ -6319,7 +7214,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Ranah Dewa: Anggota Tangan"
   },
   State_24227_Desc = {
-    Text = "·Setelah ronde berakhir, musuh di barisan depan akan menerima [DescArg2] kerusakan. Jika musuh terbunuh, kerusakan ini meningkat sebesar [DescArg3], hingga maksimal 5 kali (saat ini [DescArg5]).\n·Setelah Penjaga menggunakan Kunci Perintah, serangan yang diluncurkan pada ronde ini akan menargetkan semua musuh. Jika dalam pertempuran bos, kerusakan yang diberikan oleh \"Ranah dewa\" juga akan meningkat sebesar [DescArg4]."
+    Text = "· Setelah ronde berakhir, berikan [DescArg2] poin kerusakan pada musuh di baris depan. Jika Bunuh musuh, kerusakan ini meningkat sebesar [DescArg3] poin, maksimum meningkat 5 kali (saat ini [DescArg5] kali).\n· Setelah Penjaga menggunakan Posse, ubah target serangan yang dilancarkan pada ronde ini menjadi semua musuh. Jika dalam Pertarungan Pemimpin, kerusakan yang dihasilkan \"Ranah Dewa: Anggota Tangan\" juga akan meningkat sebesar [DescArg4] poin."
   },
   State_24227_Name = {
     Text = "Ranah Dewa: Anggota Tangan"
@@ -6378,15 +7273,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2429_WeaponDesc = {
     Text = "Semua kerusakan yang ditimbulkan berkurang sebesar [Layer]%."
   },
-  State_2430_Desc = {
-    Text = "Pada saat pertempuran dimulai, semua sekutu mendapatkan 3 lapisan [Lapisan Zirah Lilin]. Pada akhir ronde, tim kami akan menerima [Arg1] lapisan berdarah."
-  },
-  State_2430_Name = {
-    Text = "\"Tuan Lilin\""
-  },
-  State_2430_WeaponDesc = {
-    Text = "Pada saat pertempuran dimulai, semua sekutu mendapatkan 3 lapisan [Lapisan Zirah Lilin]. Pada akhir ronde, tim kami akan menerima [Arg1] lapisan berdarah."
-  },
   State_2431_Desc = {
     Text = "Satu-satunya Tim: Perisai dan pemulihan hidup yang diberikan oleh pemakai meningkat, jumlah peningkatannya adalah <WeaponEffect_Num:[StateArg1]%> dari konstitusi pemakai. Serangan balik yang diberikan oleh pemakai meningkat sebesar <WeaponEffect_Num:[StateArg3]%>, dan ketika melakukan \"Pertahanan\", akan memperoleh <RetaliateIconKeywords:Counter> sebesar <WeaponEffect_Num:[StateArg4]%> dari kekuatan pertahanan pemakai. Setelah pertempuran dimulai, mendapatkan <PowerIconKeywords:Kekuatan> sebesar <WeaponEffect_Num:[StateArg2]%> dari konstitusi pemakai. Jika alam saat ini adalah \"Aequor\", secara tambahan mendapatkan kerusakan tentakel dalam jumlah yang sama."
   },
@@ -6433,25 +7319,25 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2438_WeaponDesc = {
     Text = "Negara@Relik Silver Differential Counter"
   },
-  State_2440_Name = {
+  State_2440_Desc = {
     Text = "Tarik 1 kartu"
   },
-  State_2441_Name = {
+  State_2441_Desc = {
     Text = "Mendapatkan 1 poin Aritmetika"
   },
-  State_2442_Name = {
+  State_2442_Desc = {
     Text = "Terapkan 1 lapis <VulnerabilityIconKeywords:Rentan> pada semua musuh"
   },
-  State_2443_Name = {
+  State_2443_Desc = {
     Text = "Terapkan 1 lapisan <WeaknessIconKeywords:Kelemahan> pada semua musuh"
   },
-  State_2444_Name = {
+  State_2444_Desc = {
     Text = "Mendapatkan <Energy:[DescArg1]> poin Aliemus"
   },
-  State_2445_Name = {
+  State_2445_Desc = {
     Text = "Pembangun lainnya memperoleh <Energy:[DescArg1]> poin Aliemus"
   },
-  State_2446_Name = {
+  State_2446_Desc = {
     Text = "Tambahkan 1 kartu <DerivativeCardKeywords_4:\"Inspirasi\"> ke dalam tumpukan kartu Menggambar"
   },
   State_2447_Desc = {
@@ -6466,21 +7352,8 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2448_Name = {
     Text = "<CardKeyWord:Simpan>"
   },
-  State_2449_Desc = {
-    Text = "Setelah menerima kerusakan aktual, peroleh [Layer] perisai."
-  },
-  State_2449_Name = {Text = "buffer"},
-  State_2449_WeaponDesc = {
-    Text = "Setelah menerima kerusakan aktual, peroleh [Layer] perisai."
-  },
   State_2450_Desc = {
     Text = "\"Serangan\"pasti akan menghasilkan kritis. Kerusakan kritis meningkat sebesar 50%."
-  },
-  State_2451_Desc = {
-    Text = "Pada akhir ronde, sekutu lainnya mendapatkan [Layer] Kekuatan."
-  },
-  State_2451_Name = {
-    Text = "\"Api Pencerahan\""
   },
   State_2452_Desc = {
     Text = "Setelah digunakan, mendapatkan [StateArg1] poin Kekuatan."
@@ -6528,7 +7401,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2456_Name = {
     Text = "Negara@Penari Api Biru Mencerahkan15"
   },
-  State_2457_Name = {
+  State_2457_Desc = {
     Text = "Tarik 1 kartu"
   },
   State_24584_Name = {
@@ -6663,13 +7536,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_24719_WeaponDesc = {
     Text = "Pada ronde berikutnya, dapatkan perisai sejumlah kehilangan hidup dari ronde sebelumnya."
   },
-  State_2471_Desc = {
-    Text = "Pada awal ronde, tim kami berkurang 1 Waspada."
-  },
-  State_2471_Name = {Text = "Korosi"},
-  State_2471_WeaponDesc = {
-    Text = "Pada awal ronde, tim kami berkurang 1 Waspada."
-  },
   State_24720_Desc = {
     Text = "Kekuatan dari keberadaan yang tidak diketahui masih tersembunyi di bawah kolam hitam, sebelum dikalahkan akan sepenuhnya bangkit, mengembalikan kehidupan dan memulai pertempuran dengan gaya pembebasan."
   },
@@ -6761,11 +7627,11 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Negara@Prolog Reset Deck0_2_3_1"
   },
   State_2482_Desc = {
-    Text = "Memanggil 1 segitiga pelarutan dengan jumlah hidup yang sama saat hidup di bawah 50%."
+    Text = "Saat HP di bawah 50%, Memanggil 1 Segitiga Pelarutan dengan HP yang setara."
   },
   State_2482_Name = {Text = "Memanggil"},
   State_2482_WeaponDesc = {
-    Text = "Memanggil 1 segitiga pelarutan dengan jumlah hidup yang sama saat hidup di bawah 50%."
+    Text = "Saat HP di bawah 50%, Memanggil 1 Segitiga Pelarutan dengan HP yang setara."
   },
   State_2486_Desc = {
     Text = "Pada awal giliran, setiap ada 1 musuh, dapatkan 1 poin aritmetika. Ketika membuat kerusakan langsung dan membunuh musuh, berikan efek berdarah yang setara dengan kerusakan berlebih itu kepada musuh lainnya."
@@ -6791,13 +7657,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_2491_Name = {
     Text = "Penguatan Sementara"
-  },
-  State_2492_Desc = {
-    Text = "Kebal terhadap kerusakan aktif pertama setiap ronde."
-  },
-  State_2492_Name = {Text = "Teguh"},
-  State_2492_WeaponDesc = {
-    Text = "Kebal terhadap kerusakan aktif pertama setiap ronde."
   },
   State_2493_Desc = {
     Text = "Kerusakan aktif yang dihasilkan berkurang sebesar [Layer] poin."
@@ -6864,10 +7723,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2499_Name = {
     Text = "Kutukan Stagnasi"
   },
-  State_2500_Desc = {
-    Text = "Setiap kali memberikan kerusakan aktual, tambahkan Racun."
-  },
-  State_2500_Name = {Text = "Racun"},
   State_2501_Desc = {
     Text = "Satu-satunya Tim: Meningkatkan batas atas Hidup tim sebesar 10%. Sembuh dan Perisai yang diberikan oleh pemegang peralatan meningkat sebesar <WeaponEffect_Num:[StateArg3]%>. Setelah menggunakan \"Serangan\" dari pemegang peralatan, pulihkan <WeaponEffect_Num:[StateArg1]%> dari Hidup yang hilang. Setelah menggunakan \"Pertahanan\" dari pemegang peralatan, dapatkan Perisai sebesar <WeaponEffect_Num:[StateArg2]%> dari Hidup saat ini. Efek ini paling banyak dipicu sekali per ronde masing-masing."
   },
@@ -7098,7 +7953,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Ketika Ilusi Pedang memberikan perisai, mendapatkan [StateArg2] poin waspada sementara."
   },
   State_2537_Name = {
-    Text = "Wawasan Luar Biasa di Medan Perang"
+    Text = "Wawasan pertempuran"
   },
   State_2537_WeaponDesc = {
     Text = "Ketika Ilusi Pedang memberikan perisai, mendapatkan [StateArg2] poin waspada sementara."
@@ -7301,21 +8156,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2565_WeaponDesc = {
     Text = "Pengguna peralatan mendapatkan 20 poin Energi-s saat memberikan Kerusakan. Jika memberikan Crit. DMG, akan mendapatkan 50 poin Energi-s. Maksimal terpicu 3 kali per ronde."
   },
-  State_2566_Desc = {
-    Text = "Setelah menerima 3 kali serangan dalam satu giliran, dapatkan 1 stacks <MadnessColour:Kegilaan> Sementara."
-  },
-  State_2566_Name = {
-    Text = "\"Manis dan Pedih\""
-  },
-  State_2567_Desc = {
-    Text = "Telah menerima Kerusakan sebanyak [Layer] kali, setelah mencapai 3 kali \"Setan Manis\" mendapatkan 1 stacks <MadnessColour:Kegilaan> dalam giliran ini."
-  },
-  State_2567_Name = {
-    Text = "Jumlah \"Manis dan Pedih\""
-  },
-  State_2567_WeaponDesc = {
-    Text = "Telah menerima [Layer] kerusakan, setelah mencapai 3 kali \"Iblis Manis\"memperoleh 1 tingkat kegilaan dalam ronde ini."
-  },
   State_2569_Desc = {
     Text = "Efek bonus rekomendasi Alam meningkat menjadi 50%, dan penguasaan Alam Anda meningkat sebesar 100 di awal level."
   },
@@ -7342,13 +8182,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_2572_Name = {
     Text = "<Rune_12: Haus Darah>"
-  },
-  State_2573_Desc = {
-    Text = "Memiliki 5 lapisan [Sumbu Api]. Setelah memainkan kartu, jumlah lapisan berkurang 1. Ketika jumlah lapisan menjadi 0, terjadi ledakan diri, menyebabkan kerusakan sebesar Daya Serang * 2.5."
-  },
-  State_2573_Name = {Text = "Bom ledak"},
-  State_2573_WeaponDesc = {
-    Text = "Memiliki 5 lapisan [Sumbu Api]. Setelah memainkan kartu, jumlah lapisan berkurang 1. Ketika jumlah lapisan menjadi 0, terjadi ledakan diri, menyebabkan kerusakan sebesar Daya Serang * 2.5."
   },
   State_2574_Desc = {
     Text = "Crit. DMG +50%. Jika tidak melakukan serangan di suatu ronde, serangan pada ronde berikutnya pasti akan menjadi kritis."
@@ -7390,13 +8223,13 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Negara@Prototipe Laser Cannon Aliemus"
   },
   State_2583_Desc = {
-    Text = "Setiap kali menerima kerusakan aktif, tambahkan satu lapisan hitungan ke tim kami."
+    Text = "Setiap kali menerima Active DMG, tambahkan 1 hitungan ke tim kita"
   },
   State_2583_Name = {
     Text = "Negara@Penghitungan Kerusakan Pemenggalan Pedang Balas Dendam"
   },
   State_2583_WeaponDesc = {
-    Text = "Setiap kali menerima kerusakan aktif, tambahkan satu lapisan hitungan ke tim kami."
+    Text = "Setiap kali menerima Active DMG, tambahkan 1 hitungan ke tim kita"
   },
   State_2584_Desc = {
     Text = "Setiap kali dek direset, dapatkan [Arg1] Kekuatan."
@@ -7409,15 +8242,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_2586_WeaponDesc = {
     Text = "Semua Perisai yang diperoleh berkurang sebesar 25%."
-  },
-  State_2587_Desc = {
-    Text = "Kerusakan luka menjadi dua kali lipat. Setiap kali memberikan kerusakan nyata, akan memperoleh [Layer] poin perisai."
-  },
-  State_2587_Name = {
-    Text = "Gigi Pemakan Langit"
-  },
-  State_2587_WeaponDesc = {
-    Text = "Kerusakan luka menjadi dua kali lipat. Setiap kali memberikan kerusakan nyata, akan memperoleh [Layer] poin perisai."
   },
   State_2588_Desc = {
     Text = "Setelah ronde berakhir, menerima [Layer] poin <FixedDamage:Kerusakan Murni> dan menghapus negara ini. Saat memulihkan HP, hapus stacks Bleed sebanyak dua kali jumlah HP yang dipulihkan."
@@ -7452,15 +8276,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2593_Name = {
     Text = "Negara@Pujian Darah Kirmizi dan Pasir"
   },
-  State_2594_Desc = {
-    Text = "Mendapatkan perisai dari kerusakan aktual"
-  },
-  State_2594_Name = {
-    Text = "Gigi Pemakan Langit"
-  },
-  State_2594_WeaponDesc = {
-    Text = "Mendapatkan perisai dari kerusakan aktual"
-  },
   State_2595_Desc = {
     Text = "Setiap kali memberikan 1 Kerusakan, dapatkan [StateArg2] Kekuatan sementara."
   },
@@ -7481,15 +8296,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_2600_Name = {
     Text = "Pendulum Waktu \"Analisis\""
-  },
-  State_2601_Desc = {
-    Text = "Pada giliran genap, kerusakan yang diterima berkurang sebesar 50%, dan kerusakan meningkat sebesar 33%."
-  },
-  State_2601_Name = {
-    Text = "Berpindah-pindah"
-  },
-  State_2601_WeaponDesc = {
-    Text = "Pada giliran genap, kerusakan yang diterima berkurang sebesar 50%, dan kerusakan meningkat sebesar 33%."
   },
   State_2602_Desc = {
     Text = "Kamu telah terkunci! Setelah digunakan, Eternal Fanatic mendapatkan [StateArg1] poin Kekuatan sementara, dan tanda Deep Dive dari perintah ini dihapus."
@@ -7611,7 +8417,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2626_Desc = {
     Text = "Batas maksimum tentakel berkurang 1. Pada akhir ronde, semua tentakel akan melakukan serangan tambahan sebanyak 1 kali."
   },
-  State_2627_Name = {
+  State_2627_Desc = {
     Text = "Mendapatkan [StateArg1] energi kunci"
   },
   State_2627_WeaponDesc = {
@@ -7787,12 +8593,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Pada giliran berikutnya, aku akan segera pergi!!!!!!"
   },
   State_2656_Name = {Text = "Keluar"},
-  State_2660_Desc = {
-    Text = "Pada awal pertempuran, dapatkan kekuatan, tetapi kerusakan yang diterima setiap kali meningkat sebesar 5."
-  },
-  State_2660_Name = {
-    Text = "Punggung ke air"
-  },
   State_2661_Desc = {
     Text = "Pada saat pertempuran dimulai, semua musuh kehilangan [Arg1] poin Kekuatan."
   },
@@ -7843,13 +8643,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Sosok yang belum terbangun ini... akan terbangun saat hampir jatuh, mengembalikan hidupnya dan bertarung dalam bentuk aslinya."
   },
   State_2671_Name = {Text = "Not Roused"},
-  State_2672_Desc = {
-    Text = "Di awal setiap ronde, tim kami diberi lapisan [Borgol]."
-  },
-  State_2672_Name = {Text = "Pembatasan"},
-  State_2672_WeaponDesc = {
-    Text = "Di awal setiap ronde, tim kami diberi lapisan [Borgol]."
-  },
   State_2674_Desc = {
     Text = "Crit. Rate meningkat sebesar [Layer]% dalam ronde ini."
   },
@@ -7861,15 +8654,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_2676_WeaponDesc = {
     Text = "Setelah melepaskan Geng, pemakai mendapatkan 15% Crit. Rate sementara. Jika Crit. DMG pemakai saat ini lebih dari 80%, pemakai mendapatkan tambahan 15% Crit. Rate sementara."
-  },
-  State_2677_Desc = {
-    Text = "Kerusakan yang diterima dari 3 serangan pertama setiap ronde oleh serangan aktif/tentakel berkurang sebesar 75%."
-  },
-  State_2677_Name = {
-    Text = "\"Tubuh Abadi\""
-  },
-  State_2677_WeaponDesc = {
-    Text = "Kerusakan yang diterima dari 3 serangan pertama setiap ronde oleh serangan aktif/tentakel berkurang sebesar 75%."
   },
   State_2679_Name = {
     Text = "Negara@BabTiga_Resonansi7_Tanda"
@@ -7978,10 +8762,10 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2696_WeaponDesc = {
     Text = "Negara@Prolog_Aliemus0_1_2_berlaku"
   },
-  State_2698_Name = {
+  State_2698_Desc = {
     Text = "Pada awal turn berikutnya, Aritmetika +1"
   },
-  State_2699_Name = {
+  State_2699_Desc = {
     Text = "Pada awal turn berikutnya, Aritmetika +2"
   },
   State_2701_Desc = {
@@ -8083,13 +8867,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2718_WeaponDesc = {
     Text = "Pada akhir ronde, pemegang peralatan mendapatkan <WeaponEffect_Num:[StateArg1]> poin Aliemus, serta memperoleh Energi-s yang setara dengan isi ulang kunci perak pemegang."
   },
-  State_2720_Desc = {
-    Text = "Saat menyebabkan kerusakan nyata, kurangi 10 Aliemus dari Pembangun dengan Aliemus tertinggi."
-  },
-  State_2720_Name = {Text = "Void"},
-  State_2720_WeaponDesc = {
-    Text = "Saat menyebabkan kerusakan nyata, kurangi 10 Aliemus dari Pembangun dengan Aliemus tertinggi."
-  },
   State_2721_Name = {
     Text = "Negara@Tingkat2_9_Pertempuran5_Gelembung1"
   },
@@ -8116,13 +8893,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_2726_Name = {
     Text = "<Rune_10_High:Toksin Tinggi>"
-  },
-  State_2727_Desc = {
-    Text = "Saat akan mati, pulihkan 1 Hidup dan hapus status ini."
-  },
-  State_2727_Name = {Text = "Racine"},
-  State_2727_WeaponDesc = {
-    Text = "Saat akan mati, pulihkan 1 Hidup dan hapus status ini."
   },
   State_2728_Desc = {
     Text = "Pada awal ronde, untuk setiap sekutu lainnya, dapatkan 1 lapisan <ParcloseIconKeywords:Penghalang>."
@@ -8155,7 +8925,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2732_WeaponDesc = {
     Text = "Negara@Pendahuluan Aliemus Inisialisasi 0_2_3"
   },
-  State_2734_Name = {
+  State_2734_Desc = {
     Text = "Jumlah kartu yang diambil pada awal giliran berikutnya +1"
   },
   State_2735_Desc = {
@@ -8363,9 +9133,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2785_WeaponDesc = {
     Text = "Setelah pemain menggunakan kartu, pemain mendapatkan 1 poin Aliemus. Saat pertempuran dimulai, dapatkan <WeaponEffect_Num:[Power:DescArg1]> poin <PowerIconKeywords:Kekuatan>. Jika alam saat ini adalah \"Aequor\", dapatkan tambahan <WeaponEffect_Num:[DescArg2]> poin <CardKeyWord:Kerusakan tentakel>, dan pada setiap awal ronde berikutnya, dapatkan <WeaponEffect_Num:[Power:DescArg3]> poin <PowerIconKeywords:Kekuatan>. Jika alam saat ini adalah \"Aequor\", dapatkan tambahan <WeaponEffect_Num:[DescArg4]> poin <CardKeyWord:Kerusakan tentakel>."
   },
-  State_2786_Name = {
-    Text = "Relik Berlumuran Darah Menghitung Kerikil"
-  },
   State_2787_Desc = {
     Text = "Pulihkan hidup, masukkan 1 kartu [Ilusi Akhir] ke dalam Tumpukan kartu buang. Permanen, hancurkan."
   },
@@ -8401,15 +9168,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_2790_WeaponDesc = {
     Text = "Pada akhir ronde, kamu dapat memilih untuk menyimpan [StateArg1] kartu di tangan."
-  },
-  State_2792_Desc = {
-    Text = "Pada awal Pertempuran, semua sekutu mendapatkan 3 lapisan [Kulit Lilin]. Pada awal giliran, masukkan satu kartu Kejang ke dalam tumpukan Menggambar tim kami."
-  },
-  State_2792_Name = {
-    Text = "\"Wanita Lilin\""
-  },
-  State_2792_WeaponDesc = {
-    Text = "Pada awal Pertempuran, semua sekutu mendapatkan 3 lapisan [Kulit Lilin]. Pada awal giliran, masukkan satu kartu Kejang ke dalam tumpukan Menggambar tim kami."
   },
   State_2793_Desc = {
     Text = "Negara@Mata Batu Perjuangan Sebelum Kematian"
@@ -8470,12 +9228,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_2804_Name = {
     Text = "Negara@Kerusakan Meriam Laser Prototipe"
-  },
-  State_2805_Desc = {
-    Text = "Pada akhir ronde, sekutu lainnya mendapatkan Kekuatan."
-  },
-  State_2805_Name = {
-    Text = "\"Api Pencerahan\""
   },
   State_2807_Desc = {
     Text = "Pada awal ronde, tambahkan satu \"Payung Matahari\" dengan [Arg1] Waspada yang diperoleh dalam ronde ini ke tangan. Setelah memainkan 6 kartu, tingkatkan semua \"Payung Matahari\" di tangan sebesar [Arg2] Waspada."
@@ -8546,10 +9298,10 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Kekebalan Sementara terhadap Rentan"
   },
   State_2823_Desc = {
-    Text = "Tim Unik: Pada saat pertarungan Mulai, berikan 2 tumpukan <VulnerabilityIconKeywords:Vulnerable> kepada musuh baris depan. Pada saat giliran Mulai, musuh yang berada dalam Negara Vulnerable kehilangan Temporary <PowerIconKeywords:Strength> sebesar <WeaponEffect_Num:[StateArg1]%> ATK Pemakai. Jika Realm saat ini adalah \"Caro\", Setelah Pemakai Lepaskan \"Exalt\", Embryo Fusion +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Tim Unik: Saat pertempuran dimulai, berikan 2 tumpukan <VulnerabilityIconKeywords:Vulnerable> kepada musuh baris depan. Saat giliran dimulai, musuh yang berada dalam status Vulnerable kehilangan <WeaponEffect_Num:[StateArg1]%> ATK Pemakai sebagai kekuatan <PowerIconKeywords:sementara>. Jika Realm saat ini adalah \"Caro\", setelah Pemakai melepaskan \"Exalt\", <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2823_WeaponDesc = {
-    Text = "Saat pertempuran dimulai, berikan 2 tumpukan <VulnerabilityIconKeywords:Vulnerable> pada musuh di barisan depan. Saat giliran dimulai, musuh yang berada dalam status Vulnerable kehilangan <WeaponEffect_Num:[Power:DescArg1]> poin Temporary <PowerIconKeywords:Strength>. Jika Realm saat ini adalah \"Caro\", setelah Pemakai melepaskan \"Exalt\", Embryo Fusion +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Saat pertempuran dimulai, berikan 2 tumpukan <VulnerabilityIconKeywords:Vulnerable> kepada musuh baris depan. Saat giliran dimulai, musuh yang berada dalam status Vulnerable kehilangan <WeaponEffect_Num:[Power:DescArg1]> poin kekuatan <PowerIconKeywords:sementara>. Jika Realm saat ini adalah \"Caro\", setelah Pemakai melepaskan \"Exalt\", <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2825_Desc = {
     Text = "Batas Maksimal Slot Kartu Monster Ultra"
@@ -8571,12 +9323,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_2827_Name = {
     Text = "<CardKeyWord:Peningkatan>"
-  },
-  State_2829_Desc = {
-    Text = "Ketika menyebabkan kerusakan nyata, dapatkan [Layer] poin kekuatan."
-  },
-  State_2829_Name = {
-    Text = "\"Kepribadian Kacau\""
   },
   State_2830_Desc = {
     Text = "Untuk setiap [Aequor] Pembangun di tim, Kesehatan maksimum (belum selesai), Pertahanan, dan Serangan seluruh tim meningkat sebesar 50%."
@@ -8662,13 +9408,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2853_Desc = {
     Text = "Relik Kursi Istirahat Abadi"
   },
-  State_2854_Desc = {
-    Text = "Setelah kematian, tidak memberikan Aliemus kepada Pembangun."
-  },
-  State_2854_Name = {Text = "egois"},
-  State_2854_WeaponDesc = {
-    Text = "Setelah kematian, tidak memberikan Aliemus kepada Pembangun."
-  },
   State_2855_Desc = {
     Text = "Kerusakan kartu serangan meningkat sebesar [StateArg1]%, berlangsung selama [Layer] putaran."
   },
@@ -8705,7 +9444,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2860_WeaponDesc = {
     Text = "Mengurangi 10% kesehatan maksimum saat ditarik. Setelah digunakan, meningkatkan Crit. DMG semua Pembangun sebesar 100% dalam ronde ini. Tidak dapat dijual."
   },
-  State_2861_Name = {
+  State_2861_Desc = {
     Text = "(Sisa:[Layer])"
   },
   State_2862_Desc = {
@@ -8733,20 +9472,20 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Pada ronde berikutnya, dapatkan perisai sejumlah kehilangan hidup dari ronde sebelumnya."
   },
   State_2866_Desc = {
-    Text = "Tim Unik: Hand Limit +2, pada akhir ronde, dapatkan Keyflare yang setara dengan <WeaponEffect_Num:[StateArg1]%> Keyflare Regen pemakai. Setiap kali melepaskan Posse, semua Tubuh Terjaga mendapatkan <WeaponEffect_Num:[StateArg2]> poin Aliemus, jika Realm saat ini adalah \"Caro\", juga akan meningkatkan Embryo Fusion sebesar <WeaponEffect_Num:+[Blood:StateArg3]> ."
+    Text = "Tim Unik: Hand Limit +2, saat giliran berakhir dapatkan Keyflare senilai <WeaponEffect_Num:[StateArg1]%> Keyflare Regen Pemakai. Setiap kali melepaskan Posse, semua Awakener mendapatkan <WeaponEffect_Num:[StateArg2]> poin Aliemus. Jika Realm saat ini adalah \"Caro\", juga akan membuat <EmbryoFusionIconKeywords:Embryo Fusion> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_2866_WeaponDesc = {
-    Text = "Maximum Hand Size +2, pada akhir ronde mendapatkan <WeaponEffect_Num:[DescArg1]> poin Keyflare. Setiap kali melepaskan Posse, semua Awakener mendapatkan <WeaponEffect_Num:[StateArg2]> poin Aliemus, jika Realm saat ini adalah \"Caro\", juga akan membuat Embryo Fusion <WeaponEffect_Num:+[Blood:StateArg3]> ."
+    Text = "Hand Limit +2, saat giliran berakhir dapatkan <WeaponEffect_Num:[DescArg1]> poin Keyflare. Setiap kali melepaskan Posse, semua Awakener mendapatkan <WeaponEffect_Num:[StateArg2]> poin Aliemus. Jika Realm saat ini adalah \"Caro\", juga akan membuat <EmbryoFusionIconKeywords:Embryo Fusion> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_2868_Desc = {
     Text = "Pada akhir ronde, untuk setiap 1 Kartu yang belum dimainkan di tangan, berikan 2 Aliemus kepada semua Pembangun."
   },
   State_2871_Desc = {
-    Text = "Memanggil 1 segitiga pelarutan dengan jumlah hidup yang sama ketika hidup di bawah 50% ([StateArg1])"
+    Text = "Saat HP di bawah 50% ([StateArg1]), Memanggil 1 Segitiga Pelarutan dengan HP yang setara."
   },
   State_2871_Name = {Text = "Memanggil"},
   State_2871_WeaponDesc = {
-    Text = "Memanggil 1 segitiga pelarutan dengan jumlah hidup yang sama ketika hidup di bawah 50% ([StateArg1])"
+    Text = "Saat HP di bawah 50% ([StateArg1]), Memanggil 1 Segitiga Pelarutan dengan HP yang setara."
   },
   State_2874_Desc = {
     Text = "Pembangun sedang diamati oleh Pemburu Tengkorak, menggunakan Kartunya dapat menarik 2 kartu tambahan."
@@ -8769,13 +9508,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2877_Name = {
     Text = "Tuan yang diistimewakan"
   },
-  State_2878_Desc = {
-    Text = "Jumlah serangan meningkat 1, tetapi kerusakan berkurang sebesar 25%."
-  },
-  State_2878_Name = {Text = "Kegilaan"},
-  State_2878_WeaponDesc = {
-    Text = "Jumlah serangan meningkat 1, tetapi kerusakan berkurang sebesar 25%."
-  },
   State_2879_Name = {
     Text = "Slime Manis"
   },
@@ -8797,7 +9529,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2883_WeaponDesc = {
     Text = "Setelah Pemakai memberikan Active DMG, ada peluang <WeaponEffect_Num:[StateArg1]%> untuk Draw 1 Kartu perintah milik Pemakai dan menurunkan Arithmetica Cost-nya sebesar 1. Efek ini hanya berlaku 1 kali per ronde."
   },
-  State_2884_Name = {
+  State_2884_Desc = {
     Text = "Kerusakan yang ditimbulkan adalah <PunctureDamagewords:Kerusakan Tembus>. Mengurangi Lelah sebesar 1 pada 1 kartu dengan Aritmetika tertinggi di tangan."
   },
   State_2885_Name = {
@@ -8818,17 +9550,8 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2888_WeaponDesc = {
     Text = "Menghabiskan embrio di tangan lelah, memicu efek melahap yang kuat."
   },
-  State_2889_Name = {
+  State_2889_Desc = {
     Text = "Pilih satu Pembangun untuk mendapatkan <Energy:[DescArg1]> poin Aliemus."
-  },
-  State_2890_Desc = {
-    Text = "Pada awal pertempuran, tim kami mendapat 1 lapisan rapuh."
-  },
-  State_2890_Name = {
-    Text = "Penetrasi Baju Besi"
-  },
-  State_2890_WeaponDesc = {
-    Text = "Pada awal pertempuran, tim kami mendapat 1 lapisan rapuh."
   },
   State_2891_Name = {
     Text = "Peningkatan Pemulihan Pembukaan Aliemus"
@@ -8898,12 +9621,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2905_WeaponDesc = {
     Text = "Perisai yang diciptakan oleh pemakai \"Muliakan\" meningkat sebesar <WeaponEffect_Num:[StateArg2]%>. Setelah pemakai melepaskan \"Muliakan\", mereka mendapatkan [Power:DescArg1] poin <PowerIconKeywords:Kekuatan> sementara. Jika tim kita berada dalam keadaan <FragileIconKeywords:Rapuh>, efeknya dilipatgandakan."
   },
-  State_2906_Desc = {
-    Text = "Setelah memberikan kerusakan nyata, kekuatan tim kami akan berkurang sementara sebesar [Layer] poin."
-  },
-  State_2906_Name = {
-    Text = "Kelumpuhan listrik"
-  },
   State_2909_Desc = {
     Text = "Memiliki [Layer] poin Aliemus. Jika Aliemus lebih dari atau sama dengan 5, Niat berubah menjadi \"Pesta dengan yang mati bengkok\", setelah Aliemus berkurang akan kembali normal."
   },
@@ -8946,13 +9663,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2913_WeaponDesc = {
     Text = "Pada awal pertempuran, rapuh selama 3 ronde."
   },
-  State_2914_Desc = {
-    Text = "Ketika Hidup di bawah 50%, Niat berubah menjadi Memanggil [Pelarutan Segitiga Tengah] dengan jumlah Hidup yang sama."
-  },
-  State_2914_Name = {Text = "Fisi"},
-  State_2914_WeaponDesc = {
-    Text = "Ketika Hidup di bawah 50%, Niat berubah menjadi Memanggil [Pelarutan Segitiga Tengah] dengan jumlah Hidup yang sama."
-  },
   State_2915_Desc = {
     Text = "Meningkatkan jumlah kerusakan \"Rantai kebencian\" sebanyak +[Layer] kali."
   },
@@ -8965,15 +9675,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_2917_Name = {
     Text = "Negara@Kunci Perak: Kalkulasi"
-  },
-  State_2918_Desc = {
-    Text = "Kerusakan yang diterima berkurang sebesar 99%. Setelah menerima kerusakan aktif, 1 lapisan akan dihilangkan. Pada awal giliran, jumlah lapisan akan dipulihkan menjadi 3."
-  },
-  State_2918_Name = {
-    Text = "\"Tubuh Abadi\""
-  },
-  State_2918_WeaponDesc = {
-    Text = "Kerusakan yang diterima berkurang sebesar 99%. Setelah menerima kerusakan aktif, 1 lapisan akan dihilangkan. Pada awal giliran, jumlah lapisan akan dipulihkan menjadi 3."
   },
   State_2919_Desc = {
     Text = "Negara@Jade Api Zamrud Pemetaan Awal"
@@ -9009,10 +9710,10 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Negara@Kutukan Delirium Perubahan"
   },
   State_2929_Desc = {
-    Text = "Tim Unik: Setiap kali Pemakai menimbulkan 1 kali Kerusakan, ada kemungkinan <WeaponEffect_Num:[StateArg3]%> membuat Pemakai mendapatkan 2% Kerusakan Kritis Sementara. Setelah Pemakai melepaskan Exalt, menimbulkan 3 kali Active DMG setara <WeaponEffect_Num:[StateArg1]%> ATK Pemakai kepada musuh acak. Jika Realm saat ini adalah \"Caro\", setiap kali Pemakai Devour satu Embryo, maka Embryo Fusion +<WeaponEffect_Num:[Blood:StateArg2]> ."
+    Text = "Tim Unik: Setiap kali Pemakai memberikan 1 kali kerusakan, ada kemungkinan <WeaponEffect_Num:[StateArg3]%> untuk membuat Pemakai mendapatkan 2% Kerusakan Kritis Sementara. Setelah Pemakai melepaskan Exalt, berikan 3 kali Active DMG senilai <WeaponEffect_Num:[StateArg1]%> ATK Pemakai kepada musuh acak. Jika Realm saat ini adalah \"Caro\", setiap kali Pemakai Devour satu Embryo, <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2929_WeaponDesc = {
-    Text = "Setiap kali Pemakai menimbulkan 1 kali Kerusakan, ada kemungkinan <WeaponEffect_Num:[StateArg3]%> membuat Pemakai mendapatkan 2% Kerusakan Kritis Sementara. Setelah Pemakai melepaskan Exalt, menimbulkan 3 kali [DescArg1] poin Active DMG kepada musuh acak. Jika Realm saat ini adalah \"Caro\", setiap kali Pemakai Devour satu Embryo, maka Embryo Fusion +<WeaponEffect_Num:[Blood:StateArg2]> ."
+    Text = "Setiap kali Pemakai memberikan 1 kali kerusakan, ada kemungkinan <WeaponEffect_Num:[StateArg3]%> untuk membuat Pemakai mendapatkan 2% Kerusakan Kritis Sementara. Setelah Pemakai melepaskan Exalt, berikan 3 kali Active DMG sebesar [DescArg1] poin kepada musuh acak. Jika Realm saat ini adalah \"Caro\", setiap kali Pemakai Devour satu Embryo, <EmbryoFusionIconKeywords:Embryo Fusion> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2930_Name = {
     Text = "Negara@George@Mendapatkan Kekuatan Saat Mati"
@@ -9065,15 +9766,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2942_Name = {
     Text = "Bantuan medis di medan perang"
   },
-  State_2946_Desc = {
-    Text = "Kegilaan combo memberikan perisai dalam jumlah yang sangat besar."
-  },
-  State_2946_Name = {
-    Text = "\"Benteng Diam\""
-  },
-  State_2946_WeaponDesc = {
-    Text = "Kegilaan combo memberikan perisai dalam jumlah yang sangat besar."
-  },
   State_2947_Name = {Text = "Larutan 2"},
   State_2948_Desc = {
     Text = "Mengubah aritmetika kartu sebelum bermain"
@@ -9120,13 +9812,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_2956_WeaponDesc = {
     Text = "Setiap kali menerima kerusakan, semua Pembangun mendapatkan [StateArg1] poin Aliemus."
   },
-  State_2957_Desc = {
-    Text = "Setelah kematian, memanggil [Pelarutan Segitiga] dengan 1/3 dari nilai hidup sendiri di tempat."
-  },
-  State_2957_Name = {Text = "Pelarutan"},
-  State_2957_WeaponDesc = {
-    Text = "Setelah kematian, memanggil [Pelarutan Segitiga] dengan 1/3 dari nilai hidup sendiri di tempat."
-  },
   State_2960_Desc = {
     Text = "Pada giliran genap, ketika Aritmetika kamu adalah 0, dapatkan 2 Aritmetika."
   },
@@ -9137,10 +9822,10 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Pada giliran genap, ketika Aritmetika kamu adalah 0, dapatkan 2 Aritmetika."
   },
   State_2961_Desc = {
-    Text = "Tim Unik: Peningkatan <IntoxicationIconKeywords:Racun> yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg1]%, sebelum pemakai melepaskan Exalt, pertama-tama mengenakan Racun yang setara dengan ATK pemakai sebesar <WeaponEffect_Num:[StateArg2]>. Setelah menggunakan Posse, pemakai mendapatkan <WeaponEffect_Num:[StateArg3]> poin Aliemus."
+    Text = "Tim Unik: Peningkatan <IntoxicationIconKeywords:Racun> yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg1]%>, sebelum pemakai melepaskan Exalt, pertama-tama mengenakan Racun yang setara dengan ATK pemakai sebesar <WeaponEffect_Num:[StateArg2]>. Setelah menggunakan Posse, pemakai mendapatkan <WeaponEffect_Num:[StateArg3]> poin Aliemus."
   },
   State_2961_WeaponDesc = {
-    Text = "Peningkatan <IntoxicationIconKeywords:Racun> yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg1]%, sebelum pemakai melepaskan Exalt, pertama-tama mengenakan <WeaponEffect_Num:[Poison:DescArg1]> lapisan Racun pada semua musuh. Setelah menggunakan Posse, pemakai mendapatkan <WeaponEffect_Num:[StateArg3]> poin Aliemus."
+    Text = "Peningkatan <IntoxicationIconKeywords:Racun> yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg1]%>, sebelum pemakai melepaskan Exalt, pertama-tama mengenakan <WeaponEffect_Num:[Poison:DescArg1]> lapisan Racun pada semua musuh. Setelah menggunakan Posse, pemakai mendapatkan <WeaponEffect_Num:[StateArg3]> poin Aliemus."
   },
   State_2962_Desc = {
     Text = "Setelah digunakan, semua musuh akan mengalami Kelemahan selama [StateArg1] putaran."
@@ -9363,15 +10048,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3015_WeaponDesc = {
     Text = "Negara@Baju Zirah Berlilin Tim Kami"
   },
-  State_3016_Desc = {
-    Text = "Monster yang dipanggil memiliki hidup dua kali lipat."
-  },
-  State_3016_Name = {
-    Text = "\"Rasa Bersalah dalam Arus Deras\""
-  },
-  State_3016_WeaponDesc = {
-    Text = "Monster yang dipanggil memiliki hidup dua kali lipat."
-  },
   State_3017_Name = {
     Text = "Negara@Kutukan Delirium"
   },
@@ -9389,13 +10065,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3019_WeaponDesc = {
     Text = "Setiap konsumsi 10 Segil Hitam mengembalikan 1% Hidup."
-  },
-  State_3020_Desc = {
-    Text = "Jika menerima kerusakan pada ronde sebelumnya, dapatkan kekebalan selama 1 ronde di awal ronde."
-  },
-  State_3020_Name = {Text = "Adaptasi"},
-  State_3020_WeaponDesc = {
-    Text = "Jika menerima kerusakan pada ronde sebelumnya, dapatkan kekebalan selama 1 ronde di awal ronde."
   },
   State_3021_Desc = {
     Text = "Pada awal giliran, dapatkan 1 Aritmetika."
@@ -9475,27 +10144,11 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_30369_Name = {
     Text = "Maximum Hand Size"
   },
-  State_3036_Desc = {
-    Text = "Efek Rapuh dan Kelemahan berubah dari 33% menjadi 50%."
-  },
-  State_3036_Name = {
-    Text = "\"Gelombang Kehancuran\""
-  },
-  State_3036_WeaponDesc = {
-    Text = "Efek Rapuh dan Kelemahan berubah dari 33% menjadi 50%."
-  },
   State_3038_Desc = {
     Text = "Satu-satunya di tim: Setelah melepaskan Geng, pemakai mendapatkan <WeaponEffect_Num:[StateArg1]> Aliemus."
   },
   State_3038_WeaponDesc = {
     Text = "Setelah melepaskan Geng, pemakai mendapatkan <WeaponEffect_Num:[StateArg1]> Aliemus."
-  },
-  State_3040_Desc = {
-    Text = "Pada awal setiap putaran, berikan [Layer] lapisan [Bounded] kepada tim kami."
-  },
-  State_3040_Name = {Text = "Pembatasan"},
-  State_3040_WeaponDesc = {
-    Text = "Pada awal setiap putaran, berikan [Layer] lapisan [Bounded] kepada tim kami."
   },
   State_3041_Desc = {
     Text = "Tetap berada di dek selamanya."
@@ -9505,15 +10158,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3042_Desc = {
     Text = "Setiap kali memberikan kerusakan, dapatkan [Arg1] kekuatan dalam ronde ini, hingga 3 kali tumpukan. Saat jumlah tumpukan mencapai maksimum, efeknya berlipat ganda."
-  },
-  State_3043_Desc = {
-    Text = "Pada giliran genap, kerusakan yang diterima berkurang sebesar 50%, dan kerusakan meningkat sebesar 33%."
-  },
-  State_3043_Name = {
-    Text = "Berpindah-pindah"
-  },
-  State_3043_WeaponDesc = {
-    Text = "Pada giliran genap, kerusakan yang diterima berkurang sebesar 50%, dan kerusakan meningkat sebesar 33%."
   },
   State_3045_Desc = {
     Text = "Setelah melepaskan Muliakan, Pembangun yang sesuai mendapatkan 20 Aliemus."
@@ -9525,7 +10169,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Tim Unik: Setiap kali seorang musuh mati, dapatkan [StateArg1] segil hitam. Setelah pemakai membunuh musuh, Crit. DMG pemakai di level ini meningkat permanen sebesar <WeaponEffect_Num:[StateArg2]%>, maksimum tumpukan 5 lapis. Setiap kali pemakai memicu efek Leap, kerusakan akhir yang diberikan oleh pemakai pada ronde ini meningkat sebesar <WeaponEffect_Num:[StateArg3]%>, maksimum tumpukan 3 lapis."
   },
   State_3046_WeaponDesc = {
-    Text = "Setiap kali seorang musuh mati, dapatkan [StateArg1] segil hitam. Setelah pemakai membunuh musuh, Crit. DMG pemakai di level ini meningkat secara permanen sebesar <WeaponEffect_Num:[StateArg2]%, maksimum tumpukan 5 lapis. Setiap kali pemakai memicu efek lompatan, kerusakan akhir yang diberikan oleh pemakai pada ronde ini meningkat sebesar <WeaponEffect_Num:[StateArg3]%, maksimum tumpukan 3 lapis."
+    Text = "Setiap kali seorang musuh mati, dapatkan [StateArg1] segil hitam. Setelah pemakai membunuh musuh, Crit. DMG pemakai di level ini meningkat secara permanen sebesar <WeaponEffect_Num:[StateArg2]%>, maksimum tumpukan 5 lapis. Setiap kali pemakai memicu efek lompatan, kerusakan akhir yang diberikan oleh pemakai pada ronde ini meningkat sebesar <WeaponEffect_Num:[StateArg3]%>, maksimum tumpukan 3 lapis."
   },
   State_3047_Desc = {
     Text = "Pada awal giliran, dapatkan [Arg1] Perisai, dan setiap 1 giliran berlalu, nilai Perisai ini akan meningkat sebesar [Arg2]."
@@ -9546,33 +10190,8 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3049_WeaponDesc = {
     Text = "Meningkatkan jumlah kerusakan dari serangan berikutnya George sebanyak 1."
   },
-  State_3050_Desc = {
-    Text = "Pada awal pertempuran, masukkan 1 kartu [Kejang] ke dalam tumpukan menggambar."
-  },
-  State_3050_Name = {
-    Text = "Kegelisahan"
-  },
-  State_3050_WeaponDesc = {
-    Text = "Pada awal pertempuran, masukkan 1 kartu [Kejang] ke dalam tumpukan menggambar."
-  },
-  State_3051_Desc = {
-    Text = "Ketika memberikan kerusakan yang tidak terblokir, masukkan satu kartu \"Tangisan\" ke dalam tumpukan menggambar."
-  },
-  State_3051_Name = {
-    Text = "Hasrat membara"
-  },
-  State_3051_WeaponDesc = {
-    Text = "Ketika menyebabkan kerusakan aktual, masukkan satu kartu Tangisan ke dalam tumpukan menggambar."
-  },
   State_3054_Name = {
     Text = "Negara@Kutukan Kejutan"
-  },
-  State_3055_Desc = {
-    Text = "Pada awal pertempuran, tim kami mendapat 1 lapisan rapuh."
-  },
-  State_3055_Name = {Text = "Penetrasi"},
-  State_3055_WeaponDesc = {
-    Text = "Pada awal pertempuran, tim kami mendapat 1 lapisan rapuh."
   },
   State_3056_Desc = {
     Text = "Pada akhir ronde, hilangkan 1 tingkat Kelemahan dan Rentan."
@@ -9592,17 +10211,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3060_WeaponDesc = {
     Text = "Pada awal ronde berikutnya, tarik [Layer] kartu."
-  },
-  State_3063_Desc = {
-    Text = "Setiap kali menyebabkan kerusakan aktual, tambahkan [Layer] racun."
-  },
-  State_3063_Name = {Text = "Racun"},
-  State_3064_Desc = {
-    Text = "Menerima kerusakan sebanyak jumlah lapisan yang sama sebelum memainkan kartu. Efek ini akan hilang setelah giliran berakhir."
-  },
-  State_3064_Name = {Text = "Pembatasan"},
-  State_3064_WeaponDesc = {
-    Text = "Menerima kerusakan sebanyak jumlah lapisan yang sama sebelum memainkan kartu. Efek ini akan hilang setelah giliran berakhir."
   },
   State_3065_Name = {
     Text = "Negara@Relik Masa Lalu 2"
@@ -9626,7 +10234,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Satu-satunya di tim: Serangan \"pukulan\" dari pemakai membuat musuh target kehilangan <PowerIconKeywords:Kekuatan> sementara sebesar <WeaponEffect_Num:[StateArg1]%> dari Daya Serang pemakai. Efek ini dapat dipicu maksimal 3 kali dalam satu putaran."
   },
   State_3070_WeaponDesc = {
-    Text = "Pengguna \"Serangan\" sementara mengurangi <WeaponEffect_Num:[Power:DescArg1]> poin <PowerIconKeywords:Kekuatan> pada musuh target. Efek ini dapat dipicu maksimal 3 kali dalam satu ronde."
+    Text = "Pengguna \"Serangan\" sementara mengurangi <WeaponEffect_Num:[Power:DescArg1]> poin <ExhaustionIconKeywords:Kekuatan> pada musuh target. Efek ini dapat dipicu maksimal 3 kali dalam satu ronde."
   },
   State_3071_Desc = {
     Text = "Satu-satunya di tim: Setelah menggunakan \"Pertahanan\" pemain, dapatkan <WeaponEffect_Num:[StateArg1]%> dari <PowerIconKeywords:Kekuatan> sementara yang setara dengan daya serang pemain."
@@ -9689,7 +10297,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "<Rune_13_High:Lompatan Tinggi>"
   },
   State_3084_WeaponDesc = {
-    Text = "Setelah digunakan akan lelah, namun akan memasukkan [StateArg1] salinan sementara asli ke dalam ruang ultra."
+    Text = "Dikonsumsi setelah di-play, namun akan memasukkan [StateArg1] Base Copy Sementara ke dalam Ruang Ultra."
   },
   State_3087_Desc = {
     Text = "Kerusakan kartu serangan meningkat sebesar [Layer]%."
@@ -9709,7 +10317,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3088_WeaponDesc = {
     Text = "Kerusakan aktif yang diterima meningkat sebesar [Layer]. Setiap kali menerima kerusakan, luka pelarutan akan bertambah luas, dan sembuh pada awal giliran."
   },
-  State_3092_Name = {
+  State_3092_Desc = {
     Text = "Jika ini adalah pertarungan bos, semua Pembangun mendapatkan 30 Aliemus dan menghilangkan keadaan segel"
   },
   State_3093_Name = {
@@ -9770,18 +10378,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3108_WeaponDesc = {
     Text = "Setelah ronde genap dimulai, dapatkan 1 poin Aritmetika."
   },
-  State_3109_Name = {
-    Text = "Negara@Bab 4 Resonansi@Aritmetika -1"
-  },
-  State_3109_WeaponDesc = {
-    Text = "\"Naive Reciprocity\" Mengurangi Konsumsi Aritmetika sebesar 1"
-  },
-  State_3110_Name = {
-    Text = "Negara@Bab 4 Resonansi@Aritmetika -1"
-  },
-  State_3110_WeaponDesc = {
-    Text = "\"Naive Reciprocity\" Mengurangi Konsumsi Aritmetika sebesar 1"
-  },
   State_3111_Desc = {
     Text = "Pada awal ronde berikutnya, ubah sisa Perisai menjadi 2x Hidup."
   },
@@ -9789,7 +10385,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Bunga Abadi"
   },
   State_3112_Desc = {
-    Text = "Tim Unik: Peningkatan Racun yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg3]%. Setelah pemakai melepaskan Aliemus Exalt, mereka memulihkan Hidup sebesar <WeaponEffect_Num:[StateArg1]%> dari CON pemakai, dan setiap 1 poin Arithmetica yang tersisa akan memulihkan tambahan Hidup sebesar <WeaponEffect_Num:[StateArg2]%> dari CON pemakai."
+    Text = "Tim Unik: Peningkatan Racun yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg3]%>. Setelah pemakai melepaskan Aliemus Exalt, mereka memulihkan Hidup sebesar <WeaponEffect_Num:[StateArg1]%> dari CON pemakai, dan setiap 1 poin Arithmetica yang tersisa akan memulihkan tambahan Hidup sebesar <WeaponEffect_Num:[StateArg2]%> dari CON pemakai."
   },
   State_3112_Name = {
     Text = "Perjamuan Sunyi"
@@ -9798,13 +10394,13 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Peningkatan Racun yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg3]%>. Setelah pemakai melepaskan Muliakan, pulihkan <WeaponEffect_Num:[Heal:DescArg1]> HP, dan setiap sisa 1 poin Arithmetica, pulihkan tambahan <WeaponEffect_Num:[Heal:DescArg2]> HP."
   },
   State_3113_Desc = {
-    Text = "Negara@Pendahuluan_Aliemus0_1_4"
+    Text = "Negara@Pendahuluan_Aliemus0_1_4__「仅开发用」"
   },
   State_3113_Name = {
-    Text = "Negara@Pendahuluan_Aliemus0_1_4"
+    Text = "Negara@Pendahuluan_Aliemus0_1_4__「仅开发用」"
   },
   State_3113_WeaponDesc = {
-    Text = "Negara@Pendahuluan_Aliemus0_1_4"
+    Text = "Negara@Pendahuluan_Aliemus0_1_4__「仅开发用」"
   },
   State_3114_Desc = {
     Text = "Negara@Prolog_Aliemus0_1_2"
@@ -9843,13 +10439,13 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "[Pertahanan] mendapatkan [Arg1] lapisan Counter."
   },
   State_3121_Desc = {
-    Text = "Jika niat musuh bukan untuk menyerang, setelah menyebabkan kerusakan aktif atau kerusakan tentakel, tambahkan efek berdarah yang setara dengan setengah lapisan kerusakan."
+    Text = "Jika niat musuh bukan untuk menyerang, setelah menimbulkan Active DMG atau Kerusakan tentakel padanya, tambahkan Bleed setara dengan setengah dari kerusakan."
   },
   State_3123_Desc = {
     Text = "Tim Unik: Peningkatan <RetaliateIconKeywords: Counter> yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg3]%>. Setiap kali menerima 1 Serangan, dapatkan <WeaponEffect_Num:[StateArg1]%> <PowerIconKeywords:Kekuatan> sementara yang setara dengan ATK pemakai. Setelah pemakai menggunakan Aliemus Exalt, mereka akan mendapatkan <WeaponEffect_Num:[StateArg2]%> <RetaliateIconKeywords: Counter> yang setara dengan ATK pemakai."
   },
   State_3123_WeaponDesc = {
-    Text = "Peningkatan Counter yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg3]%. Setiap kali menerima 1 Serangan, pemakai mendapatkan <WeaponEffect_Num:[Power:DescArg1]> poin sementara <PowerIconKeywords:Kekuatan>. Setelah pemakai menggunakan Muliakan, mereka mendapatkan <WeaponEffect_Num:[Counterattack:DescArg2]> poin Counter."
+    Text = "Peningkatan Counter yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg3]%>. Setiap kali menerima 1 Serangan, pemakai mendapatkan <WeaponEffect_Num:[Power:DescArg1]> poin sementara <PowerIconKeywords:Kekuatan>. Setelah pemakai menggunakan Muliakan, mereka mendapatkan <WeaponEffect_Num:[Counterattack:DescArg2]> poin Counter."
   },
   State_3124_Desc = {
     Text = "Detektif keberuntungan mendapatkan dua kali lipat Segil hitam."
@@ -9904,12 +10500,8 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3140_Desc = {
     Text = "Pada awal pertempuran, masukkan \"Fatamorgana\" ke dalam ruang Ultra hingga jumlah kartu di ruang Ultra-mu mencapai 4."
   },
-  State_3143_Desc = {
-    Text = "Ketika menyebabkan kerusakan nyata, tim kami kehilangan [Layer] kekuatan sementara."
-  },
-  State_3143_Name = {Text = "Kelumpuhan"},
-  State_3144_Name = {
-    Text = "Jumlah lapisan \"Racun\" dan \"Berdarah\" di tim kami berkurang menjadi setengah."
+  State_3144_Desc = {
+    Text = "Tingkat keracunan dan stacks Bleed tim kita berkurang setengahnya."
   },
   State_3145_Desc = {
     Text = "Dalam putaran [Layer], kartu tidak dapat digunakan."
@@ -9935,12 +10527,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3149_WeaponDesc = {
     Text = "Semua kerusakan yang diterima meningkat sebesar 50%."
   },
-  State_3150_Desc = {
-    Text = "Setelah menerima 3 kali serangan dalam satu giliran, dapatkan 1 stacks <MadnessColour:Kegilaan> Sementara."
-  },
-  State_3150_Name = {
-    Text = "\"Manis dan Pedih\""
-  },
   State_3151_Desc = {
     Text = "Mendapatkan [Arg1] poin Kekuatan secara permanen saat diambil."
   },
@@ -9952,16 +10538,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3153_Name = {
     Text = "Negara@Kutukan Delirium Pemulihan"
-  },
-  State_3154_Name = {Text = "Crit. Rate"},
-  State_3155_Desc = {
-    Text = "Setiap putaran pulihkan 10% dari Hidup yang hilang."
-  },
-  State_3155_Name = {
-    Text = "Pelayanan Kesehatan"
-  },
-  State_3155_WeaponDesc = {
-    Text = "Setiap putaran pulihkan 10% dari Hidup yang hilang."
   },
   State_3156_Desc = {
     Text = "Kerusakan pertama yang diterima setiap ronde menjadi 5 kali lipat."
@@ -9993,7 +10569,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3165_Name = {
     Text = "Penyusup Agama 3"
   },
-  State_3166_Name = {
+  State_3166_Desc = {
     Text = "Pertempuran ini telah dipicu"
   },
   State_3168_Desc = {
@@ -10016,12 +10592,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3171_Name = {
     Text = "Negara@Level2_1Pertempuran3Gelembung1"
-  },
-  State_3172_Desc = {
-    Text = "Setiap kali memberikan kerusakan, dapatkan [StateArg1] poin kekuatan sementara, hingga bertumpuk sebanyak [StateArg2] kali. Saat jumlah tumpukan mencapai maksimum, efeknya menjadi dua kali lipat."
-  },
-  State_3172_Name = {
-    Text = "Relik Berlumuran Darah: Kerikil"
   },
   State_3174_Desc = {
     Text = "Batas maksimum Hidup berkurang 30%."
@@ -10081,7 +10651,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3180_Name = {
     Text = "Negara@Kunci Perak: Kritis Sembuh"
   },
-  State_3181_Name = {Text = "Crit. Rate"},
   State_3183_Desc = {
     Text = "Crit. DMG meningkat sebesar [Layer]% dalam putaran ini."
   },
@@ -10270,18 +10839,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3232_WeaponDesc = {
     Text = "Negara@Monster Ultra Slot Pemicu"
   },
-  State_3234_Desc = {
-    Text = "Pada awal pertempuran, dapatkan 3 Kekuatan, tetapi Kerusakan yang diterima setiap kali meningkat sebesar 5."
-  },
-  State_3234_Name = {
-    Text = "Punggung ke air"
-  },
-  State_3235_Desc = {
-    Text = "Pada awal pertempuran, dapatkan [Layer] kekuatan, tetapi kerusakan yang diterima setiap kali meningkat sebesar 5."
-  },
-  State_3235_Name = {
-    Text = "Punggung ke air"
-  },
   State_3236_Desc = {
     Text = "Setelah digunakan, Pembangun lain mendapatkan [StateArg1] Aliemus."
   },
@@ -10309,7 +10866,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3239_WeaponDesc = {
     Text = "Meningkatkan [Layer] poin Serangan."
   },
-  State_3242_Name = {
+  State_3242_Desc = {
     Text = "Tempatkan 2 kartu <DerivativeCardKeywords_4:\"Inspirasi\"> ke dalam tumpukan Menggambar"
   },
   State_3243_Desc = {
@@ -10320,22 +10877,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3243_WeaponDesc = {
     Text = "Kartu Aritmetika Ditingkatkan"
-  },
-  State_3244_Desc = {
-    Text = "Monster yang dipanggil memiliki hidup dua kali lipat."
-  },
-  State_3244_Name = {
-    Text = "\"Rasa Bersalah dalam Arus Deras\""
-  },
-  State_3244_WeaponDesc = {
-    Text = "Monster yang dipanggil memiliki hidup dua kali lipat."
-  },
-  State_3245_Desc = {
-    Text = "Pada saat pertempuran dimulai, Crit. Rate tim kami turun 30%, dan Crit. DMG meningkat sebesar 30%."
-  },
-  State_3245_Name = {Text = "Inhibisi"},
-  State_3245_WeaponDesc = {
-    Text = "Pada saat pertempuran dimulai, Crit. Rate tim kami turun 30%, dan Crit. DMG meningkat sebesar 30%."
   },
   State_3246_Desc = {
     Text = "Pada awal pertempuran, hidup musuh biasa meningkat 30%, setelah kemenangan pertempuran memberikan tambahan 25 segil hitam."
@@ -10354,15 +10895,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3247_WeaponDesc = {
     Text = "[Muliakan] Mengurangi lelah aritmetika semua kartu di tangan sebesar -1."
-  },
-  State_3249_Desc = {
-    Text = "Teman lain mendapatkan 1 stacks <MadnessColour:Kegilaan>, dilepaskan setelah diri sendiri mati."
-  },
-  State_3249_Name = {
-    Text = "Ketidaktenangan"
-  },
-  State_3249_WeaponDesc = {
-    Text = "Sekutu lainnya mendapatkan 1 tingkat Kegilaan, setelah kematian diri sendiri akan dihilangkan."
   },
   State_3250_Desc = {
     Text = "Tetap tersimpan di dalam dek setelah pertempuran berakhir, tetapi akan dihapus secara permanen setelah dimainkan atau dikonsumsi."
@@ -10416,15 +10948,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3260_WeaponDesc = {
     Text = "Ketika ruang Ultra mencapai batas maksimum, dapatkan satu putaran Ultra tambahan dan tambahkan semua kartu ruang Ultra ke tangan."
   },
-  State_3261_Desc = {
-    Text = "Kerusakan monster yang dipanggilnya menjadi dua kali lipat."
-  },
-  State_3261_Name = {
-    Text = "\"Patung lilin\""
-  },
-  State_3261_WeaponDesc = {
-    Text = "Kerusakan monster yang dipanggilnya menjadi dua kali lipat."
-  },
   State_3262_Desc = {
     Text = "Negara@Lapisan Berlilin Tim Kami"
   },
@@ -10440,7 +10963,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3264_Name = {
     Text = "Pasti Kritis"
   },
-  State_3265_Name = {
+  State_3265_Desc = {
     Text = "Buang dan hapus"
   },
   State_3266_Desc = {
@@ -10448,15 +10971,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3266_Name = {
     Text = "Negara@Ibu Kota Mimpi Mati: Memperkuat Lompatan"
-  },
-  State_3267_Desc = {
-    Text = "Pada awal pertempuran, dapatkan 5 lapisan [Waxy Armor]."
-  },
-  State_3267_Name = {
-    Text = "\"Tuan Lilin\""
-  },
-  State_3267_WeaponDesc = {
-    Text = "Pada awal pertempuran, dapatkan 5 lapisan [Waxy Armor]."
   },
   State_3268_Desc = {
     Text = "Pada awal giliran, tarik 1 kartu. Setiap kali kamu menarik 1 kartu, ubah secara acak Lelah Aritmetikanya (0-4)."
@@ -10493,13 +11007,13 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Setelah memainkan kartu pemain, dapatkan <WeaponEffect_Num:[Block:DescArg1]> perisai, setiap ada 1 tentakel akan meningkatkan perisai sebesar <WeaponEffect_Num:[DescArg2]>. Efek ini hanya berlaku 1 kali per ronde."
   },
   State_3274_Desc = {
-    Text = "Setiap kali menerima kerusakan aktif, tambahkan satu lapisan hitungan ke tim kami."
+    Text = "Setiap kali menerima Active DMG, tambahkan 1 hitungan ke tim kita"
   },
   State_3274_Name = {
     Text = "Negara@Penghitungan kerusakan pemenggalan pada tim kami oleh Blade of Revenge"
   },
   State_3274_WeaponDesc = {
-    Text = "Setiap kali menerima kerusakan aktif, tambahkan satu lapisan hitungan ke tim kami."
+    Text = "Setiap kali menerima Active DMG, tambahkan 1 hitungan ke tim kita"
   },
   State_3277_Desc = {
     Text = "Setelah digunakan, Pembangun yang dimiliki mendapatkan [StateArg1] poin Aliemus."
@@ -10562,10 +11076,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Makhluk aneh yang dulunya adalah \"Miryam\" terjebak dalam keputusasaan dan paranoia yang ekstrem. Hancurkan ilusi terakhirnya, dan akhiri kegilaan yang telah berlangsung selama ribuan tahun ini."
   },
   State_3290_Name = {Text = "Obsession"},
-  State_3291_Desc = {
-    Text = "Ketika menyebabkan kerusakan nyata, tim kami kehilangan 3 kekuatan sementara."
-  },
-  State_3291_Name = {Text = "Kelumpuhan"},
   State_3292_Desc = {
     Text = "Ketika Muliakan dilepaskan, setiap kali musuh akan memberikan 1 Kerusakan, berikan [Arg1] lapisan Racun kepada mereka."
   },
@@ -10627,7 +11137,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3305_Name = {
     Text = "<Rune_17:Inspirasi>"
   },
-  State_3307_Name = {
+  State_3307_Desc = {
     Text = "(Sisa:[Layer])"
   },
   State_3308_Desc = {
@@ -10697,13 +11207,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3325_Desc = {
     Text = "Setiap kali dek diatur ulang, tambahkan 2 kartu \"Trisula\" yang memperoleh [Arg1] poin Kekuatan dalam ronde ini dan 1 kartu \"Payung Matahari\" yang memperoleh [Arg2] poin Waspada dalam ronde ini ke tangan."
-  },
-  State_3326_Desc = {
-    Text = "Kebal terhadap kerusakan aktif pertama setiap ronde."
-  },
-  State_3326_Name = {Text = "Teguh"},
-  State_3326_WeaponDesc = {
-    Text = "Kebal terhadap kerusakan aktif pertama setiap ronde."
   },
   State_3327_Desc = {
     Text = "Nilai Hidup monster sebelum mati."
@@ -10970,13 +11473,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3379_WeaponDesc = {
     Text = "Ketika hidup di bawah 50%, Pemecah Rantai akan menjadi gila."
   },
-  State_3380_Desc = {
-    Text = "Pada awal pertempuran, masukkan 1 kartu [Membingungkan] ke dalam tumpukan menggambar."
-  },
-  State_3380_Name = {Text = "Hypnotise"},
-  State_3380_WeaponDesc = {
-    Text = "Pada awal pertempuran, masukkan 1 kartu [Membingungkan] ke dalam tumpukan menggambar."
-  },
   State_3381_Name = {
     Text = "Inisialisasi Pekerjaan Ultra"
   },
@@ -10985,15 +11481,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3383_Name = {
     Text = "Inisialisasi Pekerjaan Ultra"
-  },
-  State_3385_Desc = {
-    Text = "Kerusakan aktif dan kerusakan tentakel yang diterima berkurang sebesar 33%."
-  },
-  State_3385_Name = {
-    Text = "Pertahanan Cermin"
-  },
-  State_3385_WeaponDesc = {
-    Text = "Kerusakan aktif dan kerusakan tentakel yang diterima berkurang sebesar 33%."
   },
   State_3386_Desc = {
     Text = "Kerusakan, perisai, dan sembuh yang dilakukan oleh pengguna meningkat [StateArg1]%。（Sementara）"
@@ -11023,7 +11510,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3393_Desc = {
     Text = "Pada awal giliran, Fusi Embrio +30%. Semua Efek Melahap milikmu berubah menjadi Melahap Tanpa Batas."
   },
-  State_3394_Name = {
+  State_3394_Desc = {
     Text = "Tempatkan 1 kartu <DerivativeCardKeywords_4:\"Inspirasi\"> ke dalam tumpukan Menggambar"
   },
   State_3395_Desc = {
@@ -11057,25 +11544,25 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Sosok yang belum terbangun ini... akan terbangun saat hampir jatuh, mengembalikan hidupnya dan bertarung dalam bentuk aslinya."
   },
   State_3403_Name = {Text = "Not Roused"},
-  State_3405_Name = {
-    Text = "Semua musuh sementara kehilangan [Power:StateArg1] poin <PowerIconKeywords:Kekuatan>, dan perisai serta <PowerIconKeywords:Kekuatan> yang diperoleh dalam 1 putaran berkurang sebesar 50%."
+  State_3405_Desc = {
+    Text = "Semua musuh sementara menurunkan [Exhaustion:StateArg1] poin <ExhaustionIconKeywords:Kekuatan>, dan selama 1 giliran, Perisai serta <ExhaustionIconKeywords:Kekuatan> yang didapat berkurang 50%"
   },
-  State_3406_Name = {
-    Text = "Mendapatkan [StateArg1] poin <PowerIconKeywords:Kekuatan>"
+  State_3406_Desc = {
+    Text = "Mendapatkan [Power:StateArg1] poin <PowerIconKeywords:Kekuatan>"
   },
-  State_3407_Name = {
+  State_3407_Desc = {
     Text = "Pilih 1 Kartu dari tumpukan menggambar dan tambahkan ke tangan, serta kurangi konsumsi aritmetika sebesar 1."
   },
-  State_3408_Name = {
+  State_3408_Desc = {
     Text = "Dapatkan <Posse:[DescArg1]> poin Energi-kunci perak. Dalam pertempuran ini, kerusakan dasar dari \"Pemenggalan\" dan \"Seribu bayangan\" meningkat sebesar 10%"
   },
-  State_3409_Name = {
+  State_3409_Desc = {
     Text = "Pilih satu Pembangun untuk mendapatkan <Energy:[DescArg1]> poin Aliemus."
   },
-  State_3410_Name = {
+  State_3410_Desc = {
     Text = "Kartu ini meningkatkan Crit. Rate dan Crit. DMG sebesar 50%, serta memberikan kerusakan tembus."
   },
-  State_3411_Name = {
+  State_3411_Desc = {
     Text = "Kekebalan diri <FragileIconKeywords:Rapuh>, <WeaknessIconKeywords:Kelemahan>, <VulnerabilityIconKeywords:Rentan> selama 1 ronde. Mendapatkan <Block:[Block:StateArg1]> poin Perisai."
   },
   State_3412_Desc = {
@@ -11097,10 +11584,10 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Saat mengambil, pilih 1 dari 3 Orison Korupsi untuk diperoleh. Orison Korupsi lebih kuat daripada orison biasa, tetapi membutuhkan Kartu lelah saat digunakan."
   },
   State_3416_Desc = {
-    Text = "Tim Unik: Setelah pertempuran dimulai, dapatkan Counter sebesar <WeaponEffect_Num:[StateArg1]%> DEF Pemakai. Setelah memicu <DeathResistanceIconKeywords: Ketahanan>, dapatkan maksimal total 2 tumpukan \"bercabang\": Perisai dan pemulihan HP yang ditimbulkan seluruh rekan meningkat <WeaponEffect_Num:[StateArg2]%>, hapus 1 tumpukan pada akhir giliran, jika Realm saat ini adalah \"Caro\", setelah memicu <DeathResistanceIconKeywords: Ketahanan>, Embryo Fusion <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Tim Unik: Setelah pertempuran dimulai, dapatkan Counter senilai <WeaponEffect_Num:[StateArg1]%> DEF Pemakai. Setelah memicu <DeathResistanceIconKeywords:Ketahanan>, dapatkan hingga total 2 tumpukan \"bercabang\": Perisai dan pemulihan HP yang diberikan oleh seluruh sekutu meningkat sebesar <WeaponEffect_Num:[StateArg2]%>, dihapus 1 tumpukan saat giliran berakhir. Jika Realm saat ini adalah \"Caro\", setelah memicu <DeathResistanceIconKeywords:Ketahanan>, <EmbryoFusionIconKeywords:Embryo Fusion> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_3416_WeaponDesc = {
-    Text = "Setelah pertempuran dimulai, dapatkan <WeaponEffect_Num:[Counterattack:DescArg1]> tumpukan Counter. Setelah memicu <DeathResistanceIconKeywords: Ketahanan>, dapatkan maksimal total 2 tumpukan \"bercabang\": Perisai dan pemulihan HP yang ditimbulkan seluruh rekan meningkat <WeaponEffect_Num:[StateArg2]%>, hapus 1 tumpukan pada akhir giliran, jika Realm saat ini adalah \"Caro\", setelah memicu <DeathResistanceIconKeywords: Ketahanan>, Embryo Fusion <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Setelah pertempuran dimulai, dapatkan <WeaponEffect_Num:[Counterattack:DescArg1]> tumpukan Counter. Setelah memicu <DeathResistanceIconKeywords:Ketahanan>, dapatkan hingga total 2 tumpukan \"bercabang\": Perisai dan pemulihan HP yang diberikan oleh seluruh sekutu meningkat sebesar <WeaponEffect_Num:[StateArg2]%>, dihapus 1 tumpukan saat giliran berakhir. Jika Realm saat ini adalah \"Caro\", setelah memicu <DeathResistanceIconKeywords:Ketahanan>, <EmbryoFusionIconKeywords:Embryo Fusion> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_3418_Desc = {
     Text = "Setelah ronde berakhir, kehilangan Kekuatan sementara"
@@ -11110,15 +11597,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3419_Desc = {
     Text = "Saat mengambil, tampilkan 3 kartu dengan Orison tingkat lanjut atau terkutuk, pilih satu dan berikan Orison yang sesuai."
-  },
-  State_3420_Desc = {
-    Text = "Setiap tindakan menyebabkan Berdarah, Sembuh dapat mengurangi setengah lapisan Berdarah."
-  },
-  State_3420_Name = {
-    Text = "Cipratan darah"
-  },
-  State_3420_WeaponDesc = {
-    Text = "Setiap tindakan menyebabkan Berdarah, Sembuh dapat mengurangi setengah lapisan Berdarah."
   },
   State_3421_Desc = {
     Text = "Pada awal ronde, tambahkan kartu \"Trisula\" dengan [Arg1] Kekuatan yang diperoleh selama ronde ini ke tangan. Setelah melepaskan Muliakan, tingkatkan semua Kekuatan \"Trisula\" di tangan sebesar [Arg2]."
@@ -11146,15 +11624,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3425_WeaponDesc = {
     Text = "Ketika hidup di bawah 50%([StateArg1]), ubah niat menjadi \"Melewati kebuntuan\": Hapus negara rapuh, kelemahan, dan racun, berikan 99 lapis kelemahan dan rapuh kepada tim kami."
-  },
-  State_3429_Desc = {
-    Text = "Setiap tindakan memberikan efek Berdarah, Sembuh dapat menghilangkan efek Berdarah."
-  },
-  State_3429_Name = {
-    Text = "Severe Injury"
-  },
-  State_3429_WeaponDesc = {
-    Text = "Setiap tindakan memberikan efek Berdarah, Sembuh dapat menghilangkan efek Berdarah."
   },
   State_3430_Desc = {
     Text = "Setelah melepaskan Muliakan, dapatkan [Arg1] poin Counter. Jika ini adalah pemicu ke-6 dalam Pertempuran ini, maka Counter-mu akan berlipat ganda."
@@ -11229,20 +11698,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3445_WeaponDesc = {
     Text = "Meningkatkan pertahanan sebesar [Layer]%."
   },
-  State_3446_Desc = {
-    Text = "Memiliki 5 lapisan [Sumbu Api]. Setelah memainkan kartu, jumlah lapisan berkurang 1. Ketika jumlah lapisan menjadi 0, terjadi ledakan diri, menyebabkan kerusakan sebesar Daya Serang * 2.5."
-  },
-  State_3446_Name = {Text = "Bom ledak"},
-  State_3446_WeaponDesc = {
-    Text = "Memiliki 5 lapisan [Sumbu Api]. Setelah memainkan kartu, jumlah lapisan berkurang 1. Ketika jumlah lapisan menjadi 0, terjadi ledakan diri, menyebabkan kerusakan sebesar Daya Serang * 2.5."
-  },
-  State_3447_Desc = {
-    Text = "Memiliki 5 lapisan [Sumbu Api]. Setelah memainkan kartu, jumlah lapisan berkurang 1. Ketika jumlah lapisan menjadi 0, terjadi ledakan diri, menyebabkan kerusakan sebesar Daya Serang * 2.5."
-  },
-  State_3447_Name = {Text = "Bom ledak"},
-  State_3447_WeaponDesc = {
-    Text = "Memiliki 5 lapisan [Sumbu Api]. Setelah memainkan kartu, jumlah lapisan berkurang 1. Ketika jumlah lapisan menjadi 0, terjadi ledakan diri, menyebabkan kerusakan sebesar Daya Serang * 2.5."
-  },
   State_3448_Desc = {
     Text = "Setelah setiap putaran berakhir, aktifkan semua Tentakel"
   },
@@ -11269,15 +11724,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3450_WeaponDesc = {
     Text = "Kerusakan yang diterima berkurang 99%, setelah menerima kerusakan kurangi 1 stack."
-  },
-  State_3451_Desc = {
-    Text = "Saat mati, semua Pembangun mendapatkan 10 Aliemus."
-  },
-  State_3451_Name = {
-    Text = "Serpihan Perak Sepanjang Hidup"
-  },
-  State_3451_WeaponDesc = {
-    Text = "Saat mati, semua Pembangun mendapatkan 10 Aliemus."
   },
   State_3452_Desc = {
     Text = "Setiap kali memainkan kartu, terima [StateArg1] kerusakan dan hilangkan 1 lapisan. Jika masih ada pada akhir ronde, menetas sebuah \"Benda Laut\", setiap lapisan hidup meningkat sebesar 10%."
@@ -11459,21 +11905,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3482_Desc = {
     Text = "Meningkatkan efek rentan sebesar 25%. Setiap 3 putaran, tambahkan 1 lapis rentan pada semua musuh."
   },
-  State_3483_Desc = {
-    Text = "Setiap tindakan memberikan efek Berdarah, Sembuh dapat menghilangkan efek Berdarah."
-  },
-  State_3483_Name = {
-    Text = "Severe Injury"
-  },
-  State_3483_WeaponDesc = {
-    Text = "Setiap tindakan memberikan efek Berdarah, Sembuh dapat menghilangkan efek Berdarah."
-  },
-  State_3484_Desc = {
-    Text = "Mendapatkan Kekuatan saat menyebabkan Kerusakan nyata."
-  },
-  State_3484_Name = {
-    Text = "\"Kepribadian Kacau\""
-  },
   State_3485_Desc = {
     Text = "Negara@Upacara Lentera Berlaku"
   },
@@ -11503,21 +11934,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3490_Name = {
     Text = "Diparasitkan Kembali"
-  },
-  State_3492_Desc = {
-    Text = "Setiap putaran genap mengurangi Kekuatan tim kami sebesar [Layer]."
-  },
-  State_3492_Name = {
-    Text = "Mengurangi Gaya"
-  },
-  State_3495_Desc = {
-    Text = "Setiap tindakan memberikan tambahan [Layer] Berdarah"
-  },
-  State_3495_Name = {
-    Text = "Severe Injury"
-  },
-  State_3495_WeaponDesc = {
-    Text = "Setiap tindakan memberikan tambahan [Layer] Berdarah, Sembuh dapat menghilangkan efek Berdarah."
   },
   State_34964_Desc = {
     Text = "Setelah ronde dimulai, dapatkan 10% dari kesehatan maksimum <PainWord:Bertahan>."
@@ -11661,15 +12077,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3524_WeaponDesc = {
     Text = "Kerusakan yang diterima bertambah sebesar [Layer] poin."
   },
-  State_3525_Desc = {
-    Text = "Setiap kali tim kami memainkan 1 Kartu, berikan 2 lapis [Borgol] padanya."
-  },
-  State_3525_Name = {
-    Text = "\"Pasokan Khusus Timur\""
-  },
-  State_3525_WeaponDesc = {
-    Text = "Setiap kali tim kami memainkan 1 Kartu, berikan 2 lapis [Borgol] padanya."
-  },
   State_35264_Desc = {
     Text = "Setiap kali memainkan 1 kartu dalam ronde ini, \"Ahli Ilusi\"memperoleh 1 lapisan Fatamorgana."
   },
@@ -11733,17 +12140,17 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3535_WeaponDesc = {
     Text = "Lelah aritmetika kartu bertambah [Layer] poin."
   },
-  State_3536_Name = {
+  State_3536_Desc = {
     Text = "Pertarungan bos dapat digunakan sebanyak 3 kali"
   },
   State_3537_Desc = {
-    Text = "Mendapatkan \"Hadiah Polos\" memungkinkan melakukan satu kali Orison."
+    Text = "Bisa melakukan satu kali Orison saat mendapatkan \"Hadiah Balasan Yang Tulus\"."
   },
   State_3537_Name = {
     Text = "Negara@Bab_Satu_Resonansi4"
   },
   State_3537_WeaponDesc = {
-    Text = "Mendapatkan \"Hadiah Polos\" memungkinkan melakukan satu kali Orison."
+    Text = "Bisa melakukan satu kali Orison saat mendapatkan \"Hadiah Balasan Yang Tulus\"."
   },
   State_3538_Desc = {
     Text = "Menggunakan \"Hadiah Polos\" untuk membalas meningkatkan Aliemus."
@@ -11789,24 +12196,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3545_WeaponDesc = {
     Text = "Setiap kali memainkan 1 kartu, dapatkan [StateArg1]% Ketahanan. Saat mendapatkan Ketahanan, pulihkan [StateArg2] Hidup."
-  },
-  State_3546_Desc = {
-    Text = "Setiap kali tim kami memainkan 1 Kartu, berikan [Layer] lapisan [Bounded]."
-  },
-  State_3546_Name = {
-    Text = "\"Pasokan Khusus Timur\""
-  },
-  State_3546_WeaponDesc = {
-    Text = "Setiap kali tim kami memainkan 1 Kartu, berikan [Layer] lapisan [Bounded]."
-  },
-  State_3547_Desc = {
-    Text = "Setiap kali tim kami memainkan 1 Kartu, berikan [Layer] lapisan [Bounded]."
-  },
-  State_3547_Name = {
-    Text = "\"Pasokan Khusus Timur\""
-  },
-  State_3547_WeaponDesc = {
-    Text = "Setiap kali tim kami memainkan 1 Kartu, berikan [Layer] lapisan [Bounded]."
   },
   State_3548_Desc = {
     Text = "Mengakibatkan Kelemahan pada diri sendiri selama 1 ronde saat ditarik. Setelah digunakan, semua musuh akan mengalami Kelemahan selama 1 ronde. Tidak dapat dijual."
@@ -11877,12 +12266,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3561_Name = {
     Text = "Negara@Kunci Perak: Hitungan Serangan Kacau"
-  },
-  State_3562_Desc = {
-    Text = "Setelah kematian, kekuatan sekutu lainnya meningkat sebesar [Layer]."
-  },
-  State_3562_Name = {
-    Text = "bahasa mati"
   },
   State_35635_Name = {
     Text = "Negara@Pembangun Casiah diizinkan untuk mengaktifkan kemampuan mengambil benda dari jarak jauh."
@@ -11959,18 +12342,11 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3568_WeaponDesc = {
     Text = "Ketika Ramona memberikan kerusakan, dia memperoleh [StateArg1] aritmetika."
   },
-  State_3570_Name = {
+  State_3570_Desc = {
     Text = "Pada awal giliran berikutnya, jumlah kartu yang diambil +2"
   },
   State_3571_Name = {
     Text = "Sementara Kekebalan terhadap Kelemahan"
-  },
-  State_3572_Desc = {
-    Text = "Kerusakan monster yang dipanggilnya menjadi dua kali lipat."
-  },
-  State_3572_Name = {Text = "Komandan"},
-  State_3572_WeaponDesc = {
-    Text = "Kerusakan monster yang dipanggilnya menjadi dua kali lipat."
   },
   State_3573_Desc = {
     Text = "Kerusakan pertama yang diterima setiap giliran menjadi 5 kali lipat."
@@ -11984,16 +12360,16 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3574_Desc = {
     Text = "Setiap kali kartu Pembangun yang sama dimainkan secara berurutan, Pembangun tersebut mendapatkan 10 Aliemus."
   },
-  State_35768_Name = {
+  State_35768_Desc = {
     Text = "Mendapatkan 300 poin Energi-s"
   },
-  State_35769_Name = {
+  State_35769_Desc = {
     Text = "Mendapatkan 1 poin Aritmetika"
   },
-  State_35770_Name = {
+  State_35770_Desc = {
     Text = "Menghilangkan status <IntoxicationIconKeywords:Racun>, penyegelan, dan <SlowIconKeywords:Lambat> pada diri sendiri"
   },
-  State_35771_Name = {
+  State_35771_Desc = {
     Text = "Mendapatkan perisai sebesar [DescArg1]% (<Block:[DescArg2]>) dari kesehatan maksimum"
   },
   State_35772_Name = {
@@ -12104,9 +12480,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3593_WeaponDesc = {
     Text = "Pengguna peralatan meningkatkan <IntoxicationIconKeywords:Racun> sebesar <WeaponEffect_Num:[StateArg1]%>. \"Pukulan\"memberikan <WeaponEffect_Num:[Poison:DescArg1]> lapisan <IntoxicationIconKeywords:Racun> pada musuh target. Efek ini paling banyak aktif 3 kali per putaran."
   },
-  State_3596_Name = {
-    Text = "Sisa Inti Perak"
-  },
   State_35970_Desc = {
     Text = "Setelah kematian, pemain akan diberikan <VulnerabilityIconKeywords:Rentan> selama 1 putaran."
   },
@@ -12119,12 +12492,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_35971_Name = {
     Text = "cangkang telur"
   },
-  State_3597_Name = {
-    Text = "Sisa Inti Perak"
-  },
-  State_3598_Name = {
-    Text = "Sisa Inti Perak"
-  },
   State_3599_Desc = {
     Text = "Ketika memainkan 1 Kartu dengan Lelah Aritmetika aktual sebesar 4 atau lebih, Lelah Aritmetika kartu lain di tangan berkurang 1."
   },
@@ -12133,9 +12500,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_36006_Name = {
     Text = "menerima kerusakan"
-  },
-  State_3600_Name = {
-    Text = "Sisa Inti Perak"
   },
   State_36013_Desc = {
     Text = "Negara ini juga dianggap sebagai <SacrificeKeyWord:Pengorbanan>, pada awal giliran berikutnya dapatkan [Layer] lapisan status <SacrificeKeyWord:Pengorbanan>."
@@ -12170,7 +12534,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_36024_Name = {
     Text = "menerima kerusakan"
   },
-  State_3603_Name = {
+  State_3603_Desc = {
     Text = "Dalam pertarungan bos, dapat digunakan sebanyak 2 kali dan setelah digunakan pertama kali akan kembali ke tangan"
   },
   State_3604_Desc = {
@@ -12191,7 +12555,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3607_WeaponDesc = {
     Text = "Setelah Membangkitkan digunakan, Pembangun akan mendapatkan peningkatan kemampuan khusus selama pertempuran ini. Namun, penggunaan Membangkitkan secara berulang tidak akan menumpuk efeknya."
   },
-  State_3608_Name = {
+  State_3608_Desc = {
     Text = "Semua sekutu mendapatkan [StateArg1] poin Aliemus."
   },
   State_36092_Desc = {
@@ -12210,7 +12574,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_36094_Name = {
     Text = "Hospes Kesadaran Spiritual"
   },
-  State_3609_Name = {
+  State_3609_Desc = {
     Text = "Dalam pertempuran pimpinan, dapat digunakan 2 kali dan setelah penggunaan pertama kembali ke tangan, kartu yang diambil ulang dalam giliran ini mengurangi konsumsi aritmetika 1"
   },
   State_36111_Desc = {
@@ -12243,8 +12607,8 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3612_WeaponDesc = {
     Text = "Negara@Prolog Musuh Pasif 13"
   },
-  State_36136_Name = {
-    Text = "Saat di tangan, setiap 1 Kartu lain yang di-play, menerima [StateArg1] poin <FixedDamage:Kerusakan Murni>."
+  State_36136_Desc = {
+    Text = "Saat berada di Hand, setiap kali play 1 kartu lain, terima [StateArg1] poin <FixedDamage:Kerusakan Murni>."
   },
   State_3613_Desc = {
     Text = "Negara@Pendahuluan Monster Pasif 10"
@@ -12288,10 +12652,10 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3616_WeaponDesc = {
     Text = "Negara@Prolog Musuh Pasif 14"
   },
-  State_36173_Name = {
+  State_36173_Desc = {
     Text = "Pertarungan bos dapat digunakan sebanyak [DescArg1] kali"
   },
-  State_36174_Name = {
+  State_36174_Desc = {
     Text = "(Tersisa [Layer] kali)"
   },
   State_3617_Desc = {
@@ -12303,15 +12667,8 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3617_WeaponDesc = {
     Text = "Negara@Prolog Musuh Pasif 15"
   },
-  State_36182_Name = {
+  State_36182_Desc = {
     Text = "Mendapatkan perisai sebesar [DescArg1]% (<Block:[DescArg2]>) dari kesehatan maksimum dan memulihkan jumlah hidup yang sama. Perisai meningkat sesuai dengan kesehatan yang hilang."
-  },
-  State_3618_Desc = {
-    Text = "Mendapatkan perisai saat menerima kerusakan."
-  },
-  State_3618_Name = {Text = "buffer"},
-  State_3618_WeaponDesc = {
-    Text = "Mendapatkan perisai saat menerima kerusakan."
   },
   State_36196_Desc = {
     Text = "Kerusakan \"Pukulan\" Lotan meningkat sebesar 30%."
@@ -12368,20 +12725,20 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3628_Name = {
     Text = "Negara@Setelah digunakan, pertahanan akan hancur"
   },
-  State_3629_Name = {
+  State_3629_Desc = {
     Text = "Ambil 2 kartu"
   },
-  State_3630_Name = {
+  State_3630_Desc = {
     Text = "Menambahkan 2 lapis <VulnerabilityIconKeywords:Rentan> kepada semua musuh"
   },
   State_36315_Desc = {
     Text = "Pada akhir ronde, dapatkan [Layer] poin Kekuatan."
   },
   State_36315_Name = {Text = "Monen"},
-  State_3631_Name = {
+  State_3631_Desc = {
     Text = "Mendapatkan 2 poin Aritmetika"
   },
-  State_3632_Name = {
+  State_3632_Desc = {
     Text = "Mendapatkan <Energy:[DescArg1]> poin Aliemus"
   },
   State_36332_Desc = {
@@ -12396,7 +12753,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_36334_Name = {
     Text = "Panggilan Spiral"
   },
-  State_3633_Name = {
+  State_3633_Desc = {
     Text = "Terapkan 2 lapisan <WeaknessIconKeywords:Kelemahan> pada semua musuh"
   },
   State_36346_Desc = {
@@ -12405,10 +12762,10 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_36346_Name = {
     Text = "Benih Kelahiran"
   },
-  State_3634_Name = {
+  State_3634_Desc = {
     Text = "Tambahkan 2 kartu <DerivativeCardKeywords_4:\"Inspirasi\"> ke dalam tumpukan kartu Menggambar"
   },
-  State_3635_Name = {
+  State_3635_Desc = {
     Text = "Pembangun lainnya memperoleh <Energy:[DescArg1]> poin Aliemus"
   },
   State_36360_Desc = {
@@ -12603,10 +12960,10 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Setelah giliran pemakai berakhir, dapatkan 3 poin Aliemus. Jika pemulihan Aliemus pemakai lebih dari 10, dapatkan tambahan 2 poin Aliemus."
   },
   State_3667_Desc = {
-    Text = "Tim Unik: Counter yang diberikan oleh pemakai meningkat sebesar <WeaponEffect_Num:[StateArg4]%. Setelah pemakai memainkan kartu, mereka mendapatkan Counter yang setara dengan DEF pemakai <WeaponEffect_Num:[StateArg1]%, maksimum 2 kali per ronde. Jika pemakai memasuki Ruang Ultra, mereka juga akan mendapatkan <WeaponEffect_Num:[StateArg2]> poin Aliemus. Setelah melepaskan Exalt, semua musuh kehilangan Kekuatan sementara sebesar <WeaponEffect_Num:[StateArg3]%> dari DEF pemakai."
+    Text = "Tim Unik: <RetaliateIconKeywords:Counter> yang diberikan oleh pemakai meningkat sebesar <WeaponEffect_Num:[StateArg4]%>. Setelah pemakai memainkan kartu, mereka mendapatkan <RetaliateIconKeywords:Counter> yang setara dengan DEF pemakai <WeaponEffect_Num:[StateArg1]%>, maksimum 2 kali per ronde. Jika pemakai memasuki Ruang Ultra, mereka juga akan mendapatkan <WeaponEffect_Num:[StateArg2]> poin Aliemus. Setelah melepaskan Exalt, semua musuh kehilangan Kekuatan sementara sebesar <WeaponEffect_Num:[StateArg3]%> dari DEF pemakai."
   },
   State_3667_WeaponDesc = {
-    Text = "Peningkatan <RetaliateIconKeywords:Counter> yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg4]%. Setelah pemakai memainkan Kartu, mereka mendapatkan <WeaponEffect_Num:[Counterattack:DescArg1]> poin <RetaliateIconKeywords:Counter>, dapat dipicu maksimal 2 kali per ronde, jika pemakai memasuki Ruang Ultra, mereka juga akan mendapatkan <WeaponEffect_Num:[StateArg2]> poin Aliemus. Setelah melepaskan Exalt, semua musuh sementara mengurangi <WeaponEffect_Num:[Power:DescArg2]> poin Kekuatan."
+    Text = "Peningkatan <RetaliateIconKeywords:Counter> yang diberikan oleh pemakai sebesar <WeaponEffect_Num:[StateArg4]%>. Setelah pemakai memainkan Kartu, mereka mendapatkan <WeaponEffect_Num:[Counterattack:DescArg1]> poin <RetaliateIconKeywords:Counter>, dapat dipicu maksimal 2 kali per ronde, jika pemakai memasuki Ruang Ultra, mereka juga akan mendapatkan <WeaponEffect_Num:[StateArg2]> poin Aliemus. Setelah melepaskan Exalt, semua musuh sementara mengurangi <WeaponEffect_Num:[Power:DescArg2]> poin Kekuatan."
   },
   State_3668_Desc = {
     Text = "Negara@Penjaga Taman Alienasi"
@@ -12635,14 +12992,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3673_Name = {
     Text = "Relik Hitam Api Berdebu"
   },
-  State_3674_Desc = {
-    Text = "Pada akhir ronde, kurangi 10 Aliemus dari semua Pembangun."
-  },
-  State_3674_Name = {Text = "Punah"},
-  State_3674_WeaponDesc = {
-    Text = "Pada akhir ronde, kurangi 10 Aliemus dari semua Pembangun."
-  },
-  State_3675_Name = {
+  State_3675_Desc = {
     Text = "Ambil jumlah kartu yang dibuang + 1 kartu"
   },
   State_3676_Desc = {
@@ -12683,7 +13033,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Setiap kali memberikan 1 Kerusakan, target akan diberi [Arg1] lapisan Racun. Jika jumlah pemicu dalam Pertempuran ini mencapai 25 kali, segera picu Racun pada seluruh musuh."
   },
   State_3681_Desc = {
-    Text = "Saat menimbulkan kerusakan yang tidak diblokir, memberikan [DescArg1] tumpukan <BrokenCard:Sabotase Tersembunyi> pada 2 \"Kartu perintah\" acak."
+    Text = "Saat memberikan kerusakan yang tidak ditangkis, terapkan [DescArg1] stacks <BrokenCard:Sabotase Tersembunyi> ke 2 \"Kartu perintah\" acak."
   },
   State_3681_Name = {
     Text = "Jenkin Bangun!"
@@ -12691,20 +13041,11 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3681_WeaponDesc = {
     Text = "Pada ronde berikutnya, dapatkan perisai sejumlah kehilangan hidup dari ronde sebelumnya."
   },
-  State_3682_Desc = {
-    Text = "Setiap penurunan 10% Hidup, semua Pembangun mendapatkan 10 Aliemus. Setelah mati, tambahkan Kerusakan Tentakel."
-  },
-  State_3682_Name = {
-    Text = "Inti Perak yang Terkubur Dalam"
-  },
-  State_3682_WeaponDesc = {
-    Text = "Setiap penurunan 10% Hidup, semua Pembangun mendapatkan 10 Aliemus. Setelah mati, tambahkan Kerusakan Tentakel."
-  },
   State_3683_Desc = {
     Text = "Tim Satu-satunya: Kartu perintah yang dipasang menghasilkan peningkatan penyembuhan <WeaponEffect_Num:[StateArg2]%>. Sebelum penyaji melepaskan\"Muliakan\", Pembangun lain mendapatkan <WeaponEffect_Num:[StateArg1]> poin Aliemus. Jika tim kita berada dalam status <VulnerabilityIconKeywords:Rentan>, efeknya berlipat ganda."
   },
   State_3683_WeaponDesc = {
-    Text = "Peningkatan penyembuhan yang diberikan oleh Kartu perintah pemakai sebesar <WeaponEffect_Num:[StateArg2]%. Sebelum pemakai melepaskan Aliemus Burst, Awakener lainnya mendapatkan <WeaponEffect_Num:[StateArg1]> poin Aliemus. Jika tim kita berada dalam status <VulnerabilityIconKeywords:Vulnerable>, efek ini akan berlipat ganda."
+    Text = "Peningkatan penyembuhan yang diberikan oleh Kartu perintah pemakai sebesar <WeaponEffect_Num:[StateArg2]%>. Sebelum pemakai melepaskan Aliemus Burst, Awakener lainnya mendapatkan <WeaponEffect_Num:[StateArg1]> poin Aliemus. Jika tim kita berada dalam status <VulnerabilityIconKeywords:Vulnerable>, efek ini akan berlipat ganda."
   },
   State_3684_Desc = {
     Text = "Setiap menerima 1 poin Kerusakan, jumlah lapisan berkurang 1. Setelah jumlah lapisan menjadi 0, Niat akan diganti dengan Bunga Abadi, dan kelompok Keterampilan yang cenderung ke arah Pertahanan akan digunakan."
@@ -12714,15 +13055,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3684_WeaponDesc = {
     Text = "Setiap kali menerima 1 poin Kerusakan, jumlah lapisan berkurang 1. Setelah jumlah lapisan menjadi 0, beralih ke Mode Pertahanan."
-  },
-  State_3685_Desc = {
-    Text = "Kehilangan 1 Aritmetika saat diambil, tarik 1 kartu."
-  },
-  State_3685_Name = {
-    Text = "Kehilangan arah"
-  },
-  State_3685_WeaponDesc = {
-    Text = "Kehilangan 1 Aritmetika saat diambil, tarik 1 kartu."
   },
   State_3686_Desc = {
     Text = "Kehilangan 1 Aritmetika saat diambil, tarik 1 kartu."
@@ -12781,9 +13113,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3698_Name = {
     Text = "<Rune_13:Teleportasi>"
   },
-  State_3699_Name = {
-    Text = "Sisa Inti Perak"
-  },
   State_3700_Desc = {
     Text = "Meningkatkan [Layer]% Daya Serang."
   },
@@ -12835,15 +13164,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3709_WeaponDesc = {
     Text = "Pada akhir ronde ganjil, setiap poin Aritmetika yang tersisa akan membuatmu mengambil 1 kartu di awal ronde berikutnya."
   },
-  State_3711_Desc = {
-    Text = "Setiap tindakan menyebabkan [Layer] Berdarah"
-  },
-  State_3711_Name = {
-    Text = "Cipratan darah"
-  },
-  State_3711_WeaponDesc = {
-    Text = "Setiap tindakan menyebabkan [Layer] Berdarah, Sembuh dapat mengurangi setengah lapisan Berdarah."
-  },
   State_3712_Desc = {
     Text = "Setelah memainkan kartu, kartu tersebut akan lelah, kartu perintah menghasilkan 3 kali kerusakan dan perlindungan, berlangsung selama 1 putaran."
   },
@@ -12879,15 +13199,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3721_Name = {Text = "Lelah"},
   State_3721_WeaponDesc = {
     Text = "Setelah digunakan, kartu tidak akan masuk ke tumpukan kartu buang dan tidak dapat digunakan kembali selama pertempuran ini."
-  },
-  State_3722_Desc = {
-    Text = "Setiap kali memberikan kerusakan, secara sementara meningkatkan [StateArg1] kerusakan tentakel, hingga bertumpuk maksimal 5 kali. Saat jumlah tumpukan mencapai maksimum, 1 tentakel akan terbentuk."
-  },
-  State_3722_Name = {
-    Text = "Tongkat Pendeta Penciptaan"
-  },
-  State_3722_WeaponDesc = {
-    Text = "Setiap kali memberikan kerusakan, secara sementara meningkatkan [StateArg1] kerusakan tentakel, hingga bertumpuk maksimal 5 kali. Saat jumlah tumpukan mencapai maksimum, 1 tentakel akan terbentuk."
   },
   State_3723_Name = {
     Text = "Relik Cermin Hitam"
@@ -12931,8 +13242,8 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3733_Desc = {
     Text = "Pada akhir ronde ganjil, sisa Aritmetika diubah menjadi kartu tambahan untuk Menggambar di ronde berikutnya; pada akhir ronde genap, sisa kartu di tangan diubah menjadi Aritmetika tambahan untuk ronde berikutnya."
   },
-  State_3735_Name = {
-    Text = "Jumlah lapisan \"Racun\" di tim kami berkurang menjadi setengah."
+  State_3735_Desc = {
+    Text = "Tingkat keracunan tim kita berkurang setengahnya."
   },
   State_3738_Desc = {
     Text = "Pada akhir ronde, Fusi Embrio +15%, jika terdapat \"Embrio\" di tangan, pulihkan [Arg1] Hidup."
@@ -12967,19 +13278,19 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3744_Name = {
     Text = "Relik Memphis Ritual Mirror Count"
   },
-  State_3747_Name = {
+  State_3747_Desc = {
     Text = "Pilih 1 Kartu dari tumpukan Menggambar dan tambahkan ke tangan."
   },
-  State_3748_Name = {
+  State_3748_Desc = {
     Text = "Meningkatkan Crit. Rate sebesar [DescArg1]%, dan Crit. DMG sebesar [DescArg2]%"
   },
-  State_3750_Name = {
+  State_3750_Desc = {
     Text = "Kritikal sementara +[DescArg1]%. Dalam pertempuran ini, kerusakan dasar dari \"pemenggalan\" dan \"seribu bayangan\" meningkat 5%"
   },
-  State_3751_Name = {
-    Text = "Mendapatkan [StateArg1] poin <PowerIconKeywords:Kekuatan>"
+  State_3751_Desc = {
+    Text = "Mendapatkan [Power:StateArg1] poin <PowerIconKeywords:Kekuatan>"
   },
-  State_3752_Name = {
+  State_3752_Desc = {
     Text = "Mendapatkan <Posse:[DescArg1]> poin Energi-s. Mendapatkan <Block:[Block:StateArg1]> poin Perisai."
   },
   State_3753_Desc = {
@@ -13080,7 +13391,7 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = "Menerima kerusakan saat giliran dimulai."
   },
   State_3774_Desc = {
-    Text = "Setiap kali melepaskan Aliemus Muliakan, dapatkan satu kartu \"Infeksi Racun\" yang dapat memberikan [Arg1] poin Racun. Pada akhir ronde, jika terdapat setiap 3 kartu \"Infeksi Racun\" di tangan, mereka dapat digabungkan menjadi satu kartu \"Serangan Racun\" yang memicu Racun."
+    Text = "Setiap kali melepaskan Exalt, dapatkan 1 lembar \"Infeksi Beracun\" yang dapat memberikan [Arg1] poin Racun. Pada akhir ronde, setiap memiliki 3 lembar \"Infeksi Beracun\" di Hand, dapat digabungkan menjadi 1 lembar \"Toxicitas aktif\" yang memicu Racun."
   },
   State_3776_Desc = {
     Text = "Setiap kali menerima kerusakan aktif, tambahkan satu lapisan \"Kewaspadaan\". Saat \"Kewaspadaan\" mencapai 3 lapisan, mundur."
@@ -13111,15 +13422,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3779_WeaponDesc = {
     Text = "Mengurangi batas Tentakel sebanyak 2. Pada akhir ronde, semua Tentakel akan melakukan Serangan 1 kali tambahan."
-  },
-  State_3781_Desc = {
-    Text = "Pada awal ronde, terapkan \"Kutukan Beku\" pada 2 kartu teratas dari tumpukan kartu."
-  },
-  State_3781_Name = {
-    Text = "\"Mata Kutukan Jurang\""
-  },
-  State_3781_WeaponDesc = {
-    Text = "Pada awal ronde, terapkan \"Kutukan Beku\" pada 2 kartu teratas dari tumpukan kartu."
   },
   State_3782_Desc = {
     Text = "Satu-satunya di tim: Saat eksplorasi dimulai, tambahkan satu kartu \"Pertahanan\" pemakai ke dalam dek. Perisai \"Pertahanan\" pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>."
@@ -13195,15 +13497,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   },
   State_3794_Name = {
     Text = "Negara@Pedang Panjang Uji Coba Kerusakan Ledakan"
-  },
-  State_3796_Desc = {
-    Text = "Setiap penurunan 20% Hidup, semua Pembangun mendapatkan 10 Aliemus. Setelah kematian, tambahkan Kerusakan tentakel."
-  },
-  State_3796_Name = {
-    Text = "Partikel Perak Terpisah"
-  },
-  State_3796_WeaponDesc = {
-    Text = "Setiap penurunan 20% Hidup, semua Pembangun mendapatkan 10 Aliemus. Setelah kematian, tambahkan Kerusakan tentakel."
   },
   State_3797_Desc = {
     Text = "Setiap kali menerima kerusakan, dapatkan [StateArg1] poin kekuatan sementara, yang akan dihilangkan pada awal giliran."
@@ -13281,12 +13574,6 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
   State_3808_WeaponDesc = {
     Text = "Negara@Umum mengubah Hidup saat ini"
   },
-  State_3810_Desc = {
-    Text = "Setelah kematian, kekuatan sekutu lainnya meningkat."
-  },
-  State_3810_Name = {
-    Text = "bahasa mati"
-  },
   State_3811_Desc = {
     Text = "Negara@Pendahuluan_Reset_Deck0_1_4_1"
   },
@@ -13337,13 +13624,13 @@ Buat semua musuh sementara mengurangi [DescArg4] poin Kekuatan.]]
     Text = [[
 Tim Unik: Kerusakan dasar Muliakan pemakai meningkat sebesar [StateArg1]%. Saat eksplorasi dimulai, pemakai memasuki status kepribadian Sarjana. Setelah pemakai melepaskan Muliakan, mereka beralih antara kepribadian Sarjana dan Badut. 
 Kepribadian Sarjana: Di akhir giliran, pemakai mendapatkan <WeaponEffect_Num:[StateArg2]> poin Aliemus. 
-Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai <WeaponEffect_Num:+[StateArg3]%.]]
+Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai <WeaponEffect_Num:+[StateArg3]%>.]]
   },
   State_3824_WeaponDesc = {
     Text = [[
 Peningkatan kerusakan dasar Muliakan pemakai sebesar [StateArg1]%. Saat eksplorasi dimulai, pemakai memasuki status kepribadian Sarjana. Setelah pemakai melepaskan Muliakan, mereka akan beralih antara kepribadian Sarjana dan Badut. 
 Kepribadian Sarjana: Di akhir giliran, pemakai mendapatkan <WeaponEffect_Num:[StateArg2]> poin Aliemus. 
-Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat sebesar <WeaponEffect_Num:+[StateArg3]%. .]]
+Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat sebesar <WeaponEffect_Num:+[StateArg3]%>. .]]
   },
   State_3825_Desc = {
     Text = "Saat menerima Active DMG, berikan <FixedDamage:Kerusakan Murni> kepada sumber kerusakan sebesar jumlah stacks yang setara."
@@ -13363,7 +13650,7 @@ Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat 
   State_3827_WeaponDesc = {
     Text = "Pemulihan hidup pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Setelah melepaskan Muliakan, pada giliran berikutnya di awal giliran, pulihkan <WeaponEffect_Num:[DescArg1]%> dari total hidup yang telah hilang."
   },
-  State_3830_Name = {
+  State_3830_Desc = {
     Text = "Berlaku tambahan 1 kali"
   },
   State_3831_Name = {
@@ -13405,15 +13692,6 @@ Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat 
   State_3842_Name = {Text = "Weakness"},
   State_3842_WeaponDesc = {
     Text = "Semua kerusakan yang ditimbulkan berkurang sebesar [DescArg1]%."
-  },
-  State_3843_Desc = {
-    Text = "Setiap tindakan memberikan tambahan [Layer] Berdarah"
-  },
-  State_3843_Name = {
-    Text = "Severe Injury"
-  },
-  State_3843_WeaponDesc = {
-    Text = "Setiap tindakan memberikan tambahan [Layer] Berdarah, Sembuh dapat menghilangkan efek Berdarah."
   },
   State_3844_Desc = {
     Text = "Jumlah semua kerusakan Whale Leap +1."
@@ -13553,12 +13831,6 @@ Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat 
   State_3874_Name = {
     Text = "Negara@Kartu Angin Pemulihan"
   },
-  State_3876_Desc = {
-    Text = "Setiap putaran genap mengurangi Kekuatan tim kami."
-  },
-  State_3876_Name = {
-    Text = "\"Lubang Mimpi Kematian\""
-  },
   State_3878_Desc = {
     Text = "Setiap kehilangan 2 poin Hidup, dapatkan [Layer] poin Perisai di awal giliran berikutnya."
   },
@@ -13611,7 +13883,7 @@ Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat 
   State_3888_WeaponDesc = {
     Text = "Semua Pembangun tidak dapat menggunakan Muliakan."
   },
-  State_3890_Name = {
+  State_3890_Desc = {
     Text = "Mengambil +[DescArg1] kartu buangan"
   },
   State_3893_Desc = {
@@ -13643,9 +13915,6 @@ Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat 
   State_3900_Name = {
     Text = "Kartu disegel, tidak dapat dimainkan. Segel terbuka saat dibuang."
   },
-  State_3901_Name = {
-    Text = "Relik Pendeta: Penghitungan Tongkat"
-  },
   State_3902_Desc = {
     Text = "Kerusakan aktif yang dihasilkan dalam ronde ini berkurang sebesar [Layer] poin."
   },
@@ -13666,12 +13935,6 @@ Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat 
   State_3905_WeaponDesc = {
     Text = "Setiap kali menerima Active DMG, berikan [Layer] poin <FixedDamage:Kerusakan Murni> kepada penyerang."
   },
-  State_3906_Name = {
-    Text = "Sisa Inti Perak"
-  },
-  State_3907_Name = {
-    Text = "Sisa Inti Perak"
-  },
   State_3908_Desc = {
     Text = "Ketika Otak dalam Toples memberikan penyembuhan, tarik [Arg2] kartu."
   },
@@ -13681,18 +13944,6 @@ Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat 
   State_3908_WeaponDesc = {
     Text = "Ketika Otak dalam Toples memberikan penyembuhan, tarik [Arg2] kartu."
   },
-  State_3909_Name = {
-    Text = "Sisa Inti Perak"
-  },
-  State_3910_Name = {
-    Text = "Sisa Inti Perak"
-  },
-  State_3911_Name = {
-    Text = "Sisa Inti Perak"
-  },
-  State_3912_Name = {
-    Text = "Sisa Inti Perak"
-  },
   State_3913_Desc = {
     Text = "Tim Unik: Perisai yang dihasilkan oleh pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Di awal putaran, pertahankan <WeaponEffect_Num:[StateArg2]%> dari sisa perisai, perisai yang dipertahankan tidak boleh melebihi <WeaponEffect_Num:[StateArg3]%> dari Max HP."
   },
@@ -13701,12 +13952,6 @@ Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat 
   },
   State_3914_Desc = {
     Text = "Setelah melepaskan Muliakan kedua kalinya per ronde, semua Pembangun mendapatkan 10 poin Aliemus. Setelah melepaskan Muliakan ketiga kalinya per ronde, semua Pembangun mengalami reset pendinginan Aliemus dan mendapatkan 10 poin Aliemus."
-  },
-  State_3915_Name = {
-    Text = "Sisa Inti Perak"
-  },
-  State_3916_Name = {
-    Text = "Sisa Inti Perak"
   },
   State_3917_Desc = {
     Text = "Tambahkan kekuatan sementara pada ronde berikutnya"
@@ -13903,7 +14148,7 @@ Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat 
   State_44484_Name = {
     Text = "Dapat digunakan 3 kali dalam pertarungan bos"
   },
-  State_44485_Name = {
+  State_44485_Desc = {
     Text = "(Sisa:[Layer])"
   },
   State_44491_Name = {
@@ -14148,7 +14393,7 @@ Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat 
     Text = "Panggilan Aequor"
   },
   State_45331_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>: Saat dilengkapi dan setelah \"Serangan\",\"Keterampilan\" non-turunan dari pemakai di tangan akan berubah secara berurutan menjadi \"Keterampilan\" lainnya milik pemakai tersebut[ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "<PVPWeaponKeywords:Roda takdir>: Saat dipakai dan sebelum \"Pukulan\", ubah \"Keterampilan\" tidak turunan milik Pemakai di Hand secara berurutan menjadi \"Keterampilan\" lain milik Pemakai [ShowIfState:， <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_45331_Name = {
     Text = "Bunga dan Puisi dari Masa Lalu"
@@ -14436,88 +14681,88 @@ Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat 
   State_47096_Name = {
     Text = "Sedimentasi Protoplasma"
   },
-  State_47189_Name = {
+  State_47189_Desc = {
     Text = "Beralih ke Kepribadian Manik. Caro·Depresif: <EmbryoFusionIconKeywords:Embryo Fusion> +[Blood:StateArg5], kumpulkan [StateArg6] poin pemulihan Crimson Furnace"
   },
-  State_47192_Name = {
+  State_47192_Desc = {
     Text = "Kepribadian Depresi: Juga akan membuat Pembangun lain mendapatkan [DescArg1] kali lipat Aliemus. Kepribadian Manik: Mendapatkan tambahan [DescArg2] kali lipat Aliemus"
   },
-  State_47199_Name = {
+  State_47199_Desc = {
     Text = "Beralih ke kepribadian depresi. Caro·Manik: Kerusakan mendapat [DescArg1] kali bonus <PowerIconKeywords:Kekuatan> dan memberikan 200% kerusakan <BleedingIconKeywords:Berdarah> pada target, serta mendapatkan [StateArg7] poin <PowerIconKeywords:Kekuatan>"
   },
-  State_47204_Name = {
+  State_47204_Desc = {
     Text = "Beralih ke kepribadian manik. Kekacauan·Depresi: Dapatkan <Posse:[StateArg1]> poin Energi-s, Geng berikutnya akan berlaku 2 kali."
   },
-  State_47206_Name = {
+  State_47206_Desc = {
     Text = "Beralih ke Kehidupan Manik. Aequor·Emosi Depresi: <WeaknessIconKeywords:Kelemahan> dan <VulnerabilityIconKeywords:Rentan> target selama 2 giliran, menghasilkan 1 Tentakel, <TentacleInjurieIconKeywords:Kerusakan tentakel> + [TentaclePower:StateArg3]"
   },
-  State_47209_Name = {
+  State_47209_Desc = {
     Text = "Beralih ke Personalitas depresif. Ultra·Mania: Mendapatkan <RetaliateIconKeywords:Counter> sebesar 15% dari kerusakan yang ditimbulkan, lalu menimbulkan <FixedDamage:Kerusakan Murni> setara kepada musuh lainnya. Setiap 1 kartu \"Ilham\" yang di-play pada giliran ini, meningkatkan kerusakan tersebut sebesar [StateArg9] poin dalam giliran ini, maksimal [StateArg10] poin."
   },
-  State_47211_Name = {
+  State_47211_Desc = {
     Text = "Kepribadian Depresi: Mengurangi konsumsi aritmetika sebesar 1 poin pada [DescArg1] kartu dengan aritmetika tertinggi di tangan dan mendapatkan <RetainIconKeywords:Simpan> sementara. Kepribadian Manik: Menyebabkan kerusakan tambahan sebanyak [DescArg2] kali"
   },
-  State_47212_Name = {
+  State_47212_Desc = {
     Text = "Membuat \"24\"beralih antara kepribadian depresi dan manik, serta memicu Efek tambahan berdasarkan Alam dan kepribadian saat ini."
   },
-  State_47216_Name = {
+  State_47216_Desc = {
     Text = "Beralih ke kepribadian depresi. Aequor·Manik: Kerusakan ini mendapatkan tambahan [StateArg4]% <TentacleInjurieIconKeywords:Kerusakan tentakel>, dan memberikan 30% kerusakan kepada semua musuh dengan <IntoxicationIconKeywords:Racun>."
   },
-  State_47217_Name = {
+  State_47217_Desc = {
     Text = "Beralih ke kepribadian depresi. Kekacauan·Manik: Menyebabkan 3 kali kerusakan, meningkatkan semua kerusakan yang disebabkan oleh \"24\" sebesar [StateArg2] poin."
   },
-  State_47218_Name = {
-    Text = "Beralih ke kepribadian manik. Ultra·Depresi: Tambahkan 2 kartu \"Inspirasi\"ke tangan, dan kurangi sementara [Power:StateArg8] poin <PowerIconKeywords:Kekuatan> pada target."
+  State_47218_Desc = {
+    Text = "Beralih ke kepribadian manik. Ultra·Depresi: Tambahkan 2 kartu \"Inspirasi\"ke tangan, dan kurangi sementara [Power:StateArg8] poin <ExhaustionIconKeywords:Kekuatan> pada target."
   },
-  State_47222_Name = {
+  State_47222_Desc = {
     Text = "Kepribadian Depresi: Mengurangi konsumsi aritmetika sebesar 1 poin pada [DescArg1] kartu dengan aritmetika tertinggi di tangan, dan mendapatkan <RetainIconKeywords:Simpan> sementara. <AwakerCard_24Lost:Kepribadian Manik: Menyebabkan tambahan [DescArg2] kali kerusakan>"
   },
-  State_47224_Name = {
+  State_47224_Desc = {
     Text = "Kepribadian Depresi: Juga akan membuat Pembangun lain mendapatkan [DescArg1] kali lipat Aliemus. <AwakerCard_24Lost:Kepribadian Manik: Mendapatkan tambahan [DescArg2] kali lipat Aliemus>"
   },
-  State_47228_Name = {
+  State_47228_Desc = {
     Text = "<AwakerCard_24Lost:Kepribadian Depresi: Juga akan membuat Pembangun lain mendapatkan [DescArg1] kali lipat Aliemus.> Kepribadian Manik: Mendapatkan tambahan [DescArg2] kali lipat Aliemus"
   },
-  State_47229_Name = {
+  State_47229_Desc = {
     Text = "<AwakerCard_24Lost:Kepribadian Depresi: Mengurangi konsumsi aritmetika sebesar 1 poin pada [DescArg1] kartu dengan aritmetika tertinggi di tangan, dan mendapatkan <RetainIconKeywords:Simpan> sementara.> Kepribadian Manik: Menyebabkan kerusakan tambahan sebanyak [DescArg2] kali"
   },
   State_47451_Name = {
     Text = "Efek roda takdir Ryker Posse dinonaktifkan"
   },
-  State_47485_Name = {
+  State_47485_Desc = {
     Text = "Kepribadian Depresi: Mengurangi konsumsi aritmetika sebesar 2 poin pada [DescArg1] kartu dengan aritmetika tertinggi di tangan dan mendapatkan <RetainIconKeywords:Simpan> sementara. Kepribadian Manik: Memberikan kerusakan tambahan sebanyak [DescArg2] kali"
   },
-  State_47486_Name = {
+  State_47486_Desc = {
     Text = "Kepribadian Depresi: Mengurangi konsumsi aritmetika sebesar 2 poin pada [DescArg1] kartu dengan aritmetika tertinggi di tangan, dan mendapatkan <RetainIconKeywords:Simpan> sementara. <AwakerCard_24Lost:Kepribadian Manik: Menyebabkan kerusakan tambahan sebanyak [DescArg2] kali>"
   },
-  State_47488_Name = {
+  State_47488_Desc = {
     Text = "Kepribadian Depresi: Mendapatkan tambahan <Energy: [DescArg1]> poin Aliemus. Kepribadian Manik: Mendapatkan tambahan [DescArg2] kali Perisai"
   },
-  State_47489_Name = {
+  State_47489_Desc = {
     Text = "<AwakerCard_24Lost:Kepribadian Depresi: Mengurangi konsumsi aritmetika sebesar 2 poin pada [DescArg1] kartu dengan aritmetika tertinggi di tangan, dan mendapatkan <RetainIconKeywords:Simpan> sementara.> Kepribadian Manik: Memberikan kerusakan tambahan sebanyak [DescArg2] kali"
   },
-  State_47492_Name = {
+  State_47492_Desc = {
     Text = "Kepribadian Depresi: Mendapatkan tambahan <Energy: [DescArg1]> poin Aliemus. <AwakerCard_24Lost:Kepribadian Manik: Menyebabkan [DescArg2] kali Kerusakan tambahan>"
   },
-  State_47493_Name = {
+  State_47493_Desc = {
     Text = "Kepribadian Depresi: Mendapatkan tambahan <Energy: [DescArg1]> poin Aliemus. Kepribadian Manik: Menyebabkan [DescArg2] kali kerusakan tambahan"
   },
-  State_47494_Name = {
+  State_47494_Desc = {
     Text = "Kepribadian Depresi: Juga akan membuat Pembangun lain mendapatkan [DescArg1] kali lipat Aliemus, <WeaknessIconKeywords:Kelemahan> semua musuh selama [DescArg3] putaran. Kepribadian Manik: Mendapatkan tambahan [DescArg2] kali lipat Aliemus, <VulnerabilityIconKeywords:Rentan> semua musuh selama [DescArg3] putaran"
   },
-  State_47495_Name = {
+  State_47495_Desc = {
     Text = "Kepribadian Depresi: Juga akan membuat Pembangun lain mendapatkan [DescArg1] kali lipat Aliemus, <WeaknessIconKeywords:Kelemahan> semua musuh selama [DescArg3] putaran. <AwakerCard_24Lost:Kepribadian Manik: Mendapatkan tambahan [DescArg2] kali lipat Aliemus, Rentan semua musuh selama [DescArg3] putaran>"
   },
-  State_47496_Name = {
+  State_47496_Desc = {
     Text = "<AwakerCard_24Lost:Kepribadian Depresi: Juga akan membuat Pembangun lain mendapatkan [DescArg1] kali lipat Aliemus, Kelemahan semua musuh selama [DescArg3] putaran.> Kepribadian Manik: Mendapatkan tambahan [DescArg2] kali lipat Aliemus, <VulnerabilityIconKeywords:Rentan> semua musuh selama [DescArg3] putaran"
   },
-  State_47498_Name = {
+  State_47498_Desc = {
     Text = "<AwakerCard_24Lost:Kepribadian Depresi: Mendapatkan tambahan [DescArg1] poin Aliemus.> Kepribadian Manik: Menyebabkan tambahan [DescArg2] kali Kerusakan"
   },
-  State_47499_Name = {
+  State_47499_Desc = {
     Text = "<AwakerCard_24Lost:Kepribadian Depresi: Mendapatkan tambahan [DescArg1] poin Aliemus.> Kepribadian Manik: Mendapatkan tambahan [DescArg2] kali Perisai"
   },
-  State_47500_Name = {
+  State_47500_Desc = {
     Text = "Kepribadian Depresi: Mendapatkan tambahan <Energy: [DescArg1] > poin Aliemus. <AwakerCard_24Lost:Kepribadian Manik: Mendapatkan tambahan [DescArg2] kali Perisai>"
   },
   State_47517_Desc = {
@@ -14530,7 +14775,7 @@ Kepribadian Badut: Di akhir giliran, Crit. Rate dan Crit. DMG pemakai meningkat 
     Text = "Penghitung Tekad Ikan Kod Perak__\"Hanya untuk pengembangan\""
   },
   State_47528_Desc = {
-    Text = "Pada giliran ini,\"Serangan\"+ [DescArg1]% kerusakan <PVPPenetrateKeywords:penetrasi>."
+    Text = "Selama giliran ini, \"Pukulan\" juga memberikan setengah Kerusakan kepada musuh di belakang target."
   },
   State_47528_Name = {
     Text = "Sisa Kekuatan"
@@ -14641,19 +14886,19 @@ Kepribadian Manusia Ikan Perak: Setelah Pemakai memberikan Active DMG, dapatkan 
   State_47873_Name = {
     Text = "<PVPVulnerabilityIconColour:Berdarah>"
   },
-  State_47887_Name = {
+  State_47887_Desc = {
     Text = "Mendapatkan efek yang berbeda berdasarkan alam tim saat ini"
   },
-  State_47888_Name = {
+  State_47888_Desc = {
     Text = "Caro:\"24\" Setiap mengonsumsi 1 poin Arithmetica <EmbryoFusionIconKeywords:Embryo Fusion> +[Blood:DescArg1], mendapatkan [StateArg3] poin <PowerIconKeywords:Kekuatan>, Exalt \"24\" mendapatkan bonus tambahan 300% Kekuatan"
   },
-  State_47889_Name = {
+  State_47889_Desc = {
     Text = "Aequor: Kerusakan yang ditimbulkan oleh \"24\" mendapat bonus [StateArg2]% <TentacleInjurieIconKeywords:Kerusakan tentakel>, dan menyebabkan <IntoxicationIconKeywords:Racun> sebesar 10% dari Kerusakan. Exalt \"24\" dapat memicu <IntoxicationIconKeywords:Racun> sebesar [StateArg6]% pada musuh"
   },
-  State_47892_Name = {
+  State_47892_Desc = {
     Text = "Chaos: Crit. Rate dan Crit. DMG \"24\"+[StateArg4]%. Setiap kali menggunakan Posse, Final DMG Exalt \"24\" meningkat sebesar [StateArg1]%"
   },
-  State_47894_Name = {
+  State_47894_Desc = {
     Text = "Ultra: Kerusakan yang ditimbulkan oleh \"24\"mendapatkan bonus [StateArg5]% <RetaliateIconKeywords:Counter>. Pada akhir ronde, masukkan 1 kartu \"Inspirasi\"ke tumpukan kartu buang, batas kartu tangan +2."
   },
   State_48009_Desc = {
@@ -14689,16 +14934,16 @@ Kepribadian Manusia Ikan Perak: Setelah Pemakai memberikan Active DMG, dapatkan 
   State_48013_Name = {
     Text = "<CardKeyWord:Orison: Ensemble Tingkat Lanjut>"
   },
-  State_48019_Name = {
+  State_48019_Desc = {
     Text = "<CardKeyWord:Simulasi Deduksi>"
   },
-  State_48020_Name = {
+  State_48020_Desc = {
     Text = "<CardKeyWord:Kelahiran jiwa>"
   },
-  State_48021_Name = {
+  State_48021_Desc = {
     Text = "<CardKeyWord:Wajah Sejati Abu-Abu>"
   },
-  State_48078_Name = {
+  State_48078_Desc = {
     Text = "<CardKeyWord:Mimikri Bintang>"
   },
   State_48099_Desc = {
@@ -14733,7 +14978,7 @@ Kepribadian Manusia Ikan Perak: Setelah Pemakai memberikan Active DMG, dapatkan 
     Text = "Pria dalam cermin"
   },
   State_48140_Desc = {
-    Text = "Saat eksplorasi dimulai,\"24\" memasuki Personalitas depresif.\n<School_1:Chaos·Depresif>:Dapatkan <Posse:[StateArg1]> poin Keyflare, Posse berikutnya berlaku 2 kali.\n<School_1:Chaos·Manik>:Memberikan kerusakan 3 kali, meningkatkan semua Kerusakan yang diberikan oleh \"24\" sebesar [StateArg2] poin.\n<School_2:Aequor·Depresif>:<WeaknessIconKeywords:Weakness> dan <VulnerabilityIconKeywords:Vulnerable> target selama 2 ronde, menghasilkan 1 Tentacle, <TentacleInjurieIconKeywords:Kerusakan tentakel>+ [StateArg3].\n<School_2:Aequor·Manik>:Kerusakan ini mendapat bonus [StateArg4]% <TentacleInjurieIconKeywords:Kerusakan tentakel>, dan memberikan <IntoxicationIconKeywords:Racun> sebesar 30% dari kerusakan yang diberikan kepada semua musuh.\n<School_3:Caro·Depresif>:<EmbryoFusionIconKeywords:Embryo Fusion> +[Blood:StateArg5], mengumpulkan [StateArg6] poin pemulihan Crimson Furnace.\n<School_3:Caro·Manik>:Kerusakan mendapat bonus <PowerIconKeywords:Kekuatan> 6 kali lipat dan memberikan <BleedingIconKeywords:Bleed> sebesar 200% dari kerusakan yang diberikan kepada target, dapatkan [StateArg7] poin <PowerIconKeywords:Kekuatan>.\n<School_4:Ultra·Depresif>:Tambahkan 2 kartu \"Ilham\" ke tangan, turunkan <PowerIconKeywords:Kekuatan> target secara sementara sebesar [StateArg8] poin.\n<School_4:Ultra·Manik>:Dapatkan <RetaliateIconKeywords:Counter> sebesar 15% dari kerusakan yang diberikan, lalu berikan <FixedDamage:Kerusakan Murni> setara kepada musuh lainnya. Setiap 1 kartu \"Ilham\" yang dimainkan pada ronde ini, tingkatkan kerusakan tersebut sebesar [StateArg9] poin dalam ronde ini, maksimal [StateArg10] poin."
+    Text = "Saat eksplorasi dimulai, \"24\" memasuki Negara Personalitas depresif.\n<School_1:Chaos · Depresif>: Memperoleh <Posse:[StateArg1]> poin Keyflare, Posse berikutnya berlaku 2 kali.\n<School_1:Chaos · Manik>: Memberikan Kerusakan 3 kali, meningkatkan semua Kerusakan yang diberikan \"24\" sebesar [StateArg2] poin.\n<School_2:Aequor · Depresif>: Memberikan <WeaknessIconKeywords:Weakness> dan <VulnerabilityIconKeywords:Vulnerable> kepada target selama 2 ronde, menghasilkan 1 Tentacle, <TentacleInjurieIconKeywords:Kerusakan tentakel> + [StateArg3].\n<School_2:Aequor · Manik>: Kerusakan ini menikmati [StateArg4]% bonus <TentacleInjurieIconKeywords:Kerusakan tentakel>, dan memberikan <IntoxicationIconKeywords:Racun> sebesar 30% dari Kerusakan yang diberikan kepada semua musuh.\n<School_3:Caro · Depresif>: <EmbryoFusionIconKeywords:Embryo Fusion> +[Blood:StateArg5], mengumpulkan [StateArg6] poin Balas Crimson Furnace.\n<School_3:Caro · Manik>: Kerusakan menikmati 6 kali bonus <PowerIconKeywords:Kekuatan> dan memberikan <BleedingIconKeywords:Bleed> sebesar 200% dari Kerusakan yang diberikan kepada target, memperoleh [StateArg7] poin <PowerIconKeywords:Kekuatan>.\n<School_4:Ultra · Depresif>: Menambahkan 2 kartu \"Ilham\" ke tangan, mengurangi <ExhaustionIconKeywords:Kekuatan> target secara Sementara sebesar [StateArg8] poin.\n<School_4:Ultra · Manik>: Memperoleh <RetaliateIconKeywords:Counter> sebesar 15% dari Kerusakan yang diberikan, lalu memberikan <FixedDamage:Kerusakan Murni> dalam jumlah yang sama kepada musuh lainnya. Setiap kali play 1 kartu \"Ilham\" pada ronde ini, meningkatkan Kerusakan ini sebesar [StateArg9] poin pada ronde ini, maksimal meningkat hingga [StateArg10] poin."
   },
   State_48140_Name = {
     Text = "Alam dan Efek Kepribadian"
@@ -14819,7 +15064,7 @@ Kepribadian Manusia Ikan Perak: Setelah Pemakai memberikan Active DMG, dapatkan 
   State_49149_WeaponDesc = {
     Text = "Setelah digunakan, secara permanen hapus."
   },
-  State_49207_Name = {
+  State_49207_Desc = {
     Text = "Dapatkan 100 Energi Kunci"
   },
   State_49225_Desc = {
@@ -15021,7 +15266,7 @@ Kepribadian Manusia Ikan Perak: Setelah Pemakai memberikan Active DMG, dapatkan 
     Text = "Setiap lapisan kelambatan meningkatkan kelelahan aritmetika kartu sebesar 1 poin."
   },
   State_49958_Desc = {
-    Text = "Saat menerima Active DMG dan kerusakan tentakel, Sealed Exalt dan semua Kartu yang menyerang Awakener selama 1 giliran, hapus 1 stacks <ResentChainsKeywords:Rantai Kebencian>."
+    Text = "Saat menerima Active DMG, segel Exalt milik Awakener Serangan dan semua Kartu selama 1 giliran, lalu hapus 1 lapisan <ResentChainsKeywords:Rantai Kebencian>."
   },
   State_49958_Name = {
     Text = "<ResentChainsKeywords1:Rantai Kebencian>"
@@ -15258,7 +15503,7 @@ Kepribadian Manusia Ikan Perak: Setelah Pemakai memberikan Active DMG, dapatkan 
     Text = "<CardKeyWord: Dedikasi kepada Wahyu>"
   },
   State_53673_Desc = {
-    Text = "Jumlah maksimal kartu yang bisa diperoleh dari pembelahan kelenjar adalah 10."
+    Text = "Maksimum memiliki 10 lembar Pembagian kelenjar."
   },
   State_53673_Name = {
     Text = "Batasan Pembelahan Kelenjar"
@@ -15288,7 +15533,7 @@ Kepribadian Manusia Ikan Perak: Setelah Pemakai memberikan Active DMG, dapatkan 
     Text = "Sajak Liar·Kemarahan"
   },
   State_53759_Desc = {
-    Text = "Semua Pembangun memberikan efek penurunan <PowerIconKeywords:Kekuatan> sebesar [DescArg1]%, meningkatkan perisai dan pemulihan hidup, serta meningkatkan efek pemulihan dari \"Babak Kemegahan\"."
+    Text = "Semua Pembangun memberikan efek penurunan <ExhaustionIconKeywords:Kekuatan> sebesar [DescArg1]%, meningkatkan perisai dan pemulihan hidup, serta meningkatkan efek pemulihan dari \"Babak Kemegahan\"."
   },
   State_53759_Name = {
     Text = "Kitab Ratapan·Ratapan"
@@ -15366,7 +15611,7 @@ Kepribadian Manusia Ikan Perak: Setelah Pemakai memberikan Active DMG, dapatkan 
     Text = "Jumlah Active DMG yang ditimbulkan Ogier +1, berlangsung selama [Layer] giliran."
   },
   State_54071_Name = {
-    Text = "Tujuh Seni, Delapan Kebajikan"
+    Text = "Dedikasi terhadap Keteguhan"
   },
   State_54121_Desc = {
     Text = "Dalam pertempuran ini, kerusakan dasar yang diberikan oleh \"Binatang kekacauan\" meningkat sebesar [Layer]%."
@@ -15447,23 +15692,23 @@ Kepribadian Manusia Ikan Perak: Setelah Pemakai memberikan Active DMG, dapatkan 
   State_55113_Name = {
     Text = "Pertemuan Kembali Bunga dan Puisi"
   },
-  State_55465_Name = {
+  State_55465_Desc = {
     Text = "Menghabiskan [Layer] lapisan metafora \"Kemarahan\", memberikan kerusakan tambahan sebanyak [DescArg1] kali"
   },
-  State_55466_Name = {
+  State_55466_Desc = {
     Text = "Mengonsumsi [Layer] lapisan metafora \"Kesedihan\", pulihkan <Heal:[Heal:DescArg1]> poin hidup"
   },
-  State_55467_Name = {
+  State_55467_Desc = {
     Text = "Menghabiskan [Layer] lapisan metafora \"Takut\", mendapatkan tambahan [Power:DescArg1] poin <PowerIconKeywords:Kekuatan>"
   },
-  State_55469_Name = {
+  State_55469_Desc = {
     Text = "Lelah [Layer] lapisan metafora \"Senang\", mendapatkan tambahan <Energy:[Energy:DescArg1]> poin Aliemus"
   },
   State_55470_Name = {
     Text = "Pemenggalan"
   },
   State_55485_Desc = {
-    Text = "[Layer] kartu berikutnya yang dimainkan Cassia mendapatkan Kekuatan sebesar 10% dari serangan dirinya."
+    Text = "[Layer] kartu berikutnya yang di-play oleh Casiah memperoleh [StateArg1] poin <PowerIconKeywords:Kekuatan>."
   },
   State_55485_Name = {
     Text = "Tertawa lepas"
@@ -15480,16 +15725,16 @@ Kepribadian Manusia Ikan Perak: Setelah Pemakai memberikan Active DMG, dapatkan 
   State_55489_Name = {
     Text = "Lompatan Ruang-Waktu"
   },
-  State_55806_Name = {
+  State_55806_Desc = {
     Text = "<PoetryKeywords:Persembahan>: Memberikan efek negatif <PVPWonderfulEffectKeywords:Efek Menakjubkan> kepada semua musuh, atau memberikan efek positif <PVPWonderfulEffectKeywords:Efek Menakjubkan> kepada semua sekutu, atau menarik 1 kartu dan mendapatkan 1 Aritmetika. Persembahan terakhir berlaku 2 kali"
   },
-  State_55807_Name = {
+  State_55807_Desc = {
     Text = "Tarik 1 kartu, dapatkan 1 Aritmetika"
   },
-  State_55808_Name = {
+  State_55808_Desc = {
     Text = "<PoetryKeywords:Persembahan>:Memberikan efek positif <PVPWonderfulEffectKeywords:Efek Menakjubkan> kepada semua sekutu, atau tarik 1 kartu dan dapatkan 1 Aritmetika. Persembahan terakhir berlaku 2 kali"
   },
-  State_55809_Name = {
+  State_55809_Desc = {
     Text = "Memberikan efek negatif <PVPWonderfulEffectKeywords:Efek Menakjubkan> kepada semua musuh"
   },
   State_55811_Desc = {
@@ -15498,13 +15743,13 @@ Kepribadian Manusia Ikan Perak: Setelah Pemakai memberikan Active DMG, dapatkan 
   State_55811_Name = {
     Text = "<ComaColour: Pilihan>"
   },
-  State_55813_Name = {
+  State_55813_Desc = {
     Text = "<PoetryKeywords:Persembahan>:Memberikan efek negatif <PVPWonderfulEffectKeywords:Efek Menakjubkan> kepada semua musuh, atau menarik 1 kartu dan mendapatkan 1 Aritmetika. Persembahan terakhir berlaku 2 kali"
   },
-  State_55814_Name = {
+  State_55814_Desc = {
     Text = "<PoetryKeywords:Persembahan>:Memberikan efek negatif <PVPWonderfulEffectKeywords:Efek Ajaib> kepada semua musuh atau memberikan efek positif <PVPWonderfulEffectKeywords:Efek Ajaib> kepada semua sekutu. Persembahan terakhir berlaku 2 kali"
   },
-  State_55816_Name = {
+  State_55816_Desc = {
     Text = "Memberikan efek positif <PVPWonderfulEffectKeywords:Efek Menakjubkan> kepada semua sekutu"
   },
   State_55824_Desc = {
@@ -15550,7 +15795,7 @@ Kepribadian Manusia Ikan Perak: Setelah Pemakai memberikan Active DMG, dapatkan 
   },
   State_56030_Name = {Text = "Salju"},
   State_56031_Desc = {
-    Text = "Setiap kali memberikan 1 kerusakan dalam ronde ini, Crit. Rate sementara meningkat sebesar [Layer]%."
+    Text = "Setiap kali menimbulkan 1 kali Active DMG atau Kerusakan tentakel pada ronde ini, Tingkat Kritis Sementara +[Layer]%."
   },
   State_56031_Name = {Text = "Kupu-Kupu"},
   State_56034_Desc = {
@@ -15663,7 +15908,7 @@ Himne Rembulan: Tingkat Kritis Sementara meningkat [DescArg4]%.]]
     Text = "Bunga dan Puisi"
   },
   State_56400_Desc = {
-    Text = "Setelah \"Serangan\",\"Keterampilan\" milik sendiri di tangan akan berubah secara berurutan menjadi \"Keterampilan\" lainnya [ShowIfState:， <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "Setelah \"Pukulan\", ubah \"Skill\" milik sendiri di Hand secara berurutan menjadi \"Skill\" lain [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_56400_Name = {
     Text = "Bunga dan Puisi dari Masa Lalu"
@@ -15715,7 +15960,7 @@ Memiliki metafora<D06CardKeyWordju:"Ketakutan"> [DescArg4] lapisan: "Puisi miste
   State_57326_Name = {
     Text = "Bunga dan Puisi dari Masa Lalu"
   },
-  State_57335_Name = {
+  State_57335_Desc = {
     Text = "Kerusakan kartu ini mendapatkan tambahan bonus sebesar [DescArg1] kali Kekuatan."
   },
   State_57356_Name = {
@@ -15724,7 +15969,7 @@ Memiliki metafora<D06CardKeyWordju:"Ketakutan"> [DescArg4] lapisan: "Puisi miste
   State_57368_Name = {
     Text = "Negara@Counter Balasan"
   },
-  State_57413_Name = {
+  State_57413_Desc = {
     Text = "Setiap poin perisai meningkatkan kerusakan kartu ini sebesar [DescArg1] poin."
   },
   State_57417_Desc = {
@@ -15925,13 +16170,13 @@ Termasuk tiga relik berikut:
   State_58947_Desc = {
     Text = "Crit. Rate dalam level ini meningkat sebesar [Layer]%."
   },
-  State_59078_Name = {
+  State_59078_Desc = {
     Text = ",dapat digunakan 1 kali"
   },
-  State_59079_Name = {
+  State_59079_Desc = {
     Text = ",dapat digunakan 2 kali"
   },
-  State_59080_Name = {
+  State_59080_Desc = {
     Text = ",dapat digunakan 3 kali"
   },
   State_59117_Desc = {
@@ -15991,16 +16236,16 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_59439_Name = {
     Text = "Jika memiliki status tertentu, kerusakan yang diterima menjadi dua kali lipat__\"Hanya untuk pengembangan\""
   },
-  State_59519_Name = {
+  State_59519_Desc = {
     Text = "Pilih 1 Kartu Perintah dari tumpukan Menggambar atau Tumpukan Kartu Buang untuk dimasukkan ke tangan, ubah Lelah Aritmetikanya menjadi 0."
   },
   State_59520_Desc = {
-    Text = "Setelah dimainkan, tarik 2 kartu dan kurangi konsumsi Aritmetika mereka sebesar konsumsi Aritmetika aktual kartu Orison. Hanya berlaku 1 kali per pertempuran."
+    Text = "Kartu Orison Lelah Aritmetika +1. Setelah dimainkan, tarik 3 kartu, kurangi Lelah Aritmetika mereka sesuai dengan Lelah Aritmetika Kartu Orison, Orison tidak aktif selama Pertempuran ini."
   },
   State_59520_Name = {
     Text = "<WhiteQuality:Prinsip Intelektual>"
   },
-  State_59521_Name = {
+  State_59521_Desc = {
     Text = "Kehilangan 10% dari Hidup saat ini ([DescArg1])"
   },
   State_59522_Desc = {
@@ -16009,7 +16254,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_59522_Name = {
     Text = "<WhiteQuality:Prinsip Kegembiraan>"
   },
-  State_59525_Name = {
+  State_59525_Desc = {
     Text = "Kartu perintah yang sesuai dengan Pembangun mendapatkan 50 poin Aliemus."
   },
   State_59526_Desc = {
@@ -16021,7 +16266,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_59534_Name = {
     Text = "Ketika tanda ini ada, kartu ini dilarang untuk memicu Fatamorgana.__\"Hanya untuk pengembangan\""
   },
-  State_59560_Name = {
+  State_59560_Desc = {
     Text = "Pilih satu Kartu yang telah menerima tiga Orison utama untuk ditambahkan ke tangan."
   },
   State_59671_Desc = {
@@ -16037,15 +16282,15 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Kehilangan semua Relik lain saat diambil, secara acak mendapatkan 2 Relik emas."
   },
   State_59878_Desc = {
-    Text = "Pada akhir ronde, kurangi 1 lapisan tambahan \"Kekacauan\" dan dapatkan [StateArg1] <PowerIconKeywords:Kekuatan>. Kesehatan duplikat \"N\" yang dipanggil selanjutnya meningkat 200%, setelah mati tidak lagi mengurangi lapisan \"Kekacauan\" pada \"N\" dan tidak mendapatkan <PowerIconKeywords:Kekuatan>."
+    Text = "Pada akhir giliran, mengurangi 1 stack \"Chaos\" tambahan dan memperoleh [StateArg1] <PowerIconKeywords:Kekuatan>. Darah klon \"N\" yang dipanggil berikutnya meningkat 200%, dan setelah mati tidak lagi membuat \"N\" mengurangi stacks \"Chaos\" serta memperoleh <PowerIconKeywords:Kekuatan>."
   },
   State_59878_Name = {
     Text = "Kekacauan Kedatangan"
   },
-  State_59991_Name = {
+  State_59991_Desc = {
     Text = "，kartu ini saat dimainkan paling banyak menggunakan 5 lapisan<EnergyStorageKeywords:Muatan>"
   },
-  State_59993_Name = {
+  State_59993_Desc = {
     Text = "Mengembalikan 10% dari Hidup yang hilang ([DescArg1])"
   },
   State_60000_Desc = {
@@ -16060,7 +16305,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_60028_Name = {
     Text = "Kandang Delirium"
   },
-  State_60044_Name = {
+  State_60044_Desc = {
     Text = "Setelah menggunakan [Layer] kali, akan terkonsumsi"
   },
   State_60083_Desc = {
@@ -16116,7 +16361,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Semua kerusakan yang ditimbulkan berkurang sebesar [DescArg1]%."
   },
   State_60106_Desc = {
-    Text = "Setelah awal giliran, satu kartu tangan acak memiliki perubahan konsumsi aritmetika menjadi 3, dan akan dipulihkan di akhir giliran."
+    Text = "Setelah ronde dimulai, ubah Arithmetica Cost dari 1 kartu di Hand secara acak menjadi 3, dan pulihkan pada akhir ronde."
   },
   State_60106_Name = {
     Text = "Kandang Delirium"
@@ -16144,7 +16389,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   },
   State_60129_Name = {Text = "Downbeat"},
   State_60130_Desc = {
-    Text = "Kau mengeluarkan [Layer] kartu instruksi non-derivatif yang ke-[Layer] menghasilkan konsumsi kekuatan aritmetika +2, berlaku 2 kali."
+    Text = "Kau mengeluarkan [Layer] kartu instruksi non-derivatif menghasilkan konsumsi kekuatan aritmetika +2, berlaku 2 kali."
   },
   State_60130_Name = {Text = "Nota naik"},
   State_60148_Desc = {
@@ -16214,7 +16459,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_60265_Name = {
     Text = "<BleedingColour: Hemolisis>"
   },
-  State_60279_Name = {
+  State_60279_Desc = {
     Text = "Kartu ini akan lelah di akhir giliran"
   },
   State_60284_Desc = {
@@ -16251,10 +16496,10 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Setelah melepaskan Muliakan pada ronde ini, pulihkan 5% dari Hidup yang hilang ([DescArg1])."
   },
   State_60315_Name = {Text = "Requiem"},
-  State_60336_Name = {
+  State_60336_Desc = {
     Text = "Setelah digunakan, dapatkan 1 Aritmetika dan tarik 1 kartu, namun kartu ini akan Lelah."
   },
-  State_60339_Name = {
+  State_60339_Desc = {
     Text = "Setelah dimainkan pada ronde ini, dapatkan 1 poin Aritmetika dan tarik 1 kartu, namun kartu ini akan menjadi Lelah"
   },
   State_60367_Desc = {
@@ -16401,17 +16646,15 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_60543_Desc = {
     Text = "Pada akhir ronde, dapatkan 10 lapisan \"Sumpah Darah\", dan 1 lapisan \"Sumpah Darah\" akan hilang setelah menerima kerusakan."
   },
-  State_60543_Name = {
-    Text = "Nyala dari sumbu"
-  },
-  State_60554_Name = {
+  State_60543_Name = {Text = "Api Wick"},
+  State_60554_Desc = {
     Text = "<HuihuanbKeywords:Musik Lingkar>"
   },
-  State_60558_Name = {
+  State_60558_Desc = {
     Text = "<HuihuanbKeywords:Musik Lingkar>"
   },
   State_60562_Desc = {
-    Text = "Setelah digunakan, efek berlaku 2 kali, diubah menjadi \"Lagu Akumulasi\""
+    Text = "Setelah dimainkan, Berlaku tambahan 1 kali dan berubah menjadi \"Melodi Terisi\"."
   },
   State_60562_Name = {
     Text = "<HuihuanaKeywords:Melodi Lingkaran Kembali>"
@@ -16426,12 +16669,12 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Setelah digunakan, Hameln memperoleh 3 poin Aliemus."
   },
   State_60567_Name = {
-    Text = "<XushiAKeywords:Akumulasi Nada>"
+    Text = "<XushiBKeywords:Akumulasi Nada>"
   },
-  State_60568_Name = {
-    Text = "<XushiAKeywords:Akumulasi Nada>"
+  State_60568_Desc = {
+    Text = "<XushiAKeywords:Melodi Terisi>"
   },
-  State_60569_Name = {
+  State_60569_Desc = {
     Text = "<XushiBKeywords:Akumulasi Nada>"
   },
   State_60570_Desc = {
@@ -16440,7 +16683,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_60570_Name = {
     Text = "<XushiBKeywords:Akumulasi Nada>"
   },
-  State_60571_Name = {
+  State_60571_Desc = {
     Text = "<HuihuanaKeywords:Melodi Lingkaran Kembali>"
   },
   State_60576_Desc = {
@@ -16468,7 +16711,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Setelah ronde berakhir, pemakai mendapatkan 5 poin Aliemus. Setelah pemakai melepaskan Muliakan, kartu perintah pemakai yang dimainkan pada ronde ini meningkatkan Crit. Rate, Crit. DMG, perisai, dan pemulihan hidup sebesar <WeaponEffect_Num:[StateArg1]%>."
   },
   State_60898_Desc = {
-    Text = "Saat menerima Active DMG dan kerusakan tentakel, Sealed Exalt dan semua Kartu yang menyerang Awakener selama 1 giliran, hapus 1 stacks <ResentChainsKeywords:Rantai Kebencian>."
+    Text = "Saat menerima Active DMG, segel Exalt milik Awakener Serangan dan semua Kartu selama 1 giliran, lalu hapus 1 lapisan <ResentChainsKeywords:Rantai Kebencian>."
   },
   State_60898_Name = {
     Text = "<ResentChainsKeywords1:Rantai Kebencian>"
@@ -16529,7 +16772,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Simfoni Keempat"
   },
   State_61085_Desc = {
-    Text = "Lelah Aritmetika - 2, setelah dimainkan berlaku 2 kali, diubah menjadi \"Musik Bertenaga\""
+    Text = "Arithmetica Cost -2. Setelah dimainkan, Berlaku tambahan 1 kali dan berubah menjadi \"Melodi Terisi\"."
   },
   State_61085_Name = {
     Text = "<HuihuanbKeywords:Musik Lingkar>"
@@ -16622,12 +16865,12 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Kerusakan dasar yang diberikan oleh pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Saat pertempuran dimulai, pemakai mendapatkan 25 lapis \"Es Salju\". Setelah pemakai memainkan kartu, mereka mendapatkan 2 poin Aliemus dan kehilangan 1 lapis. Setelah \"Es Salju\" sepenuhnya dihilangkan, pemakai mendapatkan <WeaponEffect_Num:[StateArg2]%> tingkat kritis (saat ini tersisa [DescArg1] lapis Es Salju)."
   },
   State_65362_Desc = {
-    Text = "Setelah menerima [StateArg1] kali kerusakan aktif secara kumulatif (tersisa [Layer] kali), 1 kartu perintah di tangan akan membeku secara acak."
+    Text = "Setiap kali menerima total [StateArg1] kali Active DMG (tersisa [Layer] kali), secara acak Freeze 1 Kartu perintah di Hand."
   },
   State_65362_Name = {
     Text = "Pengembalian Frost"
   },
-  State_65463_Name = {
+  State_65463_Desc = {
     Text = "Mendapatkan 5 poin Segil Hitam"
   },
   State_65490_Desc = {
@@ -16659,27 +16902,27 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_65559_Name = {
     Text = "Serpihan Kuno"
   },
-  State_65564_Name = {
+  State_65564_Desc = {
     Text = [[
 
 <D05EX_Relic:Para anggota tim ekspedisi semakin mencurigai Helot, kamu harus membuat keputusan sebelum musuh mendekat untuk menenangkan tim yang kacau>]]
   },
-  State_65565_Name = {
+  State_65565_Desc = {
     Text = [[
 
 <D05EX_Relic:Abaikan kecurigaan anggota tim, terus maju>]]
   },
-  State_65566_Name = {
+  State_65566_Desc = {
     Text = [[
 
 <D05EX_Relic:Menjelaskan situasi kepada anggota tim penelitian>]]
   },
-  State_65567_Name = {
+  State_65567_Desc = {
     Text = [[
 
 <D05EX_Relic:Mengikat Helot untuk melindungi anggota lebih lanjut>]]
   },
-  State_65568_Name = {
+  State_65568_Desc = {
     Text = [[
 
 <D05EX_Relic:Mengikat Helot, dan menggunakan kekuatan Pembangun untuk sepenuhnya melindungi anggota tim>]]
@@ -16697,7 +16940,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Kunci dari Zaman Kuno hingga Saat Ini"
   },
   State_66306_Desc = {
-    Text = "Saat menerima Active DMG dan kerusakan tentakel, Sealed Exalt dan semua Kartu yang menyerang Awakener selama 1 giliran, hapus 1 stacks <ResentChainsKeywords:Rantai Kebencian>."
+    Text = "Saat menerima Active DMG, segel Exalt milik Awakener Serangan dan semua Kartu selama 1 giliran, lalu hapus 1 lapisan <ResentChainsKeywords:Rantai Kebencian>."
   },
   State_66306_Name = {
     Text = "<ResentChainsKeywords1:Rantai Kebencian>"
@@ -16842,7 +17085,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Rekaman Membahagiakan"
   },
   State_66561_Desc = {
-    Text = "Setiap 3 ronde, tambahkan 1 lapisan <VulnerabilityIconKeywords:Rentan> pada semua musuh. Setelah memberikan kerusakan kepada musuh dengan status <VulnerabilityIconKeywords:Rentan>, buat mereka kehilangan [DescArg1] poin <PowerIconKeywords:Kekuatan> sementara, efek ini dapat terpicu maksimal 3 kali per ronde."
+    Text = "Setiap 3 ronde, tambahkan 1 lapisan <VulnerabilityIconKeywords:Rentan> pada semua musuh. Setelah memberikan kerusakan kepada musuh dengan status <VulnerabilityIconKeywords:Rentan>, buat mereka kehilangan [DescArg1] poin <ExhaustionIconKeywords:Kekuatan> sementara, efek ini dapat terpicu maksimal 3 kali per ronde."
   },
   State_66561_Name = {
     Text = "Ritual Mata Air"
@@ -16902,7 +17145,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "<PrepareKeypvewords:Persiapan1>"
   },
   State_66888_Desc = {
-    Text = "Unik tim: Setelah melepaskan geng, dapatkan <PowerIconKeywords:Kekuatan> serangan <WeaponEffect_Num:[StateArg1]%> dan perisai pertahanan <WeaponEffect_Num:[StateArg2]%. Setelah menggunakan tubuh setiap jiwa, di akhir giliran, semua pembangun mendapatkan <WeaponEffect_Num:[StateArg3]> poin aliemus."
+    Text = "Unik tim: Setelah melepaskan geng, dapatkan <PowerIconKeywords:Kekuatan> serangan <WeaponEffect_Num:[StateArg1]%> dan perisai pertahanan <WeaponEffect_Num:[StateArg2]%>. Setelah menggunakan tubuh setiap jiwa, di akhir giliran, semua pembangun mendapatkan <WeaponEffect_Num:[StateArg3]> poin aliemus."
   },
   State_66888_Name = {
     Text = "Jantung Perak"
@@ -17066,7 +17309,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "<WhiteQuality: Teori Pemuliaan Tingkat Lanjut>"
   },
   State_67420_Desc = {
-    Text = "Setelah dimainkan, tarik 4 kartu dan kurangi konsumsi Aritmetika mereka sebesar konsumsi Aritmetika aktual kartu Orison. Hanya berlaku 1 kali per pertempuran."
+    Text = "Konsumsi Aritmetika kartu Orison +1. Setelah dimainkan, tarik 5 kartu dan kurangi konsumsi Aritmetika mereka sebesar konsumsi Aritmetika kartu Orison. Selama pertempuran ini, Orison tidak aktif."
   },
   State_67420_Name = {
     Text = "<WhiteQuality:Prinsip Intelektual Tingkat Tinggi>"
@@ -17180,7 +17423,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Burung Ritual Kutukan · Terberkati"
   },
   State_67622_Desc = {
-    Text = "Ketika poin Aritmetika terakhir habis, dapatkan 2 Aritmetika. Maksimal dipicu 2 kali per ronde."
+    Text = "Saat menghabiskan 1 poin Arithmetica terakhir, dapatkan 2 poin Arithmetica. Terpicu maks. 2 kali setiap ronde."
   },
   State_67622_Name = {
     Text = "Mesin Perbedaan Perak-Putih"
@@ -17311,7 +17554,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_67653_Name = {
     Text = "Darah Terbuang"
   },
-  State_67654_Name = {
+  State_67654_Desc = {
     Text = "Berlaku tambahan [DescArg1] kali"
   },
   State_67656_Desc = {
@@ -17435,7 +17678,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_67704_Name = {
     Text = "Cadar Dewa Tanpa Nama"
   },
-  State_67796_Name = {
+  State_67796_Desc = {
     Text = "<TongxiaoKeywords:Memahami segala hal>: Setelah digunakan, kembalikan dan dapatkan <Energy:[StateArg1]> poin Aliemus"
   },
   State_67841_WeaponDesc = {
@@ -17598,15 +17841,15 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   },
   State_70322_Name = {Text = "Akhir"},
   State_70330_Desc = {
-    Text = "Mendapatkan status \"Keseruan\" selama 1 giliran: DMG Amplification +[Arg2]%."
+    Text = "Mendapatkan status \"Keseruan\" selama 1 giliran: DMG Amplification +[StateArg2]%."
   },
   State_70330_Name = {Text = "Keseruan"},
   State_70346_Desc = {
-    Text = "Terapkan [StateArg1] putaran <WeaknessIconKeywords:Kelemahan> pada semua musuh, dan kurangi [Exhaustion:StateArg3] poin <PowerIconKeywords:Kekuatan> mereka di putaran ini."
+    Text = "Terapkan [StateArg1] putaran <WeaknessIconKeywords:Kelemahan> pada semua musuh, dan kurangi [Exhaustion:StateArg3] poin <ExhaustionIconKeywords:Kekuatan> mereka di putaran ini."
   },
   State_70346_Name = {Text = "kutukan"},
   State_70347_Desc = {
-    Text = "Mengurangi [Exhaustion:StateArg3] poin <PowerIconKeywords:Kekuatan> untuk semua musuh di ronde ini."
+    Text = "Mengurangi [Exhaustion:StateArg3] poin <ExhaustionIconKeywords:Kekuatan> untuk semua musuh di ronde ini."
   },
   State_70347_Name = {Text = "kutukan"},
   State_70374_Desc = {
@@ -17933,7 +18176,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Pada awal giliran, Liz mendapatkan 15 Aliemus. Kartu yang dibuang oleh \"Tarian kehancuran\"akan berlaku tambahan 1 kali, dengan cooldown selama 3 giliran."
   },
   State_71178_Desc = {
-    Text = "Pada awal giliran, Ramona mendapatkan 15 Aliemus. Setiap kali Kartu perintah ketiga Ramona dimainkan, kartu perintah tersebut berlaku tambahan satu kali."
+    Text = "Pada awal ronde, Ramona mendapatkan 15 Aliemus. Setiap kali play Kartu perintah Ramona yang ke-3, Kartu perintah tersebut Berlaku tambahan 1 kali."
   },
   State_71179_Desc = {
     Text = "Di awal giliran, Uvhash mendapat 15 Aliemus. Pengeluaran Aliemus Uvhash berkurang 10 poin, setiap kali melepaskan Muliakan, pengeluaran Aliemus berkurang tambahan 5 poin, dan dapat melepaskan Muliakan sebanyak 2 kali per giliran."
@@ -17993,7 +18236,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Pada awal ronde, Erica mendapatkan 15 Aliemus. Setelah Erica memainkan 3 Kartu perintah dalam 1 ronde, ia mendapatkan 1 \"Inspirasi\" dan meningkatkan bonus Kekuatan serta Waspada untuk \"Ledakan Elektromagnetik\" sebesar dua kali lipat selama pertempuran ini."
   },
   State_71277_Desc = {
-    Text = "Pada awal ronde, Casiah mendapatkan 15 Aliemus. Setiap kali mengambil 1 kartu, Casiah mendapatkan 1 Aliemus. Saat Casiah melepaskan Muliakan, semua musuh kehilangan 32 Kekuatan."
+    Text = "Pada awal giliran, Casiah memperoleh 15 Aliemus. Setiap kali menarik 1 kartu, Casiah memperoleh 1 Aliemus. Saat Casiah melepaskan Exalt, semua musuh kehilangan 32 STR."
   },
   State_71278_Desc = {
     Text = "Pada awal ronde, Kerang mendapatkan 15 Aliemus. Setiap kali Pembangun lain melepaskan Muliakan, Kerang akan mendapatkan 5 Aliemus dan mengurangi konsumsi Aritmetika dari kartu \"Rekonstruksi psiko\" di tangan sebesar 1."
@@ -18002,17 +18245,20 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "DMG Amplification +[StateArg1]%, Berkelanjutan selama [Layer] giliran."
   },
   State_71279_Name = {Text = "Keseruan"},
-  State_71503_Name = {
+  State_71503_Desc = {
     Text = "\"Bentuk Akhir\": Tarik 3 kartu tambahan, dapatkan 3 poin Aritmetika, aktifkan [DescArg1]% <IntoxicationIconKeywords:Racun> pada semua musuh, batas maksimum Aliemus \"Boneka·Dor\" meningkat sebesar 50 poin, hingga maksimal 3 kali."
   },
   State_71581_Name = {
     Text = "Soulforge Aptitude"
   },
   State_71589_Name = {
-    Text = "Memicu 1 Tentakel untuk melakukan Serangan terhadap musuh dan memulihkan 8."
+    Text = "Picu 1 Tentacle untuk menyerang musuh dan Balas 8 poin HP."
+  },
+  State_71605_Desc = {
+    Text = "Mendapatkan [StateArg1] poin Perisai"
   },
   State_71605_Name = {
-    Text = "Mendapatkan [StateArg1] poin Perisai"
+    Text = "<OrangeQuality:Dimensi·Sanga>"
   },
   State_71650_Desc = {
     Text = "Setelah mati, bangkit kembali dan memanggil berbagai jumlah dua. Namun, setelah bangkit, ia tidak mendapatkan penguatan dan imunitas. Masih dapat berlaku hingga [Layer] kali."
@@ -18129,19 +18375,19 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_72137_Name = {
     Text = "Aritmetika penuh"
   },
-  State_72206_Name = {
+  State_72206_Desc = {
     Text = "Kemajuan Penelitian \"[DescArg1] / 15\""
   },
-  State_72208_Name = {
+  State_72208_Desc = {
     Text = "Kemajuan Penelitian\"[DescArg1] / 2\""
   },
-  State_72212_Name = {
+  State_72212_Desc = {
     Text = "Kemajuan Penelitian \"[DescArg1] / 10\""
   },
-  State_72213_Name = {
+  State_72213_Desc = {
     Text = "Kemajuan Penelitian \"[DescArg1] / 30\""
   },
-  State_72220_Name = {
+  State_72220_Desc = {
     Text = "Kemajuan Penelitian \"[DescArg1] / 5\""
   },
   State_73518_Desc = {
@@ -18231,6 +18477,9 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_74015_Name = {
     Text = "Akhir Ilusi"
   },
+  State_74016_Name = {
+    Text = "(Ditinggalkan)"
+  },
   State_74019_Desc = {
     Text = "Semua kerusakan dasar, Counter, dan Racun yang diberikan oleh Pembangun meningkat sebesar [Layer]％."
   },
@@ -18243,11 +18492,11 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_74142_Name = {
     Text = "Soulforge Aptitude"
   },
-  State_74219_Name = {
+  State_74219_Desc = {
     Text = "Setelah digunakan, kembalikan ke tangan."
   },
   State_74273_Desc = {
-    Text = "Ketika Helot-catena memberikan kerusakan aktif, tambahkan [StateArg1]% berdarah, berlangsung selama [Layer] putaran."
+    Text = "Saat Helot: Catena memberikan Active DMG, tambahkan [StateArg1]% Bleed selama [Layer] giliran."
   },
   State_74273_Name = {
     Text = "Rantai Pengikat"
@@ -18270,64 +18519,64 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_74791_Name = {
     Text = "Energi Kunci Harmonis"
   },
-  State_74809_Name = {
+  State_74809_Desc = {
     Text = "\"Bentuk Akhir\": Tarik 3 kartu tambahan, dapatkan 3 poin Aritmetika, aktifkan [DescArg1]% <IntoxicationIconKeywords:Racun> pada semua musuh, batas maksimum Aliemus \"Boneka·Dor\" meningkat sebesar 50 poin, hingga maksimal 3 kali."
   },
-  State_74826_Name = {
+  State_74826_Desc = {
     Text = "Secara acak menimbulkan [DescArg1] poin <FixedDamage:Kerusakan Murni> sebanyak [DescArg2] kali (kerusakan ini mendapat bonus STR sebesar 1 kali lipat)"
   },
-  State_74827_Name = {
+  State_74827_Desc = {
     Text = "Pada giliran ini, semua Pembangun mendapatkan peningkatan [DescArg1]% untuk kritis dan Crit. DMG."
   },
-  State_74828_Name = {
+  State_74828_Desc = {
     Text = "Menyebabkan [DescArg1] poin Racun pada semua musuh"
   },
-  State_74829_Name = {
+  State_74829_Desc = {
     Text = "Menimbulkan <FixedDamage:Kerusakan Murni> kepada semua musuh sebesar [DescArg1]% dari HP yang telah hilang"
   },
-  State_74830_Name = {
+  State_74830_Desc = {
     Text = "Mendapatkan [DescArg1] poin Kekuatan"
   },
-  State_74831_Name = {
+  State_74831_Desc = {
     Text = "Semua Pembangun mendapatkan [DescArg1] poin Aliemus."
   },
   State_74847_Desc = {
-    Text = "Satu-satunya di tim: Kerusakan dasar yang ditimbulkan oleh kartu perintah pertama yang digunakan oleh pemilik setiap ronde meningkat sebesar <WeaponEffect_Num:[StateArg1]%. Jika pemilik memasuki ruang ultra, pemilik mendapatkan <WeaponEffect_Num:[StateArg2]> poin Aliemus."
+    Text = "Satu-satunya di tim: Kerusakan dasar yang ditimbulkan oleh kartu perintah pertama yang digunakan oleh pemilik setiap ronde meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Jika pemilik memasuki ruang ultra, pemilik mendapatkan <WeaponEffect_Num:[StateArg2]> poin Aliemus."
   },
   State_74847_WeaponDesc = {
     Text = "Kerusakan dasar yang diberikan oleh kartu perintah pertama yang digunakan oleh pemegang setiap putaran meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Jika pemegang memasuki ruang ultra, pemegang akan mendapatkan <WeaponEffect_Num:[StateArg2]> poin aliemus."
   },
-  State_74879_Name = {
+  State_74879_Desc = {
     Text = "Mendapatkan [DescArg1] poin Aritmetika"
   },
-  State_74881_Name = {
+  State_74881_Desc = {
     Text = "Pilih satu Pembangun untuk mendapatkan [DescArg1] poin Aliemus."
   },
-  State_74882_Name = {
+  State_74882_Desc = {
     Text = "Mendapatkan [DescArg1] poin Penguasaan Alam"
   },
-  State_74883_Name = {
+  State_74883_Desc = {
     Text = "Kartu perintah yang dimainkan berikutnya [DescArg1] memberikan tambahan [DescArg2] poin energi kunci."
   },
-  State_74884_Name = {
+  State_74884_Desc = {
     Text = "Efek Racun, Counter, dan Berdarah di babak ini meningkat sebesar [DescArg1]%"
   },
-  State_74885_Name = {
+  State_74885_Desc = {
     Text = "Semua Pembangun mendapatkan [DescArg1] poin Aliemus."
   },
-  State_74887_Name = {
+  State_74887_Desc = {
     Text = "Mendapatkan [DescArg1] poin Perisai"
   },
-  State_74888_Name = {
+  State_74888_Desc = {
     Text = "Mendapatkan [DescArg1] poin Ketahanan"
   },
-  State_74889_Name = {
+  State_74889_Desc = {
     Text = "Mendapatkan [DescArg1] lapisan Counter"
   },
-  State_74890_Name = {
+  State_74890_Desc = {
     Text = "Mencuri [DescArg1] poin Kekuatan sementara dari semua musuh"
   },
-  State_74891_Name = {
+  State_74891_Desc = {
     Text = "Secara acak menimbulkan [DescArg1] poin <FixedDamage:Kerusakan Murni> sebanyak [DescArg2] kali (kerusakan ini mendapat bonus STR sebesar 1 kali lipat)"
   },
   State_74910_Desc = {
@@ -18501,7 +18750,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_76435_Name = {
     Text = "Lensa Prismatis"
   },
-  State_76528_Name = {
+  State_76528_Desc = {
     Text = "Kartu ini dianggap sebagai \"Pukulan\""
   },
   State_76529_Desc = {
@@ -18736,12 +18985,6 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_80792_Name = {
     Text = "Empati Sarang Lebah: Dimensi Lain"
   },
-  State_80794_Desc = {
-    Text = "Kartu tidak dapat dimainkan, dan tetap di tangan saat ronde berakhir."
-  },
-  State_80794_Name = {
-    Text = "<Boundkeywords:Terikat>"
-  },
   State_80807_Desc = {
     Text = "Ketika putaran kelima dimulai atau akan mati, hapus semua musuh lainnya, ganti niat menjadi \"Momen Metamorfosis\"."
   },
@@ -18761,7 +19004,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Abu sisa lama"
   },
   State_80827_Desc = {
-    Text = "Setiap kali mengeluarkan 15 kartu, mengganti niat saat ini dengan \"Tendangan Trauma\"(tersisa [Layer] kartu)."
+    Text = "Setiap kali total 15 kartu di-play, ganti intensi saat ini menjadi \"Ledakan Trauma\" (saat ini tersisa [Layer] kartu)."
   },
   State_80827_Name = {
     Text = "Hukuman Marah"
@@ -18986,7 +19229,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_84140_Name = {
     Text = "Samudera yang Ramai"
   },
-  State_84184_Name = {
+  State_84184_Desc = {
     Text = "Keterampilan ini menikmati tambahan kekuatan [Layer]%"
   },
   State_84255_Desc = {
@@ -19069,13 +19312,13 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "\"Hati yang Tak Terbendung\""
   },
   State_89447_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>: Batas kartu tangan + [StateArg2]. Setelah「Exalt」dapatkan [StateArg1] aritmetika."
+    Text = "<PVPWeaponKeywords:Roda takdir>: Batas kartu di tangan + [StateArg3]. Setelah \"Ledakan Kegilaan\", biaya komputasi \"Keterampilan\" di tangan yang biaya komputasi dasarnya sebesar [StateArg1] berkurang [StateArg2]."
   },
   State_89447_Name = {
     Text = "Kebebasan yang Menyiksa"
   },
   State_89448_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>: Pada akhir giliran memberikan sekutu dengan HP dan perisai terendah [StateArg1] lembar<PVPDerivativeCardKeywords_16:「Bulu Hitam」>."
+    Text = "<PVPWeaponKeywords:Roda takdir>: Pada akhir giliran memberikan sekutu dengan HP dan perisai terendah [StateArg1] lembar<PVPDerivativeCardKeywords_16:\"Bulu Hitam\">."
   },
   State_89448_Name = {
     Text = "Sehelai Bulu"
@@ -19087,7 +19330,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Tim Unik: Setelah Pemakai melepaskan Exalt, Kerusakan Dasar Exalt meningkat sebesar <WeaponEffect_Num:[StateArg1]%>, Peningkatan Perisai dan pemulihan HP meningkat sebesar <WeaponEffect_Num:[StateArg2]%>, maksimal ditumpuk 5 kali. Affiniti yang diperoleh Pemakai dari eksplorasi meningkat sebesar <WeaponEffect_Num:[StateArg3]%>."
   },
   State_89555_WeaponDesc = {
-    Text = "Setelah pemakai melepaskan Exalt, kerusakan dasar Exalt meningkat sebesar <WeaponEffect_Num:[StateArg1]%, peningkatan Perisai dan pemulihan HP sebesar <WeaponEffect_Num:[StateArg2]%, dapat ditumpuk hingga 5 kali. Setelah menyelesaikan eksplorasi, tingkat Affiniti yang diperoleh pemakai meningkat sebesar <WeaponEffect_Num:[StateArg3]%."
+    Text = "Setelah pemakai melepaskan Exalt, kerusakan dasar Exalt meningkat sebesar <WeaponEffect_Num:[StateArg1]%>, peningkatan Perisai dan pemulihan HP sebesar <WeaponEffect_Num:[StateArg2]%, dapat ditumpuk hingga 5 kali. Setelah menyelesaikan eksplorasi, tingkat Affiniti yang diperoleh pemakai meningkat sebesar <WeaponEffect_Num:[StateArg3]%>.>>"
   },
   State_89557_Name = {
     Text = "Lensa Prismatis"
@@ -19183,25 +19426,25 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_90294_Name = {
     Text = "<Corrosion:Korosi>"
   },
-  State_90591_Name = {
+  State_90591_Desc = {
     Text = "Letakkan [Layer] \"Inspirasi\" di tangan"
   },
-  State_90594_Name = {
+  State_90594_Desc = {
     Text = "Dengan [Layer] bersiaga sementara"
   },
-  State_90599_Name = {
+  State_90599_Desc = {
     Text = "Memberikan semua Pembangun yang terbangun [Layer] poin kemarahan"
   },
-  State_90600_Name = {
+  State_90600_Desc = {
     Text = "Mendapatkan [Layer] poin Energi-s"
   },
-  State_90601_Name = {
+  State_90601_Desc = {
     Text = "(Sisa [DescArg1] kali<harmonyKeyWord:\"Harmoni\">)"
   },
-  State_90603_Name = {
+  State_90603_Desc = {
     Text = "Mendapatkan [Layer] poin kekuatan sementara"
   },
-  State_90604_Name = {
+  State_90604_Desc = {
     Text = "Restorasi [Layer] poin hidup, meningkat sesuai dengan poin hidup yang hilang"
   },
   State_90696_Desc = {
@@ -19218,7 +19461,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Telur Pucat"
   },
   State_91235_Desc = {
-    Text = "Saat kehilangan HP, kurangi stacks dalam jumlah yang sama. Saat stacks luka mencapai 0, semua Awakener mendapatkan 10 Aliemus, reset stacks luka."
+    Text = "Saat kehilangan HP, kurangi stacks dalam jumlah yang sama. Saat luka mencapai 0, semua Awakener memperoleh 10 Aliemus dan mereset stacks luka."
   },
   State_91235_Name = {Text = "Cedera"},
   State_91236_Name = {
@@ -19231,7 +19474,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Kelezatan yang Mengerikan"
   },
   State_91521_Desc = {
-    Text = "<PVPWeaponKeywords:Roda Takdir>: Saat giliran berakhir, masukkan [StateArg1] <PVPDerivativeCardKeywords_17:「Inspirasi」> ke tangan."
+    Text = "<PVPWeaponKeywords:Roda Takdir>: Saat giliran berakhir, masukkan [StateArg1] <PVPDerivativeCardKeywords_17:\"Inspirasi\"> ke tangan."
   },
   State_91521_Name = {
     Text = "Pelatihan Intensif Rekan"
@@ -19441,7 +19684,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Menyerap Zombie menunggu"
   },
   State_95937_Desc = {
-    Text = "<PVPWeaponKeywords:Roda takdir>:\"Exalt\" tarik [StateArg1] kartu, prioritaskan menarik kartu \"Keterampilan\" milik sendiri, dan konsumsi aritmetika - [StateArg2]."
+    Text = "<PVPWeaponKeywords:Roda takdir>: Setelah \"Exalt\", tarik [StateArg1] kartu, prioritaskan menarik \"Skill\" sendiri, dan membuat Arithmetica Cost-nya - [StateArg2]."
   },
   State_95937_Name = {
     Text = "Kelezatan yang Mengerikan"
@@ -19494,7 +19737,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Meningkatkan kerusakan dasar yang dihasilkan oleh pemegang sebesar <WeaponEffect_Num:[StateArg1]%>. Jika dimensi saat ini adalah \"Caro\", saat pemegang membunuh musuh, mengumpulkan <WeaponEffect_Num:[DescArg1]> poin dapur merah."
   },
   State_95966_Desc = {
-    Text = "Saat awal giliran berikutnya, tarik [Layer] kartu dari kartu pembangun tersebut."
+    Text = "Di awal giliran berikutnya, tarik [Layer] kartu Awakener ini."
   },
   State_95966_Name = {
     Text = "Penghormatan Kejam"
@@ -19574,7 +19817,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_96416_Name = {
     Text = "Crit. Resistance"
   },
-  State_96603_Name = {
+  State_96603_Desc = {
     Text = "Jika tidak dimainkan pada giliran ini, terpicu 1 kali efek \"harmoni\" di awal giliran berikutnya"
   },
   State_96610_Name = {
@@ -19818,7 +20061,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "<BurningColor:Api Pembakar>"
   },
   State_98147_Desc = {
-    Text = "Saat musuh memainkan kartu <BurningKeywords:Terbakar>, membuat dirinya mendapatkan 1 lapisan <MonsterExFlameKeywords:Ledakan Api>, tetapi sementara mengurangi [DescArg1] <PowerIconKeywords:Kekuatan>."
+    Text = "Saat musuh memainkan kartu <BurningKeywords:Terbakar>, membuat dirinya mendapatkan 1 lapisan <MonsterExFlameKeywords:Ledakan Api>, tetapi sementara mengurangi [DescArg1] <ExhaustionIconKeywords:Kekuatan>."
   },
   State_98147_Name = {
     Text = "Nyala Tak Padam"
@@ -19908,13 +20151,13 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   State_98444_WeaponDesc = {
     Text = "Kerusakan dasar yang ditimbulkan oleh pemakai meningkat sebesar <WeaponEffect_Num:[StateArg1]%>. Setelah memainkan 5 kartu perintah pemakai, pemakai mendapatkan <WeaponEffect_Num:[StateArg2]%> crit. rate sementara, efek ini hanya bisa terpicu 1 kali per putaran (saat ini telah dimainkan [DescArg1]/5 kartu)."
   },
-  State_98466_Name = {
+  State_98466_Desc = {
     Text = "<HuoyanKeywords1:Api Hidup1>"
   },
-  State_98468_Name = {
+  State_98468_Desc = {
     Text = "<HuoyanKeywords3:Api Hidup3>"
   },
-  State_98470_Name = {
+  State_98470_Desc = {
     Text = "<HuoyanKeywords2:Api Hidup2>"
   },
   State_98474_Desc = {
@@ -20065,7 +20308,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Setiap pertama kali \"Geng\" dalam satu ronde menerapkan [Arg1] lapisan racun pada semua musuh dan dapatkan [Arg2] lapisan counter."
   },
   State_98596_Desc = {
-    Text = "Mengembalikan energi kunci perak [Arg1]% yang habis setelah setiap pertama kali \"Geng\" dalam satu ronde."
+    Text = "\"Posse\" pertama setiap ronde mengembalikan [Arg1]% Keyflare yang dikonsumsi."
   },
   State_98597_Desc = {
     Text = "Setelah menggunakan Bangkit kunci perak, memulihkan [Arg1] hidup dan mendapatkan [Arg2] energi-s."
@@ -20113,7 +20356,7 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
     Text = "Setelah melepaskan \"Muliakan\" sebanyak 5 kali, kartu perintah non-turunan berikutnya [Arg1] akan berlaku tambahan 1 kali."
   },
   State_98615_Desc = {
-    Text = "Mengembalikan energi kunci perak [Arg1]% yang habis setelah setiap pertama kali \"Geng\" dalam satu ronde."
+    Text = "\"Posse\" pertama setiap ronde mengembalikan [Arg1]% Keyflare yang dikonsumsi."
   },
   State_98616_Desc = {
     Text = "Efek dasar dari pemulihan hidup dan perisai yang disebabkan oleh semua pembangun meningkat [Arg1]%."
@@ -20153,6 +20396,12 @@ Ryker mendapatkan 5 Segil hitam setiap kali membunuh musuh, setiap 1% penurunan 
   },
   State_98632_Desc = {
     Text = "Saat pertarungan dimulai, mendapatkan [Arg1]% kuat efek kerusakan. Pada setiap giliran, untuk pertama kalinya mendapatkan Counter, arahan mendapatkan 1/2 aritmetika."
+  },
+  State_98685_Desc = {
+    Text = "Kartu tidak akan masuk ke tumpukan kartu buang selama fase pembuangan, melainkan tetap berada di tangan."
+  },
+  State_98685_Name = {
+    Text = "<RetainIconKeywords:Simpan>"
   },
   State_98686_Desc = {
     Text = "Kartu perintah non-derivatif sebanyak [Layer] buah akan memiliki efek tambahan 1 kali."

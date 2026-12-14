@@ -1029,8 +1029,7 @@ local function sort_mark(s1, s2, is_asc, index, marks1, marks2, _strategy_chain)
   local s1_score = mark_score(marks1)
   local s2_score = mark_score(marks2)
   if s1_score == s2_score and type(_strategy_chain[index + 1]) == "function" then
-    do return _strategy_chain[index + 1], s1, s2, is_asc end
-    return _strategy_chain[index + 1], s1, s2, is_asc, index + 1
+    return _strategy_chain[index + 1](s1, s2, is_asc, index + 1)
   end
   if is_asc then
     return s1_score < s2_score
@@ -1069,22 +1068,18 @@ function M.server_node_detail_sort(server_node, server_list, node_server_maps, p
     server_mark_sorter_asc = function(s1, s2, index)
       local masks1 = node_server_maps[node_id] and node_server_maps[node_id][s1.server_id]
       local masks2 = node_server_maps[node_id] and node_server_maps[node_id][s2.server_id]
-      do return sort_mark, s1, s2, true, index, masks1, masks2 end
-      return sort_mark, s1, s2, true, index, masks1, masks2, strategy_chain
+      return sort_mark(s1, s2, true, index, masks1, masks2, strategy_chain)
     end,
     server_mark_sorter_desc = function(s1, s2, index)
       local masks1 = node_server_maps[node_id] and node_server_maps[node_id][s1.server_id]
       local masks2 = node_server_maps[node_id] and node_server_maps[node_id][s2.server_id]
-      do return sort_mark, s1, s2, false, index, masks1, masks2 end
-      return sort_mark, s1, s2, false, index, masks1, masks2, strategy_chain
+      return sort_mark(s1, s2, false, index, masks1, masks2, strategy_chain)
     end,
     server_id_sorter_asc = function(s1, s2, index)
-      do return sort_server_id, s1, s2, true end
-      return sort_server_id, s1, s2, true, index
+      return sort_server_id(s1, s2, true, index)
     end,
     server_id_sorter_desc = function(s1, s2, index)
-      do return sort_server_id, s1, s2, false end
-      return sort_server_id, s1, s2, false, index
+      return sort_server_id(s1, s2, false, index)
     end
   }
   local server_info_list = {}

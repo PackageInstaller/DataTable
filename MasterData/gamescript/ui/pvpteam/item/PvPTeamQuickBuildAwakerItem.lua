@@ -27,16 +27,14 @@ function PvPTeamQuickBuildAwakerItem:OnBind(binder)
   binder:BindToImage(self.ui.Image_Awaker, self.mainIconFunc)
   binder:BindToImage(self.ui.Image_Position_Frame, function()
     if self.nameFrameFunc then
-      do return end
-      return self.nameFrameFunc, nil
+      return self.nameFrameFunc()
     end
   end)
   binder:BindToText(self.ui.Text_Location, self.textIdFunc)
   binder:BindButtonClick(self.ui.Btn_Click, self.clickFunc)
   binder:BindToVisible(self.ui.TemporaryUnLock, function()
     local tid = self.tidFunc()
-    do return PVPCollectionDataUtils.IsUnlockByBattlePass end
-    return PVPCollectionDataUtils.IsUnlockByBattlePass, tid
+    return PVPCollectionDataUtils.IsUnlockByBattlePass(tid)
   end)
 end
 

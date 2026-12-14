@@ -19,8 +19,7 @@ function TaskTeamDispatchItem:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Dispatch, System.fn(self, self.OnBtnDispatch), function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalConfirmButton"
+    return LT.Text("UniversalConfirmButton")
   end, nil, nil, nil)
   binder:BindToRaw(function()
   end, function()

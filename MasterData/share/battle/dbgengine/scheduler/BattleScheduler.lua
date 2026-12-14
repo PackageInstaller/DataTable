@@ -102,7 +102,10 @@ function BattleScheduler:TickCheckCall()
     local schedulerData = self.schedulerList[index]
     if not schedulerData.isDeleted and schedulerData.callTime <= self.passTime then
       schedulerData.isDeleted = true
-      schedulerData.callback()
+      local ok, err = pcall(schedulerData.callback)
+      if not ok then
+        print("[BattleScheduler] TickCheckCall callback error:", err)
+      end
     end
   end
   for index = #self.schedulerList, 1, -1 do

@@ -42,22 +42,19 @@ function TimeUtils.GetClientTimeZone()
   if nowTimeTable.isdst then
     clientZone = clientZone + 1
   end
-  do return math.floor end
-  return math.floor, clientZone
+  return clientZone
 end
 
 function TimeUtils.GetRealTime()
-  do return end
-  return CS.Framework.TimeUtil.GetRealtimeSinceStartup, nil
+  return CS.Framework.TimeUtil.GetRealtimeSinceStartup()
 end
 
 function TimeUtils.GetServerTime()
   local serverTime = ServerTime
   if 0 == serverTime then
-    serverTime = os.time()
+    return os.time()
   end
-  do return math.floor end
-  return math.floor, serverTime + TimeUtils.GetRealTime() - ResetClockTime + DelayTime, DelayTime
+  return math.floor(serverTime + TimeUtils.GetRealTime() - ResetClockTime + DelayTime)
 end
 
 function TimeUtils.GetRawServerTime()
@@ -65,8 +62,7 @@ function TimeUtils.GetRawServerTime()
   if 0 == serverTime then
     return 0
   end
-  do return math.floor end
-  return math.floor, serverTime + TimeUtils.GetRealTime() - ResetClockTime + DelayTime, DelayTime
+  return math.floor(serverTime + TimeUtils.GetRealTime() - ResetClockTime + DelayTime)
 end
 
 function TimeUtils.GetDeltaTime()
@@ -87,7 +83,11 @@ end
 function TimeUtils.GetTimeFromServerDate(date)
   local clientZone = TimeUtils.GetClientTimeZone()
   local serverZone = TimeUtils.GetServerTimeZone()
-  date.hour = math.floor(date.hour - serverZone + clientZone)
+  local minute = date.min or date.minute or 0
+  local totalMinutes = date.hour * 60 + minute + (clientZone - serverZone) * 60
+  date.hour = math.floor(totalMinutes / 60)
+  date.min = totalMinutes % 60
+  date.minute = date.min
   local time = os.time(date)
   return time
 end
@@ -137,28 +137,22 @@ end
 function TimeUtils.format(countDown, type)
   if type == TimeParseType.hms then
     local h, m, s = math.floor(countDown / 3600), math.floor(countDown % 3600 / 60), math.floor(countDown % 60)
-    do return string.format, "%02d:%02d:%02d", h, m end
-    return string.format, "%02d:%02d:%02d", h, m, s, nil, nil, nil
+    return string.format("%02d:%02d:%02d", h, m, s)
   elseif type == TimeParseType.ms then
     local m, s = math.floor(countDown / 60), math.floor(countDown % 60)
-    do return string.format, "%02d:%02d", m end
-    return string.format, "%02d:%02d", m, s, m, s, nil, nil, nil
+    return string.format("%02d:%02d", m, s)
   elseif type == TimeParseType.hm then
     local h, m = math.floor(countDown / 3600), math.floor(countDown % 3600 / 60)
-    do return string.format, "%02d:%02d", h end
-    return string.format, "%02d:%02d", h, m, m, s, nil, nil, nil
+    return string.format("%02d:%02d", h, m)
   elseif type == TimeParseType.dhms then
     local d, h, m, s = TimeUtils.ConvertTime(countDown)
-    do return string.format, "%02d%s %02d:%02d:%02d", d, LT.Text("Day"), h, m end
-    return string.format, "%02d%s %02d:%02d:%02d", d, LT.Text("Day"), h, m, s
+    return string.format("%02d%s %02d:%02d:%02d", d, LT.Text("Day"), h, m, s)
   elseif type == TimeParseType.dhmsEx then
     local d, h, m, s = TimeUtils.ConvertTime(countDown)
     if d > 0 then
-      do return string.format, "%02d%s %02d:%02d:%02d", d, LT.Text("Day"), h, m end
-      return string.format, "%02d%s %02d:%02d:%02d", d, LT.Text("Day"), h, m, s
+      return string.format("%02d%s %02d:%02d:%02d", d, LT.Text("Day"), h, m, s)
     else
-      do return string.format, "%02d:%02d:%02d", h, m end
-      return string.format, "%02d:%02d:%02d", h, m, s, m, s
+      return string.format("%02d:%02d:%02d", h, m, s)
     end
   end
 end
@@ -166,34 +160,26 @@ end
 function TimeUtils.format2(countDown)
   local d, h, m, s = TimeUtils.ConvertTime(countDown)
   if d > 0 then
-    do return string.format, "%d%s%d%s%d%s", d, LT.Text("Day"), h, LT.Text("Hour"), m, LT.Text("Minute") end
-    return string.format, "%d%s%d%s%d%s", d, LT.Text("Day"), h, LT.Text("Hour"), m, LT.Text("Minute")
+    return string.format("%d%s%d%s%d%s", d, LT.Text("Day"), h, LT.Text("Hour"), m, LT.Text("Minute"))
   elseif h > 0 then
-    do return string.format, "%d%s%d%s", h, LT.Text("Hour"), m, LT.Text("Minute") end
-    return string.format, "%d%s%d%s", h, LT.Text("Hour"), m, LT.Text("Minute")
+    return string.format("%d%s%d%s", h, LT.Text("Hour"), m, LT.Text("Minute"))
   elseif m > 0 then
-    do return string.format, "%d%s%s%s", m, LT.Text("Minute"), s, LT.Text("Second") end
-    return string.format, "%d%s%s%s", m, LT.Text("Minute"), s, LT.Text("Second")
+    return string.format("%d%s%s%s", m, LT.Text("Minute"), s, LT.Text("Second"))
   else
-    do return string.format, "%s%s", s, LT.Text("Second") end
-    return string.format, "%s%s", s, LT.Text("Second")
+    return string.format("%s%s", s, LT.Text("Second"))
   end
 end
 
 function TimeUtils.format2Hour(countDown)
   local d, h, m, s = TimeUtils.ConvertTime(countDown)
   if d > 0 then
-    do return string.format, "%d%s%d%s", d, LT.Text("Day"), h, LT.Text("Hour") end
-    return string.format, "%d%s%d%s", d, LT.Text("Day"), h, LT.Text("Hour")
+    return string.format("%d%s%d%s", d, LT.Text("Day"), h, LT.Text("Hour"))
   elseif h > 0 then
-    do return string.format, "%d%s%d%s", h, LT.Text("Hour"), m, LT.Text("Minute") end
-    return string.format, "%d%s%d%s", h, LT.Text("Hour"), m, LT.Text("Minute")
+    return string.format("%d%s%d%s", h, LT.Text("Hour"), m, LT.Text("Minute"))
   elseif m > 0 then
-    do return string.format, "%d%s", m, LT.Text("Minute") end
-    return string.format, "%d%s", m, LT.Text("Minute")
+    return string.format("%d%s", m, LT.Text("Minute"))
   else
-    do return string.format, "%s%s", s, LT.Text("Second") end
-    return string.format, "%s%s", s, LT.Text("Second")
+    return string.format("%s%s", s, LT.Text("Second"))
   end
 end
 
@@ -207,18 +193,15 @@ function TimeUtils.SecToHourMin(sec)
 end
 
 function TimeUtils.SecsToDays(sec)
-  do return math.floor end
-  return math.floor, sec / TimeUtils.OneDaySeconds
+  return math.floor(sec / TimeUtils.OneDaySeconds)
 end
 
 function TimeUtils.GetShortCountDownDisplayFormat(countDown)
   local days, hours = TimeUtils.ShopItemFormat(countDown)
   if days >= 1 then
-    do return LT.Textf, "ShortDaysDisplay" end
-    return LT.Textf, "ShortDaysDisplay", days
+    return LT.Textf("ShortDaysDisplay", days)
   else
-    do return LT.Textf, "ShortHourDisplay" end
-    return LT.Textf, "ShortHourDisplay", hours
+    return LT.Textf("ShortHourDisplay", hours)
   end
 end
 
@@ -226,22 +209,18 @@ function TimeUtils.ActivityCountDownFormat(countDown)
   local d, h, m, _ = TimeUtils.ConvertTime(countDown)
   local LT = require("System.LangTable")
   if countDown > 0 and d <= 0 then
-    do return LT.Textf, "ActivityTimeCountdown_2", h end
-    return LT.Textf, "ActivityTimeCountdown_2", h, m
+    return LT.Textf("ActivityTimeCountdown_2", h, m)
   end
-  do return LT.Textf, "ActivityTimeCountdown", d end
-  return LT.Textf, "ActivityTimeCountdown", d, h
+  return LT.Textf("ActivityTimeCountdown", d, h)
 end
 
 function TimeUtils.ActivityExchangeCountDownFormat(countDown)
   local d, h, m, _ = TimeUtils.ConvertTime(countDown)
   local LT = require("System.LangTable")
   if countDown > 0 and d <= 0 then
-    do return LT.Textf, "ActivityShopIsEnd_2", h end
-    return LT.Textf, "ActivityShopIsEnd_2", h, m
+    return LT.Textf("ActivityShopIsEnd_2", h, m)
   end
-  do return LT.Textf, "ActivityShopIsEnd_1", d end
-  return LT.Textf, "ActivityShopIsEnd_1", d, h
+  return LT.Textf("ActivityShopIsEnd_1", d, h)
 end
 
 function TimeUtils.UnlockedCountDownFormat(countDown)
@@ -250,8 +229,7 @@ function TimeUtils.UnlockedCountDownFormat(countDown)
     h = 1
   end
   local LT = require("System.LangTable")
-  do return LT.Textf, "StageUnlockCountdownText", d end
-  return LT.Textf, "StageUnlockCountdownText", d, h
+  return LT.Textf("StageUnlockCountdownText", d, h)
 end
 
 TimeUtils.TimeExactType = {
@@ -276,8 +254,7 @@ function TimeUtils.TimestampToString(timestamp, exactType)
   elseif exactType == TimeUtils.TimeExactType.HourAndMinute then
     formatStr = "%H:%M"
   end
-  do return os.date, formatStr end
-  return os.date, formatStr, timestamp
+  return os.date(formatStr, timestamp)
 end
 
 function TimeUtils.ServerTimestampToString(timestamp, exactType)
@@ -292,8 +269,7 @@ function TimeUtils.ServerTimestampToString(timestamp, exactType)
     formatStr = "%Y%m%d %H:%M"
   end
   formatStr = "!" .. formatStr
-  do return os.date, formatStr end
-  return os.date, formatStr, timestamp + (TZ or 0) * 3600
+  return os.date(formatStr, timestamp + (TZ or 0) * 3600)
 end
 
 function TimeUtils.GetSocialTime(timeStamp)
@@ -321,8 +297,7 @@ function TimeUtils.GetSocialTime(timeStamp)
 end
 
 function TimeUtils.ParseCfgStrTime(str)
-  do return string.gsub, str, "/" end
-  return string.gsub, str, "/", "-"
+  return string.gsub(str, "/", "-")
 end
 
 function TimeUtils.ParseStrTime(str)
@@ -370,8 +345,7 @@ function TimeUtils.GetFutureTime(day, hour, timeStamp)
   local now = timeStamp or math.floor(time)
   local future = now + day * TimeUtils.OneDaySeconds
   local date = os.date("*t", math.floor(future))
-  do return os.time end
-  return os.time, {
+  return os.time({
     year = date.year,
     month = date.month,
     day = date.day,
@@ -381,7 +355,7 @@ function TimeUtils.GetFutureTime(day, hour, timeStamp)
     min = 0,
     sec = 0,
     isdst = false
-  }, date.day
+  })
 end
 
 function TimeUtils.GetDaySeconds(day)
@@ -400,8 +374,7 @@ end
 
 function TimeUtils.GetWeekDay(time)
   local day = os.date("%w", time)
-  do return tonumber end
-  return tonumber, day
+  return tonumber(day)
 end
 
 function TimeUtils.GetSecondToNextDayClock(hour, min)
@@ -425,8 +398,7 @@ function TimeUtils.format_date(fmt, timestamp)
   fmt = fmt or "*t"
   timestamp = timestamp or TimeUtils.GetServerTime()
   local cur_time = TimeUtils.GetFixedTimestamp(timestamp)
-  do return os.date, fmt end
-  return os.date, fmt, cur_time
+  return os.date(fmt, cur_time)
 end
 
 function TimeUtils.GetFixedTimestamp(timestamp)
@@ -434,28 +406,23 @@ function TimeUtils.GetFixedTimestamp(timestamp)
 end
 
 function TimeUtils.WeekBossRefresh(countDown)
-  do return TimeUtils.ShopItemFormat end
-  return TimeUtils.ShopItemFormat, countDown
+  return TimeUtils.ShopItemFormat(countDown)
 end
 
 function TimeUtils.DailyChallengeRefresh(countDown)
-  do return TimeUtils.ShopItemFormat end
-  return TimeUtils.ShopItemFormat, countDown
+  return TimeUtils.ShopItemFormat(countDown)
 end
 
 function TimeUtils.PVPSeasonEnd(countDown)
-  do return TimeUtils.ShopItemFormat end
-  return TimeUtils.ShopItemFormat, countDown
+  return TimeUtils.ShopItemFormat(countDown)
 end
 
 function TimeUtils.PVPTaskEnd(countDown)
-  do return TimeUtils.ShopItemFormat end
-  return TimeUtils.ShopItemFormat, countDown
+  return TimeUtils.ShopItemFormat(countDown)
 end
 
 function TimeUtils.SecToDayHour(secs)
-  do return TimeUtils.ShopItemFormat end
-  return TimeUtils.ShopItemFormat, secs
+  return TimeUtils.ShopItemFormat(secs)
 end
 
 return TimeUtils

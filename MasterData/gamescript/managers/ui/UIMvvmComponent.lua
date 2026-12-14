@@ -44,9 +44,7 @@ function UIMvvmComponent:CreateTableview(owner, numberCellsInTableview, tableCel
       local member = tableview[key]
       if type(member) == "function" then
         local function wrapper(_, ...)
-          do return member, tableview, ... end
-          
-          return member, tableview, ...
+          return member(tableview, ...)
         end
         
         methodCache[key] = wrapper
@@ -69,8 +67,7 @@ function UIMvvmComponent:CreateTableview(owner, numberCellsInTableview, tableCel
   end
   
   function tableview.tableCellAtIndex(_, idx)
-    do return tableCellAtIndex, viewProxy end
-    return tableCellAtIndex, viewProxy, idx + 1
+    return tableCellAtIndex(viewProxy, idx + 1)
   end
   
   if tableCellSizeForIndex then

@@ -21,9 +21,7 @@ do
     for k, v in pairs(target) do
       if type(v) == "function" and not E.Utils.start_with(k, "_") and not M[k] and "init" ~= k then
         M[k] = function(self, ...)
-          do return v, ... end
-          
-          return v, ...
+          return v(...)
         end
       end
     end

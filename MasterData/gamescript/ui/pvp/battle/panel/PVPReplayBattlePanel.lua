@@ -12,6 +12,10 @@ function PVPReplayBattlePanel:ctor(battleUuid, watchUid, closeCb, localFilePath)
   self._speedIndex = nil
   self._isPause = false
   self._isOpposite = false
+  self._lastShowRound = nil
+  self._replayKind = nil
+  self._roundTextHidden = nil
+  self._roundTextTimer = nil
 end
 
 function PVPReplayBattlePanel:OnBind(binder)
@@ -23,6 +27,7 @@ function PVPReplayBattlePanel:OnBind(binder)
   self.binder:BindButtonClick(self.ui.Btn_Block_Window, System.fn(self, self.OnSwitchCamp))
   self.binder:BindButtonClick(self.ui.Btn_GameSpeed, System.fn(self, self.OnChangeSpeed))
   self.binder:BindButtonClick(self.ui.Btn_Pause, System.fn(self, self.OnSetPause))
+  self.binder:BindButtonClick(self.ui.Btn_Round, System.fn(self, self.OnClickRound))
   binder:BindEvent(EventMgr.Instance.BattleStart, System.fn(self, self.OnReplayStart))
   binder:BindEvent(EventMgr.Instance.BattleReplayStop, System.fn(self, self.Close))
   binder:BindEvent(EventMgr.Instance.BattleReplayFailed, System.fn(self, self.Close))
@@ -30,6 +35,10 @@ function PVPReplayBattlePanel:OnBind(binder)
   binder:BindEvent(EventMgr.Instance.BattleReplayPauseTime, System.fn(self, self.OnBattleReplayPause))
   binder:BindEvent(EventMgr.Instance.OnPanelOpened, System.fn(self, self.OnPanelOpened))
   binder:BindEvent(EventMgr.Instance.OnReplayExtraScale, System.fn(self, self.OnReplayExtraScale))
+  binder:BindEvent(EventMgr.Instance.BattleReplayDownload, System.fn(self, self.RefreshRoundBtnState))
+  self:RefreshRoundBtnState()
+  self._roundTextTimer = binder:BindTimer(0.2, -1, System.fn(self, self.RefreshRoundText))
+  self:RefreshRoundText()
 end
 
 function PVPReplayBattlePanel:OnUnbind()
@@ -93,6 +102,7 @@ end
 function PVPReplayBattlePanel:ShowSelf()
   self.ui.uiNode:SetActive(true)
   self.ui.Btn_Block_Window:SetActive(bg.isPVP)
+  self:RefreshRoundBtnState()
 end
 
 function PVPReplayBattlePanel:OnEnterScene(sceneType, newSceneType)
@@ -168,6 +178,58 @@ function PVPReplayBattlePanel:SetPauseBtnState()
   else
     self.binder:SetButtonState(self.ui.Btn_Pause, cd.Z1ButtonState.Normal)
   end
+end
+
+function PVPReplayBattlePanel:RefreshRoundBtnState()
+  local hasSeekable = self.replayPlayer and #self.replayPlayer:GetSeekableBoutList() > 0
+  self.binder:SetActive(self.ui.Btn_Round, true == hasSeekable)
+end
+
+function PVPReplayBattlePanel:RefreshRoundText()
+  if not self.ui.Group_PvpRound or not self.ui.Text_Round then
+    return
+  end
+  if not self._replayKind then
+    if bg.isPVP then
+      self._replayKind = "pvp"
+    elseif bg.isPVE then
+      self._replayKind = "pve"
+    end
+  end
+  if self._replayKind ~= "pvp" then
+    if not self._roundTextHidden then
+      self._roundTextHidden = true
+      self.binder:SetActive(self.ui.Group_PvpRound, false)
+    end
+    if self._replayKind == "pve" then
+      self:_StopRoundTextTimer()
+    end
+    return
+  end
+  if self._roundTextHidden then
+    self._roundTextHidden = false
+    self.binder:SetActive(self.ui.Group_PvpRound, true)
+  end
+  local curBout = self.replayPlayer and self.replayPlayer:GetCurSeekBout() or nil
+  if not curBout or curBout <= 0 or curBout == self._lastShowRound then
+    return
+  end
+  self._lastShowRound = curBout
+  self.binder:SetText(self.ui.Text_Round, curBout)
+end
+
+function PVPReplayBattlePanel:_StopRoundTextTimer()
+  if self._roundTextTimer then
+    self.binder:StopTimer(self._roundTextTimer)
+    self._roundTextTimer = nil
+  end
+end
+
+function PVPReplayBattlePanel:OnClickRound()
+  if not self.replayPlayer or 0 == #self.replayPlayer:GetSeekableBoutList() then
+    return
+  end
+  PvpReplayRoundController.Instance:OpenPvpReplayRoundView(self.replayPlayer)
 end
 
 return PVPReplayBattlePanel

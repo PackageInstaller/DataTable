@@ -59,8 +59,7 @@ function ItemDetailsModel:GetDataByUid(uid)
   if self._itemDataMap then
     return self._itemDataMap[uid]
   end
-  do return ItemDataUtils.GetItemByUid end
-  return ItemDataUtils.GetItemByUid, uid
+  return ItemDataUtils.GetItemByUid(uid)
 end
 
 function ItemDetailsModel:GetChosenItemData()
@@ -68,8 +67,7 @@ function ItemDetailsModel:GetChosenItemData()
   if not chosenUid or 0 == chosenUid then
     return nil
   end
-  do return self.GetDataByUid, self end
-  return self.GetDataByUid, self, chosenUid
+  return self:GetDataByUid(chosenUid)
 end
 
 function ItemDetailsModel:GetItemType()
@@ -105,8 +103,7 @@ function ItemDetailsModel:GetItemName()
   if not chosenItemData then
     return ""
   end
-  do return ItemDataUtils.GetItemName end
-  return ItemDataUtils.GetItemName, chosenItemData.tid
+  return ItemDataUtils.GetItemName(chosenItemData.tid)
 end
 
 function ItemDetailsModel:IsPreviewData()
@@ -118,8 +115,7 @@ function ItemDetailsModel:GetItemIcon()
   if not chosenItemData then
     return ""
   end
-  do return ItemDataUtils.GetIcon end
-  return ItemDataUtils.GetIcon, chosenItemData.tid
+  return ItemDataUtils.GetIcon(chosenItemData.tid)
 end
 
 function ItemDetailsModel:GetItemGets()
@@ -189,8 +185,7 @@ function ItemDetailsModel:GetItemSubTypeName()
   if not chosenItemData then
     return ""
   end
-  do return ItemDataUtils.GetItemSubTypeName end
-  return ItemDataUtils.GetItemSubTypeName, chosenItemData.tid
+  return ItemDataUtils.GetItemSubTypeName(chosenItemData.tid)
 end
 
 function ItemDetailsModel:GetBackTrackItemExpiredTime()
@@ -198,8 +193,7 @@ function ItemDetailsModel:GetBackTrackItemExpiredTime()
   if chosenItemData then
     local cfg = DT.Item[chosenItemData.tid]
     if cfg.SubType == ItemSubType.BackTrack then
-      do return end
-      return BackTrackDataUtils.GetEndTime, ItemSubType.BackTrack
+      return BackTrackDataUtils.GetEndTime()
     end
   end
   return nil
@@ -210,8 +204,7 @@ function ItemDetailsModel:GetItemStory()
   if not chosenItemData then
     return ""
   end
-  do return ItemDataUtils.GetItemStory end
-  return ItemDataUtils.GetItemStory, chosenItemData.tid
+  return ItemDataUtils.GetItemStory(chosenItemData.tid)
 end
 
 function ItemDetailsModel:GetItemLevel()

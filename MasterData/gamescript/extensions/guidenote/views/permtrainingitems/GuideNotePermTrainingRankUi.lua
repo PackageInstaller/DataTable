@@ -49,7 +49,7 @@ function GuideNotePermTrainingRankUi.GetRewardRankDisplayParams(rankType, rankSu
   if rewardRankIndex <= 0 then
     rewardRankIndex = selfRank and (selfRank.rank or selfRank.rankIndex) or 0
   end
-  local playersNum = RankDataUtils.GetRankLength(rankType, rankSubTid) or 0
+  local playersNum = RankModel.Instance:GetRankParticipantCnt(rankType, rankSubTid) or 0
   if playersNum <= 0 and RankModel and RankModel.Instance and RankModel.Instance.GetRankLength then
     playersNum = RankModel.Instance:GetRankLength(rankType, rankSubTid) or 0
   end
@@ -183,8 +183,7 @@ function GuideNotePermTrainingRankUi.GetCurrentRankPrizeRewards(seasonId, gamepl
       raw = RankingBoardDataUtils.GetSeasonRankRowRewards(fakeRow)
     end
   end
-  do return GuideNotePermTrainingRewardMerge.MergeRewardsByTid end
-  return GuideNotePermTrainingRewardMerge.MergeRewardsByTid, raw or {}, RankingBoardDataUtils.GetSeasonRankRowRewards(fakeRow), fakeRow, pairs(rankCfg.GoldReward or {})
+  return GuideNotePermTrainingRewardMerge.MergeRewardsByTid(raw or {})
 end
 
 return GuideNotePermTrainingRankUi

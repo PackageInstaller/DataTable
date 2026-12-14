@@ -116,6 +116,9 @@ local Text_CommonID = readonly({
   CommonID_Card_Imagery_Desc = {
     Text = "চিত্রকল্প"
   },
+  CommonID_Card_Inscription_Desc = {
+    Text = "লিপি কার্ড"
+  },
   CommonID_Card_KeeperSkill_Desc = {
     Text = "দলবল কার্ড"
   },
@@ -124,6 +127,9 @@ local Text_CommonID = readonly({
   },
   CommonID_Card_Skill_Desc = {
     Text = "দক্ষতা কার্ড"
+  },
+  CommonID_Card_StarSign_Desc = {
+    Text = "নক্ষত্র চিহ্ন কার্ড"
   },
   CommonID_Card_State_Desc = {
     Text = "অবস্থা কার্ড"
@@ -159,7 +165,7 @@ local Text_CommonID = readonly({
     Text = "লাফ দিতে ক্লিক করুন"
   },
   CommonID_Close_Desc = {
-    Text = "বন্ধ করুন"
+    Text = "বন্ধ"
   },
   CommonID_ComingSoon_Desc = {
     Text = "অপেক্ষায় থাকুন"
@@ -219,7 +225,7 @@ local Text_CommonID = readonly({
     Text = "ছোট্ট মিথাগ"
   },
   CommonID_EmojiType_11_Desc = {
-    Text = "আমার পালা"
+    Text = "আমার পালা!"
   },
   CommonID_EmojiType_12_Desc = {
     Text = "মিথাগ দৈনন্দিন"
@@ -494,6 +500,9 @@ local Text_CommonID = readonly({
   CommonID_MessagePush_Desc = {
     Text = "নোটিফিকেশন পুশ"
   },
+  CommonID_Message_Desc = {
+    Text = "বার্তা"
+  },
   CommonID_Middle_Desc = {
     Text = "মাঝারি"
   },
@@ -504,7 +513,7 @@ local Text_CommonID = readonly({
     Text = "স্তর 1 অনুচর"
   },
   CommonID_MonsterGrade2_Desc = {
-    Text = "স্তর ২ অনুচর"
+    Text = "স্তর 2 অনুচর"
   },
   CommonID_MotherTreeMonster_Desc = {
     Text = "\"「উর্বরতার মাতৃবৃক্ষ」\""
@@ -513,13 +522,13 @@ local Text_CommonID = readonly({
     Text = "একাধিক অভিজ্ঞতা বুস্ট"
   },
   CommonID_Mute_Desc = {
-    Text = "নীরবতা"
+    Text = "নিঃশব্দ"
   },
   CommonID_NotAwakerMonster_Desc = {
     Text = "অজাগ্রত বস"
   },
   CommonID_Open_Desc = {
-    Text = "খুলুন"
+    Text = "চালু"
   },
   CommonID_OperationImpossible_Desc = {
     Text = "বিভিন্ন কারণে (অপর্যাপ্ত অ্যারিথমেটিকা, খেলোয়াড়ের টার্ন না থাকা, সিলড, পেট্রিফাইড ইত্যাদি) খেলোয়াড় কোনো ক্রিয়া (কার্ড খেলা, এক্সাল্ট) সম্পাদনে ব্যর্থ হয়"
@@ -617,6 +626,9 @@ local Text_CommonID = readonly({
   CommonID_StageDropAdd_Desc = {
     Text = "ডানজিয়ন আউটপুট বৃদ্ধি"
   },
+  CommonID_StageGroupAllClear_Desc = {
+    Text = "মিশন সম্পন্নের শর্ত: নির্দিষ্ট অধ্যায়ের একটি নির্দিষ্ট পরিসরের মধ্যে স্তর ক্লিয়ার করা; কোনো নির্দিষ্ট স্তর না থাকলে পুরো স্তর গ্রুপ ক্লিয়ার করা বোঝায়\nপ্যারামিটার ১: স্তর গ্রুপ ID\nপ্যারামিটার ২: স্তর.Sequence"
+  },
   CommonID_Switch_Desc = {
     Text = "পরিবর্তন"
   },
@@ -648,10 +660,10 @@ local Text_CommonID = readonly({
     Text = "অন্ধকার তাবিল"
   },
   CommonID_Through1_Desc = {
-    Text = "প্যাসিভ দক্ষতা ১"
+    Text = "প্যাসিভ দক্ষতা 1"
   },
   CommonID_Through2_Desc = {
-    Text = "প্যাসিভ দক্ষতা ২"
+    Text = "প্যাসিভ দক্ষতা 2"
   },
   CommonID_Tips_Desc = {
     Text = "তদন্ত চলমান"

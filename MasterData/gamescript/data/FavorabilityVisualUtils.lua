@@ -1,8 +1,17 @@
 local FavorabilityVisualUtils = {}
+local PremiumCardType = {
+  [CommonDefine.SkillType.Card_Awake] = true,
+  [CommonDefine.SkillType.Card_Strike] = true,
+  [CommonDefine.SkillType.Card_Defend] = true,
+  [CommonDefine.SkillType.Card_Skill] = true
+}
 
 function FavorabilityVisualUtils.GetPremiumCardFaceRes(awakerTid, cardType)
+  if not cardType or not PremiumCardType[cardType] then
+    return
+  end
   local resPath = CommonRes.FullFavorCardFaceFrame
-  if cardType == CommonDefine.AwakerSkillType.Card_Awake then
+  if cardType == CommonDefine.SkillType.Card_Awake then
     resPath = CommonRes.FullFavorExclusiveCardFaceFrame
   end
   if not resPath then
@@ -18,10 +27,19 @@ function FavorabilityVisualUtils.ShowPremiumCardFaceLevel()
   return FavorabilityVisualUtils.showPremiumLevel or 0
 end
 
-function FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, awakerData)
-  local settingVal = SettingManager.Instance:GetSettingData("CardBorderEffect")
-  local isOpen = 1 == settingVal or "Open" == settingVal
-  if not isOpen then
+function FavorabilityVisualUtils.IsOtherPlayerAwakerData(awakerData)
+  if type(awakerData) ~= "table" then
+    return false
+  end
+  local assistPlayerId = tonumber(awakerData.assistPlayerId)
+  if assistPlayerId and 0 ~= assistPlayerId then
+    return true
+  end
+  return awakerData.isAssist == true
+end
+
+function FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, awakerData, isOtherPlayer)
+  if not isOtherPlayer and awakerTid and not CardAppearanceDataUtils.IsOn(awakerTid) then
     return false
   end
   local awaker = awakerData

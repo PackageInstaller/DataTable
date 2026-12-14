@@ -38,8 +38,7 @@ function WorldExitBattleStatisticsPersist.TryLoadPayload()
   end
   local ok, result = pcall(function()
     local bytes = File.ReadAllBytes(fullPath)
-    do return MsgPack.unpack end
-    return MsgPack.unpack, bytes
+    return MsgPack.unpack(bytes)
   end)
   if not ok or type(result) ~= "table" then
     Logger.Warn("WorldExitBattleStatisticsPersist.TryLoadPayload failed: %s", tostring(result))

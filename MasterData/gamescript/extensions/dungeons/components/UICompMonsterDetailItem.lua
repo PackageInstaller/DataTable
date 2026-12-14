@@ -67,13 +67,11 @@ function UICompMonsterDetailItem:SetMonsterTid(monsterTid)
 end
 
 function UICompMonsterDetailItem:_GetMonsterDesc()
-  do return CopyDataUtils.GetMonsterDesc end
-  return CopyDataUtils.GetMonsterDesc, self.monsterTid
+  return CopyDataUtils.GetMonsterDesc(self.monsterTid)
 end
 
 function UICompMonsterDetailItem:_GetMonsterName()
-  do return CopyDataUtils.GetMonsterName end
-  return CopyDataUtils.GetMonsterName, self.monsterTid
+  return CopyDataUtils.GetMonsterName(self.monsterTid)
 end
 
 function UICompMonsterDetailItem:_IsExtraListVisible()

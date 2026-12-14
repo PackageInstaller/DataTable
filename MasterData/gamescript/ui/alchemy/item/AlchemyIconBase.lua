@@ -47,6 +47,9 @@ function AlchemyIconBase:Dispose()
 end
 
 function AlchemyIconBase:OnActive()
+  if self.view and self.view.binder and self.view.binder:isDestroyed() then
+    return
+  end
   if self.gameObject and self.view and self.view.binder then
     self.view.binder:UpdateLocalizedTextAndResouce(self.gameObject)
   end
@@ -240,8 +243,7 @@ function AlchemyIconBase:GetTrinketLevel()
     if level < 0 then
       level = 0
     end
-    do return string.format, "+%s" end
-    return string.format, "+%s", level
+    return string.format("+%s", level)
   end
   local completRate = AwakerTrinketDataUtils.GetTrinketCompletionRateByUid(self.uid)
   return completRate .. "%"
@@ -249,8 +251,7 @@ end
 
 function AlchemyIconBase:_GetTextNumber()
   if self.numFunc then
-    do return end
-    return self.numFunc, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return self.numFunc()
   end
   local config = DT.Item[self.tid]
   local itemType = config.Type
@@ -258,18 +259,15 @@ function AlchemyIconBase:_GetTextNumber()
     return ""
   end
   if itemType == CommonDefine.ItemType.Trinket then
-    do return self.GetTrinketLevel end
-    return self.GetTrinketLevel, self, nil, nil, nil, nil, nil, nil
+    return self:GetTrinketLevel()
   end
   if self.alchemyItemType == AlchemyDefine.AlchemyItemType.Formula then
     return config.Name
   elseif self.alchemyItemType == AlchemyDefine.AlchemyItemType.DecomposeItem then
     if self.numFunc then
-      do return end
-      return self.numFunc, AlchemyDefine.AlchemyItemType.DecomposeItem, nil, nil, nil, nil, nil, nil
+      return self.numFunc()
     end
-    do return ItemDataUtils.GetItemNum end
-    return ItemDataUtils.GetItemNum, self.tid, nil, nil, nil, nil, nil, nil
+    return ItemDataUtils.GetItemNum(self.tid)
   elseif self.alchemyItemType == AlchemyDefine.AlchemyItemType.CompositeCostItem then
     local haveNum = ItemDataUtils.GetItemNum(self.tid)
     local consumeData = AlchemyCompositeExtModel.Instance:GetConsumeDataByTid(self.tid)
@@ -279,25 +277,20 @@ function AlchemyIconBase:_GetTextNumber()
     local perCostNum = consumeData.num
     local totalCostNum = perCostNum * AlchemyCompositeExtModel.Instance.curCompositeNum
     if haveNum < totalCostNum then
-      do return LT.Textf, "<color=#FA3A50>{s1}</color>/{s2}", haveNum end
-      return LT.Textf, "<color=#FA3A50>{s1}</color>/{s2}", haveNum, totalCostNum
+      return LT.Textf("<color=#FA3A50>{s1}</color>/{s2}", haveNum, totalCostNum)
     end
-    do return LT.Textf, "{s1}/{s2}", haveNum end
-    return LT.Textf, "{s1}/{s2}", haveNum, totalCostNum
+    return LT.Textf("{s1}/{s2}", haveNum, totalCostNum)
   elseif self.alchemyItemType == AlchemyDefine.AlchemyItemType.DecompositeConvertItem then
-    do return LT.Text end
-    return LT.Text, self.num, consumeData.num, perCostNum * AlchemyCompositeExtModel.Instance.curCompositeNum, LT.Textf, "{s1}/{s2}", haveNum, totalCostNum
+    return LT.Text(self.num)
   elseif self.alchemyItemType == AlchemyDefine.AlchemyItemType.RecastTrinketItem then
-    do return self.GetTrinketLevel end
-    return self.GetTrinketLevel, self, consumeData.num, perCostNum * AlchemyCompositeExtModel.Instance.curCompositeNum, LT.Textf, "{s1}/{s2}", haveNum, totalCostNum
+    return self:GetTrinketLevel()
   end
   return self.num or ""
 end
 
 function AlchemyIconBase:_GetImageSelectActive()
   if self.selectFunc then
-    do return end
-    return self.selectFunc
+    return self.selectFunc()
   end
   return false
 end

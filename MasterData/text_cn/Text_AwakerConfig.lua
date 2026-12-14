@@ -46,21 +46,6 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_130226_Title = {Text = "沙耶"},
   AwakerConfig_130226_VoiceActor = {Text = "川村绿"},
   AwakerConfig_130226_Weight = {Text = "？"},
-  AwakerConfig_130384_Age = {Text = "？"},
-  AwakerConfig_130384_Gender = {Text = "女"},
-  AwakerConfig_130384_Gi = {Text = "？"},
-  AwakerConfig_130384_Height = {Text = "？"},
-  AwakerConfig_130384_Name = {
-    Text = "撒托古亚"
-  },
-  AwakerConfig_130384_Painter = {
-    Text = "巴拉巴拉"
-  },
-  AwakerConfig_130384_Title = {
-    Text = "撒托古亚"
-  },
-  AwakerConfig_130384_VoiceActor = {Text = "真瑠奈"},
-  AwakerConfig_130384_Weight = {Text = "？"},
   AwakerConfig_130901_Age = {Text = "7月13日"},
   AwakerConfig_130901_AwakerIntroduction = {
     Text = "·向往友情的开朗少女，能够从伙伴的狂气爆发中得到鼓舞并释放攻击协同伙伴追击敌方。\n·与她纤细身躯极不相称的骇人巨炮饥渴地吞噬着能量，拘束解除时产生的涡流将瞬间夷平周围的一切。\n·本次关卡中，将携带等级 50 级，技能等级5，启灵3的莫丝和拉蒙娜、奥吉尔出战，战斗开始时获得 200 点触腕伤害，回合开始时抽 3 张牌，获得 3 点算力，莫丝以外的唤醒体获得 50 点狂气。"
@@ -238,6 +223,74 @@ local Text_AwakerConfig = readonly({
     Text = "冈本美歌"
   },
   AwakerConfig_147397_Weight = {Text = "110lbs"},
+  AwakerConfig_148578_Age = {Text = "5月5日"},
+  AwakerConfig_148578_AwakerIntroduction = {
+    Text = "·曾是含恨而死的骑士，如今体内仍翻涌着不受控的黑色淤泥，为新寻得的、值得守护之物而战。\n·随「暗涌」不断积攒，伤害越发可观，自身承受的负担也愈重；关键时刻会将「暗涌」尽数化作守护之力。\n·本次关卡中，将携带等级 50 级，技能等级5，启灵3的负誓·奥吉尔出战，回合开始时抽 3 张牌、获得 3 点算力，所有唤醒体获得 20 狂气。"
+  },
+  AwakerConfig_148578_Gender = {Text = "男"},
+  AwakerConfig_148578_Gi = {Text = "22"},
+  AwakerConfig_148578_Height = {Text = "4'8\""},
+  AwakerConfig_148578_Introduction = {
+    Text = " 不要听那充满诱惑的低语，祂将牵着你直坠地狱。道路已在眼前分岔，走向杀戮还是守护，答案在你心中。"
+  },
+  AwakerConfig_148578_Name = {
+    Text = "负誓·奥吉尔"
+  },
+  AwakerConfig_148578_Painter = {
+    Text = "巴拉巴拉"
+  },
+  AwakerConfig_148578_SummonSlogan = {
+    Text = "骑士重新向不可战胜的阴影举起了盾与枪，他将为自己赢得荣耀，或赢得死亡。"
+  },
+  AwakerConfig_148578_Title = {
+    Text = "负誓·奥吉尔"
+  },
+  AwakerConfig_148578_VoiceActor = {
+    Text = "音羽里奏"
+  },
+  AwakerConfig_148578_Weight = {Text = "72lbs"},
+  AwakerConfig_151844_Age = {Text = "2月22日"},
+  AwakerConfig_151844_Gender = {Text = "女"},
+  AwakerConfig_151844_Gi = {Text = "28.3"},
+  AwakerConfig_151844_Height = {Text = "6'7''"},
+  AwakerConfig_151844_Introduction = {
+    Text = "千万不要打扰女巫的睡眠，她会向你倾泻难以抵御的怒火。"
+  },
+  AwakerConfig_151844_Name = {Text = "薇薇安"},
+  AwakerConfig_151844_Painter = {
+    Text = "巴拉巴拉"
+  },
+  AwakerConfig_151844_SummonSlogan = {
+    Text = "无人生还的大灾难要到来了？好吧、好吧，先让她再睡一觉……"
+  },
+  AwakerConfig_151844_Title = {Text = "薇薇安"},
+  AwakerConfig_151844_VoiceActor = {
+    Text = "优月和香"
+  },
+  AwakerConfig_151844_Weight = {
+    Text = "你礼貌吗？"
+  },
+  AwakerConfig_153811_Age = {Text = "？"},
+  AwakerConfig_153811_Gender = {Text = "男"},
+  AwakerConfig_153811_Gi = {Text = "？"},
+  AwakerConfig_153811_Height = {Text = "？"},
+  AwakerConfig_153811_Introduction = {
+    Text = "临时文本"
+  },
+  AwakerConfig_153811_Name = {
+    Text = "神王·图鲁"
+  },
+  AwakerConfig_153811_Painter = {
+    Text = "巴拉巴拉"
+  },
+  AwakerConfig_153811_SummonSlogan = {
+    Text = "临时文本"
+  },
+  AwakerConfig_153811_Title = {
+    Text = "神王·图鲁"
+  },
+  AwakerConfig_153811_VoiceActor = {Text = "真瑠奈"},
+  AwakerConfig_153811_Weight = {Text = "？"},
   AwakerConfig_15560_Age = {Text = "10月28日"},
   AwakerConfig_15560_AwakerIntroduction = {
     Text = "·通过灵知觉醒和指令卡可以快速堆叠<RetaliateIconKeywords:反击>，造成伤害越高，获得的<RetaliateIconKeywords:反击>越多。\n·当前<RetaliateIconKeywords:反击>越高，狂气爆发造成的群体伤害越高，若只有 1 个敌人，狂气爆发还可以额外造成 1 次伤害。\n·在本次关卡中，将携带等级 50 级，技能等级5，启灵3 的潘狄娅出战，敌人首回合将获得强化。"
@@ -631,7 +684,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15576_Weight = {Text = "92.5lbs"},
   AwakerConfig_15577_Age = {Text = "3月7日"},
   AwakerConfig_15577_AwakerIntroduction = {
-    Text = "·狂气爆发可以为我方提供永久的死亡抵抗。\n·触发死亡抵抗后防御能力和回复能力都将获得提升。\n·灵知觉醒和指令卡均可以获得大量反击和削弱敌人<PowerIconKeywords:力量>，面对多个敌人和多次伤害时具有优势。\n·在本次关卡中，将携带等级 50 级，技能等级5，启灵3 的菲茵特出战，每回合获得 30 <EmbryoFusionIconKeywords:胚胎融合>，10 点狂气，敌人前两回合将获得强化。"
+    Text = "·狂气爆发可以为我方提供永久的死亡抵抗。\n·触发死亡抵抗后防御能力和回复能力都将获得提升。\n·灵知觉醒和指令卡均可以获得大量反击并削弱敌人<PowerIconKeywords:力量>，面对多个敌人和多次伤害时具有优势。\n·在本次关卡中，将携带等级 50 级，技能等级5，启灵3 的菲茵特出战，每回合获得 30 <EmbryoFusionIconKeywords:胚胎融合>，10 点狂气，敌人前两回合将获得强化。"
   },
   AwakerConfig_15577_Characteristic = {
     Text = "死亡抵抗    夺取力量"
@@ -1639,21 +1692,6 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77928_VoiceActor = {Text = "真瑠奈"},
   AwakerConfig_77928_Weight = {Text = "？"},
-  AwakerConfig_78754_Age = {Text = "？"},
-  AwakerConfig_78754_Gender = {Text = "女"},
-  AwakerConfig_78754_Gi = {Text = "？"},
-  AwakerConfig_78754_Height = {Text = "？"},
-  AwakerConfig_78754_Name = {
-    Text = "本源沉睡之主"
-  },
-  AwakerConfig_78754_Painter = {
-    Text = "巴拉巴拉"
-  },
-  AwakerConfig_78754_Title = {
-    Text = "本源沉睡之主"
-  },
-  AwakerConfig_78754_VoiceActor = {Text = "真瑠奈"},
-  AwakerConfig_78754_Weight = {Text = "？"},
   AwakerConfig_78840_Age = {Text = "？"},
   AwakerConfig_78840_Characteristic = {
     Text = "检索卡牌    多次伤害"
@@ -1716,27 +1754,6 @@ local Text_AwakerConfig = readonly({
     Text = "长谷川育美"
   },
   AwakerConfig_94450_Weight = {Text = "99lbs"},
-  AwakerConfig_94451_Age = {Text = "5月5日"},
-  AwakerConfig_94451_AwakerIntroduction = {
-    Text = "·曾是含恨而死的骑士，如今体内仍翻涌着不受控的黑色淤泥，为新寻得的、值得守护之物而战。\n·随「暗涌」不断积攒，伤害越发可观，自身承受的负担也愈重；关键时刻会将「暗涌」尽数化作守护之力。\n·本次关卡中，将携带等级 50 级，技能等级5，启灵3的负誓·奥吉尔出战，回合开始时抽 3 张牌、获得 3 点算力，所有唤醒体获得 20 狂气。"
-  },
-  AwakerConfig_94451_Gender = {Text = "男"},
-  AwakerConfig_94451_Gi = {Text = "22"},
-  AwakerConfig_94451_Height = {Text = "4'8\""},
-  AwakerConfig_94451_Introduction = {
-    Text = "曾失去所有的骑士，当一切的罪都被背负，他重新立下守护的誓言。"
-  },
-  AwakerConfig_94451_Name = {
-    Text = "负誓·奥吉尔"
-  },
-  AwakerConfig_94451_Painter = {
-    Text = "巴拉巴拉"
-  },
-  AwakerConfig_94451_Title = {
-    Text = "本源·奥吉尔"
-  },
-  AwakerConfig_94451_VoiceActor = {Text = "真瑠奈"},
-  AwakerConfig_94451_Weight = {Text = "72lbs"},
   AwakerConfig_95786_Age = {Text = "11月20日"},
   AwakerConfig_95786_AwakerIntroduction = {
     Text = "·优雅的食者，为痛苦挣扎的灵魂带来命定之死的解脱。\n·尽情地享用亡者的残骸吧，食物的养分将化为你磅礴的生命与无穷的能量！\n·本次关卡中，将携带等级 50 级，技能等级5，启灵3的杜勒赛因出战，本场战斗中杜勒赛因造成的伤害必定暴击。"

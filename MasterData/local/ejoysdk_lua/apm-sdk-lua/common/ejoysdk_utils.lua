@@ -13,8 +13,7 @@ local LOGGER = "apm_ejoysdkutils"
 function M.has_upgrade_log_file_native()
   if type(E.is_log_file_support) == "function" then
     E.LOG.debug(LOGGER, "E.is_log_file_support:" .. tostring(E.is_log_file_support()))
-    do return end
-    return E.is_log_file_support, LOGGER, "E.is_log_file_support:" .. tostring(E.is_log_file_support()), tostring(E.is_log_file_support()), E.is_log_file_support()
+    return E.is_log_file_support()
   end
   local os = E.Sysinfo.os() or ""
   return ("android" == os or "ios" == os) and _ejoysdk_lua_cjson ~= nil
@@ -220,12 +219,9 @@ local is_windows_os = M.is_windows_os()
 function M.upload_file_to_apus(url, params, file_full_path, opts, cb)
   local function upload_file_to_apus_fn()
     if is_windows_os then
-      do return upload_file_to_apus_for_windows, url, params, file_full_path, opts end
-      
-      return upload_file_to_apus_for_windows, url, params, file_full_path, opts, cb
+      return upload_file_to_apus_for_windows(url, params, file_full_path, opts, cb)
     else
-      do return upload_file_to_apus, url, params, file_full_path, opts end
-      return upload_file_to_apus, url, params, file_full_path, opts, cb
+      return upload_file_to_apus(url, params, file_full_path, opts, cb)
     end
   end
   

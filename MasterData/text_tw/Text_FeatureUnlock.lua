@@ -36,10 +36,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」星辰篇第4章 ·困難"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "完成 「調查行動」星辰篇第3章 · 困難 及第4章·普通 後解鎖"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「樂園」·困難難度已開啟>"
+    Text = "完成 「調查行動」星辰篇第3章·普通 後解鎖"
   },
   FeatureUnlock_120989_LockTip = {
     Text = "暫未開放"
@@ -82,10 +79,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」星辰篇第5章 ·困難"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "完成 「調查行動」星辰篇第4章 · 困難 及第5章·普通 後解鎖"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「織命劇場」·困難難度已開啟>"
+    Text = "完成 「調查行動」星辰篇第4章·普通 後解鎖"
   },
   FeatureUnlock_128099_FeatureName = {
     Text = "記憶迴廊"
@@ -181,22 +175,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」星辰篇第6章 ·困難"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "完成 「調查行動」星辰篇第5章 · 困難 及第6章·普通 後解鎖"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「山宴」·困難難度已開啟>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "完成 「五日談」·普通 後解鎖"
-  },
-  FeatureUnlock_147084_LockTip = {
-    Text = "暫未開放"
-  },
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse:完成 「調查行動」1-2·普通 後解鎖>"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "本源奧吉爾活動"
+    Text = "完成 「調查行動」星辰篇第5章·普通 後解鎖"
   },
   FeatureUnlock_147392_LockTip = {
     Text = "<Posse:完成 「調查行動」1-2·普通 後解鎖>"
@@ -227,6 +206,48 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_148488_UnlockDesc = {
     Text = "<FeatureUnlockTitle:密契結合已開啟>\n\n<FeatureUnlockDesc:彌薩格在古典文籍中解讀出了將密契刻畫於靈核中的結合術式，能夠大幅提升密契的增幅效果。請試試吧。\n將密契與喚醒體結合，獲得主屬性額外加成。>"
+  },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "負誓·奧吉爾活動"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "完成 「五日談」·普通 後解鎖"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse:完成 「調查行動」1-2·普通 後解鎖>"
+  },
+  FeatureUnlock_148883_LockTip = {
+    Text = "暫未開放"
+  },
+  FeatureUnlock_151449_FeatureName = {
+    Text = "「調查行動」星辰篇第7章"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "完成 「調查行動」星辰篇第6章·普通 後解鎖"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:調查行動「星辰正位之刻·臨時文本」已開啟>\n\n<FeatureUnlockDesc:臨時文本>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "「調查行動」星辰篇第7章 ·困難"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "完成 「調查行動」星辰篇第6章·普通 後解鎖"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "薇薇安活動"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse:完成 「調查行動」1-2·普通 後解鎖>"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "太歲活動"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse:完成 「調查行動」1-2·普通 後解鎖>"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "神王·圖魯活動"
   },
   FeatureUnlock_16955_LockTip = {
     Text = "完成 「調查行動」2-15·普通 後解鎖"
@@ -488,10 +509,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」第4章 ·困難"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "完成 「調查行動」第3章·困難 及第4章·普通 後解鎖"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「於無聲處」·困難難度已開啟>"
+    Text = "完成 「調查行動」第3章·普通 後解鎖"
   },
   FeatureUnlock_17004_LockTip = {
     Text = "調查等級 20 級 解鎖"
@@ -603,10 +621,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」第2章 ·困難"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "完成 「調查行動」1-8·困難 後解鎖"
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「以蠟像之名」·困難難度已開啟>"
+    Text = "完成 「調查行動」第1章·普通 後解鎖"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "調查等級 35 級 解鎖"
@@ -664,10 +679,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」第5章 ·困難"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "完成 「調查行動」第4章·困難 及第5章·普通 後解鎖"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「風暴之眼」·困難難度已開啟>"
+    Text = "完成 「調查行動」第4章·普通 後解鎖"
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "聖胎之詠"
@@ -707,10 +719,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」第3章 ·困難"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "完成 「調查行動」3-5·普通 及 第2章·困難 後解鎖"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「謹防惡犬」·困難難度已開啟>"
+    Text = "完成 「調查行動」第2章·普通 後解鎖"
   },
   FeatureUnlock_17045_FeatureName = {
     Text = "命輪分解"
@@ -847,9 +856,6 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17068_FeatureName = {
     Text = "「調查行動」第1章 ·困難"
   },
-  FeatureUnlock_17068_LockTip = {
-    Text = "完成 「調查行動」3-5·普通 後解鎖"
-  },
   FeatureUnlock_17069_FeatureName = {
     Text = "「調查行動」·困難"
   },
@@ -863,10 +869,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」第6章 ·困難"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "完成 「調查行動」第5章·困難 及第6章·普通 後解鎖"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「倒錯的群星」·困難難度已開啟>"
+    Text = "完成 「調查行動」第5章·普通 後解鎖"
   },
   FeatureUnlock_17071_LockTip = {
     Text = "完成 「調查行動」第5章·普通 後解鎖"
@@ -1124,10 +1127,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」第7章 ·困難"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "完成 「調查行動」第6章·困難 及第7章·普通 後解鎖"
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「欲河」·困難難度已開啟>"
+    Text = "完成 「調查行動」第6章·普通 後解鎖"
   },
   FeatureUnlock_48922_FeatureName = {
     Text = "「調查行動」第7章 ·癲狂"
@@ -1351,19 +1351,13 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」終章 ·困難"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "完成 「調查行動」第8章·困難 及第9章·普通 後解鎖"
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「長夢盡時」·困難難度已開啟>"
+    Text = "完成 「調查行動」第8章·普通 後解鎖"
   },
   FeatureUnlock_58911_FeatureName = {
     Text = "「調查行動」第8章 ·困難"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "完成 「調查行動」第7章·困難 及第8章·普通 後解鎖"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「終末交響曲」·困難難度已開啟>"
+    Text = "完成 「調查行動」第7章·普通 後解鎖"
   },
   FeatureUnlock_58912_FeatureName = {
     Text = "「調查行動」第8章 ·癲狂"
@@ -1400,9 +1394,6 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_68887_FeatureName = {
     Text = "克萊門汀活動"
-  },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "本源圖魯活動"
   },
   FeatureUnlock_68889_FeatureName = {
     Text = "圖魯活動"
@@ -1448,10 +1439,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」星辰篇第1章 ·困難"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "完成 「調查行動」星辰篇第1章·普通 後解鎖"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「重臨霧都」·困難難度已開啟>"
+    Text = "完成 「調查行動」第9章·普通 後解鎖"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "墨菲復刻活動"
@@ -1506,10 +1494,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」星辰篇第2章 ·困難"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "完成 「調查行動」星辰篇第1章 · 困難 及第2章·普通 後解鎖"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「蛻變」·困難難度已開啟>"
+    Text = "完成 「調查行動」星辰篇第1章·普通 後解鎖"
   },
   FeatureUnlock_80318_FeatureName = {
     Text = "「調查行動」星辰篇第2章"
@@ -1563,10 +1548,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調查行動」星辰篇第3章 ·困難"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "完成 「調查行動」星辰篇第2章 · 困難 及第3章·普通 後解鎖"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調查行動「饜饗」·困難難度已開啟>"
+    Text = "完成 「調查行動」星辰篇第2章·普通 後解鎖"
   },
   FeatureUnlock_91238_LockTip = {
     Text = "<Posse:完成 「調查行動」1-2·普通 後解鎖>"

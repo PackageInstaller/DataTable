@@ -172,8 +172,7 @@ function SummonCategorySelectDataUtils.IsItemInCategory(poolId, slot, itemTid)
     return false
   end
   local list = SummonCategorySelectDataUtils.GetCategoryItemTidList(poolId, slot)
-  do return table.contains, list end
-  return table.contains, list, itemTid
+  return table.contains(list, itemTid)
 end
 
 function SummonCategorySelectDataUtils.GetRecommendWeaponItemTid(awakerItemTid)
@@ -184,8 +183,7 @@ function SummonCategorySelectDataUtils.GetRecommendWeaponItemTid(awakerItemTid)
   if not awakerTid then
     return nil
   end
-  do return AwakerCfgUtils.GetFirstRecommendWeapon end
-  return AwakerCfgUtils.GetFirstRecommendWeapon, awakerTid
+  return AwakerCfgUtils.GetFirstRecommendWeapon(awakerTid)
 end
 
 function SummonCategorySelectDataUtils.GetConflictSlot(poolId, itemTid, draftSlotMap, ignoreSlot)
@@ -216,8 +214,7 @@ function SummonCategorySelectDataUtils.GetSelectTypeTextKey(poolId, slot)
   if not poolId or not slot then
     return nil
   end
-  do return SummonCategorySelectDataUtils.GetConstKey, poolId end
-  return SummonCategorySelectDataUtils.GetConstKey, poolId, "SelectType_" .. slot, slot
+  return SummonCategorySelectDataUtils.GetConstKey(poolId, "SelectType_" .. slot)
 end
 
 function SummonCategorySelectDataUtils.GetSelectTypeText(poolId, slot)
@@ -225,8 +222,7 @@ function SummonCategorySelectDataUtils.GetSelectTypeText(poolId, slot)
   if not typeKey then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, typeKey
+  return LT.Text(typeKey)
 end
 
 function SummonCategorySelectDataUtils.IsValidImagePath(path)
@@ -276,8 +272,7 @@ function SummonCategorySelectDataUtils.GetConflictTips(poolId, itemTid, draftSlo
     return nil
   end
   local tipsKey = SummonCategorySelectDataUtils.GetConstKey(poolId, "SelectedTips") or "SummonType_17SelectedTips"
-  do return LT.Textf, tipsKey, SummonCategorySelectDataUtils.GetSelectTypeText(poolId, conflictSlot) end
-  return LT.Textf, tipsKey, SummonCategorySelectDataUtils.GetSelectTypeText(poolId, conflictSlot)
+  return LT.Textf(tipsKey, SummonCategorySelectDataUtils.GetSelectTypeText(poolId, conflictSlot))
 end
 
 function SummonCategorySelectDataUtils.GetFirstEmptySlot(poolId, draftSlotMap)
@@ -622,8 +617,7 @@ function SummonCategorySelectDataUtils.IsInConfirmedDropList(poolId, itemTid)
     return true
   end
   local weaponItemTidList = SummonCategorySelectDataUtils.GetConfirmedWeaponItemTidList(poolId)
-  do return table.contains, weaponItemTidList end
-  return table.contains, weaponItemTidList, itemTid
+  return table.contains(weaponItemTidList, itemTid)
 end
 
 function SummonCategorySelectDataUtils.DumpDebugInfo(poolId)

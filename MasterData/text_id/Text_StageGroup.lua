@@ -307,10 +307,10 @@ Lampu-lampu mulai menyala, di sekelilingnya sunyi senyap.
     Text = "Panggung Boneka"
   },
   StageGroup_129175_Name = {
-    Text = "Kereta Kegembiraan Berkecepatan Tinggi"
+    Text = "Kereta Khusus Kesenangan yang Melaju Kencang"
   },
   StageGroup_129175_TypeText = {
-    Text = "Kereta Kegembiraan Berkecepatan Tinggi"
+    Text = "Kereta Khusus Kesenangan yang Melaju Kencang"
   },
   StageGroup_129506_Desc = {
     Text = [[
@@ -706,93 +706,6 @@ Hingga dia datang ke hadapan-Nya.]]
   StageGroup_146257_TypeText = {
     Text = "Penyelidikan"
   },
-  StageGroup_146787_Desc = {
-    Text = [[
-Generasi yang telah berlalu, tak seorang pun mengingatnya, generasi yang akan datang pun tak akan diingat oleh mereka yang hidup setelahnya.
-Keteguhan pada yang telah pergi bagaikan mengejar angin, maka aku membenci kehidupan.]]
-  },
-  StageGroup_146787_Name = {
-    Text = "Kisah Lima Hari"
-  },
-  StageGroup_146787_TypeText = {
-    Text = "Yang berkelana"
-  },
-  StageGroup_146788_Name = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146788_TypeText = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146789_Name = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146789_TypeText = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146790_Name = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146790_TypeText = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146791_Name = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146791_TypeText = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146792_Desc = {
-    Text = [[
-Generasi yang telah berlalu, tak seorang pun mengingatnya, generasi yang akan datang pun tak akan diingat oleh mereka yang hidup setelahnya.
-Keteguhan pada yang telah pergi bagaikan mengejar angin, maka aku membenci kehidupan.]]
-  },
-  StageGroup_146792_Name = {
-    Text = "Kisah Lima Hari"
-  },
-  StageGroup_146792_TypeText = {
-    Text = "Yang berkelana"
-  },
-  StageGroup_146793_Name = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146793_TypeText = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146794_Name = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146794_TypeText = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146795_Desc = {
-    Text = [[
-Generasi yang telah berlalu, tak seorang pun mengingatnya, generasi yang akan datang pun tak akan diingat oleh mereka yang hidup setelahnya.
-Keteguhan pada yang telah pergi bagaikan mengejar angin, maka aku membenci kehidupan.]]
-  },
-  StageGroup_146795_Name = {
-    Text = "Kisah Lima Hari"
-  },
-  StageGroup_146795_TypeText = {
-    Text = "Yang berkelana"
-  },
-  StageGroup_146796_Name = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146796_TypeText = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146797_Name = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146797_TypeText = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146798_Name = {
-    Text = "Teks sementara"
-  },
-  StageGroup_146798_TypeText = {
-    Text = "Teks sementara"
-  },
   StageGroup_147362_Name = {
     Text = "Teks sementara"
   },
@@ -863,10 +776,204 @@ Keteguhan pada yang telah pergi bagaikan mengejar angin, maka aku membenci kehid
     Text = "Yang berkelana"
   },
   StageGroup_147780_Name = {
-    Text = "Kereta Kegembiraan Berkecepatan Tinggi"
+    Text = "Kereta Khusus Kesenangan yang Melaju Kencang"
   },
   StageGroup_147780_TypeText = {
-    Text = "Kereta Kegembiraan Berkecepatan Tinggi"
+    Text = "Kereta Khusus Kesenangan yang Melaju Kencang"
+  },
+  StageGroup_148848_Name = {
+    Text = "Kursi Berbahaya"
+  },
+  StageGroup_148848_TypeText = {
+    Text = "Perjalanan Pencarian Cawan Suci"
+  },
+  StageGroup_148849_Name = {
+    Text = "Ziarah Menuju Dendam"
+  },
+  StageGroup_148849_TypeText = {
+    Text = "Perjalanan Pencarian Cawan Suci"
+  },
+  StageGroup_148850_Name = {
+    Text = "Ksatria Tak Berwujud"
+  },
+  StageGroup_148850_TypeText = {
+    Text = "Perjalanan Pencarian Cawan Suci"
+  },
+  StageGroup_148851_Desc = {
+    Text = [[
+Generasi yang telah berlalu, tak seorang pun mengingatnya, generasi yang akan datang pun tak akan diingat oleh mereka yang hidup setelahnya.
+Keteguhan pada yang telah pergi bagaikan mengejar angin, maka aku membenci kehidupan.]]
+  },
+  StageGroup_148851_Name = {
+    Text = "Kisah Lima Hari"
+  },
+  StageGroup_148851_TypeText = {
+    Text = "Yang berkelana"
+  },
+  StageGroup_148852_Name = {
+    Text = "Ujung Tanah Tandus"
+  },
+  StageGroup_148852_TypeText = {
+    Text = "Perjalanan Pencarian Cawan Suci"
+  },
+  StageGroup_148853_Name = {
+    Text = "Janji yang Tak Terpenuhi"
+  },
+  StageGroup_148853_TypeText = {
+    Text = "Perjalanan Pencarian Cawan Suci"
+  },
+  StageGroup_148854_Name = {
+    Text = "Kembali ke Cahaya"
+  },
+  StageGroup_148854_TypeText = {
+    Text = "Perjalanan Pencarian Cawan Suci"
+  },
+  StageGroup_148855_Desc = {
+    Text = [[
+Generasi yang telah berlalu, tak seorang pun mengingatnya, generasi yang akan datang pun tak akan diingat oleh mereka yang hidup setelahnya.
+Keteguhan pada yang telah pergi bagaikan mengejar angin, maka aku membenci kehidupan.]]
+  },
+  StageGroup_148855_Name = {
+    Text = "Kisah Lima Hari"
+  },
+  StageGroup_148855_TypeText = {
+    Text = "Yang berkelana"
+  },
+  StageGroup_148856_Name = {
+    Text = "Tulang Belulang Sisa Perang"
+  },
+  StageGroup_148856_TypeText = {
+    Text = "Perjalanan Pencarian Cawan Suci"
+  },
+  StageGroup_148857_Desc = {
+    Text = [[
+Generasi yang telah berlalu, tak seorang pun mengingatnya, generasi yang akan datang pun tak akan diingat oleh mereka yang hidup setelahnya.
+Keteguhan pada yang telah pergi bagaikan mengejar angin, maka aku membenci kehidupan.]]
+  },
+  StageGroup_148857_Name = {
+    Text = "Kisah Lima Hari"
+  },
+  StageGroup_148857_TypeText = {
+    Text = "Yang berkelana"
+  },
+  StageGroup_148858_Name = {
+    Text = "Menara Gelap"
+  },
+  StageGroup_148858_TypeText = {
+    Text = "Perjalanan Pencarian Cawan Suci"
+  },
+  StageGroup_148859_Name = {
+    Text = "Godaan Bayangan Siluman"
+  },
+  StageGroup_148859_TypeText = {
+    Text = "Perjalanan Pencarian Cawan Suci"
+  },
+  StageGroup_151447_Desc = {
+    Text = "Teks sementara"
+  },
+  StageGroup_151447_Name = {
+    Text = "Teks sementara"
+  },
+  StageGroup_151447_TypeText = {
+    Text = "Penyelidikan Keras"
+  },
+  StageGroup_151448_Desc = {
+    Text = "Teks sementara"
+  },
+  StageGroup_151448_Name = {
+    Text = "Teks sementara"
+  },
+  StageGroup_151448_TypeText = {
+    Text = "Penyelidikan"
+  },
+  StageGroup_151834_Name = {
+    Text = "Fajar Telah Tiba"
+  },
+  StageGroup_151834_TypeText = {
+    Text = "Malam Misteri Pembunuhan"
+  },
+  StageGroup_151835_Name = {
+    Text = "Sang Penyihir"
+  },
+  StageGroup_151835_TypeText = {
+    Text = "Malam Misteri Pembunuhan"
+  },
+  StageGroup_151836_Name = {
+    Text = "Sang Pemburu"
+  },
+  StageGroup_151836_TypeText = {
+    Text = "Malam Misteri Pembunuhan"
+  },
+  StageGroup_151837_Desc = {
+    Text = "Kita semua tahu bagaimana akhir kisah ini. Mari kita mulai lagi dari awal.\\nDahulu kala, seekor burung kukuk membuka mata di sarang burung gereja."
+  },
+  StageGroup_151837_Name = {
+    Text = "Catatan Harian Tuan Putri"
+  },
+  StageGroup_151837_TypeText = {
+    Text = "Yang berkelana"
+  },
+  StageGroup_151838_Name = {
+    Text = "Para Pembunuh"
+  },
+  StageGroup_151838_TypeText = {
+    Text = "Malam Misteri Pembunuhan"
+  },
+  StageGroup_151839_Name = {Text = "Ramalan"},
+  StageGroup_151839_TypeText = {
+    Text = "Malam Misteri Pembunuhan"
+  },
+  StageGroup_151840_Name = {Text = "Penjaga"},
+  StageGroup_151840_TypeText = {
+    Text = "Malam Misteri Pembunuhan"
+  },
+  StageGroup_151841_Name = {
+    Text = "Malam Tiba, Mata Terpejam"
+  },
+  StageGroup_151841_TypeText = {
+    Text = "Malam Misteri Pembunuhan"
+  },
+  StageGroup_152734_Name = {
+    Text = "Teks sementara"
+  },
+  StageGroup_152734_TypeText = {
+    Text = "Teks sementara"
+  },
+  StageGroup_152735_Name = {
+    Text = "Teks sementara"
+  },
+  StageGroup_152735_TypeText = {
+    Text = "Teks sementara"
+  },
+  StageGroup_153806_Name = {
+    Text = "Teks sementara"
+  },
+  StageGroup_153806_TypeText = {
+    Text = "Teks sementara"
+  },
+  StageGroup_153807_Name = {
+    Text = "Teks sementara"
+  },
+  StageGroup_153807_TypeText = {
+    Text = "Teks sementara"
+  },
+  StageGroup_153808_Name = {
+    Text = "Teks sementara"
+  },
+  StageGroup_153808_TypeText = {
+    Text = "Teks sementara"
+  },
+  StageGroup_153809_Name = {
+    Text = "Teks sementara"
+  },
+  StageGroup_153809_TypeText = {
+    Text = "Teks sementara"
+  },
+  StageGroup_153810_Name = {
+    Text = "Teks sementara"
+  },
+  StageGroup_153810_TypeText = {
+    Text = "Teks sementara"
   },
   StageGroup_15868_Desc = {
     Text = "Sosok pujaan yang telah luluh lantak itu menatap pemujanya.\nDia menatap mereka bertahan hidup, berkelahi dengan sesamanya, berjuang—dan kemudian, melupakan segalanya.\nSang pujaan sungguh meratapi (orang-orang) itu..."
@@ -926,8 +1033,8 @@ Mereka seperti penyihir yang sulit dipahami, melanglang di celah-celah waktu dan
   },
   StageGroup_15873_Desc = {
     Text = [[
-Londinium terkenal dengan peradaban industri yang gemilang, serta kabut tebal berwarna abu-abu timah yang menyelimuti wilayah perkotaan. 
- Kabut tersebut ada di mana-mana, dan bagi para pejalan kaki, kabut lebih terasa seperti ketidaknyamanan yang kebetulan dan tanpa makna.]]
+Londinium terkenal dengan peradaban industrinya yang gemilang, serta kabut tebal kelabu timah yang menyelimuti perkotaan.
+Kabut ada di mana-mana, dan bagi orang-orang yang melintas, ini lebih terasa seperti ketidaknyamanan yang kebetulan dan tak berarti.]]
   },
   StageGroup_15873_Name = {
     Text = "Kota Kabut Aneh"
@@ -5807,7 +5914,7 @@ Di hadapan kengerian dan ketidakpahaman yang jauh melampaui, manusia, akhirnya k
     Text = "Arus Laut yang Berubah"
   },
   StageGroup_81765_Name = {
-    Text = "Tatapan Suci"
+    Text = "Tatapan Ikon Suci"
   },
   StageGroup_81765_TypeText = {
     Text = "Arus Laut yang Berubah"
@@ -5843,241 +5950,241 @@ Di hadapan kengerian dan ketidakpahaman yang jauh melampaui, manusia, akhirnya k
     Text = "Arus Laut yang Berubah"
   },
   StageGroup_83339_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83339_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83340_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83340_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83341_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83341_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83342_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83342_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83343_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83343_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83344_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83344_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83345_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83345_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83346_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83346_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83347_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83347_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83348_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83348_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83349_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83349_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83350_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83350_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83351_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83351_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83352_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83352_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83353_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83353_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83354_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83354_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83355_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83355_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83356_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83356_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83357_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83357_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83358_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83358_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83359_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83359_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83360_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83360_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83361_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83361_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83362_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83362_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83363_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83363_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83364_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83364_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83365_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83365_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83366_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83366_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83367_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83367_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83368_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83368_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83369_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83369_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83370_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83370_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83371_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83371_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83372_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83372_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83373_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83373_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83374_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83374_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83375_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83375_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83376_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83376_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83377_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83377_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83378_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83378_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
@@ -6203,661 +6310,661 @@ Di hadapan kengerian dan ketidakpahaman yang jauh melampaui, manusia, akhirnya k
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83399_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83399_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83400_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83400_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83401_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83401_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83402_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83402_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83403_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83403_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83404_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83404_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83405_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83405_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83406_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83406_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83407_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83407_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83408_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83408_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83409_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83409_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83410_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83410_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83411_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83411_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83412_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83412_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83413_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83413_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83414_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83414_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83415_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83415_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83416_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83416_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83417_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83417_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83418_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83418_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83419_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83419_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83420_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83420_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83421_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83421_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83422_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83422_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83423_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83423_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83424_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83424_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83425_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83425_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83426_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83426_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83427_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83427_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83428_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83428_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83429_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83429_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83430_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83430_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83431_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83431_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83432_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83432_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83433_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83433_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83434_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83434_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83435_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83435_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83436_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83436_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83437_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83437_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83438_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83438_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83439_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83439_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83440_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83440_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83441_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83441_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83442_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83442_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83443_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83443_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83444_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83444_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83445_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83445_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83446_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83446_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83447_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83447_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83448_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83448_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83449_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83449_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83450_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83450_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83451_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83451_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83452_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83452_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83453_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83453_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83454_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83454_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83455_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83455_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83456_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83456_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83457_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83457_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83458_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83458_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83459_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83459_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83460_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83460_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83461_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83461_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83462_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83462_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83463_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83463_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83464_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83464_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83465_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83465_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83466_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83466_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83467_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83467_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83468_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83468_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83469_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83469_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83470_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83470_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83471_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83471_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83472_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83472_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83473_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83473_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83474_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83474_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83475_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83475_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83476_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83476_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83477_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83477_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83478_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83478_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83479_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83479_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83480_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83480_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83481_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83481_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83482_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83482_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83483_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83483_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83484_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83484_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83485_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83485_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83486_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83486_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83487_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83487_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83488_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83488_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83489_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83489_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83490_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83490_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83491_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83491_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83492_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83492_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83493_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83493_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83494_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83494_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83495_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83495_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83496_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83496_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83497_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83497_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83498_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83498_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83499_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83499_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83500_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83500_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83501_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83501_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83502_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83502_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83503_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83503_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83504_Name = {
-    Text = "Gelombang 4"
+    Text = "Zona Terlarang 4"
   },
   StageGroup_83504_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83505_Name = {
-    Text = "Gelombang 5"
+    Text = "Zona Terlarang 5"
   },
   StageGroup_83505_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83506_Name = {
-    Text = "Gelombang 1"
+    Text = "Zona Terlarang 1"
   },
   StageGroup_83506_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83507_Name = {
-    Text = "Gelombang 2"
+    Text = "Zona Terlarang 2"
   },
   StageGroup_83507_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
   },
   StageGroup_83508_Name = {
-    Text = "Gelombang 3"
+    Text = "Zona Terlarang 3"
   },
   StageGroup_83508_TypeText = {
     Text = "Konfigurasi Tim - Kawasan Kontaminasi Disolusi"
@@ -7044,31 +7151,31 @@ Penguasa ledakan lahir dari kematian, di mana dunianya yang dulu dimakamkan.]]
     Text = "Inspirasih yang terinfeksi"
   },
   StageGroup_96828_TypeText = {
-    Text = "Teks sementara"
+    Text = "Gulungan Dunia Lain"
   },
   StageGroup_96829_Name = {
     Text = "Rekaman Kemeriahan"
   },
   StageGroup_96829_TypeText = {
-    Text = "Teks sementara"
+    Text = "Gulungan Dunia Lain"
   },
   StageGroup_96830_Name = {
     Text = "Tumpukan mimpi"
   },
   StageGroup_96830_TypeText = {
-    Text = "Teks sementara"
+    Text = "Gulungan Dunia Lain"
   },
   StageGroup_96832_Name = {
     Text = "Jiwa garis merajalela"
   },
   StageGroup_96832_TypeText = {
-    Text = "Teks sementara"
+    Text = "Gulungan Dunia Lain"
   },
   StageGroup_96833_Name = {
     Text = "Tarian Kambing Emas"
   },
   StageGroup_96833_TypeText = {
-    Text = "Teks sementara"
+    Text = "Gulungan Dunia Lain"
   },
   StageGroup_96834_Desc = {
     Text = "Garis-garis yang gelisah, komposisi yang kacau, warna-warna yang mengerikan, citra yang gila……\nDi dalam lukisan atau di luar lukisan? Nyata atau ilusi? Tidak ada yang benar-benar ingin tahu jawabannya.\nYang diinginkan binatang hanyalah sebuah perayaan."
@@ -7083,13 +7190,13 @@ Penguasa ledakan lahir dari kematian, di mana dunianya yang dulu dimakamkan.]]
     Text = "Perubahan Neraka"
   },
   StageGroup_96836_TypeText = {
-    Text = "Teks sementara"
+    Text = "Gulungan Dunia Lain"
   },
   StageGroup_96837_Name = {
     Text = "Persebaran warna merah darah"
   },
   StageGroup_96837_TypeText = {
-    Text = "Teks sementara"
+    Text = "Gulungan Dunia Lain"
   },
   StageGroup_97664_Name = {
     Text = "Hari Pertama"

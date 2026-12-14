@@ -106,12 +106,18 @@ local Text_CommonID = readonly({
   },
   CommonID_Card_Fraud_Desc = {Text = "Penipuan"},
   CommonID_Card_Imagery_Desc = {Text = "Bayangan"},
+  CommonID_Card_Inscription_Desc = {
+    Text = "Kartu Prasasti"
+  },
   CommonID_Card_KeeperSkill_Desc = {Text = "Kartu Geng"},
   CommonID_Card_Potion_Desc = {
     Text = "Kartu Ramuan"
   },
   CommonID_Card_Skill_Desc = {
     Text = "Kartu keterampilan"
+  },
+  CommonID_Card_StarSign_Desc = {
+    Text = "Kartu Zodiak"
   },
   CommonID_Card_State_Desc = {
     Text = "Kartu negara"
@@ -438,6 +444,7 @@ local Text_CommonID = readonly({
     Text = "Kembalikan sumber daya yang lelah"
   },
   CommonID_MessagePush_Desc = {Text = "Notifikasi"},
+  CommonID_Message_Desc = {Text = "Pesan"},
   CommonID_Middle_Desc = {Text = "Cina"},
   CommonID_Modify_Desc = {
     Text = "Ketuk untuk mengubah"
@@ -534,6 +541,12 @@ local Text_CommonID = readonly({
   },
   CommonID_StageDropAdd_Desc = {
     Text = "Salinan meningkatkan hasil produksi"
+  },
+  CommonID_StageGroupAllClear_Desc = {
+    Text = [[
+Syarat penyelesaian misi: Menyelesaikan Tingkat dalam rentang tertentu pada bab yang ditentukan. Jika tidak ada Tingkat yang ditentukan, berarti seluruh grup Tingkat telah diselesaikan
+Parameter 1: ID grup Tingkat
+Parameter 2: Tingkat.Sequence]]
   },
   CommonID_Switch_Desc = {Text = "Sakelar"},
   CommonID_System_Desc = {Text = "Sistem"},

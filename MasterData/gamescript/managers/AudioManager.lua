@@ -82,8 +82,7 @@ function AudioManager:GetEventLength(evtName)
   if not self.wwiseManager then
     return 0
   end
-  do return self.wwiseManager.GetEventLength, self.wwiseManager end
-  return self.wwiseManager.GetEventLength, self.wwiseManager, evtName
+  return self.wwiseManager:GetEventLength(evtName)
 end
 
 function AudioManager:SetSoundVolume()
@@ -334,8 +333,7 @@ function AudioManager:OnDestroy()
 end
 
 function AudioManager:GetDefaultListener()
-  do return self.wwiseManager.GetDefaultListener end
-  return self.wwiseManager.GetDefaultListener, self.wwiseManager
+  return self.wwiseManager:GetDefaultListener()
 end
 
 function AudioManager:SetListenerOffsetPosition(x, y, z)

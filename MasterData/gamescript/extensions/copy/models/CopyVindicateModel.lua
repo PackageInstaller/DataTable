@@ -44,8 +44,7 @@ end
 
 function CopyVindicateModel:GetUnlockItems()
   local stageCfg = CopyDataUtils.GetStageConfig(self.selectStageTid)
-  do return table.keys end
-  return table.keys, stageCfg and stageCfg.OpenItem or {}
+  return table.keys(stageCfg and stageCfg.OpenItem or {})
 end
 
 function CopyVindicateModel:SortStageList(stageList)

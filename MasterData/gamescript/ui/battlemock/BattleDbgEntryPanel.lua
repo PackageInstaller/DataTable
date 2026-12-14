@@ -459,8 +459,7 @@ function BattleDbgEntryPanel:GetId(owner, splitStr)
   for i, v in ipairs(arr) do
     arr[i] = tonumber(v) or v
   end
-  do return table.unpack end
-  return table.unpack, arr, ipairs(arr)
+  return table.unpack(arr)
 end
 
 function BattleDbgEntryPanel:Close()

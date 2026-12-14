@@ -8,26 +8,22 @@ function AwakerLevelLimitIncreaseComp:ctor(uiNode, model)
 end
 
 function AwakerLevelLimitIncreaseComp:OnBind(binder)
-  binder:BindComponent(CommonCurrencyGroupItem(self.ui.Group_Coin, {GOLD_TID}))
+  binder:BindComponent(CommonCurrencyGroupItem(self.ui.Group_Coin, {GOLD_TID}, nil, nil, nil, "trade"))
   binder:BindToText(self.ui.Text_CurrentLv, function()
     local strFmt = "Lv.{s1}/{s2}"
     local awakerLevel = AwakerDataUtils.GetAwakerLevel(self.awakerModel.selectAwakerId)
-    do return LT.Textf, strFmt, awakerLevel end
-    return LT.Textf, strFmt, awakerLevel, awakerLevel
+    return LT.Textf(strFmt, awakerLevel, awakerLevel)
   end)
   binder:BindToText(self.ui.Text_NewLv, function()
     local strFmt = "{s1}/"
     local awakerLevel = AwakerDataUtils.GetAwakerLevel(self.awakerModel.selectAwakerId)
-    do return LT.Textf, strFmt end
-    return LT.Textf, strFmt, awakerLevel
+    return LT.Textf(strFmt, awakerLevel)
   end)
   binder:BindToText(self.ui.Text_NextLvMax, function()
-    do return AwakerDataUtils.GetAwakerNextMaxLevelWithLimitIncrease end
-    return AwakerDataUtils.GetAwakerNextMaxLevelWithLimitIncrease, self.awakerModel.selectAwakerId
+    return AwakerDataUtils.GetAwakerNextMaxLevelWithLimitIncrease(self.awakerModel.selectAwakerId)
   end)
   binder:BindToText(self.ui.Text_Need, function()
-    do return AwakerDataUtils.GetGoldCostNum end
-    return AwakerDataUtils.GetGoldCostNum, self.awakerModel.selectAwakerId
+    return AwakerDataUtils.GetGoldCostNum(self.awakerModel.selectAwakerId)
   end)
   binder:BindToTextColorOld(self.ui.Text_Need, function()
     local haveNum = ItemDataUtils.GetItemNum(GOLD_TID)
@@ -85,8 +81,9 @@ function AwakerLevelLimitIncreaseComp:OnBind(binder)
     end
     Alert.ShowWithParams(20133, {awakerName}, nil, function()
       AwakerDataUtils.ReqOnIncreaseLimitLevel(self.awakerModel.selectAwakerId, function()
-        UIManager.Instance:Reopen(Urls.AwakerLevelLimitIncreaseTip, self.awakerModel.selectAwakerId)
-        self.awakerModel:SetAwakerPage(CommonDefine.AwakerPage.Detail)
+        UIManager.Instance:Reopen(Urls.AwakerLevelLimitIncreaseTip, self.awakerModel.selectAwakerId, function()
+          self.awakerModel:SetAwakerPage(CommonDefine.AwakerPage.Detail)
+        end)
       end)
     end)
   end, function()
@@ -96,11 +93,9 @@ function AwakerLevelLimitIncreaseComp:OnBind(binder)
     return CommonDefine.BtnType.High
   end, function()
     if AwakerDataUtils.CheckCostItemEnough(self.awakerModel.selectAwakerId, false, true) or not ItemAlchemyUtils.OpenUpgradeViewWithItemFlatList(AwakerDataUtils.GetAwakerLimitIncreaseRequireItem(self.awakerModel.selectAwakerId), true) then
-      do return LT.Text end
-      return LT.Text, "SpiritualDeepen", true, true
+      return LT.Text("SpiritualDeepen")
     else
-      do return LT.Text end
-      return LT.Text, "AwakerUpgradeMaterialCompose", true, true
+      return LT.Text("AwakerUpgradeMaterialCompose")
     end
   end, function()
     if AwakerDataUtils.CheckCostItemEnough(self.awakerModel.selectAwakerId) then

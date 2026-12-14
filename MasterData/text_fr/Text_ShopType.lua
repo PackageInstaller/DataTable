@@ -27,8 +27,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "Autel de l'Arène"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "Baluchon du colporteur"
+  },
+  ShopType_152467_ShopName = {
     Text = "Texte temporaire"
+  },
+  ShopType_153909_ShopName = {
+    Text = "Autel de l'Arène"
   },
   ShopType_18651_ShopName = {
     Text = "Échange de plongée profonde"

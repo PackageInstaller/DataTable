@@ -8320,7 +8320,7 @@ local MonsterConfig = readonly({
       90643
     },
     MonsterName = "MonsterConfig_14092_MonsterName|海中之物",
-    Desc = "MonsterConfig_14092_Desc|变形者们选择了这幅躯壳，灵活而坚韧。当心它们的寄生攻击。",
+    Desc = "MonsterConfig_14092_Desc|变形者们选择了这副躯壳，灵活而坚韧。当心它们的寄生攻击。",
     ExistState = {
       22074,
       83816,
@@ -8358,7 +8358,7 @@ local MonsterConfig = readonly({
       90643
     },
     MonsterName = "MonsterConfig_14091_MonsterName|海中之物",
-    Desc = "MonsterConfig_14091_Desc|变形者们选择了这幅躯壳，久远而恒常。当心它们的寄生攻击。",
+    Desc = "MonsterConfig_14091_Desc|变形者们选择了这副躯壳，久远而恒常。当心它们的寄生攻击。",
     ExistState = {
       22074,
       83816,
@@ -14353,7 +14353,7 @@ local MonsterConfig = readonly({
     },
     CycleSkillList1 = {
       72124,
-      72114,
+      74028,
       72120,
       72113
     },
@@ -19337,7 +19337,7 @@ local MonsterConfig = readonly({
     BaseSortID = 527,
     BattleTag = "Boss",
     MonsterTag = {
-      90641,
+      84277,
       84297,
       90644
     },
@@ -20539,8 +20539,8 @@ local MonsterConfig = readonly({
       90644,
       84291
     },
-    MonsterName = "MonsterConfig_131430_MonsterName|冷蛛群",
-    Desc = "MonsterConfig_131430_Desc|冷蛛的集群，命运之网的分子。那诸多蛛体凝集而成的，便是命运本身。",
+    MonsterName = "MonsterConfig_131430_MonsterName|渊狱蜘群",
+    Desc = "MonsterConfig_131430_Desc|它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。",
     ExistState = {
       22074,
       80787,
@@ -20579,8 +20579,8 @@ local MonsterConfig = readonly({
       90644,
       84291
     },
-    MonsterName = "MonsterConfig_131425_MonsterName|冷蛛群",
-    Desc = "MonsterConfig_131425_Desc|冷蛛的集群，命运之网的分子。那诸多蛛体凝集而成的，便是命运本身。",
+    MonsterName = "MonsterConfig_131425_MonsterName|渊狱蜘群",
+    Desc = "MonsterConfig_131425_Desc|它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。",
     ExistState = {
       22074,
       80787,
@@ -20619,8 +20619,8 @@ local MonsterConfig = readonly({
       90644,
       84291
     },
-    MonsterName = "MonsterConfig_131422_MonsterName|冷蛛群",
-    Desc = "MonsterConfig_131422_Desc|冷蛛的集群，命运之网的分子。那诸多蛛体凝集而成的，便是命运本身。",
+    MonsterName = "MonsterConfig_131422_MonsterName|渊狱蜘群",
+    Desc = "MonsterConfig_131422_Desc|它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。",
     ExistState = {
       22074,
       80787,
@@ -20659,8 +20659,8 @@ local MonsterConfig = readonly({
       90644,
       84291
     },
-    MonsterName = "MonsterConfig_131421_MonsterName|渊狱蜘群",
-    Desc = "MonsterConfig_131421_Desc|它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。",
+    MonsterName = "MonsterConfig_131421_MonsterName|冷蛛群",
+    Desc = "MonsterConfig_131421_Desc|冷蛛的集群，命运之网的分子。那诸多蛛体凝集而成的，便是命运本身。",
     ExistState = {
       22074,
       80787,
@@ -20699,8 +20699,8 @@ local MonsterConfig = readonly({
       90644,
       84291
     },
-    MonsterName = "MonsterConfig_131429_MonsterName|渊狱蜘群",
-    Desc = "MonsterConfig_131429_Desc|它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。",
+    MonsterName = "MonsterConfig_131429_MonsterName|冷蛛群",
+    Desc = "MonsterConfig_131429_Desc|冷蛛的集群，命运之网的分子。那诸多蛛体凝集而成的，便是命运本身。",
     ExistState = {
       22074,
       80787,
@@ -20739,8 +20739,8 @@ local MonsterConfig = readonly({
       90644,
       84291
     },
-    MonsterName = "MonsterConfig_131423_MonsterName|渊狱蜘群",
-    Desc = "MonsterConfig_131423_Desc|它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。",
+    MonsterName = "MonsterConfig_131423_MonsterName|冷蛛群",
+    Desc = "MonsterConfig_131423_Desc|冷蛛的集群，命运之网的分子。那诸多蛛体凝集而成的，便是命运本身。",
     ExistState = {
       22074,
       80787,
@@ -22850,7 +22850,7 @@ local MonsterConfig = readonly({
     ID = 149103,
     CnID = "怪物@提灯祈祷者精英",
     BaseSortID = 611,
-    BattleTag = "MonsterGrade2",
+    BattleTag = "Elite",
     MonsterTag = {90641, 90646},
     MonsterName = "MonsterConfig_149103_MonsterName|怜爱世人者",
     Desc = "MonsterConfig_149103_Desc|神以她之手怜爱世人。神以她之手埋葬世人。",
@@ -22883,7 +22883,7 @@ local MonsterConfig = readonly({
     ID = 149106,
     CnID = "怪物@提灯祈祷者首领",
     BaseSortID = 612,
-    BattleTag = "MonsterGrade2",
+    BattleTag = "Boss",
     MonsterTag = {84277, 90646},
     MonsterName = "MonsterConfig_149106_MonsterName|无瑕的怜心",
     Desc = "MonsterConfig_149106_Desc|不必害怕，信徒。一切现世的苦难，都是通往神国的台阶。",
@@ -23357,27 +23357,36 @@ local MonsterConfig = readonly({
     MonsterDefPercent = 0,
     MonsterProportion = 0.9
   },
-  [149840] = {
-    ID = 149840,
-    CnID = "怪物@巨噬蠕虫动特版",
+  [150109] = {
+    ID = 150109,
+    CnID = "怪物@巨噬蠕虫",
     BaseSortID = 623,
     BattleTag = "Boss",
     MonsterTag = {
       84277,
       84303,
-      84294
+      84291,
+      84284
     },
-    MonsterName = "MonsterConfig_149840_MonsterName|「巨噬蠕虫」",
-    InitSkillList = {
-      149843,
-      149842,
-      149847
+    MonsterName = "MonsterConfig_150109_MonsterName|「山之蠕虫」",
+    Desc = "MonsterConfig_150109_Desc|祂是愿望。祂是暴食。祂是贪婪。\n祂是山。",
+    ExistState = {
+      80787,
+      150110,
+      150118,
+      150421,
+      150423,
+      150422,
+      150490,
+      150538,
+      150540,
+      150615,
+      150665,
+      150874
     },
-    CycleSkillList1 = {
-      149846,
-      149844,
-      149845
-    },
+    StateLayers = "CmdCaster.max_hp*0.01,1,1,1,1,1,1,1,1,2,CmdCaster.max_hp*0.05,1",
+    InitSkillList = {150122, 149842},
+    CycleSkillList1 = {149843, 149842},
     CycleSkillList2 = {
       149846,
       149844,
@@ -23388,11 +23397,647 @@ local MonsterConfig = readonly({
     BodySize = "Huge",
     MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2B0006_AT.png",
     Scale = 1,
-    MonsterHpPercent = 0.3,
+    MonsterHpPercent = 0.5,
     MonsterAtkPercent = 1,
-    MonsterDefPercent = 0,
+    MonsterDefPercent = 0.15,
     MonsterProportion = 1,
+    MonsterHpNum = 2
+  },
+  [152820] = {
+    ID = 152820,
+    CnID = "怪物@器皿融蚀怪A",
+    BaseSortID = 624,
+    BattleTag = "MonsterGrade1",
+    MonsterTag = {90640, 84293},
+    MonsterName = "MonsterConfig_152820_MonsterName|器皿融蚀怪",
+    ExistState = {80787, 152833},
+    StateLayers = "CmdCaster.max_hp*0.05,1",
+    InitSkillList = {
+      152824,
+      152823,
+      152821
+    },
+    CycleSkillList1 = {
+      152824,
+      152823,
+      152821
+    },
+    AnimationID = 149073,
+    MonsterClass = "Common",
+    BodySize = "Mini",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0601_BT.png",
+    Scale = 0.95,
+    MonsterHpPercent = 2.08,
+    MonsterAtkPercent = 0.9,
+    MonsterDefPercent = 0.88,
+    MonsterProportion = 0.4
+  },
+  [152819] = {
+    ID = 152819,
+    CnID = "怪物@器皿融蚀怪B",
+    BaseSortID = 625,
+    BattleTag = "MonsterGrade1",
+    MonsterTag = {90640, 84293},
+    MonsterName = "MonsterConfig_152819_MonsterName|器皿融蚀怪",
+    ExistState = {80787, 152833},
+    StateLayers = "CmdCaster.max_hp*0.05,1",
+    InitSkillList = {
+      152824,
+      152823,
+      152821
+    },
+    CycleSkillList1 = {
+      152824,
+      152823,
+      152821
+    },
+    AnimationID = 149073,
+    MonsterClass = "Common",
+    BodySize = "Mini",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0601_BT.png",
+    Scale = 0.95,
+    MonsterHpPercent = 2.56,
+    MonsterAtkPercent = 0.8,
+    MonsterDefPercent = 0.88,
+    MonsterProportion = 0.4
+  },
+  [153994] = {
+    ID = 153994,
+    CnID = "怪物@章鱼融蚀怪A",
+    BaseSortID = 626,
+    BattleTag = "MonsterGrade2",
+    MonsterTag = {
+      90642,
+      84293,
+      84291,
+      90643
+    },
+    MonsterName = "MonsterConfig_153994_MonsterName|临时文本",
+    Desc = "MonsterConfig_153994_Desc|临时文本",
+    ExistState = {
+      80787,
+      22074,
+      152894,
+      118118,
+      152891
+    },
+    StateLayers = "CmdCaster.max_hp*0.05,1,1,1,1",
+    InitSkillList = {
+      152877,
+      152869,
+      152874,
+      152872
+    },
+    CycleSkillList1 = {
+      152877,
+      152869,
+      152874,
+      152872
+    },
+    AnimationID = 149074,
+    MonsterClass = "Common",
+    BodySize = "Middle",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0603_BT.png",
+    Scale = 0.95,
+    MonsterHpPercent = 1.6,
+    MonsterAtkPercent = 1,
+    MonsterDefPercent = 1.13,
+    MonsterProportion = 1
+  },
+  [153996] = {
+    ID = 153996,
+    CnID = "怪物@章鱼融蚀怪B",
+    BaseSortID = 627,
+    BattleTag = "MonsterGrade2",
+    MonsterTag = {
+      90642,
+      84293,
+      84291,
+      90643
+    },
+    MonsterName = "MonsterConfig_153996_MonsterName|临时文本",
+    Desc = "MonsterConfig_153996_Desc|临时文本",
+    ExistState = {
+      80787,
+      22074,
+      152894,
+      118118,
+      152891
+    },
+    StateLayers = "CmdCaster.max_hp*0.05,1,1,1,1",
+    InitSkillList = {
+      152877,
+      152874,
+      152869,
+      152872
+    },
+    CycleSkillList1 = {
+      152877,
+      152874,
+      152869,
+      152872
+    },
+    AnimationID = 149074,
+    MonsterClass = "Common",
+    BodySize = "Middle",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0603_BT.png",
+    Scale = 0.95,
+    MonsterHpPercent = 1.84,
+    MonsterAtkPercent = 0.95,
+    MonsterDefPercent = 1.44,
+    MonsterProportion = 1
+  },
+  [153997] = {
+    ID = 153997,
+    CnID = "怪物@章鱼融蚀怪精英",
+    BaseSortID = 628,
+    BattleTag = "Elite",
+    MonsterTag = {
+      90641,
+      84293,
+      84291,
+      90643
+    },
+    MonsterName = "MonsterConfig_153997_MonsterName|临时文本",
+    Desc = "MonsterConfig_153997_Desc|临时文本",
+    ExistState = {
+      80787,
+      152894,
+      118118,
+      152891
+    },
+    StateLayers = "CmdCaster.max_hp*0.04,1,1,1",
+    InitSkillList = {
+      152873,
+      152869,
+      152874,
+      152872
+    },
+    CycleSkillList1 = {
+      152873,
+      152869,
+      152874,
+      152872
+    },
+    AnimationID = 149074,
+    MonsterClass = "Elite",
+    BodySize = "Middle",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0603_BT.png",
+    Scale = 1.05,
+    MonsterHpPercent = 1.42,
+    MonsterAtkPercent = 1,
+    MonsterDefPercent = 1.2,
+    MonsterProportion = 1
+  },
+  [153995] = {
+    ID = 153995,
+    CnID = "怪物@章鱼融蚀怪首领",
+    BaseSortID = 629,
+    BattleTag = "Boss",
+    MonsterTag = {
+      84277,
+      84293,
+      84291,
+      90643
+    },
+    MonsterName = "MonsterConfig_153995_MonsterName|临时文本",
+    Desc = "MonsterConfig_153995_Desc|临时文本",
+    ExistState = {
+      80787,
+      152894,
+      118118,
+      152928,
+      152891
+    },
+    StateLayers = "CmdCaster.max_hp*0.03,1,1,1,1",
+    InitSkillList = {
+      152873,
+      152869,
+      152876,
+      152872
+    },
+    CycleSkillList1 = {
+      152873,
+      152869,
+      152876,
+      152872
+    },
+    CycleSkillList2 = {
+      152869,
+      152876,
+      152872,
+      152873
+    },
+    AnimationID = 149074,
+    MonsterClass = "Boss",
+    BodySize = "Big",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0603_BT.png",
+    Scale = 1.5,
+    MonsterHpPercent = 0.87,
+    MonsterAtkPercent = 1,
+    MonsterDefPercent = 0.77,
+    MonsterProportion = 1,
+    MonsterHpNum = 2
+  },
+  [152930] = {
+    ID = 152930,
+    CnID = "怪物@植物融蚀怪A",
+    BaseSortID = 630,
+    BattleTag = "MonsterGrade2",
+    MonsterTag = {
+      90642,
+      84293,
+      84299,
+      90643
+    },
+    MonsterName = "MonsterConfig_152930_MonsterName|植物融蚀怪A",
+    Desc = "MonsterConfig_152930_Desc|临时文本",
+    ExistState = {80787, 152948},
+    StateLayers = "CmdCaster.max_hp*0.05,50",
+    StateParams = "30,35",
+    InitSkillList = {
+      152932,
+      152933,
+      152934,
+      152931
+    },
+    CycleSkillList1 = {
+      152932,
+      152933,
+      152934,
+      152931
+    },
+    AnimationID = 79949,
+    MonsterClass = "Common",
+    BodySize = "Middle",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0204.png",
+    Scale = 1,
+    MonsterHpPercent = 1.6,
+    MonsterAtkPercent = 1,
+    MonsterDefPercent = 2.39,
+    MonsterProportion = 0.5
+  },
+  [152929] = {
+    ID = 152929,
+    CnID = "怪物@植物融蚀怪B",
+    BaseSortID = 631,
+    BattleTag = "MonsterGrade2",
+    MonsterTag = {
+      90642,
+      84293,
+      84299,
+      90643
+    },
+    MonsterName = "MonsterConfig_152929_MonsterName|植物融蚀怪B",
+    Desc = "MonsterConfig_152929_Desc|临时文本",
+    ExistState = {80787, 152948},
+    StateLayers = "CmdCaster.max_hp*0.05,50",
+    StateParams = "30,35",
+    InitSkillList = {
+      152932,
+      152933,
+      152934,
+      152931
+    },
+    CycleSkillList1 = {
+      152932,
+      152933,
+      152934,
+      152931
+    },
+    AnimationID = 79949,
+    MonsterClass = "Common",
+    BodySize = "Middle",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0204.png",
+    Scale = 1,
+    MonsterHpPercent = 2.08,
+    MonsterAtkPercent = 0.9,
+    MonsterDefPercent = 1.74,
+    MonsterProportion = 0.5
+  },
+  [153014] = {
+    ID = 153014,
+    CnID = "怪物@植物融蚀怪A召唤",
+    BaseSortID = 632,
+    BattleTag = "MonsterGrade2",
+    MonsterTag = {
+      90642,
+      84293,
+      84299,
+      90643
+    },
+    MonsterName = "MonsterConfig_153014_MonsterName|植物融蚀怪A",
+    Desc = "MonsterConfig_153014_Desc|临时文本",
+    ExistState = {80787, 152946},
+    StateLayers = "CmdCaster.max_hp*0.05,50",
+    StateParams = "30,35",
+    InitSkillList = {
+      152932,
+      152933,
+      152934,
+      152931
+    },
+    CycleSkillList1 = {
+      152932,
+      152933,
+      152934,
+      152931
+    },
+    AnimationID = 79949,
+    MonsterClass = "Common",
+    BodySize = "Middle",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0204.png",
+    Scale = 0.95,
+    MonsterHpPercent = 1.6,
+    MonsterAtkPercent = 1,
+    MonsterDefPercent = 2.39,
+    MonsterProportion = 0.5
+  },
+  [153015] = {
+    ID = 153015,
+    CnID = "怪物@植物融蚀怪B召唤",
+    BaseSortID = 633,
+    BattleTag = "MonsterGrade2",
+    MonsterTag = {
+      90642,
+      84293,
+      84299,
+      90643
+    },
+    MonsterName = "MonsterConfig_153015_MonsterName|植物融蚀怪B",
+    Desc = "MonsterConfig_153015_Desc|临时文本",
+    ExistState = {80787, 152946},
+    StateLayers = "CmdCaster.max_hp*0.05,50",
+    StateParams = "30,35",
+    InitSkillList = {
+      152932,
+      152933,
+      152934,
+      152931
+    },
+    CycleSkillList1 = {
+      152932,
+      152933,
+      152934,
+      152931
+    },
+    AnimationID = 79949,
+    MonsterClass = "Common",
+    BodySize = "Middle",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0204.png",
+    Scale = 0.95,
+    MonsterHpPercent = 2.08,
+    MonsterAtkPercent = 0.9,
+    MonsterDefPercent = 1.74,
+    MonsterProportion = 0.5
+  },
+  [153001] = {
+    ID = 153001,
+    CnID = "怪物@植物融蚀怪精英",
+    BaseSortID = 634,
+    BattleTag = "Elite",
+    MonsterTag = {
+      90641,
+      84293,
+      84299,
+      90643
+    },
+    MonsterName = "MonsterConfig_153001_MonsterName|植物融蚀怪精英",
+    Desc = "MonsterConfig_153001_Desc|临时文本",
+    ExistState = {
+      80787,
+      152948,
+      2921,
+      153022
+    },
+    StateLayers = "CmdCaster.max_hp*0.04,50,1,2",
+    StateParams = "30,35",
+    InitSkillList = {
+      152997,
+      152933,
+      152999,
+      152998
+    },
+    CycleSkillList1 = {
+      152997,
+      152933,
+      152999,
+      152998
+    },
+    AnimationID = 79949,
+    MonsterClass = "Elite",
+    BodySize = "Middle",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0204.png",
+    Scale = 1.05,
+    MonsterHpPercent = 1.57,
+    MonsterAtkPercent = 0.96,
+    MonsterDefPercent = 2.29,
+    MonsterProportion = 0.85
+  },
+  [153002] = {
+    ID = 153002,
+    CnID = "怪物@植物融蚀怪首领",
+    BaseSortID = 635,
+    BattleTag = "Boss",
+    MonsterTag = {
+      84277,
+      84293,
+      84299,
+      90643
+    },
+    MonsterName = "MonsterConfig_153002_MonsterName|植物融蚀怪首领",
+    Desc = "MonsterConfig_153002_Desc|临时文本",
+    ExistState = {
+      80787,
+      152948,
+      2921,
+      153022
+    },
+    StateLayers = "CmdCaster.max_hp*0.03,50,1,4",
+    StateParams = "30,35",
+    InitSkillList = {
+      152997,
+      152933,
+      152999,
+      152998,
+      152997,
+      152933,
+      153016,
+      152998
+    },
+    CycleSkillList1 = {
+      152997,
+      152933,
+      152999,
+      152998
+    },
+    AnimationID = 79949,
+    MonsterClass = "Boss",
+    BodySize = "Big",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0204.png",
+    Scale = 1.5,
+    MonsterHpPercent = 2.39,
+    MonsterAtkPercent = 0.96,
+    MonsterDefPercent = 3.35,
+    MonsterProportion = 0.8
+  },
+  [153213] = {
+    ID = 153213,
+    CnID = "怪物@唤醒体涅芙蕾亚",
+    BaseSortID = 636,
+    BattleTag = "Boss",
+    MonsterTag = {
+      84277,
+      84297,
+      90644
+    },
+    Category = "AwakerMonster",
+    MonsterName = "MonsterConfig_153213_MonsterName|涅芙蕾亚",
+    ExistState = {
+      80787,
+      2921,
+      153208,
+      153202,
+      153705
+    },
+    StateLayers = "CmdCaster.max_hp*0.01,1,1,1,1",
+    InitSkillList = {
+      153209,
+      153212,
+      153210,
+      153211
+    },
+    CycleSkillList1 = {
+      153209,
+      153212,
+      153210
+    },
+    AnimationID = 129879,
+    MonsterClass = "Boss",
+    BodySize = "Big",
+    MiniIcon = "Portraits/Minihead/Portrait_Minihead_EnemyAwaker_D10_AF.png",
+    Scale = 1,
+    MonsterHpPercent = 1.26,
+    MonsterAtkPercent = 1.03,
+    MonsterDefPercent = 1.71,
+    MonsterProportion = 0.75,
     MonsterHpNum = 1
+  },
+  [153989] = {
+    ID = 153989,
+    CnID = "怪物@过去文明石碑",
+    BaseSortID = 637,
+    BattleTag = "MonsterGrade1",
+    MonsterTag = {90640, 84293},
+    MonsterName = "MonsterConfig_153989_MonsterName|临时占位文本",
+    ExistState = {80787, 152833},
+    StateLayers = "CmdCaster.max_hp*0.05,1",
+    InitSkillList = {
+      152824,
+      152823,
+      152821
+    },
+    CycleSkillList1 = {
+      152824,
+      152823,
+      152821
+    },
+    AnimationID = 149073,
+    MonsterClass = "Common",
+    BodySize = "Mini",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0601_BT.png",
+    Scale = 0.95,
+    MonsterHpPercent = 2.08,
+    MonsterAtkPercent = 0.9,
+    MonsterDefPercent = 0.88,
+    MonsterProportion = 0.4
+  },
+  [153990] = {
+    ID = 153990,
+    CnID = "怪物@未来文明石碑",
+    BaseSortID = 638,
+    BattleTag = "MonsterGrade1",
+    MonsterTag = {90640, 84293},
+    MonsterName = "MonsterConfig_153990_MonsterName|临时占位文本",
+    ExistState = {80787, 152833},
+    StateLayers = "CmdCaster.max_hp*0.05,1",
+    InitSkillList = {
+      152824,
+      152823,
+      152821
+    },
+    CycleSkillList1 = {
+      152824,
+      152823,
+      152821
+    },
+    AnimationID = 149073,
+    MonsterClass = "Common",
+    BodySize = "Mini",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0601_BT.png",
+    Scale = 0.95,
+    MonsterHpPercent = 2.08,
+    MonsterAtkPercent = 0.9,
+    MonsterDefPercent = 0.88,
+    MonsterProportion = 0.4
+  },
+  [154027] = {
+    ID = 154027,
+    CnID = "怪物@现在文明石碑",
+    BaseSortID = 639,
+    BattleTag = "MonsterGrade1",
+    MonsterTag = {90640, 84293},
+    MonsterName = "MonsterConfig_154027_MonsterName|临时占位文本",
+    ExistState = {80787, 152833},
+    StateLayers = "CmdCaster.max_hp*0.05,1",
+    InitSkillList = {
+      152824,
+      152823,
+      152821
+    },
+    CycleSkillList1 = {
+      152824,
+      152823,
+      152821
+    },
+    AnimationID = 149073,
+    MonsterClass = "Common",
+    BodySize = "Mini",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0601_BT.png",
+    Scale = 0.95,
+    MonsterHpPercent = 2.08,
+    MonsterAtkPercent = 0.9,
+    MonsterDefPercent = 0.88,
+    MonsterProportion = 0.4
+  },
+  [153987] = {
+    ID = 153987,
+    CnID = "怪物@文明石碑",
+    BaseSortID = 640,
+    BattleTag = "MonsterGrade1",
+    MonsterTag = {90640, 84293},
+    MonsterName = "MonsterConfig_153987_MonsterName|临时占位文本",
+    ExistState = {80787, 152833},
+    StateLayers = "CmdCaster.max_hp*0.05,1",
+    InitSkillList = {
+      152824,
+      152823,
+      152821
+    },
+    CycleSkillList1 = {
+      152824,
+      152823,
+      152821
+    },
+    AnimationID = 149073,
+    MonsterClass = "Common",
+    BodySize = "Mini",
+    MiniIcon = "Portraits/Minihead/Portrait_Small_Monster_S2C0601_BT.png",
+    Scale = 0.95,
+    MonsterHpPercent = 2.08,
+    MonsterAtkPercent = 0.9,
+    MonsterDefPercent = 0.88,
+    MonsterProportion = 0.4
   }
 })
 return MonsterConfig

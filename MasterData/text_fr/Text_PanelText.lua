@@ -270,6 +270,10 @@ local Text_PanelText = readonly({
   PanelText_UI_Alchemy_Popup_Suit_Item1_Text_C_Not_Content = {Text = "Aucun"},
   PanelText_UI_Announcement_Item_Title_Text_New_Info_Content = {Text = "Nouveau"},
   PanelText_UI_Awaker_Button_Addition_Text_C_Tips_Content = {Text = "Bonus"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {Text = "Choisir"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Using_Content = {
+    Text = "En cours d'utilisation"
+  },
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {Text = "Attributs"},
   PanelText_UI_Awaker_Item_Info_Text_C_Attributes_Title_Content = {
     Text = "Attributs ."
@@ -419,7 +423,7 @@ local Text_PanelText = readonly({
     Text = "Aperçu de la récupération"
   },
   PanelText_UI_Awaker_Item_Preview_Text_C_TipDesc_Content = {
-    Text = "Après un <Révision de développement> ou un <Illuminer rétrospectif>, il est impossible d'effectuer un <Retour de la Piscine noire>"
+    Text = "Après un <Révision de développement> ou un <Illuminer rétrospectif>, il est impossible d'effectuer un Retour de la Piscine noire"
   },
   PanelText_UI_Awaker_Item_Skill_Detail_Text_C_Problem_Click_Content = {
     Text = "Mode projet"
@@ -437,6 +441,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Item_Skill_Detail_Text_C_Warning_CN_Content = {Text = "Activé"},
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {Text = "Attributs"},
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "Cosmétique de carte"
+  },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
     Text = "Limite de niveau atteinte"
   },
@@ -538,6 +545,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {
     Text = "Amélioration"
   },
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "Stats recommandées"
+  },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "Détails du pacte secret"
   },
@@ -548,6 +558,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Voice_Text_C_Battle_Select_Content = {Text = "Bataille"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Normal_Content = {Text = "Quotidien"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Select_Content = {Text = "Quotidien"},
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "Télécharger l'audio"
+  },
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Normal_Content = {
     Text = "Échecs de Phase"
   },
@@ -731,13 +744,16 @@ local Text_PanelText = readonly({
     Text = "Va voir ailleurs"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "Les Pactes équipés par d'autres Éveilleurs ou présents dans des formations/plans/soutiens ont été automatiquement retirés"
+    Text = "Les Pactes équipés ou présents dans les compositions/plans/soutiens seront automatiquement retirés lors de la liaison."
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "Confirmer l'entrave du Pacte suivant ?"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "Confirmation de modification du lien"
+  },
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "Cosmétique de carte"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {
     Text = "Nécessaire"
@@ -998,10 +1014,10 @@ local Text_PanelText = readonly({
     Text = "Renforcement"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Max_High_Content = {
-    Text = "Augmenter le niveau à max"
+    Text = "Atteindre le niveau maximum"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Max_Normal_Content = {
-    Text = "Augmenter le niveau à max"
+    Text = "Atteindre le niveau maximum"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Name_3_Content = {
     Text = "Amélioration"
@@ -1355,6 +1371,22 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Screening_Content = {
     Text = "Pas de rappel aujourd'hui"
   },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {Text = "Difficile"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content = {Text = "Ordinaire"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {
+    Text = "Réclamer en un clic"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "Succès du niveau"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {Text = "Difficile"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content = {Text = "Ordinaire"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {
+    Text = "Réclamer en un clic"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "Récompense cumulative"
+  },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Bright_Content = {Text = "Oraison"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Content = {Text = "Oraison"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Begone_Content = {
@@ -1414,9 +1446,11 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
     Text = "Aperçu de la récompense"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {Text = "Difficile"},
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {
     Text = "enregistrement"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content = {Text = "Ordinaire"},
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {
     Text = "Réclamer en un clic"
   },
@@ -1427,7 +1461,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Difficulty_Content = {Text = "Difficile"},
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Nightmare_Content = {Text = "Cauchemar"},
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Remember_Content = {Text = "Souvenir"},
-  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = ": Simple"},
+  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "Ordinaire"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {
     Text = "Non atteint"
   },
@@ -1443,7 +1477,12 @@ local Text_PanelText = readonly({
     Text = "Pas encore débloqué"
   },
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Expect_Content = {Text = "À suivre"},
-  PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {Text = "Complet"},
+  PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
+    Text = "Progression"
+  },
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {
+    Text = "Progression en Difficile"
+  },
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Chaoter_Content = {
     Text = "Vue du Rêve"
   },
@@ -1820,6 +1859,14 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "Confirmation d'utilisation d'objet"
   },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Cancel_Content = {Text = "Quitter"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {Text = "Confirmer"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "Téléchargement de ressources"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "Téléchargement de ressources"
+  },
   PanelText_UI_Common_Popup_Tip_01_Text_C_Screening_Content = {
     Text = "Pas de rappel aujourd'hui"
   },
@@ -1869,8 +1916,17 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
     Text = "Faites glisser vers le haut ou le bas pour voir plus de récompenses"
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "Description de la capacité"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {
+    Text = "Aller réveiller"
+  },
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {
     Text = "Aller évaluer"
+  },
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "Lier le compte"
   },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "Remerciements spéciaux"
@@ -1879,7 +1935,7 @@ local Text_PanelText = readonly({
     Text = "Chers volontaires de localisation,"
   },
   PanelText_UI_Community_ThanksLetter_Text_C_Name_Content = {
-    Text = "Volontaires de localisatio"
+    Text = "Bénévoles de localisation"
   },
   PanelText_UI_Community_ThanksLetter_Text_C_Signature_Content = {
     Text = "Conseil de l'Université Missaga"
@@ -1994,7 +2050,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Item_Level_Content_Text_C_Undone_Content = {
     Text = "Défi non terminé"
   },
-  PanelText_UI_Dungeons_Item_RailWayRank_Text_C_Null_Content = {Text = "变更"},
+  PanelText_UI_Dungeons_Item_RailWayRank_Text_C_Null_Content = {
+    Text = "Aucune escouade"
+  },
   PanelText_UI_Dungeons_Item_RailWayRank_Text_C_Uid_Content = {Text = "UID :"},
   PanelText_UI_Dungeons_Material_View_Text_C_ActivityAchievement_Content = {
     Text = "Récompenses de succès"
@@ -2268,6 +2326,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "Récompense de mission"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {
+    Text = "Classement des suivis"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {
+    Text = "Classement des suivis"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Info_Content = {
     Text = "Informations du gardien du secret"
   },
@@ -2280,6 +2344,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Rank_Content = {Text = "Classement"},
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {
     Text = "Enregistrement de la lecture"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "Classement de saison"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "Classement de saison"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {
     Text = "Points d'entraînement"
@@ -2329,6 +2399,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {
     Text = "Plage de classement"
   },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {
+    Text = "Classement des suivis"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {
+    Text = "Classement des suivis"
+  },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "Récompense actuelle"
   },
@@ -2366,7 +2442,7 @@ local Text_PanelText = readonly({
     Text = "Aucun enregistrement"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Prompt_Content = {
-    Text = "Les emails de récompense seront envoyés chaque lundi à 9:00 en fonction des titres d'enquête"
+    Text = "Les récompenses sont déterminées en fonction des titres d'enquête et elles sont envoyées par mail chaque lundi à 9h00"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_RankAward1_Content = {
     Text = "Récompense de classement"
@@ -2401,6 +2477,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {
     Text = "Plage de classement"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {
+    Text = "Classement des suivis"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {
+    Text = "Classement des suivis"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
     Text = "Titre d'enquête"
@@ -2505,13 +2587,21 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "Nombre d'étoiles de ce niveau atteint"
   },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "Étoiles de score de ce niveau atteintes"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {
+    Text = "Non atteint"
+  },
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {
     Text = "Non atteint"
   },
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Title_Content = {
     Text = "Étoiles de score de ce niveau atteintes"
   },
-  PanelText_UI_Dungeous_Item_Ranking_Text_C_Null_Content = {Text = "变更"},
+  PanelText_UI_Dungeous_Item_Ranking_Text_C_Null_Content = {
+    Text = "Aucune escouade"
+  },
   PanelText_UI_Dungeous_Item_Ranking_Text_C_Underway_Content = {
     Text = "Communication des données de combat en cours"
   },
@@ -2657,9 +2747,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_None_Content = {
     Text = "Aucune formation"
   },
-  PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_Replay_Content = {
-    Text = "Enregistrement"
-  },
+  PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_Replay_Content = {Text = "note"},
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_Special_Content = {
     Text = "Création initiale"
   },
@@ -2672,9 +2760,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeous_Panel_Molten_Text_C_Integral_Content = {
     Text = "Terminer l'entraînement spécial"
   },
-  PanelText_UI_Dungeous_Panel_Molten_Text_C_LineUp_Content = {
-    Text = "Complétez la Formation"
-  },
+  PanelText_UI_Dungeous_Panel_Molten_Text_C_LineUp_Content = {Text = "Escouade"},
   PanelText_UI_Dungeous_Panel_Molten_Text_C_Monster_Content = {
     Text = ": Aperçu du monstre"
   },
@@ -3042,7 +3128,7 @@ local Text_PanelText = readonly({
     Text = "Fête estivale"
   },
   PanelText_UI_Event_Activity_SummonBenefits_Text_C_Summon_Content = {
-    Text = "Appel gratuit"
+    Text = "Invocation gratuite"
   },
   PanelText_UI_Event_Activity_Thing_Item_Text_C_Sold_Out_Content = {Text = "Épuisé"},
   PanelText_UI_Event_Activity_Thing_Item_Text_C_Special_Tips_Content = {Text = "Spécial"},
@@ -3388,7 +3474,7 @@ local Text_PanelText = readonly({
     Text = "Requiem des Étoiles"
   },
   PanelText_UI_Events_Panel_2ndAnnivWorldBoss_Text_C_ProgressTitle_Content = {
-    Text = "Progression du Boss Mondial"
+    Text = "Progression des meurtres dans le monde"
   },
   PanelText_UI_Events_Panel_ActivityPassport_Text_C_OneKey_Content = {
     Text = "Réclamer en un clic"
@@ -3751,6 +3837,34 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "Description de l'événement"
   },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = "On raconte que seuls les cœurs les plus purs peuvent trouver le Graal doré.\nDrapé dans l'obscurité, le mage murmure depuis l'ombre :\n« Fonce sur les troupeaux et transperce les yeux des géants des moulins. Va, continue. »\nUn pèlerinage sans fin promise, né du désespoir absolu et de l'injustice. Le sang, le feu et les lamentations se répandent dans son sillage, s'étirant au loin."
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {Text = "Résonance"},
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "Quête du Graal"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "Jeu limité dans le temps"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "Quête du Graal"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "Accès libre limité"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "Plongée dans l'inconscient"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "Récompenses de succès"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "Baluchon du colporteur"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "Si la gloire devait s'éteindre"
+  },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = "Le son de grondement résonne à la pointe de sa batte.\nPlongé dans un long rêve, jusqu'à la fin destructrice"
   },
@@ -4079,7 +4193,7 @@ local Text_PanelText = readonly({
     Text = "L'appel de Merscus"
   },
   PanelText_UI_Events_Panel_Mouchette_StageGroup_Text_C_Introduction_Content = {
-    Text = "Un jour, tu réalises soudainement que tu es devenu différent. \n Personne ne le remarque car tu exhibes toujours les mêmes comportements et as la même belle apparence. \n Mais tu sais très bien que le cœur rouge autrefois brillant est maintenant couvert par un masque fait de brume. \n \"Si je peux continuer à faire semblant, suis-je toujours le même moi qu'avant ?\" \n Heureusement, cette question ne reste pas dans ton esprit plus d'une seconde ; après tout, avant que le masque ne soit levé, personne ne connaît tes véritables pensées. \n \"Alors, mettons-nous en route~\""
+    Text = "Un jour, tu te rends compte que tu es devenu différent. \n Personne ne le remarque, car tu as les mêmes comportements, le même visage radieux. \n Mais tu sais très bien que ce cœur qui était autrefois rouge vif est maintenant recouvert d'un masque fait de brume. \n « Si je peux continuer à me déguiser, suis-je toujours celui que j'étais auparavant ? » \n Heureusement, cette question ne reste pas plus d'une seconde dans ton esprit, car avant de dévoiler ce masque, personne ne connaît tes véritables pensées. \n « Alors, partons d'abord~ »"
   },
   PanelText_UI_Events_Panel_Mouchette_StageGroup_Text_C_Resonance_Content = {Text = "Résonance"},
   PanelText_UI_Events_Panel_Mouchette_StageGroup_Text_C_Title_Content = {
@@ -4792,7 +4906,7 @@ local Text_PanelText = readonly({
     Text = "Jeu limité dans le temps"
   },
   PanelText_UI_Events_Panel_TeamSchool_Text_C_Challenge_Content = {
-    Text = "Carnaval des chats"
+    Text = "Chat de la loi d'Ooth-Nargai : <Yellow:Chaos félin>"
   },
   PanelText_UI_Events_Panel_TeamSchool_Text_C_Tip_Content = {
     Text = "Des niveaux différents du chat du campus sont ouverts chaque jour, et des récompenses riches sont à gagner en réussissant les défis !"
@@ -4846,7 +4960,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_Tulu_StageGroup_Text_C_Resonance_Content = {Text = "Résonance"},
   PanelText_UI_Events_Panel_Tulu_StageGroup_Text_C_Title_Content = {
-    Text = "Regard de la mer profonde"
+    Text = "Regard des Fond marins"
   },
   PanelText_UI_Events_Panel_Tulu_Text_C_Can_Unlockable_Content = {
     Text = "Réclamable"
@@ -4855,7 +4969,7 @@ local Text_PanelText = readonly({
     Text = "Jeu limité dans le temps"
   },
   PanelText_UI_Events_Panel_Tulu_Text_C_Challenge_Content = {
-    Text = "Regard de la mer profonde"
+    Text = "Regard des Fond marins"
   },
   PanelText_UI_Events_Panel_Tulu_Text_C_Fill_Up_Content = {
     Text = "(Distance jusqu'au remplissage :"
@@ -4926,6 +5040,32 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "Soins multiples·Réplique"
   },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = "Prenez place, chers amis — la lune de sang vous appelle. Elle convoque un massacre silencieux, une mort sans un bruit."
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {Text = "Résonance"},
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {
+    Text = "Soirée meurtre et mystère"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "Jeu limité dans le temps"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {
+    Text = "Soirée meurtre et mystère"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "Accès libre limité"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "Plongée dans l'inconscient"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "Récompenses de succès"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {Text = "Chaudron"},
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "Et il n’en resta aucun"
+  },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = "Isaraou, la ville au bord du lac, serait selon la légende le lieu d'origine de wanda.\nCette fois, vous passerez par la porte des rêves, atteignant ce vieux groupe de tours recouvertes de cloches"
   },
@@ -4980,9 +5120,11 @@ local Text_PanelText = readonly({
     Text = "Requiem des Étoiles"
   },
   PanelText_UI_Events_Panel_WorldBoss_Text_C_ProgressTitle_Content = {
-    Text = "Progression de stage"
+    Text = "Progression du Niveau"
   },
-  PanelText_UI_Events_Panel_WorldBoss_Text_C_Rank_Content = {Text = "Classement"},
+  PanelText_UI_Events_Panel_WorldBoss_Text_C_Rank_Content = {
+    Text = "Liste d'Honneur"
+  },
   PanelText_UI_Events_Panel_WorldBoss_Text_C_Record_Content = {
     Text = "Enregistrement de la task force"
   },
@@ -4990,16 +5132,16 @@ local Text_PanelText = readonly({
     Text = "Décisif : Ombre primordiale"
   },
   PanelText_UI_Events_Panel_Xu_StageGroup_Text_C_Introduction_Content = {
-    Text = "De l'amour naît le ressentiment, du ressentiment naît la haine, épaisse, persistante et sombre...\nLes cieux ne répondent pas à tes supplications, et il n'y a pas d'échappatoire sous terre, ainsi le rire caché dans la brume nocturne répond à ton appel, et tu n'as pas besoin de payer le moindre prix. \nRegarde-la, obéis-lui, fusionne avec elle, deviens-la."
+    Text = "De l'amour naît la rancœur, de la rancœur naît la haine, visqueuse, prolongée, sombre...\nQuand le ciel ne répond pas et qu'il n'y a pas d'échappatoire, alors les rires cachés dans le brouillard nocturne répondent à ton appel, sans que tu aies à payer le moindre prix.\nRegarde-la, obéis-lui, fusionne avec elle, deviens elle."
   },
   PanelText_UI_Events_Panel_Xu_StageGroup_Text_C_Title_Content = {
-    Text = "Matriarche d'Obsidienne"
+    Text = "Xuan Nü sans forme"
   },
   PanelText_UI_Events_Panel_Xu_Text_C_ChallengeTip_Content = {
     Text = "Jeu limité dans le temps"
   },
   PanelText_UI_Events_Panel_Xu_Text_C_Challenge_Content = {
-    Text = "Matriarche d'Obsidienne"
+    Text = "Xuan Nü sans forme"
   },
   PanelText_UI_Events_Panel_Xu_Text_C_RecordTip_Content = {
     Text = "Accès libre limité"
@@ -5011,10 +5153,10 @@ local Text_PanelText = readonly({
     Text = "Récompenses de succès"
   },
   PanelText_UI_Events_Panel_Xu_Text_C_Shop_Content = {
-    Text = "Offrande désolée"
+    Text = "Maison hantée"
   },
   PanelText_UI_Events_Panel_Xu_Text_C_Topic_Content = {
-    Text = "Murmures de Huangpu"
+    Text = "Nouvelles anciennes de la ville maritime"
   },
   PanelText_UI_Events_Popup_ClotherLotteryRate_Text_C_Awards_Content = {Text = "prix"},
   PanelText_UI_Events_Popup_ClotherLotteryRate_Text_C_CurRate_Content = {
@@ -5033,7 +5175,7 @@ local Text_PanelText = readonly({
     Text = "Description de l'événement"
   },
   PanelText_UI_Events_Popup_GiftBag_Text_C_InfoTitle_Content = {
-    Text = "<Title:Présentation de l'événement>"
+    Text = "Présentation de l'événement"
   },
   PanelText_UI_Events_Popup_GiftBag_Text_C_OptionWeapon_Content = {
     Text = "Afficher toutes les Roues du destin disponibles"
@@ -5081,7 +5223,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Popup_WorldBossRank_Text_C_Rank_Assist_Content = {Text = "Classement"},
   PanelText_UI_Events_Popup_WorldBossRank_Text_C_Rank_Kill_Content = {Text = "Classement"},
-  PanelText_UI_Events_Popup_WorldBossRank_Text_C_Title_Content = {Text = "Classement"},
+  PanelText_UI_Events_Popup_WorldBossRank_Text_C_Title_Content = {
+    Text = "Liste d'Honneur"
+  },
   PanelText_UI_Events_RAID_StageGroup_Text_C_Introduction_Content = {
     Text = "Noir, noir, noir...\nLes Monstres d'un noir d'encre hurlent, rugissent et dansent frénétiquement, déferlant vers vous comme une marée.\n «Pfft—»\n«Celui-là avait à peine de l'Argent. Pensez à en apporter plus la prochaine fois.»"
   },
@@ -5095,7 +5239,7 @@ local Text_PanelText = readonly({
     Text = "Noir, une marée noire déferle sans cesse. \n Des chats fous t'encerclent, se ruant vers toi depuis d'innombrables dimensions."
   },
   PanelText_UI_Events_TeamSchool_StageGroup_Text_C_Title_Content = {
-    Text = "Carnaval des chats"
+    Text = "Chat de la loi d'Ooth-Nargai : <Yellow:Chaos félin>"
   },
   PanelText_UI_Events_WorldBoss_StageGroup_Text_C_Introduction_Content = {
     Text = "Face à votre désespoir primordial. Face à votre peur originelle. \nSe tenant côte à côte, invisibles l'un pour l'autre, et triomphant de Lui"
@@ -5106,6 +5250,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
     Text = "Description de l'éveillé"
   },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {Text = "Restant"},
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "Matériaux prêts"
   },
@@ -5124,12 +5269,45 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Choose_Content = {
     Text = "Cliquez pour sélectionner"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content = {
+    Text = "Matériaux généraux"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {Text = "Détails"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "Non remplaçable"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {Text = "Talent"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "Matériaux prêts"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "Matériaux de montée de niveau"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {Text = "Niveau"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content = {Text = "Matériaux"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_More_Content = {Text = "Plus"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "Aucune recommandation pour le moment"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
     Text = "Sélectionnez un Éveilleur"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "Passez à un autre Éveilleur pour consulter"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "Passez à un autre Éveilleur pour consulter"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "Recom. Équipes"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "Concordance recc."
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {Text = "Recom. WoD"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {Text = "Aperçu"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content = {
+    Text = "Matériaux de compétence"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Skill_Content = {
     Text = "Compétence"
@@ -5138,6 +5316,13 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Time_Content = {
     Text = "Va voir ailleurs"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "Entrave du Pacte"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "Concordance recc."
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {Text = "Recom. WoD"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {Text = "Aller"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_DailyChallenge_Content = {Text = "Aller"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Pvp_Content = {Text = "Aller"},
@@ -5166,7 +5351,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Score_RotationMode_Content = {Text = "Points"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_Abyss_Content = {
-    Text = "Zone d'effet D"
+    Text = "Zone de fusion"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_DailyChallenge_Content = {
     Text = "Plongée fantomale"
@@ -5180,7 +5365,26 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
     Text = "Échecs de Phase – Mode de sélection de roue"
   },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content = {Text = "Tout"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {Text = "Limité"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {Text = "Permanent"},
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "Exercices quotidiens"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {
+    Text = "Réclamer en un clic"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "Entraînement hebdomadaire"
+  },
   PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {Text = "Aller"},
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {Text = "Archivé"},
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "Récompenses restantes des contenus non terminés"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {
+    Text = "Mission d'enquête"
+  },
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {Text = "Aller"},
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_ItemsPreview_Content = {
     Text = "Aperçu des ressources restantes"
@@ -5427,7 +5631,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Main_Item_ActiveTasks_Text_C_Receive_Content = {Text = "Réclamer"},
   PanelText_UI_Main_Panel_1_Text_Abyss_Content = {
-    Text = "Zone d'effet D"
+    Text = "Zone de fusion"
   },
   PanelText_UI_Main_Panel_1_Text_C_Acclaim_Content = {
     Text = "Bonnes critiques"
@@ -5457,7 +5661,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Main_Panel_1_Text_C_Formation_Content = {Text = "Escouade"},
   PanelText_UI_Main_Panel_1_Text_C_Full_Content = {Text = "Terminé"},
   PanelText_UI_Main_Panel_1_Text_C_GamePassport_Content = {Text = "Archives"},
-  PanelText_UI_Main_Panel_1_Text_C_Lesson_Content = {Text = "Curriculum"},
+  PanelText_UI_Main_Panel_1_Text_C_Lesson_Content = {
+    Text = "Registre des sujets"
+  },
   PanelText_UI_Main_Panel_1_Text_C_Main_Content = {
     Text = "Investigation"
   },
@@ -5561,12 +5767,18 @@ local Text_PanelText = readonly({
     Text = "Contre-attaque"
   },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
-    Text = "Cliquez pour changer le positionnement du révèil"
+    Text = "Cliquez pour changer la position des Corps éveillés"
+  },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "Quitter le mode spectateur"
   },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_My_Content = {Text = "Prêt !"},
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_Other_Content = {Text = "Prêt !"},
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {
     Text = "Sélectionné"
+  },
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "Quitter le mode spectateur"
   },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "Choisissez la récompense obtenue"
@@ -5586,12 +5798,14 @@ local Text_PanelText = readonly({
   PanelText_UI_Passport_Instructions_Text_C_Remainder_Content = {
     Text = "Temps restant de cette période"
   },
-  PanelText_UI_Passport_Instructions_Text_C_Title_Content = {Text = "Curriculum"},
+  PanelText_UI_Passport_Instructions_Text_C_Title_Content = {
+    Text = "Registre des sujets"
+  },
   PanelText_UI_Passport_Money_Item_New_Text_C_Additional_Content = {
     Text = "Déverrouiller et obtenir immédiatement"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Condition_Content = {
-    Text = "Complétez tous les sujets pour accumuler des récompenses"
+    Text = "Obtenir amélioration pour récupérer"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Hoist_1_Content = {
     Text = "Augmentation immédiate"
@@ -5604,7 +5818,7 @@ local Text_PanelText = readonly({
     Text = "Augmentation immédiate de <color=#5EF2FF><size=32>10</size> niveaux</color> du niveau du projet"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Introduce_Content = {
-    Text = "Déverrouillez des sujets avancés et monte en niveau jusqu'à 40, puis sélectionnez une roue du destin ou \"Noyau Lumineux\" ×5 comme récompense dans la boîte d'honneur des cours"
+    Text = "Débloquez un sujet avancé et montez-le au niveau 40 pour pouvoir choisir entre une Roue du Destin ou un Cœur de Lumens ×5."
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Name_Content = {
     Text = "Ordre d'entraînement"
@@ -5613,7 +5827,7 @@ local Text_PanelText = readonly({
     Text = "Quotidiennes\nRécompenses ×3"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
-    Text = "Tours de combat\nrétroaction"
+    Text = "Combat\nAnnulations illimitées"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = "Échecs de Phase\nAccès complet à toutes les cartes"
@@ -5639,10 +5853,10 @@ local Text_PanelText = readonly({
     Text = "Sujet principal"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_TempUnlock_Content = {
-    Text = "Recevez immédiatement des récompenses exclusives pour les sujets premium"
+    Text = "Exclusif au Sujet principal"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_ThisIssue_Content = {
-    Text = "Complétez tous les sujets pour accumuler des récompenses"
+    Text = "Obtenir amélioration pour récupérer"
   },
   PanelText_UI_Passport_Money_Item_Text_C_Condition_Content = {
     Text = "Récompense disponible après amélioration"
@@ -5681,7 +5895,9 @@ local Text_PanelText = readonly({
     Text = "Inclut tout le contenu des sujets avancés actuels"
   },
   PanelText_UI_Passport_Panel_Main_New_Text_C_Mail_Content = {Text = "Règles"},
-  PanelText_UI_Passport_Panel_Main_New_Text_C_Title_Content = {Text = "Curriculum"},
+  PanelText_UI_Passport_Panel_Main_New_Text_C_Title_Content = {
+    Text = "Registre des sujets"
+  },
   PanelText_UI_Passport_Panel_Main_Text_C_Experience_Content = {
     Text = "Expérience du projet"
   },
@@ -5698,7 +5914,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Passport_Panel_Main_Text_C_Online_Content = {
     Text = "Limite d'expérience hebdomadaire"
   },
-  PanelText_UI_Passport_Panel_Main_Text_C_Title_Content = {Text = "Curriculum"},
+  PanelText_UI_Passport_Panel_Main_Text_C_Title_Content = {
+    Text = "Registre des sujets"
+  },
   PanelText_UI_Passport_Popup_Player_LevelUp_Text_C_Title_Content = {
     Text = "Niveau de projet augmenté"
   },
@@ -5777,7 +5995,7 @@ local Text_PanelText = readonly({
     Text = "Temps restant de cette période"
   },
   PanelText_UI_Passport_Show_Item_Text_C_Introduce_Content = {
-    Text = "Déverrouillez des sujets avancés et monte en niveau jusqu'à 40, puis sélectionnez une roue du destin ou \"Noyau Lumineux\" ×5 comme récompense dans la boîte d'honneur des cours"
+    Text = "Débloquez un sujet avancé et montez-le au niveau 40 pour pouvoir choisir entre une Roue du Destin ou un Cœur de Lumens ×5."
   },
   PanelText_UI_Passport_Show_Item_Text_C_Reward_Content = {
     Text = "Aperçu de la boîte cadeau de cette période"
@@ -5856,6 +6074,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Item_Role_Text_C_Decks_Content = {Text = "Deck"},
   PanelText_UI_Pvp_Item_Role_Text_C_Maniac_Content = {Text = "Fureur"},
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {Text = "Victoire"},
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {Text = "Spectateur"},
   PanelText_UI_Pvp_Panel_Battle_Text_High_Content = {Text = "Reddition"},
   PanelText_UI_Pvp_Panel_Collection_Comment_Text_C_NoTask_Content = {
     Text = "Aucun commentaire"
@@ -5937,12 +6156,13 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
     Text = "Obtenable par des moyens spécifiques"
   },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "Autoriser les spectateurs"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {
     Text = "Récompense de victoire"
   },
-  PanelText_UI_Pvp_Panel_Main_1_Text_C_CardEdit_Content = {
-    Text = "Pré-groupe formation"
-  },
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_CardEdit_Content = {Text = "Escouade"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Close_Robot_Content = {Text = "Fermer"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Close_Speed_Content = {Text = "Fermer"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Collection_Content = {Text = "Collection"},
@@ -5983,13 +6203,16 @@ local Text_PanelText = readonly({
     Text = "Atteins un rang supérieur pour plus de récompenses"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Robot_Content = {
-    Text = "Rival Simulé"
+    Text = "Rival simulé"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_RotationMode_Content = {
     Text = "Mode de sélection de roue"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_RotationMode_Score_Content = {Text = "Points"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {Text = "Règles"},
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {
+    Text = "Spectateurs"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Speed_Content = {
     Text = "Match précis"
   },
@@ -6091,6 +6314,36 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "Bonus de victoire consécutive"
   },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "Tendance générale"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {Text = "Message"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {
+    Text = "Aucun enregistrement"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "Tendance du pré-groupe"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content = {Text = "Classement"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "Tendance du mode de sélection de roue"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {Text = "Règles"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "*Indique que la taille de l’échantillon pour cette entrée était faible au cours d’au moins une des 4 dernières semaines. Les données peuvent être instables ; à utiliser avec prudence."
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "Taux de sélection actuel"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "Taux de sélection historique"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "Taux de victoire actuel"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "Taux de victoire historique"
+  },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {
     Text = "Dégagement"
   },
@@ -6104,10 +6357,10 @@ local Text_PanelText = readonly({
     Text = "Gestion des expressions"
   },
   PanelText_UI_Pvp_Popup_Expression_Manage_Text_C_Emoji_Overview_Content = {
-    Text = "Histoire d'Expression"
+    Text = "Toutes les expressions"
   },
   PanelText_UI_Pvp_Popup_Expression_Manage_Text_C_Emoji_Overview_Sel_Content = {
-    Text = "Histoire d'Expression"
+    Text = "Toutes les expressions"
   },
   PanelText_UI_Pvp_Popup_Expression_Manage_Text_C_Emoji_Sel_Content = {
     Text = "Gestion des expressions"
@@ -6132,13 +6385,13 @@ local Text_PanelText = readonly({
     Text = "Récompense de style de combat"
   },
   PanelText_UI_Pvp_Popup_Fight_Text_C_Create_Content = {
-    Text = "Créer une bataille"
+    Text = "Créer un combat"
   },
   PanelText_UI_Pvp_Popup_Fight_Text_C_Joinin_Content = {
-    Text = "Rejoins la bataille"
+    Text = "Rejoindre un combat"
   },
   PanelText_UI_Pvp_Popup_Fight_Text_Title_Content = {
-    Text = "Mode de mot de passe"
+    Text = "Combat de mot de passe"
   },
   PanelText_UI_Pvp_Popup_ImportTeam_Text_C_Cancel_Content = {Text = "Annuler"},
   PanelText_UI_Pvp_Popup_ImportTeam_Text_C_Confirm_Content = {Text = "Confirmer"},
@@ -6146,7 +6399,7 @@ local Text_PanelText = readonly({
     Text = "Importer l'escouade"
   },
   PanelText_UI_Pvp_Popup_PasswordCode_Placeholder_Content = {
-    Text = "Saisir 6 chiffres <color=#5EF2FF>valeur de phase</color>"
+    Text = "Entrez une <color=#5EF2FF>valeur de phase</color> à 6 chiffres"
   },
   PanelText_UI_Pvp_Popup_PasswordCode_Text_C_Cancel_Content = {Text = "Annuler"},
   PanelText_UI_Pvp_Popup_PasswordCode_Text_C_Confirm_Content = {Text = "Confirmer"},
@@ -6157,9 +6410,11 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_PasswordMatch_Text_C_Copy_Content = {
     Text = "Copier la valeur de phase"
   },
-  PanelText_UI_Pvp_Popup_PasswordMatch_Text_C_Wait_Content = {Text = "Attente..."},
+  PanelText_UI_Pvp_Popup_PasswordMatch_Text_C_Wait_Content = {
+    Text = "En attente..."
+  },
   PanelText_UI_Pvp_Popup_PasswordMatch_Text_Title_Content = {
-    Text = "Mode de mot de passe"
+    Text = "Combat de mot de passe"
   },
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Cancel_Content = {Text = "Annuler"},
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Done_Content = {Text = "Me suit"},
@@ -6171,14 +6426,14 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Reject_Content = {Text = "Refuser"},
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Wait_Content = {
-    Text = "Attente que l'autre partie se prépare..."
+    Text = "En attente de l'adversaire..."
   },
   PanelText_UI_Pvp_Popup_PlaybackAngle_Text_C_Copy_Content = {Text = "Copier"},
   PanelText_UI_Pvp_Popup_PlaybackAngle_Text_Name_Content = {
     Text = "Regarder l'enregistrement"
   },
   PanelText_UI_Pvp_Popup_PlaybackAngle_Text_Title_Content = {
-    Text = "Choisissez une perspective"
+    Text = "Choisissez une vue"
   },
   PanelText_UI_Pvp_Popup_Replacement_Text_C_Initial_Content = {
     Text = "Main de départ"
@@ -6191,13 +6446,26 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_SelectCreation_Text_C_Confirm_Content = {Text = "Confirmer"},
   PanelText_UI_Pvp_Popup_SelectCreation_Text_C_Title_Content = {
-    Text = "Choisissez 1 relique"
+    Text = "Choisissez 1 Relique"
   },
   PanelText_UI_Pvp_Popup_Settle_Text_C_Close_Content = {
     Text = "Cliquez sur une zone vide pour continuer"
   },
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {
     Text = "Bataille gagnée"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {Text = "Spectateur"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {
+    Text = "Aucune donnée disponible"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content = {
+    Text = "Va voir ailleurs"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content = {
+    Text = "Rafraîchir"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {
+    Text = "Échecs de Phase"
   },
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "Score historique le plus élevé :"
@@ -6220,6 +6488,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {
     Text = "Récompense de classement"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {
+    Text = "Classement des suivis"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {
+    Text = "Classement des suivis"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {
     Text = "Récompense"
   },
@@ -6227,20 +6501,17 @@ local Text_PanelText = readonly({
     Text = "Informations du gardien du secret"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Game1_Content = {
-    Text = "Le classement de cette semaine"
+    Text = "Classement hebdomadaire"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Game2_Content = {
-    Text = "Le classement de cette semaine"
+    Text = "Classement hebdomadaire"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Grade_Content = {Text = "Classement"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content = {
-    Text = "Gagne une partie cette saison pour recevoir des récompenses de fin de saison."
+    Text = "Gagne une partie cette saison pour recevoir une récompense de fin de saison"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {
     Text = "Aucun enregistrement"
-  },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "Participe à une partie cette saison pour entrer dans le classement saisonnier."
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {
     Text = "Mode de pré-groupe"
@@ -6259,6 +6530,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "Titre d'échecs"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "Participez à un match cette saison pour accéder au classement saisonnier"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_Time_Content = {
     Text = "Va voir ailleurs"
@@ -6310,11 +6584,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Team_Main_Text_C_Realms_Content = {
     Text = "Domaine non activé"
   },
-  PanelText_UI_Pvp_Team_Main_Text_C_Title_Content = {
-    Text = "Pré-groupe formation"
-  },
+  PanelText_UI_Pvp_Team_Main_Text_C_Title_Content = {Text = "Escouade"},
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "Composition d'équipe rapide"
+  },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {
+    Text = "Tout retirer"
   },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {Text = "Copier"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Done_Content = {Text = "Me suit"},
@@ -6322,12 +6597,17 @@ local Text_PanelText = readonly({
     Text = "Suivre mutuellement"
   },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Proficiency_Content = {
-    Text = "Victoires cumulées"
+    Text = "Victoires totales"
   },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Remove_Content = {Text = "Éditer"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Save_Content = {Text = "Supprimer"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "Détails des commentaires"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content = {Text = "Annuler"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {Text = "Confirmer"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {
+    Text = "Sélectionner le tour"
   },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {
     Text = "Offre supplémentaire"
@@ -6357,13 +6637,15 @@ local Text_PanelText = readonly({
   PanelText_UI_Recharge_Exchange_Tips_Text_C_illustrate_Content = {
     Text = "Règles du jeu"
   },
-  PanelText_UI_Recharge_Instructions_Text_C_Title_Content = {Text = "Curriculum"},
+  PanelText_UI_Recharge_Instructions_Text_C_Title_Content = {
+    Text = "Registre des sujets"
+  },
   PanelText_UI_Recharge_Instructions_Text_Name_Content = {Text = "Aller"},
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Cost_Tips_Content = {
     Text = "Consommation totale"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "Peut choisir de retirer les articles non nécessaires"
+    Text = "Sélectionne les articles à acheter."
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "Confirmation d'achat"
@@ -6428,7 +6710,7 @@ local Text_PanelText = readonly({
     Text = "Contacter le support"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "*Accumulez jusqu'à 300 cristaux de Silver Core + 3000 Silver Cores"
+    Text = "*Obtenez un total de 6,300 Cœurs d'argent !"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "Reçu aujourd'hui"
@@ -6502,7 +6784,7 @@ local Text_PanelText = readonly({
     Text = "Ravitaillement dans le fourreau"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "*Accumulez jusqu'à 300 + 6000 Argent au total !"
+    Text = "*Obtenez un total de 6,300 Cœurs d'argent !"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {
     Text = "Boutique de Missag"
@@ -6589,7 +6871,9 @@ local Text_PanelText = readonly({
     Text = "Récompense de mission"
   },
   PanelText_UI_Research_Panel_Dispatch_Content_Text_C_Count_Content = {Text = "Règles"},
-  PanelText_UI_Research_Panel_Dispatch_Content_Text_C_Extra_Content = {Text = "[Extra]"},
+  PanelText_UI_Research_Panel_Dispatch_Content_Text_C_Extra_Content = {
+    Text = "[Supplémentaire]"
+  },
   PanelText_UI_Research_Panel_Dispatch_Content_Text_C_NoTask_Content = {
     Text = "Pas de nouvelles missions de collecte pour le moment"
   },
@@ -6958,10 +7242,10 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Mail_Content = {Text = "Règles"},
   PanelText_UI_Social_Panel_HelpList_Text_C_NoTask_Content = {
-    Text = "Aucun Réveiller compatible trouvé, il est recommandé d'ajuster \"filtrer Réveiller\""
+    Text = "Aucune assistance au combat disponible. Veuillez réajuster vos paramètres de filtre"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content = {
-    Text = "Peut utiliser l'Éveillé d'assistance d'un Gardien du Secret avec qui vous vous suivez mutuellement pour participer au combat"
+    Text = "Vous pouvez emprunter les Éveilleurs de vos amis mutuels."
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Title_Content = {
     Text = "Choisissez un soutien"
@@ -7059,14 +7343,14 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Social_Popup_MatchMode_Text_C_FriendlyMatch_Content = {Text = "Choisir"},
   PanelText_UI_Social_Popup_MatchMode_Text_C_FriendlyMatch_Desc_Content = {
-    Text = "<size=25>Le mode de base de traphase, les deux parties utilisent des équipes préparées pour se battre.</size>"
+    Text = "<size=25>Le mode standard des Échecs de Phase. Les deux camps utilisent leurs escouades préparées à l'avance pour le combat.</size>"
   },
   PanelText_UI_Social_Popup_MatchMode_Text_C_FriendlyMatch_Name_Content = {
     Text = "Mode de pré-groupe"
   },
   PanelText_UI_Social_Popup_MatchMode_Text_C_RotationMode_Content = {Text = "Choisir"},
   PanelText_UI_Social_Popup_MatchMode_Text_C_RotationMode_Desc_Content = {
-    Text = "<size=25>Le mode avancé de traphase, les deux parties sélectionnent à tour de rôle des cartes d'un pool aléatoire pour former des decks pour la bataille.</size>"
+    Text = "<size=25>Le mode avancé des Échecs de Phase. Les deux camps sélectionnent à tour de rôle des cartes dans un pool aléatoire.</size>"
   },
   PanelText_UI_Social_Popup_MatchMode_Text_C_RotationMode_Name_Content = {
     Text = "Mode de sélection de roue"
@@ -7123,7 +7407,7 @@ local Text_PanelText = readonly({
     Text = ": Continue ton voyage"
   },
   PanelText_UI_Story_Popup_Curtain_Call_Text_C_Title_Content = {
-    Text = "Mémoire archivée"
+    Text = "Archivage des souvenirs"
   },
   PanelText_UI_Story_Portrait_Test_Text_C_Close_Content = {Text = "Fermer"},
   PanelText_UI_Story_Portrait_Test_Text_C_Hide_Content = {Text = "Cacher"},
@@ -7271,13 +7555,13 @@ local Text_PanelText = readonly({
     Text = "Choisissez un éveillé"
   },
   PanelText_UI_Summon_Popup_OptionalLimit_Text_C_Confirm_Content = {
-    Text = "Confirmer la sélection"
+    Text = "Terminer le choix"
   },
   PanelText_UI_Summon_Popup_OptionalLimit_Text_C_Tip_Content = {
     Text = "Appuyez longuement sur l'éveilleur pour voir les détails"
   },
   PanelText_UI_Summon_Popup_OptionalMixPoolLimit_Text_C_Confirm_Content = {
-    Text = "Confirmer la sélection"
+    Text = "Terminer le choix"
   },
   PanelText_UI_Summon_Popup_OptionalMixPoolLimit_Text_C_Tip_Content = {
     Text = "Appuyez longuement sur l'éveilleur pour voir les détails"
@@ -7292,7 +7576,7 @@ local Text_PanelText = readonly({
     Text = "Don de l'éveillé"
   },
   PanelText_UI_Summon_Popup_Presented_Tip_Text_C_Info_Content = {
-    Text = "Après 150 [Realm Study] réveils, gagnez un des Réveilleurs / Roue du Destin ci-dessus."
+    Text = "Après avoir effectué 150 rééveils de [étude du royaume], vous pouvez obtenir en plus n'importe quel réveilleur ou roue du destin mentionné ci-dessus"
   },
   PanelText_UI_Summon_Popup_Presented_Tip_Text_C_Plan_Content = {
     Text = "Progression"
@@ -7435,7 +7719,7 @@ local Text_PanelText = readonly({
     Text = "Réclamer en un clic"
   },
   PanelText_UI_Task_Popup_Challenge2_Text_C_ReachName_Content = {
-    Text = "\"Tous\" les succès complétés"
+    Text = "«Succès 'Tout' atteint»"
   },
   PanelText_UI_Task_Popup_Challenge_Item1_Text_C_Info1_Content = {
     Text = "Augmenter le niveau d'enquête pour obtenir des récompenses"

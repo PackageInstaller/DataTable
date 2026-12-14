@@ -135,8 +135,7 @@ function DungeonBattleTeachingView:_CreateTableView()
     end
     return #self.stageDataList
   end, function(view, index)
-    do return self._StageCellAtIndex, self, view end
-    return self._StageCellAtIndex, self, view, index
+    return self:_StageCellAtIndex(view, index)
   end)
   local needMoveStageInSight = true
   self.showFadeInAnim = true
@@ -164,8 +163,7 @@ function DungeonBattleTeachingView:_CreateTableView()
     end
     return #self.rewardData
   end, function(view, index)
-    do return self._RewardCellAtIndex, self, view end
-    return self._RewardCellAtIndex, self, view, index
+    return self:_RewardCellAtIndex(view, index)
   end)
 end
 

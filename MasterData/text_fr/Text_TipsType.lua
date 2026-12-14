@@ -11,7 +11,7 @@ local Text_TipsType = readonly({
     Text = ": Confirmation de changement de résolution"
   },
   TipsType_100002_Desc = {
-    Text = "En attente que {s1} accepte une invitation à un rematch"
+    Text = "En attente de l'acceptation de l'invitation de {s1}..."
   },
   TipsType_100002_RightBtnDesc = {Text = "Annuler"},
   TipsType_100002_Title = {
@@ -499,10 +499,10 @@ local Text_TipsType = readonly({
     Text = "Réparation terminée"
   },
   TipsType_10133_Desc = {
-    Text = "Le GM n'a pas pu trouver l'objet correspondant au nom de l'objet [\"..arg1..\"]"
+    Text = "Aucun objet correspondant trouvé pour le nom d'objet [{s1}] lors de l'ajout GM."
   },
   TipsType_10134_Desc = {
-    Text = "L'événement [\"..arg1..\"] n'existe pas"
+    Text = "L'événement [{s1}] n'existe pas."
   },
   TipsType_10135_Desc = {
     Text = "Actuel : appuyez sur {s1}"
@@ -620,9 +620,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
   TipsType_10172_Desc = {
     Text = "Changement réussi"
   },
-  TipsType_10173_Desc = {
-    Text = "Copié dans le presse-papiers"
-  },
+  TipsType_10173_Desc = {Text = "Copié"},
   TipsType_10174_Desc = {
     Text = "Carte de commandement obtenue avec succès"
   },
@@ -730,7 +728,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Nécessite que{s1} atteigne le niveau{s2} pour pouvoir exécuter l'illumination"
   },
   TipsType_10210_Desc = {
-    Text = "«{s1}» est insuffisant"
+    Text = "«{s1}» insuffisant"
   },
   TipsType_10211_Desc = {
     Text = "Pas encore de «{s1}»"
@@ -742,7 +740,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Choisissez d'abord les ressources"
   },
   TipsType_10214_Desc = {
-    Text = "«{s1}» est insuffisant"
+    Text = "«{s1}» insuffisant"
   },
   TipsType_10215_Desc = {
     Text = "Amélioration réussie"
@@ -907,7 +905,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
   },
   TipsType_10271_Desc = {Text = "Confirmer"},
   TipsType_10272_Desc = {
-    Text = "Serveur non disponible, veuillez réessayer plus tard"
+    Text = "Le serveur n'est pas encore disponible. Veuillez réessayer plus tard."
   },
   TipsType_10273_Desc = {
     Text = "Opération réussie"
@@ -1378,7 +1376,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Niveau d'illumination atteint le maximum"
   },
   TipsType_10434_Desc = {
-    Text = "«{s1}» est insuffisant"
+    Text = "«{s1}» insuffisant"
   },
   TipsType_10435_Desc = {
     Text = "Pas de produit à vendre"
@@ -1743,7 +1741,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Vous possédez déjà cette création, impossible de l'obtenir à nouveau"
   },
   TipsType_10558_Desc = {
-    Text = "Sur le point de récupérer le contenu du presse-papiers du système et <Positive:[Coller]> , \nConfirmer ?"
+    Text = "Sur le point de récupérer le contenu du presse-papiers système pour effectuer <Positive:[Coller]>.\nÊtes-vous sûr ?"
   },
   TipsType_10558_LeftBtnDesc = {Text = "Annuler"},
   TipsType_10558_RightBtnDesc = {Text = "Confirmer"},
@@ -1775,7 +1773,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Communication de cœur d'argent anormale, veuillez vérifier le réseau et réessayer ({s1})"
   },
   TipsType_10566_Desc = {
-    Text = "Communication de cœur d'argent anormale, veuillez réessayer plus tard ({s1})"
+    Text = "Erreur de communication de Cœur d'argent, veuillez réessayer plus tard({s1})."
   },
   TipsType_10567_Desc = {
     Text = "Échec de l'obtention des informations du serveur ! {s1}"
@@ -1980,14 +1978,14 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Cette carte sera bientôt défaussée"
   },
   TipsType_10626_Desc = {
-    Text = "Dans Steam, veuillez activer le paramètre suivant : \n[Paramètres Steam - En jeu - Activer le Steam Overlay]\net redémarrez le jeu pour que cela prenne effet."
+    Text = "Activez les options suivantes dans Steam :\n[Paramètres Steam - En jeu - Activer l'interface Steam en jeu]\nRedémarrez le jeu pour appliquer"
   },
   TipsType_10626_RightBtnDesc = {Text = "Confirmer"},
   TipsType_10626_Title = {
     Text = "Avertissement"
   },
   TipsType_10628_Desc = {
-    Text = "Le nouveau nom ne peut pas être identique à l'actuel"
+    Text = "Le nouveau nom ne peut pas être identique au nom actuel."
   },
   TipsType_10629_Desc = {
     Text = "Entrez {s1}~{s2} caractères"
@@ -2062,7 +2060,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Clé non obtenue"
   },
   TipsType_10646_Desc = {
-    Text = "«{s1}» est insuffisant"
+    Text = "«{s1}» insuffisant"
   },
   TipsType_10647_Desc = {
     Text = "L'enquête sur l'événement n'a pas encore commencé, {s1}"
@@ -2107,7 +2105,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Déverrouillé après que le réveilleur ait atteint le grade {s1}"
   },
   TipsType_10709_Desc = {
-    Text = "«{s1}» est insuffisant"
+    Text = "«{s1}» insuffisant"
   },
   TipsType_10710_Desc = {Text = "Épuisé"},
   TipsType_10711_Desc = {
@@ -2144,7 +2142,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Passé en vitesse 2x"
   },
   TipsType_10722_Desc = {
-    Text = "Entrée du campus encombrée, réessayez plus tard"
+    Text = "L'entrée du campus est encombrée, veuillez réessayer plus tard."
   },
   TipsType_10723_Desc = {
     Text = "Sauvegarde réussie"
@@ -2209,9 +2207,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
   TipsType_10745_Desc = {
     Text = "Date d'anniversaire incorrecte, impossible de définir"
   },
-  TipsType_10746_Desc = {
-    Text = "Copié dans le presse-papiers"
-  },
+  TipsType_10746_Desc = {Text = "Copié"},
   TipsType_10747_Desc = {
     Text = "J'aime réussi"
   },
@@ -2240,7 +2236,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Déverrouillage réussi"
   },
   TipsType_10756_Desc = {
-    Text = "Aucun matériau empilable disponible à insérer"
+    Text = "Aucun matériau de Superposition disponible"
   },
   TipsType_10757_Desc = {
     Text = "{s1} a déjà été défié dans cette activité aujourd'hui, ne peut pas être utilisé à nouveau"
@@ -2295,7 +2291,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
   },
   TipsType_10812_Desc = {Text = "Équipé"},
   TipsType_10813_Desc = {
-    Text = "Es-tu sûr que tu veux supprimer le plan [{s1}] ?"
+    Text = "Voulez-vous confirmer la suppression du plan [{s1}] ?"
   },
   TipsType_10813_LeftBtnDesc = {Text = "Annuler"},
   TipsType_10813_RightBtnDesc = {Text = "Confirmer"},
@@ -2315,7 +2311,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Délégation d'aujourd'hui terminée, pas de répétition possible"
   },
   TipsType_10821_Desc = {
-    Text = "Actuellement, aucun matériel disponible, veuillez revenir plus tard"
+    Text = "Aucun ravitaillement disponible pour le moment, veuillez vérifier plus tard."
   },
   TipsType_10822_Desc = {
     Text = "Événement terminé"
@@ -2327,7 +2323,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Nombre de réapprovisionnements épuisé, plus de réserves disponibles"
   },
   TipsType_10825_Desc = {
-    Text = "«{s1}» est insuffisant"
+    Text = "«{s1}» insuffisant"
   },
   TipsType_10826_Desc = {
     Text = "Graines spéciales épuisées, choisissez de semer pour réinitialiser"
@@ -2403,7 +2399,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Terminez l'opération d'enquête 1-15 · Ordinaire pour déverrouiller l'histoire de \"Souvenir\""
   },
   TipsType_10906_Desc = {
-    Text = "\"Point de départ de la réalité\" est insuffisant"
+    Text = "Point de départ réel insuffisant"
   },
   TipsType_10907_Desc = {Text = "Débloqué"},
   TipsType_10908_Desc = {
@@ -2465,7 +2461,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
     Text = "Déverrouillage réussi {s1}, toute l'équipe a été complètement débloquée"
   },
   TipsType_10919_Desc = {
-    Text = "Débloqué après avoir terminé [{s1} : {s2}], souhaitez-vous vous y rendre ?"
+    Text = "Débloqué après avoir terminé [{s1} : {s2}], souhaitez-vous vous rendre à [{s1}] ?"
   },
   TipsType_10919_LeftBtnDesc = {Text = "Annuler"},
   TipsType_10919_RightBtnDesc = {Text = "Confirmer"},
@@ -2634,7 +2630,7 @@ Cette version temporaire n'ouvre que certaines constructions]]
   TipsType_20027_LeftBtnDesc = {Text = "Annuler"},
   TipsType_20027_RightBtnDesc = {Text = "Confirmer"},
   TipsType_20028_Desc = {
-    Text = "Fermer cette interface vous fera renoncer à ramasser [{s1}]. Continuer?"
+    Text = "Fermer cette interface abandonnera la récupération de [{s1}], confirmer l'abandon ?"
   },
   TipsType_20028_LeftBtnDesc = {Text = "Annuler"},
   TipsType_20028_RightBtnDesc = {Text = "Confirmer"},
@@ -3462,7 +3458,7 @@ Effet de recherche : {s2}]]
     Text = "Confirmation de l'enquête"
   },
   TipsType_20132_Desc = {
-    Text = "Si <TipsHighlightText:Fragments de Pacte> sont suffisants, ils seront consommés en premier lors de la vérification.\nS'ils sont insuffisants, <TipsHighlightText:\"{s1}\"> seront automatiquement consommés pour combler la différence."
+    Text = "Après avoir coché, si <TipsHighlightText:pacte résiduel> est suffisant, consommez d'abord le résiduel. \nSi le résiduel est insuffisant, consommez automatiquement <TipsHighlightText:«{s1}»> pour compenser le résiduel"
   },
   TipsType_20132_LeftBtnDesc = {Text = "Annuler"},
   TipsType_20132_RightBtnDesc = {
@@ -3472,7 +3468,7 @@ Effet de recherche : {s2}]]
     Text = "Complétion automatique"
   },
   TipsType_20133_Desc = {
-    Text = "Souhaitez-vous approfondir <TipsHighlightText:\"{s1}\"> avec Gnosis ?"
+    Text = "Voulez-vous approfondir la sagesse de <TipsHighlightText:«{s1}»> ?"
   },
   TipsType_20133_LeftBtnDesc = {Text = "Annuler"},
   TipsType_20133_RightBtnDesc = {Text = "Confirmer"},
@@ -3490,7 +3486,7 @@ Effet de recherche : {s2}]]
     Text = "Confirmation de l'enquête"
   },
   TipsType_20137_Desc = {
-    Text = "Confirmer la consommation de <Blue:\"{s1}\"×{s2}> pour déverrouiller ce morceau ?"
+    Text = "Déverrouiller ce morceau avec <Blue:« {s1} »*{s2}> ?"
   },
   TipsType_20137_LeftBtnDesc = {Text = "Annuler"},
   TipsType_20137_RightBtnDesc = {Text = "Confirmer"},
@@ -3506,7 +3502,7 @@ Effet de recherche : {s2}]]
     Text = "Confirmation de déverrouillage"
   },
   TipsType_20139_Desc = {
-    Text = "Êtes-vous sûr de vouloir consommer <Blue:\"{s1}\"×{s3}> pour déverrouiller <Blue:\"{s2}\"?> ?"
+    Text = "Débloquer <Blue:«{s2}»> avec <Blue:«{s1}»*{s3}>?"
   },
   TipsType_20139_LeftBtnDesc = {Text = "Annuler"},
   TipsType_20139_RightBtnDesc = {Text = "Confirmer"},
@@ -3514,7 +3510,7 @@ Effet de recherche : {s2}]]
     Text = "Confirmation de déverrouillage"
   },
   TipsType_20140_Desc = {
-    Text = "<Blue:\"{s1}\">Vous avez atteint la limite maximale. Réclamer davantage ne vous donnera pas d'objets supplémentaires. Voulez-vous le réclamer ?"
+    Text = "Vous avez atteint la limite maximale de <Blue:{s1}>. Réclamer davantage n'accordera pas d'objets supplémentaires. Voulez-vous continuer ?"
   },
   TipsType_20140_LeftBtnDesc = {Text = "Annuler"},
   TipsType_20140_RightBtnDesc = {Text = "Confirmer"},
@@ -3657,7 +3653,7 @@ Effet de recherche : {s2}]]
     Text = "Choix de rétroaction"
   },
   TipsType_20166_Desc = {
-    Text = "<Yellow:Réveilleur spécial><Del:« Réveilleur spécial »> ne peut pas subir de révision d'illumination"
+    Text = "<Yellow:Réveilleur spécial>« Réveilleur spécial » ne peut pas subir de révision d'illumination"
   },
   TipsType_20167_Desc = {
     Text = "Cette rétroaction a déjà utilisé la <Révision de développement>, veuillez effectuer la <Révision de développement> lors de la prochaine ouverture de rétroaction."
@@ -3736,7 +3732,7 @@ Effet de recherche : {s2}]]
   },
   TipsType_20187_LeftBtnDesc = {Text = "Confirmer"},
   TipsType_20188_Desc = {
-    Text = "Espace de stockage insuffisant, veuillez libérer au moins {s1} d'espace de stockage, faute de quoi des ressources pourraient être perdues pendant l'exécution. Souhaitez-vous poursuivre le téléchargement ?"
+    Text = "Espace de stockage presque plein. \nAu moins {s1} d'espace est requis pour éviter toute perte de données. Continuer quand même ?"
   },
   TipsType_20188_LeftBtnDesc = {Text = "Annuler"},
   TipsType_20188_RightBtnDesc = {Text = "Confirmer"},
@@ -3804,7 +3800,7 @@ Effet de recherche : {s2}]]
     Text = "Confirmer le remplacement"
   },
   TipsType_20202_Desc = {
-    Text = "Es-tu sûr que tu veux supprimer le plan [{s2}] actuellement appliqué à {s1} ?"
+    Text = "Plan appliqué à {s1}, supprimer le plan [{s2}] ?"
   },
   TipsType_20202_LeftBtnDesc = {Text = "Annuler"},
   TipsType_20202_RightBtnDesc = {Text = "Confirmer"},
@@ -3926,7 +3922,7 @@ Effet de recherche : {s2}]]
   },
   TipsType_20221_LeftBtnDesc = {Text = "Confirmer"},
   TipsType_20222_Desc = {
-    Text = "Espace de stockage insuffisant, veuillez libérer au moins {s1} d'espace de stockage, faute de quoi des ressources pourraient être perdues pendant l'exécution. Souhaitez-vous poursuivre le téléchargement ?"
+    Text = "Espace de stockage presque plein. \nAu moins {s1} d'espace est requis pour éviter toute perte de données. Continuer quand même ?"
   },
   TipsType_20222_LeftBtnDesc = {Text = "Annuler"},
   TipsType_20222_RightBtnDesc = {Text = "Confirmer"},
@@ -3970,7 +3966,7 @@ Effet de recherche : {s2}]]
     Text = "Faites glisser la liste vers le bas pour voir plus d'annonces"
   },
   TipsType_20229_Desc = {
-    Text = "<Blue:{s1}> a atteint la limite de niveau d'ascension.\nVoulez-vous continuer à acheter ?\nQuantité restante : {s2}"
+    Text = "«<Blue:{s1}>» a atteint la limite de niveau d'empilement.\nSouhaitez-vous continuer l'achat ?\nQuantité restante : {s2}"
   },
   TipsType_20229_LeftBtnDesc = {Text = "Annuler"},
   TipsType_20229_RightBtnDesc = {Text = "Confirmer"},
@@ -4118,7 +4114,7 @@ Effet de recherche : {s2}]]
     Text = "Un {s1} réveillé déjà localisé, impossible d'utiliser le même type dans l'équipe"
   },
   TipsType_20301_Desc = {
-    Text = "Vous pouvez maintenant passer aux \"Tâches Régulières !\""
+    Text = "Mission active"
   },
   TipsType_20351_Desc = {
     Text = "{s1} insuffisant, souhaitez-vous utiliser {s2}{s3} pour échanger contre {s4}{s5} ?"
@@ -4137,7 +4133,7 @@ Effet de recherche : {s2}]]
     Text = "Confirmer l'invitation"
   },
   TipsType_20353_Desc = {
-    Text = "Le code d'invitation a été copié dans le presse-papiers."
+    Text = "Code d'invitation copié !"
   },
   TipsType_20354_Desc = {
     Text = "Vous êtes déjà l'invitant de l'autre joueur."
@@ -4154,7 +4150,7 @@ Effet de recherche : {s2}]]
     Text = "Confirmation de l'enquête"
   },
   TipsType_20357_Desc = {
-    Text = "Es-tu sûr de ne plus prêter attention à ce gardien {s1} ?"
+    Text = "Êtes-vous sûr de ne plus suivre les {s1} Gardiens du secret sélectionnés ?"
   },
   TipsType_20357_LeftBtnDesc = {Text = "Annuler"},
   TipsType_20357_RightBtnDesc = {Text = "Confirmer"},
@@ -4290,7 +4286,7 @@ Effet de recherche : {s2}]]
     Text = "Avertissement"
   },
   TipsType_AbyssChallengeRevivalTips_Desc = {
-    Text = "La Clé d'argent perçoit une crise fatale. Activer le Corps de Gnosis d'urgence ?\n(La Résurrection consomme 1 Corps de Gnosis d'urgence. Vous en recevez 1 par jour à 9h.)"
+    Text = "La Clé d'argent perçoit une crise fatale. Activer le Corps de Gnosis d'urgence ?\n(La Résurrection consomme {s1} Corps de Gnosis d'urgence. Vous en recevez 1 par jour à 9h.)"
   },
   TipsType_AbyssChallengeRevivalTips_LeftBtnDesc = {Text = "Annuler"},
   TipsType_AbyssChallengeRevivalTips_RightBtnDesc = {Text = "Confirmer"},
@@ -4324,6 +4320,22 @@ Effet de recherche : {s2}]]
   TipsType_AwakerRandomChestConfirm_RightBtnDesc = {Text = "Confirmer"},
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "Confirmation d'utilisation"
+  },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = "Débloquez les Sujets Avancés pour utiliser des Retours en arrière de combat illimités pendant toute la durée de ce Programme.\nDébloquer maintenant ?"
+  },
+  TipsType_BacktrackJumptoPassportTips_LeftBtnDesc = {Text = "Annuler"},
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {Text = "Confirmer"},
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "Inversion temporelle"
+  },
+  TipsType_BacktrackNoActionTips_Desc = {
+    Text = "Vous n'avez effectué aucune action ce tour.\nProcéder à l'Inversion temporelle ?"
+  },
+  TipsType_BacktrackNoActionTips_LeftBtnDesc = {Text = "Annuler"},
+  TipsType_BacktrackNoActionTips_RightBtnDesc = {Text = "Confirmer"},
+  TipsType_BacktrackNoActionTips_Title = {
+    Text = "Inversion temporelle"
   },
   TipsType_BattleCreateFail_Desc = {
     Text = "Échec de la création du combat"
@@ -4423,7 +4435,7 @@ Effet de recherche : {s2}]]
   },
   TipsType_CancelCollectAwakerTips_Desc = {Text = "Annulé"},
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "Souhaitez-vous dépenser «Bon Rose» × {s1} pour effectuer cet achat ?"
+    Text = "Acheter avec « {s1} » × {s2}?"
   },
   TipsType_CoinBulkBuyConfirm_LeftBtnDesc = {Text = "Annuler"},
   TipsType_CoinBulkBuyConfirm_RightBtnDesc = {Text = "Confirmer"},
@@ -4454,10 +4466,17 @@ Effet de recherche : {s2}]]
     Text = "Confirmation d'achat"
   },
   TipsType_EnterSix_DigitPasswordTips_Desc = {
-    Text = "Veuillez entrer <color=#5EF2FF>valeur de phase</color>"
+    Text = "Veuillez entrer la <color=#5EF2FF>valeur de phase</color>"
   },
   TipsType_FilterMaxAwakerCountTips_Desc = {
     Text = "Sélectionnez jusqu'à {s1} Corps éveillés à filtrer"
+  },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = "La Clé d'Argent a détecté un danger mortel. Activer le Corps de Gnosis d'urgence ?\n<Blue:(La première résurrection ne consomme aucun Corps de Gnosis d'urgence)>"
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {Text = "Confirmer"},
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "Confirmation de résurrection"
   },
   TipsType_FollowBackConfirm_Desc = {
     Text = "Êtes-vous sûr de suivre les <color=#5EF2FF>{s1}</color> suiveurs de la page actuelle ?\n\n<color=#96947F>Suivi actuel </color>{s2}<color=#A0A0A0>/{s3}\nImpossible de suivre après avoir atteint la limite</color>"
@@ -4474,6 +4493,13 @@ Effet de recherche : {s2}]]
   TipsType_FrenziedOmenUpgradeConfirm_RightBtnDesc = {Text = "Confirmer"},
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "Confirmation de renforcement"
+  },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = "Une nouvelle version a été détectée, veuillez la mettre à jour sans tarder :\n{s1}\n(Peut être désactivé dans le menu GM)"
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {Text = "Confirmer"},
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "Informations de version"
   },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
     Text = "Cette opération consommera une grande quantité de ressources. Elle est adaptée aux situations où vous souhaitez développer les capacités de l'Éveilleur jusqu'à leurs limites. Confirmer le Renforcement du «Potentiel gnostique» ?"
@@ -4503,6 +4529,9 @@ Effet de recherche : {s2}]]
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "Confirmer le choix"
   },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "Débloqué après avoir terminé le niveau {s1} « {s2} »."
+  },
   TipsType_MainResetBG_Desc = {
     Text = "Avez-vous besoin de restaurer l'arrière-plan du dortoir <Blue:«écran»> et <Blue:«musique»> par défaut ?"
   },
@@ -4512,10 +4541,10 @@ Effet de recherche : {s2}]]
     Text = "Rétablir par défaut"
   },
   TipsType_MultiSelectBox_FixItemTips_Desc = {
-    Text = "Objet fixe obtenu, ne peut pas être modifié"
+    Text = "Objet obtenu de manière fixe, non modifiable"
   },
   TipsType_MultiSelectBox_SelectTips_Desc = {
-    Text = "Veuillez compléter la sélection de tous les articles auto-sélectionnés avant de procéder à l'achat"
+    Text = "Veuillez finaliser toutes vos sélections d'articles optionnels avant de procéder à l'achat"
   },
   TipsType_OppositeSideCancelMatchTips_Desc = {
     Text = "L'adversaire a annulé le match"
@@ -4536,11 +4565,11 @@ Effet de recherche : {s2}]]
     Text = "Échec de l'enquête"
   },
   TipsType_PVEReplayErrorTips_Desc = {
-    Text = "Erreur lors de l'obtention de la rediffusion du combat, veuillez réessayer plus tard"
+    Text = "Erreur lors de la récupération de la rediffusion du combat, veuillez réessayer plus tard"
   },
   TipsType_PVEReplayMaxRounds_Desc = {
     Text = [[
-La lecture a atteint la limite maximale de 25 tours, 
+La lecture a atteint la limite maximale de {s1} tours, 
  fin de la lecture.]]
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {Text = "Confirmer"},
@@ -4562,11 +4591,9 @@ La lecture a atteint la limite maximale de 25 tours,
   TipsType_PVEReplayUnableOperateTips_Desc = {
     Text = "Impossible d'effectuer des actions pendant la lecture du combat"
   },
-  TipsType_PVETeamShareCodeCopyTips_Desc = {
-    Text = "Copié dans le presse-papiers"
-  },
+  TipsType_PVETeamShareCodeCopyTips_Desc = {Text = "Copié"},
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "Échec de l'identification correcte de la formation <color=#5EF2FF>Mission d'enquête</color> dans le presse-papiers"
+    Text = "Aucune composition <color=#5EF2FF>Investigation</color> trouvée dans le presse-papiers"
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = "Voulez-vous confirmer la sauvegarde de la configuration d'équipe correspondant au code d'escouade ?\nLes parties non en main de cette configuration seront laissées vides."
@@ -4594,15 +4621,15 @@ La lecture a atteint la limite maximale de 25 tours,
     Text = "Fin du duel"
   },
   TipsType_PVPSurrenderConfirm_Desc = {
-    Text = "Vous rendez-vous ?"
+    Text = "Souhaites-tu te rendre ?"
   },
   TipsType_PVPSurrenderConfirm_LeftBtnDesc = {Text = "Annuler"},
   TipsType_PVPSurrenderConfirm_RightBtnDesc = {Text = "Confirmer"},
   TipsType_PVPSurrenderConfirm_Title = {
-    Text = "Confirmer la reddition"
+    Text = "Confirmation de reddition"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "Impossible d'identifier correctement la formation <color=#5EF2FF>Échecs de Phase</color> dans le presse-papiers"
+    Text = "Aucune composition <color=#5EF2FF>Traphase</color> trouvée dans le presse-papiers"
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "Faut-il bloquer ce Gardien du Secret ?"
@@ -4616,13 +4643,13 @@ La lecture a atteint la limite maximale de 25 tours,
     Text = "Ce combat de mot de passe a commencé"
   },
   TipsType_PVP_PasswordBattle_OthersEnterTips_Desc = {
-    Text = "Un nouveau gardien est entré dans ce tour de la bataille cryptographique"
+    Text = "Un nouveau Gardien est entré dans ce tour du combat cryptographique"
   },
   TipsType_PVP_PasswordBattle_QueueTips_Desc = {
-    Text = "Actuellement dans la file d'attente..."
+    Text = "Actuellement en file d'attente..."
   },
   TipsType_PVP_PasswordBattle_QuitTips_Desc = {
-    Text = "Voulez-vous sortir de la bataille de mots de passe ?"
+    Text = "Souhaites-tu quitter le combat par valeur de phase ?"
   },
   TipsType_PVP_PasswordBattle_QuitTips_LeftBtnDesc = {Text = "Annuler"},
   TipsType_PVP_PasswordBattle_QuitTips_RightBtnDesc = {Text = "Quitter"},
@@ -4630,19 +4657,19 @@ La lecture a atteint la limite maximale de 25 tours,
     Text = "Confirmation de sortie"
   },
   TipsType_PVP_PasswordBattle_RejectedTips_Desc = {
-    Text = "L'adversaire a refusé de se battre contre vous"
+    Text = "L'adversaire a refusé de combattre contre vous"
   },
   TipsType_PassportHoistTips1_Desc = {
     Text = "«Ion actif basique»\n·Après déblocage, les «Point de départ réel», «Cœur Immaculé», «Expérience» et «Cœur d'argent» obtenus dans les récompenses cumulées d'«Ion actif basique» de l'«Entraînement quotidien» pendant cette période de Sujet principal seront multipliés par 3. Après l'achat du «Sujet principal», la partie du multiplicateur supplémentaire des récompenses cumulées d'«Ion actif basique» déjà réclamées pendant cette période sera rétroactivement accordée."
   },
   TipsType_PassportHoistTips2_Desc = {
-    Text = "«Inversion temporelle»\n·Peut revenir aux tours vécus pendant le combat.\n·Peut retourner à n'importe quel tour parmi les 25 tours précédents du combat.\n·La fonction de retour peut toujours être utilisée pour revenir aux tours précédents après avoir relancé le défi."
+    Text = "«Inversion temporelle»\n·Peut revenir à n'importe quel tour précédent pendant le combat. Vous disposez de 5 utilisations gratuites par jour.\n·Débloquez les Sujets Avancés pour obtenir <color=#5EF2FF>utilisations illimitées</color>.\n·Cette fonction reste utilisable même après avoir relancé le défi."
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = "«Échecs de Phase»\n·Après déblocage, toutes les cartes de «Échecs de Phase» peuvent être utilisées pendant la durée de ce sujet."
   },
   TipsType_Password_CopiedTips_Desc = {
-    Text = "<color=#5EF2FF>La valeur de phase</color> a été copiée dans le presse-papiers"
+    Text = "Le <color=#5EF2FF>Mot de Passe</color> a été copié dans le presse-papiers"
   },
   TipsType_PayMoneyBuyConfirmDescDetail_Desc = {
     Text = "Voulez-vous dépenser <Blue:«Élixir» × {s1} >pour acheter ?\n\n<size=30><color=#ACBFCA>Lors de la consommation d'«Élixir», l'«Élixir» offert est déduit en priorité.\n(Extrait : {s2}, Offert : {s3})</color></size>"
@@ -4671,6 +4698,30 @@ La lecture a atteint la limite maximale de 25 tours,
   TipsType_PvpHideCommentConfirm_Title = {Text = "Cacher"},
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "Anomalie réseau détectée, la recherche de match a été interrompue."
+  },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "Voulez-vous rétablir tous ses commentaires ?"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc = {Text = "Non"},
+  TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc = {Text = "Oui"},
+  TipsType_PvpRecoverHideCommentConfirm_Title = {
+    Text = "Rétablir les commentaires"
+  },
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "Le mode spectateur n'est disponible qu'entre abonnés mutuels."
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "Vous avez été retiré du mode spectateur pour ce combat."
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {Text = "Confirmer"},
+  TipsType_PvpSpectateNotKickTip_Title = {
+    Text = "Avertissement"
+  },
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "L'autre joueur n'est pas actuellement sur Traphase. Impossible d'assister en tant que spectateur."
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "Ce Gardien du secret n'a pas activé le mode spectateur."
   },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = "Vous êtes encore en combat. Souhaitez-vous reprendre le combat précédent ? \n La saison du «Train du Plaisir effréné» a été mise à jour. Continuer le défi vous permettra d'accomplir les missions de la dernière saison, mais vous ne pourrez pas accéder à la «Liste des VIP»."
@@ -4722,13 +4773,13 @@ La lecture a atteint la limite maximale de 25 tours,
     Text = "Les informations de lecture ne peuvent pas être vides"
   },
   TipsType_SchoolConflictTips_Desc = {
-    Text = "Conflit de royaume. Veuillez réajuster la composition."
+    Text = "Il y a un conflit de royaume avec l'Éveilleur dans l'équipe, veuillez procéder à des ajustements."
   },
   TipsType_SelectedAwakensAndCardsExceedLimit_Desc = {
     Text = "Le nombre sélectionné a été dépassé"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "Les données de ce classement n'ont pas encore été entièrement chargées. Veuillez rouvrir l'interface ultérieurement."
+    Text = "Les données de ce classement ne sont pas encore complètement chargées. Veuillez rouvrir l'interface dans un instant."
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {Text = "Confirmer"},
   TipsType_ServerRankDataLoading_Title = {
@@ -4744,6 +4795,16 @@ La lecture a atteint la limite maximale de 25 tours,
   },
   TipsType_SocialRecordHideTips_Desc = {
     Text = "Les archives de combat sont masquées"
+  },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "Cette difficulté ne présente plus aucun suspense pour le Gardien du secret. Le mode Difficile propose des récompenses exclusives, souhaitez-vous relever le défi ?"
+  },
+  TipsType_StageOverkillTips_LeftBtnDesc = {
+    Text = "Une autre fois"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {Text = "Confirmer"},
+  TipsType_StageOverkillTips_Title = {
+    Text = "Une promenade de santé"
   },
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "Veuillez activer l'option «Activer l'interface Steam en jeu» dans «Steam - Paramètres - En jeu» ainsi que dans «Propriétés - Général» du jeu, puis redémarrez le jeu et réessayez."
@@ -4789,6 +4850,16 @@ La lecture a atteint la limite maximale de 25 tours,
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
     Text = "Confirmation de l'enquête"
   },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "Pour garantir la meilleure expérience de scénario, il est conseillé de terminer les enquêtes suivantes."
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_LeftBtnDesc = {Text = "Quitter"},
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "Toujours enquêter"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
+    Text = "Confirmation de l'enquête"
+  },
   TipsType_SummonFailureTips_Desc = {
     Text = "Le coût des matériaux d'Éveil a changé, veuillez réessayer le Ré-éveil"
   },
@@ -4815,7 +4886,7 @@ La lecture a atteint la limite maximale de 25 tours,
     Text = "<Blue:Attention : Une fois la sélection confirmée, il ne sera plus possible de la modifier pour cette période d'activité !>"
   },
   TipsType_SummonType_14SelectLimitTips_Desc = {
-    Text = "Limite de quantité atteinte"
+    Text = "Limite de quantité sélectionnée atteinte"
   },
   TipsType_SummonType_17IncompleteSelectionTips_Desc = {
     Text = "Veuillez compléter tous les types de sélections avant de réessayer"
@@ -4908,7 +4979,7 @@ La lecture a atteint la limite maximale de 25 tours,
     Text = "Confirmation de déliaison"
   },
   TipsType_TryAgainLaterTips_Desc = {
-    Text = "La <color=#5EF2FF>valeur de phase</color> est actuellement en utilisation, veuillez réessayer plus tard"
+    Text = "Le <color=#5EF2FF>Mot de Passe</color> est actuellement utilisé, veuillez réessayer plus tard"
   },
   TipsType_WaitOppositeSideAccept_Desc = {
     Text = [[
@@ -4922,13 +4993,13 @@ d'accepter l'invitation de <Blue:{s2}>]]
   },
   TipsType_WaitOthersEnter_Desc = {
     Text = [[
-Attente d'autres Gardiens pour saisir
+En attente que d'autres Gardiens du secret saisissent
 <Blue:{s1}>
-mot de passe correspondant combat]]
+Combat par valeur de phase]]
   },
   TipsType_WaitOthersEnter_LeftBtnDesc = {Text = "Annuler"},
   TipsType_WaitOthersEnter_RightBtnDesc = {
-    Text = "Copier <color=#5EF2FF>valeur de phase</color>"
+    Text = "Copier la <color=#5EF2FF>valeur de phase</color>"
   },
   TipsType_WaitOthersEnter_Title = {
     Text = "Combat par mot de passe"

@@ -99,8 +99,7 @@ local function get_res_local_params(res_key)
 end
 
 local function escape_pattern(pattern)
-  do return string.gsub, pattern, "([%-%.%+%*%?%[%]%^%$%(%)%#%%])" end
-  return string.gsub, pattern, "([%-%.%+%*%?%[%]%^%$%(%)%#%%])", "%%%1"
+  return string.gsub(pattern, "([%-%.%+%*%?%[%]%^%$%(%)%#%%])", "%%%1")
 end
 
 local function get_game_apply_dest_path(res_key)
@@ -467,8 +466,7 @@ function M.is_split_running()
 end
 
 function M.is_split_pkg_downloaded()
-  do return end
-  return is_split_res_downloaded, nil
+  return is_split_res_downloaded()
 end
 
 function M.set_override_install_handle_complete(enable)

@@ -40,13 +40,11 @@ function ZoneFeatureUtils.IsZoneFeatureOpen(featureName)
 end
 
 function ZoneFeatureUtils.IsJPCBTTest()
-  do return ZoneFeatureUtils.IsZoneFeatureOpen end
-  return ZoneFeatureUtils.IsZoneFeatureOpen, CommonDefine.ZoneFeature.JPCBTTest
+  return ZoneFeatureUtils.IsZoneFeatureOpen(CommonDefine.ZoneFeature.JPCBTTest)
 end
 
 function ZoneFeatureUtils.IsJPPriceSymbol()
-  do return ZoneFeatureUtils.IsZoneFeatureOpen end
-  return ZoneFeatureUtils.IsZoneFeatureOpen, CommonDefine.ZoneFeature.JPPriceSymbol
+  return ZoneFeatureUtils.IsZoneFeatureOpen(CommonDefine.ZoneFeature.JPPriceSymbol)
 end
 
 function ZoneFeatureUtils.IsJPCBTTestThenAlert()
@@ -57,8 +55,7 @@ function ZoneFeatureUtils.IsJPCBTTestThenAlert()
 end
 
 function ZoneFeatureUtils.IsWeaponAutoRefine()
-  do return ZoneFeatureUtils.IsZoneFeatureOpen end
-  return ZoneFeatureUtils.IsZoneFeatureOpen, CommonDefine.ZoneFeature.WeaponAutoRefine
+  return ZoneFeatureUtils.IsZoneFeatureOpen(CommonDefine.ZoneFeature.WeaponAutoRefine)
 end
 
 return ZoneFeatureUtils

@@ -53,8 +53,7 @@ local function _GetOwnerKeyFromStatisticRow(row)
     return nil
   end
   if row.awakerData and row.awakerData.tid then
-    do return tonumber end
-    return tonumber, row.awakerData.tid
+    return tonumber(row.awakerData.tid)
   end
   if row.playerUid then
     return 1
@@ -216,11 +215,9 @@ end
 
 function CopyBattleStatisticViewModel:GetBattleRows()
   if 0 ~= self.selectedOwnerId then
-    do return self.GetSingleAwakerSkillList end
-    return self.GetSingleAwakerSkillList, self
+    return self:GetSingleAwakerSkillList()
   end
-  do return self.GetCurrentSortedDataList end
-  return self.GetCurrentSortedDataList, self
+  return self:GetCurrentSortedDataList()
 end
 
 function CopyBattleStatisticViewModel:GetCurrentSortedDataList()
@@ -256,8 +253,7 @@ function CopyBattleStatisticViewModel:GetSortMetricKey(dim)
 end
 
 function CopyBattleStatisticViewModel:GetSingleRowLabel(row)
-  do return CopyBattleStatisticsDataUtils.ResolveSkillRowDisplayLabel end
-  return CopyBattleStatisticsDataUtils.ResolveSkillRowDisplayLabel, row
+  return CopyBattleStatisticsDataUtils.ResolveSkillRowDisplayLabel(row)
 end
 
 function CopyBattleStatisticViewModel:GetSkillRowCategoryOrderBySlot(row)
@@ -402,11 +398,9 @@ function CopyBattleStatisticViewModel:GetRoundRows()
   local hasSpecificRound = (self.roundFilterIndex or 0) > 0
   if hasSpecificRound then
     if hasSingleOwner then
-      do return self._FilterRoundRowsPositiveMetric, self, self:GetSelectedOwnerRoundStatisticRows() end
-      return self._FilterRoundRowsPositiveMetric, self, self:GetSelectedOwnerRoundStatisticRows()
+      return self:_FilterRoundRowsPositiveMetric(self:GetSelectedOwnerRoundStatisticRows())
     end
-    do return self._FilterRoundRowsPositiveMetric, self, self:GetAllOwnerRoundSkillStatisticRows() end
-    return self._FilterRoundRowsPositiveMetric, self, self:GetAllOwnerRoundSkillStatisticRows()
+    return self:_FilterRoundRowsPositiveMetric(self:GetAllOwnerRoundSkillStatisticRows())
   end
   local roundRows = self._mo:GetRoundSummaryList(self.battleFilterIndex, self.roundFilterIndex)
   if self.tabIndex == TabIndex.Round and (not roundRows or 0 == #roundRows) and self.battleFilterIndex > 0 then
@@ -497,8 +491,7 @@ function CopyBattleStatisticViewModel:GetSelectedOwnerRoundStatisticRows()
       return (a._originIndex or 0) < (b._originIndex or 0)
     end)
   end
-  do return self._FilterRoundRowsPositiveMetric, self end
-  return self._FilterRoundRowsPositiveMetric, self, rst, ipairs(rst)
+  return self:_FilterRoundRowsPositiveMetric(rst)
 end
 
 function CopyBattleStatisticViewModel:GetGlobalRoundOwnerRows()
@@ -587,13 +580,11 @@ end
 
 function CopyBattleStatisticViewModel:GetBattleFilterText(battleIndex)
   if not battleIndex or battleIndex <= 0 then
-    do return LT.Text end
-    return LT.Text, "statistic_battle_filter_all", nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return LT.Text("statistic_battle_filter_all")
   end
   local battleRow, battlePos, battles = self._mo:GetBattleRowByIndex(battleIndex)
   if not battleRow or not battlePos then
-    do return string.format, "%s%d", (LT.Text("statistic_battle_filter_common")) end
-    return string.format, "%s%d", LT.Text("statistic_battle_filter_common"), battleIndex, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return string.format("%s%d", LT.Text("statistic_battle_filter_common"), battleIndex)
   end
   local gearType = tonumber(battleRow.gearType) or 0
   local battleTypeText = LT.Text("statistic_battle_filter_common")
@@ -633,23 +624,19 @@ function CopyBattleStatisticViewModel:GetBattleFilterText(battleIndex)
   if sameCategoryCount <= 1 then
     return battleTypeText
   end
-  do return string.format, "%s%d", battleTypeText end
-  return string.format, "%s%d", battleTypeText, typeOrder, 0, row.gearType, 0, true, CommonDefine.GearItemType.EliteMonster
+  return string.format("%s%d", battleTypeText, typeOrder)
 end
 
 function CopyBattleStatisticViewModel:GetRoundFilterText()
   if self.roundFilterIndex > 0 then
-    do return LT.Textf, "statistic_bout_filter_turn" end
-    return LT.Textf, "statistic_bout_filter_turn", self.roundFilterIndex
+    return LT.Textf("statistic_bout_filter_turn", self.roundFilterIndex)
   end
-  do return LT.Text end
-  return LT.Text, "statistic_bout_filter_all", self.roundFilterIndex
+  return LT.Text("statistic_bout_filter_all")
 end
 
 function CopyBattleStatisticViewModel:GetDataTypeText()
   local dimTextKey = self.roundDataTypeDim == SortDim.Shield and "statistic_type_filter_block" or self.roundDataTypeDim == SortDim.Heal and "statistic_type_filter_heal" or "statistic_type_filter_damage"
-  do return LT.Text end
-  return LT.Text, dimTextKey
+  return LT.Text(dimTextKey)
 end
 
 return CopyBattleStatisticViewModel

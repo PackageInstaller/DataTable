@@ -53,6 +53,31 @@ function UICompAwakerPortrait:SetAwakerTid(awakerTid)
   self:_RefreshPoitrait()
 end
 
+function UICompAwakerPortrait:SetPortraitNo(portraitNo)
+  self.portraitNoFromParam = portraitNo
+  self.awakerTid = nil
+  self:_RefreshPoitrait()
+end
+
+function UICompAwakerPortrait:PlayShowAni()
+  self.playShowAni = true
+  self:PlayAppearAnim()
+end
+
+function UICompAwakerPortrait:ChangeMaterialMask(maskPath)
+  self.maskPath = maskPath
+  if self.awakerImgComp then
+    self:_ChangeMaterialMask()
+  end
+end
+
+function UICompAwakerPortrait:_ChangeMaterialMask()
+  if not (not self.screenSpaceMask and self.maskPath) or not self.awakerImg then
+    return
+  end
+  MaterialUtils.SetUIImageMaterialMask(self.awakerImg, self.maskPath, self)
+end
+
 function UICompAwakerPortrait:SetFace(faceName)
   if not self.faceImg then
     return
@@ -87,6 +112,9 @@ function UICompAwakerPortrait:_RefreshPoitrait()
   local awakerTid = self.awakerTid
   local awakerCfg = awakerTid and DT.AwakerConfig[awakerTid]
   self.portraitNo = self.portraitNoFromParam or awakerCfg and awakerCfg.AwakerResNum
+  if not self.portraitNo then
+    return
+  end
   self.animationMode = self.showAni and AwakerDataUtils.IsOriginType(awakerTid)
   local prefabKey = PortraitUtils.GetFullName(self.portraitNo, self.portraitType)
   if not DT.GetPortraitCenter(prefabKey) then
@@ -109,6 +137,7 @@ function UICompAwakerPortrait:_RefreshPoitrait()
   self.goPortrait = go
   self:_InitPortraitObject()
   self:_ApplyMaterial()
+  self:_ChangeMaterialMask()
   self:_PositionedPortrait()
   self:SetFace(nil)
   self:PlayAppearAnim()

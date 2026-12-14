@@ -26,8 +26,7 @@ function TaskPlayerLevelView:_BindTaskView()
     end
     return #self.taskList
   end, function(view, index)
-    do return self._TaskCellAtIndex, self, view end
-    return self._TaskCellAtIndex, self, view, index
+    return self:_TaskCellAtIndex(view, index)
   end, function()
     return 926, 150
   end)

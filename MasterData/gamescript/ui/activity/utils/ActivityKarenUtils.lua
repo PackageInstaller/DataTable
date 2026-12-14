@@ -1,8 +1,7 @@
 local ActivityKarenUtils = {}
 
 function ActivityKarenUtils.GetSignTaskDataList(activityData)
-  do return ActivityDataUtils.GetActivityTaskDataListByCompleteCond, activityData end
-  return ActivityDataUtils.GetActivityTaskDataListByCompleteCond, activityData, TaskDefine.CompleteCond.TaskLoginDays
+  return ActivityDataUtils.GetActivityTaskDataListByCompleteCond(activityData, TaskDefine.CompleteCond.TaskLoginDays)
 end
 
 local notContainsCompleteCondList = {
@@ -128,8 +127,7 @@ function ActivityKarenUtils.CheckKarenCanInsertAvg()
   if not unlock then
     return false
   end
-  do return ActivityManager.Instance.IsActivityOpenByType, ActivityManager.Instance end
-  return ActivityManager.Instance.IsActivityOpenByType, ActivityManager.Instance, ActivityDefine.ActivityType.GoldenWeekActivity
+  return ActivityManager.Instance:IsActivityOpenByType(ActivityDefine.ActivityType.GoldenWeekActivity)
 end
 
 return ActivityKarenUtils

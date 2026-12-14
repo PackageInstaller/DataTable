@@ -96,8 +96,7 @@ function AbyssExtChallengeModel:GetMonsterTidList(stageTid, isSort)
   if nil == isSort then
     isSort = true
   end
-  do return CopyDataUtils.GetStageMonsterWithAffixList, stageTid end
-  return CopyDataUtils.GetStageMonsterWithAffixList, stageTid, isSort
+  return CopyDataUtils.GetStageMonsterWithAffixList(stageTid, isSort)
 end
 
 function AbyssExtChallengeModel:GetPassedAwakerDataList(stageTid)
@@ -110,11 +109,9 @@ end
 function AbyssExtChallengeModel:GetChallengeScore(stageTid)
   local stageConfig = CopyDataUtils.GetStageConfig(stageTid) or {}
   if tonumber(stageConfig.AbyssChallengeScore) then
-    do return tonumber end
-    return tonumber, stageConfig.AbyssChallengeScore
+    return tonumber(stageConfig.AbyssChallengeScore)
   end
-  do return table.unpack end
-  return table.unpack, stageConfig.AbyssChallengeScore or {}
+  return table.unpack(stageConfig.AbyssChallengeScore or {})
 end
 
 function AbyssExtChallengeModel:GetChallengeExtraScore(stageTid)
@@ -129,8 +126,7 @@ end
 function AbyssExtChallengeModel:GetChallengeTotalScore(stageTid)
   local stageConfig = CopyDataUtils.GetStageConfig(stageTid) or {}
   if tonumber(stageConfig.AbyssChallengeScore) then
-    do return tonumber end
-    return tonumber, stageConfig.AbyssChallengeScore, nil, nil
+    return tonumber(stageConfig.AbyssChallengeScore)
   end
   local normalScore, extraScore = table.unpack(stageConfig.AbyssChallengeScore or {})
   return (normalScore or 0) + (extraScore or 0)

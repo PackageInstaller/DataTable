@@ -23,8 +23,7 @@ function M.check_token(_outsource, _info)
 end
 
 function M.merge_info(info, pinfo)
-  do return M.merge_helper, info end
-  return M.merge_helper, info, pinfo
+  return M.merge_helper(info, pinfo)
 end
 
 function M.simple_token()

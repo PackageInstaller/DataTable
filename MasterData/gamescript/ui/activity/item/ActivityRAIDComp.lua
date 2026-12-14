@@ -77,8 +77,7 @@ function ActivityRAIDComp:BindProgress()
   self.binder:BindToRaw(function()
     self:RefreshProgressText()
   end, function()
-    do return self.GetRaidAchievementProgress end
-    return self.GetRaidAchievementProgress, self
+    return self:GetRaidAchievementProgress()
   end)
   self.binder:BindComponent(UICompRedDotNewVue(self.ui.NewTag_Challenge, RedDotDefine.DynamicRedDotID.ActivityWorldBossStageGroupEntry, {
     activityTid = self.activityTid
@@ -96,8 +95,7 @@ function ActivityRAIDComp:BindWorldRaidProgress()
     self:_EnsureRaidMilestoneCells()
     self:_ApplyWorldRaidProgressVisual(cbinder, self:GetWorldRaidKillTotal())
   end, function()
-    do return ActivityRaidUtils.GetWorldProgressRawKey, self.activityTid end
-    return ActivityRaidUtils.GetWorldProgressRawKey, self.activityTid, self.activityConfig
+    return ActivityRaidUtils.GetWorldProgressRawKey(self.activityTid, self.activityConfig)
   end)
   self.binder:BindTimer(5, -1, System.fn(self, self._OnWorldRaidProgressTimerTick), nil)
 end
@@ -109,8 +107,7 @@ function ActivityRAIDComp:_OnWorldRaidProgressTimerTick()
 end
 
 function ActivityRAIDComp:GetWorldRaidKillTotal()
-  do return ActivityRaidUtils.ResolveWorldKillDisplayCount, self.activityTid end
-  return ActivityRaidUtils.ResolveWorldKillDisplayCount, self.activityTid, self.activityConfig
+  return ActivityRaidUtils.ResolveWorldKillDisplayCount(self.activityTid, self.activityConfig)
 end
 
 function ActivityRAIDComp:_OnWorldBossKillCountReady()
@@ -146,8 +143,7 @@ function ActivityRAIDComp:_GetRaidWorldMilestoneRows()
 end
 
 function ActivityRAIDComp:_GetRaidWorldProgressCap()
-  do return ActivityRaidUtils.GetWorldProgressCap, self:_GetRaidWorldMilestoneRows() end
-  return ActivityRaidUtils.GetWorldProgressCap, self:_GetRaidWorldMilestoneRows()
+  return ActivityRaidUtils.GetWorldProgressCap(self:_GetRaidWorldMilestoneRows())
 end
 
 function ActivityRAIDComp:_EnsureRaidMilestoneCells()

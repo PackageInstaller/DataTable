@@ -95,13 +95,20 @@ end
 
 function SocialRelationListItem:_OnBindPlayerInfo()
   local binder, facade = self.binder, self.facade
-  binder:BindComponent((CommonHeadItem(self.ui.UI_Common_Head, {
+  if self._headIconComp and self._headIconComp.binder then
+    if self._headIconComp.binder.iconMgr then
+      self._headIconComp.binder.iconMgr:ClearAll()
+    end
+    self._headIconComp.binder:teardown()
+  end
+  local comp = binder:BindComponent((CommonHeadItem(self.ui.UI_Common_Head, {
     clickCb = function()
       SocialDataUtils.OpenPlayerInfoPanel(SocialDefine.PlayerInfoPage.Overview, facade.uid)
     end,
     headIcon = ItemDataUtils.GetAvatarIcon(facade.icon),
     frameIcon = ItemDataUtils.GetItemIcon(facade.avatarFrame)
   })))
+  self._headIconComp = comp
   binder:SetText(self.ui.Text_Lv, LT.Text(string.format("（Lv.%s）", facade.level)))
   binder:SetText(self.ui.Text_Name, LT.Text(SocialDataUtils.GetPlayerName(facade)))
   local node = facade.note
@@ -228,14 +235,12 @@ function SocialRelationListItem:_OnBindAwaker()
   binder:SetImage(self.ui.Image_Career_Icon, AwakerDataUtils.GetSchoolIcon(awakerCfg.School))
   if self.ui.Image_PremiumCardFace then
     binder:BindToVisible(self.ui.Image_PremiumCardFace, function()
-      do return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerTid end
-      return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerTid, assistAwakerData
+      return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, assistAwakerData, true)
     end)
   end
   if self.ui.Image_AwakerFavor then
     binder:BindToVisible(self.ui.Image_AwakerFavor, function()
-      do return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerTid end
-      return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, awakerTid, assistAwakerData
+      return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, assistAwakerData, true)
     end)
   end
   binder:SetText(self.ui.Text_Awaker_Lv, LT.Text(string.format("Lv.%s", assistAwakerData.level)))
@@ -325,8 +330,7 @@ function SocialRelationListItem:_OnBindAttentionGroup()
               FriendMatchMgr.Instance:LaunchFriendGame(facade)
             end,
             checkUnlockFunc = function()
-              do return FriendMatchMgr.Instance.IsCanFriendGame, FriendMatchMgr.Instance end
-              return FriendMatchMgr.Instance.IsCanFriendGame, FriendMatchMgr.Instance, facade
+              return FriendMatchMgr.Instance:IsCanFriendGame(facade)
             end
           },
           {
@@ -432,17 +436,13 @@ function SocialRelationListItem:GetVistedTime(timeStamp)
     return ""
   end
   if d >= 1 then
-    do return LT.Textf, "SocialSystemVisitedDaysAgo", math.min(MAX_SOCIAL_TIME, math.floor(d)) end
-    return LT.Textf, "SocialSystemVisitedDaysAgo", math.min(MAX_SOCIAL_TIME, math.floor(d))
+    return LT.Textf("SocialSystemVisitedDaysAgo", math.min(MAX_SOCIAL_TIME, math.floor(d)))
   elseif h >= 1 then
-    do return LT.Textf, "SocialSystemVisitedHoursAgo", math.floor(h) end
-    return LT.Textf, "SocialSystemVisitedHoursAgo", math.floor(h)
+    return LT.Textf("SocialSystemVisitedHoursAgo", math.floor(h))
   elseif m >= 1 then
-    do return LT.Textf, "SocialSystemVisitedMinutesAgo", math.floor(m) end
-    return LT.Textf, "SocialSystemVisitedMinutesAgo", math.floor(m)
+    return LT.Textf("SocialSystemVisitedMinutesAgo", math.floor(m))
   end
-  do return LT.Text end
-  return LT.Text, "SocialSystemJustVisited", math.floor(m)
+  return LT.Text("SocialSystemJustVisited")
 end
 
 function SocialRelationListItem:GetNewFansTime(timeStamp)
@@ -451,17 +451,13 @@ function SocialRelationListItem:GetNewFansTime(timeStamp)
     return ""
   end
   if d >= 1 then
-    do return LT.Textf, "Socialize_FollowTime_Day", math.min(MAX_SOCIAL_TIME, math.floor(d)) end
-    return LT.Textf, "Socialize_FollowTime_Day", math.min(MAX_SOCIAL_TIME, math.floor(d))
+    return LT.Textf("Socialize_FollowTime_Day", math.min(MAX_SOCIAL_TIME, math.floor(d)))
   elseif h >= 1 then
-    do return LT.Textf, "Socialize_FollowTime_Hour", math.floor(h) end
-    return LT.Textf, "Socialize_FollowTime_Hour", math.floor(h)
+    return LT.Textf("Socialize_FollowTime_Hour", math.floor(h))
   elseif m >= 1 then
-    do return LT.Textf, "Socialize_FollowTime_Minute", math.floor(math.max(m)) end
-    return LT.Textf, "Socialize_FollowTime_Minute", math.floor(math.max(m))
+    return LT.Textf("Socialize_FollowTime_Minute", math.floor(math.max(m)))
   end
-  do return LT.Text end
-  return LT.Text, "Socialize_FollowTime_JustNow", math.floor(math.max(m))
+  return LT.Text("Socialize_FollowTime_JustNow")
 end
 
 function SocialRelationListItem:GetRecordText(timeStamp, goodReason)
@@ -470,17 +466,13 @@ function SocialRelationListItem:GetRecordText(timeStamp, goodReason)
     return ""
   end
   if d >= 1 then
-    do return LT.Textf, "SocializeAdmireTime_Day", math.floor(d) end
-    return LT.Textf, "SocializeAdmireTime_Day", math.floor(d)
+    return LT.Textf("SocializeAdmireTime_Day", math.floor(d))
   elseif h >= 1 then
-    do return LT.Textf, "SocializeAdmireTime_Hour", math.floor(h) end
-    return LT.Textf, "SocializeAdmireTime_Hour", math.floor(h)
+    return LT.Textf("SocializeAdmireTime_Hour", math.floor(h))
   elseif m >= 1 then
-    do return LT.Textf, "SocializeAdmireTime_Minute", math.floor(math.max(m)) end
-    return LT.Textf, "SocializeAdmireTime_Minute", math.floor(math.max(m))
+    return LT.Textf("SocializeAdmireTime_Minute", math.floor(math.max(m)))
   end
-  do return LT.Text end
-  return LT.Text, "SocializeAdmireTime_JustNow", math.floor(math.max(m))
+  return LT.Text("SocializeAdmireTime_JustNow")
 end
 
 return SocialRelationListItem

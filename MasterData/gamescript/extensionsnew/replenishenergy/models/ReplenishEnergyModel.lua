@@ -48,14 +48,15 @@ function ReplenishEnergyModel:GetParamByExchangeType(exchangeType)
     local restoreNum = tonumber(DT.GetConstant("ReplenishEnergyItemRestoreNum"))
     return restoreNum
   elseif CommonDefine.ExchangeType.DiamondExchange == exchangeType then
-    local costCnt = PlayerDataUtils.GetCurrentBuyEnergyCost()
-    local getCnt = PlayerDataUtils.GetEnergyRestoreNum(DataCenter.playerData.DRole.level)
-    local leftBuyTimes = PlayerDataUtils.GetEnergyLeftBuyTimes()
-    if leftBuyTimes <= 0 then
-      leftBuyTimes = 0
-    end
-    return costCnt, getCnt, leftBuyTimes
+    return self:GetEnergyBuyData(1)
   end
+end
+
+function ReplenishEnergyModel:GetEnergyBuyData(payCount)
+  local leftBuyTimes = math.max(0, PlayerDataUtils.GetEnergyLeftBuyTimes())
+  local getCnt = PlayerDataUtils.GetEnergyRestoreNum(DataCenter.playerData.DRole.level)
+  local costCnt, maxBuyTimes = PlayerDataUtils.GetCurrentBuyEnergyCost(payCount)
+  return costCnt, getCnt * maxBuyTimes, leftBuyTimes
 end
 
 function ReplenishEnergyModel:GetComfirmDescByExchangeType(exchangeType)
@@ -63,14 +64,23 @@ function ReplenishEnergyModel:GetComfirmDescByExchangeType(exchangeType)
   return btnDesc
 end
 
+local descLangData
+
 function ReplenishEnergyModel:ShowExchangeDesc(tid)
   local exchangeType = self:GetExchangeDescType(tid)
-  local langData = "ReplenishEnergy_ExchangeDesc" .. exchangeType
-  local subLangData = "ReplenishEnergy_ExchangeSubDesc" .. exchangeType
-  local desc = LT.Textf(langData, self:GetParamByExchangeType(exchangeType))
-  local subDesc = LT.Text(subLangData)
+  local desc = ""
+  if CommonDefine.ExchangeType.EnergyItemExchange == exchangeType then
+    desc = LT.Textf("ReplenishEnergy_ExchangeDesc1", self:GetParamByExchangeType(exchangeType))
+  elseif CommonDefine.ExchangeType.DiamondExchange == exchangeType then
+    local leftBuyTimes = math.max(0, PlayerDataUtils.GetEnergyLeftBuyTimes())
+    desc = LT.Textf("ReplenishEnergy_ExchangeSubDesc2", leftBuyTimes)
+  end
   self:SetFrequencyDesc(desc)
-  self:SetPromptDesc(subDesc)
+end
+
+function ReplenishEnergyModel:ShowPayCostDesc(payCount)
+  local desc = LT.Textf("ReplenishEnergy_ExchangeDesc2", self:GetEnergyBuyData(payCount))
+  return desc
 end
 
 function ReplenishEnergyModel:CheckNeedShowRestoreInfo()

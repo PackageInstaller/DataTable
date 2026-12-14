@@ -18,5 +18,4 @@ KeeperSkillDefine.ToggleList = Readonly({
     classify = "KeyType_5"
   }
 })
-do return Readonly, KeeperSkillDefine end
-return Readonly, KeeperSkillDefine, "KeeperSkillDefine"
+return Readonly(KeeperSkillDefine, "KeeperSkillDefine")

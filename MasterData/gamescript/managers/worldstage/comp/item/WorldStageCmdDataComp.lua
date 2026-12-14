@@ -1,5 +1,5 @@
 local WorldStageCmdDataComp = System.NewComponent("WorldStageCmdDataComp")
-local WorldStageSelectSingleCardPanel_MaxCardCount = 5
+local WorldStageSelectSingleCardView_MaxCardCount = 5
 
 function WorldStageCmdDataComp:ctor(stageComp)
   self.stageComp = stageComp
@@ -40,8 +40,12 @@ function WorldStageCmdDataComp:OnMapEnterFinished()
 end
 
 function WorldStageCmdDataComp:IsHaveCmdData()
-  do return table.next end
-  return table.next, self.cmdDataList
+  return table.next(self.cmdDataList)
+end
+
+function WorldStageCmdDataComp:DiscardPendingCmdData()
+  self.cmdDataList = {}
+  self:SetBusy(false)
 end
 
 function WorldStageCmdDataComp:OnNewCmdData(cmdData)
@@ -143,7 +147,7 @@ function WorldStageCmdDataComp:SelectAwakenCard(cmdUid, targetData)
 end
 
 function WorldStageCmdDataComp:SelectAwaker(cmdUid, targetData)
-  UIManager.Instance:Reopen(Urls.DbgMainCopyAwakerSelectionPanel, targetData.chooseData, function(uid)
+  UIManager.Instance:Reopen(Urls.WorldStageCopyAwakerSelectionView, targetData.chooseData, function(uid)
     if type(uid) == "table" then
       self:ReqCmdChooseTarget(cmdUid, uid)
     else
@@ -173,14 +177,14 @@ function WorldStageCmdDataComp:SelectCard(cmdUid, targetData)
     return a.sortIndex < b.sortIndex
   end)
   local chooseNum = targetData.chooseNum or 1
-  if #showCards <= WorldStageSelectSingleCardPanel_MaxCardCount and chooseNum <= 1 then
-    self:OpenWorldStageSelectSingleCardPanel(showCards, cmdUid, targetData)
+  if #showCards <= WorldStageSelectSingleCardView_MaxCardCount and chooseNum <= 1 then
+    self:OpenWorldStageSelectSingleCardView(showCards, cmdUid, targetData)
   else
-    self:OpenWorldStageCardSelectPanel(showCards, cmdUid, targetData)
+    self:OpenWorldStageCardSelectView(showCards, cmdUid, targetData)
   end
 end
 
-function WorldStageCmdDataComp:OpenWorldStageSelectSingleCardPanel(showCards, cmdUid, targetData)
+function WorldStageCmdDataComp:OpenWorldStageSelectSingleCardView(showCards, cmdUid, targetData)
   local function onSelectComplete(cardUid)
     self:ReqCmdChooseTarget(cmdUid, {cardUid})
     
@@ -190,12 +194,12 @@ function WorldStageCmdDataComp:OpenWorldStageSelectSingleCardPanel(showCards, cm
   local desc = targetData.desc or "ResonanceSelectCard"
   local properties = {}
   properties.callback = onSelectComplete
-  properties.title = LT.Text(desc)
-  UIManager.Instance:Show(Urls.WorldStageSelectSingleCardPanel, showCards, properties)
+  properties.title = desc
+  UIManager.Instance:Show(Urls.WorldStageSelectSingleCardView, showCards, properties)
   self:SetMapClickable(false)
 end
 
-function WorldStageCmdDataComp:OpenWorldStageCardSelectPanel(showCards, cmdUid, targetData, desc)
+function WorldStageCmdDataComp:OpenWorldStageCardSelectView(showCards, cmdUid, targetData, desc)
   local function onSelectComplete(cardUids)
     Logger.Info("onSelectComplete", table.tostring(cardUids))
     
@@ -215,8 +219,8 @@ function WorldStageCmdDataComp:OpenWorldStageCardSelectPanel(showCards, cmdUid, 
   else
     properties.minSelectNum = 0
   end
-  print("OpenWorldStageCardSelectPanel", table.tostring(targetData))
-  UIManager.Instance:Show(Urls.WorldStageCardSelectPanel, showCards, properties)
+  print("OpenWorldStageCardSelectView", table.tostring(targetData))
+  UIManager.Instance:Show(Urls.WorldStageCardSelectView, showCards, properties)
   self:SetMapClickable(false)
 end
 
@@ -225,15 +229,16 @@ function WorldStageCmdDataComp:CmdGainRelic(cmdUid, targetData)
     confirmCb = function(uids, callFunc)
       self:ReqCmdChooseTarget(cmdUid, uids, callFunc)
     end,
+    cmdUid = cmdUid,
     maxCount = targetData.chooseNum,
     mustSelect = 1 == targetData.isAllChoose,
     relics = targetData.chooseData,
     titleStr = self.GetTreeSelectTitleDesc(targetData.desc, targetData.chooseNum)
   }
   if #targetData.chooseData > 3 then
-    UIManager.Instance:InsertCopyUIShowQueue(Urls.WorldStageRelicSelectPanel, userData)
+    UIManager.Instance:InsertCopyUIShowQueue(Urls.WorldStageRelicSelectView, userData)
   else
-    UIManager.Instance:InsertCopyUIShowQueue(Urls.WorldStageRelicThreeSelectPanel, userData)
+    UIManager.Instance:InsertCopyUIShowQueue(Urls.WorldStageRelicThreeSelectView, userData)
   end
 end
 
@@ -272,7 +277,9 @@ function WorldStageCmdDataComp:CmdConfirmEnchant(cmdUid, targetData)
     {
       gainNum = 1,
       type = "enchant",
-      items = data
+      items = data,
+      cmdUid = cmdUid,
+      enchantToUid = enchantToUid
     },
     function(r)
       Logger.Info("Callback====>", r)
@@ -287,14 +294,14 @@ function WorldStageCmdDataComp:CmdConfirmEnchant(cmdUid, targetData)
     end
   }
   if #data <= 4 then
-    local isOpened = UIManager.Instance:GetWindow(Urls.WorldStageBattleRewardPanel) ~= nil
+    local isOpened = UIManager.Instance:GetWindow(Urls.WorldStageBattleRewardView) ~= nil
     if isOpened then
-      UIManager.Instance:Reopen(Urls.WorldStageBattleRewardPanel, table.unpack(panelParam))
+      UIManager.Instance:Reopen(Urls.WorldStageBattleRewardView, table.unpack(panelParam))
     else
-      UIManager.Instance:InsertCopyUIReopenQueue(Urls.WorldStageBattleRewardPanel, table.unpack(panelParam))
+      UIManager.Instance:InsertCopyUIReopenQueue(Urls.WorldStageBattleRewardView, table.unpack(panelParam))
     end
   else
-    self:OpenWorldStageCardSelectPanel(data, cmdUid, targetData)
+    self:OpenWorldStageCardSelectView(data, cmdUid, targetData)
   end
 end
 

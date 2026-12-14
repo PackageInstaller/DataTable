@@ -65,16 +65,14 @@ function MainCopyEnchantGroupItem:_GetEnchantGroupName()
   if not self.model then
     return ""
   end
-  do return self.model.GetEnchantGroupName, self.model end
-  return self.model.GetEnchantGroupName, self.model, self.groupTid
+  return self.model:GetEnchantGroupName(self.groupTid)
 end
 
 function MainCopyEnchantGroupItem:_GetEnchantList()
   if not self.model then
     return {}
   end
-  do return self.model.GetEnchantListByGroup, self.model end
-  return self.model.GetEnchantListByGroup, self.model, self.groupTid
+  return self.model:GetEnchantListByGroup(self.groupTid)
 end
 
 function MainCopyEnchantGroupItem:GetItemSize()

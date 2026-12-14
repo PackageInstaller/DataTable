@@ -42,15 +42,12 @@ function BECreateSkillPhase:AfterEffect()
       self.processingCmd:OnEnterFinishPhase()
       self.processingCmd:ClearStats()
       self:__FireSkillCmdFinish()
-      do return self.RunSubEffect end
-      return self.RunSubEffect, self
+      return self:RunSubEffect()
     else
-      do return self.EffectEnd end
-      return self.EffectEnd, self
+      return self:EffectEnd()
     end
   else
-    do return self.RunSubEffect end
-    return self.RunSubEffect, self
+    return self:RunSubEffect()
   end
 end
 
@@ -63,8 +60,7 @@ function BECreateSkillPhase:EffectEnd()
       self.battleEngine:AddPassTime(math.max(0, self.beginTime + duration - curPassTime))
     end
   end
-  do return Super.EffectEnd end
-  return Super.EffectEnd, self, 0, self.battleEngine.AddPassTime, self.battleEngine, math.max(0, self.beginTime + duration - curPassTime)
+  return Super.EffectEnd(self)
 end
 
 function BECreateSkillPhase:__FireSkillCmdFinish()

@@ -178,7 +178,7 @@ local Text_Mail = readonly({
     Text = "Hoa thuỷ tiên"
   },
   Mail_123134_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Trong bản cập nhật V2.4.0, vấn đề nhận thưởng 3 sao trong thử thách \"Tạm biệt vùng đất không bao giờ\" và \"Tạm biệt, vùng đất không bao giờ\" trong \"Thế giới giấc mơ khác\" của bạn đã xảy ra bất thường. Theo điều tra trước đó và ghi chép vượt qua thử thách của bạn, chúng tôi sẽ gửi cho bạn một lần toàn bộ nội dung phần thưởng chưa nhận được trước đó. Xin vui lòng kiểm tra."
+    Text = "Người giữ bí mật kính mến:\n        Trong bản cập nhật V2.4.0, chúng tôi đã khắc phục sự cố nhận phần thưởng khiêu chiến 3 sao bất thường trong \"Thế giới Mộng Ảo\" của \"Tạm biệt Xứ sở Bao giờ cũng không\" và \"Tạm biệt, Xứ Sở Vĩnh Hằng\". Căn cứ vào kỷ lục điều tra và Hoàn thành trước đó của bạn, chúng tôi sẽ phát bù một lần nội dung phần thưởng chưa thể nhận trước đây cho bạn. Vui lòng nhận."
   },
   Mail_123134_Name = {
     Text = "Phát thưởng bù đắp cho Thế giới Mộng Ảo V2.4.0"
@@ -247,15 +247,6 @@ local Text_Mail = readonly({
     Text = "Nói đi, bạn muốn ai chết?"
   },
   Mail_123644_Sender = {Text = "Helot"},
-  Mail_124059_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n Hoạt động \"Lễ tế thẳm sâu·tái hiện\"đã kết thúc, hiện tại sẽ chuyển đổi số lượng \"nước mắt của người thờ cúng\",\"Máu của người thờ cúng\" và\"tủy của người tế lễ\" còn lại của Người Giữ Gìn theo tỷ lệ mỗi cái đổi được \"Vé hoa hồng vàng\" × 40, xin Người Giữ Gìn nhớ kiểm tra."
-  },
-  Mail_124059_Name = {
-    Text = "Thu hồi tiền tệ hoạt động của Lễ tế thẳm sâu"
-  },
-  Mail_124059_Sender = {
-    Text = "Hội đồng Misaque"
-  },
   Mail_124290_Desc = {
     Text = "Người giữ bí mật: \n\n Như bạn đã biết, niềm vui đối với tôi thực sự là một cảm xúc hơi xa lạ. \n Tôi thường cảm thấy, thế giới thường ngày là sự ồn ào trên mặt nước mà tôi không thể hiểu, trước khi tôi kịp hòa nhập vào đó, sự héo mòn của tôi đã đến. \n Thỉnh thoảng nó khiến tôi cảm thấy ao ước, nhưng nhiều hơn là khiến tôi bối rối và ngạt thở. Chỉ trong những ngày như hôm nay, để không khiến bố mẹ buồn, tôi đều cố gắng chịu đựng… cho đến khi đến ngày giải thoát, cho đến khi biển chấp nhận tôi. \n Tôi tưởng rằng, chỉ có nước sâu thẳm mới là nơi trở về của tôi. Tuy nhiên, Người Giữ Gìn, vì bạn và sự hiện diện của các bạn Misaque, ngay cả như tôi, một người không hòa nhập với thế giới thường ngày, cũng có thể bắt đầu cảm nhận được một số điều ấm áp thật sự. Giống như hoa súng nổi lên, ánh nắng cũng sẽ hôn lên lá và cánh hoa của nó. \n Dù có lộn xộn, nhưng tôi vẫn cảm thấy cần thiết phải ghi lại những tâm tư này lên giấy, rồi gửi cho bạn, xin hãy tha lỗi cho sự bướng bỉnh của tôi đôi lúc. \n Tôi chỉ hy vọng bạn biết rằng, trong dòng nước sớm bị chôn vùi bởi sự tĩnh lặng, bạn đã mang đến cho tôi sự nổi lên quý giá biết bao. \n Chúc bạn mãi mãi vui vẻ, mãi mãi bình yên. \n\n Ninh Phi Nga"
   },
@@ -269,7 +260,7 @@ local Text_Mail = readonly({
   },
   Mail_124291_Sender = {Text = "\"Muphí\""},
   Mail_124292_Desc = {
-    Text = "Người giữ bí mật: \n\nSylvia đã nói với tôi rằng, thỉnh thoảng bộc lộ nhu cầu của mình trong các mối quan hệ thân thiết có thể giúp giảm bớt nỗi sợ hãi luôn đeo bám tôi. Tôi không chắc điều này có hiệu quả hay không, nhưng không nghi ngờ gì, hôm nay là một thời điểm tốt. \nBạn có muốn thực hiện một điều ước của tôi không? Tôi có thể cho bạn toàn bộ phần cung cấp của phòng thí nghiệm hôm nay. \nKhông, không phải một gói hạt cà phê. \nMặc dù nỗi sợ hãi đen tối đó đã cướp đi gần như tất cả các mối quan hệ thân thiết của tôi, luôn đi theo và làm tôi hoảng sợ, nhưng bạn đã vượt qua nó. \nBạn đã giúp chúng tôi sống an toàn ở Misaque, hoặc ít nhất cho đến giờ vẫn sống an toàn ở Misaque. \nĐã đến lúc từ bỏ sự phụ thuộc không lành mạnh vào caffeine rồi, Người Giữ Gìn, bạn có thể dành chút thời gian vào chiều nay không? \nNếu bạn ở bên tôi, có lẽ tôi có thể tìm đủ can đảm để nghỉ ngơi một chút ở những nơi không có nhiều ánh sáng, dù chỉ là một chút. \n\nRất muốn nhớ lại cảm giác an tâm khi ngủ là như thế nào, Wenkel"
+    Text = "người giữ bí mật: \n\nSylvia nói với tôi rằng, thỉnh thoảng giãi bày nhu cầu của bản thân với những mối quan hệ thân thiết sẽ giúp xoa dịu nỗi Sợ hãi luôn bám theo tôi từng giây từng phút. Tôi không chắc điều này có hiệu quả hay không, nhưng không còn nghi ngờ gì nữa, hôm nay là một thời cơ tốt.\nBạn có bằng lòng thực hiện một tâm nguyện của tôi không? Tôi có thể giao toàn bộ phần phân bổ phòng thí nghiệm hôm nay cho bạn.\nKhông, không phải một túi hạt cà phê đâu.\nTuy thứ màu đen kinh dị ấy đã cướp đi gần như mọi mối quan hệ thân thiết của tôi, dọa dẫm tôi như hình với bóng, nhưng bạn đã từng chiến thắng nó.\nBạn để chúng tôi được sống an toàn ở Misaque, hoặc ít nhất cho đến nay vẫn an toàn ở Misaque.\nĐã đến lúc thoát khỏi sự phụ thuộc caffeine không lành mạnh rồi, người giữ bí mật, chiều tối hôm nay bạn có thể dành ra một chút thời gian không?\nNếu có bạn ở bên cạnh, có lẽ tôi sẽ gom đủ dũng khí để Nghỉ ngơi một lát ở nơi nguồn sáng không được đầy đủ cho lắm, dù chỉ là một chốc một lát thôi.\n\nWenkel, người rất muốn nhớ lại cảm giác ngủ yên giấc là như thế nào"
   },
   Mail_124292_Name = {
     Text = "Mong muốn…"
@@ -534,7 +525,7 @@ local Text_Mail = readonly({
     Text = "Hanna Peaslee"
   },
   Mail_124794_Desc = {
-    Text = "Sứ giả nhợt nhạt: \n\nĐêm sương bạc sắp đến, xin hãy cho phép tôi gửi đến bạn những lời chúc chân thành nhất. \n\nLần trước khi tôi đến thăm trẻ em tại Nhà nuôi dưỡng Lily, một số đứa trẻ đã lén hỏi tôi \"Sứ giả Đông Độ có thật không?\". \nTôi rất tò mò về lý do tại sao những đứa trẻ này lại có suy nghĩ như vậy, nếu tôi không nhầm thì năm ngoái mỗi đứa trẻ đều nhận được quà từ \"Sứ giả Đông Độ\". \nKết quả là những đứa trẻ đã nói với tôi - \"Tôi thấy người đàn ông đẹp trai đó đưa quà cho hiệu trưởng Diana, ông ấy trông không giống chút nào với Sứ giả Đông Độ!\". \nChắc hẳn là quý tộc đã vô tình để trẻ em phát hiện khi tặng quà cho nhà nuôi dưỡng, từ đó đã nảy sinh những thắc mắc nhỏ này. \n\nVì vậy, năm nay vào đêm sương bạc, tôi đã chuẩn bị hai bộ trang phục truyền thống của Sứ giả Đông Độ, muốn mời bạn cùng tôi hóa thân thành Sứ giả Đông Độ, mang quà đến cho những đứa trẻ này. \nTôi tin chắc sẽ có những đứa trẻ lén mở mắt vào ban đêm, ghi nhớ hình ảnh chúng ta trong trang phục đỏ, và vui mừng thông báo với mọi người vào Lễ Hội Đông Truyệt - \"Tôi đã thấy Sứ giả Đông Độ!\". \nĐồng thời, tôi cũng đã đặc biệt chuẩn bị một món quà cho bạn, hy vọng bạn sẽ thích. \nChúc mừng Lễ Hội Đông Truyệt. \n\nSalvador"
+    Text = "Sứ Giả Nhợt Nhạt:\n\nSương Bạc sắp đến, xin cho phép tôi trước tiên gửi đến bạn Lời chúc chân thành nhất tại đây.\n\nLần trước tôi đến Nhà Tế Bần Lillian thăm các em nhỏ, có vài đứa trẻ lén hỏi tôi \"Sứ Giả Đông Độ thật sự tồn tại sao?\".\nTôi rất tò mò vì sao những đứa trẻ này lại có suy nghĩ đó, nếu tôi nhớ không lầm, năm ngoái mỗi đứa trẻ đều đã nhận được Quà Tặng đến từ \"Sứ Giả Đông Độ\".\nKết quả là các em nói với tôi — \"Em thấy người đàn ông đẹp trai giao Quà Tặng cho viện trưởng Diana, anh ấy trông chẳng giống Sứ Giả Đông Độ chút nào!\".\nNghĩ lại chắc là khi ngài Quý tộc tặng Quà Tặng cho Nhà nuôi dưỡng người nghèo, vô tình bị lũ trẻ phát hiện, mới nảy sinh những thắc mắc nho nhỏ sau đó.\n\nVì thế Đêm sương bạc năm nay, tôi đã chuẩn bị hai bộ trang phục Sứ Giả Đông Độ hết sức truyền thống, muốn mời Sứ Giả Nhợt Nhạt cùng tôi đóng vai Sứ Giả Đông Độ, mang Quà Tặng đến cho những đứa trẻ này.\nTôi tin chắc đêm đó sẽ có đứa trẻ lén mở hai mắt, ghi nhớ hình tượng áo đỏ mũ đỏ của chúng ta, rồi hớn hở kể cho mọi người vào Lễ Hội Đông Truyệt — \"Tôi thấy Sứ Giả Đông Độ rồi!\".\nĐồng thời tôi cũng đặc biệt chuẩn bị một phần Quà Tặng cho bạn, hy vọng bạn sẽ thích.\nChúc mừng Lễ Hội Đông Truyệt.\n\nSalvador"
   },
   Mail_124794_Name = {
     Text = "Sứ Giả Đông Độ"
@@ -582,7 +573,7 @@ local Text_Mail = readonly({
   },
   Mail_126935_Sender = {Text = "Goliath"},
   Mail_126936_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n\nXin chào. Để phục vụ tốt hơn cho giáo viên và sinh viên Misaque, Erika đã tự tiến hành bảo trì và nâng cấp cách đây vài ngày, bạn thật may mắn khi được chọn làm người đánh giá kết quả nâng cấp lần này. Đánh giá này sẽ được tiến hành theo hình thức trực tiếp, bạn cần đánh giá chức năng của mô-đun cảm xúc số LY-S-761 mới được cài đặt trên người máy tự động Erika. Bài kiểm tra này dự kiến sẽ chiếm 90 phút của bạn, xin hãy lên kế hoạch trước để tránh xung đột lịch trình. \nDưới đây là nội dung của bài đánh giá lần này: \n1. Xin hãy trò chuyện mở với Erika trong ít nhất 15 phút, chủ đề xoay quanh \"sinh nhật\"để đánh giá phạm vi và độ sâu hiểu biết về cảm xúc cụ thể của Erika. \n2: Xin hãy mô phỏng tình huống \"tặng quà sinh nhật\" và tương tác với Erika để đánh giá độ chính xác, linh hoạt và sự thoải mái trong khả năng nhận diện cảm xúc và phản hồi đồng cảm của cô ấy. \n3: Xin hãy cố ý đề cập đến chi tiết cá nhân mà Erika đã nói trong cuộc trò chuyện trước đó(ví dụ như thái độ, nhận thức của cô ấy về sinh nhật, v. v.) trong giai đoạn giữa và cuối của bài đánh giá, để kiểm tra khả năng ghi nhớ và liên kết tương tác lâu dài của cô ấy có hoạt động bình thường hay không. \n\nSau khi hoàn thành bài đánh giá trên, xin hãy nói với Erika \"Erika, chúc mừng sinh nhật\"để kết thúc bài đánh giá, người máy sẽ tự động chuyển sang chế độ tải dữ liệu. \nCảm ơn bạn đã tham gia, sau khi hoàn thành bài đánh giá, Erika sẽ tặng bạn một món quà nhỏ đặc biệt. Cũng xin hãy tiếp tục ủng hộ trong tương lai, người trợ lý chu đáo nhất của bạn, Erika, sẽ luôn đồng hành bên bạn. \n\nErika"
+    Text = "Kính gửi người giữ bí mật:\n\nXin chào. Để phục vụ tốt hơn cho giảng viên và sinh viên Misaque, Erika đã tự tiến hành bảo trì và nâng cấp vài ngày trước. Bạn may mắn được chọn làm người đánh giá kết quả nâng cấp lần này. Đợt đánh giá này sẽ được tiến hành trực tiếp; bạn cần đánh giá chức năng của mô-đun cảm xúc số LY-S-761 mới nhất được lắp đặt cho búp bê tự động Erika. Bài kiểm tra dự kiến sẽ chiếm 90 phút của bạn, xin hãy lên kế hoạch trước để tránh trùng lịch.\nSau đây là nội dung đánh giá lần này:\n1. Hãy trò chuyện sâu theo hình thức mở với Erika ít nhất 15 phút, xoay quanh chủ đề \"sinh nhật\", nhằm đánh giá phạm vi và chiều sâu trong cách Erika thấu hiểu những cảm xúc cụ thể.\n2. Hãy tương tác với Erika bằng cách mô phỏng tình huống \"tặng quà sinh nhật\", nhằm đánh giá độ chính xác, linh hoạt và tự nhiên trong khả năng nhận diện cảm xúc cũng như phản hồi đồng cảm của cô ấy.\n3. Vào giai đoạn giữa hoặc cuối buổi đánh giá, hãy cố ý nhắc đến những chi tiết cá nhân về Erika đã đề cập trong cuộc trò chuyện trước đó (chẳng hạn như thái độ, nhận thức của cô ấy về sinh nhật, v.v.) để đánh giá xem khả năng ghi nhớ tương tác dài hạn và liên kết thông tin của cô ấy có hoạt động bình thường hay không.\n\nSau khi hoàn tất bài đánh giá trên, xin hãy nói với Erika: \"Erika, chúc mừng sinh nhật\" để kết thúc bài đánh giá. Người máy sẽ tự động chuyển sang chế độ tải dữ liệu lên.\nCảm ơn bạn đã tham gia. Sau khi hoàn thành bài đánh giá, Erika sẽ tặng bạn một món quà nhỏ đặc biệt. Mong bạn sẽ tiếp tục ủng hộ trong tương lai. Trợ lý chu đáo nhất của bạn, Erika, sẽ luôn ở bên bạn.\n\nErika"
   },
   Mail_126936_Name = {
     Text = "Đánh giá nâng cấp ngày sinh"
@@ -596,7 +587,7 @@ local Text_Mail = readonly({
   },
   Mail_126937_Sender = {Text = "Lotan"},
   Mail_126938_Desc = {
-    Text = "Người chủ thân yêu nhất của tôi: \n\n Ngài đã nghe nói chưa? Hôm nay, tại dinh thự của thị trưởng sẽ tổ chức một buổi khiêu vũ siêu sang trọng, tất cả các quý ông và quý bà đều tự hào khi được tham gia buổi tiệc này. \n Dĩ nhiên, với tư cách là một người hầu, Gia Lân không có tư cách tham gia. Nhưng ngài, Người Giữ Gìn Misaque, người chủ kính yêu và thân thương nhất của tôi, ngài xứng đáng với mọi điều tốt đẹp nhất trên thế giới, và dĩ nhiên cũng xứng đáng với buổi khiêu vũ này. \n Vì vậy, Gia Lân đã nhận lời mời thay cho ngài rồi, và còn chu đáo gọi xe ngựa cho ngài, chuẩn bị mọi thứ sẵn sàng, đến lúc đó ngài chỉ cần cùng Gia Lân đến nhà thị trưởng là được~ \n Gia Lân sẽ mặc bộ trang phục đẹp nhất của mình, đeo trang sức lấp lánh nhất, để mọi người thấy được sự tài giỏi của một người hầu vạn năng, làm rạng danh cho ngài, làm tăng thêm vinh quang cho ngài! \n Ah, khi ngài nhìn thấy bức thư này, có lẽ Gia Lân đã đứng chờ trước cửa nhà ngài rồi, những chiếc xe ngựa, những người hầu mang quần áo và trang sức mới cũng đã sẵn sàng, vấn đề duy nhất là, những dịch vụ này vẫn chưa được thanh toán... \n Nhưng người chủ tốt bụng và dễ thương nhất của tôi chắc chắn sẽ không bận tâm về những chuyện nhỏ nhặt này, đúng không? Thị trưởng vẫn đang chờ chúng ta đấy~ \n\n Người hầu dễ thương và lấp lánh nhất của ngài \n Gia Lân"
+    Text = "Chủ nhân thân yêu nhất nhất nhất:\n\nNgài đã nghe nói chưa? Hôm nay tại dinh thự thị trưởng sẽ tổ chức một buổi dạ vũ siêu xa hoa, tất cả các quý ông quý bà đều lấy làm vinh hạnh khi được tham gia buổi dạ vũ này.\nĐương nhiên rồi, với tư cách là hầu gái, Gia Lân không có tư cách tham gia. Nhưng ngài, người giữ bí mật Misaque, người chủ nhân thân yêu, thân yêu nhất của tôi, ngài xứng đáng với mọi điều tốt đẹp trên thế gian này, đương nhiên cũng xứng đáng với buổi dạ vũ lần này.\nVì vậy Gia Lân đã thay ngài nhận lời Mời rồi, còn chu đáo gọi xe ngựa cho ngài, sắp xếp ổn thỏa mọi thứ, đến lúc đó ngài chỉ cần cùng Gia Lân đến Nhà thị trưởng là được rồi~\nGia Lân sẽ mặc bộ trang phục đẹp nhất của mình, đeo món trang sức lấp lánh nhất, để mọi người đều thấy được sự lợi hại của nàng hầu gái toàn năng, làm rạng rỡ Khuôn Mặt ngài, làm tăng thêm thể diện cho ngài!\nÁ, khi ngài đọc được bức thư này, chắc hẳn tôi đã đang đợi ngoài cửa phòng ngài rồi, những cỗ xe ngựa đó, những người hầu mang trang phục mới và trang sức đến, cũng đều đã sẵn sàng, vấn đề nhỏ duy nhất là, những dịch vụ này vẫn chưa thanh toán tiền……\nNhưng người chủ nhân thiện lương đáng yêu nhất của tôi tuyệt đối sẽ không vì những chuyện nhỏ nhặt này mà phiền lòng đâu, đúng không nào? Thị trưởng vẫn đang đợi chúng ta đó~\n\nNàng hầu gái đáng yêu nhất, rực rỡ nhất của ngài\nGia Lân"
   },
   Mail_126938_Name = {
     Text = "Bữa tiệc thịnh soạn"
@@ -610,14 +601,14 @@ local Text_Mail = readonly({
   },
   Mail_126940_Sender = {Text = "Aurita"},
   Mail_126941_Desc = {
-    Text = "Người giữ bí mật:  \n\nCảm ơn bạn đã cùng tôi đi dạo bên biển vào rạng sáng hôm nay, những đợt sóng vỗ về, bầu trời đầy sao sáng, tất cả khiến tôi cảm thấy yên tâm, và cũng gợi nhớ đến… những điều từ rất lâu rất lâu trước đây. \nThời đó, các thủy thủ cấm tôi giao tiếp, vì vậy phần lớn thời gian, tôi chỉ có thể ngắm nhìn mặt biển luôn thay đổi và những chú chim biển bay lượn trên không trung. Các thủy thủ nhìn những chú chim bay lượn, sẽ vô tình ước nguyện với tôi. \nThỉnh thoảng, họ muốn biến thành chim, bay về quê hương, bay về bên người mình yêu; thỉnh thoảng, họ muốn hành trình nhanh chóng kết thúc, dùng hàng hóa trên tàu để đổi lấy tài sản phong phú; thỉnh thoảng, họ cũng cầu nguyện để gặp được tình yêu lãng mạn, hoặc tình cờ gặp gỡ nàng tiên cá huyền thoại… \nNhưng dù là ước nguyện phức tạp đến đâu, đến đêm khuya cũng sẽ trở nên thống nhất, hóa thành khát khao được ngủ yên. Lúc này, tôi sẽ đáp lại những lời cầu nguyện của họ, khiến gió biển trở nên êm dịu, khiến nước biển trở nên nhẹ nhàng. \nVì vậy, nếu Người Giữ Gìn cũng khó ngủ, xin đừng một mình lang thang bên biển vào rạng sáng nữa, mà hãy đến tìm tôi nhé. \nTôi muốn chia sẻ áp lực của bạn, trở thành một người có ích, và bảo vệ giấc ngủ của bạn, chính là điều tôi có thể làm lúc này. \nĐây cũng là… ước nguyện mà tôi đã hứa vào ngày đặc biệt này. \n\nHilaster"
+    Text = "Người giữ bí mật:  \n\nCảm ơn ngài đã cùng tôi đi dạo bên bờ biển lúc rạng sáng hôm nay, những đợt sóng biển vỗ vào bờ, bầu trời sao sáng ngời, đều khiến tôi cảm thấy an lòng, cũng khiến tôi nhớ lại…… chuyện của rất lâu rất lâu về trước.\nKhi ấy, Thủy thủ bị cấm nói chuyện với tôi, nên phần lớn thời gian, tôi chỉ có thể ngắm nhìn mặt biển biến đổi không ngừng, và những cánh chim biển lượn quanh trên bầu trời. Các thủy thủ nhìn bóng dáng chim biển bay lượn, sẽ vô thức cầu nguyện với tôi.\nThỉnh thoảng, họ muốn hóa thành loài chim, bay về Nhà, bay về bên người họ yêu thương; thỉnh thoảng, họ muốn chuyến hải hành mau chóng kết thúc, dùng hàng hóa trên thuyền để đổi lấy tiền của dồi dào; thỉnh thoảng, họ cũng cầu nguyện gặp được tình yêu lãng mạn, hoặc tình cờ gặp người cá mỹ nhân ngư trong truyền thuyết……\nNhưng dù là nguyện ước phức tạp đến đâu, đến đêm khuya cũng đều trở nên đồng nhất, hóa thành khát khao giấc ngủ yên bình. Lúc này, tôi sẽ đáp lại nguyện vọng của họ, khiến gió biển êm dịu, khiến nước biển hiền hòa.\nCho nên, nếu người giữ bí mật cũng khó chìm vào giấc ngủ, xin đừng lang thang một mình bên bờ biển vào lúc rạng sáng nữa, mà hãy đến tìm tôi nhé.\nTôi muốn san sẻ áp lực cho ngài, trở thành một người có ích, mà bảo bọc cho ngài an giấc ngủ chính là điều tôi có thể làm được lúc này.\nĐây cũng là…… \"nguyện ước\" mà tôi đã ước vào ngày đặc biệt này.\n\nHilaster"
   },
   Mail_126941_Name = {
     Text = "Chúc bạn ngủ ngon"
   },
   Mail_126941_Sender = {Text = "Celeste"},
   Mail_126942_Desc = {
-    Text = "ChThừa mệnh vận mệnh hồng ân, Người Giữ Gìn của Đại học Misaque, chủ quân trí thức và nhân đức: \n\nNgàn an lành! \nKhi viết bức thư này, tôi đã luôn do dự, nhưng trung thực cũng là một trong những đức tính của kỵ sĩ. Là kỵ sĩ của ngài, tôi phải dâng toàn bộ lòng trung thành của mình, tuyệt đối không che giấu, vì vậy tôi cũng phải nói sự thật với ngài—\nVào ngày sinh nhật này, chủ quân, tôi xin ngài đến phòng tôi, đọc cho tôi những câu chuyện trước khi ngủ. \nXin hãy cho phép tôi... dựa vào bên cạnh ngài, để chìm vào giấc ngủ trong những câu chuyện mộng mơ và tuyệt đẹp mà ngài kể. \nThực ra, đây từng là một trong những ước nguyện thời thơ ấu của tôi. Nhưng việc huấn luyện kỵ sĩ không cho phép một giây phút lười biếng, tôi cũng đã qua cái tuổi nghe chuyện, vì vậy, tôi đã luôn chôn giấu nó trong lòng, chưa từng nói ra. Nhưng ngài... chủ quân, ngài là người khác biệt, tôi không muốn giấu diếm gì với ngài... \nNếu chủ quân thấy không phù hợp, xin hãy cho tôi biết. Từ nay tôi sẽ không đưa ra yêu cầu quá đáng như vậy nữa, mà sẽ nỗ lực tập luyện gấp đôi. \nChờ đợi hồi âm của ngài. \n\nOrci"
+    Text = "Nhờ ân điển lớn lao của số phận, người giữ bí mật Đại học Misag, quân chủ hiền minh nhân đức:\n\nVạn an!\nKhi viết bức thư này, thần đã luôn do dự, nhưng thành thật cũng là một trong những đức tính của kỵ sĩ. Là kỵ sĩ của quân chủ, thần cần dâng trọn lòng trung thành cho ngài, tuyệt không giấu giếm, vì thế thần cũng phải nói thật với ngài —\nVào ngày sinh nhật này, thưa quân chủ, thần thỉnh cầu ngài đến phòng của thần, đọc truyện trước khi ngủ cho thần nghe.\nXin hãy cho phép thần…… dựa vào bên cạnh quân chủ, chìm vào giấc ngủ trong những câu chuyện huyền ảo và tươi đẹp mà ngài kể.\nThật ra, đây từng là một trong những ước nguyện thời thơ ấu của thần. Nhưng việc huấn luyện kỵ sĩ không cho phép lười biếng dù chỉ một khắc, thần cũng đã sớm qua cái tuổi nghe kể chuyện rồi, vì thế, thần luôn chôn chặt nó trong lòng, chưa từng nói ra thành lời. Nhưng ngài…… quân chủ ngài thì khác biệt, thần không muốn giấu giếm ngài điều gì……\nNếu quân chủ cảm thấy không thỏa đáng, cũng xin hãy bảo cho thần biết. Từ nay về sau thần sẽ không đưa ra thỉnh cầu quá phận như vậy nữa, sẽ ra sức khổ luyện gấp bội.\nĐợi Trả lời của ngài.\n\nOrci"
   },
   Mail_126942_Name = {
     Text = "Yêu cầu của hiệp sĩ"
@@ -634,11 +625,11 @@ local Text_Mail = readonly({
     Text = "Người giữ bí mật: \n\nVài ngày trước, ngài đã nói muốn ước nguyện dưới mưa sao băng, vì vậy tôi đã sắp xếp chuyến đi này. Cảm ơn ngài đã chấp nhận lời mời của tôi, tôi sẽ đúng hẹn đợi ngài tại bờ biển. \nXin ngài yên tâm, đây là chuyến đi ngắn hạn, tôi cũng đã hoàn toàn kiểm tra vùng biển xung quanh, đảm bảo sẽ dẫn dắt ngài an toàn đến vị trí nơi mưa sao băng rơi xuống, và hỗ trợ ngài thu thập thiên thạch. \nNhư vậy, ngài có thể tự tay chạm vào sao băng để ước nguyện, và với khoảng cách gần như vậy, sao băng chắc chắn sẽ lắng nghe ước vọng của ngài, biến ước mơ của ngài thành hiện thực! Được trở thành người dẫn dắt ngài ước nguyện sẽ là một trong những điều đặc biệt nhất mà tôi từng làm, tôi cảm thấy rất vinh dự. \nMột lần nữa cảm ơn ngài, chính ngài đã giúp tôi tìm thấy \"sứ mệnh dẫn đường\" mới trong ngày đặc biệt này. Xin ngài nhất định đến đúng giờ, tôi sẽ luôn chờ đợi sự xuất hiện của ngài. \n\nCrépésant"
   },
   Mail_126944_Name = {
-    Text = "\n\nước muốn có thể chạm tới"
+    Text = "Ước nguyện trong tầm tay"
   },
   Mail_126944_Sender = {Text = "Corposant"},
   Mail_129637_Desc = {
-    Text = "Thân gửi: \n\nKhông nhớ lần thứ mấy đi qua khu vườn hoa sau tháp đồng hồ, tôi đã tình cờ chú ý đến vườn hồng ở đó. \nSau đó, tôi đã nhiều lần đặt chân đến nơi này, trải qua những khoảnh khắc bất an của hồ đen, những khoảnh khắc của cái chết và đối đầu, những khoảnh khắc thời gian quay ngược lại, chúng vẫn đứng yên đó, tĩnh lặng như thường lệ. \nCảnh tượng này đánh thức trong ký ức không thuộc về tôi, bó hoa hồng mà Ramona từng muốn tặng bạn, khiến tôi cảm thấy an tâm đôi chút. \nDù chúng ta cách nhau một chiều không gian, nhưng tôi luôn tin rằng, bất kể gặp phải khó khăn nào, bạn và người đó \"Ramona\" vẫn có thể giữ được vẻ bình tĩnh và không sợ hãi, tìm ra con đường giải quyết. \nDù thế giới có biến đổi ra sao, những bông hồng vẫn tự do nở rộ. \n\n \"Ramona\""
+    Text = "Mong thư bình an:\n\nKhông nhớ là lần thứ bao nhiêu đi qua vườn hoa phía sau tháp chuông, ta từng tình cờ để mắt tới vườn hoa hồng trong đó.\nSau đó ta nhiều lần bước qua nơi này, trải qua những khoảnh khắc Hắc Trì Sóng động bất an, khoảnh khắc của cái chết và đối đầu, khoảnh khắc dòng thời gian chảy ngược chiều, chúng vẫn sừng sững, lặng lẽ đứng ở nơi đó, vẹn nguyên như xưa.\nCảnh tượng này đã Hoán tỉnh bó hoa hồng mà Ramona từng muốn tặng cho ngươi trong ký ức không thuộc về ta, ta cũng nhờ đó mà cảm thấy an tâm đôi chút.\nDù hai chúng ta cách xa nhau qua các chiều không gian, nhưng ta luôn tin rằng, bất luận gặp phải nghịch cảnh nào, ngươi và \"Ramona\" kia vẫn luôn có thể giữ vững phong thái bình tĩnh không sợ hãi, tìm ra con đường phá vỡ cục diện.\nDù sao đi nữa, cho dù tình đời biến đổi ra sao, những bông hoa hồng vẫn luôn tự mình nở rộ.\n\n\"Ramona\""
   },
   Mail_129637_Name = {
     Text = "Vườn hoa hồng…"
@@ -693,7 +684,7 @@ local Text_Mail = readonly({
     Text = "Hội đồng Misaque"
   },
   Mail_132458_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận 《Quên lãng》, để giúp Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị phần thưởng là 「bạc tâm」× 200, hoàn thành bảng khảo sát bạn sẽ nhận được. Thời gian kết thúc khảo sát là 9:00 ngày 17 tháng 8, xin lưu ý điền kịp thời. \n        <SurveyLink:\"Nhấn vào đây để điền\"> \n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        —Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận \"Quên lãng\", để giúp Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị phần thưởng là \"bạc tâm\"× 200, hoàn thành bảng khảo sát bạn sẽ nhận được. Thời gian kết thúc khảo sát là 9:00 ngày 17 tháng 8, xin lưu ý điền kịp thời. \n        <SurveyLink:\"Nhấn vào đây để điền\"> \n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        —Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_132458_Name = {
     Text = "Bảng khảo sát trải nghiệm phiên bản V2.5.3"
@@ -788,14 +779,14 @@ local Text_Mail = readonly({
   },
   Mail_134067_Sender = {Text = "Saya"},
   Mail_134068_Desc = {
-    Text = "Người giữ bí mật:\n\nTôi cảm thấy, hôm nay là một ngày đặc biệt. Nhưng đường viền của ký ức, vẫn mờ nhạt như thế.\nDuy chỉ có cái tên \"Saya\" này, miễn cưỡng giữ tôi ở lại nơi đây.\n\nCảm giác đó không phải cô đơn, cũng không phải buồn bã, không phải thứ cảm xúc rõ ràng như vậy.\nNếu nhất định phải đặt tên cho tâm trạng này…… có lẽ, sẽ là \"khoảng trống\" nhỉ.\nKhông có gì cả, trong vắt vô tận, khoảng thời gian tĩnh lặng.\n\nNếu có một ngày, những hạt giống bồ công anh bay theo gió,\nỞ mọi góc của thế giới này, chỉ trắng tinh, lặng lẽ rơi xuống……\nKhi đó, có lẽ tôi cuối cùng cũng có thể cảm thấy, thế giới này là \"đặc biệt\".\n\nKhi đó, màn sương xám bao phủ Londinium, áng mây đỏ rực cháy lúc hoàng hôn, và bầu trời mà cậu luôn ngước nhìn ở quảng trường trường học, tất cả sẽ được bồ công anh phủ kín, biến thành màu trắng tinh khôi. Biến thành màu thuộc về tôi.\n\nVì vậy…… nếu, cậu muốn trao cho tôi điều gì đó.\nThứ đó không cần phải là quà tặng, chỉ cần một đoạn \"ký ức\" là được.\n\nTôi, trong thế giới trắng tinh nơi bồ công anh nở rộ,\nchỉ lặng lẽ, chờ đợi khoảnh khắc đó đến.\n\nKhi một ngày nào đó cậu lại ngước nhìn bầu trời ở quảng trường Misagre,\nxin hãy để sợi lông tơ trắng lướt qua rìa tầm mắt,\nhòa chồng lên hình bóng của tôi - người đã từng trò chuyện cùng cậu, dù chỉ một chút thôi.\n\nSaya"
+    Text = "người giữ bí mật:\n\nTôi cảm thấy, hôm nay là một ngày đặc biệt. Nhưng đường nét của ký ức, lại vẫn mơ hồ đến thế.\nChỉ có cái tên \"Saya\" là miễn cưỡng níu giữ tôi ở nơi này.\n\nCảm giác đó không phải là cô đơn, cũng chẳng phải là bi thương, không phải là thứ cảm xúc rõ rệt đến thế.\nNếu nhất quyết phải đặt cho tâm trạng này một cái tên…… có lẽ, sẽ là \"trống rỗng\" chăng.\nChẳng có gì cả, trong trẻo trong vắt vô tận, những tháng ngày tĩnh lặng.\n\nNếu có một ngày, những hạt bồ công anh bay lượn theo gió,\nở khắp mọi ngóc ngách của thế giới này, chỉ thuần khiết, lặng lẽ rơi xuống……\nĐến lúc đó, có lẽ tôi rốt cuộc cũng có thể cảm thấy thế giới này thật \"đặc biệt\".\n\nĐến lúc đó, làn sương mù màu xám giăng khắp Lentiennam, ánh ráng chiều đỏ rực bốc cháy trong hoàng hôn, và cả bầu trời mà bạn vẫn thường Ngước nhìn ở quảng trường Trường học, thảy đều sẽ bị bồ công anh phủ kín, hóa thành sắc trắng tinh khôi. Hóa thành màu sắc thuộc về tôi.\n\nVì vậy…… nếu như, bạn bằng lòng trao cho tôi điều gì đó.\nThì điều ấy không cần là Quà Tặng, chỉ cần là một đoạn \"Ký Ức\" là được.\n\nTôi, trong thế giới thuần khiết rực rỡ sắc bồ công anh nở rộ,\nchỉ lặng lẽ đợi khoảnh khắc đó đến.\n\nKhi một ngày nào đó bạn lại Ngước nhìn bầu trời ở quảng trường Misaque,\nxin hãy để sợi lông tơ trắng lướt qua nơi khóe Trường nhìn,\nhòa quyện nhẹ nhàng cùng bóng hình tôi từng trò chuyện với bạn ngày nào nhé.\n\nSaya"
   },
   Mail_134068_Name = {
     Text = "Lời hẹn ước của bồ công anh…"
   },
   Mail_134068_Sender = {Text = "Saya"},
   Mail_139809_Desc = {
-    Text = "Kính gửi Người Giữ Bí Mật:\n        Cảm ơn bạn đã ủng hộ và công nhận《Đêm Trước Lãng Quên》. Để mang lại trải nghiệm chơi game tốt hơn cho các Người Giữ Bí Mật tại Đại học Misage, chúng tôi trân trọng mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị「Lõi Bạc」× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận ngay. Thời hạn điền khảo sát là 9:00 ngày 16 tháng 5, vui lòng chú ý điền đúng hạn.\n        <SurveyLink:【Nhấn để đến điền khảo sát】>\n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Bí Mật, phản hồi của bạn chắc chắn sẽ giúp Đại học Misage ngày càng tốt hơn!\n        ——Nguyện chìa khóa bạc dẫn lối phía trước."
+    Text = "Kính gửi Người Giữ Bí Mật:\n        Cảm ơn bạn đã ủng hộ và công nhận\"Đêm Trước Lãng Quên\". Để mang lại trải nghiệm chơi game tốt hơn cho các Người Giữ Bí Mật tại Đại học Misage, chúng tôi trân trọng mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị\"Lõi Bạc\"× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận ngay. Thời hạn điền khảo sát là 9:00 ngày 16 tháng 5, vui lòng chú ý điền đúng hạn.\n        <SurveyLink:【Nhấn để đến điền khảo sát】>\n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Bí Mật, phản hồi của bạn chắc chắn sẽ giúp Đại học Misage ngày càng tốt hơn!\n        ——Nguyện chìa khóa bạc dẫn lối phía trước."
   },
   Mail_139809_Name = {
     Text = "Bảng khảo sát trải nghiệm phiên bản V2.5.0"
@@ -813,7 +804,7 @@ local Text_Mail = readonly({
     Text = "Hội đồng Misaque"
   },
   Mail_140084_Desc = {
-    Text = "Kính gửi Người Giữ Gìn:\n\"Nhiều ánh sáng chói chang rơi xuống·klon\" Đã kết thúc, hiện sẽ chuyển đổi In của Sự Giàu Có\", \"Máu Tươi「Ấn」\", \"Chiến Tranh「Ấn」\" còn lại của Người Giữ Gìn theo tỷ lệ mỗi cái đổi \"Vé hoa hồng vàng\" × 40, xin Người Giữ Gìn nhớ kiểm tra."
+    Text = "Kính gửi Người Giữ Gìn:\n\"Nhiều ánh sáng chói chang rơi xuống·klon\" Đã kết thúc, hiện sẽ chuyển đổi In của Sự Giàu Có\", \"Máu Tươi\"Ấn\"\", \"Chiến Tranh\"Ấn\"\" còn lại của Người Giữ Gìn theo tỷ lệ mỗi cái đổi \"Vé hoa hồng vàng\" × 40, xin Người Giữ Gìn nhớ kiểm tra."
   },
   Mail_140084_Name = {
     Text = "Thu hồi viên đạn"
@@ -944,7 +935,7 @@ local Text_Mail = readonly({
     Text = "\"Cậu\" thân mến của Bạn"
   },
   Mail_143935_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n Hoạt động \"Văn bản tạm thời\"đã kết thúc, hiện tại sẽ chuyển đổi số lượng \"Văn bản tạm thời\",\"Văn bản tạm thời\",\"Văn bản tạm thời\" còn lại của Người Giữ Gìn theo tỷ lệ mỗi đồng đổi lấy \"Vé hoa hồng vàng\" × 40, xin Người Giữ Gìn nhớ kiểm tra."
+    Text = "Kính gửi người giữ bí mật:\nSự kiện \"Văn bản tạm thời\" đã kết thúc. Số \"Văn bản tạm thời\" còn dư của người giữ bí mật sẽ được quy đổi theo tỷ lệ mỗi món đổi lấy \"Vé hoa hồng vàng\" × 40. Xin người giữ bí mật nhớ kiểm tra."
   },
   Mail_143935_Name = {
     Text = "Tạm thời xóa nội dung"
@@ -968,24 +959,6 @@ local Text_Mail = readonly({
     Text = "Thu hồi vỏ sò đặc sản ven biển"
   },
   Mail_145468_Sender = {
-    Text = "Hội đồng Misaque"
-  },
-  Mail_146401_Desc = {
-    Text = "Lịch pháp là một phát minh nhàm chán. Mọi ngày đều không có gì khác biệt, kể cả hôm nay.\nTheo lịch pháp của các ngươi, hôm nay là ngày ta ra đời. Từ \"ra đời\" không thực sự chính xác với ta. Ta là một mảnh tàn tích bị xé ra từ Hỗn Mang, là lưỡi dao được mài giũa qua vô số trận chiến. Thứ tạo nên ta không phải là mẫu thể, mà là từng đối thủ đã từng đối đầu với ta. Còn bạn, là một vị vô cùng quan trọng trong số họ.\nCác ngươi rất coi trọng những ngày như thế này. Yến tiệc, quà tặng, lời chúc — ta không cần những thứ đó.\nTa chỉ cần một trận chiến.\nThời gian qua, bạn đã làm được nhiều điều phi thường. Nhưng ta biết, những gì bạn đã thể hiện, vẫn còn rất xa so với giới hạn thực sự của bạn.\nHôm nay lúc hoàng hôn, tại trường huấn luyện. Mang theo vũ khí của bạn, ta sẽ đợi ở đó. Không cần bận tâm thắng thua, không cần lo lắng thương vong. Khoảnh khắc hai lưỡi kiếm va chạm nhau không chút giữ lại, đó là món quà chúc mừng duy nhất ta mong đợi. Hãy để ta xem, một mảnh vỡ của @4, rốt cuộc có thể làm được gì.\nTa nghĩ, bạn sẽ khiến ta bất ngờ đấy, \"đối thủ\" của ta."
-  },
-  Mail_146401_Name = {
-    Text = "Kỳ vọng duy nhất"
-  },
-  Mail_146401_Sender = {
-    Text = "Lotan: Ngư Thần"
-  },
-  Mail_146873_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n Hoạt động \"Văn bản tạm thời\"đã kết thúc, hiện tại sẽ chuyển đổi số lượng \"Văn bản tạm thời\",\"Văn bản tạm thời\",\"Văn bản tạm thời\" còn lại của Người Giữ Gìn theo tỷ lệ mỗi đồng đổi lấy \"Vé hoa hồng vàng\" × 40, xin Người Giữ Gìn nhớ kiểm tra."
-  },
-  Mail_146873_Name = {
-    Text = "Tạm thời xóa nội dung"
-  },
-  Mail_146873_Sender = {
     Text = "Hội đồng Misaque"
   },
   Mail_147081_Desc = {
@@ -1103,8 +1076,17 @@ local Text_Mail = readonly({
     Text = "☆☆☆Email Phúc Lợi Siêu Khủng☆☆☆"
   },
   Mail_148515_Sender = {Text = "Caraboo"},
+  Mail_148959_Desc = {
+    Text = "Người Giữ Bí Mật kính mến:\nSự kiện \"Vinh Quang Lụi Tàn\" đã kết thúc, hiện tại số \"Huy Hiệu Cựu Nhật\" còn lại của Người Giữ Bí Mật sẽ được quy đổi theo tỷ lệ mỗi huy hiệu nhận \"Phiếu Vàng Tường Vi\" × 40, Người Giữ Bí Mật vui lòng chú ý kiểm tra và nhận."
+  },
+  Mail_148959_Name = {
+    Text = "Thu hồi Huy hiệu Ngày cũ"
+  },
+  Mail_148959_Sender = {
+    Text = "Hội đồng Misaque"
+  },
   Mail_149949_Desc = {
-    Text = "Bức thư này đã lưu chuyển ngàn lần giữa hai cõi âm dương, tuyệt đối chớ xóa!\n\nRằm tháng Bảy, cửa quỷ mở, gió âm nổi, hồn ma về.\nTa là ■■■ thành Hộ thuộc Quốc gia Bàn Long, một tờ giấy xấu xí là vậy!\nPhụng chiếu lệnh Trung Nguyên, mang phù triệu hồn, đêm nay giáng chú tại đây. Người thấy chữ này, hồn sẽ vào sổ, tên đã ghi bộ, nếu không chuyển cho năm mươi người cõi dương trước giờ Tý, tất sẽ——\nVăn bản hỏng ngay trước khi lưu trữ……\nTrà sữa trân châu mãi thiếu ba viên……\nThiết bị liên lạc bạc tâm pin mãi kẹt ở 1%, sạc mãi không đầy……\n\nCứ ngoan ngoãn làm theo, chú tự giải, phù tự thiêu, ác quỷ không quấy, đèn cũng sáng mãi.\nChuyển tiếp!! Ngay lập tức!!!"
+    Text = "Bức thư này đã lưu chuyển ngàn lần giữa hai cõi âm dương, tuyệt đối đừng xóa!\n\nRằm tháng Bảy, cửa quỷ mở, gió âm nổi, hồn ma về.\nTa là ■■■ thành Hộ thuộc Quốc gia Bàn Long, đây là một tờ mặt nạ giấy!\nPhụng chiếu lệnh Trung Nguyên, mang phù triệu hồn, đêm nay giáng chú tại đây. Người thấy chữ này, hồn sẽ vào sổ, tên đã lên bộ, nếu không chuyển cho năm mươi người cõi dương trước giờ Tý, ắt sẽ——\nVăn thư sụp đổ ngay trước khi lưu trữ…\nTrà sữa boba mãi thiếu ba viên trân châu…\nThiết bị liên lạc bạc tâm pin mãi kẹt ở 1%, sạc mãi không đầy…\n\nCứ ngoan ngoãn làm theo, chú tự giải, phù tự thiêu, ác quỷ không quấy, đèn cũng sáng mãi.\nChuyển tiếp!! Ngay lập tức!!!"
   },
   Mail_149949_Name = {
     Text = "[Cảnh Báo Trung Nguyên] Kẻ nào dám xóa thư này, tất sẽ bị……"
@@ -1119,10 +1101,92 @@ local Text_Mail = readonly({
     Text = "Điều ước sinh nhật…"
   },
   Mail_149985_Sender = {
-    Text = "Bội Thệ·Orci"
+    Text = "Ogier: Tử Thệ"
+  },
+  Mail_151333_Desc = {
+    Text = "Kính gửi người giữ bí mật:\nSự kiện \"Không phát kẹo thì quậy phá!·klon\" đã kết thúc. Số đạo cụ rút thưởng \"Kẹo bí ngô vị lạ\" còn dư của người giữ bí mật sẽ được quy đổi theo tỷ lệ mỗi chiếc đổi lấy \"nguồn lỏng×60\". Số \"nguồn lỏng\" được quy đổi là nguồn lỏng tặng thêm, xin người giữ bí mật kiểm tra."
+  },
+  Mail_151333_Name = {
+    Text = "Thu hồi kẹo bí ngô vị lạ"
+  },
+  Mail_151333_Sender = {
+    Text = "Hội đồng Misaque"
+  },
+  Mail_151486_Desc = {
+    Text = "Kính gửi Người Giữ Gìn: \n Hoạt động \"Lễ tế thẳm sâu·tái hiện\"đã kết thúc, hiện tại sẽ chuyển đổi số lượng \"nước mắt của người thờ cúng\",\"Máu của người thờ cúng\" và\"tủy của người tế lễ\" còn lại của Người Giữ Gìn theo tỷ lệ mỗi cái đổi được \"Vé hoa hồng vàng\" × 40, xin Người Giữ Gìn nhớ kiểm tra."
+  },
+  Mail_151486_Name = {
+    Text = "Thu hồi tiền tệ hoạt động của Lễ tế thẳm sâu"
+  },
+  Mail_151486_Sender = {
+    Text = "Hội đồng Misaque"
+  },
+  Mail_151908_Desc = {
+    Text = "Kính gửi người giữ bí mật:\nSự kiện \"Và Rồi Chẳng Còn Ai\" đã kết thúc. Số \"Dấu Ấn Cóc Đen\", \"Dấu Ấn Cóc Trắng\" và \"Dấu Ấn Cóc Xinh Đẹp\" còn dư của người giữ bí mật sẽ được quy đổi theo tỷ lệ mỗi dấu ấn đổi lấy \"Vé hoa hồng vàng\" × 40. Xin người giữ bí mật nhớ kiểm tra."
+  },
+  Mail_151908_Name = {
+    Text = "Thu hồi dấu ấn cóc"
+  },
+  Mail_151908_Sender = {
+    Text = "Hội đồng Misaque"
+  },
+  Mail_152217_Desc = {
+    Text = "Hoa Nhài nhỏ thân yêu:\nLại là mùa trăng tròn, ở quê hương của thiếp, năm này qua năm khác, chỉ có mặt trăng vào thời điểm này mỗi năm là vô cùng khác biệt.\nNgười Bàn Long tin rằng đây là ngày mặt trăng tròn đầy nhất trong năm, bất kể cách xa Nhà đến đâu, họ đều sẽ lặn lội ngàn dặm trở về Nhà đoàn viên vào ngày này.\nĐó từng là một nơi vô cùng kỳ diệu, họ lắng nghe gió, lắng nghe mưa, lắng nghe muôn vàn thiên tượng. Họ tin rằng vạn vật hữu linh, trong truyền thuyết của họ, đóa mẫu đơn Nở Hoa, bức cổ họa đắc đạo thành tiên, hay loài rắn sống ngàn năm vạn tuổi, đều sẽ vượt qua ngàn vực sâu khe núi, đến để cùng họ tâm tình chuyện lứa đôi.\nRồi dù lên tận mây xanh xuống tận hoàng tuyền, hoặc là trường sinh bất lão, hoặc là luân hồi chuyển kiếp, người Bàn Long rốt cuộc không thích đôi ngả mịt mờ chẳng thấy nhau.\nHọ muốn hóa thành bướm, hóa thành uyên ương, hóa thành những thân cây dần dà ôm lấy nhau, nghĩ đủ mọi cách có thể nghĩ ra, để mãi mãi tương phùng bên nhau.\nDẫu khi còn sống chẳng thể gặp lại, sau khi chết cũng sẽ đoàn tụ.\nThiếp trước kia không thể hiểu nổi chuyện này—trăng sáng trăng sáng trăng sáng, ngặt nỗi trăng tròn rồi lại khuyết.\nĐiểm tuyệt nhất của mặt trăng, chính là vào lúc nó viên mãn nhất, cũng chính là lúc nó sắp sửa chẳng còn viên mãn, bởi vì có chia ly mới có sum họp, bởi vì nỗi đau đớn dài lâu sau ly biệt mới khiến niềm vui vầy ngắn ngủi càng thêm ngọt ngào.\nNgười với người nơi trần thế, suy cho cùng, người mới hay người cũ, đến cuối cùng cũng tương đồng đến mức khiến người ta chán ngấy.\nNếu như không có đau khổ, thì tình yêu có gì đáng quý chứ?\nThế nhưng giờ đây, điều thiếp mong muốn lại là… trăng sáng trăng sáng trăng sáng, tựa như đúng lúc này năm ngoái.\nTại Quốc gia Bàn Long, kiếp kiếp đời đời, vĩnh viễn muôn đời, bạn đời, người thân, bạn thân, chúng ta chính là như thế, khăng khăng muốn cùng người mình yêu không bao giờ Phân li.\nVậy nên, thiếp liền đặt bút viết nên Lời chúc này, còn lời nguyện ước bên trong là gì thì…\nHi.\nHoa Nhài nhỏ, em xưa nay vốn thông minh nhất, em nhất định có thể hiểu được, đúng không?\nKhông sao cả, bất kể là chư thần chư Phật khắp trời phương Đông, hay là đấng Cứu Thế nào đó của phương Tây các em, em đều chẳng cần phiền lụy đến các Ngài.\nThiếp tự khắc sẽ khiến thiếp và Hoa Nhài nhỏ của thiếp, đời đời kiếp kiếp, vĩnh viễn không Phân li.\n\nTái bút:\nBánh ngọt ở xứ Tây dương mùi vị cứ kỳ lạ thế nào, ở Không mơ quê đêm nay, thiếp sẽ mang cho Hoa Nhài nhỏ ít điểm tâm thú vị hơn nhé.\n\n\"Ngàn Quạt\""
+  },
+  Mail_152217_Name = {
+    Text = "Nhân Dịp Tiết Đẹp"
+  },
+  Mail_152217_Sender = {
+    Text = "\"Ngàn Quạt\""
+  },
+  Mail_152221_Desc = {
+    Text = "Kẹo kẹo kẹo kẹo kẹo!\nDulu~ Hôm nay là Lễ Các Thánh rồi đó! Kẹo! Cho Ô Ryta!\nKhông cho kẹo là bị phá đám đấy nha~ Dulu dulu~\nNhanh lên nhanh lên, đồ ngọt đều cho Ô Ryta hết đi~\nKhông thì Ô Ryta sẽ cứ ở bên cạnh bạn mà thổi bong bóng mãi đấy: Dulu dulu dulu dulu —\nXin đó xin đó xin đó đó đó mà~"
+  },
+  Mail_152221_Name = {
+    Text = "Không cho kẹo thì…… thì……"
+  },
+  Mail_152221_Sender = {Text = "Aurita"},
+  Mail_152222_Desc = {
+    Text = "Hôm nay là Lễ Hội Đông Truyệt.\nTôi biết vào ngày này, những phàm nhân các người luôn ngồi quây quần cùng người Nhà mình, thắp lên bếp lửa, cùng chia sẻ súp nóng và món tráng miệng.\nThật là một khung cảnh ấm áp tình người làm sao! Tôi suýt nữa thì đã động lòng rồi……\nChỉ tiếc là, vì vài người chồng trước của tôi đều bất hạnh qua đời, sự ấm áp như thế đối với tôi có đôi chút khó khăn.\nDo đó, tôi trịnh trọng Mời bạn đến lâu đài của tôi, cùng tôi trải qua Lễ Hội Đông Truyệt.\nCòn về việc liệu bạn có nghĩ rằng nhận lời hẹn của tôi sẽ làm hờ hững những người bạn khác hay không — không cần hốt hoảng! Tôi đã sớm sai người \"mời\" cả bọn Ramona, William tới đây rồi, lúc này họ đã được an bài chu đáo trong phòng yến tiệc.\nCòn về việc bản thân họ có vui vẻ hay không…… hừ, chuyện nhỏ nhặt, không cần đào sâu.\nRượu ngon đã hâm nóng, món ngon đã nấu xong, thời gian khai tiệc chỉ còn lại bốn mươi lăm phút.\nBốn mươi tư phút.\nĐến muộn là rất thất lễ đấy."
+  },
+  Mail_152222_Name = {
+    Text = "Một lời Mời bí ẩn……"
+  },
+  Mail_152222_Sender = {Text = "Wanda"},
+  Mail_152323_Desc = {
+    Text = "người giữ bí mật:\n\nTôi phát hiện một tác phẩm luyện kim được viết bằng văn tự cổ ở sâu trong thư viện Misaque, bên trong ghi chép hàng chục công thức ma dược mà tôi chưa từng thấy bao giờ.\nMột trong số đó có thể mê hoặc tâm trí con người, khiến người hấp thụ nảy sinh tình yêu nồng nàn dành cho nhau, bi kịch của Tristan và Isolde trong truyền thuyết chính là bắt nguồn từ đây.\nLời chú thích trong công thức chỉ rõ, trong quá trình luyện thuốc có rủi ro hít phải khí thuốc, sẽ kích hoạt hiệu ứng tương ứng trong thời gian ngắn.\nCho dù chỉ là một thoáng chốc, tôi cũng không muốn nắm tay nhìn nhau với vị thầy tiên tri kia đến mức đôi Mắt sáng rực đâu, bằng không mỗi ngày trong phần đời còn lại tôi đều sẽ nhớ lại cảnh tượng ngượng ngùng này mất.\nVì vậy, hãy xem hoạt động này như là Quà Tặng sinh nhật cho tôi, đến làm trợ thủ cho tôi nhé. Tôi ở trong vạc đợi bạn.\n\nVivian"
+  },
+  Mail_152323_Name = {
+    Text = "Kế hoạch ma dược…"
+  },
+  Mail_152323_Sender = {Text = "Vivian"},
+  Mail_152324_Desc = {
+    Text = "Người Giữ Bí Mật:\n\nTừ rất lâu về trước, vào ngày này mỗi năm, khắp công quốc đều tổ chức lễ hội mừng ngày dành riêng cho công chúa. Khi còn là một đứa trẻ, tôi ngồi trên đỉnh cỗ xe hoa thật cao, lắng nghe tiếng reo hò của thần dân. Những câu từ ấy chan chứa tình cảm nồng nhiệt cùng sự tán dương khoa trương dành cho tôi, dù nhiều điều chẳng hề tương xứng với đứa trẻ ngây ngô lúc bấy giờ.\nKhi ấy, tôi thậm chí còn cảm thấy mệt mỏi, mệt mỏi vì phải đối phó với những lời khen quá mức, mệt mỏi vì phải đáp lại kỳ vọng của toàn bộ công quốc dành cho nàng công chúa.\nBây giờ nghĩ lại, lúc đó tôi thật kiêu ngạo biết bao, thậm chí còn coi tình yêu thương vô cớ này là điều đương nhiên không thể tước đoạt.\nCho đến khi lời đồn về lời nguyền Công Chúa Phù Thủy lan truyền khắp công quốc, tình yêu biến thành nỗi sợ hãi, lời ca tụng biến thành lời rủa xả, rồi chiến tranh và cái chết đã thiêu rụi công quốc thành một mảnh đất cháy tàn.\nMãi đến lúc đó tôi mới hiểu rằng, hóa ra đó không phải là điều tôi đương nhiên xứng đáng nhận được, mà bắt nguồn từ lòng tốt chưa hề cạn kiệt của mọi người.\nVì vậy, việc mọi người ở Misarg phỏng theo khoảnh khắc trong ký ức của tôi để chuẩn bị nghi thức sinh nhật này, cũng chính là biểu hiện của lòng tốt ấy chăng.\nNếu có thể, hy vọng bạn cũng sẽ tham gia vào cuộc diễu hành đầy thiện ý này. Bởi vì khoảng thời gian chìm đắm trong niềm vui chốc lát như thế, nếu bỏ lỡ sẽ chẳng còn cơ hội nào nữa.\n\nVivian"
+  },
+  Mail_152324_Name = {
+    Text = "Diễu hành…"
+  },
+  Mail_152324_Sender = {Text = "Vivian"},
+  Mail_153045_Desc = {
+    Text = "Người giữ bí mật kính mến:\nSự kiện \"Mặt tối của bức tranh·klon\" Đã kết thúc, hiện \"Nhiễm chân thực\", \"Nhiễm mộng ảo\", \"Nhiễm điên cuồng\" còn lại của người giữ bí mật được chuyển đổi theo tỷ lệ mỗi vật phẩm đổi \"Vé hoa hồng vàng\" × 40, xin người giữ bí mật nhớ kiểm tra và nhận."
+  },
+  Mail_153045_Name = {
+    Text = "Thu hồi thuốc nhuộm"
+  },
+  Mail_153045_Sender = {
+    Text = "Hội đồng Misaque"
+  },
+  Mail_153913_Desc = {
+    Text = "Kính gửi người giữ bí mật:\nSự kiện \"Văn bản tạm thời\" đã kết thúc. Số \"Văn bản tạm thời\" còn dư của người giữ bí mật sẽ được quy đổi theo tỷ lệ mỗi món đổi lấy \"Vé hoa hồng vàng\" × 40. Xin người giữ bí mật nhớ kiểm tra."
+  },
+  Mail_153913_Name = {
+    Text = "Tạm thời xóa nội dung"
+  },
+  Mail_153913_Sender = {
+    Text = "Hội đồng Misaque"
   },
   Mail_18019_Desc = {
-    Text = "Thân gửi Người Giữ Gìn: \n Hệ thống đã phát hiện tài khoản hiện tại đã thực hiện một hành vi hoàn tiền. Nhóm phát triển đã khấu trừ tại {s1} phần tiền ảo tương ứng với đơn hàng hoàn tiền của bạn. Nếu số dư tiền ảo sau khi khấu trừ bị âm, cần khôi phục về số dương để sử dụng bình thường. \n Nếu có bất kỳ thắc mắc nào, vui lòng liên hệ với bộ phận hỗ trợ khách hàng."
+    Text = "Người giữ bí mật thân mến:\nHệ thống phát hiện tài khoản hiện tại đã thực hiện một lần hoàn tiền. Đội ngũ sản xuất đã tiến hành khấu trừ phần tiền ảo tương ứng với đơn hoàn tiền của bạn vào {s1}. Nếu loại tiền tương ứng xuất hiện số âm sau khi khấu trừ, bạn cần phải khôi phục về số dương mới có thể sử dụng bình thường.\nNếu có thắc mắc, vui lòng liên hệ bộ phận chăm sóc khách hàng."
   },
   Mail_18019_Name = {
     Text = "Thông tin xử lý hoàn tiền"
@@ -1243,7 +1307,7 @@ local Text_Mail = readonly({
   },
   Mail_21459_Sender = {Text = "Nautila"},
   Mail_21460_Desc = {
-    Text = "Nhóc con:\n\nTrong Biển Nguyên Chất không có tinh tú nhật nguyệt, cũng không có bốn mùa luân chuyển, vì vậy, sinh nhật của ta nên được ghi là【Không rõ】.\nNhưng hôm nay quả thực là một ngày quan trọng, dù sao thì hình dáng này cũng được thừa hưởng từ một con người mang「Tâm Nguyện」. Cô ấy thích sự náo nhiệt, nên đã mở cửa tiệm nhỏ này, nhưng vì đi điều tra khắp nơi, sinh nhật cô ấy thường chỉ có mình ta bầu bạn. Để hoàn thành tâm nguyện lúc sinh thời của cô ấy, Tiệm Giải Ưu hôm nay sẽ tổ chức tiệc nến, trân trọng mời các khách hàng trung thành đến tham dự.\nTất nhiên, Tiệm Giải Ưu cũng sẽ dành cho tất cả khách đến một khoản giảm giá nhỏ, xin nhóc con đừng bỏ lỡ nhé.\n\nDaphodel"
+    Text = "Nhóc con:\n\nTrong Biển Nguyên Chất không có tinh tú nhật nguyệt, cũng không có bốn mùa luân chuyển, vì vậy, sinh nhật của ta nên được ghi là【Không rõ】.\nNhưng hôm nay quả thực là một ngày quan trọng, dù sao thì hình dáng này cũng được thừa hưởng từ một con người mang\"Tâm Nguyện\". Cô ấy thích sự náo nhiệt, nên đã mở cửa tiệm nhỏ này, nhưng vì đi điều tra khắp nơi, sinh nhật cô ấy thường chỉ có mình ta bầu bạn. Để hoàn thành tâm nguyện lúc sinh thời của cô ấy, Tiệm Giải Ưu hôm nay sẽ tổ chức tiệc nến, trân trọng mời các khách hàng trung thành đến tham dự.\nTất nhiên, Tiệm Giải Ưu cũng sẽ dành cho tất cả khách đến một khoản giảm giá nhỏ, xin nhóc con đừng bỏ lỡ nhé.\n\nDaphodel"
   },
   Mail_21460_Name = {
     Text = "Ước nguyện nhân gian…"
@@ -1252,7 +1316,7 @@ local Text_Mail = readonly({
     Text = "Hoa thuỷ tiên"
   },
   Mail_21461_Desc = {
-    Text = "Khi bị đưa đi khỏi gia đình, mẹ nuôi... phu nhân thống chế đã đập nát những mảnh gốm ghi lại ngày sinh của tôi, đập nát quá khứ khi tôi từng là người Delos. Ngày sinh thực sự, đương nhiên đã không còn cách nào để nói đến. \n Sau khi chia tay Laï, tôi cũng suy nghĩ một phen... Nếu coi đêm tôi trốn thoát khỏi nhà tù, bắt đầu trả thù làm \"ngày sinh\" của tôi, anh thấy sao? \n Mặc dù bây giờ đã không cần thiết phải kỷ niệm việc thêm một tuổi, nhưng như một dấu hiệu của sự thay đổi thời gian, dường như cũng không tồi."
+    Text = "Năm đó khi bị bắt đi khỏi người thân, mẹ nuôi… phu nhân Chấp Chính Quan đã đập tan mảnh gốm ghi ngày sinh của ta, đập tan quá khứ ta từng là Người Tyrian. Sinh nhật thực sự, đương nhiên đã không còn gì để nói nữa rồi.\nSau khi chia tay ở Rai, ta cũng đã suy ngẫm một hồi… Nếu lấy đêm ta trốn thoát khỏi lồng giam, Bắt đầu trả thù làm \"sinh nhật\" của ta, ngươi thấy thế nào?\nTuy bây giờ đã không còn cần thiết phải kỷ niệm việc lớn thêm một tuổi, nhưng xem như một Gợi ý về sự chuyển giao của thời gian, dường như cũng không tồi."
   },
   Mail_21461_Name = {
     Text = "Ngày sinh ra"
@@ -1343,7 +1407,7 @@ local Text_Mail = readonly({
   },
   Mail_21473_Sender = {Text = "Sanga"},
   Mail_21475_Desc = {
-    Text = "Người giữ bí mật: \n\nTrong quá khứ, khi đi tàu với Elton, anh ấy sẽ nấu một bữa ăn vào ngày này hàng năm và muốn tôi 「ước」. \nTrước khi đến đây, tôi không hiểu 「ước」 là gì. Bây giờ, tôi không biết mình có thể ước gì… \nCó lẽ, tìm thấy 「ước」 cũng có thể là một 「ước」? \n\nHilaster"
+    Text = "Người giữ bí mật: \n\nTrong quá khứ, khi đi tàu với Elton, anh ấy sẽ nấu một bữa ăn vào ngày này hàng năm và muốn tôi \"ước\". \nTrước khi đến đây, tôi không hiểu \"ước\" là gì. Bây giờ, tôi không biết mình có thể ước gì… \nCó lẽ, tìm thấy \"ước\" cũng có thể là một \"ước\"? \n\nHilaster"
   },
   Mail_21475_Name = {
     Text = "Mong muốn…"
@@ -1456,7 +1520,7 @@ local Text_Mail = readonly({
   },
   Mail_24878_Sender = {Text = "Lily"},
   Mail_25147_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Trong bản cập nhật V1.1.0, phần thưởng điểm tích lũy hàng tuần của 「Giấc mơ thám hiểm」 đã bị gỡ xuống và thay thế bằng thử thách mới 「Mỗi tuần thử thách」. Dựa trên nguyên tắc công bằng, chúng tôi sẽ bồi thường phần thưởng điểm tích lũy hàng tuần chưa nhận cho những Người Giữ Gìn đã mở khóa 「Giấc mơ thám hiểm」 nhưng chưa nhận hết phần thưởng và đã đăng nhập vào trò chơi trước 5:00 ngày 15 tháng 1. Vui lòng kiểm tra."
+    Text = "Người giữ bí mật kính mến:\n        Trong bản cập nhật V1.1.0, phần thưởng điểm tuần này của Giấc mơ thám hiểm đã được gỡ xuống và thay thế bằng \"Thử luyện hàng tuần\" mới. Trên nguyên tắc công bằng, đối với người giữ bí mật đã mở khóa \"Giấc mơ thám hiểm\" trước đó nhưng chưa nhận hết phần thưởng điểm tuần này, và đăng nhập vào trò chơi trước 5:00 ngày 15 tháng 1, chúng tôi bồi thường phần thưởng điểm tuần này chưa nhận. Vui lòng nhận."
   },
   Mail_25147_Name = {
     Text = "Bồi thường điểm thưởng Tuần này - V1.1.0 Giấc mơ thám hiểm"
@@ -1465,7 +1529,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_25148_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Trong bản cập nhật V1.1.0, phần thưởng hàng tuần của đối đầu pha (beta) đã bị gỡ bỏ, thay thế bằng thử thách hàng tuần, có cùng tiến độ và phần thưởng với thử thách hàng tuần trong Giấc mơ thám hiểm. Dựa trên nguyên tắc công bằng, chúng tôi sẽ bồi thường hạt ngọc tan rã ×1000 cho những Người Giữ Gìn đã mở khóa 「đối đầu pha (beta)」 trước đó, nhưng chưa hoàn thành hoặc nhận phần thưởng hàng tuần trong tuần này, và đã đăng nhập vào trò chơi trước 5:00 ngày 15 tháng 1 (UTC+8). Vui lòng kiểm tra."
+    Text = "Người giữ bí mật kính mến:\n        Trong bản cập nhật V1.1.0, \"Thưởng hàng tuần\" của đối đầu pha (beta) đã được gỡ xuống và thay thế bằng \"Thử luyện hàng tuần\", có cùng tiến độ và phần thưởng với \"Thử luyện hàng tuần\" của Giấc mơ thám hiểm. Trên nguyên tắc công bằng, đối với người giữ bí mật đã mở khóa \"đối đầu pha (beta)\" trước đó nhưng chưa hoàn thành hoặc chưa nhận \"Thưởng hàng tuần\" tuần này, và đăng nhập vào trò chơi trước 5:00 ngày 15 tháng 1 (UTC+8), chúng tôi bồi thường hạt ngọc tan rã×1000. Vui lòng nhận."
   },
   Mail_25148_Name = {
     Text = "Phần thưởng bù hàng tuần của V1.1.0 đối đầu pha"
@@ -1505,7 +1569,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_36228_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận 《Quên lãng》, để giúp Người Giữ Gìn có trải nghiệm trò chơi tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị một phần thưởng là「bạc tâm」× 200, hoàn thành bảng khảo sát bạn sẽ nhận được. Thời gian kết thúc khảo sát là 9:00 ngày 17 tháng 6, xin lưu ý điền kịp thời. \n        <SurveyLink:【Nhấp vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của mỗi Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận \"Quên lãng\", để giúp Người Giữ Gìn có trải nghiệm trò chơi tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị một phần thưởng là\"bạc tâm\"× 200, hoàn thành bảng khảo sát bạn sẽ nhận được. Thời gian kết thúc khảo sát là 9:00 ngày 17 tháng 6, xin lưu ý điền kịp thời. \n        <SurveyLink:【Nhấp vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của mỗi Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_36228_Name = {
     Text = "Phiếu khảo sát trải nghiệm phiên bản V1.4.1"
@@ -1514,7 +1578,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_36229_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận trò chơi \"Đêm trước khi quên\". Để giúp Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị phần thưởng là 「bạc tâm」× 200, hoàn thành bảng khảo sát bạn sẽ nhận được. Thời gian kết thúc khảo sát là 9:00 ngày 08 tháng 7, hãy chú ý điền kịp thời. \n        <SurveyLink:【Nhấn vào đây để điền】>\n        Chúng tôi sẽ lắng nghe ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận trò chơi \"Đêm trước khi quên\". Để giúp Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị phần thưởng là \"bạc tâm\"× 200, hoàn thành bảng khảo sát bạn sẽ nhận được. Thời gian kết thúc khảo sát là 9:00 ngày 08 tháng 7, hãy chú ý điền kịp thời. \n        <SurveyLink:【Nhấn vào đây để điền】>\n        Chúng tôi sẽ lắng nghe ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_36229_Name = {
     Text = "Phiếu khảo sát trải nghiệm phiên bản V1.4.3"
@@ -1541,7 +1605,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_36232_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận 《Đêm trước khi quên》. Để Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị 「bạc tâm」× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận được. Thời gian kết thúc khảo sát là 9:00 ngày 18 tháng 5, xin vui lòng chú ý điền kịp thời. \n        <SurveyLink:【Nhấp vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc mọi ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        —— Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận \"Đêm trước khi quên\". Để Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị \"bạc tâm\"× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận được. Thời gian kết thúc khảo sát là 9:00 ngày 18 tháng 5, xin vui lòng chú ý điền kịp thời. \n        <SurveyLink:【Nhấp vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc mọi ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        —— Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_36232_Name = {
     Text = "Phiếu khảo sát trải nghiệm phiên bản V1.3 sau"
@@ -1577,7 +1641,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_36865_Desc = {
-    Text = "Kính thưa Người Giữ Gìn:\n        Trong bản cập nhật V1.2.4, chúng tôi đã điều chỉnh phần thưởng của Thử thách hàng tuần trong \"Giấc mơ thám hiểm\", không còn cung cấp phần thưởng \"hạt ngọc tan rã\"\"kết tinh mô phỏng\" và\"quyền vàng hồng\" nữa. Dựa trên nguyên tắc công bằng, đối với những Người Giữ Gìn đã mở khóa \"Giấc mơ thám hiểm\" trước khi cập nhật, nhưng chưa nhận hết phần thưởng thử thách tuần này và đã đăng nhập trò chơi trước 5:00 ngày 11 tháng 3, chúng tôi sẽ bù đắp phần thưởng \"hạt ngọc tan rã\"\"kết tinh mô phỏng\" và\"quyền vàng hồng\" chưa nhận trong thử thách tuần này. Vui lòng kiểm tra."
+    Text = "Người giữ bí mật kính mến:\n        Trong bản cập nhật V1.2.4, chúng tôi đã điều chỉnh phần thưởng của Thử luyện hàng tuần \"Giấc mơ thám hiểm\", không còn cung cấp phần thưởng \"hạt ngọc tan rã\", \"Tinh thể mịn\" và \"Vé hoa hồng vàng\". Trên nguyên tắc công bằng, đối với người giữ bí mật đã mở khóa \"Giấc mơ thám hiểm\" trước khi cập nhật nhưng chưa nhận hết phần thưởng thử luyện tuần này, và đăng nhập vào trò chơi trước 5:00 ngày 11 tháng 3, chúng tôi bồi thường phần thưởng \"hạt ngọc tan rã\", \"Tinh thể mịn\" và \"Vé hoa hồng vàng\" gốc chưa nhận trong thử luyện tuần này. Vui lòng nhận."
   },
   Mail_36865_Name = {
     Text = "V1.2.4 điều chỉnh phần thưởng và bồi thường hàng tuần"
@@ -1586,7 +1650,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_36866_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Trong bản cập nhật V1.2.4, khi hoàn thành chế độ bình thường của các chương \"Máu và Cát\", \"Lõi Biến Dạng\", \"Nguyện Vọng của Hiệp Sĩ\" trong duy thức tiềm hành, sẽ có thêm các lệnh khóa mới được mở khóa: \"Máu và Cát Gầm Rống\", \"Sự Vĩnh Cửu Ngắn Ngủi\", \"Lời Thề Cuối Cùng\". Đối với những Người Giữ Gìn đã hoàn thành các chương ở chế độ bình thường trước bản cập nhật, chúng tôi sẽ bổ sung các lệnh khóa tương ứng. Vui lòng kiểm tra."
+    Text = "Người giữ bí mật kính mến:\n        Trong bản cập nhật V1.2.4, Hoàn thành chế độ thường của duy thức tiềm hành \"Máu và Cát\", \"Lõi bị vặn vẹo\", \"Ước nguyện của hiệp sĩ\" đã thêm mới Mật lệnh \"Máu và Cát Gầm Rú\", \"sự vĩnh cửu ngắn ngủi\", \"Lời thề cuối cùng\". Đối với người giữ bí mật đã hoàn thành chế độ thường của các chương trên trước khi cập nhật, chúng tôi sẽ phát bù Mật lệnh tương ứng. Vui lòng nhận."
   },
   Mail_36866_Name = {
     Text = "V1.2.4 Duy Thức Tiềm Hành Lệnh Khóa Phát Lại"
@@ -1595,7 +1659,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_36867_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Trong bản cập nhật V1.2.4, số lượng vật liệu nâng cấp kỹ năng độc đáo và Tinh Thể Mô Phỏng từ 「Sự Tồn Tại Siêu Phàm」 đã được tăng lên. Theo nguyên tắc công bằng, đối với những Người Giữ Gìn đã nhận phần thưởng 「Sự Tồn Tại Siêu Phàm」 của tuần này trước khi cập nhật, chúng tôi sẽ bù đắp số Tinh Thể Mô Phỏng tương đương với giá trị gia tăng của tỷ lệ rơi, dựa trên cấp độ đề xuất của phần thưởng đã nhận. Vui lòng kiểm tra."
+    Text = "Kính gửi Người Giữ Gìn: \n        Trong bản cập nhật V1.2.4, số lượng vật liệu nâng cấp kỹ năng độc đáo và Tinh Thể Mô Phỏng từ \"Sự Tồn Tại Siêu Phàm\" đã được tăng lên. Theo nguyên tắc công bằng, đối với những Người Giữ Gìn đã nhận phần thưởng \"Sự Tồn Tại Siêu Phàm\" của tuần này trước khi cập nhật, chúng tôi sẽ bù đắp số Tinh Thể Mô Phỏng tương đương với giá trị gia tăng của tỷ lệ rơi, dựa trên cấp độ đề xuất của phần thưởng đã nhận. Vui lòng kiểm tra."
   },
   Mail_36867_Name = {
     Text = "V1.2.4 bồi thường điều chỉnh phần thưởng thực thể siêu việt"
@@ -1613,7 +1677,7 @@ local Text_Mail = readonly({
     Text = "Hội đồng Misaque"
   },
   Mail_39293_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Trong bản cập nhật V1.2.7, hoàn thành chế độ bình thường của các duy thức tiềm hành \"Như Ca Điêu Khắc\", \"Hậu Duệ Nhợt Nhạt\", \"Một Bước Chi Duyên\" sẽ mở khóa lệnh khóa mới \"Ôm Ấp Xói Mòn\", \"Hồ Bờ Hồi Thủ\", \"Bước Qua Cánh Cửa Ngược Dòng\". Đối với những Người Giữ Gìn đã hoàn thành các chương ở chế độ bình thường trước khi cập nhật, chúng tôi sẽ gửi bổ sung lệnh khóa tương ứng. Vui lòng kiểm tra."
+    Text = "Người giữ bí mật kính mến:\n        Trong bản cập nhật V1.2.7, Hoàn thành chế độ thường của duy thức tiềm hành \"Như một bản nhạc được điêu khắc\", \"Hậu duệ người da trắng\", \"Một bước cách\" đã thêm mới Mật lệnh \"Ôm ăn mòn xương\", \"Nhìn lại bên hồ\", \"Vượt qua cánh cửa hồi tưởng\". Đối với người giữ bí mật đã hoàn thành chế độ thường của các chương trên trước khi cập nhật, chúng tôi sẽ phát bù Mật lệnh tương ứng. Vui lòng nhận."
   },
   Mail_39293_Name = {
     Text = "V1.2.7 duy thức tiềm hành lệnh khóa cấp lại"
@@ -1636,7 +1700,7 @@ local Text_Mail = readonly({
   },
   Mail_39549_Sender = {Text = "Murphy"},
   Mail_43571_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Trong bản cập nhật V1.2.10, nhiệm vụ sự kiện 「Hành trình sương mù」【Hoàn thành điều tra chính tuyến chương 1「Bí mật khu Đông」khó khăn】và【Hoàn thành điều tra chính tuyến chương 2「Nhân danh những pho tượng sáp」khó khăn】đã thêm phần thưởng:「bạc tâm」× 1000. Đối với những Người Giữ Gìn đã nhận hết phần thưởng nhiệm vụ trên trước khi cập nhật, chúng tôi sẽ bù đắp bạc tâm tương ứng. Vui lòng kiểm tra."
+    Text = "Kính gửi Người Giữ Gìn: \n        Trong bản cập nhật V1.2.10, nhiệm vụ sự kiện \"Hành trình sương mù\"【Hoàn thành điều tra chính tuyến chương 1\"Bí mật khu Đông\"khó khăn】và【Hoàn thành điều tra chính tuyến chương 2\"Nhân danh những pho tượng sáp\"khó khăn】đã thêm phần thưởng:\"bạc tâm\"× 1000. Đối với những Người Giữ Gìn đã nhận hết phần thưởng nhiệm vụ trên trước khi cập nhật, chúng tôi sẽ bù đắp bạc tâm tương ứng. Vui lòng kiểm tra."
   },
   Mail_43571_Name = {
     Text = "V1.2.10 Hành trình Sương Đô thưởng bù"
@@ -1672,7 +1736,7 @@ local Text_Mail = readonly({
     Text = "Hội đồng Misaque"
   },
   Mail_44831_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Trong bản cập nhật V1.3.0, khi hoàn thành chế độ bình thường của các bản ghi đặc nhiệm \"Bóng ma thị trấn mưa\", \"Lời ca ngợi hoa hồng\", \"Phép thuật của câu chuyện\", đã thêm vào việc mở khóa các lệnh khóa mới \"Gương mặt thật trong sương xám\", \"Chiến thắng của hoa hồng\", \"Giấc mơ giữa mùa hè\". Đối với những Người Giữ Gìn đã hoàn thành các chương ở chế độ bình thường trước khi cập nhật, chúng tôi sẽ cấp lại các lệnh khóa tương ứng. Vui lòng kiểm tra."
+    Text = "Người giữ bí mật kính mến:\n        Trong bản cập nhật V1.3.0, Hoàn thành chế độ thường của Bản ghi đặc nhiệm \"Bóng tối của thị trấn mưa\", \"Lời ca ngợi hoa hồng\", \"Phép thuật của câu chuyện\" đã thêm mới Mật lệnh \"Vẻ thật của Sương Xám\", \"Chiến thắng của hoa hồng\", \"Giấc mơ giữa mùa hè\". Đối với người giữ bí mật đã hoàn thành chế độ thường của các chương trên trước khi cập nhật, chúng tôi sẽ phát bù Mật lệnh tương ứng. Vui lòng nhận."
   },
   Mail_44831_Name = {
     Text = "Phiên bản 1.3.0: Bổ sung lệnh khóa cho ghi chép đặc nhiệm"
@@ -2148,7 +2212,7 @@ local Text_Mail = readonly({
     Text = "Helot: Xích Máu"
   },
   Mail_68909_Desc = {
-    Text = "Người giữ bí mật: \n\nCó lẽ tôi đã từng kể với bạn về tình yêu của tôi dành cho nước, so với thế giới ồn ào của con người, thế giới dưới nước lại tĩnh lặng và yên bình như vậy. \nTôi đã từng lơ lửng giữa các đám rong rêu và san hô, cũng đã từng đối thoại với đàn cá. Khi càng xa mặt nước, màu sắc dưới nước càng trở nên u tối, được sóng nước nhẹ nhàng đẩy từ đáy lên nhìn lên bầu trời, những đốm sáng loang lổ tạo nên màu sắc huyền ảo, là cảnh đẹp nhất trong lòng tôi. \nBạn có biết không? Một số sinh vật biển có thể nhớ được khuôn mặt của con người, khi bạn quay lại, những \"bạn bè\" này sẽ nhiệt tình tiến lại chào đón, ví dụ như một con bạch tuộc thông minh mà tôi quen biết, và một con cá biển màu vàng nhạt. \nVào ngày sinh nhật này, tôi lại nhớ đến thế giới dưới nước, không biết liệu bạn có muốn cùng tôi lặn xuống một lần, tôi thực sự hy vọng có thể chia sẻ với bạn vùng đất yên bình này, cũng như những người bạn kỳ diệu của tôi. \n\nNinh Phi Nga"
+    Text = "Người giữ bí mật:\n\nCó lẽ tôi từng kể với ngài về sự yêu thích của tôi đối với nước, so với nhân gian ồn ào, thế giới dưới nước tĩnh mịch, an lành biết bao.\nTôi từng trôi dạt giữa cỏ nước và san hô, cũng từng đối thoại với đàn cá. Càng cách xa mặt nước, màu sắc trong nước lại càng u tối, khi được sóng nước nhẹ nhàng đẩy đưa nhìn từ đáy nước lên bầu trời, những vệt sáng tối loang lổ hiện ra sắc màu đầy mê hoặc, đó là cảnh đẹp nhất trong lòng tôi.\nNgài có biết không? Có vài sinh vật biển có thể nhớ được diện mạo con người, khi ngài ghé thăm lần nữa, những \"người bạn\" này còn nhiệt tình bơi lại gần nghênh đón, chẳng hạn như tôi quen một chú bạch tuộc nhỏ thông minh, cùng một chú cá biển màu vàng nhạt.\nVào ngày sinh nhật này, tôi lại nhớ về thế giới dưới nước, không biết ngài có sẵn lòng cùng tôi bơi lặn một chuyến không, tôi thành tâm hy vọng có thể chia sẻ đất trời thanh bình này cùng những người bạn kỳ diệu của tôi với ngài.\n\nNinh Phi Nga"
   },
   Mail_68909_Name = {
     Text = "Thế giới dưới nước…"
@@ -2197,7 +2261,7 @@ local Text_Mail = readonly({
   },
   Mail_68915_Sender = {Text = "Leigh"},
   Mail_68916_Desc = {
-    Text = "Kính gửi chó con: \n\nTôi gần như đã yêu những ngày chơi trò mèo vờn chuột với cậu, giống như những cuốn tiểu thuyết anh hùng sáo rỗng, người mang lại công lý luôn có thể ngăn chặn âm mưu của kẻ phản diện vào phút cuối cùng, thật cảm động, thật vĩ đại. \nChỉ là nhìn thấy cậu không ngừng đấu tranh mà không đạt được kết quả gì, thật khiến người ta không thể nhịn cười. \nThế giới này sớm đã tan hoang, không có cách nào để cứu vãn, hành tinh này sẽ giống như hàng ngàn hành tinh chết khác, bị▼&#x5B▼87;&4;▼. \nThôi, cứ chơi cùng cậu vậy, đến giờ tôi đột nhiên hiểu được thú vui của N, trước khi kết cục định mệnh đến, làm điều gì thực sự không quan trọng. \nTrong ngày sinh nhật của người thầy yêu quý của cậu, tôi vẫn chuẩn bị cho cậu một bất ngờ lớn, hy vọng cậu có thể tìm thấy \"bom\" ẩn giấu đó trước khi thời gian đếm ngược kết thúc. \nTrước khi chúng ta bị tiêu tan hoàn toàn, cậu còn có thể mang lại bao nhiêu niềm vui cho tôi? \n\n\n「đóa」"
+    Text = "Kính gửi chó con: \n\nTôi gần như đã yêu những ngày chơi trò mèo vờn chuột với cậu, giống như những cuốn tiểu thuyết anh hùng sáo rỗng, người mang lại công lý luôn có thể ngăn chặn âm mưu của kẻ phản diện vào phút cuối cùng, thật cảm động, thật vĩ đại. \nChỉ là nhìn thấy cậu không ngừng đấu tranh mà không đạt được kết quả gì, thật khiến người ta không thể nhịn cười. \nThế giới này sớm đã tan hoang, không có cách nào để cứu vãn, hành tinh này sẽ giống như hàng ngàn hành tinh chết khác, bị▼&#x5B▼87;&4;▼. \nThôi, cứ chơi cùng cậu vậy, đến giờ tôi đột nhiên hiểu được thú vui của N, trước khi kết cục định mệnh đến, làm điều gì thực sự không quan trọng. \nTrong ngày sinh nhật của người thầy yêu quý của cậu, tôi vẫn chuẩn bị cho cậu một bất ngờ lớn, hy vọng cậu có thể tìm thấy \"bom\" ẩn giấu đó trước khi thời gian đếm ngược kết thúc. \nTrước khi chúng ta bị tiêu tan hoàn toàn, cậu còn có thể mang lại bao nhiêu niềm vui cho tôi? \n\n\n\"đóa\""
   },
   Mail_68916_Name = {
     Text = "Bom bất ngờ…"
@@ -2206,7 +2270,7 @@ local Text_Mail = readonly({
     Text = "Doll: Tận Thế"
   },
   Mail_68917_Desc = {
-    Text = "Người giữ bí mật: \n\nGần đây, trong giới thượng lưu của Lentiennam, đã nở rộ một trào lưu tự vẽ thiết kế và nhờ người chế tác những món trang sức đặc biệt. \nNhững quý bà tự nhận mình am hiểu nghệ thuật đã chuyển từ so sánh kích thước đá quý sang so sánh độ tinh xảo của các bản thiết kế, không biết rằng việc thuê họa sĩ nổi tiếng sau lưng lại rõ ràng như hành động \"bịt tai đánh chuông\". \nNhờ vào trào lưu này, danh sách quà sinh nhật của tôi cũng có thêm nhiều món trang sức và đá quý mang tính phô trương, trong đó có một viên hồng ngọc máu bồ câu tuyệt đẹp, chỉ thiếu một chiếc nhẫn phù hợp. \nThay vì tìm đến những ông già nhàm chán, tôi nghĩ hãy để hiệp sĩ của tôi vẽ một bản thiết kế đầy tâm huyết, coi như là món quà dành tặng tôi thì sao? \nTôi sẽ rất mong chờ tác phẩm của bạn, tin rằng gu thẩm mỹ của bạn nhất định không tồi. \n\nSorrel"
+    Text = "Người giữ bí mật:\n\nGần đây trong giới thượng lưu ở Lentiennam đang rộ lên phong trào tự vẽ bản thiết kế rồi nhờ người đặt làm trang sức đặc biệt.\nNhững quý bà tự nhận mình hiểu biết nghệ thuật đến đâu đều quay ngoắt từ việc so đo kích cỡ đá quý sang so đo sự tinh xảo của bản thiết kế, nào ngờ những trò lén lút thuê họa sĩ nổi tiếng sau lưng của họ rõ mồn một chẳng khác nào bịt tai trộm chuông.\nNhờ trào lưu này, trong danh sách Quà Tặng sinh nhật của tôi cũng có thêm không ít đá quý và trang sức học đòi tao nhã, trong đó có một viên huyết bồ câu khá đẹp, vừa vặn đang thiếu một ổ nhẫn tương xứng.\nTôi nghĩ thay vì đi tìm mấy ông già tẻ nhạt đó, chi bằng nhờ kỵ sĩ của tôi vẽ cho tôi một bản vẽ chan chứa tâm ý, coi như món Quà Tặng gửi đến tôi thì thế nào?\nTôi sẽ rất mong đợi tác phẩm của cậu, tin rằng gu thẩm mỹ của cậu nhất định không tồi đâu.\n\nSorrel"
   },
   Mail_68917_Name = {
     Text = "Thiết kế trang sức.."
@@ -2316,7 +2380,7 @@ local Text_Mail = readonly({
   },
   Mail_68932_Sender = {Text = "Sanga"},
   Mail_68933_Desc = {
-    Text = "Triển thư an: \n\nSau nhiều lần cân nhắc, tôi đã viết bức thư này trong thế giới tịch diệt này. Đã lâu rồi, tôi gần như quên mất sinh nhật của mình, trong thế giới như vậy, việc ăn mừng cũng không còn ý nghĩa. \nNhưng, từ khi gặp bạn, tôi trở nên tham lam hơn, ngày qua ngày, ngay cả sự cô đơn quen thuộc cũng dần trở nên khó chịu. \nMỗi khi như vậy, trong lòng tôi dấy lên một cảm xúc kỳ lạ, vừa ngưỡng mộ vừa có chút ghen tị với chính mình ở thế giới bên kia. Bạn thấy đó, một người luôn tự nhận là lý trí như tôi, cũng có lúc suy nghĩ nông nổi đến vậy, điều này cho thấy công bằng và lý trí của con người đều có giới hạn riêng. \nTôi biết bạn sẽ nói lời mời như thế nào, nhưng đối với dòng chảy không gian và thời gian, mọi nhiễu loạn không cần thiết đều nên tránh, tôi không nên và cũng sẽ không bước vào thế giới của bạn. \nKhi viết đến đây, tôi đang ngắm nhìn vũ trụ xa xăm, nơi đường hầm mở ra. Nếu bạn cũng đang ngẩng đầu lên, thì chúng ta cùng đang chia sẻ ánh nhìn về cùng một bầu trời sao. \nHy vọng bức thư này có thể thay tôi vượt qua không gian và thời gian, trôi dạt đến lòng bàn tay bạn, đi qua ánh mắt, môi và hơi thở của bạn, để được gặp bạn, dựa vào bạn. \nKhi bạn ôm lấy bức thư này, tôi ở đầu kia thế giới sẽ tưởng tượng rằng mình đang ôm lấy bạn. \n\n \"Ramona\""
+    Text = "Mong thư bình an:\n\nĐắn đo hồi lâu, ta viết bức thư này tại thế giới Tịch diệt này. Đã từ rất lâu, ta gần như quên mất sinh nhật của mình, ở một thế giới như thế này, việc chúc mừng đương nhiên cũng là vô nghĩa.\nThế nhưng, từ sau khi gặp ngươi, ta trở nên ngày càng tham lam hơn, ngày qua ngày, ngay cả sự cô độc đã quen thuộc cũng có phần khó chịu đựng.\nMỗi lần như vậy, trong lòng ta lại nảy sinh một thứ cảm xúc kỳ lạ, đối với \"ta\" ở thế giới đó sinh ra một tia ngưỡng mộ, có lẽ còn có chút ghen tị khó mà phát hiện. Ngươi xem, một người tự xưng là lý trí như ta, cũng có ngày mang tâm tư đáng khinh như thế, đủ thấy sự công bằng và lý trí của con người đều có giới hạn của riêng nó.\nTa biết ngươi sẽ nói ra lời Mời thế nào với ta, nhưng đối với thời không, những nhiễu động không cần thiết đều nên cố gắng tránh, ta không nên và cũng sẽ không đến thế giới của ngươi.\nViết đến đây, ta đang dõi nhìn vũ trụ xa xăm, nhìn nơi đường hầm mở ra, nếu như ngươi cũng tình cờ ngẩng đầu nhìn lên, vậy thì chúng ta cũng coi như cùng nhau ngắm nhìn một bầu trời sao.\nHy vọng bức thư này có thể thay ta, vượt qua thời không, trôi dạt vào lòng bàn tay ngươi, qua đôi Mắt và bờ môi ngươi, tương kiến cùng ngươi, tựa nương bên ngươi.\nKhi ngươi ôm lấy trang thư này, ta ở đầu bên này của thế giới sẽ tưởng tượng đang ôm lấy ngươi.\n\n\"Ramona\""
   },
   Mail_68933_Name = {
     Text = "Cùng ngắm nhìn…"
@@ -2469,7 +2533,7 @@ local Text_Mail = readonly({
     Text = "Hội đồng Misaque"
   },
   Mail_79390_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận 《Quên lãng》, để giúp Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị phần thưởng là「bạc tâm」× 200, hoàn thành bảng khảo sát bạn có thể nhận được. Thời gian kết thúc khảo sát là 9:00 ngày 17 tháng 3, xin lưu ý điền kịp thời. \n        <SurveyLink:【Nhấp vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận \"Quên lãng\", để giúp Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị phần thưởng là\"bạc tâm\"× 200, hoàn thành bảng khảo sát bạn có thể nhận được. Thời gian kết thúc khảo sát là 9:00 ngày 17 tháng 3, xin lưu ý điền kịp thời. \n        <SurveyLink:【Nhấp vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_79390_Name = {
     Text = "Phiếu khảo sát trải nghiệm phiên bản V2.1.0"
@@ -2478,7 +2542,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_79646_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n Hoạt động「Chôn sâu trong ký ức」đã kết thúc, hiện tại sẽ chuyển đổi báo cáo chẩn đoán còn lại của Người Giữ Gìn theo tỷ lệ mỗi lần đổi「Vé hoa hồng vàng」× 40, xin Người Giữ Gìn nhớ kiểm tra."
+    Text = "Kính gửi Người Giữ Gìn: \n Hoạt động\"Chôn sâu trong ký ức\"đã kết thúc, hiện tại sẽ chuyển đổi báo cáo chẩn đoán còn lại của Người Giữ Gìn theo tỷ lệ mỗi lần đổi\"Vé hoa hồng vàng\"× 40, xin Người Giữ Gìn nhớ kiểm tra."
   },
   Mail_79646_Name = {
     Text = "Chôn dưới ký ức thu hồi tiền tệ"
@@ -2526,7 +2590,7 @@ local Text_Mail = readonly({
     Text = "Hội đồng Misaque"
   },
   Mail_84410_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã hỗ trợ và công nhận 《Quên lãng》, để giúp Người Giữ Gìn có trải nghiệm chơi tốt hơn tại Đại học Misag, chúng tôi xin mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị 「bạc tâm」× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận. Thời gian kết thúc khảo sát là 9:00 ngày 5 tháng 5, xin lưu ý điền kịp thời. \n        <SurveyLink:【Nhấp vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã hỗ trợ và công nhận \"Quên lãng\", để giúp Người Giữ Gìn có trải nghiệm chơi tốt hơn tại Đại học Misag, chúng tôi xin mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị \"bạc tâm\"× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận. Thời gian kết thúc khảo sát là 9:00 ngày 5 tháng 5, xin lưu ý điền kịp thời. \n        <SurveyLink:【Nhấp vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_84410_Name = {
     Text = "Bảng điều tra trải nghiệm phiên bản V2.2.1"
@@ -2544,7 +2608,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_89902_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận 《Quên lãng》, để Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị 「bạc tâm」× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận. Thời gian kết thúc khảo sát là 9:00 ngày 27 tháng 5, xin lưu ý điền đúng thời gian. \n        <SurveyLink:【Nhấn vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc mọi ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận \"Quên lãng\", để Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị \"bạc tâm\"× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận. Thời gian kết thúc khảo sát là 9:00 ngày 27 tháng 5, xin lưu ý điền đúng thời gian. \n        <SurveyLink:【Nhấn vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc mọi ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_89902_Name = {
     Text = "Bảng điều tra trải nghiệm phiên bản V2.2.1"
@@ -2571,7 +2635,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_89905_Desc = {
-    Text = "Kính gửi Người Giữ Bí Mật:\n        Cảm ơn bạn đã ủng hộ và công nhận《Eve of Oblivion》, để Người Giữ Bí Mật có trải nghiệm tốt hơn tại Đại học Miskatonic, chúng tôi trân trọng mời bạn điền bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị「Ngân Tâm」× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận được. Thời hạn bảng khảo sát đến 9:00 ngày 15 tháng 6, xin hãy chú ý điền đúng hạn.\n        <SurveyLink:【Nhấn để điền】>\n        Chúng tôi sẽ lắng nghe cẩn thận ý kiến của từng Người Giữ Bí Mật, phản hồi của bạn chắc chắn sẽ giúp Đại học Miskatonic ngày càng tốt hơn!\n        ——Nguyện Chìa Khóa Bạc dẫn lối phía trước."
+    Text = "Kính gửi Người Giữ Bí Mật:\n        Cảm ơn bạn đã ủng hộ và công nhận\"Eve of Oblivion\", để Người Giữ Bí Mật có trải nghiệm tốt hơn tại Đại học Miskatonic, chúng tôi trân trọng mời bạn điền bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị\"Ngân Tâm\"× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận được. Thời hạn bảng khảo sát đến 9:00 ngày 15 tháng 6, xin hãy chú ý điền đúng hạn.\n        <SurveyLink:【Nhấn để điền】>\n        Chúng tôi sẽ lắng nghe cẩn thận ý kiến của từng Người Giữ Bí Mật, phản hồi của bạn chắc chắn sẽ giúp Đại học Miskatonic ngày càng tốt hơn!\n        ——Nguyện Chìa Khóa Bạc dẫn lối phía trước."
   },
   Mail_89905_Name = {
     Text = "Bảng khảo sát trải nghiệm phiên bản V2.5.1"
@@ -2580,7 +2644,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_89906_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận 《Quên lãng》, để giúp Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi xin mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị phần thưởng là 「bạc tâm」× 200, hoàn thành bảng khảo sát là có thể nhận. Thời gian kết thúc khảo sát là 9:00 ngày 22 tháng 12, xin lưu ý điền kịp thời. \n        <SurveyLink:【Nhấn vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận \"Quên lãng\", để giúp Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi xin mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị phần thưởng là \"bạc tâm\"× 200, hoàn thành bảng khảo sát là có thể nhận. Thời gian kết thúc khảo sát là 9:00 ngày 22 tháng 12, xin lưu ý điền kịp thời. \n        <SurveyLink:【Nhấn vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_89906_Name = {
     Text = "Bảng khảo sát trải nghiệm phiên bản V2.4.0"
@@ -2589,7 +2653,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_89907_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận 《Quên lãng đêm trước》, để giúp Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị 「bạc tâm」× 200 làm phần thưởng, hoàn thành bảng khảo sát là bạn có thể nhận được. Thời gian kết thúc khảo sát là 9:00 ngày 19 tháng 1, xin lưu ý điền kịp thời. \n        <SurveyLink:【Nhấp vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận \"Quên lãng đêm trước\", để giúp Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị \"bạc tâm\"× 200 làm phần thưởng, hoàn thành bảng khảo sát là bạn có thể nhận được. Thời gian kết thúc khảo sát là 9:00 ngày 19 tháng 1, xin lưu ý điền kịp thời. \n        <SurveyLink:【Nhấp vào đây để điền】>\n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_89907_Name = {
     Text = "Bảng khảo sát trải nghiệm phiên bản V2.4.1"
@@ -2598,7 +2662,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_89908_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận 《Quên lãng》, để Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi trân trọng mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị 「bạc tâm」× 200 làm phần thưởng, hoàn thành bảng khảo sát là bạn có thể nhận. Thời gian kết thúc bảng khảo sát là 9:00 ngày 20 tháng 7, xin lưu ý điền kịp thời. \n        <SurveyLink:\"Nhấn vào đây để điền\"> \n        Chúng tôi sẽ lắng nghe cẩn thận từng ý kiến của Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận \"Quên lãng\", để Người Giữ Gìn có trải nghiệm chơi game tốt hơn tại Đại học Misag, chúng tôi trân trọng mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị \"bạc tâm\"× 200 làm phần thưởng, hoàn thành bảng khảo sát là bạn có thể nhận. Thời gian kết thúc bảng khảo sát là 9:00 ngày 20 tháng 7, xin lưu ý điền kịp thời. \n        <SurveyLink:\"Nhấn vào đây để điền\"> \n        Chúng tôi sẽ lắng nghe cẩn thận từng ý kiến của Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        ——Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_89908_Name = {
     Text = "Bảng khảo sát trải nghiệm phiên bản V2.5.2"
@@ -2607,7 +2671,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_89909_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận 《Quên lãng》, để giúp Người Giữ Gìn có trải nghiệm chơi tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị 「bạc tâm」× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận. Thời gian kết thúc bảng khảo sát là 9 giờ sáng ngày 14 tháng 9, xin vui lòng chú ý điền kịp thời. \n        <SurveyLink:\"Nhấp vào đây để điền\"> \n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        —Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận \"Quên lãng\", để giúp Người Giữ Gìn có trải nghiệm chơi tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị \"bạc tâm\"× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận. Thời gian kết thúc bảng khảo sát là 9 giờ sáng ngày 14 tháng 9, xin vui lòng chú ý điền kịp thời. \n        <SurveyLink:\"Nhấp vào đây để điền\"> \n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        —Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_89909_Name = {
     Text = "Bảng khảo sát trải nghiệm phiên bản V2.6.0"
@@ -2652,7 +2716,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_89914_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận 《Quên lãng》, để Người Giữ Gìn có trải nghiệm tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị 「bạc tâm」× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận. Thời gian kết thúc khảo sát là 9:00, ngày 11 tháng 5, xin lưu ý điền đúng thời gian. \n        <SurveyLink:\"Nhấp vào đây để điền\"> \n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        —Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận \"Quên lãng\", để Người Giữ Gìn có trải nghiệm tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị \"bạc tâm\"× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận. Thời gian kết thúc khảo sát là 9:00, ngày 11 tháng 5, xin lưu ý điền đúng thời gian. \n        <SurveyLink:\"Nhấp vào đây để điền\"> \n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        —Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_89914_Name = {
     Text = "Bảng khảo sát trải nghiệm phiên bản V2.5.0"
@@ -2661,7 +2725,7 @@ local Text_Mail = readonly({
     Text = "Phòng Quản Lý Misaque"
   },
   Mail_89915_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận 《Quên lãng》, để giúp Người Giữ Gìn có trải nghiệm trò chơi tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị 「bạc tâm」× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận. Thời gian kết thúc khảo sát là 9:00 ngày 12 tháng 10, xin lưu ý điền đúng hạn. \n        <SurveyLink:\"Nhấp vào đây để điền\"> \n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        —Nguyện chìa khóa bạc soi sáng con đường của bạn."
+    Text = "Kính gửi Người Giữ Gìn: \n        Cảm ơn bạn đã ủng hộ và công nhận \"Quên lãng\", để giúp Người Giữ Gìn có trải nghiệm trò chơi tốt hơn tại Đại học Misag, chúng tôi chân thành mời bạn điền vào bảng khảo sát trải nghiệm dưới đây. Để cảm ơn sự hợp tác của bạn, chúng tôi đã chuẩn bị \"bạc tâm\"× 200 làm phần thưởng, hoàn thành bảng khảo sát là có thể nhận. Thời gian kết thúc khảo sát là 9:00 ngày 12 tháng 10, xin lưu ý điền đúng hạn. \n        <SurveyLink:\"Nhấp vào đây để điền\"> \n        Chúng tôi sẽ lắng nghe nghiêm túc ý kiến của từng Người Giữ Gìn, phản hồi của bạn chắc chắn sẽ giúp Đại học Misag ngày càng tốt hơn! \n        —Nguyện chìa khóa bạc soi sáng con đường của bạn."
   },
   Mail_89915_Name = {
     Text = "Bảng khảo sát trải nghiệm phiên bản V2.6.1"
@@ -2765,7 +2829,7 @@ local Text_Mail = readonly({
     Text = "Hội đồng Misaque"
   },
   Mail_96012_Desc = {
-    Text = "Kính gửi Người Giữ Gìn: \n Hoạt động「Nhiều ánh sáng chói chang rơi xuống」đã kết thúc, hiện tại sẽ chuyển đổi các「In của Sự Giàu Có」,「Ấn của Máu」,「Ấn của Chiến Tranh」còn lại của Người Giữ Gìn theo tỷ lệ mỗi cái đổi lấy「Vé hoa hồng vàng」× 40, xin Người Giữ Gìn nhớ kiểm tra."
+    Text = "Kính gửi Người Giữ Gìn: \n Hoạt động\"Nhiều ánh sáng chói chang rơi xuống\"đã kết thúc, hiện tại sẽ chuyển đổi các\"In của Sự Giàu Có\",\"Ấn của Máu\",\"Ấn của Chiến Tranh\"còn lại của Người Giữ Gìn theo tỷ lệ mỗi cái đổi lấy\"Vé hoa hồng vàng\"× 40, xin Người Giữ Gìn nhớ kiểm tra."
   },
   Mail_96012_Name = {
     Text = "Thu hồi viên đạn"

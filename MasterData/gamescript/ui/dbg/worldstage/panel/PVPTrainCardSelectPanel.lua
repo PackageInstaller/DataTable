@@ -16,11 +16,9 @@ function PVPTrainCardSelectPanel:OnBind(binder)
   self.binder = binder
   binder:BindToText(self.ui.Text_Title, function()
     if self.extraProperties.desc then
-      do return LT.Text end
-      return LT.Text, self.extraProperties.desc, nil, nil
+      return LT.Text(self.extraProperties.desc)
     else
-      do return LT.Textf, "Battle_ChooseCardToHand", tostring(self.selectNum) end
-      return LT.Textf, "Battle_ChooseCardToHand", tostring(self.selectNum)
+      return LT.Textf("Battle_ChooseCardToHand", tostring(self.selectNum))
     end
   end)
   self.ui.Text_Remove:SetActive(false)
@@ -72,8 +70,7 @@ function PVPTrainCardSelectPanel:OnBind(binder)
   end, function()
     return self.btnState.value
   end, function()
-    do return LT.Text end
-    return LT.Text, "Common_Button_Confirm"
+    return LT.Text("Common_Button_Confirm")
   end, nil, nil, nil)
   self:EnableConfirmButton(false)
   binder:BindButtonClick(self.ui.Btn_Closure, function()

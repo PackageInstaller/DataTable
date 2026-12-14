@@ -45,8 +45,7 @@ function M.sign_headers_for_prevent_replay(method, url, headers, body)
     local url_info = E.HTTP.parse(url)
     if url_info then
       local EJ_SIGN = require("ejoysdk_lua.libs.signature")
-      do return EJ_SIGN.general_prevent_replay_request, method, url_info.query_ori_str or "", headers end
-      return EJ_SIGN.general_prevent_replay_request, method, url_info.query_ori_str or "", headers, body
+      return EJ_SIGN.general_prevent_replay_request(method, url_info.query_ori_str or "", headers, body)
     end
   end
   E.LOG.debug(TAG, "headers is nil, something wrong")
@@ -266,8 +265,7 @@ function M.http_get_adapter_security(url, params, cb)
     end
   end
   
-  do return HTTP.get, url, params end
-  return HTTP.get, url, params, adapter_get_cb
+  return HTTP.get(url, params, adapter_get_cb)
 end
 
 function M.http_post_adapter_security(url, params, content_type, body, cb)
@@ -316,8 +314,7 @@ function M.http_post_adapter_security(url, params, content_type, body, cb)
     end
   end
   
-  do return HTTP.post, url, params, content_type, body end
-  return HTTP.post, url, params, content_type, body, adapter_cb
+  return HTTP.post(url, params, content_type, body, adapter_cb)
 end
 
 return M

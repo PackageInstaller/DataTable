@@ -168,8 +168,7 @@ local function createSettingMainPanelViews(model)
   
   function views:GetContentList(tabType)
     local curContentGroupMap = model.allContentMap[tabType]
-    do return self.HandelContentList, self, tabType end
-    return self.HandelContentList, self, tabType, curContentGroupMap
+    return self:HandelContentList(tabType, curContentGroupMap)
   end
   
   return views

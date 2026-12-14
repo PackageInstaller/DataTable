@@ -10,8 +10,7 @@ function Class:Inherit(class_type)
   if self.__tostring then
     o.__tostring = self.__tostring
   end
-  do return setmetatable, o end
-  return setmetatable, o, self
+  return setmetatable(o, self)
 end
 
 function Class:New(...)

@@ -7,5 +7,4 @@ local DBGMainCopyData = {
   hardTypePos = {},
   hardTypeAwakerTids = {}
 }
-do return Vue.reactive end
-return Vue.reactive, DBGMainCopyData
+return Vue.reactive(DBGMainCopyData)

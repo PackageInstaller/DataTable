@@ -13,8 +13,7 @@ end
 function BattleKeeperSkillPanel:OnBind(binder)
   binder:BindButtonClick(self.ui.Btn_Mask, System.fn(self, self.Close))
   binder:BindToText(self.ui.Text_C_Title, function()
-    do return LT.Text end
-    return LT.Text, "KeeperSkillTitle"
+    return LT.Text("KeeperSkillTitle")
   end)
   self.ui.Group_CD:SetActive(false)
   self:BindRoleInfo()
@@ -29,8 +28,7 @@ end
 
 function BattleKeeperSkillPanel:BindRoleInfo()
   self.binder:BindToImage(self.ui.Icon_Awaker, function()
-    do return GenderDataUtils.GetBattleMainHeadRes end
-    return GenderDataUtils.GetBattleMainHeadRes, self.roleInfo.gender
+    return GenderDataUtils.GetBattleMainHeadRes(self.roleInfo.gender)
   end)
   self.binder:BindToText(self.ui.Text_Role, function()
     return self.roleInfo.name
@@ -39,8 +37,7 @@ end
 
 function BattleKeeperSkillPanel:BindSkillInfo()
   self.binder:BindToText(self.ui.Text_Tips, function()
-    do return KeeperSkillUtils.GetKeeperSkillDesc end
-    return KeeperSkillUtils.GetKeeperSkillDesc, self.keeperSkillId
+    return KeeperSkillUtils.GetKeeperSkillDesc(self.keeperSkillId)
   end, nil, nil, nil)
   self.binder:BindToRaw(function(_, v, _)
     self.ui.Group_Keyword:SetActive(v)
@@ -52,8 +49,7 @@ function BattleKeeperSkillPanel:BindSkillInfo()
     self.groupKeyWordShowed.value = false
   end)
   self.binder:BindToText(self.ui.Text_Name, function()
-    do return KeeperSkillUtils.GetSkillName end
-    return KeeperSkillUtils.GetSkillName, self.keeperSkillId
+    return KeeperSkillUtils.GetSkillName(self.keeperSkillId)
   end)
   local desc = KeeperSkillUtils.GetKeeperSkillDesc(self.keeperSkillId)
 end

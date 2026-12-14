@@ -297,13 +297,11 @@ function M.current_state()
 end
 
 function M.current_download_state()
-  do return end
-  return DSM.current_download_state, nil
+  return DSM.current_download_state()
 end
 
 function M.current_download_state_info()
-  do return end
-  return DSM.current_download_state_info, nil
+  return DSM.current_download_state_info()
 end
 
 function M.current_download_biz_state_info()
@@ -311,8 +309,7 @@ function M.current_download_biz_state_info()
 end
 
 function M.is_user_confirmed_download_strategy()
-  do return end
-  return DSM.is_user_confirmed_download_strategy, nil
+  return DSM.is_user_confirmed_download_strategy()
 end
 
 function M.update_download_strategy(download_strategy, user_confirmed_strategy)

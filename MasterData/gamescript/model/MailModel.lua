@@ -80,11 +80,9 @@ local function createMailModelViews()
     end
     local config = self:GetMailConfig(mail.cfgTid)
     if not config then
-      do return StrUtils.ReplacePlayerNamePlaceholder, LT.Text(mail.title or "") end
-      return StrUtils.ReplacePlayerNamePlaceholder, LT.Text(mail.title or "")
+      return StrUtils.ReplacePlayerNamePlaceholder(LT.Text(mail.title or ""))
     end
-    do return StrUtils.ReplacePlayerNamePlaceholder, LT.Text(config.Name) end
-    return StrUtils.ReplacePlayerNamePlaceholder, LT.Text(config.Name)
+    return StrUtils.ReplacePlayerNamePlaceholder(LT.Text(config.Name))
   end
   
   function views:GetMailListTitle(uid)
@@ -92,13 +90,11 @@ local function createMailModelViews()
     if not title then
       return
     end
-    do return StrUtils.TruncateTextForDisplay, title end
-    return StrUtils.TruncateTextForDisplay, title, MAIL_TITLE_MAX_LEN
+    return StrUtils.TruncateTextForDisplay(title, MAIL_TITLE_MAX_LEN)
   end
   
   function views:GetTimeFormat(time)
-    do return TimeUtils.TimestampToString, time end
-    return TimeUtils.TimestampToString, time, TimeUtils.TimeExactType.Minute
+    return TimeUtils.TimestampToString(time, TimeUtils.TimeExactType.Minute)
   end
   
   function views:GetLeftTime(uid)
@@ -113,14 +109,11 @@ local function createMailModelViews()
     local leftTime = mail.validTime
     local d, h = TimeUtils.ConvertTime(leftTime)
     if d > 0 then
-      do return LT.Textf, "Mail_CountDown_Day" end
-      return LT.Textf, "Mail_CountDown_Day", d, TimeUtils.GetServerTime()
+      return LT.Textf("Mail_CountDown_Day", d)
     elseif h >= 1 and h < 24 then
-      do return LT.Textf, "Mail_CountDown_Hour" end
-      return LT.Textf, "Mail_CountDown_Hour", h, TimeUtils.GetServerTime()
+      return LT.Textf("Mail_CountDown_Hour", h)
     else
-      do return LT.Text end
-      return LT.Text, "Mail_CountDown_Soon", h, TimeUtils.GetServerTime()
+      return LT.Text("Mail_CountDown_Soon")
     end
   end
   
@@ -184,8 +177,7 @@ local function createMailModelViews()
     else
       desc = LT.Text(mail.content or "")
     end
-    do return StrUtils.ReplacePlayerNamePlaceholder end
-    return StrUtils.ReplacePlayerNamePlaceholder, desc, table.unpack(self:ParseMailCfgParam(params))
+    return StrUtils.ReplacePlayerNamePlaceholder(desc)
   end
   
   function views:ParseMailCfgParam(cfgParam)
@@ -198,8 +190,7 @@ local function createMailModelViews()
   
   function views:GetQuantityShow(list, textKey)
     local listNum = list and #list or 0
-    do return LT.Textf, textKey, listNum end
-    return LT.Textf, textKey, listNum, self.maxNum
+    return LT.Textf(textKey, listNum, self.maxNum)
   end
   
   function views:IsEmpyMailBox(list)

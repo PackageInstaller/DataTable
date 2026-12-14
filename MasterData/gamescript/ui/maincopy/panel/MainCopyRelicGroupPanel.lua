@@ -234,48 +234,39 @@ function MainCopyRelicGroupPanel:_GetEnchantGroupList()
 end
 
 function MainCopyRelicGroupPanel:_GetRelicTypeName()
-  do return self.model.GetRelicTypeName, self.model end
-  return self.model.GetRelicTypeName, self.model, self.model.currSelectRelicTid
+  return self.model:GetRelicTypeName(self.model.currSelectRelicTid)
 end
 
 function MainCopyRelicGroupPanel:_GetRelicName()
-  do return self.model.GetRelicName, self.model end
-  return self.model.GetRelicName, self.model, self.model.currSelectRelicTid
+  return self.model:GetRelicName(self.model.currSelectRelicTid)
 end
 
 function MainCopyRelicGroupPanel:_GetRelicDesc()
-  do return self.model.GetRelicDesc, self.model end
-  return self.model.GetRelicDesc, self.model, self.model.currSelectRelicTid
+  return self.model:GetRelicDesc(self.model.currSelectRelicTid)
 end
 
 function MainCopyRelicGroupPanel:_GetRelicStoryDesc()
-  do return self.model.GetRelicStoryDesc, self.model end
-  return self.model.GetRelicStoryDesc, self.model, self.model.currSelectRelicTid
+  return self.model:GetRelicStoryDesc(self.model.currSelectRelicTid)
 end
 
 function MainCopyRelicGroupPanel:_GetRelicIcon()
-  do return self.model.GetRelicIcon, self.model end
-  return self.model.GetRelicIcon, self.model, self.model.currSelectRelicTid
+  return self.model:GetRelicIcon(self.model.currSelectRelicTid)
 end
 
 function MainCopyRelicGroupPanel:_GetEnchantTypeName()
-  do return self.model.GetEnchantTypeName, self.model end
-  return self.model.GetEnchantTypeName, self.model, self.model.currSelectEnchantTid
+  return self.model:GetEnchantTypeName(self.model.currSelectEnchantTid)
 end
 
 function MainCopyRelicGroupPanel:_GetEnchantName()
-  do return self.model.GetEnchantName, self.model end
-  return self.model.GetEnchantName, self.model, self.model.currSelectEnchantTid
+  return self.model:GetEnchantName(self.model.currSelectEnchantTid)
 end
 
 function MainCopyRelicGroupPanel:_GetEnchantDesc()
-  do return self.model.GetEnchantDesc, self.model end
-  return self.model.GetEnchantDesc, self.model, self.model.currSelectEnchantTid
+  return self.model:GetEnchantDesc(self.model.currSelectEnchantTid)
 end
 
 function MainCopyRelicGroupPanel:_GetEnchantIcon()
-  do return self.model.GetEnchantIcon, self.model end
-  return self.model.GetEnchantIcon, self.model, self.model.currSelectEnchantTid
+  return self.model:GetEnchantIcon(self.model.currSelectEnchantTid)
 end
 
 function MainCopyRelicGroupPanel:_IsShowRelic()

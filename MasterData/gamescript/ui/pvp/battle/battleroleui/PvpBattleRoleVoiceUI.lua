@@ -66,8 +66,7 @@ function PvpBattleRoleVoiceUI:_GetUiNodePosByBattleRole()
 end
 
 function PvpBattleRoleVoiceUI:_GetTextHeight()
-  do return StrUtils.SetPreferredHeight end
-  return StrUtils.SetPreferredHeight, self.ui.Text_Voice
+  return StrUtils.SetPreferredHeight(self.ui.Text_Voice)
 end
 
 function PvpBattleRoleVoiceUI:Hide()

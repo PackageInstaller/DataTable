@@ -42,8 +42,7 @@ function AwakerPotencyListItem:OnBind(binder)
   end)
   binder:BindToImage(self.ui.Image_Icon, function()
     local potency = self.potency
-    do return self.potencyModel.GetPotencyIconPath, self.potencyModel end
-    return self.potencyModel.GetPotencyIconPath, self.potencyModel, potency
+    return self.potencyModel:GetPotencyIconPath(potency)
   end)
   self:_BindPotencyRedComp()
 end
@@ -65,8 +64,7 @@ function AwakerPotencyListItem:_BindPotencyRedComp()
       end))
     end)
   end, function()
-    do return self._GetAttrPotencyRed end
-    return self._GetAttrPotencyRed, self
+    return self:_GetAttrPotencyRed()
   end)
 end
 
@@ -78,8 +76,7 @@ function AwakerPotencyListItem:_GetAttrPotencyRed()
   if self.index ~= self.potencyModel.nextActivePotencyIndex then
     return false
   end
-  do return RedPointDataUtils.GetRedPointState, RedType.AwakerPotency end
-  return RedPointDataUtils.GetRedPointState, RedType.AwakerPotency, {awakerTid}, awakerTid
+  return RedPointDataUtils.GetRedPointState(RedType.AwakerPotency, {awakerTid})
 end
 
 function AwakerPotencyListItem:OnClick()

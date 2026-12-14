@@ -19,8 +19,7 @@ local function get_mainland_icon_base_url()
 end
 
 local function replace_base_url(base_url, url)
-  do return string.gsub, url, "^https?://[^/]+" end
-  return string.gsub, url, "^https?://[^/]+", base_url
+  return string.gsub(url, "^https?://[^/]+", base_url)
 end
 
 function M.get_banner_url(uri)
@@ -32,8 +31,7 @@ function M.get_banner_url(uri)
       return base_url .. "/" .. uri
     end
   elseif is_entire_url(uri) then
-    do return replace_base_url, base_url end
-    return replace_base_url, base_url, uri
+    return replace_base_url(base_url, uri)
   else
     return base_url .. "/" .. uri
   end
@@ -50,8 +48,7 @@ function M.get_icon_url(uri)
   else
     base_url = EU.get_dict_base_url()
     if is_entire_url(uri) then
-      do return replace_base_url, base_url end
-      return replace_base_url, base_url, uri
+      return replace_base_url(base_url, uri)
     else
       return base_url .. "/" .. uri
     end
@@ -139,8 +136,7 @@ function M.extract_hostname_from_url(url)
   end
   local hostname = string.match(url, "^%w+://([^/%?#:]+)")
   if hostname then
-    do return string.match, hostname end
-    return string.match, hostname, "^([^:]+)"
+    return string.match(hostname, "^([^:]+)")
   end
   return hostname
 end

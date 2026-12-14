@@ -38,8 +38,7 @@ local function parse_xml_key(content, key)
   local start_index = string.find(content, start_key)
   local end_index = string.find(content, end_key)
   if start_index and end_index then
-    do return string.sub, content, start_index + #start_key end
-    return string.sub, content, start_index + #start_key, end_index - 1
+    return string.sub(content, start_index + #start_key, end_index - 1)
   end
 end
 

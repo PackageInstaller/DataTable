@@ -5,8 +5,7 @@ local deduper = {queue_len = 0, queue = nil}
 deduper.__index = deduper
 
 function deduper:queue_size()
-  do return self.queue.qsize end
-  return self.queue.qsize, self.queue
+  return self.queue:qsize()
 end
 
 function deduper:should_dedup(msg)
@@ -37,8 +36,7 @@ function deduper.new(queue_len)
 end
 
 function M.new_deduper(queue_len)
-  do return deduper.new end
-  return deduper.new, queue_len
+  return deduper.new(queue_len)
 end
 
 return M

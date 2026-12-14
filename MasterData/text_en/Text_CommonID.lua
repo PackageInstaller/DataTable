@@ -96,11 +96,15 @@ local Text_CommonID = readonly({
   },
   CommonID_Card_Fraud_Desc = {Text = "Fraud"},
   CommonID_Card_Imagery_Desc = {Text = "Imagery"},
+  CommonID_Card_Inscription_Desc = {Text = "Glyph Card"},
   CommonID_Card_KeeperSkill_Desc = {Text = "Posse Card"},
   CommonID_Card_Potion_Desc = {
     Text = "Potion Card"
   },
   CommonID_Card_Skill_Desc = {Text = "Skill Card"},
+  CommonID_Card_StarSign_Desc = {
+    Text = "Asterism Card"
+  },
   CommonID_Card_State_Desc = {Text = "State Card"},
   CommonID_Card_Strike_Desc = {
     Text = "Strike Card"
@@ -125,9 +129,7 @@ local Text_CommonID = readonly({
   CommonID_ClickToView_Desc = {Text = "View"},
   CommonID_Click_Desc = {Text = "Proceed"},
   CommonID_Close_Desc = {Text = "Off"},
-  CommonID_ComingSoon_Desc = {
-    Text = "Stay Tuned..."
-  },
+  CommonID_ComingSoon_Desc = {Text = "Stay Tuned"},
   CommonID_CommonAttr_Desc = {
     Text = "General Stat Bonus"
   },
@@ -165,7 +167,7 @@ local Text_CommonID = readonly({
   CommonID_EmojiType_10_Desc = {
     Text = "Little Mythag"
   },
-  CommonID_EmojiType_11_Desc = {Text = "My Turn"},
+  CommonID_EmojiType_11_Desc = {Text = "My Turn!"},
   CommonID_EmojiType_12_Desc = {
     Text = "Mythag Daily"
   },
@@ -291,7 +293,7 @@ local Text_CommonID = readonly({
     Text = "Monster Intent: Attack & Weaken"
   },
   CommonID_Intent_AttackDefence_Desc = {
-    Text = "Monster Intent: Attack & Defend"
+    Text = "Monster Intentions: Attack and Defense"
   },
   CommonID_Intent_Attack_Desc = {
     Text = "Monster Intent: Attack"
@@ -321,13 +323,13 @@ local Text_CommonID = readonly({
     Text = "Monster Intent: Weaken"
   },
   CommonID_Intent_DefenceBuff_Desc = {
-    Text = "Monster Intent: Defend & Enhance"
+    Text = "Monster intends to defend and strengthen."
   },
   CommonID_Intent_DefenceDebuff_Desc = {
-    Text = "Monster Intent: Defend & Weaken"
+    Text = "Monster Intentions: Defense and Weaken"
   },
   CommonID_Intent_Defence_Desc = {
-    Text = "Monster Intent: Defend"
+    Text = "Monster Intention: Defence"
   },
   CommonID_Intent_Dizzy_Desc = {
     Text = "Monster Intent: Stun"
@@ -401,6 +403,7 @@ local Text_CommonID = readonly({
   CommonID_MessagePush_Desc = {
     Text = "Notification Push"
   },
+  CommonID_Message_Desc = {Text = "Message"},
   CommonID_Middle_Desc = {Text = "Medium"},
   CommonID_Modify_Desc = {Text = "Edit"},
   CommonID_MonsterGrade1_Desc = {
@@ -490,6 +493,12 @@ local Text_CommonID = readonly({
   CommonID_StageDropAdd_Desc = {
     Text = "Increased Dungeon Output"
   },
+  CommonID_StageGroupAllClear_Desc = {
+    Text = [[
+Mission Complete Condition: Clear the stages within a specified range of a chapter; if no stage is specified, the entire stage group must be cleared
+Param 1: Stage Group ID
+Param 2: Stage.Sequence]]
+  },
   CommonID_Switch_Desc = {Text = "Switch"},
   CommonID_System_Desc = {Text = "System"},
   CommonID_TH_Desc = {
@@ -516,9 +525,7 @@ local Text_CommonID = readonly({
   CommonID_Through2_Desc = {
     Text = "Passive Skill 2"
   },
-  CommonID_Tips_Desc = {
-    Text = "Investigation in Progress"
-  },
+  CommonID_Tips_Desc = {Text = "Notice"},
   CommonID_TranslationLabel_Desc = {
     Text = "Translation Progress Marker"
   },

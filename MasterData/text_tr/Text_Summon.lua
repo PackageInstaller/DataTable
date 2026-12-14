@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Summon = readonly({
   Summon_100426_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_100426_LongDesc1 = {
     Text = "[<SummonOrange:Primordial Dawn>] Sınırlı Kader Çarkı Etkinliği Uyanış alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Kutsal Tabletler> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -90,7 +90,7 @@ local Text_Summon = readonly({
     Text = "Kaderin Oyuncusu"
   },
   Summon_100429_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_100429_LongDesc1 = {
     Text = "[<SummonOrange:Night of Triumph>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Şans Saati> için düşme oranı artırılır.\nOran artışları, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları durumunda, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"
@@ -117,7 +117,7 @@ local Text_Summon = readonly({
     Text = "Zafer Gecesi"
   },
   Summon_100430_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_100430_LongDesc1 = {
     Text = "<SummonOrange:Acı Dolu Anımsama> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Örtülü Acı> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -354,7 +354,7 @@ local Text_Summon = readonly({
     Text = "Simsiyah Kanatlar"
   },
   Summon_117761_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_117761_LongDesc1 = {
     Text = "[<SummonOrange:The Invictus>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Dayanılmaz Özgürlük> için düşme oranı artar.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -379,7 +379,7 @@ local Text_Summon = readonly({
   },
   Summon_117761_Title = {Text = "Yenilmez"},
   Summon_117762_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_117762_LongDesc1 = {
     Text = "[<SummonBlue:Imprisoned Prayers>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Uyanan <SummonBlue:Murphy> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanan <SummonBlue:Murphy>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -415,7 +415,7 @@ local Text_Summon = readonly({
     Text = "[<SummonOrange:Omnifex Convergence>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Uyanışçı <SummonOrange:Tawil> artırılmış düşme oranına sahiptir.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonOrange:Tawil>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağırmalarında yeniden görünecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağırmasına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallara bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n"
   },
   Summon_117763_LongDesc2 = {
-    Text = "<Title:[SSR Öğeler]>\n[<SummonOrange:Omnifex Yakınsaması>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili bir SSR Uyandırıcı elde edilir.\nUyanış yoluyla bir SSR elde edildiğinde, mevcut Şans Artışlı SSR <SummonOrange:Tawil> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Şans Artışlı karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Şans Artışlı SSR'si olması garanti edilir.\nMevcut durum: Art arda {s2} Şans Artışlı olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanış'ta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 şans\nSSR öğe için %3,03 şans\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protoparadise, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
+    Text = "<Title:[SSR Öğeler]>\n[<SummonOrange:Omnifex Yakınsaması>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili bir SSR Uyandırıcı elde edilir.\nUyanış yoluyla bir SSR elde edildiğinde, mevcut Şans Artışlı SSR <SummonOrange:Tawil> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Şans Artışlı karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Şans Artışlı SSR'si olması garanti edilir. {s1}\nMevcut durum: Art arda {s2} Şans Artışlı olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanış'ta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 şans\nSSR öğe için %3,03 şans\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protoparadise, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur."
   },
   Summon_117763_Name = {
     Text = "Karakter Etkinliği Uyanışı"
@@ -445,7 +445,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:Sumptuous Banquet>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Uyanan <SummonRed:Sorel> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanan <SummonRed:Sorel>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
   },
   Summon_117764_LongDesc2 = {
-    Text = "<Title:[SSR Öğeler]>\n[<SummonRed:Muhteşem Şölen>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili SSR Uyandırıcı elde edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Sorel> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir.\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanışta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 ihtimal\nSSR öğe için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Seçimi yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
+    Text = "<Title:[SSR Öğeler]>\n[<SummonRed:Muhteşem Şölen>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili SSR Uyandırıcı elde edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Sorel> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir. {s1}\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanışta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 ihtimal\nSSR öğe için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Seçimi yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur."
   },
   Summon_117764_Name = {
     Text = "Karakter Etkinliği Uyanışı"
@@ -469,7 +469,7 @@ local Text_Summon = readonly({
     Text = "Görkemli Şölen"
   },
   Summon_117765_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_117765_LongDesc1 = {
     Text = "[<SummonOrange:Traverse Silver Gate>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Görünmez Çark> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Görünmez Çark>, ilk Oran Artışı’ndan 3–9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası hâline gelecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -496,7 +496,7 @@ local Text_Summon = readonly({
     Text = "Gümüş Kapıyı Aşmak"
   },
   Summon_117766_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_117766_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:By Rose Alone> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:By Rose Alone>, ilk Oran Artışı’ndan 3–9 ay sonra düzenlenen sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışı, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, kaynak iadesi sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -523,7 +523,7 @@ local Text_Summon = readonly({
     Text = "Kızıl Tufan"
   },
   Summon_117767_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_117767_LongDesc1 = {
     Text = "[<SummonOrange:Ethereal Glory>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Örtülü Doğuş> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Örtülü Doğuş>, ilk Oran Artışı’ndan 3–9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası hâline gelecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -550,7 +550,7 @@ local Text_Summon = readonly({
     Text = "Hayali Şan"
   },
   Summon_119592_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119592_LongDesc1 = {
     Text = "<SummonOrange:Boşluk Yansıması> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Unutuşun Kuklaları> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -697,7 +697,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119597_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_119597_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Sınırlı Süreli Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince, Muhafızlar sınırlı süreli Oran Artışlı Uyanan SummonBlue:Corposant'ı Uyandırabilir. Sınırlı SSR Uyanan <SummonBlue:Corposant> için Uyanış olasılığı artırılacaktır.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -727,7 +727,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119598_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119598_LongDesc1 = {
     Text = "<SummonOrange:Ruh Aşındıran Yemin> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Huzur Öpücüğü> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -844,7 +844,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119602_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119602_LongDesc1 = {
     Text = "<SummonOrange:Derin Deniz Feneri> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Kutsal Ateşin Rehberi> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -871,7 +871,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119603_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119603_LongDesc1 = {
     Text = "<SummonOrange:Delirious Duality> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Paradoxical Realism> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -928,7 +928,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119605_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119605_LongDesc1 = {
     Text = "<SummonOrange:Boşluk Yansıması> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Unutuşun Kuklaları> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -955,7 +955,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119606_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119606_LongDesc1 = {
     Text = "<SummonOrange:Delirious Duality> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Paradoxical Realism> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -982,7 +982,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119607_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119607_LongDesc1 = {
     Text = "<SummonOrange:Yenilmez> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Dayanılmaz Özgürlük> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1039,7 +1039,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119609_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119609_LongDesc1 = {
     Text = "<SummonOrange:Kefaret Yolu> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Bükülmüş Şövalye Baladı> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1066,7 +1066,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119610_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119610_LongDesc1 = {
     Text = "<SummonOrange:Delirious Duality> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Paradoxical Realism> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -1093,7 +1093,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119611_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119611_LongDesc1 = {
     Text = "<SummonOrange:Boşluk Yansıması> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Unutuşun Kuklaları> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1210,7 +1210,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119615_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119615_LongDesc1 = {
     Text = "<SummonOrange:Boşluk Yansıması> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Unutuşun Kuklaları> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1237,7 +1237,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119616_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119616_LongDesc1 = {
     Text = "<SummonOrange:Kefaret Yolu> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Bükülmüş Şövalye Baladı> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1294,7 +1294,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119618_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119618_LongDesc1 = {
     Text = "<SummonOrange:Derin Deniz Feneri> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Kutsal Ateşin Rehberi> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1381,7 +1381,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119621_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119621_LongDesc1 = {
     Text = "<SummonOrange:Derin Deniz Feneri> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Kutsal Ateşin Rehberi> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1408,7 +1408,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119622_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119622_LongDesc1 = {
     Text = "<SummonOrange:Acı Dolu Anımsama> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Örtülü Acı> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1435,7 +1435,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119623_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_119623_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Sınırlı Süreli Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince, Muhafızlar sınırlı süreli Oran Artışlı Uyanan SummonBlue:Corposant'ı Uyandırabilir. Sınırlı SSR Uyanan <SummonBlue:Corposant> için Uyanış olasılığı artırılacaktır.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -1465,7 +1465,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119624_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119624_LongDesc1 = {
     Text = "<SummonOrange:Ruh Aşındıran Yemin> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Huzur Öpücüğü> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1492,7 +1492,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119625_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119625_LongDesc1 = {
     Text = "<SummonOrange:From Fomalhaut> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Amber-Tinted Death> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -1579,7 +1579,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119628_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119628_LongDesc1 = {
     Text = "<SummonOrange:Acı Dolu Anımsama> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Örtülü Acı> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1636,7 +1636,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119630_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119630_LongDesc1 = {
     Text = "<SummonOrange:From Fomalhaut> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Amber-Tinted Death> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -1663,7 +1663,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119631_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119631_LongDesc1 = {
     Text = "<SummonOrange:Acı Dolu Anımsama> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Örtülü Acı> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1690,7 +1690,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119632_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119632_LongDesc1 = {
     Text = "<SummonOrange:Acı Dolu Anımsama> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Örtülü Acı> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1867,7 +1867,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119638_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_119638_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Sınırlı Süreli Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince, Muhafızlar sınırlı süreli Oran Artışlı Uyanan SummonBlue:Corposant'ı Uyandırabilir. Sınırlı SSR Uyanan <SummonBlue:Corposant> için Uyanış olasılığı artırılacaktır.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -1897,7 +1897,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119639_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119639_LongDesc1 = {
     Text = "<SummonOrange:Yenilmez> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Dayanılmaz Özgürlük> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1924,7 +1924,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119640_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119640_LongDesc1 = {
     Text = "<SummonOrange:From Fomalhaut> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Amber-Tinted Death> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -1951,7 +1951,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119641_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119641_LongDesc1 = {
     Text = "<SummonOrange:Kefaret Yolu> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Bükülmüş Şövalye Baladı> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -1978,7 +1978,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119642_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119642_LongDesc1 = {
     Text = "<SummonOrange:Delirious Duality> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Paradoxical Realism> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -2005,7 +2005,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119643_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119643_LongDesc1 = {
     Text = "<SummonOrange:Derin Deniz Feneri> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Kutsal Ateşin Rehberi> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -2032,7 +2032,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119644_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119644_LongDesc1 = {
     Text = "<SummonOrange:From Fomalhaut> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Amber-Tinted Death> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -2089,7 +2089,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119646_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119646_LongDesc1 = {
     Text = "<SummonOrange:Yenilmez> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Dayanılmaz Özgürlük> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -2176,7 +2176,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119649_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119649_LongDesc1 = {
     Text = "<SummonOrange:Ruh Aşındıran Yemin> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Huzur Öpücüğü> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -2233,7 +2233,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119651_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119651_LongDesc1 = {
     Text = "<SummonOrange:Yenilmez> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Dayanılmaz Özgürlük> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -2290,7 +2290,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119653_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119653_LongDesc1 = {
     Text = "<SummonOrange:Ruh Aşındıran Yemin> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Huzur Öpücüğü> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -2317,7 +2317,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119654_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119654_LongDesc1 = {
     Text = "<SummonOrange:Kefaret Yolu> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Bükülmüş Şövalye Baladı> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -2344,7 +2344,7 @@ local Text_Summon = readonly({
     Text = "Galaktik Işık"
   },
   Summon_119655_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_119655_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Sınırlı Süreli Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince, Muhafızlar sınırlı süreli Oran Artışlı Uyanan SummonBlue:Corposant'ı Uyandırabilir. Sınırlı SSR Uyanan <SummonBlue:Corposant> için Uyanış olasılığı artırılacaktır.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -2373,8 +2373,38 @@ local Text_Summon = readonly({
   Summon_119655_Title = {
     Text = "Galaktik Işık"
   },
+  Summon_119657_Desc = {
+    Text = "Her <SummonPurple:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+  },
+  Summon_119657_LongDesc1 = {
+    Text = "[<SummonPurple:Obsidian Wings>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR Uyanan <SummonPurple:Castor> için düşme oranı artar.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları durumunda, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin."
+  },
+  Summon_119657_LongDesc2 = {
+    Text = "<Title:[SSR Eşyalar]>\n[<SummonPurple:Obsidyen Kanatlar>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve en fazla 30 Uyanış sonrasında SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonPurple:Castor> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR mevcut dönemin Oranı Artırılmış SSR'si olarak garanti edilecektir.\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışı'nda, SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üzeri eşya garanti edilir:\nSR eşya için %96,97 ihtimal\nSSR eşya için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Seçimi yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
+  },
+  Summon_119657_Name = {
+    Text = "Karakter Etkinliği Uyanışı"
+  },
+  Summon_119657_ProbabilityUpDesc = {
+    Text = "<SummonPurple:\"Castor\"> Oran Artışı Afişi!"
+  },
+  Summon_119657_RateListTextR = {
+    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
+  },
+  Summon_119657_RateListTextSR = {
+    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
+  },
+  Summon_119657_RateListTextSSR = {
+    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
+  },
+  Summon_119657_ShortDesc = {
+    Text = "<SummonPurple:Ultra> Diyarından Uyandıranlar Garantili!"
+  },
+  Summon_119657_Title = {
+    Text = "Simsiyah Kanatlar"
+  },
   Summon_119658_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119658_LongDesc1 = {
     Text = "[<SummonOrange:Untainted Hope>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Grace Through Pain> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Grace Through Pain>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -2456,7 +2486,7 @@ local Text_Summon = readonly({
   },
   Summon_119660_Title = {Text = "Yenilmez"},
   Summon_119661_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119661_LongDesc1 = {
     Text = "[<SummonOrange:Lex Ontis>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Merciful Nurturing> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Merciful Nurturing>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -2481,7 +2511,7 @@ local Text_Summon = readonly({
   },
   Summon_119661_Title = {Text = "Lex Ontis"},
   Summon_119855_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_119855_LongDesc1 = {
     Text = "[<SummonOrange:Dark Sea Whispers>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Hymn of the Sovereign> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Hymn of the Sovereign>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -2508,7 +2538,7 @@ local Text_Summon = readonly({
     Text = "Karanlık Deniz Fısıltıları"
   },
   Summon_119856_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_119856_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Sınırlı Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince Muhafızlar, sınırlı süreli Oran Artışı karakteri <SummonBlue:Tulu>’yu çağırabilir.\nEtkinlik boyunca, sınırlı SSR Uyanan <SummonBlue:Tulu> için çağırma oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyanan <SummonBlue:Tulu>, ilk Oran Artışından 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağırmalarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağırmasına eklenecektir.\nBu sınırlı süreli etkinlik çağırmasında, tüm Uyananlar veya Kader Çarkları, artırılmış oranlar ve garantiler gibi özel kurallar dışında, temel oranları kullanır. Ayrıntılar için kurallara bakın.\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için Denge Ayarlaması, Uyananların ve Kader Çarklarının etkilerini zayıflatabilir ya da güçlendirebilir.\nZayıflatma durumunda, sınırlı süreli bir geri alma özelliği, Uyanan veya Kader Çarkı geliştirme ya da çağırmaları için harcanan kaynakların yeniden tahsis edilmesine izin verecektir.\nLütfen kaynaklarınızı buna göre, bu anlayışla yatırın.\n\n"
@@ -2628,7 +2658,7 @@ local Text_Summon = readonly({
     Text = "Prizmatik Işık"
   },
   Summon_121428_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_121428_LongDesc1 = {
     Text = "[<SummonBlue:Abyss Expedition>] Diyar Çapa Uyanışı Etkinliği alınabilir!\nEtkinlik süresince, <SummonBlue:Aequor> Diyarından Unutuş Destanı Sınırlı SSR Uyananlar ve önerilen Kader Çarkları artırılmış düşüş oranına sahip olur.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -2688,7 +2718,7 @@ local Text_Summon = readonly({
     Text = "Ruhlar Şöleni"
   },
   Summon_123145_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_123145_LongDesc1 = {
     Text = "<SummonOrange:Ruh Aşındıran Yemin> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Huzur Öpücüğü> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -2715,7 +2745,7 @@ local Text_Summon = readonly({
     Text = "Ruh Aşındıran Yemin"
   },
   Summon_123146_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_123146_LongDesc1 = {
     Text = "[<SummonBlue:Abyssal Descent>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir! Etkinlik süresince Muhafızlar, sınırlı süreli Oran Artışı karakteri <SummonBlue:Miryam>'ı çağırabilir.\nEtkinlik boyunca, sınırlı SSR Uyanışçı <SummonBlue:Miryam> için çağırma oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonBlue:Miryam>, ilk Oran Artışından 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağırmalarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] Kalıcı karakter çağırmasına eklenecektir.\nBu sınırlı süreli etkinlik çağırmasında, artırılmış oranlar ve garantiler gibi özel kurallar haricinde tüm Uyanışçılar ve Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -2745,7 +2775,7 @@ local Text_Summon = readonly({
     Text = "Uçurum İnişi"
   },
   Summon_123147_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_123147_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:En Değerli Koleksiyon> için düşme oranı artırılır.\nEtkinlikten sonra, SSR Kader Çarkı <SummonOrange:En Değerli Koleksiyon>, ilk Oran Artışından 3–9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkının kalıcı bir parçası hâline gelecektir.\nOran artışı, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -2772,7 +2802,7 @@ local Text_Summon = readonly({
     Text = "Aydınlanma Denizi"
   },
   Summon_123148_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_123148_LongDesc1 = {
     Text = "[<SummonOrange:Celestial Decree>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Dindarın Gücü> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bak.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinden emin ol.\n\n"
@@ -2829,7 +2859,7 @@ local Text_Summon = readonly({
     Text = "Ruh Gönderimi"
   },
   Summon_124042_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_124042_LongDesc1 = {
     Text = "[<SummonOrange:Void Projection>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Unutuşun Kuklaları> için düşme oranı artırılmıştır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.n\n<Title:[Balance Adjustment]>\nMorimens’in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları, denge ayarlamaları yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatma durumunda, kaynak iadesi sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n"
@@ -2916,19 +2946,19 @@ local Text_Summon = readonly({
     Text = "Mutlak Peygamber"
   },
   Summon_124045_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonBlue:5> Uyandırma'da SR seviyesi veya üzeri Kader Çarkı garantili"
   },
   Summon_124045_LongDesc1 = {
-    Text = "[<SummonOrange:Celestial Decree>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Dindarın Gücü> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bak.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinden emin ol.\n\n"
+    Text = "[<SummonBlue:Göksel Ferman>] Sınırlı Kader Çarkı Etkinlik Uyanışı başladı!\nEtkinlik boyunca SSR WoD <SummonBlue:Dindarın Gücü> yükseltilmiş düşme oranına sahip olacaktır.\n\nÖzel kurallar (örn. oran artışları, garantiler) haricinde tüm düşmeler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Denge Ayarlaması]>\nUnutuşun Şafağından Önce'nin benzersiz oynanışı nedeniyle, eğlenceyi ve adaleti sağlamak adına denge ayarlamalarıyla Uyandırıcılar veya Kader Çarkları güçlendirilebilir veya zayıflatılabilir.\nZayıflatılmaları durumunda, Sınırlı Süreli Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu göz önünde bulundurun.\n\n"
   },
   Summon_124045_LongDesc2 = {
-    Text = "<Title:[SSR Eşyalar]>\n[<SummonOrange:Göksel Ferman>] Sınırlı KÇ Etkinlik Uyanışı'nda SSR eşyaların temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Kader Çarkı'dır ve en fazla 30 Uyanış sonrasında garantili SSR KÇ elde edilir.\nUyanış yoluyla bir SSR KÇ elde edildiğinde, bunun mevcut Oran Artışlı SSR <SummonOrange:Dindarın Gücü> olma ihtimali %50,00'dir.\nEğer elde edilen son SSR KÇ, Oran Artışlı SSR KÇ değilse, bir sonraki SSR KÇ'nin Oran Artışlı SSR KÇ olması garanti edilir.\n\n<Title:[SR Eşyalar]>\n[<SummonOrange:Göksel Ferman>] KÇ Etkinlik Uyanışı'nda SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanış'ta garantili SR veya üzeri eşya:\nSR eşya için %96,97 ihtimal.\nSSR eşya için %3,03 ihtimal.\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSSR Kader Çarkı: 50 Kök Tortusu\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\n\nMükerrer SSR KÇ dönüşümü (Mağaza ve Ücretsiz Birimler gibi diğer edinim yolları dahil):\n2.-16. kopya: Otomatik Yükseliş + 50 Kök Tortusu\n17.+ kopya: sınırlı olmayan SSR KÇ'ler 1 Kader Geri Sarma Parçası + 50 Kök Tortusu + 20.000 Altın Gül'e dönüştürülür;\nsınırlı SSR KÇ'ler 2 Kader Geri Sarma Parçası + 50 Kök Tortusu + 20.000 Altın Gül'e dönüştürülür\nNot: Bir KÇ, Kendi Seçimi yöntemleriyle (Rotasyon Kitabı, Kader Geri Sarma Çekirdeği vb. dahil) ve Rastgele düşüşlerle (Kaderli Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\nBu Uyanış [KÇ Etkinlik Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [KÇ Etkinlik Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç tutar.\n\n"
+    Text = "<Title:[SSR Eşyalar]>\n[<SummonBlue:Göksel Ferman>] Sınırlı WoD Etkinlik Uyanışı'nda SSR eşyalar için temel olasılık %3.03 olup (garantiler dahil) genel olasılık %5.02'dir. Tüm SSR eşyalar Kader Çarkı olup en fazla 30 Uyandırmanın ardından bir SSR WoD garanti edilir.\nUyandırma yoluyla bir SSR WoD elde edildiğinde, bunun geçerli Oran Artışlı SSR <SummonBlue:Dindarın Gücü> olma olasılığı %50.00'dir.\nElde edilen son SSR WoD Oran Artışlı SSR WoD değilse, bir sonraki SSR WoD'un Oran Artışlı SSR WoD olması garanti edilir.\n\n<Title:[SR Eşyalar]>\n[<SummonBlue:Göksel Ferman>] WoD Etkinlik Uyanışı'nda SR eşyalar için temel olasılık %15.85 olup (garantiler dahil) genel olasılık %25.00'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyandırmada bir garanti SR veya üzeri eşya:\nSR eşya için %96.97 olasılık.\nSSR eşya için %3.03 olasılık.\n\n<Title:[Özel Notlar]>\nUyandırma başına ek ödüller:\nSSR Kader Çarkı: 50 Kök Tortusu\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\n\nYinelenen SSR WoD dönüştürmesi (Mağaza ve Ücretsiz Birimler gibi diğer elde etme yöntemleri dahil):\n2.-16. kopyalar: Otomatik Yükseliş + 50 Kök Tortusu\n17.+ kopyalar: sınırlı olmayan SSR WoD'lar 1 Kader Geri Sarma Parçası + 50 Kök Tortusu + 20.000 Altın Gül'e dönüştürülür;\nsınırlı SSR WoD'lar 2 Kader Geri Sarma Parçası + 50 Kök Tortusu + 20.000 Altın Gül'e dönüştürülür\nNot: Bir WoD Kendi Kendine Seçim yöntemleri (Dönüş Kitabı, Kader Geri Sarma Çekirdeği vb. dahil) ve Rastgele Düşmeler (Kaderli Yakalama: Solmuş Miras gibi) yoluyla elde edildiğinde herhangi bir dönüştürme gerçekleşmez.\nBu Uyandırma [WoD Etkinlik Uyanışı] kategorisine aittir:\nGaranti sayacı tüm [WoD Etkinlik Uyanışı] arasında devreder ve diğer Uyandırma türlerinden ayrı bir sayaca sahiptir.\n\n"
   },
   Summon_124045_Name = {
     Text = "Kader Çarkı Etkinlik Uyanışı"
   },
   Summon_124045_ProbabilityUpDesc = {
-    Text = "<SummonOrange:\"Dindarın Gücü\"> Oran Artışı Afişi!"
+    Text = "<SummonBlue:\"Dindarın Gücü\"> Oran Artışı Afişi!"
   },
   Summon_124045_RateListTextR = {
     Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
@@ -2970,10 +3000,10 @@ local Text_Summon = readonly({
     Text = "Coşkulu Şölen"
   },
   Summon_124047_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_124047_LongDesc1 = {
-    Text = "[<SummonBlue:Abyssal Descent>] Süreli Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince, Muhafızlar süreli Oran Artışı karakteri <SummonBlue:Miryam>’ı çağırabilir.\nEtkinlik boyunca, süreli SSR Uyanan <SummonBlue:Miryam> için çağırma oranı artırılacaktır.\nBu süreli etkinlik çağrısında, artırılmış oranlar ve garantiler gibi özel kurallar dışında tüm Uyananlar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, Süreli Sıfırlama etkinliği kaynak iadesine izin verir.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
+    Text = "[<SummonBlue:Uçuruma İniş>] Sınırlı Karakter Etkinlik Uyanışı başladı! Etkinlik boyunca Koruyucular, sınırlı süreli Oran Artışlı karakter <SummonBlue:Miryam>'ı Uyandırabilir.\nEtkinlik boyunca SSR Uyandırıcı <SummonBlue:Miryam> için düşme oranı artırılır.\nBu sınırlı süreli etkinlik çağrısında, oran artışları ve garantiler gibi özel kurallar dışında tüm Uyandırıcılar veya Kader Çarkları temel oranlara tabidir. Ayrıntılar için kurallara bakın.\n\n<Title:[Denge Ayarlaması]>\nMorimens'in benzersiz oynanışını göz önünde bulundurarak eğlenceyi ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatma yapılması durumunda, kaynak iadesi sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu göz önünde bulundurun.\n\n"
   },
   Summon_124047_LongDesc2 = {
     Text = "<Title:[SSR Eşyalar]>\n[<SummonBlue:Abyssal Descent>] Sınırlı Karakter Etkinliği Uyanışında, SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve en fazla 30 Uyanışta bir SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonBlue:Miryam> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir.\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışında, SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üzeri eşya garantidir:\nSR eşya için %96,97 ihtimal\nSSR eşya için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protoparadise, Yeniden Doğuş Çekirdeği ve Prototype Horizon dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Faded Legacy gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
@@ -3030,7 +3060,7 @@ local Text_Summon = readonly({
     Text = "Kendim Olarak"
   },
   Summon_124975_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_124975_LongDesc1 = {
     Text = "[<SummonOrange:Last Petal Falls>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:\"The Last Verse\"> için düşme oranı artırılır.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"The Last Verse\"> ilk Oran Artışı’ndan 3–9 ay sonra da Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na dâhil olacaktır.\nÖzel kurallar (oran artışları, garantiler vb.) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -3117,13 +3147,13 @@ local Text_Summon = readonly({
     Text = "Kâğıttan Küle"
   },
   Summon_124978_Desc = {
-    Text = "Her <SummonRed:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+    Text = "Her <SummonRed:5> Uyanışta SR veya üzeri item garantili."
   },
   Summon_124978_LongDesc1 = {
     Text = "【<SummonRed:Kızıl Yağmur Sağanağı>】Sınırlı süreli kader çarkı etkinliği uyanışı başladı. Etkinlik süresince, Sır Bekçileri sınırlı süreli etkinlik UP kader çarkı <SummonRed:Koyu Kırmızıya Batış>'ı uyandırabilir.\n·Etkinlik süresince, sınırlı SSR kader çarkı <SummonRed:Koyu Kırmızıya Batış>'ın uyanış elde etme olasılığı artacaktır.\n·Bu sınırlı süreli etkinlik uyanışında, olasılık artışı ve garanti gibi özel kurallar dışında, tüm uyanış bedenleri veya kader çarkları temel olasılık kullanır; ayrıntılar için kural açıklamasına bakınız.\n\n<Title:【Denge Ayarlaması】>\n·Oyunun özel oynanışı nedeniyle, oyun eğlencesi ve adilliğini sağlamak amacıyla, oyun uyanış bedenleri ve kader çarklarındaki efektlerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun; uyanış bedenleri ve kader çarklarının geliştirilmesi veya uyanışı için kaynakların yeniden dağıtılmasına olanak tanıyan sınırlı süreli geri alma özelliğini etkinleştirir.\n·Lütfen bu durumu bilerek ve kabul ederek kaynak yatırımı yapınız.\n\n"
   },
   Summon_124978_LongDesc2 = {
-    Text = "<Title:【SSR Eşya】>\n【<SummonRed:Kızıl Yağmur Sağanağı>】sınırlı süreli kader çarkı etkinliği uyanışında SSR eşya elde etmenin temel olasılığı %3,03, kapsamlı olasılık (garanti dahil) %5,02'dir. Elde edilen SSR eşyaların tamamı kader çarkıdır; en fazla 30 uyanışta garanti aracılığıyla SSR kader çarkı kesinlikle elde edilir.\n·Uyanış yoluyla SSR kader çarkı elde edildiğinde, %50,00 olasılıkla bu dönemin UP SSR kader çarkı <SummonRed:Kızıla Batmak> olur.\n·Eğer bir önceki uyanışta elde edilen SSR kader çarkı bu dönemin olasılık artırımlı kader çarkı değilse, bir sonraki uyanışta elde edilecek SSR kader çarkı kesinlikle bu dönemin olasılık artırımlı kader çarkı olur.\n\n<Title:【SR Eşya】>\n【<SummonRed:Kızıl Yağmur Sağanağı>】kader çarkı etkinliği uyanışında SR eşya uyanışının temel olasılığı %15,85, kapsamlı olasılık (garanti dahil) %25,00'dir. Bu uyanıştaki SR eşyaların tamamı kader çarkıdır.\n·En fazla 5 uyanışta garanti aracılığıyla SR veya üzeri eşya kesinlikle elde edilir; garanti ile SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı %3,03'tür.\n\n<Title:【Özel Açıklama】>\n·Uyanışta SSR kader çarkı elde edildiğinde aynı anda yan ürün olarak 50 adet Köken Birikimi elde edilir; SR kader çarkı elde edildiğinde aynı anda yan ürün olarak 5 adet Köken Birikimi elde edilir; R kader çarkı elde edildiğinde aynı anda yan ürün olarak 1 adet Köken Birikimi elde edilir.\n·Herhangi bir yöntemle (uyanış, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmamak kaydıyla) aynı SSR kader çarkını 2~16. kez elde ettiğinizde, her seferinde yığılma seviyesi otomatik olarak yükselir ve「 Köken Birikimi」×50 elde edilir; 17. kez ve sonrasında elde edildiğinde,「Kader Geri İzleme Kırıntısı」× 1、「 Köken Birikimi」× 50、「Gül Altın Kuponu」× 20000'e dönüştürülür; sınırlı SSR kader çarkı「Kader Geri İzleme Kırıntısı」× 2、「 Köken Birikimi」× 50、「Gül Altın Kuponu」× 20000'e dönüştürülür. Ancak seçmeli yöntemlerle (Döngü Kitabı, Kader Geri İzleme Çekirdeği vb. dahil) ve rastgele yöntemlerle (Kader Dondurma·Unutuş Bölümü vb. dahil) kader çarkı elde edildiğinde Köken Birikimine dönüştürülmez.\n·Bu uyanış【Kader Çarkı Etkinliği Uyanışı】kategorisine aittir; herhangi bir【Kader Çarkı Etkinliği Uyanışı】içinde garanti uyanış sayısı birlikte birikir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır."
+    Text = "<Title:【SSR Eşya】>\n【<SummonRed:Kızıl Yağmur Sağanağı>】sınırlı süreli kader çarkı etkinliği uyanışında SSR eşya elde etmenin temel olasılığı %3,03, kapsamlı olasılık (garanti dahil) %5,02'dir. Elde edilen SSR eşyaların tamamı kader çarkıdır; en fazla 30 uyanışta garanti aracılığıyla SSR kader çarkı kesinlikle elde edilir.\n·Uyanış yoluyla SSR kader çarkı elde edildiğinde, %50,00 olasılıkla bu dönemin UP SSR kader çarkı <SummonRed:Kızıla Batmak> olur.\n·Eğer bir önceki uyanışta elde edilen SSR kader çarkı bu dönemin olasılık artırımlı kader çarkı değilse, bir sonraki uyanışta elde edilecek SSR kader çarkı kesinlikle bu dönemin olasılık artırımlı kader çarkı olur.\n\n<Title:【SR Eşya】>\n【<SummonRed:Kızıl Yağmur Sağanağı>】kader çarkı etkinliği uyanışında SR eşya uyanışının temel olasılığı %15,85, kapsamlı olasılık (garanti dahil) %25,00'dir. Bu uyanıştaki SR eşyaların tamamı kader çarkıdır.\n·En fazla 5 uyanışta garanti aracılığıyla SR veya üzeri eşya kesinlikle elde edilir; garanti ile SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı %3,03'tür.\n\n<Title:【Özel Açıklama】>\n·Uyanışta SSR kader çarkı elde edildiğinde aynı anda yan ürün olarak 50 adet Köken Birikimi elde edilir; SR kader çarkı elde edildiğinde aynı anda yan ürün olarak 5 adet Köken Birikimi elde edilir; R kader çarkı elde edildiğinde aynı anda yan ürün olarak 1 adet Köken Birikimi elde edilir.\n·Herhangi bir yöntemle (uyanış, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmamak kaydıyla) aynı SSR kader çarkını 2~16. kez elde ettiğinizde, her seferinde yığılma seviyesi otomatik olarak yükselir ve\" Köken Birikimi\"×50 elde edilir; 17. kez ve sonrasında elde edildiğinde,\"Kader Geri İzleme Kırıntısı\"× 1、\" Köken Birikimi\"× 50、\"Gül Altın Kuponu\"× 20000'e dönüştürülür; sınırlı SSR kader çarkı\"Kader Geri İzleme Kırıntısı\"× 2、\" Köken Birikimi\"× 50、\"Gül Altın Kuponu\"× 20000'e dönüştürülür. Ancak seçmeli yöntemlerle (Döngü Kitabı, Kader Geri İzleme Çekirdeği vb. dahil) ve rastgele yöntemlerle (Kader Dondurma·Unutuş Bölümü vb. dahil) kader çarkı elde edildiğinde Köken Birikimine dönüştürülmez.\n·Bu uyanış【Kader Çarkı Etkinliği Uyanışı】kategorisine aittir; herhangi bir【Kader Çarkı Etkinliği Uyanışı】içinde garanti uyanış sayısı birlikte birikir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır."
   },
   Summon_124978_Name = {
     Text = "Kader Çarkı Etkinlik Uyanışı"
@@ -3144,7 +3174,7 @@ local Text_Summon = readonly({
     Text = "Kızıl Sağanak"
   },
   Summon_124979_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_124979_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:Aberrant Devour> için düşme oranı artırılır.\nÖzel kurallar (oran artışları, garantiler vb.) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n"
@@ -3201,7 +3231,7 @@ local Text_Summon = readonly({
     Text = "Kabuslarla Boyanmış"
   },
   Summon_127283_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_127283_LongDesc1 = {
     Text = "<SummonOrange:Delirious Duality> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:Paradoxical Realism> için düşme oranı artırılır.\nÖzel kurallar (oran artışları, garantiler vb.) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -3387,7 +3417,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:One in a Million>] Süreli Uyanış etkinliği başladı! Etkinlik süresince Koruyucular, <SummonRed:Özgür Seçim> üzerinden Caro Diyar Uyananlarını ve onlar için önerilen Kader Çarklarını seçerek elde edilme oranlarını artırabilir.\n\n Etkinlik süresince, seçili <SummonRed:SSR Uyanan ve önerilen Kader Çarkı> için uyanış olasılığı yükseltilecektir.\n Bu süreli uyandırma etkinliğinde, olasılık artışları, garantiler ve diğer özel kuralların tetiklendiği durumlar dışında, tüm Uyananlar veya Çarklar temel olasılığı kullanacaktır; ayrıntılar belirtilen özel kurallara tabidir.\n\n<Title:[Balance Adjustment]>\n Kendine özgü oynanış yapısı nedeniyle, eğlence ve adaleti sağlamak için oyun, Uyananların ve Kader Çarklarının etkilerini zayıflatacak veya güçlendirecek denge ayarlamaları yapabilir.\n Bir zayıflatma gerçekleştiğinde, oyun geçici bir geri alma özelliğini etkinleştirerek, Uyananların ve Kader Çarklarının geliştirilmesi ya da uyandırılması için harcanan kaynakların yeniden düzenlenmesine imkân tanır.\n Lütfen kaynak yatırımı yapmadan önce bunu bildiğinizden ve kabul ettiğinizden emin olun."
   },
   Summon_129496_LongDesc2 = {
-    Text = "<Title:[SSR Öğeler]>\n[<SummonPurple:Milyonda Bir>] Sınırlı Etkinlik Uyanışı'nda SSR öğe elde etmenin temel olasılığı %3,03 ve genel olasılığı (garanti dahil) %5,02'dir. Elde edilen SSR öğeler Uyandırıcı veya Kader Çarkı olacaktır ve en fazla 30 uyanış sonunda garanti ile kesinlikle bir SSR Uyandırıcı veya önerilen Kader Çarkı elde edilecektir.\nUyanış yoluyla SSR elde edildiğinde, bu dönem için seçilen SSR <SummonPurple:Uyandırıcı veya önerilen Kader Çarkı> olma ihtimali %33,33'tür. \nBu uyanışta elde edilen SSR, bu dönem için seçilen SSR Uyandırıcı veya Kader Çarkı değilse, Uyanış yoluyla elde edilen bir sonraki SSR kesinlikle bu dönem için seçilen SSR Uyandırıcı veya Kader Çarkı olacaktır. {s1}\nŞu anda art arda {s2} <plural value=\"{s2}\" singular=\"kez\" plural=\"kez\"> seçilmemiş Uyandırıcı veya Kader Çarkı elde ettiniz. {s3}\nEğer elde edilen son iki SSR, Oran Artışlı SSR değilse, bir sonraki SSR'nin Oran Artışlı SSR olması garanti edilecektir.\nŞu anda art arda {s4} kez UP Uyandırıcı elde ettiniz. \nŞu anda art arda {s5} kez UP Kader Çarkı elde ettiniz. \n\n<Title:[SR Öğeler]>\n[<SummonPurple:Milyonda Bir>] Sınırlı Etkinlik Uyanışı'nın uyanış etkinliği sırasında SR öğe elde etmenin temel olasılığı %15,85 ve genel olasılığı (garanti dahil) %25,02'dir. Bu uyanıştaki tüm SR öğeler Kader Çarkı'dır. \nHer 5 Uyanışta SR veya üzeri öğe garantisi:\nSR öğe için %96,97 şans.\nSSR öğe için %3,03 şans.\n\n<Title:[Özel Notlar]>\nUyanış yoluyla SSR Kader Çarkı elde edildiğinde, yan ürün olarak 50 Kök Tortusu da alacaksınız; SR Kader Çarkı elde edildiğinde yan ürün olarak 5 Kök Tortusu alacaksınız; R Kader Çarkı elde edildiğinde yan ürün olarak 1 Kök Tortusu alacaksınız. \nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü (Mağaza ve Ücretsiz Birimler gibi diğer edinme yolları dahil):\n2.-16. kopya: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17.+ kopya: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülecektir\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülecektir.\nNot: Uyandırıcı, Kendi Seçimi yöntemleriyle (Protoparadise, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\nBu uyanış [Kronos Fermanı]'na aittir ve herhangi bir [Kronos Fermanı]'nda garantili uyanış sayıları birlikte biriktirilecek ve diğer uyanış türlerinin garantili uyanış sayılarından bağımsız olarak sayılacaktır."
+    Text = "<Title:[SSR Öğeler]>\n[<SummonRed:Milyonda Bir>] Sınırlı Etkinlik Uyanışı'nda SSR öğe elde etmenin temel olasılığı %3,03 ve genel olasılığı (garanti dahil) %5,02'dir. Elde edilen SSR öğeler Uyandırıcı veya Kader Çarkı olacaktır ve en fazla 30 uyanış sonunda garanti ile kesinlikle bir SSR Uyandırıcı veya önerilen Kader Çarkı elde edilecektir.\nUyanış yoluyla SSR elde edildiğinde, bu dönem için seçilen SSR <SummonRed:Uyandırıcı veya önerilen Kader Çarkı> olma ihtimali %33,33'tür. \nBu uyanışta elde edilen SSR, bu dönem için seçilen SSR Uyandırıcı veya Kader Çarkı değilse, Uyanış yoluyla elde edilen bir sonraki SSR kesinlikle bu dönem için seçilen SSR Uyandırıcı veya Kader Çarkı olacaktır. {s1}\nŞu anda art arda {s2} <plural value=\"{s2}\" singular=\"kez\" plural=\"kez\"> seçilmemiş Uyandırıcı veya Kader Çarkı elde ettiniz. {s3}\nEğer elde edilen son iki SSR, Oran Artışlı SSR değilse, bir sonraki SSR'nin Oran Artışlı SSR olması garanti edilecektir.\nŞu anda art arda {s4} kez UP Uyandırıcı elde ettiniz. \nŞu anda art arda {s5} kez UP Kader Çarkı elde ettiniz. \n\n<Title:[SR Öğeler]>\n[<SummonRed:Milyonda Bir>] Sınırlı Etkinlik Uyanışı'nın uyanış etkinliği sırasında SR öğe elde etmenin temel olasılığı %15,85 ve genel olasılığı (garanti dahil) %25,02'dir. Bu uyanıştaki tüm SR öğeler Kader Çarkı'dır. \nHer 5 Uyanışta SR veya üzeri öğe garantisi:\nSR öğe için %96,97 şans.\nSSR öğe için %3,03 şans.\n\n<Title:[Özel Notlar]>\nUyanış yoluyla SSR Kader Çarkı elde edildiğinde, yan ürün olarak 50 Kök Tortusu da alacaksınız; SR Kader Çarkı elde edildiğinde yan ürün olarak 5 Kök Tortusu alacaksınız; R Kader Çarkı elde edildiğinde yan ürün olarak 1 Kök Tortusu alacaksınız. \nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü (Mağaza ve Ücretsiz Birimler gibi diğer edinme yolları dahil):\n2.-16. kopya: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17.+ kopya: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülecektir\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülecektir.\nNot: Uyandırıcı, Kendi Seçimi yöntemleriyle (Protoparadise, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\nBu uyanış [Kronos Fermanı]'na aittir ve herhangi bir [Kronos Fermanı]'nda garantili uyanış sayıları birlikte biriktirilecek ve diğer uyanış türlerinin garantili uyanış sayılarından bağımsız olarak sayılacaktır."
   },
   Summon_129496_Name = {
     Text = "Kader Düzeni"
@@ -3465,7 +3495,7 @@ local Text_Summon = readonly({
     Text = "Her <SummonRed:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_129702_LongDesc1 = {
-    Text = "[<SummonRed:Herald of Divine Will>] Sınırlı Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince Koruyucular, sınırlı süreli Oran Artışı karakteri <SummonRed:Salvador>’u çağırabilir.\nEtkinlik boyunca, sınırlı SSR Uyanışçı <SummonRed:Salvador> için çağırma oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonRed:Salvador>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağrısına eklenecektir.\nBu sınırlı süreli etkinlik çağrısında, artırılmış oranlar ve garantiler gibi özel kurallar dışında, tüm Uyanışçılar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıkları takdirde, sınırlı süreli bir Sıfırlama Etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"
+    Text = "[<SummonRed:Herald of Divine Will>] Sınırlı Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince Koruyucular, sınırlı süreli Oran Artışı karakteri <SummonRed:Salvador>’u çağırabilir.\nEtkinlik boyunca, sınırlı SSR Uyanışçı <SummonRed:Salvador> için çağırma oranı artırılacaktır.\nBu sınırlı süreli etkinlik çağrısında, artırılmış oranlar ve garantiler gibi özel kurallar dışında, tüm Uyanışçılar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıkları takdirde, sınırlı süreli bir Sıfırlama Etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"
   },
   Summon_129702_LongDesc2 = {
     Text = "<Title:[SSR Eşyalar]>\n[<SummonRed:İlahi İrade Habercisi>] Sınırlı Karakter Etkinliği Uyanışı'nda SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve en fazla 30 Uyanış sonrasında SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Salvador> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir.\nMevcut durum: Art arda {s2} Oranı Artırılmamış karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışı'nda SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üzeri eşya garanti edilir:\nSR eşya için %96,97 ihtimal\nSSR eşya için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protocennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
@@ -3492,7 +3522,7 @@ local Text_Summon = readonly({
     Text = "İlahi İrade Müjdecisi"
   },
   Summon_129703_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_129703_LongDesc1 = {
     Text = "[<SummonOrange:From Fomalhaut>] Sınırlı Kader Çarkı Uyandırma Etkinliği alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:\"Kehribar Renkli Ölüm\"> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n"
@@ -3519,7 +3549,7 @@ local Text_Summon = readonly({
     Text = "Fomalhaut'tan"
   },
   Summon_129704_Desc = {
-    Text = "Her <SummonRed:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+    Text = "Her <SummonRed:5> Uyanışta SR veya üzeri item garantili."
   },
   Summon_129704_LongDesc1 = {
     Text = "[<SummonRed:Primordial Dawn>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR Kader Çarkı <SummonRed:Kutsal Söz Tabletleri> için düşüş oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -3576,7 +3606,7 @@ local Text_Summon = readonly({
     Text = "Liebestod Filizi"
   },
   Summon_130228_Desc = {
-    Text = "Her <SummonRed:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+    Text = "Her <SummonRed:5> Uyanışta SR veya üzeri item garantili."
   },
   Summon_130228_LongDesc1 = {
     Text = "[<SummonRed:heterojen tüy türleri>] Sınırlı süreli WoD Etkinlik Uyanışı başladı. Etkinlik süresince, Koruyucular buradan sınırlı süreli etkinlik UP Kader Çarkı <SummonRed:Dünya kokuya dönüşsün>'ü uyandırabilir.\n·Etkinlik süresince, sınırlı SSR Kader Çarkı <SummonRed:Dünya kokuya dönüşsün>'ün uyandırılma olasılığı artırılacaktır.\n·Bu sınırlı süreli etkinlik uyanışında, olasılık artışı, garanti vb. özel kurallar dışında tüm Uyandırıcılar veya Kader Çarkları temel olasılık kullanır; ayrıntılar için kural açıklamalarına bakınız.\n·Günlük Önerilen Uyanış: Bu sınırlı süreli etkinlik uyanışında, Koruyucular her gün 60 Gümüş Özsu indirimli fiyatıyla bir kez uyandırabilir ve ek olarak 60 Gümüş kazanır.\n\n<Title:[Denge Ayarlaması]>\n·Oyunun özel yapısı nedeniyle, oyun eğlencesi ve adilliğini sağlamak amacıyla oyun, Uyandırıcılar ve Kader Çarklarındaki Etkilerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun Uyandırıcıların ve Kader Çarklarının geliştirilmesi veya uyanışı için kaynakların yeniden dağıtılmasına olanak tanımak amacıyla sınırlı süreli Sıfırla işlevini etkinleştirir.\n·Lütfen bu durumu bilerek ve kabul ederek kaynak yatırımı yapınız.\n\n<Title:[Özel Açıklama]>\n·<SummonRed:Saya>, \"Saya'nın Şarkısı\" özel iş birliği Uyandırıcısıdır (<SummonRed:Dünya kokuya dönüşsün>, \"Saya'nın Şarkısı\" iş birliği Kader Çarkıdır); ilk kez sunulmasının ardından uzun bir lisans süresine sahiptir; lisans süresi boyunca birden fazla kez yeniden sunulabilir ve başka yollarla da edinilebilir. Lisans süresi dolmak üzere olduğunda ve çeşitli nedenlerle lisansın sürdürülmesi gerçekten mümkün olmadığında, önceden duyuru yapılacaktır.\n\n"
@@ -3601,63 +3631,6 @@ local Text_Summon = readonly({
   },
   Summon_130228_Title = {
     Text = "Yabancı Kriptosela"
-  },
-  Summon_130359_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
-  },
-  Summon_130359_LongDesc1 = {
-    Text = "[<SummonOrange: Önerilen Çeviri>] Sınırlı süreli Kader Çarkı Etkinlik Uyanışı artık mevcut. Etkinlik süresince Koruyucular, sınırlı süreli oran artışlı Kader Çarkı <SummonOrange: Tsathoggua Özel Silahı> için Uyandırma yapabilir.\n: Etkinlik süresince, sınırlı SSR Kader Çarkı <SummonOrange: Tsathoggua Özel Silahı> Uyandırma oranı artırılacaktır.\n: Bu sınırlı süreli Etkinlik Uyanışında, artırılmış olasılıklar ve garantiler gibi özel kurallar haricinde, tüm Uyandırıcılar veya Kader Çarkları temel oranları kullanır; kurallar açıklamasına tabidir.\n: Günlük Önerilen Uyandırma: Bu sınırlı süreli Etkinlik Uyanışı süresince Koruyucular, günde bir kez 60 Gümüş Özsu karşılığında indirimli Uyandırma yapabilir ve ek olarak 60 Gümüş kazanır.\n\n<Title: [Denge Ayarlamaları]>\n: Oyun mekaniklerinin benzersiz yapısı nedeniyle, eğlence ve adaleti sağlamak amacıyla Uyandırıcıların veya Kader Çarklarının Etkilerini zayıflatmak ya da güçlendirmek için denge ayarlamaları yapılabilir.\n: Bir zayıflatma gerçekleştiğinde, Uyandırıcıların veya Kader Çarklarının geliştirilmesi ya da Uyandırılması için kaynak yeniden dağıtımına olanak tanıyan sınırlı süreli bir geri alma özelliği etkinleştirilecektir.\n: Kaynak yatırmadan önce bunu anladığınızdan ve kabul ettiğinizden emin olun"
-  },
-  Summon_130359_LongDesc2 = {
-    Text = "<Title:[SSR Eşyalar]>\n[<SummonOrange:Geçici Metin>]Süreli Kader Çarkı Etkinlik Uyanışı'nda SSR eşya elde etmenin temel olasılığı %3,03, bileşik olasılığı(garanti dahil) %5,02'dir. Elde edilen tüm SSR eşyalar Kader Çarkı'dır ve en fazla 30 uyanışta garanti ile SSR Kader Çarkı elde edilmesi kesindir.\n·Uyanış yoluyla SSR Kader Çarkı elde edildiğinde, bu dönemin UP SSR Kader Çarkı <SummonOrange:Tsathoggua Özel Silahı> olma olasılığı %50,00'dir.\n·Son uyanışta elde edilen SSR Kader Çarkı bu dönemin olasılığı artırılmış Kader Çarkı değilse, bir sonraki uyanışta elde edilen SSR Kader Çarkı kesinlikle bu dönemin olasılığı artırılmış Kader Çarkı olacaktır.\n\n<Title:[SR Eşyalar]>\n[<SummonOrange:Geçici Metin>]Kader Çarkı Etkinlik Uyanışı'nda SR eşya uyanışının temel olasılığı %15,85, bileşik olasılığı(garanti dahil) %25,00'tir. Bu uyanıştaki tüm SR eşyalar Kader Çarkı'dır.\n·En fazla 5 uyanışta garanti ile SR veya üzeri eşya elde edilmesi kesindir; garanti ile SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı %3,03'tür.\n\n<Title:[Özel Açıklama]>\n·Uyanış yoluyla SSR Kader Çarkı elde edildiğinde, yan ürün olarak aynı anda 50 adet Köken Tortusı elde edilir; SR Kader Çarkı elde edildiğinde 5 adet Köken Tortusı; R Kader Çarkı elde edildiğinde 1 adet Köken Tortusı elde edilir.\n·Herhangi bir yolla(uyanış, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmamak üzere) aynı SSR Kader Çarkı 2.~16. kez elde edildiğinde, her seferinde otomatik olarak üst üste binme seviyesi yükseltilir ve [Köken Tortusı]×50 elde edilir; 17. kez ve sonrasında elde edildiğinde, [Kader Geri Dönüş Parçası]× 1, [Köken Tortusı]× 50, [Gül Altın Kuponu]× 20000'e dönüştürülür; sınırlı SSR Kader Çarkı ise [Kader Geri Dönüş Parçası]× 2, [Köken Tortusı]× 50, [Gül Altın Kuponu]× 20000'e dönüştürülür. Ancak seçim yoluyla(Dönüşüm Kitabı, Kader Geri Dönüş Çekirdeği vb. dahil) ve rastgele yolla(Kader Sabitleme·Unutuş Bölümü vb. dahil) Kader Çarkı elde edildiğinde, Köken Tortusı dönüşümü gerçekleşmez.\n·Bu uyanış [Kader Çarkı Etkinlik Uyanışı] kategorisindedir; herhangi bir [Kader Çarkı Etkinlik Uyanışı]'nda garanti uyanış sayısı birlikte biriktirilir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır.\n"
-  },
-  Summon_130359_Name = {
-    Text = "Kader Çarkı Etkinlik Uyanışı"
-  },
-  Summon_130359_ProbabilityUpDesc = {
-    Text = "<SummonOrange:\"Tsathoggua WoD\"> Oran Artışı Afişi"
-  },
-  Summon_130359_RateListTextR = {
-    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
-  },
-  Summon_130359_RateListTextSR = {
-    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
-  },
-  Summon_130359_RateListTextSSR = {
-    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
-  },
-  Summon_130359_Title = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Summon_130361_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
-  },
-  Summon_130361_LongDesc1 = {
-    Text = "[<SummonOrange:Geçici Metin>] Sınırlı Karakter Etkinlik Uyanışı başladı. Etkinlik süresince Koruyucular, sınırlı etkinlik UP karakteri <SummonOrange:Tsathoggua>'yı uyandırabilir.\n·Etkinlik süresince, sınırlı SSR Uyandırıcı <SummonOrange:Tsathoggua>'nın uyandırma elde etme olasılığı artırılacaktır.\n·Bu sınırlı etkinlik uyandırmasında, olasılık artışı ve garanti gibi özel kurallar tetiklenmediği sürece tüm Uyandırıcılar veya Kader Çarkları temel olasılık kullanır; ayrıntılar için kural açıklamasına bakınız.\n·Günlük Önerilen Uyandırma: Bu sınırlı etkinlik uyandırmasında Koruyucular her gün 60 Gümüş Özsu indirimli fiyatıyla bir kez uyandırabilir ve ek olarak 60 Gümüş kazanır.\n\n<Title:[Denge Ayarlaması]>\n·Oyunun özel yapısı nedeniyle, oyun eğlencesini ve adilliğini sağlamak amacıyla oyun, Uyandırıcılar ve Kader Çarklarındaki Etkileri zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun Uyandırıcıların ve Kader Çarklarının geliştirilmesi veya uyandırılması için kaynakların yeniden dağıtılmasına olanak tanıyan sınırlı süreli Sıfırlama özelliğini açacaktır.\n·Lütfen bunu bilerek ve kabul ederek kaynak yatırımı yapınız."
-  },
-  Summon_130361_LongDesc2 = {
-    Text = "<Title:[SSR Eşyalar]>\n[<SummonOrange:Geçici Metin>] sınırlı Karakter Etkinlik Uyanışı'nda SSR eşya elde etmenin temel olasılığı %3,03, kapsamlı olasılık (garanti dahil) ise %5,02'dir. Elde edilen SSR eşyaların tamamı Uyandırıcıdır; en fazla 30 uyandırmada garanti ile SSR Uyandırıcı elde edilir.\n·Uyandırma yoluyla SSR Uyandırıcı elde edildiğinde, %33,33 olasılıkla bu dönemin UP SSR Uyandırıcısı <SummonOrange:Tsathoggua> olur.\n·Üst üste 2 uyandırmada elde edilen SSR Uyandırıcı bu dönemin olasılık artışı karakteri değilse, bir sonraki uyandırmada elde edilecek SSR karakter kesinlikle bu dönemin olasılık artışı karakteri olur.{s1}\n·Şu anda üst üste {s2} kez bu dönemin UP karakteri olmayan karakter elde edildi.{s3}\n\n<Title:[SR Eşyalar]>\n[<SummonOrange:Geçici Metin>] Karakter Etkinlik Uyanışı'nda SR eşya elde etmenin temel olasılığı %15,85, kapsamlı olasılık (garanti dahil) ise %25,00'dir. Bu uyandırmadaki SR eşyaların tamamı Kader Çarkıdır.\n·En fazla 5 uyandırmada garanti ile SR veya üzeri eşya elde edilir; garanti ile SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı ise %3,03'tür.\n\n<Title:[Özel Açıklama]>\n·Uyandırma ile SR Kader Çarkı elde edildiğinde, yan ürün olarak aynı anda 5 adet Kök Tortusu kazanılır; R Kader Çarkı elde edildiğinde ise yan ürün olarak 1 adet Kök Tortusu kazanılır.\n·Herhangi bir yöntemle (uyandırma, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmamak üzere) aynı SSR Uyandırıcıyı 2. ile 16. kez elde ettiğinizde, her seferinde 1 adet ilgili Uyandırıcının Parçası ve 50 adet Kök Tortusu'na dönüştürülür; 17. kez ve sonrasında elde edildiğinde, sınırlı olmayan SSR Uyandırıcılar \"Ruh Geri Sarma Parçası\" × 1 ve \"Kök Tortusu\" × 150'ye, sınırlı SSR Uyandırıcılar ise \"Ruh Geri Sarma Parçası\" × 2 ve \"Kök Tortusu\" × 250'ye dönüştürülür. Ancak seçmeli yöntemlerle (İlk Cennet, Ruh Geri Sarma Çekirdeği, Prototip Ufuk vb. dahil) ve rastgele yöntemlerle (Sepirot Ele Geçirme·Solmuş Miras vb. dahil) Uyandırıcı veya fazla Uyandırıcı Parçası elde edildiğinde Kök Tortusu'na dönüştürülmez.\n·Bu uyandırma [Karakter Etkinlik Uyanışı] kapsamındadır; herhangi bir [Karakter Etkinlik Uyanışı]'nda garanti uyandırma sayısı birlikte birikir ve diğer uyandırma türlerinin garanti uyandırma sayısından bağımsız olarak hesaplanır."
-  },
-  Summon_130361_Name = {
-    Text = "Karakter Etkinliği Uyanışı"
-  },
-  Summon_130361_ProbabilityUpDesc = {
-    Text = "<SummonOrange:\"Tsathoggua\"> Oran Artışı Afişi!"
-  },
-  Summon_130361_RateListTextR = {
-    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
-  },
-  Summon_130361_RateListTextSR = {
-    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
-  },
-  Summon_130361_RateListTextSSR = {
-    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
-  },
-  Summon_130361_ShortDesc = {
-    Text = "<SummonOrange:Kaos> Diyarından Uyandıranlar Garantili!"
-  },
-  Summon_130361_Title = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
   Summon_131639_Desc = {
     Text = "Her <SummonOrange:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
@@ -3720,7 +3693,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:Sumptuous Banquet>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Uyanan <SummonRed:Sorel> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanan <SummonRed:Sorel>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
   },
   Summon_132327_LongDesc2 = {
-    Text = "<Title:[SSR Öğeler]>\n[<SummonRed:Muhteşem Şölen>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili SSR Uyandırıcı elde edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Sorel> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir.\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanışta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 ihtimal\nSSR öğe için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Seçimi yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
+    Text = "<Title:[SSR Öğeler]>\n[<SummonRed:Muhteşem Şölen>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili SSR Uyandırıcı elde edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Sorel> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir. {s1}\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanışta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 ihtimal\nSSR öğe için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Seçimi yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur."
   },
   Summon_132327_Name = {
     Text = "Karakter Etkinliği Uyanışı"
@@ -3744,10 +3717,10 @@ local Text_Summon = readonly({
     Text = "Görkemli Şölen"
   },
   Summon_132328_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_132328_LongDesc1 = {
-    Text = "[<SummonBlue:When Stars Align>] Sınırlı Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince Muhafızlar, sınırlı süreli Oran Artışı karakteri <SummonBlue:Tulu>’yu çağırabilir.\nEtkinlik boyunca, sınırlı SSR Uyanan <SummonBlue:Tulu> için çağırma oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyanan <SummonBlue:Tulu>, ilk Oran Artışından 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağırmalarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağırmasına eklenecektir.\nBu sınırlı süreli etkinlik çağırmasında, tüm Uyananlar veya Kader Çarkları, artırılmış oranlar ve garantiler gibi özel kurallar dışında, temel oranları kullanır. Ayrıntılar için kurallara bakın.\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için Denge Ayarlaması, Uyananların ve Kader Çarklarının etkilerini zayıflatabilir ya da güçlendirebilir.\nZayıflatma durumunda, sınırlı süreli bir geri alma özelliği, Uyanan veya Kader Çarkı geliştirme ya da çağırmaları için harcanan kaynakların yeniden tahsis edilmesine izin verecektir.\nLütfen kaynaklarınızı buna göre, bu anlayışla yatırın.\n\n"
+    Text = "[<SummonBlue:When Stars Align>] Sınırlı Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince Muhafızlar, sınırlı süreli Oran Artışı karakteri <SummonBlue:Tulu>’yu çağırabilir.\nEtkinlik boyunca, sınırlı SSR Uyanan <SummonBlue:Tulu> için çağırma oranı artırılacaktır.\nBu sınırlı süreli etkinlik çağırmasında, tüm Uyananlar veya Kader Çarkları, artırılmış oranlar ve garantiler gibi özel kurallar dışında, temel oranları kullanır. Ayrıntılar için kurallara bakın.\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için Denge Ayarlaması, Uyananların ve Kader Çarklarının etkilerini zayıflatabilir ya da güçlendirebilir.\nZayıflatma durumunda, sınırlı süreli bir geri alma özelliği, Uyanan veya Kader Çarkı geliştirme ya da çağırmaları için harcanan kaynakların yeniden tahsis edilmesine izin verecektir.\nLütfen kaynaklarınızı buna göre, bu anlayışla yatırın.\n\n"
   },
   Summon_132328_LongDesc2 = {
     Text = "<Title:[SSR Eşyalar]>\n[<SummonBlue:Yıldızlar Hizalandığında>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve maksimum 30 Uyanış sonrasında SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Şans Artışlı SSR <SummonBlue:Tulu> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Şans Artışlı karakter/Çark değilse, bir sonraki SSR mevcut dönemin Şans Artışlı SSR'si olarak garanti edilecektir.\nMevcut durum: Art arda {s2} Şans Artışlı olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışı'nda, SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üzeri eşya garanti edilir:\nSR eşya için %96,97 şans\nSSR eşya için %3,03 şans\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonrası kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı]'na aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı sayaç tutar.\n\n"
@@ -3774,7 +3747,7 @@ local Text_Summon = readonly({
     Text = "Yıldızlar Parladığında"
   },
   Summon_132329_Desc = {
-    Text = "Her <SummonRed:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+    Text = "Her <SummonRed:5> Uyanışta SR veya üzeri item garantili."
   },
   Summon_132329_LongDesc1 = {
     Text = "[<SummonRed:Crimson Deluge>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR Kader Çarkı <SummonRed:Gül Adına> için düşüş oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -4767,7 +4740,7 @@ local Text_Summon = readonly({
     Text = "Yankılanan Dilekler"
   },
   Summon_139915_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_139915_LongDesc1 = {
     Text = "[<SummonOrange:Izdırap Hatırası>] Sınırlı Süreli WoD Etkinlik Uyanışı artık mevcut. Etkinlik süresince Koruyucular, sınırlı süreli etkinlik oran artışlı Kader Çarkı <SummonOrange:Örtülü Acı>'yı uyandırabilir.\n·Etkinlik süresince, Sınırlı SSR Kader Çarkı <SummonOrange:Örtülü Acı>'nın uyanış elde etme oranı artırılacaktır.\n\n·Bu sınırlı süreli etkinlik uyanışında, oran artışı, garanti ve diğer özel kurallar dışında, tüm Uyandırıcılar ve Kader Çarkları temel olasılıkları kullanır. Ayrıntılar için lütfen detaylı kurallara bakın.\n\n<Title:[Denge Ayarlamaları]>\n·Oynanışın benzersiz doğası gereği, oyun eğlence ve adaleti sağlamak için Uyandırıcıların ve Kader Çarklarının etkilerini güçlendirmek veya zayıflatmak amacıyla denge ayarlamaları uygulayabilir.\n·Zayıflatmalar gerçekleştiğinde, oyun Uyandırıcı ve Kader Çarkı geliştirme veya uyanışa yatırılan kaynakların yeniden dağıtılmasına olanak tanımak için sınırlı süreli bir Sıfırla işlevi etkinleştirecektir.\n·Lütfen kaynak yatırmadan önce bunu anladığınızdan ve kabul ettiğinizden emin olun."
@@ -4824,7 +4797,7 @@ local Text_Summon = readonly({
     Text = "Ayartıcı Şifacı"
   },
   Summon_139917_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_139917_LongDesc1 = {
     Text = "[<SummonBlue:Hapsedilmiş Dilek>] Sınırlı süreli Karakter Etkinlik Uyanışı artık mevcut. Etkinlik süresince Koruyucular, sınırlı süreli öne çıkan karakter <SummonBlue:Murphy>'yi uyandırabilir.\n· Etkinlik süresince, Sınırlı SSR Uyandırıcı <SummonBlue:Murphy>'nin uyanış olasılığı artırılacaktır.\n· Bu sınırlı süreli Uyanış Etkinliğinde, oran artışı, garanti ve diğer özel kurallar dışında, tüm Uyandırıcılar ve Kader Çarkları temel olasılıkları kullanır. Ayrıntılar için lütfen detaylı kurallara bakın.\n\n<Title:[Denge Ayarlamaları]>\n· Oynanışın benzersiz doğası gereği, oyun eğlence ve adaleti sağlamak için Uyandırıcıların ve Kader Çarklarının etkilerini güçlendirmek veya zayıflatmak amacıyla denge ayarlamaları uygulayabilir.\n· Zayıflatmalar gerçekleştiğinde, oyun Uyandırıcı ve Kader Çarkı geliştirme veya uyanışa yatırılan kaynakların yeniden dağıtılmasına olanak tanımak için sınırlı süreli bir Sıfırla işlevi etkinleştirecektir.\n· Lütfen kaynak yatırmadan önce bunu anladığınızdan ve kabul ettiğinizden emin olun.\n\n"
@@ -4854,7 +4827,7 @@ local Text_Summon = readonly({
     Text = "Zincirlenmiş Yemin"
   },
   Summon_139918_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_139918_LongDesc1 = {
     Text = "[<SummonOrange:Saygısızlık Hareketi>] Sınırlı Süreli WoD Etkinlik Uyanışı artık mevcut. Etkinlik süresince Koruyucular, sınırlı süreli etkinlik oran artışlı Kader Çarkı <SummonOrange:Ebedi Ağıt>'ı uyandırabilir.\n·Etkinlik süresince, Sınırlı SSR Kader Çarkı <SummonOrange:Ebedi Ağıt>'ın uyanış elde etme oranı artırılacaktır.\n·Bu sınırlı süreli etkinlik uyanışında, oran artışı, garanti ve diğer özel kurallar dışında, tüm Uyandırıcılar ve Kader Çarkları temel olasılıkları kullanır. Ayrıntılar için lütfen detaylı kurallara bakın.\n\n<Title:[Denge Ayarlamaları]>\n·Oynanışın benzersiz doğası gereği, oyun eğlence ve adaleti sağlamak için Uyandırıcıların ve Kader Çarklarının etkilerini güçlendirmek veya zayıflatmak amacıyla denge ayarlamaları uygulayabilir.\n·Zayıflatmalar gerçekleştiğinde, oyun Uyandırıcı ve Kader Çarkı geliştirme veya uyanışa yatırılan kaynakların yeniden dağıtılmasına olanak tanımak için sınırlı süreli bir Sıfırla işlevi etkinleştirecektir.\n·Lütfen kaynak yatırmadan önce bunu anladığınızdan ve kabul ettiğinizden emin olun."
@@ -4881,7 +4854,7 @@ local Text_Summon = readonly({
     Text = "Küfür Marşı"
   },
   Summon_139919_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_139919_LongDesc1 = {
     Text = "[<SummonOrange:Hayali Lütuf>] Sınırlı Süreli WoD Etkinlik Uyanışı artık mevcut. Etkinlik süresince Koruyucular, sınırlı süreli etkinlik oran artışlı Kader Çarkı <SummonOrange:Örtülü Doğuş>'u uyandırabilir.\n·Etkinlik süresince, Sınırlı SSR Kader Çarkı <SummonOrange:Örtülü Doğuş>'un uyanış elde etme oranı artırılacaktır.\n·Bu sınırlı süreli etkinlik uyanışında, oran artışı, garanti ve diğer özel kurallar dışında, tüm Uyandırıcılar ve Kader Çarkları temel olasılıkları kullanır. Ayrıntılar için lütfen detaylı kurallara bakın.\n\n<Title:[Denge Ayarlamaları]>\n·Oynanışın benzersiz doğası gereği, oyun eğlence ve adaleti sağlamak için Uyandırıcıların ve Kader Çarklarının etkilerini güçlendirmek veya zayıflatmak amacıyla denge ayarlamaları uygulayabilir.\n·Zayıflatmalar gerçekleştiğinde, oyun Uyandırıcı ve Kader Çarkı geliştirme veya uyanışa yatırılan kaynakların yeniden dağıtılmasına olanak tanımak için sınırlı süreli bir Sıfırla işlevi etkinleştirecektir.\n·Lütfen kaynak yatırmadan önce bunu anladığınızdan ve kabul ettiğinizden emin olun."
@@ -5001,7 +4974,7 @@ local Text_Summon = readonly({
     Text = "【<SummonBlue:Derin Deniz Rehber İşareti>】Sınırlı süreli kader çarkı etkinliği uyanışı başladı. Etkinlik süresince, Sır Bekçileri sınırlı süreli etkinlik UP kader çarkı <SummonBlue:Kutsal Ateşteki Rehberlik>'i uyandırabilir.\n·Etkinlik süresince, sınırlı SSR kader çarkı <SummonBlue:Kutsal Ateşteki Rehberlik>'in uyanış elde etme olasılığı artacaktır.\n\n·Bu sınırlı süreli etkinlik uyanışında, olasılık artışı ve garanti gibi özel kurallar dışında, tüm uyanış bedenleri veya kader çarkları temel olasılık kullanır; ayrıntılar için kural açıklamasına bakınız.\n\n<Title:【Denge Ayarlaması】>\n·Oyunun özel oynanışı nedeniyle, oyun eğlencesi ve adilliğini sağlamak amacıyla, oyun uyanış bedenleri ve kader çarklarındaki efektlerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun; uyanış bedenleri ve kader çarklarının geliştirilmesi veya uyanışı için kaynakların yeniden dağıtılmasına olanak tanıyan sınırlı süreli geri alma özelliğini etkinleştirir.\n·Lütfen bu durumu bilerek ve kabul ederek kaynak yatırımı yapınız.\n\n"
   },
   Summon_140752_LongDesc2 = {
-    Text = "<Title:【SSR Eşya】>\n【<SummonBlue:Derin Deniz Yol İşareti>】sınırlı süreli kader çarkı etkinliği uyanışında SSR eşya elde etmenin temel olasılığı %3,03, kapsamlı olasılık (garanti dahil) %5,02'dir. Elde edilen SSR eşyaların tamamı kader çarkıdır; en fazla 30 uyanışta garanti aracılığıyla SSR kader çarkı kesinlikle elde edilir.\n·Uyanış yoluyla SSR kader çarkı elde edildiğinde, %50,00 olasılıkla bu dönemin UP SSR kader çarkı <SummonBlue:Kutsal Ateşteki Rehberlik> olur.\n·Eğer bir önceki uyanışta elde edilen SSR kader çarkı bu dönemin olasılık artırımlı kader çarkı değilse, bir sonraki uyanışta elde edilecek SSR kader çarkı kesinlikle bu dönemin olasılık artırımlı kader çarkı olur.\n\n<Title:【SR Eşya】>\n【<SummonBlue:Derin Deniz Yol İşareti>】kader çarkı etkinliği uyanışında SR eşya uyanışının temel olasılığı %15,85, kapsamlı olasılık (garanti dahil) %25,00'dir. Bu uyanıştaki SR eşyaların tamamı kader çarkıdır.\n·En fazla 5 uyanışta garanti aracılığıyla SR veya üzeri eşya kesinlikle elde edilir; garanti ile SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı %3,03'tür.\n\n<Title:【Özel Açıklama】>\n·Uyanışta SSR kader çarkı elde edildiğinde aynı anda yan ürün olarak 50 adet Köken Birikimi elde edilir; SR kader çarkı elde edildiğinde aynı anda yan ürün olarak 5 adet Köken Birikimi elde edilir; R kader çarkı elde edildiğinde aynı anda yan ürün olarak 1 adet Köken Birikimi elde edilir.\n·Herhangi bir yöntemle (uyanış, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmamak kaydıyla) aynı SSR kader çarkını 2~16. kez elde ettiğinizde, her seferinde yığılma seviyesi otomatik olarak yükselir ve「 Köken Birikimi」×50 elde edilir; 17. kez ve sonrasında elde edildiğinde,「Kader Geri İzleme Kırıntısı」× 1、「 Köken Birikimi」× 50、「Gül Altın Kuponu」× 20000'e dönüştürülür; sınırlı SSR kader çarkı「Kader Geri İzleme Kırıntısı」× 2、「 Köken Birikimi」× 50、「Gül Altın Kuponu」× 20000'e dönüştürülür. Ancak seçmeli yöntemlerle (Döngü Kitabı, Kader Geri İzleme Çekirdeği vb. dahil) ve rastgele yöntemlerle (Kader Dondurma·Unutuş Bölümü vb. dahil) kader çarkı elde edildiğinde Köken Birikimine dönüştürülmez.\n·Bu uyanış【Kader Çarkı Etkinliği Uyanışı】kategorisine aittir; herhangi bir【Kader Çarkı Etkinliği Uyanışı】içinde garanti uyanış sayısı birlikte birikir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır."
+    Text = "<Title:【SSR Eşya】>\n【<SummonBlue:Derin Deniz Yol İşareti>】sınırlı süreli kader çarkı etkinliği uyanışında SSR eşya elde etmenin temel olasılığı %3,03, kapsamlı olasılık (garanti dahil) %5,02'dir. Elde edilen SSR eşyaların tamamı kader çarkıdır; en fazla 30 uyanışta garanti aracılığıyla SSR kader çarkı kesinlikle elde edilir.\n·Uyanış yoluyla SSR kader çarkı elde edildiğinde, %50,00 olasılıkla bu dönemin UP SSR kader çarkı <SummonBlue:Kutsal Ateşteki Rehberlik> olur.\n·Eğer bir önceki uyanışta elde edilen SSR kader çarkı bu dönemin olasılık artırımlı kader çarkı değilse, bir sonraki uyanışta elde edilecek SSR kader çarkı kesinlikle bu dönemin olasılık artırımlı kader çarkı olur.\n\n<Title:【SR Eşya】>\n【<SummonBlue:Derin Deniz Yol İşareti>】kader çarkı etkinliği uyanışında SR eşya uyanışının temel olasılığı %15,85, kapsamlı olasılık (garanti dahil) %25,00'dir. Bu uyanıştaki SR eşyaların tamamı kader çarkıdır.\n·En fazla 5 uyanışta garanti aracılığıyla SR veya üzeri eşya kesinlikle elde edilir; garanti ile SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı %3,03'tür.\n\n<Title:【Özel Açıklama】>\n·Uyanışta SSR kader çarkı elde edildiğinde aynı anda yan ürün olarak 50 adet Köken Birikimi elde edilir; SR kader çarkı elde edildiğinde aynı anda yan ürün olarak 5 adet Köken Birikimi elde edilir; R kader çarkı elde edildiğinde aynı anda yan ürün olarak 1 adet Köken Birikimi elde edilir.\n·Herhangi bir yöntemle (uyanış, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmamak kaydıyla) aynı SSR kader çarkını 2~16. kez elde ettiğinizde, her seferinde yığılma seviyesi otomatik olarak yükselir ve\" Köken Birikimi\"×50 elde edilir; 17. kez ve sonrasında elde edildiğinde,\"Kader Geri İzleme Kırıntısı\"× 1、\" Köken Birikimi\"× 50、\"Gül Altın Kuponu\"× 20000'e dönüştürülür; sınırlı SSR kader çarkı\"Kader Geri İzleme Kırıntısı\"× 2、\" Köken Birikimi\"× 50、\"Gül Altın Kuponu\"× 20000'e dönüştürülür. Ancak seçmeli yöntemlerle (Döngü Kitabı, Kader Geri İzleme Çekirdeği vb. dahil) ve rastgele yöntemlerle (Kader Dondurma·Unutuş Bölümü vb. dahil) kader çarkı elde edildiğinde Köken Birikimine dönüştürülmez.\n·Bu uyanış【Kader Çarkı Etkinliği Uyanışı】kategorisine aittir; herhangi bir【Kader Çarkı Etkinliği Uyanışı】içinde garanti uyanış sayısı birlikte birikir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır."
   },
   Summon_140752_Name = {
     Text = "Kader Çarkı Etkinlik Uyanışı"
@@ -5022,7 +4995,7 @@ local Text_Summon = readonly({
     Text = "Derin Deniz Feneri"
   },
   Summon_140753_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_140753_LongDesc1 = {
     Text = "[<SummonOrange:Mühürlü Şafak>] sınırlı WoD Etkinlik Uyanışı açıldı. Etkinlik süresince, Koruyucular bu Uyanış'tan sınırlı etkinlik UP Kader Çarkı <SummonOrange:Kıyamet Kudurgası>'nı uyandırabilir.\n·Etkinlik süresince, Sınırlı SSR Kader Çarkı <SummonOrange:Kıyamet Kudurgası>'nın Uyanış ile elde edilme Olasılığı artacaktır.\n\n·Bu sınırlı etkinlik Uyanışı'nda, Olasılık artışı ve garanti gibi özel kurallar tetiklenmediği sürece tüm Uyandırıcılar veya Kader Çarkları temel Olasılık kullanır; ayrıntılar için kural açıklamalarına bakınız.\n\n<Title:[Denge Ayarlaması]>\n·Oyunun özel yapısı nedeniyle, oyun eğlencesi ve adilliğini sağlamak amacıyla oyun, Uyandırıcılar ve Kader Çarkları'ndaki Etkilerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun Uyandırıcılar ve Kader Çarkları'nın geliştirilmesi veya Uyanışı için kaynakların yeniden dağıtılabilmesi amacıyla sınırlı süreli Sıfırla özelliğini etkinleştirir.\n·Lütfen bu durumu bilerek ve kabul ederek kaynak yatırımı yapınız."
@@ -5115,7 +5088,7 @@ local Text_Summon = readonly({
     Text = "【<SummonPurple:Ayrık Yollara Dönüş>】 Sınırlı süreli kader çarkı etkinlik uyanışı başladı. Etkinlik süresince, Sır Bekçileri bu uyanıştan sınırlı süreli etkinlik UP kader çarkı <SummonPurple:Çarpıtılmış Şövalye Şiiri>'ni uyandırabilir.\n·Etkinlik süresince, sınırlı SSR kader çarkı <SummonPurple:Çarpıtılmış Şövalye Şiiri>'nin uyanış elde etme olasılığı artırılacaktır.\n\n·Bu sınırlı süreli etkinlik uyanışında, olasılık artışı ve taban garantisi gibi özel kurallar dışında, tüm uyanış varlıkları veya kader çarkları temel olasılıkları kullanır; ayrıntılar için kural açıklamalarına bakınız.\n\n<Title:【Denge Ayarlamaları】>\n·Oyunun kendine özgü yapısı nedeniyle, oyun eğlencesini ve adilliğini sağlamak amacıyla oyun, uyanış varlıkları ve kader çarklarındaki efektlerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun; uyanış varlıklarının ve kader çarklarının geliştirilmesi veya uyanışı için kaynakların yeniden dağıtılmasına olanak tanıyan sınırlı süreli bir geri izleme özelliği açacaktır.\n·Lütfen bu durumu bilerek ve kabul ederek kaynak yatırımı yapınız.\n\n"
   },
   Summon_140756_LongDesc2 = {
-    Text = "<Title:【SSR Eşya】>\n【<SummonPurple:Geri Dönen Çatallanmış Yol>】sınırlı süreli kader çarkı etkinliği uyanışında SSR eşya elde etmenin temel olasılığı %3,03, kapsamlı olasılık (garanti dahil) %5,02'dir. Elde edilen SSR eşyaların tamamı kader çarkıdır; en fazla 30 uyanışta garanti aracılığıyla SSR kader çarkı kesinlikle elde edilir.\n·Uyanış yoluyla SSR kader çarkı elde edildiğinde, %50,00 olasılıkla bu dönemin UP SSR kader çarkı <SummonPurple:Çarpık Şövalye Şiiri> olur.\n·Eğer bir önceki uyanışta elde edilen SSR kader çarkı bu dönemin olasılık artırımlı kader çarkı değilse, bir sonraki uyanışta elde edilecek SSR kader çarkı kesinlikle bu dönemin olasılık artırımlı kader çarkı olur.\n\n<Title:【SR Eşya】>\n【<SummonPurple:Geri Dönen Çatallanmış Yol>】kader çarkı etkinliği uyanışında SR eşya uyanışının temel olasılığı %15,85, kapsamlı olasılık (garanti dahil) %25,00'dir. Bu uyanıştaki SR eşyaların tamamı kader çarkıdır.\n·En fazla 5 uyanışta garanti aracılığıyla SR veya üzeri eşya kesinlikle elde edilir; garanti ile SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı %3,03'tür.\n\n<Title:【Özel Açıklama】>\n·Uyanışta SSR kader çarkı elde edildiğinde aynı anda yan ürün olarak 50 adet Köken Birikimi elde edilir; SR kader çarkı elde edildiğinde aynı anda yan ürün olarak 5 adet Köken Birikimi elde edilir; R kader çarkı elde edildiğinde aynı anda yan ürün olarak 1 adet Köken Birikimi elde edilir.\n·Herhangi bir yöntemle (uyanış, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmamak kaydıyla) aynı SSR kader çarkını 2~16. kez elde ettiğinizde, her seferinde yığılma seviyesi otomatik olarak yükselir ve「 Köken Birikimi」×50 elde edilir; 17. kez ve sonrasında elde edildiğinde,「Kader Geri İzleme Kırıntısı」× 1、「 Köken Birikimi」× 50、「Gül Altın Kuponu」× 20000'e dönüştürülür; sınırlı SSR kader çarkı「Kader Geri İzleme Kırıntısı」× 2、「 Köken Birikimi」× 50、「Gül Altın Kuponu」× 20000'e dönüştürülür. Ancak seçmeli yöntemlerle (Döngü Kitabı, Kader Geri İzleme Çekirdeği vb. dahil) ve rastgele yöntemlerle (Kader Dondurma·Unutuş Bölümü vb. dahil) kader çarkı elde edildiğinde Köken Birikimine dönüştürülmez.\n·Bu uyanış【Kader Çarkı Etkinliği Uyanışı】kategorisine aittir; herhangi bir【Kader Çarkı Etkinliği Uyanışı】içinde garanti uyanış sayısı birlikte birikir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır."
+    Text = "<Title:【SSR Eşya】>\n【<SummonPurple:Geri Dönen Çatallanmış Yol>】sınırlı süreli kader çarkı etkinliği uyanışında SSR eşya elde etmenin temel olasılığı %3,03, kapsamlı olasılık (garanti dahil) %5,02'dir. Elde edilen SSR eşyaların tamamı kader çarkıdır; en fazla 30 uyanışta garanti aracılığıyla SSR kader çarkı kesinlikle elde edilir.\n·Uyanış yoluyla SSR kader çarkı elde edildiğinde, %50,00 olasılıkla bu dönemin UP SSR kader çarkı <SummonPurple:Çarpık Şövalye Şiiri> olur.\n·Eğer bir önceki uyanışta elde edilen SSR kader çarkı bu dönemin olasılık artırımlı kader çarkı değilse, bir sonraki uyanışta elde edilecek SSR kader çarkı kesinlikle bu dönemin olasılık artırımlı kader çarkı olur.\n\n<Title:【SR Eşya】>\n【<SummonPurple:Geri Dönen Çatallanmış Yol>】kader çarkı etkinliği uyanışında SR eşya uyanışının temel olasılığı %15,85, kapsamlı olasılık (garanti dahil) %25,00'dir. Bu uyanıştaki SR eşyaların tamamı kader çarkıdır.\n·En fazla 5 uyanışta garanti aracılığıyla SR veya üzeri eşya kesinlikle elde edilir; garanti ile SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı %3,03'tür.\n\n<Title:【Özel Açıklama】>\n·Uyanışta SSR kader çarkı elde edildiğinde aynı anda yan ürün olarak 50 adet Köken Birikimi elde edilir; SR kader çarkı elde edildiğinde aynı anda yan ürün olarak 5 adet Köken Birikimi elde edilir; R kader çarkı elde edildiğinde aynı anda yan ürün olarak 1 adet Köken Birikimi elde edilir.\n·Herhangi bir yöntemle (uyanış, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmamak kaydıyla) aynı SSR kader çarkını 2~16. kez elde ettiğinizde, her seferinde yığılma seviyesi otomatik olarak yükselir ve\" Köken Birikimi\"×50 elde edilir; 17. kez ve sonrasında elde edildiğinde,\"Kader Geri İzleme Kırıntısı\"× 1、\" Köken Birikimi\"× 50、\"Gül Altın Kuponu\"× 20000'e dönüştürülür; sınırlı SSR kader çarkı\"Kader Geri İzleme Kırıntısı\"× 2、\" Köken Birikimi\"× 50、\"Gül Altın Kuponu\"× 20000'e dönüştürülür. Ancak seçmeli yöntemlerle (Döngü Kitabı, Kader Geri İzleme Çekirdeği vb. dahil) ve rastgele yöntemlerle (Kader Dondurma·Unutuş Bölümü vb. dahil) kader çarkı elde edildiğinde Köken Birikimine dönüştürülmez.\n·Bu uyanış【Kader Çarkı Etkinliği Uyanışı】kategorisine aittir; herhangi bir【Kader Çarkı Etkinliği Uyanışı】içinde garanti uyanış sayısı birlikte birikir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır."
   },
   Summon_140756_Name = {
     Text = "Kader Çarkı Etkinlik Uyanışı"
@@ -5166,7 +5139,7 @@ local Text_Summon = readonly({
     Text = "Ruhlar Şöleni"
   },
   Summon_140758_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_140758_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Uyanışçı <SummonBlue:Corposant> artırılmış düşme oranına sahiptir.\nOran artışları, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"
@@ -5196,7 +5169,7 @@ local Text_Summon = readonly({
     Text = "Ateş Öncüsü"
   },
   Summon_140759_Desc = {
-    Text = "Her <SummonRed:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+    Text = "Her <SummonRed:5> Uyanışta SR veya üzeri item garantili."
   },
   Summon_140759_LongDesc1 = {
     Text = "【<SummonRed:Ruhu Kemiren Yemin Töreni>】 Sınırlı süreli kader çarkı etkinlik uyanışı başladı. Etkinlik süresince, Sır Bekçileri bu uyanıştan sınırlı süreli etkinlik UP kader çarkı <SummonRed:Huzur Öpücüğü>'nü uyandırabilir.\n·Etkinlik süresince, sınırlı SSR kader çarkı <SummonRed:Huzur Öpücüğü>'nün uyanış elde etme olasılığı artırılacaktır.\n\n·Bu sınırlı süreli etkinlik uyanışında, olasılık artışı ve taban garantisi gibi özel kurallar dışında, tüm uyanış varlıkları veya kader çarkları temel olasılıkları kullanır; ayrıntılar için kural açıklamalarına bakınız.\n\n<Title:【Denge Ayarlamaları】>\n·Oyunun kendine özgü yapısı nedeniyle, oyun eğlencesini ve adilliğini sağlamak amacıyla oyun, uyanış varlıkları ve kader çarklarındaki efektlerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun; uyanış varlıklarının ve kader çarklarının geliştirilmesi veya uyanışı için kaynakların yeniden dağıtılmasına olanak tanıyan sınırlı süreli bir geri izleme özelliği açacaktır.\n·Lütfen bu durumu bilerek ve kabul ederek kaynak yatırımı yapınız.\n\n"
@@ -5250,7 +5223,7 @@ local Text_Summon = readonly({
     Text = "Uçurum Zindanı"
   },
   Summon_141079_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_141079_LongDesc1 = {
     Text = "[<SummonBlue:Derinliklerin Efendisi>] Sınırlı Süreli Karakter Etkinlik Uyanışı başladı. Etkinlik süresince Koruyucular, sınırlı süreli etkinlik UP karakteri <SummonBlue:Pontos>'u uyandırabilir.\n·Etkinlik süresince, Sınırlı SSR Uyandırıcı <SummonBlue:Pontos>'un uyandırma elde etme olasılığı artacaktır.\n·Bu sınırlı süreli etkinlik uyanışında, olasılık artışı ve garanti gibi özel kurallar tetiklenmediği sürece tüm Uyandırıcılar veya Kader Çarkları temel olasılık kullanır; ayrıntılar için kural açıklamalarına bakınız.\n·Günlük Önerilen Uyanış: Bu sınırlı süreli etkinlik uyanışında Koruyucular her gün 60 Gümüş Özsu indirimli fiyatıyla bir kez uyandırabilir ve ek olarak 60 Gümüş kazanır.\n\n<Title:[Denge Ayarlaması]>\n·Oyunun kendine özgü yapısı nedeniyle, oyun deneyimini ve adilliği sağlamak amacıyla oyun, Uyandırıcılar ve Kader Çarklarındaki etkilerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun Uyandırıcıların ve Kader Çarklarının geliştirilmesi veya uyanışı için kaynakların yeniden dağıtılmasına olanak tanıyan sınırlı süreli Sıfırlama özelliğini etkinleştirir.\n·Lütfen bunu bilerek ve kabul ederek kaynak yatırımı yapınız."
@@ -5307,7 +5280,7 @@ local Text_Summon = readonly({
     Text = "Diyarlar Araştırması"
   },
   Summon_14118_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_14118_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir! Etkinlik süresince Koruyucular, sınırlı süreli Oran Artışı karakteri <SummonBlue:Tulu>'yu çağırabilir.\nEtkinlik sırasında, sınırlı SSR Uyandırıcı <SummonBlue:Tulu> için çağrı oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyandırıcı <SummonBlue:Tulu>, ilk Oran Artışından 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağrısına dahil edilecektir.\nBu sınırlı süreli etkinlik çağrısında, oran artışı ve garantiler gibi özel kurallar haricinde tüm Uyandırıcılar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için Denge Ayarlaması, Uyandırıcıların ve Kader Çarklarının etkilerini zayıflatabilir veya güçlendirebilir.\nZayıflatıldıklarında, sınırlı süreli bir geri alma özelliği, Uyandırıcı veya Kader Çarkı geliştirme ya da çağrıları için harcanan kaynakların yeniden tahsis edilmesine izin verecektir.\nLütfen kaynaklarınızı bu anlayışla yatırın.\n\n"
@@ -5373,7 +5346,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:Sumptuous Banquet>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonRed:Sorel> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonRed:Sorel>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
   },
   Summon_14120_LongDesc2 = {
-    Text = "<Title:[SSR Öğeler]>\n[<SummonRed:Muhteşem Şölen>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili SSR Uyandırıcı elde edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Sorel> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir.\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanışta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 ihtimal\nSSR öğe için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Seçimi yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
+    Text = "<Title:[SSR Öğeler]>\n[<SummonRed:Muhteşem Şölen>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili SSR Uyandırıcı elde edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Sorel> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir. {s1}\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanışta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 ihtimal\nSSR öğe için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Seçimi yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur."
   },
   Summon_14120_Name = {
     Text = "Karakter Etkinliği Uyanışı"
@@ -5427,7 +5400,7 @@ local Text_Summon = readonly({
     Text = "Lekesiz Çiçek"
   },
   Summon_14122_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_14122_LongDesc1 = {
     Text = "[<SummonBlue:Imprisoned Prayers>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonBlue:Murphy> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonBlue:Murphy>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -5577,7 +5550,7 @@ local Text_Summon = readonly({
     Text = "Ad Matrem Vocatus"
   },
   Summon_14127_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_14127_LongDesc1 = {
     Text = "[Realm Study], Koruyucuların farklı Diyarlardan Uyanışçılar elde etmek için atanmış Diyarı istedikleri zaman değiştirebildikleri Kalıcı bir Karakter Uyanış çağrı afişidir. Şu anda seçili Diyar [<SummonBlue:Aequor>].\n[Realm Study] içinde bir Diyar seçtikten sonra, uyanış yoluyla Uyanışçılar ve Kader Çarkları elde edebilirsiniz. Bir Uyanışçı elde edilirse, mutlaka atanmış Diyar’dan olacaktır.\n[Realm Study] içinde, tüm Uyanışçılar ve Kader Çarkları, artırılmış oranlar veya garantiler gibi özel kurallardan etkilenmedikçe temel olasılıkları kullanır. Ayrıntılı bilgiler Kurallar bölümüne tabidir.\n\n<Title:[Balance Adjustments]>\nOynanışın kendine özgü doğası nedeniyle, oyun keyfi ve adaletini sağlamak için Uyanışçıların ve Kader Çarklarının Etkilerinde ayarlamalar yapılabilir.\nBir Uyanışçı veya Kader Çarkı zayıflatılırsa, oyuncuların yetiştirme ya da uyanış için harcadıkları kaynakları yeniden konuşlandırmalarına imkân tanıyan, süreyle sınırlı bir Geri İzleme özelliği etkinleştirilecektir.\nLütfen kaynak yatırımlarınızı bu politikayı tamamen bilerek ve kabul ederek yapın."
@@ -5664,7 +5637,7 @@ local Text_Summon = readonly({
     Text = "Binbir Ezginin Senfonisi"
   },
   Summon_14130_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_14130_LongDesc1 = {
     Text = "[<SummonBlue:Abyssal Descent>] Süreli Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince Koruyucular, süreli Oran Artışı karakteri <SummonBlue:Miryam>'ı çağırabilir.\nEtkinlik süresince, süreli SSR Uyandıran <SummonBlue:Miryam> için çağrı oranı artırılacaktır.\nEtkinlikten sonra, süreli SSR Uyandıran <SummonBlue:Miryam>, ilk Oran Artışından 3 ila 9 ay sonra süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağrısına eklenecektir.\nBu süreli etkinlik çağrısında, oran artışı ve garantiler gibi özel kurallar haricinde tüm Uyandıranlar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için denge ayarlamaları Uyandıranların ve Kader Çarklarının etkilerini zayıflatabilir veya güçlendirebilir.\nZayıflatma durumunda, süreli bir geri alma özelliği, Uyandıran veya Kader Çarkı geliştirme ya da çağrıları için harcanan kaynakların yeniden tahsisine imkân tanıyacaktır.\nLütfen kaynak yatırımı yaparken bunu göz önünde bulundurun.\n\n"
@@ -5754,7 +5727,7 @@ local Text_Summon = readonly({
     Text = "İntikam Canavarı"
   },
   Summon_14133_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14133_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Aberrant Devour> için düşme oranı artar.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, kaynak iadesi sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinizi onaylayın.\n"
@@ -5781,7 +5754,7 @@ local Text_Summon = readonly({
     Text = "Simbiyotik Serap"
   },
   Summon_14134_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14134_LongDesc1 = {
     Text = "[<SummonOrange:Lex Ontis>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Merciful Nurturing> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Merciful Nurturing>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -5806,7 +5779,7 @@ local Text_Summon = readonly({
   },
   Summon_14134_Title = {Text = "Lex Ontis"},
   Summon_14135_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14135_LongDesc1 = {
     Text = "[Wheels of Rotation] bir Standart Kader Çarkı Uyanışı afişidir.\n[Wheels of Rotation] Standart Kader Çarkı Uyanışı’nda, önce bir SSR Kader Çarkı’nı Hedeflenen Kader Çarkı olarak seçmelisiniz. Seçilen KÇ’nin düşme oranı büyük ölçüde artacaktır!\nHer 5 Uyanışta en az 1 SR+ Kader Çarkı garanti edilir.\nÖzel kurallar (oran artışları, garantiler vb.) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, etkilenen birimler için kaynak iadesi sağlayan sınırlı süreli bir Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinizi onaylayın.\n"
@@ -5830,7 +5803,7 @@ local Text_Summon = readonly({
     Text = "Dönüşüm Çarkları"
   },
   Summon_14136_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14136_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Gül Adına> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Gül Adına>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -5857,7 +5830,7 @@ local Text_Summon = readonly({
     Text = "Kızıl Tufan"
   },
   Summon_14137_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14137_LongDesc1 = {
     Text = "[<SummonOrange:Dark Sea Whispers>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Hymn of the Sovereign> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Hymn of the Sovereign>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -5884,7 +5857,7 @@ local Text_Summon = readonly({
     Text = "Karanlık Deniz Fısıltıları"
   },
   Summon_14138_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14138_LongDesc1 = {
     Text = "[<SummonOrange:Opulent Fervor>] Sınırlı Kader Çarkı Etkinliği Uyanışı erişime açıldı!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:Kraliçenin Fermanı> için düşme oranı artar.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:Kraliçenin Fermanı>, ilk Oran Artışı’ndan 3–9 ay sonra da Sınırlı KÇ Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na girecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in benzersiz oynanışı nedeniyle, Uyananlar veya Kader Çarkları, eğlence ve adaleti sağlamak için denge ayarlamaları yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine izin verir.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -5911,7 +5884,7 @@ local Text_Summon = readonly({
     Text = "Coşkulu Şölen"
   },
   Summon_14139_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14139_LongDesc1 = {
     Text = "[<SummonOrange:Primordial Dawn>] Sınırlı Kader Çarkı Etkinliği Uyanış alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Kutsal Tabletler> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -5938,7 +5911,7 @@ local Text_Summon = readonly({
     Text = "Yaratılışın Şafağı"
   },
   Summon_14140_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14140_LongDesc1 = {
     Text = "[<SummonOrange:Untainted Hope>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Grace Through Pain> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Grace Through Pain>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -5965,7 +5938,7 @@ local Text_Summon = readonly({
     Text = "Bembeyaz Umut"
   },
   Summon_14141_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14141_LongDesc1 = {
     Text = "[<SummonOrange:Ethereal Glory>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Örtülü Doğuş> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Örtülü Doğuş>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -6019,7 +5992,7 @@ local Text_Summon = readonly({
     Text = "Diyarlar Araştırması"
   },
   Summon_14143_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14143_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:En Değerli Koleksiyon> için düşme oranı artırılır.\nEtkinlikten sonra, SSR Kader Çarkı <SummonOrange:En Değerli Koleksiyon>, ilk Oran Artışından 3–9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkının kalıcı bir parçası hâline gelecektir.\nOran artışı, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -6073,10 +6046,10 @@ local Text_Summon = readonly({
     Text = "Diyarlar Araştırması"
   },
   Summon_141454_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_141454_LongDesc1 = {
-    Text = "[<SummonBlue:When Stars Align>] Sınırlı Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince Muhafızlar, sınırlı süreli Oran Artışı karakteri <SummonBlue:Tulu>’yu çağırabilir.\nEtkinlik boyunca, sınırlı SSR Uyanan <SummonBlue:Tulu> için çağırma oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyanan <SummonBlue:Tulu>, ilk Oran Artışından 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağırmalarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağırmasına eklenecektir.\nBu sınırlı süreli etkinlik çağırmasında, tüm Uyananlar veya Kader Çarkları, artırılmış oranlar ve garantiler gibi özel kurallar dışında, temel oranları kullanır. Ayrıntılar için kurallara bakın.\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için Denge Ayarlaması, Uyananların ve Kader Çarklarının etkilerini zayıflatabilir ya da güçlendirebilir.\nZayıflatma durumunda, sınırlı süreli bir geri alma özelliği, Uyanan veya Kader Çarkı geliştirme ya da çağırmaları için harcanan kaynakların yeniden tahsis edilmesine izin verecektir.\nLütfen kaynaklarınızı buna göre, bu anlayışla yatırın.\n\n"
+    Text = "[<SummonBlue:Yıldızlar Hizalandığında>] Sınırlı Karakter Etkinlik Uyanışı başladı! Etkinlik süresince Koruyucular, sınırlı süreli oran artışı sunulan karakter <SummonBlue:Tulu>'yu Uyandırabilir.\nEtkinlik süresince SSR Uyandırıcı <SummonBlue:Tulu> artırılmış düşme oranından yararlanır.\nEtkinlik sonrasında sınırlı SSR Uyandırıcı Tulu, ilk Oran Artışı'ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağırmalarında yer alacak ve yaklaşık bir yıl sonra kalıcı [Diyar Araştırması] karakter çağırmasına eklenecektir.\nBu sınırlı süreli etkinlik çağırmasında, artırılmış oranlar ve garantiler gibi özel kurallar dışında, tüm Uyandırıcılar veya Kader Çarkları temel oranlara sahiptir. Ayrıntılar için kurallara bakın.\n\n<Title:[Denge Ayarlaması]>\nUnutuşun Şafağından Önce'nin benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları durumunda, sınırlı süreli bir Sıfırlama etkinliği kaynakların iadesine olanak tanır.\nKaynak yatırımı yapmadan önce lütfen bunu göz önünde bulundurun.\n\n"
   },
   Summon_141454_LongDesc2 = {
     Text = "<Title:[SSR Eşyalar]>\n[<SummonBlue:Yıldızlar Hizalandığında>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve maksimum 30 Uyanış sonrasında SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Şans Artışlı SSR <SummonBlue:Tulu> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Şans Artışlı karakter/Çark değilse, bir sonraki SSR mevcut dönemin Şans Artışlı SSR'si olarak garanti edilecektir.\nMevcut durum: Art arda {s2} Şans Artışlı olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışı'nda, SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üzeri eşya garanti edilir:\nSR eşya için %96,97 şans\nSSR eşya için %3,03 şans\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonrası kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı]'na aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı sayaç tutar.\n\n"
@@ -6106,7 +6079,7 @@ local Text_Summon = readonly({
     Text = "Her <SummonBlue:5> Uyandırma'da SR seviyesi veya üzeri Kader Çarkı garantili"
   },
   Summon_141455_LongDesc1 = {
-    Text = "[<SummonBlue:Dark Sea Whispers>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\n\nEtkinlik süresince, SSR Kader Çarkı <SummonBlue:Tanrı Kralın İlahisi> için düşüş oranı artırılır.\n\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n\n\n<Title:[Balance Adjustment]>\n\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\n\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\n\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
+    Text = "[<SummonBlue:Karanlık Deniz Fısıltıları>] Sınırlı Kader Çarkı Etkinlik Uyanışı başladı!\nEtkinlik boyunca SSR Kader Çarkı <SummonBlue:Tanrı Kralın İlahisi> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm ödüller temel olasılıklara göre elde edilir. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Denge Ayarlaması]>\nMorimens'in benzersiz oynanışını göz önünde bulundurarak eğlenceyi ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatma yapılması durumunda, kaynakların iade edilmesini sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu göz önünde bulundurun."
   },
   Summon_141455_LongDesc2 = {
     Text = "<Title:[SSR Öğeler]>\n[<SummonBlue:Karanlık Deniz Fısıltıları>] Sınırlı Kader Çarkı Etkinlik Uyanışında, SSR öğelerin temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Kader Çarkıdır ve en fazla 30 Uyanış sonrasında garantili SSR Kader Çarkı elde edilir.\nBir SSR Kader Çarkı elde edildiğinde, %50,00 olasılıkla Artırılmış Oranlı SSR <SummonBlue:Tanrı Kralın İlahisi> olacaktır.\nEğer elde edilen son SSR Kader Çarkı Artırılmış Oranlı Kader Çarkı değilse, bir sonraki SSR Kader Çarkının Artırılmış Oranlı Kader Çarkı olması garanti edilir.\nGünlük İndirim: Uyanış başına 60 Gümüş Özsu (+60 Gümüş bonus).\n\n<Title:[SR Öğeler]>\n[<SummonBlue:Karanlık Deniz Fısıltıları>] Kader Çarkı Etkinlik Uyanışında, SR öğelerin temel olasılığı %15,85'tir (garantiler dahil genel olasılık %25,02'dir). Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üstü öğe garantilidir:\n%96,97 olasılıkla SR öğe.\n%3,03 olasılıkla SSR öğe.\nGünlük İndirim: Uyanış başına 60 Gümüş Özsu (+60 Gümüş bonus).\n\n<Title:[Özel Notlar]>\nUyanış başına ek ödüller:\nSSR Kader Çarkı: 50 Kök Tortusu\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\n\nMükerrer SSR Kader Çarkı dönüşümü (Mağaza ve Ücretsiz Birimler gibi diğer edinim yolları dahil):\n2.-16. kopya: Otomatik Yükseliş + 50 Kök Tortusu\n17.+ kopya: sınırlı olmayan SSR Kader Çarkları 1 Kader Geri Sarma Parçası + 50 Kök Tortusu + 20.000 Altın Gül'e dönüştürülür;\nsınırlı SSR Kader Çarkları 2 Kader Geri Sarma Parçası + 50 Kök Tortusu + 20.000 Altın Gül'e dönüştürülür\nNot: Kader Çarkı Kendi Seçim yöntemleriyle (Dönüşüm Kitabı, Kader Geri Sarma Çekirdeği vb. dahil) ve Rastgele düşüşlerle (Kadersel Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\nBu Uyanış [Kader Çarkı Etkinlik Uyanışına] aittir:\nGaranti sayacı tüm [Kader Çarkı Etkinlik Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç tutar.\n\n"
@@ -6129,41 +6102,11 @@ local Text_Summon = readonly({
   Summon_141455_Title = {
     Text = "Karanlık Deniz Fısıltıları"
   },
-  Summon_141456_Desc = {
-    Text = "Her <SummonPurple:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
-  },
-  Summon_141456_LongDesc1 = {
-    Text = "[<SummonPurple:Obsidian Wings>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR Uyanan <SummonPurple:Castor> için düşme oranı artar.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları durumunda, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin."
-  },
-  Summon_141456_LongDesc2 = {
-    Text = "<Title:[SSR Eşyalar]>\n[<SummonPurple:Obsidyen Kanatlar>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve en fazla 30 Uyanış sonrasında SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonPurple:Castor> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR mevcut dönemin Oranı Artırılmış SSR'si olarak garanti edilecektir.\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışı'nda, SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üzeri eşya garanti edilir:\nSR eşya için %96,97 ihtimal\nSSR eşya için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Seçimi yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
-  },
-  Summon_141456_Name = {
-    Text = "Karakter Etkinliği Uyanışı"
-  },
-  Summon_141456_ProbabilityUpDesc = {
-    Text = "<SummonPurple:\"Castor\"> Oran Artışı Afişi!"
-  },
-  Summon_141456_RateListTextR = {
-    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
-  },
-  Summon_141456_RateListTextSR = {
-    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
-  },
-  Summon_141456_RateListTextSSR = {
-    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
-  },
-  Summon_141456_ShortDesc = {
-    Text = "<SummonPurple:Ultra> Diyarından Uyandıranlar Garantili!"
-  },
-  Summon_141456_Title = {
-    Text = "Simsiyah Kanatlar"
-  },
   Summon_141457_Desc = {
     Text = "Her <SummonRed:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_141457_LongDesc1 = {
-    Text = "[<SummonRed:Gece Vecdi>] Sınırlı Süreli Karakter Etkinlik Uyanışı başladı. Etkinlik süresince Koruyucular, sınırlı süreli etkinlik UP karakteri <SummonRed:Xu>'yu uyandırabilir.\n·Etkinlik süresince, Sınırlı SSR Uyandırıcı <SummonRed:Xu>'nun uyandırma elde etme olasılığı artacaktır.\n·Bu sınırlı süreli etkinlik uyanışında, olasılık artışı ve garanti gibi özel kurallar tetiklenmediği sürece tüm Uyandırıcılar veya Kader Çarkları temel olasılık kullanır; ayrıntılar için kural açıklamalarına bakınız.\n\n<Title:[Denge Ayarlaması]>\n·Oyunun kendine özgü yapısı nedeniyle, oyun deneyimini ve adilliği sağlamak amacıyla oyun, Uyandırıcılar ve Kader Çarklarındaki etkilerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun Uyandırıcıların ve Kader Çarklarının geliştirilmesi veya uyanışı için kaynakların yeniden dağıtılmasına olanak tanıyan sınırlı süreli Sıfırlama özelliğini etkinleştirir.\n·Lütfen bunu bilerek ve kabul ederek kaynak yatırımı yapınız."
+    Text = "[<SummonRed:Gece Vecdi>] Sınırlı Karakter Etkinlik Uyanışı başladı! Etkinlik boyunca Koruyucular, sınırlı süreli Oran Artışlı karakter <SummonRed:Xu>'yu Uyandırabilir.\nEtkinlik boyunca sınırlı SSR Uyandırıcı <SummonRed:Xu> için çağrılma oranı artırılır.\nBu sınırlı süreli etkinlik çağrısında, oran artışları ve garantiler gibi özel kurallar dışında tüm Uyandırıcılar veya Kader Çarkları temel oranlara tabidir. Ayrıntılar için kurallara bakın.\n\n<Title:[Denge Ayarlaması]>\nMorimens'in benzersiz oynanışını göz önünde bulundurarak eğlenceyi ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatma yapılması durumunda, kaynak iadesi sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu göz önünde bulundurun.\n\n"
   },
   Summon_141457_LongDesc2 = {
     Text = "<Title:[SSR Eşyalar]>\n[<SummonRed:Gece Vecdi>] Sınırlı Karakter Etkinliği Uyanışı'nda SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili SSR Uyandırıcı elde edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Xu> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir.\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışı'nda SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta garantili SR veya üzeri eşya, şu olasılıklarla:\nSR eşya için %96,97 ihtimal\nSSR eşya için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (İlk Cennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
@@ -6190,7 +6133,7 @@ local Text_Summon = readonly({
     Text = "Gececi Vecd"
   },
   Summon_141458_Desc = {
-    Text = "Her <SummonRed:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+    Text = "Her <SummonRed:5> Uyanışta SR veya üzeri item garantili."
   },
   Summon_141458_LongDesc1 = {
     Text = "【<SummonRed:Hilekâr Gözlerin Ayartması>】Sınırlı süreli kader çarkı etkinlik uyanışı başladı. Etkinlik süresince, Sır Bekçileri bu uyanıştan sınırlı süreli etkinlik UP kader çarkı <SummonRed:Boşuna Çatılan Kaşlar>'ı elde edebilir.\n·Etkinlik süresince, sınırlı SSR kader çarkı <SummonRed:Boşuna Çatılan Kaşlar>'ın uyanışla elde edilme olasılığı artırılacaktır.\n\n·Bu sınırlı süreli etkinlik uyanışında, olasılık artışı ve garanti gibi özel kurallar dışında, tüm uyanış varlıkları veya kader çarkları temel olasılıkları kullanır; ayrıntılar için kural açıklamalarına bakınız.\n\n<Title:【Denge Ayarlaması】>\n·Oyunun kendine özgü yapısı nedeniyle, oyun eğlencesini ve adilliğini sağlamak amacıyla oyun, uyanış varlıklarındaki ve kader çarklarındaki efektlerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun; uyanış varlıklarının ve kader çarklarının geliştirilmesi veya uyanışı için kaynakların yeniden dağıtılmasına olanak tanıyan sınırlı süreli geri izleme özelliğini etkinleştirecektir.\n·Lütfen kaynak yatırımı yapmadan önce bu durumu bildiğinizden ve kabul ettiğinizden emin olun.\n\n"
@@ -6217,7 +6160,7 @@ local Text_Summon = readonly({
     Text = "Başkaldırının Bakışı"
   },
   Summon_14145_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14145_LongDesc1 = {
     Text = "[<SummonOrange:Celestial Decree>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Dindarın Gücü> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bak.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinden emin ol.\n\n"
@@ -6244,7 +6187,7 @@ local Text_Summon = readonly({
     Text = "İlahi Ferman"
   },
   Summon_14146_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14146_LongDesc1 = {
     Text = "[<SummonOrange:Last Petal Falls>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:\"The Last Verse\"> artırılmış düşme oranına sahiptir.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"The Last Verse\"> ilk Oran Artışı’ndan 3–9 ay sonra Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na eklenecektir.\nOran artışları, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"
@@ -6271,7 +6214,7 @@ local Text_Summon = readonly({
     Text = "Son Taç Yaprağı Düşer"
   },
   Summon_14147_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14147_LongDesc1 = {
     Text = "[<SummonOrange:Night of Triumph>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Şans Saati> için düşme oranı artırılır.\nOran artışları, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları durumunda, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"
@@ -6298,7 +6241,7 @@ local Text_Summon = readonly({
     Text = "Zafer Gecesi"
   },
   Summon_14148_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14148_LongDesc1 = {
     Text = "[<SummonOrange:Profane Anthem>] Sınırlı Kader Çarkı Uyandırma Etkinliği alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:\"Ebedi Ağıt\"> için düşme oranı artırılır.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"Ebedi Ağıt\"> ilk Oran Artışı'ndan 3-9 ay sonra Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı'na eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -6325,7 +6268,7 @@ local Text_Summon = readonly({
     Text = "Küfür Marşı"
   },
   Summon_14149_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_14149_LongDesc1 = {
     Text = "[<SummonOrange:Sanguine Downpour>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Kader Çarkı <SummonOrange:\"Kızıla Batış\"> için düşme oranı artar.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"Kızıla Batış\">, ilk Oran Artışı’ndan 3–9 ay sonra Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na dâhil olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bak.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinden emin ol.\n"
@@ -6382,7 +6325,7 @@ local Text_Summon = readonly({
     Text = "Şekerli Cephe"
   },
   Summon_142860_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_142860_LongDesc1 = {
     Text = "[<SummonBlue:Yüceltilmiş Doğuş>] Sınırlı Süreli Karakter Etkinlik Uyanışı başladı. Etkinlik süresince Koruyucular, sınırlı süreli etkinlik UP karakteri <SummonBlue:Murphy: Sahte Doğumlu>'yu uyandırabilir.\n·Etkinlik süresince, Sınırlı SSR Uyandırıcı <SummonBlue:Murphy: Sahte Doğumlu>'nun uyandırma elde etme olasılığı artacaktır.\n·Bu sınırlı süreli etkinlik uyanışında, olasılık artışı ve garanti gibi özel kurallar tetiklenmediği sürece tüm Uyandırıcılar veya Kader Çarkları temel olasılık kullanır; ayrıntılar için kural açıklamalarına bakınız.\n\n<Title:[Denge Ayarlaması]>\n·Oyunun kendine özgü yapısı nedeniyle, oyun deneyimini ve adilliği sağlamak amacıyla oyun, Uyandırıcılar ve Kader Çarklarındaki etkilerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun Uyandırıcıların ve Kader Çarklarının geliştirilmesi veya uyanışı için kaynakların yeniden dağıtılmasına olanak tanıyan sınırlı süreli Sıfırlama özelliğini etkinleştirir.\n·Lütfen bunu bilerek ve kabul ederek kaynak yatırımı yapınız."
@@ -6526,7 +6469,7 @@ local Text_Summon = readonly({
     Text = "Ruh Gönderimi"
   },
   Summon_142865_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_142865_LongDesc1 = {
     Text = "[<SummonOrange:Fomalhaut'tan>] sınırlı WoD Etkinlik Uyanışı açıldı. Etkinlik süresince, Koruyucular bu Uyanış'tan sınırlı etkinlik UP Kader Çarkı <SummonOrange:Kehribar Renkli Ölüm>'ü uyandırabilir.\n·Etkinlik süresince, Sınırlı SSR Kader Çarkı <SummonOrange:Kehribar Renkli Ölüm>'ün Uyanış ile elde edilme Olasılığı artacaktır.\n\n·Bu sınırlı etkinlik Uyanışı'nda, Olasılık artışı ve garanti gibi özel kurallar tetiklenmediği sürece tüm Uyandırıcılar veya Kader Çarkları temel Olasılık kullanır; ayrıntılar için kural açıklamalarına bakınız.\n\n<Title:[Denge Ayarlaması]>\n·Oyunun özel yapısı nedeniyle, oyun eğlencesi ve adilliğini sağlamak amacıyla oyun, Uyandırıcılar ve Kader Çarkları'ndaki Etkilerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun Uyandırıcılar ve Kader Çarkları'nın geliştirilmesi veya Uyanışı için kaynakların yeniden dağıtılabilmesi amacıyla sınırlı süreli Sıfırla özelliğini etkinleştirir.\n·Lütfen bu durumu bilerek ve kabul ederek kaynak yatırımı yapınız."
@@ -6559,7 +6502,7 @@ local Text_Summon = readonly({
     Text = "【<SummonOrange:Aşınma Diyarı Karanlık Bıçak>】Sınırlı süreli karakter etkinliği uyanışı başladı. Etkinlik süresince, Sır Bekçileri sınırlı süreli etkinlik UP karakteri <SummonOrange:Erozyon·Rotan>'ı uyandırabilir.\n·Etkinlik süresince, sınırlı SSR uyanış bedeni <SummonOrange:Erozyon·Rotan>'ın uyanış elde etme olasılığı artacaktır.\n·Bu sınırlı süreli etkinlik uyanışında, olasılık artışı ve garanti gibi özel kurallar dışında, tüm uyanış bedenleri veya kader çarkları temel olasılık kullanır; ayrıntılar için kural açıklamasına bakınız.\n·Günlük Önerilen Uyanış: Bu sınırlı süreli etkinlik uyanışında, Sır Bekçileri her gün 60 kaynak sıvısı indirimli fiyatıyla bir kez uyanış gerçekleştirebilir ve ek olarak 60 gümüş çekirdek hediye edilir.\n\n<Title:【Denge Ayarlaması】>\n·Oyunun özel oynanışı nedeniyle, oyun eğlencesi ve adilliğini sağlamak amacıyla, oyun uyanış bedenleri ve kader çarklarındaki efektlerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun; uyanış bedenleri ve kader çarklarının geliştirilmesi veya uyanışı için kaynakların yeniden dağıtılmasına olanak tanıyan sınırlı süreli geri alma özelliğini etkinleştirir.\n·Lütfen bu durumu bilerek ve kabul ederek kaynak yatırımı yapınız.\n\n"
   },
   Summon_145237_LongDesc2 = {
-    Text = "<Title:【SSR Eşya】>\n【<SummonOrange:Derin Alan Karanlık Bıçağı>】sınırlı süreli karakter etkinliği uyanışında SSR eşya elde etmenin temel olasılığı %3,03, kapsamlı olasılık (garanti dahil) %5,02'dir. Elde edilen SSR eşyaların tamamı uyanış varlıklarıdır; en fazla 30 uyanışta garanti aracılığıyla SSR uyanış varlığı kesinlikle elde edilir.\n·Uyanış yoluyla SSR uyanış varlığı elde edildiğinde, %33,33 olasılıkla bu dönemin UP SSR uyanış varlığı <SummonOrange:Aşınma·Rotan> olur.\n·Eğer art arda 2 uyanışta elde edilen SSR uyanış varlığı bu dönemin olasılık artırımlı karakteri değilse, bir sonraki uyanışta elde edilecek SSR karakter kesinlikle bu dönemin olasılık artırımlı karakteri olur.{s1}\n·Şu ana kadar art arda {s2} kez bu dönemin UP karakteri olmayan karakter elde edildi.{s3}\n\n<Title:【SR Eşya】>\n【<SummonOrange:Derin Alan Karanlık Bıçağı>】karakter etkinliği uyanışında SR eşya elde etmenin temel olasılığı %15,85, kapsamlı olasılık (garanti dahil) %25,00'dir. Bu uyanıştaki SR eşyaların tamamı kader çarkıdır.\n·En fazla 5 uyanışta garanti aracılığıyla SR veya üzeri eşya kesinlikle elde edilir; garanti ile SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı %3,03'tür.\n\n<Title:【Özel Açıklama】>\n·Uyanışta SR kader çarkı elde edildiğinde aynı anda yan ürün olarak 5 adet Köken Birikimi elde edilir; R kader çarkı elde edildiğinde aynı anda yan ürün olarak 1 adet Köken Birikimi elde edilir.\n·Herhangi bir yöntemle (uyanış, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmamak kaydıyla) aynı SSR uyanış varlığını 2~16. kez elde ettiğinizde, her seferinde 1 adet ilgili uyanış varlığı kırıntısına ve 50 adet Köken Birikimine dönüştürülür; 17. kez ve sonrasında elde edildiğinde, sınırsız SSR uyanış varlıkları「Ruh Geri İzleme Kırıntısı」× 1 ve「Köken Birikimi」× 150'ye, sınırlı SSR uyanış varlıkları「Ruh Geri İzleme Kırıntısı」× 2 ve「Köken Birikimi」× 250'ye dönüştürülür. Ancak seçmeli yöntemlerle (Köken Cenneti, Ruh Geri İzleme Çekirdeği, Prototip Ufku vb. dahil) ve rastgele yöntemlerle (Köken Yakalama·Unutuş Bölümü vb. dahil) uyanış varlığı veya fazla uyanış varlığı kırıntısı elde edildiğinde Köken Birikimine dönüştürülmez.\n·Bu uyanış【Karakter Etkinliği Uyanışı】kategorisine aittir; herhangi bir【Karakter Etkinliği Uyanışı】içinde garanti uyanış sayısı birlikte birikir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır."
+    Text = "<Title:【SSR Eşya】>\n【<SummonOrange:Derin Alan Karanlık Bıçağı>】sınırlı süreli karakter etkinliği uyanışında SSR eşya elde etmenin temel olasılığı %3,03, kapsamlı olasılık (garanti dahil) %5,02'dir. Elde edilen SSR eşyaların tamamı uyanış varlıklarıdır; en fazla 30 uyanışta garanti aracılığıyla SSR uyanış varlığı kesinlikle elde edilir.\n·Uyanış yoluyla SSR uyanış varlığı elde edildiğinde, %33,33 olasılıkla bu dönemin UP SSR uyanış varlığı <SummonOrange:Aşınma·Rotan> olur.\n·Eğer art arda 2 uyanışta elde edilen SSR uyanış varlığı bu dönemin olasılık artırımlı karakteri değilse, bir sonraki uyanışta elde edilecek SSR karakter kesinlikle bu dönemin olasılık artırımlı karakteri olur.{s1}\n·Şu ana kadar art arda {s2} kez bu dönemin UP karakteri olmayan karakter elde edildi.{s3}\n\n<Title:【SR Eşya】>\n【<SummonOrange:Derin Alan Karanlık Bıçağı>】karakter etkinliği uyanışında SR eşya elde etmenin temel olasılığı %15,85, kapsamlı olasılık (garanti dahil) %25,00'dir. Bu uyanıştaki SR eşyaların tamamı kader çarkıdır.\n·En fazla 5 uyanışta garanti aracılığıyla SR veya üzeri eşya kesinlikle elde edilir; garanti ile SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı %3,03'tür.\n\n<Title:【Özel Açıklama】>\n·Uyanışta SR kader çarkı elde edildiğinde aynı anda yan ürün olarak 5 adet Köken Birikimi elde edilir; R kader çarkı elde edildiğinde aynı anda yan ürün olarak 1 adet Köken Birikimi elde edilir.\n·Herhangi bir yöntemle (uyanış, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmamak kaydıyla) aynı SSR uyanış varlığını 2~16. kez elde ettiğinizde, her seferinde 1 adet ilgili uyanış varlığı kırıntısına ve 50 adet Köken Birikimine dönüştürülür; 17. kez ve sonrasında elde edildiğinde, sınırsız SSR uyanış varlıkları\"Ruh Geri İzleme Kırıntısı\"× 1 ve\"Köken Birikimi\"× 150'ye, sınırlı SSR uyanış varlıkları\"Ruh Geri İzleme Kırıntısı\"× 2 ve\"Köken Birikimi\"× 250'ye dönüştürülür. Ancak seçmeli yöntemlerle (Köken Cenneti, Ruh Geri İzleme Çekirdeği, Prototip Ufku vb. dahil) ve rastgele yöntemlerle (Köken Yakalama·Unutuş Bölümü vb. dahil) uyanış varlığı veya fazla uyanış varlığı kırıntısı elde edildiğinde Köken Birikimine dönüştürülmez.\n·Bu uyanış【Karakter Etkinliği Uyanışı】kategorisine aittir; herhangi bir【Karakter Etkinliği Uyanışı】içinde garanti uyanış sayısı birlikte birikir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır."
   },
   Summon_145237_Name = {
     Text = "Karakter Etkinliği Uyanışı"
@@ -6583,7 +6526,7 @@ local Text_Summon = readonly({
     Text = "Astral Yağmacı"
   },
   Summon_145238_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_145238_LongDesc1 = {
     Text = "【<SummonOrange:Balinanın Düşüşü Kemiklere Dönüş>】Sınırlı süreli kader çarkı etkinliği uyanışı başladı. Etkinlik süresince, Sır Bekçileri sınırlı süreli etkinlik UP kader çarkı <SummonOrange:Göğün Düşeni>'ni uyandırabilir.\n·Etkinlik süresince, sınırlı SSR kader çarkı <SummonOrange:Göğün Düşeni>'nin uyanış elde etme olasılığı artacaktır.\n·Bu sınırlı süreli etkinlik uyanışında, olasılık artışı ve garanti gibi özel kurallar dışında, tüm uyanış bedenleri veya kader çarkları temel olasılık kullanır; ayrıntılar için kural açıklamasına bakınız.\n·Günlük Önerilen Uyanış: Bu sınırlı süreli etkinlik uyanışında, Sır Bekçileri her gün 60 kaynak sıvısı indirimli fiyatıyla bir kez uyanış gerçekleştirebilir ve ek olarak 60 gümüş çekirdek hediye edilir.\n\n<Title:【Denge Ayarlaması】>\n·Oyunun özel oynanışı nedeniyle, oyun eğlencesi ve adilliğini sağlamak amacıyla, oyun uyanış bedenleri ve kader çarklarındaki efektlerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun; uyanış bedenleri ve kader çarklarının geliştirilmesi veya uyanışı için kaynakların yeniden dağıtılmasına olanak tanıyan sınırlı süreli geri alma özelliğini etkinleştirir.\n·Lütfen bu durumu bilerek ve kabul ederek kaynak yatırımı yapınız.\n\n"
@@ -6610,7 +6553,7 @@ local Text_Summon = readonly({
     Text = "Leviathan'ın İnişi"
   },
   Summon_148077_Desc = {
-    Text = "Her <SummonRed:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+    Text = "Her <SummonRed:5> Uyanışta SR veya üzeri item garantili."
   },
   Summon_148077_LongDesc1 = {
     Text = "[<SummonRed:Şeker Donunda Fısıltılar>] Sınırlı Kader Çarkı Etkinlik Uyanışı mevcut!\nEtkinlik süresince, SSR Kader Çarkı <SummonRed:Ballı Aldatmaca> artırılmış düşüş oranının keyfini çıkarır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Asıl (+60 Gümüş bonusu).\n\n<Title:[Denge Ayarlaması]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adalet sağlamak amacıyla Uyandırıcılar veya Kader Çarkları denge ayarlamaları yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılması durumunda, Sınırlı Süreli Sıfırlama etkinliği kaynak iadesi imkânı sunar.\nKaynak yatırmadan önce lütfen bunu kabul edin."
@@ -6635,6 +6578,63 @@ local Text_Summon = readonly({
   },
   Summon_148077_Title = {
     Text = "Şeker Donunda Fısıltılar"
+  },
+  Summon_148581_Desc = {
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
+  },
+  Summon_148581_LongDesc1 = {
+    Text = "[<SummonOrange:Lekeli Beyaz>] Sınırlı WoD Etkinlik Uyanışı başladı!\nEtkinlik boyunca SSR Kader Çarkı <SummonOrange:Daima Güneşe Doğru> için düşme oranı artışı geçerlidir.\nÖzel kurallar (örn. oran artışları, garantiler) haricinde tüm düşmelerde temel olasılıklar kullanılır. Ayrıntılar için Kurallara bakın.\nGünlük İndirim: Uyandırma başına 60 Gümüş Asıl (+60 Gümüş bonusu).\n\n<Title:[Denge Ayarlaması]>\nUnutuşun Şafağından Önce'nin benzersiz oynanışı nedeniyle, eğlenceyi ve adaleti sağlamak adına denge ayarlamaları yoluyla Uyandırıcılar veya Kader Çarkları güçlendirilebilir veya zayıflatılabilir.\nZayıflatma durumunda, Sınırlı Süreli Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak harcamadan önce bunu göz önünde bulundurun."
+  },
+  Summon_148581_LongDesc2 = {
+    Text = "<Title:[SSR Öğeler]>\n[<SummonOrange:Lekeli Beyaz>] Sınırlı WoD Etkinlik Uyanışında SSR öğeleri için temel olasılık %3,03 olup (garantiler dâhil) genel olasılık %5,02'dir. Tüm SSR öğeleri Kader Çarkıdır ve en fazla 30 Uyandırma sonrasında bir SSR WoD garantilidir.\nUyandırma yoluyla bir SSR WoD elde edildiğinde, bunun geçerli Oran Artışı SSR'ı <SummonOrange:Daima Güneşe Doğru> olma şansı %50,00'dir.\nElde edilen son SSR WoD, Oran Artışı SSR WoD'si değilse bir sonraki SSR WoD'nin Oran Artışı SSR WoD'si olması garanti edilir.\n\n<Title:[SR Öğeler]>\n[<SummonOrange:Lekeli Beyaz>] WoD Etkinlik Uyanışında SR öğeleri için temel olasılık %15,85 olup (garantiler dâhil) genel olasılık %25,00'dir. Elde edilen tüm SR öğeleri Kader Çarkı olacaktır.\nHer 5 Uyandırmada bir SR veya üzeri öge garantilidir, oranlar:\nSR öge için %96,97 şans.\nSSR öge için %3,03 şans.\n\n<Title:[Özel Notlar]>\nUyandırma başına ek ödüller:\nSSR Kader Çarkı: 50 Kök Tortusu\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\n\nKopya SSR WoD dönüşümü (Mağaza ve Ücretsiz Birimler gibi diğer edinme yolları dâhil):\n2.-16. kopyalar: Otomatik Yükseliş + 50 Kök Tortusu\n17.+ kopyalar: sınırlı olmayan SSR WoD'ler 1 Kader Geri Sarma Parçası + 50 Kök Tortusu + 20.000 Altın Gül'e dönüşür;\nsınırlı SSR WoD'ler 2 Kader Geri Sarma Parçası + 50 Kök Tortusu + 20.000 Altın Gül'e dönüşür\nNot: Bir WoD Kendi Kendine Seçim yöntemleri (Dönüş Kitabı, Kader Geri Sarma Çekirdeği vb. dâhil) ve Rastgele düşmeler (Kaderli Yakalama: Solmuş Miras gibi) yoluyla elde edildiğinde hiçbir dönüşüm gerçekleşmez.\nBu Uyandırma [WoD Etkinlik Uyanışı] türüne aittir:\nGaranti sayacı tüm [WoD Etkinlik Uyanışı] arasında devreder ve diğer Uyandırma türlerinden ayrı bir sayaca sahiptir.\n\n"
+  },
+  Summon_148581_Name = {
+    Text = "Kader Çarkı Etkinlik Uyanışı"
+  },
+  Summon_148581_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Daima Güneşe Doğru\"> Oran Artışı Afişi!"
+  },
+  Summon_148581_RateListTextR = {
+    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
+  },
+  Summon_148581_RateListTextSR = {
+    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
+  },
+  Summon_148581_RateListTextSSR = {
+    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
+  },
+  Summon_148581_Title = {
+    Text = "Lekeli Beyaz"
+  },
+  Summon_148582_Desc = {
+    Text = "Her <SummonOrange:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+  },
+  Summon_148582_LongDesc1 = {
+    Text = "[<SummonOrange:Günaha Bağlı İhtişam>] Sınırlı Karakter Etkinlik Uyanışı başladı!\nEtkinlik boyunca SSR Uyandırıcı <SummonOrange:Ogier: Yeminli> için düşme oranı artışı geçerlidir.\nÖzel kurallar (örn. oran artışları, garantiler) haricinde tüm düşmelerde temel olasılıklar kullanılır. Ayrıntılar için Kurallara bakın.\nGünlük İndirim: Uyandırma başına 60 Gümüş Asıl (+60 Gümüş bonusu).\n\n<Title:[Denge Ayarlaması]>\nUnutuşun Şafağından Önce'nin benzersiz oynanışı nedeniyle, eğlenceyi ve adaleti sağlamak adına denge ayarlamaları yoluyla Uyandırıcılar veya Kader Çarkları güçlendirilebilir veya zayıflatılabilir.\nZayıflatma durumunda, Sınırlı Süreli Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak harcamadan önce bunu göz önünde bulundurun.\n\n"
+  },
+  Summon_148582_LongDesc2 = {
+    Text = "<Title:[SSR Öğeler]>\n[<SummonOrange:Günaha Bağlı İhtişam>] Sınırlı Karakter Etkinlik Uyanışında SSR öğeleri elde etme temel olasılığı %3,03 olup (garantiler dâhil) genel olasılık %5,02'dir. Tüm SSR öğeleri Uyandırıcıdır ve en fazla 30 Uyandırma sonrasında bir SSR Uyandırıcı garantilidir.\nUyandırma yoluyla bir SSR elde edildiğinde, bunun geçerli Oran Artışı SSR'ı <SummonOrange:Ogier: Yeminli> olma şansı %33,33'tür.\nUyandırma yoluyla art arda elde edilen iki SSR seçilen Oran Artışı karakteri/WoD'si değilse bir sonraki SSR'ın mevcut dönemin Oran Artışı SSR'ı olması garanti edilir.{s1}\nMevcut durum: Art arda {s2} Oran Artışı Dışı karakter elde edildi.{s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışında SR öğeleri için temel olasılık %15,85 olup (garantiler dâhil) genel olasılık %25,00'dir. Elde edilen tüm SR öğeleri Kader Çarkı olacaktır.\nHer 5 Uyandırmada bir SR veya üzeri öge garantilidir, oranlar:\nSR öge için %96,97 şans\nSSR öge için %3,03 şans\n\n<Title:[Özel Notlar]>\nUyandırma başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\n\nKopya SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17.+ kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Ruh Geri Sarma Parçası + 150 Kök Tortusuna dönüşür\nsınırlı SSR Uyandırıcılar 2 Ruh Geri Sarma Parçası + 250 Kök Tortusuna dönüşür.\n\nNot: Bir Uyandırıcı Kendi Kendine Seçim yöntemleri (İlk Cennet, Ruh Geri Sarma Çekirdeği ve Prototip Ufuk dâhil) ve Rastgele düşmeler (Sepirot Ele Geçirme: Solmuş Miras gibi) yoluyla elde edildiğinde hiçbir dönüşüm gerçekleşmez.\n\nBu Uyandırma [Karakter Etkinlik Uyanışı] türüne aittir:\nGaranti sayacı tüm [Karakter Etkinlik Uyanışı] arasında devreder ve diğer Uyandırma türlerinden ayrı bir sayaca sahiptir.\n\n"
+  },
+  Summon_148582_Name = {
+    Text = "Karakter Etkinliği Uyanışı"
+  },
+  Summon_148582_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Ogier: Yeminli\"> Oran Artışı Afişi!"
+  },
+  Summon_148582_RateListTextR = {
+    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
+  },
+  Summon_148582_RateListTextSR = {
+    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
+  },
+  Summon_148582_RateListTextSSR = {
+    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
+  },
+  Summon_148582_ShortDesc = {
+    Text = "<SummonOrange:Kaos> Diyarından Uyandıranlar Garantili!"
+  },
+  Summon_148582_Title = {
+    Text = "Günaha Bağlı İhtişam"
   },
   Summon_149326_Desc = {
     Text = "Her <SummonOrange:30> Uyandırma'da yukarıdaki objelerden biri kesinlikle çıkar!"
@@ -6732,6 +6732,264 @@ local Text_Summon = readonly({
   Summon_149943_Title = {
     Text = "Işık Yönlü Anı"
   },
+  Summon_150853_Desc = {
+    Text = "Her <SummonRed:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+  },
+  Summon_150853_LongDesc1 = {
+    Text = "[<SummonRed:Daubed in Nightmares>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir! Etkinlik süresince, Koruyucular sınırlı süreli Oran Artışı karakteri <SummonRed:Pickman> çağırabilir.\nEtkinlik süresince, sınırlı SSR Uyanan <SummonRed:Pickman> için çağırma oranı artırılacaktır.\n\nBu sınırlı süreli etkinlik çağrısında, artırılmış oranlar ve garantiler gibi özel kurallar dışında tüm Uyananlar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları durumunda, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"
+  },
+  Summon_150853_LongDesc2 = {
+    Text = "<Title:[SSR Eşyalar]>\n[<SummonRed:Kabuslarla Boyanmış>] Sınırlı Karakter Etkinliği Uyanışı'nda SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve en fazla 30 Uyanış sonrasında bir SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Olasılık Artışlı SSR <SummonRed:Pickman> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Olasılık Artışlı karakter/Çark değilse, bir sonraki SSR mevcut dönemin Olasılık Artışlı SSR'si olarak garanti edilecektir.\nMevcut durum: Art arda {s2} Olasılık Artışlı olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışı'nda SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üzeri eşya garanti edilir:\nSR eşya için %96,97 olasılık\nSSR eşya için %3,03 olasılık\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı Kendi Seçim yöntemleriyle (Protocennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
+  },
+  Summon_150853_Name = {
+    Text = "Karakter Etkinliği Uyanışı"
+  },
+  Summon_150853_ProbabilityUpDesc = {
+    Text = "<SummonRed:\"Pickman\"> Oran Artışı Afişi"
+  },
+  Summon_150853_RateListTextR = {
+    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
+  },
+  Summon_150853_RateListTextSR = {
+    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
+  },
+  Summon_150853_RateListTextSSR = {
+    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
+  },
+  Summon_150853_ShortDesc = {
+    Text = "<SummonRed:Caro> Diyarından Uyandıranlar Garantili!"
+  },
+  Summon_150853_Title = {
+    Text = "Kabuslarla Boyanmış"
+  },
+  Summon_150856_Desc = {
+    Text = "Her <SummonOrange:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+  },
+  Summon_150856_LongDesc1 = {
+    Text = "[<SummonOrange:Lekesiz Çiçek>] Sınırlı Süreli Karakter Etkinlik Uyanışı başladı! Etkinlik boyunca Koruyucular, sınırlı süreli Oran Artışlı Uyandırıcı <SummonOrange:Lily>'yi Uyandırabilir. Sınırlı SSR Uyandırıcı <SummonOrange:Doll: Cehennem> için Uyanış olasılığı artırılır.\n\n<Title:[Denge Ayarlaması]>\nMorimens'in benzersiz oynanışını göz önünde bulundurarak eğlenceyi ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatma yapılması durumunda, kaynak iadesi sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu göz önünde bulundurun."
+  },
+  Summon_150856_LongDesc2 = {
+    Text = "<Title:[SSR Eşyalar]>\n[<SummonOrange:Lekesiz Çiçek>] Sınırlı Karakter Etkinliği Uyanışında, SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve en fazla 30 Uyanışta bir SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Şans Artışlı SSR <SummonOrange:Lily> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Şans Artışlı karakter/Çark değilse, bir sonraki SSR mevcut dönemin Şans Artışlı SSR'si olarak garanti edilecektir.\nMevcut durum: Art arda {s2} Şans Artışlı olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışında, SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üzeri eşya garantidir:\nSR eşya için %96,97 olasılık\nSSR eşya için %3,03 olasılık\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusuna dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusuna dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protokcennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç tutar.\n\n"
+  },
+  Summon_150856_Name = {
+    Text = "Karakter Etkinliği Uyanışı"
+  },
+  Summon_150856_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Lily\"> Oran Artışı Afişi"
+  },
+  Summon_150856_RateListTextR = {
+    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
+  },
+  Summon_150856_RateListTextSR = {
+    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
+  },
+  Summon_150856_RateListTextSSR = {
+    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
+  },
+  Summon_150856_ShortDesc = {
+    Text = "<SummonOrange:Kaos> Diyarından Uyandıranlar Garantili!"
+  },
+  Summon_150856_Title = {
+    Text = "Lekesiz Çiçek"
+  },
+  Summon_150858_Desc = {
+    Text = "Her <SummonRed:5> Uyanışta SR veya üzeri item garantili."
+  },
+  Summon_150858_LongDesc1 = {
+    Text = "[<SummonRed:Çılgın İkilik>] Sınırlı Kader Çarkı Etkinlik Uyanışı başladı!\nEtkinlik boyunca SSR Kader Çarkı <SummonRed:Paradoksal Gerçekçilik> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm ödüller temel olasılıklara göre elde edilir. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Denge Ayarlaması]>\nMorimens'in benzersiz oynanışını göz önünde bulundurarak eğlenceyi ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatma yapılması durumunda, kaynakların iade edilmesini sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu göz önünde bulundurun."
+  },
+  Summon_150858_LongDesc2 = {
+    Text = "<Title:[SSR Eşyalar]>\n[Sınırlı KÇ Etkinlik Uyanışı: <SummonRed:Çılgın İkilik>]'te SSR eşya elde etmenin temel olasılığı %3,03, garantiler dâhil toplam olasılığı ise %5,02'dir. Tüm SSR eşyalar Kader Çarkıdır ve en geç 30 Uyanışta bir SSR KÇ garanti edilir.\nUyanış yoluyla SSR KÇ elde edildiğinde, bunun mevcut Oran Artışlı SSR <SummonRed:Paradoksal Gerçekçilik> olma ihtimali %50,00'dır.\nElde edilen son SSR KÇ Oran Artışlı SSR KÇ değilse, bir sonraki SSR KÇ'nin Oran Artışlı SSR KÇ olması garanti edilir.\n\n<Title:[SR Eşyalar]>\n[<SummonRed:Çılgın İkilik>] KÇ Etkinlik Uyanışı'nda SR eşya elde etmenin temel olasılığı %15,85, garantiler dâhil toplam olasılığı ise %25,00'dır. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta bir SR veya daha yüksek seviyeli eşya garanti edilir:\nSR eşya için %96,97 olasılık.\nSSR eşya için %3,03 olasılık.\n\n<Title:[Özel Notlar]>\nHer Uyanış için ek ödüller:\nSSR Kader Çarkı: 50 Kök Tortusu\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\n\nTekrarlanan SSR KÇ dönüşümü (Mağaza ve Ücretsiz Birimler gibi diğer edinme yolları dâhil):\n2.-16. kopyalar: Otomatik Yükseliş + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR KÇ'ler 1 Kader Geri Sarma Parçası + 50 Kök Tortusu + 20.000 Altın Gül'e dönüştürülür;\nsınırlı SSR KÇ'ler 2 Kader Geri Sarma Parçası + 50 Kök Tortusu + 20.000 Altın Gül'e dönüştürülür.\nNot: Öz Seçim yöntemleriyle (Dönüş Kitabı, Kader Geri Sarma Çekirdeği vb.) veya Rastgele düşüşlerle (Solmuş Miras: Kaderli Yakalama gibi) KÇ elde edildiğinde dönüşüm gerçekleşmez.\nBu Uyanış, [KÇ Etkinlik Uyanışı] kapsamındadır:\nTüm [KÇ Etkinlik Uyanışı] etkinlikleri arasında şefkat sayacı devredilir ve diğer Uyanış türlerinden ayrı bir sayaç tutulur.\n\n"
+  },
+  Summon_150858_Name = {
+    Text = "Kader Çarkı Etkinlik Uyanışı"
+  },
+  Summon_150858_ProbabilityUpDesc = {
+    Text = "<SummonRed:\"Paradoksal Gerçekçilik\"> Oran Artışı Afişi!"
+  },
+  Summon_150858_RateListTextR = {
+    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
+  },
+  Summon_150858_RateListTextSR = {
+    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
+  },
+  Summon_150858_RateListTextSSR = {
+    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
+  },
+  Summon_150858_Title = {
+    Text = "Çarpık İkizler"
+  },
+  Summon_150859_Desc = {
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
+  },
+  Summon_150859_LongDesc1 = {
+    Text = "[<SummonOrange:Lekesiz Umut>] Sınırlı Kader Çarkı Etkinlik Uyanışı başladı!\nEtkinlik boyunca SSR KÇ <SummonOrange:Acıyı Aşmak> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm ödüller temel olasılıklara göre elde edilir. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Denge Ayarlaması]>\nMorimens'in benzersiz oynanışını göz önünde bulundurarak eğlenceyi ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatma yapılması durumunda, kaynakların iade edilmesini sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu göz önünde bulundurun.\n\n"
+  },
+  Summon_150859_LongDesc2 = {
+    Text = "<Title:[SSR Öğeler]>\n[<SummonOrange:Saf Umut>] Sınırlı Kader Çarkı Etkinlik Uyanışı'nda, SSR öğeler için temel olasılık %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Kader Çarkı'dır ve en fazla 30 Uyanış sonrasında garantili bir SSR Kader Çarkı elde edilir.\nUyanış yoluyla bir SSR Kader Çarkı elde edildiğinde, bunun mevcut Oran Artışlı SSR <SummonOrange:Acıyı Aşmak> olma ihtimali %50,00'dir.\nEğer elde edilen son SSR Kader Çarkı, Oran Artışlı SSR Kader Çarkı değilse, bir sonraki SSR Kader Çarkı'nın Oran Artışlı SSR Kader Çarkı olması garanti edilir.\n\n<Title:[SR Öğeler]>\n[<SummonOrange:Saf Umut>] Kader Çarkı Etkinlik Uyanışı'nda, SR öğeler için temel olasılık %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanış'ta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 ihtimal.\nSSR öğe için %3,03 ihtimal.\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSSR Kader Çarkı: 50 Kök Tortusu\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\n\nMükerrer SSR Kader Çarkı dönüşümü (Mağaza ve Ücretsiz Birimler gibi diğer edinim yolları dahil):\n2.-16. kopyalar: Otomatik Yükseliş + 50 Kök Tortusu\n17.+ kopyalar: sınırlı olmayan SSR Kader Çarkları 1 Kader Geri Sarma Parçası + 50 Kök Tortusu + 20.000 Altın Gül'e dönüştürülür;\nsınırlı SSR Kader Çarkları 2 Kader Geri Sarma Parçası + 50 Kök Tortusu + 20.000 Altın Gül'e dönüştürülür\nNot: Kader Çarkı, Kendi Seçimi yöntemleriyle (Rotasyon Kitabı, Kader Geri Sarma Çekirdeği vb. dahil) ve Rastgele düşüşlerle (Kadersel Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\nBu Uyanış, [Kader Çarkı Etkinlik Uyanışı]'na aittir:\nAcıma sayacı tüm [Kader Çarkı Etkinlik Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç tutar.\n\n"
+  },
+  Summon_150859_Name = {
+    Text = "Kader Çarkı Etkinlik Uyanışı"
+  },
+  Summon_150859_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Acıyı Aşmak\"> Oran Artışı Afişi!"
+  },
+  Summon_150859_RateListTextR = {
+    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
+  },
+  Summon_150859_RateListTextSR = {
+    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
+  },
+  Summon_150859_RateListTextSSR = {
+    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
+  },
+  Summon_150859_Title = {
+    Text = "Bembeyaz Umut"
+  },
+  Summon_151579_Desc = {
+    Text = "Her <SummonOrange:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+  },
+  Summon_151579_LongDesc1 = {
+    Text = "[<SummonOrange:Tembel Büyücü>] Sınırlı Karakter Etkinlik Uyanışı başladı!\nEtkinlik boyunca SSR Uyandırıcı <SummonOrange:Vivian> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm ödüller temel olasılıklara göre elde edilir. Ayrıntılar için Kurallar'a bakın.\nGünlük indirim: Her Uyanış için 60 Gümüş Özsu (+60 Gümüş bonusu).\n\n<Title:[Denge Ayarlaması]>\nMorimens'in benzersiz oynanışını göz önünde bulundurarak eğlenceyi ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatma yapılması durumunda, kaynakların iade edilmesini sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu göz önünde bulundurun.\n\n"
+  },
+  Summon_151579_LongDesc2 = {
+    Text = "<Title:[SSR Eşyalar]>\n[Sınırlı <SummonOrange:Tembel Büyücü> Karakter Etkinlik Uyanışı]'nda SSR eşya elde etmenin temel olasılığı %3,03, garantiler dâhil toplam olasılığı ise %5,02'dir. Tüm SSR eşyalar Uyandırıcıdır ve en geç 30 Uyanışta bir SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, bunun mevcut Oran Artışlı SSR <SummonOrange:Vivian> olma ihtimali %33,33'tür.\nArka arkaya elde edilen iki SSR, seçili Oran Artışlı karakter/Kader Çarkı değilse, bir sonraki SSR'nin mevcut dönemin Oran Artışlı SSR'si olması garanti edilir.{s1}\nMevcut durum: Art arda {s2} oran artışlı olmayan karakter elde edildi. {s3}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışı'nda SR eşya elde etmenin temel olasılığı %15,85, garantiler dâhil toplam olasılığı ise %25,00'dır. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta bir SR veya daha yüksek seviyeli eşya garanti edilir:\nSR eşya için %96,97 olasılık\nSSR eşya için %3,03 olasılık\n\n<Title:[Özel Notlar]>\nHer Uyanış için ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Ruh Geri Sarma Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcılar 2 Ruh Geri Sarma Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Öz Seçim yöntemleriyle (İlk Cennet, Ruh Geri Sarma Çekirdeği ve Prototip Ufuk dâhil) veya Rastgele düşüşlerle (Solmuş Miras: Sepirot Ele Geçirme gibi) Uyandırıcı elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış, [Karakter Etkinlik Uyanışı] kapsamındadır:\nTüm [Karakter Etkinlik Uyanışı] etkinlikleri arasında şefkat sayacı devredilir ve diğer Uyanış türlerinden ayrı bir sayaç tutulur.\n\n"
+  },
+  Summon_151579_Name = {
+    Text = "Karakter Etkinliği Uyanışı"
+  },
+  Summon_151579_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Vivian\"> Oran Artışı Afişi!"
+  },
+  Summon_151579_RateListTextR = {
+    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
+  },
+  Summon_151579_RateListTextSR = {
+    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
+  },
+  Summon_151579_RateListTextSSR = {
+    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
+  },
+  Summon_151579_ShortDesc = {
+    Text = "<SummonOrange:Kaos> Diyarından Uyandıranlar Garantili!"
+  },
+  Summon_151579_Title = {
+    Text = "Tembel Büyücü"
+  },
+  Summon_151580_Desc = {
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
+  },
+  Summon_151580_LongDesc1 = {
+    Text = "[<SummonOrange:Çürüyen Sulama>] Sınırlı WoD Etkinlik Uyanışı açıldı. Etkinlik süresince Koruyucu, bu etkinliğin UP Kader Çarkı olan <SummonOrange:Kahinin Bilmecesi>'ni uyandırabilir.\n·Etkinlik süresince, Sınırlı SSR Kader Çarkı <SummonOrange:Kahinin Bilmecesi>'nin uyandırılma oranı artacaktır.\n·Bu Sınırlı Etkinlik Uyanışı'nda, oran artışı ve garanti gibi özel kurallar dışında tüm uyandırıcılar veya Kader Çarkları temel oranı kullanır; ayrıntılar kural açıklamasına göredir.\n·Günlük önerilen uyandırma: Bu Sınırlı Etkinlik Uyanışı'nda Koruyucu her gün 60 Gümüş Özsu karşılığında bir kez uyandırma yapabilir ve ayrıca 60 Gümüş kazanır.\n\n<Title:[Denge Ayarı]>\n·Oyunun özel oynanışı nedeniyle, eğlence ve adalet sağlamak amacıyla oyun, uyandırıcılar ve Kader Çarkları içindeki etkileri zayıflatabilir veya güçlendirebilir.\n·Zayıflatma yapıldığında, oyun Sınırlı Sıfırla işlevini açarak uyandırıcı ve Kader Çarkları'nın gelişimi veya uyandırılması için kaynakları yeniden dağıtma fırsatı verir.\n·Lütfen bunu bilerek ve kabul ederek kaynak yatırımı yapın.\n\n"
+  },
+  Summon_151580_LongDesc2 = {
+    Text = "<Title:[SSR Eşya]>\n[<SummonOrange:Çürüyen Sulama>] Sınırlı WoD Etkinlik Uyanışı'nda, SSR eşya elde etmenin temel oranı 3.03%, toplam oran (garanti dahil) 5.02%'dir. Elde edilen SSR eşyaların tamamı Kader Çarkı'dır; en fazla 30 uyandırmada garanti ile SSR Kader Çarkı kesin olarak elde edilir.\n·Uyandırma yoluyla SSR Kader Çarkı elde edildiğinde, %50.00 olasılıkla bu dönemin UP SSR Kader Çarkı olan <SummonOrange:Kahinin Bilmecesi> olur.\n·Önceki uyandırmada elde edilen SSR Kader Çarkı bu dönemin oran artışlı Kader Çarkı değilse, bir sonraki uyandırmada elde edilen SSR Kader Çarkı kesinlikle bu dönemin oran artışlı Kader Çarkı olur.\n\n<Title:[SR Eşya]>\n[<SummonOrange:Çürüyen Sulama>] WoD Etkinlik Uyanışı'nda, SR eşya uyandırmasının temel oranı 15.85%, toplam oran (garanti dahil) 25.00%'dir. Bu uyandırmadaki SR eşyaların tamamı Kader Çarkı'dır.\n·En fazla 5 uyandırmada garanti ile SR veya üzeri bir eşya kesin olarak elde edilir; garanti ile SR eşya elde etme olasılığı 96.97%, SSR eşya elde etme olasılığı 3.03%'tür.\n\n<Title:[Özel Açıklama]>\n·SSR Kader Çarkı elde edildiğinde yan ürün olarak 50 \"Kök Tortusu\" da kazanılır; SR Kader Çarkı elde edildiğinde 5, R Kader Çarkı elde edildiğinde 1 \"Kök Tortusu\" yan ürün olarak kazanılır.\n·Hangi yolla olursa olsun (uyandırma, mağaza takası, sistem hediyesi vb. ile sınırlı olmamak üzere) aynı SSR Kader Çarkı 2~16. kez elde edildiğinde, her seferinde Yükseliş seviyesi otomatik olarak artar ve \"Kök Tortusu\" × 50 kazanılır; 17. ve sonraki kez elde edildiğinde \"Kader Geri Sarma Parçası\" × 1, \"Kök Tortusu\" × 50, \"Altın Gül\" × 20000'e dönüşür. Sınırlı SSR Kader Çarkı ise \"Kader Geri Sarma Parçası\" × 2, \"Kök Tortusu\" × 50, \"Altın Gül\" × 20000'e dönüşür. Ancak Dönüş Kitabı, Kader Geri Sarma Çekirdeği vb. ile seçmeli yollarla ve Kaderli Yakalama·Solmuş Miras vb. ile rastgele yollarla Kader Çarkı elde edildiğinde Kök Tortusu'na dönüştürülmez.\n·Bu uyandırma [WoD Etkinlik Uyanışı] türündedir; herhangi bir [WoD Etkinlik Uyanışı] içinde garanti uyandırma sayısı birlikte birikir ve diğer uyandırma türlerinin garanti sayısından bağımsız olarak hesaplanır.\n"
+  },
+  Summon_151580_Name = {
+    Text = "Kader Çarkı Etkinlik Uyanışı"
+  },
+  Summon_151580_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Kahinin Bilmecesi\"> için Oran Artışı Afişi!"
+  },
+  Summon_151580_RateListTextR = {
+    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
+  },
+  Summon_151580_RateListTextSR = {
+    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
+  },
+  Summon_151580_RateListTextSSR = {
+    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
+  },
+  Summon_151580_Title = {
+    Text = "Çürüyen Sulama"
+  },
+  Summon_152610_Desc = {
+    Text = "Her <SummonOrange:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+  },
+  Summon_152610_LongDesc1 = {
+    Text = "[[<SummonOrange:Geçici metin>]] Sınırlı süreli Karakter Etkinlik Uyanışı başladı. Etkinlik süresince Koruyucular, sınırlı süreli etkinlik UP karakteri <SummonOrange:Tai Sui>'i Uyandırma ile elde edebilir.\n·Etkinlik süresince, sınırlı SSR Uyandırıcı <SummonOrange:Tai Sui>'in Uyandırma yoluyla elde edilme olasılığı artar.\n·Bu sınırlı süreli etkinlik Uyanışı'nda, artan olasılık ve garanti gibi özel kurallar dışında tüm Uyandırıcılar ve Kader Çarkları temel olasılıkları kullanır. Ayrıntılar için kural açıklamasına bakın.\n·Günlük önerilen Uyandırma: Bu sınırlı süreli etkinlik Uyanışı'nda Koruyucular, her gün 60 Gümüş Özsu karşılığında bir kez indirimli Uyandırma yapabilir ve ayrıca 60 Gümüş kazanır.\n\n<Title:[Denge Ayarlamaları]>\n·Oyunun oynanışının kendine özgü olması nedeniyle, eğlence ve adaleti sağlamak amacıyla oyunda Uyandırıcıların ve Kader Çarklarının Etkileri zayıflatılabilir veya güçlendirilebilir.\n·Zayıflatma yapıldığında oyun, Uyandırıcı ve Kader Çarklarının geliştirilmesi veya Uyandırılması için kaynakları yeniden tahsis etme fırsatı sunan sınırlı süreli Sıfırlama işlevini açar.\n·Lütfen kaynak yatırımı yapmadan önce bu hususu bildiğinizden ve kabul ettiğinizden emin olun.\n\n"
+  },
+  Summon_152610_LongDesc2 = {
+    Text = "<Title:[SSR Eşyaları]>\n[<SummonOrange:Geçici metin>] sınırlı süreli Karakter Etkinlik Uyanışı'nda SSR eşya elde etmenin temel olasılığı %3.03, garanti dâhil toplam olasılığı %5.02'dir. Elde edilen SSR eşyaların tümü Uyandırıcıdır. En fazla 30 Uyandırma içinde garanti yoluyla bir SSR Uyandırıcı elde edilir.\n·Uyandırma ile SSR Uyandırıcı elde edildiğinde, bunun bu dönemin UP SSR Uyandırıcısı <SummonOrange:Tai Sui> olma olasılığı %33.33'tür.\n·Arka arkaya 2 Uyandırmada elde edilen SSR Uyandırıcılar bu dönemin olasılığı artırılmış karakteri değilse, bir sonraki Uyandırma ile elde edilen SSR karakter kesinlikle bu dönemin olasılığı artırılmış karakteri olur.{s1}\n·Şu ana kadar art arda {s2} kez bu dönemin UP karakteri olmayan bir karakter elde edildi.{s3}\n\n<Title:[SR Eşyaları]>\n[<SummonOrange:Geçici metin>] Karakter Etkinlik Uyanışı'nda SR eşya elde etmenin temel olasılığı %15.85, garanti dâhil toplam olasılığı %25.00'dır. Bu Uyanış'taki SR eşyaların tümü Kader Çarkıdır.\n·En fazla 5 Uyandırma içinde garanti yoluyla SR veya daha üst seviye bir eşya elde edilir. Garanti yoluyla SR eşya elde etme olasılığı %96.97, SSR eşya elde etme olasılığı %3.03'tür.\n\n<Title:[Özel Açıklama]>\n·Uyandırma ile SR Kader Çarkı elde edildiğinde ek ürün olarak 5 Kök Tortusu; R Kader Çarkı elde edildiğinde ise ek ürün olarak 1 Kök Tortusu kazanılır.\n·Uyandırma, mağaza takası, sistem hediyesi dâhil ancak bunlarla sınırlı olmamak üzere hangi yöntemle elde edilirse edilsin, aynı SSR Uyandırıcının 2~16. kopyası her seferinde ilgili Uyandırıcının 1 Parçasına ve 50 Kök Tortusuna dönüştürülür; 17. kopyadan itibaren sınırlı olmayan SSR Uyandırıcılar 1 \"Ruh Geri Sarma Parçası\" ve 150 \"Kök Tortusu\"na, sınırlı SSR Uyandırıcılar ise 2 \"Ruh Geri Sarma Parçası\" ve 250 \"Kök Tortusu\"na dönüştürülür. Ancak Uyandırıcılar isteğe bağlı yöntemlerle (İlk Cennet, Ruh Geri Sarma Çekirdeği, Prototip Ufuk vb.) veya rastgele yöntemlerle (Sepirot Ele Geçirme · Solmuş Miras vb.) elde edildiğinde ya da Uyandırıcı Parçaları taştığında, Kök Tortusuna dönüştürülmez.\n·Bu Uyanış, [Karakter Etkinlik Uyanışı] kategorisine aittir. Herhangi bir [Karakter Etkinlik Uyanışı]'nda garanti Uyandırma sayısı ortak olarak birikir ve diğer Uyanış türlerinin garanti Uyandırma sayılarından bağımsız hesaplanır.\n\n"
+  },
+  Summon_152610_Name = {
+    Text = "Karakter Etkinliği Uyanışı"
+  },
+  Summon_152610_ProbabilityUpDesc = {
+    Text = "<SummonOrange:\"Taisui\"> Oran Artışı Afişi!"
+  },
+  Summon_152610_RateListTextR = {
+    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
+  },
+  Summon_152610_RateListTextSR = {
+    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
+  },
+  Summon_152610_RateListTextSSR = {
+    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
+  },
+  Summon_152610_ShortDesc = {
+    Text = "<SummonOrange:Caro> Diyarından Uyandırıcılar garanti!"
+  },
+  Summon_152610_Title = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Summon_153723_Desc = {
+    Text = "Her <SummonBlue:5> Uyandırma'da SR seviyesi veya üzeri Kader Çarkı garantili"
+  },
+  Summon_153723_LongDesc1 = {
+    Text = "[[<SummonBlue:Geçici metin>]] Sınırlı süreli Kader Çarkı Etkinlik Uyanışı başladı. Etkinlik süresince Koruyucular, sınırlı süreli etkinlik UP Kader Çarkı <SummonBlue:Tulu: Tanrı Kral özel silahı>'nı Uyandırma ile elde edebilir.\n·Etkinlik süresince, sınırlı SSR Kader Çarkı <SummonBlue:Tulu: Tanrı Kral özel silahı>'nın Uyandırma yoluyla elde edilme olasılığı artar.\n·Bu sınırlı süreli etkinlik Uyanışı'nda, artan olasılık ve garanti gibi özel kurallar dışında tüm Uyandırıcılar ve Kader Çarkları temel olasılıkları kullanır. Ayrıntılar için kural açıklamasına bakın.\n·Günlük önerilen Uyandırma: Bu sınırlı süreli etkinlik Uyanışı'nda Koruyucular, her gün 60 Gümüş Özsu karşılığında bir kez indirimli Uyandırma yapabilir ve ayrıca 60 Gümüş kazanır.\n\n<Title:[Denge Ayarlamaları]>\n·Oyunun oynanışının kendine özgü olması nedeniyle, eğlence ve adaleti sağlamak amacıyla oyunda Uyandırıcıların ve Kader Çarklarının Etkileri zayıflatılabilir veya güçlendirilebilir.\n·Zayıflatma yapıldığında oyun, Uyandırıcı ve Kader Çarklarının geliştirilmesi veya Uyandırılması için kaynakları yeniden tahsis etme fırsatı sunan sınırlı süreli Sıfırlama işlevini açar.\n·Lütfen kaynak yatırımı yapmadan önce bu hususu bildiğinizden ve kabul ettiğinizden emin olun.\n\n"
+  },
+  Summon_153723_LongDesc2 = {
+    Text = "<Title:[SSR Eşyaları]>\n[<SummonBlue:Geçici metin>] sınırlı süreli Kader Çarkı Etkinlik Uyanışı'nda SSR eşya elde etmenin temel olasılığı %3.03, garanti dâhil toplam olasılığı %5.02'dir. Elde edilen SSR eşyaların tümü Kader Çarkıdır. En fazla 30 Uyandırma içinde garanti yoluyla bir SSR Kader Çarkı elde edilir.\n·Uyandırma ile SSR Kader Çarkı elde edildiğinde, bunun bu dönemin UP SSR Kader Çarkı <SummonBlue:Tulu: Tanrı Kral özel silahı> olma olasılığı %50.00'dır.\n·Son Uyandırmada elde edilen SSR Kader Çarkı bu dönemin olasılığı artırılmış Kader Çarkı değilse, bir sonraki Uyandırma ile elde edilen SSR Kader Çarkı kesinlikle bu dönemin olasılığı artırılmış Kader Çarkı olur.\n\n<Title:[SR Eşyaları]>\n[<SummonBlue:Geçici metin>] Kader Çarkı Etkinlik Uyanışı'nda SR eşya Uyandırmanın temel olasılığı %15.85, garanti dâhil toplam olasılığı %25.00'dır. Bu Uyanış'taki SR eşyaların tümü Kader Çarkıdır.\n·En fazla 5 Uyandırma içinde garanti yoluyla SR veya daha üst seviye bir eşya elde edilir. Garanti yoluyla SR eşya elde etme olasılığı %96.97, SSR eşya elde etme olasılığı %3.03'tür.\n\n<Title:[Özel Açıklama]>\n·Uyandırma ile SSR Kader Çarkı elde edildiğinde ek ürün olarak 50 Kök Tortusu; SR Kader Çarkı elde edildiğinde ek ürün olarak 5 Kök Tortusu; R Kader Çarkı elde edildiğinde ise ek ürün olarak 1 Kök Tortusu kazanılır.\n·Uyandırma, mağaza takası, sistem hediyesi dâhil ancak bunlarla sınırlı olmamak üzere hangi yöntemle elde edilirse edilsin, aynı SSR Kader Çarkının 2~16. kopyası her seferinde Yükseliş seviyesini otomatik olarak artırır ve 50 \"Kök Tortusu\" kazandırır; 17. kopyadan itibaren \"Kader Geri Sarma Parçası\" × 1, \"Kök Tortusu\" × 50 ve \"Altın Gül\" × 20000'e dönüştürülür. Sınırlı SSR Kader Çarkları ise \"Kader Geri Sarma Parçası\" × 2, \"Kök Tortusu\" × 50 ve \"Altın Gül\" × 20000'e dönüştürülür. Ancak Kader Çarkları isteğe bağlı yöntemlerle (Dönüş Kitabı, Kader Geri Sarma Çekirdeği vb.) veya rastgele yöntemlerle (Kaderli Yakalama · Solmuş Miras vb.) elde edildiğinde, Kök Tortusuna dönüştürülmez.\n·Bu Uyanış, [Kader Çarkı Etkinlik Uyanışı] kategorisine aittir. Herhangi bir [Kader Çarkı Etkinlik Uyanışı]'nda garanti Uyandırma sayısı ortak olarak birikir ve diğer Uyanış türlerinin garanti Uyandırma sayılarından bağımsız hesaplanır.\n"
+  },
+  Summon_153723_Name = {
+    Text = "Kader Çarkı Etkinlik Uyanışı"
+  },
+  Summon_153723_ProbabilityUpDesc = {
+    Text = "<SummonBlue:\"Tulu: Tanrı Kral İmza Çarkı\"> Oran Artışı Afişi!"
+  },
+  Summon_153723_RateListTextR = {
+    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
+  },
+  Summon_153723_RateListTextSR = {
+    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
+  },
+  Summon_153723_RateListTextSSR = {
+    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
+  },
+  Summon_153723_Title = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Summon_153724_Desc = {
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
+  },
+  Summon_153724_LongDesc1 = {
+    Text = "[<SummonBlue:Önerilen Çeviri>] Sınırlı süreli Karakter Etkinliği Uyanışı artık mevcut. Etkinlik süresince Koruyucular, sınırlı süreli öne çıkan karakter <SummonBlue:Tulu: Tanrı Kral> karakterini Uyandırabilir.\n· Etkinlik süresince, sınırlı SSR Uyandırıcı <SummonBlue:Tulu: Tanrı Kral> için Uyanış oranı artırılacaktır.\n· Bu sınırlı süreli Etkinlik Uyanışında, artırılmış oranlar, garantiler ve diğer özel kurallar dışında, tüm Uyandırıcılar ve Kader Çarkları temel oranları kullanır. Ayrıntılar için lütfen kural açıklamasına bakın.\n· Günlük Önerilen Uyanış: Bu sınırlı süreli Etkinlik Uyanışı süresince, Koruyucular günde bir kez 60 Gümüş Özsu indirimli maliyetle Uyandırma yapabilir ve ek olarak 60 Gümüş alacaktır.\n\n<Title:[Denge Ayarlamaları]>\n· Benzersiz oynanış özellikleri nedeniyle, adaleti ve eğlenceyi sağlamak amacıyla Uyandırıcılar ve Kader Çarklarındaki Etkilerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapılabilir.\n· Zayıflatma gerçekleştiğinde, Uyandırıcıların ve Kader Çarklarının kaynakları yeniden dağıtmasına olanak tanıyan sınırlı süreli geri alma özelliği etkinleştirilecektir.\n· Lütfen kaynakları yalnızca bu koşulu anlayıp kabul ettikten sonra yatırdığınızdan emin olun"
+  },
+  Summon_153724_LongDesc2 = {
+    Text = "<Title:[SSR Eşya]>\n[<SummonBlue:Geçici Metin>]Süreli Karakter Etkinlik Uyanışı'nda SSR eşya elde etmenin temel olasılığı %3,03, bileşik olasılığı (garanti dahil) %5,02'dir. Elde edilen tüm SSR eşyalar Uyanış Formudur; en fazla 30 uyanışta garanti ile SSR Uyanış Formu elde edilir.\n·Uyanış yoluyla SSR Uyanış Formu elde edildiğinde, bu dönemin UP SSR Uyanış Formu <SummonBlue:Tanrı Kral·Tulu> olma olasılığı %33,33'tür.\n·Art arda 2 kez elde edilen SSR Uyanış Formu bu dönemin olasılığı artırılmış karakteri değilse, bir sonraki uyanışta elde edilen SSR karakter kesinlikle bu dönemin olasılığı artırılmış karakteri olacaktır.{s1}\n·Şu anda art arda {s2} kez bu dönemin UP karakteri dışında karakter elde edildi.{s3}\n\n<Title:[SR Eşya]>\n[<SummonBlue:Geçici Metin>]Karakter Etkinlik Uyanışı'nda SR eşya elde etmenin temel olasılığı %15,85, bileşik olasılığı (garanti dahil) %25,00'tir. Bu uyanıştaki tüm SR eşyalar Kader Çarkıdır.\n·En fazla 5 uyanışta garanti ile SR veya üzeri eşya elde edilir; garanti yoluyla SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı %3,03'tür.\n\n<Title:[Özel Açıklama]>\n·Uyanışta SR Kader Çarkı elde edildiğinde, yan ürün olarak aynı anda 5 adet Köken Tortusu kazanılır; R Kader Çarkı elde edildiğinde ise yan ürün olarak 1 adet Köken Tortusu kazanılır.\n·Herhangi bir yolla (uyanış, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmaksızın) aynı SSR Uyanış Formunu 2.~16. kez elde ettiğinizde, her seferinde ilgili Uyanış Formu'nun 1 parçasına ve 50 adet Köken Tortusu'na dönüştürülür; 17. kez ve sonrasında elde edildiğinde, sınırlı olmayan SSR Uyanış Formu \"Ruh Geri İzleme Parçası\" × 1 ve \"Köken Tortusu\" × 150'ye, sınırlı SSR Uyanış Formu ise \"Ruh Geri İzleme Parçası\" × 2 ve \"Köken Tortusu\" × 250'ye dönüştürülür. Ancak seçimli yollarla (Köken Cenneti, Ruh Geri İzleme Çekirdeği, Prototip Görüş vb.) ve rastgele yollarla (Köken Yakalama·Unutuş Bölümü vb.) Uyanış Formu veya fazla Uyanış Formu parçası elde edildiğinde Köken Tortusu'na dönüştürülmez.\n·Bu uyanış [Karakter Etkinlik Uyanışı] kategorisine aittir. Herhangi bir [Karakter Etkinlik Uyanışı]'nda garanti uyanış sayısı birlikte biriktirilir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır.\n\n"
+  },
+  Summon_153724_Name = {
+    Text = "Karakter Etkinliği Uyanışı"
+  },
+  Summon_153724_ProbabilityUpDesc = {
+    Text = "<SummonBlue:\"Tulu: Tanrı Kral\"> Oran Artışı Afişi!"
+  },
+  Summon_153724_RateListTextR = {
+    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
+  },
+  Summon_153724_RateListTextSR = {
+    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
+  },
+  Summon_153724_RateListTextSSR = {
+    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
+  },
+  Summon_153724_ShortDesc = {
+    Text = "<SummonBlue:Aequor> Diyarından Uyandıranlar Garantili!"
+  },
+  Summon_153724_Title = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
   Summon_35608_Desc = {
     Text = "Her <SummonPurple:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
@@ -6793,7 +7051,7 @@ local Text_Summon = readonly({
     Text = "Lekesiz Çiçek"
   },
   Summon_35610_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_35610_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir! Etkinlik süresince Koruyucular, sınırlı süreli Oran Artışı karakteri <SummonBlue:Tulu>'yu çağırabilir.\nEtkinlik sırasında, sınırlı SSR Uyandırıcı <SummonBlue:Tulu> için çağrı oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyandırıcı <SummonBlue:Tulu>, ilk Oran Artışından 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağrısına dahil edilecektir.\nBu sınırlı süreli etkinlik çağrısında, oran artışı ve garantiler gibi özel kurallar haricinde tüm Uyandırıcılar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için Denge Ayarlaması, Uyandırıcıların ve Kader Çarklarının etkilerini zayıflatabilir veya güçlendirebilir.\nZayıflatıldıklarında, sınırlı süreli bir geri alma özelliği, Uyandırıcı veya Kader Çarkı geliştirme ya da çağrıları için harcanan kaynakların yeniden tahsis edilmesine izin verecektir.\nLütfen kaynaklarınızı bu anlayışla yatırın.\n\n"
@@ -6823,7 +7081,7 @@ local Text_Summon = readonly({
     Text = "Yıldızlar Parladığında"
   },
   Summon_35611_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_35611_LongDesc1 = {
     Text = "[<SummonOrange:Dark Sea Whispers>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Hymn of the Sovereign> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Hymn of the Sovereign>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -6850,7 +7108,7 @@ local Text_Summon = readonly({
     Text = "Karanlık Deniz Fısıltıları"
   },
   Summon_35612_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_35612_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:En Değerli Koleksiyon> için düşme oranı artırılır.\nEtkinlikten sonra, SSR Kader Çarkı <SummonOrange:En Değerli Koleksiyon>, ilk Oran Artışından 3–9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkının kalıcı bir parçası hâline gelecektir.\nOran artışı, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -6877,7 +7135,7 @@ local Text_Summon = readonly({
     Text = "Aydınlanma Denizi"
   },
   Summon_35613_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_35613_LongDesc1 = {
     Text = "[<SummonOrange:Untainted Hope>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Grace Through Pain> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Grace Through Pain>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -6904,7 +7162,7 @@ local Text_Summon = readonly({
     Text = "Bembeyaz Umut"
   },
   Summon_35614_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_35614_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Gül Adına> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Gül Adına>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -6937,7 +7195,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:Sumptuous Banquet>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonRed:Sorel> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonRed:Sorel>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
   },
   Summon_35615_LongDesc2 = {
-    Text = "<Title:[SSR Öğeler]>\n[<SummonRed:Muhteşem Şölen>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili SSR Uyandırıcı elde edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Sorel> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir.\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanışta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 ihtimal\nSSR öğe için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Seçimi yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
+    Text = "<Title:[SSR Öğeler]>\n[<SummonRed:Muhteşem Şölen>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili SSR Uyandırıcı elde edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Sorel> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir. {s1}\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanışta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 ihtimal\nSSR öğe için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Seçimi yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur."
   },
   Summon_35615_Name = {
     Text = "Karakter Etkinliği Uyanışı"
@@ -6961,7 +7219,7 @@ local Text_Summon = readonly({
     Text = "Görkemli Şölen"
   },
   Summon_48887_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_48887_LongDesc1 = {
     Text = "[<SummonOrange:Ethereal Glory>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Örtülü Doğuş> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Örtülü Doğuş>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -6988,7 +7246,7 @@ local Text_Summon = readonly({
     Text = "Hayali Şan"
   },
   Summon_48888_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_48888_LongDesc1 = {
     Text = "[<SummonOrange:Primordial Dawn>] Sınırlı Kader Çarkı Etkinliği Uyanış alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Kutsal Tabletler> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -7045,7 +7303,7 @@ local Text_Summon = readonly({
     Text = "İlahi İrade Müjdecisi"
   },
   Summon_48890_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_48890_LongDesc1 = {
     Text = "[<SummonBlue:Imprisoned Prayers>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonBlue:Murphy> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonBlue:Murphy>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -7135,7 +7393,7 @@ local Text_Summon = readonly({
     Text = "Kendim Olarak"
   },
   Summon_54150_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_54150_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Aberrant Devour> için düşme oranı artar.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, kaynak iadesi sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinizi onaylayın.\n"
@@ -7162,7 +7420,7 @@ local Text_Summon = readonly({
     Text = "Simbiyotik Serap"
   },
   Summon_54151_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_54151_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Aberrant Devour> için düşme oranı artar.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, kaynak iadesi sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinizi onaylayın.\n"
@@ -7189,7 +7447,7 @@ local Text_Summon = readonly({
     Text = "Simbiyotik Serap"
   },
   Summon_54152_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_54152_LongDesc1 = {
     Text = "[<SummonOrange:Opulent Fervor>] Sınırlı Kader Çarkı Etkinliği Uyanışı erişime açıldı!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:Kraliçenin Fermanı> için düşme oranı artar.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:Kraliçenin Fermanı>, ilk Oran Artışı’ndan 3–9 ay sonra da Sınırlı KÇ Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na girecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in benzersiz oynanışı nedeniyle, Uyananlar veya Kader Çarkları, eğlence ve adaleti sağlamak için denge ayarlamaları yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine izin verir.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -7276,7 +7534,7 @@ local Text_Summon = readonly({
     Text = "Dikenlerin Hanımefendisi"
   },
   Summon_54155_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_54155_LongDesc1 = {
     Text = "<SummonOrange:Boşluk Yansıması> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Unutuşun Kuklaları> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -7309,7 +7567,7 @@ local Text_Summon = readonly({
     Text = "[<SummonOrange:Omnifex Convergence>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonOrange:Tawil> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonOrange:Tawil>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
   },
   Summon_54156_LongDesc2 = {
-    Text = "<Title:[SSR Öğeler]>\n[<SummonOrange:Omnifex Yakınsaması>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili bir SSR Uyandırıcı elde edilir.\nUyanış yoluyla bir SSR elde edildiğinde, mevcut Şans Artışlı SSR <SummonOrange:Tawil> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Şans Artışlı karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Şans Artışlı SSR'si olması garanti edilir.\nMevcut durum: Art arda {s2} Şans Artışlı olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanış'ta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 şans\nSSR öğe için %3,03 şans\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protoparadise, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
+    Text = "<Title:[SSR Öğeler]>\n[<SummonOrange:Omnifex Yakınsaması>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili bir SSR Uyandırıcı elde edilir.\nUyanış yoluyla bir SSR elde edildiğinde, mevcut Şans Artışlı SSR <SummonOrange:Tawil> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Şans Artışlı karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Şans Artışlı SSR'si olması garanti edilir. {s1}\nMevcut durum: Art arda {s2} Şans Artışlı olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanış'ta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 şans\nSSR öğe için %3,03 şans\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protoparadise, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur."
   },
   Summon_54156_Name = {
     Text = "Karakter Etkinliği Uyanışı"
@@ -7333,7 +7591,7 @@ local Text_Summon = readonly({
     Text = "Omnifex Yakınsaması"
   },
   Summon_54157_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_54157_LongDesc1 = {
     Text = "[<SummonOrange:Traverse Silver Gate>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Görünmez Çark> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Görünmez Çark>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -7360,7 +7618,7 @@ local Text_Summon = readonly({
     Text = "Gümüş Kapıyı Aşmak"
   },
   Summon_55875_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_55875_LongDesc1 = {
     Text = "[<SummonOrange:Untainted Hope>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Grace Through Pain> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Grace Through Pain>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -7387,7 +7645,7 @@ local Text_Summon = readonly({
     Text = "Bembeyaz Umut"
   },
   Summon_55876_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_55876_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Gül Adına> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Gül Adına>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -7414,7 +7672,7 @@ local Text_Summon = readonly({
     Text = "Kızıl Tufan"
   },
   Summon_55877_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_55877_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:En Değerli Koleksiyon> için düşme oranı artırılır.\nEtkinlikten sonra, SSR Kader Çarkı <SummonOrange:En Değerli Koleksiyon>, ilk Oran Artışından 3–9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkının kalıcı bir parçası hâline gelecektir.\nOran artışı, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -7441,7 +7699,7 @@ local Text_Summon = readonly({
     Text = "Aydınlanma Denizi"
   },
   Summon_55878_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_55878_LongDesc1 = {
     Text = "[<SummonOrange:Dark Sea Whispers>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Hymn of the Sovereign> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Hymn of the Sovereign>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -7468,7 +7726,7 @@ local Text_Summon = readonly({
     Text = "Karanlık Deniz Fısıltıları"
   },
   Summon_55879_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_55879_LongDesc1 = {
     Text = "[<SummonOrange:Untainted Hope>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Grace Through Pain> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Grace Through Pain>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -7495,7 +7753,7 @@ local Text_Summon = readonly({
     Text = "Bembeyaz Umut"
   },
   Summon_55880_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_55880_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Gül Adına> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Gül Adına>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -7522,7 +7780,7 @@ local Text_Summon = readonly({
     Text = "Kızıl Tufan"
   },
   Summon_55881_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_55881_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:En Değerli Koleksiyon> için düşme oranı artırılır.\nEtkinlikten sonra, SSR Kader Çarkı <SummonOrange:En Değerli Koleksiyon>, ilk Oran Artışından 3–9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkının kalıcı bir parçası hâline gelecektir.\nOran artışı, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -7549,7 +7807,7 @@ local Text_Summon = readonly({
     Text = "Aydınlanma Denizi"
   },
   Summon_55882_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_55882_LongDesc1 = {
     Text = "[<SummonOrange:Dark Sea Whispers>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Hymn of the Sovereign> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Hymn of the Sovereign>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -7606,7 +7864,7 @@ local Text_Summon = readonly({
     Text = "Lekesiz Çiçek"
   },
   Summon_55884_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_55884_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir! Etkinlik süresince Koruyucular, sınırlı süreli Oran Artışı karakteri <SummonBlue:Tulu>'yu çağırabilir.\nEtkinlik sırasında, sınırlı SSR Uyandırıcı <SummonBlue:Tulu> için çağrı oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyandırıcı <SummonBlue:Tulu>, ilk Oran Artışından 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağrısına dahil edilecektir.\nBu sınırlı süreli etkinlik çağrısında, oran artışı ve garantiler gibi özel kurallar haricinde tüm Uyandırıcılar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için Denge Ayarlaması, Uyandırıcıların ve Kader Çarklarının etkilerini zayıflatabilir veya güçlendirebilir.\nZayıflatıldıklarında, sınırlı süreli bir geri alma özelliği, Uyandırıcı veya Kader Çarkı geliştirme ya da çağrıları için harcanan kaynakların yeniden tahsis edilmesine izin verecektir.\nLütfen kaynaklarınızı bu anlayışla yatırın.\n\n"
@@ -7672,7 +7930,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:Sumptuous Banquet>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonRed:Sorel> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonRed:Sorel>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
   },
   Summon_55886_LongDesc2 = {
-    Text = "<Title:[SSR Eşyalar]>\n[<SummonOrange:Lekesiz Çiçek>] Sınırlı Karakter Etkinliği Uyanışında, SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve en fazla 30 Uyanışta bir SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Şans Artışlı SSR <SummonOrange:Lily> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Şans Artışlı karakter/Çark değilse, bir sonraki SSR mevcut dönemin Şans Artışlı SSR'si olarak garanti edilecektir.\nMevcut durum: Art arda {s2} Şans Artışlı olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışında, SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üzeri eşya garantidir:\nSR eşya için %96,97 olasılık\nSSR eşya için %3,03 olasılık\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusuna dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusuna dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protokcennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç tutar.\n\n"
+    Text = "<Title:[SSR eşya]>\n[<SummonRed:Muhteşem Ziyafet>] Sınırlı karakter etkinlik uyanışında SSR eşya edinme temel olasılığı %3.03, toplam olasılık (garanti dahil) %5.02'dir. Edinilen tüm SSR eşyalar Uyandırıcı'dır. En fazla 30 uyanışta garanti yoluyla kesinlikle SSR Uyandırıcı edinilir.\n·Uyanış yoluyla SSR Uyandırıcı edinildiğinde, %33.33 olasılıkla bu dönemin UP SSR Uyandırıcısı <SummonRed:Sorel> olur.\n·Arka arkaya 2 kez uyanışla edinilen SSR Uyandırıcı bu dönemin olasılığı artırılmış karakteri değilse, bir sonraki uyanışla edinilen SSR karakter kesinlikle bu dönemin olasılığı artırılmış karakteri olur.{s1}\n·Şu anda arka arkaya {s2} kez bu dönemin UP karakteri dışında edinim yapıldı.{s3}\n\n<Title:[SR eşya]>\n[<SummonRed:Muhteşem Ziyafet>] karakter etkinlik uyanışında SR eşya edinme temel olasılığı %15.85, toplam olasılık (garanti dahil) %25.00'tir. Bu uyanıştaki tüm SR eşyalar Kader Çarkı'dır.\n·En fazla 5 uyanışta garanti yoluyla kesinlikle SR veya üzeri eşya edinilir. Garanti yoluyla SR eşya edinme olasılığı %96.97, SSR eşya edinme olasılığı %3.03'tür.\n\n<Title:[Özel Açıklama]>\n·Uyanışla SR Kader Çarkı edinildiğinde, yan ürün olarak aynı anda 5 Kök Tortusu edinilir; R Kader Çarkı edinildiğinde, yan ürün olarak aynı anda 1 Kök Tortusu edinilir.\n·Hangi yolla olursa olsun (uyanış, mağaza takası, sistem hediyesi dahil ancak bunlarla sınırlı olmamak üzere) aynı SSR Uyandırıcı 2. ila 16. kez edinildiğinde, her seferinde 1 ilgili Uyandırıcı Parçası ve 50 Kök Tortusu'na dönüştürülür; 17. kez ve sonrasında edinildiğinde, sınırlı olmayan SSR Uyandırıcı \"Ruh Geri Sarma Parçası\" × 1 ve \"Kök Tortusu\" × 150'ye, sınırlı SSR Uyandırıcı \"Ruh Geri Sarma Parçası\" × 2 ve \"Kök Tortusu\" × 250'ye dönüştürülür. Ancak seçmeli yollarla (İlk Cennet, Ruh Geri Sarma Çekirdeği, Prototip Ufuk vb. dahil) ve rastgele yollarla (Sepirot Ele Geçirme·Solmuş Miras vb. dahil) Uyandırıcı veya taşan Uyandırıcı Parçası edinildiğinde Kök Tortusu'na dönüşüm yapılmaz.\n·Bu uyanış [Karakter Etkinlik Uyanışı] kapsamındadır. Herhangi bir [Karakter Etkinlik Uyanışı]nda garanti uyanış sayısı ortak olarak birikir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır.\n\n"
   },
   Summon_55886_Name = {
     Text = "Karakter Etkinliği Uyanışı"
@@ -7726,7 +7984,7 @@ local Text_Summon = readonly({
     Text = "Ruh Gönderimi"
   },
   Summon_55888_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_55888_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir! Etkinlik süresince Koruyucular, sınırlı süreli Oran Artışı karakteri <SummonBlue:Tulu>'yu çağırabilir.\nEtkinlik sırasında, sınırlı SSR Uyandırıcı <SummonBlue:Tulu> için çağrı oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyandırıcı <SummonBlue:Tulu>, ilk Oran Artışından 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağrısına dahil edilecektir.\nBu sınırlı süreli etkinlik çağrısında, oran artışı ve garantiler gibi özel kurallar haricinde tüm Uyandırıcılar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için Denge Ayarlaması, Uyandırıcıların ve Kader Çarklarının etkilerini zayıflatabilir veya güçlendirebilir.\nZayıflatıldıklarında, sınırlı süreli bir geri alma özelliği, Uyandırıcı veya Kader Çarkı geliştirme ya da çağrıları için harcanan kaynakların yeniden tahsis edilmesine izin verecektir.\nLütfen kaynaklarınızı bu anlayışla yatırın.\n\n"
@@ -7762,7 +8020,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:Sumptuous Banquet>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonRed:Sorel> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonRed:Sorel>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
   },
   Summon_55889_LongDesc2 = {
-    Text = "<Title:[SSR Eşyalar]>\n[<SummonOrange:Lekesiz Çiçek>] Sınırlı Karakter Etkinliği Uyanışında, SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve en fazla 30 Uyanışta bir SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Şans Artışlı SSR <SummonOrange:Lily> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Şans Artışlı karakter/Çark değilse, bir sonraki SSR mevcut dönemin Şans Artışlı SSR'si olarak garanti edilecektir.\nMevcut durum: Art arda {s2} Şans Artışlı olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışında, SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üzeri eşya garantidir:\nSR eşya için %96,97 olasılık\nSSR eşya için %3,03 olasılık\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusuna dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusuna dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protokcennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç tutar.\n\n"
+    Text = "<Title:[SSR eşya]>\n[<SummonRed:Muhteşem Ziyafet>] Sınırlı karakter etkinlik uyanışında SSR eşya edinme temel olasılığı %3.03, toplam olasılık (garanti dahil) %5.02'dir. Edinilen tüm SSR eşyalar Uyandırıcı'dır. En fazla 30 uyanışta garanti yoluyla kesinlikle SSR Uyandırıcı edinilir.\n·Uyanış yoluyla SSR Uyandırıcı edinildiğinde, %33.33 olasılıkla bu dönemin UP SSR Uyandırıcısı <SummonRed:Sorel> olur.\n·Arka arkaya 2 kez uyanışla edinilen SSR Uyandırıcı bu dönemin olasılığı artırılmış karakteri değilse, bir sonraki uyanışla edinilen SSR karakter kesinlikle bu dönemin olasılığı artırılmış karakteri olur.{s1}\n·Şu anda arka arkaya {s2} kez bu dönemin UP karakteri dışında edinim yapıldı.{s3}\n\n<Title:[SR eşya]>\n[<SummonRed:Muhteşem Ziyafet>] karakter etkinlik uyanışında SR eşya edinme temel olasılığı %15.85, toplam olasılık (garanti dahil) %25.00'tir. Bu uyanıştaki tüm SR eşyalar Kader Çarkı'dır.\n·En fazla 5 uyanışta garanti yoluyla kesinlikle SR veya üzeri eşya edinilir. Garanti yoluyla SR eşya edinme olasılığı %96.97, SSR eşya edinme olasılığı %3.03'tür.\n\n<Title:[Özel Açıklama]>\n·Uyanışla SR Kader Çarkı edinildiğinde, yan ürün olarak aynı anda 5 Kök Tortusu edinilir; R Kader Çarkı edinildiğinde, yan ürün olarak aynı anda 1 Kök Tortusu edinilir.\n·Hangi yolla olursa olsun (uyanış, mağaza takası, sistem hediyesi dahil ancak bunlarla sınırlı olmamak üzere) aynı SSR Uyandırıcı 2. ila 16. kez edinildiğinde, her seferinde 1 ilgili Uyandırıcı Parçası ve 50 Kök Tortusu'na dönüştürülür; 17. kez ve sonrasında edinildiğinde, sınırlı olmayan SSR Uyandırıcı \"Ruh Geri Sarma Parçası\" × 1 ve \"Kök Tortusu\" × 150'ye, sınırlı SSR Uyandırıcı \"Ruh Geri Sarma Parçası\" × 2 ve \"Kök Tortusu\" × 250'ye dönüştürülür. Ancak seçmeli yollarla (İlk Cennet, Ruh Geri Sarma Çekirdeği, Prototip Ufuk vb. dahil) ve rastgele yollarla (Sepirot Ele Geçirme·Solmuş Miras vb. dahil) Uyandırıcı veya taşan Uyandırıcı Parçası edinildiğinde Kök Tortusu'na dönüşüm yapılmaz.\n·Bu uyanış [Karakter Etkinlik Uyanışı] kapsamındadır. Herhangi bir [Karakter Etkinlik Uyanışı]nda garanti uyanış sayısı ortak olarak birikir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır.\n\n"
   },
   Summon_55889_Name = {
     Text = "Karakter Etkinliği Uyanışı"
@@ -7816,7 +8074,7 @@ local Text_Summon = readonly({
     Text = "Ruh Gönderimi"
   },
   Summon_65250_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_65250_LongDesc1 = {
     Text = "[<SummonBlue:Abyssal Descent>] Süreli Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince Koruyucular, süreli Oran Artışı karakteri <SummonBlue:Miryam>'ı çağırabilir.\nEtkinlik süresince, süreli SSR Uyandıran <SummonBlue:Miryam> için çağrı oranı artırılacaktır.\nEtkinlikten sonra, süreli SSR Uyandıran <SummonBlue:Miryam>, ilk Oran Artışından 3 ila 9 ay sonra süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağrısına eklenecektir.\nBu süreli etkinlik çağrısında, oran artışı ve garantiler gibi özel kurallar haricinde tüm Uyandıranlar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için denge ayarlamaları Uyandıranların ve Kader Çarklarının etkilerini zayıflatabilir veya güçlendirebilir.\nZayıflatma durumunda, süreli bir geri alma özelliği, Uyandıran veya Kader Çarkı geliştirme ya da çağrıları için harcanan kaynakların yeniden tahsisine imkân tanıyacaktır.\nLütfen kaynak yatırımı yaparken bunu göz önünde bulundurun.\n\n"
@@ -7846,7 +8104,7 @@ local Text_Summon = readonly({
     Text = "Uçurum İnişi"
   },
   Summon_65251_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_65251_LongDesc1 = {
     Text = "[<SummonOrange:Celestial Decree>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Dindarın Gücü> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bak.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinden emin ol.\n\n"
@@ -7903,7 +8161,7 @@ local Text_Summon = readonly({
     Text = "Ad Matrem Vocatus"
   },
   Summon_66906_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66906_LongDesc1 = {
     Text = "[<SummonOrange:Lex Ontis>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Merciful Nurturing> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Merciful Nurturing>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -7928,7 +8186,7 @@ local Text_Summon = readonly({
   },
   Summon_66906_Title = {Text = "Lex Ontis"},
   Summon_66910_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66910_LongDesc1 = {
     Text = "[<SummonOrange:Sanguine Downpour>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Kader Çarkı <SummonOrange:\"Kızıla Batış\"> için düşme oranı artar.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"Kızıla Batış\">, ilk Oran Artışı’ndan 3–9 ay sonra Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na dâhil olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bak.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinden emin ol.\n"
@@ -7955,7 +8213,7 @@ local Text_Summon = readonly({
     Text = "Kızıl Sağanak"
   },
   Summon_66911_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66911_LongDesc1 = {
     Text = "[<SummonOrange:Lex Ontis>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Merciful Nurturing> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Merciful Nurturing>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -7980,7 +8238,7 @@ local Text_Summon = readonly({
   },
   Summon_66911_Title = {Text = "Lex Ontis"},
   Summon_66912_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66912_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Aberrant Devour> için düşme oranı artar.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, kaynak iadesi sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinizi onaylayın.\n"
@@ -8007,7 +8265,7 @@ local Text_Summon = readonly({
     Text = "Simbiyotik Serap"
   },
   Summon_66913_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66913_LongDesc1 = {
     Text = "[<SummonOrange:Primordial Dawn>] Sınırlı Kader Çarkı Etkinliği Uyanış alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Kutsal Tabletler> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -8034,7 +8292,7 @@ local Text_Summon = readonly({
     Text = "Yaratılışın Şafağı"
   },
   Summon_66914_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66914_LongDesc1 = {
     Text = "[<SummonOrange:Opulent Fervor>] Sınırlı Kader Çarkı Etkinliği Uyanışı erişime açıldı!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:Kraliçenin Fermanı> için düşme oranı artar.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:Kraliçenin Fermanı>, ilk Oran Artışı’ndan 3–9 ay sonra da Sınırlı KÇ Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na girecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in benzersiz oynanışı nedeniyle, Uyananlar veya Kader Çarkları, eğlence ve adaleti sağlamak için denge ayarlamaları yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine izin verir.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -8061,7 +8319,7 @@ local Text_Summon = readonly({
     Text = "Coşkulu Şölen"
   },
   Summon_66915_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66915_LongDesc1 = {
     Text = "[<SummonOrange:Profane Anthem>] Sınırlı Kader Çarkı Uyandırma Etkinliği alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:\"Ebedi Ağıt\"> için düşme oranı artırılır.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"Ebedi Ağıt\"> ilk Oran Artışı'ndan 3-9 ay sonra Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı'na eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -8088,7 +8346,7 @@ local Text_Summon = readonly({
     Text = "Küfür Marşı"
   },
   Summon_66916_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66916_LongDesc1 = {
     Text = "[<SummonOrange:Night of Triumph>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Şans Saati> için düşme oranı artırılır.\nOran artışları, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları durumunda, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"
@@ -8115,7 +8373,7 @@ local Text_Summon = readonly({
     Text = "Zafer Gecesi"
   },
   Summon_66917_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66917_LongDesc1 = {
     Text = "[<SummonOrange:Last Petal Falls>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:\"The Last Verse\"> artırılmış düşme oranına sahiptir.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"The Last Verse\"> ilk Oran Artışı’ndan 3–9 ay sonra Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na eklenecektir.\nOran artışları, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"
@@ -8142,7 +8400,7 @@ local Text_Summon = readonly({
     Text = "Son Taç Yaprağı Düşer"
   },
   Summon_66918_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66918_LongDesc1 = {
     Text = "[<SummonOrange:Celestial Decree>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Dindarın Gücü> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bak.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinden emin ol.\n\n"
@@ -8199,7 +8457,7 @@ local Text_Summon = readonly({
     Text = "İntikam Canavarı"
   },
   Summon_66920_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_66920_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir! Etkinlik süresince Koruyucular, sınırlı süreli Oran Artışı karakteri <SummonBlue:Tulu>'yu çağırabilir.\nEtkinlik sırasında, sınırlı SSR Uyandırıcı <SummonBlue:Tulu> için çağrı oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyandırıcı <SummonBlue:Tulu>, ilk Oran Artışından 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağrısına dahil edilecektir.\nBu sınırlı süreli etkinlik çağrısında, oran artışı ve garantiler gibi özel kurallar haricinde tüm Uyandırıcılar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için Denge Ayarlaması, Uyandırıcıların ve Kader Çarklarının etkilerini zayıflatabilir veya güçlendirebilir.\nZayıflatıldıklarında, sınırlı süreli bir geri alma özelliği, Uyandırıcı veya Kader Çarkı geliştirme ya da çağrıları için harcanan kaynakların yeniden tahsis edilmesine izin verecektir.\nLütfen kaynaklarınızı bu anlayışla yatırın.\n\n"
@@ -8265,7 +8523,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:Sumptuous Banquet>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonRed:Sorel> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonRed:Sorel>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
   },
   Summon_66922_LongDesc2 = {
-    Text = "<Title:[SSR Eşyalar]>\n[<SummonOrange:Lekesiz Çiçek>] Sınırlı Karakter Etkinliği Uyanışında, SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve en fazla 30 Uyanışta bir SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Şans Artışlı SSR <SummonOrange:Lily> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Şans Artışlı karakter/Çark değilse, bir sonraki SSR mevcut dönemin Şans Artışlı SSR'si olarak garanti edilecektir.\nMevcut durum: Art arda {s2} Şans Artışlı olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışında, SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üzeri eşya garantidir:\nSR eşya için %96,97 olasılık\nSSR eşya için %3,03 olasılık\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusuna dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusuna dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protokcennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç tutar.\n\n"
+    Text = "<Title:[SSR eşya]>\n[<SummonRed:Muhteşem Ziyafet>] Sınırlı karakter etkinlik uyanışında SSR eşya edinme temel olasılığı %3.03, toplam olasılık (garanti dahil) %5.02'dir. Edinilen tüm SSR eşyalar Uyandırıcı'dır. En fazla 30 uyanışta garanti yoluyla kesinlikle SSR Uyandırıcı edinilir.\n·Uyanış yoluyla SSR Uyandırıcı edinildiğinde, %33.33 olasılıkla bu dönemin UP SSR Uyandırıcısı <SummonRed:Sorel> olur.\n·Arka arkaya 2 kez uyanışla edinilen SSR Uyandırıcı bu dönemin olasılığı artırılmış karakteri değilse, bir sonraki uyanışla edinilen SSR karakter kesinlikle bu dönemin olasılığı artırılmış karakteri olur.{s1}\n·Şu anda arka arkaya {s2} kez bu dönemin UP karakteri dışında edinim yapıldı.{s3}\n\n<Title:[SR eşya]>\n[<SummonRed:Muhteşem Ziyafet>] karakter etkinlik uyanışında SR eşya edinme temel olasılığı %15.85, toplam olasılık (garanti dahil) %25.00'tir. Bu uyanıştaki tüm SR eşyalar Kader Çarkı'dır.\n·En fazla 5 uyanışta garanti yoluyla kesinlikle SR veya üzeri eşya edinilir. Garanti yoluyla SR eşya edinme olasılığı %96.97, SSR eşya edinme olasılığı %3.03'tür.\n\n<Title:[Özel Açıklama]>\n·Uyanışla SR Kader Çarkı edinildiğinde, yan ürün olarak aynı anda 5 Kök Tortusu edinilir; R Kader Çarkı edinildiğinde, yan ürün olarak aynı anda 1 Kök Tortusu edinilir.\n·Hangi yolla olursa olsun (uyanış, mağaza takası, sistem hediyesi dahil ancak bunlarla sınırlı olmamak üzere) aynı SSR Uyandırıcı 2. ila 16. kez edinildiğinde, her seferinde 1 ilgili Uyandırıcı Parçası ve 50 Kök Tortusu'na dönüştürülür; 17. kez ve sonrasında edinildiğinde, sınırlı olmayan SSR Uyandırıcı \"Ruh Geri Sarma Parçası\" × 1 ve \"Kök Tortusu\" × 150'ye, sınırlı SSR Uyandırıcı \"Ruh Geri Sarma Parçası\" × 2 ve \"Kök Tortusu\" × 250'ye dönüştürülür. Ancak seçmeli yollarla (İlk Cennet, Ruh Geri Sarma Çekirdeği, Prototip Ufuk vb. dahil) ve rastgele yollarla (Sepirot Ele Geçirme·Solmuş Miras vb. dahil) Uyandırıcı veya taşan Uyandırıcı Parçası edinildiğinde Kök Tortusu'na dönüşüm yapılmaz.\n·Bu uyanış [Karakter Etkinlik Uyanışı] kapsamındadır. Herhangi bir [Karakter Etkinlik Uyanışı]nda garanti uyanış sayısı ortak olarak birikir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır.\n\n"
   },
   Summon_66922_Name = {
     Text = "Karakter Etkinliği Uyanışı"
@@ -8289,7 +8547,7 @@ local Text_Summon = readonly({
     Text = "Görkemli Şölen"
   },
   Summon_66923_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_66923_LongDesc1 = {
     Text = "[<SummonBlue:Abyssal Descent>] Süreli Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince Koruyucular, süreli Oran Artışı karakteri <SummonBlue:Miryam>'ı çağırabilir.\nEtkinlik süresince, süreli SSR Uyandıran <SummonBlue:Miryam> için çağrı oranı artırılacaktır.\nEtkinlikten sonra, süreli SSR Uyandıran <SummonBlue:Miryam>, ilk Oran Artışından 3 ila 9 ay sonra süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağrısına eklenecektir.\nBu süreli etkinlik çağrısında, oran artışı ve garantiler gibi özel kurallar haricinde tüm Uyandıranlar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için denge ayarlamaları Uyandıranların ve Kader Çarklarının etkilerini zayıflatabilir veya güçlendirebilir.\nZayıflatma durumunda, süreli bir geri alma özelliği, Uyandıran veya Kader Çarkı geliştirme ya da çağrıları için harcanan kaynakların yeniden tahsisine imkân tanıyacaktır.\nLütfen kaynak yatırımı yaparken bunu göz önünde bulundurun.\n\n"
@@ -8439,7 +8697,7 @@ local Text_Summon = readonly({
     Text = "Lekesiz Çiçek"
   },
   Summon_66928_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_66928_LongDesc1 = {
     Text = "[<SummonBlue:Imprisoned Prayers>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonBlue:Murphy> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonBlue:Murphy>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -8469,7 +8727,7 @@ local Text_Summon = readonly({
     Text = "Zincirlenmiş Yemin"
   },
   Summon_66929_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66929_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:En Değerli Koleksiyon> için düşme oranı artırılır.\nEtkinlikten sonra, SSR Kader Çarkı <SummonOrange:En Değerli Koleksiyon>, ilk Oran Artışından 3–9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkının kalıcı bir parçası hâline gelecektir.\nOran artışı, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -8496,7 +8754,7 @@ local Text_Summon = readonly({
     Text = "Aydınlanma Denizi"
   },
   Summon_66930_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66930_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Gül Adına> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Gül Adına>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -8523,7 +8781,7 @@ local Text_Summon = readonly({
     Text = "Kızıl Tufan"
   },
   Summon_66931_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66931_LongDesc1 = {
     Text = "[<SummonOrange:Sanguine Downpour>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Kader Çarkı <SummonOrange:\"Kızıla Batış\"> için düşme oranı artar.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"Kızıla Batış\">, ilk Oran Artışı’ndan 3–9 ay sonra Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na dâhil olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bak.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinden emin ol.\n"
@@ -8550,7 +8808,7 @@ local Text_Summon = readonly({
     Text = "Kızıl Sağanak"
   },
   Summon_66932_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66932_LongDesc1 = {
     Text = "[<SummonOrange:Dark Sea Whispers>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Hymn of the Sovereign> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Hymn of the Sovereign>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -8577,7 +8835,7 @@ local Text_Summon = readonly({
     Text = "Karanlık Deniz Fısıltıları"
   },
   Summon_66933_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66933_LongDesc1 = {
     Text = "[<SummonOrange:Night of Triumph>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Şans Saati> için düşme oranı artırılır.\nOran artışları, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları durumunda, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"
@@ -8604,7 +8862,7 @@ local Text_Summon = readonly({
     Text = "Zafer Gecesi"
   },
   Summon_66934_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66934_LongDesc1 = {
     Text = "[<SummonOrange:Profane Anthem>] Sınırlı Kader Çarkı Uyandırma Etkinliği alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:\"Ebedi Ağıt\"> için düşme oranı artırılır.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"Ebedi Ağıt\"> ilk Oran Artışı'ndan 3-9 ay sonra Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı'na eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -8631,7 +8889,7 @@ local Text_Summon = readonly({
     Text = "Küfür Marşı"
   },
   Summon_66935_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66935_LongDesc1 = {
     Text = "[<SummonOrange:Celestial Decree>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Dindarın Gücü> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bak.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinden emin ol.\n\n"
@@ -8658,7 +8916,7 @@ local Text_Summon = readonly({
     Text = "İlahi Ferman"
   },
   Summon_66936_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66936_LongDesc1 = {
     Text = "[<SummonOrange:Last Petal Falls>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:\"The Last Verse\"> artırılmış düşme oranına sahiptir.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"The Last Verse\"> ilk Oran Artışı’ndan 3–9 ay sonra Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na eklenecektir.\nOran artışları, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"
@@ -8685,7 +8943,7 @@ local Text_Summon = readonly({
     Text = "Son Taç Yaprağı Düşer"
   },
   Summon_66937_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66937_LongDesc1 = {
     Text = "[<SummonOrange:Untainted Hope>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Grace Through Pain> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Grace Through Pain>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -8712,7 +8970,7 @@ local Text_Summon = readonly({
     Text = "Bembeyaz Umut"
   },
   Summon_66938_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66938_LongDesc1 = {
     Text = "[<SummonOrange:Ethereal Glory>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Örtülü Doğuş> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Örtülü Doğuş>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -8775,7 +9033,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:Sumptuous Banquet>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonRed:Sorel> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonRed:Sorel>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
   },
   Summon_66940_LongDesc2 = {
-    Text = "<Title:[SSR Eşyalar]>\n[<SummonOrange:Lekesiz Çiçek>] Sınırlı Karakter Etkinliği Uyanışında, SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve en fazla 30 Uyanışta bir SSR Uyandırıcı garanti edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Şans Artışlı SSR <SummonOrange:Lily> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Şans Artışlı karakter/Çark değilse, bir sonraki SSR mevcut dönemin Şans Artışlı SSR'si olarak garanti edilecektir.\nMevcut durum: Art arda {s2} Şans Artışlı olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışında, SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta SR veya üzeri eşya garantidir:\nSR eşya için %96,97 olasılık\nSSR eşya için %3,03 olasılık\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusuna dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusuna dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (Protokcennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç tutar.\n\n"
+    Text = "<Title:[SSR eşya]>\n[<SummonRed:Muhteşem Ziyafet>] Sınırlı karakter etkinlik uyanışında SSR eşya edinme temel olasılığı %3.03, toplam olasılık (garanti dahil) %5.02'dir. Edinilen tüm SSR eşyalar Uyandırıcı'dır. En fazla 30 uyanışta garanti yoluyla kesinlikle SSR Uyandırıcı edinilir.\n·Uyanış yoluyla SSR Uyandırıcı edinildiğinde, %33.33 olasılıkla bu dönemin UP SSR Uyandırıcısı <SummonRed:Sorel> olur.\n·Arka arkaya 2 kez uyanışla edinilen SSR Uyandırıcı bu dönemin olasılığı artırılmış karakteri değilse, bir sonraki uyanışla edinilen SSR karakter kesinlikle bu dönemin olasılığı artırılmış karakteri olur.{s1}\n·Şu anda arka arkaya {s2} kez bu dönemin UP karakteri dışında edinim yapıldı.{s3}\n\n<Title:[SR eşya]>\n[<SummonRed:Muhteşem Ziyafet>] karakter etkinlik uyanışında SR eşya edinme temel olasılığı %15.85, toplam olasılık (garanti dahil) %25.00'tir. Bu uyanıştaki tüm SR eşyalar Kader Çarkı'dır.\n·En fazla 5 uyanışta garanti yoluyla kesinlikle SR veya üzeri eşya edinilir. Garanti yoluyla SR eşya edinme olasılığı %96.97, SSR eşya edinme olasılığı %3.03'tür.\n\n<Title:[Özel Açıklama]>\n·Uyanışla SR Kader Çarkı edinildiğinde, yan ürün olarak aynı anda 5 Kök Tortusu edinilir; R Kader Çarkı edinildiğinde, yan ürün olarak aynı anda 1 Kök Tortusu edinilir.\n·Hangi yolla olursa olsun (uyanış, mağaza takası, sistem hediyesi dahil ancak bunlarla sınırlı olmamak üzere) aynı SSR Uyandırıcı 2. ila 16. kez edinildiğinde, her seferinde 1 ilgili Uyandırıcı Parçası ve 50 Kök Tortusu'na dönüştürülür; 17. kez ve sonrasında edinildiğinde, sınırlı olmayan SSR Uyandırıcı \"Ruh Geri Sarma Parçası\" × 1 ve \"Kök Tortusu\" × 150'ye, sınırlı SSR Uyandırıcı \"Ruh Geri Sarma Parçası\" × 2 ve \"Kök Tortusu\" × 250'ye dönüştürülür. Ancak seçmeli yollarla (İlk Cennet, Ruh Geri Sarma Çekirdeği, Prototip Ufuk vb. dahil) ve rastgele yollarla (Sepirot Ele Geçirme·Solmuş Miras vb. dahil) Uyandırıcı veya taşan Uyandırıcı Parçası edinildiğinde Kök Tortusu'na dönüşüm yapılmaz.\n·Bu uyanış [Karakter Etkinlik Uyanışı] kapsamındadır. Herhangi bir [Karakter Etkinlik Uyanışı]nda garanti uyanış sayısı ortak olarak birikir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır.\n\n"
   },
   Summon_66940_Name = {
     Text = "Karakter Etkinliği Uyanışı"
@@ -8799,7 +9057,7 @@ local Text_Summon = readonly({
     Text = "Görkemli Şölen"
   },
   Summon_66941_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_66941_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir! Etkinlik süresince Koruyucular, sınırlı süreli Oran Artışı karakteri <SummonBlue:Tulu>'yu çağırabilir.\nEtkinlik sırasında, sınırlı SSR Uyandırıcı <SummonBlue:Tulu> için çağrı oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyandırıcı <SummonBlue:Tulu>, ilk Oran Artışından 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağrısına dahil edilecektir.\nBu sınırlı süreli etkinlik çağrısında, oran artışı ve garantiler gibi özel kurallar haricinde tüm Uyandırıcılar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için Denge Ayarlaması, Uyandırıcıların ve Kader Çarklarının etkilerini zayıflatabilir veya güçlendirebilir.\nZayıflatıldıklarında, sınırlı süreli bir geri alma özelliği, Uyandırıcı veya Kader Çarkı geliştirme ya da çağrıları için harcanan kaynakların yeniden tahsis edilmesine izin verecektir.\nLütfen kaynaklarınızı bu anlayışla yatırın.\n\n"
@@ -8919,7 +9177,7 @@ local Text_Summon = readonly({
     Text = "Lekesiz Çiçek"
   },
   Summon_66945_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_66945_LongDesc1 = {
     Text = "[<SummonBlue:Imprisoned Prayers>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonBlue:Murphy> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonBlue:Murphy>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -9069,7 +9327,7 @@ local Text_Summon = readonly({
     Text = "Kâğıttan Küle"
   },
   Summon_66950_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_66950_LongDesc1 = {
     Text = "[<SummonBlue:Abyssal Descent>] Süreli Karakter Etkinliği Uyanışı alınabilir! Etkinlik süresince Koruyucular, süreli Oran Artışı karakteri <SummonBlue:Miryam>'ı çağırabilir.\nEtkinlik süresince, süreli SSR Uyandıran <SummonBlue:Miryam> için çağrı oranı artırılacaktır.\nEtkinlikten sonra, süreli SSR Uyandıran <SummonBlue:Miryam>, ilk Oran Artışından 3 ila 9 ay sonra süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağrısına eklenecektir.\nBu süreli etkinlik çağrısında, oran artışı ve garantiler gibi özel kurallar haricinde tüm Uyandıranlar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için denge ayarlamaları Uyandıranların ve Kader Çarklarının etkilerini zayıflatabilir veya güçlendirebilir.\nZayıflatma durumunda, süreli bir geri alma özelliği, Uyandıran veya Kader Çarkı geliştirme ya da çağrıları için harcanan kaynakların yeniden tahsisine imkân tanıyacaktır.\nLütfen kaynak yatırımı yaparken bunu göz önünde bulundurun.\n\n"
@@ -9279,7 +9537,7 @@ local Text_Summon = readonly({
     Text = "Kendim Olarak"
   },
   Summon_66957_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66957_LongDesc1 = {
     Text = "[<SummonOrange:Untainted Hope>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Grace Through Pain> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Grace Through Pain>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -9306,7 +9564,7 @@ local Text_Summon = readonly({
     Text = "Bembeyaz Umut"
   },
   Summon_66958_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66958_LongDesc1 = {
     Text = "[<SummonOrange:Ethereal Glory>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Örtülü Doğuş> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Örtülü Doğuş>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -9333,7 +9591,7 @@ local Text_Summon = readonly({
     Text = "Hayali Şan"
   },
   Summon_66959_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66959_LongDesc1 = {
     Text = "[<SummonOrange:Opulent Fervor>] Sınırlı Kader Çarkı Etkinliği Uyanışı erişime açıldı!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:Kraliçenin Fermanı> için düşme oranı artar.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:Kraliçenin Fermanı>, ilk Oran Artışı’ndan 3–9 ay sonra da Sınırlı KÇ Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na girecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in benzersiz oynanışı nedeniyle, Uyananlar veya Kader Çarkları, eğlence ve adaleti sağlamak için denge ayarlamaları yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine izin verir.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -9360,7 +9618,7 @@ local Text_Summon = readonly({
     Text = "Coşkulu Şölen"
   },
   Summon_66960_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66960_LongDesc1 = {
     Text = "[<SummonOrange:Primordial Dawn>] Sınırlı Kader Çarkı Etkinliği Uyanış alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Kutsal Tabletler> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -9387,7 +9645,7 @@ local Text_Summon = readonly({
     Text = "Yaratılışın Şafağı"
   },
   Summon_66961_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66961_LongDesc1 = {
     Text = "[<SummonOrange:Dark Sea Whispers>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Hymn of the Sovereign> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Hymn of the Sovereign>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -9414,7 +9672,7 @@ local Text_Summon = readonly({
     Text = "Karanlık Deniz Fısıltıları"
   },
   Summon_66962_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66962_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:En Değerli Koleksiyon> için düşme oranı artırılır.\nEtkinlikten sonra, SSR Kader Çarkı <SummonOrange:En Değerli Koleksiyon>, ilk Oran Artışından 3–9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkının kalıcı bir parçası hâline gelecektir.\nOran artışı, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -9441,7 +9699,7 @@ local Text_Summon = readonly({
     Text = "Aydınlanma Denizi"
   },
   Summon_66963_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66963_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Gül Adına> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Gül Adına>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -9468,7 +9726,7 @@ local Text_Summon = readonly({
     Text = "Kızıl Tufan"
   },
   Summon_66964_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66964_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Aberrant Devour> için düşme oranı artar.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, kaynak iadesi sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinizi onaylayın.\n"
@@ -9495,7 +9753,7 @@ local Text_Summon = readonly({
     Text = "Simbiyotik Serap"
   },
   Summon_66965_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_66965_LongDesc1 = {
     Text = "[<SummonOrange:Lex Ontis>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Merciful Nurturing> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Merciful Nurturing>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -9520,7 +9778,7 @@ local Text_Summon = readonly({
   },
   Summon_66965_Title = {Text = "Lex Ontis"},
   Summon_67712_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_67712_LongDesc1 = {
     Text = "[<SummonBlue:When Stars Align>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir! Etkinlik süresince Koruyucular, sınırlı süreli Oran Artışı karakteri <SummonBlue:Tulu>'yu çağırabilir.\nEtkinlik sırasında, sınırlı SSR Uyandırıcı <SummonBlue:Tulu> için çağrı oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyandırıcı <SummonBlue:Tulu>, ilk Oran Artışından 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] kalıcı karakter çağrısına dahil edilecektir.\nBu sınırlı süreli etkinlik çağrısında, oran artışı ve garantiler gibi özel kurallar haricinde tüm Uyandırıcılar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustments]>\nBenzersiz oynanış mekaniği nedeniyle, eğlence ve adaleti sağlamak için Denge Ayarlaması, Uyandırıcıların ve Kader Çarklarının etkilerini zayıflatabilir veya güçlendirebilir.\nZayıflatıldıklarında, sınırlı süreli bir geri alma özelliği, Uyandırıcı veya Kader Çarkı geliştirme ya da çağrıları için harcanan kaynakların yeniden tahsis edilmesine izin verecektir.\nLütfen kaynaklarınızı bu anlayışla yatırın.\n\n"
@@ -9550,7 +9808,7 @@ local Text_Summon = readonly({
     Text = "Yıldızlar Parladığında"
   },
   Summon_67713_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_67713_LongDesc1 = {
     Text = "[<SummonOrange:Dark Sea Whispers>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Hymn of the Sovereign> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Hymn of the Sovereign>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -9577,7 +9835,7 @@ local Text_Summon = readonly({
     Text = "Karanlık Deniz Fısıltıları"
   },
   Summon_71220_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_71220_LongDesc1 = {
     Text = "[<SummonOrange:Ethereal Glory>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Örtülü Doğuş> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Örtülü Doğuş>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -9604,7 +9862,7 @@ local Text_Summon = readonly({
     Text = "Hayali Şan"
   },
   Summon_71221_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_71221_LongDesc1 = {
     Text = "[<SummonOrange:Primordial Dawn>] Sınırlı Kader Çarkı Etkinliği Uyanış alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Kutsal Tabletler> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -9631,7 +9889,7 @@ local Text_Summon = readonly({
     Text = "Yaratılışın Şafağı"
   },
   Summon_71222_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_71222_LongDesc1 = {
     Text = "[<SummonOrange:Crimson Deluge>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Gül Adına> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Gül Adına>, ilk Oran Artışı’ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı’nın kalıcı bir parçası olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatıldıklarında, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -9658,7 +9916,7 @@ local Text_Summon = readonly({
     Text = "Kızıl Tufan"
   },
   Summon_71223_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_71223_LongDesc1 = {
     Text = "[<SummonOrange:Sea of Epiphany>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:En Değerli Koleksiyon> için düşme oranı artırılır.\nEtkinlikten sonra, SSR Kader Çarkı <SummonOrange:En Değerli Koleksiyon>, ilk Oran Artışından 3–9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkının kalıcı bir parçası hâline gelecektir.\nOran artışı, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -9685,7 +9943,7 @@ local Text_Summon = readonly({
     Text = "Aydınlanma Denizi"
   },
   Summon_71224_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_71224_LongDesc1 = {
     Text = "[<SummonOrange:Untainted Hope>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Grace Through Pain> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Grace Through Pain>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -9748,7 +10006,7 @@ local Text_Summon = readonly({
     Text = "[<SummonRed:Sumptuous Banquet>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonRed:Sorel> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonRed:Sorel>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
   },
   Summon_71226_LongDesc2 = {
-    Text = "<Title:[SSR Öğeler]>\n[<SummonRed:Muhteşem Şölen>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili SSR Uyandırıcı elde edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Sorel> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir.\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanışta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 ihtimal\nSSR öğe için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Seçimi yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
+    Text = "<Title:[SSR Öğeler]>\n[<SummonRed:Muhteşem Şölen>] Sınırlı Karakter Etkinliği Uyanışı'nda, SSR öğe elde etme temel olasılığı %3,03 olup, genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR öğeler Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili SSR Uyandırıcı elde edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Sorel> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir. {s1}\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3}\n\n<Title:[SR Öğeler]>\nBu Etkinlik Uyanışı'nda, SR öğelerin temel olasılığı %15,85 olup, genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR öğeler Kader Çarkı olacaktır.\nHer 5 Uyanışta garantili SR veya üzeri öğe, şu olasılıklarla:\nSR öğe için %96,97 ihtimal\nSSR öğe için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nTekrarlanan SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Seçimi yöntemleriyle (Protokennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur."
   },
   Summon_71226_Name = {
     Text = "Karakter Etkinliği Uyanışı"
@@ -9802,7 +10060,7 @@ local Text_Summon = readonly({
     Text = "Ruh Gönderimi"
   },
   Summon_71228_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_71228_LongDesc1 = {
     Text = "[<SummonBlue:Imprisoned Prayers>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Uyanışçı <SummonBlue:Murphy> için düşme oranı artar.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonBlue:Murphy>, ilk Oran Artışı’ndan 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağrılarında yeniden belirecek ve yaklaşık bir yıl sonra [Realms Research] kalıcı karakter çağrısına eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -9862,7 +10120,7 @@ local Text_Summon = readonly({
     Text = "İlahi İrade Müjdecisi"
   },
   Summon_74367_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_74367_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Uyanışçı <SummonBlue:Corposant> için düşme oranı artar.\nÖzel kurallar (oran artışları, garantiler vb.) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinizi onaylayın.\n\n"
@@ -9951,36 +10209,6 @@ local Text_Summon = readonly({
   Summon_77953_Title = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
-  Summon_77955_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
-  },
-  Summon_77955_LongDesc1 = {
-    Text = "[<SummonBlue:Önerilen Çeviri>] Sınırlı süreli Karakter Etkinliği Uyanışı artık mevcut. Etkinlik süresince Koruyucular, sınırlı süreli öne çıkan karakter <SummonBlue:Tulu: Tanrı Kral> karakterini Uyandırabilir.\n· Etkinlik süresince, sınırlı SSR Uyandırıcı <SummonBlue:Tulu: Tanrı Kral> için Uyanış oranı artırılacaktır.\n· Bu sınırlı süreli Etkinlik Uyanışında, artırılmış oranlar, garantiler ve diğer özel kurallar dışında, tüm Uyandırıcılar ve Kader Çarkları temel oranları kullanır. Ayrıntılar için lütfen kural açıklamasına bakın.\n· Günlük Önerilen Uyanış: Bu sınırlı süreli Etkinlik Uyanışı süresince, Koruyucular günde bir kez 60 Gümüş Özsu indirimli maliyetle Uyandırma yapabilir ve ek olarak 60 Gümüş alacaktır.\n\n<Title:[Denge Ayarlamaları]>\n· Benzersiz oynanış özellikleri nedeniyle, adaleti ve eğlenceyi sağlamak amacıyla Uyandırıcılar ve Kader Çarklarındaki Etkilerde zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapılabilir.\n· Zayıflatma gerçekleştiğinde, Uyandırıcıların ve Kader Çarklarının kaynakları yeniden dağıtmasına olanak tanıyan sınırlı süreli geri alma özelliği etkinleştirilecektir.\n· Lütfen kaynakları yalnızca bu koşulu anlayıp kabul ettikten sonra yatırdığınızdan emin olun"
-  },
-  Summon_77955_LongDesc2 = {
-    Text = "<Title:[SSR Eşya]>\n[<SummonBlue:Geçici Metin>]Süreli Karakter Etkinlik Uyanışı'nda SSR eşya elde etmenin temel olasılığı %3,03, bileşik olasılığı (garanti dahil) %5,02'dir. Elde edilen tüm SSR eşyalar Uyanış Formudur; en fazla 30 uyanışta garanti ile SSR Uyanış Formu elde edilir.\n·Uyanış yoluyla SSR Uyanış Formu elde edildiğinde, bu dönemin UP SSR Uyanış Formu <SummonBlue:Tanrı Kral·Tulu> olma olasılığı %33,33'tür.\n·Art arda 2 kez elde edilen SSR Uyanış Formu bu dönemin olasılığı artırılmış karakteri değilse, bir sonraki uyanışta elde edilen SSR karakter kesinlikle bu dönemin olasılığı artırılmış karakteri olacaktır.{s1}\n·Şu anda art arda {s2} kez bu dönemin UP karakteri dışında karakter elde edildi.{s3}\n\n<Title:[SR Eşya]>\n[<SummonBlue:Geçici Metin>]Karakter Etkinlik Uyanışı'nda SR eşya elde etmenin temel olasılığı %15,85, bileşik olasılığı (garanti dahil) %25,00'tir. Bu uyanıştaki tüm SR eşyalar Kader Çarkıdır.\n·En fazla 5 uyanışta garanti ile SR veya üzeri eşya elde edilir; garanti yoluyla SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı %3,03'tür.\n\n<Title:[Özel Açıklama]>\n·Uyanışta SR Kader Çarkı elde edildiğinde, yan ürün olarak aynı anda 5 adet Köken Tortusu kazanılır; R Kader Çarkı elde edildiğinde ise yan ürün olarak 1 adet Köken Tortusu kazanılır.\n·Herhangi bir yolla (uyanış, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmaksızın) aynı SSR Uyanış Formunu 2.~16. kez elde ettiğinizde, her seferinde ilgili Uyanış Formu'nun 1 parçasına ve 50 adet Köken Tortusu'na dönüştürülür; 17. kez ve sonrasında elde edildiğinde, sınırlı olmayan SSR Uyanış Formu \"Ruh Geri İzleme Parçası\" × 1 ve \"Köken Tortusu\" × 150'ye, sınırlı SSR Uyanış Formu ise \"Ruh Geri İzleme Parçası\" × 2 ve \"Köken Tortusu\" × 250'ye dönüştürülür. Ancak seçimli yollarla (Köken Cenneti, Ruh Geri İzleme Çekirdeği, Prototip Görüş vb.) ve rastgele yollarla (Köken Yakalama·Unutuş Bölümü vb.) Uyanış Formu veya fazla Uyanış Formu parçası elde edildiğinde Köken Tortusu'na dönüştürülmez.\n·Bu uyanış [Karakter Etkinlik Uyanışı] kategorisine aittir. Herhangi bir [Karakter Etkinlik Uyanışı]'nda garanti uyanış sayısı birlikte biriktirilir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır.\n\n"
-  },
-  Summon_77955_Name = {
-    Text = "Karakter Etkinliği Uyanışı"
-  },
-  Summon_77955_ProbabilityUpDesc = {
-    Text = "<SummonBlue:\"Tulu: Tanrı Kral\"> Oran Artışı Afişi!"
-  },
-  Summon_77955_RateListTextR = {
-    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
-  },
-  Summon_77955_RateListTextSR = {
-    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
-  },
-  Summon_77955_RateListTextSSR = {
-    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
-  },
-  Summon_77955_ShortDesc = {
-    Text = "<SummonBlue:Aequor> Diyarından Uyandıranlar Garantili!"
-  },
-  Summon_77955_Title = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
   Summon_77956_Desc = {
     Text = "Her <SummonPurple:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
@@ -10012,7 +10240,7 @@ local Text_Summon = readonly({
     Text = "Ayartıcı Şifacı"
   },
   Summon_77957_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_77957_LongDesc1 = {
     Text = "[<SummonBlue:Venerated Birth>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince Muhafızlar, sınırlı süreli Oran Artışı karakteri <SummonBlue:Murphy: Sahte Doğumlu> çağırabilir.\nEtkinlik süresince, sınırlı SSR Uyanan <SummonBlue:Murphy: Sahte Doğumlu> için çağırma oranı artırılacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamaları yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -10132,7 +10360,7 @@ local Text_Summon = readonly({
     Text = "Ruhlar Şöleni"
   },
   Summon_77961_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_77961_LongDesc1 = {
     Text = "[<SummonBlue:Maelstrom of Woe>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince, SSR Uyanan <SummonBlue:Vortice> artırılmış düşme oranının keyfini sürer.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallara bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatma durumunda, kaynak iadesine izin veren Sınırlı Süreli Sıfırlama etkinliği açılır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -10195,7 +10423,7 @@ local Text_Summon = readonly({
     Text = "Her <SummonRed:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_77963_LongDesc1 = {
-    Text = "[<SummonRed:Nocturnal Rapture>] Süreli Karakter Etkinliği Uyanışı Alınabilir! Etkinlik süresince, Koruyucular Süreli Oran Artışı Karakteri <SummonRed:Xu>'yu uyandırabilir.\nEtkinlik süresince, Süreli SSR Uyanan <SummonRed:Xu> için uyanış olasılığı artırılacaktır.\nEtkinlik sona erdikten sonra, Süreli SSR Uyanan <SummonRed:Xu>, ilk Oran Artışı'ndan 3 ila 9 ay sonrasına kadar Süreli Karakter Etkinliği Uyanışlarında görünmeye devam edecek, yaklaşık bir yıl sonra ise [Realms Research] Standart Karakter Uyanışı'na girecektir.\nBu Süreli Uyanışta, tetiklenen olasılık artışları ve garanti gibi özel kurallar dışında, tüm Uyananlar veya Kader Çarkları, kurallarda belirtilen temel olasılığı kullanacaktır.\n\n<Title:[Balance Adjustment]>\nBenzersiz oynanış nedeniyle, oyun keyfini ve adil rekabeti sağlamak için, oyunda Uyananların ve Kader Çarklarının etkilerini zayıflatan veya güçlendiren denge ayarlamaları uygulanabilir.\nBir zayıflatma gerçekleştiğinde, oyunda, Uyananların ve Kader Çarklarının geliştirilmesi veya uyanışı için harcanan kaynakların yeniden düzenlenmesine imkân veren Süreli Geri Dönüş özelliği etkinleştirilecektir.\nLütfen kaynak yatırımı yapmadan önce bunu anladığınızdan ve kabul ettiğinizden emin olun.\n\n"
+    Text = "[<SummonRed:Nocturnal Rapture>] Süreli Karakter Etkinliği Uyanışı Alınabilir! Etkinlik süresince, Koruyucular Süreli Oran Artışı Karakteri <SummonRed:Xu>'yu uyandırabilir.\nEtkinlik süresince, Süreli SSR Uyanan <SummonRed:Xu> için uyanış olasılığı artırılacaktır.\nBu Süreli Uyanışta, tetiklenen olasılık artışları ve garanti gibi özel kurallar dışında, tüm Uyananlar veya Kader Çarkları, kurallarda belirtilen temel olasılığı kullanacaktır.\n·Günlük İndirim\n\n<Title:[Balance Adjustment]>\nBenzersiz oynanış nedeniyle, oyun keyfini ve adil rekabeti sağlamak için, oyunda Uyananların ve Kader Çarklarının etkilerini zayıflatan veya güçlendiren denge ayarlamaları uygulanabilir.\nBir zayıflatma gerçekleştiğinde, oyunda, Uyananların ve Kader Çarklarının geliştirilmesi veya uyanışı için harcanan kaynakların yeniden düzenlenmesine imkân veren Süreli Geri Dönüş özelliği etkinleştirilecektir.\nLütfen kaynak yatırımı yapmadan önce bunu anladığınızdan ve kabul ettiğinizden emin olun.\n\n"
   },
   Summon_77963_LongDesc2 = {
     Text = "<Title:[SSR Eşyalar]>\n[<SummonRed:Gece Vecdi>] Sınırlı Karakter Etkinliği Uyanışı'nda SSR eşya elde etme temel olasılığı %3,03 olup genel olasılık (garantiler dahil) %5,02'dir. Tüm SSR eşyalar Uyandırıcılardır ve en fazla 30 Uyanış sonrasında garantili SSR Uyandırıcı elde edilir.\nUyanış yoluyla SSR elde edildiğinde, mevcut Oranı Artırılmış SSR <SummonRed:Xu> olma ihtimali %33,33'tür.\nUyanış yoluyla elde edilen art arda iki SSR, seçilen Oranı Artırılmış karakter/Çark değilse, bir sonraki SSR'nin mevcut dönemin Oranı Artırılmış SSR'si olması garanti edilir.\nMevcut durum: Art arda {s2} Oranı Artırılmış olmayan karakter elde edildi. {s3} {s1}\n\n<Title:[SR Eşyalar]>\nBu Etkinlik Uyanışı'nda SR eşyaların temel olasılığı %15,85 olup genel olasılık (garantiler dahil) %25,02'dir. Elde edilen tüm SR eşyalar Kader Çarkı olacaktır.\nHer 5 Uyanışta garantili SR veya üzeri eşya, şu olasılıklarla:\nSR eşya için %96,97 ihtimal\nSSR eşya için %3,03 ihtimal\n\n<Title:[Özel Notlar]>\nHer Uyanış başına ek ödüller:\nSR Kader Çarkı: 5 Kök Tortusu\nR Kader Çarkı: 1 Kök Tortusu\nMükerrer SSR Uyandırıcı dönüşümü:\n2.-16. kopyalar: 1 Uyandırıcı Parçası + 50 Kök Tortusu\n17. ve sonraki kopyalar: sınırlı olmayan SSR Uyandırıcılar 1 Yeniden Doğuş Parçası + 150 Kök Tortusu'na dönüştürülür;\nsınırlı SSR Uyandırıcı 2 Yeniden Doğuş Parçası + 250 Kök Tortusu'na dönüştürülür.\nNot: Bir Uyandırıcı, Kendi Kendine Seçim yöntemleriyle (İlk Cennet, Yeniden Doğuş Çekirdeği ve Prototip Ufuk dahil) ve Rastgele düşüşlerle (Sepirot Yakalama: Solmuş Miras gibi) elde edildiğinde dönüşüm gerçekleşmez.\n\nBu Uyanış [Karakter Etkinliği Uyanışı] kategorisine aittir:\nAcıma sayacı tüm [Karakter Etkinliği Uyanışları] arasında aktarılır ve diğer Uyanış türlerinden ayrı bir sayaç olarak korunur.\n\n"
@@ -10251,33 +10479,6 @@ local Text_Summon = readonly({
   Summon_77964_Title = {
     Text = "Sacred Absolution"
   },
-  Summon_78006_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma'da SR seviyesi veya üzeri Kader Çarkı garantili"
-  },
-  Summon_78006_LongDesc1 = {
-    Text = "[<SummonBlue:Önerilen Çeviri>] Sınırlı süreli KÇ Etkinliği Uyanışı artık mevcut. Etkinlik süresince Koruyucular, sınırlı süreli etkinlik oran artışlı Kader Çarkı <SummonBlue:Tulu: Egemenlik İmza Silahı> için Uyandırma yapabilir.\n·Etkinlik süresince, sınırlı SSR Kader Çarkı <SummonBlue:Tulu: Egemenlik İmza Silahı> elde etme Uyanış Olasılığı artırılacaktır.\n·Bu sınırlı süreli etkinlik Uyanışında, oran artışı ve garanti dışında tüm Uyandırıcılar ve Kader Çarkları temel Olasılığı kullanır. Ayrıntılar için lütfen detaylı kurallara bakın.\n·Günlük Önerilen Uyanış: Bu sınırlı süreli etkinlik Uyanışı süresince Koruyucular, günde bir kez 60 Gümüş Özsu karşılığında indirimli Uyanış gerçekleştirebilir ve ek olarak 60 Gümüş bonus kazanabilir.\n\n<Title:[Denge Ayarlamaları]>\n·Oynanışın benzersiz doğası gereği, eğlence ve adaleti sağlamak amacıyla Uyandırıcılar ve Kader Çarkları üzerinde zayıflatma veya güçlendirme dahil denge ayarlamaları yapılabilir.\n·Zayıflatma yapıldığında, sınırlı süreli bir Sıfırlama işlevi etkinleştirilecek ve Koruyuculara Uyandırıcı ile Kader Çarkı ilerleme veya Uyanış sürecine yatırılan kaynakları yeniden dağıtma fırsatı verilecektir.\n·Lütfen kaynak yatırmadan önce bunu anladığınızdan ve kabul ettiğinizden emin olun.\n\n"
-  },
-  Summon_78006_LongDesc2 = {
-    Text = "<Title:[SSR Eşyalar]>\n[<SummonBlue:Önerilen Çeviri>] süreli Kader Çarkı Etkinlik Uyanışı'nda, SSR eşya elde etmenin temel Olasılığı %3,03 olup, konsolide Olasılık(acıma dahil) %5,02'dir. Elde edilen tüm SSR eşyalar Kader Çarkı'dır. Acıma sistemi aracılığıyla en fazla 30 Uyanış içinde bir SSR Kader Çarkı garanti edilir.\n·Uyanış yoluyla bir SSR Kader Çarkı elde edildiğinde, bunun mevcut oran artırılmış SSR Kader Çarkı <SummonBlue:Tulu: Egemenlik'in İmza Silahı> olma Olasılığı %50,00'dir.\n·Elde edilen son SSR Kader Çarkı mevcut oran artırılmış Kader Çarkı değilse, Uyanış yoluyla elde edilen bir sonraki SSR Kader Çarkı'nın mevcut oran artırılmış Kader Çarkı olması garanti edilir.\n\n<Title:[SR Eşyalar]>\n[<SummonBlue:Önerilen Çeviri>] Kader Çarkı Etkinlik Uyanışı'nda, SR eşya Uyandırma temel Olasılığı %15,85 olup, konsolide Olasılık(acıma dahil) %25,00'tir. Bu Uyanış'taki tüm SR eşyalar Kader Çarkı'dır.\n·Acıma sistemi aracılığıyla en fazla 5 Uyanış içinde SR veya daha yüksek bir eşya garanti edilir. Acıma yoluyla SR eşya elde etme Olasılığı %96,97 ve SSR eşya elde etme Olasılığı %3,03'tür.\n\n<Title:[Özel Notlar]>\n·Uyanış yoluyla bir SSR Kader Çarkı elde edildiğinde, yan ürün olarak 50 Kök Tortusu da elde edilir; bir SR Kader Çarkı elde edildiğinde, yan ürün olarak 5 Kök Tortusu elde edilir; bir R Kader Çarkı elde edildiğinde, yan ürün olarak 1 Kök Tortusu elde edilir.\n·Kullanılan yöntemden bağımsız olarak(Uyanış, mağaza takası, sistem hediyeleri vb. dahil ancak bunlarla sınırlı olmamak üzere), aynı SSR Kader Çarkı'nı 2. ile 16. kez arasında elde etmek, otomatik olarak Yığılma Seviyesini artırır ve her seferinde [Kök Tortusu] ×50 verir; 17. kez ve sonrasında, [Kader Geri Sarma Parçası] × 1, [Kök Tortusu] × 50, [Altın Gül] × 20000'e dönüştürülür. Sınırlı SSR Kader Çarkları [Kader Geri Sarma Parçası] × 2, [Kök Tortusu] × 50, [Altın Gül] × 20000'e dönüştürülür. Ancak, seçim yöntemleri(Rotasyon Kitabı, Kader Geri Sarma Çekirdeği vb. dahil) veya rastgele yöntemler(Zamanda Donmuş Kader·Solmuş Miras vb. dahil) aracılığıyla Kader Çarkı elde edildiğinde, Kök Tortusu dönüştürülmez.\n·Bu Uyanış [Kader Çarkı Etkinlik Uyanışı] kategorisine aittir. Acıma sayıları tüm [Kader Çarkı Etkinlik Uyanışı] afişlerinde paylaşılır ve diğer Uyanış türlerinin acıma sayılarından bağımsız olarak takip edilir.\n"
-  },
-  Summon_78006_Name = {
-    Text = "Kader Çarkı Etkinlik Uyanışı"
-  },
-  Summon_78006_ProbabilityUpDesc = {
-    Text = "<SummonBlue:\"Tulu: Tanrı Kral WoD\"> Şans Artışı Afişi!"
-  },
-  Summon_78006_RateListTextR = {
-    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
-  },
-  Summon_78006_RateListTextSR = {
-    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
-  },
-  Summon_78006_RateListTextSSR = {
-    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
-  },
-  Summon_78006_Title = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
   Summon_78009_Desc = {
     Text = "Her <SummonPurple:5> Uyanışta SR veya üzeri WoD garantili."
   },
@@ -10306,7 +10507,7 @@ local Text_Summon = readonly({
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
   Summon_78013_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78013_LongDesc1 = {
     Text = "<SummonOrange:Yenilmez> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Dayanılmaz Özgürlük> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -10331,7 +10532,7 @@ local Text_Summon = readonly({
   },
   Summon_78013_Title = {Text = "Yenilmez"},
   Summon_78014_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78014_LongDesc1 = {
     Text = "[<SummonOrange:Gaze of Sedition>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Vain Regrets> için düşme oranı artar.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, kaynak iadesi sağlayan Sınırlı Süreli Sıfırlama etkinliği açılır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizi unutmayın.\n"
@@ -10358,7 +10559,7 @@ local Text_Summon = readonly({
     Text = "Başkaldırının Bakışı"
   },
   Summon_78015_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78015_LongDesc1 = {
     Text = "<SummonOrange:Kefaret Yolu> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Bükülmüş Şövalye Baladı> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -10385,7 +10586,7 @@ local Text_Summon = readonly({
     Text = "Path of Atonement"
   },
   Summon_78016_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78016_LongDesc1 = {
     Text = "[<SummonOrange:Forsaken Isle>] Sınırlı Kader Çarkı Etkinliği Uyanış Ⅰ alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Uzak Cennet> için düşme oranı artar.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyandıranlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -10437,7 +10638,7 @@ local Text_Summon = readonly({
   },
   Summon_78017_Title = {Text = "Ebedi Ağ"},
   Summon_78018_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78018_LongDesc1 = {
     Text = "<SummonOrange:From Fomalhaut> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Amber-Tinted Death> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -10464,7 +10665,7 @@ local Text_Summon = readonly({
     Text = "Fomalhaut'tan"
   },
   Summon_78019_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78019_LongDesc1 = {
     Text = "<SummonOrange:Ruh Aşındıran Yemin> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Huzur Öpücüğü> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -10491,7 +10692,7 @@ local Text_Summon = readonly({
     Text = "Ruh Aşındıran Yemin"
   },
   Summon_78020_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78020_LongDesc1 = {
     Text = "<SummonOrange:Uçuruma Bağlı Cenin> Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Karanlıktaki Huzur> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, Sınırlı Süreli Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu göz önünde bulundurun."
@@ -10518,7 +10719,7 @@ local Text_Summon = readonly({
     Text = "Uçuruma Bağlı Cenin"
   },
   Summon_78021_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78021_LongDesc1 = {
     Text = "<SummonOrange:Delirious Duality> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Paradoxical Realism> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu onaylayın."
@@ -10575,7 +10776,7 @@ local Text_Summon = readonly({
     Text = "Kendim Olarak"
   },
   Summon_78023_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78023_LongDesc1 = {
     Text = "<SummonOrange:Derin Deniz Feneri> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Kutsal Ateşin Rehberi> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -10602,7 +10803,7 @@ local Text_Summon = readonly({
     Text = "Derin Deniz Feneri"
   },
   Summon_78024_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78024_LongDesc1 = {
     Text = "<SummonOrange:Acı Dolu Anımsama> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Örtülü Acı> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -10629,7 +10830,7 @@ local Text_Summon = readonly({
     Text = "Acı Dolu Anımsama"
   },
   Summon_78811_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78811_LongDesc1 = {
     Text = "<SummonOrange:Boşluk Yansıması> Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR KÇ <SummonOrange:Unutuşun Kuklaları> için düşme oranı artırılır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul edin."
@@ -10716,7 +10917,7 @@ local Text_Summon = readonly({
     Text = "Mutlak Peygamber"
   },
   Summon_78825_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78825_LongDesc1 = {
     Text = "[<SummonOrange:Symbiotic Illusion>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Aberrant Devour> için düşme oranı artar.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, kaynak iadesi sağlayan Sınırlı Süreli Sıfırlama etkinliği düzenlenir.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinizi onaylayın.\n"
@@ -10743,7 +10944,7 @@ local Text_Summon = readonly({
     Text = "Simbiyotik Serap"
   },
   Summon_78826_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_78826_LongDesc1 = {
     Text = "[<SummonOrange:Sanguine Downpour>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince, SSR Kader Çarkı <SummonOrange:\"Kızıla Batış\"> için düşme oranı artar.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"Kızıla Batış\">, ilk Oran Artışı’ndan 3–9 ay sonra Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na dâhil olacaktır.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bak.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları, Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinden emin ol.\n"
@@ -10980,7 +11181,7 @@ local Text_Summon = readonly({
     Text = "Kadim Çağrı"
   },
   Summon_94429_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_94429_LongDesc1 = {
     Text = "[<SummonOrange:Sealed Dawn>] Sınırlı Kader Çarkı Etkinliği Uyanışı Alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:\"Doomsday Rampage\"> için düşme oranı artar.\nEtkinlik sona erdikten sonra da sınırlı SSR Kader Çarkı <SummonOrange:\"Doomsday Rampage\">, ilk Oran Artışı’ndan 3-9 ay sonra Sınırlı Kader Çarkı Uyanışlarında yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na dâhil olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlenceli ve adil bir deneyim sağlamak için Uyananlar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinizi onaylayın.\n\n"
@@ -11005,63 +11206,6 @@ local Text_Summon = readonly({
   },
   Summon_94429_Title = {
     Text = "Mühürlü\"Şafak\""
-  },
-  Summon_94430_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
-  },
-  Summon_94430_LongDesc1 = {
-    Text = "[<SummonOrange:Geçici Metin>] Sınırlı Karakter Etkinlik Uyanışı başladı. Etkinlik süresince Koruyucular, sınırlı etkinlik UP karakteri <SummonOrange:Köken Ogier>'ı uyandırabilir.\n·Etkinlik süresince, sınırlı SSR Uyandırıcı <SummonOrange:Köken Ogier>'ın uyandırma elde etme olasılığı artırılacaktır.\n·Bu sınırlı etkinlik uyandırmasında, olasılık artışı ve garanti gibi özel kurallar tetiklenmediği sürece tüm Uyandırıcılar veya Kader Çarkları temel olasılık kullanır; ayrıntılar için kural açıklamasına bakınız.\n·Günlük Önerilen Uyandırma: Bu sınırlı etkinlik uyandırmasında Koruyucular her gün 60 Gümüş Özsu indirimli fiyatıyla bir kez uyandırabilir ve ek olarak 60 Gümüş kazanır.\n\n<Title:[Denge Ayarlaması]>\n·Oyunun özel yapısı nedeniyle, oyun eğlencesini ve adilliğini sağlamak amacıyla oyun, Uyandırıcılar ve Kader Çarklarındaki Etkileri zayıflatma veya güçlendirme şeklinde denge ayarlamaları yapabilir.\n·Zayıflatma gerçekleştiğinde, oyun Uyandırıcıların ve Kader Çarklarının geliştirilmesi veya uyandırılması için kaynakların yeniden dağıtılmasına olanak tanıyan sınırlı süreli Sıfırlama özelliğini açacaktır.\n·Lütfen bunu bilerek ve kabul ederek kaynak yatırımı yapınız."
-  },
-  Summon_94430_LongDesc2 = {
-    Text = "<Title:[SSR Eşyalar]>\n[<SummonOrange:Geçici Metin>] sınırlı Karakter Etkinlik Uyanışı'nda SSR eşya elde etmenin temel olasılığı %3,03, kapsamlı olasılık (garanti dahil) ise %5,02'dir. Elde edilen SSR eşyaların tamamı Uyandırıcıdır; en fazla 30 uyandırmada garanti ile SSR Uyandırıcı elde edilir.\n·Uyandırma yoluyla SSR Uyandırıcı elde edildiğinde, %33,33 olasılıkla bu dönemin UP SSR Uyandırıcısı <SummonOrange:Köken Ogier> olur.\n·Üst üste 2 uyandırmada elde edilen SSR Uyandırıcı bu dönemin olasılık artışı karakteri değilse, bir sonraki uyandırmada elde edilecek SSR karakter kesinlikle bu dönemin olasılık artışı karakteri olur.{s1}\n·Şu anda üst üste {s2} kez bu dönemin UP karakteri olmayan karakter elde edildi.{s3}\n\n<Title:[SR Eşyalar]>\n[<SummonOrange:Geçici Metin>] Karakter Etkinlik Uyanışı'nda SR eşya elde etmenin temel olasılığı %15,85, kapsamlı olasılık (garanti dahil) ise %25,00'dir. Bu uyandırmadaki SR eşyaların tamamı Kader Çarkıdır.\n·En fazla 5 uyandırmada garanti ile SR veya üzeri eşya elde edilir; garanti ile SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı ise %3,03'tür.\n\n<Title:[Özel Açıklama]>\n·Uyandırma ile SR Kader Çarkı elde edildiğinde, yan ürün olarak aynı anda 5 adet Kök Tortusu kazanılır; R Kader Çarkı elde edildiğinde ise yan ürün olarak 1 adet Kök Tortusu kazanılır.\n·Herhangi bir yöntemle (uyandırma, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmamak üzere) aynı SSR Uyandırıcıyı 2. ile 16. kez elde ettiğinizde, her seferinde 1 adet ilgili Uyandırıcının Parçası ve 50 adet Kök Tortusu'na dönüştürülür; 17. kez ve sonrasında elde edildiğinde, sınırlı olmayan SSR Uyandırıcılar \"Ruh Geri Sarma Parçası\" × 1 ve \"Kök Tortusu\" × 150'ye, sınırlı SSR Uyandırıcılar ise \"Ruh Geri Sarma Parçası\" × 2 ve \"Kök Tortusu\" × 250'ye dönüştürülür. Ancak seçmeli yöntemlerle (İlk Cennet, Ruh Geri Sarma Çekirdeği, Prototip Ufuk vb. dahil) ve rastgele yöntemlerle (Sepirot Ele Geçirme·Solmuş Miras vb. dahil) Uyandırıcı veya fazla Uyandırıcı Parçası elde edildiğinde Kök Tortusu'na dönüştürülmez.\n·Bu uyandırma [Karakter Etkinlik Uyanışı] kapsamındadır; herhangi bir [Karakter Etkinlik Uyanışı]'nda garanti uyandırma sayısı birlikte birikir ve diğer uyandırma türlerinin garanti uyandırma sayısından bağımsız olarak hesaplanır."
-  },
-  Summon_94430_Name = {
-    Text = "Karakter Etkinliği Uyanışı"
-  },
-  Summon_94430_ProbabilityUpDesc = {
-    Text = "<SummonOrange:\"Köken Ogier\"> Oran Artışı Afişi!"
-  },
-  Summon_94430_RateListTextR = {
-    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
-  },
-  Summon_94430_RateListTextSR = {
-    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
-  },
-  Summon_94430_RateListTextSSR = {
-    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
-  },
-  Summon_94430_ShortDesc = {
-    Text = "<SummonOrange:Kaos> Diyarından Uyandıranlar Garantili!"
-  },
-  Summon_94430_Title = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Summon_94432_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
-  },
-  Summon_94432_LongDesc1 = {
-    Text = "[<SummonOrange:Önerilen Çeviri>] Sınırlı süreli Kader Çarkı Etkinlik Uyanışı artık mevcut. Etkinlik süresince Koruyucular, sınırlı süreli oran artışlı Kader Çarkı <SummonOrange:Köken Ogier Özel Silahını> Uyandırabilir.\n: Etkinlik süresince, sınırlı SSR Kader Çarkı <SummonOrange:Köken Ogier Özel Silahının> Uyandırma oranı artırılacaktır.\n: Bu sınırlı süreli Etkinlik Uyanışında, oran artışları ve garantiler gibi özel kurallar dışında, tüm Uyandırıcılar veya Kader Çarkları temel oranları kullanır. Ayrıntılar için lütfen kural açıklamasına bakın.\n: Günlük Önerilen Uyandırma: Bu sınırlı süreli Etkinlik Uyanışı süresince, Koruyucular günde bir kez 60 Gümüş Özsu indirimli maliyetle Uyandırma yapabilir ve ek olarak 60 Gümüş alacaktır.\n\n<Title:[Denge Ayarlamaları]>\n: Oynanışın benzersiz doğası gereği, adaleti sağlamak ve keyifli bir deneyimi sürdürmek amacıyla Uyandırıcıların veya Kader Çarklarının Etkilerini güçlendirmek ya da zayıflatmak için denge ayarlamaları yapılabilir.\n: Bir zayıflatma gerçekleştiğinde, Uyandırıcılara veya Kader Çarklarına gelişim ya da Uyandırma kaynaklarını yeniden tahsis etme fırsatı vermek için sınırlı süreli bir geri alma özelliği etkinleştirilecektir.\n: Kaynak yatırmadan önce lütfen bunu anladığınızdan ve kabul ettiğinizden emin olun"
-  },
-  Summon_94432_LongDesc2 = {
-    Text = "<Title:[SSR Eşyalar]>\n[<SummonOrange:Geçici Metin>]Süreli Kader Çarkı Etkinlik Uyanışı'nda SSR eşya elde etmenin temel olasılığı %3,03, bileşik olasılığı(garanti dahil) %5,02'dir. Elde edilen tüm SSR eşyalar Kader Çarkı'dır ve en fazla 30 uyanışta garanti ile SSR Kader Çarkı elde edilmesi kesindir.\n·Uyanış yoluyla SSR Kader Çarkı elde edildiğinde, bu dönemin UP SSR Kader Çarkı <SummonOrange:Köken Ogier Özel Silahı> olma olasılığı %50,00'dir.\n·Son uyanışta elde edilen SSR Kader Çarkı bu dönemin olasılığı artırılmış Kader Çarkı değilse, bir sonraki uyanışta elde edilen SSR Kader Çarkı kesinlikle bu dönemin olasılığı artırılmış Kader Çarkı olacaktır.\n\n<Title:[SR Eşyalar]>\n[<SummonOrange:Geçici Metin>]Kader Çarkı Etkinlik Uyanışı'nda SR eşya uyanışının temel olasılığı %15,85, bileşik olasılığı(garanti dahil) %25,00'tir. Bu uyanıştaki tüm SR eşyalar Kader Çarkı'dır.\n·En fazla 5 uyanışta garanti ile SR veya üzeri eşya elde edilmesi kesindir; garanti ile SR eşya elde etme olasılığı %96,97, SSR eşya elde etme olasılığı %3,03'tür.\n\n<Title:[Özel Açıklama]>\n·Uyanış yoluyla SSR Kader Çarkı elde edildiğinde, yan ürün olarak aynı anda 50 adet Köken Tortusı elde edilir; SR Kader Çarkı elde edildiğinde 5 adet Köken Tortusı; R Kader Çarkı elde edildiğinde 1 adet Köken Tortusı elde edilir.\n·Herhangi bir yolla(uyanış, mağaza değişimi, sistem hediyesi vb. dahil ancak bunlarla sınırlı olmamak üzere) aynı SSR Kader Çarkı 2.~16. kez elde edildiğinde, her seferinde otomatik olarak üst üste binme seviyesi yükseltilir ve [Köken Tortusı]×50 elde edilir; 17. kez ve sonrasında elde edildiğinde, [Kader Geri Dönüş Parçası]× 1, [Köken Tortusı]× 50, [Gül Altın Kuponu]× 20000'e dönüştürülür; sınırlı SSR Kader Çarkı ise [Kader Geri Dönüş Parçası]× 2, [Köken Tortusı]× 50, [Gül Altın Kuponu]× 20000'e dönüştürülür. Ancak seçim yoluyla(Dönüşüm Kitabı, Kader Geri Dönüş Çekirdeği vb. dahil) ve rastgele yolla(Kader Sabitleme·Unutuş Bölümü vb. dahil) Kader Çarkı elde edildiğinde, Köken Tortusı dönüşümü gerçekleşmez.\n·Bu uyanış [Kader Çarkı Etkinlik Uyanışı] kategorisindedir; herhangi bir [Kader Çarkı Etkinlik Uyanışı]'nda garanti uyanış sayısı birlikte biriktirilir ve diğer uyanış türlerinin garanti uyanış sayısından bağımsız olarak hesaplanır.\n"
-  },
-  Summon_94432_Name = {
-    Text = "Kader Çarkı Etkinlik Uyanışı"
-  },
-  Summon_94432_ProbabilityUpDesc = {
-    Text = "<SummonOrange:\"Köken: Ogier'e Özel Silah\"> Oran Artışı Afişi!"
-  },
-  Summon_94432_RateListTextR = {
-    Text = "R Eşya Temel Düşme Oranı: %81,12<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %69,98)</color>"
-  },
-  Summon_94432_RateListTextSR = {
-    Text = "SR Eşya Temel Düşme Oranı: %15,85<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %25,00)</color>"
-  },
-  Summon_94432_RateListTextSSR = {
-    Text = "SSR Eşya Temel Düşme Oranı: %3,03<color=#A3A6AB> (Garantili Kapsamlı Düşme Oranı: %5,02)</color>"
-  },
-  Summon_94432_Title = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
   Summon_94433_Desc = {
     Text = "Her <SummonOrange:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
@@ -11181,7 +11325,7 @@ local Text_Summon = readonly({
     Text = "Dikenlerin Hanımefendisi"
   },
   Summon_97301_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_97301_LongDesc1 = {
     Text = "[<SummonOrange:Lex Ontis>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR KÇ <SummonOrange:Merciful Nurturing> için düşme oranı artar.\nEtkinlikten sonra SSR Kader Çarkı <SummonOrange:Merciful Nurturing>, ilk Oran Artışı'ndan 3-9 ay sonra sınırlı süreli Kader Çarkı etkinliklerinde yeniden görünecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Kader Çarkı'nın kalıcı bir parçası olacaktır.\nÖzel kurallar (örneğin oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in benzersiz oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyananlar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -11206,7 +11350,7 @@ local Text_Summon = readonly({
   },
   Summon_97301_Title = {Text = "Lex Ontis"},
   Summon_97302_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_97302_LongDesc1 = {
     Text = "[<SummonOrange:Celestial Decree>] Sınırlı Kader Çarkı Etkinliği Uyanışı erişime açıldı!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:Dindarın Gücü> için düşme oranı artar.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:Dindarın Gücü>, ilk Oran Artışı’ndan 3–9 ay sonra da Sınırlı KÇ Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na girecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in benzersiz oynanışı nedeniyle, Uyananlar veya Kader Çarkları, eğlence ve adaleti sağlamak için denge ayarlamaları yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine izin verir.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -11233,7 +11377,7 @@ local Text_Summon = readonly({
     Text = "İlahi Ferman"
   },
   Summon_97303_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_97303_LongDesc1 = {
     Text = "[<SummonBlue:Abyssal Descent>] Sınırlı Karakter Etkinliği Uyanışı Alınabilir! Etkinlik süresince Muhafızlar, sınırlı süreli Oran Artışı karakteri <SummonBlue:Miryam>'ı çağırabilir.\nEtkinlik boyunca, sınırlı SSR Uyanışçı <SummonBlue:Miryam> için çağırma oranı artırılacaktır.\nEtkinlikten sonra, sınırlı SSR Uyanışçı <SummonBlue:Miryam>, ilk Oran Artışından 3 ila 9 ay sonra sınırlı süreli karakter etkinliği çağırmalarında yeniden görünecek ve yaklaşık bir yıl sonra [Realm Study] Kalıcı karakter çağırmasına eklenecektir.\nBu sınırlı süreli etkinlik çağırmasında, artırılmış oranlar ve garantiler gibi özel kurallar haricinde tüm Uyanışçılar ve Kader Çarkları temel oranları kullanır. Ayrıntılar için kurallara bakın.\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu kabul ettiğinizden emin olun.\n\n"
@@ -11263,7 +11407,7 @@ local Text_Summon = readonly({
     Text = "Uçurum İnişi"
   },
   Summon_97304_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_97304_LongDesc1 = {
     Text = "[<SummonOrange:Opulent Fervor>] Sınırlı Kader Çarkı Etkinliği Uyanışı erişime açıldı!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:Kraliçenin Fermanı> için düşme oranı artar.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:Kraliçenin Fermanı>, ilk Oran Artışı’ndan 3–9 ay sonra da Sınırlı KÇ Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na girecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in benzersiz oynanışı nedeniyle, Uyananlar veya Kader Çarkları, eğlence ve adaleti sağlamak için denge ayarlamaları yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine izin verir.\nLütfen kaynak yatırımı yapmadan önce bunu kabul edin.\n\n"
@@ -11440,7 +11584,7 @@ local Text_Summon = readonly({
     Text = "Kadim Çağrı"
   },
   Summon_98325_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_98325_LongDesc1 = {
     Text = "[<SummonOrange:Profane Anthem>] Sınırlı Kader Çarkı Uyandırma Etkinliği alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:\"Ebedi Ağıt\"> için düşme oranı artırılır.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"Ebedi Ağıt\"> ilk Oran Artışı'ndan 3-9 ay sonra Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı'na eklenecektir.\nÖzel kurallar (ör. oran artışları, garantiler) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar'a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens'in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyandırıcılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine imkân tanır.\nLütfen kaynak yatırmadan önce bunu kabul edin.\n\n"
@@ -11467,7 +11611,7 @@ local Text_Summon = readonly({
     Text = "Küfür Marşı"
   },
   Summon_98326_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_98326_LongDesc1 = {
     Text = "[<SummonOrange:Beacon of the Deep>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:Flamebound Navigator> için düşme oranı artar.\nÖzel kurallar (oran artışları, garantiler vb.) dışında, tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Uyanış başına 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları denge ayarlamalarıyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesi sağlar.\nLütfen kaynak yatırmadan önce bunu kabul ettiğinizi onaylayın.\n"
@@ -11554,7 +11698,7 @@ local Text_Summon = readonly({
     Text = "Binbir Ezginin Senfonisi"
   },
   Summon_98330_Desc = {
-    Text = "Her <SummonOrange:5> Uyandırma’da, SR veya üzeri Kader Çarkı garantili"
+    Text = "Her <SummonOrange:5> Uyandırmada SR veya daha yüksek WoD garantili."
   },
   Summon_98330_LongDesc1 = {
     Text = "[<SummonOrange:Last Petal Falls>] Sınırlı Kader Çarkı Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Kader Çarkı <SummonOrange:\"The Last Verse\"> artırılmış düşme oranına sahiptir.\nEtkinlik sona erdikten sonra, sınırlı SSR Kader Çarkı <SummonOrange:\"The Last Verse\"> ilk Oran Artışı’ndan 3–9 ay sonra Sınırlı Kader Çarkı Uyanışlarında görünmeye devam edecek ve yaklaşık bir yıl sonra [Wheels of Rotation] Standart Kader Çarkı Uyanışı’na eklenecektir.\nOran artışları, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\nGünlük İndirim: Her Uyanış için 60 Gümüş Çekirdek Özü (+60 Gümüş bonus).\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"
@@ -11581,7 +11725,7 @@ local Text_Summon = readonly({
     Text = "Son Taç Yaprağı Düşer"
   },
   Summon_98443_Desc = {
-    Text = "Her <SummonBlue:5> Uyandırma, SR veya üzeri garanti eder."
+    Text = "Her <SummonBlue:5> Uyandırma'da en az SR kalitede bir eşya garanti edilir."
   },
   Summon_98443_LongDesc1 = {
     Text = "[<SummonBlue:Ember Vanguard>] Sınırlı Karakter Etkinliği Uyanışı alınabilir!\nEtkinlik süresince SSR Uyanışçı <SummonBlue:Corposant> artırılmış düşme oranına sahiptir.\nOran artışları, garantiler gibi özel kurallar dışında tüm düşüşler temel olasılıkları kullanır. Ayrıntılar için Kurallar’a bakın.\n\n<Title:[Balance Adjustment]>\nMorimens’in kendine özgü oynanışı nedeniyle, eğlence ve adaleti sağlamak için Uyanışçılar veya Kader Çarkları Denge Ayarlaması yoluyla güçlendirilebilir ya da zayıflatılabilir.\nZayıflatılmaları hâlinde, sınırlı süreli bir Sıfırlama etkinliği kaynak iadesine olanak tanır.\nLütfen kaynak yatırımı yapmadan önce bunu dikkate alın.\n\n"

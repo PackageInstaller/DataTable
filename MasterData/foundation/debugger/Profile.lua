@@ -37,8 +37,7 @@ function M.dump(records)
     idx = idx + 6
     Logger.Warn(table.concat(print_tbl, "\n"))
   end
-  do return table.concat, ret end
-  return table.concat, ret, "\n", table.concat(print_tbl, "\n")
+  return table.concat(ret, "\n")
 end
 
 function M.dstop(count)

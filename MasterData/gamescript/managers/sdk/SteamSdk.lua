@@ -38,16 +38,14 @@ function SteamSdk:GetSteamName()
   if not self:IsInitialized() then
     return
   end
-  do return end
-  return CS.SteamSdkSupprt.GetPersonaName, self
+  return CS.SteamSdkSupprt.GetPersonaName()
 end
 
 function SteamSdk:GetSteamID()
   if not self:IsInitialized() then
     return
   end
-  do return end
-  return CS.SteamSdkSupprt.GetSteamID, self
+  return CS.SteamSdkSupprt.GetSteamID()
 end
 
 function SteamSdk:GetSteamWebTicket(co)
@@ -61,8 +59,7 @@ function SteamSdk:GetSteamWebTicket(co)
   CS.SteamSdkSupprt:GetSteamWebTicket()
   if co then
     self.waitingCo = co
-    do return end
-    return Coroutine.Yield, CS.SteamSdkSupprt
+    return Coroutine.Yield()
   end
 end
 

@@ -25,7 +25,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "界域精通 +12"
   },
   TrinketSuitEffect_18337_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: 队伍唯一>：战斗开始时，获得等同于装备者攻击力 12% 的力量。若当前界域为深海，效果改为“每回合开始时，有 (50+0.25*队伍界域精通)%的机会获得 1 层触腕集结，超过 100% 时可获得多层，概率在首领战中翻倍。"
+    Text = "<TeamUnique: 队伍唯一>：战斗开始时，装备者获得等同于自身攻击力 12% 的力量。若当前界域为「深海」，效果改为每回合开始时，有 (50 + 队伍界域精通 × 0.25)% 的概率获得 1 层触腕集结，超过 100% 时可获得多层，概率在首领战中翻倍。"
   },
   TrinketSuitEffect_18338_Name = {Text = "诅咒兔"},
   TrinketSuitEffect_18338_SuitEffectDesc_1 = {

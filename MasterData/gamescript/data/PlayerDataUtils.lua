@@ -72,41 +72,34 @@ function PlayerDataUtils.IsInAprileFool()
 end
 
 function PlayerDataUtils.GetAprileFoolReplaceItem()
-  do return DT.GetConstant, CommonDefine.AvatarReplacementItemIdKey end
-  return DT.GetConstant, CommonDefine.AvatarReplacementItemIdKey, 78731
+  return DT.GetConstant(CommonDefine.AvatarReplacementItemIdKey, 78731)
 end
 
 function PlayerDataUtils.GetAprileFoolReplaceMapAvatarRes()
-  do return DT.GetConstant, "HeadFoolsDay" end
-  return DT.GetConstant, "HeadFoolsDay", "MUnit/MUnit_02/Role/MUnit_Role_002/Texture/MScene_002_Role.png"
+  return DT.GetConstant("HeadFoolsDay", "MUnit/MUnit_02/Role/MUnit_Role_002/Texture/MScene_002_Role.png")
 end
 
 function PlayerDataUtils.GetRoleHeadImg()
   local avatarItemTid = DataCenter.playerData.DRole.icon
   if avatarItemTid and ItemDataUtils.IsAvatarItem(avatarItemTid) then
-    do return ItemDataUtils.GetAvatarIcon end
-    return ItemDataUtils.GetAvatarIcon, avatarItemTid
+    return ItemDataUtils.GetAvatarIcon(avatarItemTid)
   end
-  do return end
-  return GenderDataUtils.GetMainCharacterAvatarRes, avatarItemTid
+  return GenderDataUtils.GetMainCharacterAvatarRes()
 end
 
 function PlayerDataUtils.GetRoleHeadFrameImg()
   local frameItemTid = PlayerDataUtils.GetDRoleByField("avatarFrame")
-  do return ItemDataUtils.GetItemIcon end
-  return ItemDataUtils.GetItemIcon, frameItemTid
+  return ItemDataUtils.GetItemIcon(frameItemTid)
 end
 
 function PlayerDataUtils.GetExpBonusPercent()
   local expBonus = PlayerDataUtils.GetDRoleByField("expBonus") or 0
-  do return math.floor end
-  return math.floor, expBonus * 100
+  return math.floor(expBonus * 100)
 end
 
 function PlayerDataUtils.GetBonusExpNum(withoutBonusNum)
   local expBonus = PlayerDataUtils.GetDRoleByField("expBonus") or 0
-  do return math.ceil, withoutBonusNum * expBonus end
-  return math.ceil, withoutBonusNum * expBonus, 0
+  return math.ceil(withoutBonusNum * expBonus, 0)
 end
 
 function PlayerDataUtils.GetRoleData()
@@ -148,8 +141,7 @@ end
 
 function PlayerDataUtils.GetGenderName(gender)
   local genderId = PlayerDataUtils.GetGenderStr(gender)
-  do return LT.Text end
-  return LT.Text, DT.CommonID[genderId] and DT.CommonID[genderId].Desc or ""
+  return LT.Text(DT.CommonID[genderId] and DT.CommonID[genderId].Desc or "")
 end
 
 function PlayerDataUtils.IsMale()
@@ -238,8 +230,7 @@ end
 
 function PlayerDataUtils.GetBgCfgId()
   if ClientDataUtils.GetData(cd.ClientDataMainKey.AVG, "MainBgTid") then
-    do return ClientDataUtils.GetData, cd.ClientDataMainKey.AVG end
-    return ClientDataUtils.GetData, cd.ClientDataMainKey.AVG, "MainBgTid"
+    return ClientDataUtils.GetData(cd.ClientDataMainKey.AVG, "MainBgTid")
   end
   return DataCenter.playerData.DRole.mainInterfaceCG
 end
@@ -352,8 +343,7 @@ function PlayerDataUtils.GetAccountUpgradeExp(level)
 end
 
 function PlayerDataUtils.GetEnergy()
-  do return ItemDataUtils.GetItemNum end
-  return ItemDataUtils.GetItemNum, CommonDefine.CurrencyType.Energy
+  return ItemDataUtils.GetItemNum(CommonDefine.CurrencyType.Energy)
 end
 
 function PlayerDataUtils.GetLevel()
@@ -378,8 +368,7 @@ function PlayerDataUtils.GetEnergyNaturalRecoverLimit(level)
 end
 
 function PlayerDataUtils.GetMaxEnergyLimit()
-  do return DT.GetConstant end
-  return DT.GetConstant, "Energy_Max"
+  return DT.GetConstant("Energy_Max")
 end
 
 function PlayerDataUtils.GetEnergyRestoreNum(level)
@@ -421,15 +410,30 @@ function PlayerDataUtils.GetEnergyLeftBuyTimes()
   return maxBuyTimes - currBuyTimes
 end
 
-function PlayerDataUtils.GetCurrentBuyEnergyCost()
+function PlayerDataUtils.GetCurrentBuyEnergyCost(payCount)
   local currBuyTimes = PlayerDataUtils.GetEnergyBuyTimes() + 1
   local maxBuyTimes = PlayerDataUtils.GetEnergyMaxBuyTimes()
   local priceList = table.deepclone(DT.Constant.EnergyBuyPrice.Data)
   table.remove(priceList, 1)
   if currBuyTimes > maxBuyTimes then
-    return priceList[maxBuyTimes]
+    return priceList[maxBuyTimes], 0
   end
-  return priceList[currBuyTimes]
+  local targetTimes = payCount and math.min(currBuyTimes + payCount - 1, maxBuyTimes) or maxBuyTimes
+  local costSum = 0
+  local realPayCount = 0
+  local haveSum = ItemDataUtils.GetItemNum(CommonDefine.CurrencyType.SeniorMoney)
+  for i = currBuyTimes, targetTimes do
+    if haveSum >= costSum + priceList[i] then
+      costSum = costSum + priceList[i]
+      realPayCount = realPayCount + 1
+    else
+      break
+    end
+  end
+  if realPayCount <= 0 then
+    costSum = priceList[currBuyTimes]
+  end
+  return costSum, realPayCount
 end
 
 function PlayerDataUtils.ShowEnergyRestorePanel(_, _)
@@ -446,8 +450,7 @@ function PlayerDataUtils.GetEnergyRestoreLeftTime()
 end
 
 function PlayerDataUtils.GetMaxStoreEnergy()
-  do return tonumber, DT.GetConstant("Energy_Max") end
-  return tonumber, DT.GetConstant("Energy_Max")
+  return tonumber(DT.GetConstant("Energy_Max"))
 end
 
 function PlayerDataUtils.UpdateTicketData(svrData)
@@ -464,8 +467,7 @@ function PlayerDataUtils.GetMaxTicketRestoreNum()
 end
 
 function PlayerDataUtils.GetTicketNum()
-  do return ItemDataUtils.GetItemNum end
-  return ItemDataUtils.GetItemNum, CommonDefine.CurrencyType.Ticket
+  return ItemDataUtils.GetItemNum(CommonDefine.CurrencyType.Ticket)
 end
 
 function PlayerDataUtils.GetTicketBuyTimes()
@@ -605,8 +607,7 @@ function PlayerDataUtils.IsFeatureUnlock(tid, typeKey, is0Key)
     return data.show, data.unlock
   end
   if typeKey and typeKey > 0 and (is0Key or nil == is0Key) then
-    do return PlayerDataUtils.IsFeatureUnlock, tid end
-    return PlayerDataUtils.IsFeatureUnlock, tid, 0
+    return PlayerDataUtils.IsFeatureUnlock(tid, 0)
   end
   return true, true
 end
@@ -748,8 +749,7 @@ function PlayerDataUtils.IsBtnInUnlockQueue(btnName)
 end
 
 function PlayerDataUtils.PopBtnUnlockFx()
-  do return table.remove, DataCenter.playerData.mainBtnUnlockQueue end
-  return table.remove, DataCenter.playerData.mainBtnUnlockQueue, 1
+  return table.remove(DataCenter.playerData.mainBtnUnlockQueue, 1)
 end
 
 function PlayerDataUtils.OpenIllustrate(titleOrNil, content)
@@ -987,8 +987,7 @@ end
 
 function PlayerDataUtils.GetAvatarIcon()
   local avatarItemTid = DataCenter.playerData.DRole.icon
-  do return ItemDataUtils.GetAvatarIcon end
-  return ItemDataUtils.GetAvatarIcon, avatarItemTid
+  return ItemDataUtils.GetAvatarIcon(avatarItemTid)
 end
 
 function PlayerDataUtils.ReqOnRoleOpen()
@@ -1035,8 +1034,7 @@ function PlayerDataUtils.ReqOnSetAge(year, month, callback)
 end
 
 function PlayerDataUtils.ConcatAgeAuthentication(year, month)
-  do return string.format, "%s-%s", year end
-  return string.format, "%s-%s", year, month
+  return string.format("%s-%s", year, month)
 end
 
 function PlayerDataUtils.GetAgeAuthentication()

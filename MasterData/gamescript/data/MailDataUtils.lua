@@ -1,20 +1,10 @@
 local MailDataUtils = {}
 local MAIL_SURVEY_UID_BASE = "Survey_"
+local MAIL_LIST_PAGE_SIZE = 20
 MailDataUtils.TreasureRedState = {NotRed = 0, ShouldShowRed = 1}
 
 function MailDataUtils.Init()
   DataCenter.mailData.surveyMails = {}
-  DataCenter.mailData.hasAddMail = false
-  DataCenter.mailData.hasDelMail = false
-end
-
-function MailDataUtils.SetSyncStatus(hasAdd, hasDel)
-  if nil ~= hasAdd then
-    DataCenter.mailData.hasAddMail = hasAdd
-  end
-  if nil ~= hasDel then
-    DataCenter.mailData.hasDelMail = hasDel
-  end
 end
 
 function MailDataUtils.RemoveMailRed()
@@ -99,13 +89,11 @@ function MailDataUtils.CreateClientSurveyMail(survey)
     sender = LT.Text("QuestionnaireEmailSender"),
     collection = false,
     ts = survey.start_timestamp and math.floor(survey.start_timestamp / 1000),
-    endTime = survey.end_timestamp and math.floor(survey.end_timestamp / 1000),
+    end_time = survey.end_timestamp and math.floor(survey.end_timestamp / 1000),
     itemList = {},
     isClientSurvey = true
   }
-  if survey.end_timestamp and survey.start_timestamp then
-    mail.validTime = math.floor((survey.end_timestamp - survey.start_timestamp) / 1000)
-  end
+  mail.validTime = mail.end_time
   return mail
 end
 
@@ -124,6 +112,36 @@ function MailDataUtils.GetReadSurveyCache()
     return {}
   end
   return readSurveys
+end
+
+function MailDataUtils.GetMailConfig(tid)
+  if not tid then
+    return
+  end
+  return DT.Mail[tid]
+end
+
+function MailDataUtils.ParseMailPageData(svrData)
+  if not svrData then
+    return {}, true, nil
+  end
+  local list = svrData.mailList or svrData.list
+  if list then
+    return list, svrData.noMore == true, svrData.total
+  end
+  local total = svrData.total
+  local noMore
+  if svrData.noMore ~= nil then
+    noMore = svrData.noMore == true
+  else
+    noMore = #svrData < MAIL_LIST_PAGE_SIZE
+  end
+  return svrData, noMore, total
+end
+
+function MailDataUtils.ParseTreasureMailPageData(svrData)
+  local list, noMore = MailDataUtils.ParseMailPageData(svrData)
+  return list, noMore
 end
 
 return MailDataUtils

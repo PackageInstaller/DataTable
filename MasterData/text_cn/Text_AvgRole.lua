@@ -715,10 +715,12 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1243_RoleName = {Text = "士兵们"},
   AvgRole_1244_RoleName = {
-    Text = "血链·希洛"
+    Text = "「希洛」"
   },
   AvgRole_1244_Sign = {Text = "别烦我"},
-  AvgRole_1245_RoleName = {Text = "拉蒙娜"},
+  AvgRole_1245_RoleName = {
+    Text = "「拉蒙娜」"
+  },
   AvgRole_1245_Sign = {
     Text = "等待与你相见。"
   },
@@ -2719,7 +2721,9 @@ local Text_AvgRole = readonly({
   AvgRole_2069_RoleName = {
     Text = "波吕克斯"
   },
-  AvgRole_2100_RoleName = {Text = "墨菲"},
+  AvgRole_2100_RoleName = {
+    Text = "「墨菲」"
+  },
   AvgRole_2100_Sign = {
     Text = "如何买完所有限定款？"
   },
@@ -3253,52 +3257,63 @@ local Text_AvgRole = readonly({
   AvgRole_2419_RoleName = {
     Text = "卡斯托尔"
   },
-  AvgRole_2420_RoleName = {Text = "奥吉尔"},
-  AvgRole_2421_RoleName = {Text = "？？？"},
-  AvgRole_2422_RoleName = {
-    Text = "伪善的牧师"
+  AvgRole_2420_RoleName = {
+    Text = "「奥吉尔」"
+  },
+  AvgRole_2420_Sign = {
+    Text = "如有任务安排，请直接联络。"
+  },
+  AvgRole_2421_RoleName = {
+    Text = "「奥吉尔」"
+  },
+  AvgRole_2421_Tittle = {
+    Text = "你的骑士"
+  },
+  AvgRole_2422_RoleName = {Text = "？？？"},
+  AvgRole_2422_Tittle = {
+    Text = "你的骑士"
   },
   AvgRole_2423_RoleName = {
-    Text = "愚昧的村民"
+    Text = "伪善的牧师"
   },
   AvgRole_2424_RoleName = {
     Text = "愚昧的村民"
   },
   AvgRole_2425_RoleName = {
-    Text = "善良的修女"
+    Text = "愚昧的村民"
   },
   AvgRole_2426_RoleName = {
-    Text = "疯癫的庄园主"
+    Text = "愚昧的村民"
   },
   AvgRole_2427_RoleName = {
-    Text = "巡逻的卫兵"
+    Text = "善良的修女"
   },
   AvgRole_2428_RoleName = {
-    Text = "墓园的司事"
+    Text = "疯癫的庄园主"
   },
   AvgRole_2429_RoleName = {
-    Text = "濒死的卫兵"
+    Text = "巡逻的卫兵"
   },
   AvgRole_2430_RoleName = {
-    Text = "重病的领主"
+    Text = "墓园的司事"
   },
   AvgRole_2431_RoleName = {
-    Text = "淳朴的少女"
+    Text = "濒死的卫兵"
   },
   AvgRole_2432_RoleName = {
-    Text = "寡言的外科理发师"
+    Text = "重病的领主"
   },
   AvgRole_2433_RoleName = {
-    Text = "慌张的村民"
+    Text = "淳朴的少女"
   },
   AvgRole_2434_RoleName = {
-    Text = "惊恐的村民"
+    Text = "寡言的外科理发师"
   },
   AvgRole_2435_RoleName = {
-    Text = "负誓·奥吉尔"
+    Text = "慌张的村民"
   },
   AvgRole_2436_RoleName = {
-    Text = "愚昧的村民"
+    Text = "惊恐的村民"
   },
   AvgRole_2437_RoleName = {
     Text = "惊恐的铁匠"
@@ -3306,6 +3321,72 @@ local Text_AvgRole = readonly({
   AvgRole_2438_RoleName = {Text = "怪物"},
   AvgRole_2439_RoleName = {Text = "怪物"},
   AvgRole_2440_RoleName = {Text = "怪物"},
+  AvgRole_2441_RoleName = {
+    Text = "懒散的声音"
+  },
+  AvgRole_2442_RoleName = {
+    Text = "刻薄的声音"
+  },
+  AvgRole_2442_Tittle = {Text = "先知"},
+  AvgRole_2443_RoleName = {
+    Text = "审查会成员"
+  },
+  AvgRole_2444_RoleName = {Text = "@1大公"},
+  AvgRole_2445_RoleName = {
+    Text = "胆怯的孩童"
+  },
+  AvgRole_2446_RoleName = {
+    Text = "忧愁的男人"
+  },
+  AvgRole_2447_RoleName = {
+    Text = "愤怒的女人"
+  },
+  AvgRole_2448_RoleName = {
+    Text = "窃窃私语的人们"
+  },
+  AvgRole_2449_RoleName = {Text = "兹维尔"},
+  AvgRole_2450_RoleName = {Text = "塞缪"},
+  AvgRole_2451_RoleName = {
+    Text = "兹维尔和塞缪"
+  },
+  AvgRole_2452_RoleName = {Text = "侍女们"},
+  AvgRole_2453_RoleName = {Text = "？？？"},
+  AvgRole_2454_RoleName = {Text = "？？？"},
+  AvgRole_2455_RoleName = {Text = "？？？"},
+  AvgRole_2456_RoleName = {Text = "？？？"},
+  AvgRole_2457_RoleName = {
+    Text = "温柔的女声"
+  },
+  AvgRole_2458_RoleName = {
+    Text = "@2公爵夫人"
+  },
+  AvgRole_2459_RoleName = {Text = "？？？"},
+  AvgRole_2460_RoleName = {Text = "斥侯"},
+  AvgRole_2461_RoleName = {Text = "士官"},
+  AvgRole_2462_RoleName = {
+    Text = "咕噜咕噜"
+  },
+  AvgRole_2462_Tittle = {
+    Text = "普通活帽子"
+  },
+  AvgRole_2463_RoleName = {Text = "%player%"},
+  AvgRole_2463_Tittle = {Text = "先知"},
+  AvgRole_2464_RoleName = {Text = "薇薇安"},
+  AvgRole_2465_RoleName = {Text = "薇薇安"},
+  AvgRole_2465_Tittle = {
+    Text = "<Yellow:%player%>"
+  },
+  AvgRole_2466_RoleName = {Text = "？？？"},
+  AvgRole_2466_Sign = {
+    Text = "你的骑士"
+  },
+  AvgRole_2467_RoleName = {
+    Text = "忧虑的祖母"
+  },
+  AvgRole_2468_RoleName = {Text = "薇薇安"},
+  AvgRole_2468_Sign = {
+    Text = "入睡，勿扰。"
+  },
   AvgRole_7777001_RoleName = {Text = "墨菲"},
   AvgRole_8001_RoleName = {Text = "？？？"},
   AvgRole_8002_RoleName = {

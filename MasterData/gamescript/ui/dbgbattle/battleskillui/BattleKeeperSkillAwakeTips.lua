@@ -175,16 +175,13 @@ end
 
 function BattleKeeperSkillAwakeTips:_CheckKeeperSkillInCD()
   if bg.battleDataCenter:IsNewChaosSchool() then
-    do return bg.battleDataCenter.CheckChaosType2Skill2InCD end
-    return bg.battleDataCenter.CheckChaosType2Skill2InCD, bg.battleDataCenter
+    return bg.battleDataCenter:CheckChaosType2Skill2InCD()
   end
-  do return bg.battleDataCenter.CheckKeeperSkillInCD end
-  return bg.battleDataCenter.CheckKeeperSkillInCD, bg.battleDataCenter
+  return bg.battleDataCenter:CheckKeeperSkillInCD()
 end
 
 function BattleKeeperSkillAwakeTips:_CheckKeeperAwakeInCD()
-  do return bg.battleDataCenter.CheckKeeperAwakeInCD end
-  return bg.battleDataCenter.CheckKeeperAwakeInCD, bg.battleDataCenter
+  return bg.battleDataCenter:CheckKeeperAwakeInCD()
 end
 
 function BattleKeeperSkillAwakeTips:_CheckKeerperSkillEnergyEnough()
@@ -206,8 +203,7 @@ function BattleKeeperSkillAwakeTips:_CheckKeerperAwakeEnergyEnough()
 end
 
 function BattleKeeperSkillAwakeTips:_CheckNewChaosSkillInCD()
-  do return bg.battleDataCenter.CheckChaosType2SkillInCD end
-  return bg.battleDataCenter.CheckChaosType2SkillInCD, bg.battleDataCenter
+  return bg.battleDataCenter:CheckChaosType2SkillInCD()
 end
 
 function BattleKeeperSkillAwakeTips:_CheckNewChaosSkillEnergyEnough()

@@ -21,8 +21,7 @@ local colors = {
 local slog_fmt = "({+)([%w_]*)(}+)"
 
 local function color_seq(color)
-  do return sformat, "\027[%dm" end
-  return sformat, "\027[%dm", color
+  return sformat("\027[%dm", color)
 end
 
 local color_reset = color_seq(0)
@@ -67,23 +66,19 @@ local function get_structured_str(msg, values)
       end
       structured_keys[idx] = mid
       structured_keys[idx + 1] = nil
-      do return sformat, "%s%s:%s%s", left, mid, values[idx] end
-      return sformat, "%s%s:%s%s", left, mid, values[idx], right
+      return sformat("%s%s:%s%s", left, mid, values[idx], right)
     end
-    do return sformat, "%s%s%s", left, mid end
-    return sformat, "%s%s%s", left, mid, right, right
+    return sformat("%s%s%s", left, mid, right)
   end
   
-  do return sgsub, msg, slog_fmt end
-  return sgsub, msg, slog_fmt, fargs
+  return sgsub(msg, slog_fmt, fargs)
 end
 
 local m2s_tbl = {}
 
 local function msg_to_str(msg, values)
   if values then
-    do return get_structured_str, msg end
-    return get_structured_str, msg, values, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return get_structured_str(msg, values)
   end
   if "table" == type(msg) then
     local n = 0
@@ -91,8 +86,7 @@ local function msg_to_str(msg, values)
       n = n + 1
       m2s_tbl[n] = sformat("%s:%s", k, v)
     end
-    do return tconcat, m2s_tbl, ",", 1 end
-    return tconcat, m2s_tbl, ",", 1, n, nil, m2s_tbl, sformat("%s:%s", k, v), "%s:%s", k, v
+    return tconcat(m2s_tbl, ",", 1, n)
   end
   return msg
 end
@@ -110,8 +104,7 @@ local function format_time(timestamp)
     last_time_str = f
     last_time = sec
   end
-  do return sformat, "%s.%03d", f end
-  return sformat, "%s.%03d", f, ms
+  return sformat("%s.%03d", f, ms)
 end
 
 M.format_time = format_time
@@ -171,16 +164,14 @@ local function format_record(catalog, record)
   rec.group = record.group
   rec.node = record.node
   rec.time = format_time(record.timestamp)
-  do return json_encoder end
-  return json_encoder, rec, rec.args, values, values
+  return json_encoder(rec)
 end
 
 local F = {}
 
 function F.json(_, catalog, record)
   json_encoder = json_encoder or require("ejoysdk_lua.apm-sdk-lua.common.json_utils").encode
-  do return format_record, catalog end
-  return format_record, catalog, record
+  return format_record(catalog, record)
 end
 
 local tagbuf = {}
@@ -199,11 +190,9 @@ function F.text(_, _, record)
       tagbuf[n] = sformat("%s:%s", k, v)
     end
     local tagstr = tconcat(tagbuf, ",", 1, n)
-    do return sformat, "[%s %s *%s*]%s:[%s] %s", format_time(record.timestamp), desc.name, record.module, record.line, tagstr end
-    return sformat, "[%s %s *%s*]%s:[%s] %s", format_time(record.timestamp), desc.name, record.module, record.line, tagstr, msg, k, v
+    return sformat("[%s %s *%s*]%s:[%s] %s", format_time(record.timestamp), desc.name, record.module, record.line, tagstr, msg)
   end
-  do return sformat, "[%s %s *%s*]%s: %s", format_time(record.timestamp), desc.name, record.module, record.line end
-  return sformat, "[%s %s *%s*]%s: %s", format_time(record.timestamp), desc.name, record.module, record.line, msg, record.line, tagstr, msg, k, v
+  return sformat("[%s %s *%s*]%s: %s", format_time(record.timestamp), desc.name, record.module, record.line, msg)
 end
 
 local simple_tag_buf = {}
@@ -222,11 +211,9 @@ function F.simple_text(_, _, record)
       simple_tag_buf[n] = sformat("%s:%s", k, v)
     end
     local tagstr = tconcat(simple_tag_buf, ",", 1, n)
-    do return sformat, "%s:[%s] %s", record.line, tagstr end
-    return sformat, "%s:[%s] %s", record.line, tagstr, msg, simple_tag_buf, sformat("%s:%s", k, v), "%s:%s", k, v
+    return sformat("%s:[%s] %s", record.line, tagstr, msg)
   else
-    do return sformat, "%s: %s", record.line end
-    return sformat, "%s: %s", record.line, msg, record.line, tagstr, msg, simple_tag_buf, sformat("%s:%s", k, v), "%s:%s", k, v
+    return sformat("%s: %s", record.line, msg)
   end
 end
 
@@ -245,8 +232,7 @@ local function colorify(msg, _, record)
   if "" == color_beg then
     color_end = ""
   end
-  do return sformat, "%s%s%s", color_beg, msg end
-  return sformat, "%s%s%s", color_beg, msg, color_end
+  return sformat("%s%s%s", color_beg, msg, color_end)
 end
 
 function M.get_formatter(format, color)
@@ -255,8 +241,7 @@ function M.get_formatter(format, color)
   return function(catalog, record)
     local msg = logfmt(nil, catalog, record)
     if color then
-      do return colorify, msg, catalog end
-      return colorify, msg, catalog, record
+      return colorify(msg, catalog, record)
     else
       return msg
     end

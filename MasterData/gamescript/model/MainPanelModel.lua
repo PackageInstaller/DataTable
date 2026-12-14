@@ -7,6 +7,7 @@ local function createMainPanelModelState(ui)
   state.curAwakerVoiceEventName = ""
   state.hideHud = false
   state.btnGroupInTop = true
+  state.careerLevelRedRefreshFlag = 0
   return state
 end
 
@@ -40,6 +41,7 @@ local function createMainPanelModelViews(data)
     local redType = CommonDefine.RedDotType.Dot
     
     local function showFn()
+      local _ = data.careerLevelRedRefreshFlag
       local redValue
       if RedPointDataUtils.IsShowPVPRankReward() or RedPointDataUtils.IsPVPChallengeTaskReward() or RedPointDataUtils.IsPvpSeasonRotationTaskRewardAvailable() or RedPointDataUtils.IsShowCareerLevelReward(CareerLevelDefine.CareerLevelType.PvpPreBuilt) or RedPointDataUtils.IsShowCareerLevelReward(CareerLevelDefine.CareerLevelType.PvpDraft) then
         redValue = RedPointDataUtils.RedAttrType.Red
@@ -212,8 +214,7 @@ local function createMainPanelModelViews(data)
   end
   
   function views:GetPlayerATK()
-    do return end
-    return PlayerDataUtils.GetTotalFight
+    return PlayerDataUtils.GetTotalFight()
   end
   
   function views:GetExpFillAmount()
@@ -245,8 +246,7 @@ local function createMainPanelModelViews(data)
     if not data.showAwakerTid or 0 == data.showAwakerTid then
       return
     end
-    do return AwakerDataUtils.GetAwakerName end
-    return AwakerDataUtils.GetAwakerName, data.showAwakerTid
+    return AwakerDataUtils.GetAwakerName(data.showAwakerTid)
   end
   
   function views:GetAwakerTalk()
@@ -258,6 +258,10 @@ end
 
 local function createMainPanelModelActions(data)
   local actions = {}
+  
+  function actions:RefreshCareerLevelRed()
+    data.careerLevelRedRefreshFlag = data.careerLevelRedRefreshFlag + 1
+  end
   
   function actions:SetShowAwaker(awakerTid)
     if not awakerTid then

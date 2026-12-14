@@ -627,8 +627,7 @@ function M.current_state_info()
 end
 
 function M.current_connect_state()
-  do return end
-  return CSM.current_connect_state, nil
+  return CSM.current_connect_state()
 end
 
 function M.on_connect_error(err_type, err_code, _err_msg)

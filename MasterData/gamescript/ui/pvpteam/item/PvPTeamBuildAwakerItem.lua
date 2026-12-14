@@ -21,8 +21,7 @@ function PvPTeamBuildAwakerItem:OnBindExpandPart()
   end)
   binder:BindToImage(self.ui.Image_Name_Frame, function()
     if self.nameFrameIconFunc then
-      do return end
-      return self.nameFrameIconFunc, nil
+      return self.nameFrameIconFunc()
     end
   end)
 end

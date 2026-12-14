@@ -172,8 +172,7 @@ function MapEntity:GetIdxByPos(posX, posY)
   if posY < 0 or posY > height then
     Logger.Error(string.format("MapEntity.GetIdxByPos param Error posY = %s", posY))
   end
-  do return MapModel.Instance.GetIdxByPos, MapModel.Instance, posX end
-  return MapModel.Instance.GetIdxByPos, MapModel.Instance, posX, posY
+  return MapModel.Instance:GetIdxByPos(posX, posY)
 end
 
 function MapEntity:GetPosByIdx(idx)
@@ -198,8 +197,7 @@ function MapEntity:GetBgm()
     if table.contains(self.cfgData.DefaultMusic, self.mapBgmData[self.cfgData.ID].newBgm) then
       return self.mapBgmData[self.cfgData.ID].newBgm
     else
-      do return self.RandomBgm end
-      return self.RandomBgm, self, self.mapBgmData[self.cfgData.ID].newBgm, self.cfgData.ID, self.saveKey, self.mapBgmData, true
+      return self:RandomBgm()
     end
   end
   local randomBgm = self:RandomBgm()
@@ -273,18 +271,15 @@ function MapEntity:PlayAwakerVoice(voiceId)
 end
 
 function MapEntity:GetMapWidth()
-  do return MapModel.Instance.GetMapWidth end
-  return MapModel.Instance.GetMapWidth, MapModel.Instance
+  return MapModel.Instance:GetMapWidth()
 end
 
 function MapEntity:GetMapHeight()
-  do return MapModel.Instance.GetMapHeight end
-  return MapModel.Instance.GetMapHeight, MapModel.Instance
+  return MapModel.Instance:GetMapHeight()
 end
 
 function MapEntity:GetRolePos()
-  do return MapModel.Instance.GetRolePos end
-  return MapModel.Instance.GetRolePos, MapModel.Instance
+  return MapModel.Instance:GetRolePos()
 end
 
 function MapEntity:SetRolePos(x, y)
@@ -292,8 +287,7 @@ function MapEntity:SetRolePos(x, y)
 end
 
 function MapEntity:GetFieldOfView(y, level)
-  do return MapModel.Instance.GetFieldOfView, MapModel.Instance, y end
-  return MapModel.Instance.GetFieldOfView, MapModel.Instance, y, level
+  return MapModel.Instance:GetFieldOfView(y, level)
 end
 
 function MapEntity:GetMapId()
@@ -301,13 +295,11 @@ function MapEntity:GetMapId()
 end
 
 function MapEntity:GetGearData()
-  do return MapModel.Instance.GetGearData end
-  return MapModel.Instance.GetGearData, MapModel.Instance
+  return MapModel.Instance:GetGearData()
 end
 
 function MapEntity:GetGearDataByPos(x, y)
-  do return MapModel.Instance.GetGearDataByPos, MapModel.Instance, x end
-  return MapModel.Instance.GetGearDataByPos, MapModel.Instance, x, y
+  return MapModel.Instance:GetGearDataByPos(x, y)
 end
 
 function MapEntity:SetGearFinished(x, y)
@@ -315,18 +307,15 @@ function MapEntity:SetGearFinished(x, y)
 end
 
 function MapEntity:GetMistData()
-  do return MapModel.Instance.GetMistData end
-  return MapModel.Instance.GetMistData, MapModel.Instance
+  return MapModel.Instance:GetMistData()
 end
 
 function MapEntity:GetMaterialTid(posX, posY)
-  do return MapModel.Instance.GetMaterialTid, MapModel.Instance, posX end
-  return MapModel.Instance.GetMaterialTid, MapModel.Instance, posX, posY
+  return MapModel.Instance:GetMaterialTid(posX, posY)
 end
 
 function MapEntity:GetUnitGridPath(posX, posY)
-  do return MapModel.Instance.GetUnitGridPath, MapModel.Instance, posX end
-  return MapModel.Instance.GetUnitGridPath, MapModel.Instance, posX, posY
+  return MapModel.Instance:GetUnitGridPath(posX, posY)
 end
 
 local DefaultGridPath = "MUnit/MUnit_02/Grid/MUnit_Grid_M0001/MUnit_Grid_M0001.prefab"
@@ -395,7 +384,7 @@ function MapEntity:OnEnterMap()
     local touchMgr = self.touchMgr
     touchMgr:SetCanTouch(false)
     if self.isShow then
-      UIManager.Instance:CloseByUrl(Urls.WorldStageMainPanel)
+      WorldStageMainController.Instance:CloseWorldStageMainView()
       effectManager:PlayStageEnterAnim(function()
         UIManager.Instance:CloseByUrl(Urls.WorldStageOpeningAnim)
         roleMgr:SetRolePos(pos.x, pos.y)
@@ -409,10 +398,10 @@ function MapEntity:OnEnterMap()
         cameraMgr:InitDragCameraPos()
         netMgr:OnAfterEnter()
         effectManager:PlayOnEnter(pos.x, pos.y, self.roleFOV, role, startTime, interTime, function()
-          if not UIManager.Instance:GetWindow(Urls.WorldStageMainPanel) then
+          if not WorldStageMainController.Instance:IsWorldStageMainViewOpen() then
             WorldStageManager.Instance.OpenWorldstageMainPanel(self.stageData.groupId, self.stageData.stageId)
           end
-          UIManager.Instance:Reopen(Urls.WorldStageEnterPanel, function()
+          UIManager.Instance:Reopen(Urls.WorldStageEnterView, function()
           end)
           self._endAnimTimer = TimerManager.Instance:CreateTimer(0.1, 0, nil, function()
             guideManager:TriggerEnter()
@@ -591,13 +580,11 @@ function MapEntity:GetClickState()
 end
 
 function MapEntity:GetMoveGridTime()
-  do return DT.GetConstant, "GridMoveTime" end
-  return DT.GetConstant, "GridMoveTime", 0.5
+  return DT.GetConstant("GridMoveTime", 0.5)
 end
 
 function MapEntity:GetAllTerrain()
-  do return self.terrainMgr.GetAllTerrain end
-  return self.terrainMgr.GetAllTerrain, self.terrainMgr
+  return self.terrainMgr:GetAllTerrain()
 end
 
 function MapEntity:GetGridDist()
@@ -609,8 +596,7 @@ function MapEntity:GetMistOpenTime()
 end
 
 function MapEntity:GetGridUpTime()
-  do return DT.GetConstant, "GridUpDelay" end
-  return DT.GetConstant, "GridUpDelay", 0.5
+  return DT.GetConstant("GridUpDelay", 0.5)
 end
 
 function MapEntity:GetMistOpenSpeed()

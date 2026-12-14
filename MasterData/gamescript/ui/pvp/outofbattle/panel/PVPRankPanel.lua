@@ -411,8 +411,7 @@ end
 
 function PVPRankPanel:GetRankList()
   local rankType = self:_GetCurRankType()
-  do return RankModel.Instance.GetRankListData, RankModel.Instance, rankType end
-  return RankModel.Instance.GetRankListData, RankModel.Instance, rankType, self._curSeasonTid
+  return RankModel.Instance:GetRankListData(rankType, self._curSeasonTid)
 end
 
 function PVPRankPanel:_GetCurRankType()

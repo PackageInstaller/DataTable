@@ -17,8 +17,7 @@ function DBGTeamListAwakerItem:OnBind(binder)
     return self.model.teamType ~= CommonDefine.TeamType.Daily and LT.Textf("Team_AwakerLevel", self.model.level) or LT.Textf("Team_AwakerLevel", 1)
   end)
   binder:BindToImage(self.ui.Image_Awaker, function()
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, self.model.config.ID
+    return AwakerDataUtils.GetLittleIcon(self.model.config.ID)
   end)
   binder:BindToImage(self.ui.Image_Quality, function()
     return self.model.quality and DT.ItemQuality[self.model.quality].ItemQualityFrame or ""

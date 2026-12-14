@@ -71,6 +71,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_BATTLE_CREATE_FAILED_Desc = {
     Text = "Pembuatan pertempuran gagal"
   },
+  ErrCode_ERR_BATTLE_FINISH_Desc = {
+    Text = "Pertempuran telah berakhir"
+  },
   ErrCode_ERR_BP_BUYLEVEL_NOT_ENOUGH_Desc = {
     Text = "Koin yang dibutuhkan untuk membeli level tiket melewati tidak mencukupi"
   },
@@ -141,7 +144,7 @@ local Text_ErrCode = readonly({
     Text = "Misi alur cerita untuk tantangan dungeon tidak ditemukan"
   },
   ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc = {
-    Text = "Data level Terjunan Gaib sedang diperbarui, silakan coba lagi nanti."
+    Text = "Data Tingkat Terjunan gaib sedang diperbarui, silakan coba lagi nanti."
   },
   ErrCode_ERR_CHALLENGE_TASK_FINISH_Desc = {
     Text = "Tantangan misi telah selesai, hadiah tidak dapat diambil lagi."
@@ -395,6 +398,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_IN_COPIES_Desc = {
     Text = "Kesalahan negara instance, silakan login kembali"
   },
+  ErrCode_ERR_IN_PVP_WATCH_Desc = {
+    Text = "Anda sedang menonton"
+  },
   ErrCode_ERR_ITEM_BAG_FULL_Desc = {
     Text = "Tas sudah penuh"
   },
@@ -506,6 +512,12 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_NOT_HAVE_ITEM_Desc = {
     Text = "Anda tidak memiliki item ini"
   },
+  ErrCode_ERR_NOT_IN_PVP_Desc = {
+    Text = "Lawan telah keluar dari PVP"
+  },
+  ErrCode_ERR_NOT_IN_PVP_WATCH_Desc = {
+    Text = "Anda tidak lagi sedang menonton"
+  },
   ErrCode_ERR_NOT_MOVE_Desc = {
     Text = "Tidak bisa dipindahkan"
   },
@@ -516,7 +528,7 @@ local Text_ErrCode = readonly({
     Text = "Hadiah tidak memenuhi persyaratan, tidak dapat diambil."
   },
   ErrCode_ERR_NO_AWAKER_DETAIL_Desc = {
-    Text = "Pembaruan profil sedang berlangsung, harap tunggu sebentar."
+    Text = "Profil pribadi sedang diperbarui, silakan periksa lagi nanti."
   },
   ErrCode_ERR_NO_FRIEND_GAME_Desc = {
     Text = "Saat ini tidak ada pertandingan persahabatan yang sedang berlangsung."
@@ -850,6 +862,15 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_VERSION_TOO_OLD_Desc = {
     Text = "Nomor versi tidak sesuai, harap perbarui klien terbaru; jika sudah diperbarui, harap tunggu hingga pemeliharaan kampus selesai."
+  },
+  ErrCode_ERR_WATCH_FULL_Desc = {
+    Text = "Jumlah penonton lawan sudah penuh"
+  },
+  ErrCode_ERR_WATCH_HIDE_Desc = {
+    Text = "Lawan telah menonaktifkan mode menonton"
+  },
+  ErrCode_ERR_WATCH_KICKED_Desc = {
+    Text = "Anda telah dikeluarkan dari sesi menonton ini dan tidak dapat bergabung kembali"
   },
   ErrCode_FAILED_Desc = {Text = "Gagal"},
   ErrCode_IS_CREATE_ROLE_Desc = {

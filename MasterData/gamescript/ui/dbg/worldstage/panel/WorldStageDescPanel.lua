@@ -42,12 +42,10 @@ function WorldStageDescPanel:OnBindText(binder)
     local stageGroupCfg = DT.StageGroup[self.stageGroupId]
     local showBossTargeStageType = DT.GetOriginalConstant("BossObject", {})
     if stageGroupCfg and table.contains(showBossTargeStageType, stageGroupCfg.Type) then
-      do return self.GetBossTargetDesc end
-      return self.GetBossTargetDesc, self, stageGroupCfg.Type
+      return self:GetBossTargetDesc()
     end
     local ok, intro = pcall(function()
-      do return LT.Text, self:GetCurTaskDesc() end
-      return LT.Text, self:GetCurTaskDesc()
+      return LT.Text(self:GetCurTaskDesc())
     end)
     if ok and intro then
       return intro
@@ -55,8 +53,7 @@ function WorldStageDescPanel:OnBindText(binder)
     return ""
   end)
   binder:BindToText(self.ui.Text_Iayer, function()
-    do return string.format, "%s<space=0.4em>%s", LT.Text(self.stageNumber), LT.Text(self.stageName) end
-    return string.format, "%s<space=0.4em>%s", LT.Text(self.stageNumber), LT.Text(self.stageName)
+    return string.format("%s<space=0.4em>%s", LT.Text(self.stageNumber), LT.Text(self.stageName))
   end)
 end
 
@@ -218,8 +215,7 @@ function WorldStageDescPanel:GetBossTargetDesc()
     local bossId = WorldStageManager.Instance:GetBossId()
     if taskCfg and bossId and DT.MonsterConfig[bossId] then
       local bossCfg = DT.MonsterConfig[bossId]
-      do return LT.Textf, taskCfg.Desc, LT.Text(bossCfg.MonsterName) end
-      return LT.Textf, taskCfg.Desc, LT.Text(bossCfg.MonsterName)
+      return LT.Textf(taskCfg.Desc, LT.Text(bossCfg.MonsterName))
     end
   end
   return ""
@@ -275,8 +271,7 @@ function WorldStageDescPanel:GetStageStar()
   else
     local stageGroupType = DT.StageGroup[self.stageGroupId].Type
     if stageGroupType == CommonDefine.StageGroupType.DisposableSchoolTower or stageGroupType == CommonDefine.StageGroupType.AlternationSchoolTower then
-      do return SchoolTowerDataUtils.GetTowerStageStar, self.stageGroupId end
-      return SchoolTowerDataUtils.GetTowerStageStar, self.stageGroupId, self.stageId
+      return SchoolTowerDataUtils.GetTowerStageStar(self.stageGroupId, self.stageId)
     end
   end
   return 0

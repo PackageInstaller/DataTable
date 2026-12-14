@@ -96,8 +96,7 @@ local AttrFunc = {
     if not card then
       return 0
     end
-    do return card.GetUseCost end
-    return card.GetUseCost, card
+    return card:GetUseCost()
   end,
   allowIgnoreCost = function(card)
     if not card then
@@ -119,8 +118,7 @@ function BattleCmdCardListExp:GetAttr(attrName)
   end
   local card = self.cardList[1]
   if AttrFunc[attrName] then
-    do return AttrFunc[attrName], card end
-    return AttrFunc[attrName], card, self.cmdParser
+    return AttrFunc[attrName](card, self.cmdParser)
   end
   if not card then
     return 0
@@ -234,8 +232,7 @@ function BattleCmdCardListExp._GetCardByPos(battleEngine, cardList, posType, num
   end
   local posFunc = PosFunc[posType]
   if posFunc then
-    do return posFunc, battleEngine, cardList end
-    return posFunc, battleEngine, cardList, num
+    return posFunc(battleEngine, cardList, num)
   else
     battleEngine:Error("_GetCardByPos no posType %s", posType)
   end
@@ -344,8 +341,7 @@ end
 
 function BattleCmdCardListExp:GetCardByType(cardTypes, num, pos, exceptTypes)
   if not cardTypes then
-    do return BattleCmdCardListExp, self.cmdParser end
-    return BattleCmdCardListExp, self.cmdParser, {}, nil, nil, nil, nil, nil, nil, nil
+    return BattleCmdCardListExp(self.cmdParser, {})
   end
   if type(cardTypes) ~= "table" then
     cardTypes = {cardTypes}
@@ -507,8 +503,7 @@ function BattleCmdCardListExp:GetCardListByProperty(attrs, isOwnedAttr, num)
   if num < #ret then
     ret = BattleCmdCardListExp._GetCardByPos(self.cmdParser.battleEngine, ret, bc.BattleCardDeckPos.RANDOM, num)
   end
-  do return BattleCmdCardListExp, self.cmdParser end
-  return BattleCmdCardListExp, self.cmdParser, ret, bc.BattleCardDeckPos.RANDOM, num, nil, false, table.insert, ret, card, ipairs(attrs)
+  return BattleCmdCardListExp(self.cmdParser, ret)
 end
 
 function BattleCmdCardListExp:GetCardListByState(stateTids, isOwnedState, num)
@@ -536,8 +531,7 @@ function BattleCmdCardListExp:GetCardListByState(stateTids, isOwnedState, num)
   if num < #ret then
     ret = BattleCmdCardListExp._GetCardByPos(self.cmdParser.battleEngine, ret, bc.BattleCardDeckPos.RANDOM, num)
   end
-  do return BattleCmdCardListExp, self.cmdParser end
-  return BattleCmdCardListExp, self.cmdParser, ret, bc.BattleCardDeckPos.RANDOM, num, nil, false, table.insert, ret, card, ipairs(stateTids)
+  return BattleCmdCardListExp(self.cmdParser, ret)
 end
 
 function BattleCmdCardListExp:FuncGetAwakerCardNum(awakerExp)
@@ -586,8 +580,7 @@ function BattleCmdCardListExp:DeckSort(sortType, sortOrder)
   local sortFunc = {
     [bc.CardListSortType.HandDeckSort] = function()
       table.sort(self.cardList, function(cardA, cardB)
-        do return self.SortCardByHandOrder, self, cardA end
-        return self.SortCardByHandOrder, self, cardA, cardB
+        return self:SortCardByHandOrder(cardA, cardB)
       end)
     end,
     [bc.CardListSortType.UnorderedSort] = function()
@@ -661,8 +654,7 @@ function BattleCmdCardListExp:RemoveByUniqueID(uid)
       table.insert(list, card)
     end
   end
-  do return BattleCmdCardListExp, self.cmdParser end
-  return BattleCmdCardListExp, self.cmdParser, list, ipairs(self.cardList)
+  return BattleCmdCardListExp(self.cmdParser, list)
 end
 
 function BattleCmdCardListExp:GetCardByCost(cost, operator, num)

@@ -145,7 +145,14 @@ local AwakerConfig = readonly({
       9719,
       60
     },
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C01_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C01_AF.png",
+    RecommendProperties = {18139},
+    RecommendFormation = {
+      15595,
+      15585,
+      15569,
+      15570
+    }
   },
   [15568] = {
     ID = 15568,
@@ -285,7 +292,14 @@ local AwakerConfig = readonly({
     },
     AwakerType = 1,
     ChangerForm = 15595,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C01EX_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C01EX_AF.png",
+    RecommendProperties = {18139},
+    RecommendFormation = {
+      15568,
+      15585,
+      54117,
+      15570
+    }
   },
   [15585] = {
     ID = 15585,
@@ -420,7 +434,14 @@ local AwakerConfig = readonly({
       18344
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C03_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C03_AF.png",
+    RecommendProperties = {18155},
+    RecommendFormation = {
+      15595,
+      15585,
+      15569,
+      15570
+    }
   },
   [15569] = {
     ID = 15569,
@@ -553,7 +574,14 @@ local AwakerConfig = readonly({
       18358
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C04_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C04_AF.png",
+    RecommendProperties = {18159},
+    RecommendFormation = {
+      15595,
+      15585,
+      15569,
+      15570
+    }
   },
   [15570] = {
     ID = 15570,
@@ -681,7 +709,14 @@ local AwakerConfig = readonly({
       18340
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C02_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C02_AF.png",
+    RecommendProperties = {22207},
+    RecommendFormation = {
+      15595,
+      15585,
+      15569,
+      15570
+    }
   },
   [15602] = {
     ID = 15602,
@@ -799,7 +834,14 @@ local AwakerConfig = readonly({
       18340
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C02EX_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C02EX_AF.png",
+    RecommendProperties = {22207},
+    RecommendFormation = {
+      15577,
+      15571,
+      15600,
+      15602
+    }
   },
   [15597] = {
     ID = 15597,
@@ -941,7 +983,14 @@ local AwakerConfig = readonly({
       18344
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B08_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B08_AF.png",
+    RecommendProperties = {18126},
+    RecommendFormation = {
+      15597,
+      15598,
+      15591,
+      15596
+    }
   },
   [15598] = {
     ID = 15598,
@@ -1081,7 +1130,14 @@ local AwakerConfig = readonly({
       18351
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B07_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B07_AF.png",
+    RecommendProperties = {18105},
+    RecommendFormation = {
+      15597,
+      15598,
+      15591,
+      15596
+    }
   },
   [15587] = {
     ID = 15587,
@@ -1222,7 +1278,14 @@ local AwakerConfig = readonly({
       18356
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B05_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B05_AF.png",
+    RecommendProperties = {18142},
+    RecommendFormation = {
+      15595,
+      15587,
+      15591,
+      15596
+    }
   },
   [15567] = {
     ID = 15567,
@@ -1359,7 +1422,14 @@ local AwakerConfig = readonly({
       18356
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B05EX_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B05EX_AF.png",
+    RecommendProperties = {18142},
+    RecommendFormation = {
+      15595,
+      15587,
+      15591,
+      15567
+    }
   },
   [15596] = {
     ID = 15596,
@@ -1497,7 +1567,14 @@ local AwakerConfig = readonly({
       18360
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B01_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B01_AF.png",
+    RecommendProperties = {18139},
+    RecommendFormation = {
+      15595,
+      15585,
+      15569,
+      15596
+    }
   },
   [15599] = {
     ID = 15599,
@@ -1644,7 +1721,14 @@ local AwakerConfig = readonly({
       18360
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B02_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B02_AF.png",
+    RecommendProperties = {18155},
+    RecommendFormation = {
+      15597,
+      15598,
+      15595,
+      15599
+    }
   },
   [15584] = {
     ID = 15584,
@@ -1788,7 +1872,14 @@ local AwakerConfig = readonly({
       18358
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B04_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B04_AF.png",
+    RecommendProperties = {18159},
+    RecommendFormation = {
+      15597,
+      15584,
+      15591,
+      15585
+    }
   },
   [15600] = {
     ID = 15600,
@@ -1931,7 +2022,14 @@ local AwakerConfig = readonly({
       18344
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B06_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B06_AF.png",
+    RecommendProperties = {18159},
+    RecommendFormation = {
+      77923,
+      15579,
+      15600,
+      15603
+    }
   },
   [15591] = {
     ID = 15591,
@@ -2066,7 +2164,14 @@ local AwakerConfig = readonly({
       18355
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B03_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B03_AF.png",
+    RecommendProperties = {18139},
+    RecommendFormation = {
+      15591,
+      15579,
+      15600,
+      15603
+    }
   },
   [15577] = {
     ID = 15577,
@@ -2144,7 +2249,7 @@ local AwakerConfig = readonly({
     AnimationID = 15711,
     PVPAnimationID = 20562,
     Characteristic = "AwakerConfig_15577_Characteristic|死亡抵抗    夺取力量",
-    AwakerIntroduction = "AwakerConfig_15577_AwakerIntroduction|·狂气爆发可以为我方提供永久的死亡抵抗。\n·触发死亡抵抗后防御能力和回复能力都将获得提升。\n·灵知觉醒和指令卡均可以获得大量反击和削弱敌人<PowerIconKeywords:力量>，面对多个敌人和多次伤害时具有优势。\n·在本次关卡中，将携带等级 50 级，技能等级5，启灵3 的菲茵特出战，每回合获得 30 <EmbryoFusionIconKeywords:胚胎融合>，10 点狂气，敌人前两回合将获得强化。",
+    AwakerIntroduction = "AwakerConfig_15577_AwakerIntroduction|·狂气爆发可以为我方提供永久的死亡抵抗。\n·触发死亡抵抗后防御能力和回复能力都将获得提升。\n·灵知觉醒和指令卡均可以获得大量反击并削弱敌人<PowerIconKeywords:力量>，面对多个敌人和多次伤害时具有优势。\n·在本次关卡中，将携带等级 50 级，技能等级5，启灵3 的菲茵特出战，每回合获得 30 <EmbryoFusionIconKeywords:胚胎融合>，10 点狂气，敌人前两回合将获得强化。",
     ExclusiveRelic = {71253},
     RecommendWeapon = {
       9667,
@@ -2206,7 +2311,14 @@ local AwakerConfig = readonly({
       18358
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B09_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B09_AF.png",
+    RecommendProperties = {18151},
+    RecommendFormation = {
+      15577,
+      15586,
+      15600,
+      15593
+    }
   },
   [15566] = {
     ID = 15566,
@@ -2349,7 +2461,14 @@ local AwakerConfig = readonly({
       18344
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O09_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O09_AF.png",
+    RecommendProperties = {18126},
+    RecommendFormation = {
+      15566,
+      15573,
+      15594,
+      15563
+    }
   },
   [15594] = {
     ID = 15594,
@@ -2489,7 +2608,14 @@ local AwakerConfig = readonly({
       18341
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O04_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O04_AF.png",
+    RecommendProperties = {18155},
+    RecommendFormation = {
+      15566,
+      15579,
+      15594,
+      15586
+    }
   },
   [15573] = {
     ID = 15573,
@@ -2625,7 +2751,14 @@ local AwakerConfig = readonly({
       18358
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O05_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O05_AF.png",
+    RecommendProperties = {18159},
+    RecommendFormation = {
+      15573,
+      15579,
+      77922,
+      15572
+    }
   },
   [15575] = {
     ID = 15575,
@@ -2769,7 +2902,14 @@ local AwakerConfig = readonly({
       18360
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O03_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O03_AF.png",
+    RecommendProperties = {18142},
+    RecommendFormation = {
+      15575,
+      15592,
+      15594,
+      15582
+    }
   },
   [15592] = {
     ID = 15592,
@@ -2905,7 +3045,14 @@ local AwakerConfig = readonly({
       18351
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O08_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O08_AF.png",
+    RecommendProperties = {18151},
+    RecommendFormation = {
+      15592,
+      15566,
+      15594,
+      15582
+    }
   },
   [15582] = {
     ID = 15582,
@@ -2935,7 +3082,9 @@ local AwakerConfig = readonly({
       4755,
       4306,
       4845,
-      4152
+      4152,
+      52055,
+      51902
     },
     PVPSkillList = {
       45496,
@@ -3045,7 +3194,14 @@ local AwakerConfig = readonly({
       18340
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O07_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O07_AF.png",
+    RecommendProperties = {18105},
+    RecommendFormation = {
+      15592,
+      15575,
+      15594,
+      15582
+    }
   },
   [15576] = {
     ID = 15576,
@@ -3191,7 +3347,14 @@ local AwakerConfig = readonly({
       18355
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O02_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O02_AF.png",
+    RecommendProperties = {22207},
+    RecommendFormation = {
+      15576,
+      15589,
+      15564,
+      15594
+    }
   },
   [15589] = {
     ID = 15589,
@@ -3320,7 +3483,14 @@ local AwakerConfig = readonly({
       18335
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O02EX_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O02EX_AF.png",
+    RecommendProperties = {18139},
+    RecommendFormation = {
+      15582,
+      15589,
+      15564,
+      15594
+    }
   },
   [15564] = {
     ID = 15564,
@@ -3463,7 +3633,14 @@ local AwakerConfig = readonly({
       18360
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O06_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O06_AF.png",
+    RecommendProperties = {18159},
+    RecommendFormation = {
+      15564,
+      15589,
+      15592,
+      15594
+    }
   },
   [15563] = {
     ID = 15563,
@@ -3595,7 +3772,14 @@ local AwakerConfig = readonly({
       18360
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O01_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O01_AF.png",
+    RecommendProperties = {18139},
+    RecommendFormation = {
+      15563,
+      15566,
+      15592,
+      15594
+    }
   },
   [15580] = {
     ID = 15580,
@@ -3730,7 +3914,14 @@ local AwakerConfig = readonly({
       18341
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C08_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C08_AF.png",
+    RecommendProperties = {18142},
+    RecommendFormation = {
+      15580,
+      15571,
+      15581,
+      15595
+    }
   },
   [15565] = {
     ID = 15565,
@@ -3867,7 +4058,14 @@ local AwakerConfig = readonly({
       18352
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C07_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C07_AF.png",
+    RecommendProperties = {18126},
+    RecommendFormation = {
+      15565,
+      15569,
+      15579,
+      15583
+    }
   },
   [15601] = {
     ID = 15601,
@@ -4001,7 +4199,14 @@ local AwakerConfig = readonly({
       18356
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C06_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C06_AF.png",
+    RecommendProperties = {18159},
+    RecommendFormation = {
+      15601,
+      15595,
+      15585,
+      15570
+    }
   },
   [15560] = {
     ID = 15560,
@@ -4138,7 +4343,14 @@ local AwakerConfig = readonly({
       18356
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C09_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C09_AF.png",
+    RecommendProperties = {18105},
+    RecommendFormation = {
+      15565,
+      15560,
+      15579,
+      15583
+    }
   },
   [15588] = {
     ID = 15588,
@@ -4274,7 +4486,14 @@ local AwakerConfig = readonly({
       18335
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C11_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C11_AF.png",
+    RecommendProperties = {18151},
+    RecommendFormation = {
+      15588,
+      15604,
+      15579,
+      15583
+    }
   },
   [15571] = {
     ID = 15571,
@@ -4402,7 +4621,14 @@ local AwakerConfig = readonly({
       18344
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C12_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C12_AF.png",
+    RecommendProperties = {22207},
+    RecommendFormation = {
+      15577,
+      15571,
+      15600,
+      15602
+    }
   },
   [15581] = {
     ID = 15581,
@@ -4539,7 +4765,14 @@ local AwakerConfig = readonly({
       18360
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C10_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C10_AF.png",
+    RecommendProperties = {18142},
+    RecommendFormation = {
+      15581,
+      15595,
+      15569,
+      15570
+    }
   },
   [15604] = {
     ID = 15604,
@@ -4678,7 +4911,14 @@ local AwakerConfig = readonly({
       18335
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C05_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C05_AF.png",
+    RecommendProperties = {18155},
+    RecommendFormation = {
+      15597,
+      15598,
+      15591,
+      15604
+    }
   },
   [15562] = {
     ID = 15562,
@@ -4817,7 +5057,14 @@ local AwakerConfig = readonly({
       18356
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D01_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D01_AF.png",
+    RecommendProperties = {18159},
+    RecommendFormation = {
+      15562,
+      15597,
+      15600,
+      15596
+    }
   },
   [15586] = {
     ID = 15586,
@@ -4956,7 +5203,14 @@ local AwakerConfig = readonly({
       18360
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D04_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D04_AF.png",
+    RecommendProperties = {18142},
+    RecommendFormation = {
+      15577,
+      15586,
+      15600,
+      15603
+    }
   },
   [15590] = {
     ID = 15590,
@@ -5127,7 +5381,14 @@ local AwakerConfig = readonly({
       18356
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D02_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D02_AF.png",
+    RecommendProperties = {18105},
+    RecommendFormation = {
+      15590,
+      15579,
+      15595,
+      15565
+    }
   },
   [15574] = {
     ID = 15574,
@@ -5260,7 +5521,14 @@ local AwakerConfig = readonly({
       18358
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D03_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D03_AF.png",
+    RecommendProperties = {18155},
+    RecommendFormation = {
+      15574,
+      15562,
+      77925,
+      15603
+    }
   },
   [147397] = {
     ID = 147397,
@@ -5336,8 +5604,8 @@ local AwakerConfig = readonly({
     AnimationID = 147413,
     PVPAnimationID = 147396,
     Characteristic = "AwakerConfig_147397_Characteristic|卡牌强化    力量夺取",
-    AwakeDisplayDate = 1798419600,
-    OpenDate = 1798419600,
+    AwakeDisplayDate = 1799024400,
+    OpenDate = 1799024400,
     RecommendWeapon = {
       9789,
       9974,
@@ -5371,7 +5639,13 @@ local AwakerConfig = readonly({
       9692
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D03_BF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D03_BF.png",
+    RecommendFormation = {
+      147397,
+      15585,
+      15569,
+      15570
+    }
   },
   [15579] = {
     ID = 15579,
@@ -5497,7 +5771,14 @@ local AwakerConfig = readonly({
       18340
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D05_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D05_AF.png",
+    RecommendProperties = {22207},
+    RecommendFormation = {
+      15579,
+      77917,
+      15591,
+      15603
+    }
   },
   [15583] = {
     ID = 15583,
@@ -5622,7 +5903,14 @@ local AwakerConfig = readonly({
       18358
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D06_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D06_AF.png",
+    RecommendProperties = {18151},
+    RecommendFormation = {
+      15583,
+      15574,
+      15569,
+      15585
+    }
   },
   [15593] = {
     ID = 15593,
@@ -5760,7 +6048,14 @@ local AwakerConfig = readonly({
       18356
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D07_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D07_AF.png",
+    RecommendProperties = {18159},
+    RecommendFormation = {
+      15593,
+      15579,
+      15583,
+      15603
+    }
   },
   [15603] = {
     ID = 15603,
@@ -5897,7 +6192,14 @@ local AwakerConfig = readonly({
       18353
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D08_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D08_AF.png",
+    RecommendProperties = {18139},
+    RecommendFormation = {
+      15577,
+      15586,
+      15600,
+      15603
+    }
   },
   [15572] = {
     ID = 15572,
@@ -6025,7 +6327,14 @@ local AwakerConfig = readonly({
       18348
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D09_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D09_AF.png",
+    RecommendProperties = {18126},
+    RecommendFormation = {
+      15572,
+      141302,
+      15566,
+      15594
+    }
   },
   [54117] = {
     ID = 54117,
@@ -6165,7 +6474,14 @@ local AwakerConfig = readonly({
       18355
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D12_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D12_AF.png",
+    RecommendProperties = {18139},
+    RecommendFormation = {
+      54117,
+      15568,
+      15570,
+      15585
+    }
   },
   [54116] = {
     ID = 54116,
@@ -6313,7 +6629,14 @@ local AwakerConfig = readonly({
       18353
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C15_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C15_AF.png",
+    RecommendProperties = {18139},
+    RecommendFormation = {
+      54116,
+      15565,
+      15570,
+      15585
+    }
   },
   [15578] = {
     ID = 15578,
@@ -6538,7 +6861,14 @@ local AwakerConfig = readonly({
       18335
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D13_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D13_AF.png",
+    RecommendProperties = {18139},
+    RecommendFormation = {
+      77925,
+      15574,
+      15593,
+      15579
+    }
   },
   [77922] = {
     ID = 77922,
@@ -6676,7 +7006,14 @@ local AwakerConfig = readonly({
       18358
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O10_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O10_AF.png",
+    RecommendProperties = {18151},
+    RecommendFormation = {
+      15573,
+      15579,
+      77922,
+      15572
+    }
   },
   [77923] = {
     ID = 77923,
@@ -6773,7 +7110,14 @@ local AwakerConfig = readonly({
       18344
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D11_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D11_AF.png",
+    RecommendProperties = {18142},
+    RecommendFormation = {
+      77923,
+      15577,
+      15600,
+      15562
+    }
   },
   [95786] = {
     ID = 95786,
@@ -6890,7 +7234,14 @@ local AwakerConfig = readonly({
       18351
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B10_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B10_AF.png",
+    RecommendProperties = {18105},
+    RecommendFormation = {
+      95786,
+      15591,
+      15597,
+      15572
+    }
   },
   [77913] = {
     ID = 77913,
@@ -7001,7 +7352,14 @@ local AwakerConfig = readonly({
       18357
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C16_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C16_AF.png",
+    RecommendProperties = {18105},
+    RecommendFormation = {
+      77913,
+      15579,
+      15595,
+      15570
+    }
   },
   [77926] = {
     ID = 77926,
@@ -7113,7 +7471,14 @@ local AwakerConfig = readonly({
       18360
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B12_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B12_AF.png",
+    RecommendProperties = {22207},
+    RecommendFormation = {
+      77926,
+      15594,
+      15591,
+      15577
+    }
   },
   [77917] = {
     ID = 77917,
@@ -7236,7 +7601,14 @@ local AwakerConfig = readonly({
       18358
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D14_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D14_AF.png",
+    RecommendProperties = {18159},
+    RecommendFormation = {
+      77917,
+      15591,
+      15577,
+      15603
+    }
   },
   [94450] = {
     ID = 94450,
@@ -7365,7 +7737,14 @@ local AwakerConfig = readonly({
       18341
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C17_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C17_AF.png",
+    RecommendProperties = {18151},
+    RecommendFormation = {
+      94450,
+      15587,
+      15588,
+      15595
+    }
   },
   [125346] = {
     ID = 125346,
@@ -7505,7 +7884,14 @@ local AwakerConfig = readonly({
       18344
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B14_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B14_AF.png",
+    RecommendProperties = {18142},
+    RecommendFormation = {
+      125346,
+      15571,
+      15600,
+      15580
+    }
   },
   [130901] = {
     ID = 130901,
@@ -7624,7 +8010,14 @@ local AwakerConfig = readonly({
       18351
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O11_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O11_AF.png",
+    RecommendProperties = {18126},
+    RecommendFormation = {
+      130901,
+      15566,
+      15594,
+      15592
+    }
   },
   [77918] = {
     ID = 77918,
@@ -7654,7 +8047,8 @@ local AwakerConfig = readonly({
       126490,
       133366,
       133365,
-      133381
+      133381,
+      126488
     },
     PVPSkillList = {
       124875,
@@ -7739,7 +8133,14 @@ local AwakerConfig = readonly({
       18348
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D10_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D10_AF.png",
+    RecommendProperties = {18126},
+    RecommendFormation = {
+      77918,
+      15587,
+      15591,
+      15579
+    }
   },
   [130226] = {
     ID = 130226,
@@ -7852,7 +8253,14 @@ local AwakerConfig = readonly({
       18360
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B15_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B15_AF.png",
+    RecommendProperties = {18155},
+    RecommendFormation = {
+      130226,
+      15592,
+      15566,
+      15577
+    }
   },
   [141302] = {
     ID = 141302,
@@ -7952,7 +8360,14 @@ local AwakerConfig = readonly({
       18348
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O13_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O13_AF.png",
+    RecommendProperties = {18105},
+    RecommendFormation = {
+      15573,
+      15579,
+      15572,
+      141302
+    }
   },
   [145363] = {
     ID = 145363,
@@ -8074,7 +8489,14 @@ local AwakerConfig = readonly({
       18356
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C04EX_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C04EX_AF.png",
+    RecommendProperties = {18155},
+    RecommendFormation = {
+      145363,
+      15587,
+      15591,
+      15585
+    }
   },
   [77921] = {
     ID = 77921,
@@ -8218,35 +8640,43 @@ local AwakerConfig = readonly({
       18360
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B11_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_B11_AF.png",
+    RecommendProperties = {18126},
+    RecommendFormation = {
+      77921,
+      15591,
+      15579,
+      15597
+    }
   },
-  [94451] = {
-    ID = 94451,
-    CnID = "唤醒体@本源奥吉尔",
+  [148578] = {
+    ID = 148578,
+    CnID = "唤醒体@负誓·奥吉尔",
     BaseSortID = 63,
-    Name = "AwakerConfig_94451_Name|负誓·奥吉尔",
-    Title = "AwakerConfig_94451_Title|本源·奥吉尔",
+    Name = "AwakerConfig_148578_Name|负誓·奥吉尔",
+    Title = "AwakerConfig_148578_Title|负誓·奥吉尔",
     NameEn = "Genesis Ogier",
     AwakerResNum = "C03EX_AF",
     SortID = 2,
-    PlayerAvatar = 94442,
+    PlayerAvatar = 148697,
     Quality = "UR",
     School = 1,
-    Gender = "AwakerConfig_94451_Gender|男",
-    Gi = "AwakerConfig_94451_Gi|22",
-    Age = "AwakerConfig_94451_Age|5月5日",
-    Height = "AwakerConfig_94451_Height|4'8\"",
-    Weight = "AwakerConfig_94451_Weight|72lbs",
+    Gender = "AwakerConfig_148578_Gender|男",
+    Gi = "AwakerConfig_148578_Gi|22",
+    Age = "AwakerConfig_148578_Age|5月5日",
+    Height = "AwakerConfig_148578_Height|4'8\"",
+    Weight = "AwakerConfig_148578_Weight|72lbs",
     Type = "T",
-    Introduction = "AwakerConfig_94451_Introduction|曾失去所有的骑士，当一切的罪都被背负，他重新立下守护的誓言。",
-    AwakerSpecialItem = 94445,
+    SummonSlogan = "AwakerConfig_148578_SummonSlogan|骑士重新向不可战胜的阴影举起了盾与枪，他将为自己赢得荣耀，或赢得死亡。",
+    Introduction = "AwakerConfig_148578_Introduction|不要听那充满诱惑的低语，祂将牵着你直坠地狱。道路已在眼前分岔，走向杀戮还是守护，答案在你心中。",
+    AwakerSpecialItem = 148664,
     SkillList = {
-      145675,
-      145673,
-      145674,
-      145677,
-      145676,
-      145678
+      148899,
+      148896,
+      148897,
+      148900,
+      148892,
+      148893
     },
     PVPHP = 99,
     PVPPosition = 41386,
@@ -8280,16 +8710,16 @@ local AwakerConfig = readonly({
     Circularhead = "Portraits/Circularhead/Portrait_Circularhead_Awaker_C03EX_AF.png",
     Records = {1},
     VoiceRecords = {1},
-    Painter = "AwakerConfig_94451_Painter|巴拉巴拉",
-    VoiceActor = "AwakerConfig_94451_VoiceActor|真瑠奈",
-    AnimationID = 15775,
+    Painter = "AwakerConfig_148578_Painter|巴拉巴拉",
+    VoiceActor = "AwakerConfig_148578_VoiceActor|音羽里奏",
+    AnimationID = 152040,
     PVPAnimationID = 20543,
-    AwakerIntroduction = "AwakerConfig_94451_AwakerIntroduction|·曾是含恨而死的骑士，如今体内仍翻涌着不受控的黑色淤泥，为新寻得的、值得守护之物而战。\n·随「暗涌」不断积攒，伤害越发可观，自身承受的负担也愈重；关键时刻会将「暗涌」尽数化作守护之力。\n·本次关卡中，将携带等级 50 级，技能等级5，启灵3的负誓·奥吉尔出战，回合开始时抽 3 张牌、获得 3 点算力，所有唤醒体获得 20 狂气。",
+    AwakerIntroduction = "AwakerConfig_148578_AwakerIntroduction|·曾是含恨而死的骑士，如今体内仍翻涌着不受控的黑色淤泥，为新寻得的、值得守护之物而战。\n·随「暗涌」不断积攒，伤害越发可观，自身承受的负担也愈重；关键时刻会将「暗涌」尽数化作守护之力。\n·本次关卡中，将携带等级 50 级，技能等级5，启灵3的负誓·奥吉尔出战，回合开始时抽 3 张牌、获得 3 点算力，所有唤醒体获得 20 狂气。",
     AwakeDisplayDate = 1789952400,
     OpenDate = 1789952400,
     ExclusiveRelic = {148525},
     RecommendWeapon = {
-      94449,
+      148660,
       9873,
       9616,
       9704,
@@ -8318,7 +8748,7 @@ local AwakerConfig = readonly({
       9625,
       9703,
       9704,
-      94447,
+      148665,
       10077,
       10079,
       9693,
@@ -8346,40 +8776,49 @@ local AwakerConfig = readonly({
       18360
     },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C03EX_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C03EX_AF.png",
+    RecommendProperties = {18159},
+    RecommendFormation = {
+      148578,
+      15595,
+      15569,
+      15570
+    }
   },
-  [130384] = {
-    ID = 130384,
-    CnID = "唤醒体@撒托古亚",
+  [151844] = {
+    ID = 151844,
+    CnID = "唤醒体@薇薇安",
     BaseSortID = 64,
-    Name = "AwakerConfig_130384_Name|撒托古亚",
-    Title = "AwakerConfig_130384_Title|撒托古亚",
-    NameEn = "？",
+    Name = "AwakerConfig_151844_Name|薇薇安",
+    Title = "AwakerConfig_151844_Title|薇薇安",
+    NameEn = "Vivian",
     AwakerResNum = "C20_AF",
     SortID = 19,
-    PlayerAvatar = 130363,
+    PlayerAvatar = 151706,
     Quality = "Orange",
     School = 1,
-    Gender = "AwakerConfig_130384_Gender|女",
-    Gi = "AwakerConfig_130384_Gi|？",
-    Age = "AwakerConfig_130384_Age|？",
-    Height = "AwakerConfig_130384_Height|？",
-    Weight = "AwakerConfig_130384_Weight|？",
+    Gender = "AwakerConfig_151844_Gender|女",
+    Gi = "AwakerConfig_151844_Gi|28.3",
+    Age = "AwakerConfig_151844_Age|2月22日",
+    Height = "AwakerConfig_151844_Height|6'7''",
+    Weight = "AwakerConfig_151844_Weight|你礼貌吗？",
     Type = "SUP",
-    AwakerSpecialItem = 130364,
+    SummonSlogan = "AwakerConfig_151844_SummonSlogan|无人生还的大灾难要到来了？好吧、好吧，先让她再睡一觉……",
+    Introduction = "AwakerConfig_151844_Introduction|千万不要打扰女巫的睡眠，她会向你倾泻难以抵御的怒火。",
+    AwakerSpecialItem = 151754,
     SkillList = {
-      4137,
-      4337,
-      4847,
-      4864,
-      4138,
-      4558
+      152500,
+      152506,
+      152505,
+      152501,
+      152584,
+      152503
     },
     PVPHP = 98,
     PVPPosition = 41386,
     physique = 33,
-    atk = 35,
-    def = 27,
+    atk = 21,
+    def = 23,
     physique_per = 0,
     atk_per = 0,
     def_per = 0,
@@ -8387,19 +8826,19 @@ local AwakerConfig = readonly({
     atk_extra = 0,
     def_extra = 0,
     ulti_energy_init = 0,
-    ulti_energy_max = 100,
+    ulti_energy_max = 150,
     ulti_energy_per = 0,
     block_heal_per = 0,
     ulti_energy_plus_3 = 0,
     enchant_upgrade_per = 0,
     ulti_energy_passive = 5,
     ulti_energy_passive_per = 0,
-    crit = 5,
+    crit = 6.6,
     crit_damage = 50,
     death_resist = 0,
-    occupation_master = 4,
-    keeper_energy_eff_2 = 16.2,
-    blackcoin_upgrade_per = 0,
+    occupation_master = 0,
+    keeper_energy_eff_2 = 15,
+    blackcoin_upgrade_per = 0.6,
     basic_damage_per = 0,
     AwakeList = "Portrait/Card/Portrait_Card_Awaker_C20_AF.png",
     Painting = "Portraits/Middle/Portrait_Middle_Awaker_C20_AF.png",
@@ -8407,48 +8846,123 @@ local AwakerConfig = readonly({
     Circularhead = "Portraits/Circularhead/Portrait_Circularhead_Awaker_C20_AF.png",
     Records = {1},
     VoiceRecords = {1},
-    Painter = "AwakerConfig_130384_Painter|巴拉巴拉",
-    VoiceActor = "AwakerConfig_130384_VoiceActor|真瑠奈",
-    AnimationID = 15775,
+    Painter = "AwakerConfig_151844_Painter|巴拉巴拉",
+    VoiceActor = "AwakerConfig_151844_VoiceActor|优月和香",
+    AnimationID = 152479,
     PVPAnimationID = 20543,
+    AwakerIntroduction = "AwakerConfig_151844_AwakerIntroduction|·慵懒而博学的女巫，能够炼制具备多种功效的药水辅佐队友或干扰敌方，但每次行动都会短暂陷入沉睡。\n·若其珍视之人受到威胁与侵害，平日漫不经心的她会爆发出令人胆寒的力量，没有任何敌人能够安然无恙地承受她的怒火。\n·本次关卡中，将携带等级 50 级，技能等级5，启灵3的薇薇安和萝坦出战，战斗开始时获得 300 点力量，每回合额外抽 2 张牌，获得 2 点算力。",
     AwakeDisplayDate = 1792371600,
     OpenDate = 1792371600,
+    ExclusiveRelic = {152481},
+    RecommendWeapon = {
+      151737,
+      9998,
+      9530,
+      89652,
+      48828,
+      9704,
+      9817,
+      9644,
+      9998,
+      9849,
+      9974,
+      9667,
+      9947,
+      9570,
+      9530,
+      9881,
+      9877,
+      10025,
+      9642,
+      9873,
+      10069,
+      9856,
+      9943,
+      9734,
+      9644,
+      9846,
+      9817,
+      9845,
+      9789,
+      9689,
+      9827,
+      9616,
+      10100,
+      9630,
+      9736,
+      9588,
+      9876,
+      10101,
+      9625,
+      9703,
+      9704,
+      151763,
+      9691,
+      9850,
+      10073,
+      9691,
+      10080,
+      9691,
+      9692,
+      10080,
+      10079,
+      9610,
+      9850,
+      10073,
+      9693,
+      10077,
+      9697
+    },
+    RecommendTrinket = {
+      18338,
+      18344,
+      18360
+    },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C20_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C20_AF.png",
+    RecommendProperties = {18159},
+    RecommendFormation = {
+      151844,
+      15585,
+      15569,
+      15570
+    }
   },
-  [78754] = {
-    ID = 78754,
-    CnID = "唤醒体@本源沉睡之主",
+  [153811] = {
+    ID = 153811,
+    CnID = "唤醒体@神王·图鲁",
     BaseSortID = 65,
-    Name = "AwakerConfig_78754_Name|本源沉睡之主",
+    Name = "AwakerConfig_153811_Name|神王·图鲁",
     Tag = {97323},
-    Title = "AwakerConfig_78754_Title|本源沉睡之主",
+    Title = "AwakerConfig_153811_Title|神王·图鲁",
     NameEn = "Tulu: Godking",
-    AwakerResNum = "O01EX_AF",
+    AwakerResNum = "D07_AF",
     SortID = 107,
-    PlayerAvatar = 78761,
+    PlayerAvatar = 153731,
     Quality = "Orange",
     School = 4,
-    Gender = "AwakerConfig_78754_Gender|女",
-    Gi = "AwakerConfig_78754_Gi|？",
-    Age = "AwakerConfig_78754_Age|？",
-    Height = "AwakerConfig_78754_Height|？",
-    Weight = "AwakerConfig_78754_Weight|？",
+    Gender = "AwakerConfig_153811_Gender|男",
+    Gi = "AwakerConfig_153811_Gi|？",
+    Age = "AwakerConfig_153811_Age|？",
+    Height = "AwakerConfig_153811_Height|？",
+    Weight = "AwakerConfig_153811_Weight|？",
     Type = "DPS",
-    AwakerSpecialItem = 78758,
+    SummonSlogan = "AwakerConfig_153811_SummonSlogan|临时文本",
+    Introduction = "AwakerConfig_153811_Introduction|临时文本",
+    AwakerSpecialItem = 153764,
     SkillList = {
-      4137,
-      4337,
-      4847,
-      4864,
-      4138,
-      4558
+      153835,
+      153840,
+      153834,
+      153838,
+      153836,
+      153839
     },
     PVPHP = 103,
     PVPPosition = 41386,
-    physique = 25,
-    atk = 35,
-    def = 26,
+    physique = 37,
+    atk = 43,
+    def = 24,
     physique_per = 0,
     atk_per = 0,
     def_per = 0,
@@ -8456,10 +8970,10 @@ local AwakerConfig = readonly({
     atk_extra = 0,
     def_extra = 0,
     ulti_energy_init = 0,
-    ulti_energy_max = 100,
+    ulti_energy_max = 150,
     ulti_energy_per = 0,
     block_heal_per = 0,
-    ulti_energy_plus_3 = 0,
+    ulti_energy_plus_3 = 0.8,
     enchant_upgrade_per = 0,
     ulti_energy_passive = 5,
     ulti_energy_passive_per = 0,
@@ -8468,22 +8982,77 @@ local AwakerConfig = readonly({
     death_resist = 0,
     occupation_master = 0,
     keeper_energy_eff_2 = 15,
-    blackcoin_upgrade_per = 0,
+    blackcoin_upgrade_per = 0.6,
     basic_damage_per = 0,
-    AwakeList = "Portrait/Card/Portrait_Card_Awaker_O01EX_AF.png",
-    Painting = "Portraits/Middle/Portrait_Middle_Awaker_O01EX_AF.png",
-    Item_LittleIcon = "Portraits/Minihead/Portrait_Minihead_Awaker_O01EX_AF.png",
-    Circularhead = "Portraits/Circularhead/Portrait_Circularhead_Awaker_O01EX_AF.png",
+    AwakeList = "Portrait/Card/Portrait_Card_Awaker_D07_AF.png",
+    Painting = "Portraits/Middle/Portrait_Middle_Awaker_D07_AF.png",
+    Item_LittleIcon = "Portraits/Minihead/Portrait_Minihead_Awaker_D07_AF.png",
+    Circularhead = "Portraits/Circularhead/Portrait_Circularhead_Awaker_D07_AF.png",
     Records = {1},
     VoiceRecords = {1},
-    Painter = "AwakerConfig_78754_Painter|巴拉巴拉",
-    VoiceActor = "AwakerConfig_78754_VoiceActor|真瑠奈",
+    Painter = "AwakerConfig_153811_Painter|巴拉巴拉",
+    VoiceActor = "AwakerConfig_153811_VoiceActor|真瑠奈",
     AnimationID = 15775,
     PVPAnimationID = 20543,
     AwakeDisplayDate = 1796000400,
     OpenDate = 1796000400,
+    RecommendWeapon = {
+      9644,
+      9630,
+      9625,
+      9827,
+      9827,
+      9644,
+      9625,
+      9736,
+      9817,
+      9845,
+      9789,
+      9689,
+      9827,
+      9616,
+      10100,
+      9630,
+      9736,
+      9588,
+      9876,
+      10101,
+      9703,
+      9704,
+      9516,
+      9884,
+      9577,
+      10073,
+      9610,
+      9850,
+      10080,
+      9693,
+      10073,
+      10080,
+      9691,
+      9692,
+      9741,
+      10075,
+      9855,
+      10078,
+      9695,
+      10079,
+      9610
+    },
+    RecommendTrinket = {
+      18346,
+      18347,
+      18360
+    },
     AwakerType = 0,
-    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_O01EX_AF.png"
+    PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_D07_AF.png",
+    RecommendProperties = {22207},
+    RecommendFormation = {
+      153811,
+      15566,
+      15594,
+      15564
+    }
   },
   [143941] = {
     ID = 143941,
@@ -8548,8 +9117,8 @@ local AwakerConfig = readonly({
     VoiceActor = "AwakerConfig_143941_VoiceActor|真瑠奈",
     AnimationID = 15775,
     PVPAnimationID = 20543,
-    AwakeDisplayDate = 1800838800,
-    OpenDate = 1800838800,
+    AwakeDisplayDate = 1801443600,
+    OpenDate = 1801443600,
     AwakerType = 0,
     PVPCardIcon = "Portrait/Card/Portrait_Card_Awaker_C20_AF.png"
   },

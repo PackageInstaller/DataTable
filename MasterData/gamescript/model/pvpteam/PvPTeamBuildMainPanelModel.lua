@@ -9,8 +9,7 @@ local function createPvPTeamBuildMainPanelState()
   
   function state.curSchoolId()
     local awakerTids = PvPTeamBuildDataUtils.GetAwakerTidsByCollectTids(state.awakerGroup)
-    do return AwakerDataUtils.GetAwakerTeamEffectSchool end
-    return AwakerDataUtils.GetAwakerTeamEffectSchool, awakerTids
+    return AwakerDataUtils.GetAwakerTeamEffectSchool(awakerTids)
   end
   
   state.awakerGroup = {}

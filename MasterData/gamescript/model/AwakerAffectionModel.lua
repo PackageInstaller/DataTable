@@ -30,8 +30,7 @@ local function modelView(data)
   end
   
   function view:HasReward()
-    do return self._HasReward, self end
-    return self._HasReward, self, self.selectLv
+    return self:_HasReward(self.selectLv)
   end
   
   function view:_HasReward(lv)
@@ -51,8 +50,7 @@ local function modelView(data)
   
   function view:RewardCanGet()
     local lv = self:GetSelectLv()
-    do return self._RewardCanGet, self end
-    return self._RewardCanGet, self, lv
+    return self:_RewardCanGet(lv)
   end
   
   function view:_RewardCanGet(lv)
@@ -77,13 +75,11 @@ local function modelView(data)
   end
   
   function view:GetAwakerLv()
-    do return AwakerAffectDataUtils.GetAwakerLv end
-    return AwakerAffectDataUtils.GetAwakerLv, self.awakerId
+    return AwakerAffectDataUtils.GetAwakerLv(self.awakerId)
   end
   
   function view:GetAwakerLikeLv()
-    do return AwakerAffectDataUtils.GetAwakerLikeLv end
-    return AwakerAffectDataUtils.GetAwakerLikeLv, self.awakerId
+    return AwakerAffectDataUtils.GetAwakerLikeLv(self.awakerId)
   end
   
   function view:GetAwakerPotencyLv()
@@ -108,8 +104,7 @@ local function modelView(data)
   end
   
   function view:IsBreakthroughAvailable()
-    do return AwakerFavorabilityCfgUtils.CanBreakthrough, self.awakerId, self:GetSelectLv() end
-    return AwakerFavorabilityCfgUtils.CanBreakthrough, self.awakerId, self:GetSelectLv()
+    return AwakerFavorabilityCfgUtils.CanBreakthrough(self.awakerId, self:GetSelectLv())
   end
   
   return view
@@ -210,5 +205,4 @@ local function onSetup(binder, model)
   model:SetSelectLv(showLv)
 end
 
-do return Vue.model("AwakerAffectionModel", modelState):views(modelView):actions(modelAction).setup, (Vue.model("AwakerAffectionModel", modelState):views(modelView):actions(modelAction)) end
-return Vue.model("AwakerAffectionModel", modelState):views(modelView):actions(modelAction).setup, Vue.model("AwakerAffectionModel", modelState):views(modelView):actions(modelAction), onSetup
+return Vue.model("AwakerAffectionModel", modelState):views(modelView):actions(modelAction):setup(onSetup)

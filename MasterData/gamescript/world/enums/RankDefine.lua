@@ -34,6 +34,13 @@ RankDefine.RankType = {
   WorldBossAssist = "WorldBossAssist",
   RaidActivityKill = "RaidActivityKill",
   RaidActivityAssist = "RaidActivityAssist",
-  SeasonRoRailWay = "SeasonRoRailWay"
+  SeasonRoRailWay = "SeasonRoRailWay",
+  FriendSeasonRoPvpPrebuilt = "FriendSeasonRoPvpPrebuilt",
+  FriendSeasonRoPvpDraft = "FriendSeasonRoPvpDraft",
+  FriendPVP = "FriendPVP",
+  FriendDraftPVP = "FriendDraftPVP",
+  FriendSeasonRoRailWay = "FriendSeasonRoRailWay",
+  FriendSeasonRoDailyChallenge = "FriendSeasonRoDailyChallenge",
+  FriendAbyssChallenge = "FriendAbyssChallenge"
 }
 return RankDefine

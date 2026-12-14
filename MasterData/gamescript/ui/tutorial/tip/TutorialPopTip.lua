@@ -15,8 +15,7 @@ function TutorialPopTip:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Name, function()
     if self:IsMultiTutorialUnlock() then
-      do return LT.Text end
-      return LT.Text, "CoursePopMultiTipText", nil
+      return LT.Text("CoursePopMultiTipText")
     end
     local tid = self.tidGroup[1]
     local tutorialCfg = TutorialDataUtils.GetConfigByTid(tid)

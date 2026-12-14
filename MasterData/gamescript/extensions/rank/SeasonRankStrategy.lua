@@ -32,6 +32,54 @@ SeasonRankStrategy.DailyChallenge = {
   ruleTitle = "DailyChallengeRankingRuleTitle",
   ruleDesc = "DailyChallengeRankingRuleDesc"
 }
+SeasonRankStrategy.FriendPvpPreBuilt = {
+  gameplayType = SeasonGameplayType.PvpPreBuilt,
+  rankType = RankDefine.RankType.FriendSeasonRoPvpPrebuilt,
+  supportDualMode = true,
+  supportAwakerFilter = false,
+  ruleTitle = "PVPRankingRuleTitle",
+  ruleDesc = "PVPRankingRuleDesc"
+}
+SeasonRankStrategy.FriendPvpDraft = {
+  gameplayType = SeasonGameplayType.PvpDraft,
+  rankType = RankDefine.RankType.FriendSeasonRoPvpDraft,
+  supportDualMode = true,
+  supportAwakerFilter = false,
+  ruleTitle = "PVPRankingRuleTitle",
+  ruleDesc = "PVPRankingRuleDesc"
+}
+SeasonRankStrategy.FriendPVP = {
+  gameplayType = SeasonGameplayType.PvpPreBuilt,
+  rankType = RankDefine.RankType.FriendPVP,
+  supportDualMode = true,
+  supportAwakerFilter = false,
+  ruleTitle = "PVPRankingRuleTitle",
+  ruleDesc = "PVPRankingRuleDesc"
+}
+SeasonRankStrategy.FriendDraftPVP = {
+  gameplayType = SeasonGameplayType.PvpDraft,
+  rankType = RankDefine.RankType.FriendDraftPVP,
+  supportDualMode = true,
+  supportAwakerFilter = false,
+  ruleTitle = "PVPRankingRuleTitle",
+  ruleDesc = "PVPRankingRuleDesc"
+}
+SeasonRankStrategy.FriendRailWay = {
+  gameplayType = SeasonGameplayType.ConsciousnessRailway,
+  rankType = RankDefine.RankType.FriendSeasonRoRailWay,
+  supportDualMode = false,
+  supportAwakerFilter = false,
+  ruleTitle = "RailWayRankingRuleTitle",
+  ruleDesc = "RailWayRankingRuleDesc"
+}
+SeasonRankStrategy.FriendDailyChallenge = {
+  gameplayType = SeasonGameplayType.ConsciousnessDiving,
+  rankType = RankDefine.RankType.FriendSeasonRoDailyChallenge,
+  supportDualMode = false,
+  supportAwakerFilter = false,
+  ruleTitle = "DailyChallengeRankingRuleTitle",
+  ruleDesc = "DailyChallengeRankingRuleDesc"
+}
 local _rankTypeToStrategy
 
 local function GetStrategyByRankType(rankType)
@@ -41,7 +89,13 @@ local function GetStrategyByRankType(rankType)
       SeasonRankStrategy.PvpPreBuilt,
       SeasonRankStrategy.PvpDraft,
       SeasonRankStrategy.RailWay,
-      SeasonRankStrategy.DailyChallenge
+      SeasonRankStrategy.DailyChallenge,
+      SeasonRankStrategy.FriendPvpPreBuilt,
+      SeasonRankStrategy.FriendPvpDraft,
+      SeasonRankStrategy.FriendPVP,
+      SeasonRankStrategy.FriendDraftPVP,
+      SeasonRankStrategy.FriendRailWay,
+      SeasonRankStrategy.FriendDailyChallenge
     }
     for _, s in ipairs(allStrategies) do
       _rankTypeToStrategy[s.rankType] = s
@@ -77,16 +131,14 @@ function SeasonRankStrategy.GetSeasonName(strategy, seasonTid)
 end
 
 function SeasonRankStrategy.GetHistSeasonCfgList(strategy, curSeasonTid)
-  do return SeasonRotationModel.Instance.GetHistRotationSeasonCfgList, SeasonRotationModel.Instance, strategy.gameplayType end
-  return SeasonRotationModel.Instance.GetHistRotationSeasonCfgList, SeasonRotationModel.Instance, strategy.gameplayType, curSeasonTid
+  return SeasonRotationModel.Instance:GetHistRotationSeasonCfgList(strategy.gameplayType, curSeasonTid)
 end
 
 function SeasonRankStrategy.GetRankRewardRowList(strategy, seasonTid)
   if not seasonTid or 0 == seasonTid then
     seasonTid = SeasonRankStrategy.GetCurrentSeasonTid(strategy)
   end
-  do return SeasonRotationModel.Instance.GetSeasonRankRewardRowList, SeasonRotationModel.Instance, seasonTid end
-  return SeasonRotationModel.Instance.GetSeasonRankRewardRowList, SeasonRotationModel.Instance, seasonTid, strategy.gameplayType
+  return SeasonRotationModel.Instance:GetSeasonRankRewardRowList(seasonTid, strategy.gameplayType)
 end
 
 function SeasonRankStrategy.GetSortedRewardShowData(strategy, seasonTid)
@@ -132,6 +184,26 @@ function SeasonRankStrategy.GetSortedRewardShowData(strategy, seasonTid)
   return result
 end
 
+function SeasonRankStrategy.CalcPercentRankRange(lowerLimit, upperLimit, playersNum, lastTo)
+  local from = math.ceil((lowerLimit or 0) * playersNum / 100)
+  local to = math.ceil((upperLimit or 0) * playersNum / 100)
+  from = math.max((lastTo or 0) + 1, from)
+  to = math.max(to, from)
+  return from, to
+end
+
+function SeasonRankStrategy.BuildServerAlignedRankRanges(rowList, totalPlayerNum)
+  local playersNum = math.max(totalPlayerNum or 0, 100)
+  local lastTo = 0
+  local ranges = {}
+  for _, row in ipairs(rowList or {}) do
+    local from, to = SeasonRankStrategy.CalcPercentRankRange(row.RankLowerInterval, row.RankUpperInterval, playersNum, lastTo)
+    lastTo = to
+    table.insert(ranges, {from = from, to = to})
+  end
+  return ranges
+end
+
 function SeasonRankStrategy.BuildRankRangesModel(rewardShowData, totalPlayerNum, selfRewardRankIndex)
   local model = {
     rankRanges = {},
@@ -174,11 +246,9 @@ function SeasonRankStrategy.FormatSettlementNotice(endTime)
   local leftTime = math.max(0, endTime - TimeUtils.GetServerTime())
   local d, h, m = TimeUtils.PVPSeasonEnd(leftTime)
   if d > 0 then
-    do return LT.Textf, "SeasonRankListSettlementNotice1", d end
-    return LT.Textf, "SeasonRankListSettlementNotice1", d, h
+    return LT.Textf("SeasonRankListSettlementNotice1", d, h)
   else
-    do return LT.Textf, "SeasonRankListSettlementNotice2", h end
-    return LT.Textf, "SeasonRankListSettlementNotice2", h, m
+    return LT.Textf("SeasonRankListSettlementNotice2", h, m)
   end
 end
 

@@ -36,10 +36,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」星辰篇第4章 ・高難度"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "「調査」星辰篇第3章・高難度、及び第4章・通常をクリアで解放"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「楽園」・高難度 が解放されました>"
+    Text = "「調査」星辰篇第3章・通常をクリアで解放"
   },
   FeatureUnlock_120989_LockTip = {
     Text = "未開放です。"
@@ -84,10 +81,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」星辰篇第5章 ・高難度"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "「調査」星辰篇第4章・高難度、及び第5章・通常をクリアで解放"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査行動「運命劇場」·難しい難易度が開放されました>"
+    Text = "「調査」星辰篇第4章・通常をクリアで解放"
   },
   FeatureUnlock_128099_FeatureName = {
     Text = "記憶の回廊"
@@ -174,31 +168,16 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」星辰篇第6章"
   },
   FeatureUnlock_146356_LockTip = {
-    Text = "「調査」星辰篇第5章·ノーマル をクリア後に解放"
+    Text = "「調査」星辰篇第5章・通常をクリアで解放"
   },
   FeatureUnlock_146356_UnlockDesc = {
     Text = "<FeatureUnlockTitle:調査「星辰正位之刻·山の宴」が開放されました>\n\n<FeatureUnlockDesc:揺れる車に乗り、シークレットキーパーは標高四千メートルの終北大陸へと辿り着いた。雲霧に包まれた雪山の頂で、謎めいた儀式が登山者の到来を待ち受けている……>"
   },
   FeatureUnlock_146357_FeatureName = {
-    Text = "「調査」星辰篇第6章·難しい"
+    Text = "「調査」星辰篇第6章 ・高難度"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "「調査」星辰篇第5章·難しい 及び第6章·ノーマル をクリア後に解放"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「山の宴」·難しい難易度が開放されました>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "「五日談」·ノーマル クリア後に解放"
-  },
-  FeatureUnlock_147084_LockTip = {
-    Text = "未開放です。"
-  },
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse:「調査」1-2・通常をクリアで解放>"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "起源オジールイベント"
+    Text = "「調査」星辰篇第5章・通常をクリアで解放"
   },
   FeatureUnlock_147392_LockTip = {
     Text = "<Posse:「調査」1-2・通常をクリアで解放>"
@@ -232,6 +211,48 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_148488_UnlockDesc = {
     Text = "<FeatureUnlockTitle:密契結合が開放されました>\n\n<FeatureUnlockDesc:ミサゴは古典文献から、密契を霊核に刻み込む結合術式を解読しました。これにより密契の増幅効果を大幅に向上させることができます。ぜひ試してみてください。\n密契と覚醒体を結合させ、メイン属性の追加ボーナスを獲得する。>"
+  },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "負誓・オジールイベント"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "「五日間の物語」・ノーマルをクリア後に解放"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse:「調査」1-2・通常をクリアで解放>"
+  },
+  FeatureUnlock_148883_LockTip = {
+    Text = "未開放です。"
+  },
+  FeatureUnlock_151449_FeatureName = {
+    Text = "「調査」星辰編第7章"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "「調査」星辰篇第6章・通常をクリアで解放"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:調査「星辰正位の刻·仮テキスト」が開放されました>\n\n<FeatureUnlockDesc:仮テキスト>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "「調査」星辰篇第7章 ・高難度"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "「調査」星辰篇第6章・通常をクリアで解放"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "ヴィヴィアンイベント"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse:「調査」1-2・通常をクリアで解放>"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "太歳イベント"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse:「調査」1-2・通常をクリアで解放>"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "神王・トゥルーイベント"
   },
   FeatureUnlock_16955_LockTip = {
     Text = "「調査」2-15・通常をクリアで解放"
@@ -505,10 +526,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」第4章・高難度"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "「調査」第3章・高難度、及び第4章・通常をクリアで解放"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「無音の中で」・高難度解放>"
+    Text = "「調査」第3章・通常をクリアで解放"
   },
   FeatureUnlock_17004_FeatureName = {
     Text = "時空のくびれ"
@@ -633,10 +651,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」第2章・高難度"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "「調査」1-8・高難度をクリアで解放"
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「蝋人形の名において」高難度解放>"
+    Text = "「調査」第1章・通常をクリアで解放"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "調査レベル35 解放"
@@ -690,7 +705,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」1-2・通常をクリアで解放"
   },
   FeatureUnlock_17036_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:イベントが解放されました>\n\n<FeatureUnlockDesc:イベントに参加し、任務を完了して貴重な報酬を受け取ることができます！>"
+    Text = "<FeatureUnlockTitle:イベントが解放されました>\n\nイベントに参加し、任務を完了して貴重な報酬を受け取ることができます！"
   },
   FeatureUnlock_17037_FeatureName = {
     Text = "特務記録"
@@ -702,10 +717,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」第5章・高難度"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "「調査」第4章・高難度、及び第5章・通常をクリアで解放"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「嵐の眼」・高難度解放>"
+    Text = "「調査」第4章・通常をクリアで解放"
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "聖胎の詩"
@@ -745,10 +757,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」第3章・高難度"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "「調査」3-5・通常、及び第2章・高難度をクリアで解放"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「猛犬注意」・高難度解放>"
+    Text = "「調査」第2章・通常をクリアで解放"
   },
   FeatureUnlock_17045_FeatureName = {
     Text = "運命の札分解"
@@ -884,9 +893,6 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17068_FeatureName = {
     Text = "「調査」第1章・高難度"
   },
-  FeatureUnlock_17068_LockTip = {
-    Text = "「調査」3-5・通常をクリアで解放"
-  },
   FeatureUnlock_17069_FeatureName = {
     Text = "「調査」・高難度"
   },
@@ -900,10 +906,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」第6章・高難度"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "「調査」第5章・高難度、及び第6章・通常をクリアで解放"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「倒錯した星々」・高難度解放>"
+    Text = "「調査」第5章・通常をクリアで解放"
   },
   FeatureUnlock_17071_FeatureName = {
     Text = "暗海の舟"
@@ -1167,10 +1170,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」第7章・高難度"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "「調査」第6章・高難度、及び第7章・通常をクリアで解放"
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「欲望の川」・高難度解放>"
+    Text = "「調査」第6章・通常をクリアで解放"
   },
   FeatureUnlock_48922_FeatureName = {
     Text = "「調査」第7章・超難度"
@@ -1407,19 +1407,13 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」終章・高難度"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "「調査」第8章・高難度、及び第9章・通常をクリアで解放"
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「長き夢の尽きる時」・高難度解放>"
+    Text = "「調査」第8章・通常をクリアで解放"
   },
   FeatureUnlock_58911_FeatureName = {
     Text = "「調査」第8章・高難度"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "「調査」第7章・高難度、及び第8章・通常をクリアで解放"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「終末交響曲」・高難度解放>"
+    Text = "「調査」第7章・通常をクリアで解放"
   },
   FeatureUnlock_58912_FeatureName = {
     Text = "「調査」第8章・超難度"
@@ -1462,9 +1456,6 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_68887_FeatureName = {
     Text = "クレメンタインイベント"
-  },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "真貌・トゥルーイベント"
   },
   FeatureUnlock_68889_FeatureName = {
     Text = "トゥルーイベント"
@@ -1512,10 +1503,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」星辰篇第1章・高難度"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "「調査」星辰篇第1章・通常をクリアで解放"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「霧の都への再訪」・高難度解放>"
+    Text = "「調査」第9章・通常をクリアで解放"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "マーフィー復刻イベント"
@@ -1572,19 +1560,16 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」星辰篇第2章 ・高難度"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "「調査」星辰篇第1章・高難度、及び第2章・通常をクリアで解放"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「変貌」・高難度 が解放されました>"
+    Text = "「調査」星辰篇第1章・通常をクリアで解放"
   },
   FeatureUnlock_80318_FeatureName = {
-    Text = "「調査行動」星辰篇第2章"
+    Text = "「調査」星辰篇第2章"
   },
   FeatureUnlock_80318_LockTip = {
     Text = "「調査」星辰篇第1章・通常をクリアで解放"
   },
   FeatureUnlock_80318_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「星辰正しき刻・変貌」が解放されました>\n\n<FeatureUnlockDesc:見覚えのある金髪の姿を追い、守秘者は未知の療養所へ辿り着いた。そこには、無数の砕け散った秘密と魂が潜んでいる。>"
+    Text = "<FeatureUnlockTitle:調査「星辰正しき刻・変身」が解放されました>\n\n<FeatureUnlockDesc:見慣れた金髪の後姿を追って、守秘者は未知の療養所へたどり着きます。\nここには、無数の砕けた秘密と魂が潜んでいます。>"
   },
   FeatureUnlock_83813_LockTip = {
     Text = "「調査」1-2・通常をクリアで解放"
@@ -1629,10 +1614,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「調査」星辰篇第3章 · 高難度"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "「調査」星辰篇第2章・高難度、及び第3章・通常をクリアで解放"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:調査「飽食」・高難度 が解放されました>"
+    Text = "「調査」星辰篇第2章・通常をクリアで解放"
   },
   FeatureUnlock_91238_LockTip = {
     Text = "<Posse:「調査」1-2・通常をクリアで解放>"

@@ -276,8 +276,7 @@ function BaseView:_SetupBinderIllegalFunctions()
     end
     if o_index then
       if type(o_index) == "function" then
-        do return o_index, t end
-        return o_index, t, k
+        return o_index(t, k)
       end
       return o_index[k]
     end
@@ -395,22 +394,19 @@ end
 
 function BaseView:GetTextComp(owner)
   if self.binder then
-    do return self.binder.GetTextComp, self.binder end
-    return self.binder.GetTextComp, self.binder, owner
+    return self.binder:GetTextComp(owner)
   end
 end
 
 function BaseView:GetColorStr(wordEffectKey)
   if self.binder then
-    do return self.binder.GetColorStr, self.binder end
-    return self.binder.GetColorStr, self.binder, wordEffectKey
+    return self.binder:GetColorStr(wordEffectKey)
   end
 end
 
 function BaseView:GetColorText(text, wordEffectKey)
   if self.binder then
-    do return self.binder.GetColorText, self.binder, text end
-    return self.binder.GetColorText, self.binder, text, wordEffectKey
+    return self.binder:GetColorText(text, wordEffectKey)
   end
 end
 
@@ -550,8 +546,7 @@ function BaseView:GetCanvasGroupValue(owner)
 end
 
 function BaseView:AddCanvasGroupOnce(owner)
-  do return self.AddComponentOnce, self, owner end
-  return self.AddComponentOnce, self, owner, T_CanvasGroup
+  return self:AddComponentOnce(owner, T_CanvasGroup)
 end
 
 function BaseView:DotweenProcessAlpha(owner, alpha, time)
@@ -592,18 +587,15 @@ function BaseView:DotweenTo(getter, setter, endValue, duration)
 end
 
 function BaseView:AddComponentOnce(owner, compType)
-  do return _AddComponentOnce, owner end
-  return _AddComponentOnce, owner, compType
+  return _AddComponentOnce(owner, compType)
 end
 
 function BaseView:LoadAsset(path, assetType)
-  do return ResLoadMgr.LoadAsset, path, self end
-  return ResLoadMgr.LoadAsset, path, self, assetType
+  return ResLoadMgr.LoadAsset(path, self, assetType)
 end
 
 function Binder:LoadAssetAsync(path, callback)
-  do return ResLoadMgr.LoadAssetAsync, path, self end
-  return ResLoadMgr.LoadAssetAsync, path, self, callback
+  return ResLoadMgr.LoadAssetAsync(path, self, callback)
 end
 
 function BaseView:SetImage(owner, path, nativeSize, callback)
@@ -662,8 +654,7 @@ end
 
 function BaseView:PlayEffect(effPath, owner, offsetX, offsetY, loop)
   if self.effMgr then
-    do return self.effMgr.PlayEffect, self.effMgr, effPath, owner, offsetX, offsetY end
-    return self.effMgr.PlayEffect, self.effMgr, effPath, owner, offsetX, offsetY, loop
+    return self.effMgr:PlayEffect(effPath, owner, offsetX, offsetY, loop)
   end
 end
 
@@ -842,8 +833,7 @@ function BaseView:FindChildTextComponent(go, childName)
     if comp then
       return comp
     end
-    do return trs.GetComponent, trs end
-    return trs.GetComponent, trs, T_Text
+    return trs:GetComponent(T_Text)
   end
   return nil
 end
@@ -1170,6 +1160,9 @@ function BaseView:AddUICustomInputlistener(owner, onClick)
   cusInput.onAction = onClick
   self.customInputListeners = self.customInputListeners or {}
   self.customInputListeners[cusInput] = true
+  if VirtualCursorManager.Instance then
+    VirtualCursorManager.Instance:RegisterOutsideClick(owner, onClick)
+  end
 end
 
 function BaseView:RemoveUICustomInputlistener(owner)
@@ -1178,12 +1171,18 @@ function BaseView:RemoveUICustomInputlistener(owner)
   if self.customInputListeners then
     self.customInputListeners[cusInput] = nil
   end
+  if VirtualCursorManager.Instance then
+    VirtualCursorManager.Instance:UnregisterOutsideClick(owner)
+  end
 end
 
 function BaseView:_RemoveAllUICustomInputlisteners(owner)
   if self.customInputListeners then
     for k, _ in pairs(self.customInputListeners) do
       k.onAction = nil
+      if VirtualCursorManager.Instance then
+        VirtualCursorManager.Instance:UnregisterOutsideClick(k.gameObject)
+      end
     end
     self.customInputListeners = nil
   end
@@ -1213,9 +1212,7 @@ function BaseView:CreateTableview(owner, numberCellsInTableview, tableCellAtInde
       local member = tableview[key]
       if type(member) == "function" then
         local function wrapper(_, ...)
-          do return member, tableview, ... end
-          
-          return member, tableview, ...
+          return member(tableview, ...)
         end
         
         methodCache[key] = wrapper
@@ -1234,8 +1231,7 @@ function BaseView:CreateTableview(owner, numberCellsInTableview, tableCellAtInde
   end
   
   function tableview.tableCellAtIndex(_, idx)
-    do return tableCellAtIndex, viewProxy end
-    return tableCellAtIndex, viewProxy, idx + 1
+    return tableCellAtIndex(viewProxy, idx + 1)
   end
   
   if tableCellSizeForIndex then
@@ -1825,11 +1821,9 @@ function BaseView:_OpenChildPanel(name, parent, url, cb, ...)
   self.openedChildrenPanels = self.openedChildrenPanels or {}
   self.openedChildrenPanels[url] = {isPermanent = isPermanent}
   if not UIManager.Instance:GetWindow(url) then
-    do return UIManager.Instance.Reopen, UIManager.Instance, url, ... end
-    return UIManager.Instance.Reopen, UIManager.Instance, url, ...
+    return UIManager.Instance:Reopen(url, ...)
   else
-    do return self._OnChildPanelOpened, self end
-    return self._OnChildPanelOpened, self, url, ...
+    return self:_OnChildPanelOpened(url)
   end
 end
 
@@ -1918,9 +1912,8 @@ function BaseView:_OnChildPanelClosed(url)
   self.childPanels[url] = nil
 end
 
-function BaseView:BindCurrency(coinGroup, coinList, showBg, hidePlusBtn)
-  do return self.AddViewComponentOnce, self, coinGroup, UICompCommonCurrencyGroupItem, coinList, showBg end
-  return self.AddViewComponentOnce, self, coinGroup, UICompCommonCurrencyGroupItem, coinList, showBg, hidePlusBtn
+function BaseView:BindCurrency(coinGroup, coinList, showBg, hidePlusBtn, formatMode)
+  return self:AddViewComponentOnce(coinGroup, UICompCommonCurrencyGroupItem, coinList, showBg, hidePlusBtn, nil, formatMode)
 end
 
 function BaseView:SwitchChildTapView(key, ...)

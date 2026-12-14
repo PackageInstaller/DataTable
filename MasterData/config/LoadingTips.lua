@@ -103,7 +103,7 @@ The stronger the individual's mental power, the more Silver Core can be extracte
     ID = 17489,
     CnID = "加载界面提示@12",
     BaseSortID = 12,
-    LoadingTips = "LoadingTips_17489_LoadingTips|银芯一般以两种形态存在在现实世界中：银芯源液，及斜方六面体银芯。",
+    LoadingTips = "LoadingTips_17489_LoadingTips|银芯一般以两种形态存在于现实世界中：银芯源液，及斜方六面体银芯。",
     LoadingTips_TW = "銀芯一般以兩種形態存在在現實世界中：銀芯源液，及斜方六面體銀芯。",
     LoadingTips_EN = "Silver Cores generally exist in two forms in the real world: Silver Core Source Liquid and Rhombohedral Silver Core."
   },

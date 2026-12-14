@@ -74,8 +74,7 @@ end
 function PvPSelectInitCardPanel:OnBindUI()
   local binder = self.binder
   binder:BindZ1Button(self.ui.UI_Common_Item_Btn_2, System.fn(self, self.OnBtnConfirm), nil, function()
-    do return LT.Text end
-    return LT.Text, "Common_Button_Confirm"
+    return LT.Text("Common_Button_Confirm")
   end)
   binder:BindToText(self.ui.Text_C_First, function()
     return self.camp == bg.battleDataCenter.initCamp and LT.Text("PvPPlayOrderFirst") or LT.Text("PvPPlayOrderSecond")
@@ -446,8 +445,7 @@ function PvPSelectInitCardPanel:DeleteSelectedCard()
 end
 
 function PvPSelectInitCardPanel:GetBattlePanel()
-  do return UIManager.Instance.GetWindow, UIManager.Instance end
-  return UIManager.Instance.GetWindow, UIManager.Instance, Urls.PvPBattleMainPanel
+  return UIManager.Instance:GetWindow(Urls.PvPBattleMainPanel)
 end
 
 function PvPSelectInitCardPanel:_SortCardInfoGroup()
@@ -465,8 +463,7 @@ function PvPSelectInitCardPanel:_SortCardInfoGroup()
     if not b then
       return false
     end
-    do return self.cardMgr.CompareCardUid, self.cardMgr, a.uid end
-    return self.cardMgr.CompareCardUid, self.cardMgr, a.uid, b.uid
+    return self.cardMgr:CompareCardUid(a.uid, b.uid)
   end)
   self.cardInfoGroup = cardInfoGroup
 end
@@ -482,8 +479,7 @@ function PvPSelectInitCardPanel:_CreateCardInfo(uid, idx)
 end
 
 function PvPSelectInitCardPanel:_BindNewCardComp(uid, idx)
-  do return self.binder.BindNewComponent, self.binder, self.ui.Group_Card, PvPReplaceCardItem, UI_Pvp_Item_CardResource, uid, self.cardInfoGroup[idx].selected end
-  return self.binder.BindNewComponent, self.binder, self.ui.Group_Card, PvPReplaceCardItem, UI_Pvp_Item_CardResource, uid, self.cardInfoGroup[idx].selected, self
+  return self.binder:BindNewComponent(self.ui.Group_Card, PvPReplaceCardItem, UI_Pvp_Item_CardResource, uid, self.cardInfoGroup[idx].selected, self)
 end
 
 return PvPSelectInitCardPanel

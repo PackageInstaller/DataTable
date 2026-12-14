@@ -22,8 +22,7 @@ function CommunityEntryItem:OnBind(binder)
   binder:SetImage(self.ui.Image_Item, ItemDataUtils.GetItemIcon(RewardTid))
   binder:BindToVisible(self.ui.Group_Reward, System.fn(self, self._CheckCanReceiveReward))
   binder:BindComponent(RedDotComponent(self.ui.Com_RedDot, CommonDefine.RedDotType.Dot, nil, function()
-    do return self._CheckCanReceiveReward end
-    return self._CheckCanReceiveReward, self
+    return self:_CheckCanReceiveReward()
   end))
 end
 

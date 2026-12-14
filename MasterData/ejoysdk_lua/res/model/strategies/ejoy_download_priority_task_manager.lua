@@ -19,8 +19,7 @@ local PRIORITY = {
 local DEFAULT_SUB_PRIORITY = 1
 
 local function _calc_priority(task)
-  do return bitutil.bor, (bitutil.lshift(task:priority() or PRIORITY.NORMAL, 24)) end
-  return bitutil.bor, bitutil.lshift(task:priority() or PRIORITY.NORMAL, 24), task:sub_priority() or DEFAULT_SUB_PRIORITY, task
+  return bitutil.bor(bitutil.lshift(task:priority() or PRIORITY.NORMAL, 24), task:sub_priority() or DEFAULT_SUB_PRIORITY)
 end
 
 function ORDERED_QUEUE:_init(queue_name)
@@ -110,8 +109,7 @@ function PRIORITY_QUEUE:removeIfExists(task, _pre_task_priority)
   local _task_id = task:task_id_impl()
   local _queue, _location = self:_findIfExist(_task_id, _pre_task_priority)
   if _queue and _location > 0 then
-    do return table.remove, _queue end
-    return table.remove, _queue, _location
+    return table.remove(_queue, _location)
   end
   return nil
 end
@@ -197,8 +195,7 @@ local function _compare_task_priority(task_1, task_2)
     end
   end
   
-  do return __calc, _calc_priority(task_1), _calc_priority(task_2) end
-  return __calc, _calc_priority(task_1), _calc_priority(task_2)
+  return __calc(_calc_priority(task_1), _calc_priority(task_2))
 end
 
 local function _insert_task(task)

@@ -18,8 +18,7 @@ function StageCfgUtils.GetCfgField(field, cfgTid)
 end
 
 function StageCfgUtils.GetStageSweepType(stageTid)
-  do return StageCfgUtils.GetCfgField, "StageSweep" end
-  return StageCfgUtils.GetCfgField, "StageSweep", stageTid
+  return StageCfgUtils.GetCfgField("StageSweep", stageTid)
 end
 
 function StageCfgUtils.GetExtraCostItemNum(stageTid)
@@ -55,8 +54,7 @@ end
 
 function StageCfgUtils.GetStageGroupType(stageTid)
   local stageGroupTid = StageCfgUtils.GetCfgField("BelongGroup", stageTid)
-  do return StageGroupCfgUtils.GetCfgField, "Type" end
-  return StageGroupCfgUtils.GetCfgField, "Type", stageGroupTid
+  return StageGroupCfgUtils.GetCfgField("Type", stageGroupTid)
 end
 
 function StageCfgUtils.GetTrailTypeByStageTid(stageId)
@@ -82,7 +80,45 @@ function StageCfgUtils.GetSkipPlot(stageTid)
   if nil == skipPlot or "" == skipPlot or 0 == skipPlot then
     return false
   end
-  return 1 == skipPlot
+  if 1 == skipPlot then
+    return true
+  end
+  if StageCfgUtils.IsSkipPlotRelatedClearType(skipPlot) then
+    return StageCfgUtils.ShouldSkipPlotByRelatedClear(stageTid)
+  end
+  return false
+end
+
+function StageCfgUtils.IsSkipPlotRelatedClearType(skipPlot)
+  if nil == skipPlot or "" == skipPlot or 0 == skipPlot or 1 == skipPlot then
+    return false
+  end
+  local named = CommonDefine.SkipPlotType and CommonDefine.SkipPlotType.RelatedCleared
+  if nil == named then
+    return false
+  end
+  return skipPlot == named
+end
+
+function StageCfgUtils.ShouldSkipPlotByRelatedClear(stageTid)
+  if not stageTid then
+    return false
+  end
+  if MainCopyDataUtils.IsStageCleared(stageTid) then
+    return true
+  end
+  local difficulties = {
+    CommonDefine.Difficulty.Normal,
+    CommonDefine.Difficulty.Hard,
+    CommonDefine.Difficulty.Super
+  }
+  for _, difficulty in ipairs(difficulties) do
+    local relatedId = CopyDataUtils.GetRelatedMainCopyStageId(stageTid, difficulty)
+    if relatedId and relatedId ~= stageTid and MainCopyDataUtils.IsStageCleared(relatedId) then
+      return true
+    end
+  end
+  return false
 end
 
 function StageCfgUtils.GetMapBossEliteRailWayExp(stageId)

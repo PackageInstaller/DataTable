@@ -28,7 +28,7 @@ local function tableConcat(t1, t2)
 end
 
 local function mergeObjects(arr)
-  do return tableReduce, arr, function(prev, obj)
+  return tableReduce(arr, function(prev, obj)
     for key, value in pairs(obj) do
       local existing = prev[key]
       if existing then
@@ -42,31 +42,13 @@ local function mergeObjects(arr)
       end
     end
     return prev
-  end end
-  return tableReduce, arr, function(prev, obj)
-    for key, value in pairs(obj) do
-      local existing = prev[key]
-      if existing then
-        if "table" == type(existing) then
-          prev[key] = tableConcat(existing, obj[key])
-        else
-          prev[key] = tableConcat({existing}, obj[key])
-        end
-      else
-        prev[key] = obj[key]
-      end
-    end
-    return prev
-  end, {}
+  end, {})
 end
 
 local function getNestedState(state, nestedKeys)
-  do return tableReduce, nestedKeys, function(state, key)
+  return tableReduce(nestedKeys, function(state, key)
     return state[key]
-  end end
-  return tableReduce, nestedKeys, function(state, key)
-    return state[key]
-  end, state
+  end, state)
 end
 
 local function tableMap(t, fn)

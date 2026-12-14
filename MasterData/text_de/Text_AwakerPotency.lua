@@ -6,7 +6,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_122466_PotencyDesc = {
-    Text = "Für jeden 1% Widerstand gegen den Tod, den Mouchette, ihr Rad des Schicksals und der Bund haben, erhöht sich die Krit. Trefferquote und der Krit. Schaden um 0,15%. Jedes Mal, wenn der Widerstand gegen den Tod ausgelöst wird, wird der durch \"Nebelbündnis-Reisender\" bereitgestellte Krit. Schaden in diesem Kampf verdoppelt."
+    Text = "Mouchette selbst, ihr Schicksrad und Bündnis erhöhen bei jedem 1% Todwiderstand die Krit. Rate und den Krit. Schaden um 0, 15%. Jedes Mal, wenn der Todwiderstand ausgelöst wird, verdoppelt sich der durch den „Nebelreich-Reisenden \" bereitgestellte Krit. Schaden in diesem Kampf."
   },
   AwakerPotency_122466_PotencyName = {
     Text = "Nebelreich-Reisender"
@@ -24,7 +24,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_122471_PotencyDesc = {
-    Text = "\"Menschenexplosion\" erzeugt 1 temporäre Kopie einer \"Schlag\"-Karte, die nicht die zuletzt ausgespielte \"Schlag\" ist, und verringert die Arithmetica-Kosten um 1."
+    Text = "„Menschenexplosion\" erzeugt 1 temporäre Kopie einer anderen „Schlag\"-Karte, die zuletzt ausgespielt wurde, und senkt deren Arithmetica-Kosten um -1."
   },
   AwakerPotency_122471_PotencyName = {
     Text = "Die unerreichbare Vergangenheit"
@@ -36,7 +36,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_122474_PotencyDesc = {
-    Text = "„Shining☆Tornado“ erhöht die Anzahl der Schadensinstanzen von Mouchette in dieser Runde um +1."
+    Text = "„Glänzender☆Wirbelsturm\" erhöht die Schadensanzahl von Mouchette in dieser Runde um +1."
   },
   AwakerPotency_122474_PotencyName = {
     Text = "Eine Zukunft erschaffen"
@@ -95,9 +95,7 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_125356_PotencyDesc = {
     Text = "„Tiefes Verlangen„: Embryofusion +15. Für jeden 1% Schadenamplifikation, den Xu, ihre Schicksräder und Bündnisse haben, erhöht sich die durch diesen Effekt gewonnene Embryofusion um +0,2."
   },
-  AwakerPotency_125356_PotencyName = {
-    Text = "Feindschaft des Herzens"
-  },
+  AwakerPotency_125356_PotencyName = {Text = "Liebesleid"},
   AwakerPotency_125357_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
@@ -105,22 +103,22 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_125359_PotencyDesc = {
-    Text = "Maximalanzahl der \"Verzauberung\"-Stapel erhöht sich von 5 auf 10. \"Nebelgebundener Schwur\" verdoppelt den \"Resonanz\"-Effekt für die nächste durch ihn selbst ausgelöste Instanz."
+    Text = "„Betrunkenheit\" Obergrenze erhöht sich von 5 auf 10. „Gelübde im Nachtnebel\" verdoppelt den „Resonanz\"-Effekt, der bei der nächsten Auslösung selbst ausgelöst wird."
   },
   AwakerPotency_125359_PotencyName = {
-    Text = "Nirvanas Kuss"
+    Text = "Kuss des Paradieses"
   },
   AwakerPotency_125360_PotencyDesc = {
     Text = "Embryofusion +100. Bei der Wahl von „Versprochen„ wird das verursachte „Gift„ und die „Betrunkenheit„ verdreifacht; bei der Wahl von „Seelenraub„ wird für jeden entfernten Stapel „Betrunkenheit„ Blutroter Ofen in Höhe von 20% KON angesammelt."
   },
   AwakerPotency_125360_PotencyName = {
-    Text = "Karmisches Grab"
+    Text = "Die Beerdigung der unglücklichen Liebe"
   },
   AwakerPotency_125361_PotencyDesc = {
-    Text = "„Schlag“ und „Verteidigung“ erhalten Resonanz 3: zusätzlich 15 Aliemus erhalten."
+    Text = "„Schlag\" und „Verteidigung\" erhalten Resonanz 3: Zusätzlich erhält man 15 Punkte Aliemus."
   },
   AwakerPotency_125361_PotencyName = {
-    Text = "Ventilator und Sense"
+    Text = "Fächer und Sense"
   },
   AwakerPotency_13057_PotencyDesc = {
     Text = "Erwecken „Selbstinhaftierung\" wird verstärkt: Beim Spielen erhält ein anderer Erweckter Körper mit dem niedrigsten Aliemus 80 Aliemus."
@@ -139,7 +137,7 @@ local Text_AwakerPotency = readonly({
     Text = "lachend spielen"
   },
   AwakerPotency_13060_PotencyDesc = {
-    Text = "“Quid pro quo“-Basisregeneration von Leben und Abwerfregeneration erhöhen sich um 20%, für jede abgelegte Karte zusätzlich regeneriere Leben und erhalte shield in gleicher Menge"
+    Text = "„Äquivalenter Austausch“ erhöht die Basis-LP-Wiederherstellung und LP-Wiederherstellungseffekte durch Abwerfen um 20 %. Für jede abgeworfene Karte werden zusätzliche LP wiederhergestellt und ein gleich hoher Schild erhalten."
   },
   AwakerPotency_13060_PotencyName = {
     Text = "Tod entkommen"
@@ -157,7 +155,7 @@ local Text_AwakerPotency = readonly({
     Text = "Unendlicher Kanal"
   },
   AwakerPotency_13064_PotencyDesc = {
-    Text = "Erhöhe den von Nymphaea verursachten Gift-Effekt um 50 % für 3 Runden."
+    Text = "Erhöhe den von Nymphaea verursachten Gift-Schaden um 50%, dauert 3 Runden"
   },
   AwakerPotency_13064_PotencyName = {
     Text = "Ewiges Begräbnis im tiefen Meer"
@@ -190,7 +188,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13074_PotencyDesc = {
-    Text = "Ein Tentakel greift 5 Mal an und erhält einen 25%igen Konter auf den verursachten Schaden."
+    Text = "Lass 1 Tentakel 5 Mal angreifen und erhalte 25% Gegenangriff auf verursachten Schaden."
   },
   AwakerPotency_13074_PotencyName = {
     Text = "sturer Wille"
@@ -247,7 +245,7 @@ local Text_AwakerPotency = readonly({
     Text = "Nachahmungstäter"
   },
   AwakerPotency_13086_PotencyDesc = {
-    Text = "„Schlag\": Für jede Stufe <VulnerabilityIconKeywords:verwundbar> am Ziel erhöht sich die Embryofusion um +5%, maximal bis zu 30%."
+    Text = "„Schlag\": Für jede Stufe verwundbar am Ziel erhöht sich die Embryofusion um +5%, maximal bis zu 30%."
   },
   AwakerPotency_13086_PotencyName = {Text = "Zeuge"},
   AwakerPotency_13087_PotencyDesc = {
@@ -275,7 +273,7 @@ local Text_AwakerPotency = readonly({
     Text = "„Wirbel! Strömung! Kugel!“ verursacht zusätzlich Reinen SCH in Höhe von 0,5% der Max LP des Ziels. Reichsbeherrschung +50 nach dem Einsatz von „Abgrund! Wirbel! Kanone!“.\nFür jeden Punkt Reichsbeherrschung, den Mosk, ihre Schicksräder und Bündnisse besitzen: „Wirbel! Strömung! Kugel!“ verursacht zusätzlichen Reinen SCH in Höhe von 0,005% der Max LP des Ziels, und die nach dem Einsatz von „Abgrund! Wirbel! Kanone!“ gewonnene Reichsbeherrschung wird um 0,5 erhöht."
   },
   AwakerPotency_130904_PotencyName = {
-    Text = "Endlose aufbrandende Gezeiten"
+    Text = "Unaufhörliche steigende Fluten"
   },
   AwakerPotency_130905_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
@@ -314,7 +312,7 @@ local Text_AwakerPotency = readonly({
     Text = "Mosks „Schlag\" und „Verteidigung\" erhöhen die Krit. Rate der nächsten Verherrlichung von Mosk um +10%, und senken die Arithmetica-Kosten des nächsten „Laden\" um 1."
   },
   AwakerPotency_130914_PotencyName = {
-    Text = "Brüllender Abgrund"
+    Text = "Donnernder Abgrund"
   },
   AwakerPotency_130915_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
@@ -466,7 +464,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13129_PotencyDesc = {
-    Text = "Fülle deine Hand mit \"Schrei, Blut!\" mit Erschöpfung und Flüchtigkeit. Uvhash verursacht in dieser Runde 1 weiteren Schaden."
+    Text = "Fülle die Handkarte mit „Kreisch, Blut!\" mit Erschöpfung und Nichtigkeit. Uvhash verursacht diese Runde 1 zusätzliche Schadensinstanz."
   },
   AwakerPotency_13129_PotencyName = {
     Text = "Geschenk der Blutwoge"
@@ -529,7 +527,7 @@ local Text_AwakerPotency = readonly({
     Text = "Erwecken „Stagnierender Fluch\" ist verstärkt: Nachdem Aigis Verherrlichung entfesselt, wird ihre nächste „Verteidigung\" 3-mal wirksam, Grundschaden der Verherrlichung +50%."
   },
   AwakerPotency_13145_PotencyName = {
-    Text = "Kristallisierte Träne"
+    Text = "Erstarrte Träne"
   },
   AwakerPotency_13146_PotencyDesc = {
     Text = "Fügt allen Feinden zusätzlichen Reinen SCH in Höhe von 15% der Max LP des Ziels zu. Der Grundschaden von „Chaosbestie“ +100% für diesen Kampf."
@@ -574,7 +572,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13157_PotencyDesc = {
-    Text = "Keine Kosten für Traumlenkung, gleichzeitig „Hypnose-Netz“, „Tiefschlaf-Rückschlag“ und „Wortgeister-Echo“ auslösen."
+    Text = "Über-Erhöhung：Keine Kosten für Traumlenkung, gleichzeitig „Hypnose-Netz\", „Tiefschlaf-Rückschlag\" und „Wortgeister-Echo\" auslösen"
   },
   AwakerPotency_13157_PotencyName = {
     Text = "Verirrte Traumführung"
@@ -589,7 +587,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13161_PotencyDesc = {
-    Text = "„Helot: Katena“ kritischer Schaden +35%. Temporäre Handkartenobergrenze +2. Füge 1 „Grollentladung“ und „Blutfesseln“ zur Hand hinzu und reduziere deren Arithmetica-Kosten um 1."
+    Text = "„Helot: Kette\" Krit. Schaden +35%. Temporäre Handkartenobergrenze +2. Füge 1 „Entfesselter Hass\" und „Blutrote Fesseln\" zur Hand hinzu und reduziere deren Arithmetica-Kosten um 1."
   },
   AwakerPotency_13161_PotencyName = {
     Text = "Fesseln der Feindschaft"
@@ -635,7 +633,7 @@ local Text_AwakerPotency = readonly({
     Text = "Erwecken „Parameteranpassung\" wird verstärkt: Nachdem Erica die Verherrlichung entfesselt, profitiert ihre Verherrlichung zusätzlich von einem 1-fachen STR- und Wachsam-Bonus."
   },
   AwakerPotency_13174_PotencyName = {
-    Text = "Letzter Beschluss"
+    Text = "Ende-Protokoll"
   },
   AwakerPotency_13175_PotencyDesc = {
     Text = "“Enthauptungsschaden“ aktiviert sich für jede 1 Tentakel und erhöht den Kraftbonus von „Enthauptungsschaden“ um das 1-fache"
@@ -755,7 +753,7 @@ local Text_AwakerPotency = readonly({
     Text = "Ich werde mich für dich einfach in ein Monster verwandeln"
   },
   AwakerPotency_13187_PotencyDesc = {
-    Text = "Die Gesamtleistung wird um 100 % erhöht. Die kritische Rate und der kritische Schaden aller Erwecker werden um 10 % erhöht."
+    Text = "Erhalte 100% mehr STR, und alle Erweckter Körper erhalten eine Erhöhung von 10% auf Krit. Rate und Krit. Schaden."
   },
   AwakerPotency_13187_PotencyName = {
     Text = "blasses Blutkuss"
@@ -834,7 +832,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13209_PotencyDesc = {
-    Text = "Erhalte 24 Punkte Reichsmeisterschaft. Die nächste Befehlskarte von „24“ wirkt 3 Mal."
+    Text = "Erhalte 24 Reichsbeherrschung. Die nächste Befehlskarte von „24\" wirkt 3 Mal."
   },
   AwakerPotency_13209_PotencyName = {
     Text = "Verstümmelte Anatomie"
@@ -873,7 +871,7 @@ local Text_AwakerPotency = readonly({
     Text = "Wiedergeburt der Heimat"
   },
   AwakerPotency_13219_PotencyDesc = {
-    Text = "„Basisverteidigung“ erhöht den erhaltenen Schild um 25 %, wobei ein Konter gleich dem Schild erworben wird."
+    Text = "„Basisverteidigung\" erhöht den erhaltenen Schild um 25% und gewährt zusätzlich einen Konter in gleicher Höhe wie der Schild."
   },
   AwakerPotency_13219_PotencyName = {
     Text = "Verwelktes Lied"
@@ -1001,7 +999,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13236_PotencyDesc = {
-    Text = "Zu Beginn der Runde stelle HP entsprechend [Arg1]% von Dolls KON wieder her, dauert 3 Runden. (Der Effekt skaliert mit dem Fertigkeitslevel von „Rationalität, Wahrheit und Realität“)."
+    Text = "Zu Beginn der Runde LP entsprechend [Arg1] % von Dolls KON regenerieren, dauert 3 Runden.(Der Effekt erhöht sich mit dem Level von „Vernunft, Wahrheit, und Realität \")."
   },
   AwakerPotency_13236_PotencyName = {
     Text = "Geistesanalyse"
@@ -1289,7 +1287,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13271_PotencyDesc = {
-    Text = "Lässt die nächsten 3 Befehlskarten von Sorel 2 Mal aktiv werden. Jedes Mal, wenn dieses Erheben Schaden verursacht, heilt es am Ende der Runde Lebenspunkte in Höhe von CON [Arg1]%."
+    Text = "Bewirkt, dass die nächsten 3 Befehlskarten von Sorel 2-mal wirksam werden. Jedes Mal, wenn diese Verherrlichung Schaden verursacht, stellt sie am Rundenende LP in Höhe von [Arg1] % KON wieder her."
   },
   AwakerPotency_13271_PotencyName = {
     Text = "Unendliches Verlangen der Rose"
@@ -1349,7 +1347,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13287_PotencyDesc = {
-    Text = "Lege 3 Karten „Farblose Träume“, die die Heilung um 50% erhöhen, in die Hand und füge Erschöpfung hinzu."
+    Text = "Füge 3 „Farbloser Traum\"-Karten, die die Regeneration um 50% erhöhen, in die Hand ein und füge Kosten hinzu."
   },
   AwakerPotency_13287_PotencyName = {
     Text = "Wächterin der Göttin"
@@ -1382,7 +1380,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13295_PotencyDesc = {
-    Text = "Mische 1 <DerivativeCardKeywords_43:\"Wunderbares Gericht\"> in den Ziehstapel und den Ablagestapel."
+    Text = "Mische je 1 <DerivativeCardKeywords_43:„Wunderbare Küche\"> in den Ziehstapel und den Ablagestapel."
   },
   AwakerPotency_13295_PotencyName = {
     Text = "Reichhaltiges Mahl"
@@ -1457,7 +1455,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13314_PotencyDesc = {
-    Text = "Schild erhalten +200 %. „Die verlorene Kunst“ und „Grundschlag“ genießen während dieses Kampfes einen zusätzlichen Schildbonus von 100 %."
+    Text = "Erhaltener Rollen-Schild +200 %. „Die verlorene Kunst\" und „Basisschlag\" erhalten in diesem Kampf einen zusätzlichen 100 % Rollen-Schild-Bonus."
   },
   AwakerPotency_13314_PotencyName = {
     Text = "Versprechen des Korallenmeers"
@@ -1481,7 +1479,7 @@ local Text_AwakerPotency = readonly({
     Text = "Alles für die Gerechtigkeit"
   },
   AwakerPotency_13320_PotencyDesc = {
-    Text = "Füge 1 „Kampfhaltung“ und „Präzisionsschnitt“ mit Erschöpfung zu deiner Hand hinzu. Alvas kritischer Schaden in diesem Kampf erhöht sich um 25 %."
+    Text = "Füge 1 „Kampfstellung\" und „Präzisionshieb\" mit Erschöpfung deiner Hand hinzu. Alvas Krit. Schaden in diesem Kampf +25%."
   },
   AwakerPotency_13320_PotencyName = {
     Text = "Gerechtigkeit und Wahrheit gehen Hand in Hand"
@@ -1517,7 +1515,7 @@ local Text_AwakerPotency = readonly({
     Text = "Umgekehrte Natur"
   },
   AwakerPotency_13329_PotencyDesc = {
-    Text = "Beim Wählen von \"Usurp\" wird der Basis-Schaden von \"Klingenherrschaft\", der deiner Hand hinzugefügt wird, um 400 % erhöht, und die Arithmetica-Kosten werden auf 0 gesetzt. Beim Wählen von \"Dormancy\" wird \"Klingenherrschaft\" nicht hinzugefügt, stattdessen werden 2 \"Abtrennungs-Schaden\"-Karten deiner Hand hinzugefügt, die ihnen \"Verbrauchen\", \"Vorbereiten 1\" und \"Behalten\" gewähren."
+    Text = "Wenn „Usurpieren\" gewählt wird, erhöht sich der Grundschaden von „Klingenherrschaft\" um +400%, und die Arithmetica-Kosten werden zu 0. Wenn „Ruhezustand\" gewählt wird, wird „Klingenherrschaft\" nicht mehr in die Hand gelegt; stattdessen werden 2 Karten „Enthauptungsschaden\" in die Hand genommen und erhalten „Verbrauch\", „Vorbereiten 1\" und „Behalten\"."
   },
   AwakerPotency_13329_PotencyName = {
     Text = "Riesenhandgelenkstärke"
@@ -1596,7 +1594,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13349_PotencyDesc = {
-    Text = "Erhöhe das Geduldlimit um 100% für diesen Kampf, gewähre Geduld in Höhe der maximalen Gesundheit. Füge 2 „Schutzschläge“-Karten mit zusätzlichem Verbrauch deiner Hand hinzu."
+    Text = "Erhöhe das Ausdauer-Limit in diesem Kampf um 100% und gewähre Ausdauer in Höhe der Max LP. Füge 2 „Angreifen zu schützen\"-Karten mit zusätzlichem Verbrauch deiner Hand hinzu."
   },
   AwakerPotency_13349_PotencyName = {
     Text = "Wunsch erfüllen"
@@ -1611,10 +1609,10 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13353_PotencyDesc = {
-    Text = "\"Battle Thirst\" wird verstärkt: Nachdem Lotan \"Verteidigung\" gespielt hat, aktiviert die nächste \"Klinge des Widerspruchs\", die in dieser Runde gespielt wird, 2 Mal."
+    Text = "Gnosis-Erwecken „Kampfeslust\" erhält Verstärkung, und Lotan aktiviert die nächste „Klinge des Trotzes\" in dieser Runde 2 Mal, nachdem er „Verteidigung\" gespielt hat."
   },
   AwakerPotency_13353_PotencyName = {
-    Text = "Ursprünglicher Leviathan"
+    Text = "Uralte Walgesänge"
   },
   AwakerPotency_13354_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
@@ -1711,10 +1709,10 @@ local Text_AwakerPotency = readonly({
     Text = "Erwecken „Losgelöstes Gewebe\" wird verstärkt: Dolls „Schlag\" und „Verteidigung\" erzeugen jetzt auch Rollen-Schild."
   },
   AwakerPotency_13376_PotencyName = {
-    Text = "Ego umstrukturiert"
+    Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13377_PotencyDesc = {
-    Text = "Erhöht den Effekt der entsprechenden Emotion auf 600%. Erhalte 3 universelle „Metapher“: Wird bei der nächsten Gedichtsprung als „Metapher“ für beliebige Emotionen verwendet und verbraucht."
+    Text = "Der Effekt-Zuwachs für die entsprechende Emotion erhöht sich auf 600%. Erhalte 3 Stapelungen universal „Metapher,\" die als „Metapher\" für beliebige Emotionen behandelt werden können. Universale Metapher wird beim Auslösen eines Sprung-Effekts vorrangig verbraucht."
   },
   AwakerPotency_13377_PotencyName = {
     Text = "Tinte zum Gedicht"
@@ -1817,7 +1815,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13406_PotencyDesc = {
-    Text = "Reduziert vorübergehend die Stärke aller Feinde um [Arg1]% ihrer DEF (steigt mit dem Level des Sternenkreisel)."
+    Text = "Reduziert temporär die Stärke aller Feinde um [Arg1]% ihrer VERT (steigt mit dem Level der Wiege der Sterne)."
   },
   AwakerPotency_13406_PotencyName = {
     Text = "Der neue Sprout, der aus dem Kokon hervorgeht"
@@ -1832,7 +1830,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13410_PotencyDesc = {
-    Text = "Gewährt zusätzlich 24% ATK-STÄRKE und Tentakelschaden. Bei den nächsten 5-maligen Ausspielen von „Drüsenspaltung“ ziehe 1 Karte."
+    Text = "Erhalte zusätzlich 24% ANGskraft und Tentakelschaden. Danach wird beim 5-maligen Ausspielen von „Drüsenteilung\" jeweils 1 Karte gezogen."
   },
   AwakerPotency_13410_PotencyName = {
     Text = "Quallenkollektion"
@@ -1859,7 +1857,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13419_PotencyDesc = {
-    Text = "Zusätzlich werden 2 Kopien von „Sakrament“ in die Hand gelegt, das Tentakel-Limit und die Tentakel-Anzahl werden um +1 erhöht."
+    Text = "Zusätzlich werden 2 „Sakrament\" in die Hand gelegt, das Tentakel-Limit und die Tentakelanzahl werden um +1 erhöht."
   },
   AwakerPotency_13419_PotencyName = {
     Text = "Ohne die Leiden anderer erfahren zu haben"
@@ -1910,7 +1908,7 @@ local Text_AwakerPotency = readonly({
     Text = "Erwecken „Entropie rückgängig gemacht„ wird verstärkt: Die Begrenzung der Aktivierungen pro Runde wird aufgehoben."
   },
   AwakerPotency_13431_PotencyName = {
-    Text = "Unendliche Singularität"
+    Text = "Unendliche Einheitssingularität"
   },
   AwakerPotency_13432_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
@@ -1941,7 +1939,7 @@ local Text_AwakerPotency = readonly({
     Text = "Erwecken „Rittereifer\" erhält Verstärkung, die Stärke, die Ogier durch „Rittereifer\" erhält, wird zusätzlich um 50% erhöht. Nachdem in diesem Kampf Todwiderstand ausgelöst wurde, wird die Temporäre STR, die Ogiers Verherrlichung erhält, auf das 3-Fache erhöht."
   },
   AwakerPotency_13440_PotencyName = {
-    Text = "Todeslose Loyalität"
+    Text = "Loyalität, bis zum Tod treu"
   },
   AwakerPotency_13441_PotencyDesc = {
     Text = "“Funktionale Überlastung“ erhält Sprung: hat gleichzeitig zwei Effekte von Schaden und Schild"
@@ -1994,7 +1992,7 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_13452_PotencyName = {Text = "Seele"},
   AwakerPotency_13453_PotencyDesc = {
-    Text = "\"Gesetz der Stärkeren\" entfernt alle feindlichen str und erhält zusätzlich vorübergehende str, die dem entfernten Betrag entspricht."
+    Text = "„Das Gesetz des Stärkeren\" wird geändert, um alle Kraftboni der Feinde zu stehlen, die zu Beginn der nächsten Runde zurückkehren."
   },
   AwakerPotency_13453_PotencyName = {
     Text = "Ein Berg, zwei Tiger"
@@ -2061,7 +2059,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13471_PotencyDesc = {
-    Text = "Aktueller Rollen-Schild +50%, ignoriert das Schild-Limit. Gegenangriff-Auslöserate wird auf 500% erhöht."
+    Text = "<OverLimitUtlSkillKeywords:Über-Erhöhung>: Die Schildgenerierung dieser Verherrlichung ignoriert das Schildlimit, und der Multiplikator des Gegenangriff-Auslösers wird auf 500% erhöht."
   },
   AwakerPotency_13471_PotencyName = {
     Text = "Motor gestartet!"
@@ -2127,7 +2125,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13489_PotencyDesc = {
-    Text = "Wende <WeaknessIconKeywords:Schwäche> und <VulnerabilityIconKeywords:verwundbar> auf alle Feinde für 1 Runde an. Die nächste freigegebene Posse wirkt 2 Mal."
+    Text = "Wende <WeaknessIconKeywords:Symptom: Schwäche> und <VulnerabilityIconKeywords:Verwundbar> auf alle Gegner für 1 Runde an. Die nächste freigegebene Posse wirkt 2 Mal."
   },
   AwakerPotency_13489_PotencyName = {
     Text = "Unendliches Denk-Labyrinth"
@@ -2148,7 +2146,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13495_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Über-Erhöhung>: Führe einen Aufstieg aller „Grünen Flammen\" und „Verdorbenen Flammen\" in der Hand zu „Tödlichen Flammen\" durch. Zu Beginn jeder der nächsten 3 Runden wird dieser Effekt 1 Mal wiederholt."
+    Text = "Über-Erhöhung: Führe einen Aufstieg aller „Grünen Flammen\" und „Verdorbenen Flammen\" in der Hand zu „Tödlichen Flammen\" durch. Zu Beginn jeder der nächsten 3 Runden wird dieser Effekt 1 Mal wiederholt."
   },
   AwakerPotency_13495_PotencyName = {
     Text = "Todeszeichen erscheint"
@@ -2199,7 +2197,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13509_PotencyDesc = {
-    Text = "Temporäres Handkartenlimit +2, füge 2 Karten „unregelmäßige Form“ hinzu, und Helot erhält +25% kritischen Schaden."
+    Text = "Über-Erhöhung: Temporäre Handkartenobergrenze +2, und füge 2 Karten „unregelmäßige Form\" hinzu, Helot erhält 25% kritischen Schaden"
   },
   AwakerPotency_13509_PotencyName = {
     Text = "Blut für Blut"
@@ -2220,10 +2218,10 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13516_PotencyDesc = {
-    Text = "„Erwecke die erste Doktrin“ erhält eine Verstärkung, die Ramonas Basis-DMG bei jeder Aktivierung um zusätzlich 10 % erhöht."
+    Text = "Gnosis-Erwecken „Erste Doktrine\" erhält Verstärkung, die bei jeder Aktivierung den Grundschaden, den Ramona verursacht, um zusätzlich 10 % erhöht."
   },
   AwakerPotency_13516_PotencyName = {
-    Text = "Erhabenes Temperieren"
+    Text = "Apex' Veredelung"
   },
   AwakerPotency_13517_PotencyDesc = {
     Text = "“Geschlossene Schöpfung“ erhält sofort einen Schild in Höhe von [Arg1]% der VERT. (Effekt steigt mit dem Level von „Geschlossene Schöpfung“)"
@@ -2280,7 +2278,7 @@ local Text_AwakerPotency = readonly({
     Text = "Erwecken „Selbstvermehrung\" wird verstärkt: Auritas „Schlag\" verursacht Durchstechschaden und löst 2 zusätzliche Schadensinstanzen aus."
   },
   AwakerPotency_13530_PotencyName = {
-    Text = "Sprudelnde Freundschaft"
+    Text = "Glänzend Freund"
   },
   AwakerPotency_13531_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
@@ -2301,7 +2299,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13536_PotencyDesc = {
-    Text = "Schildgewinn um 200% erhöht, Ogiers Schadensinstanzen +1, hält 3 Runden an."
+    Text = "Die erhaltenen Schilde erhöhen sich um 200%, Ogiers Schadensausgaben +1, hält 3 Runden an."
   },
   AwakerPotency_13536_PotencyName = {
     Text = "Widmung der Entschlossenheit"
@@ -2334,7 +2332,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13544_PotencyDesc = {
-    Text = "Erhaltener Schaden → Heilungseffekt der Purpurnen Ofens +250 %. „Grundschlag“ und „Ende des Leidens“ erhalten einen zusätzlichen STR-Bonus von 100 %. Innerhalb dieser Erkundung wird das Limit des Purpurnen Ofens um 2 % der maximalen HP erhöht, bis zu 10 %."
+    Text = "Der Effekt der Umwandlung des erlittenen Schadens in die Heilung des Blutroten Ofens wird um 250 % erhöht. „Minimalistischer Schlag\" und „Ende des Leidens\" profitieren zusätzlich von einem 100 %igen STR-Bonus. In dieser Erkundung wird das Limit des Blutroten Ofens um 2 % der Max LP erhöht, maximal jedoch um 10 %."
   },
   AwakerPotency_13544_PotencyName = {
     Text = "Schöpfungsritual"
@@ -2376,7 +2374,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13555_PotencyDesc = {
-    Text = "Befehle allen Tentakeln, am Rundenende zweimal anzugreifen."
+    Text = "Am Rundenende befehle allen Tentakeln, 2 Mal anzugreifen."
   },
   AwakerPotency_13555_PotencyName = {
     Text = "Versprochener Tag"
@@ -2427,7 +2425,7 @@ local Text_AwakerPotency = readonly({
     Text = "Vergessen von mir und der Welt"
   },
   AwakerPotency_13566_PotencyDesc = {
-    Text = "„Basisangriff“ verursacht 2 Schadensinstanzen und erhält einen temporären Konter von 50 % Schaden."
+    Text = "„Basisschlag\" verursacht 2 Mal Schaden und erhält einen vorübergehenden Konter in Höhe von 50% des Schadens."
   },
   AwakerPotency_13566_PotencyName = {
     Text = "Zwillingssterne"
@@ -2463,7 +2461,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13574_PotencyDesc = {
-    Text = "Gewährt dem ausgewählten Erwecker zu Beginn der Runde 35 Aliemus für 3 Runden."
+    Text = "Gewährt dem gewählten Erweckten Körper zu Beginn der Runde 35 Aliemus, dauert 3 Runden."
   },
   AwakerPotency_13574_PotencyName = {Text = "Zeitfalte"},
   AwakerPotency_13575_PotencyName = {
@@ -2562,7 +2560,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13600_PotencyDesc = {
-    Text = "Zusätzlich 2 Kopien von „Tausend Fata Morgana“ auf die Hand legen und den Grundschaden von „Schädelreaver“ in diesem Kampf um 50% erhöhen."
+    Text = "Zusätzlich erhält man 2 Kopien von „Tausend-Fata Morgana\" auf die Hand, der Grundschaden von „Schädelräuber\" wird in diesem Kampf um 50% erhöht."
   },
   AwakerPotency_13600_PotencyName = {
     Text = "Phantomnebel"
@@ -2632,7 +2630,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13620_PotencyDesc = {
-    Text = "Füge allen Feinden \"Verwundbar\" zu, bevor du Schaden verursachst. Erhalte einen Gegenschlag in Höhe von [Arg1]% des ATK."
+    Text = "Füge allen Gegnern vor dem Schaden „Verwundbar \" zu. Erhalte einen Gegenangriff in Höhe von [Arg1] % der ANGskraft."
   },
   AwakerPotency_13620_PotencyName = {
     Text = "süß wie Honig"
@@ -2692,7 +2690,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13637_PotencyDesc = {
-    Text = "Setze die Arithmetica-Kosten von 5 zufälligen Karten in der Hand bis zum Ende der Runde auf 0."
+    Text = "Setze die Arithmetica-Kosten von 5 zufälligen Handkarten bis zum Ende der Runde auf 0."
   },
   AwakerPotency_13637_PotencyName = {
     Text = "Rhythmen, die das Universum durchziehen"
@@ -2786,7 +2784,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13673_PotencyDesc = {
-    Text = "Ziehe 2 Befehlskarten von Agrippa, die keine Schlag- oder Verteidigungskarten sind. Verringere die Arithmetica-Kosten von 2 solchen Karten in dieser Runde um 1."
+    Text = "Ziehe 2 Befehlskarten von Agrippa, die weder Schlag noch Verteidigung sind. Reduziere die Arithmetica-Kosten von 2 solcher Karten in dieser Runde um 1."
   },
   AwakerPotency_13673_PotencyName = {
     Text = "Labyrinthherr"
@@ -2874,7 +2872,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13694_PotencyDesc = {
-    Text = "Füge 1 Karte „Ultimative Versammlung!“ mit <DepleteIconKeywords:Erschöpfen> der Hand hinzu."
+    Text = "Füge 1 Karte „Ultimatives Versammeln!\" mit <DepleteIconKeywords:Erschöpfen> der Hand hinzu."
   },
   AwakerPotency_13694_PotencyName = {
     Text = "Überraschungsangriff!"
@@ -2892,7 +2890,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13699_PotencyDesc = {
-    Text = "Das Gift, das von \"The Tolling Bell\" aufgetragen wird, erhöht sich um 100%, wobei ein Schild gewonnen wird, der [Arg1]% der Verteidigung entspricht (der Effekt erhöht sich mit dem Level von \"The Tolling Bell\")."
+    Text = "„Totenglocke \" erhöht die zugefügten Gift-Effekte um 100 % und erhält einen Schild in Höhe von [Arg1] % der VERT(Effekt steigt mit dem Level von „Totenglocke\")."
   },
   AwakerPotency_13699_PotencyName = {
     Text = "Meereskörper"
@@ -2919,7 +2917,7 @@ local Text_AwakerPotency = readonly({
     Text = "“Schlag“ oder “Verteidigung“ ziehe 1 Karte “Tiefseehymne“, maximal 1 Mal pro Runde aktiv."
   },
   AwakerPotency_13704_PotencyName = {
-    Text = "Profane Apokalypse"
+    Text = "Gotteslästerung Ende"
   },
   AwakerPotency_13705_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
@@ -2928,7 +2926,7 @@ local Text_AwakerPotency = readonly({
     Text = "Der “Schraubendreher“ erhöht den Tentakelschaden, den Schild und den Gesamtschaden um 10%, und für jeden Punkt Silberner Schlüssel Aufladelevel erhöht sich dieser zusätzlich um 0,2%."
   },
   AwakerPotency_13706_PotencyName = {
-    Text = "Die Bitte des Kniefälligen"
+    Text = "Das Gebet der Knienenden"
   },
   AwakerPotency_13710_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
@@ -2990,7 +2988,7 @@ local Text_AwakerPotency = readonly({
     Text = "Ahnengeleit"
   },
   AwakerPotency_13726_PotencyDesc = {
-    Text = "Erhalte 3 Stapel Negentropie, ignoriere das Stapellimit. Setze die Arithmetica-Kosten der kopierten Karten auf 0."
+    Text = "Erhalte 3 Stapelungen Negentropie, ignoriere das Stapelungslimit. Reduziere die Arithmetica-Kosten kopierter Karten auf 0."
   },
   AwakerPotency_13726_PotencyName = {
     Text = "Finger, die sich nach der Vergangenheit ausstrecken"
@@ -2999,7 +2997,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_13728_PotencyDesc = {
-    Text = "Die Anzahl der Schadensattacken der „Chaosbestie“ erhöht sich um 1. Zusätzlich werden 2 „Grundschläge“ mit <DepleteIconKeywords:Verbrauch> und Nichtigkeit in die Hand gelegt."
+    Text = "Die Anzahl der Schadensattacken der „Chaosbestie“ erhöht sich um 1. Zusätzlich werden 2 „Grundschläge“ mit Verbrauch und Nichtigkeit in die Hand gelegt."
   },
   AwakerPotency_13728_PotencyName = {
     Text = "Alte Einsamkeit"
@@ -3196,13 +3194,13 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_148465_PotencyDesc = {
-    Text = "Der Rollen-Schild- und Stärke-Multiplikator von „Herz des Ritters, ungetrübt“ erhöht sich um 20%, und jeder Stapel „Dunkle Strömung“ erhöht den Krit. Schaden von Eidbrecher·Ogier um 10%.\nFür jede 1% Krit. Rate des Erweckers, Schicksrads und Bündnisses von Eidbrecher·Ogier erhöht sich der Rollen-Schild- und Stärke-Multiplikator von „Herz des Ritters, ungetrübt“ zusätzlich um 0,6%, und jeder Stapel „Dunkle Strömung“ erhöht den Krit. Schaden von Eidbrecher·Ogier zusätzlich um 0,3%."
+    Text = "Multiplikatoren für Schild- und STR-Erzeugung von „Ungefallenes Herz“ +10 %. Jeder Stapel von „Unterströmung“ gewährt Ogier: Eidgebunden +10 % Krit. Schaden.\nFür jedes 1 % Krit. Rate, das von Ogier: Eidgebunden und seinem ausgerüsteten WoD & Bündnis bereitgestellt wird, erhöhen sich die Multiplikatoren für Schild- und STR-Erzeugung von „Ungefallenes Herz“ zusätzlich um +0,3 % und der durch jeden Stapel von „Unterströmung“ gewährte Krit. Schaden zusätzlich um +0,3 %."
   },
   AwakerPotency_148465_PotencyName = {
     Text = "Wächter der Sache"
   },
   AwakerPotency_148466_PotencyDesc = {
-    Text = "Erwecken „Symbiose mit dem Schwarzen Sumpf“ wird verstärkt, der Grundschaden von „Sündenbefleckter Speerkopf“ wird um 100% erhöht, genießt zusätzlich einen Kraftbonus von 200%, und der Schild-Verstärkungseffekt von „Verteidigung“ beträgt 100%."
+    Text = "Erwecken „Fleisch als Festung“ wird verstärkt.\n„Sündenbefleckter Speer“ erhält +200 % Grundschaden und einen zusätzlichen STR-Bonus von 400 %. Die Basis-Schild-Erhöhung für „Verteidigung“-Karten von Ogier: Eidgebunden wird zu 100 %."
   },
   AwakerPotency_148466_PotencyName = {
     Text = "Schwur, wie er von Anfang an war"
@@ -3217,10 +3215,10 @@ local Text_AwakerPotency = readonly({
     Text = "Die gewonnene Stärke beträgt das 3-fache der ursprünglichen Menge."
   },
   AwakerPotency_148469_PotencyName = {
-    Text = "Ich bin die Mauer"
+    Text = "Eid auf das Morgen"
   },
   AwakerPotency_148470_PotencyDesc = {
-    Text = "Jeder Stapel „Dunkle Strömung“ ändert den Gesamtschaden-Verstärkungs-Effekt der Befehlskarte auf 50%, und für jeden Stapel „Dunkle Strömung“, der durch „Herz des Ritters, ungetrübt“ verbraucht wird, ändert sich der Rollen-Schild- und Stärke-Verstärkungs-Effekt auf 50%."
+    Text = "Jeder Stapel von „Unterströmung“ erhöht jetzt den Gesamtschaden der Befehlskarten von Ogier: Eidgebunden um 50 %. Die durch „Ungefallenes Herz“ für jeden verbrauchten Stapel von „Unterströmung“ bereitgestellte Basis-Schild- und STR-Erhöhung wird zu 50 %."
   },
   AwakerPotency_148470_PotencyName = {
     Text = "Gefallen für das Große Ganze"
@@ -3235,10 +3233,125 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_148474_PotencyDesc = {
-    Text = "„Schlag“ erhält 1 zusätzliche Wirkung."
+    Text = "„Schlag\" hat 1 zusätzliche Wirkung. <TurnUniqueKeywords:Einmalig pro Zug>: Zieht beim Spielen von „Schlag\" 1 „Sündenbefleckter Speer\"."
   },
   AwakerPotency_148474_PotencyName = {
     Text = "Im Schimmer erinnert"
+  },
+  AwakerPotency_152482_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_152483_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_152484_PotencyDesc = {
+    Text = "„Der Schläfer der Heide\" erhält einen um 50 % erhöhten Multiplikator für Permanente STR. Allen Trank-Materialien wird der Effekt „Alle Feinde erleiden in dieser Runde 10 % mehr aktiven oder Tentakelschaden\" hinzugefügt."
+  },
+  AwakerPotency_152484_PotencyName = {
+    Text = "Pakt des Tempels"
+  },
+  AwakerPotency_152485_PotencyDesc = {
+    Text = "Erwecken „Pergamentrolle“ wird verstärkt. Vivians Fähigkeiten kosten 1 Arithmetica weniger."
+  },
+  AwakerPotency_152485_PotencyName = {
+    Text = "Einmal-im-Leben-Trank"
+  },
+  AwakerPotency_152486_PotencyDesc = {
+    Text = "Die LP-Wiederherstellung wird verdreifacht."
+  },
+  AwakerPotency_152486_PotencyName = {
+    Text = "Die gesättigte Dunkelheit"
+  },
+  AwakerPotency_152487_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_152488_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_152489_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_152490_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_152491_PotencyDesc = {
+    Text = "Die STR-Skalierung von „Suppe regnet von oben“ wird um 100 % erhöht, zuzüglich weiterer 5 % für je 1 % Krit. Rate von Vivian selbst, ihrer WoD und ihrem Bündnis. „Was gerade zur Hand ist“ gewährt dem ausgewählten Erwecker +10 % vorübergehende Krit. Rate, zuzüglich weiterer 0,3 % für je 1 % Krit. Rate von Vivian selbst, ihrer WoD und ihrem Bündnis. Dieser Effekt wird durch „Kochende Wut“ verstärkt."
+  },
+  AwakerPotency_152491_PotencyName = {Text = "Thronerbe"},
+  AwakerPotency_152492_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_152493_PotencyDesc = {
+    Text = "Einmalig pro Zug: Nachdem Vivian einen einfachen „Schlag“ oder eine einfache „Verteidigung“ gespielt hat, ziehe 1 ihrer Fähigkeiten und priorisiere dabei eine Fähigkeit, die sich noch nicht auf deiner Hand befindet."
+  },
+  AwakerPotency_152493_PotencyName = {
+    Text = "Unreiner Krötengott"
+  },
+  AwakerPotency_152494_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_152495_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_152496_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_153812_PotencyDesc = {
+    Text = "Der Schaden, der Schild und die LP-Wiederherstellung von Tulu: Herrscher werden vorübergehend um 35 % erhöht. Entdecke stattdessen 3 aus 10 Fähigkeitskarten des aktuellen Reiches und erhalte sofort 3 Arithmetica."
+  },
+  AwakerPotency_153812_PotencyName = {
+    Text = "Unendliche Milliarden von Strahlendheit"
+  },
+  AwakerPotency_153813_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_153814_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_153815_PotencyDesc = {
+    Text = "„Basisschlag“ und „Einfache Verteidigung“ gewähren Tulu: Herrscher 3 % Krit. Rate und Krit. Schaden, bis zu 30 %. Wenn der Todwiderstand während der Erkundung zum ersten Mal ausgelöst wird, füge deiner Hand 1 „Echos der Vergangenheit“ hinzu."
+  },
+  AwakerPotency_153815_PotencyName = {
+    Text = "Nicht existierende Existenz"
+  },
+  AwakerPotency_153816_PotencyDesc = {
+    Text = "Die Krit. Rate von „Umlaufende Bahn“ und „Basisschlag“ wird um 10 % erhöht. Für jede Wutladung-Stufe, die Tulu: Herrscher und sein ausgerüstetes WoD und Bündnis gewähren, erhalten „Umlaufende Bahn“ und „Basisschlag“ zusätzlich +0,75 % Krit. Rate."
+  },
+  AwakerPotency_153816_PotencyName = {
+    Text = "Göttliche Herrschaftsfähigkeit"
+  },
+  AwakerPotency_153817_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_153818_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_153819_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_153820_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_153821_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_153822_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_153823_PotencyDesc = {
+    Text = "“In „Vereinigung der Einsichten“ erhält die entdeckte Karte Vorbereitungsstufe 1.“"
+  },
+  AwakerPotency_153823_PotencyName = {
+    Text = "Allwissenheit und Allmacht"
+  },
+  AwakerPotency_153824_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_153825_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
+  },
+  AwakerPotency_153826_PotencyName = {
+    Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_21727_PotencyDesc = {
     Text = "„Sieben Künste und Tugenden\" erhöht Rollen-Schild und temp. Stärke um 20%. Wenn sich der Charakter im Zustand der Zerbrechlichkeit befindet, gewährt „Sieben Künste und Tugenden\" zusätzlich 33% Schild."
@@ -3301,7 +3414,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_54169_PotencyDesc = {
-    Text = "Jedes Mal, wenn Schaden verursacht wird, wende zufällig 1 wunderbaren Debuff auf das Ziel an. Wähle 1 zusätzliche Karte, wenn du \"Rondino\" hinzufügst."
+    Text = "Bei jedem verursachten Schaden wird zufällig 1 Seltsamer negativer Effekt auf das Ziel angewandt. Wähle 1 zusätzliche Karte beim Hinzufügen von „Rondino„."
   },
   AwakerPotency_54169_PotencyName = {
     Text = "Sonata des Endes"
@@ -3361,7 +3474,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_54184_PotencyDesc = {
-    Text = "Der Schaden, die Schildgenerierung und die Heilung von Tawil erhöhen sich vorübergehend um 35 %. Entdecke 3 Fähigkeitskarten aus 10 anstelle von 5 aktuellen Karten des Bereichs und erhalte sofort 3 Arithmetica."
+    Text = "Tawils Schaden, Rollen-Schild und LP-Wiederherstellung erhöhen sich vorübergehend um 35%. Entdecke 3 Fähigkeitskarten aus 10 statt 5 aktuellen Reichskarten und erhalte sofort 3 Arithmetica."
   },
   AwakerPotency_54184_PotencyName = {
     Text = "Unendliche Milliarden von Strahlendheit"
@@ -3433,7 +3546,7 @@ local Text_AwakerPotency = readonly({
     Text = "Grundschaden, Schild und Aliemus von „Schlag\"- und „Verteidigung\"-Karten +50 %."
   },
   AwakerPotency_78970_PotencyName = {
-    Text = "Immerbrennende Flamme"
+    Text = "Status@Monster Katigora Brennender Wächter"
   },
   AwakerPotency_78971_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
@@ -3514,7 +3627,7 @@ local Text_AwakerPotency = readonly({
     Text = "Verschleierte Hingabe"
   },
   AwakerPotency_78998_PotencyDesc = {
-    Text = "Entdecke 2 Sets „Segen“-Karten mit unterschiedlichen „Geschenken“, jedes Set enthält 2 Karten. Wähle 1 Set aus, um es der Hand hinzuzufügen. Reduziere dauerhaft die STR aller Feinde um 9% von Caraboos VERT."
+    Text = "Entdecke 2 Sets von „Segen“-Karten mit unterschiedlichen „Geschenken“ und „Preisen“, jedes Set enthält 2 Karten. Wähle 1 Set, um es der Hand hinzuzufügen. Verringere die STR aller Gegner permanent um 9 % von Caraboos VERT."
   },
   AwakerPotency_78998_PotencyName = {
     Text = "Makelloses Märchen"
@@ -3530,12 +3643,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79001_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
-  },
-  AwakerPotency_79002_PotencyDesc = {
-    Text = "Der Schaden, die Rollen-Schilde und die LP-Heilung von Schlafender Herr von Ursprung erhöhen sich temporär um 35%. Entdecke stattdessen 3 aus 10 Fähigkeitskarten des aktuellen Reichs und erhalte sofort 3 Arithmetica."
-  },
-  AwakerPotency_79002_PotencyName = {
-    Text = "Unendliche Milliarden von Strahlendheit"
   },
   AwakerPotency_79003_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
@@ -3558,9 +3665,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79009_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
-  AwakerPotency_79010_PotencyName = {
-    Text = "Persönlichkeitsvertiefung"
-  },
   AwakerPotency_79011_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
@@ -3573,15 +3677,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79013_PotencyName = {
     Text = "An die Tür des Verstandes klopfen"
   },
-  AwakerPotency_79014_PotencyName = {
-    Text = "Persönlichkeitsvertiefung"
-  },
-  AwakerPotency_79016_PotencyDesc = {
-    Text = "“Karte zum Verständigen aller Prinzipien“ reduziert die Arithmetica-Kosten -1. “Flügel des zeitlichen Durchgangs“ fügt eine weitere „Inspiration“ in die Hand ein"
-  },
-  AwakerPotency_79016_PotencyName = {
-    Text = "unendliche Weisheit"
-  },
   AwakerPotency_79017_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
@@ -3589,9 +3684,6 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79020_PotencyName = {
-    Text = "Persönlichkeitsvertiefung"
-  },
-  AwakerPotency_79021_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79024_PotencyDesc = {
@@ -3631,9 +3723,6 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79031_PotencyName = {
-    Text = "Persönlichkeitsvertiefung"
-  },
-  AwakerPotency_79033_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79034_PotencyName = {
@@ -3693,15 +3782,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79050_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
-  AwakerPotency_79051_PotencyName = {
-    Text = "Persönlichkeitsvertiefung"
-  },
-  AwakerPotency_79052_PotencyDesc = {
-    Text = "“In „Vereinigung der Einsichten“ erhält die entdeckte Karte Vorbereitungsstufe 1.“"
-  },
-  AwakerPotency_79052_PotencyName = {
-    Text = "Allwissenheit und Allmacht"
-  },
   AwakerPotency_79053_PotencyDesc = {
     Text = "Jedes 7. Mal, wenn Caraboo „Schlag“ oder „Verteidigung“ spielt, erhält er 1 Stapel „Gott opfern“ und Entdeckt 2 „Segen“-Karten mit unterschiedlichen „Preisen“. Wähle 1 aus, um sie deiner Hand hinzuzufügen."
   },
@@ -3748,7 +3828,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79065_PotencyDesc = {
-    Text = "Erhalte 3 Tentakel. Der abgelegte Karten „Nachbeben“ Effekt wird ein weiteres Mal ausgelöst."
+    Text = "Erhalte 3 Tentakel. Der Effekt „Nachbeben\" der abgelegten Karte wird zusätzlich einmal ausgelöst."
   },
   AwakerPotency_79065_PotencyName = {
     Text = "Dem Tod mit feuriger Entschlossenheit entgegentreten"
@@ -3795,12 +3875,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79076_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
-  AwakerPotency_79077_PotencyName = {
-    Text = "Persönlichkeitsvertiefung"
-  },
-  AwakerPotency_79078_PotencyName = {
-    Text = "Persönlichkeitsvertiefung"
-  },
   AwakerPotency_79079_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
@@ -3835,10 +3909,10 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79089_PotencyDesc = {
-    Text = "Zu Beginn des Kampfes erhält Ketti Gula alle ursprünglichen Befehlskarten mit 1 Schicht „Lebende Flamme“. Für jede Schicht „Ausbrechende Flamme“, die erworben wird, erhöht sich der Grundschaden von Ketti Gula in diesem Kampf um 5%."
+    Text = "Zu Beginn des Kampfes wird 1 Stapelung „Lebendige Flamme\" auf alle Standard-Befehlskarten von Katyusha angewendet. Für jede erhaltene Stapelung „Flammeninferno\" erhöht sich Katyushas Grundschaden um +5 % für diesen Kampf."
   },
   AwakerPotency_79089_PotencyName = {
-    Text = "Endloser Fegefeuer"
+    Text = "Endlose Hölle"
   },
   AwakerPotency_79090_PotencyDesc = {
     Text = "Erwecken „Höllenfeuer neu entfachen\" ist verstärkt: Die Gesamtschaden- und STR-Effekte jeder Stapelung von „Lebendige Flamme\" werden um 30 % erhöht."
@@ -3852,16 +3926,10 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79093_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
-  AwakerPotency_79096_PotencyName = {
-    Text = "Persönlichkeitsvertiefung"
-  },
   AwakerPotency_79097_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79098_PotencyName = {
-    Text = "Persönlichkeitsvertiefung"
-  },
-  AwakerPotency_79099_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79100_PotencyDesc = {
@@ -3909,9 +3977,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79120_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
-  AwakerPotency_79121_PotencyName = {
-    Text = "Persönlichkeitsvertiefung"
-  },
   AwakerPotency_79122_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
@@ -3942,12 +4007,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79129_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
-  AwakerPotency_79131_PotencyDesc = {
-    Text = "“Grundschlag“ und “Grundlegende VERT“ verleihen dem Schlafenden Herrn von Ursprung 3 % kritische Trefferchance und kritischen Schaden, bis zu insgesamt 30 %. Beim ersten Auslösen des Todeswiderstands während der Erkundung wird eine Karte “Echos der Vergangenheit“ auf deine Hand gelegt."
-  },
-  AwakerPotency_79131_PotencyName = {
-    Text = "Nicht existierende Existenz"
-  },
   AwakerPotency_79132_PotencyDesc = {
     Text = "“Lebensrekonstruktions-Heilung“ gewährt zusätzlich 200 % der s-Energie aus Clementines s-Aufladung. Für jede entfernte Schicht von “Empathie“ erhöht sich der Basisschaden, den Clementine verursacht, um 3 %. Nach jedem Kampf erhöht sich dieser Basisschaden um 25 %."
   },
@@ -3959,9 +4018,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79133_PotencyName = {
     Text = "Du wirst dich schließlich erholen"
-  },
-  AwakerPotency_79134_PotencyName = {
-    Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79135_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
@@ -3985,7 +4041,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79141_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Über-Erhöhung>: Der durch Aphogmon verursachte Schaden, die Schilde und die LP-Heilung erhöhen sich temporär um 35%. Entdecke stattdessen 3 aus 10 Fähigkeitskarten des aktuellen Reichs und erhalte sofort 3 Arithmetica."
+    Text = "Über-Erhöhung: Der durch Aphogmon verursachte Schaden, die Schilde und die LP-Heilung erhöhen sich temporär um 35%. Entdecke stattdessen 3 aus 10 Fähigkeitskarten des aktuellen Reichs und erhalte sofort 3 Arithmetica."
   },
   AwakerPotency_79141_PotencyName = {
     Text = "Unendliche Milliarden von Strahlendheit"
@@ -4009,25 +4065,25 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79147_PotencyDesc = {
-    Text = "Orison des \"Orison\" wird zu \"Fortgeschrittenes Orison\" aufgewertet, Orison des \"Silbernen Relikts\" wird zu \"Goldrelikt\" aufgewertet。"
+    Text = "Die gemalten „Orisons\" werden zu „Fortgeschrittenen Orisons\" aufgewertet, und die gemalten „Silbernen Schöpfungen\" werden zu „Goldenen Kreationen\" aufgewertet."
   },
   AwakerPotency_79147_PotencyName = {
-    Text = "Zentrierte Komposition"
+    Text = "Zentralmarkierung"
   },
   AwakerPotency_79148_PotencyDesc = {
-    Text = "Nachdem Pickman \"Inspiration\" erschöpft, erhält er zusätzlich 50 Punkte Aelius, und kann in diesem Zug Aelius Exaltation zweimal entfesseln."
+    Text = "Nachdem Pickman „Kreativität\" verbraucht hat, erhält er zusätzlich 50 Aliemus und kann in diesem Zug 2 Mal Verherrlichung einsetzen."
   },
   AwakerPotency_79148_PotencyName = {
-    Text = "Einschreibung der Muse"
+    Text = "Der Ruf der Muse"
   },
   AwakerPotency_79149_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79150_PotencyDesc = {
-    Text = "„Angriff“ oder „Verteidigung“ zieht 1 Fähigkeit des beschworenen Erweckers, die maximal 1 Mal pro Runde aktiviert werden kann."
+    Text = "„Schlag\" oder „Verteidigung\" zieht 1 „Fähigkeit\" von eingesetzten Erweckten Körpern, wird bis zu 1 Mal pro Zug ausgelöst."
   },
   AwakerPotency_79150_PotencyName = {
-    Text = "Kreuzschraffierte Darstellung"
+    Text = "Kreuzmaltechnik"
   },
   AwakerPotency_79151_PotencyDesc = {
     Text = "Wenn „Heiliges Herz\" bei seiner 3. Nutzung erschöpft wird, bewirkt es, dass Pollux' nächste Befehlskarte 1 zusätzliches Mal wirkt."
@@ -4036,10 +4092,10 @@ local Text_AwakerPotency = readonly({
     Text = "Göttliche Offenbarung des Neuen Bundes"
   },
   AwakerPotency_79152_PotencyDesc = {
-    Text = "Für jede 1 Karte auf der Hand erhalten „Schlag“ und „Verteidigung“ zusätzlich 1 Punkt aliemus.\nJedes Mal, wenn 1 „Heiliges Herz“ gespielt wird, wird die arithmetica-Kosten für die nächste „Urteil der Reinigung“ um 1 Punkt reduziert."
+    Text = "Für jede Karte in der Hand erzeugen „Schlag \" und „Verteidigung\"+1 Aliemus.\nFür jedes gespielte „Heiliges Herz \" verringern sich die Arithmetica-Kosten des nächsten „Urteil der Befleckung\"–1."
   },
   AwakerPotency_79152_PotencyName = {
-    Text = "Flammen der Erlösung"
+    Text = "Erlösungsglanz"
   },
   AwakerPotency_79153_PotencyDesc = {
     Text = "Zu Beginn des Kampfes wird 1 „Heiliges Herz\" in deine Hand gelegt."
@@ -4057,10 +4113,10 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79157_PotencyDesc = {
-    Text = "Wenn die \"Terra Flare\" 3 Lagen von \"Lebendigem Feuer\" hat, erhöht sich der Grundschaden um 50%. Wenn der \"Final Shot\" 3 Lagen von \"Lebendigem Feuer\" hat, erhöht sich die durch Katie erhaltene Angriffskraft um 3%."
+    Text = "Wenn „Gigafackeln\" 3 Stapelungen „Lebendige Flamme\" hat, erhöht sich ihr Grundschaden um +50 %. Wenn „Schuss am Abgrund\" 3 Stapelungen „Lebendige Flamme\" hat, erhalte zusätzlich STR in Höhe von 3 % von Katyushas ANG."
   },
   AwakerPotency_79157_PotencyName = {
-    Text = "Astraler Zusammenbruch"
+    Text = "Tausend-Sterne-Schmelze"
   },
   AwakerPotency_79161_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
@@ -4102,7 +4158,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79173_PotencyDesc = {
-    Text = "In dieser Runde erhalten alle Pollux-Befehlskarten +50% Effekt von \"Sühnung durch Schmerz\"; seine nächste Befehlskarte wirkt 1 Mal mehr. Füge 1 \"Heiliges Herz\" zur Hand hinzu."
+    Text = "In diesem Zug erhalten alle Befehlskarten von Pollux +50% „Qual Erlösung\"-Effekt; seine nächste Befehlskarte wirkt 1 weiteres Mal. Lege 1 weiteres „Heiliges Herz\" in die Hand."
   },
   AwakerPotency_79173_PotencyName = {
     Text = "Licht der weißen Nacht"
@@ -4132,7 +4188,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79182_PotencyDesc = {
-    Text = "Erhalte 1 Stapel „Fantasia“ und zusätzlich „Entdecken“ 1 Mal."
+    Text = "Erhalte 1 Stapel „Rhapsodie\" und zusätzlich 1 Mal „Entdecken\"."
   },
   AwakerPotency_79182_PotencyName = {
     Text = "Kunst ist Wahnsinn"
@@ -4156,10 +4212,10 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79189_PotencyDesc = {
-    Text = "Verursache 2 zusätzliche Schadensinstanzen und wende stattdessen zufällig 5 Stacks von „Fiamma“ auf die Befehlskarten von Kathigu-Ra in der Hand an."
+    Text = "Füge 2 zusätzliche Schadensinstanzen zu, und wende stattdessen zufällig 5 Stapelungen „Lebendige Flamme\" auf Katyushas Befehlskarten auf der Hand an."
   },
   AwakerPotency_79189_PotencyName = {
-    Text = "Alle schmelzenden Wahrheit"
+    Text = "Die Wahrheit, die in allem verschmilzt"
   },
   AwakerPotency_79190_PotencyName = {
     Text = "Persönlichkeitsvertiefung"
@@ -4219,7 +4275,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79220_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Übertriebene Verherrlichung>: Der durch den Trainingsmodus verursachte Schaden, die Schilde und die LP-Heilung der verbündeten Schulkatze erhöhen sich vorübergehend um 35%. Entdecke stattdessen 3 aus 10 Fähigkeitskarten des aktuellen Reichs und erhalte sofort 3 Arithmetica."
+    Text = "Übertriebene Verherrlichung: Der durch den Trainingsmodus verursachte Schaden, die Schilde und die LP-Heilung der verbündeten Schulkatze erhöhen sich vorübergehend um 35%. Entdecke stattdessen 3 aus 10 Fähigkeitskarten des aktuellen Reichs und erhalte sofort 3 Arithmetica."
   },
   AwakerPotency_79220_PotencyName = {
     Text = "Unendliche Milliarden von Strahlendheit"
@@ -4255,7 +4311,7 @@ local Text_AwakerPotency = readonly({
     Text = "Persönlichkeitsvertiefung"
   },
   AwakerPotency_79228_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Übertriebene Verherrlichung>: Der Schaden, die Schilde und die LP-Heilung der feindlichen Trainingsmodus-Schulkatze erhöhen sich vorübergehend um 35%. Entdecke stattdessen 3 aus 10 Fähigkeitskarten des aktuellen Reichs und erhalte sofort 3 Arithmetica."
+    Text = "Übertriebene Verherrlichung: Der Schaden, die Schilde und die LP-Heilung der feindlichen Trainingsmodus-Schulkatze erhöhen sich vorübergehend um 35%. Entdecke stattdessen 3 aus 10 Fähigkeitskarten des aktuellen Reichs und erhalte sofort 3 Arithmetica."
   },
   AwakerPotency_79228_PotencyName = {
     Text = "Unendliche Milliarden von Strahlendheit"

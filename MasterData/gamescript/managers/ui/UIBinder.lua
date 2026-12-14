@@ -66,8 +66,7 @@ local function replacePluralTags(str)
     searchFrom = tagEnd + 1
   end
   table.insert(result, string.sub(str, lastEnd))
-  do return table.concat end
-  return table.concat, result, string.sub(str, lastEnd)
+  return table.concat(result)
 end
 
 local old_constructor = Binder.constructor
@@ -470,8 +469,7 @@ function Binder:GetColorText(text, wordEffectKey)
   if not colorStr then
     return text
   end
-  do return string.color, text end
-  return string.color, text, colorStr
+  return string.color(text, colorStr)
 end
 
 function Binder:SetTextColor(owner, x, y, z, w)
@@ -631,8 +629,7 @@ function Binder:SetIcon(iconType, parent, itemData)
     end)
     self._setIconDestroyed = true
   end
-  do return self.iconMgr.SetIcon, self.iconMgr, iconType, self, parent end
-  return self.iconMgr.SetIcon, self.iconMgr, iconType, self, parent, itemData
+  return self.iconMgr:SetIcon(iconType, self, parent, itemData)
 end
 
 function Binder:ClearIcon(parent)
@@ -648,8 +645,7 @@ function Binder:PlayEffect(effPath, owner, offsetX, offsetY, loop)
     end)
     self._playEffectDestroyed = true
   end
-  do return self.effectMgr.PlayEffect, self.effectMgr, effPath, owner, offsetX, offsetY end
-  return self.effectMgr.PlayEffect, self.effectMgr, effPath, owner, offsetX, offsetY, loop
+  return self.effectMgr:PlayEffect(effPath, owner, offsetX, offsetY, loop)
 end
 
 function Binder:StopEffect(eff)
@@ -801,8 +797,7 @@ function Binder:GetOrAddCanvasGroup(owner)
     local com = owner:AddComponent(TYPEOF_CanvasGroup)
     return com
   end
-  do return owner.GetComponent, owner end
-  return owner.GetComponent, owner, TYPEOF_CanvasGroup
+  return owner:GetComponent(TYPEOF_CanvasGroup)
 end
 
 function Binder:DotweenProcessAlpha(owner, alpha, time)
@@ -1100,9 +1095,15 @@ function Binder:BindUICustomInput(owner, onClick)
     return
   end
   self:BindAction(function(onAction)
-    UICustomInput.Get(owner).onAction = nil
+    local cusInput = UICustomInput.Get(owner)
+    cusInput.onAction = nil
     if onAction then
-      UICustomInput.Get(owner).onAction = onAction
+      cusInput.onAction = onAction
+      if VirtualCursorManager.Instance then
+        VirtualCursorManager.Instance:RegisterOutsideClick(owner, onAction)
+      end
+    elseif VirtualCursorManager.Instance then
+      VirtualCursorManager.Instance:UnregisterOutsideClick(owner)
     end
   end, function(hover)
     onClick(hover)
@@ -2140,13 +2141,11 @@ function Binder:BindToScrollRectValueChange(owner, onChange)
 end
 
 function Binder:GetPreferredSize(owner)
-  do return owner:GetComponent(typeof(CS.ContentSizeCalc)).GetPreferredSize end
-  return owner:GetComponent(typeof(CS.ContentSizeCalc)).GetPreferredSize, owner:GetComponent(typeof(CS.ContentSizeCalc)), typeof(CS.ContentSizeCalc)
+  return owner:GetComponent(typeof(CS.ContentSizeCalc)):GetPreferredSize()
 end
 
 function Binder:GetPreferredSizeNew(owner)
-  do return owner:GetComponent(typeof(CS.ContentSizeCalc)).GetPreferredSizeNew end
-  return owner:GetComponent(typeof(CS.ContentSizeCalc)).GetPreferredSizeNew, owner:GetComponent(typeof(CS.ContentSizeCalc)), typeof(CS.ContentSizeCalc)
+  return owner:GetComponent(typeof(CS.ContentSizeCalc)):GetPreferredSizeNew()
 end
 
 local shaderPropertyIdCache = {}
@@ -2219,6 +2218,7 @@ function Binder:UpdateLocalizedTextAndResouce(panelObj)
   for i = 0, uiExports.Length - 1 do
     self:UpdateUIExportTextFont(uiExports[i], DataCenter.gameData.CurrTextLanguage, _cacheMap)
   end
+  self:UpdateAllLangFont(panelObj)
 end
 
 function Binder:UpdateLocalizedSingle(panelObj)
@@ -2339,21 +2339,18 @@ function Binder:UpdatePanelStaticText(panelObj, cachedMap)
 end
 
 function Binder:PlayAudioEffect(owner)
-  do return UIAudioManager.Instance.PlayAudioEffect, UIAudioManager.Instance end
-  return UIAudioManager.Instance.PlayAudioEffect, UIAudioManager.Instance, owner
+  return UIAudioManager.Instance:PlayAudioEffect(owner)
 end
 
 function Binder:GetButtonPlayAudioEffectFunc(owner)
   if not UIAudioManager or not UIAudioManager.Instance then
     return
   end
-  do return UIAudioManager.Instance.GetButtonPlayAudioEffectFunc, UIAudioManager.Instance end
-  return UIAudioManager.Instance.GetButtonPlayAudioEffectFunc, UIAudioManager.Instance, owner
+  return UIAudioManager.Instance:GetButtonPlayAudioEffectFunc(owner)
 end
 
 function Binder:GetTogglePlayAudioEffectFunc(owner)
-  do return UIAudioManager.Instance.GetTogglePlayAudioEffectFunc, UIAudioManager.Instance end
-  return UIAudioManager.Instance.GetTogglePlayAudioEffectFunc, UIAudioManager.Instance, owner
+  return UIAudioManager.Instance:GetTogglePlayAudioEffectFunc(owner)
 end
 
 function Binder:BindDropdownChanged(owner, onChanged)
@@ -2395,8 +2392,7 @@ function Binder:LoadAsset(path, assetType)
 end
 
 function Binder:LoadAssetAsync(path, callback)
-  do return ResLoadMgr.LoadAssetAsync, path, (self:GetAssetTarget()) end
-  return ResLoadMgr.LoadAssetAsync, path, self:GetAssetTarget(), callback
+  return ResLoadMgr.LoadAssetAsync(path, self:GetAssetTarget(), callback)
 end
 
 function Binder:Instantiate(asset, parentTrans)
@@ -2513,45 +2509,62 @@ local Language2FontPathDict = {
   TH = CommonRes.AllLangFontPathTH
 }
 
+function Binder:_ResolveAllLangFontPath(fontName)
+  if not fontName then
+    return nil
+  end
+  if string.contains(fontName, "Gradient") then
+    return nil
+  end
+  local lang = DataCenter.gameData.CurrTextLanguage
+  if "CN" == lang then
+    if string.contains(fontName, "BeiWeiKaiShu") then
+      return CommonRes.AllLangFontPathCNBWKS
+    elseif string.contains(fontName, "XiaoBiaoSong") then
+      return CommonRes.AllLangFontPathCNXBS
+    end
+  elseif "TW" == lang then
+    if string.contains(fontName, "BeiWeiKaiShu") then
+      return CommonRes.AllLangFontPathTWBWKS
+    elseif string.contains(fontName, "XiaoBiaoSong") then
+      return CommonRes.AllLangFontPathTWXBS
+    end
+  elseif string.contains(fontName, "UI_Text_SYSY") then
+    return Language2FontPathDict[lang]
+  end
+  return nil
+end
+
 function Binder:LoadAllLangFont(owner)
-  if not owner then
+end
+
+function Binder:UpdateAllLangFont(panelObj)
+  if not panelObj then
     return
   end
-  local textComp = owner:GetComponent(TYPEOF_TextMeshProUGUI)
-  if not textComp then
-    return
-  end
-  local targetResPath
-  if DataCenter.gameData.CurrTextLanguage == "CN" then
-    if string.contains(textComp.font.name, "BeiWeiKaiShu") then
-      targetResPath = CommonRes.AllLangFontPathCNBWKS
-    elseif string.contains(textComp.font.name, "XiaoBiaoSong") then
-      targetResPath = CommonRes.AllLangFontPathCNXBS
+  local emptyFonts = LangManager.Instance:GetEmptyFontNames()
+  local loadedFonts = {}
+  local textComps = panelObj:GetComponentsInChildren(TYPEOF_TMP_Text, true)
+  for i = 0, textComps.Length - 1 do
+    local textComp = textComps[i]
+    local font = textComp.font
+    if not IsNil(font) then
+      local fontName = font.name
+      if not emptyFonts[fontName] and not string.contains(fontName, "_ALL_") then
+        local targetResPath = self:_ResolveAllLangFontPath(fontName)
+        if targetResPath then
+          local fontAsset = loadedFonts[targetResPath]
+          if nil == fontAsset then
+            fontAsset = self:LoadAsset(targetResPath) or false
+            loadedFonts[targetResPath] = fontAsset
+          end
+          if fontAsset then
+            textComp.font = fontAsset
+          end
+        end
+      end
     end
-  elseif DataCenter.gameData.CurrTextLanguage == "TW" then
-    if string.contains(textComp.font.name, "BeiWeiKaiShu") then
-      targetResPath = CommonRes.AllLangFontPathTWBWKS
-    elseif string.contains(textComp.font.name, "XiaoBiaoSong") then
-      targetResPath = CommonRes.AllLangFontPathTWXBS
-    end
-  else
-    targetResPath = Language2FontPathDict[DataCenter.gameData.CurrTextLanguage]
   end
-  if not targetResPath then
-    return
-  end
-  local fontAsset = ResLoadMgr.LoadAsset(targetResPath, self)
-  if not fontAsset then
-    return
-  end
-  textComp.font = fontAsset
-  self:onDestroy(function()
-    fontAsset = nil
-    if not IsNil(textComp) then
-      textComp.font = nil
-    end
-    ResLoadMgr.UnloadAssetByTarget(self)
-  end)
 end
 
 return Binder

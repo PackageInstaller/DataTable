@@ -20,8 +20,7 @@ function WordsEffectCfgUtils.GetLinkStateDesc(cfgTid)
   if not cfgStateLink then
     return
   end
-  do return StateCfgUtils.GetCfgField, "Desc" end
-  return StateCfgUtils.GetCfgField, "Desc", cfgStateLink
+  return StateCfgUtils.GetCfgField("Desc", cfgStateLink)
 end
 
 return WordsEffectCfgUtils

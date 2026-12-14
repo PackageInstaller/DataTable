@@ -79,8 +79,7 @@ function DailyChallengeDataUtils.UpdateAfterCutClass(svrData)
 end
 
 function DailyChallengeDataUtils.GetNowSeasonTid()
-  do return SeasonRotationModel.Instance.GetSeasonId, SeasonRotationModel.Instance end
-  return SeasonRotationModel.Instance.GetSeasonId, SeasonRotationModel.Instance, CommonDefine.SeasonGameplayType.ConsciousnessDiving
+  return SeasonRotationModel.Instance:GetSeasonId(CommonDefine.SeasonGameplayType.ConsciousnessDiving)
 end
 
 function DailyChallengeDataUtils.GetDailyAchievementTaskLists()
@@ -197,22 +196,29 @@ function DailyChallengeDataUtils.GetStrongAwakers()
   local recAwakerList = DailyChallengeController.Instance:GetInfo().recAwakerList
   local illuTid
   local ret = {}
+  
+  local function InsertList(awakerTid)
+    if awakerTid and DT.AwakerConfig[awakerTid] then
+      table.insert(ret, awakerTid)
+    end
+  end
+  
   if not recAwakerList then
     illuTid = DailyChallengeController.Instance:GetInfo().illuTid or 0
     local cfg = DT.IllusorischerConfig[illuTid]
     if cfg then
-      table.insert(ret, cfg.RotationAwaker1)
-      table.insert(ret, cfg.RotationAwaker2)
-      table.insert(ret, cfg.RotationAwaker3)
-      table.insert(ret, cfg.RotationAwaker4)
-      table.insert(ret, cfg.RotationAwaker5)
-      table.insert(ret, cfg.RotationAwaker6)
-      table.insert(ret, cfg.RotationAwaker7)
-      table.insert(ret, cfg.RotationAwaker8)
+      InsertList(cfg.RotationAwaker1)
+      InsertList(cfg.RotationAwaker2)
+      InsertList(cfg.RotationAwaker3)
+      InsertList(cfg.RotationAwaker4)
+      InsertList(cfg.RotationAwaker5)
+      InsertList(cfg.RotationAwaker6)
+      InsertList(cfg.RotationAwaker7)
+      InsertList(cfg.RotationAwaker8)
     end
   else
     for tid, _ in pairs(recAwakerList) do
-      table.insert(ret, tid)
+      InsertList(tid)
     end
   end
   recAwakerList = ret

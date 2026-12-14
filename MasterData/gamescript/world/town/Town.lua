@@ -16,7 +16,8 @@ function Town:Enter()
     return
   end
   self.queue = Z1QueueMgr.Instance:CreateQueue()
-  if not UIManager.Instance:GetWindow(Urls.MainPanel) then
+  local shouldOpenMainPanel = not StageExitPanelManager.Instance or StageExitPanelManager.Instance:ShouldOpenTownMainPanelOnEnter()
+  if shouldOpenMainPanel and not UIManager.Instance:GetWindow(Urls.MainPanel) then
     UIManager.Instance:Reopen(Urls.MainPanel)
   end
   CS.UnityEngine.RenderSettings.fog = false
@@ -87,8 +88,7 @@ function Town:BindToSetLoginPV()
       MobileFileDataManager.Instance:SetCommFileValue(cd.LocalSaveKeyCommon.LastPassedStageId, stageId, true)
     end
   end, function()
-    do return end
-    return MainCopyDataUtils.GetLatestPassedStoryLineId, nil
+    return MainCopyDataUtils.GetLatestPassedStoryLineId()
   end)
 end
 

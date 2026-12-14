@@ -108,8 +108,7 @@ function SocialAwakerChooseView:_CreateRankTableView()
     end
     return #self.awakerList
   end, function(view, index)
-    do return self._RankCellAtIndex, self, view end
-    return self._RankCellAtIndex, self, view, index
+    return self:_RankCellAtIndex(view, index)
   end)
 end
 
@@ -164,8 +163,7 @@ function SocialAwakerChooseView:_GetAwakerList()
 end
 
 function SocialAwakerChooseView:_GetFirstEnterSelectAwaker()
-  do return SocialExtModel.Instance.GetAwakerLikeRankTid end
-  return SocialExtModel.Instance.GetAwakerLikeRankTid, SocialExtModel.Instance
+  return SocialExtModel.Instance:GetAwakerLikeRankTid()
 end
 
 function SocialAwakerChooseView:_SetSelectAwaker()

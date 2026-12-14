@@ -123,7 +123,6 @@ end
 
 function ProtoManager:ReqServer(req, funName, successCallback, failCallback, ...)
   if not LoginMgr.Instance.model.isActorLogin then
-    error("LoginMgr.Instance.model.isActorLogin == false  req=" .. req .. "." .. funName)
     if failCallback then
       failCallback()
     end

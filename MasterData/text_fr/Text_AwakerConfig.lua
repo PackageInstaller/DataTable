@@ -4,20 +4,20 @@ local readonly = System.readonly
 local Text_AwakerConfig = readonly({
   AwakerConfig_125346_Age = {Text = "1er juin"},
   AwakerConfig_125346_AwakerIntroduction = {
-    Text = "· Une \"Divinité\" orientale élégante et séduisante. Lorsqu'elle agite son éventail, tous les êtres seront envoûtés par son charme mortel. \n · Le plaisir né du désir persiste comme un poison profond, poussant chacun à marcher volontairement vers la dissolution et le silence dans les vœux qu'elle a contractés. \n · À ce stade, vous amènerez Xu et Ramona au combat au niveau 50, niveau de compétence 5 et niveau d'éveil 3. Au début de chaque tour, piochez 1 « Av. Insight » et 1 « Embryon », appliquant 1 couche de « Envoûtement » à tous les ennemis."
+    Text = "·Une « divinité » orientale élégante et séduisante. Lorsque elle déplace son éventail, tous les êtres vivants seront envoûtés par son charme mortel. \n·La joie engendrée par le désir, telle un poison qui ronge les os, persiste, poussant chacun à se fondre dans le serment d'amour qu'elle promet. \n·Dans ce niveau, Xu et Ramona, de niveau 50, avec une compétence de niveau 5 et un Dégagement de niveau 3, seront en combat. Au début du tour, placez 1 carte « Inspiration avancée » et 1 carte « Embryon » dans votre main, infligeant 1 couche de « Ivresse » à tous les ennemis."
   },
   AwakerConfig_125346_Gender = {Text = "Femme"},
   AwakerConfig_125346_Height = {Text = "?+5'5.2''"},
   AwakerConfig_125346_Introduction = {
-    Text = "Le charme envoûtant peut briser la volonté de combat de l'ennemi, tandis que la toxine corrosive des os qui s'infiltre dans leur corps éclatera violemment alors qu'ils sombrent dans le désespoir."
+    Text = "Le charme enivrant peut briser la volonté des ennemis, la toxine corrosive qui pénètre dans tout le corps explosera alors qu'ils sombrent."
   },
   AwakerConfig_125346_Name = {Text = "Xu"},
   AwakerConfig_125346_Painter = {Text = "Blabla"},
   AwakerConfig_125346_SummonSlogan = {
-    Text = "En contemplant cette beauté à couper le souffle, elle t'\"aime\", et il sera avec toi pour toujours."
+    Text = "En regardant cette beauté saisissante, elle « t'aime », Il sera toujours, toujours « à tes côtés »."
   },
   AwakerConfig_125346_Title = {Text = "Xu"},
-  AwakerConfig_125346_VoiceActor = {Text = "Rie Tanaka"},
+  AwakerConfig_125346_VoiceActor = {Text = "Tanaka Rie"},
   AwakerConfig_125346_Weight = {Text = "?+105lbs"},
   AwakerConfig_130226_Age = {Text = "inconnu"},
   AwakerConfig_130226_AwakerIntroduction = {
@@ -36,18 +36,9 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_130226_Title = {Text = "Saya"},
   AwakerConfig_130226_VoiceActor = {
-    Text = "Midori Kawamura"
+    Text = "Kawamura Midori"
   },
   AwakerConfig_130226_Weight = {Text = "?"},
-  AwakerConfig_130384_Age = {Text = "?"},
-  AwakerConfig_130384_Gender = {Text = "Femme"},
-  AwakerConfig_130384_Gi = {Text = "?"},
-  AwakerConfig_130384_Height = {Text = "?"},
-  AwakerConfig_130384_Name = {Text = "Sartogoa"},
-  AwakerConfig_130384_Painter = {Text = "Blabla"},
-  AwakerConfig_130384_Title = {Text = "Sartogoa"},
-  AwakerConfig_130384_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_130384_Weight = {Text = "?"},
   AwakerConfig_130901_Age = {Text = "13 juillet"},
   AwakerConfig_130901_AwakerIntroduction = {
     Text = "· Une jeune fille joyeuse aspirant à l'amitié, capable de puiser de l'encouragement dans l'exaltation de fureur de ses camarades et de libérer des attaques pour coordonner une poursuite contre les ennemis. \n · Un énorme canon terrifiant, totalement disproportionné par rapport à son corps frêle, dévore avidement l'énergie, et le vortex généré lors de la libération des entraves aplatira instantanément tout autour. \n · Dans ce niveau, Mosk et Ramona, Ogier, de niveau 50, avec des compétences de niveau 5 et un dégagement de niveau 3, entreront en combat, obtenant 200 points de dégâts des tentacules au début du combat, piochant 3 cartes au début de chaque tour et gagnant 3 points d'arithmetica, les éveillés autres que Mosk recevant 50 points de fureur."
@@ -63,10 +54,10 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_130901_Title = {Text = "Mosk"},
   AwakerConfig_130901_VoiceActor = {
-    Text = "Nana Matsumoto"
+    Text = "Matsumoto Nanami"
   },
   AwakerConfig_130901_Weight = {
-    Text = "En raison de sa composition corporelle spéciale, il est incalculable"
+    Text = "En raison de la composition particulière de son corps, il est impossible de calculer"
   },
   AwakerConfig_132340_Age = {Text = "?"},
   AwakerConfig_132340_Gender = {Text = "Homme"},
@@ -147,7 +138,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_141302_Title = {Text = "Pontos"},
   AwakerConfig_141302_VoiceActor = {
-    Text = "Junichi Suwabe"
+    Text = "Suwabe Junichi"
   },
   AwakerConfig_141302_Weight = {
     Text = "Impossible à mesurer"
@@ -161,7 +152,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_143941_Title = {Text = "Taisui"},
   AwakerConfig_143941_VoiceActor = {Text = "Maruna"},
   AwakerConfig_143941_Weight = {Text = "?"},
-  AwakerConfig_145363_Age = {Text = "21-mars"},
+  AwakerConfig_145363_Age = {Text = "21 mars"},
   AwakerConfig_145363_AwakerIntroduction = {
     Text = "Une guerrière née pour le combat. Plus l'ennemi est puissant, plus elle ressent de frisson. Avec son épée massive qui engloutit les profondeurs, elle dévore tout et conquiert tout.\nDans cette étape, vous amènerez Lotan : Cétarque au Niveau 50, Niveau de Compétence 5, Dégagement 3 au combat, aux côtés de Ramona et Ogier. Au début de chaque tour, placez 1 « Clairvoyance » en main, et tous les Corps éveillés gagnent 20 Aliemus."
   },
@@ -180,10 +171,10 @@ local Text_AwakerConfig = readonly({
     Text = "Lotan : Cétarque"
   },
   AwakerConfig_145363_VoiceActor = {
-    Text = "Miyu Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_145363_Weight = {Text = "30 tonnes"},
-  AwakerConfig_147397_Age = {Text = "7-mars"},
+  AwakerConfig_147397_Age = {Text = "7 mars"},
   AwakerConfig_147397_Characteristic = {
     Text = "Renforcer la carte    Voler la force"
   },
@@ -197,8 +188,68 @@ local Text_AwakerConfig = readonly({
     Text = "Tinct : Vespera"
   },
   AwakerConfig_147397_VoiceActor = {
-    Text = "Mika Okamoto"
+    Text = "Okamoto Mika"
   },
+  AwakerConfig_148578_Age = {Text = "5 mai"},
+  AwakerConfig_148578_AwakerIntroduction = {
+    Text = "·Autrefois un chevalier mort dans l'amertume, son corps est encore parcouru d'une boue noire incontrôlable, et il combat pour ce qu'il a nouvellement trouvé et qui mérite d'être protégé.\n·À mesure que «l'Onde Sombre» s'accumule, les dégâts infligés deviennent de plus en plus considérables, tout comme le fardeau qu'il supporte lui-même ; au moment crucial, il convertit toute «l'Onde Sombre» en force protectrice.\n·Dans ce niveau, Serment Brisé·Ogier sera déployé au Niveau 50, avec un niveau de compétence 5 et un Dégagement 3 ; au début du tour, piochez 3 cartes, obtenez 3 points d'Arithmetica, et tous les Éveilleurs gagnent 20 Fureur."
+  },
+  AwakerConfig_148578_Gender = {Text = "Homme"},
+  AwakerConfig_148578_Height = {Text = "?"},
+  AwakerConfig_148578_Introduction = {
+    Text = "N'écoutez pas Ses murmures séduisants, car Il vous mènera tout droit en enfer. Le chemin se sépare désormais devant vous : massacrer ou protéger. La réponse repose en votre cœur."
+  },
+  AwakerConfig_148578_Name = {
+    Text = "Origine : Ogier"
+  },
+  AwakerConfig_148578_Painter = {Text = "Blabla"},
+  AwakerConfig_148578_SummonSlogan = {
+    Text = "Une fois de plus, le chevalier lève bouclier et lance contre l'ombre invincible. Il trouvera la gloire—ou la mort."
+  },
+  AwakerConfig_148578_Title = {
+    Text = "Origine : Ogier"
+  },
+  AwakerConfig_148578_VoiceActor = {Text = "Otowa Rina"},
+  AwakerConfig_148578_Weight = {Text = "?"},
+  AwakerConfig_151844_Age = {Text = "22-févr."},
+  AwakerConfig_151844_AwakerIntroduction = {
+    Text = "Une sorcière paresseuse et érudite qui prépare des potions aux effets variés pour aider ses alliés ou entraver ses ennemis. Cependant, elle s'endort brièvement après chaque action.\nMenacez ou faites du mal à ceux qui lui sont chers, et cette sorcière habituellement indifférente déchaînera un pouvoir terrifiant. Aucun ennemi qui subit sa colère n'en sort indemne.\nDans cette étape, vous mènerez Vivian au combat au Niveau 50, avec un Niveau de compétence de 5 et un Dégagement de 3. Au début du combat, gagnez 300 STR. À chaque tour, piochez 2 cartes supplémentaires et gagnez 2 Arithmetica."
+  },
+  AwakerConfig_151844_Gender = {Text = "Femme"},
+  AwakerConfig_151844_Introduction = {
+    Text = "Ne dérangez jamais le sommeil d'une sorcière, ou elle déchaînera contre vous une fureur irrésistible."
+  },
+  AwakerConfig_151844_Name = {Text = "Viviane"},
+  AwakerConfig_151844_Painter = {Text = "Blabla"},
+  AwakerConfig_151844_SummonSlogan = {
+    Text = "Une catastrophe qui ne laissera personne en vie arrive ? Bon, bon... laisse-la dormir encore un peu d'abord..."
+  },
+  AwakerConfig_151844_Title = {Text = "Viviane"},
+  AwakerConfig_151844_VoiceActor = {
+    Text = "Yuduki Kazuka"
+  },
+  AwakerConfig_151844_Weight = {
+    Text = "<Italic:Chut...>"
+  },
+  AwakerConfig_153811_Age = {Text = "?"},
+  AwakerConfig_153811_Gender = {Text = "Homme"},
+  AwakerConfig_153811_Gi = {Text = "?"},
+  AwakerConfig_153811_Height = {Text = "?"},
+  AwakerConfig_153811_Introduction = {
+    Text = "Texte temporaire"
+  },
+  AwakerConfig_153811_Name = {
+    Text = "Tulu : Dieu-Roi"
+  },
+  AwakerConfig_153811_Painter = {Text = "Blabla"},
+  AwakerConfig_153811_SummonSlogan = {
+    Text = "Texte temporaire"
+  },
+  AwakerConfig_153811_Title = {
+    Text = "Tulu : Dieu-Roi"
+  },
+  AwakerConfig_153811_VoiceActor = {Text = "Maruna"},
+  AwakerConfig_153811_Weight = {Text = "?"},
   AwakerConfig_15560_Age = {Text = "28 octobre"},
   AwakerConfig_15560_AwakerIntroduction = {
     Text = "· Grâce à l'Éveiller et à la Carte d'instruction, vous pouvez empiler rapidement <RetaliateIconKeywords:Contre-attaque>, plus les dégâts infligés sont élevés, plus vous obtenez de <RetaliateIconKeywords:Contre-attaque>.\n· Plus le <RetaliateIconKeywords:Contre-attaque> actuel est élevé, plus les dégâts de groupe causés par l'Exaltation sont importants. S'il n'y a qu'un seul ennemi, l'Exaltation peut infliger des dégâts supplémentaires une fois.\n· Dans ce niveau, Pandia de niveau 50, avec un niveau de compétence 5 et un Dégagement 3, sera utilisée, et les ennemis recevront un Renforcement au premier tour."
@@ -217,7 +268,9 @@ local Text_AwakerConfig = readonly({
     Text = "Ne fais pas confiance à l'apparence sucrée, sous la peau chaleureuse, il pourrait y avoir un démon"
   },
   AwakerConfig_15560_Title = {Text = "Pandia"},
-  AwakerConfig_15560_VoiceActor = {Text = "Yuki Kitsu"},
+  AwakerConfig_15560_VoiceActor = {
+    Text = "Tachibana Yuki"
+  },
   AwakerConfig_15562_Age = {Text = "31 janvier"},
   AwakerConfig_15562_AwakerIntroduction = {
     Text = "·À la fin du tour, si « Flamme verte » est dans la main ou dans l'espace hyperspatial, elle évoluera en <DerivativeCardKeywords_19: « Flamme verte corrompue »>, ce qui permettra de causer des dégâts plus élevés et un <IntoxicationIconKeywords:poison>.\n·Face à des dégâts multiples, il est possible d'obtenir plusieurs « Flammes vertes » grâce à « Feu d'attraction des papillons ».\n·L'exaltation peut permettre de libérer toutes les cartes de Liz dans la main sans avoir besoin d'arithmétique, accumuler un grand nombre de flammes vertes pourra causer des dégâts d'explosion extrêmement élevés.\n·Dans ce niveau, Lily de niveau 50, compétence niveau 5, et éveil 3 participera, obtenant 7 points de <PowerIconKeywords:force> et 15 points de folie par tour, et après le début du tour ultra, elle obtiendra également 100 points de folie. Les ennemis recevront un renforcement au premier tour."
@@ -236,7 +289,7 @@ local Text_AwakerConfig = readonly({
     Text = "Ses pointes tournoyantes portaient ses rêves, ses aspirations, et après leur effondrement, une flamme bleue née de la haine et du désespoir"
   },
   AwakerConfig_15562_Title = {Text = "Liz"},
-  AwakerConfig_15562_VoiceActor = {Text = "Yuka Aochi"},
+  AwakerConfig_15562_VoiceActor = {Text = "Aoike Yuka"},
   AwakerConfig_15562_Weight = {Text = "?"},
   AwakerConfig_15563_Age = {Text = "20 août"},
   AwakerConfig_15563_AwakerIntroduction = {
@@ -256,7 +309,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15563_Title = {Text = "Tulu"},
   AwakerConfig_15563_VoiceActor = {
-    Text = "Miyu Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15564_Age = {Text = "20 mai"},
   AwakerConfig_15564_AwakerIntroduction = {
@@ -278,7 +331,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15564_Title = {Text = "Goliath"},
   AwakerConfig_15564_VoiceActor = {
-    Text = "Akitsugu Kinoshita"
+    Text = "Kinoshita Akitsugu"
   },
   AwakerConfig_15564_Weight = {Text = "?"},
   AwakerConfig_15565_Age = {Text = "29 juillet"},
@@ -316,11 +369,11 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15566_Name = {Text = "Celeste"},
   AwakerConfig_15566_Painter = {Text = "Blabla"},
   AwakerConfig_15566_SummonSlogan = {
-    Text = "\"Pourquoi ce navire a-t-il coulé ?\""
+    Text = "«Pourquoi ce bateau a-t-il coulé ?»"
   },
   AwakerConfig_15566_Title = {Text = "Celeste"},
   AwakerConfig_15566_VoiceActor = {
-    Text = "Momoko Fujisaki"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15566_Weight = {Text = "?"},
   AwakerConfig_15567_Age = {
@@ -367,7 +420,7 @@ local Text_AwakerConfig = readonly({
     Text = "Ramona : Vétuste"
   },
   AwakerConfig_15568_VoiceActor = {
-    Text = "Yamamoto Aï"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15569_Age = {Text = "21 mars"},
   AwakerConfig_15569_Characteristic = {
@@ -384,7 +437,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15569_Title = {Text = "Lotan"},
   AwakerConfig_15569_VoiceActor = {
-    Text = "Miyu Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15570_Age = {Text = "11 janvier"},
   AwakerConfig_15570_Characteristic = {
@@ -401,7 +454,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15570_Title = {Text = "Doll"},
   AwakerConfig_15570_VoiceActor = {
-    Text = "Kayo Ikanoya"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15571_Age = {
     Text = "9 septembre"
@@ -423,7 +476,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15571_Title = {Text = "Karen"},
   AwakerConfig_15571_VoiceActor = {
-    Text = "Yukino Ninomiya"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15572_Age = {Text = "1er avril"},
   AwakerConfig_15572_AwakerIntroduction = {
@@ -443,9 +496,7 @@ local Text_AwakerConfig = readonly({
     Text = "Faire disparaître des objets tangibles ? Son spectacle peut voler des âmes"
   },
   AwakerConfig_15572_Title = {Text = "Casiah"},
-  AwakerConfig_15572_VoiceActor = {
-    Text = "Rin Nanatsu"
-  },
+  AwakerConfig_15572_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15573_Age = {Text = "8 juin"},
   AwakerConfig_15573_Characteristic = {
     Text = "Multiples dégâts    Pénétration de défense"
@@ -458,11 +509,11 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15573_Name = {Text = "Aurita"},
   AwakerConfig_15573_Painter = {Text = "Blabla"},
   AwakerConfig_15573_SummonSlogan = {
-    Text = "\"Hmm ? Méduse ? Gelée ?\""
+    Text = "«Hmm ? Méduse ? Gelée ?»"
   },
   AwakerConfig_15573_Title = {Text = "Aurita"},
   AwakerConfig_15573_VoiceActor = {
-    Text = "Yukari Tamura"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15574_Age = {Text = "7 mars"},
   AwakerConfig_15574_AwakerIntroduction = {
@@ -483,7 +534,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15574_Title = {Text = "Tinct"},
   AwakerConfig_15574_VoiceActor = {
-    Text = "Mika Okamoto"
+    Text = "Okamoto Mika"
   },
   AwakerConfig_15575_Age = {Text = "8 avril"},
   AwakerConfig_15575_AwakerIntroduction = {
@@ -504,7 +555,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15575_Title = {Text = "Faros"},
   AwakerConfig_15575_VoiceActor = {
-    Text = "Momoko Fujisaki"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15575_Weight = {Text = "?"},
   AwakerConfig_15576_Age = {
@@ -527,10 +578,12 @@ local Text_AwakerConfig = readonly({
     Text = "Offre-lui du gâteau et un lit moelleux, elle écoutera peut-être"
   },
   AwakerConfig_15576_Title = {Text = "Murphy"},
-  AwakerConfig_15576_VoiceActor = {Text = "Danaxi"},
+  AwakerConfig_15576_VoiceActor = {
+    Text = "Ouchi Akane"
+  },
   AwakerConfig_15577_Age = {Text = "7 mars"},
   AwakerConfig_15577_AwakerIntroduction = {
-    Text = "·L'exaltation peut fournir à notre côté une Résistance à la mort permanente. \n · Après avoir déclenché la Résistance à la mort, les capacités de Défense et de Répondre seront améliorées. \n · L'Éveil et les Cartes d'instruction peuvent obtenir beaucoup de Contre-attaques et affaiblir la <PowerIconKeywords:Force> de l'ennemi, ce qui est avantageux face à plusieurs ennemis et de multiples dégâts. \n · Dans ce niveau, nous engagerons Faint de niveau 50, avec un niveau de compétence de 5 et un Dégagement de 3, obtenant 30 de <EmbryoFusionIconKeywords:Fusion d'Embryon> et 10 points d'Aliemus par tour, tandis que les ennemis recevront un Renforcement pendant les deux premiers tours."
+    Text = "L'Exaltation peut conférer à toute votre équipe une Résistance à la mort permanente. Une fois la Résistance à la mort déclenchée, ses capacités défensives et de soins sont renforcées.\nL'Éveil et les Cartes d'instruction peuvent tous deux octroyer une importante Contre-attaque et réduire la <PowerIconKeywords:FOR> des ennemis, vous donnant un avantage face aux groupes d'ennemis et aux attaques multiples.\nDans ce niveau, vous déploierez Faint au Niveau 50, Niveau de compétence 5, Dégagement 3. À chaque tour, elle obtiendra 30 <EmbryoFusionIconKeywords:Fusion d'Embryon> et 10 de Fureur. Les ennemis bénéficieront d'un Renforcement durant les deux premiers tours."
   },
   AwakerConfig_15577_Characteristic = {
     Text = "Résistance à la mort    Vol de force"
@@ -581,9 +634,7 @@ local Text_AwakerConfig = readonly({
     Text = "Même les ténèbres de la mémoire peuvent attirer cette terrible malédiction"
   },
   AwakerConfig_15579_Title = {Text = "Winkle"},
-  AwakerConfig_15579_VoiceActor = {
-    Text = "Rin Nanatsu"
-  },
+  AwakerConfig_15579_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15580_Age = {
     Text = "7 décembre"
   },
@@ -603,9 +654,7 @@ local Text_AwakerConfig = readonly({
     Text = "Le nénuphar non éclos est retourné dans les bras de la mer"
   },
   AwakerConfig_15580_Title = {Text = "Nymphaea"},
-  AwakerConfig_15580_VoiceActor = {
-    Text = "Yosuke Higashihara"
-  },
+  AwakerConfig_15580_VoiceActor = {Text = "Shoji Ayu"},
   AwakerConfig_15581_Age = {Text = "15 juin"},
   AwakerConfig_15581_AwakerIntroduction = {
     Text = "·Possède une forte capacité de protection ; plus la vie est basse, plus la protection est forte.\n·Plus la douleur est intense, plus la folie s’éveille, offrant une force létale dans les moments désespérés.\nDans ce niveau, Lily de niveau 50, compétence niveau 5, et éveil 3 participera"
@@ -621,12 +670,10 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15581_Name = {Text = "Lily"},
   AwakerConfig_15581_Painter = {Text = "Blabla"},
   AwakerConfig_15581_SummonSlogan = {
-    Text = "\"Maman, où es-tu ?\""
+    Text = "«Maman, où es-tu ?»"
   },
   AwakerConfig_15581_Title = {Text = "Lily"},
-  AwakerConfig_15581_VoiceActor = {
-    Text = "Fleur de Shenghui"
-  },
+  AwakerConfig_15581_VoiceActor = {Text = "Mori Erika"},
   AwakerConfig_15582_Age = {Text = "2 juillet"},
   AwakerConfig_15582_AwakerIntroduction = {
     Text = "·La carte d'instruction possède un effet unique<O07CardKeyWord:Rituel> qui se transforme en<O07CardKeyWord2:« Sacrement »> pour renforcer la carte d'instruction. \n ·Utiliser l'exaltation permet non seulement d'obtenir plus de<O07CardKeyWord2:« Sacrement »>, mais aussi de bénéficier d'effets différents selon la posture de tentacule. \n ·Trois éveils de Gnosis joués progressivement, avec des capacités variées, permettant finalement d'obtenir la puissante carte de renforcement « Fantôme du Royaume Divin ». \n ·Dans ce niveau, Miryam et Aurita, de niveau 50, avec un niveau de compétence de 5 et un dégagement de 3, participeront au combat, avec une limite de cartes à main +2, Miryam commençant avec 35 points de fureur et gagnant 20 points de fureur par tour."
@@ -645,7 +692,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15582_Title = {Text = "Miryam"},
   AwakerConfig_15582_VoiceActor = {
-    Text = "Hokuto Kitomi"
+    Text = "Kitazaki Hitomi"
   },
   AwakerConfig_15583_Age = {
     Text = "14 février"
@@ -667,7 +714,9 @@ local Text_AwakerConfig = readonly({
     Text = "Attention, sa tristesse est plus piquante que les épines des roses"
   },
   AwakerConfig_15583_Title = {Text = "Horla"},
-  AwakerConfig_15583_VoiceActor = {Text = "Yuki Kitsu"},
+  AwakerConfig_15583_VoiceActor = {
+    Text = "Tachibana Yuki"
+  },
   AwakerConfig_15584_Age = {Text = "9 février"},
   AwakerConfig_15584_AwakerIntroduction = {
     Text = "\n·Plus la vie est basse, plus les dégâts et la récupération sont forts. \n·Accumulez des embryons à l'avance et infligez une grande quantité de dégâts en déclenchant l'exaltation de fureur par l'infini <DevouredIconKeywords:Dévorer>. \n·Dans ce niveau, Sorel de niveau 50, compétence niveau 5, et dégagement 3 participera avec 40 % de vie initiale."
@@ -686,7 +735,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15584_Title = {Text = "Sorel"},
   AwakerConfig_15584_VoiceActor = {
-    Text = "Yukari Tamura"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15585_Age = {Text = "5 mai"},
   AwakerConfig_15585_Characteristic = {
@@ -702,12 +751,10 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15585_Name = {Text = "Ogier"},
   AwakerConfig_15585_Painter = {Text = "Blabla"},
   AwakerConfig_15585_SummonSlogan = {
-    Text = "\"Je ne laisserai plus personne se blesser.\""
+    Text = "«Je ne laisserai plus personne se blesser.»"
   },
   AwakerConfig_15585_Title = {Text = "Ogier"},
-  AwakerConfig_15585_VoiceActor = {
-    Text = "Kanade Otoha"
-  },
+  AwakerConfig_15585_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15586_Age = {Text = "2 novembre"},
   AwakerConfig_15586_AwakerIntroduction = {
     Text = "·Possède une puissante capacité de <RetaliateIconKeywords:contre-attaque> et un effet unique de déclenchement supplémentaire de saut quantique\n·Jouez des cartes pour accumuler « Appât Onirique », consommez de manière flexible « Appât Onirique » pour renforcer vos capacités\n·Empilez <RetaliateIconKeywords:contre-attaque>, affaiblissez les ennemis et utilisez <RetaliateIconKeywords:contre-attaque> pour augmenter les dégâts\n·Dans ce niveau, « Wanda » de niveau 50, compétence niveau 5, et dégagement 3 participera."
@@ -726,7 +773,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15586_Title = {Text = "Wanda"},
   AwakerConfig_15586_VoiceActor = {
-    Text = "Mariko Honda"
+    Text = "Honda Mariko"
   },
   AwakerConfig_15587_Age = {
     Text = "25 décembre"
@@ -768,7 +815,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15588_Title = {Text = "Alva"},
   AwakerConfig_15588_VoiceActor = {
-    Text = "Yukino Ninomiya"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15589_Age = {
     Text = "22 décembre"
@@ -785,16 +832,18 @@ local Text_AwakerConfig = readonly({
     Text = "En tant que Mère divine, elle bénit et protège ses sujets, et son pouvoir suprême peut transformer la vie de ses ennemis en offrandes pour les dieux."
   },
   AwakerConfig_15589_Name = {
-    Text = "Murphy : faux né"
+    Text = "Dame des profondeurs de l'Origine"
   },
   AwakerConfig_15589_Painter = {Text = "Blabla"},
   AwakerConfig_15589_SummonSlogan = {
     Text = "Elle se consacre à la naissance des dieux, réalisant l'illusion éternelle avec ses os et son sang."
   },
   AwakerConfig_15589_Title = {
-    Text = "Murphy : faux né"
+    Text = "Dame des profondeurs de l'Origine"
   },
-  AwakerConfig_15589_VoiceActor = {Text = "Kanae Mami"},
+  AwakerConfig_15589_VoiceActor = {
+    Text = "Noto Mamiko"
+  },
   AwakerConfig_15590_Age = {Text = "10 octobre"},
   AwakerConfig_15590_AwakerIntroduction = {
     Text = "· Possède des moyens de causer des dommages évolutifs et une puissante capacité de détonation combinée\n· L'exaltation peut créer des cartes parfaites à tout moment\n· Dans ce niveau, « Davendale » de niveau 50, compétence niveau 5 et dégagement 3 participera, gagnant 10 points de fureur supplémentaires par tour."
@@ -814,7 +863,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15590_Title = {Text = "Daffodil"},
   AwakerConfig_15590_VoiceActor = {
-    Text = "Ami Kiyomizu"
+    Text = "Koshimizu Ami"
   },
   AwakerConfig_15591_Age = {Text = "27 juin"},
   AwakerConfig_15591_Characteristic = {
@@ -850,9 +899,7 @@ local Text_AwakerConfig = readonly({
     Text = "L'art n'est pas seulement doux et beau, il peut aussi être tranchant et agressif"
   },
   AwakerConfig_15592_Title = {Text = "Sanga"},
-  AwakerConfig_15592_VoiceActor = {
-    Text = "Kanade Otoha"
-  },
+  AwakerConfig_15592_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15593_Age = {
     Text = "1er janvier"
   },
@@ -895,7 +942,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15594_Title = {Text = "Caecus"},
   AwakerConfig_15594_VoiceActor = {
-    Text = "Keigo Hoshino"
+    Text = "Hoshino Keigo"
   },
   AwakerConfig_15595_Age = {
     Text = "12 décembre"
@@ -914,7 +961,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15595_Title = {Text = "Ramona"},
   AwakerConfig_15595_VoiceActor = {
-    Text = "Yamamoto Aï"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15596_Age = {Text = "19 avril"},
   AwakerConfig_15596_AwakerIntroduction = {
@@ -930,11 +977,11 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15596_Name = {Text = "Thais"},
   AwakerConfig_15596_Painter = {Text = "Blabla"},
   AwakerConfig_15596_SummonSlogan = {
-    Text = "\"Deviens mon serviteur, mon guerrier, mon... enfant.\""
+    Text = "«Deviens mon serviteur, mon guerrier, mon... enfant.»"
   },
   AwakerConfig_15596_Title = {Text = "Thais"},
   AwakerConfig_15596_VoiceActor = {
-    Text = "Yamamoto Aï"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15597_Age = {Text = "28 juin"},
   AwakerConfig_15597_AwakerIntroduction = {
@@ -950,11 +997,11 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15597_Name = {Text = "Leigh"},
   AwakerConfig_15597_Painter = {Text = "Blabla"},
   AwakerConfig_15597_SummonSlogan = {
-    Text = "\"Sirote-le, cette douce mort.\""
+    Text = "«Buvez, cette douce mort.»"
   },
   AwakerConfig_15597_Title = {Text = "Leigh"},
   AwakerConfig_15597_VoiceActor = {
-    Text = "Honoka Kosaka"
+    Text = "Kosaka Honoka"
   },
   AwakerConfig_15598_Age = {Text = "4 avril"},
   AwakerConfig_15598_AwakerIntroduction = {
@@ -973,7 +1020,9 @@ local Text_AwakerConfig = readonly({
     Text = "Il ne rate aucune occasion de broyer ses ennemis"
   },
   AwakerConfig_15598_Title = {Text = "Uvhash"},
-  AwakerConfig_15598_VoiceActor = {Text = "Morita Eon"},
+  AwakerConfig_15598_VoiceActor = {
+    Text = "Morita Kaito"
+  },
   AwakerConfig_15599_Age = {Text = "30 mai"},
   AwakerConfig_15599_AwakerIntroduction = {
     Text = "·Possède une capacité unique d'accumulation de la Forge Écarlate, pouvant accumuler la récupération de la Forge Écarlate à partir des cartes d'instruction, des PV, et même des dégâts infligés par les ennemis. \n·Peut transformer de manière flexible la récupération de la Forge Écarlate en un grand nombre de boucliers ou de dégâts. \n·Dans ce niveau, Salvador de niveau 50, avec un niveau de compétence de 5 et un Dégagement de 3, sera en combat, possédant un taux critique initial de 50% et gagnant 20 points de Fureur par tour, mais les ennemis obtiendront 150 points de Force Temporaire durant les deux premiers tours."
@@ -989,10 +1038,12 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15599_Name = {Text = "Salvador"},
   AwakerConfig_15599_Painter = {Text = "Blabla"},
   AwakerConfig_15599_SummonSlogan = {
-    Text = "\"Mène-nous, Sauveur de la prophétie, et guide-nous vers un avenir sans souffrance.\""
+    Text = "«Guide-nous, Sauveur de l'Oracle, vers un futur sans souffrance.»"
   },
   AwakerConfig_15599_Title = {Text = "Salvador"},
-  AwakerConfig_15599_VoiceActor = {Text = "Dian Nan"},
+  AwakerConfig_15599_VoiceActor = {
+    Text = "Kusunoki Taiten"
+  },
   AwakerConfig_15600_Age = {Text = "15 avril"},
   AwakerConfig_15600_AwakerIntroduction = {
     Text = "·Possède une puissante protection et la capacité d'appliquer <IntoxicationIconKeywords:Poison>, déclencher Dévorer permet d'obtenir une croissance permanente en attaque et défense. \n · « Aumône Impatiente » a la capacité de doubler la <EmbryoFusionIconKeywords:Fusion d'Embryon> actuelle. \n · Lors du déclenchement de Dévorer, « Tourbillon pâle » peut également revenir de la Pile de Défausse à la Main, pouvant être joué plusieurs fois par tour. \n · Dans ce niveau, Agrippa de niveau 50, avec un niveau de compétence de 5 et un dégagement de 3, sera sur le champ de bataille, gagnant 30 de <EmbryoFusionIconKeywords:Fusion d'Embryon> et 10 points d'Aliemus chaque tour."
@@ -1012,7 +1063,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15600_Title = {Text = "Agrippa"},
   AwakerConfig_15600_VoiceActor = {
-    Text = "Asuna Ishikawa"
+    Text = "Ishikawa Anna"
   },
   AwakerConfig_15601_Age = {Text = "19 juillet"},
   AwakerConfig_15601_AwakerIntroduction = {
@@ -1057,7 +1108,7 @@ local Text_AwakerConfig = readonly({
     Text = "Doll : Dissoute"
   },
   AwakerConfig_15602_VoiceActor = {
-    Text = "Kayo Ikanoya"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15603_Age = {
     Text = "29 septembre"
@@ -1077,7 +1128,7 @@ local Text_AwakerConfig = readonly({
     Text = "Elle est la plus grande base de données de Missaga, la machine de recherche la plus polyvalente"
   },
   AwakerConfig_15603_Title = {Text = "Erica"},
-  AwakerConfig_15603_VoiceActor = {Text = "Miki Miura"},
+  AwakerConfig_15603_VoiceActor = {Text = "Miura Saki"},
   AwakerConfig_15604_Age = {Text = "6 juin"},
   AwakerConfig_15604_AwakerIntroduction = {
     Text = "·L'exaltation et les compétences ont un aspect aléatoire, plus la chance est grande, plus les gains sont élevés. \n ·Éveiller permet d'obtenir ou de choisir d'améliorer « L'héritage du Chaos ». \n ·Dans ce niveau, Ryker et Lotan de niveau 50, compétence niveau 5, et éveil 3 participeront, avec un bonus de 25 % au taux critique pour Ryker, ainsi qu'un ensemble supplémentaire de cartes pour toutes les reliques de « L'héritage du Chaos », les ennemis recevant un renforcement temporaire au premier tour."
@@ -1094,7 +1145,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15604_Name = {Text = "Ryker"},
   AwakerConfig_15604_Painter = {Text = "Blabla"},
   AwakerConfig_15604_SummonSlogan = {
-    Text = "\"Que diriez-vous d'un dernier pari ? Cette fois, parions sur notre avenir.\""
+    Text = "«Un dernier pari ? Cette fois, misons notre avenir.»"
   },
   AwakerConfig_15604_Title = {Text = "Ryker"},
   AwakerConfig_15604_VoiceActor = {
@@ -1120,7 +1171,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_54116_Title = {Text = "Tawil"},
   AwakerConfig_54116_VoiceActor = {
-    Text = "Yamamoto Aï"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_54116_Weight = {Text = "inconnu"},
   AwakerConfig_54117_Age = {
@@ -1141,7 +1192,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_54117_Title = {Text = "Hamelin"},
   AwakerConfig_54117_VoiceActor = {
-    Text = "Ichino Nomiya"
+    Text = "Nomiya Kazunori"
   },
   AwakerConfig_77911_Age = {Text = "?"},
   AwakerConfig_77911_Gender = {Text = "Femme"},
@@ -1167,9 +1218,7 @@ local Text_AwakerConfig = readonly({
     Text = "Elle est le soleil qui ne se couche jamais. Il apportera une mort égale."
   },
   AwakerConfig_77913_Title = {Text = "Kadigula"},
-  AwakerConfig_77913_VoiceActor = {
-    Text = "plumes d'oiseau Yohao"
-  },
+  AwakerConfig_77913_VoiceActor = {Text = "Toba Yuko"},
   AwakerConfig_77914_Age = {Text = "?"},
   AwakerConfig_77914_Gender = {Text = "Femme"},
   AwakerConfig_77914_Gi = {Text = "?"},
@@ -1186,7 +1235,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77917_Gender = {Text = "Homme"},
   AwakerConfig_77917_Gi = {Text = "25,46"},
   AwakerConfig_77917_Introduction = {
-    Text = "Utilisez le pouvoir de la radiance sacrée pour améliorer périodiquement les effets des cartes, et utilisez l'autorité du divin pour juger tous les evils obscurs."
+    Text = "Renforce périodiquement les effets des cartes grâce à la Lumière Radieuse de Pollux. L›autorité du Fils Saint peut juger tous les maux obscurs."
   },
   AwakerConfig_77917_Name = {Text = "Pollux"},
   AwakerConfig_77917_Painter = {Text = "Blabla"},
@@ -1195,7 +1244,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77917_Title = {Text = "Pollux"},
   AwakerConfig_77917_VoiceActor = {
-    Text = "Mitsuki Arisawa"
+    Text = "Aizawa Mitsuaki"
   },
   AwakerConfig_77918_Age = {Text = "24–Mai"},
   AwakerConfig_77918_AwakerIntroduction = {
@@ -1212,7 +1261,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77918_Title = {Text = "Arachne"},
   AwakerConfig_77918_VoiceActor = {
-    Text = "Ōnishi Saori"
+    Text = "Onishi Saori"
   },
   AwakerConfig_77921_Age = {Text = "27-Apr"},
   AwakerConfig_77921_AwakerIntroduction = {
@@ -1341,19 +1390,6 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77928_Title = {Text = "Aphogmon"},
   AwakerConfig_77928_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77928_Weight = {Text = "?"},
-  AwakerConfig_78754_Age = {Text = "?"},
-  AwakerConfig_78754_Gender = {Text = "Femme"},
-  AwakerConfig_78754_Gi = {Text = "?"},
-  AwakerConfig_78754_Height = {Text = "?"},
-  AwakerConfig_78754_Name = {
-    Text = "Le Maître Endormi d'Origine"
-  },
-  AwakerConfig_78754_Painter = {Text = "Blabla"},
-  AwakerConfig_78754_Title = {
-    Text = "Le Maître Endormi d'Origine"
-  },
-  AwakerConfig_78754_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_78754_Weight = {Text = "?"},
   AwakerConfig_78840_Age = {Text = "?"},
   AwakerConfig_78840_Characteristic = {
     Text = "Recherche de carte    Dégâts multiples"
@@ -1369,7 +1405,7 @@ local Text_AwakerConfig = readonly({
     Text = "Chat de l'école Mizag"
   },
   AwakerConfig_78840_VoiceActor = {
-    Text = "Yamamoto Aï"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78840_Weight = {Text = "?"},
   AwakerConfig_78841_Age = {Text = "?"},
@@ -1387,17 +1423,15 @@ local Text_AwakerConfig = readonly({
     Text = "Chat de l'école Mizag"
   },
   AwakerConfig_78841_VoiceActor = {
-    Text = "Yamamoto Aï"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78841_Weight = {Text = "?"},
-  AwakerConfig_94450_Age = {
-    Text = "28 novembre"
-  },
+  AwakerConfig_94450_Age = {Text = "28 nov."},
   AwakerConfig_94450_AwakerIntroduction = {
-    Text = "·La jeune fille vive maniant une hache de bataille se transforme en guerrière enragée sur le champ de bataille, capable de libérer une puissance de combat encore plus grande dans l'adversité. \n ·En coopérant avec des alliés, l'Intention de Combat de Mouchette peut être grandement stimulée, et son offensive deviendra de plus en plus féroce à mesure que des frappes sont utilisées. \n ·Dans cette étape, vous amènerez Mouchette au Niveau 50, Niveau de Compétence 5, et Niveau d'Éveil 3 au combat, gagnant 50 aliemus, piochant 3 cartes, et obtenant 3 arithmetica au début du tour."
+    Text = "· Une jeune fille vive brandissant une hache de guerre se transforme en guerrière féroce au combat, capable d'exploser en puissance de combat face à l'adversité. \n · Lorsqu'elle combat aux côtés de ses partenaires, elle peut grandement stimuler la volonté de combattre de Mouchette, et son offensive devient de plus en plus féroce avec l'utilisation des attaques. \n · Dans ce niveau, Mouchette de niveau 50, avec un niveau de compétence de 5 et un dégagement de 3, sera en action, gagnant 50 points de fureur, tirant 3 cartes et obtenant 3 points d'arithmetica au début du tour."
   },
   AwakerConfig_94450_Gender = {Text = "Femme"},
-  AwakerConfig_94450_Gi = {Text = "Unstable"},
+  AwakerConfig_94450_Gi = {Text = "Instable"},
   AwakerConfig_94450_Height = {Text = "1 m 64"},
   AwakerConfig_94450_Introduction = {
     Text = "La fille vive maniant une hache géante se transforme en guerrière enragée sur le champ de bataille, capable de libérer une puissance de combat encore plus grande dans l'adversité."
@@ -1405,30 +1439,12 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_94450_Name = {Text = "Mouchette"},
   AwakerConfig_94450_Painter = {Text = "Blabla"},
   AwakerConfig_94450_SummonSlogan = {
-    Text = "Le visiteur du Royaume de la Brume sera baptisé et renaîtra dans l'argent et le sang dans ce monde."
+    Text = "Le visiteur du brouillard sera baptisé et renaîtra dans l'argent et le sang."
   },
   AwakerConfig_94450_Title = {Text = "Mouchette"},
   AwakerConfig_94450_VoiceActor = {
-    Text = "Ikumi Hasegawa"
+    Text = "Hasegawa Ikumi"
   },
-  AwakerConfig_94451_Age = {Text = "5 mai"},
-  AwakerConfig_94451_AwakerIntroduction = {
-    Text = "·Autrefois un chevalier mort dans l'amertume, son corps est encore parcouru d'une boue noire incontrôlable, et il combat pour ce qu'il a nouvellement trouvé et qui mérite d'être protégé.\n·À mesure que «l'Onde Sombre» s'accumule, les dégâts infligés deviennent de plus en plus considérables, tout comme le fardeau qu'il supporte lui-même ; au moment crucial, il convertit toute «l'Onde Sombre» en force protectrice.\n·Dans ce niveau, Serment Brisé·Ogier sera déployé au Niveau 50, avec un niveau de compétence 5 et un Dégagement 3 ; au début du tour, piochez 3 cartes, obtenez 3 points d'Arithmetica, et tous les Éveilleurs gagnent 20 Fureur."
-  },
-  AwakerConfig_94451_Gender = {Text = "Homme"},
-  AwakerConfig_94451_Height = {Text = "?"},
-  AwakerConfig_94451_Introduction = {
-    Text = "Un chevalier qui a tout perdu ; quand tous les péchés furent portés sur ses épaules, il prêta à nouveau serment de protection."
-  },
-  AwakerConfig_94451_Name = {
-    Text = "Origine : Ogier"
-  },
-  AwakerConfig_94451_Painter = {Text = "Blabla"},
-  AwakerConfig_94451_Title = {
-    Text = "Origine · Ogier"
-  },
-  AwakerConfig_94451_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_94451_Weight = {Text = "?"},
   AwakerConfig_95786_Age = {
     Text = "20 novembre"
   },
@@ -1448,7 +1464,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_95786_Title = {Text = "Doresain"},
   AwakerConfig_95786_VoiceActor = {
-    Text = "Takesato Musato"
+    Text = "Koyasu Takehito"
   }
 })
 return Text_AwakerConfig

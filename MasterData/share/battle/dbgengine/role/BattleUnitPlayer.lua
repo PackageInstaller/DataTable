@@ -160,14 +160,12 @@ function BattleUnitPlayer:ResetBoutSkillTimes()
 end
 
 function BattleUnitPlayer:HasHpBar()
-  do return self.battleEngine.IsPVE end
-  return self.battleEngine.IsPVE, self.battleEngine
+  return self.battleEngine:IsPVE()
 end
 
 function BattleUnitPlayer:GetBattleLogName()
   local name = "[阵营%s-玩家]"
-  do return string.format, name end
-  return string.format, name, self.camp
+  return string.format(name, self.camp)
 end
 
 function BattleUnitPlayer:GetKeeperSkillIdAndChangeType()
@@ -376,8 +374,7 @@ function BattleUnitPlayer:OnBattleEnd_PVE()
 end
 
 function BattleUnitPlayer:PreCheckDeathEvent()
-  do return self.battleEngine.IsPVE end
-  return self.battleEngine.IsPVE, self.battleEngine
+  return self.battleEngine:IsPVE()
 end
 
 function BattleUnitPlayer:GetSkillCmd(skillId, skillLevel, isPre)
@@ -387,21 +384,19 @@ function BattleUnitPlayer:GetSkillCmd(skillId, skillLevel, isPre)
     end
     return self.curKeeperSkill.cmdServer
   end
-  do return Super.GetSkillCmd, self, skillId, skillLevel end
-  return Super.GetSkillCmd, self, skillId, skillLevel, isPre
+  return Super.GetSkillCmd(self, skillId, skillLevel, isPre)
 end
 
 function BattleUnitPlayer:GetAwakerList()
-  do return self.battleEngine.roleMgr.GetRoleTypeListByCamp, self.battleEngine.roleMgr, self.camp end
-  return self.battleEngine.roleMgr.GetRoleTypeListByCamp, self.battleEngine.roleMgr, self.camp, BattleConst.RoleType.Awaker
+  return self.battleEngine.roleMgr:GetRoleTypeListByCamp(self.camp, BattleConst.RoleType.Awaker)
 end
 
 function BattleUnitPlayer:ConsumeEnergy(value, data, castRoleUid)
   local energy = self:GetProperty(BP.energy)
   if value == bc.VariableCostSentinel then
     value = energy
-    data.castValue = value
   end
+  data.castValue = value
   local extraData = table.clone(data)
   extraData.isSilent = true
   extraData.realCost = value
@@ -453,8 +448,7 @@ end
 function BattleUnitPlayer:GetKeeperSkillCost()
   local cost = self:GetKeeperSkillBaseCost()
   local costPer = self:GetProperty(BP.keeper_energy_cost_per) or 0
-  do return math.ceil end
-  return math.ceil, cost * (1 + costPer / 100)
+  return math.ceil(cost * (1 + costPer / 100))
 end
 
 function BattleUnitPlayer:CanUseSilverKeyAwake()
@@ -650,8 +644,7 @@ function BattleUnitPlayer:GetTeamOccMaster()
     val = val + awaker:GetProperty(BP.occupation_master)
   end
   val = val + self:GetProperty(BP.occupation_master)
-  do return math.ceil end
-  return math.ceil, val, BP.occupation_master, ipairs(awakerList)
+  return math.ceil(val)
 end
 
 function BattleUnitPlayer:GetTeamLevel()
@@ -662,8 +655,7 @@ function BattleUnitPlayer:GetTeamLevel()
     level = level + (awaker.level or 0)
     awakerNum = awakerNum + 1
   end
-  do return math.ceil end
-  return math.ceil, level / awakerNum, ipairs(awakerList)
+  return math.ceil(level / awakerNum)
 end
 
 function BattleUnitPlayer:GetTeamAtk()
@@ -674,8 +666,7 @@ function BattleUnitPlayer:GetTeamAtk()
     local atkPct = awaker.property:GetProperty(BP.atk_per) or 0
     atk = atk + baseAtk * (1 + atkPct / 100)
   end
-  do return math.ceil end
-  return math.ceil, atk / #awakerList, ipairs(awakerList)
+  return math.ceil(atk / #awakerList)
 end
 
 function BattleUnitPlayer:SwapAwakerToFront(awaker)
@@ -703,13 +694,36 @@ function BattleUnitPlayer:GetAwakerByPos(pos)
   return nil
 end
 
+function BattleUnitPlayer:CanUseFirstFreeRespawn()
+  if not self.battleEngine:GetData("hasFirstFreeRespawn") then
+    return false
+  end
+  if self.data.usedFirstFreeRespawn then
+    return false
+  end
+  return true
+end
+
+function BattleUnitPlayer:CanPVERespawn()
+  local respawnCost = self.battleEngine:GetData("respawnCost") or 1
+  if respawnCost < self.data.lives then
+    return true
+  end
+  return self:CanUseFirstFreeRespawn()
+end
+
 function BattleUnitPlayer:Respawn_PVE()
   local DT = self.battleEngine.battleDT
   local time = 2.5
   if self.battleEngine.isIntro and self.camp == BattleConst.BattleCamp.Camp1 then
     time = 2.5
   end
-  self.data.lives = self.data.lives - self.battleEngine:GetData("respawnCost")
+  local respawnCost = self.battleEngine:GetData("respawnCost") or 1
+  if self:CanUseFirstFreeRespawn() then
+    self.data.usedFirstFreeRespawn = true
+  else
+    self.data.lives = self.data.lives - respawnCost
+  end
   self.deadTimes = (self.deadTimes or 0) + 1
   if self.data.lives <= 0 then
     self.battleEngine:Warn("role respawn with no lives ")
@@ -1048,9 +1062,6 @@ function BattleUnitPlayer:OnRecover(snapshotData)
   if self.schoolCompPVE then
     self.schoolCompPVE:InitSchoolData()
   end
-  self:SetProperty(BP.rewind_bout, self.battleEngine.snapshotMgr:GetMaxRewindBout(), {
-    reason = bc.PropertyChangeReason.AttrSet
-  })
   if snapshotData.unlockedKeeperSkillList then
     self.unlockedKeeperSkillList = {}
     for _, skillInfo in ipairs(snapshotData.unlockedKeeperSkillList) do

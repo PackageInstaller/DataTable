@@ -165,8 +165,7 @@ function M:_on_message(pack)
       end
     end, msg)
   else
-    do return self._data.listeners.on_message, self, header end
-    return self._data.listeners.on_message, self, header, msg, {}
+    return self._data.listeners.on_message(self, header, msg)
   end
   return true
 end
@@ -224,8 +223,7 @@ function M:create(socket_type, server, listeners)
       CHAT_STAT.stat_connect_result(self._data.socket_id, false, code, msg)
     end,
     on_message = function(pack)
-      do return self._on_message, self end
-      return self._on_message, self, pack
+      return self:_on_message(pack)
     end,
     on_connecting = function(...)
       self._data.connect_state = M.CONNECT_STATE.CONNECTING
@@ -577,8 +575,7 @@ function M:mark_session_alive_status(alive_status)
 end
 
 function M:get_socket_status()
-  do return self._data.socket.get_status end
-  return self._data.socket.get_status, self._data.socket
+  return self._data.socket:get_status()
 end
 
 function M:get_session_state()
@@ -597,8 +594,7 @@ function M:is_terminating()
 end
 
 function M:get_server()
-  do return self._data.socket.get_server end
-  return self._data.socket.get_server, self._data.socket
+  return self._data.socket:get_server()
 end
 
 function M:get_server_detail()

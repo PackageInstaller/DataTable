@@ -67,7 +67,7 @@ function UICompPvpDraftAdjustItemBase:_RefreshAwakerFavor()
     return
   end
   local awakerTid = self:_GetAwakerTid()
-  local showFavor = nil ~= awakerTid and FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, nil) or false
+  local showFavor = nil ~= awakerTid and FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, nil, false) or false
   self:SetActive(self.ui.Image_AwakerFavor, showFavor)
 end
 

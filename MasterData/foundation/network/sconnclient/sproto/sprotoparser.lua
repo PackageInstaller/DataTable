@@ -3,15 +3,12 @@ local table = require("table")
 local packbytes, packvalue
 if _VERSION == "Lua 5.3" then
   function packbytes(str)
-    do return string.pack, "<s4" end
-    
-    return string.pack, "<s4", str
+    return string.pack("<s4", str)
   end
   
   function packvalue(id)
     id = (id + 1) * 2
-    do return string.pack, "<I2" end
-    return string.pack, "<I2", id
+    return string.pack("<I2", id)
   end
 else
   function packbytes(str)
@@ -72,13 +69,11 @@ local mainkey = "(" * blank0 * name * blank0 * ")"
 local decimal = "(" * blank0 * C(tag) * blank0 * ")"
 
 local function multipat(pat)
-  do return Ct end
-  return Ct, blank0 * (pat * blanks) ^ 0 * pat ^ 0 * blank0, blank0
+  return Ct(blank0 * (pat * blanks) ^ 0 * pat ^ 0 * blank0)
 end
 
 local function namedpat(name, pat)
-  do return Ct end
-  return Ct, Cg(Cc(name), "type") * Cg(pat), Cg(pat), pat
+  return Ct(Cg(Cc(name), "type") * Cg(pat))
 end
 
 local typedef = P({
@@ -195,8 +190,7 @@ local function checktype(types, ptype, t)
   else
     ptype = ptype:match("(.+)%..+$")
     if ptype then
-      do return checktype, types, ptype end
-      return checktype, types, ptype, t
+      return checktype(types, ptype, t)
     elseif types[t] then
       return t
     end
@@ -247,8 +241,7 @@ local function parser(text, filename)
     line = 1
   }
   local r = lpeg.match(proto * -1 + exception, text, 1, state)
-  do return flattypename, check_protocol(adjust(r)) end
-  return flattypename, check_protocol(adjust(r))
+  return flattypename(check_protocol(adjust(r)))
 end
 
 local function packfield(f)
@@ -283,8 +276,7 @@ local function packfield(f)
     table.insert(strtbl, packvalue(f.key))
   end
   table.insert(strtbl, packbytes(f.name))
-  do return packbytes, table.concat(strtbl) end
-  return packbytes, table.concat(strtbl)
+  return packbytes(table.concat(strtbl))
 end
 
 local function packtype(name, t, alltypes)
@@ -332,8 +324,7 @@ local function packtype(name, t, alltypes)
       packbytes(table.concat(fields))
     }
   end
-  do return packbytes, table.concat(data) end
-  return packbytes, table.concat(data)
+  return packbytes(table.concat(data))
 end
 
 local function packproto(name, p, alltypes)
@@ -368,8 +359,7 @@ local function packproto(name, p, alltypes)
     end
   end
   table.insert(tmp, packbytes(name))
-  do return packbytes, table.concat(tmp) end
-  return packbytes, table.concat(tmp)
+  return packbytes(table.concat(tmp))
 end
 
 local function packgroup(t, p)
@@ -431,13 +421,11 @@ local function packgroup(t, p)
       tp
     }
   end
-  do return table.concat end
-  return table.concat, result, "\000\000", "\000\000", tt, tp, table.concat(tp)
+  return table.concat(result)
 end
 
 local function encodeall(r)
-  do return packgroup, r.type end
-  return packgroup, r.type, r.protocol
+  return packgroup(r.type, r.protocol)
 end
 
 local sparser = {}

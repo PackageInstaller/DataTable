@@ -1,8 +1,7 @@
 local FsmException = System.NewClass("FsmException")
 
 function FsmException.StateCanOnlyBeAddedOnce(state, TS, TT, TI)
-  do return string.format, "A state [%s] has already been added. You can only one add" + " a state with a unique identifier once.", tostring(state.Identifier) end
-  return string.format, "A state [%s] has already been added. You can only one add" + " a state with a unique identifier once.", tostring(state.Identifier)
+  return string.format("A state [%s] has already been added. You can only one add" + " a state with a unique identifier once.", tostring(state.Identifier))
 end
 
 function FsmException.TargetStateCannotBeNull()
@@ -26,8 +25,7 @@ function FsmException.ModelCannotBeNull()
 end
 
 function FsmException.TriggerAlreadyDeclared(trigger, TT)
-  do return string.format, "The transition already contains the trigger [%s]" end
-  return string.format, "The transition already contains the trigger [%s]", trigger
+  return string.format("The transition already contains the trigger [%s]", trigger)
 end
 
 function FsmException.HandlerCannotBeNull()

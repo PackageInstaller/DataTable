@@ -92,11 +92,9 @@ local function get_cached_path()
     local paths = _ejoysdk.sysinfo_paths()
     return paths.document_path
   elseif _ejoysdk.os() == "android" then
-    do return end
-    return E.File.get_ext_file_dir, paths.document_path
+    return E.File.get_ext_file_dir()
   else
-    do return end
-    return E.File.get_ext_file_dir, paths.document_path
+    return E.File.get_ext_file_dir()
   end
 end
 

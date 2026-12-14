@@ -65,8 +65,7 @@ function BackTrackDataUtils.IsAwakerOpen(awakerId)
   if not bOpen then
     local changeAwakerId = AwakerDataUtils.GetChangerForm(awakerId)
     if 0 ~= changeAwakerId then
-      do return BackTrackDataUtils.__IsAwakerOpen end
-      return BackTrackDataUtils.__IsAwakerOpen, awakerId
+      return BackTrackDataUtils.__IsAwakerOpen(awakerId)
     end
   end
   return bOpen
@@ -105,16 +104,14 @@ function BackTrackDataUtils.IsUseLevelBack(awakerId)
   if not BackTrackDataUtils.IsAwakerOpen(awakerId) then
     return false
   end
-  do return BackTrackDataUtils.CheckUseStateBit, awakerId end
-  return BackTrackDataUtils.CheckUseStateBit, awakerId, CommonDefine.BackTrackUseStateBit.UsedBackLevel
+  return BackTrackDataUtils.CheckUseStateBit(awakerId, CommonDefine.BackTrackUseStateBit.UsedBackLevel)
 end
 
 function BackTrackDataUtils.IsUsePotencyBack(awakerId)
   if not BackTrackDataUtils.IsAwakerOpen(awakerId) then
     return false
   end
-  do return BackTrackDataUtils.CheckUseStateBit, awakerId end
-  return BackTrackDataUtils.CheckUseStateBit, awakerId, CommonDefine.BackTrackUseStateBit.UsedBackPotency
+  return BackTrackDataUtils.CheckUseStateBit(awakerId, CommonDefine.BackTrackUseStateBit.UsedBackPotency)
 end
 
 function BackTrackDataUtils.IsItemOpen(awakerId)
@@ -137,14 +134,12 @@ end
 
 function BackTrackDataUtils.IsFreeBackAwaker(awakerId)
   local freeBackAwakerList = BackTrackDataUtils.GetFreeBackAwakerList()
-  do return table.contains, freeBackAwakerList end
-  return table.contains, freeBackAwakerList, awakerId
+  return table.contains(freeBackAwakerList, awakerId)
 end
 
 function BackTrackDataUtils.IsNormalAwaker(awakerId)
   local normalAwakerList = DT.GetOriginalConstant("BacktrackItemAwakers")
-  do return table.contains, normalAwakerList end
-  return table.contains, normalAwakerList, awakerId
+  return table.contains(normalAwakerList, awakerId)
 end
 
 function BackTrackDataUtils.IsUniqueAwaker(awakerId)
@@ -153,8 +148,7 @@ end
 
 function BackTrackDataUtils.IsSystemAwaker(awakerId)
   local noGiveBackAwakerList = DT.GetOriginalConstant("NoGiveBackAwakers")
-  do return table.contains, noGiveBackAwakerList end
-  return table.contains, noGiveBackAwakerList, awakerId
+  return table.contains(noGiveBackAwakerList, awakerId)
 end
 
 function BackTrackDataUtils.IsLimitAwaker(awakerId)
@@ -205,7 +199,38 @@ function BackTrackDataUtils.IsEnableTrainBack(awakerId)
   if TaskDataUtils.AwakerInTask(awakerId) then
     return false, LT.Text(DT.TipsType[20126].Desc)
   end
+  if not BackTrackDataUtils.LevelBackTrackConditionMatch(awakerId) then
+    return false, LT.Text(DT.TipsType[20115].Desc)
+  end
   return true
+end
+
+function BackTrackDataUtils.LevelBackTrackConditionMatch(awakerId)
+  if not awakerId or 0 == awakerId then
+    return false
+  end
+  local awaker = AwakerDataUtils.GetAwakerData(awakerId)
+  if not awaker then
+    return false
+  end
+  local lv = awaker.level or 0
+  local skillHasUp = false
+  for _, slotIndex in pairs(CommonDefine.AwakerSkillSlot) do
+    local level = AwakerDataUtils.GetSkillSlotLevel(awakerId, slotIndex)
+    skillHasUp = level > 1 and true or false
+    if skillHasUp then
+      break
+    end
+  end
+  local talentHasUp = false
+  for talentTid, talentData in pairs(awaker.talents or {}) do
+    if AwakerTalentExtModel.Instance:CheckTalentDefaultActivation(talentTid) then
+    elseif talentData.lv and talentData.lv > 0 then
+      talentHasUp = true
+      break
+    end
+  end
+  return lv > 1 or skillHasUp or talentHasUp
 end
 
 function BackTrackDataUtils.IsEnableQilingBack(awakerId)

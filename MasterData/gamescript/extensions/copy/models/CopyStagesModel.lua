@@ -203,8 +203,7 @@ function CopyStagesModel:GetStageConditionParams(stageTid, taskCondParaIndex)
         table.insert(params, taskCfg.CompleteCondPara[paraIndex])
       end
     end
-    do return table.unpack end
-    return table.unpack, params, ipairs(unlockCondition)
+    return table.unpack(params)
   end
 end
 
@@ -243,13 +242,11 @@ function CopyStagesModel:GetStageName(stageTid)
     return ""
   end
   if not self:IsStageUnlock(stageTid) then
-    do return LT.Text end
-    return LT.Text, "LockedSubplotStageName", stageTid, nil
+    return LT.Text("LockedSubplotStageName")
   end
   local config = CopyDataUtils.GetStageConfig(stageTid)
   local stageName = config and LT.Text(config.Name)
-  do return StrUtils.ReplaceAvgContent end
-  return StrUtils.ReplaceAvgContent, stageName
+  return StrUtils.ReplaceAvgContent(stageName)
 end
 
 function CopyStagesModel:IsStageHavedAchievement(stageTid)
@@ -276,8 +273,7 @@ function CopyStagesModel:GetAchivementProgress(stageTid)
       progress = progress + 1
     end
   end
-  do return string.format, "%s/%s", progress end
-  return string.format, "%s/%s", progress, maxAchieveCount, nil, nil, nil
+  return string.format("%s/%s", progress, maxAchieveCount)
 end
 
 function CopyStagesModel:IsStoryStage(stageTid)

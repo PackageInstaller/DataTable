@@ -67,16 +67,14 @@ function M.inflate(windowBits)
   if not M.is_support_zlib() then
     return nil, EC.EJOY_LIB_ERROR.ZLIB_NOT_SUPPORT, "not support zlib"
   end
-  do return _zlib.inflate end
-  return _zlib.inflate, windowBits, "not support zlib"
+  return _zlib.inflate(windowBits)
 end
 
 function M.deflate(compression_level, window_size)
   if not M.is_support_zlib() then
     return nil, EC.EJOY_LIB_ERROR.ZLIB_NOT_SUPPORT, "not support zlib"
   end
-  do return _zlib.deflate, compression_level end
-  return _zlib.deflate, compression_level, window_size
+  return _zlib.deflate(compression_level, window_size)
 end
 
 function M.is_support_gzip()
@@ -91,8 +89,7 @@ function M.is_support_zip()
   if E.Sysinfo.os() == "windows" then
     return nil ~= _libzip
   else
-    do return end
-    return E.File.is_support_handling_file_cache, nil
+    return E.File.is_support_handling_file_cache()
   end
 end
 
@@ -110,8 +107,7 @@ function M.win_zip_open(zipfilename, flag1, flag2)
 end
 
 local function is_zip_entry_dir(entry_name)
-  do return E.Utils.end_with, entry_name end
-  return E.Utils.end_with, entry_name, "/"
+  return E.Utils.end_with(entry_name, "/")
 end
 
 local function win_unzip(zip_file_path, dest_dir, cb)

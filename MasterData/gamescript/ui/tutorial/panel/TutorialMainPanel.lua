@@ -84,8 +84,7 @@ function TutorialMainPanel:_BindToturialItemScrollView(binder, model)
     end
     
     local function showTextFunc()
-      do return LT.Text end
-      return LT.Text, toturialCfg.Title
+      return LT.Text(toturialCfg.Title)
     end
     
     local sendData = {
@@ -142,8 +141,7 @@ function TutorialMainPanel:_BindToggle(binder, model, toggleInfo, index)
     return false
   end))
   binder:BindToVisible(toggleObj, function()
-    do return self.GetToggleActiveState, self end
-    return self.GetToggleActiveState, self, tabInfo.type
+    return self:GetToggleActiveState(tabInfo.type)
   end)
 end
 
@@ -241,8 +239,7 @@ end
 function TutorialMainPanel:_BindTopLabelCurrencyGroup(binder, model)
   binder:BindToText(self.ui.Text_Label, function()
     if model.curSelectTutorialTab then
-      do return LT.Text end
-      return LT.Text, DT.CommonID[model.curSelectTutorialTab].Desc, model.curSelectTutorialTab
+      return LT.Text(DT.CommonID[model.curSelectTutorialTab].Desc)
     end
     return ""
   end)

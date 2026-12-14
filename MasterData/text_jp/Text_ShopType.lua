@@ -5,9 +5,14 @@ local Text_ShopType = readonly({
   ShopType_119962_ShopName = {
     Text = "アイテム交換所"
   },
-  ShopType_122260_ShopName = {Text = "育成室"},
+  ShopType_122260_ShopName = {
+    Text = "育成部屋"
+  },
+  ShopType_122261_ShopName = {
+    Text = "材料部屋"
+  },
   ShopType_122262_ShopName = {
-    Text = "夢に入る部屋"
+    Text = "夢見部屋"
   },
   ShopType_134248_ShopName = {
     Text = "期間限定ギフトボックス"
@@ -17,8 +22,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "闘技場の祭壇"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "行商人のリュック"
+  },
+  ShopType_152467_ShopName = {
     Text = "一時的なテキスト"
+  },
+  ShopType_153909_ShopName = {
+    Text = "闘技場の祭壇"
   },
   ShopType_18651_ShopName = {
     Text = "融蝕の珠交換"

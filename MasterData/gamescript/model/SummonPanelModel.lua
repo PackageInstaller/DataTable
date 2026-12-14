@@ -58,8 +58,7 @@ local function createSummonPanelModelState(poolId, isMainBanner)
   end
   
   function state.chooseItemTid()
-    do return SummonDataUtils.GetChooseUpMapByType end
-    return SummonDataUtils.GetChooseUpMapByType, state.poolCfg.Type
+    return SummonDataUtils.GetChooseUpMapByType(state.poolCfg.Type)
   end
   
   state.leftTimeText = ""
@@ -141,8 +140,7 @@ local function createSummonPanelModelViews(model)
         targetPoolType = cfgPoolType
       end
     end
-    do return table.contains, TargetedSelectPoolTypes end
-    return table.contains, TargetedSelectPoolTypes, targetPoolType
+    return table.contains(TargetedSelectPoolTypes, targetPoolType)
   end
   
   return views

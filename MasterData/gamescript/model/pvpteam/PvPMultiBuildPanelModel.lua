@@ -35,8 +35,7 @@ local function createPvPMultiBuildPanelState(mainModel)
   
   function state.curSchoolId()
     local awakerTids = PvPTeamBuildDataUtils.GetAwakerTidsByCollectTids(state.curAwakerGroup)
-    do return AwakerDataUtils.GetAwakerTeamEffectSchool end
-    return AwakerDataUtils.GetAwakerTeamEffectSchool, awakerTids
+    return AwakerDataUtils.GetAwakerTeamEffectSchool(awakerTids)
   end
   
   state.contentGroup = {}

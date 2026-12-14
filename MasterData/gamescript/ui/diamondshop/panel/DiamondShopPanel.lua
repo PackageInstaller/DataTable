@@ -38,15 +38,13 @@ function DiamondShopPanel:OnBind(binder)
     local state = CommonDefine.BtnType.Normal
     return state
   end, function()
-    do return LT.Text end
-    return LT.Text, "+"
+    return LT.Text("+")
   end)
   binder:BindZ1Button(self.ui.UI_Common_Btn_Subtract, System.fn(self, self.OnClickSubtract), function()
     local state = CommonDefine.BtnType.Normal
     return state
   end, function()
-    do return LT.Text end
-    return LT.Text, "-"
+    return LT.Text("-")
   end)
   binder:BindToText(self.ui.Text_Cost_Num, function()
     return self.model.curCostCurrencyNum
@@ -67,12 +65,10 @@ function DiamondShopPanel:OnBind(binder)
     return ret
   end)
   binder:BindToText(self.ui.Text_Before, function()
-    do return LT.Text, string.format("%s%s", DT.Item[CommonDefine.CurrencyType.PayMoney].Name, "x1") end
-    return LT.Text, string.format("%s%s", DT.Item[CommonDefine.CurrencyType.PayMoney].Name, "x1")
+    return LT.Text(string.format("%s%s", DT.Item[CommonDefine.CurrencyType.PayMoney].Name, "x1"))
   end)
   binder:BindToText(self.ui.Text_After, function()
-    do return LT.Text, string.format("%s%s", DT.Item[CommonDefine.CurrencyType.SeniorMoney].Name, "x1") end
-    return LT.Text, string.format("%s%s", DT.Item[CommonDefine.CurrencyType.SeniorMoney].Name, "x1")
+    return LT.Text(string.format("%s%s", DT.Item[CommonDefine.CurrencyType.SeniorMoney].Name, "x1"))
   end)
   binder:BindToRaw(function(itemBinder, nVal, _)
     itemBinder:SetInputText(self.ui.InputField_Account, nVal)
@@ -93,8 +89,7 @@ end
 
 function DiamondShopPanel:_OnBindAcculateExchange()
   self.binder:BindToText(self.ui.Text_Quantity, function()
-    do return LT.Text, MainShopDataUtils.GetExchangeNum() end
-    return LT.Text, MainShopDataUtils.GetExchangeNum()
+    return LT.Text(MainShopDataUtils.GetExchangeNum())
   end)
 end
 

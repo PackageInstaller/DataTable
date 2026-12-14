@@ -21,8 +21,7 @@ end
 function PvPSelectCreationItem:OnBind(binder)
   self.binder = binder
   binder:BindToText(self.ui.Text_Creation_Name, function()
-    do return LT.Text end
-    return LT.Text, self.textName
+    return LT.Text(self.textName)
   end)
   binder:BindToImage(self.ui.Image_Icon, function()
     return self.imageIcon

@@ -19,8 +19,7 @@ function M.get_my_info()
   local player_info = EG.player_info() or {}
   local user_info = EG.user_info() or {}
   local result_table = Utils.merge_tables(player_info, user_info)
-  do return Utils.notify, nil, 200, "获取成功" end
-  return Utils.notify, nil, 200, "获取成功", result_table
+  return Utils.notify(nil, 200, "获取成功", result_table)
 end
 
 function M.get_friends_list(params, cb)

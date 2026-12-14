@@ -46,8 +46,7 @@ end
 
 function M.is_support_shortcut()
   E.LOG.d(TAG, "[deprecated] ejoysdk_community.is_support_shortcut >>")
-  do return SC.is_support_shortcut end
-  return SC.is_support_shortcut, biz_type, "[deprecated] ejoysdk_community.is_support_shortcut >>"
+  return SC.is_support_shortcut(biz_type)
 end
 
 function M.show(_params)
@@ -72,13 +71,11 @@ function M.remove_hide_cache()
 end
 
 function M.get_from_source_data()
-  do return SC.get_from_source_data end
-  return SC.get_from_source_data, biz_type
+  return SC.get_from_source_data(biz_type)
 end
 
 function M.get_preload_config()
-  do return SC.get_preload_config end
-  return SC.get_preload_config, biz_type
+  return SC.get_preload_config(biz_type)
 end
 
 function M.save_last_shortcut_live(url, frame, parmas)
@@ -86,8 +83,7 @@ function M.save_last_shortcut_live(url, frame, parmas)
 end
 
 function M.remove_last_shortcut_live()
-  do return end
-  return SC.remove_last_shortcut_live, nil
+  return SC.remove_last_shortcut_live()
 end
 
 function M._test_register()

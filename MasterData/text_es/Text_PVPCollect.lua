@@ -41,8 +41,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "Texto temporal"
   },
-  PVPCollect_149734_UnknownName = {
+  PVPCollect_152050_UnknownName = {
     Text = "Nuevo Capítulo Permanente"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "Mal nacido de la noche"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "Texto temporal"
   },
   PVPCollect_18229_UnknownName = {
     Text = "Funus Aeternum"

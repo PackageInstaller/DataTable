@@ -54,8 +54,7 @@ function SchoolTowerView:_RefreshSwitchBtnGroup()
   self.ui.Image_IconFormer_Sel:SetActive(stgGpType == StageGroupType.DisposableSchoolTower)
   self:SetTextColorType(self.ui.Text_C_Interval1, stgGpType == StageGroupType.DisposableSchoolTower and ColorType.Light or ColorType.Dark)
   self:AddViewComponentOnce(self.ui.Com_RedDot_Former, UICompRedDot, CommonDefine.RedDotType.Dot, function()
-    do return RedPointDataUtils.IsShowSchoolTowerByStageGroupType end
-    return RedPointDataUtils.IsShowSchoolTowerByStageGroupType, StageGroupType.DisposableSchoolTower
+    return RedPointDataUtils.IsShowSchoolTowerByStageGroupType(StageGroupType.DisposableSchoolTower)
   end)
   self:AddButtonClickListener(self.ui.Brn_Former, function()
     self.model:Set_stageGroupType(StageGroupType.DisposableSchoolTower)
@@ -70,8 +69,7 @@ function SchoolTowerView:_RefreshSwitchBtnGroup()
     self:_RefreshTimeText()
   end)
   self:AddViewComponentOnce(self.ui.Com_RedDot_After, UICompRedDot, CommonDefine.RedDotType.Dot, function()
-    do return RedPointDataUtils.IsShowSchoolTowerByStageGroupType end
-    return RedPointDataUtils.IsShowSchoolTowerByStageGroupType, StageGroupType.AlternationSchoolTower
+    return RedPointDataUtils.IsShowSchoolTowerByStageGroupType(StageGroupType.AlternationSchoolTower)
   end)
 end
 
@@ -99,8 +97,7 @@ function SchoolTowerView:_RefeshSchoolTower()
       self.ui["Image_Lock_" .. i]:SetActive(not self.model:GetTowerFeatureUnlock(stageGroupId))
       self.ui["Image_NotUnlocked_" .. i]:SetActive(not self.model:GetTowerFeatureUnlock(stageGroupId))
       self:AddViewComponentOnce(self.ui["Com_RedDot_Former_" .. i], UICompRedDot, CommonDefine.RedDotType.Dot, function()
-        do return self.model.GetTowerRedStage, self.model end
-        return self.model.GetTowerRedStage, self.model, stageGroupId
+        return self.model:GetTowerRedStage(stageGroupId)
       end)
       self.ui["Image_Dif_" .. i]:SetActive(stgGpType == StageGroupType.AlternationSchoolTower)
       self.ui["Image_DifBg_" .. i]:SetActive(stgGpType == StageGroupType.AlternationSchoolTower)
@@ -122,8 +119,7 @@ end
 
 function SchoolTowerView:_GetCountDownDesc()
   local d, h = TimeUtils.ConvertTimeCeil(self.model:GetCountDown())
-  do return LT.Textf, "ActivityTimeCountdown", d end
-  return LT.Textf, "ActivityTimeCountdown", d, h
+  return LT.Textf("ActivityTimeCountdown", d, h)
 end
 
 function SchoolTowerView:_GetCountDownVisible()

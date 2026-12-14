@@ -60,8 +60,9 @@ function BattleDataCenterClient:InitData(initData, isRecover)
   self.draftRelicTid = initData.draftRelicTid
   self.initCamp = initData.initCamp
   if isRecover then
-    self.monsterDamage = Vue.ref(initData.monsterDamage.totalDamage)
-    self.damageOrder = Vue.ref(initData.monsterDamage.damageOrder)
+    local monsterDamage = initData.monsterDamage or {}
+    self.monsterDamage = Vue.ref(monsterDamage.totalDamage)
+    self.damageOrder = Vue.ref(monsterDamage.damageOrder)
   else
     self.monsterDamage = Vue.ref(initData.monsterDamage)
   end
@@ -165,8 +166,7 @@ function BattleDataCenterClient:ReplaceSfxPath(path, ownerUid)
   if roleDataModel then
     local skinId = roleDataModel:GetSkinId()
     if AwakerSkinUtils.IsReplaceBattleEffect(skinId) then
-      do return self.ReplaceSkinPath, self, path end
-      return self.ReplaceSkinPath, self, path, ownerUid
+      return self:ReplaceSkinPath(path, ownerUid)
     end
   end
   return path
@@ -195,8 +195,7 @@ end
 function BattleDataCenterClient:GetRoleSkin(roleUid)
   local roleDataModel = self.roleDataModelMap[roleUid]
   if roleDataModel then
-    do return roleDataModel.GetSkinId end
-    return roleDataModel.GetSkinId, roleDataModel
+    return roleDataModel:GetSkinId()
   end
   return nil
 end
@@ -258,8 +257,7 @@ function BattleDataCenterClient:SetPlayerKeeperSkillArgs(skillArgs)
 end
 
 function BattleDataCenterClient:GetPlayerRoleProperty(propertyName)
-  do return self.playerDataModel.GetProperty, self.playerDataModel end
-  return self.playerDataModel.GetProperty, self.playerDataModel, propertyName
+  return self.playerDataModel:GetProperty(propertyName)
 end
 
 function BattleDataCenterClient:GetBoutSkillTimes(uid)
@@ -387,8 +385,7 @@ function BattleDataCenterClient:GetPlayerIdByCamp(camp)
 end
 
 function BattleDataCenterClient:GetMyPlayerId()
-  do return self.GetPlayerIdByCamp, self, self:GetMyCamp() end
-  return self.GetPlayerIdByCamp, self, self:GetMyCamp()
+  return self:GetPlayerIdByCamp(self:GetMyCamp())
 end
 
 function BattleDataCenterClient:GetAwakerDataModel(uid)
@@ -406,8 +403,7 @@ end
 
 function BattleDataCenterClient:GetPlayerStateById(stateId)
   local playerUid = self.playerDataModel.uid
-  do return self.stateData.GetRoleState, self.stateData, playerUid end
-  return self.stateData.GetRoleState, self.stateData, playerUid, stateId
+  return self.stateData:GetRoleState(playerUid, stateId)
 end
 
 function BattleDataCenterClient:GetCardStateList(cardUid)
@@ -424,20 +420,17 @@ function BattleDataCenterClient:GetCardStateList(cardUid)
 end
 
 function BattleDataCenterClient:GetStateDescByTid(stateTid)
-  do return self.stateData.GetStateDescByTid, self.stateData end
-  return self.stateData.GetStateDescByTid, self.stateData, stateTid
+  return self.stateData:GetStateDescByTid(stateTid)
 end
 
 function BattleDataCenterClient:GetRoleName(uid, withLevel)
   local roleDataModel = self:GetRoleDataModel(uid)
-  do return roleDataModel.GetRoleName, roleDataModel end
-  return roleDataModel.GetRoleName, roleDataModel, withLevel
+  return roleDataModel:GetRoleName(withLevel)
 end
 
 function BattleDataCenterClient:GetRoleLevel(uid)
   local roleDataModel = self:GetRoleDataModel(uid)
-  do return roleDataModel.GetTeamAverageLevel end
-  return roleDataModel.GetTeamAverageLevel, roleDataModel
+  return roleDataModel:GetTeamAverageLevel()
 end
 
 function BattleDataCenterClient:GetAffixStr(affixIds)
@@ -516,8 +509,7 @@ function BattleDataCenterClient:IsMixSchoolExChoas()
   if self:IsSchool(bc.SchoolCnID.CHAOS) then
     return
   end
-  do return self.IsMixSchool end
-  return self.IsMixSchool, self, bc.SchoolCnID.CHAOS
+  return self:IsMixSchool()
 end
 
 function BattleDataCenterClient:IsNewExtraBoutState()
@@ -563,12 +555,10 @@ function BattleDataCenterClient:GetCastingName()
   local usingCardDeck = cardMgr:GetCardListByDeck(bc.CardDeck.UsingDeck)
   local usingCard = usingCardDeck[1]
   if usingCard then
-    do return LT.Text end
-    return LT.Text, usingCard.configData.Name
+    return LT.Text(usingCard.configData.Name)
   end
   if bg.ultiSkillAwakerTid then
-    do return AwakerDataUtils.GetUltiSkillName end
-    return AwakerDataUtils.GetUltiSkillName, bg.ultiSkillAwakerTid
+    return AwakerDataUtils.GetUltiSkillName(bg.ultiSkillAwakerTid)
   end
 end
 
@@ -578,12 +568,10 @@ function BattleDataCenterClient:GetCastingDesc()
   local usingCardDeck = cardMgr:GetCardListByDeck(bc.CardDeck.UsingDeck)
   local usingCard = usingCardDeck[1]
   if usingCard then
-    do return LT.Text, usingCard:GetCardDescription() end
-    return LT.Text, usingCard:GetCardDescription()
+    return LT.Text(usingCard:GetCardDescription())
   end
   if bg.ultiSkillAwakerTid then
-    do return self.GetUltiSkillDesc, self end
-    return self.GetUltiSkillDesc, self, bg.ultiSkillAwakerTid
+    return self:GetUltiSkillDesc(bg.ultiSkillAwakerTid)
   end
 end
 
@@ -592,8 +580,7 @@ function BattleDataCenterClient:GetUltiSkillDesc(ultiSkillAwakerTid, ownerAwaker
   local ultiSkillId = awakerConfig.PVPSkillList[1]
   local roleDataModel = self:GetRoleDataModel(ownerAwaker.uid)
   roleDataModel = roleDataModel or self:GetRoleDataModelByTid(ultiSkillAwakerTid)
-  do return BattleSkillUtils.GetCardDesc, ultiSkillId, ownerAwaker, 1 end
-  return BattleSkillUtils.GetCardDesc, ultiSkillId, ownerAwaker, 1, roleDataModel.descArgs
+  return BattleSkillUtils.GetCardDesc(ultiSkillId, ownerAwaker, 1, roleDataModel.descArgs)
 end
 
 function BattleDataCenterClient:InsertHistory(data)

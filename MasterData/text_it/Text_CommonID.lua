@@ -106,6 +106,9 @@ local Text_CommonID = readonly({
   CommonID_Card_Imagery_Desc = {
     Text = "Immaginario"
   },
+  CommonID_Card_Inscription_Desc = {
+    Text = "Carta glifica"
+  },
   CommonID_Card_KeeperSkill_Desc = {
     Text = "Carta squadra"
   },
@@ -114,6 +117,9 @@ local Text_CommonID = readonly({
   },
   CommonID_Card_Skill_Desc = {
     Text = "Carta abilità"
+  },
+  CommonID_Card_StarSign_Desc = {
+    Text = "Carta dell'asterismo"
   },
   CommonID_Card_State_Desc = {
     Text = "Carta di stato"
@@ -144,7 +150,7 @@ local Text_CommonID = readonly({
   CommonID_Click_Desc = {
     Text = "Clicca per Saltare"
   },
-  CommonID_Close_Desc = {Text = "Chiudi"},
+  CommonID_Close_Desc = {Text = "Off"},
   CommonID_ComingSoon_Desc = {
     Text = "Restate sintonizzati"
   },
@@ -192,9 +198,7 @@ local Text_CommonID = readonly({
   CommonID_EmojiType_10_Desc = {
     Text = "Piccolo Mythag"
   },
-  CommonID_EmojiType_11_Desc = {
-    Text = "Il Mio Turno"
-  },
+  CommonID_EmojiType_11_Desc = {Text = "My Turn!"},
   CommonID_EmojiType_12_Desc = {
     Text = "Quotidiano di Mythag"
   },
@@ -238,7 +242,7 @@ local Text_CommonID = readonly({
     Text = "Interludio Mythag"
   },
   CommonID_EmojiType_25_Desc = {
-    Text = "La Canzone di Saya"
+    Text = "Canzone di Saya"
   },
   CommonID_EmojiType_2_Desc = {Text = "Mori Mori"},
   CommonID_EmojiType_3_Desc = {
@@ -436,6 +440,7 @@ local Text_CommonID = readonly({
   CommonID_MessagePush_Desc = {
     Text = "Notifiche Push"
   },
+  CommonID_Message_Desc = {Text = "Messaggio"},
   CommonID_Middle_Desc = {Text = "Medio"},
   CommonID_Modify_Desc = {
     Text = "Clicca per modificare"
@@ -452,11 +457,11 @@ local Text_CommonID = readonly({
   CommonID_MultiplierXP_Desc = {
     Text = "Moltiplicatore ESP"
   },
-  CommonID_Mute_Desc = {Text = "Silenzio"},
+  CommonID_Mute_Desc = {Text = "Muto"},
   CommonID_NotAwakerMonster_Desc = {
     Text = "Boss Non Risvegliato"
   },
-  CommonID_Open_Desc = {Text = "Apri"},
+  CommonID_Open_Desc = {Text = "On"},
   CommonID_OperationImpossible_Desc = {
     Text = "Il giocatore non riesce a compiere azioni (giocare carte, Esaltare) per varie ragioni (Arithmetica insufficiente, turno non del giocatore, stato Sigillato, Pietrificato, ecc.)"
   },
@@ -536,6 +541,9 @@ local Text_CommonID = readonly({
   },
   CommonID_StageDropAdd_Desc = {
     Text = "Produzione del dungeon aumentata"
+  },
+  CommonID_StageGroupAllClear_Desc = {
+    Text = "Condizione di completamento missione: Azzera gli stadi entro un intervallo specificato di un capitolo; se non è specificato alcuno stadio, è necessario azzerare l'intero gruppo di stadi\nParametro 1: ID gruppo di stadi\nParametro 2: Stadio.Sequenza"
   },
   CommonID_Switch_Desc = {Text = "Cambia"},
   CommonID_System_Desc = {Text = "Sistema"},

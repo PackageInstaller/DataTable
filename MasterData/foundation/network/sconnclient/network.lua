@@ -26,8 +26,7 @@ local function new(client_pbin, server_pbin)
     v_client_request = client_request,
     v_default_request_handle = false
   }
-  do return setmetatable, raw end
-  return setmetatable, raw, {__index = mt}, mt
+  return setmetatable(raw, {__index = mt})
 end
 
 function mt:connect(type, host, port, targetserver, flag, accept_encodings, callback)
@@ -55,9 +54,13 @@ local function dispatch(self, resp)
     if "function" == tt then
       handle(session_item.param, response, session)
     elseif "thread" == tt then
-      local success, err = coroutine.resume(handle, response)
-      if not success then
-        error(err)
+      if coroutine.status(handle) ~= "suspended" then
+        Logger.Warn("dispatch: coroutine is not suspended, session=%s, name=%s, status=%s", session, session_item.name, coroutine.status(handle))
+      else
+        local success, err = coroutine.resume(handle, response)
+        if not success then
+          error(err)
+        end
       end
     else
       error("error handle type:" .. tt .. " from msg:" .. tostring(session_item.name))
@@ -106,8 +109,7 @@ end
 
 local function request(self, name, t, session_index)
   local req = self.v_client_request(name, t, session_index)
-  do return self.v_conn.send_msg, self.v_conn end
-  return self.v_conn.send_msg, self.v_conn, req
+  return self.v_conn:send_msg(req)
 end
 
 function mt:call(name, t, cb, param)
@@ -127,16 +129,14 @@ function mt:call(name, t, cb, param)
   elseif coroutine.isyieldable() then
     session_item.handle = coroutine.running()
     request(self, name, t, session_index)
-    do return end
-    return coroutine.yield, self, name, t, session_index
+    return coroutine.yield()
   else
     assert(cb)
   end
 end
 
 function mt:invoke(name, t)
-  do return request, self, name end
-  return request, self, name, t
+  return request(self, name, t)
 end
 
 function mt:register(name, cb)

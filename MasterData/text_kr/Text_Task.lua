@@ -117,7 +117,7 @@ local Text_Task = readonly({
   },
   Task_10157_Name = {Text = "저축"},
   Task_10158_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10158_Name = {
     Text = "혼돈이야말로 성장"
@@ -135,13 +135,13 @@ local Text_Task = readonly({
     Text = "유물의 힘"
   },
   Task_10161_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10161_Name = {
     Text = "혼돈이야말로 성장"
   },
   Task_10162_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_10162_Name = {
     Text = "최종 강림"
@@ -159,16 +159,16 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_10165_Desc = {
-    Text = "8명의 깨어남체와 동조율이 5레벨에 도달"
+    Text = "동조율 5레벨에 도달한 각성체 8명 보유하기"
   },
   Task_10165_Name = {
-    Text = "완벽한 파트너 Ⅳ"
+    Text = "궁합이 찰떡이네 Ⅳ"
   },
   Task_10166_Desc = {
-    Text = "12명의 깨어남체와 동조율이 3레벨에 도달"
+    Text = "동조율 3레벨에 도달한 각성체 12명 보유하기"
   },
   Task_10166_Name = {
-    Text = "궁합 콤비 Ⅴ"
+    Text = "궁합이 찰떡이네 Ⅴ"
   },
   Task_10167_Desc = {
     Text = "45칸 이상 이동하지 않고 클리어"
@@ -183,50 +183,50 @@ local Text_Task = readonly({
     Text = "총 17턴 내에 클리어"
   },
   Task_10169_Desc = {
-    Text = "20명의 깨어남체를 소유"
+    Text = "각성체 20명 보유하기"
   },
   Task_10169_Name = {
-    Text = "함께 싸우기II"
+    Text = "우린 친구잖아! Ⅱ"
   },
   Task_10170_Desc = {
-    Text = "30명의 깨어남체를 보유"
+    Text = "각성체 30명 보유하기"
   },
   Task_10170_Name = {
-    Text = "함께 싸우기III"
+    Text = "우린 친구잖아! Ⅲ"
   },
   Task_10171_Desc = {
-    Text = "300번의 깨어남 의식을 진행합니다"
+    Text = "각성 의식 300번 진행하기"
   },
   Task_10171_Name = {
-    Text = "천재 비밀지킴이 Ⅳ"
+    Text = "천재 수호자 Ⅳ"
   },
   Task_10172_Desc = {
-    Text = "10명의 깨어남체를 보유"
+    Text = "각성체 10명 보유하기"
   },
   Task_10172_Name = {
-    Text = "함께 싸우기"
+    Text = "우린 친구잖아!"
   },
   Task_10173_Desc = {
-    Text = "4명의 깨어남체와 동조율이 Lv. 5에 달성"
+    Text = "동조율 5레벨에 도달한 각성체 4명 보유하기"
   },
   Task_10173_Name = {
-    Text = "궁합 콤비 II"
+    Text = "궁합이 찰떡이네 II"
   },
   Task_10174_Desc = {
     Text = "지갑 찾기"
   },
   Task_10174_Name = {Text = "목표"},
   Task_10175_Desc = {
-    Text = "깨어남체 40명 보유"
+    Text = "각성체 40명 보유하기"
   },
   Task_10175_Name = {
-    Text = "함께 싸우기 Ⅳ"
+    Text = "우린 친구잖아! Ⅳ"
   },
   Task_10176_Desc = {
-    Text = "4명의 깨어남체와 동조율이 3에 도달했습니다"
+    Text = "동조율 3레벨에 도달한 각성체 4명 보유하기"
   },
   Task_10176_Name = {
-    Text = "궁합 콤비"
+    Text = "궁합이 찰떡이네"
   },
   Task_10177_Desc = {
     Text = "포나페의 폐허 400회 완료"
@@ -329,27 +329,27 @@ local Text_Task = readonly({
   },
   Task_10193_Name = {Text = "목표"},
   Task_10194_Desc = {
-    Text = "약재 연마 Ⅰ 클리어"
+    Text = "약재 연마 Ⅰ 클리어하기"
   },
-  Task_10194_Name = {Text = "임무 3"},
+  Task_10194_Name = {Text = "미션 3"},
   Task_10195_Desc = {
-    Text = "파견 임무 2회 완료"
+    Text = "파견 미션 2회 완료하기"
   },
-  Task_10195_Name = {Text = "임무 2"},
+  Task_10195_Name = {Text = "미션 2"},
   Task_10196_Desc = {
-    Text = "누적 40회 깨어남"
+    Text = "누적 40회 각성하기"
   },
-  Task_10196_Name = {Text = "임무 1"},
+  Task_10196_Name = {Text = "미션 1"},
   Task_10197_Desc = {
-    Text = "제1장의 공명을 5회 업그레이드"
+    Text = "제1장 공명 5회 강화하기"
   },
-  Task_10197_Name = {Text = "임무 5"},
+  Task_10197_Name = {Text = "미션 5"},
   Task_10198_Desc = {
-    Text = "깨어남체 4명 10레벨 달성"
+    Text = "각성체 4명 10레벨 달성하기"
   },
-  Task_10198_Name = {Text = "임무 4"},
+  Task_10198_Name = {Text = "미션 4"},
   Task_10199_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10199_Name = {
     Text = "혼돈이야말로 성장"
@@ -361,7 +361,7 @@ local Text_Task = readonly({
     Text = "상쾌한 기분"
   },
   Task_10201_Desc = {
-    Text = "동력실타래 탈출"
+    Text = "동력실 탈출"
   },
   Task_10201_Name = {Text = "목표"},
   Task_10202_Desc = {
@@ -371,7 +371,7 @@ local Text_Task = readonly({
     Text = "각인된 힘"
   },
   Task_10203_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10203_Name = {
     Text = "혼돈이야말로 성장"
@@ -387,7 +387,7 @@ local Text_Task = readonly({
     Text = "속전속결"
   },
   Task_10206_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10206_Name = {
     Text = "혼돈이야말로 성장"
@@ -447,7 +447,7 @@ local Text_Task = readonly({
     Text = "최종전 15턴 내 승리 압력 500 이내"
   },
   Task_10218_Desc = {
-    Text = "4명의 20레벨 혈육 깨어남체 소유"
+    Text = "20레벨 혈육 각성체 4명 보유하기"
   },
   Task_10218_Name = {
     Text = "혈육의 주인 II"
@@ -562,16 +562,16 @@ local Text_Task = readonly({
     Text = "혼돈의 폐허Ⅴ"
   },
   Task_10241_Desc = {
-    Text = "약재 연마 600회 완료"
+    Text = "약재 연마 600회 완료하기"
   },
   Task_10241_Name = {
-    Text = "조리 고수 Ⅴ"
+    Text = "조제 마스터 Ⅴ"
   },
   Task_10242_Desc = {
-    Text = "약재 연마 400회 완료"
+    Text = "약재 연마 400회 완료하기"
   },
   Task_10242_Name = {
-    Text = "조리 고수 Ⅳ"
+    Text = "조제 마스터 Ⅳ"
   },
   Task_10243_Desc = {
     Text = "조사 30번 혼탁한 잔상"
@@ -710,7 +710,7 @@ local Text_Task = readonly({
     Text = "냉정하고 우아하게"
   },
   Task_10273_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_10273_Name = {
     Text = "최종 강림"
@@ -728,17 +728,17 @@ local Text_Task = readonly({
     Text = "총 73턴 내 클리어"
   },
   Task_10276_Desc = {
-    Text = "선실타래로 들어가기"
+    Text = "선실로 들어가기"
   },
   Task_10276_Name = {Text = "목표"},
   Task_10277_CompleteCondDesc = {
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10277_Desc = {
-    Text = "도서관에서 조용히 앉아 있는 것은 당신이 더 많은 깨어남체를 획득하게 하지 않습니다. \n출발하세요, 두 발을 내딛고 자연 속에서 그 만분의 하나의 가능성을 찾아보세요."
+    Text = "도서관에 조용히 앉아 있는 것은 당신이 더 많은 각성체를 만나게 하지 않는다.\n전진해라, 두 발을 내딛어 자연 속에서 만분의 일의 가능성이라도 노려보는게 낫지 않겠나?"
   },
   Task_10277_Name = {
-    Text = "조사 임무: 밀은 추적"
+    Text = "조사 미션: 밀은 추적"
   },
   Task_10278_Desc = {
     Text = "클리어 시 증상 카드 1장 이하"
@@ -759,7 +759,7 @@ local Text_Task = readonly({
     Text = "전략적 행군"
   },
   Task_10281_Desc = {
-    Text = "초차원 영역 깨어남체 1명 2단계로 승격"
+    Text = "초차원 영역 각성체 1명을 2단계로 승격시키기"
   },
   Task_10281_Name = {
     Text = "초차원 숙련 Ⅱ"
@@ -781,16 +781,16 @@ local Text_Task = readonly({
     Text = "최종전 17턴 내 승리"
   },
   Task_10285_Desc = {
-    Text = "소모 10000000장미 금권"
+    Text = "장미 금권 10000000 소모하기"
   },
   Task_10285_Name = {
-    Text = "금을 흙처럼 쓰다Ⅴ"
+    Text = "돈을 물처럼 써버려 Ⅴ"
   },
   Task_10287_Desc = {
-    Text = "5000000장미 금권 소모"
+    Text = "장미 금권 5000000 소모하기"
   },
   Task_10287_Name = {
-    Text = "금을 흙처럼 쓰다Ⅳ"
+    Text = "돈을 물처럼 써버려 Ⅳ"
   },
   Task_10288_Desc = {
     Text = "최종전 15턴 내 승리"
@@ -809,17 +809,19 @@ local Text_Task = readonly({
   },
   Task_10290_Name = {Text = "목표"},
   Task_10292_Desc = {
-    Text = "누적 로그인 90일"
+    Text = "누적 90일 접속하기"
   },
-  Task_10292_Name = {Text = "지속성"},
+  Task_10292_Name = {
+    Text = "남들과 다른 꾸준함"
+  },
   Task_10293_Desc = {
-    Text = "누적 로그인 60 일"
+    Text = "누적 60일 접속하기"
   },
   Task_10293_Name = {
-    Text = "그 세계에서 왔다"
+    Text = "그 세계로부터 온 수호자"
   },
   Task_10294_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10294_Name = {
     Text = "혼돈이야말로 성장"
@@ -829,7 +831,7 @@ local Text_Task = readonly({
   },
   Task_10295_Name = {Text = "목표"},
   Task_10297_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10297_Name = {
     Text = "혼돈이야말로 성장"
@@ -848,13 +850,13 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10302_Desc = {
-    Text = "카오스는 자연의 법칙이고, 질서는 인간의 망상이다."
+    Text = "혼돈은 자연의 법칙이며, 질서는 인간의 망상이다."
   },
   Task_10302_Name = {
-    Text = "연구 임무: 순백의 시편"
+    Text = "연구 미션: 순백의 시편"
   },
   Task_10302_UnlockCondDesc = {
-    Text = "수호자 레벨 25에 해금"
+    Text = "수호자 조사 등급 25레벨 달성 시 해제"
   },
   Task_10303_Desc = {
     Text = "수호자 조사 등급 35레벨 달성하기"
@@ -863,31 +865,31 @@ local Text_Task = readonly({
     Text = "수호자 능력 고사 Ⅳ"
   },
   Task_10305_Desc = {
-    Text = "8명의 깨어남체와 동조율을 레벨 3에 도달"
+    Text = "동조율 3레벨에 도달한 각성체 8명 보유하기"
   },
   Task_10305_Name = {
-    Text = "궁합 콤비 III"
+    Text = "궁합이 찰떡이네 III"
   },
   Task_10307_Desc = {
-    Text = "혼돈의 영역 Ⅰ 클리어"
+    Text = "혼돈의 영역·간격 Ⅰ 클리어하기"
   },
-  Task_10307_Name = {Text = "임무 5"},
+  Task_10307_Name = {Text = "미션 5"},
   Task_10308_Desc = {
-    Text = "임의의 잔상 시험 1회 클리어"
+    Text = "임의 잔상 시험 1회 클리어하기"
   },
-  Task_10308_Name = {Text = "임무 4"},
+  Task_10308_Name = {Text = "미션 4"},
   Task_10309_Desc = {
-    Text = "금권 수사 Ⅰ 클리어"
+    Text = "금권 수색 Ⅰ 클리어하기"
   },
-  Task_10309_Name = {Text = "임무 3"},
+  Task_10309_Name = {Text = "미션 3"},
   Task_10310_Desc = {
-    Text = "깨어남체 4명 20레벨 달성"
+    Text = "각성체 4명 20레벨 달성하기"
   },
-  Task_10310_Name = {Text = "임무 2"},
+  Task_10310_Name = {Text = "미션 2"},
   Task_10311_Desc = {
-    Text = "환몽 심잠 1회 클리어"
+    Text = "환몽 심잠 1회 완료하기"
   },
-  Task_10311_Name = {Text = "임무 1"},
+  Task_10311_Name = {Text = "미션 1"},
   Task_10313_Desc = {
     Text = "클리어 시 HP 50% 이상"
   },
@@ -901,13 +903,13 @@ local Text_Task = readonly({
     Text = "전략적 행군"
   },
   Task_10315_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_10315_Name = {
     Text = "최종 강림"
   },
   Task_10316_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10316_Name = {
     Text = "혼돈이야말로 성장"
@@ -934,7 +936,7 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10320_Desc = {
-    Text = "빛나는 것이 반드시 황금이 아닐 수 있지만, 가격은 반드시 비싸다. \n전해지는 말에 따르면, 미사그는 이탈한 연금술사들에 의해 설립되었으며, 그들의 야망은 점석성금을 넘어선 것이었다."
+    Text = "빛나는 것이 반드시 황금이라는 보장은 없다만, 가격은 확실히 비쌀 것이다.\n전해지는 말에 따르면, 미사그는 도망친 연금술사들에 의해 설립되었다고 하며, 그들의 야망은 돌을 황금으로 바꾸는 것을 넘어서는 것이었다."
   },
   Task_10320_Name = {
     Text = "연구 임무: 연금술 노트"
@@ -955,13 +957,13 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10323_Desc = {
-    Text = "엄격하게 말하자면, 깨어남체도 은심 테크의 한 종류라고 할 수 있죠.\n수호자는 그들이 낙오되지 않도록 최선을 다해야 할 겁니다."
+    Text = "엄격하게 말하자면, 각성체도 은심 테크의 한 종류라고 말할 수 있다.\n수호자는 그들이 낙오되지 않도록 최선을 다해야 할 것."
   },
   Task_10323_Name = {
-    Text = "연구 임무: 약재 조제"
+    Text = "연구 미션: 약재 조제"
   },
   Task_10324_Desc = {
-    Text = "학장실타래 내부의 이형 괴물 격퇴"
+    Text = "학장실 내부의 이형 괴물 격퇴"
   },
   Task_10324_Name = {Text = "목표"},
   Task_10325_Desc = {
@@ -1019,7 +1021,7 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_10334_Desc = {
-    Text = "깨어남체 스킬 3회 향상"
+    Text = "각성체 스킬 3회 향상"
   },
   Task_10334_Name = {
     Text = "아레나 애호가 (미사용)"
@@ -1092,25 +1094,25 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_10347_Desc = {
-    Text = "초차원 영역 깨어남체 1명 3단계로 승격"
+    Text = "초차원 영역 각성체 1명을 3단계로 승격시키기"
   },
   Task_10347_Name = {
     Text = "초차원 숙련 Ⅲ"
   },
   Task_10348_Desc = {
-    Text = "혈육 영역 깨어남체 1명 3단계로 승격"
+    Text = "혈육 영역 각성체 1명을 3단계로 승격시키기"
   },
   Task_10348_Name = {
     Text = "혈육 숙련Ⅲ"
   },
   Task_10349_Desc = {
-    Text = "심해 영역 깨어남체 1명 3단계로 승격"
+    Text = "심해 영역 각성체 1명을 3단계로 승격시키기"
   },
   Task_10349_Name = {
     Text = "심해 숙련 Ⅲ"
   },
   Task_10350_Desc = {
-    Text = "혼돈 영역 깨어남체 1명 3단계로 승격"
+    Text = "혼돈 영역 각성체 1명을 3단계로 승격시키기"
   },
   Task_10350_Name = {
     Text = "혼돈 숙련 Ⅲ"
@@ -1122,7 +1124,7 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_10352_Desc = {
-    Text = "4명의 레벨 40 혈육 깨어남체를 소유하고 있습니다"
+    Text = "40레벨 혈육 각성체 4명 보유하기"
   },
   Task_10352_Name = {
     Text = "혈육의 주인 Ⅳ"
@@ -1246,10 +1248,10 @@ local Text_Task = readonly({
     Text = "숨겨진 속삭임 Ⅲ"
   },
   Task_10372_Desc = {
-    Text = "336회의 파견 태스크 완료"
+    Text = "파견 미션 336회 완료하기"
   },
   Task_10372_Name = {
-    Text = "특파행동Ⅴ"
+    Text = "특파 작전 Ⅴ"
   },
   Task_10373_Desc = {
     Text = "8개의 메인 줄기 제1장 「동구의 비밀」의 분해점 찾기"
@@ -1258,28 +1260,28 @@ local Text_Task = readonly({
     Text = "숨겨진 속삭임"
   },
   Task_10374_Desc = {
-    Text = "84번의 파견 임무 완료"
+    Text = "파견 미션 84회 완료하기"
   },
   Task_10374_Name = {
-    Text = "특파행동Ⅲ"
+    Text = "특파 작전 Ⅲ"
   },
   Task_10375_Desc = {
-    Text = "168개의 파견 태스크 완료"
+    Text = "파견 미션 168회 완료하기"
   },
   Task_10375_Name = {
-    Text = "특파행동Ⅳ"
+    Text = "특파 작전 Ⅳ"
   },
   Task_10376_Desc = {
-    Text = "12번의 파견 태스크 완료"
+    Text = "파견 미션 12회 완료하기"
   },
   Task_10376_Name = {
-    Text = "특파행동"
+    Text = "특파 작전"
   },
   Task_10377_Desc = {
-    Text = "36개의 파견 태스크 완료"
+    Text = "파견 미션 36회 완료하기"
   },
   Task_10377_Name = {
-    Text = "특파행동Ⅱ"
+    Text = "특파 작전 Ⅱ"
   },
   Task_10378_Desc = {
     Text = "스테이지 클리어"
@@ -1309,10 +1311,10 @@ local Text_Task = readonly({
     Text = "숨겨진 속삭임 Ⅳ"
   },
   Task_10382_Desc = {
-    Text = "4명의 레벨 60 깊은 바다 깨어남체를 소유함"
+    Text = "60레벨 심해 각성체 4명 보유하기"
   },
   Task_10382_Name = {
-    Text = "깊은 바다의 주인 Ⅵ"
+    Text = "심해의 주인 Ⅵ"
   },
   Task_10384_Desc = {
     Text = "최종전에서 1턴 동안 1000 이상의 방어막을 획득"
@@ -1329,7 +1331,7 @@ local Text_Task = readonly({
   },
   Task_10387_Name = {Text = "목표"},
   Task_10388_Desc = {
-    Text = "사라를 지하실타래로 데려가기"
+    Text = "사라를 지하실로 데려가기"
   },
   Task_10388_Name = {Text = "목표"},
   Task_10390_Desc = {
@@ -1383,7 +1385,7 @@ local Text_Task = readonly({
     Text = "속전속결"
   },
   Task_10406_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10406_Name = {
     Text = "혼돈이야말로 성장"
@@ -1413,7 +1415,7 @@ local Text_Task = readonly({
     Text = "엄마, 저는 아프지 않아요·어려움"
   },
   Task_10421_Desc = {
-    Text = "최종전에서 10턴 이내에 승리"
+    Text = "최종전은 15턴 이내에 승리해야 합니다"
   },
   Task_10421_Name = {
     Text = "속전속결"
@@ -1507,7 +1509,7 @@ local Text_Task = readonly({
   },
   Task_10436_Name = {Text = "목표"},
   Task_10437_Desc = {
-    Text = "지하실타래 진입"
+    Text = "지하실 진입"
   },
   Task_10437_Name = {Text = "목표"},
   Task_10438_Desc = {
@@ -1517,13 +1519,13 @@ local Text_Task = readonly({
     Text = "총 24턴 내 클리어"
   },
   Task_10439_Desc = {
-    Text = "최종전에서 10턴 이내에 승리"
+    Text = "최종전에서 12턴 이내에 승리해야 합니다"
   },
   Task_10439_Name = {
     Text = "속전속결"
   },
   Task_10440_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10440_Name = {
     Text = "혼돈이야말로 성장"
@@ -1553,10 +1555,10 @@ local Text_Task = readonly({
     Text = "속전속결"
   },
   Task_10445_Desc = {
-    Text = "누적 소모 1000 검은 인장"
+    Text = "검은 인장 누적 1000 소모하기"
   },
   Task_10445_Name = {
-    Text = "검은 소환Ⅲ"
+    Text = "검은 빛의 소환 Ⅲ"
   },
   Task_10446_Desc = {
     Text = "최종전에서 10턴 이내에 승리"
@@ -1589,32 +1591,32 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_10451_Desc = {
-    Text = "600회 금지된 기록 완료"
+    Text = "금지된 기록 600회 완료하기"
   },
   Task_10451_Name = {
-    Text = "미스터리 문양 조각사 Ⅴ"
+    Text = "비밀계약 조각사 Ⅴ"
   },
   Task_10452_Desc = {
-    Text = "금지된 기록 400번 완성"
+    Text = "금지된 기록 400회 완료하기"
   },
   Task_10452_Name = {
-    Text = "미스터리 문양 조각사 Ⅳ"
+    Text = "비밀계약 조각사 Ⅳ"
   },
   Task_10453_Desc = {
-    Text = "200회 금지된 기록 달성"
+    Text = "금지된 기록 200회 완료하기"
   },
   Task_10453_Name = {
-    Text = "미스터리 문양 조각사 Ⅲ"
+    Text = "비밀계약 조각사 Ⅲ"
   },
   Task_10454_Desc = {
-    Text = "비밀 계약 6세트 효과 활성화"
+    Text = "비밀계약 6세트 효과 활성화하기"
   },
-  Task_10454_Name = {Text = "임무 4"},
+  Task_10454_Name = {Text = "미션 4"},
   Task_10455_Desc = {
-    Text = "50번의 금지된 기록 완성"
+    Text = "금지된 기록 50회 완료하기"
   },
   Task_10455_Name = {
-    Text = "미스터리 문양 조각사"
+    Text = "비밀계약 조각사"
   },
   Task_10456_Desc = {
     Text = "50회 클리어 초월적 존재"
@@ -1711,19 +1713,19 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_10472_Desc = {
-    Text = "조사 메인 스토리 제2장 「밀랍인형의 이름으로」 완료"
+    Text = "조사 메인 스토리 제2장 「왁스의 이름으로」 완료"
   },
   Task_10473_CompleteCondDesc = {
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10473_Desc = {
-    Text = "그들은 자신이 알아차리지 못한 공포 속에서 굴러다닙니다. \n무지하며, 어두우며, 이름 없이."
+    Text = "그들은 자신이 알아차리지 못하는 무지하고, 어둡고, 이름 없는 공포 속에서 굴러다니고 있다."
   },
   Task_10473_Name = {
-    Text = "연구 임무: 진홍색 시편"
+    Text = "연구 미션: 진홍빛의 시편"
   },
   Task_10473_UnlockCondDesc = {
-    Text = "수호자 레벨 25에 해금"
+    Text = "수호자 조사 등급 25레벨 달성 시 해제"
   },
   Task_10474_Desc = {
     Text = "스테이지 클리어"
@@ -1738,10 +1740,10 @@ local Text_Task = readonly({
     Text = "속전속결"
   },
   Task_10476_Desc = {
-    Text = "금권 수사 400회 완료"
+    Text = "금권 수색 400회 완료하기"
   },
   Task_10476_Name = {
-    Text = "금굴러 Ⅳ"
+    Text = "금 좀 캐볼까 Ⅳ"
   },
   Task_10477_Desc = {
     Text = "클리어 시 HP 50% 이상"
@@ -1879,37 +1881,37 @@ local Text_Task = readonly({
     Text = "심해잠수자Ⅱ"
   },
   Task_10501_Desc = {
-    Text = "한 번의 데미지가 800에 도달했습니다"
+    Text = "한 번에 800 피해 입히기에 성공하기"
   },
   Task_10501_Name = {
     Text = "강력한 피해 Ⅲ"
   },
   Task_10502_Desc = {
-    Text = "한 번의 데미지가 1000에 도달했습니다"
+    Text = "한 번에 1000 피해 입히기에 성공하기"
   },
   Task_10502_Name = {
     Text = "강력한 피해 Ⅳ"
   },
   Task_10503_Desc = {
-    Text = "한 번의 데미지가 200에 도달했습니다"
+    Text = "한 번에 200 피해 입히기에 성공하기"
   },
   Task_10503_Name = {
     Text = "강력한 피해"
   },
   Task_10504_Desc = {
-    Text = "데미지가 400에 도달했습니다"
+    Text = "한 번에 400 피해 입히기에 성공하기"
   },
   Task_10504_Name = {
     Text = "강력한 피해 Ⅱ"
   },
   Task_10505_Desc = {
-    Text = "데미지가 5000에 도달하면"
+    Text = "한 번에 5000 피해 입히기에 성공하기"
   },
   Task_10505_Name = {
-    Text = "치명적 피해Ⅴ"
+    Text = "크리티컬한 피해 Ⅴ"
   },
   Task_10506_Desc = {
-    Text = "적에게 500층 중독을 적용"
+    Text = "적에게 중독 500스택 입히기"
   },
   Task_10506_Name = {
     Text = "독성학 전문가"
@@ -1943,13 +1945,13 @@ local Text_Task = readonly({
     Text = "대개의 눈앞을 밝혀주다"
   },
   Task_10514_Desc = {
-    Text = "클리어 시 X타입의 카드가 3장 이하"
+    Text = "클리어 시 종류 Ⅹ의 카드 수가 3 이하"
   },
   Task_10514_Name = {
     Text = "면역 전선"
   },
   Task_10515_Desc = {
-    Text = "클리어 시 X타입의 카드가 3장 이하"
+    Text = "클리어 시 종류 Ⅹ의 카드 수가 3 이상"
   },
   Task_10515_Name = {
     Text = "중상 통지"
@@ -1967,13 +1969,13 @@ local Text_Task = readonly({
     Text = "각인 수집가"
   },
   Task_10518_Desc = {
-    Text = "2명 이상의 깨어남체가 깨어남된 상태로 클리어"
+    Text = "2명 이상의 각성체가 각성된 상태로 클리어"
   },
   Task_10518_Name = {
-    Text = "깨어남의 순간"
+    Text = "각성의 순간"
   },
   Task_10519_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10519_Name = {
     Text = "혼돈이야말로 성장"
@@ -1987,17 +1989,17 @@ local Text_Task = readonly({
   },
   Task_10521_Name = {Text = "목표"},
   Task_10523_Desc = {
-    Text = "임의의 깨어남체 스킬 3레벨 달성"
+    Text = "임의의 각성체 스킬 3레벨 달성하기"
   },
-  Task_10523_Name = {Text = "임무 2"},
+  Task_10523_Name = {Text = "미션 2"},
   Task_10524_Desc = {
-    Text = "메인 스토리 조사·1-8 어려움 클리어"
+    Text = "조사 메인 스토리 제1장 「동구의 비밀」 어려움 난이도 완료"
   },
-  Task_10524_Name = {Text = "임무 3"},
+  Task_10524_Name = {Text = "미션 3"},
   Task_10525_Desc = {
-    Text = "깨어남체 4명 40레벨 달성"
+    Text = "각성체 4명 40레벨 달성하기"
   },
-  Task_10525_Name = {Text = "임무 1"},
+  Task_10525_Name = {Text = "미션 1"},
   Task_10526_Desc = {
     Text = "최종전에서 10턴 이내에 승리"
   },
@@ -2011,15 +2013,15 @@ local Text_Task = readonly({
     Text = "속전속결"
   },
   Task_10528_Desc = {
-    Text = "약재 연마 100회 완료"
+    Text = "약재 연마 100회 완료하기"
   },
   Task_10528_Name = {
     Text = "천재 약사 Ⅱ"
   },
   Task_10529_Desc = {
-    Text = "혼돈의 영역 Ⅵ 클리어"
+    Text = "혼돈의 영역·간격 Ⅵ 클리어하기"
   },
-  Task_10529_Name = {Text = "임무 5"},
+  Task_10529_Name = {Text = "미션 5"},
   Task_10530_Desc = {
     Text = "히로와 결착 짓기"
   },
@@ -2031,26 +2033,26 @@ local Text_Task = readonly({
     Text = "속전속결"
   },
   Task_10532_Desc = {
-    Text = "금권 수사 200회 완료"
+    Text = "금권 수색 200회 완료하기"
   },
   Task_10532_Name = {
-    Text = "금굴러Ⅲ"
+    Text = "금 좀 캐볼까 Ⅲ"
   },
   Task_10533_Desc = {
     Text = "돌과 협력하여 등불 교도 격퇴"
   },
   Task_10533_Name = {Text = "목표"},
   Task_10534_Desc = {
-    Text = "금권 수사 50회 완료"
+    Text = "금권 수색 50회 완료하기"
   },
   Task_10534_Name = {
-    Text = "골드 시커"
+    Text = "금 좀 캐볼까"
   },
   Task_10535_Desc = {
-    Text = "금권 수사 100회 완료"
+    Text = "금권 수색 100회 완료하기"
   },
   Task_10535_Name = {
-    Text = "금굴러Ⅱ"
+    Text = "금 좀 캐볼까 Ⅱ"
   },
   Task_10536_Desc = {
     Text = "스테이지 클리어"
@@ -2068,20 +2070,20 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10538_Desc = {
-    Text = "때로는 파괴의 충동이 창조의 충동이다. \n화필을 들어라, 예술은 어떤 준비도 필요하지 않다."
+    Text = "때로는 파괴의 충동이 창조의 충동이 되기도 한다.\n붓과 연필을 들어라, 예술은 어떤 준비도 필요하지 않으니."
   },
   Task_10538_Name = {
-    Text = "조사 임무: 다다이즘"
+    Text = "조사 미션: 다다이즘"
   },
   Task_10538_UnlockCondDesc = {
-    Text = "조사 이벤트 1-13 오픈"
+    Text = "조사 작전 1-13 완료 시 해제"
   },
   Task_10539_Desc = {
     Text = "이번 단계의 모든 미션을 완료하여 보상 수령"
   },
   Task_10539_Name = {Text = "제2단계"},
   Task_10540_Desc = {
-    Text = "조사 메인 스토리 제1장 「동부 지구의 비밀」 어려움 난이도 완료"
+    Text = "조사 메인 스토리 제1장 「동구의 비밀」 어려움 난이도 완료"
   },
   Task_10544_Desc = {
     Text = "응급 영지체를 사용하지 않고 클리어"
@@ -2096,10 +2098,10 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_10546_Desc = {
-    Text = "누적 로그인 2일"
+    Text = "누적 2일 접속하기"
   },
   Task_10546_Name = {
-    Text = "안녕하세요, 비밀지킴이"
+    Text = "어서 와, 수호자."
   },
   Task_10547_Desc = {
     Text = "응급 영지체를 사용하지 않고 클리어"
@@ -2141,7 +2143,7 @@ local Text_Task = readonly({
     Text = "상쾌한 기분"
   },
   Task_10555_Desc = {
-    Text = "이번 장의 모든 임무를 완료하여 보상 수령"
+    Text = "이번 장의 모든 미션을 완료하여 보상 수령"
   },
   Task_10555_Name = {
     Text = "영역 숙련 Ⅲ"
@@ -2168,61 +2170,61 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10565_Desc = {
-    Text = "그의 본능, 이성 그리고 마음은 작은 유리병에 봉인되어 있다. \n세상은 이제 그와 상관없게 되었다."
+    Text = "그의 본능과 이성, 그리고 마음은 이 작은 유리병 속에 봉인되어 있다.\n세상은 이제 그와는 상관없게 되었다."
   },
   Task_10565_Name = {
-    Text = "조사 임무: 활성 해리"
+    Text = "조사 미션: 활성 해리"
   },
   Task_10565_UnlockCondDesc = {
-    Text = "조사 이벤트 1-13 오픈"
+    Text = "조사 작전 1-13 완료 시 해제"
   },
   Task_10571_Desc = {
-    Text = "150번의 깨어남 의식을 진행."
+    Text = "각성 의식 150번 진행하기"
   },
   Task_10571_Name = {
-    Text = "천재 비밀지킴이 Ⅲ"
+    Text = "천재 수호자 Ⅲ"
   },
   Task_10572_Desc = {
-    Text = "깨어남 의식을 100번 수행"
+    Text = "각성 의식 100번 진행하기"
   },
   Task_10572_Name = {
-    Text = "천재 비밀지킴이 Ⅱ"
+    Text = "천재 수호자 Ⅱ"
   },
   Task_10575_Desc = {
-    Text = "혈육 영역 깨어남체 1명 5단계로 승격"
+    Text = "혈육 영역 각성체 1명을 5단계로 승격시키기"
   },
   Task_10575_Name = {
     Text = "혈육 숙련 Ⅴ"
   },
   Task_10576_Desc = {
-    Text = "심해 영역 깨어남체 1명 5단계로 승격"
+    Text = "심해 영역 각성체 1명을 5단계로 승격시키기"
   },
   Task_10576_Name = {
     Text = "심해 숙련 Ⅴ"
   },
   Task_10577_Desc = {
-    Text = "50번의 깨어남 의식 수행"
+    Text = "각성 의식 50번 진행하기"
   },
   Task_10577_Name = {
-    Text = "천재 비밀지킴이"
+    Text = "천재 수호자"
   },
   Task_10578_Desc = {
-    Text = "초차원 영역 깨어남체 1명 5단계로 승격"
+    Text = "초차원 영역 각성체 1명을 5단계로 승격시키기"
   },
   Task_10578_Name = {
     Text = "초차원 숙련 Ⅴ"
   },
   Task_10579_Desc = {
-    Text = "12개의 9레벨 미스터리를 소유"
+    Text = "9레벨 비밀계약 12개 보유하기"
   },
   Task_10579_Name = {
-    Text = "미스터리 컬렉터 Ⅱ"
+    Text = "비밀계약 수집가 Ⅱ"
   },
   Task_10580_Desc = {
-    Text = "6개의 6레벨 미스터리를 소유"
+    Text = "6레벨 비밀계약 6개 보유하기"
   },
   Task_10580_Name = {
-    Text = "미스터리 컬렉터"
+    Text = "비밀계약 수집가"
   },
   Task_10581_Desc = {
     Text = "최종전에서 10턴 이내에 승리"
@@ -2309,7 +2311,7 @@ local Text_Task = readonly({
   },
   Task_10596_Name = {Text = "목표"},
   Task_10597_Desc = {
-    Text = "파견 3회 실타래행하기"
+    Text = "파견 3회 실행하기"
   },
   Task_10597_Name = {
     Text = "임무 진행"
@@ -2321,10 +2323,10 @@ local Text_Task = readonly({
     Text = "총 38턴내에 클리어"
   },
   Task_10599_Desc = {
-    Text = "2500000장미 금권 소모"
+    Text = "장미 금권 2500000 소모하기"
   },
   Task_10599_Name = {
-    Text = "금을 흙처럼 쓰다Ⅲ"
+    Text = "돈을 물처럼 써버려 Ⅲ"
   },
   Task_10600_Desc = {
     Text = "로그인하기"
@@ -2345,7 +2347,7 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_10603_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_10603_Name = {
     Text = "최종 강림"
@@ -2409,16 +2411,16 @@ local Text_Task = readonly({
   },
   Task_10613_Name = {Text = "저축"},
   Task_10614_Desc = {
-    Text = "16명의 깨어남체와의 동조율이 3레벨에 도달"
+    Text = "동조율 3레벨에 도달한 각성체 16명 보유하기"
   },
   Task_10614_Name = {
-    Text = "궁합 콤비 Ⅶ"
+    Text = "궁합이 찰떡이네 Ⅶ"
   },
   Task_10616_Desc = {
-    Text = "레벨 40의 심해 깨어남체를 4명 보유"
+    Text = "40레벨 심해 각성체 4명 보유하기"
   },
   Task_10616_Name = {
-    Text = "깊은 바다의 주인 Ⅳ"
+    Text = "심해의 주인 Ⅳ"
   },
   Task_10618_Desc = {
     Text = "총 48턴 내 클리어"
@@ -2581,7 +2583,7 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_10645_Desc = {
-    Text = "초차원 영역 깨어남체 1명 1단계로 승격"
+    Text = "초차원 영역 각성체 1명을 1단계로 승격시키기"
   },
   Task_10645_Name = {
     Text = "초차원 숙련 Ⅰ"
@@ -2593,19 +2595,19 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_10647_Desc = {
-    Text = "혼돈 영역 깨어남체 1명 1단계로 승격"
+    Text = "혼돈 영역 각성체 1명을 1단계로 승격시키기"
   },
   Task_10647_Name = {
     Text = "혼돈 숙련 Ⅰ"
   },
   Task_10648_Desc = {
-    Text = "혈육 영역 깨어남체 1명 1단계로 승격"
+    Text = "혈육 영역 각성체 1명을 1단계로 승격시키기"
   },
   Task_10648_Name = {
     Text = "혈육 숙련 Ⅰ"
   },
   Task_10649_Desc = {
-    Text = "심해 영역 깨어남체 1명 1단계로 승격"
+    Text = "심해 영역 각성체 1명을 1단계로 승격시키기"
   },
   Task_10649_Name = {
     Text = "심해 숙련 Ⅰ"
@@ -2632,16 +2634,16 @@ local Text_Task = readonly({
     Text = "왁스 속의 수수께끼"
   },
   Task_10653_Desc = {
-    Text = "조사 이벤트 「동구의 비밀」에서 공명을 3회"
+    Text = "조사 이벤트 「동부 지구의 비밀」에서 공명 3회하기"
   },
   Task_10653_Name = {
-    Text = "감사의 반향"
+    Text = "감격의 울려퍼짐"
   },
   Task_10654_Desc = {
-    Text = "누적 로그인 30일"
+    Text = "누적 30일 접속하기"
   },
   Task_10654_Name = {
-    Text = "적극분자"
+    Text = "완전 모범생이잖냐!"
   },
   Task_10656_Desc = {
     Text = "클리어 무광의 경계 Ⅶ (미완성)"
@@ -2662,10 +2664,10 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_10663_Desc = {
-    Text = "누적 로그인 7일"
+    Text = "누적 7일 접속하기"
   },
   Task_10663_Name = {
-    Text = "일찍 일어난 새가 벌레를 잡는다"
+    Text = "일찍 일어난 새가 벌레를 잡는 법"
   },
   Task_10664_Desc = {
     Text = "50칸 이상 이동하지 않고 클리어"
@@ -2686,9 +2688,9 @@ local Text_Task = readonly({
     Text = "정밀 돌파"
   },
   Task_10667_Desc = {
-    Text = "깨어남체 4명 60레벨 달성"
+    Text = "각성체 4명 60레벨 달성하기"
   },
-  Task_10667_Name = {Text = "임무 1"},
+  Task_10667_Name = {Text = "미션 1"},
   Task_10668_Desc = {
     Text = "공격 작전/방어 훈련/협동 전투 20 회 완료"
   },
@@ -2733,7 +2735,7 @@ local Text_Task = readonly({
     Text = "주간 시련"
   },
   Task_10676_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조력 각성체 3회 사용"
   },
   Task_10676_Name = {
     Text = "친구 조력"
@@ -2760,16 +2762,16 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10680_Desc = {
-    Text = "차원, 공간, 양자……perhaps 당신은 이러한 용어 뒤에 숨은 깊은 의미를 영원히 이해할 수 없을 것입니다.\n이 세상에서 일어나는 대부분의 일들을 이해할 수 없는 것처럼."
+    Text = "차원, 공간, 양자…… 아마 당신은 이러한 용어 뒤에 숨겨진 깊은 뜻을 영원히 깨달을 수 없을 것이다.\n이 세상에서 일어나는 일들의 대부분을 이해할 수 없는 것처럼."
   },
   Task_10680_Name = {
-    Text = "연구 임무: 보라색 시편"
+    Text = "연구 미션: 보랏빛의 시편"
   },
   Task_10680_UnlockCondDesc = {
-    Text = "수호자 레벨 25에 해금"
+    Text = "수호자 조사 등급 25레벨 달성 시 해제"
   },
   Task_10681_Desc = {
-    Text = "클리어 시 HP 50% 이상"
+    Text = "클리어 시 생명이 80% 이상 남아 있는 경우"
   },
   Task_10681_Name = {
     Text = "안전제일"
@@ -2781,7 +2783,7 @@ local Text_Task = readonly({
     Text = "최종전 25턴 내 승리"
   },
   Task_10683_Desc = {
-    Text = "혼돈 영역 깨어남체 1명 2단계로 승격"
+    Text = "혼돈 영역 각성체 1명을 2단계로 승격시키기"
   },
   Task_10683_Name = {
     Text = "혼돈 숙련 Ⅱ"
@@ -2796,7 +2798,7 @@ local Text_Task = readonly({
     Text = "인내의 울림 Ⅲ"
   },
   Task_10685_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10685_Name = {
     Text = "혼돈이야말로 성장"
@@ -2826,19 +2828,19 @@ local Text_Task = readonly({
     Text = "전략적 행군"
   },
   Task_10690_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_10690_Name = {
     Text = "최종 강림"
   },
   Task_10691_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10691_Name = {
     Text = "혼돈이야말로 성장"
   },
   Task_10692_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10692_Name = {
     Text = "혼돈이야말로 성장"
@@ -2894,7 +2896,7 @@ local Text_Task = readonly({
     Text = "속전속결"
   },
   Task_10713_Desc = {
-    Text = "혼돈 영역 깨어남체 1명 5단계로 승격"
+    Text = "혼돈 영역 각성체 1명을 5단계로 승격시키기"
   },
   Task_10713_Name = {
     Text = "혼돈 숙련 Ⅴ"
@@ -2922,13 +2924,13 @@ local Text_Task = readonly({
     Text = "과잉 방어"
   },
   Task_10720_Desc = {
-    Text = "혼돈의 영역 균열 Ⅶ 클리어"
+    Text = "혼돈의 영역 간격 Ⅶ 완료하기"
   },
-  Task_10720_Name = {Text = "임무 5"},
+  Task_10720_Name = {Text = "미션 5"},
   Task_10721_Desc = {
-    Text = "임의의 비밀 계약 6개 +12 강화"
+    Text = "임의의 비밀계약 6개 +12 강화하기"
   },
-  Task_10721_Name = {Text = "임무 4"},
+  Task_10721_Name = {Text = "미션 4"},
   Task_10722_Desc = {
     Text = "클리어 시 8장 이상의 각인된 카드를 보유한 상태로 클리어"
   },
@@ -2942,9 +2944,9 @@ local Text_Task = readonly({
     Text = "냉정하고 우아하게"
   },
   Task_10724_Desc = {
-    Text = "임의의 깨어남체 스킬 4레벨 달성"
+    Text = "임의의 각성체 스킬 4레벨 달성하기"
   },
-  Task_10724_Name = {Text = "임무 1"},
+  Task_10724_Name = {Text = "미션 1"},
   Task_10725_Desc = {
     Text = "최종전에서 1턴 동안 2000 이상의 방어막을 획득"
   },
@@ -2973,19 +2975,19 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10733_Desc = {
-    Text = "그것은 신이 우주를 쓰는 언어입니다. \n그 언어를 들을 때, 당신은 무한을 듣고 있는 것입니다."
+    Text = "저것은 신이 우주를 쓰던 언어였다.\n그 언어를 들을 때, 당신은 무궁함을 듣고 있는 것과 같다."
   },
   Task_10733_Name = {
-    Text = "조사 임무: 옛날의 잔권"
+    Text = "조사 미션: 옛날의 잔권"
   },
   Task_10733_UnlockCondDesc = {
-    Text = "조사 이벤트 1-13 오픈"
+    Text = "조사 작전 1-13 완료 시 해제"
   },
   Task_10734_Desc = {
-    Text = "금권 수사 600회 완료"
+    Text = "금권 수색 600회 완료하기"
   },
   Task_10734_Name = {
-    Text = "금굴러Ⅴ"
+    Text = "금 좀 캐볼까 Ⅴ"
   },
   Task_10735_Desc = {
     Text = "최종전에서 10턴 이내에 승리"
@@ -2997,10 +2999,10 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10736_Desc = {
-    Text = "엄격하게 말하자면, 깨어남체도 은심 테크의 한 종류라고 할 수 있죠.\n수호자는 그들이 낙오되지 않도록 최선을 다해야 할 겁니다."
+    Text = "엄격하게 말하자면, 각성체도 은심 테크의 한 종류라고 말할 수 있다.\n수호자는 그들이 낙오되지 않도록 최선을 다해야 할 것."
   },
   Task_10736_Name = {
-    Text = "연구 임무: 약재 조제"
+    Text = "연구 미션: 약재 조제"
   },
   Task_10737_Desc = {
     Text = "응급 영지체를 사용하지 않고 클리어"
@@ -3039,7 +3041,7 @@ local Text_Task = readonly({
     Text = "유물의 힘"
   },
   Task_10743_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10743_Name = {
     Text = "혼돈이야말로 성장"
@@ -3061,13 +3063,13 @@ local Text_Task = readonly({
   },
   Task_10746_Name = {Text = "저축"},
   Task_10747_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10747_Name = {
     Text = "혼돈이야말로 성장"
   },
   Task_10748_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_10748_Name = {
     Text = "최종 강림"
@@ -3214,10 +3216,10 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_10768_Desc = {
-    Text = "4명의 레벨 10 초원차원 깨어남체를 보유"
+    Text = "10레벨 초차원 각성체 4명 보유하기"
   },
   Task_10768_Name = {
-    Text = "초월의 주인"
+    Text = "초차원의 주인"
   },
   Task_10769_Desc = {
     Text = "클리어 시 HP 50% 이상"
@@ -3226,7 +3228,7 @@ local Text_Task = readonly({
     Text = "안전제일"
   },
   Task_10770_Desc = {
-    Text = "이번 장의 모든 임무를 완료하여 보상 수령"
+    Text = "이번 장의 모든 미션을 완료하여 보상 수령"
   },
   Task_10770_Name = {
     Text = "영역 숙련 Ⅴ"
@@ -3250,7 +3252,7 @@ local Text_Task = readonly({
     Text = "타워 클리어-혈육"
   },
   Task_10774_Desc = {
-    Text = "융재금지구역 1회 클리어 (특훈 점수 30점 달성)"
+    Text = "융재금지구역 1회 클리어하기 (특훈치 30점 달성)"
   },
   Task_10774_Name = {
     Text = "융재금지구역"
@@ -3331,10 +3333,10 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10787_Desc = {
-    Text = "빛나는 것이 반드시 황금이 아닐 수 있지만, 가격은 반드시 비싸다. \n전해지는 말에 따르면, 미사그는 이탈한 연금술사들에 의해 설립되었으며, 그들의 야망은 점석성금을 넘어선 것이었다."
+    Text = "빛나는 것이 반드시 황금이라는 보장은 없다만, 가격은 확실히 비쌀 것이다.\n전해지는 말에 따르면, 미사그는 도망친 연금술사들에 의해 설립되었다고 하며, 그들의 야망은 돌을 황금으로 바꾸는 것을 넘어서는 것이었다."
   },
   Task_10787_Name = {
-    Text = "연구 임무: 연금술 노트"
+    Text = "연구 미션: 연금술 노트"
   },
   Task_10789_Desc = {
     Text = "응급 영지체를 사용하지 않고 클리어"
@@ -3385,31 +3387,31 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_10797_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10797_Name = {
     Text = "혼돈이야말로 성장"
   },
   Task_10798_Desc = {
-    Text = "적에게 2000개의 중독을 겹쳐줍니다"
+    Text = "적에게 중독 2000스택 입히기"
   },
   Task_10798_Name = {
     Text = "독성학 전문가 Ⅲ"
   },
   Task_10799_Desc = {
-    Text = "적에게 1000단계 중독을 겹쳐줍니다"
+    Text = "적에게 중독 1000스택 입히기"
   },
   Task_10799_Name = {
     Text = "독성학 전문가 Ⅱ"
   },
   Task_10800_Desc = {
-    Text = "반격으로 4명의 적을 처치하고 승리하세요"
+    Text = "반격으로 적 4명을 처치하고 승리하기"
   },
   Task_10800_Name = {
     Text = "정당방위"
   },
   Task_10801_Desc = {
-    Text = "적에게 5000층 중독을 부여함"
+    Text = "적에게 중독 5000스택 입히기"
   },
   Task_10801_Name = {
     Text = "독성학 전문가 Ⅳ"
@@ -3439,10 +3441,10 @@ local Text_Task = readonly({
     Text = "불운이 뒤따르다"
   },
   Task_10806_Desc = {
-    Text = "1 턴에 10의 산출력을 소모하고 승리."
+    Text = "한 턴에 행동력을 10 소모하고 승리하기"
   },
   Task_10806_Name = {
-    Text = "산무유책"
+    Text = "나 좀 행동력 쩌는 듯"
   },
   Task_10807_Desc = {
     Text = "던전을 클리어하면 7개의 유물 소지"
@@ -3451,25 +3453,25 @@ local Text_Task = readonly({
     Text = "유물 수집가"
   },
   Task_10808_Desc = {
-    Text = "임의의 깨어남체 스킬 5레벨 달성"
+    Text = "임의의 각성체 스킬 5레벨 달성하기"
   },
-  Task_10808_Name = {Text = "임무 2"},
+  Task_10808_Name = {Text = "미션 2"},
   Task_10809_Desc = {
-    Text = "혼돈 영역 깨어남체 1명 4단계로 승격"
+    Text = "혼돈 영역 각성체 1명을 4단계로 승격시키기"
   },
   Task_10809_Name = {
     Text = "혼돈 숙련 IV"
   },
   Task_10810_Desc = {
-    Text = "비밀 계약 전사 10회 완료"
+    Text = "비밀계약 전사 10회 완료하기"
   },
-  Task_10810_Name = {Text = "임무 4"},
+  Task_10810_Name = {Text = "미션 4"},
   Task_10811_Desc = {
-    Text = "혼돈의 영역 Ⅷ 클리어"
+    Text = "혼돈의 영역·간격 Ⅷ 완료하기"
   },
-  Task_10811_Name = {Text = "임무 5"},
+  Task_10811_Name = {Text = "미션 5"},
   Task_10812_Desc = {
-    Text = "초차원 영역 깨어남체 1명 4단계로 승격"
+    Text = "초차원 영역 각성체 1명을 4단계로 승격시키기"
   },
   Task_10812_Name = {
     Text = "초차원 숙련 IV"
@@ -3487,7 +3489,7 @@ local Text_Task = readonly({
     Text = "각인 억제"
   },
   Task_10817_Desc = {
-    Text = "약재 연마 50회 완료"
+    Text = "약재 연마 50회 완료하기"
   },
   Task_10817_Name = {
     Text = "천재 약사"
@@ -3617,7 +3619,7 @@ local Text_Task = readonly({
   },
   Task_10842_Name = {Text = "조각가"},
   Task_10844_Desc = {
-    Text = "심해 영역 깨어남체 1명 2단계로 승격"
+    Text = "심해 영역 각성체 1명을 2단계로 승격시키기"
   },
   Task_10844_Name = {
     Text = "심해 숙련 Ⅱ"
@@ -3707,7 +3709,7 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_10865_Desc = {
-    Text = "깨어남 의식 누적 100회 수행하기"
+    Text = "각성 의식 누적 100회 수행하기"
   },
   Task_10865_Name = {Text = "뽑기"},
   Task_10866_Desc = {
@@ -3735,69 +3737,69 @@ local Text_Task = readonly({
     Text = "냉정하고 우아하게"
   },
   Task_10870_Desc = {
-    Text = "깨어남체 스킬 100번 업그레이드"
+    Text = "각성체 스킬 100회 강화하기"
   },
   Task_10870_Name = {
     Text = "기술 연마 Ⅳ"
   },
   Task_10871_Desc = {
-    Text = "깨어남체 스킬 200번 업그레이드"
+    Text = "각성체 스킬 200회 강화하기"
   },
   Task_10871_Name = {
-    Text = "기술 연마Ⅴ"
+    Text = "기술 연마 Ⅴ"
   },
   Task_10872_Desc = {
-    Text = "4명의 레벨 60 초원차원 깨어남체를 보유"
+    Text = "60레벨 초차원 각성체 4명 보유하기"
   },
   Task_10872_Name = {
-    Text = "초월의 주인 Ⅵ"
+    Text = "초차원의 주인 Ⅵ"
   },
   Task_10873_Desc = {
-    Text = "깨어남체 스킬 10 회 업그레이드"
+    Text = "각성체 스킬 10회 강화하기"
   },
   Task_10873_Name = {
     Text = "기술 연마"
   },
   Task_10874_Desc = {
-    Text = "깨어남체 스킬을 20회 업그레이드"
+    Text = "각성체 스킬 20회 강화하기"
   },
   Task_10874_Name = {
     Text = "기술 연마 II"
   },
   Task_10875_Desc = {
-    Text = "깨어남체 스킬 업그레이드 50회"
+    Text = "각성체 스킬 50회 강화하기"
   },
   Task_10875_Name = {
     Text = "기술 연마 III"
   },
   Task_10876_Desc = {
-    Text = "4명의 레벨 20 초원차원 깨어남체를 보유"
+    Text = "20레벨 초차원 각성체 4명 보유하기"
   },
   Task_10876_Name = {
-    Text = "초월의 주인 II"
+    Text = "초차원의 주인 II"
   },
   Task_10877_Desc = {
-    Text = "4명의 레벨 30 초월 깨어남체를 소유하고 있습니다"
+    Text = "30레벨 초차원 각성체 4명 보유하기"
   },
   Task_10877_Name = {
-    Text = "초월의 주인 III"
+    Text = "초차원의 주인 III"
   },
   Task_10878_Desc = {
-    Text = "4명의 레벨 40 초월 깨어남체를 보유"
+    Text = "40레벨 초차원 각성체 4명 보유하기"
   },
   Task_10878_Name = {
-    Text = "초월의 주인 Ⅳ"
+    Text = "초차원의 주인 Ⅳ"
   },
   Task_10879_Desc = {
-    Text = "4명의 레벨 50 초원차원 깨어남체를 소유하고 있습니다"
+    Text = "50레벨 초차원 각성체 4명 보유하기"
   },
   Task_10879_Name = {
-    Text = "초월의 주인Ⅴ"
+    Text = "초차원의 주인 Ⅴ"
   },
   Task_10880_Desc = {
-    Text = "메인 스토리 조사·2-11 어려움 클리어"
+    Text = "조사 메인 스토리 제2장 「왁스의 이름으로」 어려움 난이도 완료"
   },
-  Task_10880_Name = {Text = "임무 3"},
+  Task_10880_Name = {Text = "미션 3"},
   Task_10881_Desc = {
     Text = "클리어 시 HP 50% 이상"
   },
@@ -3811,7 +3813,7 @@ local Text_Task = readonly({
     Text = "전략적 행군"
   },
   Task_10883_Desc = {
-    Text = "이번 장의 모든 임무를 완료하여 보상 수령"
+    Text = "이번 장의 모든 미션을 완료하여 보상 수령"
   },
   Task_10883_Name = {
     Text = "영역 숙련 Ⅱ"
@@ -3823,7 +3825,7 @@ local Text_Task = readonly({
     Text = "각인된 힘"
   },
   Task_10885_Desc = {
-    Text = "혼돈 깨어남체를 2명 이상 포함한 상태로 클리어"
+    Text = "혼돈 각성체를 2명 이상 포함한 상태로 클리어"
   },
   Task_10885_Name = {
     Text = "혼돈이야말로 성장"
@@ -3959,19 +3961,19 @@ local Text_Task = readonly({
     Text = "수호자 능력 고사 Ⅱ"
   },
   Task_10910_Desc = {
-    Text = "조사 이벤트 「동구의 비밀」에서 공명 8번"
+    Text = "조사 이벤트 「동부 지구의 비밀」에서 공명 8회하기"
   },
   Task_10910_Name = {
-    Text = "감사의 반향 Ⅲ"
+    Text = "감격의 울려퍼짐 Ⅲ"
   },
   Task_10911_Desc = {
-    Text = "조사 이벤트 「동구 미스트」에서 공명 6번"
+    Text = "조사 이벤트 「동부 지구의 비밀」에서 공명 6회하기"
   },
   Task_10911_Name = {
-    Text = "감사의 반향 Ⅱ"
+    Text = "감격의 울려퍼짐 Ⅱ"
   },
   Task_10912_Desc = {
-    Text = "혈육 영역 깨어남체 1명 2단계로 승격"
+    Text = "혈육 영역 각성체 1명을 2단계로 승격시키기"
   },
   Task_10912_Name = {
     Text = "혈육 숙련 Ⅱ"
@@ -3981,14 +3983,14 @@ local Text_Task = readonly({
   },
   Task_10913_Name = {Text = "찍찍"},
   Task_10914_Desc = {
-    Text = "관장실타래로 향하기"
+    Text = "관장실로 향하기"
   },
   Task_10914_Name = {Text = "목표"},
   Task_10915_Desc = {
-    Text = "12명의 깨어남체와 동조율이 레벨 5에 도달"
+    Text = "동조율 5레벨에 도달한 각성체 12명 보유하기"
   },
   Task_10915_Name = {
-    Text = "궁합 콤비 Ⅵ"
+    Text = "궁합이 찰떡이네 Ⅵ"
   },
   Task_10916_Desc = {
     Text = "이벤트「동구의 비밀」조사 완료"
@@ -3997,10 +3999,10 @@ local Text_Task = readonly({
     Text = "황금 사탕 포장지"
   },
   Task_10917_Desc = {
-    Text = "16명의 깨어남체와 동조율이 레벨 5에 도달"
+    Text = "동조율 5레벨에 도달한 각성체 16명 보유하기"
   },
   Task_10917_Name = {
-    Text = "궁합 콤비 Ⅷ"
+    Text = "궁합이 찰떡이네 Ⅷ"
   },
   Task_10918_Desc = {
     Text = "조사 완료 이벤트 「@1@2」"
@@ -4084,10 +4086,10 @@ local Text_Task = readonly({
     Text = "클러스터리스트"
   },
   Task_10932_Desc = {
-    Text = "누적 소모 2500 검은 인장"
+    Text = "검은 인장 누적 2500 소모하기"
   },
   Task_10932_Name = {
-    Text = "검은 소환 Ⅳ"
+    Text = "검은 빛의 소환 Ⅳ"
   },
   Task_10933_Desc = {
     Text = "응급 영지체를 사용하지 않고 클리어"
@@ -4099,13 +4101,13 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10934_Desc = {
-    Text = "모든 생명은 결국 바다로 회귀한다. \n영원히 멈추지 않는 시간의 흐름처럼, 그것은 종료의 시작이다."
+    Text = "모든 생명은 결국 바다로 돌아가고 만다.\n영원히 멈추지 않는 시간의 흐름처럼, 그것은 끝의 시작이다."
   },
   Task_10934_Name = {
-    Text = "연구 임무: 청색 시편"
+    Text = "연구 미션: 군청빛의 시편"
   },
   Task_10934_UnlockCondDesc = {
-    Text = "수호자 레벨 25에 해금"
+    Text = "수호자 조사 등급 25레벨 달성 시 해제"
   },
   Task_10935_Desc = {
     Text = "응급 영지체를 사용하지 않고 클리어"
@@ -4120,27 +4122,27 @@ local Text_Task = readonly({
     Text = "엘리트 격파 <size=20><color=#747474>각 60점</color></size>"
   },
   Task_10938_Desc = {
-    Text = "18개의 12레벨 미스터리를 소유"
+    Text = "12레벨 비밀계약 18개 보유하기"
   },
   Task_10938_Name = {
-    Text = "미스터리 컬렉터 Ⅲ"
+    Text = "비밀계약 수집가 Ⅲ"
   },
   Task_10941_Desc = {
-    Text = "클리어 시 임의의 깨어남체 카드가 1장 이하일 경우 100점을 획득합니다"
+    Text = "클리어 시 임의의 각성체 카드가 1장 이하일 경우 100점을 획득합니다"
   },
   Task_10941_Name = {
-    Text = "잊혀진 자 <size=20><color=#747474>클리어 시 깨어남체 1명의 카드가 1장 이하</color></size>"
+    Text = "잊혀진 자 <size=20><color=#747474>클리어 시 각성체 1명의 카드가 1장 이하</color></size>"
   },
   Task_10944_Desc = {
-    Text = "4명의 레벨 20 깨어남체를 소유"
+    Text = "20레벨 심해 각성체 4명 보유하기"
   },
   Task_10944_Name = {
-    Text = "깊은 바다의 주인 II"
+    Text = "심해의 주인 II"
   },
   Task_10946_Desc = {
-    Text = "깨어남체 4명 50레벨 달성"
+    Text = "각성체 4명 50레벨 달성하기"
   },
-  Task_10946_Name = {Text = "임무 2"},
+  Task_10946_Name = {Text = "미션 2"},
   Task_10947_Desc = {
     Text = "스테이지 클리어"
   },
@@ -4164,7 +4166,7 @@ local Text_Task = readonly({
     Text = "잔여 생명  <size=20><color=#747474>클리어 시 남은 1% 생명당 1 점, 최대 100점</color></size>"
   },
   Task_10953_Desc = {
-    Text = "조사 메인 스토리 제2장 「밀랍인형의 이름으로」 어려움 난이도 완료"
+    Text = "조사 메인 스토리 제2장 「왁스의 이름으로」 어려움 난이도 완료"
   },
   Task_10954_Desc = {
     Text = "화가 난 아이들을 「위로」하기"
@@ -4216,7 +4218,7 @@ local Text_Task = readonly({
     Text = "목표 힌트 최대 8자"
   },
   Task_10965_Desc = {
-    Text = "최종전에서 10턴 이내에 승리"
+    Text = "최종전은 15턴 이내에 승리해야 합니다"
   },
   Task_10965_Name = {
     Text = "속전속결"
@@ -4228,13 +4230,13 @@ local Text_Task = readonly({
     Text = "전략적 행군"
   },
   Task_10969_Desc = {
-    Text = "클리어 시 HP 50% 이상"
+    Text = "클리어 시 생명이 80% 이상 남아 있는 경우"
   },
   Task_10969_Name = {
     Text = "안전제일"
   },
   Task_10970_Desc = {
-    Text = "심해 영역 깨어남체 1명 4단계로 승격"
+    Text = "심해 영역 각성체 1명을 4단계로 승격시키기"
   },
   Task_10970_Name = {
     Text = "심해 숙련 IV"
@@ -4246,7 +4248,7 @@ local Text_Task = readonly({
     Text = "속전속결"
   },
   Task_10972_Desc = {
-    Text = "혈육 영역 깨어남체 1명 4단계로 승격"
+    Text = "혈육 영역 각성체 1명을 4단계로 승격시키기"
   },
   Task_10972_Name = {
     Text = "혈육 숙련 IV"
@@ -4267,18 +4269,18 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_10975_Desc = {
-    Text = "「그것은 당신의 마음을 기록할 것입니다.」 \n 「정말이야? 그럼 그것은 반드시 흉터투성이일 거야.」"
+    Text = "「이게 당신의 마음을 기록할 거예요.」\n「정말요? 그럼 분명 그 안에는 피폐함으로 가득 차 있을 거예요.」"
   },
   Task_10975_Name = {
-    Text = "조사 임무: 영상 치료"
+    Text = "조사 미션: 영상 치료"
   },
   Task_10975_UnlockCondDesc = {
-    Text = "조사 이벤트 1-13 오픈"
+    Text = "조사 작전 1-13 완료 시 해제"
   },
   Task_10976_Desc = {
-    Text = "메인 스토리 조사·4-12 어려움 클리어"
+    Text = "조사 메인 스토리 제4장 「무성한 곳에서」 어려움 난이도 완료"
   },
-  Task_10976_Name = {Text = "임무 3"},
+  Task_10976_Name = {Text = "미션 3"},
   Task_10977_Desc = {
     Text = "총 26턴 내 클리어"
   },
@@ -4429,10 +4431,10 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_11010_Desc = {
-    Text = "누적 소모 5000 검은 인장"
+    Text = "검은 인장 누적 5000 소모하기"
   },
   Task_11010_Name = {
-    Text = "검은 소환Ⅴ"
+    Text = "검은 빛의 소환 Ⅴ"
   },
   Task_11011_Desc = {
     Text = "클리어 시 남은 체력 비율이 80% 이상"
@@ -4459,7 +4461,7 @@ local Text_Task = readonly({
     Text = "시간 테스트2 (미사용)"
   },
   Task_11015_Desc = {
-    Text = "깨어남체 레벨 강화 3회"
+    Text = "각성체 레벨 강화 3회"
   },
   Task_11015_Name = {
     Text = "시간 테스트1 (비활성화됨)"
@@ -4475,16 +4477,16 @@ local Text_Task = readonly({
     Text = "과잉 방어"
   },
   Task_11018_Desc = {
-    Text = "소모 500 검은 인장 누적"
+    Text = "검은 인장 누적 500 소모하기"
   },
   Task_11018_Name = {
-    Text = "검은 소환Ⅱ"
+    Text = "검은 빛의 소환 Ⅱ"
   },
   Task_11019_Desc = {
-    Text = "4명의 레벨 30 깊은 바다 깨어남체를 보유 중입니다"
+    Text = "30레벨 심해 각성체 4명 보유하기"
   },
   Task_11019_Name = {
-    Text = "깊은 바다의 주인 III"
+    Text = "심해의 주인 III"
   },
   Task_11020_Desc = {
     Text = "스테이지 클리어"
@@ -4493,10 +4495,10 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_11021_Desc = {
-    Text = "4명의 레벨 50 깊은 바다 깨어남체를 소유하고 있습니다."
+    Text = "50레벨 심해 각성체 4명 보유하기"
   },
   Task_11021_Name = {
-    Text = "깊은 바다의 주인Ⅴ"
+    Text = "심해의 주인 Ⅴ"
   },
   Task_11022_Desc = {
     Text = "스테이지 클리어"
@@ -4505,25 +4507,25 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_11023_Desc = {
-    Text = "4명의 레벨 50 혈육 깨어남체를 가지고 있다"
+    Text = "50레벨 혈육 각성체 4명 보유하기"
   },
   Task_11023_Name = {
-    Text = "혈육의 주인Ⅴ"
+    Text = "혈육의 주인 Ⅴ"
   },
   Task_11024_Desc = {
-    Text = "누적 소모 250 검은 인장"
+    Text = "검은 인장 누적 250 소모하기"
   },
   Task_11024_Name = {
-    Text = "검은 소환"
+    Text = "검은 빛의 소환 Ⅰ"
   },
   Task_11025_Desc = {
-    Text = "4명의 10레벨 깊은 바다 깨어남체를 보유하고 있습니다"
+    Text = "10레벨 심해 각성체 4명 보유하기"
   },
   Task_11025_Name = {
     Text = "심해의 주인"
   },
   Task_11026_Desc = {
-    Text = "4명의 레벨 60 혈육 깨어남체를 보유하고 있습니다"
+    Text = "60레벨 혈육 각성체 4명 보유하기"
   },
   Task_11026_Name = {
     Text = "혈육의 주인 Ⅵ"
@@ -4630,10 +4632,10 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_11048_Desc = {
-    Text = "100번의 금지된 기록 달성"
+    Text = "금지된 기록 100회 완료하기"
   },
   Task_11048_Name = {
-    Text = "미스터리 문양 조각사 Ⅱ"
+    Text = "비밀계약 조각사 Ⅱ"
   },
   Task_11050_Desc = {
     Text = "스테이지 클리어"
@@ -4714,7 +4716,7 @@ local Text_Task = readonly({
     Text = "모두들 고마워…"
   },
   Task_11068_Desc = {
-    Text = "최종전에서 10턴 이내에 승리"
+    Text = "최종전은 15턴 이내에 승리해야 합니다"
   },
   Task_11068_Name = {
     Text = "속전속결"
@@ -4768,77 +4770,75 @@ local Text_Task = readonly({
     Text = "총 31턴 내에 클리어"
   },
   Task_11077_Desc = {
-    Text = "4명의 레벨 50 카오스 깨어남체 소유"
+    Text = "50레벨 혼돈 각성체 4명 보유하기"
   },
   Task_11077_Name = {
-    Text = "카오스의 주인Ⅴ"
+    Text = "혼돈의 주인 Ⅴ"
   },
   Task_11078_Desc = {
-    Text = "4명의 40레벨 카오스 깨어남체 소유"
+    Text = "40레벨 혼돈 각성체 4명 보유하기"
   },
   Task_11078_Name = {
-    Text = "카오스의 주인 Ⅳ"
+    Text = "혼돈의 주인 Ⅳ"
   },
   Task_11079_Desc = {
-    Text = "4명의 레벨 10 혈육 깨어남체를 보유"
+    Text = "10레벨 혈육 각성체 4명 보유하기"
   },
   Task_11079_Name = {
     Text = "혈육의 주인"
   },
   Task_11080_Desc = {
-    Text = "4명의 60레벨 카오스 깨어남체를 보유"
+    Text = "60레벨 혼돈 각성체 4명 보유하기"
   },
   Task_11080_Name = {
-    Text = "카오스의 주인 Ⅵ"
+    Text = "혼돈의 주인 Ⅵ"
   },
   Task_11081_Desc = {
-    Text = "4명의 10레벨 카오스 깨어남체를 소유"
+    Text = "10레벨 혼돈 각성체 4명 보유하기"
   },
   Task_11081_Name = {
-    Text = "카오스의 주인"
+    Text = "혼돈의 주인"
   },
   Task_11082_Desc = {
-    Text = "4명의 30레벨 카오스 깨어남체를 소유"
+    Text = "30레벨 혼돈 각성체 4명 보유하기"
   },
   Task_11082_Name = {
-    Text = "카오스의 주인 III"
+    Text = "혼돈의 주인 III"
   },
   Task_11083_Desc = {
-    Text = "4명의 20레벨 카오스 깨어남체를 보유 중입니다"
+    Text = "20레벨 혼돈 각성체 4명 보유하기"
   },
   Task_11083_Name = {
-    Text = "카오스의 주인 II"
+    Text = "혼돈의 주인 II"
   },
   Task_11084_Desc = {
-    Text = "한 번의 전투에서 4번의 데스 리저스턴스를 발동하고 승리했습니다"
+    Text = "한 번의 전투에서 죽음 저항을 4번 발동하고 승리하기"
   },
   Task_11084_Name = {
-    Text = "불사불휴"
+    Text = "죽지 못 하면 쉬지도 못해"
   },
   Task_11085_Desc = {
-    Text = "한 턴 내에 촉수 공격으로 적을 15번 공격하고, 이 게임에서 승리"
+    Text = "한 턴에 촉수 공격으로 적을 15번 공격하고 승리하기"
   },
   Task_11085_Name = {
-    Text = "나선 군주"
+    Text = "레무리아의 군주"
   },
   Task_11086_Desc = {
-    Text = "초원차원 턴에서 5번 점프하고 승리한다。"
+    Text = "초차원 턴에서 5번 도약하고 승리하기"
   },
   Task_11086_Name = {
     Text = "차원 이동자"
   },
   Task_11087_Desc = {
-    Text = "한 턴에 5개의 배아를 흡수하고 승리합니다."
+    Text = "한 턴에 배아를 5개 흡수하고 승리하기"
   },
   Task_11087_Name = {
-    Text = "배고프다"
+    Text = "배가 엄청 고프단 말이야!!"
   },
   Task_11088_Desc = {
-    Text = "한 턴에 15장의 카드를 내고 승리"
+    Text = "한 턴에 카드를 15장 드로우하고 승리하기"
   },
-  Task_11088_Name = {
-    Text = "내 차례야!이야"
-  },
+  Task_11088_Name = {Text = "마이 턴"},
   Task_11089_Desc = {
     Text = "한 턴에 6장의 증상 카드를 내고 승리."
   },
@@ -4846,10 +4846,10 @@ local Text_Task = readonly({
     Text = "중증 환자"
   },
   Task_11090_Desc = {
-    Text = "한 턴에 10장의 타격 카드를 내어 승리"
+    Text = "한 턴에 타격 카드를 10장 드로우하고 승리하기"
   },
   Task_11090_Name = {
-    Text = "무한한 타격"
+    Text = "무한으로 죽어요"
   },
   Task_11091_Desc = {
     Text = "전투 승리 시 손패, 쓰레기 더미, 드로우 덱의 총합이 8장 이하인 경우"
@@ -4868,16 +4868,16 @@ local Text_Task = readonly({
     Text = "차원을 초월하는 눈·어려움"
   },
   Task_11095_Desc = {
-    Text = "소모 500000장미 금권"
+    Text = "장미 금권 500000 소모하기"
   },
   Task_11095_Name = {
-    Text = "돈을 물처럼 쓰다"
+    Text = "돈을 물처럼 써버려"
   },
   Task_11096_Desc = {
-    Text = "1000000 장미 금권 소모"
+    Text = "장미 금권 1000000 소모하기"
   },
   Task_11096_Name = {
-    Text = "금을 흙처럼 쓰다Ⅱ"
+    Text = "돈을 물처럼 써버려 Ⅱ"
   },
   Task_11097_Desc = {
     Text = "리더와의 전투에서 승리하여 1200점을 획득했습니다"
@@ -4930,7 +4930,7 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_11106_Desc = {
-    Text = "4명의 레벨 30 혈육 깨어남체를 보유"
+    Text = "30레벨 혈육 각성체 4명 보유하기"
   },
   Task_11106_Name = {
     Text = "혈육의 주인 III"
@@ -5028,13 +5028,13 @@ local Text_Task = readonly({
     Text = "스테이지 클리어"
   },
   Task_11125_Desc = {
-    Text = "이번 장의 모든 임무를 완료하여 보상 수령"
+    Text = "이번 장의 모든 미션을 완료하여 보상 수령"
   },
   Task_11125_Name = {
     Text = "영역 숙련 Ⅳ"
   },
   Task_11126_Desc = {
-    Text = "약재 연마 200회 완료"
+    Text = "약재 연마 200회 완료하기"
   },
   Task_11126_Name = {
     Text = "천재 약사 Ⅲ"
@@ -5060,25 +5060,25 @@ local Text_Task = readonly({
   },
   Task_11135_Name = {Text = "목표"},
   Task_11136_Desc = {
-    Text = "깨어남체 스킬 강화 누적 6회 달성"
+    Text = "각성체 스킬 강화 누적 6회 달성하기"
   },
-  Task_11136_Name = {Text = "임무 4"},
+  Task_11136_Name = {Text = "미션 4"},
   Task_11137_Desc = {
-    Text = "초월적 존재 1회 클리어"
+    Text = "초월적 존재 1회 클리어하기"
   },
-  Task_11137_Name = {Text = "임무 5"},
+  Task_11137_Name = {Text = "미션 5"},
   Task_11138_Desc = {
-    Text = "연금실타래에서 소재 합성 1회 완료"
+    Text = "제련실에서 소재 합성 1회 완료하기"
   },
-  Task_11138_Name = {Text = "임무 1"},
+  Task_11138_Name = {Text = "미션 1"},
   Task_11139_Desc = {
-    Text = "깨어남체 4명 30레벨 달성"
+    Text = "각성체 4명 30레벨 달성하기"
   },
-  Task_11139_Name = {Text = "임무 2"},
+  Task_11139_Name = {Text = "미션 2"},
   Task_11140_Desc = {
-    Text = "혼돈의 영역 Ⅳ 클리어"
+    Text = "혼돈의 영역·간격 Ⅳ 클리어하기"
   },
-  Task_11140_Name = {Text = "임무 3"},
+  Task_11140_Name = {Text = "미션 3"},
   Task_11141_Desc = {
     Text = "총 39턴 내 클리어"
   },
@@ -5150,7 +5150,7 @@ local Text_Task = readonly({
   },
   Task_11152_Name = {Text = "제6단계"},
   Task_11153_Desc = {
-    Text = "이번 장의 모든 임무를 완료하여 보상 수령"
+    Text = "이번 장의 모든 미션을 완료하여 보상 수령"
   },
   Task_11153_Name = {
     Text = "영역 숙련 Ⅰ"
@@ -5168,7 +5168,7 @@ local Text_Task = readonly({
     Text = "상쾌한 기분"
   },
   Task_11156_Desc = {
-    Text = "조사 메인 스토리 제1장 「동부 지구의 비밀」 완료"
+    Text = "조사 메인 스토리 제1장 「동구의 비밀」 완료"
   },
   Task_11157_Desc = {
     Text = "응급 영지체를 사용하지 않고 클리어"
@@ -5177,7 +5177,7 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_116471_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여「융합의 고통」에서 2회의 승리를 얻습니다"
+    Text = "심해 영역 각성체를 사용하여「융합의 고통」에서 2회의 승리를 얻습니다"
   },
   Task_116472_Desc = {
     Text = "통과「바람의 지지」임의 난이도"
@@ -5195,7 +5195,7 @@ local Text_Task = readonly({
     Text = "통과 이몽 시야「하늘 저편·하」"
   },
   Task_116477_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여「융합의 고통」에서 1회의 승리를 얻습니다"
+    Text = "초차원 영역 각성체를 사용하여「융합의 고통」에서 1회의 승리를 얻습니다"
   },
   Task_116478_Desc = {
     Text = "'망각의 독'을 임의 난이도로 클리어"
@@ -5204,7 +5204,7 @@ local Text_Task = readonly({
     Text = "'순진한 시절'을 임의 난이도로 클리어"
   },
   Task_116480_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여「융합의 고통」에서 2회의 승리를 얻습니다"
+    Text = "혼돈 영역 각성체를 사용하여「융합의 고통」에서 2회의 승리를 얻습니다"
   },
   Task_116481_Desc = {
     Text = "「융합의 쓴 피·통과」 모든 업적을 완료하다"
@@ -5213,7 +5213,7 @@ local Text_Task = readonly({
     Text = "'순진한 시절'을 광란 난이도로 클리어"
   },
   Task_116483_Desc = {
-    Text = "'침묵의 깨어남'을 임의 난이도로 클리어"
+    Text = "침묵의 각성'을 임의 난이도로 클리어"
   },
   Task_116484_Desc = {
     Text = "「옛날 장부」 아무 난이도 통과"
@@ -5225,7 +5225,7 @@ local Text_Task = readonly({
     Text = "융합된 고통의 피·광란"
   },
   Task_116487_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여「융합의 고통」에서 1회의 승리를 얻습니다"
+    Text = "심해 영역 각성체를 사용하여「융합의 고통」에서 1회의 승리를 얻습니다"
   },
   Task_116488_Desc = {
     Text = "융합된 고통의 피·영역"
@@ -5246,7 +5246,7 @@ local Text_Task = readonly({
     Text = "통과「바람의 지지」임의 난이도"
   },
   Task_116494_Desc = {
-    Text = "'침묵의 깨어남'을 광란 난이도로 클리어"
+    Text = "침묵의 각성'을 광란 난이도로 클리어"
   },
   Task_116495_Desc = {
     Text = "'모험 동화'를 임의 난이도로 클리어"
@@ -5258,25 +5258,25 @@ local Text_Task = readonly({
     Text = "통과「망각의 독」광란 난이도"
   },
   Task_116498_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여「융합의 고통」에서 2회의 승리를 얻습니다"
+    Text = "혈육 영역 각성체를 사용하여「융합의 고통」에서 2회의 승리를 얻습니다"
   },
   Task_116499_Desc = {
     Text = "통과「바람의 지지」광란 난이도"
   },
   Task_116500_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여「융합의 고통」에서 1회의 승리를 얻습니다"
+    Text = "혈육 영역 각성체를 사용하여「융합의 고통」에서 1회의 승리를 얻습니다"
   },
   Task_116501_Desc = {
     Text = "'쌍생 날개'를 임의 난이도로 클리어"
   },
   Task_116502_Desc = {
-    Text = "'침묵의 깨어남'을 임의 난이도로 클리어"
+    Text = "침묵의 각성'을 임의 난이도로 클리어"
   },
   Task_116503_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여「융합의 고통」에서 2회의 승리를 얻습니다"
+    Text = "초차원 영역 각성체를 사용하여「융합의 고통」에서 2회의 승리를 얻습니다"
   },
   Task_116504_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여「융합의 고통」에서 1회의 승리를 얻습니다"
+    Text = "혼돈 영역 각성체를 사용하여「융합의 고통」에서 1회의 승리를 얻습니다"
   },
   Task_116767_Desc = {
     Text = "폴룩스 체험 스테이지 1회 클리어"
@@ -5294,7 +5294,7 @@ local Text_Task = readonly({
     Text = "파견 20회 완료"
   },
   Task_116772_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_116773_Desc = {
     Text = "하루 시험 4회를 완료하다"
@@ -5315,13 +5315,13 @@ local Text_Task = readonly({
     Text = "린피테이프 1500점 소모"
   },
   Task_116779_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_116780_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_116781_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_116782_Desc = {
     Text = "폴룩스 체험 스테이지 1회 클리어"
@@ -5427,16 +5427,16 @@ local Text_Task = readonly({
     Text = "누적 로그인 12일"
   },
   Task_117156_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용해 「호수 속의 도시」에서 1회 승리"
+    Text = "깊은 바다 영역 각성체를 사용해 「호수 속의 도시」에서 1회 승리"
   },
   Task_117157_Desc = {
     Text = "Use the Awakening Body of the Blood Flesh Boundary Realm to win once in 「The City in the Lake」."
   },
   Task_117158_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「호수 속의 도시」에서 1 회 승리"
+    Text = "초원차원 각성체를 사용하여 「호수 속의 도시」에서 1 회 승리"
   },
   Task_117159_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용해 「호수 속의 도시」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용해 「호수 속의 도시」에서 1회 승리"
   },
   Task_117304_Desc = {
     Text = "이번 시즌 누적 1승 달성"
@@ -5516,16 +5516,16 @@ local Text_Task = readonly({
     Text = "성태의 노래"
   },
   Task_118791_Desc = {
-    Text = "검은 사슬"
+    Text = "칠흑의 사슬"
   },
   Task_118796_Desc = {
-    Text = "사해유존"
+    Text = "모래의 유물"
   },
   Task_118799_Desc = {
-    Text = "다크시의 배"
+    Text = "검은 바다의 배"
   },
   Task_118809_Desc = {
-    Text = "황사의 벽"
+    Text = "사막의 모래벽"
   },
   Task_118821_Desc = {
     Text = "밀랍상의 비밀"
@@ -5534,40 +5534,40 @@ local Text_Task = readonly({
     Text = "혼탁한 잔상"
   },
   Task_118835_Desc = {
-    Text = "해연잔상"
+    Text = "심해의 잔상"
   },
   Task_118837_Desc = {
-    Text = "광기의 촛대관"
+    Text = "광란의 밀랍인형관"
   },
   Task_118842_Desc = {
-    Text = "금권 수사"
+    Text = "금권 수색"
   },
   Task_118845_Desc = {
     Text = "폭풍 바깥바다"
   },
   Task_118852_Desc = {
-    Text = "기질 잔상"
+    Text = "유기 잔상"
   },
   Task_118856_Desc = {
-    Text = "혼돈의 이방진"
+    Text = "광기의 마을"
   },
   Task_118860_Desc = {
     Text = "인형의 눈물"
   },
   Task_118871_Desc = {
-    Text = "스워시 코르도"
+    Text = "슈바르츠실트 길목"
   },
   Task_118873_Desc = {
-    Text = "벌레의 소굴"
+    Text = "벌레 소굴"
   },
   Task_118877_Desc = {
     Text = "약재 연마"
   },
   Task_118879_Desc = {
-    Text = "카오스 클러스터"
+    Text = "혼돈의 무리"
   },
   Task_118881_Desc = {
-    Text = "원초 균열"
+    Text = "태초의 균열"
   },
   Task_118892_Desc = {
     Text = "신앙의 손아귀"
@@ -5576,7 +5576,7 @@ local Text_Task = readonly({
     Text = "포나페의 폐허"
   },
   Task_118913_Desc = {
-    Text = "계외의 그림자"
+    Text = "너머의 그림자"
   },
   Task_118915_Desc = {
     Text = "블랙풀의 파도"
@@ -5585,103 +5585,103 @@ local Text_Task = readonly({
     Text = "차원 잔상"
   },
   Task_118918_Desc = {
-    Text = "실타래레인 산맥"
+    Text = "뒤틀린 산맥"
   },
   Task_118922_Desc = {
     Text = "안개의 도시"
   },
   Task_118979_Desc = {
-    Text = "대적하는 체스·회차 선택"
+    Text = "호각지세의 페이즈·순차 선택"
   },
   Task_118980_Desc = {
-    Text = "「<color=#ae6abb>영지</color>」깨어남체를 사용하지 않고 20승 달성"
+    Text = "「<color=#ae6abb>영지</color>」 각성체를 사용하지 않고 20승 달성하기"
   },
   Task_118981_Desc = {
-    Text = "전투 중에 아바타를 클릭하여 3명의 적에게 표정「안녕」이나「Hi」를 보냅니다"
+    Text = "전투 중, 프로필을 터치해 3명의 상대에게 「안녕」 이나 「Hi」를 보내기"
   },
   Task_118982_Desc = {
-    Text = "사전 편성 모드에서 500포인트에 도달"
+    Text = "사전 편성 모드에서 500포인트 달성하기"
   },
   Task_118983_Desc = {
-    Text = "「<color=#76bf9d>축복</color>」깨어남체를 사용하지 않고 20승 달성"
+    Text = "「<color=#76bf9d>축복</color>」 각성체를 사용하지 않고 20승 달성하기"
   },
   Task_118984_Desc = {
-    Text = "순차 선택 모드에서 1000포인트에 도달"
+    Text = "순차 선택 모드에서 1000포인트 달성하기"
   },
   Task_118985_Desc = {
-    Text = "순차 선택 모드에서 2500포인트에 도달"
+    Text = "순차 선택 모드에서 2500포인트 달성하기"
   },
   Task_118986_Desc = {
-    Text = "「페이즈 계몽」 모든 업적 완료"
+    Text = "「페이즈 계몽」 모든 업적 완료하기"
   },
   Task_118987_Desc = {
-    Text = "「<color=#6a97c2>수호</color>」깨어남체를 사용하지 않고 20승 달성"
+    Text = "「<color=#6a97c2>수호</color>」 각성체를 사용하지 않고 20승 달성하기"
   },
   Task_118988_Desc = {
-    Text = "상태 계몽"
+    Text = "페이즈 계몽"
   },
   Task_118989_Desc = {
-    Text = "「대전 표정」에서 한 번에 16개의 표정을 가져가 페이즈 체스 전투에 참여"
+    Text = "「감정 표현」에서 표정 16개를 한 번에 배치해 페이즈 체스 전투에 참여하기"
   },
   Task_118990_Desc = {
-    Text = "상태 대국 전투 종료 후 적의 전술 복사"
+    Text = "페이즈 체스 전투 종료 후 상대의 진형 복사하기"
   },
   Task_118991_Desc = {
-    Text = "「순차 선택 모드」 1회 참여"
+    Text = "「순차 선택 모드」 1회 참여하기"
   },
   Task_118992_Desc = {
-    Text = "사전 편성 모드에서 2000포인트에 도달"
+    Text = "사전 편성 모드에서 2000포인트 달성하기"
   },
   Task_118993_Desc = {
-    Text = "순차 선택 모드에서 2000포인트에 도달"
+    Text = "순차 선택 모드에서 2000포인트 달성하기"
   },
   Task_118994_Desc = {
-    Text = "순차 선택 모드에서 500포인트에 도달"
+    Text = "순차 선택 모드에서 500포인트 달성하기"
   },
   Task_118995_Desc = {
-    Text = "페이즈 체스 전투가 끝난 후 상대에게「한 판 더」"
+    Text = "페이즈 체스 전투 종료 후 상대에게 「한 판 더」 보내기"
   },
   Task_118996_Desc = {
-    Text = "사전 편성 모드에서 1000포인트에 도달"
+    Text = "사전 편성 모드에서 1000포인트 달성하기"
   },
   Task_118997_Desc = {
-    Text = "「<color=#c26669>투쟁</color>」깨어남체를 사용하지 않고 20승 달성"
+    Text = "「<color=#c26669>투쟁</color>」 각성체를 사용하지 않고 20승 달성하기"
   },
   Task_118998_Desc = {
-    Text = "「수집」 내 카드 코멘트에 좋아요"
+    Text = "「컬렉션」 내 카드 코멘트에 좋아요 누르기"
   },
   Task_118999_Desc = {
-    Text = "「수집」 내 「깨어남체 실타래험」에서 깨어남체를 테스트하고 「친숙한 검은 고양이」 1마리를 처치"
+    Text = "「컬렉션」 내 「각성체 체험」에 진입해 「익숙한 검은 고양이」 1마리 처치하기"
   },
   Task_119000_Desc = {
-    Text = "사전 편성 모드에서 3000포인트에 도달"
+    Text = "사전 편성 모드에서 3000포인트 달성하기"
   },
   Task_119001_Desc = {
-    Text = "「사전 편성 모드」 1회 참여"
+    Text = "「사전 편성 모드」 1회 참여하기"
   },
   Task_119002_Desc = {
-    Text = "사전 편성 모드에서 1500포인트에 도달"
+    Text = "사전 편성 모드에서 1500포인트 달성하기"
   },
   Task_119003_Desc = {
-    Text = "순차 선택 모드에서 3000포인트에 도달"
+    Text = "순차 선택 모드에서 3000포인트 달성하기"
   },
   Task_119004_Desc = {
-    Text = "순차 선택 모드에서 1500포인트에 도달"
+    Text = "순차 선택 모드에서 1500포인트 달성하기"
   },
   Task_119005_Desc = {
-    Text = "대적하는 체스·예비 구성"
+    Text = "호각지세의 페이즈·사전 선택"
   },
   Task_119006_Desc = {
-    Text = "「수호자 기록」의 「전투 기록」에서 페이즈 체스의 「재생」을 시청"
+    Text = "「수호자 기록」 → 「전투 기록」에서 페이즈 체스 「리플레이」 시청하기"
   },
   Task_119007_Desc = {
-    Text = "「암호 대전」 1회 참여"
+    Text = "「비공개 대전」 1회 참여하기"
   },
   Task_119008_Desc = {
-    Text = "사전 편성 모드에서 2500포인트에 도달"
+    Text = "사전 편성 모드에서 2500포인트 달성하기"
   },
   Task_119009_Desc = {
-    Text = "「<color=#c3aa64>흉성</color>」깨어남체를 사용하지 않고 20승 달성"
+    Text = "「<color=#c3aa64>흉성</color>」 각성체를 사용하지 않고 20승 달성하기"
   },
   Task_119010_Desc = {
     Text = "만상 통찰"
@@ -5744,7 +5744,7 @@ local Text_Task = readonly({
     Text = "낙원의 붕괴"
   },
   Task_120504_Desc = {
-    Text = "통과 별의 장 제4장 4-6"
+    Text = "조사 작전 제2부 4-6 완료"
   },
   Task_120505_Desc = {
     Text = "조사 사건 「정원」 어려움 난이도를 완료하십시오"
@@ -5768,7 +5768,7 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_120509_Desc = {
-    Text = "통과 별의 장 제4장「낙원」어려움 난이도"
+    Text = "조사 작전 제2부 제4장 「낙원」 어려움 난이도 완료"
   },
   Task_120510_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -5777,7 +5777,7 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_120512_Desc = {
-    Text = "통과 별의 장 제4장 4-6"
+    Text = "조사 작전 제2부 4-6 완료"
   },
   Task_120514_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -5786,16 +5786,16 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_120516_Desc = {
-    Text = "통과 별의 장 제4장 4-5 어려움 난이도"
+    Text = "조사 작전 제2부 제4장 어려움 난이도 앞 5개 스테이지 완료"
   },
   Task_120517_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_120518_Desc = {
-    Text = "통과 별의 장 제4장 4-5 어려움 난이도"
+    Text = "조사 작전 제2부 제4장 어려움 난이도 앞 5개 스테이지 완료"
   },
   Task_120519_Desc = {
-    Text = "통과 별의 장 제4장「낙원」"
+    Text = "조사 작전 제2부 제4장 「낙원」 완료"
   },
   Task_120520_Desc = {
     Text = "조사 이벤트 「@1@2」에서 공명 7회 발생"
@@ -5807,7 +5807,7 @@ local Text_Task = readonly({
     Text = "허망한 회상Ⅳ"
   },
   Task_120521_Desc = {
-    Text = "통과 별의 장 제4장「낙원」어려움 난이도"
+    Text = "조사 작전 제2부 제4장 「낙원」 어려움 난이도 완료"
   },
   Task_120522_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -5822,7 +5822,7 @@ local Text_Task = readonly({
     Text = "허망한 회상Ⅱ"
   },
   Task_120524_Desc = {
-    Text = "통과 별의 장 제4장「낙원」"
+    Text = "조사 작전 제2부 제4장 「낙원」 완료"
   },
   Task_120535_Desc = {
     Text = "망각편 제4장 「무성한 곳에서」"
@@ -5837,58 +5837,58 @@ local Text_Task = readonly({
     Text = "통과 별의 장 제4장「낙원」"
   },
   Task_120549_Desc = {
-    Text = "페이즈 체스에서 항복하지 않고 마지막 100경기까지 전투합니다"
+    Text = "페이즈 체스에서 항복하지 않고 마지막 100경기까지 전투하기"
   },
   Task_120850_Desc = {
-    Text = "혈육 깨어남체만 사용하여 「환몽 심잠」1회 완료"
+    Text = "혈육 각성체만 사용하여 「환몽 심잠」1회 완료"
   },
   Task_120851_Desc = {
-    Text = "혼돈, 초차원 깨어남체를 사용하여 「환몽 심잠」1회 완료"
+    Text = "혼돈, 초차원 각성체를 사용하여 「환몽 심잠」1회 완료"
   },
   Task_120852_Desc = {
-    Text = "혼돈 깨어남체만 사용하여 「환몽 심잠」1회 완료"
+    Text = "혼돈 각성체만 사용하여 「환몽 심잠」1회 완료"
   },
   Task_120855_Desc = {
     Text = "「환몽 심잠」 최고 점수 1000 달성"
   },
   Task_120856_Desc = {
-    Text = "혼돈, 혈육 깨어남체를 사용하여 「환몽 심잠」1회 완료"
+    Text = "혼돈, 혈육 각성체를 사용하여 「환몽 심잠」1회 완료"
   },
   Task_120857_Desc = {
-    Text = "혼돈 깨어남체만 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
+    Text = "혼돈 각성체만 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
   },
   Task_120862_Desc = {
-    Text = "혈육 깨어남체만 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
+    Text = "혈육 각성체만 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
   },
   Task_120863_Desc = {
-    Text = "혼돈, 심해 깨어남체를 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
+    Text = "혼돈, 심해 각성체를 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
   },
   Task_120864_Desc = {
-    Text = "혼돈, 초차원 깨어남체를 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
+    Text = "혼돈, 초차원 각성체를 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
   },
   Task_120865_Desc = {
-    Text = "심해, 초차원 깨어남체를 사용하여 「환몽 심잠」1회 완료"
+    Text = "심해, 초차원 각성체를 사용하여 「환몽 심잠」1회 완료"
   },
   Task_120867_Desc = {
-    Text = "심해, 혈육 깨어남체를 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
+    Text = "심해, 혈육 각성체를 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
   },
   Task_120868_Desc = {
     Text = "악몽 아래"
   },
   Task_120869_Desc = {
-    Text = "초차원 깨어남체만 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
+    Text = "초차원 각성체만 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
   },
   Task_120870_Desc = {
-    Text = "혼돈, 혈육 깨어남체를 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
+    Text = "혼돈, 혈육 각성체를 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
   },
   Task_120871_Desc = {
     Text = "「환몽 심잠」 최고 점수 7000 달성"
   },
   Task_120872_Desc = {
-    Text = "심해 깨어남체만 사용하여 「환몽 심잠」1회 완료"
+    Text = "심해 각성체만 사용하여 「환몽 심잠」1회 완료"
   },
   Task_120873_Desc = {
-    Text = "심해 깨어남체만 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
+    Text = "심해 각성체만 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
   },
   Task_120876_Desc = {
     Text = "영역 해양 순항"
@@ -5897,19 +5897,19 @@ local Text_Task = readonly({
     Text = "「환몽 심잠」 최고 점수 6000 달성"
   },
   Task_120879_Desc = {
-    Text = "심해, 초차원 깨어남체를 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
+    Text = "심해, 초차원 각성체를 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
   },
   Task_120880_Desc = {
     Text = "「환상 잠수」의 「순위표」에서 1회 재생 관람"
   },
   Task_120882_Desc = {
-    Text = "초차원 깨어남체만 사용하여 「환몽 심잠」1회 완료"
+    Text = "초차원 각성체만 사용하여 「환몽 심잠」1회 완료"
   },
   Task_120883_Desc = {
-    Text = "혼돈, 심해 깨어남체를 사용하여 「환몽 심잠」1회 완료"
+    Text = "혼돈, 심해 각성체를 사용하여 「환몽 심잠」1회 완료"
   },
   Task_120884_Desc = {
-    Text = "혈육, 초차원 깨어남체를 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
+    Text = "혈육, 초차원 각성체를 사용하여 난이도 VI 이상「환몽 심잠」5회 완료"
   },
   Task_120885_Desc = {
     Text = "꿈의 바다에 처음 들어서다"
@@ -5994,7 +5994,7 @@ local Text_Task = readonly({
     Text = "보스2 격파"
   },
   Task_121033_Desc = {
-    Text = "누적 깨어남 30회"
+    Text = "누적 각성 30회"
   },
   Task_121035_Desc = {
     Text = "파견 20회 완료"
@@ -6018,16 +6018,16 @@ local Text_Task = readonly({
     Text = "1회의 모샤 체험 스테이지 클리어"
   },
   Task_121047_Desc = {
-    Text = "누적 깨어남 30회"
+    Text = "누적 각성 30회"
   },
   Task_121050_Desc = {
     Text = "린피테이프 1500점 소모"
   },
   Task_121051_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_121053_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_121054_Desc = {
     Text = "하루 시험 4회를 완료하다"
@@ -6051,298 +6051,298 @@ local Text_Task = readonly({
     Text = "누적 92,000 원액 추출하기"
   },
   Task_121233_Desc = {
-    Text = "「경건한 손Ⅳ」에서 3성 평가를 획득했습니다"
+    Text = "「신앙의 손아귀 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121234_Desc = {
-    Text = "「밀랍상 비밀Ⅱ」에서 3성 평가를 획득했습니다"
+    Text = "「밀랍상의 비밀 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121235_Desc = {
-    Text = "「기질 잔상Ⅲ」에서 별 3개 평가를 얻다"
+    Text = "「유기 잔상 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121236_Desc = {
-    Text = "「인형의 눈물Ⅴ」에서 삼성 평가를 획득"
+    Text = "「인형의 눈물 Ⅴ」에서 3성 평가 획득하기"
   },
   Task_121237_Desc = {
-    Text = "「밀랍상 비밀Ⅲ」에서 3성 평가를 획득했습니다"
+    Text = "「밀랍상의 비밀 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121238_Desc = {
-    Text = "「금권 수색Ⅰ」에서 3성 평가를 획득했습니다"
+    Text = "「금권 수색 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121239_Desc = {
-    Text = "「경계 밖의 그림자 IV」에서 삼성 평점을 받음"
+    Text = "「너머의 그림자 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121240_Desc = {
-    Text = "「카오스 클러스터 Ⅳ」에서 별 3개 평가를 얻다"
+    Text = "「혼돈의 무리 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121241_Desc = {
-    Text = "「성태의 송가Ⅱ」에서 삼성 평가를 획득"
+    Text = "「성태의 노래 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121242_Desc = {
-    Text = "「암해의 배Ⅲ」에서 삼성 평가를 획득"
+    Text = "「검은 바다의 배 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121243_Desc = {
-    Text = "「칠흑의 사슬Ⅲ」에서 삼성 평가를 획득"
+    Text = "「칠흑의 사슬 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121244_Desc = {
-    Text = "「해연 잔상Ⅴ」에서 삼성 평가를 획득"
+    Text = "「심해의 잔상 Ⅴ」에서 3성 평가 획득하기"
   },
   Task_121245_Desc = {
-    Text = "「차원 잔상Ⅰ」에서 3성 평가를 획득했습니다"
+    Text = "「차원 잔상 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121246_Desc = {
-    Text = "「실타래서산맥Ⅱ」에서 삼성 평가를 획득"
+    Text = "「뒤틀린 산맥 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121247_Desc = {
-    Text = "「괴무의 도시Ⅱ」에서 삼성 평가를 획득"
+    Text = "「안개의 도시 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121248_Desc = {
-    Text = "「포나페의 폐허Ⅱ」에서 별점 3개 달성"
+    Text = "「포나페의 폐허 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121249_Desc = {
-    Text = "「기질 잔상Ⅱ」에서 별 3개 평가를 얻다"
+    Text = "「유기 잔상 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121250_Desc = {
-    Text = "「실타래서산맥Ⅰ」에서 삼성 평가를 획득"
+    Text = "「뒤틀린 산맥 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121251_Desc = {
-    Text = "「차원 잔상Ⅱ」에서 3성 평가를 획득했습니다"
+    Text = "「차원 잔상 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121252_Desc = {
-    Text = "「혼탁 잔상Ⅳ」에서 삼성 평가를 획득"
+    Text = "「혼탁한 잔상 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121253_Desc = {
-    Text = "「광조 납관Ⅱ」에서 삼성 평가를 획득"
+    Text = "「광란의 밀랍인형관 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121254_Desc = {
-    Text = "「경건한 손Ⅰ」에서 3성 평가를 획득했습니다"
+    Text = "「신앙의 손아귀 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121255_Desc = {
-    Text = "「혼돈 집단Ⅰ」에서 3성 평가를 얻다"
+    Text = "「혼돈의 무리 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121256_Desc = {
-    Text = "「밀랍상 비밀Ⅳ」에서 3성 평가를 획득했습니다"
+    Text = "「밀랍상의 비밀 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121257_Desc = {
-    Text = "「벌레의 소굴 Ⅰ」에서 별점 3개 획득"
+    Text = "「벌레 소굴 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121258_Desc = {
-    Text = "「황사 벽Ⅰ」에서 3성 평가를 획득했습니다"
+    Text = "「사막의 모래벽 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121259_Desc = {
-    Text = "「인형의 눈물Ⅱ」에서 삼성 평가를 획득"
+    Text = "「인형의 눈물 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121260_Desc = {
-    Text = "「경건한 손Ⅲ」에서 3성 평가를 획득했습니다"
+    Text = "「신앙의 손아귀 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121261_Desc = {
-    Text = "「경계 밖의 그림자 III」에서 삼성 평점을 받음"
+    Text = "「너머의 그림자 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121262_Desc = {
-    Text = "「사해의 유적Ⅲ」에서 삼성 평가를 획득"
+    Text = "「모래의 유물 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121263_Desc = {
-    Text = "「카오스 클러스터 Ⅱ」에서 별 3개 평가를 받았습니다"
+    Text = "「혼돈의 무리 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121264_Desc = {
-    Text = "「혼란의 이 마을Ⅰ」에서 3성 평가를 획득했습니다"
+    Text = "「광기의 마을 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121265_Desc = {
-    Text = "「해연 잔상Ⅰ」에서 삼성 평가를 획득"
+    Text = "「심해의 잔상 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121266_Desc = {
-    Text = "「사해의 유적Ⅰ」에서 삼성 평가를 획득"
+    Text = "「모래의 유물 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121267_Desc = {
-    Text = "「광조 납관Ⅲ」에서 삼성 평가를 획득"
+    Text = "「광란의 밀랍인형관 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121268_Desc = {
-    Text = "「해연 잔상Ⅳ」에서 삼성 평가를 획득"
+    Text = "「심해의 잔상 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121269_Desc = {
-    Text = "「스워시 코르도 Ⅳ」에서 3성 평가를 획득"
+    Text = "「슈바르츠실트 길목 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121270_Desc = {
-    Text = "「차원 잔상Ⅲ」에서 3성 평가를 획득했습니다"
+    Text = "「차원 잔상 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121271_Desc = {
-    Text = "「금권 수색Ⅳ」에서 3성 평가를 획득했습니다"
+    Text = "「금권 수색 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121272_Desc = {
-    Text = "「해연 잔상Ⅲ」에서 삼성 평가를 획득"
+    Text = "「심해의 잔상 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121273_Desc = {
-    Text = "「제제 추출Ⅰ」에서 별 3개 평가를 얻다"
+    Text = "「약재 연마 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121274_Desc = {
-    Text = "「밀랍상 비밀Ⅴ」에서 3성 평가를 획득했습니다"
+    Text = "「밀랍상의 비밀 Ⅴ」에서 3성 평가 획득하기"
   },
   Task_121275_Desc = {
-    Text = "「사해의 유적Ⅱ」에서 삼성 평가를 획득"
+    Text = "「모래의 유물 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121276_Desc = {
-    Text = "「광조 납관Ⅰ」에서 삼성 평가를 획득"
+    Text = "「광란의 밀랍인형관 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121277_Desc = {
-    Text = "「실타래서산맥Ⅲ」에서 삼성 평가를 획득"
+    Text = "「뒤틀린 산맥 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121278_Desc = {
-    Text = "「제제 추출Ⅳ」에서 별 3개 평가를 얻다"
+    Text = "「약재 연마 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121279_Desc = {
-    Text = "「인형의 눈물Ⅲ」에서 삼성 평가를 획득"
+    Text = "「인형의 눈물 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121280_Desc = {
-    Text = "「기질 잔상Ⅴ」에서 별 3개 평가를 얻다"
+    Text = "「유기 잔상 Ⅴ」에서 3성 평가 획득하기"
   },
   Task_121281_Desc = {
-    Text = "「암해의 배Ⅰ」에서 삼성 평가를 획득"
+    Text = "「검은 바다의 배 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121282_Desc = {
-    Text = "「검은 연못의 조류Ⅱ」에서 3성 평가를 획득했습니다"
+    Text = "「블랙풀의 파도 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121283_Desc = {
-    Text = "「혼탁 잔상Ⅲ」에서 삼성 평가를 획득"
+    Text = "「혼탁한 잔상 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121284_Desc = {
-    Text = "「경건한 손Ⅱ」에서 3성 평가를 획득했습니다"
+    Text = "「신앙의 손아귀 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121285_Desc = {
-    Text = "「폭풍 해안Ⅰ」에서 3성 평가를 획득했습니다"
+    Text = "「폭풍 바깥바다 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121286_Desc = {
-    Text = "「밀랍상 비밀Ⅰ」에서 3성 평가를 획득했습니다"
+    Text = "「밀랍상의 비밀 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121287_Desc = {
-    Text = "「포나페의 폐허 Ⅲ」에서 별점 3개 획득"
+    Text = "「포나페의 폐허 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121288_Desc = {
-    Text = "「성태의 송가Ⅲ」에서 삼성 평가를 획득"
+    Text = "「성태의 노래 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121289_Desc = {
-    Text = "「기질 잔상Ⅳ」에서 별 3개 평가를 얻다"
+    Text = "「유기 잔상 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121290_Desc = {
-    Text = "「기질 잔상Ⅰ」에서 별 3개 평가를 얻다"
+    Text = "「유기 잔상 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121291_Desc = {
-    Text = "「경계 밖의 그림자Ⅱ」에서 삼성 평가를 획득"
+    Text = "「너머의 그림자 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121292_Desc = {
-    Text = "「성태의 송가Ⅰ」에서 삼성 평가를 획득"
+    Text = "「성태의 노래 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121293_Desc = {
-    Text = "「스워시 코르도 Ⅲ」에서 삼성 등급을 획득"
+    Text = "「슈바르츠실트 길목 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121294_Desc = {
-    Text = "「경계 밖의 그림자Ⅰ」에서 삼성 평가를 획득"
+    Text = "「너머의 그림자 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121295_Desc = {
-    Text = "「금권 수색Ⅱ」에서 3성 평가를 획득했습니다"
+    Text = "「금권 수색 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121296_Desc = {
-    Text = "「제제 추출Ⅴ」에서 별 3개 평가를 얻다"
+    Text = "「약재 연마 Ⅴ」에서 3성 평가 획득하기"
   },
   Task_121297_Desc = {
-    Text = "「혼란의 이 마을Ⅱ」에서 3성 평가를 획득했습니다"
+    Text = "「광기의 마을 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121298_Desc = {
-    Text = "「제제 추출Ⅱ」에서 별 3개 평가를 얻다"
+    Text = "「약재 연마 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121299_Desc = {
-    Text = "「스워시 코르도 Ⅱ」에서 3성 평가를 획득"
+    Text = "「슈바르츠실트 길목 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121300_Desc = {
-    Text = "「금권 수색Ⅴ」에서 3성 평가를 획득했습니다"
+    Text = "「금권 수색 Ⅴ」에서 3성 평가 획득하기"
   },
   Task_121301_Desc = {
-    Text = "「괴무의 도시Ⅲ」에서 삼성 평가를 획득"
+    Text = "「안개의 도시 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121302_Desc = {
-    Text = "「제제 추출Ⅲ」에서 별 3개 평가를 얻다"
+    Text = "「약재 연마 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121303_Desc = {
-    Text = "「포나페의 폐허Ⅳ」에서 별점 3개 평가를 받다"
+    Text = "「포나페의 폐허 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121304_Desc = {
-    Text = "「카오스 클러스터 Ⅲ」에서 3성 평가를 받다"
+    Text = "「혼돈의 무리 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121305_Desc = {
-    Text = "「괴무의 도시Ⅰ」에서 삼성 평가를 획득"
+    Text = "「안개의 도시 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121306_Desc = {
-    Text = "「벌레의 소굴 Ⅲ」에서 별점 3개를 획득"
+    Text = "「벌레 소굴 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121307_Desc = {
-    Text = "「해연 잔상Ⅱ」에서 삼성 평가를 획득"
+    Text = "「심해의 잔상 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121308_Desc = {
-    Text = "「벌레의 소굴 Ⅳ」에서 별점 평가 3개 획득"
+    Text = "「벌레 소굴 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121309_Desc = {
-    Text = "「포나페의 유적Ⅰ」에서 별 3개 평가를 받다"
+    Text = "「포나페의 폐허 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121310_Desc = {
-    Text = "「혼탁 잔상Ⅱ」에서 삼성 평가를 획득"
+    Text = "「혼탁한 잔상 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121311_Desc = {
-    Text = "「차원 잔상Ⅴ」에서 3성 평가를 획득했습니다"
+    Text = "「차원 잔상Ⅴ」에서 3성 평가 획득하기"
   },
   Task_121312_Desc = {
-    Text = "「벌레의 소굴 Ⅱ」에서 별점 평가 3개 획득"
+    Text = "「벌레 소굴 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121313_Desc = {
-    Text = "「칠흑의 사슬Ⅱ」에서 삼성 평가를 획득"
+    Text = "「칠흑의 사슬 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121314_Desc = {
-    Text = "「차원 잔상Ⅳ」에서 3성 평가를 획득했습니다"
+    Text = "「차원 잔상 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121315_Desc = {
-    Text = "「혼탁 잔상Ⅴ」에서 삼성 평가를 획득"
+    Text = "「혼탁한 잔상 Ⅴ」에서 3성 평가 획득하기"
   },
   Task_121316_Desc = {
-    Text = "「칠흑의 사슬Ⅳ」에서 삼성 평가를 획득"
+    Text = "「칠흑의 사슬 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121317_Desc = {
-    Text = "「칠흑의 사슬Ⅰ」에서 삼성 평가를 획득"
+    Text = "「칠흑의 사슬 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121318_Desc = {
-    Text = "「혼란의 이 마을Ⅲ」에서 3성 평가를 획득했습니다"
+    Text = "「광기의 마을 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121319_Desc = {
-    Text = "「인형의 눈물Ⅰ」에서 삼성 평가를 획득"
+    Text = "「인형의 눈물 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121320_Desc = {
-    Text = "「암해의 배Ⅱ」에서 삼성 평가를 획득"
+    Text = "「검은 바다의 배 Ⅱ」에서 3성 평가 획득하기"
   },
   Task_121321_Desc = {
-    Text = "「금권 수색Ⅲ」에서 3성 평가를 획득했습니다"
+    Text = "「금권 수색 Ⅲ」에서 3성 평가 획득하기"
   },
   Task_121322_Desc = {
-    Text = "「칠흑의 사슬Ⅴ」에서 삼성 평가를 획득"
+    Text = "「칠흑의 사슬 Ⅴ」에서 3성 평가 획득하기"
   },
   Task_121323_Desc = {
-    Text = "「인형의 눈물Ⅳ」에서 삼성 평가를 획득"
+    Text = "「인형의 눈물 Ⅳ」에서 3성 평가 획득하기"
   },
   Task_121324_Desc = {
-    Text = "「검은 연못의 조류Ⅰ」에서 3성 평가를 획득했습니다"
+    Text = "「블랙풀의 파도 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121325_Desc = {
-    Text = "「혼탁 잔상Ⅰ」에서 삼성 평가를 획득"
+    Text = "「혼탁한 잔상 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121326_Desc = {
-    Text = "「스워시 코르도 Ⅰ」에서 3성 평가를 얻다"
+    Text = "「슈바르츠실트 길목 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121327_Desc = {
-    Text = "「원초의 균열Ⅰ」에서 별 3개 평가를 얻다"
+    Text = "「태초의 균열 Ⅰ」에서 3성 평가 획득하기"
   },
   Task_121331_Desc = {
     Text = "「초입의 꿈바다」 모든 임무 완료"
   },
   Task_121332_Desc = {
-    Text = "심해, 혈육 깨어남체를 사용하여 「환몽 심잠」1회 완료"
+    Text = "심해, 혈육 각성체를 사용하여 「환몽 심잠」1회 완료"
   },
   Task_121333_Desc = {
-    Text = "혈육, 초차원 깨어남체를 사용하여 「환몽 심잠」1회 완료"
+    Text = "혈육, 초차원 각성체를 사용하여 「환몽 심잠」1회 완료"
   },
   Task_121834_Desc = {
     Text = "응급 영지체를 사용하지 않고 클리어"
@@ -6399,7 +6399,7 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_121843_Desc = {
-    Text = "모든 성상 저주를 견디고, 15턴 내에 '낙원 프로젝션'을 물리쳐야 합니다."
+    Text = "모든 성상 저주를 받은 채로, 15턴 내에 「놀이공원 투영」을 격파하라."
   },
   Task_121843_Name = {
     Text = "낙원의 붕괴·숨기기"
@@ -6423,7 +6423,7 @@ local Text_Task = readonly({
     Text = "탐몽 선행자<size=20><color=#747474>매일 첫 플레이 시 500점 획득</color></size>"
   },
   Task_122197_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「잃어버린 나」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「잃어버린 나」에서 1회 승리"
   },
   Task_122198_Desc = {
     Text = "클리어 「사지를 지배하다」 광기 난이도"
@@ -6459,7 +6459,7 @@ local Text_Task = readonly({
     Text = "클리어 「본능적 사고」 어떤 난이도든"
   },
   Task_122209_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「잃어버린 자아」에서 1회 승리"
+    Text = "초원차원 각성체를 사용하여 「잃어버린 자아」에서 1회 승리"
   },
   Task_122210_Desc = {
     Text = "클리어 「사지 지배」 아무 난이도"
@@ -6477,7 +6477,7 @@ local Text_Task = readonly({
     Text = "클리어 「눈을 가리다」 임의의 난이도"
   },
   Task_122215_Desc = {
-    Text = "잃어버린 자아·경계역"
+    Text = "잃어버린 자아·영역"
   },
   Task_122216_Desc = {
     Text = "클리어 「본능적 사고」 광기 난이도"
@@ -6492,10 +6492,10 @@ local Text_Task = readonly({
     Text = "잃어버린 자아·클리어"
   },
   Task_122220_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「잃어버린 자아」에서 2번 승리하세요"
+    Text = "혈육 경계역의 각성체를 사용하여 「잃어버린 자아」에서 2번 승리하세요"
   },
   Task_122221_Desc = {
-    Text = "잃어버린 나·광기"
+    Text = "잃어버린 자아·광기"
   },
   Task_122222_Desc = {
     Text = "클리어 「눈을 가리다」 임의의 난이도"
@@ -6507,28 +6507,28 @@ local Text_Task = readonly({
     Text = "클리어 「절단 충수」 임의 난이도"
   },
   Task_122225_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「잃어버린 자아」에서 1회 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「잃어버린 자아」에서 1회 승리"
   },
   Task_122226_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「잃어버린 자아」에서 2번 승리하기"
+    Text = "깊은 바다 영역 각성체를 사용하여 「잃어버린 자아」에서 2번 승리하기"
   },
   Task_122227_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「잃어버린 자아」에서 1회 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「잃어버린 자아」에서 1회 승리"
   },
   Task_122228_Desc = {
     Text = "클리어 「심장을 부수다」 임의 난이도"
   },
   Task_122229_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「잃어버린 자아」에서 2번 승리하기"
+    Text = "초원차원 각성체를 사용하여 「잃어버린 자아」에서 2번 승리하기"
   },
   Task_122230_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「잃어버린 자아」에서 2번 승리하기"
+    Text = "카오스 경계역 각성체를 사용하여 「잃어버린 자아」에서 2번 승리하기"
   },
   Task_122411_Desc = {
-    Text = "강화 깨어남체 1/2명으로 출전 시, 250 / 500점 획득. (현재 출전: {s1})"
+    Text = "강화 각성체 1/2명 출전 시 250 / 500점 획득. (현재 출전: {s1})"
   },
   Task_122411_Name = {
-    Text = "심연 호출<size=20><color=#747474>강화 깨어남체 1/2명으로 출전 시, 250 / 500점 획득 </color></size>"
+    Text = "심연의 부름<size=20><color=#747474>강화 각성체 1/2명 출전 시 250 / 500점 획득</color></size>"
   },
   Task_122584_Name = {
     Text = "모든 보스 격파"
@@ -6543,7 +6543,7 @@ local Text_Task = readonly({
     Text = "모샤 획득 시 기령 6"
   },
   Task_122808_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 모샤 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 모샤 기령 패키지 2 이벤트"
   },
   Task_122809_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -6564,7 +6564,7 @@ local Text_Task = readonly({
     Text = "모샤 획득 시 기령 2"
   },
   Task_122824_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 모샤 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 모샤 기령 패키지 2 이벤트"
   },
   Task_122828_Desc = {
     Text = "「조사 작전 작전-망각편-제3장」 어려움 모드 완료"
@@ -6588,43 +6588,43 @@ local Text_Task = readonly({
     Text = "「조사 작전 작전-망각편-제5장」 어려움 모드 완료"
   },
   Task_123135_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「마녀 가게」에서 2회 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「마녀 가게」에서 2회 승리"
   },
   Task_123136_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「마녀 가게」에서 2번 승리하기"
+    Text = "깊은 바다 영역 각성체를 사용하여 「마녀 가게」에서 2번 승리하기"
   },
   Task_123137_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「마녀 가게」에서 1회 승리"
+    Text = "혈육 영역 각성체를 사용하여 「마녀 가게」에서 1회 승리"
   },
   Task_123138_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「마녀의 가게」에서 1회 승리"
+    Text = "초원차원 각성체를 사용하여 「마녀의 가게」에서 1회 승리"
   },
   Task_123139_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「마녀의 가게」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「마녀의 가게」에서 1회 승리"
   },
   Task_123140_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 체를 깨우고 「마녀 가게」에서 2번 승리"
+    Text = "혈육 영역 각성체를 사용하여 체를 깨우고 「마녀 가게」에서 2번 승리"
   },
   Task_123141_Desc = {
     Text = "마녀의 소점포·경계역"
   },
   Task_123142_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「마녀 가게」에서 1회 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「마녀 가게」에서 1회 승리"
   },
   Task_123143_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「마녀 가게」에서 2번 승리하세요"
+    Text = "초원차원 각성체를 사용하여 「마녀 가게」에서 2번 승리하세요"
   },
   Task_123288_Desc = {
-    Text = "\"초차원 영역 깨어남체\"를 사용하여 \"심해의 응시\"에서 2번 승리"
+    Text = "\"초차원 영역 각성체\"를 사용하여 \"심해의 응시\"에서 2번 승리"
   },
   Task_123289_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「심해의 응시」에서 2번 승리"
+    Text = "심해 영역 각성체를 사용하여 「심해의 응시」에서 2번 승리"
   },
   Task_123290_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「심해의 응시」에서 2번 승리"
+    Text = "혈육 영역 각성체를 사용하여 「심해의 응시」에서 2번 승리"
   },
   Task_123291_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「심해의 응시」에서 2회 승리"
+    Text = "혼돈 영역 각성체를 사용하여 「심해의 응시」에서 2회 승리"
   },
   Task_123324_Desc = {
     Text = "파견 20회 완료"
@@ -6651,7 +6651,7 @@ local Text_Task = readonly({
     Text = "린피테이프 1500점 소모"
   },
   Task_123332_Desc = {
-    Text = "누적 깨어남 30회"
+    Text = "누적 각성 30회"
   },
   Task_123333_Desc = {
     Text = "누적 로그인 1일"
@@ -6660,10 +6660,10 @@ local Text_Task = readonly({
     Text = "테이스 시험판 스테이지 1회를 통과"
   },
   Task_123335_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_123336_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_123337_Desc = {
     Text = "린피테이프 1500점 소모"
@@ -6672,7 +6672,7 @@ local Text_Task = readonly({
     Text = "통과 초월적 존재 1회"
   },
   Task_123339_Desc = {
-    Text = "누적 깨어남 30회"
+    Text = "누적 각성 30회"
   },
   Task_123488_Desc = {
     Text = "이번 시즌 누적 3승 달성"
@@ -6694,16 +6694,16 @@ local Text_Task = readonly({
     Text = "모샤 사이드 스테이지 보통 6 재차 클리어"
   },
   Task_123878_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「야수의 야망」에서 2회 승리"
+    Text = "혼돈 영역 각성체를 사용하여 「야수의 야망」에서 2회 승리"
   },
   Task_123883_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「야수의 야망」에서 2회 승리"
+    Text = "초차원 영역 각성체를 사용하여 「야수의 야망」에서 2회 승리"
   },
   Task_123885_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「야수의 야망」에서 2회 승리"
+    Text = "심해 영역 각성체를 사용하여 「야수의 야망」에서 2회 승리"
   },
   Task_123887_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「야수의 야망」에서 2회 승리"
+    Text = "혈육 영역 각성체를 사용하여 「야수의 야망」에서 2회 승리"
   },
   Task_124214_Desc = {
     Text = "이번 시즌 누적 3승 달성"
@@ -6758,7 +6758,7 @@ local Text_Task = readonly({
     Text = "클리어 「부풀어 오른 군중」 아무 난이도"
   },
   Task_125391_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「현녀무상」에서 1회 승리"
+    Text = "혈육 영역 각성체를 사용하여 「현녀무상」에서 1회 승리"
   },
   Task_125392_Desc = {
     Text = "의식 잠수 완료 “부채 아래 밤담화”"
@@ -6776,7 +6776,7 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_125396_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「현녀무상」에서 2회 승리"
+    Text = "혼돈 영역 각성체를 사용하여 「현녀무상」에서 2회 승리"
   },
   Task_125397_Desc = {
     Text = "클리어 「사랑과 원망이 서로 생겨나다」 광기 난이도"
@@ -6788,7 +6788,7 @@ local Text_Task = readonly({
     Text = "클리어 「억울하게 죽다」 임의 난이도"
   },
   Task_125400_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「현녀무상」에서 1회 승리"
+    Text = "혼돈 영역 각성체를 사용하여 「현녀무상」에서 1회 승리"
   },
   Task_125401_Desc = {
     Text = "현녀무상·클리어"
@@ -6803,7 +6803,7 @@ local Text_Task = readonly({
     Text = "클리어 「극락」 광기 난이도"
   },
   Task_125406_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「현녀무상」에서 1회 승리"
+    Text = "심해 영역 각성체를 사용하여 「현녀무상」에서 1회 승리"
   },
   Task_125407_Desc = {
     Text = "클리어 「극락」 임의 난이도"
@@ -6812,10 +6812,10 @@ local Text_Task = readonly({
     Text = "클리어 「극락」 임의 난이도"
   },
   Task_125410_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「현녀무상」에서 2번 승리"
+    Text = "혈육 영역 각성체를 사용하여 「현녀무상」에서 2번 승리"
   },
   Task_125411_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「현녀무상」에서 2번 승리하기"
+    Text = "심해 영역 각성체를 사용하여 「현녀무상」에서 2번 승리하기"
   },
   Task_125412_Desc = {
     Text = "클리어 「흡입」 광기 난이도"
@@ -6830,7 +6830,7 @@ local Text_Task = readonly({
     Text = "서 동조율이 10급에 도달했습니다"
   },
   Task_125416_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「현녀무상」에서 2번 승리하세요"
+    Text = "초차원 영역 각성체를 사용하여 「현녀무상」에서 2번 승리하세요"
   },
   Task_125417_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -6842,7 +6842,7 @@ local Text_Task = readonly({
     Text = "서 획득 시 기령 2"
   },
   Task_125418_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 서 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 서 기령 패키지 2 이벤트"
   },
   Task_125419_Desc = {
     Text = "클리어 「사랑과 원망이 서로 생겨나다」 임의 난이도"
@@ -6857,7 +6857,7 @@ local Text_Task = readonly({
     Text = "클리어 「사랑과 원망이 서로 생겨나다」 임의 난이도"
   },
   Task_125423_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「현녀무상」에서 1회 승리"
+    Text = "초차원 영역 각성체를 사용하여 「현녀무상」에서 1회 승리"
   },
   Task_125424_Desc = {
     Text = "클리어 「향기를 따라」 아무 난이도"
@@ -6872,7 +6872,7 @@ local Text_Task = readonly({
     Text = "서 획득 시 기령 6"
   },
   Task_125426_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 서 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 서 기령 패키지 2 이벤트"
   },
   Task_125427_Desc = {
     Text = "클리어 「로직」 임의 난이도"
@@ -7024,7 +7024,7 @@ local Text_Task = readonly({
     Text = "인형의 무대·광란"
   },
   Task_126279_Desc = {
-    Text = "심해 계역 깨어남체를 사용하여 「인형의 무대」에서 1회 승리"
+    Text = "심해 계역 각성체를 사용하여 「인형의 무대」에서 1회 승리"
   },
   Task_126280_Desc = {
     Text = "인형의 무대·클리어"
@@ -7057,7 +7057,7 @@ local Text_Task = readonly({
     Text = "「인형의 무대·클리어」 모든 업적 완료"
   },
   Task_126295_Desc = {
-    Text = "초차원 계역 깨어남체를 사용하여 「인형의 무대」에서 1회 승리"
+    Text = "초차원 계역 각성체를 사용하여 「인형의 무대」에서 1회 승리"
   },
   Task_126296_Desc = {
     Text = "「반전, 반전」 광란 난이도 클리어"
@@ -7069,16 +7069,16 @@ local Text_Task = readonly({
     Text = "인형의 무대·계역"
   },
   Task_126299_Desc = {
-    Text = "심해 계역 깨어남체를 사용하여 「인형의 무대」에서 2회 승리"
+    Text = "심해 계역 각성체를 사용하여 「인형의 무대」에서 2회 승리"
   },
   Task_126302_Desc = {
-    Text = "혼돈 계역 깨어남체를 사용하여 「인형의 무대」에서 2회 승리"
+    Text = "혼돈 계역 각성체를 사용하여 「인형의 무대」에서 2회 승리"
   },
   Task_126303_Desc = {
     Text = "「입장」 임의 난이도 클리어"
   },
   Task_126304_Desc = {
-    Text = "혈육 계역 깨어남체를 사용하여 「인형의 무대」에서 2회 승리"
+    Text = "혈육 계역 각성체를 사용하여 「인형의 무대」에서 2회 승리"
   },
   Task_126305_Desc = {
     Text = "「스포일러 금지」 임의 난이도 클리어"
@@ -7087,25 +7087,25 @@ local Text_Task = readonly({
     Text = "「벽 위의 총」 임의 난이도 클리어"
   },
   Task_126309_Desc = {
-    Text = "혈육 계역 깨어남체를 사용하여 「인형의 무대」에서 1회 승리"
+    Text = "혈육 계역 각성체를 사용하여 「인형의 무대」에서 1회 승리"
   },
   Task_126311_Desc = {
-    Text = "초차원 계역 깨어남체를 사용하여 「인형의 무대」에서 2회 승리"
+    Text = "초차원 계역 각성체를 사용하여 「인형의 무대」에서 2회 승리"
   },
   Task_126312_Desc = {
-    Text = "혼돈 계역 깨어남체를 사용하여 「인형의 무대」에서 1회 승리"
+    Text = "혼돈 계역 각성체를 사용하여 「인형의 무대」에서 1회 승리"
   },
   Task_126313_Desc = {
     Text = "「반전, 반전」 임의 난이도 클리어"
   },
   Task_126385_Desc = {
-    Text = "클리어 별의 시대 제5장 \"운명 극장\" 어려움 난이도"
+    Text = "클리어 별의 시대 제5장 \"운명을 짜내는 극장\" 어려움 난이도"
   },
   Task_126386_Desc = {
-    Text = "클리어 별의 시대 제5장 \"운명 극장\" 어려움 난이도"
+    Text = "클리어 별의 시대 제5장 \"운명을 짜내는 극장\" 어려움 난이도"
   },
   Task_126387_Desc = {
-    Text = "성진편 제5장 5-7 클리어"
+    Text = "조사 작전 제2부 5-7 완료"
   },
   Task_126388_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -7126,22 +7126,22 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_126395_Desc = {
-    Text = "클리어 별의 시대 제5장 \"운명 극장\""
+    Text = "클리어 별의 시대 제5장 \"운명을 짜내는 극장\""
   },
   Task_126396_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_126397_Desc = {
-    Text = "성진편 제5장 5-6 어려움 난이도 클리어"
+    Text = "조사 작전 제2부 제5장 어려움 난이도 앞 6개 스테이지 완료"
   },
   Task_126398_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_126399_Desc = {
-    Text = "성진편 제5장 5-6 어려움 난이도 클리어"
+    Text = "조사 작전 제2부 제5장 어려움 난이도 앞 6개 스테이지 완료"
   },
   Task_126400_Desc = {
-    Text = "성진편 제5장 5-7 클리어"
+    Text = "조사 작전 제2부 5-7 완료"
   },
   Task_126401_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -7150,7 +7150,7 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_126403_Desc = {
-    Text = "클리어 별의 시대 제5장 \"운명 극장\""
+    Text = "클리어 별의 시대 제5장 \"운명을 짜내는 극장\""
   },
   Task_126493_Desc = {
     Text = "고국 잡서Ⅶ"
@@ -7196,34 +7196,34 @@ local Text_Task = readonly({
   },
   Task_127074_Name = {Text = "1승"},
   Task_127094_Desc = {
-    Text = "오레타 기령으로 인격 심화 12에 도달하다"
+    Text = "오레타 계령 인격 심화 12 달성하기"
   },
   Task_127095_Desc = {
-    Text = "본원 라몬나 기령으로 인격 심화 12에 도달"
+    Text = "회귀·라모나 계령 인격 심화 12 달성하기"
   },
   Task_127096_Desc = {
-    Text = "라모나 기령이 인격 심화 12에 도달하다"
+    Text = "라모나 계령 인격 심화 12 달성하기"
   },
   Task_127097_Desc = {
-    Text = "아이기스 기령에 도달하여 인격 심화 12"
+    Text = "아이기스 계령 인격 심화 12 달성하기"
   },
   Task_127098_Desc = {
-    Text = "로탄 기령이 인격 심화 12에 도달"
+    Text = "로탄 계령 인격 심화 12 달성하기"
   },
   Task_127099_Desc = {
-    Text = "에리카 기령으로 인격 심화 12에 도달"
+    Text = "에리카 계령 인격 심화 12 달성하기"
   },
   Task_127100_Desc = {
-    Text = "돌 기령으로 인격 심화 12에 도달하다"
+    Text = "돌 계령 인격 심화 12 달성하기"
   },
   Task_127101_Desc = {
-    Text = "오지에 기령 인격 심화 12"
+    Text = "오지에 계령 인격 심화 12 달성하기"
   },
   Task_129511_Desc = {
-    Text = "어려움 또는 광기 난이도로 3명의 혈육과 1명의 초차원 깨어남체로 구성된 팀으로 클리어"
+    Text = "어려움 또는 광기 난이도로 3명의 혈육과 1명의 초차원 각성체로 구성된 팀으로 클리어"
   },
   Task_129512_Desc = {
-    Text = "혼돈 3명과 초차원 깨어남체 1명으로 구성된 팀으로 어려움 또는 광기 난이도를 클리어"
+    Text = "혼돈 3명과 초차원 각성체 1명으로 구성된 팀으로 어려움 또는 광기 난이도를 클리어"
   },
   Task_129513_Desc = {
     Text = "열차 노선·어려움"
@@ -7232,127 +7232,127 @@ local Text_Task = readonly({
     Text = "열차 노선·어려움"
   },
   Task_129514_Desc = {
-    Text = "완료 광기 난이도 3단계"
+    Text = "광기 난이도 3단계 완료하기"
   },
   Task_129515_Desc = {
-    Text = "1명의 혈육과 3명의 초차원 깨어남체로 구성된 팀으로 어려움 또는 광기 난이도를 클리어합니다"
+    Text = "1명의 혈육과 3명의 초차원 각성체로 구성된 팀으로 어려움 또는 광기 난이도를 클리어합니다"
   },
   Task_129516_Desc = {
-    Text = "임시 난이도에서 3단계 리더 「용해·도르」를 처치"
+    Text = "임의 난이도에서 3단계 보스 「융해·돌」 처치하기"
   },
   Task_129517_Desc = {
-    Text = "임의 난이도에서 3단계 리더 「낙원 장막」을 격파"
+    Text = "임의 난이도에서 3단계 보스 「낙원 장막」 처치하기"
   },
   Task_129518_Desc = {
     Text = "「열차 노선·어려움」의 모든 임무를 완료"
   },
   Task_129519_Desc = {
-    Text = "4명의 초월 깨어남체로 구성된 팀으로 임의의 난이도를 클리어하세요"
+    Text = "4명의 초월 각성체로 구성된 팀으로 임의의 난이도를 클리어하세요"
   },
   Task_129520_Desc = {
-    Text = "보통 난이도 두 번째 단계 완료"
+    Text = "보통 난이도 2단계 완료하기"
   },
   Task_129521_Desc = {
-    Text = "임의 난이도에서 2단계 리더 「하이드라」를 격파하다"
+    Text = "임의 난이도에서 2단계 보스 「하이드라」 처치하기"
   },
   Task_129522_Desc = {
-    Text = "4명의 혈육 깨어남체로 구성된 팀으로 임의의 난이도를 클리어"
+    Text = "4명의 혈육 각성체로 구성된 팀으로 임의의 난이도를 클리어"
   },
   Task_129523_Desc = {
-    Text = "임의 난이도로 2명의 혈육과 2명의 초차원 깨어남체로 구성된 팀으로 클리어"
+    Text = "임의 난이도로 2명의 혈육과 2명의 초차원 각성체로 구성된 팀으로 클리어"
   },
   Task_129524_Desc = {
-    Text = "3명의 심해와 1명의 혈육 깨어남체로 구성된 팀으로 어려움 또는 광기 난이도를 클리어"
+    Text = "3명의 심해와 1명의 혈육 각성체로 구성된 팀으로 어려움 또는 광기 난이도를 클리어"
   },
   Task_129525_Desc = {
-    Text = "보통 난이도 첫 번째 단계 완료"
+    Text = "보통 난이도 1단계 완료하기"
   },
   Task_129526_Desc = {
-    Text = "2명의 혼돈과 2명의 혈육 깨어남체로 구성된 팀을 사용하여 임의의 난이도를 클리어합니다"
+    Text = "2명의 혼돈과 2명의 혈육 각성체로 구성된 팀을 사용하여 임의의 난이도를 클리어합니다"
   },
   Task_129527_Desc = {
-    Text = "혼돈 3명과 혈육 깨어남체 1명으로 구성된 팀으로 어려움 또는 광기 난이도 클리어"
+    Text = "혼돈 3명과 혈육 각성체 1명으로 구성된 팀으로 어려움 또는 광기 난이도 클리어"
   },
   Task_129528_Desc = {
-    Text = "「여정의 추억·환희 회랑」 모든 태스크 완료"
+    Text = "「기념 사진 촬영·환희 회랑」 모든 미션 완료하기"
   },
   Task_129529_Desc = {
-    Text = "보통 난이도 세 번째 단계 완료"
+    Text = "보통 난이도 3단계 완료하기"
   },
   Task_129530_Desc = {
-    Text = "혼돈 3명과 깊은 바다에서 깨어난 깨어남체 1명으로 구성된 팀으로 어려움 또는 광기 난이도 클리어"
+    Text = "혼돈 3명과 깊은 바다에서 깨어난 각성체 1명으로 구성된 팀으로 어려움 또는 광기 난이도 클리어"
   },
   Task_129531_Desc = {
-    Text = "임의 난이도에서 1단계 리더 「▼아▼▼야」를 격파"
+    Text = "임의 난이도에서 1단계 보스 「▼아▼▼야」 처치하기"
   },
   Task_129532_Desc = {
-    Text = "어려움 난이도 제2단계 완료"
+    Text = "어려움 난이도 2단계 완료하기"
   },
   Task_129533_Desc = {
-    Text = "광기 난이도 첫 번째 단계 클리어"
+    Text = "광기 난이도 1단계 완료하기"
   },
   Task_129534_Desc = {
-    Text = "가는 길에 남긴 사진·과거의 회상"
+    Text = "기념 사진 촬영·과거의 회상"
   },
   Task_129534_Name = {
-    Text = "가는 길에 남긴 사진·과거의 회상"
+    Text = "기념 사진 촬영·과거의 회상"
   },
   Task_129535_Desc = {
-    Text = "임의 난이도에서 3단계 리더 「부패의 조수 꼭두각시」를 처치합니다."
+    Text = "임의 난이도에서 3단계 보스 「부패의 조수 꼭두각시」 처치하기"
   },
   Task_129536_Desc = {
-    Text = "가는 길에 남긴 사진·환희 회랑"
+    Text = "기념 사진 촬영·환희 회랑"
   },
   Task_129536_Name = {
-    Text = "가는 길에 남긴 사진·환희 회랑"
+    Text = "기념 사진 촬영·환희 회랑"
   },
   Task_129537_Desc = {
-    Text = "임의 난이도에서 3단계 리더 「초원차원 @2 번데기」를 격파"
+    Text = "임의 난이도에서 3단계 보스 「초차원 @2 번데기」 처치하기"
   },
   Task_129538_Desc = {
-    Text = "2명의 심해와 2명의 혈육 깨어남체로 구성된 팀으로 임의의 난이도를 클리어"
+    Text = "2명의 심해와 2명의 혈육 각성체로 구성된 팀으로 임의의 난이도를 클리어"
   },
   Task_129539_Desc = {
-    Text = "임의 난이도에서 두 번째 단계 리더 「풍성한 모나무」를 무찌르다"
+    Text = "임의 난이도에서 2단계 보스 「풍성한 모나무」 처치하기"
   },
   Task_129540_Desc = {
-    Text = "임의 난이도에서 첫 번째 단계 리더 「울보 조▼」를 격파하라"
+    Text = "임의 난이도에서 1단계 보스 「울보 조▼」 처치하기"
   },
   Task_129541_Desc = {
-    Text = "혼돈 2명과 깊은 바다에서 깨어난 깨어남체 2명으로 구성된 팀으로 임의의 난이도를 클리어하기"
+    Text = "혼돈 2명과 깊은 바다에서 깨어난 각성체 2명으로 구성된 팀으로 임의의 난이도를 클리어하기"
   },
   Task_129542_Desc = {
-    Text = "어려움 난이도 세 번째 단계 완료"
+    Text = "어려움 난이도 3단계 완료하기"
   },
   Task_129543_Desc = {
-    Text = "임의 난이도에서의 첫 번째 단계 리더 「수▼▼」를 격파"
+    Text = "임의 난이도에서 1단계 보스 「수▼▼」 처치하기"
   },
   Task_129544_Desc = {
-    Text = "3명의 심해와 1명의 초차원 깨어남체로 구성된 팀으로 어려움 또는 광기 난이도로 클리어"
+    Text = "3명의 심해와 1명의 초차원 각성체로 구성된 팀으로 어려움 또는 광기 난이도로 클리어"
   },
   Task_129545_Desc = {
-    Text = "광기 난이도 두 번째 단계 완료"
+    Text = "광기 난이도 2단계 완료하기"
   },
   Task_129546_Desc = {
-    Text = "임의 난이도에서의 첫 번째 단계 리더 「차원을 관통하는 개」를 격파하라"
+    Text = "임의 난이도에서 1단계 보스 「차원을 관통하는 개」 처치하기"
   },
   Task_129547_Desc = {
-    Text = "임의 난이도에서 2단계 리더 「쌍생모순」을 처치하다"
+    Text = "임의 난이도에서 2단계 보스 「쌍생 모순」 처치하기"
   },
   Task_129548_Desc = {
-    Text = "난이도 어려움 또는 광기 난이도로 1명의 심해와 3명의 혈육 깨어남체로 구성된 팀으로 클리어"
+    Text = "난이도 어려움 또는 광기 난이도로 1명의 심해와 3명의 혈육 각성체로 구성된 팀으로 클리어"
   },
   Task_129549_Desc = {
-    Text = "혼돈 2명과 초차원 깨어남체 2명으로 구성된 팀으로 임의의 난이도를 클리어합니다"
+    Text = "혼돈 2명과 초차원 각성체 2명으로 구성된 팀으로 임의의 난이도를 클리어합니다"
   },
   Task_129550_Desc = {
-    Text = "어려움 난이도 첫 번째 단계 완료"
+    Text = "어려움 난이도 1단계 완료하기"
   },
   Task_129551_Desc = {
     Text = "「열차 노선·보통」의 모든 임무를 완료"
   },
   Task_129552_Desc = {
-    Text = "2명의 심해 깨어남체와 2명의 초차원 깨어남체로 구성된 팀으로 임의의 난이도를 클리어"
+    Text = "2명의 심해 각성체와 2명의 초차원 각성체로 구성된 팀으로 임의의 난이도를 클리어"
   },
   Task_129553_Desc = {
     Text = "열차 노선·보통"
@@ -7361,28 +7361,28 @@ local Text_Task = readonly({
     Text = "열차 노선·보통"
   },
   Task_129554_Desc = {
-    Text = "혼돈 1명과 혈육 깨어남체 3명으로 구성된 팀으로 어려움 또는 광기 난이도 클리어"
+    Text = "혼돈 1명과 혈육 각성체 3명으로 구성된 팀으로 어려움 또는 광기 난이도 클리어"
   },
   Task_129555_Desc = {
-    Text = "혼돈 1명과 초차원 깨어남체 3명으로 구성된 팀으로 어려움 또는 광기 난이도를 클리어"
+    Text = "혼돈 1명과 초차원 각성체 3명으로 구성된 팀으로 어려움 또는 광기 난이도를 클리어"
   },
   Task_129556_Desc = {
-    Text = "4명의 심해 깨어남체로 구성된 팀을 사용하여 임의의 난이도를 클리어"
+    Text = "4명의 심해 각성체로 구성된 팀을 사용하여 임의의 난이도를 클리어"
   },
   Task_129557_Desc = {
-    Text = "혼돈 1명과 심해 깨어남체 3명으로 구성된 팀으로 어려움 또는 광기 난이도로 클리어"
+    Text = "혼돈 1명과 심해 각성체 3명으로 구성된 팀으로 어려움 또는 광기 난이도로 클리어"
   },
   Task_129558_Desc = {
-    Text = "1명의 심해와 3명의 초차원 깨어남체로 구성된 팀으로 어려움 또는 광기 난이도를 클리어"
+    Text = "1명의 심해와 3명의 초차원 각성체로 구성된 팀으로 어려움 또는 광기 난이도를 클리어"
   },
   Task_129559_Desc = {
-    Text = "4명의 카오스 깨어남체로 구성된 팀을 사용하여 임의의 난이도를 클리어합니다"
+    Text = "4명의 카오스 각성체로 구성된 팀을 사용하여 임의의 난이도를 클리어합니다"
   },
   Task_129560_Desc = {
-    Text = "완료 「여정의 추억·회상」 모든 태스크"
+    Text = "「기념 사진 촬영·과거의 회상」 모든 미션 완료하기"
   },
   Task_129561_Desc = {
-    Text = "임의 난이도에서 두 번째 단계 보스 「성아」 처치"
+    Text = "임의 난이도에서 2단계 보스 「성아」 처치하기"
   },
   Task_129895_Desc = {
     Text = "특파대 기록“기도의 해를 향한 기차”"
@@ -7400,10 +7400,10 @@ local Text_Task = readonly({
     Text = "「식탁」 임의 난이도 클리어"
   },
   Task_130183_Desc = {
-    Text = "심해 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 2회 승리"
+    Text = "심해 계역 각성체를 사용하여 「뒤집힌 새 생명」에서 2회 승리"
   },
   Task_130184_Desc = {
-    Text = "혈육 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 1회 승리"
+    Text = "혈육 계역 각성체를 사용하여 「뒤집힌 새 생명」에서 1회 승리"
   },
   Task_130185_Desc = {
     Text = "「학교」 임의 난이도 클리어"
@@ -7418,16 +7418,16 @@ local Text_Task = readonly({
     Text = "「병원」 광기 난이도 클리어"
   },
   Task_130189_Desc = {
-    Text = "혼돈 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 1회 승리"
+    Text = "혼돈 계역 각성체를 사용하여 「뒤집힌 새 생명」에서 1회 승리"
   },
   Task_130190_Desc = {
-    Text = "혈육 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 2회 승리"
+    Text = "혈육 계역 각성체를 사용하여 「뒤집힌 새 생명」에서 2회 승리"
   },
   Task_130191_Desc = {
     Text = "「우물」 광기 난이도 클리어"
   },
   Task_130192_Desc = {
-    Text = "초차원 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 2회 승리"
+    Text = "초차원 계역 각성체를 사용하여 「뒤집힌 새 생명」에서 2회 승리"
   },
   Task_130193_Desc = {
     Text = "「학교」 광기 난이도 클리어"
@@ -7445,7 +7445,7 @@ local Text_Task = readonly({
     Text = "「뇌 손상」 임의 난이도 클리어"
   },
   Task_130198_Desc = {
-    Text = "심해 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 1회 승리"
+    Text = "심해 계역 각성체를 사용하여 「뒤집힌 새 생명」에서 1회 승리"
   },
   Task_130199_Desc = {
     Text = "「뇌 손상」 임의 난이도 클리어"
@@ -7484,22 +7484,13 @@ local Text_Task = readonly({
     Text = "뒤바뀐 새 삶·클리어"
   },
   Task_130211_Desc = {
-    Text = "초차원 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 1회 승리"
+    Text = "초차원 계역 각성체를 사용하여 「뒤집힌 새 생명」에서 1회 승리"
   },
   Task_130212_Desc = {
     Text = "「식탁」 광기 난이도 클리어"
   },
   Task_130213_Desc = {
-    Text = "혼돈 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 2회 승리"
-  },
-  Task_130412_Desc = {
-    Text = "본원 오지에를 획득할 때 기령 2"
-  },
-  Task_130412_Name = {
-    Text = "본원 오지에를 획득할 때 기령 2"
-  },
-  Task_130412_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 본원 오지에 기령 패키지 2 이벤트"
+    Text = "혼돈 계역 각성체를 사용하여 「뒤집힌 새 생명」에서 2회 승리"
   },
   Task_130413_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -7511,7 +7502,7 @@ local Text_Task = readonly({
     Text = "사야 획득 시 기령 2"
   },
   Task_130414_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 샤예 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 샤예 기령 패키지 2 이벤트"
   },
   Task_130416_Desc = {
     Text = "샤예 획득 시 기령 6"
@@ -7520,60 +7511,9 @@ local Text_Task = readonly({
     Text = "샤예 획득 시 기령 6"
   },
   Task_130416_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 샤예 기령 패키지 2 이벤트"
-  },
-  Task_130417_Desc = {
-    Text = "사토구야를 획득할 때 기령 2"
-  },
-  Task_130417_Name = {
-    Text = "사토구야를 획득할 때 기령 2"
-  },
-  Task_130417_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 사토구아 기령 패키지 2 이벤트"
-  },
-  Task_130418_Desc = {
-    Text = "사토구아를 획득할 때 기령 6"
-  },
-  Task_130418_Name = {
-    Text = "사토구아를 획득할 때 기령 6"
-  },
-  Task_130418_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 사토구아 기령 패키지 2 이벤트"
-  },
-  Task_130420_UnlockCondDesc = {
-    Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_130421_UnlockCondDesc = {
-    Text = "먼저 이전 패키지를 수령해 주세요."
+    Text = "이벤트@각성체 샤예 기령 패키지 2 이벤트"
   },
   Task_130424_UnlockCondDesc = {
-    Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_130425_UnlockCondDesc = {
-    Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_130427_Desc = {
-    Text = "본원 오지에를 획득할 때 기령 6"
-  },
-  Task_130427_Name = {
-    Text = "본원 오지에를 획득할 때 기령 6"
-  },
-  Task_130427_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 본원 오지에 기령 패키지 2 이벤트"
-  },
-  Task_130429_UnlockCondDesc = {
-    Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_130440_UnlockCondDesc = {
-    Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_130441_UnlockCondDesc = {
-    Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_130442_UnlockCondDesc = {
-    Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_130446_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_130447_UnlockCondDesc = {
@@ -7581,12 +7521,6 @@ local Text_Task = readonly({
   },
   Task_130448_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_130459_Desc = {
-    Text = "본원 오지에 동조율이 10레벨에 도달했습니다"
-  },
-  Task_130460_Desc = {
-    Text = "사토구야 동조율이 10레벨에 도달했습니다"
   },
   Task_130461_Desc = {
     Text = "사야 동조율이 10단계에 도달했습니다"
@@ -7635,7 +7569,7 @@ local Text_Task = readonly({
     Text = "모스크를 획득할 때 기령 6"
   },
   Task_130958_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 모스크 기령 패키지 2"
+    Text = "이벤트@각성체 모스크 기령 패키지 2"
   },
   Task_130959_Desc = {
     Text = "클리어 「대·소용돌이」 임의 난이도"
@@ -7653,7 +7587,7 @@ local Text_Task = readonly({
     Text = "클리어 의식 잠수 「중독」"
   },
   Task_130964_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「모스크와 바다」에서 2번 승리하기"
+    Text = "혼돈 영역 각성체를 사용하여 「모스크와 바다」에서 2번 승리하기"
   },
   Task_130965_Desc = {
     Text = "클리어 「평범한 매일」 어떤 난이도든"
@@ -7674,10 +7608,10 @@ local Text_Task = readonly({
     Text = "모스크를 획득할 때 기령 2"
   },
   Task_130970_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 모스크 기령 패키지 2"
+    Text = "이벤트@각성체 모스크 기령 패키지 2"
   },
   Task_130971_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「모스크와 바다」에서 1회 승리"
+    Text = "혈육 영역 각성체를 사용하여 「모스크와 바다」에서 1회 승리"
   },
   Task_130972_Desc = {
     Text = "클리어 「우레의 폭풍」 임의 난이도"
@@ -7698,13 +7632,13 @@ local Text_Task = readonly({
     Text = "클리어 「동반 발견」 임의 난이도"
   },
   Task_130978_Desc = {
-    Text = "심해 영역의 깨어남체로 「모스크와 바다」에서 1회 승리"
+    Text = "심해 영역의 각성체로 「모스크와 바다」에서 1회 승리"
   },
   Task_130979_Desc = {
     Text = "클리어 「우레와 같은 폭풍」 광기 난이도"
   },
   Task_130980_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「모스크와 바다」에서 1회 승리"
+    Text = "혼돈 영역 각성체를 사용하여 「모스크와 바다」에서 1회 승리"
   },
   Task_130981_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -7713,7 +7647,7 @@ local Text_Task = readonly({
     Text = "클리어 「귀환의 길」 광기 난이도"
   },
   Task_130983_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「모스크와 바다」에서 2번 승리했습니다"
+    Text = "초차원 영역 각성체를 사용하여 「모스크와 바다」에서 2번 승리했습니다"
   },
   Task_130984_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -7722,16 +7656,16 @@ local Text_Task = readonly({
     Text = "클리어 「출해 순간」 모든 난이도"
   },
   Task_130986_Desc = {
-    Text = "심해 영역의 깨어남체로 「모스크와 바다」에서 2회 승리"
+    Text = "심해 영역의 각성체로 「모스크와 바다」에서 2회 승리"
   },
   Task_130987_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「모스크와 바다」에서 2번 승리하세요"
+    Text = "혈육 영역 각성체를 사용하여 「모스크와 바다」에서 2번 승리하세요"
   },
   Task_130988_Desc = {
     Text = "클리어 「표류하는 보물」 아무 난이도"
   },
   Task_130989_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「모스크와 바다」에서 1회 승리했습니다"
+    Text = "초차원 영역 각성체를 사용하여 「모스크와 바다」에서 1회 승리했습니다"
   },
   Task_130990_Desc = {
     Text = "클리어 「평범한 매일」 어떤 난이도든"
@@ -7750,13 +7684,13 @@ local Text_Task = readonly({
     Text = "공명명로·기간 한정 전용"
   },
   Task_131371_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_131372_Desc = {
-    Text = "누적 깨어남 30회"
+    Text = "누적 각성 30회"
   },
   Task_131373_Desc = {
-    Text = "누적 깨어남 30회"
+    Text = "누적 각성 30회"
   },
   Task_131374_Desc = {
     Text = "린피테이프 1500점 소모"
@@ -7774,7 +7708,7 @@ local Text_Task = readonly({
     Text = "1주 동안 모든 주간 시련 임무 완료"
   },
   Task_131379_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_131380_Desc = {
     Text = "파견 20회 완료"
@@ -7798,10 +7732,10 @@ local Text_Task = readonly({
     Text = "1회의 라이커 데모 스테이지 클리어"
   },
   Task_131450_Desc = {
-    Text = "페이즈 대결에서 60명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 60명의 각성체를 물리치세요"
   },
   Task_131451_Desc = {
-    Text = "페이즈 대결에서 36명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 36명의 각성체를 물리치세요"
   },
   Task_131452_Desc = {
     Text = "예상 팀 모드에서 10경기 승리하기"
@@ -7819,7 +7753,7 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 광기 폭발을 60회 발동"
   },
   Task_131457_Desc = {
-    Text = "페이즈 대결에서 111명의 깨어남체를 물리치다"
+    Text = "페이즈 대결에서 111명의 각성체를 물리치다"
   },
   Task_131458_Desc = {
     Text = "상위 대결에서 카드 300장 내기"
@@ -7831,10 +7765,10 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 카드를 320번 내기"
   },
   Task_131461_Desc = {
-    Text = "페이즈 대결에서 6명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 6명의 각성체를 물리치세요"
   },
   Task_131462_Desc = {
-    Text = "페이즈 대결에서 129명의 깨어남체를 처치"
+    Text = "페이즈 대결에서 129명의 각성체를 처치"
   },
   Task_131463_Desc = {
     Text = "페이즈 대결에서 광기 폭발을 102회 발동"
@@ -7846,7 +7780,7 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 광기 폭발을 66회 발동"
   },
   Task_131466_Desc = {
-    Text = "페이즈 대결에서 12명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 12명의 각성체를 물리치세요"
   },
   Task_131467_Desc = {
     Text = "페이즈 대결에서 누적 45승"
@@ -7858,16 +7792,16 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 광기 폭발을 240회 발동"
   },
   Task_131470_Desc = {
-    Text = "페이즈 대결에서 99명의 깨어남체를 처치"
+    Text = "페이즈 대결에서 99명의 각성체를 처치"
   },
   Task_131471_Desc = {
-    Text = "페이즈 대결에서 87명의 깨어남체를 처치합니다"
+    Text = "페이즈 대결에서 87명의 각성체를 처치합니다"
   },
   Task_131472_Desc = {
     Text = "회전 선택 모드에서 다시 한 판을 하고 상대방 1번을 격파하세요"
   },
   Task_131473_Desc = {
-    Text = "페이즈 대결에서 30명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 30명의 각성체를 물리치세요"
   },
   Task_131474_Desc = {
     Text = "예상 팀 모드에서 연속 승리 두 번 1회"
@@ -7885,7 +7819,7 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 카드를 160번 내다"
   },
   Task_131479_Desc = {
-    Text = "페이즈 대결에서 135명의 깨어남체를 처치"
+    Text = "페이즈 대결에서 135명의 각성체를 처치"
   },
   Task_131480_Desc = {
     Text = "페이즈 대결에서 카드를 880번 내기"
@@ -7915,10 +7849,10 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 광기 폭발을 174회 발동"
   },
   Task_131489_Desc = {
-    Text = "페이즈 대결에서 54명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 54명의 각성체를 물리치세요"
   },
   Task_131490_Desc = {
-    Text = "페이즈 대결에서 21명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 21명의 각성체를 물리치세요"
   },
   Task_131491_Desc = {
     Text = "페이즈 대결에서 카드 내기 180회"
@@ -7930,19 +7864,19 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 400번 카드 내기"
   },
   Task_131494_Desc = {
-    Text = "페이즈 대결에서 57명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 57명의 각성체를 물리치세요"
   },
   Task_131495_Desc = {
     Text = "회전 선택 모드에서 8번 승리하기"
   },
   Task_131496_Desc = {
-    Text = "페이즈 대결에서 81명의 깨어남체를 처치하세요"
+    Text = "페이즈 대결에서 81명의 각성체를 처치하세요"
   },
   Task_131497_Desc = {
-    Text = "페이즈 대결에서 93명의 깨어남체를 처치하다"
+    Text = "페이즈 대결에서 93명의 각성체를 처치하다"
   },
   Task_131498_Desc = {
-    Text = "페이즈 대결에서 120명의 깨어남체를 물리치다"
+    Text = "페이즈 대결에서 120명의 각성체를 물리치다"
   },
   Task_131499_Desc = {
     Text = "페이즈 대결에서 광기 폭발을 30회 발동합니다"
@@ -7954,7 +7888,7 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 광기 폭발 264회 사용"
   },
   Task_131502_Desc = {
-    Text = "페이즈 대결에서 102명의 깨어남체를 물리치다"
+    Text = "페이즈 대결에서 102명의 각성체를 물리치다"
   },
   Task_131503_Desc = {
     Text = "페이즈 대결에서 카드 140번 내다"
@@ -7975,13 +7909,13 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 광기 폭발을 90회 사용"
   },
   Task_131509_Desc = {
-    Text = "페이즈 대결에서 132명의 깨어남체를 처치"
+    Text = "페이즈 대결에서 132명의 각성체를 처치"
   },
   Task_131510_Desc = {
-    Text = "페이즈 대결에서 126명의 깨어남체를 물리치다"
+    Text = "페이즈 대결에서 126명의 각성체를 물리치다"
   },
   Task_131511_Desc = {
-    Text = "페이즈 대결에서 9명의 깨어남체를 물리치다"
+    Text = "페이즈 대결에서 9명의 각성체를 물리치다"
   },
   Task_131512_Desc = {
     Text = "페이즈 대결에서 광기 폭발을 168회 사용"
@@ -8008,13 +7942,13 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 광기 폭발을 120회 발동"
   },
   Task_131520_Desc = {
-    Text = "페이즈 대결에서 144명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 144명의 각성체를 물리치세요"
   },
   Task_131521_Desc = {
-    Text = "페이즈 대결에서 24명의 깨어남체를 처치하세요"
+    Text = "페이즈 대결에서 24명의 각성체를 처치하세요"
   },
   Task_131522_Desc = {
-    Text = "페이즈 대결에서 42명의 깨어남체를 처치하세요"
+    Text = "페이즈 대결에서 42명의 각성체를 처치하세요"
   },
   Task_131523_Desc = {
     Text = "페이즈 대결에서 카드 460번 내기"
@@ -8029,16 +7963,16 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 카드 840번 내기"
   },
   Task_131527_Desc = {
-    Text = "페이즈 대결에서 69명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 69명의 각성체를 물리치세요"
   },
   Task_131528_Desc = {
     Text = "페이즈 대결에서 720번 카드를 내다"
   },
   Task_131529_Desc = {
-    Text = "페이즈 대결에서 33명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 33명의 각성체를 물리치세요"
   },
   Task_131530_Desc = {
-    Text = "페이즈 대결에서 39명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 39명의 각성체를 물리치세요"
   },
   Task_131531_Desc = {
     Text = "페이즈 대결에서 860번 카드를 내다"
@@ -8053,7 +7987,7 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 프로필 사진을 클릭하여 3명의 상대방에게 임의의 표정을 보내세요"
   },
   Task_131535_Desc = {
-    Text = "페이즈 대결에서 66명의 깨어남체를 처치하세요"
+    Text = "페이즈 대결에서 66명의 각성체를 처치하세요"
   },
   Task_131536_Desc = {
     Text = "페이즈 대결에서 카드를 200번 내기"
@@ -8071,7 +8005,7 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 광기 폭발을 18회 발동"
   },
   Task_131541_Desc = {
-    Text = "페이즈 대결에서 63명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 63명의 각성체를 물리치세요"
   },
   Task_131542_Desc = {
     Text = "페이즈 대결에서 광기 폭발을 258회 사용"
@@ -8083,13 +8017,13 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 누적 25승을 달성하다"
   },
   Task_131545_Desc = {
-    Text = "페이즈 대결에서 27명의 깨어남체를 처치하세요"
+    Text = "페이즈 대결에서 27명의 각성체를 처치하세요"
   },
   Task_131546_Desc = {
-    Text = "페이즈 대결에서 18명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 18명의 각성체를 물리치세요"
   },
   Task_131547_Desc = {
-    Text = "페이즈 대결에서 150명의 깨어남체를 처치"
+    Text = "페이즈 대결에서 150명의 각성체를 처치"
   },
   Task_131548_Desc = {
     Text = "페이즈 대결에서 광기 폭발을 48회 사용"
@@ -8101,10 +8035,10 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 광기 폭발을 36회 사용"
   },
   Task_131551_Desc = {
-    Text = "페이즈 대결에서 15명의 깨어남체를 처치"
+    Text = "페이즈 대결에서 15명의 각성체를 처치"
   },
   Task_131552_Desc = {
-    Text = "페이즈 대결에서 84명의 깨어남체를 처치하세요"
+    Text = "페이즈 대결에서 84명의 각성체를 처치하세요"
   },
   Task_131553_Desc = {
     Text = "페이즈 대결에서 280번 카드 내기"
@@ -8113,7 +8047,7 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 광기 폭발을 72회 사용"
   },
   Task_131555_Desc = {
-    Text = "페이즈 대결에서 108명의 깨어남체를 물리치다"
+    Text = "페이즈 대결에서 108명의 각성체를 물리치다"
   },
   Task_131556_Desc = {
     Text = "페이즈 대결에서 광기 폭발을 246회 사용"
@@ -8128,25 +8062,25 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 누적 50승을 달성"
   },
   Task_131560_Desc = {
-    Text = "페이즈 대결에서 3명의 깨어남체를 처치하세요"
+    Text = "페이즈 대결에서 3명의 각성체를 처치하세요"
   },
   Task_131561_Desc = {
-    Text = "페이즈 대결에서 75명의 깨어남체를 처치"
+    Text = "페이즈 대결에서 75명의 각성체를 처치"
   },
   Task_131562_Desc = {
-    Text = "페이즈 대결에서 51명의 깨어남체를 처치하세요"
+    Text = "페이즈 대결에서 51명의 각성체를 처치하세요"
   },
   Task_131563_Desc = {
     Text = "페이즈 대결에서 카드 120번 내기"
   },
   Task_131564_Desc = {
-    Text = "페이즈 대결에서 78명의 깨어남체를 물리치다"
+    Text = "페이즈 대결에서 78명의 각성체를 물리치다"
   },
   Task_131565_Desc = {
-    Text = "페이즈 대결에서 138명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 138명의 각성체를 물리치세요"
   },
   Task_131566_Desc = {
-    Text = "페이즈 대결에서 90명의 깨어남체를 처치"
+    Text = "페이즈 대결에서 90명의 각성체를 처치"
   },
   Task_131567_Desc = {
     Text = "비의 시련"
@@ -8158,7 +8092,7 @@ local Text_Task = readonly({
     Text = "예상 팀 모드에서 8번 승리하기"
   },
   Task_131570_Desc = {
-    Text = "페이즈 대결에서 117명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 117명의 각성체를 물리치세요"
   },
   Task_131571_Desc = {
     Text = "페이즈 대결에서 누적 40승 달성"
@@ -8194,7 +8128,7 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 광기 폭발을 42회 사용"
   },
   Task_131582_Desc = {
-    Text = "페이즈 대결에서 96명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 96명의 각성체를 물리치세요"
   },
   Task_131583_Desc = {
     Text = "페이즈 대결에서 광기 폭발을 228회 사용"
@@ -8212,7 +8146,7 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 광기 폭발을 150회 발동"
   },
   Task_131588_Desc = {
-    Text = "페이즈 대결에서 114명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 114명의 각성체를 물리치세요"
   },
   Task_131589_Desc = {
     Text = "페이즈 대결에서 780번 카드 내기"
@@ -8230,25 +8164,25 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 카드 500번 내기"
   },
   Task_131594_Desc = {
-    Text = "페이즈 대결에서 147명의 깨어남체를 물리치다"
+    Text = "페이즈 대결에서 147명의 각성체를 물리치다"
   },
   Task_131595_Desc = {
     Text = "예상 팀 모드에서 2번 승리 획득"
   },
   Task_131596_Desc = {
-    Text = "페이즈 대결에서 72명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 72명의 각성체를 물리치세요"
   },
   Task_131597_Desc = {
     Text = "페이즈 대결에서 카드를 640번 내기"
   },
   Task_131598_Desc = {
-    Text = "페이즈 대결에서 105명의 깨어남체를 물리치다"
+    Text = "페이즈 대결에서 105명의 각성체를 물리치다"
   },
   Task_131599_Desc = {
     Text = "페이즈 대결에서 광기 폭발을 300회 발동"
   },
   Task_131600_Desc = {
-    Text = "페이즈 대결에서 48명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 48명의 각성체를 물리치세요"
   },
   Task_131601_Desc = {
     Text = "페이즈 대결에서 920번 카드를 내다"
@@ -8266,7 +8200,7 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 카드를 440번 내기"
   },
   Task_131606_Desc = {
-    Text = "페이즈 대결에서 123명의 깨어남체를 격파하다"
+    Text = "페이즈 대결에서 123명의 각성체를 격파하다"
   },
   Task_131607_Desc = {
     Text = "페이즈 대결에서 광기 폭발을 198회 사용"
@@ -8275,7 +8209,7 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 카드를 680번 내기"
   },
   Task_131609_Desc = {
-    Text = "페이즈 대결에서 45명의 깨어남체를 물리치세요"
+    Text = "페이즈 대결에서 45명의 각성체를 물리치세요"
   },
   Task_131610_Desc = {
     Text = "회전 선택 모드에서 연속으로 2번 승리하기 2회"
@@ -8302,7 +8236,7 @@ local Text_Task = readonly({
     Text = "페이즈 대결에서 카드를 980번 내기"
   },
   Task_131618_Desc = {
-    Text = "페이즈 대결에서 141명의 깨어남체를 처치"
+    Text = "페이즈 대결에서 141명의 각성체를 처치"
   },
   Task_131619_Desc = {
     Text = "페이즈 대결에서 광기 폭발을 288회 사용"
@@ -8415,34 +8349,34 @@ local Text_Task = readonly({
     Text = "클리어 1 회 아라크네 체험 단계"
   },
   Task_132910_Desc = {
-    Text = "파견 15회 완료"
+    Text = "파견 15회 완료하기"
   },
   Task_132911_Desc = {
     Text = "임의 시즌 임무 1개 완료"
   },
   Task_132912_Desc = {
-    Text = "누적 카드 300장 사용"
+    Text = "카드 300장 누적 사용하기"
   },
   Task_132913_Desc = {
     Text = "임의 시즌 임무 1개 완료"
   },
   Task_132914_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_132915_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_132916_Desc = {
     Text = "클리어 1 회 아라크네 체험 단계"
   },
   Task_132917_Desc = {
-    Text = "파견 15회 완료"
+    Text = "파견 15회 완료하기"
   },
   Task_132918_Desc = {
     Text = "누적 로그인 1일"
   },
   Task_132919_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_132920_Desc = {
     Text = "주간 활성도 1000 달성"
@@ -8451,13 +8385,13 @@ local Text_Task = readonly({
     Text = "주간 활성도 1000 달성"
   },
   Task_132922_Desc = {
-    Text = "누적 카드 300장 사용"
+    Text = "카드 300장 누적 사용하기"
   },
   Task_132923_Desc = {
     Text = "누적 로그인 1일"
   },
   Task_132924_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_132928_Desc = {
     Text = "모든 작업을 완료하였습니다"
@@ -8484,55 +8418,55 @@ local Text_Task = readonly({
     Text = "환희! 진노! 낙루!"
   },
   Task_133302_Desc = {
-    Text = "「정수 활성 이온」 1000 달성"
+    Text = "「정수 활성 이온」 1000 달성하기"
   },
   Task_133303_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조우 사용 3회"
   },
   Task_133304_Desc = {
-    Text = "「정수 활성 이온」 1000 달성"
+    Text = "「정수 활성 이온」 1000 달성하기"
   },
   Task_133305_Desc = {
-    Text = "누적 카드 300장 사용"
+    Text = "카드 300장 누적 사용하기"
   },
   Task_133306_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_133307_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_133308_Desc = {
-    Text = "누적 카드 300장 사용"
+    Text = "카드 300장 누적 사용하기"
   },
   Task_133309_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_133310_Desc = {
     Text = "누적 로그인 1일"
   },
   Task_133311_Desc = {
-    Text = "「금기 시련」에서 임의의 시즌 임무 완료"
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
   },
   Task_133312_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_133313_Desc = {
-    Text = "파견 15회 완료"
+    Text = "파견 15회 완료하기"
   },
   Task_133314_Desc = {
-    Text = "「금기 시련」에서 임의의 시즌 임무 완료"
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
   },
   Task_133315_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조우 사용 3회"
   },
   Task_133316_Desc = {
     Text = "누적 로그인 1일"
   },
   Task_133317_Desc = {
-    Text = "파견 15회 완료"
+    Text = "파견 15회 완료하기"
   },
   Task_133940_Desc = {
-    Text = "동문에게 좋아요 1회 누르기"
+    Text = "친구에게 좋아요 1회 보내기"
   },
   Task_133940_Name = {
     Text = "친구에게 좋아요 보내기"
@@ -8544,44 +8478,44 @@ local Text_Task = readonly({
     Text = "린피테이프 소모"
   },
   Task_133943_Desc = {
-    Text = "카드 50장 사용"
+    Text = "카드 50장 사용하기"
   },
   Task_133943_Name = {
     Text = "일일 훈련"
   },
   Task_133944_Desc = {
-    Text = "파견을 3 회 실타래행"
+    Text = "파견 3회 보내기"
   },
   Task_133944_Name = {
-    Text = "임무 진행"
+    Text = "파견 진행"
   },
   Task_133945_Desc = {
-    Text = "밀계 전사 50회 완료"
+    Text = "비밀계약 전사 50회 완료하기"
   },
   Task_133945_Name = {
-    Text = "미스틱 트랜스크립트"
+    Text = "비밀계약 전사"
   },
   Task_133946_Desc = {
-    Text = "초월적 존재 1회 클리어"
+    Text = "초월적 존재 1회 완료하기"
   },
   Task_133946_Name = {
     Text = "주간 보스"
   },
   Task_133947_Desc = {
-    Text = "깨어남 의식 30회 진행"
+    Text = "각성 의식 30회 진행하기"
   },
   Task_133947_Name = {Text = "뽑기"},
   Task_133948_Desc = {
-    Text = "영페닌 1500 소모"
+    Text = "1500 린피테이프 소모하기"
   },
   Task_133948_Name = {
-    Text = "린피테이프 소모"
+    Text = "체력 소모"
   },
   Task_133949_Desc = {
-    Text = "장미 금권 100만 소모"
+    Text = "장미 금권 100만 소모하기"
   },
   Task_133949_Name = {
-    Text = "돈을 물처럼 쓰다"
+    Text = "돈을 물처럼 써버려"
   },
   Task_134074_Desc = {
     Text = "조사 완료 이벤트 「@1@2」"
@@ -8641,160 +8575,154 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_134121_Desc = {
-    Text = "카라브 인격 심화 12 달성"
+    Text = "카라부 인격 심화 12 달성하기"
   },
   Task_134122_Desc = {
-    Text = "케이케스 인격 심화 12 달성"
+    Text = "카이커스 인격 심화 12 달성하기"
   },
   Task_134123_Desc = {
-    Text = "파로스 인격 심화 12 달성"
+    Text = "파로스 인격 심화 12 달성하기"
   },
   Task_134124_Desc = {
-    Text = "모샤 인격 심화 12 달성"
+    Text = "무셰트 인격 심화 12 달성하기"
   },
   Task_134125_Desc = {
-    Text = "사야 인격 심화 12 달성"
-  },
-  Task_134126_Desc = {
-    Text = "차토구아 인격 심화 12 달성"
+    Text = "사야 인격 심화 12 달성하기"
   },
   Task_134127_Desc = {
-    Text = "타이이스 인격 심화 12 달성"
-  },
-  Task_134128_Desc = {
-    Text = "본원 잠자는 군주 인격 심화 12 달성"
+    Text = "타이스 인격 심화 12 달성하기"
   },
   Task_134129_Desc = {
-    Text = "시로 인격 심화 12 달성"
+    Text = "히로 인격 심화 12 달성하기"
   },
   Task_134130_Desc = {
-    Text = "타비 인격 심화 12 달성"
+    Text = "타비 인격 심화 12 달성하기"
   },
   Task_134131_Desc = {
-    Text = "폴뤼케스 인격 심화 12 달성"
+    Text = "폴룩스 인격 심화 12 달성하기"
   },
   Task_134132_Desc = {
-    Text = "「24」 인격 심화 12 달성"
+    Text = "「24」 인격 심화 12 달성하기"
   },
   Task_134134_Desc = {
-    Text = "유우하시 인격 심화 12 달성"
+    Text = "유우하시 인격 심화 12 달성하기"
   },
   Task_134135_Desc = {
-    Text = "탄망·머피 인격 심화 12 달성"
+    Text = "탄망·머피 인격 심화 12 달성하기"
   },
   Task_134136_Desc = {
-    Text = "용훼·도르 인격 심화 12 달성"
+    Text = "융해·돌 인격 심화 12 달성하기"
   },
   Task_134137_Desc = {
-    Text = "픽맨 인격 심화 12 달성"
+    Text = "픽맨 인격 심화 12 달성하기"
   },
   Task_134138_Desc = {
-    Text = "판디아 인격 심화 12 달성"
+    Text = "판디아 인격 심화 12 달성하기"
   },
   Task_134140_Desc = {
-    Text = "오를라 인격 심화 12 달성"
+    Text = "오를라 인격 심화 12 달성하기"
   },
   Task_134141_Desc = {
-    Text = "쉬 인격 심화 12 달성"
+    Text = "서 인격 심화 12 달성하기"
   },
   Task_134142_Desc = {
-    Text = "틴크트 인격 심화 12 달성"
+    Text = "틴커트 인격 심화 12 달성하기"
   },
   Task_134143_Desc = {
-    Text = "카티굴라 인격 심화 12 달성"
+    Text = "카티구라 인격 심화 12 달성하기"
   },
   Task_134144_Desc = {
-    Text = "레아 인격 심화 12 달성"
+    Text = "레아 인격 심화 12 달성하기"
   },
   Task_134145_Desc = {
-    Text = "머피 인격 심화 12 달성"
+    Text = "머피 인격 심화 12 달성하기"
   },
   Task_134146_Desc = {
-    Text = "둘세인 인격 심화 12 달성"
+    Text = "도어세인 인격 심화 12 달성하기"
   },
   Task_134148_Desc = {
-    Text = "코퍼산트 인격 심화 12 달성"
+    Text = "코퍼산트 인격 심화 12 달성하기"
   },
   Task_134149_Desc = {
-    Text = "릴리 인격 심화 12 달성"
+    Text = "릴리 인격 심화 12 달성하기"
   },
   Task_134150_Desc = {
-    Text = "혈쇄·시로 인격 심화 12 달성"
+    Text = "혈쇄·히로 인격 심화 12 달성하기"
   },
   Task_134151_Desc = {
-    Text = "윈코르 인격 심화 12 달성"
+    Text = "윙클 인격 심화 12 달성하기"
   },
   Task_134152_Desc = {
-    Text = "하멜린 인격 심화 12 달성"
+    Text = "하멜른 인격 심화 12 달성하기"
   },
   Task_134153_Desc = {
-    Text = "라이크 인격 심화 12 달성"
+    Text = "라이커 인격 심화 12 달성하기"
   },
   Task_134154_Desc = {
-    Text = "산 인격 심화 12 달성"
+    Text = "산 인격 심화 12 달성하기"
   },
   Task_134155_Desc = {
-    Text = "카시아 인격 심화 12 달성"
+    Text = "카시아 인격 심화 12 달성하기"
   },
   Task_134156_Desc = {
-    Text = "카스토르 인격 심화 12 달성"
+    Text = "카스토르 인격 심화 12 달성하기"
   },
   Task_134157_Desc = {
-    Text = "모스 인격 심화 12 달성"
+    Text = "모스 인격 심화 12 달성하기"
   },
   Task_134158_Desc = {
-    Text = "페인트 인격 심화 12 달성"
+    Text = "파인트 인격 심화 12 달성하기"
   },
   Task_134159_Desc = {
-    Text = "노디라 인격 심화 12 달성"
+    Text = "노틸라 인격 심화 12 달성하기"
   },
   Task_134160_Desc = {
-    Text = "아그리파 인격 심화 12 달성"
+    Text = "아그리파 인격 심화 12 달성하기"
   },
   Task_134161_Desc = {
-    Text = "젠킨 인격 심화 12 달성"
+    Text = "젠킨 인격 심화 12 달성하기"
   },
   Task_134162_Desc = {
-    Text = "살바도르 인격 심화 12 달성"
+    Text = "살바도르 인격 심화 12 달성하기"
   },
   Task_134163_Desc = {
-    Text = "아라크네 인격 심화 12 도달"
+    Text = "아라크네 인격 심화 12 도달하기"
   },
   Task_134164_Desc = {
-    Text = "다프다엘 인격 심화 12 달성"
+    Text = "다포딜 인격 심화 12 달성하기"
   },
   Task_134165_Desc = {
-    Text = "셀레스트 인격 심화 12 달성"
+    Text = "셀레스트 인격 심화 12 달성하기"
   },
   Task_134166_Desc = {
-    Text = "소레일 인격 심화 12 달성"
+    Text = "소렐 인격 심화 12 달성하기"
   },
   Task_134167_Desc = {
-    Text = "골리아 인격 심화 12 달성"
+    Text = "골리아 인격 심화 12 달성하기"
   },
   Task_134168_Desc = {
-    Text = "투루 인격 심화 12 달성"
+    Text = "툴루 인격 심화 12 달성하기"
   },
   Task_134169_Desc = {
-    Text = "클레멘틴 인격 심화 12 달성"
+    Text = "클레멘타인 인격 심화 12 달성하기"
   },
   Task_134170_Desc = {
-    Text = "가렌 인격 심화 12 달성"
+    Text = "카렌 인격 심화 12 달성하기"
   },
   Task_134171_Desc = {
-    Text = "님피아 인격 심화 12 달성"
+    Text = "님피아 인격 심화 12 달성하기"
   },
   Task_134172_Desc = {
-    Text = "완다 인격 심화 12 달성"
+    Text = "완다 인격 심화 12 달성하기"
   },
   Task_134173_Desc = {
-    Text = "리즈 인격 심화 12 달성"
+    Text = "리즈 인격 심화 12 달성하기"
   },
   Task_134174_Desc = {
-    Text = "엘바 인격 심화 12 달성"
+    Text = "엘바 인격 심화 12 달성하기"
   },
   Task_134175_Desc = {
-    Text = "미리암 인격 심화 12 달성"
+    Text = "미리암 인격 심화 12 달성하기"
   },
   Task_134394_Desc = {
     Text = "누적 로그인 6일"
@@ -8845,10 +8773,10 @@ local Text_Task = readonly({
     Text = "누적 로그인 12일"
   },
   Task_135038_Desc = {
-    Text = "로그인하기"
+    Text = "게임에 접속하기"
   },
   Task_135038_Name = {
-    Text = "로그인하기"
+    Text = "게임에 접속하기"
   },
   Task_137649_Desc = {
     Text = "이번 시즌에 카드 150장 사용하기"
@@ -8857,52 +8785,52 @@ local Text_Task = readonly({
     Text = "이번 시즌에 카드 150장 사용하기"
   },
   Task_138583_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_138584_Desc = {
-    Text = "「금기 시련」에서 임의의 시즌 임무 완료"
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
   },
   Task_138585_Desc = {
-    Text = "누적 카드 300장 사용"
+    Text = "카드 300장 누적 사용하기"
   },
   Task_138586_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조우 사용 3회"
   },
   Task_138587_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_138588_Desc = {
     Text = "누적 로그인 1일"
   },
   Task_138589_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_138590_Desc = {
-    Text = "파견 15회 완료"
+    Text = "파견 15회 완료하기"
   },
   Task_138591_Desc = {
-    Text = "누적 카드 300장 사용"
+    Text = "카드 300장 누적 사용하기"
   },
   Task_138592_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조우 사용 3회"
   },
   Task_138593_Desc = {
-    Text = "「정수 활성 이온」 1000 달성"
+    Text = "「정수 활성 이온」 1000 달성하기"
   },
   Task_138594_Desc = {
-    Text = "「정수 활성 이온」 1000 달성"
+    Text = "「정수 활성 이온」 1000 달성하기"
   },
   Task_138595_Desc = {
     Text = "누적 로그인 1일"
   },
   Task_138596_Desc = {
-    Text = "「금기 시련」에서 임의의 시즌 임무 완료"
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
   },
   Task_138597_Desc = {
-    Text = "파견 15회 완료"
+    Text = "파견 15회 완료하기"
   },
   Task_138598_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_138762_Desc = {
     Text = "「운명을 초월한 비가」를 받은 후, 「배신의 망」 네프레아를 처치하라."
@@ -8917,10 +8845,10 @@ local Text_Task = readonly({
     Text = "모든 작업을 완료하였습니다"
   },
   Task_139121_Desc = {
-    Text = "1000회 깨어남하기"
+    Text = "1000회 각성하기"
   },
   Task_139123_Desc = {
-    Text = "250회 깨어남하기"
+    Text = "250회 각성하기"
   },
   Task_139124_Desc = {
     Text = "1일 로그인"
@@ -8929,10 +8857,10 @@ local Text_Task = readonly({
     Text = "「조사 작전 작전-망각편-제4장」 일반 모드 완료"
   },
   Task_139126_Desc = {
-    Text = "500회 깨어남하기"
+    Text = "500회 각성하기"
   },
   Task_139127_Desc = {
-    Text = "100회 깨어남하기"
+    Text = "100회 각성하기"
   },
   Task_139600_Desc = {
     Text = "누적 체포 1000000회"
@@ -9073,13 +9001,13 @@ local Text_Task = readonly({
     Text = "누적 로그인 1일"
   },
   Task_140466_Desc = {
-    Text = "「정수 활성 이온」 1000 달성"
+    Text = "「정수 활성 이온」 1000 달성하기"
   },
   Task_140467_Desc = {
     Text = "모든 작업을 완료하였습니다"
   },
   Task_140468_Desc = {
-    Text = "「금기 시련」에서 임의의 시즌 임무 완료"
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
   },
   Task_141311_Desc = {
     Text = "의식 잠수 「영원한 에포얀스」 클리어"
@@ -9088,7 +9016,7 @@ local Text_Task = readonly({
     Text = "폰토스 동조율 10레벨 달성"
   },
   Task_141313_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「고지 순렵」에서 1회 승리"
+    Text = "초차원 영역 각성체를 사용하여 「고지 순렵」에서 1회 승리"
   },
   Task_141314_Desc = {
     Text = "「숲의 법전」 광기 난이도 클리어"
@@ -9112,16 +9040,16 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_141321_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「고지 순렵」에서 2회 승리"
+    Text = "혈육 영역 각성체를 사용하여 「고지 순렵」에서 2회 승리"
   },
   Task_141322_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「고지 순렵」에서 2회 승리"
+    Text = "혼돈 영역 각성체를 사용하여 「고지 순렵」에서 2회 승리"
   },
   Task_141323_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「고지 순렵」에서 1회 승리"
+    Text = "심해 영역 각성체를 사용하여 「고지 순렵」에서 1회 승리"
   },
   Task_141324_Desc = {
-    Text = "고지 순렵·영역"
+    Text = "고옥 사냥·영역"
   },
   Task_141325_Desc = {
     Text = "「호루라기 소리」 광기 난이도 클리어"
@@ -9136,7 +9064,7 @@ local Text_Task = readonly({
     Text = "「숲의 법전」 임의 난이도 클리어"
   },
   Task_141329_Desc = {
-    Text = "고지 순렵·광기"
+    Text = "고옥 사냥·광기"
   },
   Task_141330_Desc = {
     Text = "「이원론」 광기 난이도 클리어"
@@ -9160,13 +9088,13 @@ local Text_Task = readonly({
     Text = "「고지 순렵·클리어」 모든 업적 완료"
   },
   Task_141338_Desc = {
-    Text = "폰토스 획득 시 기령 6"
+    Text = "폰토스 획득 시 계령 6"
   },
   Task_141338_Name = {
-    Text = "폰토스 획득 시 기령 6"
+    Text = "폰토스 획득 시 계령 6"
   },
   Task_141338_UnlockCondDesc = {
-    Text = "활동@깨어남체 폰토스 기령 예물 패키지 2 활동"
+    Text = "이벤트@각성체 폰토스 계령 패키지 2 이벤트"
   },
   Task_141339_Desc = {
     Text = "「늑연골」 임의 난이도 클리어"
@@ -9175,10 +9103,10 @@ local Text_Task = readonly({
     Text = "「이원론」 임의 난이도 클리어"
   },
   Task_141341_Desc = {
-    Text = "고지 순렵·클리어"
+    Text = "고옥 사냥·클리어"
   },
   Task_141342_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「고지 순렵」에서 2회 승리"
+    Text = "심해 영역 각성체를 사용하여 「고지 순렵」에서 2회 승리"
   },
   Task_141343_Desc = {
     Text = "「호루라기 소리」 임의 난이도 클리어"
@@ -9187,10 +9115,10 @@ local Text_Task = readonly({
     Text = "「고백」 임의 난이도 클리어"
   },
   Task_141345_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「고지 순렵」에서 2회 승리"
+    Text = "초차원 영역 각성체를 사용하여 「고지 순렵」에서 2회 승리"
   },
   Task_141346_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「고지 순렵」에서 1회 승리"
+    Text = "혼돈 영역 각성체를 사용하여 「고지 순렵」에서 1회 승리"
   },
   Task_141347_Desc = {
     Text = "「추격 게임」 광기 난이도 클리어"
@@ -9199,19 +9127,19 @@ local Text_Task = readonly({
     Text = "「호루라기 소리」 임의 난이도 클리어"
   },
   Task_141349_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「고지 순렵」에서 1회 승리"
+    Text = "혈육 영역 각성체를 사용하여 「고지 순렵」에서 1회 승리"
   },
   Task_141350_Desc = {
-    Text = "폰토스 인격 심화 12 달성"
+    Text = "폰토스 인격 심화 12 달성하기"
   },
   Task_141351_Desc = {
-    Text = "폰토스 획득 시 기령 2"
+    Text = "폰토스 획득 시 계령 2"
   },
   Task_141351_Name = {
-    Text = "폰토스 획득 시 기령 2"
+    Text = "폰토스 획득 시 계령 2"
   },
   Task_141351_UnlockCondDesc = {
-    Text = "활동@깨어남체 폰토스 기령 예물 패키지 2 활동"
+    Text = "이벤트@각성체 폰토스 계령 패키지 2 이벤트"
   },
   Task_141352_Desc = {
     Text = "「추격 게임」 임의 난이도 클리어"
@@ -9220,16 +9148,16 @@ local Text_Task = readonly({
     Text = "「늑연골」 광기 난이도 클리어"
   },
   Task_141511_Desc = {
-    Text = "누적 카드 300장 사용"
+    Text = "카드 300장 누적 사용하기"
   },
   Task_141512_Desc = {
-    Text = "「금기 시련」에서 임의의 시즌 임무 완료"
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
   },
   Task_141513_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조력 각성체 3회 사용하기"
   },
   Task_141514_Desc = {
-    Text = "파견 15회 완료"
+    Text = "파견 15회 완료하기"
   },
   Task_141515_Desc = {
     Text = "누적 로그인 1일"
@@ -9238,34 +9166,34 @@ local Text_Task = readonly({
     Text = "누적 로그인 1일"
   },
   Task_141517_Desc = {
-    Text = "깨어남 30회"
+    Text = "30회 각성하기"
   },
   Task_141518_Desc = {
-    Text = "「금기 시련」에서 임의의 시즌 임무 완료"
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
   },
   Task_141519_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조력 각성체 3회 사용하기"
   },
   Task_141520_Desc = {
-    Text = "「정수 활성 이온」 1000 달성"
+    Text = "「정수 활성 이온」 1000 달성하기"
   },
   Task_141521_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_141522_Desc = {
-    Text = "누적 카드 300장 사용"
+    Text = "카드 300장 누적 사용하기"
   },
   Task_141523_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_141524_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_141525_Desc = {
-    Text = "「정수 활성 이온」 1000 달성"
+    Text = "「정수 활성 이온」 1000 달성하기"
   },
   Task_141526_Desc = {
-    Text = "파견 15회 완료"
+    Text = "파견 15회 완료하기"
   },
   Task_141799_Desc = {
     Text = "심해 영역 각성체를 사용하여 「우모파티의 보물」에서 2회 승리하기"
@@ -9370,13 +9298,13 @@ local Text_Task = readonly({
     Text = "「사용자 센터-정보 완성」에서 전화 번호 또는 이메일을 연동하기"
   },
   Task_143320_Desc = {
-    Text = "의식 잠수 「영원한 에포얀스」 어려움 난이도 완료"
+    Text = "의식 잠수 「영원한 에뷔노스」 어려움 난이도 완료"
   },
   Task_143320_Name = {
     Text = "시원한 여름 밤·어려움"
   },
   Task_143321_Desc = {
-    Text = "의식 잠수 「영원한 에포얀스」 완료"
+    Text = "의식 잠수 「영원한 에뷔노스」 완료"
   },
   Task_143321_Name = {
     Text = "시원한 여름 밤"
@@ -9400,157 +9328,130 @@ local Text_Task = readonly({
     Text = "에포양스에 남다"
   },
   Task_144311_Desc = {
-    Text = "강화 각성체 1/2/3/4명을 출전시킬 때, 250 / 500 750 / 1000점 획득. (현재 출전: {s1})"
+    Text = "강화 각성체 1/2/3/4명 출전 시 250 / 500 750 / 1000점 획득. (현재 출전: {s1})"
   },
   Task_144311_Name = {
-    Text = "심연 호출<size=20><color=#747474>강화 깨어남체 1/2/3/4명으로 출전 시, 250 / 500 / 750 / 1000점 획득 </color></size>"
+    Text = "심연의 부름<size=20><color=#747474>강화 각성체 1/2/3/4명 출전 시 250 / 500 / 750 / 1000점 획득</color></size>"
   },
   Task_144312_Desc = {
     Text = "의식 잠수 「임시 텍스트」를 클리어하세요"
   },
   Task_144313_Desc = {
-    Text = "뒤바뀐 새 삶·클리어"
+    Text = "성배를 찾는 여정·클리어"
   },
   Task_144314_Desc = {
-    Text = "「뇌 손상」 광기 난이도 클리어"
-  },
-  Task_144315_Desc = {
-    Text = "심해 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 1회 승리"
+    Text = "「임시 텍스트」 광란 난이도 통과"
   },
   Task_144316_Desc = {
-    Text = "「마지막 한 잔」 광기 난이도 클리어"
+    Text = "「임시 텍스트」 광란 난이도 통과"
   },
   Task_144317_Desc = {
-    Text = "「마지막 한 잔」 임의 난이도 클리어"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144318_Desc = {
-    Text = "뒤바뀐 새 삶·계역"
+    Text = "성배를 찾는 여정·영역"
   },
   Task_144319_Desc = {
-    Text = "「병원」 아무 난이도 클리어"
-  },
-  Task_144320_Desc = {
-    Text = "심해 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 2회 승리"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144321_Desc = {
-    Text = "「식탁」 임의 난이도 클리어"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144322_Desc = {
-    Text = "「식탁」 광기 난이도 클리어"
+    Text = "「임시 텍스트」 광란 난이도 통과"
   },
   Task_144323_Desc = {
-    Text = "「집」 아무 난이도 클리어"
-  },
-  Task_144324_Desc = {
-    Text = "초차원 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 1회 승리"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144325_Desc = {
-    Text = "「우물」 임의 난이도 클리어"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144326_Desc = {
-    Text = "「집」 아무 난이도 클리어"
-  },
-  Task_144327_Desc = {
-    Text = "혼돈 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 2회 승리"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144328_Desc = {
-    Text = "「병원」 아무 난이도 클리어"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144329_Desc = {
-    Text = "「우물」 임의 난이도 클리어"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144330_Desc = {
-    Text = "「학교」 임의 난이도 클리어"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144331_Desc = {
-    Text = "「뇌 손상」 임의 난이도 클리어"
-  },
-  Task_144332_Desc = {
-    Text = "「뒤집힌 새 생명·클리어」 모든 업적 완료"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144333_Desc = {
-    Text = "「식탁」 임의 난이도 클리어"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144334_Desc = {
-    Text = "「학교」 광기 난이도 클리어"
+    Text = "「임시 텍스트」 광란 난이도 통과"
   },
   Task_144335_Desc = {
-    Text = "「집」 광기 난이도 클리어"
-  },
-  Task_144336_Desc = {
-    Text = "혈육 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 1회 승리"
+    Text = "「임시 텍스트」 광란 난이도 통과"
   },
   Task_144337_Desc = {
-    Text = "「뇌 손상」 임의 난이도 클리어"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144338_Desc = {
-    Text = "「학교」 임의 난이도 클리어"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144339_Desc = {
-    Text = "「마지막 한 잔」 임의 난이도 클리어"
-  },
-  Task_144340_Desc = {
-    Text = "혈육 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 2회 승리"
-  },
-  Task_144341_Desc = {
-    Text = "혼돈 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 1회 승리"
-  },
-  Task_144342_Desc = {
-    Text = "초차원 계역 깨어남체를 사용하여 「뒤집힌 새 생명」에서 2회 승리"
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_144343_Desc = {
-    Text = "뒤바뀐 새 삶·광기"
+    Text = "성배를 찾는 여정·광기"
   },
   Task_144344_Desc = {
-    Text = "「우물」 광기 난이도 클리어"
+    Text = "「임시 텍스트」 광란 난이도 통과"
   },
   Task_144345_Desc = {
-    Text = "「병원」 광기 난이도 클리어"
+    Text = "「임시 텍스트」 광란 난이도 통과"
   },
   Task_144360_Desc = {
-    Text = "누적 카드 300장 사용"
+    Text = "카드 300장 누적 사용하기"
   },
   Task_144361_Desc = {
-    Text = "「금기 시련」에서 임의의 시즌 임무 완료"
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
   },
   Task_144362_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_144363_Desc = {
-    Text = "파견 15회 완료"
+    Text = "파견 15회 완료하기"
   },
   Task_144364_Desc = {
-    Text = "「정수 활성 이온」 1000 달성"
+    Text = "「정수 활성 이온」 1000 달성하기"
   },
   Task_144365_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_144366_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_144367_Desc = {
     Text = "누적 로그인 1일"
   },
   Task_144368_Desc = {
-    Text = "「금기 시련」에서 임의의 시즌 임무 완료"
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
   },
   Task_144369_Desc = {
-    Text = "파견 15회 완료"
+    Text = "파견 15회 완료하기"
   },
   Task_144370_Desc = {
-    Text = "누적 카드 300장 사용"
+    Text = "카드 300장 누적 사용하기"
   },
   Task_144371_Desc = {
-    Text = "「정수 활성 이온」 1000 달성"
+    Text = "「정수 활성 이온」 1000 달성하기"
   },
   Task_144372_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_144373_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조우 사용 3회"
   },
   Task_144374_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조우 사용 3회"
   },
   Task_144375_Desc = {
     Text = "누적 로그인 1일"
@@ -9559,7 +9460,7 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_145389_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「살육의 각축」에서 2회 승리"
+    Text = "심해 영역 각성체를 사용하여 「살육의 각축」에서 2회 승리"
   },
   Task_145390_Desc = {
     Text = "「근헌」 임의 난이도 클리어"
@@ -9574,7 +9475,7 @@ local Text_Task = readonly({
     Text = "「권욕의 왕관」 임의 난이도 클리어"
   },
   Task_145395_Desc = {
-    Text = "의식 잠항 「별하늘 고래의 침몰」 클리어"
+    Text = "의식 잠수 「별하늘 고래의 침몰」 클리어"
   },
   Task_145396_Desc = {
     Text = "침식·로탄 획득 시 계령 6"
@@ -9583,7 +9484,7 @@ local Text_Task = readonly({
     Text = "침식·로탄 획득 시 계령 6"
   },
   Task_145396_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 침식·로탄 계령 예물 패키지 2 이벤트"
+    Text = "이벤트@각성체 침식·로탄 계령 예물 패키지 2 이벤트"
   },
   Task_145397_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -9607,10 +9508,10 @@ local Text_Task = readonly({
     Text = "「갇혀진 짐승」 광기 난이도 클리어"
   },
   Task_145404_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「살육의 각축」에서 1회 승리"
+    Text = "초차원 영역 각성체를 사용하여 「살육의 각축」에서 1회 승리"
   },
   Task_145405_Desc = {
-    Text = "혼돈 계역의 깨어남체를 사용하여 「살육의 각축」에서 2회 승리"
+    Text = "혼돈 계역의 각성체를 사용하여 「살육의 각축」에서 2회 승리"
   },
   Task_145406_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -9625,10 +9526,10 @@ local Text_Task = readonly({
     Text = "「살육의 각축·클리어」 모든 업적 완료"
   },
   Task_145411_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「살육의 각축」에서 1회 승리"
+    Text = "혈육 영역 각성체를 사용하여 「살육의 각축」에서 1회 승리"
   },
   Task_145412_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「살육의 각축」에서 2회 승리"
+    Text = "혈육 영역 각성체를 사용하여 「살육의 각축」에서 2회 승리"
   },
   Task_145413_Desc = {
     Text = "「근헌」 임의 난이도 클리어"
@@ -9640,13 +9541,13 @@ local Text_Task = readonly({
     Text = "침식·로탄 획득 시 계령 2"
   },
   Task_145414_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 침식·로탄 계령 예물 패키지 2 이벤트"
+    Text = "이벤트@각성체 침식·로탄 계령 예물 패키지 2 이벤트"
   },
   Task_145415_Desc = {
-    Text = "혼돈 계역의 깨어남체를 사용하여 「살육의 각축」에서 1회 승리"
+    Text = "혼돈 계역의 각성체를 사용하여 「살육의 각축」에서 1회 승리"
   },
   Task_145416_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「살육의 각축」에서 2회 승리"
+    Text = "초차원 영역 각성체를 사용하여 「살육의 각축」에서 2회 승리"
   },
   Task_145417_Desc = {
     Text = "「근헌」 광기 난이도 클리어"
@@ -9664,25 +9565,22 @@ local Text_Task = readonly({
     Text = "「권욕의 왕관」 광기 난이도 클리어"
   },
   Task_145423_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「살육의 각축」에서 1회 승리"
+    Text = "심해 영역 각성체를 사용하여 「살육의 각축」에서 1회 승리"
   },
   Task_145424_Desc = {
     Text = "「아무도 없는 거울」 임의 난이도 클리어"
   },
   Task_145425_Desc = {
-    Text = "침식·로탄 인격 심화 12 달성"
+    Text = "침식·로탄 인격 심화 12 달성하기"
   },
   Task_145426_Desc = {
     Text = "「살육의 전당」 임의 난이도 클리어"
   },
   Task_145479_Desc = {
-    Text = "의식 잠항 「별하늘 고래의 침몰」 완료"
+    Text = "의식 잠수 「별하늘 고래의 침몰」 완료"
   },
   Task_145479_Name = {
     Text = "나는 폭풍이다"
-  },
-  Task_145576_Desc = {
-    Text = "임시 텍스트·기간 한정 전용"
   },
   Task_145578_Desc = {
     Text = "만원의 의지·기간 한정 전용"
@@ -9697,28 +9595,28 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_146545_Desc = {
-    Text = "별의 시대 6장 6-9 클리어"
+    Text = "조사 작전 제2부 6-9 완료"
   },
   Task_146546_Desc = {
-    Text = "별의 시대 6장 「산의 연회」 어려움 난이도 클리어"
+    Text = "조사 작전 제2부 제6장 「산의 연회」를 어려움 난이도로 완료해야 합니다"
   },
   Task_146547_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_146548_Desc = {
-    Text = "별의 시대 6장 「산의 연회」 어려움 난이도 클리어"
+    Text = "조사 작전 제2부 제6장 「산의 연회」를 어려움 난이도로 완료해야 합니다"
   },
   Task_146549_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_146550_Desc = {
-    Text = "별의 시대 6장 6-9 클리어"
+    Text = "조사 작전 제2부 6-9 완료"
   },
   Task_146552_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_146553_Desc = {
-    Text = "별의 시대 6장 「산의 연회」 클리어"
+    Text = "조사 작전 제2부 제6장 「산의 연회」를 완료해야 합니다"
   },
   Task_146554_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -9727,10 +9625,10 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_146556_Desc = {
-    Text = "별의 시대 6장 6-5 어려움 난이도 클리어"
+    Text = "조사 작전 제2부 제6장 어려움 난이도 앞 5개 스테이지 완료"
   },
   Task_146557_Desc = {
-    Text = "별의 시대 6장 6-5 어려움 난이도 클리어"
+    Text = "조사 작전 제2부 제6장 어려움 난이도 앞 5개 스테이지 완료"
   },
   Task_146558_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -9739,151 +9637,31 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_146560_Desc = {
-    Text = "별의 시대 6장 「산의 연회」 클리어"
-  },
-  Task_146801_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「임시 텍스트」에서 1회 승리"
-  },
-  Task_146802_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146803_Desc = {
-    Text = "「임시 텍스트」 광란 난이도 통과"
-  },
-  Task_146804_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146805_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「임시 텍스트」에서 2회 승리"
-  },
-  Task_146806_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146807_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146808_Desc = {
-    Text = "의식 잠항 「오일담」 클리어"
-  },
-  Task_146809_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146810_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「임시 텍스트」에서 2회 승리"
-  },
-  Task_146811_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146812_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146813_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146814_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146815_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「임시 텍스트」에서 1회 승리"
-  },
-  Task_146816_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「임시 텍스트」에서 1회 승리"
-  },
-  Task_146817_Desc = {
-    Text = "임시 텍스트·클리어"
-  },
-  Task_146818_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146819_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146820_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146821_Desc = {
-    Text = "「임시 텍스트」 광란 난이도 통과"
-  },
-  Task_146822_Desc = {
-    Text = "「임시 텍스트」 광란 난이도 통과"
-  },
-  Task_146823_Desc = {
-    Text = "임시 텍스트·경계역"
-  },
-  Task_146824_Desc = {
-    Text = "「임시 텍스트」 광란 난이도 통과"
-  },
-  Task_146825_Desc = {
-    Text = "「임시 텍스트」 광란 난이도 통과"
-  },
-  Task_146826_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146827_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146828_Desc = {
-    Text = "「임시 텍스트」 광란 난이도 통과"
-  },
-  Task_146829_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「임시 텍스트」에서 2회 승리"
-  },
-  Task_146830_Desc = {
-    Text = "「임시 텍스트」 광란 난이도 통과"
-  },
-  Task_146831_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「임시 텍스트」에서 2회 승리"
-  },
-  Task_146832_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146833_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「임시 텍스트」에서 1회 승리"
-  },
-  Task_146834_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146835_Desc = {
-    Text = "임시 텍스트·광기"
-  },
-  Task_146836_Desc = {
-    Text = "모든 성과 「임시 텍스트·통과」를 완료하십시오"
-  },
-  Task_146837_Desc = {
-    Text = "「임시 텍스트」 광란 난이도 통과"
-  },
-  Task_146838_Desc = {
-    Text = "「임시 텍스트」 광란 난이도 통과"
-  },
-  Task_146839_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
-  },
-  Task_146840_Desc = {
-    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+    Text = "조사 작전 제2부 제6장 「산의 연회」를 완료해야 합니다"
   },
   Task_147442_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「임시 텍스트」에서 2회 승리"
+    Text = "혈육 영역 각성체를 사용하여 「임시 텍스트」에서 2회 승리"
   },
   Task_147443_Desc = {
     Text = "저무는 별·틴커트 동조율 10레벨 달성하기"
   },
   Task_147444_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「임시 텍스트」에서 1회 승리"
+    Text = "심해 영역 각성체를 사용하여 「임시 텍스트」에서 1회 승리"
   },
   Task_147450_Desc = {
     Text = "의식 잠수 「임시 텍스트」를 클리어하세요"
   },
   Task_147451_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「임시 텍스트」에서 1회 승리"
+    Text = "초차원 영역 각성체를 사용하여 「임시 텍스트」에서 1회 승리"
   },
   Task_147452_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「임시 텍스트」에서 1회 승리"
+    Text = "혼돈 영역 각성체를 사용하여 「임시 텍스트」에서 1회 승리"
   },
   Task_147453_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「임시 텍스트」에서 2회 승리"
+    Text = "심해 영역 각성체를 사용하여 「임시 텍스트」에서 2회 승리"
   },
   Task_147454_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「임시 텍스트」에서 1회 승리"
+    Text = "혈육 영역 각성체를 사용하여 「임시 텍스트」에서 1회 승리"
   },
   Task_147456_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -9899,12 +9677,6 @@ local Text_Task = readonly({
   },
   Task_147461_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_147464_Desc = {
-    Text = "의식 잠수 완료 「임시 텍스트」"
-  },
-  Task_147464_Name = {
-    Text = "임시 텍스트"
   },
   Task_147465_Desc = {
     Text = "저무는 별·틴커트 획득 시 계령 6"
@@ -9922,7 +9694,7 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_147474_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「임시 텍스트」에서 2회 승리"
+    Text = "혼돈 영역 각성체를 사용하여 「임시 텍스트」에서 2회 승리"
   },
   Task_147475_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -9930,14 +9702,8 @@ local Text_Task = readonly({
   Task_147476_Desc = {
     Text = "모든 성과 「임시 텍스트·통과」를 완료하십시오"
   },
-  Task_147478_Desc = {
-    Text = "의식 잠항 「임시 텍스트」 어려움 난이도 완료하기"
-  },
-  Task_147478_Name = {
-    Text = "임시 텍스트·어려움"
-  },
   Task_147483_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「임시 텍스트」에서 2회 승리"
+    Text = "초차원 영역 각성체를 사용하여 「임시 텍스트」에서 2회 승리"
   },
   Task_147552_Desc = {
     Text = "클리어 「임시 텍스트」 어떤 난이도든"
@@ -9991,7 +9757,7 @@ local Text_Task = readonly({
     Text = "「임시 텍스트」 광란 난이도 통과"
   },
   Task_147569_Desc = {
-    Text = "임시 텍스트·경계역"
+    Text = "임시 텍스트·영역"
   },
   Task_147570_Desc = {
     Text = "클리어 「임시 텍스트」 어떤 난이도든"
@@ -10012,63 +9778,33 @@ local Text_Task = readonly({
     Text = "클리어 「임시 텍스트」 어떤 난이도든"
   },
   Task_147676_Desc = {
-    Text = "플레이어 레벨 2 달성"
+    Text = "수호자가 처음으로 업그레이드하기"
   },
   Task_147676_Name = {
-    Text = "(포장 대기)"
+    Text = "첫 번째 수업"
   },
   Task_147677_Desc = {
-    Text = "10레벨 각성체 1명 보유"
+    Text = "각성체 첫 업그레이드"
   },
   Task_147677_Name = {
-    Text = "(포장 대기)"
+    Text = "창조의 시작"
   },
   Task_147678_Desc = {
     Text = "조사 사건 「입학일」 완료"
   },
-  Task_147678_Name = {
-    Text = "(포장 대기)"
-  },
+  Task_147678_Name = {Text = "긴 전야"},
   Task_147679_Desc = {
-    Text = "각성체 5명 보유"
+    Text = "첫 각성 완료"
   },
   Task_147679_Name = {
-    Text = "(포장 대기)"
+    Text = "저편에서 온 자"
   },
-  Task_147894_Desc = {
-    Text = "임시 텍스트"
-  },
-  Task_147894_Name = {Text = "목표"},
   Task_147895_Desc = {
     Text = "조사 사건 「산의 연회」 어려움 난이도 완료하기"
   },
   Task_147895_Name = {
     Text = "해발 8840m의 안식·어려움"
   },
-  Task_147896_Desc = {
-    Text = "임시 텍스트"
-  },
-  Task_147896_Name = {Text = "목표"},
-  Task_147897_Desc = {
-    Text = "임시 텍스트"
-  },
-  Task_147897_Name = {Text = "목표"},
-  Task_147898_Desc = {
-    Text = "임시 텍스트"
-  },
-  Task_147898_Name = {Text = "목표"},
-  Task_147899_Desc = {
-    Text = "임시 텍스트"
-  },
-  Task_147899_Name = {Text = "목표"},
-  Task_147900_Desc = {
-    Text = "임시 텍스트"
-  },
-  Task_147900_Name = {Text = "목표"},
-  Task_147901_Desc = {
-    Text = "임시 텍스트"
-  },
-  Task_147901_Name = {Text = "목표"},
   Task_147902_Desc = {
     Text = "조사 사건 「@1@2」에서 공명 9번"
   },
@@ -10078,14 +9814,6 @@ local Text_Task = readonly({
   Task_147902_Name2 = {
     Text = "정직한 자의 7번의 예배Ⅳ"
   },
-  Task_147903_Desc = {
-    Text = "임시 텍스트"
-  },
-  Task_147903_Name = {Text = "목표"},
-  Task_147904_Desc = {
-    Text = "임시 텍스트"
-  },
-  Task_147904_Name = {Text = "목표"},
   Task_147905_Desc = {
     Text = "조사 이벤트 「@1@2」에서 공명 3회"
   },
@@ -10122,130 +9850,872 @@ local Text_Task = readonly({
   Task_147908_Name2 = {
     Text = "해발 8840m의 안식"
   },
-  Task_147909_Desc = {
-    Text = "임시 텍스트"
-  },
-  Task_147909_Name = {Text = "목표"},
-  Task_147910_Desc = {
-    Text = "임시 텍스트"
-  },
-  Task_147910_Name = {Text = "목표"},
   Task_148121_Desc = {
-    Text = "파견 15회 완료"
+    Text = "파견 15회 완료하기"
   },
   Task_148122_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_148123_Desc = {
     Text = "누적 로그인 1일"
   },
   Task_148124_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_148125_Desc = {
     Text = "누적 로그인 1일"
   },
   Task_148126_Desc = {
-    Text = "「금기 시련」에서 임의의 시즌 임무 완료"
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
   },
   Task_148127_Desc = {
-    Text = "「금기 시련」에서 임의의 시즌 임무 완료"
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
   },
   Task_148128_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_148129_Desc = {
-    Text = "깨어남 30회"
+    Text = "각성 30회"
   },
   Task_148130_Desc = {
-    Text = "파견 15회 완료"
+    Text = "파견 15회 완료하기"
   },
   Task_148131_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조우 사용 3회"
   },
   Task_148132_Desc = {
-    Text = "「정수 활성 이온」 1000 달성"
+    Text = "「정수 활성 이온」 1000 달성하기"
   },
   Task_148133_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조우 사용 3회"
   },
   Task_148134_Desc = {
-    Text = "누적 카드 300장 사용"
+    Text = "카드 300장 누적 사용하기"
   },
   Task_148135_Desc = {
-    Text = "「정수 활성 이온」 1000 달성"
+    Text = "「정수 활성 이온」 1000 달성하기"
   },
   Task_148136_Desc = {
-    Text = "누적 카드 300장 사용"
+    Text = "카드 300장 누적 사용하기"
   },
-  Task_148489_Desc = {
-    Text = "의식 잠항 「오일담」 완료하기"
+  Task_148901_Desc = {
+    Text = "초차원 영역 각성체를 사용해 「성배를 찾는 여정」에서 1회 승리하기"
   },
-  Task_148489_Name = {
-    Text = "고향 잃은 자의 개선"
+  Task_148903_Desc = {
+    Text = "「빛 속으로」 광란 난이도 클리어하기"
   },
-  Task_148490_Desc = {
-    Text = "의식 잠항 「오일담」 어려움 난이도 완료하기"
+  Task_148904_Desc = {
+    Text = "「형체 없는 기사」 임의 난이도 클리어하기"
   },
-  Task_148490_Name = {
-    Text = "고향 잃은 자의 개선·어려움"
+  Task_148905_Desc = {
+    Text = "「황야의 끝」 임의 난이도 클리어하기"
   },
-  Task_149335_Desc = {Text = "용 처치"},
-  Task_149335_Name = {Text = "목표"},
+  Task_148906_Desc = {
+    Text = "혈육 영역 각성체를 사용해 「성배를 찾는 여정」에서 1회 승리하기"
+  },
+  Task_148907_Desc = {
+    Text = "「지키지 못한 약속」 광란 난이도 클리어하기"
+  },
+  Task_148908_Desc = {
+    Text = "「형체 없는 기사」 광란 난이도 클리어하기"
+  },
+  Task_148909_Desc = {
+    Text = "「요마 그림자의 유혹」임의 난이도 클리어하기"
+  },
+  Task_148910_Desc = {
+    Text = "「황야의 끝」 광란 난이도 클리어하기"
+  },
+  Task_148911_Desc = {
+    Text = "「전쟁이 남긴 유골」임의 난이도 클리어하기"
+  },
+  Task_148912_Desc = {
+    Text = "「위험한 자리」 임의 난이도 클리어하기"
+  },
+  Task_148913_Desc = {
+    Text = "「전쟁이 남긴 유골」 광란 난이도 클리어하기"
+  },
+  Task_148914_UnlockCondDesc = {
+    Text = "먼저 이전 패키지를 수령해 주세요."
+  },
+  Task_148915_Desc = {
+    Text = "「어둠의 탑」 광란 난이도 클리어하기"
+  },
+  Task_148916_Desc = {
+    Text = "서약·오지에 동조율 10레벨 달성"
+  },
+  Task_148917_Desc = {
+    Text = "「어둠의 탑」 임의 난이도 클리어하기"
+  },
+  Task_148918_Desc = {
+    Text = "「원한을 향한 순례」 광란 난이도 클리어하기"
+  },
+  Task_148919_Desc = {
+    Text = "심해 영역 각성체를 사용해 「성배를 찾는 여정」에서 2회 승리하기"
+  },
+  Task_148920_Desc = {
+    Text = "「원한을 향한 순례」 임의 난이도 클리어하기"
+  },
+  Task_148921_Desc = {
+    Text = "「황야의 끝」 임의 난이도 클리어하기"
+  },
+  Task_148922_Desc = {
+    Text = "「지키지 못한 약속」 임의 난이도 클리어하기"
+  },
+  Task_148923_Desc = {
+    Text = "성배를 찾는 여정·광기"
+  },
+  Task_148924_Desc = {
+    Text = "서약·오지에 획득 시 계령 2"
+  },
+  Task_148924_Name = {
+    Text = "서약·오지에 획득 시 계령 2"
+  },
+  Task_148924_UnlockCondDesc = {
+    Text = "이벤트@각성체 서약·오지에 계령 패키지 2 이벤트"
+  },
+  Task_148926_Desc = {
+    Text = "「요마 그림자의 유혹」 임의 난이도 클리어하기"
+  },
+  Task_148927_Desc = {
+    Text = "「성배를 찾는 여정·클리어」 모든 업적 완료"
+  },
+  Task_148928_Desc = {
+    Text = "성배를 찾는 여정·클리어"
+  },
+  Task_148929_Desc = {
+    Text = "「전쟁이 남긴 유골」 임의 난이도 클리어하기"
+  },
+  Task_148930_Desc = {
+    Text = "초차원 영역 각성체를 사용해 「성배를 찾는 여정」에서 2회 승리하기"
+  },
+  Task_148931_Desc = {
+    Text = "「위험한 자리」 광란 난이도 클리어하기"
+  },
+  Task_148933_Desc = {
+    Text = "심해 영역 각성체를 사용해 「성배를 찾는 여정」에서 1회 승리하기"
+  },
+  Task_148934_Desc = {
+    Text = "「빛 속으로」 임의 난이도 클리어하기"
+  },
+  Task_148935_Desc = {
+    Text = "「지키지 못한 약속」 임의 난이도 클리어하기"
+  },
+  Task_148936_Desc = {
+    Text = "「빛 속으로」 임의 난이도 클리어하기"
+  },
+  Task_148937_Desc = {
+    Text = "「위험한 자리」 임의 난이도 클리어하기"
+  },
+  Task_148938_Desc = {
+    Text = "혼돈 영역 각성체를 사용해 「성배를 찾는 여정」에서 1회 승리하기"
+  },
+  Task_148939_Desc = {
+    Text = "혈육 영역 각성체를 사용해 「성배를 찾는 여정」에서 2회 승리하기"
+  },
+  Task_148940_UnlockCondDesc = {
+    Text = "먼저 이전 패키지를 수령해 주세요."
+  },
+  Task_148941_Desc = {
+    Text = "「요마 그림자의 유혹」 광란 난이도 클리어하기"
+  },
+  Task_148942_Desc = {
+    Text = "의식 잠수 「오일담」 클리어하기"
+  },
+  Task_148943_Desc = {
+    Text = "성배를 찾는 여정·영역"
+  },
+  Task_148944_Desc = {
+    Text = "「어둠의 탑」 임의 난이도 클리어하기"
+  },
+  Task_148945_UnlockCondDesc = {
+    Text = "먼저 이전 패키지를 수령해 주세요."
+  },
+  Task_148946_Desc = {
+    Text = "「원한을 향한 순례」 임의 난이도 클리어하기"
+  },
+  Task_148947_Desc = {
+    Text = "서약·오지에 획득 시 계령 6"
+  },
+  Task_148947_Name = {
+    Text = "서약·오지에 획득 시 계령 6"
+  },
+  Task_148947_UnlockCondDesc = {
+    Text = "이벤트@각성체 서약·오지에 계령 패키지 2 이벤트"
+  },
+  Task_148948_Desc = {
+    Text = "혼돈 영역 각성체를 사용해 「성배를 찾는 여정」에서 2회 승리하기"
+  },
+  Task_148949_UnlockCondDesc = {
+    Text = "먼저 이전 패키지를 수령해 주세요."
+  },
+  Task_148950_Desc = {
+    Text = "「형체 없는 기사」 임의 난이도 클리어하기"
+  },
   Task_149989_Desc = {
     Text = "별의 시대 6장 6-1 클리어하기"
   },
   Task_149990_Desc = {
-    Text = "본원 오지에 인격 심화 12 달성하기"
+    Text = "서약·오지에 인격 심화 12 달성"
+  },
+  Task_150430_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_150430_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_150431_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_150431_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_150432_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_150432_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_150433_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_150433_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_150434_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_150434_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_150435_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_150435_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_150436_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_150436_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_150437_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_150437_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_150438_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_150438_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_150439_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_150439_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_150525_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_150526_Desc = {
+    Text = "클리어 시 HP 60% 이상"
+  },
+  Task_150612_Desc = {
+    Text = "모든 보물이 심각하게 손상된 상태에서, 15 회합 내에 「산의 굼벵이」를 격파하라."
+  },
+  Task_150612_Name = {
+    Text = "칠성연주·숨겨진"
+  },
+  Task_150931_Name = {
+    Text = "서약·오지에 서브 미션 보통 5 재차 클리어"
+  },
+  Task_151264_Desc = {
+    Text = "각성 30회"
+  },
+  Task_151265_Desc = {
+    Text = "누적 로그인 1일"
+  },
+  Task_151266_Desc = {
+    Text = "카드 300장 누적 사용하기"
+  },
+  Task_151267_Desc = {
+    Text = "각성 30회"
+  },
+  Task_151268_Desc = {
+    Text = "조우 사용 3회"
+  },
+  Task_151269_Desc = {
+    Text = "파견 15회 완료하기"
+  },
+  Task_151270_Desc = {
+    Text = "융재금지구역 특훈치 100 달성하기"
+  },
+  Task_151271_Desc = {
+    Text = "융재금지구역 특훈치 100 달성하기"
+  },
+  Task_151272_Desc = {
+    Text = "조우 사용 3회"
+  },
+  Task_151273_Desc = {
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
+  },
+  Task_151274_Desc = {
+    Text = "「정수 활성 이온」 1000 달성하기"
+  },
+  Task_151275_Desc = {
+    Text = "파견 15회 완료하기"
+  },
+  Task_151276_Desc = {
+    Text = "누적 로그인 1일"
+  },
+  Task_151277_Desc = {
+    Text = "「정수 활성 이온」 1000 달성하기"
+  },
+  Task_151278_Desc = {
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
+  },
+  Task_151279_Desc = {
+    Text = "카드 300장 누적 사용하기"
+  },
+  Task_151306_Desc = {
+    Text = "마녀 야간 작전·기간 한정 전용"
+  },
+  Task_151307_Desc = {
+    Text = "마녀 야간 작전Ⅶ"
+  },
+  Task_151308_Desc = {
+    Text = "마녀 야간 작전Ⅱ"
+  },
+  Task_151309_Desc = {
+    Text = "마녀 야간 작전Ⅲ"
+  },
+  Task_151311_Desc = {
+    Text = "마녀 야간 작전Ⅰ"
+  },
+  Task_151313_Desc = {
+    Text = "마녀 야간 작전Ⅵ"
+  },
+  Task_151315_Desc = {
+    Text = "마녀 야간 작전Ⅴ"
+  },
+  Task_151318_Desc = {
+    Text = "마녀 야간 작전Ⅳ"
+  },
+  Task_151321_Desc = {
+    Text = "마녀 야간 작전·무료"
+  },
+  Task_151358_Desc = {
+    Text = "최종전에서 10턴 이내에 승리"
+  },
+  Task_151469_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_151469_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_151470_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_151470_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_151471_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_151471_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_151472_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_151472_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_151473_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_151473_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_151474_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_151474_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_151475_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_151475_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_151476_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_151476_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_151477_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_151477_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_151478_Desc = {
+    Text = "응급 영지체를 사용하지 않고 클리어"
+  },
+  Task_151478_Name = {
+    Text = "완벽한 통과"
+  },
+  Task_151857_Desc = {
+    Text = "「새벽이 찾아오고」 임의 난이도 클리어"
+  },
+  Task_151858_Desc = {
+    Text = "「살육자들」 임의 난이도 클리어"
+  },
+  Task_151859_Desc = {
+    Text = "「암흑 달빛 속 가려진 살인의 밤·클리어」 모든 업적 달성"
+  },
+  Task_151860_Desc = {
+    Text = "「점술」 임의 난이도 클리어"
+  },
+  Task_151861_Desc = {
+    Text = "「호위」 임의 난이도 클리어"
+  },
+  Task_151862_Desc = {
+    Text = "암흑 달빛 속 가려진 살인의 밤·클리어"
+  },
+  Task_151863_Desc = {
+    Text = "「암흑 달빛 속 가려진 살인의 밤」에서 혈육 영역 각성체를 사용해 1회 승리"
+  },
+  Task_151864_Desc = {
+    Text = "비비안 획득 시 계령 6"
+  },
+  Task_151864_Name = {
+    Text = "비비안 획득 시 계령 6"
+  },
+  Task_151864_UnlockCondDesc = {
+    Text = "이벤트@각성체 비비안 계령 패키지 2 이벤트"
+  },
+  Task_151865_Desc = {
+    Text = "「암흑 달빛 속 가려진 살인의 밤」에서 초차원 영역 각성체를 사용해 1회 승리"
+  },
+  Task_151866_Desc = {
+    Text = "「투약」 임의 난이도 클리어"
+  },
+  Task_151867_Desc = {
+    Text = "「점술」 임의 난이도 클리어"
+  },
+  Task_151868_Desc = {
+    Text = "「새벽이 찾아오고」 광기 난이도 클리어"
+  },
+  Task_151869_Desc = {
+    Text = "「호위」 광기 난이도 클리어"
+  },
+  Task_151870_Desc = {
+    Text = "「투약」 광기 난이도 클리어"
+  },
+  Task_151872_Desc = {
+    Text = "「암흑 달빛 속 가려진 살인의 밤」에서 혈육 영역 각성체를 사용해 2회 승리"
+  },
+  Task_151874_Desc = {
+    Text = "암흑 달빛 속 가려진 살인의 밤·영역"
+  },
+  Task_151875_Desc = {
+    Text = "의식 잠항 「공주의 일기」 클리어"
+  },
+  Task_151876_Desc = {
+    Text = "「암흑 달빛 속 가려진 살인의 밤」에서 혼돈 계역의 각성체를 사용하여 1회 승리"
+  },
+  Task_151877_Desc = {
+    Text = "「저격」 임의 난이도 클리어"
+  },
+  Task_151878_Desc = {
+    Text = "「밤이 내리면 눈을 감아야 해」 광기 난이도 클리어"
+  },
+  Task_151879_Desc = {
+    Text = "「저격」 임의 난이도 클리어"
+  },
+  Task_151880_Desc = {
+    Text = "「점술」 광기 난이도 클리어"
+  },
+  Task_151881_Desc = {
+    Text = "비비안 획득 시 계령 2"
+  },
+  Task_151881_Name = {
+    Text = "비비안 획득 시 계령 2"
+  },
+  Task_151881_UnlockCondDesc = {
+    Text = "이벤트@각성체 비비안 계령 패키지 2 이벤트"
+  },
+  Task_151882_Desc = {
+    Text = "「암흑 달빛 속 가려진 살인의 밤」에서 심해 영역 각성체를 사용하여 2회 승리"
+  },
+  Task_151883_UnlockCondDesc = {
+    Text = "먼저 이전 패키지를 수령해 주세요."
+  },
+  Task_151884_UnlockCondDesc = {
+    Text = "먼저 이전 패키지를 수령해 주세요."
+  },
+  Task_151885_Desc = {
+    Text = "「살육자들」 광기 난이도 클리어"
+  },
+  Task_151886_Desc = {
+    Text = "「밤이 내리면 눈을 감아야 해」 임의 난이도 클리어"
+  },
+  Task_151887_Desc = {
+    Text = "「밤이 내리면 눈을 감아야 해」 임의 난이도 클리어"
+  },
+  Task_151889_UnlockCondDesc = {
+    Text = "먼저 이전 패키지를 수령해 주세요."
+  },
+  Task_151890_Desc = {
+    Text = "「호위」 임의 난이도 클리어"
+  },
+  Task_151891_Desc = {
+    Text = "「암흑 달빛 속 가려진 살인의 밤」에서 혼돈 계역의 각성체를 사용하여 2회 승리"
+  },
+  Task_151892_Desc = {
+    Text = "「암흑 달빛 속 가려진 살인의 밤」에서 초차원 영역 각성체를 사용해 2회 승리"
+  },
+  Task_151893_Desc = {
+    Text = "「살육자들」 임의 난이도 클리어"
+  },
+  Task_151894_Desc = {
+    Text = "「새벽이 찾아오고」 임의 난이도 클리어"
+  },
+  Task_151895_Desc = {
+    Text = "「저격」 광기 난이도 클리어"
+  },
+  Task_151896_Desc = {
+    Text = "「암흑 달빛 속 가려진 살인의 밤」에서 심해 영역 각성체를 사용하여 1회 승리"
+  },
+  Task_151897_Desc = {
+    Text = "암흑 달빛 속 가려진 살인의 밤·광기"
+  },
+  Task_151898_Desc = {
+    Text = "「투약」 임의 난이도 클리어"
+  },
+  Task_151899_UnlockCondDesc = {
+    Text = "먼저 이전 패키지를 수령해 주세요."
+  },
+  Task_151900_Desc = {
+    Text = "비비안 동조율 10레벨 달성"
+  },
+  Task_151901_Desc = {
+    Text = "비비안 인격 심화 12 달성"
+  },
+  Task_152047_Desc = {Text = "용 처치"},
+  Task_152047_Name = {Text = "목표"},
+  Task_152048_Desc = {
+    Text = "의식 잠항 「오일담」 완료"
+  },
+  Task_152048_Name = {
+    Text = "방랑자의 승리"
+  },
+  Task_152049_Desc = {
+    Text = "의식 잠항 「오일담」 어려움 난이도 완료"
+  },
+  Task_152049_Name = {
+    Text = "방랑자의 승리·어려움"
+  },
+  Task_152382_Desc = {
+    Text = "임시 텍스트·무료"
+  },
+  Task_152383_Desc = {
+    Text = "임시 텍스트Ⅲ"
+  },
+  Task_152384_Desc = {
+    Text = "임시 텍스트Ⅶ"
+  },
+  Task_152385_Desc = {
+    Text = "임시 텍스트 Ⅱ"
+  },
+  Task_152386_Desc = {
+    Text = "임시 텍스트Ⅰ"
+  },
+  Task_152387_Desc = {
+    Text = "임시 텍스트Ⅴ"
+  },
+  Task_152388_Desc = {
+    Text = "임시 텍스트Ⅵ"
+  },
+  Task_152389_Desc = {
+    Text = "임시 텍스트·기간 한정 전용"
+  },
+  Task_152390_Desc = {
+    Text = "임시 텍스트Ⅳ"
+  },
+  Task_152741_Desc = {
+    Text = "「임시 텍스트」 광란 난이도 통과"
+  },
+  Task_152742_Desc = {
+    Text = "혈육 영역 각성체를 사용하여 「임시 텍스트」에서 1회 승리"
+  },
+  Task_152743_Desc = {
+    Text = "심해 영역 각성체를 사용하여 「임시 텍스트」에서 2회 승리"
+  },
+  Task_152744_Desc = {
+    Text = "혈육 영역 각성체를 사용하여 「임시 텍스트」에서 2회 승리"
+  },
+  Task_152745_Desc = {
+    Text = "초차원 영역 각성체를 사용하여 「임시 텍스트」에서 1회 승리"
+  },
+  Task_152746_Desc = {
+    Text = "혼돈 영역 각성체를 사용하여 「임시 텍스트」에서 2회 승리"
+  },
+  Task_152747_Desc = {
+    Text = "혼돈 영역 각성체를 사용하여 「임시 텍스트」에서 1회 승리"
+  },
+  Task_152748_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_152749_Desc = {
+    Text = "모든 성과 「임시 텍스트·통과」를 완료하십시오"
+  },
+  Task_152750_Desc = {
+    Text = "「임시 텍스트」 광란 난이도 통과"
+  },
+  Task_152751_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_152752_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_152753_Desc = {
+    Text = "초차원 영역 각성체를 사용하여 「임시 텍스트」에서 2회 승리"
+  },
+  Task_152754_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_152755_Desc = {
+    Text = "심해 영역 각성체를 사용하여 「임시 텍스트」에서 1회 승리"
+  },
+  Task_152910_Desc = {
+    Text = "「동창회-커뮤니티」에서 Discord 계정 연동하기"
+  },
+  Task_152954_Desc = {
+    Text = "누적 로그인 1일"
+  },
+  Task_152955_Desc = {
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
+  },
+  Task_152956_Desc = {
+    Text = "「정수 활성 이온」 1000 달성하기"
+  },
+  Task_152957_Desc = {
+    Text = "파견 15회 완료하기"
+  },
+  Task_152958_Desc = {
+    Text = "「금기 시련」 임의 시즌 미션 완료하기"
+  },
+  Task_152959_Desc = {
+    Text = "각성 30회"
+  },
+  Task_152960_Desc = {
+    Text = "융재금지구역 특훈치 100 달성하기"
+  },
+  Task_152961_Desc = {
+    Text = "누적 로그인 1일"
+  },
+  Task_152962_Desc = {
+    Text = "카드 300장 누적 사용하기"
+  },
+  Task_152963_Desc = {
+    Text = "각성 30회"
+  },
+  Task_152964_Desc = {
+    Text = "카드 300장 누적 사용하기"
+  },
+  Task_152965_Desc = {
+    Text = "조우 사용 3회"
+  },
+  Task_152966_Desc = {
+    Text = "「정수 활성 이온」 1000 달성하기"
+  },
+  Task_152967_Desc = {
+    Text = "조우 사용 3회"
+  },
+  Task_152968_Desc = {
+    Text = "융재금지구역 특훈치 100 달성하기"
+  },
+  Task_152969_Desc = {
+    Text = "파견 15회 완료하기"
+  },
+  Task_153844_Desc = {
+    Text = "신왕·툴루 획득 시 계령2"
+  },
+  Task_153844_Name = {
+    Text = "신왕·툴루 획득 시 계령2"
+  },
+  Task_153844_UnlockCondDesc = {
+    Text = "활동@각성체 신왕·툴루 계령 선물 상자2 활동"
+  },
+  Task_153845_UnlockCondDesc = {
+    Text = "먼저 이전 패키지를 수령해 주세요."
+  },
+  Task_153846_UnlockCondDesc = {
+    Text = "먼저 이전 패키지를 수령해 주세요."
+  },
+  Task_153847_Desc = {
+    Text = "「임시 텍스트」 광란 난이도 통과"
+  },
+  Task_153848_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_153849_Desc = {
+    Text = "「임시 텍스트」 광란 난이도 통과"
+  },
+  Task_153850_UnlockCondDesc = {
+    Text = "먼저 이전 패키지를 수령해 주세요."
+  },
+  Task_153851_Desc = {
+    Text = "심해 영역 각성체를 사용하여 「임시 텍스트」에서 2회 승리"
+  },
+  Task_153852_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_153853_Desc = {
+    Text = "혈육 영역 각성체를 사용하여 「임시 텍스트」에서 1회 승리"
+  },
+  Task_153854_Desc = {
+    Text = "혼돈 영역 각성체를 사용하여 「임시 텍스트」에서 2회 승리"
+  },
+  Task_153855_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_153856_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_153857_Desc = {
+    Text = "신왕·툴루 인격 심화 12 달성"
+  },
+  Task_153858_Desc = {
+    Text = "「임시 텍스트」 광란 난이도 통과"
+  },
+  Task_153859_Desc = {
+    Text = "혼돈 영역 각성체를 사용하여 「임시 텍스트」에서 1회 승리"
+  },
+  Task_153860_Desc = {
+    Text = "심해 영역 각성체를 사용하여 「임시 텍스트」에서 1회 승리"
+  },
+  Task_153861_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_153862_Desc = {
+    Text = "혈육 영역 각성체를 사용하여 「임시 텍스트」에서 2회 승리"
+  },
+  Task_153863_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_153864_Desc = {
+    Text = "모든 성과 「임시 텍스트·통과」를 완료하십시오"
+  },
+  Task_153865_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_153866_Desc = {
+    Text = "「임시 텍스트」 광란 난이도 통과"
+  },
+  Task_153867_Desc = {
+    Text = "신왕·툴루 동조율 10 레벨 달성"
+  },
+  Task_153868_Desc = {
+    Text = "임시 텍스트·광기"
+  },
+  Task_153869_Desc = {
+    Text = "임시 텍스트·영역"
+  },
+  Task_153870_Desc = {
+    Text = "신왕·툴루 획득 시 계령6"
+  },
+  Task_153870_Name = {
+    Text = "신왕·툴루 획득 시 계령6"
+  },
+  Task_153870_UnlockCondDesc = {
+    Text = "활동@각성체 신왕·툴루 계령 선물 상자2 활동"
+  },
+  Task_153871_Desc = {
+    Text = "초차원 영역 각성체를 사용하여 「임시 텍스트」에서 1회 승리"
+  },
+  Task_153872_Desc = {
+    Text = "초차원 영역 각성체를 사용하여 「임시 텍스트」에서 2회 승리"
+  },
+  Task_153873_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_153874_Desc = {
+    Text = "임시 텍스트·클리어"
+  },
+  Task_153875_Desc = {
+    Text = "「임시 텍스트」 광란 난이도 통과"
+  },
+  Task_153877_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_153878_Desc = {
+    Text = "클리어 「임시 텍스트」 어떤 난이도든"
+  },
+  Task_153880_UnlockCondDesc = {
+    Text = "먼저 이전 패키지를 수령해 주세요."
+  },
+  Task_153964_Desc = {
+    Text = "의식 잠항 「공주의 일기」 완료"
+  },
+  Task_153964_Name = {
+    Text = "세계에서 가장 나쁜 모자"
   },
   Task_19734_Desc = {
-    Text = "클리어 초월의 여정 · 간격 Ⅵ"
+    Text = "초월의 여정·간격 Ⅵ 클리어하기"
   },
   Task_19735_Desc = {
-    Text = "클리어 혈육의 늪·간격 Ⅷ"
+    Text = "혈육의 늪지·간격 Ⅷ 클리어하기"
   },
   Task_19736_Desc = {
-    Text = "클리어 초월의 여정·간격 Ⅳ"
+    Text = "초월의 여정·간격 Ⅳ 클리어하기"
   },
   Task_19737_Desc = {
-    Text = "클리어 혈육의 늪 · 간격 Ⅱ"
+    Text = "혈육의 늪지·간격 Ⅱ 클리어하기"
   },
   Task_19738_Desc = {
-    Text = "클리어 초월의 여정·간격Ⅱ"
+    Text = "초월의 여정·간격 Ⅱ 클리어하기"
   },
   Task_19739_Desc = {
-    Text = "클리어 혈육의 늪·간격 Ⅵ"
+    Text = "혈육의 늪지·간격 Ⅵ 클리어하기"
   },
   Task_19740_Desc = {
     Text = "함정을 설치하여, 「사냥」을 시작하기"
   },
   Task_19740_Name = {Text = "목표"},
   Task_19741_Desc = {
-    Text = "클리어 초월의 여정 · 간격 Ⅷ"
+    Text = "초월의 여정·간격 Ⅷ 클리어하기"
   },
   Task_19742_Desc = {
-    Text = "클리어 깊은 바다의 유산·간격Ⅱ"
+    Text = "심해의 유산·간격 Ⅱ 클리어하기"
   },
   Task_19743_Desc = {
-    Text = "클리어 혼돈의 영역·간격Ⅱ"
+    Text = "혼돈의 영역·간격 Ⅱ 클리어하기"
   },
   Task_19744_Desc = {
-    Text = "클리어 깊은 바다의 유산·간격Ⅵ"
+    Text = "심해의 유산·간격 Ⅵ 클리어하기"
   },
   Task_19745_Desc = {
-    Text = "클리어 혼돈의 영역 · 간격 Ⅳ"
+    Text = "혼돈의 영역 · 간격 Ⅳ 클리어하기"
   },
   Task_19746_Desc = {
-    Text = "클리어 깊은 바다의 유산·간격 Ⅳ"
+    Text = "심해의 유산·간격 Ⅳ 클리어하기"
   },
   Task_19747_Desc = {
-    Text = "클리어 혼돈의 영역·간격Ⅵ"
+    Text = "혼돈의 영역·간격 Ⅵ 클리어하기"
   },
   Task_19748_Desc = {
-    Text = "클리어 혼돈의 영역·간격 Ⅷ"
+    Text = "혼돈의 영역·간격 Ⅷ 클리어하기"
   },
   Task_19749_Desc = {
-    Text = "클리어 깊은 바다의 유산·간격Ⅷ"
+    Text = "심해의 유산·간격 Ⅷ 클리어하기"
   },
   Task_19750_Desc = {
     Text = "함정을 설치하여, 「사냥」을 시작하기"
@@ -10256,7 +10726,7 @@ local Text_Task = readonly({
   },
   Task_19751_Name = {Text = "목표"},
   Task_19752_Desc = {
-    Text = "클리어 혈육의 늪·간격 Ⅳ"
+    Text = "혈육의 늪지·간격 Ⅳ 클리어하기"
   },
   Task_20972_Desc = {
     Text = "초월의 여정·간격 Ⅰ 완료하기"
@@ -10335,7 +10805,7 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_21002_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_21002_Name = {
     Text = "무한의 포옹"
@@ -10527,7 +10997,7 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_21035_Desc = {
-    Text = "최종전에서 10턴 이내에 승리"
+    Text = "최종전에서 12턴 이내에 승리해야 합니다"
   },
   Task_21035_Name = {
     Text = "속전속결"
@@ -10617,7 +11087,7 @@ local Text_Task = readonly({
     Text = "에너지 절약"
   },
   Task_21050_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_21050_Name = {
     Text = "무한의 포옹"
@@ -10717,7 +11187,7 @@ local Text_Task = readonly({
     Text = "영혼의 낙인"
   },
   Task_21067_Desc = {
-    Text = "2명 이상의 깨어남체가 깨어남된 상태로 클리어"
+    Text = "2명 이상의 각성체가 각성된 상태로 클리어"
   },
   Task_21067_Name = {
     Text = "무한의 포옹"
@@ -11093,7 +11563,7 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_21131_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_21131_Name = {
     Text = "무한의 포옹"
@@ -11203,7 +11673,7 @@ local Text_Task = readonly({
     Text = "악의 근절"
   },
   Task_21150_Desc = {
-    Text = "3명 이상의 깨어남체를 깨어남시키기"
+    Text = "3명 이상의 각성체를 각성시키기"
   },
   Task_21150_Name = {
     Text = "무한의 포옹"
@@ -11335,7 +11805,7 @@ local Text_Task = readonly({
   },
   Task_21172_Name = {Text = "드로우!"},
   Task_21173_Desc = {
-    Text = "3명 이상의 깨어남체를 깨어남시키기"
+    Text = "3명 이상의 각성체를 각성시키기"
   },
   Task_21173_Name = {
     Text = "무한의 포옹"
@@ -11467,7 +11937,7 @@ local Text_Task = readonly({
     Text = "전력의 일격"
   },
   Task_21196_Desc = {
-    Text = "최종전에서 10턴 이내에 승리"
+    Text = "최종전에서 12턴 이내에 승리해야 합니다"
   },
   Task_21196_Name = {
     Text = "속전속결"
@@ -11533,7 +12003,7 @@ local Text_Task = readonly({
     Text = "영혼의 낙인"
   },
   Task_21207_Desc = {
-    Text = "2명 이상의 깨어남체가 깨어남된 상태로 클리어"
+    Text = "2명 이상의 각성체가 각성된 상태로 클리어"
   },
   Task_21207_Name = {
     Text = "무한의 포옹"
@@ -11597,7 +12067,7 @@ local Text_Task = readonly({
     Text = "우아하고 정확한"
   },
   Task_21218_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_21218_Name = {
     Text = "무한의 포옹"
@@ -11607,7 +12077,7 @@ local Text_Task = readonly({
   },
   Task_21219_Name = {Text = "드로우!"},
   Task_21220_Desc = {
-    Text = "3명 이상의 깨어남체를 깨어남시키기"
+    Text = "3명 이상의 각성체를 각성시키기"
   },
   Task_21220_Name = {
     Text = "무한의 포옹"
@@ -11893,7 +12363,7 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_21268_Desc = {
-    Text = "3명 이상의 깨어남체를 깨어남시키기"
+    Text = "3명 이상의 각성체를 각성시키기"
   },
   Task_21268_Name = {
     Text = "무한의 포옹"
@@ -11965,7 +12435,7 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_21280_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_21280_Name = {
     Text = "무한의 포옹"
@@ -12055,7 +12525,7 @@ local Text_Task = readonly({
     Text = "강철의 몸"
   },
   Task_21295_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_21295_Name = {
     Text = "무한의 포옹"
@@ -12129,10 +12599,10 @@ local Text_Task = readonly({
     Text = "전투 라운드 수  <size=20><color=#747474>매 경기 초기 30점, 2라운드 이후 매 라운드 3점 차감</color></size>"
   },
   Task_21907_Desc = {
-    Text = "50회 누적 깨어남"
+    Text = "50회 누적 각성"
   },
   Task_21908_Desc = {
-    Text = "누적 300회 깨어남"
+    Text = "누적 300회 각성"
   },
   Task_21914_Desc = {
     Text = "수호자 조사 등급 40 달성"
@@ -12322,7 +12792,7 @@ local Text_Task = readonly({
   },
   Task_23620_Name = {Text = "목표"},
   Task_23646_Desc = {
-    Text = "누적 깨어남 1000회"
+    Text = "누적 각성 1000회"
   },
   Task_23708_Desc = {
     Text = "최종전 턴, 추가로 5장 카드를 뽑고, 100점을 획득합니다"
@@ -12349,10 +12819,10 @@ local Text_Task = readonly({
     Text = "내 차례야!  <size=20><color=#747474>최종전에서 한 턴에 7장의 카드를 사용했습니다</color></size>"
   },
   Task_23712_Desc = {
-    Text = "4명의 깨어남체를 깨어남하여 100점을 획득합니다."
+    Text = "4명의 각성체를 각성하여 100점을 획득합니다."
   },
   Task_23712_Name = {
-    Text = "깨어남의 순간  <size=20><color=#747474>웨이크업 바디 4명 깨어남</color></size>"
+    Text = "각성의 순간  <size=20><color=#747474>웨이크업 바디 4명 각성</color></size>"
   },
   Task_23713_Desc = {
     Text = "최종전 1턴에 추가로 3 산출력 획득, 100점 획득"
@@ -12535,7 +13005,7 @@ local Text_Task = readonly({
     Text = "내 차례야!이야"
   },
   Task_24177_Desc = {
-    Text = "동력실타래 탈출"
+    Text = "동력실 탈출"
   },
   Task_24177_Name = {Text = "목표"},
   Task_24403_Desc = {
@@ -12627,10 +13097,10 @@ local Text_Task = readonly({
     Text = "각인된 힘<size=20><color=#747474>9개 획득</color></size>"
   },
   Task_24465_Desc = {
-    Text = "3/4명의 깨어남체를 깨어남하고, 50/100점을 획득합니다."
+    Text = "3/4명의 각성체를 각성하고, 50/100점을 획득합니다."
   },
   Task_24465_Name = {
-    Text = "깨어남의 순간<size=20><color=#747474>깨어남체 3명 깨어남</color></size>"
+    Text = "각성의 순간<size=20><color=#747474>각성체 3명 각성</color></size>"
   },
   Task_24466_Desc = {
     Text = "최종전에서 1턴에 5/7/9장의 카드를 내면 30/60/100점을 획득합니다."
@@ -12639,10 +13109,10 @@ local Text_Task = readonly({
     Text = "내 차례야!<size=20><color=#747474>최종전에서 한 턴에 9장의 카드를 플레이했습니다</color></size>"
   },
   Task_24467_Desc = {
-    Text = "3/4명의 깨어남체를 깨어남하고, 50/100점을 획득합니다."
+    Text = "3/4명의 각성체를 각성하고, 50/100점을 획득합니다."
   },
   Task_24467_Name = {
-    Text = "깨어남의 순간<size=20><color=#747474>4명의 깨어남체 깨어남시키기</color></size>"
+    Text = "각성의 순간<size=20><color=#747474>4명의 각성체 각성시키기</color></size>"
   },
   Task_24468_Desc = {
     Text = "최종전 1턴에 최소 3/4번 광기 폭발을 사용하여 50/100점을 획득합니다."
@@ -12681,10 +13151,10 @@ local Text_Task = readonly({
     Text = "오버클럭 <size=20><color=#747474>최종전에서 1턴 동안 추가로 4의 산출력을 획득</color></size>"
   },
   Task_24474_Desc = {
-    Text = "클리어 시 임의의 깨어남체 카드가 2/1장 이하인 경우 50/100점을 획득합니다."
+    Text = "클리어 시 임의의 각성체 카드가 2/1장 이하인 경우 50/100점을 획득합니다."
   },
   Task_24474_Name = {
-    Text = "잊혀진 자<size=20><color=#747474>클리어 시 깨어남체 1명의 카드가 2장 이하</color></size>"
+    Text = "잊혀진 자<size=20><color=#747474>클리어 시 각성체 1명의 카드가 2장 이하</color></size>"
   },
   Task_24475_Desc = {
     Text = "최종전에서 연속 3/4/5턴 동안 광기 폭발을 사용하면 30/60/100분을 획득합니다."
@@ -12693,10 +13163,10 @@ local Text_Task = readonly({
     Text = "광란의 공연 <size=20><color=#747474>최종전에서 5턴 연속으로 광기 폭발 사용</color></size>"
   },
   Task_24476_Desc = {
-    Text = "클리어 시 임의의 깨어남체 카드가 2/1장 이하인 경우 50/100점을 획득합니다."
+    Text = "클리어 시 임의의 각성체 카드가 2/1장 이하인 경우 50/100점을 획득합니다."
   },
   Task_24476_Name = {
-    Text = "잊혀진 자<size=20><color=#747474>클리어 시 깨어남체 1명의 카드가 1장 이하</color></size>"
+    Text = "잊혀진 자<size=20><color=#747474>클리어 시 각성체 1명의 카드가 1장 이하</color></size>"
   },
   Task_24477_Desc = {
     Text = "최종전에서 연속 3/4/5턴 동안 광기 폭발을 사용하면 30/60/100분을 획득합니다."
@@ -12946,7 +13416,7 @@ local Text_Task = readonly({
     Text = "「특파 기록」의 모든 임무 완료"
   },
   Task_34942_Desc = {
-    Text = "카오스 경계역의 깨어남체를 사용하여 「스케줄 미스터리」에서 25회 누적 키오링을 사용하세요"
+    Text = "카오스 경계역의 각성체를 사용하여 「스케줄 미스터리」에서 25회 누적 키오링을 사용하세요"
   },
   Task_34943_Desc = {
     Text = "「스케줄 미스터리」에서 총 50장의 「태아」를 획득하세요"
@@ -12958,10 +13428,10 @@ local Text_Task = readonly({
     Text = "「스케줄 미스터리」에서 누적하여 터치 월 공격을 250회 사용"
   },
   Task_34946_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「스케줄 미스터리」에서 1회 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「스케줄 미스터리」에서 1회 승리"
   },
   Task_34947_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「스케줄 미스터리」에서 1번 승리하기"
+    Text = "초원차원 각성체를 사용하여 「스케줄 미스터리」에서 1번 승리하기"
   },
   Task_34948_Desc = {
     Text = "「스케줄 미스터리」에서 누적하여 터치 월 공격을 100회 사용"
@@ -12970,26 +13440,26 @@ local Text_Task = readonly({
     Text = "「스케줄 미스터리」에서 초원차원 턴에 5회 누적 진입"
   },
   Task_34950_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용해 「스케줄 미스터리」에서 1회 승리"
+    Text = "깊은 바다 영역 각성체를 사용해 「스케줄 미스터리」에서 1회 승리"
   },
   Task_34951_Desc = {
     Text = "「스케줄 미스터리」에서 「태아」를 총 15장 획득하세요"
   },
   Task_34952_Desc = {
-    Text = "카오스 경계역 깨어남체를 이용하여 「스케줄 미스터리」에서 누적 10회 키오링 사용"
+    Text = "카오스 경계역 각성체를 이용하여 「스케줄 미스터리」에서 누적 10회 키오링 사용"
   },
   Task_34953_Desc = {
-    Text = "카오스 경계역의 깨어남체를 사용하여 「스케줄 미스터리」에서 1회 승리하기"
+    Text = "카오스 경계역의 각성체를 사용하여 「스케줄 미스터리」에서 1회 승리하기"
   },
   Task_35262_Desc = {
     Text = "완료 「스케줄 미스터리」 모든 경계역 태스크"
   },
   Task_35263_Desc = {Text = "최종장"},
   Task_35808_Desc = {
-    Text = "누적 500만 장미 금권 소모"
+    Text = "장미 금권 500만 누적 소모하기"
   },
   Task_35808_Name = {
-    Text = "돈을 물처럼 쓰다"
+    Text = "돈을 물처럼 써버려"
   },
   Task_36141_Desc = {
     Text = "조사 사건 「@1@2」에서 공명 총 6회"
@@ -13038,7 +13508,7 @@ local Text_Task = readonly({
   },
   Task_36155_Name = {Text = "목표"},
   Task_36156_Desc = {
-    Text = "동력실타래 진입"
+    Text = "동력실 진입"
   },
   Task_36156_Name = {Text = "목표"},
   Task_36157_Desc = {
@@ -13058,17 +13528,17 @@ local Text_Task = readonly({
   },
   Task_36160_Name = {Text = "목표"},
   Task_36161_Desc = {
-    Text = "조타실타래로 돌아가기"
+    Text = "조타실로 돌아가기"
   },
   Task_36161_Name = {Text = "목표"},
   Task_36162_Desc = {Text = "적 격퇴"},
   Task_36162_Name = {Text = "목표"},
   Task_36163_Desc = {
-    Text = "조타실타래로 향하기"
+    Text = "조타실로 향하기"
   },
   Task_36163_Name = {Text = "목표"},
   Task_36164_Desc = {
-    Text = "동력실타래로 향하기"
+    Text = "동력실로 향하기"
   },
   Task_36164_Name = {Text = "목표"},
   Task_36169_Desc = {
@@ -13127,7 +13597,7 @@ local Text_Task = readonly({
     Text = "180 린피테이프 소모하기"
   },
   Task_38750_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조우 사용 3회"
   },
   Task_38751_Desc = {
     Text = "친구에게 좋아요 10회 보내기"
@@ -13136,7 +13606,7 @@ local Text_Task = readonly({
     Text = "주간 시련 완료"
   },
   Task_38753_Desc = {
-    Text = "파견을 3 회 실타래행"
+    Text = "파견을 3 회 실행하기"
   },
   Task_38754_Desc = {
     Text = "훈련 태스크 모두 완료"
@@ -13145,13 +13615,13 @@ local Text_Task = readonly({
     Text = "환몽 심잠 승리 1 회"
   },
   Task_38814_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용해 「호수 속의 도시」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용해 「호수 속의 도시」에서 1회 승리"
   },
   Task_38815_Desc = {
-    Text = "카오스 경계역 깨어남체를 활용하여 「호수 속의 도시」에서 5번 승리하기"
+    Text = "카오스 경계역 각성체를 활용하여 「호수 속의 도시」에서 5번 승리하기"
   },
   Task_38816_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「호수 속의 도시」에서 3번 승리하기"
+    Text = "카오스 경계역 각성체를 사용하여 「호수 속의 도시」에서 3번 승리하기"
   },
   Task_38817_Desc = {
     Text = "호수 속의 도시·혈육"
@@ -13163,13 +13633,13 @@ local Text_Task = readonly({
     Text = "클리어 「한단 기억」 임의의 추억"
   },
   Task_38820_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「호수 속의 도시」에서 5번 승리"
+    Text = "초원차원 각성체를 사용하여 「호수 속의 도시」에서 5번 승리"
   },
   Task_38821_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「호수 속의 도시」에서 3번 승리하기"
+    Text = "초원차원 각성체를 사용하여 「호수 속의 도시」에서 3번 승리하기"
   },
   Task_38822_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「호수 속의 도시」에서 1 회 승리"
+    Text = "초원차원 각성체를 사용하여 「호수 속의 도시」에서 1 회 승리"
   },
   Task_38823_Desc = {
     Text = "호수 속의 도시·깊은 바다"
@@ -13184,13 +13654,13 @@ local Text_Task = readonly({
     Text = "의식 잠수"
   },
   Task_38827_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「호수 속의 도시」에서 3번 승리하기 \n"
+    Text = "깊은 바다 영역 각성체를 사용하여 「호수 속의 도시」에서 3번 승리하기 \n"
   },
   Task_38828_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「호수 속의 도시」에서 5번 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「호수 속의 도시」에서 5번 승리"
   },
   Task_38829_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용해 「호수 속의 도시」에서 1회 승리"
+    Text = "깊은 바다 영역 각성체를 사용해 「호수 속의 도시」에서 1회 승리"
   },
   Task_38830_Desc = {
     Text = "클리어 「미라지」 임의 추억"
@@ -13199,7 +13669,7 @@ local Text_Task = readonly({
     Text = "호수 속의 도시·카오스"
   },
   Task_38832_Desc = {
-    Text = "클리어 「진실타래」 임의의 추억"
+    Text = "클리어 「진실」 임의의 추억"
   },
   Task_38833_Desc = {
     Text = "호수 속의 도시·추억"
@@ -13211,10 +13681,10 @@ local Text_Task = readonly({
     Text = "Use the Awakening Body of the Blood Flesh Boundary Realm to win once in 「The City in the Lake」."
   },
   Task_38836_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「호수 속의 도시」에서 5번 승리하다"
+    Text = "혈육 경계역의 각성체를 사용하여 「호수 속의 도시」에서 5번 승리하다"
   },
   Task_38837_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「호수 속의 도시」에서 3번 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「호수 속의 도시」에서 3번 승리"
   },
   Task_38838_Desc = {
     Text = "조사 이벤트 「{s1}」 완료"
@@ -13253,49 +13723,49 @@ local Text_Task = readonly({
     Text = "5/6/7/8 개의 유물을 소유하면 250/500/750/1000 점 획득."
   },
   Task_40468_Name = {
-    Text = "실타래상 수집 <size=20><color=#747474>5개의 유물을 보유</color></size>"
+    Text = "실상 수집 <size=20><color=#747474>5개의 유물을 보유</color></size>"
   },
   Task_40469_Desc = {
     Text = "5/6/7/8 개의 유물을 소유하면 250/500/750/1000 점 획득."
   },
   Task_40469_Name = {
-    Text = "실타래상 수집 <size=20><color=#747474>7개의 유물을 보유</color></size>"
+    Text = "실상 수집 <size=20><color=#747474>7개의 유물을 보유</color></size>"
   },
   Task_40470_Desc = {
     Text = "5/6/7/8 개의 유물을 소유하면 250/500/750/1000 점 획득."
   },
   Task_40470_Name = {
-    Text = "실타래상 수집 <size=20><color=#747474>6개의 유물을 보유</color></size>"
+    Text = "실상 수집 <size=20><color=#747474>6개의 유물을 보유</color></size>"
   },
   Task_40471_Desc = {
-    Text = "최종전 11/10/9/8 턴 내 승리, 250/500/750/1000\n/1000 획득."
+    Text = "최종전 11/10/9/8 턴 내 승리 시 250/500/750/1000 점 획득."
   },
   Task_40471_Name = {
-    Text = "환몽 질주 <size=20><color=#747474>8턴 이내에 보스 처치</color></size>"
+    Text = "몽환적인 질주<size=20><color=#747474> 8 턴 이내에 보스 처치</color></size>"
   },
   Task_40472_Desc = {
-    Text = "최종전 11/10/9/8 턴 내 승리, 250/500/750/1000\n/1000 획득."
+    Text = "최종전 11/10/9/8 턴 내 승리 시 250/500/750/1000 점 획득."
   },
   Task_40472_Name = {
-    Text = "환몽 질주 <size=20><color=#747474>8턴 이내에 보스 처치</color></size>"
+    Text = "몽환적인 질주<size=20><color=#747474> 8 턴 이내에 보스 처치</color></size>"
   },
   Task_40473_Desc = {
-    Text = "최종전 11/10/9/8 턴 내 승리, 250/500/750/1000\n/1000 획득."
+    Text = "최종전 11/10/9/8 턴 내 승리 시 250/500/750/1000 점 획득."
   },
   Task_40473_Name = {
-    Text = "환몽 질주 <size=20><color=#747474>9턴 이내에 보스 처치</color></size>"
+    Text = "몽환적인 질주<size=20><color=#747474> 9 턴 이내에 보스 처치</color></size>"
   },
   Task_40474_Desc = {
-    Text = "최종전 11/10/9/8 턴 내 승리, 250/500/750/1000\n/1000 획득."
+    Text = "최종전 11/10/9/8 턴 내 승리 시 250/500/750/1000 점 획득."
   },
   Task_40474_Name = {
-    Text = "환몽 질주 <size=20><color=#747474>10턴 이내에 보스 처치</color></size>"
+    Text = "몽환적인 질주<size=20><color=#747474> 10 턴 이내에 보스 처치</color></size>"
   },
   Task_40475_Desc = {
-    Text = "최종전 11/10/9/8 턴 내 승리, 250/500/750/1000\n/1000 획득."
+    Text = "최종전 11/10/9/8 턴 내 승리 시 250/500/750/1000 점 획득."
   },
   Task_40475_Name = {
-    Text = "환몽 질주 <size=20><color=#747474>11턴 이내에 보스 처치</color></size>"
+    Text = "몽환적인 질주<size=20><color=#747474> 11 턴 이내에 보스 처치</color></size>"
   },
   Task_40476_Desc = {
     Text = "최종전에서 승리하여 1000점을 획득했습니다."
@@ -13320,25 +13790,25 @@ local Text_Task = readonly({
     Text = "「조사 작전」 제2장 완료"
   },
   Task_41371_Desc = {
-    Text = "특훈 값이 처음으로 325에 도달했습니다"
+    Text = "특훈 값 최초 325 달성"
   },
   Task_41372_Desc = {
-    Text = "특훈 값이 처음으로 350에 도달했습니다"
+    Text = "특훈 값 최초 350 달성"
   },
   Task_41373_Desc = {
-    Text = "특훈 값이 처음으로 225에 도달했습니다"
+    Text = "특훈 값 최초 225 달성"
   },
   Task_41374_Desc = {
-    Text = "특훈 값이 처음으로 300에 도달했습니다"
+    Text = "특훈 값 최초 300 달성"
   },
   Task_41375_Desc = {
-    Text = "특훈 값이 처음으로 100 도달"
+    Text = "특훈 값 최초 100 달성"
   },
   Task_41376_Desc = {
-    Text = "특훈 값이 처음으로 150에 도달했습니다"
+    Text = "특훈 값 최초 150 달성"
   },
   Task_41377_Desc = {
-    Text = "특훈 값이 처음으로 50 도달"
+    Text = "특훈 값 최초 50 달성"
   },
   Task_41380_Desc = {
     Text = "다음의 모든 추억 태스크 완료"
@@ -13360,22 +13830,22 @@ local Text_Task = readonly({
   },
   Task_43514_Name = {Text = "목표"},
   Task_43561_Desc = {
-    Text = "조사 메인 스토리 제6장 「일그러진 별들」 완료"
+    Text = "조사 메인 스토리 제6장 「역전의 별들」 완료"
   },
   Task_43562_Desc = {
     Text = "조사 메인 스토리 제5장 「폭풍의 눈」 완료"
   },
   Task_43563_Desc = {
-    Text = "조사 메인 스토리 제3장 「맹견 주의」 완료"
+    Text = "조사 메인 스토리 제3장 「개 조심!」 완료"
   },
   Task_43564_Desc = {
-    Text = "조사 메인 스토리 제6장 「일그러진 별들」 어려움 난이도 완료"
+    Text = "조사 메인 스토리 제6장 「역전의 별들」 어려움 난이도 완료"
   },
   Task_43565_Desc = {
     Text = "조사 메인 스토리 제4장 「무성한 곳에서」 어려움 난이도 완료"
   },
   Task_43566_Desc = {
-    Text = "조사 메인 스토리 제3장 「맹견 주의」 어려움 난이도 완료"
+    Text = "조사 메인 스토리 제3장 「개 조심!」 어려움 난이도 완료"
   },
   Task_43567_Desc = {
     Text = "조사 메인 스토리 제5장 「폭풍의 눈」 어려움 난이도 완료"
@@ -13384,52 +13854,52 @@ local Text_Task = readonly({
     Text = "조사 메인 스토리 제4장 「무성한 곳에서」 완료"
   },
   Task_43822_Desc = {
-    Text = "80레벨 깨어남체 1명 소유"
+    Text = "80레벨 각성체 1명 소유"
   },
   Task_43822_Name = {
     Text = "「초월의 힘」Ⅰ"
   },
   Task_43824_Desc = {
-    Text = "한 번의 데미지가 250000에 도달했습니다"
+    Text = "한 번에 250000 피해 입히기에 성공하기"
   },
   Task_43824_Name = {
-    Text = "생명이 견디기 힘든 고통Ⅳ"
+    Text = "생명에 치명적인 고통 Ⅳ"
   },
   Task_43825_Desc = {
-    Text = "한번의 데미지가 500000에 도달했습니다"
+    Text = "한 번에 500000 피해 입히기에 성공하기"
   },
   Task_43825_Name = {
-    Text = "생명이 견디기 힘든 고통Ⅴ"
+    Text = "생명에 치명적인 고통 Ⅴ"
   },
   Task_43826_Desc = {
-    Text = "데미지가 한 번 50000에 도달하면"
+    Text = "한 번에 50000 피해 입히기에 성공하기"
   },
   Task_43826_Name = {
-    Text = "생명이 견디기 힘든 고통Ⅱ"
+    Text = "생명에 치명적인 고통 Ⅱ"
   },
   Task_43827_Desc = {
-    Text = "한 번의 데미지가 100000에 도달했습니다"
+    Text = "한 번에 100000 피해 입히기에 성공하기"
   },
   Task_43827_Name = {
-    Text = "생명이 견디기 힘든 고통 Ⅲ"
+    Text = "생명에 치명적인 고통 Ⅲ"
   },
   Task_43828_Desc = {
-    Text = "3명의 80레벨 깨어남체를 보유하고 있음"
+    Text = "3명의 80레벨 각성체를 보유하고 있음"
   },
   Task_43828_Name = {
     Text = "「초월의 힘」Ⅲ"
   },
   Task_43829_Desc = {
-    Text = "2명의 80레벨 깨어남체 소유"
+    Text = "2명의 80레벨 각성체 소유"
   },
   Task_43829_Name = {
     Text = "「초월의 힘」Ⅱ"
   },
   Task_43831_Desc = {
-    Text = "적에게 10000개의 중독을 중첩"
+    Text = "적에게 중독 10000스택 입히기"
   },
   Task_43831_Name = {
-    Text = "현실타래의 독Ⅰ"
+    Text = "현실의 독 Ⅰ"
   },
   Task_43832_Desc = {
     Text = "의식 잠수 「기사의 소원」 완료"
@@ -13480,10 +13950,10 @@ local Text_Task = readonly({
     Text = "붉은 장미는 침묵하지 않으리"
   },
   Task_43840_Desc = {
-    Text = "페이즈 대결에서 2000번 대결"
+    Text = "페이즈 체스 2000번 대전하기"
   },
   Task_43840_Name = {
-    Text = "위상 중복Ⅴ"
+    Text = "저 됐어요, 페이즈에 중독 됐어요! Ⅴ"
   },
   Task_43843_Desc = {
     Text = "명륜 SSR 분해"
@@ -13498,22 +13968,22 @@ local Text_Task = readonly({
     Text = "양자 얽힘의 미래 Ⅰ"
   },
   Task_43845_Desc = {
-    Text = "깨어남체 스킬 1000번 업그레이드"
+    Text = "각성체 스킬 1000회 강화하기"
   },
   Task_43845_Name = {
-    Text = "「무공 숙련」Ⅷ"
+    Text = "「무공 숙련」 Ⅷ"
   },
   Task_43846_Desc = {
-    Text = "깨어남체 스킬을 1100회 업그레이드"
+    Text = "각성체 스킬 1100회 강화하기"
   },
   Task_43846_Name = {
-    Text = "「무공 숙련」Ⅸ"
+    Text = "「무공 숙련」 Ⅸ"
   },
   Task_43847_Desc = {
-    Text = "깨어남체 스킬 1200번 업그레이드"
+    Text = "각성체 스킬 1200회 강화하기"
   },
   Task_43847_Name = {
-    Text = "「무공 숙련」Ⅹ"
+    Text = "「무공 숙련」 Ⅹ"
   },
   Task_43849_Desc = {
     Text = "명륜 100개 분해"
@@ -13534,16 +14004,16 @@ local Text_Task = readonly({
     Text = "과일 껍질 속의 우주"
   },
   Task_43863_Desc = {
-    Text = "페이즈 대결에서 1000번 대전하기"
+    Text = "페이즈 체스 1000번 대전하기"
   },
   Task_43863_Name = {
-    Text = "위상 중복Ⅳ"
+    Text = "저 됐어요, 페이즈에 중독 됐어요! Ⅳ"
   },
   Task_43864_Desc = {
-    Text = "페이즈 대결에서 500번 대결"
+    Text = "페이즈 체스 500번 대전하기"
   },
   Task_43864_Name = {
-    Text = "위상 중복Ⅲ"
+    Text = "저 됐어요, 페이즈에 중독 됐어요! Ⅲ"
   },
   Task_43866_Desc = {
     Text = "100번 환몽 심잠 완료"
@@ -13552,22 +14022,22 @@ local Text_Task = readonly({
     Text = "얕은 모험"
   },
   Task_43867_Desc = {
-    Text = "페이즈 대결에서 250번 대결"
+    Text = "페이즈 체스 250번 대전하기"
   },
   Task_43867_Name = {
-    Text = "위상 중복Ⅱ"
+    Text = "저 됐어요, 페이즈에 중독 됐어요! Ⅱ"
   },
   Task_43868_Desc = {
-    Text = "페이즈 대결에서 100번 대전하기를"
+    Text = "페이즈 체스 100번 대전하기"
   },
   Task_43868_Name = {
-    Text = "위상 중복Ⅰ"
+    Text = "저 됐어요, 페이즈에 중독 됐어요! Ⅰ"
   },
   Task_43869_Desc = {
-    Text = "40명의 깨어남체와 동조율이 레벨 10에 도달"
+    Text = "동조율 10레벨에 도달한 각성체 40명 보유하기"
   },
   Task_43869_Name = {
-    Text = "모두가 나의 날개입니다"
+    Text = "모두가 나의 날개와 같아"
   },
   Task_43873_Desc = {
     Text = "명륜중첩위치 600 회"
@@ -13606,19 +14076,19 @@ local Text_Task = readonly({
     Text = "교차하는 운명 Ⅰ"
   },
   Task_43880_Desc = {
-    Text = "깨어남체 활성화 기령 600회"
+    Text = "각성체 활성화 기령 600회"
   },
   Task_43880_Name = {
     Text = "미지의 부름"
   },
   Task_43881_Desc = {
-    Text = "깨어남체 활성화 기령 500회"
+    Text = "각성체 활성화 기령 500회"
   },
   Task_43881_Name = {
     Text = "영혼과 육체의 결합Ⅳ"
   },
   Task_43882_Desc = {
-    Text = "깨어남체 기령 400회"
+    Text = "각성체 기령 400회"
   },
   Task_43882_Name = {
     Text = "영혼과 육체의 결합Ⅲ"
@@ -13684,10 +14154,10 @@ local Text_Task = readonly({
     Text = "내 디미안"
   },
   Task_43893_Desc = {
-    Text = "적에게 25000단계 중독을 중첩"
+    Text = "적에게 중독 25000스택 입히기"
   },
   Task_43893_Name = {
-    Text = "현실타래의 독Ⅱ"
+    Text = "현실의 독 Ⅱ"
   },
   Task_43896_Desc = {
     Text = "의식 잠수 “한 걸음 차이” 어려움 완료"
@@ -13696,10 +14166,10 @@ local Text_Task = readonly({
     Text = "회로의 사자·어려움"
   },
   Task_43897_Desc = {
-    Text = "10000번의 깨어남 의식 진행"
+    Text = "각성 의식 10000번 진행하기"
   },
   Task_43897_Name = {
-    Text = "영지가수"
+    Text = "영지를 노래하는 자"
   },
   Task_43898_Desc = {
     Text = "의식 잠수 “왜곡된 핵심” 어려움 난이도 완료"
@@ -13708,28 +14178,28 @@ local Text_Task = readonly({
     Text = "기계 인형은 꿈을 꾸나요·어려움"
   },
   Task_43899_Desc = {
-    Text = "누적 소모 100000 검은 인장"
+    Text = "검은 인장 누적 100000 소모하기"
   },
   Task_43899_Name = {
-    Text = "환영합니다「빛」4"
+    Text = "「빛」으로 한 걸음 Ⅳ"
   },
   Task_43900_Desc = {
-    Text = "누적 소모 50000 검은 인장"
+    Text = "검은 인장 누적 50000 소모하기"
   },
   Task_43900_Name = {
-    Text = "환영합니다「빛」Ⅲ"
+    Text = "「빛」으로 한 걸음 Ⅲ"
   },
   Task_43901_Desc = {
-    Text = "누적 소모 25000 검은 인장"
+    Text = "검은 인장 누적 25000 소모하기"
   },
   Task_43901_Name = {
-    Text = "환영합니다 「빛」 Ⅱ"
+    Text = "「빛」으로 한 걸음 Ⅱ"
   },
   Task_43902_Desc = {
-    Text = "누적 소모 10000 검은 인장"
+    Text = "검은 인장 누적 10000 소모하기"
   },
   Task_43902_Name = {
-    Text = "환영합니다「빛」Ⅰ"
+    Text = "「빛」으로 한 걸음 Ⅰ"
   },
   Task_43903_Desc = {
     Text = "12레벨의 미스터리 100개 소유"
@@ -13756,28 +14226,28 @@ local Text_Task = readonly({
     Text = "금지된 수호자 Ⅱ"
   },
   Task_43907_Desc = {
-    Text = "2500번의 깨어남 의식을 진행합니다"
+    Text = "각성 의식 2500번 진행하기"
   },
   Task_43907_Name = {
-    Text = "영혼을 노래하는 자Ⅱ"
+    Text = "영혼을 노래하는 자 Ⅱ"
   },
   Task_43908_Desc = {
-    Text = "5000번의 깨어남 의식을 수행합니다"
+    Text = "각성 의식 5000번 진행하기"
   },
   Task_43908_Name = {
-    Text = "영혼을 노래하는 자Ⅲ"
+    Text = "영혼을 노래하는 자 Ⅲ"
   },
   Task_43909_Desc = {
-    Text = "500번의 깨어남 의식을 진행합니다"
+    Text = "각성 의식 500번 진행하기"
   },
   Task_43909_Name = {
-    Text = "천재 비밀지킴이Ⅴ"
+    Text = "천재 수호자 Ⅴ"
   },
   Task_43910_Desc = {
-    Text = "1000번의 깨어남 의식"
+    Text = "각성 의식 1000번 진행하기"
   },
   Task_43910_Name = {
-    Text = "영혼을 노래하는 자Ⅰ"
+    Text = "영혼을 노래하는 자 Ⅰ"
   },
   Task_43911_Desc = {
     Text = "의식 잠수 “백색 후예” 어려움 완료"
@@ -13792,7 +14262,7 @@ local Text_Task = readonly({
     Text = "변상괴작"
   },
   Task_43917_Desc = {
-    Text = "기숙사에서 깨어남체와 100번 대화하기"
+    Text = "기숙사에서 각성체와 100번 대화하기"
   },
   Task_43917_Name = {
     Text = "오늘은 이만 자자"
@@ -13816,76 +14286,76 @@ local Text_Task = readonly({
     Text = "한 번 더 출판하다"
   },
   Task_43923_Desc = {
-    Text = "데미지가 한 번에 10000에 도달했습니다"
+    Text = "한 번에 10000 피해 입히기에 성공하기"
   },
   Task_43923_Name = {
-    Text = "생명이 견디기 힘든 고통Ⅰ"
+    Text = "생명에 치명적인 고통 Ⅰ"
   },
   Task_43928_Desc = {
-    Text = "30명의 깨어남체와 동조율을 레벨 10으로 도달"
+    Text = "동조율 10레벨에 도달한 각성체 30명 보유하기"
   },
   Task_43928_Name = {
     Text = "「사랑」의 해석"
   },
   Task_43930_Desc = {
-    Text = "16명의 깨어남체와 동조율이 레벨 10에 도달"
+    Text = "동조율 10레벨에 도달한 각성체 16명 보유하기"
   },
   Task_43930_Name = {
-    Text = "마음과 영의 대화"
+    Text = "마음과 영혼 간의 텔레파시"
   },
   Task_43932_Desc = {
-    Text = "20명의 깨어남체와 동조율이 레벨 10에 도달"
+    Text = "동조율 10레벨에 도달한 각성체 20명 보유하기"
   },
   Task_43932_Name = {
     Text = "영혼의 독자"
   },
   Task_43934_Desc = {
-    Text = "라몬나의 본원 형태를 해금"
+    Text = "라모나의 본원 형태를 해금하기"
   },
   Task_43934_Name = {
-    Text = "소녀의 곁에서"
+    Text = "소녀의 곁에 있어줘"
   },
   Task_43936_Desc = {
-    Text = "12명의 깨어남체와 동조율이 레벨 10에 도달"
+    Text = "동조율 10레벨에 도달한 각성체 12명 보유하기"
   },
   Task_43936_Name = {
-    Text = "조심스럽게 잠든 마음을 두드려 깨우세요"
+    Text = "인연은 열린 문"
   },
   Task_43937_Desc = {
-    Text = "누적 로그인 300일"
+    Text = "누적 300일 접속하기"
   },
   Task_43937_Name = {
-    Text = "결연한 의지"
+    Text = "재수강만은 피하자는 의지"
   },
   Task_43938_Desc = {
-    Text = "누적 로그인 365일"
+    Text = "누적 365일 접속하기"
   },
   Task_43938_Name = {
-    Text = "별이 반짝이는 밤"
+    Text = "별이 내 학점처럼 반짝여"
   },
   Task_43943_Desc = {
-    Text = "누적 로그인 120일"
+    Text = "누적 120일 접속하기"
   },
   Task_43943_Name = {
-    Text = "평범한 아침"
+    Text = "오늘도 평범한 아침이구만"
   },
   Task_43944_Desc = {
-    Text = "누적 로그인 150일"
+    Text = "누적 150일 접속하기"
   },
   Task_43944_Name = {
-    Text = "한 잔의 평범한 커피"
+    Text = "대학생의 아침은 커피로부터."
   },
   Task_43945_Desc = {
-    Text = "누적 로그인 180일"
+    Text = "누적 180일 접속하기"
   },
   Task_43945_Name = {
-    Text = "단순한 대화"
+    Text = "교수님과의 팥차 담화"
   },
   Task_43946_Desc = {
-    Text = "누적 로그인 240일"
+    Text = "누적 240일 접속하기"
   },
   Task_43946_Name = {
-    Text = "한 개의 뜨거운 심장"
+    Text = "불타는 마음으로 열심히"
   },
   Task_43948_Desc = {
     Text = "다른 명륜 30종을 획득"
@@ -13912,13 +14382,13 @@ local Text_Task = readonly({
     Text = "운명을 짜는 자"
   },
   Task_43957_Desc = {
-    Text = "도우미 사용 1회"
+    Text = "조력 1회 사용하기"
   },
   Task_43957_Name = {
-    Text = "외출은 친구와 함께"
+    Text = "외출할 때는 친구와 함께"
   },
   Task_43958_Desc = {
-    Text = "수정된 요약 메시지"
+    Text = "프로필 메시지 처음으로 수정하기"
   },
   Task_43958_Name = {
     Text = "Hello, World!"
@@ -13948,73 +14418,73 @@ local Text_Task = readonly({
     Text = "별들이 빛나는 순간"
   },
   Task_43965_Desc = {
-    Text = "관심 1명의 동문"
+    Text = "친구 1명 팔로우하기"
   },
   Task_43965_Name = {
-    Text = "당신의 이름은?"
+    Text = "너의 이름은。"
   },
   Task_43966_Desc = {
-    Text = "누적 로그인 500일"
+    Text = "누적 500일 접속하기"
   },
   Task_43966_Name = {
-    Text = "카다스의 태양이 평소와 같이 떠오른다"
+    Text = "카다스의 태양은 변함없이 세상을 밝혀주지"
   },
   Task_43967_Desc = {
-    Text = "깨어남체 활성화 기령 60회"
+    Text = "각성체 활성화 기령 60회"
   },
   Task_43967_Name = {
     Text = "영혼과 마음의 만남 Ⅴ"
   },
   Task_43968_Desc = {
-    Text = "깨어남체 활성화 기령 100회"
+    Text = "각성체 활성화 기령 100회"
   },
   Task_43968_Name = {
     Text = "그림자 속의 기다림"
   },
   Task_43969_Desc = {
-    Text = "깨어남체 활성화 기령 30회"
+    Text = "각성체 활성화 기령 30회"
   },
   Task_43969_Name = {
     Text = "영혼과 마음의 만남 Ⅲ"
   },
   Task_43970_Desc = {
-    Text = "깨어남체 기령 45회"
+    Text = "각성체 기령 45회"
   },
   Task_43970_Name = {
     Text = "영혼과 마음의 만남 Ⅳ"
   },
   Task_43972_Desc = {
-    Text = "깨어남체 활성화 기령15번"
+    Text = "각성체 활성화 기령15번"
   },
   Task_43972_Name = {
     Text = "영혼과 마음의 만남 Ⅱ"
   },
   Task_43973_Desc = {
-    Text = "4명의 80레벨 깨어남체를 보유"
+    Text = "4명의 80레벨 각성체를 보유"
   },
   Task_43973_Name = {
     Text = "「초월의 힘」Ⅳ"
   },
   Task_43975_Desc = {
-    Text = "깨어남체 활성화 기령 200 회"
+    Text = "각성체 활성화 기령 200 회"
   },
   Task_43975_Name = {
     Text = "영혼과 육체의 결합Ⅰ"
   },
   Task_43976_Desc = {
-    Text = "깨어남체 기령 300회"
+    Text = "각성체 기령 300회"
   },
   Task_43976_Name = {
     Text = "영혼과 육체의 결합Ⅱ"
   },
   Task_44231_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「성당의 길」에서 1회 승리하기"
+    Text = "초원차원 각성체를 사용하여 「성당의 길」에서 1회 승리하기"
   },
   Task_44232_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「성당의 길」에서 3번 승리하세요."
+    Text = "초원차원 각성체를 사용하여 「성당의 길」에서 3번 승리하세요."
   },
   Task_44233_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「성당의 길」에서 2번 승리하세요"
+    Text = "초원차원 각성체를 사용하여 「성당의 길」에서 2번 승리하세요"
   },
   Task_44234_Desc = {
     Text = "클리어 「쟁취」 임의의 난이도"
@@ -14023,19 +14493,19 @@ local Text_Task = readonly({
     Text = "클리어 「착취」 아무 난이도"
   },
   Task_44236_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「성당의 길」에서 1회 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「성당의 길」에서 1회 승리"
   },
   Task_44237_Desc = {
-    Text = "카오스 경계역 깨어남체로 「성당의 길」에서 3번 승리하기"
+    Text = "카오스 경계역 각성체로 「성당의 길」에서 3번 승리하기"
   },
   Task_44238_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「성당의 길」에서 2번 승리하기"
+    Text = "카오스 경계역 각성체를 사용하여 「성당의 길」에서 2번 승리하기"
   },
   Task_44239_Desc = {
-    Text = "카오스 경계역 깨어남체로 「성당의 길」에서 1회 승리"
+    Text = "카오스 경계역 각성체로 「성당의 길」에서 1회 승리"
   },
   Task_44240_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「성당의 길」에서 3번 승리하기"
+    Text = "깊은 바다 영역 각성체를 사용하여 「성당의 길」에서 3번 승리하기"
   },
   Task_44241_Desc = {
     Text = "「대존의 신비한 자선 판매」에서 150회 구매"
@@ -14056,13 +14526,13 @@ local Text_Task = readonly({
     Text = "「그레이 부인의 작은 상점」에서 100번 구매"
   },
   Task_44247_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「성당의 길」에서 3번 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「성당의 길」에서 3번 승리"
   },
   Task_44248_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「성당의 길」에서 두 번 승리하세요"
+    Text = "혈육 경계역의 각성체를 사용하여 「성당의 길」에서 두 번 승리하세요"
   },
   Task_44249_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「성당의 길」에서 1회 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「성당의 길」에서 1회 승리"
   },
   Task_44250_Desc = {
     Text = "클리어 「후회」 어떤 난이도로든"
@@ -14098,7 +14568,7 @@ local Text_Task = readonly({
     Text = "클리어 「비난」 임의 난이도"
   },
   Task_44261_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「성당의 길」에서 2번 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「성당의 길」에서 2번 승리"
   },
   Task_44262_Desc = {
     Text = "성당의 길·혈육"
@@ -14123,13 +14593,13 @@ local Text_Task = readonly({
     Text = "조사 이벤트 「{s1}」 완료"
   },
   Task_46575_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「무의식적 기억」 클리어(아무 난이도로)"
+    Text = "초원차원 각성체를 사용하여 「무의식적 기억」 클리어(아무 난이도로)"
   },
   Task_46576_Desc = {
     Text = "클리어 「거울」 임의의 난이도"
   },
   Task_46577_Desc = {
-    Text = "혈육 경계역을 사용하여 깨어남체로 「크롤링 뇌」의 임의 난이도를 클리어합니다"
+    Text = "혈육 경계역을 사용하여 각성체로 「크롤링 뇌」의 임의 난이도를 클리어합니다"
   },
   Task_46578_Desc = {
     Text = "기억 인코딩·혈육"
@@ -14138,7 +14608,7 @@ local Text_Task = readonly({
     Text = "클리어 「크롤링 뇌」 어떤 난이도로든"
   },
   Task_46580_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「무의식적 기억」의 아무 난이도를 클리어합니다"
+    Text = "혈육 영역 각성체를 사용하여 「무의식적 기억」의 아무 난이도를 클리어합니다"
   },
   Task_46581_Desc = {
     Text = "기억 인코딩·깊은 바다"
@@ -14147,34 +14617,34 @@ local Text_Task = readonly({
     Text = "클리어 「무의식적 기억」 아무 난이도"
   },
   Task_46583_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「망각 곡선」의 임의난이도 클리어하기"
+    Text = "카오스 경계역 각성체를 사용하여 「망각 곡선」의 임의난이도 클리어하기"
   },
   Task_46584_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「거울」의 임의의 난이도 클리어하기"
+    Text = "카오스 경계역 각성체를 사용하여 「거울」의 임의의 난이도 클리어하기"
   },
   Task_46585_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「아몬드체」의 임의의 난이도를 클리어합니다"
+    Text = "카오스 경계역 각성체를 사용하여 「아몬드체」의 임의의 난이도를 클리어합니다"
   },
   Task_46586_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용해 「크롤링 뇌」의 임의 난이도를 클리어하기"
+    Text = "혼돈 영역 각성체를 사용해 「크롤링 뇌」의 임의 난이도를 클리어하기"
   },
   Task_46587_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「무의식적 기억」의 임의의 난이도를 클리어합니다"
+    Text = "혼돈 영역 각성체를 사용하여 「무의식적 기억」의 임의의 난이도를 클리어합니다"
   },
   Task_46588_Desc = {
-    Text = "깊은 바다 영역 깨어남체로 「거울」의 임의 난이도 클리어"
+    Text = "깊은 바다 영역 각성체로 「거울」의 임의 난이도 클리어"
   },
   Task_46589_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용해 「망각 곡선」의 임의 난이도 클리어"
+    Text = "깊은 바다 영역 각성체를 사용해 「망각 곡선」의 임의 난이도 클리어"
   },
   Task_46590_Desc = {
-    Text = "깊은 바다 영역 깨어남체로 「무의식적 기억」 임의의 난이도 클리어"
+    Text = "깊은 바다 영역 각성체로 「무의식적 기억」 임의의 난이도 클리어"
   },
   Task_46591_Desc = {
-    Text = "깊은 바다 영역의 깨어남체를 사용하여 「크롤링 뇌」의 임의의 난이도를 클리어"
+    Text = "깊은 바다 영역의 각성체를 사용하여 「크롤링 뇌」의 임의의 난이도를 클리어"
   },
   Task_46592_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「아몬드체」의 임의의 난이도를 클리어합니다"
+    Text = "깊은 바다 영역 각성체를 사용하여 「아몬드체」의 임의의 난이도를 클리어합니다"
   },
   Task_46593_Desc = {
     Text = "완료「기억 인코딩」모든 스테이지 임의의 난이도"
@@ -14189,28 +14659,28 @@ local Text_Task = readonly({
     Text = "클리어 「아몬드체」 임의의 난이도"
   },
   Task_46597_Desc = {
-    Text = "초월계역 깨어남체를 사용하여 「망각 곡선」의 임의 난이도 클리어"
+    Text = "초월계역 각성체를 사용하여 「망각 곡선」의 임의 난이도 클리어"
   },
   Task_46598_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「거울」의 임의 난이도 클리어"
+    Text = "초원차원 각성체를 사용하여 「거울」의 임의 난이도 클리어"
   },
   Task_46599_Desc = {
-    Text = "혈육 경계역을 사용하여 깨어남체로 「망각 곡선」의 임의 난이도를 클리어하기"
+    Text = "혈육 경계역을 사용하여 각성체로 「망각 곡선」의 임의 난이도를 클리어하기"
   },
   Task_46600_Desc = {
-    Text = "깨어남체 깨어남을 활용해 혈육 경계역에서 「거울」의 임의 난이도를 클리어"
+    Text = "각성체 각성을 활용해 혈육 경계역에서 「거울」의 임의 난이도를 클리어"
   },
   Task_46601_Desc = {
-    Text = "혈육 경계역을 사용하여 깨어남체로 「아몬드체」의 임의의 난이도를 클리어하기"
+    Text = "혈육 경계역을 사용하여 각성체로 「아몬드체」의 임의의 난이도를 클리어하기"
   },
   Task_46602_Desc = {
     Text = "기억 인코딩·등장"
   },
   Task_46603_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「아몬드체」의 임의의 난이도를 클리어하기"
+    Text = "초원차원 각성체를 사용하여 「아몬드체」의 임의의 난이도를 클리어하기"
   },
   Task_46604_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「크롤링 뇌」의 아무 난이도를 클리어"
+    Text = "초원차원 각성체를 사용하여 「크롤링 뇌」의 아무 난이도를 클리어"
   },
   Task_46605_Desc = {
     Text = "기억 인코딩·초원차원"
@@ -14371,28 +14841,28 @@ local Text_Task = readonly({
   },
   Task_46854_Name = {Text = "1승"},
   Task_47794_Desc = {
-    Text = "모든 영역의 무광의 영역 Ⅶ 클리어"
+    Text = "모든 영역의 무광의 영역 Ⅶ 클리어하기"
   },
   Task_47795_Desc = {
-    Text = "모든 영역의 무광의 영역 Ⅰ 클리어"
+    Text = "모든 영역의 무광의 영역 Ⅰ 클리어하기"
   },
   Task_47796_Desc = {
-    Text = "모든 영역의 무광의 영역 III 클리어"
+    Text = "모든 영역의 무광의 영역 III 클리어하기"
   },
   Task_47797_Desc = {
-    Text = "모든 영역의 무광의 영역 V 클리어"
+    Text = "모든 영역의 무광의 영역 V 클리어하기"
   },
   Task_47799_Desc = {
-    Text = "모든 영역의 무광의 영역 IV 클리어"
+    Text = "모든 영역의 무광의 영역 IV 클리어하기"
   },
   Task_47800_Desc = {
-    Text = "모든 영역의 무광의 영역 Ⅵ 클리어"
+    Text = "모든 영역의 무광의 영역 Ⅵ 클리어하기"
   },
   Task_47801_Desc = {
-    Text = "모든 영역의 무광의 영역 Ⅷ 클리어"
+    Text = "모든 영역의 무광의 영역 Ⅷ 클리어하기"
   },
   Task_47802_Desc = {
-    Text = "모든 영역의 무광의 영역 Ⅱ 클리어"
+    Text = "모든 영역의 무광의 영역 Ⅱ 클리어하기"
   },
   Task_48166_Desc = {
     Text = "로저스 등을 밀어내기"
@@ -14406,22 +14876,22 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_48733_Desc = {
-    Text = "무너진 교회와 파괴된 유물에서 박물관은 그들의 보물을 획득하고, 당신은 당신의 보물을 획득합니다. \n각자 필요한 것을 얻습니다."
+    Text = "무너진 교회와 파괴된 유물 속에서 박물관은 그들의 보물을 획득하고, 당신은 자신의 보물을 획득한다.\n각자 필요한 것을 얻는 것이다."
   },
   Task_48733_Name = {
-    Text = "조사 임무: 범신론"
+    Text = "조사 미션: 범신론"
   },
   Task_48733_UnlockCondDesc = {
-    Text = "수호자 레벨 40에 해금"
+    Text = "수호자 조사 등급 40레벨 달성 시 해제"
   },
   Task_48734_CompleteCondDesc = {
     Text = "총 레벨 ≥ {s1}"
   },
   Task_48734_Desc = {
-    Text = "당신의 인식을 잊어버리세요, 당신의 목적을 잊어버리세요. \n진실타래이 무엇인지, 그것들이 당신에게 말해줄 것입니다."
+    Text = "당신의 인식을 망각해라. 당신의 목적을 망각해라.\n진실이 무엇인지, 그것들이 당신에게 말해줄 터이니."
   },
   Task_48734_Name = {
-    Text = "조사 임무: 선험적 이론"
+    Text = "조사 미션: 선험적 이론"
   },
   Task_48734_UnlockCondDesc = {
     Text = "수호자 조사 등급 30레벨 달성 시 해제"
@@ -14430,25 +14900,25 @@ local Text_Task = readonly({
     Text = "총 레벨 ≥ {s1}"
   },
   Task_48735_Desc = {
-    Text = "지리는 고위자의 거짓말이다.\n등고선에 주의하라."
+    Text = "지리라는 것은 높은 사람들이 꾸며낸 거짓말이다.\n등고선에 주의하자."
   },
   Task_48735_Name = {
-    Text = "조사 임무: 측량 조사"
+    Text = "조사 미션: 측량 조사"
   },
   Task_48735_UnlockCondDesc = {
-    Text = "수호자 20 레벨 오픈"
+    Text = "수호자 조사 등급 20레벨 달성 시 해제"
   },
   Task_48736_CompleteCondDesc = {
     Text = "총 레벨 ≥ {s1}"
   },
   Task_48736_Desc = {
-    Text = "두 가지의 신뢰할 수 없는 약속과 잊기 힘든 꿈을 얻었습니다."
+    Text = "신뢰할 수 없는 두 가지의 약속과 잊기 힘든 꿈을 얻었다."
   },
   Task_48736_Name = {
-    Text = "조사 임무: 비경의 환영"
+    Text = "조사 미션: 비경의 환영"
   },
   Task_48736_UnlockCondDesc = {
-    Text = "수호자 레벨 50에 해금"
+    Text = "수호자 조사 등급 50레벨 달성 시 해제"
   },
   Task_48775_Desc = {
     Text = "리리의 동조율이 10레벨에 도달했습니다."
@@ -14741,7 +15211,7 @@ local Text_Task = readonly({
     Text = "내 차례야!이야"
   },
   Task_49776_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_49776_Name = {
     Text = "무한의 포옹"
@@ -14783,7 +15253,7 @@ local Text_Task = readonly({
     Text = "내 차례야!이야"
   },
   Task_49783_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_49783_Name = {
     Text = "무한의 포옹"
@@ -15146,7 +15616,7 @@ local Text_Task = readonly({
     Text = "망념의 울림 Ⅳ"
   },
   Task_51106_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「스케줄 미스터리」에서 2번 승리하십시오"
+    Text = "깊은 바다 영역 각성체를 사용하여 「스케줄 미스터리」에서 2번 승리하십시오"
   },
   Task_51107_Desc = {
     Text = "완료 「스케줄 미스터리·클리어」의 모든 태스크"
@@ -15161,22 +15631,22 @@ local Text_Task = readonly({
     Text = "【폐기됨】"
   },
   Task_51110_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용해 「스케줄 미스터리」에서 1회 승리"
+    Text = "깊은 바다 영역 각성체를 사용해 「스케줄 미스터리」에서 1회 승리"
   },
   Task_51111_Desc = {
     Text = "스케줄 미스터리·경계역"
   },
   Task_51112_Desc = {
-    Text = "카오스 경계역의 깨어남체를 사용하여 「스케줄 미스터리」에서 1회 승리하기"
+    Text = "카오스 경계역의 각성체를 사용하여 「스케줄 미스터리」에서 1회 승리하기"
   },
   Task_51113_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「스케줄 미스터리」에서 2번 승리하기"
+    Text = "초원차원 각성체를 사용하여 「스케줄 미스터리」에서 2번 승리하기"
   },
   Task_51114_Desc = {
     Text = "클리어 ‘카타시스’ 임의 난이도"
   },
   Task_51115_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「스케줄 미스터리」에서 두 번 승리하기"
+    Text = "카오스 경계역 각성체를 사용하여 「스케줄 미스터리」에서 두 번 승리하기"
   },
   Task_51116_Desc = {
     Text = "클리어 「가면 코미디」 임의 난이도"
@@ -15185,7 +15655,7 @@ local Text_Task = readonly({
     Text = "클리어 「삼일률」 아무 난이도"
   },
   Task_51118_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「스케줄 미스터리」에서 1번 승리하기"
+    Text = "초원차원 각성체를 사용하여 「스케줄 미스터리」에서 1번 승리하기"
   },
   Task_51119_Desc = {
     Text = "클리어 「호광이론」 모든 난이도"
@@ -15194,7 +15664,7 @@ local Text_Task = readonly({
     Text = "클리어 「극작 피라미드」 임의 난이도"
   },
   Task_51121_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「스케줄 미스터리」에서 1회 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「스케줄 미스터리」에서 1회 승리"
   },
   Task_51122_Desc = {
     Text = "클리어 「드라마의 네 번째 벽」 어떤 난이도로든"
@@ -15206,7 +15676,7 @@ local Text_Task = readonly({
     Text = "스케줄 미스터리·클리어"
   },
   Task_51125_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「스케줄 미스터리」에서 두 번 승리하세요"
+    Text = "혈육 경계역의 각성체를 사용하여 「스케줄 미스터리」에서 두 번 승리하세요"
   },
   Task_51126_Desc = {
     Text = "클리어 「장면 정지 순간」 모든 난이도"
@@ -15257,7 +15727,7 @@ local Text_Task = readonly({
     Text = "「영누이 제단」에 제물 바쳐 200회 보상 획득"
   },
   Task_52282_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「심연의 제사」에서 2번 승리하라"
+    Text = "카오스 경계역 각성체를 사용하여 「심연의 제사」에서 2번 승리하라"
   },
   Task_52283_Desc = {
     Text = "심연의 제사·클리어"
@@ -15266,19 +15736,19 @@ local Text_Task = readonly({
     Text = "클리어 「증언」 모든 난이도"
   },
   Task_52285_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「심연의 제사」에서 1 회 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「심연의 제사」에서 1 회 승리"
   },
   Task_52286_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용해 「심연의 제사」에서 2번 승리하기"
+    Text = "깊은 바다 영역 각성체를 사용해 「심연의 제사」에서 2번 승리하기"
   },
   Task_52287_Desc = {
     Text = "클리어 「신념」 아무 난이도"
   },
   Task_52288_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「심연의 제사」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「심연의 제사」에서 1회 승리"
   },
   Task_52289_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「심연의 제사」에서 1회 승리하기"
+    Text = "혈육 경계역의 각성체를 사용하여 「심연의 제사」에서 1회 승리하기"
   },
   Task_52290_Desc = {
     Text = "심연의 제사·경계역"
@@ -15305,16 +15775,16 @@ local Text_Task = readonly({
     Text = "클리어 「동요」 모든 난이도"
   },
   Task_52298_Desc = {
-    Text = "혈육 경계역 깨어남체를 사용하여 「심연의 제사」에서 2번 승리하세요"
+    Text = "혈육 경계역 각성체를 사용하여 「심연의 제사」에서 2번 승리하세요"
   },
   Task_52299_Desc = {
-    Text = "초월계역 깨어남체를 사용하여 「심연의 제사」에서 1회 승리"
+    Text = "초월계역 각성체를 사용하여 「심연의 제사」에서 1회 승리"
   },
   Task_52300_Desc = {
     Text = "클리어 「강림」 모든 난이도"
   },
   Task_52301_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「심연의 제사」에서 2회 승리하기"
+    Text = "초원차원 각성체를 사용하여 「심연의 제사」에서 2회 승리하기"
   },
   Task_52302_Desc = {
     Text = "심연의 응답"
@@ -15323,16 +15793,16 @@ local Text_Task = readonly({
     Text = "「심연의 제사·클리어」와 「심연의 응답」 모든 태스크 완료"
   },
   Task_53694_Desc = {
-    Text = "「정수 활성 이온」 1000 달성"
+    Text = "「정수 활성 이온」 1000 달성하기"
   },
   Task_53695_Desc = {
     Text = "누적 20회 파견 완료"
   },
   Task_53696_Desc = {
-    Text = "등교 신고 첫날"
+    Text = "등교 신고 1일차"
   },
   Task_53697_Desc = {
-    Text = "카오스 경계역 깨어남체로 3승을 거두세요"
+    Text = "카오스 경계역 각성체로 3승을 거두세요"
   },
   Task_53698_Desc = {
     Text = "동창회에서 다른 사람에게 10번 좋아요를 누르기"
@@ -15341,7 +15811,7 @@ local Text_Task = readonly({
     Text = "등교 신고 6일차"
   },
   Task_53700_Desc = {
-    Text = "등교 신고 5일째"
+    Text = "등교 신고 5일차"
   },
   Task_53701_Desc = {
     Text = "네번째 날"
@@ -15352,22 +15822,22 @@ local Text_Task = readonly({
   },
   Task_53704_Desc = {Text = "첫날"},
   Task_53705_Desc = {
-    Text = "초원차원 경계역 깨어남체를 사용하여 3번 승리하세요"
+    Text = "초원차원 경계역 각성체를 사용하여 3번 승리하세요"
   },
   Task_53706_Desc = {
     Text = "등교 신고 4일차"
   },
   Task_53707_Desc = {
-    Text = "혈육 경계역에서 깨어남한 깨어남체로 3회의 승리를 거두세요"
+    Text = "혈육 경계역에서 각성한 각성체로 3회의 승리를 거두세요"
   },
   Task_53708_Desc = {
-    Text = "깊은 바다 영역 깨어남체로 3승을 거두세요"
+    Text = "깊은 바다 영역 각성체로 3승을 거두세요"
   },
   Task_53709_Desc = {
     Text = "등교 신고 2일차"
   },
   Task_53710_Desc = {
-    Text = "깨어남체 육성을 1회 완료"
+    Text = "각성체 육성을 1회 완료"
   },
   Task_53711_Desc = {
     Text = "누적 소모 50000 장미 금권"
@@ -15382,19 +15852,19 @@ local Text_Task = readonly({
     Text = "누적 사용 50만 장미 금권"
   },
   Task_53715_Desc = {
-    Text = "아무 깨어남 이벤트에서 20회 누적 깨어남 의식 진행"
+    Text = "아무 각성 이벤트에서 20회 누적 각성 의식 진행"
   },
   Task_53716_Desc = {
     Text = "클리어 무광의 경계 또는 초월적 존재"
   },
   Task_53717_Desc = {
-    Text = "동문의 깨어남체를 사용하여 10번 도우미 전투"
+    Text = "동문의 각성체를 사용하여 10번 도우미 전투"
   },
   Task_53718_Desc = {
-    Text = "등교 신고 3일째"
+    Text = "등교 신고 3일차"
   },
   Task_53719_Desc = {
-    Text = "동문의 깨어남체를 도우미로 사용"
+    Text = "동문의 각성체를 도우미로 사용"
   },
   Task_53720_Desc = {
     Text = "상점에서 금권을 사용하여 3회 교환"
@@ -15403,7 +15873,7 @@ local Text_Task = readonly({
     Text = "영페닌 180포인트 소모"
   },
   Task_53722_Desc = {
-    Text = "파견 3회 실타래행"
+    Text = "파견 3회 실행"
   },
   Task_53723_Desc = {
     Text = "등교 신고 7일차"
@@ -15412,13 +15882,13 @@ local Text_Task = readonly({
     Text = "「기초 활성 이온」 1000 달성"
   },
   Task_53725_Desc = {
-    Text = "1회 깨어남체 체험판 스테이지를 완료하세요"
+    Text = "1회 각성체 체험판 스테이지를 완료하세요"
   },
   Task_53726_Desc = {
-    Text = "깨어남 1회 진행"
+    Text = "각성 1회 진행"
   },
   Task_53982_Desc = {
-    Text = "카오스 경계역의 깨어남체를 사용하여 「장미의 추억」에서 한 번 승리하기"
+    Text = "카오스 경계역의 각성체를 사용하여 「장미의 추억」에서 한 번 승리하기"
   },
   Task_53983_Desc = {
     Text = "클리어 「인형 게임」 아무 난이도"
@@ -15427,22 +15897,22 @@ local Text_Task = readonly({
     Text = "클리어 「시선」 모든 난이도"
   },
   Task_53985_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「장미의 추억」에서 2번 승리하세요"
+    Text = "혈육 경계역의 각성체를 사용하여 「장미의 추억」에서 2번 승리하세요"
   },
   Task_53986_Desc = {
-    Text = "혈육계역의 깨어남체를 사용하여 「장미의 추억」에서 1회 승리하기"
+    Text = "혈육계역의 각성체를 사용하여 「장미의 추억」에서 1회 승리하기"
   },
   Task_53987_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「장미의 추억」에서 2회 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「장미의 추억」에서 2회 승리"
   },
   Task_53988_Desc = {
     Text = "장미의 추억·경계역"
   },
   Task_53989_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「장미의 추억」에서 한 번 승리하기"
+    Text = "깊은 바다 영역 각성체를 사용하여 「장미의 추억」에서 한 번 승리하기"
   },
   Task_53990_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「장미의 추억」에서 2번 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「장미의 추억」에서 2번 승리"
   },
   Task_53991_Desc = {
     Text = "완료 「장미의 추억·클리어」 모든 태스크"
@@ -15451,7 +15921,7 @@ local Text_Task = readonly({
     Text = "클리어 「미완의 대본」 임의의 난이도"
   },
   Task_53993_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「장미의 추억」에서 1회 승리"
+    Text = "초원차원 각성체를 사용하여 「장미의 추억」에서 1회 승리"
   },
   Task_53994_Desc = {
     Text = "클리어 「장미의 각도」 어떤 난이도든"
@@ -15460,7 +15930,7 @@ local Text_Task = readonly({
     Text = "장미의 추억·클리어"
   },
   Task_53996_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「장미의 추억」에서 2번 승리"
+    Text = "초원차원 각성체를 사용하여 「장미의 추억」에서 2번 승리"
   },
   Task_53997_Desc = {
     Text = "클리어 「장다리 아저씨」 의 임의 난이도"
@@ -15563,91 +16033,91 @@ local Text_Task = readonly({
     Text = "누적 100,000 원액 추출하기"
   },
   Task_55092_Desc = {
-    Text = "이번 장의 모든 임무를 완료하여 보상 수령"
+    Text = "이번 장의 모든 미션을 완료하여 보상 수령"
   },
   Task_55092_Name = {
     Text = "영역 숙련 Ⅶ"
   },
   Task_55093_Desc = {
-    Text = "이번 장의 모든 임무를 완료하여 보상 수령"
+    Text = "이번 장의 모든 미션을 완료하여 보상 수령"
   },
   Task_55093_Name = {
     Text = "영역 숙련 Ⅵ"
   },
   Task_55094_Desc = {
-    Text = "혈육 영역 깨어남체 3명 레벨 60 달성"
+    Text = "혈육 영역 각성체 3명 레벨 60 달성하기"
   },
   Task_55094_Name = {
     Text = "혈육 숙련 Ⅶ"
   },
   Task_55095_Desc = {
-    Text = "심해 영역 깨어남체 3명 레벨 60 달성"
+    Text = "심해 영역 각성체 3명 레벨 60 달성하기"
   },
   Task_55095_Name = {
     Text = "심해 숙련 Ⅶ"
   },
   Task_55096_Desc = {
-    Text = "혼돈 영역 깨어남체 3명 레벨 60 달성"
+    Text = "혼돈 영역 각성체 3명 레벨 60 달성하기"
   },
   Task_55096_Name = {
     Text = "혼돈 숙련 Ⅶ"
   },
   Task_55097_Desc = {
-    Text = "이번 장의 모든 임무를 완료하여 보상 수령"
+    Text = "이번 장의 모든 미션을 완료하여 보상 수령"
   },
   Task_55097_Name = {
     Text = "영역 숙련 Ⅷ"
   },
   Task_55098_Desc = {
-    Text = "초차원 영역 깨어남체 3명 레벨 60 달성"
+    Text = "초차원 영역 각성체 3명 레벨 60 달성하기"
   },
   Task_55098_Name = {
     Text = "초차원 숙련 Ⅶ"
   },
   Task_55099_Desc = {
-    Text = "초차원 영역 깨어남체 1명 레벨 60 달성"
+    Text = "초차원 영역 각성체 1명 레벨 60 달성하기"
   },
   Task_55099_Name = {
     Text = "초차원 숙련 VI"
   },
   Task_55100_Desc = {
-    Text = "혼돈 영역 깨어남체 1명 레벨 60 달성"
+    Text = "혼돈 영역 각성체 1명 레벨 60 달성하기"
   },
   Task_55100_Name = {
     Text = "혼돈 숙련 VI"
   },
   Task_55101_Desc = {
-    Text = "심해 영역 깨어남체 1명 레벨 60 달성"
+    Text = "심해 영역 각성체 1명 레벨 60 달성하기"
   },
   Task_55101_Name = {
     Text = "심해 숙련 VI"
   },
   Task_55102_Desc = {
-    Text = "혈육 영역 깨어남체 1명 레벨 60 달성"
+    Text = "혈육 영역 각성체 1명 레벨 60 달성하기"
   },
   Task_55102_Name = {
     Text = "혈육 숙련 VI"
   },
   Task_55103_Desc = {
-    Text = "초차원 영역 깨어남체 6명 레벨 60 달성"
+    Text = "초차원 영역 각성체 6명 레벨 60 달성하기"
   },
   Task_55103_Name = {
     Text = "초차원 숙련 Ⅷ"
   },
   Task_55104_Desc = {
-    Text = "심해 영역 깨어남체 6명 레벨 60 달성"
+    Text = "심해 영역 각성체 6명 레벨 60 달성하기"
   },
   Task_55104_Name = {
     Text = "심해 숙련 Ⅷ"
   },
   Task_55105_Desc = {
-    Text = "혈육 영역 깨어남체 6명 레벨 60 달성"
+    Text = "혈육 영역 각성체 6명 레벨 60 달성하기"
   },
   Task_55105_Name = {
     Text = "혈육 숙련 Ⅷ"
   },
   Task_55106_Desc = {
-    Text = "혼돈 영역 깨어남체 6명 레벨 60 달성"
+    Text = "혼돈 영역 각성체 6명 레벨 60 달성하기"
   },
   Task_55106_Name = {
     Text = "혼돈 숙련 Ⅷ"
@@ -15662,13 +16132,13 @@ local Text_Task = readonly({
     Text = "코레트의 꽃집"
   },
   Task_55180_Desc = {
-    Text = "카오스 경계역 깨어남체로 「정원의 추억」에서 2번 승리하기"
+    Text = "카오스 경계역 각성체로 「정원의 추억」에서 2번 승리하기"
   },
   Task_55181_Desc = {
     Text = "클리어 「작은 왕국」 임의의 난이도"
   },
   Task_55182_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「정원의 추억」에서 한 번 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「정원의 추억」에서 한 번 승리"
   },
   Task_55183_Desc = {
     Text = "정원의 추억·클리어"
@@ -15686,7 +16156,7 @@ local Text_Task = readonly({
     Text = "클리어 「재」 아무 난이도"
   },
   Task_55188_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「정원의 추억」에서 두 번 승리하기"
+    Text = "혈육 경계역의 각성체를 사용하여 「정원의 추억」에서 두 번 승리하기"
   },
   Task_55189_Desc = {
     Text = "「계개화원」에서 시를 교환하여 200회 보상 획득"
@@ -15695,7 +16165,7 @@ local Text_Task = readonly({
     Text = "「계개화원」에서 시문을 교환하여 100번의 보상 획득"
   },
   Task_55191_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용해 「정원의 추억」에서 1회 승리"
+    Text = "혈육 경계역의 각성체를 사용해 「정원의 추억」에서 1회 승리"
   },
   Task_55192_Desc = {
     Text = "통관 특수 임무 기록 「장미의 거처」"
@@ -15710,16 +16180,16 @@ local Text_Task = readonly({
     Text = "「아이리스 정원」에서 시문을 교환하여 200번의 보상 획득"
   },
   Task_55196_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「정원의 추억」에서 1회 승리."
+    Text = "초원차원 각성체를 사용하여 「정원의 추억」에서 1회 승리."
   },
   Task_55197_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「정원의 추억」에서 2번 승리하세요"
+    Text = "초원차원 각성체를 사용하여 「정원의 추억」에서 2번 승리하세요"
   },
   Task_55198_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「정원의 추억」에서 2번 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「정원의 추억」에서 2번 승리"
   },
   Task_55199_Desc = {
-    Text = "깊은 바다 영역의 깨어남체를 사용하여 「정원의 추억」에서 1회 승리하기"
+    Text = "깊은 바다 영역의 각성체를 사용하여 「정원의 추억」에서 1회 승리하기"
   },
   Task_55200_Desc = {
     Text = "「아이리스 정원」에서 시문을 교환하여 100번의 응답 획득"
@@ -15729,25 +16199,25 @@ local Text_Task = readonly({
   },
   Task_55426_Name = {Text = "목표"},
   Task_55852_Desc = {
-    Text = "깨어남체 1명 70레벨 달성"
+    Text = "각성체 1명 70레벨 달성하기"
   },
-  Task_55852_Name = {Text = "임무 2"},
+  Task_55852_Name = {Text = "미션 2"},
   Task_55853_Desc = {
-    Text = "메인 스토리 조사·제7장 보통 완료"
+    Text = "메인 스토리 조사·제7장 보통 완료하기"
   },
-  Task_55853_Name = {Text = "임무 3"},
+  Task_55853_Name = {Text = "미션 3"},
   Task_55854_Desc = {
-    Text = "깨어남체 4명 62레벨 달성"
+    Text = "각성체 4명 62레벨 달성하기"
   },
-  Task_55854_Name = {Text = "임무 1"},
+  Task_55854_Name = {Text = "미션 1"},
   Task_55855_Desc = {
-    Text = "임의의 깨어남체 인격 심화 4레벨 달성"
+    Text = "임의의 각성체 인격 심화 4레벨 달성하기"
   },
-  Task_55855_Name = {Text = "임무 4"},
+  Task_55855_Name = {Text = "미션 4"},
   Task_55856_Desc = {
-    Text = "융재 특훈 점수 150점 달성"
+    Text = "융재 특훈 점수 150점 달성하기"
   },
-  Task_55856_Name = {Text = "임무 5"},
+  Task_55856_Name = {Text = "미션 5"},
   Task_55857_Desc = {
     Text = "이번 단계의 모든 미션을 완료하여 보상 수령"
   },
@@ -15757,25 +16227,25 @@ local Text_Task = readonly({
   },
   Task_55858_Name = {Text = "제7단계"},
   Task_55859_Desc = {
-    Text = "깨어남체 1명 62레벨 달성"
+    Text = "각성체 1명 62레벨 달성"
   },
-  Task_55859_Name = {Text = "임무 2"},
+  Task_55859_Name = {Text = "미션 2"},
   Task_55860_Desc = {
     Text = "메인 스토리 조사·제6장 보통 완료"
   },
-  Task_55860_Name = {Text = "임무 3"},
+  Task_55860_Name = {Text = "미션 3"},
   Task_55861_Desc = {
-    Text = "임의의 깨어남체 스킬 6레벨 달성"
+    Text = "임의의 각성체 스킬 6레벨 달성"
   },
-  Task_55861_Name = {Text = "임무 1"},
+  Task_55861_Name = {Text = "미션 1"},
   Task_55862_Desc = {
-    Text = "임의의 깨어남체 재능 활성화하기"
+    Text = "임의의 각성체 특성 활성화하기"
   },
-  Task_55862_Name = {Text = "임무 4"},
+  Task_55862_Name = {Text = "미션 4"},
   Task_55863_Desc = {
-    Text = "융재 특훈 점수 50점 달성"
+    Text = "융재 특훈 점수 50점 달성하기"
   },
-  Task_55863_Name = {Text = "임무 5"},
+  Task_55863_Name = {Text = "미션 5"},
   Task_56002_Desc = {
     Text = "의식 잠수 “거인의 몰락” 어려움 완료"
   },
@@ -15825,19 +16295,19 @@ local Text_Task = readonly({
     Text = "왜곡된 광신"
   },
   Task_56103_Desc = {
-    Text = "적에게 50000단계 중독을 중첩"
+    Text = "적에게 중독 50000스택 입히기"
   },
   Task_56103_Name = {
-    Text = "현실타래의 독 Ⅲ"
+    Text = "현실의 독 Ⅲ"
   },
   Task_56104_Desc = {
-    Text = "적에게 100000층 중독을 적용"
+    Text = "적에게 중독 100000스택 입히기"
   },
   Task_56104_Name = {
-    Text = "현실타래의 독 Ⅳ"
+    Text = "현실의 독 Ⅳ"
   },
   Task_56106_Desc = {
-    Text = "6명의 80레벨 깨어남체를 보유하고"
+    Text = "6명의 80레벨 각성체를 보유하고"
   },
   Task_56106_Name = {
     Text = "「초월의 힘」Ⅴ"
@@ -15865,28 +16335,28 @@ local Text_Task = readonly({
     Text = "드림마스터"
   },
   Task_56111_Desc = {
-    Text = "8명의 80레벨 깨어남체를 보유"
+    Text = "8명의 80레벨 각성체를 보유"
   },
   Task_56111_Name = {
     Text = "「초월의 힘」Ⅵ"
   },
   Task_56112_Desc = {
-    Text = "10명의 80레벨 깨어남체를 소유"
+    Text = "10명의 80레벨 각성체를 소유"
   },
   Task_56112_Name = {
     Text = "「초월의 힘」Ⅶ"
   },
   Task_56113_Desc = {
-    Text = "8명의 깨어남체와 동조율 레벨 10 도달"
+    Text = "동조율 10레벨에 도달한 각성체 8명 보유하기"
   },
   Task_56113_Name = {
-    Text = "만나서 반갑습니다"
+    Text = "인연은 개척해나가는 법"
   },
   Task_56115_Desc = {
-    Text = "합성 재료 11111 회"
+    Text = "재료 합성 11111회 하기"
   },
   Task_56115_Name = {
-    Text = "고속으로 회전하는 용해로가 미사그에 진입합니다"
+    Text = "뭐? 고속 질주하는 도가니가 미사그에 온다고?"
   },
   Task_56116_Desc = {
     Text = "레벨 12의 미스터리 200개 소유"
@@ -15895,94 +16365,94 @@ local Text_Task = readonly({
     Text = "금지된 수호자 Ⅳ"
   },
   Task_56117_Desc = {
-    Text = "4명의 깨어남체와 동조율을 레벨 10에 도달"
+    Text = "동조율 10레벨에 도달한 각성체 4명 보유하기"
   },
   Task_56117_Name = {
-    Text = "궁합 콤비 Ⅸ"
+    Text = "궁합이 찰떡이네 Ⅸ"
   },
   Task_56118_Desc = {
-    Text = "깨어남체 스킬 400번 업그레이드"
+    Text = "각성체 스킬 400회 강화하기"
   },
   Task_56118_Name = {
-    Text = "「무공 숙련」Ⅱ"
+    Text = "「무공 숙련」 Ⅱ"
   },
   Task_56120_Desc = {
-    Text = "30명의 80레벨 깨어남체 보유"
+    Text = "30명의 80레벨 각성체 보유"
   },
   Task_56120_Name = {
     Text = "무에 대한 선전포고 Ⅲ"
   },
   Task_56121_Desc = {
-    Text = "80레벨 깨어남체 25명 보유"
+    Text = "80레벨 각성체 25명 보유"
   },
   Task_56121_Name = {
     Text = "무에 대한 선전포고Ⅱ"
   },
   Task_56122_Desc = {
-    Text = "20명의 80레벨 깨어남체를 소유"
+    Text = "20명의 80레벨 각성체를 소유"
   },
   Task_56122_Name = {
     Text = "무에 대한 선전포고Ⅰ"
   },
   Task_56123_Desc = {
-    Text = "15명의 80레벨 깨어남체를 보유"
+    Text = "15명의 80레벨 각성체를 보유"
   },
   Task_56123_Name = {
     Text = "「초월의 힘」Ⅷ"
   },
   Task_56126_Desc = {
-    Text = "40명의 80레벨 깨어남체를 보유하고 있다"
+    Text = "40명의 80레벨 각성체를 보유하고 있다"
   },
   Task_56126_Name = {
     Text = "무에 대한 선전포고Ⅴ"
   },
   Task_56127_Desc = {
-    Text = "35명의 80레벨 깨어남체를 소유"
+    Text = "35명의 80레벨 각성체를 소유"
   },
   Task_56127_Name = {
     Text = "무에 대한 선전포고 Ⅳ"
   },
   Task_56128_Desc = {
-    Text = "누적 소모 250000 검은 인장"
+    Text = "검은 인장 누적 250000 소모하기"
   },
   Task_56128_Name = {
-    Text = "환영합니다「빛」Ⅴ"
+    Text = "「빛」으로 한 걸음 Ⅴ"
   },
   Task_56129_Desc = {
-    Text = "누적 소모 1000000 검은 인장"
+    Text = "검은 인장 누적 1000000 소모하기"
   },
   Task_56129_Name = {
-    Text = "환영합니다「빛」Ⅶ"
+    Text = "「빛」으로 한 걸음 Ⅶ"
   },
   Task_56130_Desc = {
-    Text = "누적 소모 500000 검은 인장"
+    Text = "검은 인장 누적 500000 소모하기"
   },
   Task_56130_Name = {
-    Text = "환영합니다「빛」Ⅵ"
+    Text = "「빛」으로 한 걸음 Ⅵ"
   },
   Task_56131_Desc = {
-    Text = "깨어남체 스킬 800회 업그레이드"
+    Text = "각성체 스킬 800회 강화하기"
   },
   Task_56131_Name = {
     Text = "「무공 숙련」Ⅵ"
   },
   Task_56132_Desc = {
-    Text = "깨어남체 스킬 700번 업그레이드"
+    Text = "각성체 스킬 700회 강화하기"
   },
   Task_56132_Name = {
     Text = "「무공 숙련」Ⅴ"
   },
   Task_56133_Desc = {
-    Text = "깨어남체 스킬 600번 업그레이드"
+    Text = "각성체 스킬 600회 강화하기"
   },
   Task_56133_Name = {
-    Text = "「무공 숙련」Ⅳ"
+    Text = "「무공 숙련」 Ⅳ"
   },
   Task_56134_Desc = {
-    Text = "깨어남체 스킬 500번 업그레이드"
+    Text = "각성체 스킬 500회 강화하기"
   },
   Task_56134_Name = {
-    Text = "「무공 숙련」Ⅲ"
+    Text = "「무공 숙련」 Ⅲ"
   },
   Task_56135_Desc = {
     Text = "미스틱 트랜스크립트 완료 5000회"
@@ -16003,10 +16473,10 @@ local Text_Task = readonly({
     Text = "초안으로 돌아가자!"
   },
   Task_56138_Desc = {
-    Text = "깨어남체 스킬 900회 업그레이드"
+    Text = "각성체 스킬 900회 강화하기"
   },
   Task_56138_Name = {
-    Text = "「무공 숙련」Ⅶ"
+    Text = "「무공 숙련」 Ⅶ"
   },
   Task_56140_Desc = {
     Text = "10000번 미스틱 트랜스크립트 완료"
@@ -16045,7 +16515,7 @@ local Text_Task = readonly({
     Text = "무상의 지배자"
   },
   Task_56179_Desc = {
-    Text = "업그레이드 깨어남체 스킬 300회"
+    Text = "각성체 스킬 300회 강화하기"
   },
   Task_56179_Name = {
     Text = "「무공 숙련」Ⅰ"
@@ -16143,13 +16613,13 @@ local Text_Task = readonly({
     Text = "클리어 「행형자」 임의의 난이도"
   },
   Task_56414_Desc = {
-    Text = "다크 유터스·클리어"
+    Text = "암흑의 모태·클리어"
   },
   Task_56415_Desc = {
     Text = "클리어 「포장천」 모든 난이도"
   },
   Task_56416_Desc = {
-    Text = "다크 유터스·경계역"
+    Text = "암흑의 모태·영역"
   },
   Task_56417_Desc = {
     Text = "클리어 「잠복」 모든 난이도"
@@ -16170,16 +16640,16 @@ local Text_Task = readonly({
     Text = "클리어 「행형자」 광기 난이도"
   },
   Task_57123_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「다크 유터스」에서 2번 승리하기"
+    Text = "깊은 바다 영역 각성체를 사용하여 「다크 유터스」에서 2번 승리하기"
   },
   Task_57124_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「다크 유터스」에서 2번 승리하세요"
+    Text = "초원차원 각성체를 사용하여 「다크 유터스」에서 2번 승리하세요"
   },
   Task_57125_Desc = {
     Text = "클리어 「그의 강림」 광기 난이도"
   },
   Task_57126_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「다크 유터스」에서 1회 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「다크 유터스」에서 1회 승리"
   },
   Task_57127_Desc = {
     Text = "클리어 「시공의 구멍」 광기 난이도"
@@ -16188,43 +16658,37 @@ local Text_Task = readonly({
     Text = "클리어 「노란 별」 광기의 난이도"
   },
   Task_57129_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「다크 유터스」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「다크 유터스」에서 1회 승리"
   },
   Task_57130_Desc = {
     Text = "클리어 「잠복」 광기 난이도"
   },
   Task_57131_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용해 「다크 유터스」에서 2회 승리"
+    Text = "카오스 경계역 각성체를 사용해 「다크 유터스」에서 2회 승리"
   },
   Task_57132_Desc = {
-    Text = "사용하여 혈육 경계역의 깨어남체로 「다크 유터스」에서 1회 승리"
+    Text = "사용하여 혈육 경계역의 각성체로 「다크 유터스」에서 1회 승리"
   },
   Task_57133_Desc = {
     Text = "「다크 유터스·클리어」와 「다크 유터스·경계역」의 모든 태스크 완료"
   },
   Task_57134_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「다크 유터스」에서 2번 승리하기"
+    Text = "혈육 경계역의 각성체를 사용하여 「다크 유터스」에서 2번 승리하기"
   },
   Task_57135_Desc = {
     Text = "클리어 「포장천」 광기의 난이도"
   },
   Task_57136_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「다크 유터스」에서 1회 승리"
+    Text = "초원차원 각성체를 사용하여 「다크 유터스」에서 1회 승리"
   },
   Task_57137_Desc = {
-    Text = "다크 유터스·광기"
+    Text = "암흑의 모태·광기"
   },
   Task_57369_Desc = {
     Text = "클리어 「나뭇가지를 물고」 아무 난이도에서"
   },
-  Task_57370_Desc = {
-    Text = "월야전설·광기"
-  },
   Task_57371_Desc = {
     Text = "클리어 「미스터리 룸」 어떤 난이도든"
-  },
-  Task_57372_Desc = {
-    Text = "월야전설·클리어"
   },
   Task_57373_Desc = {
     Text = "클리어 「나뭇가지를 물고」 광기 난이도"
@@ -16233,13 +16697,13 @@ local Text_Task = readonly({
     Text = "클리어 「무두체」 임의 난이도"
   },
   Task_57375_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용해 「월야전설」에서 2회 승리"
+    Text = "카오스 경계역 각성체를 사용해 「월야전설」에서 2회 승리"
   },
   Task_57376_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「월야전설」에서 2번 승리하세요"
+    Text = "혈육 경계역의 각성체를 사용하여 「월야전설」에서 2번 승리하세요"
   },
   Task_57377_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「월야전설」에서 한 번 승리하기"
+    Text = "혈육 경계역의 각성체를 사용하여 「월야전설」에서 한 번 승리하기"
   },
   Task_57378_Desc = {
     Text = "클리어 「불청객」 광기 난이도"
@@ -16254,16 +16718,16 @@ local Text_Task = readonly({
     Text = "클리어 「미스터리 룸」 광기 난이도"
   },
   Task_57382_Desc = {
-    Text = "초월계역 깨어남체를 사용하여 「월야전설」에서 1회 승리"
+    Text = "초월계역 각성체를 사용하여 「월야전설」에서 1회 승리"
   },
   Task_57383_Desc = {
-    Text = "초월계역 깨어남체를 사용하여 「월야전설」에서 2번 승리하라"
+    Text = "초월계역 각성체를 사용하여 「월야전설」에서 2번 승리하라"
   },
   Task_57384_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「월야전설」에서 한 번 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「월야전설」에서 한 번 승리"
   },
   Task_57385_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「월야전설」에서 2번 승리하기"
+    Text = "깊은 바다 영역 각성체를 사용하여 「월야전설」에서 2번 승리하기"
   },
   Task_57386_Desc = {
     Text = "클리어 「행운의 평민」 아무 난이도"
@@ -16278,10 +16742,10 @@ local Text_Task = readonly({
     Text = "클리어 「불청객」 어떤 난이도든지"
   },
   Task_57390_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「월야전설」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「월야전설」에서 1회 승리"
   },
   Task_57391_Desc = {
-    Text = "월야전설·경계역"
+    Text = "월야전설·영역"
   },
   Task_57392_Desc = {
     Text = "클리어 「탐정의 친구」 광기 난이도"
@@ -16434,7 +16898,7 @@ local Text_Task = readonly({
     Text = "조사 이벤트 「{s1}」 완료"
   },
   Task_58500_Desc = {
-    Text = "홍명의 소리·클리어"
+    Text = "울려퍼지는 굉음·클리어"
   },
   Task_58501_Desc = {
     Text = "클리어 「관현편성」 광기 난이도"
@@ -16464,16 +16928,16 @@ local Text_Task = readonly({
     Text = "클리어 「여운」 아무 난이도"
   },
   Task_58510_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「홍명의 소리」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「홍명의 소리」에서 1회 승리"
   },
   Task_58511_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「홍명의 소리」에서 2번 승리하십시오"
+    Text = "카오스 경계역 각성체를 사용하여 「홍명의 소리」에서 2번 승리하십시오"
   },
   Task_58512_Desc = {
     Text = "클리어 「미로의 꿈길」 임의 난이도"
   },
   Task_58513_Desc = {
-    Text = "홍명의 소리·경계역"
+    Text = "울려퍼지는 굉음·영역"
   },
   Task_58514_Desc = {
     Text = "클리어 「여운」 난이도 광기"
@@ -16482,7 +16946,7 @@ local Text_Task = readonly({
     Text = "클리어 「소보무곡」 임의의 난이도"
   },
   Task_58516_Desc = {
-    Text = "홍명의 소리·광기"
+    Text = "울려퍼지는 굉음·광기"
   },
   Task_58517_Desc = {
     Text = "클리어 「빠른 판자」 임의 난이도"
@@ -16500,10 +16964,10 @@ local Text_Task = readonly({
     Text = "클리어 「느린 템포」 임의 난이도"
   },
   Task_58522_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「홍명의 소리」에서 2번 승리하기"
+    Text = "깊은 바다 영역 각성체를 사용하여 「홍명의 소리」에서 2번 승리하기"
   },
   Task_58523_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「홍명의 소리」에서 1번 승리하기."
+    Text = "깊은 바다 영역 각성체를 사용하여 「홍명의 소리」에서 1번 승리하기."
   },
   Task_58524_Desc = {
     Text = "클리어 「막 내리기」 아무 난이도"
@@ -16515,10 +16979,10 @@ local Text_Task = readonly({
     Text = "클리어 「미로의 꿈길」 광기"
   },
   Task_58527_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「홍명의 소리」에서 2번 승리하기"
+    Text = "초원차원 각성체를 사용하여 「홍명의 소리」에서 2번 승리하기"
   },
   Task_58528_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「홍명의 소리」에서 승리"
+    Text = "초원차원 각성체를 사용하여 「홍명의 소리」에서 승리"
   },
   Task_58529_Desc = {
     Text = "클리어 「빠른 판자」 임의 난이도"
@@ -16545,10 +17009,10 @@ local Text_Task = readonly({
     Text = "클리어 「막 내리기」 광기 난이도"
   },
   Task_58537_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「홍명의 소리」에서 1번 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「홍명의 소리」에서 1번 승리"
   },
   Task_58538_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「홍명의 소리」에서 2번 승리하세요"
+    Text = "혈육 경계역의 각성체를 사용하여 「홍명의 소리」에서 2번 승리하세요"
   },
   Task_58989_Desc = {
     Text = "최종전에서 12턴 이내에 승리"
@@ -16727,7 +17191,7 @@ local Text_Task = readonly({
     Text = "기병의 보물창고"
   },
   Task_59019_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_59019_Name = {
     Text = "무한의 포옹"
@@ -16809,7 +17273,7 @@ local Text_Task = readonly({
     Text = "완벽한 통과"
   },
   Task_59033_Desc = {
-    Text = "모든 깨어남체가 깨어남된 상태로 클리어"
+    Text = "모든 각성체가 각성된 상태로 클리어"
   },
   Task_59033_Name = {
     Text = "무한의 포옹"
@@ -16936,58 +17400,58 @@ local Text_Task = readonly({
     Text = "조사 메인 스토리 제4장 「무성한 곳에서」 완료"
   },
   Task_60444_Desc = {
-    Text = "특훈 값이 처음으로 150에 도달했습니다"
+    Text = "특훈 값 최초 150 달성"
   },
   Task_60445_Desc = {
-    Text = "특훈 값이 처음으로 325에 도달했습니다"
+    Text = "특훈 값 최초 325 달성"
   },
   Task_60446_Desc = {
-    Text = "특훈 값이 처음으로 50 도달"
+    Text = "특훈 값 최초 50 달성"
   },
   Task_60447_Desc = {
-    Text = "특훈 값이 처음으로 100 도달"
+    Text = "특훈 값 최초 100 달성"
   },
   Task_60448_Desc = {
     Text = "조사 메인 스토리 제4장 「무성한 곳에서」 어려움 난이도 완료"
   },
   Task_60449_Desc = {
-    Text = "특훈 값이 처음으로 300에 도달했습니다"
+    Text = "특훈 값 최초 300 달성"
   },
   Task_60450_Desc = {
-    Text = "조사 메인 스토리 제2장 「밀랍인형의 이름으로」 완료"
+    Text = "조사 메인 스토리 제2장 「왁스의 이름으로」 완료"
   },
   Task_60451_Desc = {
     Text = "조사 메인 스토리 제5장 「폭풍의 눈」 어려움 난이도 완료"
   },
   Task_60452_Desc = {
-    Text = "특훈 값이 처음으로 225에 도달했습니다"
+    Text = "특훈 값 최초 225 달성"
   },
   Task_60453_Desc = {
-    Text = "조사 메인 스토리 제1장 「동부 지구의 비밀」 완료"
+    Text = "조사 메인 스토리 제1장 「동구의 비밀」 완료"
   },
   Task_60454_Desc = {
-    Text = "조사 메인 스토리 제6장 「일그러진 별들」 어려움 난이도 완료"
+    Text = "조사 메인 스토리 제6장 「역전의 별들」 어려움 난이도 완료"
   },
   Task_60455_Desc = {
-    Text = "조사 메인 스토리 제2장 「밀랍인형의 이름으로」 어려움 난이도 완료"
+    Text = "조사 메인 스토리 제2장 「왁스의 이름으로」 어려움 난이도 완료"
   },
   Task_60456_Desc = {
     Text = "조사 메인 스토리 제5장 「폭풍의 눈」 완료"
   },
   Task_60457_Desc = {
-    Text = "조사 메인 스토리 제3장 「맹견 주의」 어려움 난이도 완료"
+    Text = "조사 메인 스토리 제3장 「개 조심!」 어려움 난이도 완료"
   },
   Task_60458_Desc = {
-    Text = "조사 메인 스토리 제1장 「동부 지구의 비밀」 어려움 난이도 완료"
+    Text = "조사 메인 스토리 제1장 「동구의 비밀」 어려움 난이도 완료"
   },
   Task_60459_Desc = {
-    Text = "조사 메인 스토리 제3장 「맹견 주의」 완료"
+    Text = "조사 메인 스토리 제3장 「개 조심!」 완료"
   },
   Task_60460_Desc = {
-    Text = "조사 메인 스토리 제6장 「일그러진 별들」 완료"
+    Text = "조사 메인 스토리 제6장 「역전의 별들」 완료"
   },
   Task_60461_Desc = {
-    Text = "특훈 값이 처음으로 350에 도달했습니다"
+    Text = "특훈 값 최초 350 달성"
   },
   Task_60601_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -17503,28 +17967,28 @@ local Text_Task = readonly({
     Text = "잉크피 얻기"
   },
   Task_61157_Desc = {
-    Text = "조사 메인 스토리 제8장 「종말의 교향곡」 어려움 난이도 완료"
+    Text = "조사 메인 스토리 제8장 「최후의 교향곡」 어려움 난이도 완료"
   },
   Task_61158_Desc = {
-    Text = "조사 메인 스토리 제7장 「욕망의 강」 완료"
+    Text = "조사 메인 스토리 제7장 「욕하」 완료"
   },
   Task_61159_Desc = {
-    Text = "조사 메인 스토리 제7장 「욕망의 강」 어려움 난이도 완료"
+    Text = "조사 메인 스토리 제7장 「욕하」 어려움 난이도 완료"
   },
   Task_61160_Desc = {
-    Text = "조사 메인 스토리 제8장 「종말의 교향곡」 어려움 난이도 완료"
+    Text = "조사 메인 스토리 제8장 「최후의 교향곡」 어려움 난이도 완료"
   },
   Task_61161_Desc = {
-    Text = "조사 메인 스토리 제8장 「종말의 교향곡」 완료"
+    Text = "조사 메인 스토리 제8장 「최후의 교향곡」 완료"
   },
   Task_61162_Desc = {
-    Text = "조사 메인 스토리 제7장 「욕망의 강」 어려움 난이도 완료"
+    Text = "조사 메인 스토리 제7장 「욕하」 어려움 난이도 완료"
   },
   Task_61163_Desc = {
-    Text = "조사 메인 스토리 제7장 「욕망의 강」 완료"
+    Text = "조사 메인 스토리 제7장 「욕하」 완료"
   },
   Task_61164_Desc = {
-    Text = "조사 메인 스토리 제8장 「종말의 교향곡」 완료"
+    Text = "조사 메인 스토리 제8장 「최후의 교향곡」 완료"
   },
   Task_61186_Desc = {
     Text = "클리어 「한단 기억」 임의 난이도"
@@ -17533,7 +17997,7 @@ local Text_Task = readonly({
     Text = "클리어 「황금 도시」 임의 난이도"
   },
   Task_61188_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용해 「호수 속의 도시」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용해 「호수 속의 도시」에서 1회 승리"
   },
   Task_61189_Desc = {
     Text = "「호수 속의 도시·클리어」의 모든 태스크 완료"
@@ -17542,7 +18006,7 @@ local Text_Task = readonly({
     Text = "클리어 「계시록」 모든 난이도"
   },
   Task_61191_Desc = {
-    Text = "클리어 「진실타래」 광기 난이도"
+    Text = "클리어 「진실」 광기 난이도"
   },
   Task_61192_Desc = {
     Text = "클리어 「황금 도시」 광기의 난이도"
@@ -17554,7 +18018,7 @@ local Text_Task = readonly({
     Text = "호수 속의 도시·클리어"
   },
   Task_61195_Desc = {
-    Text = "클리어 「진실타래」 어떤 난이도든"
+    Text = "클리어 「진실」 어떤 난이도든"
   },
   Task_61196_Desc = {
     Text = "클리어 「소광란」 아무 난이도"
@@ -17563,10 +18027,10 @@ local Text_Task = readonly({
     Text = "클리어 「미라지」 임의의 난이도"
   },
   Task_61198_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「호수 속의 도시」에서 1 회 승리"
+    Text = "초원차원 각성체를 사용하여 「호수 속의 도시」에서 1 회 승리"
   },
   Task_61199_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용해 「호수 속의 도시」에서 1회 승리"
+    Text = "깊은 바다 영역 각성체를 사용해 「호수 속의 도시」에서 1회 승리"
   },
   Task_61200_Desc = {
     Text = "클리어 「미라지」 광기 난이도."
@@ -17605,7 +18069,7 @@ local Text_Task = readonly({
     Text = "호수 속의 도시·광기"
   },
   Task_61212_Desc = {
-    Text = "클리어 「진실타래」 어떤 난이도든"
+    Text = "클리어 「진실」 어떤 난이도든"
   },
   Task_61213_Desc = {
     Text = "클리어 「한단 기억」 광기 난이도"
@@ -18361,7 +18825,7 @@ local Text_Task = readonly({
     Text = "클리어 「파토」 임의 난이도"
   },
   Task_62004_Desc = {
-    Text = "야수의 야망·경계역"
+    Text = "야수의 야망·영역"
   },
   Task_62005_Desc = {
     Text = "클리어 「한겨울」 어떤 난이도로든"
@@ -18388,10 +18852,10 @@ local Text_Task = readonly({
     Text = "클리어 「산을 보다」 임의 난이도"
   },
   Task_62013_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「야수의 야망」에서 1회 승리."
+    Text = "초원차원 각성체를 사용하여 「야수의 야망」에서 1회 승리."
   },
   Task_62014_Desc = {
-    Text = "산맥의 거대한 입"
+    Text = "산맥의 동굴"
   },
   Task_62015_Desc = {
     Text = "클리어 「파토」 광기 모드"
@@ -18406,7 +18870,7 @@ local Text_Task = readonly({
     Text = "야수의 야망·클리어"
   },
   Task_62019_Desc = {
-    Text = "심해 영역 깨어남체를 이용해 「야수의 야망」에서 1회 승리"
+    Text = "심해 영역 각성체를 이용해 「야수의 야망」에서 1회 승리"
   },
   Task_62020_Desc = {
     Text = "「재생의 희망」에서 꽃봉오리를 교환하여 100회 피드백을 획득"
@@ -18421,7 +18885,7 @@ local Text_Task = readonly({
     Text = "「야수의 야망·클리어」의 모든 미션 완료"
   },
   Task_62024_Desc = {
-    Text = "혼돈 영역 깨어남체를 이용해 「야수의 야망」에서 1회 승리"
+    Text = "혼돈 영역 각성체를 이용해 「야수의 야망」에서 1회 승리"
   },
   Task_62025_Desc = {
     Text = "「재생의 희망」에서 꽃봉오리를 교환하여 200회 보상 획득"
@@ -18430,7 +18894,7 @@ local Text_Task = readonly({
     Text = "클리어 「귀환」 모든 난이도"
   },
   Task_62027_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「야수의 야망」에서 한 번 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「야수의 야망」에서 한 번 승리"
   },
   Task_62028_Desc = {
     Text = "클리어 「격투장」 임의의 난이도"
@@ -18461,7 +18925,7 @@ local Text_Task = readonly({
     Text = "레크 획득 시 기령 6"
   },
   Task_62231_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 레이크 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 레이크 기령 패키지 2"
   },
   Task_62232_Desc = {
     Text = "전금 젠킨을 획득할 때 기령 2"
@@ -18470,7 +18934,7 @@ local Text_Task = readonly({
     Text = "전금 젠킨을 획득할 때 기령 2"
   },
   Task_62232_UnlockCondDesc = {
-    Text = "활동@깨어남체 젠킨 기령 선물 패키지 0"
+    Text = "활동@웨이크업 바디 젠킨 기령 선물 패키지 1"
   },
   Task_62233_Desc = {
     Text = "전금 젠킨을 획득하면 기령 6"
@@ -18479,7 +18943,7 @@ local Text_Task = readonly({
     Text = "전금 젠킨을 획득하면 기령 6"
   },
   Task_62233_UnlockCondDesc = {
-    Text = "이벤트@젠킨 깨어남체 기령 패키지 2 이벤트"
+    Text = "이벤트@젠킨 각성체 기령 패키지 2 이벤트"
   },
   Task_62234_Desc = {
     Text = "함린을 획득할 때 기령 2 활성화"
@@ -18488,7 +18952,7 @@ local Text_Task = readonly({
     Text = "함린을 획득할 때 기령 2 활성화"
   },
   Task_62234_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 함린 기령 선물 패키지 0"
+    Text = "이벤트@웨이크업 바디 함린 기령 선물 패키지 1"
   },
   Task_62235_Desc = {
     Text = "완다 획득 시 기령 2"
@@ -18497,7 +18961,7 @@ local Text_Task = readonly({
     Text = "완다 획득 시 기령 2"
   },
   Task_62235_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 완다 기령 선물 패키지 0"
+    Text = "이벤트@웨이크업 바디 완다 기령 선물 패키지 1"
   },
   Task_62236_Desc = {
     Text = "닝피아 획득 시 기령 6"
@@ -18506,7 +18970,7 @@ local Text_Task = readonly({
     Text = "닝피아 획득 시 기령 6"
   },
   Task_62236_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 닝피아 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 닝피아 기령 패키지 2 이벤트"
   },
   Task_62237_Desc = {
     Text = "오를라를 획득할 때 기령이 2만큼 활성화됩니다"
@@ -18515,7 +18979,7 @@ local Text_Task = readonly({
     Text = "오를라를 획득할 때 기령이 2만큼 활성화됩니다"
   },
   Task_62237_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 오를라 기령 선물 패키지 0"
+    Text = "이벤트@웨이크업 바디 오를라 기령 선물 패키지 1"
   },
   Task_62238_Desc = {
     Text = "와ン다 획득 시 기령 6"
@@ -18524,7 +18988,7 @@ local Text_Task = readonly({
     Text = "와ン다 획득 시 기령 6"
   },
   Task_62238_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 완다 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 완다 기령 패키지 2"
   },
   Task_62239_Desc = {
     Text = "카시아를 획득할 때 기령 2"
@@ -18533,7 +18997,7 @@ local Text_Task = readonly({
     Text = "카시아를 획득할 때 기령 2"
   },
   Task_62239_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 카시아 기령 패키지 0"
+    Text = "이벤트@웨이크업 바디 카시아 기령 패키지 1"
   },
   Task_62240_Desc = {
     Text = "팔로스를 획득할 때 기령 2"
@@ -18542,7 +19006,7 @@ local Text_Task = readonly({
     Text = "팔로스를 획득할 때 기령 2"
   },
   Task_62240_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 팔로스 기령 패키지 1 이벤트"
+    Text = "이벤트@각성체 팔로스 기령 패키지 1 이벤트"
   },
   Task_62241_Desc = {
     Text = "함린 획득 시 기령 6"
@@ -18551,7 +19015,7 @@ local Text_Task = readonly({
     Text = "함린 획득 시 기령 6"
   },
   Task_62241_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 함린 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 함린 기령 패키지 2 이벤트"
   },
   Task_62242_Desc = {
     Text = "틴커트를 얻을 때 기령 6"
@@ -18560,7 +19024,7 @@ local Text_Task = readonly({
     Text = "틴커트를 얻을 때 기령 6"
   },
   Task_62242_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 틴커트 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 틴커트 기령 패키지 2"
   },
   Task_62243_Desc = {
     Text = "고리아를 획득할 때 기령이 6으로 활성화됩니다"
@@ -18578,7 +19042,7 @@ local Text_Task = readonly({
     Text = "틴커트를 얻을 때 기령 2"
   },
   Task_62244_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 틴커트 기령 패키지 1 이벤트"
+    Text = "이벤트@각성체 틴커트 기령 패키지 1 이벤트"
   },
   Task_62245_Desc = {
     Text = "레이아 획득 시 기령 6"
@@ -18587,7 +19051,7 @@ local Text_Task = readonly({
     Text = "레이아 획득 시 기령 6"
   },
   Task_62245_UnlockCondDesc = {
-    Text = "이벤트@레이아의 깨어남체 기령 패키지 2 이벤트"
+    Text = "이벤트@레이아의 각성체 기령 패키지 2 이벤트"
   },
   Task_62246_Desc = {
     Text = "도루 획득 시 기령 6"
@@ -18596,7 +19060,7 @@ local Text_Task = readonly({
     Text = "도루 획득 시 기령 6"
   },
   Task_62246_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 툴루 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 툴루 기령 패키지 2 이벤트"
   },
   Task_62247_Desc = {
     Text = "유우하시 획득 시 기령 2"
@@ -18605,7 +19069,7 @@ local Text_Task = readonly({
     Text = "유우하시 획득 시 기령 2"
   },
   Task_62247_UnlockCondDesc = {
-    Text = "활동@깨어남체 유우하시 기령 이벤트 0"
+    Text = "활동@웨이크업 바디 유우하시 기령 이벤트 1"
   },
   Task_62248_Desc = {
     Text = "도루 획득 시 기령 2"
@@ -18614,7 +19078,7 @@ local Text_Task = readonly({
     Text = "도루 획득 시 기령 2"
   },
   Task_62248_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 툴루 기령 선물 패키지 0"
+    Text = "이벤트@웨이크업 바디 투루 기령 선물 패키지 1"
   },
   Task_62249_Desc = {
     Text = "리리 획득 시 기령 6"
@@ -18623,7 +19087,7 @@ local Text_Task = readonly({
     Text = "리리 획득 시 기령 6"
   },
   Task_62249_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 리리 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 리리 기령 패키지 2 이벤트"
   },
   Task_62250_Desc = {
     Text = "파인트 획득 시 기령 2"
@@ -18632,7 +19096,7 @@ local Text_Task = readonly({
     Text = "파인트 획득 시 기령 2"
   },
   Task_62250_UnlockCondDesc = {
-    Text = "활동@깨어남체 파인트 기령 패키지 1 활동"
+    Text = "활동@각성체 파인트 기령 패키지 1 활동"
   },
   Task_62251_Desc = {
     Text = "다프다일을 획득할 때 기령 6"
@@ -18641,7 +19105,7 @@ local Text_Task = readonly({
     Text = "다프다일을 획득할 때 기령 6"
   },
   Task_62251_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 다프다일 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 다프다일 기령 패키지 2"
   },
   Task_62252_Desc = {
     Text = "아그리파를 획득할 때 기령 6 개방"
@@ -18650,7 +19114,7 @@ local Text_Task = readonly({
     Text = "아그리파를 획득할 때 기령 6 개방"
   },
   Task_62252_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 아그리파 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 아그리파 기령 패키지 2"
   },
   Task_62253_Desc = {
     Text = "판디아를 얻을 때 기령 2 획득"
@@ -18659,7 +19123,7 @@ local Text_Task = readonly({
     Text = "판디아를 얻을 때 기령 2 획득"
   },
   Task_62253_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 판디아 기령 패키지 1 이벤트"
+    Text = "이벤트@각성체 판디아 기령 패키지 1 이벤트"
   },
   Task_62254_Desc = {
     Text = "다프다일을 획득할 때 기령 2"
@@ -18668,7 +19132,7 @@ local Text_Task = readonly({
     Text = "다프다일을 획득할 때 기령 2"
   },
   Task_62254_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 다프다일 기령 패키지 1 이벤트"
+    Text = "이벤트@각성체 다프다일 기령 패키지 1 이벤트"
   },
   Task_62255_Desc = {
     Text = "소렐 획득 시 기령 2"
@@ -18677,7 +19141,7 @@ local Text_Task = readonly({
     Text = "소렐 획득 시 기령 2"
   },
   Task_62255_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 소렐 기령 패키지 0"
+    Text = "이벤트@웨이크업 바디 소렐 기령 패키지 1"
   },
   Task_62256_Desc = {
     Text = "판디아를 획득할 때 기령 6 활성화"
@@ -18686,7 +19150,7 @@ local Text_Task = readonly({
     Text = "판디아를 획득할 때 기령 6 활성화"
   },
   Task_62256_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 판디아 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 판디아 기령 패키지 2"
   },
   Task_62257_Desc = {
     Text = "「24」를 획득할 때 기령 6"
@@ -18695,7 +19159,7 @@ local Text_Task = readonly({
     Text = "「24」를 획득할 때 기령 6"
   },
   Task_62257_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 「24」 기령 선물 2 이벤트"
+    Text = "이벤트@각성체 「24」 기령 선물 2 이벤트"
   },
   Task_62258_Desc = {
     Text = "리즈 획득 시 기령 2"
@@ -18704,7 +19168,7 @@ local Text_Task = readonly({
     Text = "리즈 획득 시 기령 2"
   },
   Task_62258_UnlockCondDesc = {
-    Text = "이벤트@리즈 기령 깨어남체 패키지 1 이벤트"
+    Text = "이벤트@리즈 기령 각성체 패키지 1 이벤트"
   },
   Task_62259_Desc = {
     Text = "「24」를 획득하면 기령 2"
@@ -18713,7 +19177,7 @@ local Text_Task = readonly({
     Text = "「24」를 획득하면 기령 2"
   },
   Task_62259_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 「24」 기령 선물 패키지 0"
+    Text = "이벤트@각성체 「24」 기령 선물 패키지 0"
   },
   Task_62260_Desc = {
     Text = "리즈 획득 시 기령 6"
@@ -18722,7 +19186,7 @@ local Text_Task = readonly({
     Text = "리즈 획득 시 기령 6"
   },
   Task_62260_UnlockCondDesc = {
-    Text = "이벤트@리즈 깨어남체 기령 패키지 2 이벤트"
+    Text = "이벤트@리즈 각성체 기령 패키지 2 이벤트"
   },
   Task_62261_Desc = {
     Text = "히로 얻기 기령 2"
@@ -18731,7 +19195,7 @@ local Text_Task = readonly({
     Text = "히로 얻기 기령 2"
   },
   Task_62261_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 시로 기령 패키지 1 이벤트"
+    Text = "이벤트@각성체 시로 기령 패키지 1 이벤트"
   },
   Task_62262_Desc = {
     Text = "살바도르를 획득할 때 기령 2"
@@ -18740,7 +19204,7 @@ local Text_Task = readonly({
     Text = "살바도르를 획득할 때 기령 2"
   },
   Task_62262_UnlockCondDesc = {
-    Text = "활동@깨어남체 살바도르 기령 선물 패키지 0"
+    Text = "활동@웨이크업 바디 살바도르 기령 선물 패키지 1"
   },
   Task_62263_Desc = {
     Text = "히로 얻기 기령 6 개 획득"
@@ -18749,7 +19213,7 @@ local Text_Task = readonly({
     Text = "히로 얻기 기령 6 개 획득"
   },
   Task_62263_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 시로 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 시로 기령 패키지 2"
   },
   Task_62264_Desc = {
     Text = "살바도르를 획득할 때 기령 6"
@@ -18758,7 +19222,7 @@ local Text_Task = readonly({
     Text = "살바도르를 획득할 때 기령 6"
   },
   Task_62264_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 살바도르 기령 깨어남 패키지 2 이벤트"
+    Text = "이벤트@각성체 살바도르 계령 각성 패키지 2 이벤트"
   },
   Task_62265_Desc = {
     Text = "닝피아를 얻을 때 기령2"
@@ -18767,7 +19231,7 @@ local Text_Task = readonly({
     Text = "닝피아를 얻을 때 기령2"
   },
   Task_62265_UnlockCondDesc = {
-    Text = "이벤트@닝피아 깨어남체 기령 선물 1 이벤트"
+    Text = "이벤트@닝피아 각성체 기령 선물 1 이벤트"
   },
   Task_62266_Desc = {
     Text = "머피를 얻을 때 기령 2 활성화"
@@ -18776,7 +19240,7 @@ local Text_Task = readonly({
     Text = "머피를 얻을 때 기령 2 활성화"
   },
   Task_62266_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 머피 기령 패키지 0"
+    Text = "이벤트@웨이크업 바디 머피 기령 패키지 1"
   },
   Task_62267_Desc = {
     Text = "레크 획득 시 기령 2"
@@ -18785,7 +19249,7 @@ local Text_Task = readonly({
     Text = "레크 획득 시 기령 2"
   },
   Task_62267_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 레이크 기령 선물 패키지 0"
+    Text = "이벤트@웨이크업 바디 레이크 기령 선물 패키지 1"
   },
   Task_62268_Desc = {
     Text = "타비를 얻을 때 기령 6"
@@ -18794,7 +19258,7 @@ local Text_Task = readonly({
     Text = "타비를 얻을 때 기령 6"
   },
   Task_62268_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 타비 기령 세트 2 이벤트"
+    Text = "이벤트@각성체 타비 기령 세트 2 이벤트"
   },
   Task_62269_Desc = {
     Text = "팔로스를 획득할 때 기령 6"
@@ -18803,7 +19267,7 @@ local Text_Task = readonly({
     Text = "팔로스를 획득할 때 기령 6"
   },
   Task_62269_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 팔로스 기령 선물 패키지 1"
+    Text = "이벤트@웨이크업 바디 팔로스 기령 선물 패키지 2"
   },
   Task_62270_Desc = {
     Text = "타비 얻기 시 기령 2 획득"
@@ -18812,7 +19276,7 @@ local Text_Task = readonly({
     Text = "타비 얻기 시 기령 2 획득"
   },
   Task_62270_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 타비 깨어남 패키지 1 이벤트"
+    Text = "이벤트@각성체 타비 각성 패키지 1 이벤트"
   },
   Task_62271_Desc = {
     Text = "파인트를 획득할 때 기령 레벨 6"
@@ -18821,7 +19285,7 @@ local Text_Task = readonly({
     Text = "파인트를 획득할 때 기령 레벨 6"
   },
   Task_62271_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 파인트 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 파인트 기령 패키지 2 이벤트"
   },
   Task_62272_Desc = {
     Text = "소렐을 획득할 때 기령 6"
@@ -18830,7 +19294,7 @@ local Text_Task = readonly({
     Text = "소렐을 획득할 때 기령 6"
   },
   Task_62272_UnlockCondDesc = {
-    Text = "이벤트-깨어남체 소렐 기령 패키지 2 이벤트"
+    Text = "이벤트-각성체 소렐 기령 패키지 2 이벤트"
   },
   Task_62273_Desc = {
     Text = "산 획득 시 기령 2"
@@ -18839,7 +19303,7 @@ local Text_Task = readonly({
     Text = "산 획득 시 기령 2"
   },
   Task_62273_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 산 기령 패키지 0"
+    Text = "이벤트@웨이크업 바디 산 기령 패키지 1"
   },
   Task_62274_Desc = {
     Text = "고리아를 획득할 때 기령 레벨 2"
@@ -18848,7 +19312,7 @@ local Text_Task = readonly({
     Text = "고리아를 획득할 때 기령 레벨 2"
   },
   Task_62274_UnlockCondDesc = {
-    Text = "이벤트@고리아 깨어남 기령 선물 1"
+    Text = "이벤트@고리아 각성 기령 선물 1"
   },
   Task_62275_Desc = {
     Text = "미리암을 획득할 때 기령 2단계"
@@ -18857,7 +19321,7 @@ local Text_Task = readonly({
     Text = "미리암을 획득할 때 기령 2단계"
   },
   Task_62275_UnlockCondDesc = {
-    Text = "이벤트@미리암의 기령 깨어남체 패키지 1 이벤트"
+    Text = "이벤트@미리암의 기령 각성체 패키지 1 이벤트"
   },
   Task_62276_Desc = {
     Text = "벤코르를 획득할 때 기령 6"
@@ -18866,7 +19330,7 @@ local Text_Task = readonly({
     Text = "벤코르를 획득할 때 기령 6"
   },
   Task_62276_UnlockCondDesc = {
-    Text = "이벤트 - 깨어남체 벤코르 기령 패키지 2 이벤트"
+    Text = "이벤트 - 각성체 벤코르 기령 패키지 2 이벤트"
   },
   Task_62277_Desc = {
     Text = "케이크스를 획득할 때 기령 2단계"
@@ -18875,7 +19339,7 @@ local Text_Task = readonly({
     Text = "케이크스를 획득할 때 기령 2단계"
   },
   Task_62277_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 케이크스 기령 0"
+    Text = "이벤트@웨이크업 바디 케이크스 기령 1"
   },
   Task_62278_Desc = {
     Text = "기령 6이 적용된 미리암을 획득"
@@ -18884,7 +19348,7 @@ local Text_Task = readonly({
     Text = "기령 6이 적용된 미리암을 획득"
   },
   Task_62278_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 미리암 기령 선물 2 이벤트"
+    Text = "이벤트@각성체 미리암 기령 선물 2 이벤트"
   },
   Task_62279_Desc = {
     Text = "벤코르를 획득하면 기령 2이 활성화됩니다"
@@ -18902,7 +19366,7 @@ local Text_Task = readonly({
     Text = "케이크스를 획득할 때 기령 6"
   },
   Task_62280_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 케이크스 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 케이크스 기령 패키지 2 이벤트"
   },
   Task_62281_Desc = {
     Text = "노디라를 획득할 때 기령 2단계 활성화"
@@ -18911,7 +19375,7 @@ local Text_Task = readonly({
     Text = "노디라를 획득할 때 기령 2단계 활성화"
   },
   Task_62281_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 노디라 기령 패키지 0"
+    Text = "이벤트@웨이크업 바디 노디라 기령 패키지 1"
   },
   Task_62282_Desc = {
     Text = "레이아 획득 시 기령 2"
@@ -18920,7 +19384,7 @@ local Text_Task = readonly({
     Text = "레이아 획득 시 기령 2"
   },
   Task_62282_UnlockCondDesc = {
-    Text = "이벤트@레이아의 깨어남 기령 패키지 1 이벤트"
+    Text = "이벤트@레이아의 각성 기령 패키지 1 이벤트"
   },
   Task_62283_Desc = {
     Text = "힐레스트를 획득할 때 기령 2"
@@ -18929,7 +19393,7 @@ local Text_Task = readonly({
     Text = "힐레스트를 획득할 때 기령 2"
   },
   Task_62283_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 힐레스트 기령 패키지 0"
+    Text = "이벤트@웨이크업 바디 힐레스트 기령 패키지 1"
   },
   Task_62284_Desc = {
     Text = "가렌을 획득할 때 기령 2개"
@@ -18938,7 +19402,7 @@ local Text_Task = readonly({
     Text = "가렌을 획득할 때 기령 2개"
   },
   Task_62284_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 가렌 기령 선물 패키지 0"
+    Text = "이벤트@웨이크업 바디 가렌 기령 선물 패키지 1"
   },
   Task_62285_Desc = {
     Text = "산 획득 시 기령 6"
@@ -18947,7 +19411,7 @@ local Text_Task = readonly({
     Text = "산 획득 시 기령 6"
   },
   Task_62285_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 산 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 산 기령 패키지 2 이벤트"
   },
   Task_62286_Desc = {
     Text = "힐레스트를 획득할 때 기령 6"
@@ -18956,7 +19420,7 @@ local Text_Task = readonly({
     Text = "힐레스트를 획득할 때 기령 6"
   },
   Task_62286_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 힐레스트 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 힐레스트 기령 패키지 2"
   },
   Task_62287_Desc = {
     Text = "가렌 얻기로 기령 6"
@@ -18965,7 +19429,7 @@ local Text_Task = readonly({
     Text = "가렌 얻기로 기령 6"
   },
   Task_62287_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 가렌 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 가렌 기령 패키지 2"
   },
   Task_62288_Desc = {
     Text = "노디라를 획득하면 기령 6"
@@ -18974,7 +19438,7 @@ local Text_Task = readonly({
     Text = "노디라를 획득하면 기령 6"
   },
   Task_62288_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 노디라 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 노디라 기령 패키지 2"
   },
   Task_62289_Desc = {
     Text = "잉크피 얻기 기령 6"
@@ -18983,7 +19447,7 @@ local Text_Task = readonly({
     Text = "잉크피 얻기 기령 6"
   },
   Task_62289_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 머피 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 머피 기령 패키지 2"
   },
   Task_62290_Desc = {
     Text = "오를라를 획득 시 기령 6"
@@ -18992,7 +19456,7 @@ local Text_Task = readonly({
     Text = "오를라를 획득 시 기령 6"
   },
   Task_62290_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 오를라 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 오를라 기령 패키지 2 이벤트"
   },
   Task_62291_Desc = {
     Text = "테이스를 획득할 때 기령 II"
@@ -19001,7 +19465,7 @@ local Text_Task = readonly({
     Text = "테이스를 획득할 때 기령 II"
   },
   Task_62291_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 테이스 기령 선물 1 이벤트"
+    Text = "이벤트@각성체 테이스 기령 선물 1 이벤트"
   },
   Task_62292_Desc = {
     Text = "엘바 획득 시 기령 6"
@@ -19010,7 +19474,7 @@ local Text_Task = readonly({
     Text = "엘바 획득 시 기령 6"
   },
   Task_62292_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 엘바 기령 선물 패키지 1"
+    Text = "이벤트@웨이크업 바디 엘바 기령 선물 패키지 2"
   },
   Task_62293_Desc = {
     Text = "아그리파를 획득할 때 기령 2 활성화"
@@ -19019,7 +19483,7 @@ local Text_Task = readonly({
     Text = "아그리파를 획득할 때 기령 2 활성화"
   },
   Task_62293_UnlockCondDesc = {
-    Text = "이벤트@아그리파 깨어남 기령 패키지 1 이벤트"
+    Text = "이벤트@아그리파 각성 기령 패키지 1 이벤트"
   },
   Task_62294_Desc = {
     Text = "리리 획득 시 기령 2"
@@ -19028,7 +19492,7 @@ local Text_Task = readonly({
     Text = "리리 획득 시 기령 2"
   },
   Task_62294_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 리리 기령 패키지 0"
+    Text = "이벤트@웨이크업 바디 리리 기령 패키지 1"
   },
   Task_62295_Desc = {
     Text = "테이스를 획득할 때 기령 레벨 6"
@@ -19037,7 +19501,7 @@ local Text_Task = readonly({
     Text = "테이스를 획득할 때 기령 레벨 6"
   },
   Task_62295_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 테이스 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 테이스 기령 패키지 2"
   },
   Task_62296_Desc = {
     Text = "엘바 획득 시 기령 2"
@@ -19046,7 +19510,7 @@ local Text_Task = readonly({
     Text = "엘바 획득 시 기령 2"
   },
   Task_62296_UnlockCondDesc = {
-    Text = "이벤트@엘바 기령 깨어남체 패키지 1 이벤트"
+    Text = "이벤트@엘바 기령 각성체 패키지 1 이벤트"
   },
   Task_62297_Desc = {
     Text = "유우하시를 획득 시 기령 6"
@@ -19055,7 +19519,7 @@ local Text_Task = readonly({
     Text = "유우하시를 획득 시 기령 6"
   },
   Task_62297_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 유우하시 기령 선물 2 이벤트"
+    Text = "이벤트@각성체 유우하시 기령 선물 2 이벤트"
   },
   Task_62298_Desc = {
     Text = "본원 힐로를 획득할 때 기령 2"
@@ -19064,7 +19528,7 @@ local Text_Task = readonly({
     Text = "본원 힐로를 획득할 때 기령 2"
   },
   Task_62298_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 본원 힐로 기령 패키지 1 이벤트"
+    Text = "이벤트@각성체 본원 힐로 기령 패키지 1 이벤트"
   },
   Task_62299_Desc = {
     Text = "본원 힐로를 획득할 때 기령 6"
@@ -19073,7 +19537,7 @@ local Text_Task = readonly({
     Text = "본원 힐로를 획득할 때 기령 6"
   },
   Task_62299_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 본원 힐로 기령 선물 2 이벤트"
+    Text = "이벤트@각성체 본원 힐로 기령 선물 2 이벤트"
   },
   Task_62300_Desc = {
     Text = "카시아 획득 시 기령 6"
@@ -19082,7 +19546,7 @@ local Text_Task = readonly({
     Text = "카시아 획득 시 기령 6"
   },
   Task_62300_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 카시아 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 카시아 기령 패키지 2"
   },
   Task_62320_Desc = {
     Text = "특파 기록 「엘워스의 귀환자」 어려움 완료"
@@ -19223,13 +19687,13 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_65722_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「기억 인코딩」에서 1번 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「기억 인코딩」에서 1번 승리"
   },
   Task_65723_Desc = {
     Text = "클리어 「거울」 임의의 난이도"
   },
   Task_65724_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「기억 인코딩」에서 1회 승리"
+    Text = "초원차원 각성체를 사용하여 「기억 인코딩」에서 1회 승리"
   },
   Task_65725_Desc = {
     Text = "기억 인코딩·클리어"
@@ -19244,7 +19708,7 @@ local Text_Task = readonly({
     Text = "클리어 「망각 곡선」 광기 난이도"
   },
   Task_65729_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「기억 인코딩」에서 1번 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「기억 인코딩」에서 1번 승리"
   },
   Task_65730_Desc = {
     Text = "클리어 「아몬드체」 임의의 난이도"
@@ -19292,7 +19756,7 @@ local Text_Task = readonly({
     Text = "클리어 「크롤링 뇌」 광기 난이도"
   },
   Task_65745_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「기억 인코딩」에서 1번 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「기억 인코딩」에서 1번 승리"
   },
   Task_66015_Desc = {
     Text = "타비 동조율이 10에 도달했습니다"
@@ -19301,7 +19765,7 @@ local Text_Task = readonly({
     Text = "신국의 탄생·광기"
   },
   Task_66214_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「신국의 탄생」에서 1회 승리"
+    Text = "초원차원 각성체를 사용하여 「신국의 탄생」에서 1회 승리"
   },
   Task_66215_Desc = {
     Text = "클리어 「증언」 모든 난이도"
@@ -19316,7 +19780,7 @@ local Text_Task = readonly({
     Text = "클리어 ‘신념’, 광기 난이도"
   },
   Task_66219_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「신국의 탄생」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「신국의 탄생」에서 1회 승리"
   },
   Task_66220_Desc = {
     Text = "클리어 「신념」 아무 난이도"
@@ -19337,7 +19801,7 @@ local Text_Task = readonly({
     Text = "클리어 「증언」 광기 난이도"
   },
   Task_66230_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「신국의 탄생」에서 1회 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「신국의 탄생」에서 1회 승리"
   },
   Task_66231_Desc = {
     Text = "클리어 「강림」 광기 난이도"
@@ -19352,7 +19816,7 @@ local Text_Task = readonly({
     Text = "클리어 「의심」 광기 난이도"
   },
   Task_66236_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「신국의 탄생」에서 1 회 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「신국의 탄생」에서 1 회 승리"
   },
   Task_66237_Desc = {
     Text = "클리어 「강림」 모든 난이도"
@@ -19492,16 +19956,16 @@ local Text_Task = readonly({
     Text = "클리어 「문안에」 광기 난이도"
   },
   Task_66733_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「최종 테스트」에서 한 번 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「최종 테스트」에서 한 번 승리"
   },
   Task_66734_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「최종 테스트」에서 2회 승리"
+    Text = "초원차원 각성체를 사용하여 「최종 테스트」에서 2회 승리"
   },
   Task_66735_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「최종 테스트」에서 2번 승리하라"
+    Text = "깊은 바다 영역 각성체를 사용하여 「최종 테스트」에서 2번 승리하라"
   },
   Task_66736_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「최종 테스트」에서 1번 승리"
+    Text = "초원차원 각성체를 사용하여 「최종 테스트」에서 1번 승리"
   },
   Task_66737_Desc = {
     Text = "클리어 「시비의 문」 임의의 난이도"
@@ -19528,10 +19992,10 @@ local Text_Task = readonly({
     Text = "최종 테스트·클리어"
   },
   Task_66745_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「최종 테스트」에서 2번 승리하라"
+    Text = "혈육 경계역의 각성체를 사용하여 「최종 테스트」에서 2번 승리하라"
   },
   Task_66746_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「최종 테스트」에서 한 번 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「최종 테스트」에서 한 번 승리"
   },
   Task_66747_Desc = {
     Text = "클리어 「이성의 문」 광기의 난이도"
@@ -19543,10 +20007,10 @@ local Text_Task = readonly({
     Text = "클리어 「출발」 임의 난이도"
   },
   Task_66750_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「최종 테스트」에서 2번 승리하라"
+    Text = "카오스 경계역 각성체를 사용하여 「최종 테스트」에서 2번 승리하라"
   },
   Task_66751_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용해 「최종 테스트」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용해 「최종 테스트」에서 1회 승리"
   },
   Task_66752_Desc = {
     Text = "클리어 「문안에」 아무 난이도"
@@ -19615,13 +20079,13 @@ local Text_Task = readonly({
     Text = "2개의 메인 줄기 최종장 「@1@2」의 분해점 찾다"
   },
   Task_67113_Desc2 = {
-    Text = "2곳의 메인 줄기 최종장 「장몽진시」의 분해점 찾기"
+    Text = "메인 최종장 「기나긴 꿈의 끝」의 분해점 2곳 찾기"
   },
   Task_67113_Name2 = {
     Text = "숨겨진 속삭임 Ⅸ"
   },
   Task_67114_Desc = {
-    Text = "조사 완료 이벤트 「장몽진시」 어려움"
+    Text = "조사 사건 「기나긴 꿈의 끝」 어려움 난이도 완료"
   },
   Task_67114_Name = {
     Text = "감시, 죽을 때까지·어려움"
@@ -19630,7 +20094,7 @@ local Text_Task = readonly({
     Text = "조사 완료 이벤트 「@1@2」"
   },
   Task_67115_Desc2 = {
-    Text = "이벤트 조사 「장몽진시」 완료"
+    Text = "조사 사건 「기나긴 꿈의 끝」 완료"
   },
   Task_67115_Name2 = {
     Text = "감시, 죽을 때까지"
@@ -19639,7 +20103,7 @@ local Text_Task = readonly({
     Text = "조사 이벤트 「@1@2」에서 공명 3회"
   },
   Task_67116_Desc2 = {
-    Text = "조사 사건 「장몽진시」에서 공명 3회"
+    Text = "조사 사건 「기나긴 꿈의 끝」에서 공명 3회"
   },
   Task_67116_Name2 = {
     Text = "궁극의 반향"
@@ -19663,14 +20127,14 @@ local Text_Task = readonly({
   },
   Task_67410_Name = {Text = "목표"},
   Task_67411_Desc = {
-    Text = "깨어남체들과 작별을 고하기"
+    Text = "각성체들과 작별을 고하기"
   },
   Task_67411_Name = {Text = "목표"},
   Task_67827_Desc = {
-    Text = "굴복하라... 이 영원한 혼돈의 진실타래에..."
+    Text = "굴복하라... 이 영원한 혼돈의 진실에..."
   },
   Task_67827_Name = {
-    Text = "굴복하라... 이 영원한 혼돈의 진실타래에..."
+    Text = "굴복하라... 이 영원한 혼돈의 진실에..."
   },
   Task_67828_Desc = {
     Text = "그 신의 우둔함에, 저항할 수는 없다."
@@ -19835,13 +20299,13 @@ local Text_Task = readonly({
     Text = "세계 보스 이벤트의 끝"
   },
   Task_68492_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「깊은 바다 응시」에서 1회 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「깊은 바다 응시」에서 1회 승리"
   },
   Task_68493_Desc = {
     Text = "클리어 「신의 눈」 광기 난이도로"
   },
   Task_68494_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「깊은 바다 응시」에서 1회 승리"
+    Text = "초원차원 각성체를 사용하여 「깊은 바다 응시」에서 1회 승리"
   },
   Task_68495_Desc = {
     Text = "클리어 「아름다운 환상」 임의 난이도"
@@ -19856,7 +20320,7 @@ local Text_Task = readonly({
     Text = "클리어 「인성 붕괴」 광기 난이도。"
   },
   Task_68499_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「깊은 바다 응시」에서 1회 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「깊은 바다 응시」에서 1회 승리"
   },
   Task_68500_Desc = {
     Text = "클리어 「신의 눈」 임의의 난이도"
@@ -19868,7 +20332,7 @@ local Text_Task = readonly({
     Text = "클리어 「향수」 임의 난이도"
   },
   Task_68503_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「깊은 바다 응시」에서 1번 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「깊은 바다 응시」에서 1번 승리"
   },
   Task_68504_Desc = {
     Text = "깊은 바다 응시·광기"
@@ -19942,13 +20406,13 @@ local Text_Task = readonly({
     Text = "최종전 35턴 내 승리"
   },
   Task_70112_Desc = {
-    Text = "깊은 바다 영역 깨어남체로 「혼란스러운 정욕」에서 1번 승리하기"
+    Text = "깊은 바다 영역 각성체로 「혼란스러운 정욕」에서 1번 승리하기"
   },
   Task_70113_Desc = {
     Text = "클리어 「년륜」 광기 난이도"
   },
   Task_70114_Desc = {
-    Text = "깊은 바다 영역 깨어남체로 「혼란스러운 정욕」에서 2번 승리"
+    Text = "깊은 바다 영역 각성체로 「혼란스러운 정욕」에서 2번 승리"
   },
   Task_70115_Desc = {
     Text = "클리어 「유근」 아무 난이도"
@@ -19963,10 +20427,10 @@ local Text_Task = readonly({
     Text = "클리어 「발아」 모든 난이도"
   },
   Task_70119_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「혼란스러운 정욕」에서 1번 승리"
+    Text = "초원차원 각성체를 사용하여 「혼란스러운 정욕」에서 1번 승리"
   },
   Task_70120_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「혼란스러운 정욕」에서 승리 2번하기"
+    Text = "초원차원 각성체를 사용하여 「혼란스러운 정욕」에서 승리 2번하기"
   },
   Task_70121_Desc = {
     Text = "혼란스러운 정욕·광기"
@@ -20008,22 +20472,22 @@ local Text_Task = readonly({
     Text = "클리어 「배주」 광기 난이도"
   },
   Task_70134_Desc = {
-    Text = "카오스 경계역의 깨어남체를 사용하여 「혼란스러운 정욕」에서 2번 승리하라"
+    Text = "카오스 경계역의 각성체를 사용하여 「혼란스러운 정욕」에서 2번 승리하라"
   },
   Task_70135_Desc = {
     Text = "클리어 「꽃받침」 아무 난이도"
   },
   Task_70136_Desc = {
-    Text = "카오스 경계역의 깨어남체를 사용하여 「혼란스러운 정욕」에서 1번 승리"
+    Text = "카오스 경계역의 각성체를 사용하여 「혼란스러운 정욕」에서 1번 승리"
   },
   Task_70137_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용해 「혼란스러운 정욕」에서 2번 승리하기"
+    Text = "혈육 경계역의 각성체를 사용해 「혼란스러운 정욕」에서 2번 승리하기"
   },
   Task_70138_Desc = {
     Text = "클리어 「다중 배아 생식」 광기 난이도"
   },
   Task_70139_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「혼란스러운 정욕」에서 1번 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「혼란스러운 정욕」에서 1번 승리"
   },
   Task_70140_Desc = {
     Text = "클리어 「다중 배아 생식」 어떤 난이도든"
@@ -20279,10 +20743,10 @@ local Text_Task = readonly({
     Text = "클리어 「광재」 광기 난이도"
   },
   Task_71344_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용해서 「무의문」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용해서 「무의문」에서 1회 승리"
   },
   Task_71345_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「무의문」에서 2번 승리하기"
+    Text = "카오스 경계역 각성체를 사용하여 「무의문」에서 2번 승리하기"
   },
   Task_71346_Desc = {
     Text = "클리어 「빛나는 소멸」 임의의 난이도"
@@ -20315,16 +20779,16 @@ local Text_Task = readonly({
     Text = "무의문·광기"
   },
   Task_71356_Desc = {
-    Text = "클리어 「인형의 실타래」 임의난이도"
+    Text = "클리어 「인형의 실」 임의난이도"
   },
   Task_71357_Desc = {
-    Text = "클리어 「진실타래의 독약」 임의 난이도"
+    Text = "클리어 「진실의 독약」 임의 난이도"
   },
   Task_71358_Desc = {
-    Text = "클리어 「인형의 실타래」 광기 난이도"
+    Text = "클리어 「인형의 실」 광기 난이도"
   },
   Task_71359_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「무의문」에서 2번 승리하십시오"
+    Text = "혈육 경계역의 각성체를 사용하여 「무의문」에서 2번 승리하십시오"
   },
   Task_71360_Desc = {
     Text = "클리어 「혼돈의 예언」 모든 난이도"
@@ -20333,10 +20797,10 @@ local Text_Task = readonly({
     Text = "클리어 「초대」 광기 난이도"
   },
   Task_71362_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「무의문」에서 2번 승리하기"
+    Text = "초원차원 각성체를 사용하여 「무의문」에서 2번 승리하기"
   },
   Task_71363_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「무의문」에서 1회 승리"
+    Text = "초원차원 각성체를 사용하여 「무의문」에서 1회 승리"
   },
   Task_71364_Desc = {
     Text = "무의문·클리어"
@@ -20348,13 +20812,13 @@ local Text_Task = readonly({
     Text = "클리어 「빛나는 소멸」광기 난이도"
   },
   Task_71367_Desc = {
-    Text = "클리어 「진실타래의 독약」 광기"
+    Text = "클리어 「진실의 독약」 광기"
   },
   Task_71368_Desc = {
-    Text = "클리어 「인형의 실타래」 임의난이도"
+    Text = "클리어 「인형의 실」 임의난이도"
   },
   Task_71369_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「무의문」에서 한 번 승리"
+    Text = "혈육 경계역의 각성체를 사용하여 「무의문」에서 한 번 승리"
   },
   Task_71370_Desc = {
     Text = "클리어 「인형의 집」 광기 난이도"
@@ -20363,10 +20827,10 @@ local Text_Task = readonly({
     Text = "클리어 「별」 임의의 난이도"
   },
   Task_71374_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「무의문」에서 2번 승리하다"
+    Text = "깊은 바다 영역 각성체를 사용하여 「무의문」에서 2번 승리하다"
   },
   Task_71375_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용해 「무의문」에서 1회 승리"
+    Text = "깊은 바다 영역 각성체를 사용해 「무의문」에서 1회 승리"
   },
   Task_71376_Desc = {
     Text = "클리어 「환상 무도회」 어떤 난이도든"
@@ -20387,7 +20851,7 @@ local Text_Task = readonly({
     Text = "클리어 「환상 무도회」 광기"
   },
   Task_71382_Desc = {
-    Text = "클리어 「진실타래의 독약」 임의 난이도"
+    Text = "클리어 「진실의 독약」 임의 난이도"
   },
   Task_71385_Desc = {
     Text = "클리어 「초대」 임의 난이도"
@@ -20540,7 +21004,7 @@ local Text_Task = readonly({
     Text = "5/6/7/8 개의 유물을 소유하면 250/500/750/1000 점 획득."
   },
   Task_71867_Name = {
-    Text = "실타래상 수집 <size=20><color=#747474>8개의 유물을 보유</color></size>"
+    Text = "실상 수집 <size=20><color=#747474>8개의 유물을 보유</color></size>"
   },
   Task_71868_Desc = {
     Text = "각각의 근육 기억을 1회 사용 시 조사 점수가 20% 감소합니다."
@@ -21170,7 +21634,7 @@ local Text_Task = readonly({
     Text = "「완다」를 사용하여 1회 승리"
   },
   Task_73081_Desc = {
-    Text = "「성실타래한 위력」을 사용하여 1번 승리했습니다"
+    Text = "「신앙의 힘」을 사용하여 1번 승리했습니다"
   },
   Task_73082_Desc = {
     Text = "사용 「메모리 스피럴」 1회 승리를 획득"
@@ -21725,7 +22189,7 @@ local Text_Task = readonly({
     Text = "「유우하시」를 사용하여 1회 승리"
   },
   Task_73394_Desc = {
-    Text = "「성실타래한 위력」을 사용하여 3번의 승리를 획득"
+    Text = "「신앙의 힘」을 사용하여 3번의 승리를 획득"
   },
   Task_73395_Desc = {
     Text = "「혈쇄·히로」를 사용하여 1회 승리"
@@ -21903,7 +22367,7 @@ local Text_Task = readonly({
     Text = "본원 도르를 획득할 때 2 기령"
   },
   Task_73672_UnlockCondDesc = {
-    Text = "활동@깨어남체 본원 도르 기령 선물 패키지 0"
+    Text = "활동@웨이크업 바디 본원 도르 기령 선물 패키지 1"
   },
   Task_73673_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -21924,7 +22388,7 @@ local Text_Task = readonly({
     Text = "본원 도르를 획득할 때 기령 +6"
   },
   Task_73679_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 본원 도르 기령 선물 2 이벤트"
+    Text = "이벤트@각성체 본원 도르 기령 선물 2 이벤트"
   },
   Task_73686_Desc = {
     Text = "용해·도르 동조율이 10급에 도달"
@@ -23306,16 +23770,16 @@ local Text_Task = readonly({
     Text = "클리어 「그것과 그녀」 임의 난이도"
   },
   Task_76237_Desc = {
-    Text = "클리어 별빛 이야기 제1장 1-5 어려움"
+    Text = "조사 작전 제2부 제1장 어려움 난이도 앞 5개 스테이지 완료"
   },
   Task_76238_Desc = {
     Text = "최종장 「기나긴 꿈의 끝」 완료"
   },
   Task_76239_Desc = {
-    Text = "클리어 별빛 이야기 제1장 1-6"
+    Text = "조사 작전 제2부 1-6 완료"
   },
   Task_76240_Desc = {
-    Text = "최종장 9-3 어려움 난이도 완료"
+    Text = "최종장 어려움 난이도 처음 3관 완료"
   },
   Task_76241_Desc = {
     Text = "최종장 「기나긴 꿈의 끝」 어려움 난이도 완료"
@@ -23324,34 +23788,34 @@ local Text_Task = readonly({
     Text = "최종장 「기나긴 꿈의 끝」 완료"
   },
   Task_76243_Desc = {
-    Text = "클리어 스타즈 챕터 제1장 「재림 안개도시」 어려움"
+    Text = "조사 작전 제2부 제1장 「도시로의 귀환」 어려움 난이도 완료"
   },
   Task_76244_Desc = {
-    Text = "클리어 스타즈 챕터 제1장 「재림 안개도시」 어려움"
+    Text = "조사 작전 제2부 제1장 「도시로의 귀환」 어려움 난이도 완료"
   },
   Task_76245_Desc = {
     Text = "최종장 9-4 완료"
   },
   Task_76246_Desc = {
-    Text = "클리어 별빛 이야기 제1장 1-6"
+    Text = "조사 작전 제2부 1-6 완료"
   },
   Task_76247_Desc = {
-    Text = "클리어 스타즈 챕터 제1장 「재림 안개도시」"
+    Text = "조사 작전 제2부 제1장 「도시로의 귀환」 완료"
   },
   Task_76248_Desc = {
-    Text = "클리어 별빛 이야기 제1장 1-5 어려움"
+    Text = "조사 작전 제2부 제1장 어려움 난이도 앞 5개 스테이지 완료"
   },
   Task_76249_Desc = {
     Text = "최종장 「기나긴 꿈의 끝」 어려움 난이도 완료"
   },
   Task_76250_Desc = {
-    Text = "최종장 9-3 어려움 난이도 완료"
+    Text = "최종장 어려움 난이도 처음 3관 완료"
   },
   Task_76251_Desc = {
     Text = "최종장 9-4 완료"
   },
   Task_76252_Desc = {
-    Text = "클리어 스타즈 챕터 제1장 「재림 안개도시」"
+    Text = "조사 작전 제2부 제1장 「도시로의 귀환」 완료"
   },
   Task_76339_Desc = {
     Text = "클리어 「회색 바다로 돌아가다」 임의 난이도"
@@ -23519,9 +23983,7 @@ local Text_Task = readonly({
   Task_78138_Desc = {
     Text = "「히로」를 사용하여 10회 승리"
   },
-  Task_78139_Desc = {
-    Text = "깨어남체"
-  },
+  Task_78139_Desc = {Text = "각성체"},
   Task_78140_Desc = {
     Text = "「24」를 사용하여 6회 승리"
   },
@@ -23559,7 +24021,7 @@ local Text_Task = readonly({
     Text = "「침묵의 연회」를 사용하여 6번의 승리를 획득"
   },
   Task_78152_Desc = {
-    Text = "「성실타래한 위력」을 사용하여 6번의 승리를 거두기"
+    Text = "「신앙의 힘」을 사용하여 6번의 승리를 거두기"
   },
   Task_78153_Desc = {
     Text = "「툴루」를 사용하여 10회 승리"
@@ -24056,7 +24518,7 @@ local Text_Task = readonly({
     Text = "샤타크 새를 획득할 때 기령6"
   },
   Task_78368_UnlockCondDesc = {
-    Text = "활동@깨어남체 샤타크 새 기령 패키지 1"
+    Text = "활동@웨이크업 바디 샤타크 새 기령 패키지 2"
   },
   Task_78369_Desc = {
     Text = "케디구라를 획득할 시 기령 6"
@@ -24065,7 +24527,7 @@ local Text_Task = readonly({
     Text = "케디구라를 획득할 시 기령 6"
   },
   Task_78369_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 케디구라 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 케디구라 기령 패키지 2"
   },
   Task_78370_Desc = {
     Text = "샤타크 새를 획득할 때 기령이 2만큼 활성화됩니다"
@@ -24074,7 +24536,7 @@ local Text_Task = readonly({
     Text = "샤타크 새를 획득할 때 기령이 2만큼 활성화됩니다"
   },
   Task_78370_UnlockCondDesc = {
-    Text = "활동@깨어남체 샤타크 새 기령 패키지 1"
+    Text = "활동@웨이크업 바디 샤타크 새 기령 패키지 2"
   },
   Task_78371_Desc = {
     Text = "케디구라를 획득할 때 기령 2 개방"
@@ -24083,7 +24545,7 @@ local Text_Task = readonly({
     Text = "케디구라를 획득할 때 기령 2 개방"
   },
   Task_78371_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 케디구라 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 케디구라 기령 패키지 2"
   },
   Task_78372_Desc = {
     Text = "폴룩스 계령 2 달성"
@@ -24092,7 +24554,7 @@ local Text_Task = readonly({
     Text = "폴룩스 계령 2 달성"
   },
   Task_78372_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 폴리덱스 기령 패키지 2 이벤트 참여하기"
+    Text = "이벤트@각성체 폴리덱스 기령 패키지 2 이벤트 참여하기"
   },
   Task_78373_Desc = {
     Text = "폴리덱스를 획득할 때 기령 6"
@@ -24101,7 +24563,7 @@ local Text_Task = readonly({
     Text = "폴리덱스를 획득할 때 기령 6"
   },
   Task_78373_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 폴리덱스 기령 패키지 2 이벤트 참여하기"
+    Text = "이벤트@각성체 폴리덱스 기령 패키지 2 이벤트 참여하기"
   },
   Task_78375_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -24119,7 +24581,7 @@ local Text_Task = readonly({
     Text = "아라크네를 얻었을 때 기령 6"
   },
   Task_78382_UnlockCondDesc = {
-    Text = "활동@깨어남체아라크네기령선물 패키지2활동"
+    Text = "활동@각성체아라크네계령선물 패키지2활동"
   },
   Task_78383_Desc = {
     Text = "아라크네를 얻었을 때 기령2"
@@ -24128,7 +24590,7 @@ local Text_Task = readonly({
     Text = "아라크네를 얻었을 때 기령2"
   },
   Task_78383_UnlockCondDesc = {
-    Text = "활동@깨어남체아라크네기령선물 패키지2활동"
+    Text = "활동@각성체 아라크네 계령 선물 패키지2활동"
   },
   Task_78384_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -24167,7 +24629,7 @@ local Text_Task = readonly({
     Text = "피크맨을 획득할 때 기령 6"
   },
   Task_78402_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 피크맨 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 피크맨 기령 패키지 2"
   },
   Task_78403_Desc = {
     Text = "피크맨을 획득할 때 기령 2 발동"
@@ -24176,7 +24638,7 @@ local Text_Task = readonly({
     Text = "피크맨을 획득할 때 기령 2 발동"
   },
   Task_78403_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 피크맨 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 피크맨 기령 패키지 2"
   },
   Task_78404_Desc = {
     Text = "카스토르를 획득할 때 기령 2"
@@ -24185,7 +24647,7 @@ local Text_Task = readonly({
     Text = "카스토르를 획득할 때 기령 2"
   },
   Task_78404_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 카스토르 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 카스토르 기령 패키지 2"
   },
   Task_78405_Desc = {
     Text = "카스토르를 획득할 때 기령 6"
@@ -24194,7 +24656,7 @@ local Text_Task = readonly({
     Text = "카스토르를 획득할 때 기령 6"
   },
   Task_78405_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 카스토르 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 카스토르 기령 패키지 2"
   },
   Task_78409_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -24236,7 +24698,7 @@ local Text_Task = readonly({
     Text = "칼라브를 획득할 때 기령 2"
   },
   Task_78431_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 칼라브 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 칼라브 기령 패키지 2 이벤트"
   },
   Task_78432_Desc = {
     Text = "칼라브를 획득하면 기령 6"
@@ -24245,7 +24707,7 @@ local Text_Task = readonly({
     Text = "칼라브를 획득하면 기령 6"
   },
   Task_78432_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 칼라브 기령 패키지 2 이벤트"
+    Text = "이벤트@각성체 칼라브 기령 패키지 2 이벤트"
   },
   Task_78435_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -24260,7 +24722,7 @@ local Text_Task = readonly({
     Text = "아르고몬트를 획득할 때 기령 2"
   },
   Task_78437_UnlockCondDesc = {
-    Text = "이벤트 - 아르고몬트의 깨어남체 기령 패키지 2 이벤트"
+    Text = "이벤트 - 아르고몬트의 각성체 기령 패키지 2 이벤트"
   },
   Task_78438_Desc = {
     Text = "클레멘틴을 획득할 때 기령 레벨 2"
@@ -24269,7 +24731,7 @@ local Text_Task = readonly({
     Text = "클레멘틴을 획득할 때 기령 레벨 2"
   },
   Task_78438_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 클레멘틴 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 클레멘틴 기령 패키지 2"
   },
   Task_78440_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -24281,7 +24743,7 @@ local Text_Task = readonly({
     Text = "클레멘틴을획득할 때 기령 6"
   },
   Task_78441_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 클레멘틴 기령 패키지 1"
+    Text = "이벤트@웨이크업 바디 클레멘틴 기령 패키지 2"
   },
   Task_78446_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -24302,7 +24764,7 @@ local Text_Task = readonly({
     Text = "흑파라오를 획득할 때 기령 레벨 2"
   },
   Task_78451_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 흑파라오 기령 선물 패키지 1"
+    Text = "이벤트@웨이크업 바디 흑파라오 기령 선물 패키지 2"
   },
   Task_78453_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -24329,7 +24791,7 @@ local Text_Task = readonly({
     Text = "흑파라오 획득 시 기령 6"
   },
   Task_78470_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 흑파라오 기령 선물 패키지 1"
+    Text = "이벤트@웨이크업 바디 흑파라오 기령 선물 패키지 2"
   },
   Task_78476_Desc = {
     Text = "란티고스를 획득할 때 기령 6"
@@ -24338,7 +24800,7 @@ local Text_Task = readonly({
     Text = "란티고스를 획득할 때 기령 6"
   },
   Task_78476_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 란티고스 기령 선물 패키지 1"
+    Text = "이벤트@웨이크업 바디 란티고스 기령 선물 패키지 2"
   },
   Task_78477_Desc = {
     Text = "란티고스를 획득할 때 기령 레벨 2"
@@ -24347,7 +24809,7 @@ local Text_Task = readonly({
     Text = "란티고스를 획득할 때 기령 레벨 2"
   },
   Task_78477_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 란티고스 기령 선물 패키지 1"
+    Text = "이벤트@웨이크업 바디 란티고스 기령 선물 패키지 2"
   },
   Task_78481_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -24365,7 +24827,7 @@ local Text_Task = readonly({
     Text = "독수리를 획득할 때 기령 2 개방"
   },
   Task_78485_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 독수리 기령 선물 패키지 1"
+    Text = "이벤트@웨이크업 바디 독수리 기령 선물 패키지 2"
   },
   Task_78486_Desc = {
     Text = "독수리를 획득하면 기령이 6으로 활성화됩니다."
@@ -24374,7 +24836,7 @@ local Text_Task = readonly({
     Text = "독수리를 획득하면 기령이 6으로 활성화됩니다."
   },
   Task_78486_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 독수리 기령 선물 패키지 1"
+    Text = "이벤트@웨이크업 바디 독수리 기령 선물 패키지 2"
   },
   Task_78487_Desc = {
     Text = "아르고몬트를 획득할 때 기령 6"
@@ -24383,7 +24845,7 @@ local Text_Task = readonly({
     Text = "아르고몬트를 획득할 때 기령 6"
   },
   Task_78487_UnlockCondDesc = {
-    Text = "이벤트 - 아르고몬트의 깨어남체 기령 패키지 2 이벤트"
+    Text = "이벤트 - 아르고몬트의 각성체 기령 패키지 2 이벤트"
   },
   Task_78488_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -24404,7 +24866,7 @@ local Text_Task = readonly({
     Text = "크퍼산트 획득 시 기령 6"
   },
   Task_78495_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 크퍼산트 기령 선물 2 이벤트"
+    Text = "이벤트@각성체 크퍼산트 기령 선물 2 이벤트"
   },
   Task_78496_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -24419,7 +24881,7 @@ local Text_Task = readonly({
     Text = "크퍼산트를 획득할 때 기령 레벨 2"
   },
   Task_78499_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 크퍼산트 기령 선물 2 이벤트"
+    Text = "이벤트@각성체 크퍼산트 기령 선물 2 이벤트"
   },
   Task_78573_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -24446,16 +24908,16 @@ local Text_Task = readonly({
     Text = "최종전 14턴 내 승리"
   },
   Task_78718_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「기억 인코딩」에서 2번 승리하십시오"
+    Text = "혈육 경계역의 각성체를 사용하여 「기억 인코딩」에서 2번 승리하십시오"
   },
   Task_78719_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「기억 인코딩」에서 2번 승리하세요"
+    Text = "카오스 경계역 각성체를 사용하여 「기억 인코딩」에서 2번 승리하세요"
   },
   Task_78720_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「기억 인코딩」에서 2번 승리하라"
+    Text = "깊은 바다 영역 각성체를 사용하여 「기억 인코딩」에서 2번 승리하라"
   },
   Task_78721_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「기억 인코딩」에서 2회 승리"
+    Text = "초원차원 각성체를 사용하여 「기억 인코딩」에서 2회 승리"
   },
   Task_78723_Desc = {
     Text = "검은 조류속 벌레의 울음Ⅱ"
@@ -24481,39 +24943,6 @@ local Text_Task = readonly({
   Task_78730_Desc = {
     Text = "검은 조류속 벌레의 울음Ⅳ"
   },
-  Task_78740_Desc = {
-    Text = "본원 침수의 주인 획득 시 기령 6"
-  },
-  Task_78740_Name = {
-    Text = "본원 침수의 주인 획득 시 기령 6"
-  },
-  Task_78740_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 본원 침수의 주인 기령 선물 2 이벤트"
-  },
-  Task_78741_Desc = {
-    Text = "본원 침수의 주인 동조율이 10 레벨에 도달했습니다"
-  },
-  Task_78742_UnlockCondDesc = {
-    Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_78743_UnlockCondDesc = {
-    Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_78745_UnlockCondDesc = {
-    Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_78746_UnlockCondDesc = {
-    Text = "먼저 이전 패키지를 수령해 주세요."
-  },
-  Task_78748_Desc = {
-    Text = "본원 침수의 주인을 획득할 때 기령 2"
-  },
-  Task_78748_Name = {
-    Text = "본원 침수의 주인을 획득할 때 기령 2"
-  },
-  Task_78748_UnlockCondDesc = {
-    Text = "이벤트@깨어남체 본원 침수의 주인 기령 선물 2 이벤트"
-  },
   Task_78763_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
@@ -24527,7 +24956,7 @@ local Text_Task = readonly({
     Text = "본원 심해 숙녀를 획득할 때 기령 2"
   },
   Task_78766_UnlockCondDesc = {
-    Text = "활동@깨어남체 본원 심해 숙녀 기령 패키지 1"
+    Text = "활동@웨이크업 바디 본원 심해 숙녀 기령 패키지 2"
   },
   Task_78767_Desc = {
     Text = "본원 심해 숙녀를 획득할 때 기령 6"
@@ -24536,7 +24965,7 @@ local Text_Task = readonly({
     Text = "본원 심해 숙녀를 획득할 때 기령 6"
   },
   Task_78767_UnlockCondDesc = {
-    Text = "활동@깨어남체 본원 심해 숙녀 기령 패키지 1"
+    Text = "활동@웨이크업 바디 본원 심해 숙녀 기령 패키지 2"
   },
   Task_78768_Desc = {
     Text = "본원 심해 숙녀 동조율이 10단계로 올랐습니다"
@@ -24869,19 +25298,19 @@ local Text_Task = readonly({
     Text = "공포 치유·경계역"
   },
   Task_79484_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「공포 치유」에서 2번 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「공포 치유」에서 2번 승리"
   },
   Task_79485_Desc = {
-    Text = "깊은 바다 영역 깨어남체를 사용하여 「공포 치유」에서 한 번 승리"
+    Text = "깊은 바다 영역 각성체를 사용하여 「공포 치유」에서 한 번 승리"
   },
   Task_79486_Desc = {
     Text = "클리어 「기억 클리닉」 어떤 난이도"
   },
   Task_79487_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「공포 치료」에서 2번 승리하기"
+    Text = "초원차원 각성체를 사용하여 「공포 치료」에서 2번 승리하기"
   },
   Task_79488_Desc = {
-    Text = "초원차원 깨어남체를 사용하여 「공포 치유」에서 한 번 승리"
+    Text = "초원차원 각성체를 사용하여 「공포 치유」에서 한 번 승리"
   },
   Task_79489_Desc = {
     Text = "클리어 「신생」 광기 난이도"
@@ -24893,10 +25322,10 @@ local Text_Task = readonly({
     Text = "클리어 「화염의 나비」 아무 난이도"
   },
   Task_79492_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용해 「공포 치유」에서 1회 승리"
+    Text = "혈육 경계역의 각성체를 사용해 「공포 치유」에서 1회 승리"
   },
   Task_79493_Desc = {
-    Text = "혈육 경계역의 깨어남체를 사용하여 「공포 치료」에서 2번 승리하기"
+    Text = "혈육 경계역의 각성체를 사용하여 「공포 치료」에서 2번 승리하기"
   },
   Task_79494_Desc = {
     Text = "클리어 「신생」 임의의 난이도"
@@ -24926,10 +25355,10 @@ local Text_Task = readonly({
     Text = "클리어 「꿈을 침입할 때」 아무 난이도"
   },
   Task_79503_Desc = {
-    Text = "카오스 경계역 깨어남체를 사용하여 「공포 치유」에서 1회 승리"
+    Text = "카오스 경계역 각성체를 사용하여 「공포 치유」에서 1회 승리"
   },
   Task_79504_Desc = {
-    Text = "카오스 경계역 깨어남체로 「공포 치료」에서 2번 승리하기"
+    Text = "카오스 경계역 각성체로 「공포 치료」에서 2번 승리하기"
   },
   Task_79505_Desc = {
     Text = "클리어 「신생」 임의의 난이도"
@@ -25049,7 +25478,7 @@ local Text_Task = readonly({
   },
   Task_80235_Name = {Text = "목표"},
   Task_80236_Desc = {
-    Text = "클레멘타인의 진료실타래로 향하기"
+    Text = "클레멘타인의 진료실로 향하기"
   },
   Task_80236_Name = {Text = "목표"},
   Task_80237_Desc = {Text = "귀환"},
@@ -25071,10 +25500,10 @@ local Text_Task = readonly({
   },
   Task_80241_Name = {Text = "목표"},
   Task_80286_Desc = {
-    Text = "별의 편 2장 2-9를 통과하세요"
+    Text = "조사 작전 제2부 2-9 완료"
   },
   Task_80287_Desc = {
-    Text = "별의 편 2장 2-6 어려움 난이도를 통과하세요"
+    Text = "조사 작전 제2부 제2장 어려움 난이도 앞 6개 스테이지 완료"
   },
   Task_80288_Desc = {
     Text = "조사 완료 이벤트 「@1@2」"
@@ -25098,13 +25527,13 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_80292_Desc = {
-    Text = "별의 편 2장 「탈피」를 통과하세요"
+    Text = "조사 작전 제2부 제2장 「탈바꿈」 완료"
   },
   Task_80293_Desc = {
-    Text = "별의 편 2장 「탈피」 어려움 난이도를 통과하세요"
+    Text = "조사 작전 제2부 제2장 「탈바꿈」 어려움 난이도 완료"
   },
   Task_80294_Desc = {
-    Text = "별의 편 2장 2-6 어려움 난이도를 통과하세요"
+    Text = "조사 작전 제2부 제2장 어려움 난이도 앞 6개 스테이지 완료"
   },
   Task_80295_Desc = {
     Text = "조사 사건 「@1@2」에서 공명 9번"
@@ -25134,7 +25563,7 @@ local Text_Task = readonly({
     Text = "변이 메아리"
   },
   Task_80298_Desc = {
-    Text = "별의 편 2장 2-9를 통과하세요"
+    Text = "조사 작전 제2부 2-9 완료"
   },
   Task_80299_Desc = {
     Text = "조사 사건 「@1@2」에서 공명 11번 발생"
@@ -25149,7 +25578,7 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_80301_Desc = {
-    Text = "별의 편 2장 「탈피」를 통과하세요"
+    Text = "조사 작전 제2부 제2장 「탈바꿈」 완료"
   },
   Task_80302_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -25173,7 +25602,7 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_80310_Desc = {
-    Text = "별의 편 2장 「탈피」 어려움 난이도를 통과하세요"
+    Text = "조사 작전 제2부 제2장 「탈바꿈」 어려움 난이도 완료"
   },
   Task_80419_Name = {
     Text = "성신편 2-18 다시 클리어"
@@ -25282,7 +25711,7 @@ local Text_Task = readonly({
     Text = "부식 정화"
   },
   Task_81017_Desc = {
-    Text = "7일 로그인"
+    Text = "7일 접속하기"
   },
   Task_81018_Desc = {
     Text = "환상 잠수 1회 통과"
@@ -25291,19 +25720,19 @@ local Text_Task = readonly({
     Text = "꿈의 환기"
   },
   Task_81083_Desc = {
-    Text = "심해 미항·광란"
+    Text = "심해에서 길을 잃다·광기"
   },
   Task_81084_Desc = {
     Text = "‘최종 애가’를 임의 난이도로 통과하다"
   },
   Task_81085_Desc = {
-    Text = "심해 영역의 깨어남체로 「심해 미로」에서 2회 승리"
+    Text = "심해 영역의 각성체로 「심해 미로」에서 2회 승리"
   },
   Task_81086_Desc = {
     Text = "‘오래된 나침반’을 임의 난이도로 통과하다"
   },
   Task_81087_Desc = {
-    Text = "심해 영역의 깨어남체로 「심해 미로」에서 1회 승리"
+    Text = "심해 영역의 각성체로 「심해 미로」에서 1회 승리"
   },
   Task_81088_Desc = {
     Text = "‘최종 애가’를 임의 난이도로 통과하다"
@@ -25315,7 +25744,7 @@ local Text_Task = readonly({
     Text = "‘인도자의 빛’을 미친 난이도로 통과하다"
   },
   Task_81091_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「심해 미항」에서 2회 승리했습니다"
+    Text = "초차원 영역 각성체를 사용하여 「심해 미항」에서 2회 승리했습니다"
   },
   Task_81092_Desc = {
     Text = "‘구형 육분의’를 미친 난이도로 통과하다"
@@ -25369,16 +25798,16 @@ local Text_Task = readonly({
     Text = "‘얼룩진 별 판’을 임의 난이도로 통과하다"
   },
   Task_81109_Desc = {
-    Text = "혈육 영역의 깨어남체로 「심해 미로」에서 1회 승리"
+    Text = "혈육 영역의 각성체로 「심해 미로」에서 1회 승리"
   },
   Task_81110_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「심해 미항」에서 1회 승리했습니다"
+    Text = "초차원 영역 각성체를 사용하여 「심해 미항」에서 1회 승리했습니다"
   },
   Task_81111_Desc = {
     Text = "‘최종 애가’를 미친 난이도로 통과하다"
   },
   Task_81112_Desc = {
-    Text = "심해 미항·통과"
+    Text = "심해에서 길을 잃다·클리어"
   },
   Task_81113_Desc = {
     Text = "「별의 궤적」의 임의 난이도를 클리어하다"
@@ -25399,16 +25828,16 @@ local Text_Task = readonly({
     Text = "‘얼룩진 별 판’을 임의 난이도로 통과하다"
   },
   Task_81119_Desc = {
-    Text = "심해 미항·경계"
+    Text = "심해에서 길을 잃다·영역"
   },
   Task_81120_Desc = {
-    Text = "혼돈 영역의 깨어남체로 「심해 미로」에서 2회 승리"
+    Text = "혼돈 영역의 각성체로 「심해 미로」에서 2회 승리"
   },
   Task_81121_Desc = {
-    Text = "혈육 영역의 깨어남체로 「심해 미로」에서 2회 승리"
+    Text = "혈육 영역의 각성체로 「심해 미로」에서 2회 승리"
   },
   Task_81122_Desc = {
-    Text = "혼돈 영역의 깨어남체로 「심해 미로」에서 1회 승리"
+    Text = "혼돈 영역의 각성체로 「심해 미로」에서 1회 승리"
   },
   Task_81481_Desc = {
     Text = "링·라모나의 도움 없이 '우주@2 투영'을 처치합니다."
@@ -25562,16 +25991,16 @@ local Text_Task = readonly({
     Text = "이몽 시야「하늘 너머·상」을 클리어 합니다"
   },
   Task_88947_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여「푸른 하늘의 도약」에서 2회 승리한다"
+    Text = "혼돈 영역 각성체를 사용하여「푸른 하늘의 도약」에서 2회 승리한다"
   },
   Task_88948_Desc = {
     Text = "「고독한 여정」의 어떤 난이도로 클리어하세요"
   },
   Task_88949_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여「푸른 하늘의 도약」에서 1회 승리한다"
+    Text = "심해 영역 각성체를 사용하여「푸른 하늘의 도약」에서 1회 승리한다"
   },
   Task_88950_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여「푸른 하늘의 도약」에서 1회 승리한다"
+    Text = "혼돈 영역 각성체를 사용하여「푸른 하늘의 도약」에서 1회 승리한다"
   },
   Task_88951_Desc = {
     Text = "「전등을 전하는 자」의 어떤 난이도로 클리어하세요"
@@ -25583,7 +26012,7 @@ local Text_Task = readonly({
     Text = "「감옥을 부수기」의 어떤 난이도로 클리어하세요"
   },
   Task_88954_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여「푸른 하늘의 도약」에서 1회 승리한다"
+    Text = "초차원 영역 각성체를 사용하여「푸른 하늘의 도약」에서 1회 승리한다"
   },
   Task_88955_Desc = {
     Text = "「자유와 죽음」의 광란 난이도로 클리어하세요"
@@ -25622,7 +26051,7 @@ local Text_Task = readonly({
     Text = "「고독한 여정」의 광란 난이도로 클리어하세요"
   },
   Task_88967_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여「푸른 하늘의 도약」에서 2회 승리한다"
+    Text = "혈육 영역 각성체를 사용하여「푸른 하늘의 도약」에서 2회 승리한다"
   },
   Task_88968_Desc = {
     Text = "「어제의 꿈」의 어떤 난이도로 클리어하세요"
@@ -25631,7 +26060,7 @@ local Text_Task = readonly({
     Text = "푸른 하늘로의 도약·경계"
   },
   Task_88970_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여「푸른 하늘의 도약」에서 2회 승리한다"
+    Text = "심해 영역 각성체를 사용하여「푸른 하늘의 도약」에서 2회 승리한다"
   },
   Task_88971_Desc = {
     Text = "푸른 하늘로의 도약·클리어"
@@ -25640,7 +26069,7 @@ local Text_Task = readonly({
     Text = "「끝없는 모래」의 어떤 난이도로 클리어하세요"
   },
   Task_88973_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여「푸른 하늘의 도약」에서 1회 승리한다"
+    Text = "혈육 영역 각성체를 사용하여「푸른 하늘의 도약」에서 1회 승리한다"
   },
   Task_88974_Desc = {
     Text = "「바보」의 어떤 난이도로 클리어하세요"
@@ -25649,7 +26078,7 @@ local Text_Task = readonly({
     Text = "「전등을 전하는 자」의 광란 난이도로 클리어하세요"
   },
   Task_88976_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여「푸른 하늘의 도약」에서 2회 승리한다"
+    Text = "초차원 영역 각성체를 사용하여「푸른 하늘의 도약」에서 2회 승리한다"
   },
   Task_88977_Desc = {
     Text = "「어제의 꿈」의 어떤 난이도로 클리어하세요"
@@ -25706,7 +26135,7 @@ local Text_Task = readonly({
     Text = "누적 로그인 9일"
   },
   Task_89844_Desc = {
-    Text = "첫 번째 운세 계약 깨어남({s1}/1)"
+    Text = "첫 번째 운세 계약 각성({s1}/1)"
   },
   Task_89844_Name = {
     Text = "임무 완료를 통해 의상 교환권 획득"
@@ -25740,7 +26169,7 @@ local Text_Task = readonly({
   },
   Task_90039_Name = {Text = "1승"},
   Task_90495_Desc = {
-    Text = "실타래전 강의·혼돈의 의념 완료하기"
+    Text = "실전 강의·혼돈의 의념 완료하기"
   },
   Task_90495_Name = {
     Text = "혼돈의 의념"
@@ -25751,14 +26180,8 @@ local Text_Task = readonly({
   Task_90867_Desc = {
     Text = "만원의 의지Ⅰ"
   },
-  Task_90868_Desc = {
-    Text = "임시 텍스트·무료"
-  },
   Task_90869_Desc = {
     Text = "두개골의 애가Ⅶ"
-  },
-  Task_90870_Desc = {
-    Text = "임시 텍스트Ⅳ"
   },
   Task_90871_Desc = {
     Text = "공약명도Ⅲ"
@@ -25771,9 +26194,6 @@ local Text_Task = readonly({
   },
   Task_90874_Desc = {
     Text = "심연의 태동Ⅵ"
-  },
-  Task_90875_Desc = {
-    Text = "임시 텍스트Ⅰ"
   },
   Task_90876_Desc = {
     Text = "심연의 태동·무료"
@@ -25796,17 +26216,8 @@ local Text_Task = readonly({
   Task_90882_Desc = {
     Text = "공혼명도Ⅱ"
   },
-  Task_90883_Desc = {
-    Text = "임시 텍스트Ⅴ"
-  },
   Task_90884_Desc = {
     Text = "두개골의 애가Ⅴ"
-  },
-  Task_90885_Desc = {
-    Text = "임시 텍스트Ⅵ"
-  },
-  Task_90886_Desc = {
-    Text = "임시 텍스트Ⅶ"
   },
   Task_90887_Desc = {
     Text = "한 쌍의 운명Ⅵ"
@@ -25828,9 +26239,6 @@ local Text_Task = readonly({
   },
   Task_90893_Desc = {
     Text = "심연의 태동Ⅱ"
-  },
-  Task_90894_Desc = {
-    Text = "임시 텍스트Ⅲ"
   },
   Task_90895_Desc = {
     Text = "공액 운명Ⅶ"
@@ -25862,23 +26270,20 @@ local Text_Task = readonly({
   Task_90904_Desc = {
     Text = "만원의 의지Ⅶ"
   },
-  Task_90905_Desc = {
-    Text = "임시 텍스트 Ⅱ"
-  },
   Task_91028_Desc = {
     Text = "'전사 왕관'의 광란 난이도를 클리어합니다"
   },
   Task_91029_Desc = {
-    Text = "사용 혼돈 영역 깨어남체가「신성한 사냥」에서 1회 승리"
+    Text = "사용 혼돈 영역 각성체가「신성한 사냥」에서 1회 승리"
   },
   Task_91030_Desc = {
-    Text = "사용 혈육 영역 깨어남체가「신성한 사냥」에서 1회 승리"
+    Text = "사용 혈육 영역 각성체가「신성한 사냥」에서 1회 승리"
   },
   Task_91031_Desc = {
-    Text = "사용 초차원 영역 깨어남체가「신성한 사냥」에서 1회 승리"
+    Text = "사용 초차원 영역 각성체가「신성한 사냥」에서 1회 승리"
   },
   Task_91032_Desc = {
-    Text = "사용 혈육 영역 깨어남체가「신성한 사냥」에서 2회 승리"
+    Text = "사용 혈육 영역 각성체가「신성한 사냥」에서 2회 승리"
   },
   Task_91033_Desc = {
     Text = "신성한 사냥·통과"
@@ -25896,10 +26301,10 @@ local Text_Task = readonly({
     Text = "'협력 지혜'의 임의 난이도를 클리어합니다"
   },
   Task_91038_Desc = {
-    Text = "사용 심해 영역 깨어남체가「신성한 사냥」에서 2회 승리"
+    Text = "사용 심해 영역 각성체가「신성한 사냥」에서 2회 승리"
   },
   Task_91039_Desc = {
-    Text = "사용 초차원 영역 깨어남체가「신성한 사냥」에서 2회 승리"
+    Text = "사용 초차원 영역 각성체가「신성한 사냥」에서 2회 승리"
   },
   Task_91040_Desc = {
     Text = "통과하라 이몽 시야「주방의 전쟁」"
@@ -25911,7 +26316,7 @@ local Text_Task = readonly({
     Text = "'전사 왕관'의 임의 난이도를 클리어합니다"
   },
   Task_91043_Desc = {
-    Text = "사용 심해 영역 깨어남체가「신성한 사냥」에서 1회 승리"
+    Text = "사용 심해 영역 각성체가「신성한 사냥」에서 1회 승리"
   },
   Task_91044_Desc = {
     Text = "'영광의 귀환'의 임의 난이도를 클리어합니다"
@@ -25947,7 +26352,7 @@ local Text_Task = readonly({
     Text = "'무서운 사냥꾼'의 광란 난이도를 클리어합니다"
   },
   Task_91055_Desc = {
-    Text = "사용 혼돈 영역 깨어남체가「신성한 사냥」에서 2회 승리"
+    Text = "사용 혼돈 영역 각성체가「신성한 사냥」에서 2회 승리"
   },
   Task_91129_Desc = {
     Text = "레벨이 20레벨에 도달했습니다"
@@ -26065,7 +26470,7 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_91358_Desc = {
-    Text = "통과 별자리 편 제3장 3-5"
+    Text = "조사 작전 제2부 3-5 완료"
   },
   Task_91359_Desc = {
     Text = "조사 완료 이벤트 「@1@2」"
@@ -26080,10 +26485,10 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_91361_Desc = {
-    Text = "통과 별자리 편 제3장 3-5 어려움 난이도"
+    Text = "조사 작전 제2부 제3장 어려움 난이도 앞 5개 스테이지 완료"
   },
   Task_91362_Desc = {
-    Text = "통과 별자리 편 제3장「만족」어려움 난이도"
+    Text = "조사 작전 제2부 제3장 「유골의 연회」 어려움 난이도 완료"
   },
   Task_91363_Desc = {
     Text = "조사 사건 '만족' 어려움 난이도 완료"
@@ -26095,7 +26500,7 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_91365_Desc = {
-    Text = "통과 별자리 편 제3장「만족」"
+    Text = "조사 작전 제2부 제3장 「유골의 연회」 완료"
   },
   Task_91366_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -26119,16 +26524,16 @@ local Text_Task = readonly({
     Text = "먼저 이전 패키지를 수령해 주세요."
   },
   Task_91379_Desc = {
-    Text = "통과 별자리 편 제3장 2-5 어려움 난이도"
+    Text = "조사 작전 제2부 제3장 어려움 난이도 앞 5개 스테이지 완료"
   },
   Task_91380_Desc = {
-    Text = "통과 별자리 편 제3장 2-5"
+    Text = "조사 작전 제2부 3-5 완료"
   },
   Task_91381_Desc = {
-    Text = "통과 별자리 편 제3장「만족」어려움 난이도"
+    Text = "조사 작전 제2부 제3장 「유골의 연회」 어려움 난이도 완료"
   },
   Task_91382_Desc = {
-    Text = "통과 별자리 편 제3장「만족」"
+    Text = "조사 작전 제2부 제3장 「유골의 연회」 완료"
   },
   Task_91436_Desc = {
     Text = "이번 시즌 누적 1승 달성"
@@ -26159,91 +26564,91 @@ local Text_Task = readonly({
     Text = "임무 완료를 통해 의상 교환권 획득"
   },
   Task_91786_Desc = {
-    Text = "혈육 영역에서 깨어남체를 사용하여 「신국 강림」에서 2회 승리"
+    Text = "혈육 영역에서 각성체를 사용하여 「신국 강림」에서 2회 승리"
   },
   Task_91787_Desc = {
-    Text = "혼돈 영역에서 깨어남체를 사용하여 「신국 강림」에서 2회 승리"
+    Text = "혼돈 영역에서 각성체를 사용하여 「신국 강림」에서 2회 승리"
   },
   Task_91788_Desc = {
-    Text = "심해 영역에서 깨어남체를 사용하여 「신국 강림」에서 2회 승리"
+    Text = "심해 영역에서 각성체를 사용하여 「신국 강림」에서 2회 승리"
   },
   Task_91789_Desc = {
-    Text = "초차원 영역에서 깨어남체를 사용하여 「신국 강림」에서 2회 승리"
+    Text = "초차원 영역에서 각성체를 사용하여 「신국 강림」에서 2회 승리"
   },
   Task_94489_Desc = {
-    Text = "혼돈 영역 깨어남체 6명 레벨 80 달성"
+    Text = "혼돈 영역 각성체 6명 레벨 80 달성하기"
   },
   Task_94489_Name = {
     Text = "혼돈 숙련 Ⅹ"
   },
   Task_94490_Desc = {
-    Text = "심해 영역 깨어남체 6명 레벨 70 달성"
+    Text = "심해 영역 각성체 6명 레벨 70 달성하기"
   },
   Task_94490_Name = {
     Text = "심해 숙련 Ⅸ"
   },
   Task_94491_Desc = {
-    Text = "초차원 영역 깨어남체 6명 레벨 70 달성"
+    Text = "초차원 영역 각성체 6명 레벨 70 달성하기"
   },
   Task_94491_Name = {
     Text = "초차원 숙련 Ⅸ"
   },
   Task_94492_Desc = {
-    Text = "혈육 영역 깨어남체 6명 레벨 80 달성"
+    Text = "혈육 영역 각성체 6명 레벨 80 달성하기"
   },
   Task_94492_Name = {
     Text = "혈육 숙련 Ⅹ"
   },
   Task_94493_Desc = {
-    Text = "심해 영역 깨어남체 6명 레벨 80 달성"
+    Text = "심해 영역 각성체 6명 레벨 80 달성하기"
   },
   Task_94493_Name = {
     Text = "심해 숙련 Ⅹ"
   },
   Task_94494_Desc = {
-    Text = "혈육 영역 깨어남체 6명 레벨 70 달성"
+    Text = "혈육 영역 각성체 6명 레벨 70 달성하기"
   },
   Task_94494_Name = {
     Text = "혈육 숙련 Ⅸ"
   },
   Task_94495_Desc = {
-    Text = "혼돈 영역 깨어남체 6명 레벨 70 달성"
+    Text = "혼돈 영역 각성체 6명 레벨 70 달성하기"
   },
   Task_94495_Name = {
     Text = "혼돈 숙련 Ⅸ"
   },
   Task_94496_Desc = {
-    Text = "초차원 영역 깨어남체 6명 레벨 80 달성"
+    Text = "초차원 영역 각성체 6명 레벨 80 달성하기"
   },
   Task_94496_Name = {
     Text = "초차원 숙련 Ⅹ"
   },
   Task_94497_Desc = {
-    Text = "이번 장의 모든 임무를 완료하여 보상 수령"
+    Text = "이번 장의 모든 미션을 완료하여 보상 수령"
   },
   Task_94497_Name = {
     Text = "영역 숙련Ⅹ"
   },
   Task_94498_Desc = {
-    Text = "이번 장의 모든 임무를 완료하여 보상 수령"
+    Text = "이번 장의 모든 미션을 완료하여 보상 수령"
   },
   Task_94498_Name = {
     Text = "영역 숙련 Ⅸ"
   },
   Task_94613_Desc = {
-    Text = "실타래전 강의·초차원 영역 완료하기"
+    Text = "실전 강의·초차원 영역 완료하기"
   },
   Task_94613_Name = {
     Text = "초차원 영역"
   },
   Task_94614_Desc = {
-    Text = "실타래전 강의·혈육의 증식 완료하기"
+    Text = "실전 강의·혈육의 증식 완료하기"
   },
   Task_94614_Name = {
     Text = "혈육의 증식"
   },
   Task_94615_Desc = {
-    Text = "실타래전 강의·심해의 촉수 완료하기"
+    Text = "실전 강의·심해의 촉수 완료하기"
   },
   Task_94615_Name = {
     Text = "심해의 촉수"
@@ -26255,13 +26660,13 @@ local Text_Task = readonly({
     Text = "1800 린피테이프 소모"
   },
   Task_94863_Desc = {
-    Text = "누적 깨어남 100회"
+    Text = "누적 각성 100회"
   },
   Task_94865_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조우 사용 3회"
   },
   Task_94867_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_94871_Desc = {
     Text = "카티구라 체험 스테이지 1회 클리어"
@@ -26285,16 +26690,16 @@ local Text_Task = readonly({
     Text = "카티구라 체험 스테이지 1회 클리어"
   },
   Task_94888_Desc = {
-    Text = "조력 깨어남체 3회 사용"
+    Text = "조우 사용 3회"
   },
   Task_94891_Desc = {
     Text = "누적 로그인 1일"
   },
   Task_94895_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_94898_Desc = {
-    Text = "누적 깨어남 100회"
+    Text = "누적 각성 100회"
   },
   Task_94901_Desc = {
     Text = "파견 20회 완료"
@@ -26303,13 +26708,13 @@ local Text_Task = readonly({
     Text = "「지표의 태양」의 광란 난이도를 클리어한다"
   },
   Task_95193_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「잿빛 추적」에서 2번 승리했습니다"
+    Text = "혈육 영역 각성체를 사용하여 「잿빛 추적」에서 2번 승리했습니다"
   },
   Task_95194_Desc = {
     Text = "통과「침묵의 세계」임의 난이도"
   },
   Task_95195_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「잿빛 추적」에서 1번 승리했습니다"
+    Text = "혼돈 영역 각성체를 사용하여 「잿빛 추적」에서 1번 승리했습니다"
   },
   Task_95196_Desc = {
     Text = "의식 잠수 '불멸의 극주'를 통과한다"
@@ -26330,7 +26735,7 @@ local Text_Task = readonly({
     Text = "통과「화염의 선고」임의 난이도"
   },
   Task_95202_Desc = {
-    Text = "심해 영역 깨어남체가 ‘잿더미 추격전’에서 1회 승리합니다"
+    Text = "심해 영역 각성체가 ‘잿더미 추격전’에서 1회 승리합니다"
   },
   Task_95203_Desc = {
     Text = "「고대의 맹세」의 임의 난이도를 클리어한다"
@@ -26339,10 +26744,10 @@ local Text_Task = readonly({
     Text = "통과「화염의 선고」임의 난이도"
   },
   Task_95205_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「잿빛 추적」에서 1번 승리했습니다"
+    Text = "초차원 영역 각성체를 사용하여 「잿빛 추적」에서 1번 승리했습니다"
   },
   Task_95206_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「잿빛 추적」에서 2번 승리했습니다"
+    Text = "혼돈 영역 각성체를 사용하여 「잿빛 추적」에서 2번 승리했습니다"
   },
   Task_95207_Desc = {
     Text = "통과「덮치는 세계의 빛」임의 난이도"
@@ -26351,10 +26756,10 @@ local Text_Task = readonly({
     Text = "「지표의 태양」의 임의 난이도를 클리어한다"
   },
   Task_95209_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「잿빛 추적」에서 1번 승리했습니다"
+    Text = "혈육 영역 각성체를 사용하여 「잿빛 추적」에서 1번 승리했습니다"
   },
   Task_95210_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「잿빛 추적」에서 2번 승리했습니다"
+    Text = "초차원 영역 각성체를 사용하여 「잿빛 추적」에서 2번 승리했습니다"
   },
   Task_95211_Desc = {
     Text = "통과「화염의 선고」광란 난이도"
@@ -26363,7 +26768,7 @@ local Text_Task = readonly({
     Text = "재로 소멸된 추격·광란"
   },
   Task_95213_Desc = {
-    Text = "심해 영역 깨어남체가 ‘잿더미 추격전’에서 2회 승리합니다"
+    Text = "심해 영역 각성체가 ‘잿더미 추격전’에서 2회 승리합니다"
   },
   Task_95214_Desc = {
     Text = "「계약 목표」의 광란 난이도를 클리어한다"
@@ -26478,7 +26883,7 @@ local Text_Task = readonly({
     Text = "통과「침몰한 관이 열리다」임의 난이도"
   },
   Task_95835_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「영혼을 삼키는 잔치」에서 2번 승리했습니다"
+    Text = "혈육 영역 각성체를 사용하여 「영혼을 삼키는 잔치」에서 2번 승리했습니다"
   },
   Task_95836_Desc = {
     Text = "둘레세인 획득 시 영혼의 부름 2를 얻습니다"
@@ -26487,7 +26892,7 @@ local Text_Task = readonly({
     Text = "둘레세인 획득 시 영혼의 부름 2를 얻습니다"
   },
   Task_95836_UnlockCondDesc = {
-    Text = "활동@깨어남체 두레세인의 영혼의 부름 기념품 2 활동"
+    Text = "활동@각성체 두레세인의 영혼의 부름 기념품 2 활동"
   },
   Task_95837_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -26499,10 +26904,10 @@ local Text_Task = readonly({
     Text = "통과「침몰한 관이 열리다」임의 난이도"
   },
   Task_95840_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「영혼을 삼키는 잔치」에서 1번 승리했습니다"
+    Text = "혼돈 영역 각성체를 사용하여 「영혼을 삼키는 잔치」에서 1번 승리했습니다"
   },
   Task_95841_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「영혼을 삼키는 잔치」에서 1번 승리했습니다"
+    Text = "혈육 영역 각성체를 사용하여 「영혼을 삼키는 잔치」에서 1번 승리했습니다"
   },
   Task_95842_Desc = {
     Text = "통과「골혈 박탈」광란 난이도"
@@ -26535,7 +26940,7 @@ local Text_Task = readonly({
     Text = "둘레세인 획득 시 영혼의 부름 6을 얻습니다"
   },
   Task_95850_UnlockCondDesc = {
-    Text = "활동@깨어남체 두레세인의 영혼의 부름 기념품 2 활동"
+    Text = "활동@각성체 두레세인의 영혼의 부름 기념품 2 활동"
   },
   Task_95853_Desc = {
     Text = "통과「골혈 박탈」임의 난이도"
@@ -26547,28 +26952,28 @@ local Text_Task = readonly({
     Text = "통과「성전환의 만찬」임의 난이도"
   },
   Task_95856_Desc = {
-    Text = "심해 영역 깨어남체가 ‘영혼을 수확하는 잔치’에서 1회 승리합니다"
+    Text = "심해 영역 각성체가 ‘영혼을 수확하는 잔치’에서 1회 승리합니다"
   },
   Task_95857_Desc = {
     Text = "통과「부패 조향」임의 난이도"
   },
   Task_95858_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「영혼을 삼키는 잔치」에서 1번 승리했습니다"
+    Text = "초차원 영역 각성체를 사용하여 「영혼을 삼키는 잔치」에서 1번 승리했습니다"
   },
   Task_95860_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「영혼을 삼키는 잔치」에서 2번 승리했습니다"
+    Text = "초차원 영역 각성체를 사용하여 「영혼을 삼키는 잔치」에서 2번 승리했습니다"
   },
   Task_95861_Desc = {
     Text = "통과「골혈 박탈」임의 난이도"
   },
   Task_95862_Desc = {
-    Text = "심해 영역 깨어남체가 ‘영혼을 수확하는 잔치’에서 2회 승리합니다"
+    Text = "심해 영역 각성체가 ‘영혼을 수확하는 잔치’에서 2회 승리합니다"
   },
   Task_95863_Desc = {
     Text = "통과「성전환의 만찬」임의 난이도"
   },
   Task_95864_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「영혼을 삼키는 잔치」에서 2번 승리했습니다"
+    Text = "혼돈 영역 각성체를 사용하여 「영혼을 삼키는 잔치」에서 2번 승리했습니다"
   },
   Task_95865_UnlockCondDesc = {
     Text = "먼저 이전 패키지를 수령해 주세요."
@@ -26599,7 +27004,7 @@ local Text_Task = readonly({
     Text = "파견 20회 완료"
   },
   Task_96620_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_96621_Desc = {
     Text = "「24」 혼돈 트라이얼 단계 1회 클리어"
@@ -26617,7 +27022,7 @@ local Text_Task = readonly({
     Text = "파견 20회 완료"
   },
   Task_96626_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_96627_Desc = {
     Text = "통과 초월적 존재 1회"
@@ -26641,7 +27046,7 @@ local Text_Task = readonly({
     Text = "「24」 혼돈 트라이얼 단계 1회 클리어"
   },
   Task_96840_Desc = {
-    Text = "이계 도첩·통과"
+    Text = "이계의 회화집·클리어"
   },
   Task_96841_Desc = {
     Text = "지옥 변화를 임의의 난이도로 클리어"
@@ -26659,7 +27064,7 @@ local Text_Task = readonly({
     Text = "금소의 광란을 광란 난이도로 클리어"
   },
   Task_96846_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「이계 도화」에서 2회의 승리를 획득합니다"
+    Text = "초차원 영역 각성체를 사용하여 「이계 도화」에서 2회의 승리를 획득합니다"
   },
   Task_96847_Desc = {
     Text = "영감 침범을 임의의 난이도로 클리어"
@@ -26677,7 +27082,7 @@ local Text_Task = readonly({
     Text = "피의 확산을 임의의 난이도로 클리어"
   },
   Task_96852_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「이계 도화」에서 2회의 승리를 획득합니다"
+    Text = "혼돈 영역 각성체를 사용하여 「이계 도화」에서 2회의 승리를 획득합니다"
   },
   Task_96853_Desc = {
     Text = "「이계 도감·클리어」 모든 업적 완수"
@@ -26689,22 +27094,22 @@ local Text_Task = readonly({
     Text = "축제 정지상을 임의의 난이도로 클리어"
   },
   Task_96856_Desc = {
-    Text = "이계의 그림 두루마리·경계"
+    Text = "이계의 회화집·영역"
   },
   Task_96857_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「이계 도화」에서 2회의 승리를 획득합니다"
+    Text = "심해 영역 각성체를 사용하여 「이계 도화」에서 2회의 승리를 획득합니다"
   },
   Task_96858_Desc = {
     Text = "선 인 연령을 광란 난이도로 클리어"
   },
   Task_96859_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「이계 도화」에서 1회의 승리를 획득합니다"
+    Text = "혈육 영역 각성체를 사용하여 「이계 도화」에서 1회의 승리를 획득합니다"
   },
   Task_96860_Desc = {
     Text = "지옥 변화를 임의의 난이도로 클리어"
   },
   Task_96861_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여 「이계 도화」에서 1회의 승리를 획득합니다"
+    Text = "혼돈 영역 각성체를 사용하여 「이계 도화」에서 1회의 승리를 획득합니다"
   },
   Task_96862_Desc = {
     Text = "의식 잠수 「기괴한 화폭」 완료"
@@ -26713,7 +27118,7 @@ local Text_Task = readonly({
     Text = "악몽 덩어리를 임의의 난이도로 클리어"
   },
   Task_96864_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여 「이계 도화」에서 1회의 승리를 획득합니다"
+    Text = "심해 영역 각성체를 사용하여 「이계 도화」에서 1회의 승리를 획득합니다"
   },
   Task_96865_Desc = {
     Text = "영감 침범을 광란 난이도로 클리어"
@@ -26722,7 +27127,7 @@ local Text_Task = readonly({
     Text = "악몽 덩어리를 임의의 난이도로 클리어"
   },
   Task_96867_Desc = {
-    Text = "이계 도첩·광란"
+    Text = "이계의 회화집·광기"
   },
   Task_96868_Desc = {
     Text = "축제 정지상을 임의의 난이도로 클리어"
@@ -26731,7 +27136,7 @@ local Text_Task = readonly({
     Text = "영감 침범을 임의의 난이도로 클리어"
   },
   Task_96870_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여 「이계 도화」에서 2회의 승리를 획득합니다"
+    Text = "혈육 영역 각성체를 사용하여 「이계 도화」에서 2회의 승리를 획득합니다"
   },
   Task_96871_Desc = {
     Text = "지옥 변화를 광란 난이도로 클리어"
@@ -26740,7 +27145,7 @@ local Text_Task = readonly({
     Text = "악몽 덩어리를 광란 난이도로 클리어"
   },
   Task_96873_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여 「이계 도화」에서 1회의 승리를 획득합니다"
+    Text = "초차원 영역 각성체를 사용하여 「이계 도화」에서 1회의 승리를 획득합니다"
   },
   Task_97192_Desc = {
     Text = "누적 로그인 1일"
@@ -26758,7 +27163,7 @@ local Text_Task = readonly({
     Text = "2주 동안 매주 시험 완료"
   },
   Task_97197_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_97198_Desc = {
     Text = "1800 린피테이프 소모"
@@ -26785,7 +27190,7 @@ local Text_Task = readonly({
     Text = "2주 동안 매주 시험 완료"
   },
   Task_97245_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_97246_Desc = {
     Text = "3회의 매일 시험 완료"
@@ -26848,7 +27253,7 @@ local Text_Task = readonly({
     Text = "'일곱 번째 날'의 어느 난이도에서도 클리어합니다"
   },
   Task_97678_Desc = {
-    Text = "혼돈 영역 깨어남체로 「7일간의 창조」에서 1회 승리"
+    Text = "혼돈 영역 각성체로 「7일간의 창조」에서 1회 승리"
   },
   Task_97679_Desc = {
     Text = "「7일간의 창조·클리어」의 모든 업적 완료"
@@ -26872,10 +27277,10 @@ local Text_Task = readonly({
     Text = "'셋째 날'의 광란 난이도를 클리어합니다"
   },
   Task_97686_Desc = {
-    Text = "초차원 영역 깨어남체로 「7일간의 창조」에서 1회 승리"
+    Text = "초차원 영역 각성체로 「7일간의 창조」에서 1회 승리"
   },
   Task_97687_Desc = {
-    Text = "혈육 영역 깨어남체로 「7일간의 창조」에서 1회 승리"
+    Text = "혈육 영역 각성체로 「7일간의 창조」에서 1회 승리"
   },
   Task_97688_Desc = {
     Text = "'넷째 날'의 광란 난이도를 클리어합니다"
@@ -26884,25 +27289,25 @@ local Text_Task = readonly({
     Text = "'첫 날'의 어떤 난이도에서도 클리어합니다"
   },
   Task_97690_Desc = {
-    Text = "초차원 영역 깨어남체로 「7일간의 창조」에서 2회 승리"
+    Text = "초차원 영역 각성체로 「7일간의 창조」에서 2회 승리"
   },
   Task_97691_Desc = {
     Text = "'넷째 날'의 어떤 난이도에서도 클리어합니다"
   },
   Task_97692_Desc = {
-    Text = "심해 영역 깨어남체로 「7일간의 창조」에서 1회 승리"
+    Text = "심해 영역 각성체로 「7일간의 창조」에서 1회 승리"
   },
   Task_97693_Desc = {
     Text = "'셋째 날'의 어떤 난이도에서도 클리어합니다"
   },
   Task_97694_Desc = {
-    Text = "혼돈 영역 깨어남체로 「7일간의 창조」에서 2회 승리"
+    Text = "혼돈 영역 각성체로 「7일간의 창조」에서 2회 승리"
   },
   Task_97695_Desc = {
     Text = "'여섯 번째 날'의 어떤 난이도에서도 클리어합니다"
   },
   Task_97696_Desc = {
-    Text = "혈육 영역 깨어남체로 「7일간의 창조」에서 2회 승리"
+    Text = "혈육 영역 각성체로 「7일간의 창조」에서 2회 승리"
   },
   Task_97697_Desc = {
     Text = "'여섯 번째 날'의 광란 난이도를 클리어합니다"
@@ -26917,7 +27322,7 @@ local Text_Task = readonly({
     Text = "7일간의 창조·영역"
   },
   Task_97701_Desc = {
-    Text = "심해 영역 깨어남체로 「7일간의 창조」에서 2회 승리"
+    Text = "심해 영역 각성체로 「7일간의 창조」에서 2회 승리"
   },
   Task_97702_Desc = {
     Text = "'둘째 날'의 어떤 난이도에서도 클리어합니다"
@@ -26932,7 +27337,7 @@ local Text_Task = readonly({
     Text = "'다섯 번째 날'의 어떤 난이도에서도 클리어합니다"
   },
   Task_97855_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여「일광 아래 신사」에서 1회의 승리를 얻습니다"
+    Text = "혈육 영역 각성체를 사용하여「일광 아래 신사」에서 1회의 승리를 얻습니다"
   },
   Task_97856_Desc = {
     Text = "누적 로그인 6일"
@@ -26953,10 +27358,10 @@ local Text_Task = readonly({
     Text = "「햇살 아래 새로운 일·통과」 모든 업적을 완료하다"
   },
   Task_97862_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여「일광 아래 신사」에서 2회의 승리를 얻습니다"
+    Text = "혼돈 영역 각성체를 사용하여「일광 아래 신사」에서 2회의 승리를 얻습니다"
   },
   Task_97863_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여「일광 아래 신사」에서 1회의 승리를 얻습니다"
+    Text = "심해 영역 각성체를 사용하여「일광 아래 신사」에서 1회의 승리를 얻습니다"
   },
   Task_97864_Desc = {
     Text = "'예전의 장소'를 광란 난이도로 클리어"
@@ -26974,7 +27379,7 @@ local Text_Task = readonly({
     Text = "통과「시적인 정원」임의 난이도"
   },
   Task_97869_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여「일광 아래 신사」에서 1회의 승리를 얻습니다"
+    Text = "초차원 영역 각성체를 사용하여「일광 아래 신사」에서 1회의 승리를 얻습니다"
   },
   Task_97870_Desc = {
     Text = "'기계의 꿈'을 임의 난이도로 클리어"
@@ -26989,7 +27394,7 @@ local Text_Task = readonly({
     Text = "'완벽 동화'를 임의 난이도로 클리어"
   },
   Task_97874_Desc = {
-    Text = "혈육 영역 깨어남체를 사용하여「일광 아래 신사」에서 2회의 승리를 얻습니다"
+    Text = "혈육 영역 각성체를 사용하여「일광 아래 신사」에서 2회의 승리를 얻습니다"
   },
   Task_97875_Desc = {
     Text = "누적 로그인 5일"
@@ -27016,7 +27421,7 @@ local Text_Task = readonly({
     Text = "'기계의 꿈'을 임의 난이도로 클리어"
   },
   Task_97883_Desc = {
-    Text = "혼돈 영역 깨어남체를 사용하여「일광 아래 신사」에서 1회의 승리를 얻습니다"
+    Text = "혼돈 영역 각성체를 사용하여「일광 아래 신사」에서 1회의 승리를 얻습니다"
   },
   Task_97884_Desc = {
     Text = "누적 로그인 1일"
@@ -27025,16 +27430,16 @@ local Text_Task = readonly({
     Text = "햇빛 아래서 새로운 일·광란"
   },
   Task_97886_Desc = {
-    Text = "7일 로그인"
+    Text = "7일 접속하기"
   },
   Task_97887_Desc = {
-    Text = "초차원 영역 깨어남체를 사용하여「일광 아래 신사」에서 2회의 승리를 얻습니다"
+    Text = "초차원 영역 각성체를 사용하여「일광 아래 신사」에서 2회의 승리를 얻습니다"
   },
   Task_97888_Desc = {
     Text = "'예전의 장소'를 임의 난이도로 클리어"
   },
   Task_97889_Desc = {
-    Text = "심해 영역 깨어남체를 사용하여「일광 아래 신사」에서 2회의 승리를 얻습니다"
+    Text = "심해 영역 각성체를 사용하여「일광 아래 신사」에서 2회의 승리를 얻습니다"
   },
   Task_97890_Desc = {
     Text = "통과「시적인 정원」임의 난이도"
@@ -27073,10 +27478,10 @@ local Text_Task = readonly({
     Text = "파견 20회 완료"
   },
   Task_97963_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_97964_Desc = {
-    Text = "융합 재해 훈련치가 100에 도달하였습니다"
+    Text = "융재금지구역 특훈치 100 달성하기"
   },
   Task_97965_Desc = {
     Text = "누적 소모 100000 장미 금권"

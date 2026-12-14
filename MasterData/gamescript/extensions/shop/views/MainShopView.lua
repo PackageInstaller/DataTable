@@ -39,8 +39,7 @@ function MainShopView:_OnSelectShopTypeChanged(shopTypeTid)
 end
 
 function MainShopView:_GetShopTypeList(reCalcList)
-  do return ShopExtModel.Instance.GetMainShopTypeList, ShopExtModel.Instance end
-  return ShopExtModel.Instance.GetMainShopTypeList, ShopExtModel.Instance, reCalcList
+  return ShopExtModel.Instance:GetMainShopTypeList(reCalcList)
 end
 
 function MainShopView:_RefreshCountdownUI()
@@ -277,11 +276,9 @@ end
 function MainShopView:_GetBattlePassCountdownText()
   local endCountDown = BattlePassDataUtils.GetEndCountDown()
   if endCountDown then
-    do return LT.Text end
-    return LT.Text, endCountDown
+    return LT.Text(endCountDown)
   end
-  do return LT.Text end
-  return LT.Text, ""
+  return LT.Text("")
 end
 
 function MainShopView:_OnClickBattlePassJumper()
@@ -313,8 +310,7 @@ function MainShopView:_CreateGiftBagTableView()
     end
     return #self.giftBagGoodsList
   end, function(view, index)
-    do return self._GiftBagCellAtIndex, self, view end
-    return self._GiftBagCellAtIndex, self, view, index
+    return self:_GiftBagCellAtIndex(view, index)
   end)
 end
 
@@ -340,8 +336,7 @@ function MainShopView:_RefreshGiftBagTableView(reloadDataList)
 end
 
 function ShopViewBase:_GetGiftBagGoodsList(shopTypeTid, needCalc)
-  do return ShopExtModel.Instance.GetGoodsList, ShopExtModel.Instance, shopTypeTid end
-  return ShopExtModel.Instance.GetGoodsList, ShopExtModel.Instance, shopTypeTid, needCalc
+  return ShopExtModel.Instance:GetGoodsList(shopTypeTid, needCalc)
 end
 
 return MainShopView

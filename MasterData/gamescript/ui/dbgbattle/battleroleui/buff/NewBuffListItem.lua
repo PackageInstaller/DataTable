@@ -12,19 +12,16 @@ end
 function NewBuffListItem:OnBind(binder)
   local stateDataClient = BattleStateDataClient(self.buff)
   binder:BindToText(self.ui.Text_Information_Explain, function()
-    do return stateDataClient.GetDesc end
-    return stateDataClient.GetDesc, stateDataClient
+    return stateDataClient:GetDesc()
   end)
   binder:BindToText(self.ui.Text_Information_Name, function()
-    do return stateDataClient.GetBuffName end
-    return stateDataClient.GetBuffName, stateDataClient
+    return stateDataClient:GetBuffName()
   end)
   binder:BindToText(self.ui.Text_Buff_Count, function()
     if 0 == self.buff.layer or not self.buff.layer then
       return
     end
-    do return stateDataClient.GetLifeText end
-    return stateDataClient.GetLifeText, stateDataClient
+    return stateDataClient:GetLifeText()
   end)
   if bg.isPVP then
     binder:BindToRaw(function(_, color)
@@ -37,8 +34,7 @@ function NewBuffListItem:OnBind(binder)
       if layer <= 0 then
         return
       end
-      do return StateDataUtils.GetPvpStatusLayerColor end
-      return StateDataUtils.GetPvpStatusLayerColor, stateDataClient.configData
+      return StateDataUtils.GetPvpStatusLayerColor(stateDataClient.configData)
     end)
   end
   binder:BindToVisible(self.ui.Text_Buff_Count, function()

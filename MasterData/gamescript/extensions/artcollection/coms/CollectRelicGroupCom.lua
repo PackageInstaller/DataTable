@@ -18,6 +18,13 @@ function CollectRelicGroupCom:OnEnterComponent()
   self:_RefreshView()
 end
 
+function CollectRelicGroupCom:OnExitComponent()
+  if self._showRelicListView and not IsNil(self._showRelicListView) then
+    self._showRelicListView:UnregisterAllCallbacks()
+  end
+  Super.OnExitComponent(self)
+end
+
 function CollectRelicGroupCom:RegisterEvents()
 end
 
@@ -75,6 +82,9 @@ function CollectRelicGroupCom:CreateTableView()
   self._showRelicListView = self:CreateTableview(self.ui.ScrollView_Relic, function()
     return #self._showCollectionTidList
   end, function(view, index)
+    if not self.view then
+      return nil
+    end
     local cell = self.view:DequeueCell(view, self.ui.UI_Collection_Item_Relic)
     self:_FillRelicCell(cell.gameObject, index)
     return cell
@@ -95,8 +105,7 @@ function CollectRelicGroupCom:_FillRelicCell(cellGO, index)
     if not isUnlock then
       return false
     end
-    do return RedPointDataUtils.IsShowCollectionItem end
-    return RedPointDataUtils.IsShowCollectionItem, collectTid
+    return RedPointDataUtils.IsShowCollectionItem(collectTid)
   end)
   self:AddButtonClickListener(cellUI.Btn_Click, function()
     if not isUnlock then

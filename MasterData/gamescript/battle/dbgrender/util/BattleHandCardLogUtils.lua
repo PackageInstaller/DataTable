@@ -15,13 +15,11 @@ function BattleHandCardLogUtils.GetPhaseName(phase)
   elseif phase == bc.BoutPhase.End then
     return "End"
   end
-  do return tostring end
-  return tostring, phase
+  return tostring(phase)
 end
 
 function BattleHandCardLogUtils.FormatDeck(deck)
-  do return tostring end
-  return tostring, deck
+  return tostring(deck)
 end
 
 function BattleHandCardLogUtils.FormatCardUidList(cards)
@@ -34,8 +32,7 @@ function BattleHandCardLogUtils.FormatCardUidList(cards)
       table.insert(parts, string.format("%s/%s", tostring(card.uid), tostring(card.configId)))
     end
   end
-  do return table.concat, parts end
-  return table.concat, parts, ",", ipairs(cards)
+  return table.concat(parts, ",")
 end
 
 function BattleHandCardLogUtils.CountHandMapEntries(cardUI)
@@ -88,8 +85,7 @@ function BattleHandCardLogUtils.FormatCardItemBrief(cardItem)
   local handIndex = cardItem.GetHandIndex and cardItem:GetHandIndex()
   local hasTf = cardItem.rootRectTransform and not IsNil(cardItem.rootRectTransform)
   local inAnim = cardItem.IsInAnyAnimState and cardItem:IsInAnyAnimState()
-  do return string.format, "uid=%s idx=%s tf=%s anim=%s", tostring(uid), tostring(handIndex), tostring(hasTf), tostring(inAnim) end
-  return string.format, "uid=%s idx=%s tf=%s anim=%s", tostring(uid), tostring(handIndex), tostring(hasTf), tostring(inAnim)
+  return string.format("uid=%s idx=%s tf=%s anim=%s", tostring(uid), tostring(handIndex), tostring(hasTf), tostring(inAnim))
 end
 
 function BattleHandCardLogUtils.Emit(action, cardUI, detail, cardMgr, reportApus)

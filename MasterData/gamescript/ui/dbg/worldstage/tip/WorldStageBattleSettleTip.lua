@@ -45,8 +45,7 @@ function WorldStageBattleSettleTip:OnBind(binder)
       local talentCoinId = talentItem.tid
       binder:SetText(self.ui.Text_Coin_2, talentItem.num .. ItemDataUtils.GetName(talentCoinId))
       binder:BindToImage(self.ui.Image_Coin_2, function()
-        do return ItemDataUtils.GetSmallIcon end
-        return ItemDataUtils.GetSmallIcon, talentCoinId
+        return ItemDataUtils.GetSmallIcon(talentCoinId)
       end)
       self.ui.Text_Huode:SetActive(true)
     else
@@ -89,8 +88,7 @@ function WorldStageBattleSettleTip:GetCoinRewardNum(battleTid)
   if bg.battleData and bg.battleData.blackCoin then
     return bg.battleData.blackCoin
   end
-  do return CopyDataUtils.GetCoinRewardNum end
-  return CopyDataUtils.GetCoinRewardNum, battleTid
+  return CopyDataUtils.GetCoinRewardNum(battleTid)
 end
 
 return WorldStageBattleSettleTip

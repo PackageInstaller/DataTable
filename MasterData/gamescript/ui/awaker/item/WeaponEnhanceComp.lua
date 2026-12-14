@@ -74,12 +74,10 @@ function WeaponEnhanceComp:OnBind(binder)
           end)
           local ui = UI_Common_Toggle_ListResource(self.ui.Toggle_Backtrack)
           cb2:BindComponent(RedDotComponent(ui.Com_RedDot_UnSelect, CommonDefine.RedDotType.Dot, function()
-            do return RedPointDataUtils.IsBackTrackShowRed end
-            return RedPointDataUtils.IsBackTrackShowRed, weapon.uid
+            return RedPointDataUtils.IsBackTrackShowRed(weapon.uid)
           end))
           cb2:BindComponent(RedDotComponent(ui.Com_RedDot_Select, CommonDefine.RedDotType.Dot, function()
-            do return RedPointDataUtils.IsBackTrackShowRed end
-            return RedPointDataUtils.IsBackTrackShowRed, weapon.uid
+            return RedPointDataUtils.IsBackTrackShowRed(weapon.uid)
           end))
         else
           self.ui.Toggle_Backtrack:SetActive(false)
@@ -90,8 +88,7 @@ function WeaponEnhanceComp:OnBind(binder)
       end)
     end
   end, function()
-    do return self.model.RefineOnly end
-    return self.model.RefineOnly, self.model
+    return self.model:RefineOnly()
   end)
   local awakerModel = self.refineModel.awakerWeaponModel.awakerModel
   binder:BindToRaw(function(_, newPage, oldPage)
@@ -119,8 +116,7 @@ function WeaponEnhanceComp:OnBind(binder)
   local currencyList = DT.GetOriginalConstant("GeneralCultivationNeedCurreny")
   binder:BindComponent(CommonCurrencyGroupItem(self.ui.UI_Common_Item_Coin_Group, currencyList, false, true))
   binder:BindToText(self.ui.Text_Weapon_Name, function()
-    do return self.model.GetWeaponName end
-    return self.model.GetWeaponName, self.model
+    return self.model:GetWeaponName()
   end)
 end
 
@@ -159,8 +155,7 @@ function WeaponEnhanceComp:_SetDisplayState(binder)
     self.ui.Image_Coin_Icon:SetActive(reachLevelLimit)
     self:_SetBreakthroughUIDisplayState(binder, reachLevelLimit)
   end, function()
-    do return self.model.IsReachEnhanceLevelLimit end
-    return self.model.IsReachEnhanceLevelLimit, self.model
+    return self.model:IsReachEnhanceLevelLimit()
   end)
 end
 
@@ -218,16 +213,14 @@ function WeaponEnhanceComp:_OnBindEnhanceUI(binder)
       self.ui.Text_Enhance_Level_After:SetActive(false)
     end
   end, function()
-    do return self.model.GetEnhanceLevelPreview end
-    return self.model.GetEnhanceLevelPreview, self.model
+    return self.model:GetEnhanceLevelPreview()
   end)
   binder:BindToRaw(function(_, expPreview)
     local curr = expPreview.curr
     local max = expPreview.max
     binder:SetText(self.ui.Text_Exp_Progress, string.format("%s/%s", curr, max))
   end, function()
-    do return self.model.GetEnhanceExpPreview end
-    return self.model.GetEnhanceExpPreview, self.model
+    return self.model:GetEnhanceExpPreview()
   end)
   binder:BindToSliderValue(self.ui.Slider_Exp_Progress, function()
     local expPreview = self.model:GetEnhanceExpPreview()
@@ -238,8 +231,7 @@ function WeaponEnhanceComp:_OnBindEnhanceUI(binder)
     local numSlots = self.mtrlSlotsModel:GetNumSlots()
     binder:SetText(self.ui.Text_Deplete, LT.Textf("WeaponEnhanceCost", numMtrls, numSlots))
   end, function()
-    do return self.mtrlSlotsModel.GetNumMtrls end
-    return self.mtrlSlotsModel.GetNumMtrls, self.mtrlSlotsModel
+    return self.mtrlSlotsModel:GetNumMtrls()
   end)
   binder:BindToRaw(function(_, mtrlType)
     if mtrlType == CommonDefine.WeaponEnhance.AutoMtrlType_1 then
@@ -248,8 +240,7 @@ function WeaponEnhanceComp:_OnBindEnhanceUI(binder)
       binder:SetText(self.ui.Text_Mtrl_Type, LT.Text("WeaponEnhanceMtrlType_2"))
     end
   end, function()
-    do return self.mtrlSlotsModel.GetAutoSelectMtrlType end
-    return self.mtrlSlotsModel.GetAutoSelectMtrlType, self.mtrlSlotsModel
+    return self.mtrlSlotsModel:GetAutoSelectMtrlType()
   end)
   self.ui.Root_Mtrl_Types:SetActive(false)
   binder:BindButtonClick(self.ui.Btn_Select_Mtrl_Type, function()
@@ -271,8 +262,7 @@ function WeaponEnhanceComp:_OnBindEnhanceUI(binder)
     mtrlModel:FillSlotsWithMaterials()
   end)
   binder:BindToCircularListView(self.ui.ScrollView_Materials, function()
-    do return self.mtrlSlotsModel.GetSlots end
-    return self.mtrlSlotsModel.GetSlots, self.mtrlSlotsModel
+    return self.mtrlSlotsModel:GetSlots()
   end, function(itemBinder, obj, index)
     local slots = self.mtrlSlotsModel:GetSlots()
     itemBinder:BindComponent(WeaponEnhanceMtrlSlot(obj, slots[index], mtrlModel, self.model))
@@ -294,8 +284,7 @@ function WeaponEnhanceComp:_OnBindEnhanceUI(binder)
     local ratio = DT.GetConstant("RatioOfGoldToBasicExperienceWhenUpgradingWeapon")
     local goldCost_1 = self.mtrlSlotsModel:GetGoldCost()
     local goldCost_2 = (expToLevelLimit - currExp) * ratio
-    do return math.min, goldCost_1 end
-    return math.min, goldCost_1, goldCost_2
+    return math.min(goldCost_1, goldCost_2)
   end)
   binder:BindButtonClick(self.ui.Btn_Enhance, function()
     local mtrlList = {}
@@ -383,8 +372,7 @@ function WeaponEnhanceComp:_OnBindBreakthroughUI(binder)
       end
     end
   end, function()
-    do return self.model.GetBreakthroughStar end
-    return self.model.GetBreakthroughStar, self.model
+    return self.model:GetBreakthroughStar()
   end)
   binder:BindToRaw(function(_, reachLevelLimit)
     if reachLevelLimit then
@@ -394,8 +382,7 @@ function WeaponEnhanceComp:_OnBindBreakthroughUI(binder)
       self:_OnBindBreakthroughCostPreview(binder, preview)
     end
   end, function()
-    do return self.model.IsReachEnhanceLevelLimit end
-    return self.model.IsReachEnhanceLevelLimit, self.model
+    return self.model:IsReachEnhanceLevelLimit()
   end)
   binder:BindToRaw(function(_, preview)
     if not preview then
@@ -416,8 +403,7 @@ function WeaponEnhanceComp:_OnBindBreakthroughUI(binder)
       self.ui.Text_Breakthrough_Level_After:SetActive(false)
     end
   end, function()
-    do return self.model.GetEnhanceLevelBreakthroughPreview end
-    return self.model.GetEnhanceLevelBreakthroughPreview, self.model
+    return self.model:GetEnhanceLevelBreakthroughPreview()
   end)
   binder:BindComponent(WeaponAttrComp(self.ui.Weapon_Breakthrough_Attribute, self.model, false))
   binder:BindButtonClick(self.ui.Btn_Breakthrough, function()
@@ -458,8 +444,7 @@ function WeaponEnhanceComp:_OnBindBreakthroughCostPreview(binder, preview)
     self:_UpdateGoldCost(binder, nVal, preview.gold)
   end, function()
     local goldId = CommonDefine.CurrencyType.JuniorMoney
-    do return ItemDataUtils.GetItemNum end
-    return ItemDataUtils.GetItemNum, goldId
+    return ItemDataUtils.GetItemNum(goldId)
   end)
 end
 

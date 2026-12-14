@@ -228,8 +228,7 @@ function BattleBoutMgrServerPVP:GetBoutNum()
 end
 
 function BattleBoutMgrServerPVP:GetCurCampName()
-  do return string.format, "阵营 %s" end
-  return string.format, "阵营 %s", self.camp
+  return string.format("阵营 %s", self.camp)
 end
 
 function BattleBoutMgrServerPVP:IncreaseActionIndex()

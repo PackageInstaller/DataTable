@@ -49,8 +49,7 @@ function WorldStageBattleRewardPanel:OnBind(binder)
     return self.showData.giveUpEnchantArg ~= nil
   end)
   binder:BindToText(self.ui.Text_Bonus, function()
-    do return string.format, "%s +%s", (LT.Textf("ExploreStressMaxReduceMaxHP", "")) end
-    return string.format, "%s +%s", LT.Textf("ExploreStressMaxReduceMaxHP", ""), self.showData.giveUpEnchantArg or 0, ""
+    return string.format("%s +%s", LT.Textf("ExploreStressMaxReduceMaxHP", ""), self.showData.giveUpEnchantArg or 0)
   end)
   binder:BindZ1Button(self.ui.Btn_Cancel, System.fn(self, self.OnBtnCancel))
   self.ui.Group_Card:SetActive(self.isShowCardReward and 0 ~= #self.cardGroup)

@@ -80,13 +80,11 @@ local function get_res_version_dest_full_path(namespace, res_key, version, ext)
 end
 
 function M.static_get_res_version_path(namespace, res_key, version, ext)
-  do return get_res_version_dest_full_path, namespace, res_key, version end
-  return get_res_version_dest_full_path, namespace, res_key, version, ext
+  return get_res_version_dest_full_path(namespace, res_key, version, ext)
 end
 
 function M.static_get_res_path(namespace, res_key, ext)
-  do return get_res_dest_full_path, namespace, res_key end
-  return get_res_dest_full_path, namespace, res_key, ext
+  return get_res_dest_full_path(namespace, res_key, ext)
 end
 
 function M.static_get_res_cache_version_path(namespace, res_key, version, ext)
@@ -179,8 +177,7 @@ local function load_local_file_list_content(namespace, res_key, version, local_v
 end
 
 function M._load_local_file_list_content(namespace, res_key, version, local_version, ext)
-  do return load_local_file_list_content, namespace, res_key, version, local_version end
-  return load_local_file_list_content, namespace, res_key, version, local_version, ext
+  return load_local_file_list_content(namespace, res_key, version, local_version, ext)
 end
 
 local function _load_group_res_file_list_content(namespace, res_key, version, local_version, ext)
@@ -1460,16 +1457,14 @@ function M:get_res_version_path(version)
   local namespace = self._data.namespace
   local res_key = self._data.res_key
   local opts = self._data.opts
-  do return M.static_get_res_version_path, namespace, res_key, version end
-  return M.static_get_res_version_path, namespace, res_key, version, opts
+  return M.static_get_res_version_path(namespace, res_key, version, opts)
 end
 
 function M:get_res_path()
   local namespace = self._data.namespace
   local res_key = self._data.res_key
   local opts = self._data.opts
-  do return M.static_get_res_path, namespace, res_key end
-  return M.static_get_res_path, namespace, res_key, opts
+  return M.static_get_res_path(namespace, res_key, opts)
 end
 
 function M:write_to_res_version_file(version, content_str, file_name)

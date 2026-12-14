@@ -79,8 +79,7 @@ function BELaikeRelic:OnSelectTargets(msgData)
     self.battleEngine:InfoS("BELaikeRelic OnSelectTargets {idMap}", table.tostring(self.up2LostTid))
   end
   self.battleEngine.effectMgr:Resume()
-  do return self.AfterEffect end
-  return self.AfterEffect, self, "BELaikeRelic OnSelectTargets {idMap}", table.tostring(self.up2LostTid)
+  return self:AfterEffect()
 end
 
 return BELaikeRelic

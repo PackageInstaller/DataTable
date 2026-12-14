@@ -215,8 +215,7 @@ local function createAwakerAttrModellState(awakerModel)
     end
     local suitAttrs = state.suitAttrs
     if not suitAttrs then
-      do return AttrMapToList end
-      return AttrMapToList, attrMap, pairs(trinkets)
+      return AttrMapToList(attrMap)
     end
     local attrTypeMap = AttrUtils.GetAttrTypeMap()
     for attrKey, attrValue in pairs(suitAttrs) do
@@ -283,8 +282,7 @@ local function createAwakerAttrModellActions(_data)
     while baseLv < maxLv and not (baseLv > curLv) do
       baseLv = baseLv + 10
     end
-    do return math.min, baseLv end
-    return math.min, baseLv, maxLv
+    return math.min(baseLv, maxLv)
   end
   
   return actions

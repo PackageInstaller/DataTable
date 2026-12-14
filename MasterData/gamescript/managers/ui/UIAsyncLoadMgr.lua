@@ -62,6 +62,14 @@ function UIAsyncLoadMgr:IsOpened(url)
   return nil ~= panel and panel:IsOpened()
 end
 
+function UIAsyncLoadMgr:IsLoading(url)
+  if not self.panels then
+    return false
+  end
+  local panel = self.panels[url]
+  return nil ~= panel and panel:IsLoading()
+end
+
 function UIAsyncLoadMgr:ReopenPanel(url, ...)
   local panel = self:TryCreatePanel(url)
   panel:Reopen(...)

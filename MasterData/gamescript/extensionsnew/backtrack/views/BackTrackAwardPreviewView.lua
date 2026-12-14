@@ -1,7 +1,5 @@
 local BackTrackAwardPreviewView, Super = NewClass("BackTrackAwardPreviewView", BaseView)
 BackTrackAwardPreviewView.uiResCls = UI_Awaker_Popup_Preview_TipResource
-local T_ScrollRect = typeof(CS.UnityEngine.UI.ScrollRect)
-local T_HorizontalLayoutGroup = typeof(CS.UnityEngine.UI.HorizontalLayoutGroup)
 
 function BackTrackAwardPreviewView:ctor(itemList)
   Super.ctor(self)
@@ -16,7 +14,6 @@ end
 function BackTrackAwardPreviewView:OnEnterView()
   Super.OnEnterView(self)
   self:_BuildAwardListView()
-  self:_RefreshLayout()
 end
 
 function BackTrackAwardPreviewView:OnExitView()
@@ -30,11 +27,16 @@ function BackTrackAwardPreviewView:_BuildAwardListView()
   self._awardTableView = self:CreateTableview(self.ui.ScrollView, function()
     return #(self._itemList or {})
   end, function(view, idx)
-    do return self._OnAwardCellAtIndex, self, view end
-    return self._OnAwardCellAtIndex, self, view, idx
+    return self:_OnAwardCellAtIndex(view, idx)
   end, function()
     return cellW, cellH
   end)
+  
+  function self._awardTableView.reloadFinishCallback()
+    self._awardTableView.reloadFinishCallback = nil
+    self:CenterTableviewContentIfNeeded(self.ui.ScrollView, self._awardTableView, #(self._itemList or {}), cellW)
+  end
+  
   self._awardTableView:ReloadData()
 end
 
@@ -46,21 +48,6 @@ function BackTrackAwardPreviewView:_OnAwardCellAtIndex(view, idx)
   local cell = self:DequeueCell(view, self._awardCellPrefab)
   self:AddViewComponentOnce(cell.gameObject, CompPublicIconItemType2, itemData)
   return cell
-end
-
-function BackTrackAwardPreviewView:_RefreshLayout()
-  local content = self.ui.ScrollView:GetComponent(T_ScrollRect).content
-  local groupCom = content:GetComponent(T_HorizontalLayoutGroup)
-  if groupCom then
-    if #(self._itemList or {}) < 5 then
-      self:BindTimer(0.01, 0, nil, function()
-        content.sizeDelta = CS.UnityEngine.Vector2(860, content.sizeDelta.y)
-      end)
-      groupCom.enabled = true
-    else
-      groupCom.enabled = false
-    end
-  end
 end
 
 return BackTrackAwardPreviewView

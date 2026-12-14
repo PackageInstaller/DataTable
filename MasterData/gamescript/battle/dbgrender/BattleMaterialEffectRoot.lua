@@ -37,8 +37,7 @@ function BattleMaterialEffectRoot:IsInEffect(effectType)
   local spine = self.spineCom:GetSpineNode()
   local com = self.coms[spine]
   if com then
-    do return com.IsInEffect, com end
-    return com.IsInEffect, com, effectType
+    return com:IsInEffect(effectType)
   end
   return true
 end

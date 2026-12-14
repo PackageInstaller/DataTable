@@ -34,7 +34,9 @@ bc.SkillType = {
   Card_Weapon = "Card_Weapon",
   Card_KeeperSkill = "Card_KeeperSkill",
   Card_Extend = "Card_Extend",
-  Card_AttachPost = "Card_AttachPost"
+  Card_AttachPost = "Card_AttachPost",
+  Card_StarSign = "Card_StarSign",
+  Card_Inscription = "Card_Inscription"
 }
 bc.DefaultSkillAIUseOrder = {
   CardSkill = 1,
@@ -81,6 +83,7 @@ bc.BattleEffectType = {
   BEMoveCard = "BEMoveCard",
   BEGainBlock = "BEGainBlock",
   BEAddState = "BEAddState",
+  BEAddSetValueState = "BEAddSetValueState",
   BEGainUltiEnergy = "BEGainUltiEnergy",
   BEHeal = "BEHeal",
   BECreateCard = "BECreateCard",
@@ -105,7 +108,8 @@ bc.BattleEffectType = {
 bc.SkipParserParamEffect = {
   BERunTimeline = "BERunTimeline",
   BETargetRunTimeline = "BETargetRunTimeline",
-  BEActiveDeathResist = "BEActiveDeathResist"
+  BEActiveDeathResist = "BEActiveDeathResist",
+  BEChangeMonsterMiniIcon = "BEChangeMonsterMiniIcon"
 }
 bc.SchoolCnID = {
   CHAOS = "职业@混沌",
@@ -196,7 +200,11 @@ bc.CardDeck = {
   TempDeck17 = "TempDeck17",
   TempDeck18 = "TempDeck18",
   TempDeck19 = "TempDeck19",
-  TempDeck20 = "TempDeck20"
+  TempDeck20 = "TempDeck20",
+  GodRealmDrawDeck = "GodRealmDrawDeck",
+  GodRealmHandDeck = "GodRealmHandDeck",
+  GodRealmGraveyardDeck = "GodRealmGraveyardDeck",
+  StarTrackDeck = "StarTrackDeck"
 }
 bc.CardDeckReason = {
   Discard = 1,
@@ -530,7 +538,9 @@ bc.BeStateLayerPer = {
   power = bc.RoleProperty.be_state_layer_per_power
 }
 bc.DirectCmdStateLayerPer = {
-  posion = bc.AwakerProperty.fix_state_layer_per_posion
+  posion = bc.AwakerProperty.fix_state_layer_per_posion,
+  counterattack = bc.AwakerProperty.fix_state_layer_per_counterattack,
+  corrosion = bc.AwakerProperty.fix_state_layer_per_corrosion
 }
 bc.BeDirectCmdStateLayerPer = {
   posion = bc.AwakerProperty.be_fix_state_layer_per_posion
@@ -563,7 +573,10 @@ bc.SkillType2HealPer = {
     bc.BattleProperty.heal_per_skillcard
   },
   [bc.SkillType.Ulti_Skill] = {
-    bc.BattleProperty.heal_per_ulti,
+    {
+      bc.BattleProperty.heal_per_ulti,
+      bc.BattleProperty.heal_per_ulti2
+    },
     bc.BattleProperty.o_heal_per_ulti
   }
 }
@@ -653,8 +666,7 @@ function bc.IsCardCostAffectProperty(propertyName)
   if propertyName == bc.BattleProperty.card_cost then
     return true
   end
-  do return bc.IsCardFixedCostProperty end
-  return bc.IsCardFixedCostProperty, propertyName
+  return bc.IsCardFixedCostProperty(propertyName)
 end
 
 bc.VariableCostMode = {
@@ -1421,7 +1433,9 @@ bc.CardTypeInstruction = {
   bc.SkillType.Card_Extend
 }
 bc.reviewPageSize = 300
-bc.reviewBoutLimit = 25
+bc.reviewBoutLimit = 100
+bc.reviewSnapShotBoutInterval = 10
+bc.rewindBoutLimitLogThreshold = 26
 bc.ThreatVisualDamageType = {PlayerState = -2, MonsterTentacle = -1}
 
 function bc.has_loop_reference(t)
@@ -1449,8 +1463,7 @@ function bc.has_loop_reference(t)
     return false
   end
   
-  do return check, t end
-  return check, t, ""
+  return check(t, "")
 end
 
 bc.SkillCondListField = {

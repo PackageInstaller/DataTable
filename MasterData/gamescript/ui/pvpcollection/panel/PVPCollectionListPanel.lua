@@ -81,8 +81,7 @@ function PVPCollectionListPanel:_GetFilterTypeLabelText()
       key = positionConfig.Name
     end
   end
-  do return LT.Text end
-  return LT.Text, key
+  return LT.Text(key)
 end
 
 function PVPCollectionListPanel:_GetCollectionList()
@@ -114,11 +113,9 @@ function PVPCollectionListPanel:_BindBpState(binder)
   end)
   binder:BindToText(self.ui.Txt_TemporaryUnLock, function()
     if BattlePassDataUtils.IsCore() then
-      do return LT.Text end
-      return LT.Text, "PVPBPUnLockTxt"
+      return LT.Text("PVPBPUnLockTxt")
     else
-      do return LT.Text end
-      return LT.Text, "PVPBPLockTxt"
+      return LT.Text("PVPBPLockTxt")
     end
   end)
   binder:BindButtonClick(self.ui.TemporaryUnLock, function()

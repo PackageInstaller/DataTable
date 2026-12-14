@@ -17,12 +17,10 @@ function CommonToggleItem:OnBind(binder)
     end
   end, self.expOrFn)
   binder:BindToText(self.ui.Text_Toggle_Normal, function()
-    do return LT.Text end
-    return LT.Text, self.name
+    return LT.Text(self.name)
   end)
   binder:BindToText(self.ui.Text_Toggle_Select, function()
-    do return LT.Text end
-    return LT.Text, self.name
+    return LT.Text(self.name)
   end)
   binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_Normal, CommonDefine.RedDotType.Dot, self.redFunc))
   binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_Select, CommonDefine.RedDotType.Dot, self.redFunc))

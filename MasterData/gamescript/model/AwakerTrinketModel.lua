@@ -16,8 +16,7 @@ local function createAwakerTrinketModellState(awakerModel)
   state.sortTypeShow = false
   
   function state.sortTypeList()
-    do return end
-    return AwakerTrinketDataUtils.GetSortDataTable, nil
+    return AwakerTrinketDataUtils.GetSortDataTable()
   end
   
   state.sortOrder = CommonDefine.SortOrder.Descend
@@ -179,8 +178,7 @@ local function createAwakerTrinketModellState(awakerModel)
   end
   
   function state.filterSuits()
-    do return end
-    return _filterSuits, nil
+    return _filterSuits()
   end
   
   local suits = _filterSuits()
@@ -316,8 +314,7 @@ local function createAwakerTrinketModellViews(data)
   end
   
   function views:GetSortTypeName(sortType)
-    do return AwakerTrinketDataUtils.GetSortTypeName end
-    return AwakerTrinketDataUtils.GetSortTypeName, sortType
+    return AwakerTrinketDataUtils.GetSortTypeName(sortType)
   end
   
   function views:GetSortOrderName(order)
@@ -328,8 +325,7 @@ local function createAwakerTrinketModellViews(data)
     if order == CommonDefine.SortOrder.Descend then
       key = "ActorString_Sort_Descend"
     end
-    do return LT.Text end
-    return LT.Text, key
+    return LT.Text(key)
   end
   
   function views:GetFirstNotEmptyPos()
@@ -343,8 +339,7 @@ local function createAwakerTrinketModellViews(data)
   end
   
   function views:GetSuitName(suitId)
-    do return AwakerTrinketDataUtils.GetSuitName end
-    return AwakerTrinketDataUtils.GetSuitName, suitId
+    return AwakerTrinketDataUtils.GetSuitName(suitId)
   end
   
   function views:IsSuitGatherAll()
@@ -381,13 +376,11 @@ local function createAwakerTrinketModellViews(data)
   end
   
   function views:GetVisibleSuitItemNum(suitId)
-    do return self.GetSuitItemNum, self end
-    return self.GetSuitItemNum, self, suitId
+    return self:GetSuitItemNum(suitId)
   end
   
   function views:GetSuitIcon(suitId)
-    do return AwakerTrinketDataUtils.GetSuitIcon end
-    return AwakerTrinketDataUtils.GetSuitIcon, suitId
+    return AwakerTrinketDataUtils.GetSuitIcon(suitId)
   end
   
   function views:GetActiveSuitEffectDescList()
@@ -441,8 +434,7 @@ local function createAwakerTrinketModellViews(data)
     if 0 == uid then
       return {}
     end
-    do return ItemDataUtils.GetItemByUid end
-    return ItemDataUtils.GetItemByUid, uid
+    return ItemDataUtils.GetItemByUid(uid)
   end
   
   function views:GetLevel(uid)
@@ -462,8 +454,7 @@ local function createAwakerTrinketModellViews(data)
   end
   
   function views:GetItemType(tid)
-    do return ItemDataUtils.GetItemType end
-    return ItemDataUtils.GetItemType, tid
+    return ItemDataUtils.GetItemType(tid)
   end
   
   function views:IsItemNew(uid)
@@ -481,8 +472,7 @@ local function createAwakerTrinketModellViews(data)
     if 0 == tid then
       return ""
     end
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, tid
+    return ItemDataUtils.GetItemIcon(tid)
   end
   
   function views:GetTrinketName(tid, withPosName)
@@ -524,13 +514,11 @@ local function createAwakerTrinketModellViews(data)
   end
   
   function views:GetSubAttrMaxValue(tid)
-    do return AwakerTrinketDataUtils.GetTrinketSubAttrMaxValue end
-    return AwakerTrinketDataUtils.GetTrinketSubAttrMaxValue, tid
+    return AwakerTrinketDataUtils.GetTrinketSubAttrMaxValue(tid)
   end
   
   function views:GetSuitDescData(tid, activeNum, showActiveEffect)
-    do return AwakerTrinketDataUtils.GetSuitDescData, tid, activeNum end
-    return AwakerTrinketDataUtils.GetSuitDescData, tid, activeNum, showActiveEffect
+    return AwakerTrinketDataUtils.GetSuitDescData(tid, activeNum, showActiveEffect)
   end
   
   function views:GetSuitActiveEffectNum(tid)
@@ -548,34 +536,29 @@ local function createAwakerTrinketModellViews(data)
     if not tid or 0 == tid then
       return ""
     end
-    do return ItemDataUtils.GetItemStory end
-    return ItemDataUtils.GetItemStory, tid
+    return ItemDataUtils.GetItemStory(tid)
   end
   
   function views:GetOwner(uid)
     if 0 == uid then
       return 0
     end
-    do return ItemDataUtils.GetItemOwner end
-    return ItemDataUtils.GetItemOwner, uid
+    return ItemDataUtils.GetItemOwner(uid)
   end
   
   function views:GetAwakerSmallIcon(tid)
     if not tid or 0 == tid then
       return ""
     end
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, tid
+    return AwakerDataUtils.GetLittleIcon(tid)
   end
   
   function views:GetCircleHeadIcon(tid)
-    do return AwakerDataUtils.GetCircleHeadIcon end
-    return AwakerDataUtils.GetCircleHeadIcon, tid
+    return AwakerDataUtils.GetCircleHeadIcon(tid)
   end
   
   function views:GetAwakerName(tid)
-    do return AwakerDataUtils.GetAwakerName end
-    return AwakerDataUtils.GetAwakerName, tid
+    return AwakerDataUtils.GetAwakerName(tid)
   end
   
   function views:GetTrinketLevelByUid(uid)
@@ -605,13 +588,11 @@ local function createAwakerTrinketModellViews(data)
       end
       Logger.Debug("注意, 有自定义数据池, 却找不到对应数据, tid ==>", tid)
     end
-    do return ItemDataUtils.GetItemNum end
-    return ItemDataUtils.GetItemNum, tid, tid, pairs(data.itemDataMap)
+    return ItemDataUtils.GetItemNum(tid)
   end
   
   function views:GetItemOwner(uid)
-    do return ItemDataUtils.GetItemOwner end
-    return ItemDataUtils.GetItemOwner, uid
+    return ItemDataUtils.GetItemOwner(uid)
   end
   
   function views:GetDataByUid(uid)
@@ -622,16 +603,14 @@ local function createAwakerTrinketModellViews(data)
     if data.itemDataMap then
       return data.itemDataMap[uid]
     end
-    do return ItemDataUtils.GetItemByUid end
-    return ItemDataUtils.GetItemByUid, uid
+    return ItemDataUtils.GetItemByUid(uid)
   end
   
   function views:GetItemLocked(uid)
     if 0 == uid then
       return 0
     end
-    do return ItemDataUtils.GetItemLocked end
-    return ItemDataUtils.GetItemLocked, uid
+    return ItemDataUtils.GetItemLocked(uid)
   end
   
   function views:GetIcon(tid)
@@ -639,18 +618,15 @@ local function createAwakerTrinketModellViews(data)
       Logger.Error("Error Parameter: nil")
       return
     end
-    do return ItemDataUtils.GetIcon end
-    return ItemDataUtils.GetIcon, tid
+    return ItemDataUtils.GetIcon(tid)
   end
   
   function views:GetItemQualityImage(tid)
-    do return ItemDataUtils.GetQualityFramePath end
-    return ItemDataUtils.GetQualityFramePath, tid
+    return ItemDataUtils.GetQualityFramePath(tid)
   end
   
   function views:GetItemSubTypeName(tid)
-    do return ItemDataUtils.GetItemSubTypeName end
-    return ItemDataUtils.GetItemSubTypeName, tid
+    return ItemDataUtils.GetItemSubTypeName(tid)
   end
   
   function views:IsSuitFilter(suitId)

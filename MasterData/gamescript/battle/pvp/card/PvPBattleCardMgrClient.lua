@@ -57,14 +57,12 @@ end
 
 function PvPBattleCardMgrClient:IsHaveAvailCard(camp)
   local cardMgr = self.cardMgrList[camp]
-  do return cardMgr.IsHaveAvailCard end
-  return cardMgr.IsHaveAvailCard, cardMgr
+  return cardMgr:IsHaveAvailCard()
 end
 
 function PvPBattleCardMgrClient:GetCardListByDeck(cardDeck, camp)
   local cardMgr = self.cardMgrList[camp]
-  do return cardMgr.GetCardListByDeck, cardMgr end
-  return cardMgr.GetCardListByDeck, cardMgr, cardDeck
+  return cardMgr:GetCardListByDeck(cardDeck)
 end
 
 return PvPBattleCardMgrClient

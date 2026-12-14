@@ -49,8 +49,7 @@ function Coroutine.Resume(co, ...)
 end
 
 function Coroutine.Yield(...)
-  do return coroutine.yield, ... end
-  return coroutine.yield, ...
+  return coroutine.yield(...)
 end
 
 function Coroutine.IsRunning(co)

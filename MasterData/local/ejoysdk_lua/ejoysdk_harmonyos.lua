@@ -35,8 +35,7 @@ function _ejoysdk.lread(filename)
     local function read_raw_file(_filename)
       local ctx = jf.get_context()
       
-      do return ctx.resourceManager.getRawFileContentSync, ctx.resourceManager end
-      return ctx.resourceManager.getRawFileContentSync, ctx.resourceManager, _filename
+      return ctx.resourceManager:getRawFileContentSync(_filename)
     end
     
     local ret, content = pcall(read_raw_file, filename)
@@ -385,8 +384,7 @@ if _ejoysdk.MAIN then
   jf.register_listener({
     tick = M.tick,
     get_entry = function()
-      do return channel.get_entry end
-      return channel.get_entry, channel
+      return channel:get_entry()
     end,
     app_event = function(cbid, js_str, chunk)
       local handler = _app_event_handler[cbid]
@@ -520,8 +518,7 @@ do
 end
 
 function _FileCompat.process_exists(path)
-  do return LUA_FILE.exists end
-  return LUA_FILE.exists, path
+  return LUA_FILE.exists(path)
 end
 
 function _FileCompat.process_remove(file_path)
@@ -569,8 +566,7 @@ function _FileCompat.process_batch_remove(list, cb)
 end
 
 function _FileCompat.process_rename(src_fullpath, dst_fullpath)
-  do return LUA_FILE.rename, src_fullpath end
-  return LUA_FILE.rename, src_fullpath, dst_fullpath
+  return LUA_FILE.rename(src_fullpath, dst_fullpath)
 end
 
 function _FileCompat.process_batch_rename(map, cb)
@@ -598,8 +594,7 @@ function _FileCompat.process_batch_copy(map, cb, opts)
 end
 
 function _FileCompat.process_md5(file_path)
-  do return LUA_FILE.md5 end
-  return LUA_FILE.md5, file_path
+  return LUA_FILE.md5(file_path)
 end
 
 function _FileCompat.process_batch_md5(file_list, cb)
@@ -647,8 +642,7 @@ function _FileCompat.writefile(filename, filedata, append, is_b64)
   end
   local path = string.format("%s/%s", tmp_path, filename)
   _ejoysdk.log("writefile path = " .. tostring(path))
-  do return _FileCompat.writefile_fullpath, path, filedata, append end
-  return _FileCompat.writefile_fullpath, path, filedata, append, is_b64
+  return _FileCompat.writefile_fullpath(path, filedata, append, is_b64)
 end
 
 function _FileCompat.writefile_fullpath(full_path, filedata, append, is_b64)
@@ -698,14 +692,12 @@ end
 
 function _FileCompat.readfile_fullpath(path)
   _ejoysdk.log("readfile fullpath = " .. tostring(path))
-  do return _ejoysdk.lread end
-  return _ejoysdk.lread, path, tostring(path), path
+  return _ejoysdk.lread(path)
 end
 
 function _FileCompat.readfile(filename, from_bundle)
   if from_bundle then
-    do return _ejoysdk.lread end
-    return _ejoysdk.lread, filename, nil, nil, nil, nil
+    return _ejoysdk.lread(filename)
   end
   local tmp_path = _FileCompat.get_ext_file_dir()
   if "" == tmp_path or nil == tmp_path then
@@ -714,15 +706,13 @@ function _FileCompat.readfile(filename, from_bundle)
   end
   local path = string.format("%s/%s", tmp_path, filename)
   _ejoysdk.log("readfile path = " .. tostring(path))
-  do return _ejoysdk.lread end
-  return _ejoysdk.lread, path, tostring(path), path
+  return _ejoysdk.lread(path)
 end
 
 _FileCompat.sep = "/"
 
 function _FileCompat.join(path)
-  do return table.concat, path end
-  return table.concat, path, _FileCompat.sep
+  return table.concat(path, _FileCompat.sep)
 end
 
 function _FileCompat.dirname(path)
@@ -864,8 +854,7 @@ function _FileCompat.get_sys_dirs()
 end
 
 function _FileCompat.file_md5(path)
-  do return M.File.process_md5 end
-  return M.File.process_md5, path
+  return M.File.process_md5(path)
 end
 
 local HTTP = {}
@@ -1113,8 +1102,7 @@ function KeyStore.get(key)
   end
   local preference = jf.utils().preference
   local ctx = jf.get_context()
-  do return preference.get, preference, ctx, KEYSTORE_KEY end
-  return preference.get, preference, ctx, KEYSTORE_KEY, key
+  return preference:get(ctx, KEYSTORE_KEY, key)
 end
 
 function KeyStore.get_group(_access_group)
@@ -1132,8 +1120,7 @@ function KeyStore.set(key, value)
     preference:set(...)
   end
   
-  do return pcall, fun, ctx, KEYSTORE_KEY, key end
-  return pcall, fun, ctx, KEYSTORE_KEY, key, value
+  return pcall(fun, ctx, KEYSTORE_KEY, key, value)
 end
 
 function KeyStore.set_group(_key, _access_group, _value)
@@ -1145,8 +1132,7 @@ function KeyStore.delete(key)
   end
   local preference = jf.utils().preference
   local ctx = jf.get_context()
-  do return preference.delete, preference, ctx, KEYSTORE_KEY end
-  return preference.delete, preference, ctx, KEYSTORE_KEY, key
+  return preference:delete(ctx, KEYSTORE_KEY, key)
 end
 
 function KeyStore.delete_group(_key, _access_group)
@@ -1155,8 +1141,7 @@ end
 function KeyStore.clear()
   local preference = jf.utils().preference
   local ctx = jf.get_context()
-  do return preference.clear, preference, ctx end
-  return preference.clear, preference, ctx, KEYSTORE_KEY
+  return preference:clear(ctx, KEYSTORE_KEY)
 end
 
 function KeyStore.clear_group(_access_group)
@@ -1174,8 +1159,7 @@ function SPRawKeyStore.get(sp_name, key)
   end
   local preference = jf.utils().preference
   local ctx = jf.get_context()
-  do return preference.get, preference, ctx, sp_name end
-  return preference.get, preference, ctx, sp_name, key
+  return preference:get(ctx, sp_name, key)
 end
 
 function SPRawKeyStore.set(sp_name, key, value, _apply)
@@ -1184,8 +1168,7 @@ function SPRawKeyStore.set(sp_name, key, value, _apply)
   end
   local preference = jf.utils().preference
   local ctx = jf.get_context()
-  do return preference.set, preference, ctx, sp_name, key end
-  return preference.set, preference, ctx, sp_name, key, value
+  return preference:set(ctx, sp_name, key, value)
 end
 
 function SPRawKeyStore.delete(sp_name, key)
@@ -1194,8 +1177,7 @@ function SPRawKeyStore.delete(sp_name, key)
   end
   local preference = jf.utils().preference
   local ctx = jf.get_context()
-  do return preference.delete, preference, ctx, sp_name end
-  return preference.delete, preference, ctx, sp_name, key
+  return preference:delete(ctx, sp_name, key)
 end
 
 M.SPRawKeyStore = SPRawKeyStore
@@ -1204,8 +1186,7 @@ M.WebView = WebView
 
 function WebView.open(url, injection, option, on_js_callback, on_close_callback)
   local EWB = require("ejoysdk_lua.ejoysdk_webview_manager")
-  do return EWB.add_webview, url, injection, option, on_js_callback end
-  return EWB.add_webview, url, injection, option, on_js_callback, on_close_callback
+  return EWB.add_webview(url, injection, option, on_js_callback, on_close_callback)
 end
 
 function WebView.close()
@@ -1244,8 +1225,7 @@ end
 
 function WebView.is_opened()
   if jf.webview then
-    do return jf.webview().isOpened end
-    return jf.webview().isOpened, (jf.webview())
+    return jf.webview():isOpened()
   end
   return false
 end
@@ -1453,8 +1433,7 @@ local function get_device_info_list()
 end
 
 function M.get_device_info_list()
-  do return end
-  return get_device_info_list, nil
+  return get_device_info_list()
 end
 
 local Sysinfo = {}
@@ -1698,13 +1677,11 @@ function Sysinfo.sysinfo_ios_app_on_mac()
 end
 
 function Sysinfo.idfa()
-  do return end
-  return M.Sysinfo.utdid, nil
+  return M.Sysinfo.utdid()
 end
 
 function Sysinfo.device_with_android_id()
-  do return end
-  return M.Sysinfo.utdid, nil
+  return M.Sysinfo.utdid()
 end
 
 function Sysinfo.uuid()
@@ -1746,8 +1723,7 @@ function Sysinfo.memory()
   if not jf.utils().getMemoryInfo then
     return {}
   end
-  do return lunate.deepcopy, jf.utils():getMemoryInfo() end
-  return lunate.deepcopy, jf.utils():getMemoryInfo()
+  return lunate.deepcopy(jf.utils():getMemoryInfo())
 end
 
 function Sysinfo.memory_info()
@@ -1921,8 +1897,7 @@ function Sysinfo.battery_ext(_filter, cb)
 end
 
 function Sysinfo.launch_battery()
-  do return end
-  return M.Sysinfo.battery, nil
+  return M.Sysinfo.battery()
 end
 
 function Sysinfo.wifi_async(cb)
@@ -2293,8 +2268,7 @@ function Sysinfo.is_audio_mute_listen_open()
     _ejoysdk.log("isAudioMuteListenOpen skip, not support")
     return false
   end
-  do return jf.utils().isAudioMuteListenOpen end
-  return jf.utils().isAudioMuteListenOpen, (jf.utils())
+  return jf.utils():isAudioMuteListenOpen()
 end
 
 function Sysinfo.get_screen_refresh_rate(_cb)
@@ -2317,8 +2291,7 @@ function Sysinfo.get_device_system()
 end
 
 function Sysinfo.get_device_system_version()
-  do return end
-  return Sysinfo.os_version, nil
+  return Sysinfo.os_version()
 end
 
 function Sysinfo.restart_self()
@@ -2406,8 +2379,7 @@ function Media.delete(_opt, _cb)
 end
 
 function Media.get_record_dir()
-  do return M.Path.join, (M.File.get_ext_file_dir()) end
-  return M.Path.join, M.File.get_ext_file_dir(), "records"
+  return M.Path.join(M.File.get_ext_file_dir(), "records")
 end
 
 function Media.is_support()

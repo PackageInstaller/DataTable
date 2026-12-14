@@ -84,8 +84,7 @@ function SocialRankView:_CreateRankTableView()
     end
     return #self.rankList
   end, function(view, index)
-    do return self._RankCellAtIndex, self, view end
-    return self._RankCellAtIndex, self, view, index
+    return self:_RankCellAtIndex(view, index)
   end)
   self:_SetupRankScroll(self.rankTableView)
 end

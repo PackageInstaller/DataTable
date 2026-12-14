@@ -14,8 +14,7 @@ function ActivityTaskBattleTeachingItem:_OnBindStartBattleBtn(binder)
   binder:BindZ1Button(self.ui.Btn_Start, System.fn(self, self._OnClickBtnStart), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "BattleTeachingEntryBtnTxt"
+    return LT.Text("BattleTeachingEntryBtnTxt")
   end)
   binder:BindToVisible(self.ui.Btn_Start, System.fn(self, self._GetStartBattleBtnVisible))
 end
@@ -34,13 +33,11 @@ function ActivityTaskBattleTeachingItem:_GetStartBattleBtnVisible()
 end
 
 function ActivityTaskBattleTeachingItem:_GetTaskName()
-  do return LT.Text end
-  return LT.Text, self.taskConfig.Name
+  return LT.Text(self.taskConfig.Name)
 end
 
 function ActivityTaskBattleTeachingItem:_GetTaskDesc()
-  do return LT.Text end
-  return LT.Text, self.taskConfig.Desc
+  return LT.Text(self.taskConfig.Desc)
 end
 
 function ActivityTaskBattleTeachingItem:GainPrize()

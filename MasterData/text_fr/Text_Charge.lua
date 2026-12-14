@@ -77,6 +77,15 @@ local Text_Charge = readonly({
   Charge_140509_Name = {
     Text = "Pochette chance triple type Défense hk"
   },
+  Charge_153709_Name = {
+    Text = "Potion Spéciale"
+  },
+  Charge_153710_Name = {
+    Text = "Voucher du Wraith"
+  },
+  Charge_153711_Name = {
+    Text = "Billet Rose Dorée"
+  },
   Charge_18362_Name = {
     Text = "Observation des phases lunaires"
   },

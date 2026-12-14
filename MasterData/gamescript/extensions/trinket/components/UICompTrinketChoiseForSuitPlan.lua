@@ -12,8 +12,7 @@ function UICompTrinketChoiseForSuitPlan:OnBuildComponent()
 end
 
 function UICompTrinketChoiseForSuitPlan:GetFilterTrinksList()
-  do return EditTrinketSuitPlanModel.Instance.GetFilterTrinksList end
-  return EditTrinketSuitPlanModel.Instance.GetFilterTrinksList, EditTrinketSuitPlanModel.Instance
+  return EditTrinketSuitPlanModel.Instance:GetFilterTrinksList()
 end
 
 function UICompTrinketChoiseForSuitPlan:OnClickTrinketPartType(partType)
@@ -33,8 +32,7 @@ function UICompTrinketChoiseForSuitPlan:GetTrinketOwnerTid(uid)
 end
 
 function UICompTrinketChoiseForSuitPlan:GetCurPartType()
-  do return EditTrinketSuitPlanModel.Instance.GetCurEditingPartType end
-  return EditTrinketSuitPlanModel.Instance.GetCurEditingPartType, EditTrinketSuitPlanModel.Instance
+  return EditTrinketSuitPlanModel.Instance:GetCurEditingPartType()
 end
 
 function UICompTrinketChoiseForSuitPlan:GetModel()
@@ -42,8 +40,7 @@ function UICompTrinketChoiseForSuitPlan:GetModel()
 end
 
 function UICompTrinketChoiseForSuitPlan:IsTrinketInOtherPlan(uid)
-  do return EditTrinketSuitPlanModel.Instance.IsTrinketInOtherPlan, EditTrinketSuitPlanModel.Instance end
-  return EditTrinketSuitPlanModel.Instance.IsTrinketInOtherPlan, EditTrinketSuitPlanModel.Instance, uid
+  return EditTrinketSuitPlanModel.Instance:IsTrinketInOtherPlan(uid)
 end
 
 return UICompTrinketChoiseForSuitPlan

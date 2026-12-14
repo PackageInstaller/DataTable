@@ -121,21 +121,14 @@ end
 
 function M.seed()
   if package.loaded.socket and package.loaded.socket.gettime then
-    do return M.randomseed end
-    return M.randomseed, package.loaded.socket.gettime() * 10000
+    return M.randomseed(package.loaded.socket.gettime() * 10000)
   else
-    do return M.randomseed, os.time() end
-    return M.randomseed, os.time()
+    return M.randomseed(os.time())
   end
 end
 
-do return setmetatable, M end
-return setmetatable, M, {
+return setmetatable(M, {
   __call = function(self, hwaddr)
-    do return self.new end
-    return self.new, hwaddr
+    return self.new(hwaddr)
   end
-}, function(self, hwaddr)
-  do return self.new end
-  return self.new, hwaddr
-end
+})

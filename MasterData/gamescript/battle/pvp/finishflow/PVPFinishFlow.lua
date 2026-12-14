@@ -31,7 +31,7 @@ function PVPFinishFlow:Win(battleFinishData)
     end)
   end
   finishQueue:Insert("ShowSettleUpPanel", function()
-    UIManager.Instance:Reopen(Urls.WorldStageBattleWinTip, function()
+    UIManager.Instance:Reopen(Urls.PvpBattleWinTip, function()
       if bg.battleData.isMock or bg.isReplay then
         finishQueue:OnDestroy()
         bg.battleScene:ClearPvP()
@@ -118,9 +118,9 @@ function PVPFinishFlow:Fail(battleFinishData)
     end)
   end
   finishQueue:Insert("CheckFailTip", function()
-    local failPanelUrl = Urls.WorldStageBattleFailTip
+    local failPanelUrl = Urls.PvpBattleFailTip
     if bg.isPVP_TRAIN then
-      failPanelUrl = Urls.WorldStageBattleWinTip
+      failPanelUrl = Urls.PvpBattleWinTip
     end
     UIManager.Instance:Reopen(failPanelUrl, function()
       if bg.battleData.isMock or bg.isReplay then

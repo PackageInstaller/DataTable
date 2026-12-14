@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:Eco Avanzado>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "Al jugar, todos los enemigos pierden [Arg1] de <PowerIconKeywords:Fuerza> temporal"
+    Text = "Al jugarse, inflige [Arg1] de <ExhaustionIconKeywords:STR▼> temporal a todos los enemigos."
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:Agotamiento>"
@@ -153,7 +153,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Debilidad>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "Al jugar, todos los enemigos pierden [Arg1] de <PowerIconKeywords:Fuerza> temporal"
+    Text = "Al jugarse, inflige [Arg1] de <ExhaustionIconKeywords:STR▼> temporal a todos los enemigos."
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:Agotamiento Avanzado>"
@@ -243,37 +243,37 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:Gestación>"
   },
   EnchantConfig_59530_Desc = {
-    Text = "Juega esto y descarta todas las demás cartas excepto este despertador, ganando 5 cartas aleatorias que no son despertadores; esto solo tiene efecto una vez por batalla."
+    Text = "Upon use, discard all cards in hand that do not belong to this Awakener. Gain 5 random non-Awakener cards. Takes effect once per battle."
   },
   EnchantConfig_59530_Name = {
     Text = "<OrangeQuality:Principio del Placer>"
   },
   EnchantConfig_59531_Desc = {
-    Text = "Juega esto y roba 2 cartas, su costo de aritmética reduce el costo real para las cartas de impresión; esto solo tiene efecto una vez por batalla."
+    Text = "El costo de poder de la carta de marca aumenta +1. Al jugar, roba 3 cartas y reduce su costo de poder al mismo nivel que el de la carta de marca, las marcas en esta batalla se desactivan"
   },
   EnchantConfig_59531_Name = {
     Text = "<OrangeQuality:Principio del Conocimiento>"
   },
   EnchantConfig_59532_Desc = {
-    Text = "Al jugar, gana 3 copias básicas de <RetainIconKeywords:Retain> y <DepleteIconKeywords:Exhaust>, solo efectivo una vez por batalla."
+    Text = "Al Jugar, obtén 3 Copias Base con <RetainIconKeywords:Retener> y <DepleteIconKeywords:Consumir> adjuntos. Tiene efecto una vez por batalla."
   },
   EnchantConfig_59532_Name = {
     Text = "<OrangeQuality:Principio de Cría>"
   },
   EnchantConfig_67415_Desc = {
-    Text = "Juega esto y descarta todas las demás cartas excepto este despertador, ganando 5 cartas aleatorias que no son despertadores; esto solo tiene efecto una vez por batalla."
+    Text = "Upon use, discard all cards in hand that do not belong to this Awakener. Gain 5 random non-Awakener cards. Takes effect once per battle."
   },
   EnchantConfig_67415_Name = {
     Text = "<RedQuality:: Teoría del placer avanzado>"
   },
   EnchantConfig_67416_Desc = {
-    Text = "Juega esto y roba 4 cartas, su costo de aritmética reduce el costo real para las cartas de impresión; esto solo tiene efecto una vez por batalla."
+    Text = "El costo de poder de la carta de marca aumenta +1. Al jugar, roba 5 cartas y reduce su costo de poder al mismo nivel que el de la carta de marca, las marcas en esta batalla se desactivan"
   },
   EnchantConfig_67416_Name = {
     Text = "<RedQuality:: Teoría del conocimiento avanzado>"
   },
   EnchantConfig_67417_Desc = {
-    Text = "Al jugar, gana 3 costos aritméticos -1 y añade <RetainIconKeywords:Retain> y <DepleteIconKeywords:Exhaust> copias básicas, solo efectivo una vez por batalla."
+    Text = "Al jugar, obtén 3 reducciones de Coste de Aritmética –1 y adjunta <RetainIconKeywords:Retener> y <DepleteIconKeywords:Consumirse> como copias originales, solo tiene efecto una vez por batalla."
   },
   EnchantConfig_67417_Name = {
     Text = "<RedQuality: Teoría de la cría avanzada>"

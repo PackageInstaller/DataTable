@@ -13,7 +13,7 @@ function FuncJumpManager:Awake(binder)
     [CommonDefine.FeatureId.Decompose] = Urls.AlchemyMainPanel,
     [CommonDefine.FeatureId.Recast] = Urls.AlchemyMainPanel,
     [CommonDefine.FeatureId.Exchange] = Urls.AlchemyMainPanel,
-    [CommonDefine.FeatureId.Shop] = Urls.MainShopPanel,
+    [CommonDefine.FeatureId.Shop] = Urls.MainShopView,
     [CommonDefine.FeatureId.BattlePass] = Urls.BattlePassMainPanel,
     [CommonDefine.FeatureId.WeekBossChallenge] = Urls.DungeonsMainView,
     [CommonDefine.FeatureId.TrinketDecompose] = Urls.AlchemyMainPanel,
@@ -105,6 +105,12 @@ function FuncJumpManager:Awake(binder)
     [CommonDefine.JumpFuncType.MaterialDecompose] = {
       JumpFunc = System.fn(self, self.JumpFuncMaterialDecompose),
       CheckFunc = System.fn(self, self.CanJumpMaterialDecompose)
+    },
+    [CommonDefine.JumpFuncType.DiscordBind] = {
+      JumpFunc = System.fn(self, self.JumpFuncDiscordBind),
+      CheckFunc = function()
+        return true
+      end
     }
   }
 end
@@ -409,6 +415,10 @@ function FuncJumpManager:JumpFuncMaterialDecompose(jumpFunc, _, itemGetConfig)
   UIManager.Instance:Reopen(Urls.AlchemyMainPanel, AlchemyDefine.AlchemyType.ItemDecompose, itemConversionTid)
 end
 
+function FuncJumpManager:JumpFuncDiscordBind()
+  SdkMgr.Instance:OpenDiscordBind()
+end
+
 function FuncJumpManager:JumpToAlternationSchoolTower(_, feature)
   UIManager.Instance:Reopen(Urls.DungeonsMainView, CommonDefine.DBGEntryPage.SchoolTowerPanel)
 end
@@ -427,14 +437,14 @@ function FuncJumpManager:JumpToShop(featureConfig, feature, itemTid)
   end
   local shopType2OpenFuncMap = {
     [MainShopDataUtils.GetShopTypeIDByTag(CommonDefine.MainShopTypeTag.Recharge)] = function()
-      UIManager.Instance:Reopen(Urls.ChargeMainPanel)
+      ChargeController.Instance:OpenChargeView()
     end
   }
   if shopType2OpenFuncMap[key] then
     shopType2OpenFuncMap[key]()
     return
   end
-  UIManager.Instance:Reopen(Urls.MainShopPanel, MainShopDataUtils.GetShopTabType(featureConfig.Key))
+  UIManager.Instance:Reopen(Urls.MainShopView, MainShopDataUtils.GetShopTabType(featureConfig.Key))
 end
 
 function FuncJumpManager:JumpToBattlePass(_, feature)
@@ -563,11 +573,9 @@ function FuncJumpManager:CanJump(itemGetsId, param)
   local itemGetsCfg = DT.ItemGets[itemGetsId]
   local jumpFunc = itemGetsCfg.JumpFunc
   if self.jumpFuncType2FuncMap[jumpFunc] then
-    do return self.jumpFuncType2FuncMap[jumpFunc].CheckFunc, itemGetsCfg end
-    return self.jumpFuncType2FuncMap[jumpFunc].CheckFunc, itemGetsCfg, param, nil
+    return self.jumpFuncType2FuncMap[jumpFunc].CheckFunc(itemGetsCfg, param)
   end
-  do return self.CanJumpFeature, self, itemGetsCfg end
-  return self.CanJumpFeature, self, itemGetsCfg, param
+  return self:CanJumpFeature(itemGetsCfg, param)
 end
 
 function FuncJumpManager:CanJumpFuncBagTrinket()
@@ -689,7 +697,7 @@ function FuncJumpManager:IsJustShow(jumpId)
   local jumpFunc = DT.ItemGets[jumpId].JumpFunc
   if SceneMgr.Instance:IsInTown() then
     rst = false
-  elseif UIManager.Instance:GetWindow(Urls.WorldStageMainPanel) or UIManager.Instance:GetWindow(Urls.DbgBattlePanel) then
+  elseif WorldStageMainController.Instance:IsWorldStageMainViewOpen() or UIManager.Instance:GetWindow(Urls.DbgBattlePanel) then
     rst = true
   else
     if type(jumpFunc) == "number" then
@@ -706,25 +714,17 @@ function FuncJumpManager:IsJustShow(jumpId)
 end
 
 function FuncJumpManager:_IsAlwaysCanJumpFeatrue(feature)
-  do return table.contains, {
+  return table.contains({
     CommonDefine.FeatureId.Task,
     CommonDefine.FeatureId.Shop
-  } end
-  return table.contains, {
-    CommonDefine.FeatureId.Task,
-    CommonDefine.FeatureId.Shop
-  }, feature, CommonDefine.FeatureId.Shop
+  }, feature)
 end
 
 function FuncJumpManager:_IsBattleEntryFeature(feature)
-  do return table.contains, {
+  return table.contains({
     CommonDefine.FeatureId.DBGCopyGroup,
     CommonDefine.FeatureId.DailyChallenge
-  } end
-  return table.contains, {
-    CommonDefine.FeatureId.DBGCopyGroup,
-    CommonDefine.FeatureId.DailyChallenge
-  }, feature, CommonDefine.FeatureId.DailyChallenge
+  }, feature)
 end
 
 return FuncJumpManager

@@ -31,8 +31,7 @@ function PvpRecordAwakerItem:OnUnbind()
 end
 
 function PvpRecordAwakerItem:GetImage()
-  do return AwakerDataUtils.GetLittleIcon, self.awakerTid, nil end
-  return AwakerDataUtils.GetLittleIcon, self.awakerTid, nil, self.curSkin
+  return AwakerDataUtils.GetLittleIcon(self.awakerTid, nil, self.curSkin)
 end
 
 function PvpRecordAwakerItem:GetQualityImage()

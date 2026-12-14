@@ -13,8 +13,7 @@ function SummonWishAwakerComp:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Choose, System.fn(self, self._OnClickChoose), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "SummonSelectAwakeBtnTips"
+    return LT.Text("SummonSelectAwakeBtnTips")
   end)
   binder:BindToVisible(self.ui.Btn_Choose, function()
     return not self:IsChoosedAwaker()
@@ -27,13 +26,11 @@ function SummonWishAwakerComp:OnBind(binder)
       return
     end
     print("SummonWishAwakerComp:_RefreshSelectedAwakerList is ", table.tostring(SummonDataUtils.GetId2SummonData(self.poolCfg.ID)))
-    do return SummonDataUtils.GetId2SummonData end
-    return SummonDataUtils.GetId2SummonData, self.poolCfg.ID, table.tostring(SummonDataUtils.GetId2SummonData(self.poolCfg.ID))
+    return SummonDataUtils.GetId2SummonData(self.poolCfg.ID)
   end)
   if self.ui.Group_SelectedAwaker then
     binder:BindToVisible(self.ui.Group_SelectedAwaker, function()
-      do return self.IsChoosedAwaker end
-      return self.IsChoosedAwaker, self
+      return self:IsChoosedAwaker()
     end)
   end
   self:BindDesc()
@@ -43,11 +40,9 @@ function SummonWishAwakerComp:BindDesc()
   self.binder:BindToText(self.ui.Text_SelectAwake, function()
     local selectNum = SummonDataUtils.GetWishAwakerSelectNum(self.poolCfg and self.poolCfg.ID)
     if not self:IsChoosedAwaker() then
-      do return LT.Textf, "SummonType_14SelectTips" end
-      return LT.Textf, "SummonType_14SelectTips", selectNum
+      return LT.Textf("SummonType_14SelectTips", selectNum)
     end
-    do return LT.Textf, "SummonType_14SelectUpTips" end
-    return LT.Textf, "SummonType_14SelectUpTips", selectNum
+    return LT.Textf("SummonType_14SelectUpTips", selectNum)
   end)
 end
 

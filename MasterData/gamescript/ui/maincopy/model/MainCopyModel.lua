@@ -26,20 +26,17 @@ local function createMainCopyModelState(stageGroupId)
   end
   
   function state.groupId2Index()
-    do return end
-    return MainCopyDataUtils.GetGroupId2Index, nil
+    return MainCopyDataUtils.GetGroupId2Index()
   end
   
   function state.groupIdList()
     local stageGroupCfg = CopyDataUtils.GetStageGroupConfig(state.stageGroupId)
     local chapterName = stageGroupCfg and stageGroupCfg.StageChapterText
-    do return CopyDataUtils.CalculateChapterIndex, state.hardMode end
-    return CopyDataUtils.CalculateChapterIndex, state.hardMode, chapterName
+    return CopyDataUtils.CalculateChapterIndex(state.hardMode, chapterName)
   end
   
   function state.notOpenActivityMap()
-    do return ActivityManager.Instance.GetNotOpenSubplotActivities end
-    return ActivityManager.Instance.GetNotOpenSubplotActivities, ActivityManager.Instance
+    return ActivityManager.Instance:GetNotOpenSubplotActivities()
   end
   
   function state.subplotGroupList()
@@ -150,8 +147,7 @@ local function createMainCopyModelViews(data)
   
   function views:GetStageGroupName(stageGroupId)
     local stageGroupCfg = CopyDataUtils.GetStageGroupConfig(stageGroupId)
-    do return LT.Text end
-    return LT.Text, stageGroupCfg.Name
+    return LT.Text(stageGroupCfg.Name)
   end
   
   function views:GetStageGroupBgImage(stageGroupId)
@@ -166,12 +162,10 @@ local function createMainCopyModelViews(data)
   
   function views:GetStageGroupChapter(stageGroupId)
     if not CopyDataUtils.IsNewStageChapter(stageGroupId) then
-      do return CopyDataUtils.GetMainCopyName, self:GetStageGroupIndex(stageGroupId) end
-      return CopyDataUtils.GetMainCopyName, self:GetStageGroupIndex(stageGroupId)
+      return CopyDataUtils.GetMainCopyName(self:GetStageGroupIndex(stageGroupId))
     else
       local cfg = CopyDataUtils.GetStageGroupConfig(stageGroupId)
-      do return LT.Textf, "MainLines_Chapterx" end
-      return LT.Textf, "MainLines_Chapterx", cfg.Sequence
+      return LT.Textf("MainLines_Chapterx", cfg.Sequence)
     end
   end
   
@@ -191,8 +185,7 @@ local function createMainCopyModelViews(data)
   end
   
   function views:GetSortedMonsterTids(stageId)
-    do return CopyDataUtils.GetStageMonsterWithAffixList, stageId end
-    return CopyDataUtils.GetStageMonsterWithAffixList, stageId, true
+    return CopyDataUtils.GetStageMonsterWithAffixList(stageId, true)
   end
   
   function views:GetStageCfg(stageId)

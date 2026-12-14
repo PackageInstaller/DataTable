@@ -21,15 +21,27 @@ function BEFixedDamage:DoEffect()
   self.totalEffectTimes = math.ceil(self.params[2] or 1)
   self.totalEffectTimes = math.max(1, self.totalEffectTimes)
   self.leftEffectTimes = self.totalEffectTimes
-  do return self.DoMultiEffect end
-  return self.DoMultiEffect, self, self.totalEffectTimes
+  return self:DoMultiEffect()
+end
+
+function BEFixedDamage:GetCasterFixedDamageFactor()
+  local cmdServer = self.cmdServer
+  if not cmdServer or not cmdServer.castRoleUid then
+    return 1
+  end
+  local caster = self.battleEngine:GetObj(cmdServer.castRoleUid)
+  if not caster then
+    return 1
+  end
+  local outsidePer = caster:GetProperty(BP.o_fixedDamage_per) or 0
+  local insidePer = caster:GetProperty(BP.i_fixedDamage_per) or 0
+  return (1 + outsidePer / 100) * (1 + insidePer / 100)
 end
 
 function BEFixedDamage:GetShowDamage()
   self:GenParams()
   local baseDamage = self.params[1]
-  do return math.ceil end
-  return math.ceil, baseDamage
+  return math.ceil(baseDamage * self:GetCasterFixedDamageFactor())
 end
 
 function BEFixedDamage:__DoMultiEffect()
@@ -37,6 +49,7 @@ function BEFixedDamage:__DoMultiEffect()
   local cmdServer = self.cmdServer
   local damageSubType = self:GetDamageSubType(self.params[3])
   local enterBeHit = self.params[4] or 0
+  local casterFixedDmgFactor = self:GetCasterFixedDamageFactor()
   for _, target in ipairs(targets) do
     if target:IsDead() then
     else
@@ -48,7 +61,7 @@ function BEFixedDamage:__DoMultiEffect()
         BP.be_fixed_damage_per4,
         BP.be_fixed_damage_per5
       }
-      local beFixedDmgPer = 1
+      local beFixedDmgPer = casterFixedDmgFactor
       for _, key in ipairs(keys) do
         beFixedDmgPer = beFixedDmgPer * (1 + target:GetProperty(key) / 100)
       end

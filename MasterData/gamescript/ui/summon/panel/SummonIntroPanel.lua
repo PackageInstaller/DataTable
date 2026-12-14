@@ -11,8 +11,7 @@ end
 
 function SummonIntroPanel:OnBind(binder)
   binder:BindToVisible(self.ui.Btn_Up, function()
-    do return self.model.GetUpPageActiveState end
-    return self.model.GetUpPageActiveState, self.model
+    return self.model:GetUpPageActiveState()
   end)
   binder:BindToZ1Toggle(self.ui.Btn_Up, nil, function(isOn)
     if isOn then
@@ -53,8 +52,7 @@ function SummonIntroPanel:OnBind(binder)
     self.ui.Group_Inventory:SetActive(page == SummonIntroPage.INVENTORY)
     self.ui.Group_Recording:SetActive(page == SummonIntroPage.HISTORY)
   end, function()
-    do return self.model.GetCurrPage end
-    return self.model.GetCurrPage, self.model
+    return self.model:GetCurrPage()
   end)
   binder:BindComponent(SummonIntroUpPage(self.ui.uiNode, self.model))
   binder:BindComponent(SummonIntroDetailPage(self.ui.uiNode, self.model))

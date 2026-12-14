@@ -84,7 +84,7 @@ local Text_LanguageConfig = readonly({
     Text = "ルール説明"
   },
   LanguageConfig_AbyssChallengeTipsV2_CN = {
-    Text = "<Title:「融災禁域」>\n·融災禁域は難易度の高いゲームプレイシステムです。シークレットキーパーは複数の挑戦チームを柔軟に組み合わせ、できるだけ多くの特訓値を獲得して、より多くの報酬を手に入れましょう。\n\n<Title:「禁域基本ルール」>\n·融災禁域は全5ウェーブで構成されており、各ウェーブには難易度の異なるステージが含まれています。\n·ステージをクリアすると、対応する数の特訓値を獲得できます。詳細はステージ詳細画面でご確認ください。\n·特訓値が指定の条件に達すると、「シルバーコア」と「黒い供物」に加え、貴重な物資「原初の霊核」「純粋な原初の霊核」も獲得できます！これはミサゴの地底ブラックプールで産出される神秘的な霊核で、覚醒体のレベル上限を引き上げ、最大90レベルまで上昇させることができます！\n·「融災禁域」は定期的にステージ内容と報酬が更新され、通常14日ごとに更新されます。当期の期間終了後、前期でまだ進行中の挑戦は即座に終了し、未受取の報酬は獲得できなくなります。シークレットキーパーは忘れずに期限内に完了・受取を行ってください～\n\n<Title:「禁域特殊ルール」>\n·融災禁域には独自の制限法則があります：同一の覚醒体とキーオーダー、同名の命輪は重複して出場できません。シークレットキーパーは初期遺物、モンスター、推奨レベルに応じて、今回の挑戦チームを柔軟に選択できます。\n·挑戦完了後、より良い組み合わせがあると発見した場合、「リセット」機能を使って対応するステージの挑戦チームをリセットできます。リセット後は覚醒体、キーオーダー、命輪を再び出場させることができますが、そのステージで獲得した特訓値も差し引かれます（報酬ステータスには影響しません）。\n·「融災禁域」では1回助っ人を使用できます。助っ人の覚醒体と命輪は制限法則の影響を受けません。助っ人覚醒体を含む挑戦チームをリセットした場合も、助っ人回数が1回返還されます。\n·挑戦中は「緊急れいち体」を使用してクリアを補助できます。使用のたびに「緊急れいち体」を3個消費します。使用後に完了した挑戦と特訓値は特別なマークが付き、特訓報酬は通常通り受け取れますが、ランキングには反映されません。\n\n<Title:「追加挑戦」>\n·いずれかのステージをクリアすると、そのステージの「追加挑戦」が解放され、より高い難易度の試練に挑めます。\n·追加挑戦は別途挑戦チームを編成する必要があり、同様に制限法則の影響を受けます：同一の覚醒体とキーオーダー、同名の命輪は重複して出場できません。助っ人回数は通常挑戦と共有されます（全プレイで計1回）。\n·追加挑戦をクリアすると特訓値5ポイントを獲得でき、当期の特訓値合計に加算されます。より多くの報酬の受取やランキング順位の上昇に役立ちます。\n·「リセット」機能を使って追加挑戦チームまたは通常挑戦チームを個別にリセットできます。\n·追加クリア後に通常挑戦チームをリセットした場合、追加挑戦チームは新しい通常挑戦チームに転換され、追加挑戦の進捗がリセットされ、追加クリアの特訓値も差し引かれます。\n\n<Title:「ランキング」>\n·現在、当期と前期の特訓値ランキング、および他のシークレットキーパーの融災禁域でのクリア情報を確認でき、シークレットキーパーへの参考情報として提供されます。\n·ランキングには当期の最高特訓値達成時の特訓値とクリア情報が表示されます。リセットはランキングやクリア編隊情報の表示に影響しません。\n·「緊急れいち体」を使用して挑戦をクリアした際に獲得した特訓値は特別なマークが付き、ランキングには反映されませんのでご注意ください。"
+    Text = "<Title:「融災禁域」>\n·融災禁域は難易度の高いコンテンツです。シークレットキーパーは複数の挑戦チームを臨機応変に編成し、できるだけ多くの特訓値を獲得して、より多くの報酬を手に入れる必要があります。\n\n<Title:「禁域基本ルール」>\n·融災禁域は全5ウェーブに分かれており、各ウェーブには難易度レベルの異なるステージが含まれています。\n·ステージをクリアすると、対応する特訓値を獲得できます。詳細はステージ詳細画面で確認できます。\n·特訓値が指定の条件に達すると、「シルバーコア」や「黒い供物」を受け取れるほか、希少な物資「霊核の欠片」「原初の霊核」「純粋な霊核の欠片」も獲得できます！これはミサゴの地下にあるブラックプールから産出される神秘的な霊核で、覚醒体のレベル上限を最大でレベル90まで引き上げることができます！\n·「融災禁域」のステージ内容と報酬は定期的に更新され、通常は14日ごとに更新されます。当期の期間が終了すると、進行中だった挑戦は直ちに終了し、未受取の報酬は獲得できなくなります。シークレットキーパーはお早めにクリアして報酬をお受け取りください〜\n\n<Title:「禁域特殊ルール」>\n·融災禁域には独自の制限ルールが存在します。同一の覚醒体とキーオーダー、同名の命輪は重複して出撃できません。シークレットキーパーは初期遺物、モンスター、推奨レベルに応じて、今回の挑戦チームを柔軟に選択できます。\n·挑戦完了後、シークレットキーパーがより良い編成を発見した場合、「リセット」機能を使用して対応するステージの挑戦チームをリセットできます。リセット後は覚醒体、キーオーダー、命輪を再び出撃させることができますが、そのステージのクリアで獲得した特訓値も差し引かれます（報酬ステータスには影響しません）。\n·「融災禁域」では助っ人を1回使用できます。助っ人の覚醒体と命輪は制限ルールの影響を受けません。助っ人覚醒体を含む挑戦チームをリセットした場合、助っ人回数が1回返還されます。\n·挑戦中に「緊急れいち体」を使用してクリアを支援させることができます。1回の使用につき「緊急れいち体」が3個消費されます。使用してクリアした挑戦と特訓値には特別なマークが付き、通常通り特訓報酬を受け取ることはできますが、ランキングには反映されません。\n\n<Title:「追加挑戦」>\n·いずれかのステージをクリアすると、そのステージの「追加挑戦」が解放され、より高い難易度の試練に挑むことができます。\n·追加挑戦には個別の挑戦チームを編成する必要があり、同様に制限ルールの影響を受けます。同一の覚醒体とキーオーダー、同名の命輪は重複して出撃できず、助っ人回数は通常挑戦と共有されます（コンテンツ全体で全1回）。\n·追加挑戦をクリアすると特訓値を5獲得でき、今期の特訓値総計に加算されます。これにより、より多くの報酬の獲得やランキング上位を目指すことができます。\n·「リセット」機能を使用することで、追加挑戦チームまたは通常挑戦チームを個別にリセットできます。\n·追加挑戦をクリアした後に通常挑戦チームをリセットした場合、追加挑戦チームが新たな通常挑戦チームとなり、追加挑戦の進捗はリセットされ、追加クリア分の特訓値が差し引かれます。\n\n<Title:「ランキング」>\n·現在、今期および前期の特訓値ランキングと、他のシークレットキーパーの融災禁域におけるクリア情報を閲覧でき、シークレットキーパーの参考情報として活用できます。\n·ランキングには今期の最高特訓値に達した時点での特訓値とクリア情報が表示されます。リセットを行っても順位には影響せず、クリア編隊情報の表示にも影響しません。\n·「緊急れいち体」を使用して挑戦をクリアして獲得した特訓値には特別なマークが付き、ランキングには反映されませんのでご注意ください。"
   },
   LanguageConfig_AbyssChallengeTips_CN = {
     Text = "<Title:「融災禁域」>\n·融災禁域は難易度の高いゲームプレイシステムです。シークレットキーパーは複数の挑戦編隊を柔軟に組み合わせ、できるだけ多くの特訓値を獲得し、より多くの報酬を手に入れましょう。\n\n<Title:「禁域基本ルール」>\n·融災禁域は合計5つのウェーブに分かれており、各ウェーブには難易度レベルの異なるステージが含まれています。\n·ステージをクリアすると、対応する数量の特訓値を獲得できます。詳細はステージ詳細画面で確認できます。\n·特訓値が指定の要件に達すると、「シルバーコア」と「黒い供物」を受け取れるほか、希少素材「原初の霊核」「純粋な原初の霊核」も獲得できます！これはミサゴの地底ブラックプールで産出される神秘的な霊核で、覚醒体のレベル上限を引き上げるのに役立ち、最大90レベルまで上昇できます！\n·「融災禁域」は定期的にステージ内容と報酬が更新され、通常は14日ごとに更新されます。当期の期間終了後、未受取の報酬は獲得できなくなりますので、シークレットキーパーは忘れずに期限内に完了・受取を行ってください～\n\n<Title:「禁域特殊ルール」>\n·融災禁域には独自の制限法則があります：同一の覚醒体とキーオーダー、同名の命輪は重複して出場できません。シークレットキーパーは初期遺物、モンスター、推奨レベルに応じて、今回の挑戦編隊を柔軟に選択できます。\n·挑戦完了後、より良い組み合わせを発見した場合は「リセット」機能を使って対応ステージの挑戦編隊をリセットできます。リセット後は覚醒体、キーオーダー、命輪を再び出場させることができますが、そのステージで獲得した特訓値も差し引かれます（報酬状態には影響しません）。\n·「融災禁域」では1回の助っ人を使用できます。助っ人の覚醒体と命輪は制限法則の影響を受けません。助っ人覚醒体を含む挑戦編隊をリセットした場合も、1回の助っ人回数が返還されます。\n\n<Title:「追加挑戦」>\n·いずれかのステージをクリアすると、そのステージの「追加挑戦」が解放され、より高い難易度の試練に挑めます。\n·追加挑戦は別途挑戦編隊を編成する必要があり、同様に制限法則の影響を受けます：同一の覚醒体とキーオーダー、同名の命輪は重複して出場できません。助っ人回数は通常挑戦と共有されます（全ゲームプレイで合計1回）。\n·追加挑戦をクリアすると5ポイントの特訓値を獲得でき、当期の特訓値合計に加算され、より多くの報酬の受取やランキング順位の向上に役立ちます。\n·「リセット」機能を使って追加挑戦編隊または通常挑戦編隊を個別にリセットできます。\n·追加クリア後に通常挑戦編隊をリセットした場合、追加挑戦編隊は新たな通常挑戦編隊に転換され、追加挑戦の進捗がクリアされ、追加クリアの特訓値が差し引かれます。\n\n<Title:「ランキング」>\n·現在、当期と前期の特訓値ランキング、および他のシークレットキーパーの融災禁域でのクリア情報を確認でき、シークレットキーパーへの参考情報として提供されます。\n·ランキングは当期の最高特訓値に達した時点の特訓値とクリア情報を表示します。リセットはランキングにも影響せず、クリア編隊情報の表示にも影響しません。"
@@ -208,7 +208,7 @@ local Text_LanguageConfig = readonly({
     Text = "現在、密約はロックされています。"
   },
   LanguageConfig_AlchemyDecomposeTrinketRuleContent_CN = {
-    Text = "1、密約の分解が可能です。分解後は元に戻すことはできません。\n2、強化した密約を分解する場合、確認が必要です。\n3、任意の「チーム」や「密約セット」や「救援覚醒体」に使用中の密約は分解できません。"
+    Text = "1、シークレットキーパーはここで密契分解を行うことができます。分解後は元に戻せませんので、慎重に選択してください。\n2、今回分解対象として選択した命輪の中に強化済みの命輪が含まれている場合、分解時にシークレットキーパーが問題に回答する必要があります。\n3、現在いずれかの「編隊」、「密契プラン」、または「助っ人覚醒体」で使用されている密契は分解できません。"
   },
   LanguageConfig_AlchemyDecomposeWeaponConfirmTIps_CN = {
     Text = "この分解物資には<Blue:SSR運命の札や既に強化した運命の札>が含まれており、物資の価値が高いです。分解を確認するには、入力欄に<Blue:正しい答え>を入力し、確認を押して分解を実行してください。"
@@ -295,7 +295,7 @@ local Text_LanguageConfig = readonly({
     Text = "救援ルール"
   },
   LanguageConfig_AwakerAssistRule_CN = {
-    Text = "・「融蝕の廃墟」「禁忌編纂」「幻夢の深奥」「超越存在」などでは、相互フォローしている守秘者の救援覚醒体を1名選択して出撃できます。\n\n・救援覚醒体は現在の編成の界域制限を満たす必要があり、条件を満たさない救援覚醒体は出撃できません。チームを調整すれば出撃可能です。\n\n・一部のイベントでは特別な救援ルールがある場合があります。\n詳細については該当イベントの「イベント説明」を確認してください。"
+    Text = "·融食の墟、禁忌纂録、幻夢深潜、超越的な存在などのプレイ時、相互フォローしているシークレットキーパーの助っ人覚醒体を1名選択して出撃させることができます。\n·助っ人覚醒体は現在の編隊の領域制限を満たす必要があり、条件を満たさない助っ人覚醒体は出撃できません。シークレットキーパーは戻って編隊を調整した上で出撃させることができます。\n·一部のイベントには追加の特殊な助っ人ルールが設定されている場合があります。詳細は該当イベントの「イベント説明」をご確認ください。"
   },
   LanguageConfig_AwakerChipChestPreviewTitle_CN = {
     Text = "覚醒体の欠片情報"
@@ -502,7 +502,7 @@ local Text_LanguageConfig = readonly({
     Text = "\n\n<Title:【特殊課題】>\n・今期課題期間は{s1} - {s2}（GMT+8）、任務を完了して課題経験値を2倍獲得し、課題レベルを素早く上げましょう。"
   },
   LanguageConfig_BPRuleTxt_CN = {
-    Text = "<Title:【課題カテゴリー】>\n・各期の課題では、「基本課題」がデフォルトで解放されます。守秘者は「上位課題」を解放することで、より豪華な報酬を獲得できます。\n・通常、各期の課題は28日間継続します。時にミサゴは継続時間がより短い特殊課題を開始することがあり、特殊課題期間中に獲得した課題経験値はすべて2倍になり、守秘者がより早く当期の課題を完了できるようサポートします！\n \n・28日間継続する課題：\n  ・「上位課題」の解放には「プラチナジェル」×680が必要で、解放時に「シルバーコア」×680を即時に獲得できます。\n  ・「核心課題」の解放には「プラチナジェル」×1280が必要で、解放時に「シルバーコア」×1460を即時に獲得できます。\n  ・「上位課題」から「核心課題」へのアップグレードには「プラチナジェル」×780が必要で、アップグレード時に「シルバーコア」×780を即座に獲得できます。\n \n・特殊課題：\n  ・課題期間中に獲得した「課題経験値」が2倍になります。\n  ・「上位課題」の解放には「プラチナジェル」×680が必要で、解放時に「シルバーコア」×680を即時に獲得できます。\n  ・「核心課題」の解放には「プラチナジェル」×980が必要で、解放時に「シルバーコア」×1070を即時に獲得できます。\n  ・「上位課題」から「核心課題」へのアップグレードには「プラチナジェル」×390が必要で、アップグレード時に「シルバーコア」×390を即座に獲得できます。\n\n<Title:【核心課題特典】>\n・「核心課題」を解放すると、本期の課題期間中に特典を獲得できます。\n・「日常訓練」の「基礎活性イオン」累積報酬で獲得できる「起点装置」、「ヘブンズコア」、「経験」、「シルバーコア」が3倍になります。「核心課題」を購入後、本期にすでに受け取った「基礎活性イオン」累積報酬の追加倍率分が補填されます。\n・戦闘中に「時系列逆行」を使用して、経過したターンに戻ることができます。\n・「対人戦」において、期間限定ですべてのカードを解放できます。\n\n<Title:【課題レベル】>\n・守秘者は秘境教室の日常訓練とウィークリー試訓を完了することで課題経験値を獲得し、課題レベルを上げて豪華な報酬を獲得できます。\n・「日常訓練」は9時にリフレッシュされ、「ウィークリー試訓」は毎週月曜日9時(GMT+8)にリフレッシュされます。\n・課題レベルが50に達すると、1レベル上がるごとに追加報酬を1つ獲得できます。"
+    Text = "<Title:【課題カテゴリー】>\n·各期の課題では、「基本課題」がデフォルトで解放され、獲得できます。シークレットキーパーは「上位課題」を解放することで、より豪華な報酬を獲得できます。\n·通常、各期の課題は28日間継続します。時にはミサゴが、より短期間の特殊課題を開催することがあります。特殊課題期間中に獲得した課題経験はすべて2倍になり、シークレットキーパーが当期の課題をより早く完了できるようサポートします！\n \n·28日間継続する課題：\n  ·「上位課題」の解放には「プラチナジェル」×680が必要で、解放時に「シルバーコア」×680を即時に獲得できます。\n  ·「核心課題」の解放には「プラチナジェル」×1280が必要で、解放時に「シルバーコア」×1460を即時に獲得できます。\n  ·「上位課題」から「核心課題」へのアップグレードには「プラチナジェル」×780が必要で、アップグレード時に「シルバーコア」×780を即時に獲得できます。\n \n·特殊課題：\n  ·課題期間中に獲得する「課題経験」は2倍になります。\n  ·「上位課題」の解放には「プラチナジェル」×680が必要で、解放時に「シルバーコア」×680を即時に獲得できます。\n  ·「核心課題」の解放には「プラチナジェル」×980が必要で、解放時に「シルバーコア」×1070を即時に獲得できます。\n  ·「上位課題」から「核心課題」へのアップグレードには「プラチナジェル」×390が必要で、アップグレード時に「シルバーコア」×390を即時に獲得できます。\n\n<Title:【核心課題特典】>\n·「核心課題」を解放すると、今期の課題期間中に特典を獲得できます。\n·「日常訓練」の「基礎活性イオン」累積報酬で獲得できる「起点装置」、「ヘブンズコア」、「経験」、「シルバーコア」が3倍になります。「核心課題」を購入すると、今期すでに受け取った「基礎活性イオン」累積報酬の追加倍率分が補填されます。\n·戦闘中、「時系列逆行」を使用して、経験したターンに何度でも戻ることができます。\n·「対人戦」ですべてのカードを期間限定で解放できます。\n\n<Title:【課題レベル】>\n·シークレットキーパーは、秘境教室の日常訓練とウィークリー試訓を完了することで課題経験を獲得し、課題レベルを上げて豪華な報酬を獲得できます。\n·「日常訓練」は9時に、「ウィークリー試訓」は毎週月曜日9時（GMT+8）にリフレッシュされます。\n·課題レベルが50に達した後は、1レベル上がるごとに追加報酬を1つ獲得できます。"
   },
   LanguageConfig_BPSingleChooseTitle_CN = {
     Text = "獲得した報酬を選択してください"
@@ -526,6 +526,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BacktrackCannotSkipTips_CN = {
     Text = "調査中のため、移動できません。"
+  },
+  LanguageConfig_BacktrackDailyFreeTimesTips_CN = {
+    Text = "毎日の無料回数 {s1}/{s2}"
+  },
+  LanguageConfig_BacktrackMoreTimesBtn_CN = {
+    Text = "回数を追加"
   },
   LanguageConfig_BacktrackRedirectHint_CN = {Text = "解放へ"},
   LanguageConfig_BacktrackRichText1_CN = {
@@ -617,6 +623,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BattleTeachingRuleDesc_CN = {
     Text = "1、対応するステージ毎に、関連する戦闘内容を学び、練習できます。\n2、守秘者が実技指導ステージをクリアすると、「実技指導」で報酬を受け取れます。"
+  },
+  LanguageConfig_BattleWaves_CN = {
+    Text = "WAVE {s1}/{s2}"
   },
   LanguageConfig_Battle_Begin_Boss_CHN_CN = {
     Text = "緊急警報"
@@ -883,6 +892,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_BonusRuleContent_DoresainActivity_CN = {
     Text = "1、特定の覚醒体や命輪を所持すると適用されます。（参戦は不要）\n\n場合、「霊の饗宴」ステージ報酬の「腐敗した手の骨」の追加ドロップが獲得できます。（リプレイを含む）\n詳細：\n・覚醒体「ドゥルセイン」：霊知啓発0/1/2/3以上で20％/30％/40％/50％増加\n・SSR命輪「安息の口づけ」：強化0/1/2/3以上で20％/30％/40％/50％増加\n・SR命輪「珍味」：強化0/1/2/3以上で20％/30％/40％/50％増加\n\n2、異なる覚醒体や命輪のイベントボーナスは累積されます。"
   },
+  LanguageConfig_BonusRuleContent_GenesisOgierActivity_CN = {
+    Text = "1、密守人が特定の覚醒体または命輪（出撃不要）を所持している場合、「聖杯を求める旅」のステージ任務報酬における「旧日の勲章」に追加ドロップボーナスが付与されます。ボーナスの詳細は以下の通りです：\n・覚醒体「負誓・オジール」：啓霊0/1/2/3以上、ボーナス20%/30%/40%/50%。\n・SSR命輪「太陽に向かって」：重ね0/1/2/3以上、ボーナス20%/30%/40%/50%。\n・SR命輪「過去の影」：重ね0/1/2/3以上、ボーナス20%/30%/40%/50%。\n2、異なる覚醒体または命輪の「イベントボーナス」は重複して加算されます。"
+  },
   LanguageConfig_BonusRuleContent_GenesisTinctActivity_CN = {
     Text = "1、シークレットキーパーが特定の覚醒体または命輪を所持している場合（出場不要）、「一時的なテキスト」のステージ任務報酬の「一時的なテキスト」、「一時的なテキスト」、「一時的なテキスト」に追加ドロップボーナスが付与されます。詳細なボーナスは以下の通りです：\n·覚醒体「暮星・ティンクト」：霊知啓発0/1/2/3以上、ボーナス20%/30%/40%/50%。\n·SSR命輪「一時的なテキスト」：重複位置0/1/2/3以上、ボーナス20%/30%/40%/50%。\n·SR命輪「一時的なテキスト」：重複位置0/1/2/3以上、ボーナス20%/30%/40%/50%。\n2、異なる覚醒体または命輪の「【活動】ボーナス」は重複加算方式で計算されます。"
   },
@@ -960,6 +972,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BonusRuleContent_TuluActivity_CN = {
     Text = "1、特定の覚醒体や運命の札を所持すると適用されます。（参戦は不要）\n\n「深海凝視」ステージ報酬の「疲弊の思念」「哀愁の思念」「歓喜の思念」の追加ドロップが獲得できます。（リプレイを含む）\n\n詳細：\n・覚醒体「トゥルー」：\n霊知啓発0/1/2/3以上で20%/30%/40%/50%増加\n\n・SSR運命の札「神王の讃歌」：\n強化0/1/2/3以上で20%/30%/40%/50%増加\n\n・SR運命の札「青石の玉座」：\n強化0/1/2/3以上で20%/30%/40%/50%増加\n\n2、異なる覚醒体や運命の札の「思念ボーナス」は累積されます。"
+  },
+  LanguageConfig_BonusRuleContent_TuluGodkingActivity_CN = {
+    Text = "1、シークレットキーパーが特定の覚醒体または命輪を所持していると（編成不要）、「仮テキスト」ステージの任務報酬に含まれる「仮テキスト」のドロップ率が追加で上昇します。具体的なボーナスは以下のとおりです：\n・覚醒体「神王・トゥルー」：霊知啓発0/1/2/3以上で、ボーナスは20%/30%/40%/50%。\n・SSR命輪「仮テキスト」：重複位置0/1/2/3以上で、ボーナスは20%/30%/40%/50%。\n・SR命輪「仮テキスト」：重複位置0/1/2/3以上で、ボーナスは20%/30%/40%/50%。\n2、異なる覚醒体または命輪の「イベントボーナス」は加算されます。"
+  },
+  LanguageConfig_BonusRuleContent_VivianActivity_CN = {
+    Text = "1、シークレットキーパーが特定の覚醒体または命輪を所持していると（編成不要）、「闇夜の殺人劇」ステージの任務報酬に含まれる「黒ヒキガエルの駒」「白ヒキガエルの駒」「美ヒキガエルの駒」のドロップ率が追加で上昇します。具体的なボーナスは以下のとおりです：\n・覚醒体「ヴィヴィアン」：霊知啓発0/1/2/3以上で、ボーナスは20%/30%/40%/50%。\n・SSR命輪「預言者の難題」：重複位置0/1/2/3以上で、ボーナスは20%/30%/40%/50%。\n・SR命輪「彼女と彼女の隠れ家」：重複位置0/1/2/3以上で、ボーナスは20%/30%/40%/50%。\n2、異なる覚醒体または命輪の「イベントボーナス」は加算されます。"
   },
   LanguageConfig_BonusRuleContent_WandaActivity_CN = {
     Text = "1、特定の覚醒体や運命の札を所持すると適用されます。（参戦は不要）\n\n「燃える饗宴」ステージ報酬の「原生の脛骨」「円形菊石」「螺旋遺跡」の追加ドロップが獲得できます。（リプレイを含む）\n詳細：\n・覚醒体「ワンダ」：\n霊知啓発0/1/2/3以上で20%/30%/40%/50%増加\n・SSR運命の札「女王の戒律」：\n強化0/1/2/3以上で20%/30%/40%/50%増加\n・SR運命の札「イサラウの眼差し」：\n強化0/1/2/3以上で20%/30%/40%/50%増加\n\n2、異なる覚醒体や運命の札の「秘宝ボーナス」は累積されます。"
@@ -1212,6 +1230,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_Card_Select_Discard_Tips2_CN = {
     Text = "カードを2枚選択して削除"
   },
+  LanguageConfig_Card_Select_Exhaust_CN = {
+    Text = "素材にするカードを選択し、大釜に投入してください"
+  },
   LanguageConfig_Card_Select_Get_Tips1_CN = {
     Text = "カードを1枚選択して手札に追加"
   },
@@ -1241,6 +1262,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Card_Select_Get_Tips3_CN = {
     Text = "カードを3枚選択して手札に追加"
+  },
+  LanguageConfig_Card_Select_Get_TipsMingWen_CN = {
+    Text = "「銘文の法則」を1枚選んで手札に加え、「保留」を付与する。消費が0になる。"
   },
   LanguageConfig_Card_Select_Get_Tips_Caroboo_CN = {
     Text = "コインかチョコレートか？あなたの眼力を試す時が来ました〜"
@@ -1293,6 +1317,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_Card_Select_Get_Tipslengcai_CN = {
     Text = "希少な遺物を1つ選択。"
   },
+  LanguageConfig_Card_Select_Get_Tipslianyao_CN = {
+    Text = "材料を1種類選んで「大釜」に入れる。"
+  },
   LanguageConfig_Card_Select_Get_Tipspikeman1_CN = {
     Text = "カードを1枚手札に追加し、そのカードに「除外」と「保持」を付与する。"
   },
@@ -1312,10 +1339,13 @@ local Text_LanguageConfig = readonly({
     Text = "追憶効果を1つ選んで解放する。"
   },
   LanguageConfig_Card_Select_Get_Unit4BossBuff_CN = {
-    Text = "「聖像の祝福」を1枚選んで獲得する"
+    Text = "「聖像祝福」を1枚獲得することを選択する"
   },
   LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN = {
-    Text = "「聖像の祝福」を1枚選び、「呪い」に反転させる"
+    Text = "「聖像祝福」を1枚選択し、「呪い」に反転させる"
+  },
+  LanguageConfig_Card_Select_Get_Unit7Resonance_CN = {
+    Text = "銘刻を消費し、勢力を1つ選択して招集する。"
   },
   LanguageConfig_Card_Select_Get_tawil_CN = {
     Text = "3枚の指令カードを選択して消費する"
@@ -1571,10 +1601,10 @@ local Text_LanguageConfig = readonly({
     Text = "ストーリーCG収集"
   },
   LanguageConfig_CollectionHall_Progress_Trinket_CN = {
-    Text = "密約収集"
+    Text = "密契収集"
   },
   LanguageConfig_CollectionHall_Progress_Weapon_CN = {
-    Text = "運命の札収集"
+    Text = "命輪収集"
   },
   LanguageConfig_CollectionHall_Progress_WorldView_CN = {
     Text = "世界史収集"
@@ -1615,7 +1645,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_CommonTabAll_CN = {Text = "すべて"},
   LanguageConfig_CommonTipsOwnedText_CN = {
-    Text = "所持数：{s1}"
+    Text = "所持済み：{s1}"
   },
   LanguageConfig_Common_Button_Confirm_CN = {Text = "確定"},
   LanguageConfig_CommonlyAssistCount_CN = {
@@ -1750,6 +1780,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_CurrencyNotEnoughTitle_CN = {
     Text = "プラチナジェル不足"
   },
+  LanguageConfig_CurrencyUnitYi_CN = {Text = "億"},
   LanguageConfig_CurrentLevelFavorability_1_CN = {
     Text = "（現在：{s1}）"
   },
@@ -1890,10 +1921,10 @@ local Text_LanguageConfig = readonly({
     Text = "超越の旅"
   },
   LanguageConfig_DailyChallengeInstructionsV2_CN = {
-    Text = "<Title:【幻夢深潜】>\n·初期遺物・ステージ遺物は毎週月曜日9時（GMT+8）に変更されます。\n·挑戦するたびにランダムな挑戦シナリオに入ります。\n<Title:【深淵経験】>\n·「守秘者レベル」がステージの推奨レベルに近い場合、挑戦に勝利すると深淵実績が達成され、「深淵経験」を獲得できます。\n   ·「チャレンジジャーニー」：挑戦難易度の「推奨レベル」が「守秘者レベル」- 40レベルより高い場合、基礎深淵経験を獲得できます。\n   ·「超越ジャーニー」：挑戦難易度の「推奨レベル」が「守秘者レベル」- 20レベルより高い場合、さらに基礎深淵経験を1つ追加で獲得できます。\n<Title:【深淵レベル】>\n·深淵経験が一定値に達すると、深淵レベルが上昇します。レベルアップごとに豊富な報酬を獲得できます。\n<Title:【シーズン更新】>\n·通常、シーズンは28日ごとにリセットされます。\n·調査終了時に調査スコアが付与され、各シーズンで本シーズン最高の調査スコアが記録されシーズンランキングに使用されます。スコアを上げるために繰り返し調査できます。他の守秘者と調査スコアが同じ場合、同順位とみなされます。\n·シーズン終了時に本シーズンのランキングが集計され、メールで本シーズンのランキング報酬が送付されます。守秘者は「ランキング」-「ランキング報酬」をクリックしてランキング報酬を確認できます。\n·各シーズンにはシーズン任務があり、シーズン任務を完了すると豊富な報酬を獲得できます。シーズン任務はシーズン終了時にリセットされます。\n<Title:【シーズンごとの覚醒体強化】>\n·各シーズンの各界域では、2体のランダムな覚醒体が本シーズンの幻夢深潜行動中に狂暴化し、体力・攻撃力・防御力が50％上昇します。\n<Title:【調査スコア】>\n·調査終了時に現在のステージの難易度基礎点と達成したスコア項目で集計されます。高い難易度に挑戦するほど難易度基礎点が高くなります。\n·下記が具体的なスコア項目です。\n1、「時系列の砂時計」：初期ラウンドは50、残り1ラウンドごとに追加で20点を獲得。\n2、「深淵の呼び声」：強化覚醒体を1/2/3/4体出撃させた場合、250/500/750/1000点を獲得。\n3、「幻境救援」：緊急れいち体を1回使用するごとに調査スコアが20％低下し、複数回発動した場合は複数回乗算されます。\n4、「夢拓く先駆者」：その日の初回プレイで500点を獲得。"
+    Text = "<Title:【幻夢深潜】>\n·初期遺物、ステージ遺物は毎週月曜9時（GMT+8）に変更されます。\n·挑戦するたびにランダムな挑戦ステージに入ります。\n<Title:【深淵経験】>\n·「シークレットキーパーレベル」がステージの推奨レベルに近い場合、挑戦に勝利すると深潜実績を達成し、「深淵経験」を獲得できます。\n   ·「チャレンジジャーニー」：挑戦難易度の「推奨レベル」が「シークレットキーパーレベル」– 40レベルより高い場合、基礎深淵経験を獲得できます。\n   ·「超越ジャーニー」：挑戦難易度の「推奨レベル」が「シークレットキーパーレベル」– 20レベルより高い場合、さらに基礎深淵経験を追加で1回分獲得できます。\n<Title:【深淵レベル】>\n·深淵経験が一定値に達すると、深淵レベルが上がります。1レベル上がるごとに豪華な報酬を獲得できます。\n<Title:【シーズン更新】>\n·通常、シーズンは28日ごとにリセットされます。\n·調査終了時に調査スコアを獲得します。各シーズンでは当シーズンのランキング用として当シーズンの最高調査スコアが記録され、調査を繰り返してスコアを更新できます。他のシークレットキーパーと同スコアの場合は、同順位とみなされます。\n·シーズン終了時に当シーズンのランキングが集計され、メールでランキング報酬が配布されます。シークレットキーパーは「ランキング」–「ランキング報酬」からランキング報酬を確認できます。\n·毎シーズンにシーズン任務があり、シーズン任務を達成すると豪華な報酬を獲得できます。シーズン任務はシーズン終了時にリセットされます。\n<Title:【毎シーズン強化覚醒体】>\n·毎シーズン、各領域からランダムな2名の覚醒体が当シーズンの幻夢深潜において躁狂状態になり、体力、攻撃力、防御が50％上昇します。\n<Title:【調査スコア】>\n·調査終了時に現在のステージの難易度基礎スコアと達成した評価項目に基づいて集計が行われ、高難易度に挑むほど難易度基礎スコアが高くなります。\n·具体的な評価項目は以下の通りです。\n1、「時系列の砂時計」：初期ターン数は50で、残り1ターンごとに20スコアを追加で獲得します。\n2、「深淵の呼び声」：強化覚醒体を 1 / 2 / 3 / 4 名出撃させると、250 / 500 / 750 / 1000 スコアを獲得します。\n3、「幻境救援」：緊急れいち体を1回使用するごとに、調査スコアが20％低下し、複数回発動した場合は乗算されます。\n4、「夢拓く先駆者」：毎日初回プレイ時に500スコアを獲得します。"
   },
   LanguageConfig_DailyChallengeInstructions_CN = {
-    Text = "<Title:【幻夢深潜】>\n・初期遺物、ステージ内遺物は毎週月曜日9:00（GMT+8）に変化します。\n・挑戦のたびに、ランダムなステージに変化します。\n<Title:【深淵経験】>\n・「守秘者レベル」がステージの推奨レベルに近い場合、クリアすることで深淵実績が達成され、「深淵経験」を獲得できます。\n   ・「挑戦の旅」：ステージ難易度の「推奨レベル」が「守秘者レベル」-40レベルより高い場合、基礎深淵経験を獲得できます。\n   ・「超越の旅」：ステージ難易度の「推奨レベル」が「守秘者レベル」-20レベルより高い場合、さらに追加で基礎深淵経験を獲得できます。\n<Title:【深淵レベル】>\n・深淵経験が一定値に達すると、深淵レベルが上昇します。レベルが上がるごとに豊富な報酬を獲得できます。\n<Title:【シーズン更新】>\n・通常、シーズンは28日ごとにリセットされます。\n・調査終了時に調査スコアを獲得します。毎シーズン、最高の調査スコアがそのシーズンのランキングに記録され、繰り返し調査を行うことでスコアを更新できます。他の守秘者と調査スコアが同じ場合は、同一順位として扱われます。\n・シーズン終了時にそのシーズンのランキングが集計され、メールでシーズンランキング報酬が送付されます。守秘者は「ランキング」-「ランキング報酬」を選択することでランキング報酬を確認できます。\n・各シーズンにはシーズン任務があり、シーズン任務を完了することで豊富な報酬を獲得できます。シーズン任務はシーズン終了時にリセットされます。\n<Title:【毎シーズンの強化覚醒体】>\n・毎シーズン、各界域からランダムに選ばれた2体の覚醒体が、そのシーズンの幻夢深潜行動において躁狂状態となり、体力・攻撃力・防御力が50%上昇します。\n<Title:【調査スコア】>\n・調査終了後、ステージの難易度基礎点と達成した評価項目に基づき集計されます。難易度が高いほど、難易度基礎点も高くなります。\n・以下は具体的な評価項目です。\n1、「時系列の砂時計」：開始時50ターン。残り1ターンごとに20点を獲得。\n2、「深淵の呼びかけ」：強化覚醒体を1/2体編成して出撃した際、250/500点を獲得。\n3、「幻境救援」：緊急れいち体を1回使用するごとに調査スコアが20%減少。複数回発動するとその分乗算されます。\n4、「拓夢先駆者」：毎日初回プレイ時に500点を獲得。"
+    Text = "<Title:【幻夢深潜】>\n·初期遺物、ステージ遺物は毎週月曜9時（GMT+8）に変更されます。\n·挑戦するたびにランダムな挑戦ステージに入ります。\n<Title:【深淵経験】>\n·「シークレットキーパーレベル」がステージの推奨レベルに近い場合、挑戦に勝利すると深潜実績を達成し、「深淵経験」を獲得できます。\n   ·「チャレンジジャーニー」：挑戦難易度の「推奨レベル」が「シークレットキーパーレベル」– 40レベルより高い場合、基礎深淵経験を獲得できます。\n   ·「超越ジャーニー」：挑戦難易度の「推奨レベル」が「シークレットキーパーレベル」– 20レベルより高い場合、さらに基礎深淵経験を追加で1回分獲得できます。\n<Title:【深淵レベル】>\n·深淵経験が一定値に達すると、深淵レベルが上がります。1レベル上がるごとに豪華な報酬を獲得できます。\n<Title:【シーズン更新】>\n·通常、シーズンは28日ごとにリセットされます。\n·調査終了時に調査スコアを獲得します。各シーズンでは当シーズンのランキング用として当シーズンの最高調査スコアが記録され、調査を繰り返してスコアを更新できます。他のシークレットキーパーと同スコアの場合は、同順位とみなされます。\n·シーズン終了時に当シーズンのランキングが集計され、メールでランキング報酬が配布されます。シークレットキーパーは「ランキング」–「ランキング報酬」からランキング報酬を確認できます。\n·毎シーズンにシーズン任務があり、シーズン任務を達成すると豪華な報酬を獲得できます。シーズン任務はシーズン終了時にリセットされます。\n<Title:【毎シーズン強化覚醒体】>\n·毎シーズン、各領域からランダムな2名の覚醒体が当シーズンの幻夢深潜において躁狂状態になり、体力、攻撃力、防御が50％上昇します。\n<Title:【調査スコア】>\n·調査終了時に現在のステージの難易度基礎スコアと達成した評価項目に基づいて集計が行われ、高難易度に挑むほど難易度基礎スコアが高くなります。\n·具体的な評価項目は以下の通りです。\n1、「時系列の砂時計」：初期ターン数は50で、残り1ターンごとに20スコアを追加で獲得します。\n2、「深淵の呼び声」：強化覚醒体を1/2名出撃させると、250 / 500スコアを獲得します。\n3、「幻境救援」：緊急れいち体を1回使用するごとに、調査スコアが20％低下し、複数回発動した場合は乗算されます。\n4、「夢拓く先駆者」：毎日初回プレイ時に500スコアを獲得します。"
   },
   LanguageConfig_DailyChallengeLevel_CN = {
     Text = "{s1}レベル"
@@ -1969,7 +2000,7 @@ local Text_LanguageConfig = readonly({
     Text = "次の段階の報酬まであと{s1}<Star>"
   },
   LanguageConfig_DailyChallengeTips_CN = {
-    Text = "強化演習：すべての覚醒体のレベル、スキルレベルが1になり、遺物の効果は調査レベル1の効果と同じになります。"
+    Text = "幕間演習：すべての覚醒体レベル、スキルレベルがレベル1に調整され、遺物の強度はシークレットキーパーの調査レベルが1のときと同じになります。"
   },
   LanguageConfig_DailyChallengeTodayRelicGetConfirmButton_CN = {Text = "確定"},
   LanguageConfig_DailyChallengeTodayRelicGetTitle_CN = {
@@ -2394,7 +2425,7 @@ local Text_LanguageConfig = readonly({
     Text = "<color=#5EF2FF>パスワード</color>を入力"
   },
   LanguageConfig_Event_ItemOwnCnt_CN = {
-    Text = "所持数：{s1}"
+    Text = "所持済み：{s1}"
   },
   LanguageConfig_Event_ItemUseCancel_CN = {
     Text = "キャンセル"
@@ -2586,7 +2617,7 @@ local Text_LanguageConfig = readonly({
     Text = "「タヴィ：万象の扉」"
   },
   LanguageConfig_FinalBoss_Tips1_CN = {
-    Text = "全知の神にも抗えないものがある。キーオーダーを使用すると祂の意図が切り替わるため、戦略を調整することでより効果的に攻略できる！"
+    Text = "全知の神にも抗えないものがある。キーオーダーを使用すると神の意図が切り替わるため、戦略を調整することでより効果的に攻略できる！"
   },
   LanguageConfig_FinalBoss_Tips2_CN = {
     Text = "指令カードを大量に発射すると祂の行動が加速するため、事前に備えておこう！"
@@ -2758,6 +2789,12 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_FunctionNotComplete_CN = {
     Text = "機能未完成"
   },
+  LanguageConfig_GMNowVersionShowDirty_CN = {
+    Text = "（最新ではありません）"
+  },
+  LanguageConfig_GMNowVersionShow_CN = {
+    Text = "{s1}バージョン： <color=#75ecff>{s2}</color>（{s3}）"
+  },
   LanguageConfig_GamePassportTip_CN = {
     Text = "任務完了後に\n追加報酬を受け取れます"
   },
@@ -2816,7 +2853,7 @@ local Text_LanguageConfig = readonly({
     Text = "昇格条件を満たす（いずれかを選択）"
   },
   LanguageConfig_GuideNote_CrazyOmen_CN = {
-    Text = "狂気の予兆アップグレード条件"
+    Text = "【狂気の予兆】\n覚醒体の天賦の一つ。アップグレードすると、覚醒体は調査開始時により多くの初期狂気を獲得します\nアップグレード条件："
   },
   LanguageConfig_GuideNote_ExplorationProgress_CN = {
     Text = "現在の収集進捗"
@@ -2830,14 +2867,40 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_GuideNote_MoreImprovement_CN = {
     Text = "さらなる強化"
   },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_Abyss_CN = {
+    Text = "融災禁域での使用率が高い"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_CN = {
+    Text = "おすすめ編隊"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_DailyChallenge_CN = {
+    Text = "幻夢深潜での使用率が高い"
+  },
   LanguageConfig_GuideNote_RecommendMystic_CN = {
     Text = "推奨密契"
+  },
+  LanguageConfig_GuideNote_Recommend_Attributes_CN = {
+    Text = "おすすめ属性："
+  },
+  LanguageConfig_GuideNote_ResExploration_MainCopy_CN = {Text = "調査"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Achieve_CN = {Text = "実績"},
+  LanguageConfig_GuideNote_ResExploration_Tag_First_CN = {
+    Text = "初クリア"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Hide_CN = {Text = "秘密"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Perfect_CN = {Text = "三つ星"},
+  LanguageConfig_GuideNote_ResSummary_Achievement_CN = {
+    Text = "達成報酬"
+  },
+  LanguageConfig_GuideNote_ResSummary_Infinity_CN = {Text = "無限"},
+  LanguageConfig_GuideNote_ResSummary_Shop_CN = {
+    Text = "交換商店"
   },
   LanguageConfig_GuideNote_ResetTime_CN = {
     Text = "リセット時間"
   },
   LanguageConfig_GuideNote_Rules_Description3_CN = {
-    Text = "<Title:密儀強化>\n·覚醒体を一体選択すると、必要な素材および推奨装備の密契を確認できます。必要な素材は現在の所持素材と到達可能な上限に基づいて算出されます。"
+    Text = "<Title:密儀を強化>\n・覚醒体を1人選択すると、必要な素材、おすすめ編隊、おすすめの命輪と密契を確認できます。必要な素材は、現在所持している素材と現在到達可能な上限に基づいて計算されます。"
   },
   LanguageConfig_GuideNote_Rules_Title1_CN = {
     Text = "日々の訓練"
@@ -2864,7 +2927,7 @@ local Text_LanguageConfig = readonly({
     Text = "秘境教室"
   },
   LanguageConfig_GuideNote_Title2_CN = {
-    Text = "日々の訓練"
+    Text = "試練任務"
   },
   LanguageConfig_GuideNote_Title3_CN = {
     Text = "今週の試練"
@@ -3101,7 +3164,7 @@ local Text_LanguageConfig = readonly({
     Text = "レベル上限アップ"
   },
   LanguageConfig_LevelSuppression_Description_Detail_CN = {
-    Text = "・推奨レベルは今回の調査における難易度の参考基準になります。\n\n・チームの平均レベルまたは調査レベルが推奨レベルより低い場合、調査中に大きな挑戦に直面する可能性があります。"
+    Text = "·推奨レベルは、主にシークレットキーパーに今回の調査難易度の参考基準を提供するものです。チームの平均レベルまたはシークレットキーパーの調査レベルが推奨レベルより低い場合、調査時に大きな困難に直面する可能性があります。"
   },
   LanguageConfig_LevelSuppression_Description_Title_CN = {
     Text = "推奨レベル"
@@ -3229,19 +3292,19 @@ local Text_LanguageConfig = readonly({
     Text = "もう一度見ますか？ 店にはもっと貴重な商品がありますよ。"
   },
   LanguageConfig_LotteryPhoneticDialogue19_CN = {
-    Text = "この報告、とても美味しくいただきました。ご馳走さまです。"
+    Text = "この診断書、おいしいですね。\nごちそうさまです。"
   },
   LanguageConfig_LotteryPhoneticDialogue1_CN = {
     Text = "ほんとにありがとうねぇ、\nやさしい子だこと。"
   },
   LanguageConfig_LotteryPhoneticDialogue20_CN = {
-    Text = "ああ、いただきましょう。\n他にもありますか？"
+    Text = "ええ、確かに受け取りました。\n他にもありますか？"
   },
   LanguageConfig_LotteryPhoneticDialogue21_CN = {
-    Text = "贈り物をありがとう。\nこれを受け取ってくれ。"
+    Text = "贈り物をありがとうございます。\nどうぞ、こちらをお受け取りください。"
   },
   LanguageConfig_LotteryPhoneticDialogue22_CN = {
-    Text = "貴重な素材を見つけた。\n少しでも役に立てばいいんだが。"
+    Text = "貴重な素材をいくつか見つけました。少しでもお役に立てば嬉しいです。"
   },
   LanguageConfig_LotteryPhoneticDialogue23_CN = {
     Text = "ささやかな前菜ですが、どうぞお召し上がりください。"
@@ -3370,22 +3433,22 @@ local Text_LanguageConfig = readonly({
     Text = "もう少し、ほんのもう少しよ、もう一回〜"
   },
   LanguageConfig_LotteryPhoneticDialogue61_CN = {
-    Text = "一時的なテキスト"
+    Text = "ケケケケ、お前のような弱者が、万能の魔法の薬に手を出そうなどとは！"
   },
   LanguageConfig_LotteryPhoneticDialogue62_CN = {
-    Text = "一時的なテキスト"
+    Text = "何だと？！魔法の薬が奪われただと？そんなはずはない！戻ってこい！"
   },
   LanguageConfig_LotteryPhoneticDialogue63_CN = {
-    Text = "一時的なテキスト"
+    Text = "大丈夫、たとえ道を外れても、定められたリンゴの島には、いつか必ずたどり着けるから。"
   },
   LanguageConfig_LotteryPhoneticDialogue64_CN = {
-    Text = "一時的なテキスト"
+    Text = "君ならできるって、わかってたよ。"
   },
   LanguageConfig_LotteryPhoneticDialogue65_CN = {
-    Text = "一時的なテキスト"
+    Text = "ふぁぁ――まだ当たらないの？早くしてよ、休憩したいんだから。"
   },
   LanguageConfig_LotteryPhoneticDialogue66_CN = {
-    Text = "一時的なテキスト"
+    Text = "うんうん、わかった。君が欲しいものは全部あげる。"
   },
   LanguageConfig_LotteryPhoneticDialogue6_CN = {
     Text = "運がいいね。他の店とは違って、うちのものは実用的だからな。\n君の役に立つといいな。"
@@ -3900,7 +3963,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Monster_B0009_SideDia8_CN = {Text = "……鎖"},
   LanguageConfig_Monster_B0009_SideDia9_CN = {
-    Text = "融蝕の霧盾は破られた！\n旅の追憶は再びあなたの山札に\n戻り、あなたは決意で満たされる…"
+    Text = "融蝕の霧の盾は破られた！\n旅の追憶が再び山札に戻り、あなたは決意で満たされる………"
   },
   LanguageConfig_Monster_B05EX_SideDia10_CN = {
     Text = "リンクを断ち切った者が\nどんな強さと決意をもたらすのか\n見てみましょう。"
@@ -3951,7 +4014,7 @@ local Text_LanguageConfig = readonly({
     Text = "ここは私の実験室…"
   },
   LanguageConfig_Monster_B05EX_SideDia33_CN = {
-    Text = "久しぶりだな、相棒。"
+    Text = "久しぶりね、パートナー。"
   },
   LanguageConfig_Monster_B05EX_SideDia3_CN = {
     Text = "カードを3枚出すたびに\n1枚の指令カードが凍結される\n注意しよう！"
@@ -4233,25 +4296,25 @@ local Text_LanguageConfig = readonly({
     Text = "注意！敵は残骸を消費するほど、より多くの力を獲得する！"
   },
   LanguageConfig_Monster_FL01_CN = {
-    Text = "「鈍化」効果でカードが出しづらくなる！狂気解放を多く発動して\n悲泣の化身に勝利しよう！"
+    Text = "「遅延」効果でカードが出しづらくなる！狂気解放を多く発動して、悲泣の化身に打ち勝とう！"
   },
   LanguageConfig_Monster_FL02_CN = {
-    Text = "蝋人形館の魂はあなたの狂気を渇望している…より多くの指令カードを駆使して恐怖の化身を打ち勝とう！"
+    Text = "蝋人形館の魂はあなたの狂気を渇望している……\nより多くの指令カードを駆使して、恐怖の化身に打ち勝とう！"
   },
   LanguageConfig_Monster_FL03_CN = {
-    Text = "一部のカードが徐々に溶ける……\n手放しがたいものを握りしめ……\n凍える化身に打ち勝とう……"
+    Text = "カードが徐々に溶けていく……\n手放しがたいものを握りしめ……凍える化身をに打ち勝とう……"
   },
   LanguageConfig_Monster_FL04_CN = {
-    Text = "鎖と次元障壁は、次元を巡る犬の\n得意技… 毎ターン、ダメージを\n与えて奇妙な化身を倒そう"
+    Text = "鎖と次元障壁は、次元を巡る犬の得意技……\n毎ターン、ダメージを与えて奇妙な化身を倒そう"
   },
   LanguageConfig_Monster_FL05_CN = {
-    Text = "通常の攻撃手段はあまり効果が\nないようだ…別の方法で\n邪信の化身を打破してみよう……"
+    Text = "通常の攻撃手段はあまり効果がないようだ…\n別の方法で邪信の化身を打破してみよう……"
   },
   LanguageConfig_Monster_FL06_CN = {
-    Text = "敵があなたを狂気に陥れる…シルバーキーは理性を取り戻す助けになるかも…狂気の化身に打ち勝とう。"
+    Text = "敵があなたを狂気に陥れる…シルバーキーが理性を取り戻す助けになるかもしれない……狂気の化身に打ち勝とう。"
   },
   LanguageConfig_Monster_FL07_CN = {
-    Text = "敵の再生能力は非常に強力で、\n状態異常も治癒する。\n誕生の化身は一気に倒そう！"
+    Text = "敵の再生能力は非常に高く、あらゆる状態異常を解除する。\n誕生の化身は一気に倒そう！"
   },
   LanguageConfig_Monster_FL08_CN = {
     Text = "姉さま…本当はあなたに\n何か言いたかった…"
@@ -4275,37 +4338,37 @@ local Text_LanguageConfig = readonly({
     Text = "己の目で終末を目撃せよ！"
   },
   LanguageConfig_Monster_FL15_CN = {
-    Text = "@1go-@4 8の融蝕霧シールドが破られ、ダメージが通る！この機に乗じて神を打ち破ろう……！"
+    Text = "@1go-@4 8の融蝕の霧の盾が破られ、ダメージが通る！\nこの機に乗じてかの神を打ち破れ……！"
   },
   LanguageConfig_Monster_FL16_CN = {
-    Text = "@3はあなたに@3心理相談@3をしたいのです"
+    Text = "@3あなたに@3カウンセリング@3をしてあげたい"
   },
   LanguageConfig_Monster_FL17_CN = {
     Text = "@4痛み……@2もっと……"
   },
   LanguageConfig_Monster_FL18_CN = {
-    Text = "敵は巣群の意志とコミュニケーションをとっている。この隙に攻撃を仕掛けよう！"
+    Text = "敵は集合意識と交信中だ。\n今のうちに攻撃を仕掛けよう！"
   },
   LanguageConfig_Monster_FL19_CN = {
-    Text = "気をつけて、狂気解放を発動するたび、敵は一時的に発狂状態になる。"
+    Text = "注意、狂気解放を発動するたびに敵は一時的な発狂を獲得する。"
   },
   LanguageConfig_Monster_FL20_CN = {
-    Text = "医者……医者！@1助けて！"
+    Text = "先生……先生！@1助けてください！"
   },
   LanguageConfig_Monster_FL21_CN = {
-    Text = "@2たちよ、捧げてくれ……あなた@1の苦痛を"
+    Text = "@2たちよ、捧げよ……お前@1の苦痛を……"
   },
   LanguageConfig_Monster_FL22_CN = {
-    Text = "私と……リンクを……"
+    Text = "私と……リンク……"
   },
   LanguageConfig_Monster_FL23_CN = {
-    Text = "敵は大量の力を得たが、同時に古き残骸も獲得している。毎ターン受けるダメージが増加する……"
+    Text = "敵は大量の力を得たが、同時に旧日の燃えかすも獲得している。\n毎ターン受けるダメージが増加する……"
   },
   LanguageConfig_Monster_FL24_CN = {
-    Text = "覚醒体を1名選び、そのすべてのカードと狂気解放を3ターン封じる。"
+    Text = "覚醒体を1名選択し、すべてのカードと狂気解放を3ターン封印する。"
   },
   LanguageConfig_Monster_FL25_CN = {
-    Text = "超次元@1の蛹が宇宙エネルギーを溜めている。できるだけ多くの虫族を倒して阻止せよ……！"
+    Text = "超次元@1の蛹が宇宙の霊能を蓄積中。\n虫族を撃破して阻止しよう……！"
   },
   LanguageConfig_Monster_Faint_Bubble1_CN = {
     Text = "ティンクターは私に殻を離れないでほしいと言っていたけど、彼女はいなくなった…………"
@@ -4425,16 +4488,16 @@ local Text_LanguageConfig = readonly({
     Text = "シャイニング☆トルネード——！！"
   },
   LanguageConfig_Monster_Mouchette_Bubble2_CN = {
-    Text = "さあ！さあ！殺戮ゲームが始まったぞ、世界の果てまで殺し合おうじゃないか！"
+    Text = "さあ！さあ！殺戮ゲームの開始よ！\n世界の果てまで殺し合いましょう！"
   },
   LanguageConfig_Monster_Mouchette_Bubble3_CN = {
-    Text = "じゃん☆じゃん！殺戮の時間だ——次は私の番だよ〜"
+    Text = "じゃん☆じゃん！殺戮の時間よ——\n次は私の番ね〜"
   },
   LanguageConfig_Monster_Mouchette_Tips1_CN = {
-    Text = "注意して、「霧中の驚獣」の攻撃が防がれるたびに、彼女はより強くなります！"
+    Text = "注意、「霧の中の凶獣」の攻撃を防ぐたびに彼女はより強くなる！"
   },
   LanguageConfig_Monster_Mouchette_Tips2_CN = {
-    Text = "注意して、「霧中の驚獣」の攻撃が1回ダメージを与えるたびに、彼女はさらに狂熱になります！"
+    Text = "注意、「霧の中の凶獣」の攻撃がダメージを与えるたび狂熱を増す！"
   },
   LanguageConfig_Monster_Neurotoxin_Bubble_CN = {
     Text = "「神母」の意志を実行する！"
@@ -4468,6 +4531,75 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Monster_NewUnit5_EndBoss_Tips2_CN = {
     Text = "指令カードを使うと次元裂け目に入り、同名カードに「運命の残滓」を付与します。運命の残滓を蓄積して、アラクネにこの歪んだ運命を修正させましょう！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken1_CN = {
+    Text = "悪魔の鍵 大破！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken2_CN = {
+    Text = "公正の羽 大破！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken3_CN = {
+    Text = "必滅の眼 大破！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken4_CN = {
+    Text = "運命の糸 大破！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken5_CN = {
+    Text = "予見の鏡 大破！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble1_CN = {
+    Text = "礼拝を捧げよ、誓いを捧げよ……汝らは濁流に葬られる！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble2_CN = {
+    Text = "宝物……全て私のもの……私の力！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble3_CN = {
+    Text = "じっくりと噛み砕いてやろう！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble4_CN = {
+    Text = "私の腹の中で反省するがいい！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble5_CN = {
+    Text = "私の肉体、私の宝物、私の力！！返せ、全部返せ！！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt1_CN = {
+    Text = "悪魔の鍵 損傷！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt2_CN = {
+    Text = "公正の羽 損傷！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt3_CN = {
+    Text = "必滅の眼 損傷！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt4_CN = {
+    Text = "運命の糸 損傷！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt5_CN = {
+    Text = "予見の鏡 損傷！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Name_CN = {
+    Text = "ル@1·シャコ@3"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips1_CN = {
+    Text = "敵が素早い奇襲を仕掛けてきた！敵のダメージをガードして、敵の貯金を防ごう！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips2_CN = {
+    Text = "敵が強力な宝物の力を奪った！宝物を破壊して局面を立て直そう！"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips3_CN = {
+    Text = "「誘惑の果実」の効果が取り除かれたが、Scatheの寒さも漂い始めている…早くこの戦いにエンディングを！"
+  },
+  LanguageConfig_Monster_NewUnit6_N_Bless_CN = {
+    Text = "「歓喜」の祝福は、詐欺師の妖精のものとは違う。"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble1_CN = {
+    Text = "誰も運命の裁断から逃れられない――運命そのものも、例外ではない。"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble2_CN = {
+    Text = "さあ、子どもたち、糸を手に取って――この壮大な悲劇の幕を開けよう！"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Tips1_CN = {
+    Text = "注意！防げなかったダメージには運命裁断が付与される！"
   },
   LanguageConfig_Monster_O01_SideDia3_CN = {
     Text = "誰が妨げたのだ、余の安眠を……！"
@@ -4569,13 +4701,13 @@ local Text_LanguageConfig = readonly({
     Text = "「堅持する妄執」がすべての敵を強化した！"
   },
   LanguageConfig_Monster_S0303_AT_BOSSSIZE_SideDia1_CN = {
-    Text = "注意！敵に次元の力がみなぎる！\nこのターン「次元の鎖」は\n3回発動するため攻撃は慎重に！"
+    Text = "注意！敵に次元の力がみなぎる！このターン「次元の鎖」は3回発動するため攻撃は慎重に！"
   },
   LanguageConfig_Monster_S0303_AT_BOSSSIZE_SideDia2_CN = {
     Text = "「存続のために」で\nすべての敵が強化される！"
   },
   LanguageConfig_Monster_S0303_AT_BOSSSIZE_SideDia3_CN = {
-    Text = "憎しみに満ちた次元の鎖が\n敵を取り囲み、最初に攻撃を\n仕掛けた覚醒体を封じる！"
+    Text = "憎しみに満ちた次元の鎖が敵を取り囲み、\n最初に攻撃を仕掛けた覚醒体を封じる！"
   },
   LanguageConfig_Monster_SeaWandererBoss_bubble_01_CN = {
     Text = "腐潮の夜に咲き誇る…我が主に従い…捕食する！"
@@ -4900,6 +5032,12 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_PVPSettleAccelerateField_CN = {
     Text = "守秘者経験値の増加"
   },
+  LanguageConfig_PVPSpectateAttentionBtnUnClickableStateTips_CN = {
+    Text = "この選手はすでにフォローしています"
+  },
+  LanguageConfig_PVPSpectateGoodBtnUnClickableStateTips_CN = {
+    Text = "この選手にはすでに「いいね」しています"
+  },
   LanguageConfig_PVPTargetErrorTips_CN = {
     Text = "スキル対象エラー、対象を再選択してください"
   },
@@ -4916,7 +5054,7 @@ local Text_LanguageConfig = readonly({
     Text = "ミサゴ校猫"
   },
   LanguageConfig_PVPTraning_ResetCooldown_CN = {
-    Text = "リセット機能がクールダウン中です。しばらくしてから再試行してください"
+    Text = "リセット機能はクールダウン中です。しばらくしてからもう一度お試しください。"
   },
   LanguageConfig_PVPWinningStreak_CN = {Text = "連勝"},
   LanguageConfig_PVP_Opponent_Exited_CN = {
@@ -4957,7 +5095,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_PasswordBattleQueueButton_CN = {Text = "待機中"},
   LanguageConfig_PasswordBattleRuleTips_CN = {
-    Text = "・パスワード対戦：対戦を作成後、ソーシャルメディアやメッセージアプリで<color=#5EF2FF>パスワード</color>を共有して招待できます。他の守秘者は<color=#5EF2FF>パスワード</color>を入力して対戦に参加できますが、一度に一人としか対戦できないため、先着順です。対戦が開始されると、他の招待された守秘者は参加できません。\n・対戦拒否：対戦したくない守秘者がいる場合、対戦を拒否できます。拒否が多いとブロックリストの警告が表示され、ブロックリストでその人の参加を防げます。解除するまで有効です。"
+    Text = "·パスワードバトル：バトルを作成後、SNSやメッセージアプリ等で<color=#5EF2FF>フェーズ値</color>を公開して招待を行うことができます。他のシークレットキーパーは<color=#5EF2FF>フェーズ値</color>を入力することであなたのバトルに参加できます。同時にバトルを行える相手は1人のみのため、枠は先着順となります。バトルが開始されると、他の招待に応じたシークレットキーパーは拒否されます。\n·バトル拒否：対戦したくないシークレットキーパーがいる場合、作成者はバトルを拒否することもできます。拒否が多すぎるとブロックのヒントが表示され、ブロックすることでブロックを解除するまでそのシークレットキーパーがあなたのバトルに参加するのを阻止できます。"
   },
   LanguageConfig_PasswordBattle_CN = {
     Text = "パスワード対戦"
@@ -5192,7 +5330,7 @@ local Text_LanguageConfig = readonly({
     Text = "実力が近い対人戦相手を探しています"
   },
   LanguageConfig_PvPMatchinging_CN = {
-    Text = "対人戦相手を探しています{s2}"
+    Text = "{s1}人の中から実力が近い対人戦相手を探しています{s2}"
   },
   LanguageConfig_PvPMoreGameBeCancelTips_CN = {
     Text = "相手がキャンセルしました"
@@ -5349,9 +5487,18 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_PvpOnlyKeeperSkillClickTips_CN = {
     Text = "このキーオーダーは「対人戦」専用で、調査では使用できません"
   },
+  LanguageConfig_PvpRecoverHideBtnText_CN = {Text = "復元"},
   LanguageConfig_PvpRuleTipsCreationTitle_CN = {
     Text = "【選択遺物】"
   },
+  LanguageConfig_PvpSpectateExitBtn_CN = {
+    Text = "観戦を退出"
+  },
+  LanguageConfig_PvpSpectateWaitTip_CN = {
+    Text = "観戦に入っています……"
+  },
+  LanguageConfig_PvpSpectateWaitTitle_CN = {Text = "観戦"},
+  LanguageConfig_PvpSpectateWatchingTip_CN = {Text = "観戦中"},
   LanguageConfig_PvpTaskViewTitle_CN = {
     Text = "対人戦記録"
   },
@@ -5362,7 +5509,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_PvpVoiceName_SkillReady_CN = {Text = "必殺技"},
   LanguageConfig_QuantityHeld_CN = {
-    Text = "所持数：{s1}"
+    Text = "所持済み：{s1}"
   },
   LanguageConfig_QuestionnaireEmailSender_CN = {
     Text = "ミサゴ大学校務室"
@@ -5596,7 +5743,7 @@ local Text_LanguageConfig = readonly({
     Text = "同じ種類のギフトコードの使用回数が上限に達しました。"
   },
   LanguageConfig_RedemptionTips_10607_CN = {
-    Text = "システム処理中のため、後でもう一度お試しください。"
+    Text = "システムが混雑しています。しばらくしてからもう一度お試しください。"
   },
   LanguageConfig_RedemptionTips_10608_CN = {
     Text = "入力されたキャラクター番号またはキャラクター名が間違っています。再試行してください。"
@@ -5614,13 +5761,13 @@ local Text_LanguageConfig = readonly({
     Text = "このギフトコードの報酬を受け取る条件を満たしていません。"
   },
   LanguageConfig_RedemptionTips_200_CN = {
-    Text = "交換成功！しばらく経ってメールボックスを確認してください。"
+    Text = "引き換えに成功しました！しばらくしてからメールボックスをご確認ください。"
   },
   LanguageConfig_RedemptionTips_419_CN = {
     Text = "このギフトコードは存在しません。"
   },
   LanguageConfig_RedemptionTips_429_CN = {
-    Text = "操作が多すぎます。しばらくしてから再試行してください。"
+    Text = "操作が頻繁すぎます。しばらくしてからもう一度お試しください。"
   },
   LanguageConfig_RedemptionTips_430_CN = {
     Text = "このギフトコード報酬は無効です。"
@@ -5715,7 +5862,7 @@ local Text_LanguageConfig = readonly({
     Text = "性別切り替え機能{s1}のクールダウンが完了"
   },
   LanguageConfig_RepairTipsContent_CN = {
-    Text = "ダウンロード済みのゲームリソースを削除し再ダウンロードします。\nゲームが正常に動作しない、クラッシュするなどの問題が\n発生した場合のみ使用をお勧めします。\nリソースを削除しますか？"
+    Text = "修復機能はダウンロード済みのすべてのゲームリソースを削除し、確認を選択した後に再ダウンロードします。\nゲームが正常に進行できない、クラッシュするなどの場合にのみ本機能を使用することをお勧めします。\nリソースを消去してもよろしいですか？"
   },
   LanguageConfig_RepairTipsTitle_CN = {
     Text = "リソース修復"
@@ -5747,10 +5894,19 @@ local Text_LanguageConfig = readonly({
     Text = "使用後、<Blue:{s1}> 個のエンフェリンを獲得"
   },
   LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN = {
-    Text = "<Blue:「シルバーコア」×{s1}>を消費し、<Blue:{s2}>個のエンフェリンを獲得。本日の残り取得回数：<Blue:{s3}>"
+    Text = "<Blue:「シルバーコア」× {s1}>を消費し、「エンフェリン」× <Blue:{s2}>を獲得"
   },
   LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN = {
-    Text = "1日の補充回数が多いほど、必要な「シルバーコア」が増えます。"
+    Text = "今日の残り獲得回数：<Blue:{s1}>"
+  },
+  LanguageConfig_ReplenishEnergy_PayCountLimit_CN = {
+    Text = "本日の購入回数が上限に達しました。"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewCountTip_CN = {
+    Text = "交換回数"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewTitle_CN = {
+    Text = "クイック交換"
   },
   LanguageConfig_ReplenishEnergy_Supplement_CN = {
     Text = "補充方法"
@@ -5880,6 +6036,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_Resonance_Group_Desc_x6_CN = {
     Text = "仮テキスト、星辰章六共鳴機能説明。"
   },
+  LanguageConfig_Resonance_Group_Desc_x7_CN = {
+    Text = "一時テキスト、星辰章七共鳴機能説明。"
+  },
   LanguageConfig_Resonance_Group_Name_1_CN = {
     Text = "子供たちの歌"
   },
@@ -6008,7 +6167,7 @@ local Text_LanguageConfig = readonly({
     Text = "カードを1枚選び、刻印する。"
   },
   LanguageConfig_SDKLogining_CN = {
-    Text = "アカウントにログイン中です。しばらくお待ちください。"
+    Text = "「ユーザーセンター」にログイン中です。少々お待ちください。"
   },
   LanguageConfig_SEWDResonance1_1_CN = {
     Text = "ランダムに罪悪の遺物を獲得する"
@@ -6188,13 +6347,13 @@ local Text_LanguageConfig = readonly({
     Text = "接続中断"
   },
   LanguageConfig_Server_Warn_10_CN = {
-    Text = "未発見の密境"
+    Text = "該当する秘境が見つかりません"
   },
   LanguageConfig_Server_Warn_11_CN = {
     Text = "密境事件は完了しました"
   },
   LanguageConfig_Server_Warn_12_CN = {
-    Text = "密境事件の設定タイプが間違っています"
+    Text = "秘境イベントの設定タイプに誤りがあります"
   },
   LanguageConfig_Server_Warn_13_CN = {
     Text = "密境事件は存在しません"
@@ -6336,7 +6495,7 @@ local Text_LanguageConfig = readonly({
     Text = "隠れた拠点"
   },
   LanguageConfig_ShopName_ActivityShop17_CN = {
-    Text = "茉夏の小屋"
+    Text = "ムシェットの小屋"
   },
   LanguageConfig_ShopName_ActivityShop18_CN = {
     Text = "無辺の狩場"
@@ -6345,6 +6504,9 @@ local Text_LanguageConfig = readonly({
     Text = "闘技場の祭壇"
   },
   LanguageConfig_ShopName_ActivityShop20_CN = {
+    Text = "行商人のリュック"
+  },
+  LanguageConfig_ShopName_ActivityShop21_CN = {
     Text = "一時的なテキスト"
   },
   LanguageConfig_ShopName_ActivityShop3_CN = {
@@ -6415,7 +6577,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_Shop_GiftBag_Exchange_CN = {Text = "交換"},
   LanguageConfig_Shop_Now_Num_Goods_Str_CN = {
-    Text = "所持数：{s1}"
+    Text = "所持済み：{s1}"
   },
   LanguageConfig_Shop_Refresh_Cost_Text_CN = {
     Text = "{s1}黒章を消費"
@@ -6474,6 +6636,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_SkinTurntableActivityDesc3_CN = {
     Text = "残りの賞品獲得のために引き続き抽選"
   },
+  LanguageConfig_SkinTurntableActivityOwnedTip_CN = {
+    Text = "「キャンディカルパ事件」は所持済みです。再度獲得すると「返魂のコア」×1に変換されます"
+  },
   LanguageConfig_SmallPotencyDesc_CN = {
     Text = "次のレベルの霊知啓発（廃止済み）"
   },
@@ -6531,6 +6696,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_SocialSystemEnterUID_CN = {
     Text = "UIDを入力してください"
+  },
+  LanguageConfig_SocialSystemFansEmptyStatusDesc_CN = {
+    Text = "いつかきっと、あなたを最初に見つける守密人が現れる"
   },
   LanguageConfig_SocialSystemFansEmptyStatusTitle_CN = {
     Text = "フォロワーなし"
@@ -6638,6 +6806,9 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_SocialSystemVisitedMinutesAgo_CN = {
     Text = "{s1}分前にアクセス"
   },
+  LanguageConfig_SocialSystemVisitorEmptyStatusDesc_CN = {
+    Text = "他の守密人が足跡を残すのを待っている"
+  },
   LanguageConfig_SocialSystemVisitorEmptyStatusTitle_CN = {
     Text = "訪問者なし"
   },
@@ -6706,6 +6877,12 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_SocializeOnLineState_Manual_CN = {
     Text = "学籍ファイルを確認中..."
+  },
+  LanguageConfig_SocializeOnLineState_PVPDraft_CN = {
+    Text = "対人戦ローテーションモード中……"
+  },
+  LanguageConfig_SocializeOnLineState_PVPPreBuilt_CN = {
+    Text = "対人戦プレセットモード中……"
   },
   LanguageConfig_SocializeOnLineState_PVP_CN = {
     Text = "対人戦を進行中"
@@ -6851,6 +7028,9 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_StageInitialStateTitle_CN = {
     Text = "デバフ効果"
+  },
+  LanguageConfig_StageMadnessDifficultTipsContent_CN = {
+    Text = "これからの道は危険に満ちており、人間には対応が難しいものが隠されています\n十分な準備を整え、すべての決定を慎重に行ってください\n暗闇と未知に挑む勇気を持つ人々に敬意を表します\n銀の鍵が道を照らさんことを"
   },
   LanguageConfig_StageOpenCountdownText_CN = {
     Text = "{s1}後に解放"
@@ -7042,7 +7222,7 @@ local Text_LanguageConfig = readonly({
     Text = "強化方法"
   },
   LanguageConfig_StrongerWay_CN = {
-    Text = "・調査1-7・通常クリアで解放：「融蝕の廃墟」覚醒体育成素材\n\n・調査3-10・通常クリアで解放：「超越存在」覚醒体スキル強化素材\n\n・調査レベル15で解放：「第二運命の札」第二運命の札の装備\n\n・守秘者調査レベル35で解放：「禁忌編纂」密約"
+    Text = "・調査1-2・通常クリアで解放：「融蝕の廃墟」覚醒体育成素材\n\n・調査3-10・通常クリアで解放：「超越存在」覚醒体スキル強化素材\n\n・調査レベル15で解放：「第二運命の札」第二運命の札の装備\n\n・守秘者調査レベル35で解放：「禁忌編纂」密約"
   },
   LanguageConfig_SubPlotAvgPreviewItemName_CN = {
     Text = "前回の出来事の振り返り{s1}"
@@ -7316,6 +7496,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_TDJZMainDia1_CN = {
     Text = "永遠の夜が来る、光は償われる"
   },
+  LanguageConfig_TagRemaining_CN = {Text = "残り"},
   LanguageConfig_TalentActivationConditionPrompt_CN = {
     Text = "起動条件を満たす必要がある"
   },
@@ -7642,7 +7823,7 @@ local Text_LanguageConfig = readonly({
     Text = "「{s1}」を完了すると解放"
   },
   LanguageConfig_TextFightBoss_CN = {
-    Text = "辰星レクイエム"
+    Text = "原初共闘"
   },
   LanguageConfig_TextUnlockEvent_CN = {
     Text = "「{s1}」を完了すると解放"
@@ -7805,7 +7986,7 @@ local Text_LanguageConfig = readonly({
     Text = "装備済み"
   },
   LanguageConfig_TrinketFilterMainAttrTitle_CN = {
-    Text = "メイン能力：(メイン能力は位置に影響される)"
+    Text = "メイン能力"
   },
   LanguageConfig_TrinketFilterPartTitle_CN = {Text = "個所"},
   LanguageConfig_TrinketFilterSubAttrTitle_CN = {
@@ -8245,7 +8426,7 @@ local Text_LanguageConfig = readonly({
     Text = "調査レベル{s1}解放"
   },
   LanguageConfig_WeeklyRecordDesc_CN = {
-    Text = "「対人戦」と「幻夢の深奥」の合計勝利数"
+    Text = "「対人戦」と「幻夢の深奥」の合計勝利数{s1}戦"
   },
   LanguageConfig_WeeklyRecord_CN = {
     Text = "今週の試練"
@@ -8285,7 +8466,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_WorldstageShopRelicStrengthTitle_CN = {Text = "祭り"},
   LanguageConfig_WorldstageShopRelicStrength_CN = {
-    Text = "黒章を消費して低級遺物をゴールドに強化、強化するたびに黒章の消費が増加。"
+    Text = "ブラックスタンプを消費して低級遺物をゴールドに強化します。強化するたびに消費するブラックスタンプが増加します。"
   },
   LanguageConfig_XLMainDia1_CN = {
     Text = "ふん、お前らごときに"
@@ -8327,10 +8508,10 @@ local Text_LanguageConfig = readonly({
     Text = "違反行為を検出しました、【カスタマーサポート】に連絡してください。"
   },
   LanguageConfig_risk_error_msg_maliciousEnv_CN = {
-    Text = "デバイスまたはネットワーク環境に異常があります。しばらくしてから再試行してください。"
+    Text = "端末またはネットワーク環境に異常があります。しばらくしてからもう一度お試しください。"
   },
   LanguageConfig_risk_error_msg_requestLimit_CN = {
-    Text = "システム処理中のため、後でもう一度お試してください。"
+    Text = "システムが混雑しています。しばらくしてからもう一度お試しください。"
   },
   LanguageConfig_setUp_CN = {Text = "設定"},
   LanguageConfig_statistic_battle_filter_all_CN = {

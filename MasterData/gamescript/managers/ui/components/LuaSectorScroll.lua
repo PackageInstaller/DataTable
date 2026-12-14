@@ -46,8 +46,7 @@ function LuaSectorScroll:InitSector(bendAngle, onCenterCellChangeCb)
       local cell = tableCellAtIndex(tabView, 1)
       return cell
     end
-    do return tableCellAtIndex, tabView end
-    return tableCellAtIndex, tabView, idx - 1
+    return tableCellAtIndex(tabView, idx - 1)
   end
   
   function self.tabView.tableCellSizeForIndex(tabView, idx)
@@ -55,8 +54,7 @@ function LuaSectorScroll:InitSector(bendAngle, onCenterCellChangeCb)
       cellSize.y = offsetY
       return cellSize
     end
-    do return tableCellSizeForIndex, tabView end
-    return tableCellSizeForIndex, tabView, idx - 1
+    return tableCellSizeForIndex(tabView, idx - 1)
   end
 end
 

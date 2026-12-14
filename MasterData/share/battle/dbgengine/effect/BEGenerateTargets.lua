@@ -129,8 +129,7 @@ function BEGenerateTargets:OnSelectTargets(msgData)
     player:OnSelectKeeperSkills(sourceId, selectIds)
   end
   self.cmdServer:SetUpperTargets(targets)
-  do return self.AfterEffect end
-  return self.AfterEffect, self, targets, self.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1), player.OnSelectKeeperSkills, player, sourceId, selectIds, selectIds, target.data.tid
+  return self:AfterEffect()
 end
 
 return BEGenerateTargets

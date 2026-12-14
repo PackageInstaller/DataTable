@@ -30,8 +30,7 @@ function SettingDropGroupView:_GetConfirmFunc(setUpUid)
   if not setUpUid then
     return nil
   end
-  do return SettingManager.Instance.GetConfirmFunc, SettingManager.Instance end
-  return SettingManager.Instance.GetConfirmFunc, SettingManager.Instance, setUpUid
+  return SettingManager.Instance:GetConfirmFunc(setUpUid)
 end
 
 function SettingDropGroupView:OnBuildView()
@@ -106,8 +105,7 @@ function SettingDropGroupView:_BuildDropListView()
   self._dropTableView = self:CreateTableview(self.ui.ScrollView_Drop, function()
     return #(self._data.dropList or {})
   end, function(view, idx)
-    do return self._OnDropCellAtIndex, self, view end
-    return self._OnDropCellAtIndex, self, view, idx
+    return self:_OnDropCellAtIndex(view, idx)
   end, function()
     return width, height
   end)
@@ -117,8 +115,7 @@ end
 function SettingDropGroupView:_GetShowVal(setVal)
   if self._data.setupTab == CommonDefine.SettingTab.Language then
     assert(DT.CommonID[setVal], string.format("新增语言 %s 未在CommonID中定义", setVal))
-    do return SettingManager.Instance.GetLangNameByLangCode, SettingManager.Instance end
-    return SettingManager.Instance.GetLangNameByLangCode, SettingManager.Instance, setVal, string.format("新增语言 %s 未在CommonID中定义", setVal)
+    return SettingManager.Instance:GetLangNameByLangCode(setVal)
   elseif DT.CommonID[setVal] then
     return DT.CommonID[setVal].Desc
   end
@@ -191,8 +188,7 @@ end
 
 function SettingDropGroupView:_GetLocalPosition(gameObj)
   local localPos = CS.Framework.UIUtilTool.ConvertUIWorldPosToLocalPos(gameObj.transform.position, CS.UnityEngine.GameObject.Find("UIRoot"):GetComponent(typeof(RectTransform)), CameraManager:GetUICamera())
-  do return Vector2, localPos.x end
-  return Vector2, localPos.x, localPos.y, CameraManager:GetUICamera()
+  return Vector2(localPos.x, localPos.y)
 end
 
 function SettingDropGroupView:SetRendered(isRendering)

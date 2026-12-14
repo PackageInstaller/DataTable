@@ -10,8 +10,7 @@ end
 function AwakerStoryDetailComp:OnBind(binder)
   binder:LoadAllLangFont(self.ui.Text_Story)
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text, self.storyModel:GetCurStoryTitle() end
-    return LT.Text, self.storyModel:GetCurStoryTitle()
+    return LT.Text(self.storyModel:GetCurStoryTitle())
   end)
   binder:BindToRaw(function(_, storyContent, _)
     binder:SetText(self.ui.Text_Story, storyContent)
@@ -19,8 +18,7 @@ function AwakerStoryDetailComp:OnBind(binder)
       StrUtils.SetPreferredHeight(self.ui.Text_Story)
     end)
   end, function()
-    do return LT.Text, self.storyModel:GetCurStoryContent() end
-    return LT.Text, self.storyModel:GetCurStoryContent()
+    return LT.Text(self.storyModel:GetCurStoryContent())
   end)
   binder:BindToRaw(function(_, nVal, _)
     self.storyModel:UpdateStoryLockList()
@@ -28,8 +26,7 @@ function AwakerStoryDetailComp:OnBind(binder)
     return self.storyModel.curSelectVoiceId or self.awakerModel.selectAwakerId
   end)
   binder:BindToCircularListView(self.ui.ScrollView_Item_Story_Lock, function()
-    do return self.storyModel.GetStoryLockList end
-    return self.storyModel.GetStoryLockList, self.storyModel
+    return self.storyModel:GetStoryLockList()
   end, function(itemBinder, item, index)
     local list = self.storyModel:GetStoryLockList()
     local data = list[index]

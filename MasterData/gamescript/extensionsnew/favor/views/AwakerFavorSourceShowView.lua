@@ -127,7 +127,7 @@ function AwakerFavorSourceShowView:_InitHomology(itemUi, awakerTid)
     end
   end
   if itemUi.Image_AwakerFavor_Max then
-    local showFavor = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, awakerData)
+    local showFavor = FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, awakerData, false)
     itemUi.Image_AwakerFavor_Max:SetActive(showFavor)
   end
 end
@@ -164,8 +164,7 @@ function AwakerFavorSourceShowView:_FormatValueText(val)
   if val > 0 then
     return "+" .. val
   elseif val < 0 then
-    do return tostring end
-    return tostring, val
+    return tostring(val)
   else
     return "+0"
   end

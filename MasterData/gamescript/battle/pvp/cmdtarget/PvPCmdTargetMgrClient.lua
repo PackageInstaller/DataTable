@@ -178,8 +178,7 @@ function PvPCmdTargetMgrClient:_GetLockedEnemyUid(castRoleUid)
   if not castRoleUid or not bg.battleDataCenter then
     return nil
   end
-  do return bg.battleDataCenter.GetLockedEnemyUid, bg.battleDataCenter end
-  return bg.battleDataCenter.GetLockedEnemyUid, bg.battleDataCenter, castRoleUid
+  return bg.battleDataCenter:GetLockedEnemyUid(castRoleUid)
 end
 
 function PvPCmdTargetMgrClient:SelectCmdCaster(_, castRoleUid)
@@ -369,11 +368,7 @@ function PvPCmdTargetMgrClient:_EvalSelectTargetExpr(cmdTargetStr, castRoleUid, 
     if not role then
       return nil
     end
-    do return setmetatable, {
-      uid = role.uid,
-      _role = role
-    } end
-    return setmetatable, {
+    return setmetatable({
       uid = role.uid,
       _role = role
     }, {
@@ -387,16 +382,7 @@ function PvPCmdTargetMgrClient:_EvalSelectTargetExpr(cmdTargetStr, castRoleUid, 
         end
         return nil
       end
-    }, function(_, key)
-      if "MonsterPos" == key then
-        return role.battleFieldPos or 0
-      elseif "uid" == key then
-        return role.uid
-      elseif "camp" == key then
-        return role.camp
-      end
-      return nil
-    end
+    })
   end
   
   local function _MakeRoleProxyList(roleList)
@@ -436,8 +422,7 @@ function PvPCmdTargetMgrClient:_EvalSelectTargetExpr(cmdTargetStr, castRoleUid, 
     local a = self_:_NormalizeToList(list1)
     local b = self_:_NormalizeToList(list2)
     opType = tonumber(opType) or 1
-    do return self_._SetOps, self_, a, b end
-    return self_._SetOps, self_, a, b, opType
+    return self_:_SetOps(a, b, opType)
   end
   
   function env.SelectTarget(candidates, ignoreList)
@@ -576,11 +561,9 @@ function PvPCmdTargetMgrClient:_GetRoleByPos(pos, camp, aliveTag, posTag)
     end
   end
   if "Forward" == posTag then
-    do return self._GetRoleByPos, self, pos - 1, camp, aliveTag end
-    return self._GetRoleByPos, self, pos - 1, camp, aliveTag, posTag, true, role:CheckIsRealDead(), true, role
+    return self:_GetRoleByPos(pos - 1, camp, aliveTag, posTag)
   elseif "Backward" == posTag then
-    do return self._GetRoleByPos, self, pos + 1, camp, aliveTag end
-    return self._GetRoleByPos, self, pos + 1, camp, aliveTag, posTag, true, role:CheckIsRealDead(), true, role
+    return self:_GetRoleByPos(pos + 1, camp, aliveTag, posTag)
   end
   return nil
 end

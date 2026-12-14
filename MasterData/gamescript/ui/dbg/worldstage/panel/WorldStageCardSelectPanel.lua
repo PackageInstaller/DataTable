@@ -29,11 +29,9 @@ function WorldStageCardSelectPanel:OnBind(binder)
   binder:BindResponse(self, "World", "OnSyncCard", System.fn(self, self.OnSyncCard))
   binder:BindToText(self.ui.Text_Title, function()
     if self.extraProperties.desc then
-      do return LT.Text end
-      return LT.Text, self.extraProperties.desc, nil, nil
+      return LT.Text(self.extraProperties.desc)
     else
-      do return string.format, LT.Text("Battle_ChooseCardToHand"), tostring(self.selectNum) end
-      return string.format, LT.Text("Battle_ChooseCardToHand"), tostring(self.selectNum)
+      return string.format(LT.Text("Battle_ChooseCardToHand"), tostring(self.selectNum))
     end
   end)
   self.ui.Text_Remove:SetActive(false)
@@ -90,8 +88,7 @@ function WorldStageCardSelectPanel:OnBind(binder)
   end, function()
     return self.btnState.value
   end, function()
-    do return LT.Text end
-    return LT.Text, "Common_Button_Confirm"
+    return LT.Text("Common_Button_Confirm")
   end, nil, nil, nil)
   self:EnableConfirmButton(false)
   binder:BindEvent(EventMgr.Instance.SelectedCard, function(selected, uid)

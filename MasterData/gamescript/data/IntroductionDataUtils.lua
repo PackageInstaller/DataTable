@@ -116,4 +116,100 @@ function IntroductionDataUtils.ShowPV(callback)
   UIManager.Instance:Reopen(Urls.CommonVideoPanel, url, OnVideoEnd)
 end
 
+local REPLAY_COVER_URLS
+
+local function _MarkCloseWithoutAnim(url)
+  local panel = UIManager.Instance:GetWindow(url)
+  if panel then
+    panel.closeWithoutAnim = true
+  end
+end
+
+function IntroductionDataUtils._CloseReplayCoverPanels()
+  if not REPLAY_COVER_URLS then
+    REPLAY_COVER_URLS = {
+      Urls.CopyStageDetailView,
+      Urls.CopyMainChapterView,
+      Urls.CopyStoryGuideView,
+      Urls.CopyMainView,
+      Urls.GuideNoteMainView,
+      Urls.MainPanel
+    }
+  end
+  for _, url in ipairs(REPLAY_COVER_URLS) do
+    _MarkCloseWithoutAnim(url)
+  end
+  for _, url in ipairs({
+    Urls.CopyStageDetailView,
+    Urls.CopyMainView,
+    Urls.GuideNoteMainView,
+    Urls.MainPanel
+  }) do
+    if UIManager.Instance:GetWindow(url) then
+      UIManager.Instance:CloseByUrl(url)
+    end
+  end
+end
+
+function IntroductionDataUtils._PlayReplayPlots(plots, finishCb)
+  local tid = table.remove(plots, 1)
+  local stepName = table.remove(plots, 1)
+  if "AvgDialog" == stepName then
+    AvgStoryManager.Instance:StartStoryById(tid, nil, nil, function()
+      IntroductionDataUtils._PlayReplayPlots(plots, finishCb)
+    end)
+    return
+  end
+  if "GetAwaker" == stepName then
+    local animData = {
+      summonNum = 1,
+      skipBeginAnim = true,
+      isSpecialAwakerTid = true,
+      forbidShare = true
+    }
+    local summonItemData = {awakerItemTid = tid}
+    SummonDataUtils.ShowGainItems(summonItemData)
+    UIManager.Instance:Reopen(Urls.SummonNewItemPanel, nil, nil, nil, animData, function()
+      IntroductionDataUtils._PlayReplayPlots(plots, finishCb)
+    end)
+    return
+  end
+  if tid then
+    IntroductionDataUtils._PlayReplayPlots(plots, finishCb)
+    return
+  end
+  if finishCb then
+    finishCb()
+  end
+end
+
+function IntroductionDataUtils.ReplayPrologue(stageGroupId)
+  for _, guideId in ipairs(DT.GetOriginalConstant("PrologueResetGuideConfig", {})) do
+    GuideManager.Instance:ResetTrigeredGuideId(guideId)
+  end
+  AvgStoryManager.Instance:ClearSkipPlot()
+  IntroductionDataUtils._CloseReplayCoverPanels()
+  GyroscopeManager.Instance:HideBg()
+  GyroscopeManager.Instance:DisableGyroscope()
+  UIAudioManager.Instance:SetMainSceneMusicState(false)
+  AudioManager.Instance:PostSoundEvent("Stop_Mus")
+  AvgStoryManager.Instance:SetSuppressExitAudio(true)
+  local plots = table.clone(DT.GetOriginalConstant("PrologueBeginPlot"))
+  IntroductionDataUtils._PlayReplayPlots(plots, function()
+    AvgStoryManager.Instance:SetSuppressExitAudio(false)
+    local entered = false
+    for stageId, stageCfg in pairs(DT.Stage) do
+      if stageCfg.BelongGroup == stageGroupId then
+        entered = true
+        StageExitPanelManager.Instance:PushWhenMainCopyExit(stageId)
+        WorldStageManager.Instance:CheckOpen(stageId)
+        break
+      end
+    end
+    if not entered then
+      UIAudioManager.Instance:SetMainSceneMusicState(true)
+    end
+  end)
+end
+
 return IntroductionDataUtils

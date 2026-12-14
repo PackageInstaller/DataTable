@@ -140,8 +140,7 @@ function M.adsInit()
       end
       
       function ADV_API.getAdStatus(chn, params)
-        do return UNI.sync_call, chn, ADS_STATUS, params end
-        return UNI.sync_call, chn, ADS_STATUS, params, nil
+        return UNI.sync_call(chn, ADS_STATUS, params, nil)
       end
     elseif "ios" == os_config then
       function ADV_API.loadAd(chn, params, cb)
@@ -149,8 +148,7 @@ function M.adsInit()
       end
       
       function ADV_API.getAdStatus(chn, params)
-        do return UNI.sync_call, chn, ADS_STATUS, params end
-        return UNI.sync_call, chn, ADS_STATUS, params, nil
+        return UNI.sync_call(chn, ADS_STATUS, params, nil)
       end
     end
   end

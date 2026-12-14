@@ -31,8 +31,7 @@ function OrganizationItem:InitShow()
     if not self.unLock then
       return false
     end
-    do return RedPointDataUtils.IsShowCollectionItem end
-    return RedPointDataUtils.IsShowCollectionItem, self.collectId
+    return RedPointDataUtils.IsShowCollectionItem(self.collectId)
   end)
 end
 

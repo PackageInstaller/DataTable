@@ -258,6 +258,10 @@ local Text_PanelText = readonly({
   PanelText_UI_Alchemy_Popup_Suit_Item1_Text_C_Not_Content = {Text = "Tidak ada"},
   PanelText_UI_Announcement_Item_Title_Text_New_Info_Content = {Text = "Baru"},
   PanelText_UI_Awaker_Button_Addition_Text_C_Tips_Content = {Text = "Efek Bonus"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {Text = "Pilih"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Using_Content = {
+    Text = "Sedang digunakan"
+  },
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {Text = "Atribut"},
   PanelText_UI_Awaker_Item_Info_Text_C_Attributes_Title_Content = {Text = "Atribut"},
   PanelText_UI_Awaker_Item_Info_Text_C_Configuration_Content = {
@@ -410,6 +414,9 @@ local Text_PanelText = readonly({
     Text = "Telah terpicu"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {Text = "Atribut"},
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "Tampilan Kartu"
+  },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
     Text = "Batas level maksimum telah tercapai"
   },
@@ -505,6 +512,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {
     Text = "Peningkatan"
   },
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "Atribut yang Direkomendasikan"
+  },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "Detail Perjanjian"
   },
@@ -522,6 +532,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Select_Content = {
     Text = "Kehidupan Sehari-hari"
+  },
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "Unduh Audio"
   },
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Normal_Content = {Text = "Traphase"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Select_Content = {Text = "Traphase"},
@@ -641,7 +654,7 @@ local Text_PanelText = readonly({
     Text = "Penyatuan Perjanjian"
   },
   PanelText_UI_Awaker_Panel_Trinket_BindDetail_Text_C_UnBindAll_Content = {
-    Text = "析离 Sekaligus"
+    Text = "Pelepasan Sekaligus"
   },
   PanelText_UI_Awaker_Panel_Weapon_Main_Text_C_Contrast_Content = {
     Text = "Perbandingan"
@@ -692,13 +705,16 @@ Mendidik Pembangun
     Text = "Coba lihat tempat lainnya."
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "Covenant yang sudah dipakai oleh Awakener lain atau ada dalam Susunan tim/Skema/Bantuan Tempur akan otomatis dilepas"
+    Text = "Covenant yang sedang dipakai dalam Susunan tim, skema Covenant, atau Bantuan Tempur akan otomatis dilepas setelah Kombinasi."
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "Konfirmasi Kombinasi Covenant berikut?"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "Konfirmasi Penggabungan"
+  },
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "Tampilan Kartu"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {Text = "Diperlukan"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Cancel_Name_Content = {Text = "Batal"},
@@ -953,13 +969,13 @@ Mendidik Pembangun
   },
   PanelText_UI_Awaker_Popup_UnBindTrinket_Text_C_Cancel_Content = {Text = "Batal"},
   PanelText_UI_Awaker_Popup_UnBindTrinket_Text_C_Confirm_Content = {
-    Text = "析离 Covenant"
+    Text = "Pelepasan Covenant"
   },
   PanelText_UI_Awaker_Popup_UnBindTrinket_Text_C_NeedTrinket_Content = {
     Text = "Covenant Dibutuhkan"
   },
   PanelText_UI_Awaker_Popup_UnBindTrinket_Text_C_Title_Content = {
-    Text = "析离 Covenant"
+    Text = "Pelepasan Covenant"
   },
   PanelText_UI_Awaker_Popup_Whole_Body_Text_C_Reveal_Content = {
     Text = "Menyembunyikan"
@@ -1294,6 +1310,22 @@ Mendidik Pembangun
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Screening_Content = {
     Text = "Jangan ingatkan saya lagi hari ini"
   },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {Text = "Keras"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content = {Text = "Umum"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {
+    Text = "Klaim Sekali Sentuh"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "Pencapaian Tantangan"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {Text = "Keras"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content = {Text = "Umum"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {
+    Text = "Klaim Sekali Sentuh"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "Hadiah Akumulatif"
+  },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Bright_Content = {Text = "Orison"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Content = {Text = "Orison"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Begone_Content = {
@@ -1351,7 +1383,9 @@ Mendidik Pembangun
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
     Text = "Pratinjau Hadiah"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {Text = "Keras"},
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {Text = "Rekor"},
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content = {Text = "Umum"},
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {
     Text = "Klaim Sekali Sentuh"
   },
@@ -1364,7 +1398,7 @@ Mendidik Pembangun
     Text = "Mimpi Buruk"
   },
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Remember_Content = {Text = "Kenangan"},
-  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "Mudah"},
+  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "Umum"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {
     Text = "Belum tercapai"
   },
@@ -1384,7 +1418,12 @@ Mendidik Pembangun
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Expect_Content = {
     Text = "Mohon ditunggu dengan sabar"
   },
-  PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {Text = "Lengkap"},
+  PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
+    Text = "Progres Normal"
+  },
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {
+    Text = "Progres Keras"
+  },
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Chaoter_Content = {
     Text = "Lanskap Mimpi"
   },
@@ -1734,6 +1773,14 @@ Mendidik Pembangun
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "Konfirmasi Penggunaan Item"
   },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Cancel_Content = {Text = "Keluar"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {Text = "Konfirmasi"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "Unduhan sumber daya"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "Unduhan sumber daya"
+  },
   PanelText_UI_Common_Popup_Tip_01_Text_C_Screening_Content = {
     Text = "Tidak menampilkan lagi hari ini"
   },
@@ -1779,8 +1826,17 @@ Mendidik Pembangun
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
     Text = "Geser ke atas dan bawah untuk melihat lebih banyak hadiah."
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "Deskripsi Kemampuan"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {
+    Text = "Pergi untuk Bangun"
+  },
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {
     Text = "Menuju Penilaian"
+  },
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "Tautkan akun"
   },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "Terima kasih khusus"
@@ -1798,7 +1854,9 @@ Mendidik Pembangun
     Text = "Sangat berterima kasih"
   },
   PanelText_UI_Community_ThanksLetter_Text_Prefix_Content = {
-    Text = "Anda dengan kepekaan bahasa yang tajam dan cinta terhadap permainan, mengubah teks terjemahan yang kaku menjadi bahasa yang hidup. Justru semangat tanpa pamrih inilah yang memungkinkan Penjaga di seluruh dunia menikmati pengalaman asli dari 《Morimens》. \n Universitas Mythag dengan tulus mengucapkan terima kasih kepada para Penjaga berikut atas kontribusi luar biasa mereka:"
+    Text = [[
+Anda dengan kepekaan bahasa yang tajam dan cinta terhadap permainan, mengubah teks terjemahan yang kaku menjadi bahasa yang hidup. Justru semangat tanpa pamrih inilah yang memungkinkan Penjaga di seluruh dunia menikmati pengalaman asli dari "Morimens". 
+ Universitas Mythag dengan tulus mengucapkan terima kasih kepada para Penjaga berikut atas kontribusi luar biasa mereka:]]
   },
   PanelText_UI_Community_ThanksLetter_Text_Suffix_Content = {
     Text = "Semoga Kunci Perak membimbing kita."
@@ -2174,6 +2232,12 @@ Mendidik Pembangun
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "Imbalan Tugas"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {
+    Text = "Peringkat Mengikuti"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {
+    Text = "Peringkat Mengikuti"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Info_Content = {
     Text = "Informasi Penjaga"
   },
@@ -2186,6 +2250,12 @@ Mendidik Pembangun
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Rank_Content = {Text = "Peringkat"},
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {
     Text = "Rekaman ulang"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "Peringkat Musim"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "Peringkat Musim"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {
     Text = "Nilai Latihan"
@@ -2232,6 +2302,12 @@ Mendidik Pembangun
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {
     Text = "Rentang peringkat"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {
+    Text = "Peringkat Mengikuti"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {
+    Text = "Peringkat Mengikuti"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "Hadiah Saat Ini"
@@ -2305,6 +2381,12 @@ Mendidik Pembangun
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {
     Text = "Rentang peringkat"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {
+    Text = "Peringkat Mengikuti"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {
+    Text = "Peringkat Mengikuti"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
     Text = "Gelar Investigasi"
@@ -2406,6 +2488,12 @@ Mendidik Pembangun
   },
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "Jumlah bintang di level ini telah mencapai"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "Peringkat bintang untuk level ini mencapai"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {
+    Text = "Belum tercapai"
   },
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {
     Text = "Belum tercapai"
@@ -2591,7 +2679,7 @@ Mendidik Pembangun
     Text = "Bantuan N kecil"
   },
   PanelText_UI_Dungeous_Panel_RailWay_Text_C_Title_Content = {
-    Text = "Kereta Kegembiraan Berkecepatan Tinggi"
+    Text = "Kereta Khusus Kesenangan yang Melaju Kencang"
   },
   PanelText_UI_Dungeous_Panel_Realms_New_Text_C_Award2_Content = {
     Text = "Hukum Domain"
@@ -3677,6 +3765,38 @@ Malam ini, tenggorokan ibu akan merangkul kita.]]
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "Deskripsi Acara"
   },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = [[
+Konon, hanya orang yang paling murni yang dapat menemukan cawan emas legendaris itu.
+Maka sang penyihir menyembunyikan dirinya dalam kegelapan malam, berbisik dari balik bayang-bayang.
+Terjanglah kawanan domba dan bertarunglah, tusuklah mata raksasa kincir angin. Pergilah, pergilah.
+Ini adalah perjalanan dengan akhir yang tak menentu, berawal dari segala keputusasaan dan kesia-siaan. Darah, api, dan ratapan merambat dari belakang, membentang hingga ke kejauhan.]]
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {Text = "Resonansi"},
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "Perjalanan Pencarian Cawan Suci"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "Mode permainan dibuka secara terbatas waktu"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "Perjalanan Pencarian Cawan Suci"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "Akses gratis terbatas"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "Yang berkelana"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "Hadiah Prestasi"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "Ransel Pedagang Keliling"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "Kala Kejayaan Memudar"
+  },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = [[
 Dentuman bergema, terdengar dari ujung tongkatnya yang meliuk. 
@@ -4294,13 +4414,13 @@ Antara rasionalitas dan keruntuhan, gulungan yang aneh perlahan terungkap.
   },
   PanelText_UI_Events_Panel_Pickman_StageGroup_Text_C_Resonance_Content = {Text = "Resonansi"},
   PanelText_UI_Events_Panel_Pickman_StageGroup_Text_C_Title_Content = {
-    Text = "Teks sementara"
+    Text = "Gulungan Dunia Lain"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_ChallengeTip_Content = {
     Text = "Mode permainan dibuka secara terbatas waktu"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_Challenge_Content = {
-    Text = "Teks sementara"
+    Text = "Gulungan Dunia Lain"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_RecordTip_Content = {
     Text = "Akses gratis terbatas"
@@ -4318,7 +4438,7 @@ Antara rasionalitas dan keruntuhan, gulungan yang aneh perlahan terungkap.
     Text = "Studio Pikman"
   },
   PanelText_UI_Events_Panel_Pickman_Text_C_Topic_Content = {
-    Text = "Teks sementara"
+    Text = "Sisi Gelap Kanvas"
   },
   PanelText_UI_Events_Panel_Pollux_StageGroup_Text_C_Introduction_Content = {
     Text = [[
@@ -4433,7 +4553,7 @@ Kebencian dan cinta, kasih sayang dan luka, yang pernah dimiliki dan yang terlew
     Text = "Jejak Kereta Khusus"
   },
   PanelText_UI_Events_Panel_RailWay_Text_C_Topic_Content = {
-    Text = "Kereta Kegembiraan Berkecepatan Tinggi"
+    Text = "Kereta Khusus Kesenangan yang Melaju Kencang"
   },
   PanelText_UI_Events_Panel_Reward_Text_C_OneKey_Content = {
     Text = "Klaim Sekali Sentuh"
@@ -4749,7 +4869,10 @@ Di bawah sinar matahari yang hangat, segalanya terasa begitu nyaman dan bahagia.
     Text = "Progres Pembersihan"
   },
   PanelText_UI_Events_Panel_Tawil_StageGroup_Text_C_Introduction_Content = {
-    Text = "Menyeberangi Gerbang Kekosongan Ekstrem, mencapai ranah kebijaksanaan tanpa batas. \nMenghadapi hal-hal yang menghina, memahami apa itu \"diri sendiri\". \nIni adalah 《Ujian Akhir》 yang diberikan-Nya kepadamu."
+    Text = [[
+Menyeberangi Gerbang Kekosongan Ekstrem, mencapai ranah kebijaksanaan tanpa batas. 
+Menghadapi hal-hal yang menghina, memahami apa itu "diri sendiri". 
+Ini adalah "Ujian Akhir" yang diberikan-Nya kepadamu.]]
   },
   PanelText_UI_Events_Panel_Tawil_StageGroup_Text_C_Resonance_Content = {Text = "Resonansi"},
   PanelText_UI_Events_Panel_Tawil_StageGroup_Text_C_Title_Content = {Text = "Test Akhir"},
@@ -4933,6 +5056,36 @@ Namun, sandiwara ini kadang meninggalkan jejak, di mata atau hati Sang Raja Dewa
   },
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "Penyembuhan Multi·Replika"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = [[
+Silakan duduk, teman-teman terkasih, Bulan Darah memanggil.
+Memanggil pembantaian yang hening, kehancuran tanpa suara.]]
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {Text = "Resonansi"},
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {
+    Text = "Malam Misteri Pembunuhan"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "Mode permainan dibuka secara terbatas waktu"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {
+    Text = "Malam Misteri Pembunuhan"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "Akses gratis terbatas"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "Yang berkelana"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "Hadiah Prestasi"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {
+    Text = "Kuali Ramuan"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "Kemudian, Tiada Yang Tersisa"
   },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = [[
@@ -5127,6 +5280,7 @@ Berdirilah di sisi satu sama lain yang tak terlihat, lalu kalahkan-Nya.]]
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
     Text = "Penjelasan Pembangun"
   },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {Text = "Sisa"},
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "Material sudah terpenuhi"
   },
@@ -5145,14 +5299,53 @@ Berdirilah di sisi satu sama lain yang tak terlihat, lalu kalahkan-Nya.]]
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Choose_Content = {
     Text = "Ketuk untuk memilih Awakener"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content = {
+    Text = "Material umum"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {Text = "Rincian"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "Tidak dapat diganti"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {Text = "Talent"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "Material sudah terpenuhi"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "Material Tingkat"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {Text = "Tingkat"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content = {
+    Text = "Material peningkatan"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_More_Content = {
     Text = "Peningkatan Lainnya"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "Belum ada rekomendasi"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
     Text = "Pilih seorang Awakener"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "Ganti ke Awakener lain untuk melihatnya"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "Ganti ke Awakener lain untuk melihatnya"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "Susunan tim yang direkomendasikan"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "Mystic yang Direkomendasikan"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {
+    Text = "Roda takdir yang direkomendasikan"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {
+    Text = "Ikhtisar pengembangan"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content = {
+    Text = "Bahan Keterampilan"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Skill_Content = {
     Text = "Keterampilan"
@@ -5160,6 +5353,15 @@ Berdirilah di sisi satu sama lain yang tak terlihat, lalu kalahkan-Nya.]]
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Talent_Content = {Text = "Talent"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Time_Content = {
     Text = "Coba lihat tempat lainnya."
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "Penyatuan Perjanjian"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "Mystic yang Direkomendasikan"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {
+    Text = "Roda takdir yang direkomendasikan"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {Text = "Pergi ke"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_DailyChallenge_Content = {Text = "Pergi ke"},
@@ -5198,12 +5400,33 @@ Berdirilah di sisi satu sama lain yang tak terlihat, lalu kalahkan-Nya.]]
     Text = "Phase Duel - Mode Pra-Susun"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RailyWay_Content = {
-    Text = "Kereta Kegembiraan Berkecepatan Tinggi"
+    Text = "Kereta Khusus Kesenangan yang Melaju Kencang"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
     Text = "Phase Duel - Mode Rotasi"
   },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content = {Text = "Semua"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {
+    Text = "Waktu terbatas"
+  },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {Text = "Tetap"},
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "Latihan Harian"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {
+    Text = "Klaim Sekali Sentuh"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "Latihan Mingguan"
+  },
   PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {Text = "Pergi ke"},
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {
+    Text = "Telah selesai diarsipkan"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "Hadiah yang tersisa dari konten yang belum selesai"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {Text = "Operasi"},
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {Text = "Pergi ke"},
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_ItemsPreview_Content = {
     Text = "Pratinjau Sumber Daya Tersisa"
@@ -5581,9 +5804,15 @@ Berdirilah di sisi satu sama lain yang tak terlihat, lalu kalahkan-Nya.]]
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
     Text = "Mengubah posisi Awakened"
   },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "Keluar dari mode menonton"
+  },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_My_Content = {Text = "Siap!"},
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_Other_Content = {Text = "Siap!"},
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {Text = "Pilih"},
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "Keluar dari mode menonton"
+  },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "Silakan pilih hadiah yang diperoleh"
   },
@@ -5632,8 +5861,8 @@ Hadiah Tiga Kali Lipat]]
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
     Text = [[
-Putaran pertempuran
-Mundurkan waktu]]
+Penelusuran Balik Pertempuran
+Tanpa batas percobaan]]
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = [[
@@ -5891,6 +6120,7 @@ Bermain semua kartu]]
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {
     Text = "Jumlah Kemenangan"
   },
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {Text = "Menonton"},
   PanelText_UI_Pvp_Panel_Battle_Text_High_Content = {Text = "Menyerah"},
   PanelText_UI_Pvp_Panel_Collection_Comment_Text_C_NoTask_Content = {
     Text = "Tidak ada komentar"
@@ -5972,6 +6202,9 @@ Bermain semua kartu]]
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
     Text = "Dapat diperoleh melalui jalur tertentu"
   },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "Izinkan penonton"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {
     Text = "Hadiah untuk Kemenangan"
   },
@@ -6023,6 +6256,9 @@ Bermain semua kartu]]
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_RotationMode_Score_Content = {Text = "Poin"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {Text = "Peraturan"},
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {
+    Text = "Rekan yang ditonton"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Speed_Content = {
     Text = "Pencocokan Presisi"
   },
@@ -6121,6 +6357,36 @@ Bermain semua kartu]]
   },
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "Bonus Kemenangan Beruntun"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "Tren Keseluruhan"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {Text = "Informasi"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {
+    Text = "Tidak ada catatan untuk sementara waktu"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "Tren Pra-Grupp"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content = {Text = "Peringkat"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "Tren Pilihan Roda"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {Text = "Peraturan"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "*Menandakan bahwa sampel objek tersebut tergolong sedikit setidaknya selama satu minggu dalam 4 minggu terakhir. Data mungkin tidak stabil, harap jadikan sebagai referensi dengan bijak."
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "Tingkat Kemunculan Saat Ini"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "Tingkat Kemunculan Historis"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "Tingkat Kemenangan Saat Ini"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "Tingkat Kemenangan Historis"
   },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {
     Text = "Mencerahkan"
@@ -6230,6 +6496,15 @@ Bermain semua kartu]]
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {
     Text = "Pertempuran dimenangkan"
   },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {Text = "Menonton"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {
+    Text = "Data sementara tidak tersedia"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content = {
+    Text = "Coba lihat tempat lainnya."
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content = {Text = "Segarkan"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {Text = "Traphase"},
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "Peringkat tertinggi sepanjang sejarah:"
   },
@@ -6251,6 +6526,12 @@ Bermain semua kartu]]
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {
     Text = "Hadiah Peringkat"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {
+    Text = "Peringkat Mengikuti"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {
+    Text = "Peringkat Mengikuti"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {Text = "Hadiah"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Big_Content = {
     Text = "Informasi Penjaga"
@@ -6263,13 +6544,10 @@ Bermain semua kartu]]
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Grade_Content = {Text = "Peringkat"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content = {
-    Text = "Kemenangan satu kali di musim ini akan memberikan hadiah penyelesaian saat musim berakhir."
+    Text = "Memenangkan satu pertandingan di musim ini akan memberikan hadiah penyelesaian saat musim berakhir."
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {
     Text = "Tidak ada catatan untuk sementara waktu"
-  },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "Berpartisipasi dalam satu sesi di musim ini untuk masuk ke \"Peringkat Musim\"."
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {
     Text = "Mode Pra-Grupp"
@@ -6288,6 +6566,9 @@ Bermain semua kartu]]
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "Gelar Catur"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "Ikuti satu pertandingan musim ini untuk masuk ke \"Peringkat Musim\""
   },
   PanelText_UI_Pvp_Popup_Tips_Text_Time_Content = {
     Text = "Coba lihat tempat lainnya."
@@ -6346,6 +6627,7 @@ Bermain semua kartu]]
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "Susunan Tim Cepat"
   },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {Text = "Usir semua"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {Text = "Salin"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Done_Content = {
     Text = "Sudah mem-follow saya"
@@ -6360,6 +6642,11 @@ Bermain semua kartu]]
   PanelText_UI_Pvp_Tip_Comment_Text_C_Save_Content = {Text = "Hapus"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "Detail Komentar"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content = {Text = "Batal"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {Text = "Konfirmasi"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {
+    Text = "Pilih ronde"
   },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {
     Text = "Hadiah tambahan"
@@ -6399,7 +6686,7 @@ Bermain semua kartu]]
     Text = "Total Konsumsi"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "Dapat memilih untuk menghapus item yang tidak perlu dibeli."
+    Text = "Dapat memilih item yang ingin dibeli."
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "Konfirmasi Pembelian"
@@ -6462,7 +6749,7 @@ Pilih salah satu Pembangun Tetap!]]
     Text = "Hubungi Dukungan Pelanggan"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "*Total dapat memperoleh 300 kristal inti perak + 3000 perak"
+    Text = "*Total dapat memperoleh \"Perak\" ×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "Sudah diambil hari ini"
@@ -6526,7 +6813,7 @@ Pilih salah satu Pembangun Tetap!]]
     Text = "Pengisian ulang di sarung"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "*Total dapat memperoleh \"Perak\" × 300 +\"Perak\" × 6000"
+    Text = "*Total dapat memperoleh \"Perak\" ×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {Text = "Toko"},
   PanelText_UI_Recharge_Panel_Main_Text_C_Today_Content = {
@@ -6970,7 +7257,7 @@ Pilih salah satu Pembangun Tetap!]]
     Text = "Sementara tidak ada Pembangun yang cocok, disarankan untuk menyesuaikan \"Filter Pembangun\""
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content = {
-    Text = "Dapat menggunakan Pembangun dari Penjaga yang saling memperhatikan untuk bertarung."
+    Text = "Dapat mengerahkan Awakener Bantuan Tempur milik Penjaga yang saling mengikuti denganmu"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Title_Content = {
     Text = "Pilih Bantuan Bertarung"

@@ -65,8 +65,7 @@ local function newencoder()
     ["\r"] = "\\r",
     ["\t"] = "\\t",
     __index = function(_, c)
-      do return format, "\\u00%02X", byte(c) end
-      return format, "\\u00%02X", byte(c)
+      return format("\\u00%02X", byte(c))
     end
   }
   setmetatable(f_string_subst, f_string_subst)
@@ -165,16 +164,14 @@ local function newencoder()
       i = i + 1
       return
     end
-    do return dispatcher[type(v)] end
-    return dispatcher[type(v)], v
+    return dispatcher[type(v)](v)
   end
   
   local function encode(v_, nullv_)
     v, nullv = v_, nullv_
     i, builder, visited = 1, {}, {}
     doencode(v)
-    do return concat end
-    return concat, builder, {}
+    return concat(builder)
   end
   
   return encode

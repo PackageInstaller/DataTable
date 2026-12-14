@@ -324,10 +324,13 @@ function BattleAwakerTimelinePlayer:ResetAllAlpha()
 end
 
 function BattleAwakerTimelinePlayer:BattleHideStateUI(hideBlood, hideIntention)
+  if not bg.battleScene then
+    return
+  end
   local bBloodVisible = "false" == hideBlood and true or false
   local bIntentionVisible = "false" == hideIntention and true or false
   local curTlPlayer = self.awaker
-  local curPlayerCamp = curTlPlayer and curTlPlayer.role.camp or Camp2
+  local curPlayerCamp = curTlPlayer and curTlPlayer.role and curTlPlayer.role.camp or Camp2
   if curPlayerCamp == Camp1 then
     if not bg.battleScene then
       return

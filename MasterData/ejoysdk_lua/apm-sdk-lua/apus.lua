@@ -167,8 +167,7 @@ local function wrap_xpcall_for_lua51(t, k)
     local args = pack_fn(...)
     
     local function fn()
-      do return f, unpack_fn(args) end
-      return f, unpack_fn(args)
+      return f(unpack_fn(args))
     end
     
     local ok, result = xpcall(fn, ErrUtils.handle_err)
@@ -187,5 +186,4 @@ if is_lua51 then
 else
   mt.__index = wrap_xpcall
 end
-do return setmetatable, {} end
-return setmetatable, {}, mt
+return setmetatable({}, mt)

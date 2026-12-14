@@ -6,8 +6,7 @@ local M = {}
 M.__index = M
 
 function M.table_tostring(...)
-  do return E_UTILS.log_util.table_tostring, ... end
-  return E_UTILS.log_util.table_tostring, ...
+  return E_UTILS.log_util.table_tostring(...)
 end
 
 function M.table_size(data)
@@ -66,12 +65,7 @@ Executing function error. Args: %s. Error: %s. Traceback:
 %s]], M.table_tostring(args), err, TBUtils.get_traceback_info()))
   end)
   if nil ~= ret then
-    do return unpack_fn end
-    return unpack_fn, ret, function(err)
-      E.LOG.error(LOGGER, string.format([[
-Executing function error. Args: %s. Error: %s. Traceback:
-%s]], M.table_tostring(args), err, TBUtils.get_traceback_info()))
-    end
+    return unpack_fn(ret)
   end
   return nil
 end

@@ -7,18 +7,15 @@ local function _GetNowTime(nowTime)
 end
 
 local function _WrapColor(text, color)
-  do return string.format, "<color=%s>%s</color>", color end
-  return string.format, "<color=%s>%s</color>", color, text
+  return string.format("<color=%s>%s</color>", color, text)
 end
 
 local function _GetLeftTimeRawText(leftTime)
   local d, h, m = TimeUtils.ConvertTime(math.max(0, leftTime))
   if d >= 1 then
-    do return LT.Textf, "BattlePassLeftTimeMore", d end
-    return LT.Textf, "BattlePassLeftTimeMore", d, h
+    return LT.Textf("BattlePassLeftTimeMore", d, h)
   end
-  do return LT.Textf, "BattlePassLeftTimeLess", h end
-  return LT.Textf, "BattlePassLeftTimeLess", h, m
+  return LT.Textf("BattlePassLeftTimeLess", h, m)
 end
 
 function SeasonRotationCfgUtils.IsHaveSeasonCfg(seasonId)
@@ -61,8 +58,7 @@ function SeasonRotationCfgUtils.GetDateText(timestamp)
   local year = (serverDate.year or 0) % 100
   local month = serverDate.month or 0
   local day = serverDate.day or 0
-  do return string.format, "%02d.%02d.%02d", year, month end
-  return string.format, "%02d.%02d.%02d", year, month, day
+  return string.format("%02d.%02d.%02d", year, month, day)
 end
 
 function SeasonRotationCfgUtils.GetDateRangeText(seasonId, gameplayType)
@@ -77,8 +73,7 @@ function SeasonRotationCfgUtils.GetDateRangeText(seasonId, gameplayType)
   end
   local dateRangeText = LT.Textf("DateFormat", startDateText, endDateText)
   if not dateRangeText or "" == dateRangeText or "DateFormat" == dateRangeText then
-    do return string.format, "%s~%s", startDateText end
-    return string.format, "%s~%s", startDateText, endDateText
+    return string.format("%s~%s", startDateText, endDateText)
   end
   return dateRangeText
 end
@@ -96,8 +91,7 @@ function SeasonRotationCfgUtils.GetName(seasonId, gameplayType)
   if "" == seasonName then
     return dateText
   end
-  do return string.format, "%s %s", seasonName end
-  return string.format, "%s %s", seasonName, dateText
+  return string.format("%s %s", seasonName, dateText)
 end
 
 function SeasonRotationCfgUtils.GetEndTime(seasonId, gameplayType)
@@ -115,8 +109,7 @@ function SeasonRotationCfgUtils.GetLeftTime(seasonId, gameplayType, nowTime)
   if endTime <= 0 then
     return 0
   end
-  do return math.max, 0 end
-  return math.max, 0, endTime - _GetNowTime(nowTime), nowTime
+  return math.max(0, endTime - _GetNowTime(nowTime))
 end
 
 function SeasonRotationCfgUtils.IsNearClose(seasonId, gameplayType, nowTime)
@@ -134,22 +127,18 @@ end
 
 function SeasonRotationCfgUtils.GetLeftTimeText(seasonId, gameplayType, nowTime)
   local leftTime = SeasonRotationCfgUtils.GetLeftTime(seasonId, gameplayType, nowTime)
-  do return _GetLeftTimeRawText end
-  return _GetLeftTimeRawText, leftTime, nowTime
+  return _GetLeftTimeRawText(leftTime)
 end
 
 function SeasonRotationCfgUtils.GetLeftTimeTextColored(seasonId, gameplayType, nowTime)
   local leftTime = SeasonRotationCfgUtils.GetLeftTime(seasonId, gameplayType, nowTime)
   local rawText = SeasonRotationCfgUtils.GetLeftTimeText(seasonId, gameplayType, nowTime)
   if leftTime < DAY_SECONDS then
-    do return _WrapColor, rawText end
-    return _WrapColor, rawText, cd.TimeEndShowColor.Near
+    return _WrapColor(rawText, cd.TimeEndShowColor.Near)
   elseif leftTime <= FAR_FROM_CLOSE_SECONDS then
-    do return _WrapColor, rawText end
-    return _WrapColor, rawText, cd.TimeEndShowColor.Middle
+    return _WrapColor(rawText, cd.TimeEndShowColor.Middle)
   end
-  do return _WrapColor, rawText end
-  return _WrapColor, rawText, cd.TimeEndShowColor.Far
+  return _WrapColor(rawText, cd.TimeEndShowColor.Far)
 end
 
 function SeasonRotationCfgUtils.GetLeftTimeHourglassIcon(seasonId, gameplayType, nowTime)
@@ -192,8 +181,7 @@ function SeasonRotationCfgUtils.GetSeasonRewardList(seasonId, gameplayType)
 end
 
 function SeasonRotationCfgUtils.GetSeasonReward(seasonId, gameplayType)
-  do return SeasonRotationCfgUtils.GetSeasonRewardList, seasonId end
-  return SeasonRotationCfgUtils.GetSeasonRewardList, seasonId, gameplayType
+  return SeasonRotationCfgUtils.GetSeasonRewardList(seasonId, gameplayType)
 end
 
 function SeasonRotationCfgUtils.GetSeasonTaskDesc(seasonId, gameplayType)
@@ -201,8 +189,7 @@ function SeasonRotationCfgUtils.GetSeasonTaskDesc(seasonId, gameplayType)
   if not taskTid then
     return ""
   end
-  do return TaskDataUtils.GetTaskProgressDesc end
-  return TaskDataUtils.GetTaskProgressDesc, taskTid
+  return TaskDataUtils.GetTaskProgressDesc(taskTid)
 end
 
 function SeasonRotationCfgUtils.GetSeasonRankRewardGroupCfg(seasonGroupId, gameplayType)
@@ -260,8 +247,7 @@ function SeasonRotationCfgUtils.GetSeasonStageGroupId(seasonId, gameplayType)
   if not (cfg and cfg.ExtraParam) or not cfg.ExtraParam[1] then
     return nil
   end
-  do return tonumber end
-  return tonumber, cfg.ExtraParam[1]
+  return tonumber(cfg.ExtraParam[1])
 end
 
 function SeasonRotationCfgUtils.GetCurrentRailWaySeasonId()
@@ -288,8 +274,7 @@ function SeasonRotationCfgUtils.GetCurrentRailWayStageGroupId()
   if not currentSeasonId then
     return nil
   end
-  do return SeasonRotationCfgUtils.GetSeasonStageGroupId, currentSeasonId end
-  return SeasonRotationCfgUtils.GetSeasonStageGroupId, currentSeasonId, gameplayType
+  return SeasonRotationCfgUtils.GetSeasonStageGroupId(currentSeasonId, gameplayType)
 end
 
 function SeasonRotationCfgUtils.isSeasonTaskDoneForGameplay(gameplayType)
@@ -301,8 +286,7 @@ function SeasonRotationCfgUtils.isSeasonTaskDoneForGameplay(gameplayType)
   if not taskTid or 0 == taskTid then
     return false
   end
-  do return TaskDataUtils.IsTaskDoneByTaskId end
-  return TaskDataUtils.IsTaskDoneByTaskId, taskTid
+  return TaskDataUtils.IsTaskDoneByTaskId(taskTid)
 end
 
 return SeasonRotationCfgUtils

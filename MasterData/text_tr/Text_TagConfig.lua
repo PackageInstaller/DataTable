@@ -127,7 +127,7 @@ local Text_TagConfig = readonly({
   },
   TagConfig_90642_TagName = {Text = "Kynde"},
   TagConfig_90643_TagDesc = {
-    Text = "Onlar derin denizden geliyor."
+    Text = "Denizin derinliklerinden gelirler."
   },
   TagConfig_90643_TagName = {Text = "Aequor"},
   TagConfig_90644_TagDesc = {

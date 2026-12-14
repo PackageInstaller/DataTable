@@ -46,8 +46,7 @@ function BattleAwakerInfoDataSource:GetShowAttrIds()
 end
 
 function BattleAwakerInfoDataSource:IsAwakeSkillVisible()
-  do return self.HasAwaked end
-  return self.HasAwaked, self
+  return self:HasAwaked()
 end
 
 function BattleAwakerInfoDataSource:HasAwaked()
@@ -55,8 +54,7 @@ function BattleAwakerInfoDataSource:HasAwaked()
 end
 
 function BattleAwakerInfoDataSource:GetProperty(propertyName)
-  do return self.awakerDataModel.GetProperty, self.awakerDataModel end
-  return self.awakerDataModel.GetProperty, self.awakerDataModel, propertyName
+  return self.awakerDataModel:GetProperty(propertyName)
 end
 
 function BattleAwakerInfoDataSource:GetUltiSkillId()
@@ -71,16 +69,14 @@ function BattleAwakerInfoDataSource:GetUltiSkillDesc()
   local skillId = self.awakerDataModel.skillId
   local skillLevel = self.awakerDataModel.skillLevel
   local skillArgs = self.awakerDataModel.descArgs
-  do return SkillUtils.GetAwakerSkillDesc, self.awakerDataModel, skillId, skillLevel end
-  return SkillUtils.GetAwakerSkillDesc, self.awakerDataModel, skillId, skillLevel, skillArgs
+  return SkillUtils.GetAwakerSkillDesc(self.awakerDataModel, skillId, skillLevel, skillArgs)
 end
 
 function BattleAwakerInfoDataSource:GetSuperUltlSkillDesc()
   local skillId = self.awakerDataModel.skillId
   local skillLevel = self.awakerDataModel.skillLevel
   local skillArgs = self.awakerDataModel.descArgs
-  do return SkillUtils.GetAwakerSkillDesc, self.awakerDataModel, skillId, skillLevel, skillArgs, nil, nil end
-  return SkillUtils.GetAwakerSkillDesc, self.awakerDataModel, skillId, skillLevel, skillArgs, nil, nil, true
+  return SkillUtils.GetAwakerSkillDesc(self.awakerDataModel, skillId, skillLevel, skillArgs, nil, nil, true)
 end
 
 function BattleAwakerInfoDataSource:GetUltiSkillName()
@@ -89,8 +85,7 @@ function BattleAwakerInfoDataSource:GetUltiSkillName()
   local params = {
     awaker = self.awakerDataModel
   }
-  do return BattleSkillUtils.GetSkillName, skillConfig, 0, 0 end
-  return BattleSkillUtils.GetSkillName, skillConfig, 0, 0, params
+  return BattleSkillUtils.GetSkillName(skillConfig, 0, 0, params)
 end
 
 function BattleAwakerInfoDataSource:GetAwakeCardDesc()
@@ -100,16 +95,14 @@ function BattleAwakerInfoDataSource:GetAwakeCardDesc()
   if nil == card then
     return ""
   end
-  do return card.GetCardDescription end
-  return card.GetCardDescription, card
+  return card:GetCardDescription()
 end
 
 function BattleAwakerInfoDataSource:GetAwakerCardName()
   local awakerConfig = self:GetAwakerConfig()
   local awakerSkillId = awakerConfig.SkillList[bc.SlotOrder.Slot_Awake]
   local skillConfig = DT.Skill[awakerSkillId]
-  do return BattleSkillUtils.GetSkillName, skillConfig, 0 end
-  return BattleSkillUtils.GetSkillName, skillConfig, 0, 0
+  return BattleSkillUtils.GetSkillName(skillConfig, 0, 0)
 end
 
 function BattleAwakerInfoDataSource:GetWeapon(slotType)
@@ -121,8 +114,7 @@ function BattleAwakerInfoDataSource:GetWeapon(slotType)
     end
   end
   local awakerData = CopyAwakerDataUtils.GetBattleAwakerData(self.awakerDataModel.tid)
-  do return CopyAwakerDataUtils.GetWeapon, awakerData end
-  return CopyAwakerDataUtils.GetWeapon, awakerData, slotType, nil, nil, ItemDataUtils.ConstructWeaponItem(weapon.tid, {potencyLv = 1})
+  return CopyAwakerDataUtils.GetWeapon(awakerData, slotType)
 end
 
 function BattleAwakerInfoDataSource:GetWeaponConfig(slotType)
@@ -135,8 +127,7 @@ function BattleAwakerInfoDataSource:GetWeaponConfig(slotType)
   end
   local awakerData = CopyAwakerDataUtils.GetBattleAwakerData(self.awakerDataModel.tid)
   if awakerData then
-    do return CopyAwakerDataUtils.GetWeaponConfig, awakerData end
-    return CopyAwakerDataUtils.GetWeaponConfig, awakerData, slotType, nil, nil, bg.DT.Item[weapon.tid], weapon.tid
+    return CopyAwakerDataUtils.GetWeaponConfig(awakerData, slotType)
   else
     return nil
   end

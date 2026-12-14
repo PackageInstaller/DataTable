@@ -9,8 +9,7 @@ local function modelView(data)
   local view = {}
   
   function view:GetBackTrackEndTime()
-    do return end
-    return BackTrackDataUtils.GetEndTime
+    return BackTrackDataUtils.GetEndTime()
   end
   
   function view:GetRewardPreview(Tag)
@@ -80,12 +79,10 @@ local function modelAction(data)
     
     local defaultOrder = CommonDefine.SortOrder.Ascend
     table.sort(levelList, function(a, b)
-      do return sortFunc, a end
-      return sortFunc, a, b
+      return sortFunc(a, b)
     end)
     table.sort(blackList, function(a, b)
-      do return sortFunc, a end
-      return sortFunc, a, b
+      return sortFunc(a, b)
     end)
     data.previewReward[CommonDefine.BackTrackAwakerType.Level] = levelList
     data.previewReward[CommonDefine.BackTrackAwakerType.Potency] = potencyList
@@ -110,5 +107,4 @@ end
 local function onSetup(_, _)
 end
 
-do return Vue.model("AwakerBackTrackModel", modelState):views(modelView):actions(modelAction).setup, (Vue.model("AwakerBackTrackModel", modelState):views(modelView):actions(modelAction)) end
-return Vue.model("AwakerBackTrackModel", modelState):views(modelView):actions(modelAction).setup, Vue.model("AwakerBackTrackModel", modelState):views(modelView):actions(modelAction), onSetup
+return Vue.model("AwakerBackTrackModel", modelState):views(modelView):actions(modelAction):setup(onSetup)

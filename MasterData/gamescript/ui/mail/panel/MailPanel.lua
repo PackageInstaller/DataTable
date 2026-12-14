@@ -93,8 +93,7 @@ function MailPanel:OnBind(binder)
       end
     end
     if itemNum > 0 then
-      do return func end
-      return func, itemNum, itemNumCalc(list, itemId, itemNum), list, itemId, itemNum, mailModel:GetAttachments(key), itemNumCalc(list, itemId, itemNum), list, itemId, itemNum
+      return func(itemNum)
     else
       return false
     end
@@ -165,8 +164,7 @@ function MailPanel:OnBind(binder)
     end)
   end)
   binder:BindToText(self.ui.Text_Quantity, function()
-    do return mailModel.GetQuantityShow, mailModel, mailModel.mailList end
-    return mailModel.GetQuantityShow, mailModel, mailModel.mailList, "Mail_Number"
+    return mailModel:GetQuantityShow(mailModel.mailList, "Mail_Number")
   end)
   binder:BindToText(self.ui.Text_Introduce, function()
     if not mailModel:CheckChosenEmpty() then
@@ -251,8 +249,7 @@ function MailPanel:OnBind(binder)
     local viewSizeDelta = self.ui.Content.transform.sizeDelta
     self.ui.Content.transform.sizeDelta = CS.UnityEngine.Vector2(viewSizeDelta.x, contentHeight)
   end, function()
-    do return mailModel.ParseMailText, mailModel end
-    return mailModel.ParseMailText, mailModel, mailModel.selectMailUid
+    return mailModel:ParseMailText(mailModel.selectMailUid)
   end, true)
   binder:BindToVisible(self.ui.Select_Letter, function()
     return not mailModel:CheckChosenEmpty()
@@ -261,20 +258,17 @@ function MailPanel:OnBind(binder)
     return not mailModel:IsEmpyMailBox(mailModel.mailList)
   end)
   binder:BindToVisible(self.ui.Empty, function()
-    do return mailModel.IsEmpyMailBox, mailModel end
-    return mailModel.IsEmpyMailBox, mailModel, mailModel.mailList
+    return mailModel:IsEmpyMailBox(mailModel.mailList)
   end)
   binder:BindToVisible(self.ui.Group_Letter_Content, function()
-    do return mailModel.CheckChosenEmpty end
-    return mailModel.CheckChosenEmpty, mailModel
+    return mailModel:CheckChosenEmpty()
   end)
   binder:BindToVisible(self.ui.Btn_Receive, function()
     if not mailModel:CheckChosenEmpty() then
       return false
     end
     local uid = mailModel.selectMailUid
-    do return mailModel.CanReceiveAttachment, mailModel end
-    return mailModel.CanReceiveAttachment, mailModel, uid
+    return mailModel:CanReceiveAttachment(uid)
   end)
   binder:BindToVisible(self.ui.Btn_Litter, function()
     local selectedMailUid = mailModel.selectMailUid
@@ -288,8 +282,7 @@ function MailPanel:OnBind(binder)
         return hasMailRead
       end
     end
-    do return mailModel.CheckChosenEmpty end
-    return mailModel.CheckChosenEmpty, mailModel, mailModel, selectedMailUid
+    return mailModel:CheckChosenEmpty()
   end)
   binder:BindToCircularListView(self.ui.ScrollView_Mail, function()
     if mailModel.needSort then

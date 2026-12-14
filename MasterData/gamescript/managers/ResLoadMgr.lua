@@ -82,8 +82,7 @@ function ResLoadMgr.LoadAsset(path, target, assetType)
     local fileExName = path:sub((path:lastindexof(".") or 0) + 1)
     local targetType = fileExName
     if "bytes" == targetType or "txt" == targetType then
-      do return ResLoadMgr.LoadFileData, path end
-      return ResLoadMgr.LoadFileData, path, targetType, nil, nil, nil
+      return ResLoadMgr.LoadFileData(path, targetType)
     end
     assetType = ResLoadMgr.GetResCSType(targetType)
   end
@@ -157,22 +156,18 @@ function ResLoadMgr.LoadAssetAsync(path, target, callback, assetType)
     local fileExName = path:sub((path:lastindexof(".") or 0) + 1)
     local targetType = fileExName
     if "bytes" == targetType or "txt" == targetType then
-      do return ResLoadMgr.LoadFileData, path end
-      return ResLoadMgr.LoadFileData, path, targetType
+      return ResLoadMgr.LoadFileData(path, targetType)
     end
     assetType = ResLoadMgr.GetResCSType(targetType)
   end
-  do return loadAgent.LoadAssetAsync, loadAgent, path, assetType end
-  return loadAgent.LoadAssetAsync, loadAgent, path, assetType, csFinishCb
+  return loadAgent:LoadAssetAsync(path, assetType, csFinishCb)
 end
 
 function ResLoadMgr.LoadFileData(path, dataType)
   if "bytes" == dataType then
-    do return CS.Framework.AssetLoadUtil.LoadByteData, path end
-    return CS.Framework.AssetLoadUtil.LoadByteData, path, true
+    return CS.Framework.AssetLoadUtil.LoadByteData(path, true)
   else
-    do return CS.Framework.AssetLoadUtil.LoadTextData, path end
-    return CS.Framework.AssetLoadUtil.LoadTextData, path, true
+    return CS.Framework.AssetLoadUtil.LoadTextData(path, true)
   end
 end
 

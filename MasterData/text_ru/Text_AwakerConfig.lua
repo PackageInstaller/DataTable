@@ -21,9 +21,7 @@ local Text_AwakerConfig = readonly({
     Text = "Смотря на эту потрясающую красоту, она «любит» тебя, Он будет всегда, всегда «сопровождать» тебя."
   },
   AwakerConfig_125346_Title = {Text = "Сюй?"},
-  AwakerConfig_125346_VoiceActor = {
-    Text = "Танако Риэ"
-  },
+  AwakerConfig_125346_VoiceActor = {Text = "Tanaka Rie"},
   AwakerConfig_125346_Weight = {Text = "?+105lbs"},
   AwakerConfig_130226_Age = {
     Text = "неизвестно"
@@ -47,28 +45,9 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_130226_Title = {Text = "Сая"},
   AwakerConfig_130226_VoiceActor = {
-    Text = "Кавамура Мидори"
+    Text = "Kawamura Midori"
   },
   AwakerConfig_130226_Weight = {Text = "?"},
-  AwakerConfig_130384_Age = {Text = "?"},
-  AwakerConfig_130384_Gender = {
-    Text = "Женский"
-  },
-  AwakerConfig_130384_Gi = {Text = "?"},
-  AwakerConfig_130384_Height = {Text = "?"},
-  AwakerConfig_130384_Name = {
-    Text = "Цатогуа"
-  },
-  AwakerConfig_130384_Painter = {
-    Text = "Бла-бла-бла"
-  },
-  AwakerConfig_130384_Title = {
-    Text = "Цатогуа"
-  },
-  AwakerConfig_130384_VoiceActor = {
-    Text = "Маруна"
-  },
-  AwakerConfig_130384_Weight = {Text = "?"},
   AwakerConfig_130901_Age = {
     Text = "13 июля"
   },
@@ -91,7 +70,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_130901_Title = {Text = "Моск"},
   AwakerConfig_130901_VoiceActor = {
-    Text = "Сосна Мотодзукэ"
+    Text = "Matsumoto Nanami"
   },
   AwakerConfig_130901_Weight = {
     Text = "Из-за особенностей его телосложения невозможно произвести расчеты"
@@ -110,9 +89,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132340_Title = {
     Text = "Запретный эксперимент"
   },
-  AwakerConfig_132340_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_132340_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132340_Weight = {Text = "?"},
   AwakerConfig_132374_Age = {Text = "?"},
   AwakerConfig_132374_Gender = {Text = "Муж"},
@@ -130,9 +107,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132374_Title = {
     Text = "Запретный эксперимент"
   },
-  AwakerConfig_132374_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_132374_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132374_Weight = {Text = "?"},
   AwakerConfig_132375_Age = {Text = "?"},
   AwakerConfig_132375_Gender = {Text = "Муж"},
@@ -150,9 +125,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132375_Title = {
     Text = "Запретный эксперимент"
   },
-  AwakerConfig_132375_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_132375_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132375_Weight = {Text = "?"},
   AwakerConfig_132376_Age = {Text = "?"},
   AwakerConfig_132376_Gender = {Text = "Муж"},
@@ -168,9 +141,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132376_Title = {
     Text = "Запретный эксперимент"
   },
-  AwakerConfig_132376_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_132376_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132376_Weight = {Text = "?"},
   AwakerConfig_141302_Age = {
     Text = "27 августа"
@@ -195,7 +166,7 @@ local Text_AwakerConfig = readonly({
     Text = "Понтос"
   },
   AwakerConfig_141302_VoiceActor = {
-    Text = "Дзюнъити Сувабэ"
+    Text = "Suwabe Junichi"
   },
   AwakerConfig_141302_Weight = {
     Text = "Невозможно измерить"
@@ -215,9 +186,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_143941_Title = {
     Text = "Тайсуй"
   },
-  AwakerConfig_143941_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_143941_VoiceActor = {Text = "Maruna"},
   AwakerConfig_143941_Weight = {Text = "?"},
   AwakerConfig_145363_Age = {
     Text = "21 марта"
@@ -244,7 +213,7 @@ local Text_AwakerConfig = readonly({
     Text = "Лотан: Китовластица"
   },
   AwakerConfig_145363_VoiceActor = {
-    Text = "Михаи Кумагай"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_147397_Age = {
     Text = "7 марта"
@@ -268,8 +237,84 @@ local Text_AwakerConfig = readonly({
     Text = "Вечерняя Звезда·Тинктер"
   },
   AwakerConfig_147397_VoiceActor = {
-    Text = "Окабэ Мика"
+    Text = "Okamoto Mika"
   },
+  AwakerConfig_148578_Age = {Text = "5 мая"},
+  AwakerConfig_148578_AwakerIntroduction = {
+    Text = "· Рыцарь, некогда погибший с ненавистью в сердце. В его теле всё ещё бурлит неукротимая чёрная скверна, но он сражается за то новое, что достойно защиты.\n· По мере накопления «Клокота» наносимый урон становится всё более внушительным, но растёт и бремя, которое он несёт; в решающий момент он обратит весь «Клокот» в силу защиты.\n· В этом испытании в бой вступит Ожье: Клятводержец 50-го уровня, с уровнем навыков 5 и Просветлением 3. В начале хода вы берёте 3 карты, получаете 3 очка счёта, а все пробуждённые получают 20 ед. Безумия."
+  },
+  AwakerConfig_148578_Gender = {Text = "Муж"},
+  AwakerConfig_148578_Height = {Text = "4'8»"},
+  AwakerConfig_148578_Introduction = {
+    Text = "Не слушай полный соблазна Шёпот, Он увлечет тебя прямо в ад. Дорога перед тобой уже разделилась: выбрать путь резни или путь Стража — ответ в твоем сердце."
+  },
+  AwakerConfig_148578_Name = {
+    Text = "Ожье: Клятводержец"
+  },
+  AwakerConfig_148578_Painter = {
+    Text = "Бла-бла-бла"
+  },
+  AwakerConfig_148578_SummonSlogan = {
+    Text = "Рыцарь вновь поднял щит и копьё против непобедимой тени: он добудет себе славу или встретит смерть."
+  },
+  AwakerConfig_148578_Title = {
+    Text = "Ожье: Клятводержец"
+  },
+  AwakerConfig_148578_VoiceActor = {Text = "Otowa Rina"},
+  AwakerConfig_151844_Age = {
+    Text = "22 февраля"
+  },
+  AwakerConfig_151844_AwakerIntroduction = {
+    Text = "·Ленивая и учёная ведьма, способная перегонять зелья с самыми разными свойствами, чтобы помогать союзникам или мешать врагам. Но после каждого действия она ненадолго погружается в сон.\n·Если дорогим ей людям угрожают или причиняют вред, обычно беззаботная ведьма обрушивает леденящую душу силу — ни один враг не сможет без последствий вынести её гнев.\n·В этом испытании Вивиан и Лотан вступят в бой с Уровнем 50, уровнем навыков 5 и Озарением 3. В начале боя они получат 300 единиц силы, будут дополнительно брать по 2 карты за ход и получат 2 единицы Арифметики."
+  },
+  AwakerConfig_151844_Gender = {
+    Text = "Женский"
+  },
+  AwakerConfig_151844_Height = {
+    Text = "6 футов 7 дюймов"
+  },
+  AwakerConfig_151844_Introduction = {
+    Text = "Ни в коем случае не тревожь сон ведьмы — она обрушит на тебя невыносимый гнев."
+  },
+  AwakerConfig_151844_Name = {
+    Text = "Вивиан"
+  },
+  AwakerConfig_151844_Painter = {
+    Text = "Бла-бла-бла"
+  },
+  AwakerConfig_151844_SummonSlogan = {
+    Text = "Приближается катастрофа, после которой никто не выживет? Ладно, ладно, пусть она ещё немного поспит…"
+  },
+  AwakerConfig_151844_Title = {
+    Text = "Вивиан"
+  },
+  AwakerConfig_151844_VoiceActor = {
+    Text = "Yuduki Kazuka"
+  },
+  AwakerConfig_151844_Weight = {
+    Text = "Ты вообще вежливый?"
+  },
+  AwakerConfig_153811_Age = {Text = "?"},
+  AwakerConfig_153811_Gender = {Text = "Муж"},
+  AwakerConfig_153811_Gi = {Text = "?"},
+  AwakerConfig_153811_Height = {Text = "?"},
+  AwakerConfig_153811_Introduction = {
+    Text = "временный текст"
+  },
+  AwakerConfig_153811_Name = {
+    Text = "Тулу: Бог-король"
+  },
+  AwakerConfig_153811_Painter = {
+    Text = "Бла-бла-бла"
+  },
+  AwakerConfig_153811_SummonSlogan = {
+    Text = "временный текст"
+  },
+  AwakerConfig_153811_Title = {
+    Text = "Тулу: Бог-король"
+  },
+  AwakerConfig_153811_VoiceActor = {Text = "Maruna"},
+  AwakerConfig_153811_Weight = {Text = "?"},
   AwakerConfig_15560_Age = {
     Text = "28 октября"
   },
@@ -298,7 +343,7 @@ local Text_AwakerConfig = readonly({
     Text = "Пандия"
   },
   AwakerConfig_15560_VoiceActor = {
-    Text = "Юки Тачибана"
+    Text = "Tachibana Yuki"
   },
   AwakerConfig_15562_Age = {
     Text = "31 января"
@@ -324,9 +369,7 @@ local Text_AwakerConfig = readonly({
     Text = "Вращающиеся кончики её пальцев несли её мечты, её стремления и тот изумрудно-зелёный Искра, возгоревшийся из ненависти и отчаяния после разрушения всего."
   },
   AwakerConfig_15562_Title = {Text = "Лиз"},
-  AwakerConfig_15562_VoiceActor = {
-    Text = "Юка Аои"
-  },
+  AwakerConfig_15562_VoiceActor = {Text = "Aoike Yuka"},
   AwakerConfig_15562_Weight = {Text = "?"},
   AwakerConfig_15563_Age = {
     Text = "20 августа"
@@ -350,7 +393,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15563_Title = {Text = "Тулу"},
   AwakerConfig_15563_VoiceActor = {
-    Text = "Михаи Кумагай"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15564_Age = {Text = "20 мая"},
   AwakerConfig_15564_AwakerIntroduction = {
@@ -377,7 +420,7 @@ local Text_AwakerConfig = readonly({
     Text = "Голиаф"
   },
   AwakerConfig_15564_VoiceActor = {
-    Text = "Кодзиро Кинoshita"
+    Text = "Kinoshita Akitsugu"
   },
   AwakerConfig_15564_Weight = {Text = "?"},
   AwakerConfig_15565_Age = {
@@ -439,7 +482,7 @@ local Text_AwakerConfig = readonly({
     Text = "Селеста"
   },
   AwakerConfig_15566_VoiceActor = {
-    Text = "Фудзисаки Момо"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15566_Weight = {Text = "?"},
   AwakerConfig_15567_Age = {
@@ -500,7 +543,7 @@ local Text_AwakerConfig = readonly({
     Text = "Рамона: Неизбывная"
   },
   AwakerConfig_15568_VoiceActor = {
-    Text = "Ямамото Аи"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15569_Age = {
     Text = "21 марта"
@@ -523,7 +566,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15569_Title = {Text = "Лотан"},
   AwakerConfig_15569_VoiceActor = {
-    Text = "Михаи Кумагай"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15570_Age = {
     Text = "11 января"
@@ -546,7 +589,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15570_Title = {Text = "Долл"},
   AwakerConfig_15570_VoiceActor = {
-    Text = "Ютани Кай"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15571_Age = {
     Text = "9 сентября"
@@ -572,7 +615,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15571_Title = {Text = "Карен"},
   AwakerConfig_15571_VoiceActor = {
-    Text = "Сакура Юкино"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15572_Age = {
     Text = "1 апреля"
@@ -597,9 +640,7 @@ local Text_AwakerConfig = readonly({
     Text = "Какой же это фокус, превращать материальные вещи? Её выступление может похитить душу."
   },
   AwakerConfig_15572_Title = {Text = "Касия"},
-  AwakerConfig_15572_VoiceActor = {
-    Text = "Сидзука Рин"
-  },
+  AwakerConfig_15572_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15573_Age = {Text = "8 июня"},
   AwakerConfig_15573_Characteristic = {
     Text = "Многочисленные повреждения    пробивание защиты"
@@ -623,7 +664,7 @@ local Text_AwakerConfig = readonly({
     Text = "Аурита"
   },
   AwakerConfig_15573_VoiceActor = {
-    Text = "Тамура Юкари"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15574_Age = {
     Text = "7 марта"
@@ -652,7 +693,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15574_Title = {Text = "Тинкт"},
   AwakerConfig_15574_VoiceActor = {
-    Text = "Окабэ Мика"
+    Text = "Okamoto Mika"
   },
   AwakerConfig_15575_Age = {
     Text = "8 апреля"
@@ -678,7 +719,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15575_Title = {Text = "Фарос"},
   AwakerConfig_15575_VoiceActor = {
-    Text = "Фудзисаки Момо"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15575_Weight = {Text = "?"},
   AwakerConfig_15576_Age = {
@@ -705,13 +746,13 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15576_Title = {Text = "Мёрфи"},
   AwakerConfig_15576_VoiceActor = {
-    Text = "Оуэ Нэки"
+    Text = "Ouchi Akane"
   },
   AwakerConfig_15577_Age = {
     Text = "7 марта"
   },
   AwakerConfig_15577_AwakerIntroduction = {
-    Text = "·Вознесение может предоставить нашей стороне постоянное Сопротивление смерти.\n·После активации сопротивления смерти защитные и восстановительные способности будут улучшены.\n·Возвышение и Командная Карта могут получить большое количество контратак и ослабить <PowerIconKeywords:силу> врагов, что дает преимущество при столкновении с несколькими врагами и многократным уроном.\n·В этом уровне будет сражаться Фэйнт с уровнем 50, уровнем навыков 5, активацией духа 3, каждый ход получая 30 <EmbryoFusionIconKeywords:слияния эмбрионов> и 10 очков безумия, враги в первые два хода получат Усиление."
+    Text = "·Вознесение дает союзникам постоянное Сопротивление смерти.\n·После срабатывания Сопротивления смерти показатели защиты и лечения повышаются.\n·Возвышение и Командные карты позволяют получить множество Контратак и ослабить <PowerIconKeywords:силу> врагов, обеспечивая преимущество против нескольких врагов и многократного урона.\n·В этом испытании в бой вступит Фэйнт (Уровень 50, уровень навыков 5, Озарение 3). Каждый раунд дает 30 очков <EmbryoFusionIconKeywords:Слияния Зародыша> и 10 очков Алиемуса, а враги получают Усиление в первые два раунда."
   },
   AwakerConfig_15577_Characteristic = {
     Text = "Сопротивление смерти    Захват силы"
@@ -754,9 +795,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15578_Title = {
     Text = "Дженкин"
   },
-  AwakerConfig_15578_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_15578_VoiceActor = {Text = "Maruna"},
   AwakerConfig_15579_Age = {
     Text = "7 сентября"
   },
@@ -783,9 +822,7 @@ local Text_AwakerConfig = readonly({
     Text = "Даже Мрак в памяти привлекает ужасное проклятие."
   },
   AwakerConfig_15579_Title = {Text = "Уинкл"},
-  AwakerConfig_15579_VoiceActor = {
-    Text = "Сидзука Рин"
-  },
+  AwakerConfig_15579_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15580_Age = {
     Text = "7 декабря"
   },
@@ -813,9 +850,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15580_Title = {
     Text = "Нимфея"
   },
-  AwakerConfig_15580_VoiceActor = {
-    Text = "Синкай Линь Яюй"
-  },
+  AwakerConfig_15580_VoiceActor = {Text = "Shoji Ayu"},
   AwakerConfig_15581_Age = {
     Text = "15 июня"
   },
@@ -839,9 +874,7 @@ local Text_AwakerConfig = readonly({
     Text = "\"Мамочка, где ты?\""
   },
   AwakerConfig_15581_Title = {Text = "Лили"},
-  AwakerConfig_15581_VoiceActor = {
-    Text = "Восхитительные цветы"
-  },
+  AwakerConfig_15581_VoiceActor = {Text = "Mori Erika"},
   AwakerConfig_15582_Age = {Text = "2 июля"},
   AwakerConfig_15582_AwakerIntroduction = {
     Text = "·Командная Карта имеет уникальный Эффект <O07CardKeyWord:Ритуал>, который преобразует <O07CardKeyWord2:\"Таинство\"> в усиленную карту команды. \n·Использование Вознесения не только позволяет получить больше <O07CardKeyWord2:\"Таинство\">, но и в зависимости от различных поз щупалец дает разные эффекты. \n·Три карты Возжигания ключесвета разыгрываются поэтапно, каждая с различными способностями, и в конечном итоге можно продолжать получать мощные карты усиления \"Фантом Божественного Царства\". \n·В этом уровне будут участвовать Мириам и Аурита с уровнем 50, уровнем навыка 5 и активацией духа 3, лимит руки +2, Мириам изначально имеет 35 единиц безумия и получает 20 единиц безумия каждый ход."
@@ -868,7 +901,7 @@ local Text_AwakerConfig = readonly({
     Text = "Мириам"
   },
   AwakerConfig_15582_VoiceActor = {
-    Text = "Сэки Такуми"
+    Text = "Kitazaki Hitomi"
   },
   AwakerConfig_15583_Age = {
     Text = "14 февраля"
@@ -897,7 +930,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15583_Title = {Text = "Орля"},
   AwakerConfig_15583_VoiceActor = {
-    Text = "Юки Тачибана"
+    Text = "Tachibana Yuki"
   },
   AwakerConfig_15584_Age = {
     Text = "9 февраля"
@@ -930,7 +963,7 @@ local Text_AwakerConfig = readonly({
     Text = "Сорель"
   },
   AwakerConfig_15584_VoiceActor = {
-    Text = "Тамура Юкари"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15585_Age = {Text = "5 мая"},
   AwakerConfig_15585_Characteristic = {
@@ -951,9 +984,7 @@ local Text_AwakerConfig = readonly({
     Text = "\"Я больше не дам никому пострадать.\""
   },
   AwakerConfig_15585_Title = {Text = "Ожье"},
-  AwakerConfig_15585_VoiceActor = {
-    Text = "Ито Риса"
-  },
+  AwakerConfig_15585_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15586_Age = {
     Text = "2 ноября"
   },
@@ -978,7 +1009,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15586_Title = {Text = "Ванда"},
   AwakerConfig_15586_VoiceActor = {
-    Text = "Бэндо Марико"
+    Text = "Honda Mariko"
   },
   AwakerConfig_15587_Age = {
     Text = "25 декабря"
@@ -1033,7 +1064,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15588_Title = {Text = "Альва"},
   AwakerConfig_15588_VoiceActor = {
-    Text = "Сакура Юкино"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15589_Age = {
     Text = "22 декабря"
@@ -1063,7 +1094,7 @@ local Text_AwakerConfig = readonly({
     Text = "Мёрфи: Лжерождённая"
   },
   AwakerConfig_15589_VoiceActor = {
-    Text = "Ното Мамико"
+    Text = "Noto Mamiko"
   },
   AwakerConfig_15590_Age = {
     Text = "10 октября"
@@ -1096,7 +1127,7 @@ local Text_AwakerConfig = readonly({
     Text = "Даффодил"
   },
   AwakerConfig_15590_VoiceActor = {
-    Text = "Симура Ами"
+    Text = "Koshimizu Ami"
   },
   AwakerConfig_15591_Age = {
     Text = "27 июня"
@@ -1122,7 +1153,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15591_Title = {Text = "Айгис"},
   AwakerConfig_15591_VoiceActor = {
-    Text = "Сайко Ямамото"
+    Text = "Yamamoto Ayano"
   },
   AwakerConfig_15592_Age = {
     Text = "31 октября"
@@ -1147,9 +1178,7 @@ local Text_AwakerConfig = readonly({
     Text = "Кроме мягкости и изящества, острота и нападение также являются частью искусства."
   },
   AwakerConfig_15592_Title = {Text = "Санга"},
-  AwakerConfig_15592_VoiceActor = {
-    Text = "Ито Риса"
-  },
+  AwakerConfig_15592_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15593_Age = {
     Text = "1 января"
   },
@@ -1177,9 +1206,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15593_Title = {
     Text = "Дженкин"
   },
-  AwakerConfig_15593_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_15593_VoiceActor = {Text = "Maruna"},
   AwakerConfig_15594_Age = {
     Text = "11 ноября"
   },
@@ -1202,7 +1229,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15594_Title = {Text = "Цек"},
   AwakerConfig_15594_VoiceActor = {
-    Text = "Син Но Кэйго"
+    Text = "Hoshino Keigo"
   },
   AwakerConfig_15595_Age = {
     Text = "12 декабря"
@@ -1232,7 +1259,7 @@ local Text_AwakerConfig = readonly({
     Text = "Рамона"
   },
   AwakerConfig_15595_VoiceActor = {
-    Text = "Ямамото Аи"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15596_Age = {
     Text = "19 апреля"
@@ -1261,7 +1288,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15596_Title = {Text = "Таис"},
   AwakerConfig_15596_VoiceActor = {
-    Text = "Ямамото Аи"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15597_Age = {
     Text = "28 июня"
@@ -1290,7 +1317,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15597_Title = {Text = "Ли"},
   AwakerConfig_15597_VoiceActor = {
-    Text = "Сакура Осака"
+    Text = "Kosaka Honoka"
   },
   AwakerConfig_15598_Age = {
     Text = "4 апреля"
@@ -1317,7 +1344,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15598_Title = {Text = "Увхаш"},
   AwakerConfig_15598_VoiceActor = {
-    Text = "Сонда Эми"
+    Text = "Morita Kaito"
   },
   AwakerConfig_15599_Age = {Text = "30 мая"},
   AwakerConfig_15599_AwakerIntroduction = {
@@ -1346,7 +1373,7 @@ local Text_AwakerConfig = readonly({
     Text = "Сальвадор"
   },
   AwakerConfig_15599_VoiceActor = {
-    Text = "Нан Дайкан"
+    Text = "Kusunoki Taiten"
   },
   AwakerConfig_15600_Age = {
     Text = "15 апреля"
@@ -1377,7 +1404,7 @@ local Text_AwakerConfig = readonly({
     Text = "Агриппа"
   },
   AwakerConfig_15600_VoiceActor = {
-    Text = "Исикава Асуна"
+    Text = "Ishikawa Anna"
   },
   AwakerConfig_15601_Age = {
     Text = "19 июля"
@@ -1437,7 +1464,7 @@ local Text_AwakerConfig = readonly({
     Text = "Долл: Преисподняя"
   },
   AwakerConfig_15602_VoiceActor = {
-    Text = "Ютани Кай"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15603_Age = {
     Text = "29 сентября"
@@ -1462,9 +1489,7 @@ local Text_AwakerConfig = readonly({
     Text = "Она является максимальной базой данных Мисаг, самым универсальным механизмом поиска."
   },
   AwakerConfig_15603_Title = {Text = "Эрика"},
-  AwakerConfig_15603_VoiceActor = {
-    Text = "Миура Коики"
-  },
+  AwakerConfig_15603_VoiceActor = {Text = "Miura Saki"},
   AwakerConfig_15604_Age = {Text = "6 июня"},
   AwakerConfig_15604_AwakerIntroduction = {
     Text = "·Вознесение и навыки имеют случайный характер, чем лучше удача, тем выше доход. \n·Возвышение позволяет получить или выбрать Улучшение \"Наследие Хаоса\". \n·В этом уровне будут сражаться Райкер и Лотан, имея Уровень 50, Уровень навыков 5, активацию духа 3, изначально Райкер имеет 25% критического шанса, все реликвии \"Наследие Хаоса\" и дополнительный набор карт, враг в первом раунде получает временное Усиление."
@@ -1491,7 +1516,7 @@ local Text_AwakerConfig = readonly({
     Text = "Райкер"
   },
   AwakerConfig_15604_VoiceActor = {
-    Text = "Ко Накаю Хосибоси"
+    Text = "Takanaka Yusei"
   },
   AwakerConfig_54116_Age = {
     Text = "31 декабря"
@@ -1521,7 +1546,7 @@ local Text_AwakerConfig = readonly({
     Text = "Тавиль"
   },
   AwakerConfig_54116_VoiceActor = {
-    Text = "Ямамото Аи"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_54116_Weight = {
     Text = "неизвестно"
@@ -1549,7 +1574,7 @@ local Text_AwakerConfig = readonly({
     Text = "Гамельн"
   },
   AwakerConfig_54117_VoiceActor = {
-    Text = "Номия Ичихиро"
+    Text = "Nomiya Kazunori"
   },
   AwakerConfig_77911_Age = {Text = "?"},
   AwakerConfig_77911_Gender = {
@@ -1566,9 +1591,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77911_Title = {
     Text = "Стервятник"
   },
-  AwakerConfig_77911_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_77911_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77911_Weight = {Text = "?"},
   AwakerConfig_77913_Age = {
     Text = "30 августа"
@@ -1594,9 +1617,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77913_Title = {
     Text = "Катхигу-Ра"
   },
-  AwakerConfig_77913_VoiceActor = {
-    Text = "Перо птицы Юха"
-  },
+  AwakerConfig_77913_VoiceActor = {Text = "Toba Yuko"},
   AwakerConfig_77914_Age = {Text = "?"},
   AwakerConfig_77914_Gender = {
     Text = "Женский"
@@ -1612,9 +1633,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77914_Title = {
     Text = "Ран-Тегот"
   },
-  AwakerConfig_77914_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_77914_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77914_Weight = {Text = "?"},
   AwakerConfig_77917_Age = {
     Text = "20 июня"
@@ -1639,7 +1658,7 @@ local Text_AwakerConfig = readonly({
     Text = "Поллукс"
   },
   AwakerConfig_77917_VoiceActor = {
-    Text = "Мицуки Адзуса"
+    Text = "Aizawa Mitsuaki"
   },
   AwakerConfig_77918_Age = {Text = "24 мая"},
   AwakerConfig_77918_AwakerIntroduction = {
@@ -1664,7 +1683,7 @@ local Text_AwakerConfig = readonly({
     Text = "Арахна"
   },
   AwakerConfig_77918_VoiceActor = {
-    Text = "Онниси Саори"
+    Text = "Onishi Saori"
   },
   AwakerConfig_77921_Age = {
     Text = "27 апреля"
@@ -1691,7 +1710,7 @@ local Text_AwakerConfig = readonly({
     Text = "Карабу"
   },
   AwakerConfig_77921_VoiceActor = {
-    Text = "Куги Риэ"
+    Text = "Kugimiya Rie"
   },
   AwakerConfig_77922_Age = {
     Text = "3 октября"
@@ -1717,9 +1736,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77922_Title = {
     Text = "Корпосант"
   },
-  AwakerConfig_77922_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_77922_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77923_Age = {
     Text = "20 июня"
   },
@@ -1746,7 +1763,7 @@ local Text_AwakerConfig = readonly({
     Text = "Кастор"
   },
   AwakerConfig_77923_VoiceActor = {
-    Text = "Като Шинъя"
+    Text = "Kato Shinya"
   },
   AwakerConfig_77923_Weight = {
     Text = "205 фунтов"
@@ -1766,9 +1783,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77924_Title = {
     Text = "Шантак"
   },
-  AwakerConfig_77924_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_77924_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77924_Weight = {Text = "?"},
   AwakerConfig_77925_Age = {
     Text = "16 августа"
@@ -1835,9 +1850,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77927_Title = {
     Text = "Нефрен-Ка"
   },
-  AwakerConfig_77927_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_77927_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77927_Weight = {Text = "?"},
   AwakerConfig_77928_Age = {Text = "?"},
   AwakerConfig_77928_Gender = {
@@ -1854,29 +1867,8 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77928_Title = {
     Text = "Афоргомон"
   },
-  AwakerConfig_77928_VoiceActor = {
-    Text = "Маруна"
-  },
+  AwakerConfig_77928_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77928_Weight = {Text = "?"},
-  AwakerConfig_78754_Age = {Text = "?"},
-  AwakerConfig_78754_Gender = {
-    Text = "Женский"
-  },
-  AwakerConfig_78754_Gi = {Text = "?"},
-  AwakerConfig_78754_Height = {Text = "?"},
-  AwakerConfig_78754_Name = {
-    Text = "Тулу: спящий властелин"
-  },
-  AwakerConfig_78754_Painter = {
-    Text = "Бла-бла-бла"
-  },
-  AwakerConfig_78754_Title = {
-    Text = "Тулу: спящий властелин"
-  },
-  AwakerConfig_78754_VoiceActor = {
-    Text = "Маруна"
-  },
-  AwakerConfig_78754_Weight = {Text = "?"},
   AwakerConfig_78840_Age = {Text = "?"},
   AwakerConfig_78840_Characteristic = {
     Text = "Поиск карты    Нанесение урона несколько раз"
@@ -1894,7 +1886,7 @@ local Text_AwakerConfig = readonly({
     Text = "Кошка Мисаг"
   },
   AwakerConfig_78840_VoiceActor = {
-    Text = "Ямамото Аи"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78840_Weight = {Text = "?"},
   AwakerConfig_78841_Age = {Text = "?"},
@@ -1914,7 +1906,7 @@ local Text_AwakerConfig = readonly({
     Text = "Кошка Мисаг"
   },
   AwakerConfig_78841_VoiceActor = {
-    Text = "Ямамото Аи"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78841_Weight = {Text = "?"},
   AwakerConfig_94450_Age = {
@@ -1946,28 +1938,7 @@ local Text_AwakerConfig = readonly({
     Text = "Мушетт"
   },
   AwakerConfig_94450_VoiceActor = {
-    Text = "Хасэгава Икуми"
-  },
-  AwakerConfig_94451_Age = {Text = "5 мая"},
-  AwakerConfig_94451_AwakerIntroduction = {
-    Text = "·Некогда рыцарь, умерший в ненависти, — в его теле по сей день бурлит неподвластная ему чёрная жижа; он сражается ради вновь обретённого, достойного защиты.\n·По мере накопления «Тёмного прилива» урон неуклонно растёт, но и бремя, которое несёт он сам, становится всё тяжелее; в решающий момент весь «Тёмный прилив» обращается в силу защиты.\n·В этом уровне в бой выйдет Клятвопреступник·Ожье с Уровнем 50, уровнем навыка 5 и Озарением 3. В начале хода взять 3 карты и получить 3 очка Арифметики; все Пробуждённые получают 20 Алиемуса."
-  },
-  AwakerConfig_94451_Gender = {Text = "Муж"},
-  AwakerConfig_94451_Height = {Text = "4'8»"},
-  AwakerConfig_94451_Introduction = {
-    Text = "Рыцарь, некогда потерявший всё, — взяв на себя бремя всех грехов, он вновь дал клятву защищать."
-  },
-  AwakerConfig_94451_Name = {
-    Text = "Клятвопреступник·Ожье"
-  },
-  AwakerConfig_94451_Painter = {
-    Text = "Бла-бла-бла"
-  },
-  AwakerConfig_94451_Title = {
-    Text = "Генезис·Огр"
-  },
-  AwakerConfig_94451_VoiceActor = {
-    Text = "Маруна"
+    Text = "Hasegawa Ikumi"
   },
   AwakerConfig_95786_Age = {
     Text = "20 ноября"
@@ -1992,7 +1963,7 @@ local Text_AwakerConfig = readonly({
     Text = "Доресайн"
   },
   AwakerConfig_95786_VoiceActor = {
-    Text = "Цзиан Ужэнь"
+    Text = "Koyasu Takehito"
   }
 })
 return Text_AwakerConfig

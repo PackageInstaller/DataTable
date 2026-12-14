@@ -10,8 +10,7 @@ function SettingContentBaseItem:ctor(uiNode, view, data)
 end
 
 function SettingContentBaseItem:GetSettingCfg()
-  do return SettingModel.Instance.GetSettingCfg, SettingModel.Instance end
-  return SettingModel.Instance.GetSettingCfg, SettingModel.Instance, self.data.tid
+  return SettingModel.Instance:GetSettingCfg(self.data.tid)
 end
 
 function SettingContentBaseItem:IsSettingItemType(settingItemType)

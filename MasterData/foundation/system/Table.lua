@@ -5,11 +5,9 @@ end
 function table:next(index)
   local mt = getmetatable(self)
   if mt and mt.__next then
-    do return mt.__next, next, self end
-    return mt.__next, next, self, index
+    return mt.__next(next, self, index)
   end
-  do return next, self end
-  return next, self, index, index
+  return next(self, index)
 end
 
 function table:keys()
@@ -259,14 +257,12 @@ function table:deepclone()
     return res
   end
   
-  do return copy_table end
-  return copy_table, self
+  return copy_table(self)
 end
 
 function table:condclone()
   if getmetatable(self) then
-    do return table.deepclone end
-    return table.deepclone, self
+    return table.deepclone(self)
   end
   return self
 end
@@ -287,8 +283,7 @@ function table:deepclone()
     return res
   end
   
-  do return copy_table end
-  return copy_table, self
+  return copy_table(self)
 end
 
 function table.arrayCopy(from, sourceIndex, to, targetIndex, len)
@@ -408,8 +403,7 @@ function table:tostring(printLayer, crlf, dSpace, isUnLimit)
   end
   
   serialize(self, nil, 0)
-  do return table.concat end
-  return table.concat, outStrList, nil, 0
+  return table.concat(outStrList)
 end
 
 function table:tostringByProto(crlf, dSpace)
@@ -451,8 +445,7 @@ function table:tostringByProto(crlf, dSpace)
   end
   
   serialize(self)
-  do return table.concat end
-  return table.concat, outStrList
+  return table.concat(outStrList)
 end
 
 function table:listtostring(crlf, dSpace)
@@ -460,39 +453,32 @@ function table:listtostring(crlf, dSpace)
   local outStrList = {}
   local dSpaceStr = dSpace or "    "
   if type(self) ~= "table" then
-    do return table.tostring, self, crlf end
-    return table.tostring, self, crlf, dSpace, nil, nil, nil, nil, nil, nil, nil, nil
+    return table.tostring(self, crlf, dSpace)
   end
   for i, v in ipairs(self) do
     table.insert(outStrList, table.tostring(v, crlf, dSpace))
   end
-  do return table.concat end
-  return table.concat, outStrList, ipairs(self)
+  return table.concat(outStrList)
 end
 
 function table:OrmInsert(pos, value)
   local mt = getmetatable(self)
   if mt and mt.__insert then
-    do return mt.__insert, self, pos end
-    return mt.__insert, self, pos, value
+    return mt.__insert(self, pos, value)
   end
   if nil == value then
-    do return table.insert, self end
-    return table.insert, self, pos, value
+    return table.insert(self, pos)
   else
-    do return table.insert, self, pos end
-    return table.insert, self, pos, value
+    return table.insert(self, pos, value)
   end
 end
 
 function table:OrmRemove(pos)
   local mt = getmetatable(self)
   if mt and mt.__remove then
-    do return mt.__remove, self end
-    return mt.__remove, self, pos
+    return mt.__remove(self, pos)
   end
-  do return table.remove, self end
-  return table.remove, self, pos
+  return table.remove(self, pos)
 end
 
 function table:OrmRemoveByValue(value)
@@ -568,8 +554,7 @@ function table.fullUnpack(args)
       maxKey = key
     end
   end
-  do return table.unpack, args, 1 end
-  return table.unpack, args, 1, maxKey, nil, nil, nil
+  return table.unpack(args, 1, maxKey)
 end
 
 function table:removeByValue(value)

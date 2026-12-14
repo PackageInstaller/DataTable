@@ -67,8 +67,7 @@ local function ObserverNew()
     end
   end
   
-  do return setmetatable, T end
-  return setmetatable, T, mt
+  return setmetatable(T, mt)
 end
 
 local function stat(action, key, succ, params)
@@ -200,11 +199,9 @@ local function get_cached_path()
     local paths = _ejoysdk.sysinfo_paths()
     return paths.document_path
   elseif _ejoysdk.os() == "android" then
-    do return end
-    return E.File.get_ext_file_dir, paths.document_path
+    return E.File.get_ext_file_dir()
   else
-    do return end
-    return E.File.get_ext_file_dir, paths.document_path
+    return E.File.get_ext_file_dir()
   end
 end
 
@@ -843,8 +840,7 @@ function M.get_all_cached_resources()
 end
 
 function M.get_all_cached_namespace_resources()
-  do return end
-  return RTM.static_get_all_local_namespace_res, nil
+  return RTM.static_get_all_local_namespace_res()
 end
 
 function M._check_cache_res_state()
@@ -958,8 +954,7 @@ function M.get_res_location_with_namespace(namespace, res_key)
   if not res_src_model then
     return nil, err_code, err_msg
   end
-  do return res_src_model.get_res_location end
-  return res_src_model.get_res_location, res_src_model, err_msg
+  return res_src_model:get_res_location()
 end
 
 function M.get_res_locations_with_namespace(_namespace)
@@ -1047,8 +1042,7 @@ function M.start_download_res_update(namespace, res_key, _opts, confirm_cb)
     [RTM.RES_UPDATES_OPTIONS.FOREGROUND_NOTIFICATION_ENABLED] = _opts[ENUM.NAMESPACE_UPDATE_OPTIONS.FOREGROUND_NOTIFICATION_ENABLED]
   }
   res_src_model:update_config(_config)
-  do return res_src_model.start_download, res_src_model end
-  return res_src_model.start_download, res_src_model, confirm_cb
+  return res_src_model:start_download(confirm_cb)
 end
 
 function M.get_res_origin_file_list(namespace, res_key, groups, cb)
@@ -1070,8 +1064,7 @@ function M.get_download_strategy(namespace, res_key)
     E.LOG.warn(TAG, "get_res_origin_file_list failed, namespace:" .. tostring(namespace) .. ", res_key:" .. tostring(res_key) .. ", err_code:" .. tostring(err_code) .. ", err_msg:" .. tostring(err_msg))
     return nil
   end
-  do return res_src_model.get_download_strategy end
-  return res_src_model.get_download_strategy, res_src_model, "get_res_origin_file_list failed, namespace:" .. tostring(namespace) .. ", res_key:" .. tostring(res_key) .. ", err_code:" .. tostring(err_code) .. ", err_msg:" .. tostring(err_msg), tostring(namespace), ", res_key:", tostring(res_key), ", err_code:", tostring(err_code), ", err_msg:", tostring(err_msg), err_msg
+  return res_src_model:get_download_strategy()
 end
 
 function M.stop_download_res_update(namespace, res_key, _cb)
@@ -1083,13 +1076,12 @@ function M.stop_download_res_update(namespace, res_key, _cb)
     end
     return
   end
-  do return res_src_model.pause_download, res_src_model end
-  return res_src_model.pause_download, res_src_model, function(pause_result)
+  return res_src_model:pause_download(function(pause_result)
     EL.LOG.debug(TAG, "stop_download_res_update pause result:" .. tostring(pause_result))
     if _cb then
       _cb(pause_result)
     end
-  end, err_msg
+  end)
 end
 
 function M.register_res_update_namespace(namespace, listeners, opts)

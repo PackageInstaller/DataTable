@@ -53,34 +53,27 @@ end
 
 function MapGearTriggerHandler:HandleByType(controller, uid, svrData, gearType)
   if CommonDefine.GearBattleType[gearType] then
-    do return self.HandleBattle, self, controller, uid end
-    return self.HandleBattle, self, controller, uid, svrData, nil
+    return self:HandleBattle(controller, uid, svrData)
   end
   if OptionBeforeChildTypes[gearType] then
-    do return self.RunLegacyGearChild, self, controller, uid end
-    return self.RunLegacyGearChild, self, controller, uid, svrData, nil
+    return self:RunLegacyGearChild(controller, uid, svrData)
   end
   if gearType == GearItemType.Treasure or gearType == GearItemType.BoxDrop or gearType == GearItemType.StoneDrop or gearType == GearItemType.Relic then
-    do return self.RunLegacyGearChild, self, controller, uid end
-    return self.RunLegacyGearChild, self, controller, uid, svrData, nil
+    return self:RunLegacyGearChild(controller, uid, svrData)
   end
   if gearType == GearItemType.Transport then
-    do return self.HandleTransport, self, controller, uid, svrData end
-    return self.HandleTransport, self, controller, uid, svrData, false
+    return self:HandleTransport(controller, uid, svrData, false)
   end
   if gearType == GearItemType.SingleTransport then
-    do return self.HandleTransport, self, controller, uid, svrData end
-    return self.HandleTransport, self, controller, uid, svrData, true
+    return self:HandleTransport(controller, uid, svrData, true)
   end
   if gearType == GearItemType.Shop or gearType == GearItemType.RelicShop or gearType == GearItemType.EnchantShop or gearType == GearItemType.CustomizeRelicShop or gearType == GearItemType.CustomizeEnchantShop or gearType == GearItemType.SpecialShop or gearType == GearItemType.MysteryShop or gearType == GearItemType.Story or gearType == GearItemType.ShadowEffect or gearType == GearItemType.Wall or gearType == GearItemType.PoisonGas or gearType == GearItemType.ChangeAvatarRes then
-    do return self.RunLegacyGearChild, self, controller, uid end
-    return self.RunLegacyGearChild, self, controller, uid, svrData, true
+    return self:RunLegacyGearChild(controller, uid, svrData)
   end
 end
 
 function MapGearTriggerHandler:RunLegacyGearChild(controller, uid, svrData)
-  do return controller.RunGearChildTrigger, controller, uid end
-  return controller.RunGearChildTrigger, controller, uid, svrData
+  return controller:RunGearChildTrigger(uid, svrData)
 end
 
 function MapGearTriggerHandler:HandleBattle(controller, uid, svrData)

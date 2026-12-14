@@ -12,13 +12,11 @@ local TAG = MODULE
 local RETRY_TIME_DELAY = 1
 
 local function char_to_hex(c)
-  do return string.format, "%%%02X", string.byte(c) end
-  return string.format, "%%%02X", string.byte(c)
+  return string.format("%%%02X", string.byte(c))
 end
 
 local function hex_to_char(x)
-  do return string.char, tonumber(x, 16) end
-  return string.char, tonumber(x, 16)
+  return string.char(tonumber(x, 16))
 end
 
 local function url_encode(url)
@@ -396,8 +394,7 @@ function M:do_start()
 end
 
 function M:check_download_state(_task_id, file_item_info, init_info)
-  do return self._check_download_state_with_file_item, self, file_item_info end
-  return self._check_download_state_with_file_item, self, file_item_info, init_info
+  return self:_check_download_state_with_file_item(file_item_info, init_info)
 end
 
 function M:retry_with_item(request_item, file_item)

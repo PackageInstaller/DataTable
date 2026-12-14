@@ -1529,6 +1529,34 @@ local GmConfig = readonly({
     order = 138,
     inGame = 1,
     keyId = 138
+  },
+  [278] = {
+    id = 278,
+    name = "查询版本信息",
+    namePingyin = "cxbbxx",
+    show = 1,
+    gmType = "4",
+    subtype = 1,
+    clientFuncName = "GmQueryVersionData",
+    num = 0,
+    weight = 1,
+    order = 210,
+    inGame = 1,
+    keyId = 210
+  },
+  [279] = {
+    id = 279,
+    name = "关闭|开启查询版本信息（默认开启）",
+    namePingyin = "bbxx",
+    show = 1,
+    gmType = "4",
+    subtype = 1,
+    clientFuncName = "GmQueryVersionDataToggle",
+    num = 0,
+    weight = 1,
+    order = 211,
+    inGame = 1,
+    keyId = 211
   }
 })
 return GmConfig

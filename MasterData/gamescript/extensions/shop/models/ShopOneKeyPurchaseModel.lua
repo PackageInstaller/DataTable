@@ -121,8 +121,7 @@ end
 
 function ShopOneKeyPurchaseModel:GetSaveSelectItems()
   local saveKey = CommonDefine.LocalSaveKey.ShopOneKeyPurchaseIds
-  do return MobileFileDataManager.Instance.GetPlayerFileValue, MobileFileDataManager.Instance end
-  return MobileFileDataManager.Instance.GetPlayerFileValue, MobileFileDataManager.Instance, saveKey
+  return MobileFileDataManager.Instance:GetPlayerFileValue(saveKey)
 end
 
 function ShopOneKeyPurchaseModel:SaveSelectItems()

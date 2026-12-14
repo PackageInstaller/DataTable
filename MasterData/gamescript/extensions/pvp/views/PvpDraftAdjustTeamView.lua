@@ -83,14 +83,11 @@ end
 function PvpDraftAdjustTeamView:_GetAdjustItemIdxByTid(tid)
   local collectionType = PvpCollectCfgUtils.GetCollectionType(tid)
   if collectionType == CommonDefine.PVPCollectionType.Awaker then
-    do return self._GetTeamAwakerIdxByTid, self end
-    return self._GetTeamAwakerIdxByTid, self, tid
+    return self:_GetTeamAwakerIdxByTid(tid)
   elseif collectionType == CommonDefine.PVPCollectionType.Weapon then
-    do return self._GetTeamWeaponIdxByTid, self end
-    return self._GetTeamWeaponIdxByTid, self, tid
+    return self:_GetTeamWeaponIdxByTid(tid)
   elseif collectionType == CommonDefine.PVPCollectionType.KeeperSkill then
-    do return self._GetTeamKeeperSkillIdxByTid, self end
-    return self._GetTeamKeeperSkillIdxByTid, self, tid
+    return self:_GetTeamKeeperSkillIdxByTid(tid)
   end
 end
 

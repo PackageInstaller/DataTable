@@ -27,24 +27,19 @@ function DbgCopyTaskPanel:OnBind(binder)
       self:Close()
     end
   end, function()
-    do return self.IsAllComplete end
-    return self.IsAllComplete, self
+    return self:IsAllComplete()
   end)
   binder:BindToText(self.ui.Text_level_1, function()
-    do return self.GetProgressContent end
-    return self.GetProgressContent, self
+    return self:GetProgressContent()
   end)
   binder:BindToText(self.ui.Text_level_2, function()
-    do return self.GetProgressContent end
-    return self.GetProgressContent, self
+    return self:GetProgressContent()
   end)
   binder:BindToText(self.ui.Text_Title, function()
-    do return self.GetCurTaskName end
-    return self.GetCurTaskName, self
+    return self:GetCurTaskName()
   end)
   binder:BindToText(self.ui.Text_Introduce, function()
-    do return self.GetCurTaskDesc end
-    return self.GetCurTaskDesc, self
+    return self:GetCurTaskDesc()
   end)
 end
 
@@ -79,8 +74,7 @@ function DbgCopyTaskPanel:GetProgressContent()
     end
   end
   local curIndex = math.min(finishCount + 1, totalCount)
-  do return string.format, "%s/%s", curIndex end
-  return string.format, "%s/%s", curIndex, totalCount, nil, v.lock, CommonDefine.TaskState.Done
+  return string.format("%s/%s", curIndex, totalCount)
 end
 
 function DbgCopyTaskPanel:GetCurTaskCfg()

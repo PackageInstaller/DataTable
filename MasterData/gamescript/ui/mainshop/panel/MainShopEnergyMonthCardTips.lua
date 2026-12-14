@@ -25,19 +25,16 @@ function MainShopEnergyMonthCardTips:OnBind(binder)
   }
   binder:BindComponent(CommonPopupConfirmTips(self.ui.UI_Common_Popup_Tips_Confirm_M, commonPopupConfirmTipsData))
   binder:BindToText(self.ui.Text_Name, function()
-    do return LT.Text end
-    return LT.Text, model.itemCfg.Name
+    return LT.Text(model.itemCfg.Name)
   end)
   binder:BindToText(self.ui.Text_Description, function()
-    do return LT.Text end
-    return LT.Text, model.itemCfg.Desc
+    return LT.Text(model.itemCfg.Desc)
   end)
   binder:BindToImage(self.ui.Image_Icon, function()
     return model.itemCfg.Icon
   end)
   binder:BindToText(self.ui.Text_Price, function()
-    do return LT.Text end
-    return LT.Text, model.price
+    return LT.Text(model.price)
   end)
   binder:BindToTextColor(self.ui.Text_Price, function()
     local totalCurrency = ItemDataUtils.GetItemNum(model.costItemTid) or 0
@@ -48,13 +45,11 @@ function MainShopEnergyMonthCardTips:OnBind(binder)
     end
   end)
   binder:BindToImage(self.ui.Image_Currency_Icon, function()
-    do return ItemDataUtils.GetIcon end
-    return ItemDataUtils.GetIcon, model.costItemTid
+    return ItemDataUtils.GetIcon(model.costItemTid)
   end)
   binder:BindToText(self.ui.Text_Quantity, function()
     local endTs = MainShopDataUtils.GetEnergyMonthCardTs()
-    do return LT.Textf, "EnergyMonthCardCountDownDesc", MainShopDataUtils.GetMonthCardRemainDays(endTs) end
-    return LT.Textf, "EnergyMonthCardCountDownDesc", MainShopDataUtils.GetMonthCardRemainDays(endTs)
+    return LT.Textf("EnergyMonthCardCountDownDesc", MainShopDataUtils.GetMonthCardRemainDays(endTs))
   end)
   binder:BindToVisible(self.ui.Text_Quantity, function()
     local state = MainShopDataUtils.GetEnergyMonthCardState()

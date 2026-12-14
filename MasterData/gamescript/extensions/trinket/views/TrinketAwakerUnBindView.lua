@@ -136,8 +136,7 @@ function TrinketAwakerUnBindView:_InitCandidateListView()
   self.candidateListView = self:CreateTableview(self.ui.TrinketView, function()
     return #self.candidateUids
   end, function(view, index)
-    do return self._CandidateCellAtIndex, self, view end
-    return self._CandidateCellAtIndex, self, view, index
+    return self:_CandidateCellAtIndex(view, index)
   end)
   self.candidateListView:ReloadData()
 end
@@ -372,8 +371,7 @@ function TrinketAwakerUnBindView:_CandidateCellAtIndex(view, index)
       self:_OnClickCandidateUid(uid)
     end,
     selectedFunc = function()
-      do return self._IsUidSelected, self end
-      return self._IsUidSelected, self, uid
+      return self:_IsUidSelected(uid)
     end,
     showSubBtn = isSelected,
     btnSubFunc = function()

@@ -675,29 +675,29 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_131420_MonsterName = {Text = "冷蛛群"},
   MonsterConfig_131421_Desc = {
-    Text = "它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。"
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "渊狱蜘群"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "冷蛛的集群，命运之网的分子。那诸多蛛体凝集而成的，便是命运本身。"
   },
-  MonsterConfig_131422_MonsterName = {Text = "冷蛛群"},
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131421_MonsterName = {Text = "冷蛛群"},
+  MonsterConfig_131422_Desc = {
     Text = "它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。"
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "渊狱蜘群"
   },
+  MonsterConfig_131423_Desc = {
+    Text = "冷蛛的集群，命运之网的分子。那诸多蛛体凝集而成的，便是命运本身。"
+  },
+  MonsterConfig_131423_MonsterName = {Text = "冷蛛群"},
   MonsterConfig_131424_Desc = {
     Text = "冷蛛的集群，命运之网的分子。那诸多蛛体凝集而成的，便是命运本身。"
   },
   MonsterConfig_131424_MonsterName = {Text = "冷蛛群"},
   MonsterConfig_131425_Desc = {
-    Text = "冷蛛的集群，命运之网的分子。那诸多蛛体凝集而成的，便是命运本身。"
+    Text = "它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。"
   },
-  MonsterConfig_131425_MonsterName = {Text = "冷蛛群"},
+  MonsterConfig_131425_MonsterName = {
+    Text = "渊狱蜘群"
+  },
   MonsterConfig_131426_Desc = {
     Text = "它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。"
   },
@@ -715,15 +715,15 @@ local Text_MonsterConfig = readonly({
     Text = "渊狱蜘群"
   },
   MonsterConfig_131429_Desc = {
-    Text = "它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。"
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "渊狱蜘群"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "冷蛛的集群，命运之网的分子。那诸多蛛体凝集而成的，便是命运本身。"
   },
-  MonsterConfig_131430_MonsterName = {Text = "冷蛛群"},
+  MonsterConfig_131429_MonsterName = {Text = "冷蛛群"},
+  MonsterConfig_131430_Desc = {
+    Text = "它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。"
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "渊狱蜘群"
+  },
   MonsterConfig_131431_Desc = {
     Text = "它们模仿着冷蛛的姿态行走，却没有丝线可供攀附。无主的仆从，侍奉着一个已被删除的未来。"
   },
@@ -1675,13 +1675,13 @@ local Text_MonsterConfig = readonly({
     Text = "「远洋回忆」"
   },
   MonsterConfig_14091_Desc = {
-    Text = "变形者们选择了这幅躯壳，久远而恒常。当心它们的寄生攻击。"
+    Text = "变形者们选择了这副躯壳，久远而恒常。当心它们的寄生攻击。"
   },
   MonsterConfig_14091_MonsterName = {
     Text = "海中之物"
   },
   MonsterConfig_14092_Desc = {
-    Text = "变形者们选择了这幅躯壳，灵活而坚韧。当心它们的寄生攻击。"
+    Text = "变形者们选择了这副躯壳，灵活而坚韧。当心它们的寄生攻击。"
   },
   MonsterConfig_14092_MonsterName = {
     Text = "海中之物"
@@ -2002,8 +2002,92 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "哈提猎群"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "「巨噬蠕虫」"
+  MonsterConfig_150109_Desc = {
+    Text = "祂是愿望。祂是暴食。祂是贪婪。\n祂是山。"
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "「山之蠕虫」"
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "器皿融蚀怪"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "器皿融蚀怪"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "临时文本"
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "植物融蚀怪B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "临时文本"
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "植物融蚀怪A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "临时文本"
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "植物融蚀怪精英"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "临时文本"
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "植物融蚀怪首领"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "临时文本"
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "植物融蚀怪A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "临时文本"
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "植物融蚀怪B"
+  },
+  MonsterConfig_153213_MonsterName = {
+    Text = "涅芙蕾亚"
+  },
+  MonsterConfig_153987_MonsterName = {
+    Text = "临时占位文本"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "临时占位文本"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "临时占位文本"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "临时文本"
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "临时文本"
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "临时文本"
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "临时文本"
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "临时文本"
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "临时文本"
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "临时文本"
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "临时文本"
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "临时占位文本"
   },
   MonsterConfig_20789_Desc = {
     Text = "被融蚀浆蚀化的弥萨格学生，形貌凄惨。"

@@ -91,6 +91,12 @@ function AbyssController:ReqAbyssRankData(seasonTid, startIndex, count, onSucces
   RankController.Instance:QueryRankData(RankDefine.RankType.AbyssChallenge, seasonTid, startIndex, count, onSuccess, nil, onFail)
 end
 
+function AbyssController:ReqAbyssFriendRankData(seasonTid, startIndex, count, onSuccess, onFail)
+  startIndex = startIndex or 1
+  count = count or AbyssExtModel.Instance:GetRankReqInterval()
+  RankController.Instance:QueryRankData(RankDefine.RankType.FriendAbyssChallenge, seasonTid, startIndex, count, onSuccess, nil, onFail)
+end
+
 function AbyssController:ReqAbyssRankRecordData(playerUid, activityTid, stageGroupTid)
   local paramTable = {
     Type = "abyssChallenge",

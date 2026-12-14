@@ -2495,6 +2495,45 @@ local Charge = readonly({
       US = 29.99
     }),
     PCExclusive = 0
+  },
+  [153710] = {
+    ID = 153710,
+    CnID = "充值@GooglePlay奖励_67377",
+    BaseSortID = 63,
+    Name = "Charge_153710_Name|无形者的礼券",
+    Type = 5,
+    SubType = "GooglePlayReward",
+    PayCode = "com.z1.wqqy.google.reward.cosmetic_ticket",
+    ItemGet = readonly({
+      [67377] = 25
+    }),
+    PCExclusive = 0
+  },
+  [153709] = {
+    ID = 153709,
+    CnID = "充值@GooglePlay奖励_9803",
+    BaseSortID = 64,
+    Name = "Charge_153709_Name|特批药剂",
+    Type = 5,
+    SubType = "GooglePlayReward",
+    PayCode = "com.z1.wqqy.google.reward.energy_potion",
+    ItemGet = readonly({
+      [9803] = 2
+    }),
+    PCExclusive = 0
+  },
+  [153711] = {
+    ID = 153711,
+    CnID = "充值@GooglePlay奖励_10108",
+    BaseSortID = 65,
+    Name = "Charge_153711_Name|蔷薇金券",
+    Type = 5,
+    SubType = "GooglePlayReward",
+    PayCode = "com.z1.wqqy.google.reward.gold",
+    ItemGet = readonly({
+      [10108] = 10000
+    }),
+    PCExclusive = 0
   }
 })
 return Charge

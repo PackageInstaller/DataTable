@@ -278,11 +278,9 @@ function M.get_download_exper_time_over()
   local state = get_state_manager().get_cloud_state_info()
   local is_download_finish = state.download_state.state == "complete"
   if is_download_finish then
-    do return end
-    return M.get_down_finish_with_no_exp_time
+    return M.get_down_finish_with_no_exp_time()
   else
-    do return end
-    return M.get_exp_time_over_with_download_unfinish
+    return M.get_exp_time_over_with_download_unfinish()
   end
 end
 

@@ -28,8 +28,7 @@ local function createChargeMainPanelState()
   end
   
   function state.productList()
-    do return SdkMgr.Instance.GetProductList end
-    return SdkMgr.Instance.GetProductList, SdkMgr.Instance
+    return SdkMgr.Instance:GetProductList()
   end
   
   return state

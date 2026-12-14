@@ -63,8 +63,7 @@ function Utils.GetQZCurResVersion()
 end
 
 function Utils.GetArchiveName()
-  do return end
-  return Utils.GetQZResKey, nil
+  return Utils.GetQZResKey()
 end
 
 function Utils.GetApplicationPersistenDataPath()
@@ -156,8 +155,7 @@ function Utils.GetGamePlatform()
     local modeAffix = __IsDebug and "debug" or "release"
     local key = string.format("PlatformCode_%s_%s", publishRegion, modeAffix)
     print("[test] GetGamePlatform:", key, DT.GetConstant(key), debug.traceback())
-    do return DT.GetConstant end
-    return DT.GetConstant, key, key, DT.GetConstant(key), debug.traceback()
+    return DT.GetConstant(key)
   else
     return pcode
   end
@@ -190,8 +188,7 @@ function Utils.ReadJsonCache(fileName)
     JSON = require("ejoysdk_lua.ejoysdk_json")
   end
   local text = CS.Framework.AssetLoadUtil.OnReadGameFile(fileName)
-  do return JSON.decode end
-  return JSON.decode, text
+  return JSON.decode(text)
 end
 
 function Utils.SetClearResTag(needClearRes)

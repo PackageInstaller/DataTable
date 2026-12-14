@@ -13,20 +13,16 @@ function DBGTeamCareerItem:OnBind(binder)
   self.model = binder:createModel(DBGTeamCareerItemModel, self.schoolId, self.enable)
   local model = self.model
   binder:BindToText(self.ui.Text_Active_Describe, function()
-    do return model.GetSchoolContent end
-    return model.GetSchoolContent, model
+    return model:GetSchoolContent()
   end, nil, nil, true)
   binder:BindToText(self.ui.Text_Lock_Describe, function()
-    do return model.GetSchoolContent end
-    return model.GetSchoolContent, model
+    return model:GetSchoolContent()
   end, nil, nil, true)
   binder:BindToText(self.ui.Text_Active_Name, function()
-    do return model.GetSchoolTitle, model end
-    return model.GetSchoolTitle, model, self.isPvp
+    return model:GetSchoolTitle(self.isPvp)
   end)
   binder:BindToText(self.ui.Text_Lock_Name, function()
-    do return model.GetSchoolTitle, model end
-    return model.GetSchoolTitle, model, self.isPvp
+    return model:GetSchoolTitle(self.isPvp)
   end)
   binder:BindToVisible(self.ui.Group_Activate, function()
     return model.enable

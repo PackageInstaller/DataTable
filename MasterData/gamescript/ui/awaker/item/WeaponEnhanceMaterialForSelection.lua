@@ -11,18 +11,15 @@ end
 function WeaponEnhanceMaterialForSelection:OnBind(binder)
   self.binder = binder
   binder:BindToImage(self.ui.Icon_Article, function()
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, self.mtrl.tid
+    return ItemDataUtils.GetItemIcon(self.mtrl.tid)
   end)
   binder:BindToImage(self.ui.Image_Quality, function()
     local config = DT.Item[self.mtrl.tid]
-    do return ItemDataUtils.GetCommonItemBottomQualityFrame, config end
-    return ItemDataUtils.GetCommonItemBottomQualityFrame, config, self.ui.Image_Bg_Black
+    return ItemDataUtils.GetCommonItemBottomQualityFrame(config, self.ui.Image_Bg_Black)
   end)
   binder:BindToText(self.ui.Text_Article_Number, function()
     if self.mtrl.isWeapon then
-      do return string.format, "Lv.%s" end
-      return string.format, "Lv.%s", self.mtrl.enhanceLevel
+      return string.format("Lv.%s", self.mtrl.enhanceLevel)
     else
       return self.mtrl.count
     end

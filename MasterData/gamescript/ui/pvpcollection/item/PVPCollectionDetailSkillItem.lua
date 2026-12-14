@@ -16,7 +16,7 @@ function PVPCollectionDetailSkillItem:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Card, System.fn(self, self._OnClick))
   binder:BindToVisible(self.ui.Image_Selected, System.fn(self, self._OnSelect))
   binder:BindToVisible(self.ui.Group_Sheet, System.fn(self, self._IsNumVisible))
-  local comp = AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_Name)
+  local comp = AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_Name, 0, 0, 0, nil, true, true)
   if comp then
     comp:SetBtn(self.ui.Btn_Card)
   end
@@ -43,8 +43,7 @@ function PVPCollectionDetailSkillItem:_GetSkillName()
   if not skillConfig then
     return
   end
-  do return BattleSkillUtils.GetSkillName, skillConfig, 0 end
-  return BattleSkillUtils.GetSkillName, skillConfig, 0, 0
+  return BattleSkillUtils.GetSkillName(skillConfig, 0, 0)
 end
 
 function PVPCollectionDetailSkillItem:_GetSkillCardNumText()
@@ -52,8 +51,7 @@ function PVPCollectionDetailSkillItem:_GetSkillCardNumText()
   if not cardNum or cardNum <= 0 then
     return
   end
-  do return ItemNumUtils.GetStr end
-  return ItemNumUtils.GetStr, cardNum
+  return ItemNumUtils.GetStr(cardNum)
 end
 
 function PVPCollectionDetailSkillItem:_GetSkillCardNum()
@@ -67,8 +65,7 @@ end
 
 function PVPCollectionDetailSkillItem:_OnSelect()
   if self.data and self.data.isSelectFunc then
-    do return end
-    return self.data.isSelectFunc
+    return self.data.isSelectFunc()
   end
 end
 

@@ -373,13 +373,13 @@ local Text_MonsterConfig = readonly({
     Text = "\"Stellar Rift: Gaze of Sorrow\""
   },
   MonsterConfig_123647_Desc = {
-    Text = "The Singer among the Stars, but her beautiful voice only rises to lull her sister to sleep."
+    Text = "A singer among the stars, but her beautiful voice only rises to lull her sister to sleep."
   },
   MonsterConfig_123647_MonsterName = {
     Text = "\"The Singer\""
   },
   MonsterConfig_124068_Desc = {
-    Text = "The \"misfortune\" that can plunder countless lives. She would be willing to sacrifice everything for her sister's happiness."
+    Text = "The \"misfortune\" that can plunder countless lives, She is willing to sacrifice everything for her sister's happiness."
   },
   MonsterConfig_124068_MonsterName = {
     Text = "Starborne Sprout"
@@ -394,7 +394,7 @@ local Text_MonsterConfig = readonly({
     Text = "The \"misfortune\" that can plunder countless lives, She is willing to sacrifice everything for her sister's happiness."
   },
   MonsterConfig_124838_MonsterName = {
-    Text = "\"Starborne Sprout\""
+    Text = "Starborne Sprout"
   },
   MonsterConfig_125901_Desc = {
     Text = "Guardian of the Gate of Extremes, an existence beyond time and space, a symbol of absolute wisdom."
@@ -439,19 +439,19 @@ local Text_MonsterConfig = readonly({
     Text = "Abyssal Spider"
   },
   MonsterConfig_128017_Desc = {
-    Text = "The arachnid forms of Arachne’s Maids, once human. They carry the strands of destiny, weaving a boundless web for their mistress."
+    Text = "The arachnid forms of Arachne's Maids, once human. They carry the strands of destiny, weaving a boundless web for their mistress."
   },
   MonsterConfig_128017_MonsterName = {
     Text = "Leng Spider"
   },
   MonsterConfig_128018_Desc = {
-    Text = "The arachnid forms of Arachne’s Maids, once human. They carry the strands of destiny, weaving a boundless web for their mistress."
+    Text = "The arachnid forms of Arachne's Maids, once human. They carry the strands of destiny, weaving a boundless web for their mistress."
   },
   MonsterConfig_128018_MonsterName = {
     Text = "Leng Spider"
   },
   MonsterConfig_128019_Desc = {
-    Text = "The arachnid forms of Arachne’s Maids, once human. They carry the strands of destiny, weaving a boundless web for their mistress."
+    Text = "The arachnid forms of Arachne's Maids, once human. They carry the strands of destiny, weaving a boundless web for their mistress."
   },
   MonsterConfig_128019_MonsterName = {
     Text = "Leng Spider"
@@ -545,10 +545,10 @@ local Text_MonsterConfig = readonly({
     Text = "\"Lord of Necrovia\""
   },
   MonsterConfig_129786_Desc = {
-    Text = "The guardian of the entrance to the Eternal Kingdom, the lighthouse guiding those who return home."
+    Text = "The guardian of the Eternal Kingdom's gate, a lighthouse for homebound souls."
   },
   MonsterConfig_129786_MonsterName = {
-    Text = "\"Primordial Believer\""
+    Text = "\"Primordial Devoutee\""
   },
   MonsterConfig_129787_Desc = {
     Text = "She is elusive, intimately familiar with every alley in the East District; she is the \"Scuttler\"."
@@ -639,13 +639,13 @@ local Text_MonsterConfig = readonly({
     Text = "\"Web of Betrayal\" Nefraea"
   },
   MonsterConfig_131179_Desc = {
-    Text = "Transformed from humans, they are the spider-form handmaidens of Arachne. They bear the threads of fate, weaving for Arachne that boundless, vast web."
+    Text = "The arachnid forms of Arachne's Maids, once human. They carry the strands of destiny, weaving a boundless web for their mistress."
   },
   MonsterConfig_131179_MonsterName = {
     Text = "Leng Spider"
   },
   MonsterConfig_131180_Desc = {
-    Text = "Transformed from humans, they are the spider-form handmaidens of Arachne. They bear the threads of fate, weaving for Arachne that boundless, vast web."
+    Text = "The arachnid forms of Arachne's Maids, once human. They carry the strands of destiny, weaving a boundless web for their mistress."
   },
   MonsterConfig_131180_MonsterName = {
     Text = "Leng Spider"
@@ -654,16 +654,16 @@ local Text_MonsterConfig = readonly({
     Text = "Fragments of a broken fate cast into the Abyssal Prison, coalesced into arachnid forms by the will of Nefraea."
   },
   MonsterConfig_131181_MonsterName = {
-    Text = "Abyssal Spider Cluster"
+    Text = "Abyssal Spider"
   },
   MonsterConfig_131182_Desc = {
     Text = "Fragments of a broken fate cast into the Abyssal Prison, coalesced into arachnid forms by the will of Nefraea."
   },
   MonsterConfig_131182_MonsterName = {
-    Text = "Abyssal Spider Cluster"
+    Text = "Abyssal Spider"
   },
   MonsterConfig_131183_Desc = {
-    Text = "Transformed from humans, they are the spider-form handmaidens of Arachne. They bear the threads of fate, weaving for Arachne that boundless, vast web."
+    Text = "The arachnid forms of Arachne's Maids, once human. They carry the strands of destiny, weaving a boundless web for their mistress."
   },
   MonsterConfig_131183_MonsterName = {
     Text = "Leng Spider"
@@ -672,7 +672,7 @@ local Text_MonsterConfig = readonly({
     Text = "Fragments of a broken fate cast into the Abyssal Prison, coalesced into arachnid forms by the will of Nefraea."
   },
   MonsterConfig_131184_MonsterName = {
-    Text = "Abyssal Spider Cluster"
+    Text = "Abyssal Spider"
   },
   MonsterConfig_131246_Desc = {
     Text = "Death is the only gift she can offer you."
@@ -687,22 +687,22 @@ local Text_MonsterConfig = readonly({
     Text = "Leng Spider Cluster"
   },
   MonsterConfig_131421_Desc = {
-    Text = "They mimic the gait of Leng Spiders, yet have no threads to cling to. Masterless servants, attending to a future that has already been erased."
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "Abyssal Spider Cluster"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "A swarm of Leng Spiders, the very fibers of the Web of Fate. When these myriad bodies coalesce, they become fate itself."
   },
-  MonsterConfig_131422_MonsterName = {
+  MonsterConfig_131421_MonsterName = {
     Text = "Leng Spider Cluster"
   },
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131422_Desc = {
     Text = "They mimic the gait of Leng Spiders, yet have no threads to cling to. Masterless servants, attending to a future that has already been erased."
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "Abyssal Spider Cluster"
+  },
+  MonsterConfig_131423_Desc = {
+    Text = "A swarm of Leng Spiders, the very fibers of the Web of Fate. When these myriad bodies coalesce, they become fate itself."
+  },
+  MonsterConfig_131423_MonsterName = {
+    Text = "Leng Spider Cluster"
   },
   MonsterConfig_131424_Desc = {
     Text = "A swarm of Leng Spiders, the very fibers of the Web of Fate. When these myriad bodies coalesce, they become fate itself."
@@ -711,10 +711,10 @@ local Text_MonsterConfig = readonly({
     Text = "Leng Spider Cluster"
   },
   MonsterConfig_131425_Desc = {
-    Text = "A swarm of Leng Spiders, the very fibers of the Web of Fate. When these myriad bodies coalesce, they become fate itself."
+    Text = "They mimic the gait of Leng Spiders, yet have no threads to cling to. Masterless servants, attending to a future that has already been erased."
   },
   MonsterConfig_131425_MonsterName = {
-    Text = "Leng Spider Cluster"
+    Text = "Abyssal Spider Cluster"
   },
   MonsterConfig_131426_Desc = {
     Text = "They mimic the gait of Leng Spiders, yet have no threads to cling to. Masterless servants, attending to a future that has already been erased."
@@ -735,16 +735,16 @@ local Text_MonsterConfig = readonly({
     Text = "Abyssal Spider Cluster"
   },
   MonsterConfig_131429_Desc = {
-    Text = "They mimic the gait of Leng Spiders, yet have no threads to cling to. Masterless servants, attending to a future that has already been erased."
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "Abyssal Spider Cluster"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "A swarm of Leng Spiders, the very fibers of the Web of Fate. When these myriad bodies coalesce, they become fate itself."
   },
-  MonsterConfig_131430_MonsterName = {
+  MonsterConfig_131429_MonsterName = {
     Text = "Leng Spider Cluster"
+  },
+  MonsterConfig_131430_Desc = {
+    Text = "They mimic the gait of Leng Spiders, yet have no threads to cling to. Masterless servants, attending to a future that has already been erased."
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "Abyssal Spider Cluster"
   },
   MonsterConfig_131431_Desc = {
     Text = "They mimic the gait of Leng Spiders, yet have no threads to cling to. Masterless servants, attending to a future that has already been erased."
@@ -765,7 +765,7 @@ local Text_MonsterConfig = readonly({
     Text = "Fractured Matriarch"
   },
   MonsterConfig_131442_Desc = {
-    Text = "Once a weaver of curtains and the closest confidante at Arachne’s side. She may have once understood the Goddess of Fate’s designs, but after eons in the Abyssal Prison, all that remains within this hollow shell is madness and hatred."
+    Text = "Once a weaver of curtains and the closest confidante at Arachne's side. She may have once understood the Goddess of Fate's designs, but after eons in the Abyssal Prison, all that remains within this hollow shell is madness and hatred."
   },
   MonsterConfig_131442_MonsterName = {
     Text = "\"Fatebound\""
@@ -813,37 +813,37 @@ local Text_MonsterConfig = readonly({
     Text = "Fractured Matriarch"
   },
   MonsterConfig_131629_Desc = {
-    Text = "The Dream Core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive."
+    Text = "The core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive."
   },
   MonsterConfig_131629_MonsterName = {
     Text = "Silkwraith Matriarch"
   },
   MonsterConfig_131630_Desc = {
-    Text = "The Dream Core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive."
+    Text = "The core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive."
   },
   MonsterConfig_131630_MonsterName = {
     Text = "Fractured Matriarch"
   },
   MonsterConfig_131631_Desc = {
-    Text = "The Dream Core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive."
+    Text = "The core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive."
   },
   MonsterConfig_131631_MonsterName = {
     Text = "Silkwraith Matriarch"
   },
   MonsterConfig_131632_Desc = {
-    Text = "The Dream Core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive."
+    Text = "The core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive."
   },
   MonsterConfig_131632_MonsterName = {
     Text = "Fractured Matriarch"
   },
   MonsterConfig_131633_Desc = {
-    Text = "The Dream Core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive."
+    Text = "The core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive."
   },
   MonsterConfig_131633_MonsterName = {
     Text = "Fractured Matriarch"
   },
   MonsterConfig_131634_Desc = {
-    Text = "The Dream Core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive."
+    Text = "The core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive."
   },
   MonsterConfig_131634_MonsterName = {
     Text = "Silkwraith Matriarch"
@@ -917,7 +917,7 @@ local Text_MonsterConfig = readonly({
     Text = "Leng Spider Maid"
   },
   MonsterConfig_131888_Desc = {
-    Text = "Once a weaver of curtains and the closest confidante at Arachne’s side. She may have once understood the Goddess of Fate’s designs, but after eons in the Abyssal Prison, all that remains within this hollow shell is madness and hatred."
+    Text = "Once a weaver of curtains and the closest confidante at Arachne's side. She may have once understood the Goddess of Fate's designs, but after eons in the Abyssal Prison, all that remains within this hollow shell is madness and hatred."
   },
   MonsterConfig_131888_MonsterName = {
     Text = "\"Fatebound\""
@@ -1040,7 +1040,7 @@ local Text_MonsterConfig = readonly({
     Text = "Ordinary follower of the Church of the Lightbearers. Blindly worships the destruction proclaimed in their doctrine."
   },
   MonsterConfig_13970_MonsterName = {
-    Text = "Lightbearer Followers"
+    Text = "Lightbearer Follower"
   },
   MonsterConfig_13971_Desc = {
     Text = "It is said to possess two hearts that beat as one. No one knows what will happen if one of them is pierced."
@@ -1483,10 +1483,10 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_14056_MonsterName = {Text = "Top Hat"},
   MonsterConfig_140572_Desc = {
-    Text = "Steadfast supporter, this is all the imagery she could create."
+    Text = "A steadfast supporter—this is the fullest image she can project."
   },
   MonsterConfig_140572_MonsterName = {
-    Text = "Dissolution: The Poet"
+    Text = "Dissolution - The Poet"
   },
   MonsterConfig_14057_Desc = {
     Text = "A sailor who once sank into the deep sea alongside a cargo ship. His tear of anguish has merged with the vessel, never to part."
@@ -1495,16 +1495,16 @@ local Text_MonsterConfig = readonly({
     Text = "Sailor's Lament"
   },
   MonsterConfig_140581_Desc = {
-    Text = "In the poem's Cité, they follow in Colette's footsteps."
+    Text = "In the poem of Cité, they follow the footsteps of Colette."
   },
   MonsterConfig_140581_MonsterName = {
-    Text = "Dissolution: Follower"
+    Text = "Dissolution - The Follower"
   },
   MonsterConfig_140582_Desc = {
-    Text = "In the poem's Cité, they yearn for Colette's grace."
+    Text = "In the poem of Cité, they yearn for Colette's grace."
   },
   MonsterConfig_140582_MonsterName = {
-    Text = "Dissolution: Thirster"
+    Text = "Dissolution - The Thirster"
   },
   MonsterConfig_14058_Desc = {
     Text = "The memory of sailors who sank with their cargo is etched into the ship's timbers, never to fade."
@@ -1535,7 +1535,9 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_14063_Desc = {
     Text = "She is elusive, intimately familiar with every alley in the East District; she is the \"Scuttler\"."
   },
-  MonsterConfig_14063_MonsterName = {Text = "\"Scuttler\""},
+  MonsterConfig_14063_MonsterName = {
+    Text = "\"The Scuttler\""
+  },
   MonsterConfig_14064_Desc = {
     Text = "A mighty warrior wielding a heavy blade with the strength of a giant."
   },
@@ -1575,7 +1577,7 @@ local Text_MonsterConfig = readonly({
     Text = "The Supplicant"
   },
   MonsterConfig_140713_Desc = {
-    Text = "Aｬn uNﾃrecﾗog爨niZﾑabｨle mAﾅss of fLeｷsH rEﾉeKﾎ靇iNg oF f8Oｬul oDﾑoRｦ, yet iNﾒeXｩpLiﾇc驫Ab7ly dﾘrAﾝWn tｱo Yﾏou."
+    Text = "Aｬn uNﾃrecﾗogψniZﾑabｨle mAﾅss of fLeｷsH rEﾉeKﾎ‡iNg oF f8Oｬul oDﾑoRｦ, yet iNﾒeXｩpLiﾇc§Ab7ly dﾘrAﾝWn tｱo Yﾏou."
   },
   MonsterConfig_140713_MonsterName = {
     Text = "BiｦzA7ﾋrRe FlEｸﾅSh"
@@ -1852,7 +1854,7 @@ local Text_MonsterConfig = readonly({
     Text = "O fledgling of tender years, before you have even learned to fly, the cage has already marked you."
   },
   MonsterConfig_147935_MonsterName = {
-    Text = "“Divus: The White Night”"
+    Text = "\"Divus: The White Night\""
   },
   MonsterConfig_148007_Desc = {
     Text = "O bloodthirsty monster, when she breaks her chains, she will whisper her wish for \"vengeance\" upon all the world."
@@ -2026,8 +2028,92 @@ What it brings is only dread.]]
   MonsterConfig_149117_MonsterName = {
     Text = "The Hati Pack"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "\"The Gargantuan Worm\""
+  MonsterConfig_150109_Desc = {
+    Text = [[
+It is desire. It is gluttony. It is greed.
+It is the mountain.]]
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "\"Worm of the Mountain\""
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "Vessel Dissolver"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "Vessel Dissolver"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "Flora Dissolver B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "Flora Dissolver A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "Flora Dissolver Elite"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "Flora Dissolver Boss"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "Flora Dissolver A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "Flora Dissolver B"
+  },
+  MonsterConfig_153213_MonsterName = {Text = "Nefraea"},
+  MonsterConfig_153987_MonsterName = {
+    Text = "Temporary Placeholder Text"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "Temporary Placeholder Text"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "Temporary Placeholder Text"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "Suggested Translation"
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "Temporary Placeholder Text"
   },
   MonsterConfig_20789_Desc = {
     Text = "A student of Mythag corroded by D-Slime. Forms twisted, visages bleak."
@@ -2462,7 +2548,9 @@ What it brings is only dread.]]
   MonsterConfig_47981_Desc = {
     Text = "Born from the shadows, \"24\" despises all things weak—including mice."
   },
-  MonsterConfig_47981_MonsterName = {Text = "Shadow\"24\""},
+  MonsterConfig_47981_MonsterName = {
+    Text = "Shadow \"24\""
+  },
   MonsterConfig_48861_Desc = {
     Text = "A small monster with hooves, its body covered in mysterious markings. It vanishes instantly upon receiving a fatal blow."
   },
@@ -2610,7 +2698,7 @@ What it brings is only dread.]]
     Text = "The Awakened"
   },
   MonsterConfig_51698_Desc = {
-    Text = "She has given up resisting the erosion of \"Cataclysms,\" and the pollution of the spirit dimension has turned the once noble and powerful Awakener completely mad."
+    Text = "She has given up resisting the erosion of \"Cataclysm,\" and the pollution of the spirit dimension has turned the once noble and powerful Awakener completely mad."
   },
   MonsterConfig_51698_MonsterName = {
     Text = "\"Apostle of the Sea\""
@@ -2684,11 +2772,11 @@ What it brings is only dread.]]
   },
   MonsterConfig_56170_MonsterName = {Text = "Countess"},
   MonsterConfig_56172_Desc = {
-    Text = "In Cité's poetry, they follow Colette's path."
+    Text = "In the poem of Cité, they follow the footsteps of Colette."
   },
   MonsterConfig_56172_MonsterName = {Text = "Follower"},
   MonsterConfig_56173_Desc = {
-    Text = "In Cité's verse, they long for Colette's blessing."
+    Text = "In the poem of Cité, they yearn for Colette's grace."
   },
   MonsterConfig_56173_MonsterName = {
     Text = "The Thirster"
@@ -2700,7 +2788,7 @@ What it brings is only dread.]]
     Text = "\"Twin Contradiction\""
   },
   MonsterConfig_57143_Desc = {
-    Text = "The deity of Elworth, remade by the Lantern, ignites the eternal and undying Frostfire for the rebirth of the snow mountains."
+    Text = "The deity of Elworth, remade by the Lantern, ignites the eternal and undying Frostfire for the rebirth of the snowy mountains."
   },
   MonsterConfig_57143_MonsterName = {
     Text = "Aphoom-Zhah"
@@ -2913,22 +3001,22 @@ What it brings is only dread.]]
     Text = "A courageous and strong expedition member. Elworth's most beloved sacrifice."
   },
   MonsterConfig_65527_MonsterName = {
-    Text = "Snow Mountain's Cocoon"
+    Text = "snowy mountain's Cocoon"
   },
   MonsterConfig_65528_Desc = {
-    Text = "The snow mountain licked his flesh. The snow mountain devoured his bones. The snow mountain enslaves his soul, seeking the next sacrifice."
+    Text = "The snowy mountain licked his flesh. The snowy mountain devoured his bones. The snowy mountain enslaves his soul, seeking the next sacrifice."
   },
   MonsterConfig_65528_MonsterName = {
     Text = "Snow Offering"
   },
   MonsterConfig_65530_Desc = {
-    Text = "The snow mountain devoured those brave yet ignorant humans, leaving them no peace even in death."
+    Text = "The snowy mountain devoured those brave yet ignorant humans, leaving them no peace even in death."
   },
   MonsterConfig_65530_MonsterName = {
     Text = "Stranded Exploration Team"
   },
   MonsterConfig_65531_Desc = {
-    Text = "The snow mountain devoured those brave yet ignorant humans, leaving them no peace even in death."
+    Text = "The snowy mountain devoured those brave yet ignorant humans, leaving them no peace even in death."
   },
   MonsterConfig_65531_MonsterName = {
     Text = "Stranded Exploration Team"
@@ -3050,7 +3138,7 @@ What it brings is only dread.]]
     Text = "\"Gaze of Primordial Deceit\""
   },
   MonsterConfig_67706_Desc = {
-    Text = "\"All evil beliefs find their source in the Primal. Lower your heads. Believe in It. Worship It.\""
+    Text = "\"All evil beliefs find their source in the Primordial Doom. Lower your heads. Believe in It. Worship It.\""
   },
   MonsterConfig_67706_MonsterName = {
     Text = "\"Gaze of Primordial Heresy\""
@@ -3185,7 +3273,7 @@ What it brings is only dread.]]
     Text = "\"No, it won't happen... we have already tried so hard to survive...\""
   },
   MonsterConfig_73523_MonsterName = {
-    Text = "\"No way...\""
+    Text = "\"No Way...\""
   },
   MonsterConfig_73524_Desc = {
     Text = "She opens the abyss. She brings the apocalypse."
@@ -3494,9 +3582,11 @@ What it brings is only dread.]]
   MonsterConfig_96658_Desc = {
     Text = "In the poem of Cité, they yearn for Colette's grace."
   },
-  MonsterConfig_96658_MonsterName = {Text = "Thirster"},
+  MonsterConfig_96658_MonsterName = {
+    Text = "The Thirster"
+  },
   MonsterConfig_96659_Desc = {
-    Text = "Resolute supporter, this is the full imagery she can portray."
+    Text = "A steadfast supporter—this is the fullest image she can project."
   },
   MonsterConfig_96659_MonsterName = {Text = "The Poet"},
   MonsterConfig_96799_Desc = {
@@ -3509,7 +3599,7 @@ What it brings is only dread.]]
     Text = "When the Stars Are Right, He will end his eons-long slumber and return to His throne. Whether this is what He truly desires, however, remains unknown."
   },
   MonsterConfig_98056_MonsterName = {
-    Text = "Slumbering Sovereign"
+    Text = "\"Slumbering Sovereign\""
   },
   MonsterConfig_98118_Desc = {
     Text = "\"Dominion over countless fire spirits, The Living Flame shall descend from the heavens in amber flames. When He arrives, all things shall face equal death.\""

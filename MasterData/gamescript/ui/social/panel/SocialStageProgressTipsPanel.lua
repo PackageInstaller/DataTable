@@ -46,8 +46,7 @@ end
 function SocialStageProgressTipsPanel:_GetRankTitle(tid)
   local rankConfig = RankingBoardDataUtils.GetRankCfg(tid)
   if rankConfig then
-    do return LT.Text end
-    return LT.Text, rankConfig.Name
+    return LT.Text(rankConfig.Name)
   end
 end
 

@@ -85,7 +85,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_AbyssChallengeTipsTitle_CN = {Text = "Regeln"},
   LanguageConfig_AbyssChallengeTipsV2_CN = {
-    Text = "<Title:Fusionskatastrophe Sperrzone>\n\nDie Fusionskatastrophe Sperrzone ist ein Spielsystem mit hohem Schwierigkeitsgrad. Schutzherren müssen flexibel mehrere Herausforderungs-Lineups zusammenstellen, um so viele Trainingspunkte wie möglich zu verdienen und mehr Belohnungen zu erhalten.\n\n<Title:Grundregeln>\n\nDie Fusionskatastrophe Sperrzone ist in 5 Wellen unterteilt, die jeweils Stufen mit unterschiedlichen Schwierigkeitsgraden enthalten.\nNach dem Abschließen einer Stufe erhältst du die entsprechende Anzahl an Trainingspunkten, die du im Stufendetailbildschirm einsehen kannst.\nSobald die Trainingspunkte die festgelegten Anforderungen erreichen, kannst du neben Silberkern-Opfergaben und schwarzen Opfern auch die seltenen Materialien Urweltseelenkern und Essenz Urweltseelenkern erhalten! Dies sind mysteriöse Kerne, die aus dem Schwarzen Pool tief unter Misaq entstehen und das Stufenlimit eines Erweckers auf bis zu Stufe 90 anheben können!\nDie Fusionskatastrophe Sperrzone aktualisiert ihren Stufeninhalt und die Belohnungen regelmäßig – in der Regel alle 14 Tage. Nach dem Ende des aktuellen Zeitraums werden alle laufenden Herausforderungen des vorherigen Zeitraums sofort beendet, und nicht abgeholte Belohnungen können nicht mehr erhalten werden. Schutzherren, denkt daran, Herausforderungen rechtzeitig abzuschließen und Belohnungen abzuholen~\n\n<Title:Besondere Regeln>\n\nDie Fusionskatastrophe Sperrzone hat eigene einzigartige Einschränkungsregeln: Derselbe Erwecker und dieselbe Posse oder Schicksräder mit demselben Namen können nicht mehr als einmal eingesetzt werden. Schutzherren können ihr Lineup für jede Herausforderung flexibel basierend auf den Start-Relikten, Gegnern und dem empfohlenen Level wählen.\nNach dem Abschließen einer Herausforderung können Schutzherren, die eine bessere Kombination gefunden haben, die Zurücksetzen-Funktion verwenden, um das Herausforderungs-Lineup der entsprechenden Stufe zurückzusetzen. Nach dem Zurücksetzen können Erwecker, Possen und Schicksräder erneut eingesetzt werden, aber die durch das Abschließen dieser Stufe verdienten Trainingspunkte werden ebenfalls abgezogen (dies hat keinen Einfluss auf den Belohnungsstatus).\nDu kannst Unterstützung 1 Mal in der Fusionskatastrophe Sperrzone verwenden. Der Unterstützungs-Erwecker und das Schicksrad unterliegen nicht den Einschränkungsregeln. Beim Zurücksetzen eines Herausforderungs-Lineups, das einen Unterstützungs-Erwecker enthält, wird auch 1 Nutzung der Unterstützung zurückgegeben.\nWährend einer Herausforderung kannst du einen Notfall-Gnosis-Körper verwenden, um beim Abschließen zu helfen. Jede Nutzung verbraucht 3 Notfall-Gnosis-Körper. Herausforderungen, die nach der Nutzung eines solchen abgeschlossen werden, werden besonders markiert, und Trainingspunkt-Belohnungen können weiterhin normal abgeholt werden, zählen jedoch nicht für die Rangliste.\n\n<Title:Zusatzherausforderung>\n\nNach dem Abschließen einer beliebigen Stufe kannst du die Zusatzherausforderung dieser Stufe freischalten und einem Test mit höherem Schwierigkeitsgrad begegnen.\nZusatzherausforderungen erfordern ein separat zusammengestelltes Herausforderungs-Lineup und unterliegen ebenfalls den Einschränkungsregeln: Derselbe Erwecker und dieselbe Posse oder Schicksräder mit demselben Namen können nicht mehr als einmal eingesetzt werden. Unterstützungsnutzungen werden mit normalen Herausforderungen geteilt (insgesamt 1 Nutzung in allen Modi).\nDas Abschließen einer Zusatzherausforderung gewährt 5 Trainingspunkte, die zu den Gesamttrainingspunkten des aktuellen Zeitraums zählen und dir helfen, mehr Belohnungen zu erhalten und dein Ranglistenranking zu verbessern.\nDu kannst die Zurücksetzen-Funktion verwenden, um das Zusatzherausforderungs-Lineup oder das normale Herausforderungs-Lineup separat zurückzusetzen.\nWenn du das normale Herausforderungs-Lineup nach dem Abschließen der Zusatzherausforderung zurücksetzt, wird das Zusatzherausforderungs-Lineup zum neuen normalen Herausforderungs-Lineup, der Fortschritt der Zusatzherausforderung wird zurückgesetzt, und die Trainingspunkte der Zusatzherausforderung werden abgezogen.\n\n<Title:Rangliste>\n\nDu kannst jetzt die Trainingspunkte-Rangliste für den aktuellen und vorherigen Zeitraum sowie die Abschluss-Informationen anderer Schutzherren in der Fusionskatastrophe Sperrzone einsehen, um Schutzherren Referenzinformationen bereitzustellen.\nDie Rangliste zeigt die Trainingspunkte und Abschluss-Informationen zum Zeitpunkt an, als die höchsten Trainingspunkte des aktuellen Zeitraums erzielt wurden. Zurücksetzen hat keinen Einfluss auf Rankings oder die Anzeige von Abschluss-Lineup-Informationen.\nBitte beachte, dass Trainingspunkte, die durch das Abschließen von Herausforderungen mit einem Notfall-Gnosis-Körper verdient wurden, besonders markiert werden und nicht für die Rangliste zählen."
+    Text = "<Title:Fusionskatastrophe Sperrzone>\n\nDie Fusionskatastrophe Sperrzone ist ein Spielsystem mit hohem Schwierigkeitsgrad. Schutzherren müssen flexibel mehrere Herausforderungsaufstellungen zusammenstellen, um so viele Trainingspunkte wie möglich zu verdienen und mehr Belohnungen zu erhalten.\n\n<Title:Minimalistische Regeln>\n\nDie Fusionskatastrophe Sperrzone ist in 5 Wellen unterteilt, von denen jede Stufen unterschiedlicher Schwierigkeitsgrade enthält.\nNach dem Abschließen einer Stufe kannst du die entsprechende Anzahl an Trainingspunkten erhalten, die im Bildschirm mit den Stufendetails eingesehen werden können.\nSobald die Trainingspunkte die angegebenen Anforderungen erreichen, kannst du neben Silberkern und schwarzes Opfer auch die seltenen Materialien Seelenkernsplitter, Urweltseelenkern und Seelenkernsplitter der Essenz erhalten! Dies sind geheimnisvolle Gnosis aus dem Schwarzen Pool tief unter Misaq, die die Stufenobergrenze eines Erweckers auf bis zu Stufe 90 anheben können!\nDie Fusionskatastrophe Sperrzone aktualisiert ihre Stufeninhalte und Belohnungen regelmäßig—in der Regel alle 14 Tage. Nach dem Ende des aktuellen Zeitraums werden alle laufenden Herausforderungen aus dem vorherigen Zeitraum sofort beendet, und nicht abgeholte Belohnungen können nicht mehr erhalten werden. Schutzherren, denkt daran, die Herausforderungen rechtzeitig abzuschließen und die Belohnungen einzufordern~\n\n<Title:Sonderregeln>\n\nDie Fusionskatastrophe Sperrzone hat ihre eigenen, einzigartigen Einschränkungsregeln: Derselbe Erwecker und dieselbe Posse oder Schicksräder mit demselben Namen können nicht mehr als einmal eingesetzt werden. Schutzherren können ihre Aufstellung für jede Herausforderung flexibel anhand der Start-Relikte, der Gegner und der empfohlenen Stufe auswählen.\nWenn ein Schutzherr nach dem Abschließen einer Herausforderung eine bessere Kombination findet, kann er die Zurücksetzen-Funktion verwenden, um die Herausforderungsaufstellung für die entsprechende Stufe zurückzusetzen. Nach dem Zurücksetzen können Erwecker, Possen und Schicksräder erneut eingesetzt werden, aber die durch das Abschließen dieser Stufe verdienten Trainingspunkte werden ebenfalls abgezogen (dies hat keinen Einfluss auf den Belohnungsstatus).\nDu kannst die Unterstützung in der Fusionskatastrophe Sperrzone 1-mal verwenden. Der Unterstützungs-Erwecker und das Schicksrad unterliegen nicht den Einschränkungsregeln. Wenn eine Herausforderungsaufstellung zurückgesetzt wird, die einen Unterstützungs-Erwecker enthält, wird auch 1 Einsatz der Unterstützung zurückerstattet.\nWährend einer Herausforderung kannst du einen Notfall-Gnosis-Körper verwenden, um das Abschließen zu erleichtern. Jeder Einsatz verbraucht 3 Notfall-Gnosis-Körper. Herausforderungen, die nach dem Einsatz eines solchen abgeschlossen werden, werden speziell markiert, und die Trainingspunkte-Belohnungen können weiterhin normal beansprucht werden, zählen jedoch nicht für die Bestenliste.\n\n<Title:Zusätzliche Herausforderung>\n\nNach dem Abschließen einer beliebigen Stufe kannst du die Zusätzliche Herausforderung dieser Stufe freischalten und dich einer Prüfung mit höherem Schwierigkeitsgrad stellen.\nZusätzliche Herausforderungen erfordern eine separat zusammengestellte Herausforderungsaufstellung und unterliegen ebenfalls Einschränkungsregeln: Derselbe Erwecker und dieselbe Posse oder Schicksräder mit demselben Namen können nicht mehr als einmal eingesetzt werden. Die Einsätze der Unterstützung werden mit den normalen Herausforderungen geteilt (insgesamt 1 Einsatz über alle Modi hinweg).\nDas Abschließen einer Zusätzlichen Herausforderung gewährt 5 Trainingspunkte, die zu den gesamten Trainingspunkten des aktuellen Zeitraums zählen und dir helfen, mehr Belohnungen einzufordern und deinen Rang auf der Bestenliste zu verbessern.\nDu kannst die Zurücksetzen-Funktion verwenden, um die Aufstellung für die Zusätzliche Herausforderung oder die normale Herausforderungsaufstellung separat zurückzusetzen.\nWenn du die normale Herausforderungsaufstellung nach dem Abschließen der Zusätzlichen Herausforderung zurücksetzt, wird die Aufstellung der Zusätzlichen Herausforderung zur neuen normalen Herausforderungsaufstellung, der Fortschritt der Zusätzlichen Herausforderung wird zurückgesetzt und die Trainingspunkte der Zusätzlichen Herausforderung werden abgezogen.\n\n<Title:Bestenliste>\n\nDu kannst jetzt die Bestenliste der Trainingspunkte für den aktuellen und vorherigen Zeitraum sowie die Abschlussinformationen anderer Schutzherren in der Fusionskatastrophe Sperrzone einsehen, was Schutzherren als nützliche Orientierung dient.\nDie Bestenliste zeigt die Trainingspunkte und Abschlussinformationen zu dem Zeitpunkt an, als die höchsten Trainingspunkte für den aktuellen Zeitraum erzielt wurden. Das Zurücksetzen hat keinen Einfluss auf die Platzierungen oder die Anzeige der Aufstellungsinformationen zum Abschluss.\nBitte beachte, dass Trainingspunkte, die durch das Abschließen von Herausforderungen unter Verwendung eines Notfall-Gnosis-Körpers verdient wurden, speziell markiert werden und nicht für die Bestenliste zählen."
   },
   LanguageConfig_AbyssChallengeTips_CN = {
     Text = "<Title:„Fusionskatastrophe Sperrzone“>\n·Die Fusionskatastrophe Sperrzone ist ein anspruchsvolles Spielsystem. Schutzherren müssen mehrere Herausforderungsteams flexibel zusammenstellen, um so viele Trainingspunkte wie möglich zu sammeln und dadurch mehr Belohnungen zu erhalten.\n\n<Title:„Grundregeln der Sperrzone“>\n·Die Fusionskatastrophe Sperrzone ist in 5 Wellen unterteilt, jede Welle enthält Level mit unterschiedlichen Schwierigkeitsgraden.\n·Nach dem Abschluss eines Levels erhält man eine entsprechende Anzahl an Trainingspunkten, die im Level-Detailmenü eingesehen werden können.\n·Wenn die Trainingspunkte die angegebene Anforderung erreichen, können neben „Silberkern“ und „schwarzem Opfer“ auch die seltenen Materialien „Urweltseelenkern“ und „Essenz Urweltseelenkern“ erhalten werden! Dies sind mysteriöse Seelenkerne aus den Tiefen des Schwarzen Pools von Misaq, die Erweckern helfen, ihre Levelobergrenze zu erhöhen – bis zu Level 90!\n·Die „Fusionskatastrophe Sperrzone“ wird regelmäßig mit neuen Level-Inhalten und Belohnungen aktualisiert, in der Regel alle 14 Tage. Nach Ablauf des aktuellen Zeitraums können nicht abgeholte Belohnungen nicht mehr erhalten werden. Schutzherren sollten daran denken, rechtzeitig abzuschließen und abzuholen~\n\n<Title:„Sonderregeln der Sperrzone“>\n·In der Fusionskatastrophe Sperrzone gelten einzigartige Einschränkungsregeln: Derselbe Erwecker und dieselbe Posse sowie gleichnamige Schicksräder können nicht erneut eingesetzt werden. Schutzherren können ihr Team für die Herausforderung flexibel anhand des anfänglichen Relikts, der Monster und des empfohlenen Levels auswählen.\n·Nach Abschluss einer Herausforderung können Schutzherren, die eine bessere Teamzusammenstellung entdecken, die Funktion „Zurücksetzen“ verwenden, um das Herausforderungsteam des entsprechenden Levels zurückzusetzen. Nach dem Zurücksetzen können Erwecker, Posse und Schicksrad erneut eingesetzt werden, jedoch werden die durch dieses Level erhaltenen Trainingspunkte abgezogen (beeinflusst den Belohnungsstatus nicht).\n·In der „Fusionskatastrophe Sperrzone“ kann 1 Mal Unterstützung eingesetzt werden. Der Unterstützungs-Erwecker und das Schicksrad unterliegen nicht den Einschränkungsregeln. Beim Zurücksetzen eines Herausforderungsteams mit einem Unterstützungs-Erwecker wird auch 1 Unterstützungseinsatz zurückgegeben.\n\n<Title:„Zusatzherausforderung“>\n·Nach dem Abschluss eines beliebigen Levels wird die „Zusatzherausforderung“ dieses Levels freigeschaltet, um einer noch schwierigeren Prüfung zu begegnen.\n·Für Zusatzherausforderungen muss ein separates Herausforderungsteam zusammengestellt werden, und es gelten ebenfalls die Einschränkungsregeln: Derselbe Erwecker und dieselbe Posse sowie gleichnamige Schicksräder können nicht erneut eingesetzt werden. Die Unterstützungsanzahl wird mit normalen Herausforderungen geteilt (insgesamt 1 Mal für den gesamten Spielmodus).\n·Das Abschließen einer Zusatzherausforderung bringt 5 Trainingspunkte, die in die Gesamttrainingspunkte des aktuellen Zeitraums einfließen und dabei helfen, mehr Belohnungen zu erhalten und den Ranglistenplatz zu verbessern.\n·Die Funktion „Zurücksetzen“ kann verwendet werden, um das Zusatzherausforderungsteam oder das normale Herausforderungsteam separat zurückzusetzen.\n·Wenn das normale Herausforderungsteam nach dem Abschluss der Zusatzherausforderung zurückgesetzt wird, wird das Zusatzherausforderungsteam zum neuen normalen Herausforderungsteam, der Fortschritt der Zusatzherausforderung wird gelöscht und die Trainingspunkte für den Zusatzabschluss werden abgezogen.\n\n<Title:„Rangliste“>\n·Es können jetzt die Trainingspunkte-Ranglisten des aktuellen und des vorherigen Zeitraums sowie die Abschlussinformationen anderer Schutzherren in der Fusionskatastrophe Sperrzone eingesehen werden, um Schutzherren als Referenz zu dienen.\n·Die Rangliste zeigt die Trainingspunkte und Abschlussinformationen an, die beim Erreichen der höchsten Trainingspunkte des aktuellen Zeitraums erzielt wurden. Das Zurücksetzen beeinflusst weder den Rang noch die Anzeige der Abschluss-Formationsinformationen."
@@ -131,7 +131,7 @@ local Text_LanguageConfig = readonly({
     Text = "Einjähriges Jubiläum"
   },
   LanguageConfig_ActivityMarkMouchetteCrossover_CN = {
-    Text = "Collaboration"
+    Text = "Zusammenarbeit"
   },
   LanguageConfig_ActivityMarkOneAndAHalfYears_CN = {
     Text = "1,5-jähriges Jubiläum"
@@ -219,7 +219,7 @@ local Text_LanguageConfig = readonly({
     Text = "Der aktuelle Bund ist gesperrt"
   },
   LanguageConfig_AlchemyDecomposeTrinketRuleContent_CN = {
-    Text = "1. Der Schutzherr kann hier das Bündnis zersetzen. Nach der Zersetzung kann es nicht wiederhergestellt werden. Bitte treffen Sie eine sorgfältige Wahl. \n 2. Wenn das aktuell ausgewählte Schicksalsrad ein verstärktes Bündnis enthält, muss der Schutzherr während der Zersetzung ein Quiz absolvieren. \n 3. Bündnisse, die derzeit in einer beliebigen “Formation“, “Bündniskonzept“ oder “Unterstützungs-Erweckung“ verwendet werden, können nicht zersetzt werden."
+    Text = "Hier kannst du ein Bündnis zerlegen. Da das Zerlegen unumkehrbar ist, wähle bitte mit Bedacht.\n2. Wenn das ausgewählte Bündnis verstärkt ist, musst du ein Quiz abschließen, um mit dem Zerlegen fortzufahren.\n3. Bündnisse, die derzeit in einer „Teamformation“ oder einem „Bündnisplan“ verwendet werden oder bei einem Erwecker ausgerüstet sind, können nicht zerlegt werden."
   },
   LanguageConfig_AlchemyDecomposeWeaponConfirmTIps_CN = {
     Text = "Diese Zersetzung ist enthalten <Blue:SSR-Level Rad des Schicksals oder gestapelte Räder>, der Ressourcenwert ist hoch, bestätigen Sie die Zersetzung, indem Sie im Eingabefeld <Blue:Die richtige Antwort> eingeben. Nach dem Klicken auf Bestätigen wird die Zersetzung durchgeführt"
@@ -306,7 +306,7 @@ local Text_LanguageConfig = readonly({
     Text = "Kampfunterstützung Regeln"
   },
   LanguageConfig_AwakerAssistRule_CN = {
-    Text = "·Bei der Durchführung von Fusionsruine, Verbotene Aufzeichnung, Traumtauchen, Transzendentes Wesen und anderen Spielmodi kann ein gegenseitig verbundener Hüter als Unterstützungserwecker ausgewählt werden. \n·Der Unterstützungserwecker muss die Einschränkungen des aktuellen Formationsreichs erfüllen; Unterstützungserwecker, die die Anforderungen nicht erfüllen, können nicht eingesetzt werden. Der Hüter kann die Formation anpassen und dann erneut antreten. \n·Einige Aktivitäten können zusätzliche spezielle Unterstützungsregeln haben. Bitte überprüfen Sie die “Aktivitätsbeschreibung“ dieser Veranstaltung für weitere Details."
+    Text = "Bei Spielmodi wie Fusionsruine, Verbotene Aufzeichnung, Traumtauchen und Transzendentes Wesen kannst du 1 Unterstützungs-Erwecker eines Schutzherrn, dem du gegenseitig folgst, als Kampfunterstützungseinheit auswählen.\nDer unterstützende Erwecker muss die Reichsbeschränkungen der aktuellen Formation erfüllen; jeder unterstützende Erwecker, der die Bedingungen nicht erfüllt, kann das Feld nicht betreten. Schutzherren können zurückkehren und die Formation vor der Teilnahme anpassen.\nEinige Events können zusätzliche besondere Regeln für die Kampfunterstützung haben. Einzelheiten findest du in der „Aktivitätsbeschreibung“ des jeweiligen Events."
   },
   LanguageConfig_AwakerChipChestPreviewTitle_CN = {
     Text = "Erwachte Fragmentvorschau"
@@ -325,7 +325,7 @@ local Text_LanguageConfig = readonly({
     Text = "Bestätigen, um Zeichen der Eintracht ×1 zu verwenden und die Somatische Synchronisation durchzuführen?"
   },
   LanguageConfig_AwakerFavorBreakThroughSuccessSubTip_CN = {
-    Text = "Synchro-Rate-Limit auf Lv{s1} erhöht"
+    Text = "Synchro-Rate-Limit auf Lv{s1}/{s2} erhöht"
   },
   LanguageConfig_AwakerFavorBreakThroughSuccessTip_CN = {
     Text = "Somatische Synchronisation abgeschlossen"
@@ -551,7 +551,7 @@ local Text_LanguageConfig = readonly({
     Text = "\n\n<Title:[Spezialaufgabe]>\n·Die Aktionsphase dieser Runde läuft von {s1} - {s2} (GMT+8). Erfülle Aufgaben, um doppelte Erfahrungspunkte für Spezialaufgaben zu sammeln und dein Aufgabenlevel schneller zu erhöhen.\n\n"
   },
   LanguageConfig_BPRuleTxt_CN = {
-    Text = "<Title:[Aufgabenart]>\n·In jeder Aufgabenausgabe wird der Grundkurs standardmäßig freigeschaltet, und der Schutzherr kann auch durch das Freischalten höherer Themen reichhaltigere Belohnungen erhalten.\n·Normalerweise dauert jede Aufgabenausgabe 28 Tage. Manchmal öffnet Misaq spezielle Aufgaben mit kürzerer Laufzeit. Während der Sonderaufgaben wird die erhaltene Aufgabenerfahrung verdoppelt, um dem Schutzherrn zu helfen, die aktuelle Aufgabe schneller abzuschließen!\n \n·Aufgaben mit 28 Tagen Laufzeit:\n ·Das Freischalten von „Höhere Themen \" erfordert „Quellflüssigkeit\" ×680, und man erhält sofort „Silberkern \"×680.\n ·Das Freischalten von „Kernthema\" erfordert „Quellflüssigkeit \"×1280, und man erhält sofort „Silberkern\" ×1460.\n ·Das Upgraden von „Fortg. Themen \" zu „Kernthema\" erfordert „Quellflüssigkeit \"×780, und man erhält sofort „Silberkern\" ×780.\n \n·Sonderaufgaben:\n ·Die während der Aufgabe erhaltene „Aufgabenerfahrung \" wird verdoppelt.\n ·Das Freischalten von „Höhere Themen\" erfordert „Quellflüssigkeit \"×680, und man erhält sofort „Silberkern\" ×680.\n ·Das Freischalten von „Kernthema \" erfordert „Quellflüssigkeit\" ×980, und man erhält sofort „Silberkern \"×1070.\n ·Das Upgraden von „Fortg. Themen\" zu „Kernthema \" erfordert „Quellflüssigkeit\" ×390, und man erhält sofort „Silberkern \"×390.\n\n<Title:[Kernthema-Privilegien]>\n·Nach dem Freischalten des „Kernthemas\" erhält man während der aktuellen Aufgabenausgabe Privilegien.\n·„Realitätsanfang \", „Unbefleckter Kern\", „Erfahrung \" und „Silberkern\" aus den kumulativen Belohnungen der „Einfaches Aktivion \" im „täglichen Training\" werden auf das 3-fache erhöht. Nach dem Kauf des „Kernthemas \" werden die zusätzlichen Multiplikatoranteile der bereits abgeholten kumulativen „Einfaches Aktivion\"-Belohnungen dieser Ausgabe nachgereicht.\n·Im Kampf kann „Zeitliche Rückkehr \" verwendet werden, um zu bereits erlebten Runden zurückzukehren.\n·Im „Phasenduell\" können alle Karten zeitlich begrenzt freigeschaltet werden.\n\n<Title:[Aufgabenlevel]>\n·Der Schutzherr kann durch das Abschließen von täglichem Training und Wöchentlicher Probe im Handbuch Aufgabenerfahrung sammeln, um das Aufgabenlevel zu erhöhen und reichhaltige Belohnungen zu erhalten.\n·„Tägliches Training \" wird um 9 Uhr aktualisiert, „Wöchentliche Probe\" wird jeden Montag um 9 Uhr(GMT+8) aktualisiert.\n·Sobald das Aufgabenlevel 50 erreicht, erhält man für jedes weitere Level eine zusätzliche Belohnung."
+    Text = "<Title:[Themenkategorien]>\nFür jede Ausgabe werden die Grundkurse standardmäßig freigeschaltet. Schutzherren können auch Höhere Themen freischalten, um eine größere Auswahl an Belohnungen zu erhalten.\nStandardausgaben dauern 28 Tage. Gelegentlich eröffnet Misaq Sonderthemen mit kürzerer Laufzeit; während dieser Events wird die Themen-Erfahrung verdoppelt, damit Schutzherren das Thema schneller abschließen können!\n<Blue:Standardthemen (28 Tage):>\nDas Freischalten von „Höheren Themen“ kostet 680 Silberkernquellflüssigkeit (du erhältst sofort 680 Silberkerne).\nDas Freischalten von „Kernthemen“ kostet 1280 Silberkernquellflüssigkeit (du erhältst sofort 1460 Silberkerne).\nDas Upgrade von „Fortgeschritten“ auf „Sammlung“ kostet 780 Silberkernquellflüssigkeit (du erhältst sofort 780 Silberkerne).\n<Blue:Sonderthemen:>\nDie während des Zeitraums erhaltene Themen-Erfahrung wird verdoppelt.\nDas Freischalten von „Höheren Themen“ kostet 680 Silberkernquellflüssigkeit (du erhältst sofort 680 Silberkerne).\nDas Freischalten von „Kernthemen“ kostet 980 Silberkernquellflüssigkeit (du erhältst sofort 1070 Silberkerne).\nDas Upgrade von „Fortgeschritten“ auf „Sammlung“ kostet 390 Silberkernquellflüssigkeit (du erhältst sofort 390 Silberkerne).\n<Title:[Vorteile von Kernthemen]>\nDas Freischalten von „Kernthemen“ gewährt für die Dauer der aktuellen Ausgabe bestimmte Vorteile:\nWährend dieser Saison des Themenprotokolls werden die Belohnungen für einfache Aktivionen (Realitätsanfänge, Unbefleckte Kerne, Silberkerne, Erfahrung) verdreifacht. (Wenn du das tägliche Training vor dem Kauf von „Sammlung“ abgeschlossen hast, erhältst du die 3×-Bonusbelohnungen rückwirkend.)\nDu kannst in Kämpfen „Zeitliche Rückkehr“ beliebig oft einsetzen, um zu vorherigen Zügen zurückzukehren.\nDu schaltest vorübergehend alle Karten in „Phasenduell“ frei.\n<Title:[Themen-Level]>\nSchutzherren erhalten Themen-Erfahrung durch das Abschließen von Themenaufgaben, um ihr Themen-Level zu erhöhen und Belohnungen abzuholen.\nDas tägliche Training wird um 09:00 Uhr aktualisiert, und die Wöchentliche Probe wird jeden Montag um 09:00 Uhr (GMT+8) aktualisiert.\nAb Level 50 erhältst du für jedes weitere Level eine zusätzliche Belohnung."
   },
   LanguageConfig_BPSingleChooseTitle_CN = {
     Text = "Bitte wählen Sie Ihre Belohnung"
@@ -567,7 +567,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_BPTaskTab_CN = {Text = "Aufgabe"},
   LanguageConfig_BPTimeFormat_CN = {
-    Text = "Verbleibend für diesen Zeitraum: {s1}"
+    Text = "Verbleibende Zeit dieser Periode: {s1}"
   },
   LanguageConfig_BackTrack_CN = {
     Text = "Rückverfolgung"
@@ -576,7 +576,13 @@ local Text_LanguageConfig = readonly({
     Text = "<Title:[Entwicklungsrücksetzung]>\nDiese Operation setzt alle Verbesserungen, Aufstiege, Fähigkeiten und den Gnostischen Fortschritt des Erweckers zurück. Alle verbrauchten Materialien und Goldmarken werden vollständig erstattet.\nAlle verbrauchten Materialien für die Aufwertung des Erweckers werden in eine gleichwertige Menge und Seltenheit von „Anfänger-Aufstiegsbox„, „Zwischenstufe-Aufstiegskiste„ und „Erweiterte Aufstiegsbox„ zurückgegeben. Sie können beliebige Materialien zur Aufwertung mit gleichwertiger Menge und Seltenheit wählen.\nAlle verbrauchten Materialien für die Fähigkeiten des Erweckers werden in eine gleichwertige Menge und Seltenheit von „Anfängerskillversorgung„, „Zwischenstufen-Fertigkeitsversorgung„ und „Erweiterte Fertigkeitsversorgung„ zurückgegeben. Sie können beliebige Materialien für Fähigkeiten mit gleichwertiger Menge und Seltenheit wählen.\nAlle verbrauchten „Glückskonfekt„, „Wachsfigur„, „schwarzer Verschluss„, „Dimensionskristall„ und „Frommländisches Heilig Herz„ werden in 30-facher Menge von „Mimetische Kristall„ zurückgegeben.\n<Title:[Erleuchtungsrücksetzung]>\nDiese Operation setzt den Erwachungsstatus des Erweckers zurück und entfernt auch die durch die Erweckung erreichte Stufengrenze. Alle verbrauchten Materialien werden vollständig zurückerstattet.\nAlle verbrauchten oder ungenutzten Erweckungsfragmente des Erweckers werden je nach Herkunft in unterschiedliche Gegenstände zurückgegeben.\nDie durch „Prototypenhorizont„ erhaltenen werden als „Prototypenhorizont„ zurückgegeben.\nDie durch zeitlich begrenzte Erweckung erhaltenen, die in limitierte Erwecker umgewandelt wurden, werden als „Seelenrückkehrkern„ zurückgegeben.\n„Doll„, „Ogier„, „Lotan„ werden „Ermittlungswappen„ *2500 zurückgegeben.\n„Ramona„ und „Ramona: Zeitverwittert„ werden als „Fragment: Ramona„ zurückgegeben.\nAigis, Aurita und Erica werden Fusionsperle *8000 zurückgegeben.\nDie auf andere Weise erhaltenen werden als Protoparadies zurückgegeben.\n\n<Title:[Zurück zum Ausgangspunkt]>\nDiese Operation setzt zusätzlich zu allen Effekten der „Entwicklungsrücksetzung„ auch den Erwecker selbst zurück und macht ihn in den nicht freigeschalteten Zustand.\nDie Schicksräder und Bündnisse, die der Erwecker ausgerüstet hat, werden entfernt, und das Profilbild wird auf nicht verfügbar gesetzt. Wenn es verwendet wird, wird es auf das Standardprofilbild gewechselt.\nDer Status der Belohnung für den Aufstieg des Erweckers, die Synchro-Rate und der Status der Belohnung für die Synchro-Rate bleiben erhalten und werden beim erneuten Erhalten des Erweckers vererbt.\nDer Erwecker selbst wird je nach Herkunft in unterschiedliche Gegenstände zurückgegeben. Limitierte Erwecker, die durch Zeitlich begrenzte Erweckung erhalten wurden, werden als „Seelenrückkehrkern„ zurückgegeben; die auf andere Weise erhaltenen werden als „Protoparadies„ zurückgegeben.\n<Title:[Gegenstandsbeschreibung]>\n„Anfänger-Aufstiegsbox„: Bei Verwendung kann einer von reines Bruchstück, Instinkt härten, Gedächtniskopie oder Kognitionsschablone gewählt werden.\n„Zwischenstufe-Aufstiegskiste„: Bei Verwendung kann einer von reines Dokument, Verzweiflung kühlen, Emotionskopie oder Geistervorlage gewählt werden.\n„Erweiterte Aufstiegsbox„: Bei Verwendung kann einer von reine Geheimgeschichte, Geist schärfen, Bewusstseinskopie oder Geistvorlage gewählt werden.\n„Anfängerskillversorgung„: Bei Verwendung kann einer von farbloses Kristallflügler, Niedrige Seelilie, getrocknetes Würmchen oder zerbrochener Mineraldolch gewählt werden.\n„Zwischenstufen-Fertigkeitsversorgung„: Bei Verwendung kann einer von Glitzernder Kristallfalter, Hochstielige Seelilie, Ursprünglicher Wurmcocon oder Meteoritenfragment gewählt werden.\n„Erweiterte Fertigkeitsversorgung„: Bei Verwendung kann einer von Chaoskristall, Yuin-ta Lilie, Sporenagglomerat oder Stern von Yucatán gewählt werden.\n„Prototypenhorizont„: Bei Verwendung kann ein Fragment eines bereits freigeschalteten SSR-Charakter-Erweckers gewählt werden.\n„Protoparadies„: Bei Verwendung kann ein Erwecker aus dem „Grenzgebietstudium„ gewählt werden.\n„Seelenrückkehrkern„: Bei Verwendung kann ein Erwecker aus dem „Grenzgebietstudium„, früheren Charakteraktivitäten und aktuellen Charakteraktivitäten gewählt werden."
   },
   LanguageConfig_BacktrackCannotSkipTips_CN = {
-    Text = "Unter Untersuchung, nicht in der Lage zu springen."
+    Text = "Untersucht, nicht in der Lage zu springen."
+  },
+  LanguageConfig_BacktrackDailyFreeTimesTips_CN = {
+    Text = "Tägliche kostenlose Versuche {s1}/{s2}"
+  },
+  LanguageConfig_BacktrackMoreTimesBtn_CN = {
+    Text = "Weitere Versuche"
   },
   LanguageConfig_BacktrackRedirectHint_CN = {
     Text = "Zum Freischalten"
@@ -953,6 +959,9 @@ Energieverbrauch reduziert: [ene_return]]=]
   LanguageConfig_BonusRuleContent_DoresainActivity_CN = {
     Text = "1. Schutzherren, die über einen bestimmten Erwecker oder ein Schicksalsrad verfügen (nicht erforderlich im Einsatz), können die “Seelenfestmahl“-Mission Belohnung “verrottete Handknochen“ mit einem zusätzlichen Drop-Bonus versehen. Die spezifischen Boni sind wie folgt: \n· Erwecker “Doresain“: Erwachen 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n· SSR Schicksalsrad “Kuss der Ruhe“: Stapelposition 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n· SR Schicksalsrad “Makabre Delikatessen“: Stapelposition 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n2. Die “Aktivitätsboni“ verschiedener Erwecker oder Schicksalsräder werden kumulativ berechnet."
   },
+  LanguageConfig_BonusRuleContent_GenesisOgierActivity_CN = {
+    Text = "1. Schutzherren, die bestimmte Erwecker oder Schicksräder besitzen (müssen nicht aufgestellt sein), können zusätzliche Drop-Boni für „Medaille der Vorzeit“ bei den Level-Missionsbelohnungen von „Suche nach dem Gral“ erhalten. Die genauen Boni lauten wie folgt:\nErwecker „Ogier: Eidgebunden“: Erwachen 0/1/2/3 oder höher, Bonus 20%/30%/40%/50%.\nSSR-Schicksrad „Immer der Sonne zugewandt“: Stapelposition 0/1/2/3 oder höher, Bonus 20%/30%/40%/50%.\nSR-Schicksrad „Im Schatten der Vergangenheit“: Stapelposition 0/1/2/3 oder höher, Bonus 20%/30%/40%/50%.\n2. „Event-Boni“ von verschiedenen Erweckern oder Schicksrädern werden kumulativ berechnet."
+  },
   LanguageConfig_BonusRuleContent_GenesisTinctActivity_CN = {
     Text = "1. Schutzherren, die bestimmte Erwecker oder Schicksräder besitzen (Einsatz nicht erforderlich), erhalten zusätzliche Dropboni für „Vorgeschlagene Übersetzung“ in den Stufenmissionsbelohnungen von „Vorgeschlagene Übersetzung“ (einschließlich Reproduktion). Die spezifischen Boni sind wie folgt:\nErwecker „Lotan: Cetarchon“: Erwachen 0/1/2/3 oder höher, Bonus 20%/30%/40%/50%.\nSSR-Schicksrad „Vorgeschlagene Übersetzung“: Stapelposition 0/1/2/3 oder höher, Bonus 20%/30%/40%/50%.\nSR-Schicksrad „Vorgeschlagene Übersetzung“: Stapelposition 0/1/2/3 oder höher, Bonus 20%/30%/40%/50%.\n2. „Eventboni“ von verschiedenen Erweckern oder Schicksrädern werden kumulativ berechnet."
   },
@@ -978,7 +987,7 @@ Energieverbrauch reduziert: [ene_return]]=]
     Text = "1. Hüter, die über spezifische Erwecker oder Schicksalsräder verfügen(keine Aufstellung erforderlich), können die Belohnungen der Quest „Mosk und Meer \" für „Muschel Nummer 1\", „Muschel Nummer 2 \" und „Muschel Nummer 3\" mit einem zusätzlichen Dropbonus versehen, die spezifischen Boni sind wie folgt: \n· Erwecker „Mosk \": Erwachen 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n· SSR Schicksalsrad „Fernes Eden\": Stapelposition 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n· SR Schicksalsrad „Eingesperrter Wahnsinn \": Stapelposition 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n2. Die „Aktivitätsboni\" verschiedener Erwecker oder Schicksalsräder werden additiv berechnet."
   },
   LanguageConfig_BonusRuleContent_MouchetteActivity_CN = {
-    Text = "1. Keeper mit bestimmten Erweckern oder Schicksalsrädern (nicht erforderlich, auf dem Feld zu sein) können zusätzliche Drop-Boni für „Nebel-Schale“, „Nebel-Traum“ und „Nebel-Essenz“ in den Belohnungen der Aufgabe „Lapse“ erhalten. Die spezifischen Boni sind wie folgt: \n· Erwecker „Mouchette“: Erleuchtung 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n· SSR Schicksalsrad „Weltuntergangs-Rampage“: Aufstieg 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n· SR Schicksalsrad „Licht der Intelligenz“: Aufstieg 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n2. Verschiedene Erwecker oder Schicksalsräder „Event-Boni“ werden additiv berechnet."
+    Text = "1. Schutzherr, der über einen bestimmten Erwecker oder Schicksalsrad verfügt(keine Aufstellung erforderlich), kann die Belohnungen der Quest „Verlorenes Selbst \" für „Blick des Nebels\", „Traum des Nebels \" und „Quelle des Nebels\" mit zusätzlichen Fallboni versehen, die wie folgt sind: \n· Erwecker „Mouchette \": Erwachen 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n· SSR Schicksalsrad „Massenmord bis zum Ende der Welt\": Stapelposition 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n· SR Schicksalsrad „Vernunftslaterne \": Stapelposition 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n2. Die „Aktivitätsboni\" verschiedener Erwecker oder Schicksalsräder werden kumulativ berechnet."
   },
   LanguageConfig_BonusRuleContent_MurphyActivity_CN = {
     Text = "1. Der Schutzherr hat bestimmte Erwecker oder Schicksalsräder (keine Aufstellung erforderlich), um die Belohnungen der “Dunkle Gebärmutter“-Levelaufgaben für “Unwissendes Ei“, “Wunschloses Ei“ und “Unersättliches Ei“ einen zusätzlichen Drop-Bonus (einschließlich Reproduktion) zu gewähren. Die spezifischen Boni sind wie folgt: \n· Erwecker “Murphy“: Erwachen 0/1/2/3 und mehr, Bonus 20%/30%/40%/50% \n· SSR Schicksalsrad “Verborgene Geburt“: Stapelposition 0/1/2/3 und mehr, Bonus 20%/30%/40%/50% \n· SR Schicksalsrad “Schlaf unter dem Gletscher“: Stapelposition 0/1/2/3 und mehr, Bonus 20%/30%/40%/50% \n2. Verschiedene Erwecker oder Schicksalsräder “Embryo-Bonus“ werden additiv berechnet."
@@ -1031,11 +1040,17 @@ Energieverbrauch reduziert: [ene_return]]=]
   LanguageConfig_BonusRuleContent_TuluActivity_CN = {
     Text = "1. Schutzherren, die über einen bestimmten Erwecker oder Schicksrad verfügen (nicht im Einsatz erforderlich), können die Belohnungen der “Tiefseeblick“-Aufgaben für “müde Gedanken“, “traurige Gedanken“ und “fröhliche Gedanken“ mit einem zusätzlichen Droprate-Bonus (einschließlich Reproduktion) versehen. Die spezifischen Boni sind wie folgt: \n· Erwecker “Tulu“: Erwachen 0/1/2/3 und mehr, Bonus 20%/30%/40%/50% \n· SSR Schicksrad “Hymne des Herrschers“: Stapelposition 0/1/2/3 und mehr, Bonus 20%/30%/40%/50% \n· SR Schicksrad “Thron aus Blauem Stein“: Stapelposition 0/1/2/3 und mehr, Bonus 20%/30%/40%/50% \n2. Die “Gedankenboni“ verschiedener Erwecker oder Schicksräder werden kumulativ berechnet."
   },
+  LanguageConfig_BonusRuleContent_TuluGodkingActivity_CN = {
+    Text = "1, Schutzherren, die bestimmte Erwecker oder Schicksräder besitzen (sie müssen nicht im Kampf eingesetzt werden), erhalten einen zusätzlichen Dropbonus auf „vorübergehender Text“ in den Belohnungen für Levelaufgaben in „vorübergehender Text“. Die Boni sind wie folgt:\n·Erwecker „Tulu: Herrscher“: Bei Erwachen 0/1/2/3 oder höher beträgt der Bonus 20%/30%/40%/50%.\n·SSR-Schicksrad „vorübergehender Text“: Bei Stapelposition 0/1/2/3 oder höher beträgt der Bonus 20%/30%/40%/50%.\n·SR-Schicksrad „vorübergehender Text“: Bei Stapelposition 0/1/2/3 oder höher beträgt der Bonus 20%/30%/40%/50%.\n2, Die „Aktivitätsboni“ verschiedener Erwecker oder Schicksräder werden additiv verrechnet."
+  },
+  LanguageConfig_BonusRuleContent_VivianActivity_CN = {
+    Text = "1、Besitzt der Schutzherr einen bestimmten Erwecker oder ein bestimmtes Schicksrad (Aufstellung nicht erforderlich), erhalten die Belohnungen des Levels „Krimiabend\" zusätzliche Drop-Boni für den „Schreckenskröten-Token\", den „Blasskröten-Token\" und den „Kröten-Schönheit-Token\". Die Boni im Einzelnen:\n·Erwecker „Vivian\": Erwachen 0/1/2/3 oder höher, Bonus 20%/30%/40%/50%.\n·SSR-Schicksrad „Das Rätsel der Seherin\": Stapelposition 0/1/2/3 oder höher, Bonus 20%/30%/40%/50%.\n·SR-Schicksrad „Sie und ihr Baumloch\": Stapelposition 0/1/2/3 oder höher, Bonus 20%/30%/40%/50%.\n2、Die Aktivitätsboni verschiedener Erwecker oder Schicksräder werden additiv berechnet."
+  },
   LanguageConfig_BonusRuleContent_WandaActivity_CN = {
     Text = "1. Schutzherren, die über einen bestimmten Erwecker oder Schicksalsrad (keine Aufstellung erforderlich) verfügen, können bei den Belohnungen der “Brennenden Gruppenfest“-Missionen zusätzliche Fallboni für “Ursprüngliches Schienbein“, “Kreisblättriger Ammonit“ und “Spiralruine“ erhalten (einschließlich Reproduktion). Die spezifischen Boni sind wie folgt: \n· Erwecker “Wanda“: Erwachen 0/1/2/3 und höher, Bonus 20%/30%/40%/50% \n· SSR Schicksalsrad “Edikt der Königin“: Stapelposition 0/1/2/3 und höher, Bonus 20%/30%/40%/50% \n· SR Schicksalsrad “Der Blick von Isarau“: Stapelposition 0/1/2/3 und höher, Bonus 20%/30%/40%/50% \n2. Die “Besonderen Boni“ verschiedener Erwecker oder Schicksalsräder werden additiv berechnet."
   },
   LanguageConfig_BonusRuleContent_XuActivity_CN = {
-    Text = "1. Hüter mit bestimmten Erweckern oder Schicksalsrädern (nicht erforderlich, um eingesetzt zu werden) können zusätzliche Drop-Boni für \"Birnensirupbonbons\" in den Belohnungen der \"Obsidian-Matriarchin\"-Aufgabe verdienen, mit folgenden spezifischen Boni: \n· Erwecker \"Xu\": Erleuchtung 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n· SSR Schicksalsrad \"Eitle Bedauern\": Aufstieg 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n· SR Schicksalsrad \"Magnolienverlockung\": Aufstieg 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n2. Die \"Eventboni\" von verschiedenen Erweckern oder Schicksalsrädern werden kumulativ berechnet."
+    Text = "1. Hüter, die über einen bestimmten Erwecker oder Schicksalsrad(keine Aufstellung erforderlich) verfügen, können einen zusätzlichen Drop-Bonus für „Birnenpaste \" in den Belohnungen der „Xuan-Nü ohne Form\"-Levelaufgaben erhalten. Die spezifischen Boni sind wie folgt: \n· Erwecker „Xu \": Erwachen 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n· SSR Schicksalsrad „verärgertes Stirnrunzeln\": Stapelposition 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n· SR Schicksalsrad „Magnolienköder \": Stapelposition 0/1/2/3 und mehr, Bonus 20%/30%/40%/50%. \n2. Verschiedene Erwecker oder Schicksalsräder werden in Form von kumulierten „Aktivitätsboni\" berechnet."
   },
   LanguageConfig_BonusRuleTitle_Activity_CN = {
     Text = "Bonusbeschreibung"
@@ -1291,6 +1306,9 @@ Erscheint zu Beginn des Kampfes in der Hand]]
   LanguageConfig_Card_Select_Discard_Tips2_CN = {
     Text = "Wähle 2 Karten zum Abwerfen"
   },
+  LanguageConfig_Card_Select_Exhaust_CN = {
+    Text = "Wähle eine Karte aus, die als Zutat in den Kessel kommt."
+  },
   LanguageConfig_Card_Select_Get_Tips1_CN = {
     Text = "Wähle 1 Karte und füge sie der Hand hinzu"
   },
@@ -1320,6 +1338,9 @@ Erscheint zu Beginn des Kampfes in der Hand]]
   },
   LanguageConfig_Card_Select_Get_Tips3_CN = {
     Text = "Wähle 3 Karten und füge sie der Hand hinzu"
+  },
+  LanguageConfig_Card_Select_Get_TipsMingWen_CN = {
+    Text = "Wähle 1 „Glyphe“, um sie deiner Hand hinzuzufügen, ihr „Behalten“ zu verleihen und ihre Kosten auf 0 zu setzen."
   },
   LanguageConfig_Card_Select_Get_Tips_Caroboo_CN = {
     Text = "Rate mal, hmm?"
@@ -1367,13 +1388,16 @@ Erscheint zu Beginn des Kampfes in der Hand]]
     Text = "Wähle eine Karte und füge sie deiner Hand hinzu, während die restlichen Karten im Ablagestapel platziert werden"
   },
   LanguageConfig_Card_Select_Get_Tipslaxiang_CN = {
-    Text = "Wähle eine Handkarte, deren Arithmetica-Verbrauch auf 0 gesetzt wird,"
+    Text = "Wähle 1 Karte auf der Hand und setze ihre Arithmetica-Kosten auf 0."
   },
   LanguageConfig_Card_Select_Get_Tipslengcai_CN = {
     Text = "Wähle ein erstaunliches Relikt"
   },
+  LanguageConfig_Card_Select_Get_Tipslianyao_CN = {
+    Text = "Wähle 1 Material aus und lege es in den „Brodelnden Kessel\"."
+  },
   LanguageConfig_Card_Select_Get_Tipspikeman1_CN = {
-    Text = "Wähle 1 Karte, um sie deiner Hand hinzuzufügen und gib ihr \"Erschöpfen\" und \"Behalten\"."
+    Text = "Wähle 1 Karte und füge sie deiner Hand hinzu, und verleihe ihr „Verbrauch\" und „Behalten\"."
   },
   LanguageConfig_Card_Select_Get_Tipspikeman2_CN = {
     Text = "Wähle und erhalte 1 Relikt der Pickman-Kreation, das zu Beginn der nächsten Runde entfernt wird."
@@ -1391,10 +1415,13 @@ Erscheint zu Beginn des Kampfes in der Hand]]
     Text = "Wähle einen Erinnerungseffekt und gib ihn frei."
   },
   LanguageConfig_Card_Select_Get_Unit4BossBuff_CN = {
-    Text = "Bitte wählen Sie 1 “Segen des heiligen Abbilds“ aus."
+    Text = "Wähle 1 Segen"
   },
   LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN = {
-    Text = "Wähle 1 “Der Segen des heiligen Abbilds“ und verwandle ihn in einen “Fluch“"
+    Text = "Wähle 1 Segen und verwandle ihn in einen Fluch"
+  },
+  LanguageConfig_Card_Select_Get_Unit7Resonance_CN = {
+    Text = "Verbrauche Gravur, um eine Fraktion einzuberufen."
   },
   LanguageConfig_Card_Select_Get_tawil_CN = {
     Text = "Wähle 3 Befehlskarten zum Erschöpfen"
@@ -1439,7 +1466,7 @@ Erscheint zu Beginn des Kampfes in der Hand]]
     Text = "Wähle eine „Eingedenkheit“ und aktiviere ihren Effekt"
   },
   LanguageConfig_Card_Select_Tips1_xu_CN = {
-    Text = "Wähle „Verloben“ oder „Fesseln“."
+    Text = "Wähle „versprochen\" oder „Seelenraub\"."
   },
   LanguageConfig_Card_Select_Tips_2ndAnniversaryBOSS_CN = {
     Text = "Wähle bis zu 3 Karten, um “Nachbeben“ zu verleihen"
@@ -1670,16 +1697,16 @@ Erleidet 50% mehr Schaden]]
     Text = "Charakter-Sammlung"
   },
   LanguageConfig_CollectionHall_Progress_ScenesCG_CN = {
-    Text = "CG-Szenensammlung"
+    Text = "Szenen-CG-Sammlung"
   },
   LanguageConfig_CollectionHall_Progress_StoryLineCG_CN = {
-    Text = "CG-Geschichtensammlung"
+    Text = "Handlungs-CG-Sammlung"
   },
   LanguageConfig_CollectionHall_Progress_Trinket_CN = {
-    Text = "Covenant-Sammlung"
+    Text = "Bündnis Sammlung"
   },
   LanguageConfig_CollectionHall_Progress_Weapon_CN = {
-    Text = "Sammlung des Schicksalsrades"
+    Text = "Schicksrad sammeln"
   },
   LanguageConfig_CollectionHall_Progress_WorldView_CN = {
     Text = "Überschwemmungswelt-Sammlung"
@@ -1689,7 +1716,7 @@ Erleidet 50% mehr Schaden]]
     Text = "Freischalten"
   },
   LanguageConfig_CollectionUnlockItem_CN = {
-    Text = "Um diese Hintergrundanimation freizuschalten, benötigst du <Blue:\"{s1}\"×{s2}>.\nNach dem Freischalten kann sie als Schlafsaalhintergrund festgelegt werden."
+    Text = "Um diese Hintergrundanimation freizuschalten, benötigst du <Blue:„{s1}\"*{s2}>.\nNach dem Freischalten kann sie als Schlafsaalhintergrund festgelegt werden."
   },
   LanguageConfig_Collection_Reward_Desc_CN = {
     Text = "Kumulierte Sammelanzahl erreicht"
@@ -1719,7 +1746,7 @@ Erleidet 50% mehr Schaden]]
   LanguageConfig_CommonReceive_CN = {Text = "Abholen"},
   LanguageConfig_CommonTabAll_CN = {Text = "Alles"},
   LanguageConfig_CommonTipsOwnedText_CN = {
-    Text = "Aktuell: {s1}"
+    Text = "Bereits im Besitz: {s1}"
   },
   LanguageConfig_Common_Button_Confirm_CN = {
     Text = "Bestätigen"
@@ -1734,7 +1761,7 @@ Erleidet 50% mehr Schaden]]
     Text = "Tritt unseren offiziellen Gemeinschaften unten bei!"
   },
   LanguageConfig_CompilingShaders_CN = {
-    Text = "Shader kompilieren"
+    Text = "Shader wird kompiliert"
   },
   LanguageConfig_ComposeButtonText_CN = {Text = "Synthese"},
   LanguageConfig_ComposeTimes_CN = {
@@ -1839,7 +1866,7 @@ Erleidet 50% mehr Schaden]]
     Text = "Empfohlene Domäne:"
   },
   LanguageConfig_CosmeticsRandChestRateText_CN = {
-    Text = "<Title: Wahrscheinlichkeitsbeschreibung>\n1. Nach jeder Verwendung gibt es:\n  - 10% Chance: „Formloser Geschenkgutschein„ (exklusives Avatar & Kampf-Emoticon)\n  - 90% Chance: Limitierte Avatare/Emoticons aus früheren Kernthemen & Phasenduell-Saisons\n\n2. Alle exklusiven Gegenstände teilen sich eine gleichmäßige 10% Drop-Rate. Siehe „Liste der exklusiven Avatare und Kampf-Emoticons„ weiter unten.\n\n3. Verfügbarkeitszeitplan:\n  - Kernthema-Gegenstände: Werden ca. 1 Jahr nach Ende des Themenprotokolls in die Drop-Liste aufgenommen\n  - Phasenduell-Saison-Gegenstände: Werden sofort nach Saisonende in die Drop-Liste aufgenommen\n\n4. Frühere limitierte Gegenstände teilen sich 90% Wahrscheinlichkeit:\n  - Beinhaltet „Einladung des Unstofflichen„\n  - Wenn keine anderen früheren limitierten Gegenstände vorhanden sind, hat die „Einladung des Unstofflichen„ die vollen 90%\n\n5. Duplikat-Umwandlung:\n  - Bereits vorhandene Gegenstände → 1 „Einladung des Unstofflichen„\n  - Sammle Einladungen, um einen beliebigen noch nicht erhaltenen Gegenstand aus dem „Wraiths Voucher„ einzulösen\n\n<Title: Liste der exklusiven Avatare und Kampf-Emoticons>\n1. Exklusive Avatare:\n  - Im Namen des Silbernen Schlüssels: [Alva, Goliath, Uvhash, Casiah, Czort, Dexter, Sylvia, Wilhelm]\n\n2. Exklusive Kampf-Emoticons:\n  - verrückter Misaq: [Uuhaschi: Ich will, Braun: Ich weiß nicht, Shiro: Töte! Töte! Töte]\n  - Leichter Misaq: [Sylvia: Tee trinken, Cholerat · Nachteule, Oger: Gruß, Loton: Kumpels, Ramona: Facepalm, Dor: Akkuleistung niedrig]\n  - Phasenkommunikation: Schutzherr-Ich?\n  - Weisheit Misaq: [Goliath: Stark, Reya: Tränen, Nodira: Eh?, Jenkins: Nachdenkend, Agrippa: Heimlich beobachten, Kaikes: Groll]\n  - Mini Misaq: Jenkins: Zunge rausstrecken"
+    Text = "<Title:Wahrscheinlichkeitsbeschreibung>\n1. Nach jeder Verwendung gibt es:\n  - 10% Chance: „Formloser Geschenkgutschein„ (exklusives Avatar & Kampf-Emoticon)\n  - 90% Chance: Limitierte Avatare/Emoticons aus früheren Kernthemen & Phasenduell-Saisons\n\n2. Alle exklusiven Gegenstände teilen sich eine gleichmäßige 10% Drop-Rate. Siehe „Liste der exklusiven Avatare und Kampf-Emoticons„ weiter unten.\n\n3. Verfügbarkeitszeitplan:\n  - Kernthema-Gegenstände: Werden ca. 1 Jahr nach Ende des Themenprotokolls in die Drop-Liste aufgenommen\n  - Phasenduell-Saison-Gegenstände: Werden sofort nach Saisonende in die Drop-Liste aufgenommen\n\n4. Frühere limitierte Gegenstände teilen sich 90% Wahrscheinlichkeit:\n  - Beinhaltet „Einladung des Unstofflichen„\n  - Wenn keine anderen früheren limitierten Gegenstände vorhanden sind, hat die „Einladung des Unstofflichen„ die vollen 90%\n\n5. Duplikat-Umwandlung:\n  - Bereits vorhandene Gegenstände → 1 „Einladung des Unstofflichen„\n  - Sammle Einladungen, um einen beliebigen noch nicht erhaltenen Gegenstand aus dem „Wraiths Voucher„ einzulösen\n\n<Title:Liste der exklusiven Avatare und Kampf-Emoticons>\n1. Exklusive Avatare:\n  - Im Namen des Silbernen Schlüssels: [Alva, Goliath, Uvhash, Casiah, Czort, Dexter, Sylvia, Wilhelm]\n\n2. Exklusive Kampf-Emoticons:\n  - verrückter Misaq: [Uuhaschi: Ich will, Braun: Ich weiß nicht, Shiro: Töte! Töte! Töte]\n  - Leichter Misaq: [Sylvia: Tee trinken, Cholerat · Nachteule, Oger: Gruß, Loton: Kumpels, Ramona: Facepalm, Dor: Akkuleistung niedrig]\n  - Phasenkommunikation: Schutzherr-Ich?\n  - Weisheit Misaq: [Goliath: Stark, Reya: Tränen, Nodira: Eh?, Jenkins: Nachdenkend, Agrippa: Heimlich beobachten, Kaikes: Groll]\n  - Mini Misaq: Jenkins: Zunge rausstrecken"
   },
   LanguageConfig_CosmeticsRandChestRateTitle_CN = {
     Text = "Wahrscheinlichkeitsbeschreibung"
@@ -1865,6 +1892,11 @@ Erleidet 50% mehr Schaden]]
   LanguageConfig_CurrencyNotEnoughTitle_CN = {
     Text = "Nicht genug Silberprimus"
   },
+  LanguageConfig_CurrencyUnitB_CN = {Text = "Mrd."},
+  LanguageConfig_CurrencyUnitK_CN = {Text = "Tsd."},
+  LanguageConfig_CurrencyUnitM_CN = {Text = "Mio."},
+  LanguageConfig_CurrencyUnitWan_CN = {Text = "10.000"},
+  LanguageConfig_CurrencyUnitYi_CN = {Text = "100 Mio."},
   LanguageConfig_CurrentLevelFavorability_1_CN = {
     Text = "（Aktuell: {s1}）"
   },
@@ -2005,10 +2037,10 @@ Erleidet 50% mehr Schaden]]
     Text = "({s1}) “{s2}“: {s3}"
   },
   LanguageConfig_DailyChallengeInstructionsV2_CN = {
-    Text = "<Title:[Traumtauchen]>\nAnfangsrelikte und Stufenrelikte werden jeden Montag um 9:00 Uhr (GMT+8) erneuert.\nJede Herausforderung betritt zufällig ein einzigartiges Szenario.\n<Title:[Tiefer Tauchgang Erfahrung]>\nWenn das „Schutzherr-Level\" mit dem empfohlenen Level der Stufe übereinstimmt, erfüllt das Abschließen der Herausforderung die Errungenschaften des Tiefen Tauchgangs und gewährt „Tiefer Tauchgang Erfahrung\".\n„Herausforderungsreise\": Erhalte Basis-Erfahrung für den Tiefen Tauchgang, wenn das „Empfohlene Level\" der Herausforderungsschwierigkeit das „Schutzherr-Level\" - 40 überschreitet.\n„Transzendenzreise\": Erhalte zusätzliche Basis-Erfahrung für den Tiefen Tauchgang, wenn das „Empfohlene Level\" der Herausforderungsschwierigkeit das „Schutzherr-Level\" - 20 überschreitet.\n<Title:[Tiefer Tauchgang Level]>\nBei ausreichender Erfahrung für den Tiefen Tauchgang steigt das Tiefer-Tauchgang-Level. Jeder Levelaufstieg gewährt reichhaltige Belohnungen.\n<Title:[Saisonaktualisierung]>\nDie Saison wird in der Regel alle 28 Tage zurückgesetzt.\nErmittlungspunktzahlen werden nach Abschluss berechnet. Jede Saison verzeichnet die höchste Ermittlungspunktzahl für die Rangliste. Wiederholte Versuche können die Punktzahl verbessern. Gleiche Punktzahlen führen zu gleichen Platzierungen.\nAm Saisonende werden die Ranglisten finalisiert und Belohnungen per Post zugestellt. Ranglisten-Belohnungen sind über „Rangliste\" – „Belohnungen\" zugänglich.\nJede Saison bietet Saisonaufgaben. Deren Abschluss gewährt reichhaltige Belohnungen. Aufgaben werden am Saisonende zurückgesetzt.\n<Title: [Saisonale Erweckter-Verstärkung]>\nJede Saison werden zwei zufällige Erwecker pro Reich während des Traumtauchens rasend, wodurch KON, ANG und VERT um 50 % erhöht werden.\n<Title: [Ermittlungspunktzahl]>\nErmittlungspunktzahlen kombinieren die Basis-Schwierigkeitspunktzahl der Stufe mit abgeschlossenen Bewertungselementen. Höhere Schwierigkeit ergibt höhere Basispunktzahlen.\nBewertungselemente:\n1. „Zeitablauf Sanduhr\": Die anfängliche Rundenanzahl beträgt 50, mit zusätzlichen 20 Punkten für jede verbleibende Runde.\n2. „Abyssbeschwörung\": Wenn 1 / 2 / 3 / 4 verstärkte Erwecker eingesetzt werden, erhält man 250 / 500 / 750 / 1000 Punkte.\n3. „Rechtzeitige Rettung\": Jedes Mal, wenn 1 Notfall-Gnosis-Körper verwendet wird, sinkt die Ermittlungspunktzahl um 20 %, wobei mehrfache Auslösungen die Reduzierung multiplizieren.\n4. „Phantomischer Pionier\": Erhalte 500 Punkte beim ersten Spielen jedes Tages."
+    Text = "<Title:[Traumtauchen]>\nAnfangsrelikte und Level-Relikte werden jeden Montag um 9:00 Uhr (GMT+8) aktualisiert.\nJede Herausforderung führt nach dem Zufallsprinzip in ein einzigartiges Szenario.\n<Title:[Tiefer-Tauchgang-Erfahrung]>\nWenn das „Schutzherren-Level“ mit dem empfohlenen Level des Levels übereinstimmt, schließt das Meistern der Herausforderung Tiefer-Tauchgang-Erfolge ab und gewährt „Tiefer-Tauchgang-Erfahrung“.\n„Herausforderungsreise“: Erhalte Basis-Erfahrung des Tiefen Tauchgangs, wenn das „Empfohlene Level“ des Herausforderungsschwierigkeitsgrads „Schutzherren-Level“ - 40 übersteigt.\n„Transzendenzreise“: Erhalte zusätzliche Basis-Erfahrung des Tiefen Tauchgangs, wenn das „Empfohlene Level“ des Herausforderungsschwierigkeitsgrads „Schutzherren-Level“ - 20 übersteigt.\n<Title:[Tiefer-Tauchgang-Level]>\nBeim Erreichen ausreichender Tiefer-Tauchgang-Erfahrung steigt das Tiefer-Tauchgang-Level. Jeder Levelaufstieg gewährt reichhaltige Belohnungen.\n<Title:[Saison-Aktualisierung]>\nDie Saison wird üblicherweise alle 28 Tage zurückgesetzt.\nErmittlungswertungen werden nach dem Abschluss berechnet. Jede Saison zeichnet die höchste Ermittlungswertung für die Rangliste auf. Wiederholte Versuche können die Wertung verbessern. Identische Punktzahlen führen zu geteilten Rängen.\nAm Saisonende wird die Rangliste finalisiert und die Belohnungen werden per Post zugestellt. Greife über „Bestenliste“ — „Belohnungen“ auf die Ranglistenbelohnungen zu.\nJede Saison enthält saisonale Quests. Ihr Abschluss gewährt reichhaltige Belohnungen. Quests werden am Saisonende zurückgesetzt.\n<Title:[Saisonale Erwecker-Verstärkung]>\nIn jeder Saison verfallen zwei zufällige Erwecker pro Reich während des Traumtauchens in Raserei, was KON, ANG und VERT um 50 % erhöht.\n<Title:[Ermittlungswertung]>\nDie Ermittlungswertung kombiniert die Basisschwierigkeitspunktzahl des Levels mit abgeschlossenen Wertungskriterien. Höhere Schwierigkeit bringt höhere Basispunktzahlen.\nWertungskriterien:\n1. „Zeitablauf Sanduhr“: Die anfängliche Rundenzahl beträgt 50, mit weiteren 20 Punkten für jede verbleibende Runde.\n2. „Abyssbeschwörung“: Wenn 1 / 2 / 3 / 4 verstärkte Erwecker eingesetzt werden, erhältst du 250 / 500 / 750 / 1000 Punkte.\n3. „Rettung in der Phantasie“: Jedes Mal, wenn 1 Notfall-Gnosis-Körper verwendet wird, sinkt die Ermittlungswertung um 20 %, wobei mehrfache Auslösungen die Verringerung multiplizieren.\n4. „Phantomischer Pionier“: Erhalte 500 Punkte für das erste Spielen jedes Tages."
   },
   LanguageConfig_DailyChallengeInstructions_CN = {
-    Text = "<Title:Traumtauchen>\nAnfangsrelikte und Level-Relikte ändern sich jeden Montag um 9:00 Uhr (GMT+8).\nJede Herausforderung betritt zufällig ein anderes Herausforderungs-Szenario.\n\n<Title:Taucherfahrung>\nSchutzherren erhalten „Taucherfahrung„, indem sie Tauch-Erfolge abschließen, wenn ihr „Schutzherren-Level„ nahe am empfohlenen Level der Stufe liegt.\n : „Herausforderungsreise„: Erhalte grundlegende Taucherfahrung, wenn das empfohlene Level höher ist als [Schutzherren-Level – 40].\n : „Transzendenzreise„: Erhalte einen zusätzlichen Anteil an grundlegender Taucherfahrung, wenn das empfohlene Level höher ist als [Schutzherren-Level – 20].\n\n<Title:Tauchlevel>\nWenn die Taucherfahrung bestimmte Meilensteine erreicht, steigt dein Tauchlevel, was auf jedem Level reichhaltige Belohnungen gewährt.\n\n<Title:Saisonreset>\nUnter normalen Umständen werden Saisons alle 28 Tage zurückgesetzt.\nErmittlungseinsätze gewähren eine Punktzahl. Die höchste Punktzahl jeder Saison wird für die Saisonrangliste aufgezeichnet. Du kannst Ermittlungseinsätze wiederholen, um deine Punktzahl zu verbessern. Gleiche Punktzahlen führen zum gleichen Rang.\nSaisonranglisten werden am Ende jeder Saison abgerechnet, und Rangbelohnungen werden per Post verschickt. Belohnungen können über „Rangliste„ – „Rangbelohnungen„ eingesehen werden.\nJede Saison bietet Saisonmissionen. Schließe sie ab, um reichhaltige Belohnungen zu erhalten. Saisonmissionen werden am Ende der Saison zurückgesetzt.\n\n<Title:Saisonal verstärkte Erwecker>\nJede Saison werden zwei zufällige Erwecker aus jedem Reich im Traumtauchen „Manisch„, wodurch ihre KON, ANG und VERT um 50% erhöht werden.\n\n<Title:Ermittlungspunktzahl>\nPunktzahlen werden basierend auf dem Basis-Schwierigkeitswert der Stufe und abgeschlossenen Bewertungsitems berechnet. Höhere Schwierigkeiten bieten höhere Basispunktzahlen.\nBewertungsitems:\n1. „Zeitablauf Sanduhr„: Beginnt bei 50 Runden; erhalte 20 Punkte für jede verbleibende Runde.\n2. „Ruf des Spiralabgrunds„: Erhalte 250 / 500 / 750 / 1000 Punkte für den Einsatz von 1/2/3/4 verstärkten Erweckern.\n3. „Phantasma-Rettung„: Jede Verwendung eines Notfall-Gnosis-Körpers reduziert die Ermittlungspunktzahl um 20% (multiplikativ).\n4. „Traumpionier„: Erhalte 500 Punkte beim ersten Spielen des Tages."
+    Text = "<Title:Traumtauchen>\nAnfangsrelikte und Level-Relikte ändern sich jeden Montag um 9:00 Uhr (GMT+8).\nJede Herausforderung führt zufällig in eine andere Herausforderungsszene.\n\n<Title:Taucherfahrung>\nSchutzherren erhalten „Taucherfahrung“ durch das Abschließen von Taucherfolgen, wenn ihr „Schutzherren-Level“ nahe am empfohlenen Level des Levels liegt.\n„Herausforderungsreise“: Erhalte grundlegende Taucherfahrung, wenn das empfohlene Level höher als [Schutzherren-Level - 40] ist.\n„Transzendenzreise“: Erhalte einen zusätzlichen Teil der grundlegenden Taucherfahrung, wenn das empfohlene Level höher als [Schutzherren-Level - 20] ist.\n\n<Title:Tauch-Level>\nSobald die Taucherfahrung bestimmte Meilensteine erreicht, steigt dein Tauch-Level und gewährt auf jeder Stufe reichhaltige Belohnungen.\n\n<Title:Saison-Zurücksetzen>\nUnter normalen Umständen wird die Saison alle 28 Tage zurückgesetzt.\nErmittlungseinsätze gewähren eine Punktzahl. Die höchste Punktzahl jeder Saison wird für die Saison-Rangliste erfasst. Du kannst Ermittlungseinsätze wiederholen, um deine Punktzahl zu verbessern. Bei Punktgleichheit wird derselbe Rang vergeben.\nSaison-Ranglisten werden am Ende jeder Saison abgerechnet und die Ranglistenbelohnungen per Post verschickt. Sieh dir die Belohnungen über „Bestenliste“ – „Ranglistenbelohnungen“ an.\nJede Saison bietet saisonale Missionen. Schließe sie ab, um reichhaltige Belohnungen zu verdienen. Saisonale Missionen werden am Ende der Saison zurückgesetzt.\n\n<Title:Saisonal verstärkte Erwecker>\nIn jeder Saison werden zwei zufällige Erwecker aus jedem Reich im Traumtauchen „manisch“, wodurch KON, ANG und VERT um 50 % erhöht werden.\n\n<Title:Ermittlungswertung>\nDie Punktzahlen werden auf Grundlage der Basisschwierigkeitspunktzahl des Levels und der abgeschlossenen Wertungspunkte berechnet. Höhere Schwierigkeitsgrade bieten höhere Basispunktzahlen.\nWertungspunkte:\n1. „Zeitablauf Sanduhr“: Beginnt bei 50 Runden; erhalte 20 Punkte für jede verbleibende Runde.\n2. „Ruf des Abgrunds“: Erhalte 250 / 500 Punkte für den Einsatz von 1/2 verstärkten Erweckern.\n3. „Phantomrettung“: Jeder Einsatz von Notfall-Gnosis-Körper verringert die Ermittlungswertung um 20 % (multiplikativ).\n4. „Traumpionier“: Erhalte 500 Punkte für das erste Spielen am Tag."
   },
   LanguageConfig_DailyChallengeLevel_CN = {Text = "{s1} Level"},
   LanguageConfig_DailyChallengeLimitedDoubleLessTip_CN = {Text = "Doppelt"},
@@ -2065,7 +2097,7 @@ Erleidet 50% mehr Schaden]]
     Text = "Herausforderungsschwierigkeit erreicht"
   },
   LanguageConfig_DailyChallengeRightWeeklyTitle_CN = {
-    Text = "Tiefseerekorde Diese Woche"
+    Text = "Diese Woche Tiefseerekorde"
   },
   LanguageConfig_DailyChallengeRules_CN = {
     Text = "Tiefseeregeln"
@@ -2080,7 +2112,7 @@ Erleidet 50% mehr Schaden]]
     Text = "Noch {s1}<Star> bis zur nächsten Belohnung"
   },
   LanguageConfig_DailyChallengeTips_CN = {
-    Text = "Zwischenspiel: Alle Erwecker-Stufen und Fertigkeitsstufen werden auf Stufe 1 eingestellt, und die Stärke der Relikte entspricht der Stärke der Hüter bei Ermittlungsstufe 1"
+    Text = "Zwischenspiel-Training: Das Level und die Fertigkeitenstufen aller Erwecker werden auf 1 gesetzt. Die Stärke von Relikten entspricht dem Schutzherr-Level auf Level 1."
   },
   LanguageConfig_DailyChallengeTodayRelicGetConfirmButton_CN = {
     Text = "Bestätigen"
@@ -2166,7 +2198,7 @@ Nimm alles mit, was du kannst]]
     Text = "Datenstatistik"
   },
   LanguageConfig_DataTransmissionTips_CN = {
-    Text = "Datenübertragung, bitte warten"
+    Text = "Datenübertragung läuft. Bitte warten."
   },
   LanguageConfig_DateFormat_CN = {
     Text = ": {s1}～{s2}"
@@ -2391,7 +2423,7 @@ Nimm alles mit, was du kannst]]
     Text = "Zusätzlich"
   },
   LanguageConfig_DoubleExperience_03_CN = {
-    Text = "Doppelte Themen EXP"
+    Text = "Doppelte Aufgabenerfahrung"
   },
   LanguageConfig_DoubleKill_CN = {
     Text = "Doppeltötung!"
@@ -2442,7 +2474,7 @@ Nimm alles mit, was du kannst]]
   },
   LanguageConfig_EnchantGroup_1_CN = {Text = "Gebet"},
   LanguageConfig_EnchantGroup_2_CN = {
-    Text = "Spezielle Orison"
+    Text = "Spezial-Orison"
   },
   LanguageConfig_EnchantStoreTitle_CN = {
     Text = "Gravur der Fusionsspuren"
@@ -2534,7 +2566,7 @@ Nimm alles mit, was du kannst]]
     Text = "Eingabewert der Phase"
   },
   LanguageConfig_Event_ItemOwnCnt_CN = {
-    Text = "Anzahl: {s1}"
+    Text = "Bereits im Besitz: {s1}"
   },
   LanguageConfig_Event_ItemUseCancel_CN = {Text = "Abbrechen"},
   LanguageConfig_Event_ItemUseCnt_CN = {
@@ -2732,7 +2764,7 @@ Nimm alles mit, was du kannst]]
     Text = "„Tawil: Wandeltür\""
   },
   LanguageConfig_FinalBoss_Tips1_CN = {
-    Text = "Selbst ein allwissender Gott hat Dinge, denen er nicht widerstehen kann. Der Einsatz einer Posse lässt Seine Absicht wechseln – passe deine Strategie an, um Ihn effektiver zu bezwingen!"
+    Text = "Selbst eine allwissende Gottheit hat Schwachstellen. Der Einsatz einer Posse bewirkt, dass sie ihre Absicht ändert. Wenn du deine Strategie entsprechend anpasst, kannst du sie effektiver bezwingen."
   },
   LanguageConfig_FinalBoss_Tips2_CN = {
     Text = "Das massenhafte Spielen von Befehlskarten lässt Ihn seine Aktion beschleunigen – triff rechtzeitig Vorkehrungen!"
@@ -2903,6 +2935,12 @@ Nimm alles mit, was du kannst]]
     Text = "Funktion unvollständig"
   },
   LanguageConfig_GMNetText_CN = {Text = "{s1} ms"},
+  LanguageConfig_GMNowVersionShowDirty_CN = {
+    Text = "(Nicht aktuell)"
+  },
+  LanguageConfig_GMNowVersionShow_CN = {
+    Text = "{s1}-Version: <color=#75ecff>{s2}</color> ({s3})"
+  },
   LanguageConfig_GMUserIdText_CN = {Text = "UID: {s1}"},
   LanguageConfig_GMVersionText_CN = {Text = "Ver: {s1}"},
   LanguageConfig_GamePassportTip_CN = {
@@ -2963,7 +3001,7 @@ Nimm alles mit, was du kannst]]
     Text = "Eine der Bedingungen erfüllen:"
   },
   LanguageConfig_GuideNote_CrazyOmen_CN = {
-    Text = "Wahnsinnsomen – Verbesserungsbedingungen"
+    Text = "Wahnsinnsomen\nEin Talenttyp für Erwecker. Der Erwecker beginnt jede Erkundung mit mehr Aliemus.\n\nSo erhöhst du die Stufe:"
   },
   LanguageConfig_GuideNote_ExplorationProgress_CN = {
     Text = "Aktueller Fortschritt"
@@ -2978,14 +3016,42 @@ Nimm alles mit, was du kannst]]
     Text = "Noch benötigte Gegenstände"
   },
   LanguageConfig_GuideNote_MoreImprovement_CN = {Text = "Mehr"},
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_Abyss_CN = {
+    Text = "Häufig in der Fusionskatastrophe Sperrzone eingesetzt"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_CN = {
+    Text = "Empfohlene Formation"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_DailyChallenge_CN = {
+    Text = "Häufig in Traumtauchen eingesetzt"
+  },
   LanguageConfig_GuideNote_RecommendMystic_CN = {
     Text = "Empf. Bündnis"
+  },
+  LanguageConfig_GuideNote_Recommend_Attributes_CN = {
+    Text = "Empf. Attribute:"
+  },
+  LanguageConfig_GuideNote_ResExploration_MainCopy_CN = {Text = "Ermittlung"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Achieve_CN = {Text = "Erfolge"},
+  LanguageConfig_GuideNote_ResExploration_Tag_First_CN = {
+    Text = "Erster Durchlauf"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Hide_CN = {Text = "Verstecken"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Perfect_CN = {
+    Text = "Drei Sterne"
+  },
+  LanguageConfig_GuideNote_ResSummary_Achievement_CN = {
+    Text = "Erreichungsbelohnung"
+  },
+  LanguageConfig_GuideNote_ResSummary_Infinity_CN = {Text = "Unbegrenzt"},
+  LanguageConfig_GuideNote_ResSummary_Shop_CN = {
+    Text = "Ladenaustausch"
   },
   LanguageConfig_GuideNote_ResetTime_CN = {
     Text = "Rückverfolgungszeit"
   },
   LanguageConfig_GuideNote_Rules_Description3_CN = {
-    Text = "<Title:Wachstumsleitfaden>\nWähle einen Erweckten Körper aus, um benötigte Materialien und empfohlene Bündnisse anzuzeigen. Die Materialkosten werden basierend auf deinem aktuellen Besitz und deinem erreichbaren Limit berechnet."
+    Text = "<Title:Verstärkung Geheimnisprobe>\nWähle einen Erwecker aus, um die benötigten Materialien sowie empfohlene Teamformationen und Bündnisse anzuzeigen. Die Materialkosten werden anhand deines aktuellen Besitzes und deines erreichbaren Limits berechnet."
   },
   LanguageConfig_GuideNote_Rules_Title1_CN = {
     Text = "Tägliche Übungen"
@@ -3012,7 +3078,7 @@ Nimm alles mit, was du kannst]]
     Text = "Geheimgang Notizen"
   },
   LanguageConfig_GuideNote_Title2_CN = {
-    Text = "Tägliche Übungen"
+    Text = "Regelmäßige Aufgaben"
   },
   LanguageConfig_GuideNote_Title3_CN = {
     Text = "Wöchentliche Prüfung"
@@ -3264,7 +3330,7 @@ Nimm alles mit, was du kannst]]
     Text = "Stufenobergrenze erhöht"
   },
   LanguageConfig_LevelSuppression_Description_Detail_CN = {
-    Text = "·Empfohlenes Level dient als Referenz für die Schwierigkeit der Untersuchung. Wenn das durchschnittliche Level des Teams oder das Untersuchungslevel des Geheimnisträgers unter dem empfohlenen Level liegt, kann die Untersuchung herausfordernd sein"
+    Text = "Das empfohlene Level gibt den Schwierigkeitsgrad des Ermittlungseinsatzes an. Wenn das durchschnittliche Level des Teams oder dein Schutzherr-Level unter dieser Empfehlung liegt, ist mit erheblichen Herausforderungen zu rechnen."
   },
   LanguageConfig_LevelSuppression_Description_Title_CN = {
     Text = "Empfohlenes Level"
@@ -3320,7 +3386,7 @@ Nimm alles mit, was du kannst]]
     Text = "Eingeschränkter freier Zugang"
   },
   LanguageConfig_LinkageActivityTitle_CN = {
-    Text = "Multidimensionale Verknüpfung"
+    Text = "Multidimensionale Verbindung"
   },
   LanguageConfig_Localized_CN = {
     Text = "Einheimischer"
@@ -3467,13 +3533,13 @@ Dieser Traum wird endlos weitergehen, und du...
     Text = "Hast du schon einmal gesehen, wie mein Traum aussieht? Diese unreinen und bis ins Extrem schmutzigen Szenen..."
   },
   LanguageConfig_LotteryPhoneticDialogue39_CN = {
-    Text = "Weltliche Besitztümer sind so überflüssig. Wenn du irgendwelche Wünsche hast, sprich einfach direkt mit mir..."
+    Text = "Äußere Besitztümer sind so überflüssig. Wenn Sie irgendwelche Wünsche haben, sprechen Sie einfach direkt mit mir..."
   },
   LanguageConfig_LotteryPhoneticDialogue3_CN = {
     Text = "Du hast wirklich einen Schatz gefunden, junger Mann. Alles in meinem Laden sind antike Relikte!"
   },
   LanguageConfig_LotteryPhoneticDialogue40_CN = {
-    Text = "Wenn du dich in den antiken Ruinen des Fernen Ostens befindest, erinnere dich daran, niemals leichtfertig Opfer darzubringen – Dämonen und wilde Füchse? Ha... sie sind kaum der Erwähnung wert."
+    Text = "Wenn Sie sich in den antiken Ruinen des Fernen Ostens befinden, merken Sie sich, dass Sie niemals leichtfertig Opfer darbringen dürfen – Dämonen und wilde Füchse? Ha... die sind kaum der Erwähnung wert."
   },
   LanguageConfig_LotteryPhoneticDialogue41_CN = {
     Text = "Kohleball, der Beste!"
@@ -3544,22 +3610,22 @@ Ich finde, das ist etwas sehr Wunderbares.]]
     Text = "So knapp, nur noch ein winziges bisschen mehr! Noch ein Versuch, hmm?"
   },
   LanguageConfig_LotteryPhoneticDialogue61_CN = {
-    Text = "Temporärer Text"
+    Text = "Hehe... Glaubst du wirklich, du könntest dir den mächtigen Trank unter den Nagel reißen? Du Schwächling? Träum weiter!"
   },
   LanguageConfig_LotteryPhoneticDialogue62_CN = {
-    Text = "Temporärer Text"
+    Text = "Was?! Hast du gerade meinen Trank gestohlen? Unmöglich! Bleib stehen!!"
   },
   LanguageConfig_LotteryPhoneticDialogue63_CN = {
-    Text = "Temporärer Text"
+    Text = "Schon gut. Auch wenn wir vom rechten Weg abkommen, erreichen wir irgendwann die sagenumwobene Apfelinsel."
   },
   LanguageConfig_LotteryPhoneticDialogue64_CN = {
-    Text = "Temporärer Text"
+    Text = "Ich wusste, dass du es schaffst!"
   },
   LanguageConfig_LotteryPhoneticDialogue65_CN = {
-    Text = "Temporärer Text"
+    Text = "Gääähn – immer noch kein Glück? Mach schon, ich muss mein Nickerchen halten."
   },
   LanguageConfig_LotteryPhoneticDialogue66_CN = {
-    Text = "Temporärer Text"
+    Text = "Mhm, klar. Nimm dir, was du willst."
   },
   LanguageConfig_LotteryPhoneticDialogue6_CN = {
     Text = "Oh, nicht schlecht, oder? Im Gegensatz zu dem großen John nebenan, sind meine Dinge auf praktische Effekte ausgelegt. Ich hoffe, es wird dir nützlich sein"
@@ -3809,22 +3875,22 @@ Ich finde, das ist etwas sehr Wunderbares.]]
     Text = "Es ist ... nicht ... mein ... Fehler ..."
   },
   LanguageConfig_MonsterMeatReaction2_CN = {
-    Text = "Es iﾉst nｲ...驫icht8 mﾃ...P einｬ Feh...ler..."
+    Text = "Es iﾉst nｲ...§icht8 mﾃ...P einｬ Feh...ler..."
   },
   LanguageConfig_MonsterMeatReaction3_CN = {
     Text = "Ich will ... nur ... überleben ..."
   },
   LanguageConfig_MonsterMeatReaction4_CN = {
-    Text = "Ich wﾗill nｸ...ﾎ麤ur üﾑberw leｦben...J..ﾒ.ｩﾇ齉...ｯ7ﾘLﾝ...Q...ｱﾏr...ｮﾌd...ﾙ3ｪﾔ龥G...ｽﾈ..."
+    Text = "Ich wﾗill nｸ...ﾎ¿ur üﾑberw leｦben...J..ﾒ.ｩﾇæ...ｯ7ﾘLﾝ...Q...ｱﾏr...ｮﾌd...ﾙ3ｪﾔ†G...ｽﾈ..."
   },
   LanguageConfig_MonsterMeatTips1_CN = {
-    Text = "Der Fﾑleischkwlumｦpen scheJint dﾒie Eｩrwﾇ齉eckｯung7skﾘarLteﾝ erQkenｱneﾏn zr köｮnnﾌen,d abﾙer ü3berｪmäﾔßig龥e EGrkｽennﾈtni...s..."
+    Text = "Der Fﾑleischkwlumｦpen scheJint dﾒie Eｩrwﾇæeckｯung7skﾘarLteﾝ erQkenｱneﾏn zr köｮnnﾌen,d abﾙer ü3berｪmäﾔßig†e EGrkｽennﾈtni...s..."
   },
   LanguageConfig_MonsterMeatTips2_CN = {
     Text = "Der Fleischklumpen scheint die Erweckungskarten erkennen zu können, aber übermäßige Erkenntnis frisst sein Bewusstsein auf..."
   },
   LanguageConfig_MonsterMeat_Bubble1_CN = {
-    Text = "KaﾐnnP4ｾ......frqｪ齉ﾙssenKt......nの東鬱ｿ7Dinｪge"
+    Text = "KaﾐnnP4ｾ......frqｪæﾙssenKt......nのþðｿ7Dinｪge"
   },
   LanguageConfig_MonsterMeat_Bubble2_CN = {
     Text = "Dinge ... die man ... fressen kann"
@@ -4322,7 +4388,7 @@ Ich finde, das ist etwas sehr Wunderbares.]]
     Text = "Dein Wunsch, unser Wunsch... ich werde auf jeden Fall weitermachen."
   },
   LanguageConfig_Monster_Castor_03_CN = {
-    Text = "Der Feind steht kurz davor, alle angesammelten Onyx-Feder zu entfesseln, passt auf den Schutz auf!"
+    Text = "Der Feind wird alle Schwarzen Federn auf einmal freisetzen..."
   },
   LanguageConfig_Monster_Chapter8_01_CN = {
     Text = "Heilung wird beeinflusst, Vorsicht vor feindlichen Klingen!"
@@ -4514,10 +4580,10 @@ Ich finde, das ist etwas sehr Wunderbares.]]
     Text = "Außer Kontrolle... Gefahr... Halt dich von mir fern..."
   },
   LanguageConfig_Monster_Faint_Tips1_CN = {
-    Text = "Fainte absorbiert Nährstoffe... Versuche, Schaden zuzufügen, um sie zu unterbrechen!"
+    Text = "Faint zieht Nährstoffe... Versuche, ihr Schaden zuzufügen, um sie zu unterbrechen!"
   },
   LanguageConfig_Monster_Faint_Tips2_CN = {
-    Text = "Jedes Mal, wenn eine Befehlskarte gespielt wird, absorbiert sie Kraft. Sei vorsichtig!"
+    Text = "Jedes Mal, wenn eine Befehlskarte gespielt wird, wird Stärke absorbiert; bitte vorsichtig handeln!"
   },
   LanguageConfig_Monster_Faros_bubble_tips_01_CN = {
     Text = "Vorsicht! Nach der Verteidigung gegen Tentakelschaden tritt ein Vergiftungseffekt auf!"
@@ -4568,7 +4634,7 @@ Ich finde, das ist etwas sehr Wunderbares.]]
     Text = "Keine Karte wird helfen, keine!"
   },
   LanguageConfig_Monster_KathiguRa_01_CN = {
-    Text = "Nachdem der Feind erwacht, wird er alle verbleibenden Handkarten abwerfen und <BurningKeywords:Brennen> gewähren. Handle vorsichtig!"
+    Text = "Nach dem Erwecken wird der Feind alle deine Karten abwerfen und ihnen <BurningKeywords:Verbrennung> zufügen!"
   },
   LanguageConfig_Monster_KathiguRa_02_CN = {
     Text = "Brenne in unzähligen strahlenden Lichtern!"
@@ -4595,19 +4661,19 @@ Ich finde, das ist etwas sehr Wunderbares.]]
     Text = "Der Feind bereitet sich darauf vor, „Gnosis wecken“ zu aktivieren, um die Situation zu wenden! Zu diesem Zeitpunkt bist du immun gegen allen Schaden"
   },
   LanguageConfig_Monster_Liz_Bubble1_CN = {
-    Text = "Reinige im grünen Feuer!"
+    Text = "Reinige in den grünen Flammen!"
   },
   LanguageConfig_Monster_Liz_Bubble2_CN = {
-    Text = "Ehre mit Respekt, der Tanz zur Zerstörung..."
+    Text = "Bewundere mit Respekt den Tanz zur Zerstörung..."
   },
   LanguageConfig_Monster_Liz_Tips1_CN = {
     Text = "Nachdem der Feind Schaden genommen hat, wird er sich verstärken; bitte vorsichtig handeln!"
   },
   LanguageConfig_Monster_Liz_Tips2_CN = {
-    Text = "Der Feind steht kurz davor, den Tanz zur Zerstörung auszulösen. Wirf alle Karten ab und spiele so viele Karten wie möglich!"
+    Text = "Der Feind wird den Tanz zur Zerstörung auslösen, wirf alle Karten ab und spiele so viele Karten wie möglich!"
   },
   LanguageConfig_Monster_Liz_Tips3_CN = {
-    Text = "Der Feind wird die Grünen Flammen anheizen, nachdem er HP verloren hat, und das Tempo kontrollieren!"
+    Text = "Nachdem der Feind Leben verloren hat, wird er die Grünen Flammen anheizen und das Tempo kontrollieren!"
   },
   LanguageConfig_Monster_MLYM_Tips_CN = {
     Text = "Vorsicht! Das Freisetzen der Verherrlichung gibt dem Feind den Status “Ruf“, wodurch die Kräfte des Feindes verstärkt werden. Bei 5 Schichten wird auch eine mächtige Fähigkeit freigesetzt!"
@@ -4628,13 +4694,13 @@ Ich finde, das ist etwas sehr Wunderbares.]]
     Text = "Komm schon, komm schon! Das Blutspiel hat begonnen, lasst uns bis ans Ende der Welt kämpfen!"
   },
   LanguageConfig_Monster_Mouchette_Bubble3_CN = {
-    Text = "Clang☆Clang! Es ist Schlachtzeit—jetzt bin ich dran~"
+    Text = "Klang☆Klang! Es ist Schlachtzeit—jetzt bin ich dran, hehe~"
   },
   LanguageConfig_Monster_Mouchette_Tips1_CN = {
-    Text = "Beachte, dass \"Versiegelte 'Dämmerung'\" jedes Mal, wenn ihr Angriff blockiert wird, stärker wird!"
+    Text = "Beachte, dass jedes Mal, wenn der Angriff der „Nebelbestie\" blockiert wird, sie stärker wird!"
   },
   LanguageConfig_Monster_Mouchette_Tips2_CN = {
-    Text = "Pass auf! Jedes Mal, wenn der Angriff von „Versiegelte 'Dämmerung'“ Schaden verursacht, wird sie leidenschaftlicher!"
+    Text = "Pass auf! Jedes Mal, wenn der Angriff der „Nebelbestie\" Schaden verursacht, wird sie wütender!"
   },
   LanguageConfig_Monster_Neurotoxin_Bubble_CN = {
     Text = "Lass es vor dem grausamen Gift verrotten..."
@@ -4669,6 +4735,75 @@ Ich finde, das ist etwas sehr Wunderbares.]]
   LanguageConfig_Monster_NewUnit5_EndBoss_Tips2_CN = {
     Text = "Das Ausspielen einer Befehlskarte öffnet einen Dimensionsriss und verleiht gleichnamigen Karten „Schicksalssplitter\". Sammle Schicksalssplitter, damit Arachne dieses verzerrte Schicksal korrigieren kann!"
   },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken1_CN = {
+    Text = "Schlüssel der Goetia schwer beschädigt!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken2_CN = {
+    Text = "Feder der Gerechtigkeit schwer beschädigt!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken3_CN = {
+    Text = "Auge des Verderbens schwer beschädigt!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken4_CN = {
+    Text = "Faden des Schicksals schwer beschädigt!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken5_CN = {
+    Text = "Spiegel der Voraussicht schwer beschädigt!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble1_CN = {
+    Text = "Bringt Gebete dar, leistet Schwüre … ihr werdet in der Flut versinken!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble2_CN = {
+    Text = "Die Schätze … gehören alle mir … meine Kraft!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble3_CN = {
+    Text = "Lass mich dich gründlich zerkauen!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble4_CN = {
+    Text = "Bereue in meinem Bauch!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble5_CN = {
+    Text = "Mein Caro, meine Schätze, meine Macht!! Gebt sie zurück, gebt sie alle zurück!!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt1_CN = {
+    Text = "Schlüssel der Goetia beschädigt!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt2_CN = {
+    Text = "Feder der Gerechtigkeit beschädigt!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt3_CN = {
+    Text = "Auge des Verderbens beschädigt!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt4_CN = {
+    Text = "Faden des Schicksals beschädigt!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt5_CN = {
+    Text = "Spiegel der Voraussicht beschädigt!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Name_CN = {
+    Text = "Lu@1·Shako@3"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips1_CN = {
+    Text = "Der Feind hat einen schnellen Überfall gestartet! Blockt den Schaden des Feindes, um zu verhindern, dass er Ersparnisse aufbaut!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips2_CN = {
+    Text = "Der Feind hat die Macht eines mächtigen Schatzes ergriffen! Zerstört den Schatz, um die Lage zu stabilisieren!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips3_CN = {
+    Text = "Der Effekt der „Frucht der Versuchung“ wurde aufgehoben, doch eine Scathe-Kälte breitet sich aus… Beendet diesen Kampf so schnell wie möglich!"
+  },
+  LanguageConfig_Monster_NewUnit6_N_Bless_CN = {
+    Text = "Der Segen der „Verzückung“ ist nicht derselbe wie der der betrügerischen Fee."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble1_CN = {
+    Text = "Niemand kann dem Urteil des Schicksals entkommen – nicht einmal das Schicksal selbst."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble2_CN = {
+    Text = "Kommt, Kinder, nehmt die Fäden auf – lasst dieses große Drama beginnen!"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Tips1_CN = {
+    Text = "Achtung! Nicht abgewehrter Schaden löst das Endgültige Urteil aus!"
+  },
   LanguageConfig_Monster_O01_SideDia1_CN = {Text = "Zzz..."},
   LanguageConfig_Monster_O01_SideDia2_CN = {
     Text = "*&...%￥...@...&...zzzzZZZZ..."
@@ -4693,7 +4828,7 @@ Ich finde, das ist etwas sehr Wunderbares.]]
   },
   LanguageConfig_Monster_Ocean_Title_CN = {Text = "Tentakel"},
   LanguageConfig_Monster_Pickman_bubble_01_CN = {
-    Text = "Was ist real? Was ist falsch?"
+    Text = "Was ist wahr? Was ist falsch?"
   },
   LanguageConfig_Monster_Pickman_bubble_02_CN = {
     Text = "Wahnsinn ist die einzige Wahrheit dieser Welt! Es ist die einzige Wahrheit der Kunst!"
@@ -4822,7 +4957,7 @@ Ich finde, das ist etwas sehr Wunderbares.]]
     Text = "Wenn das Lied im gesamten Universum widerhallt, kannst du es hören, Schwester...?"
   },
   LanguageConfig_Monster_Tinct_Tips1_CN = {
-    Text = "Der Phantasm von Tinket wird \"Stagnation\" zufügen... spiele die behaltenen Karten in deiner Hand so oft wie möglich!"
+    Text = "Der Phantasm von Tinct wird „Stagnierung\" verursachen... spiele die Karten, die du in der Hand behalten hast, so oft wie möglich!"
   },
   LanguageConfig_Monster_Tinct_Tips2_CN = {
     Text = "Handkarten werden nicht mehr automatisch abgelegt, also sorge dafür, dass du die Stagnationskarten rechtzeitig behandelst!"
@@ -4870,10 +5005,10 @@ Ich finde, das ist etwas sehr Wunderbares.]]
     Text = "Was wirst du als Schlüssel benutzen, um an das letzte Tor zu klopfen?"
   },
   LanguageConfig_Monster_tawil_Bubble4_CN = {
-    Text = "Ich weiß. Ich bin Zeuge. Ich... komme hierher an."
+    Text = "Ich weiß. Ich bezeuge. Ich... erscheine hier."
   },
   LanguageConfig_Monster_tawil_Bubble5_CN = {
-    Text = "Das ultimative Tor wird sich öffnen... die endgültige \"Antwort\" wird gleich enthüllt."
+    Text = "Das Tor der Armut wird sich öffnen... die endgültige „Antwort\" wird gleich erscheinen."
   },
   LanguageConfig_Monster_tawil_Bubble6_CN = {
     Text = "Alles beginnt aus Eins. Alles kehrt zu Eins zurück."
@@ -4882,7 +5017,7 @@ Ich finde, das ist etwas sehr Wunderbares.]]
     Text = "Jedes Mal, wenn eine Befehlskarte verwendet wird, verstärkt sie die Angriffe des Feindes; bitte handle vorsichtig!"
   },
   LanguageConfig_Monster_tawil_Tips2_CN = {
-    Text = "Versuche, den Schaden des Feindes so gut wie möglich zu blockieren, um nicht vom „Zeitparadox“ betroffen zu werden!"
+    Text = "Versuche, den Schaden des Feindes so gut wie möglich zu blockieren, um nicht vom „Zeitparadox\" betroffen zu werden!"
   },
   LanguageConfig_Monster_xiluo0_CN = {
     Text = "Höre den Zorn des Rächers!"
@@ -5109,6 +5244,12 @@ Ich finde, das ist etwas sehr Wunderbares.]]
   LanguageConfig_PVPSettleAccelerateField_CN = {
     Text = "Erfahrungen des Hüters beschleunigen"
   },
+  LanguageConfig_PVPSpectateAttentionBtnUnClickableStateTips_CN = {
+    Text = "Du folgst diesem Spieler bereits."
+  },
+  LanguageConfig_PVPSpectateGoodBtnUnClickableStateTips_CN = {
+    Text = "Du hast diesem Spieler bereits ein Like gegeben."
+  },
   LanguageConfig_PVPTargetErrorTips_CN = {
     Text = "Fähigkeitsziel-Fehler, bitte wählen Sie ein neues Ziel"
   },
@@ -5125,13 +5266,13 @@ Ich finde, das ist etwas sehr Wunderbares.]]
     Text = "Misaq-Schulkatze"
   },
   LanguageConfig_PVPTraning_ResetCooldown_CN = {
-    Text = "Funktion ist abgekühlt, bitte später erneut versuchen"
+    Text = "Die Funktion zum Zurücksetzen befindet sich in der Abklingzeit. Bitte versuche es später erneut."
   },
   LanguageConfig_PVPWinningStreak_CN = {
     Text = "Siegesserie"
   },
   LanguageConfig_PVP_Opponent_Exited_CN = {
-    Text = "Gegner hat das Spiel verlasse"
+    Text = "Gegner hat aufgegeben"
   },
   LanguageConfig_PVPandDailyChallengeExpTips_CN = {
     Text = "Durch \"Phantasmaler Sturzflug\" und \"Traphase\" kann Erfahrung des Hüters erlangt werden, täglich kann über diesen Weg maximal {s1} Punkte erhalten werden, heute wurden bereits {s2} Punkte gesammelt"
@@ -5170,7 +5311,7 @@ Ich finde, das ist etwas sehr Wunderbares.]]
     Text = "In der Warteschlange"
   },
   LanguageConfig_PasswordBattleRuleTips_CN = {
-    Text = "·Pakt erstellen: Der Schutzherr muss beim Erstellen eines Paktes zunächst einen Kampfmodus auswählen. Es gibt den Vorgruppierungsmodus und den Rundenwahlmodus. Nach der Erstellung erhält der Schutzherr einen sechsstelligen Phasenwert, mit dem andere Schutzherren direkt passende Kämpfe durchführen können. Wenn innerhalb eines bestimmten Zeitraums keine anderen Schutzherren beitreten, wird der Pakt annulliert. \n·Pakt beitreten: Der Schutzherr kann durch Eingabe des erhaltenen Phasenwerts in den entsprechenden Pakt eintreten, um zu kämpfen."
+    Text = "Passwort-Kampf: Nach dem Erstellen eines Kampfes kannst du andere über soziale Medien oder Messaging-Dienste einladen, indem du das <color=#5EF2FF>Passwort</color> teilst.\nAndere Schutzherren können deinem Kampf beitreten, indem sie dasselbe <color=#5EF2FF>Passwort</color> eingeben.\nDa du immer nur mit einer Person gleichzeitig einen Kampf beginnen kannst, gilt: Wer zuerst kommt, mahlt zuerst. Sobald der Kampf erfolgreich beginnt, werden alle anderen eingeladenen Schutzherren abgelehnt.\n\nKampf ablehnen: Wenn du auf einen Schutzherrn triffst, gegen den du nicht kämpfen möchtest, kannst du das Match ablehnen.\nDas Ablehnen von zu vielen Kämpfen löst eine Blockierungswarnung aus, die verhindert, dass dieser Schutzherr deinen zukünftigen Kämpfen beitreten kann, bis die Blockierung aufgehoben wird."
   },
   LanguageConfig_PasswordBattle_CN = {Text = "Bündnis"},
   LanguageConfig_PasswordBattle_FriendGame_CN = {
@@ -5406,7 +5547,7 @@ Nur im Verfall umarmen {s3} einander]]
     Text = "Persönlichkeitsvertiefung"
   },
   LanguageConfig_PotencyUnlockFormat_CN = {
-    Text = "Psyche Surge{s1} freigeschaltet"
+    Text = "Persönlichkeitsvertiefung{s1} freigeschaltet"
   },
   LanguageConfig_Potency_LevelUp_Success_CN = {
     Text = "Erleuchten erfolgreich"
@@ -5652,9 +5793,20 @@ Alle Belohnungen rechtzeitig abholen]]
   LanguageConfig_PvpOnlyKeeperSkillClickTips_CN = {
     Text = "Dieser Schlüsselbefehl ist exklusiv für die “Traphase“ und vorübergehend nicht in der Untersuchung nutzbar."
   },
+  LanguageConfig_PvpRecoverHideBtnText_CN = {
+    Text = "Wiederherstellen"
+  },
   LanguageConfig_PvpRuleTipsCreationTitle_CN = {
     Text = "[Zufälliges Relikt]"
   },
+  LanguageConfig_PvpSpectateExitBtn_CN = {
+    Text = "Zuschauen beenden"
+  },
+  LanguageConfig_PvpSpectateWaitTip_CN = {
+    Text = "Zuschauermodus wird betreten …"
+  },
+  LanguageConfig_PvpSpectateWaitTitle_CN = {Text = "Zuschauen"},
+  LanguageConfig_PvpSpectateWatchingTip_CN = {Text = "Zuschauen"},
   LanguageConfig_PvpTaskViewTitle_CN = {
     Text = "Schachrekord"
   },
@@ -5668,7 +5820,7 @@ Alle Belohnungen rechtzeitig abholen]]
   },
   LanguageConfig_PvpVoiceName_SkillReady_CN = {Text = "Töten"},
   LanguageConfig_QuantityHeld_CN = {
-    Text = "Anzahl im Besitz: {s1}"
+    Text = "Bereits im Besitz: {s1}"
   },
   LanguageConfig_QuestionnaireEmailSender_CN = {
     Text = "Verwaltungsbüro der Mythag Universität"
@@ -5908,7 +6060,7 @@ Alle Belohnungen rechtzeitig abholen]]
     Text = "Sie haben die maximale Anzahl an Codes dieses Typs verwendet"
   },
   LanguageConfig_RedemptionTips_10607_CN = {
-    Text = "System beschäftigt, bitte später erneut versuchen"
+    Text = "Das System ist ausgelastet. Bitte versuche es später erneut."
   },
   LanguageConfig_RedemptionTips_10608_CN = {
     Text = "Die eingegebene Charakter-ID oder der Charaktername ist falsch, bitte erneut versuchen."
@@ -5926,13 +6078,13 @@ Alle Belohnungen rechtzeitig abholen]]
     Text = "Sie erfüllen nicht die Bedingungen für diesen Code"
   },
   LanguageConfig_RedemptionTips_200_CN = {
-    Text = "Einlösen erfolgreich! Bitte überprüfen Sie später Ihren Briefkasten"
+    Text = "Einlösung erfolgreich! Bitte überprüfe in Kürze dein Postfach."
   },
   LanguageConfig_RedemptionTips_419_CN = {
     Text = "Tauschcode existiert nicht"
   },
   LanguageConfig_RedemptionTips_429_CN = {
-    Text = "Ihre Aktionen sind zu häufig, bitte versuchen Sie es später erneut"
+    Text = "Aktion zu häufig. Bitte versuche es später erneut."
   },
   LanguageConfig_RedemptionTips_430_CN = {
     Text = "Tauschcode-Belohnung nicht verfügbar"
@@ -6057,7 +6209,7 @@ Alle Belohnungen rechtzeitig abholen]]
     Text = "Funktion \"Geschlecht wechseln\" nach {s1} Abkühlung verfügbar"
   },
   LanguageConfig_RepairTipsContent_CN = {
-    Text = "Die Reparaturfunktion löscht alle heruntergeladenen Spielressourcen und lädt sie nach Bestätigung neu herunter.\nEs wird empfohlen, diese Funktion nur bei Problemen wie Spielabstürzen zu verwenden.\nMöchtest du die Ressourcen wirklich löschen?"
+    Text = "Dadurch werden alle heruntergeladenen Spielressourcen gelöscht und nach Bestätigung erneut heruntergeladen.\nDiese Funktion wird nur empfohlen, wenn im Spiel Probleme wie Abstürze auftreten oder es sich nicht ordnungsgemäß starten lässt.\nRessourcenlöschung bestätigen?"
   },
   LanguageConfig_RepairTipsTitle_CN = {
     Text = "Ressourcenreparatur"
@@ -6091,10 +6243,19 @@ Alle Belohnungen rechtzeitig abholen]]
     Text = "Nach der Verwendung erhalte <Blue:{s1}> Menophin"
   },
   LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN = {
-    Text = "Verbrauche <Blue:„Silberkern“× {s1}>, erhalte „Menophin„ × <Blue:{s2}>, verbleibende Erhaltensversuche heute: <Blue:{s3}>"
+    Text = "Verbrauche <Blue:{s1}> Silberkerne und erhalte <Blue:{s2}> Menophin."
   },
   LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN = {
-    Text = "Je mehr tägliche Auffüllungen, desto mehr Silber wird benötigt"
+    Text = "Verbleibende Versuche heute: <Blue:{s3}>"
+  },
+  LanguageConfig_ReplenishEnergy_PayCountLimit_CN = {
+    Text = "Heute wurde das Kauf-Limit erreicht"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewCountTip_CN = {
+    Text = "Austauschanzahl"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewTitle_CN = {
+    Text = "Schnellaustausch"
   },
   LanguageConfig_ReplenishEnergy_Supplement_CN = {
     Text = "Auffüllmethode"
@@ -6220,13 +6381,16 @@ Alle Belohnungen rechtzeitig abholen]]
     Text = "Bei dem Ereignis “Vorfeier-Ritual“ füge 1 Karte “Spezialmix der Seelenfestnacht“ dem Deck hinzu. \n “Spezialmix der Seelenfestnacht“: Arithmetica-Kosten 1, die kritische Rate und der kritische Schaden aller Erwecker erhöhen sich vorübergehend um 10%. Nachdem du “Spezialmix der Seelenfestnacht“ ausgespielt hast, füge 1 Zutat hinzu, um in diesem Kampf dauerhaft einen spezifischen Effekt zu erhalten!"
   },
   LanguageConfig_Resonance_Group_Desc_x4_CN = {
-    Text = "Temporärer Text"
+    Text = "Bei dem Ereignis „Murphys Traum“ 3 „Spiegelbild im Zyklus“ in den Stapel legen.\nWenn „Spiegelbild im Zyklus“ gespielt wird, eine „Erinnerungseffekt“ entdecken, um ihn zu entfesseln, Erschöpfen. Nachbeben: Alle Erwecker erhalten 5 Aliemus."
   },
   LanguageConfig_Resonance_Group_Desc_x5_CN = {
     Text = "Temporärer Text, Funktionbeschreibung der Resonanz im Sterne Kapitel 5."
   },
   LanguageConfig_Resonance_Group_Desc_x6_CN = {
     Text = "Platzhaltertext, Beschreibung der Resonanzfunktion für Sternkapitel 6."
+  },
+  LanguageConfig_Resonance_Group_Desc_x7_CN = {
+    Text = "Vorübergehender Text, Funktionsbeschreibung der Resonanz von Sternenkapitel 7."
   },
   LanguageConfig_Resonance_Group_Name_1_CN = {Text = "Kinderlied"},
   LanguageConfig_Resonance_Group_Name_2_CN = {
@@ -6360,7 +6524,7 @@ Alle Belohnungen rechtzeitig abholen]]
     Text = "Wähle eine Karte und rüste sie mit einem Orison aus"
   },
   LanguageConfig_SDKLogining_CN = {
-    Text = "„Benutzerzentrum\"Wird angemeldet, bitte warten."
+    Text = "Anmeldung im Benutzerzentrum ..."
   },
   LanguageConfig_SEWDResonance1_1_CN = {
     Text = "Erhalte zufällige Schuld-Schöpfung"
@@ -6545,13 +6709,13 @@ Alle Belohnungen rechtzeitig abholen]]
     Text = "Verbindung unterbrochen"
   },
   LanguageConfig_Server_Warn_10_CN = {
-    Text = "Kein passender Bereich gefunden"
+    Text = "Geheimgang nicht gefunden"
   },
   LanguageConfig_Server_Warn_11_CN = {
     Text = "Bereichsereignis abgeschlossen"
   },
   LanguageConfig_Server_Warn_12_CN = {
-    Text = "Fehler bei der Eingabe des Bereichsereignistypus"
+    Text = "Ungültiger Geheimgang-Ereignis-Konfigurationstyp"
   },
   LanguageConfig_Server_Warn_13_CN = {
     Text = "Bereichsereignis existiert nicht"
@@ -6672,9 +6836,7 @@ Alle Belohnungen rechtzeitig abholen]]
   LanguageConfig_ShopConfirmExchange_CN = {
     Text = "Einlösen bestätigen"
   },
-  LanguageConfig_ShopEnchantGiftText_CN = {
-    Text = "Ein Geschenk"
-  },
+  LanguageConfig_ShopEnchantGiftText_CN = {Text = "Geschenk"},
   LanguageConfig_ShopExchangeQuantity_CN = {
     Text = "Tauschmenge"
   },
@@ -6711,6 +6873,9 @@ Alle Belohnungen rechtzeitig abholen]]
     Text = "Arena-Altar"
   },
   LanguageConfig_ShopName_ActivityShop20_CN = {
+    Text = "Krämerbündel"
+  },
+  LanguageConfig_ShopName_ActivityShop21_CN = {
     Text = "Temporärer Text"
   },
   LanguageConfig_ShopName_ActivityShop2_CN = {
@@ -6792,7 +6957,7 @@ Alle Belohnungen rechtzeitig abholen]]
     Text = "Eintauschen"
   },
   LanguageConfig_Shop_Now_Num_Goods_Str_CN = {
-    Text = "Anzahl: {s1}"
+    Text = "Bereits im Besitz: {s1}"
   },
   LanguageConfig_Shop_Refresh_Cost_Text_CN = {
     Text = "Verbrauch {s1} das schwarze Siegel"
@@ -6850,6 +7015,9 @@ Alle Belohnungen rechtzeitig abholen]]
   },
   LanguageConfig_SkinTurntableActivityDesc3_CN = {
     Text = "Weiterziehen, um die restlichen Belohnungen zu erhalten"
+  },
+  LanguageConfig_SkinTurntableActivityOwnedTip_CN = {
+    Text = "„Süßigkeitenraub“ bereits im Besitz. Duplikate werden in „Seelenrückkehrkern“ ×1 umgewandelt."
   },
   LanguageConfig_SmallPotencyDesc_CN = {
     Text = "Untere Erleuchten (veraltet)"
@@ -7085,6 +7253,12 @@ Alle Belohnungen rechtzeitig abholen]]
   LanguageConfig_SocializeOnLineState_Manual_CN = {
     Text = "Akademischen Fortschritt wird überprüft..."
   },
+  LanguageConfig_SocializeOnLineState_PVPDraft_CN = {
+    Text = "Phasenduell-Suche (Wahlmodus)..."
+  },
+  LanguageConfig_SocializeOnLineState_PVPPreBuilt_CN = {
+    Text = "Phasenduell-Suche (Vorgruppierungsmodus)..."
+  },
   LanguageConfig_SocializeOnLineState_PVP_CN = {
     Text = "Wird gerade in der Traphase"
   },
@@ -7241,6 +7415,10 @@ Alle Belohnungen rechtzeitig abholen]]
   LanguageConfig_StageInitialStateTitle_CN = {
     Text = "Schwächungseffekt"
   },
+  LanguageConfig_StageMadnessDifficultTipsContent_CN = {
+    Text = "Vor uns liegt Gefahr, geheimnisvolle Wesen lauern\nSeien Sie vorbereitet und überlegt bei jeder Entscheidung\nEhre all denen, die die Dunkelheit und das Unbekannte herausfordern\nMöge der silberne Schlüssel Ihren Weg erleuchten"
+  },
+  LanguageConfig_StageMadnessDifficultTipsTitle_CN = {Text = "Warnung"},
   LanguageConfig_StageOpenCountdownText_CN = {
     Text = "{s1} nach Öffnung"
   },
@@ -7571,7 +7749,7 @@ Verbleibende Zeit:
     Text = "Nach der Auswahl kann diese in dieser Runde nicht mehr geändert werden"
   },
   LanguageConfig_SummonType_17FinishSelect_CN = {
-    Text = "Auswahl bestätigen"
+    Text = "Auswahl abschließen"
   },
   LanguageConfig_SummonType_17SelectPanelDesc_CN = {
     Text = "1. Vielfältige Selbstwahl-Erweckung: Schutzherren können 5 Erwecker aus der Liste der verfügbaren Erwecker in der Vielfältigen Selbstwahl-Erweckungsaktivität dieser Periode auswählen. Die ausgewählten Erwecker und ihre empfohlenen Schicksalsräder dienen als SSR-Liste für diese Erweckungsaktivität.\n2. Jedes Mal, wenn ein SSR durch Erweckung erhalten wird, besteht eine 100%ige Wahrscheinlichkeit, dass es sich um einen der ausgewählten Erwecker oder ihre empfohlenen Schicksalsräder dieser Periode handelt.\n3. Sobald die Rate-Up-Ziele ausgewählt wurden, können die angestrebten Erweckungsobjekte für diese Periode nicht mehr geändert werden."
@@ -7722,6 +7900,9 @@ Aktivierung der Erweckung]]
   },
   LanguageConfig_TDJZMainDia1_CN = {
     Text = "Die ewige Nacht naht, das Licht wird erlöst"
+  },
+  LanguageConfig_TagRemaining_CN = {
+    Text = "Verbleibend"
   },
   LanguageConfig_TalentActivationConditionPrompt_CN = {
     Text = "Erfülle die Aktivierungsbedingungen"
@@ -8009,7 +8190,7 @@ Aktivierung der Erweckung]]
     Text = "Aktuelle Anzahl an permanenten Tentakeln nicht ausreichend, um die Haltung “Wogen“ zu wechseln"
   },
   LanguageConfig_TentacleModeSwitch3_CN = {
-    Text = "“Stilles Meer“-Haltung in Abkühlung, kann nicht gewechselt werden"
+    Text = "“Stilles Meer“-Haltung in Abkühlung, kann nicht gewechselt werden, noch {s1} Runden Abklingzeit"
   },
   LanguageConfig_TentacleModeSwitch4_CN = {
     Text = "Die Haltung “Tobende Wellen“ ist im Cooldown, Wechsel nicht möglich, es sind noch {s1} Runden Abkühlung erforderlich"
@@ -8234,7 +8415,7 @@ Aktivierung der Erweckung]]
     Text = "Ausgerüstet"
   },
   LanguageConfig_TrinketFilterMainAttrTitle_CN = {
-    Text = "Hauptattribut: (Hauptattribut wird durch Position beeinflusst)"
+    Text = "Hauptattribut"
   },
   LanguageConfig_TrinketFilterPartTitle_CN = {Text = "Position"},
   LanguageConfig_TrinketFilterSubAttrTitle_CN = {
@@ -8474,7 +8655,7 @@ Aktivierung der Erweckung]]
   },
   LanguageConfig_UltraPotencyCommingsoon_CN = {Text = "Demnächst"},
   LanguageConfig_UltraPotencyDesc_CN = {
-    Text = "Wenn der Psyche-Ansturm des Erweckers +12 erreicht, wird das \"Absolute Axiom\" aktiviert, das einzigartige Effekte gewährt."
+    Text = "Wenn die Persönlichkeitsvertiefung des Erweckers +12 erreicht, wird das „Ultimative Gesetz\" aktiviert, das einige einzigartige Effekte gewährt."
   },
   LanguageConfig_UltraPotencyKeywords_CN = {
     Text = "<UltraPotencyKeywords:Letzte Regel>"
@@ -8672,7 +8853,7 @@ Aktivierung der Erweckung]]
     Text = "Sterne erreicht"
   },
   LanguageConfig_WeeklyBossInstructions_CN = {
-    Text = "<Title:Muskelgedächtnis>\n·Bevor man in “Traumtauchen“ und “Transzendentes Wesen“ auf nicht-Anführer-Gegner trifft, wird ein besonderes Ereignis ausgelöst, bei dem man wählen kann, gegen einen bestimmten Lebenspunktpreis den Kampf zu überspringen und den Gegner sofort zu besiegen. Für gewöhnliche Gegner beträgt dieser Preis 20% der maximalen Gesundheit; für Elite-Gegner beträgt dieser Preis 40% der maximalen Gesundheit.\n·Die flexible Nutzung dieses Ereignisses kann die Geschwindigkeit der Herausforderungen in “Traumtauchen“ und “Transzendentes Wesen“ erheblich erhöhen.\n\n<Title:Belohnungsanzahl>\n·Die Belohnungsanzahl wird jeden Montag um 9 Uhr (GMT+8) zurückgesetzt. Nach dem Abschluss eines beliebigen “Transzendentes Wesen“-Levels wird 1 Belohnungsanzahl verbraucht, um die Aufgabenbelohnung zu erhalten.\n·Nicht verwendete Belohnungsanzahlen werden nicht in die nächste Woche übertragen.\n\n<Title:Reproduktion>\n·Nach dem erstmaligen Abschluss der “Transzendentes Wesen“-Level-Herausforderung wird die Reproduktion freigeschaltet, während der Fortschritt für die niedrigere Schwierigkeit des Levels automatisch als drei Sterne abgeschlossen markiert wird.\n·Die Reproduktion verbraucht 1 Belohnungsanzahl und erhält direkt die Aufgabenbelohnung."
+    Text = "<Title:Belohnungsanzahl>\n·Die Belohnungsanzahl wird jeden Montag um 9 Uhr (GMT+8) zurückgesetzt. Nach dem Abschluss eines beliebigen “Transzendentes Wesen“-Levels wird 1 Belohnungsanzahl verbraucht, um die Aufgabenbelohnung zu erhalten.\n·Nicht verwendete Belohnungsanzahlen werden nicht in die nächste Woche übertragen.\n\n<Title:Reproduktion>\n·Nach dem erstmaligen Abschluss der “Transzendentes Wesen“-Level-Herausforderung wird die Reproduktion freigeschaltet, während der Fortschritt für die niedrigere Schwierigkeit des Levels automatisch als drei Sterne abgeschlossen markiert wird.\n·Die Reproduktion verbraucht 1 Belohnungsanzahl und erhält direkt die Aufgabenbelohnung."
   },
   LanguageConfig_WeeklyBossRemainTimes_CN = {
     Text = "Verbleibende Versuche für diese Woche “transzendenten Wesen“: <color={s1}>{s2}</color>/{s3}"
@@ -8719,7 +8900,7 @@ Aktivierung der Erweckung]]
   },
   LanguageConfig_WorldstageShopRelicStrengthTitle_CN = {Text = "Opfer"},
   LanguageConfig_WorldstageShopRelicStrength_CN = {
-    Text = "Schwarze Siegel ausgeben, um ein Silberrelikt zu einem goldenen Relikt zu verstärken. Die Kosten in schwarzen Siegeln erhöhen sich bei jeder Verstärkung."
+    Text = "Werte Silberne Schöpfungen mit Schwarzen Malen zu Goldenen auf. Die Kosten steigen nach jeder Verbesserung."
   },
   LanguageConfig_XLMainDia1_CN = {
     Text = "Hm, nur ihr?"
@@ -8759,10 +8940,10 @@ Aktivierung der Erweckung]]
     Text = "Verstoß erkannt, bitte wenden Sie sich an den Kundendienst im [Kundendienstportal]"
   },
   LanguageConfig_risk_error_msg_maliciousEnv_CN = {
-    Text = "Geräte- oder Netzwerkfehler, bitte später erneut versuchen"
+    Text = "Geräte- oder Netzwerkproblem festgestellt. Bitte versuche es später erneut."
   },
   LanguageConfig_risk_error_msg_requestLimit_CN = {
-    Text = "System beschäftigt, bitte später erneut versuchen"
+    Text = "Das System ist ausgelastet. Bitte versuche es später erneut."
   },
   LanguageConfig_setUp_CN = {
     Text = "Einstellungen"

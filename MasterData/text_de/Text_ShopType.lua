@@ -27,8 +27,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "Arena-Altar"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "Krämerbündel"
+  },
+  ShopType_152467_ShopName = {
     Text = "Temporärer Text"
+  },
+  ShopType_153909_ShopName = {
+    Text = "Arena-Altar"
   },
   ShopType_18651_ShopName = {
     Text = "Tiefseetauchen Austausch"

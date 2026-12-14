@@ -1,16 +1,11 @@
 local Queue = {}
 
 function Queue.create()
-  do return setmetatable, {
+  return setmetatable({
     queue = {},
     head = 0,
     tail = -1
-  } end
-  return setmetatable, {
-    queue = {},
-    head = 0,
-    tail = -1
-  }, {__index = Queue}, Queue
+  }, {__index = Queue})
 end
 
 function Queue.enqueue(Q, v)

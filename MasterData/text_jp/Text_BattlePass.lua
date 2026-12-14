@@ -9,19 +9,19 @@ local Text_BattlePass = readonly({
   BattlePass_127085_Name = {
     Text = "予言の流変追跡"
   },
-  BattlePass_140691_Name = {Text = "Ⅴ3.1"},
+  BattlePass_140691_Name = {Text = "Ⅴ3.0"},
   BattlePass_140692_Name = {Text = "Ⅴ2.7"},
-  BattlePass_140693_Name = {Text = "Ⅴ3.2"},
+  BattlePass_140693_Name = {Text = "Ⅴ3.1"},
   BattlePass_140696_Name = {Text = "Ⅴ3.0"},
   BattlePass_140699_Name = {Text = "Ⅴ3.0"},
   BattlePass_140700_Name = {Text = "Ⅴ2.7"},
-  BattlePass_140702_Name = {Text = "Ⅴ3.2"},
-  BattlePass_140705_Name = {Text = "Ⅴ3.1"},
+  BattlePass_140702_Name = {Text = "Ⅴ3.1"},
+  BattlePass_140705_Name = {Text = "Ⅴ3.0"},
   BattlePass_140706_Name = {Text = "Ⅴ3.0"},
   BattlePass_140707_Name = {Text = "Ⅴ2.7"},
   BattlePass_140708_Name = {Text = "Ⅴ3.1"},
   BattlePass_140710_Name = {Text = "Ⅴ3.0"},
-  BattlePass_140711_Name = {Text = "Ⅴ3.2"},
+  BattlePass_140711_Name = {Text = "Ⅴ3.1"},
   BattlePass_18595_Name = {
     Text = "霊性指数測定"
   },

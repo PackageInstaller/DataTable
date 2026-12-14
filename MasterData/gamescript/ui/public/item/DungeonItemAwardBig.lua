@@ -72,8 +72,7 @@ function DungeonItemAwardBig:OnBind(binder)
     return model.itemInfo.showName
   end)
   binder:BindToVisible(self.ui.Group_Down, function()
-    do return self._ShowWeaponLevel end
-    return self._ShowWeaponLevel, self
+    return self:_ShowWeaponLevel()
   end)
   binder:BindToRaw(function(childBinder, level)
     local refineStage1MaxLevel = DT.GetConstant("WeaponRefineSkillParaNum")

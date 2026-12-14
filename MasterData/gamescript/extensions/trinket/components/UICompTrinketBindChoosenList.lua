@@ -29,8 +29,7 @@ function UICompTrinketBindChoosenList:GetModel()
 end
 
 function UICompTrinketBindChoosenList:GetFilterTrinksList()
-  do return TrinketBindModel.Instance.GetFilterTrinksList end
-  return TrinketBindModel.Instance.GetFilterTrinksList, TrinketBindModel.Instance
+  return TrinketBindModel.Instance:GetFilterTrinksList()
 end
 
 function UICompTrinketBindChoosenList:IsTrinketChoosing(uid)
@@ -42,13 +41,11 @@ function UICompTrinketBindChoosenList:ChooseTrinket(uid)
 end
 
 function UICompTrinketBindChoosenList:GetTrinketOwnerTid(uid)
-  do return TrinketBindModel.Instance.GetTrinketOwnerTid, TrinketBindModel.Instance end
-  return TrinketBindModel.Instance.GetTrinketOwnerTid, TrinketBindModel.Instance, uid
+  return TrinketBindModel.Instance:GetTrinketOwnerTid(uid)
 end
 
 function UICompTrinketBindChoosenList:GetCurPartType()
-  do return TrinketBindModel.Instance.GetCurPartType end
-  return TrinketBindModel.Instance.GetCurPartType, TrinketBindModel.Instance
+  return TrinketBindModel.Instance:GetCurPartType()
 end
 
 return UICompTrinketBindChoosenList

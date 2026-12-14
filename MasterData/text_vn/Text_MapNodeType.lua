@@ -41,6 +41,12 @@ local Text_MapNodeType = readonly({
   MapNodeType_149067_Name = {
     Text = "Ảo Ảnh Phía Trên"
   },
+  MapNodeType_151501_Desc = {
+    Text = "Chìa khóa bạc đã dẫn dắt bạn đến đây, hãy cảm ứng với điều hiện diện tại nơi này."
+  },
+  MapNodeType_151501_Name = {
+    Text = "Ảo Ảnh Phía Trên"
+  },
   MapNodeType_18391_Desc = {
     Text = "Nguy hiểm hay cơ hội, tùy thuộc vào lựa chọn của bạn."
   },

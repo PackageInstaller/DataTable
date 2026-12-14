@@ -25,7 +25,7 @@ local Text_Lottery = readonly({
     Text = "Offerta desolata"
   },
   Lottery_125044_Name = {
-    Text = "Offerta desolata"
+    Text = "Tavola delle Offerte Intagliata"
   },
   Lottery_125044_RuleContent = {
     Text = "<Title:Introduzione>\n1. Ogni \"Offerta\" consumerà 750 \"Caramelle allo Sciroppo di Pera\" e garantirà casualmente cinque ricompense oggetto da \"Offerta Desolata\".\n2. Le ricompense oggetto di \"Offerta Desolata\" si dividono in due tipologie: \"Oggetti Speciali\" e \"Oggetti Comuni\". Al momento del reset, la quantità rimanente delle ricompense di oggetti speciali può essere ripristinata al limite massimo. Le regole specifiche sono le seguenti:\n(1) Per i primi 5 reset: Quando non rimangono \"Oggetti Speciali\", il Custode può scegliere di effettuare il reset. Dopo il reset, le quantità rimanenti sia degli \"Oggetti Speciali\" che degli \"Oggetti Comuni\" verranno ripristinate al limite massimo; in alternativa, il Custode può scegliere di continuare a scambiare. Quando non rimangono \"Oggetti Comuni\", è necessario effettuare un reset per continuare a scambiare.\n(2) A partire dal 6° reset: Il reset può essere effettuato solo quando non rimangono \"Oggetti Comuni\", il che ripristinerà la quantità rimanente degli \"Oggetti Comuni\" al limite massimo, e gli \"Oggetti Speciali\" non verranno più ripristinati."
@@ -96,24 +96,6 @@ local Text_Lottery = readonly({
   Lottery_141554_Name = {
     Text = "Benedizione del Bianco"
   },
-  Lottery_143761_DrawBtnText = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Lottery_143761_DrawTitle = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Lottery_143761_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Lottery_143761_RuleContent = {
-    Text = "<Title:Introduzione>\n1, Ogni scambio consumerà\"Testo temporaneo\"/\"Testo temporaneo\"/\"Testo temporaneo\" × 750, ottenendo casualmente cinque premi oggetto da \"Testo temporaneo\".\n2, I premi oggetto di ogni \"Testo temporaneo\" si dividono in \"Oggetti Speciali\" e \"Oggetti comuni\". Al momento del reset, è possibile ripristinare al massimo la quantità rimanente dei premi Oggetti Speciali. Le regole specifiche sono:\n(1) Primi 2 reset: quando gli \"Oggetti Speciali\" non hanno più quantità rimanente, il Custode può scegliere di effettuare il reset; dopo il reset, la quantità rimanente di \"Oggetti Speciali\" e \"Oggetti comuni\" verrà ripristinata al massimo; oppure può scegliere di continuare a scambiare, ma quando anche gli \"Oggetti comuni\" non hanno più quantità rimanente, sarà necessario effettuare il reset per continuare a scambiare.\n(2) A partire dal 3° reset: il reset può essere effettuato solo quando gli \"Oggetti comuni\" non hanno più quantità rimanente; il reset ripristinerà al massimo la quantità rimanente degli \"Oggetti comuni\", mentre gli \"Oggetti Speciali\" non verranno più ripristinati."
-  },
-  Lottery_143762_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Lottery_143763_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
   Lottery_147104_Name = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
@@ -131,6 +113,22 @@ local Text_Lottery = readonly({
   },
   Lottery_147106_Name = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Lottery_151581_Name = {
+    Text = "Finché morte non ci separi"
+  },
+  Lottery_151582_DrawBtnText = {Text = "Prepara"},
+  Lottery_151582_DrawTitle = {
+    Text = "Calderone di Pozioni"
+  },
+  Lottery_151582_Name = {
+    Text = "Resa dei conti mortale"
+  },
+  Lottery_151582_RuleContent = {
+    Text = "<Title:Introduzione>\n1. Ogni scambio consumerà \"Gettone Rospo Crudele\" / \"Gettone Rospo Pallido\" / \"Gettone Belle Rospo\" × 750 e fornirà casualmente cinque ricompense oggetto dal \"Calderone delle Pozioni\".\n2. Le ricompense oggetto di ogni \"Calderone delle Pozioni\" si dividono in \"Oggetti Speciali\" e \"Oggetti comuni\". Al ripristino, è possibile riportare al limite massimo la quantità rimanente delle ricompense di Oggetti Speciali. Regole specifiche:\n(1) Prime 2 reimpostazioni: quando non restano più Oggetti Speciali, il Custode può scegliere di reimpostare; la reimpostazione riporta al limite massimo le quantità rimanenti di Oggetti Speciali e Oggetti comuni. In alternativa, può scegliere di continuare a scambiare; quando non restano più nemmeno Oggetti comuni, è necessario reimpostare per poter continuare a scambiare.\n(2) Dalla 3ª reimpostazione: è possibile reimpostare solo quando non restano più Oggetti comuni; la reimpostazione riporta al limite massimo la quantità rimanente di Oggetti comuni, mentre gli Oggetti Speciali non vengono più reimpostati."
+  },
+  Lottery_151583_Name = {
+    Text = "Azzardo del martire"
   },
   Lottery_44279_DrawBtnText = {
     Text = "Scambia Beni"
@@ -292,7 +290,7 @@ local Text_Lottery = readonly({
     Text = "Sala di Neuroterapia"
   },
   Lottery_79567_RuleContent = {
-    Text = "<Title:Introduzione>\n1. Ogni \"Invia un Rapporto\" consuma 1000 \"Rapporti Diagnostici\" per ottenere casualmente cinque oggetti ricompensa dalla \"Sala di Neurotrattamento\".\n2. Le ricompense nella \"Sala di Neurotrattamento\" sono suddivise in \"Oggetti Speciali\" e \"Oggetti Comuni\". Il ripristino riporta la scorta di oggetti speciali al massimo. Le regole specifiche sono le seguenti:\n(1) Primi 5 Ripristini: Una volta esauriti gli \"Oggetti Speciali\", il Custode può ripristinare per ricaricare completamente sia gli \"Oggetti Speciali\" che gli \"Oggetti Comuni\"; il Custode può anche continuare a scambiare finché anche gli \"Oggetti Comuni\" non sono esauriti, quindi ripristinare per continuare gli scambi.\n(2) Dal 6° Ripristino in poi: Il Custode può ripristinare solo dopo che gli \"Oggetti Comuni\" sono esauriti. Il ripristino ricarica solo gli \"Oggetti Comuni\"; gli \"Oggetti Speciali\" non vengono più ricaricati."
+    Text = "<Title:Introduzione>\n1. Ogni \"Invia un referto\" consuma 1000 \"Referti diagnostici\" per ottenere casualmente cinque ricompense in oggetti dalla \"Sala di trattamento neurale\".\n2. Le ricompense nella \"Sala di trattamento neurale\" sono suddivise in \"Oggetti Speciali\" e \"Oggetti comuni\". Reimpostare ripristina le scorte degli oggetti speciali al loro massimo. Le regole specifiche sono le seguenti:\n(1) Prime 5 reimpostazioni: una volta esauriti gli \"Oggetti Speciali\", il Custode può reimpostare per ripristinare completamente sia gli \"Oggetti Speciali\" sia gli \"Oggetti comuni\"; il Custode può anche continuare a scambiare finché non saranno esauriti anche gli \"Oggetti comuni\", per poi reimpostare e continuare a scambiare.\n(2) Dalla 6ª reimpostazione in poi: il Custode può reimpostare solo dopo che gli \"Oggetti comuni\" sono stati esauriti. Reimpostando si ripristinano solo gli \"Oggetti comuni\"; gli \"Oggetti Speciali\" non vengono più ripristinati."
   },
   Lottery_81263_DrawBtnText = {
     Text = "Consegna Bandiere"

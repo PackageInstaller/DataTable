@@ -507,10 +507,10 @@ local Text_TipsType = readonly({
   },
   TipsType_10132_Desc = {Text = "Sửa xong"},
   TipsType_10133_Desc = {
-    Text = "GM thêm đạo cụ dựa trên tên đạo cụ [\"..arg1..\"] không thể tìm thấy đạo cụ phù hợp"
+    Text = "GM thêm vật phẩm dựa theo tên vật phẩm [{s1}] không tìm thấy vật phẩm tương ứng"
   },
   TipsType_10134_Desc = {
-    Text = "Sự kiện [ ..arg1.. ] không tồn tại"
+    Text = "Sự kiện [{s1}] không tồn tại"
   },
   TipsType_10135_Desc = {
     Text = "Hiện tại: Nhấn {s1}"
@@ -627,7 +627,7 @@ local Text_TipsType = readonly({
     Text = "Chuyển đổi thành công"
   },
   TipsType_10173_Desc = {
-    Text = "Đã sao chép vào bộ nhớ tạm"
+    Text = "Đã sao chép vào clipboard"
   },
   TipsType_10174_Desc = {
     Text = "Đã nhận được thẻ lệnh"
@@ -922,7 +922,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận"
   },
   TipsType_10272_Desc = {
-    Text = "Máy chủ chưa mở, thử lại sau."
+    Text = "Máy chủ chưa mở, vui lòng thử lại sau."
   },
   TipsType_10273_Desc = {
     Text = "Thao tác thành công"
@@ -1768,7 +1768,7 @@ local Text_TipsType = readonly({
     Text = "Bạn đã sở hữu sáng tạo này, không thể nhận thêm"
   },
   TipsType_10558_Desc = {
-    Text = "Sắp nhận nội dung từ bảng tạm nhớ và thực hiện <Positive:[dán]>, \nbạn có xác nhận không?"
+    Text = "Sắp lấy nội dung trong bộ nhớ tạm hệ thống và tiến hành <Positive:[Dán]>,\nxác nhận không?"
   },
   TipsType_10558_LeftBtnDesc = {Text = "Hủy"},
   TipsType_10558_RightBtnDesc = {
@@ -1802,7 +1802,7 @@ local Text_TipsType = readonly({
     Text = "Liên lạc với bạc tâm gặp vấn đề, kiểm tra mạng và thử lại ({s1})"
   },
   TipsType_10566_Desc = {
-    Text = "Giao tiếp bạc tâm gặp sự cố, vui lòng thử lại sau ({s1})"
+    Text = "Liên lạc bạc tâm bất thường, vui lòng thử lại sau({s1})"
   },
   TipsType_10567_Desc = {
     Text = "Lấy thông tin máy chủ thất bại! {s1}"
@@ -2022,7 +2022,7 @@ local Text_TipsType = readonly({
   },
   TipsType_10626_Title = {Text = "Gợi ý"},
   TipsType_10628_Desc = {
-    Text = "Tên mới không được trùng với tên hiện tại"
+    Text = "Tên thay đổi không thể trùng với tên hiện tại"
   },
   TipsType_10629_Desc = {
     Text = "Nhập {s1}~{s2} ký tự"
@@ -2189,7 +2189,7 @@ local Text_TipsType = readonly({
     Text = "Đã chuyển sang tốc độ 2x"
   },
   TipsType_10722_Desc = {
-    Text = "Cổng trường đang tắc nghẽn, vui lòng thử lại sau"
+    Text = "Lối vào khuôn viên đang tắc nghẽn, vui lòng thử lại sau"
   },
   TipsType_10723_Desc = {
     Text = "Lưu thành công"
@@ -2261,7 +2261,7 @@ local Text_TipsType = readonly({
     Text = "Ngày sinh không chính xác, không thể cài đặt"
   },
   TipsType_10746_Desc = {
-    Text = "Đã sao chép vào bộ nhớ tạm"
+    Text = "Đã sao chép vào clipboard"
   },
   TipsType_10747_Desc = {
     Text = "Thích thành công"
@@ -2370,7 +2370,7 @@ local Text_TipsType = readonly({
     Text = "Hôm nay đã hoàn thành nhiệm vụ ủy quyền, không thể thực hiện lại"
   },
   TipsType_10821_Desc = {
-    Text = "Hiện tại không có vật tư, xin quay lại sau"
+    Text = "Hiện tại chưa có vật tư, vui lòng quay lại sau"
   },
   TipsType_10822_Desc = {
     Text = "Sự kiện đã kết thúc"
@@ -2464,7 +2464,7 @@ local Text_TipsType = readonly({
     Text = "Đã mở khóa"
   },
   TipsType_10908_Desc = {
-    Text = "{s1} Cấp độ khởi linh đã đầy, tiếp tục nhận sẽ chuyển thành <TipsHighlightText:「Mảnh hồi tố linh hồn」× 2>,<TipsHighlightText:「Căn nguyên lắng đọng」× 250>, bạn có xác nhận thức tỉnh không?"
+    Text = "{s1} Cấp độ khởi linh đã đầy, tiếp tục nhận sẽ chuyển thành <TipsHighlightText:\"Mảnh hồi tố linh hồn\"× 2>,<TipsHighlightText:\"Căn nguyên lắng đọng\"× 250>, bạn có xác nhận thức tỉnh không?"
   },
   TipsType_10908_LeftBtnDesc = {Text = "Hủy"},
   TipsType_10908_RightBtnDesc = {
@@ -2474,7 +2474,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận thức tỉnh"
   },
   TipsType_10909_Desc = {
-    Text = "{s1} đã được thức tỉnh, tiếp tục nhận sẽ chuyển thành <TipsHighlightText:「Mảnh·{s2}」× 1> và <TipsHighlightText:「Căn nguyên lắng đọng」× 50>, bạn có xác nhận thức tỉnh không?"
+    Text = "{s1} đã được thức tỉnh, tiếp tục nhận sẽ chuyển thành <TipsHighlightText:\"Mảnh·{s2}\"× 1> và <TipsHighlightText:\"Căn nguyên lắng đọng\"× 50>, bạn có xác nhận thức tỉnh không?"
   },
   TipsType_10909_LeftBtnDesc = {Text = "Hủy"},
   TipsType_10909_RightBtnDesc = {
@@ -2856,7 +2856,7 @@ local Text_TipsType = readonly({
     Text = "Thoát điều tra"
   },
   TipsType_20040_Desc = {
-    Text = "<WeaponEffect_Num:Chủ động rút khỏi điều tra sẽ tiêu thụ「Linh phìpeptide」× {s1}。>Xác nhận sẽ khiến điều tra thất bại, không nhận được phần thưởng điều tra tiếp theo. Bạn có chắc chắn muốn kết thúc điều tra?"
+    Text = "<WeaponEffect_Num:Chủ động rút khỏi điều tra sẽ tiêu thụ\"Linh phìpeptide\"× {s1}。>Xác nhận sẽ khiến điều tra thất bại, không nhận được phần thưởng điều tra tiếp theo. Bạn có chắc chắn muốn kết thúc điều tra?"
   },
   TipsType_20040_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20040_RightBtnDesc = {
@@ -2932,7 +2932,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận tăng tốc"
   },
   TipsType_20047_Desc = {
-    Text = "Thiếu {s1} <Blue:「{s2}」>, có muốn tiêu thụ<Blue:「Bạc tâm」×{s3}>để mua không?"
+    Text = "Thiếu {s1} <Blue:\"{s2}\">, có muốn tiêu thụ<Blue:\"Bạc tâm\"×{s3}>để mua không?"
   },
   TipsType_20047_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20047_RightBtnDesc = {
@@ -2942,7 +2942,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận mua hàng"
   },
   TipsType_20048_Desc = {
-    Text = "Thiếu {s1} <Blue:「{s2}」>, có muốn tiêu thụ<Blue:「Bạc tâm」×{s3}>để mua không?"
+    Text = "Thiếu {s1} <Blue:\"{s2}\">, có muốn tiêu thụ<Blue:\"Bạc tâm\"×{s3}>để mua không?"
   },
   TipsType_20048_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20048_RightBtnDesc = {
@@ -2952,7 +2952,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận mua hàng"
   },
   TipsType_20049_Desc = {
-    Text = "<Blue:「{s1}」> đã được trang bị bởi <Blue:「{s2}」>, bạn có chắc muốn thay đổi?"
+    Text = "<Blue:\"{s1}\"> đã được trang bị bởi <Blue:\"{s2}\">, bạn có chắc muốn thay đổi?"
   },
   TipsType_20049_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20049_RightBtnDesc = {
@@ -3293,7 +3293,7 @@ local Text_TipsType = readonly({
     Text = "Thông báo lỗi đăng nhập"
   },
   TipsType_20082_Desc = {
-    Text = "Bạn có muốn tiêu thụ<Blue:「Bạc tâm」× {s1} >để mua<Blue: {s2} >cấp không?"
+    Text = "Bạn có muốn tiêu thụ<Blue:\"Bạc tâm\"× {s1} >để mua<Blue: {s2} >cấp không?"
   },
   TipsType_20082_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20082_RightBtnDesc = {
@@ -3525,7 +3525,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận điều tra"
   },
   TipsType_20106_Desc = {
-    Text = "Có tiêu thụ<Blue:「Nguồn dịch」× {s1} >để mua không?"
+    Text = "Có tiêu thụ<Blue:\"Nguồn dịch\"× {s1} >để mua không?"
   },
   TipsType_20106_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20106_RightBtnDesc = {Text = "Mua"},
@@ -3749,7 +3749,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận điều tra"
   },
   TipsType_20132_Desc = {
-    Text = "Sau khi tích, nếu có đủ <TipsHighlightText:bí-ẩn-tàn-bản> thì sẽ ưu tiên tiêu thụ tàn bản. \nNếu tàn bản không đủ, sẽ tự động tiêu thụ <TipsHighlightText:「{s1}」> để bù đắp tàn bản."
+    Text = "Sau khi tích, nếu có đủ <TipsHighlightText:bí-ẩn-tàn-bản> thì sẽ ưu tiên tiêu thụ tàn bản. \nNếu tàn bản không đủ, sẽ tự động tiêu thụ <TipsHighlightText:\"{s1}\"> để bù đắp tàn bản."
   },
   TipsType_20132_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20132_RightBtnDesc = {
@@ -3759,7 +3759,7 @@ local Text_TipsType = readonly({
     Text = "Tự động bổ sung"
   },
   TipsType_20133_Desc = {
-    Text = "Có nên tiến hành linh tri thức sâu hóa cho <TipsHighlightText:「{s1}」>?"
+    Text = "Có nên tiến hành linh tri thức sâu hóa cho <TipsHighlightText:\"{s1}\">?"
   },
   TipsType_20133_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20133_RightBtnDesc = {
@@ -3779,7 +3779,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận điều tra"
   },
   TipsType_20137_Desc = {
-    Text = "Xác nhận tiêu thụ <Blue:「{s1}」×{s2}> để mở khóa bản nhạc này?"
+    Text = "Xác nhận tiêu thụ <Blue:\"{s1}\"×{s2}> để mở khóa bản nhạc này?"
   },
   TipsType_20137_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20137_RightBtnDesc = {
@@ -3799,7 +3799,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận mở khóa"
   },
   TipsType_20139_Desc = {
-    Text = "Xác nhận tiêu thụ <Blue:「{s1}」×{s3}> để kích hoạt <Blue:「{s2}」>?"
+    Text = "Xác nhận tiêu thụ <Blue:\"{s1}\"×{s3}> để kích hoạt <Blue:\"{s2}\">?"
   },
   TipsType_20139_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20139_RightBtnDesc = {
@@ -3809,7 +3809,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận mở khóa"
   },
   TipsType_20140_Desc = {
-    Text = "<Blue:「{s1}」> đã đạt giới hạn sở hữu, tiếp tục nhận sẽ không thể nhận được đạo cụ này. Có muốn nhận không?"
+    Text = "<Blue:\"{s1}\"> đã đạt giới hạn sở hữu, tiếp tục nhận sẽ không thể nhận được đạo cụ này. Có muốn nhận không?"
   },
   TipsType_20140_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20140_RightBtnDesc = {
@@ -3873,7 +3873,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận khôi phục cài đặt gốc"
   },
   TipsType_20154_Desc = {
-    Text = "Sau khi đặt lại, số lượng còn lại của 「vật phẩm đặc biệt」 và 「vật phẩm thông thường」 sẽ được đặt lại về giới hạn tối đa.\nLần thứ 3 và sau đó, 「vật phẩm đặc biệt」 sẽ không còn được đặt lại.\n<Blue:Vẫn còn 「vật phẩm thông thường」>, bạn có chắc chắn không?"
+    Text = "Sau khi đặt lại, số lượng còn lại của \"vật phẩm đặc biệt\" và \"vật phẩm thông thường\" sẽ được đặt lại về giới hạn tối đa.\nLần thứ 3 và sau đó, \"vật phẩm đặc biệt\" sẽ không còn được đặt lại.\n<Blue:Vẫn còn \"vật phẩm thông thường\">, bạn có chắc chắn không?"
   },
   TipsType_20154_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20154_RightBtnDesc = {
@@ -3893,7 +3893,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận chồng lớp"
   },
   TipsType_20156_Desc = {
-    Text = "Có xác nhận tiêu thụ <TipsHighlightText:「Điểm khởi đầu thực tế」× 1> để mở khóa không?\n(Trong thời gian sự kiện Dục Hải Lật Sóng, số「Điểm khởi đầu thực tế」cần để mở khóa giảm từ {s1} xuống còn {s2}.)"
+    Text = "Có xác nhận tiêu thụ <TipsHighlightText:\"Điểm khởi đầu thực tế\"× 1> để mở khóa không?\n(Trong thời gian sự kiện Dục Hải Lật Sóng, số\"Điểm khởi đầu thực tế\"cần để mở khóa giảm từ {s1} xuống còn {s2}.)"
   },
   TipsType_20156_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20156_RightBtnDesc = {
@@ -3903,7 +3903,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận mở khóa"
   },
   TipsType_20157_Desc = {
-    Text = "Có xác nhận tiêu thụ <TipsHighlightText:「Điểm khởi đầu thực tế」× {s1}> để mở khóa?"
+    Text = "Có xác nhận tiêu thụ <TipsHighlightText:\"Điểm khởi đầu thực tế\"× {s1}> để mở khóa?"
   },
   TipsType_20157_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20157_RightBtnDesc = {
@@ -3923,13 +3923,13 @@ local Text_TipsType = readonly({
     Text = "Xác nhận thoát"
   },
   TipsType_20159_Desc = {
-    Text = "<TipsHighlightText:「{s1}」>vượt quá giới hạn<TipsHighlightText: {s2}>cái, mỗi cái được chuyển thành<Blue:「Thiệp Mời Vô Hình」× 1>"
+    Text = "<TipsHighlightText:\"{s1}\">vượt quá giới hạn<TipsHighlightText: {s2}>cái, mỗi cái được chuyển thành<Blue:\"Thiệp Mời Vô Hình\"× 1>"
   },
   TipsType_20159_Title = {
     Text = "Thông báo chuyển đổi"
   },
   TipsType_20160_Desc = {
-    Text = "Bạn đã mở khóa<TipsHighlightText:「{s1}」>\nLợi ích miễn phí mở khóa sự kiện này sẽ cung cấp cho bạn các phần thưởng sau."
+    Text = "Bạn đã mở khóa<TipsHighlightText:\"{s1}\">\nLợi ích miễn phí mở khóa sự kiện này sẽ cung cấp cho bạn các phần thưởng sau."
   },
   TipsType_20160_RightBtnDesc = {
     Text = "Xác nhận"
@@ -3938,7 +3938,7 @@ local Text_TipsType = readonly({
     Text = "Thông báo bù đắp"
   },
   TipsType_20161_Desc = {
-    Text = "<TipsHighlightText:「{s1}」>vượt quá giới hạn<TipsHighlightText: {s2}>cái, mỗi cái đã được chuyển đổi thành<Blue:「Phiếu Vàng Tường Vi」× 5000>"
+    Text = "<TipsHighlightText:\"{s1}\">vượt quá giới hạn<TipsHighlightText: {s2}>cái, mỗi cái đã được chuyển đổi thành<Blue:\"Phiếu Vàng Tường Vi\"× 5000>"
   },
   TipsType_20161_Title = {
     Text = "Thông báo chuyển đổi"
@@ -3996,7 +3996,7 @@ local Text_TipsType = readonly({
     Text = "<Blue: Lưu ý: Sau khi chọn, không thể thay đổi hoạt động này nữa!>"
   },
   TipsType_20169_Desc = {
-    Text = "Có xác nhận lựa chọn người đánh thức <OrangeQuality:「{s1}」> và bánh xe định mệnh đề cử <OrangeQuality:「{s2}」>, như là định hướng UP cho hoạt động lần này."
+    Text = "Có xác nhận lựa chọn người đánh thức <OrangeQuality:\"{s1}\"> và bánh xe định mệnh đề cử <OrangeQuality:\"{s2}\">, như là định hướng UP cho hoạt động lần này."
   },
   TipsType_20169_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20169_RightBtnDesc = {
@@ -4071,7 +4071,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận"
   },
   TipsType_20188_Desc = {
-    Text = "Không đủ không gian lưu trữ, cần thiết phải dự trữ ít nhất {s1} không gian lưu trữ, nếu không có thể dẫn đến mất mát tài nguyên trong quá trình chạy, có tiếp tục tải xuống mới không?"
+    Text = "Dung lượng lưu trữ không đủ, cần chừa trống ít nhất {s1} dung lượng lưu trữ, nếu không có thể dẫn đến mất tài nguyên khi chạy, có tiếp tục tải tài nguyên mới không?"
   },
   TipsType_20188_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20188_RightBtnDesc = {
@@ -4129,7 +4129,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận"
   },
   TipsType_20200_Desc = {
-    Text = "Đăng ký đại lý thử huấn sẽ tiêu thụ <Blue:「Giấy ủy quyền」× 1>\nSau khi đăng ký sẽ trực tiếp hoàn thành thử huấn hàng ngày, bạn có xác nhận không?"
+    Text = "Đăng ký đại lý thử huấn sẽ tiêu thụ <Blue:\"Giấy ủy quyền\"× 1>\nSau khi đăng ký sẽ trực tiếp hoàn thành thử huấn hàng ngày, bạn có xác nhận không?"
   },
   TipsType_20200_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20200_RightBtnDesc = {
@@ -4261,7 +4261,7 @@ local Text_TipsType = readonly({
     Text = "Trả lại hồ đen"
   },
   TipsType_20216_Desc = {
-    Text = "Có tiêu hao <Blue:「{s1}」× {s2} >để mua không?"
+    Text = "Có tiêu hao <Blue:\"{s1}\"× {s2} >để mua không?"
   },
   TipsType_20216_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20216_RightBtnDesc = {Text = "Mua"},
@@ -4291,7 +4291,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận"
   },
   TipsType_20222_Desc = {
-    Text = "Không đủ không gian lưu trữ, cần thiết phải dự trữ ít nhất {s1} không gian lưu trữ, nếu không có thể dẫn đến mất mát tài nguyên trong quá trình chạy, có tiếp tục tải xuống mới không?"
+    Text = "Dung lượng lưu trữ không đủ, cần chừa trống ít nhất {s1} dung lượng lưu trữ, nếu không có thể dẫn đến mất tài nguyên khi chạy, có tiếp tục tải tài nguyên mới không?"
   },
   TipsType_20222_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20222_RightBtnDesc = {
@@ -4526,7 +4526,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận mời"
   },
   TipsType_20353_Desc = {
-    Text = "Mã mời đã được sao chép vào clipboard."
+    Text = "Mã mời đã được sao chép vào bộ nhớ tạm."
   },
   TipsType_20354_Desc = {
     Text = "Bạn đã là người mời đối phương."
@@ -4565,7 +4565,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận thoát"
   },
   TipsType_20400_Desc = {
-    Text = "<WeaponEffect_Num:「{s1}」> không đủ, có muốn đi đổi không?"
+    Text = "<WeaponEffect_Num:\"{s1}\"> không đủ, có muốn đi đổi không?"
   },
   TipsType_20400_LeftBtnDesc = {Text = "Hủy"},
   TipsType_20400_RightBtnDesc = {
@@ -4575,7 +4575,7 @@ local Text_TipsType = readonly({
     Text = "Không đủ đạo cụ quay thưởng"
   },
   TipsType_300001_Desc = {
-    Text = "「\"Vầng sáng Bạc Đầu tiên\" chỉ có một cơ hội thức tỉnh miễn phí, bạn có chắc chắn muốn sử dụng không?」"
+    Text = "\"\"Vầng sáng Bạc Đầu tiên\" chỉ có một cơ hội thức tỉnh miễn phí, bạn có chắc chắn muốn sử dụng không?\""
   },
   TipsType_300001_LeftBtnDesc = {Text = "Hủy"},
   TipsType_300001_RightBtnDesc = {
@@ -4744,6 +4744,26 @@ local Text_TipsType = readonly({
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "Xác nhận sử dụng"
   },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = "Mở khóa nhiệm vụ cốt lõi để có thể tua ngược trận chiến không giới hạn số lần trong thời gian diễn ra nhiệm vụ kỳ này.\nBạn có muốn đến mở khóa không?"
+  },
+  TipsType_BacktrackJumptoPassportTips_LeftBtnDesc = {Text = "Hủy"},
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {
+    Text = "Xác nhận"
+  },
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "Đảo ngược thời tự"
+  },
+  TipsType_BacktrackNoActionTips_Desc = {
+    Text = "Lượt này chưa thực hiện thao tác nào.\nBạn có chắc muốn tua ngược không?"
+  },
+  TipsType_BacktrackNoActionTips_LeftBtnDesc = {Text = "Hủy"},
+  TipsType_BacktrackNoActionTips_RightBtnDesc = {
+    Text = "Xác nhận"
+  },
+  TipsType_BacktrackNoActionTips_Title = {
+    Text = "Đảo ngược thời tự"
+  },
   TipsType_BattleCreateFail_Desc = {
     Text = "Tạo trận đấu thất bại"
   },
@@ -4844,7 +4864,7 @@ local Text_TipsType = readonly({
     Text = "Đã hủy bỏ yêu thích"
   },
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "Bạn có muốn tiêu thụ \"Phiếu vàng hồng\" × {s1} để mua không?"
+    Text = "Bạn có muốn tiêu hao \"{s1}\" × {s2} để mua không?"
   },
   TipsType_CoinBulkBuyConfirm_LeftBtnDesc = {Text = "Hủy"},
   TipsType_CoinBulkBuyConfirm_RightBtnDesc = {
@@ -4866,14 +4886,14 @@ local Text_TipsType = readonly({
     Text = "Xác nhận"
   },
   TipsType_DiskSpaceNotEnough_Desc = {
-    Text = "Không đủ không gian lưu trữ, có muốn tiếp tục thử tải xuống không?"
+    Text = "Không đủ dung lượng lưu trữ, bạn có muốn tiếp tục thử tải xuống không?"
   },
   TipsType_DiskSpaceNotEnough_LeftBtnDesc = {Text = "Hủy"},
   TipsType_DiskSpaceNotEnough_RightBtnDesc = {
     Text = "Xác nhận"
   },
   TipsType_DoubleExBPBuyConfirm_Desc = {
-    Text = "Có tiêu thụ <Blue:「nguồn lỏng」× {s1}> để mua không? \n <color=#ACBFCA>Đợt này là chủ đề đặc biệt, giá của chủ đề chính đã giảm</color>"
+    Text = "Có tiêu thụ <Blue:\"nguồn lỏng\"× {s1}> để mua không? \n <color=#ACBFCA>Đợt này là chủ đề đặc biệt, giá của chủ đề chính đã giảm</color>"
   },
   TipsType_DoubleExBPBuyConfirm_LeftBtnDesc = {Text = "Hủy"},
   TipsType_DoubleExBPBuyConfirm_RightBtnDesc = {Text = "Mua"},
@@ -4885,6 +4905,15 @@ local Text_TipsType = readonly({
   },
   TipsType_FilterMaxAwakerCountTips_Desc = {
     Text = "Chọn tối đa {s1} Thức Tỉnh Thể để lọc"
+  },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = "Chìa Khóa Bạc cảm nhận được nguy cơ chí mạng, có kích hoạt Thân thể Linh tri thức khẩn cấp không?\n<Blue:(Sự phục sinh lần đầu không tiêu hao Thân thể Linh tri thức khẩn cấp)>"
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {
+    Text = "Xác nhận"
+  },
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "Xác nhận hồi sinh"
   },
   TipsType_FollowBackConfirm_Desc = {
     Text = "Có chắc bạn muốn theo dõi <color=#5EF2FF>{s1}</color> người theo dõi trên trang hiện tại?\n\n<color=#96947F>Đang theo dõi </color>{s2}<color=#A0A0A0>/{s3}\nSau khi vượt quá giới hạn sẽ không thể theo dõi</color>"
@@ -4905,6 +4934,15 @@ local Text_TipsType = readonly({
   },
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "Xác nhận Tăng cường"
+  },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = "Đã phát hiện phiên bản mới, vui lòng cập nhật kịp thời:\n{s1}\n(Có thể tắt trong GM)"
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {
+    Text = "Xác nhận"
+  },
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "Thông tin phiên bản"
   },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
     Text = "Thao tác này sẽ tiêu tốn lượng lớn tài nguyên, phù hợp khi muốn rèn luyện năng lực của Thể thức tỉnh đến giới hạn, xác nhận tăng cường \"Linh Cách Nội Tại\" không?"
@@ -4938,8 +4976,11 @@ local Text_TipsType = readonly({
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "Xác nhận lựa chọn"
   },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "Mở khóa sau khi hoàn thành ải {s1} \"{s2}\"."
+  },
   TipsType_MainResetBG_Desc = {
-    Text = "Bạn có cần khôi phục nền tảng của ký túc xá <Blue:「hình ảnh」> và <Blue:「âm nhạc」> về mặc định không?"
+    Text = "Bạn có cần khôi phục nền tảng của ký túc xá <Blue:\"hình ảnh\"> và <Blue:\"âm nhạc\"> về mặc định không?"
   },
   TipsType_MainResetBG_LeftBtnDesc = {Text = "Hủy"},
   TipsType_MainResetBG_RightBtnDesc = {
@@ -4973,10 +5014,10 @@ local Text_TipsType = readonly({
     Text = "Điều tra thất bại"
   },
   TipsType_PVEReplayErrorTips_Desc = {
-    Text = "Lấy lại băng ghi trận chiến có lỗi, vui lòng thử lại sau"
+    Text = "Lỗi nhận phát lại chiến đấu, vui lòng thử lại sau"
   },
   TipsType_PVEReplayMaxRounds_Desc = {
-    Text = "Phát lại đã đạt giới hạn tối đa 25 lượt,\nKết thúc phát lại."
+    Text = "Phát lại đã đạt giới hạn tối đa {s1} lượt,\nphát lại kết thúc."
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {
     Text = "Xác nhận"
@@ -5000,10 +5041,10 @@ local Text_TipsType = readonly({
     Text = "Trong phát lại trận chiến không thể thực hiện thao tác"
   },
   TipsType_PVETeamShareCodeCopyTips_Desc = {
-    Text = "Đã sao chép vào bộ nhớ tạm"
+    Text = "Đã sao chép vào clipboard"
   },
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "Không thể nhận diện đúng được trong clipboard có <color=#5EF2FF>Hoạt động</color> đội hình"
+    Text = "Không thể nhận diện chính xác đội hình <color=#5EF2FF>Hành Động Điều Tra</color> trong bộ nhớ tạm"
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = "Bạn có xác nhận lưu cấu hình đội hình tương ứng với mã đội hình này không? \nCác phần không giữ cấu hình sẽ bị bỏ trống."
@@ -5047,7 +5088,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận đầu hàng"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "Không thể nhận diện đúng được trong clipboard có <color=#5EF2FF>Bẫy</color> đội hình"
+    Text = "Không thể nhận diện chính xác đội hình <color=#5EF2FF>Đối Kỳ Pha</color> trong bộ nhớ tạm"
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "Có cần chặn Người Giữ Gìn này không?"
@@ -5085,13 +5126,13 @@ local Text_TipsType = readonly({
     Text = "\"Ion Hoạt Tính Cơ Bản\"\n·Sau khi mở khóa, trong suốt thời gian khóa học kỳ này, phần thưởng tích lũy \"Ion Hoạt Tính Cơ Bản\" trong \"Thử thách hàng ngày\" bao gồm \"điểm khởi đầu thực tế\",\"Hạt Nhân Sạch Will\",\"Kinh nghiệm\",\"bạc tâm\" sẽ được nâng lên gấp 3 lần. Sau khi mua \"Chủ đề chính\", phần thưởng bội suất bổ sung từ phần thưởng tích lũy \"Ion Hoạt Tính Cơ Bản\"đã nhận trong kỳ này sẽ được bù phát."
   },
   TipsType_PassportHoistTips2_Desc = {
-    Text = "\"Thời gian ngược lại\"\n·Có thể quay lại các lượt đã trải qua trong trận chiến.\n·Có thể quay lại bất kỳ lượt nào trong 25 lượt đầu của trận chiến.\n·Sau khi thách đấu lại vẫn có thể sử dụng chức năng ngược lại để trở về lượt trước đó."
+    Text = "\"Đảo chiều thời gian\"\n·Người giữ bí mật có 5 lượt \"Đảo chiều thời gian\" mỗi ngày.\n·Sau khi mở khóa nhiệm vụ cốt lõi, có thể dùng \"Đảo chiều thời gian\" <color=#5EF2FF>không giới hạn số lần</color>.\n·\"Đảo chiều thời gian\" có thể đưa bạn quay về bất kỳ lượt nào đã trải qua trong trận chiến.\n·Sau khi khiêu chiến lại, bạn vẫn có thể dùng tính năng Đảo chiều thời gian để quay về lượt trước đó."
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = "\"Bẫy\"\n· Sau khi mở khóa, trong thời gian diễn ra đề tài này có thể sử dụng tất cả thẻ bài của \"Bẫy\"."
   },
   TipsType_Password_CopiedTips_Desc = {
-    Text = "<color=#5EF2FF>Giá trị pha</color> đã được sao chép vào clipboard"
+    Text = "<color=#5EF2FF>Giá Trị Pha</color> đã được sao chép vào bộ nhớ tạm"
   },
   TipsType_PayMoneyBuyConfirmDescDetail_Desc = {
     Text = "Bạn có muốn tiêu thụ <Blue:\"nguồn lỏng\" × {s1} >để mua không?\n\n<size=30><color=#ACBFCA>Khi tiêu thụ \"nguồn lỏng\", ưu tiên trừ \"nguồn lỏng\" được tặng.\n(Chiết xuất: {s2}, Tặng: {s3})</color></size>"
@@ -5124,6 +5165,32 @@ local Text_TipsType = readonly({
   TipsType_PvpHideCommentConfirm_Title = {Text = "Ẩn"},
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "Phát hiện mạng bất thường, ghép trận bị gián đoạn."
+  },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "Có khôi phục tất cả bình luận của người này không?"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc = {Text = "Không"},
+  TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc = {
+    Text = "Đúng vậy"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_Title = {
+    Text = "Khôi phục ẩn"
+  },
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "Chỉ có thể xem khi hai bên theo dõi nhau"
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "Bạn đã bị mời rời khỏi trận đấu này"
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {
+    Text = "Xác nhận"
+  },
+  TipsType_PvpSpectateNotKickTip_Title = {Text = "Gợi ý"},
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "Đối phương hiện không tham gia đấu đối kháng, không thể xem"
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "Người giữ bí mật này chưa bật chế độ xem"
   },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = "Đang trong trận chiến, bạn có muốn tiếp tục trận chiến trước đó không? \n Mùa giải \"Chuyến tàu Hạnh phúc tốc hành\" đã được cập nhật. Tiếp tục thử thách có thể hoàn thành nhiệm vụ mùa giải mới nhất, nhưng không thể vào \"Danh sách khách quý\"."
@@ -5189,7 +5256,7 @@ local Text_TipsType = readonly({
     Text = "Đã vượt quá số lượng đã chọn"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "Dữ liệu bảng xếp hạng này chưa tải xong, vui lòng mở lại giao diện sau."
+    Text = "Dữ liệu bảng xếp hạng này vẫn chưa tải xong, vui lòng mở lại giao diện sau."
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {
     Text = "Xác nhận"
@@ -5209,6 +5276,18 @@ local Text_TipsType = readonly({
   },
   TipsType_SocialRecordHideTips_Desc = {
     Text = "Nhật ký chiến đấu đã bị ẩn"
+  },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "Độ khó như thế này đối với người giữ bí mật đã không còn chút hồi hộp nào, độ khó khó khăn có phần thưởng độc quyền, bạn có muốn thử sức khiêu chiến không?"
+  },
+  TipsType_StageOverkillTips_LeftBtnDesc = {
+    Text = "Lần sau nhất định"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {
+    Text = "Xác nhận"
+  },
+  TipsType_StageOverkillTips_Title = {
+    Text = "Thừa sức"
   },
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "Vui lòng bật \"Bật giao diện Steam trong khi chơi game\" trong Steam \"Cài đặt - Trong game\" và \"Thuộc tính - Chung\" của trò chơi này, sau đó khởi động lại trò chơi và thử lại."
@@ -5258,6 +5337,16 @@ local Text_TipsType = readonly({
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
     Text = "Xác nhận điều tra"
   },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "Để đảm bảo trải nghiệm cốt truyện tốt nhất, đề nghị hoàn thành các nhiệm vụ điều tra sau."
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_LeftBtnDesc = {Text = "Thoát"},
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "Vẫn phải điều tra"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
+    Text = "Xác nhận điều tra"
+  },
   TipsType_SummonFailureTips_Desc = {
     Text = "Thông tin vật liệu tiêu hao triệu hồi đã thay đổi, vui lòng triệu hồi lại"
   },
@@ -5275,7 +5364,7 @@ local Text_TipsType = readonly({
     Text = "<Blue: Lưu ý: Sau khi chọn, không thể thay đổi hoạt động này nữa!>"
   },
   TipsType_SummonType_14SelectConfirm_Desc = {
-    Text = "Có xác nhận chọn Thể thức tỉnh<OrangeQuality:「{s1}」,「{s2}」,「{s3}」,「{s4}」> làm UP định hướng cho sự kiện này không?"
+    Text = "Có xác nhận chọn Thể thức tỉnh<OrangeQuality:\"{s1}\",\"{s2}\",\"{s3}\",\"{s4}\"> làm UP định hướng cho sự kiện này không?"
   },
   TipsType_SummonType_14SelectConfirm_LeftBtnDesc = {Text = "Hủy"},
   TipsType_SummonType_14SelectConfirm_RightBtnDesc = {
@@ -5399,7 +5488,7 @@ local Text_TipsType = readonly({
     Text = "Xác nhận Tách ly"
   },
   TipsType_TryAgainLaterTips_Desc = {
-    Text = "<color=#5EF2FF>Giá trị pha</color> này đang được sử dụng, vui lòng thử lại sau"
+    Text = "<color=#5EF2FF>Giá Trị Pha</color> này đang được sử dụng, vui lòng thử lại sau"
   },
   TipsType_WaitOppositeSideAccept_Desc = {
     Text = "Đang chờ\n{s1}\nchấp nhận lời mời của <Blue:{s2}>"

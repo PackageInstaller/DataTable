@@ -50,8 +50,7 @@ function CardFeatureInfoPanel:OnBind(binder)
     self.ui.Image_Bg:SetActive(true)
   end
   binder:BindToText(self.ui.Text_Enchant_Success, function()
-    do return LT.Text end
-    return LT.Text, "EnchantmentAwardLevelUp"
+    return LT.Text("EnchantmentAwardLevelUp")
   end)
   binder:BindButtonClick(self.ui.Btn_Mask, function()
     self:Close()

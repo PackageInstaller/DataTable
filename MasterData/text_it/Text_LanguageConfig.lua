@@ -41,7 +41,7 @@ local Text_LanguageConfig = readonly({
     Text = "\nNella \"Zona D-Effetto\", puoi utilizzare 1 Assistenza in Combattimento, e il Risvegliato di Supporto e la Ruota del destino non saranno influenzati dalle regole di restrizione. (Il Custode può consultare le regole di restrizione dettagliate nella sezione Regole della Zona D-Effetto.)\nQuando si ripristina una squadra di Indagine con un Risvegliato di Supporto, si riotterrà 1 utilizzo di Assistenza in Combattimento."
   },
   LanguageConfig_AbyssChallengeBattleTips_CN = {
-    Text = "I Risvegliatori, le Ruote del destino e la Posse utilizzati in questa battaglia non potranno essere schierati in altre Zone D-Effetto Regionali."
+    Text = "*Una volta completato, i Risvegliatori, le Ruote del destino e le Posse non potranno essere schierati in altre Zone D-Effect regionali."
   },
   LanguageConfig_AbyssChallengeEndTips_CN = {Text = "Terminato"},
   LanguageConfig_AbyssChallengeHistoricalRecord_CN = {Text = "Extra"},
@@ -70,9 +70,6 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_AbyssChallengeRevivalCostTips_CN = {
     Text = "Hai meno di 3 Gnosi d'Emergenza. Procedere?"
   },
-  LanguageConfig_AbyssChallengeRuleDesc_CN = {
-    Text = "<Title:\"Zona D-Effetto\">\nLa Zona D-Effetto è un sistema di gioco ad alta difficoltà. I Custodi devono assemblare con flessibilità più squadre di sfida per acquisire quanti più Punti Addestramento possibile e ottenere maggiori ricompense.\n\n<Title:\"Regole Base della Zona\">\nLa Zona D-Effetto è suddivisa in 5 ondate, ciascuna contenente livelli di difficoltà variabile.\nAl completamento di un livello, si otterranno le quantità corrispondenti di Punti Addestramento, consultabili nell'interfaccia dei dettagli del livello.\nQuando i Punti Addestramento raggiungono il requisito specificato, oltre a ricevere Argento e Offerta nera, si potranno ottenere anche gli oggetti rari \"Nucleo Spirituale Primordiale\" e \"Nucleo Primordiale di Gnosi Raffinato\"! Si tratta di misteriosi nuclei spirituali provenienti dalle profondità della Pozza nera di Mythag, in grado di aiutare i Risvegliati ad aumentare il loro livello massimo, fino al livello 80!\nLa \"Zona D-Effetto\" aggiornerà periodicamente il contenuto dei livelli e le ricompense. Al termine del periodo corrente, le ricompense non reclamate non saranno più ottenibili, quindi i Custodi devono ricordarsi di completare e reclamare tutto in tempo~\n\n<Title:\"Regole Speciali della Zona\">\nNella Zona D-Effetto vigono regole di restrizione uniche: lo stesso Risvegliato e Squadra, così come la stessa Ruota del destino, non possono partecipare nuovamente. I Custodi possono scegliere con flessibilità la propria squadra di sfida in base alla Reliquia iniziale, ai mostri e ai livelli raccomandati.\nI livelli di allarme II vedranno le capacità di combattimento della squadra di sfida influenzate dalla Marea-D, e gli effetti specifici possono essere consultati nell'interfaccia dei dettagli del livello.\nDopo aver completato una sfida, se il Custode trova una composizione di squadra migliore, può utilizzare la funzione \"Reset\" per reimpostare la squadra di sfida del livello corrispondente. Al reset, Risvegliati, Squadra e Ruota del destino potranno rientrare, ma i Punti Addestramento acquisiti da quel livello verranno detratti (senza influire sullo stato delle ricompense).\nQuando i Custodi affrontano ripetutamente il livello della stessa ondata, devono prima effettuare un reset prima di procedere con la sfida. Ciò significa che in ogni ondata, un Custode può ottenere Punti Addestramento da un solo livello e non può raccoglierli nuovamente.\nNella \"Zona D-Effetto\" è possibile utilizzare un'assistenza. Il Risvegliato e la Ruota del destino di assistenza non saranno soggetti alle regole di restrizione; reimpostare una squadra di sfida con un Risvegliato di assistenza restituirà anche una possibilità di assistenza.\n\n<Title:\"Classifica\">\nOra è possibile consultare le classifiche dei Punti Addestramento attuali e precedenti, nonché le informazioni di completamento di altri Custodi nella Zona D-Effetto, fornendo informazioni di riferimento per i Custodi.\nLa classifica mostrerà i Punti Addestramento più alti e le corrispondenti informazioni di completamento per questo periodo; il reset non influirà sulle classifiche, né sulla visualizzazione delle informazioni della squadra di completamento.\n"
-  },
   LanguageConfig_AbyssChallengeRuleTitle_CN = {Text = "Regole"},
   LanguageConfig_AbyssChallengeScore_CN = {
     Text = "Punti totali:"
@@ -82,7 +79,7 @@ local Text_LanguageConfig = readonly({
   },
   LanguageConfig_AbyssChallengeTipsTitle_CN = {Text = "Regole"},
   LanguageConfig_AbyssChallengeTipsV2_CN = {
-    Text = "<Title:Zona D-Effect>\n\nLa Zona D-Effect è un sistema di gioco ad alta difficoltà. I Custodi devono assemblare in modo flessibile più formazioni per le sfide al fine di guadagnare il maggior numero possibile di Punti Addestramento e ottenere più ricompense.\n\n<Title:Regole Base>\n\nLa Zona D-Effect è divisa in 5 ondate, ognuna contenente stadi di diversi livelli di difficoltà.\nDopo aver completato uno stadio, puoi ottenere il numero corrispondente di Punti Addestramento, visualizzabili nella schermata dei dettagli dello stadio.\nUna volta che i Punti Addestramento raggiungono i requisiti specificati, oltre a richiedere l'Offerta d'Argento e l'Offerta Nera, puoi anche ottenere i rari materiali Fondamenti della Gnosi e Manuale di Gnosi Raffinato! Si tratta di misteriosi Nuclei Onirici prodotti dal Black Pool nelle profondità di Mythag, in grado di aumentare il limite di livello di un Risvegliatore fino al livello 90!\nLa Zona D-Effect aggiorna periodicamente il contenuto degli stadi e le ricompense, generalmente ogni 14 giorni. Al termine del periodo corrente, qualsiasi sfida in corso del periodo precedente si concluderà immediatamente e le ricompense non ancora reclamate non saranno più ottenibili. Custodi, ricordate di completare e reclamare le ricompense in tempo~\n\n<Title:Regole Speciali>\n\nLa Zona D-Effect ha le proprie regole di restrizione uniche: lo stesso Risvegliatore e Posse, o Ruote del Destino con lo stesso nome, non possono essere schierati più di una volta. I Custodi possono scegliere in modo flessibile la propria formazione per ogni sfida in base alle Reliquie iniziali, ai nemici e al livello consigliato.\nDopo aver completato una sfida, se un Custode trova una combinazione migliore, può usare la funzione Reimposta per reimpostare la formazione della sfida per lo stadio corrispondente. Dopo la reimpostazione, Risvegliatori, Posse e Ruote del Destino possono essere schierati nuovamente, ma i Punti Addestramento guadagnati completando quello stadio verranno anche dedotti (questo non influisce sullo stato delle ricompense).\nPuoi usare il Supporto 1 volta nella Zona D-Effect. Il Risvegliatore di Supporto e la Ruota del Destino non sono soggetti alle regole di restrizione. Quando si reimposta una formazione che include un Risvegliatore di Supporto, verrà restituito anche 1 utilizzo del Supporto.\nDurante una sfida, puoi usare una Gnosi d'Emergenza per aiutarti nel completamento. Ogni utilizzo consuma 3 Gnosi d'Emergenza. Le sfide completate dopo averne usata una saranno contrassegnate in modo speciale e le ricompense in Punti Addestramento potranno comunque essere reclamate normalmente, ma non verranno conteggiate nella classifica.\n\n<Title:Sfida Extra>\n\nDopo aver completato qualsiasi stadio, puoi sbloccare la Sfida Extra di quello stadio e affrontare una prova di difficoltà superiore.\nLe Sfide Extra richiedono una formazione assemblata separatamente e sono anch'esse soggette alle regole di restrizione: lo stesso Risvegliatore e Posse, o Ruote del Destino con lo stesso nome, non possono essere schierati più di una volta. Gli utilizzi del Supporto sono condivisi con le sfide normali (1 utilizzo totale in tutte le modalità).\nCompletare una Sfida Extra garantisce 5 Punti Addestramento, che si aggiungono al totale dei Punti Addestramento del periodo corrente, aiutandoti a reclamare più ricompense e migliorare la tua posizione in classifica.\nPuoi usare la funzione Reimposta per reimpostare separatamente la formazione della Sfida Extra o quella della sfida normale.\nSe reimposti la formazione della sfida normale dopo aver completato la Sfida Extra, la formazione della Sfida Extra diventerà la nuova formazione della sfida normale, i progressi della Sfida Extra verranno azzerati e i Punti Addestramento della Sfida Extra verranno dedotti.\n\n<Title:Classifica>\n\nPuoi ora visualizzare la classifica dei Punti Addestramento per il periodo corrente e quello precedente, nonché le informazioni sul completamento degli altri Custodi nella Zona D-Effect, fornendo informazioni di riferimento ai Custodi.\nLa classifica mostra i Punti Addestramento e le informazioni sul completamento al momento in cui sono stati raggiunti i Punti Addestramento più alti del periodo corrente. Le reimpostazioni non influiranno sulla classifica né sulla visualizzazione delle informazioni sulla formazione di completamento.\nSi prega di notare che i Punti Addestramento guadagnati completando sfide con una Gnosi d'Emergenza saranno contrassegnati in modo speciale e non verranno conteggiati nella classifica."
+    Text = "<Title:Zona D-Effect>\n\nLa Zona D-Effect è un sistema di gioco ad alta difficoltà. I Custodi devono formare con flessibilità molteplici formazioni di sfida per accumulare quanti più Punti Addestramento possibile e ottenere maggiori ricompense.\n\n<Title:Regole di base>\n\nLa Zona D-Effect è suddivisa in 5 ondate, ciascuna contenente livelli di diversa difficoltà.\nDopo aver completato un livello, potrai ottenere il numero corrispondente di Punti Addestramento, visualizzabile nella schermata dei dettagli del livello.\nUna volta che i Punti Addestramento avranno raggiunto i requisiti specificati, oltre a riscattare Argento e Offerta nera, potrai ottenere anche i rari materiali Frammento di Gnosi, Fondamenti della gnosi e Frammento di Gnosi Raffinato! Si tratta di misteriosa Gnosi prodotta dalla Black Pool nelle profondità di Mythag, capace di aumentare il livello massimo di un Risvegliatore fino al livello 90!\nLa Zona D-Effect aggiorna periodicamente i contenuti e le ricompense dei livelli, solitamente una volta ogni 14 giorni. Al termine del periodo corrente, qualsiasi sfida in corso del periodo precedente si concluderà immediatamente e le ricompense non riscattate non saranno più ottenibili. Custodi, ricordatevi di completare le sfide e riscattare le ricompense in tempo~\n\n<Title:Regole speciali>\n\nLa Zona D-Effect ha regole di restrizione uniche: lo stesso Risvegliatore e la stessa Posse, o Ruote del destino con lo stesso nome, non possono essere schierati più di una volta. I Custodi possono scegliere con flessibilità la propria formazione per ogni sfida in base alle Reliquie iniziali, ai nemici e al livello consigliato.\nDopo aver completato una sfida, se un Custode trova una combinazione migliore, può usare la funzione Reimposta per reimpostare la formazione di sfida per il livello corrispondente. Dopo la reimpostazione, Risvegliatori, Posse e Ruote del destino potranno essere nuovamente schierati, ma i Punti Addestramento ottenuti dal completamento di quel livello verranno detratti (questo non influisce sullo stato delle ricompense).\nPuoi utilizzare il Supporto 1 volta nella Zona D-Effect. Il Risvegliatore e la Ruota del destino di Supporto non sono soggetti alle regole di restrizione. Quando reimposti una formazione di sfida che include un Risvegliatore di Supporto, verrà restituito anche 1 utilizzo del Supporto.\nDurante una sfida, puoi usare una Gnosi d'Emergenza per facilitare il completamento. Ogni utilizzo consuma 3 Gnosi d'Emergenza. Le sfide completate dopo averne usata una saranno contrassegnate in modo speciale; le ricompense in Punti Addestramento potranno comunque essere riscattate normalmente, ma non verranno conteggiate ai fini della classifica.\n\n<Title:Sfida extra>\n\nDopo aver completato un livello qualsiasi, puoi sbloccare la Sfida extra di quel livello e affrontare una prova a difficoltà più elevata.\nLe Sfide extra richiedono una formazione di sfida assemblata separatamente e sono anch'esse soggette alle regole di restrizione: lo stesso Risvegliatore e la stessa Posse, o Ruote del destino con lo stesso nome, non possono essere schierati più di una volta. Gli utilizzi del Supporto sono condivisi con le sfide normali (1 utilizzo totale per tutte le modalità).\nIl completamento di una Sfida extra conferisce 5 Punti Addestramento, che vengono conteggiati nei Punti Addestramento totali del periodo corrente, aiutandoti a riscattare più ricompense e a migliorare la tua posizione in classifica.\nPuoi usare la funzione Reimposta per reimpostare separatamente la formazione della Sfida extra o la formazione della sfida normale.\nSe reimposti la formazione della sfida normale dopo aver completato la Sfida extra, la formazione della Sfida extra diventerà la nuova formazione della sfida normale, i progressi della Sfida extra verranno azzerati e i Punti Addestramento della Sfida extra verranno detratti.\n\n<Title:Classifica>\n\nOra puoi visualizzare la classifica dei Punti Addestramento per il periodo attuale e per quelli precedenti, oltre alle informazioni di completamento degli altri Custodi nella Zona D-Effect, fornendo utili informazioni di riferimento per i Custodi.\nLa classifica mostra i Punti Addestramento e le informazioni di completamento registrati al raggiungimento del punteggio più alto di Punti Addestramento per il periodo corrente. Le reimpostazioni non influiranno sulla classifica né sulla visualizzazione delle informazioni relative alla formazione di completamento.\nRicorda che i Punti Addestramento ottenuti completando le sfide con l'ausilio di una Gnosi d'Emergenza saranno contrassegnati in modo speciale e non verranno conteggiati per la classifica."
   },
   LanguageConfig_AbyssChallengeTips_CN = {
     Text = "<Title:\"Zona D-Effect\">\n·La Zona D-Effect è un sistema di gioco ad alta difficoltà. I Custodi devono assemblare in modo flessibile più formazioni di sfida per guadagnare il maggior numero possibile di Punti Addestramento e ottenere più ricompense.\n\n<Title:\"Regole Base della Zona\">\n·La Zona D-Effect è divisa in 5 ondate, ognuna contenente stadi di diversi livelli di difficoltà.\n·Dopo aver completato uno stadio, puoi ottenere il numero corrispondente di Punti Addestramento, visualizzabili nella schermata dei dettagli dello stadio.\n·Una volta che i Punti Addestramento raggiungono i requisiti specificati, oltre a ottenere \"Argento\" e \"Offerta Nera\", puoi anche ottenere i rari materiali \"Fondamenti della Gnosi\" e \"Manuale di Gnosi Raffinato\"! Si tratta di misteriosi Nuclei Onirici prodotti dal Black Pool nelle profondità di Mythag, in grado di alzare il limite di livello di un Risvegliatore fino al livello 90!\n·La \"Zona D-Effect\" aggiorna periodicamente i contenuti e le ricompense degli stadi — generalmente ogni 14 giorni. Al termine del periodo corrente, le ricompense non reclamate non saranno più ottenibili. Custodi, ricordate di completare e reclamare le ricompense in tempo~\n\n<Title:\"Regole Speciali della Zona\">\n·La Zona D-Effect ha le proprie regole di restrizione uniche: lo stesso Risvegliatore e Posse, o Ruote del Destino con lo stesso nome, non possono essere schierati più di una volta. I Custodi possono scegliere in modo flessibile la propria formazione per ogni sfida in base alle Reliquie iniziali, ai nemici e al livello consigliato.\n·Dopo aver completato una sfida, se un Custode trova una combinazione migliore, può usare la funzione \"Reimposta\" per reimpostare la formazione di sfida per lo stadio corrispondente. Dopo la reimpostazione, Risvegliatori, Posse e Ruote del Destino possono essere schierati nuovamente, ma i Punti Addestramento guadagnati completando quello stadio verranno anche detratti (questo non influisce sullo stato delle ricompense).\n·Puoi usare il Supporto 1 volta nella \"Zona D-Effect\". Il Risvegliatore di Supporto e la Ruota del Destino non sono soggetti alle regole di restrizione. Quando si reimposta una formazione di sfida che include un Risvegliatore di Supporto, verrà restituito anche 1 utilizzo del Supporto.\n\n<Title:\"Sfida Extra\">\n·Dopo aver completato qualsiasi stadio, puoi sbloccare la \"Sfida Extra\" di quello stadio e affrontare una prova di difficoltà superiore.\n·Le Sfide Extra richiedono una formazione di sfida assemblata separatamente e sono anch'esse soggette alle regole di restrizione: lo stesso Risvegliatore e Posse, o Ruote del Destino con lo stesso nome, non possono essere schierati più di una volta. Gli utilizzi del Supporto sono condivisi con le sfide normali (1 utilizzo totale in tutte le modalità).\n·Completare una Sfida Extra garantisce 5 Punti Addestramento, che contano nel totale dei Punti Addestramento del periodo corrente, aiutandoti a reclamare più ricompense e migliorare la tua posizione in classifica.\n·Puoi usare la funzione \"Reimposta\" per reimpostare separatamente la formazione della Sfida Extra o quella della sfida normale.\n·Se reimposti la formazione della sfida normale dopo aver completato la Sfida Extra, la formazione della Sfida Extra diventerà la nuova formazione della sfida normale, il progresso della Sfida Extra verrà azzerato e i Punti Addestramento della Sfida Extra verranno detratti.\n\n<Title:\"Classifica\">\n·Puoi ora visualizzare la classifica dei Punti Addestramento per il periodo corrente e quello precedente, nonché le informazioni di completamento degli altri Custodi nella Zona D-Effect, fornendo informazioni di riferimento ai Custodi.\n·La classifica mostra i Punti Addestramento e le informazioni di completamento al momento in cui sono stati raggiunti i Punti Addestramento più alti del periodo corrente. Le reimpostazioni non influiranno sulla classifica né sulla visualizzazione delle informazioni sulla formazione di completamento."
@@ -206,7 +203,7 @@ local Text_LanguageConfig = readonly({
     Text = "L'attuale Patto è bloccato."
   },
   LanguageConfig_AlchemyDecomposeTrinketRuleContent_CN = {
-    Text = "Qui puoi decomporre un Patto; poiché la Decomposizione litica è irreversibile, scegli con attenzione.\n2. Se il Patto selezionato è Potenziato, dovrai completare un quiz per procedere con la decomposizione.\n3. I Patti attualmente utilizzati in una \"Formazione squadra\", un \"Piano Patto\" o equipaggiati su un Risvegliato non possono essere decomposti."
+    Text = "Puoi decomporre un Patto qui; poiché la decomposizione è irreversibile, scegli con cura.\n2. Se il Patto selezionato è Potenziato, devi completare un quiz per procedere con la decomposizione.\n3. I Patti attualmente utilizzati in una \"Formazione squadra\", in una \"Configurazione Patti\" o equipaggiati su un Risvegliatore non possono essere decomposti."
   },
   LanguageConfig_AlchemyDecomposeWeaponConfirmTIps_CN = {
     Text = "Questo smontaggio include <Blue:Ruote del destino SSR o Ruote Ascese>, un oggetto di alto valore. Per confermare, inserisci la <Blue:risposta corretta> nel campo di immissione."
@@ -220,7 +217,7 @@ local Text_LanguageConfig = readonly({
   LanguageConfig_AlchemyDecomposeWrongResultTips_CN = {
     Text = "Risposta errata. Riprova."
   },
-  LanguageConfig_AlchemyWorkshop_CN = {Text = "Alchimia"},
+  LanguageConfig_AlchemyWorkshop_CN = {Text = "Fucina"},
   LanguageConfig_AlertBossKilled_CN = {
     Text = "Tutti gli avatar della Visione Primordiale sono stati eliminati; non è possibile effettuare ulteriori sfide."
   },
@@ -283,7 +280,7 @@ local Text_LanguageConfig = readonly({
     Text = "Regole Supporto"
   },
   LanguageConfig_AwakerAssistRule_CN = {
-    Text = "Quando partecipi a modalità di gioco come Rovine della Dissoluzione, Patto Proibito, Immersione Fantasmatica e Dominio Arcano, puoi scegliere di utilizzare 1 Risvegliato di Supporto di un Custode che segui reciprocamente come unità di assistenza in combattimento.\nIl Risvegliato assistente deve soddisfare le restrizioni di reame della formazione corrente; qualsiasi Risvegliato assistente che non soddisfi le condizioni non potrà scendere in campo. I Custodi possono tornare indietro e modificare la formazione prima di partecipare.\nAlcuni eventi potrebbero prevedere regole speciali aggiuntive per l'assistenza in combattimento. Consulta la \"Descrizione dell'Attività\" dell'evento in questione per i dettagli."
+    Text = "Quando partecipi a modalità come Rovine della Dissoluzione, Patto Proibito, Immersione Fantasmatica e Dominio Arcano, puoi scegliere di usare 1 Risvegliatore di Supporto di un Custode seguito reciprocamente come unità di assistenza in combattimento.\nIl Risvegliatore di assistenza deve rispettare le restrizioni del reame della formazione squadra attuale; qualsiasi Risvegliatore di assistenza che non soddisfi le condizioni non potrà scendere in campo. I Custodi possono tornare indietro e modificare la formazione squadra prima di partecipare.\nAlcuni eventi potrebbero prevedere regole speciali di assistenza al combattimento aggiuntive. Fai riferimento alla \"Descrizione dell'attività\" dell'evento per i dettagli."
   },
   LanguageConfig_AwakerChipChestPreviewTitle_CN = {
     Text = "Anteprima Frammenti Risveglio"
@@ -300,7 +297,7 @@ local Text_LanguageConfig = readonly({
     Text = "Confermi l'utilizzo di Pegno di Concordia ×1 per eseguire la Sincronizzazione Somatica?"
   },
   LanguageConfig_AwakerFavorBreakThroughSuccessSubTip_CN = {
-    Text = "Limite Affinità aumentato a Lv{s1}"
+    Text = "Limite Affinità aumentato a Lv{s1}/{s2}"
   },
   LanguageConfig_AwakerFavorBreakThroughSuccessTip_CN = {
     Text = "Sincronizzazione Somatica Completata"
@@ -379,7 +376,7 @@ local Text_LanguageConfig = readonly({
     Text = "Clicca su un Risvegliatore per visualizzare i dettagli"
   },
   LanguageConfig_AwakerSelectTitle_CN = {
-    Text = "Seleziona Risvegliatori"
+    Text = "Seleziona Risvegliatore"
   },
   LanguageConfig_AwakerSelectUseDetailTips_CN = {
     Text = "Tieni premuto su un Risvegliatore per visualizzare i dettagli"
@@ -427,7 +424,7 @@ local Text_LanguageConfig = readonly({
     Text = "Potenziamento"
   },
   LanguageConfig_AwakerUpgradeButton_CN = {
-    Text = "Aumento di Livello"
+    Text = "Potenziamento"
   },
   LanguageConfig_AwakerUpgradeMaterialCompose_CN = {
     Text = "Sintesi materiali"
@@ -516,7 +513,7 @@ Completa varie missioni per aumentare il tuo Livello Argomento e riscuotere le r
     Text = "\n\n<Title:[Special Curriculum]>\nQuesto Curriculum Speciale è attivo da {s1} a {s2} (GMT+8). Completa le missioni per ottenere EXP Argomento x2 e accelerare i tuoi progressi."
   },
   LanguageConfig_BPRuleTxt_CN = {
-    Text = "<Title:[Categorie degli Argomenti]>\n·Per ogni edizione, gli Argomenti base sono sbloccati di default. I Custodi possono anche sbloccare gli Argomenti avanzati per ottenere una maggiore varietà di ricompense.\n·Le edizioni standard durano 28 giorni. Occasionalmente, Mythag apre Argomenti speciali con durate più brevi; durante questi eventi, l'ESP Argomento è raddoppiata per aiutare i Custodi a completare l'Argomento più velocemente!\n \n·Argomenti standard (28 giorni):\n  ·Sbloccare gli \"Argomenti avanzati\" richiede Argento primordiale ×680 (ricevi immediatamente Argento ×680).\n  ·Sbloccare gli \"Argomenti Premium\" richiede Argento primordiale ×1280 (ricevi immediatamente Argento ×1460).\n  ·Passare da \"Av.\" a \"Premium\" richiede Argento primordiale ×780 (ricevi immediatamente Argento ×780).\n \n·Argomenti speciali:\n  ·L'ESP Argomento ottenuta durante il periodo è raddoppiata.\n  ·Sbloccare gli \"Argomenti avanzati\" richiede Argento primordiale ×680 (ricevi immediatamente Argento ×680).\n  ·Sbloccare gli \"Argomenti Premium\" richiede Argento primordiale ×980 (ricevi immediatamente Argento ×1070).\n  ·Passare da \"Av.\" a \"Premium\" richiede Argento primordiale ×390 (ricevi immediatamente Argento ×390).\n\n<Title:[Privilegi Argomenti Premium]>\n·Sbloccare gli \"Argomenti Premium\" garantisce privilegi specifici per la durata dell'edizione corrente.\n·Nelle ricompense cumulative di \"Ione Attivo Base\" delle \"Esercitazioni Giornaliere\", il \"Punto di partenza della realtà\", il \"Nucleo puro\", l'\"ESP\" e l'\"Argento\" ottenuti sono triplicati. Acquistando gli \"Argomenti Premium\", la parte bonus delle ricompense cumulative di \"Ione Attivo Base\" già riscattate in questa edizione verrà assegnata retroattivamente.\n·Puoi usare l'\"Inversione Temporale\" nelle battaglie per tornare ai turni precedenti.\n·Sblocchi temporaneamente tutte le Carte in \"Traphase\".\n\n<Title:[Livelli Argomento]>\n·I Custodi ottengono ESP Argomento completando le Esercitazioni Giornaliere e le Prove Settimanali del Manuale per aumentare il loro Livello Argomento e riscuotere le ricompense.\n·Le \"Esercitazioni Giornaliere\" si aggiornano alle 09:00, e le \"Prove Settimanali\" si aggiornano ogni lunedì alle 09:00 (GMT+8).\n·Dopo aver raggiunto il Livello 50, riceverai una ricompensa extra per ogni successivo aumento di Livello."
+    Text = "<Title:[Categorie degli argomenti]>\nPer ogni uscita, gli Argomenti base sono sbloccati per impostazione predefinita. I Custodi possono sbloccare anche gli Argomenti avanzati per ottenere una più ampia varietà di ricompense.\nLe uscite standard durano 28 giorni. Di tanto in tanto, Mythag apre Argomenti speciali di durata più breve; durante questi eventi, gli ESP degli argomenti raddoppiano per aiutare i Custodi a completarli più velocemente!\n<Blue:Argomenti standard (28 Giorni):>\nPer sbloccare gli \"Argomenti avanzati\" servono 680 Argento primordiale (riceverai subito 680 Argento).\nPer sbloccare gli \"Argomenti Premium\" servono 1280 Argento primordiale (riceverai subito 1460 Argento).\nPer passare da \"Av.\" a \"Premium\" servono 780 Argento primordiale (riceverai subito 780 Argento).\n<Blue:Argomenti speciali:>\nGli ESP degli argomenti ottenuti durante il periodo raddoppiano.\nPer sbloccare gli \"Argomenti avanzati\" servono 680 Argento primordiale (riceverai subito 680 Argento).\nPer sbloccare gli \"Argomenti Premium\" servono 980 Argento primordiale (riceverai subito 1070 Argento).\nPer passare da \"Av.\" a \"Premium\" servono 390 Argento primordiale (riceverai subito 390 Argento).\n<Title:[Vantaggi degli argomenti Premium]>\nSbloccare gli \"Argomenti Premium\" garantisce vantaggi specifici per la durata dell'uscita corrente:\nDurante questa stagione del Curriculum, le ricompense degli Ioni Attivi Base (Punti di partenza della realtà, Nuclei puri, Argento, ESP) triplicano. (Se hai completato le Esercitazioni Giornaliere prima di acquistare Premium, le ricompense bonus 3× ti verranno assegnate retroattivamente).\nPuoi usare \"Inversione Temporale\" in battaglia per tornare ai turni precedenti un numero illimitato di volte.\nSblocchi temporaneamente tutte le carte in \"Traphase\".\n<Title:[Livelli degli argomenti]>\nI Custodi ottengono ESP degli argomenti completando le missioni degli argomenti, così da aumentare il proprio livello degli argomenti e riscuotere le ricompense.\nLe Esercitazioni Giornaliere si aggiornano alle 09:00 e le Prove Settimanali si aggiornano ogni lunedì alle 09:00 (GMT+8).\nDopo aver raggiunto il livello 50, riceverai una ricompensa extra per ogni livello successivo."
   },
   LanguageConfig_BPSingleChooseTitle_CN = {
     Text = "Seleziona le ricompense"
@@ -540,6 +537,12 @@ Completa varie missioni per aumentare il tuo Livello Argomento e riscuotere le r
   },
   LanguageConfig_BacktrackCannotSkipTips_CN = {
     Text = "Indagine in corso. Impossibile cambiare."
+  },
+  LanguageConfig_BacktrackDailyFreeTimesTips_CN = {
+    Text = "Tentativi gratuiti giornalieri {s1}/{s2}"
+  },
+  LanguageConfig_BacktrackMoreTimesBtn_CN = {
+    Text = "Altri tentativi"
   },
   LanguageConfig_BacktrackRedirectHint_CN = {
     Text = "Vai a sbloccare"
@@ -670,7 +673,9 @@ Completa varie missioni per aumentare il tuo Livello Argomento e riscuotere le r
     Text = "Sigillo Nero"
   },
   LanguageConfig_Battle_Btn_TurnInfo_CN = {Text = "Round"},
-  LanguageConfig_Battle_CardGroup_CN = {Text = "Mazzo"},
+  LanguageConfig_Battle_CardGroup_CN = {
+    Text = "Mazzo di Pesca"
+  },
   LanguageConfig_Battle_ChooseCardToHand_CN = {
     Text = "Scegli {s1} carte da aggiungere alla tua Mano"
   },
@@ -682,7 +687,7 @@ Completa varie missioni per aumentare il tuo Livello Argomento e riscuotere le r
   },
   LanguageConfig_Battle_DeathResist_CN = {Text = "Resistenza"},
   LanguageConfig_Battle_Defeated_Title_CHN_CN = {
-    Text = "Battaglia fallita"
+    Text = "Hai perso..."
   },
   LanguageConfig_Battle_Defeated_Title_EN_CN = {Text = "SCONFITTO"},
   LanguageConfig_Battle_DisCardGroup_Str_CN = {
@@ -831,7 +836,7 @@ Ogni volta che un nemico muore, il DAN del Tentacolo viene aumentato permanentem
     Text = "Seleziona Carta di comando"
   },
   LanguageConfig_Battle_Win_SelectRelic_CN = {
-    Text = "Scegli una Reliquia"
+    Text = "Scegli Reliquie"
   },
   LanguageConfig_Battle_Win_Title_CHN_CN = {Text = "Vittoria!"},
   LanguageConfig_Battle_Win_Title_EN_CN = {Text = "VITTORIA"},
@@ -943,6 +948,9 @@ Ogni volta che un nemico muore, il DAN del Tentacolo viene aumentato permanentem
   LanguageConfig_BonusRuleContent_DoresainActivity_CN = {
     Text = "1. Se possiedi un Risvegliato o una Ruota del destino specifici (non è necessario schierarli), ottieni bonus aggiuntivi alla raccolta di \"Falangi Putrefatte\" nelle sfide \"Banchetto d'Anime\". I bonus specifici sono i seguenti:\nRisvegliato \"Doresain\": Illuminare 0/1/2/3 o superiore, il bonus aumenta del 20%/30%/40%/50%.\nRuota del destino SSR \"Bacio del Riposo\": Ascensione 0/1/2/3 o superiore, il bonus aumenta del 20%/30%/40%/50%.\nRuota del destino SR \"Macabre Prelibatezze\": Ascensione 0/1/2/3 o superiore, il bonus aumenta del 20%/30%/40%/50%.\n2. I \"Bonus Evento\" di diversi Risvegliati o Ruote del destino vengono applicati cumulativamente."
   },
+  LanguageConfig_BonusRuleContent_GenesisOgierActivity_CN = {
+    Text = "1. I Custodi che possiedono determinati Risvegliatori o Ruote del destino (non è necessario schierarli) possono ottenere bonus di ottenimento aggiuntivi per \"Medaglia antica\" nelle ricompense delle missioni dello stadio \"Ricerca del Graal\". I bonus specifici sono i seguenti:\nRisvegliatore \"Ogier: Oathbound\": Illuminare 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SSR \"Ever Sunward\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SR \"Shadowed by the Past\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n2. I \"Bonus evento\" provenienti da Risvegliatori o Ruote del destino diversi vengono calcolati in modo cumulativo."
+  },
   LanguageConfig_BonusRuleContent_GenesisTinctActivity_CN = {
     Text = "1. I Custodi che possiedono specifici Risvegliatori o Ruote del destino (non è necessario che siano schierati) ottengono bonus aggiuntivi ai drop per \"Traduzione Suggerita\" nelle ricompense delle missioni dello stadio \"Traduzione Suggerita\" (inclusa la Ricostituzione). I bonus specifici sono i seguenti:\nRisvegliatore \"Lotan: Cetarchon\": Illuminare 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SSR \"Traduzione Suggerita\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\nRuota del destino SR \"Traduzione Suggerita\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%.\n2. I \"Bonus Evento\" di diversi Risvegliatori o Ruote del destino vengono calcolati cumulativamente."
   },
@@ -1027,6 +1035,12 @@ Dopo aver sbloccato gli "Archivi Premium": Bonus 100%.]]
   },
   LanguageConfig_BonusRuleContent_TuluActivity_CN = {
     Text = "1. Il Custode che possiede uno specifico Risvegliatore o Ruota del destino (non è necessario schierarlo) può ottenere bonus aggiuntivi alle ricompense (inclusa la rievocazione) per i premi delle missioni del livello \"Aequor Stare\", nello specifico \"Pensieri Esausti,\" \"Riflessioni Malinconiche\" e \"Pensieri Gioiosi,\" come segue:\nRisvegliatore \"Tulu\": Illuminazione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%\nRuota del destino SSR \"Inno al Sovrano\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%\nRuota del destino SR \"Trono di Pietra Azzurra\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%\n2. I \"Bonus Pensiero\" di diversi Risvegliatori o Ruote del destino vengono calcolati in modo additivo."
+  },
+  LanguageConfig_BonusRuleContent_TuluGodkingActivity_CN = {
+    Text = "1, I Custodi che possiedono determinati Risvegliatori o Ruote del destino (non è necessario schierarli) ottengono un bonus aggiuntivo ai drop di \"testo temporaneo\" nelle ricompense delle missioni dello Stadio \"testo temporaneo\". I bonus sono i seguenti:\n·Risvegliatore \"Tulu: Re Divino\": con Illuminare 0/1/2/3 o superiore, bonus del 20%/30%/40%/50%.\n·Ruota del destino SSR \"testo temporaneo\": con Ascensione 0/1/2/3 o superiore, bonus del 20%/30%/40%/50%.\n·Ruota del destino SR \"testo temporaneo\": con Ascensione 0/1/2/3 o superiore, bonus del 20%/30%/40%/50%.\n2, I bonus attività di diversi Risvegliatori o Ruote del destino si sommano."
+  },
+  LanguageConfig_BonusRuleContent_VivianActivity_CN = {
+    Text = "1, Il Custode che possiede un Risvegliatore specifico o una Ruota del destino (non è richiesto che siano schierati) può ottenere un bonus aggiuntivo alla probabilità di drop di \"Gettone Rospo Crudele\", \"Gettone Rospo Pallido\" e \"Gettone Belle Rospo\" nelle ricompense della missione dello Stadio \"Serata del mistero omicida\", con i seguenti bonus specifici:\n· Risvegliatore \"Vivian\": Illuminare 0/1/2/3 o superiore, bonus del 20%/30%/40%/50%.\n· Ruota del destino SSR \"L'enigma del veggente\": Ascensione 0/1/2/3 o superiore, bonus del 20%/30%/40%/50%.\n· Ruota del destino SR \"Lei e la cavità del suo albero\": Ascensione 0/1/2/3 o superiore, bonus del 20%/30%/40%/50%.\n2, I \"bonus attività\" di diversi Risvegliatori o Ruote del destino vengono calcolati in modo cumulativo."
   },
   LanguageConfig_BonusRuleContent_WandaActivity_CN = {
     Text = "1. I Custodi che possiedono specifici Risvegli o Ruote del destino (non è necessario schierarli) possono ottenere bonus di raccolta aggiuntivi per \"Tibia Originaria\", \"Tornoceras\" e \"Rovine a Spirale\" nelle ricompense di Livello del \"Banchetto di Fiamme\" (inclusa la Ricostituzione). I bonus specifici sono i seguenti:\n·Risveglio \"Wanda\": Illuminare 0/1/2/3 o superiore, bonus 20%/30%/40%/50%\n·Ruota del destino SSR \"Editto della Regina\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%\n·Ruota del destino SR \"Lo Sguardo di Isarawu\": Ascensione 0/1/2/3 o superiore, bonus 20%/30%/40%/50%\n2. Il \"Bonus raro\" di diversi Risvegli o Ruote del destino viene calcolato in modo cumulativo."
@@ -1157,7 +1171,7 @@ Dopo aver sbloccato gli "Archivi Premium": Bonus 100%.]]
     Text = "Acquista Argento"
   },
   LanguageConfig_C05AFNotUseCard_CN = {
-    Text = "Sigillo Nero insufficiente"
+    Text = "Sigilli neri insufficienti"
   },
   LanguageConfig_C15AFNotUseCard_CN = {
     Text = "Keyflare insufficienti"
@@ -1175,7 +1189,7 @@ Dopo aver sbloccato gli "Archivi Premium": Bonus 100%.]]
     Text = "Annulla tutto"
   },
   LanguageConfig_CanceledText_CN = {Text = "Annullato"},
-  LanguageConfig_CardString_01_CN = {Text = "Danno"},
+  LanguageConfig_CardString_01_CN = {Text = "DMG"},
   LanguageConfig_CardString_02_CN = {Text = "Abilità"},
   LanguageConfig_CardString_03_CN = {Text = "Stato"},
   LanguageConfig_CardString_04_CN = {Text = "Abilità"},
@@ -1266,6 +1280,9 @@ Alla fine di ogni turno, ottieni Scudo del Personaggio pari al numero attuale di
   LanguageConfig_Card_Select_Discard_Tips2_CN = {
     Text = "Scegli 2 Carte da Scartare"
   },
+  LanguageConfig_Card_Select_Exhaust_CN = {
+    Text = "Scegli una carta da mettere nel Calderone come ingrediente."
+  },
   LanguageConfig_Card_Select_Get_Tips1_CN = {
     Text = "Scegli 1 carta da aggiungere alla tua mano"
   },
@@ -1295,6 +1312,9 @@ Alla fine di ogni turno, ottieni Scudo del Personaggio pari al numero attuale di
   },
   LanguageConfig_Card_Select_Get_Tips3_CN = {
     Text = "Scegli 3 carte da aggiungere alla tua mano"
+  },
+  LanguageConfig_Card_Select_Get_TipsMingWen_CN = {
+    Text = "Scegli 1 \"Glifo\" da aggiungere alla tua mano, assegnagli \"Conservare\" e porta il suo costo a 0."
   },
   LanguageConfig_Card_Select_Get_Tips_Caroboo_CN = {
     Text = "Prova a indovinare, eh?"
@@ -1342,10 +1362,13 @@ Alla fine di ogni turno, ottieni Scudo del Personaggio pari al numero attuale di
     Text = "Scegli 1 carta da aggiungere alla tua mano e metti le restanti nella Pila degli scarti."
   },
   LanguageConfig_Card_Select_Get_Tipslaxiang_CN = {
-    Text = "Scegli 1 carta in mano, rendendo il suo Costo di Arithmetica 0,"
+    Text = "Scegli 1 carta dalla mano e porta a 0 il suo Costo di Arithmetica."
   },
   LanguageConfig_Card_Select_Get_Tipslengcai_CN = {
     Text = "Scegli 1 Reliquia prodigiosa."
+  },
+  LanguageConfig_Card_Select_Get_Tipslianyao_CN = {
+    Text = "Scegli 1 ingrediente per pozioni da aggiungere al Calderone."
   },
   LanguageConfig_Card_Select_Get_Tipspikeman1_CN = {
     Text = "Scegli 1 carta da aggiungere alla tua mano e conferiscile \"Esaurimento\" e \"Conservare\"."
@@ -1370,6 +1393,9 @@ Alla fine di ogni turno, ottieni Scudo del Personaggio pari al numero attuale di
   },
   LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN = {
     Text = "Scegli 1 Benedizione e trasformala in una Maledizione"
+  },
+  LanguageConfig_Card_Select_Get_Unit7Resonance_CN = {
+    Text = "Consuma incisioni e scegli una fazione da radunare."
   },
   LanguageConfig_Card_Select_Get_tawil_CN = {
     Text = "Scegli 3 Carte di comando da Esaurire"
@@ -1706,7 +1732,7 @@ Consuma 1 Embrione Caro dalla tua mano per attivare un effetto aggiuntivo.]]
   LanguageConfig_CommonReceive_CN = {Text = "Riscuoti"},
   LanguageConfig_CommonTabAll_CN = {Text = "Tutti"},
   LanguageConfig_CommonTipsOwnedText_CN = {
-    Text = "Attualmente posseduti: {s1}"
+    Text = "Già Posseduto: {s1}"
   },
   LanguageConfig_Common_Button_Confirm_CN = {Text = "Conferma"},
   LanguageConfig_CommonlyAssistCount_CN = {
@@ -1765,9 +1791,7 @@ Consuma 1 Embrione Caro dalla tua mano per attivare un effetto aggiuntivo.]]
     Text = "Continua la Sfida"
   },
   LanguageConfig_ConvertedToFragment_CN = {Text = "Convertito"},
-  LanguageConfig_CopyAchievementBtnGroupName_CN = {
-    Text = "Obiettivo di Fase"
-  },
+  LanguageConfig_CopyAchievementBtnGroupName_CN = {Text = "Obiettivi"},
   LanguageConfig_CopyCollectBtnGroupName_CN = {
     Text = "Valutazione"
   },
@@ -1817,7 +1841,7 @@ Consuma 1 Embrione Caro dalla tua mano per attivare un effetto aggiuntivo.]]
     Text = "Reame cons.:"
   },
   LanguageConfig_CosmeticsRandChestRateText_CN = {
-    Text = "<Title: Probabilità>\n1. Ogni utilizzo garantisce:\n  - 10% di probabilità: \"Voucher dell'Informe\" (avatar esclusivo ed Espressione Traphase)\n  - 90% di probabilità: Avatar/espressioni limitati da passati Argomenti Premium e stagioni Traphase\n\n2. Tutti gli oggetti esclusivi hanno probabilità di drop uguali al 10%. Vedi \"Lista avatar esclusivi ed Espressioni Traphase\" qui sotto.\n\n3. Tempistiche di disponibilità:\n  - Oggetti Argomento Premium: Aggiunti ai drop ~1 anno dopo la fine del Registro del Corso\n  - Oggetti stagione Traphase: Aggiunti immediatamente dopo la fine della stagione\n\n4. Gli oggetti limitati passati condividono il 90% di probabilità:\n  - Include \"Invito dell'Informe\"\n  - Quando non esistono altri oggetti limitati passati, \"Invito dell'Informe\" occupa l'intero 90%\n\n5. Conversione duplicati:\n  - Oggetti già posseduti → 1 \"Invito dell'Informe\"\n  - Raccogli gli Inviti per riscattare qualsiasi oggetto non ottenuto dalla \"Carta Regalo dell'Informe\"\n\n<Title: Lista avatar esclusivi ed Espressioni di combattimento>\n1. Avatar esclusivi:\n  - Dalla Chiave d'argento: [Alva, Golia, Uvhash, Casiah, Czort, Dexter, Sylvia, William]\n\n2. Espressioni Traphase esclusive:\n  - Mythag Folli: [Uvhash: Dammelo, Brown: Confuso, Helot: Uccisione!]\n  - Mythag Rilassati: [Sylvia: Ora del tè, Czort: Nottambulo, Ogier: Saluto, Lotan: Fratello!, Ramona: Facepalm, Doll: Batteria scarica]\n  - Comunicazione Traphase: Custode: Io?\n  - Mythag Saggi: [Golia: Forte, Leigh: Lacrime, Nautila: Eh?, Jenkin: Riflessivo, Agrippa: Sguardo fisso, Caecus: Rancore]\n  - Piccoli Mythag: Jenkin: Bleah"
+    Text = "<Title:Probabilità>\n1. Ogni utilizzo garantisce:\n  - 10% di probabilità: \"Voucher dell'Informe\" (avatar esclusivo ed Espressione Traphase)\n  - 90% di probabilità: Avatar/espressioni limitati da passati Argomenti Premium e stagioni Traphase\n\n2. Tutti gli oggetti esclusivi hanno probabilità di drop uguali al 10%. Vedi \"Lista avatar esclusivi ed Espressioni Traphase\" qui sotto.\n\n3. Tempistiche di disponibilità:\n  - Oggetti Argomento Premium: Aggiunti ai drop ~1 anno dopo la fine del Registro del Corso\n  - Oggetti stagione Traphase: Aggiunti immediatamente dopo la fine della stagione\n\n4. Gli oggetti limitati passati condividono il 90% di probabilità:\n  - Include \"Invito dell'Informe\"\n  - Quando non esistono altri oggetti limitati passati, \"Invito dell'Informe\" occupa l'intero 90%\n\n5. Conversione duplicati:\n  - Oggetti già posseduti → 1 \"Invito dell'Informe\"\n  - Raccogli gli Inviti per riscattare qualsiasi oggetto non ottenuto dalla \"Carta Regalo dell'Informe\"\n\n<Title:Lista avatar esclusivi ed Espressioni di combattimento>\n1. Avatar esclusivi:\n  - Dalla Chiave d'argento: [Alva, Golia, Uvhash, Casiah, Czort, Dexter, Sylvia, William]\n\n2. Espressioni Traphase esclusive:\n  - Mythag Folli: [Uvhash: Dammelo, Brown: Confuso, Helot: Uccisione!]\n  - Mythag Rilassati: [Sylvia: Ora del tè, Czort: Nottambulo, Ogier: Saluto, Lotan: Fratello!, Ramona: Facepalm, Doll: Batteria scarica]\n  - Comunicazione Traphase: Custode: Io?\n  - Mythag Saggi: [Golia: Forte, Leigh: Lacrime, Nautila: Eh?, Jenkin: Riflessivo, Agrippa: Sguardo fisso, Caecus: Rancore]\n  - Piccoli Mythag: Jenkin: Bleah"
   },
   LanguageConfig_CosmeticsRandChestRateTitle_CN = {
     Text = "Descrizione delle probabilità"
@@ -1843,6 +1867,8 @@ Consuma 1 Embrione Caro dalla tua mano per attivare un effetto aggiuntivo.]]
   LanguageConfig_CurrencyNotEnoughTitle_CN = {
     Text = "Essenza di Silver Core insufficiente"
   },
+  LanguageConfig_CurrencyUnitWan_CN = {Text = "10K"},
+  LanguageConfig_CurrencyUnitYi_CN = {Text = "100M"},
   LanguageConfig_CurrentLevelFavorability_1_CN = {
     Text = "(Attuale: {s1})"
   },
@@ -1979,10 +2005,10 @@ Consuma 1 Embrione Caro dalla tua mano per attivare un effetto aggiuntivo.]]
     Text = "({s1})\"{s2}\": {s3}"
   },
   LanguageConfig_DailyChallengeInstructionsV2_CN = {
-    Text = "<Title:[Immersione Fantasmatica]>\nLe Reliquie iniziali e le Reliquie dello Stadio si aggiornano ogni Lunedì alle 9:00 (GMT+8).\nOgni sfida entra casualmente in uno scenario unico.\n<Title:[ESP Immersione Profonda]>\nQuando il \"Livello del Custode\" è allineato con il livello consigliato dello Stadio, completare la sfida soddisfa gli Obiettivi di Immersione Profonda e garantisce \"ESP Immersione Profonda\".\n\"Viaggio della Sfida\": Guadagna ESP base di Immersione Profonda quando il \"Livello Consigliato\" della difficoltà della sfida supera il \"Livello del Custode\" - 40.\n\"Viaggio della Trascendenza\": Guadagna ESP base aggiuntivo di Immersione Profonda quando il \"Livello Consigliato\" della difficoltà della sfida supera il \"Livello del Custode\" - 20.\n<Title:[Livello Immersione Profonda]>\nAl raggiungimento di un ESP di Immersione Profonda sufficiente, il Livello di Immersione Profonda aumenta. Ogni aumento di livello garantisce abbondanti ricompense.\n<Title:[Aggiornamento Stagione]>\nLa stagione si azzera tipicamente ogni 28 giorni.\nI punteggi dell'Operazione vengono calcolati al completamento. Ogni stagione registra il punteggio più alto dell'operazione per le classifiche. I tentativi ripetuti possono migliorare i punteggi. Punteggi identici risultano in classifiche pareggiate.\nAlla fine della stagione, le classifiche vengono finalizzate e le ricompense consegnate tramite posta. Accedi alle ricompense della classifica tramite \"Classifica\" — \"Ricompense\".\nOgni stagione presenta Missioni Stagionali. Completarle garantisce abbondanti ricompense. Le missioni si azzerano alla fine della stagione.\n<Title: [Potenziamento Stagionale del Risvegliatore]>\nOgni stagione, due Risvegliatori casuali per Reame diventano frenetici durante l'Immersione Fantasmatica, aumentando COS, ATT e DIF del 50%.\n<Title: [Punteggio Operazione]>\nI punteggi dell'Operazione combinano il punteggio di difficoltà base dello Stadio con gli elementi di punteggio completati. Una difficoltà più alta produce punteggi base più alti.\nElementi di punteggio:\n1. \"Clessidra\": Il conteggio iniziale dei round è 50, con 20 punti aggiuntivi per ogni round rimanente.\n2. \"Evocazione dell'Abisso\": Quando vengono schierati 1 / 2 / 3 / 4 Risvegliatori potenziati, guadagna 250 / 500 / 750 / 1000 punti.\n3. \"Salvataggio Tempestivo\": Ogni volta che viene utilizzata 1 Gnosi d'Emergenza, il punteggio dell'operazione -20%, con più attivazioni che moltiplicano la riduzione.\n4. \"Pioniere Fantasmatico\": Guadagna 500 punti per la prima partita di ogni giorno."
+    Text = "<Title:[Immersione Fantasmatica]>\nLe Reliquie iniziali e le Reliquie dello Stadio si aggiornano ogni lunedì alle 9:00 (GMT+8).\nOgni sfida accede casualmente a uno scenario unico.\n<Title:[ESP Immersione Profonda]>\nQuando il \"Livello Custode\" è in linea con il livello consigliato dello Stadio, completare la sfida soddisfa gli Obiettivi di Immersione Profonda e conferisce \"ESP Immersione Profonda\".\n\"Viaggio della Sfida\": ottieni ESP Immersione Profonda base quando il \"Livello consigliato\" della difficoltà di sfida supera \"Livello Custode\" - 40.\n\"Viaggio della Trascendenza\": ottieni ulteriore ESP Immersione Profonda base quando il \"Livello consigliato\" della difficoltà di sfida supera \"Livello Custode\" - 20.\n<Title:[Livello Immersione Profonda]>\nAl raggiungimento di una quantità sufficiente di ESP Immersione Profonda, il Livello Immersione Profonda aumenta. Ogni passaggio di livello conferisce ricche ricompense.\n<Title:[Aggiornamento della Stagione]>\nLa stagione si azzera solitamente ogni 28 giorni.\nI punteggi delle operazioni vengono calcolati al termine. Ciascuna stagione registra il punteggio dell'operazione più alto ai fini della classifica. I tentativi ripetuti possono migliorare il punteggio. Punteggi identici determinano pari merito in classifica.\nAl termine della stagione, le classifiche vengono finalizzate e le ricompense inviate via posta. Accedi alle ricompense di classifica tramite \"Classifica\" — \"Ricompense\".\nCiascuna stagione include Missioni Stagionali. Completarle conferisce ricche ricompense. Le missioni si azzerano al termine della stagione.\n<Title:[Potenziamento Stagionale Risvegliatori]>\nCiascuna stagione, due Risvegliatori casuali per Reame diventano frenetici durante l'Immersione Fantasmatica, aumentando COS, ATT e DIF del 50%.\n<Title:[Punteggio Operazione]>\nIl punteggio dell'operazione combina il punteggio di difficoltà base dello Stadio con le voci di punteggio completate. Una difficoltà più alta conferisce punteggi base più elevati.\nVoci di punteggio:\n1. \"Clessidra\": il conteggio iniziale dei round è 50, con 20 punti aggiuntivi per ogni round rimanente.\n2. \"Evocazione dell'Abisso\": quando vengono schierati 1 / 2 / 3 / 4 Risvegliatori potenziati, ottieni 250 / 500 / 750 / 1000 punti.\n3. \"Salvataggio Tempestivo\": ogni volta che viene usata 1 Gnosi d'Emergenza, il punteggio dell'operazione è -20%, con attivazioni multiple che moltiplicano la riduzione.\n4. \"Pioniere Fantasmatico\": ottieni 500 punti per la prima partita di ogni giorno."
   },
   LanguageConfig_DailyChallengeInstructions_CN = {
-    Text = "<Title:Immersione Fantasmatica>\nLe Reliquie iniziali e le Reliquie degli Stadi cambiano ogni Lunedì alle 9:00 (GMT+8).\nOgni sfida accede casualmente a uno scenario di sfida.\n\n<Title:ESP di Immersione Profonda>\nI Custodi ottengono \"ESP di Immersione Profonda\" completando gli Obiettivi di Immersione quando il loro \"Livello del Custode\" è vicino al livello consigliato dello Stadio.\n : \"Percorso di Sfida\": si ottiene l'ESP base di Immersione Profonda quando il livello consigliato è superiore a [Livello del Custode - 40].\n : \"Percorso di Trascendenza\": si ottiene una dose aggiuntiva di ESP base di Immersione Profonda quando il livello consigliato è superiore a [Livello del Custode - 20].\n\n<Title:Livello di Immersione Profonda>\nQuando l'ESP di Immersione Profonda raggiunge certi traguardi, il Livello di Immersione Profonda aumenta, garantendo ricche ricompense a ogni livello.\n\n<Title:Aggiornamento Stagionale>\nIn genere, la stagione si azzera ogni 28 giorni.\nLe Operazioni assegnano un punteggio. Il punteggio più alto di ogni stagione viene registrato per la classifica stagionale. È possibile ripetere le Operazioni per migliorare il punteggio. Punteggi uguali risultano nella stessa posizione.\nLe classifiche stagionali vengono definite al termine di ogni stagione e le ricompense di classifica vengono inviate tramite posta. Visualizza le ricompense tramite \"Classifica\" - \"Ricompense di Classifica\".\nOgni stagione presenta missioni stagionali. Completarle garantisce ricche ricompense. Le missioni stagionali si azzerano al termine della stagione.\n\n<Title:Potenziamento dei Risvegliatori ogni Stagione>\nOgni stagione, in ogni Reame, due Risvegliatori casuali diventano frenetici durante le Immersioni Fantasmatiche, aumentando il loro COS, ATT e DIF del 50%.\n\n<Title:Punteggio d'Operazione>\nI punteggi vengono calcolati in base al punteggio base della difficoltà dello Stadio e agli elementi di valutazione completati. Difficoltà più alte offrono punteggi base più alti.\nElementi di valutazione:\n1. \"Clessidra\": inizia a 50 turni; si ottengono 20 punti per ogni turno rimanente.\n2. \"Richiamo degli Abissi\": si ottengono 250 / 500 / 750 / 1000 punti schierando 1/2/3/4 Risvegliatori Potenziati.\n3. \"Salvataggio Tempestivo\": ogni utilizzo di una Gnosi d'Emergenza riduce il punteggio dell'Operazione del 20% (moltiplicativo).\n4. \"Pioniere dei Sogni\": la prima partita del giorno garantisce 500 punti."
+    Text = "<Title:Immersione Fantasmatica>\nLe Reliquie iniziali e le Reliquie dello Stadio cambiano ogni lunedì alle 9:00 (GMT+8).\nOgni sfida accede casualmente a uno scenario differente.\n\n<Title:ESP Immersione>\nI Custodi ottengono \"ESP Immersione\" completando gli obiettivi di Immersione quando il loro \"Livello Custode\" è vicino al livello consigliato dello stadio.\n\"Viaggio della Sfida\": ottieni ESP Immersione base quando il livello consigliato è superiore a [Livello Custode - 40].\n\"Viaggio della Trascendenza\": ottieni una quota aggiuntiva di ESP Immersione base quando il livello consigliato è superiore a [Livello Custode - 20].\n\n<Title:Livello Immersione>\nMan mano che l'ESP Immersione raggiunge determinati traguardi, il tuo Livello Immersione aumenta, conferendo ricche ricompense a ogni livello.\n\n<Title:Ripristino Stagionale>\nIn circostanze normali, le stagioni si azzerano ogni 28 giorni.\nLe Operazioni assegnano un punteggio. Il punteggio più alto di ciascuna stagione viene registrato per la classifica stagionale. Puoi ripetere le operazioni per migliorare il tuo punteggio. I punteggi a pari merito condividono la stessa posizione.\nLe classifiche stagionali vengono definite al termine di ogni stagione e le ricompense di classifica vengono inviate tramite posta. Visualizza le ricompense tramite \"Classifica\" - \"Ricompense classifica\".\nOgni stagione include missioni stagionali. Completale per ottenere ricche ricompense. Le missioni stagionali si azzerano al termine della stagione.\n\n<Title:Risvegliatori Potenziati Stagionali>\nOgni stagione, due Risvegliatori casuali di ciascun Reame diventano \"Maniacali\" nell'Immersione Fantasmatica, aumentando COS, ATT e DIF del 50%.\n\n<Title:Punteggio Operazione>\nI punteggi vengono calcolati in base al punteggio di difficoltà base dello stadio e alle voci di punteggio completate. Difficoltà maggiori offrono punteggi base più alti.\nVoci di punteggio:\n1. \"Clessidra\": inizia a 50 turni; ottieni 20 punti per ogni turno rimanente.\n2. \"Chiamata dell'Abisso\": ottieni 250 / 500 punti schierando 1/2 Risvegliatori potenziati.\n3. \"Salvataggio Fantasmatico\": ogni utilizzo di Gnosi d'Emergenza riduce il punteggio dell'operazione del 20% (moltiplicativo).\n4. \"Pioneere del Sogno\": ottieni 500 punti per la prima partita del giorno."
   },
   LanguageConfig_DailyChallengeLevel_CN = {Text = "Lv. {s1}"},
   LanguageConfig_DailyChallengeLimitedDoubleLessTip_CN = {Text = "Doppio"},
@@ -2053,10 +2079,10 @@ Consuma 1 Embrione Caro dalla tua mano per attivare un effetto aggiuntivo.]]
     Text = "Moltiplicatore punteggio <OptionHighlight_Dadly:× {s1}>"
   },
   LanguageConfig_DailyChallengeStarAwardShort_CN = {
-    Text = "Ancora {s1} per ottenere la prossima ricompensa."
+    Text = "Ancora {s1}<Star> per ottenere la prossima ricompensa."
   },
   LanguageConfig_DailyChallengeTips_CN = {
-    Text = "Esercitazione Interludio: I livelli e i livelli delle abilità di tutti i Risvegliati sono impostati a 1. La potenza delle Reliquie corrisponde al Livello Custode al livello 1."
+    Text = "Esercitazione Intermezzo: tutti i livelli e i livelli delle abilità dei Risvegliatori sono impostati su 1. La potenza delle Reliquie corrisponde al Livello Custode di livello 1."
   },
   LanguageConfig_DailyChallengeTodayRelicGetConfirmButton_CN = {Text = "Conferma"},
   LanguageConfig_DailyChallengeTodayRelicGetTitle_CN = {
@@ -2130,7 +2156,7 @@ Consuma 1 Embrione Caro dalla tua mano per attivare un effetto aggiuntivo.]]
     Text = "Statistiche"
   },
   LanguageConfig_DataTransmissionTips_CN = {
-    Text = "Trasferimento dati in corso. Attendere prego."
+    Text = "Trasferimento dati in corso. Attendi."
   },
   LanguageConfig_DateFormat_CN = {Text = "{s1}~{s2}"},
   LanguageConfig_DayChallengeOptionalDifficuly1_10_CN = {
@@ -2244,7 +2270,7 @@ Consuma 1 Embrione Caro dalla tua mano per attivare un effetto aggiuntivo.]]
     Text = "Quantità di smantellamento"
   },
   LanguageConfig_DecomposeTitle_CN = {
-    Text = "Smantella Ruota"
+    Text = "Smantellamento Ruote"
   },
   LanguageConfig_DeepSeaInvasionDefensiveActiviityTips10_CN = {
     Text = "Livello Regolato"
@@ -2491,7 +2517,7 @@ Consuma 1 Embrione Caro dalla tua mano per attivare un effetto aggiuntivo.]]
     Text = "Inserisci <color=#5EF2FF>password</color>"
   },
   LanguageConfig_Event_ItemOwnCnt_CN = {
-    Text = "Posseduti: {s1}"
+    Text = "Già Posseduto: {s1}"
   },
   LanguageConfig_Event_ItemUseCancel_CN = {Text = "Annulla"},
   LanguageConfig_Event_ItemUseCnt_CN = {
@@ -2505,10 +2531,10 @@ Consuma 1 Embrione Caro dalla tua mano per attivare un effetto aggiuntivo.]]
   LanguageConfig_Event_Shop_BuyBtn_N_CN = {Text = "Annulla"},
   LanguageConfig_Event_Shop_BuyBtn_Y_CN = {Text = "Conferma"},
   LanguageConfig_Event_Shop_BuyTip_1_CN = {
-    Text = "Sigillo Nero insufficiente"
+    Text = "Sigilli neri insufficienti"
   },
   LanguageConfig_Event_Shop_BuyTip_2_CN = {
-    Text = "Sigillo Nero insufficiente"
+    Text = "Sigilli neri insufficienti"
   },
   LanguageConfig_Event_Shop_String_5_CN = {Text = "Esaurito"},
   LanguageConfig_ExaltUpgradeDescription_CN = {
@@ -2590,7 +2616,7 @@ Consuma 1 Embrione Caro dalla tua mano per attivare un effetto aggiuntivo.]]
     Text = "Alcuni oggetti sono stati convertiti"
   },
   LanguageConfig_ExpiredText_CN = {
-    Text = "I seguenti oggetti sono scaduti e non possono più essere utilizzati."
+    Text = "I seguenti oggetti non sono più disponibili."
   },
   LanguageConfig_ExploreCurseConfirm_CN = {
     Text = "Avanzata sotto pressione (Stress scartato)"
@@ -2701,7 +2727,7 @@ Ottieni {s1} carte "{s2}".]]
     Text = "\"Tawil: Portale di Tutti i Reami\""
   },
   LanguageConfig_FinalBoss_Tips1_CN = {
-    Text = "Anche una divinità onnisciente ha ciò che non può resistere. Usare le Posse farà cambiare le Sue intenzioni: adattare la strategia sarà più efficace per sconfiggerLa!"
+    Text = "Persino una divinità onnisciente ha dei punti deboli. Usare una Posse le farà cambiare intento, quindi adattare la tua strategia può aiutarti a sconfiggerla più efficacemente."
   },
   LanguageConfig_FinalBoss_Tips2_CN = {
     Text = "Giocare molte Carte di comando accelererà le Sue Azioni: preparati in anticipo!"
@@ -2821,7 +2847,7 @@ Ottieni {s1} carte "{s2}".]]
     Text = "Sostituisci"
   },
   LanguageConfig_Formation_SelectRole_Title_String_CN = {
-    Text = "Seleziona Risvegliatori"
+    Text = "Seleziona Risvegliatore"
   },
   LanguageConfig_FreeTrialRuleDesc_CN = {
     Text = "Nei Livelli di Prova del Risvegliatore, i Custodi possono partecipare a tutti i Livelli di Prova del Risvegliatore per padroneggiare le basi dell'utilizzo dei Risvegliatori.\nIl Livello della Prova Permanente dei Risvegliatori fornirà Ricompense Completamento al primo superamento di Argento e Nucleo puro!\nIl Livello di Prova del Risvegliatore a tempo limitato fornirà Ricompense Completamento al primo superamento di Sedimento di Radix."
@@ -2870,6 +2896,12 @@ Unisciti a Morimens e intraprendi un viaggio avventuroso! Scarica usando il mio 
   },
   LanguageConfig_FunctionNotComplete_CN = {
     Text = "Funzione non ancora completata"
+  },
+  LanguageConfig_GMNowVersionShowDirty_CN = {
+    Text = "(Non aggiornata)"
+  },
+  LanguageConfig_GMNowVersionShow_CN = {
+    Text = "Versione {s1}: <color=#75ecff>{s2}</color> ({s3})"
   },
   LanguageConfig_GMUserIdText_CN = {Text = "UID: {s1}"},
   LanguageConfig_GMVersionText_CN = {Text = "Ver: v{s1}"},
@@ -2931,7 +2963,7 @@ Ottieni ricompense Compito extra]]
     Text = "Soddisfa una qualsiasi delle condizioni:"
   },
   LanguageConfig_GuideNote_CrazyOmen_CN = {
-    Text = "Condizioni di potenziamento Presagio di Follia"
+    Text = "Presagio di Follia\nUn tipo di Talento del Risvegliatore. Il Risvegliatore inizia ogni Esplorazione con più Aliemus.\n\nCome salire di livello:"
   },
   LanguageConfig_GuideNote_ExplorationProgress_CN = {
     Text = "Progresso attuale"
@@ -2948,14 +2980,36 @@ Ottieni ricompense Compito extra]]
   LanguageConfig_GuideNote_MoreImprovement_CN = {
     Text = "Altri potenziamenti"
   },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_Abyss_CN = {
+    Text = "Molto utilizzata nella Zona D-Effect"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_CN = {
+    Text = "Formazione squadra consigliata"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_DailyChallenge_CN = {
+    Text = "Molto utilizzata nell'Immersione Fantasmatica"
+  },
   LanguageConfig_GuideNote_RecommendMystic_CN = {
     Text = "Patto cons."
   },
+  LanguageConfig_GuideNote_Recommend_Attributes_CN = {
+    Text = "Attributi consigliati:"
+  },
+  LanguageConfig_GuideNote_ResExploration_MainCopy_CN = {Text = "Indagine"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Achieve_CN = {Text = "Obiettivi"},
+  LanguageConfig_GuideNote_ResExploration_Tag_First_CN = {
+    Text = "Primo Completamento"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Hide_CN = {Text = "Nascosto"},
+  LanguageConfig_GuideNote_ResExploration_Tag_Perfect_CN = {Text = "Tre Stelle"},
+  LanguageConfig_GuideNote_ResSummary_Achievement_CN = {Text = "Obiettivi"},
+  LanguageConfig_GuideNote_ResSummary_Infinity_CN = {Text = "Illimitato"},
+  LanguageConfig_GuideNote_ResSummary_Shop_CN = {Text = "Riscatta"},
   LanguageConfig_GuideNote_ResetTime_CN = {
     Text = "Orario di reset"
   },
   LanguageConfig_GuideNote_Rules_Description3_CN = {
-    Text = "<Title:Guida alla crescita>\nSeleziona un Risvegliatore per visualizzare i materiali necessari e i Patti consigliati. I costi dei materiali vengono calcolati in base a ciò che possiedi attualmente e al limite raggiungibile."
+    Text = "<Title:Guida alla Crescita>\nSeleziona un Risvegliatore per visualizzare i materiali richiesti e le Formazioni squadra e i Patti consigliati. I costi dei materiali vengono calcolati in base a ciò che possiedi attualmente e al limite raggiungibile."
   },
   LanguageConfig_GuideNote_Rules_Title1_CN = {
     Text = "Esercitazioni Giornaliere"
@@ -2978,7 +3032,7 @@ Ottieni ricompense Compito extra]]
   LanguageConfig_GuideNote_SkillImprovement_CN = {Text = "Requisiti"},
   LanguageConfig_GuideNote_Title1_CN = {Text = "Vademecum"},
   LanguageConfig_GuideNote_Title2_CN = {
-    Text = "Esercitazioni Giornaliere"
+    Text = "Compiti periodici"
   },
   LanguageConfig_GuideNote_Title3_CN = {
     Text = "Prove Settimanali"
@@ -3110,14 +3164,14 @@ Ottieni ricompense Compito extra]]
     Text = "\"{s1}\" × {s2}"
   },
   LanguageConfig_ItemNameShow_CN = {Text = "{s1}"},
-  LanguageConfig_ItemNeed_CN = {Text = "Requisiti"},
+  LanguageConfig_ItemNeed_CN = {Text = "Richiede"},
   LanguageConfig_ItemType_Awaker_CN = {
     Text = "Risvegliatore"
   },
   LanguageConfig_ItemType_HeadAndEmoji_CN = {
     Text = "Avatar ed Emote"
   },
-  LanguageConfig_ItemType_Material_CN = {Text = "Materiali"},
+  LanguageConfig_ItemType_Material_CN = {Text = "Materiale"},
   LanguageConfig_ItemType_Specail_CN = {Text = "Speciale"},
   LanguageConfig_ItemType_Trinket_CN = {Text = "Patto"},
   LanguageConfig_ItemType_Weapon_CN = {
@@ -3126,7 +3180,9 @@ Ottieni ricompense Compito extra]]
   LanguageConfig_ItemUseTimes_CN = {
     Text = "Numero di utilizzi"
   },
-  LanguageConfig_ItemUsingDesc_CN = {Text = "In uso"},
+  LanguageConfig_ItemUsingDesc_CN = {
+    Text = "Equipaggiato"
+  },
   LanguageConfig_KMMainDia1_CN = {
     Text = "Corsa... presto..."
   },
@@ -3153,9 +3209,7 @@ Ottieni ricompense Compito extra]]
     Text = "Posse {s1} selezionata"
   },
   LanguageConfig_KeeperSkillTitle_CN = {Text = "Posse"},
-  LanguageConfig_Keeper_Cost_CN = {
-    Text = "Consumo di energia:"
-  },
+  LanguageConfig_Keeper_Cost_CN = {Text = "Consumo:"},
   LanguageConfig_KilledMonsterCount_CN = {
     Text = "<color=#5EF2FF> {s1} </color> Gatti Catturati"
   },
@@ -3188,7 +3242,7 @@ Ottieni ricompense Compito extra]]
     Text = "Materiali insufficienti per la fabbricazione."
   },
   LanguageConfig_LackOfItemForDecompose_CN = {
-    Text = "Nessun materiale disponibile per lo smantellamento"
+    Text = "Nessun materiale disponibile per lo smantellamento."
   },
   LanguageConfig_LackOfTrinketForRecast_CN = {
     Text = "Nessun Patto SSR non equipaggiato."
@@ -3226,7 +3280,7 @@ Ottieni ricompense Compito extra]]
     Text = "Aumento Limite Livello"
   },
   LanguageConfig_LevelSuppression_Description_Detail_CN = {
-    Text = "Il livello raccomandato indica la difficoltà dell'Indagine. Se il livello medio della squadra o il tuo Livello Custode è inferiore a questa Raccomandazione, è lecito aspettarsi sfide considerevoli."
+    Text = "Il livello consigliato indica la difficoltà dell'Operazione. Se il livello medio della squadra o il tuo Livello Custode è inferiore a quello consigliato, aspettati sfide impegnative."
   },
   LanguageConfig_LevelSuppression_Description_Title_CN = {
     Text = "Livello Raccomandato"
@@ -3247,9 +3301,7 @@ Ottieni ricompense Compito extra]]
     Text = "COS ora converte in <TipsHighlightText_1:{s1} > HP Massimi."
   },
   LanguageConfig_Level_Up_Energy_Str_CN = {Text = "Menofina"},
-  LanguageConfig_Level_Up_Level_Str_CN = {
-    Text = "EXP Custode"
-  },
+  LanguageConfig_Level_Up_Level_Str_CN = {Text = "Livello"},
   LanguageConfig_Level_Up_Max_Energy_Str_CN = {
     Text = "Limite Menofina"
   },
@@ -3504,22 +3556,22 @@ Penso che sia una cosa meravigliosa.]]
     Text = "Così vicino, ancora un piccolissimo po'! Un altro tentativo, eh?"
   },
   LanguageConfig_LotteryPhoneticDialogue61_CN = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+    Text = "Eheh... Pensi davvero di riuscire a mettere le mani sulla pozione suprema? Tu, una nullità? Continua pure a sognare!"
   },
   LanguageConfig_LotteryPhoneticDialogue62_CN = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+    Text = "Cosa?! Hai appena rubato la mia pozione? Impossibile! Smettila di scappare!!"
   },
   LanguageConfig_LotteryPhoneticDialogue63_CN = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+    Text = "Va tutto bene. Anche se imbocchiamo la strada sbagliata, prima o poi arriveremo alla leggendaria Isola delle Mele."
   },
   LanguageConfig_LotteryPhoneticDialogue64_CN = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+    Text = "Sapevo che ce l'avresti fatta!"
   },
   LanguageConfig_LotteryPhoneticDialogue65_CN = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+    Text = "Yaaawn—ancora nessuna fortuna? Sbrigati, devo fare un pisolino."
   },
   LanguageConfig_LotteryPhoneticDialogue66_CN = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+    Text = "Mh-mh, certo. Prendi pure quello che vuoi."
   },
   LanguageConfig_LotteryPhoneticDialogue6_CN = {
     Text = "Oh, niente male come fortuna. A differenza di Big John qui accanto, la mia merce punta tutta ai risultati concreti. Speranza che ti sia utile."
@@ -3639,7 +3691,7 @@ Penso che sia una cosa meravigliosa.]]
     Text = "Patto Proibito"
   },
   LanguageConfig_MainInterface_Btn_WeekChallenge_CN = {
-    Text = "Reame Senza Luce"
+    Text = "Regno oscuro"
   },
   LanguageConfig_MainInterface_Challenge_CN = {Text = "Interludio"},
   LanguageConfig_MainInterface_Home_CN = {
@@ -3647,9 +3699,7 @@ Penso che sia una cosa meravigliosa.]]
   },
   LanguageConfig_MainInterface_MainCopy_CN = {Text = "Indagine"},
   LanguageConfig_MainInterface_Recharge_CN = {Text = "Negozio"},
-  LanguageConfig_MainInterface_Shop_CN = {
-    Text = "Borsa di Scambio"
-  },
+  LanguageConfig_MainInterface_Shop_CN = {Text = "Negozio"},
   LanguageConfig_MainInterface_Summon_CN = {Text = "Risveglio"},
   LanguageConfig_MainLinesChallenge_CN = {Text = "Indagine"},
   LanguageConfig_MainLinesDetail_CN = {
@@ -3690,9 +3740,7 @@ Penso che sia una cosa meravigliosa.]]
   LanguageConfig_MainLines_HideCondition_CN = {
     Text = "Condizioni nascoste ({s1}/{s2})"
   },
-  LanguageConfig_MainLines_Investigation_Reward_CN = {
-    Text = "Ricompensa dell'Indagine"
-  },
+  LanguageConfig_MainLines_Investigation_Reward_CN = {Text = "Ricompense"},
   LanguageConfig_MainLines_NextStep_CN = {
     Text = "Passo Successivo"
   },
@@ -3740,7 +3788,7 @@ Penso che sia una cosa meravigliosa.]]
   LanguageConfig_MaxPotencyAwakerShopTips_CN = {
     Text = "Completamente Illuminato"
   },
-  LanguageConfig_Minute_CN = {Text = "Punti"},
+  LanguageConfig_Minute_CN = {Text = "Pti"},
   LanguageConfig_MockDungeonTitle_CN = {
     Text = "Addestramento Simulato"
   },
@@ -3749,13 +3797,13 @@ Penso che sia una cosa meravigliosa.]]
     Text = "Non è... colpa... mia..."
   },
   LanguageConfig_MonsterMeatReaction2_CN = {
-    Text = "Nonﾉ èｲ...驫col8paﾃ...P miaｬ..."
+    Text = "Nonﾉ èｲ...§col8paﾃ...P miaｬ..."
   },
   LanguageConfig_MonsterMeatReaction3_CN = {
     Text = "Voglio solo... sopravvivere..."
   },
   LanguageConfig_MonsterMeatReaction4_CN = {
-    Text = "Vogliﾗoｸ...ﾎ麤soprａvﾑviverw eｦ..."
+    Text = "Vogliﾗoｸ...ﾎ¿soprａvﾑviverw eｦ..."
   },
   LanguageConfig_MonsterMeatTips1_CN = {
     Text = "Il bloﾑcco dw carneｦ sembraJ essereﾒ in gradoｩ diﾇ riconosceｯre i Risveglia7tori,ﾘ maL laﾝ Corrosioneｱ eccessivaﾏ dellar conoscenzaｮ corroﾌde laﾙ sua3 coscienzaｪ...ﾔ..."
@@ -3764,7 +3812,7 @@ Penso che sia una cosa meravigliosa.]]
     Text = "Il blocco di carne sembra essere in grado di riconoscere le Carte Risvegliatore, ma una Corrosione eccessiva della conoscenza corrode la sua coscienza…"
   },
   LanguageConfig_MonsterMeat_Bubble1_CN = {
-    Text = "Puﾐo4Pｾ......mangiﾙare齉Kt......nの東鬱ｿ7questaｪ cosa"
+    Text = "Puﾐo4Pｾ......mangiﾙareæKt......nのþðｿ7questaｪ cosa"
   },
   LanguageConfig_MonsterMeat_Bubble2_CN = {
     Text = "Cosa che si può… mangiare…"
@@ -4610,6 +4658,75 @@ Penso che sia una cosa meravigliosa.]]
   LanguageConfig_Monster_NewUnit5_EndBoss_Tips2_CN = {
     Text = "Giocare una carta comando farà entrare nella fessura dimensionale e conferirà alle carte omonime \"Frammento del Destino\". Accumula i Frammenti del Destino e lascia che Aracne corregga questo destino distorto!"
   },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken1_CN = {
+    Text = "Chiave di Goetia gravemente danneggiata!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken2_CN = {
+    Text = "Piuma della Giustizia gravemente danneggiata!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken3_CN = {
+    Text = "Occhio della Rovina gravemente danneggiato!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken4_CN = {
+    Text = "Filo del Destino gravemente danneggiato!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken5_CN = {
+    Text = "Specchio della Preveggenza gravemente danneggiato!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble1_CN = {
+    Text = "Offrite preghiere, offrite giuramenti… finirete travolti dal diluvio!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble2_CN = {
+    Text = "I tesori… sono tutti miei… la mia forza!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble3_CN = {
+    Text = "Lascia che ti mastichi per bene!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble4_CN = {
+    Text = "Rifletti nel mio ventre!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble5_CN = {
+    Text = "Il mio Caro, i miei tesori, il mio potere!! Ridatemeli, ridatemeli tutti!!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt1_CN = {
+    Text = "Chiave di Goetia danneggiata!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt2_CN = {
+    Text = "Piuma della Giustizia danneggiata!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt3_CN = {
+    Text = "Occhio della Rovina danneggiato!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt4_CN = {
+    Text = "Filo del Destino danneggiato!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt5_CN = {
+    Text = "Specchio della Preveggenza danneggiato!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Name_CN = {
+    Text = "Lu@1·Shako@3"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips1_CN = {
+    Text = "Il nemico ha lanciato una rapida Imboscata! Blocca i danni del nemico per impedirgli di accumulare Riserva!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips2_CN = {
+    Text = "Il nemico ha conquistato il potere di un potente tesoro! Distruggi il tesoro per stabilizzare la situazione!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips3_CN = {
+    Text = "L'Effetto del \"Frutto della Tentazione\" è stato rimosso, ma un gelo di Flagello si sta diffondendo… Metti Fine a questa battaglia il più rapidamente possibile!"
+  },
+  LanguageConfig_Monster_NewUnit6_N_Bless_CN = {
+    Text = "La Benedizione del \"Rapimento\" non è come quella della fata impostora."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble1_CN = {
+    Text = "Nessuno può sfuggire al verdetto del destino, nemmeno il destino stesso."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble2_CN = {
+    Text = "Venite, figli, prendete i fili: che abbia inizio questa grande tragedia!"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Tips1_CN = {
+    Text = "Attenzione! I danni non bloccati infliggeranno il Verdetto Finale!"
+  },
   LanguageConfig_Monster_O01_SideDia1_CN = {Text = "zzzZZZZ..."},
   LanguageConfig_Monster_O01_SideDia2_CN = {
     Text = "*&...%¥...@...&...zzzzZZZZ..."
@@ -4902,7 +5019,7 @@ Penso che sia una cosa meravigliosa.]]
     Text = "Nessun Risvegliatore Bonus Disponibile"
   },
   LanguageConfig_Nonimagery_1_1_1_1_CN = {Text = "In Lacrime"},
-  LanguageConfig_Nonimagery_1_1_1_2_CN = {Text = "Sguardo"},
+  LanguageConfig_Nonimagery_1_1_1_2_CN = {Text = "[Gaze]"},
   LanguageConfig_Nonimagery_1_1_1_3_CN = {
     Text = "Attraversare"
   },
@@ -4943,7 +5060,7 @@ Penso che sia una cosa meravigliosa.]]
   },
   LanguageConfig_Option_RankListLikeCount_CN = {Text = "Mi piace"},
   LanguageConfig_Option_RankListLoginDays_CN = {
-    Text = "Giorni di accesso"
+    Text = "Giorni di Attività"
   },
   LanguageConfig_Option_RankListPlayerLevel_CN = {
     Text = "Livello Custode"
@@ -4964,7 +5081,7 @@ Penso che sia una cosa meravigliosa.]]
     Text = "Sovraccarico di Arithmetica!"
   },
   LanguageConfig_OwnedCount_CN = {
-    Text = "Posseduti: {s1}"
+    Text = "Già Posseduto: {s1}"
   },
   LanguageConfig_Owned_CN = {
     Text = "Già posseduto"
@@ -5052,6 +5169,12 @@ Custode: {1}({2}) Squadra: {3}
   LanguageConfig_PVPSettleAccelerateField_CN = {
     Text = "Bonus ESP Custode"
   },
+  LanguageConfig_PVPSpectateAttentionBtnUnClickableStateTips_CN = {
+    Text = "Segui già questo giocatore."
+  },
+  LanguageConfig_PVPSpectateGoodBtnUnClickableStateTips_CN = {
+    Text = "Hai già messo \"Mi piace\" a questo giocatore."
+  },
   LanguageConfig_PVPTargetErrorTips_CN = {
     Text = "Errore nel bersaglio dell'Abilità, seleziona di nuovo."
   },
@@ -5076,7 +5199,7 @@ Squadra: {3}
     Text = "Gatto del Campus di Mythag"
   },
   LanguageConfig_PVPTraning_ResetCooldown_CN = {
-    Text = "Funzione di ripristino in fase di ricarica. Riprova più tardi."
+    Text = "Funzione Reimposta in ricarica. Riprova più tardi."
   },
   LanguageConfig_PVPWinningStreak_CN = {
     Text = "Serie di Vittorie"
@@ -5119,10 +5242,10 @@ Squadra: {3}
   },
   LanguageConfig_PasswordBattleQueueButton_CN = {Text = "In coda"},
   LanguageConfig_PasswordBattleRuleTips_CN = {
-    Text = "Battaglia con password: dopo aver creato una battaglia, puoi invitare altri giocatori tramite social media o app di messaggistica condividendo la <color=#5EF2FF>Password</color>.\nGli altri Custodi possono unirsi alla tua battaglia inserendo la stessa <color=#5EF2FF>Password</color>.\nPoiché puoi avviare una battaglia con una sola persona alla volta, i posti sono assegnati in ordine di arrivo. Una volta che la battaglia inizia con successo, tutti gli altri Custodi invitati verranno respinti.\n\nRifiuta battaglia: se incontri un Custode con cui non desideri combattere, puoi rifiutare lo scontro.\nRifiutare troppe battaglie attiverà un avviso di blocco, che impedirà a quel Custode di unirsi alle tue battaglie future fino alla rimozione del blocco."
+    Text = "Battaglia con Password: dopo aver creato una battaglia, puoi invitare altre persone tramite social media o app di messaggistica condividendo la <color=#5EF2FF>Password</color>.\nGli altri Custodi possono unirsi alla tua battaglia inserendo la stessa <color=#5EF2FF>Password</color>.\nPoiché puoi avviare una battaglia solo con una persona alla volta, i posti vengono assegnati in ordine di arrivo. Una volta iniziata la battaglia, tutti gli altri Custodi invitati verranno rifiutati.\n\nRifiuta battaglia: se incontri un Custode con cui non desideri combattere, puoi rifiutare lo scontro.\nRifiutare troppe battaglie attiverà un avviso di blocco, che impedirà a quel Custode di unirsi alle tue future battaglie fino alla revoca del blocco."
   },
   LanguageConfig_PasswordBattle_CN = {
-    Text = "Modalità Password"
+    Text = "Battaglia Password"
   },
   LanguageConfig_PasswordBattle_FriendGame_CN = {
     Text = "Partita Amichevole"
@@ -5156,7 +5279,7 @@ Squadra: {3}
     Text = "Informazioni"
   },
   LanguageConfig_PlayerLevelTaskLabel_CN = {
-    Text = "Registro di Crescita"
+    Text = "Registro del Viaggio"
   },
   LanguageConfig_PlayerLv_CN = {Text = "LIVELLO"},
   LanguageConfig_PlayerNotLoggedIn_CN = {
@@ -5367,7 +5490,7 @@ In @2, nelle braccia solitarie di {s3}.]]
     Text = "Acquista per ottenere tutte le ricompense sbloccate nel tempo"
   },
   LanguageConfig_PreOrderNeedWaitTobeClaimed_CN = {
-    Text = "Disponibile dopo {s1}"
+    Text = "Disponibile tra {s1}"
   },
   LanguageConfig_PreOrderNotPurchasedNeedWait_CN = {
     Text = "Acquista per sbloccare tra {s1}"
@@ -5542,7 +5665,7 @@ Traphase-{25} Replay battaglia
     Text = "Modifica formazione"
   },
   LanguageConfig_PvPTeamSingleBuildAwakerTitle_CN = {
-    Text = "Seleziona Risvegliatori"
+    Text = "Seleziona Risvegliatore"
   },
   LanguageConfig_PvPTeamSingleBuildKeyTitle_CN = {
     Text = "Scegli Posse"
@@ -5637,8 +5760,19 @@ Traphase-{25} Replay battaglia
   LanguageConfig_PvpOnlyKeeperSkillClickTips_CN = {
     Text = "Questa Squadra è esclusiva per il \"Traphase\" e al momento non può essere utilizzata nelle indagini"
   },
+  LanguageConfig_PvpRecoverHideBtnText_CN = {Text = "Ripristina"},
   LanguageConfig_PvpRuleTipsCreationTitle_CN = {
     Text = "[Draft Mode Relic]"
+  },
+  LanguageConfig_PvpSpectateExitBtn_CN = {
+    Text = "Esci dalla modalità spettatore"
+  },
+  LanguageConfig_PvpSpectateWaitTip_CN = {
+    Text = "Accesso alla modalità spettatore..."
+  },
+  LanguageConfig_PvpSpectateWaitTitle_CN = {Text = "Spettatore"},
+  LanguageConfig_PvpSpectateWatchingTip_CN = {
+    Text = "In modalità spettatore"
   },
   LanguageConfig_PvpTaskViewTitle_CN = {
     Text = "Registro Traphase"
@@ -5659,7 +5793,7 @@ Traphase-{25} Replay battaglia
     Text = "Colpo Fatale"
   },
   LanguageConfig_QuantityHeld_CN = {
-    Text = "Posseduti: {s1}"
+    Text = "Già Posseduto: {s1}"
   },
   LanguageConfig_QuestionnaireEmailSender_CN = {
     Text = "Ufficio Amministrativo di Mythag"
@@ -5792,7 +5926,7 @@ Attualmente ti trovi alla Fase {s1} - Battaglia {s2}.]]
   },
   LanguageConfig_RankListLikeCount_CN = {Text = "Mi piace"},
   LanguageConfig_RankListLoginDays_CN = {
-    Text = "Giorni di accesso"
+    Text = "Giorni di Attività"
   },
   LanguageConfig_RankListPlayerLevel_CN = {
     Text = "Livello/ESP Custode"
@@ -5913,7 +6047,7 @@ Attualmente ti trovi alla Fase {s1} - Battaglia {s2}.]]
     Text = "Non soddisfi i requisiti per riscattare questa ricompensa."
   },
   LanguageConfig_RedemptionTips_200_CN = {
-    Text = "Riscatto avvenuto con successo! Controlla la tua casella di posta a breve."
+    Text = "Redenzione riuscita! Controlla la tua casella di posta a breve."
   },
   LanguageConfig_RedemptionTips_419_CN = {
     Text = "Il codice di Redenzione non esiste."
@@ -5967,9 +6101,7 @@ Attualmente ti trovi alla Fase {s1} - Battaglia {s2}.]]
   LanguageConfig_RelicGroup_15_CN = {
     Text = "Leggendario"
   },
-  LanguageConfig_RelicGroup_16_CN = {
-    Text = "Immediatamente"
-  },
+  LanguageConfig_RelicGroup_16_CN = {Text = "Immediato"},
   LanguageConfig_RelicGroup_1_CN = {Text = "Origine"},
   LanguageConfig_RelicGroup_201_CN = {Text = "Origine"},
   LanguageConfig_RelicGroup_202_CN = {Text = "Dominio"},
@@ -6006,7 +6138,7 @@ Attualmente ti trovi alla Fase {s1} - Battaglia {s2}.]]
   LanguageConfig_RelicGroup_5_CN = {
     Text = "Pus e Sangue"
   },
-  LanguageConfig_RelicGroup_6_CN = {Text = "Frenesia"},
+  LanguageConfig_RelicGroup_6_CN = {Text = "Fantasia"},
   LanguageConfig_RelicGroup_7_CN = {
     Text = "Bellezza inquietante"
   },
@@ -6052,7 +6184,7 @@ Attualmente ti trovi alla Fase {s1} - Battaglia {s2}.]]
     Text = "La funzione Cambio di Genere sarà nuovamente disponibile tra {s1}"
   },
   LanguageConfig_RepairTipsContent_CN = {
-    Text = "Questa operazione eliminerà tutte le risorse di gioco scaricate e le riscaricherà dopo la conferma.\nQuesta funzione è raccomandata solo quando il gioco presenta problemi come crash o mancato avvio corretto.\nConfermi l'eliminazione delle risorse?"
+    Text = "Questa operazione eliminerà tutte le risorse di gioco scaricate e le riscaricherà dopo la conferma.\nQuesta funzione è consigliata solo quando il gioco riscontra problemi come arresti anomali o mancato avvio corretto.\nConfermare l'eliminazione delle risorse?"
   },
   LanguageConfig_RepairTipsTitle_CN = {
     Text = "Riparazione risorse"
@@ -6082,10 +6214,19 @@ Attualmente ti trovi alla Fase {s1} - Battaglia {s2}.]]
     Text = "Dopo l'uso, ottieni <Blue:{s1}> Menofina"
   },
   LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN = {
-    Text = "Consuma <Blue:{s1}> Argento, ottieni <Blue:{s2}> Menofina. Tentativi rimanenti oggi: <Blue:{s3}>"
+    Text = "Consuma <Blue:{s1}> Argento per ottenere <Blue:{s2}> Menofina."
   },
   LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN = {
-    Text = "Più rifornimenti giornalieri si effettuano, più Argento è necessario"
+    Text = "Tentativi rimasti oggi: <Blue:{s3}>"
+  },
+  LanguageConfig_ReplenishEnergy_PayCountLimit_CN = {
+    Text = "Hai raggiunto il limite di acquisto giornaliero"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewCountTip_CN = {
+    Text = "Numero di scambi"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewTitle_CN = {
+    Text = "Scambio rapido"
   },
   LanguageConfig_ReplenishEnergy_Supplement_CN = {
     Text = "Metodo di rifornimento"
@@ -6170,7 +6311,7 @@ Attualmente ti trovi alla Fase {s1} - Battaglia {s2}.]]
     Text = "A \"Vele Pallide\", aggiungi una carta \"Velo Utopico\" al tuo mazzo. 1 Costo di Arithmetica. Visualizza 3 carte Seguito diverse tra quelle in tuo possesso, scegline 1 da rilasciare immediatamente senza attivare il tempo di ricarica del Seguito. Può essere usata una volta aggiuntiva nelle Battaglie Boss. Si consuma."
   },
   LanguageConfig_Resonance_Group_Desc_7_CN = {
-    Text = "Vicino al punto di partenza dell'esplorazione, incontrerai un Evento di Risonanza Speciale— <TutorialHighlight:Madre Nutrice>. Seleziona una Carta di comando per ottenere l'Orazione speciale <TutorialHighlight:Nascita>, ma riceverai anche 3 Carte sintomo casuali.\nOrazione <TutorialHighlight:Nascita>: Conferisce alla carta Conserva. A fine turno, se è ancora In Mano, ottieni una Copia Base aggiuntiva di questa carta con Esaurisci e Conserva."
+    Text = "Vicino al punto di partenza dell'esplorazione, incontrerai un Evento di Risonanza Speciale— Madre Nutrice. Seleziona una Carta di comando per ottenere l'Orazione speciale Nascita, ma riceverai anche 3 Carte sintomo casuali.\nOrazione Nascita: Conferisce alla carta Conserva. A fine turno, se è ancora In Mano, ottieni una Copia Base aggiuntiva di questa carta con Esaurisci e Conserva."
   },
   LanguageConfig_Resonance_Group_Desc_8_CN = {
     Text = [[
@@ -6231,6 +6372,9 @@ Quando giochi "Riflesso del Ciclo", scopri un "Effetto Rimembranza" per scatenar
   LanguageConfig_Resonance_Group_Desc_x6_CN = {
     Text = "Testo Segnaposto, descrizione della funzione di Risonanza del capitolo sei delle stelle."
   },
+  LanguageConfig_Resonance_Group_Desc_x7_CN = {
+    Text = "Testo temporaneo, descrizione della funzione di risonanza del Capitolo Stellare 7."
+  },
   LanguageConfig_Resonance_Group_Name_1_CN = {
     Text = "Canzone dei Fanciulli"
   },
@@ -6247,7 +6391,7 @@ Quando giochi "Riflesso del Ciclo", scopri un "Effetto Rimembranza" per scatenar
     Text = "Diario del Navigatore"
   },
   LanguageConfig_Resonance_Group_Name_6_CN = {
-    Text = "Vele Pallide"
+    Text = "Vele Bianco Puro"
   },
   LanguageConfig_Resonance_Group_Name_7_CN = {
     Text = "Un Milione di Progenie"
@@ -6330,13 +6474,11 @@ Quando giochi "Riflesso del Ciclo", scopri un "Effetto Rimembranza" per scatenar
   LanguageConfig_RoleInterfaceSort_Str_SupType_CN = {Text = "Speciale"},
   LanguageConfig_RoleInterface_Btn_Determine_CN = {Text = "Chiudi"},
   LanguageConfig_RoleInterface_SortTypeBtn_Atk_CN = {Text = "ATT"},
-  LanguageConfig_RoleInterface_SortTypeBtn_Collection_CN = {Text = "Raccogli"},
-  LanguageConfig_RoleInterface_SortTypeBtn_Def_CN = {Text = "Difesa"},
+  LanguageConfig_RoleInterface_SortTypeBtn_Collection_CN = {Text = "Collezioni"},
+  LanguageConfig_RoleInterface_SortTypeBtn_Def_CN = {Text = "DIF"},
   LanguageConfig_RoleInterface_SortTypeBtn_Favorability_CN = {Text = "Affinità"},
   LanguageConfig_RoleInterface_SortTypeBtn_Hp_CN = {Text = "COS"},
-  LanguageConfig_RoleInterface_SortTypeBtn_Level_CN = {
-    Text = "EXP Custode"
-  },
+  LanguageConfig_RoleInterface_SortTypeBtn_Level_CN = {Text = "Livello"},
   LanguageConfig_RoleInterface_SortTypeBtn_Potency_CN = {Text = "Illuminare"},
   LanguageConfig_RoleInterface_SortTypeBtn_Score_CN = {
     Text = "Potere di combattimento"
@@ -6360,7 +6502,7 @@ Quando giochi "Riflesso del Ciclo", scopri un "Effetto Rimembranza" per scatenar
     Text = "Scegli una carta da Incidere"
   },
   LanguageConfig_SDKLogining_CN = {
-    Text = "Accesso al Centro Utente in corso..."
+    Text = "Accesso al Centro Utenti in corso..."
   },
   LanguageConfig_SEWDResonance1_1_CN = {
     Text = "Ottieni una Reliquia Peccaminosa casuale"
@@ -6432,9 +6574,7 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
   LanguageConfig_ScoreAchieveNum_CN = {
     Text = "EXP Immersione totale: {s1}"
   },
-  LanguageConfig_ScoreAchieveTitle_CN = {
-    Text = "Registri di Immersione Profonda"
-  },
+  LanguageConfig_ScoreAchieveTitle_CN = {Text = "Registri"},
   LanguageConfig_ScoreMaxTo_CN = {
     Text = "EXP Immersione totale"
   },
@@ -6552,7 +6692,7 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
     Text = "Evento del Dominio completato"
   },
   LanguageConfig_Server_Warn_12_CN = {
-    Text = "Tipo di configurazione dell'Evento del Dominio non corretto"
+    Text = "Tipo di configurazione dell'evento di Dominio non corretto"
   },
   LanguageConfig_Server_Warn_13_CN = {
     Text = "L'Evento del Dominio non esiste"
@@ -6668,9 +6808,7 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
   LanguageConfig_ShopChargeDesc_CN = {
     Text = "{s1} gocce di {s2}"
   },
-  LanguageConfig_ShopConfirmExchange_CN = {
-    Text = "Conferma scambio"
-  },
+  LanguageConfig_ShopConfirmExchange_CN = {Text = "Conferma"},
   LanguageConfig_ShopEnchantGiftText_CN = {Text = "Un Dono"},
   LanguageConfig_ShopExchangeQuantity_CN = {Text = "Quantità:"},
   LanguageConfig_ShopItem_Str_Free_CN = {Text = "Gratuito"},
@@ -6706,13 +6844,16 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
     Text = "Altare dell'Arena"
   },
   LanguageConfig_ShopName_ActivityShop20_CN = {
+    Text = "Sacco del mercante ambulante"
+  },
+  LanguageConfig_ShopName_ActivityShop21_CN = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
   LanguageConfig_ShopName_ActivityShop2_CN = {
     Text = "Dissezione dell'Ego"
   },
   LanguageConfig_ShopName_ActivityShop3_CN = {
-    Text = "Emporio dei codici arcani"
+    Text = "Negozio di copioni magici"
   },
   LanguageConfig_ShopName_ActivityShop4_CN = {
     Text = "Festa cremisi e oro"
@@ -6730,7 +6871,7 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
     Text = "Dissezione dell'Ego"
   },
   LanguageConfig_ShopName_ActivityShop9_CN = {
-    Text = "Camera del Tesoro di Wanda"
+    Text = "Lo scrigno dei tesori di Wanda"
   },
   LanguageConfig_ShopName_ReturnCoinShop_CN = {
     Text = "Negozio del Rientro"
@@ -6765,9 +6906,7 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
   LanguageConfig_Shop_Confirm_Buy_Str_Tips_CN = {
     Text = "Spendere {s1} per acquistare i seguenti oggetti?"
   },
-  LanguageConfig_Shop_Confirm_Buy_Str_Title_CN = {
-    Text = "Conferma acquisto"
-  },
+  LanguageConfig_Shop_Confirm_Buy_Str_Title_CN = {Text = "Conferma"},
   LanguageConfig_Shop_Confirm_Revert_Str_Arena_Money_Tips_CN = {
     Text = "Monete Arena insufficienti"
   },
@@ -6778,12 +6917,10 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
   LanguageConfig_Shop_Confirm_Revert_Str_Tips_CN = {
     Text = "Aggiornare ora?"
   },
-  LanguageConfig_Shop_Confirm_Revert_Str_Title_CN = {
-    Text = "Conferma ripristino"
-  },
+  LanguageConfig_Shop_Confirm_Revert_Str_Title_CN = {Text = "Conferma"},
   LanguageConfig_Shop_GiftBag_Exchange_CN = {Text = "Riscatta"},
   LanguageConfig_Shop_Now_Num_Goods_Str_CN = {
-    Text = "Posseduti: {s1}"
+    Text = "Già Posseduto: {s1}"
   },
   LanguageConfig_Shop_Refresh_Cost_Text_CN = {
     Text = "Consuma {s1} Sigilli Neri"
@@ -6835,6 +6972,9 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
   },
   LanguageConfig_SkinTurntableActivityDesc3_CN = {
     Text = "Skin riscattata!"
+  },
+  LanguageConfig_SkinTurntableActivityOwnedTip_CN = {
+    Text = "\"Ladro di Caramelle\" è già in tuo possesso. I duplicati verranno convertiti in \"Nucleo Riavvolgimento Anima\" ×1."
   },
   LanguageConfig_SmallPotencyDesc_CN = {
     Text = "Illuminare Secondario (deprecato)"
@@ -6906,12 +7046,8 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
   },
   LanguageConfig_SocialSystemFollow_CN = {Text = "Segui"},
   LanguageConfig_SocialSystemFollowed_CN = {Text = "Seguito"},
-  LanguageConfig_SocialSystemHighestRecord_CN = {
-    Text = "Record più Alto"
-  },
-  LanguageConfig_SocialSystemHighestTitle_CN = {
-    Text = "Titolo Più Alto"
-  },
+  LanguageConfig_SocialSystemHighestRecord_CN = {Text = "Punteggio"},
+  LanguageConfig_SocialSystemHighestTitle_CN = {Text = "Titolo"},
   LanguageConfig_SocialSystemInterrelated_CN = {Text = "Reciproco"},
   LanguageConfig_SocialSystemIntroductionNone_CN = {
     Text = "Nessuna descrizione disponibile"
@@ -6955,7 +7091,7 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
   },
   LanguageConfig_SocialSystemRank_CN = {Text = "Classifica"},
   LanguageConfig_SocialSystemSchoolTowerGap_CN = {
-    Text = "Reame Senza Luce"
+    Text = "Regno oscuro"
   },
   LanguageConfig_SocialSystemSchoolTowerWheelGap_CN = {
     Text = "Reame Senza Luce: Intervallo di Rotazione"
@@ -6996,7 +7132,7 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
   },
   LanguageConfig_SocialSystemVisitor_CN = {Text = "Visitatori"},
   LanguageConfig_SocialUnfollowedFans_CN = {
-    Text = "Non più seguito"
+    Text = "Non seguito"
   },
   LanguageConfig_SocializeAdmireReason_CN = {Text = "Da {s1}"},
   LanguageConfig_SocializeAdmireTime_Day_CN = {
@@ -7059,6 +7195,12 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
   },
   LanguageConfig_SocializeOnLineState_Manual_CN = {
     Text = "Consultazione dei Progressi Accademici..."
+  },
+  LanguageConfig_SocializeOnLineState_PVPDraft_CN = {
+    Text = "Ricerca avversari Traphase (Scelta del Draft)..."
+  },
+  LanguageConfig_SocializeOnLineState_PVPPreBuilt_CN = {
+    Text = "Ricerca avversari Traphase (Scelta Libera)..."
   },
   LanguageConfig_SocializeOnLineState_PVP_CN = {
     Text = "Corrispondenza Traphase..."
@@ -7196,7 +7338,7 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
     Text = "Evento concluso"
   },
   LanguageConfig_StageCopyUnlockDescFomat_CN = {
-    Text = "{s1} Sbloccato"
+    Text = "Da sbloccare: {s1}"
   },
   LanguageConfig_StageHideRewardsButton_CN = {
     Text = "Nascosto ({s1}/{s2})"
@@ -7208,8 +7350,14 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
     Text = "Avvertimento"
   },
   LanguageConfig_StageInitialStateContent_CN = {Text = "\"%s\": %s"},
-  LanguageConfig_StageInitialStateTitle_1_CN = {Text = "Effetto"},
+  LanguageConfig_StageInitialStateTitle_1_CN = {Text = "Buff"},
   LanguageConfig_StageInitialStateTitle_CN = {Text = "Debuff"},
+  LanguageConfig_StageMadnessDifficultTipsContent_CN = {
+    Text = "La strada che si apre dinanzi è irta di pericoli, e cela minacce che trascendono le capacità umane.\nPreparati con cura e pondera ogni decisione.\nRendi Tributo a coloro che osano affrontare l'Oscurità e la Creatura Sconosciuta.\nPossa la Chiave d'Argento illuminare il tuo cammino."
+  },
+  LanguageConfig_StageMadnessDifficultTipsTitle_CN = {
+    Text = "Avvertimento"
+  },
   LanguageConfig_StageOpenCountdownText_CN = {
     Text = "Disponibile dopo: {s1}"
   },
@@ -7263,7 +7411,7 @@ Ogni 3 FOR aumentano il DAN del Tentacolo di 1; perdere 3 FOR riduce il DAN del 
   LanguageConfig_StoreGoodsTypeItem_CN = {Text = "Materiali"},
   LanguageConfig_StoreGoodsTypeRelic_CN = {Text = "Reliquia"},
   LanguageConfig_StorePhiloStoneLack_CN = {
-    Text = "Sigillo Nero insufficiente"
+    Text = "Sigilli neri insufficienti"
   },
   LanguageConfig_StoreReleaseNoAwaker_CN = {
     Text = "Tutti i Risvegli completati"
@@ -7465,7 +7613,7 @@ Rimanenti:
     Text = "Seleziona una Ruota del destino per iniziare il Risveglio"
   },
   LanguageConfig_SummonTrial_CN = {
-    Text = "Livello di Prova del Risvegliatore"
+    Text = "Awakener Trial"
   },
   LanguageConfig_SummonTypeText_0_CN = {
     Text = "Risveglio standard Ruota del Destino"
@@ -7603,7 +7751,9 @@ Rimanenti:
   LanguageConfig_Summon_ReselectTimes_CN = {
     Text = "Rilanci: {s1}/{s2}"
   },
-  LanguageConfig_Summon_Reselect_Btn_CN = {Text = "Risveglio"},
+  LanguageConfig_Summon_Reselect_Btn_CN = {
+    Text = "Ri-Risveglio"
+  },
   LanguageConfig_Summon_SchoolSelected_CN = {
     Text = "Selezione attuale: {s1}"
   },
@@ -7677,6 +7827,7 @@ Personaggio standard]]
   LanguageConfig_TDJZMainDia1_CN = {
     Text = "La Notte Eterna si avvicina. Accorrete alla luce per la Redenzione."
   },
+  LanguageConfig_TagRemaining_CN = {Text = "Rimanente"},
   LanguageConfig_TalentActivationConditionPrompt_CN = {
     Text = "Le condizioni di attivazione devono essere soddisfatte"
   },
@@ -7792,7 +7943,9 @@ Personaggio standard]]
   LanguageConfig_Task_Daily_Name_CN = {
     Text = "Compiti Giornalieri"
   },
-  LanguageConfig_Task_Dispatch_AwakerState_CN = {Text = "Incarichi"},
+  LanguageConfig_Task_Dispatch_AwakerState_CN = {
+    Text = "In servizio..."
+  },
   LanguageConfig_Task_Dispatch_Awakers_CN = {
     Text = "Schiera Risvegliatori"
   },
@@ -7997,7 +8150,7 @@ Personaggio standard]]
     Text = "Sblocco a Tempo Limitato"
   },
   LanguageConfig_Text_Enter_Plot_CN = {
-    Text = "Entra nella modalità Storia"
+    Text = "Inizia Storia"
   },
   LanguageConfig_Text_Unlock_CN = {Text = "Sblocca"},
   LanguageConfig_TheNth_CN = {Text = "Grado {s1}"},
@@ -8043,9 +8196,7 @@ Aumenta il Danno inflitto. Perdi la FOR temporanea alla fine del tuo turno.]]
   LanguageConfig_TitleRate_CN = {
     Text = "Probabilità"
   },
-  LanguageConfig_TitleRewardItems_CN = {
-    Text = "Oggetto Ricompensa"
-  },
+  LanguageConfig_TitleRewardItems_CN = {Text = "Ricompense"},
   LanguageConfig_TitleReward_CN = {Text = "Ricompense"},
   LanguageConfig_Today_CN = {
     Text = "Questa settimana"
@@ -8137,9 +8288,7 @@ Obiettivo Auto-Trascrizione Patto raggiunto!
   LanguageConfig_TrinketConversionRule_CN = {
     Text = "<Title:Trascrizione>\nLa trascrizione può modificare il tipo e il valore delle statistiche secondarie del Patto, senza alcun effetto sul tipo e sul valore della statistica principale.\nDurante la trascrizione, i tipi delle statistiche secondarie possono sovrapporsi alla statistica principale, e i tipi delle statistiche secondarie possono anche sovrapporsi tra loro.\nDurante la trascrizione, le statistiche secondarie riceveranno valori di intensità differente.\nDopo aver sbloccato la Trascrizione del Patto, qualsiasi nuovo Patto ottenuto dal Custode verrà automaticamente trascritto una volta gratuitamente.\n\n<Title:Blocco>\nDurante la trascrizione, se è necessario preservare determinate statistiche secondarie, è possibile cliccare il pulsante di blocco accanto alla statistica secondaria per bloccarla; i tipi e i valori delle statistiche secondarie bloccate verranno preservati durante la trascrizione.\nÈ possibile bloccare simultaneamente un massimo di due statistiche secondarie.\nBloccare una statistica secondaria richiede un costo aggiuntivo di \"Frammento Residuo del Patto\"*20; bloccare due statistiche secondarie richiede un costo aggiuntivo di \"Penna della Rimembranza\"*10.\nQuando si sceglie di bloccare un attributo, è possibile selezionare \"Consuma Penne della Rimembranza per integrare i Frammenti Residui\"; se selezionato, qualora i \"Frammenti Residui del Patto\" attuali siano insufficienti, il numero corrispondente di Penne della Rimembranza verrà consumato automaticamente per procedere con la trascrizione."
   },
-  LanguageConfig_TrinketConversion_CN = {
-    Text = "Trascrizione"
-  },
+  LanguageConfig_TrinketConversion_CN = {Text = "Trascrivi"},
   LanguageConfig_TrinketCopyRules_CN = {
     Text = "1. È possibile ottenere un Patto dopo aver completato le fasi nel Patto Proibito!\n2. Fasi con livelli raccomandati diversi forniscono quantità diverse di Patti.\n Una fase con livello raccomandato 25 concede 1 Patto.\n Una fase con livello raccomandato 35 concede 2 Patti.\n Una fase con livello raccomandato 45 concede 3 Patti.\n3. Sblocca la Rievocazione dopo aver completato la sfida della fase, che permette di ricevere immediatamente le ricompense della missione per quella fase. Ogni Rievocazione consuma una quantità di Menofina equivalente a quella richiesta per un'Indagine.\n4. Per ogni capitolo dell'Evento d'Indagine completato, viene sbloccata una fase del Patto.\n5. Se ottieni un completamento a tre stelle in una fase ad alta difficoltà, il progresso delle fasi a difficoltà inferiore verrà automaticamente segnato come completamento a tre stelle."
   },
@@ -8159,7 +8308,7 @@ Obiettivo Auto-Trascrizione Patto raggiunto!
     Text = "Equipaggiato"
   },
   LanguageConfig_TrinketFilterMainAttrTitle_CN = {
-    Text = "Stat principale: (influenzata dalla posizione)"
+    Text = "Stat principale"
   },
   LanguageConfig_TrinketFilterPartTitle_CN = {Text = "Posizione"},
   LanguageConfig_TrinketFilterSubAttrTitle_CN = {
@@ -8200,7 +8349,7 @@ Obiettivo Auto-Trascrizione Patto raggiunto!
   LanguageConfig_TrinketStrengCostItemNotEnoughTips_CN = {
     Text = "Sigillo dei mille volti insufficiente"
   },
-  LanguageConfig_TrinketStrengthNeed_CN = {Text = "Requisiti"},
+  LanguageConfig_TrinketStrengthNeed_CN = {Text = "Richiede"},
   LanguageConfig_TrinketStrengthTitle_CN = {
     Text = "Dettagli del Patto"
   },
@@ -8274,7 +8423,7 @@ Obiettivo Auto-Trascrizione Patto raggiunto!
     Text = "Il seguente Patto è attualmente equipaggiato. Desideri procedere?"
   },
   LanguageConfig_TrinketsUpgradeMaxLevel_CN = {
-    Text = "Livello Massimo Raggiunto"
+    Text = "Livello massimo"
   },
   LanguageConfig_TrinketsUpgradeMax_CN = {
     Text = "Livello Massimo"
@@ -8317,7 +8466,9 @@ Obiettivo Auto-Trascrizione Patto raggiunto!
   },
   LanguageConfig_UIKeeperSkillChooseAll_CN = {Text = "Tutti"},
   LanguageConfig_UIKeeperSkillChoose_CN = {Text = "Seleziona"},
-  LanguageConfig_UIKeeperSkillUsed_CN = {Text = "In uso"},
+  LanguageConfig_UIKeeperSkillUsed_CN = {
+    Text = "Equipaggiato"
+  },
   LanguageConfig_UI_Recharge_Panel_DayShopItemRefresh_CN = {
     Text = "{s1}g {s2} ore"
   },
@@ -8344,10 +8495,10 @@ Obiettivo Auto-Trascrizione Patto raggiunto!
   },
   LanguageConfig_UI_Recharge_Panel_Main_Text_Toggle_Normal_AdvanceDC_CN = {Text = "Sedimento"},
   LanguageConfig_UI_Recharge_Panel_Main_Text_Toggle_Normal_GiftBag_CN = {
-    Text = "Confezione Regalo Selezionata"
+    Text = "Cofanetti regalo selezionati"
   },
   LanguageConfig_UI_Recharge_Panel_Main_Text_Toggle_Normal_Month_CN = {
-    Text = "Veglia lunare"
+    Text = "Veglia della Luna"
   },
   LanguageConfig_UI_Recharge_Panel_Main_Text_Toggle_Normal_Recharge_CN = {
     Text = "Estrazione Primordiale"
@@ -8534,8 +8685,10 @@ Obiettivo Auto-Trascrizione Patto raggiunto!
   LanguageConfig_WeaponRefined_03_CN = {
     Text = "I WoD completamente ascesi verranno convertiti automaticamente"
   },
-  LanguageConfig_WeaponRefined_04_CN = {Text = "Cambia"},
-  LanguageConfig_WeaponRefined_CN = {Text = "Accumulato"},
+  LanguageConfig_WeaponRefined_04_CN = {
+    Text = "Conversione"
+  },
+  LanguageConfig_WeaponRefined_CN = {Text = "Asceso"},
   LanguageConfig_WeaponSelectPreviewDetailTips_CN = {
     Text = "Clicca sulla RdD per visualizzare i dettagli"
   },
@@ -8545,9 +8698,7 @@ Obiettivo Auto-Trascrizione Patto raggiunto!
   LanguageConfig_WeaponSelectUseDetailTips_CN = {
     Text = "Tieni premuto sulla RdD per visualizzare i dettagli"
   },
-  LanguageConfig_WeaponSortTypeName_1_CN = {
-    Text = "EXP Custode"
-  },
+  LanguageConfig_WeaponSortTypeName_1_CN = {Text = "Livello"},
   LanguageConfig_WeaponSortTypeName_2_CN = {Text = "Rarità"},
   LanguageConfig_WeaponSortTypeName_3_CN = {
     Text = "Ordine di acquisizione"
@@ -8579,13 +8730,13 @@ Obiettivo Auto-Trascrizione Patto raggiunto!
     Text = "Non raggiunto"
   },
   LanguageConfig_WeekChallengeRewardHaveBeenObtained_CN = {
-    Text = "Tutte le ricompense sono state ottenute"
+    Text = "Tutte le ricompense sono state riscattate."
   },
   LanguageConfig_WeekChallengeRewardsPreview_CN = {
     Text = "Anteprima ricompense"
   },
   LanguageConfig_WeekChallengeRulesOfPlay_CN = {
-    Text = "Reame Senza Luce"
+    Text = "Regno oscuro"
   },
   LanguageConfig_WeekChallengeStarNumReach_CN = {
     Text = "Obiettivo stelle della sfida raggiunto."
@@ -8642,7 +8793,7 @@ Sconfiggi la Rovina e ottieni ricompense rare.]]
   },
   LanguageConfig_WorldstageShopRelicStrengthTitle_CN = {Text = "Rito"},
   LanguageConfig_WorldstageShopRelicStrength_CN = {
-    Text = "Potenzia le Reliquie d'Argento a Dorate con i Sigilli Neri. Il costo aumenta dopo ogni Potenziamento."
+    Text = "Migliora le Reliquie d'argento a Dorate con i Sigilli Neri. Il costo aumenta dopo ogni potenziamento."
   },
   LanguageConfig_XLMainDia1_CN = {
     Text = "Hmph, credi di poterlo fare?"
@@ -8684,10 +8835,10 @@ Sconfiggi la Rovina e ottieni ricompense rare.]]
     Text = "Violazione rilevata. Contatta [Customer Service] per inviare un ricorso."
   },
   LanguageConfig_risk_error_msg_maliciousEnv_CN = {
-    Text = "Rilevato un problema con il dispositivo o la rete. Riprova più tardi."
+    Text = "Rilevato un problema di dispositivo o di rete. Riprova più tardi."
   },
   LanguageConfig_risk_error_msg_requestLimit_CN = {
-    Text = "Il sistema è occupato. Riprovare più tardi."
+    Text = "Il sistema è occupato. Riprova più tardi."
   },
   LanguageConfig_setUp_CN = {
     Text = "Impostazioni"
@@ -8719,7 +8870,7 @@ Sconfiggi la Rovina e ottieni ricompense rare.]]
   LanguageConfig_statistic_state_concept_poison_CN = {Text = "Veleno"},
   LanguageConfig_statistic_state_concept_sacrifice_CN = {Text = "Sacrificio"},
   LanguageConfig_statistic_type_filter_block_CN = {Text = "Scudo"},
-  LanguageConfig_statistic_type_filter_damage_CN = {Text = "Danno"},
+  LanguageConfig_statistic_type_filter_damage_CN = {Text = "DMG"},
   LanguageConfig_statistic_type_filter_heal_CN = {Text = "Curare"},
   LanguageConfig_test_api_a1_CN = {
     Text = "Scegli 1 gruppo di Posse da scatenare in sequenza"
@@ -8731,7 +8882,9 @@ Sconfiggi la Rovina e ottieni ricompense rare.]]
     Text = "Round 3: seleziona facoltativamente 2 persone per assegnare il segnalino"
   },
   LanguageConfig_test_api_a4_CN = {
-    Text = "Round 4: filtra chi ha {状态@空状态}\nseleziona obbligatoriamente 4 persone per assegnare il segnalino"
+    Text = [[
+Round 4: filtra chi ha {Stato@Stato Vuoto}
+seleziona obbligatoriamente 4 persone per assegnare il segnalino]]
   },
   LanguageConfig_yixiang10_1_CN = {Text = "Bouquet"},
   LanguageConfig_yixiang10_2_CN = {Text = "Bouquet"},

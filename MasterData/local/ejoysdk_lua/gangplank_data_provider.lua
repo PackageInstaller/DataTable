@@ -35,16 +35,14 @@ local disk_player_info_model = E.LazyKeyStore:New("LAST_SET_PLAYER_INFOS", false
 
 local function new_user_info(tbl)
   tbl = tbl or {}
-  do return setmetatable, tbl end
-  return setmetatable, tbl, UserInfoMt
+  return setmetatable(tbl, UserInfoMt)
 end
 
 local m_user_info = new_user_info()
 M.USER_INFO = {}
 
 function M.USER_INFO.new(tbl)
-  do return new_user_info end
-  return new_user_info, tbl
+  return new_user_info(tbl)
 end
 
 function M.USER_INFO.set(info)
@@ -70,8 +68,7 @@ function M.USER_INFO.get(key, ...)
   if not key or "" == key then
     local deep_copy = (...)
     if deep_copy then
-      do return end
-      return M.USER_INFO.clone
+      return M.USER_INFO.clone()
     else
       return m_user_info
     end
@@ -87,8 +84,7 @@ function M.USER_INFO.get(key, ...)
 end
 
 function M.USER_INFO.clone()
-  do return UTILS.deepcopy end
-  return UTILS.deepcopy, m_user_info
+  return UTILS.deepcopy(m_user_info)
 end
 
 local m_player_info
@@ -124,8 +120,7 @@ function M.PLAYER_INFO.get(key, ...)
   if not key or "" == key then
     local deep_copy = (...)
     if deep_copy then
-      do return end
-      return M.PLAYER_INFO.clone
+      return M.PLAYER_INFO.clone()
     else
       return m_player_info
     end
@@ -147,8 +142,7 @@ function M.PLAYER_INFO.clone()
   if nil == m_player_info then
     return nil
   end
-  do return UTILS.deepcopy end
-  return UTILS.deepcopy, m_player_info
+  return UTILS.deepcopy(m_player_info)
 end
 
 function M.PLAYER_INFO.save_simple(_player_info)

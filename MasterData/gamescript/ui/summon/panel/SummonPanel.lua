@@ -158,8 +158,7 @@ function SummonPanel:BindDailySummonButton(binder)
     return costItemId and DT.Item[costItemId] and DT.Item[costItemId].Icon
   end)
   binder:BindToText(self.ui.Text_Daily, function()
-    do return LT.Text end
-    return LT.Text, "SummonDailyDiscount"
+    return LT.Text("SummonDailyDiscount")
   end)
   self.ui.Text_Daily:SetActive(false)
   binder:BindToText(self.ui.Text_Awaker_Daily, function()
@@ -290,11 +289,9 @@ function SummonPanel:BindComp(binder)
   end)
   binder:BindComponent(RedDotComponent(self.ui.Com_RedDot_Realms, CommonDefine.RedDotType.Dot, nil, function()
     if self:_IsNormalAwakerPool() then
-      do return RedPointDataUtils.GetRedPointState end
-      return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.DrawCardChooseCareer
+      return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.DrawCardChooseCareer)
     end
-    do return RedPointDataUtils.IsShowNormalWeaponPoolTargetedRed end
-    return RedPointDataUtils.IsShowNormalWeaponPoolTargetedRed, self.model.curPoolId
+    return RedPointDataUtils.IsShowNormalWeaponPoolTargetedRed(self.model.curPoolId)
   end))
 end
 
@@ -418,30 +415,24 @@ end
 
 function SummonPanel:BindText(binder)
   binder:BindToText(self.ui.Text_Time, function()
-    do return LT.Text end
-    return LT.Text, self.model.leftTimeText
+    return LT.Text(self.model.leftTimeText)
   end)
   binder:BindToText(self.ui.Text_Hint, function()
     if self:_IsNormalAwakerPool() then
-      do return LT.Text end
-      return LT.Text, "Summon_SelectSchool_Tips"
+      return LT.Text("Summon_SelectSchool_Tips")
     elseif self:_IsNormalWeaponPool() then
-      do return LT.Text end
-      return LT.Text, "Summon_SelectWeapon_Tips"
+      return LT.Text("Summon_SelectWeapon_Tips")
     end
     return ""
   end)
   binder:BindToText(self.ui.Text_Free, function()
-    do return LT.Text end
-    return LT.Text, "Summon_Free"
+    return LT.Text("Summon_Free")
   end)
   binder:BindToText(self.ui.Text_Realms, function()
     if self:_IsNormalAwakerPool() then
-      do return LT.Text end
-      return LT.Text, "Summon_SelectSchool"
+      return LT.Text("Summon_SelectSchool")
     elseif self:_IsNormalWeaponPool() then
-      do return LT.Text end
-      return LT.Text, "Summon_SelectWeapon"
+      return LT.Text("Summon_SelectWeapon")
     end
     return ""
   end)
@@ -474,8 +465,7 @@ function SummonPanel:BindText(binder)
     itemBinder:BindToRaw(function()
       self:_OnChooseUpAwaker(itemBinder, curPoolId, oldPoolId)
     end, function()
-      do return SummonDataUtils.GetChooseUpSSRItemTid, self.model.poolCfg.Type end
-      return SummonDataUtils.GetChooseUpSSRItemTid, self.model.poolCfg.Type, self.model.curPoolId
+      return SummonDataUtils.GetChooseUpSSRItemTid(self.model.poolCfg.Type, self.model.curPoolId)
     end)
   end, function()
     return self.model.curPoolId
@@ -587,8 +577,7 @@ function SummonPanel:BindImage(binder)
   end)
   binder:BindToImage(self.ui.Image_Awaker_Icon_2, function()
     local costTid = SummonDataUtils.Get10TimesPrice(self.model.curPoolId)
-    do return ItemDataUtils.GetSmallIcon end
-    return ItemDataUtils.GetSmallIcon, costTid
+    return ItemDataUtils.GetSmallIcon(costTid)
   end)
   binder:BindToImage(self.ui.Image_Light, function()
     if table.contains(DT.Constant.SummonCareerSelectList.Data, self.model.curPoolId) then
@@ -598,8 +587,7 @@ function SummonPanel:BindImage(binder)
     return nil
   end)
   binder:BindToVisible(self.ui.Image_Light, function()
-    do return table.contains, DT.Constant.SummonCareerSelectList.Data end
-    return table.contains, DT.Constant.SummonCareerSelectList.Data, self.model.curPoolId
+    return table.contains(DT.Constant.SummonCareerSelectList.Data, self.model.curPoolId)
   end)
 end
 
@@ -623,8 +611,7 @@ function SummonPanel:BindCircularListView(binder)
           table.insert(redList, RedPointDataUtils.CheckSummonRed(tid))
         end
       end
-      do return RedPointDataUtils.PickHighWeightRedData end
-      return RedPointDataUtils.PickHighWeightRedData, redList, ipairs(showData.poolTidList)
+      return RedPointDataUtils.PickHighWeightRedData(redList)
     end
     
     itemBinder:BindComponent(SummonListItem(obj, showData, clickFunc, redFunc, self.model))
@@ -772,8 +759,7 @@ function SummonPanel:BindVisable(binder)
     return self:_IsNormalAwakerPool() or self:_IsNormalWeaponPool()
   end)
   binder:BindToVisible(self.ui.Btn_Trial, function()
-    do return self.IsAwakerPool end
-    return self.IsAwakerPool, self
+    return self:IsAwakerPool()
   end)
   binder:BindToVisible(self.ui.Image_Hint, function()
     local showSelectAwaker = self:_IsNormalAwakerPool() and RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.DrawCardChooseCareer)
@@ -781,8 +767,7 @@ function SummonPanel:BindVisable(binder)
     return showSelectAwaker or showSelectWeapon
   end)
   binder:BindToVisible(self.ui.Group_Discount, function()
-    do return self.model.IsTenSummonDiscount end
-    return self.model.IsTenSummonDiscount, self.model
+    return self.model:IsTenSummonDiscount()
   end)
 end
 
@@ -797,8 +782,7 @@ function SummonPanel:BindButton(binder)
     binder:SetTextColorType(self.ui.Text_Awaker_Once, CommonDefine.ColorType.Light)
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Summon_DrawOnce_Btn"
+    return LT.Text("Summon_DrawOnce_Btn")
   end, function()
     return false
   end)
@@ -835,11 +819,9 @@ function SummonPanel:BindButton(binder)
     end
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Summon_DrawTenTimes_Btn"
+    return LT.Text("Summon_DrawTenTimes_Btn")
   end, function()
-    do return RedPointDataUtils.IsShowPoolCurrencyEnough end
-    return RedPointDataUtils.IsShowPoolCurrencyEnough, self.model.curPoolId
+    return RedPointDataUtils.IsShowPoolCurrencyEnough(self.model.curPoolId)
   end)
   binder:BindZ1Button(self.ui.Btn_Awaker_Daily, function()
     self:OnClickDailySummon()
@@ -850,19 +832,16 @@ function SummonPanel:BindButton(binder)
     end
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Summon_DrawOnce_Btn"
+    return LT.Text("Summon_DrawOnce_Btn")
   end)
   binder:BindZ1Button(self.ui.Btn_Choose, function()
     UIManager.Instance:Reopen(Urls.SummonUpAwakerWeaponPanel, self.model.curPoolId)
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "SummonSelectAwakeBtnTips"
+    return LT.Text("SummonSelectAwakeBtnTips")
   end, function()
-    do return RedPointDataUtils.IsShowPoolCurrencyEnough end
-    return RedPointDataUtils.IsShowPoolCurrencyEnough, self.model.curPoolId
+    return RedPointDataUtils.IsShowPoolCurrencyEnough(self.model.curPoolId)
   end)
   binder:BindZ1Button(self.ui.Btn_Realms, function()
     if self:_IsNormalAwakerPool() then
@@ -1057,12 +1036,10 @@ function SummonPanel:_GetPoolDescText(poolCfg)
     desc1 = LT.Textf(desc1, shoolColor)
   end
   if SummonDataUtils.IsCategorySelectPool(poolCfg.ID) then
-    do return SummonPanel_CategorySelect.GetCategorySelectDesc, self, poolCfg.ID end
-    return SummonPanel_CategorySelect.GetCategorySelectDesc, self, poolCfg.ID, desc1, shoolColor
+    return SummonPanel_CategorySelect.GetCategorySelectDesc(self, poolCfg.ID, desc1)
   end
   if SummonDataUtils.IsWishPool(poolCfg.ID) then
-    do return SummonPanel_WishAwaker.GetWishAwakerDesc, self, poolCfg.ID end
-    return SummonPanel_WishAwaker.GetWishAwakerDesc, self, poolCfg.ID, desc1, shoolColor
+    return SummonPanel_WishAwaker.GetWishAwakerDesc(self, poolCfg.ID, desc1)
   end
   return desc1
 end
@@ -1086,8 +1063,7 @@ function SummonPanel:_BindFirstResummon(binder, poolCfg)
     itemBinder:SetText(self.ui.Text_Awaker_TenFirstLine, "-")
     itemBinder:SetText(self.ui.Text_Awaker_TenFirst, ItemNumUtils.GetStr(CommonDefine.MultiSummonTimes))
   end, function()
-    do return SummonDataUtils.IsFirstResummon end
-    return SummonDataUtils.IsFirstResummon, poolCfg.ID
+    return SummonDataUtils.IsFirstResummon(poolCfg.ID)
   end)
 end
 
@@ -1143,11 +1119,9 @@ function SummonPanel:_GetTextBgTypeStr(poolCfg)
       local weaponTid = AwakerCfgUtils.GetFirstRecommendWeapon(awakerTid)
       local weaponName = ItemDataUtils.GetItemName(weaponTid) or ""
       local showColor = SummonUiUtils.GetSummonColorBySchool(awakerSchool)
-      do return LT.Textf, probabilityUpDesc, showColor, LT.Text(awakerName), LT.Text(weaponName) end
-      return LT.Textf, probabilityUpDesc, showColor, LT.Text(awakerName), LT.Text(weaponName)
+      return LT.Textf(probabilityUpDesc, showColor, LT.Text(awakerName), LT.Text(weaponName))
     end
-    do return LT.Text end
-    return LT.Text, "GoldenWeekSummonDesc1", AwakerCfgUtils.GetFirstRecommendWeapon(awakerTid), "", SummonUiUtils.GetSummonColorBySchool(awakerSchool), LT.Textf, probabilityUpDesc, showColor, LT.Text(awakerName), LT.Text(weaponName)
+    return LT.Text("GoldenWeekSummonDesc1")
   end
   if probabilityUpDesc then
     showText = LT.Text(probabilityUpDesc)
@@ -1252,50 +1226,42 @@ function SummonPanel:PlayWorkingAnim()
 end
 
 function SummonPanel:_IsChooseUpAwakerPool()
-  do return SummonDataUtils.CheckPoolType, self.model.curPoolId end
-  return SummonDataUtils.CheckPoolType, self.model.curPoolId, CommonDefine.SummonPoolType.ChooseUp
+  return SummonDataUtils.CheckPoolType(self.model.curPoolId, CommonDefine.SummonPoolType.ChooseUp)
 end
 
 function SummonPanel:_IsNormalAwakerPool(poolTid)
   poolTid = poolTid or self.model.curPoolId
-  do return table.contains, (SummonDataUtils.GetSelectCareerList()) end
-  return table.contains, SummonDataUtils.GetSelectCareerList(), poolTid
+  return table.contains(SummonDataUtils.GetSelectCareerList(), poolTid)
 end
 
 function SummonPanel:_IsNormalWeaponPool(poolTid)
   poolTid = poolTid or self.model.curPoolId
-  do return SummonDataUtils.CheckPoolType, poolTid end
-  return SummonDataUtils.CheckPoolType, poolTid, CommonDefine.SummonPoolType.NormalWeapon
+  return SummonDataUtils.CheckPoolType(poolTid, CommonDefine.SummonPoolType.NormalWeapon)
 end
 
 function SummonPanel:_GetShowAwakerTid()
   if self.model.poolCfg.Type == CommonDefine.SummonPoolType.AwakerWeapon then
-    do return SummonCfgUtils.GetShowAwakerTidByCorrectedAwardSSR end
-    return SummonCfgUtils.GetShowAwakerTidByCorrectedAwardSSR, self.model.curPoolId, nil
+    return SummonCfgUtils.GetShowAwakerTidByCorrectedAwardSSR(self.model.curPoolId)
   elseif self.model.poolCfg.Type == CommonDefine.SummonPoolType.TargetedAwakerWeapon then
     local showInfo = self:_GetPoolShowAwakerWeaponInfo()
     return showInfo and showInfo.awakerTid
   end
-  do return SummonDataUtils.GetChooseUpSSRAwakerTid, self.model.poolCfg.Type end
-  return SummonDataUtils.GetChooseUpSSRAwakerTid, self.model.poolCfg.Type, self.model.curPoolId
+  return SummonDataUtils.GetChooseUpSSRAwakerTid(self.model.poolCfg.Type, self.model.curPoolId)
 end
 
 function SummonPanel:_GetShowWeaponTid(awakerTid)
   if self.model.poolCfg.Type == CommonDefine.SummonPoolType.AwakerWeapon then
-    do return SummonCfgUtils.GetShowWeaponTidByCorrectedAwardSSR end
-    return SummonCfgUtils.GetShowWeaponTidByCorrectedAwardSSR, self.model.curPoolId
+    return SummonCfgUtils.GetShowWeaponTidByCorrectedAwardSSR(self.model.curPoolId)
   elseif self.model.poolCfg.Type == CommonDefine.SummonPoolType.TargetedAwakerWeapon then
     local showInfo = self:_GetPoolShowAwakerWeaponInfo()
     return showInfo and showInfo.weaponTid
   end
-  do return AwakerCfgUtils.GetFirstRecommendWeapon end
-  return AwakerCfgUtils.GetFirstRecommendWeapon, awakerTid
+  return AwakerCfgUtils.GetFirstRecommendWeapon(awakerTid)
 end
 
 function SummonPanel:_GetPoolShowAwakerWeaponInfo()
   if self.model.poolCfg.Type == CommonDefine.SummonPoolType.TargetedAwakerWeapon then
-    do return SummonCfgUtils.GetTargetedAwakerWeaponSummonShowInfo end
-    return SummonCfgUtils.GetTargetedAwakerWeaponSummonShowInfo, self.model.curPoolId
+    return SummonCfgUtils.GetTargetedAwakerWeaponSummonShowInfo(self.model.curPoolId)
   end
   return nil
 end
@@ -1330,16 +1296,11 @@ function SummonPanel:IsAwakerPool(poolTid)
   poolTid = poolTid or self.model.curPoolId
   local poolCfg = SummonDataUtils.GetSummonConfig(poolTid)
   local type = poolCfg and poolCfg.Type
-  do return table.contains, {
+  return table.contains({
     CommonDefine.SummonPoolType.LimitAwaker,
     CommonDefine.SummonPoolType.NormalAwaker,
     CommonDefine.SummonPoolType.TargetedAwakerWeapon
-  } end
-  return table.contains, {
-    CommonDefine.SummonPoolType.LimitAwaker,
-    CommonDefine.SummonPoolType.NormalAwaker,
-    CommonDefine.SummonPoolType.TargetedAwakerWeapon
-  }, type, CommonDefine.SummonPoolType.NormalAwaker, CommonDefine.SummonPoolType.TargetedAwakerWeapon
+  }, type)
 end
 
 function SummonPanel:GetChooseUpTrialAwakerTid()
@@ -1347,8 +1308,7 @@ function SummonPanel:GetChooseUpTrialAwakerTid()
   local type = poolCfg and poolCfg.Type
   if type == CommonDefine.SummonPoolType.LimitAwaker then
     local itemTid = poolCfg.DetailItem and poolCfg.DetailItem[1]
-    do return ItemDataUtils.GetAwakerTidByItemTid end
-    return ItemDataUtils.GetAwakerTidByItemTid, itemTid
+    return ItemDataUtils.GetAwakerTidByItemTid(itemTid)
   end
   if type == CommonDefine.SummonPoolType.TargetedAwakerWeapon then
     local summonShowInfo = SummonCfgUtils.GetTargetedAwakerWeaponSummonShowInfo(self.model.curPoolId)

@@ -380,9 +380,6 @@ local Text_ItemGets = readonly({
   ItemGets_146380_Desc = {
     Text = "บทที่ดาวปกติ 6-6"
   },
-  ItemGets_146982_Desc = {
-    Text = "ผ่านด่านการล่องเรือในจิตสำนึก·ข้อความระหว่างกาล"
-  },
   ItemGets_147550_Desc = {
     Text = "ผ่านด่านการล่องเรือในจิตสำนึก·ข้อความระหว่างกาล"
   },
@@ -391,6 +388,69 @@ local Text_ItemGets = readonly({
   },
   ItemGets_147803_Desc = {
     Text = "แยกสลาย「ชิ้นส่วนการย้อนกลับของวิญญาณ」"
+  },
+  ItemGets_148891_Desc = {
+    Text = "ผ่านด่านท่องจิตสำนึก-นิทานห้าทิวา"
+  },
+  ItemGets_151451_Desc = {
+    Text = "บทที่ดาวปกติ 7–2"
+  },
+  ItemGets_151452_Desc = {
+    Text = "บทที่ดาวปกติ 7–6"
+  },
+  ItemGets_151453_Desc = {
+    Text = "บทที่ดาวปกติ 7–12"
+  },
+  ItemGets_151454_Desc = {
+    Text = "บทที่ดาวปกติ 7–13"
+  },
+  ItemGets_151455_Desc = {
+    Text = "บทที่ดาวปกติ 7–7"
+  },
+  ItemGets_151456_Desc = {
+    Text = "บทที่ดาวปกติ 7–9"
+  },
+  ItemGets_151457_Desc = {
+    Text = "บทที่ดาวปกติ 7–17"
+  },
+  ItemGets_151458_Desc = {
+    Text = "การผ่านด่านหลักครั้งแรก–บทที่ดาว บทที่ 7"
+  },
+  ItemGets_151459_Desc = {
+    Text = "บทที่ดาวปกติ 7–5"
+  },
+  ItemGets_151460_Desc = {
+    Text = "บทที่ดาวปกติ 7–14"
+  },
+  ItemGets_151461_Desc = {
+    Text = "บทที่ดาวปกติ 7–16"
+  },
+  ItemGets_151462_Desc = {
+    Text = "บทที่ดาวปกติ 7–10"
+  },
+  ItemGets_151463_Desc = {
+    Text = "บทที่ดาวปกติ 7–8"
+  },
+  ItemGets_151464_Desc = {
+    Text = "บทที่ดาวปกติ 7–3"
+  },
+  ItemGets_151465_Desc = {
+    Text = "บทที่ดาวปกติ 7–15"
+  },
+  ItemGets_151466_Desc = {
+    Text = "บทที่ดาวปกติ 7–4"
+  },
+  ItemGets_151467_Desc = {
+    Text = "บทที่ดาวปกติ 7–11"
+  },
+  ItemGets_151468_Desc = {
+    Text = "บทที่ดาวปกติ 7–1"
+  },
+  ItemGets_151853_Desc = {
+    Text = "ผ่านด่านดำดิ่งสู่จิตสำนึก–บันทึกของเจ้าหญิง"
+  },
+  ItemGets_154062_Desc = {
+    Text = "ผูกบัญชี Discord"
   },
   ItemGets_17853_Desc = {
     Text = "เสาะหาคูปองกุหลาบทองคำ"

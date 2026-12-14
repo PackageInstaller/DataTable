@@ -36,11 +36,9 @@ function AwakerInfoComp:OnBind(binder)
     local maxStar = self.model:GetAwakerBreakthroughMaxStar(awakerTid)
     local currStars = self.model:GetAwakerCurrBreakthroughStar(awakerTid)
     if self.model:HasOwnedAwaker(awakerTid) and self.model.page == AwakerPage.Detail and self.model:GetAwakerReachLevelLimit(awakerTid) and maxStar <= currStars then
-      do return LT.Text end
-      return LT.Text, "AwakerUpgradeMaxBtnText", awakerTid
+      return LT.Text("AwakerUpgradeMaxBtnText")
     end
-    do return LT.Text end
-    return LT.Text, "AwakerUpgradeBtnText", awakerTid
+    return LT.Text("AwakerUpgradeBtnText")
   end, function()
     return false
   end, nil, nil)
@@ -68,8 +66,7 @@ function AwakerInfoComp:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Formation_SelectRole_Details_Btn"
+    return LT.Text("Formation_SelectRole_Details_Btn")
   end, function()
     local awakerTid = self.model.selectAwakerId
     local ret = false
@@ -98,8 +95,7 @@ function AwakerInfoComp:OnBind(binder)
     if self.model.selectAwakerId <= 0 then
       return false
     end
-    do return self.model.HasOwnedAwaker, self.model end
-    return self.model.HasOwnedAwaker, self.model, self.model.selectAwakerId
+    return self.model:HasOwnedAwaker(self.model.selectAwakerId)
   end)
   binder:BindToVisible(self.ui.Btn_Collect, function()
     if self.model.selectAwakerId <= 0 then
@@ -108,8 +104,7 @@ function AwakerInfoComp:OnBind(binder)
     if self.model:IsMockOrOtherPlayer() then
       return false
     end
-    do return self.model.HasOwnedAwaker, self.model end
-    return self.model.HasOwnedAwaker, self.model, self.model.selectAwakerId
+    return self.model:HasOwnedAwaker(self.model.selectAwakerId)
   end)
   binder:BindToVisible(self.ui.uiNode, function()
     local panelState = self.model.panelState
@@ -144,8 +139,7 @@ function AwakerInfoComp:OnBind(binder)
     end
     if config.Quality then
       local key = string.format("Quality%s", config.Quality)
-      do return LT.Text end
-      return LT.Text, key
+      return LT.Text(key)
     end
   end)
   binder:BindToImage(self.ui.Image_Quality_Icon, function()
@@ -162,8 +156,7 @@ function AwakerInfoComp:OnBind(binder)
     local currLevel = self.model:GetAwakerLevel(tid)
     local currLevelLimit = self.model:GetAwakerCurrLevelLimit(tid)
     if self.model:HasOwnedAwaker(tid) then
-      do return string.format, "%s/%s", currLevel end
-      return string.format, "%s/%s", currLevel, currLevelLimit
+      return string.format("%s/%s", currLevel, currLevelLimit)
     else
       return currLevel
     end
@@ -174,13 +167,11 @@ function AwakerInfoComp:OnBind(binder)
     if not config then
       return ""
     end
-    do return self.model.GetSchoolName, self.model end
-    return self.model.GetSchoolName, self.model, config.School
+    return self.model:GetSchoolName(config.School)
   end)
   binder:BindToText(self.ui.Text_Name_type, function()
     local tid = self.model.selectAwakerId
-    do return self.model.GetAwakerType, self.model end
-    return self.model.GetAwakerType, self.model, tid
+    return self.model:GetAwakerType(tid)
   end)
   binder:BindToRaw(function(childBinder)
     self.isPreview.value = false
@@ -228,8 +219,7 @@ function AwakerInfoComp:OnBind(binder)
   end)
   binder:BindToImageFillAmount(self.ui.Image_Love_Progress, function()
     local tid = self.model.selectAwakerId
-    do return self.model.GetAwakerLikeExpRate, self.model end
-    return self.model.GetAwakerLikeExpRate, self.model, tid
+    return self.model:GetAwakerLikeExpRate(tid)
   end)
   binder:BindButtonClick(self.ui.Btn_Homology, function()
     UIManager.Instance:Reopen(Urls.AwakerAffectionPanel, self.model.selectAwakerId)
@@ -243,8 +233,7 @@ function AwakerInfoComp:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Love_Count, function()
     local tid = self.model.selectAwakerId
-    do return self.model.GetAwakerLikeLevel, self.model end
-    return self.model.GetAwakerLikeLevel, self.model, tid
+    return self.model:GetAwakerLikeLevel(tid)
   end)
   binder:BindButtonClick(self.ui.Btn_BreakthroughPreview, function()
     UIManager.Instance:Reopen(Urls.AwakerBreakthroughPreviewPanel, self.model)
@@ -255,12 +244,10 @@ function AwakerInfoComp:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.Normal
   end, function()
-    do return LT.Text end
-    return LT.Text, "BreakThrough_Detail_Btn_Str"
+    return LT.Text("BreakThrough_Detail_Btn_Str")
   end, function()
     local awakerTid = self.model.selectAwakerId
-    do return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.AwakerBreakthrough end
-    return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.AwakerBreakthrough, {awakerTid}, awakerTid
+    return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.AwakerBreakthrough, {awakerTid})
   end)
   binder:BindButtonClick(self.ui.Btn_Click, function()
     local canOpen = self.model.page == AwakerPage.List or self.model.page == AwakerPage.Detail
@@ -286,8 +273,7 @@ function AwakerInfoComp:OnBind(binder)
     if self.model:IsMockOrOtherPlayer() then
       return false
     end
-    do return AwakerSkinUtils.IsAwakerHasNewSkin end
-    return AwakerSkinUtils.IsAwakerHasNewSkin, self.model.selectAwakerId
+    return AwakerSkinUtils.IsAwakerHasNewSkin(self.model.selectAwakerId)
   end))
   binder:BindToVisible(self.ui.Btn_MaxLv, function()
     return not self.attrModel:IsLevelMax()
@@ -304,8 +290,7 @@ function AwakerInfoComp:OnBind(binder)
     end
   end)
   binder:BindToText(self.ui.Text_MaxLv, function()
-    do return LT.Textf, "AwakerMaxLevelBtnPreview", self.attrModel:GetPreviewLevel() end
-    return LT.Textf, "AwakerMaxLevelBtnPreview", self.attrModel:GetPreviewLevel()
+    return LT.Textf("AwakerMaxLevelBtnPreview", self.attrModel:GetPreviewLevel())
   end)
   binder:BindZ1Button(self.ui.Btn_Collect, function()
     local isCollect = AwakerDataUtils.GetAwakerCollectStateByTid(self.model.selectAwakerId)
@@ -320,8 +305,7 @@ function AwakerInfoComp:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Love_Count, function()
     local tid = self.model.selectAwakerId
-    do return self.model.GetAwakerLikeLevel, self.model end
-    return self.model.GetAwakerLikeLevel, self.model, tid
+    return self.model:GetAwakerLikeLevel(tid)
   end)
   self:_BindAwakerDataNow(binder)
   self:_BindPotencyShow(binder)
@@ -361,8 +345,7 @@ function AwakerInfoComp:_BindAwakerDataNow(binder)
   end)
   binder:BindToText(self.ui.Txt_Talent, function()
     local awakerData = AwakerDataUtils.GetAwakerData(tid)
-    do return TalentDataUtils.GetDisplayTalentLvDesc end
-    return TalentDataUtils.GetDisplayTalentLvDesc, awakerData and awakerData.talents
+    return TalentDataUtils.GetDisplayTalentLvDesc(awakerData and awakerData.talents)
   end)
 end
 
@@ -403,8 +386,7 @@ function AwakerInfoComp:_BindBtnConfirmRed(binder)
 end
 
 function AwakerInfoComp:_BindBreakPreviewRed()
-  do return AwakerRedUtils.GetAllBreakthroughPreviewRed end
-  return AwakerRedUtils.GetAllBreakthroughPreviewRed, self.model.selectAwakerId
+  return AwakerRedUtils.GetAllBreakthroughPreviewRed(self.model.selectAwakerId)
 end
 
 function AwakerInfoComp:OnUnbind()

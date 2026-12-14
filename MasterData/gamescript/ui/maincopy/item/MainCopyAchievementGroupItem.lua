@@ -14,8 +14,7 @@ function MainCopyAchievementGroupItem:OnBind(binder)
     if not CopyDataUtils.CheckStageIsInOpenTime(self.stageData.stageID) then
       stageName = StrUtils.GetConfuseText(self.ui.Text_Overview, stageName)
     end
-    do return string.format, "%s %s", stageNumber end
-    return string.format, "%s %s", stageNumber, stageName
+    return string.format("%s %s", stageNumber, stageName)
   end)
   self:_BindAchievementGroup(binder)
 end

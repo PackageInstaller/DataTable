@@ -91,6 +91,21 @@ function UnityVideoPlayer:OpenMedia(videoUrl)
   self.isPreparing = true
   videoUrl = videoUrl:replace("\\", "/")
   self.mediaPath = StrUtils.GetVideoUrl(videoUrl)
+  if IsNil(self.videoPlayer) then
+    Logger.Error("[UnityVideoPlayer] OpenMedia abort: videoPlayer destroyed, path=" .. tostring(self.mediaPath))
+    self.isPreparing = false
+    local errorCallabck = self.errorCallabck
+    if errorCallabck then
+      errorCallabck()
+    end
+    if self.preparedErrorEQFinished then
+      local finishedCallback = self.finishedCallback
+      if finishedCallback then
+        finishedCallback(true)
+      end
+    end
+    return
+  end
   self.videoPlayer.url = self.mediaPath
   self.playerNode:SetActive(true)
   self.videoPlayer:Prepare()
@@ -207,8 +222,7 @@ function UnityVideoPlayer:GetYpCbCrTransform()
 end
 
 function UnityVideoPlayer:GetYpCbCrTexture()
-  do return self.GetTexture end
-  return self.GetTexture, self
+  return self:GetTexture()
 end
 
 function UnityVideoPlayer:Stop()

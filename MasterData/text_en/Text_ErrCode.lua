@@ -71,6 +71,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_BATTLE_CREATE_FAILED_Desc = {
     Text = "Battle Creation Failed"
   },
+  ErrCode_ERR_BATTLE_FINISH_Desc = {
+    Text = "The battle has ended."
+  },
   ErrCode_ERR_BP_BUYLEVEL_NOT_ENOUGH_Desc = {
     Text = "Insufficient currency to purchase Pass level"
   },
@@ -90,7 +93,7 @@ local Text_ErrCode = readonly({
     Text = "Reward does not exist"
   },
   ErrCode_ERR_BP_REWARD_RECEIVED_Desc = {
-    Text = "Reward Claimed"
+    Text = "Rewards Claimed"
   },
   ErrCode_ERR_BUY_TICKET_NO_MONEY_Desc = {
     Text = "Insufficient Silver Prime"
@@ -141,7 +144,7 @@ local Text_ErrCode = readonly({
     Text = "No storyline quests found for instance challenges"
   },
   ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc = {
-    Text = "Phantasmal Dive updating. Please try again later."
+    Text = "Updating Phantasmal Dive data. Please try again later."
   },
   ErrCode_ERR_CHALLENGE_TASK_FINISH_Desc = {
     Text = "Challenge completed. Rewards cannot be claimed again."
@@ -395,6 +398,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_IN_COPIES_Desc = {
     Text = "Instance state error, please log in again"
   },
+  ErrCode_ERR_IN_PVP_WATCH_Desc = {
+    Text = "You are already spectating."
+  },
   ErrCode_ERR_ITEM_BAG_FULL_Desc = {
     Text = "Inventory full"
   },
@@ -504,6 +510,12 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_NOT_HAVE_ITEM_Desc = {
     Text = "Item not owned"
   },
+  ErrCode_ERR_NOT_IN_PVP_Desc = {
+    Text = "The other player has left PvP."
+  },
+  ErrCode_ERR_NOT_IN_PVP_WATCH_Desc = {
+    Text = "You are no longer spectating."
+  },
   ErrCode_ERR_NOT_MOVE_Desc = {
     Text = "Cannot move"
   },
@@ -547,7 +559,7 @@ local Text_ErrCode = readonly({
     Text = "Insufficient purchase attempts for storyline challenges"
   },
   ErrCode_ERR_PRIZE_GAIN_Desc = {
-    Text = "Reward Claimed"
+    Text = "Rewards Claimed"
   },
   ErrCode_ERR_PRIZE_NOT_FIND_Desc = {
     Text = "No such reward"
@@ -778,7 +790,7 @@ local Text_ErrCode = readonly({
     Text = "Awakener production effects unlocked; no need to unlock again."
   },
   ErrCode_ERR_TASKMODULE_PRIZE_NOT_GAIN_Desc = {
-    Text = "Reward Claimed"
+    Text = "Rewards Claimed"
   },
   ErrCode_ERR_TASK_APPOINT_TASK_FINISH_Desc = {
     Text = "The delegated mission is complete and cannot be recalled"
@@ -848,6 +860,15 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_VERSION_TOO_OLD_Desc = {
     Text = "Version mismatch, please update. If updated, please wait for campus maintenance to finish."
+  },
+  ErrCode_ERR_WATCH_FULL_Desc = {
+    Text = "The other player's spectator slots are full."
+  },
+  ErrCode_ERR_WATCH_HIDE_Desc = {
+    Text = "The other player has disabled spectating."
+  },
+  ErrCode_ERR_WATCH_KICKED_Desc = {
+    Text = "You have been removed from spectating this match and cannot rejoin."
   },
   ErrCode_FAILED_Desc = {Text = "Failure"},
   ErrCode_IS_CREATE_ROLE_Desc = {

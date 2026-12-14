@@ -22,8 +22,7 @@ function AwakerWeaponBreakthroughSuccessPanel:OnBind(binder)
       starGO:SetActive(idx + 1 <= preview.nextBreakthroughStar)
     end
   end, function()
-    do return self.model.GetEnhanceLevelBreakthroughPreview end
-    return self.model.GetEnhanceLevelBreakthroughPreview, self.model
+    return self.model:GetEnhanceLevelBreakthroughPreview()
   end)
   binder:BindComponent(WeaponAttrComp(self.ui.UI_Awaker_Item_Weapon_Attribute, self.model, false))
   binder:BindButtonClick(self.ui.Btn_Mask, function()

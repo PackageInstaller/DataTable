@@ -24,8 +24,7 @@ function AwakerBackTrackComp:OnBind(binder)
     return iconPath
   end)
   binder:BindToText(self.ui.Text_Level, function()
-    do return LT.Textf, "Team_AwakerLevel", self.model:GetAwakerLevel(self.model.selectAwakerId) end
-    return LT.Textf, "Team_AwakerLevel", self.model:GetAwakerLevel(self.model.selectAwakerId)
+    return LT.Textf("Team_AwakerLevel", self.model:GetAwakerLevel(self.model.selectAwakerId))
   end)
   binder:BindToRaw(function(childBinder, data)
     if not data then
@@ -49,17 +48,14 @@ function AwakerBackTrackComp:OnBind(binder)
     local awakerId = self.model.selectAwakerId
     local openType = BackTrackDataUtils.GetAwakerOpenType(awakerId)
     if BackTrackDataUtils.IsUniqueAwaker(awakerId) and openType == cd.BackTrackOpenType.ItemOpen then
-      do return LT.Text end
-      return LT.Text, "BacktrackTips1"
+      return LT.Text("BacktrackTips1")
     end
     if openType == cd.BackTrackOpenType.FreeOpen then
       if BackTrackDataUtils.IsLimitAwaker(awakerId) or BackTrackDataUtils.IsNormalAwaker(awakerId) then
-        do return LT.Text end
-        return LT.Text, "BacktrackTips2"
+        return LT.Text("BacktrackTips2")
       end
       if BackTrackDataUtils.IsSystemAwaker(awakerId) then
-        do return LT.Text end
-        return LT.Text, "BacktrackTips3"
+        return LT.Text("BacktrackTips3")
       end
     end
     return origText
@@ -118,11 +114,7 @@ function AwakerBackTrackComp:OnBind(binder)
     if not BackTrackDataUtils.IsEnableTrainBack(self.model.selectAwakerId) then
       return CommonDefine.BtnType.Unclickable
     end
-    if self:LevelBackTrackConditionMatch() then
-      return CommonDefine.BtnType.High
-    else
-      return CommonDefine.BtnType.Unclickable
-    end
+    return CommonDefine.BtnType.High
   end)
   binder:BindZ1Button(self.ui.Btn_Qiling, function()
     if not BackTrackDataUtils.IsAwakerOpen(self.model.selectAwakerId) then
@@ -157,8 +149,7 @@ function AwakerBackTrackComp:OnBind(binder)
     return self:GetPotencyCount() > 0 and CommonDefine.Z1ButtonState.High or CommonDefine.Z1ButtonState.Unclickable
   end, function()
     local tipsCfg = DT.TipsType[20118]
-    do return LT.Text end
-    return LT.Text, tipsCfg.Title
+    return LT.Text(tipsCfg.Title)
   end)
   binder:BindZ1Button(self.ui.Btn_Blackpool, function()
     local isEnable, tips = BackTrackDataUtils.IsEnableHeichiBack(self.model.selectAwakerId)
@@ -203,11 +194,14 @@ function AwakerBackTrackComp:OnBind(binder)
     local ban = self:IsBanBlack(self.model.selectAwakerId)
     return ban and CommonDefine.Z1ButtonState.Unclickable or CommonDefine.Z1ButtonState.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "BlackPoolBackTrack"
+    return LT.Text("BlackPoolBackTrack")
   end)
   binder:BindZ1Button(self.ui.Btn_Observe_3, function()
-    if not BackTrackDataUtils.IsEnableTrainBack(self.model.selectAwakerId) then
+    local isEnable, tips = BackTrackDataUtils.IsEnableTrainBack(self.model.selectAwakerId)
+    if not isEnable then
+      if tips then
+        Alert.ShowStr(tips)
+      end
       return
     end
     self:LevelBackTrackConfirm(function()
@@ -251,8 +245,7 @@ function AwakerBackTrackComp:OnBind(binder)
         self.model:ExitMiniHeadState()
       end
     end, function()
-      do return BackTrackDataUtils.GetAwakerOpenType end
-      return BackTrackDataUtils.GetAwakerOpenType, awakerTid
+      return BackTrackDataUtils.GetAwakerOpenType(awakerTid)
     end)
   end, function()
     return self.model.selectAwakerId
@@ -270,25 +263,7 @@ function AwakerBackTrackComp:IsBanBlack(selectAwakerId)
 end
 
 function AwakerBackTrackComp:LevelBackTrackConditionMatch()
-  local lv = self.model:GetAwakerLevel(self.model.selectAwakerId)
-  local awaker = AwakerDataUtils.GetAwakerData(self.model.selectAwakerId)
-  local skillHasUp = false
-  for _, slotIndex in pairs(CommonDefine.AwakerSkillSlot) do
-    local level = AwakerDataUtils.GetSkillSlotLevel(self.model.selectAwakerId, slotIndex)
-    skillHasUp = level > 1 and true or false
-    if skillHasUp then
-      break
-    end
-  end
-  local talentHasUp = false
-  for talentTid, talentData in pairs(awaker.talents or {}) do
-    if AwakerTalentExtModel.Instance:CheckTalentDefaultActivation(talentTid) then
-    elseif talentData.lv and talentData.lv > 0 then
-      talentHasUp = true
-      break
-    end
-  end
-  return lv > 1 or skillHasUp or talentHasUp
+  return BackTrackDataUtils.LevelBackTrackConditionMatch(self.model.selectAwakerId)
 end
 
 function AwakerBackTrackComp:LevelBackTrackConfirm(callback)

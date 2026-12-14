@@ -2,8 +2,7 @@ local APUS = require("ejoysdk_lua.apm-sdk-lua.apus")
 local stats = APUS:new_custom_stats("my-custom-stats")
 
 local function get_mem_size()
-  do return math.random end
-  return math.random, 100
+  return math.random(100)
 end
 
 local mem_size = stats:new_gauge_with_func("mem_size", false, get_mem_size)

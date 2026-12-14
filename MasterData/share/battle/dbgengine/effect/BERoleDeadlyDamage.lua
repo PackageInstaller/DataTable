@@ -16,11 +16,9 @@ function BERoleDeadlyDamage:AddRunningSubEffect(subEffect)
   local ret = subEffect:TryDoEffect()
   assert(ret ~= bc.YIELD_FLAG, "死亡类触发器无法处理 yield 效果" .. subEffect.effectType)
   if ret then
-    do return subEffect.XpcallDoEffect end
-    return subEffect.XpcallDoEffect, subEffect, "死亡类触发器无法处理 yield 效果" .. subEffect.effectType, subEffect.effectType
+    return subEffect:XpcallDoEffect()
   else
-    do return subEffect.EffectEnd end
-    return subEffect.EffectEnd, subEffect, "死亡类触发器无法处理 yield 效果" .. subEffect.effectType, subEffect.effectType
+    return subEffect:EffectEnd()
   end
 end
 

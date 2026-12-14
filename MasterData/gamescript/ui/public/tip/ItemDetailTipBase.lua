@@ -39,8 +39,7 @@ function ItemDetailTipBase:OnBind(binder)
     return iconPath
   end)
   binder:BindToText(self.ui.Text_Weapon_Name, function()
-    do return LT.Text end
-    return LT.Text, self.configData.Name
+    return LT.Text(self.configData.Name)
   end)
   binder:BindToImage(self.ui.Image_Bg_Quality, function()
     return DT.ItemQuality[self.configData.Quality].ItemQualityColor

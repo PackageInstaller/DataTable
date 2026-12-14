@@ -17,8 +17,7 @@ function RedDotResonanceWork:Execute()
     ResonanceDataUtils.ReqResonanceData(resonanceGroupId)
     return false
   end
-  do return ResonanceDataUtils.IsResonanceUpgradeable, self.resonanceTid end
-  return ResonanceDataUtils.IsResonanceUpgradeable, self.resonanceTid, true
+  return ResonanceDataUtils.IsResonanceUpgradeable(self.resonanceTid, true)
 end
 
 return RedDotResonanceWork

@@ -3,11 +3,12 @@ local T_Conversion = CommonDefine.TrinketStrengthenTap.Conversion
 local TrinketStrengthenPanel, Super = System.NewClass("TrinketStrengthenPanel", UIBasePanel)
 TrinketStrengthenPanel.uiResCls = UI_Awaker_Item_Trinket_RefinementResource
 
-function TrinketStrengthenPanel:ctor(strengthenType, trinketUid, trinketModel)
+function TrinketStrengthenPanel:ctor(strengthenType, trinketUid, trinketModel, recAwakerTid)
   Super.ctor(self)
   self.strengthenType = strengthenType or CommonDefine.TrinketStrengthenTap.Upgrade
   self.trinketUid = trinketUid
   self.trinketModel = trinketModel
+  self.recAwakerTid = recAwakerTid
 end
 
 function TrinketStrengthenPanel:OnBind(binder)
@@ -58,17 +59,30 @@ function TrinketStrengthenPanel:CreateTrinketModels(binder)
     local awakerModel = binder:createModel(AwakerModel)
     self.trinketModel = binder:createModel(AwakerTrinketModel, awakerModel)
   end
-  self.strengthenModel = binder:createModel(TrinketStrengthenModel, self.strengthenType, self.trinketUid)
+  self.strengthenModel = binder:createModel(TrinketStrengthenModel, self.strengthenType, self.trinketUid, self.recAwakerTid)
+  if 0 == self.strengthenModel:GetRecAwakerTid() then
+    self.strengthenModel:SetRecAwakerTid(self.strengthenModel:GetOwner() or 0)
+  end
 end
 
 function TrinketStrengthenPanel:BindAwakerInfo(binder)
   binder:BindToVisible(self.ui.Image_Small_Avatar, function()
-    local ownAwaker = self.strengthenModel:GetOwner()
-    return ownAwaker and ownAwaker > 0
+    return (self.strengthenModel:GetRecAwakerTid() or 0) > 0
   end)
   binder:BindToImage(self.ui.Image_Avatar, function()
-    do return self.strengthenModel.GetOwnerSmallIcon end
-    return self.strengthenModel.GetOwnerSmallIcon, self.strengthenModel
+    return self.strengthenModel:GetRecAwakerSmallIcon()
+  end)
+  binder:BindToText(self.ui.Text_Rec_Attr, function()
+    local attrTid = AwakerTrinketDataUtils.GetRecommendAttrTidList(self.strengthenModel:GetRecAwakerTid())[1]
+    local name = attrTid and LT.Text(DT.ActorAttrType[attrTid].Text) or ""
+    return name
+  end)
+  binder:BindToImage(self.ui.Image_Rec_Attr, function()
+    local attrTid = AwakerTrinketDataUtils.GetRecommendAttrTidList(self.strengthenModel:GetRecAwakerTid())[1]
+    if not attrTid or 0 == attrTid then
+      return ""
+    end
+    return DT.ActorAttrType[attrTid].Icon
   end)
 end
 
@@ -130,8 +144,7 @@ function TrinketStrengthenPanel:BindCurrency(binder)
       end
     end
     childbinder:BindComponent(CommonCurrencyGroupItem(self.ui.Group_Coin, itemList, nil, nil, function()
-      do return self._IsConversionAutoTranscribing end
-      return self._IsConversionAutoTranscribing, self
+      return self:_IsConversionAutoTranscribing()
     end))
   end, function()
     return self.strengthenModel.strengthedType

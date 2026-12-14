@@ -15,11 +15,29 @@ local Text_Setup = readonly({
   Setup_134015_SetupTitle = {
     Text = "修改登录背景动画"
   },
-  Setup_148459_SetupDesc = {
-    Text = "同调率提升至20级时，该唤醒体在「调查」或「相位对弈」战斗中会展示特殊卡牌外观。"
+  Setup_150843_SetupTitle = {
+    Text = "默认鼠标指针"
   },
-  Setup_148459_SetupTitle = {
-    Text = "「曜闪」效果"
+  Setup_152418_SetupTitle = {
+    Text = "「融灾禁区」未挑战"
+  },
+  Setup_152419_SetupTitle = {
+    Text = "「学园礼赠」活动更新"
+  },
+  Setup_152420_SetupTitle = {
+    Text = "「相位对弈-预组模式」赛季任务未完成"
+  },
+  Setup_152421_SetupTitle = {
+    Text = "「幻梦深潜」赛季任务未完成"
+  },
+  Setup_152422_SetupTitle = {
+    Text = "「疾驰的欢愉专列」赛季任务未完成"
+  },
+  Setup_152423_SetupTitle = {
+    Text = "「相位对弈-轮选模式」赛季任务未完成"
+  },
+  Setup_152424_SetupTitle = {
+    Text = "兑换商店每月刷新"
   },
   Setup_18433_SetupTitle = {
     Text = "游戏文字"

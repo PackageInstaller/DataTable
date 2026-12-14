@@ -4,8 +4,7 @@ local M = Class:Inherit("chat_base_handler")
 local _TAG = EM.MODULE.CHAT .. "chat_base_handler"
 
 function M.createSubClass()
-  do return Class.Impl, Class end
-  return Class.Impl, Class, M
+  return Class:Impl(M)
 end
 
 function M:info_chat_state(_state, _body)

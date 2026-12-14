@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Voice = readonly({
   Voice_100335_AwakerVoiceContent = {
-    Text = "守密人，請問我什麼時候能去學院的墓地裡參觀嗎？那裡埋葬的偉大靈魂，一定能給我帶來異乎尋常的靈感！請放心，我保證不會再把那些屍體挖出來近距離觀摩了……"
+    Text = "守密人，請問我什麼時候能去學院的墓地裡參觀？那裡埋葬的偉大靈魂，一定能給我帶來異乎尋常的靈感！請放心，我保證不會再把那些屍體挖出來近距離觀摩了……"
   },
   Voice_100335_AwakerVoiceTitle = {
     Text = "閒話：關於模特"
@@ -926,7 +926,7 @@ local Text_Voice = readonly({
     Text = "獲得喚醒體「索蕾爾」後解鎖"
   },
   Voice_126958_AwakerVoiceContent = {
-    Text = "不是愛嗎、那被包圍時為何畏懼呢？不是厭棄嗎、當永不可回時為何潸然淚下呢？\n呀、現在您害怕妾身的影子了嗎、白玉蘭的香氣、已經變成您無法理解的甜膩腥膻了嗎？"
+    Text = "不是愛嗎，那被包圍時為何畏懼呢？不是厭棄嗎，當永不可回時為何潸然淚下呢？\n呀，現在您害怕妾身的影子了嗎，白玉蘭的香氣，已經變成您無法理解的甜膩腥膻了嗎？"
   },
   Voice_126958_AwakerVoiceTitle = {
     Text = "啟靈·構築"
@@ -1117,7 +1117,7 @@ local Text_Voice = readonly({
     Text = "閒話·喜歡的東西"
   },
   Voice_129651_AwakerVoiceContent = {
-    Text = "吃掉吃掉、全部吃掉"
+    Text = "吃掉吃掉，全部吃掉"
   },
   Voice_129651_AwakerVoiceTitle = {
     Text = "狂氣爆發·二"
@@ -1129,7 +1129,7 @@ local Text_Voice = readonly({
     Text = "防禦·二"
   },
   Voice_129653_AwakerVoiceContent = {
-    Text = "小煤球、我、吃飯、一起？一起！"
+    Text = "小煤球，我，吃飯，一起？一起！"
   },
   Voice_129653_AwakerVoiceTitle = {
     Text = "同調率·三"
@@ -1150,7 +1150,7 @@ local Text_Voice = readonly({
     Text = "受擊·四"
   },
   Voice_129657_AwakerVoiceContent = {
-    Text = "碰我、不要！碰我、壞掉！"
+    Text = "碰我，不要！碰我，壞掉！"
   },
   Voice_129657_AwakerVoiceTitle = {
     Text = "同調率·一"
@@ -1159,7 +1159,7 @@ local Text_Voice = readonly({
     Text = "同調率等級達到2解鎖"
   },
   Voice_129658_AwakerVoiceContent = {
-    Text = "貝殼、亮閃閃！亮閃閃、好看、給你！"
+    Text = "貝殼，亮閃閃！亮閃閃，好看，給你！"
   },
   Voice_129658_AwakerVoiceTitle = {
     Text = "同調率·二"
@@ -1168,7 +1168,7 @@ local Text_Voice = readonly({
     Text = "同調率等級達到4解鎖"
   },
   Voice_129659_AwakerVoiceContent = {
-    Text = "冷冰冰、可怕、莫絲、躲起來！"
+    Text = "冷冰冰，可怕，莫絲，躲起來！"
   },
   Voice_129659_AwakerVoiceTitle = {
     Text = "閒話：關於朵爾"
@@ -1180,7 +1180,7 @@ local Text_Voice = readonly({
     Text = "調查成功"
   },
   Voice_129661_AwakerVoiceContent = {
-    Text = "狩獵、可惡！壞掉！莫絲、打他們、壞掉！"
+    Text = "狩獵，可惡！壞掉！莫絲，打他們，壞掉！"
   },
   Voice_129661_AwakerVoiceTitle = {
     Text = "閒話·討厭的東西"
@@ -1195,13 +1195,13 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到2解鎖"
   },
   Voice_129663_AwakerVoiceContent = {
-    Text = "摸摸、好！莫絲、你、摸摸！"
+    Text = "摸摸，好！莫絲，你，摸摸！"
   },
   Voice_129663_AwakerVoiceTitle = {
     Text = "閒話·觸摸"
   },
   Voice_129664_AwakerVoiceContent = {
-    Text = "不、不要！小煤球、莫絲、保護！"
+    Text = "不，不要！小煤球，莫絲，保護！"
   },
   Voice_129664_AwakerVoiceTitle = {
     Text = "閒話·關於危機"
@@ -1213,7 +1213,7 @@ local Text_Voice = readonly({
     Text = "調查中止"
   },
   Voice_129666_AwakerVoiceContent = {
-    Text = "嘿嘿、莫絲、要玩！"
+    Text = "嘿嘿，莫絲，要玩！"
   },
   Voice_129666_AwakerVoiceTitle = {
     Text = "靈知覺醒"
@@ -1268,7 +1268,7 @@ local Text_Voice = readonly({
     Text = "獲得喚醒體「戈利亞」後解鎖"
   },
   Voice_129677_AwakerVoiceContent = {
-    Text = "找到好多、亮閃閃！"
+    Text = "找到好多，亮閃閃！"
   },
   Voice_129677_AwakerVoiceTitle = {
     Text = "啟靈·體悟"
@@ -1292,25 +1292,25 @@ local Text_Voice = readonly({
     Text = "莫絲！非常強！"
   },
   Voice_129682_AwakerVoiceContent = {
-    Text = "吃掉吃掉、全部吃掉"
+    Text = "吃掉吃掉，全部吃掉"
   },
   Voice_129682_AwakerVoiceTitle = {
     Text = "狂氣爆發"
   },
   Voice_129683_AwakerVoiceContent = {
-    Text = "鸚鵡螺、諾締拉、小煤球！閃亮晶晶！"
+    Text = "鸚鵡螺，諾締拉，小煤球！閃亮晶晶！"
   },
   Voice_129683_AwakerVoiceTitle = {
     Text = "閒話·喜歡的東西"
   },
   Voice_129684_AwakerVoiceContent = {
-    Text = "莫絲、裝彈！"
+    Text = "莫絲，裝彈！"
   },
   Voice_129684_AwakerVoiceTitle = {
     Text = "技能·二·裝填一"
   },
   Voice_129685_AwakerVoiceContent = {
-    Text = "莫絲、衝走！"
+    Text = "莫絲，衝走！"
   },
   Voice_129685_AwakerVoiceTitle = {
     Text = "技能·二·裝填二"
@@ -1325,13 +1325,13 @@ local Text_Voice = readonly({
     Text = "同調率等級達到8解鎖"
   },
   Voice_129687_AwakerVoiceContent = {
-    Text = "小煤球、朋友！莫絲、永遠！"
+    Text = "小煤球，朋友！莫絲，永遠！"
   },
   Voice_129687_AwakerVoiceTitle = {
     Text = "閒話·關於守密人"
   },
   Voice_129688_AwakerVoiceContent = {
-    Text = "快點、快點！"
+    Text = "快點，快點！"
   },
   Voice_129688_AwakerVoiceTitle = {
     Text = "啟靈·深思"
@@ -1340,7 +1340,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到3解鎖"
   },
   Voice_129689_AwakerVoiceContent = {
-    Text = "莫絲！小煤球！一起、一直接下去？永遠！"
+    Text = "莫絲！小煤球！一起，一直接下去？永遠！"
   },
   Voice_129689_AwakerVoiceTitle = {
     Text = "同調率·五"
@@ -1370,7 +1370,7 @@ local Text_Voice = readonly({
     Text = "獲得提升·三"
   },
   Voice_129693_AwakerVoiceContent = {
-    Text = "諾締拉、想見。欸、諾締拉、莫絲、莫絲！"
+    Text = "諾締拉，想見。欸，諾締拉，莫絲，莫絲！"
   },
   Voice_129693_AwakerVoiceTitle = {
     Text = "閒話：關於諾締拉"
@@ -2807,7 +2807,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到7解鎖"
   },
   Voice_149684_AwakerVoiceContent = {
-    Text = "感謝諸位信眾的供奉！善解人意的教母會在神殿內為你也雕築一尊純金塑像的。唉呀，為了這尊塑像能夠展現出您那冷峻優美的體態，可還得再好好搜羅一番呐~"
+    Text = "感謝諸位信眾的供奉！善解人意的教母會在神殿內為你也雕鑄一尊純金塑像的。唉呀，為了這尊塑像能夠展現出您那冷峻優美的體態，可還得再好好搜羅一番吶～"
   },
   Voice_149684_AwakerVoiceTitle = {
     Text = "啟靈·構築"
@@ -2957,6 +2957,521 @@ local Text_Voice = readonly({
   },
   Voice_150104_UnlockDesc = {
     Text = "獲得喚醒體「奧吉爾」後解鎖"
+  },
+  Voice_150442_AwakerVoiceContent = {
+    Text = "我來掩護。"
+  },
+  Voice_150442_AwakerVoiceTitle = {
+    Text = "防禦·二"
+  },
+  Voice_150443_AwakerVoiceContent = {
+    Text = "與纏繞在我身上的力量如此相似，甚至要更加邪惡，這便是您與之對抗的存在嗎？"
+  },
+  Voice_150443_AwakerVoiceTitle = {
+    Text = "閒話·關於危機"
+  },
+  Voice_150444_AwakerVoiceContent = {
+    Text = "我很清楚，已經造成過的破壞永遠不會復原，所謂的贖罪也不過是自我安慰，但即使如此……等等，請不要摸我的頭，主君。"
+  },
+  Voice_150444_AwakerVoiceTitle = {
+    Text = "同調率·四"
+  },
+  Voice_150444_UnlockDesc = {
+    Text = "同調率等級達到8解鎖"
+  },
+  Voice_150445_AwakerVoiceContent = {
+    Text = "無定形之物，即可化作萬物。"
+  },
+  Voice_150445_AwakerVoiceTitle = {
+    Text = "靈知覺醒"
+  },
+  Voice_150446_AwakerVoiceContent = {
+    Text = "理所當然的勝利。"
+  },
+  Voice_150446_AwakerVoiceTitle = {
+    Text = "調查成功"
+  },
+  Voice_150448_AwakerVoiceContent = {
+    Text = "這種程度而已。"
+  },
+  Voice_150448_AwakerVoiceTitle = {
+    Text = "受擊·一"
+  },
+  Voice_150449_AwakerVoiceContent = {
+    Text = "又沒能……守護住……"
+  },
+  Voice_150449_AwakerVoiceTitle = {
+    Text = "調查中止"
+  },
+  Voice_150450_AwakerVoiceContent = {
+    Text = "祂仍會在我耳邊低語，催促我將槍尖對準無辜之人……沒關係，依託於您的信任，我堅信自己能抵抗住。"
+  },
+  Voice_150450_AwakerVoiceTitle = {
+    Text = "啟靈·構築"
+  },
+  Voice_150450_UnlockDesc = {
+    Text = "啟靈等級達到11解鎖"
+  },
+  Voice_150451_AwakerVoiceContent = {
+    Text = "無形的力量在翻湧……比想像中更難駕馭。"
+  },
+  Voice_150451_AwakerVoiceTitle = {
+    Text = "啟靈·遠眺"
+  },
+  Voice_150451_UnlockDesc = {
+    Text = "啟靈等級達到1解鎖"
+  },
+  Voice_150452_AwakerVoiceContent = {
+    Text = "待在我身後。"
+  },
+  Voice_150452_AwakerVoiceTitle = {
+    Text = "調查開始"
+  },
+  Voice_150453_AwakerVoiceContent = {
+    Text = "我討厭弱小無能，意志不堅，殘害無辜的人……是的，這都是曾經的我，我無比厭惡犯下如此之多罪行的自己。"
+  },
+  Voice_150453_AwakerVoiceTitle = {
+    Text = "閒話·討厭的東西"
+  },
+  Voice_150454_AwakerVoiceTitle = {
+    Text = "技能·一·暗湧一"
+  },
+  Voice_150455_AwakerVoiceContent = {
+    Text = "別碰我！……不，抱歉，我只是擔心會傷到您。"
+  },
+  Voice_150455_AwakerVoiceTitle = {
+    Text = "閒話·觸摸"
+  },
+  Voice_150456_AwakerVoiceContent = {
+    Text = "我知道，唯有信念堅定之人才能掌控這可怖的力量，而我已在意識深處，與祂撕扯了許久。"
+  },
+  Voice_150456_AwakerVoiceTitle = {
+    Text = "啟靈·深思"
+  },
+  Voice_150456_UnlockDesc = {
+    Text = "啟靈等級達到3解鎖"
+  },
+  Voice_150457_AwakerVoiceContent = {
+    Text = "儘管能力微弱，卻一直懷抱著天真的希望，但他也是乾淨潔白的。我想，這才是成為「騎士」應有的模樣，而我已經沒有機會再成為那樣的人了。"
+  },
+  Voice_150457_AwakerVoiceTitle = {
+    Text = "閒話：關於奧吉爾"
+  },
+  Voice_150457_UnlockDesc = {
+    Text = "獲得喚醒體「奧吉爾」後解鎖"
+  },
+  Voice_150458_AwakerVoiceContent = {
+    Text = "歸於……無形！"
+  },
+  Voice_150459_AwakerVoiceTitle = {
+    Text = "打擊·一"
+  },
+  Voice_150460_AwakerVoiceContent = {
+    Text = "祂的躁動似乎減輕了不少，難道說……是因為您的存在嗎？"
+  },
+  Voice_150460_AwakerVoiceTitle = {
+    Text = "啟靈·體悟"
+  },
+  Voice_150460_UnlockDesc = {
+    Text = "啟靈等級達到7解鎖"
+  },
+  Voice_150461_AwakerVoiceContent = {
+    Text = "有什麼命令嗎？無事的話，我便自行去巡邏了。"
+  },
+  Voice_150461_AwakerVoiceTitle = {
+    Text = "同調率·一"
+  },
+  Voice_150461_UnlockDesc = {
+    Text = "同調率等級達到2解鎖"
+  },
+  Voice_150462_AwakerVoiceContent = {
+    Text = "黃昏時分的炊煙，下過雨的草地，人們幸福的笑臉……它們都指向和平，這就是我所喜愛的。我會為守護它獻上我的全部。"
+  },
+  Voice_150462_AwakerVoiceTitle = {
+    Text = "閒話·喜歡的東西"
+  },
+  Voice_150463_AwakerVoiceContent = {
+    Text = "我能感受到，體內的力量前所未有地強大，但我卻聽不到那折磨人的聲音了。一定是因為您在我的身邊，不斷地鼓勵我，才能使我的意志足以與之抗衡。\n……謝謝您，主君。"
+  },
+  Voice_150463_AwakerVoiceTitle = {
+    Text = "啟靈·綻放"
+  },
+  Voice_150463_UnlockDesc = {
+    Text = "啟靈等級達到15解鎖"
+  },
+  Voice_150464_AwakerVoiceContent = {
+    Text = "您在意我身上的黑泥？\n祂是我力量的根基，也是絕望的源頭。雖然聒噪，但祂形態自由，在戰鬥中倒是稱手，我習慣將其化作槍盾，因為曾有人細心教過我如何使用這兩種武器……什麼？您說您想摸摸看？不行，很危險的。"
+  },
+  Voice_150464_AwakerVoiceTitle = {
+    Text = "同調率·二"
+  },
+  Voice_150464_UnlockDesc = {
+    Text = "同調率等級達到4解鎖"
+  },
+  Voice_150465_AwakerVoiceContent = {
+    Text = "彌薩格……就像一個美麗且和平的國度，我曾經也擁有過這樣的家園，如今已經連記載都不剩下了。"
+  },
+  Voice_150465_AwakerVoiceTitle = {
+    Text = "閒話·關於彌薩格"
+  },
+  Voice_150466_AwakerVoiceContent = {
+    Text = "如果不麻煩的話，可以請您講述一些作為守密人的經歷嗎？不，我並非想要聽故事，只是希望從中學習。畢竟，在「守護」一事上，您是我無可爭辯的前輩。"
+  },
+  Voice_150466_AwakerVoiceTitle = {
+    Text = "同調率·三"
+  },
+  Voice_150466_UnlockDesc = {
+    Text = "同調率等級達到6解鎖"
+  },
+  Voice_150467_AwakerVoiceContent = {
+    Text = "我不曾奢望還能守護誰，更不敢妄想有朝一日得以償還罪責，而您給了我這樣的可能性。可以說，對於「奧吉爾」而言，您便是現在的我，存在的意義。"
+  },
+  Voice_150467_AwakerVoiceTitle = {
+    Text = "閒話·關於守密人"
+  },
+  Voice_150468_AwakerVoiceContent = {
+    Text = "給我安靜點！……抱歉，隨著力量的提升，那惡魔也愈加活躍了。"
+  },
+  Voice_150468_AwakerVoiceTitle = {
+    Text = "獲得提升·二"
+  },
+  Voice_150469_AwakerVoiceContent = {
+    Text = "淤泥啊，以壁壘之形，矗立於此！"
+  },
+  Voice_150469_AwakerVoiceTitle = {
+    Text = "超限狂氣爆發"
+  },
+  Voice_150470_AwakerVoiceContent = {Text = "沒事。"},
+  Voice_150470_AwakerVoiceTitle = {
+    Text = "受擊·二"
+  },
+  Voice_150471_AwakerVoiceContent = {
+    Text = "榮譽、正義、忠誠……一切足以稱之為美德之物，皆死於我自己手中。您所召喚而來的，並非心懷光明的騎士，不過是一介無能的罪人。即便如此，我仍會以此殘軀竭力護衛您。請下令吧——倘若您尚且信任我的話。"
+  },
+  Voice_150471_AwakerVoiceTitle = {Text = "喚醒"},
+  Voice_150472_AwakerVoiceTitle = {
+    Text = "防禦·一"
+  },
+  Voice_150473_AwakerVoiceContent = {
+    Text = "真的要擢升我嗎？……好吧，感謝您。"
+  },
+  Voice_150473_AwakerVoiceTitle = {
+    Text = "獲得提升·一"
+  },
+  Voice_150474_AwakerVoiceContent = {
+    Text = "吞噬……毀滅……嘖、休想干擾我！這一次，我不會再讓你得逞。"
+  },
+  Voice_150474_AwakerVoiceTitle = {
+    Text = "啟靈·凝視"
+  },
+  Voice_150474_UnlockDesc = {
+    Text = "啟靈等級達到2解鎖"
+  },
+  Voice_150475_AwakerVoiceContent = {
+    Text = "實不相瞞，主君，看著您竭盡全力地對抗災禍，守護世界，我心中竟有一絲羨慕。若我也能成為您的助力就好了……是嗎，您准許了啊。\n既然如此……在您的旅途抵達終點之前，請允許我駐留於您身側吧。作為僅屬於您的騎士，我願用盡這條殘存的生命，為您掃清一切阻礙。"
+  },
+  Voice_150475_AwakerVoiceTitle = {
+    Text = "同調率·五"
+  },
+  Voice_150475_UnlockDesc = {
+    Text = "同調率等級達到10解鎖"
+  },
+  Voice_150477_AwakerVoiceContent = {
+    Text = "以此身軀，鑄為堅城。"
+  },
+  Voice_150477_AwakerVoiceTitle = {
+    Text = "狂氣爆發"
+  },
+  Voice_150478_AwakerVoiceTitle = {
+    Text = "打擊·二"
+  },
+  Voice_150479_AwakerVoiceContent = {
+    Text = "有這份力量的話，就能保護更多人……"
+  },
+  Voice_150479_AwakerVoiceTitle = {
+    Text = "獲得提升·三"
+  },
+  Voice_152209_AwakerVoiceContent = {Text = "貫穿！"},
+  Voice_152209_AwakerVoiceTitle = {
+    Text = "技能·一·暗湧三"
+  },
+  Voice_152211_AwakerVoiceContent = {
+    Text = "以此身軀，鑄為堅城。"
+  },
+  Voice_152211_AwakerVoiceTitle = {
+    Text = "狂氣爆發·二"
+  },
+  Voice_152212_AwakerVoiceTitle = {
+    Text = "技能·一·暗湧二"
+  },
+  Voice_152214_AwakerVoiceContent = {
+    Text = "歸於……無形！"
+  },
+  Voice_152216_AwakerVoiceContent = {
+    Text = "淤泥啊，以壁壘之形，矗立於此！"
+  },
+  Voice_152216_AwakerVoiceTitle = {
+    Text = "超限狂氣爆發·二"
+  },
+  Voice_152465_AwakerVoiceContent = {
+    Text = "血鏈·希洛小姐的力量，似乎來自於她那強烈的恨意。可在我看來，仇恨之情一旦燃起，便會不斷蔓延，吞沒一切，最終隻會令人失去更多。"
+  },
+  Voice_152465_AwakerVoiceTitle = {
+    Text = "閒話：關於血鏈·希洛"
+  },
+  Voice_152465_UnlockDesc = {
+    Text = "獲得喚醒體「血鏈·希洛」後解鎖"
+  },
+  Voice_152466_AwakerVoiceContent = {
+    Text = "哪怕我曾珍視的事物都將歸於湮滅，我也會保護他人，直到最後。至少，我不想再懷揣著後悔死去了。"
+  },
+  Voice_152466_AwakerVoiceTitle = {
+    Text = "閒話：關於珍視之物"
+  },
+  Voice_154125_AwakerVoiceContent = {
+    Text = "按理說一個人不能同時是你的好朋友、你的祖輩、你的主人和你的帽子，但你居然做到了。\n啊，主人這個稱呼會不會太過頭？不過我看最近的畫本裡非常流行喔？你可是一個女巫公主的主人，出去到處說吧，不用感謝我。"
+  },
+  Voice_154125_AwakerVoiceTitle = {
+    Text = "閒話·關於守密人"
+  },
+  Voice_154126_AwakerVoiceContent = {
+    Text = "悲觀主義者？當然不，我對知識充滿了興趣，對未知也充滿了興趣。所有莽撞的、不知天高地厚的，我都願意把這個世間最恐怖的知識傳遞給祂們。"
+  },
+  Voice_154126_AwakerVoiceTitle = {
+    Text = "啟靈·深思"
+  },
+  Voice_154126_UnlockDesc = {
+    Text = "啟靈等級達到3解鎖"
+  },
+  Voice_154127_AwakerVoiceContent = {
+    Text = "能在房間裡玩而且不需要我動的遊戲、書本、零食，當然，我最喜歡的你應該也能猜到。\n如果彌利亞姆真心尊重她的神，願意把睡覺作為首要信仰，我會認真考慮加入利莫里亞的。\n我沒開玩笑！"
+  },
+  Voice_154127_AwakerVoiceTitle = {
+    Text = "閒話·喜歡的東西"
+  },
+  Voice_154128_AwakerVoiceTitle = {
+    Text = "受擊·一"
+  },
+  Voice_154129_AwakerVoiceContent = {
+    Text = "睡眠……只有睡眠才是有意義的，睡覺吧，無夢的安眠是那麼甜美。夢境雖然也藏有危險，但與群星之間那些不可勘測的危險相比，夢境中的危險是如此不值一提——只要不讓祂們發現你。"
+  },
+  Voice_154129_AwakerVoiceTitle = {
+    Text = "啟靈·凝視"
+  },
+  Voice_154129_UnlockDesc = {
+    Text = "啟靈等級達到2解鎖"
+  },
+  Voice_154130_AwakerVoiceContent = {
+    Text = "到底為什麼呢，凡人們的腦袋瓜裡到底裝著些什麼，守密人？他們真煩人啊，是不是？總是自作主張，總是打著愛的旗號擅自做各種沒必要的事情，根本就讓人理解不了！祂們就不能只是在需要有人一起玩某個遊戲的時候出現，事後再乾脆俐落地走開嗎？"
+  },
+  Voice_154130_AwakerVoiceTitle = {
+    Text = "同調率·三"
+  },
+  Voice_154130_UnlockDesc = {
+    Text = "同調率等級達到6解鎖"
+  },
+  Voice_154132_AwakerVoiceContent = {
+    Text = "你能聽懂的，對吧？多虧你帶給我的力量，我明白你是什麼樣的存在，我明白你站在怎樣和你與生俱來的身分完全不同的立場，我們是一類人。"
+  },
+  Voice_154132_AwakerVoiceTitle = {
+    Text = "啟靈·構築"
+  },
+  Voice_154132_UnlockDesc = {
+    Text = "啟靈等級達到11解鎖"
+  },
+  Voice_154133_AwakerVoiceContent = {Text = "滾開。"},
+  Voice_154133_AwakerVoiceTitle = {
+    Text = "打擊·一"
+  },
+  Voice_154134_AwakerVoiceContent = {
+    Text = "面對女巫的憤怒吧！"
+  },
+  Voice_154135_AwakerVoiceContent = {
+    Text = "你想要我用什麼交換，我可以替你釀造@2，熬煮@2，甚至……嗚呼，被發現了。\n是我從新小說裡學來的啦，不覺得說出這種台詞很讓人興奮嗎？"
+  },
+  Voice_154135_AwakerVoiceTitle = {
+    Text = "獲得提升·三"
+  },
+  Voice_154136_AwakerVoiceTitle = {
+    Text = "防禦·一"
+  },
+  Voice_154138_AwakerVoiceContent = {
+    Text = "呵~欠，沒什麼其他事我就先睡了。"
+  },
+  Voice_154138_AwakerVoiceTitle = {
+    Text = "調查成功"
+  },
+  Voice_154139_AwakerVoiceTitle = {
+    Text = "狂氣爆發"
+  },
+  Voice_154140_AwakerVoiceContent = {
+    Text = "好了，好了，不送這些我也會在需要的時候幫忙的。"
+  },
+  Voice_154140_AwakerVoiceTitle = {
+    Text = "獲得提升·二"
+  },
+  Voice_154141_AwakerVoiceTitle = {
+    Text = "防禦·二"
+  },
+  Voice_154142_AwakerVoiceContent = {
+    Text = "我可以告訴你很多知識……你總不希望自己還不如一頂帽子知道得多吧？"
+  },
+  Voice_154142_AwakerVoiceTitle = {
+    Text = "獲得提升·一"
+  },
+  Voice_154143_AwakerVoiceContent = {
+    Text = "煩死了，我要把你們全部變成癩蛤蟆！"
+  },
+  Voice_154143_AwakerVoiceTitle = {
+    Text = "調查中止"
+  },
+  Voice_154144_AwakerVoiceContent = {
+    Text = "是的，我的確很幸運，父親和母親最終如願以償地為了王國和榮譽，守護那個國家到了最後一刻。臣民們、尤其是孩子們都活下來了，所以我從來沒有後悔過，再來一次，我也會做出一樣的選擇。\n呃，或許除了要記得趕著水開之前先多嚼幾口顛茄止痛的那個部分。"
+  },
+  Voice_154144_AwakerVoiceTitle = {
+    Text = "同調率·二"
+  },
+  Voice_154144_UnlockDesc = {
+    Text = "同調率等級達到4解鎖"
+  },
+  Voice_154145_AwakerVoiceContent = {
+    Text = "咕嚕咕嚕，毒死祂們！"
+  },
+  Voice_154146_AwakerVoiceContent = {
+    Text = "你聽過一個說法嗎，這個世界的所有事物都來自於超越時間、空間、任何物理意義概念上的一顆蛋，它循環往復，週而復始，所有東西都可以同時存在，但又始終唯一。\n我是你，咕嚕咕嚕是你，你是我，我們都可以是一頂叫做咕嚕咕嚕的帽子。"
+  },
+  Voice_154146_AwakerVoiceTitle = {
+    Text = "閒話：關於咕嚕咕嚕"
+  },
+  Voice_154147_AwakerVoiceContent = {
+    Text = "你媽媽沒有教過你，不要招惹女巫嗎？"
+  },
+  Voice_154147_AwakerVoiceTitle = {
+    Text = "調查開始"
+  },
+  Voice_154148_AwakerVoiceTitle = {
+    Text = "受擊·二"
+  },
+  Voice_154149_AwakerVoiceContent = {
+    Text = "好啦，好啦，不要用這個眼神看著我，好吧，我承認自己只是在嘴硬，你能理解我的，對不對？畢竟我們是這麼的相似，我們這些本質非人的存在就這麼被笨笨的、可愛的人類們玩弄於股掌之中，為了他們的死活想盡辦法。"
+  },
+  Voice_154149_AwakerVoiceTitle = {
+    Text = "同調率·四"
+  },
+  Voice_154149_UnlockDesc = {
+    Text = "同調率等級達到8解鎖"
+  },
+  Voice_154150_AwakerVoiceContent = {
+    Text = "墮於永無歸路的星空吧！"
+  },
+  Voice_154150_AwakerVoiceTitle = {
+    Text = "超限狂氣爆發"
+  },
+  Voice_154151_AwakerVoiceContent = {
+    Text = "雖然我利用它保護了最後的臣民，但我的國家也因為它而覆滅。真可惜啊，就連祂給予我的知識裡，也沒有消除這種災難的方法。"
+  },
+  Voice_154151_AwakerVoiceTitle = {
+    Text = "閒話·關於危機"
+  },
+  Voice_154152_AwakerVoiceContent = {
+    Text = "你有假想過嗎，有沒有可能，無知是蒙在大恐怖與現實間那層迷人且必要的面紗？\n但只有主動揭開它的人，才能在殘酷降臨的時候為那些又可愛又笨的東西，搶到一點珍貴的生機。"
+  },
+  Voice_154152_AwakerVoiceTitle = {
+    Text = "啟靈·體悟"
+  },
+  Voice_154152_UnlockDesc = {
+    Text = "啟靈等級達到7解鎖"
+  },
+  Voice_154153_AwakerVoiceContent = {
+    Text = "「一句大聲的粗口」。\n真是……糟糕透了。\n真是，棒極了。\n就這樣吧，守密人，讓我們殫精竭慮，讓我們操碎心。請盡情地使用我的力量，利用我知道的全部知識，在所有的無意義裡，為有意義的那些，獻出我們的一切。"
+  },
+  Voice_154153_AwakerVoiceTitle = {
+    Text = "同調率·五"
+  },
+  Voice_154153_UnlockDesc = {
+    Text = "同調率等級達到10解鎖"
+  },
+  Voice_154154_AwakerVoiceContent = {
+    Text = "這裡可沒有什麼王國、臣民和公主，哇呼！更別提那些美妙的銀芯通訊和方便至極的外送，還有我再也不用在外出的時候時時刻刻注意保持八顆牙的微笑，以免聽那些老大臣們唉聲嘆氣地囉囉嗦嗦了！"
+  },
+  Voice_154154_AwakerVoiceTitle = {
+    Text = "閒話·關於彌薩格"
+  },
+  Voice_154155_AwakerVoiceContent = {
+    Text = "給我死。"
+  },
+  Voice_154155_AwakerVoiceTitle = {
+    Text = "打擊·二"
+  },
+  Voice_154156_AwakerVoiceContent = {
+    Text = "掙扎只是浪費時間。"
+  },
+  Voice_154157_AwakerVoiceContent = {
+    Text = "群星藏滿了秘密，它們過於廣博，過於恐怖，以至於個人的忙碌與對世間探索的嘗試，是如此的毫無意義。"
+  },
+  Voice_154157_AwakerVoiceTitle = {
+    Text = "啟靈·遠眺"
+  },
+  Voice_154157_UnlockDesc = {
+    Text = "啟靈等級達到1解鎖"
+  },
+  Voice_154158_AwakerVoiceContent = {
+    Text = "請不用擔心，現在，當你站在未知和你所鍾愛的現實之間，抗衡無上偉力的時候，你不會是孤立無援的。\n一位強大的女巫，一位渺小的女巫，一位從凡人身上明白什麼是愛的公主，會永遠陪著你。"
+  },
+  Voice_154158_AwakerVoiceTitle = {
+    Text = "啟靈·綻放"
+  },
+  Voice_154158_UnlockDesc = {
+    Text = "啟靈等級達到15解鎖"
+  },
+  Voice_154159_AwakerVoiceContent = {
+    Text = "你如果再把我從快睡著的狀態裡吵醒一次，我真的會讓我的帽子咬你，我沒開玩笑。"
+  },
+  Voice_154159_AwakerVoiceTitle = {
+    Text = "閒話·觸摸"
+  },
+  Voice_154160_AwakerVoiceContent = {
+    Text = "誒？到起床的時候了？嗚~哈——欠，好睏……"
+  },
+  Voice_154160_AwakerVoiceTitle = {Text = "喚醒"},
+  Voice_154161_AwakerVoiceContent = {
+    Text = "你知道嗎，最開始的記憶裡，我其實感覺不到恐懼，或者說悲傷、快樂、憤怒……什麼都沒有。\n在我內心深處，那裡只是空無一物，所有的一切只讓我感覺到麻煩。我只想與自己獨處，獲得更多的知識，還有長久地思考。\n我有可能是一個披著人皮的異物，但偏偏我這個異物是那麼幸運。父親、母親、弟弟妹妹們，祂們不在乎自己的愛投擲於什麼樣的深井……而實際上，深井也真的被填滿了。"
+  },
+  Voice_154161_AwakerVoiceTitle = {
+    Text = "同調率·一"
+  },
+  Voice_154161_UnlockDesc = {
+    Text = "同調率等級達到2解鎖"
+  },
+  Voice_154162_AwakerVoiceContent = {
+    Text = "雜碎該退場了。"
+  },
+  Voice_154162_AwakerVoiceTitle = {
+    Text = "靈知覺醒"
+  },
+  Voice_154163_AwakerVoiceContent = {
+    Text = "不，我絕對不要參加什麼沙龍和茶會，這個地方這種可怕的聚會實在有點太多了，而且我嚴重懷疑，她們是因為公主這個名頭，才堅決要跟擺一個收藏品娃娃一樣把我擺在賓客席。"
+  },
+  Voice_154163_AwakerVoiceTitle = {
+    Text = "閒話·討厭的東西"
+  },
+  Voice_154175_AwakerVoiceContent = {
+    Text = "有一個同樣喜歡睡覺而且比你更早甦醒、有更多嘗試時間的喚醒體實在是一件好事，你都不敢想他給了我多少超級棒的睡眠建議。"
+  },
+  Voice_154175_AwakerVoiceTitle = {
+    Text = "閒話：關於圖魯"
+  },
+  Voice_154175_UnlockDesc = {
+    Text = "獲得喚醒體「圖魯」後解鎖"
+  },
+  Voice_154176_AwakerVoiceContent = {
+    Text = "我真該找個機會和他道歉，我當時沒想到魔藥會生效得那麼慢，我本來以為至少他能活下來，或許能再救幾個……畢竟他有著那麼一顆灼熱而善良的心。"
+  },
+  Voice_154176_AwakerVoiceTitle = {
+    Text = "閒話：關於負誓·奧吉爾"
+  },
+  Voice_154176_UnlockDesc = {
+    Text = "獲得喚醒體「負誓·奧吉爾」後解鎖"
   },
   Voice_22276_AwakerVoiceContent = {
     Text = "快點結束吧，不要在街頭逗留。"
@@ -3197,7 +3712,7 @@ local Text_Voice = readonly({
     Text = "調查成功"
   },
   Voice_4924_AwakerVoiceContent = {
-    Text = "感受到了不淨之源......向本體又接近了一步......啊啊啊，讓我來撕碎這個世界！"
+    Text = "感受到了不潔之源……離本體又更近了一步……啊啊啊，讓我來撕碎這個世界！"
   },
   Voice_4924_AwakerVoiceTitle = {
     Text = "啟靈·構築"
@@ -3206,7 +3721,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到11解鎖"
   },
   Voice_4925_AwakerVoiceContent = {
-    Text = "我們......準備好了。請下達指令吧，守密人。"
+    Text = "我們……準備好了。請下達指令吧，守密人。"
   },
   Voice_4925_AwakerVoiceTitle = {
     Text = "啟靈·綻放"
@@ -3215,7 +3730,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到15解鎖"
   },
   Voice_4926_AwakerVoiceContent = {
-    Text = "老爺，您真是個好心人。可惜我沒有什麼可以報答您，我只是個一無是處的傢伙......"
+    Text = "老爺，您真是個好心人。可惜我沒什麼可以報答您，我只是個一無是處的傢伙……"
   },
   Voice_4926_AwakerVoiceTitle = {
     Text = "啟靈·深思"
@@ -3224,7 +3739,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到3解鎖"
   },
   Voice_4927_AwakerVoiceContent = {
-    Text = "......再進一步，就能和「她們」徹底分離了嗎？"
+    Text = "……再進一步，就能和「她們」徹底分離了嗎？"
   },
   Voice_4927_AwakerVoiceTitle = {
     Text = "啟靈·體悟"
@@ -3233,7 +3748,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到7解鎖"
   },
   Voice_4928_AwakerVoiceContent = {
-    Text = "咦，我還活著......您，真的不會偷走我的器官，抓我去做實驗嗎？"
+    Text = "咦，我還活著……您真的不會偷走我的器官，抓我去做實驗嗎？"
   },
   Voice_4928_AwakerVoiceTitle = {
     Text = "啟靈·凝視"
@@ -3410,7 +3925,7 @@ local Text_Voice = readonly({
     Text = "防禦·一"
   },
   Voice_4959_AwakerVoiceContent = {
-    Text = "抱歉......我不想這樣的……"
+    Text = "抱歉……我不想這樣的……"
   },
   Voice_4959_AwakerVoiceTitle = {
     Text = "技能·二·抑鬱"
@@ -3606,7 +4121,7 @@ local Text_Voice = readonly({
     Text = "補給在此。"
   },
   Voice_4990_AwakerVoiceContent = {
-    Text = "嗯......用力，用力點。對，就像這樣......"
+    Text = "嗯……用力，用力點。對，就像這樣……"
   },
   Voice_4990_AwakerVoiceTitle = {
     Text = "閒話·觸摸"
@@ -4061,7 +4576,7 @@ local Text_Voice = readonly({
     Text = "同調率等級達到2解鎖"
   },
   Voice_5065_AwakerVoiceContent = {
-    Text = "有意思......你不害怕獲得力量後我將你撕成碎片喂魚嗎？"
+    Text = "有意思……你不害怕得到力量後，我會把你撕成碎片餵魚嗎？"
   },
   Voice_5065_AwakerVoiceTitle = {
     Text = "獲得提升·一"
@@ -4107,7 +4622,7 @@ local Text_Voice = readonly({
   },
   Voice_5072_AwakerVoiceTitle = {Text = "喚醒"},
   Voice_5073_AwakerVoiceContent = {
-    Text = "隨便摸......這些都是當年在角鬥場留下的疤痕，男人的勳章！"
+    Text = "隨便摸……這些都是當年在角鬥場留下的疤痕，男人的勛章！"
   },
   Voice_5073_AwakerVoiceTitle = {
     Text = "閒話·觸摸"
@@ -4413,7 +4928,7 @@ local Text_Voice = readonly({
     Text = "受擊·二"
   },
   Voice_5098_AwakerVoiceContent = {
-    Text = "沉睡的主宰在我耳邊夢囈，深海的廢墟在我眼前不斷重組......無數次出現在夢裡的景象，終於成真了嗎？"
+    Text = "沉睡的主宰在我耳邊夢囈，深海的廢墟在我眼前不斷重組……無數次出現在夢裡的景象，終於成真了嗎？"
   },
   Voice_5098_AwakerVoiceTitle = {
     Text = "啟靈·綻放"
@@ -4470,7 +4985,7 @@ local Text_Voice = readonly({
     Text = "獲得提升·二"
   },
   Voice_5107_AwakerVoiceContent = {
-    Text = "不痛不癢，但......依然十分感謝。"
+    Text = "不痛不癢，但……依然十分感謝。"
   },
   Voice_5107_AwakerVoiceTitle = {
     Text = "獲得提升·三"
@@ -4606,7 +5121,7 @@ local Text_Voice = readonly({
   },
   Voice_5135_AwakerVoiceTitle = {Text = "喚醒"},
   Voice_5137_AwakerVoiceContent = {
-    Text = "那是......血管裡奔湧的漆黑黏液，湮滅一切呻吟的終極力量！「我」即誕生於此，為破壞而生！哈哈哈！"
+    Text = "那是……在血管裡奔湧的漆黑黏液，湮滅一切呻吟的終極力量！「我」即誕生於此，為破壞而生！哈哈哈！"
   },
   Voice_5137_AwakerVoiceTitle = {
     Text = "閒話·關於融蝕"
@@ -4783,13 +5298,13 @@ local Text_Voice = readonly({
   },
   Voice_5171_AwakerVoiceTitle = {Text = "喚醒"},
   Voice_5172_AwakerVoiceContent = {
-    Text = "我喜歡吃烤章魚、煮章魚、煎章魚......某些人認為我在故意褻瀆神明，不好意思，因為章魚實在是太美味了，哈哈哈哈哈！"
+    Text = "我喜歡吃烤章魚、煮章魚、煎章魚……有些人認為我是在故意褻瀆神明，不好意思，章魚實在太美味了，哈哈哈哈哈！"
   },
   Voice_5172_AwakerVoiceTitle = {
     Text = "閒話·喜歡的東西"
   },
   Voice_5173_AwakerVoiceContent = {
-    Text = "蠕蟲。群星。吾乃......尤烏哈希！殺......讓我殺！"
+    Text = "蠕蟲。群星。吾乃……尤烏哈希！殺……讓我殺！"
   },
   Voice_5173_AwakerVoiceTitle = {
     Text = "啟靈·綻放"
@@ -4798,7 +5313,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到15解鎖"
   },
   Voice_5174_AwakerVoiceContent = {
-    Text = "深紅色的胴體，脈動的觸手，不斷開闔的口器......很好，很好！我已經等不及要撕爛某個人的喉嚨了！"
+    Text = "深紅色的胴體，脈動的觸手，不斷開闔的口器……很好，很好！我已經等不及要撕爛某個人的喉嚨了！"
   },
   Voice_5174_AwakerVoiceTitle = {
     Text = "啟靈·構築"
@@ -4807,7 +5322,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到11解鎖"
   },
   Voice_5175_AwakerVoiceContent = {
-    Text = "哈哈哈哈哈，就是這種感覺！給我再來點......雙倍，不，十倍劑量！"
+    Text = "哈哈哈哈哈，就是這種感覺！再給我來點……雙倍，不，十倍劑量！"
   },
   Voice_5175_AwakerVoiceTitle = {
     Text = "啟靈·體悟"
@@ -4822,7 +5337,7 @@ local Text_Voice = readonly({
     Text = "靈知覺醒"
   },
   Voice_5177_AwakerVoiceContent = {
-    Text = "這奇妙的感覺......還不賴。比黎凡特巫師的顛茄強點。"
+    Text = "這奇妙的感覺……還不賴。比黎凡特巫師的顛茄強點。"
   },
   Voice_5177_AwakerVoiceTitle = {
     Text = "啟靈·凝視"
@@ -4849,7 +5364,7 @@ local Text_Voice = readonly({
     Text = "同調率等級達到4解鎖"
   },
   Voice_5180_AwakerVoiceContent = {
-    Text = "我從你的雙眼裡......看到了閃爍的輝光，那是野心和欲望之烈火。凡人，認識你自己！我們才是同類人！"
+    Text = "我從你的雙眼裡……看到了閃爍的輝光，那是野心和欲望的烈火。凡人，認識你自己！我們才是同類人！"
   },
   Voice_5180_AwakerVoiceTitle = {
     Text = "同調率·三"
@@ -5018,7 +5533,7 @@ local Text_Voice = readonly({
     Text = "同調率等級達到10解鎖"
   },
   Voice_5205_AwakerVoiceContent = {
-    Text = "呀！承蒙主人看重，珈倫只是一介卑微的侍女罷了......"
+    Text = "呀！承蒙主人看重，珈倫只是一介卑微的侍女罷了……"
   },
   Voice_5205_AwakerVoiceTitle = {
     Text = "啟靈·遠眺"
@@ -5243,7 +5758,7 @@ local Text_Voice = readonly({
     Text = "不惜代價！"
   },
   Voice_5244_AwakerVoiceContent = {
-    Text = "沐浴在陽光下的感覺......原來這樣柔軟，令人想要落淚。"
+    Text = "沐浴在陽光下的感覺……原來這樣柔軟，令人想要落淚。"
   },
   Voice_5244_AwakerVoiceTitle = {
     Text = "啟靈·構築"
@@ -5252,7 +5767,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到11解鎖"
   },
   Voice_5245_AwakerVoiceContent = {
-    Text = "為表感謝......我要在我的痛苦深處，為您築起一座隱秘的祭壇。"
+    Text = "為表感謝……我要在我的痛苦深處，為您築起一座隱秘的祭壇。"
   },
   Voice_5245_AwakerVoiceTitle = {
     Text = "啟靈·綻放"
@@ -5261,7 +5776,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到15解鎖"
   },
   Voice_5246_AwakerVoiceContent = {
-    Text = "哥哥的血肉和我的身體，融合得更加契合緊密了......"
+    Text = "哥哥的血肉和我的身體，融合得更加契合緊密了……"
   },
   Voice_5246_AwakerVoiceTitle = {
     Text = "啟靈·深思"
@@ -5426,7 +5941,7 @@ local Text_Voice = readonly({
     Text = "獲得喚醒體「艾瑞卡」後解鎖"
   },
   Voice_5272_AwakerVoiceContent = {
-    Text = "手臂，惱人的手臂！它們總愛拽住我的頭髮不放。連自己的手都控制不了，我真是個一無是處的傢伙......不如......"
+    Text = "手臂，惱人的手臂！它們總愛拽住我的頭髮不放。連自己的手都控制不了，我真是個一無是處的傢伙……不如……"
   },
   Voice_5272_AwakerVoiceTitle = {
     Text = "閒話·關於自己"
@@ -5507,7 +6022,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到2解鎖"
   },
   Voice_5283_AwakerVoiceContent = {
-    Text = "這是與湖水同樣古老、屬於「我們」的音樂。主人，一起來跳舞吧！趁珈倫的聲音還沒有被「祂」奪走......"
+    Text = "這是與湖水同樣古老、屬於「我們」的音樂。主人，一起來跳舞吧！趁珈倫的聲音還沒有被「祂」奪走……"
   },
   Voice_5283_AwakerVoiceTitle = {
     Text = "啟靈·構築"
@@ -5516,7 +6031,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到11解鎖"
   },
   Voice_5284_AwakerVoiceContent = {
-    Text = "主人！珈倫的聲音......在消失......救......"
+    Text = "主人！珈倫的聲音……正在消失……救……"
   },
   Voice_5284_AwakerVoiceTitle = {
     Text = "啟靈·綻放"
@@ -5525,7 +6040,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到15解鎖"
   },
   Voice_5285_AwakerVoiceContent = {
-    Text = "珈倫的眼力提升了......主人，你是不是又忘記梳頭了！"
+    Text = "珈倫的眼力提升了……主人，你是不是又忘記梳頭了！"
   },
   Voice_5285_AwakerVoiceTitle = {
     Text = "啟靈·深思"
@@ -5986,7 +6501,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到11解鎖"
   },
   Voice_5362_AwakerVoiceContent = {
-    Text = "請放心，我們幾個都是很有用的。我可以縫紉、打掃，另一個我擅長戰鬥，還有其他的我......"
+    Text = "請放心，我們幾個都很有用。我可以縫紉、打掃，另一個我擅長戰鬥，還有其他的我……"
   },
   Voice_5362_AwakerVoiceTitle = {
     Text = "閒話·關於守密人"
@@ -6149,7 +6664,7 @@ local Text_Voice = readonly({
     Text = "狂氣爆發·二"
   },
   Voice_5392_AwakerVoiceContent = {
-    Text = "尤烏哈希......他有點像我的哥哥，總讓我想起那些陰暗、冷淡而失眠的日子。"
+    Text = "尤烏哈希……他有點像我的哥哥，總讓我想起那些陰暗、冷淡而失眠的日子。"
   },
   Voice_5392_AwakerVoiceTitle = {
     Text = "閒話·關於尤烏哈希"
@@ -6440,7 +6955,7 @@ local Text_Voice = readonly({
     Text = "獲得提升·三"
   },
   Voice_5441_AwakerVoiceContent = {
-    Text = "噫！這滿地的髒污與穢亂......我的雙腳無處安放。那麼，獻出你柔軟的背脊吧，凡人。"
+    Text = "噫！這滿地的髒污與污穢……我的雙腳無處安放。那麼，獻出你柔軟的背脊吧，凡人。"
   },
   Voice_5441_AwakerVoiceTitle = {Text = "喚醒"},
   Voice_5442_AwakerVoiceContent = {
@@ -6537,7 +7052,7 @@ local Text_Voice = readonly({
     Text = "閒話·關於零件"
   },
   Voice_5454_AwakerVoiceContent = {
-    Text = "靈感，源源不斷......"
+    Text = "靈感，源源不斷……"
   },
   Voice_5454_AwakerVoiceTitle = {
     Text = "獲得提升·三"
@@ -7099,7 +7614,7 @@ local Text_Voice = readonly({
     Text = "調查中止"
   },
   Voice_5517_AwakerVoiceContent = {
-    Text = "呀！現在幾點了！抱歉主人......珈倫不該工作開小差的！可實在是太困了......"
+    Text = "呀！現在幾點了！抱歉，主人……珈倫不該工作時開小差的！可實在是太困了……"
   },
   Voice_5517_AwakerVoiceTitle = {
     Text = "閒話·觸摸"
@@ -7318,7 +7833,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到1解鎖"
   },
   Voice_5555_AwakerVoiceContent = {
-    Text = "將死之人的鮮血是一種滑膩的液體。只需在脖頸上輕輕一劃，鮮血便順著牙齒之間，變成幾道溫熱的細線，慢慢灌進我的肚子裡......呵呵，美味。"
+    Text = "將死之人的鮮血是一種滑膩的液體。隻需在脖頸上輕輕一劃，鮮血便順著牙齒之間，變成幾道溫熱的細線，慢慢灌進我的肚子裡……呵呵，美味。"
   },
   Voice_5555_AwakerVoiceTitle = {
     Text = "閒話·關於血液"
@@ -7829,7 +8344,7 @@ local Text_Voice = readonly({
     Text = "閒話·關於守密人1"
   },
   Voice_56319_AwakerVoiceContent = {
-    Text = "花的盛放有多麼美，花的凋謝就有多麼令人難過，可無論難過多少次，我總是忍不住為那些花停留、哀悼。如果因為畏懼痛苦就它們視而不見，那這些花，該有多傷心啊……"
+    Text = "花的盛放有多麼美，花的凋謝就有多麼令人難過，可無論難過多少次，我總是忍不住為那些花停留、哀悼。如果因為畏懼痛苦對它們視而不見，那這些花，該有多傷心啊……"
   },
   Voice_56319_AwakerVoiceTitle = {
     Text = "閒話·關於痛苦"
@@ -8269,7 +8784,7 @@ local Text_Voice = readonly({
     Text = "防禦·一"
   },
   Voice_5687_AwakerVoiceContent = {
-    Text = "討厭的東西......？沒有哦。您會討厭一粒塵埃，或是一片樹葉嗎？"
+    Text = "討厭的東西……？沒有哦。您會討厭一粒塵埃，或是一片樹葉嗎？"
   },
   Voice_5687_AwakerVoiceTitle = {
     Text = "閒話·討厭的東西"
@@ -8446,7 +8961,7 @@ local Text_Voice = readonly({
   Voice_5715_AwakerVoiceTitle = {
     Text = "防禦·一"
   },
-  Voice_5716_AwakerVoiceContent = {Text = "嗚......"},
+  Voice_5716_AwakerVoiceContent = {Text = "嗚……"},
   Voice_5716_AwakerVoiceTitle = {
     Text = "防禦·一"
   },
@@ -8639,7 +9154,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到2解鎖"
   },
   Voice_5755_AwakerVoiceContent = {
-    Text = "你是我心愛的僕從。我知道，你們把這稱為朋友、夥伴、同志......沒關係，一切隨你高興。"
+    Text = "你是我心愛的僕從。我知道，你們把這稱為朋友、夥伴、同志……沒關係，一切隨你高興。"
   },
   Voice_5755_AwakerVoiceTitle = {
     Text = "閒話·關於守密人"
@@ -8699,7 +9214,7 @@ local Text_Voice = readonly({
     Text = "閒話·討厭的東西"
   },
   Voice_5764_AwakerVoiceContent = {
-    Text = "嗯？大家怎麼都不說話了？珈倫討厭安靜，我來給你們講個故事吧。從前有座山......"
+    Text = "嗯？大家怎麼都不說話了？珈倫討厭安靜，我來給你們講個故事吧。從前有座山……"
   },
   Voice_5764_AwakerVoiceTitle = {
     Text = "閒話·討厭的東西"
@@ -9355,7 +9870,7 @@ local Text_Voice = readonly({
     Text = "閒話·喜歡的東西"
   },
   Voice_5842_AwakerVoiceContent = {
-    Text = "被掃地出門，流亡大海的滋味......體驗一次就夠了。"
+    Text = "被掃地出門、流亡大海的滋味……體驗一次就夠了。"
   },
   Voice_5842_AwakerVoiceTitle = {
     Text = "調查中止"
@@ -10217,7 +10732,7 @@ local Text_Voice = readonly({
     Text = "必須……要消滅……！"
   },
   Voice_5991_AwakerVoiceContent = {
-    Text = "潘狄婭......她管這也叫調教？哈哈......容我先笑一會。人類終歸還是太心慈手軟了一些，做什麼看起來都像過家家。"
+    Text = "潘狄婭……她管這也叫調教？哈哈……容我先笑一會兒。人類終究還是太心慈手軟了一些，做什麼看起來都像過家家。"
   },
   Voice_5991_AwakerVoiceTitle = {
     Text = "閒話·關於潘狄婭"
@@ -10242,7 +10757,7 @@ local Text_Voice = readonly({
     Text = "受擊·一"
   },
   Voice_5998_AwakerVoiceContent = {
-    Text = "只需要一點石材，兩把刻刀，以及三束向陽生長的鳶尾花......我能為您創造一切。"
+    Text = "隻需要一點石材，兩把刻刀，以及三束向陽生長的鳶尾花……我能為您創造一切。"
   },
   Voice_5998_AwakerVoiceTitle = {
     Text = "啟靈·深思"
@@ -10365,7 +10880,7 @@ local Text_Voice = readonly({
     Text = "調查中止"
   },
   Voice_6022_AwakerVoiceContent = {
-    Text = "為這肌肉戰慄吧......它為了斬下你的頭顱而時刻準備著。"
+    Text = "為這肌肉顫慄吧……它時刻準備著斬下你的頭顱。"
   },
   Voice_6022_AwakerVoiceTitle = {
     Text = "閒話·觸摸"
@@ -10433,7 +10948,7 @@ local Text_Voice = readonly({
     Text = "打擊·一"
   },
   Voice_6033_AwakerVoiceContent = {
-    Text = "真令人驚歎......您漫不經心的一句話，解開了困擾我數月的創作難題。"
+    Text = "真令人驚嘆……您漫不經心的一句話，解開了困擾我數月的創作難題。"
   },
   Voice_6033_AwakerVoiceTitle = {
     Text = "啟靈·遠眺"
@@ -11288,7 +11803,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到1解鎖"
   },
   Voice_6124_AwakerVoiceContent = {
-    Text = "嗯......輕重有度，按摩手法不錯~"
+    Text = "嗯……輕重有度，按摩手法不錯~"
   },
   Voice_6124_AwakerVoiceTitle = {
     Text = "閒話·觸摸"
@@ -11333,7 +11848,7 @@ local Text_Voice = readonly({
     Text = "同調率等級達到10解鎖"
   },
   Voice_6132_AwakerVoiceContent = {
-    Text = "我曾經每天工作到半夜，紡織、洗衣、打掃、保姆、甚至清道夫……我什麼都做，只要能賺錢。那時候，活著，就只是活著而已。\n現在，我們有新鮮的食物，溫暖的床鋪，還有您這樣好心的老爺......真是想都不敢想。"
+    Text = "我曾經每天工作到半夜，紡織、洗衣、打掃、當保母，甚至當清道夫……我什麼都做，只要能賺錢。那時候，活著，就只是活著而已。\n現在，我們有新鮮的食物、溫暖的床鋪，還有您這樣好心的老爺……真是想都不敢想。"
   },
   Voice_6132_AwakerVoiceTitle = {
     Text = "同調率·四"
@@ -11360,7 +11875,7 @@ local Text_Voice = readonly({
     Text = "同調率等級達到4解鎖"
   },
   Voice_6135_AwakerVoiceContent = {
-    Text = "我現在感覺好極了。什麼，您說我已經被其他東西攫取了心智？胡、胡說......呃……"
+    Text = "我現在感覺好極了。什麼，您說我已經被其他東西攫取了心智？胡、胡說……呃……"
   },
   Voice_6135_AwakerVoiceTitle = {
     Text = "同調率·一"
@@ -11591,7 +12106,7 @@ local Text_Voice = readonly({
     Text = "受擊·一"
   },
   Voice_6174_AwakerVoiceContent = {
-    Text = "唔！您的溫度對珊瑚而言還是有些偏高了。但是......它既溫暖，又熾熱。我很喜歡。"
+    Text = "唔！您的溫度對珊瑚而言還是有些偏高了。但是……它既溫暖，又炙熱。我很喜歡。"
   },
   Voice_6174_AwakerVoiceTitle = {
     Text = "閒話·觸摸"
@@ -11731,7 +12246,7 @@ local Text_Voice = readonly({
     Text = "閒話·關於守密人"
   },
   Voice_6200_AwakerVoiceContent = {
-    Text = "我現在很興奮......不想死的話，最好離我遠遠的。"
+    Text = "我現在很興奮……不想死的話，最好離我遠遠的。"
   },
   Voice_6200_AwakerVoiceTitle = {
     Text = "獲得提升·二"
@@ -11863,7 +12378,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到11解鎖"
   },
   Voice_6220_AwakerVoiceContent = {
-    Text = "我看到......祂從井下的黑暗中攀爬而上，無數眼睛自肉卵上浮現。它們凝望著我，喚我......迷宮之神。"
+    Text = "我看到……祂從井下的黑暗中攀爬而上，無數眼睛從肉卵上浮現。它們凝望著我，喚我……迷宮之神。"
   },
   Voice_6220_AwakerVoiceTitle = {
     Text = "啟靈·綻放"
@@ -11987,7 +12502,7 @@ local Text_Voice = readonly({
     Text = "就這樣腐朽吧。"
   },
   Voice_6242_AwakerVoiceContent = {
-    Text = "微笑和禮儀是一層盔甲，幫助我和其他人保持距離，遠離無趣的紛擾。至於我真實的一面......我不介意展現給您哦。"
+    Text = "微笑和禮儀是一層盔甲，幫助我和其他人保持距離，遠離無趣的紛擾。至於我真實的一面……我不介意展現給您哦。"
   },
   Voice_6242_AwakerVoiceTitle = {
     Text = "同調率·四"
@@ -11996,7 +12511,7 @@ local Text_Voice = readonly({
     Text = "同調率等級達到8解鎖"
   },
   Voice_6243_AwakerVoiceContent = {
-    Text = "思緒堆積成白色的石灰質，又被沖刷成美麗的珊瑚。它們與我融為一體，裡面跳動著我的脈搏......您願意來傾聽嗎？"
+    Text = "思緒堆積成白色的石灰質，又被沖刷成美麗的珊瑚。它們與我融合為一，裡面跳動著我的脈搏……您願意來傾聽嗎？"
   },
   Voice_6243_AwakerVoiceTitle = {
     Text = "同調率·五"
@@ -12169,7 +12684,7 @@ local Text_Voice = readonly({
     Text = "調查成功"
   },
   Voice_6274_AwakerVoiceContent = {
-    Text = "聽說來了個貧民窟的小偷，還帶著一隻胖老鼠？呵呵呵呵......看我替天行道，為主人剷除禍患！"
+    Text = "聽說來了個貧民窟的小偷，還帶著一隻胖老鼠？呵呵呵呵……看我替天行道，為主人鏟除禍患！"
   },
   Voice_6274_AwakerVoiceTitle = {
     Text = "閒話·關於詹金"
@@ -12482,7 +12997,7 @@ local Text_Voice = readonly({
     Text = "到此為止！"
   },
   Voice_6329_AwakerVoiceContent = {
-    Text = "試過將融蝕漿直接灌進身體嗎？黑色的黏液就像蝰蛇，一路纏上你的心臟，然後......砰！你的身體會炸成一團溫暖的漿水。噁心，但很有效。"
+    Text = "試過把腐蝕漿直接灌進身體裡嗎？黑色的黏液就像蝰蛇，一路纏上你的心臟，然後……砰！你的身體會炸成一團溫熱的漿水。噁心，但很有效。"
   },
   Voice_6329_AwakerVoiceTitle = {
     Text = "閒話·關於融蝕"
@@ -12515,7 +13030,7 @@ local Text_Voice = readonly({
     Text = "調查開始"
   },
   Voice_6334_AwakerVoiceContent = {
-    Text = "你的黑眼圈又重了......何必如此勞碌？你得像我一樣，學著享受閒暇的時光。"
+    Text = "你的黑眼圈又重了……何必如此勞碌？你得像我一樣，學著享受閒暇時光。"
   },
   Voice_6334_AwakerVoiceTitle = {
     Text = "啟靈·凝視"
@@ -12533,7 +13048,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到1解鎖"
   },
   Voice_6336_AwakerVoiceContent = {
-    Text = "很好......開始接近原本的模樣了。"
+    Text = "很好……開始接近原本的模樣了。"
   },
   Voice_6336_AwakerVoiceTitle = {
     Text = "啟靈·構築"
@@ -12542,7 +13057,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到11解鎖"
   },
   Voice_6337_AwakerVoiceContent = {
-    Text = "這是足以抗衡「綠色腐敗」的力量......你觸碰了不該觸碰的東西。我呢，再也不會放你離開了。"
+    Text = "這是足以抗衡「綠色腐敗」的力量……你觸碰了不該觸碰的東西。我呢，再也不會放你離開了。"
   },
   Voice_6337_AwakerVoiceTitle = {
     Text = "啟靈·綻放"
@@ -12551,7 +13066,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到15解鎖"
   },
   Voice_6338_AwakerVoiceContent = {
-    Text = "噓......清晨河谷的霞光，想必也是第一次見吧？這是對你忠誠的獎勵。"
+    Text = "噓……清晨河谷的霞光，想必也是你第一次見吧？這是對你忠誠的獎勵。"
   },
   Voice_6338_AwakerVoiceTitle = {
     Text = "啟靈·深思"
@@ -13188,7 +13703,7 @@ local Text_Voice = readonly({
     Text = "同調率等級達到6解鎖"
   },
   Voice_6438_AwakerVoiceContent = {
-    Text = "告訴您一個秘密......其實我討厭血。討厭它的顏色，討厭它的味道。但是我離不開它。\n......我將鮮血咽進食管，又全部嘔出來......我唾棄我自己。"
+    Text = "告訴您一個秘密……其實我討厭血。討厭它的顏色，討厭它的味道。但是我離不開它。\n……我將鮮血嚥進食管，又全部嘔出來……我唾棄我自己。"
   },
   Voice_6438_AwakerVoiceTitle = {
     Text = "同調率·二"
@@ -13257,7 +13772,7 @@ local Text_Voice = readonly({
     Text = "讓我出去！"
   },
   Voice_6451_AwakerVoiceContent = {
-    Text = "別這樣......"
+    Text = "別這樣……"
   },
   Voice_6451_AwakerVoiceTitle = {
     Text = "技能·一·抑鬱"
@@ -13416,7 +13931,7 @@ local Text_Voice = readonly({
     Text = "閒話·喜歡的東西"
   },
   Voice_6470_AwakerVoiceContent = {
-    Text = "皮克曼與我正在合作一些有趣的裝置藝術，探討如何通過解構視覺原始主義重構抽象表像主義......咦，奧瑞塔怎麼暈倒了？"
+    Text = "皮克曼與我正在合作一些有趣的裝置藝術，探討如何透過解構視覺原始主義重構抽象表象主義……咦，奧瑞塔怎麼暈倒了？"
   },
   Voice_6470_AwakerVoiceTitle = {
     Text = "閒話·關於奧瑞塔"
@@ -13718,7 +14233,7 @@ local Text_Voice = readonly({
     Text = "調查成功"
   },
   Voice_6525_AwakerVoiceContent = {
-    Text = "我喜歡閒逛。漫無目的的閒逛。沼澤、墓地、病房、廢棄的城堡......在這些地方，我總會收穫意外之喜。"
+    Text = "我喜歡閒逛。漫無目的地閒逛。沼澤、墓地、病房、廢棄的城堡……在這些地方，我總會收穫意外之喜。"
   },
   Voice_6525_AwakerVoiceTitle = {
     Text = "閒話·喜歡的東西"
@@ -13766,7 +14281,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到1解鎖"
   },
   Voice_6532_AwakerVoiceContent = {
-    Text = "很好......你有一雙能夠識人的慧眼。"
+    Text = "很好……你有一雙能看穿人心的慧眼。"
   },
   Voice_6532_AwakerVoiceTitle = {
     Text = "啟靈·遠眺"
@@ -13775,7 +14290,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到1解鎖"
   },
   Voice_6533_AwakerVoiceContent = {
-    Text = "珈倫的故鄉非常美麗！是位於湖中的石頭城哦。\n每逢凸月，我們會在火焰中無聲跳舞、祭祀…...\n說實話，珈倫剛來大學的時候，每天晚上都很想家，還在被窩裡偷偷哭呢。不過現在，珈倫擁有了新的家、新的家人，一切都好起來了！"
+    Text = "珈倫的故鄉非常美麗！是位於湖中的石頭城哦。\n每逢凸月，我們會在火焰中無聲跳舞、祭祀……\n說實話，珈倫剛來大學的時候，每天晚上都很想家，還會躲在被窩裡偷偷哭呢。不過現在，珈倫有了新的家、新的家人，一切都好起來了！"
   },
   Voice_6533_AwakerVoiceTitle = {
     Text = "同調率·五"
@@ -14044,7 +14559,7 @@ local Text_Voice = readonly({
     Text = "閒話·關於彌薩格大學"
   },
   Voice_6576_AwakerVoiceContent = {
-    Text = "這感覺真奇怪......我是不是快死了？不，救救我！不要！！！"
+    Text = "這感覺真奇怪……我是不是快死了？不，救救我！不要！！！"
   },
   Voice_6576_AwakerVoiceTitle = {
     Text = "啟靈·遠眺"
@@ -14179,7 +14694,7 @@ local Text_Voice = readonly({
     Text = "防禦·躁狂"
   },
   Voice_6603_AwakerVoiceContent = {
-    Text = "雷婭是誰？哦，那個求我揍她的女人。哈哈，有點意思......這裡也沒那麼無聊嘛。"
+    Text = "雷婭是誰？哦，那個求我揍她的女人。哈哈，有點意思……這裡也沒那麼無聊嘛。"
   },
   Voice_6603_AwakerVoiceTitle = {
     Text = "閒話·關於雷婭"
@@ -14634,7 +15149,7 @@ local Text_Voice = readonly({
     Text = "閒話·關於融蝕"
   },
   Voice_6680_AwakerVoiceContent = {
-    Text = "蟄伏千年的等待，這一刻終於來臨......我才是非利士人唯一的主宰！"
+    Text = "蟄伏千年的等待，這一刻終於來臨……我才是非利士人唯一的主宰！"
   },
   Voice_6680_AwakerVoiceTitle = {
     Text = "啟靈·綻放"
@@ -14643,7 +15158,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到15解鎖"
   },
   Voice_6681_AwakerVoiceContent = {
-    Text = "剛才走過的，是深海的混種麼？唔......看看這挺直的脊樑吧，今夜我就要見到他匍匐跪地的模樣。"
+    Text = "剛才走過的，是深海的混種麼？唔……看看這挺直的脊梁吧，今夜我就要見到他匍匐跪地的模樣。"
   },
   Voice_6681_AwakerVoiceTitle = {
     Text = "閒話·關於凱刻斯"
@@ -16640,7 +17155,7 @@ local Text_Voice = readonly({
     Text = "啟靈等級達到11解鎖"
   },
   Voice_95399_AwakerVoiceContent = {
-    Text = "來守密人，坐過來點，現在顯得太生分了。\n你知道麼，當第一次見到你時，我從未想過有朝一日，可以在你這裡卸下那被稱作殘忍和冷酷的外殼。有些可笑對吧，兇名赫赫的爆燃之主，卻渴望得到一位可以傾訴真心的家人。\n答應我，如果那天你撐不住了……就在心裡呼喚吾之名諱，吾會帶著你一同，前往吾之國度。雖然這只能延緩一切的到來，但起碼在最後的時刻，你可以在吾懷裡，好好地休息一下了。"
+    Text = "來，守密人，坐過來點，現在顯得太生分了。\n你知道麼，當第一次見到你時，我從未想過有朝一日，可以在你這裡卸下那被稱作殘忍和冷酷的外殼。有些可笑對吧，凶名赫赫的爆燃之主，卻渴望得到一位可以傾訴真心的家人。\n答應我，如果哪天你撐不住了……就在心裡呼喚吾之名諱，吾會帶著你一同，前往吾之國度。雖然這只能延緩一切的到來，但起碼在最後的時刻，你可以在吾懷裡，好好地休息一下了。"
   },
   Voice_95399_AwakerVoiceTitle = {
     Text = "同調率·五"

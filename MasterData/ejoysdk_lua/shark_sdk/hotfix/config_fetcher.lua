@@ -46,13 +46,11 @@ function M.parse_config_from_path(file_path)
 end
 
 function M.parse_local_config()
-  do return M.parse_config_from_path, M.get_config_file_path() end
-  return M.parse_config_from_path, M.get_config_file_path()
+  return M.parse_config_from_path(M.get_config_file_path())
 end
 
 function M.parse_downloaded_config()
-  do return M.parse_config_from_path, M.get_config_temp_path() end
-  return M.parse_config_from_path, M.get_config_temp_path()
+  return M.parse_config_from_path(M.get_config_temp_path())
 end
 
 function M.diff_hotfix_list(old_list, new_list)

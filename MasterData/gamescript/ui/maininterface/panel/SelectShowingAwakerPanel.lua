@@ -32,18 +32,15 @@ function SelectShowingAwakerPanel:OnBind(binder)
     local awakerData = AwakerDataUtils.GetAwakerData(self.model.curSelectAwakerTid)
     if awakerData.createTime then
       local y, m, d = TimeUtils.GetTimestampYmdHMS(awakerData.createTime)
-      do return LT.Text, string.format("%s/%s/%s", y, m, d) end
-      return LT.Text, string.format("%s/%s/%s", y, m, d)
+      return LT.Text(string.format("%s/%s/%s", y, m, d))
     end
     return ""
   end)
   binder:BindToText(self.ui.Text_Lv, function()
-    do return AwakerDataUtils.GetAwakerLikeLevel end
-    return AwakerDataUtils.GetAwakerLikeLevel, self.model.curSelectAwakerTid
+    return AwakerDataUtils.GetAwakerLikeLevel(self.model.curSelectAwakerTid)
   end)
   binder:BindToText(self.ui.Text_CurRate, function()
-    do return self.model.GetAwakerLike end
-    return self.model.GetAwakerLike, self.model
+    return self.model:GetAwakerLike()
   end)
   binder:BindToText(self.ui.Text_NextRate, function()
     return "/" .. self.model:GetNextAwakerLike()

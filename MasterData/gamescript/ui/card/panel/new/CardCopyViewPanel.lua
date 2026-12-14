@@ -15,8 +15,7 @@ function CardCopyViewPanel:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Copy, System.fn(self, self.OnClickCopy), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Event_CopyCard_String_3"
+    return LT.Text("Event_CopyCard_String_3")
   end)
   self.tips.value = CardDataUtils.GetCardKeywordTips(self.tid)
   binder:BindToCircularListView(self.ui.ScrollView_Tips_List, function()

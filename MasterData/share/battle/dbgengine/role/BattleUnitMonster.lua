@@ -11,8 +11,10 @@ function BattleUnitMonster:OnInit()
   local DT = self.battleEngine.battleDT
   self.configData = DT.MonsterConfig[self.tid]
   self.monsterBehaviorComp = self:AddBattleComponent(MonsterBehaviorComp, self.battleEngine)
-  self.tagManager:InitTagState()
-  self:InitTagConfig()
+  if not self.battleEngine.recovering then
+    self.tagManager:InitTagState()
+    self:InitTagConfig()
+  end
 end
 
 function BattleUnitMonster:InitTagConfig()
@@ -45,8 +47,7 @@ function BattleUnitMonster:GetSpineName()
   if not animationConfig then
     return
   end
-  do return PathUtils.GetBaseName end
-  return PathUtils.GetBaseName, animationConfig.spineName
+  return PathUtils.GetBaseName(animationConfig.spineName)
 end
 
 function BattleUnitMonster:OnAfterInit_PVE()
@@ -69,8 +70,7 @@ end
 
 function BattleUnitMonster:GetBattleLogName()
   local cfg = self.battleEngine.battleDT.MonsterConfig[self.tid]
-  do return string.format, "[怪物-位置%s-%s]", (self:GetBattleFieldPos()) end
-  return string.format, "[怪物-位置%s-%s]", self:GetBattleFieldPos(), cfg.CnID
+  return string.format("[怪物-位置%s-%s]", self:GetBattleFieldPos(), cfg.CnID)
 end
 
 function BattleUnitMonster:OnBoutBegin_PVE()
@@ -143,6 +143,11 @@ end
 function BattleUnitMonster:ChangeName(showNameKey)
   self.data.showName = showNameKey
   self.battleEngine.recordMgr:OnMonsterChangeName(self.uid, showNameKey)
+end
+
+function BattleUnitMonster:ChangeMiniIcon(miniIcon)
+  self.data.miniIcon = miniIcon
+  self.battleEngine.recordMgr:OnMonsterChangeMiniIcon(self.uid, miniIcon)
 end
 
 function BattleUnitMonster:OnSnapShot()

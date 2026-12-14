@@ -120,6 +120,9 @@ local Text_CommonID = readonly({
   CommonID_Card_Imagery_Desc = {
     Text = "Hình tượng"
   },
+  CommonID_Card_Inscription_Desc = {
+    Text = "Thẻ minh văn"
+  },
   CommonID_Card_KeeperSkill_Desc = {
     Text = "Lệnh khóa"
   },
@@ -128,6 +131,9 @@ local Text_CommonID = readonly({
   },
   CommonID_Card_Skill_Desc = {
     Text = "Thẻ kỹ năng"
+  },
+  CommonID_Card_StarSign_Desc = {
+    Text = "Thẻ chiêm tinh"
   },
   CommonID_Card_State_Desc = {
     Text = "Lá bài trạng thái"
@@ -480,6 +486,7 @@ local Text_CommonID = readonly({
   CommonID_MessagePush_Desc = {
     Text = "Thông báo đẩy tin"
   },
+  CommonID_Message_Desc = {Text = "Tin nhắn"},
   CommonID_Middle_Desc = {Text = "Trung"},
   CommonID_Modify_Desc = {
     Text = "Nhấn để chỉnh sửa"
@@ -584,6 +591,9 @@ local Text_CommonID = readonly({
   },
   CommonID_StageDropAdd_Desc = {
     Text = "Bản sao tăng số lượng phần thưởng"
+  },
+  CommonID_StageGroupAllClear_Desc = {
+    Text = "Điều kiện hoàn thành nhiệm vụ: Hoàn thành các màn chơi trong một phạm vi nhất định của chương được chỉ định; nếu không chỉ định màn chơi thì có nghĩa là hoàn thành toàn bộ nhóm màn chơi\nTham số 1: ID nhóm màn chơi\nTham số 2: Màn chơi.Sequence"
   },
   CommonID_Switch_Desc = {
     Text = "Công tắc"

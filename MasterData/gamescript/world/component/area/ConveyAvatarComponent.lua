@@ -145,8 +145,7 @@ function ConveyAvatarComponent:DestroyAvatar()
 end
 
 function ConveyAvatarComponent:FindGameObject(obj, name)
-  do return UIRootMgr.FindChild, obj.transform end
-  return UIRootMgr.FindChild, obj.transform, name
+  return UIRootMgr.FindChild(obj.transform, name)
 end
 
 function ConveyAvatarComponent:OnDestroy()

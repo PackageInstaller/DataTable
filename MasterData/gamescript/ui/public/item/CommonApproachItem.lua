@@ -26,8 +26,7 @@ function CommonApproachItem:OnBind(binder)
     return CommonDefine.ColorType.Dark
   end)
   binder:BindToVisible(self.ui.Group_Select, function()
-    do return FuncJumpManager.Instance.CanJump, FuncJumpManager.Instance, self.itemGetsId end
-    return FuncJumpManager.Instance.CanJump, FuncJumpManager.Instance, self.itemGetsId, self.itemTid
+    return FuncJumpManager.Instance:CanJump(self.itemGetsId, self.itemTid)
   end)
   binder:BindToVisible(self.ui.Image_Arrow, function()
     return not self.justShow

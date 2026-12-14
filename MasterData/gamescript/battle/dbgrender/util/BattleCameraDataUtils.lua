@@ -30,8 +30,7 @@ function BattleCameraDataUtils.GetBattleKey(data)
   if n then
     return n
   end
-  do return BattleCameraDataUtils.HashString, tostring(battleUuid) end
-  return BattleCameraDataUtils.HashString, tostring(battleUuid)
+  return BattleCameraDataUtils.HashString(tostring(battleUuid))
 end
 
 function BattleCameraDataUtils.IsSameBattle(a, b)
@@ -53,16 +52,14 @@ function BattleCameraDataUtils.IsSameBattleAsCurrent(data)
   if not (bg and bg.battleData) or not data then
     return false
   end
-  do return BattleCameraDataUtils.IsSameBattle, data end
-  return BattleCameraDataUtils.IsSameBattle, data, bg.battleData
+  return BattleCameraDataUtils.IsSameBattle(data, bg.battleData)
 end
 
 function BattleCameraDataUtils.CameraNameToId(cameraName)
   if not cameraName or "" == cameraName then
     return 0
   end
-  do return BattleCameraDataUtils.HashString end
-  return BattleCameraDataUtils.HashString, cameraName
+  return BattleCameraDataUtils.HashString(cameraName)
 end
 
 function BattleCameraDataUtils.FindCameraNameById(sceneHelper, cameraId)
@@ -218,8 +215,7 @@ function BattleCameraDataUtils.GetSavedCameraNameFromServer(sceneHelper)
     return nil
   end
   local cameraId = ClientDataUtils.GetClientSubData(cd.ClientSubKey.LastBattleCameraId, 0)
-  do return BattleCameraDataUtils.FindCameraNameById, sceneHelper end
-  return BattleCameraDataUtils.FindCameraNameById, sceneHelper, cameraId
+  return BattleCameraDataUtils.FindCameraNameById(sceneHelper, cameraId)
 end
 
 function BattleCameraDataUtils.GetSavedCameraName(sceneHelper)

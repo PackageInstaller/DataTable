@@ -77,6 +77,15 @@ local Text_Charge = readonly({
   Charge_140509_Name = {
     Text = "Тройной счастливый мешочек (защита) hk"
   },
+  Charge_153709_Name = {
+    Text = "специальный эликсир"
+  },
+  Charge_153710_Name = {
+    Text = "Подарочная Карта бесформенного"
+  },
+  Charge_153711_Name = {
+    Text = "Купон розового золота"
+  },
   Charge_18362_Name = {
     Text = "Наблюдение Луны"
   },

@@ -113,8 +113,7 @@ end
 function ActivityDrawPrizeModel:GetCoreResetRemainTime(lotteryTid)
   local resetTime = self:GetPrizePoolDataByField("resetTime", lotteryTid)
   local coreResetTime = self:GetLotteryCfgByField("ResetTimes", lotteryTid)
-  do return math.max, 0 end
-  return math.max, 0, coreResetTime - resetTime
+  return math.max(0, coreResetTime - resetTime)
 end
 
 function ActivityDrawPrizeModel:GetPrizePoolRemainResetTime(lotteryTid, rewardType)
@@ -188,7 +187,7 @@ function ActivityDrawPrizeModel:InitAllPrizePoolDataByCfg()
         end
       end
     end
-    self:SetPrizePoolData(cfg.ID, self:CreateDrawPrizePoolData(cfg.ID, cfg.ResetTimes, prizeDataGroup))
+    self:SetPrizePoolData(cfg.ID, self:CreateDrawPrizePoolData(cfg.ID, 0, prizeDataGroup))
   end
 end
 
@@ -221,6 +220,7 @@ function ActivityDrawPrizeModel:UpdateAllPrizePoolDataBySvrData(svrData)
   end
   self:UpdateViewData()
   self:LocalNotify(NotifyId.OnActivityLotteryDataUpdated)
+  self:Notify(NotifyId.OnActivityLotteryDataSynced)
 end
 
 function ActivityDrawPrizeModel:UpdateAllLotteryMultipleDrawTimes(svrData)
@@ -242,8 +242,7 @@ function ActivityDrawPrizeModel:GetLotteryMultiDropTime(lotteryTid)
   local nomarlRemain, _ = ActivityDrawPrizeModel.Instance:GetPrizePoolRemainResetTime(lotteryTid, CommonDefine.LotteryRewardType.Normal)
   local coreRemain, _ = ActivityDrawPrizeModel.Instance:GetPrizePoolRemainResetTime(lotteryTid, CommonDefine.LotteryRewardType.Core)
   local allRemain = nomarlRemain + coreRemain
-  do return math.min, allRemain end
-  return math.min, allRemain, self:GetLotteryCfgByField("MultipleDraw", lotteryTid) or 0, self, "MultipleDraw", lotteryTid
+  return math.min(allRemain, self:GetLotteryCfgByField("MultipleDraw", lotteryTid) or 0)
 end
 
 function ActivityDrawPrizeModel:GetLotteryCfg(tid)
@@ -267,18 +266,15 @@ end
 
 function ActivityDrawPrizeModel:GetPrizePoolRemainLimit(tid, rewardType)
   local prizeDataGroup = self:GetPrizePoolDataByField("prizeDataGroup", tid)
-  do return self.GetRemainLimitByPrizeDatas, self, prizeDataGroup end
-  return self.GetRemainLimitByPrizeDatas, self, prizeDataGroup, rewardType
+  return self:GetRemainLimitByPrizeDatas(prizeDataGroup, rewardType)
 end
 
 function ActivityDrawPrizeModel:GetPrizePoolCanReset(tid)
   local coreResetRemainTime = ActivityDrawPrizeModel.Instance:GetCoreResetRemainTime(tid)
   if coreResetRemainTime > 0 then
-    do return self.GetPrizePoolCanResetWhenHaveCoreReset, self end
-    return self.GetPrizePoolCanResetWhenHaveCoreReset, self, tid
+    return self:GetPrizePoolCanResetWhenHaveCoreReset(tid)
   end
-  do return self.GetPrizePoolCanResetWhenNoCoreReset, self end
-  return self.GetPrizePoolCanResetWhenNoCoreReset, self, tid
+  return self:GetPrizePoolCanResetWhenNoCoreReset(tid)
 end
 
 function ActivityDrawPrizeModel:GetPrizePoolCanResetWhenHaveCoreReset(tid)
@@ -286,8 +282,7 @@ function ActivityDrawPrizeModel:GetPrizePoolCanResetWhenHaveCoreReset(tid)
   if not resetContition then
     return false
   end
-  do return self._CheckResetConditionComplete, self, resetContition end
-  return self._CheckResetConditionComplete, self, resetContition, tid
+  return self:_CheckResetConditionComplete(resetContition, tid)
 end
 
 function ActivityDrawPrizeModel:GetPrizePoolCanResetWhenNoCoreReset(tid)
@@ -295,8 +290,7 @@ function ActivityDrawPrizeModel:GetPrizePoolCanResetWhenNoCoreReset(tid)
   if not resetContition then
     return false
   end
-  do return self._CheckResetConditionComplete, self, resetContition end
-  return self._CheckResetConditionComplete, self, resetContition, tid
+  return self:_CheckResetConditionComplete(resetContition, tid)
 end
 
 function ActivityDrawPrizeModel:_CheckResetConditionComplete(resetContition, tid)
@@ -346,8 +340,7 @@ function ActivityDrawPrizeModel:GetPrizePoolOpenCountDown(tid)
     return rst
   end
   local curTs = TimeUtils.GetServerTime()
-  do return math.max, 0 end
-  return math.max, 0, openTs - curTs
+  return math.max(0, openTs - curTs)
 end
 
 function ActivityDrawPrizeModel:GetPrizePoolCloseCountDown(tid)
@@ -357,8 +350,7 @@ function ActivityDrawPrizeModel:GetPrizePoolCloseCountDown(tid)
     return rst
   end
   local curTs = TimeUtils.GetServerTime()
-  do return math.max, 0 end
-  return math.max, 0, closeTs - curTs
+  return math.max(0, closeTs - curTs)
 end
 
 function ActivityDrawPrizeModel:CreateDrawPrizePoolData(tid, resetTime, prizeDataGroup)

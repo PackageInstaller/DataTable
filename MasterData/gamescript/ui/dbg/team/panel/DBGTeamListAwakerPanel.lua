@@ -16,8 +16,7 @@ function DBGTeamListAwakerPanel:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Select, System.fn(self, self.OnClickChoose), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Formation_Administration_Sure_Btn"
+    return LT.Text("Formation_Administration_Sure_Btn")
   end, nil, nil, nil)
   binder:BindNormalListView(self.ui.ScrollView_Team, function()
     return self.model.allTeamList
@@ -34,8 +33,7 @@ function DBGTeamListAwakerPanel:OnBind(binder)
   end
   binder:BindButtonClick(self.ui.Btn_Mask, System.fn(self, self.Close))
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, "Formation_Administration_Title_String"
+    return LT.Text("Formation_Administration_Title_String")
   end)
 end
 

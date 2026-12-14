@@ -25,7 +25,7 @@ local Text_Lottery = readonly({
     Text = "Issız Sunu"
   },
   Lottery_125044_Name = {
-    Text = "Issız Sunu"
+    Text = "Oyma Sunu Masası"
   },
   Lottery_125044_RuleContent = {
     Text = "<Title:Introduction>\n1. Her \"Sunu\", 750 \"Armut Şurubu Şekeri\" tüketir ve \"Issız Sunu\"dan rastgele beş eşya ödülü verir.\n2. \"Issız Sunu\"dan gelen eşya ödülleri iki türe ayrılır: \"Özel Eşyalar\" ve \"Sıradan Eşyalar\". Sıfırlama sırasında, özel eşya ödüllerinin kalan miktarı azami sınıra sıfırlanabilir. Özel kurallar aşağıdaki gibidir:\n(1) İlk 5 sıfırlama için: Hiç \"Özel Eşya\" kalmadığında, Koruyucu sıfırlama yapmayı seçebilir. Sıfırlamanın ardından hem \"Özel Eşyalar\"ın hem de \"Sıradan Eşyalar\"ın kalan miktarları azami sınıra sıfırlanır; ya da Koruyucu takas etmeye devam etmeyi seçebilir. Hiç \"Sıradan Eşya\" kalmadığında, takasa devam edebilmek için mutlaka sıfırlama yapılmalıdır.\n(2) 6. sıfırlamadan itibaren: Yalnızca hiç \"Sıradan Eşya\" kalmadığında sıfırlama yapılabilir; bu sıfırlama, \"Sıradan Eşyalar\"ın kalan miktarını azami sınıra döndürür ve \"Özel Eşyalar\" artık sıfırlanmaz."
@@ -90,24 +90,6 @@ local Text_Lottery = readonly({
   Lottery_141554_Name = {
     Text = "Beyaz Lütuf"
   },
-  Lottery_143761_DrawBtnText = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Lottery_143761_DrawTitle = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Lottery_143761_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Lottery_143761_RuleContent = {
-    Text = "<Title:Tanıtım>\n1, Her takas \"Geçici\"/\"Geçici\"/\"Geçici\" × 750 tüketir ve \"Geçici\" deki beş eşya ödülünü rastgele kazandırır.\n2, Her \"Geçici\" nin eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olmak üzere iki türe ayrılır; sıfırlama sırasında özel eşya ödüllerinin kalan miktarı üst sınıra sıfırlanabilir, ayrıntılı kurallar şöyledir:\n(1)İlk 2 sıfırlamada: \"Özel Eşyalar\"ın kalan miktarı tükendiğinde, Koruyucu sıfırlamayı seçebilir; sıfırlamanın ardından \"Özel Eşyalar\" ve \"Sıradan Eşyalar\"ın kalan miktarı üst sınıra sıfırlanır. Ayrıca takasa devam etmeyi de seçebilir; \"Sıradan Eşyalar\"ın da kalan miktarı tükendiğinde, takasa devam edebilmek için sıfırlama yapılması zorunludur.\n(2)3. sıfırlamadan itibaren: Sıfırlama yalnızca \"Sıradan Eşyalar\"ın kalan miktarı tükendiğinde yapılabilir; sıfırlama \"Sıradan Eşyalar\"ın kalan miktarını üst sınıra sıfırlar, \"Özel Eşyalar\" artık sıfırlanmaz."
-  },
-  Lottery_143762_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Lottery_143763_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
   Lottery_147104_Name = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
@@ -125,6 +107,24 @@ local Text_Lottery = readonly({
   },
   Lottery_147106_Name = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Lottery_151581_Name = {
+    Text = "Ölüm Bizi Ayırana Dek"
+  },
+  Lottery_151582_DrawBtnText = {
+    Text = "İksir Hazırla"
+  },
+  Lottery_151582_DrawTitle = {
+    Text = "İksir Kazanı"
+  },
+  Lottery_151582_Name = {
+    Text = "Ölümcül Hesaplaşma"
+  },
+  Lottery_151582_RuleContent = {
+    Text = "<Title:Giriş>\n1. Her takasta \"Kara Kurbağa Kralı Jetonu\" / \"Solgun Kurbağa Kralı Jetonu\" / \"Kurbağa Güzeli Jetonu\" × 750 tüketilir ve \"İksir Kazanı\" içindeki beş eşyadan rastgele ödül kazanılır.\n2. Her \"İksir Kazanı\"nın eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olmak üzere ikiye ayrılır. Sıfırlama sırasında \"Özel Eşyalar\" ödüllerinin kalan miktarı üst sınıra sıfırlanabilir. Kurallar şöyledir:\n（1）İlk 2 sıfırlama: \"Özel Eşyalar\" kalmadığında Koruyucu sıfırlama seçebilir; sıfırlama yapıldığında \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" kalan miktarları üst sınıra sıfırlanır. Ya da takasa devam etmeyi seçebilir; \"Sıradan Eşyalar\" da kalmadığında takasa devam etmek için sıfırlama yapılmalıdır.\n（2）3. sıfırlamadan itibaren: Yalnızca \"Sıradan Eşyalar\" kalmadığında sıfırlama yapılabilir; sıfırlama \"Sıradan Eşyalar\" kalan miktarını üst sınıra çıkarır, \"Özel Eşyalar\" artık sıfırlanmaz."
+  },
+  Lottery_151583_Name = {
+    Text = "Şehidin Hamlesi"
   },
   Lottery_44279_DrawBtnText = {
     Text = "Ödüller Takası"
@@ -276,13 +276,13 @@ local Text_Lottery = readonly({
     Text = "Rapor Gönder"
   },
   Lottery_79567_DrawTitle = {
-    Text = "Nöroterapi odası"
+    Text = "Nöroterapi Odası"
   },
   Lottery_79567_Name = {
-    Text = "Nöroterapi odası"
+    Text = "Nöroterapi Odası"
   },
   Lottery_79567_RuleContent = {
-    Text = "<Title:Tanıtım>\n1. Her \"Rapor Gönder\" işlemi, \"Nöro Tedavi Odası\" ndan rastgele beş eşya ödülü elde etmek için 1000 \"Teşhis Raporu\" tüketir.\n2. \"Nöro Tedavi Odası\" ndaki ödüller \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak sınıflandırılır. Sıfırlama, özel eşyaların stokunu maksimuma yeniler. Ayrıntılı kurallar şöyledir:\n(1) İlk 5 Sıfırlama: \"Özel Eşyalar\" tükendiğinde, Gözetmen sıfırlama yaparak hem \"Özel Eşyalar\"ı hem de \"Sıradan Eşyalar\"ı tamamen yenileyebilir; ayrıca Gözetmen, \"Sıradan Eşyalar\" da tükenene kadar takasa devam edebilir, ardından sıfırlayıp takasa devam eder.\n(2) 6. Sıfırlamadan İtibaren: Gözetmen yalnızca \"Sıradan Eşyalar\" tükendikten sonra sıfırlama yapabilir. Sıfırlama yalnızca \"Sıradan Eşyalar\"ı yeniler; \"Özel Eşyalar\" artık yenilenmez."
+    Text = "<Title:Tanıtım>\n1. Her \"Rapor Gönder\", \"Nöro Tedavi Odası\"ndan rastgele beş eşya ödülü elde etmek için 1000 \"Teşhis Raporu\" tüketir.\n2. \"Nöro Tedavi Odası\"ndaki ödüller \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak kategorize edilir. Sıfırlama, özel eşyaların stoğunu maksimuma yeniler. Belirli kurallar şu şekildedir:\n(1) İlk 5 Sıfırlama: \"Özel Eşyalar\" tükendiğinde Koruyucu, hem \"Özel Eşyalar\"ı hem de \"Sıradan Eşyalar\"ı tamamen yenilemek için sıfırlayabilir; Koruyucu ayrıca \"Sıradan Eşyalar\" da tükenene kadar takas yapmaya devam edebilir ve ardından takasa devam etmek için sıfırlayabilir.\n(2)6. Sıfırlamadan İtibaren: Koruyucu yalnızca \"Sıradan Eşyalar\" tükendikten sonra sıfırlayabilir. Sıfırlama yalnızca \"Sıradan Eşyalar\"ı yeniler; \"Özel Eşyalar\" artık yenilenmez."
   },
   Lottery_81263_DrawBtnText = {
     Text = "Flamaları Teslim Et"

@@ -34,8 +34,7 @@ end
 function ActivityAchievementPanel:BindOneKeyVisible()
   self.binder:SetActive(self.ui.Btn_OneKey, true)
   self.binder:BindToVisible(self.ui.Btn_OneKey, function()
-    do return self.IsHaveRewards end
-    return self.IsHaveRewards, self
+    return self:IsHaveRewards()
   end)
 end
 
@@ -154,8 +153,7 @@ function ActivityAchievementPanel:BindTabView()
     cBinder:SetText(ui.Text_Title, LT.Text(taskCfg.Desc))
     cBinder:BindToText(ui.Text_Progress, function()
       local completeCount, totalCount = self:GetParentTaskProgress(parentTaskId)
-      do return string.format, "%s/%s", completeCount end
-      return string.format, "%s/%s", completeCount, totalCount
+      return string.format("%s/%s", completeCount, totalCount)
     end)
     cBinder:BindZ1Button(ui.uiNode, function()
       self.selectedTaskId.value = parentTaskId

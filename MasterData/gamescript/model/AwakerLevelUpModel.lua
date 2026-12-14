@@ -12,20 +12,17 @@ local function createAwakerLevelUpModellState(awakerModel)
     if state.level == state.targetLevel then
       btnTextKey = "Common_Button_Confirm"
     end
-    do return LT.Text end
-    return LT.Text, btnTextKey
+    return LT.Text(btnTextKey)
   end
   
   function state.level()
-    do return state.awakerModel.GetAwakerLevel, state.awakerModel, state:GetBaseTypeAwakerId() end
-    return state.awakerModel.GetAwakerLevel, state.awakerModel, state:GetBaseTypeAwakerId()
+    return state.awakerModel:GetAwakerLevel(state:GetBaseTypeAwakerId())
   end
   
   state.targetLevel = 0
   
   function state.exp()
-    do return state.awakerModel.GetAwakerExp, state.awakerModel, state:GetBaseTypeAwakerId() end
-    return state.awakerModel.GetAwakerExp, state.awakerModel, state:GetBaseTypeAwakerId()
+    return state.awakerModel:GetAwakerExp(state:GetBaseTypeAwakerId())
   end
   
   function state.maxLevel()
@@ -69,8 +66,7 @@ local function createAwakerLevelUpModellState(awakerModel)
   
   function state.improveAttrList()
     local awakerId = state:GetBaseTypeAwakerId()
-    do return AwakerDataUtils.GetAwakerLevelChangeAttrImprove, awakerId, state.level end
-    return AwakerDataUtils.GetAwakerLevelChangeAttrImprove, awakerId, state.level, state.targetLevel
+    return AwakerDataUtils.GetAwakerLevelChangeAttrImprove(awakerId, state.level, state.targetLevel)
   end
   
   function state.tSlotDatas()
@@ -110,8 +106,7 @@ local function createAwakerLevelUpModellViews(data)
   local views = {}
   
   function views:GetExpIcon()
-    do return ItemDataUtils.GetSmallIcon end
-    return ItemDataUtils.GetSmallIcon, CommonDefine.CurrencyType.AwakerUpgradeExp
+    return ItemDataUtils.GetSmallIcon(CommonDefine.CurrencyType.AwakerUpgradeExp)
   end
   
   function views:GetBaseTypeAwakerId()
@@ -131,15 +126,13 @@ local function createAwakerLevelUpModellViews(data)
   end
   
   function views:GetTotalCurrencyCost()
-    do return AwakerDataUtils.CalcLevelUpCoinCost end
-    return AwakerDataUtils.CalcLevelUpCoinCost, data.needExp
+    return AwakerDataUtils.CalcLevelUpCoinCost(data.needExp)
   end
   
   function views:GetTotalOriCost()
     local rate = DT.GetConstant("AwakerExpCoinRatio") or 0
     local billableExp = AwakerDataUtils.CalcLevelUpBillableExp(data.needExp)
-    do return math.floor end
-    return math.floor, billableExp * rate
+    return math.floor(billableExp * rate)
   end
   
   function views:Get_ItemUsedProvide_Exp()

@@ -27,7 +27,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Diyar Ustalığı +12"
   },
   TrinketSuitEffect_18337_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Takıma Özel>: Bir sonraki savaşın başında, kullananın SLD’sinin %12’sine eşit GÜÇ kazan. Mevcut Diyar Aequor ise, etki şu şekilde değişir: \"Tur başında, (50 + 0.25 * takımın Diyar Ustalığı)% ihtimalle 1 yığın Dokunaç Toplanması kazan. Olasılık %100’ü aşarsa birden fazla yığın kazanılabilir ve Reis Savaşı sırasında bu ihtimal ikiye katlanır.\""
+    Text = "<TeamUnique:Takım Özgünlüğü>: Savaş başlangıcında kullanan, kendi SLD değerinin %12'sine eşit KUV kazanır. Mevcut Diyar Aequor ise bunun yerine şu etkiyi kazanır: \"Her turun başlangıcında %(50 + 0.25 × takımın Diyar Ustalığı) şansla 1 yığın Dokunaç Toplanması kazanılır. Bu şans %100'ü aşarsa birden fazla yığın kazanılabilir. Bu şans Patron Savaşlarında iki katına çıkar.\""
   },
   TrinketSuitEffect_18338_Name = {
     Text = "Lanetli Tavşan"

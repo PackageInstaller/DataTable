@@ -91,20 +91,17 @@ end
 
 function M.get_pkg_res_path()
   local si = require("ejoysdk_lua.res.startup.interceptors.split_pkg_interceptor")
-  do return end
-  return si.get_pkg_res_path
+  return si.get_pkg_res_path()
 end
 
 function M.check_pkg_res_path()
   local si = require("ejoysdk_lua.res.startup.interceptors.split_pkg_interceptor")
-  do return end
-  return si.check_pkg_res_path
+  return si.check_pkg_res_path()
 end
 
 function M.get_removed_res_list()
   local si = require("ejoysdk_lua.res.startup.interceptors.split_pkg_interceptor")
-  do return end
-  return si.get_removed_res_list
+  return si.get_removed_res_list()
 end
 
 return M

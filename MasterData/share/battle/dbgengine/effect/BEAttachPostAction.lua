@@ -37,8 +37,7 @@ function BEAttachPostAction:DoEffect()
   end
   self.totalEffectTimes = useTimes
   self.leftEffectTimes = self.totalEffectTimes
-  do return self.DoMultiEffect end
-  return self.DoMultiEffect, self, "BEAttachPostAction no targets {skillTid}", skillTid
+  return self:DoMultiEffect()
 end
 
 function BEAttachPostAction:__DoMultiEffect()

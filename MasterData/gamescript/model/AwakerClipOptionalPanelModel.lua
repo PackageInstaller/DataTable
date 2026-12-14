@@ -5,8 +5,7 @@ local function createAwakerClipOptionalPanelState(itemTid)
   
   function state.showAwakerGroup()
     local itemCfg = DT.Item[itemTid]
-    do return ItemDataUtils.GetUseAwakerChipList end
-    return ItemDataUtils.GetUseAwakerChipList, itemCfg.SpParam[1]
+    return ItemDataUtils.GetUseAwakerChipList(itemCfg.SpParam[1])
   end
   
   state.curSelectAwakerClipTid = nil

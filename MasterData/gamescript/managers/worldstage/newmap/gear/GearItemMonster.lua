@@ -53,7 +53,7 @@ function GearItemMonster:OnGearItemHandle(data)
     stageComp:EndFirstBattle()
   else
     local sceneType = CommonDefine.SceneType.Copies
-    UIManager.Instance:RegisterPanelClose(Urls.WorldStageRelicThreeSelectPanel, System.fn(self, self.GearMonsterAfterTrigger))
+    UIManager.Instance:RegisterPanelClose(Urls.WorldStageRelicThreeSelectView, System.fn(self, self.GearMonsterAfterTrigger))
     UIManager.Instance:RegisterPanelClose(Urls.SummonNewItemPanel, System.fn(self, self.GearMonsterAfterTrigger))
     CopyDataUtils.HandleGearBattleResult(data, sceneType, System.fn(self, self.GearMonsterAfterTrigger))
   end
@@ -70,7 +70,7 @@ function GearItemMonster:AfterTrigger()
   end
   print("[Stage]GearMonsterAfterTrigger", debug.traceback())
   UIManager.Instance:RegisterPanelClose(Urls.CardFeatureInfoPanel, System.fn(self, self.GearMonsterAfterTrigger))
-  UIManager.Instance:RegisterPanelClose(Urls.WorldStageRelicShowPanel, System.fn(self, self.GearMonsterAfterTrigger))
+  UIManager.Instance:RegisterPanelClose(Urls.WorldStageRelicShowView, System.fn(self, self.GearMonsterAfterTrigger))
   TimerManager.Instance:StopTimer(self.safeTimer)
   self.safeTimer = TimerManager.Instance:CreateTimer(2, 0, nil, function()
     self:ClearPanelCloseCb()
@@ -98,11 +98,11 @@ function GearItemMonster:GearMonsterAfterTrigger()
 end
 
 function GearItemMonster:ClearPanelCloseCb()
-  UIManager.Instance:RemovePanelCloseCb(Urls.WorldStageRelicThreeSelectPanel, System.fn(self, self.GearMonsterAfterTrigger))
+  UIManager.Instance:RemovePanelCloseCb(Urls.WorldStageRelicThreeSelectView, System.fn(self, self.GearMonsterAfterTrigger))
   UIManager.Instance:RemovePanelCloseCb(Urls.SummonNewItemPanel, System.fn(self, self.GearMonsterAfterTrigger))
   UIManager.Instance:RemovePanelCloseCb(Urls.CardFeatureInfoPanel, System.fn(self, self.GearMonsterAfterTrigger))
-  UIManager.Instance:RemovePanelCloseCb(Urls.WorldStageRelicShowPanel, System.fn(self, self.GearMonsterAfterTrigger))
-  UIManager.Instance:RemovePanelCloseCb(Urls.WorldStageBattleRewardPanel, System.fn(self, self.GearMonsterAfterTrigger))
+  UIManager.Instance:RemovePanelCloseCb(Urls.WorldStageRelicShowView, System.fn(self, self.GearMonsterAfterTrigger))
+  UIManager.Instance:RemovePanelCloseCb(Urls.WorldStageBattleRewardView, System.fn(self, self.GearMonsterAfterTrigger))
 end
 
 function GearItemMonster:PlayShowAnim(state)

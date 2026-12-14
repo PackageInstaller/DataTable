@@ -8,8 +8,7 @@ function DungeonSchoolTowerStarPanel:ctor(stageId, starProgress)
 end
 
 function DungeonSchoolTowerStarPanel:OnBind(binder)
-  local model = binder:createModel(MainCopyModel)
-  local stageCfg = model:GetStageCfg(self.stageId)
+  local stageCfg = DT.Stage[self.stageId]
   binder:BindButtonClick(self.ui.btn_close, System.fn(self, self.Close))
   binder:BindButtonClick(self.ui.Btn_Mask, System.fn(self, self.Close))
   for index, taskId in ipairs(stageCfg.PerfectCondition or {}) do

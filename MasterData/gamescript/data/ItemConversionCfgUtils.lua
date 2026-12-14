@@ -25,14 +25,11 @@ function ItemConversionCfgUtils.GetConvertionRefreshTime(tid)
     return nil
   end
   if "Monthly" == refreshType then
-    do return end
-    return TimeCfgUtils.GetNextMonthFirstDay
+    return TimeCfgUtils.GetNextMonthFirstDay()
   elseif "Weekly" == refreshType then
-    do return end
-    return TimeCfgUtils.GetNextMonday
+    return TimeCfgUtils.GetNextMonday()
   elseif "Daily" == refreshType then
-    do return end
-    return TimeCfgUtils.GetNextDailyRefreshTimeStamp
+    return TimeCfgUtils.GetNextDailyRefreshTimeStamp()
   end
   return nil
 end

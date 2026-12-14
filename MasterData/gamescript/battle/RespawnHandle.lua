@@ -3,7 +3,6 @@ local RespawnHandle = System.NewClass("RespawnHandle")
 function RespawnHandle:ctor(battleRender)
   self.battleRender = battleRender
   self.respawnQueue = nil
-  self.hasUsedFreeRevivalThisBattle = false
 end
 
 function RespawnHandle:Dispose()
@@ -19,12 +18,13 @@ function RespawnHandle:OnResRespawnConfirm(data)
     self:PlayReplayRespawnAnimation()
     return
   end
-  if data.reason == bc.ConfirmReason.BoutLimit then
+  local reason = data.data and data.data.reason
+  if reason == bc.ConfirmReason.BoutLimit then
     BattleBackTrackUtils.ShowFailTips(function()
       self.battleRender:OnReqRespawn(data.effectUid, false)
     end, function()
       self.battleRender:OnReqRespawn(data.effectUid, false, true)
-    end, nil, data.reason)
+    end, nil, reason)
     return
   end
   local stageData = WorldStageManager.Instance:GetCurStageData()
@@ -85,7 +85,7 @@ function RespawnHandle:PlayRespawnEffect(data)
     local stageData = WorldStageManager.Instance:GetCurStageData()
     local cost = AbyssDataUtils.GetStageRespawnCostByStageTid(stageData and stageData.stageId)
     local revivalItemId = DT.GetConstant("RevivalItemId")
-    local ownedLives = math.max((data.lives or 1) - 1, 0)
+    local ownedLives = math.max((data.data and data.data.lives or 1) - 1, 0)
     if cost > ownedLives then
       local needBuyCount = cost - ownedLives
       local shopCfg = ShopCfgUtils.GetExchangeShopCfg(revivalItemId) or {}
@@ -123,11 +123,13 @@ function RespawnHandle:PlayRespawnEffect(data)
     end
     local stageCfg = DT.Stage[stageData.stageId]
     if not stageCfg.RevivalAllowed or 1 == stageCfg.RevivalAllowed then
-      local function showRevivalComfirm()
+      local function showRevivalComfirm(isFristFree)
         local isAbyss = AbyssDataUtils.IsAbyssStageTid(stageData.stageId)
         
         local tipsId = 20079
-        if isAbyss then
+        if isFristFree then
+          tipsId = "FirstFreeRevivalTips"
+        elseif isAbyss then
           tipsId = "AbyssChallengeRevivalTips"
         elseif self.battleRender.isIntro then
           tipsId = 20080
@@ -153,13 +155,20 @@ function RespawnHandle:PlayRespawnEffect(data)
         end, function()
           self.battleRender:OnReqRespawn(data.effectUid, true)
           queue:Next()
-        end, nil, detail, nil, nil, nil, true)
+        end, nil, detail, nil, true, {forbidBack = true}, true)
       end
       
-      if 0 == PlayerDataUtils.GetRevivalItemUseNum() and not self.hasUsedFreeRevivalThisBattle then
-        self.hasUsedFreeRevivalThisBattle = true
+      local isFirstRevival = PlayerDataUtils.GetRevivalItemUseNum() + (data.respawnedNum or 0) <= 0
+      if isFirstRevival then
+        UIManager.Instance:SetTempPanelLayer(Urls.AlertConfirm3Panel, UIDefine.LayerCfg.FixedRoot.name)
+        local isFristFree = data.data and data.data.isFristFree
+        showRevivalComfirm(isFristFree)
+        self.battleRender:PerformWithDelay(0.3, function()
+          EventMgr.Instance.GuideBattleEvent:Dispatch(cd.GuideBattle.FirstRevival, self.battleRender.battleTid)
+        end)
+      else
+        showRevivalComfirm()
       end
-      showRevivalComfirm()
     else
       self.battleRender:OnReqRespawn(data.effectUid, false)
       queue:OnDestroy()

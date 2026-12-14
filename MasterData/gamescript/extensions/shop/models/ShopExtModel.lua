@@ -83,8 +83,7 @@ function ShopExtModel:_CalcMonthCardGoodsAppend(goodsList)
 end
 
 function ShopExtModel:_SortGoodsList(list)
-  do return MainShopDataUtils.SortGoods, nil end
-  return MainShopDataUtils.SortGoods, nil, list
+  return MainShopDataUtils.SortGoods(nil, list)
 end
 
 function ShopExtModel:GetGoodsList(shopTypeTid, needCalc)
@@ -140,8 +139,7 @@ function ShopExtModel:GetMainShopTypeList(reCalcList)
 end
 
 function ShopExtModel:GetShopTypeListByActivityTid(activityTid)
-  do return ActivityDataUtils.GetShopList end
-  return ActivityDataUtils.GetShopList, activityTid
+  return ActivityDataUtils.GetShopList(activityTid)
 end
 
 function ShopExtModel:GetGoodsRefreshPrice(shopTypeTid)

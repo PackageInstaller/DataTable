@@ -11,13 +11,13 @@ end
 
 function TaskDispatchTabItem:OnEnterComponent()
   self.view:AddButtonClickListener(self.ui.Btn_Click, System.fn(self, self._OnClick))
-  self:AddViewComponentOnce(self.ui.Com_RedDot, UICompRedDot, nil, nil, System.fn(self, self._RedPointFunc))
 end
 
 function TaskDispatchTabItem:Refresh(taskData, isSelected, clickCb)
   self.taskData = taskData or {}
   self.taskCfg = DT.Task[self.taskData.tid] or {}
   self._clickCb = clickCb
+  self:AddViewComponentOnce(self.ui.Com_RedDot, UICompRedDot, nil, nil, System.fn(self, self._RedPointFunc))
   self:_RefreshAll(isSelected)
 end
 
@@ -56,6 +56,9 @@ function TaskDispatchTabItem:_OnClick()
 end
 
 function TaskDispatchTabItem:_RedPointFunc()
+  if not self.taskData or not self.taskData.uid then
+    return false
+  end
   local ret = RedPointDataUtils.GetRedPointState(RedType.AppointTaskNew, {
     self.taskData.uid
   })
@@ -131,14 +134,11 @@ function TaskDispatchTabItem._ConvertCountDownShow(countDown)
   local m = math.floor(countDown % 3600 / 60)
   local s = math.floor(countDown % 60)
   if countDown < 60 then
-    do return LT.Textf, "Task_Dispatch_Second" end
-    return LT.Textf, "Task_Dispatch_Second", s, nil
+    return LT.Textf("Task_Dispatch_Second", s)
   elseif countDown >= 3600 then
-    do return LT.Textf, "Task_Dispatch_Hour", h end
-    return LT.Textf, "Task_Dispatch_Hour", h, m
+    return LT.Textf("Task_Dispatch_Hour", h, m)
   else
-    do return LT.Textf, "Task_Dispatch_Minute" end
-    return LT.Textf, "Task_Dispatch_Minute", m, m
+    return LT.Textf("Task_Dispatch_Minute", m)
   end
 end
 

@@ -45,8 +45,7 @@ function AwakerTrinketStrengthenListComp:OnBind(binder)
     if self.strengthenModel.currToggle == ToggleType.Weapon then
       tipKey = "TrinketStrengthenEmptyStateTips_2"
     end
-    do return LT.Text end
-    return LT.Text, tipKey
+    return LT.Text(tipKey)
   end)
   local commonIconItemModel = binder:createModel(CommonIconItemModel)
   binder:BindToCircularListView(self.ui.ScrollView_Trinket_List, function()
@@ -208,8 +207,7 @@ function AwakerTrinketStrengthenListComp:OnBind(binder)
   end
   binder:BindToText(self.ui.Text_Sort_Normal, function()
     local sortOrder = self.strengthenModel.sortOrder
-    do return self.strengthenModel.GetSortOrderName, self.strengthenModel end
-    return self.strengthenModel.GetSortOrderName, self.strengthenModel, sortOrder
+    return self.strengthenModel:GetSortOrderName(sortOrder)
   end)
 end
 

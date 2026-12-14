@@ -14,11 +14,29 @@ local Text_Setup = readonly({
   Setup_134015_SetupTitle = {
     Text = "Thay đổi hình nền động màn hình đăng nhập"
   },
-  Setup_148459_SetupDesc = {
-    Text = "Khi tỷ lệ đồng điều đạt cấp 20, Thể thức tỉnh này sẽ hiển thị ngoại hình thẻ bài đặc biệt trong chiến đấu \"Điều tra\" hoặc \"đối đầu pha\"."
+  Setup_150843_SetupTitle = {
+    Text = "Con trỏ chuột mặc định"
   },
-  Setup_148459_SetupTitle = {
-    Text = "Hiệu ứng \"Bạc Ảnh\""
+  Setup_152418_SetupTitle = {
+    Text = "Chưa khiêu chiến \"Vùng cấm hòa hợp với thiên tai\""
+  },
+  Setup_152419_SetupTitle = {
+    Text = "Hoạt động \"Quà tặng Học viện\" đã cập nhật"
+  },
+  Setup_152420_SetupTitle = {
+    Text = "Chưa hoàn thành Nhiệm Vụ Mùa Giải \"đối đầu pha-Chế độ chuẩn bị\""
+  },
+  Setup_152421_SetupTitle = {
+    Text = "Chưa hoàn thành Nhiệm Vụ Mùa Giải \"Giấc mơ thám hiểm\""
+  },
+  Setup_152422_SetupTitle = {
+    Text = "Chưa hoàn thành Nhiệm Vụ Mùa Giải \"Tàu hỏa hạnh phúc lao nhanh\""
+  },
+  Setup_152423_SetupTitle = {
+    Text = "Chưa hoàn thành Nhiệm Vụ Mùa Giải \"đối đầu pha-Chế độ lựa chọn vòng\""
+  },
+  Setup_152424_SetupTitle = {
+    Text = "Cửa Hàng Đổi Quà làm mới hàng tháng"
   },
   Setup_18433_SetupTitle = {
     Text = "Chữ trong trò chơi"

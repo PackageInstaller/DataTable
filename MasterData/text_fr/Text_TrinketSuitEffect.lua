@@ -9,7 +9,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Dégâts critiques +7,2%"
   },
   TrinketSuitEffect_18335_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Team unique>: Au début du tour, si les hp totaux des ennemis sont supérieurs à 75 %, le taux de critique temporaire du porteur et les dégâts critiques +35 %."
+    Text = "<TeamUnique: Équipe Unique> : Au début du tour, si les PV totaux des ennemis sont supérieurs à 75%, le Taux de coup critique temporaire et les Dégâts Critiques du porteur augmentent de 35%."
   },
   TrinketSuitEffect_18336_Name = {
     Text = "Poème circulaire (inachevé)"
@@ -27,7 +27,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Maîtrise des domaines +12"
   },
   TrinketSuitEffect_18337_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Team unique>: Au début de la bataille, gagnez une force équivalente à 12 % de l'attaque du porteur. Si le royaume actuel est Aequor, l'effet change pour avoir une (50+0.25*maîtrise du royaume d'équipe)% de chances de gagner 1 couche de collecte de tentacules au début de chaque tour ; si cela dépasse 100 %, plusieurs couches peuvent être gagnées, et la chance est doublée lors des combats de boss."
+    Text = "<TeamUnique:Équipe Unique> : au début du combat, le Porteur gagne un montant de FOR égal à 12 % de sa propre Attaque. Si le Royaume actuel est Aequor, il obtient à la place l'effet suivant : « Au début de chaque tour, il y a (50 + 0.25 × la Maîtrise de Royaume de l'équipe) % de chances d'obtenir 1 charge d'Assemblage de tentacules. Si ces chances dépassent 100 %, plusieurs charges peuvent être obtenues. Ces chances sont doublées lors des Combats de Chef. »"
   },
   TrinketSuitEffect_18338_Name = {
     Text = "Lapin maudit"
@@ -52,7 +52,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Chute de signes +3,6%"
   },
   TrinketSuitEffect_18340_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Équipe unique>. Au début de l'exploration, déduisez jusqu'à 100% de résistance à la mort. Pour chaque 1% de résistance à la mort déduite, augmentez les dégâts de la folie du porteur de 0,15%."
+    Text = "<TeamUnique: Équipe Unique>. Au début de l'exploration, réduit jusqu'à 100% de Résistance à la mort. Pour chaque 1% réduit, augmente l'Aliemus du porteur de 0,15%."
   },
   TrinketSuitEffect_18341_Name = {
     Text = "Frisson Écarlate"
@@ -94,7 +94,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Cérémonie de Photosynthèse"
   },
   TrinketSuitEffect_18345_SuitEffectDesc_1 = {
-    Text = "Amplification des Dégâts +7,2 %"
+    Text = "Amplification de Dégâts +7.2%"
   },
   TrinketSuitEffect_18345_SuitEffectDesc_2 = {
     Text = "<TeamUnique: Équipe Unique> : Après que la Carte d'instruction du porteur entre dans l'Espace Hyperspatial, Fusion d'Embryon +25~50. Plus les PV actuels sont bas, plus la Fusion d'Embryon gagnée est élevée."
@@ -106,7 +106,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Niveau de recharge de folie +2.4"
   },
   TrinketSuitEffect_18346_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Équipe unique>: Au début de l'exploration, le porteur gagne 35 aliemus. Après que le porteur utilise l'exaltation, il gagne 2 aliemus à la fin de chaque tour de ce combat, s'accumulant jusqu'à 3 fois."
+    Text = "<TeamUnique:Équipe Unique> : Au début de l'exploration, gagnez 35 Aliemus. Après avoir utilisé l'Exaltation dans ce combat, gagnez 2 Aliemus à la fin du tour. Cet effet peut se cumuler jusqu'à 3 fois."
   },
   TrinketSuitEffect_18347_Name = {
     Text = "Vitalité Drainée"
@@ -124,14 +124,14 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Dégâts fort +4.8%"
   },
   TrinketSuitEffect_18348_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Équipe unique>. À la fin du combat, gagnez -8 sigils noirs ; au début du combat, mélangez une copie de base des cartes de commande de défense non-attaque du porteur dans la pile de pioche, au maximum 1 de chaque."
+    Text = "<TeamUnique:Équipe Unique>: Perd 8 Marques noires à la fin du combat. Au début du combat, mélange une copie originale de chacune des Cartes d'instruction innées du porteur (à l'exception d'Attaque et de Défense) dans la Pioche."
   },
   TrinketSuitEffect_18349_Name = {Text = "Slime Doux"},
   TrinketSuitEffect_18349_SuitEffectDesc_1 = {
-    Text = "Résistance à la Mort +25,2 %"
+    Text = "Résistance à la mort +25.2%"
   },
   TrinketSuitEffect_18349_SuitEffectDesc_2 = {
-    Text = "Équipe Unique. Si « Annihilation » est déclenchée et que la Posture de tentacule est changée dans le même tour, le Bouclier du personnage, les Répondre et les Dégâts Finaux du porteur +25% ce tour-ci, avec un temps de recharge de 3 tours."
+    Text = "<TeamUnique:Équipe Unique>. Si « Annihilation » est déclenchée et que la Posture de tentacule est changée dans le même tour, le Bouclier du personnage, les Répondre et les Dégâts Finaux du porteur +25% ce tour-ci, avec un temps de recharge de 3 tours."
   },
   TrinketSuitEffect_18350_Name = {
     Text = "Chat du théâtre (inachevé)"
@@ -149,7 +149,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Niveau de recharge de folie +2.4"
   },
   TrinketSuitEffect_18351_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Équipe unique>. Augmentez la limite d'énergie des clés argentées et le coût des clés luminescentes de +200 ; augmentez le taux de critique exalté, les dégâts critiques, le bouclier et la récupération de hp du porteur de 30%."
+    Text = "<TeamUnique: Équipe Unique>. La limite de Fragment de clé et le coût en Fragment de clé du Décret Clé augmentent de +200. Le Taux Critique, les Dégâts Critiques, le Bouclier et la Régénération de PV de l'Exaltation augmentent de 30%."
   },
   TrinketSuitEffect_18352_Name = {
     Text = "Jumeaux Distordus·Blanc"
@@ -185,7 +185,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Niveau de recharge de clé en argent +7.2"
   },
   TrinketSuitEffect_18355_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Équipe unique>: Après avoir libéré un groupe, récupérez des hp équivalents à 12% de la constitution du porteur, avec des effets augmentant proportionnellement aux hp perdus, jusqu'à un maximum d'augmentation de 24% de la constitution du porteur."
+    Text = "<TeamUnique: Équipe Unique>: Après avoir utilisé le Décret Clé, récupère des PV équivalents à 12% de la Constitution du porteur, l'effet augmente en fonction du pourcentage de Points de vie perdus, pour un maximum de 24% de la Constitution du porteur."
   },
   TrinketSuitEffect_18356_Name = {
     Text = "Loup des steppes"
@@ -218,10 +218,10 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Chrysalis de la jeune fille"
   },
   TrinketSuitEffect_18359_SuitEffectDesc_1 = {
-    Text = "Taux de Critique +7,2 %"
+    Text = "Taux Critique +7.2%"
   },
   TrinketSuitEffect_18359_SuitEffectDesc_2 = {
-    Text = "Équipe Unique. Le porteur obtient 8% de Dommages critiques temporaires pour chaque Tentacule après avoir consommé un Embryon pour la première fois chaque tour, jusqu'à 80%."
+    Text = "<TeamUnique:Équipe Unique>. Le porteur obtient 8% de Dommages critiques temporaires pour chaque Tentacule après avoir consommé un Embryon pour la première fois chaque tour, jusqu'à 80%."
   },
   TrinketSuitEffect_18360_Name = {
     Text = "Chuchotements du Lieu de Sépulture"

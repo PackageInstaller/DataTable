@@ -12,8 +12,7 @@ function ActivityBossStageItem:OnBind(binder)
   binder:BindToRaw(function(binder, _, _)
     self:SetIsKilled()
   end, function()
-    do return self.GetProgress end
-    return self.GetProgress, self
+    return self:GetProgress()
   end)
 end
 
@@ -67,8 +66,7 @@ function ActivityBossStageItem:GetProgress()
 end
 
 function ActivityBossStageItem:IsFinished()
-  do return TaskDataUtils.IsTaskDoneByTaskId end
-  return TaskDataUtils.IsTaskDoneByTaskId, self.taskId
+  return TaskDataUtils.IsTaskDoneByTaskId(self.taskId)
 end
 
 function ActivityBossStageItem:SetProgress()

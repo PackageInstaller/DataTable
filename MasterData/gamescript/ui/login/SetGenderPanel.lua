@@ -36,16 +36,14 @@ function SetGenderPanel:OnBind(binder)
     self:UpdateShadow()
   end)
   self.binder:BindToImage(self.ui.Image_Lihui, function()
-    do return self.model.GetPath end
-    return self.model.GetPath, self.model
+    return self.model:GetPath()
   end)
   binder:BindZ1Button(self.ui.Btn_Confirm, function()
     self:Confirm()
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Common_Button_Confirm"
+    return LT.Text("Common_Button_Confirm")
   end, nil, nil, nil)
   self.binder:BindTimer(0.01, 0, nil, System.fn(self, self.PlayInitAudio))
 end

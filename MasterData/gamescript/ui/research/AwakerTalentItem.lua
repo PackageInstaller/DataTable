@@ -33,8 +33,7 @@ function AwakerTalentItem:OnBind(binder)
 end
 
 function AwakerTalentItem:ShowTalentUnlockRedDot()
-  do return TalentDataUtils.IsTalentCanUnlock end
-  return TalentDataUtils.IsTalentCanUnlock, self.talentCfgId
+  return TalentDataUtils.IsTalentCanUnlock(self.talentCfgId)
 end
 
 function AwakerTalentItem:UnlockTalent()
@@ -42,8 +41,7 @@ function AwakerTalentItem:UnlockTalent()
 end
 
 function AwakerTalentItem:Islocked()
-  do return TalentDataUtils.IsTalentlocked end
-  return TalentDataUtils.IsTalentlocked, self.talentCfgId
+  return TalentDataUtils.IsTalentlocked(self.talentCfgId)
 end
 
 function AwakerTalentItem:IsUnlocked()
@@ -51,33 +49,27 @@ function AwakerTalentItem:IsUnlocked()
 end
 
 function AwakerTalentItem:ClickTipsWhenNotOwnAwaker()
-  do return Alert.Show end
-  return Alert.Show, 10596
+  return Alert.Show(10596)
 end
 
 function AwakerTalentItem:GetSkillTitle()
-  do return TalentDataUtils.GetSpecialSkillTitle end
-  return TalentDataUtils.GetSpecialSkillTitle, self.talentCfgId
+  return TalentDataUtils.GetSpecialSkillTitle(self.talentCfgId)
 end
 
 function AwakerTalentItem:GetSkillDesc()
-  do return TalentDataUtils.GetSpecialSkillDesc end
-  return TalentDataUtils.GetSpecialSkillDesc, self.talentCfgId
+  return TalentDataUtils.GetSpecialSkillDesc(self.talentCfgId)
 end
 
 function AwakerTalentItem:GetOwnerName()
-  do return TalentDataUtils.GetSpecialSkillOwnerName end
-  return TalentDataUtils.GetSpecialSkillOwnerName, self.talentCfgId
+  return TalentDataUtils.GetSpecialSkillOwnerName(self.talentCfgId)
 end
 
 function AwakerTalentItem:GetSkillIcon()
-  do return TalentDataUtils.GetSpecialSkillAwakerIcon end
-  return TalentDataUtils.GetSpecialSkillAwakerIcon, self.talentCfgId
+  return TalentDataUtils.GetSpecialSkillAwakerIcon(self.talentCfgId)
 end
 
 function AwakerTalentItem:GetSkillQualityFrame()
-  do return TalentDataUtils.GetSpecialSkillOwnerQualityFrame end
-  return TalentDataUtils.GetSpecialSkillOwnerQualityFrame, self.talentCfgId
+  return TalentDataUtils.GetSpecialSkillOwnerQualityFrame(self.talentCfgId)
 end
 
 function AwakerTalentItem:NotOwnAwaker()
@@ -85,8 +77,7 @@ function AwakerTalentItem:NotOwnAwaker()
 end
 
 function AwakerTalentItem:HasAwaker()
-  do return AwakerDataUtils.HasOwnedAwaker end
-  return AwakerDataUtils.HasOwnedAwaker, self.awakerCfgId
+  return AwakerDataUtils.HasOwnedAwaker(self.awakerCfgId)
 end
 
 function AwakerTalentItem:IsShowUnlockBtn()

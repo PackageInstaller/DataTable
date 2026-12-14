@@ -6,7 +6,7 @@ local Text_Mail = readonly({
     Text = "¡Guardián de secretos, ¿has oído? El extraño museo de arte en las afueras de la ciudad está a punto de cerrar, justo en el día de mi cumpleaños.\n Ese museo es un fenómeno en el mundo del arte, con una mitad de experimentos futuristas superficiales y la otra mitad llena de restos de hace dos siglos. Su estrecho interior está repleto de extraños objetos que nadie se atreve a tocar en las casas de subastas: retratos que dicen groserías, pájaros mecánicos que nunca dejan de volar, relieves marinos que provocan náuseas, estatuas hechas completamente de lágrimas, manuscritos fantasmales que escriben automáticamente y cráneos humanos que cantan canciones infantiles al ser besados...\n ¡Es difícil describir cuánto amo este museo! Hoy, hace cincuenta años, nació silenciosamente en ese rincón olvidado. Hoy, cincuenta años después, está muriendo en ese mismo rincón.\n Desde mi infancia, me han dicho que este día es una maldición, al igual que yo. Creo que el destino realmente ha estado escrito desde el principio, pero ¿qué importa que esté destinado? Lo que ese museo creó es un mundo único, con tantas locuras acumuladas en ese pequeño espacio, ¡qué maravillosa imagen! Desde el día de su nacimiento, ha estado creando con sus exposiciones. En este día de su final, sus amigos íntimos y viejos amigos también le darán su último adiós.\n Guardián de secretos, usted ha visto el mundo a través de mis ojos en el enlace, y creo que también estará ansioso por visitar este peculiar museo conmigo, ¿verdad?!\n\n Pikman"
   },
   Mail_100480_Name = {
-    Text = "La Sala de Exposición No Observada"
+    Text = "Pabellón desatendido"
   },
   Mail_100480_Sender = {Text = "Pickman"},
   Mail_116602_Desc = {
@@ -25,7 +25,7 @@ local Text_Mail = readonly({
     Text = "Cuestionario de experiencia de versión V2.3.4"
   },
   Mail_117308_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_117309_Desc = {
     Text = "Estimado Guardián del secreto:\n        Gracias por su apoyo y reconocimiento a [Víspera del olvido]. Para mejorar la experiencia de juego de los guardianes en la Universidad de Misag, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su colaboración, hemos preparado un[Núcleo de plata*200] como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para enviar la encuesta es el 30 de marzo a las 9:00, por favor, asegúrese de completarla a tiempo.\n        <SurveyLink:[Haga clic aquí para completar]>\n        Escucharemos atentamente las sugerencias de cada Guardián del secreto, ¡su retroalimentación seguramente hará que la Universidad de Misag sea cada vez mejor!\n        —Que la Llave de Plata ilumine tu camino."
@@ -34,7 +34,7 @@ local Text_Mail = readonly({
     Text = "Cuestionario de experiencia de versión V2.4.3"
   },
   Mail_117309_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_120374_Desc = {
     Text = "El plazo de dos años ha llegado, Guardián del secreto. \n Una vez estuvimos en la frontera del final, vigilándonos mutuamente. \n Convertiste tus sentimientos y recuerdos en deseos, iluminando la Luz de la Esperanza. \n A pesar de estar separados de antiguos compañeros en dos universos, nunca has renunciado a la lucha contra la Disolución. \n Tenerte es nuestra fortuna, y también la fortuna de este mundo. \n Ahora tu deseo ha provocado un milagro: Misaq sigue existiendo aquí y continuará avanzando. \n Por favor, sigue sosteniendo la Llave de Plata, algún día, puede convertirse en el eje clave que conecte dos mundos distantes. \n Haremos todo lo posible para abrir posibilidades para el futuro, iluminando tu regreso."
@@ -52,7 +52,7 @@ local Text_Mail = readonly({
     Text = "Reemisión de recompensa por donación de líquido de origen V2.4.0"
   },
   Mail_120909_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_121162_Desc = {
     Text = "Estimado Guardián del Secreto:\n        En la actualización V2.4.0, hemos aumentado las recompensas gratuitas de \"Expédition d'Arrivée\", \"Viaje a otro siglo\", \"Crónica del Sanatorio\" y \"Crónicas de la Ciudad Perdida\". Para los Guardianes del Secreto que ya han reclamado las recompensas gratuitas antes de la actualización, enviamos las recompensas correspondientes. Por favor, verifique."
@@ -61,7 +61,7 @@ local Text_Mail = readonly({
     Text = "Reemisión de recompensa de actualización de crónicas V2.4.0"
   },
   Mail_121162_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_121373_Desc = {
     Text = "Guardían del secreto: \n\nEste día, que solía ser la celebración más grandiosa de la iglesia, \nsoy Su princesa, y también haré que Él renazca. \nEsos, incluidos Miryam, celebran con fervor, incluso con lágrimas en los ojos, pero me miran, sus miradas atraviesan mi ser, como si solo fuera una cáscara vacía que lleva algo. \nNunca me he sentido feliz por la llegada de este día, porque cada vez que pasa, significa que me acerco más al miedo. \nY en medio de ese miedo, los demás sienten una inmensa alegría por la fuente de su temor. Ahora puedo admitirlo, me hace sentir sola y asustada. \nPero ahora todo es diferente, antes de mi último cumpleaños, dejé ese barco y llegué al mundo real... un mundo sin dioses falsos, un mundo donde existes tú. \nEste cumpleaños, espero ver a alguien que se sienta genuinamente feliz por mi nacimiento, no por otra cosa. \nSi eres tú... no, esa persona debe ser tú. \nEscucha, de cualquier manera, la hora de la cena de hoy, debe ser para mí. \n\n\"Murphy\""
@@ -70,7 +70,7 @@ local Text_Mail = readonly({
     Text = "Con tu existencia..."
   },
   Mail_121373_Sender = {
-    Text = "Murphy: fauxborn"
+    Text = "Dama de las profundidades del Origen"
   },
   Mail_121374_Desc = {
     Text = "Guardián del Secreto: \n\nNo sé qué preparativos has hecho para este día tan especial, cualquier lujo y esfuerzo que hayas hecho son evidentemente apropiados. \nY debido a la consideración necesaria de un superior, si tú \"sorprendentemente\" olvidaste celebrar mi cumpleaños —creo que una situación tan absurda no ocurrirá. \nEsta carta también te brindará una última oportunidad para salvarte antes de que la situación sea irreversible. \nLas maravillas y manjares del océano y la tierra, naturalmente, serán ofrecidos por personas irrelevantes, no son importantes. \nUna gran celebración y ceremonias elaboradas ciertamente coinciden con mi identidad, pero hoy, no sé por qué, parecen un poco aburridas. \nAsí que me tomaré un tiempo durante el amanecer y el atardecer para concederte el honor de estar a solas conmigo, como recompensa por llevarme a esta vida vulgar, infantil, pero tan feliz que haría que mi yo anterior sintiera celos. \nUn sirviente te traerá más tarde la invitación formal, por supuesto, guardada en una caja que vale veinte mil Leonian Florin. \nRecuerda con gratitud este día cada año. \n\"Murphy\""
@@ -79,7 +79,7 @@ local Text_Mail = readonly({
     Text = "Carta de invitación..."
   },
   Mail_121374_Sender = {
-    Text = "Murphy: fauxborn"
+    Text = "Dama de las profundidades del Origen"
   },
   Mail_121651_Desc = {
     Text = "Estimado guardián del secreto:\nEn la inmersión fantasmal de la semana pasada, obtuviste el título\"{s1}».\nEn el modo de pregrupo de la semana pasada, obtuviste el título\"{s2}», con un total de victorias de: {s3} partidas.\nEn el modo de selección de rueda de la semana pasada, obtuviste el título\"{s4}», con un total de victorias de: {s5} partidas.\nDe acuerdo con estos resultados de desafío, recibirás las siguientes recompensas adicionales, por favor recuerda recogerlas."
@@ -94,7 +94,7 @@ local Text_Mail = readonly({
     Text = "Estimado guardián del secreto:\nLa actividad \"Olas de Deseo·clon\" ha terminado, y ahora procederemos a convertir el \"Núcleo de Fertilidad\" restante del guardián a razón de cada uno canjeado por \"Rosa Dorada*40\". Por favor, recuerda verificar."
   },
   Mail_121704_Name = {
-    Text = "La Recuperación de la Semilla Madre"
+    Text = "Reciclaje de semilla madre"
   },
   Mail_121704_Sender = {
     Text = "Consejo de Missaga"
@@ -174,7 +174,7 @@ local Text_Mail = readonly({
   },
   Mail_122575_Sender = {Text = "Daffodil"},
   Mail_123134_Desc = {
-    Text = "Estimado guardián del secreto:\n        En la actualización V2.4.0, hubo un problema con la obtención de las recompensas de 3 estrellas en los desafíos de \"Mundo de Sueños Extraños\" de \"Adiós, Nunca Jamás\" y \"Adiós, Nunca Jamás\". Según su investigación anterior y los registros de finalización de desafíos, le otorgaremos una vez las recompensas que no pudo reclamar anteriormente. Por favor, verifique."
+    Text = "Estimado Gardian del secreto:\nEn la actualización V2.4.0, hubo un problema al obtener las recompensas de 3 estrellas de los desafíos \"Adiós Nunca Jamás\" y \"Adiós, Nunca Jamás\" en el \"Mundo de Sueños Extraños\". Según tus registros previos de investigación y superación de desafíos, emitiremos una compensación única por las recompensas que no pudiste reclamar. Por favor, revisa tu buzón."
   },
   Mail_123134_Name = {
     Text = "Reemisión de recompensas de Mundo de Sueños Extraños V2.4.0"
@@ -198,7 +198,7 @@ local Text_Mail = readonly({
   Mail_123544_Name = {
     Text = "El acertijo de los pensamientos"
   },
-  Mail_123544_Sender = {Text = "\"ramona\""},
+  Mail_123544_Sender = {Text = "\"Ramona\""},
   Mail_123545_Desc = {
     Text = "Estimado mensajero pálido:\n\n Anteriormente pregunté a la increíblemente sabia dama de Misaq si había algún lugar disponible para que pudiera cultivar algunas flores.\n La señora Doll encontró fácilmente una habitación para mí, aunque la primera vez que abrí la puerta, el olor a moho que emanaba me hizo dudar si había llegado al lugar correcto, pero después de un poco de limpieza, ahora puede desempeñar bien su función, proporcionando un cálido hogar para estos niños.\n Sin embargo, debido a mi falta de experiencia, tuve que aplicar un poco de fuerza externa para asegurarme de que estos niños pudieran crecer normalmente.\n Afortunadamente, bajo la guía de la señorita Horla, logré cultivarlos hasta su etapa actual.\n Por supuesto, no utilicé ningún poder especial en el proceso.\n Si no hubo errores en los cálculos, florecerán en mi cumpleaños, aunque he repetido que no hay nada especial en ese día, pero que ocurra esta rara coincidencia es difícil de ignorar, y ciertamente parece ser un pequeño regalo que Padre Dios ha preparado para mí.\n No sé si tienes interés en reunirte conmigo en este pequeño jardín para compartir este día ordinario pero especial.\n He preparado galletas que horneé a mano y el té rojo que me recomendaste la última vez, esperando poder compartir contigo este raro regalo, así como la fragancia única de la vida.\n\n Salvador"
   },
@@ -222,7 +222,7 @@ local Text_Mail = readonly({
     Text = "Querido Guardián del Secreto: \n\n¿Sabías que hace unos días una misteriosa dama vino a visitar Misaq de repente? Ella llevaba un vestido negro ajustado y brillante que nunca había visto antes—pregunté a Jenkin y Mason, y tampoco habían visto una ropa tan hermosa. \n¿Cómo describirlo? Ese vestido parecía estar tejido con el cabello más hermoso, era suave, ligero y noble, y su superficie brillaba con un resplandor especial como el agua... \nJenkin, al ver que tenía curiosidad, se atrevió a preguntar a la misteriosa dama, y ella sonrió y dijo que la tela del vestido era una seda de Oriente, hecha de hilos que produce una larva llamada \"gusano de seda\", y el estilo se llama \"qipao\"... Luego, le regaló a Aigis un gran rollo—dijo que eso se llama \"una pieza\" de la misma \"seda\"... \nLa \"seda\" es demasiado valiosa, así que siguiendo el patrón que ella me dio, cosí un \"monedero\" para cada compañero. En la fiesta de cumpleaños de este año, se los regalaré a todos... Guardián del Secreto, ¿te gustaría unirte si tienes tiempo? \nSi estás demasiado ocupado, haré que Marrón te entregue el monedero en tu dormitorio. \n\nAigis"
   },
   Mail_123548_Name = {
-    Text = "Dama Misteriosa"
+    Text = "Dama misteriosa"
   },
   Mail_123548_Sender = {Text = "Aigis"},
   Mail_123549_Desc = {
@@ -239,15 +239,6 @@ local Text_Mail = readonly({
     Text = "Habla, ¿a quién quieres muerto?"
   },
   Mail_123644_Sender = {Text = "Helot"},
-  Mail_124059_Desc = {
-    Text = "Estimado guardián del secreto:\nLa actividad\"Ceremonia del Abismo·clon\"ha terminado, y ahora convertiremos las\"Lágrimas del Sacerdote\",\"Sangre del sacerdote\"y\"Médula del sacrificador\"restantes del guardián según la proporción de\"Rosa Dorada\"× 40 por cada uno. Por favor, recuerde recogerlo."
-  },
-  Mail_124059_Name = {
-    Text = "Recuperación de moneda del evento Sacrificio abismal"
-  },
-  Mail_124059_Sender = {
-    Text = "Consejo de Missaga"
-  },
   Mail_124290_Desc = {
     Text = "Guardián del secreto: \n\nComo usted sabe, la alegría es una emoción que, en realidad, me resulta un poco extraña. \nA menudo siento que el mundo es un bullicio en la superficie del agua que no puedo comprender, y antes de poder integrarme en él, mi marchitez ya ha llegado. \nA veces me provoca anhelo, pero más a menudo me deja confundido y asfixiado. Solo en días como hoy, para no hacer que papá y mamá se sientan tristes, me esfuerzo por soportarlo... hasta que llegue el día de la liberación, hasta que el océano me acepte. \nPensé que solo las profundidades del agua eran mi hogar. Sin embargo, Guardián del secreto, gracias a ti y a todos en Misaq, incluso alguien como yo, que se siente fuera de lugar en el mundo, puede comenzar a experimentar cierta calidez real. Así como el lirio de agua flota, el sol también besa sus hojas y pétalos. \nAunque desordenado, siento que es necesario poner estos sentimientos en papel y enviártelos; por favor, perdona mi ocasional capricho. \nSolo espero que sepas cuánto valoras la flotación que me has traído, enterrado demasiado pronto en el silencio del agua. \nTe deseo alegría eterna y paz eterna. \n\nNymphaea"
   },
@@ -263,7 +254,7 @@ local Text_Mail = readonly({
   },
   Mail_124291_Sender = {Text = "\"Murphy\""},
   Mail_124292_Desc = {
-    Text = "Guardián del Secreto: \n\nSylvia me dijo que, de vez en cuando, revelar mis necesidades en relaciones cercanas ayuda a aliviar ese miedo que me persigue constantemente. No estoy seguro de si esto funciona, pero sin duda hoy es un buen momento. \n¿Estarías dispuesto a cumplir un deseo mío? Puedo darte toda la ración del laboratorio de hoy. \nNo, no es una bolsa de granos de café. \nAunque ese terror negro ha llevado casi todas mis relaciones cercanas, aterrorizándome como una sombra, tú ya lo has superado. \nNos has permitido vivir seguros en Misaq, o al menos hasta ahora hemos vivido seguros en Misaq. \nEs hora de deshacerse de esta dependencia poco saludable de la cafeína, Guardián del Secreto, ¿puedes sacar un poco de tiempo esta tarde? \nSi estuvieras a mi lado, tal vez podría reunir el valor para tomar una siesta en un lugar con menos luz, aunque sea por un momento. \n\nRealmente quiero recordar cómo se siente dormir con tranquilidad, Winkle"
+    Text = "Gardian del secreto:\n\nSylvia me dijo que revelar ocasionalmente mis necesidades a las personas cercanas ayuda a aliviar el miedo que me persigue constantemente. No sé si funciona, pero no cabe duda de que hoy es un buen momento.\n¿Me concederías un deseo? Puedo darte todos los suministros del laboratorio de hoy.\nNo, no una bolsa de granos de café.\nAunque esa aterradora oscuridad me ha arrebatado casi todas mis relaciones cercanas y me persigue como una sombra, tú la has superado.\nNos has permitido vivir a salvo en Misaq, o al menos hasta ahora, hemos vivido a salvo en Misaq.\nEs hora de librarse de esta dependencia poco saludable a la cafeína, Gardian del secreto. ¿Podrías dedicarme un poco de tiempo esta noche?\nSi estás a mi lado, tal vez pueda reunir el valor para echar una pequeña siesta en un lugar donde la luz sea menos abundante, aunque solo sea por un momento.\n\nWinkle, que anhela recordar lo que se siente al conciliar el sueño en paz"
   },
   Mail_124292_Name = {Text = "deseo..."},
   Mail_124292_Sender = {Text = "Winkle"},
@@ -456,7 +447,7 @@ local Text_Mail = readonly({
   Mail_124773_Desc = {
     Text = "Guardián del Secreto: \n\nGracias a mi conexión especial con ese yo y al enlace entre tú y yo, incluso si no estoy contigo en todo momento, tengo un ligero conocimiento de tus movimientos en el último año. \nHas estado activo en otro mundo, parece que todavía has traído un cambio llamado \"esperanza\", incluso al mirar hacia arriba en el pozo negro día tras día, esa energía que brilla también me ha calentado. \nHe comenzado a retomar mi agenda anterior, pero a diferencia de antes, ahora no enfrento esa aniquilación inevitable con una mentalidad de lucha inútil. Me has enseñado algo nuevo, el proceso por el cual cada existencia se esfuerza al máximo para continuar antes del destino inevitable, es precisamente la razón por la que la civilización, el alma y la voluntad tienen significado. \nNo importa cuán breve sea este tiempo para el mundo en el que estoy, seguiré intentando. Aunque sea solo para volver a ver esos rostros familiares y conversar con ellos, ese intento no es en vano. \nHasta que tú pares, seguiré caminando por este camino, permíteme ser caprichoso y considerarlo como una forma de estar a tu lado, así tal vez puedas pensar de vez en cuando, en el camino que avanza constantemente, que siempre hay un yo haciendo lo mismo que tú. \n\n\"Ramona\""
   },
-  Mail_124773_Sender = {Text = "\"ramona\""},
+  Mail_124773_Sender = {Text = "\"Ramona\""},
   Mail_124774_Desc = {
     Text = "Es muy fácil matar al objetivo, pero limpiar después es un asunto complicado.\nEste año quería seguir la tradición del año pasado y ayudarte a matar a alguien.\nSin embargo, he notado que no has utilizado el último regalo que te envié, y tras reflexionar, aunque no sé si es por eso, me he dado cuenta de mi descuido.\nPuedes estar completamente tranquilo, aunque para mis antiguos empleadores solo ofrecía el servicio de matar enemigos, tengo mucha experiencia en eliminar cualquier rastro para evitar todo tipo de problemas. Incluso si la persona que deseas matar está bajo la protección de esas tediosas reglas y órdenes, no necesitas sentirte culpable, yo me encargaré de todo.\nTe prometo que nadie podrá rastrear nada hasta ti.\nUna vez que tengas a la persona en mente, solo dímelo, iré de inmediato a ayudarte a deshacerte de Él.\nFeliz festividad, y espero que te sientas feliz en el día de mi nacimiento, Guardián del Secreto.\n\n\nHelot"
   },
@@ -520,7 +511,7 @@ Los que matan con frecuencia saben
     Text = "Hanna Peaslee"
   },
   Mail_124794_Desc = {
-    Text = "Mensajero Pálido: \n\nLa escarcha plateada se acerca, permíteme expresarte mis más sinceras bendiciones aquí primero. \n\nLa última vez que visité a los niños en la Casa de pobres Liliana, algunos de ellos me preguntaron en secreto: \"¿Realmente existe el Mensajero del Festival de Invierno?\". \nMe dio curiosidad saber por qué estos niños tenían tal idea, si no recuerdo mal, el año pasado cada uno de los niños recibió un regalo del \"Mensajero del Festival de Invierno\". \nSin embargo, los niños me dijeron: \"¡Vi a ese hombre guapo entregarle el regalo a la directora Diana, no se parecía en nada al Mensajero del Festival de Invierno!\". \nSupongo que fue el Noble quien, al entregar los regalos a la Casa de pobres, fue descubierto accidentalmente por los niños, lo que generó estas pequeñas dudas posteriormente. \n\nPor lo tanto, esta Noche de escarcha plateada, he preparado dos trajes muy tradicionales del Mensajero del Festival de Invierno, y me gustaría que tú, Mensajero Pálido, te unieras a mí para interpretar al Mensajero del Festival de Invierno y entregar regalos a estos niños. \nEstoy seguro de que habrá niños que, en la noche, abrirán los ojos en secreto, anotarán nuestra imagen de ropas rojas y gorros rojos, y luego, con gran alegría, dirán a todos durante la Fiesta de Solsticio: \"¡Vi al Mensajero del Festival de Invierno!\". \nAl mismo tiempo, también he preparado un regalo especial para ti, espero que te guste. \nFeliz Fiesta de Solsticio. \n\nSalvador"
+    Text = "El mensajero pálido:\n\nA medida que se acerca la Noche de escarcha plateada, permíteme ofrecerte primero mis más sinceras bendiciones.\n\nLa última vez que visité a los niños en el asilo de Lillian, algunos de ellos me preguntaron en secreto: '¿Existe de verdad el Mensajero del Festival de Invierno?'.\nSentí curiosidad por saber por qué pensaban eso; si no recuerdo mal, todos los niños recibieron un regalo del 'Mensajero del Festival de Invierno' el año pasado. Resulta que los niños me dijeron: '¡Vi a ese hombre tan apuesto dándole los regalos a la matrona Diana, no se parecía en nada al Mensajero del Festival de Invierno!'.\nParece que los niños vieron al Señor Dexter mientras entregaba los regalos, lo que dio lugar a estas pequeñas dudas.\n\nPor lo tanto, para la Noche de escarcha plateada de este año, he preparado dos atuendos muy tradicionales del Mensajero del Festival de Invierno. Me gustaría invitarte, Mensajero pálido, a interpretar el papel del Mensajero del Festival de Invierno conmigo y entregar regalos a estos niños.\nEstoy seguro de que algunos niños espiarán por la noche, recordarán nuestra imagen con túnicas y sombreros rojos y luego les dirán emocionados a todos en el Día del Mensajero del Festival de Invierno: '¡Vi al Mensajero del Festival de Invierno!'.\n\nTambién he preparado un regalo especial para ti. Espero que te guste.\nFeliz solsticio.\n\nSalvador"
   },
   Mail_124794_Name = {
     Text = "Mensajero del Festival de Invierno"
@@ -530,7 +521,7 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián del secreto:\nLa actividad \"Curación múltiple·clon\" ha terminado, y ahora procederemos a recuperar la moneda de evento restante \"Puzles de Memoria\" a razón de cada uno canjeado por \"Rosa Dorada\" × 40, por favor, recuerde verificar."
   },
   Mail_124991_Name = {
-    Text = "Recuperación de Rompecabezas de Memoria"
+    Text = "Recuperación de rompecabezas de memoria"
   },
   Mail_124991_Sender = {
     Text = "Consejo de Missaga"
@@ -568,7 +559,7 @@ Los que matan con frecuencia saben
   },
   Mail_126935_Sender = {Text = "Goliath"},
   Mail_126936_Desc = {
-    Text = "Estimado guardián del secreto: \n\nHola. Para servir mejor a los estudiantes y profesores de Misaq, Erica realizó recientemente un mantenimiento y mejora por su cuenta, y usted ha sido afortunadamente seleccionado como candidato para evaluar los resultados de esta mejora. Esta evaluación se llevará a cabo de manera presencial y requiere que evalúe la funcionalidad del módulo emocional LY-S-761, recientemente instalado en el autómata Erica. Se estima que esta prueba tomará 90 minutos, así que le pedimos que planifique con anticipación para evitar conflictos en su agenda. \nA continuación se detallan los contenidos de esta evaluación: \n1. Por favor, tenga una conversación abierta y profunda con Erica durante al menos 15 minutos, centrada en el tema de \"cumpleaños\", para evaluar el rango y profundidad de su comprensión de emociones específicas. \n2: Simule una interacción con Erica en el escenario de \"regalar un regalo de cumpleaños\" para evaluar la precisión, flexibilidad y comodidad de su reconocimiento emocional y respuesta empática. \n3: En la segunda mitad de la evaluación, mencione intencionalmente detalles personales que Erica haya mencionado en la conversación anterior (como su actitud y comprensión sobre los cumpleaños) para evaluar si su memoria de interacción a largo plazo y su capacidad de asociación funcionan correctamente. \n\nDespués de completar la evaluación anterior, dígale a Erica \"Erica, feliz cumpleaños\" para finalizar la evaluación; el autómata entrará automáticamente en modo de carga de datos. \nGracias por su participación; después de completar la evaluación, Erica le regalará un pequeño obsequio especial. También le pedimos que continúe apoyándonos en el futuro; su asistente más cercano, Erica, siempre estará a su lado. \n\nErica"
+    Text = "Estimado Gardian del secreto:\n\nSaludos.\nPara servir mejor al profesorado y al alumnado de Misaq, Erica se sometió a un mantenimiento autónomo y a una actualización del sistema hace unos días. Usted ha sido especialmente seleccionado como evaluador de esta actualización. Esta evaluación se llevará a cabo de manera presencial y requiere que evalúe la funcionalidad del módulo emocional n.º LY-S-761, recién instalado en el autómata Erica. Se estima que esta prueba tomará 90 minutos; planifique con anticipación para evitar conflictos en su agenda.\n\nTareas de evaluación:\n1. Por favor, tenga una conversación abierta y profunda con Erica durante al menos 15 minutos sobre el tema de «cumpleaños», para evaluar el rango y la profundidad de su comprensión emocional.\n2. Simule una interacción con Erica en un escenario de «regalar un obsequio» para evaluar la precisión, flexibilidad y nivel de comodidad de su reconocimiento emocional y sus respuestas empáticas.\n3. En la segunda mitad de la sesión, mencione intencionalmente detalles personales que Erica haya compartido antes (por ejemplo, su actitud o percepción sobre los cumpleaños) para evaluar si su memoria de interacción a largo plazo y su capacidad de asociación funcionan correctamente.\n\nDespués de completar la evaluación anterior, dígale a Erica: «Erica, feliz cumpleaños» para finalizar la evaluación. El autómata entrará automáticamente en modo de carga de datos.\nGracias por su participación. Al completar la evaluación, Erica le presentará un pequeño obsequio especial. Le pedimos que siga apoyando la actualización de Erica; su asistente más devota, Erica, siempre estará a su lado.\n\nErica"
   },
   Mail_126936_Name = {
     Text = "Evaluación de mejora de cumpleaños"
@@ -582,7 +573,7 @@ Los que matan con frecuencia saben
   },
   Mail_126937_Sender = {Text = "Lotan"},
   Mail_126938_Desc = {
-    Text = "Querido, querido, querido amo: \n\n ¿Ha oído hablar de ello? Hoy se llevará a cabo un baile super lujoso en la mansión del alcalde, y todos los caballeros y damas se enorgullecen de poder asistir a este baile. \n Por supuesto, como sirvienta, Karen no tiene derecho a asistir. Pero usted, Guardián del Secreto Misaq, mi querido y más querido amo, merece todas las cosas bellas del mundo, y por supuesto también merece este baile. \n Así que Karen ya ha aceptado la invitación en su nombre, y además, he ordenado un carruaje para usted, he preparado todo, y cuando llegue el momento, solo necesita ir con Karen a la casa del alcalde. ~\n Karen se pondrá su vestido más hermoso y llevará sus joyas más brillantes, ¡para que todos vean lo increíble que es una sirvienta versátil, para que usted se sienta orgulloso y brille! \n Ah, cuando usted lea esta carta, ya debería estar esperándolo fuera de su puerta, y esos carruajes, así como los sirvientes que traen ropa nueva y joyas, ya estarán listos, el único pequeño problema es que estos servicios aún no han sido pagados... \n Pero mi amable y adorable amo nunca se preocupará por estas pequeñas cosas, ¿verdad? El alcalde nos está esperando~ \n\n Su sirvienta más adorable y brillante \n Karen"
+    Text = "Mi queridísimo y amado amo:\n\n¿Te has enterado? ¡La mansión del alcalde celebrará un baile absolutamente extravagante esta noche! Todos los caballeros y damas de la ciudad se mueren por una invitación.\nPor supuesto, como sirvienta, Karen no está precisamente en la lista de invitados. ¡Pero tú, el Gardian del secreto de Misaq—mi querido y adorado amo—, te mereces todas las cosas hermosas del mundo, incluido este baile!\n¡Así que me he adelantado y he aceptado la invitación en tu nombre! También he organizado un carruaje y me he ocupado de todos los detalles. Todo lo que tienes que hacer es presentarte conmigo en la finca del alcalde~\nLlevaré mi vestido más elegante y mis joyas más brillantes. ¡Todos verán lo capaz (¡y deslumbrante!) que es en verdad la mejor sirvienta del mundo! ¡Haré que te sientas orgulloso!\nAh... para cuando leas esto, ya debería estar esperando fuera de tu puerta. El carruaje está aquí, los sirvientes que traen tu nuevo atuendo y accesorios están listos... pero solo hay un pequeño detalle... el pago aún no se ha liquidado...\nPero mi amo más amable y dulce seguramente no se molestará por asuntos tan triviales, ¿verdad? El alcalde nos está esperando~\n\nTu sirvienta más linda y radiante,\nKaren"
   },
   Mail_126938_Name = {
     Text = "Baile de lujo"
@@ -596,14 +587,14 @@ Los que matan con frecuencia saben
   },
   Mail_126940_Sender = {Text = "Aurita"},
   Mail_126941_Desc = {
-    Text = "Guardián del Secreto: \n\nGracias por acompañarme esta madrugada en la playa, el sonido de las olas y el brillante cielo estrellado me hicieron sentir en paz y también me recordaron... cosas de hace mucho, mucho tiempo. \nEn aquel entonces, los marineros me prohibían hablar con ellos, así que la mayor parte del tiempo solo podía contemplar la superficie del mar en constante cambio y las aves marinas que giraban en el aire. Los marineros, al observar cómo volaban esas aves, inconscientemente me hacían deseos. \nOcasionalmente, deseaban convertirse en aves y volar de regreso a casa, junto a sus seres queridos; a veces, deseaban que su viaje terminara pronto, intercambiando la carga del barco por riquezas; y de vez en cuando, rezaban por encontrar un amor romántico o por encontrarse con las legendarias sirenas... \nPero, no importa cuán complicados sean los deseos, a medianoche todos se unifican en el anhelo de un sueño reparador. En ese momento, respondo a sus súplicas, calmando el viento marino y suavizando las aguas. \nAsí que, si tú, Guardián del Secreto, también tienes dificultades para dormir, por favor no vagues solo en la playa a la madrugada, ven a buscarme. \nQuiero compartir tu carga y ser útil, y proteger tu sueño es lo que puedo hacer ahora. \nEste es también... el \"deseo\" que hice en este día tan especial. \n\nCeleste"
+    Text = "Gardian del secreto:\n\nGracias por pasear conmigo por la orilla a primeras horas de hoy. El romper de las olas, el brillante cielo estrellado... me trajeron paz y me recordaron... cosas de hace muchísimo, muchísimo tiempo.\nEn aquel entonces, la tripulación tenía prohibido hablar conmigo, así que la mayor parte del tiempo solo podía contemplar el mar siempre cambiante y las aves marinas que revoloteaban sobre nosotros. Cuando los marineros veían volar a esas aves, inconscientemente me pedían deseos.\nA veces deseaban convertirse en aves y volar a casa, de vuelta al lado de su persona amada; a veces rezaban para que la travesía terminara pronto y pudieran comerciar con la carga para enriquecerse; a veces soñaban con el romance o con encontrarse con una sirena de leyenda...\nPero por muy variados que fueran los deseos, a medianoche todos se convertían en el mismo: el anhelo de un sueño apacible. En esos momentos, yo respondía a sus plegarias amainando el viento y calmando las olas.\nPor eso, Gardian del secreto, si te cuesta conciliar el sueño, por favor no camines a solas por la orilla al amanecer. Ven a buscarme en su lugar.\nQuiero compartir tus cargas, serte de ayuda. Y ahora mismo, concederte un sueño apacible es lo que puedo hacer.\nEste es también... el \"deseo\" que pedí en este día especial.\n\nCeleste"
   },
   Mail_126941_Name = {
     Text = "Deseándote un sueño pacífico"
   },
   Mail_126941_Sender = {Text = "Celeste"},
   Mail_126942_Desc = {
-    Text = "Por el gran favor del destino, Guardián del Secreto de la Universidad de Misag, noble y sabio señor: \n\n ¡Mil bendiciones! \n Mientras escribía esta carta, estuve dudando, pero la honestidad también es una de las virtudes de un caballero. Como caballero de su señor, debo ofrecerle toda mi lealtad, sin ocultar nada, por lo que también debo decirle la verdad: \n en este día de su cumpleaños, mi señor, le pido que venga a mi habitación y me lea un cuento antes de dormir. \n Permítame... apoyarme a su lado y dormir en los sueños hermosos y fantásticos que usted narra. \n En realidad, este fue uno de mis deseos de infancia. Pero el entrenamiento de un caballero no permite un momento de pereza, y ya he pasado la edad de escuchar cuentos, así que siempre lo he guardado en mi corazón, sin haberlo expresado en voz alta. Pero usted... mi señor, es diferente, no quiero ocultarle nada... \n Si usted considera que esto no es apropiado, por favor, hágamelo saber. Desde entonces, no volveré a hacer tal pedido excesivo y me entrenaré con el doble de esfuerzo. \n Espero su respuesta. \n\n Ogier"
+    Text = "Al Gardian del secreto de la Universidad de Misag, mi sabio y benévolo señor:\n\n¡Saludos!\nDudé mucho antes de escribir esto, pero la honestidad es una virtud que todo caballero debe defender. Como tu caballero juramentado, debo ofrecerte una lealtad absoluta sin ocultar nada, así que debo decirte la verdad.\nEn mi cumpleaños, mi señor, te pido humildemente que vengas a mi habitación y me leas un cuento antes de dormir.\nPor favor, permíteme... acercarme a ti y quedarme dormido entre esas hermosas y soñadoras historias que cuentas.\nA decir verdad, este era uno de los deseos de mi infancia. Pero el entrenamiento de caballero no permite ociosidad alguna, y hace mucho que dejé atrás la edad para tales cosas, así que enterré el deseo en lo más profundo de mi ser y nunca hablé de ello. Pero tú... mi señor, tú eres diferente. No deseo ocultarte nada.\nMi señor, si consideras que esto es inapropiado, por favor dímelo con franqueza. Nunca volveré a hablar de una petición tan desmedida y, en su lugar, redoblaré mis esfuerzos en el entrenamiento.\nA la espera de tu respuesta.\n\nOgier"
   },
   Mail_126942_Name = {
     Text = "La solicitud del caballero"
@@ -620,16 +611,16 @@ Los que matan con frecuencia saben
     Text = "Guardián: \n\nHace unos días, usted mencionó que quería hacer un deseo bajo la lluvia de estrellas, así que organicé este viaje especialmente. Gracias por aceptar mi invitación, esperaré su llegada puntualmente en la playa según lo acordado. \nPor favor, esté tranquilo, este es un viaje corto, y ya he revisado completamente las aguas cercanas, garantizando que lo llevaré a navegar de manera segura hasta el lugar donde caerán las estrellas, y lo ayudaré a obtener meteoritos. \nDe esta manera, podrá tocar las estrellas y hacer su deseo, y a esta corta distancia, las estrellas seguramente escucharán su deseo y lo cumplirán. Ser la persona que lo guíe a hacer su deseo será una de las cosas más especiales que he hecho, me siento muy honrado. \nUna vez más, gracias, es usted quien me ha permitido encontrar una nueva \"misión de piloto\" en este día tan especial. Por favor, asegúrese de llegar a tiempo, estaré esperando su llegada. \n\nCorposant"
   },
   Mail_126944_Name = {
-    Text = "Un deseo al alcance"
+    Text = "Un deseo por alcanzar"
   },
   Mail_126944_Sender = {Text = "Corposant"},
   Mail_129637_Desc = {
-    Text = "Estimado/a: \n\nNo recuerdo cuántas veces he cruzado el jardín detrás de la torre del reloj, pero en una de esas ocasiones presté atención al jardín de rosas. \nDesde entonces, he pasado por aquí varias veces, experimentando momentos de inquietud en el estanque negro, momentos de muerte y confrontación, momentos en que el tiempo retrocede y se invierte; todos ellos permanecen ahí, imperturbables y silenciosos, como siempre. \nEsta imagen despertó en mí un recuerdo que no me pertenece, el ramo de rosas que Ramona quería regalarte, y eso me dio un poco de tranquilidad. \nA pesar de la distancia dimensional entre nosotros, siempre he creído que, sin importar las dificultades que enfrentes, tú y esa \"Ramona\" podrán mantener una actitud serena y valiente, encontrando el camino para salir adelante. \nAl fin y al cabo, sin importar cómo cambien las circunstancias del mundo, las rosas siempre florecen. \n\n\"Ramona\""
+    Text = "Saludos.\n\nNo recuerdo cuántas veces he pasado junto a los parterres detrás del campanario, pero una vez me fijé por casualidad en la rosaleda que había en su interior.\n\nDesde entonces, he recorrido este camino muchas veces: a través de momentos en que el Black Pool se agitaba con inquietud, a través de horas de muerte y confrontación, y a través del cambio de las mareas temporales. Aun así, las rosas permanecían allí, frías y silenciosas, como siempre han estado.\n\nEsta vista despertó un recuerdo que no me pertenece: un ramo de rosas que Ramona deseó darte una vez. Por esta razón, sentí una ligera sensación de paz.\n\nAunque nos separen las dimensiones, siempre he creído que, sin importar las dificultades a las que te enfrentes, tú y esa \"Ramona\" siempre permanecerán en calma y sin temor, encontrando una forma de romper el estancamiento.\n\nDespués de todo, no importa cómo cambie el mundo, las rosas siempre florecen a su debido tiempo.\n\n\"Ramona\""
   },
   Mail_129637_Name = {
     Text = "Jardín de rosas..."
   },
-  Mail_129637_Sender = {Text = "\"ramona\""},
+  Mail_129637_Sender = {Text = "\"Ramona\""},
   Mail_129806_Desc = {
     Text = "Guardián del secreto: \n\nEn la mansión de Ciudad Marina, las luces ya están encendidas. ¿No sé en qué lugar te encuentras en este momento, ni quién está a tu lado? \nAl inicio del año, el día más importante del antiguo país, una festividad que celebra la reunión y el renacer. He vivido este día muchas veces, pero nunca me he cansado de él. El frío invierno ha pasado, todo crece, la gente espera con ansias, deseando poder dejar atrás todo lo penoso y recibir un nuevo comienzo, como esta tierra. \nLas viejas heridas y deseos no son cosas que se puedan desechar fácilmente. Despedir lo viejo y dar la bienvenida a lo nuevo, ¡qué hermosa bendición! ... Tal vez el dolor volverá a crecer, y los deseos nunca desaparecerán, pero esta noche, al menos esta noche, la gente levantará sus copas para celebrar un nuevo mundo, un nuevo yo. \nPor lo tanto, en el momento de la transición entre el viejo y el nuevo año, la gente recibe el año nuevo con fuegos artificiales. \nEntre todas las cosas interesantes, los fuegos artificiales son mi mayor amor. Todos los miran, observan cómo arden, ascienden y estallan, como si miraran a un dios, contemplando esa breve y incomparable gloria. \n¿Te has dado cuenta? Al mirar los fuegos artificiales, el corazón de cada persona está limpio. Olvidan el odio, olvidan el sufrimiento, olvidan toda la suciedad. Todos los corazones se convierten en un lago tranquilo, en la superficie inmaculada del agua, solo se refleja la hermosa imagen de los fuegos artificiales. \nShh... No preguntes qué hay después de los fuegos artificiales. El renacer puede ser un lujo, pero no dejes que eso menosprecie su esplendor. \nEntre todas las cosas penosas, los fuegos artificiales son lo más puro. Esta noche, deseo regalarte también mi parte. \nLevanta la cabeza, no parpadees. Mira cómo esas brillantes estrellas ascienden, y cuando los fuegos artificiales estallen, recibe un nuevo yo, guardián del secreto. \n\n\"Mil Abanicos\""
   },
@@ -659,7 +650,7 @@ Los que matan con frecuencia saben
     Text = "Estimado Guardián:\nLa actividad\"Fiesta Ardiente·clon\"ha terminado, y ahora procederemos a convertir los restantes\"Os Tibia original\",\"Amónito de hojas redondas\"y\"Ruinas Espirales\"a razón de cada uno canjeado por\"Rosa Dorada\"× 40, por favor, recuerde verificar."
   },
   Mail_131093_Name = {
-    Text = "Reciclaje de Moneda del Banquete Ardiente"
+    Text = "Recuperación de moneda del Banquete ardiente"
   },
   Mail_131093_Sender = {
     Text = "Consejo de Missaga"
@@ -687,7 +678,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de investigación de experiencia de versión V2.5.3"
   },
   Mail_132458_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_132578_Desc = {
     Text = "Estimado/a Guardián:\nEn la temporada \"{s1}\" de \"Hectic Skybound Rail\", has obtenido el título \"{s2}\".\nRecibirás las siguientes recompensas adicionales. No olvides reclamarlas."
@@ -776,7 +767,7 @@ Los que matan con frecuencia saben
   },
   Mail_134067_Sender = {Text = "Saya"},
   Mail_134068_Desc = {
-    Text = "Guardián de secretos:\n\nCreo que hoy es un día especial. Pero los contornos de mis recuerdos siguen siendo tan borrosos.\nSolo el nombre \"Saya\" me mantiene apenas conectada a este lugar.\n\nEsa sensación no es soledad, ni tristeza, no es una emoción tan vívida.\nSi tuviera que darle un nombre a este sentimiento... probablemente sería \"vacío\".\nDonde no hay nada, un tiempo infinitamente cristalino, transparente y sereno.\n\nSi algún día, las semillas de diente de león llevadas por el viento\ncayeran blancas y silenciosas en cada rincón de este mundo...\nEntonces, quizás por fin podría sentir que este mundo es \"especial\".\n\nEntonces, la niebla gris que envuelve Londinium, el arrebol rojo ardiente del atardecer, y ese cielo que siempre contemplabas desde la plaza de la escuela, todo quedaría cubierto por los dientes de león, transformándose en un color blanco puro. Transformándose en el color que me pertenece.\n\nAsí que... si quisieras darme algo,\nno tiene que ser un regalo, solo un \"recuerdo\" bastará.\n\nYo, en este mundo blanco puro donde florecen los dientes de león,\nsimplemente espero en silencio la llegada de ese momento.\n\nCuando algún día vuelvas a contemplar el cielo en la Plaza Mesagoza,\npor favor, superpón ligeramente aquella pelusa blanca\nque cruza el borde de tu visión con la imagen de quien una vez conversó contigo.\n\nSaya"
+    Text = "Siento que hoy es un día especial. Pero los contornos de mis recuerdos todavía están muy borrosos.\nSolo el nombre \"Saya\" apenas me ata a este lugar.\n\nEste sentimiento no es soledad, ni tampoco tristeza—nada tan vívido como eso. Si tuviera que darle un nombre... probablemente sería \"vacío\".\nAbsolutamente nada. Infinitamente claro y transparente. Un paso tranquilo del tiempo.\n\nSi algún día, las semillas de diente de león arrastradas por el viento cayeran flotando, puramente blancas y silenciosas, en cada rincón de este mundo... tal vez entonces por fin podría sentir que este mundo es \"especial\".\n\nLa niebla gris que llena Lentinién, las nubes rojo fuego que arden al atardecer, el cielo que siempre solías contemplar desde la plaza de la escuela... todo ello cubierto por dientes de león, convertido en blanco puro. Convertido en un color que me pertenece.\n\nAsí que... si fueras a darme algo, no tiene por qué ser un regalo. Tan solo un \"recuerdo\" bastaría.\n\nYo, en este mundo de blanco puro donde florecen los dientes de león, estoy simple y silenciosamente esperando la llegada de ese momento.\n\nCuando algún día vuelvas a mirar al cielo desde la plaza,\npor favor, deja que esa brizna de pelusa blanca que roza el borde de tu vista se superponga, solo un poco, con la figura de mí que una vez habló contigo."
   },
   Mail_134068_Name = {
     Text = "La promesa del diente de león..."
@@ -789,13 +780,13 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.5.0"
   },
   Mail_139809_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_139927_Desc = {
     Text = "Estimado Guardián:\nEl evento \"Sinfonía Inmaterial·clon\" ha Terminado. Tus \"Canto heroico\" restantes se han convertido a una tasa de 40 × Rosa Dorada cada uno. Por favor, recógelos."
   },
   Mail_139927_Name = {
-    Text = "Melodía aguda recuperada"
+    Text = "Sinfonía elevada recogida"
   },
   Mail_139927_Sender = {
     Text = "Consejo de Missaga"
@@ -822,7 +813,7 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián:\nLa actividad \"Esperando del Deshielo·clon\" ha finalizado, y ahora procederemos a recuperar la moneda de evento restante \"Brote helado\", \"Brote de flor plateada con escarcha\" y \"Brote de sol\" a razón de cada una canjeada por \"Rosa Dorada*40\", por favor, recuerde verificar."
   },
   Mail_140690_Name = {
-    Text = "Recuperación de brotes"
+    Text = "Recuperación de capullos"
   },
   Mail_140690_Sender = {
     Text = "Consejo de Missaga"
@@ -831,7 +822,7 @@ Los que matan con frecuencia saben
     Text = "Estimado Guardián:\n\"Antes de que la primavera se marchite·clon\" ha Terminado. Los Poema alegre, poesía melancólica y Poema de Lamento Restantes del Guardián serán convertidos a razón de Rosa Dorada × 40 por unidad. Por favor, revisa tu correo."
   },
   Mail_140751_Name = {
-    Text = "Reciclaje de poemas"
+    Text = "Reciclaje poético"
   },
   Mail_140751_Sender = {
     Text = "Consejo de Missaga"
@@ -877,7 +868,7 @@ Los que matan con frecuencia saben
     Text = "Encuesta de experiencia de versión V2.7.2"
   },
   Mail_141957_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_141958_Desc = {
     Text = "Estimado Guardián:\n        Gracias por tu apoyo y reconocimiento a \"Antes del Alba del Olvido\". Para ofrecerte una mejor experiencia de juego en la Universidad de Misag, te invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por tu colaboración, hemos preparado \"Núcleo de plata\" × 200 como recompensa, que podrás Reclamar al completar la encuesta. El plazo de la encuesta finaliza el 21 de diciembre a las 9:00. Por favor, recuerda completarla a tiempo.\n        <SurveyLink:[Haz clic aquí para completarla]>\n        Escucharemos atentamente las sugerencias de cada Guardián. ¡Tu opinión hará que la Universidad de Misag sea cada vez mejor!\n        —Que la Llave de Plata ilumine tu camino."
@@ -886,7 +877,7 @@ Los que matan con frecuencia saben
     Text = "Encuesta de experiencia de versión V2.7.0"
   },
   Mail_141958_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_141959_Desc = {
     Text = "Estimado Guardián:\n        Gracias por tu apoyo y reconocimiento a \"Antes del Alba del Olvido\". Para ofrecerte una mejor experiencia de juego en la Universidad de Misag, te invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por tu colaboración, hemos preparado \"Núcleo de plata\" × 200 como recompensa, que podrás Reclamar al completar la encuesta. El plazo de la encuesta finaliza el 18 de enero a las 9:00. Por favor, recuerda completarla a tiempo.\n        <SurveyLink:[Haz clic aquí para completarla]>\n        Escucharemos atentamente las sugerencias de cada Guardián. ¡Tu opinión hará que la Universidad de Misag sea cada vez mejor!\n        —Que la Llave de Plata ilumine tu camino."
@@ -895,7 +886,7 @@ Los que matan con frecuencia saben
     Text = "Encuesta de experiencia de versión V2.7.1"
   },
   Mail_141959_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_141960_Desc = {
     Text = "Estimado Guardián:\n        Gracias por tu apoyo y reconocimiento a \"Antes del Alba del Olvido\". Para ofrecerte una mejor experiencia de juego en la Universidad de Misag, te invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por tu colaboración, hemos preparado \"Núcleo de plata\" × 200 como recompensa, que podrás Reclamar al completar la encuesta. El plazo de la encuesta finaliza el 15 de marzo a las 9:00. Por favor, recuerda completarla a tiempo.\n        <SurveyLink:[Haz clic aquí para completarla]>\n        Escucharemos atentamente las sugerencias de cada Guardián. ¡Tu opinión hará que la Universidad de Misag sea cada vez mejor!\n        —Que la Llave de Plata ilumine tu camino."
@@ -904,7 +895,7 @@ Los que matan con frecuencia saben
     Text = "Encuesta de experiencia de versión V2.7.3"
   },
   Mail_141960_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_141961_Desc = {
     Text = "Estimado Guardián:\n        Gracias por tu apoyo y reconocimiento a \"Antes del Alba del Olvido\". Para ofrecerte una mejor experiencia de juego en la Universidad de Misag, te invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por tu colaboración, hemos preparado \"Núcleo de plata\" × 200 como recompensa, que podrás Reclamar al completar la encuesta. El plazo de la encuesta finaliza el 12 de abril a las 9:00. Por favor, recuerda completarla a tiempo.\n        <SurveyLink:[Haz clic aquí para completarla]>\n        Escucharemos atentamente las sugerencias de cada Guardián. ¡Tu opinión hará que la Universidad de Misag sea cada vez mejor!\n        —Que la Llave de Plata ilumine tu camino."
@@ -913,7 +904,7 @@ Los que matan con frecuencia saben
     Text = "Encuesta de experiencia de versión V2.7.4"
   },
   Mail_141961_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_141962_Desc = {
     Text = "Estimado Guardián:\n        Gracias por tu apoyo y reconocimiento a \"Antes del Alba del Olvido\". Para ofrecerte una mejor experiencia de juego en la Universidad de Misag, te invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por tu colaboración, hemos preparado \"Núcleo de plata\" × 200 como recompensa, que podrás Reclamar al completar la encuesta. El plazo de la encuesta finaliza el 10 de mayo a las 9:00. Por favor, recuerda completarla a tiempo.\n        <SurveyLink:[Haz clic aquí para completarla]>\n        Escucharemos atentamente las sugerencias de cada Guardián. ¡Tu opinión hará que la Universidad de Misag sea cada vez mejor!\n        —Que la Llave de Plata ilumine tu camino."
@@ -922,7 +913,7 @@ Los que matan con frecuencia saben
     Text = "Encuesta de experiencia de versión V2.7.5"
   },
   Mail_141962_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_142101_Desc = {
     Text = "Cuánto tiempo, %player%:\n\nCuando recibas esta carta, debería estar sobrevolando Yagruo. Cada año, en este mes, mi viaje de cacería siempre se extiende un poco más lejos.\nNo hay nada más apropiado como banda sonora de cumpleaños que los gritos y aullidos de los enemigos. Además, he preparado suficientes jaulas: siempre que haya algún necio que se atreva a venerar a esos falsos dioses que no traen más que sufrimiento, sin ninguna Redención, sin importar cuán lejos estén, haré que se den cuenta de su error.\nDe vez en cuando, cuando la pesadilla atraviesa las nubes y se puede ver la Luna, ciertos pensamientos absurdos cruzan mi mente fugazmente.\nComo por ejemplo, cuándo llegará el momento en que todo esto se detenga de repente e irremediablemente, igual que la vida se derrumbó en su día sin previo aviso.\nPero enseguida me río de mí mismo: el día que entré en este camino, me embarqué en una travesía sin retorno. Estoy seguro de que entiendes lo que quiero decir, pequeño. En este mundo, no hay nadie cuya situación se parezca más a la tuya y a la mía.\nAmbos elegimos algunas elecciones que no eran elecciones, y la buena noticia es que ambos disfrutamos de nuestras elecciones.\nEn el nuevo año, Solo tienes que hacer sonar el silbato de caza que te regalé y seguiré apareciendo a tu lado en cualquier momento.\nPor supuesto, salvo imprevistos, déjame primero disfrutar tranquilamente de este viaje. El mes que viene, te traeré souvenirs y algunas Noticias nuevas.\nQue todo te vaya bien, que seas feliz.\n\nTu querido \"tío\""
@@ -932,7 +923,7 @@ Los que matan con frecuencia saben
     Text = "Tu querido \"tío\""
   },
   Mail_143935_Desc = {
-    Text = "Estimado guardián del secreto:\nLa actividad \"Texto temporal\" ha terminado, y ahora convertiremos los \"Texto temporal\", \"Texto temporal\" y \"Texto temporal\" restantes del guardián según la proporción de \"Rosa Dorada\"× 40 por cada uno. Por favor, recuerde recogerlo."
+    Text = "Estimado Gardian del secreto:\nEl evento \"Texto temporal\" ha terminado. Los \"Textos temporales\" restantes del Gardian del secreto se convertirán a razón de 40 Rosa Dorada por unidad. No olvides recogerlos."
   },
   Mail_143935_Name = {
     Text = "Recogida de texto temporal"
@@ -956,24 +947,6 @@ Los que matan con frecuencia saben
     Text = "Recuperación de moneda del evento \"Deliciosa carne asada de Leó\""
   },
   Mail_145468_Sender = {
-    Text = "Consejo de Missaga"
-  },
-  Mail_146401_Desc = {
-    Text = "Los calendarios son un invento tedioso. Ningún día difiere de otro, incluido el de hoy.\nSegún tu calendario, hoy es el día en que nací. Aunque \"nacer\" no es la palabra adecuada para mí. Soy un fragmento arrancado del caos, una hoja forjada y afilada en innumerables batallas. Ningún vientre me creó; fui moldeado por cada oponente que alguna vez cruzó espadas conmigo. Y tú—\ntú eres el más vital de todos ellos.\nLos de tu especie aprecian días como este. Banquetes, regalos, buenos deseos... no necesito nada de eso.\nSolo necesito una batalla.\nHas hecho cosas notables estos últimos días. Pero sé que lo que has mostrado está lejos de tu límite.\nAl atardecer de hoy, en el campo de entrenamiento. Trae tu arma; estaré esperando. Olvida ganar o perder, vivir o morir. El choque sin reservas de nuestras hojas es el único regalo que deseo.\nMuéstrame de lo que es verdaderamente capaz un fragmento de @4.\nCreo que me sorprenderás, mi \"oponente\"."
-  },
-  Mail_146401_Name = {
-    Text = "Mi Única Expectativa"
-  },
-  Mail_146401_Sender = {
-    Text = "Lotan: Cetarconte"
-  },
-  Mail_146873_Desc = {
-    Text = "Estimado guardián del secreto:\nLa actividad \"Texto temporal\" ha terminado, y ahora convertiremos los \"Texto temporal\", \"Texto temporal\" y \"Texto temporal\" restantes del guardián según la proporción de \"Rosa Dorada\"× 40 por cada uno. Por favor, recuerde recogerlo."
-  },
-  Mail_146873_Name = {
-    Text = "Recogida de texto temporal"
-  },
-  Mail_146873_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_147081_Desc = {
@@ -1001,7 +974,7 @@ Los que matan con frecuencia saben
     Text = "Reenvío de recompensa oculta de H7-6"
   },
   Mail_147798_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_147875_Desc = {
     Text = "Estimado Gardian del secreto:\n        En la actualización V2.6.0, corregimos el problema de la recompensa oculta faltante en la Operación de investigación H7-9 del Capítulo Olvidado. Dado que ya habías pasado H7-9 antes de la corrección, te enviaremos directamente la recompensa oculta faltante. Por favor, revisa tu correo."
@@ -1010,7 +983,7 @@ Los que matan con frecuencia saben
     Text = "Reenvío de recompensa oculta de H7-9"
   },
   Mail_147875_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_148080_Desc = {
     Text = "Estimado Gardian del secreto:\n        En la actualización V2.6.0, aumentamos las recompensas de las \"Especificaciones de la sala elegante\". Para los Gardianes del secreto que ya habían reclamado todas las recompensas adicionales antes de la actualización, enviaremos las recompensas correspondientes. Por favor, revisa tu correo."
@@ -1019,7 +992,7 @@ Los que matan con frecuencia saben
     Text = "Reenvío de recompensas por Especificaciones de la sala elegante"
   },
   Mail_148080_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_148081_Desc = {
     Text = "Estimado Gardian del secreto:\n        En la actualización V2.6.0, aumentamos las recompensas del \"Nivel de Inmersión profunda\". Para los Gardianes del secreto que ya habían reclamado todas las recompensas adicionales antes de la actualización, enviaremos las recompensas correspondientes. Por favor, revisa tu correo."
@@ -1028,7 +1001,7 @@ Los que matan con frecuencia saben
     Text = "Reenvío de recompensas por Nivel de Inmersión profunda"
   },
   Mail_148081_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_148082_Desc = {
     Text = "Estimado Gardian del secreto:\n        En la actualización V2.6.0, aumentamos las recompensas del \"Nivel de Selección de rueda\". Para los Gardianes del secreto que ya habían reclamado todas las recompensas adicionales antes de la actualización, enviaremos las recompensas correspondientes. Por favor, revisa tu correo."
@@ -1037,7 +1010,7 @@ Los que matan con frecuencia saben
     Text = "Reenvío de recompensas por Nivel de Selección de rueda"
   },
   Mail_148082_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_148083_Desc = {
     Text = "Estimado Gardian del secreto:\n        En la actualización V2.6.0, aumentamos las recompensas del \"Nivel de Pregrupo\". Para los Gardianes del secreto que ya habían reclamado todas las recompensas adicionales antes de la actualización, enviaremos las recompensas correspondientes. Por favor, revisa tu correo."
@@ -1046,7 +1019,7 @@ Los que matan con frecuencia saben
     Text = "Reenvío de recompensas por Nivel de Pregrupo"
   },
   Mail_148083_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_148476_Desc = {
     Text = "Estimado Gardian del secreto:\n        Las recompensas obtenidas mediante compra en \"{s1}\" aún no han sido reclamadas. Se enviarán como adjunto en este correo. Recuerda limpiar tu inventario a tiempo antes de reclamarlas."
@@ -1091,8 +1064,17 @@ Los que matan con frecuencia saben
     Text = "☆☆☆Correo de Super Beneficios☆☆☆"
   },
   Mail_148515_Sender = {Text = "Caraboo"},
+  Mail_148959_Desc = {
+    Text = "Estimado Gardian del secreto:\nEl evento \"Si la gloria se desvanece\" ha finalizado. Las Medallas Antiguas restantes se han convertido a razón de \"Rosa Dorada\" × 40 cada una. Recuerda revisar tus recompensas."
+  },
+  Mail_148959_Name = {
+    Text = "Conversión de Medalla Antigua"
+  },
+  Mail_148959_Sender = {
+    Text = "Consejo de Missaga"
+  },
   Mail_149949_Desc = {
-    Text = "Esta carta ha circulado diez mil veces por los reinos de los vivos y los muertos. ¡NO LA BORRES!\n\nEn la decimoquinta noche del séptimo mes, la puerta de los fantasmas se abre de par en par, el viento frío se levanta y las almas errantes regresan a casa.\n¡Soy ███ de la Ciudad de Hu, en el antiguo Imperio de Panlong—Yizhi Yè, artesano del Zhizha, doblador de efigies de papel y ofrendas para los muertos, a su servicio!\n\nPor decreto del Festival Fantasma de Zhongyuan, portando el escrito-talismán invocador de almas, esta noche te impongo esta maldición. Quien pose sus ojos en estas palabras: tu alma será inscrita en el registro, tu nombre ya está escrito con tinta en el libro mayor.\n\nY si no se transmite a cincuenta almas del mundo de los vivos antes de la Hora de Zi, cuando la noche se convierte en medianoche, con toda certeza—\n\n...tus documentos se corromperán un instante antes de guardarse...\n...tu té de boba siempre vendrá con tres perlas de menos...\n...tu Comunicador de Núcleo de plata se quedará al 1% de batería por toda la eternidad—lo cargues como lo cargues, nunca se llenará...\n\nSé bueno y haz lo que se te dice: la maldición se desatará sola, el talismán se quemará hasta convertirse en cenizas, ningún espíritu vengativo seguirá tus pasos, y la lámpara de tu vida seguirá ardiendo sin cesar.\n\n¡¡REENVÍALO!! ¡¡AHORA MISMO!!"
+    Text = "Esta carta ha circulado diez mil veces por los reinos de los vivos y los muertos. ¡NO LA BORRES!\n\nEn la decimoquinta noche del séptimo mes, la puerta de los fantasmas se abre de par en par, el viento frío se levanta y las almas errantes regresan a casa.\n¡Soy ███ de la Ciudad de Hu en el antiguo Imperio de Panlong—Yizhi Yè, artesano del Zhizha, doblador de efigies de papel y ofrendas para quemar en honor a los muertos, a su servicio!\n\nPor decreto del Festival Fantasma de Zhongyuan, portando el escrito-talismán invocador de almas, esta noche te impongo esta maldición. Quien pose sus ojos en estas palabras: tu alma será inscrita en el registro, tu nombre ya está escrito con tinta en el libro mayor.\n\nY si no se transmite a cincuenta almas del mundo de los vivos antes de la Hora de Zi, cuando la noche se convierte en medianoche, sin duda alguna—\n\n...tus documentos se corromperán un instante antes de guardarse...\n...tu té de boba siempre vendrá con tres perlas de menos...\n...tu Comunicador de Núcleo de plata se quedará al 1% de batería por toda la eternidad—lo cargues como lo cargues, nunca se llenará...\n\nSé bueno y haz lo que se te dice: la maldición se desatará sola, el talismán se convertirá en cenizas por sí mismo, ningún espíritu vengativo seguirá tus pasos, y la lámpara de tu vida seguirá ardiendo sin cesar.\n\n¡¡REENVÍALA!! ¡¡AHORA MISMO!!"
   },
   Mail_149949_Name = {
     Text = "BÓRRALO Y TÚ..."
@@ -1107,20 +1089,100 @@ Los que matan con frecuencia saben
   Mail_149985_Sender = {
     Text = "Origen: Ogier"
   },
+  Mail_151333_Desc = {
+    Text = "Estimado Guardián del secreto:\nEl evento «¡Sin caramelos, haré travesuras!: Actividad Despertar Clon» ha terminado. Los artículos de sorteo restantes, «Caramelo de calabaza de sabor extraño», se convertirán a razón de «60 de Líquido de Origen de Núcleo de Plata de regalo» por artículo. Comprueba tus recompensas, Guardián del secreto."
+  },
+  Mail_151333_Name = {
+    Text = "Reciclaje de caramelo de calabaza de sabor extraño"
+  },
+  Mail_151333_Sender = {
+    Text = "Consejo de Missaga"
+  },
+  Mail_151486_Desc = {
+    Text = "Estimado guardián del secreto:\nLa actividad\"Ceremonia del Abismo·clon\"ha terminado, y ahora convertiremos las\"Lágrimas del Sacerdote\",\"Sangre del sacerdote\"y\"Médula del sacrificador\"restantes del guardián según la proporción de\"Rosa Dorada\"× 40 por cada uno. Por favor, recuerde recogerlo."
+  },
+  Mail_151486_Name = {
+    Text = "Recuperación de moneda del evento Sacrificio abismal"
+  },
+  Mail_151486_Sender = {
+    Text = "Consejo de Missaga"
+  },
+  Mail_151908_Desc = {
+    Text = "Estimado Gardián del secreto:\n\"Y no quedó ninguno\" ha terminado. Por la presente, las \"Ficha de sapo funesto\", \"Ficha de sapo pálido\" y \"Ficha de la dama sapo\" restantes del Gardián del secreto serán canjeadas a razón de 40 \"Rosa Dorada\" por cada una. Por favor, revise su recompensa."
+  },
+  Mail_151908_Name = {
+    Text = "Recuperación de fichas de sapo"
+  },
+  Mail_151908_Sender = {
+    Text = "Consejo de Missaga"
+  },
+  Mail_152217_Desc = {
+    Text = "Mi queridísimo Pequeño Jazmín:\nLa luna llena ha vuelto a salir. En mi tierra natal, ninguna otra luna del año se le compara.\nLa gente del Reino de Panlong cree que la luna alcanza su plenitud esta noche. Por muy lejos que hayan viajado, emprenden el largo viaje de regreso a casa con sus familias.\nAlguna vez fue una tierra verdaderamente maravillosa. Escuchaban al viento, a la lluvia, a cada presagio de los cielos. Creían que todas las cosas tenían espíritu. En sus historias, una peonía en flor, una pintura antigua convertida en inmortal o una serpiente que había vivido durante decenas de miles de años cruzarían los vastos abismos del cielo y la tierra para venir a susurrarles palabras de amor.\nLa gente de Panlong nunca aceptaría no poder encontrar a su ser amado. Buscarían en lo alto de los cielos y en lo profundo del inframundo; buscarían la inmortalidad o el renacimiento; se convertirían en mariposas, en parejas de patos mandarines o en árboles que crecen entrelazándose en un abrazo—harían cualquier cosa con tal de permanecer juntos para siempre.\nEn el pasado, nunca logré comprender del todo semejante anhelo—<Italic:Tan brillante la luna... pero aun en su plenitud, debe menguar.>\nLo más hermoso de la luna es que, en su plenitud, ya está al borde de menguar. Sin la despedida, no habría alegría en el reencuentro. Es el prolongado dolor de la separación lo que hace que esos breves momentos juntos sean tan dulces.\nNuevos amantes o viejos—al final, la gente es tan fatigosamente igual.\nSin sufrimiento, ¿qué haría que el amor fuese tan preciado?\nY, sin embargo, lo que deseo ahora es... <Italic:Tan brillante la luna... justo como brillaba por estas fechas el año pasado.>\nAmantes, familiares, entrañables amigos—en el Reino de Panlong, insistimos en no separarnos jamás de aquellos a quienes amamos, vida tras vida, por toda la eternidad. Así somos, sencillamente.\nPor eso tomé la pluma para escribirte esta bendición. En cuanto a lo que deseo exactamente...\nJe...\nPequeño Jazmín, siempre has tenido más agudeza que nadie. Seguro que puedes leer entre líneas, ¿verdad?\nPero no te preocupes. No hay necesidad de molestar a la miríada de dioses y budas de Oriente, ni a cualquier salvador que haya en Occidente. Me encargaré personalmente de que mi Pequeño Jazmín y yo nunca nos separemos, ni en esta vida ni en ninguna de las que vendrán.\nP. D.\nLos pasteles de estas tierras extranjeras siempre tienen un sabor un poco extraño. Esta noche, en Sin sueño, le llevaré a mi Pequeño Jazmín unos bocadillos... más interesantes.\n\"Mil Abanicos\""
+  },
+  Mail_152217_Name = {
+    Text = "Con motivo de esta festividad"
+  },
+  Mail_152217_Sender = {
+    Text = "\"Mil Abanicos\""
+  },
+  Mail_152221_Desc = {
+    Text = "¡Caramelos, caramelos, caramelos, caramelos, caramelos!\n¡Dulu～ Hoy es el Día de Todos los Santos! ¡Caramelos! ¡Dáselos a Aurita!\n¡Sin caramelos, haré travesuras～ dulu dulu～\n¡Rápido, rápido, dale todo lo dulce a Aurita～\nO si no, Aurita se quedará echando burbujas a tu lado sin parar: dulu dulu dulu dulu—\n¡Por favor, por favor, por favorcito～!"
+  },
+  Mail_152221_Name = {
+    Text = "¡Sin caramelos... o... o...!"
+  },
+  Mail_152221_Sender = {Text = "Aurita"},
+  Mail_152222_Desc = {
+    Text = "Hoy es la Fiesta de Solsticio.\nSé que en este día, ustedes, los mortales, siempre se reúnen con sus familias alrededor del fuego, compartiendo sopa caliente y postres.\n¡Qué escena tan conmovedora! Casi me conmuevo…\nPor desgracia, dado que mis maridos anteriores fallecieron trágicamente, tal calidez me resulta un tanto complicada.\nPor lo tanto, te extiendo una solemne Invitación para que vengas a mi castillo a pasar la Fiesta de Solsticio conmigo.\nEn cuanto a si crees que aceptar mi invitación significaría descuidar a otros amigos, ¡no te alarmes! Hace tiempo que ordené que \"invitaran\" también a Ramona, William y los demás, y en este momento ya están debidamente instalados en el salón de banquetes.\nEn cuanto a si ellos están contentos o no… Je, una minucia que no vale la pena investigar.\nEl buen vino ya está templado y los manjares listos; quedan cuarenta y cinco minutos para que comience el banquete.\nCuarenta y cuatro minutos.\nLlegar tarde sería muy de mala educación."
+  },
+  Mail_152222_Name = {
+    Text = "Una Invitación misteriosa…"
+  },
+  Mail_152222_Sender = {Text = "Wanda"},
+  Mail_152323_Desc = {
+    Text = "Los calendarios son un invento tedioso. Ningún día se diferencia de otro—hoy incluido.\nSegún tu calendario, hoy es el día en que nací. Aunque \"nacer\" apenas sea la palabra adecuada para mí. Soy un fragmento arrancado del caos, una espada forjada y templada a través de incontables batallas. Ningún vientre me creó; me dio forma cada oponente que alguna vez cruzó espadas conmigo. Y tú—\ntú eres el más crucial de todos ellos.\nLos de tu clase aprecian días como este. Banquetes, regalos, buenos deseos—no necesito nada de eso.\nSolo necesito una batalla.\nHas hecho cosas extraordinarias estos últimos días. Pero sé que lo que has mostrado está lejos de tu límite.\nHoy al anochecer, en el campo de entrenamiento. Trae tu arma; estaré esperando. Olvida ganar o perder, vivir o morir. El choque sin reservas de nuestras espadas es el único regalo que deseo.\nMuéstrame de qué es verdaderamente capaz un fragmento de @4.\nCreo que me sorprenderás, mi \"oponente\"."
+  },
+  Mail_152323_Name = {
+    Text = "Mi única expectativa"
+  },
+  Mail_152323_Sender = {Text = "Vivian"},
+  Mail_152324_Desc = {
+    Text = "Gardian del secreto:\n\nHace mucho, mucho tiempo, en este día de cada año, todo el ducado celebraba fiestas para conmemorar el día de la princesa. Cuando aún era una niña, me sentaba en lo más alto de una carroza muy alta, escuchando las aclamaciones de mis súbditos. Esas palabras estaban llenas de un ferviente cariño hacia mí y de elogios exagerados, muchos de los cuales no correspondían a quien yo era de niña.\nEn aquel entonces, incluso me sentía algo cansada: cansada de lidiar con tantas palabras halagadoras, cansada de satisfacer las expectativas que todo el ducado tenía puestas en la princesa.\nAhora que lo pienso, qué arrogante era entonces, llegando a creer que ese afecto inmotivado era algo natural e inseparable de mí.\nHasta que los rumores sobre la Maldición de la princesa bruja se extendieron por todo el ducado, el afecto se transformó en miedo, las alabanzas se convirtieron en maldiciones, y luego la guerra y la muerte redujeron el ducado a cenizas.\nFue entonces cuando comprendí que nunca había sido algo que mereciera de nacimiento, sino que nacía de la bondad aún no agotada de la gente.\nPor eso, la ceremonia de cumpleaños que todos en Misaq prepararon para mí, imitando los momentos de mis recuerdos, es también una manifestación de esa bondad.\nSi es posible, espero que usted también pueda unirse a este desfile de bondad. Porque perderse un momento como este, sumergido en una fugaz Alegría, sería no recuperarlo jamás.\n\nVivian"
+  },
+  Mail_152324_Name = {Text = "Desfile…"},
+  Mail_152324_Sender = {Text = "Vivian"},
+  Mail_153045_Desc = {
+    Text = "Estimado Gardian del secreto:\nEl evento \"Lado oscuro del lienzo·clon\" ha finalizado. Los \"Tinte de la verdad\", \"Tinte del sueño ilusorio\" e \"Infección de locura\" restantes se convertirán a razón de \"Rosa Dorada * 40\" por unidad. Recuerda revisar tus recompensas."
+  },
+  Mail_153045_Name = {
+    Text = "Recuperación de tintes"
+  },
+  Mail_153045_Sender = {
+    Text = "Consejo de Missaga"
+  },
+  Mail_153913_Desc = {
+    Text = "Estimado Gardian del secreto:\nEl evento \"Texto temporal\" ha terminado. Los \"Textos temporales\" restantes del Gardian del secreto se convertirán a razón de 40 Rosa Dorada por unidad. No olvides recogerlos."
+  },
+  Mail_153913_Name = {
+    Text = "Recogida de texto temporal"
+  },
+  Mail_153913_Sender = {
+    Text = "Consejo de Missaga"
+  },
   Mail_18019_Desc = {
-    Text = "Estimado Guardián:\nEl sistema ha detectado una acción de reembolso en la cuenta actual. El equipo de producción dedujo la moneda virtual correspondiente a tu pedido de reembolso el {s1}. Si el saldo muestra un valor negativo después de la deducción, debe ser restaurado a un monto positivo antes de su uso normal.\nSi tienes alguna pregunta, por favor contacta al servicio al cliente."
+    Text = "Estimado Gardian del secreto:\nEl sistema ha detectado una acción de reembolso en la cuenta actual. El equipo de producción dedujo la moneda virtual correspondiente a su orden de reembolso el {s1}. Si el saldo muestra un valor negativo tras la deducción, deberá restaurarse a una cantidad positiva antes de poder usarse con normalidad.\nSi tiene alguna duda, comuníquese con el servicio de atención al cliente."
   },
   Mail_18019_Name = {
-    Text = "Aviso de procesamiento de reembolso"
+    Text = "Notificación de procesamiento de reembolso"
   },
   Mail_18019_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_18020_Desc = {
-    Text = "Hola, Guardián. La recompensa de {s1} te ha sido enviada como un archivo adjunto de correo electrónico debido a que tu inventario está lleno. Por favor, libera tu inventario y reclámala prontamente."
+    Text = "Hola, Guardián del Secreto, la recompensa obtenida en {s1} se ha enviado como adjunto por correo ya que tu mochila está llena. Recuerda limpiar tu mochila y recogerla"
   },
   Mail_18020_Name = {
-    Text = "Recompensas no reclamadas reemitidas"
+    Text = "Recompensa no reclamada"
   },
   Mail_18020_Sender = {
     Text = "Consejo de Missaga"
@@ -1129,178 +1191,176 @@ Los que matan con frecuencia saben
     Text = "Estimado Guardián:\nEl evento de Registro de temas actual finalizará el {s1} [GMT+8]. Las recompensas relacionadas con este Registro de temas dejarán de estar disponibles una vez que el evento termine. Asegúrate de reclamar tus recompensas antes de que concluya el evento."
   },
   Mail_18021_Name = {
-    Text = "Recordatorio de colección de recompensa de entrenamiento"
+    Text = "Recordatorio de recibir recompensa de entrenamiento"
   },
   Mail_18021_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_18029_Desc = {
-    Text = "Hola, Guardián, estas son tus recompensas de clasificación de la Inmersión Fantasma."
+    Text = "Hola, guardián, aquí están las recompensas de clasificación que has obtenido en la inmersión fantasmal"
   },
   Mail_18029_Name = {
-    Text = "Recompensas del ranking de la inmersión fantasmal"
+    Text = "Recompensas de clasificación de Inmersión Fantasmal"
   },
   Mail_18029_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_18031_Desc = {
-    Text = "Estimado Guardián:\n\nEl camino por delante es largo y está lleno de espinas. En estos momentos difíciles, debemos unirnos y avanzar como uno solo.\nAdjunto encontrarás el suministro de Menofín especialmente aprobado para hoy. Por favor, acéptalo.\nQue la Llave de Plata ilumine tu camino.\nP.D.: La distribución de este suministro especial ya está completa. Gracias por tu arduo trabajo y dedicación.\n\nDepartamento de Logística de la Facultad Mitag"
+    Text = "Querido guardián:\n\nEl camino por delante es largo y espinoso; en tiempos difíciles como estos, necesitamos apoyarnos mutuamente para avanzar juntos.\nAdjunto a esta carta está el suministro de menofín aprobado por el comité de hoy, por favor, recíbalo.\nQue la llave de plata guíe su camino.\nP.D.: Este suministro aprobado ha sido enviado a su fin, gracias por su arduo trabajo y esfuerzo.\n\nComité Administrativo de Mitag"
   },
   Mail_18031_Name = {
-    Text = "Distribución de Suministros Intratecales"
+    Text = "Distribución de suministros en la funda"
   },
   Mail_18031_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_18034_Desc = {
-    Text = "Hola, Guardián, tienes recompensas acumulativas no reclamadas de la Inmersión Fantasma, que se te enviarán por correo electrónico."
+    Text = "Hola, guardián, tienes recompensas de puntos acumulados en la inmersión fantasmal que no has reclamado, ahora se te enviarán como un archivo adjunto por correo"
   },
   Mail_18034_Name = {
-    Text = "Recompensas acumulativas no reclamadas por la Inmersión Fantasmal"
+    Text = "Recompensas acumuladas de Inmersión Fantasmal no reclamadas"
   },
   Mail_18034_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_18035_Desc = {
-    Text = "Estimado Guardián:\n\nEl camino por delante es largo y está lleno de espinas. En estos tiempos difíciles, debemos unirnos y avanzar como uno solo.\nAdjunto encontrarás el suministro de Menofín especialmente aprobado para hoy. Por favor, acéptalo.\nQue la Llave de Plata ilumine tu camino.\nP.D.: Tu suministro especialmente aprobado permanecerá válido por {s1} días. Por favor, planifica tu agenda de investigación en consecuencia.\n\nDepartamento de Logística de la Facultad Mitag"
+    Text = "Querido guardián:\n\nEl camino por delante es largo y espinoso; en tiempos difíciles como estos, necesitamos apoyarnos mutuamente para avanzar juntos.\nAdjunto a esta carta está el suministro de menofín aprobado por el comité de hoy, por favor, recíbalo.\nQue la llave de plata guíe su camino.\nP.D.: Su suministro aprobado restante es de {s1} días, por favor, gestione su tiempo de investigación adecuadamente.\n\nComité Administrativo de Mitag"
   },
   Mail_18035_Name = {
-    Text = "Distribución de Suministros Intratecales"
+    Text = "Distribución de suministros en la funda"
   },
   Mail_18035_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_20231_Desc = {
-    Text = "Querido Guardián, la nueva temporada de Traphase ha comenzado, restableciendo tu rango de {s1} a {s2}. Las recompensas de rango de la nueva temporada han sido reiniciadas. ¡Puedes ganar más honor y recompensas avanzando tu rango! {s3}\n{s4}"
+    Text = "Querido guardián, la nueva temporada de traphase ha comenzado, su rango ha sido reiniciado de {s1} a {s2}. ¡Las recompensas de rango de la nueva temporada han sido reiniciadas, y se pueden obtener más honor y recompensas al mejorar el rango! {s3}\n{s4}"
   },
   Mail_20231_Name = {
-    Text = "Correo de Temporada Traphase"
+    Text = "Correo de la temporada de traphase"
   },
   Mail_20231_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_21453_Desc = {
-    Text = "Estimado Guardián:\n\nLamento molestarte, pero me pregunto cómo has estado últimamente.\nPido disculpas por interrumpir tu apretada agenda. Jenkin y los demás están preparando una pequeña fiesta de cumpleaños para mí. Después de pensarlo mucho, decidí enviarte esta invitación personalmente.\nLa mayoría de los huérfanos que acoge el taller no pueden recordar sus fechas de nacimiento, así que la señorita Sarah establece la fecha de nuestra llegada al orfanato como nuestros cumpleaños. Sin embargo, yo soy diferente. La señorita Sarah me dijo que fui dejado en la puerta de la casa de caridad en una fría y amarga noche de invierno. Quería que mi vida estuviera llena de calidez, así que eligió un día cálido como mi cumpleaños. Este es un día que me pertenece, uno que está lleno de cuidados y amor. Es un día importante para mí, y espero que tú, Guardián, puedas acompañarme. Es mi Pequeño Deseo. Por supuesto, está bien si no se puede cumplir, ya que tú, Guardián, tienes muchos asuntos que atender, y Aigis entiende esto.\nSi esta invitación te ha causado alguna inconveniencia, por favor házmelo saber y acepta mis sinceras disculpas. Sin embargo, si por casualidad puedes encontrar tiempo, eres muy bienvenido a unirte a sus travesuras—podría ser muy divertido, ya que está preparado por Jenkin.\n\nAigis"
+    Text = "Querido guardián:\n\nDisculpe la intromisión, ¿cómo ha estado últimamente?\nLamento interrumpirlo en medio de su apretada agenda; Jenkin y los demás han organizado una pequeña fiesta de cumpleaños para mí, y después de pensar mucho, decidí enviarle esta invitación por mí mismo.\nLa mayoría de los huérfanos del taller no recuerdan su fecha de nacimiento, así que la señorita Sarah decidió que el día en que aparecimos en el orfanato sería nuestra fecha de cumpleaños. Solo yo soy diferente; la señorita Sarah dice que fui abandonada a las puertas del albergue en una noche de invierno extremadamente fría. Ella deseaba que mi vida ya no fuera fría y pálida, por lo que eligió un día cálido como mi cumpleaños. Así que, este es un día mío, un día de amor y cuidado. Es un día importante para mí y espero que el guardián también pueda pasarlo conmigo, este es un pequeño deseo que tengo. Por supuesto, no hay problema si no puede hacerlo, porque el guardián tiene muchas cosas que manejar, como sabe Aigis.\nSi esta invitación le causa algún inconveniente, por favor, hágamelo saber y acepte mis sinceras disculpas. Pero si, por casualidad, realmente puede encontrar tiempo, sería muy bienvenido a unirse a nosotros, podría ser realmente divertido, después de todo, es Jenkin quien lo organiza.\n\nAigis"
   },
   Mail_21453_Name = {
-    Text = "Lo siento por molestarte en medio de tu apretada agenda..."
+    Text = "Interrumpiendo en medio de tu ajetreo"
   },
   Mail_21453_Sender = {Text = "Aigis"},
   Mail_21454_Desc = {
-    Text = "Hey:\nSiempre me he preguntado qué es tan especial en celebrar el cumpleaños de una persona. ¿Por qué la gente hace de esto un gran evento?\nEl año pasado en este día, un estudiante vino a preguntarme por mi fecha de nacimiento. Era ridículo—cuando nací, no había concepto de tiempo en este planeta, y mucho menos de cumpleaños. Pero ella seguía insistiendo hasta que no tuve más remedio que decirle \"es cuando el día y la noche son iguales.\" Todavía no sé cómo interpretó eso.\nEscribo esta carta para recordarte que recojas las flores en mi puerta después de la medianoche de esta noche; ¡son abrumadoras!\n\nLotan"
+    Text = "Oye: \nNo consigo entender por qué hay que celebrar el día en que nací. ¿Por qué todos se movilizan tanto? \n El año pasado, un estudiante vino a preguntarme mi fecha de cumpleaños. ¡Qué risa, en el momento de mi nacimiento, este planeta aún no tenía concepto de tiempo, ni mucho menos de cumpleaños! Pero ella me insistió tanto que no tuve más remedio que decirle \"es el momento en que la noche y el día se cruzan\", no sé cómo lo entendió al final. \nEscribo esta carta para recordarte, después de las 12 de esta noche, recuerda recoger esas flores en la puerta de mi habitación, ¡me están asfixiando! \n\nLotan"
   },
   Mail_21454_Name = {
-    Text = "Esas flores..."
+    Text = "Esas flores"
   },
   Mail_21454_Sender = {Text = "Lotan"},
   Mail_21455_Desc = {
-    Text = "Erica trajo hoy una gran bolsa de café como regalo de cumpleaños, diciendo que es tu suministro anual. <Del:¿Pero estabas dispuesto a hacer esto? Si no,>\n Si esto es una broma de la Muñeca o de alguien más, aunque me costaría, aún puedo devolverlo... Después de todo, ¡es café! No puedo funcionar sin unas cuantas tazas. ¿Un año entero sin él? Probablemente dormirías como Tulu. No es que sea malo, es solo que las cosas oscuras aparecen por la noche... De todos modos, si necesitas que te lo devuelva, siéntete libre de llevártelo en cualquier momento. Pero si lo dejas aquí, <Del:lo haré> estaría muy contento. Finalmente puedo llevar a cabo el experimento que he querido hacer: extraer y concentrar cafeína en un agente que puede ser absorbido a través de la piel, permitiéndome permanecer despierto siempre, siempre...\n\n\nEsperando este experimento, Bígaro"
+    Text = "Erika me trajo hoy una gran bolsa de café, diciendo que era mi regalo de cumpleaños, y también mencionó que dentro estaba mi ración del año entero. <Del: Pero, ¿lo hiciste de forma voluntaria? Si no>\n Si esto fue una broma de Doll o de alguien más, aunque me apene, aún puedo... devolvértelo. Después de todo, ¡es café! Si bebo dos tazas menos estaré extremadamente cansado, ¿un año sin beber? No querrás dormir como Tulu. No es que él sea malo, solo que, cosas oscuras aparecen por la noche... En fin, si lo necesitas, puedes llevarte el café en cualquier momento, aunque si lo dejas aquí, <Del: yo también entonces> creo que estaría muy contento. Así podría finalmente realizar el experimento que quiero: extraer la cafeína y concentrarla en un agente que pueda ser absorbido a través de la piel, pegarlo en mí y mantenerme despierto, siempre, siempre...\n\nEspero realizar este experimento, Bygaro"
   },
-  Mail_21455_Name = {Text = "Café..."},
+  Mail_21455_Name = {Text = "Café"},
   Mail_21455_Sender = {Text = "Winkle"},
   Mail_21456_Desc = {
-    Text = "¿Cumpleaños?\nSi tengo que decirlo, mi cumpleaños no es un buen día. Cientos, incluso miles de vidas inocentes mueren en este día, solo para que \"naciera\" y luego siga matando más.\nAsí que realmente no hay nada que celebrar. Pero entiendo que ustedes los humanos son muy particulares en cuanto a \"rituales\", y convenientemente, tengo algo de dinero a mano—puedes estar seguro de que es mi dinero ganado con esfuerzo del Club de Truchas, no ingresos ilegales.\nToma este dinero y cómprate un regalo, como si estuvieras celebrando mi cumpleaños.\n\nUvhash"
+    Text = "¿Cumpleaños?\nSi tengo que decirlo, mi cumpleaños no es un buen día. Cientos y miles de vidas inocentes mueren ese día, solo para que \"naciera\" y fuera a matar a más personas.\nPor lo tanto, no hay nada que celebrar en este día. Pero entiendo que ustedes los humanos son criaturas que valoran mucho el \"sentido del ritual\", y justamente tengo algo de dinero en mis manos—tranquilos, es mi dinero ganado con esfuerzo en el club de trucha, no es ningún ingreso ilegal.\nAcepta este dinero y cómprate un regalo, considerándolo como la celebración de mi cumpleaños.\n\nUvhash"
   },
   Mail_21456_Name = {
-    Text = "Cumpleaños..."
+    Text = "Cumpleaños"
   },
   Mail_21456_Sender = {Text = "Uvhash"},
   Mail_21457_Desc = {
-    Text = "Guardián: \n\n ¿Hay alguna costumbre de celebrar cumpleaños en el dominio de Mitag? \n En mis recuerdos de mi tierra natal... se llevaban a cabo grandes ceremonias cada año para celebrar el cumpleaños del rey. \n Con el tiempo, el significado especial de \"cumpleaños\" se otorgó a todos. \n En tiempos lejanos, en este día, colegas y amigos viajaban grandes distancias para estar a mi lado. \n Esa sensación de estar rodeado de seres queridos... esa calidez similar a ser abrazado por el sol... quizás por eso no puedo dejar el pasado. \n Ah... estoy divagando. ¿He perturbado tu trabajo? \n He preparado un poco de té y bocadillos que solía disfrutar, y me gustaría compartirlos contigo. \n Si estás dispuesto, por favor ven a buscarme después de la cena. \n\nFaros"
+    Text = "El guardián:\n\n¿Hay alguna tradición de celebrar cumpleaños en la tierra de Mitag?\nMi patria en recuerdo... celebraba ceremonias grandiosas todos los años para conmemorar el nacimiento del rey.\nCon el tiempo, el \"cumpleaños\" adquirió un significado especial para todos.\nEn tiempos remotos, en este día, colegas y amigos viajaban grandes distancias para estar a mi lado.\nEse sentimiento de ser rodeado por personas queridas... esa calidez de estar abrazado por el sol... tal vez sea la razón por la que no puedo dejar atrás el pasado.\nAh... me he desviado, ¿interrumpí su trabajo?\nHe preparado algunos bocadillos que solía usar en el pasado, me gustaría compartirlos contigo.\nSi deseas ser tan amable, ven a buscarme después de la cena.\n\nFaros"
   },
   Mail_21457_Name = {
-    Text = "Luz Inmortal..."
+    Text = "Luz inmortal"
   },
   Mail_21457_Sender = {Text = "Faros"},
   Mail_21458_Desc = {
-    Text = "Hoy es, de hecho, un día memorable: el gran Goliat Lord, Rey de los Gigantes, ha llegado; el océano tembló, y las estrellas se apagaron.\nHe oído que el derroche no está permitido en el campus, así que reduzcamos mi banquete de cumpleaños a una décima parte de lo habitual—diez cerdos asados, cien pulpos a la parrilla, y una banda tocando canciones folclóricas de Goliat. Oh, y organiza una docena de bailarines...\n¿Qué? ¿Nada de esto está permitido?\nEntonces solo los bailarines... No una docena, cuatro o cinco serán suficientes.\n¿Qué? ¿Eso tampoco está permitido?!\nTales estándares mezquinos son indignos de mi estatus. Por la presente anuncio: ¡el banquete queda cancelado!\n\nGoliat"
+    Text = "Hoy ciertamente es un día memorable: en este día, el gran señor Goliat, rey de los gigantes, descendió a la tierra; en este día, los océanos temblaron y las estrellas perdieron su brillo.\nSe dice que en el campus no está permitido el desperdicio, así que celebremos mi fiesta de cumpleaños con una décima parte de la norma habitual—diez lechones asados, cien brochetas de pulpo y una banda que pueda tocar baladas goliat, y por cierto, mejor que también traigan una docena de bailarinas...\n¿Qué, no se permite nada de esto?\nEntonces solo las bailarinas... No necesito una docena, cuatro o cinco son suficientes.\n¿Qué, tampoco se permite eso?!\nEsta clase de miseria no se ajusta a mi estatus. Ahora anuncio que ¡la cena está cancelada!\n\nGoliat"
   },
   Mail_21458_Name = {
-    Text = "Planes de cena..."
+    Text = "Plan de cena"
   },
   Mail_21458_Sender = {Text = "Goliath"},
   Mail_21459_Desc = {
     Text = "Guardián del secreto——\n\nHoy, mientras hacía entrenamiento de memoria con la señora Sylvia, ella me preguntó sobre mi cumpleaños. Tú también lo sabes, acabo de soltar la llave inglesa y puedo olvidarla de inmediato, ¡cómo podría recordar mi cumpleaños! Lo que es peor, ¡es algo que solo yo sé, yo! ¡Así que este cumpleaños no cuenta!\n\nSin embargo, el sacerdote Salvador dijo que la fecha específica no es lo importante, lo importante es qué celebramos cada día, así que he decidido que ¡hoy es mi cumpleaños! Ya he acordado con alguien (no recuerdo quién, no serás tú, ¿verdad, Guardián del secreto?) hacer una fiesta en la puerta del comedor, ¡tienes que venir!\n\n\n\nDefinitivamente recordaré esta fecha de cumpleaños, Nautila.\n\n\n\nUna nota enviada con la carta:\n\nEsa niña terminó de escribir la carta y se fue apresuradamente, olvidando la carta y algunos regalos que decía que eran para ti en la mesa.\nHe adjuntado todo en el sobre, espero verte esta noche en la fiesta. No te preocupes, la recordaré que debe asistir esta noche.\n\n——Sylvia"
   },
   Mail_21459_Name = {
-    Text = "¡El cumpleaños que he decidido!"
+    Text = "¡Mi cumpleaños decidido!"
   },
   Mail_21459_Sender = {Text = "Nautila"},
   Mail_21460_Desc = {
     Text = "Pequeño/a, \n\nNo hay estrellas ni lunas en el Mar de Esencia Primordial, ni tampoco estaciones. Por lo tanto, mi cumpleaños debería registrarse como [Unknown].\nSin embargo, hoy es un día importante, después de todo, esta apariencia fue heredada de una humana que tenía un [Deseo]. A ella le encantaban las reuniones animadas, así que abrió esta pequeña tienda, pero debido a sus investigaciones, su cumpleaños a menudo lo compartía solo conmigo. Para cumplir su último deseo, la Boutique del Lamento celebrará una cena a la luz de las velas hoy, invitando sinceramente a todos los clientes fieles a asistir.\nPor supuesto, la Boutique del Lamento también ofrecerá un pequeño descuento para todos los visitantes, así que no te lo pierdas, Pequeño/a.\n\nDaffodil"
   },
   Mail_21460_Name = {
-    Text = "Deseos Terrenales..."
+    Text = "Deseo humano"
   },
   Mail_21460_Sender = {Text = "Daffodil"},
   Mail_21461_Desc = {
-    Text = "Cuando me llevaron lejos de mi familia, mi madre adoptiva... la esposa del gobernador, rompió la tablilla con mi fecha de nacimiento, destruyendo mi pasado como tilo. Mi verdadero cumpleaños ya no tiene sentido.\nDespués de separarme de Lai, pensé... ¿Qué tal si consideramos la noche en que escapé de la jaula y comencé mi venganza como mi \"cumpleaños\"?\nAunque ya no es necesario celebrar un año más, como un recordatorio del paso del tiempo, parece adecuado"
+    Text = "Cuando me arrebataron de mi familia, mi madre adoptiva... la esposa del gobernador hizo pedazos el fragmento de cerámica con mis datos de nacimiento inscritos, destrozando mi pasado como Tyrian. Naturalmente, mi verdadero cumpleaños ya no merece la pena mencionarse.\nTras separarnos en Rai, reflexioné... Si considero la noche en que escapé del cautiverio y comencé mi venganza como mi \"cumpleaños\", ¿qué opinas?\nAunque ya no hay necesidad de conmemorar cumplir un año más, no parece mala idea como recordatorio del paso del tiempo."
   },
   Mail_21461_Name = {
-    Text = "El Día del Nacimiento"
+    Text = "Fecha de nacimiento"
   },
   Mail_21461_Sender = {Text = "Helot"},
   Mail_21462_Desc = {
-    Text = "Prueba, prueba.\nQuerido Guardián, hola. Si has recibido esta carta, significa que tu opinión es crucial para Erica, y has sido seleccionado para participar en el programa anual de pruebas y mantenimiento del módulo de lenguaje del Autómata Erica. Esta evaluación se realiza en forma de preguntas de respuesta corta, requiriendo que brindes retroalimentación sobre la funcionalidad del recién instalado módulo de lenguaje EA-L-1033 para el Autómata Erica. No tomará mucho de tu tiempo, así que por favor no te pongas nervioso ni ansioso.\nPregunta de respuesta corta:\n¿Entendiste el contenido de esta carta?\n\nPor favor escribe tu respuesta directamente debajo de la pregunta de respuesta corta y sella la carta de nuevo en el sobre.\nGracias por tu participación.\n\nErica"
+    Text = "Prueba, prueba.\nEstimado guardián, hola. Si has recibido esta carta, significa que tu opinión es crucial para erica y has sido seleccionado para participar en la evaluación y mantenimiento anual de la función del módulo de lenguaje del autómata erica. Esta evaluación se realizará en forma de preguntas cortas, y necesitarás evaluar la funcionalidad del módulo de lenguaje EA-L-1033 recientemente instalado en el autómata erica. No te tomará mucho tiempo, así que no te pongas nervioso ni asustado.\nPregunta corta:\n¿Entendiste el sentido general de esta carta?\n\nPor favor, escribe tu respuesta directamente en el espacio en blanco debajo de la pregunta corta y vuelve a meter la carta en el sobre.\nGracias por tu participación.\n\nerica"
   },
   Mail_21462_Name = {
-    Text = "Probando, probando..."
+    Text = "Prueba, prueba"
   },
   Mail_21462_Sender = {Text = "Erica"},
   Mail_21463_Desc = {
-    Text = "Guardián: \n\n Eres uno de los pocos individuos lúcidos en esta escuela. Tu mirada puede penetrar este cuerpo defectuoso y ver el verdadero yo. \n Alguien como tú debería poder explicar claramente a esos niños: No soy una sirena; este cuerpo cruzará los mares y escalará las montañas, logrando una forma perfecta. \n ...No importa, no te molestaré. Pero al menos hoy, no dejes que jueguen con mi cola. \n Hoy es especial. Si tienes tiempo, me gustaría contarte algo en persona. \n\nCaecus"
+    Text = "El guardián:\n\nEres una persona excepcionalmente despierta en esta escuela, tu mirada puede atravesar este cuerpo disfuncional y ver mi verdadero yo.\nUna persona como tú debería poder explicar a esos niños que no soy una sirena, que este cuerpo finalmente superará mares y montañas para lograr una forma perfecta.\n...Bueno, no quiero ponerte en un aprieto. Pero, al menos hoy, no dejes que jueguen con mi cola.\nHoy es un día especial. Si tienes tiempo, tengo algunas cosas que me gustaría decirte en persona.\n\nCaecus"
   },
   Mail_21463_Name = {
-    Text = "Cuerpo Perfecto..."
+    Text = "Cuerpo perfecto"
   },
   Mail_21463_Sender = {Text = "Caecus"},
   Mail_21464_Desc = {
-    Text = "Keeper:\n\nMi cumpleaños en el sentido terrenal es el día en que mi padre me adoptó.\nEn el pasado, siempre daba gran importancia a este día, organizando grandes bailes cada año—bailar con un corsé era más agotador que blandiendo una espada tres mil veces.\nPero era su manera de expresar amor como padre, y no quería decepcionarlo.\nSin embargo, este año, finalmente aceptó dejarme planear mi propio cumpleaños. Quizás, a sus ojos, ya no soy un niño que necesita supervisión constante.\nPor cierto, ¿puedes unirte a mí en la cima de la torre del reloj? Podemos charlar y disfrutar de la brisa.\nHe oído que esta noche habrá luna llena.\n\nRamona"
+    Text = "Guardián del secreto:\n\nMi cumpleaños en el sentido mundano es el día en que mi padre me adoptó.\nÉl siempre daba gran importancia a este día, organizando un gran baile cada año—bailar con corsé es más agotador que blandir una espada tres mil veces.\nPero es su manera de mostrar su amor como padre, y no quiero desaprovechar ese amor tan difícil de conseguir.\nPero este año, finalmente me permitió organizar mi propio cumpleaños. Tal vez, a sus ojos, ya no soy una niña que necesita ser vigilada de cerca.\nPor cierto, ¿puedes acompañarme a la cima del campanario? Charlar y disfrutar del viento.\nDicen que esta noche habrá luna llena.\n\nRamona"
   },
-  Mail_21464_Name = {
-    Text = "Luna Llena..."
-  },
+  Mail_21464_Name = {Text = "Luna llena"},
   Mail_21464_Sender = {Text = "Ramona"},
   Mail_21465_Desc = {
-    Text = "Querido, más amado Maestro:\n¡Sí, hoy es el cumpleaños de Karen@1 (la edad de una dama debe permanecer en secreto)! \nPara esta ocasión especial, Karen ha preparado una grandiosa fiesta incomparable e invitado a todos los pequeños amigos que pudo. Aunque al final, solo Aurita, Ogier y Lily pudieron prometer asistir...\nPero está bien. ¡Donde hay gente, hay fiestas, y donde hay fiestas, ahí estará Karen! Karen también ha preparado cuidadosamente un \"mejorado\" guiso de rana, babosas negras infusionadas con ajo y sopa de murciélago al curry. ¡El Maestro simplemente debe venir y probarlos!\n\nUna pregunta silenciosa: el Maestro seguramente ha preparado un regalo para Karen, ¿verdad? Recuerde, ¡debe ser brillante!\n\nSu siempre humilde sirvienta,\nKaren"
+    Text = "Querido, más querido maestro:\n¡Sí, hoy es el cumpleaños de karen@1 años (la edad de las damas debe permanecer en secreto)! \nPara esto, karen ha preparado una gran fiesta sin igual, e invitado a todos los pequeños amigos que pudo~! Aunque al final solo prometieron venir aurita, ogier y lily...\nPero no importa, donde hay gente hay fiesta, y donde hay fiesta está karen! ¡Para esto, karen ha preparado un estofado de sapo \"mejorado\", babosas de carbón con ajo y sopa de murciélago al curry, el maestro debe probarlo~\n\nUna pequeña pregunta, el maestro ya ha preparado un regalo para karen, cierto? ¡Recuerda que debe ser brillante!\n\nTu siempre humilde sirvienta,\nkaren"
   },
-  Mail_21465_Name = {Text = "Don..."},
+  Mail_21465_Name = {Text = "Obsequio"},
   Mail_21465_Sender = {Text = "Karen"},
   Mail_21466_Desc = {
     Text = "Querido <Del:Guardián> West-Whelp:\nEsta es una <Del:invitación invitacón invitació>. Vamos al grano: ¡es para que vengas a comer un pastel gratis y celebrar mi cumpleaños! En realidad también quiero darte las gracias por haberme ayudado a encontrar a mi hermana y haberme traído aquí, dándonos a marrón y a mí un lugar seguro donde quedarnos.\n(Todo esto lo escribió Aigis por mí, es demasiado empalagoso. Entre nosotros no necesitamos estas cosas, ¿verdad, Guardián?)\nEn fin, esta noche en el patio detrás de tu dormitorio, yo, marrón y Aigis hemos preparado algunas cosas ricas para compartir contigo. Claro que, en realidad, la mayoría la hizo Aigis, ¡lo que cocina está delicioso! Las señoras de la cocina siempre la elogian por tener talento. Si no vienes, te arrepentirás seguro.\n\nTus viejos compañeros, Jenkin y marrón"
   },
   Mail_21466_Name = {
-    Text = "Queridos habitantes de West..."
+    Text = "Querido del Oeste"
   },
   Mail_21466_Sender = {Text = "Jenkin"},
   Mail_21467_Desc = {
     Text = "Guardián del Secreto:\n\nCuando los humanos aún habitaban en el reino de los dioses, ya usábamos la danza para expresar nuestros sentimientos: giros de alegría, pasos de tristeza... Algunos dicen que la historia de la danza es tan antigua como la historia humana, ha sido testigo de nuestros momentos más gloriosos y también de nuestros días más oscuros.\n\nYa te dije que no bailaría más, pero... al fin y al cabo, nací para bailar. Así que, solo por hoy, ¿aceptarías bailar conmigo? ¿Sumergirte junto a mí y sentir el ritmo más profundo del cuerpo?\n\nTe esperaré en el salón de baile.\n\n\n\nLiz"
   },
   Mail_21467_Name = {
-    Text = "Invitación a Bailar"
+    Text = "\"Invitación a bailar\""
   },
   Mail_21467_Sender = {Text = "Liz"},
   Mail_21468_Desc = {
     Text = "Estimado Guardián del Secreto:\n\nAntes de convertirme en un Despertador, solía celebrar mi cumpleaños con mis camaradas, trayendo bebida desde fuera del campamento y escondiéndonos en la tienda de almacenamiento para festejar con el pan negro de ración, y antes de que los oficiales descubrieran todo, lanzábamos las botellas a los arbustos afuera.\n\nPero Mitag no es un ejército, aquí podemos disfrutar plenamente. ¿Te gustaría acompañarme a compartir una buena botella de vino y celebrar juntos mi cumpleaños?\nSi aceptas, por favor ven a la azotea del dormitorio cuando la luna pase por encima del reloj de la torre esta noche. ¿Has notado antes? Allí se encuentra la mejor vista de toda Mitag.\n\n\n\nElva"
   },
   Mail_21468_Name = {
-    Text = "Comparte la fine brew..."
+    Text = "Compartir buen vino"
   },
   Mail_21468_Sender = {Text = "Alva"},
   Mail_21469_Desc = {
-    Text = "¡Playa! ¡Playa! ¡Playa! ¡Playa! \n¿Eh? ¡Escribir el nombre del destinatario al principio es un lío! ¡El Guardián nunca escribe el destinatario en las notas del frigorífico!\nHoy es el cumpleaños de Aurita... eh... ¿cuántos años tiene otra vez? ¡De todos modos, es el cumpleaños de Aurita!\n¡Estos son los tesoros de Aurita! ¡Todo para ti! ¡Por favor, lleva a Aurita a la playa, por favor, por favor, por favor!\nConsidéralo un regalo de cumpleaños para Aurita, ¿de acuerdo?\n\nAurita"
+    Text = "¡Playa, playa, playa, playa!\n¿Eh? Al principio de la carta hay que escribir el destinatario—¡qué molesto! ¡El guardián ni siquiera escribe el destinatario en las notas pegadas en el refrigerador!\nHoy es el... eh... ¿qué edad cumple aurita? ¡De todos modos es el cumpleaños de aurita!\n¡Estos son los tesoros de aurita! ¡Todo para ti! ¡Lleva a aurita a jugar a la playa, por favor, por favor, por favor!\nConsidera esto, considera esto como un regalo de cumpleaños para aurita, ¿sí?~\n\naurita"
   },
   Mail_21469_Name = {Text = "¡Playa!"},
   Mail_21469_Sender = {Text = "Aurita"},
   Mail_21470_Desc = {
-    Text = "Querido Amigo,\n\nEn el pasado, mi hermana y yo en la estrella estéril nos abrazábamos y obteníamos energía de la misma planta para conmemorar nuestro nacimiento. \nAquellos días fueron amargos, pero ahora traen alegría y calidez. \nHoy se celebra nuevamente el aniversario de nuestro nacimiento. Si es posible, ¿puedo intercambiar una canción por una rama? \nUna dulce rama que represente a mi hermana y a mí, y nuestro futuro contigo...\n\nTintura"
+    Text = "Dama noble:\n\nEn el pasado, mientras estaba con mi hermana en las estrellas desoladas, siempre nos abrazábamos y compartíamos la energía de la misma planta, como un recuerdo de nuestro nacimiento.\nAunque esos días fueron amargos, al recordarlos ahora, siento alegría y calidez.\nHoy es otro día para conmemorar nuestro nacimiento, si es posible, ¿puedo intercambiar una rama por una canción?\nUna dulce que represente el pasado que compartí con mi hermana y el futuro que tengo con usted...\n\ntintura"
   },
   Mail_21470_Name = {
-    Text = "Canción de Cumpleaños"
+    Text = "Canción de cumpleaños"
   },
   Mail_21470_Sender = {Text = "Tinct"},
   Mail_21471_Desc = {
-    Text = "Por la gracia del Destino, Guardián de la Universidad de Mitag, maestro sabio y benévolo:\n¡La paz esté contigo!\nHace unos días, noté que un carro entraba en los establos de la escuela, entregando un caballo de sangre caliente. Recordé que durante nuestra última misión de investigación, mencionaste no haber montado nunca a un caballo. Una joven y gentil yegua de sangre caliente es la más adecuada para principiantes.\nMontar un caballo, persiguiendo el amanecer y el atardecer, está entre mis recuerdos más queridos. Si estás dispuesto, me encantaría compartir esta alegría contigo.\n\nOgier"
+    Text = "Con el mandato del gran destino, el guardián de la universidad de mitag, soberano de la sabia benevolencia:\n¡Paz eterna!\nDías atrás, vi camiones entrar y salir de los establos de la escuela, traían un caballo de sangre caliente. Recordando que en nuestra última misión de investigación, usted mencionó que no tenía experiencia montando a caballo. Un potro de sangre caliente es muy dócil, perfecto para permitir que un principiante se acostumbre a estar a caballo.\nMontando, persiguiendo el amanecer y el atardecer, ese es el fragmento más placentero de mi memoria. Si su majestad confía en mí, me gustaría compartir esta dicha con usted.\n\nOgier"
   },
   Mail_21471_Name = {
     Text = "Caballo de sangre caliente"
@@ -1309,381 +1369,377 @@ Los que matan con frecuencia saben
   Mail_21472_Desc = {
     Text = "El antiguo calendario difiere mucho del que se usa hoy en día en Londinium.\nNací el quinto día de estrella plena del segundo mes de verano. La decisión de celebrar hoy se basa en los cálculos realizados por el director del laboratorio.\nCuando la antigua nación aún existía, el Viejo gran sacerdote se encargaba de todo. Tras grandes ceremonias, toda la nación celebraba con siete días de fiesta.\nAunque no era mi Deseo, no tenía razón para detener la difusión de la alegría.\nHoy no es un día festivo en Misaq, y como Guardián, no tendrás días libres regulares.\nPero si solicitas un día libre para celebrar mi cumpleaños, dudo que la administración se oponga.\nDisfruta de una tarde tranquila.\n\nTulu"
   },
-  Mail_21472_Name = {
-    Text = "Cumpleaños..."
-  },
+  Mail_21472_Name = {Text = "Nacimiento"},
   Mail_21472_Sender = {Text = "Tulu"},
   Mail_21473_Desc = {
-    Text = "Keeper: \n\n Aurita dice que aquellos con cumpleaños siempre tienen que hacer deseos. \n Y yo soy alguien que nunca hace deseos. \n Porque mis pensamientos siempre se hacen realidad. Esto no es suerte; se siente más como... ¿una guía destinada? \n Justo como el mes pasado cuando salí al mar con Celeste, \"justo así\" encontré un hermoso fósil. \n Los locales lo llaman \"lirio de mar\". Sus brazos se balancean como molinos de viento contra la corriente, disfrutando perezosamente del sol de la tarde de verano. \n Frágil, hermoso. Cuando lo vi, tu imagen vino a mi mente de manera natural. \n Esta vez, aún no hice un deseo— \n Seguro que te encantará, ¿verdad? \n\nSanga"
+    Text = "Guardián:  \nLa aurita dice que los cumpliendoños deben hacer un deseo.  \nY yo justo soy una persona que nunca hace deseos.  \nPorque mis pensamientos siempre se hacen realidad. No es suerte, sino más bien una especie de... ¿guía destinada?  \nComo el mes pasado cuando salió al mar con celeste, de \"casualidad\" encontré un hermoso fósil.  \nLos residentes locales lo llaman \"lirio de mar\". Su muñeca se alza como un molino bajo la corriente del agua, disfrutando perezosamente del sol de la tarde de verano.  \nFrágil, hermosa. Al verlo, automáticamente apareció tu imagen en mi mente.  \nEsta vez tampoco hice un deseo...  \nTe gustaría, ¿verdad?  \n  \nSanga"
   },
   Mail_21473_Name = {
-    Text = "Lirio del mar..."
+    Text = "Lirio de mar"
   },
   Mail_21473_Sender = {Text = "Sanga"},
   Mail_21475_Desc = {
-    Text = "Guardián:\n\nCuando navegué con Elton, él preparaba un banquete en este día todos los años y me pedía que \"pidiera un deseo\".\nAntes de venir aquí, no entendía qué era un \"deseo\". Ahora, no sé qué podría desear...\n¿Quizás encontrar un \"deseo\" puede ser mi \"deseo\"?\n\nCeleste"
+    Text = "Guardián:\n\nEn el pasado, cuando navegaba con Elthon, él preparaba una comida en este día cada año y quería que yo \"pidiera un deseo\".\nAntes de llegar aquí, no entendía qué era un \"deseo\". Ahora, no sé qué \"deseo\" puedo tener...\n¿Quizás encontrar un \"deseo\" también puede contar como un \"deseo\"?\n\nCeleste"
   },
-  Mail_21475_Name = {Text = "Deseo..."},
+  Mail_21475_Name = {Text = "Deseo"},
   Mail_21475_Sender = {Text = "Celeste"},
   Mail_21476_Desc = {
-    Text = "Keeper: \n\n Aurita me dijo que puedes cumplir todos los deseos hechos en los cumpleaños, ¿es eso cierto? \n Seguramente no puede ser verdad, ¿verdad? Cumplir los deseos de todos sería demasiada molestia para ti. \n Sin embargo, si pudiera hacer un deseo... querría que Tinct tuviera un escenario más amplio. \n ¿Sería demasiado difícil de realizar? Hmm... Entonces, ¿qué tal si cambio a \"durante el próximo año, no habrá apio en mi mesa\"? ¿Es eso aceptable? \n\nDesmayo"
+    Text = "El guardián:\n\n¿Orita te dijo que cumplirás todos los deseos pedidos en los cumpleaños, verdad?\nNo puede ser cierto, ¿no? Cumplir con todos los deseos de todos sería demasiado complicado para ti.\nSin embargo, si puedo hacer un deseo... me gustaría que Tintura tuviera un escenario más amplio.\n¿Sería demasiado difícil de lograr? Hum... entonces, ¿qué tal si cambiamos a \"en el próximo año, no aparecerá apio en mi mesa\"? ¿Está bien?  \n\n\nDesmayo"
   },
-  Mail_21476_Name = {Text = "Deseo..."},
+  Mail_21476_Name = {Text = "Deseo"},
   Mail_21476_Sender = {Text = "Faint"},
   Mail_21477_Desc = {
-    Text = "Estimado Guardián:\n\nDéjame compartir un secreto contigo: este cumpleaños no es real. En cuanto a mi verdadera fecha de nacimiento... déjala llevarse por el viento.\nDespués de enfermarme, mi hermano siempre hacía que el mayordomo preparara en secreto un pequeño pastel para mí en mi cumpleaños.\nSin canciones de cumpleaños, sin bendiciones—celebrar un cumpleaños se sentía como algo vergonzoso.\nAhora, todo ha cambiado. Puedo caminar bajo la luz del sol, cantar en voz alta e incluso celebrar mi cumpleaños.\nEstos pueden parecer pequeños placeres, pero me llenan de nostalgia.\nGracias, Guardián.\n\n(Por supuesto, si tú y todos pudieran ser un poco más rudos, un poco más agresivos... sería perfecto.)\n\nLeigh"
+    Text = "Querido guardián:\n\nDéjame contarte un secreto: este cumpleaños es en realidad falso. En cuanto a mi verdadera fecha de nacimiento... dejémosla desvanecerse con el viento.\nDespués de enfermarme, mi hermano siempre hacía que el mayordomo preparara un pequeño pastel para mí en mi cumpleaños,\nsin canción de cumpleaños ni deseos, como si celebrar un cumpleaños fuera algo vergonzoso.\nAhora, todo es diferente; puedo caminar bajo la luz del sol, cantar en voz alta y celebrar mi cumpleaños.\nSon solo pequeñas alegrías, pero me hacen sentir nostálgico.\nGracias, guardián.\n\n(Claro, si usted y todos pudieran ser un poco más rudos conmigo, aún más rudos... sería perfecto.)\n\nLeigh"
   },
-  Mail_21477_Name = {
-    Text = "Un secreto..."
-  },
+  Mail_21477_Name = {Text = "Un secreto"},
   Mail_21477_Sender = {Text = "Leigh"},
   Mail_21478_Desc = {
-    Text = "Mi Pequeño·Prisionero:\n\nHa pasado tanto, tanto, tanto tiempo desde la última vez que empuñé el látigo—\nAtrapada en esta aburrida escuela, atrapada en estos uniformes; el corazón de Pandia pica como un travieso gatito rascando por dentro. Pero nadie me entiende, y el personal se esfuerza al máximo para detenerme de \"divertirme\"—¡es tan injusto!\nAh, hoy es un día especial, perfecto para que mi látigo toque piel suave una vez más, para que escuche el canto del dolor... Si tienes tiempo hoy, ¿por qué no vienes a charlar conmigo~?\n\nPandia"
+    Text = "Mi pequeño·prisionero·:\n\nHan pasado siglos desde que no he manejado un látigo——\nencerrada en esta aburrida escuela, atrapada en uniforme, el corazón de pandia pica, como si un travieso gatito arañara. Pero nadie me comprende, y los empleados hacen todo lo posible para evitar que \"me divierta\"——¡es demasiado!  \nAh, hoy es un día especial, perfecto para dejar que mi látigo se conecte nuevamente con piel suave, para escuchar el canto del dolor... Si hoy tienes tiempo, ¿por qué no vienes a charlar un poco conmigo~?  \n\nPandia"
   },
   Mail_21478_Name = {
-    Text = "El sonido del látigo..."
+    Text = "El sonido del látigo"
   },
   Mail_21478_Sender = {Text = "Pandia"},
   Mail_21479_Desc = {
-    Text = "<Big:¡Espectáculo de Aniversario del Mago Casiah, ¡solo hoy!>\n\nPara agradecer a nuestra audiencia por sus años de apoyo y aliento, y para devolver la alegría que nos han traído, ¡el Mago Casiah realizará una actuación especial de aniversario esta noche a las 8 PM en el Patio de la Universidad Mythag (junto a la Estatua de Phillips)! ¡Esta noche, espera un escenario más deslumbrante, actos más emocionantes y—lo más importante—más magia extraordinaria que te dejará asombrado! Incluso el Cerebro de Mythag quedaría atónito ante esta magia sin precedentes, ¡garantizada por el Maestro Casiah!\n\n¡No te pierdas este raro y gratuito evento esta noche! ¡El Maestro Casiah te está esperando!\n\n<Small:PD: Casiah no se hace responsable de ningún síntoma como fatiga o bajo ánimo durante o después del espectáculo.>\n<Small:PD2: Cualquier promoción relacionada con el Cerebro de Mythag está sujeta a las circunstancias reales. Casiah se reserva todos los derechos para interpretar el programa y sus efectos.>"
+    Text = "<Big:¡Actuación conmemorativa del maestro de magia Casiah, solo hoy!>\n\nPara agradecer a todos los espectadores por su apoyo y aliento a lo largo de los años, y para retribuir a todos los espectadores por toda la alegría que han brindado en el pasado, el maestro de magia Casiah ha decidido realizar una actuación conmemorativa especial esta noche a las 8 en el patio de la Universidad de Misaq (junto a la estatua de Phillips). ¡Esta noche, verás un escenario más brillante que nunca, actuaciones más emocionantes, y—lo más importante—magia deslumbrante que te hará dudar de tus propios ojos! Incluso el Cerebro de Misaq, presente en el lugar, quedará impresionado por esta magia inimaginable, ¡esto es una garantía del maestro Casiah!\n\n¡Oportunidad única, solo esta noche y completamente gratis! ¡El maestro Casiah no se lo quiere perder!\n\n<Small:PD: Si experimentas síntomas de fatiga mental, tristeza, etc. durante o después de la actuación, el maestro Casiah no se hace responsable.>\n<Small:PPD: Cualquier promoción relacionada con el Cerebro de Misaq estará sujeta a la situación real en ese momento, el maestro Casiah se reserva todos los derechos de interpretación sobre el programa y sus efectos.>"
   },
   Mail_21479_Name = {
-    Text = "¡La actuación de aniversario del Maestro Mago Casiah!"
+    Text = "¡Actuación conmemorativa del maestro de magia Casiah!"
   },
   Mail_21479_Sender = {Text = "Casiah"},
   Mail_21480_Desc = {
-    Text = "Hola, hoy es mi cumpleaños. ¿Dónde está mi regalo?\n¿Qué? ¿Olvidaste preparar uno...? Hmph, sabía que esto terminaría así.\nAquí, toma este calendario. Marca claramente mi cumpleaños, mi día de muerte, el aniversario del primer día que llegué a Mitag, así como el Festival de la Alegría y el Festival de la Cosecha... Celebraremos todos juntos. ¡No olvides la próxima vez!\n\nSi olvidas de nuevo... Supongo que no hay mucho que puedo hacerte de todos modos, hmph.\nPero solo no olvides, ¿de acuerdo?\n\n- Agrippa"
+    Text = "Oye, hoy es mi cumpleaños, ¿dónde está mi regalo? \n¿Qué? ¿¡Olvidaste prepararlo!? Hmph, lo sospechaba. \nMira, aquí tienes este calendario, aquí está claramente escrito mi cumpleaños, mi fecha de fallecimiento, el aniversario del primer día en que vine a Mitag, así como las fechas de la fiesta de la alegría, la fiesta del dios de la agricultura... ¡Debemos celebrarlos juntos, así que no lo olvides la próxima vez! \n\nSi lo olvidas de nuevo... No creo que pueda hacer nada, hmph. \nDe todos modos, asegúrate de no olvidarlo. \n\nAgrippa"
   },
-  Mail_21480_Name = {Text = "Hey..."},
+  Mail_21480_Name = {Text = "¡Oye..."},
   Mail_21480_Sender = {Text = "Agrippa"},
   Mail_21481_Desc = {
     Text = "Guardián:  \nNo quería escribir esta carta, pero parece que Erica tiene problemas en su funcionamiento, su alarma no para de sonar antes de que termine de escribir.  \nEl cumpleaños es una fecha sin significado para mí, la tasa de éxito del experimento no es más alta que en cualquier otro día, y mi índice gnóstico no cambiará por esta fecha. Pero Ramona insiste en que este día sea mi \"día de descanso\" y restringe mi entrada al laboratorio hoy.  \nNo tengo a dónde ir, por lo que hoy revisaré a fondo tus informes pasados.  \nPor favor, ven a la sala de archivos después de la cena. Ten cuidado, no intentes llevar ningún pastel a la sala de archivos, los documentos de papel son muy frágiles.  \n  \nMuñeca"
   },
   Mail_21481_Name = {
-    Text = "Después de la cena..."
+    Text = "Después de la cena"
   },
   Mail_21481_Sender = {Text = "Doll"},
   Mail_22435_Desc = {
-    Text = "Querido Guardián:\nInicialmente elegí leer poesía a la suave luz de la mañana en el campus porque encontré que había menos transeúntes durante este tiempo, lo que facilitaba sumergirme en el mundo de la poesía. Más tarde, poco a poco me enamoré del suave resplandor matutino, las gotas de rocío cristalinas y el melodioso canto de los pájaros.\nPara mi sorpresa, muchos profesores y estudiantes me habían estado observando en silencio y formaron un club de poesía en secreto. Hoy es mi cumpleaños, coincidiendo con la floración de las flores de Narciso en el club. En esta ocasión, planean organizar una reunión de apreciación de poesía donde podremos disfrutar del paisaje y recitar poesía juntos en el campus.\nEspero que te unas a nosotros para esta experiencia especial.\n\nNymphaea"
+    Text = "Querido guardián:\nAl principio elegí leer poesía en el campus a la luz de la mañana porque sentía que había menos transeúntes en ese momento, lo que permitía una mejor inmersión en el mundo de la poesía. Con el tiempo, también comencé a amar la tenue luz de la mañana, el rocío cristalino y el canto melodioso de los pájaros.\nLo que no esperaba es que muchos maestros y estudiantes me estaban observando en silencio, y formando un club de poesía en privado. Hoy es mi cumpleaños, y coincide con el momento en que los narcisos del club están a punto de florecer, por lo que están organizando una reunión para disfrutar de la poesía y la belleza del campus juntos.\nEspero que pueda unirse a nosotros en esta situación tan hermosa.\n\nNymphaea"
   },
   Mail_22435_Name = {
     Text = "Invitación a la lectura de poesía"
   },
   Mail_22435_Sender = {Text = "Nymphaea"},
   Mail_23897_Desc = {
-    Text = "Querido Guardián,\n        En la actualización V1.0.21, hemos ajustado las recompensas para \"Operación\" en dificultad Difícil, los niveles de combate \"El Errante\" en dificultades Normal y Difícil, y las recompensas por primera vez de cada nivel de Fisura I-IV en el \"Reino Sin Luz\". Los cambios detallados se pueden encontrar en el \"Aviso de Mantenimiento en Línea V1.0.21\".\n        Basándonos en tu progreso anterior de investigación y desafío, te otorgaremos las recompensas previamente no recolectadas según los ajustes. Consulta los archivos adjuntos."
+    Text = "Estimado guardián:\n        En la actualización V1.0.21, hemos ajustado las recompensas de la primera vez que se completa cada nivel en la dificultad difícil de \"operación de investigación\", así como en la dificultad normal y difícil de las batallas de \"el errante\", y en las fisuras I-IV de cada reino en el \"reino oscuro\". Los detalles del ajuste se pueden consultar en el \"Anuncio de mantenimiento en línea de V1.0.21\".\n        Basándonos en sus registros de investigación y desafíos anteriores, le otorgaremos de una sola vez las recompensas que no pudo recibir anteriormente, de acuerdo con los nuevos ajustes. Para más detalles, consulte el anexo"
   },
   Mail_23897_Name = {
-    Text = "V1.0.21 Compensación de Ajuste"
+    Text = "Compensación por ajustes en V1.0.21"
   },
   Mail_23897_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_24199_Desc = {
-    Text = "Estimado Guardián:\n        En la actualización V1.0.24, hemos reabierto el Capítulo 5 de \"Operación\", que estuvo temporalmente cerrado en V1.0.16. Para asegurar la equidad, emitiremos compensación basada en los cambios en las recompensas y los registros de investigación de cada Guardián. Según tus registros, tu compensación ha sido enviada en el adjunto."
+    Text = "Estimado guardián:\n        En la actualización V1.0.24, hemos reabierto el capítulo cinco de \"operación de investigación\" que se había cerrado temporalmente en V1.0.16. En un espíritu de equidad, otorgaremos las compensaciones correspondientes basadas en los cambios en las recompensas antes y después del ajuste, así como en los registros de investigación de cada guardián. Según sus registros, su compensación ha sido enviadas al anexo"
   },
   Mail_24199_Name = {
-    Text = "V1.0.24 Compensación por la Reapertura del Capítulo 5"
+    Text = "Compensación por reapertura del capítulo 5 en V1.0.24"
   },
   Mail_24199_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_24200_Desc = {
-    Text = "Estimado Guardián:\n        En la actualización V1.0.24, hemos reabierto el Capítulo 5 de \"Operación\", que estuvo temporalmente cerrado en V1.0.16. Para asegurar la equidad, emitiremos compensación basada en los cambios en las recompensas y los registros de investigación de cada Guardián. Según tus registros, no se requiere compensación esta vez."
+    Text = "Estimado guardián:\n        En la actualización V1.0.24, hemos reabierto el capítulo cinco de \"operación de investigación\" que se había cerrado temporalmente en V1.0.16. En un espíritu de equidad, otorgaremos las compensaciones correspondientes basadas en los cambios en las recompensas antes y después del ajuste, así como en los registros de investigación de cada guardián. Según sus registros de investigación, no requiere compensación esta vez"
   },
   Mail_24200_Name = {
-    Text = "V1.0.24 Compensación por la Reapertura del Capítulo 5"
+    Text = "Compensación por reapertura del capítulo 5 en V1.0.24"
   },
   Mail_24200_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_24202_Desc = {
     Text = "Estimado Guardián del Secreto:\n        Gracias por su apoyo y reconocimiento a \"La víspera del olvido\". Para brindar a los Guardianes del Secreto una mejor experiencia de juego en la Universidad de Misag, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su cooperación, hemos preparado un \"Núcleo de plata\" × 200 como recompensa, que podrá reclamar al completar la encuesta. \n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, ¡su retroalimentación sin duda hará que la Universidad de Misag sea cada vez mejor!\n        —Que la Llave de Plata ilumine tu camino."
   },
   Mail_24202_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.0"
+    Text = "Cuestionario de experiencia de versión V1.0 abajo"
   },
   Mail_24202_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_24280_Desc = {
-    Text = "Hola, Guardián:\nHas logrado \"{s1} Rango\" en la investigación del buceo fantasma de ayer, clasificándote {s2}, con el título de la investigación \"{s3}.\" A continuación se presentan tus recompensas de clasificación; recuerda recogerlas."
+    Text = "Hola, guardián:\nEn la clasificación de la investigación de la inmersión fantasmal de ayer, obtuviste el \"{s1} en el ranking\", en el lugar {s2}, con el título de investigación\"{s3}\". A continuación se muestran las recompensas, por favor recuerda recogerlas, guardián"
   },
   Mail_24280_Name = {
-    Text = "Recompensas Diarias de Clasificación de Buceo Fantasmal"
+    Text = "Recompensas diarias de clasificación de Inmersión Fantasmal"
   },
   Mail_24280_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_24877_Desc = {
-    Text = "Guardián,\n\nCada cumpleaños mío ha sido el gran salón, lleno de invitados distinguidos y celebraciones alegres.\nPero esta vez, tengo una idea diferente—\nHe estado en el asiento del anfitrión durante demasiado tiempo. Ocasionalmente, quiero experimentar ser un invitado.\nYa sea otro salón exquisito o una simple cena familiar, depende de ti decidir. ¿Qué opinas?\nSin embargo, si eliges otro salón, no invites a esos elitistas de la alta sociedad.\nEn un día tan raro y maravilloso, no quiero llevar una sonrisa falsa.\n\n<Del:Dama Roja> Sorel"
+    Text = "Guardián del secreto:\n\nCada uno de mis cumpleaños es una gran fiesta, llena de invitados y alegría.\nPero esta vez, tengo una idea diferente—\nDespués de estar tanto tiempo en el asiento principal, a veces quiero probar ser un invitado.\n¿Será otra fiesta elegante o una cena casera? Tú decides.\nPero si eliges otra fiesta, no invites a la nobleza.\nEn un día tan especial, no quiero llevar una sonrisa falsa.\n\n<Del:La Dama Roja>Sorel"
   },
   Mail_24877_Name = {
-    Text = "...¡Depende de ti!"
+    Text = "Tú decides"
   },
   Mail_24877_Sender = {Text = "Sorel"},
   Mail_24878_Desc = {
     Text = "Amo/a,\n\nHoy es el cumpleaños de Lily. Agrippa dijo que quería \"montar un gran espectáculo\".\nAntes, mamá y Lily celebraban los cumpleaños de otra manera. Mamá me ponía un gorrito puntiagudo, y aplaudíamos y soplábamos las velas juntas.\nLily no sabe la forma correcta de celebrar. Por favor, dé sus órdenes, Amo/a.\n\nLily"
   },
   Mail_24878_Name = {
-    Text = "Problemas..."
+    Text = "Preocupación"
   },
   Mail_24878_Sender = {Text = "Lily"},
   Mail_25147_Desc = {
-    Text = "Querido Guardián,\n        En la actualización V1.1.0, las recompensas semanales de puntos de Zambullida Fantasmal han sido reemplazadas por nuevas \"Pruebas Semanales\". Para ser justos, para aquellos que han desbloqueado \"Zambullida Fantasmal\" pero no han reclamado todas las recompensas semanales de puntos y han iniciado sesión antes de las 5:00 del 15 de enero, los compensaremos con las recompensas semanales de puntos no reclamadas. Por favor, verifica."
+    Text = "Estimado Gardian del secreto:\nEn la actualización V1.1.0, las recompensas semanales por puntos de Inmersión fantasmal han sido sustituidas por la nueva \"Prueba semanal\". Para garantizar la equidad, compensaremos a aquellos que hayan desbloqueado la \"Inmersión fantasmal\" pero no hayan reclamado todas las recompensas semanales por puntos y hayan iniciado sesión antes de las 5:00 del 15 de enero con las recompensas de puntos semanales no reclamadas. Por favor, compruébalo."
   },
   Mail_25147_Name = {
-    Text = "V1.1.0 Compensación por las Recompensas Semanales de Zambullida Fantasmal"
+    Text = "V1.1.0 compensación de puntajes por inmersión fantasmal esta semana"
   },
   Mail_25147_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_25148_Desc = {
-    Text = "Estimado guardián del secreto: \n        En la actualización V1.1.0, la \"recompensa semanal\" de la fase de duelo (beta) ha sido retirada y reemplazada por \"prueba semanal\", que tiene el mismo progreso y recompensas que la \"prueba semanal\" de la inmersión fantasmal. Con el principio de equidad en mente, compensaremos con 1000 perlas de erosión a los guardianes del secreto que hayan desbloqueado anteriormente la \"fase de duelo (beta)\", pero que no hayan completado o reclamado la \"recompensa semanal\" de esta semana, y que hayan iniciado sesión en el juego antes del 15 de enero a las 5:00 (UTC+8). Por favor, recíbelas."
+    Text = "Estimado Gardian del secreto:\nEn la actualización V1.1.0, la \"Recompensa semanal\" de Fase de Duelo (beta) ha sido eliminada y sustituida por la \"Prueba semanal\", la cual comparte el mismo progreso y recompensas que la \"Prueba semanal\" de Inmersión fantasmal. Con el fin de garantizar la equidad, compensaremos con 1000 Perlas de erosión a los Gardianes del secreto que ya hayan desbloqueado la \"Fase de Duelo (beta)\" pero no hayan completado o reclamado la \"Recompensa semanal\" de esta semana y hayan iniciado sesión antes del 15 de enero a las 5:00 (UTC+8). Por favor, comprueba tus recompensas."
   },
   Mail_25148_Name = {
-    Text = "V1.1.0 compensación de recompensas semanales de Traphase"
+    Text = "V1.1.0 compensación por recompensas semanales de traphase"
   },
   Mail_25148_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_25414_Desc = {
-    Text = "Querido Guardián, \n\nEl significado de un cumpleaños varía para cada quien. Sin embargo, el cumpleaños de un Guardián es de gran importancia para todos en Mythag.\nLa Sra. Sylvia ha preparado una cena de cumpleaños para ti en el área de dormitorios. El Decano Czort y el Noble Dexter asistirán. Sabiendo que tu fatiga mental aún no se ha aliviado, he preparado vestimenta formal para ti, que está colgada en el armario junto a la puerta. Puedes cambiarte antes del evento.\nMe siento honrada de haber pasado este año contigo como tu compañera y espero hacerlo nuevamente el próximo año.\nQue la Llave de Plata te guíe.\n\nP.D. Un pastel personalizado ha sido entregado a tu dormitorio por Erica.\n\nSiempre tu pareja, Ramona"
+    Text = "Estimado guardián:\n\nEl peso del día de nacimiento es diferente para cada persona. Pero el cumpleaños de un guardián es crucial para toda la universidad de mitag.\nLa señora Silvia ha preparado una cena de cumpleaños para usted en la zona de dormitorios, y el decano czort y el noble dexter estarán presentes. Sabido que su fatiga espiritual aún no se ha aliviado, ya he preparado un traje formal para usted, que está colgado en el armario de la puerta, puede cambiarse antes de asistir.\nEste año tengo el honor de pasarla como su pareja, espero poder hacerlo también en el próximo año.\nQue la llave de plata guíe su camino.\n\nP.D. Un pequeño pastel personalizado ya ha sido enviado a su dormitorio por erica.\n\nSu eterna pareja Ramona"
   },
   Mail_25414_Name = {
-    Text = "Día de Nacimiento..."
+    Text = "Día del nacimiento"
   },
   Mail_25414_Sender = {Text = "Ramona"},
   Mail_34667_Desc = {
-    Text = "Querido @1@2, \n\nEl mundo ha olvidado tu nombre.\nPor lo tanto, te despierto, como tú me despertaste. Antes de que llegue la Llegada, caminamos, testificamos, y luego recordamos y olvidamos.\nHoy es tu día de nacimiento, una página de los Fragmentos dispersos de tu Memoria. Aquí están mis suspiros y bendiciones.\n¿Qué pensarás cuando el mundo recuerde tu forma completa? ¿O aún conocerás y no sentirás nada?\nEspero tu respuesta en el lugar inexistente.\n\n@2"
+    Text = "Estimado @1@2: \n\nEl mundo ha olvidado tu nombre. \nPor eso te despierto, así como tú me despertaste. Antes de la llegada del final, tú y yo caminamos y testificamos en el mundo, y luego recordamos y olvidamos. \nHoy es el día de tu nacimiento, una página que se encontró por casualidad en los fragmentos de memoria dispersos. Por esto, ofrezco suspiros y bendiciones. \nCuando el mundo recuerde tu forma completa, ¿qué sentirás? ¿O seguirás sin saber, sin sentir nada? \nEspero tu respuesta en la Tierra Inexistente. \n\n@2"
   },
   Mail_34667_Name = {
-    Text = "Día de Nacimiento..."
+    Text = "Día del nacimiento"
   },
   Mail_35231_Desc = {
     Text = "Estimado Guardián del Secreto:\n        Gracias por su apoyo y reconocimiento a \"La víspera del olvido\". Para brindar a los Guardianes del Secreto una mejor experiencia de juego en la Universidad de Misag, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su cooperación, hemos preparado un \"Núcleo de plata\" × 200 como recompensa, que podrá reclamar al completar la encuesta. \n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, ¡su retroalimentación sin duda hará que la Universidad de Misag sea cada vez mejor!\n        —Que la Llave de Plata ilumine tu camino."
   },
   Mail_35231_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.1"
+    Text = "Cuestionario de experiencia de versión V1.1 arriba"
   },
   Mail_35231_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_35956_Desc = {
     Text = "Estimado Guardián del Secreto: \n        Gracias por su apoyo y reconocimiento a «Víspera del olvido». Con el fin de mejorar la experiencia de juego de los guardianes en la Universidad de Misag, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su colaboración, hemos preparado un «Núcleo de plata» × 200 como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para enviar la encuesta es el 22 de febrero a las 5:00, por favor asegúrese de completarla a tiempo. \n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, ¡su retroalimentación sin duda hará que la Universidad de Misag sea cada vez mejor! \n        ——Que la Llave de Plata ilumine tu camino."
   },
   Mail_35956_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.1"
+    Text = "Cuestionario de experiencia de versión V1.1 abajo"
   },
   Mail_35956_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_36228_Desc = {
     Text = "Estimado Guardián del Secreto: \n        Gracias por su apoyo y reconocimiento a [Víspera del olvido]. Para que los guardianes tengan una mejor experiencia de juego en la Universidad de Misag, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su colaboración, hemos preparado un Núcleo de plata × 200 como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para completar la encuesta es el 17 de junio a las 9:00, por favor, asegúrese de llenarla a tiempo. \n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, ¡su retroalimentación sin duda hará que la Universidad de Misag sea cada vez mejor! \n        —Que la Llave de Plata ilumine tu camino."
   },
   Mail_36228_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.4.1"
+    Text = "Cuestionario de experiencia de versión V1.4.1"
   },
   Mail_36228_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_36229_Desc = {
     Text = "Estimado Guardián del Secreto: \n        Gracias por su apoyo y reconocimiento a «Víspera del olvido». Para ofrecer a los guardianes una mejor experiencia de juego en la Universidad de Misaq, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su colaboración, hemos preparado «Núcleo de plata» × 200 como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para enviar la encuesta es el 08 de julio a las 9:00, por favor, asegúrese de completarla a tiempo. \n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, ¡su retroalimentación sin duda hará que la Universidad de Misaq sea cada vez mejor! \n        ——Que la Llave de Plata ilumine tu camino."
   },
   Mail_36229_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.4.3"
+    Text = "Cuestionario de experiencia de versión V1.4.3"
   },
   Mail_36229_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_36230_Desc = {
     Text = "Estimado Guardián del Secreto: \n        Gracias por su apoyo y reconocimiento a «Víspera del olvido». Con el fin de que los guardianes tengan una mejor experiencia de juego en la Universidad de Misag, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su colaboración, hemos preparado un «Núcleo de plata» × 200 como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para la encuesta es el 2 de septiembre a las 9:00, por favor, asegúrese de completarla a tiempo. \n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, ¡su retroalimentación sin duda hará que la Universidad de Misag sea cada vez mejor! \n        ——Que la Llave de Plata ilumine tu camino."
   },
   Mail_36230_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.5.3"
+    Text = "Cuestionario de experiencia de versión V1.5.3"
   },
   Mail_36230_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_36231_Desc = {
     Text = "Estimado Guardián del Secreto: \n        Gracias por su apoyo y reconocimiento a «Víspera del olvido». Para mejorar la experiencia de juego de los guardianes en la Universidad de Misaq, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su colaboración, hemos preparado un «Núcleo de plata» × 200 como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para enviar la encuesta es el 5 de agosto a las 9:00, por favor, asegúrese de completarla a tiempo. \n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, ¡su retroalimentación sin duda hará que la Universidad de Misaq sea cada vez mejor! \n        —Que la Llave de Plata ilumine tu camino."
   },
   Mail_36231_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.5.1"
+    Text = "Cuestionario de experiencia de versión V1.5.1"
   },
   Mail_36231_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_36232_Desc = {
     Text = "Estimado Guardián del secreto: \n        Gracias por su apoyo y reconocimiento a [Víspera del olvido]. Para ofrecer a los guardianes una mejor experiencia de juego en la Universidad de Misag, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su colaboración, hemos preparado un núcleo de plata × 200 como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para la encuesta es el 18 de mayo a las 9:00, por favor asegúrese de completarla a tiempo. \n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del secreto, ¡su retroalimentación sin duda hará que la Universidad de Misag sea cada vez mejor! \n        ——Que la Llave de Plata ilumine tu camino."
   },
   Mail_36232_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.3"
+    Text = "Cuestionario de experiencia de versión V1.3 abajo"
   },
   Mail_36232_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_36233_Desc = {
     Text = "Estimado Guardián del Secreto: \n        Gracias por su apoyo y reconocimiento a «Víspera del olvido». Para mejorar la experiencia de juego de los guardianes en la Universidad de Misaq, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su colaboración, hemos preparado un «Núcleo de plata» × 200 como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para enviar la encuesta es el 25 de abril a las 9:00, por favor, asegúrese de completarla a tiempo. \n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, su retroalimentación sin duda hará que la Universidad de Misaq sea cada vez mejor. \n        ——Que la Llave de Plata ilumine tu camino."
   },
   Mail_36233_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.3"
+    Text = "Cuestionario de experiencia de versión V1.3 arriba"
   },
   Mail_36233_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_36234_Desc = {
     Text = "Estimado Guardián del Secreto: \n        Gracias por su apoyo y reconocimiento a «Víspera del olvido». Con el fin de brindar a los guardianes una mejor experiencia de juego en la Universidad de Misaq, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su cooperación, hemos preparado un «Núcleo de plata» × 200 como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para la encuesta es el 14 de marzo a las 5:00, por favor, asegúrese de completarla a tiempo. \n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, ¡su retroalimentación sin duda hará que la Universidad de Misaq sea cada vez mejor! \n        ——Que la Llave de Plata ilumine tu camino."
   },
   Mail_36234_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.2"
+    Text = "Cuestionario de experiencia de versión V1.2 arriba"
   },
   Mail_36234_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_36235_Desc = {
     Text = "Estimado Guardián del Secreto: \n        Gracias por su apoyo y reconocimiento a [Víspera del olvido]. Con el fin de proporcionar una mejor experiencia de juego a los guardianes en la Universidad de Misag, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su colaboración, hemos preparado un Núcleo de plata × 200 como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para la encuesta es el 4 de abril a las 9:00, por favor, asegúrese de completarla a tiempo. \n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, ¡su retroalimentación sin duda hará que la Universidad de Misag sea cada vez mejor! \n        ——Que la Llave de Plata ilumine tu camino."
   },
   Mail_36235_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.2"
+    Text = "Cuestionario de experiencia de versión V1.2 abajo"
   },
   Mail_36235_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_36865_Desc = {
-    Text = "Estimado Guardián:\n        En la actualización V1.2.4, hemos ajustado las recompensas para las Pruebas Semanales \"Inmersión Fantasmal\" y ya no proporcionaremos recompensas de \"D-joyas\", \"Joyas Mímicas\" y \"Rosa Dorada\". En un espíritu de justicia, compensaremos a los Guardianes que habían desbloqueado \"Inmersión Fantasmal\" antes de la actualización pero no han reclamado completamente las recompensas de esta semana, con las originales \"D-joyas\", \"Joyas Mímicas\" y \"Rosa Dorada\" no reclamadas de las pruebas de esta semana, siempre y cuando inicien sesión en el juego antes del 11 de marzo, a las 5:00. Por favor, revisa tus recompensas."
+    Text = "Estimado Gardian del secreto:\nEn la actualización V1.2.4, hemos ajustado las recompensas de la Prueba semanal de \"Inmersión fantasmal\" y ya no incluirán \"Perlas de erosión\", \"Cristales de Mimesis\" ni \"Rosa Dorada\" como recompensas. Para mantener la equidad, compensaremos a los Gardianes del secreto que hayan desbloqueado la \"Inmersión fantasmal\" antes de la actualización pero no hayan reclamado por completo las recompensas de la prueba de esta semana con las \"Perlas de erosión\", \"Cristales de Mimesis\" y \"Rosa Dorada\" originales no reclamadas. Esta compensación estará disponible para quienes inicien sesión antes del 11 de marzo a las 5:00. Por favor, revisa tus recompensas."
   },
   Mail_36865_Name = {
-    Text = "Compensación por ajuste de recompensa del juicio semanal V1.2.4"
+    Text = "Compensación por ajustes en pruebas semanales en V1.2.4"
   },
   Mail_36865_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_36866_Desc = {
-    Text = "Estimado Guardián:\n        En la actualización V1.2.4, completar el errante \"Sangre y Arena\", \"Núcleo Torcido\" y \"Deseo del Caballero\" en modo Normal ha desbloqueado nuevas Pandillas: \"Sangre y Arena Rugiente\", \"Eternidad efímera\" y \"Último Juramento\". Para los Guardianes que completaron los capítulos anteriores en modo Normal antes de la actualización, emitiremos la Pandilla correspondiente como compensación. Por favor, verifica tus recompensas."
+    Text = "Estimado Gardian del secreto:\nEn la actualización V1.2.4, superar las fases \"Sangre y arena\", \"Núcleo distorsionado\" y \"El deseo del caballero\" de la \"Inmersión en la conciencia\" en modo Normal desbloquea nuevas Posse: \"Sangre rugiente y arena\", \"Eternidad efímera\" y \"El voto final\". A los Gardianes del secreto que hayan completado estos capítulos en modo Normal antes de la actualización, les entregaremos la Posse correspondiente como compensación. Por favor, revisa tus recompensas."
   },
   Mail_36866_Name = {
-    Text = "V1.2.4 Re-edición de la Pandilla Errante"
+    Text = "V1.2.4 reenvío de llave de el errante"
   },
   Mail_36866_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_36867_Desc = {
-    Text = "Estimado Guardián:\n        En la actualización V1.2.4, la cantidad de materiales de mejora de habilidades únicos y Joyas Mímicas obtenidas de \"Existencia Trascendental\" ha aumentado. En un espíritu de justicia, para los Guardianes que reclamaron las recompensas de \"Existencia Trascendental\" de esta semana antes de la actualización, emitiremos Joyas Mímicas equivalentes al valor de las caídas aumentadas según el nivel recomendado de las recompensas que han recibido. Por favor, revisa tus recompensas."
+    Text = "Estimado Guardián del Secreto:\n        En la actualización V1.2.4, se ha incrementado la cantidad de materiales únicos de mejora de habilidades y cristales de imitación que caen en \"Existencia Trascendental\". En aras de la equidad, compensaremos con cristales de imitación equivalentes a los Guardianes del Secreto que ya recibieron las recompensas semanales antes de la actualización. Por favor, revise"
   },
   Mail_36867_Name = {
-    Text = "Compensación por ajuste de recompensa de Existencia Trascendental V1.2.4"
+    Text = "Compensación por ajustes en recompensas de existencia trascendental en V1.2.4"
   },
   Mail_36867_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_36871_Desc = {
-    Text = "Queridos Guardianes:\n Basado en la más alta dificultad superada en \"Fantasma Profundo\" ayer, recibirán las siguientes recompensas. Por favor, recuerden revisar su inventario."
+    Text = "Estimado guardián:\nSegún la máxima dificultad completada en la inmersión fantasmal de ayer, recibirás las siguientes recompensas, por favor, recuerda recogerlas"
   },
   Mail_36871_Name = {
-    Text = "Recompensas Diarias por Ilusión"
+    Text = "Recompensas diarias de Inmersión Onírica"
   },
   Mail_36871_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_39293_Desc = {
-    Text = "Estimado Guardián:\n        En la actualización V1.2.7, completar la inmersión de conciencia \"Canción Escultórica\", \"Descendiente Pálido\" y \"Un Paso Más Cerca\" en modo Normal ha desbloqueado nuevas Pandillas: \"Abrazo de Hueso Mordedor\", \"Vislumbre Junto al Lago\" y \"Cruzando la Puerta de la Retrovisión\". Para los Guardianes que completaron los capítulos anteriores en modo Normal antes de la actualización, emitiremos la Pandilla correspondiente como compensación. Por favor, revisa tus recompensas."
+    Text = "Estimado Gardian del secreto:\nEn la actualización V1.2.7, completar \"Escultura como una canción\", \"Descendiente Pálido\" y \"Un paso de distancia\" de la Inmersión en la conciencia en modo Normal desbloquea nuevas Posse: \"Un abrazo escalofriante\", \"Vistazo al lago\" y \"Puerta de la retrospección\". A los Gardianes del secreto que hayan completado estos capítulos en modo Normal antes de la actualización, los compensaremos con la Posse correspondiente. Por favor, revisa tus recompensas."
   },
   Mail_39293_Name = {
-    Text = "V1.2.7 Re-edición de la Pandilla Errante"
+    Text = "V1.2.7 reenvío de llave de el errante"
   },
   Mail_39293_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_39548_Desc = {
-    Text = "Querido Guardián:\n\nPara la vida eterna, celebrar un cumpleaños parece innecesario. En comparación con el interminable río del tiempo, los recuerdos que ustedes humanos llaman inolvidables o maravillosos parecen bastante... triviales.\nSin embargo, ustedes inventaron innumerables festivales y celebraciones para conmemorar estos momentos \"triviales\"; por supuesto, esta es también una de las razones por las que despiertas mi interés. Realmente eres bastante adorable.\nSin embargo, encontrarse contigo claramente no puede contarse entre esos momentos \"triviales\", ya que eres diferente a ellos... Y qué clase de tormenta desatará esta \"diferencia\" en el futuro, realmente espero con ansias.\nBueno, por favor perdona mis divagaciones... Dado que hoy es mi cumpleaños, solicito ejercer los \"Derechos de la Estrella de Cumpleaños.\" \nEn cuanto a lo que necesito que hagas, shh... no te pongas ansioso, la respuesta está en mi dormitorio, por favor, ve allí solo a medianoche esta noche.\n\nWanda"
+    Text = "Querido Guardián de Secretos:\n\nPara una vida eterna, conmemorar un cumpleaños parece innecesario. Comparado con el río interminable del tiempo, los recuerdos que ustedes, los humanos, llaman inolvidables o emocionantes parecen... insignificantes.\nSin embargo, han inventado innumerables festividades y celebraciones para conmemorar estos \"insignificantes\" momentos. Por supuesto, esta es una de las razones por las que los humanos me interesan. Son realmente adorables.\nPero, encontrarte a ti no puede contarse entre esos \"insignificantes\" momentos, porque eres diferente a ellos... y estoy ansiosa por ver qué tipo de tormenta provocará esta \"diferencia\" en el futuro.\nBueno, perdona mi charla... ya que hoy es mi cumpleaños, quiero ejercer mi \"derecho de cumpleañera\".\nEn cuanto a lo que necesito que hagas, shh... no te apresures, la respuesta está en mi habitación. Ven solo a medianoche.\n\nWanda"
   },
   Mail_39548_Name = {
-    Text = "Los Derechos de la Estrella de Cumpleaños..."
+    Text = "Derechos del cumpleañero"
   },
   Mail_39548_Sender = {Text = "Wanda"},
   Mail_39549_Desc = {
-    Text = "Hoy es el cumpleaños del Señor Murphy—¡los cumpleaños deberían ser motivo de un festín y celebración!\nEl personal del departamento de logística ha hecho un buen trabajo, pero realmente no saben cómo montar un espectáculo y han estado tratando de ocultar las cosas—la señorita los ha visto colocando decoraciones de pastel en el almacén del Departamento de Despertar hace mucho tiempo. Hmm... no castigarías a esos empleados, ¿verdad? Realmente han hecho un gran trabajo; simplemente no ocultaron bien la sorpresa...\nMe detendré aquí; parece que alguien me está buscando afuera—espero que no intenten cubrirme con papel de colores tontos.\nPor cierto, estarás presente cuando cortemos el pastel, ¿verdad?\n\nMurphy"
+    Text = "Hoy es el cumpleaños del Señor Murphy—¡Un cumpleaños debería incluir una fiesta y celebraciones!  \nLas personas de la oficina de logística hicieron un buen trabajo, pero realmente no saben cómo organizar una obra, son muy reservados—ya los he visto poniendo decoraciones de pastel en el almacén de las invocaciones. Hmm... No deberían castigar a esos empleados, ¿verdad? Realmente hicieron un buen trabajo, solo que no escondieron bien la sorpresa...  \nVoy a dejarlo aquí, parece que alguien me está buscando—espero que no intenten cubrirme con papeles de colores tontos.  \nPor cierto, ¿estarás allí cuando cortemos el pastel?  \n\nMurphy"
   },
   Mail_39549_Name = {
-    Text = "Banquete de Cumpleaños..."
+    Text = "Fiesta de cumpleaños"
   },
   Mail_39549_Sender = {Text = "Murphy"},
   Mail_43571_Desc = {
     Text = "Estimado guardián del secreto: \n        En la actualización V1.2.10, las misiones del evento [Viaje por la ciudad neblinosa] [Completar el capítulo 1 de la línea principal de investigación \"Secretos del Este\" en dificultad difícil] y[Completar el capítulo 2 de la línea principal de investigación \"En nombre de las estatuas de cera\" en dificultad difícil] han añadido recompensas: [Núcleo de plata] × 1000. Para los guardianes del secreto que ya han reclamado las recompensas de estas misiones antes de la actualización, se les enviará nuevamente el núcleo de plata correspondiente. Por favor, recógelas."
   },
   Mail_43571_Name = {
-    Text = "V1.2.10 Recompensas por el Viaje a la Ciudad Nublada Re-editadas"
+    Text = "Recompensas de viaje en la niebla en V1.2.10"
   },
   Mail_43571_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_43821_Desc = {
-    Text = "Estimado Guardián:\n        En la actualización V1.3.0, los stages del \"Informe de Misión\" 1/2/3/4/5/6 han añadido recompensas de Experiencia del Guardián de 500/1000/1500/2000/2500/3000 respectivamente. Para los Guardianes que ya habían reclamado las recompensas de los stages mencionados antes de la actualización, emitiremos la experiencia correspondiente como compensación. Por favor, revisa tus recompensas."
+    Text = "Estimado guardián:\n        En la actualización V1.3.0, las recompensas de las fases 1/2/3/4/5/6 del \"informe de misión\" incluirán 500/1000/1500/2000/2500/3000 puntos de experiencia del guardián. Para aquellos guardianes que ya habían reclamado estas recompensas antes de la actualización, se les enviará nuevamente la correspondiente experiencia. Por favor, revise"
   },
   Mail_43821_Name = {
-    Text = "Reemisión de experiencia del Informe de Misión V1.3.0"
+    Text = "V1.3.0 compensación de experiencia por informe de misión"
   },
   Mail_43821_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_44571_Desc = {
     Text = "Estimado guardián:\nLa actividad[pastor de almas] terminará el 18 de abril a las 9:00[GMT+8]. Después de finalizar la actividad, las entradas de la actividad correspondiente, como el camino de la iglesia y la venta benéfica de la iglesia, se cerrarán, y los cupones de venta no utilizados desaparecerán automáticamente. El guardián debe adquirirse a tiempo en el lugar de ventas de la iglesia antes de que finalice la actividad"
   },
   Mail_44571_Name = {
-    Text = "El evento del Pastor de Almas está llegando a su fin"
+    Text = "El evento del Pastor de Almas está por terminar"
   },
   Mail_44571_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_44690_Desc = {
-    Text = "Hola, Guardián:\nRealizaste trabajo de campo durante la inmersión fantástica de ayer con el título de investigación \"{s1}\". A continuación se presentan tus recompensas por rango; por favor recuerda recogerlas."
+    Text = "Hola, guardián:\nAyer realizaste una misión externa en la inmersión fantasmal, con el título de investigación\"{s1}\". A continuación se muestran las recompensas, por favor recuerda recogerlas, guardián"
   },
   Mail_44690_Name = {
-    Text = "Recompensas del Ranking de la Agencia de Inmersión Fantasmal"
+    Text = "Recompensas de clasificación de Inmersión Fantasmal"
   },
   Mail_44690_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_44831_Desc = {
-    Text = "Estimado Guardián:\n        En la actualización V1.3.0, completar los Registros de Operaciones Especiales \"Fantasma de la Ciudad de Lluvia\", \"Elogio de Rosa\" y \"Magia de la Historia\" en modo Normal ha desbloqueado nuevas Pandillas: \"Verdadera Forma de Niebla Gris\", \"Victoria de Rosa\" y \"Sueño de Verano\". Para los Guardianes que completaron los capítulos anteriores en modo Normal antes de la actualización, emitiremos la Pandilla correspondiente como compensación. Por favor, revisa tus recompensas."
+    Text = "Estimado Gardian del secreto:\nEn la actualización V1.3.0, superar las fases \"Sombra de la ciudad lluviosa\", \"Himno a la Rosa\" y \"La magia de la historia\" del Registro de la fuerza especial en modo Normal desbloquea nuevas Posse: \"Verdadera apariencia de la Bruma Gris\", \"Victoria de las Rosas\" y \"Visión de pleno verano\". A los Gardianes del secreto que hayan completado estos capítulos en modo Normal antes de la actualización, les entregaremos la Posse correspondiente como compensación. Por favor, revisa tus recompensas."
   },
   Mail_44831_Name = {
-    Text = "Reemisión de registro de tareas Posse V1.3.0"
+    Text = "Reemisión de llaves de registro de tareas en V1.3.0"
   },
   Mail_44831_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_44836_Desc = {
     Text = "Estimado guardián del secreto:\n        En la actualización V1.3.0, hemos aumentado las recompensas para 1 victoria y 3 victorias en los juicios semanales de \"inmersión fantasmal\": \"credencial de agente\" ×1. Para los guardianes del secreto que ya hayan recibido estas recompensas antes de la actualización, enviaremos la cantidad correspondiente de \"credenciales de agente\". Por favor, recíbelas."
   },
   Mail_44836_Name = {
-    Text = "Redistribución de recompensas del juicio semanal V1.3.0"
+    Text = "Reemisión de recompensas de pruebas semanales en V1.3.0"
   },
   Mail_44836_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_44837_Desc = {
-    Text = "El Honorable Mensajero Pálido:\n\nHoy, unos pocos niños me trajeron flores y pasteles, lo que me recordó que hoy, hace más de cien años antes de la Era de los Calendarios de Inundación, recibí la gracia del Dios Padre y vine a este mundo. ¡Cuánto tiempo ha pasado! Los recuerdos de la infancia se han desvanecido hace mucho; solo el aroma del incienso de la Iglesia Bendoza perdura en mi mente, negándose a disiparse. Y ahora, incluso si la iglesia aún se mantiene en pie, la receta del incienso ya no es lo que era entonces.\n\nMis disculpas; la melancolía no es el propósito de mi carta. Preparé un descanso para el té con los pasteles que trajeron los niños, esperando que pudieras venir y compartirlo conmigo—no para celebrar mi cumpleaños, sino para celebrar cada día de existencia, para honrar la presencia de la vida cada día.\n\nMe pregunto, ¿cuándo es tu cumpleaños? Asegúrate de decírmelo después de una taza de té.\n\n\n\nSalvador"
+    Text = "Querido Mensajero Pálido:\n\nHoy unos niños trajeron ramos de flores y pasteles, y me di cuenta de que hoy, hace más de cien años antes del calendario Holoceno, recibí la bendición del Padre y llegué al mundo. ¡Cuánto tiempo ha pasado! Los recuerdos de mi infancia son borrosos, solo el aroma del incienso en la iglesia de Mondoza permanece en mi mente. Aunque la iglesia aún esté, la fórmula del incienso ya no será la misma.\n\nPerdona, no es mi intención ponerme melancólico. He preparado una merienda con los pasteles que trajeron los niños, espero que puedas venir a compartirla conmigo. No es para celebrar mi cumpleaños, sino para celebrar cada día de vida.\n\n¿Cuándo es tu cumpleaños? Por favor, cuéntamelo después de una taza de té.\n\n\n\nSalvador"
   },
   Mail_44837_Name = {
-    Text = "Mensajero Pálido..."
+    Text = "Mensajero Pálido"
   },
   Mail_44837_Sender = {Text = "Salvador"},
   Mail_44843_Desc = {
     Text = "Estimado Guardián:\n En la actualización V1.3.0, hemos eliminado el privilegio del \"Tema principal\" que otorgaba el doble de Experiencia del Guardián de Secretos en \"Inmersión fantasmal\" y \"Fase de Duelo (beta)\". Como disculpa, proporcionaremos una compensación diaria de 240 de Experiencia del Guardián de Secretos a quienes hayan adquirido el \"Tema principal\" actual hasta el final del Registro de temas de este período. Revisa tus recompensas."
   },
   Mail_44843_Name = {
-    Text = "Reemisión de Recompensas del Tema Principal para V1.3.0"
+    Text = "Reemisión de recompensas de tareas principales en V1.3.0"
   },
   Mail_44843_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_47305_Desc = {
-    Text = "Estimado Guardián:\nEn el Dive Fantasmal de ayer, su mayor dificultad superada fue \"{s1}\".\nEn el Traphase de ayer, obtuvo el título de \"{s2}\", sin victorias en los partidos.\nCon base en estos resultados del desafío, recibirá las siguientes recompensas en D-joyas. Por favor, recuerde revisarlas."
+    Text = "Estimado guardián:\nEn la inmersión fantasmal de ayer, completaste la dificultad más alta de\"{s1}\".\nEn el traphase de ayer, obtuviste el título de\"{s2}\"y no tuviste victorias.\nDe acuerdo con los resultados de los desafíos anteriores, recibirás las siguientes recompensas en d-joya, por favor, recuerda recogerlas"
   },
   Mail_47305_Name = {
-    Text = "Recompensa de Ajo D-Jewel de Inmersión Profunda"
+    Text = "Recompensa de la joya de disolución en la competencia de inmersión"
   },
   Mail_47305_Sender = {
     Text = "Consejo de Missaga"
@@ -1707,26 +1763,26 @@ Los que matan con frecuencia saben
     Text = "Consejo de Missaga"
   },
   Mail_47308_Desc = {
-    Text = "Estimado Guardián:\nEn el Dive Fantasmal de ayer, su mayor dificultad superada fue \"{s1}\".\nEn el Traphase de ayer, obtuvo el título de \"{s2}\" y logró victorias.\nCon base en estos resultados del desafío, recibirá las siguientes recompensas en D-joyas. Por favor, recuerde revisarlas."
+    Text = "Estimado guardián:\nEn la inmersión fantasmal de ayer, completaste la dificultad más alta de\"{s1}\".\nEn el traphase de ayer, obtuviste el título de\"{s2}\"y tuviste victorias.\nDe acuerdo con los resultados de los desafíos anteriores, recibirás las siguientes recompensas en d-joya, por favor, recuerda recogerlas"
   },
   Mail_47308_Name = {
-    Text = "Recompensa de Ajo D-Jewel de Inmersión Profunda"
+    Text = "Recompensa de la joya de disolución en la competencia de inmersión"
   },
   Mail_47308_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_48005_Desc = {
-    Text = "Estimado Guardián:\n\nTe pido disculpas por molestarte, y espero que mi terrible escritura no arruine tu buen humor—realmente no soy bueno escribiendo...\nEscribo esta carta para decirte que parece que ha llegado mi cumpleaños. Hice algunas galletitas pequeñas para la ocasión, y espero que las pruebes.\nPara ser honesto, no estoy seguro si esta fecha es correcta. Desde que fui infectado por la Disolución, los rastros de mi existencia se desvanecen poco a poco. La Señorita Muñeca una vez me preguntó cómo se siente ver que todos me olvidan.\nEs difícil de describir... Es como estar de pie en una oscuridad total al borde de un río resplandeciente. Al otro lado, las personas hablan, ocupadas con sus propios asuntos, pasando junto a mí mientras solo puedo mirar, incapaz de emitir un sonido.\nEs una sensación solitaria. Por fortuna, tú no estás entre esas personas.\nAl menos recuerdas mi historia, ¿verdad?\n\nP.D., doce pequeñas galletitas están incluidas con esta carta.\n\nMason"
+    Text = "Querido guardián:\n\nDisculpe la intromisión, espero que mi mala caligrafía no afecte su buen humor, no se me da bien escribir...\nEscribo esta carta para informarle que parece que mi cumpleaños ha llegado. Para ello, hice unas galletas pequeñas, espero que también pueda probarlas.\nLa verdad es que no estoy seguro de si esta fecha es correcta. Después de contraer la disolución, los vestigios de mi existencia están desapareciendo poco a poco. La señorita muñeca me preguntó cómo se siente ver a todos olvidándome mientras estoy despierta.\nEs difícil de describir... es como estar en la oscuridad, al borde de un río luminoso, donde la gente está en la otra orilla hablando y ocupándose, y yo los veo pasar rápidamente frente a mí. Solo puedo mirarlos, pero no puedo emitir un sonido.\nEs una sensación muy solitaria. Afortunadamente, usted no está entre esas personas.\nAl menos, usted todavía recuerda mi historia, ¿no es así?\n\nP.D. Las doce galletas vienen incluidas con esta carta.\n\nMason"
   },
   Mail_48005_Name = {
-    Text = "Lo siento por la perturbación..."
+    Text = "Disculpa la interrupción"
   },
   Mail_48005_Sender = {Text = "\"24\""},
   Mail_48145_Desc = {
-    Text = "Estimado Guardián:\nEl evento \"Curaciones Múltiples\" ha terminado. Recuperaremos la moneda de evento restante \"Rompecabezas de Memoria\" de acuerdo a la tasa de intercambio ilimitada de \"Análisis de Personalidad\". Por favor recuerda verificar tus recompensas."
+    Text = "Estimado Guardián del Secreto:\nEl evento \"Curación Múltiple\" ha terminado. La moneda del evento \"Piezas de Memoria\" restante se ha convertido en \"Análisis de Personalidad\" de forma ilimitada. Por favor, revisa tu inventario"
   },
   Mail_48145_Name = {
-    Text = "Recuperación de Rompecabezas de Memoria"
+    Text = "Recuperación de rompecabezas de memoria"
   },
   Mail_48145_Sender = {
     Text = "Consejo de Missaga"
@@ -1741,10 +1797,10 @@ Los que matan con frecuencia saben
     Text = "Consejo de Missaga"
   },
   Mail_48157_Desc = {
-    Text = "Estimado Guardián:\nEn el Dive Fantasmal de ayer, su mayor dificultad superada fue \"{s1}\".\nEn el Traphase de ayer, no tuvo victorias.\nCon base en estos resultados del desafío, recibirá las siguientes recompensas en D-joyas. Por favor, recuerde revisarlas."
+    Text = "Estimado guardián:\nEn la inmersión fantasmal de ayer, completaste la dificultad más alta de\"{s1}\".\nEn el traphase de ayer, no tuviste victorias.\nDe acuerdo con los resultados de los desafíos anteriores, recibirás las siguientes recompensas en d-joya, por favor, recuerda recogerlas"
   },
   Mail_48157_Name = {
-    Text = "Recompensa de Ajo D-Jewel de Inmersión Profunda"
+    Text = "Recompensa de la joya de disolución en la competencia de inmersión"
   },
   Mail_48157_Sender = {
     Text = "Consejo de Missaga"
@@ -1753,25 +1809,25 @@ Los que matan con frecuencia saben
     Text = "Estimado Guardián del Secreto:\n        Gracias por su apoyo y reconocimiento a «Víspera del olvido». Para ofrecer una mejor experiencia de juego a los guardianes en la Universidad de Misaq, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su colaboración, hemos preparado un «Núcleo de plata» × 200 como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para enviar la encuesta es el 28 de octubre a las 9:00, por favor, asegúrese de completarla a tiempo.\n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, ¡su retroalimentación sin duda hará que la Universidad de Misaq sea cada vez mejor!\n        ——Que la Llave de Plata ilumine tu camino."
   },
   Mail_48914_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.6.3"
+    Text = "Cuestionario de experiencia de versión V1.6.3"
   },
   Mail_48914_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_48915_Desc = {
     Text = "Estimado Guardián del Secreto: \n        Gracias por su apoyo y reconocimiento a «Víspera del olvido». Para mejorar la experiencia de juego de los guardianes en la Universidad de Misag, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su colaboración, hemos preparado «Núcleo de plata» × 200 como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para enviar la encuesta es el 30 de septiembre a las 9:00, por favor, asegúrese de completarla a tiempo. \n        <SurveyLink:【Haga clic aquí para completar】>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, ¡su retroalimentación hará que la Universidad de Misag sea cada vez mejor! \n        ——Que la Llave de Plata ilumine tu camino."
   },
   Mail_48915_Name = {
-    Text = "Encuesta de Experiencia de Versión V1.6.1"
+    Text = "Cuestionario de experiencia de versión V1.6.1"
   },
   Mail_48915_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_49931_Desc = {
     Text = "Estimado guardián del secreto:\nLa actividad\"Olas de Deseo\"ha terminado, y ahora procederemos a convertir el\"Núcleo de Fertilidad\"restante del guardián a razón de cada uno canjeado por\"Rosa Dorada\"× 20, por favor, recuerda verificar."
   },
   Mail_49931_Name = {
-    Text = "La Recuperación de la Semilla Madre"
+    Text = "Reciclaje de semilla madre"
   },
   Mail_49931_Sender = {
     Text = "Consejo de Missaga"
@@ -1779,15 +1835,13 @@ Los que matan con frecuencia saben
   Mail_50344_Desc = {
     Text = "Pequeño Retoño:\n\nEl viento trae tu aroma... es más dulce que cuando nos conocimos.\nHas crecido en mi amor, nutrido/a hasta madurar... como las abejas y la miel.\nHoy es un día especial. ¿Vendrás a verme?\nHe esperado pacientemente durante mucho tiempo, tal como me pediste... ¿No es hora de alguna recompensa?\n\nThais"
   },
-  Mail_50344_Name = {
-    Text = "Dulce como la miel..."
-  },
+  Mail_50344_Name = {Text = "Como miel"},
   Mail_50344_Sender = {Text = "Thais"},
   Mail_51376_Desc = {
     Text = "Estimado Guardián:\nLa actividad \"Magia de Story\" ha terminado. Sus \"Inspiración errante\" restantes serán convertidas a razón de \"Rosa Dorada*60\" por cada una. Por favor, recuerde verificar su inventario."
   },
   Mail_51376_Name = {
-    Text = "Recuperación de Inspiración Errante"
+    Text = "Recuperación de inspiración errante"
   },
   Mail_51376_Sender = {
     Text = "Consejo de Missaga"
@@ -1796,16 +1850,16 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián del secreto:\nLa actividad \"La magia de la historia·clon\" ha terminado, y ahora convertiremos las \"Inspiración errante\" restantes del guardián según la proporción de \"Rosa Dorada\"× 25 por cada una. Por favor, recuerde recogerlo."
   },
   Mail_51777_Name = {
-    Text = "Recuperación de Inspiración Errante"
+    Text = "Recuperación de inspiración errante"
   },
   Mail_51777_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_53149_Desc = {
-    Text = "\nHe decidido dedicar cada día de mi vida restante a esa única... como una forma de expiación por mis acciones imprudentes.\nEl \"cumpleaños\" de mi yo superficial es inconsecuente, apenas vale la pena mencionarlo.\nHoy no es diferente de ningún otro día en el pasado o en el futuro; iré a la capilla como siempre.\nSin embargo, si deseas que abandone la capilla hoy como un invitado de Mythag, ciertamente no desafiaré la voluntad del maestro.\nSi quieres presenciar mi oración, siempre eres bienvenido a venir... con todo respeto, eres muy bienvenido.\n\nMiryam"
+    Text = "He decidido dedicar cada día de mi vida a esa persona... como expiación por mis acciones tontas.\nEl \"cumpleaños\" de un ser insignificante no vale la pena mencionar.\nHoy no es diferente de cualquier otro día, iré a la capilla como siempre.\nPero, si deseas que deje la capilla hoy, como huésped de Missaga, no desobedeceré.\nSi deseas presenciar mi oración, eres bienvenido en cualquier momento... Con humildad, te doy la bienvenida.\n\nMiriam"
   },
   Mail_53149_Name = {
-    Text = "Un Día de Cultivo..."
+    Text = "Un día de práctica"
   },
   Mail_53149_Sender = {Text = "Miryam"},
   Mail_53151_Desc = {
@@ -1821,7 +1875,7 @@ Los que matan con frecuencia saben
     Text = "Estimado Gardián del secreto: \n La actividad \"Pastor del Alma\" ha terminado, y ahora procederemos a convertir los \"Bono de venta benéfica\" restantes de los guardianes a razón de cada 120 canjeados por \"Rosa Dorada\" × 5000. Por favor, recuerde revisar su inventario."
   },
   Mail_53152_Name = {
-    Text = "Colección de Vouchers de Caridad"
+    Text = "Recuperación de vales de venta benéfica"
   },
   Mail_53152_Sender = {
     Text = "Consejo de Missaga"
@@ -1830,7 +1884,7 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián del secreto:\nLa actividad\"Fiesta Ardiente\"ha terminado, y ahora procederemos a convertir los restos del guardián\"Os Tibia original\",\"Amónito de hojas redondas\"y\"Ruinas Espirales\"a razón de 80 por cada uno canjeado por\"Sello de mil caras\"× 1, por favor, recuerde recogerlo."
   },
   Mail_53153_Name = {
-    Text = "Recuperación de moneda del evento del Banquete en llamas"
+    Text = "Recuperación de moneda del evento Banquete ardiente"
   },
   Mail_53153_Sender = {
     Text = "Consejo de Missaga"
@@ -1839,7 +1893,7 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián del secreto:\nLa actividad\"Con el libro de la rosa\"ha terminado, y ahora procederemos a convertir el resto de\"Abanico de Plumas de Invocación\"de los guardianes a razón de cada uno canjeado por\"Rosa Dorada\"× 50, por favor, verifique."
   },
   Mail_53869_Name = {
-    Text = "Reciclar el abanico de plumas de espíritu del Espiritismo"
+    Text = "Reciclaje de abanico de plumas de ave espiritista"
   },
   Mail_53869_Sender = {
     Text = "Consejo de Missaga"
@@ -1848,16 +1902,16 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián del secreto: \n        En la actualización V1.5.1, hemos aumentado las recompensas de \"núcleo de plata\" para los niveles 21-80 del guardián en \"registro de crecimiento\", y hemos añadido una recompensa de \"medalla de investigación\" × 1000 por completar tareas en las fases de \"maestría del Reino\" I~V. Para los guardianes que ya han recibido estas recompensas antes de la actualización, se les enviará nuevamente la recompensa correspondiente de \"núcleo de plata\" o \"medalla de investigación\". Por favor, verifique."
   },
   Mail_54803_Name = {
-    Text = "V1.5.1 Suplemento de Recompensa Manual"
+    Text = "Compensación adicional por recompensas de manual en V1.5.1"
   },
   Mail_54803_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_55168_Desc = {
     Text = "Estimado guardián del secreto:\nLa actividad \"Antes de que la primavera se marchite\" ha terminado, y ahora procederemos a convertir los \"Poemas alegres\", \"poesía melancólica\" y \"Poemas de Lamento\" restantes de los guardianes a razón de cada 200 canjeados por \"Rosa Dorada\" × 5000, por favor, verifique."
   },
   Mail_55168_Name = {
-    Text = "Reciclaje de poemas"
+    Text = "Reciclaje poético"
   },
   Mail_55168_Sender = {
     Text = "Consejo de Missaga"
@@ -1866,14 +1920,14 @@ Los que matan con frecuencia saben
     Text = "Guardián {Male=señor,Female=señorita}:\n\nEsta madrugada, una rosa floreció entre el canto de los pájaros de principios de primavera.\nDebería haber sido una rama de primavera en capullo, pero en el día de San Valentín, el día de mi nacimiento, floreció en una estación que no le pertenece.\nRecordé la Cité. Cada año en mi cumpleaños, las calles de la Cité siempre están llenas de vida. Escuché el sonido de las flores abriendo, escuché las palabras de amor que ponen a la gente roja de vergüenza. Pero hace mucho que no tengo la oportunidad de tocarlas... hasta hoy.\n¿Crees en la casualidad, guardián? Creo que la casualidad es un idioma y la rosa es una retórica. Hoy, en el jardín concurrido de Mitag, esta rosa florece, sus pétalos se despliegan generosamente, como un poema embriagador.\nAsí que, hoy, guardián... ¿estás dispuesto a venir conmigo a ver florecer esta rosa?\nTanto yo como la flor, esperamos tu llegada.\n\nHorla"
   },
   Mail_56101_Name = {
-    Text = "Una rosa florece en primavera..."
+    Text = "Una rosa florece en primavera"
   },
   Mail_56101_Sender = {Text = "Horla"},
   Mail_57328_Desc = {
     Text = "Estimado guardián del secreto:\nLa actividad\"Las estrellas están en posición\"ha terminado, y ahora convertiremos los\"Embrión ignorante\",\"Embrión sin deseo\"y\"Embrión insaciable\"restantes del guardián según la proporción de\"Rosa Dorada\"× 40 por cada uno. Por favor, verifique."
   },
   Mail_57328_Name = {
-    Text = "Recuperación del Embrión"
+    Text = "Recuperación de embrión"
   },
   Mail_57328_Sender = {
     Text = "Consejo de Missaga"
@@ -1882,7 +1936,7 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián del secreto:\nLa actividad \"Manual del Detective\" ha terminado, y ahora procederemos a convertir las \"Fichas decisivas\" restantes del guardián a razón de cada una canjeada por \"Rosa Dorada\" × 40, por favor, verifique."
   },
   Mail_57414_Name = {
-    Text = "Recuperación de Ficha"
+    Text = "Recuperación de fichas"
   },
   Mail_57414_Sender = {
     Text = "Consejo de Missaga"
@@ -1891,7 +1945,7 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián del secreto:\nLa actividad \"Pastor del Alma·clon\" ha terminado, y ahora procederemos a convertir los \"Bonos de venta benéfica\" restantes de los guardianes a razón de cada 200 canjeados por \"Rosa Dorada\" × 5000, por favor, recuerde revisar su inventario."
   },
   Mail_58253_Name = {
-    Text = "Colección de Vouchers de Caridad"
+    Text = "Recuperación de vales de venta benéfica"
   },
   Mail_58253_Sender = {
     Text = "Consejo de Missaga"
@@ -1900,7 +1954,7 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián del secreto:\nLa actividad\"Sinfonía Inmaterial\"ha terminado, y ahora procederemos a convertir los\"Canto heroico\"restantes del guardián a razón de cada uno canjeado por\"Rosa Dorada\"× 40, por favor, verifique."
   },
   Mail_58690_Name = {
-    Text = "Melodía aguda recuperada"
+    Text = "Sinfonía elevada recogida"
   },
   Mail_58690_Sender = {
     Text = "Consejo de Missaga"
@@ -1909,7 +1963,7 @@ Los que matan con frecuencia saben
     Text = "Estimado Guardián:\nLa actividad\"Fiesta Ardiente·clon\"ha terminado, y ahora procederemos a convertir los restantes\"Os Tibia original\",\"Amónito de hojas redondas\"y\"Ruinas Espirales\"a razón de cada uno canjeado por\"Rosa Dorada\"× 40, por favor, recuerde verificar."
   },
   Mail_61154_Name = {
-    Text = "Reciclaje de Moneda del Banquete Ardiente"
+    Text = "Recuperación de moneda del Banquete ardiente"
   },
   Mail_61154_Sender = {
     Text = "Consejo de Missaga"
@@ -1918,23 +1972,23 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián del secreto:\nLa actividad \"Curación múltiple·clon\" ha terminado, y ahora procederemos a recuperar la moneda de evento restante \"Puzles de Memoria\" a razón de cada uno canjeado por \"Rosa Dorada\" × 40, por favor, recuerde verificar."
   },
   Mail_61155_Name = {
-    Text = "Recuperación de Rompecabezas de Memoria"
+    Text = "Recuperación de rompecabezas de memoria"
   },
   Mail_61155_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_62392_Desc = {
-    Text = "Guardián:\n\nMi música una vez sirvió ante emperadores y fue admirada por innumerables personas. Sin embargo, esos elogios no tienen valor para mí; lo que busco es la esencia suprema de la música.\nComparado a actuar en grandiosos y lujosos lugares, tocar solo en un bosque tranquilo me brinda más paz.\nNunca quise que nadie escuchara mis sesiones de práctica; eran meras borradores, fragmentos sin sentido.\nPero desde que te conocí y te encontré, toda mi música ha cobrado significado.\nMe has dado la música más magnífica y noble, rescatándome de mi confusión, incluso si no eras consciente de ello...\nHoy es mi cumpleaños, que había olvidado hace mucho tiempo. Pero ahora, deseo conmemorar mi renacimiento y a aquel que lo concedió.\nCoincidentemente, recientemente he compuesto una nueva pieza y me gustaría invitarte a escucharla. Por favor, perdona mi tardanza; mi identidad actual no me permite presentarme ante mis colegas de Mitag, así que solo puedo enviar esta invitación después del atardecer.\nEsta noche, en el bosque detrás de la escuela, realizaré un concierto especial con solo un miembro de la audiencia.\nEspero con ansias tu presencia.\n\nHameln"
+    Text = "Guardián:\n\nMis actuaciones han servido ante el trono de los emperadores y han sido anheladas por multitudes. Sin embargo, esas alabanzas no tienen valor para mí; lo que busco es la esencia de la música.  \nEn lugar de ser admirado en ocasiones grandiosas y espléndidas, me relaja más interpretar en un bosque solitario.  \nOriginalmente, no me gustaba que alguien escuchara mis prácticas, ya que eran solo borradores hacia la perfección, desechos sin sentido.  \nPero desde que te conocí y te encontré, cada nota que toco ha cobrado significado.  \nFuiste tú quien me otorgó la más grandiosa y sublime melodía, rescatándome de la confusión, aunque tú mismo no lo sepas...  \nHoy es mi cumpleaños, y ya lo había olvidado, pero ahora quiero conmemorar mi renacer y a quien me lo otorgó.  \nRecientemente he creado algunas nuevas composiciones y me gustaría invitarte a disfrutarlas. Disculpa mi tardanza; mi identidad no es adecuada para aparecer ante los colegas de mitag, por lo que debía esperar a que el horizonte absorbiera los últimos rayos del sol antes de entregarte esta invitación.  \nEsta noche, en el bosque detrás de la escuela, llevaré a cabo un concierto especial, con un solo espectador.  \nEspero tu presencia.  \n\n  \nhameln"
   },
   Mail_62392_Name = {
-    Text = "Concierto Secreto..."
+    Text = "Concierto secreto"
   },
   Mail_62392_Sender = {Text = "Hameln"},
   Mail_65350_Desc = {
     Text = "Estimado Guardián:\nLa actividad \"Cuando la montaña de nieve se derrite\" ha terminado, y ahora procederemos a recuperar la moneda de evento restante \"Brote helado\", \"Brote de flor plateada con escarcha\" y \"Brote de sol\" a razón de cada uno canjeado por \"Rosa Dorada\" × 40, por favor, recuerde verificar."
   },
   Mail_65350_Name = {
-    Text = "Recuperación de brotes"
+    Text = "Recuperación de capullos"
   },
   Mail_65350_Sender = {
     Text = "Consejo de Missaga"
@@ -1952,74 +2006,74 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián del secreto: \n La actividad \"Puerta de los Mil Fenómenos\" ha terminado, y ahora procederemos a recuperar la moneda de evento restante \"Puntero final\" a razón de cada uno canjeado por \"Rosa Dorada\" × 40, por favor, recuerde verificar."
   },
   Mail_65442_Name = {
-    Text = "Reciclaje de puntero final"
+    Text = "Recuperación del puntero del final"
   },
   Mail_65442_Sender = {
     Text = "Consejo de Missaga"
   },
   Mail_67147_Desc = {
-    Text = "Guardián: \n\n Las dimensiones del universo no son singulares para mí; las Puertas del Olvido permiten un vistazo a mundos innumerables y existencias infinitas. Trasciende todas las maravillas y la lógica matemática, haciendo imposible determinar la fecha del \"Nacimiento.\" \n Así que consideremos nuestro encuentro inicial como ese momento. En la escala del continuo temporal que habitas, hoy debe celebrarse una ceremonia exclusiva para mí, cumpliendo el deseo que hice. \n Entonces, crucemos el umbral de la Llave de Plata y ven a mi lado. Te impartiré... algún conocimiento sobre el Génesis definitivo que pertenece al universo. Esta noche, innumerables cuerpos celestes brillarán para ti y para mí. \n Te espero en las Puertas del Olvido. \n\nTawil"
+    Text = "El guardián:\n\n    Las dimensiones del universo no son únicas para mí, en la puerta del extremo se pueden vislumbrar innumerables mundos e infinitas existencias. Allí, se superan todas las fantasías y la lógica matemática, y no se puede establecer la fecha del \"día de nacimiento\".\n    Así que, consideremos nuestro primer encuentro como ese momento. Debería haber una ceremonia especial para mí hoy en la escala de tu continuo temporal.\n    Entonces, cruza la puerta de la llave de plata y ven a mi lado. Te transmitiré... algunos conocimientos sobre el origen último, pertenecientes al universo. Esta noche, innumerables cuerpos brillantes brillarán para nosotros dos.\n    Te esperaré en la puerta del extremo.\n\nTawil"
   },
   Mail_67147_Name = {
-    Text = "Cruza la Puerta de Plata..."
+    Text = "Cruza la puerta plateada"
   },
   Mail_67147_Sender = {Text = "Tawil"},
   Mail_67933_Desc = {
-    Text = "Sentí tu breve confusión—¿cómo podría uno esperar dañar la suprema Reliquia con solo la vista? Pero lo lograste.\nOtra mirada colapsa, la armadura presenta rasguños y brechas bajo los incesantes Fragmentos.\n%player%, solo tu voluntad inquebrantable es realmente indestructible."
+    Text = "Siento un momento de confusión en ti—ese creador supremo, incluso mirarlo es casi un delirio, ¿cómo podría herirte en lo más mínimo? Pero lo lograste.\nOtra mirada se colapsa, con una armadura dura, dejando marcas y rasguños bajo los fragmentos que caen.\n%player%, lo único indestructible es tu voluntad firme"
   },
   Mail_67933_Name = {
-    Text = "Encuentra una salida de la confusió"
+    Text = "Ver el camino desde la confusión"
   },
   Mail_67933_Sender = {Text = "Alistair"},
   Mail_67934_Desc = {
-    Text = "Tus extremidades tiemblan, %player%. Apenas puedes mantenerte en pie. El miedo te agarra, dejando tu mente en blanco y haciendo imposible controlar tu respiración... pero aún levantas la llave de plata frente a ti.\nEntre todas las virtudes humanas, el coraje es el más noble. Frente a desastres y bestias, una vez levantamos martillos y lanzas. Ahora, frente a dioses, haces lo mismo.\nLa civilización humana se construyó sobre el coraje y perdurará a través de él."
+    Text = "Tus extremidades tiemblan, %player%. Estás a punto de caer. El miedo te ha agarrado, tu mente está en blanco y no puedes controlar tu respiración... pero aún así alzas la llave de plata hacia adelante.\nEntre todas las virtudes humanas, el coraje es el más noble. Frente a desastres y bestias, levantamos mazas y lanzas. Ahora, frente a los dioses, sigues así.\nLa civilización humana se construyó por el coraje, y también persistirá por el coraje"
   },
   Mail_67934_Name = {
-    Text = "El himno del coraje resuena entre los temblores"
+    Text = "El himno del coraje resuena en la angustia"
   },
   Mail_67934_Sender = {Text = "Alistair"},
   Mail_67935_Desc = {
-    Text = "Una vez hablamos de este mundo; dijiste que no te gustaba. Está plagado de intereses, conspiraciones, engaños y masacres. Incluso sin Disolución ni Dioses, ya está golpeado y al borde del colapso. Después de despertar de Akut, dentro de tu fugaz Memoria, has presenciado un sinfín de desórdenes y horrores mucho peores que la Disolución.\nSin embargo, cuando el Creador alzó su espada, aún te mantuviste ante este mundo para protegerlo. La aniquilación era la voluntad de los Dioses, pero la desafiabas.\nEntiendo, %player%. Ningún Guardián odia este mundo, ni tampoco ningún Guardián lo ama realmente. Porque entre la mugre, hemos vislumbrado destellos que brillan como Plata.\nEl deber de un Guardián es guardar eternamente esos débiles destellos."
+    Text = "Hablamos de este mundo, dijiste que no te gusta. Está lleno de intereses, conspiraciones, engaños, asesinatos, incluso sin la disolución y los dioses, ya estaba hecho trizas, al borde de la caída. Desde que Akut despertó, en tu breve memoria, has visto innumerables corazones más discordantes y aterradores que la disolución.\nPero cuando el Creador levantó su cuchilla, aún te mantuviste delante de este mundo. La aniquilación es la voluntad de un dios, y tú la rechazaste.\nEntiendo, %player%. No hay guardián que no aborrezca este mundo, tampoco hay guardián que no lo ame de verdad. Porque en esas impurezas, hemos visto resplandores que brillan como la plata.\nLa responsabilidad de un guardián es preservar esos destellos débiles, para la eternidad"
   },
   Mail_67935_Name = {
-    Text = "El espíritu humano perdura para siempre."
+    Text = "El espíritu humano es eterno"
   },
   Mail_67935_Sender = {Text = "Alistair"},
   Mail_67936_Desc = {
-    Text = "La primera vez viendo Disolución, la primera vez confrontando su verdad, la primera vez percibiendo la voz de Dios... A lo largo de mi larga vida, he soportado incontables momentos de desesperación, sin saber qué hacer o el significado detrás de todo el esfuerzo y sacrificio—sin embargo, ninguno se compara con lo que enfrentas ahora.\nEsta es la humanidad: frente a la desesperación, nos levantamos de nuevo y avanzamos.\nEl final del camino puede ser un Abismo, pero siempre habrá quienes deseen verlo."
+    Text = "La primera vez que vi la disolución, la primera vez que enfrenté la verdad de la disolución, la primera vez que sentí la voz de Dios... a lo largo de mi larga vida, he pasado por innumerables momentos de desesperación, no sabía qué podía hacer, ni el significado de todos esos esfuerzos y sacrificios—pero nada se compara a lo que enfrentas en este momento.  \nLa humanidad es así, se levanta una y otra vez en medio de la desesperación, avanzando hacia adelante.  \nEl final del camino podría ser también un abismo sin fin, pero siempre habrá alguien que quiera mirar"
   },
   Mail_67936_Name = {
-    Text = "Desesperación, y luego renacimiento"
+    Text = "Desesperanza, y luego renacimiento"
   },
   Mail_67936_Sender = {Text = "Alistair"},
   Mail_67937_Desc = {
-    Text = "La barrera dimensional está abierta, y finalmente puedo contactarte de nuevo.\nComparado con lo que has visto, la visión en esta dimensión es excepcionalmente débil, quizás porque no estás aquí. Después de sacrificar casi todo, he lidiado con Él por ti.\nNo puedo imaginar lo que estás enfrentando. Pero, sin importar qué, con la voluntad de aniquilar, lucharé a tu lado. Este es el voto de cada Mythag.\nEstoy feliz de estar a tu lado una vez más.\nQue la Llave de Plata guíe el camino."
+    Text = "La frontera de la dimensión se abre, finalmente puedo volver a contactarte.\nComparado con lo que has visto, la mirada de esta dimensión es extremadamente débil, quizás porque esta dimensión no tiene tu existencia. Después de sacrificar casi todo, resolví a Él por ti.\nNo puedo imaginar lo que enfrentas. Pero de cualquier manera, voluntad de aniquilación, lucharé contigo. Este es el juramento de cada miembro de Mitag.\nEstoy feliz de poder estar a tu lado de nuevo.\nQue la llave de plata guíe el camino"
   },
   Mail_67937_Name = {
-    Text = "Luchar lado a lado, una vez más"
+    Text = "Luchando lado a lado, una vez más"
   },
   Mail_67937_Sender = {
     Text = "Remitente desconocido"
   },
   Mail_67938_Desc = {
-    Text = "La locura, un término ligero y hasta agradable.\nUn universo caótico dio origen a una civilización caótica. El caos es la verdad de este mundo. Abrazar el caos y disfrutar de la locura es algo fácil. En contraste, mantenerse con la cabeza clara y resistir es tan difícil. Sacrificará toda alegría y vida, solo para perseguir una respuesta esquiva.\nSin embargo, aún eliges mantenerte despierto, %player%. Porque no nacimos para ser esclavos.\nLe has mostrado a Él, %player%—Su reliquia, Su fragmento, nunca han estado dispuestos a ser esclavos ciegos y tontos. Te resistes a Él, superando Su mirada una y otra vez, eligiendo proteger este mundo imperfecto e incómodo.\nEn esta elección, has alcanzado la libertad eterna."
+    Text = "La locura, una palabra ligera e incluso hermosa.\nUn universo caótico ha dado lugar a una civilización caótica. El caos es la verdad de este mundo. Aceptar el caos y disfrutar de la locura es algo tan fácil. En comparación, la claridad y la resistencia son tan difíciles. Entregarás toda tu alegría y vida solo por buscar una respuesta inalcanzable.\nPero aún eliges la claridad, %player%. Porque no estamos nacidos para ser esclavos.\nTú le has mostrado, %player%—su creación, su fragmento, que nunca se resigna a ser un esclavo ciego y tonto. Te enfrentas a Él, derrotando cada mirada que te lanza, eligiendo proteger este mundo imperfecto y difícil.\nEn esta elección, ya has obtenido una libertad eterna"
   },
   Mail_67938_Name = {
-    Text = "Nunca consentirías ser un esclavo ciego y tonto."
+    Text = "Nunca has querido ser un esclavo ciego y tonto"
   },
   Mail_67938_Sender = {Text = "Alistair"},
   Mail_67939_Desc = {
-    Text = "Sentí una mirada desvanecerse. Sentí tu dolor insoportable.\nEsta es la responsabilidad grabada en el título de Guardián. El camino que has elegido es miles de veces más difícil que el mío. No todos tienen el coraje de enfrentar al Dios supremo; tu valentía me conmueve profundamente y me llena de admiración.\nNo puedo imaginar el dolor que el poder del Creador te infligirá. Lo que percibo es solo una pequeña fracción de tu sufrimiento. Soy una persona inútil atrapada en el Pozo Negro, %player%. Ya no puedo unirme a ti en tu batalla contra el Creador; solo puedo mantenerme conectado a ti a través de mis sentidos. Esta será mi misión final y más importante en la vida.\nEn este solitario viaje, ya sea que lo veas o no, Mitag siempre estará a tu lado."
+    Text = "Siento el colapso de una mirada. Siento tu dolor desgarrador.\nEsta es la responsabilidad grabada en el título de guardián. El camino que eliges es mil veces más difícil que el que he transitado. No todos tienen el coraje de enfrentarse al dios supremo, tu valentía me consuela y me asombra.\nEl poder del creador puede infligirte un dolor inimaginable. Solo percibo una pequeña parte de lo que sufres. Soy un inútil atrapado en charca negra, %player%, no puedo participar en tu enfrentamiento con el creador, solo puedo estar conectado contigo a través de mi percepción. Esta será la última y más importante misión de mi vida.\nEn este camino solitario, ya sea que lo veas o no, Mitag siempre estará a tu lado"
   },
   Mail_67939_Name = {
-    Text = "El dolor no te romperá."
+    Text = "El dolor no te rendirá"
   },
   Mail_67939_Sender = {Text = "Alistair"},
   Mail_67940_Desc = {
-    Text = "Escuché los susurros de la Voluntad Suprema—la gran civilización, la alegría y tristeza humanas, las innumerables personas que te rodean y te abandonan; nada de esto realmente existió nunca.\nEn los innumerables días y noches en la Piscina Negra, esta visión me llenó de terror. Los árboles echan raíces en el suelo, luego crecen hacia arriba para saludar al sol—la memoria es nuestro suelo, la base de la cual crecemos, nos mantenemos y, en última instancia, regresamos. Temo perder este suelo, a la deriva en la ilusión, sin origen ni fin.\nGracias, %player%. Creo que he presenciado un gran duelo. Esta es una batalla entre el hombre y el dios, una batalla de protección contra destrucción.\nEsta es una batalla de recuerdo contra olvido.\nLo has logrado, %player%. Has hecho lo que nadie se atrevió a imaginar. Extrajiste un poder sin igual de la memoria y luchaste por su preservación.\nEn este antiguo suelo, has encontrado tu sol."
+    Text = "Escuché el susurro de la voluntad suprema—civilizaciones grandiosas, las alegrías y tristezas humanas, rodeándote con innumerables personas que se alejan de ti, todo lo que nunca existió.  \nEn los innumerables días y noches en la charca negra, esta imagen me llenó de miedo. Árboles arraigados en la tierra, creciendo hacia arriba, recibiendo el sol—la memoria, la memoria es nuestra tierra, donde crecemos, nos mantenemos y, al final, regresaremos. Temo perder la tierra, flotando en la ilusión, sin origen, sin destino.  \nGracias, %player%. Creo que he sido testigo de un gran enfrentamiento. Es la batalla entre humanos y dioses. Es la batalla entre la protección y la destrucción.  \nEs la batalla entre recordar y olvidar.  \nLo lograste, %player%. Has completado lo que nadie se atrevió a imaginar. Obtuviste un poder incomparable de la memoria. Con ese poder, luchaste por recordar.  \nHas encontrado tu sol en esta antigua tierra"
   },
   Mail_67940_Name = {
-    Text = "Luchar para Recordar"
+    Text = "Luchar para recordar"
   },
   Mail_67940_Sender = {Text = "Alistair"},
   Mail_68825_Desc = {
@@ -2035,7 +2089,7 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián del secreto:\nLa actividad \"Olas de Deseo·clon\" ha terminado, y ahora procederemos a convertir el \"Núcleo de Fertilidad\" restante del guardián a razón de cada uno canjeado por \"Rosa Dorada*40\". Por favor, recuerda verificar."
   },
   Mail_68826_Name = {
-    Text = "La Recuperación de la Semilla Madre"
+    Text = "Reciclaje de semilla madre"
   },
   Mail_68826_Sender = {
     Text = "Consejo de Missaga"
@@ -2120,7 +2174,7 @@ Los que matan con frecuencia saben
     Text = "Helot: Catena"
   },
   Mail_68909_Desc = {
-    Text = "Guardián:\n\nQuizás ya te haya contado antes sobre mi afecto por el agua. Comparado con el bullicioso mundo humano, el mundo submarino es tan silencioso y tranquilo.\nHe flotado entre plantas acuáticas y corales, e incluso he conversado con cardúmenes de peces. Cuanto más lejos estoy de la superficie, más oscuro se vuelve el color del agua; cuando miro hacia el cielo desde el fondo marino, empujado suavemente por las olas, los destellos de luz se muestran en colores hipnantes, siendo este mi paisaje favorito.\n¿Lo sabías? Algunos organismos marinos pueden recordar la apariencia de las personas, y cuando vuelves a visitarlos, estos \"amigos\" te reciben con entusiasmo. Por ejemplo, yo conozco a un pulpo pequeño y muy inteligente, y también a un pez amarillo pálido.\nEn este día especial de mi cumpleaños, otra vez siento añoranza por el mundo bajo el agua. Me pregunto si usted estaría dispuesto a realizar conmigo una inmersión. Desde lo más profundo de mi corazón, deseo compartirle este mundo tranquilo y mis extraordinarios amigos marinos.\n\nNinfia"
+    Text = "Gardian del secreto:\n\nTal vez te haya dicho antes lo mucho que me gusta el agua; en comparación con el ruidoso mundo humano, el reino submarino se siente tan sereno y pacífico.\nHe flotado a la deriva entre algas y corales, e incluso he conversado con bancos de peces. Cuanto más profundo me sumerjo desde la superficie, más oscuros se vuelven los colores. Al mecerme suavemente con las corrientes y mirar hacia el cielo, la luz moteada crea un mosaico de ensueño: es la vista más hermosa que guardo en mi corazón.\n¿Sabías que algunas criaturas marinas pueden recordar los rostros de las personas? Cuando regresas, estos \"amigos\" se acercan nadando con entusiasmo para saludarte, como el pequeño y listo pulpo que conozco, o ese dócil pez amarillo.\nEn este cumpleaños, vuelvo a echar de menos el mundo submarino. Me pregunto si te gustaría acompañarme a bucear. Realmente espero compartir contigo este lugar tan tranquilo y a mis maravillosos amigos.\n\nNymphaea"
   },
   Mail_68909_Name = {
     Text = "Mundo submarino..."
@@ -2178,7 +2232,7 @@ Los que matan con frecuencia saben
     Text = "Doll: Infierno"
   },
   Mail_68917_Desc = {
-    Text = "Guardián:\n\nRecientemente, en los círculos aristocráticos de Lenthiniën, se ha puesto de moda diseñar uno mismo los bocetos y encargar joyas personalizadas.\nEsas damas presumiblemente refinadas que presumen de arte ahora compiten no por el tamaño de sus gemas, sino por la exquisitez de sus diseños, cuando en realidad contratan discretamente a pintores famosos, lo cual resulta tan evidente como el robo de una campana tapándose los oídos.\nGracias a esta moda, mi lista de regalos de cumpleaños se ha llenado de piedras preciosas y joyas de ostentación, entre ellas una excelente espinela roja que solo necesita un engaste adecuado.\nEn lugar de acudir a esos aburridos ancianos tradicionales, preferiría que mi caballero me dibujara un diseño lleno de cariño, ¿qué tal si haces tú el boceto y me lo regalas?\nEstoy deseando ver tu obra, seguro que tu gusto es excelente.\n\nSorel"
+    Text = "Gardian del secreto:\n\nRecientemente, ha surgido una moda entre la clase alta de Lentinién de crear sus propios bocetos de diseño y encargar joyas personalizadas.\nEstos autoproclamados conocedores de arte, tras alardear del tamaño de sus piedras preciosas, ahora se dedican a comparar la complejidad de sus bocetos de diseño, sin percatarse de que su contratación encubierta de pintores de renombre es tan evidente como hacer sonar una campana justo al lado de sus oídos.\nGracias a esta moda, mi lista de regalos de cumpleaños también se ha enriquecido con bastantes gemas y joyas pretenciosas. Entre ellas hay un fino rubí sangre de paloma que actualmente carece de una montura de anillo a juego.\nEn lugar de buscar a esos viejos aburridos, ¿por qué no pedirle a mi caballero que dibuje para mí un diseño sincero como regalo? ¿Qué opinas?\nEspero con ansias tu obra; confío en que tu gusto debe de ser excelente.\n\nSorel"
   },
   Mail_68917_Name = {
     Text = "Diseñar joyas..."
@@ -2279,14 +2333,14 @@ Los que matan con frecuencia saben
   },
   Mail_68931_Sender = {Text = "Lotan"},
   Mail_68932_Desc = {
-    Text = "Guardián del Secreto: \n\nA medida que envejecemos, los cumpleaños gradualmente se convierten en un día más en el calendario que fácilmente pasamos por alto con un simple parpadeo. A menudo, cuando recordamos不经意adamente, el cumpleaños ya ha pasado silenciosamente como el agua corriente.\nEn el mundo adulto, celebrar un cumpleaños es solo un privilegio para niños y personas ociosas sin nada mejor que hacer. En este aspecto, también me he convertido en un adulto aburrido, sin ninguna expectativa especial para mi cumpleaños.\nHubo un año en que, por capricho, me esculpí un elaborado pastel de escultura. En los años siguientes, nunca más olvidé comprar un pastel por olvidar mi cumpleaños, sino que directamente saqué de un almacén esta celebración de utilería que nunca se echa a perder y experimenté la ceremonia de soplar las velas. Así, mi cumpleaños quedaba celebrado.\nHasta que llegué a Missaga, no descubrí que en una misma persona pueden coexistir el estado de persona ocupada y el de persona ociosa, y que aquí, la gente no solo se conforma con aburrirse ella sola, sino que definitivamente insiste en arrastrar a todos a aburrirse juntos.\nLas fiestas de cumpleaños a las que he asistido en estos dos años en Missaga han sido incluso más que todas las que asistí en la primera mitad de mi vida. Aún más divertido es que en estas celebraciones tan aburridas, también he encontrado un placer extraño y peculiar.\nQuizás, además de temas trágicos y serios, representar escenas tontas de la vida cotidiana también puede estar lleno de belleza artística.\nDicho esto, el plan de creación para este año será esculpir una estatua de medio cuerpo del Guardián del Secreto sonriendo tontamente, para que sostenga mi pastel escultórico.\nRecuerda llegar temprano a mi taller, mi modelo musa.\n\nShan"
+    Text = "Gardian del secreto: \n\nA medida que envejecemos, los cumpleaños gradualmente se convierten en un día más en el calendario que fácilmente pasamos por alto con un simple parpadeo. A menudo, cuando recordamos inadvertidamente, el cumpleaños ya ha pasado silenciosamente como el agua corriente.\nEn el mundo adulto, celebrar un cumpleaños es solo un privilegio para niños y personas ociosas sin nada mejor que hacer. En este aspecto, también me he convertido en un adulto aburrido, sin ninguna expectativa especial para mi cumpleaños.\nHubo un año en que, por capricho, me esculpí un elaborado pastel de escultura. En los años siguientes, nunca más olvidé comprar un pastel por olvidar mi cumpleaños, sino que directamente saqué de un almacén esta celebración de utilería que nunca se echa a perder y experimenté la ceremonia de soplar las velas. Así, mi cumpleaños quedaba celebrado.\nHasta que llegué a Misaq, no descubrí que en una misma persona pueden coexistir el estado de persona ocupada y el de persona ociosa, y que aquí, la gente no solo se conforma con aburrirse ella sola, sino que definitivamente insiste en arrastrar a todos a aburrirse juntos.\nLas fiestas de cumpleaños a las que he asistido en estos dos años en Misaq han sido incluso más que todas las que asistí en la primera mitad de mi vida. Aún más divertido es que en estas celebraciones tan aburridas, también he encontrado un placer extraño y peculiar.\nQuizás, además de temas trágicos y serios, representar escenas tontas de la vida cotidiana también puede estar lleno de belleza artística.\nDicho esto, el plan de creación para este año será esculpir una estatua de medio cuerpo del Gardian del secreto sonriendo tontamente, para que sostenga mi pastel escultórico.\nRecuerda llegar temprano a mi taller, mi modelo musa.\n\nSanga"
   },
   Mail_68932_Name = {
     Text = "Aburrido placer..."
   },
   Mail_68932_Sender = {Text = "Sanga"},
   Mail_68933_Desc = {
-    Text = "Espero que estés bien al recibir esta carta:$\n\n$n Después de mucho pensarlo, escribo esta carta en un mundo silencioso y extinguido. Durante mucho tiempo, casi había olvidado mi propio cumpleaños; en un mundo así, celebrarlo sería inútil.$\n$ Pero desde que te conocí, me he vuelto cada vez más codicioso. Día a día, hasta la soledad que solía ser habitual se ha vuelto difícil de soportar.$\n$ En momentos así, surge en mi corazón un sentimiento extraño, una punta de envidia hacia aquel yo del otro mundo, aunque quizás apenas perceptible. Mira, incluso alguien como yo, que presume de ser racional, puede llegar a tener un día en el que sus pensamientos sean despreciables. Esto demuestra que la justicia y la razón humanas tienen sus límites.$\n$ Sé qué invitación me harías, pero para el espacio-tiempo, toda perturbación innecesaria debería evitarse en lo posible. No debo ir, ni iré a tu mundo.$\n$ Mientras escribo esto, estoy mirando fijamente el universo, observando el lugar por donde se abre el túnel. Si casualmente también estás mirando hacia arriba, entonces los dos estaremos contemplando juntos el mismo cielo estrellado.$\n$ Espero que esta carta pueda representarme, cruzando el espacio y el tiempo, y llegar a tus manos, pasando por tus ojos y labios, para encontrarte y abrazarte.$\n$ Cuando abraces esta hoja de papel, imaginaré que te estoy abrazando desde este extremo del mundo.$\n\n$ \"Ramona\""
+    Text = "Espero que esta carta te encuentre bien.\n\nTras pensarlo mucho, escribo esta carta en este mundo del Olvido. Durante mucho tiempo, casi había olvidado mi cumpleaños; en un mundo así, celebrarlo carece naturalmente de sentido.\nPero desde que te conocí, me he vuelto cada vez más codiciosa. Día tras día, incluso la soledad que una vez soporté se ha vuelto insoportable.\nEn momentos como este, una extraña emoción surge en mi corazón: una pizca de envidia por la \"yo\" de ese mundo, tal vez con un rastro imperceptible de celos. Como ves, alguien como yo, que se enorgullece de su racionalidad, todavía puede albergar pensamientos tan despreciables, lo que demuestra que la justicia y la racionalidad humanas tienen sus límites.\nSé qué clase de invitación me harías, pero por el bien del tiempo y el espacio, se deben evitar las perturbaciones innecesarias tanto como sea posible. No debería ir a tu mundo, ni lo haré.\nMientras escribo esto, contemplo el universo, en el lugar donde se abre el Túnel. Si, por casualidad, tú también estás mirando hacia arriba, entonces se puede decir que contemplamos el mismo cielo estrellado.\nEspero que esta carta pueda ocupar mi lugar, cruzando el tiempo y el espacio, deslizándose en tu palma, pasando por tus ojos y tus labios, para encontrarse contigo, para apoyarse contra ti.\nCuando abraces esta carta, me imaginaré abrazándote desde este lado del mundo.\n\nAtentamente,\nla otra \"Ramona\""
   },
   Mail_68933_Name = {
     Text = "Mirar juntos a lo lejos..."
@@ -2350,7 +2404,7 @@ Los que matan con frecuencia saben
     Text = "Compensación por desbloquear la reproducción frenética de Helot-catena"
   },
   Mail_68941_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_71330_Desc = {
     Text = "Estimado Guardián:\nLa actividad \"Un medio paso de distancia\" ha finalizado. Sus \"Piezas de muñeca\" restantes serán canjeadas a razón de \"Rosa Dorada*40\" por cada una. Por favor, verifique su inventario."
@@ -2365,7 +2419,7 @@ Los que matan con frecuencia saben
     Text = "Estimado Guardián:\nLa actividad \"Magia de Story\" ha finalizado. Sus \"Inspiración errante\" restantes han sido convertidas a razón de 1 unidad = \"Rosa Dorada*40\". Por favor, recuerde verificar y recogerlas."
   },
   Mail_71331_Name = {
-    Text = "Recuperación de Inspiración Errante"
+    Text = "Recuperación de inspiración errante"
   },
   Mail_71331_Sender = {
     Text = "Consejo de Missaga"
@@ -2374,7 +2428,7 @@ Los que matan con frecuencia saben
     Text = "Estimado Guardián:\nLa actividad \"Antes de que la primavera se marchite\" ha finalizado. Sus \"Poema alegre\", \"poesía melancólica\" y \"Poema de Lamento\" restantes han sido convertidos a razón de 1 unidad = \"Rosa Dorada*40\". Por favor, verifique y recoja su inventario."
   },
   Mail_71332_Name = {
-    Text = "Reciclaje de poemas"
+    Text = "Reciclaje poético"
   },
   Mail_71332_Sender = {
     Text = "Consejo de Missaga"
@@ -2383,7 +2437,7 @@ Los que matan con frecuencia saben
     Text = "Estimado Guardián:\nLa actividad \"Con el libro de la rosa\" ha finalizado. Los \"Abanico de Plumas de Invocación\" restantes en su posesión serán convertidos a razón de 1:40 en \"Rosa Dorada\". Por favor, verifique su inventario, Guardián."
   },
   Mail_71848_Name = {
-    Text = "Reciclar el abanico de plumas de espíritu del Espiritismo"
+    Text = "Reciclaje de abanico de plumas de ave espiritista"
   },
   Mail_71848_Sender = {
     Text = "Consejo de Missaga"
@@ -2392,7 +2446,7 @@ Los que matan con frecuencia saben
     Text = "Estimado Guardián:\nLa actividad \"Las estrellas vuelven a su lugar·clon\" ha finalizado. Los \"Embrión ignorante\", \"Embrión sin deseo\" y \"Embrión insaciable\" restantes serán convertidos a razón de \"Rosa Dorada*40\" por cada uno. Por favor, confirme su conversión, Guardián."
   },
   Mail_74020_Name = {
-    Text = "Recuperación del Embrión"
+    Text = "Recuperación de embrión"
   },
   Mail_74020_Sender = {
     Text = "Consejo de Missaga"
@@ -2401,7 +2455,7 @@ Los que matan con frecuencia saben
     Text = "Estimado Guardián:\nLa actividad \"Pastor del Alma·clon\" ha finalizado. Los \"Bono de venta benéfica\" restantes serán canjeados a razón de \"Rosa Dorada*40\" por cada uno. Por favor, recuerde revisar su correo, Guardián."
   },
   Mail_74347_Name = {
-    Text = "Colección de Vouchers de Caridad"
+    Text = "Recuperación de vales de venta benéfica"
   },
   Mail_74347_Sender = {
     Text = "Consejo de Missaga"
@@ -2424,7 +2478,7 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián del secreto:\nLa actividad \"Curación múltiple·clon\" ha terminado, y ahora procederemos a recuperar la moneda de evento restante \"Puzles de Memoria\" a razón de cada uno canjeado por \"Rosa Dorada\" × 40, por favor, recuerde verificar."
   },
   Mail_78653_Name = {
-    Text = "Recuperación de Rompecabezas de Memoria"
+    Text = "Recuperación de rompecabezas de memoria"
   },
   Mail_78653_Sender = {
     Text = "Consejo de Missaga"
@@ -2433,7 +2487,7 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián:\nLa actividad \"Esperando del Deshielo·clon\" ha finalizado, y ahora procederemos a recuperar la moneda de evento restante \"Brote helado\", \"Brote de flor plateada con escarcha\" y \"Brote de sol\" a razón de cada una canjeada por \"Rosa Dorada*40\", por favor, recuerde verificar."
   },
   Mail_78792_Name = {
-    Text = "Recuperación de brotes"
+    Text = "Recuperación de capullos"
   },
   Mail_78792_Sender = {
     Text = "Consejo de Missaga"
@@ -2445,7 +2499,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.1.0"
   },
   Mail_79390_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_79646_Desc = {
     Text = "Estimado Guardián:\nLa actividad \"Enterrado en la memoria\" ha finalizado. Sus Informe de diagnóstico restantes serán convertidos a razón de Rosa Dorada*40 por cada uno. Por favor, recuerde verificar, Guardián."
@@ -2470,7 +2524,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.2.0"
   },
   Mail_81288_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_81326_Desc = {
     Text = "Benefactor:\n\nHoy, para mí y Pólux, es el único festival del año. Durante nuestro tiempo en la iglesia, no se nos permitía prestar demasiada atención al significado personal; todo nuestro valor residía únicamente en el servicio eterno al Portador de la Luz, y frente a esa fe, cualquier otro festival no era más que una vanidad sin sentido.\nPero cada vez que llega nuestro cumpleaños, igual celebramos en secreto. Nos preparamos mutuamente un pequeño regalo, ocultándolo a los sirvientes, y secretamente anhelamos la llegada de este día.\nNuestras celebraciones suelen ser en la profundidad de la noche, el único momento de libertad que poseemos en el día. Las manos hábiles y las ideas creativas de Pólux siempre hacen que sus regalos sean mejores que los míos. Una vez, incluso recolectó plumas caídas y las entretejió en una flor floreciente.\nLa verdad es que no soy bueno preparando sorpresas; Pólux siempre dice que mi expresión delata mis intenciones con anticipación, y seguramente usted pensará que lo que poseo es aún más escaso y aburrido. Sin embargo, hoy he encontrado una manera perfecta de compartir mi alegría con usted.\nCuando escuche tres golpes en su ventana por la noche, no tenga miedo, ábrala. Le mostraré la sensación de las nubes y el viento nocturno.\n\nCastor"
@@ -2502,7 +2556,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.2.1"
   },
   Mail_84410_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89744_Desc = {
     Text = "Estimado Guardián del Secreto:  \nEn la actualización V2.2.2, hemos aumentado las recompensas de \"Donación de Líquido Fuente - Fondo de Donación de Alumnos\". Para los Guardián del Secreto que ya habían reclamado todas las recompensas adicionales antes de la actualización, se les enviarán las recompensas correspondientes de forma compensatoria. Por favor, revíselo."
@@ -2511,7 +2565,7 @@ Los que matan con frecuencia saben
     Text = "V2.2.2 Recompensa por donación de prime de plata reenviada"
   },
   Mail_89744_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89902_Desc = {
     Text = "Estimado Guardián: \n       Gracias por tu apoyo a [Noche de Olvido]. Para mejorar tu experiencia en la Universidad de Misag, te invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento, hemos preparado [200 núcleos de plata] como recompensa, que podrás reclamar al finalizar la encuesta. El plazo para completarla finaliza el 27 de mayo a las 9:00, por favor tenlo en cuenta. \n        <SurveyLink:[Haz clic aquí para completarla]> \n        Escucharemos atentamente las sugerencias de cada Guardián y tus comentarios seguramente harán que la Universidad de Misag mejore cada día más. \n        —Que la Llave de Plata ilumine tu camino."
@@ -2520,7 +2574,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.2.1"
   },
   Mail_89902_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89903_Desc = {
     Text = "Estimado Guardián:\n        Gracias por tu apoyo y reconocimiento a \"Antes del Alba del Olvido\". Para ofrecerte una mejor experiencia de juego en la Universidad de Misag, te invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por tu colaboración, hemos preparado \"Núcleo de plata\" × 200 como recompensa, que podrás Reclamar al completar la encuesta. El plazo de la encuesta finaliza el 9 de noviembre a las 9:00. Por favor, recuerda completarla a tiempo.\n        <SurveyLink:[Haz clic aquí para completarla]>\n        Escucharemos atentamente las sugerencias de cada Guardián. ¡Tu opinión hará que la Universidad de Misag sea cada vez mejor!\n        —Que la Llave de Plata ilumine tu camino."
@@ -2529,7 +2583,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.6.2"
   },
   Mail_89903_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89904_Desc = {
     Text = "Estimado Guardián del Secreto: \n        Gracias por su apoyo y reconocimiento a [Víspera del Olvido]. Para mejorar la experiencia de juego de los guardianes en la Universidad de Misag, le invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento por su colaboración, hemos preparado un[Núcleo de plata*200] como recompensa, que podrá reclamar al completar la encuesta. La fecha límite para enviar la encuesta es el 23 de febrero a las 9:00, por favor, asegúrese de completarla a tiempo. \n        <SurveyLink:[Haga clic aquí para completar]>\n        Escucharemos atentamente las sugerencias de cada Guardián del Secreto, ¡su retroalimentación sin duda hará que la Universidad de Misag sea cada vez mejor! \n        —Que la Llave de Plata ilumine tu camino."
@@ -2538,7 +2592,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.4.2"
   },
   Mail_89904_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89905_Desc = {
     Text = "Estimado Guardián: \n       Gracias por tu apoyo y reconocimiento a [Noche Anterior al Olvido]. Para brindarte una mejor experiencia de juego en la Universidad de Misag, te invitamos cordialmente a completar la encuesta de experiencia que aparece a continuación. Como agradecimiento por tu colaboración, hemos preparado Plata × 200 como recompensa, que podrás reclamar al finalizar la encuesta. El plazo para completarla finaliza el 8 de junio a las 9:00, por favor tenlo en cuenta y complétala a tiempo. \n        <SurveyLink:[Haz clic aquí para completarla]> \n        Escucharemos atentamente las sugerencias de cada Guardián. Tus comentarios sin duda contribuirán a que la Universidad de Misag siga mejorando cada día. \n        —Que la Llave de Plata ilumine tu camino."
@@ -2547,7 +2601,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.5.1"
   },
   Mail_89905_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89906_Desc = {
     Text = "Estimado Guardián del Secreto: \n        Gracias por su apoyo y reconocimiento a [Noche Antes del Olvido]. Para brindarle una mejor experiencia de juego en la Universidad de Misag, lo invitamos sinceramente a completar la siguiente encuesta de experiencia. Como agradecimiento por su cooperación, hemos preparado [200 núcleos de plata] como recompensa, que podrá reclamar al finalizar la encuesta. El plazo para completarla es el 22 de diciembre a las 9:00, así que por favor asegúrese de hacerlo a tiempo.\n        <SurveyLink:[Haga clic aquí para completarla]>\nEscucharemos atentamente las sugerencias de cada Guardián del Secreto. Sus comentarios sin duda harán que la Universidad de Misag mejore cada día. \n        —Que la Llave de Plata ilumine tu camino."
@@ -2556,7 +2610,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.4.0"
   },
   Mail_89906_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89907_Desc = {
     Text = "Estimado Guardián: \n Gracias por tu apoyo y reconocimiento a [Noche del olvido]. Para mejorar tu experiencia en la Universidad de Misag, te invitamos a completar la siguiente encuesta de experiencia. Como agradecimiento, preparamos [200 Fichas de plata] como recompensa, que podrás reclamar al finalizar la encuesta. El plazo para completarla finaliza el 19 de enero a las 9:00, por favor, tenlo en cuenta. \n <SurveyLink:[Haz clic aquí para completarla]> \n Escucharemos atentamente las sugerencias de cada Guardián, y tus comentarios harán que la Universidad de Misag mejore cada día más. \n —Que la Llave de Plata ilumine tu camino."
@@ -2565,7 +2619,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.4.1"
   },
   Mail_89907_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89908_Desc = {
     Text = "Estimado Guardián: \n       Gracias por tu apoyo y reconocimiento a [Noche de olvido]. Para ofrecerte una mejor experiencia de juego en la Universidad de Misag, te invitamos sinceramente a completar la siguiente encuesta de experiencia. Como agradecimiento por tu cooperación, preparamos Plata × 200 como recompensa, que podrás reclamar al finalizar la encuesta. La encuesta finaliza el 20 de julio a las 9:00, por favor ten en cuenta el plazo para completarla. \n        <SurveyLink:[Haz clic aquí para completarla]>\n        Escucharemos atentamente las sugerencias de cada Guardián, ¡y tus comentarios harán que la Universidad de Misag mejore cada vez más! \n        —Que la Llave de Plata ilumine tu camino."
@@ -2574,7 +2628,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.5.2"
   },
   Mail_89908_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89909_Desc = {
     Text = "Estimado Guardián: \n        Gracias por tu apoyo y reconocimiento a [Noche Antes del Olvido]. Para ofrecerte una mejor experiencia de juego en la Universidad de Misag, te invitamos sinceramente a completar la siguiente encuesta de experiencia. Como agradecimiento por tu cooperación, hemos preparado Plata × 200 como recompensa; podrás reclamarla al finalizar la encuesta. El plazo para completar la encuesta es el 14 de septiembre a las 9:00, por favor tenlo en cuenta y rellénala a tiempo. \n        <SurveyLink:[Haz clic aquí para completarla]> \n        Escucharemos atentamente las sugerencias de cada Guardián, ¡y tus comentarios harán que la Universidad de Misag mejore cada vez más! \n        —Que la Llave de Plata ilumine tu camino."
@@ -2583,7 +2637,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.6.0"
   },
   Mail_89909_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89910_Desc = {
     Text = "Estimado Guardián: \n       Gracias por tu apoyo a [Noche Anterior al Olvido]. Para brindarte una mejor experiencia de juego en la Universidad de Misag, te invitamos cordialmente a completar la encuesta de experiencia que se encuentra a continuación. Como agradecimiento por tu colaboración, hemos preparado [200 núcleos de plata] como recompensa; podrás reclamarlos al finalizar la encuesta. El plazo para completarla finaliza el 23 de junio a las 9:00, por favor tenlo en cuenta y asegúrate de completarla a tiempo.\n        <SurveyLink:[Haz clic aquí para completarla]>\n        Escucharemos atentamente las sugerencias de cada Guardián, y tus comentarios sin duda contribuirán a que la Universidad de Misag siga mejorando.\n        —Que la Llave de Plata ilumine tu camino."
@@ -2592,7 +2646,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.2.2"
   },
   Mail_89910_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89911_Desc = {
     Text = "Estimado Guardián: \n       Gracias por tu apoyo a [Noche del olvido]. Para brindarte una mejor experiencia de juego en la Universidad de Misag, te invitamos sinceramente a completar la siguiente encuesta de experiencia. Como agradecimiento por tu cooperación, hemos preparado [200 fichas de plata] como recompensa, las cuales podrás reclamar al finalizar la encuesta. El plazo para completarla es el 8 de septiembre a las 9:00, por favor tenlo en cuenta y llénala a tiempo. \n      <SurveyLink:[Haz clic aquí para completarla]>\n       Escucharemos atentamente las sugerencias de cada Guardián y tus comentarios seguramente harán que la Universidad de Misag mejore cada vez más. \n       ——Que la Llave de Plata nos ilumine."
@@ -2601,7 +2655,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.3.1"
   },
   Mail_89911_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89912_Desc = {
     Text = "Estimado Guardián: \n       Gracias por tu apoyo a [Noche Antes del Olvido]. Para brindarte una mejor experiencia de juego en la Universidad de Misag, te invitamos cordialmente a completar la siguiente encuesta de experiencia. Como agradecimiento por tu cooperación, hemos preparado [200 núcleos de plata] como recompensa; podrás reclamarlos al finalizar la encuesta. El plazo para completarla es el 11 de agosto a las 9:00, por favor tenlo en cuenta y llénala a tiempo.\n        <SurveyLink:[Haz clic aquí para acceder]>\n        Escucharemos atentamente las sugerencias de cada Guardián, ¡tus comentarios harán que la Universidad de Misag mejore cada día más!\n        ——Que la Llave de Plata ilumine tu camino."
@@ -2610,7 +2664,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.3.0"
   },
   Mail_89912_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89913_Desc = {
     Text = "Estimado Guardián: \n Gracias por tu apoyo a [Noche Antes del Olvido]. Para mejorar tu experiencia en la Universidad de Misag, te invitamos a completar la siguiente encuesta. Como agradecimiento, preparamos [200 núcleos de plata] como recompensa; podrás reclamarlos al finalizar la encuesta. El plazo para completarla finaliza el 29 de septiembre a las 9:00, por favor tenlo en cuenta. \n <SurveyLink:[Haz clic aquí para completarla]> \n Escucharemos atentamente las sugerencias de cada Guardián y tus comentarios seguramente harán que la Universidad de Misag mejore cada día más. \n ——Que la Llave de Plata ilumine tu camino."
@@ -2619,7 +2673,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.3.2"
   },
   Mail_89913_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89914_Desc = {
     Text = "Estimado Guardián: \n       Gracias por tu apoyo y reconocimiento a [Noche de olvido]. Para brindarte una mejor experiencia de juego en la Universidad de Misag, te invitamos sinceramente a completar la siguiente encuesta de experiencia. Como agradecimiento por tu cooperación, preparamos Plata × 200 como recompensa; podrás reclamarlos al finalizar la encuesta. El plazo para completarla es el 11 de mayo a las 9:00, por favor tenlo en cuenta y llénala a tiempo. \n      <SurveyLink:[Haz clic aquí para completarla]> \n       Escucharemos atentamente las sugerencias de cada Guardián y tus comentarios seguramente harán que la Universidad de Misag mejore cada día más. \n       —Que la Llave de Plata ilumine tu camino."
@@ -2628,7 +2682,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.5.0"
   },
   Mail_89914_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89915_Desc = {
     Text = "Estimado Guardián: \nGracias por tu apoyo y reconocimiento a \"Noche del Olvido\". Para ofrecerte una mejor experiencia de juego en la Universidad de Misag, te invitamos sinceramente a completar la siguiente encuesta de experiencia. Como agradecimiento por tu cooperación, preparamos \"Plata\" × 200 como recompensa; podrás reclamarla al finalizar la encuesta. El plazo para completarla es el 12 de octubre a las 9:00, por favor tenlo en cuenta y llénala a tiempo. \n<SurveyLink:[Haz clic aquí para completarla]> \nEscucharemos atentamente las sugerencias de cada Guardián, y tus comentarios seguramente harán que la Universidad de Misag mejore cada día más. \n—Que la Llave de Plata ilumine tu camino."
@@ -2637,7 +2691,7 @@ Los que matan con frecuencia saben
     Text = "Cuestionario de experiencia de versión V2.6.1"
   },
   Mail_89915_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   },
   Mail_89997_Desc = {
     Text = "Estimado guardián: \nLa actividad \"Un medio paso de distancia·clon\" ha finalizado, y ahora procederemos a convertir las \"Piezas de muñeca\" restantes del guardián a razón de \"Rosa Dorada*40\" por cada una. Por favor, recuerde verificar su inventario."
@@ -2706,21 +2760,21 @@ Los que matan con frecuencia saben
     Text = "Mi faro luminoso:\n\nDesde que Castor y yo llegamos aquí, su cuidado hacia nosotros ha sido comparable a concedernos una nueva vida. Agradezco profundamente el pastel de cumpleaños que tan amorosamente preparó para nosotros. Lamento sinceramente haber confundido las dos aves que dibujó en el pastel con mariposas, pero realmente disfrutamos este regalo. Es la primera vez que recibimos un regalo de cumpleaños de otra persona.\nTambién recibimos una tarjeta de felicitación de la escuela, a través del Decano Khôlert. En el sobre blanco estaba pegado un sello dorado y elaborado, y dentro había escritos muchos buenos deseos. Este es realmente un lugar cálido, y nunca antes en nuestras vidas habíamos experimentado un momento tan feliz como el actual.\nPor favor, únase a Castor y a mí para celebrar nuestro cumpleaños. Es un ritual que mantenemos desde la infancia. Como nuestro benefactor, también tenemos un regalo preparado para usted: una corona tejida con una pluma que Castor perdió.\nLe presento esta sencilla corona como muestra de nuestro más profundo respeto. Deseo dedicar el resto de mi vida a seguir a su lado y contribuir a la gran visión de esta institución, eliminando el verdadero mal y la oscuridad.\nHace mucho tiempo que no hacía algo así, y Castor se burló diciendo que mi habilidad no es tan buena como en mi niñez. Espero que no la considere indigna.\n\nPolux"
   },
   Mail_94503_Name = {
-    Text = "Corona Plumosa..."
+    Text = "Corona de plumas..."
   },
   Mail_94503_Sender = {Text = "Pollux"},
   Mail_95382_Desc = {
     Text = "¡Querido pequeño!\n\nPequeño, hoy es el día en que llegué al mundo.\nNo como una bola de fuego que arde sin parar, sino como el cumpleaños de la chica llamada Kattygura.\nSiguiendo la tradición de mi vida, este día organizaremos un gran banquete, disfrutando de vino y carne asada sin reservas.\nPor supuesto, siempre hay algún niño travieso que se burla de que he cumplido un año más, así que les saludé con un puñetazo en la cabeza.\nY ahora, este banquete ha añadido una nueva función, para que recordemos los tiempos que pasamos juntos.\nEste año planeo agregar una actividad más, que es —¡cazar a nuestro pequeño!\n¿Sabes? Estoy ansiosa por atraparte en mi banquete, adornando mi fiesta de cumpleaños con tu expresión adorable y tímida, tus ojos soñolientos y medio ebrios, y el aroma dulce que emanas. ¡Este será el mejor regalo de cumpleaños que he recibido desde que nací!\nYa es tarde para planear una fuga, porque cuando leas esta carta... yo ya he llegado a tu puerta.\nNo tengas miedo, pequeño, si todo va bien, solo escucharás las mejores historias y probarás la comida más deliciosa aquí.\nPor supuesto, es normal que algo inesperado le suceda a una pequeña bestia capturada, ¿verdad?\nVen conmigo, pequeño, esta noche tu hermoso tiempo está destinado a ser pasado conmigo.\n\nKattygura"
   },
   Mail_95382_Name = {
-    Text = "La Fiesta del Tiempo..."
+    Text = "Cena del tiempo..."
   },
   Mail_95382_Sender = {Text = "Katie Gula"},
   Mail_95465_Desc = {
     Text = "Estimado guardián del secreto:\nLa actividad \"Manual del Detective·clon\" ha terminado, y ahora convertiremos las \"Fichas Decisivas\" restantes del guardián según la proporción de cada una canjeada por \"Rosa Dorada\"× 40, por favor, verifique."
   },
   Mail_95465_Name = {
-    Text = "Recuperación de Ficha"
+    Text = "Recuperación de fichas"
   },
   Mail_95465_Sender = {
     Text = "Consejo de Missaga"
@@ -2754,7 +2808,7 @@ Los que matan con frecuencia saben
     Text = "Estimado Guardián:\nLa actividad\"Texto temporal\"ha terminado, y ahora convertiremos los\"Tinte de la verdad\",\"Tinte del sueño ilusorio\",\"Infección de locura\"restantes del guardián según la proporción de\"Rosa Dorada\"× 40 por cada uno, por favor, recuerda recogerlo."
   },
   Mail_97157_Name = {
-    Text = "Recuperación de Tinte"
+    Text = "Recuperación de tintes"
   },
   Mail_97157_Sender = {
     Text = "Consejo de Missaga"
@@ -2790,7 +2844,7 @@ Los que matan con frecuencia saben
     Text = "Estimado guardián: \nLa actividad \"Puerta de los Mil Fenómenos·clon\" ha finalizado, y ahora procederemos a recuperar la moneda de evento restante \"Puntero final\" a razón de cada una canjeada por \"Rosa Dorada*40\", por favor, recuerde verificar."
   },
   Mail_98052_Name = {
-    Text = "Reciclaje de puntero final"
+    Text = "Recuperación del puntero del final"
   },
   Mail_98052_Sender = {
     Text = "Consejo de Missaga"
@@ -2802,7 +2856,7 @@ Los que matan con frecuencia saben
     Text = "V2.3.1 Recompensa por recuperación de partículas de resonancia desbordadas reenviada"
   },
   Mail_98182_Sender = {
-    Text = "Oficina de Asuntos de Mythag"
+    Text = "Oficina administrativa de Missaga"
   }
 })
 return Text_Mail

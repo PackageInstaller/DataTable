@@ -4,8 +4,7 @@ local TAG = EM.MODULE.LANG .. "util"
 
 local function load_const(lang)
   local succ, desc_const = pcall(function()
-    do return require end
-    return require, "ejoysdk_lua.lang.const." .. tostring(lang), tostring(lang), lang
+    return require("ejoysdk_lua.lang.const." .. tostring(lang))
   end)
   if succ then
     return desc_const

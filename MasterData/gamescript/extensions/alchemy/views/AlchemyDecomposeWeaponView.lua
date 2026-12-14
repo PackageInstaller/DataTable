@@ -30,8 +30,7 @@ function AlchemyDecomposeWeaponView:GetBagCapacity()
 end
 
 function AlchemyDecomposeWeaponView:CheckCanAddDecompose(uid)
-  do return AwakerWeaponExtModel.Instance.IsWeaponUsing, AwakerWeaponExtModel.Instance end
-  return AwakerWeaponExtModel.Instance.IsWeaponUsing, AwakerWeaponExtModel.Instance, uid
+  return AwakerWeaponExtModel.Instance:IsWeaponUsing(uid)
 end
 
 return AlchemyDecomposeWeaponView

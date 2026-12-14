@@ -185,8 +185,7 @@ function ActivityRaidStagePanel:_GetRaidAchievementProgress()
 end
 
 function ActivityRaidStagePanel:_GetRaidWorldKillTotal()
-  do return ActivityRaidUtils.ResolveWorldKillDisplayCount, self.activityTid end
-  return ActivityRaidUtils.ResolveWorldKillDisplayCount, self.activityTid, self.activityConfig
+  return ActivityRaidUtils.ResolveWorldKillDisplayCount(self.activityTid, self.activityConfig)
 end
 
 function ActivityRaidStagePanel:_GetRaidWorldMilestoneRows()
@@ -197,8 +196,7 @@ function ActivityRaidStagePanel:_GetRaidWorldMilestoneRows()
 end
 
 function ActivityRaidStagePanel:_GetRaidWorldProgressCap()
-  do return ActivityRaidUtils.GetWorldProgressCap, self:_GetRaidWorldMilestoneRows() end
-  return ActivityRaidUtils.GetWorldProgressCap, self:_GetRaidWorldMilestoneRows()
+  return ActivityRaidUtils.GetWorldProgressCap(self:_GetRaidWorldMilestoneRows())
 end
 
 function ActivityRaidStagePanel:_EnsureRaidMilestoneCells()
@@ -275,8 +273,7 @@ function ActivityRaidStagePanel:_BindRaidProgressBlock()
     self:_EnsureRaidMilestoneCells()
     self:_ApplyRaidProgressVisual(self:_GetRaidWorldKillTotal())
   end, function()
-    do return ActivityRaidUtils.GetWorldProgressRawKey, self.activityTid end
-    return ActivityRaidUtils.GetWorldProgressRawKey, self.activityTid, self.activityConfig
+    return ActivityRaidUtils.GetWorldProgressRawKey(self.activityTid, self.activityConfig)
   end)
   self.binder:BindTimer(5, -1, System.fn(self, self._OnRaidProgressTimerTick), nil)
 end
@@ -307,8 +304,7 @@ function ActivityRaidStagePanel:_GetStageGroupChildObject(ui, itemGo, childName)
   if ui and ui[childName] then
     return ui[childName]
   end
-  do return FindChildGameObjectRecursively, itemGo end
-  return FindChildGameObjectRecursively, itemGo, childName
+  return FindChildGameObjectRecursively(itemGo, childName)
 end
 
 function ActivityRaidStagePanel:BindGroupsItem(cBinder, itemGo, index, childGroupList, _)

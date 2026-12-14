@@ -26,11 +26,9 @@ function PvPTeamBaseBuildPanel:OnBattlePass()
   end)
   self.binder:BindToText(self.ui.Txt_TemporaryUnLock, function()
     if BattlePassDataUtils.IsCore() then
-      do return LT.Text end
-      return LT.Text, "PVPBPUnLockTxt"
+      return LT.Text("PVPBPUnLockTxt")
     else
-      do return LT.Text end
-      return LT.Text, "PVPBPLockTxt"
+      return LT.Text("PVPBPLockTxt")
     end
   end)
   self.binder:BindButtonClick(self.ui.TemporaryUnLock, function()
@@ -41,10 +39,9 @@ end
 function PvPTeamBaseBuildPanel:OnBindSelectAwakerView()
   local binder, model = self.binder, self.model
   binder:BindToVisible(self.ui.Image_Enlightenment, function()
-    do return self.CheckCollcetType, self, model.curSelectTid end
-    return self.CheckCollcetType, self, model.curSelectTid, {
+    return self:CheckCollcetType(model.curSelectTid, {
       ItemType.AwakerItem
-    }, ItemType.AwakerItem
+    })
   end)
   binder:BindButtonClick(self.ui.Btn_Detail, function()
     PvpCollectionModel.Instance:SetSelectCollectionTid(model.curSelectTid)
@@ -80,11 +77,10 @@ function PvPTeamBaseBuildPanel:OnBindSelectKeeperSkillWeaponView()
     UIManager.Instance:Reopen(Urls.CardFeatureInfoPanel, panelData)
   end)
   binder:BindToVisible(self.ui.Item_Card_Base, function()
-    do return self.CheckCollcetType, self, model.curSelectTid end
-    return self.CheckCollcetType, self, model.curSelectTid, {
+    return self:CheckCollcetType(model.curSelectTid, {
       ItemType.Weapon,
       ItemType.KeeperSkill
-    }, ItemType.Weapon, ItemType.KeeperSkill
+    })
   end)
   binder:BindToRaw(function(cBinder, nVal, _)
     if self:CheckCollcetType(model.curSelectTid, {
@@ -119,8 +115,7 @@ function PvPTeamBaseBuildPanel:GetAwakerResNum()
   if not awakerTid then
     return nil
   end
-  do return AwakerDataUtils.GetAwakerResNum, awakerTid end
-  return AwakerDataUtils.GetAwakerResNum, awakerTid, false
+  return AwakerDataUtils.GetAwakerResNum(awakerTid, false)
 end
 
 function PvPTeamBaseBuildPanel:OnClose()

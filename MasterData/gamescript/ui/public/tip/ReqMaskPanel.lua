@@ -44,8 +44,7 @@ function ReqMaskPanel:OnBind(binder)
     return self.isInLoginScene.value and "" == userText
   end)
   binder:BindToText(self.ui.Text_User, function()
-    do return self.GetUserText end
-    return self.GetUserText, self
+    return self:GetUserText()
   end)
   binder:BindToVisible(self.ui.Text_Net, function()
     return DataCenter.gameData.ShowLag
@@ -163,8 +162,7 @@ function ReqMaskPanel:GetUidOrUtdid()
     local E = require("ejoysdk_lua.ejoysdk")
     if E.get_pkg_info() and E.get_pkg_info().utdid then
       local utdid = E.get_pkg_info().utdid
-      do return _ejoysdk_crypt.base64encode, tostring(utdid) end
-      return _ejoysdk_crypt.base64encode, tostring(utdid)
+      return _ejoysdk_crypt.base64encode(tostring(utdid))
     end
   end
   return ""

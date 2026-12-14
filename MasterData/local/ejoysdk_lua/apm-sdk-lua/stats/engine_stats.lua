@@ -72,8 +72,7 @@ local function get_original_engine_stats()
   if not data then
     return {}
   end
-  do return add_prefix end
-  return add_prefix, data
+  return add_prefix(data)
 end
 
 local function get_engine_stats()
@@ -185,8 +184,7 @@ function M.calc_jank(dt)
 end
 
 function M.get_engine_stats()
-  do return end
-  return get_engine_stats, nil
+  return get_engine_stats()
 end
 
 function M.shutdown()

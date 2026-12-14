@@ -151,8 +151,7 @@ function AppearancePreviewView:_GetCollectionProgressText(itemList)
       ownerNum = ownerNum + 1
     end
   end
-  do return string.format, "%s/%s", ownerNum end
-  return string.format, "%s/%s", ownerNum, total, nil, nil, ItemDataUtils.GetGenderDifferenceRealItem(itemId), ItemDataUtils.GetItemNum(realId), realId
+  return string.format("%s/%s", ownerNum, total)
 end
 
 function AppearancePreviewView:_GetGroupId(itemId)

@@ -17,8 +17,7 @@ function AwakerTrinkReplaceComp:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_C_Empty, function()
     local isSelectEquipping = self.trinketModel.equippedTrinketUid == self.trinketModel.selectTrinketUid
-    do return LT.Text end
-    return LT.Text, "TrinketPlsSelect"
+    return LT.Text("TrinketPlsSelect")
   end)
   self.trinksListComp = AwakerTrinketListComp(self.ui, self.model, self.trinketModel)
   self.trinksListComp:OnBind(binder)

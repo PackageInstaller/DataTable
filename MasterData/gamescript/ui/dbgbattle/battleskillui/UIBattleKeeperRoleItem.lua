@@ -57,8 +57,7 @@ function UIBattleKeeperRoleItem:OnBind(binder)
   self.binder = binder
   self:InitViewData()
   binder:BindToImage(self.ui.Icon_Awaker, function()
-    do return GenderDataUtils.GetBattleMainHeadRes end
-    return GenderDataUtils.GetBattleMainHeadRes, self.roleInfo.gender
+    return GenderDataUtils.GetBattleMainHeadRes(self.roleInfo.gender)
   end)
   binder:BindToVisible(self.ui.Group_Ready, function()
     return self.roleInfo.isReady
@@ -110,8 +109,7 @@ function UIBattleKeeperRoleItem:_OnBindKeeperEnergyAdd()
       floatingText:InitFloat(text, nil, self.ui.uiNode.transform, position)
     end
   end, function()
-    do return self._GetCurKeeperSkillEnergy end
-    return self._GetCurKeeperSkillEnergy, self
+    return self:_GetCurKeeperSkillEnergy()
   end)
 end
 
@@ -149,16 +147,14 @@ function UIBattleKeeperRoleItem:_OnBindProgress()
     return curEnergy * 10000 + costEnergy + max_keeper_energy * 1000000
   end)
   self.binder:BindToVisible(self.ui.Text_CD, function()
-    do return self._CheckInCD end
-    return self._CheckInCD, self
+    return self:_CheckInCD()
   end)
   self.binder:BindToRaw(function(_, inCD)
     if not inCD then
       self:RefreshMaxEffect()
     end
   end, function()
-    do return self._CheckInCD end
-    return self._CheckInCD, self
+    return self:_CheckInCD()
   end)
 end
 
@@ -179,6 +175,7 @@ end
 
 function UIBattleKeeperRoleItem:_OnBtnLongPress()
   self:_OpenUIBattlePopupKeeperSkillTip()
+  VirtualCursorManager.Instance:TransferPressToCurrentTarget()
 end
 
 function UIBattleKeeperRoleItem:_OnBtnShortPress()
@@ -198,8 +195,7 @@ function UIBattleKeeperRoleItem:_OnBtnShortPress()
 end
 
 function UIBattleKeeperRoleItem:_GetCurKeeperSkillEnergy()
-  do return bg.battleDataCenter.GetPlayerRoleProperty, bg.battleDataCenter end
-  return bg.battleDataCenter.GetPlayerRoleProperty, bg.battleDataCenter, bc.RoleProperty.keeper_energy
+  return bg.battleDataCenter:GetPlayerRoleProperty(bc.RoleProperty.keeper_energy)
 end
 
 function UIBattleKeeperRoleItem:_GetKeeperSkillOneRingCost()
@@ -225,13 +221,11 @@ function UIBattleKeeperRoleItem:_GetKeeperSkillCostPercent(keeper_energy)
 end
 
 function UIBattleKeeperRoleItem:_GetCurKeeperSkillEnergyLevel()
-  do return self._GetKeeperSkillEnergyLevel, self, self:_GetCurKeeperSkillEnergy() end
-  return self._GetKeeperSkillEnergyLevel, self, self:_GetCurKeeperSkillEnergy()
+  return self:_GetKeeperSkillEnergyLevel(self:_GetCurKeeperSkillEnergy())
 end
 
 function UIBattleKeeperRoleItem:_CheckInCD()
-  do return bg.battleDataCenter.CheckKeeperSkillAwakeInCD end
-  return bg.battleDataCenter.CheckKeeperSkillAwakeInCD, bg.battleDataCenter
+  return bg.battleDataCenter:CheckKeeperSkillAwakeInCD()
 end
 
 function UIBattleKeeperRoleItem:_OpenUIBattlePopupKeeperSkillTip()

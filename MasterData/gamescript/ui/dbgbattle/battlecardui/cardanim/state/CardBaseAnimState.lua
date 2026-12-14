@@ -34,13 +34,22 @@ end
 function CardBaseAnimState:DoEnter(...)
   if not self:CheckEnter() then
     Logger.Warn("状态进入失败", self.__name)
+    self:RestoreAlphaIfDisplayBack()
     return
   end
   if not self.cardItem:GetHandIndex() then
     Logger.Warn("状态进入失败, 手牌Index为空", self.__name)
+    self:RestoreAlphaIfDisplayBack()
     return
   end
   LinearFsmState.DoEnter(self, ...)
+end
+
+function CardBaseAnimState:RestoreAlphaIfDisplayBack()
+  if self.__name ~= CommonDefine.CardAnim.CardDisplayBack then
+    return
+  end
+  self:SetAlpha(1)
 end
 
 function CardBaseAnimState:Enter()
@@ -83,6 +92,9 @@ function CardBaseAnimState:SetAlpha(alpha)
     alpha = 1
   end
   self.canvasGroup.alpha = alpha
+  if alpha >= 1 and self.cardItem and self.cardItem.RestoreCardBaseVisible then
+    self.cardItem:RestoreCardBaseVisible()
+  end
 end
 
 function CardBaseAnimState:SetScale(scale)
@@ -160,7 +172,13 @@ end
 
 function CardBaseAnimState:BurnCard(delay, onComplete)
   if delay then
-    self.cardItem.binder:BindTimer(delay, 0, nil, function()
+    local cardItem = self.cardItem
+    local recycleGen = cardItem._recycleGen or 0
+    cardItem._burnTimerId = cardItem.binder:BindTimer(delay, 0, nil, function()
+      cardItem._burnTimerId = nil
+      if (cardItem._recycleGen or 0) ~= recycleGen then
+        return
+      end
       self:_BurnCard(onComplete)
     end)
     return
@@ -169,26 +187,43 @@ function CardBaseAnimState:BurnCard(delay, onComplete)
 end
 
 function CardBaseAnimState:_BurnCard(onComplete)
-  if self.cardItem.cardUI and self.cardItem.card.value then
-    self.cardItem.cardUI:RemoveCards({
-      self.cardItem.card.value
+  local cardItem = self.cardItem
+  if not cardItem or cardItem._burnDisposed then
+    return
+  end
+  if not cardItem.binder or cardItem.binder:isDestroyed() then
+    return
+  end
+  if not cardItem.inited then
+    return
+  end
+  cardItem._burnDisposed = true
+  if cardItem.cardUI and cardItem.card.value then
+    cardItem.cardUI:RemoveCards({
+      cardItem.card.value
     })
   end
-  self.cardItem:FreeCardFaceSfx()
-  self.cardItem:SetClickable(false)
-  self.cardItem:SetVxChooseShow(false)
-  self.cardItem:SetShowLight(false)
+  cardItem:FreeCardFaceSfx()
+  cardItem:SetClickable(false)
+  cardItem:SetVxChooseShow(false)
+  cardItem:SetShowLight(false)
   self:SetEdgeAlpha(0)
   AudioManager.Instance:PostSoundEvent("Play_UI_Poker_Dis")
-  self.cardItem:PlayState("UI_Vx_Battle_Common_CardBurn", function()
+  cardItem:PlayState("UI_Vx_Battle_Common_CardBurn", function()
     self:SetFinish()
-    self.cardItem:SetVisible(false)
-    self.cardItem.binder:teardown()
+    if cardItem.binder and not cardItem.binder:isDestroyed() then
+      cardItem:SetVisible(false)
+      local cardUI = cardItem.cardUI
+      cardItem.binder:teardown()
+      if cardUI and cardUI.cardLifecycle then
+        cardUI.cardLifecycle:DestroyCardItemNoPool(cardItem)
+      end
+    end
     if onComplete then
       onComplete()
     end
   end)
-  if System.is(self.cardItem, BattleCardBackItem) then
+  if System.is(cardItem, BattleCardBackItem) then
     self:BurnCardEnemyCamp()
   else
     self:BurnCardMyCamp()
@@ -243,8 +278,7 @@ function CardBaseAnimState:SetEdgeAlpha(alphaVal)
 end
 
 function CardBaseAnimState:GetUid()
-  do return self.cardItem.GetUid end
-  return self.cardItem.GetUid, self.cardItem
+  return self.cardItem:GetUid()
 end
 
 function CardBaseAnimState:GetCardUI()
@@ -256,8 +290,7 @@ function CardBaseAnimState:GetCardPosAndAngle()
   local uid = self:GetUid()
   assert(cardUI and uid, "cardUI or uid is nil")
   if cardUI and uid then
-    do return cardUI.GetCardPosAndAngle, cardUI end
-    return cardUI.GetCardPosAndAngle, cardUI, uid
+    return cardUI:GetCardPosAndAngle(uid)
   end
 end
 
@@ -271,13 +304,11 @@ function CardBaseAnimState:UpdateCardPos()
 end
 
 function CardBaseAnimState:GetHandCardCount()
-  do return self:GetCardUI().GetHandCardCount end
-  return self:GetCardUI().GetHandCardCount, (self:GetCardUI())
+  return self:GetCardUI():GetHandCardCount()
 end
 
 function CardBaseAnimState:GetHandIndex()
-  do return self.cardItem.GetHandIndex end
-  return self.cardItem.GetHandIndex, self.cardItem
+  return self.cardItem:GetHandIndex()
 end
 
 function CardBaseAnimState:ResetTwSequence(isComplete)

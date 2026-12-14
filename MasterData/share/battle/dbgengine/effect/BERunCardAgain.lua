@@ -69,8 +69,7 @@ function BERunCardAgain:DoEffect()
   end
   self.totalEffectTimes = math.ceil(self.params[2] or 1)
   self.leftEffectTimes = self.totalEffectTimes
-  do return self.DoMultiEffect end
-  return self.DoMultiEffect, self
+  return self:DoMultiEffect()
 end
 
 function BERunCardAgain:__DoMultiEffect()

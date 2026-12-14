@@ -34,10 +34,9 @@ end
 function CompBpTaskTabItem:_RefreshUIState()
   self:SetActive(self.ui.Image_Select, self.taskServerIdx == BpTaskModel.Instance.curSelectTab)
   self:AddViewComponentOnce(self.ui.Com_RedDot, UICompRedDot, CommonDefine.RedDotType.Dot, nil, function()
-    do return RedPointDataUtils.IsShowTaskReceiveRedDot end
-    return RedPointDataUtils.IsShowTaskReceiveRedDot, {
+    return RedPointDataUtils.IsShowTaskReceiveRedDot({
       self.taskServerIdx
-    }, self.taskServerIdx
+    })
   end)
   if BattlePassDataUtils.IsDoubleEx() then
     self:SetActive(self.ui.Group_Tag_Double, true)

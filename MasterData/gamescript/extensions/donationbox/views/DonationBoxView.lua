@@ -56,8 +56,7 @@ function DonationBoxView:_CreateRewardTableView()
     end
     return #self.rewardList
   end, function(view, index)
-    do return self._ProgressCellAtIndex, self, view end
-    return self._ProgressCellAtIndex, self, view, index
+    return self:_ProgressCellAtIndex(view, index)
   end)
 end
 
@@ -173,10 +172,9 @@ end
 
 function DonationBoxView:_InitBtnReceiveRed()
   self:SetButtonRedPoint(self.ui.Btn_Recieve, function()
-    do return RedPointDataUtils.GetRedPointState, RedTypeDefine.RedType.DonationBox end
-    return RedPointDataUtils.GetRedPointState, RedTypeDefine.RedType.DonationBox, {
+    return RedPointDataUtils.GetRedPointState(RedTypeDefine.RedType.DonationBox, {
       self.produceTid
-    }, self.produceTid
+    })
   end)
 end
 

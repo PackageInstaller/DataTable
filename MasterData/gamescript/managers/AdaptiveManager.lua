@@ -159,8 +159,7 @@ function AdaptiveManager:GetOldAdaptation()
     Logger.Info("AdaptiveManager GetOldAdaptation Failed, not safeAreaComp")
     return
   end
-  do return safeAreaComp.GetComponent, safeAreaComp end
-  return safeAreaComp.GetComponent, safeAreaComp, TypeOfUIResolutionAdaptation
+  return safeAreaComp:GetComponent(TypeOfUIResolutionAdaptation)
 end
 
 function AdaptiveManager:OpenOldAdaptation()

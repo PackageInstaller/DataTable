@@ -12,6 +12,18 @@ function BECopyCard:Dispose()
   Super.Dispose(self)
 end
 
+function BECopyCard:GetCopyStateCastRoleUid(orgState, newCards)
+  local castRoleUid = orgState.castRoleUid
+  if castRoleUid and self.battleEngine:GetObj(castRoleUid) then
+    return castRoleUid
+  end
+  local newCard = newCards[1]
+  local ownerUid = newCard and newCard.owner and newCard.owner.uid
+  if ownerUid and self.battleEngine:GetObj(ownerUid) then
+    return ownerUid
+  end
+end
+
 function BECopyCard:CopyState(originCard, newCards, copyType, onlyExistState)
   if not newCards or next(newCards) == nil then
     return
@@ -39,6 +51,7 @@ function BECopyCard:CopyState(originCard, newCards, copyType, onlyExistState)
             targets = newCards,
             params = params,
             cmdServer = self.cmdServer,
+            castRoleUid = self:GetCopyStateCastRoleUid(orgState, newCards),
             source = table.deepclone(orgState.source),
             noDirectCmd = true
           }

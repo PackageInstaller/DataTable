@@ -18,7 +18,7 @@ local Text_PVPCollect = readonly({
     Text = "Roda da Rede"
   },
   PVPCollect_125437_UnknownName = {
-    Text = "Ecos da Mansão"
+    Text = "Memórias da mansão"
   },
   PVPCollect_129562_UnknownName = {
     Text = "Fogos de artifício de fim de ano"
@@ -41,8 +41,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "Texto temporário"
   },
-  PVPCollect_149734_UnknownName = {
+  PVPCollect_152050_UnknownName = {
     Text = "Novo Capítulo Persistente"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "Mal Nascido da Noite"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "Texto temporário"
   },
   PVPCollect_18229_UnknownName = {
     Text = "Funeral imortal"

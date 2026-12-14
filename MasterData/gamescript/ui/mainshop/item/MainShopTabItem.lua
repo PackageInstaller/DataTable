@@ -63,13 +63,11 @@ function MainShopTabItem:OnBind(binder)
     end
   end)
   binder:BindToVisible(self.ui.Group_Normal, function()
-    do return MainShopDataUtils.GetFeatrueUnlockByMainShopTypeTag end
-    return MainShopDataUtils.GetFeatrueUnlockByMainShopTypeTag, self.typeTag
+    return MainShopDataUtils.GetFeatrueUnlockByMainShopTypeTag(self.typeTag)
   end)
   if self.typeTag then
     binder:BindComponent(RedDotComponent(self.ui.Com_RedDot, CommonDefine.RedDotType.Dot, nil, function()
-      do return RedPointDataUtils.GetShopTagRedData end
-      return RedPointDataUtils.GetShopTagRedData, self.typeTag
+      return RedPointDataUtils.GetShopTagRedData(self.typeTag)
     end))
   end
   if self.shopTypeCfg.TagText then
@@ -79,8 +77,7 @@ function MainShopTabItem:OnBind(binder)
   self.binder:SetActive(self.ui.UI_Main_Item_Time_End, self.typeTag == CommonDefine.MainShopTypeTag.LimitedTimeGiftBox)
   if self.typeTag == CommonDefine.MainShopTypeTag.LimitedTimeGiftBox then
     self.binder:BindComponent(MainTimeEndComp(self.ui.UI_Main_Item_Time_End, function()
-      do return end
-      return LimitTimeGiftUtils.GetShortestEndTime, nil
+      return LimitTimeGiftUtils.GetShortestEndTime()
     end))
   end
 end

@@ -292,8 +292,7 @@ end
 
 function AwakerTrinketListComp:BindTrinketSuitGatherAll(binder)
   binder:BindToVisible(self.ui.Image_Finish, function()
-    do return self.trinketModel.IsSuitGatherAll end
-    return self.trinketModel.IsSuitGatherAll, self.trinketModel
+    return self.trinketModel:IsSuitGatherAll()
   end)
   binder:BindToImage(self.ui.Image_Finish, function()
     local isGatherAll = self.trinketModel:IsSuitGatherAll()

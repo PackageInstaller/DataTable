@@ -210,8 +210,7 @@ function DBGTeamFightWeaponItem:_CheckIsBan()
   if not checkweaponTid or self.teamSlot == CommonDefine.TeamAssign.MaxBattleNum and self.model:GetAssistAwaker() then
     return false
   end
-  do return self.model.CheckWeaponIsFighted, self.model end
-  return self.model.CheckWeaponIsFighted, self.model, checkweaponTid
+  return self.model:CheckWeaponIsFighted(checkweaponTid)
 end
 
 function DBGTeamFightWeaponItem:_OnBindLockState(binder)
@@ -223,8 +222,7 @@ function DBGTeamFightWeaponItem:_OnBindInvalidState(binder)
     if self.model:IsAbyssChallenge() then
       return false
     end
-    do return self._CheckNotEffect end
-    return self._CheckNotEffect, self
+    return self:_CheckNotEffect()
   end)
 end
 
@@ -233,8 +231,7 @@ function DBGTeamFightWeaponItem:_OnBindBanState(binder)
     if self.model:IsAbyssChallenge() then
       return self:_CheckIsBan() or self:_CheckNotEffect()
     end
-    do return self._CheckIsBan end
-    return self._CheckIsBan, self
+    return self:_CheckIsBan()
   end)
 end
 
@@ -261,8 +258,7 @@ function DBGTeamFightWeaponItem:_GetAssistAwakerWeaponSlotData()
   end
   if self.teamSlot == CommonDefine.TeamAssign.MaxBattleNum and self.model:GetAssistAwaker() then
     local assistAwakerData = self.model:GetAssistAwaker()
-    do return AwakerDataUtils.GetWeaponSlotDataWithType, assistAwakerData end
-    return AwakerDataUtils.GetWeaponSlotDataWithType, assistAwakerData, self.weaponSlot
+    return AwakerDataUtils.GetWeaponSlotDataWithType(assistAwakerData, self.weaponSlot)
   end
   return nil
 end

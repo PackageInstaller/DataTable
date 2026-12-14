@@ -13,8 +13,15 @@ function ShortCutKeyManager:Awake(binder)
   self.extraDealFuncs = {}
   self._shortCutsInCdMap = {}
   self.isRecordingShortCut = false
+  self._watchKeysDirty = true
+  self._settingWatchReady = false
+  self._watchCtrlKeys = {}
+  self._watchNormalKeys = {}
   binder:BindEvent(EventMgr.Instance.ShortCutRecording, function(isRecording)
     self.isRecordingShortCut = isRecording
+  end)
+  binder:BindEvent(EventMgr.Instance.ShortCutChange, function()
+    self:MarkWatchKeysDirty()
   end)
   self.isSteam = false
   if Z1Const.IsSteam and Z1Const.IsSteam() then
@@ -29,7 +36,18 @@ function ShortCutKeyManager:Update()
   if not supportShortCutKey then
     return
   end
-  local ctrlKeys, normalKeys = ShortCutKeys.GetPressKeyCodeStrs()
+  if self._watchKeysDirty or not self._settingWatchReady then
+    if SettingManager.Instance then
+      self._settingWatchReady = true
+    end
+    self:_RebuildWatchKeys()
+  end
+  local scanAll = self.isRecordingShortCut
+  if scanAll then
+  end
+  if scanAll then
+  end
+  local ctrlKeys, normalKeys = ShortCutKeys.GetPressKeyCodeStrs(self._watchNormalKeys, self._watchCtrlKeys, scanAll)
   if 0 == #ctrlKeys and 0 == #normalKeys then
     return
   end
@@ -86,15 +104,23 @@ function ShortCutKeyManager:TriggerShortCut(keyName, triggerFunc, shortCutComp, 
   if not keyName or not triggerFunc then
     return
   end
+  extraParam = extraParam or {}
   if self._shortCutsInCdMap[keyName] then
     return
   end
-  extraParam = extraParam or {}
+  if bg.battleRender and bg.battleRender.battleFinished then
+    return
+  end
   if bg.battleRender and bg.battleRender:IsBattleActionShortCutBlocked() and not extraParam.withoutForwardPanel then
     return
   end
-  if not bg.isPVP_TRAIN and bg.battlePanel and not extraParam.withoutForwardPanel and not UIManager.Instance:GetWindow(Urls.BattleCardPreviewPanel) and UIManager.Instance:HaveForwardPanel(bg.battlePanel) then
-    return
+  if not bg.isPVP_TRAIN and bg.battlePanel and not extraParam.withoutForwardPanel then
+    if self:_IsBattleCardDisplayBlocking() then
+      return
+    end
+    if not UIManager.Instance:GetWindow(Urls.BattleCardPreviewPanel) and UIManager.Instance:HaveForwardPanel(bg.battlePanel) then
+      return
+    end
   end
   if shortCutComp then
     if not shortCutComp.parentGo.activeInHierarchy then
@@ -111,16 +137,67 @@ function ShortCutKeyManager:TriggerShortCut(keyName, triggerFunc, shortCutComp, 
   triggerFunc()
 end
 
+function ShortCutKeyManager:_IsBattleCardDisplayBlocking()
+  local panel = UIManager.Instance:GetWindow(Urls.FuncBattleCardDisplayPanel)
+  return nil ~= panel and panel:IsRendering() == true
+end
+
 function ShortCutKeyManager:DoExtraDealFunc(shortcuts)
   for func, _ in pairs(self.extraDealFuncs) do
     func(shortcuts)
   end
 end
 
+function ShortCutKeyManager:MarkWatchKeysDirty()
+  self._watchKeysDirty = true
+end
+
+function ShortCutKeyManager:_RebuildWatchKeys()
+  self._watchKeysDirty = false
+  local ctrlSet = {}
+  local normalSet = {}
+  
+  local function addShortcut(shortcutStr)
+    local ctrlKeys, normalKeys = ShortCutKeys.GetKeysFromShortcut(shortcutStr)
+    for i = 1, #ctrlKeys do
+      ctrlSet[ctrlKeys[i]] = true
+    end
+    for i = 1, #normalKeys do
+      normalSet[normalKeys[i]] = true
+    end
+  end
+  
+  for shortcutStr, callbacks in pairs(self._shortCutsCallbacks) do
+    if callbacks and #callbacks > 0 then
+      addShortcut(shortcutStr)
+    end
+  end
+  addShortcut("Alt+Enter")
+  if SettingManager.Instance then
+    local settingStrs = SettingManager.Instance:GetAllBoundShortcutStrs()
+    for i = 1, #settingStrs do
+      addShortcut(settingStrs[i])
+    end
+  end
+  local watchCtrlKeys = {}
+  for _, key in ipairs(ShortCutKeys.CtrlKeys) do
+    if ctrlSet[key] then
+      watchCtrlKeys[#watchCtrlKeys + 1] = key
+    end
+  end
+  local watchNormalKeys = {}
+  for key, _ in pairs(normalSet) do
+    watchNormalKeys[#watchNormalKeys + 1] = key
+  end
+  self._watchCtrlKeys = watchCtrlKeys
+  self._watchNormalKeys = watchNormalKeys
+end
+
 function ShortCutKeyManager:Register(keyCodeStr, callback)
   keyCodeStr = keyCodeStr:upper()
   self._shortCutsCallbacks[keyCodeStr] = self._shortCutsCallbacks[keyCodeStr] or {}
   table.insert(self._shortCutsCallbacks[keyCodeStr], callback)
+  self:MarkWatchKeysDirty()
 end
 
 function ShortCutKeyManager:UnRegister(keyCodeStr, callback)
@@ -135,6 +212,7 @@ function ShortCutKeyManager:UnRegister(keyCodeStr, callback)
   if 0 == #callbacks then
     self._shortCutsCallbacks[keyCodeStr] = nil
   end
+  self:MarkWatchKeysDirty()
 end
 
 function ShortCutKeyManager:RegisterExtraDealFunc(func)

@@ -3,7 +3,15 @@ RankRailWayView.uiResCls = UI_Dungeons_Popup_RailWayRankResource
 local Vector3 = CS.UnityEngine.Vector3
 local SeasonGameplayType = CommonDefine.SeasonGameplayType
 local Strategy = SeasonRankStrategy.RailWay
-local TabKey = {Rank = "Rank", RankAward = "RankAward"}
+local TabKeys = {
+  Rank = "Rank",
+  RankAward = "RankAward",
+  RankAttention = "RankAttention"
+}
+local RankTypeMap = {
+  [TabKeys.Rank] = RankDefine.RankType.SeasonRoRailWay,
+  [TabKeys.RankAttention] = RankDefine.RankType.FriendSeasonRoRailWay
+}
 
 function RankRailWayView:ctor(viewData)
   Super.ctor(self)
@@ -25,7 +33,7 @@ function RankRailWayView:OnEnterView()
   self:_InitSeasonState()
   self:_CheckAndShowFirstLoadTip()
   self:_RequestRankPage()
-  self:_SwitchTab(TabKey.Rank)
+  self:_SwitchTab(TabKeys.Rank)
   self:_RefreshRankListSettlementNotice()
 end
 
@@ -36,25 +44,31 @@ function RankRailWayView:RegisterEvents()
   end
   if self.ui.Btn_Rank then
     self:AddButtonClickListener(self.ui.Btn_Rank, function()
-      self:_SwitchTab(TabKey.Rank)
+      self:_SwitchTab(TabKeys.Rank)
     end)
   end
   if self.ui.Btn_RankAward then
     self:AddButtonClickListener(self.ui.Btn_RankAward, function()
-      self:_SwitchTab(TabKey.RankAward)
+      self:_SwitchTab(TabKeys.RankAward)
+    end)
+  end
+  if self.ui.Btn_Attention then
+    self:AddButtonClickListener(self.ui.Btn_Attention, function()
+      self:_SwitchTab(TabKeys.RankAttention)
     end)
   end
   self:BindEvent(EventMgr.Instance.RankUpdate, System.fn(self, self._OnRankUpdate))
 end
 
 function RankRailWayView:_RefreshTabButtonState()
-  local rankBtnState = self._curTab == TabKey.Rank
-  local awardBtnState = self._curTab == TabKey.RankAward
   if self.ui.Btn_Rank then
-    self:SetButtonChosen(self.ui.Btn_Rank, rankBtnState)
+    self:SetButtonChosen(self.ui.Btn_Rank, self._curTab == TabKeys.Rank)
   end
   if self.ui.Btn_RankAward then
-    self:SetButtonChosen(self.ui.Btn_RankAward, awardBtnState)
+    self:SetButtonChosen(self.ui.Btn_RankAward, self._curTab == TabKeys.RankAward)
+  end
+  if self.ui.Btn_Attention then
+    self:SetButtonChosen(self.ui.Btn_Attention, self._curTab == TabKeys.RankAttention)
   end
 end
 
@@ -64,7 +78,8 @@ function RankRailWayView:_InitViewData(viewData)
   self._histSeasonCfgList = {}
   self._selectRankType = viewData and viewData.selectRankType or nil
   self._rankUidList = {}
-  self._curTab = TabKey.Rank
+  self._curTab = TabKeys.Rank
+  self._lastReqRankType = nil
 end
 
 function RankRailWayView:_GetRailWayRankSubTid()
@@ -79,6 +94,10 @@ function RankRailWayView:_UpdateRankUidList()
   self._rankUidList = RankModel.Instance:GetRankListData(self._rankType, self:_GetRailWayRankSubTid()) or {}
 end
 
+function RankRailWayView:_GetCurRankType()
+  return RankTypeMap[self._curTab] or RankTypeMap[TabKeys.Rank]
+end
+
 function RankRailWayView:_DoRequestRankData(startIndex, count, onSuccess, onFail)
   local rankType = self._rankType
   local subTid = self:_GetRailWayRankSubTid()
@@ -91,6 +110,7 @@ function RankRailWayView:_DoRequestRankData(startIndex, count, onSuccess, onFail
     onFail()
     return
   end
+  self._lastReqRankType = rankType
   RankController.Instance:QueryRankData(rankType, subTid, startIndex, count, onSuccess, nil, onFail)
 end
 
@@ -195,25 +215,38 @@ end
 
 function RankRailWayView:_SwitchTab(tabKey)
   self._curTab = tabKey
-  local isRank = tabKey == TabKey.Rank
-  local isAward = tabKey == TabKey.RankAward
+  local isRank = RankTypeMap[tabKey]
+  local isModeSwitch = false
+  if isRank then
+    isModeSwitch = self._lastReqRankType ~= self:_GetCurRankType()
+    if isModeSwitch then
+      self._rankType = self:_GetCurRankType()
+      RankModel.Instance:ClearRank(self._rankType, self:_GetRailWayRankSubTid())
+      self:_ResetRankPagination()
+    end
+  end
   self:SetActive(self.ui.Group_Rank, isRank)
-  self:SetActive(self.ui.Group_RankAward, isAward)
+  self:SetActive(self.ui.Group_RankAward, not isRank)
   self:_RefreshTabButtonState()
   self:_RefreshEmptyState()
   if isRank then
     self:_RefreshView()
-  elseif isAward then
+  else
     self:_RefreshRankAwardList()
   end
   self:_RefreshRankListSettlementNotice()
+  if isModeSwitch then
+    self:_CheckAndShowFirstLoadTip()
+    self:_RequestRankPage()
+    self:_ResetRankScroll(self._rankListView)
+  end
 end
 
 function RankRailWayView:_RefreshRankListSettlementNotice()
   if not self.ui.Text_Tip then
     return
   end
-  local isAwardTab = self._curTab == TabKey.RankAward
+  local isAwardTab = self._curTab == TabKeys.RankAward
   if isAwardTab then
     local currentSeasonTid = SeasonRankStrategy.GetCurrentSeasonTid(Strategy)
     local endTime = SeasonRankStrategy.GetSeasonEndTime(Strategy, currentSeasonTid)
@@ -296,8 +329,9 @@ end
 
 function RankRailWayView:_BuildRankAwardRuleModel()
   local currentSeasonTid = SeasonRotationModel.Instance:GetSeasonId(SeasonGameplayType.ConsciousnessRailway)
-  local totalNum = RankModel.Instance:GetRankLengthData(self._rankType, currentSeasonTid) or #self._rankUidList or 0
-  local rankMO = RankModel.Instance:GetSelfRankData(self._rankType, currentSeasonTid)
+  local fullRankType = RankTypeMap[TabKeys.Rank]
+  local totalNum = RankModel.Instance:GetRankParticipantCnt(fullRankType, currentSeasonTid) or #self._rankUidList or 0
+  local rankMO = RankModel.Instance:GetSelfRankData(fullRankType, currentSeasonTid)
   local rewardRankIndex = 0
   if rankMO then
     rewardRankIndex = rankMO:GetRewardRankIndex() or 0
@@ -305,15 +339,14 @@ function RankRailWayView:_BuildRankAwardRuleModel()
   if rewardRankIndex <= 0 then
     rewardRankIndex = rankMO and (rankMO:GetRank() or 0) or 0
   end
-  do return SeasonRankStrategy.BuildRankRangesModel, self._rankAwardShowData, totalNum end
-  return SeasonRankStrategy.BuildRankRangesModel, self._rankAwardShowData, totalNum, rewardRankIndex
+  return SeasonRankStrategy.BuildRankRangesModel(self._rankAwardShowData, totalNum, rewardRankIndex)
 end
 
 function RankRailWayView:_RefreshEmptyState()
   if self._rankIsRequesting then
     return
   end
-  local isShowNull = self._curTab == TabKey.Rank and 0 == table.length(self._rankUidList)
+  local isShowNull = RankTypeMap[self._curTab] and 0 == table.length(self._rankUidList)
   self:SetActive(self.ui.Group_Null_Black, isShowNull)
   if isShowNull and self.ui.Text_C_NoTask then
     self:SetText(self.ui.Text_C_NoTask, LT.Text("RankDataNull"))

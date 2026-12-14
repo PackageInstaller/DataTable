@@ -73,8 +73,7 @@ local function runEffect(self, ...)
     if rawget(self, E_ON_SCHEDULER) then
       return nil
     else
-      do return rawget(self, E_FUNC), ... end
-      return rawget(self, E_FUNC), ...
+      return rawget(self, E_FUNC)(...)
     end
   end
   if not array_includes(effectStack, self) then

@@ -93,16 +93,14 @@ function BezierUtils.CalculateCubicSpeed(points, u)
   local sx = points[2].x - 2.0 * points[1].x + u * 2.0 * (points[1].x + points[3].x - points[2].x)
   local sy = points[2].y - 2.0 * points[1].y + u * 2.0 * (points[1].y + points[3].y - points[2].y)
   local sz = points[2].z - 2.0 * points[1].z + u * 2.0 * (points[1].z + points[3].z - points[2].z)
-  do return math.sqrt end
-  return math.sqrt, sx * sx + sy * sy + sz * sz, sz * sz
+  return math.sqrt(sx * sx + sy * sy + sz * sz)
 end
 
 function BezierUtils.CalculateQuadSpeed(points, u)
   local sx = BezierUtils.CalculateQuadSpeedValue(points[1].x, points[2].x, points[3].x, points[4].x, u)
   local sy = BezierUtils.CalculateQuadSpeedValue(points[1].y, points[2].y, points[3].y, points[4].y, u)
   local sz = BezierUtils.CalculateQuadSpeedValue(points[1].z, points[2].z, points[3].z, points[4].z, u)
-  do return math.sqrt end
-  return math.sqrt, sx * sx + sy * sy + sz * sz, sz * sz, points[4].z, u
+  return math.sqrt(sx * sx + sy * sy + sz * sz)
 end
 
 function BezierUtils.CalculateQuadSpeedValue(v1, v2, v3, v4, u)

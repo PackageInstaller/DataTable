@@ -150,15 +150,12 @@ function CopyStoryGuideView:FillChapterStageCell(cellGO, stageChapterText, seque
   local function GetMainCopyName()
     if stageChapterText == StoryDefine.MainCopyPanelChapter.Morimens then
       if 9 == sequence then
-        do return LT.Text end
-        return LT.Text, "MainLines_Chapter9", nil
+        return LT.Text("MainLines_Chapter9")
       elseif 0 == sequence then
-        do return LT.Text end
-        return LT.Text, "MainLines_Chapter0", nil
+        return LT.Text("MainLines_Chapter0")
       end
     end
-    do return LT.Textf, "MainLines_Chapterx" end
-    return LT.Textf, "MainLines_Chapterx", sequence
+    return LT.Textf("MainLines_Chapterx", sequence)
   end
   
   self:SetText(cellUI.Text_Name, GetMainCopyName())

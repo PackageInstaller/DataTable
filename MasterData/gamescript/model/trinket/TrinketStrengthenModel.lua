@@ -2,9 +2,10 @@ local ItemType = CommonDefine.ItemType
 local JuniorMoney = CommonDefine.CurrencyType.JuniorMoney
 local SeniorMoney = CommonDefine.CurrencyType.SeniorMoney
 
-local function createTrinketStrengthenModelState(strengthedType, trinketUid)
+local function createTrinketStrengthenModelState(strengthedType, trinketUid, recAwakerTid)
   local state = {}
   state.trinketUid = trinketUid or 0
+  state.recAwakerTid = recAwakerTid or 0
   
   function state.trinketTid()
     local itemData = state:GetItemData(state.trinketUid)
@@ -21,8 +22,7 @@ local function createTrinketStrengthenModelState(strengthedType, trinketUid)
   
   function state.trinketUpgradeCostItem()
     local targetLevel = state.trinketUpgradeLevel
-    do return state.GetTrinketUpgradeItemCost, state end
-    return state.GetTrinketUpgradeItemCost, state, targetLevel
+    return state:GetTrinketUpgradeItemCost(targetLevel)
   end
   
   function state.trinketCurrLevel()
@@ -74,23 +74,19 @@ local function createTrinketStrengthenModelState(strengthedType, trinketUid)
   
   function state.trinketUpgradeNeedMoney()
     local targetLevel = state.trinketUpgradeLevel
-    do return state.GetTrinketUpgradeMoneyCost, state end
-    return state.GetTrinketUpgradeMoneyCost, state, targetLevel
+    return state:GetTrinketUpgradeMoneyCost(targetLevel)
   end
   
   function state.trinketConversionMatCost()
-    do return state.GetTrinketConversionMatCost, state, state:GetCurTrinketRefineLockNum() end
-    return state.GetTrinketConversionMatCost, state, state:GetCurTrinketRefineLockNum()
+    return state:GetTrinketConversionMatCost(state:GetCurTrinketRefineLockNum())
   end
   
   function state.trinketConversionBaseMatCost()
-    do return state.GetTrinketConversionMatCost, state end
-    return state.GetTrinketConversionMatCost, state, 0
+    return state:GetTrinketConversionMatCost(0)
   end
   
   function state.trinketConversionLockMatCost()
-    do return state.GetTrinketConversionMatCost, state, (state:GetCurTrinketRefineLockNum()) end
-    return state.GetTrinketConversionMatCost, state, state:GetCurTrinketRefineLockNum(), true
+    return state:GetTrinketConversionMatCost(state:GetCurTrinketRefineLockNum(), true)
   end
   
   function state.trinketConversionMoneyCost()
@@ -154,8 +150,7 @@ local function createTrinketStrengthenModelViews(data)
   local views = {}
   
   function views:GetItemData(uid)
-    do return ItemDataUtils.GetItemByUid end
-    return ItemDataUtils.GetItemByUid, uid
+    return ItemDataUtils.GetItemByUid(uid)
   end
   
   function views:GetItemQuality(tid)
@@ -164,8 +159,7 @@ local function createTrinketStrengthenModelViews(data)
   end
   
   function views:GetItemType(tid)
-    do return ItemDataUtils.GetItemType end
-    return ItemDataUtils.GetItemType, tid
+    return ItemDataUtils.GetItemType(tid)
   end
   
   function views:IsAutoSupply()
@@ -177,8 +171,7 @@ local function createTrinketStrengthenModelViews(data)
   end
   
   function views:GetTrinketMaxLevel()
-    do return end
-    return AwakerTrinketDataUtils.GetTrinketMaxLevel
+    return AwakerTrinketDataUtils.GetTrinketMaxLevel()
   end
   
   function views:GetTrinketBaseExp(quality)
@@ -190,13 +183,11 @@ local function createTrinketStrengthenModelViews(data)
     if not tid or 0 == tid then
       return ""
     end
-    do return ItemDataUtils.GetItemStory end
-    return ItemDataUtils.GetItemStory, tid
+    return ItemDataUtils.GetItemStory(tid)
   end
   
   function views:GetTrinketUpgradeItemCost(targetLevel)
-    do return AwakerTrinketDataUtils.GetTrinketUpgradeItemCost, data.trinketCurrLevel end
-    return AwakerTrinketDataUtils.GetTrinketUpgradeItemCost, data.trinketCurrLevel, targetLevel
+    return AwakerTrinketDataUtils.GetTrinketUpgradeItemCost(data.trinketCurrLevel, targetLevel)
   end
   
   function views:GetTrinketUpgradeMoneyCost(targetLevel)
@@ -242,8 +233,7 @@ local function createTrinketStrengthenModelViews(data)
   
   function views:GetTrinketSuitConfig()
     local suitId = AwakerTrinketDataUtils.GetSuitIdByItemTid(self:GetTrinketTid())
-    do return AwakerTrinketDataUtils.GetTrinketSuitConfig end
-    return AwakerTrinketDataUtils.GetTrinketSuitConfig, suitId
+    return AwakerTrinketDataUtils.GetTrinketSuitConfig(suitId)
   end
   
   function views:GetAutoRefineMaterialPools()
@@ -394,8 +384,7 @@ local function createTrinketStrengthenModelViews(data)
     if 0 == data.trinketUid then
       return 0
     end
-    do return ItemDataUtils.GetItemOwner end
-    return ItemDataUtils.GetItemOwner, data.trinketUid
+    return ItemDataUtils.GetItemOwner(data.trinketUid)
   end
   
   function views:GetOwnerSmallIcon()
@@ -403,8 +392,23 @@ local function createTrinketStrengthenModelViews(data)
     if not ownAwaker or 0 == ownAwaker then
       return
     end
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, ownAwaker
+    return AwakerDataUtils.GetLittleIcon(ownAwaker)
+  end
+  
+  function views:GetRecAwakerTid()
+    return data.recAwakerTid or 0
+  end
+  
+  function views:GetRecAttrTidMap()
+    return AwakerTrinketDataUtils.GetRecommendAttrTidMap(self:GetRecAwakerTid())
+  end
+  
+  function views:GetRecAwakerSmallIcon()
+    local recAwaker = self:GetRecAwakerTid()
+    if not recAwaker or 0 == recAwaker then
+      return
+    end
+    return AwakerDataUtils.GetLittleIcon(recAwaker)
   end
   
   function views:GetTrinketIcon()
@@ -412,8 +416,7 @@ local function createTrinketStrengthenModelViews(data)
     if 0 == tId then
       return ""
     end
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, tId
+    return ItemDataUtils.GetItemIcon(tId)
   end
   
   function views:GetTrinketName()
@@ -459,8 +462,7 @@ local function createTrinketStrengthenModelViews(data)
   end
   
   function views:GetSortTypeName(sortType)
-    do return AwakerTrinketDataUtils.GetSortTypeName end
-    return AwakerTrinketDataUtils.GetSortTypeName, sortType
+    return AwakerTrinketDataUtils.GetSortTypeName(sortType)
   end
   
   function views:GetSortOrderName(order)
@@ -471,13 +473,11 @@ local function createTrinketStrengthenModelViews(data)
     if order == CommonDefine.SortOrder.Descend then
       key = "ActorString_Sort_Descend"
     end
-    do return LT.Text end
-    return LT.Text, key
+    return LT.Text(key)
   end
   
   function views:GetWeaponSortTypeName(sortType)
-    do return AwakerTrinketDataUtils.GetWeaponSortTypeName end
-    return AwakerTrinketDataUtils.GetWeaponSortTypeName, sortType
+    return AwakerTrinketDataUtils.GetWeaponSortTypeName(sortType)
   end
   
   function views:GetUpgradeCurrencyType()
@@ -494,8 +494,7 @@ local function createTrinketStrengthenModelViews(data)
   end
   
   function views:GetTrinketMainAttrValue(currLevel, attrId)
-    do return AwakerTrinketDataUtils.GetTrinketMainAttrValue, currLevel end
-    return AwakerTrinketDataUtils.GetTrinketMainAttrValue, currLevel, attrId
+    return AwakerTrinketDataUtils.GetTrinketMainAttrValue(currLevel, attrId)
   end
   
   function views:IsConversionAttrLocked(uid)
@@ -623,8 +622,7 @@ local function createTrinketStrengthenModelViews(data)
   end
   
   function views:GetTrinketConversionConfirmGiveUpLevel()
-    do return DT.GetConstant end
-    return DT.GetConstant, "TrinketRefineGiveUpConfirm"
+    return DT.GetConstant("TrinketRefineGiveUpConfirm")
   end
   
   function views:IsTrinketConversionMatEnough()
@@ -717,6 +715,10 @@ local function createTrinketStrengthenModelActions(data)
     data.updateGradeType = CommonDefine.TrinketUpgradeType.One
   end
   
+  function actions:SetRecAwakerTid(awakerTid)
+    data.recAwakerTid = awakerTid or 0
+  end
+  
   function actions:SetTrinketUid(trinketUid)
     data.trinketUid = trinketUid or 0
   end
@@ -805,7 +807,7 @@ local function createTrinketStrengthenModelActions(data)
           itemTid = exchangdItemId,
           itemList = {exchangdItemId, 1}
         }
-        UIManager.Instance:Reopen(Urls.MainShopSingleBuyConfirmPanel, {
+        UIManager.Instance:Reopen(Urls.MainShopSingleBuyConfirmView, {
           itemId = costItemId,
           shopItemData = shopItemData,
           maxNum = 10,

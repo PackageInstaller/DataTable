@@ -41,8 +41,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "임시 텍스트"
   },
-  PVPCollect_149734_UnknownName = {
-    Text = "영속 새 챕터"
+  PVPCollect_152050_UnknownName = {
+    Text = "끝없이 쓰여지는 새 장"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "밤에서 태어난 악"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "임시 텍스트"
   },
   PVPCollect_18229_UnknownName = {
     Text = "불멸의 장례식"

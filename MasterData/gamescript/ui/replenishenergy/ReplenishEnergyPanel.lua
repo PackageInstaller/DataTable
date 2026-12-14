@@ -13,12 +13,10 @@ function ReplenishEnergyPanel:OnBind(binder)
   self.model = model
   self:_BindEnergeRestoreInfo()
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, "ReplenishEnergy_Title"
+    return LT.Text("ReplenishEnergy_Title")
   end)
   binder:BindToText(self.ui.Text_Supplement, function()
-    do return LT.Text end
-    return LT.Text, "ReplenishEnergy_Supplement"
+    return LT.Text("ReplenishEnergy_Supplement")
   end)
   binder:BindToText(self.ui.Text_Auto, function()
     local recoverLimit = PlayerDataUtils.GetEnergyNaturalRecoverLimit(DataCenter.playerData.DRole.level)
@@ -26,12 +24,10 @@ function ReplenishEnergyPanel:OnBind(binder)
     return recoverLimit > itemNum and LT.Text("EnergyCommonAutoRecoverTips") or LT.Text("EnergyOverAutoRecoverTips")
   end)
   binder:BindToText(self.ui.Text_Frequency, function()
-    do return self.model.GetFrequencyDesc end
-    return self.model.GetFrequencyDesc, self.model
+    return self.model:GetFrequencyDesc()
   end)
   binder:BindToText(self.ui.Text_Prompt, function()
-    do return self.model.GetPromptDesc end
-    return self.model.GetPromptDesc, self.model
+    return self.model:GetPromptDesc()
   end)
   binder:BindButtonClick(self.ui.Btn_Confirm, System.fn(self, self.OnClickConfirm))
   binder:BindButtonClick(self.ui.Btn_Cancel, System.fn(self, self.Close))
@@ -65,8 +61,7 @@ function ReplenishEnergyPanel:OnBind(binder)
   binder:BindToText(self.ui.Text_Name, function()
     local tid = self.model:GetCurSelectCfgId()
     local exchangeType = self.model:GetExchangeDescType(tid)
-    do return self.GetComfirmDescByExchangeType, self end
-    return self.GetComfirmDescByExchangeType, self, exchangeType
+    return self:GetComfirmDescByExchangeType(exchangeType)
   end)
   binder:BindToVisible(self.ui.ImageZ, System.fn(self, self.CheckNeedShowRestoreInfo))
   binder:BindToVisible(self.ui.ImageE, System.fn(self, self.CheckNeedShowRestoreInfo))
@@ -148,8 +143,7 @@ function ReplenishEnergyPanel:OnClickConfirm()
         local energyItemNum = PlayerDataUtils.GetEnergyRestoreNum(DataCenter.playerData.DRole.level)
         
         if energyItemNum > 0 then
-          do return GetEnergyCheckUtils.EnergyIsOverMax end
-          return GetEnergyCheckUtils.EnergyIsOverMax, energyItemNum
+          return GetEnergyCheckUtils.EnergyIsOverMax(energyItemNum)
         else
           return false
         end

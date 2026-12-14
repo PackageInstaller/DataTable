@@ -16,7 +16,7 @@ end
 function BEBoutLimitConfirm:DoEffect()
   Super.DoEffect(self)
   local confirmReason = bc.ConfirmReason and bc.ConfirmReason.BoutLimit or 1
-  self.battleEngine.recordMgr:OnConfirm(self.uid, bc.ConfirmType.Respawn, 0, confirmReason)
+  self.battleEngine.recordMgr:OnConfirm(self.uid, bc.ConfirmType.Respawn, {lives = 0, reason = confirmReason})
   local data = {
     effectUid = self.uid,
     isReliveChoose = true,
@@ -40,8 +40,7 @@ function BEBoutLimitConfirm:OnConfirm(msgData)
     end
   end
   self.battleEngine:ActiveBattleEnd(enemyCamp)
-  do return self.AfterEffect end
-  return self.AfterEffect, self, enemyCamp, player.camp
+  return self:AfterEffect()
 end
 
 return BEBoutLimitConfirm

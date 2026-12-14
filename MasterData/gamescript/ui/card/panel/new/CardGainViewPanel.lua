@@ -15,8 +15,7 @@ function CardGainViewPanel:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Confirm, System.fn(self, self.OnClickGain), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Event_SelectCard_String_1"
+    return LT.Text("Event_SelectCard_String_1")
   end)
   if self.tid then
     self.tips.value = CardDataUtils.GetCardKeywordTips(self.tid)

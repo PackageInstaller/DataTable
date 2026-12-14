@@ -3,58 +3,58 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_AwakerPotency = readonly({
   AwakerPotency_122465_PotencyName = {
-    Text = "Phát triển nhân cách"
+    Text = "Khởi Linh"
   },
   AwakerPotency_122466_PotencyDesc = {
-    Text = "Mouchette bản thân, vòng mệnh, giao ước mỗi có 1% kháng cự tử vong sẽ tăng 0.15% tỉ lệ chí mạng và sát thương chí mạng. Mỗi lần kích hoạt kháng cự tử vong, sát thương chí mạng do \"Lữ Khách Sương Mù\" cung cấp trong trận chiến này sẽ tăng gấp đôi."
+    Text = "Với mỗi 1% Kháng Tử mà bản thân Mouchette, Luân Mệnh và Khế Ước có được, tăng 0.15% Tỉ Lệ Chí Mạng và Sát Thương Chí Mạng. Mỗi lần kích hoạt Kháng Tử, Sát Thương Chí Mạng do \"Lữ Khách Vùng Sương Mù\" cung cấp trong trận chiến này sẽ tăng gấp đôi."
   },
   AwakerPotency_122466_PotencyName = {
-    Text = "Người lữ hành vùng sương mù"
+    Text = "Lữ Khách Vùng Sương Mù"
   },
   AwakerPotency_122467_PotencyName = {
-    Text = "Phát triển nhân cách"
+    Text = "Khởi Linh"
   },
   AwakerPotency_122468_PotencyName = {
-    Text = "Phát triển nhân cách"
+    Text = "Khởi Linh"
   },
   AwakerPotency_122469_PotencyName = {
-    Text = "Phát triển nhân cách"
+    Text = "Khởi Linh"
   },
   AwakerPotency_122470_PotencyName = {
-    Text = "Phát triển nhân cách"
+    Text = "Khởi Linh"
   },
   AwakerPotency_122471_PotencyDesc = {
-    Text = "\"Nổ nhân gian\" tạo ra 1 bản sao tạm thời của các \"đánh\" khác với lần trước đã đánh ra và giảm tiêu thụ sức tính toán -1."
+    Text = "\"Bộc Phá Nhân Gian\" tạo ra 1 bản sao tạm thời của lá \"Đánh\" gần nhất đã chơi với Điểm Tính Toán -1."
   },
   AwakerPotency_122471_PotencyName = {
-    Text = "Quá khứ không thể quay lại"
+    Text = "Quá Khứ Xa Vời"
   },
   AwakerPotency_122472_PotencyName = {
-    Text = "Phát triển nhân cách"
+    Text = "Khởi Linh"
   },
   AwakerPotency_122473_PotencyName = {
-    Text = "Phát triển nhân cách"
+    Text = "Khởi Linh"
   },
   AwakerPotency_122474_PotencyDesc = {
-    Text = "\"Lấp Lánh☆Cuồng Phong\" làm số lần gây thương của Mộc Hạ trong lượt này +1."
+    Text = "\"Cuồng Phong☆Lấp Lánh\" làm số lần gây sát thương của Mouchette trong lượt này +1."
   },
   AwakerPotency_122474_PotencyName = {
-    Text = "Phá ra một tương lai"
+    Text = "Tương Lai Từ Phát Bổ"
   },
   AwakerPotency_122475_PotencyDesc = {
     Text = "Số lần gây thương +1, mỗi lần kích hoạt \"kháng cự tử vong\" trong trận đấu này sẽ thêm +1. Khiến \"Tác động bão\" tiếp theo được chơi có Giá trị Điểm tính toán cơ bản trở thành 0. Nếu là lần đầu tiên sử dụng trong trận đấu này, sẽ \"Hôn mê\" toàn bộ kẻ địch."
   },
   AwakerPotency_122475_PotencyName = {
-    Text = "Thế giới bão tố lớn sụp đổ☆!"
+    Text = "Cuồng Phông☆Hủy Diệt!"
   },
   AwakerPotency_122476_PotencyName = {
-    Text = "Phát triển nhân cách"
+    Text = "Khởi Linh"
   },
   AwakerPotency_122477_PotencyName = {
-    Text = "Phát triển nhân cách"
+    Text = "Khởi Linh"
   },
   AwakerPotency_122478_PotencyName = {
-    Text = "Phát triển nhân cách"
+    Text = "Khởi Linh"
   },
   AwakerPotency_122479_PotencyDesc = {
     Text = "Linh Tri Giác Tỉnh \"Vụ Mạch Vùng Sương\"được cường hóa, khi đánh ra sẽ tạo thêm 1 lá\"Nhân Gian Bộc Phá\" tạm thời và khiến tiêu hao toán lực của 2 lá\"Nhân Gian Bộc Phá\" này trở thành 0. Giới hạn số lần kích hoạt mỗi lượt của thiên phú\"Cuộc Gặp Kịch Tính\" của Moxia tăng lên 5."
@@ -139,7 +139,7 @@ local Text_AwakerPotency = readonly({
     Text = "cười ha hả chơi đùa"
   },
   AwakerPotency_13060_PotencyDesc = {
-    Text = "\"đổi chỗ tương đương\" hiệu ứng hồi phục sức sống cơ bản và hồi phục sức sống khi bỏ bài tăng 20%, mỗi lần bỏ 1 lá bài, hồi thêm sức sống và nhận lá chắn tương ứng."
+    Text = "Hiệu ứng Hồi phục sinh lực cơ bản và Hồi phục sinh lực khi bỏ bài của \"trao đổi tương đương\" tăng 20%, mỗi khi bỏ 1 lá bài, Hồi phục sinh lực thêm, đồng thời nhận lượng lá chắn tương đương."
   },
   AwakerPotency_13060_PotencyName = {
     Text = "Escapar khỏi cái chết"
@@ -803,7 +803,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_13200_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>:lần cơn thịnh nộ bùng phát này số lần gây thương tăng gấp ba. Sau 5 lần sử dụng thẻ lệnh của Kassia, nhận được lực lượng tăng 10% sức tấn công."
+    Text = "bùng nổ siêu giới hạn:lần cơn thịnh nộ bùng phát này số lần gây thương tăng gấp ba. Sau 5 lần sử dụng thẻ lệnh của Kassia, nhận được lực lượng tăng 10% sức tấn công."
   },
   AwakerPotency_13200_PotencyName = {
     Text = "Cười thả ga"
@@ -1299,7 +1299,7 @@ local Text_AwakerPotency = readonly({
     Text = "Khởi Linh"
   },
   AwakerPotency_13271_PotencyDesc = {
-    Text = "Khiến 3 Thẻ Lệnh tiếp theo của Sorel có hiệu lực 2 lần. Mỗi lần gây thương từ tuyệt chiêu, cuối lượt sẽ hồi phục sức sống tương đương với [Arg1]% Sinh Lực."
+    Text = "Khiến 3 thẻ lệnh tiếp theo của Sorrel có hiệu lực 2 lần. Mỗi lần Bùng nổ này gây 1 lần sát thương, khi kết thúc hiệp sẽ Hồi phục sinh lực tương đương [Arg1]% Thể chất."
   },
   AwakerPotency_13271_PotencyName = {
     Text = "Vạn Đóa Hồng Tham Vọng"
@@ -1392,7 +1392,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_13295_PotencyDesc = {
-    Text = "Sẽ đưa <DerivativeCardKeywords_43:「món ăn kỳ diệu」> vào cả rút bài từ bộ bài và rác bài, mỗi bên 1 lá."
+    Text = "Sẽ đưa <DerivativeCardKeywords_43:\"món ăn kỳ diệu\"> vào cả rút bài từ bộ bài và rác bài, mỗi bên 1 lá."
   },
   AwakerPotency_13295_PotencyName = {
     Text = "Bữa ăn thịnh soạn"
@@ -2083,7 +2083,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_13471_PotencyDesc = {
-    Text = "Hiệu ứng tăng lá chắn hiện tại 50% trở thành bỏ qua giới hạn lá chắn tối đa, bội số kích hoạt phản công tăng lên 500%."
+    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>:Hiệu ứng tăng phần trăm lá chắn có thể bỏ qua giới hạn lá chắn, hệ số phản công khi kích hoạt tăng lên 500%."
   },
   AwakerPotency_13471_PotencyName = {
     Text = "Động cơ khởi động!"
@@ -2170,7 +2170,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_13495_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>: Nâng cấp tất cả \"Lửa Xanh\" và \"Ngọn lửa xanh bị hư hỏng\" trong Tay thành \"Ngọn Lửa Xanh Của Sự Diệt Vong\". Trong 3 lượt tiếp theo, mỗi lượt khi Bắt đầu lượt, lặp lại 1 lần hiệu ứng này."
+    Text = "bùng nổ siêu giới hạn: Nâng cấp tất cả \"Lửa Xanh\" và \"Ngọn lửa xanh bị hư hỏng\" trong Tay thành \"Ngọn Lửa Xanh Của Sự Diệt Vong\". Trong 3 lượt tiếp theo, mỗi lượt khi Bắt đầu lượt, lặp lại 1 lần hiệu ứng này."
   },
   AwakerPotency_13495_PotencyName = {
     Text = "Dấu hiệu tử thần đến"
@@ -2221,7 +2221,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_13509_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>: tạm thời +2 giới hạn bài tay, và đặt 2 lá \"hình thái không đều\" vào tay, Hiro nhận được 25% thương chí mạng."
+    Text = "bùng nổ siêu giới hạn: tạm thời +2 giới hạn bài tay, và đặt 2 lá \"hình thái không đều\" vào tay, Hiro nhận được 25% thương chí mạng."
   },
   AwakerPotency_13509_PotencyName = {
     Text = "máu trả máu"
@@ -2323,7 +2323,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_13536_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>: Lá chắn nhận thêm 200%, số lần gây thương tích của Orci tăng thêm 1 lần và kéo dài trong 3 lượt."
+    Text = "bùng nổ siêu giới hạn: Lá chắn nhận thêm 200%, số lần gây thương tích của Orci tăng thêm 1 lần và kéo dài trong 3 lượt."
   },
   AwakerPotency_13536_PotencyName = {
     Text = "Sự hiến dâng quyết tâm"
@@ -2588,7 +2588,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_13600_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>: thêm 2 bản sao của \"Hình Ảnh Ngàn Mặt\" vào tay, và tăng 50% sát thương cơ bản của \"đòn tấn công gãy cổ\" trong trận này."
+    Text = "bùng nổ siêu giới hạn: thêm 2 bản sao của \"Hình Ảnh Ngàn Mặt\" vào tay, và tăng 50% sát thương cơ bản của \"đòn tấn công gãy cổ\" trong trận này."
   },
   AwakerPotency_13600_PotencyName = {
     Text = "Kabut Ilusi"
@@ -2814,7 +2814,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_13673_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>:rút 2 lá thẻ lệnh không phải tấn công phòng thủ của Agrippa, giảm tiêu thụ sức tính toán của 2 lá thẻ lệnh không phải tấn công phòng thủ của Agrippa trong tay xuống 1 trong lượt này."
+    Text = "bùng nổ siêu giới hạn:rút 2 lá thẻ lệnh không phải tấn công phòng thủ của Agrippa, giảm tiêu thụ sức tính toán của 2 lá thẻ lệnh không phải tấn công phòng thủ của Agrippa trong tay xuống 1 trong lượt này."
   },
   AwakerPotency_13673_PotencyName = {
     Text = "Chủ nhân của mê cung"
@@ -3232,16 +3232,16 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_148465_PotencyDesc = {
-    Text = "Bội lệ lá chắn và sức mạnh do \"Trái tim kỵ sĩ bất diệt\" gây ra tăng 20%, mỗi lớp \"Ám Dũng\" tăng Sát thương chí mạng của Phụ Thệ·Orci thêm 10%.\nMỗi 1% Tỉ lệ chí mạng của bản thân Thể thức tỉnh, vòng mệnh, Giao ước của Phụ Thệ·Orci, bội lệ lá chắn và sức mạnh do \"Trái tim kỵ sĩ bất diệt\" gây ra tăng thêm 0.6%, mỗi lớp \"Ám Dũng\" tăng thêm Sát thương chí mạng của Phụ Thệ·Orci thêm 0.3%."
+    Text = "Tỷ lệ Khiên và Sức Mạnh tạo ra từ \"Trái Tim Bất Khuất\" tăng 10%, mỗi tầng \"Sôi Sục\" tăng 10% Sát Thương Bạo Kích cho Ogier: Tử Thệ.\nMỗi khi bản thân Thể Thức Tỉnh Ogier: Tử Thệ, Vòng Mệnh, Mật Khế có 1％ Tỷ Lệ Bạo Kích, tỷ lệ Khiên và Sức Mạnh tạo ra từ \"Trái Tim Bất Khuất\" tăng thêm 0.3%, mỗi tầng \"Sôi Sục\" tăng thêm 0.3% Sát Thương Bạo Kích cho Ogier: Tử Thệ."
   },
   AwakerPotency_148465_PotencyName = {
-    Text = "Đứng Vững Để Bảo Vệ"
+    Text = "HIên Ngang Tử Thủ"
   },
   AwakerPotency_148466_PotencyDesc = {
-    Text = "Khai mở linh trí \"Cộng sinh cùng đầm đen\" được tăng cường, Sát thương cơ bản của \"Nòng súng nhuốm tội\" tăng 100%, hưởng thêm 200% gia thành sức mạnh, hiệu ứng Tăng Khiên của \"Phòng thủ\" trở thành 100%."
+    Text = "Khai mở linh trí \"Lấy Thân Làm Khiên\" được tăng cường, Sát thương cơ bản của \"Mũi Giáo Tội Lỗi\" tăng 200%, nhận thêm 400% tăng thêm từ Sức Mạnh, hiệu ứng Tăng Khiên cơ bản của \"Phòng Thủ\" của Ogier: Tử Thệ trở thành 100%."
   },
   AwakerPotency_148466_PotencyName = {
-    Text = "Lời Thề, Như Thuở Ban Đầu"
+    Text = "Lời Thề, Tái Thiết"
   },
   AwakerPotency_148467_PotencyName = {
     Text = "Phát triển nhân cách"
@@ -3253,13 +3253,13 @@ local Text_AwakerPotency = readonly({
     Text = "Sức mạnh nhận được trở thành 3 lần."
   },
   AwakerPotency_148469_PotencyName = {
-    Text = "Lấy Ta Làm Tường"
+    Text = "Lời Thề Đến Mai Sau"
   },
   AwakerPotency_148470_PotencyDesc = {
-    Text = "Mỗi lớp \"Ám Dũng\" làm cho hiệu ứng tăng Sát thương cuối cùng của thẻ lệnh trở thành 50%, hiệu ứng tăng lá chắn và sức mạnh của \"Trái tim kỵ sĩ bất diệt\" mỗi khi tiêu thụ 1 lớp \"Ám Dũng\" trở thành 50%."
+    Text = "Hiệu ứng tăng sát thương cuối của Thẻ Lệnh theo mỗi tầng \"Sôi Sục\" đổi thành 50%, hiệu ứng tăng Khiên cơ bản và Sức Mạnh tạo ra từ \"Trái Tim Bất Khuất\" khi tiêu hao mỗi 1 tầng \"Sôi Sục\" đổi thành 50%."
   },
   AwakerPotency_148470_PotencyName = {
-    Text = "Hy Sinh Vì Đại Nghĩa"
+    Text = "Vì Nghĩa Quên Thân"
   },
   AwakerPotency_148471_PotencyName = {
     Text = "Phát triển nhân cách"
@@ -3271,13 +3271,130 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_148474_PotencyDesc = {
-    Text = "\"Đánh\" Có hiệu lực thêm 1 lần."
+    Text = "\"Đánh\" có hiệu lực thêm 1 lần. <TurnUniqueKeywords:Duy Nhất Trong Lượt>: Khi chơi \"Đánh\", rút 1 lá \"Mũi Giáo Tội Lỗi\"."
   },
   AwakerPotency_148474_PotencyName = {
-    Text = "Khắc Ghi Vì Ánh Sáng"
+    Text = "Tia Sáng Nhỏ Nhoi"
+  },
+  AwakerPotency_152482_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_152483_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_152484_PotencyDesc = {
+    Text = "Hệ số Sức mạnh vĩnh viễn nhận được từ \"Say Giấc Nơi Đồng Hoang\" tăng 50%. Tất cả nguyên liệu Thuốc được thêm hiệu ứng \"Tăng 10% sát thương chủ động hoặc thương tổn xúc tu mà tất cả kẻ địch phải chịu trong lượt này\"."
+  },
+  AwakerPotency_152484_PotencyName = {
+    Text = "Khế Ước Thần Điện"
+  },
+  AwakerPotency_152485_PotencyDesc = {
+    Text = "Khai mở linh trí \"Giấy Da Ma Pháp\" được tăng cường, Giá trị Điểm tính toán tiêu hao của \"Kỹ năng\" Vivian -1."
+  },
+  AwakerPotency_152485_PotencyName = {
+    Text = "Bình Thuốc Có Một Không Hai"
+  },
+  AwakerPotency_152486_PotencyDesc = {
+    Text = "Hồi phục Sinh lực tăng gấp 3."
+  },
+  AwakerPotency_152486_PotencyName = {
+    Text = "Tỉnh Giấc Nơi Vực Tối"
+  },
+  AwakerPotency_152487_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_152488_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_152489_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_152490_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_152491_PotencyDesc = {
+    Text = "\"Đổ Nước Sôi\" được tăng Sức mạnh +100%; cứ mỗi 1% Tỉ lệ chí mạng mà bản thân Thể thức tỉnh Vivian, vòng mệnh và Giao ước sở hữu sẽ giúp mức tăng Sức mạnh tăng thêm +5%. \"Có Gì Chế Nấy\" giúp Thể thức tỉnh được chọn nhận +10% Tỷ lệ chí mạng tạm thời; cứ mỗi 1% Tỉ lệ chí mạng mà bản thân Thể thức tỉnh Vivian, vòng mệnh và Giao ước sở hữu sẽ giúp Tỷ lệ chí mạng tạm thời của Thể thức tỉnh đó tăng thêm +0.3%. Hiệu ứng này được tăng cường bởi \"Nổi Quạu\"."
+  },
+  AwakerPotency_152491_PotencyName = {
+    Text = "Công Chúa Kế Vị"
+  },
+  AwakerPotency_152492_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_152493_PotencyDesc = {
+    Text = "Duy Nhất Trong Lượt: Sau khi Vivian chơi \"Đánh\" hoặc \"Phòng thủ\", rút 1 \"Kỹ năng\" của cô ấy, ưu tiên rút \"Kỹ năng\" chưa có trên tay."
+  },
+  AwakerPotency_152493_PotencyName = {
+    Text = "Cóc Thần Ô Uế"
+  },
+  AwakerPotency_152494_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_152495_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_152496_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_153812_PotencyDesc = {
+    Text = "Sát thương, lá chắn và hồi phục Sinh lực do Thần Vương·Tulô gây ra tạm thời tăng 35%. Chuyển thành phát hiện 3 lá Kỹ năng trong số 10 lá của Cõi hiện tại và lập tức nhận 3 Điểm tính toán."
+  },
+  AwakerPotency_153812_PotencyName = {
+    Text = "Sáng chói vô tận của tỷ triệu"
+  },
+  AwakerPotency_153813_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_153814_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_153815_PotencyDesc = {
+    Text = "\"Đánh cơ bản\" và \"Phòng thủ cơ bản\" giúp Thần Vương·Tulô nhận 3% Tỉ lệ chí mạng và Sát thương chí mạng, tối đa 30%. Khi kháng cự tử vong được kích hoạt lần đầu trong cuộc thám hiểm, đưa một lá \"Eko Quá Khứ\" vào tay."
+  },
+  AwakerPotency_153815_PotencyName = {
+    Text = "Sự tồn tại không tồn tại"
+  },
+  AwakerPotency_153816_PotencyDesc = {
+    Text = "Tỉ lệ chí mạng của \"Quỹ Đạo Sao Luân Chuyển\" và \"Đánh cơ bản\" +10%; cứ mỗi 1 Cấp độ nạp lại điên cuồng mà bản thân Thể thức tỉnh Thần Vương·Tulô, vòng mệnh và Giao ước sở hữu sẽ giúp Tỉ lệ chí mạng của \"Quỹ Đạo Sao Luân Chuyển\" và \"Đánh cơ bản\" tăng thêm 0.75%."
+  },
+  AwakerPotency_153816_PotencyName = {
+    Text = "Quyền năng Thần Vương"
+  },
+  AwakerPotency_153817_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_153818_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_153819_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_153820_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_153821_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_153822_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_153823_PotencyDesc = {
+    Text = "\"Vạn vật quy nhất\" phát hiện thẻ bài nhận được Sẵn sàng 1."
+  },
+  AwakerPotency_153823_PotencyName = {
+    Text = "Toàn tri toàn năng"
+  },
+  AwakerPotency_153824_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_153825_PotencyName = {
+    Text = "Phát triển nhân cách"
+  },
+  AwakerPotency_153826_PotencyName = {
+    Text = "Phát triển nhân cách"
   },
   AwakerPotency_21727_PotencyDesc = {
-    Text = "「Bảy nghệ thuật, truyền thừa đức hạnh」tăng 20% lá chắn và lực lượng tạm thời nhận được. Nếu bản thân đang ở trạng thái yếu đuối, nó sẽ nhận thêm 33% lá chắn."
+    Text = "\"Bảy nghệ thuật, truyền thừa đức hạnh\"tăng 20% lá chắn và lực lượng tạm thời nhận được. Nếu bản thân đang ở trạng thái yếu đuối, nó sẽ nhận thêm 33% lá chắn."
   },
   AwakerPotency_21727_PotencyName = {
     Text = "thương xót, để giúp đỡ người yếu đuối"
@@ -3550,7 +3667,7 @@ local Text_AwakerPotency = readonly({
     Text = "Hiến Dâng Thầm Lặng"
   },
   AwakerPotency_78998_PotencyDesc = {
-    Text = "Phát hiện 2 nhóm \"Phép Màu\" có \"Món Quà\" khác nhau, mỗi nhóm gồm 2 cái, chọn 1 nhóm đặt vào tay. Làm cho tất cả kẻ thù vĩnh viễn giảm sức mạnh bằng 9% Phòng thủ."
+    Text = "phát hiện 2 nhóm \"phước lành\" có \"Quà Tặng\" khác nhau và sở hữu \"Cái Giá\", mỗi nhóm gồm 2 lá, chọn 1 nhóm đưa vào tay. Khiến toàn bộ kẻ địch giảm vĩnh viễn lượng Sức mạnh tương đương 9% Phòng thủ."
   },
   AwakerPotency_78998_PotencyName = {
     Text = "Cổ Tích Kì Ảo Hoàn Hảo"
@@ -3566,12 +3683,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79001_PotencyName = {
     Text = "Phát triển nhân cách"
-  },
-  AwakerPotency_79002_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>: Chúa Tịch Giấc của Nguồn Gốc gây ra thương, lá chắn và hồi phục sinh lực tạm thời tăng 35%. Thay đổi thành phát hiện 3 thẻ kỹ năng từ 10 thẻ kỹ năng hiện tại của Cõi và ngay lập tức nhận được 3 Điểm tính toán."
-  },
-  AwakerPotency_79002_PotencyName = {
-    Text = "Sáng chói vô tận của tỷ triệu"
   },
   AwakerPotency_79003_PotencyName = {
     Text = "Phát triển nhân cách"
@@ -3594,9 +3705,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79009_PotencyName = {
     Text = "Phát triển nhân cách"
   },
-  AwakerPotency_79010_PotencyName = {
-    Text = "Phát triển nhân cách"
-  },
   AwakerPotency_79011_PotencyName = {
     Text = "Phát triển nhân cách"
   },
@@ -3609,15 +3717,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79013_PotencyName = {
     Text = "Gõ cánh cửa tâm trí"
   },
-  AwakerPotency_79014_PotencyName = {
-    Text = "Phát triển nhân cách"
-  },
-  AwakerPotency_79016_PotencyDesc = {
-    Text = "\"Thông hiểu lý của vạn vật\" giảm 1 điểm tiêu thụ sức tính toán của thẻ lệnh biến đổi. \"Đôi cánh xuyên suốt thời gian\"đưa thêm một lá bài \"cảm hứng\" vào tay."
-  },
-  AwakerPotency_79016_PotencyName = {
-    Text = "Trí tuệ vô hạn"
-  },
   AwakerPotency_79017_PotencyName = {
     Text = "Phát triển nhân cách"
   },
@@ -3625,9 +3724,6 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_79020_PotencyName = {
-    Text = "Phát triển nhân cách"
-  },
-  AwakerPotency_79021_PotencyName = {
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_79024_PotencyDesc = {
@@ -3669,9 +3765,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79031_PotencyName = {
     Text = "Phát triển nhân cách"
   },
-  AwakerPotency_79033_PotencyName = {
-    Text = "Phát triển nhân cách"
-  },
   AwakerPotency_79034_PotencyName = {
     Text = "Phát triển nhân cách"
   },
@@ -3694,7 +3787,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_79042_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>: Kền kền gây ra thương, lá chắn và hồi sức sống tạm thời tăng 35%. Thay đổi thành tìm thấy 3 thẻ kỹ năng từ 10 thẻ hiện tại của giới vực và ngay lập tức nhận được 3 sức tính toán."
+    Text = "bùng nổ siêu giới hạn: Kền kền gây ra thương, lá chắn và hồi sức sống tạm thời tăng 35%. Thay đổi thành tìm thấy 3 thẻ kỹ năng từ 10 thẻ hiện tại của giới vực và ngay lập tức nhận được 3 sức tính toán."
   },
   AwakerPotency_79042_PotencyName = {
     Text = "Sáng chói vô tận của tỷ triệu"
@@ -3728,15 +3821,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79050_PotencyName = {
     Text = "Phát triển nhân cách"
-  },
-  AwakerPotency_79051_PotencyName = {
-    Text = "Phát triển nhân cách"
-  },
-  AwakerPotency_79052_PotencyDesc = {
-    Text = "\"Vạn vật quy nhất\" phát hiện thẻ bài nhận được Sẵn sàng 1."
-  },
-  AwakerPotency_79052_PotencyName = {
-    Text = "Toàn tri toàn năng"
   },
   AwakerPotency_79053_PotencyDesc = {
     Text = "Cứ mỗi lần thứ 7 Caraboo chơi \"Đánh\" hoặc \"phòng thủ\", nhận 1 lớp \"Lễ Vật\" và phát hiện 2 \"Phép Màu\" có \"Cái Giá\" khác nhau, chọn 1 cái đặt vào tay."
@@ -3814,7 +3898,7 @@ local Text_AwakerPotency = readonly({
     Text = "Chương cuối của Moirai"
   },
   AwakerPotency_79072_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>:Lantigos gây thương, lá chắn và hồi sinh tạm thời tăng 35%. Đổi thành chọn ra 3 thẻ kỹ năng từ 10 thẻ hiện tại của Cõi và ngay lập tức nhận được 3 Điểm tính toán."
+    Text = "bùng nổ siêu giới hạn:Lantigos gây thương, lá chắn và hồi sinh tạm thời tăng 35%. Đổi thành chọn ra 3 thẻ kỹ năng từ 10 thẻ hiện tại của Cõi và ngay lập tức nhận được 3 Điểm tính toán."
   },
   AwakerPotency_79072_PotencyName = {
     Text = "Sáng chói vô tận của tỷ triệu"
@@ -3829,12 +3913,6 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_79076_PotencyName = {
-    Text = "Phát triển nhân cách"
-  },
-  AwakerPotency_79077_PotencyName = {
-    Text = "Phát triển nhân cách"
-  },
-  AwakerPotency_79078_PotencyName = {
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_79079_PotencyName = {
@@ -3888,20 +3966,14 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79093_PotencyName = {
     Text = "Phát triển nhân cách"
   },
-  AwakerPotency_79096_PotencyName = {
-    Text = "Phát triển nhân cách"
-  },
   AwakerPotency_79097_PotencyName = {
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_79098_PotencyName = {
     Text = "Phát triển nhân cách"
   },
-  AwakerPotency_79099_PotencyName = {
-    Text = "Phát triển nhân cách"
-  },
   AwakerPotency_79100_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>: Chim Shatak gây ra thương, lá chắn và hồi sức sống tạm thời tăng 35%. Đổi thành chọn ra 3 thẻ kỹ năng từ 10 thẻ kỹ năng hiện tại của Cõi và ngay lập tức nhận được 3 Điểm tính toán."
+    Text = "bùng nổ siêu giới hạn: Chim Shatak gây ra thương, lá chắn và hồi sức sống tạm thời tăng 35%. Đổi thành chọn ra 3 thẻ kỹ năng từ 10 thẻ kỹ năng hiện tại của Cõi và ngay lập tức nhận được 3 Điểm tính toán."
   },
   AwakerPotency_79100_PotencyName = {
     Text = "Sáng chói vô tận của tỷ triệu"
@@ -3945,9 +4017,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79120_PotencyName = {
     Text = "Phát triển nhân cách"
   },
-  AwakerPotency_79121_PotencyName = {
-    Text = "Phát triển nhân cách"
-  },
   AwakerPotency_79122_PotencyName = {
     Text = "Phát triển nhân cách"
   },
@@ -3961,7 +4030,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_79125_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>:Pháp lão đen gây ra thương, lá chắn và phục hồi sức sống tạm thời tăng 35%. Đổi thành chọn ra 3 thẻ từ 10 thẻ kỹ năng hiện tại của giới vực và ngay lập tức nhận được 3 sức tính toán."
+    Text = "bùng nổ siêu giới hạn:Pháp lão đen gây ra thương, lá chắn và phục hồi sức sống tạm thời tăng 35%. Đổi thành chọn ra 3 thẻ từ 10 thẻ kỹ năng hiện tại của giới vực và ngay lập tức nhận được 3 sức tính toán."
   },
   AwakerPotency_79125_PotencyName = {
     Text = "Sáng chói vô tận của tỷ triệu"
@@ -3978,12 +4047,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79129_PotencyName = {
     Text = "Phát triển nhân cách"
   },
-  AwakerPotency_79131_PotencyDesc = {
-    Text = "\"Cú đánh cơ bản\" và\"Phòng thủ cơ bản\" khiến Chủ Tể Nguồn Gốc đang ngủ nhận được 3% tỷ lệ chí mạng và thương chí mạng, tối đa 30%. Khi lần đầu tiên kích hoạt kháng cự tử vong trong quá trình khám phá, sẽ đặt một lá\"Dư Âm Quá Khứ\" vào tay."
-  },
-  AwakerPotency_79131_PotencyName = {
-    Text = "Sự tồn tại không tồn tại"
-  },
   AwakerPotency_79132_PotencyDesc = {
     Text = "\"Chữa lành tái sinh cuộc sống\" nhận thêm 200% năng lượng chìa khóa bạc Klémentine. Mỗi lần gỡ bỏ 1 lớp \"Cảm thông\", làm tăng 3% sát thương cơ bản do Klémentine gây ra. Sau mỗi trận chiến, làm tăng 25% sát thương cơ bản do Klémentine gây ra."
   },
@@ -3995,9 +4058,6 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_79133_PotencyName = {
     Text = "Bạn sẽ hồi phục"
-  },
-  AwakerPotency_79134_PotencyName = {
-    Text = "Phát triển nhân cách"
   },
   AwakerPotency_79135_PotencyName = {
     Text = "Phát triển nhân cách"
@@ -4021,7 +4081,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_79141_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>: Afrugomon gây ra thương, lá chắn và hồi sinh lực tạm thời tăng 35%. Đổi thành chọn ra 3 thẻ kỹ năng từ 10 thẻ hiện tại của cõi và ngay lập tức nhận được 3 điểm tính toán."
+    Text = "bùng nổ siêu giới hạn: Afrugomon gây ra thương, lá chắn và hồi sinh lực tạm thời tăng 35%. Đổi thành chọn ra 3 thẻ kỹ năng từ 10 thẻ hiện tại của cõi và ngay lập tức nhận được 3 điểm tính toán."
   },
   AwakerPotency_79141_PotencyName = {
     Text = "Sáng chói vô tận của tỷ triệu"
@@ -4136,7 +4196,7 @@ local Text_AwakerPotency = readonly({
     Text = "Khởi Linh"
   },
   AwakerPotency_79173_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:Siêu Cuồng Nộ>: Trong lượt này, mỗi Thẻ Lệnh của Pollux được hưởng thêm 50% hiệu quả \"Cứu Thánh\", đồng thời đặt thêm 1 lá \"Tim Thánh\" vào tay. Thẻ Lệnh tiếp theo của bản thân sẽ kích hoạt 2 lần."
+    Text = "Siêu Cuồng Nộ: Trong lượt này, mỗi Thẻ Lệnh của Pollux được hưởng thêm 50% hiệu quả \"Cứu Thánh\", đồng thời đặt thêm 1 lá \"Tim Thánh\" vào tay. Thẻ Lệnh tiếp theo của bản thân sẽ kích hoạt 2 lần."
   },
   AwakerPotency_79173_PotencyName = {
     Text = "Ánh Sáng Rạch Toạc Trời Đêm"
@@ -4220,7 +4280,7 @@ local Text_AwakerPotency = readonly({
     Text = "Tương lai như ta đã thấy"
   },
   AwakerPotency_79197_PotencyDesc = {
-    Text = "\"Dệt Vĩnh Hằng\" gây ra \"Phán Quyết Mệnh Vận\" tăng 50%.\"Lưới Trói Mệnh\" nhận được \"Chuẩn Bị\" và\"Giữ Lại\"."
+    Text = "\"Dệt Vĩnh Cửu\" gây ra \"Phán Quyết Mệnh Vận\" tăng 50%. \"Màng Tơ Buộc Mệnh\" nhận \"Chuẩn bị\" và \"Giữ lại\"."
   },
   AwakerPotency_79197_PotencyName = {
     Text = "Vạn vật như ta đã nghĩ"
@@ -4253,7 +4313,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_79220_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>: Trong chế độ huấn luyện, mèo trường bạn gây ra thương, lá chắn và hồi phục sinh lực tạm thời tăng 35%. Đổi thành phát hiện 3 thẻ kỹ năng từ 10 thẻ hiện tại của Cõi và ngay lập tức nhận được 3 Điểm tính toán."
+    Text = "bùng nổ siêu giới hạn: Trong chế độ huấn luyện, mèo trường bạn gây ra thương, lá chắn và hồi phục sinh lực tạm thời tăng 35%. Đổi thành phát hiện 3 thẻ kỹ năng từ 10 thẻ hiện tại của Cõi và ngay lập tức nhận được 3 Điểm tính toán."
   },
   AwakerPotency_79220_PotencyName = {
     Text = "Sáng chói vô tận của tỷ triệu"
@@ -4289,7 +4349,7 @@ local Text_AwakerPotency = readonly({
     Text = "Phát triển nhân cách"
   },
   AwakerPotency_79228_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:bùng nổ siêu giới hạn>: Thương, lá chắn và hồi phục sinh lực của kucing sekolah bên địch trong chế độ huấn luyện tạm thời tăng 35%. Đổi thành phát hiện 3 thẻ kỹ năng từ 10 thẻ kỹ năng hiện tại của cõi và ngay lập tức nhận được 3 điểm tính toán."
+    Text = "bùng nổ siêu giới hạn: Thương, lá chắn và hồi phục sinh lực của kucing sekolah bên địch trong chế độ huấn luyện tạm thời tăng 35%. Đổi thành phát hiện 3 thẻ kỹ năng từ 10 thẻ kỹ năng hiện tại của cõi và ngay lập tức nhận được 3 điểm tính toán."
   },
   AwakerPotency_79228_PotencyName = {
     Text = "Sáng chói vô tận của tỷ triệu"
